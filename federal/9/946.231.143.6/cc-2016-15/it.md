@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordinanza dell' 11 novembre 2015 che istituisce provvedimenti nei confronti della Repubblica Islamica dell'Iran"
 lang: "it"
-version: "2016-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20161101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20161101-it-pdf-a.pdf"
+version: "2017-01-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20170127/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20170127-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica Islamica dell’Iran
-dell’11 novembre 2015 (Stato 1° novembre 2016)
+dell’11 novembre 2015 (Stato 27 gennaio 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -131,12 +131,12 @@ nucleare iraniana e sulla revoca delle sanzioni internazionali nei confronti del
 3 La Segreteria di Stato dell’economia (SECO) rilascia l’autorizzazione per i beni di
 
 cui al capoverso 2 e all’allegato 2 parte 1 e per i servizi connessi procedendo
-secondo l’articolo 16 dell’ordinanza del 25 giugno 19973 sul controllo dei beni a
-duplice impiego (OBDI), se:
+secondo l’articolo 16 dell’ordinanza del 3 giugno 20163 sul controllo dei beni a
+duplice impiego (OBDI)4, se:
 a.
 
 sono soddisfatti i requisiti previsti dalle direttive del 13 novembre 2013,
-rispettivamente di giugno 2013 del Gruppo dei fornitori nucleari (NSG)4;
+rispettivamente di giugno 2013 del Gruppo dei fornitori nucleari (NSG)5;
 
 b.
 
@@ -146,19 +146,19 @@ modo efficace;
 
 c.
 
-le attività sono conciliabili con il JCPOA.5
+le attività sono conciliabili con il JCPOA.6
 
 3bis La SECO rilascia l’autorizzazione per i beni di cui all’allegato 2 parte 2 e per i
 servizi connessi se non vi è motivo di ritenere che l’attività possa contribuire totalmente o in parte alle attività dell’Iran nel campo dell’arricchimento di uranio, del
 ritrattamento di combustibili nucleari e dell’acqua pesante o ad altre attività in
-ambito nucleare non conciliabili con il JCPOA.6
+ambito nucleare non conciliabili con il JCPOA.7
 3ter L’obbligo di autorizzazione di cui al capoverso 1 lettera b non si applica ai
 
 servizi relativi a beni per i quali la SECO ha rilasciato un’autorizzazione secondo il
-capoverso 3bis.7
+capoverso 3bis.8
 4 Se previsto dalla risoluzione 2231 (2015) del Consiglio di sicurezza dell’ONU del
 
-20 luglio 20158, la SECO chiede il parere di quest’ultimo o della Commissione
+20 luglio 20159, la SECO chiede il parere di quest’ultimo o della Commissione
 congiunta del JCPOA.
 5 L’esercizio di un’attività di cui al capoverso 1 deve essere notificato alla SECO
 
@@ -173,12 +173,15 @@ conformemente alla risoluzione 2231 (2015) del Consiglio di sicurezza dell’ONU
 6
 7
 8
+9
 
 Il testo del piano d’azione congiunto globale è contenuto nell’all. A della risoluzone
 dell’ONU 2231 (2015). I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni
 Unite sono consultabili in francese e in inglese al seguente indirizzo Internet: www.un.org
 > Peace and Security > Security Council > Documents > Resolutions.
-RS 946.202.1
+RS 946.202.1.
+Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle
+pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
 Le direttive del Gruppo dei fornitori nucleari sono consultabili in francese e in inglese al
 seguente indirizzo Internet: www.nuclearsuppliersgroup.org > Directives.
 Nuovo testo giusta il n. I dell’O del 18 mag. 2016, in vigore dal 18 mag. 2016
@@ -261,7 +264,7 @@ Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 946.231.143.6
 
 4 La SECO autorizza deroghe ai divieti di cui ai capoversi 1 e 2 procedendo secondo
-l’articolo 16 OBDI9, purché i beni e i servizi interessati non siano utilizzati per il
+l’articolo 2710 OBDI11, purché i beni e i servizi interessati non siano utilizzati per il
 controllo e l’intercettazione di Internet e del traffico telefonico.
 
 Sezione 3: Restrizioni al finanziamento e alle partecipazioni
@@ -281,36 +284,30 @@ b.
 
 sviluppano o fabbricano i seguenti beni, tecnologie o software:
 1. materiali nucleari di cui all’articolo 1 dell’ordinanza del 10 dicembre
-200410 sull’energia nucleare,
-2. beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI11,
+200412 sull’energia nucleare,
+2. beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI13,
 3. beni, tecnologie e software di cui all’allegato 2 n.2.
 
 2 Le imprese di cui al capoverso 1 devono richiedere un’autorizzazione prima di
 
 accettare prestiti o crediti da parte di persone od organizzazioni iraniane.
-3 La SECO rilascia un’autorizzazione se le attività sono conciliabili con il JCPOA12.
+3 La SECO rilascia un’autorizzazione se le attività sono conciliabili con il JCPOA14.
 4 Se la risoluzione 2231 (2015) del Consiglio di sicurezza dell’ONU del 20 luglio
 
-201513 lo prevede, la SECO chiede il parere del Consiglio di sicurezza dell’ONU o
+201515 lo prevede, la SECO chiede il parere del Consiglio di sicurezza dell’ONU o
 della Commissione congiunta del JCPOA.
 
-Sezione 4:
-Blocco di valori patrimoniali e divieto di metterli a disposizione
-Art. 7
-
-Blocco degli averi e delle risorse economiche
-
-1 Sono bloccati gli averi e le risorse economiche di proprietà o sotto il controllo delle
-
-persone fisiche, delle imprese e delle organizzazioni di cui agli allegati 5, 6 e 7.
-9
 10
 11
-
 12
-
 13
 
+14
+
+15
+
+Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle
+pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
 RS 946.202.1
 RS 732.11
 RS 946.202.1. Il contenuto dell’all. 2 OBDI è disponibile al seguente indirizzo Internet:
@@ -331,6 +328,15 @@ Security Council > Documents > Resolutions.
 
 Commercio con l’estero
 
+Sezione 4:
+Blocco di valori patrimoniali e divieto di metterli a disposizione
+Art. 7
+
+Blocco degli averi e delle risorse economiche
+
+1 Sono bloccati gli averi e le risorse economiche di proprietà o sotto il controllo delle
+
+persone fisiche, delle imprese e delle organizzazioni di cui agli allegati 5, 6 e 7.
 2 È vietato:
 
 a.
@@ -367,7 +373,7 @@ oppure
 
 e.
 
-attuare il JCPOA14;
+attuare il JCPOA16;
 
 f.
 
@@ -389,6 +395,19 @@ SECO.
 
 delle risorse economiche.
 
+16
+
+6
+
+Il testo del piano d’azione congiunto globale è contenuto nell’allegato A della risoluzione
+dell’ONU 2231 (2015). I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni
+Unite sono consultabili in francese e in inglese al seguente indirizzo Internet: www.un.org
+> Peace and Security > Security Council > Documents > Resolutions.
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+
+946.231.143.6
+
 Sezione 5: Ulteriori restrizioni
 Art. 9
 
@@ -397,20 +416,6 @@ Divieti concernenti gli aeromobili cargo iraniani
 1 È vietato fornire servizi tecnici o di manutenzione ad aeromobili cargo di proprietà
 
 o sotto il controllo diretto o indiretto di persone od organizzazioni iraniane se il
-
-14
-
-6
-
-Il testo del piano d’azione congiunto globale è contenuto nell’allegato A della risoluzione
-dell’ONU 2231 (2015). I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni
-Unite sono consultabili in francese e in inglese al seguente indirizzo Internet: www.un.org
-> Peace and Security > Security Council > Documents > Resolutions
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
-
-946.231.143.6
-
 fornitore di prestazioni presume o sa che l’aeromobile cargo trasporta merci la cui
 fornitura, vendita, esportazione o transito sono vietati secondo la presente ordinanza.
 2 Il divieto di cui al capoverso 1 si applica finché il carico non sia stato esaminato e,
@@ -455,12 +460,12 @@ Divieto di soddisfare determinati crediti
 
 È vietato soddisfare crediti delle seguenti persone fisiche, imprese e organizzazioni
 se vi è correlazione tra tali crediti e un contratto o un’attività la cui esecuzione viene
-direttamente o indirettamente impedita od ostacolata da misure previste dalla presente ordinanza, dall’ordinanza del 19 gennaio 201115 che istituisce provvedimenti
+direttamente o indirettamente impedita od ostacolata da misure previste dalla presente ordinanza, dall’ordinanza del 19 gennaio 201117 che istituisce provvedimenti
 nei confronti della Repubblica Islamica dell’Iran o dall’ordinanza del 14 febbraio
-200716 che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran:
+200718 che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran:
 
-15
-16
+17
+18
 
 a.
 
@@ -470,11 +475,6 @@ b.
 
 persone fisiche, imprese e organizzazioni di cui agli allegati 5, 6 e 7;
 
-c.
-
-persone fisiche, imprese e organizzazioni che operano su incarico o a favore
-di persone od organizzazioni di cui alla lettera a o b.
-
 [RU 2011 383, 2012 3869, 2013 255 n. I 1 955 2155 3285 5499, 2014 3055 3365 4697,
 2015 1369 2727 2843]
 [RU 2007 403, 2008 1821 4101, 2010 2879 3569]
@@ -482,8 +482,12 @@ di persone od organizzazioni di cui alla lettera a o b.
 7
 
 946.231.143.6
+c.
 
 Commercio con l’estero
+
+persone fisiche, imprese e organizzazioni che operano su incarico o a favore
+di persone od organizzazioni di cui alla lettera a o b.
 
 Sezione 6: Esecuzione e disposizioni penali
 Art. 12
@@ -516,25 +520,18 @@ all’articolo 10 LEmb.
 essa può disporre sequestri o confische.
 
 Sezione 7: Recepimento automatico di liste, pubblicazione e disposizioni
-finali17
-Art. 1418
+finali19
+Art. 1420
 
 Recepimento automatico di liste delle persone fisiche, imprese e
 organizzazioni soggette alle sanzioni
 
 Le liste delle persone fisiche, imprese e organizzazioni, emanate o aggiornate dal
 Consiglio di sicurezza delle Nazioni Unite (allegato 5), sono recepite automaticamente.
-Art. 14a19
-
-Pubblicazione
-
-Le voci secondo gli allegati 5–7 non sono pubblicate né nella Raccolta ufficiale delle
-leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
-17
-
-18
 
 19
+
+20
 
 8
 
@@ -544,19 +541,22 @@ di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar.
 Nuovo testo giusta il n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
 di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
 (RU 2016 671).
-Introdotto dal n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di
-sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
-(RU 2016 671).
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
-Art. 15
+Art. 14a21
 
 946.231.143.6
 
+Pubblicazione
+
+Le voci secondo gli allegati 5–7 non sono pubblicate né nella Raccolta ufficiale delle
+leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
+Art. 15
+
 Diritto previgente: abrogazione
 
-L’ordinanza del 19 gennaio 201120 che istituisce provvedimenti nei confronti della
+L’ordinanza del 19 gennaio 201122 che istituisce provvedimenti nei confronti della
 Repubblica Islamica dell’Iran è abrogata.
 Art. 16
 
@@ -564,8 +564,13 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 17 gennaio 2016 alle ore 12.00.
 
-20
+21
 
+22
+
+Introdotto dal n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di
+sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
+(RU 2016 671).
 [RU 2011 383, 2012 3869, 2013 255 n. I 1 955 2155 3285 5499, 2014 3055 3365 4697,
 2015 1369 2727 2843]
 
@@ -582,8 +587,8 @@ Beni, tecnologie e software che rientrano nell’ambito
 d’applicazione dei divieti di cui all’articolo 2
 Beni, tecnologie e software
 
-21
-22
+23
+24
 
 10
 
@@ -594,7 +599,7 @@ completi.
 
 2.
 
-Beni giusta l’allegato 2, 2a parte OBDI21 dal numero di controllo delle
+Beni giusta l’allegato 2, 2a parte OBDI23 dal numero di controllo delle
 esportazioni codice 101–199.
 
 3.
@@ -602,7 +607,7 @@ esportazioni codice 101–199.
 Tutti i beni rimanenti che possono essere impiegati in relazione con sistemi
 di razzi e con aeromobili senza pilota, giusta il punto 3, e quelli contemplati
 dall’allegato 2, 2a parte OBDI, dall’allegato 3 OBDI e dall’allegato 1
-dell’ordinanza del 25 febbraio 199822 concernente il materiale bellico
+dell’ordinanza del 25 febbraio 199824 concernente il materiale bellico
 (OMB).
 
 RS 946.202.1
@@ -619,18 +624,19 @@ d’applicazione dei divieti di cui all’articolo 3
 1. Beni, tecnologie e software
 1.
 
-Materiali nucleari di cui all’articolo 1 dell’ordinanza del 10 dicembre 200423
+Materiali nucleari di cui all’articolo 1 dell’ordinanza del 10 dicembre 200425
 sull’energia nucleare.
 
 2.
 
-Beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI24.
+Beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI26.
 
 3.
 
 Beni, tecnologie e software di cui all’allegato 2 OBDI dal numero di controllo delle esportazioni codice 201-299.
 
 2. Altri beni
+A0. Materiali nucleari, impianti e apparecchiature
 Numero
 dell’UE
 
@@ -641,7 +647,6 @@ riferimento
 nell’allegato 2
 OBDI
 
-A0. Materiali nucleari, impianti e apparecchiature
 II.A0.001 Lampade a catodo cavo, come segue:
 a) lampade a catodo cavo allo iodio con finestre di silicio
 puro o quarzo;
@@ -654,9 +659,17 @@ II.A0.004 Fibre ottiche nell’intervallo di lunghezze d’onda 500 nm–
 650 nm rivestite con strati antiriflesso, nell’intervallo di
 lunghezze d’onda 500 nm–650 nm e con un diametro
 dell’anima superiore a 0,4 mm ma non superiore a 2 mm.
+II.A0.005 Componenti di contenitori di reattori nucleari e
+apparecchiature di collaudo, diversi da quelli specificati
+in 0A001, come segue:
 
-23
-24
+0A001
+
+1. dispositivi di tenuta;
+2. componenti interni;
+3. apparecchiature per sigillare, collaudare e misurare.
+25
+26
 
 RS 732.11
 RS 946.202.1
@@ -672,20 +685,11 @@ Commercio con l’estero
 
 Designazione
 
-II.A0.005 Componenti di contenitori di reattori nucleari e
-apparecchiature di collaudo, diversi da quelli specificati
-in 0A001, come segue:
-
 Numero di
 riferimento
 nell’allegato 2
 OBDI
 
-0A001
-
-1. dispositivi di tenuta;
-2. componenti interni;
-3. apparecchiature per sigillare, collaudare e misurare.
 II.A0.006 Sistemi di rilevazione nucleare per la rilevazione,
 l’identificazione o la quantificazione di materiali
 radioattivi e radiazioni di origine nucleare e loro
@@ -729,7 +733,12 @@ Pompe a vuoto rotative di tipo «roots» con una portata
 volumetrica di aspirazione superiore a 200 m3/h.
 Compressori a secco a spirale con tenuta a soffietto e
 pompe a vuoto a secco a spirale con tenuta a soffietto.
+II.A0.012 Camere schermate per la manipolazione, lo stoccaggio e
+il trasporto di sostanze radioattive (celle calde).
+
 12
+
+0B006
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
@@ -744,11 +753,6 @@ nell’allegato 2
 OBDI
 
 Designazione
-
-II.A0.012 Camere schermate per la manipolazione, lo stoccaggio e
-il trasporto di sostanze radioattive (celle calde).
-
-0B006
 
 0C001
 II.A0.013 «Uranio naturale» o «uranio impoverito» o torio sotto
@@ -777,7 +781,18 @@ II.A0.017 Rilevatori di fughe di elio.
 0B001c
 
 0B001c
+
 A1. Materiali, prodotti chimici, «microrganismi» e «tossine»
+Numero
+dell’UE
+
+Designazione
+
+Numero di
+riferimento
+nell’allegato 2
+OBDI
+
 II.A1.001 Solvente di acido fosforico di bis(2-etilesile) (HDEHP o
 D2HPA) (classificato nel repertorio dei prodotti chimici
 come 298-07-7) in qualsiasi quantità, con una purezza
@@ -791,8 +806,6 @@ da uno dei seguenti materiali:
 a) copolimeri di fluoruro di vinilidene aventi struttura
 cristallina beta del 75 % o più senza stiramento;
 b) poliimmidi fluorurate, contenenti in peso 10 % o più di
-fluoro combinato;
-
 13
 
 946.231.143.6
@@ -809,6 +822,7 @@ riferimento
 nell’allegato 2
 OBDI
 
+fluoro combinato;
 c) elastomeri di fosfazene fluorurato, contenenti in peso
 30 % o più di fluoro combinato;
 d) policlorotrifluoroetilene (PCTFE, es. Kel-F ®);
@@ -868,7 +882,6 @@ a) «materiali fibrosi o filamentosi» al carbonio o aramidi- 1C210b
 ci aventi una delle caratteristiche seguenti:
 1. «modulo specifico» superiore a 10 × 106 m, o
 2. «carico di rottura specifico» superiore a 17 × 104 m;
-
 14
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
@@ -976,6 +989,10 @@ a) tungsteno e sue leghe, diversi da quelli vietati da
 sferiche o atomizzate di diametro uguale o inferiore a
 500 micrometri contenenti il 97 % o più in peso di
 tungsteno;
+b) molibdeno e sue leghe, diversi da quelli vietati da
+1C117, sotto forma di particelle uniformemente
+sferiche o atomizzate di diametro uguale o inferiore a
+500 micrometri contenenti il 97 % o più in peso di
 
 16
 
@@ -995,10 +1012,6 @@ OBDI
 
 Designazione
 
-b) molibdeno e sue leghe, diversi da quelli vietati da
-1C117, sotto forma di particelle uniformemente
-sferiche o atomizzate di diametro uguale o inferiore a
-500 micrometri contenenti il 97 % o più in peso di
 molibdeno;
 c) materiali in tungsteno in forma solida, diversi da quelli
 specificati in 1C226 o II.A1.013, composti dai seguenti
@@ -1034,6 +1047,13 @@ superiore a 1 200 MPa a 293K (20 °C); o
 b) acciaio inossidabile Duplex stabilizzato con azoto.
 Nota: le leghe sopra richiamate comprendono quelle prima
 o dopo il trattamento termico.
+Nota tecnica: l’«acciaio inossidabile Duplex stabilizzato
+con azoto» ha una microstruttura a due fasi composta da
+grani di acciaio ferritico e austenitico e stabilizzata con
+l’aggiunta di azoto.
+II.A1.021 Materiale composito carbonio-carbonio.
+
+1A002b1
 
 17
 
@@ -1050,14 +1070,6 @@ Numero di
 riferimento
 nell’allegato 2
 OBDI
-
-Nota tecnica: l’«acciaio inossidabile Duplex stabilizzato
-con azoto» ha una microstruttura a due fasi composta da
-grani di acciaio ferritico e austenitico e stabilizzata con
-l’aggiunta di azoto.
-II.A1.021 Materiale composito carbonio-carbonio.
-
-1A002b1
 
 II.A1.022 Leghe di nichel in forma grezza o semilavorata contenenti, 1C002c1a
 in peso, il 60 % o più di nichel.
@@ -1102,19 +1114,19 @@ Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
+A2. Lavorazione dei materiali
 Numero
 dell’UE
+
+Designazione
+
+II.A2.001 Sistemi di collaudo a vibrazioni, apparecchiature e loro
+componenti, diversi da quelli specificati in 2B116:
 
 Numero di
 riferimento
 nell’allegato 2
 OBDI
-
-Designazione
-
-A2. Lavorazione dei materiali
-II.A2.001 Sistemi di collaudo a vibrazioni, apparecchiature e loro
-componenti, diversi da quelli specificati in 2B116:
 
 2B116
 
@@ -1576,19 +1588,19 @@ Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
+A3. Materiali elettronici
 Numero
 dell’UE
+
+Designazione
+
+II.A3.001 Alimentatori in corrente continua ad alta tensione aventi
+le due caratteristiche seguenti:
 
 Numero di
 riferimento
 nell’allegato 2
 OBDI
-
-Designazione
-
-A3. Materiali elettronici
-II.A3.001 Alimentatori in corrente continua ad alta tensione aventi
-le due caratteristiche seguenti:
 
 3A227
 
@@ -1662,7 +1674,18 @@ comprese tra 600 Hz e 2000 Hz, e
 c) controllo di frequenza migliore (inferiore) dello 0,1 %.
 Nota tecnica: i variatori di frequenza in II.A3.003 sono
 conosciuti anche come convertitori o invertitori.
+
 A6. Sensori e laser
+Numero
+dell’UE
+
+Designazione
+
+Numero di
+riferimento
+nell’allegato 2
+OBDI
+
 II.A6.001 Barre di granato di ittrio (YAG).
 II.A6.002 Apparecchiature e componenti ottici, diversi da quelli
 specificati in 6A002 e 6A004b, come segue:
@@ -1890,7 +1913,13 @@ OBDI
 o
 3. spettroscopia elettronica per analisi chimiche
 (ESCA).
+
 A7. Materiale avionico e di navigazione
+Numero
+dell’UE
+
+Designazione
+
 II.A7.001 Sistemi di navigazione inerziale e loro componenti
 appositamente progettati, come segue:
 I. Sistemi di navigazione inerziale omologati per essere
@@ -1915,12 +1944,12 @@ a (migliore di) un «errore circolare probabile»
 «DBRN» per un massimo di quattro minuti;
 c) apparecchiature inerziali per il puntamento azimuth,
 rotta o nord aventi una delle caratteristiche seguenti,
-e loro componenti appositamente progettati:
-1. progettati per avere una accuratezza di
-puntamento azimuth, rotta o nord, uguale o
-inferiore a (migliore di) 6 minuti di arco RMS a
-45 gradi di latitudine, o
 32
+
+Numero di
+riferimento
+nell’allegato 2
+OBDI
 
 7A003
 7A103
@@ -1939,6 +1968,11 @@ OBDI
 
 Designazione
 
+e loro componenti appositamente progettati:
+1. progettati per avere una accuratezza di
+puntamento azimuth, rotta o nord, uguale o
+inferiore a (migliore di) 6 minuti di arco RMS a
+45 gradi di latitudine, o
 2. progettati per avere un livello di shock non
 operativo di almeno 900 g con durata di almeno
 1 millisecondo.
@@ -1974,10 +2008,6 @@ il 50% delle probabilità di essere situati.
 II. Sistemi di teodoliti in cui sono incorporate
 apparecchiature inerziali appositamente progettate per
 rilevamenti a uso civile e progettati per avere una
-precisione di puntamento azimuth, rotta o nord uguale
-o inferiore a (migliore di) 6 minuti di arco RMS a
-45 gradi di latitudine, e loro componenti appositamente
-progettati.
 
 33
 
@@ -1995,6 +2025,10 @@ riferimento
 nell’allegato 2
 OBDI
 
+precisione di puntamento azimuth, rotta o nord uguale
+o inferiore a (migliore di) 6 minuti di arco RMS a
+45 gradi di latitudine, e loro componenti appositamente
+progettati.
 III. Apparecchiature inerziali o altre apparecchiature che
 utilizzano accelerometri specificati in 7A001 o 7A101
 dove tali accelerometri sono appositamente progettati e
@@ -2003,13 +2037,21 @@ perforazione MWD (Measurement While Drilling)
 nelle operazioni di manutenzione di pozzi con martello.
 II.A7.002 Accelerometri contenenti un trasduttore piezoelettrico in 7A001
 ceramica, con una sensibilità di 1000 mV/g o superiore.
+
 A9. Materiale aerospaziale e propulsione
+Numero
+dell’UE
+
+Designazione
+
+Numero di
+riferimento
+nell’allegato 2
+OBDI
+
 II.A9.001 Bulloni esplosivi.
 II.A9.002 ‹Celle di carico› capaci di misurare la propulsione del
 motore a reazione di capacità superiore a 30 kN.
-
-9B117
-
 Nota tecnica: per ‹celle di carico› si intendono dispositivi
 e trasduttori per la misurazione di forza sia di tensione che
 di compressione.
@@ -2017,9 +2059,29 @@ Nota: la voce II.A9.002 non concerne le attrezzature, i
 dispositivi o trasduttori, appositamente progettati per la
 misurazione del peso di automezzi, ad esempio le pese a
 ponte.
+
+34
+
+9B117
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+
+946.231.143.6
+
+Numero
+dell’UE
+
+Numero di
+riferimento
+nell’allegato 2
+OBDI
+
+Designazione
+
 II.A9.003 Le turbine a gas per la produzione di energia elettrica, i
 relativi componenti e attrezzature, come segue:
 
+9A001
 9A002
 
 a) Turbine a gas appositamente progettate per la
@@ -2035,21 +2097,13 @@ indicate alla voce II.A9.003a;
 
 9B003
 
+9B001
+9B004
+
 c) Apparecchiature appositamente progettate per lo
 «sviluppo» e la «produzione» di turbine a gas per la
 produzione di energia elettrica specificate in
 II.A9.003a.
-
-34
-
-9A001
-
-9B001
-9B004
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
-
-946.231.143.6
 
 C. Altre tecnologie e software
 Numero
@@ -2079,8 +2133,8 @@ Allegato 3
 Beni che possono essere utilizzati per la repressione interna
 1
 
-Bombe e bombe a mano non menzionate nell’allegato 1 OMB25 e
-nell’allegato 3 OBDI26.
+Bombe e bombe a mano non menzionate nell’allegato 1 OMB27 e
+nell’allegato 3 OBDI28.
 
 2
 
@@ -2118,8 +2172,8 @@ I seguenti equipaggiamenti di protezione, non menzionati al punto ML 13
 dell’allegato 3 OBDI e non appositamente progettati per discipline sportive
 o a fini di sicurezza e di lavoro:
 
-25
-26
+27
+28
 
 RS 514.511
 RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente indirizzo Internet:
@@ -2361,21 +2415,21 @@ software che sono di pubblico dominio.
 
 Commercio con l’estero
 
-Allegato 527
+Allegato 529
 (art. 7 cpv. 1, 10 cpv. 1 e 2, 11 lett. b, 14 e 14a)
 
 Persone fisiche soggette alle sanzioni finanziarie e al divieto di
 entrata e di transito; imprese e organizzazioni soggette alle
 sanzioni finanziarie
 Nota bene
-1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite28.
+1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite30.
 2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions
-Management) il giorno feriale successivo al comunicato delle Nazioni Unite29.
+Management) il giorno feriale successivo al comunicato delle Nazioni Unite31.
 
-27
-
-28
 29
+
+30
+31
 
 42
 
@@ -2392,19 +2446,20 @@ Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
-Allegato 630
+Allegato 632
 (art. 7 cpv. 1, 10 cpv. 1 e 3, 11 lett. b)
 
 Persone fisiche interessate dalle sanzioni finanziarie e dal divieto
 di ingresso e di transito nonché imprese e organizzazioni
 interessate dalle sanzioni finanziarie
 
-30
+32
 
-Non pubblicato nella RU (RU 2016 383 1477 e 3699). È possibile ordinare il contenuto
-dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e
-cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni
-> Sanzioni/Embarghi > Sanzioni della Svizzera.
+Non pubblicato nella RU (RU 2016 383 1477 3699 e 2017 243). possibile ordinare il
+contenuto dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003
+Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica
+esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e
+sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
 
 43
 
@@ -2412,12 +2467,12 @@ cooperazione economica > Relazioni economiche > Controlli all’esportazione e s
 
 Commercio con l’estero
 
-Allegato 731
+Allegato 733
 (art. 7 cpv. 1 e 11 lett. b)
 
 Persone fisiche interessate dalle sanzioni finanziarie
 
-31
+33
 
 44
 
