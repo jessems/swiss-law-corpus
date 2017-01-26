@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordonnance du 11 novembre 2015 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2016-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20161101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20161101-fr-pdf-a.pdf"
+version: "2017-01-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20170127/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20170127-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ la République islamique d’Iran
 
 946.231.143.6
 
-du 11 novembre 2015 (Etat le 1er novembre 2016)
+du 11 novembre 2015 (Etat le 27 janvier 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -144,12 +144,12 @@ l’Iran.
 3 Le Secrétariat d’Etat à l’économie (SECO) accorde l’autorisation pour les biens
 
 visés à l’al. 2 et à l’annexe 2 partie 1, et pour les services connexes dans le cadre de
-la procédure prévue à l’art. 16 de l’ordonnance du 25 juin 1997 sur le contrôle des
-biens (OCB)3 si:
+la procédure prévue à l’art. 16 de l’ordonnance du 3 juin 20163 sur le contrôle des
+biens (OCB)4 si:
 a.
 
 les exigences des directives du 13 novembre 2013, respectivement de juin
-2013 du Groupe des fournisseurs nucléaires (GFN)4 sont satisfaites;
+2013 du Groupe des fournisseurs nucléaires (GFN)5 sont satisfaites;
 
 b.
 
@@ -159,7 +159,7 @@ efficacement ces droits;
 
 c.
 
-les activités sont compatibles avec le Plan d’action global commun.5
+les activités sont compatibles avec le Plan d’action global commun.6
 
 3bis Le SECO accorde l’autorisation pour les biens visés à l’annexe 2, partie 2, et
 
@@ -167,20 +167,18 @@ pour les services connexes s’il n’y a pas lieu de penser que l’activité p
 en tout ou partie aux activités de l’Iran dans les domaines de l’enrichissement de
 l’uranium, du retraitement de combustible nucléaire et de l’eau lourde ou à d’autres
 activités dans le secteur nucléaire qui sont incompatibles avec le Plan d’action
-global commun.6
+global commun.7
 3ter Ne sont pas soumis au régime de l’autorisation prévu à l’al. 1, let. b, les services
 
 connexes aux biens pour lesquels le SECO a accordé une autorisation en vertu de
-l’al. 3bis.7
+l’al. 3bis.8
 4 Pour autant que la résolution 2231 (2015) du Conseil de sécurité des Nations Unies
 
-du 20 juillet 20158 le requière, le SECO sollicite la prise de position du Conseil de
+du 20 juillet 20159 le requière, le SECO sollicite la prise de position du Conseil de
 sécurité ou de la Commission conjointe du Plan d’action global commun.
 5 L’exercice d’une activité au sens de l’al. 1 doit être annoncé au SECO dans un
 
 délai de cinq jours ouvrés. Le SECO notifie l’exercice de cette activité au Conseil de
-sécurité et à l’Agence internationale de l’énergie atomique, conformément à la
-résolution 2231 (2015).
 2
 
 3
@@ -189,10 +187,13 @@ résolution 2231 (2015).
 6
 7
 8
+9
 
 Le texte du Plan d’action global commun figure à l’annexe A de la résolution 2231 (2015)
 du Conseil de sécurité des Nations Unies. Les textes des résolutions du Conseil de sécurité sont accessibles en ligne en versions française et anglaise à l’adresse: www.un.org >
 Paix et sécurité > Conseil de sécurité > Documents > Résolutions.
+Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L du
+18 juin 2004 sur les publications officielles (RS 170.512).
 RS 946.202.1
 Les directives du GFN sont accessibles en ligne à l’adresse:
 www.nuclearsuppliersgroup.org/fr/ > Directives.
@@ -209,9 +210,12 @@ sécurité > Conseil de sécurité > Documents > Résolutions
 3
 
 946.231.143.6
-Art. 4
 
 Commerce extérieur
+
+sécurité et à l’Agence internationale de l’énergie atomique, conformément à la
+résolution 2231 (2015).
+Art. 4
 
 Interdictions concernant les biens d’équipement et les biens utilisés à
 des fins de répression interne
@@ -266,10 +270,6 @@ destinés à être utilisés pour la surveillance
 logiciels visés à l’annexe 4, et pouvant servir à la surveillance ou à l’interception des
 communications téléphoniques ou Internet, à destination de personnes ou d’entités
 iraniennes ou destinés à un usage en Iran sont interdits.
-2 Il est interdit de fournir une assistance technique, des services de courtage ou un
-
-financement en rapport avec la vente, la fourniture, l’exportation, le transit, la mise à
-disposition, la fabrication, l’entretien ou l’utilisation des biens visés à l’al. 1.
 
 4
 
@@ -277,6 +277,10 @@ Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
+2 Il est interdit de fournir une assistance technique, des services de courtage ou un
+
+financement en rapport avec la vente, la fourniture, l’exportation, le transit, la mise à
+disposition, la fabrication, l’entretien ou l’utilisation des biens visés à l’al. 1.
 3 Il est interdit de fournir des services de surveillance ou d’interception des commu-
 
 nications téléphoniques ou Internet au gouvernement iranien, à des organismes,
@@ -284,7 +288,7 @@ entreprises et agences publics d’Iran, ou à des personnes ou entités agissan
 leur compte ou selon leurs instructions.
 4 Le SECO autorise des dérogations aux interdictions visées aux al. 1 et 2 dans le
 
-cadre de la procédure prévue à l’art. 16 OCB9, dans la mesure où il est garanti que
+cadre de la procédure prévue à l’art. 2710 OCB11, dans la mesure où il est garanti que
 les biens et services concernés ne serviront pas à la surveillance ou à l’interception
 de communications téléphoniques ou Internet.
 
@@ -308,8 +312,8 @@ b.
 
 développe ou fabrique les biens, technologies ou logiciels suivants:
 1. matières nucléaires visées à l’art. 1 de l’ordonnance du 10 décembre
-2004 sur l’énergie nucléaire10,
-2. biens, technologies ou logiciels visés à l’annexe 2, partie 1, OCB11,
+2004 sur l’énergie nucléaire12,
+2. biens, technologies ou logiciels visés à l’annexe 2, partie 1, OCB13,
 3. biens, technologies ou logiciels visés à l’annexe 2, ch. 2.
 
 2 L’entreprise visée à l’al. 1 doit demander une autorisation pour recevoir un prêt ou
@@ -317,20 +321,20 @@ développe ou fabrique les biens, technologies ou logiciels suivants:
 un crédit d’une personne ou d’une entité iranienne.
 3 Le SECO accorde l’autorisation pour autant que les activités soient compatibles
 
-avec le Plan d’action global commun12.
+avec le Plan d’action global commun14.
 4 Pour autant que la résolution 2231 (2015) du Conseil de sécurité des Nations Unies
 
-du 20 juillet 201513 le requière, le SECO sollicite la prise de position du Conseil de
+du 20 juillet 201515 le requière, le SECO sollicite la prise de position du Conseil de
 sécurité ou de la Commission conjointe du Plan d’action global commun.
-
-9
 10
 11
-
 12
-
 13
 
+14
+
+Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L du
+18 juin 2004 sur les publications officielles (RS 170.512).
 RS 946.202.1
 RS 732.11
 RS 946.202.1. Le texte de l’annexe 2 peut être consulté sur le site du SECO à l’adresse:
@@ -339,9 +343,6 @@ l’exportation et sanctions > Produits industriels et biens militaires spécifi
 Le texte du Plan d’action global commun figure à l’annexe A de la résolution 2231 (2015)
 du Conseil de sécurité des Nations Unies. Les textes des résolutions du Conseil de sécurité sont accessibles en ligne en versions française et anglaise à l’adresse: www.un.org >
 Paix et sécurité > Conseil de sécurité > Documents > Résolutions.
-Les textes des résolutions du Conseil de sécurité des Nations Unies sont accessibles en
-ligne en versions française et anglaise à l’adresse: www.un.org > Notre action > Paix et
-sécurité > Conseil de sécurité > Documents > Résolutions.
 
 5
 
@@ -392,7 +393,7 @@ de permettre l’exercice des activités officielles de représentations diploma
 
 e.
 
-de mettre en œuvre le Plan d’action global commun14, ou
+de mettre en œuvre le Plan d’action global commun16, ou
 
 f.
 
@@ -411,19 +412,27 @@ Obligation de déclarer les valeurs patrimoniales gelées
 
 connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le
 coup du gel des fonds prévu à l’art. 7, al. 1, doivent les déclarer sans délai au SECO.
-2 La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des
 
-fonds et des ressources économiques.
+15
 
-14
+16
 
 6
 
+Les textes des résolutions du Conseil de sécurité des Nations Unies sont accessibles en
+ligne en versions française et anglaise à l’adresse: www.un.org > Notre action > Paix et
+sécurité > Conseil de sécurité > Documents > Résolutions.
 Le texte du Plan d’action global commun figure à l’annexe A de la résolution 2231 (2015)
 du Conseil de sécurité des Nations Unies. Les textes des résolutions du Conseil de sécurité sont accessibles en ligne en versions française et anglaise à l’adresse: www.un.org >
 Paix et sécurité > Conseil de sécurité > Documents > Résolutions.
 
 Mesures à l’encontre de la République islamique d’Iran. O
+
+946.231.143.6
+
+2 La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des
+
+fonds et des ressources économiques.
 
 Section 5
 
@@ -432,8 +441,6 @@ Autres restrictions
 Art. 9
 
 Interdictions concernant les aéronefs de fret iraniens
-
-946.231.143.6
 
 1 Il est interdit de fournir des services techniques ou d’entretien pour des aéronefs de
 
@@ -487,22 +494,22 @@ Interdiction d’honorer certaines créances
 Il est interdit d’honorer les créances des personnes physiques, entreprises et entités
 suivantes lorsque ces créances se fondent sur un contrat ou une affaire dont
 l’exécution a été empêchée ou affectée directement ou indirectement par des mesures imposées par la présente ordonnance, par l’ordonnance du 19 janvier 2011
-instituant des mesures à l’encontre de la République islamique d’Iran15 ou par
-l’ordonnance du 14 février 2007 instituant des mesures à l’encontre de la République islamique d’Iran16:
-a.
-15
-16
+instituant des mesures à l’encontre de la République islamique d’Iran17 ou par
+17
 
-les personnes ou entités iraniennes;
 [RO 2011 383, 2012 3869, 2013 255 ch. I 15 955 2155 3285 5499, 2014 3055 3365 4697,
 2015 1369 2727 2843]
-[RO 2007 403, 2008 1821 4101, 2010 2879 3569]
 
 7
 
 946.231.143.6
 
 Commerce extérieur
+
+l’ordonnance du 14 février 2007 instituant des mesures à l’encontre de la République islamique d’Iran18:
+a.
+
+les personnes ou entités iraniennes;
 
 b.
 
@@ -543,34 +550,26 @@ LEmb.
 
 des saisies ou des confiscations.
 
+18
+
+8
+
+[RO 2007 403, 2008 1821 4101, 2010 2879 3569]
+
+Mesures à l’encontre de la République islamique d’Iran. O
+
+946.231.143.6
+
 Section 7
-Reprise automatique de listes, publication et dispositions finales17
-Art. 1418
+Reprise automatique de listes, publication et dispositions finales19
+Art. 1420
 
 Reprise automatique des listes des personnes physiques, entreprises
 et entités visées par les sanctions
 
 Les listes relatives à des personnes physiques, entreprises et entités que le Conseil de
 sécurité des Nations Unies a établies ou actualisées (annexe 5) sont reprises automatiquement.
-
-17
-
-18
-
-8
-
-Nouvelle teneur selon le ch. I 12 de l’O du 4 mars 2016 sur la reprise automatique des
-listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
-4 mars 2016 (RO 2016 671).
-Nouvelle teneur selon le ch. I 12 de l’O du 4 mars 2016 sur la reprise automatique des
-listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
-4 mars 2016 (RO 2016 671).
-
-Mesures à l’encontre de la République islamique d’Iran. O
-
-Art. 14a19
-
-946.231.143.6
+Art. 14a21
 
 Publication
 
@@ -580,7 +579,7 @@ Art. 15
 
 Abrogation d’un autre acte
 
-L’ordonnance du 19 janvier 2011 instituant des mesures à l’encontre de la République islamique d’Iran20 est abrogée.
+L’ordonnance du 19 janvier 2011 instituant des mesures à l’encontre de la République islamique d’Iran22 est abrogée.
 Art. 16
 
 Entrée en vigueur
@@ -591,6 +590,16 @@ La présente ordonnance entre en vigueur le 17 janvier 2016 à 12 heures.
 
 20
 
+21
+
+22
+
+Nouvelle teneur selon le ch. I 12 de l’O du 4 mars 2016 sur la reprise automatique des
+listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
+4 mars 2016 (RO 2016 671).
+Nouvelle teneur selon le ch. I 12 de l’O du 4 mars 2016 sur la reprise automatique des
+listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
+4 mars 2016 (RO 2016 671).
 Introduit par le ch. I 12 de l’O du 4 mars 2016 sur la reprise automatique des listes de
 sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016
 (RO 2016 671).
@@ -610,8 +619,8 @@ Biens, technologies et logiciels visés par les interdictions prévues
 à l’art. 2
 Biens, technologies et logiciel
 
-21
-22
+23
+24
 
 10
 
@@ -621,14 +630,14 @@ Les systèmes complets de fusées et de véhicules aériens sans pilote, y compr
 
 2
 
-Les biens visés à l’annexe 2, partie 2, OCB21 avec numéros de liste portant
+Les biens visés à l’annexe 2, partie 2, OCB23 avec numéros de liste portant
 les codes du régime de contrôle 101 à 199.
 
 3.
 
 Tous les autres biens pouvant être utilisés en relation avec des systèmes de
 fusées et de véhicules aériens sans pilote et qui sont visés à l’annexe 2, partie 2, OCB, à l’annexe 3 OCB ou à l’annexe 1 de l’ordonnance du 25 février
-1998 sur le matériel de guerre (OMG)22.
+1998 sur le matériel de guerre (OMG)24.
 
 RS 946.202.1
 RS 514.511
@@ -645,11 +654,11 @@ A. Biens, technologies et logiciels
 1.
 
 Matières nucléaires visées à l’art. 1 de l’ordonnance du 10 décembre 2004
-sur l’énergie nucléaire23.
+sur l’énergie nucléaire25.
 
 2.
 
-Biens, technologies et logiciels visés à l’annexe 2, partie 1, OCB24.
+Biens, technologies et logiciels visés à l’annexe 2, partie 1, OCB26.
 
 3.
 
@@ -686,8 +695,8 @@ comme suit:
 2. composants internes;
 3. équipements d’étanchéité, de test et de mesure.
 
-23
-24
+25
+26
 
 0A001
 
@@ -2010,8 +2019,8 @@ Annexe 3
 Biens susceptibles d’être utilisés à des fins de répression interne
 1
 
-Bombes et grenades autres que celles citées dans l’annexe 1 OMG25 et dans
-l’annexe 3 OCB26.
+Bombes et grenades autres que celles citées dans l’annexe 1 OMG27 et dans
+l’annexe 3 OCB28.
 
 2
 
@@ -2049,8 +2058,8 @@ f. 2,4,6-trinitrotoluène (TNT).
 Equipements de protection autres que ceux cités dans la rubrique ML 13 de
 l’annexe 3 de l’OCB ou ceux spécialement conçus pour le sport et la protection au travail, comme suit:
 
-25
-26
+27
+28
 
 RS 514.511
 RS 946.202.1. L’annexe 3 peut être consultée sur le site du SECO: www.seco.admin.ch >
@@ -2288,7 +2297,7 @@ aux logiciels qui se trouvent dans le domaine public.
 
 Commerce extérieur
 
-Annexe 527
+Annexe 529
 (art. 7, al. 1, 10, al. 1 et 2, 11, let. b, 14 et 14a)
 
 Personnes physiques visées par les sanctions financières et par
@@ -2296,15 +2305,15 @@ l’interdiction d’entrée et de transit, et entreprises et entités visées
 par les sanctions financières
 Remarque
 1. La présente annexe correspond aux listes des personnes physiques, entreprises et
-entités désignées par le Conseil de sécurité des Nations Unies28.
+entités désignées par le Conseil de sécurité des Nations Unies30.
 2. En règle générale, les listes sont saisies par le SECO dans la banque de données
 SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication
-par les Nations Unies29.
+par les Nations Unies31.
 
-27
-
-28
 29
+
+30
+31
 
 42
 
@@ -2322,16 +2331,17 @@ Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
-Annexe 630
+Annexe 632
 (art. 7, al. 1, 10, al. 1 et 3, et 11, let. b)
 
 Personnes physiques visées par les sanctions financières et par
 l’interdiction d’entrée et de transit, et entreprises et entités visées
 par les sanctions financières
 
-30
+32
 
-Cette annexe n’est pas publiée au RO (RO 2016 383 1477 3699). Elle peut être commandée au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consultée sur
+Cette annexe n’est pas publiée au RO (RO 2016 383 1477 3699, 2017 243). Elle peut être
+commandée au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consultée sur
 www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à
 l’exportation et sanctions > Sanctions / Embargos.
 
@@ -2341,12 +2351,12 @@ l’exportation et sanctions > Sanctions / Embargos.
 
 Commerce extérieur
 
-Annexe 731
+Annexe 733
 (art. 7, al. 1, et 11, let. b)
 
 Personnes physiques visées par les sanctions financières
 
-31
+33
 
 44
 
