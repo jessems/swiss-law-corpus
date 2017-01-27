@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "814.011"
 title: "Verordnung des Regierungsrates zur Umweltverträglichkeitsprüfung"
 lang: "de"
-version: "2016-04-23"
-source: "https://www.lexfind.ch/tolv/89332/de"
+version: "2017-01-28"
+source: "https://www.lexfind.ch/tolv/89334/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18040"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zur
 Umweltverträglichkeitsprüfung
-vom 15. Dezember 1992 (Stand 23. April 2016)
+vom 15. Dezember 1992 (Stand 28. Januar 2017)
 
 1. Allgemeines, Zuständigkeit
 § 1*
@@ -56,7 +56,7 @@ Legt der Anhang für die Prüfung einer Anlage das Baubewilligungsverfahren als
 das massgebliche Verfahren fest und ist für das Vorhaben zusätzlich ein Entscheid
 des Kantons nach Artikel 25 Absatz 2 des Bundesgesetzes über die Raumplanung 1)
 erforderlich, wird die Prüfung unabhängig von der Festlegung im Anhang in diesem
-Verfahren durchgeführt. Zuständige Behörde ist in diesen Fällen das Amt für Raumplanung. *
+Verfahren durchgeführt. Zuständige Behörde ist in diesen Fällen das Amt für Raumentwicklung. *
 5
 
 § 3*
@@ -146,9 +146,9 @@ RRV Umweltverträglichkeitsprüfung
 § 11
 Inkrafttreten
 1 Diese Verordnung tritt nach Genehmigung durch den Bund mit der Publikation im
-Amtsblatt in Kraft3).
+Amtsblatt in Kraft1).
 
-3)
+1)
 
 4
 
@@ -166,6 +166,7 @@ Erlass
 § 2 Abs. 3
 § 2 Abs. 3
 § 2 Abs. 5
+§ 2 Abs. 5
 §3
 § 3 Abs. 4
 § 3a
@@ -175,6 +176,7 @@ Erlass
 §9
 § 9 Abs. 1
 Anhang 1
+Anhang 1
 
 Beschluss
 15.12.1992
@@ -183,6 +185,7 @@ Beschluss
 23.04.1996
 18.08.2009
 18.08.2009
+25.10.2016
 18.08.2009
 23.04.1996
 23.04.1996
@@ -192,6 +195,7 @@ Beschluss
 18.08.2009
 18.01.2016
 18.01.2016
+25.10.2016
 
 Inkrafttreten
 30.01.1993
@@ -200,6 +204,7 @@ Inkrafttreten
 27.04.1996
 19.09.2009
 19.09.2009
+28.01.2017
 19.09.2009
 27.04.1996
 27.04.1996
@@ -209,9 +214,11 @@ Inkrafttreten
 19.09.2009
 23.04.2016
 23.04.2016
+28.01.2017
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -226,6 +233,7 @@ geändert
 geändert
 geändert
 Inhalt geändert
+Inhalt geändert
 
 Amtsblatt
 4/1993
@@ -234,6 +242,7 @@ Amtsblatt
 17/1996
 38/2009
 38/2009
+4/2017
 38/2009
 17/1996
 17/1996
@@ -243,6 +252,7 @@ Amtsblatt
 38/2009
 16/2016
 16/2016
+4/2017
 
 5
 
@@ -299,10 +309,7 @@ Gemeinde
 * Bei diesen Anlagetypen muss im massgeblichen Verfahren im Sinne von Artikel 12 Absatz 3
 UVPV5) auch das Bundesamt angehört werden.
 
-1) Fassung gemäss RRV vom 18. Januar 2016, vom Bund genehmigt am 1. April 2016 (ohne
-
-Nrn. 40.4 - 40.6), in Kraft getreten am 23. April 2016.
-
+1) Fassung gemäss RRV vom 25. Oktober 2016, vom Bund genehmigt am 17. Januar 2017.
 2) SR 725.116.2
 3) 725.1
 4) 700
@@ -405,8 +412,6 @@ Behörde
 
 * Speicher- und Laufkraftwerke sowie Pumpspeicherwerke mit einer installierten
 Leistung von mehr als 3 MW
-(ausgenommen Anlagen, die
-dem Bahnbetrieb dienen)
 
 Konzessionsverfahren
 (§§ 13 ff. des Wassernutzungsgesetzes1))
@@ -575,9 +580,9 @@ Behörde
 
 40.4
 
-Inertstoffdeponien mit einem
-Deponievolumen von mehr als
-500 000 m3
+Deponien der Typen A und B
+mit einem Deponievolumen
+von mehr als 500 000 m3
 
 Errichtungsbewilligung
 (§ 8 des Gesetzes über die
@@ -587,11 +592,8 @@ Amt für Umwelt
 
 40.5
 
-Reaktordeponien
-
-40.6
-
-Reststoffdeponien
+Deponien der Typen C, D
+und E
 
 40.7
 
