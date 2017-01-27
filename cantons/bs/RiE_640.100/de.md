@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 640.100"
 title: "Steuerordnung der Gemeinde Riehen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/21103/de"
+version: "2017-01-28"
+source: "https://www.lexfind.ch/tolv/21106/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4815"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ RiE 640.100
 Steuerordnung
 
 Steuerordnung der Gemeinde Riehen 1)
-Vom 26. März 2003 (Stand 1. Januar 2017)
+Vom 26. März 2003 (Stand 28. Januar 2017)
 Der Einwohnerrat Riehen,
 beschliesst auf Antrag des Gemeinderats und gestützt auf § 2 Abs. 1
 und 2 des Gesetzes über die direkten Steuern (Steuergesetz) vom 12.
@@ -335,7 +335,7 @@ Die Gemeindeverwaltung lädt zu Vorauszahlungen an die Einkommenssteuer und die 
 bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
 § 19 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008); bezüglich Übergangsbestimmung siehe Anhang, Ziff. 1.
 17)
-Für die Zinssätze siehe Anhang, Ziff. 3.
+Für die Zinssätze siehe Anhang, Ziff. 4.
 18)
 § 24 in der Fassung des ERB vom 28. 11. 2007 (wirksam seit 1. 1. 2008); be züglich Übergangsbestimmung siehe Anhang, Ziff. 1.
 15)
@@ -499,18 +499,18 @@ Den definitiven Steuerfuss für die periodischen Steuern der Steuerperiode
 
 3. Fussnote zu § 9 Abs. 2, Steuerfuss
 § 9 Abs. 2: Der Steuerfuss der Einkommenssteuer wurde wie folgt festgelegt:
-– für das Fälligkeits- und Veranlagungsjahr 2015 (= Steuerperiode 2014)
-für die Einkommenssteuer auf 37% und für die Vermögenssteuer auf
-43% der vollen Kantonssteuer (ERB vom 18. 12. 2013, KtBl 2013 II
-2162);
 – für das Fälligkeits- und Veranlagungsjahr 2016 (= Steuerperiode 2015)
 für die Einkommenssteuer auf 37% und für die Vermögenssteuer auf
 43% der vollen Kantonssteuer (ERB vom 17. 12. 2014, KtBl 2014 II
 2254);
 – für das Fälligkeits- und Veranlagungsjahr 2017 (= Steuerperiode 2016)
 für die Einkommenssteuer auf 37% und für die Vermögenssteuer auf
-43% der vollen Kantonssteuer (ERB vom 16. 12. 2016, KtBl 2016 II
-2460).
+43% der vollen Kantonssteuer (ERB vom 16. 12. 2015, KtBl 2015 II
+2460);
+– für das Fälligkeits- und Veranlagungsjahr 2018 (= Steuerperiode 2017)
+für die Einkommenssteuer auf 40% und für die Vermögenssteuer auf
+47% der vollen Kantonssteuer (ERB vom 21. 12. 2016, KtBl 2016 II
+2440).
 
 1
 
