@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 lang: "fr"
-version: "2016-04-23"
-source: "https://www.lexfind.ch/tolv/175913/fr"
+version: "2017-01-28"
+source: "https://www.lexfind.ch/tolv/175914/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31463"
 format: "pdf"
 ---
@@ -230,6 +230,7 @@ b) portant sur les assurances complémentaires à l’assurance-maladie obligato
 par les entreprises d’assurance soumises à la loi fédérale sur la surveillance des entreprises d’assurances, du 17 décembre 2004.
 4 Il n’est pas prélevé de frais judiciaires ni alloué de dépens en matière de placement à des fins d’assistance. Les frais d’expertises peuvent être mis à la charge des parties dans
 l’aisance.
+5 Il n’est pas prélevé de frais pour les litiges concernant les contrats conclus avec les consommateurs (art. 32 CPC). (8)
 Art. 23 Cas spéciaux
 1 Lorsqu'il y a une disproportion manifeste entre la valeur litigieuse et l'intérêt des parties au procès ou entre le taux applicable selon la présente loi et le travail effectif de l'avocat, la
 juridiction peut fixer un défraiement inférieur ou supérieur aux taux minimums et maximums prévus.
@@ -268,8 +269,8 @@ des sommes qu’il a payées.
 
 Titre III Procédure devant le Tribunal de protection de l’adulte et de l’enfant
 Chapitre I Principes – Règles de procédure
-Section 1 Droit applicable
 
+Section 1 Droit applicable
 Art. 31 Droit fédéral et droit cantonal
 1 Sont applicables en matière de procédure devant le Tribunal de protection :
 a) les règles de procédure fixées par le code civil, notamment aux articles 443 à 450g CC;
@@ -326,7 +327,7 @@ Art. 36 Enquête – Etablissement des faits
 2 Le Tribunal de protection procède à l’instruction complète du dossier. Il établit d’office les faits et procède à toutes mesures probatoires utiles, en particulier il auditionne la personne
 concernée et convoque les témoins dont il estime la déposition nécessaire. Il peut également requérir tout rapport des organes administratifs ou de police, pièces dont les parties
 peuvent prendre connaissance pour autant qu’aucun intérêt prépondérant ne s’y oppose.
-3 Le Tribunal de protection peut en tout temps requérir la participation à l’audience d’un représentant du service de protection des mineurs ou du service de protection de l’adulte(2).
+3 Le Tribunal de protection peut en tout temps requérir la participation à l’audience d’un représentant du service de protection des mineurs ou du service de protection de l’adulte (2).
 4 Les dépositions sont résumées au procès-verbal de l’audience dans ce qu’elles ont d’utile à retenir. Le procès-verbal est signé par le juge et par son greffier.
 5 L’instruction a lieu indépendamment de la présence des parties.
 6 Le Tribunal de protection peut en tout temps ordonner un complément d’enquête.
@@ -355,8 +356,8 @@ par un avocat de la personne concernée dans la procédure et désigne un curate
 informée de ses droits à cet égard lors du prononcé du placement.
 3 Même si l’assistance juridique n’a pas été sollicitée ou accordée, l’Etat rembourse ses frais au représentant commis d’office et lui verse l’indemnité prévue par le règlement si
 l’intéressé refuse de l’en défrayer. L’Etat peut recouvrer auprès de l’intéressé le montant ainsi payé.
-4 La présente disposition s’applique en matière de mainlevée des mesures précitées.
 
+4 La présente disposition s’applique en matière de mainlevée des mesures précitées.
 Art. 41 Suspension des délais
 1 La suspension des délais légaux ou fixés judiciairement ne s’applique pas aux procédures devant le Tribunal de protection.
 2 Les parties sont rendues attentives à cette disposition.
@@ -432,8 +433,8 @@ Art. 54 Compétences du Tribunal de protection
 concernée.
 Art. 55(7)
 Art. 56 Exécution des décisions
-1 L'exécution des décisions est assurée par le département de la sécurité et de l’économie (4).
 
+1 L'exécution des décisions est assurée par le département de la sécurité et de l’économie (4).
 2 En cas de nécessité, le Tribunal de protection peut requérir l'assistance de la force publique.
 Art. 57 Sursis et prescription
 1 Le Tribunal de protection peut surseoir pendant 2 ans au plus à l’exécution d’une mesure de placement et imposer des conditions. Le sursis est révoqué lorsque les conditions ne
@@ -513,8 +514,8 @@ Art. 72 Recours
 protection auprès de la chambre de surveillance de la Cour de justice dans les 10 jours dès la notification de la décision. La chambre de surveillance a accès aux éléments pertinents
 du dossier médical de la personne concernée.
 2 Elle doit convoquer les parties dans les 3 jours et statuer dans les 5 jours ouvrables suivant le dépôt du recours.
-3 Le recours n'a pas d'effet suspensif, sauf décision contraire de la chambre de surveillance de la Cour de justice. En cas de demande d'effet suspensif, elle doit statuer dans les
 
+3 Le recours n'a pas d'effet suspensif, sauf décision contraire de la chambre de surveillance de la Cour de justice. En cas de demande d'effet suspensif, elle doit statuer dans les
 3 jours ouvrables sur cette requête.
 Art. 73 Placement des mineurs
 1 Conformément à l’article 314b CC, les dispositions de la protection de l’adulte sur le placement à des fins d’assistance s’appliquent par analogie aux enfants placés dans une
@@ -591,8 +592,8 @@ Art. 89 Contrôle du rapport et des comptes
 rectifier le compte qui serait incomplet ou confus, et lui fixe un délai à cet effet.
 2 S’il approuve la gestion, le Tribunal de protection rend une décision et arrête la rémunération du curateur et le remboursement de ses frais justifiés. Il communique sa décision au
 curateur et à la personne concernée.
-3 Si le Tribunal de protection refuse son approbation, il en avise directement le curateur par décision écrite indiquant les motifs de son refus.
 
+3 Si le Tribunal de protection refuse son approbation, il en avise directement le curateur par décision écrite indiquant les motifs de son refus.
 Art. 90 Tarif de rémunération du curateur
 1 Le Tribunal de protection arrête la rémunération du curateur et le remboursement de ses frais, dans les limites fixées par le règlement du Conseil d’Etat.
 2 Le règlement du Conseil d’Etat définit également les principes de la rémunération et du remboursement des frais du curateur des personnes protégées indigentes.
@@ -673,8 +674,8 @@ Art. 104 Procès-verbal
 Le procès-verbal de levée contient :
 a) la date;
 b) les noms, prénoms, demeure et élection de domicile du requérant;
-c) la date de l'envoi des convocations;
 
+c) la date de l'envoi des convocations;
 d) les comparutions et dires des parties;
 e) l'état des scellés;
 f) le résultat des recherches d'éventuelles dispositions testamentaires;
@@ -753,8 +754,8 @@ Le registre foncier établit la liste des cas de mentions n'entrant pas dans les
 2011, et la communique à l'Office fédéral du registre foncier.
 
 Section 2 Accessoires
-Art. 120 Définition
 
+Art. 120 Définition
 1 Sont considérés comme accessoires de l'immeuble auquel elles sont attachées les conduites de desserte et d'évacuation. L'exception prévue à l'article 676 CC demeure réservée.
 2 Sont considérés comme accessoires d'un fonds les objets que le propriétaire y a placés pour le service et l'exploitation de ce fonds, notamment :
 a) les pressoirs, chaudières, alambics, cuves et tonnes;
@@ -930,8 +931,8 @@ d) les créances résultant, au profit de l'Etat, des communes et des particulie
 8° de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976 (art. 21 et 61),
 9° de la loi sur les améliorations foncières, du 5 juin 1987 (art. 82),
 10° de la loi sur les frais d'abornement en cas de révision cadastrale officielle, du 14 septembre 1979,
-11° de la loi relative aux établissements médico-sociaux accueillant des personnes âgées, du 3 octobre 1997 (art. 25),
 
+11° de la loi relative aux établissements médico-sociaux accueillant des personnes âgées, du 3 octobre 1997 (art. 25),
 12° de la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (art. 12, al. 2 à 6),
 13° de la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994 (art. 25),
 14° de la loi sur la gestion des déchets, du 20 mai 1999,
@@ -1015,8 +1016,8 @@ effet, il est habilité à faire usage de toutes les facultés réservées aux c
 copies de manière électronique.
 
 Sous-section 2 Introduction du feuillet fédéral
-Art. 160 Epuration des droits
 
+Art. 160 Epuration des droits
 1 L'opération d'introduction du feuillet fédéral est précédée d'une épuration des droits inscrits dans le registre foncier cantonal.
 2 Chaque droit est examiné et réinscrit d'office :
 a) s'il est compatible avec le droit civil;
@@ -1177,8 +1178,8 @@ la détermination des frontières du canton.
 Sous-section 5(3) Dispositions spéciales
 Art. 185 (3) Accès aux immeubles
 1 Les personnes chargées de la mensuration officielle doivent pouvoir accéder aux biens-fonds, pénétrer dans les bâtiments, déplacer temporairement ou enlever des plantes et autres
-objets, dans la mesure nécessaire à l'exécution de leur activité.
 
+objets, dans la mesure nécessaire à l'exécution de leur activité.
 2 Le propriétaire, le locataire ou l'occupant est avisé préalablement lorsque la mensuration est de nature à le gêner d'une manière notable, notamment lorsqu'il est nécessaire de
 pénétrer dans des immeubles ou d'enlever des choses.
 3 Au besoin, à la demande de la direction (5), le Ministère public requiert l'assistance de la force publique.
@@ -1335,8 +1336,8 @@ partenariat pour des personnes venant de l'étranger (art. 406c, al. 1, du code 
 4 Le Conseil d'Etat édicte un règlement applicable à cette activité.
 Art. 235 Caisse de consignation
 1 La caisse de consignation est compétente pour recevoir les consignations (art. 851 CC).
-2 Le Conseil d'Etat édicte un règlement désignant le ou les offices compétents pour recevoir les loyers consignés conformément aux articles 259g à 259i du code des obligations, ainsi
 
+2 Le Conseil d'Etat édicte un règlement désignant le ou les offices compétents pour recevoir les loyers consignés conformément aux articles 259g à 259i du code des obligations, ainsi
 que les modalités de leur versement et de leur affectation.
 Art. 236 Notaires
 Seuls les notaires agréés au sens de la loi sur le notariat, du 25 novembre 1988, sont autorisés à exercer les tâches qui leur sont dévolues par la présente loi.
@@ -1416,6 +1417,7 @@ Les articles 15, 22, alinéa 1, et 30 de la présente loi succèdent et correspo
 civile, du 28 novembre 2010, mentionnés à l’article 230, alinéa 2, lettre f, de la constitution de la République et canton de Genève, du 14 octobre 2012. Toute modification de ceux-ci est
 soumise à référendum en application de l’article 67, alinéa 2, lettre b, de la constitution de la République et canton de Genève, du 14 octobre 2012.
 Art. 253 Entrée en vigueur
+
 La présente loi entre en vigueur le 1 er janvier 2013.
 
 RSG
@@ -1453,3 +1455,5 @@ section 2 du chap. II du titre V, sous-section 8 de la section 2 du chap. II du 
 26.02.2016 23.04.2016
 n.t. : 3/3, 5/1b, 5/1g, 5/1h, 5/3e, 5/3f, 5/3h, 5/3m, 37/2, 40/1, 52/1, 59, chap. III du titre III, 81/1, 84;
 a. : 5/1e, 5/2i, 5/3i, 55
+8. n. : 22/5
+24.11.2016 28.01.2017
