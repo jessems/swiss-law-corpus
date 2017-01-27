@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2017-01-14"
-source: "https://www.lexfind.ch/tolv/174700/fr"
+version: "2017-01-28"
+source: "https://www.lexfind.ch/tolv/174701/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -793,11 +793,13 @@ son dossier.(114)
 5 Si le dossier n’est pas complet ou si les conditions d’éligibilité ne sont pas remplies, le bureau déclare la candidature irrecevable. (114)
 Art. 107A(19) Cas particuliers
 1 Pour l’élection du bureau, les articles 106, 107 et 115, alinéa 3, ne sont pas applicables. (114)
-2 Il en va de même de l’élection du préposé cantonal à la protection des données et à la transparence, du préposé adjoint, ainsi que du médiateur administratif (ci-après : médiateur) et
-de son suppléant.(112)
-3 Lorsque la loi prévoit que chaque groupe a droit à un nombre déterminé d’élus, chaque candidat ne peut être présenté que par un groupe. Les candidats sont néanmoins soumis aux
-suffrages de l’assemblée.(109)
-4 L'élection du médiateur et de son suppléant est préparée de la manière suivante :
+2 Pour l’élection générale des juges prud’hommes, des juges conciliateurs et des juges conciliateurs-assesseurs du Tribunal des prud’hommes, les articles 106, 107 et 109 ne sont pas
+applicables. (122)
+3 Pour l’élection du préposé cantonal à la protection des données et à la transparence, du préposé adjoint, ainsi que du médiateur administratif (ci‑après : médiateur) et de son
+suppléant, les articles 106, 107 et 115, alinéa 3, ne sont pas applicables.(122)
+4 Lorsque la loi prévoit que chaque groupe a droit à un nombre déterminé d’élus, chaque candidat ne peut être présenté que par un groupe. Les candidats sont néanmoins soumis aux
+suffrages de l’assemblée.(122)
+5 L'élection du médiateur et de son suppléant est préparée de la manière suivante :
 a) l'inscription est ouverte au moins 90 jours avant la session du Grand Conseil prévue pour l'élection et fait l'objet de deux publications dans la Feuille d'avis officielle. Les
 inscriptions sont closes 30 jours après leur ouverture;
 b) le bureau établit la liste des documents qui doivent être déposés par les candidats, dont un curriculum vitae;
@@ -806,7 +808,7 @@ médiation administrative dans le canton de Genève, du 17 avril 2015. Si les co
 d) le bureau communique au Conseil d'Etat, pour consultation, les candidatures recevables accompagnées de leur curriculum vitae et fixe un délai pour une réponse écrite. Dans
 le même temps, la commission législative auditionne les candidats et peut émettre un préavis qui est transmis au bureau;
 e) les dossiers de candidatures, accompagnés de la réponse du Conseil d'Etat et de l'éventuel préavis de la commission législative, sont remis aux chefs de groupes au plus tard
-le lundi de la session du Grand Conseil prévue pour l'élection.(112)
+le lundi de la session du Grand Conseil prévue pour l'élection.(122)
 Art. 108 (19) Renvoi d’une élection
 1 Le bureau du Grand Conseil peut proposer au Grand Conseil de reporter une élection à une séance ultérieure si les circonstances le justifient. (114)
 2 Lorsqu’une élection est repoussée à une séance ultérieure, le délai d’inscription est prolongé jusqu’au mercredi à midi de la semaine précédant cette séance. (114)
@@ -838,9 +840,9 @@ Art. 115 (114) Elus
 Election tacite
 
 3 Les candidats sont élus tacitement si leur nombre est inférieur ou égal à celui des sièges à pourvoir, sauf décision contraire du Grand Conseil.
+
 Art. 115A(109) Election du préposé cantonal à la protection des données et à la transparence et du préposé adjoint
 1 Les fonctions de préposé cantonal à la protection des données et à la transparence et de préposé adjoint font l’objet de deux élections distinctes.
-
 2 Est élu le candidat proposé par le Conseil d’Etat qui obtient la majorité des suffrages exprimés, les bulletins blancs et nuls étant comptés dans le calcul de cette majorité.
 3 Si le candidat n’obtient pas la majorité prévue à l’alinéa précédent, le Conseil d’Etat présente une nouvelle candidature.
 Art. 116 Egalité entre candidats
@@ -914,8 +916,8 @@ Art. 127 Retrait
 1 Les auteurs d’un projet de loi peuvent en tout temps le retirer.
 2 Le projet de loi peut toutefois être repris immédiatement, dans l’état où il se trouve, par la commission ou par un député.
 [Art. 128, 129] (110)
-Art. 130 (54)
 
+Art. 130 (54)
 Art. 131 (47)
 Art. 132 Premier débat
 1 Le premier débat porte sur la prise en considération du projet.
@@ -1003,9 +1005,9 @@ Art. 141 Nouvel examen
 délai.
 
 Section 4 Clause d’urgence
+
 Art. 142 (113) Clause d’urgence
 Les lois dont l’entrée en vigueur ne souffre aucun retard peuvent être déclarées urgentes par décision du Grand Conseil à la majorité des deux tiers des voix exprimées, les abstentions
-
 n’étant pas prises en considération, mais au moins à la majorité de ses membres. Ces lois entrent en vigueur immédiatement.
 
 Chapitre VIII Motion
@@ -1082,6 +1084,7 @@ Art. 161 (105) Procédure
 4 Toutefois, si le rapport est incomplet, le Grand Conseil peut demander au Conseil d’Etat de lui fournir un rapport complémentaire.
 5 Si un postulat est pendant depuis plus d’un an, le Conseil d’Etat rend compte au Grand Conseil de ce qu’il a entrepris à ce sujet. S’il estime qu’il n’est plus justifié de maintenir le
 postulat, il propose son classement. Cette proposition est soumise à l’approbation du Grand Conseil.
+
 Art. 162 (105)
 
 Chapitre XA(102)
@@ -1161,7 +1164,6 @@ Art. 174 (65) Procédure applicable à un rapport divers
 2 Les décisions spécifiques concernant certains rapports sont réservées.
 
 Chapitre XIV(83)
-
 Art. 175 (83)
 
 Chapitre XV Forme et communication des actes
@@ -1236,9 +1238,9 @@ Art. 183 Renouvellement des commissions
 délai de 6 mois.
 2 Dans un délai de 15 jours à compter de la date de leur réunion, ces commissions remettent au bureau un rapport succinct, pour chaque objet déposé au cours des législatures
 précédentes, le renseignant sur l’état de leurs travaux et l’intention des commissions.
+
 Art. 184 Convocation
 1 La première séance de la commission doit être convoquée par le bureau dans le délai d’un mois à compter de la date de sa constitution. Il peut déroger à cette règle pendant les
-
 vacances d’été.
 2 Le tiers des membres de chaque commission peut en tout temps en demander au bureau la convocation.
 Art. 185 Ouverture de la séance
@@ -1319,9 +1321,9 @@ complément de son rapport; dans ce cas, ces propositions comportent également 
 Art. 191 Sous-commissions
 Toute commission peut désigner dans son sein des sous-commissions.
 Art. 192 Auditions et consultations
+
 1 Les commissions et sous-commissions procèdent aux auditions et consultations qu’elles jugent utiles.
 2 Lorsqu’un fonctionnaire doit être entendu, le président de la commission en informe préalablement, par écrit, le chef du département intéressé.
-
 3 Le Conseil d’Etat peut être représenté aux séances de commission. Toutefois, dans des situations particulières, la commission peut inviter préalablement le Conseil d’Etat à s’abstenir
 de se faire représenter aux séances.(19)
 4 Toute la correspondance des commissions et sous-commissions est faite par le secrétariat général du Grand Conseil. (76)
@@ -1402,7 +1404,6 @@ b) l'approbation des abandons de créances supérieurs à 500 000 F décidés pa
 de valorisation des actifs de la Banque cantonale de Genève.
 
 Section 4A (31) Commission de contrôle de gestion
-
 Art. 201A(31) Composition et attributions
 1 Dès le début de la législature, le Grand Conseil nomme une commission de contrôle de gestion composée de 15 membres.
 2 Elle est chargée de manière permanente d’examiner et de surveiller :
@@ -1481,10 +1482,10 @@ condamné; si celle-ci est rejetée, la commission vote sur la plus favorable de
 la prochaine séance du Grand Conseil. (1)
 Art. 206 Compétence de la commission
 1 La commission de grâce statue souverainement, par délégation du Grand Conseil, sauf s’il s’agit d’une nouvelle demande concernant la même condamnation, sur :
+
 a) la peine pécuniaire n’excédant pas 180 jours-amende;
 b) le travail d'intérêt général;
 c) la peine privative de liberté n’excédant pas 6 mois;
-
 d) l'amende n’excédant pas 10 000 F. (66)
 2 Si l’une des peines au sujet desquelles il est recouru ou l’une des peines prononcées simultanément à celle qui fait l’objet du recours n’est pas comprise dans l’alinéa précédent, le
 cas est de la compétence du Grand Conseil.
@@ -1565,7 +1566,6 @@ et pertes et le bilan des Services industriels de Genève. Elle se réunit au mo
 
 Section 14(10) Commission des transports
 Art. 222 (8) Composition et attributions
-
 1 Dès le début de la législature, le Grand Conseil nomme une commission des transports composée de 15 membres. (10)
 2 Cette commission examine les objets que le Grand Conseil lui renvoie touchant plus spécialement le domaine des transports.
 3 Elle est en outre chargée d’examiner les budgets d’exploitation et d’investissement annuels de l’entreprise des Transports publics genevois, ainsi que son rapport annuel de gestion
@@ -1649,9 +1649,9 @@ de police de service de sa présence sur le lieu de visite. Elle est accompagné
 8 Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du chef de la police, du directeur ou du responsable d’un établissement ou encore de la
 direction du service de l’application des peines et mesures.
 9 Le procès-verbal est tenu par un membre de la délégation.
+
 Art. 228B(34) Experts
 1 Lors de ses visites, la commission ou sa délégation peut se faire assister par des experts pris en dehors du Grand Conseil.
-
 2 Les experts sont tenus au secret de fonction.
 3 Les experts font partie d'une liste établie par la commission et agréée par le Conseil d'Etat. (80)
 Art. 229 Demandes écrites
@@ -1731,10 +1731,10 @@ Conseil.
 2 Les autorités cantonales et communales ainsi que les établissements et corporations de droit public cantonal sont tenus de lui prêter l’assistance juridique et administrative dont elle a
 besoin.
 3 Le personnel et les assistants d’une commission d’enquête parlementaire sont soumis au secret de fonction sur tous les faits portés à la connaissance de la commission, de même
+
 que les membres des autorités concernées et leurs agents ainsi que les personnes dont l’aide ou l’audition sont sollicitées par la commission. Ils le restent après la dissolution de la
 commission.
 4 Tant que la commission d’enquête parlementaire n’a pas rendu son rapport final au Grand Conseil, seul son président est en droit de donner des informations sur l’accomplissement
-
 de sa mission; il ne peut s’exprimer que dans les limites tracées par la commission.
 Art. 230G(37) Etablissement des faits
 1 Sauf qu’elle ne constitue pas elle-même une autorité administrative habilitée à rendre des décisions finales sur les faits faisant l’objet de sa mission, une commission d’enquête
@@ -2032,6 +2032,8 @@ n.t. : 145 (note)
 119. n.t. : 97/6
 120. n. : (d. : 45/2-3 >> 45/3-4) 45/2; n.t. : 45/1
 121. n.t. : rectification selon 7C/1, B 2 05 (58/2)
+122. n. : (d. : 107A/2-4 >> 107A/3-5) 107A/2;
+n.t. : 107A/3
 
 14.06.2007 28.08.2007
 
@@ -2092,3 +2094,4 @@ n.t. : 145 (note)
 03.06.2016 27.08.2016
 03.11.2016 14.01.2017
 20.11.2016 20.11.2016
+25.11.2016 28.01.2017
