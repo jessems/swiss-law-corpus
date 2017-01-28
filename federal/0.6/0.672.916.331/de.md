@@ -4,188 +4,108 @@ sr: "0.672.916.331"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/808"
 title: "Abkommen vom 11. November 2016 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Aufhebung des Abkommens vom 13. April 2012 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Zusammenarbeit in den Bereichen Steuern und Finanzmarkt"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/808/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-808-20170101-de-pdf-a.pdf"
-format: "pdf"
+version: "2017-01-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/808/20170129/de/xml/fedlex-data-admin-ch-eli-cc-2016-808-20170129-de-xml-2.xml"
+format: "akn"
 ---
 
 0.672.916.331
 
+AS **2016** 5097
+
 Originaltext
 
-Abkommen
-zwischen der Schweizerischen Eidgenossenschaft und der
-Republik Österreich über die Aufhebung des Abkommens vom
-13. April 2012 zwischen der Schweizerischen Eidgenossenschaft und
-der Republik Österreich über die Zusammenarbeit in den Bereichen
-Steuern und Finanzmarkt
+Abkommen<br>zwischen der Schweizerischen Eidgenossenschaft und der <br>Republik Österreich über die Aufhebung des Abkommens vom 13. April 2012 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Zusammenarbeit in den Bereichen Steuern und Finanzmarkt
+
 Abgeschlossen am 11. November 2016
+
 Vorläufig angewendet seit dem 1. Januar 2017
 
-(Stand am 1. Januar 2017)
+In Kraft getreten durch Notenaustausch am 29. Januar 2017[^1]
+
+(Stand am 29. Januar 2017)
 
 Die Schweizerische Eidgenossenschaft
-und
-die Republik Österreich,
-in Anerkennung des wesentlichen Beitrags, den das Abkommen vom 13. April
-20121 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Zusammenarbeit in den Bereichen Steuern und Finanzmarkt (nachfolgend «Quellensteuerabkommen» genannt) zur Festigung der finanzpolitischen
-Beziehungen zwischen den beiden Staaten geleistet hat;
-in Anerkennung der Tatsache, dass das Quellensteuerabkommen die Regularisierung
-der in der Schweiz von betroffenen Personen deponierten Vermögenswerte sowie
-die Besteuerung der darauf anfallenden Einkünfte ermöglicht hat;
-in Anbetracht der Einführung des automatischen Informationsaustauschs über Finanzkonten zwischen den beiden Staaten, gestützt auf das am 27. Mai 20152 zwischen der Schweiz und der Europäischen Union abgeschlossene Änderungsprotokoll
-zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der
-Europäischen Gemeinschaft über Regelungen, die den in der Richtlinie 2003/48/EG
-des Rates im Bereich der Besteuerung von Zinserträgen festgelegten Regelungen
-gleichwertig sind (nachfolgend «Abkommen Schweiz-EU» genannt)3;
+
+und <br>die Republik Österreich,
+
+in Anerkennung des wesentlichen Beitrags, den das Abkommen vom 13. April 2012[^2] zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Zusammenarbeit in den Bereichen Steuern und Finanzmarkt (nachfolgend «Quellensteuerabkommen» genannt) zur Festigung der finanzpolitischen Beziehungen zwischen den beiden Staaten geleistet hat;
+
+in Anerkennung der Tatsache, dass das Quellensteuerabkommen die Regularisierung der in der Schweiz von betroffenen Personen deponierten Vermögenswerte sowie die Besteuerung der darauf anfallenden Einkünfte ermöglicht hat;
+
+in Anbetracht der Einführung des automatischen Informationsaustauschs über Finanzkonten zwischen den beiden Staaten, gestützt auf das am 27. Mai 2015[^3] zwischen der Schweiz und der Europäischen Union abgeschlossene Änderungsprotokoll zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über Regelungen, die den in der Richtlinie 2003/48/EG des Rates im Bereich der Besteuerung von Zinserträgen festgelegten Regelungen gleichwertig sind (nachfolgend «Abkommen Schweiz-EU» genannt)[^4];
+
 sind wie folgt übereingekommen:
 
-Art. 1
+###### Art. 1 Zweck
 
-Zweck
+Mit diesem Abkommen soll ein reibungsloser Übergang vom Quellensteuerabkommen zum automatischen Informationsaustausch über Finanzkonten zwischen den Vertragsstaaten, gestützt auf das Abkommen Schweiz-EU sichergestellt werden.
 
-Mit diesem Abkommen soll ein reibungsloser Übergang vom Quellensteuerabkommen zum automatischen Informationsaustausch über Finanzkonten zwischen den
-Vertragsstaaten, gestützt auf das Abkommen Schweiz-EU sichergestellt werden.
+###### Art. 2 Begriffe
 
-AS 2016 5097
-1
-SR 0.672.916.33
-2
-AS 2016 5071
-3
-SR 0.641.926.81
+Soweit in diesem Abkommen nichts anderes bestimmt ist, haben die in diesem Abkommen verwendeten Begriffe die Bedeutung, die sich aus Artikel 2 des Quellensteuerabkommens ergibt.
 
-1
+###### Art. 3 Aufhebung und Folgewirkungen des Quellensteuerabkommens
 
-0.672.916.331
-Art. 2
+<sup>1.</sup> Das Quellensteuerabkommen wird unter Vorbehalt der nachfolgenden Bestimmungen dieses Artikels mit dem Inkrafttreten des Abkommens Schweiz-EU aufgehoben.
 
-Doppelbesteuerung
+<sup>2.</sup> Die Bestimmungen des Quellensteuerabkommens bleiben weiterhin auf alle während seiner Geltungsdauer eingetretenen Tatsachen und entstandenen Rechtsverhältnisse anwendbar. Die in der Schlussakte enthaltene gemeinsame Erklärung der Vertragsstaaten zur Wirkung der freiwilligen Meldung nach Artikel 10 und die Ziffer 1 des Memorandums zu verfahrensrechtlichen Aspekten im Hinblick auf die Anwendung des Zinsbesteuerungsabkommens Schweiz-EU bleiben auch nach der Aufhebung des Quellensteuerabkommens anwendbar.
 
-Begriffe
+<sup>3.</sup> Das in der vereinbarten Niederschrift anlässlich der Unterzeichnung des Quellensteuerabkommens enthaltene Memorandum zu verfahrensrechtlichen Aspekten grenzüberschreitender Tätigkeiten im Finanzbereich einschliesslich der Vereinbarungen nach Ziffer 5 dieses Memorandums bleibt auch nach der Aufhebung des Quellensteuerabkommens anwendbar.
 
-Soweit in diesem Abkommen nichts anderes bestimmt ist, haben die in diesem
-Abkommen verwendeten Begriffe die Bedeutung, die sich aus Artikel 2 des Quellensteuerabkommens ergibt.
-Art. 3
+###### Art. 4 Überweisungen und Übermittlungen
 
-Aufhebung und Folgewirkungen des Quellensteuerabkommens
+<sup>1.</sup> Die schweizerischen Zahlstellen überweisen die bis zur Aufhebung des Quellensteuerabkommens nach den Artikeln 17–30 des Quellensteuerabkommens erhobene Steuer spätestens zwei Monate nach Aufhebung des Quellensteuerabkommens an die zuständige schweizerische Behörde. Die Deklaration erfolgt mittels einer gesonderten Aufstellung der Steuerbeträge nach Artikel 17 Absätze 1 und 2 des Quellensteuerabkommens. Innerhalb derselben Frist erstellen die schweizerischen Zahlstellen zuhanden der betroffenen Personen die Bescheinigungen nach Artikel 28 Absatz 1 des Quellensteuerabkommens.
 
-1. Das Quellensteuerabkommen wird unter Vorbehalt der nachfolgenden Bestimmungen dieses Artikels mit dem Inkrafttreten des Abkommens Schweiz-EU aufgehoben.
-2. Die Bestimmungen des Quellensteuerabkommens bleiben weiterhin auf alle
-während seiner Geltungsdauer eingetretenen Tatsachen und entstandenen Rechtsverhältnisse anwendbar. Die in der Schlussakte enthaltene gemeinsame Erklärung
-der Vertragsstaaten zur Wirkung der freiwilligen Meldung nach Artikel 10 und die
-Ziffer 1 des Memorandums zu verfahrensrechtlichen Aspekten im Hinblick auf die
-Anwendung des Zinsbesteuerungsabkommens Schweiz-EU bleiben auch nach der
-Aufhebung des Quellensteuerabkommens anwendbar.
-3. Das in der vereinbarten Niederschrift anlässlich der Unterzeichnung des Quellensteuerabkommens enthaltene Memorandum zu verfahrensrechtlichen Aspekten
-grenzüberschreitender Tätigkeiten im Finanzbereich einschliesslich der Vereinbarungen nach Ziffer 5 dieses Memorandums bleibt auch nach der Aufhebung des
-Quellensteuerabkommens anwendbar.
-Art. 4
+<sup>2.</sup> In Fällen der freiwilligen Meldung nach Artikel 20 des Quellensteuerabkommens übermitteln die schweizerischen Zahlstellen die bis zur Aufhebung des Quellensteuerabkommens erhobenen Angaben nach Artikel 20 Absatz 2 des Quellensteuerabkommens spätestens drei Monate nach dessen Aufhebung an die zuständige schweizerische Behörde.
 
-Überweisungen und Übermittlungen
+<sup>3.</sup> Spätestens sechs Monate nach Aufhebung des Quellensteuerabkommens leitet die zuständige schweizerische Behörde die Zahlungen nach Absatz 1 unter Einbehalt einer Bezugsprovision von 0,1 Prozent und die Angaben nach Absatz 2 an die zuständige österreichische Behörde weiter.
 
-1. Die schweizerischen Zahlstellen überweisen die bis zur Aufhebung des Quellensteuerabkommens nach den Artikeln 17–30 des Quellensteuerabkommens erhobene
-Steuer spätestens zwei Monate nach Aufhebung des Quellensteuerabkommens an
-die zuständige schweizerische Behörde. Die Deklaration erfolgt mittels einer gesonderten Aufstellung der Steuerbeträge nach Artikel 17 Absätze 1 und 2 des Quellensteuerabkommens. Innerhalb derselben Frist erstellen die schweizerischen Zahlstellen zuhanden der betroffenen Personen die Bescheinigungen nach Artikel 28
-Absatz 1 des Quellensteuerabkommens.
-2. In Fällen der freiwilligen Meldung nach Artikel 20 des Quellensteuerabkommens
-übermitteln die schweizerischen Zahlstellen die bis zur Aufhebung des Quellensteuerabkommens erhobenen Angaben nach Artikel 20 Absatz 2 des Quellensteuerabkommens spätestens drei Monate nach dessen Aufhebung an die zuständige
-schweizerische Behörde.
-3. Spätestens sechs Monate nach Aufhebung des Quellensteuerabkommens leitet die
-zuständige schweizerische Behörde die Zahlungen nach Absatz 1 unter Einbehalt
-einer Bezugsprovision von 0,1 Prozent und die Angaben nach Absatz 2 an die zuständige österreichische Behörde weiter.
-4. Die Republik Österreich akzeptiert die Bescheinigungen der schweizerischen
-Zahlstellen nach Absatz 1 als Bescheinigungen für steuerliche Zwecke.
+<sup>4.</sup> Die Republik Österreich akzeptiert die Bescheinigungen der schweizerischen Zahlstellen nach Absatz 1 als Bescheinigungen für steuerliche Zwecke.
 
-2
+<sup>5.</sup> Die Steuerbeträge nach Absatz 1 werden von den schweizerischen Zahlstellen in Euro berechnet, abgezogen und an die zuständige schweizerische Behörde überwiesen. Erfolgt die Konto- oder Depotführung nicht in dieser Währung, so nimmt die schweizerische Zahlstelle die Umrechnung zum Devisentagesfixkurs vor, der durch die SIX Telekurs AG an dem für die Berechnung massgebenden Stichtag publiziert wird. Die zuständige schweizerische Behörde leitet die Steuer ebenfalls in Euro an die zuständige österreichische Behörde weiter.
 
-Zusammenarbeit in den Bereichen Steuern und Finanzmarkt.
-Aufhebung des Abk. mit Österreich
+###### Art. 5 Nachträgliche Überweisungen und Übermittlungen
 
-0.672.916.331
+Die schweizerischen Zahlstellen müssen der zuständigen schweizerischen Behörde nach Aufhebung des Quellensteuerabkommens quartalsweise Steuerbeträge überweisen oder Meldungen übermitteln, die nachträglich eingegangen sind. Die zuständige schweizerische Behörde leitet diese Steuerbeträge und Meldungen ebenfalls quartalsweise an die zuständige österreichische Behörde weiter. Artikel 4 ist in Bezug auf die Deklaration, Währung, Bescheinigung und Bezugsprovision sinngemäss anwendbar.
 
-5. Die Steuerbeträge nach Absatz 1 werden von den schweizerischen Zahlstellen in
-Euro berechnet, abgezogen und an die zuständige schweizerische Behörde überwiesen. Erfolgt die Konto- oder Depotführung nicht in dieser Währung, so nimmt die
-schweizerische Zahlstelle die Umrechnung zum Devisentagesfixkurs vor, der durch
-die SIX Telekurs AG an dem für die Berechnung massgebenden Stichtag publiziert
-wird. Die zuständige schweizerische Behörde leitet die Steuer ebenfalls in Euro an
-die zuständige österreichische Behörde weiter.
-Art. 5
+###### Art. 6 Kontrollen
 
-Nachträgliche Überweisungen und Übermittlungen
+Die zuständige schweizerische Behörde führt im Kalenderjahr nach Aufhebung des Quellensteuerabkommens bei schweizerischen Zahlstellen Kontrollen im Sinne von Artikel 34 Absätze 3 und 4 des Quellensteuerabkommens durch.
 
-Die schweizerischen Zahlstellen müssen der zuständigen schweizerischen Behörde
-nach Aufhebung des Quellensteuerabkommens quartalsweise Steuerbeträge überweisen oder Meldungen übermitteln, die nachträglich eingegangen sind. Die zuständige schweizerische Behörde leitet diese Steuerbeträge und Meldungen ebenfalls
-quartalsweise an die zuständige österreichische Behörde weiter. Artikel 4 ist in
-Bezug auf die Deklaration, Währung, Bescheinigung und Bezugsprovision sinngemäss anwendbar.
-Art. 6
+###### Art. 7 Verwendung und Veröffentlichung von Informationen
 
-Kontrollen
+<sup>1.</sup> Alle Informationen, die ein Vertragsstaat im Rahmen der Durchführung des Quellensteuerabkommens erhalten hat, unterliegen auch nach dessen Aufhebung den Verwendungsbeschränkungen nach Artikel 32 des Quellensteuerabkommens.
 
-Die zuständige schweizerische Behörde führt im Kalenderjahr nach Aufhebung des
-Quellensteuerabkommens bei schweizerischen Zahlstellen Kontrollen im Sinne von
-Artikel 34 Absätze 3 und 4 des Quellensteuerabkommens durch.
-Art. 7
+<sup>2.</sup> Alle gemäss Artikel 15 des Quellensteuerabkommens von der Schweiz erhobenen und mitgeteilten Angaben werden von den Vertragsstaaten auch nach dessen Aufhebung nicht veröffentlicht.
 
-Verwendung und Veröffentlichung von Informationen
+###### Art. 8 Inkrafttreten
 
-1. Alle Informationen, die ein Vertragsstaat im Rahmen der Durchführung des
-Quellensteuerabkommens erhalten hat, unterliegen auch nach dessen Aufhebung den
-Verwendungsbeschränkungen nach Artikel 32 des Quellensteuerabkommens.
-2. Alle gemäss Artikel 15 des Quellensteuerabkommens von der Schweiz erhobenen und mitgeteilten Angaben werden von den Vertragsstaaten auch nach dessen
-Aufhebung nicht veröffentlicht.
-Art. 8
+<sup>1.</sup> Jeder Vertragsstaat notifiziert dem anderen Vertragsstaat auf diplomatischem Weg, dass die innerstaatlichen gesetzlichen Erfordernisse für das Inkrafttreten dieses Abkommens erfüllt sind.
 
-Inkrafttreten
-
-1. Jeder Vertragsstaat notifiziert dem anderen Vertragsstaat auf diplomatischem
-Weg, dass die innerstaatlichen gesetzlichen Erfordernisse für das Inkrafttreten dieses
-Abkommens erfüllt sind.
-2. Wenn die letzte der beiden Notifikationen gemäss Abs. 1 vor dem 5. Dezember
-2016 eintrifft, tritt dieses Abkommen gleichzeitig mit dem Abkommen Schweiz-EU
-in Kraft. Wenn die letzte der beiden Notifikationen gemäss Abs. 1 am oder nach
-dem 5. Dezember 2016 eintrifft, tritt dieses Abkommen 30 Tage nach Eintreffen der
-letzten Notifikation in Kraft und wird ab dem Inkrafttreten des Abkommens
-Schweiz-EU vorläufig angewendet.
-
-3
-
-0.672.916.331
-
-Doppelbesteuerung
+<sup>2.</sup> Wenn die letzte der beiden Notifikationen gemäss Abs. 1 vor dem 5. Dezember 2016 eintrifft, tritt dieses Abkommen gleichzeitig mit dem Abkommen Schweiz-EU in Kraft. Wenn die letzte der beiden Notifikationen gemäss Abs. 1 am oder nach dem 5. Dezember 2016 eintrifft, tritt dieses Abkommen 30 Tage nach Eintreffen der letzten Notifikation in Kraft und wird ab dem Inkrafttreten des Abkommens Schweiz-EU vorläufig angewendet.
 
 Geschehen zu Bern, am 11. November 2016 in zwei Urschriften in deutscher Sprache.
 
-Für die
-Schweizerische Eidgenossenschaft:
+| Für die <br>Schweizerische Eidgenossenschaft: Jörg Gasser | Für die <br>Republik Österreich: Ursula Plassnik |
+|---|---|
 
-Für die
-Republik Österreich:
+# Schlussakte
 
-Jörg Gasser
+Die Bevollmächtigten haben die folgende Erklärung angebracht, welche dieser Schlussakte beigefügt ist:
 
-Ursula Plassnik
+**Gemeinsame Erklärung der Vertragsstaaten zur Zulässigkeit von <br>Gruppen****ersuchen nach dem Abkommen Schweiz–EU**
 
-4
+Geschehen zu Bern, am 11. November 2016, in zwei Urschriften in deutscher Sprache.
 
-Zusammenarbeit in den Bereichen Steuern und Finanzmarkt.
-Aufhebung des Abk. mit Österreich
+| Für die<br>Schweizerische Eidgenossenschaft: Jörg Gasser | Für die<br>Republik Österreich: Ursula Plassnik |
+|---|---|
 
-0.672.916.331
+# Gemeinsame Erklärung <br>zur Zulässigkeit von Gruppenersuchen nach dem Abkommen <br>Schweiz–EU
 
-Schlussakte
-Die Bevollmächtigten haben die folgende Erklärung angebracht, welche dieser
-Schlussakte beigefügt ist:
-…4
+Die Vertragsstaaten haben sich verständigt, dass Gruppenersuchen ab dem 1. Januar 2017 gestützt auf Artikel 5 des Abkommens vom 27. Mai 2015 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Union über den automatischen Informationsaustausch über Finanzkonten zur Förderung der Steuerehrlichkeit bei internationalen Sachverhalten (nachfolgend «Abkommen Schweiz-EU») gestellt werden können. Gruppenersuchen können auch aus Anlass des Übergangs vom Abkommen vom 13. April 2012 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Zusammenarbeit in den Bereichen Steuern und Finanzmarkt (nachfolgend «Quellensteuerabkommen») zum Abkommen Schweiz-EU gestellt werden. Die zuständigen Behörden beider Staaten können sich über die Ausgestaltung dieser Gruppenersuchen im Rahmen bestehender Abkommen austauschen. Ein Gruppenersuchen kann insbesondere faktenbasierte relevante Verhaltensmuster zum Gegenstand haben, die vor dem Hintergrund dieses Übergangs darauf abzielen, die Unterschiede im Anwendungsbereich des Quellensteuerabkommens und des Abkommens Schweiz-EU auszunützen und damit steuerrechtliche Vorschriften im ersuchenden Staat zu verletzen.
 
-4
-
-Die Gemeinsame Erkl. wurde im Abk. vom 13. April 2012 (SR 0.672.916.33) eingefügt.
-
-5
-
-0.672.916.331
-
-6
-
-Doppelbesteuerung
+[^1]: AS 2017 201
+[^2]: [AS 2013 97, 2015 4291]
+[^3]: AS 2016 5071
+[^4]: SR 0.641.926.81
