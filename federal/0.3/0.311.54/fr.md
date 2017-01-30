@@ -4,8 +4,8 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Convention des Nations Unies du 15 novembre 2000 contre la criminalité transnationale organisée"
 lang: "fr"
-version: "2015-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20150223/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20150223-fr-pdf-a.pdf"
+version: "2017-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20170131/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20170131-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,11 +20,11 @@ Approuvée par l’Assemblée fédérale le 23 juin 20061
 Instrument de ratification suisse déposé le 27 octobre 2006
 Entrée en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 23
+(Etat le 31
 
 Art. 1
 
-février 2015)
+janvier 2017)
 
 Objet
 
@@ -127,9 +127,6 @@ les infractions graves telles que définies à l’art. 2 de la présente Conven
 lorsque ces infractions sont de nature transnationale et qu’un groupe criminel organisé y est impliqué.
 2. Aux fins du par. 1 du présent article, une infraction est de nature transnationale
 si:
-
-2
-
 a)
 
 elle est commise dans plus d’un Etat;
@@ -149,16 +146,18 @@ d)
 elle est commise dans un Etat mais a des effets substantiels dans un autre
 Etat.
 
-Criminalité transnationale organisée. Conv. des Nations Unies
-
 Art. 4
-
-0.311.54
 
 Protection de la souveraineté
 
 1. Les Etats parties exécutent leurs obligations au titre de la présente Convention
 d’une manière compatible avec les principes de l’égalité souveraine et de l’intégrité
+2
+
+Criminalité transnationale organisée. Conv. des Nations Unies
+
+0.311.54
+
 territoriale des Etats et avec celui de la non-intervention dans les affaires intérieures
 d’autres Etats.
 2. Aucune disposition de la présente Convention n’habilite un Etat partie à exercer
@@ -641,6 +640,8 @@ incluse dans tout traité d’extradition en vigueur entre les Etats parties en 
 qu’infraction dont l’auteur peut être extradé. Les Etats parties s’engagent à inclure
 ces infractions en tant qu’infractions dont l’auteur peut être extradé dans tout traité
 d’extradition qu’ils concluront entre eux.
+4. Si un Etat partie qui subordonne l’extradition à l’existence d’un traité reçoit une
+demande d’extradition d’un Etat partie avec lequel il n’a pas conclu pareil traité, il
 
 11
 
@@ -648,8 +649,6 @@ d’extradition qu’ils concluront entre eux.
 
 Répression de certains délits
 
-4. Si un Etat partie qui subordonne l’extradition à l’existence d’un traité reçoit une
-demande d’extradition d’un Etat partie avec lequel il n’a pas conclu pareil traité, il
 peut considérer la présente Convention comme la base légale de l’extradition pour
 les infractions auxquelles le présent article s’applique.
 5. Les Etats parties qui subordonnent l’extradition à l’existence d’un traité:
@@ -688,13 +687,14 @@ remettre de toute autre manière l’un de ses ressortissants que si cette perso
 ensuite renvoyée dans cet Etat partie pour purger la peine prononcée à l’issue du
 procès ou de la procédure à l’origine de la demande d’extradition ou de remise, et
 lorsque cet Etat partie et l’Etat partie requérant s’accordent sur cette option et
+d’autres conditions qu’ils peuvent juger appropriées, cette extradition ou remise
+
 12
 
 Criminalité transnationale organisée. Conv. des Nations Unies
 
 0.311.54
 
-d’autres conditions qu’ils peuvent juger appropriées, cette extradition ou remise
 conditionnelle est suffisante aux fins de l’exécution de l’obligation énoncée au
 par. 10 du présent article.
 12. Si l’extradition, demandée aux fins d’exécution d’une peine, est refusée parce
@@ -734,15 +734,14 @@ possible lors des enquêtes, poursuites et procédures judiciaires concernant le
 réciproquement une entraide similaire lorsque l’Etat partie requérant a des motifs
 raisonnables de soupçonner que l’infraction visée à l’al. a ou b du par. 1 de l’art. 3
 est de nature transnationale, y compris quand les victimes, les témoins, le produit,
-
+les instruments ou les éléments de preuve de ces infractions se trouvent dans l’Etat
+partie requis et qu’un groupe criminel organisé y est impliqué.
 13
 
 0.311.54
 
 Répression de certains délits
 
-les instruments ou les éléments de preuve de ces infractions se trouvent dans l’Etat
-partie requis et qu’un groupe criminel organisé y est impliqué.
 2. L’entraide judiciaire la plus large possible est accordée, autant que les lois, traités, accords et arrangements pertinents de l’Etat partie requis le permettent, lors des
 enquêtes, poursuites et procédures judiciaires concernant des infractions dont une
 personne morale peut être tenue responsable dans l’Etat partie requérant, conformément à l’art. 10 de la présente Convention.
@@ -804,16 +803,15 @@ l’Etat partie qui les communique avant la révélation et, s’il lui en est f
 consulte ce dernier. Si, dans un cas exceptionnel, une notification préalable n’est pas
 possible, l’Etat partie qui reçoit les informations informe sans retard de la révélation
 l’Etat partie qui les communique.
-
+6. Les dispositions du présent article n’affectent en rien les obligations découlant de
+tout autre traité bilatéral ou multilatéral régissant ou devant régir, entièrement ou
+partiellement, l’entraide judiciaire.
 14
 
 Criminalité transnationale organisée. Conv. des Nations Unies
 
 0.311.54
 
-6. Les dispositions du présent article n’affectent en rien les obligations découlant de
-tout autre traité bilatéral ou multilatéral régissant ou devant régir, entièrement ou
-partiellement, l’entraide judiciaire.
 7. Les par. 9 à 29 du présent article sont applicables aux demandes faites conformément au présent article si les Etats parties en question ne sont pas liés par un traité
 d’entraide judiciaire. Si lesdits Etats parties sont liés par un tel traité, les dispositions
 correspondantes de ce traité sont applicables, à moins que les Etats parties ne conviennent d’appliquer à leur place les dispositions des par. 9 à 29 du présent article.
@@ -866,14 +864,15 @@ purger dans l’Etat partie à partir duquel il a été transféré.
 
 12. A moins que l’Etat partie à partir duquel une personne doit être transférée en
 vertu des par. 10 et 11 du présent article ne donne son accord, ladite personne, quelle
+que soit sa nationalité, ne sera pas poursuivie, détenue, punie ou soumise à d’autres
+restrictions à sa liberté de mouvement sur le territoire de l’Etat partie vers lequel elle
+
 15
 
 0.311.54
 
 Répression de certains délits
 
-que soit sa nationalité, ne sera pas poursuivie, détenue, punie ou soumise à d’autres
-restrictions à sa liberté de mouvement sur le territoire de l’Etat partie vers lequel elle
 est transférée à raison d’actes, d’omissions ou de condamnations antérieurs à son
 départ du territoire de l’Etat partie à partir duquel elle a été transférée.
 13. Chaque Etat partie désigne une autorité centrale qui a la responsabilité et le
@@ -1130,9 +1129,6 @@ d’intimidation aux témoins qui, dans le cadre de procédures pénales, font u
 à leurs parents et à d’autres personnes qui leur sont proches.
 2. Les mesures envisagées au par. 1 du présent article peuvent consister notamment,
 sans préjudice des droits du défendeur, y compris du droit à une procédure régulière:
-
-20
-
 a)
 
 à établir, pour la protection physique de ces personnes, des procédures visant
@@ -1147,13 +1143,15 @@ manière qui garantisse leur sécurité, notamment à les autoriser à déposer 
 recourant à des techniques de communication telles que les liaisons vidéo ou
 à d’autres moyens adéquats.
 
+3. Les Etats parties envisagent de conclure des arrangements avec d’autres Etats en
+vue de fournir un nouveau domicile aux personnes mentionnées au par. 1 du présent
+article.
+20
+
 Criminalité transnationale organisée. Conv. des Nations Unies
 
 0.311.54
 
-3. Les Etats parties envisagent de conclure des arrangements avec d’autres Etats en
-vue de fournir un nouveau domicile aux personnes mentionnées au par. 1 du présent
-article.
 4. Les dispositions du présent article s’appliquent également aux victimes lorsqu’elles sont témoins.
 Art. 25
 
@@ -1195,16 +1193,15 @@ d’alléger la peine dont est passible un prévenu qui coopère de manière sub
 à l’enquête ou aux poursuites relatives à une infraction visée par la présente Convention.
 3. Chaque Etat partie envisage de prévoir la possibilité, conformément aux principes fondamentaux de son droit interne, d’accorder l’immunité de poursuites à une
 personne qui coopère de manière substantielle à l’enquête ou aux poursuites relatives à une infraction visée par la présente Convention.
-
+4. La protection de ces personnes est assurée comme le prévoit l’art. 24 de la présente Convention.
+5. Lorsqu’une personne qui est visée au par. 1 du présent article et se trouve dans un
+Etat partie peut apporter une coopération substantielle aux autorités compétentes
 21
 
 0.311.54
 
 Répression de certains délits
 
-4. La protection de ces personnes est assurée comme le prévoit l’art. 24 de la présente Convention.
-5. Lorsqu’une personne qui est visée au par. 1 du présent article et se trouve dans un
-Etat partie peut apporter une coopération substantielle aux autorités compétentes
 d’un autre Etat partie, les Etats parties concernés peuvent envisager de conclure des
 accords ou arrangements, conformément à leur droit interne, concernant l’éventuel
 octroi par l’autre Etat partie du traitement décrit aux par. 2 et 3 du présent article.
@@ -1215,9 +1212,6 @@ Coopération entre les services de détection et de répression
 1. Les Etats parties coopèrent étroitement, conformément à leurs systèmes juridiques et administratifs respectifs, en vue de renforcer l’efficacité de la détection et
 de la répression des infractions visées par la présente Convention. En particulier,
 chaque Etat partie adopte des mesures efficaces pour:
-
-22
-
 a)
 
 renforcer ou, si nécessaire, établir des voies de communication entre ses
@@ -1260,15 +1254,17 @@ f)
 échanger des informations et coordonner les mesures administratives et
 autres prises, comme il convient, pour détecter au plus tôt les infractions visées par la présente Convention.
 
-Criminalité transnationale organisée. Conv. des Nations Unies
-
-0.311.54
-
 2. Afin de donner effet à la présente Convention, les Etats parties envisagent de
 conclure des accords ou des arrangements bilatéraux ou multilatéraux prévoyant une
 coopération directe entre leurs services de détection et de répression et, lorsque de
 tels accords ou arrangements existent déjà, de les modifier. En l’absence de tels
 accords ou arrangements entre les Etats parties concernés, ces derniers peuvent se
+22
+
+Criminalité transnationale organisée. Conv. des Nations Unies
+
+0.311.54
+
 baser sur la présente Convention pour instaurer une coopération en matière de détection et de répression concernant les infractions visées par la présente Convention.
 Chaque fois que cela est approprié, les Etats parties utilisent pleinement les accords
 ou arrangements, y compris les organisations internationales ou régionales, pour
@@ -1278,8 +1274,8 @@ faire face à la criminalité transnationale organisée perpétrée au moyen de 
 modernes.
 Art. 28
 
-Collecte, échange et analyse d’informations sur la nature de
-la criminalité organisée
+Collecte, échange et analyse d’informations sur la nature de la
+criminalité organisée
 
 1. Chaque Etat partie envisage d’analyser, en consultation avec les milieux scientifiques et universitaires, les tendances de la criminalité organisée sur son territoire,
 les circonstances dans lesquelles elle opère, ainsi que les groupes professionnels et
@@ -1313,12 +1309,6 @@ b)
 itinéraires empruntés et techniques employées par les personnes soupçonnées d’implication dans des infractions visées par la présente Convention, y
 compris dans les Etats de transit, et mesures de lutte appropriées;
 
-23
-
-0.311.54
-
-Répression de certains délits
-
 c)
 
 surveillance du mouvement des produits de contrebande;
@@ -1327,9 +1317,15 @@ d)
 
 détection et surveillance du mouvement du produit du crime, des biens, des
 matériels ou des autres instruments, et méthodes de transfert, de dissimulation ou de déguisement de ce produit, de ces biens, de ces matériels ou de
+
+23
+
+0.311.54
+
+Répression de certains délits
+
 ces autres instruments, ainsi que les méthodes de lutte contre le blanchiment
 d’argent et contre d’autres infractions financières;
-
 e)
 
 rassemblement des éléments de preuve;
@@ -1382,10 +1378,6 @@ internationales:
 
 24
 
-Criminalité transnationale organisée. Conv. des Nations Unies
-
-0.311.54
-
 a)
 
 pour développer leur coopération à différents niveaux avec les pays en développement, en vue de renforcer la capacité de ces derniers à prévenir et
@@ -1393,8 +1385,13 @@ combattre la criminalité transnationale organisée;
 
 b)
 
-pour accroître l’assistance financière et matérielle à fournir aux pays en développement afin d’appuyer les efforts qu’ils déploient pour lutter efficacement contre la criminalité transnationale organisée et de les aider à appliquer la présente Convention avec succès;
+pour accroître l’assistance financière et matérielle à fournir aux pays en développement afin d’appuyer les efforts qu’ils déploient pour lutter effi-
 
+Criminalité transnationale organisée. Conv. des Nations Unies
+
+0.311.54
+
+cacement contre la criminalité transnationale organisée et de les aider à appliquer la présente Convention avec succès;
 c)
 
 pour fournir une assistance technique aux pays en développement et aux
@@ -1432,18 +1429,18 @@ a)
 
 le renforcement de la coopération entre les services de détection et de répression ou les magistrats du parquet et entités privées concernées, notamment dans l’industrie;
 
-25
-
-0.311.54
-
-Répression de certains délits
-
 b)
 
 la promotion de l’élaboration de normes et procédures visant à préserver
 l’intégrité des entités publiques et des entités privées concernées, ainsi que
 de codes de déontologie pour les professions concernées, notamment celles
 de juriste, de notaire, de conseiller fiscal et de comptable;
+
+25
+
+0.311.54
+
+Répression de certains délits
 
 c)
 
@@ -1485,19 +1482,18 @@ transnationale organisée.
 au point les mesures visées dans le présent article. A ce titre, ils participent à des
 projets internationaux visant à prévenir la criminalité transnationale organisée, par
 exemple en agissant sur les facteurs qui rendent les groupes socialement marginalisés vulnérables à l’action de cette criminalité.
-
-26
-
-Criminalité transnationale organisée. Conv. des Nations Unies
-
 Art. 32
-
-0.311.54
 
 Conférence des parties à la Convention
 
 1. Une Conférence des parties à la Convention est instituée pour améliorer la capacité des Etats parties à combattre la criminalité transnationale organisée et pour
 promouvoir et examiner l’application de la présente Convention.
+26
+
+Criminalité transnationale organisée. Conv. des Nations Unies
+
+0.311.54
+
 2. Le Secrétaire général de l’Organisation des Nations Unies convoquera la Conférence des parties au plus tard un an après l’entrée en vigueur de la présente Convention. La Conférence des parties adoptera un règlement intérieur et des règles
 régissant les activités énoncées aux par. 3 et 4 du présent article (y compris des
 règles relatives au financement des dépenses encourues au titre de ces activités).
@@ -1546,12 +1542,6 @@ a)
 aide la Conférence des parties à réaliser les activités énoncées à l’art. 32 de
 la présente Convention, prend des dispositions et fournit les services nécessaires pour les sessions de la Conférence des parties;
 
-27
-
-0.311.54
-
-Répression de certains délits
-
 b)
 
 aide les Etats parties, sur leur demande, à fournir des informations à la Conférence des parties comme le prévoit le par. 5 de l’art. 32 de la présente
@@ -1561,7 +1551,12 @@ c)
 
 assure la coordination nécessaire avec le secrétariat des organisations régionales et internationales compétentes.
 
+27
+
+0.311.54
 Art. 34
+
+Répression de certains délits
 
 Application de la Convention
 
@@ -1594,14 +1589,7 @@ ayant émis une telle réserve.
 4. Tout Etat partie qui a émis une réserve en vertu du par. 3 du présent article peut
 la retirer à tout moment en adressant une notification au Secrétaire général de
 l’Organisation des Nations Unies.
-
-28
-
-Criminalité transnationale organisée. Conv. des Nations Unies
-
 Art. 36
-
-0.311.54
 
 Signature, ratification, acceptation, approbation et adhésion
 
@@ -1614,6 +1602,12 @@ d’une telle organisation ait signé la présente Convention conformément au p
 présent article.
 3. La présente Convention est soumise à ratification, acceptation ou approbation.
 Les instruments de ratification, d’acceptation ou d’approbation seront déposés
+28
+
+Criminalité transnationale organisée. Conv. des Nations Unies
+
+0.311.54
+
 auprès du Secrétaire général de l’Organisation des Nations Unies. Une organisation
 régionale d’intégration économique peut déposer ses instruments de ratification,
 d’acceptation ou d’approbation si au moins un de ses Etats membres l’a fait. Dans
@@ -1622,9 +1616,8 @@ déclare l’étendue de sa compétence concernant les questions régies par la 
 Convention. Elle informe également le dépositaire de toute modification pertinente
 de l’étendue de sa compétence.
 4. La présente Convention est ouverte à l’adhésion de tout Etat ou de toute organisation régionale d’intégration économique dont au moins un Etat membre est partie
-à la présente Convention. Les instruments d’adhésion sont déposés auprès du
-Secrétaire général de l’Organisation des Nations Unies. Au moment de son adhésion, une organisation régionale d’intégration économique déclare l’étendue de sa
-compétence concernant les questions régies par la présente Convention. Elle informe
+à la présente Convention. Les instruments d’adhésion sont déposés auprès du Secrétaire général de l’Organisation des Nations Unies. Au moment de son adhésion,
+une organisation régionale d’intégration économique déclare l’étendue de sa compétence concernant les questions régies par la présente Convention. Elle informe
 également le dépositaire de toute modification pertinente de l’étendue de sa compétence.
 Art. 37
 
@@ -1644,12 +1637,6 @@ Entrée en vigueur
 date de dépôt du quarantième instrument de ratification, d’acceptation, d’approbation ou d’adhésion. Aux fins du présent paragraphe, aucun des instruments déposés par une organisation régionale d’intégration économique n’est considéré comme
 un instrument venant s’ajouter aux instruments déjà déposés par les Etats membres
 de cette organisation.
-29
-
-0.311.54
-
-Répression de certains délits
-
 2. Pour chaque Etat ou organisation régionale d’intégration économique qui ratifiera, acceptera ou approuvera la présente Convention ou y adhérera après le dépôt
 du quarantième instrument pertinent, la présente Convention entrera en vigueur le
 trentième jour suivant la date de dépôt de l’instrument pertinent par ledit Etat ou
@@ -1661,6 +1648,12 @@ Amendement
 1. A l’expiration d’un délai de cinq ans à compter de l’entrée en vigueur de la
 présente Convention, un Etat partie peut proposer un amendement et en déposer le
 texte auprès du Secrétaire général de l’Organisation des Nations Unies. Ce dernier
+29
+
+0.311.54
+
+Répression de certains délits
+
 communique alors la proposition d’amendement aux Etats parties et à la Conférence
 des parties à la Convention en vue de l’examen de la proposition et de l’adoption
 d’une décision. La Conférence des parties n’épargne aucun effort pour parvenir à un
@@ -1692,14 +1685,7 @@ général.
 présente Convention lorsque tous ses Etats membres l’ont dénoncée.
 3. La dénonciation de la présente Convention conformément au par. 1 du présent
 article entraîne la dénonciation de tout protocole y relatif.
-
-30
-
-Criminalité transnationale organisée. Conv. des Nations Unies
-
 Art. 41
-
-0.311.54
 
 Dépositaire et langues
 
@@ -1708,6 +1694,13 @@ présente Convention.
 2. L’original de la présente Convention, dont les textes anglais, arabe, chinois,
 espagnol, français et russe font également foi, sera déposé auprès du Secrétaire
 général de l’Organisation des Nations Unies.
+
+30
+
+Criminalité transnationale organisée. Conv. des Nations Unies
+
+0.311.54
+
 En foi de quoi, les plénipotentiaires soussignés, à ce dûment autorisés par leurs
 gouvernements respectifs, ont signé la présente Convention.
 (Suivent les signatures)
@@ -1718,7 +1711,7 @@ gouvernements respectifs, ont signé la présente Convention.
 
 Répression de certains délits
 
-Champ d’application le 23 février 20152
+Champ d’application le 31 janvier 20172
 Etats parties
 
 Ratification
@@ -1923,7 +1916,7 @@ Entrée en vigueur
 2006
 
 RO 2006 5861, 2007 3751 5193, 2008 4057, 2010 1525, 2011 3309, 2012 1495 5605,
-2013 1587, 2014 3193, 2015 753.
+2013 1587, 2014 3193, 2015 753, 2017 503.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1941,6 +1934,8 @@ Chypre
 Colombie*
 Comores
 Congo (Kinshasa)
+Corée (Nord)*
+Corée (Sud)
 Costa Rica
 Côte d’Ivoire
 Croatie
@@ -1977,14 +1972,14 @@ Iles Cook
 Iles Marshall
 Inde*
 Indonésie*
-Iraq
-Irlande
 
 23 septembre
 22 avril
 4 août
 25 septembre
 28 octobre
+17 juin
+5 novembre
 24 juillet
 25 octobre
 24 janvier
@@ -2021,8 +2016,6 @@ Irlande
 5 novembre
 5 mai
 20 avril
-17 mars
-17 juin
 
 0.311.54
 
@@ -2033,6 +2026,8 @@ Entrée en vigueur
 2004
 2003 A
 2005 A
+2016 A
+2015
 2003
 2012
 2003
@@ -2069,14 +2064,14 @@ Entrée en vigueur
 2010 A
 2011
 2009
-2008 A
-2010
 
 23 octobre
 29 septembre
 3 septembre
 25 octobre
 27 novembre
+17 juillet
+5 décembre
 29 septembre
 24 novembre
 29 septembre
@@ -2113,14 +2108,14 @@ Entrée en vigueur
 5 décembre
 4 juin
 20 mai
-16 avril
-17 juillet
 
 2003
 2003
 2004
 2003
 2005
+2016
+2015
 2003
 2012
 2003
@@ -2157,8 +2152,6 @@ Entrée en vigueur
 2010
 2011
 2009
-2008
-2010
 
 33
 
@@ -2173,6 +2166,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Iraq
+Irlande
 Islande
 Israël*
 Italie
@@ -2214,9 +2209,9 @@ Namibie
 Nauru
 Népal*
 Nicaragua
-Niger
-Nigéria
 
+17 mars
+17 juin
 13 mai
 27 décembre
 2 août
@@ -2258,13 +2253,13 @@ Nigéria
 12 juillet
 23 décembre
 9 septembre
-30 septembre
-28 juin
 
 34
 
 Entrée en vigueur
 
+2008 A
+2010
 2010
 2006
 2006
@@ -2306,9 +2301,9 @@ Entrée en vigueur
 2012
 2011
 2002
-2004
-2001
 
+16 avril
+17 juillet
 12 juin
 26 janvier
 1er septembre
@@ -2350,9 +2345,9 @@ Entrée en vigueur
 11 août
 22 janvier
 29 septembre
-30 octobre
-29 septembre
 
+2008
+2010
 2010
 2007
 2006
@@ -2394,8 +2389,6 @@ Entrée en vigueur
 2012
 2012
 2003
-2004
-2003
 
 Criminalité transnationale organisée. Conv. des Nations Unies
 
@@ -2410,6 +2403,8 @@ succession (S)
 
 Entrée en vigueur
 
+Niger
+Nigéria
 Nioué
 Norvège
 Nouvelle-Zélandeb
@@ -2436,12 +2431,14 @@ République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
+Anguilla
 Bermudes
 Gibraltar
 Guernesey
-Iles Falkland
 Ile de Man
+Iles Falkland
 Iles Cayman
+Iles Turques et Caïques
 Iles Vierges britanniques
 Jersey
 Russie*
@@ -2449,11 +2446,9 @@ Rwanda
 Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Siège*
-Saint-Vincent-et-les Grenadines
-Sainte-Lucie
-Samoa
-Sao Tomé-et-Principe
 
+30 septembre
+28 juin
 16 juillet
 23 septembre
 19 juillet
@@ -2468,6 +2463,8 @@ Sao Tomé-et-Principe
 18 janvier
 9 septembre
 
+2004
+2001
 2012 A
 2003
 2002
@@ -2482,6 +2479,8 @@ Sao Tomé-et-Principe
 2007
 2010
 
+30 octobre
+29 septembre
 15 août
 23 octobre
 29 septembre
@@ -2496,6 +2495,8 @@ Sao Tomé-et-Principe
 18 janvier
 9 septembre
 
+2004
+2003
 2012
 2003
 2003
@@ -2522,12 +2523,14 @@ Sao Tomé-et-Principe
 24 septembre
 4 décembre
 9 février
+31 juillet
 5 août
 27 novembre
 17 décembre
-11 janvier
 1er juin
+11 janvier
 17 mai
+31 juillet
 17 mai
 17 décembre
 26 mai
@@ -2535,10 +2538,6 @@ Sao Tomé-et-Principe
 21 mai
 20 juillet
 25 janvier
-29 octobre
-16 juillet
-17 décembre
-12 avril
 
 2010
 2010
@@ -2552,12 +2551,14 @@ Sao Tomé-et-Principe
 2013
 2002
 2006
+2015
 2014
 2007
 2014
+2012
 2007
 2012
-2012
+2015
 2012
 2014
 2004
@@ -2565,10 +2566,6 @@ Sao Tomé-et-Principe
 2004
 2010
 2012 A
-2010
-2013
-2014 A
-2006 A
 
 9 septembre
 9 septembre
@@ -2582,12 +2579,14 @@ Sao Tomé-et-Principe
 24 octobre
 29 septembre
 11 mars
+31 juillet
 5 août
 27 novembre
 17 décembre
-11 janvier
 1er juillet
+11 janvier
 16 juin
+31 juillet
 16 juin
 17 décembre
 25 juin
@@ -2595,10 +2594,6 @@ Sao Tomé-et-Principe
 20 juin
 19 août
 24 février
-28 novembre
-15 août
-16 janvier
-12 mai
 
 2010
 2010
@@ -2612,12 +2607,14 @@ Sao Tomé-et-Principe
 2013
 2003
 2006
+2015
 2014
 2007
 2014
+2012
 2007
 2012
-2012
+2015
 2012
 2014
 2004
@@ -2625,10 +2622,6 @@ Sao Tomé-et-Principe
 2004
 2010
 2012
-2010
-2013
-2015
-2006
 
 35
 
@@ -2643,6 +2636,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Saint-Vincent-et-les Grenadines
+Sainte-Lucie
+Samoa
+Sao Tomé-et-Principe
 Sénégal
 Serbie
 Seychelles
@@ -2678,6 +2675,10 @@ Yémen*
 Zambie
 Zimbabwe
 
+29 octobre
+16 juillet
+17 décembre
+12 avril
 27 octobre
 6 septembre
 22 avril
@@ -2713,8 +2714,14 @@ Zimbabwe
 24 avril
 12 décembre
 
+36
+
 Entrée en vigueur
 
+2010
+2013
+2014 A
+2006 A
 2003
 2001
 2003
@@ -2750,6 +2757,10 @@ Entrée en vigueur
 2005 A
 2007
 
+28 novembre
+15 août
+16 janvier
+12 mai
 26 novembre
 29 septembre
 29 septembre
@@ -2785,6 +2796,10 @@ Entrée en vigueur
 24 mai
 11 janvier
 
+2010
+2013
+2015
+2006
 2003
 2003
 2003
@@ -2820,26 +2835,9 @@ Entrée en vigueur
 2005
 2008
 
-* Réserves et déclarations.
-Réserves et déclarations (la * du champ d’application ci-dessus ne comprend pas les
-notifications des Etats parties concernant les autorités centrales, selon l’art. 18, par. 13 ainsi
-que les notifications aux art. 5, par. 3, art. 16, par. 5a et 5b, art. 18, par. 14, et art. 31, par.
-6).
-Les réserves, déclarations et les notifications des Etats parties aux articles mentionnées
-cidessus ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en
-français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-
-36
-
 Criminalité transnationale organisée. Conv. des Nations Unies
 
 Etats parties
-
-a
-b
-c
 
 Ratification
 Adhésion (A)
@@ -2850,9 +2848,17 @@ succession (S)
 
 Entrée en vigueur
 
-La convention ne s’applique pas au Groenland et aux Iles Féroé.
-La convention ne s’applique pas à Tokélaou.
-Pour le Royaume en Europe.
+* Réserves et déclarations.
+Réserves et déclarations (la * du champ d’application ci-dessus ne comprend pas les notifications des Etats parties concernant les autorités centrales, selon l’art. 18, par. 13 ainsi que
+les notifications aux art. 5, par. 3, art. 16, par. 5a et 5b, art. 18, par. 14, et art. 31, par. 6).
+Les réserves, déclarations et les notifications des Etats parties aux articles mentionnées
+ci-dessus ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en
+français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+a La convention ne s’applique pas au Groenland et aux Iles Féroé.
+b La convention ne s’applique pas à Tokélaou.
+c Pour le Royaume en Europe.
 
 Notification en vertu de l’art 18
 Suisse
