@@ -4,8 +4,8 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Convenzione delle Nazioni Unite del 15 novembre 2000 contro la criminalità organizzata transnazionale"
 lang: "it"
-version: "2015-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20150223/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20150223-it-pdf-a.pdf"
+version: "2017-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20170131/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20170131-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 23 giugno 20062
 Ratificata con strumenti depositati dalla Svizzera il 27 ottobre 2006
 Entrata in vigore per la Svizzera il 26 novembre 2006
 
-(Stato 23 febbraio 2015)
+(Stato 31 gennaio 2017)
 
 Art. 1
 
@@ -1690,7 +1690,7 @@ rispettivi Governi, hanno sottoscritto la presente Convenzione.
 
 Criminalità organizzata transnazionale. Conv. delle Nazioni Unite
 
-Campo d’applicazione il 23 febbraio 20153
+Campo d’applicazione il 31 gennaio 20173
 Stati partecipanti
 
 Ratifica
@@ -1873,7 +1873,7 @@ Entrata in vigore
 2013
 
 RU 2006 5861, 2007 3751 5193, 2008 4057, 2010 1525, 2011 3309, 2012 1495 5605,
-2013 1587, 2014 3193 e 2015 753.
+2013 1587, 2014 3193, 2015 753 e 2017 503.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1900,11 +1900,14 @@ Colombia*
 Comore
 Congo (Kinshasa)
 Cook, Isole
+Corea del Nord*
+Corea del Sud
 Costa d’Avorio
 Costa Rica
 Croazia
 Cuba*
-Danimarcaa
+Danimarca a
+Dominica
 Dominicana, Repubblica
 Ecuador*
 Egitto
@@ -1926,7 +1929,6 @@ Gibuti
 Giordania
 Grecia*
 Grenada
-Dominica
 Guatemala
 Guinea
 Guinea equatoriale
@@ -1942,11 +1944,14 @@ Guinea-Bissau
 25 settembre
 28 ottobre
 4 marzo
+17 giugno
+5 novembre
 25 ottobre
 24 luglio
 24 gennaio
 9 febbraio
 30 settembre
+17 maggio
 26 ottobre
 17 settembre
 5 marzo
@@ -1968,7 +1973,6 @@ Guinea-Bissau
 22 maggio
 11 gennaio
 21 maggio
-17 maggio
 25 settembre
 9 novembre
 7 febbraio
@@ -1988,11 +1992,14 @@ Entrata in vigore
 2003 A
 2005 A
 2004 A
+2016 A
+2015
 2012
 2003
 2003
 2007
 2003
+2013 A
 2006
 2002
 2004
@@ -2014,7 +2021,6 @@ Entrata in vigore
 2009
 2011
 2004 A
-2013 A
 2003
 2004 A
 2003
@@ -2030,11 +2036,14 @@ Entrata in vigore
 25 ottobre
 27 novembre
 3 aprile
+17 luglio
+5 dicembre
 24 novembre
 29 settembre
 29 settembre
 11 marzo
 30 ottobre
+16 giugno
 25 novembre
 29 settembre
 4 aprile
@@ -2056,7 +2065,6 @@ Entrata in vigore
 21 giugno
 10 febbraio
 20 giugno
-16 giugno
 25 ottobre
 9 dicembre
 29 settembre
@@ -2072,11 +2080,14 @@ Entrata in vigore
 2003
 2005
 2004
+2016
+2015
 2012
 2003
 2003
 2007
 2003
+2013
 2006
 2003
 2004
@@ -2098,7 +2109,6 @@ Entrata in vigore
 2009
 2011
 2004
-2013
 2003
 2004
 2003
@@ -2337,9 +2347,9 @@ Niger
 Nigeria
 Niue
 Norvegia
-Nuova Zelandab
+Nuova Zelanda b
 Oman
-Paesi Bassic
+Paesi Bassi c
 Aruba
 Curaçao
 Parte caraibica (Bonaire,
@@ -2354,6 +2364,7 @@ Polonia
 Portogallo
 Qatar*
 Regno Unito
+Anguilla
 Bermuda
 Cayman, Isole
 Falkland, Isole
@@ -2361,6 +2372,7 @@ Gibilterra
 Guernesey
 Jersey
 Man, Isola di
+Turks e Caicos, Isole
 Vergini Britanniche, Isole
 Rep. Centrafricana
 Romania
@@ -2444,6 +2456,7 @@ Saint Vincent e Grenadine
 10 maggio
 10 marzo
 9 febbraio
+31 luglio
 5 agosto
 17 maggio
 11 gennaio
@@ -2451,6 +2464,7 @@ Saint Vincent e Grenadine
 17 dicembre
 17 dicembre
 1° giugno
+31 luglio
 17 maggio
 14 settembre
 4 dicembre
@@ -2470,6 +2484,7 @@ Saint Vincent e Grenadine
 2004
 2008 A
 2006
+2015
 2014
 2012
 2007
@@ -2477,6 +2492,7 @@ Saint Vincent e Grenadine
 2014
 2014
 2012
+2015
 2012
 2004 A
 2002
@@ -2496,6 +2512,7 @@ Saint Vincent e Grenadine
 9 giugno
 9 aprile
 11 marzo
+31 luglio
 5 agosto
 16 giugno
 11 gennaio
@@ -2503,6 +2520,7 @@ Saint Vincent e Grenadine
 17 dicembre
 17 dicembre
 1° luglio
+31 luglio
 16 giugno
 14 ottobre
 29 settembre
@@ -2522,6 +2540,7 @@ Saint Vincent e Grenadine
 2004
 2008
 2006
+2015
 2014
 2012
 2007
@@ -2529,6 +2548,7 @@ Saint Vincent e Grenadine
 2014
 2014
 2012
+2015
 2012
 2004
 2003
@@ -2785,12 +2805,6 @@ Zimbabwe
 24 aprile
 12 dicembre
 
-*
-
-a
-b
-c
-
 Entrata in vigore
 
 2010
@@ -2805,18 +2819,19 @@ Entrata in vigore
 2005
 2008
 
-Riserve e dichiarazioni.
+* Riserve e dichiarazioni.
 Riserve e dichiarazioni (nel campo d’applicazione qui sopra le notifiche degli Stati Parte
 trasmesse attraverso le autorità centrali conformemente all’art. 18 par. 13 nonché le
 notifiche conformemente agli art. 5 par. 3, 16 par. 5a e 5b, 18 par. 14 e art. 31 par. 6 non
 sono contrassegnate con *).
 Le riserve, le dichiarazioni e le notifiche degli Stati parte ai citati articoli non sono
-pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può
-essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-La Conv. non vale per la Groenlandia né per le Isole Faeröer.
-La Conv. non vale per il Tokelau.
-Per il Regno in Europa.
+pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere
+consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/
+oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
+Trattati internazionali, 3003 Berna.
+a La Conv. non vale per la Groenlandia né per le Isole Faeröer.
+b La Conv. non vale per il Tokelau.
+c Per il Regno in Europa.
 
 Notifica secondo l’articolo 18
 Svizzera
