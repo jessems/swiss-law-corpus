@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "822.0.36"
-title: "Verordnung über die provisorischen Tarife 2016 des freiburger spitals"
+title: "Verordnung über die provisorischen Tarife 2017 des freiburger spitals"
 lang: "de"
-version: "2016-03-07"
-source: "https://www.lexfind.ch/tolv/31550/de"
+version: "2017-01-31"
+source: "https://www.lexfind.ch/tolv/31554/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6496"
 format: "pdf"
 ---
 
 822.0.36
 Verordnung
-vom 7. März 2016
+vom 31. Januar 2017
 
-über die provisorischen Tarife 2016 des freiburger spitals
+über die provisorischen Tarife 2017 des freiburger spitals
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz
@@ -32,12 +32,13 @@ März
 die
 
 in Erwägung:
-Die Tarifpartner konnten sich noch nicht auf alle Tarife 2016 einigen; das
-gilt namentlich für die Baserate 2016 für Patientinnen und Patienten, die
-bei den von tarifsuisse AG vertretenen Krankenversicherern versichert sind,
-und für die Tagespauschale für die kardiovaskuläre Rehabilitation für
-Patientinnen und Patienten, die bei den von der Einkaufsgemeinschaft HSK
-(Helsana, Sanitas, KPT) vertretenen Krankenversicherern versichert sind.
+Die Parteien konnten sich nicht auf alle Tarife 2017 einigen, das gilt
+namentlich für die Baserate 2017 für Patientinnen und Patienten, die bei
+den von tarifsuisse AG und CSS Kranken-Versicherung AG vertretenen
+Krankenversicherern versichert sind, und für die Tagespauschale für die
+kardiovaskuläre Rehabilitation für Patientinnen und Patienten, die bei den
+von der Einkaufsgemeinschaft HSK (Helsana, Sanitas, KPT) vertretenen
+Krankenversicherern versichert sind.
 Bis zur Festlegung der definitiven Tarife legt der Staatsrat provisorische
 Tarife fest, damit die Leistungserbringer ihre Leistungen in Rechnung
 stellen können.
@@ -51,18 +52,23 @@ Auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
 Art. 1
-1 Die provisorische Baserate 2016 für akutsomatische Spitalaufenthalte
-beträgt für die von tarifsuisse AG vertretenen Krankenversicherer
-9900 Franken.
-2 Die Tagespauschale 2016 für die kardiovaskuläre Rehabilitation beträgt
-für die von der Einkaufsgemeinschaft HSK (Helsana, Sanitas, KPT)
-vertretenen Krankenversicherer 636 Franken.
+1
+
+Die provisorische Baserate 2017 für akutsomatische Spitalaufenthalte
+beträgt 9850 Franken für die von tarifsuisse AG und CSS KrankenVersicherung AG vertretenen Krankenversicherer.
+
 1
 
 822.0.36
+2 Die Tagespauschale 2017 für die kardiovaskuläre Rehabilitation beträgt
+
+636 Franken für die von der Einkaufsgemeinschaft HSK (Helsana, Sanitas,
+KPT) vertretenen Krankenversicherer.
 Art. 2
-1 Diese Tarife ersetzen die vom Staatsrat mit Verordnung vom 10. März
-2015 festgesetzten provisorischen Tarife der Einrichtung.
+
+1 Diese Tarife ersetzen die provisorischen Tarife der Einrichtung, die vom
+
+Staatsrat mit Verordnung vom 7. März 2016 festgesetzt wurden.
 2 Entspricht der definitive Tarif nicht dem provisorischen, so leisten die
 betroffenen
 Parteien
@@ -72,7 +78,6 @@ Staat
 die
 entsprechenden
 Ausgleichszahlungen.
-
 Art. 3
 Diese Verordnung tritt sofort in Kraft.
 
