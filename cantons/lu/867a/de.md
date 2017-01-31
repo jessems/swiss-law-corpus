@@ -1,33 +1,146 @@
 ---
 jurisdiction: "LU"
 number: "867a"
-title: "Verordnung zum Pflegefinanzierungsgesetz"
+title: "Verordnung zum Betreuungs- und Pflegegesetz"
 lang: "de"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/62404/de"
+version: "2017-02-01"
+source: "https://www.lexfind.ch/tolv/184758/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11795"
 format: "pdf"
 ---
 
 Nr. 867a
 Verordnung
-zum Pflegefinanzierungsgesetz
-(Pflegefinanzierungsverordnung, PFV)
-vom 30. November 2010 (Stand 1. Juni 2014)
+zum Betreuungs- und Pflegegesetz *
+(BPV)
+vom 30. November 2010 (Stand 1. Februar 2017)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 4, 7 Absatz 2, 11 und 13 Absatz 5 des Pflegefinanzierungsgesetzes
-vom 13. September 20101,
+gestützt auf die §§ 1b Absatz 3, 1c Absatz 2, 1d Absatz 1, 2b Absatz 4, 3a Absatz 2, 4, 7
+Absatz 2, 11 und 13 Absatz 5 des Betreuungs- und Pflegegesetzes (BPG) vom 13. September 20101,
 auf Antrag des Gesundheits- und Sozialdepartementes, *
 beschliesst:
 
-1 Rechnungstellung
+1 Zuständigkeiten *
 § 1
+
+Zuständige kantonale Behörde *
+Soweit Gesetz und Verordnung keine anderen Zuständigkeiten vorsehen, ist die Dienststelle Soziales und Gesellschaft zuständige kantonale Behörde. *
+1
+
+2
+
+1
+
+*
+
+…*
+
+SRL Nr. 867 (G 2010 276)
+Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+
+G 2010 308
+
+2
+
+Nr. 867a
+
+1a Bewilligungen und Aufsicht *
+§ 1a *
+
+Bewilligungsvoraussetzungen
+Die Dienststelle Soziales und Gesellschaft erteilt die Bewilligung zur Aufnahme von
+Betagten, von Personen mit Behinderungen oder von Betreuungsbedürftigen, wenn
+a.
+der Betrieb über ein Konzept verfügt, das namentlich über die Trägerschaft, die
+Organisation, die angebotene Betreuung und Pflege, die Finanzierung und die
+Qualitätssicherung Auskunft gibt,
+b.
+der Nachweis einer ausreichenden wirtschaftlichen Grundlage für die Erbringung
+des Angebots erbracht wird,
+c
+der Betrieb über eine Haftpflichtversicherung nach Massgabe der Art und des Umfangs der Risiken, die mit seinem Angebot verbunden sind, verfügt,
+d.
+die Leitung des Betriebs über die nötigen fachlichen Kompetenzen verfügt und
+vertrauenswürdig ist,
+e.
+der Betrieb über das für die Erbringung der Leistungen erforderliche Fachpersonal
+und über zweckmässige, den gesetzlichen Vorschriften entsprechende Einrichtungen und Gebäulichkeiten verfügt,
+f.
+für eine den Bedürfnissen der beherbergten, betreuten und gepflegten Personen
+angemessene Betreuung, Pflege und Ernährung gesorgt und die ärztliche Versorgung gewährleistet ist,
+g.
+das Betreuungsverhältnis in schriftlichen Verträgen geregelt ist, woraus ersichtlich
+ist, welche Leistungen die Einrichtung erbringt und welches Entgelt dafür geschuldet ist.
+2
+Einrichtungen, die mehr als drei Personen aufnehmen, haben eine prozessorientierte
+Qualitätssicherung einzurichten, die Aussagen über die Qualität der Betriebsstruktur, der
+Arbeitsabläufe und der Dienstleistungen ermöglicht.
+1
+
+§ 1b *
+
+Meldepflicht
+Der Bewilligungsinhaber oder die Bewilligungsinhaberin hat der Dienststelle Soziales
+und Gesellschaft bevorstehende wesentliche Änderungen in der Organisation oder an
+den Gebäulichkeiten und Einrichtungen rechtzeitig zu melden. Dies gilt insbesondere für
+eine allfällige Erweiterung, Verlegung oder Einstellung des Betriebs sowie für den
+Wechsel der für die Leitung verantwortlichen Person.
+1
+
+§ 1c *
+
+Aufsicht
+Die Dienststelle Soziales und Gesellschaft besucht mindestens alle vier Jahre diejenigen Privathaushalte, Heime und sonstigen Einrichtungen, die Betagte, Menschen mit
+Behinderungen oder Betreuungsbedürftige aufnehmen. Sie prüft, ob deren Wohlergehen
+gewährleistet ist.
+1
+
+2
+
+Ihr ist jederzeit Einsicht zu geben namentlich in
+a.
+die Personalliste mit Personalien, Funktion und Arbeitspensum sowie Ausbildung,
+
+Nr. 867a
+
+3
+
+b.
+c.
+d.
+
+die Einsatzpläne,
+die Liste der vorhandenen und der belegten Plätze,
+die Liste der beherbergten, betreuten und gepflegten Personen; daraus müssen
+Name, Wohnort vor Eintritt, Eintrittsdatum, Art und Umfang der Pflege oder
+Betreuung und gegebenenfalls der gesetzliche Vertreter oder die gesetzliche Vertreterin und der Versorger oder die Versorgerin ersichtlich sein,
+e.
+die Protokolle über jede angeordnete Massnahme zur Einschränkung der Bewegungsfreiheit; diese enthalten insbesondere den Namen der anordnenden Person,
+den Zweck, die Art und die Dauer der Massnahme,
+f.
+das Konzept betreffend die Anwendung von bewegungseinschränkenden Massnahmen und den Umgang mit urteilsunfähigen Menschen,
+g.
+die Betreuungsverträge und die Taxordnung,
+h.
+die Hausordnung,
+i.
+die Jahresrechnung.
+Die Unterlagen gemäss den Unterabsätzen a–e sind stets nachzuführen.
+3
+
+Heime und sonstige Einrichtungen stellen der Dienststelle Soziales und Gesellschaft
+die von dieser verlangten Qualitätskennzahlen jährlich zu. Die Dienststelle erlässt dazu
+Weisungen.
+
+1b Pflegefinanzierung *
+1b.1 Rechnungsstellung *
+§ 1d *
 
 Grundsätze
 Die Leistungserbringer stellen der anspruchsberechtigten Person eine detaillierte und
 verständliche Rechnung zu. Diese hat alle Angaben zu enthalten, die benötigt werden,
-um die Berechnung der Vergütung der Leistung überprüfen zu können.
+um die Berechnung der Vergütung der Leistung überprüfen zu können
 1
 
 2
@@ -43,24 +156,16 @@ Die Leistungserbringer weisen auf ihren Rechnungen die Kosten der Pflegeleistung
 und jene der übrigen Leistungen getrennt aus.
 1
 
-1
-
-*
-
-SRL Nr. 867 (G 2010 276)
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
-
-G 2010 308
-
-2
-
-Nr. 867a
-
 2
 
 Sie gliedern die Kosten der Pflegeleistungen wie folgt:
 a.
 Beitrag des Krankenversicherers,
+
+4
+
+Nr. 867a
+
 b.
 Beitrag der anspruchsberechtigten Person,
 c.
@@ -75,15 +180,15 @@ Artikel 7a Absatz 3 KLV.
 Die Wohnsitzgemeinden können mit den Leistungserbringern, insbesondere für Sammelrechnungen, eine abweichende Gliederung und Aufschlüsselung der Rechnung vereinbaren. Die Leistungserbringer haben der Wohnsitzgemeinde auf deren Verlangen jederzeit eine Rechnung gemäss den Absätzen 1 bis 3 zuzustellen.
 5
 
-Kosten für medizinische, therapeutische oder psychosoziale Betreuung oder Behandlung und für Pension, die zusätzlich zu den Pflegeleistungen anfallen, sind der anspruchsberechtigten Person oder dem Versicherer separat in Rechnung zu stellen.
+…*
 
 § 3
 
 Auszahlungen
 Die Wohnsitzgemeinde entrichtet den Restfinanzierungsbeitrag für die ambulante
 Krankenpflege oder für die Krankenpflege im Pflegeheim der anspruchsberechtigten
-Person. Sofern die Leistungserbringer der Wohnsitzgemeinde für den Restfinanzierungsbeitrag gemäss § 1 Absatz 2 direkt Rechnung stellen, erfolgt die Auszahlung direkt an
-die Leistungserbringer.
+Person. Sofern die Leistungserbringer der Wohnsitzgemeinde für den Restfinanzierungsbeitrag gemäss § 1d Absatz 2 direkt Rechnung stellen, erfolgt die Auszahlung direkt an
+die Leistungserbringer. *
 1
 
 2
@@ -94,62 +199,90 @@ Die Wohnsitzgemeinde entrichtet ihren Beitrag an die Kosten der Akut- und Überg
 Die Auszahlung der Beiträge durch die Gemeinden erfolgt monatlich und in der Regel
 innert 30 Tagen seit Rechnungstellung.
 
+1b.2 Kostenrechnung und Leistungsstatistik *
+§ 3a *
+
+Anforderungen
+Die Leistungserbringer der ambulanten Krankenpflege führen eine Leistungsstatistik
+sowie eine Kostenrechnung, welche die Kostenarten, die Kostenstellen und die Kostenträger umfasst. Für die Kostenrechnung ist das Finanzmanual 2011 des "Spitex Verbandes Schweiz" massgebend.
+1
+
 2
 
 SR 832.112.31. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
 Nr. 867a
 
+5
+
+2
+
+Die Leistungserbringer der Krankenpflege im Pflegeheim sowie die Tages- und Nachtstrukturen führen eine Leistungsstatistik sowie eine Kostenrechnung, welche die
+Kostenarten, die Kostenstellen und die Kostenträger umfasst. Für die Kostenrechnung
+sind die Handbücher «Kostenrechnung und Leistungsstatistik für Alters- und Pflegeheime 2011» sowie «Anlagebuchhaltung für Alters- und Pflegeheime» von Curaviva, H+
+die Spitäler der Schweiz und SenéSuisse massgebend. Bei mehreren Betriebsstandorten
+sind die Kostenrechnung und die Leistungsstatistik pro Zahlstellenregister-Nummer
+(ZSR-Nummer) zu führen.
 3
 
-2 Kostenübernahme
-2.1 Krankenpflege ambulant oder im Pflegeheim
+Die Dienststelle Soziales und Gesellschaft erlässt nach Rücksprache mit dem Finanzdepartement Weisungen zur Gewährleistung einer einheitlichen Kostenrechnung.
+
+§ 3b *
+
+Revisionsstelle
+Die Leistungserbringer haben sich von einer anerkannten Revisionsstelle bestätigen zu
+lassen, dass ihre Kostenrechnung den Anforderungen gemäss § 3a entspricht.
+1
+
+2…*
+2.1 … *
+1b.3 Restfinanzierung der ambulanten Krankenpflege
+und der Krankenpflege im Pflegeheim *
 § 4
 
 Bestimmung des Restfinanzierungsbeitrages
-Grundlage für die Bestimmung des Restfinanzierungsbeitrages ist der Ausweis der
-Kosten der Leistungserbringer mittels Kostenrechnung. Die Anforderungen an die
-Kostenrechnung richten sich
-a.
-bei der ambulanten Krankenpflege nach dem Finanzmanual des Spitex-Verbandes
-Schweiz,
-b.
-bei der Krankenpflege im Pflegeheim nach der Verordnung über die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime
-in der Krankenversicherung vom 3. Juli 20023.
+Die Grundlage für die Bestimmung des Restfinanzierungsbeitrages ist der Ausweis der
+Pflegekosten der Leistungserbringer mittels Kostenrechnung. Die Gemeinden berücksichtigen die notwendigen Leistungen der Leistungserbringer und deren Kosten, insbesondere die Kosten der Ausbildung des Pflegepersonals. Besoldungen und Entschädigungen sind höchstens im branchenüblichen Umfang anrechenbar. *
+a. * …
+b. * …
 2
-Die Gemeinden berücksichtigen die notwendigen Leistungen der Leistungserbringer
-und deren Kosten, insbesondere die Kosten der Ausbildung des Pflegepersonals.
+Der Restfinanzierungsbeitrag darf höchstens decken: *
+a. * die transparent ausgewiesenen Kosten der Leistung, abzüglich der Beiträge der
+obligatorischen Krankenversicherung und der anspruchsberechtigten Person,
+b. * die für eine effiziente Leistungserbringung erforderlichen Kosten.
+3
+Der Restfinanzierungsbeitrag ist bei der ambulanten Krankenpflege nach der Art der
+Leistung gemäss Artikel 7 Absatz 2 KLV und bei der Krankenpflege im Pflegeheim nach
+den Pflegebedarfsstufen gemäss Artikel 7a Absatz 3 KLV linear abzustufen. *
 1
 
-3
+6
 
-Der Restfinanzierungsbeitrag, den die Gemeinden mit den Leistungserbringern vereinbaren, ist in der Vereinbarung bei der ambulanten Krankenpflege nach der Art der Leistung gemäss Artikel 7 Absatz 2 KLV und bei der Krankenpflege im Pflegeheim nach den
-Pflegebedarfsstufen gemäss Artikel 7a Absatz 3 KLV abzustufen.
+Nr. 867a
+
 4
 
-Die Gemeinden können in begründeten Fällen, insbesondere wenn die Führung einer
-Kostenrechnung gemäss Absatz 1 für den Leistungserbringer mit einem unverhältnismässigen Aufwand verbunden ist, geringere Anforderungen an den Ausweis der Kosten
-stellen.
+…*
+
 5
 
-Für die Erfassung des Pflegebedarfs bei der Krankenpflege im Pflegeheim können die
-Leistungserbringer unter folgenden Systemen wählen:
+…*
+
+§ 4a *
+
+Erfassung des Pflegebedarfs
+Für die Erfassung des Pflegebedarfs bei der Krankenpflege im Pflegeheim und in Tages- und Nachtstrukturen können die Leistungserbringer unter folgenden Systemen wählen:
 a.
 BESA 99 mit Leistungskatalog 2005: Die Umrechnung erfolgt mit 3,06 Minuten
 pro BESA-Punkt,
 b.
 BESA Version 4.0 mit Leistungskatalog 2010,
-c. * RAI/RUG in der Version CH-Index 2011 (gemäss Anhang 1).
+c.
+RAI/RUG in der Version CH-Index 2011 (gemäss Anhang 1).
+1
 
-3
-
-SR 832.104
-
-4
-
-Nr. 867a
-
-2.2 Akut- und Übergangspflege
+2.2 … *
+1b.4 Mitfinanzierung der Akut- und Übergangspflege *
 § 5
 
 Kriterien für die Bedarfsabklärung
@@ -176,6 +309,11 @@ von einem Pflegeheim ins Spital eingetreten sind und denen die ihren Bedürfniss
 3
 
 Die Spitäler und die Leistungserbringer der stationären Akut- und Übergangspflege regeln die Modalitäten der Überweisung und der Zusammenarbeit durch Vereinbarung.
+
+Nr. 867a
+
+7
+
 4
 
 Das Gesundheits- und Sozialdepartement kann den Spitälern für die Abklärung des Bedarfs an Akut- und Übergangspflege ein einheitliches Formular vorschreiben.
@@ -184,31 +322,26 @@ Das Gesundheits- und Sozialdepartement kann den Spitälern für die Abklärung d
 § 5a *
 
 Grundsätze
-Die Gemeinden sorgen dafür, dass in der ambulanten Krankenpflege und in der Krankenpflege im Pflegeheim genügend Pflegepersonal ausgebildet wird.
+Die Gemeinden sorgen dafür, dass in der ambulanten Krankenpflege und in der Krankenpflege im Pflegeheim genügend Betreuungs- und Pflegepersonal ausgebildet wird. *
 1
 
 2
 
-Die Leistungserbringer beteiligen sich an der Ausbildung von Pflegepersonal.
-
-Nr. 867a
-
-5
+Die Leistungserbringer beteiligen sich an der Ausbildung von Betreuungs- und Pflegepersonal. *
 
 § 5b *
 
 Verbände
-Der Spitex Kantonalverband Luzern (SKL) und die Luzerner Altersheimleiterinnen
-und -leiter Konferenz (LAK Curaviva) werden ermächtigt, zur Förderung der Ausbildung von Pflegepersonal bei den Leistungserbringern der ambulanten Krankenpflege
-und jenen der Krankenpflege im Pflegeheim einen Ausbildungsbeitrag zu erheben und
-an diejenigen Leistungserbringer zu verteilen, die Pflegepersonal ausbilden.
+Der Spitex Kantonalverband Luzern (SKL) und Curaviva Luzern werden ermächtigt,
+zur Förderung der Ausbildung von Betreuungs- und Pflegepersonal bei Spitex-Organisationen, Tages- und Nachtstrukturen und Pflegeheimen einen Ausbildungsbeitrag zu erheben und an diejenigen Leistungserbringer zu verteilen, die solches Personal ausbilden. *
 1
 
 § 5c *
 
 Aufsicht
-Der Regierungsrat ernennt für die Aufsicht und die Kontrolle über die Beitragserhebung und -verteilung der Verbände sowie für die Evaluation der Förderung der Ausbildung eine Kommission. Dieser gehören je eine Vertretung des SKL, der Association Spitex privée Suisse, der LAK Curaviva, des Verbandes Luzerner Gemeinden und des Gesundheits- und Sozialdepartementes an. Die Gemeindevertretung führt den Vorsitz. Im
-Übrigen konstituiert sich die Kommission selbst. *
+Der Regierungsrat ernennt für die Aufsicht und die Kontrolle über die Beitragserhebung und -verteilung der Verbände sowie für die Evaluation der Förderung der Ausbildung eine Kommission. Dieser gehören je eine Vertretung des SKL, der Association Spitex privée Suisse, von Curaviva Luzern, des Verbandes Luzerner Gemeinden und des
+Gesundheits- und Sozialdepartementes an. Die Gemeindevertretung führt den Vorsitz.
+Im Übrigen konstituiert sich die Kommission selbst. *
 1
 
 2
@@ -223,17 +356,25 @@ selbst.
 § 5d *
 
 Geltungsbereich
-Zur Leistung eines Ausbildungsbeitrages an den sachlich zuständigen Verband verpflichtet sind Spitex-Organisationen und Pflegeheime,
+Zur Leistung eines Ausbildungsbeitrages an den sachlich zuständigen Verband verpflichtet sind Spitex-Organisationen, Tages- und Nachtstrukturen und Pflegeheime, *
 a.
-welche für im Kanton Luzern erbrachte Pflegeleistungen Beiträge nach dem Pflegefinanzierungsgesetz 4 erhalten und
-b.
-nicht bereits Beiträge entweder an einen Verband leisten, welche unmittelbar der
-finanziellen Unterstützung der Ausbildung von Pflegepersonal in den Betrieben
-dienen, oder Beiträge in einen die Pflege betreffenden Berufsbildungsfonds nach
-Artikel 60 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002 5
-einzahlen.
+welche für im Kanton Luzern erbrachte Pflegeleistungen Beiträge nach dem Pflegefinanzierungsgesetz3 erhalten und
+1
+
+3
+
+SRL Nr. 867
+
+8
+
+Nr. 867a
+
+b. *
+
+welche sich nicht bereits mittels Verbandsbeitrag, welcher unmittelbar der finanziellen Unterstützung der Ausbildung von Betreuungs- und Pflegepersonal in den
+Betrieben dient, an der Ausbildung beteiligen, Zahlungen in einen Berufsbildungsfonds nach Artikel 60 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 20024 leisten oder einer Ausbildungsverpflichtung nach den Bestimmungen des Spitalgesetzes vom 11. September 20065 unterstehen.
 2
-Als Pflegepersonal gelten die Angehörigen folgender Pflegeberufe:
+Als Betreuungs- und Pflegepersonal gelten die Angehörigen folgender Berufe: *
 a.
 Ausbildungsniveau Assistenzstufe
 1.
@@ -242,32 +383,21 @@ b.
 Ausbildungsniveau Sekundarstufe II
 1.
 Fachmann oder Fachfrau Gesundheit (FaGe) EFZ
-2.
-Fachmann oder Fachfrau Langzeitpflege und -betreuung EFZ
+2. * Fachmann oder Fachfrau Langzeitpflege und -betreuung FA
+3. * Fachmann oder Fachfrau Betreuung (FaBe) EFZ
 c.
 Ausbildungsniveau Tertiärstufe
 1.
 dipl. Pflegefachmann oder dipl. Pflegefachfrau HF
 2.
 dipl. Pflegefachmann oder dipl. Pflegefachfrau FH
-1
-
-4
-5
-
-SRL Nr. 867
-SR 412.10
-
-6
-
-Nr. 867a
 
 § 5e *
 
 Bemessung der zu erbringenden Ausbildungsleistung
 Der sachlich zuständige Verband bestimmt für jeden Leistungserbringer jährlich die zu
 erbringende Ausbildungsleistung für das laufende Jahr. Diese entspricht dem Total der
-Soll-Werte für die Pflegeberufe der drei Ausbildungsniveaus.
+Soll-Werte für die Betreuungs- und Pflegeberufe der drei Ausbildungsniveaus. *
 1
 
 2
@@ -291,8 +421,19 @@ Bemessung der zu erbringenden Ausbildungsleistung erforderlichen Daten zur Verf�
 § 5f *
 
 Erbringung der Ausbildungsleistung
-Die Leistungserbringer bestimmen selbst, in welchen Pflegeberufen sie Personal ausbilden, um die Ausbildungsleistung zu erbringen.
+Die Leistungserbringer bestimmen selbst, in welchen Berufen gemäss § 5d Absatz 2 sie
+Personal ausbilden, um die Ausbildungsleistung zu erbringen. *
 1
+
+4
+5
+
+SR 412.10
+SRL Nr. 800a
+
+Nr. 867a
+
+9
 
 2
 
@@ -309,21 +450,14 @@ Die von einem Leistungserbringer erbrachte Ausbildungsleistung entspricht der Su
 
 Der Ist-Wert eines Ausbildungsniveaus ist das Produkt der Zahl der in einem Ausbildungsniveau Auszubildenden, des Bedarfsfaktors dieses Ausbildungsniveaus für die ambulante Krankenpflege oder die Krankenpflege im Pflegeheim im Sinn von § 5e Absatz
 3 sowie der für dieses Ausbildungsniveau anrechenbaren Kosten gemäss Anhang 2.
-
-Nr. 867a
-
-7
-
 3
 
 Für die Ermittlung der Zahl der Auszubildenden anrechenbar sind grundsätzlich alle
 Personen, welche einen Ausbildungsgang besuchen, der zu einem Abschluss in einem
-Pflegeberuf nach § 5d Absatz 2 führt. Massgebend ist die Zahl der Auszubildenden per
-31. Dezember des Vorjahres. Ebenfalls angerechnet werden können:
-a.
-Auszubildende Fachmann oder Fachfrau Betreuung EFZ und Personen, die sich
-auf die Berufsprüfung Fachmann oder Fachfrau Langzeitpflege und -betreuung
-EFZ vorbereiten, für das Ausbildungsniveau Sekundarstufe II, Letztere für maximal ein Jahr,
+Beruf nach § 5d Absatz 2 führt. Massgebend ist die Zahl der Auszubildenden per 31. Dezember des Vorjahres. Ebenfalls angerechnet werden können: *
+a. * Personen, die sich auf die Berufsprüfung Fachmann oder Fachfrau Langzeitpflege
+und -betreuung FA vorbereiten, für das Ausbildungsniveau Sekundarstufe II für
+maximal ein Jahr,
 b. * Personen in der ergänzenden Bildung zum Fachmann oder zur Fachfrau Pflege beziehungsweise Betreuung EFZ (Validationsverfahren) mit maximal zwei Jahren.
 Bei Ausbildungsverbünden können die Leistungserbringer den Auszubildenden
 oder die Auszubildende anteilmässig im Umfang der im jeweiligen Betrieb absolvierten Ausbildungsdauer anrechnen. Praktikantinnen und Praktikanten, die sich
@@ -343,6 +477,11 @@ Leistungserbringer, bei denen die Gegenüberstellung der zu erbringenden mit der
 Bei einem positiven Saldo erhalten die Leistungserbringer vom sachlich zuständigen
 Verband einen Ausbildungsbeitrag in der Höhe des Positivsaldos. Reichen die gesamthaft eingezogenen Ausbildungsbeiträge zur vollständigen Deckung aller Positivsaldi
 nicht aus, werden die verfügbaren Mittel anteilmässig im Verhältnis des Grades der Übererfüllung an die Leistungserbringer verteilt.
+
+10
+
+Nr. 867a
+
 3
 
 Ein nach Auszahlung aller Ausbildungsbeiträge verbleibender Restbetrag wird von den
@@ -355,10 +494,6 @@ Kosten
 Die Kosten des sachlich zuständigen Verbandes für die Administration der Beitragserhebung und -auszahlung sind von den Leistungserbringern im Verhältnis der von ihnen
 zu erbringenden Ausbildungsleistung zu tragen.
 1
-
-8
-
-Nr. 867a
 
 § 5j *
 
@@ -377,7 +512,7 @@ Kantonsgericht zulässig.
 
 Die Verordnung tritt am 1. Januar 2011 in Kraft. Sie ist zu veröffentlichen.
 
-A1 Anhang 1: CH-Index 2011 (§ 4 Abs. 5c) *
+A1 Anhang 1: CH-Index 2011 (§ 4a Abs. 1c) *
 § A1-1 *
 1
 
@@ -394,20 +529,41 @@ Original-RUGs
 3
 4
 5
-6
 
 bis 20
 21–40
 41–60
 61–80
 81–100
-101–120
 
 0.095
 0.285
 0.476
 0.666
 0.857
+
+PA0
+PA1
+BA1, PA2
+IA1, BA2
+PB1, PB2, BB1
+
+Nr. 867a
+
+11
+
+Pflegestufe
+
+Pflegeaufwand in Minuten pro Tag
+
+Index PF
+
+Original-RUGs
+
+6
+
+101–120
+
 1.046
 
 7
@@ -440,11 +596,6 @@ ab 221
 1.998
 2.188
 
-PA0
-PA1
-BA1, PA2
-IA1, BA2
-PB1, PB2, BB1
 CA1, IB1, PC1,
 BB2, PC2
 IA2, IB2, CA2
@@ -456,10 +607,6 @@ SSB, PE1, RLB,
 CC2, PE2
 SSC, SE1
 RMC, SE2, SE3
-
-Nr. 867a
-
-9
 
 A2 Anhang 2: Anrechenbare Kosten
 (§§ 5e Abs. 2 und 5g Abs. 2) *
@@ -490,15 +637,17 @@ Ausbildungsniveau Sekundarstufe II
 1.
 Fachmann/Fachfrau Gesundheit (FaGe) EFZ: ambulante Krankenpflege
 Fr. 8000 / Krankenpflege im Pflegeheim Fr. 6000
-2.
-Fachmann/Fachfrau Langzeitpflege und -betreuung EFZ: Krankenpflege im
+2. * Fachmann/Fachfrau Langzeitpflege und -betreuung FA: Krankenpflege im
 Pflegeheim Fr. 6000
-3.
-Fachmann/Fachfrau Betreuung EFZ: Krankenpflege im Pflegeheim
-Fr. 5000
+3. * Fachmann/Fachfrau Betreuung EFZ: Krankenpflege im Pflegeheim
+Fr. 6000
 c.
 Ausbildungsniveau Assistenzstufe: Assistent/Assistentin Gesundheit und Soziales
 EBA: Krankenpflege im Pflegeheim Fr. 4000
+
+12
+
+Nr. 867a
 
 A3 Anhang 3: Kantonaler Bedarf an Abschlüssen
 (§ 5e Abs. 3) *
@@ -516,39 +665,22 @@ zum Abschluss
 
 kantonaler Bedarf
 
-Ausbildungsniveau
+Ausbildungsniveau 23
 Tertiärstufe
-Ausbildungsniveau
+Ausbildungsniveau 35
 Sekundarstufe II
-
-23
+Ausbildungsniveau offen
+Assistenzstufe
+2
+Krankenpflege im Pflegeheim
 
 3
 
 69
 
-35
-
 3
 
 105
-
-10
-Ausbildungsniveau
-
-Nr. 867a
-jährlicher Bedarf
-Abschlüsse
-
-Ausbildungsjahre bis
-zum Abschluss
-
-kantonaler Bedarf
-
-Ausbildungsniveau offen
-Assistenzstufe
-2
-Krankenpflege im Pflegeheim
 
 2
 
@@ -591,88 +723,364 @@ Assistenzstufe
 
 Nr. 867a
 
-11
+13
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Erlasstitel
 Ingress
+Ingress
+Titel 1
+§1
+§ 1 Abs. 1
+§ 1 Abs. 2
+Titel 1a
+§ 1a
+§ 1b
+§ 1c
+Titel 1b
+Titel 1b.1
+§ 1d
+§ 2 Abs. 5
+§ 3 Abs. 1
+Titel 1b.2
+§ 3a
+§ 3b
+Titel 2
+Titel 2.1
+Titel 1b.3
+§ 4 Abs. 1
+§ 4 Abs. 1, a.
+§ 4 Abs. 1, b.
+§ 4 Abs. 2
+§ 4 Abs. 2, a.
+§ 4 Abs. 2, b.
+§ 4 Abs. 3
+§ 4 Abs. 4
+§ 4 Abs. 5
 § 4 Abs. 5, c.
+§ 4a
+Titel 2.2
+Titel 1b.4
 Titel 2a
 § 5a
+§ 5a Abs. 1
+§ 5a Abs. 2
 § 5b
+§ 5b Abs. 1
 § 5c
 § 5c Abs. 1
+§ 5c Abs. 1
 § 5d
+§ 5d Abs. 1
+§ 5d Abs. 1, b.
+§ 5d Abs. 2
+§ 5d Abs. 2, b., 2.
+§ 5d Abs. 2, b., 3.
 § 5e
+§ 5e Abs. 1
 § 5f
+§ 5f Abs. 1
 § 5f Abs. 2
 § 5g
+§ 5g Abs. 3
+§ 5g Abs. 3, a.
 § 5g Abs. 3, b.
-§ 5h
-§ 5i
-§ 5j
-Titel A1
-§ A1-1
-Titel A2
-§ A2-1
-Titel A3
-§ A3-1
 
 Beschlussdatum
 30.11.2010
+17.01.2017
+03.12.2013
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+03.12.2013
+17.01.2017
+17.01.2017
+17.01.2017
 03.12.2013
 03.12.2013
+17.01.2017
+17.01.2017
 03.12.2013
-03.12.2013
-03.12.2013
+17.01.2017
 03.12.2013
 13.05.2014
+17.01.2017
 03.12.2013
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
 03.12.2013
+17.01.2017
 03.12.2013
+17.01.2017
 13.05.2014
 03.12.2013
+17.01.2017
+17.01.2017
 13.05.2014
-03.12.2013
-03.12.2013
-03.12.2013
-01.02.2011
-01.02.2011
-03.12.2013
-03.12.2013
-03.12.2013
-03.12.2013
 
 Inkrafttreten
 01.01.2011
+01.02.2017
+01.01.2014
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.01.2014
+01.02.2017
+01.02.2017
+01.02.2017
 01.01.2014
 01.01.2014
+01.02.2017
+01.02.2017
 01.01.2014
-01.01.2014
-01.01.2014
+01.02.2017
 01.01.2014
 01.06.2014
+01.02.2017
 01.01.2014
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
 01.01.2014
+01.02.2017
 01.01.2014
+01.02.2017
 01.06.2014
 01.01.2014
+01.02.2017
+01.02.2017
 01.06.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2011
-01.01.2011
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+
+Fundstelle G
+G 2010 308
+G 2017-009
+G 2013 630
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2013 630
+G 2017-009
+G 2017-009
+G 2017-009
+G 2013 630
+G 2013 630
+G 2017-009
+G 2017-009
+G 2013 630
+G 2017-009
+G 2013 630
+G 2014 251
+G 2017-009
+G 2013 630
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2013 630
+G 2017-009
+G 2013 630
+G 2017-009
+G 2014 251
+G 2013 630
+G 2017-009
+G 2017-009
+G 2014 251
+
+14
+Element
+§ 5h
+§ 5i
+§ 5j
+Titel A1
+Titel A1
+§ A1-1
+Titel A2
+§ A2-1
+§ A2-1 Abs. 2, b., 2.
+§ A2-1 Abs. 2, b., 3.
+Titel A3
+§ A3-1
+
+Nr. 867a
+Beschlussdatum
+03.12.2013
+03.12.2013
+03.12.2013
+01.02.2011
+17.01.2017
+01.02.2011
+03.12.2013
+03.12.2013
+17.01.2017
+17.01.2017
+03.12.2013
+03.12.2013
+
+Inkrafttreten
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2011
+01.02.2017
+01.01.2011
+01.01.2014
+01.01.2014
+01.02.2017
+01.02.2017
+01.01.2014
+01.01.2014
+
+Änderung
 eingefügt
 eingefügt
 eingefügt
@@ -682,46 +1090,27 @@ eingefügt
 eingefügt
 eingefügt
 geändert
-eingefügt
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 
 Fundstelle G
-G 2010 308
-G 2013 630
-G 2013 630
-G 2013 630
-G 2013 630
-G 2013 630
-G 2013 630
-G 2014 251
-G 2013 630
-G 2013 630
-G 2013 630
-G 2014 251
-G 2013 630
-G 2014 251
 G 2013 630
 G 2013 630
 G 2013 630
 G 2011 76
+G 2017-009
 G 2011 76
 G 2013 630
 G 2013 630
+G 2017-009
+G 2017-009
 G 2013 630
 G 2013 630
-
-12
 
 Nr. 867a
+
+15
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -748,6 +1137,43 @@ Beschlussdatum
 13.05.2014
 13.05.2014
 13.05.2014
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
 
 Inkrafttreten
 01.01.2011
@@ -773,6 +1199,43 @@ Inkrafttreten
 01.06.2014
 01.06.2014
 01.06.2014
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
 
 Element
 Erlass
@@ -798,6 +1261,43 @@ Titel A3
 § 5c Abs. 1
 § 5f Abs. 2
 § 5g Abs. 3, b.
+Erlasstitel
+Ingress
+Titel 1
+§1
+§ 1 Abs. 1
+§ 1 Abs. 2
+Titel 1a
+§ 1a
+§ 1b
+§ 1c
+Titel 1b
+Titel 1b.1
+§ 1d
+§ 2 Abs. 5
+§ 3 Abs. 1
+Titel 1b.2
+§ 3a
+§ 3b
+Titel 2
+Titel 2.1
+Titel 1b.3
+§ 4 Abs. 1
+§ 4 Abs. 1, a.
+§ 4 Abs. 1, b.
+§ 4 Abs. 2
+§ 4 Abs. 2, a.
+§ 4 Abs. 2, b.
+§ 4 Abs. 3
+§ 4 Abs. 4
+§ 4 Abs. 5
+§ 4a
+Titel 2.2
+Titel 1b.4
+§ 5a Abs. 1
+§ 5a Abs. 2
+§ 5b Abs. 1
+§ 5c Abs. 1
 
 Änderung
 Erstfassung
@@ -820,6 +1320,43 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -848,3 +1385,112 @@ G 2013 630
 G 2014 251
 G 2014 251
 G 2014 251
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+
+16
+Beschlussdatum
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+
+Nr. 867a
+Inkrafttreten
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+
+Element
+§ 5d Abs. 1
+§ 5d Abs. 1, b.
+§ 5d Abs. 2
+§ 5d Abs. 2, b., 2.
+§ 5d Abs. 2, b., 3.
+§ 5e Abs. 1
+§ 5f Abs. 1
+§ 5g Abs. 3
+§ 5g Abs. 3, a.
+Titel A1
+§ A2-1 Abs. 2, b., 2.
+§ A2-1 Abs. 2, b., 3.
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Fundstelle G
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
+G 2017-009
