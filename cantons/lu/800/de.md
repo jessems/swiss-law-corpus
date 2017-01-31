@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "800"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/59137/de"
+version: "2017-02-01"
+source: "https://www.lexfind.ch/tolv/59139/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11186"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 800
 Gesundheitsgesetz
 (GesG)
-vom 13. September 2005 (Stand 1. Januar 2016)
+vom 13. September 2005 (Stand 1. Februar 2017)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 19. Oktober 2004 1,
@@ -183,8 +183,7 @@ b.
 das Verfügen von Massnahmen gegen gesundheitsschädliche Immissionen aller
 Art,
 c.
-die Mithilfe beim Vollzug gesundheitspolizeilicher Massnahmen kantonaler
-Behörden.
+die Mithilfe beim Vollzug gesundheitspolizeilicher Massnahmen kantonaler Behörden.
 Vorbehalten bleibt die Zuständigkeit anderer Behörden.
 
 § 14
@@ -595,8 +594,7 @@ Die bewilligungspflichtigen Betriebe unterstehen der Aufsicht der Bewilligungsin
 § 40
 
 Rechtsverweis
-Im Übrigen gelten für die Bewilligungserteilung, den Bewilligungsentzug und die Publikation die allgemeinen Bestimmungen für die Berufe im Gesundheitswesen
-sinngemäss.
+Im Übrigen gelten für die Bewilligungserteilung, den Bewilligungsentzug und die Publikation die allgemeinen Bestimmungen für die Berufe im Gesundheitswesen sinngemäss.
 1
 
 4.2 Spitäler
@@ -640,30 +638,10 @@ die bei der Feststellung des Todes nicht mitgewirkt haben.
 
 Der Regierungsrat regelt das Nähere durch Verordnung.
 
-4.3 Organisationen der Krankenpflege und der Hilfe zu
-Hause
-§ 44
-1
+4.3 … *
+§ 44 *
 
-Die Gemeinden sorgen für eine angemessene Krankenpflege und Hilfe zu Hause (Spitex) sowie für einen angemessenen Mahlzeitendienst. *
-2
-
-Sie können diese Aufgaben privaten oder öffentlich-rechtlichen Institutionen übertragen.
-3
-
-Die Gemeinden regeln die Finanzierung und tragen die Kosten, soweit sie insbesondere
-nicht durch Vergütungen der betreuten Personen und der Versicherer gedeckt sind. Für
-die Finanzierung der Pflegeleistungen im Sinn von Artikel 25a des Bundesgesetzes über
-die Krankenversicherung gilt das Pflegefinanzierungsgesetz vom 13. September
-20107. *
-
-7
-
-SRL Nr. 867 (G 2010 276)
-
-Nr. 800
-
-13
+…
 
 5 Prävention und Gesundheitsförderung
 § 45
@@ -678,10 +656,14 @@ Einzelnen und der Gesamtbevölkerung sowie von bestimmten Personengruppen.
 Die Prävention bezweckt die Verhütung von bestimmten Krankheiten und Unfällen und
 soll deren Häufigkeit und Schwere vermindern. Sie umfasst Massnahmen zur Früherkennung von Krankheiten und zur Abschwächung von Krankheits- und Unfallfolgen.
 
+Nr. 800
+
+13
+
 § 46 *
 
 Grundsätze
-Der Kanton und die Gemeinden betreiben Prävention und Gesundheitsförderung insbesondere in den Bereichen Bewegung, Ernährung und Sucht. Die kantonale Sportförderung richtet sich nach dem Gesetz über die Förderung von Sport und Bewegung (Kantonales Sportförderungsgesetz) vom 9. Dezember 20138. *
+Der Kanton und die Gemeinden betreiben Prävention und Gesundheitsförderung insbesondere in den Bereichen Bewegung, Ernährung und Sucht. Die kantonale Sportförderung richtet sich nach dem Gesetz über die Förderung von Sport und Bewegung (Kantonales Sportförderungsgesetz) vom 9. Dezember 20137. *
 1
 
 2
@@ -691,7 +673,7 @@ dem Gebiet der Prävention und der Gesundheitsförderung betätigen, Beiträge a
 3
 
 Die gemeinsame Förderung von Institutionen gemäss Absatz 2 durch Kanton und
-Gemeinden erfolgt im Rahmen des Zweckverbandes gemäss § 23 des Sozialhilfegesetzes vom 16. März 20159. *
+Gemeinden erfolgt im Rahmen des Zweckverbandes gemäss § 23 des Sozialhilfegesetzes vom 16. März 20158. *
 4
 
 Das Gesundheits- und Sozialdepartement kann freiwillige medizinische Vorsorgeuntersuchungen durchführen und für die Betroffenen freiwillige vorbeugende Massnahmen
@@ -700,9 +682,8 @@ ergreifen.
 § 47
 
 Rauchverbot
-Das Rauchen ist verboten in Innenräumen von Schulen, Verwaltungsgebäuden und
-Spitälern. Die Betreiber können Ausnahmebewilligungen für speziell bestimmte Zonen
-oder Räume erteilen.
+Das Rauchen ist verboten in Innenräumen von Schulen, Verwaltungsgebäuden und Spitälern. Die Betreiber können Ausnahmebewilligungen für speziell bestimmte Zonen oder
+Räume erteilen.
 1
 
 § 48
@@ -717,20 +698,10 @@ Automatenbetreiber haben dafür zu sorgen, dass der Bezug von Tabakwaren durch P
 
 § 49
 1
-
-8
-9
+2
 
 Mütter- und Väterberatung
 Die Gemeinden sorgen für eine angemessene Mütter- und Väterberatung.
-SRL Nr. 804a
-G 2015 253 (SRL Nr. 892)
-
-14
-2
-
-Nr. 800
-
 Sie können diese Aufgabe privaten Institutionen oder Gemeindeverbänden übertragen.
 
 § 50
@@ -743,6 +714,17 @@ Der Kanton sorgt für eine umfassende Schwangerschaftsberatung. Er kann diese Au
 
 Personen, die in der Schwangerschaftsberatung gemäss Absatz 1 tätig sind, unterstehen
 in Bezug auf Tatsachen, die sie bei der Erfüllung ihrer Aufgabe wahrnehmen, dem Amtsgeheimnis nach Artikel 320 des Schweizerischen Strafgesetzbuches.
+
+7
+8
+
+SRL Nr. 804a
+G 2015 253 (SRL Nr. 892)
+
+14
+
+Nr. 800
+
 3
 
 Vorbehalten bleiben die Bestimmungen des Schweizerischen Strafgesetzbuches über
@@ -782,13 +764,9 @@ Die Gemeinden sorgen für die regelmässige zahnmedizinische Prophylaxe und Unte
 2
 
 Die zahnmedizinische Prophylaxe und der Untersuch sind obligatorisch. Die gesetzliche Vertreterin oder der gesetzliche Vertreter des Kindes kann den Untersuch durch die
-Schulzahnärztin oder den Schulzahnarzt oder auf eigene Kosten durch eine andere
-Zahnärztin oder einen andern Zahnarzt durchführen lassen. Die Behandlung ist freiwillig. Sie kann von der Schulzahnärztin beziehungsweise vom Schulzahnarzt oder von einer andern Zahnärztin oder einem andern Zahnarzt durchgeführt werden.
-
-Nr. 800
-
-15
-
+Schulzahnärztin oder den Schulzahnarzt oder auf eigene Kosten durch eine andere Zahnärztin oder einen andern Zahnarzt durchführen lassen. Die Behandlung ist freiwillig. Sie
+kann von der Schulzahnärztin beziehungsweise vom Schulzahnarzt oder von einer
+andern Zahnärztin oder einem andern Zahnarzt durchgeführt werden.
 3
 
 Die Gemeinden tragen die Kosten der zahnmedizinische Prophylaxe und Untersuchung
@@ -799,6 +777,10 @@ Kosten auf begründetes Gesuch hin ganz oder teilweise übernehmen.
 
 In den Kantonsschulen, den Privatschulen sowie den kantonalen Sonderschulen und
 Sonderschulheimen sorgt der Kanton für die notwendige Schulzahnpflege der vorschulpflichtigen und der schulpflichtigen Kinder.
+
+Nr. 800
+
+15
 
 § 53
 
@@ -822,7 +804,7 @@ Erkrankungen sowie Informationen über durchgeführte Therapien und die Lebensqu
 
 Betreiber
 Der Regierungsrat bezeichnet den Betreiber des kantonalen Krebsregisters. Er kann
-diese Aufgabe einer kantonalen Dienststelle oder dem Luzerner Kantonsspital übertragen. Die Bestimmungen des Informatikgesetzes vom 7. März 200510 sind zu beachten.
+diese Aufgabe einer kantonalen Dienststelle oder dem Luzerner Kantonsspital übertragen. Die Bestimmungen des Informatikgesetzes vom 7. März 20059 sind zu beachten.
 1
 
 2
@@ -834,13 +816,6 @@ des Schweizerischen Strafgesetzbuches verfügen.
 
 Er kann das Krebsregister mit Genehmigung des Regierungsrates auch für andere
 Kantone führen.
-10
-
-SRL Nr. 26
-
-16
-
-Nr. 800
 
 § 53c *
 
@@ -849,6 +824,14 @@ Soweit dieses Gesetz keine besonderen Bestimmungen über den Datenschutz enthäl
 hat der Betreiber des kantonalen Krebsregisters bei der Bearbeitung von Personendaten
 die allgemeinen Datenschutzbestimmungen des Kantons sowie jene der generellen Bewilligung gemäss Artikel 321bis des Schweizerischen Strafgesetzbuches einzuhalten.
 1
+
+9
+
+SRL Nr. 26
+
+16
+
+Nr. 800
 
 § 53d *
 
@@ -883,7 +866,7 @@ m.
 Vitalstatus.
 2
 Zur Sicherung der Qualität der im kantonalen Krebsregister gesammelten Personendaten kann der Betreiber diese mit folgenden nicht anonymisierten Daten der kantonalen
-Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009 11 abgleichen:
+Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009 10 abgleichen:
 a.
 Name und Vorname,
 b.
@@ -902,14 +885,6 @@ h.
 Vitalstatus.
 1
 
-11
-
-SRL Nr. 25
-
-Nr. 800
-
-17
-
 § 53e *
 
 Datenübermittlung an das kantonale Krebsregister
@@ -919,6 +894,14 @@ Krebsregister nicht anonymisierte Daten weiterzugeben, haben die betroffenen Pat
 kantonale Krebsregister zu untersagen, aufzuklären. Untersagen diese die Weitergabe
 nicht, dürfen jene die Daten nach § 53d Absatz 1 dem kantonalen Krebsregister weitergeben.
 1
+
+10
+
+SRL Nr. 25
+
+Nr. 800
+
+17
 
 § 53f *
 
@@ -934,7 +917,7 @@ Er hat sicherzustellen, dass in den auf den gesammelten Personendaten basierende
 3
 
 Die Weitergabe von anonymisierten Personendaten an öffentliche Statistikstellen und
-Forschungsstellen richtet sich nach § 23 Absatz 4 des Statistikgesetzes vom 13. Februar 200612.
+Forschungsstellen richtet sich nach § 23 Absatz 4 des Statistikgesetzes vom 13. Februar 200611.
 
 § 53g *
 
@@ -947,14 +930,6 @@ für das kantonale Krebsregister arbeiten, ist kein Zugriff zu gewähren.
 2
 
 Mitarbeiterinnen und Mitarbeiter, die Zugriff auf die nicht anonymisierten Daten haben, unterstehen der Schweigepflicht und haben eine entsprechende Erklärung zu unterzeichnen.
-
-12
-
-SRL Nr. 28a
-
-18
-
-Nr. 800
 
 6.2 E-Health-Modellversuche *
 § 53h *
@@ -972,7 +947,16 @@ Der Regierungsrat regelt das Nähere der einzelnen Modellversuche jeweils durch 
 a.
 legt er den Rahmen, den Zweck und die zeitliche Befristung des Modellversuchs
 fest,
+11
+
+SRL Nr. 28a
+
+18
+
+Nr. 800
+
 b.
+
 bezeichnet er die für die Durchführung des Modellversuchs zuständige kantonale
 Behörde,
 c.
@@ -984,7 +968,7 @@ regelt er die Zugriffsrechte auf Personendaten,
 f.
 stellt er die Evaluation des Modellversuchs sicher.
 4
-Die Bestimmungen des Datenschutzgesetzes vom 2. Juli 1990 13 sind einzuhalten.
+Die Bestimmungen des Datenschutzgesetzes vom 2. Juli 1990 12 sind einzuhalten.
 
 7 Massnahmen gegen übertragbare Krankheiten
 § 54
@@ -997,15 +981,7 @@ Impfungen, ergreifen.
 Die Massnahmen sind für die Betroffenen freiwillig. Nötigenfalls kann der Regierungsrat sie für obligatorisch erklären.
 3
 
-13
-
 Vorbehalten bleiben bundesrechtliche Vorschriften und Massnahmen.
-
-SRL Nr. 38
-
-Nr. 800
-
-19
 
 8 Heilmittel
 8.1 Allgemeines
@@ -1019,15 +995,23 @@ Medizinprodukte.
 § 56
 1
 
+12
+
 Verkehr mit Heilmitteln
 Der Verkehr mit Heilmitteln untersteht der staatlichen Kontrolle.
+
+SRL Nr. 38
+
+Nr. 800
+
+19
 
 2
 
 Für die Herstellung, das Inverkehrbringen und das Zulassungsverfahren, die Ein- und
 Ausfuhr und den Handel im Ausland, den Vertrieb, die Verschreibung und Abgabe, die
 Werbung und die Preisvergleiche, die klinischen Versuche mit Heilmitteln an Menschen
-sowie die Marktüberwachung und die Durchführung von Inspektionen gelten die Bestimmungen des Bundesgesetzes über Arzneimittel und Medizinprodukte (Heilmittelgesetz) vom 15. Dezember 200014 sowie der Pharmakopöe.
+sowie die Marktüberwachung und die Durchführung von Inspektionen gelten die Bestimmungen des Bundesgesetzes über Arzneimittel und Medizinprodukte (Heilmittelgesetz) vom 15. Dezember 200013 sowie der Pharmakopöe.
 3
 
 Im Zusammenhang mit der Ein- und Ausfuhr von Betäubungsmitteln durch kranke
@@ -1053,14 +1037,6 @@ Fachpersonen neben Ärztinnen und Ärzten, Tierärztinnen und Tierärzten sowie 
 legt er in der Verordnung den Umfang der Abgabeberechtigung fest.
 1
 
-14
-
-SR 812.21. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-20
-
-Nr. 800
-
 2
 
 Die zuständige Behörde erteilt die Bewilligung *
@@ -1073,6 +1049,14 @@ oder nach eigener Formel gemäss Artikel 9 Absatz 2a, b und c des Heilmittelgese
 3
 Voraussetzungen und Umfang der Bewilligungen gemäss Absatz 2 richten sich nach
 der Heilmittelgesetzgebung des Bundes.
+
+13
+
+SR 812.21. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+20
+
+Nr. 800
 
 9 Bestattungswesen
 § 59
@@ -1112,10 +1096,6 @@ der Kosten.
 Vorbehalten bleiben das Kontrollrecht und die Einziehungsbefugnisse aufgrund der
 Heilmittelgesetzgebung des Bundes und der Strafbehörden.
 
-Nr. 800
-
-21
-
 § 61
 
 Strafbestimmungen
@@ -1125,22 +1105,26 @@ Vollzugsbestimmungen übertritt oder bei deren Übertretung Hilfe leistet, wird,
 nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft.
 1
 
+Nr. 800
+
+21
+
 § 62
 
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a.
-Gesetz über das Gesundheitswesen (Gesundheitsgesetz) vom 29. Juni 198115 mit
+Gesetz über das Gesundheitswesen (Gesundheitsgesetz) vom 29. Juni 198114 mit
 Ausnahme der §§ 62–66 sowie § 74,
 b.
-Gesetz über die Schulzahnpflege vom 15. Mai 194616.
+Gesetz über die Schulzahnpflege vom 15. Mai 194615.
 2
 Bis zum Erlass neuer Verordnungen bleiben die bisherigen in Kraft, soweit sie mit diesem Gesetz und mit der Bundesgesetzgebung nicht im Widerspruch stehen.
 1
 
 § 63
 
-Änderung von Erlassen17
+Änderung von Erlassen16
 
 § 64
 
@@ -1158,19 +1142,19 @@ Inkrafttreten
 
 1
 
-Der Regierungsrat bestimmt das Inkrafttreten. 18
+Der Regierungsrat bestimmt das Inkrafttreten. 17
 
 2
 
-Das Gesetz unterliegt dem fakultativen Referendum. 19
+Das Gesetz unterliegt dem fakultativen Referendum. 18
 
+14
 15
 16
+
 17
 
 18
-
-19
 
 G 1982 165 (SRL Nr. 800)
 G XIII 233 (SRL Nr. 546)
@@ -1195,6 +1179,8 @@ Erlass
 §8
 § 22 Abs. 1
 § 39 Abs. 1
+Titel 4.3
+§ 44
 § 44 Abs. 1
 § 44 Abs. 3
 § 44 Abs. 3
@@ -1222,6 +1208,8 @@ Beschlussdatum
 08.11.2010
 16.06.2008
 16.06.2008
+07.11.2016
+07.11.2016
 10.09.2007
 10.09.2007
 13.09.2010
@@ -1249,6 +1237,8 @@ Inkrafttreten
 01.02.2011
 01.01.2009
 01.01.2009
+01.02.2017
+01.02.2017
 01.01.2008
 01.01.2008
 01.01.2011
@@ -1276,6 +1266,8 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
 geändert
 eingefügt
 geändert
@@ -1303,6 +1295,8 @@ G 2011 25
 G 2011 25
 G 2008 333
 G 2008 333
+G 2017-008
+G 2017-008
 G 2007 342
 G 2007 342
 G 2010 276
@@ -1354,6 +1348,8 @@ Beschlussdatum
 12.09.2011
 09.12.2013
 16.03.2015
+07.11.2016
+07.11.2016
 
 Inkrafttreten
 01.01.2006
@@ -1381,6 +1377,8 @@ Inkrafttreten
 01.01.2012
 01.07.2014
 01.01.2016
+01.02.2017
+01.02.2017
 
 Element
 Erlass
@@ -1408,6 +1406,8 @@ Titel 6.2
 § 3 Abs. 3
 § 46 Abs. 1
 § 46 Abs. 3
+Titel 4.3
+§ 44
 
 Änderung
 Erstfassung
@@ -1435,6 +1435,8 @@ geändert
 eingefügt
 geändert
 geändert
+aufgehoben
+aufgehoben
 
 Fundstelle G
 K 2005 2263 | G 2005 445
@@ -1462,3 +1464,5 @@ G 2011 25
 G 2011 290
 G 2014 25
 G 2015 253
+G 2017-008
+G 2017-008
