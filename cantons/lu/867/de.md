@@ -1,53 +1,54 @@
 ---
 jurisdiction: "LU"
 number: "867"
-title: "Gesetz über die Finanzierung der Pflegeleistungen der Krankenversicherung"
+title: "Betreuungs- und Pflegegesetz"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/62380/de"
+version: "2017-02-01"
+source: "https://www.lexfind.ch/tolv/184852/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11790"
 format: "pdf"
 ---
 
 Nr. 867
-Gesetz
-über die Finanzierung der Pflegeleistungen der
-Krankenversicherung
-(Pflegefinanzierungsgesetz, PFG)
-vom 13. September 2010 (Stand 1. Juli 2015)
+Betreuungs- und Pflegegesetz *
+(BPG)
+vom 13. September 2010 (Stand 1. Februar 2017)
 
 Der Kantonsrat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 30. März 2010 1,
 beschliesst:
 
-1 Allgemeine Bestimmungen
+1 Zweck und Geltungsbereich *
 § 1
 
-Zweck und Geltungsbereich
-Dieses Gesetz regelt die Finanzierung der Pflegeleistungen bei Krankheit im Sinn von
-Artikel 25a des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März
-19942, soweit diese nach dem Bundesrecht den Kantonen obliegt.
+*
+Dieses Gesetz bezweckt *
+a. * den Schutz von Betagten, von Personen mit Behinderungen und von Betreuungsbedürftigen, denen Unterkunft, Betreuung und Pflege in Heimen und sonstigen
+Einrichtungen sowie in Privathaushalten gewährt wird,
+b. * die Sicherstellung eines bedarfsgerechten ambulanten und stationären Angebots
+für die Betreuung und Pflege von Betagten und Pflegebedürftigen unter Berücksichtigung der Grundsätze der Wirtschaftlichkeit und der Qualität, wie sie das
+Bundesgesetz über die Krankenversicherung2 (KVG) vom 18. März 1994 vorsieht.
+2
+Es regelt die Bewilligungspflicht für Betreuungs- und Pflegeeinrichtungen und die
+Aufsicht, die Bereitstellung und die Planung des Angebots an Krankenpflege und Hilfe
+zu Hause (Spitex) und an Krankenpflege im Pflegeheim und dessen Finanzierung, die
+Förderung der Ausbildung des Pflegepersonals und das Verfahren. *
 1
 
-2
-
-Es legt die Grundsätze für die Bestimmung und die Übernahme der Kosten der Pflegeleistungen sowie das Verfahren fest.
 3
 
-Die Finanzierung der mit den Pflegeleistungen zusammenhängenden weiteren Leistungen richtet sich nach den Bestimmungen des Gesundheitsgesetzes vom 13. September
-20053 und des Sozialhilfegesetzes vom 24. Oktober 19894.
-
+Die Planung und Steuerung, die Anerkennung und die Aufsicht sowie die Finanzierung
+von sozialen Einrichtungen richten sich nach dem Gesetz über soziale Einrichtungen
+vom 19. März 20073. *
 1
 2
 3
-4
 
 *
 
 KR 2010 1363
-SR 832.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SRL Nr. 800
-SRL Nr. 892
+SR 832.10
+SRL Nr. 894
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 
 K 2010 2622 | G 2010 276
@@ -56,11 +57,93 @@ K 2010 2622 | G 2010 276
 
 Nr. 867
 
+1a Bewilligungen und Aufsicht *
+§ 1a *
+
+Bewilligungspflichtige Einrichtungen
+Einrichtungen, die gewerbsmässig Betagten, Personen mit Behinderungen oder Betreuungsbedürftigen Unterkunft, Betreuung und Pflege gewähren, benötigen eine Bewilligung der zuständigen kantonalen Behörde und unterstehen deren Aufsicht.
+1
+
+2
+
+Keine Bewilligung nach diesem Gesetz erfordert
+a.
+die Aufnahme von Personen in Einrichtungen, die nach dem Gesundheitsgesetz
+vom 13. September 20054 oder dem Gesetz über soziale Einrichtungen5 einer besonderen Aufsicht des Kantons unterstehen oder die für den Straf- und Massnahmenvollzug vom Bundesamt für Justiz anerkannt sind,
+b.
+die Pflege von Verwandten in gerader Linie, von Geschwistern, Ehegatten, eingetragenen Partnerinnen und Partnern oder von Konkubinatspartnerinnen und -partnern.
+3
+Die Aufnahme von Kindern und Jugendlichen in Familien-, Tages- und Heimpflege
+richtet sich nach eidgenössischem Recht.
+4
+
+Die Bewilligungspflicht und die Aufsicht für Organisationen der Krankenpflege und
+der Hilfe zu Hause (Spitex) richten sich nach den Bestimmungen des Gesundheitsgesetzes.
+
+§ 1b *
+
+Bewilligungsvoraussetzungen
+Die Bewilligung wird erteilt, wenn das Wohlergehen der beherbergten, betreuten und
+gepflegten Personen gewährleistet ist. Insbesondere müssen eine dem Angebot angemessene ärztliche, pflegerische und soziale Betreuung mit entsprechend qualifiziertem Personal sichergestellt und die dafür notwendigen Einrichtungen vorhanden sein.
+1
+
+2
+
+Die Bewilligung kann mit Auflagen und Bedingungen verbunden und befristet werden.
+
+3
+
+Der Regierungsrat regelt die Einzelheiten zu den Bewilligungsvoraussetzungen in der
+Verordnung.
+
+§ 1c *
+
+Bewilligungsentzug und Aufnahmeverbot
+Die Bewilligung wird entzogen oder die bewilligungsfreie Aufnahme wird untersagt,
+wenn das Wohlergehen der beherbergten, betreuten und gepflegten Personen nicht mehr
+gewährleistet ist, insbesondere wenn
+a.
+eine angemessene ärztliche, pflegerische und soziale Betreuung oder die notwendigen Einrichtungen fehlen,
+b.
+wenn Auflagen und Bedingungen nicht eingehalten werden,
+c.
+wenn gesetzliche Bestimmungen verletzt werden.
+1
+
+4
+5
+
+SRL Nr. 800
+SRL Nr. 894
+
+Nr. 867
+
+3
+
+2
+
+Die zuständige kantonale Behörde kann die sofortige Schliessung der Einrichtung anordnen oder die bewilligungsfreie Aufnahme sofort untersagen, wenn eine ernsthafte
+Gefahr besteht oder droht.
+
+§ 1d *
+
+Aufsicht
+Die zuständige kantonale Behörde überprüft die Erfüllung der Bewilligungsvoraussetzungen mittels Erhebung von Qualitätskennzahlen und periodischer Besuche in den Einrichtungen. Sie kann die Auswertung der Qualitätskennzahlen veröffentlichen. Der Regierungsrat regelt die Einzelheiten der Aufsicht in der Verordnung.
+1
+
+2
+
+Die Einrichtungen sind verpflichtet, der zuständigen kantonalen Behörde alle erforderlichen Unterlagen für die Aufsicht bereitzustellen, die erforderlichen Auskünfte zu erteilen und ihr jederzeit Zutritt zu den Räumlichkeiten zu gewähren.
+
+1b Krankenpflege und Hilfe zu Hause und
+Krankenpflege im Pflegeheim *
+1b.1 Begriffe *
 § 2
 
-Begriffe
-Pflegeleistungen im Sinn dieses Gesetzes sind Leistungen der ambulanten Krankenpflege und der Krankenpflege im Pflegeheim sowie der Akut- und Übergangspflege gemäss Krankenversicherungsrecht, welche auf ärztliche Anordnung hin oder im ärztlichen
-Auftrag von anerkannten Leistungserbringern der Krankenversicherung erbracht werden.
+*
+Pflegeleistungen im Sinn dieses Gesetzes sind Leistungen der Krankenpflege gemäss
+Artikel 25a KVG6, welche aufgrund einer ärztlichen Anordnung und eines ausgewiesenen Pflegebedarfs ambulant, auch in Tages- oder Nachtstrukturen, oder im Pflegeheim
+von anerkannten Leistungserbringern der obligatorischen Krankenpflegeversicherung erbracht werden. *
 1
 
 2
@@ -70,11 +153,88 @@ a.
 Pflegefachfrauen und -männer,
 b.
 Organisationen der Krankenpflege und der Hilfe zu Hause,
-c.
-Pflegeheime.
+c. * Pflegeheime,
+d. * andere Personen und Betriebe, die Leistungen der Krankenpflege nach Artikel 25a
+KVG erbringen und abrechnen dürfen.
 
-2 Kostenübernahme
-2.1 Gemeinsame Bestimmungen
+6
+
+SR 832.10
+
+4
+
+Nr. 867
+
+1b.2 Sicherstellung der Versorgung *
+§ 2a *
+
+Grundsatz
+Die Gemeinden stellen ein angemessenes ambulantes und stationäres Angebot für die
+Betreuung und Pflege von Betagten und Pflegebedürftigen sicher. Namentlich sorgen sie
+für eine angemessene Krankenpflege und Hilfe zu Hause (Spitex), auch in Tages- und
+Nachtstrukturen, und eine angemessene Krankenpflege im Pflegeheim sowie für einen
+angemessenen Mahlzeitendienst.
+1
+
+2
+
+Sie können diese Aufgaben privaten oder öffentlich-rechtlichen Leistungserbringern
+übertragen.
+3
+
+Die Gemeinden tragen die Kosten, soweit sie insbesondere nicht durch Vergütungen
+der betreuten Personen und der Versicherer gedeckt sind. Mit Ausnahme der Übernahme
+des Restfinanzierungsbeitrages nach § 6 besteht eine Kostentragungspflicht nur aufgrund eines Leistungsauftrages.
+
+§ 2b *
+
+Pflegeheimplanung
+Der Regierungsrat erstellt unter Mitwirkung der Gemeinden mindestens alle acht Jahre
+eine Planung für eine bedarfsgerechte Versorgung mit Krankenpflege im Pflegeheim für
+die Bevölkerung des Kantons, wobei private Trägerschaften angemessen einzubeziehen
+sind.
+1
+
+2
+
+Die Pflegeheimplanung richtet sich nach den Bestimmungen des Krankenversicherungsrechts. Sie berücksichtigt den Grundsatz «ambulant vor stationär» sowie das
+Angebot und den Bedarf an ambulanter Krankenpflege, auch in Tages- und Nachtstrukturen.
+3
+
+Für die Pflegeheimplanung bilden die Gemeinden maximal sechs geografisch zusammenhängende Planungsregionen. Der Regierungsrat bestätigt die Zusammensetzung der
+Planungsregionen in der Planung. Er entscheidet in Streitfällen über die Zugehörigkeit
+einer Gemeinde zu einer Planungsregion endgültig.
+4
+
+Die zuständige kantonale Behörde koordiniert die Planung.
+
+§ 2c *
+
+Pflegeheimliste
+Der Regierungsrat erlässt gestützt auf die Pflegeheimplanung die Pflegeheimliste. Darin aufgeführt sind die Einrichtungen, die notwendig sind, um das in der Planung für die
+Gewährleistung der Versorgung bestimmte Angebot an Krankenpflege im Pflegeheim sicherzustellen.
+1
+
+Nr. 867
+
+5
+
+2
+
+In die Pflegeheimliste aufgenommen werden nur Einrichtungen, die ein bedarfsgerechtes Angebot erbringen, den Nachweis über die Erfüllung der Anforderungen von Artikel
+39 Absatz 1a–c KVG7 erbringen und über eine Betriebsbewilligung gemäss den §§ 1a ff.
+verfügen. Das Erfordernis der Bewilligung entfällt für Einrichtungen, die bereits nach
+dem Gesetz über soziale Einrichtungen8 anerkannt sind.
+3
+
+Der Regierungsrat hört vor einer Anpassung der Pflegeheimliste die betroffenen
+Gemeinden in geeigneter Weise an.
+
+1b.3 Pflegefinanzierung *
+1b.3.1 Gemeinsame Bestimmungen *
+
+2…*
+2.1 … *
 § 3
 
 Tarifschutz
@@ -87,13 +247,63 @@ Tarife halten und dürfen für Pflegeleistungen keine weiter gehenden Vergütung
 Vorbehalten bleibt die freiwillige Übernahme von Kosten für Pflegeleistungen durch
 die anspruchsberechtigte Person in den Fällen von § 8 Absatz 1.
 
+§ 3a *
+
+Kostenrechnung
+Die Leistungserbringer verfügen über geeignete Führungsinstrumente; insbesondere
+führen sie zur Ermittlung ihrer Betriebs- und Investitionskosten und zur Erfassung ihrer
+Leistungen nach einheitlicher Methode eine Kostenrechnung und eine Leistungsstatistik.
+1
+
+2
+
+Der Regierungsrat regelt die Einzelheiten der Kostenrechnung und der Leistungsstatistik.
+
+7
+8
+
+SR 832.10
+SRL Nr. 894
+
+6
+
+Nr. 867
+
+§ 3b *
+
+Einsichtsrecht und Herausgabepflicht
+Die Gemeinden und die zuständige kantonale Behörde können für die Beurteilung der
+Wirtschaftlichkeit, für Betriebsvergleiche, für die Pflegeheimplanung, für die Bestimmung des Restfinanzierungsbeitrages und für die Förderung der Ausbildung die Kostenrechnung, die Leistungsstatistik und die Jahresrechnung (Bilanz und Erfolgsrechnung)
+der Leistungserbringer einsehen. Die Leistungserbringer haben die Unterlagen auf Verlangen herauszugeben.
+1
+
+2
+
+Das Einsichtsrecht steht auch allfälligen Dritten zu, die von den Gemeinden und der
+zuständigen kantonalen Behörde mit der Beurteilung der Wirtschaftlichkeit und mit
+Betriebsvergleichen beauftragt worden sind.
+
+§ 3c *
+
+Betriebsvergleiche
+Die Gemeinden und die zuständige kantonale Behörde können Betriebsvergleiche
+durchführen, insbesondere zu den Kosten und der Qualität der Leistungserbringung. Sie
+dürfen das Ergebnis der Betriebsvergleiche veröffentlichen.
+1
+
+2
+
+Sie können Dritte mit der Durchführung von Betriebsvergleichen beauftragen.
+
 § 4
 
 Grundsätze der Rechnungstellung
 Der Regierungsrat legt die Grundsätze für die Rechnungstellung durch die Leistungserbringer durch Verordnung fest.
 1
 
-2.2 Krankenpflege ambulant oder im Pflegeheim
+1b.3.2 Krankenpflege ambulant oder im Pflegeheim *
+
+2.2 … *
 § 5
 
 Beitrag der anspruchsberechtigten Person
@@ -109,7 +319,7 @@ Für die ambulante Krankenpflege von Kindern und Jugendlichen bis zum vollendete
 
 Nr. 867
 
-3
+7
 
 § 6
 
@@ -120,15 +330,20 @@ der Pflegeleistungen, die nicht von Sozialversicherungen und dem Beitrag der ans
 
 2
 
-Der Aufenthalt in einem Pflegeheim begründet keine neue Zuständigkeit. Personen mit
-Wohnsitz in einem anderen Kanton haben dem Pflegeheim vor Behandlungsbeginn eine
-Kostengutsprache ihres Wohnkantons oder ihrer Wohnsitzgemeinde betreffend die Übernahme des Restfinanzierungsbeitrages einzureichen. Andernfalls hat das Pflegeheim die
-Aufnahme zu verweigern.
+Der Aufenthalt in einem Pflegeheim begründet keine neue Zuständigkeit für die Restfinanzierung. Hat die anspruchsberechtigte Person ihren Wohnsitz innerhalb der letzten
+fünf Jahre vor dem pflegebedingten Eintritt in das Pflegeheim oder dem Entstehen der
+dauerhaften Pflegebedürftigkeit im Pflegeheim gewechselt, ist diejenige Gemeinde zuständig, in welcher die anspruchsberechtigte Person während dieser Zeit am längsten
+Wohnsitz hatte. *
+2bis
+
+Personen mit Wohnsitz in einem anderen Kanton haben dem Pflegeheim vor Behandlungsbeginn eine Kostengutsprache ihres Wohnkantons oder ihrer Wohnsitzgemeinde
+betreffend die Übernahme des Restfinanzierungsbeitrages einzureichen. Andernfalls hat
+das Pflegeheim die Aufnahme zu verweigern. *
 3
 
 Bei Personen in einer anerkannten sozialen Einrichtung, die auf der Pflegeheimliste des
 Regierungsrates aufgeführt ist, richtet sich die Übernahme des Restfinanzierungsbeitrages in Abweichung von Absatz 1 nach § 28 des Gesetzes über soziale Einrichtungen
-vom 19. März 20075. *
+vom 19. März 20079. *
 
 § 7
 
@@ -139,35 +354,43 @@ Einwohner zu übernehmenden Restfinanzierungsbeitrages bei der ambulanten Kranke
 
 2
 
-Der Regierungsrat legt die Grundsätze der Bestimmung des Restfinanzierungsbeitrages
-durch Verordnung fest.
+Der Restfinanzierungsbeitrag deckt die Kosten der Pflegeleistungen, einschliesslich der
+Kosten der Ausbildung des Pflegepersonals. Er darf keine Kostenanteile für übrige Leistungen, wie insbesondere Hauswirtschaft, Betreuung und Aufenthalt, enthalten. Er orientiert sich an den Pflegekosten jener Leistungserbringer, welche die Pflegeleistung in der
+notwendigen Qualität effizient und günstig erbringen. Der Regierungsrat legt die Grundsätze zur Bestimmung des Restfinanzierungsbeitrages durch Verordnung fest. *
+3
+
+Die Vereinbarung über den Restfinanzierungsbeitrag kann mit einer Frist von mindestens sechs Monaten auf das Ende des Kalenderjahres gekündigt werden. *
+
+9
+
+SRL Nr. 894
+
+8
+
+Nr. 867
 
 § 8
 
 Fehlen einer Vereinbarung über den Restfinanzierungsbeitrag
 Bezieht die anspruchsberechtigte Person Pflegeleistungen bei einem Leistungserbringer, mit welchem ihre Wohnsitzgemeinde keine Vereinbarung über den Restfinanzierungsbeitrag abgeschlossen hat, übernimmt diese die ausgewiesenen Pflegekosten dieses
-Leistungserbringers, höchstens jedoch den Restfinanzierungsbeitrag, der für ihre Vertragsleistungserbringer gilt. Bei Notfallplatzierungen übernimmt die Wohnsitzgemeinde
-die ausgewiesenen Kosten des Leistungserbringers für maximal fünf Arbeitstage.
+Leistungserbringers, höchstens jedoch im Umfang des Restfinanzierungsbeitrages, der
+für ihre Vertragsleistungserbringer gilt. *
 1
 
 2
 
 Ist die Wahl des Leistungserbringers dadurch begründet, dass die Wohnsitzgemeinde
-der anspruchsberechtigten Person keine geeigneten Pflegeleistungen bei einem Vertragsleistungserbringer anbieten kann, übernimmt sie die ausgewiesenen Kosten des Leistungserbringers.
+der anspruchsberechtigten Person keine geeigneten Pflegeleistungen bei einem Vertragsleistungserbringer anbieten kann, übernimmt sie die ausgewiesenen Pflegekosten des
+Leistungserbringers. Dies gilt auch bei Notfallplatzierungen für die Dauer von maximal
+fünf Arbeitstagen. *
 3
 
-Für den Ausweis der Kosten gelten die Grundsätze der Bestimmung des Restfinanzierungsbeitrages nach § 7 Absatz 2. Die Leistungserbringer haben der Wohnsitzgemeinde
-auf Verlangen Einsicht in ihre Geschäftsbücher zu geben.
+Der Ausweis der Kosten und die Bestimmung des Restfinanzierungsbeitrages richten
+sich nach § 7 Absatz 2. *
 
-5
+1b.3.3 Akut- und Übergangspflege *
 
-SRL Nr. 894
-
-4
-
-Nr. 867
-
-2.3 Akut- und Übergangspflege
+2.3 … *
 § 9
 
 Festsetzung des kantonalen Anteils
@@ -191,6 +414,10 @@ Der Regierungsrat legt einheitliche Kriterien für die Bedarfsabklärung der Aku
 Verordnung in geeigneter Weise beizuziehen.
 1
 
+Nr. 867
+
+9
+
 § 12
 
 Leistungserbringer
@@ -206,22 +433,17 @@ Die Gemeinden sorgen dafür, dass in der ambulanten Krankenpflege und in der Kra
 2
 
 Der Regierungsrat kann Verbände von Leistungserbringern im Sinn von § 2 Absatz 2
-ermächtigen, bei allen Leistungserbringern, die Beiträge nach diesem Gesetz erhalten,
-einen Beitrag zu erheben und an diejenigen Leistungserbringer zu verteilen, die Pflegepersonal ausbilden. Der Beitrag ist zweckgebunden für die Ausbildung zu verwenden.
+ermächtigen, bei allen Leistungserbringern, die im Kanton Luzern Leistungen gemäss
+Artikel 25a KVG10 erbringen, einen Beitrag zu erheben und an diejenigen Leistungserbringer zu verteilen, die Betreuungs- und Pflegepersonal ausbilden. Der Beitrag ist
+zweckgebunden für die Ausbildung zu verwenden. *
 3
 
 Von Leistungserbringern, die sich bereits mittels Verbandsbeitrag an der Ausbildung
-beteiligen oder in einen Berufsbildungsfonds einbezahlen, dürfen keine Beiträge gemäss
-Absatz 2 erhoben werden.
-
-Nr. 867
-
-5
-
+beteiligen, Zahlungen in einen Berufsbildungsfonds leisten oder einer Ausbildungsverpflichtung nach den Bestimmungen des Spitalgesetzes vom 11. September 200611 unterstehen, dürfen keine Beiträge gemäss Absatz 2 erhoben werden. *
 4
 
-Der Beitrag eines Leistungserbringers an die Ausbildung gemäss den Absätzen 2 und 3
-ist bei der Bestimmung des Restfinanzierungsbeitrages nach den §§ 7 und 8 zu berücksichtigen.
+…*
+
 5
 
 Der Regierungsrat regelt die Einzelheiten, insbesondere die Organisation, die Höhe des
@@ -236,6 +458,16 @@ Die Gemeinden sorgen zusammen mit den Krankenversicherern und den Leistungserbri
 einen Beitrag der Gemeinden an die Kosten der Pflegeleistungen.
 1
 
+10
+11
+
+SR 832.10
+SRL Nr. 800a
+
+10
+
+Nr. 867
+
 § 15
 
 Anmeldung
@@ -247,66 +479,103 @@ bei der zuständigen Gemeinde geltend zu machen.
 
 Rechtsverweis
 Soweit das KVG nichts anderes bestimmt, gelten für das Beitragsverhältnis und das
-Verfahren die Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 20006. Den Gemeinden kommt dabei die Rolle eines Versicherungsträgers zu.
+Verfahren die Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 200012. Den Gemeinden kommt dabei die Rolle eines Versicherungsträgers zu.
 1
 
 § 17
 
 Rechtsschutz
-Das Recht zur Einsprache und Beschwerde richtet sich nach den Bestimmungen des
-Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts.
+Entscheide der zuständigen Behörde über die Betriebsbewilligung und die bewilligungsfreie Aufnahme können nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 197213 angefochten werden. *
 1
+
+2
+
+Die Beschwerde gegen Entscheide des Regierungsrates über die Pflegeheimliste richtet
+sich nach den Bestimmungen des Bundesgesetzes über die Krankenversicherung 14. *
+3
+
+Das Recht zur Einsprache und Beschwerde gegen Entscheide der Gemeinden im Zusammenhang mit dem Restfinanzierungsbeitrag an die ambulante Krankenpflege und die
+Krankenpflege im Pflegeheim und mit dem Beitrag an die Akut- und Übergangspflege
+richtet sich nach den Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des
+Sozialversicherungsrechts15. *
 
 5 Schlussbestimmungen
 § 18
 
-Evaluation
-Der Regierungsrat und die Gemeinden sorgen gemeinsam für eine Evaluation der finanziellen Auswirkungen.
+Monitoring *
+Das Gesundheits- und Sozialdepartement und die Gemeinden sorgen gemeinsam für
+ein Monitoring der finanziellen Auswirkungen. *
 1
-
-6
-
-SR 830.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-6
-
-Nr. 867
 
 2
 
-Der Regierungsrat unterbreitet dem Kantonsrat spätestens fünf Jahre nach Inkrafttreten
-dieses Gesetzes einen Bericht über diese Evaluation und schlägt allenfalls Massnahmen
-vor.
+12
+13
+14
+15
+
+…*
+
+SR 830.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SRL Nr. 40
+SR 832.10
+SR 830.1
+
+Nr. 867
 
 § 19
 
+11
 Änderung von Erlassen
 
-Folgende Erlasse werden gemäss Anhang7 geändert:
+Folgende Erlasse werden gemäss Anhang16 geändert:
 a.
-Gesundheitsgesetz vom 13. September 20058,
+Gesundheitsgesetz vom 13. September 200517,
 b.
 Einführungsgesetz zum Bundesgesetz über die Krankenversicherung vom
-23. März 19989,
+23. März 199818,
 c.
-Gesetz über die Ergänzungsleistungen zur AHV/IV vom 10. September 2007 10,
+Gesetz über die Ergänzungsleistungen zur AHV/IV vom 10. September 2007 19,
 d.
-Sozialhilfegesetz vom 24. Oktober 198911.
+Sozialhilfegesetz vom 24. Oktober 198920.
 1
 
-§ 20
+§ 19a *
 
-Inkrafttreten
-Das Gesetz tritt am 1. Januar 2011 in Kraft. Es unterliegt dem fakultativen Referendum12.
+Übergangsbestimmung der Änderung vom 7. November 2016
+Nach bisherigem Recht erteilte Bewilligungen der Gemeinden für Einrichtungen, die
+gewerbsmässig bis zu drei Betagten, Personen mit Behinderungen oder Betreuungsbedürftigen Unterkunft, Betreuung und Pflege gewähren, erlöschen nach Ablauf eines
+Jahres seit Inkrafttreten der Änderung dieses Gesetzes vom 7. November 2016 21. Für die
+Weiterführung des Betriebs hat dessen Inhaber oder Inhaberin bei der zuständigen
+kantonalen Behörde eine neue Bewilligung zu beantragen.
 1
 
-7
+2
 
-8
-9
-10
-11
-12
+Pflegeheime der Gemeinden, die neu der Bewilligungspflicht nach § 1a unterstehen,
+müssen innert fünf Jahren seit Inkrafttreten der Änderung dieses Gesetzes vom 7. November 2016 über die erforderliche Bewilligung verfügen.
+3
+
+Pflegeheime müssen bis spätestens drei Jahre nach Inkrafttreten der Änderung dieses
+Gesetzes vom 7. November 2016 über die vom Regierungsrat bestimmte einheitliche
+Kostenrechnung verfügen.
+
+§ 19b *
+
+Aufhebung eines Erlasses
+Das Gesetz über Angebote für Betagte und Pflegebedürftige sowie über die Aufnahme
+von Personen in Privathaushalte, Heime und sonstige Einrichtungen vom 24. Oktober
+198922 wird aufgehoben.
+1
+
+16
+
+17
+18
+19
+20
+21
+22
 
 Die Erlassänderungen, die der Kantonsrat am 13. September 2010 zusammen mit dem Pflegefinanzierungsgesetz beschlossen hat, bilden gemäss § 19 einen Bestandteil dieses Gesetzes. Sie wurden in
 einem Anhang wiedergegeben, der am 27. November 2010 in der Gesetzessammlung veröffentlicht
@@ -316,34 +585,309 @@ SRL Nr. 800
 SRL Nr. 865
 SRL Nr. 881
 SRL Nr. 892
+SRL Nr. 867 (G 2017-008)
+G 1990 225 (SRL Nr. 892c)
+
+12
+
+Nr. 867
+
+§ 20
+
+Inkrafttreten
+Das Gesetz tritt am 1. Januar 2011 in Kraft. Es unterliegt dem fakultativen Referendum23.
+1
+
+23
+
 Die Referendumsfrist lief am 17. November 2010 unbenützt ab (K 2010 3367).
 
 Nr. 867
 
-7
+13
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Erlasstitel
+Titel 1
+§1
+§ 1 Abs. 1
+§ 1 Abs. 1, a.
+§ 1 Abs. 1, b.
+§ 1 Abs. 2
+§ 1 Abs. 3
+Titel 1a
+§ 1a
+§ 1b
+§ 1c
+§ 1d
+Titel 1b
+Titel 1b.1
+§2
+§ 2 Abs. 1
+§ 2 Abs. 2, c.
+§ 2 Abs. 2, d.
+Titel 1b.2
+§ 2a
+§ 2b
+§ 2c
+Titel 1b.3
+Titel 1b.3.1
+Titel 2
+Titel 2.1
+§ 3a
+§ 3b
+§ 3c
+Titel 1b.3.2
+Titel 2.2
+§ 6 Abs. 2
+§ 6 Abs. 2bis
 § 6 Abs. 3
+§ 7 Abs. 2
+§ 7 Abs. 3
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 8 Abs. 3
+Titel 1b.3.3
+Titel 2.3
+§ 13 Abs. 2
+§ 13 Abs. 3
+§ 13 Abs. 4
+§ 17 Abs. 1
+§ 17 Abs. 2
+§ 17 Abs. 3
+§ 18
+§ 18 Abs. 1
+§ 18 Abs. 2
+§ 19a
+§ 19b
 
 Beschlussdatum
 13.09.2010
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
 01.12.2014
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
 
 Inkrafttreten
 01.01.2011
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
 01.07.2015
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
 
 Änderung
 Erstfassung
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+eingefügt
 eingefügt
 
 Fundstelle G
 K 2010 2622 | G 2010 276
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
 G 2015 66
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
 
-8
+14
 
 Nr. 867
 
@@ -351,19 +895,279 @@ Nr. 867
 Beschlussdatum
 13.09.2010
 01.12.2014
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
+07.11.2016
 
 Inkrafttreten
 01.01.2011
 01.07.2015
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
 
 Element
 Erlass
 § 6 Abs. 3
+Erlasstitel
+Titel 1
+§1
+§ 1 Abs. 1
+§ 1 Abs. 1, a.
+§ 1 Abs. 1, b.
+§ 1 Abs. 2
+§ 1 Abs. 3
+Titel 1a
+§ 1a
+§ 1b
+§ 1c
+§ 1d
+Titel 1b
+Titel 1b.1
+§2
+§ 2 Abs. 1
+§ 2 Abs. 2, c.
+§ 2 Abs. 2, d.
+Titel 1b.2
+§ 2a
+§ 2b
+§ 2c
+Titel 1b.3
+Titel 1b.3.1
+Titel 2
+Titel 2.1
+§ 3a
+§ 3b
+§ 3c
+Titel 1b.3.2
+Titel 2.2
+§ 6 Abs. 2
+§ 6 Abs. 2bis
+§ 7 Abs. 2
+§ 7 Abs. 3
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 8 Abs. 3
+Titel 1b.3.3
+Titel 2.3
+§ 13 Abs. 2
+§ 13 Abs. 3
+§ 13 Abs. 4
+§ 17 Abs. 1
+§ 17 Abs. 2
+§ 17 Abs. 3
+§ 18
+§ 18 Abs. 1
+§ 18 Abs. 2
+§ 19a
+§ 19b
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+eingefügt
 eingefügt
 
 Fundstelle G
 K 2010 2622 | G 2010 276
 G 2015 66
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
+G 2017-008
