@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "413.28"
 title: "Vereinbarung über die Thurgauisch-Schaffhauserische Maturitätsschule für Erwachsene"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/86980/de"
+version: "2017-02-01"
+source: "https://www.lexfind.ch/tolv/86984/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17661"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Vereinbarung über die Thurgauisch-Schaffhauserische
 Maturitätsschule für Erwachsene1)
-vom 13. April 1993 (Stand 1. Januar 2005)
+vom 13. April 1993 (Stand 1. Februar 2017)
 
 Die Kantone Thurgau und Schaffhausen
 vereinbaren:
@@ -28,8 +28,7 @@ Frauenfeld.
 § 2*
 Zweck
 1 Die Maturitätsschule führt Erwachsene zur Maturität und erteilt ihnen nach erfolgreichem Abschluss ein schweizerisch anerkanntes Maturitätszeugnis.
-2 Sie führt einen Kurs zur Vorbereitung von Personen mit einer Berufsmaturität auf
-die schweizerisch anerkannte Ergänzungsprüfung zur generellen Zulassung für universitäre Hochschulen.
+2 Sie führt einen Kurs zur Vorbereitung von Personen mit einer Berufs- oder Fachmaturität auf die schweizerisch anerkannte Ergänzungsprüfung zur generellen Zulassung für universitäre Hochschulen. *
 § 3
 Schulort
 1 Schulort ist Frauenfeld.
@@ -83,7 +82,7 @@ g.
 Überwachung der Schulführung durch Schulbesuche;
 h.
 Bewilligung der zu führenden Klassen;
-i. * Regelung des Kurses zur Vorbereitung auf die schweizerisch anerkannte Ergänzungsprüfung für Personen mit einer Berufsmaturität;
+i. * Regelung des Kurses zur Vorbereitung auf die schweizerisch anerkannte Ergänzungsprüfung für Personen mit einer Berufs- oder Fachmaturität;
 k.
 Wahl der Experten für die Maturitätsprüfungen;
 l.
@@ -194,36 +193,46 @@ Maturitätsschule für Erwachsene - Vereinbarung TG/SH
 Element
 Erlass
 §2
+§ 2 Abs. 2
 §4
 § 6 Abs. 2, b.
+§ 6 Abs. 2, i.
 § 6 Abs. 2, i.
 
 Beschluss
 13.04.1993
 26.10.2004
+17.01.2017
 26.10.2004
 26.10.2004
 26.10.2004
+17.01.2017
 
 Inkrafttreten
 01.01.1994
 01.01.2005
+01.02.2017
 01.01.2005
 01.01.2005
 01.01.2005
+01.02.2017
 
 Änderung
 Erstfassung
 geändert
+geändert
 aufgehoben
+geändert
 geändert
 geändert
 
 Amtsblatt
 40/1993
 44/2004
+3/2017
 44/2004
 44/2004
 44/2004
+3/2017
 
 5
