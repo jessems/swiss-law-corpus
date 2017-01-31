@@ -3,624 +3,833 @@ jurisdiction: "VS"
 number: "741.104"
 title: "Reglement über den Tarif der Gebühren und Kosten im Bereich der Zulassung von Personen und Fahrzeugen zum Strassenverkehr"
 lang: "fr"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/98273/fr"
+version: "2017-02-01"
+source: "https://www.lexfind.ch/tolv/98275/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19261"
 format: "pdf"
 ---
 
 741.104
--1-
 
 Règlement
 fixant le tarif des émoluments et des frais en
-matière d'admission des personnes et des véhicules
-à la circulation routière
-du 18 mars 2003
+matière d'admission des personnes et des
+véhicules à la circulation routière
+du 30.11.2016 (état 01.02.2017)
+
 Le Conseil d'Etat du canton du Valais
-vu la loi fédérale du 19 décembre 1958 sur la circulation routière (LCR) et
-l'ordonnance du 27 octobre 1976 réglant l'admission des personnes et des
-véhicules à la circulation routière;
-vu l'article premier, lettre g de la loi d'application de la LCR du 30 septembre
-1987;
+vu la loi fédérale sur la circulation routière du 19 décembre 1958 et l'ordonnance réglant l'admission des personnes et des véhicules à la circulation
+routière du 27 octobre 1976;
+vu l'article 1 lettre g de la loi d'application de la de la législation fédérale sur
+la circulation routière du 30 septembre 1987;
 vu la loi fixant le tarif des frais et dépens devant les autorités judiciaires ou
 administratives du 14 mai 1998;
-vu l'art. 88 de la loi sur l'organisation des Conseils et les rapports entre les
-pouvoirs du 28 mars 1996;
-sur la proposition du département de l'économie, des institutions et de la
-sécurité,
+vu l'article 88 de la loi sur l'organisation des Conseils et les rapports entre
+les pouvoirs du 28 mars 1996;
+sur la proposition du Département de la formation et de la sécurité,
 arrête:
-Article premier
+Art. 1
+
 Champ d'application
+
+Le service de la circulation routière et de la navigation (ci-après: SCN),
+perçoit les émoluments et les frais énumérés aux articles 2 à 13 ci-après
+en matière d’admission des personnes et des véhicules à la circulation routière.
 1
-Le service de la circulation routière et de la navigation, perçoit les
-émoluments et les frais énumérés aux articles 2 à 15 ci-après en matière
-d'admission des personnes et des véhicules à la circulation routière.
+
 2
+
 Les droits de timbre sont perçus en sus.
 
-Section 1:
+* Tableaux des modifications à la fin du document
+
+1
+
+741.104
+1 Admission des personnes à la circulation
 Art. 2
-1.1
-1.2
-1.3
+1
+
+Permis d'élève conducteur:
+
+a)
+b)
+
+c)
+
+délivrance d'un permis d'élève conducteur
+établissement d'un duplicata ou d'un nouveau
+permis d'élève conducteur suite à perte, vol ou
+toute autre circonstance nécessitant son remplacement
+changement d'adresse avec établissement du
+permis d’élève
 
 Art. 3
-1.1
-1.2
-1.3
-1.4
+1
 
-Admission des personnes à la circulation
 Permis d'élève conducteur
+Fr. 60
 
-Délivrance du premier permis
-Délivrance des permis suivants
-Etablissement d'un duplicata ou d'un nouveau permis
-d'élève conducteur suite à perte, vol ou toute autre
-circonstance nécessitant son remplacement
-
-Fr.
-Fr.
-Fr.
-
-60.-50.-30.--
-
-Fr.
-Fr.
-Fr.
-
-20.-30.-60.--
-
-Fr.
-
-40.--
+Fr. 30
+Fr. 10
 
 Examens de conduite
-Autorisation de se présenter à l'examen théorique
-Examens théoriques de base
-Examen théorique complémentaire pour les catégories
-C ou D ou les sous-catégories C1 ou D1
-Examen portant sur la théorie complémentaire exigée
+
+Examens de conduite:
+
+a)
+b)
+
+c)
+d)
+
+e)
+
+f)
+g)
+
+autorisation de se présenter à un examen ou à
+une course de contrôle
+établissement d'une nouvelle autorisation suite à
+perte, vol, changement d’adresse ou toute autre
+circonstance nécessitant son remplacement
+examens théoriques de base
+examen théorique complémentaire pour les catégories C ou D ou les sous-catégories C1 ou
+D1
+examen portant sur la théorie complémentaire
+exigée pour la délivrance de l'autorisation de
+transporter des personnes à titre professionnel
+aux titulaires d'un permis de conduire des catégories B ou C, des sous-catégories B1 ou C1 ou
+de la catégorie spéciale F
+examen théorique individuel sur requête
+examen pratique:
+1.
+catégorie A, sous-catégorie A1
+2.
+catégories B, BE, DE, sous-catégories, B1,
+C1E, D1E et catégorie spéciale F
+3.
+catégorie C, CE, sous-catégories C1, D1
+
+Fr. 20
+
+Fr. 10
+Fr. 30
+
+Fr. 80
+
+Fr. 40
+Fr. 90
+Fr. 80
+Fr. 90
+Fr. 135
+
+2
 
 741.104
--2pour la délivrance de l'autorisation de transporter des
-personnes à titre professionnel aux titulaires d'un
-permis de conduire des catégories B ou C, des souscatégories B1 ou C1 ou de la catégorie spéciale F
-1.5 Examen oral sur requête
-1.6 Répétition de l'examen théorique de base, de l'examen
-portant sur la théorie complémentaire, de l'examen oral:
-émolument identique à celui prévu sous chiffres 1.2,
-1.3, 1.4 et 1.5
-1.7 Examen pratique
-1.7.1 Catégorie A, sous-catégorie A1
-1.7.2 Catégories B, BE, DE, sous-catégories, B1, C1, C1E,
-D1E et catégorie spéciale F
-1.7.3 Catégorie C, CE, sous-catégorie D1
-1.7.4 Catégorie D
-1.7.5 Examen complémentaire pratique exigé pour la
-délivrance de l'autorisation d'effectuer des transports à
-titre professionnel aux titulaires d'un permis de
-conduire des catégories B ou C, des sous-catégories B1
+4.
+5.
+
+h)
+i)
+
+j)
+
+k)
+l)
+m)
+
+catégorie D
+Fr. 180
+examen complémentaire pratique exigé
+pour la délivrance de l'autorisation d'effectuer des transports à titre professionnel
+aux titulaires d'un permis de conduire des
+catégories B ou C, des sous-catégories B1
 ou C1 ou de la catégorie spéciale F
-1.8 Répétition de l'examen pratique: émolument identique à
-celui prévu sous chiffres 1.7.1, 1.7.2, 1.7.3, 1.7.4 et 1.7.5
-1.9 Examens particuliers:
-Pour les examens particuliers suivants ordonnés par
-l'autorité, il sera perçu un émolument fixé entre Fr. 30.-et Fr. 180.-- selon l'importance de la prestation si
-l'émolument pour cette dernière n'est pas prévu dans le
-présent règlement: nouvel examen théorique et/ou
-pratique, course de contrôle, examen pratique de
-conduite d'un véhicule adapté à un handicap, test
-d'aptitude (Beck), examen pratique des catégories G ou
-M, tout autre examen particulier
-1.10 Examen théorique, pratique ou particulier non
-décommandé 3 jours ouvrables avant le jour fixé:
-émolument prévu pour l'examen sollicité ou ordonné
-1.11 Annulation dans le délai fixé d'un rendez-vous pour un
-examen pratique
-1.12 Autorisation de subir l'examen de conduite (théorie
-et/ou pratique) dans un autre canton
+Fr. 90
+examen théorique OACP
+Fr. 80
+examens particuliers: pour les examens particuliers suivants ordonnés par l'autorité, il sera perçu un émolument fixé entre Fr. 30 et Fr.
+180 selon l'importance de la prestation, si l'émolument pour cette dernière n'est pas prévu dans le présent règlement: nouvel examen
+théorique et/ou pratique, course de contrôle, examen pratique de
+conduite d’un véhicule adapté à un handicap, test psychotechnique,
+examen pratique des catégories G ou M, tout autre examen particulier
+examen théorique, pratique ou particulier non décommandé 7 jours
+ouvrables avant le jour fixé: émolument prévu pour l'examen sollicité
+ou ordonné
+annulation dans le délai fixé d'un rendez-vous
+pour un examen pratique
+Fr. 20
+autorisation de subir l'examen de conduite (théorie et/ou pratique) dans un autre canton
+Fr. 30
+consultation du résultat d'un examen théorique
+Fr. 30
+
 Art. 4
-1.1
-1.2
+1
 
-Fr.
+Permis de conduire et autorisations
 
-90.--
+Permis de conduire et autorisations:
 
-Fr.
-Fr.
+a)
+b)
+c)
+d)
+e)
 
-60.-90.--
+délivrance d'un permis de conduire format carte
+de crédit (pcc)
+établissement d'un duplicata d'un pcc suite à
+perte, vol ou endommagement
+délivrance d'un permis de conduire suisse suite
+à l'échange d'un permis étranger
+délivrance d'un permis international
+délivrance d'un permis ou d'une autorisation de
+conduire lors d'un retrait différencié
 
-Fr. 135.-Fr. 180.-Fr. 90.--
+Fr. 50
+Fr. 40
+Fr. 120
+Fr. 40
+Fr. 50
 
-Fr.
-
-20.--
-
-Fr.
-
-30.--
-
-Permis de conduire et autorisation pour le transport professionnel
-Délivrance d'un permis de conduire format carte de
-crédit
-Etablissement d'un nouveau permis de conduire suite à
-perte, vol ou toute autre circonstance nécessitant son
-
-Fr.
-
-50.--
-
-Fr.
-
-50.--
+3
 
 741.104
--3remplacement
-Délivrance d'un permis de conduire suisse suite à
-l'échange d'un permis étranger
-1.4 Délivrance d'un permis international
-1.4.1 Validité limitée à 1 an
-1.4.2 Validité limitée à 2 ans
-1.4.3 Validité limitée à 3 ans
-1.5 Délivrance d'un permis ou d'une autorisation de
-conduire lors d'un retrait différencié
-1.6 Changement d'adresse du titulaire d'un permis de
-conduire dans le registre Faber
-1.7 Autorisation de transporter des personnes à titre
-professionnel avec des véhicules des catégories B ou C,
-des sous-catégories B1 ou C1 ou de la catégorie spéciale F
-1.3
+f)
 
-Section 2:
+g)
+
+changement d'adresse du titulaire d'un permis
+de conduire si le module internet spécifique n'est
+pas utilisé par le détenteur
+établissement d'un certificat de capacité (permis
+95)
+
+Fr. 10
+Fr. 35
+
+2 Admission des véhicules à la circulation
 Art. 5
-1.1
+1
 
-1.2
+Contrôle des véhicules et de leurs équipements:
 
-Fr. 120.-Fr.
-Fr.
-Fr.
-Fr.
+a)
 
-40.-60.-80.-50.--
+b)
 
-Fr.
+4
 
-10.--
-
-Fr.
-
-40.--
-
-Admission des véhicules à la circulation
 Contrôle des véhicules et de leurs équipements
 
-Contrôle individuel précédant la première immatriculation d'un
-véhicule réceptionné CH et contrôles subséquents périodiques
-Voitures automobiles légères dont le poids total
-Fr. 70.-n'excède pas 3,50 t comprenant les véhicules pour le
-transport de personnes et de choses, les chariots et les
-machines de travail, les véhicules agricoles
-Remorques de transport et de travail dont le poids total
-n'excède pas 3,50 t
-Voitures automobiles lourdes dont le poids total est
-Fr. 140.-supérieur à 3,50 t comprenant les véhicules pour le
-transport de personnes et de choses, les chariots et les
-machines de travail, les véhicules agricoles
-Remorques de transport et de travail dont le poids total
-est supérieur à 3,50 t
-Motocycles, tricycles et quadricycles à moteur
-Fr. 50.-Remorques attelées aux motocycles, tricycles et
-quadricycles à moteur
-Contrôle individuel d'un véhicule non réceptionné ou partiellement
-réceptionné ou ayant subi une seule transformation ou modification
-Voitures automobiles légères dont le poids total
-Fr. 140.-n'excède pas 3,50 t comprenant les véhicules pour le
-transport de personnes et de choses, les chariots et les
-machines de travail, les véhicules agricoles
-Remorques de transport et de travail dont le poids total
-n'excède pas 3,50 t
-Voitures automobiles lourdes dont le poids total est
-Fr. 280.-supérieur à 3,50 t comprenant les véhicules pour le
+contrôle individuel précédant la première immatriculation d'un véhicule
+réceptionné CH et contrôles subséquents périodiques:
+1.
+voitures automobiles légères dont le poids
+total n'excède pas 3.50t comprenant les
+véhicules pour le transport de personnes et
+de choses, les chariots et les machines de
+travail, les véhicules agricoles; remorques
+de transport et de travail dont le poids total
+n'excède pas 3.50t
+Fr. 70
+2.
+voitures automobiles lourdes dont le poids
+total est supérieur à 3.50t comprenant les
+véhicules pour le transport de personnes et
+de choses, les chariots et les machines de
+travail, les véhicules agricoles; remorques
+de transport et de travail dont le poids total
+est supérieur à 3.50t
+Fr. 140
+3.
+motocycles, tricycles et quadricycles à moteur; remorques attelées aux motocycles,
+tricycles et quadricycles à moteur
+Fr. 50
+contrôle individuel d'un véhicule non réceptionné ou partiellement réceptionné ou ayant subi une seule transformation ou modification:
+1.
+voitures automobiles légères dont le poids
+total n'excède pas 3.50t comprenant les
+véhicules pour le transport de personnes et
+de choses, les chariots et les machines de
+travail, les véhicules agricoles; remorques
+de transport et de travail dont le poids total
+n'excède pas 3.50t
+Fr. 140
 
 741.104
--4-
+2.
 
-1.3
+c)
 
-1.4
-1.5
+d)
+
+voitures automobiles lourdes dont le poids
+total est supérieur à 3.50t comprenant les
+véhicules pour le transport de personnes et
+de choses, les chariots et les machines de
+travail, les véhicules agricoles; remorques
+de transport et de travail dont le poids total
+est supérieur à 3.50t
+3.
+motocycles, tricycles et quadricycles à moteur
+contrôle du dispositif d’attelage:
+1.
+voitures automobiles légères dont le poids
+total n'excède pas 3.50t comprenant les
+véhicules pour le transport de personnes et
+de choses, les chariots et les machines de
+travail, les véhicules agricoles
+2.
+voitures automobiles lourdes dont le poids
+total est supérieur à 3.50t comprenant les
+véhicules pour le transport de personnes et
+de choses, les chariots et les machines de
+travail, les véhicules agricoles
+3.
+motocycles, tricycles et quadricycles à moteur
+contrôle complémentaire pour les véhicules dont
+le poids total est supérieur à 3.50t
+
+Fr. 280
+Fr. 100
+
+Fr. 40
+
+Fr. 70
+Fr. 30
+
+Fr. 70 à Fr. 140
+e)
+
+f)
+
+g)
+h)
+
+i)
+
+contrôle complémentaire pour les véhicules dont
+le poids total est inférieur ou égal à 3.50t
+Fr. 30 à Fr. 70
+contrôles des véhicules spéciaux et travaux spéciaux (étude du dossier, cumul de transformations ou de modifications, mesures des
+émissions sonores ou polluantes, étalonnage de compteur, tests en
+charge, etc.): selon le temps consacré
+contrôle non décommandé 4 jours ouvrables avant le jour fixé: émolument identique à celui prévu pour le contrôle
+annulation dans le délai prescrit d'un rendezvous pour un contrôle technique demandé par le
+détenteur
+Fr. 20
+Préparation du dossier pour les véhicules importés et les véhicules modifiés
+Fr. 25 à Fr. 100
+
+5
+
+741.104
+j)
+
+Modification d'un poids autorisé d'un véhicule
+Fr. 40
 
 Art. 6
+1
 
-transport de personnes et de choses, les chariots et les
-machines de travail, les véhicules agricoles
-Remorques de transport et de travail dont le poids total
-est supérieur à 3,50 t
-Motocycles, tricycles et quadricycles à moteur
-Fr. 100.-Contrôle du dispositif d’attelage
-Voitures automobiles légères dont le poids total
-Fr. 40.-n'excède pas 3,50 t comprenant les véhicules pour le
-transport de personnes et de choses, les chariots et les
-machines de travail, les véhicules agricoles
-Voitures automobiles lourdes dont le poids total est
-Fr. 70.-supérieur à 3,50 t comprenant les véhicules pour le
-transport de personnes et de choses, les chariots et les
-machines de travail, les véhicules agricoles
-Motocycles, tricycles et quadricycles à moteur
-Fr. 30.-Contrôle après renvoi uniquement pour les
-Fr. 70.-- à Fr. 140.-voiture automobiles et les remorques dont le
-poids total est supérieur à 3,50 t
-Contrôles des véhicules spéciaux et travaux spéciaux
-Fr. 20.-(étude du dossier, cumul de transformations ou de
-modifications, mesures des émissions sonores ou
-polluantes, étalonnage de compteur, tests en charge,
-etc.): selon le temps consacré
-Contrôle non décommandé 3 jours ouvrables avant le
-jour fixé: émolument identique à celui prévu pour le
-contrôle
-Annulation dans le délai prescrit d'un rendez-vous pour
-un contrôle technique demandé par le détenteur
-Permis de circulation
+Permis de circulation:
 
-1.1 Délivrance d'un permis de circulation
-1.2 Permis de remplacement
-1.2.1 Délivrance d'un permis de remplacement
-1.2.2 Prolongation d'un permis de remplacement
-1.3 Délivrance d'un permis à court terme (sansRC) par 24
-heures
-1.4 Délivrance d'un permis de circulation international
-1.5 Permis de circulation collectif
-1.5.1 Délivrance d'un permis de circulation collectif
-1.5.2 Enquête en vue de la délivrance d'un permis de
-circulation collectif et de plaques professionnelles
-1.6 Etablissement d'un nouveau permis de circulation suite
-à, perte vol ou autre circonstance nécessitant son
-remplacement
+a)
+b)
+c)
+d)
 
-Fr.
+e)
 
-50.--
+f)
 
-Fr.
-Fr.
-Fr.
+délivrance d'un permis de circulation
+délivrance d'un permis de remplacement
+délivrance d'un permis à court terme (sans RC)
+par 24 heures
+permis de circulation collectif:
+1.
+délivrance d'un permis de circulation collectif
+2.
+enquête en vue de la délivrance d'un permis de circulation collectif et de plaques
+professionnelles
+établissement d'un duplicata ou d'un nouveau
+permis de circulation suite à perte, vol ou toute
+autre circonstance nécessitant son remplacement
+changement d'adresse avec établissement d'un
+permis de circulation
 
-50.-40.-30.--
-
-Fr.
-
-50.--
-
-Fr. 50.-Fr. 250.-Fr.
-
-30.--
-
-741.104
--51.7
 Art. 7
+1
 
-Changement d'adresse
+Fr. 50
+Fr. 50
+Fr. 30
 
-Fr.
+Fr. 50
 
-10.--
+Fr. 250
+
+Fr. 30
+Fr. 10
 
 Autorisations spéciales
 
-1.1
+Autorisations spéciales:
 
-Délivrance d'une autorisation d'emprunter la voie
-publique, sur un court tronçon déterminé, avec des
-véhicules dépourvus de permis de circulation et de
-plaques (par véhicule)
-1.1.1 Chariot de travail et machine de travail dont le poids
-Fr. 60.-total n'excède pas 3,50 t
-1.1.2 Chariots de travail et machines de travail dont le poids
-Fr. 120.-total est supérieur à 3,50 t
-1.1.3 Autres véhicules automobiles
-Fr. 250.-1.1.4 Enquête relative à la délivrance d'une autorisation selon
-ch.1.1 et contrôle de sécurité du véhicule: selon le
-temps consacré
-1.2 Délivrance d'une autorisation pour circuler de nuit, les
-Fr. 30.-- à
-dimanches et jours fériés (selon durée de validité et par
-Fr. 200.-véhicule)
-1.3 Délivrance d'une autorisation exceptionnelle pour véhicules Fr. 50.-agricoles (par véhicule)
-1.4 Délivrance d'une autorisation de transporter des
-Fr. 50.-personnes avec des camions avec des véhicules des
-catégories C ou C1 (par véhicule)
-1.5 Délivrance d'autres autorisations spéciales (selon genre et
-Fr. 30.-- à
-durée de validité)
-Fr. 80.-Art. 8
-1.1
+a)
+
+6
+
+Permis de circulation
+
+délivrance d'une autorisation d'emprunter la voie publique, sur un
+court tronçon déterminé, avec des véhicules dépourvus de permis de
+circulation et de plaques (par véhicule):
+1.
+chariot de travail et machine de travail dont
+le poids total n'excède pas 3.50t
+Fr. 60
+2.
+chariots de travail et machines de travail
+dont le poids total est supérieur à 3.50t
+Fr. 120
+3.
+autres véhicules automobiles
+Fr. 250
+4.
+enquête relative à la délivrance d'une autorisation selon lettre a
+et contrôle de sécurité du véhicule: selon le temps consacré
+
+741.104
+b)
+
+c)
+d)
+
+e)
+
+délivrance d'une autorisation pour circuler de
+nuit, les dimanches et jours fériés (selon durée
+de validité et par véhicule)
+délivrance d'une autorisation exceptionnelle pour
+véhicules agricoles (par véhicule)
+délivrance d'une autorisation de transporter des
+personnes avec des camions avec des véhicules
+des catégories C ou C1 (par véhicule)
+délivrance d'autres autorisations spéciales (selon
+genre et durée de validité)
+
+Art. 8
+1
+
+Fr. 30 à Fr. 200
+Fr. 50
+
+Fr. 50
+Fr. 30 à 80
 
 Plaques de contrôle
 
-Voitures automobiles, machines de travail et véhicules
-spéciaux (la paire)
-1.2 Véhicules à plaque unique (motocycles, remorques,
-chariots de travail, etc.)
-1.3 Véhicules agricoles
-1.4 Véhicules automobiles immatriculés provisoirement
-1.5 Motocycles immatriculés provisoirement
-1.6 Emolument supplémentaire pour plaques de contrôle au
-choix du détenteur
-1.6.1 voitures automobiles
-numéro à 4 chiffres
-numéro à 5 chiffres
-numéro à 6 chiffres
-1.6.2 motocycles
-numéro à 4 chiffres
-numéro à 5 chiffres
+Plaques de contrôle
 
-Fr.
+a)
+b)
+c)
+d)
+e)
+f)
 
-40.--
-
-Fr.
-
-30.--
-
-Fr.
-Fr.
-Fr.
-
-20.-60.-40.--
-
-Fr. 1500.Fr. 250.-Fr. 100.-Fr. 250.-Fr. 100.--
+voitures automobiles, voitures automobiles de
+travail et véhicules spéciaux (la paire)
+Fr. 40
+véhicules à plaque unique (motocycles, remorques, etc.)
+Fr. 30
+véhicules agricoles
+Fr. 20
+véhicules automobiles immatriculés provisoirement
+Fr. 60
+motocycles immatriculés provisoirement
+Fr. 40
+le SCN met aux enchères sur son site internet les numéros de
+plaques présentant un intérêt particulier. Les montants de départ des
+enchères sont les suivants:
+1.
+voitures automobiles:
+1.1. numéros à 1 chiffre
+Fr. 10'000
+1.2. numéros à 2 chiffres
+Fr. 5'000
+1.3. numéros à 3 chiffres
+Fr. 3'000
+1.4. autres numéros présentant un intérêt particulier
+Fr. 1'500
+2.
+motocycles:
+2.1. numéros à 1 chiffre
+Fr. 5'000
+2.2. numéros à 2 chiffres
+Fr. 3'000
+2.3. numéros à 3 chiffres
+Fr. 1'500
+2.4. autres numéros présentant un intérêt particulier
+Fr. 500
+7
 
 741.104
--61.6.3 Reprise par le même détenteur après perte ou vol des
-plaques
-1.7 Dépôt de garantie pour plaques de contrôle de voitures
-automobiles délivrées avec un permis à court terme
-1.8 Dépôt de garantie pour plaques de contrôle de
-motocycles et remorques délivrées avec un permis à
+g)
+
+h)
+i)
+
+j)
+
+émolument supplémentaire pour plaques de contrôle au choix du détenteur si le numéro n'est pas destiné aux enchères:
+1.
+voitures automobiles:
+1.1. numéros à 4 chiffres
+Fr. 1'500
+1.2. numéros à 5 chiffres
+Fr. 250
+1.3. numéros à 6 chiffres
+Fr. 100
+2.
+motocycles:
+2.1. numéros à 4 chiffres
+Fr. 250
+2.2. numéros à 5 chiffres
+Fr. 100
+3.
+véhicules agricoles:
+3.1. numéros à 1 chiffre
+Fr. 5'000
+3.2. numéros à 2 chiffres
+Fr. 3'000
+3.3. numéros à 3 chiffres
+Fr. 1'500
+3.4. numéros à 4 chiffres
+Fr. 250
+3.5. numéros à 5 chiffres
+Fr. 100
+reprise par le même détenteur après annulation,
+perte ou vol des plaques
+Fr. 80
+dépôt de garantie pour plaques de contrôle de
+voitures automobiles délivrées avec un permis à
 court terme
+Fr. 100
+dépôt de garantie pour plaques de contrôle de
+motocycles et remorques délivrées avec un permis à court terme
+Fr. 50
+
 Art. 9
-1.1
-1.2
-1.3
-1.4
+1
 
-Délivrance d'un permis de circulation
-Plaques pour cyclomoteur avec impôt (assurance RC
-non comprise)
-Contrôle obligatoire extraordinaire suite à un rapport de
-police
-Contrôle obligatoire extraordinaire non décommandé 3
-jours ouvrables avant le jour fixé: émolument identique
-à celui prévu pour le contrôle
+Dispositions propres aux cyclomoteurs:
 
-Art. 10
+a)
+b)
+c)
+d)
+e)
 
-1.2
-1.3
-1.4
-1.5
-1.6
-
-1.2
-1.3
-1.4
-
-Fr.
-
-50.--
-
-Fr.
-Fr.
-
-20.-15.--
-
-Fr.
-
-50.--
-
-Examen préliminaire: matières d'examen
-Fr. 320.-Fr. 30.-Fr. 90.-Fr. 200.-Fr. 300.--
-
-Examen final et délivrance du permis de moniteurde conduite
-
-Examen de moniteur de conduite: selon tarif des écoles
-professionnelles pour moniteurs de conduite
-Délivrance d'un permis de moniteur de conduite
-Adjonction d'une catégorie
-Etablissement d'un nouveau permis de moniteur de
-conduite suite à perte, vol ou toute autre circonstance
-nécessitant son remplacement
-
-Art. 12
-1.1
-
-Fr. 100.--
-
-Moniteurs et écoles de conduite
-
-Connaissances générales: entretien, calcul, lettre,
-rédaction
-Examen théorique catégorie I, III, IV
-Examen théorique catégorie II
-Examen pratique catégories I, IV
-Examen pratique catégorie II
-Répétition de l'examen théorique, de l'examen pratique:
-émolument identique à celui prévu sous chiffres 1.2,
-1.3, 1.4, 1.5
-
-Art. 11
-1.1
-
-80.--
+8
 
 Dispositions propres aux cyclomoteurs
 
-Section 3:
-1.1
+délivrance d'un permis de circulation
+plaque pour cyclomoteur
+vignette pour cyclomoteur avec impôt (assurance RC non comprise)
+contrôle obligatoire extraordinaire suite à un rapport de police
+frais de délivrance d'une plaque et/ou d’une vignette pour cyclomoteur
 
-Fr.
-
-Fr. 250.-Fr. 40.-Fr. 50.--
-
-Surveillance des écoles de conduite
-
-Inspection initiale des installations d'une école de
-conduite
-
-Fr. 180.--
+Fr. 20
+Fr. 4
+Fr. 17
+Fr. 50
+Fr. 7
 
 741.104
--71.2
+3 Moniteurs et écoles de conduite
+Art. 10
+1
 
-Inspection de l'activité des moniteurs de conduite
+Autorisations et surveillance
 
-Fr. 120.--
+Autorisations et surveillance:
 
-Section 4 Mesures administratives, mesures d'exécution et
-sanctions
-Art. 13
-1.1
+a)
+b)
+c)
+d)
+e)
+f)
+
+délivrance de l'autorisation d'enseigner
+délivrance d'une autorisation pour animateur
+deux phases
+prolongation d'une autorisation pour animateur
+deux phases
+délivrance d'une autorisation pour l'exploitation
+d'un centre de formation deux phases
+inspection initiale des installations d'une école de
+conduite
+inspection de l'activité des moniteurs de conduite
+
+Fr. 250
+Fr. 50
+Fr. 30
+Fr. 100
+Fr. 180
+Fr. 120
+
+4 Mesures administratives, mesures d'exécution et sanctions
+Art. 11
+1
+
+Mesures administratives:
+
+a)
+
+b)
+c)
+d)
+
+e)
+f)
 
 Mesures administratives
 
-Décision ordonnant un examen médical, un
-examen psychologique ou psychiatrique, un
-nouvel examen théorique ou pratique ou tous
-les deux, une course de contrôle
-1.2 Refus de délivrer un permis d'élève conducteur
+décision ordonnant un examen médical, un examen psychologique ou psychiatrique, un nouvel
+examen théorique ou pratique ou tous les deux,
+une course de contrôle
+Fr. 80 à Fr. 300
+refus de délivrer un permis d'élève conducteur
 ou un permis de conduire
-1.3 Avertissement
-1.4 Retrait du permis d'élève conducteur ou du
-permis de conduire
-1.4.1 Retrait préventif
-1.4.2 Retrait de sécurité et d'admonestation
-1.5 Interdiction de faire usage d'un permis de
+Fr. 80 à Fr. 300
+avertissement
+Fr. 80 à Fr. 200
+retrait du permis d'élève conducteur ou du permis de conduire:
+1.
+retrait préventif
+Fr. 80 à Fr. 300
+2.
+retrait de sécurité et d'admonestation
+Fr. 120 à Fr. 300
+interdiction de faire usage d'un permis de
 conduire étranger
-1.6 Restitution du permis d'élève conducteur ou du
+Fr. 120 à Fr. 300
+restitution du permis d'élève conducteur ou du
 permis de conduire
-1.7 Cours d'éducation routière
-1.7.1 Gestion administrative du cours
-1.7.2 Cours: selon tarif de l'organisation spécialisée
-qui dispense le cours
-1.8 Décision de restitution provisoire d'un permis
+Fr. 120 à Fr. 300
+9
+
+741.104
+g)
+
+h)
+
+i)
+
+cours d'éducation routière:
+1.
+délivrance d'une autorisation de dispenser
+des cours
+2.
+inspection de l’activité
+décision de restitution provisoire d'un permis
 d'élève conducteur ou d'un permis de conduire
 saisi par la police
-1.9 Décision relative à l'exécution d'un retrait
-d'admonestation
-1.10 Avertissement pour moniteurs de conduite
-1.11 Retrait du permis de moniteur de conduite
-1.12 Retrait du permis de circulation
-1.13 Refus ou retrait de la dispense de présenter au
-contrôle individuel des véhicules lors de leur
-première immatriculation
-1.14 Retrait des droits accordés par convention aux
+avertissement pour moniteurs de conduite
+
+Fr. 250
+Fr. 120
+
+Fr. 50 à Fr. 100
+Fr. 80 à Fr. 200
+
+j)
+
+retrait du permis de moniteur de conduite
+
+k)
+l)
+
+m)
+
+n)
+o)
+p)
+
+Fr. 120 à Fr. 300
+Fr. 100 à Fr. 200
+
+retrait du permis de circulation
+établissement d'un ordre de séquestre de permis
+de conduire ou de circulation par la police (frais
+de police en sus)
+Fr. 30 à Fr. 50
+refus ou retrait de la dispense de présenter au
+contrôle individuel des véhicules lors de leur première immatriculation
+Fr. 100 à Fr. 200
+retrait des droits accordés par convention aux
 garagistes
-1.15 Autres décisions non prévues par le présent
-Règlement
-2.
-Les débours de l'autorité sont calculés
-conformément aux articles 2 et 5 à 9 de la loi
-fixant le tarif des frais et dépens devant les
+Fr. 100 à Fr. 200
+autres décisions non prévues par le présent règlement
+Fr. 80 à Fr. 300
+les débours de l'autorité sont calculés conformément aux articles 2 et
+5 à 9 de la loi fixant le tarif des frais et dépens devant les autorités judiciaires ou administratives
 
-Fr. 80.-- à Fr. 300.--
+Art. 12
+1
 
-Fr. 80.-- à Fr. 300.-Fr. 80.-- à Fr. 200.-Fr. 80.-- à Fr. 300.-Fr. 120.-- à Fr. 300.-Fr. 120.-- à Fr. 300.-Fr. 120.-- à Fr. 300.-Fr. 60.-- à Fr. 100.-Fr. 80.-- à Fr. 100.-Fr. 80.-- à Fr. 150.-Fr. 80.-- à Fr. 200.-Fr. 120.-- à Fr. 300.-Fr. 100.-- à Fr. 200.-Fr. 100.-- à Fr. 200.-Fr. 100.-- à Fr. 200.-Fr. 80.-- à Fr. 300.--
+Sanctions:
 
-741.104
--8autorités judiciaires ou administratives
-Art. 14
-1.
-2.
+a)
+b)
 
-Emolument de la décision pénale
-Les débours de l'autorité sont calculés
-conformément aux articles 2 et 5 à 9 de la loi
-fixant le tarif des frais et dépens devant les
-autorités judiciaires ou administratives
-
-Section 5:
-Art. 15
-1.1
-1.2
-1.3
-1.4
-1.5
-1.6
-1.7
-1.8
-1.9
-
-1.10
-
-1.11
-1.12
-1.13
+10
 
 Sanctions
-Fr. 60.-- à Fr. 200.--
 
-Dispositions diverses et finales
-Autres émoluments et débours
-
-Délivrance d'une autorisation de former des
-apprentis conducteurs de camions
-Frais d'immatriculation, demutation
-Renseignements spéciaux: selon le temps
-consacré
-Photocopies: la page (selon le nombre)
-Photocopies de documents microfilmés: la page
-Attestations et déclarations
-Emolument supplémentaire pour prestation
-immédiate aux guichets
-Autres prestations non prévues par le présent
-règlement: selon leur importance
-Frais des examens médicaux, des expertises
-médicales, psychotechniques, psychologiques,
-psychiatriques: à la charge de l'intéressé et
-paiement direct à la personne ou àl 'institut
-chargés de l'examen ou de l'expertise
-Contrôle subséquent des entreprises titulaires
-d'un permis de circulation collectif et de
-plaques professionnelles et de celles autorisées
-à procéder au contrôle des dispositifs limiteurs
-de vitesse, tachygraphe et enregistreurs de fin
-de parcours
-Assurance responsabilité civile (RC): selon tarif
-des compagnies
-Chaque fois que le coût de la prestation doit
-être déterminé en fonction du temps consacré,
-le prix de l'heure est de Fr. 100.-- par personne
-Aux montants facturés en fonction du temps
-consacré, s'ajoutent les frais de déplacement qui
-comprennent une indemnité horaire calculée
-conformément au chiffre 1.3 ci-devant et une
-
-Fr. 60.-Fr. 30.-Fr. 1.-- à Fr. 2.-Fr. 5.-Fr. 20.-- à Fr. 50.-Fr. 10.--
-
-Fr. 150.--
+émolument de la décision pénale
+Fr. 60 à Fr. 200
+les débours de l'autorité sont calculés conformément aux articles 2 et
+5 à 9 de la loi fixant le tarif des frais et dépens devant les autorités judiciaires ou administratives
 
 741.104
--9indemnité de Fr. 0,60 par kilomètre effectif
-parcouru. Les frais de déplacement ne sont pas
-perçus pour les examens de conduite ainsi que
-pour les contrôles des véhicules agricoles
-effectués à l'extérieur des halles officielles de
-contrôle
-Art. 16
-Abrogation - Entrée en vigueur
+5 Dispositions diverses
+Art. 13
 1
-Le présent règlement abroge l'arrêté du 25 avril 1990 sur le même objet.
-2
-Il sera publié au Bulletin officiel et entrera en vigueur le 1er avril 2003 pour
-les dispositions prévues aux articles 3 ch.1.1 et 4 ch. 1.1 et 1.2 et le 1er juillet
-2003 pour les autres dispositions.
-Ainsi arrêté en Conseil d'Etat, à Sion, le 18 mars 2003.
-Le président du Conseil d'Etat: Thomas Burgener
-Le chancelier d'Etat: Henri v. Roten
 
-Powered by TCPDF (www.tcpdf.org)
+Autres émoluments et débours
+
+Autres émoluments et débours:
+
+a)
+b)
+c)
+d)
+e)
+
+délivrance d'une autorisation de former des apprentis conducteurs de camions
+frais d'immatriculation, de mutation
+ristourne pour saisie d'une demande d'immatriculation dans le module internet ad hoc
+renseignements spéciaux: selon le temps consacré
+photocopies: dès 10 pages, Fr. 1 la page
+
+Fr. 60
+Fr. 30
+Fr. 10
+
+Fr. max. 30
+f)
+
+photocopies de documents microfilmés: la page
+Fr. 5
+
+g)
+h)
+
+i)
+
+j)
+k)
+l)
+
+m)
+
+attestations,
+
+déclarations,
+
+certificats
+
+Fr. 20 à Fr. 50
+frais des examens médicaux, des expertises médicales, psychotechniques, psychologiques, psychiatriques: à la charge de l'intéressé et
+paiement direct à la personne ou à l'institut chargés de l'examen ou
+de l'expertise
+contrôle subséquent des entreprises titulaires
+d'un permis de circulation collectif et de plaques
+professionnelles
+Fr. 150
+assurance responsabilité civile (RC): selon tarif des compagnies
+chaque fois que le coût de la prestation doit être déterminé en fonction du temps consacré, le prix de l’heure est de Fr. 120 par personne
+aux montants facturés en fonction du temps consacré, s'ajoutent les
+frais de déplacement qui comprennent une indemnité horaire calculée
+conformément à la lettre d ci-devant et une indemnité de Fr. 0.70 par
+kilomètre effectif parcouru. Les frais de déplacement ne sont pas perçus pour les examens de conduite ainsi que pour les contrôles des
+véhicules agricoles effectués à l'extérieur des halles officielles de
+contrôle
+formation de base pour l'octroi de la dispense de
+contrôle individuel précédant la 1re mise en circulation pour les voitures automobiles légères réceptionnées
+Fr. 300
+
+11
+
+741.104
+n)
+
+o)
+
+12
+
+formation de base pour l'octroi de la dispense de
+contrôle individuel précédant la 1re mise en circulation pour les motocycles, quadricycles et remorques réceptionnés
+Fr. 150
+autres prestations non prévues par le présent règlement: selon leur
+importance
+
+741.104
+
+Tableau des modifications par date de décision
+Décision
+30.11.2016
+
+Entrée en
+vigueur
+01.02.2017
+
+Elément
+
+Modification
+
+Source publication
+
+Acte législatif
+
+première
+version
+
+BO/Abl. 50/2016
+
+13
+
+741.104
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Acte législatif
+
+30.11.2016
+
+14
+
+Entrée en
+vigueur
+01.02.2017
+
+Modification
+
+Source publication
+
+première
+version
+
+BO/Abl. 50/2016
