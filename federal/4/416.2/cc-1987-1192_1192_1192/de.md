@@ -4,230 +4,125 @@ sr: "416.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1192_1192_1192"
 title: "Bundesgesetz vom 19. Juni 1987 über Stipendien an ausländische Studierende und Kunstschaffende in der Schweiz"
 lang: "de"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1192_1192_1192/20130301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1192_1192_1192-20130301-de-pdf-a.pdf"
-format: "pdf"
+version: "2017-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1192_1192_1192/20170201/de/xml/fedlex-data-admin-ch-eli-cc-1987-1192_1192_1192-20170201-de-xml-6.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über Stipendien an ausländische Studierende
-und Kunstschaffende in der Schweiz
-
 416.2
 
-vom 19. Juni 1987 (Stand am 1. März 2013)
+Bundesgesetz<br>über Stipendien an ausländische Studierende <br>und Kunstschaffende in der Schweiz
+
+vom 19. Juni 1987 (Stand am 1. Februar 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 66 der Bundesverfassung1
-und auf die Zuständigkeit des Bundes in auswärtigen Angelegenheiten,
-nach Einsicht in die Botschaft des Bundesrates vom 3. September 19862,3
+
+gestützt auf Artikel 66 der Bundesverfassung[^1] <br>und auf die Zuständigkeit des Bundes in auswärtigen Angelegenheiten, <br>nach Einsicht in die Botschaft des Bundesrates vom 3. September 1986[^2],[^3]
+
 beschliesst:
-Art. 1
 
-Zweck
+###### Art. 1 Zweck
 
-1 Mit diesem Gesetz will der Bund:
+<sup>1</sup>
 
-a.
+Mit diesem Gesetz will der Bund:
 
-Studierenden und jungen Wissenschaftern aus Entwicklungsländern im Rahmen der Entwicklungszusammenarbeit des Bundes eine höhere Ausbildung
-oder eine Weiterbildung ermöglichen;
+- a. Studierenden und jungen Wissenschaftern aus Entwicklungsländern im Rahmen der Entwicklungszusammenarbeit des Bundes eine höhere Ausbildung oder eine Weiterbildung ermöglichen;
+- b. Studierenden und jungen Wissenschaftern aus Industrieländern eine Weiterbildung anbieten;
+- c. jungen ausländischen Kunstschaffenden eine Weiterbildung ermöglichen.
 
-b.
+<sup>2</sup> …[^4]
 
-Studierenden und jungen Wissenschaftern aus Industrieländern eine Weiterbildung anbieten;
+###### Art. 2 Mittel
 
-c.
+<sup>1</sup>
 
-jungen ausländischen Kunstschaffenden eine Weiterbildung ermöglichen.
+Als Mittel können eingesetzt werden:
 
-2 …4
+- a. Stipendien;
+- b. Zulagen für besondere Aufwendungen;
+- c.[^5] …
 
-Art. 2
+<sup>2</sup> Die Stipendien werden so berechnet, dass sie die Lebenshaltungskosten der Stipendiaten am Ausbildungsort decken können.[^6]
 
-Mittel
+<sup>3</sup> Der Bundesrat regelt die Einzelheiten.
 
-1 Als Mittel können eingesetzt werden:
+###### Art. 3 Neue Stipendien
 
-a.
+<sup>1</sup> Der Bund bietet für jedes Ausbildungsjahr ausgewählten Ländern eine bestimmte Anzahl neuer Stipendien an.
 
-Stipendien;
+<sup>2</sup> Neun Zehntel der verfügbaren Stipendien werden auf Studierende aus Entwicklungs- und Industrieländern verteilt. Der Rest ist für Kunstschaffende bestimmt.
 
-b.
+<sup>3</sup> Das Angebot an Industrieländer wird in der Regel von der Gewährung des Gegenrechtes abhängig gemacht.
 
-Zulagen für besondere Aufwendungen;
+###### Art. 4 Voraussetzungen
 
-c.
+<sup>1</sup>
 
-…5
+Für die Zusprache eines Stipendiums sind massgebend:
 
-2 Die Stipendien werden so berechnet, dass sie die Lebenshaltungskosten der Stipen-
+- a. die wissenschaftliche bzw. fachliche Qualifikation oder die künstlerische Reife des Bewerbers;
+- b. die Spezialisierungsmöglichkeiten im gewünschten Fachgebiet sowie die verfügbaren Ausbildungsplätze in der Schweiz;
+- c. Kenntnisse der Unterrichtssprache.
 
-diaten am Ausbildungsort decken können.6
-3 Der Bundesrat regelt die Einzelheiten.
+<sup>2</sup>
 
-AS 1987 1192
-1
-SR 101
-2
-BBl 1986 III 165
-3
-Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 547; BBl 2012 3099).
-4
-Aufgehoben durch Ziff. I des BG vom 28. Sept. 2012, mit Wirkung seit 1. März 2013
-(AS 2013 547; BBl 2012 3099).
-5
-Aufgehoben durch Ziff. I des BG vom 28. Sept. 2012, mit Wirkung seit 1. März 2013
-(AS 2013 547; BBl 2012 3099).
-6
-Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 547; BBl 2012 3099).
+Bei Bewerbern aus Entwicklungsländern wird ausserdem geprüft, ob:
 
-1
+- a. die gewählte Ausbildung für die Entwicklung des betreffenden Landes von Nutzen ist;
+- b. hinreichende Gewähr besteht, dass sie nach Abschluss der Ausbildung in ihr Heimatland zurückkehren und dort die erworbenen Kenntnisse sinnvoll verwenden können.
 
-416.2
-Art. 3
+<sup>3</sup> Bei mehreren gleichqualifizierten Bewerbern wird der Bewerber aus bescheideneren wirtschaftlichen Verhältnissen berücksichtigt.
 
-Ausbildungsbeihilfen
+###### Art. 5 Zusprache
 
-Neue Stipendien
+<sup>1</sup> Die Stipendien werden jeweils für ein Ausbildungsjahr, ausnahmsweise für eine kürzere Dauer zugesprochen.
 
-1 Der Bund bietet für jedes Ausbildungsjahr ausgewählten Ländern eine bestimmte
+<sup>2</sup> Die Stipendien können jährlich verlängert werden, wenn dies für die Erreichung eines bestimmten Studienzieles erforderlich ist und die Voraussetzungen der Stipendiengewährung noch erfüllt sind.
 
-Anzahl neuer Stipendien an.
-2 Neun Zehntel der verfügbaren Stipendien werden auf Studierende aus Entwick-
+###### Art. 6 Sistierung und Rückforderung
 
-lungs- und Industrieländern verteilt. Der Rest ist für Kunstschaffende bestimmt.
-3 Das Angebot an Industrieländer wird in der Regel von der Gewährung des Gegen-
+<sup>1</sup> Ein Stipendium wird nicht oder nicht weiter ausbezahlt, wenn sich herausstellt, dass die Voraussetzungen nach Artikel 4 nicht oder nicht mehr bestehen.
 
-rechtes abhängig gemacht.
-Art. 4
+<sup>2</sup> …[^7]
 
-Voraussetzungen
+<sup>3</sup> Werden Stipendien und Zulagen gestützt auf falsche oder unvollständige Angaben des Bewerbers zugesprochen, können auch bereits bezahlte Beträge zurückgefordert werden.
 
-1 Für die Zusprache eines Stipendiums sind massgebend:
+###### Art. 7 Zuständigkeit
 
-a.
+<sup>1</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung[^8] spricht die Stipendien zu; Hochschulstipendien gewährt es auf Antrag der Eidgenössischen Stipendienkommission.
 
-die wissenschaftliche bzw. fachliche Qualifikation oder die künstlerische
-Reife des Bewerbers;
+<sup>2</sup> Es kann die Zuständigkeit an das Staatssekretariat für Bildung, Forschung und Innovation[^9] übertragen.[^10]
 
-b.
+###### Art. 8[^11] Eidgenössische Stipendienkommission für ausländische Studierende
 
-die Spezialisierungsmöglichkeiten im gewünschten Fachgebiet sowie die
-verfügbaren Ausbildungsplätze in der Schweiz;
+<sup>1</sup> In der Eidgenössischen Stipendienkommission für ausländische Studierende sind die schweizerischen Hochschulen, die Rektorenkonferenz der schweizerischen Hochschulen und die Studierenden vertreten. Die Kommission kann von Fall zu Fall weitere Fachleute beiziehen.
 
-c.
+<sup>2</sup> Der Bundesrat wählt die Präsidentin oder den Präsidenten und die übrigen Mitglieder. Die schweizerischen Hochschulen und die Rektorenkonferenz der schweizerischen Hochschulen schlagen ihre Vertreterinnen und Vertreter vor.
 
-Kenntnisse der Unterrichtssprache.
-
-2 Bei Bewerbern aus Entwicklungsländern wird ausserdem geprüft, ob:
-
-a.
-
-die gewählte Ausbildung für die Entwicklung des betreffenden Landes von
-Nutzen ist;
-
-b.
-
-hinreichende Gewähr besteht, dass sie nach Abschluss der Ausbildung in ihr
-Heimatland zurückkehren und dort die erworbenen Kenntnisse sinnvoll verwenden können.
-
-3 Bei mehreren gleichqualifizierten Bewerbern wird der Bewerber aus bescheidene-
-
-ren wirtschaftlichen Verhältnissen berücksichtigt.
-Art. 5
-
-Zusprache
-
-1 Die Stipendien werden jeweils für ein Ausbildungsjahr, ausnahmsweise für eine
-
-kürzere Dauer zugesprochen.
-2 Die Stipendien können jährlich verlängert werden, wenn dies für die Erreichung
-
-eines bestimmten Studienzieles erforderlich ist und die Voraussetzungen der Stipendiengewährung noch erfüllt sind.
-Art. 6
-
-Sistierung und Rückforderung
-
-1 Ein Stipendium wird nicht oder nicht weiter ausbezahlt, wenn sich herausstellt,
-
-dass die Voraussetzungen nach Artikel 4 nicht oder nicht mehr bestehen.
-2 …7
-
-7
-
-2
-
-Aufgehoben durch Ziff. I des BG vom 28. Sept. 2012, mit Wirkung seit 1. März 2013
-(AS 2013 547; BBl 2012 3099).
-
-Stipendien an ausländische Studierende und Kunstschaffende in der Schweiz. BG
-
-416.2
-
-3 Werden Stipendien und Zulagen gestützt auf falsche oder unvollständige Angaben
-
-des Bewerbers zugesprochen, können auch bereits bezahlte Beträge zurückgefordert
-werden.
-Art. 7
-
-Zuständigkeit
-
-1 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung8 spricht
-
-die Stipendien zu; Hochschulstipendien gewährt es auf Antrag der Eidgenössischen
-Stipendienkommission.
-2 Es kann die Zuständigkeit an das Staatssekretariat für Bildung und Forschung
-
-übertragen.9
-Art. 810
-
-Eidgenössische Stipendienkommission für ausländische Studierende
-
-1 In der Eidgenössischen Stipendienkommission für ausländische Studierende sind
-
-die schweizerischen Hochschulen, die Rektorenkonferenz der Schweizer Universitäten, die Rektorenkonferenz der Fachhochschulen der Schweiz und die Studierenden
-vertreten. Die Kommission kann von Fall zu Fall weitere Fachleute beiziehen.
-2 Der Bundesrat wählt die Mitglieder und den Präsidenten. Die schweizerischen
-
-Hochschulen, die Rektorenkonferenz der Schweizer Universitäten und die Rektorenkonferenz der Fachhochschulen der Schweiz schlagen ihre Vertreter vor.
-Art. 911
-
-Finanzierung
+###### Art. 9[^12] Finanzierung
 
 Die Bundesversammlung bewilligt mit einfachem Bundesbeschluss den mehrjährigen Verpflichtungskredit für die Beiträge nach Artikel 2 Absatz 1.
-Art. 10
 
-Vollzug
+###### Art. 10 Vollzug
 
 Der Bundesrat erlässt die Ausführungsbestimmungen.
-Art. 11
 
-Schlussbestimmungen
+###### Art. 11 Schlussbestimmungen
 
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Es tritt am 1. Januar 1988 in Kraft.
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-8
-9
-10
-11
+<sup>2</sup> Es tritt am 1. Januar 1988 in Kraft.
 
-Ausdruck gemäss Ziff. I 12 der V vom 15. Juni 2012 (Neugliederung der Departemente),
-in Kraft seit 1. Jan. 2013 (AS 2012 3655).
-Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 547; BBl 2012 3099).
-Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 547; BBl 2012 3099).
-Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 547; BBl 2012 3099).
-
-3
-
-416.2
-
-4
-
-Ausbildungsbeihilfen
+[^1]: SR 101
+[^2]: BBl 1986 III 165
+[^3]: Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013 (AS 2013 547; BBl 2012 3099).
+[^4]: Aufgehoben durch Ziff. I des BG vom 28. Sept. 2012, mit Wirkung seit 1. März 2013 (AS 2013 547; BBl 2012 3099).
+[^5]: Aufgehoben durch Ziff. I des BG vom 28. Sept. 2012, mit Wirkung seit 1. März 2013 (AS 2013 547; BBl 2012 3099).
+[^6]: Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013 (AS 2013 547; BBl 2012 3099).
+[^7]: Aufgehoben durch Ziff. I des BG vom 28. Sept. 2012, mit Wirkung seit 1. März 2013 (AS 2013 547; BBl 2012 3099).
+[^8]: Ausdruck gemäss Ziff. I 12 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655).
+[^9]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (AS 2015 3989) auf den 1. Jan. 2013 angepasst.
+[^10]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013 (AS 2013 547; BBl 2012 3099).
+[^11]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Febr. 2017 (AS 2017 161; BBl 2016 3089).
+[^12]: Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013 (AS 2013 547; BBl 2012 3099).
