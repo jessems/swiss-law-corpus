@@ -4,8 +4,8 @@ sr: "0.632.316.821"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/605"
 title: "Accordo di libero scambio del 17 dicembre 2009 tra gli Stati dell'AELS e la Repubblica di Serbia (con allegati, protocolli e dich.)"
 lang: "it"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/605/20101001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-605-20101001-it-pdf-a.pdf"
+version: "2017-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/605/20170201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-605-20170201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,38 +20,39 @@ Approvato dall’Assemblea federale il 15 marzo 20102
 Ratificato con strumenti depositati dalla Svizzera il 15 aprile 2010
 Entrato in vigore per la Svizzera il 1°ottobre 2010
 
-(Stato 1° ottobre 2010)
+(Stato 1° febbraio 2017)
 
-Preambolo
+Preambolo3
 L’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e
-la Confederazione Svizzera,
-(in seguito denominati «Stati dell’AELS»),
+la Confederazione Svizzera
+(di seguito denominati «Stati dell’AELS»),
 da una parte,
 e
-la Repubblica di Serbia
-(in seguito denominata «Serbia»),
+la Repubblica di Serbia,
+(di seguito denominata «Serbia»),
 dall’altra,
-qui di seguito denominati singolarmente «Parte» o collettivamente «Parti»:
+di seguito denominati individualmente «Parte» o collettivamente «Parti»:
 riconoscendo il desiderio comune di consolidare i legami tra gli Stati dell’AELS, da
-una parte, e la Serbia, dall’altra, e instaurando a tal fine rapporti stretti e duraturi;
+una parte, e la Serbia, dall’altra, e instaurando a tale scopo relazioni strette e durature;
 richiamando il loro intento di partecipare attivamente al processo euro-mediterraneo
-di integrazione economica ed esprimendo la loro disponibilità a cooperare per cercare modi e mezzi atti a rafforzare questo processo;
+d’integrazione economica ed esprimendo la loro disponibilità a cooperare per cercare modi e mezzi atti a rafforzare tale processo;
 riaffermando il loro impegno per la democrazia, i diritti dell’uomo e le libertà fondamentali, e per la libertà politica ed economica, nel rispetto dei loro obblighi di
-diritto internazionale, inclusi lo Statuto delle Nazioni Unite3 e la Dichiarazione
+diritto internazionale, compresi lo Statuto delle Nazioni Unite4 e la Dichiarazione
 universale dei diritti dell’uomo;
-riaffermando il loro impegno per lo sviluppo economico e sociale, la protezione
-della salute e della sicurezza, e il rispetto per i diritti fondamentali dei lavoratori,
-inclusi i principi stabiliti nelle pertinenti Convenzioni dell’Organizzazione internazionale del lavoro (OIL);
-intenzionati a creare nuovi impieghi, migliorare le condizioni di salute e il livello di
-vita nei rispettivi territori;
-animati dal desiderio di creare condizioni favorevoli allo sviluppo e alla diversificazione dei loro scambi commerciali nonché alla promozione della cooperazione
-commerciale ed economica in settori di comune interesse, sulla base dei principi di
+riaffermando il loro impegno a perseguire l’obiettivo dello sviluppo sostenibile e
+riconoscendo l’importanza di favorire la coerenza e la complementarietà delle politiche commerciali, ambientali e del lavoro;
+richiamando i loro diritti e obblighi derivanti da accordi multilaterali sull’ambiente
+di cui sono firmatarie e il rispetto dei diritti fondamentali dei lavoratori, compresi i
+
 RU 2010 4137
 1
 Dal testo originale inglese.
 2
 Art. 1 cpv. 1 lett. a del DF del 15 mar. 2010 (RU 2010 4135).
 3
+Nuovo testo giusta l’art. 1 del Prot. del 20 mag. 2015, approvato dall’AF il 17 mar. 2016,
+in vigore per la Svizzera dal 1° feb. 2017 (RU 2017 455 453; FF 2016 803).
+4
 RS 0.120
 
 1
@@ -60,32 +61,56 @@ RS 0.120
 
 Ordinamento tariffale AELS
 
-uguaglianza, reciproco vantaggio e non discriminazione e sulla base del diritto
+principi stabiliti nelle relative convenzioni dell’Organizzazione internazionale del
+lavoro5 (di seguito denominata «OIL») di cui sono firmatarie;
+intenzionati a creare nuovi impieghi e a migliorare le condizioni di salute e il tenore
+di vita, garantendo nel contempo un alto livello di protezione della salute e della
+sicurezza e di protezione ambientale nei rispettivi territori;
+animati dal desiderio di creare condizioni favorevoli allo sviluppo e alla diversificazione dei loro scambi commerciali nonché alla promozione della cooperazione
+commerciale ed economica in settori di comune interesse, in base ai principi di
+uguaglianza, reciproco vantaggio e non-discriminazione e conformemente al diritto
 internazionale;
 decisi a promuovere e a rafforzare ulteriormente il sistema di scambi multilaterale
 basandosi sui rispettivi diritti e obblighi derivanti dall’Accordo di Marrakech che
-istituisce l’Organizzazione mondiale del commercio4 (in seguito denominato
-«Accordo sull’OMC») e dagli altri accordi negoziati in base ad esso, e contribuendo
-in tal modo allo sviluppo armonioso e all’espansione del commercio mondiale;
+istituisce l’Organizzazione mondiale del commercio6 (di seguito denominata
+«OMC») e dagli altri accordi negoziati in base ad esso, e contribuendo in tal modo
+allo sviluppo armonioso e all’espansione del commercio mondiale;
 considerando che nessuna disposizione del presente Accordo può essere interpretata
-nel senso da esentare le Parti dai loro obblighi derivanti da altri accordi internazionali, in particolare dall’Accordo di Marrakech che istituisce l’OMC e dagli altri
+nel senso da esentare le Parti dai loro obblighi derivanti da altri accordi internazionali, e in particolare dall’Accordo di Marrakech che istituisce l’OMC e dagli altri
 accordi negoziati in base ad esso;
 decisi ad attuare il presente Accordo con l’obiettivo di preservare e proteggere
-l’ambiente e di assicurare un impiego ottimale delle risorse naturali in virtù del
-principio dello sviluppo sostenibile;
-affermando il loro impegno per lo stato di diritto, per prevenire e combattere la
+l’ambiente attraverso una buona gestione ambientale e di assicurare un impiego
+ottimale delle risorse mondiali conformemente al principio dello sviluppo sostenibile;
+affermando il loro impegno per lo Stato di diritto, per prevenire e combattere la
 corruzione nel commercio e negli investimenti internazionali e per promuovere i
 principi della trasparenza e del buon governo;
-riconoscendo il significato del comportamento societario responsabile e il suo contributo allo sviluppo economico sostenibile e affermando il loro sostegno agli sforzi
-per la promozione di norme internazionali pertinenti;
+riconoscendo l’importanza del governo societario responsabile e il suo contributo
+allo sviluppo economico sostenibile e affermando il loro sostegno agli sforzi per la
+promozione di norme internazionali pertinenti;
 dichiarandosi disposti a esaminare la possibilità di sviluppare e di approfondire le
 loro relazioni economiche al fine di estenderle a settori non contemplati nel presente
 Accordo;
 convinti che il presente Accordo migliorerà la competitività delle loro imprese sui
-mercati mondiali e creerà condizioni atte a incoraggiare le loro relazioni nei settori
+mercati globali e creerà condizioni atte a incoraggiare le loro relazioni nei settori
 dell’economia, del commercio e degli investimenti;
-hanno deciso, nell’intento di conseguire gli obiettivi sopra elencati, di concludere il
-presente Accordo di libero scambio (in seguito denominato «presente Accordo»):
+riconoscendo l’importanza del buon governo societario e della responsabilità sociale
+d’impresa ai fini dello sviluppo sostenibile e determinati nel loro intento di sollecitare le imprese a rispettare le linee guida e i principi riconosciuti a livello internazionale in questo ambito, quali le linee guida dell’OCSE destinate alle imprese
+multinazionali, i principi di governo societario dell’OCSE e il Patto mondiale
+dell’ONU,
+5
+6
+
+2
+
+RS 0.820.1
+RS 0.632.20
+
+Libero scambio. Acc. tra gli Stati dell’AELS e la Serbia
+
+0.632.316.821
+
+hanno deciso, nell’intento di conseguire i suddetti obiettivi, di concludere il presente
+Accordo di libero scambio (di seguito denominato «presente Accordo»):
 
 Capitolo 1: Disposizioni generali
 Art. 1
@@ -95,31 +120,20 @@ Obiettivi
 1. Gli Stati dell’AELS e la Serbia istituiscono una zona di libero scambio in virtù
 del presente Accordo e degli accordi complementari sul commercio dei prodotti
 agricoli che sono stati contemporaneamente conclusi tra ogni singolo Stato
-dell’AELS e la Serbia al fine di favorire la prosperità e lo sviluppo economico nei
-loro territori.
-
-4
-
-2
-
-RS 0.632.20
-
-Acc. tra gli Stati dell'AELS e la Serbia
-
-0.632.316.821
-
+dell’AELS e la Serbia al fine di favorire la prosperità e lo sviluppo sostenibile nei
+loro territori.7
 2. Il presente Accordo, che si fonda su relazioni commerciali tra economie di mercato e sul rispetto dei principi democratici e dei diritti umani, si prefigge di:
-(a) liberalizzare gli scambi di merci, conformemente all’articolo XXIV
-dell’Accordo generale sulle tariffe doganali e il commercio5 (in seguito
-denominato «GATT 1994»);
+(a) liberalizzare gli scambi di merci, conformemente all’articolo XXIV dell’Accordo generale sulle tariffe doganali e il commercio8 (in seguito denominato «GATT 1994»);
 (b) aumentare reciprocamente le possibilità d’investimento tra le Parti e sviluppare gradualmente un contesto favorevole all’incremento degli scambi di
 servizi;
 (c) prevedere condizioni di equa concorrenza negli scambi commerciali tra le
 Parti e garantire una protezione adeguata ed efficace dei diritti di proprietà
 intellettuale;
 (d) ottenere una maggiore liberalizzazione, su base reciproca, dei mercati degli
-appalti pubblici delle Parti; e
-(e) contribuire in tal modo allo sviluppo e all’espansione armoniosi del commercio mondiale.
+appalti pubblici delle Parti;
+(e)9 sviluppare il commercio internazionale in modo tale da contribuire al raggiungimento dell’obiettivo dello sviluppo sostenibile e da garantire che tale
+obiettivo sia integrato e si rifletta nelle relazioni commerciali tra le Parti; e
+(f)10 contribuire in tal modo allo sviluppo e all’espansione armoniosi del commercio mondiale.
 Art. 2
 
 Relazioni commerciali disciplinate dal presente Accordo
@@ -127,7 +141,25 @@ Relazioni commerciali disciplinate dal presente Accordo
 Il presente Accordo si applica alle relazioni commerciali tra ciascuno degli Stati
 dell’AELS, da una parte, e la Serbia, dall’altra, ma non alle relazioni commerciali tra
 i singoli Stati dell’AELS, salvo che il presente Accordo non disponga altrimenti.
+
+7
+8
+9
+10
+
+Nuovo testo giusta l’art. 2 del Prot. del 20 mag. 2015, approvato dall’AF il 17 mar. 2016,
+in vigore per la Svizzera dal 1° feb. 2017 (RU 2017 455 453; FF 2016 803).
+RS 0.632.20, All. 1A.1
+Introdotta dall’art. 2 del Prot. del 20 mag. 2015, approvato dall’AF il 17 mar. 2016, in
+vigore per la Svizzera dal 1° feb. 2017 (RU 2017 455 453; FF 2016 803).
+Originaria lett. e
+
+3
+
+0.632.316.821
 Art. 3
+
+Ordinamento tariffale AELS
 
 Campo d’applicazione territoriale
 
@@ -144,20 +176,8 @@ Governo centrale, regionale e locale
 
 Ogni Parte, all’interno del proprio territorio, assicura il rispetto di tutti gli obblighi e
 di tutti gli impegni disciplinati dal presente Accordo da parte dei rispettivi governi e
-autorità centrali, regionali e locali e da parte di organismi non governativi
-nell’esercizio dei poteri governativi delegati loro da governi o autorità centrali,
-regionali e locali.
-
-5
-
-RS 0.632.20, Allegato 1A.1
-
-3
-
-0.632.316.821
+autorità centrali, regionali e locali e da parte di organismi non governativi nell’esercizio dei poteri governativi delegati loro da governi o autorità centrali, regionali e locali.
 Art. 5
-
-Ordinamento tariffale AELS
 
 Trasparenza
 
@@ -175,12 +195,21 @@ Campo d’applicazione
 
 1. Il presente capitolo si applica ai seguenti prodotti originari di uno Stato
 dell’AELS o della Serbia:
-(a) tutti i prodotti contemplati nei capitoli 25–97 del Sistema armonizzato di
-designazione e di codificazione delle merci6 (SA), esclusi i prodotti elencati
+(a) tutti i prodotti contemplati nei capitoli 25–97 del Sistema armonizzato di designazione e di codificazione delle merci11 (SA), esclusi i prodotti elencati
 nell’Allegato I;
 (b) i prodotti agricoli trasformati menzionati nel Protocollo A, nel rispetto delle
 disposizioni previste dallo stesso Protocollo; e
 (c) il pesce e gli altri prodotti del mare elencati nell’Allegato II.
+11
+
+4
+
+RS 0.632.11
+
+Libero scambio. Acc. tra gli Stati dell’AELS e la Serbia
+
+0.632.316.821
+
 2. Ogni Stato dell’AELS e la Serbia hanno concluso un accordo bilaterale sul commercio di prodotti agricoli. Tali accordi costituiscono una parte degli strumenti con
 cui si istituisce una zona di libero scambio tra gli Stati dell’AELS e la Serbia.
 Art. 7
@@ -198,20 +227,8 @@ nel’articolo 6 paragrafo 1 lettera a, salvo altrimenti disposto nell’Allegat
 vengono introdotti nuovi dazi doganali.
 2. Per dazi doganali si intende qualsiasi dazio o onere di ogni tipo, comprese tutte le
 forme di sovrattassa e maggiorazione, applicati in relazione all’importazione o
-all’esportazione di un prodotto, ma non gli oneri imposti conformemente agli articoli III e VIII del GATT 19947.
-6
-7
-
-4
-
-RS 0.632.11
-RS 0.632.20, Allegato 1A.1
-
-Acc. tra gli Stati dell'AELS e la Serbia
-
+all’esportazione di un prodotto, ma non gli oneri imposti conformemente agli articoli III e VIII del GATT 199412.
 Art. 9
-
-0.632.316.821
 
 Dazi di base
 
@@ -228,14 +245,27 @@ Art. 10
 Restrizioni quantitative
 
 I diritti e gli obblighi delle Parti concernenti le restrizioni quantitative, fatto salvo
-quanto disposto dall’articolo XII del GATT 19948, sono disciplinati dall’articolo XI
+quanto disposto dall’articolo XII del GATT 199413, sono disciplinati dall’articolo XI
 del GATT 1994, che è inserito nel presente Accordo e ne costituisce parte integrante.
+
+12
+13
+
+RS 0.632.20, All. 1A.1
+RS 0.632.20, All. 1A.1
+
+5
+
+0.632.316.821
 Art. 11
+
+Ordinamento tariffale AELS
 
 Imposizione fiscale e regolamenti interni
 
 1. Le Parti si impegnano ad applicare qualsiasi imposta, altro onere e regolamento
-interni in conformità con l’articolo III del GATT 19949 e con gli altri accordi pertinenti dell’OMC.
+interni in conformità con l’articolo III del GATT 199414 e con gli altri accordi
+pertinenti dell’OMC.
 2. Per i prodotti esportati verso il territorio di una Parte, gli esportatori non possono
 beneficiare di alcun rimborso di imposte interne superiore all’importo delle imposte
 indirette riscosse su tali prodotti.
@@ -245,31 +275,17 @@ Misure sanitarie e fitosanitarie
 
 1. I diritti e gli obblighi delle Parti concernenti le misure sanitarie e fitosanitarie
 sono disciplinati dall’Accordo dell’OMC sull’applicazione di misure sanitarie e
-fitosanitarie10.
+fitosanitarie15.
 2. Le Parti si scambiano i nomi e gli indirizzi degli organi di contatto competenti in
 ambito sanitario e fitosanitario al fine di facilitare la comunicazione e lo scambio
 d’informazioni.
-
-8
-9
-10
-
-RS 0.632.20, Allegato 1A.1
-RS 0.632.20, Allegato 1A.1
-RS 0.632.20, Allegato 1A.4
-
-5
-
-0.632.316.821
 Art. 13
-
-Ordinamento tariffale AELS
 
 Regolamenti tecnici
 
 1. I diritti e gli obblighi delle Parti concernenti i regolamenti tecnici, le norme e le
 procedure di valutazione della conformità sono disciplinati dall’Accordo dell’OMC
-sugli ostacoli tecnici al commercio11.
+sugli ostacoli tecnici al commercio16.
 2. Le Parti rafforzano la loro cooperazione in materia di regolamenti tecnici, norme
 e valutazione della conformità al fine di migliorare la comprensione reciproca dei
 rispettivi sistemi e di facilitare l’accesso ai rispettivi mercati.
@@ -284,7 +300,22 @@ servizi connessi;
 (b) promuovono la cooperazione multilaterale tra loro al fine di accrescere la
 loro partecipazione allo sviluppo e all’attuazione di convenzioni e raccomandazioni internazionali sull’agevolazione degli scambi; e
 (c) cooperano per l’agevolazione degli scambi nel quadro del Comitato misto.
+
+14
+15
+16
+
+6
+
+RS 0.632.20, All. 1A.1
+RS 0.632.20, All. 1A.4
+RS 0.632.20, All. 1A.6
+
+Libero scambio. Acc. tra gli Stati dell’AELS e la Serbia
+
 Art. 15
+
+0.632.316.821
 
 Sottocomitato per le regole d’origine, le procedure doganali e
 l’agevolazione degli scambi
@@ -298,33 +329,15 @@ Art. 16
 Imprese commerciali di Stato
 
 I diritti e gli obblighi delle Parti concernenti le imprese commerciali di Stato sono
-disciplinati dall’articolo XVII del GATT 199412 e dall’Intesa sull’interpretazione
-dell’articolo XVII del GATT 199413, che sono inseriti nel presente Accordo e ne
+disciplinati dall’articolo XVII del GATT 199417 e dall’Intesa sull’interpretazione
+dell’articolo XVII del GATT 199418, che sono inseriti nel presente Accordo e ne
 costituiscono parte integrante.
 Art. 17
 
 Sovvenzioni e misure compensative
 
-1. I diritti e gli obblighi delle Parti concernenti le sovvenzioni e le misure compensative sono disciplinati dagli articoli VI e XVI del GATT 199414 e dall’Accordo
-dell’OMC sulle sovvenzioni e sulle misure compensative15, fatte salve le disposizioni di cui al paragrafo 2.
-11
-12
-13
-14
-15
-
-6
-
-RS 0.632.20, Allegato 1A.6
-RS 0.632.20, Allegato 1A.1
-RS 0.632.20, Allegato 1A.1b
-RS 0.632.20, Allegato 1A.1
-RS 0.632.20, Allegato 1A.13
-
-Acc. tra gli Stati dell'AELS e la Serbia
-
-0.632.316.821
-
+1. I diritti e gli obblighi delle Parti concernenti le sovvenzioni e le misure compensative sono disciplinati dagli articoli VI e XVI del GATT 199419 e dall’Accordo
+dell’OMC sulle sovvenzioni e sulle misure compensative20, fatte salve le disposizioni di cui al paragrafo 2.
 2. Prima che uno Stato dell’AELS o la Serbia avvii, se del caso, un’inchiesta tesa a
 determinare l’esistenza, il grado e l’effetto di una presunta sovvenzione in uno Stato
 dell’AELS o in Serbia ai sensi dell’articolo 11 dell’Accordo dell’OMC sulle sovvenzioni e sulle misure compensative, la Parte intenzionata ad avviare tale inchiesta
@@ -337,8 +350,8 @@ Art. 18
 Antidumping
 
 1. Nessuna delle Parti applica misure antidumping ai sensi dell’articolo VI del
-GATT 199416 e dell’Accordo dell’OMC relativo all’applicazione dell’articolo VI
-del GATT 199417, per quanto concerne i prodotti originari delle altre Parti.
+GATT 199421 e dell’Accordo dell’OMC relativo all’applicazione dell’articolo VI
+del GATT 199422, per quanto concerne i prodotti originari delle altre Parti.
 2. Le Parti riconoscono che l’attuazione effettiva delle regole di concorrenza può
 contrastare le cause economiche che conducono al dumping.
 Art. 19
@@ -347,11 +360,30 @@ Regole di concorrenza per le imprese
 
 1. Sono incompatibili con il buon funzionamento del presente Accordo per quanto
 possano ostacolare gli scambi tra uno Stato dell’AELS e la Serbia:
+17
+18
+19
+20
+21
+22
+
+RS 0.632.20, All. 1A.1
+RS 0.632.20, All. 1A.1b
+RS 0.632.20, All. 1A.1
+RS 0.632.20, All. 1A.13
+RS 0.632.20, All. 1A.1
+RS 0.632.20, All. 1A.8
+
+7
+
+0.632.316.821
+
+Ordinamento tariffale AELS
+
 (a) gli accordi tra imprese, le decisioni di associazioni di imprese e le pratiche
 concordate tra imprese che hanno lo scopo o l’effetto di impedire, ridurre o
 falsare la concorrenza; e
-(b) lo sfruttamento abusivo da parte di una o più imprese di una posizione
-dominante sulla totalità o su una parte essenziale del territorio di una Parte.
+(b) lo sfruttamento abusivo da parte di una o più imprese di una posizione dominante sulla totalità o su una parte essenziale del territorio di una Parte.
 2. Le disposizioni del paragrafo 1 si applicano alle attività di imprese pubbliche e di
 imprese alle quali le Parti concedono privilegi speciali o esclusivi, a condizione che
 l’applicazione di tali disposizioni non ostacoli, di diritto o di fatto, la realizzazione
@@ -365,25 +397,13 @@ termine stabilito dal Comitato misto o se il Comitato misto non riesce a trovare
 un’intesa dopo le consultazioni o dopo 30 giorni dalla richiesta di consultazioni
 l’altra Parte può adottare misure appropriate per rimediare alle difficoltà risultanti
 dalla pratica in questione.
-
-16
-17
-
-RS 0.632.20, Allegato 1A.1
-RS 0.632.20, Allegato 1A.8
-
-7
-
-0.632.316.821
 Art. 20
-
-Ordinamento tariffale AELS
 
 Misure di salvaguardia globali
 
 1. I diritti e gli obblighi delle Parti concernenti le misure di salvaguardia globali
-sono disciplinati dall’articolo XIX del GATT 199418 e dell’Accordo dell’OMC sulle
-misure di salvaguardia19.
+sono disciplinati dall’articolo XIX del GATT 199423 e dell’Accordo dell’OMC sulle
+misure di salvaguardia24.
 2. Nell’adottare misure di salvaguardia globali, una Parte esclude le importazioni di
 un prodotto originario di una o più Parti se di per sé tali importazioni non provocano
 o non minacciano di provocare un grave pregiudizio. La Parte che adotta la misura
@@ -398,8 +418,19 @@ produzione nazionale, e in condizioni tali da provocare o rischiare di provocare
 grave danno all’industria nazionale di prodotti simili o in concorrenza diretta nel
 territorio della Parte importatrice, quest’ultima può adottare le misure di salvaguardia bilaterali strettamente necessarie per prevenire o porre rimedio al danno conformemente alle disposizioni previste nei paragrafi 2–10.
 2. Le misure di salvaguardia bilaterali sono adottate soltanto se, in seguito a
-un’inchiesta condotta conformemente alla procedura stabilita dall’Accordo
-dell’OMC sulle misure di salvaguardia20, sia dimostrato chiaramente che l’aumento
+un’inchiesta condotta conformemente alla procedura stabilita dall’Accordo del23
+24
+
+8
+
+RS 0.632.20, All. 1A.1
+RS 0.632.20, All. 1A.14
+
+Libero scambio. Acc. tra gli Stati dell’AELS e la Serbia
+
+0.632.316.821
+
+l’OMC sulle misure di salvaguardia25, sia dimostrato chiaramente che l’aumento
 delle importazioni ha causato o rischia di causare un grave danno.
 3. La Parte intenzionata ad adottare una misura di salvaguardia bilaterale in virtù del
 presente articolo lo notifica immediatamente, in ogni caso prima di adottare una
@@ -411,26 +442,10 @@ della misura, la durata prevista e il calendario relativo alla progressiva revoc
 4. Se le condizioni di cui al paragrafo 1 sono adempiute, la Parte importatrice può
 adottare le seguenti misure:
 (a) sospendere l’ulteriore riduzione di ogni aliquota di dazio prevista dal presente Accordo per il prodotto in questione; o
-(b) portare l’aliquota di dazio doganale per tale prodotto a un livello che non
-superi la minore delle due aliquote seguenti:
+(b) portare l’aliquota di dazio doganale per tale prodotto a un livello che non superi la minore delle due aliquote seguenti:
 (i) l’aliquota di dazio applicata alla NPF nel momento in cui la misura è
 adottata, o
 (ii) l’aliquota di dazio applicata alla NPF il giorno immediatamente precedente l’entrata in vigore del presente Accordo.
-
-18
-19
-20
-
-8
-
-RS 0.632.20, Allegato 1A.1
-RS 0.632.20, Allegato 1A.14
-RS 0.632.20, Allegato 1A.14
-
-Acc. tra gli Stati dell'AELS e la Serbia
-
-0.632.316.821
-
 5. La durata delle misure di salvaguardia bilaterali è di due anni al massimo. In
 circostanze del tutto eccezionali e dopo un esame da parte del Comitato misto, la
 durata può essere estesa a tre anni al massimo. Non può essere applicata alcuna
@@ -452,6 +467,16 @@ provoca o rischia di provocare un grave danno all’industria nazionale. La Part
 intenzionata ad adottare una simile misura lo notifica immediatamente alle altre Parti
 e al Comitato misto. Le procedure previste nei paragrafi 2–6 sono avviate entro
 30 giorni dalla data di notifica.
+25
+
+RS 0.632.20, All. 1A.14
+
+9
+
+0.632.316.821
+
+Ordinamento tariffale AELS
+
 9. Le misure provvisorie terminano al più tardi entro 200 giorni. La durata di validità di qualsiasi misura di salvaguardia provvisoria è computata sulla durata della
 misura prevista nel paragrafo 5 e su ogni proroga. Qualsiasi aumento tariffario è
 immediatamente rimborsato se dall’inchiesta descritta nel paragrafo 2 non emerge
@@ -466,23 +491,13 @@ Art. 22
 Eccezioni generali
 
 I diritti e gli obblighi delle Parti concernenti le eccezioni generali sono disciplinati
-dall’articolo XX del GATT 199421, che è inserito nel presente Accordo e ne costituisce parte integrante.
-
-21
-
-RS 0.632.20, Allegato 1A.1
-
-9
-
-0.632.316.821
+dall’articolo XX del GATT 199426, che è inserito nel presente Accordo e ne costituisce parte integrante.
 Art. 23
-
-Ordinamento tariffale AELS
 
 Eccezioni per ragioni di sicurezza
 
 I diritti e gli obblighi delle Parti concernenti le eccezioni per ragioni di sicurezza
-sono disciplinati dall’articolo XXI del GATT 199422, che è inserito nel presente
+sono disciplinati dall’articolo XXI del GATT 199427, che è inserito nel presente
 Accordo e ne costituisce parte integrante.
 
 Capitolo 3: Protezione della proprietà intellettuale
@@ -496,9 +511,24 @@ disposizioni del presente articolo, dell’Allegato VI e degli accordi internazi
 menzionati.
 2. Le Parti accordano ai cittadini delle altre Parti un trattamento non meno favorevole di quello riservato ai propri cittadini. Le deroghe a tale obbligo devono essere
 conformi alle disposizioni materiali degli articoli 3 e 5 dell’Accordo dell’OMC sugli
-aspetti dei diritti di proprietà intellettuale attinenti al commercio23 (in seguito denominato «Accordo TRIPS»).
+aspetti dei diritti di proprietà intellettuale attinenti al commercio28 (in seguito denominato «Accordo TRIPS»).
 3. Le Parti accordano ai cittadini delle altre Parti un trattamento non meno favorevole di quello riservato ai cittadini di qualsiasi altro Stato. Le deroghe a tale obbligo
 devono essere conformi alle disposizioni materiali dell’Accordo TRIPS, in particolare agli articoli 4 e 5.
+
+26
+27
+28
+
+10
+
+RS 0.632.20, All. 1A.1
+RS 0.632.20, All. 1A.1
+RS 0.632.20, All. 1C
+
+Libero scambio. Acc. tra gli Stati dell’AELS e la Serbia
+
+0.632.316.821
+
 4. Le Parti, su richiesta di una Parte al Comitato misto, convengono di riesaminare
 le disposizioni relative alla protezione dei diritti di proprietà intellettuale previste nel
 presente articolo e nell’Allegato VI, al fine di estendere ulteriormente la protezione e
@@ -516,18 +546,6 @@ investimenti nel loro territorio.
 2. Le Parti autorizzano gli investimenti degli investitori delle altre Parti in conformità con le proprie leggi e i propri regolamenti. Riconoscono che è inopportuno
 favorire attività di investimento allentando le norme in materia di salute, sicurezza o
 ambiente.
-22
-23
-
-10
-
-RS 0.632.20, Allegato 1A.1
-RS 0.632.20, Allegato 1C
-
-Acc. tra gli Stati dell'AELS e la Serbia
-
-0.632.316.821
-
 3. Le Parti riconoscono l’importanza di promuovere flussi di investimento e tecnologia quale mezzo per favorire la crescita e lo sviluppo economici. La cooperazione
 in tal senso può includere:
 (a) mezzi adeguati per identificare le possibilità d’investimento e i canali
@@ -546,7 +564,14 @@ Scambi di servizi
 
 1. Le Parti perseguono una graduale liberalizzazione e un’apertura dei loro mercati
 per gli scambi di servizi, conformemente alle disposizioni dell’Accordo generale
-dell’OMC sugli scambi di servizi24 (in seguito denominato «GATS») e in considerazione dei lavori in corso sotto l’egida dell’OMC.
+
+11
+
+0.632.316.821
+
+Ordinamento tariffale AELS
+
+dell’OMC sugli scambi di servizi29 (in seguito denominato «GATS») e in considerazione dei lavori in corso sotto l’egida dell’OMC.
 2. Se, dopo l’entrata in vigore del presente Accordo, una Parte concede a terzi
 vantaggi supplementari in merito all’accesso ai suoi mercati di servizi, essa offre
 adeguate opportunità di negoziare l’estensione di questi vantaggi a un’altra Parte su
@@ -561,16 +586,6 @@ Appalti pubblici
 reciproca.
 2. Al fine di migliorare la trasparenza, le Parti pubblicano le loro leggi, o rendono
 altrimenti accessibili le loro leggi, i loro regolamenti e le loro decisioni amministrative di portata generale, nonché i rispettivi accordi internazionali rilevanti per i loro
-24
-
-RS 0.632.20, Allegato 1B
-
-11
-
-0.632.316.821
-
-Ordinamento tariffale AELS
-
 mercati degli appalti pubblici. Le Parti rispondono senza indugio a domande specifiche e, su richiesta, si trasmettono reciprocamente le informazioni relative a tali
 questioni.
 3. Se, dopo l’entrata in vigore del presente Accordo, una Parte concede a terzi
@@ -594,14 +609,24 @@ risultanti da liquidazioni di investimenti siano liberamente trasferibili.
 2. Le Parti tengono consultazioni al fine di facilitare i movimenti di capitale tra gli
 Stati dell’AELS e la Serbia e ottenere la loro completa liberalizzazione non appena
 la situazione lo permetta.
+29
+
+12
+
+RS 0.632.20, All. 1B
+
+Libero scambio. Acc. tra gli Stati dell’AELS e la Serbia
+
 Art. 30
+
+0.632.316.821
 
 Difficoltà nella bilancia dei pagamenti
 
 Se uno Stato dell’AELS o la Serbia versa o rischia di incorrere in serie difficoltà in
 materia di bilancia dei pagamenti, lo Stato dell’AELS interessato o la Serbia, in
 conformità con le condizioni poste nel quadro del GATT e negli articoli VIII e XIV
-dello Statuto del Fondo monetario internazionale25, può adottare misure restrittive
+dello Statuto del Fondo monetario internazionale30, può adottare misure restrittive
 per quanto riguarda i pagamenti correnti se tali misure sono strettamente necessarie.
 Lo Stato dell’AELS interessato o la Serbia, secondo il caso, informa immediatamente le altre Parti di tali misure e definisce il prima possibile un calendario per la loro
 revoca.
@@ -613,26 +638,186 @@ Resta inteso che gli obblighi stabiliti nel presente capitolo non pregiudicano
 l’applicazione equa, non discriminatoria e in buona fede di misure conformi a decisioni giudiziarie e sentenze e a procedimenti amministrativi. Resta inoltre inteso che
 il diritto di un investitore di trasferire liberamente importi in relazione al suo investimento non pregiudica alcun obbligo fiscale a cui può essere tenuto lo stesso
 investitore.
-25
 
-12
+Capitolo 6:31
+Commercio e sviluppo sostenibile
+Art. 32
+
+Contesto e obiettivi
+
+1. Le Parti richiamano la Dichiarazione di Stoccolma del 1972 sull’ambiente umano, la Dichiarazione di Rio del 1992 sull’ambiente e lo sviluppo, l’Agenda 21 del
+1992 sull’ambiente e lo sviluppo, il Piano di implementazione di Johannesburg del
+2002 sullo sviluppo sostenibile, il documento finale «Il futuro che vogliamo» della
+conferenza mondiale Rio+20 del 2012, la Dichiarazione dell’OIL del 1998 sui
+principi e i diritti fondamentali nel lavoro e suoi seguiti, la Dichiarazione ministeriale del Consiglio economico e sociale dell’Organizzazione delle Nazioni Unite del
+2006 sulla piena occupazione e sul lavoro dignitoso per tutti e la Dichiarazione
+dell’OIL del 2008 sulla giustizia sociale per una globalizzazione giusta.
+2. Le Parti riconoscono che lo sviluppo economico, lo sviluppo sociale e la protezione ambientale sono componenti interdipendenti e di reciproco supporto per lo
+sviluppo sostenibile. Sottolineano inoltre i vantaggi risultanti dalla cooperazione su
+questioni ambientali e su questioni legate all’occupazione in relazione al commercio
+quale parte integrante della strategia globale del commercio e dello sviluppo sostenibile.
+3. Le Parti riaffermano il loro impegno a promuovere lo sviluppo del commercio
+internazionale in modo da contribuire all’obiettivo dello sviluppo sostenibile, integrando e attuando quest’ultimo nelle loro relazioni commerciali.
+30
+31
 
 RS 0.979.1
+Introdotto dall’art. 3 del Prot. del 20 mag. 2015, approvato dall’AF il 17 mar. 2016, in
+vigore per la Svizzera dal 1° feb. 2017 (RU 2017 455 453; FF 2016 803).
 
-Acc. tra gli Stati dell'AELS e la Serbia
+13
+
+0.632.316.821
+Art. 33
+
+Ordinamento tariffale AELS
+
+Campo d’applicazione
+
+Salvo altrimenti disposto nel presente capitolo, quest’ultimo si applica alle misure
+adottate o mantenute dalle Parti che incidono su questioni ambientali e su questioni
+legate al lavoro32 in relazione al commercio e agli investimenti.
+Art. 34
+
+Diritto di regolamentare e livelli di protezione
+
+1. Riconoscendo il diritto di ogni Parte, conformemente alle disposizioni del presente Accordo, di stabilire i propri livelli di protezione ambientale e del lavoro, e di
+adottare o modificare di conseguenza le proprie leggi e politiche in materia, ogni
+Parte si adopera per garantire che le sue leggi, le sue politiche e le sue pratiche
+incoraggino e promuovano livelli elevati di protezione ambientale e del lavoro,
+compatibili con le norme, i principi e gli accordi di cui agli articoli 36 e 37, sforzandosi nel contempo di migliorare ulteriormente i livelli di protezione previsti
+nell’ambito di tali leggi e politiche.
+2. Le Parti riconoscono, in sede di elaborazione e attuazione delle misure relative
+alla protezione ambientale e alle condizioni di lavoro che incidono sul commercio e
+sugli investimenti tra di esse, l’importanza che rivestono le informazioni scientifiche, tecniche e di altra natura nonché le norme, le linee guida e le raccomandazioni
+internazionali rilevanti.
+Art. 35
+
+Mantenimento dei livelli di protezione nell’applicazione e
+nell’attuazione di leggi, regolamentazioni o norme
+
+1. Ciascuna Parte si impegna ad attuare le proprie leggi, regolamentazioni o norme
+ambientali e del lavoro in un modo efficace che non incida sul commercio o sugli
+investimenti tra le Parti.
+2. Fatto salvo l’articolo 34, ogni Parte si impegna:
+(a) a non indebolire o ridurre il livello di protezione ambientale o del lavoro garantito dalle sue leggi, regolamentazioni o norme al solo fine di attrarre investimenti di un’altra Parte o di incrementare un vantaggio competitivo commerciale dei produttori o prestatori di servizi che operano nel suo territorio;
+e
+(b) a non rinunciare o altrimenti derogare oppure offrire di rinunciare o di altrimenti derogare a tali leggi, regolamentazioni o norme al fine di attrarre investimenti di un’altra Parte o di incrementare un vantaggio competitivo commerciale dei produttori o prestatori di servizi che operano nel suo territorio.
+Art. 36
+
+Norme e accordi internazionali sul lavoro
+
+1. Le Parti richiamano gli obblighi derivanti dalla loro adesione all’OIL e dalla
+Dichiarazione dell’OIL sui principi e i diritti fondamentali nel lavoro e suoi seguiti,
+adottata dalla Conferenza internazionale del lavoro nella sua 86a sessione nel 1998,
+32
+
+14
+
+Nel presente capitolo, quando si fa riferimento al lavoro, si includono le questioni attinenti all’Agenda per il lavoro dignitoso adottata dall’OIL.
+
+Libero scambio. Acc. tra gli Stati dell’AELS e la Serbia
 
 0.632.316.821
 
-Capitolo 6: Disposizioni istituzionali
-Art. 32
+di rispettare, promuovere e realizzare i principi su cui si basano i diritti fondamentali, ossia:
+(a) la libertà di associazione e il riconoscimento effettivo del diritto di contrattazione collettiva;
+(b) l’eliminazione di ogni forma di lavoro forzato o obbligatorio;
+(c) l’abolizione effettiva del lavoro minorile; e
+(d) l’eliminazione della discriminazione in materia di impiego e occupazione.
+2. Le Parti riaffermano l’impegno, assunto in base alla Dichiarazione ministeriale
+del 2006 del Consiglio economico e sociale delle Nazioni Unite sulla piena occupazione e il lavoro dignitoso, di riconoscere l’occupazione piena e produttiva e un
+lavoro dignitoso per tutti quale elemento chiave dello sviluppo sostenibile per tutti i
+Paesi e quale obiettivo prioritario della cooperazione internazionale, e di promuovere lo sviluppo del commercio internazionale in modo che esso contribuisca
+all’occupazione piena e produttiva e a un lavoro dignitoso per tutti.
+3. Le Parti richiamano gli obblighi derivanti dalla loro adesione all’OIL di attuare in
+modo efficace le convenzioni dell’OIL che hanno ratificato e di adoperarsi costantemente per ratificare le convenzioni fondamentali dell’OIL e le altre convenzioni
+classificate dall’OIL come convenzioni «aggiornate».
+4. La violazione dei principi e dei diritti fondamentali nel lavoro non può essere
+addotta o altrimenti utilizzata per legittimare un vantaggio comparativo. Le norme
+sul lavoro non possono essere utilizzate a fini protezionistici.
+Art. 37
+
+Accordi multilaterali sull’ambiente e principi ambientali
+
+1. Le Parti richiamano i loro obblighi derivanti da accordi multilaterali sull’ambiente di cui sono firmatarie, riaffermano il loro impegno per un’integrazione effettiva nelle loro leggi, regolamentazioni, norme e pratiche nazionali di tali accordi
+nonché per un’adesione ai principi ambientali previsti dagli strumenti internazionali
+di cui all’articolo 32.
+2. Le Parti richiamano anche il loro obbligo di attuare in modo efficace le proprie
+leggi, regolamentazioni e norme ambientali nazionali.
+Art. 38
+
+Promozione del commercio e degli investimenti a favore dello
+sviluppo sostenibile
+
+1. Le Parti si impegnano ad agevolare e a promuovere gli investimenti esteri, il
+commercio e la distribuzione di merci e servizi favorevoli all’ambiente, anche
+affrontando la questione dei relativi ostacoli non tariffari. Ciò può inoltre includere
+la promozione di tecnologie ecologicamente corrette, di attività di ricerca, sviluppo e
+innovazione a sostegno dell’economia verde, di energia rinnovabile sostenibile, di
+merci e servizi efficienti sul piano energetico e contrassegnati da marchi ecologici.
+2. Le Parti si impegnano ad agevolare e a promuovere gli investimenti esteri, il
+commercio e la distribuzione di merci e servizi che contribuiscono allo sviluppo
+
+15
+
+0.632.316.821
+
+Ordinamento tariffale AELS
+
+sostenibile, compresi le merci e i servizi che rientrano in programmi di commercio
+equo ed etico.
+3. A tale scopo le Parti convengono di scambiarsi opinioni e di considerare la possibilità di cooperare, multilateralmente o bilateralmente, in quest’ambito.
+4. Le Parti agevolano la cooperazione tra le imprese in relazione a merci, servizi e
+tecnologie che contribuiscono allo sviluppo sostenibile e alla protezione ambientale.
+Art. 39
+
+Cooperazione nell’ambito di consessi internazionali
+
+Le Parti si impegnano a rafforzare la loro cooperazione su questioni ambientali e su
+questioni legate all’occupazione in relazione al commercio e agli investimenti che
+siano di reciproco interesse nell’ambito di consessi bilaterali, regionali e multilaterali a cui partecipano.
+Art. 40
+
+Attuazione e consultazioni
+
+1. Le Parti designano le entità amministrative destinate a fungere da organi di
+contatto ai fini dell’attuazione del presente capitolo.
+2. Per mezzo degli organi di contatto di cui al paragrafo 1, una Parte può richiedere
+consultazioni di esperti o consultazioni in seno al Comitato misto in merito a qualsiasi questione che rientra nel presente capitolo. Le Parti si adoperano per giungere a
+una risoluzione reciprocamente soddisfacente della questione. Esse possono, se del
+caso e di comune accordo, consultare tali organizzazioni o organismi internazionali.
+3. Una Parte che ritiene che una misura di un’altra Parte non sia conforme agli
+obblighi derivanti dal presente capitolo può ricorrere a consultazioni conformemente
+all’articolo 43.
+Art. 41
+
+Riesame
+
+Le Parti riesaminano periodicamente in seno al Comitato misto i progressi conseguiti nel perseguimento degli obiettivi definiti nel presente capitolo e considerano gli
+sviluppi internazionali rilevanti nell’ottica di individuare i campi in cui ulteriori
+iniziative potrebbero contribuire al raggiungimento di tali obiettivi.
+
+Capitolo 7:33 Disposizioni istituzionali
+Art. 42
 
 Comitato misto
 
 1. Le Parti istituiscono il Comitato misto AELS-Serbia. Esso si compone di rappresentanti delle Parti ed è presieduto da ministri o da alti funzionari incaricati dalle
 Parti a tal fine.
 2. Il Comitato misto svolge le seguenti funzioni:
-(a) sorveglia e verifica l’attuazione del presente Accordo, in particolare esaminando in modo completo l’applicazione delle sue disposizioni, e tiene in
-debito conto le clausole specifiche di riesame previste nel presente Accordo;
+33
+
+16
+
+In seguito all’introduzione del nuovo Cap. 6, gli originari Cap. n 6–8 diventano Cap. 7–9
+e i loro art. 32–45 diventano art. 42–55 (RU 2017 455 art. 3).
+
+Libero scambio. Acc. tra gli Stati dell’AELS e la Serbia
+
+0.632.316.821
+
+(a) sorveglia e verifica l’attuazione del presente Accordo, in particolare esaminando in modo completo l’applicazione delle sue disposizioni, e tiene in debito conto le clausole specifiche di riesame previste nel presente Accordo;
 (b) esamina la possibilità di eliminare altri ostacoli al commercio e altre misure
 restrittive degli scambi tra gli Stati dell’AELS e la Serbia;
 (c) segue lo sviluppo del presente Accordo;
@@ -661,18 +846,18 @@ tali decisioni.
 decisione all’adempimento di requisiti costituzionali, la decisione entra in vigore nel
 giorno in cui l’ultima Parte notifica l’adempimento delle sue procedure interne,
 salvo che la decisione stessa preveda una data posteriore. Il Comitato misto può
-13
+stabilire che la decisione entri in vigore per le Parti che hanno adempiuto le loro
+procedure interne, a condizione che la Serbia figuri tra queste. Una Parte può applicare provvisoriamente una decisione del Comitato misto fino alla sua entrata in
+vigore per tale Parte, fatte salve le sue disposizioni costituzionali.
+
+17
 
 0.632.316.821
 
 Ordinamento tariffale AELS
 
-stabilire che la decisione entri in vigore per le Parti che hanno adempiuto le loro
-procedure interne, a condizione che la Serbia figuri tra queste. Una Parte può applicare provvisoriamente una decisione del Comitato misto fino alla sua entrata in
-vigore per tale Parte, fatte salve le sue disposizioni costituzionali.
-
-Capitolo 7: Composizione delle controversie
-Art. 33
+Capitolo 8: Composizione delle controversie
+Art. 43
 
 Consultazioni
 
@@ -686,8 +871,8 @@ rilevanti.
 3. Le consultazioni si svolgono in seno al Comitato misto su richiesta di una delle
 Parti entro 20 giorni dal ricevimento della notifica di cui al paragrafo 2, al fine di
 giungere a una soluzione reciprocamente accettabile. Se la Parte convenuta conformemente al paragrafo 2 non risponde entro dieci giorni o non procede alle consultazioni entro 20 giorni dal ricevimento della richiesta, la Parte attrice è autorizzata a
-richiedere l’istituzione di un tribunale arbitrale conformemente all’articolo 34.
-Art. 34
+richiedere l’istituzione di un tribunale arbitrale conformemente all’articolo 4434.
+Art. 44
 
 Arbitrato
 
@@ -697,7 +882,7 @@ seno al Comitato misto entro 60 giorni dal ricevimento della richiesta di consul
 scritta alla Parte convenuta. Una copia della notifica è trasmessa a tutte le altre Parti
 affinché ciascuna di esse possa decidere se partecipare alla controversia.
 2. Se più di una Parte ricorre a una procedura d’arbitrato sulla medesima questione,
-quest’ultima è giudicata, se possibile, da un unico tribunale arbitrale26.
+quest’ultima è giudicata, se possibile, da un unico tribunale arbitrale35.
 3. Una Parte che non è coinvolta nella controversia può essere autorizzata, su invio
 di una richiesta scritta alle Parti alla controversia, a presentare le sue osservazioni
 scritte al tribunale arbitrale, a ricevere proposte scritte delle Parti alla controversia,
@@ -706,21 +891,24 @@ compresi gli Allegati, ad assistere alle udienze e a pronunciarsi oralmente.
 della notifica di cui al paragrafo 1, ogni Parte alla controversia nomina un membro,
 salvo che non sia istituito un unico tribunale arbitrale conformemente al paragrafo 2.
 In quest’ultimo caso sia gli Stati dell’AELS che la Serbia nominano un membro. I
-26
-
-14
-
-Ai fini del presente capitolo, i termini «Parte», «Parte alla controversia», sono usati a
-prescindere dal fatto che in una controversia siano coinvolte due o più Parti.
-
-Acc. tra gli Stati dell'AELS e la Serbia
-
-0.632.316.821
-
 due membri già nominati si accordano sulla nomina del terzo membro del tribunale
 arbitrale entro 30 giorni dalla nomina del secondo membro. Il terzo membro non può
 né essere un cittadino di una delle Parti né avere residenza stabile nel territorio di
 una delle Parti. Il terzo membro assume la presidenza del tribunale arbitrale.
+34
+35
+
+18
+
+Nuovo riferimento giusta l’art. 4 del Prot. del 20 mag. 2015, approvato dall’AF il 17 mar.
+2016, in vigore per la Svizzera dal 1° feb. 2017 (RU 2017 455 453; FF 2016 803).
+Ai fini del presente capitolo, i termini «Parte», «Parte alla controversia», sono usati a
+prescindere dal fatto che in una controversia siano coinvolte due o più Parti.
+
+Libero scambio. Acc. tra gli Stati dell’AELS e la Serbia
+
+0.632.316.821
+
 5. Il tribunale arbitrale esamina la questione per la quale è stata richiesta l’istituzione dello stesso alla luce delle disposizioni del presente Accordo, applicate e
 interpretate conformemente alle norme di interpretazione del diritto internazionale
 pubblico. La sentenza del tribunale arbitrale è definitiva e vincolante per le Parti alla
@@ -733,7 +921,7 @@ sostenute equamente dalle Parti alla controversia.
 8. Salvo diversamente specificato nel presente Accordo o convenuto dalle Parti alla
 controversia, si applicano le norme opzionali per le controversie arbitrali tra due
 Stati della Corte permanente di arbitrato (CPA), in vigore dal 20 ottobre 1992.
-Art. 35
+Art. 45
 
 Attuazione della sentenza
 
@@ -758,31 +946,31 @@ Parte alla controversia, prima che si possa chiedere una compensazione o applica
 la sospensione di vantaggi. Il tribunale arbitrale può quindi pronunciarsi sulla compatibilità con la sentenza di tutte le misure di attuazione adottate dopo la sospensione
 dei vantaggi e stabilire se la sospensione dei vantaggi dovrà essere revocata o modificata. La sentenza del tribunale arbitrale ai sensi del presente paragrafo è pronunciata di regola entro 45 giorni dal ricevimento della richiesta.
 
-15
+19
 
 0.632.316.821
-Art. 36
+Art. 46
 
 Ordinamento tariffale AELS
 
 Inapplicabilità
 
 Il presente capitolo non si applica agli articoli 12, 13, 17 paragrafo 1 e 20 paragrafo 1, ai quali è applicabile l’Intesa dell’OMC sulle norme e sulle procedure che
-disciplinano la risoluzione delle controversie27.
+disciplinano la risoluzione delle controversie36.
 
-Capitolo 8: Disposizioni finali
-Art. 37
+Capitolo 9: Disposizioni finali
+Art. 47
 
 Adempimento di obblighi
 
 Le Parti adottano tutte le misure generali o specifiche necessarie per adempiere i
 loro obblighi ai sensi del presente Accordo.
-Art. 38
+Art. 48
 
 Allegati e Protocolli
 
 Gli Allegati e i Protocolli del presente Accordo, incluse le relative Appendici, costituiscono parte integrante del presente Accordo.
-Art. 39
+Art. 49
 
 Clausola evolutiva
 
@@ -795,7 +983,7 @@ esamina regolarmente questa possibilità e, ove opportuno, formula raccomandazio
 alle Parti, in particolare al fine di avviare i negoziati.
 2. Gli accordi risultanti dalla procedura di cui al paragrafo 1 sono soggetti a ratifica,
 accettazione o approvazione delle Parti conformemente alle loro procedure.
-Art. 40
+Art. 50
 
 Emendamenti
 
@@ -803,18 +991,7 @@ Emendamenti
 decidono diversamente, gli emendamenti entrano in vigore il primo giorno del terzo
 mese successivo al deposito dell’ultimo strumento di ratifica, accettazione o approvazione.
 2. Il testo degli emendamenti nonché gli strumenti di ratifica, accettazione o approvazione sono depositati presso il Depositario.
-
-27
-
-16
-
-RS 0.632.20, Allegato 2
-
-Acc. tra gli Stati dell'AELS e la Serbia
-
-Art. 41
-
-0.632.316.821
+Art. 51
 
 Rapporto con altri accordi internazionali
 
@@ -822,11 +999,21 @@ Rapporto con altri accordi internazionali
 delle Parti derivanti dall’Accordo dell’OMC, da altri accordi negoziati in virtù di
 quest’ultimo di cui sono Parti e da qualsiasi altro accordo internazionale di cui sono
 Parti.
+36
+
+20
+
+RS 0.632.20, All. 2
+
+Libero scambio. Acc. tra gli Stati dell’AELS e la Serbia
+
+0.632.316.821
+
 2. Il presente Accordo non ostacola il mantenimento o l’istituzione di unioni doganali, zone di libero scambio, convenzioni relative al commercio frontaliero e altri
 accordi preferenziali, a condizione che questi non pregiudichino il regime commerciale previsto dal presente Accordo.
 3. Se una Parte conclude un’unione doganale o un accordo di libero scambio con
 una Parte terza, dà adeguato spazio, su richiesta di qualsiasi altra Parte, a consultazioni con la Parte richiedente.
-Art. 42
+Art. 52
 
 Adesione
 
@@ -837,7 +1024,7 @@ adesione, alle condizioni concordate tra le Parti. Lo strumento di adesione è d
 giorno del terzo mese successivo al deposito del suo strumento di adesione o
 all’approvazione delle condizioni di adesione da parte delle Parti esistenti, se
 quest’ultima ha luogo successivamente.
-Art. 43
+Art. 53
 
 Recesso ed estinzione
 
@@ -848,7 +1035,7 @@ effettivo.
 3. Ogni Stato dell’AELS che recede dalla Convenzione istitutiva dell’Associazione
 europea di libero scambio cessa ipso facto di essere Parte al presente Accordo lo
 stesso giorno in cui il suo recesso diviene effettivo.
-Art. 44
+Art. 54
 
 Entrata in vigore
 
@@ -857,17 +1044,17 @@ secondo le disposizioni costituzionali delle Parti. Gli strumenti di ratifica, a
 2. Il presente Accordo entra in vigore il 1° aprile 2010 per le Parti che hanno depositato i loro strumenti di ratifica, accettazione o approvazione, o che hanno notificato
 l’applicazione provvisoria al Depositario almeno due mesi prima di tale data, e a
 condizione che la Serbia figuri tra queste Parti.
+3. Se non entra in vigore il 1° aprile 2010, il presente Accordo entra in vigore il
+primo giorno del terzo mese dopo che almeno uno Stato dell’AELS e la Serbia
+hanno depositato i propri strumenti di ratifica, accettazione o approvazione o hanno
+notificato l’applicazione provvisoria al Depositario.
 
-17
+21
 
 0.632.316.821
 
 Ordinamento tariffale AELS
 
-3. Se non entra in vigore il 1° aprile 2010, il presente Accordo entra in vigore il
-primo giorno del terzo mese dopo che almeno uno Stato dell’AELS e la Serbia
-hanno depositato i propri strumenti di ratifica, accettazione o approvazione o hanno
-notificato l’applicazione provvisoria al Depositario.
 4. Se uno Stato dell’AELS deposita il suo strumento di ratifica, accettazione o
 approvazione dopo l’entrata in vigore del presente Accordo, quest’ultimo entra in
 vigore il primo giorno del terzo mese successivo al deposito di detto strumento.
@@ -879,7 +1066,7 @@ presente Accordo è notificata al Depositario.
 dell’AELS e la Serbia solo se allo stesso tempo l’Accordo complementare sul commercio di prodotti agricoli tra lo Stato dell’AELS e la Serbia entra in vigore o è
 applicato provvisoriamente. Esso rimarrà in vigore tra lo Stato dell’AELS e la Serbia
 finché l’Accordo complementare rimarrà in vigore tra queste Parti.
-Art. 45
+Art. 55
 
 Depositario
 
@@ -890,131 +1077,181 @@ Fatto a Ginevra, il 17 dicembre 2009, in un esemplare originale. Il Depositario
 trasmette copie certificate a tutte le Parti.
 (Seguono le firme)
 
-18
+22
 
-Acc. tra gli Stati dell'AELS e la Serbia
+Libero scambio. Acc. tra gli Stati dell’AELS e la Serbia
 
 0.632.316.821
 
 Indice
 Preambolo
-Capitolo 1: Disposizioni generali
+Capitolo 1:
 Art. 1
-Obiettivi
 Art. 2
-Relazioni commerciali disciplinate dal presente Accordo
+Art. 2
 Art. 3
-Campo d’applicazione territoriale
 Art. 4
-Governo centrale, regionale e locale
 Art. 5
+
+Disposizioni generali
+Obiettivi
+Relations commerciales régies par le présent Accord
+Relazioni commerciali disciplinate dal presente Accordo
+Campo d’applicazione territoriale
+Governo centrale, regionale e locale
 Trasparenza
-Capitolo 2: Scambi di merci
+
+Capitolo 2:
 Art. 6
-Campo d’applicazione
 Art. 7
-Regole d’origine e metodi di cooperazione amministrativa
 Art. 8
-Dazi doganali
 Art. 9
-Dazi di base
 Art. 10
-Restrizioni quantitative
 Art. 11
-Imposizione fiscale e regolamenti interni
 Art. 12
-Misure sanitarie e fitosanitarie
 Art. 13
-Regolamenti tecnici
 Art. 14
-Agevolazione degli scambi
 Art. 15
+
+Scambi di merci
+Campo d’applicazione
+Regole d’origine e metodi di cooperazione amministrativa
+Dazi doganali
+Dazi di base
+Restrizioni quantitative
+Imposizione fiscale e regolamenti interni
+Misure sanitarie e fitosanitarie
+Regolamenti tecnici
+Agevolazione degli scambi
 Sottocomitato per le regole d’origine, le procedure doganali e
 l’agevolazione degli scambi
-Art. 16
 Imprese commerciali di Stato
-Art. 17
 Sovvenzioni e misure compensative
-Art. 18
 Antidumping
-Art. 19
 Regole di concorrenza tra imprese
-Art. 20
 Misure di salvaguardia globali
-Art. 21
 Misure di salvaguardia bilaterali
-Art. 22
 Deroghe generali
-Art. 23
 Deroghe per ragioni di sicurezza
+
+Art. 16
+Art. 17
+Art. 18
+Art. 19
+Art. 20
+Art. 21
+Art. 22
+Art. 23
+
 Capitolo 3: Protezione della proprietà intellettuale
 Art. 24
 Protezione della proprietà intellettuale
-Capitolo 4: Investimenti, servizi e appalti pubblici
+Capitolo 4:
 Art. 25
-Investimenti
 Art. 26
-Scambi di servizi
 Art. 27
-Appalti pubblici
-Capitolo 5: Pagamenti e movimenti di capitale
-Art. 28
-Pagamenti per transazioni correnti
-Art. 29
-Movimenti di capitale
-Art. 30
-Difficoltà nella bilancia dei pagamenti
-Art. 31
-Chiarimenti
-Capitolo 6: Disposizioni istituzionali
-Art. 32
-Comitato misto
 
-19
+Investimenti, servizi e appalti pubblici
+Investimenti
+Scambi di servizi
+Appalti pubblici
+
+Capitolo 5:
+Art. 28
+Art. 29
+Art. 30
+Art. 31
+
+Pagamenti e movimenti di capitale
+Pagamenti per transazioni correnti
+Movimenti di capitale
+Difficoltà nella bilancia dei pagamenti
+Chiarimenti
+
+Capitolo 6: Commercio e sviluppo sostenibile
+Art. 32
+Contesto e obiettivi
+Art. 33
+Campo d’applicazione
+23
 
 0.632.316.821
-
-Capitolo 7: Composizione delle controversie
-Art. 33
-Consultazioni
 Art. 34
-Arbitrato
 Art. 35
-Attuazione della sentenza
 Art. 36
-Inapplicabilità
-Capitolo 8: Disposizioni finali
 Art. 37
-Adempimento di obblighi
 Art. 38
-Allegati e Protocolli
 Art. 39
-Clausola evolutiva
 Art. 40
-Emendamenti
 Art. 41
-Rapporto con altri accordi internazionali
+
+Diritto di regolamentare e livelli di protezione
+Mantenimento dei livelli di protezione nell’applicazione e
+nell’attuazione di leggi, regolamentazioni o norme
+Norme e accordi internazionali sul lavoro
+Accordi multilaterali sull’ambiente e principi ambientali
+Promozione del commercio e degli investimenti a favore dello sviluppo sostenibile
+Cooperazione nell’ambito di consessi internazionali
+Attuazione e consultazioni
+Riesame
+
+Capitolo 7: Disposizioni istituzionali
 Art. 42
-Adesione
+Comitato misto
+Capitolo 8:
 Art. 43
-Recesso ed estinzione
 Art. 44
-Entrata in vigore
 Art. 45
+Art. 46
+
+Composizione delle controversie
+Consultazioni
+Arbitrato
+Attuazione della sentenza
+Inapplicabilità
+
+Capitolo 9:
+Art. 47
+Art. 48
+Art. 49
+Art. 50
+Art. 51
+Art. 52
+Art. 53
+Art. 54
+Art. 55
+
+Disposizioni finali
+Adempimento di obblighi
+Allegati e Protocolli
+Clausola evolutiva
+Emendamenti
+Rapporto con altri accordi internazionali
+Adesione
+Recesso ed estinzione
+Entrata in vigore
 Depositario
 
-20
+24
 
 Ordinamento tariffale AELS
 
-Acc. tra gli Stati dell'AELS e la Serbia
+Libero scambio. Acc. tra gli Stati dell’AELS e la Serbia
 
 0.632.316.821
 
-Lista degli allegati28
+Lista degli allegati37
 Annex I
 Annex II
 Annex III
+
+Annex IV
+Annex V
+Annex VI
+Annex VII
+
+Protocol A
+Protocol B
 
 Referred to in Subparagraph 1 (a) of Article 6 – Excluded products
 Referred to in Subparagraph 1 (c) of Article 6 – Fish and other marine products
@@ -1022,53 +1259,43 @@ Referred to in Paragraph 1 of Article 8 – Tariff dismantling
 Table A of Annex III
 Table B of Annex III
 Table C of Annex III
-Annex IV
 Referred to in Article 14 – Tariff facilitation
-Annex V
 Referred to in Paragraph 2 of Article 15 – Mandate of the Sub-Committee on
 rules of origin, customs procedures and trade facilitation
-Annex VI
 Referred to in Article 24 – Protection of intellectual property
-Annex VII
 Regarding transitional rules covering certain articles of the Free Trade Agreement between the EFTA States and the Republic of Serbia
-Protocol A
 Referred to in Subparagraph 1 (b) of Article 6 – Processed agricultural products
-Table 1 of Protocol A
-Tariff concessions EFTA
-Table 2 of Protocol A
-Tariff concessions Serbia
-Protocol B
+Table 1 of Protocol A – Tariff concessions EFTA
+Table 2 of Protocol A – Tariff concessions Serbia
 Referred to in Article 7 – Definition of the concept of «originating products»
 and methods of administrative cooperation
-Appendix 1 to Protocol B
-Introductory notes to the list in Appendix 2
-Appendix 2 to Protocol B
-List of working or processing required to be
-carried out on non-originating materials in order
-that the product manufactured can obtain originating status
-Appendix 3A to Protocol B Specimens of movement certificate EUR.1 and
+Appendix 1 to Protocol B – Introductory notes to the list in Appendix 2
+Appendix 2 to Protocol B – List of working or processing required to be carried
+out on non-originating materials in order that the product manufactured can
+obtain originating status
+Appendix 3A to Protocol B – Specimens of movement certificate EUR.1 and
 application for a movement certificate EUR.1
-Appendix 3B to Protocol B Specimens of movement certificate EUR-MED
-and application for a movement certificate EURMED
-Appendix 4A to Protocol B Text of the invoice declaration
-Appendix 4B to Protocol B Text of the invoice declaration EUR-MED
-Appendix 5 to Protocol B
-List of countries or territories participating in the
-Euro-Mediterranean Partnership based on the
-Barcelona Declaration
-Declaration by Norway regarding Article 25 of the Free Trade Agreement between the EFTA
-States and the Republic of Serbia
+Appendix 3B to Protocol B – Specimens of movement certificate EUR-MED
+and application for a movement certificate EUR-MED
+Appendix 4A to Protocol B – Text of the invoice declaration
+Appendix 4B to Protocol B – Text of the invoice declaration EUR-MED
+Appendix 5 to Protocol B – List of countries or territories participating in the
+Euro-Mediterranean Partnership based on the Barcelona Declaration
 
-28
+Joint Committee
+Decisions
+No 1-12
+Rules of Procedure
 
-Questi allegati, protocolli e dichiarazioni non sono pubblicati né nella RU né nella RS.
-Sono disponibili solo in inglese e possono essere consultati sul sito Internet dell’AELS,
-all’indirizzo seguente: http://www.efta.int/free-trade/free-trade-agreements/serbia/
+37
 
-21
+Non pubblicati nella RU. Disponibili solo in inglese e possono essere consultati sul sito
+Internet dell’AELS, all’indirizzo seguente: http://www.efta.int/free-trade/free-tradeagreements/serbia/.
+
+25
 
 0.632.316.821
 
-22
+26
 
 Ordinamento tariffale AELS
