@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.223"
 title: "Verordnung des Regierungsrates zur Besoldungsverordnung"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/90953/de"
+version: "2017-02-01"
+source: "https://www.lexfind.ch/tolv/90955/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18323"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zur
 Besoldungsverordnung
-vom 21. September 1999 (Stand 1. Juni 2016)
+vom 21. September 1999 (Stand 1. Februar 2017)
 
 1. Vollzug der Allgemeinen Bestimmungen der
 Besoldungsverordnung
@@ -505,16 +505,17 @@ unbezahlter Urlaub gewährt.
 1 Bis zum Beginn des Schwangerschaftsurlaubs werden bei ärztlich bescheinigter,
 schwangerschaftsbedingter Arbeitsunfähigkeit Leistungen gestützt auf § 20 der Besoldungsverordnung des Grossen Rates1) ausgerichtet.
 2 Ausfälle zufolge Krankheit oder Unfall, Urlaube sowie Feier- und öffentliche Ruhetage führen nicht zu einer Unterbrechung des Schwangerschafts- und Mutterschaftsurlaubs und geben keinen Anspruch auf Abgeltung oder Nachgewährung.
-3 Schiebt die Mitarbeiterin den Anspruch auf die Mutterschaftsentschädigung gemäss
-dem Bundesgesetz über die Erwerbsersatzordnung für Dienstleistende in Armee, Zivildienst und Zivilschutz (Erwerbsersatzgesetz) 2) wegen längeren Spitalaufenthalts
-des Neugeborenen auf, wird der bezahlte Urlaub unterbrochen und es wird für diese
-Zeit unbezahlter Urlaub gewährt.
+3 … *
+§ 40 *
+
+Beendigung des Urlaubs, unbezahlter Urlaub, Mutterschaftsentschädigung
+1 Der Anspruch auf bezahlten Schwangerschafts- und Mutterschaftsurlaub erlischt
+am Tag, an dem das Dienstverhältnis endigt und bei teilweiser oder vollständiger
+Wiederaufnahme der Erwerbstätigkeit.
 
 1)
-2)
 
 177.22
-SR 834.1
 
 13
 
@@ -522,17 +523,12 @@ SR 834.1
 
 Besoldungsverordnung (RRV BesVO)
 
-§ 40 *
-
-Beendigung des Urlaubs, unbezahlter Urlaub, Mutterschaftsentschädigung
-1 Der Anspruch auf bezahlten Schwangerschafts- und Mutterschaftsurlaub erlischt
-am Tag, an dem das Dienstverhältnis endigt und bei teilweiser oder vollständiger
-Wiederaufnahme der Erwerbstätigkeit.
-2 Erlaubt der Zustand des Neugeborenen eine Wiederaufnahme der Erwerbstätigkeit
+Erlaubt der Zustand des Neugeborenen eine Wiederaufnahme der Erwerbstätigkeit
 nach Beendigung des Mutterschaftsurlaubs nicht, besteht Anspruch auf unbezahlten
 Urlaub bis zu drei Monaten.
 3 Betreffend der Anrechnung und Abtretung der Mutterschaftsentschädigung gemäss
 dem Erwerbsersatzgesetz gilt § 21 der Besoldungsverordnung des Grossen Rates analog.
+2
 
 1.3.4. Militärdienst
 § 41
@@ -548,21 +544,24 @@ Anspruch nach Kündigung
 1 Stirbt eine Mitarbeiterin oder ein Mitarbeiter nach der Kündigung des Dienstverhältnisses, erlischt der Anspruch auf den Besoldungsnachgenuss mit dem Tag der
 vorgesehenen Auflösung des Dienstverhältnisses.
 
+1.3.6. Personalhilfsfonds
+§ 43
+Führung
+1 Der Personalhilfsfonds wird durch Zuwendungen Dritter und durch Einlagen geäufnet.
+
 14
 
 Besoldungsverordnung (RRV BesVO)
 
 177.223
 
-1.3.6. Personalhilfsfonds
-§ 43
-Führung
-1 Der Personalhilfsfonds wird durch Zuwendungen Dritter und durch Einlagen geäufnet.
-2 Das Departement für Finanzen und Soziales wählt eine Fondskommission. Diese
+Das Departement für Finanzen und Soziales wählt eine Fondskommission. Diese
 besteht aus je einer Vertretung des Personalamtes und des Dachverbandes der Personalverbände sowie aus der oder dem für die gesuchstellende Person zuständigen Generalsekretärin oder -sekretär. Der Dachverband der Personalverbände hat für die
 Wahl seiner Vertretung ein Vorschlagsrecht. *
 3 Die Fondskommission begutachtet die Hilfsgesuche und entscheidet selbstständig
 über Leistungen bis zu Fr. 3 000.–; über höhere Leistungen entscheidet das Departement für Finanzen und Soziales auf ihren Antrag.
+2
+
 § 44
 Leistungen
 1 Aktiven oder ehemaligen Mitarbeiterinnen und Mitarbeitern, welche eine Rente der
@@ -583,6 +582,11 @@ Stundenlohn
 eingeschlossen sind der 13. Monatslohn und der Anteil für Ferien und Feiertage.
 2 Die geleisteten Arbeitsstunden werden pro Kalendermonat erfasst und im darauffolgenden Monat entschädigt.
 3 Für den ersten Monat kann eine Akontozahlung in der Höhe des monatlichen Besoldungsanspruches ausbezahlt werden.
+§ 47
+Stundenteiler
+1 Ausgehend von einer Normalarbeitszeit von 42 Stunden pro Woche betragen die
+Sollstunden zu 100 % beziehungsweise der Stundenteiler:
+1. * bei 23 Arbeitstagen Ferien: 1 910 Stunden;
 
 15
 
@@ -590,11 +594,6 @@ eingeschlossen sind der 13. Monatslohn und der Anteil für Ferien und Feiertage.
 
 Besoldungsverordnung (RRV BesVO)
 
-§ 47
-Stundenteiler
-1 Ausgehend von einer Normalarbeitszeit von 42 Stunden pro Woche betragen die
-Sollstunden zu 100 % beziehungsweise der Stundenteiler:
-1. * bei 23 Arbeitstagen Ferien: 1 910 Stunden;
 2. * bei 27 Arbeitstagen Ferien: 1 877 Stunden;
 3. * bei 30 Arbeitstagen Ferien: 1 852 Stunden.
 2 Zur Berechnung des Stundenansatzes bei Auszahlung von Überstunden oder eines
@@ -617,6 +616,9 @@ Entschädigung für derartige Einsätze. Soweit ihr Einsatz zu Mehrstunden führ
 Besoldung
 1 Kommissionsmitglieder, Expertinnen, Experten, Inhaberinnen und Inhaber einzelner Nebenämter werden in der Regel mit 106 % der Besoldungsklassen 14 bis 24
 entschädigt.
+2 Die massgebende Besoldungsklasse wird durch die Wahlinstanz im Einvernehmen
+mit dem Personalamt festgesetzt.
+3 Für alle Mitglieder einer Kommission ist in der Regel eine einheitliche Besoldungsklasse festzusetzen.
 1)
 
 16
@@ -625,13 +627,11 @@ entschädigt.
 
 Besoldungsverordnung (RRV BesVO)
 
+4
+
 177.223
 
-Die massgebende Besoldungsklasse wird durch die Wahlinstanz im Einvernehmen
-mit dem Personalamt festgesetzt.
-3 Für alle Mitglieder einer Kommission ist in der Regel eine einheitliche Besoldungsklasse festzusetzen.
-4 Die Vorsitzenden erhalten eine Zulage von 15 % ihrer ordentlichen Entschädigung.
-2
+Die Vorsitzenden erhalten eine Zulage von 15 % ihrer ordentlichen Entschädigung.
 
 § 50
 Stundenansätze
@@ -661,6 +661,7 @@ Besoldung bei Arbeitsverhinderung
 Unfall oder obligatorischen Militär-, Schutz- oder Zivildienstes an der Arbeitsleistung verhindert, haben sie Anspruch auf Besoldung während längstens drei Wochen,
 wenn das Dienstverhältnis für mindestens drei Monate eingegangen worden ist oder
 wenn der Endzeitpunkt der Anstellung nicht im Voraus festgelegt werden kann.
+2 Der Besoldungsanspruch verlängert sich für jeden zusätzlichen, tatsächlich geleisteten Dienstmonat um eine Woche.
 
 17
 
@@ -668,14 +669,13 @@ wenn der Endzeitpunkt der Anstellung nicht im Voraus festgelegt werden kann.
 
 Besoldungsverordnung (RRV BesVO)
 
-Der Besoldungsanspruch verlängert sich für jeden zusätzlichen, tatsächlich geleisteten Dienstmonat um eine Woche.
-3 Er richtet sich unter Vorbehalt von Absatz 4 nach den Bestimmungen für die unbefristet angestellten Mitarbeiterinnen und Mitarbeiter, wenn das Dienstverhältnis
+Er richtet sich unter Vorbehalt von Absatz 4 nach den Bestimmungen für die unbefristet angestellten Mitarbeiterinnen und Mitarbeiter, wenn das Dienstverhältnis
 ohne Unterbruch über ein Jahr gedauert hat.
 4 Der Anspruch auf Lohnfortzahlung für befristet angestellte Mitarbeiterinnen und
 Mitarbeiter nach der Vollendung des 63. Altersjahres beträgt höchstens drei Wochen.
 5 Der Anspruch auf Schwangerschafts- und Mutterschaftsurlaub richtet sich bei befristet angestellten Mitarbeiterinnen nach dem Anspruch für unbefristet angestellte
 Mitarbeiterinnen. *
-2
+3
 
 1.5.4. Auszubildende
 § 55
@@ -1014,11 +1014,11 @@ Titel 1.2.4.
 § 38 Abs. 1bis
 § 39
 § 39a
+§ 39a Abs. 3
 § 40
 § 41 Abs. 2
 § 43 Abs. 2
 § 47 Abs. 1, 1.
-§ 47 Abs. 1, 2.
 
 Beschluss
 21.09.1999
@@ -1059,10 +1059,10 @@ Beschluss
 18.11.2014
 28.06.2005
 28.06.2005
+10.01.2017
 28.06.2005
 18.11.2008
 25.05.2004
-27.11.2007
 27.11.2007
 
 Inkrafttreten
@@ -1104,10 +1104,10 @@ Inkrafttreten
 01.01.2015
 01.07.2005
 01.07.2005
+01.02.2017
 01.07.2005
 01.01.2009
 01.06.2004
-01.01.2008
 01.01.2008
 
 Änderung
@@ -1148,7 +1148,7 @@ geändert
 eingefügt
 geändert
 eingefügt
-geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1193,16 +1193,17 @@ ABl. 39/1999
 47/2014
 26/2005
 26/2005
+2/2017
 26/2005
 47/2008
 21/2004
-48/2007
 48/2007
 
 25
 
 177.223
 Element
+§ 47 Abs. 1, 2.
 § 47 Abs. 1, 3.
 § 47 Abs. 2
 § 48 Abs. 2
@@ -1247,13 +1248,13 @@ Titel 2.
 § 83 Abs. 2
 § 83 Abs. 2
 § 83 Abs. 3
-§ 83 Abs. 3
 
 26
 
 Besoldungsverordnung (RRV BesVO)
 
 Beschluss
+27.11.2007
 27.11.2007
 16.01.2006
 18.11.2008
@@ -1298,9 +1299,9 @@ Beschluss
 23.11.2010
 12.01.2016
 05.12.2000
-12.01.2016
 
 Inkrafttreten
+01.01.2008
 01.01.2008
 01.01.2006
 01.01.2009
@@ -1345,9 +1346,9 @@ Inkrafttreten
 01.01.2011
 01.06.2016
 01.01.2001
-01.06.2016
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -1391,9 +1392,9 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
 
 Amtsblatt
+48/2007
 48/2007
 3/2006
 47/2008
@@ -1438,13 +1439,13 @@ Amtsblatt
 47/2010
 2/2016
 49/2000
-2/2016
 
 177.223
 
 Besoldungsverordnung (RRV BesVO)
 
 Element
+§ 83 Abs. 3
 § 84
 § 85
 § 86 Abs. 1
@@ -1461,6 +1462,7 @@ Beschluss
 12.01.2016
 12.01.2016
 12.01.2016
+12.01.2016
 25.05.2004
 28.11.2006
 28.06.2005
@@ -1469,6 +1471,7 @@ Beschluss
 12.01.2016
 
 Inkrafttreten
+01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
@@ -1483,6 +1486,7 @@ Inkrafttreten
 Änderung
 aufgehoben
 aufgehoben
+aufgehoben
 geändert
 geändert
 aufgehoben
@@ -1493,6 +1497,7 @@ eingefügt
 Inhalt geändert
 
 Amtsblatt
+2/2016
 2/2016
 2/2016
 2/2016
