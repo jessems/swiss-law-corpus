@@ -4,8 +4,8 @@ sr: "414.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/691"
 title: "Bundesgesetz vom 30. September 2011 über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich (Hochschulförderungs- und -koordinationsgesetz, HFKG)"
 lang: "en"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/691/20170101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2014-691-20170101-en-pdf-a.pdf"
+version: "2017-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/691/20170201/en/pdf-a/fedlex-data-admin-ch-eli-cc-2014-691-20170201-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,17 +17,18 @@ Federal Act
 on Funding and Coordination of the Swiss
 Higher Education Sector
 (Higher Education Act, HEdA)
-of 30 September 2011 (Status on 1 January 2015)
-
-Please note: this translation does not yet include the amendments of 1.1.2017
+of 30 September 2011 (Status on 1 February 2017)
 
 The Federal Assembly of the Swiss Confederation,
-based on Article 63a, 64 para 2, 66 para 1 and 95 para 1
+based on Article 63a, 64 paragraph 2, 66 paragraph 1 and 95 paragraph 1
 of the Federal Constitution1,
 and having considered the Federal Council Dispatch of 29 May 20092,
 decrees:
 
-Chapter 1: General Provisions
+Chapter 1
+
+General Provisions
+
 Art. 1
 
 Purpose and object
@@ -67,6 +68,7 @@ Scope
 1 This Act applies to higher education institutions and other institutions within the
 
 higher education sector of the Confederation and the Cantons.
+
 AS 2014 4103
 1
 SR 101
@@ -77,7 +79,7 @@ BBl 2009 4561
 
 414.20
 
-Higher Education
+University
 
 2 Higher education institutions under the terms of this Act are:
 
@@ -144,8 +146,8 @@ ensuring coordination of the entire Swiss higher education sector and allocating
 i.
 
 avoiding competitive distortions between higher education institutions and
-providers of professional education and training with regard to the provision
-of services and continuing education and training courses.
+professional education institutions with regard to the provision of services
+and continuing education and training courses.
 
 Art. 4
 
@@ -188,7 +190,10 @@ research.
 universities, universities of applied sciences, universities of teacher education and
 other institutions within the higher education sector.
 
-Chapter 2: Cooperation Agreement
+Chapter 2
+
+Cooperation Agreement
+
 Art. 6
 1 Basing themselves on this Act and on the Intercantonal Agreement on Cooperation
 
@@ -214,10 +219,14 @@ SR 414.110
 
 414.20
 
-Higher Education
+University
 
-Chapter 3: Joint Bodies
-Section 1: General Provisions
+Chapter 3
+Section 1
+
+Joint Bodies
+General Provisions
+
 Art. 7
 
 Bodies
@@ -262,7 +271,10 @@ equally shared by the Confederation and the Cantons.
 
 who will pay the costs of the other joint bodies and the Swiss Accreditation Agency.
 
-Section 2: Swiss Conference of Higher Education Institutions
+Section 2
+
+Swiss Conference of Higher Education Institutions
+
 Art. 10
 
 Role and function
@@ -358,7 +370,7 @@ learning,
 
 414.20
 
-Higher Education
+University
 
 4.
 
@@ -406,20 +418,17 @@ Art. 13
 Participation in an advisory capacity
 
 Acting in an advisory capacity, the following individuals shall take part in the meetings of the Swiss Conference of Higher Education Institutions:
+a.
+
+the head of the State Secretariat for Education and Research4;
+
+b.5 …
 
 4
 5
 6
 
 6
-
-a.
-
-the head of the State Secretariat for Education and Research4;
-
-b.
-
-…5
 
 c.
 
@@ -453,7 +462,7 @@ the interests of mid-level faculty and one delegate representing the interests
 of professors at Swiss higher education institutions;
 
 The name of the organisational unit was changed in application of Art. 16 para. 3 of the
-Publications Ordinance of 17 Nov. 2004 (SR 170.512).
+Publications Ordinance of 17 Nov. 2004 (AS 2004 4937).
 Inapplicable.
 Amended by Art. 57 para. 3 of the Federal Act of 14 Dec. 2012 on the Promotion of
 Research and Innovation (AS 2013 4425; BBl 2011 8827).
@@ -528,7 +537,7 @@ maintain ties with the standing committees mentioned in Article 15 paragraph 1
 
 414.20
 
-Higher Education
+University
 
 letters a and b above. It shall periodically organise gatherings with these two committees.
 Art. 16
@@ -583,8 +592,8 @@ The Federal Council shall inform the parliamentary committees responsible for
 education and research of important developments in Swiss higher education policy
 as well as on the allocation of tasks in particularly costly areas.
 
-Section 3: Swiss Conference of Rectors of Higher Education
-Institutions
+Section 3
+Swiss Conference of Rectors of Higher Education Institutions
 Art. 19
 
 Composition and structure
@@ -614,7 +623,7 @@ Tasks and responsibilities
 The Swiss Conference of Rectors of Higher Education Institutions has the tasks and
 responsibilities transferred to it under the Cooperation Agreement.
 
-Section 4:
+Section 4
 Swiss Accreditation Council and Swiss Agency of Accreditation and
 Quality Assurance in Higher Education
 Art. 21
@@ -658,9 +667,9 @@ Swiss Accreditation Agency
 
 414.20
 
-Higher Education
+University
 
-Chapter 4:
+Chapter 4
 Admission to Higher Education Institutions and Structure of Studies at
 Universities of Applied Sciences
 Art. 23
@@ -736,7 +745,10 @@ depending on the field of study, creative and artistic talents.
 
 that enables them to work in a given profession.
 
-Chapter 5: Quality Control and Accreditation
+Chapter 5
+
+Quality Control and Accreditation
+
 Art. 27
 
 Quality control and development of quality
@@ -782,8 +794,8 @@ Right to use reserved designations
 1 With institutional accreditation, higher education institutions and other institutions
 
 within the higher education sector have the right to use the reserved designation
-"university", "university of applied sciences" or "university of teacher education" or
-derived designations such as "tier-one college" or "UAS college".
+«university», «university of applied sciences» or «university of teacher education»
+or derived designations such as «tier-one college» or «UAS college».
 2 The right to use reserved designations also applies to equivalent terms in languages
 
 that are not national languages of Switzerland.
@@ -802,7 +814,7 @@ higher education institutions and other institutions within the higher education
 
 414.20
 
-Higher Education
+University
 
 2.
 3.
@@ -886,14 +898,218 @@ general cost-covering fees for its decisions and services.
 
 quires approval by the Higher Education Council.
 
-Chapter 6: …
-Art. 36–407
+Chapter 6
+Coordination of the Entire Swiss Higher Education Sector and
+Allocation of Tasks
+Art. 36
 
-Chapter 7: …
-Art. 41–448
+Basic principles
 
-Chapter 8.: Federal Funding Contributions
-Section 1: Entitlement to Receive Funding Contributions
+1 Through the Swiss Conference of Higher Education Institutions, the Confederation
+
+and the Cantons shall work together to ensure coordination of the entire Swiss
+higher education sector and decide on the allocation of tasks in particularly costly
+areas; this shall be done respecting the autonomy of higher education institutions
+and in consideration of the different remits of tier-one universities, universities of
+applied sciences and universities of teacher education.
+2 Coordination shall include:
+
+a.
+
+establishing priorities in relation to common objectives under Article 3 letters a-g and the required measures to be taken throughout the higher education sector;
+
+b.
+
+establishing the financial plan at the national level, namely with regards to
+coordination of federal and cantonal contributions as well as funding of subsidising cantons.
+
+3 The allocation of tasks in particularly costly areas is intended to ensure that educa-
+
+tion and research priorities receive effective and adequate attention within the higher
+education sector.
+Art. 37
+
+At the level of individual higher education institutions
+
+1 Higher education institutions and other institutions within the higher education
+
+sector shall prepare a multi-annual development and financial plan. This document
+shall include multi-annual objectives and priorities as well as funding requirements.
+2 Higher education institutions and other institutions within the higher education
+
+sector and their sponsors shall comply with the requirements of the Swiss Conference of Higher Education Institutions and heed the recommendations made by the
+Swiss Conference of Rectors of Higher Education Institutions.
+
+13
+
+414.20
+
+University
+
+Art. 38
+
+At the level of the Swiss Conference of Rectors of Higher Education
+Institutions
+
+1 The Swiss Conference of Rectors of Higher Education Institutions shall provide
+
+the Swiss Conference of Higher Education Institutions with a proposal on national
+coordination of higher education policy as well as on the allocation of tasks in
+particularly costly areas.
+2 When doing so, it shall base itself on the development and financial plans prepared
+
+by higher education institutions and other institutions within the higher education
+sector and shall consider:
+a.
+
+the requirements of the Swiss Conference of Higher Education Institutions;
+
+b.
+
+the financial plans of the Confederation and the Cantons.
+
+3 For each planning period, it shall highlight coordination needs among the various
+
+higher education institutions and shall take corresponding measures to address these
+needs.
+Art. 39
+
+At the level of the Swiss Conference of Higher Education
+Institutions
+
+1 The Higher Education Council shall decide on coordination of the entire Swiss
+
+higher education sector and the allocation of tasks in particularly costly areas. It
+shall determine the corresponding priorities as well as the measures that must be
+taken throughout the higher education sector in order to reach common objectives.
+2 It shall periodically provide the corresponding federal and cantonal authorities with
+
+an update on the amount of funding needed to reach these objectives.
+3 It may provide for measures to be taken to expand study options that serve the
+
+interests of the whole of Switzerland but which are not yet adequately offered by
+individual higher education institutions.
+Art. 40
+
+Allocation of tasks in particularly costly areas
+
+1 At the request of the Swiss Conference of Rectors of Higher Education Institutions,
+
+the Higher Education Council shall determine particularly cost-intensive areas and
+decide how tasks should be allocated in these areas.
+2 When determining particularly cost-intensive areas, expenditure in a given field of
+
+study or discipline shall be compared with overall expenditure within the higher
+education sector. Expenditure for a particularly cost-intensive area must comprise a
+significant share of overall expenditure within the Swiss higher education sector.
+3 If a sponsor is unable to comply with the decisions reached under paragraph 1, then
+
+the federal contributions under this Act may be reduced or denied.
+
+14
+
+Higher Education Act
+
+Chapter 7
+Section 1
+
+414.20
+
+Funding
+Basic Principles
+
+Art. 41
+1 The Confederation and the Cantons shall see to it that public funding of the higher
+education sector is enough to ensure high-quality teaching and research.
+2 The Confederation and the Cantons shall co-fund higher education institutions and
+
+other institutions within the higher education sector and shall do so on the basis of
+uniform funding principles.
+3 The Confederation and the Cantons shall see to it that public contributions are used
+
+in a prudent and effective manner.
+4 Higher education institutions and other institutions within the higher education
+
+sector shall seek to secure adequate third-party funding.
+
+Section 2
+
+Determination of Public Funding Requirements
+
+Art. 42
+
+Procedure
+
+1 For each funding period, the Higher Education Council shall determine the public
+
+funding requirements of higher education institutions and other institutions within
+the higher education sector.
+2 When doing so, it shall consider the following in particular:
+
+a.
+
+the relevant statistical findings of the Federal Statistical Office;
+
+b.
+
+the cost accounting of higher education institutions and other institutions
+within the higher education sector;
+
+c.
+
+the development and financial plans of higher education institutions and other institutions within the higher education sector;
+
+d.
+
+the reference costs;
+
+e.
+
+the expected number of students;
+
+f.
+
+Coordination of the entire Swiss higher education sector.
+
+Art. 43
+
+General financial conditions
+
+On the basis of financial plans prepared by the Confederation and the Cantons, the
+Plenary Assembly shall establish the general financial conditions for the given
+funding period; before reaching its decision, it shall first hear the Swiss Conference
+of Rectors of Higher Education Institutions.
+Art. 44
+
+Reference costs
+
+1 Reference costs are the expenses required in order to provide high-quality teaching
+
+to each student.
+15
+
+414.20
+
+University
+
+2 Output values used to establish reference costs shall reflect the average costs of
+
+teaching according to cost accounting records of higher education institutions.
+3 Output values shall be adjusted so that public funding is enough to ensure high-
+
+quality teaching and the research required for this. Here, consideration shall be given
+to the specific characteristics of tier-one universities and universities of applied
+sciences as well as their specific fields of study and disciplines.
+4 The Plenary Assembly shall determine reference costs and review these periodical-
+
+ly.
+
+Chapter 8
+Section 1
+
+Federal Funding Contributions
+Entitlement to Receive Funding Contributions
+
 Art. 45
 
 Requirements
@@ -916,10 +1132,6 @@ is a meaningful addition, expansion or alternative to existing institutions.
 2 Other institutions within the higher education sector may be recognised by the
 
 Confederation as qualifying for funding if they:
-
-7
-8
-
 a.
 
 are institutionally accredited;
@@ -933,15 +1145,7 @@ c.
 cannot be included as part of an already existing higher education institution;
 and
 
-In force from 1 Jan. 2017. See Art. 81 para. 3 (AS 2014 4103).
-In force from 1 Jan. 2017. See Art. 81 para. 3 (AS 2014 4103).
-
-13
-
-414.20
 d.
-
-Higher Education
 
 carries out tasks that further higher education policy interests and may be
 included in coordination of the entire Swiss higher education sector decided
@@ -972,45 +1176,429 @@ Decision-making
 institutions and other institutions within the higher education sector.
 2 It shall first hear the Plenary Assembly.
 
-Sections 2.‒5.: ...
-Art. 47–619
+16
 
-Chapter 9: Protection of Reserved Designations and Titles, Sanctions
+Higher Education Act
+
+Section 2
+
+Types of Contribution and Funding
+
+Art. 47
+
+Types of contribution
+
+414.20
+
+1 Within
+
+the framework of approved budget appropriations, the Confederation
+provides financial support to eligible cantonal universities, universities of applied
+sciences and other institutions within the higher education sector. This financial
+support shall be provided in the form of:
+a.
+
+basic contributions;
+
+b.
+
+contributions to cover expenditure for construction and use of buildings;
+
+c.
+
+project contributions.
+
+2 Universities of teacher education may only receive project contributions.
+3 The Confederation may provide financial support in the form of contributions to
+
+shared infrastructure facilities of higher education institutions and other institutions
+within the higher education sector if the said infrastructure facilities are used to carry
+out tasks of importance to the whole of Switzerland. These contributions may not
+exceed 50 per cent of the total operational costs.
+Art. 48
+
+Authorisation of budget
+
+1 The Federal Assembly shall determine the financial resources to be set aside for
+
+federal contributions. It shall establish multi-annual budget appropriations and
+funding commitments.
+2 It shall issue simple decrees for each budget appropriation:
+
+a.
+
+for basic contributions for cantonal universities and other institutions within
+the higher education sector;
+
+b.
+
+for basic contributions for universities of applied sciences and other institutions within the higher education sector.
+
+3 Budget appropriations must be established in such a way as to ensure that corre-
+
+sponding annual payment budgets match contribution rates.
+4 The Federal Assembly shall issue simple decrees for each funding commitment
+
+for:
+a.
+
+contributions to cover expenditure for construction and use of buildings as
+well as contributions to shared infrastructure facilities available to higher
+education institutions and other institutions within the higher education sector;
+
+b.
+
+project contributions.
+
+17
+
+414.20
+
+University
+
+Section 3
+
+Basic Contributions
+
+Art. 49
+
+Intended purpose
+
+Basic contributions shall be used to cover operational costs.
+Art. 507
+Art. 51
+
+Assessment basis
+
+1 The total annual amount is determined mainly on the basis of teaching and research
+
+performance achieved by institutions that are deemed eligible for funding.
+2 The proportion of teaching shall be determined on the basis of reference costs.
+
+When doing so, the following criteria shall be considered:
+a.
+
+the number of students enrolled;
+
+b.
+
+the number of students who successfully complete their studies;
+
+c.
+
+the average duration of studies;
+
+d.
+
+teacher-student ratios;
+
+e.
+
+the number of students enrolled in specific disciplines or fields of study;
+
+f.
+
+the quality of education and training.
+
+3 The proportion of research is determined on the following basis:
+
+a.
+
+research performance;
+
+b.
+
+acquisition of third-party funding, particularly funding from the Swiss National Science Foundation, EU research framework programmes, the Commission for Technology and Innovation as well as from other public and private sources.
+
+4 No more than 10 per cent of the total annual amount shall be paid to eligible insti-
+
+tutions on the basis of the proportion of their foreign students to the total number of
+foreign students enrolled in Swiss higher education institutions.
+5 The Federal Council shall establish the proportions under paragraphs 2–4 as well
+
+as the combination and weighting of assessment criteria. It shall establish these
+proportions in such a way as to ensure that they further the objectives set out in
+Article 3. When doing so, it shall consider the following:
+a.
+
+the categories of disciplines and fields of study established by the Plenary
+Assembly by virtue of the Cooperation Agreement as well as their corresponding weights and maximum durations of study;
+
+b.
+
+the special characteristics of tier-one universities and universities of applied
+sciences as well as of their fields of study.
+
+6 It shall review these proportions periodically.
+
+7
+
+18
+
+In force from 1 Jan. 2020.
+
+Higher Education Act
+
+414.20
+
+7 It shall issue implementing provisions required for assessment.
+8 It shall first hear the Plenary Assembly.
+
+Art. 52
+
+Decision-making
+
+1 The competent Department shall decide on basic contributions.
+2 It may delegate this decision to the corresponding Federal Office.
+
+Art. 53
+
+Fixed contributions to higher education institutions
+
+1 The competent Federal Office may issue mandates to or sign performance agree-
+
+ments with other institutions within the higher education sector that are eligible for
+contributions and may pay fixed contributions to cover operational costs instead of
+paying the basic contributions set forth in Article 50–52.
+2 Such contributions may not exceed 45 per cent of operational costs.
+3 Under the terms of the Cooperation Agreement, the Swiss Higher Education Coun-
+
+cil shall issue basic principles on the payment of fixed contributions.
+
+Section 4
+Contributions to Cover Expenditure for Construction and
+Use of Buildings
+Art. 54
+
+Intended purpose and exceptions
+
+1 Contributions to cover expenditure for construction and use of buildings are in-
+
+tended for the acquisition, long-term use, creation and transformation of buildings
+for teaching, research or other higher education purposes.
+2 No contributions are paid to cover:
+
+a.
+
+costs associated with the purchase of land and land development;
+
+b.
+
+costs associated with building maintenance;
+
+c.
+
+public fees, depreciation and interest expenses.
+
+3 For
+
+university clinics, no contributions are provided to cover expenditure for
+construction and use of buildings.
+Art. 55
+
+Requirements
+
+1 Contributions are paid for building construction if the building project:
+
+a.
+
+costs more than CHF 5 million;
+
+b.
+
+is cost-effective;
+
+c.
+
+satisfies the requirements for the allocation of tasks and cooperation among
+higher education institutions;
+
+d.
+
+meets stringent environmental and energy efficiency standards; and
+19
+
+414.20
+e.
+
+University
+
+includes facilitated access for the disabled.
+
+2 Contributions for building usage are paid if:
+
+a.
+
+usage entails recurring costs exceeding CHF 300,000;
+
+b.
+
+usage has been agreed for a period of at least five years;
+
+c.
+
+usage is cost-effective;
+
+d.
+
+usage satisfies the requirements for the allocation of tasks and cooperation
+among higher education institutions;
+
+e.
+
+the building used meets stringent environmental and energy efficiency
+standards; and
+
+f.
+
+the building used includes facilitated access for the disabled.
+
+Art. 56
+
+Maximum contribution threshold
+
+The Confederation provides a maximum contribution of 30 per cent of eligible costs.
+Art. 57
+
+Calculation
+
+1 The Federal Council decides on the calculation of eligible costs. It shall first hear
+
+the Higher Education Council.
+2 It may provide for a lump-sum calculation method, namely maximum threshold
+
+values per square metre of useable area.
+Art. 58
+
+Decisions
+
+1 The competent Department decides whether to approve or deny applications for
+
+contributions to cover expenditure for construction and use of buildings.
+2 It may delegate this decision to the corresponding Federal Office.
+
+Section 5
+
+Project Contributions
+
+Art. 59
+
+Intended purpose and requirements
+
+1 Multi-annual project contributions may be paid for expenditures that serve national
+
+higher education policy interests.
+2 Tasks that serve national higher education policy interests include the following in
+
+particular:
+
+20
+
+a.
+
+creation of national or regional competence centres jointly supported by several higher education institutions or other institutions within the higher education sector;
+
+b.
+
+establishment of internationally prominent programmes;
+
+c.
+
+development of profiles and allocation of tasks among higher education institutions;
+
+Higher Education Act
+
+414.20
+
+d.
+
+measures to encourage multilingualism in Swiss national languages;
+
+e.
+
+measures to encourage equal opportunities and true gender parity;
+
+f.
+
+measures to encourage sustainable development for the benefit of current
+and future generations;
+
+g.
+
+measures to encourage student participation in decision-making processes.
+
+3 The Cantons as well as higher education institutions and other institutions within
+
+the higher education sector involved in the project must contribute their own resources to an adequate degree.
+4 Project funding for universities of teacher education requires the involvement of
+several universities of applied sciences or tier-one universities.
+
+Art. 60
+
+Assessment basis and time limits
+
+1 Project contributions are determined on the basis of costs for planning, develop-
+
+ment and implementation of a given project.
+2 They are provided for a limited period of time.
+
+Art. 61
+
+Decision and performance level agreement
+
+1 The Higher Education Council decides on the awarding of project contributions.
+2 Based on the decision reached by the Higher Education Council, the competent
+
+Department shall enter into a performance level agreement with the recipient. This
+agreement covers the following:
+a.
+
+the objectives to be reached;
+
+b.
+
+the manner in which results will be monitored;
+
+c.
+
+consequences of failure to reach established objectives.
+
+Chapter 9
+Protection of Reserved Designations and Titles, Sanctions
 and Legal Safeguards
 Art. 62
 
 Protection of reserved designations
 
-1 The reserved designations “university”, “university of applied sciences”, “universi-
+1 The reserved designations «university», «university of applied sciences», «univer-
 
-ty of teacher education” and derived designations (e.g. “tier-one college” or “UAS
-college”), whether expressed in a national language of Switzerland or in any other
+sity of teacher education» and derived designations (e.g. «tier-one college» or «UAS
+college»), whether expressed in a national language of Switzerland or in any other
 language, may only be used by institutions that have been accredited under this Act.
 2 The titles given to graduates of tier-one universities, universities of applied scienc-
 
 es, universities of teacher education and other institutions within the higher education sector subject to this Act shall be protected under the corresponding legal basis.
+
+21
+
+414.20
+
+University
+
 Art. 63
 
 Criminal provisions
 
-1 If an institution lacking accreditation under this Act uses the title “university”,
+1 If an institution lacking accreditation under this Act uses the title «university»,
 
-“university of applied sciences”, “university of teacher education» or a related title,
+«university of applied sciences», «university of teacher education» or a related title,
 whether expressed in a national language of Switzerland or in any other language,
 the managers of that institution are liable to the following penalties:
 a.
-9
-
-14
 
 a fine not exceeding CHF 200,000 in cases of wilful conduct;
-In force from 1 Jan. 2017. See Art. 81 para. 3 (AS 2014 4103).
-
-Higher Education Act
 
 b.
-
-414.20
 
 a fine not exceeding CHF 100,000 in cases of negligent conduct.
 
@@ -1041,7 +1629,7 @@ revocation of accreditation.
 
 3 The administrative measures taken by federal subsidising authorities are based on
 
-the Federal Act of 5 October 199010 on Financial Assistance and Subsidies, those
+the Federal Act of 5 October 19908 on Financial Assistance and Subsidies, those
 taken by the Cantons are based on the Intercantonal Agreement on Cooperation in
 Higher Education.
 Art. 65
@@ -1057,16 +1645,23 @@ Court.
 Accreditation Council on accreditation are not appealable.
 3 Furthermore, the general provisions on the administration of federal justice apply.
 
-Chapter 10:
-Authority of the Federal Council to Enter into International
-Agreements
+8
+
+22
+
+SR 616.1
+
+Higher Education Act
+
+414.20
+
+Chapter 10
+Authority of the Federal Council to Enter into
+International Agreements
 Art. 66
 1 The Federal Council may sign international agreements on behalf of the higher
 
 education sector for:
-
-10
-
 a.
 
 international cooperation, particularly the structuring of studies as well as
@@ -1079,13 +1674,6 @@ measures to encourage international mobility;
 c.
 
 participation in international support programmes and projects.
-SR 616.1
-
-15
-
-414.20
-
-Higher Education
 
 2 In the international agreements mentioned in paragraph 1, the Federal Council may
 
@@ -1117,21 +1705,30 @@ the Swiss Conference of Rectors of Higher Education Institutions shall take part
 preparations for such agreements. The Cooperation Agreement shall establish the
 conditions for participation in this process.
 
-Chapter 11: Final Provisions
-Section 1: Implementation
+Chapter 11 Final Provisions
+Section 1
+Implementation
 Art. 67
 
 Implementing provisions
 
 The Federal Council shall issue implementing provisions if implementation of this
 Act falls under its area of authority.
+
+23
+
+414.20
+
+University
+
 Art. 68
 
-Declaration on the generally binding nature of intercantonal agreements relating to the higher education sector
+Declaration on the generally binding nature of intercantonal
+agreements relating to the higher education sector
 
 The declaration on the generally binding nature of intercantonal agreements relating
 to the higher education sector is based on Article 14 of the Federal Act of 3 October
-2003 on Fiscal Equalisation and Cost Compensation11.
+20039. on Fiscal Equalisation and Cost Compensation
 Art. 69
 
 Evaluation
@@ -1139,11 +1736,6 @@ Evaluation
 1 Every four years, the Federal Council shall provide the Federal Assembly with a
 
 report on:
-
-11
-
-16
-
 a.
 
 the effectiveness of public expenditure;
@@ -1163,34 +1755,49 @@ d.
 the employability and activities of graduates after completion of their higher
 education studies.
 
-SR 613.2
-
-Higher Education Act
-
-414.20
-
 2 It shall first hear the Higher Education Council.
 
-Art. 70
+Art. 7010
 
-Determination of equivalence of foreign qualifications
+Recognition of foreign qualifications
 
-1 On request, the competent Federal Office shall determine the equivalence of for-
+1 On request, the competent Federal Office shall decide whether to recognise a
 
-eign qualifications with qualifications issued by a Swiss university of applied sciences for the purpose of facilitating the use of these foreign qualifications on the
-Swiss labour market.
-2 The determination of equivalence may be delegated to a third party; this third party
+foreign higher education qualification as being valid for work in a regulated profession.
+2 The recognition of equivalence may be delegated to a third party; the third party
 
 may charge a fee for its services.
+3 The authority of the cantons over recognition of foreign qualifications relating to
 
-Section 2: Repeal and Amendment of Current Legislation
+professions regulated at intercantonal level shall remain reserved.
+
+Section 2
+
+Repeal and Amendment of Current Legislation
+
 Art. 71
 The repeal and amendment of current legislation are regulated in the Annex.
 
-Section 3: Transitional Provisions
+9
+10
+
+24
+
+SR 613.2
+Amended by No I of the Federal Act of 30 Sept. 2016, in force since 1 Feb. 2017
+(AS 2017 159; BBl 2016 3089).
+
+Higher Education Act
+
+Section 3
+
+Transitional Provisions
+
 Art. 72
 
 Adjustment of contribution rates
+
+414.20
 
 1 If the level of average annual basic contributions determined by the Confederation
 
@@ -1224,19 +1831,17 @@ b.
 
 a Federal Baccalaureate or federally recognised baccalaureate and at least
 one year of work experience that has enabled the prospective student to gain
-17
-
-414.20
-
-Higher Education
-
 practical know-how and knowledge in an occupation relating to the desired
 field of study.
-3 The following relevant decrees adopted on 31 August 200412 apply for admission
+
+3 The following relevant decrees adopted on 31 August 200411 apply for admission
 
 to Bachelor’s degree programmes in the fields of health, social work, music, theatre
 and other arts, applied psychology and applied linguistics at universities of applied
 sciences:
+
+11
+
 a.
 
 Resolutions adopted by the Plenary Assembly of the Swiss Conference of
@@ -1254,9 +1859,17 @@ c.
 Resolutions adopted by the Plenary Assembly of the Swiss Conference of
 Cantonal Ministers of Education in relation to higher education institutions
 specialised in music, theatre, art and design as well as in relation to study
+Not published in the Official Compilation of Federal Legislation. The text of these decrees may be consulted at the State Secretariat for Education, Research and Innovation
+(SERI), Einsteinstrasse 2, 3003 Bern or viewed online at www.sbfi.admin.ch.
+
+25
+
+414.20
+
+University
+
 programmes in applied psychology and applied linguistics at universities of
 applied sciences.
-
 4 The corresponding Department shall decide:
 
 a.
@@ -1290,33 +1903,42 @@ Entitlement to contributions and accreditation
 1 Higher education institutions and other institutions within the higher education
 
 sector must seek institutional accreditation no later than eight years following commencement of this Act.
-2 The funding calculations based on the Federal Act of 8 October 199913 on University Funding and Cooperation in the field of University Education as well as the
-12
+1bis The application for entitlement to contributions must be submitted within a
+month after institutional accreditation is granted.12
+2 The entitlement to contributions by virtue of the Federal Act of 8 October 199913
 
-13
-
-18
-
-Not published in the Official Compilation of Federal Legislation. The text of these decrees may be consulted at the Federal Office for Professional Education and Technology
-(OPET), Effingerstrasse 27, 3003 Bern or viewed online at www.bbt.admin.ch.
-AS 2000 948, 2003 187 Annex No. II 3, 2004 2013, 2007 5779 No. II 5, 2008 307 3437,
-2012 3655 No. I 10
-
-Higher Education Act
-
-414.20
-
-Federal Act of 6 October 199514 on the Universities of Applied Sciences remain in
-effect until the institutional accreditation decision is made by the Swiss Accreditation Council, no later than eight years following commencement of this Act. Universities of teacher education, federal institutes of technology and other federal higher
-education institutions shall retain their entitlement to project contributions until the
-institutional accreditation decision is made by the Swiss Accreditation Council, no
-later than eight years following commencement of this Act.
+on University Funding and Cooperation in the Field of University Education (University Funding Act, UFundA) and the Federal Act of 6 October 199514 on the
+Universities of Applied Sciences (Universities of Applied Sciences Act, UASA)
+remains in effect until the Federal Council decides on the entitlement to contributions under the present Federal Act.15 Universities of teacher education, federal
+institutes of technology and other federal higher education institutions shall retain
+their entitlement to project contributions until the institutional accreditation decision
+is made by the Swiss Accreditation Council, no later than eight years following
+commencement of this Act.
 3 Higher education institutions and other institutions within the higher education
 
 sector that were accredited after 1 January 2011 under previous legislation remain
 institutionally accredited for a period of up to eight years following commencement
 of this Act.
+12
+13
+14
+15
+
+26
+
+Inserted by No I of the Federal Act of 30 Sept. 2016, in force since 1 Feb. 2017
+(AS 2017 159; BBl 2016 3089).
+[AS 2000 948, 2003 187 Annex No. II 3, 2004 2013, 2007 5779 No. II 5, 2008 307 3437
+No II 18, 2012 3655 No. I 10]
+[AS 1996 2588, 2002 953, 2005 4635, 2006 2197 Annex No. 37, 2012 3655 No. I 11]
+Amended by No I of the Federal Act of 30 Sept. 2016, in force since 1 Feb. 2017
+(AS 2017 159; BBl 2016 3089).
+
+Higher Education Act
+
 Art. 76
+
+414.20
 
 Right to use reserved designations and sanctions
 
@@ -1343,9 +1965,12 @@ grees or Master of Applied Sciences (MAS) degrees under previous legislation
 remain protected.
 2 The Federal Council shall establish the procedure for the transfer of recognised
 
-PET colleges to universities of applied sciences as well as the titles that may be used
-by alumni of these PET colleges. It shall see to it that titles awarded under previous
-legislation are converted accordingly.
+professional education institutions to universities of applied sciences as well as the
+titles that may be used by alumni of these professional education institutions.16
+3 The competent Federal Office shall see to it that titles awarded under previous
+
+legislation are converted accordingly. It may delegate this task to third parties. These
+parties may charge fees for the services provided.17
 Art. 79
 
 Previous cantonal agreements relating to universities of applied
@@ -1353,17 +1978,7 @@ sciences
 
 For a period of five years following commencement of this Act, cantonal governments may issue ordinances for the purpose of making adjustments to their legislation on universities of applied sciences, provided these adjustments are absolutely
 necessary.
-
-14
-
-AS 1996 2588, 2002 953, 2005 4635, 2006 2197 Annex No. 37, 2012 3655 No. I 11
-
-19
-
-414.20
 Art. 80
-
-Higher Education
 
 Continued validity of provisions from the University Funding Act
 and the UAS Act
@@ -1373,14 +1988,29 @@ may decide that the following provisions shall remain applicable for no more tha
 five years:
 a.
 
-University Funding Act of 8 October 199915: the provisions on federal contributions (Art. 13-21) and Article 23;
+16
+17
 
+University Funding Act of 8 October 199918: the provisions on federal contributions (Art. 13–21) and Article 23;
+Amended by No I of the Federal Act of 30 Sept. 2016, in force since 1 Feb. 2017
+(AS 2017 159; BBl 2016 3089).
+Inserted by No I of the Federal Act of 30 Sept. 2016, in force since 1 Feb. 2017
+(AS 2017 159; BBl 2016 3089).
+
+27
+
+414.20
 b.
 
-UAS Act of 6 October 199516: the provisions on federal contributions (Art.
-18-21) and Article 23.
+University
 
-Section 4: Referendum and Commencement
+UAS Act of 6 October 199519: the provisions on federal contributions (Art.
+18–21) and Article 23.
+
+Section 4
+
+Referendum and Commencement
+
 Art. 81
 1 This Act is subject to an optional referendum.
 2 The Federal Council shall determine the commencement date.
@@ -1389,55 +2019,57 @@ Art. 81
 tion sector and the allocation of tasks (Chap. 6; Art. 36–40), on funding (Chap. 7;
 Art. 41–44) and on federal contributions (Chap. 8; Art. 45–61) no later than five
 years after the remaining provisions go into effect.
-
-Commencement Date:17
+Commencement Date:20
 Articles 1–35, 45, 46 and 62–81 on 1 January 2015;
-Articles 36–44 and 47–61 on 1 January 2017.
+Articles 36–44 and 47–61 on 1 January 2017;
+Article 50 on 1 January 202021.
 
-15
-16
-17
-
+18
+19
 20
+21
+
+28
 
 AS 2000 948, 2003 187 Annex No. II 3, 2007 5779, 2012 3655
 AS 1996 2588, 2005 4635
 Federal Council Decree of 12 Nov. 2014
+BRB vom 23. Nov. 2016 (AS 2016 4855).
 
 Higher Education Act
 
 414.20
 Annex
-(Article 71)
+(Art. 71)
 
 Repeal and Amendment of Current Legislation
 I
 The following Federal Acts shall be repealed:
 1.
 
-University Funding Act of 8 October 199918;
+University Funding Act of 8 October 199922;
 
 2.
 
-UAS Act of 6 October 199519.
+UAS Act of 6 October 199523.
 
 II
 The following Federal Acts shall be modified as follows:
-…20
+…24
 
-18
-19
-20
+22
+23
+24
 
 [AS 2000 948, 2003 187 Annex No. II 3, 2004 2013, 2007 5779 No. II 5, 2008 307 3437
 No. II 18, 2012 3655 No. I 10]
 [AS 1996 2588, 2002 953, 2005 4635, 2006 2197 Annex No. 37, 2012 3655 No. I 11]
 The amendments may be consulted under AS 2014 4103.
 
-21
+29
 
 414.20
 
-22
+30
 
-Higher Education
+University
