@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "170.21"
 title: "LOI sur l'information"
 lang: "fr"
-version: "2014-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f8e8a0c3-4e36-47b5-996f-fd0fd33b976a/html"
+version: "2017-02-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/170.21?id=a1f1de49-a16e-40ed-8790-22194925bb3b"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20678"
 format: "portal-html"
 ---
@@ -42,7 +42,7 @@ Décrète
 - b. au Conseil d'Etat et à son administration, à l'exclusion de ses fonctions juridictionnelles ;
 - c. à l'Ordre judiciaire et à son administration, à l'exclusion de ses fonctions juridictionnelles ;
 - d. à la Cour des comptes et au Contrôle cantonal des finances ;
-- e. aux autorités communales et à leurs administration, à l'exclusion de leurs fonctions juridictionnelles ;
+- e. aux autorités communales et à leur administration, à l'exclusion de leurs fonctions juridictionnelles ;
 - f. aux personnes physiques et morales auxquelles le canton ou une commune confie des tâches publiques.
 
 <sup>2</sup> …
@@ -58,6 +58,8 @@ Décrète
 <sup>1</sup> Les autorités informent sur leurs activités d'intérêt général et elles développent les moyens de communication propres à expliquer leurs objectifs, leurs projets, leurs actions, ainsi qu'à faciliter les échanges avec le public.
 
 <sup>2</sup> L'information est donnée de manière exacte, complète, claire et rapide.
+
+<sup>3</sup> Le Conseil d'Etat fixe les règles de communication à suivre au plan formel par l'administration cantonale, notamment la manière de faire usage des abréviations et acronymes et de se référer aux textes de loi.
 
 ###### Art. 4 Dossiers traités conjointement
 
@@ -196,7 +198,7 @@ Décrète
 
 <sup>2</sup> Cette obligation de garder le secret subsiste après la cessation des rapports de service.
 
-<sup>3</sup> La violation du secret de fonction au sens des alinéas précédents est sanctionnée par l'article 320 du Code pénal .
+<sup>3</sup> La violation du secret de fonction au sens des alinéas précédents est sanctionnée par l'article 320 du Code pénal[^6] .
 
 ###### Art. 19 Déposition en justice
 
@@ -212,13 +214,13 @@ Décrète
 
 ## Section I Demandes portant sur l'activité de l'administration cantonale
 
-###### Art. 20 Déterminations rendues par les entités administratives[^6]
+###### Art. 20 Déterminations rendues par les entités administratives[^7]
 
 <sup>1</sup> Pour toute demande du public portant sur des renseignements, la consultation de dossier ou sur une activité des autorités énumérées à l'article 2 de la présente loi, l'entité administrative compétente doit indiquer par écrit les motifs l'ayant conduite à ne pas donner son autorisation, à la donner partiellement ou à différer sa transmission.
 
 <sup>2</sup> L'entité compétente adresse une copie de sa décision au Préposé à la protection des données et à l'information (ci-après, le Préposé).
 
-###### Art. 21 Recours et conciliation[^7]
+###### Art. 21 Recours et conciliation[^8]
 
 <sup>1</sup> L'intéressé peut recourir au Préposé, ou directement au Tribunal cantonal.
 
@@ -230,7 +232,7 @@ Décrète
 
 <sup>5</sup> En cas d'échec de la conciliation, le Préposé rend une décision qu'il notifie à l'entité compétente et à l'intéressé.
 
-###### Art. 21a Gratuité[^8]
+###### Art. 21a Gratuité[^9]
 
 <sup>1</sup> La procédure est gratuite.
 
@@ -250,31 +252,31 @@ Décrète
 
 <sup>2</sup> Elles rendent une décision susceptible de recours au Tribunal cantonal dans les vingt jours dès notification de la décision attaquée.
 
-###### Art. 24[^9]
+###### Art. 24[^10]
 
 <sup>1</sup> Le Tribunal cantonal statue définitivement sur les demandes concernant son activité.
 
 ###### Art. 25 Grand Conseil
 
-<sup>1</sup> Sous réserve des dispositions de la loi sur le Grand Conseil[^10] , le bureau du Grand Conseil statue définitivement sur les demandes concernant l'activité du Grand Conseil.
+<sup>1</sup> Sous réserve des dispositions de la loi sur le Grand Conseil[^11] , le bureau du Grand Conseil statue définitivement sur les demandes concernant l'activité du Grand Conseil.
 
-###### Art. 26 Autorités communales[^11]
+###### Art. 26 Autorités communales[^12]
 
 <sup>1</sup> Les autorités communales statuent sur les demandes concernant leurs activités.
 
 <sup>2</sup> …
 
-###### Art. 27 Procédure[^12]
+###### Art. 27 Procédure[^13]
 
 <sup>1</sup> La procédure de recours devant le Tribunal cantonal est rapide, simple et gratuite.
 
 <sup>2</sup> …
 
-<sup>3</sup> Au surplus, la loi sur la procédure administrative[^13] est applicable aux décisions rendues en vertu de la présente loi, ainsi qu'aux recours contre dites décisions.
+<sup>3</sup> Au surplus, la loi sur la procédure administrative[^14] est applicable aux décisions rendues en vertu de la présente loi, ainsi qu'aux recours contre dites décisions.
 
-# Chapitre VIbis Préposé à la protection des données et à l'information[^14]
+# Chapitre VIbis Préposé à la protection des données et à l'information[^15]
 
-###### Art. 27a Surveillance[^15]
+###### Art. 27a Surveillance[^16]
 
 <sup>1</sup> Le Préposé est chargé :
 
@@ -282,7 +284,7 @@ de la procédure de recours prévue à l'article 21 de la présente loi ;
 
 d'informer, d'office ou à la demande de particuliers ou d'entités, des modalités d'accès à des documents officiels.
 
-###### Art. 27b Moyens[^16]
+###### Art. 27b Moyens[^17]
 
 <sup>2</sup> Le Préposé dispose, dans le cadre de la procédure de recours prévue à l'article 21, d'un droit d'accès aux documents officiels, même si ceux-ci sont tenus secrets.
 
@@ -290,7 +292,7 @@ d'informer, d'office ou à la demande de particuliers ou d'entités, des modalit
 
 ###### Art. 28 Arrêté sur la médiation
 
-<sup>1</sup> Jusqu'à l'entrée en vigueur d'une loi cantonale sur la médiation administrative, l'arrêté du 21 octobre 1998 concernant la mise en activité à titre expérimental du bureau cantonal de médiation administrative[^17] est applicable par analogie à la commission restreinte prévue à l'article 21 de la présente loi.
+<sup>1</sup> Jusqu'à l'entrée en vigueur d'une loi cantonale sur la médiation administrative, l'arrêté du 21 octobre 1998 concernant la mise en activité à titre expérimental du bureau cantonal de médiation administrative est applicable par analogie à la commission restreinte prévue à l'article 21 de la présente loi.
 
 ###### Art. 29 Réglementation détaillée
 
@@ -298,26 +300,26 @@ d'informer, d'office ou à la demande de particuliers ou d'entités, des modalit
 
 ###### Art. 30 Entrée en vigueur
 
-<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2, de la Constitution cantonale[^19] et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
 [^1]: Historique: Modif. 2 du 11.09.2007 (Modification Al. 1; entrée en vigueur au 01.11.2008; Abrogation Al. 2; entrée en vigueur au 01.11.2008) / Modif. 5 du 19.05.2009 (Introduction Al. 3; entrée en vigueur au 01.09.2009) / Modif. 6 du 12.03.2013 (Modification Al. 1; entrée en vigueur au 01.01.2014)
 [^2]: Historique: Modif. 7 du 01.11.2016 (Introduction Al. 3; entrée en vigueur au 01.02.2017)
 [^3]: Historique: Modif. 4 du 28.10.2008 (Modification Al. 2 c; entrée en vigueur au 01.01.2009; Abrogation Al. 2 d; entrée en vigueur au 01.01.2009)
 [^4]: Historique: Modif. 2 du 11.09.2007 (Modification Al. 1,4; entrée en vigueur au 01.11.2008; Introduction Al. 5; entrée en vigueur au 01.11.2008)
 [^5]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
-[^6]: Historique: Modif. 2 du 11.09.2007 (Modification Al. 1; entrée en vigueur au 01.11.2008; Introduction Al. 2; entrée en vigueur au 01.11.2008)
-[^7]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 1-2; entrée en vigueur au 01.01.2008) / Modif. 2 du 11.09.2007 (Modification Al. 1-3; entrée en vigueur au 01.11.2008; Introduction Al. 4,5; entrée en vigueur au 01.11.2008) / Modif. 4 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
-[^8]: Historique: Modif. 2 du 11.09.2007 (Introduction Art. 21a; entrée en vigueur au 01.11.2008) / Modif. 4 du 28.10.2008 (Abrogation Al. 3; entrée en vigueur au 01.01.2009)
-[^9]: Historique: Modif. 3 du 06.05.2008 (Modification Art. 24; entrée en vigueur au 01.01.2009)
-[^10]: Loi du 03.02.1998 sur le Grand Conseil (RSV 171.01)
-[^11]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 2; entrée en vigueur au 01.01.2008) / Modif. 4 du 28.10.2008 (Abrogation Al. 2; entrée en vigueur au 01.01.2009)
-[^12]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 4 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009; Introduction Al. 3; entrée en vigueur au 01.01.2009)
-[^13]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^14]: Historique: Modif. 2 du 11.09.2007 (Introduction ; entrée en vigueur au 01.11.2008)
-[^15]: Historique: Modif. 2 du 11.09.2007 (Introduction Art. 27a; entrée en vigueur au 01.11.2008)
-[^16]: Historique: Modif. 2 du 11.09.2007 (Introduction Art. 27b; entrée en vigueur au 01.11.2008)
-[^17]: Arrêté du 16.08.2008 concernant le bureau cantonal de médiation administrative (RSV 170.31.1). Abrogé le 01.06.2010
+[^6]: Code pénal suisse du 21.12.1937, RS 311.0
+[^7]: Historique: Modif. 2 du 11.09.2007 (Modification Al. 1; entrée en vigueur au 01.11.2008; Introduction Al. 2; entrée en vigueur au 01.11.2008)
+[^8]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 1-2; entrée en vigueur au 01.01.2008) / Modif. 2 du 11.09.2007 (Modification Al. 1-3; entrée en vigueur au 01.11.2008; Introduction Al. 4,5; entrée en vigueur au 01.11.2008) / Modif. 4 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
+[^9]: Historique: Modif. 2 du 11.09.2007 (Introduction Art. 21a; entrée en vigueur au 01.11.2008) / Modif. 4 du 28.10.2008 (Abrogation Al. 3; entrée en vigueur au 01.01.2009)
+[^10]: Historique: Modif. 3 du 06.05.2008 (Modification Art. 24; entrée en vigueur au 01.01.2009)
+[^11]: Loi du 08.05.2007 sur le Grand Conseil ( BLV 171.01)
+[^12]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 2; entrée en vigueur au 01.01.2008) / Modif. 4 du 28.10.2008 (Abrogation Al. 2; entrée en vigueur au 01.01.2009)
+[^13]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 4 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009; Introduction Al. 3; entrée en vigueur au 01.01.2009)
+[^14]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^15]: Historique: Modif. 2 du 11.09.2007 (Introduction ; entrée en vigueur au 01.11.2008)
+[^16]: Historique: Modif. 2 du 11.09.2007 (Introduction Art. 27a; entrée en vigueur au 01.11.2008)
+[^17]: Historique: Modif. 2 du 11.09.2007 (Introduction Art. 27b; entrée en vigueur au 01.11.2008)
 [^18]: Règlement du 25.09.2003 d’application de la loi du 24.09.2002 sur l’information (BLV 170.21.1)
-[^19]: Code pénal suisse du 21.12.1937, RS 311.0
-[^20]: Loi du 08.05.2007 sur le Grand Conseil ( BLV 171.01)
-[^21]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^19]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^20]: Arrêté du 16.08.2008 concernant le bureau cantonal de médiation administrative (RSV 170.31.1). Abrogé le 01.06.2010
+[^21]: Loi du 03.02.1998 sur le Grand Conseil (RSV 171.01)
