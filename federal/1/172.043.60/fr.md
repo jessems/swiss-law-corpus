@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/270"
 title: "Ordonnance du 4 mai 2016 sur les émoluments pour les décisions et les prestations de l'Office fédéral de la police (Ordonnance sur les émoluments de fedpol, OEmol-fedpol)"
 short: "OEmol-fedpol"
 lang: "fr"
-version: "2016-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/270/20160601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-270-20160601-fr-pdf-a.pdf"
+version: "2017-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/270/20170201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-270-20170201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur les émoluments pour les décisions et les prestations
 de l’Office fédéral de la police
 (Ordonnance sur les émoluments de fedpol, OEmol-fedpol)
-du 4 mai 2016 (Etat le 1er juin 2016)
+du 4 mai 2016 (Etat le 1er février 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 46a de la loi du 21 mars 1997 sur l’organisation du gouvernement et
@@ -49,23 +49,17 @@ centres communs de coopération policière et douanière avec d’autres Etats4;
 d.
 
 les décisions et les prestations fondées sur l’art. 2, al. 1, de l’ordonnance du
-14 juin 1993 relative à la loi fédérale sur la protection des données5.
+14 juin 1993 relative à la loi fédérale sur la protection des données5;
 
+e.6 les attestations de sécurité requises par des ressortissants suisses à des fins
+de contrôle de sécurité exigés par des autorités étrangères pour faciliter
+l’entrée sur leur territoire.
 2 La présente ordonnance ne s’applique pas aux décisions et aux prestations que
 
 fedpol rend ou fournit sur la base des actes suivants:
 a.
 
-loi du 17 décembre 2004 sur la transparence6;
-
-b.
-
-loi fédérale du 23 décembre 2011 sur la protection extraprocédurale des
-témoins7;
-
-c.
-
-ordonnance du 20 septembre 2002 sur les documents d’identité8;
+loi du 17 décembre 2004 sur la transparence7;
 
 RO 2016 1369
 1
@@ -79,11 +73,10 @@ RS 360
 5
 RS 235.11
 6
-RS 152.3
+Introduite par le ch. I de l’O du 11 janv. 2017, en vigueur depuis le 1er fév. 2017
+(RO 2017 245).
 7
-RS 312.2
-8
-RS 143.11
+RS 152.3
 
 1
 
@@ -91,20 +84,29 @@ RS 143.11
 
 Conseil fédéral et administration fédérale
 
+b.
+
+loi fédérale du 23 décembre 2011 sur la protection extraprocédurale des
+témoins8;
+
+c.
+
+ordonnance du 20 septembre 2002 sur les documents d’identité9;
+
 d.
 
-ordonnance du 2 juillet 2008 sur les armes9;
+ordonnance du 2 juillet 2008 sur les armes10;
 
 e.
 
-ordonnance du 27 novembre 2000 sur les explosifs10.
+ordonnance du 27 novembre 2000 sur les explosifs11.
 
 Art. 2
 
 Applicabilité de l’ordonnance générale sur les émoluments
 
 Sauf disposition contraire de la présente ordonnance, l’ordonnance générale du
-8 septembre 2004 sur les émoluments11 est applicable.
+8 septembre 2004 sur les émoluments12 est applicable.
 Art. 3
 
 Calcul des émoluments
@@ -128,20 +130,24 @@ boursement ou sur facture.
 2 A l’étranger, les émoluments doivent être payés d’avance dans la monnaie locale.
 
 Si la monnaie locale n’est pas convertible en francs suisses, l’art. 7, al. 2, de
-l’ordonnance du 7 octobre 2015 sur les émoluments du DFAE s’applique12.
+l’ordonnance du 7 octobre 2015 sur les émoluments du DFAE s’applique13.
 Art. 6
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juin 2016.
 
+8
 9
 10
 11
 12
+13
 
 2
 
+RS 312.2
+RS 143.11
 RS 514.541
 RS 941.411
 RS 172.041.1
