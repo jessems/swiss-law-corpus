@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/691"
 title: "Loi fédérale du 30 septembre 2011 sur l'encouragement des hautes écoles et la coordination dans le domaine suisse des hautes écoles (Loi sur l'encouragement et la coordination des hautes écoles, LEHE)"
 short: "LEHE"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/691/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-691-20170101-fr-pdf-a.pdf"
+version: "2017-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/691/20170201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-691-20170201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale
 sur l’encouragement des hautes écoles et la coordination
 dans le domaine suisse des hautes écoles*
 (Loi sur l’encouragement et la coordination des hautes écoles, LEHE)
-du 30 septembre 2011 (Etat le 1er janvier 2017)
+du 30 septembre 2011 (Etat le 1er février 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 63a, 64, al. 2, 66, al. 1, et 95, al. 1, de la Constitution1,
@@ -463,7 +463,7 @@ k.
 les organisations et personnes invitées lorsque l’ordre du jour l’exige.
 
 La désignation de l’unité administrative a été adaptée en application de l’art. 16, al. 3, de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 Sans objet.
 Nouvelle teneur selon l’art. 57, al. 3, de la LF du 14 déc. 2012 sur l’encouragement de la
 recherche et de l’innovation (RO 2013 4425; FF 2011 8089).
@@ -895,7 +895,7 @@ services qu’ils fournissent.
 
 soumis à l’approbation du Conseil des hautes écoles.
 
-Chapitre 67
+Chapitre 6
 Coordination de la politique des hautes écoles à l’échelle nationale et
 répartition des tâches
 Art. 36
@@ -939,23 +939,19 @@ financiers qui en découlent.
 tivités responsables observent les décisions de la Conférence suisse des hautes
 écoles et les recommandations de la Conférence des recteurs des hautes écoles
 suisses.
-
-7
-
-En vigueur depuis le 1er janv. 2017. Voir art. 81 al. 3.
-
-13
-
-414.20
 Art. 38
-
-Haute école
 
 Au niveau de la Conférence des recteurs des hautes écoles suisses
 
 1 La Conférence des recteurs des hautes écoles suisses propose à la Conférence
 
 suisse des hautes écoles un projet de coordination de la politique des hautes écoles à
+13
+
+414.20
+
+Haute école
+
 l’échelle nationale et de répartition des tâches dans les domaines particulièrement
 onéreux.
 2 Elle se fonde pour ce faire sur la planification des hautes écoles et des autres institutions du domaine des hautes écoles en matière de financement et de développement et respecte:
@@ -1008,11 +1004,14 @@ supprimées.
 
 L sur l’encouragement et la coordination des hautes écoles
 
+Chapitre 7
+Section 1
+
 414.20
 
-Chapitre 78 Financement
-Section 1
+Financement
 Principes
+
 Art. 41
 1 La Confédération et les cantons garantissent que les pouvoirs publics fournissent
 
@@ -1079,10 +1078,6 @@ La Conférence plénière définit, dans le cadre des planifications financière
 Confédération et des cantons, le cadre financier applicable à chaque période de
 financement; elle consulte préalablement la Conférence des recteurs des hautes
 écoles suisses.
-
-8
-
-En vigueur depuis le 1er janv. 2017. Voir art. 81 al. 3.
 
 15
 
@@ -1183,7 +1178,7 @@ L sur l’encouragement et la coordination des hautes écoles
 
 2 Il consulte au préalable la Conférence plénière.
 
-Section 29
+Section 2
 
 Types de contributions et financement
 
@@ -1240,8 +1235,6 @@ un plafond de dépenses pour les contributions de base aux hautes écoles spéci
 annuels garantissent les taux de financement.
 4 L’Assemblée fédérale ouvre par voie d’arrêté fédéral simple:
 
-9
-
 a.
 
 un crédit d’engagement pour les contributions d’investissements, les participations aux frais locatifs et les contributions pour les infrastructures communes des hautes écoles et des autres institutions du domaine des hautes
@@ -1251,15 +1244,13 @@ b.
 
 un crédit d’engagement pour les contributions liées à des projets.
 
-En vigueur depuis le 1er janv. 2017. Voir art. 81 al. 3.
-
 17
 
 414.20
 
 Haute école
 
-Section 310
+Section 3
 
 Contributions de base
 
@@ -1268,7 +1259,7 @@ Art. 49
 Affectation
 
 Les contributions de base sont allouées à titre de participation aux frais d’exploitation.
-Art. 5011
+Art. 507
 Art. 51
 
 Principes de calcul
@@ -1326,8 +1317,7 @@ son et la pondération des critères de calcul. Il procède de sorte que ces der
 contribuent à la réalisation des objectifs énoncés à l’art. 3. Il tient compte à cet effet
 des critères suivants:
 
-10
-11
+7
 
 18
 
@@ -1340,7 +1330,6 @@ b.
 
 les spécificités des hautes écoles universitaires, des hautes écoles spécialisées et de leurs domaines d’études respectifs.
 
-En vigueur depuis le 1er janv. 2017. Voir art. 81 al. 3.
 En vigueur depuis le 1er janv. 2020.
 
 L sur l’encouragement et la coordination des hautes écoles
@@ -1373,7 +1362,7 @@ art. 50 à 52.
 
 principes relatifs à l’octroi de contributions fixes.
 
-Section 412
+Section 4
 Contributions d’investissements et participations aux frais locatifs
 Art. 54
 
@@ -1409,20 +1398,17 @@ Conditions
 
 qui remplissent les conditions suivantes:
 a.
-12
 
 le coût dépasse cinq millions de francs;
-En vigueur depuis le 1er janv. 2017. Voir art. 81 al. 3.
 
+b.
+
+ils répondent à une logique économique;
 19
 
 414.20
 
 Haute école
-
-b.
-
-ils répondent à une logique économique;
 
 c.
 
@@ -1491,11 +1477,7 @@ Décision
 ments et de participations aux frais locatifs.
 2 Il peut déléguer la décision à l’office compétent.
 
-20
-
-L sur l’encouragement et la coordination des hautes écoles
-
-Section 513
+Section 5
 
 Contributions liées à des projets
 
@@ -1503,11 +1485,16 @@ Art. 59
 
 Affectation et conditions
 
-414.20
-
 1 Des contributions liées à des projets pluriannuels peuvent être allouées pour des
 
 tâches présentant un intérêt dans le système des hautes écoles.
+
+20
+
+L sur l’encouragement et la coordination des hautes écoles
+
+414.20
+
 2 Les tâches suivantes notamment sont réputées présenter un intérêt dans le système
 
 des hautes écoles:
@@ -1571,17 +1558,7 @@ passe une convention de prestations avec les bénéficiaires. La convention pré
 éléments suivants:
 a.
 
-13
-
 les objectifs à atteindre;
-
-En vigueur depuis le 1er janv. 2017. Voir art. 81 al. 3.
-
-21
-
-414.20
-
-Haute école
 
 b.
 
@@ -1590,6 +1567,12 @@ les formes du contrôle des résultats;
 c.
 
 les conséquences encourues si les objectifs ne sont pas atteints.
+
+21
+
+414.20
+
+Haute école
 
 Chapitre 9
 Protection des appellations et des titres, sanctions et voies de droit
@@ -1649,20 +1632,9 @@ le retrait de l’accréditation.
 
 3 Les mesures administratives des autorités de subventionnement de la Confédéra-
 
-tion sont régies par la loi du 5 octobre 1990 sur les subventions14, celles des cantons,
+tion sont régies par la loi du 5 octobre 1990 sur les subventions8, celles des cantons,
 par le concordat sur les hautes écoles.
-
-14
-
-22
-
-RS 616.1
-
-L sur l’encouragement et la coordination des hautes écoles
-
 Art. 65
-
-414.20
 
 Voies de droit
 
@@ -1670,6 +1642,16 @@ Voies de droit
 
 ou en vertu de la convention de coopération peuvent faire l’objet d’un recours
 devant le Tribunal administratif fédéral.
+8
+
+22
+
+RS 616.1
+
+L sur l’encouragement et la coordination des hautes écoles
+
+414.20
+
 2 Les décisions du Conseil fédéral concernant le droit aux contributions et les déci-
 
 sions du Conseil d’accréditation concernant l’accréditation ne sont pas sujettes à
@@ -1726,12 +1708,6 @@ l’adhésion à des organisations internationales.
 rence des recteurs des hautes écoles suisses participent à la préparation des traités.
 La convention de coopération règle la procédure.
 
-23
-
-414.20
-
-Haute école
-
 Chapitre 11 Dispositions finales
 Section 1
 Exécution
@@ -1741,6 +1717,13 @@ Dispositions d’exécution
 
 Le Conseil fédéral édicte les dispositions d’exécution dans la mesure où l’exécution
 de la présente loi relève de sa compétence.
+
+23
+
+414.20
+
+Haute école
+
 Art. 68
 
 Déclaration de force obligatoire générale de concordats
@@ -1748,7 +1731,7 @@ intercantonaux
 
 La déclaration de force obligatoire générale de conventions intercantonales dans le
 domaine des hautes écoles est régie par l’art. 14 de la loi fédérale du 3 octobre 2003
-sur la péréquation financière et la compensation des charges15.
+sur la péréquation financière et la compensation des charges9.
 Art. 69
 
 Evaluation
@@ -1776,15 +1759,17 @@ la capacité des diplômés à trouver un emploi et leur entrée en activité.
 
 2 Le Conseil fédéral consulte préalablement le Conseil des hautes écoles.
 
-Art. 70
+Art. 7010
 
-Constatation de l’équivalence de diplômes étrangers
+Reconnaissance de diplômes étrangers
 
-1 L’office fédéral compétent constate sur demande et par voie de décision l’équi-
+1 L’office fédéral compétent reconnaît, sur demande et par voie de décision, des
 
-valence de diplômes étrangers avec des diplômes des hautes écoles spécialisées aux
-fins de les faire valoir sur le marché du travail.
-2 Il peut charger des tiers de la constatation de l’équivalence; les tiers peuvent percevoir des émoluments pour leurs prestations.
+diplômes étrangers dans le domaine des hautes écoles aux fins d’exercer une profession réglementée.
+2 Il peut confier la reconnaissance à des tiers. Ceux-ci peuvent percevoir des émoluments pour leurs prestations.
+3 La compétence des cantons pour la reconnaissance des diplômes des professions
+
+réglementées au niveau intercantonal demeure réservée.
 
 Section 2
 
@@ -1793,11 +1778,14 @@ Abrogation et modification du droit en vigueur
 Art. 71
 L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
-15
+9
+10
 
 24
 
 RS 613.2
+Nouvelle teneur selon le ch. I de la L du 30 sept. 2016, en vigueur depuis le 1er fév. 2017
+(RO 2017 159; FF 2016 2917).
 
 L sur l’encouragement et la coordination des hautes écoles
 
@@ -1853,9 +1841,9 @@ candidat des connaissances pratiques et théoriques dans une profession apparent
 
 domaines d’études santé, travail social, musique, arts de la scène et autres arts,
 psychologie appliquée et linguistique appliquée, les décisions ci-après valables au
-31 août 200416 sont applicables:
+31 août 200411 sont applicables:
 
-16
+11
 
 a.
 
@@ -1918,39 +1906,45 @@ Droit aux contributions et accréditation
 
 obtenir leur accréditation d’institution au plus tard dans les huit ans qui suivent
 l’entrée en vigueur de la présente loi.
+1bis La demande de reconnaissance du droit aux contributions doit être déposée
+auprès du Conseil fédéral dans un délai d’un mois après l’octroi de l’accréditation
+d’institution.12
 2 Le droit aux contributions fondé sur la loi du 8 octobre 1999 sur l’aide aux univer-
 
-sités17 et sur la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées18 est
-acquis jusqu’à ce que le Conseil suisse d’accréditation statue sur l’accréditation des
-institutions concernées, mais au plus pour les huit ans qui suivent l’entrée en vigueur
-de la présente loi. Les hautes écoles pédagogiques, les EPF et les autres institutions
-fédérales du domaine des hautes écoles ont droit aux contributions liées à des projets
-jusqu’à ce que le Conseil suisse d’accréditation statue sur leur accréditation
+sités13 et sur la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées14 est
+acquis jusqu’à ce que le Conseil fédéral statue sur le droit aux contributions prévu
+par la présente loi.15 Les hautes écoles pédagogiques, les EPF et les autres institutions fédérales du domaine des hautes écoles ont droit aux contributions liées à des
+projets jusqu’à ce que le Conseil suisse d’accréditation statue sur leur accréditation
 d’institution, mais au plus pendant les huit ans qui suivent l’entrée en vigueur de la
 présente loi.
 3 Les hautes écoles et autres institutions du domaine des hautes écoles qui ont été
 
 accréditées après le 1er janvier 2011 selon l’ancien droit sont considérées comme
 accréditées pendant les huit ans qui suivent l’entrée en vigueur de la présente loi.
+12
+13
+14
+15
+
+26
+
+Introduit par le ch. I de la L du 30 sept. 2016, en vigueur depuis le 1er fév. 2017
+(RO 2017 159; FF 2016 2917).
+RO 2000 948, 2003 187, 2004 2013, 2007 5779, 2008 307 3437, 2011 5871, 2012 3655
+RO 1996 2588, 2002 953, 2005 4635, 2006 2197 3459, 2012 3655
+Nouvelle teneur selon le ch. I de la L du 30 sept. 2016, en vigueur depuis le 1er fév. 2017
+(RO 2017 159; FF 2016 2917).
+
+L sur l’encouragement et la coordination des hautes écoles
+
 Art. 76
+
+414.20
 
 Droit à l’appellation et sanctions
 
 Le droit à l’appellation et les sanctions pénales ou administratives prévues pour les
 hautes écoles et les autres institutions du domaine des hautes écoles qui ne sont pas
-17
-18
-
-26
-
-RO 2000 948, 2003 187 annexe ch. II 3, 2004 2013, 2007 5779 ch. II 5,
-2008 307 3437 ch. II 18, 2012 3655 ch. I 10
-RO 1996 2588, 2002 953, 2005 4635, 2006 2197 annexe ch. 37, 2012 3655 ch. I 11
-
-L sur l’encouragement et la coordination des hautes écoles
-
-414.20
-
 accréditées en vertu de la présente loi ou dont l’accréditation d’institution selon
 l’ancien droit est acquise en vertu de l’art. 75, al. 3, sont régis par l’ancien droit pour
 les huit ans qui suivent l’entrée en vigueur de la présente loi.
@@ -1975,8 +1969,11 @@ reconnus par la Confédération sont protégés.
 2 Le Conseil fédéral règle les modalités du changement de statut des écoles supé-
 
 rieures reconnues en hautes écoles spécialisées et le port des titres décernés selon
-l’ancien droit. Il veille, le cas échéant, à la conversion des titres décernés selon
-l’ancien droit.
+l’ancien droit.16
+3 L’Office fédéral compétent veille, le cas échéant, à la conversion des titres décer-
+
+nés selon l’ancien droit. Il peut confier cette tâche à des tiers. Ceux-ci peuvent
+percevoir des émoluments pour leurs prestations.17
 Art. 79
 
 Réglementations provisoires des cantons dans le domaine des hautes
@@ -1993,30 +1990,29 @@ loi sur les hautes écoles spécialisées
 En cas de mise en vigueur de la présente loi selon l’art. 81, al. 3, le Conseil fédéral
 peut prévoir que les dispositions suivantes restent applicables pendant cinq ans au
 plus:
-
-19
-20
-
 a.
 
+16
+17
+
 les art. 13 à 21 (subventions fédérales) et 23 de la loi fédérale du 8 octobre
-1999 sur l’aide aux universités19;
-
-b.
-
-les art. 18 à 21 (subventions fédérales) et 23 de la loi fédérale du 6 octobre
-1995 sur les hautes écoles spécialisées20.
-
-RO 2000 948, 2003 187, 2007 5779, 2012 3655
-RO 1996 2588, 2005 4635
+1999 sur l’aide aux universités18;
+Nouvelle teneur selon le ch. I de la L du 30 sept. 2016, en vigueur depuis le 1er fév. 2017
+(RO 2017 159; FF 2016 2917).
+Introduit par le ch. I de la L du 30 sept. 2016, en vigueur depuis le 1er fév. 2017
+(RO 2017 159; FF 2016 2917).
 
 27
 
 414.20
-
-Section 4
+b.
 
 Haute école
+
+les art. 18 à 21 (subventions fédérales) et 23 de la loi fédérale du 6 octobre
+1995 sur les hautes écoles spécialisées19.
+
+Section 4
 
 Référendum et entrée en vigueur
 
@@ -2028,19 +2024,23 @@ Art. 81
 l’échelle nationale et à la répartition des tâches (chap. 6, art. 36 à 40), au financement (chap. 7, art. 41 à 44) et aux contributions fédérales (chap. 8, art. 45 à 61)
 entrent en vigueur au plus tard cinq ans après l’entrée en vigueur des autres dispositions.
 Date de l’entrée en vigueur:
-art. 1 à 35, 45, 46 et 62 à 81: 1er janv. 201521
-art. 36 à 44 et 47 à 61: 1er janv. 201722
-art. 50: 1er janv. 202023
+art. 1 à 35, 45, 46 et 62 à 81: 1er janv. 201520
+art. 36 à 44 et 47 à 61: 1er janv. 201721
+art. 50: 1er janv. 202022
 
+18
+19
+20
 21
 22
-23
 
 28
 
+RO 2000 948, 2003 187, 2007 5779, 2012 3655
+RO 1996 2588, 2005 4635
 ACF du 12 nov. 2014
 ACF du 12 nov. 2014
-ACF du 23 nov. 2016 (RO 2016 ...).
+ACF du 23 nov. 2016 (RO 2016 4855).
 
 L sur l’encouragement et la coordination des hautes écoles
 
@@ -2053,19 +2053,19 @@ I
 Les lois suivantes sont abrogées:
 1.
 
-loi fédérale du 8 octobre 1999 sur l’aide aux universités24;
+loi fédérale du 8 octobre 1999 sur l’aide aux universités23;
 
 2.
 
-loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées25.
+loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées24.
 
 II
 Les lois mentionnées ci-après sont modifiées comme suit:
-…26
+…25
 
+23
 24
 25
-26
 
 [RO 2000 948, 2003 187 annexe ch. II 3, 2004 2013, 2007 5779 ch. II 5,
 2008 307 3437 ch. II 18, 2012 3655 ch. I 10]
