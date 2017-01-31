@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "430"
 title: "Strassengesetz"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/8855/de"
+version: "2017-02-01"
+source: "https://www.lexfind.ch/tolv/8857/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2444"
 format: "pdf"
 ---
@@ -14,8 +14,7 @@ format: "pdf"
 430
 
 Strassengesetz
-Vom 24. März 1986 (Stand 1. Juni 2016)
-
+Vom 24. März 1986 (Stand 1. Februar 2017)
 Der Landrat des Kantons Basel-Landschaft beschliesst: 1)
 
 1 Allgemeine Bestimmungen
@@ -91,7 +90,7 @@ Gemeindestrassen sind alle öffentlichen Strassen, die weder Nationalstrassen no
 einer Gemeinde, erschliessen die Baugebiete und stellen die Verbindung zu
 den Kantonsstrassen her.
 2
-Feld-, Flur-, Wald-, Reit-, Ufer-, Fuss- und Wanderwege sowie Radrouten ergänzen das Gemeindestrassennetz, soweit sie nicht Eigentum von Bürgergemeinden oder Privaten sind.
+Feld-, Flur-, Wald-, Reit-, Ufer-, Fuss- und Wanderwege sowie Radrouten er gänzen das Gemeindestrassennetz, soweit sie nicht Eigentum von Bürgergemeinden oder Privaten sind.
 § 7
 Anwendbares Recht
 1
@@ -108,13 +107,13 @@ GS 29.252
 
 430
 
-2
-
 Für die Kantonsstrassen sind die Bestimmungen des vorliegenden Strassengesetzes und des Raumplanungs- und Baugesetzes vom 8. Januar 19982)
 massgebend. *
 3
 Für die Gemeindestrassen erlassen die Gemeinden Vorschriften im Rahmen
 des vorliegenden Strassengesetzes sowie des Raumplanungs- und Baugesetzes vom 8. Januar 19983). *
+2
+
 § 8
 Hoheit und Eigentum
 1
@@ -205,8 +204,6 @@ GS 29.252
 
 430
 
-3
-
 Das Auflage- und Einspracheverfahren richtet sich nach den Bestimmungen
 des Raumplanungs- und Baugesetzes vom 8. Januar 1998 1). *
 4
@@ -216,6 +213,8 @@ Das Verfahren richtet sich nach den Bestimmungen des Raumplanungs- und
 Baugesetzes vom 8. Januar 19982) über die kantonale Nutzungsplanung. *
 5
 Der Landrat erteilt die notwendigen Baukredite und das Enteignungsrecht, soweit es nicht schon gemäss § 14 Absatz 5 dieses Gesetzes erteilt worden ist.
+3
+
 § 16
 Ausbaunormen
 1
@@ -307,8 +306,6 @@ GS 29.252
 
 430
 
-3
-
 Bauprojekte für den Bau, den Ausbau oder die Korrektion der Einmündungen
 von Gemeinde- und Privatstrassen in Kantonsstrassen müssen sich auf einen
 rechtskräftigen kommunalen Strassennetzplan oder Quartierplan abstützen
@@ -319,6 +316,8 @@ Gemeinden.
 5
 Parkplätze von regionaler Bedeutung können im Einvernehmen mit der
 Gemeinde vom Kanton erstellt werden.
+3
+
 § 24
 Beleuchtung
 1
@@ -337,7 +336,7 @@ In Kantonsstrassen sind Leitungen wenn möglich ausserhalb der Fahrbahn
 zu verlegen.
 2
 Die Eigentümer der Werkleitungen sind verpflichtet, diese auf ihre Kosten den
-durch die Bauarbeiten von öffentlichen Strassen bedingten neuen Verhältnissen anzupassen und wenn nötig zu erneuern. Mehrkosten beim Bau öffentlicher Strassen, die infolge bestehender oder zu verlegender Werkleitungen entstehen, gehen zulasten der Werkeigentümer.
+durch die Bauarbeiten von öffentlichen Strassen bedingten neuen Verhältnissen anzupassen und wenn nötig zu erneuern. Mehrkosten beim Bau öffentli cher Strassen, die infolge bestehender oder zu verlegender Werkleitungen entstehen, gehen zulasten der Werkeigentümer.
 3
 Die Verlegung von Werkleitungen in öffentlichen Strassen ist gebühren- und
 bewilligungspflichtig. An die Bewilligung können besondere Auflagen und Bedingungen geknüpft werden. Vorbehalten bleiben die Bestimmungen über Erstellung und Betrieb von Leitungsnetzen für die Energieverteilung.
@@ -358,14 +357,13 @@ GS 29.252
 
 430
 
-6
-
 Die Gemeinden haben einen Leitungskataster anzulegen und nachzuführen.
 Der Regierungsrat erlässt Vorschriften über die technische Ausgestaltung des
 Leitungskatasters sowie die Kostentragung und die Gebührenregelung. Der
 Kanton, die Gemeinden und die Leitungseigentümer haben sich an der Kostentragung angemessen zu beteiligen. Die Gemeinde kann für die Benutzung des
 Leitungskatasters Gebühren erheben. Eine vertragliche Regelung der Haftung
 ist möglich.
+6
 
 5 Unterhalt und Winterdienst der Strassen
 § 27
@@ -475,9 +473,9 @@ einen Beitrag von in der Regel 50% zu leisten.
 
 Festsetzung, Eröffnung und Fälligkeit der dem Kanton geschuldeten Beiträge
 1
-Die dem Kanton geschuldeten Beiträge werden durch die Bau- und Umweltschutzdirektion aufgrund der in diesem Gesetz enthaltenen Kriterien festgesetzt. *
+Die dem Kanton geschuldeten Beiträge werden durch die Bau- und Umwelt schutzdirektion aufgrund der in diesem Gesetz enthaltenen Kriterien festgesetzt. *
 2
-Die Beiträge werden den betroffenen Gemeinden und Dritten mit der Projektvorlage eröffnet. Der definitive Beitrag ergibt sich aufgrund der Gesamtabrechnung. Die Fälligkeit von Teilzahlungen der Beiträge von Gemeinden und Dritten
+Die Beiträge werden den betroffenen Gemeinden und Dritten mit der Projekt vorlage eröffnet. Der definitive Beitrag ergibt sich aufgrund der Gesamtabrechnung. Die Fälligkeit von Teilzahlungen der Beiträge von Gemeinden und Dritten
 wird entsprechend dem Baufortschritt durch die Bau- und Umweltschutzdirekion bestimmt. *
 § 36
 Strassenunterhaltskosten
@@ -485,7 +483,7 @@ Strassenunterhaltskosten
 Die Kosten für den baulichen und betrieblichen Unterhalt der Kantonsstrassen
 werden vom Kanton getragen. Vorbehalten bleiben die §§ 30 und 37.
 2
-Die Kosten für den baulichen und betrieblichen Unterhalt der Gemeindestrassen gehen zulasten der Gemeinden und – je nach Gemeindereglement – der
+Die Kosten für den baulichen und betrieblichen Unterhalt der Gemeindestras sen gehen zulasten der Gemeinden und – je nach Gemeindereglement – der
 betroffenen Grundeigentümer.
 § 37
 Unterhalt und Betrieb von Strassenbeleuchtungsanlagen
@@ -500,7 +498,7 @@ GS 29.252
 
 430
 
-6 bis Gewerbeparkkarte *
+6bis Gewerbeparkkarte *
 § 37a * Ausgabe
 1
 Der Kanton stellt eine Gewerbeparkkarte aus, mit welcher gewerblich genutzte Fahrzeuge erleichtert parkiert werden können.
@@ -570,7 +568,8 @@ Die Parkierberechtigung ist auf den notwendigen Fahrzeugeinsatz (§37c) und
 auf die Dauer des Arbeitseinsatzes beschränkt.
 4
 Die Gewerbeparkkarte ist von aussen gut sichtbar hinter der Frontscheibe anzubringen.
-§ 37f * Gebühren
+§ 37f *
+Gebühren
 1
 Die Gebühr für die Gewerbeparkkarte beträgt CHF 100 pro Jahr.
 § 37g * Einnahmenverteilung
@@ -618,7 +617,7 @@ Summe der einzelnen Gewerbeparkkarten;
 c.
 der Gebührenanteil der Gemeinden von mindestens CHF 70 muss gewahrt bleiben;
 d.
-Einnahmenverteilung: Nach Abzug von CHF 30 zugunsten der ausstellenden Behörde werden die Einnahmen im Verhältnis der Gebühren der Einzel-Gewerbeparkkarten der Vereinbarungspartner geteilt; die innerkantonale Verteilung richtet sich nach § 37g Absatz 2;
+Einnahmenverteilung: Nach Abzug von CHF 30 zugunsten der ausstellenden Behörde werden die Einnahmen im Verhältnis der Gebühren der Ein zel-Gewerbeparkkarten der Vereinbarungspartner geteilt; die innerkantonale Verteilung richtet sich nach § 37g Absatz 2;
 e.
 der Bezug steht basellandschaftlichen, ausserkantonalen und ausländischen Gewerbebetrieben offen.
 § 37j *
@@ -649,10 +648,10 @@ GS 29.252
 
 430
 
-2
-
 Die Strassenverwaltungen haben dafür zu sorgen, dass der Zustand der öffentlichen Strassen ihren bestimmungsgemässen Gebrauch erlaubt. Bau- und
 Unterhaltsarbeiten an öffentlichen Strassen sind zu koordinieren.
+2
+
 § 39
 Gemeingebrauch
 1
@@ -673,7 +672,7 @@ a. * von der Bau- und Umweltschutzdirektion für Kantonsstrassen,
 b.
 vom Gemeinderat für Gemeindestrassen.
 3
-Der Regierungsrat setzt die Gebühren für die durch die Bau- und Umweltschutzdirektion ausgestellten Bewilligungen fest. Die Gebühren für Bewilligungen an Gemeindestrassen legt der Gemeinderat fest. *
+Der Regierungsrat setzt die Gebühren für die durch die Bau- und Umwelt schutzdirektion ausgestellten Bewilligungen fest. Die Gebühren für Bewilligungen an Gemeindestrassen legt der Gemeinderat fest. *
 § 41
 Bauten und Anlagen im, über und unter dem Strassenareal
 1
@@ -685,7 +684,7 @@ a. * von der Bau- und Umweltschutzdirektion Kantonsstrassen,
 b.
 vom Gemeinderat für Gemeindestrassen.
 3
-Der Regierungsrat setzt die Gebühren für die durch die Bau- und Umweltschutzdirektion ausgestellten Bewilligungen fest. Der Gemeinderat legt die Gebühren für die von ihm erteilten Bewilligungen fest. *
+Der Regierungsrat setzt die Gebühren für die durch die Bau- und Umwelt schutzdirektion ausgestellten Bewilligungen fest. Der Gemeinderat legt die Gebühren für die von ihm erteilten Bewilligungen fest. *
 4
 Die für die Ausführung einer bewilligungspflichtigen Nutzung erforderlichen
 Bauten und Anlagen verbleiben im Eigentum des Bewilligungsnehmers.
@@ -700,8 +699,6 @@ GS 29.252
 
 430
 
-6
-
 Der Bewilligungsnehmer muss diese Bauten und Anlagen entsprechend den
 geltenden Vorschriften gestalten und unterhalten.
 7
@@ -709,6 +706,8 @@ Eine Anpassung an neue Verhältnisse, die sich aufgrund von baulichen und
 betrieblichen Veränderungen der Strasse ergeben, erfolgt auf Kosten des Bewilligungsnehmers.
 8
 Die dem Strasseneigentümer durch den Bau oder den Betrieb bewilligter Anlagen entstehenden Mehrkosten sind vom Bewilligungsnehmer zu tragen.
+6
+
 § 42
 Verschmutzung, Beschädigung, Ablagerungen
 1
@@ -798,8 +797,6 @@ GS 29.252
 
 430
 
-3
-
 Bei der Anwendung von Gesetzen, die zusätzlich zum Strassengesetz zu beachten sind, ist die Vorgabe der Realisierung der Umfahrungsstrasse Allschwil
 zu beachten.
 4
@@ -811,16 +808,50 @@ die Hand zu nehmen. Sie sind beförderlich voranzutreiben.
 6
 Der Regierungsrat erstattet dem Landrat über die eingeleiteten Schritte und
 über den Sachstand mindestens halbjährlich Bericht.
+3
+
+§ 43d *
+
+Bauprojekt Rückbau der Rheinstrasse zwischen Pratteln und
+Liestal
+1
+Das umweltverträglich auszuführende Bauprojekt «Rückbau der Rheinstrasse
+zwischen Pratteln und Liestal» ist vorsorglich so auszugestalten, dass für län ger dauernde Sperrungen der A22, insbesondere der Tunnelröhren, die Rheinstrasse mit 3 Fahrstreifen betrieben werden kann.
+2
+Ab dem Knoten Rheinstrasse/Wölferstrasse südwärts bis zum Kreisel Schauenburgstrasse hat die Fahrbahn eine Gesamtbreite von mindestens 9 Metern
+einzuhalten. Die 2-spurige Fahrbahn mit einem Mehrzweckstreifen in der Mitte
+und die Knoten sind so auszugestalten, dass bei voraussichtlich länger dauernden Sperrungen der A22, insbesondere der Sperrung einer oder beider Tunnelröhren wegen Schadenereignissen, eine temporäre 3-spurige Verkehrsführung
+innert weniger Tage eingerichtet werden kann.
+3
+Die Haltestellen für den öffentlichen Verkehr sind so zu realisieren, dass sie
+mit dem 3-spurigen Verkehrsfluss verträglich sind.
+4
+Ab dem Knoten Rheinstrasse/Wölferstrasse ist vorsorglich eine temporäre
+Einfahrt in die A22 in Richtung Basel zu realisieren (als Ergänzung des Halbanschlusses Frenkendorf/Füllinsdorf Nord).
+5
+Den Bedürfnissen des Langsamverkehrs ist Rechnung zu tragen.
+6
+Mit Inkrafttreten dieser Bestimmungen werden sämtliche damit in Widerspruch stehenden kantonalen Nutzungsplanungen und damit zusammenhängende Beschlüsse, insbesondere das am 12. August 2002 rechtskräftig erklärte Teilprojekt Rheinstrasse, aufgehoben.
 § 44
 Aufhebung bisherigen Rechts
 1
 Das Gesetz vom 30. November 1916 1) über das Strassenwesen wird aufgehoben.
+
+1) GS 16.335
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.252
+
+18
+
+430
+
 § 45
 Inkrafttreten
 1
 Der Regierungsrat beschliesst das Inkrafttreten2) dieses Gesetzes.
 
-1) GS 16.335
 2) Mit RRB vom 24. Juni 1986 auf den 1. Januar 1987 in Kraft gesetzt.
 
 * Änderungstabellen am Schluss des Erlasses
@@ -829,7 +860,7 @@ GS 29.252
 
 430
 
-18
+19
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1228,7 +1259,7 @@ GS 29.252
 
 430
 
-19
+20
 Beschluss
 
 Inkraft seit
@@ -1279,13 +1310,33 @@ Inhalt geändert
 
 GS 2016.014
 
+16.06.2016
+
+01.02.2017
+
+§ 43d
+
+eingefügt
+
+GS 2017.001
+
+16.06.2016
+
+01.02.2017
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2017.001
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.252
 
 430
 
-20
+21
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1684,7 +1735,7 @@ GS 29.252
 
 430
 
-21
+22
 Element
 
 Beschluss
@@ -1715,6 +1766,16 @@ eingefügt
 
 GS 2016.014
 
+§ 43d
+
+16.06.2016
+
+01.02.2017
+
+eingefügt
+
+GS 2017.001
+
 Anhang 1
 
 13.02.2014
@@ -1734,6 +1795,16 @@ Anhang 1
 Inhalt geändert
 
 GS 2016.014
+
+Anhang 1
+
+16.06.2016
+
+01.02.2017
+
+Inhalt geändert
+
+GS 2017.001
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1768,6 +1839,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+16.06.2016
+
+2017.001
+
+01.02.2017
+
+LRV 2016/039
 
 02.10.2014
 
