@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/697"
 title: "Ordinanza del 1° novembre 2006 sul sistema d'informazione in materia di servizio di collocamento e di statistica del mercato del lavoro (O-COLSTA)"
 short: "O-COLSTA"
 lang: "it"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/697/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-697-20110401-it-pdf-a.pdf"
+version: "2017-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/697/20170201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-697-20170201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,14 +14,14 @@ format: "pdf"
 Ordinanza
 sul sistema d’informazione in materia di servizio
 di collocamento e di statistica del mercato del lavoro
-(O-COLSTA)
-del 1° novembre 2006 (Stato 1° aprile 2011)
+(Ordinanza COLSTA)
+del 1° novembre 2006 (Stato 1° febbraio 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 96c capoverso 3 e 109 della legge del 25 giugno 19821
 sull’assicurazione contro la disoccupazione (LADI);
 visto l’articolo 35 capoverso 5 della legge del 6 ottobre 19892 sul collocamento
-(LSE),
+(LC),3
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -59,6 +59,9 @@ RU 2006 4547
 RS 837.0
 2
 RS 823.11
+3
+Nuovo testo giusta il n. I dell’O del 9 dic. 2016, in vigore dal 1° feb. 2017
+(RU 2017 177).
 
 1
 
@@ -85,12 +88,9 @@ la collaborazione tra gli organi dell’assicurazione contro la disoccupazione e
 del servizio pubblico di collocamento con le agenzie di collocamento private
 e i datori di lavoro;
 
-d.
-
-la collaborazione tra gli organi dell’assicurazione contro la disoccupazione e
-del servizio pubblico di collocamento con l’Ufficio federale della migrazione per l’adempimento dei compiti di cui all’articolo 25 capoversi 2 e 3
-LSE;
-
+d.4 la collaborazione tra gli organi dell’assicurazione contro la disoccupazione e
+del servizio pubblico di collocamento con la Direzione consolare del Dipartimento federale degli affari esteri (DC) per l’adempimento dei compiti di
+cui all’articolo 25 LC;
 e.
 
 il coordinamento e la collaborazione interistituzionale tra gli organi dell’assicurazione contro la disoccupazione e del servizio pubblico di collocamento
@@ -100,65 +100,58 @@ f.
 
 l’osservazione del mercato del lavoro e la statistica del mercato del lavoro.
 
-Sezione 2: Servizi collegati
+Sezione 2:5 Servizi autorizzati
 Art. 4
-1 I servizi seguenti sono collegati al sistema d’informazione:
+1 I servizi seguenti possono trattare dati nel sistema d’informazione:
 
 a.
 
-l’Ufficio di compensazione dell’assicurazione contro la disoccupazione;
+gli uffici cantonali del lavoro;
 
 b.
 
-la Segreteria di Stato dell’economia (SECO);
+gli uffici regionali di collocamento;
 
 c.
 
-i servizi cantonali;
-
-d.
-
-gli uffici regionali di collocamento;
-
-e.
-
 i servizi logistici per l’approntamento di provvedimenti inerenti al mercato
-del lavoro;
+del lavoro.
 
-f.
+2 La DC può accedere a COLSTA mediante procedura di richiamo per gestire i
 
-le casse di disoccupazione;
+bandi di concorso nell’ambito del suo servizio di consulenza.
+3 I servizi seguenti possono accedere su richiesta al sistema d’informazione median-
 
-g.3 gli organi dell’assistenza sociale.
-2 I servizi seguenti possono essere collegati al sistema d’informazione per utilizzarne
+te procedura di richiamo:
 
-le funzioni e le capacità di registrazione:
-a.
-
-3
+4
+5
 
 2
 
-l’Ufficio federale della migrazione per coordinare le sue attività con gli
-organi del servizio pubblico di collocamento per la consulenza e il collocamento di emigrati svizzeri rientrati in patria e di stagisti svizzeri e stranieri;
+a.
 
-Introdotta dal n. I (art. 131) dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1179).
-
-823.114
-
-O-COLSTA
+gli organi dell’assistenza sociale per informazioni che servono al reinserimento professionale di disoccupati che beneficiano dell’assistenza sociale;
 
 b.
 
 gli organi dell’assicurazione per l’invalidità per coordinare le loro attività
 con gli organi del servizio pubblico di collocamento per la consulenza e il
-collocamento di persone disabili;
+collocamento di persone disabili.
 
-c.
+Nuovo testo giusta il n. I dell’O del 9 dic. 2016, in vigore dal 1° feb. 2017
+(RU 2017 177).
+Nuovo testo giusta il n. I dell’O del 9 dic. 2016, in vigore dal 1° feb. 2017
+(RU 2017 177).
 
-i servizi di orientamento professionale per coordinare le loro attività con gli
-organi del servizio pubblico di collocamento per la consulenza e il collocamento di persone in cerca d’impiego.
+823.114
+
+O COLSTA
+
+4 L’Ufficio di compensazione verifica il rispetto delle condizioni quadro legali nel
+
+momento in cui i servizi di cui al capoverso 3 ottengono l’accesso al sistema
+d’informazione.
 
 Sezione 3:
 Contenuto del sistema d’informazione e trattamento dei dati
@@ -171,35 +164,66 @@ Contenuto del sistema d’informazione
 dati che possono essere trattati nel sistema d’informazione sono menzionati
 nell’allegato alla presente ordinanza.
 
-2 I servizi collegati al sistema d’informazione possono trattare unicamente i dati di
+2I
 
-cui essi necessitano per l’adempimento dei loro compiti legali. I diritti di trattamento
-dei dati sono definiti nell’allegato alla presente ordinanza.
-Art. 6
+servizi autorizzati possono trattare unicamente i dati di cui necessitano per
+l’adempimento dei loro compiti legali. Questi dati sono indicati per ogni singolo
+servizio nell’allegato alla presente ordinanza.6
+Art. 67
 
-Trasferimento di dati da altri sistemi
+Scambi di dati con altri sistemi dell’assicurazione contro
+la disoccupazione
 
-Dai sistemi seguenti possono essere trasferiti i dati menzionati nell’allegato alla
-presente ordinanza:
-a.
+1 I dati menzionati nell’allegato alla presente ordinanza possono essere scambiati
 
-sistemi di pagamento delle casse di disoccupazione (SPAD);
+con il sistema d’informazione per il pagamento di prestazioni dell’assicurazione
+contro la disoccupazione (SIPAD).
+2 I dati menzionati nell’allegato alla presente ordinanza possono essere trasmessi al
 
-b.
-
-registro delle imprese e degli stabilimenti dell’Ufficio federale di statistica
-(RIS);
-
-c.
-
-sistema dell’Ufficio centrale di compensazione (UCC).
-
-Art. 6a4
+sistema d’informazione della Segreteria di Stato dell’economia (SECO) per l’analisi
+dei dati del mercato del lavoro (LAMDA).
+Art. 6a8
 
 Notifica di dati all’Ufficio federale di statistica
 
 Il sistema d’informazione può notificare all’Ufficio federale di statistica nuove
 imprese e mutazioni per il registro IDI.
+Art. 6b9
+
+Scambio di dati con altri servizi
+
+1 I dati del registro delle imprese e degli stabilimenti (RIS) possono essere scambiati
+
+con l’Ufficio federale di statistica.
+2 I dati menzionati nell’allegato alla presente ordinanza possono essere ripresi dal
+
+sistema dell’Ufficio centrale di compensazione (UCC).
+
+6
+7
+8
+9
+
+Nuovo testo giusta il n. I dell’O del 9 dic. 2016, in vigore dal 1° feb. 2017
+(RU 2017 177).
+Nuovo testo giusta il n. I dell’O del 9 dic. 2016, in vigore dal 1° feb. 2017
+(RU 2017 177).
+Introdotto dal n. 7 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle
+imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+Introdotto dal n. I dell’O del 9 dic. 2016, in vigore dal 1° feb. 2017 (RU 2017 177).
+
+3
+
+823.114
+Art. 6c10
+
+Mercato del lavoro e occasioni di lavoro
+
+Trasmissione di dati agli Uffici cantonali della migrazione
+
+Conformemente all’articolo 82 capoversi 6 e 7 dell’ordinanza del 24 ottobre 200711
+sull’ammissione, il soggiorno e l’attività lucrativa, l’Ufficio di compensazione può
+trasmettere agli Uffici cantonali della migrazione dati personali estratti da COLSTA.
 Art. 7
 
 Conservazione e distruzione di dati
@@ -210,22 +234,11 @@ riprodotti in modo fedele all’originale.
 2 Gli atti e i dati sono conservati per tre anni dopo la chiusura del caso. In seguito, se
 
 contengono dati personali, sono distrutti. È fatto salvo l’articolo 8.
-
-4
-
-Introdotto dal n. 7 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle
-imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
-
-3
-
-823.114
 Art. 8
-
-Mercato del lavoro e occasioni di lavoro
 
 Archiviazione di dati
 
-La fornitura all’Archivio federale di dati desunti dal sistema d’informazione è disciplinata dalla legge federale del 26 giugno 19985 sull’archiviazione.
+La fornitura all’Archivio federale di dati desunti dal sistema d’informazione è disciplinata dalla legge federale del 26 giugno 199812 sull’archiviazione.
 
 Sezione 4: Protezione e sicurezza dei dati
 Art. 9
@@ -236,28 +249,51 @@ Responsabilità in materia di protezione dei dati
 
 mazione sono responsabili dell’osservanza delle disposizioni pertinenti in materia di
 protezione dei dati.
-2 L’Ufficio di compensazione dell’assicurazione contro la disoccupazione e la SECO
-concedono i diritti di accesso al sistema d’informazione, i diritti di trattamento dei
-dati e vigilano sull’osservanza delle disposizioni in materia di protezione dei dati.
+2 L’Ufficio di compensazione dell’assicurazione contro la disoccupazione concede i
+
+diritti di accesso a COLSTA, i diritti di trattamento dei dati e vigila sull’osservanza
+delle disposizioni in materia di protezione dei dati.13
 3 L’accesso al sistema d’informazione è protetto da profili utente e parole chiave
 
 individuali.
-Art. 10
+Art. 1014
 
 Sicurezza dei dati
 
-1 I servizi collegati al sistema prendono le misure di sicurezza per impedire l’accesso
+1I
 
-ai dati alle persone non autorizzate.
-2 L’Ufficio
+servizi autorizzati adottano le misure di sicurezza necessarie per impedire
+l’accesso ai dati alle persone non autorizzate.
 
-di compensazione dell’assicurazione contro la disoccupazione e la
-SECO, in collaborazione con l’Ufficio federale dell’informatica e della telecomunicazione, prendono le misure necessarie per consentire il ripristino dei dati e dei
-programmi in caso di sottrazione, perdita o distruzione involontaria.
-3 La SECO emana un regolamento per il trattamento che disciplina la sua organizza-
+2 L’Ufficio di compensazione dell’assicurazione contro la disoccupazione adotta le
 
-zione interna, le procedure di trattamento dei dati e di controllo nonché le singole
-misure di sicurezza.
+misure necessarie per consentire il ripristino dei dati e dei programmi del sistema
+d’informazione in caso di sottrazione, perdita o distruzione involontaria.
+
+10
+11
+12
+13
+14
+
+4
+
+Introdotto dal n. I dell’O del 9 dic. 2016, in vigore dal 1° feb. 2017 (RU 2017 177).
+RS 142.201
+RS 152.1
+Nuovo testo giusta il n. I dell’O del 9 dic. 2016, in vigore dal 1° feb. 2017
+(RU 2017 177).
+Nuovo testo giusta il n. I dell’O del 9 dic. 2016, in vigore dal 1° feb. 2017
+(RU 2017 177).
+
+823.114
+
+O COLSTA
+
+3 L’Ufficio di compensazione emana un regolamento per il trattamento che discipli-
+
+na la sua organizzazione interna, le procedure di trattamento dei dati e di controllo
+nonché le singole misure di sicurezza.
 Art. 11
 
 Diritti della persona interessata
@@ -265,7 +301,7 @@ Diritti della persona interessata
 1 I diritti della persona interessata, in particolare il diritto di chiedere informazioni, il
 
 diritto di rettifica e di distruzione dei dati sono disciplinati dalla legge federale del
-19 giugno 19926 sulla protezione dei dati.
+19 giugno 199215 sulla protezione dei dati.
 2 Quando la persona interessata fa valere i suoi diritti deve presentare un documento
 
 d’identità e una richiesta scritta al servizio che ha trattato i dati. Essa può parimenti
@@ -275,39 +311,17 @@ disoccupazione o alla SECO.
 
 parzialmente, esso lo comunica alla persona interessata mediante una decisione
 impugnabile.
-5
-6
-
-4
-
-RS 152.1
-RS 235.1
-
-823.114
-
-O-COLSTA
-
 4 La rettifica, il completamento e la distruzione di dati sono comunicati ai servizi che
 
 hanno accesso a questi ultimi nonché, se la persona interessata lo desidera, anche ad
 altri servizi.
 
-Sezione 5: Organizzazione e finanziamento del sistema d’informazione
-Art. 12
+Sezione 5: Gestione e finanziamento16
+Art. 1217
 
-Organizzazione e gestione del sistema d’informazione
+Gestione del sistema d’informazione
 
-1 L’Ufficio di compensazione dell’assicurazione contro la disoccupazione è respon-
-
-sabile per lo sviluppo e la gestione del sistema d’informazione sotto il profilo
-dell’organizzazione e del contenuto.
-2 L’Ufficio federale dell’informatica e della telecomunicazione è responsabile per lo
-
-sviluppo e la gestione del sistema d’informazione sotto il profilo tecnico.
-3 L’Ufficio di compensazione dell’assicurazione contro la disoccupazione e l’Ufficio
-
-federale dell’informatica e della telecomunicazione coordinano i loro compiti con i
-servizi che partecipano al sistema d’informazione.
+L’Ufficio di compensazione dell’assicurazione contro la disoccupazione è responsabile dello sviluppo e della gestione del sistema d’informazione.
 Art. 13
 
 Finanziamento
@@ -321,500 +335,471 @@ d’esecuzione per l’attuazione dell’assicurazione contro la disoccupazione 
 servizio pubblico di collocamento sono finanziate dal fondo di compensazione
 dell’assicurazione contro la disoccupazione conformemente all’articolo 92 capoverso 7 LADI.
 
+15
+16
+17
+
+RS 235.1
+Nuovo testo giusta il n. I dell’O del 9 dic. 2016, in vigore dal 1° feb. 2017
+(RU 2017 177).
+Nuovo testo giusta il n. I dell’O del 9 dic. 2016, in vigore dal 1° feb. 2017
+(RU 2017 177).
+
+5
+
+823.114
+
+Mercato del lavoro e occasioni di lavoro
+
 Sezione 6: Disposizioni finali
 Art. 14
 
 Diritto vigente: abrogazione
 
-L’ordinanza del 14 dicembre 19927 sul sistema d’informazione in materia di servizio
-di collocamento e di statistica del mercato del lavoro è abrogata.
+L’ordinanza del 14 dicembre 199218 sul sistema d’informazione in materia di servizio di collocamento e di statistica del mercato del lavoro è abrogata.
 Art. 15
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2007.
 
-7
-
-[RU 1993 242, 2000 187 art. 22 cpv. 1 n. 14 1227 all. n. II 15]
-
-5
+18
 
 6
 
-8
-
-2, 3
-3
-2, 3
-2, 3
-2, 3
-2, 3
-2, 3
-
-Allegato8
-(art. 5 e 6)
+[RU 1993 242, 2000 187 art. 22 cpv. 1 n. 14 1227 all. n. II 15]
 
 823.114
 
-T
-T
-T
-T
-T
-T
-T
-T
-T
-T
+O COLSTA
 
-SECO
-
-Accesso
-
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-
+Allegato19
+(art. 5, 6 e 6b)
+Abbreviazioni:
 SC
-
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-
 URC
-
-Casi di propria competenza
-
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-
 LPML
-
-C
-C
-C
-C
-C
-C
-C
-
-C
-
-CD
-
-C
-C
-C
-C
-C
-
-C
-C
-C
-C
-
+DC
 AS
+AI
 
-Registro delle imprese e degli stabilimenti (RIS)
-Ufficio centrale di compensazione (UCC)
-Sistemi di pagamento delle casse di disoccupazione (SPAD)
-Totalità
-
-Nuovo testo giusta il n. I (art. 131) dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1179).
-
-Dati personali
-Cognome, nome e indirizzo
-Numero di telefono, numero di fax, indirizzo e-mail
-Data di nascita
-Stato civile
-Cittadinanza
-Numero AVS/numero d’assicurazione sociale
-Sesso
-Statuto e permesso di dimora
-Statuto e situazione professionali
-Qualifiche professionali, capacità ed esperienze
-
-C
-
-1
-2
-3
-T
-
-Scambio di dati
-con altri sistemi
-
-Segreteria di Stato dell’economia
 Servizi cantonali
 Uffici regionali di collocamento
-Servizi logistici per l’approntamento di provvedimenti inerenti
-al mercato del lavoro
-Casse di disoccupazione
+Servizi logistici per l’approntamento di provvedimenti inerenti al
+mercato del lavoro
+Direzione consolare del DFAE
 Assistenza sociale
+Assicurazione invalidità
 
-Persone in cerca d’impiego
+T
+C
 
-CD
-AS
+Totalità
+Casi di propria competenza
 
-SECO
+Accesso in base ai diritti di trattamento
 SC
+
+Accesso su richiesta mediante
+procedura di richiamo
+
 URC
+
 LPML
 
-Abbreviazioni:
+DC
 
-Mercato del lavoro e occasioni di lavoro
+AS
+
+AI
+
+T
+
+T
+
+T
+
+C
+
+C
+
+T
+
+T
+
+T
+
+C
+
+C
+
+T
+
+T
+
+T
+
+C
+
+C
+
+T
+
+T
+
+T
+
+C
+
+C
+
+Persone in cerca d’impiego
+Cognome, nome, indirizzo(i), numero di telefono, numero di fax, indirizzo eT
+mail, data di nascita, sesso, stato civile, cittadinanza, numero AVS/numero di
+assicurazione sociale, numero personale, statuto e permesso di dimora
+Data e luogo dell’iscrizione, fine delle assegnazioni, statuto e situazione profes- T
+sionali, riscossione delle prestazioni/assistenza cantonale ai disoccupati, autorità
+e persone competenti
+Qualifiche professionali, capacità ed esperienze, curriculum vitae, conoscenze T
+linguistiche
+Genere ed entità dell’attività desiderata (disponibilità), mobilità, licenza di
+T
+condurre, regione di lavoro, ultimo datore di lavoro e settore economico
+19
 
 7
 
-Dati dell’assicurazione
-Numero personale
-Data e luogo dell’iscrizione
-Data e motivo del ritiro
-Date dei colloqui di controllo e di consulenza
-Verbali dei colloqui di consulenza
-Genere ed entità dell’attività desiderata (disponibilità)
-Regione di lavoro
-Autorità e persone competenti
-Assegnazioni
-Nuovo Cantone di lavoro, settore economico e professione trovata
-Data di inizio del nuovo lavoro
-Informazioni sul motivo, l’inizio e la durata delle sanzioni
-Genere, durata, luogo di svolgimento e costi di un
-provvedimento inerente al mercato del lavoro
-Genere, durata e ammontare del guadagno intermedio;
-coordinate del datore di lavoro
-Diritto alle prestazioni dell’assicurazione (inizio, durata e
-ammontare delle prestazioni)
-Ricerche di lavoro
-Fine delle assegnazioni
-
-Conoscenze linguistiche
-Mobilità, licenza di condurre
-Ultimo datore di lavoro e settore economico
-Curriculum vitae
-
-O-COLSTA
-
-Accesso
-
-C
-C
-C
-
-T
-T
-T
-
-3
-
-C
-
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-
-C
-C
-C
-C
-
-SC
-
-T
-
-T
-T
-T
-T
-T
-T
-T
-T
-T
-T
-T
-T
-T
-
-T
-T
-T
-T
-
-SECO
-
-3
-
-3
-3
-
-3
-
-3
-3
-
-Scambio di dati
-con altri sistemi
-
-C
-C
-
-C
-
-C
-
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-
-C
-C
-C
-C
-
-URC
-
-C
-C
-
-C
-
-C
-
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-
-C
-C
-C
-C
-
-LPML
-
-C
-
-C
-
-C
-C
-
-C
-
-C
-
-C
-C
-C
-C
-
-CD
-
-C
-C
-
-C
-
-C
-C
-C
-C
-
-C
-C
-C
-
-C
-
-C
-C
-
-AS
+Nuovo testo giusta il n. II dell’O del 9 dic. 2016, in vigore dal 1° feb. 2017 (RU 2017 177).
 
 823.114
-
-Scambio di dati
-con altri sistemi
-
-8
-
-Dati dell’assicurazione
-Diritto alle prestazioni dell’assicurazione (inizio, durata e ammontare
-delle prestazioni)
-3
-Autorità e persone competenti, numero di persone interessate,
-settore d’esercizio
-3
-Numero di lavoratori interessati
-3
-Costo dei provvedimenti inerenti al mercato del lavoro
-3
-
-Dati personali
-Nome e indirizzo
-Numero di telefono, numero di fax, indirizzo e-mail
-Persone di contatto (funzione, posizione, lingua, indirizzo,
-numero di telefono, numero di fax, indirizzo e-mail)
-Gruppi di professioni impiegati
-Numero RIS
-1, 3
-Forma giuridica
-Genere di impresa (impresa principale, succursale, impresa accessoria)
-Dimensione dell’impresa
-Situazione economica
-
-Imprese
 
 Mercato del lavoro e occasioni di lavoro
 
-T
-T
-C
-C
+Accesso in base ai diritti di trattamento
 
-T
-T
-T
+Autorizzazione a trasmettere i dati
+Diritto alle prestazioni dell’assicurazione (inizio, durata e ammontare), termine
+quadro, gradi di occupazione, disoccupazione di lunga durata, CAD/Ufficio di
+pagamento e collaboratore responsabile, periodo di controllo
+Date dei colloqui di controllo e di consulenza (data, ora e luogo), verbali dei
+colloqui di consulenza
+Collocabilità, fabbisogno di qualificazione, dati SIPAD necessari per il reinserimento, obiettivi di reinserimento, azioni di reinserimento
+Consulenze tecniche assegnate
+Assegnazioni a offerte d’impiego, persona di contatto, risultato
+dell’assegnazione
+Risultati del matching
+Genere, durata e ammontare del guadagno intermedio, coordinate del datore di
+lavoro
+Genere, durata, luogo di svolgimento e costi di un provvedimento inerente al
+mercato del lavoro (denominazione del provvedimento, organizzatore, inizio e
+fine, obbligo di presenza, responsabile LPML, destinatari, presupposti minimi,
+luogo di svolgimento, persona responsabile), dati della persona in cerca
+d’impiego necessari per i PML, dati SIPAD necessari per i PML
+Esportazioni delle prestazioni
+Ricerche di lavoro (periodo di controllo, consulente), esenzione dall’obbligo di
+comprovare le ricerche di lavoro
+Motivo, inizio e durata delle sanzioni, collocabilità
+Data e motivo del ritiro, inizio del lavoro, nuovo datore di lavoro, nuovo
+Cantone di lavoro, settore e professione trovata
+8
 
-C
-T
-T
-T
-T
-T
-T
-
-T
-T
-T
-T
-T
-T
-T
-
-T
-
-C
-C
+Accesso su richiesta mediante
+procedura di richiamo
 
 SC
 
+URC
+
+LPML
+
+DC
+
+AS
+
+AI
+
 T
+C
+
+T
+C
+
+T
+C
+
+T
+C
+
+C
+–
+
+C
+–
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
 T
 
-SECO
-
-Accesso
-
+C
 T
+
+C
+T
+
+C
+T
+
+C
+C
+
 C
 C
 
 T
+C
+
+T
+C
+
+T
+C
+
+T
+C
+
+–
+–
 
 C
-T
-T
-T
-T
-T
-T
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
 
 C
 C
+
+C
+C
+
+CC
+
+–
+–
+
+CC
+
+C
+C
+
+C
+C
+
+C
+C
+
+C
+C
+
+C
+
+–
+C
+
+C
+C
+
+C
+
+823.114
+
+O COLSTA
+
+Accesso in base ai diritti di trattamento
+
+Accesso su richiesta mediante
+procedura di richiamo
+
+SC
 
 URC
 
-T
-C
-C
+LPML
+
+DC
+
+AS
+
+AI
 
 T
 
-C
-T
-T
-T
-T
-T
 T
 
-C
-C
-
-SLML
+T
 
 T
-C
+
 C
 
 T
 
 T
+
+T
+
+T
+
+T
+
+C
+
+T
+
+T
+
+T
+
+T
+
+T
+
+C
+
+T
+
 T
 T
+T
+
+T
+T
+T
+
+T
+T
+T
+
 T
 T
 T
 
 C
 C
+C
 
-CD
+T
+T
+T
+
+T
+
+T
+
+T
+
+T
+
+C
+
+T
+
+T
+T
+
+T
+T
+
+T
+T
+
+T
+–
+
+–
+–
+
+T
+–
+
+Imprese
+Nome, indirizzo, numero di telefono, numero di fax, indirizzo e-mail, sito
+Internet, settore, stato dell’impresa, numero di rimando
+Dati RIS (numero RIS, indirizzo, telefono, forma giuridica, dimensione
+dell’impresa, situazione economica, lingua di lavoro), dati del registro di
+commercio
+Persone di contatto (funzione, posizione, lingua, indirizzo, numero di telefono,
+numero di fax, indirizzo e-mail)
+Accordo di collaborazione, attività, raggiungibilità
+Categorie professionali impiegate
+Andamento degli affari (periodo di tempo, posti, posti occupati dall’URC,
+indennità per lavoro ridotto, indennità per intemperie, numero di persone in
+cerca d’impiego occupate, assegnazioni)
+Posti a concorso, assegnazioni, offerte d’impiego, ritiro delle offerte (motivo,
+data), descrizione dei posti, condizioni di lavoro (data di assunzione, durata,
+grado di occupazione, salario, luogo), attività, requisiti (qualifiche, esperienza,
+livello formativo, titolo di studio), conoscenze linguistiche richieste, persona di
+contatto, assegnazioni
+Risultati del matching
+Diritto alle prestazioni dell’assicurazione (inizio, durata e ammontare), autorità
+e persone competenti, settore d’esercizio, numero di lavoratori interessati
+
+9
+
+Mercato del lavoro e occasioni di lavoro
 
 823.114
+
+Comunicazione automatica dei dati ad altri sistemi
+Sistema di pagamento dell’assicurazione contro la disoccupa- Dati personali: cognome; nome; indirizzo(i); numero di telefono; numero di fax;
+indirizzo e-mail; data di nascita; sesso; stato civile; numero personale; cittadinanza;
+zione (SIPAD)
+numero AVS/numero di assicurazione sociale; statuto e permesso di dimora; data e
+luogo dell’iscrizione; statuto e situazione professionali; autorità e persone competenti; qualifiche professionali, capacità ed esperienze; genere ed entità dell’attività
+desiderata (disponibilità); diritto alle indennità giornaliere (inizio, durata e ammontare delle prestazioni); conoscenze linguistiche; date dei colloqui di controllo e di
+consulenza; genere, durata e ammontare del guadagno intermedio; coordinate del
+datore di lavoro; genere, durata, luogo di svolgimento e costi di un provvedimento
+inerente al mercato del lavoro; motivo, inizio e durata delle sanzioni; data e motivo
+del ritiro
+Dati dell’impresa: nome; indirizzo; sito Internet; persone di contatto (funzione,
+posizione, lingua, indirizzo, numero di telefono, numero di fax, indirizzo e-mail);
+numero RIS; diritto alle prestazioni dell’assicurazione (inizio, durata e ammontare);
+autorità e persone competenti; numero di lavoratori interessati; settore d’esercizio
+Registro delle imprese e degli stabilimenti (RIS)
+
+Dati dell’impresa: numero RIS, forma giuridica, dimensione dell’impresa, situazione economica
+
+Ufficio centrale di compensazione (UCC)
+
+Dati personali: cognome, nome, indirizzo(i), data di nascita, sesso, stato civile,
+cittadinanza, numero AVS/numero di assicurazione sociale
+
+10
