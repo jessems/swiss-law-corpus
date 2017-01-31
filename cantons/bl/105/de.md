@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "105"
 title: "Gesetz über die Haftung des Kantons und der Gemeinden"
 lang: "de"
-version: "2014-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/105/versions/1612/show_as_json"
+version: "2017-02-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/105/versions/3010/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3679"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesetz<br>über die Haftung des Kantons und der Gemeinden
 
 (Haftungsgesetz)
 
-Vom 24.04.2008 (Stand 01.01.2014)
+Vom 24.04.2008 (Stand 01.02.2017)
 
 Der Landrat des Kantons Basel-Landschaft,
 
-gestützt auf § 13, § 60 und § 63 Absatz 1 der Kantonsverfassung[^1],
+gestützt auf § 13, § 60 und § 63 Abs. 1 der Kantonsverfassung[^1],
 
 beschliesst:[^2]
 
@@ -29,7 +29,7 @@ beschliesst:[^2]
 
 <sup>1</sup> Als Staat im Sinne dieses Gesetzes gelten der Kanton, die Gemeinden und die weiteren Körperschaften und Organe gemäss dem Gemeindegesetz sowie die juristischen Personen des kantonalen öffentlichen Rechts mit Ausnahme der Basellandschaftlichen Kantonalbank, der Basellandschaftlichen Pensionskasse und der Landeskirchen.
 
-<sup>2</sup> Als Mitarbeitende im Sinne dieses Gesetzes gelten, wer
+<sup>2</sup> Als Mitarbeitende im Sinne dieses Gesetzes gelten, wer:
 
 - a. in einem Arbeitsverhältnis zum Staat steht;
 - b. nebenamtliche Richterin oder nebenamtlicher Richter ist;
@@ -64,7 +64,7 @@ beschliesst:[^2]
 
 ###### § 5 Herabsetzungsgründe und Haftungsausschluss
 
-<sup>1</sup> Die Haftung des Staates entfällt insbesondere, wenn
+<sup>1</sup> Die Haftung des Staates entfällt insbesondere, wenn:
 
 - a. der Schaden aufgrund höherer Gewalt, durch das Verhalten einer dritten oder der geschädigten Person eingetreten ist;
 - b. die geschädigte Person es unterlässt, Rechtsmittel zu ergreifen, die ihr zur Verfügung standen, um sich dem schädigenden Verhalten zu widersetzen.
@@ -75,7 +75,7 @@ beschliesst:[^2]
 
 ###### § 6 Haftung für rechtmässiges Verhalten des Staates
 
-<sup>1</sup> Der Staat haftet auch für den Schaden, den seine Mitarbeitenden rechtmässig verursacht haben, wenn einzelne unverhältnismässig schwer betroffen sind und ihnen daher nicht zugemutet werden kann, den Schaden selbst zu tragen (§ 13 Absatz 2 KV).
+<sup>1</sup> Der Staat haftet auch für den Schaden, den seine Mitarbeitenden rechtmässig verursacht haben, wenn einzelne unverhältnismässig schwer betroffen sind und ihnen daher nicht zugemutet werden kann, den Schaden selbst zu tragen (§ 13 Abs. 2 KV[^4]).
 
 <sup>2</sup> Die Haftung des Staates für rechtmässiges Verhalten entfällt insbesondere, wenn:
 
@@ -88,12 +88,14 @@ beschliesst:[^2]
 
 <sup>1</sup> Forderungen geschädigter Personen werden aufgrund verwaltungsgerichtlicher Klage vom Kantonsgericht, Abteilung Verfassungs- und Verwaltungsrecht, beurteilt.
 
-<sup>2</sup> Für Forderungen von Mitarbeitenden gegen den Staat aus dem Arbeitsverhältnis ist das Verfahren gemäss Personalgesetz[^4] anwendbar.
+<sup>1<sup>bis</sup></sup> Forderungen geschädigter Personen, die zu einer Beschwerde in Zivilsachen an das Bundesgericht gemäss Art. 72 Abs. 2 des Bundesgesetzes über das Bundesgericht vom 17. Juni 2005[^5] führen könnten, werden durch die zuständige Stelle gemäss Abs. 3 mittels Verfügung entschieden. Die Verfügung ist mit Verwaltungsgerichtsbeschwerde an das Kantonsgericht anfechtbar. \*
+
+<sup>2</sup> Für Forderungen von Mitarbeitenden gegen den Staat aus dem Arbeitsverhältnis ist das Verfahren gemäss Personalgesetz[^6] anwendbar.
 
 <sup>3</sup> Forderungen gegen den Staat können für Einigungsverhandlungen bei der zuständigen Instanz angemeldet werden. Zuständig ist: \*
 
 - a. die sachlich zuständige Direktion für die Kantonsverwaltung;
-- b. die jeweilige Spitaldirektion für die Belange ihres Spitalbetriebs;
+- b. \* …
 - c. \* die Geschäftsleitung des Kantonsgerichts für die Gerichte;
 - d. der Ombudsman für die Ombudsstelle;
 - e. die jeweilige Gemeindeverwaltung für kommunale Angelegenheiten;
@@ -161,14 +163,14 @@ beschliesst:[^2]
 
 <sup>1</sup> Zum Entscheid über Eigenschaden- und Rückgriffsforderungen sowie Schadloshaltung ist die Anstellungs- oder Wahlbehörde oder aber die juristische Person des öffentlichen Rechts, die die oder den Mitarbeitenden angestellt hat, zuständig.
 
-<sup>2</sup> Abweichend von Absatz 1 ist zuständig:
+<sup>2</sup> Abweichend von Abs. 1 ist zuständig:
 
-- a. der Landrat bei Forderungen gegen Mitglieder des Regierungsrates oder gegen den Ombudsman;
+- a. der Landrat bei Forderungen gegen Mitglieder des Regierungsrats oder gegen den Ombudsman;
 - b. die Geschäftsleitung des Kantonsgerichts bei Forderungen gegen Mitglieder der Gerichte der unteren Instanzen
 - c. der Gemeinderat bei Forderungen gegen Mitarbeitende der Gemeinden und Mitglieder von Behörden der Gemeinden;
-- d. der Regierungsrat bei Forderungen gegen Mitglieder des Gemeinderates.
+- d. der Regierungsrat bei Forderungen gegen Mitglieder des Gemeinderats.
 
-<sup>3</sup> Entscheide des Landrates und des Regierungsrates können mit Beschwerde an das Kantonsgericht, Abteilung Verfassungs- und Verwaltungsrecht, weitergezogen werden.
+<sup>3</sup> Entscheide des Landrats und des Regierungsrats können mit Beschwerde an das Kantonsgericht, Abteilung Verfassungs- und Verwaltungsrecht, weitergezogen werden.
 
 ###### § 20 Prüfungsbefugnis bei Rückgriffsforderungen
 
@@ -182,37 +184,37 @@ beschliesst:[^2]
 
 ###### § 22 Änderung des Personalgesetzes
 
-<sup>1</sup> Das Gesetz vom 25. September 1997[^5] über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ...[^6]
+<sup>1</sup> Das Gesetz vom 25. September 1997[^7] über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ...[^8]
 
 ###### § 23 Änderung des Gemeindegesetzes
 
-<sup>1</sup> Das Gesetz vom 28. Mai 1970[^7] über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...[^8]
+<sup>1</sup> Das Gesetz vom 28. Mai 1970[^9] über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...[^10]
 
 ###### § 24 Änderung der Verwaltungsprozessordnung
 
-<sup>1</sup> Das Gesetz vom 16. Dezember 1993[^9] über die Verfassungs- und Verwaltungsprozessordnung (Verwaltungsprozessordnung) wird wie folgt geändert: ...[^10]
+<sup>1</sup> Das Gesetz vom 16. Dezember 1993[^11] über die Verfassungs- und Verwaltungsprozessordnung (Verwaltungsprozessordnung) wird wie folgt geändert: ...[^12]
 
 ###### § 25 Änderung des EG ZGB
 
-<sup>1</sup> Das Gesetz vom 16. November 2006 [^11] über die Einführung des Zivilgesetzbuches (EG ZGB) wird wie folgt geändert: ...[^12]
+<sup>1</sup> Das Gesetz vom 16. November 2006 [^13] über die Einführung des Zivilgesetzbuches (EG ZGB) wird wie folgt geändert: ...[^14]
 
 ###### § 26 Änderung des Polizeigesetzes
 
-<sup>1</sup> Das Polizeigesetz (PolG) vom 28. November 1996[^13] wird wie folgt geändert: ...[^14]
+<sup>1</sup> Das Polizeigesetz (PolG) vom 28. November 1996[^15] wird wie folgt geändert: ...[^16]
 
 ###### § 27 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz vom 25. November 1851[^15] für die Verantwortlichkeit der Behörden und Beamten wird aufgehoben.
+<sup>1</sup> Das Gesetz vom 25. November 1851[^17] für die Verantwortlichkeit der Behörden und Beamten wird aufgehoben.
 
 ###### § 28 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes[^16].
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes.[^18]
 
 GS 36.0732
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/2118)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/9911)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -222,6 +224,9 @@ GS 36.0732
 | 12.03.2009 | 01.01.2011 | § 7 Abs. 3 | geändert | GS 37.94 |
 | 12.03.2009 | 01.01.2011 | § 7 Abs. 3, Bst. c. | geändert | GS 37.94 |
 | 07.02.2013 | 01.01.2014 | § 1 Abs. 2, Bst. c<sup>bis</sup>. | geändert | GS 38.246 |
+| 22.09.2016 | 01.02.2017 | § 7 Abs. 1<sup>bis</sup> | eingefügt | GS 2016.075 |
+| 22.09.2016 | 01.02.2017 | § 7 Abs. 3, Bst. b. | aufgehoben | GS 2016.075 |
+| 22.09.2016 | 01.02.2017 | Anhang 1 | Name und Inhalt geändert | GS 2016.075 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -229,22 +234,27 @@ GS 36.0732
 |---|---|---|---|---|
 | Erlass | 24.04.2008 | 01.09.2008 | Erstfassung | GS 36.0732 |
 | § 1 Abs. 2, Bst. c<sup>bis</sup>. | 07.02.2013 | 01.01.2014 | geändert | GS 38.246 |
+| § 7 Abs. 1<sup>bis</sup> | 22.09.2016 | 01.02.2017 | eingefügt | GS 2016.075 |
 | § 7 Abs. 3 | 12.03.2009 | 01.01.2011 | geändert | GS 37.94 |
+| § 7 Abs. 3, Bst. b. | 22.09.2016 | 01.02.2017 | aufgehoben | GS 2016.075 |
 | § 7 Abs. 3, Bst. c. | 12.03.2009 | 01.01.2011 | geändert | GS 37.94 |
+| Anhang 1 | 22.09.2016 | 01.02.2017 | Name und Inhalt geändert | GS 2016.075 |
 
-[^1]: GS 29.276, SGS 100
+[^1]: SGS 100
 [^2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 26. Juni 2008.
 [^3]: SR 220
-[^4]: SGS 150
-[^5]: GS 32.1008, SGS 150
-[^6]: GS 36.737
-[^7]: GS 24.293, SGS 180
+[^4]: SGS 100
+[^5]: SR 173.110
+[^6]: SGS 150
+[^7]: GS 32.1008, SGS 150
 [^8]: GS 36.737
-[^9]: GS 31.847, SGS 271
-[^10]: GS 36.738
-[^11]: GS 36.153, SGS 211
+[^9]: GS 24.293, SGS 180
+[^10]: GS 36.737
+[^11]: GS 31.847, SGS 271
 [^12]: GS 36.738
-[^13]: GS 32.778, SGS 700
+[^13]: GS 36.153, SGS 211
 [^14]: GS 36.738
-[^15]: GS 5.194, SGS 105
-[^16]: Vom Regierungsrat am 19. August 2008 auf den 1. September 2008 in Kraft gesetzt.
+[^15]: GS 32.778, SGS 700
+[^16]: GS 36.738
+[^17]: GS 5.194, SGS 105
+[^18]: Vom Regierungsrat am 19. August 2008 auf den 1. September 2008 in Kraft gesetzt.
