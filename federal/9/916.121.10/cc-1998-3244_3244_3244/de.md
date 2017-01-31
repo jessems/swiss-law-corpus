@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Verordnung vom 7. Dezember 1998 über die Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen (VEAGOG)"
 short: "VEAGOG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20170101-de-pdf-a.pdf"
+version: "2017-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20170201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20170201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Obst und Gartenbauerzeugnissen
 916.121.10
 
 (VEAGOG)
-vom 7. Dezember 1998 (Stand am 1. Januar 2017)
+vom 7. Dezember 1998 (Stand am 1. Februar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10, 21 Absätze 2 und 4, 177, 180 Absatz 3, 181 Absatz 3
@@ -584,9 +584,7 @@ Anhang 152
 (Art. 1 und 9)
 
 Gemüse und Obst
-Die Vermarktungsnormen der Europäischen Union für die unten aufgeführten Waren sind in der Durchführungsverordnung (EU) Nr. 543/2011 der Kommission vom
-7. Juni 201153 mit Durchführungsbestimmungen zur Verordnung (EG)
-Nr. 1234/2007 des Rates für die Sektoren Obst und Gemüse und Verarbeitungserzeugnisse aus Obst und Gemüse festgelegt.
+Die Vermarktungsnormen der Europäischen Union für die unten aufgeführten Waren sind in der Durchführungsverordnung (EU) Nr. 543/201153 festgelegt.
 Tarifnummer
 
 Warenbezeichnung
@@ -641,29 +639,30 @@ Position 0802.1100, Mandeln ohne Schale der Position
 0802.1200, Haselnüsse ohne Schale der Position 0802.22,
 Walnüsse ohne Schale der Position 0802.32, Pistazien der
 Positionen 0802.51 und 0802.52, Macadamia-Nüsse der
+Positionen 0802.61 und 0802.62, Kolanüsse (Cola spp.) der
+Position 0802.7000, Arekanüsse der Position 0802.8000 sowie
+andere Schalenfrüchte der Position 0802.90
 
 52
-
 53
 
 10
 
-Ursprünglich: Anhang 2. Fassung gemäss Ziff. I der V vom 5. Okt. 2011 (AS 2011 5695).
-Bereinigt gemäss Anhang 7 Ziff. 7 der Agrareinfuhrverordnung vom 26. Okt. 2011, in
-Kraft seit 1. Jan. 2012 (AS 2011 5325).
-ABl. L 157 vom 15.6.2011, S. 1.
+Ursprünglich: Anhang 2. Fassung gemäss Ziff. I der V des BLW vom 20. Dez. 2016, in
+Kraft seit 1. Febr. 2017 (AS 2017 103).
+Durchführungsverordnung (EU) Nr. 543/2011 der Kommission vom 7. Juni 2011 mit
+Durchführungsbestimmungen zur Verordnung (EG) Nr. 1234/2007 des Rates für die
+Sektoren Obst und Gemüse und Verarbeitungserzeugnisse aus Obst und Gemüse,
+Fassung gemäss ABl. L 157 vom 15.6.2011, S. 1.
 
 Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen. V
 
-Tarifnummer
-
 916.121.10
+
+Tarifnummer
 
 Warenbezeichnung
 
-Positionen 0802.61 und 0802.62, Kolanüsse (Cola spp.) der
-Position 0802.7000, Arekanüsse der Position 0802.8000 sowie
-andere Schalenfrüchte der Position 0802.90
 ex 0803.1000
 
 Mehlbananen, frisch
@@ -683,6 +682,10 @@ Avocadofrüchte
 0804.5000
 
 Guaven, Mangofrüchte und Mangostanfrüchte
+
+0805
+
+Zitrusfrüchte, frisch
 
 0806.1011–
 0806.1012
