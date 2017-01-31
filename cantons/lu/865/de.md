@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "865"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/58364/de"
+version: "2017-02-01"
+source: "https://www.lexfind.ch/tolv/58366/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11035"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 865
 Einführungsgesetz
 zum Bundesgesetz über die Krankenversicherung
-vom 23. März 1998 (Stand 1. Juni 2013)
+vom 23. März 1998 (Stand 1. Februar 2017)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 27. Mai 1997 1, *
@@ -35,9 +35,9 @@ Für die Kontrolle der obligatorischen Krankenpflegeversicherung im Sinn von Art
 
 Für die Finanzierung der stationären Leistungen der Spitäler und Geburtshäuser gilt
 das Spitalgesetz vom 11. September 20064. *
+Für die Finanzierung der Pflegeleistungen im Sinn von Artikel 25a KVG 5 gilt das
+Betreuungs- und Pflegegesetz vom 13. September 20106. *
 4
-
-Für die Finanzierung der Pflegeleistungen im Sinn von Artikel 25a KVG gilt das Pflegefinanzierungsgesetz vom 13. September 20105. *
 
 1
 2
@@ -45,6 +45,7 @@ Für die Finanzierung der Pflegeleistungen im Sinn von Artikel 25a KVG gilt das 
 3
 4
 5
+6
 
 *
 
@@ -53,7 +54,8 @@ SR 832.10, Bundesgesetz über die Krankenversicherung vom 18. März 1994. Auf di
 im Folgenden nicht mehr hingewiesen.
 SRL Nr. 866
 SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SRL Nr. 867 (G 2010 276)
+SR 832.10
+SRL Nr. 867
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 
 K 1998 799 | G 1998 125
@@ -65,13 +67,14 @@ Nr. 865
 5
 
 Die Voraussetzungen für die Gleichstellung der Ärzte und Ärztinnen mit einer kantonalen Bewilligung zur Führung einer Apotheke mit den zugelassenen Apothekern und
-Apothekerinnen (Art. 37 Abs. 3 KVG) sind im Gesetz über das Gesundheitswesen (Gesundheitsgesetz) vom 29. Juni 19816 geregelt.
+Apothekerinnen (Art. 37 Abs. 3 KVG) sind im Gesundheitsgesetz vom 13. September
+20057 geregelt. *
 
 2 Vollzug der obligatorischen
 Krankenpflegeversicherung
 § 2
 
-Aufgaben des Kantonsrates7
+Aufgaben des Kantonsrates8
 Der Kantonsrat ist zuständig für
 a. * die Kenntnisnahme von der Planung für eine bedarfsgerechte Spitalversorgung
 (Art. 39 Abs. 1d und 3 KVG) im Rahmen des Planungsberichtes nach § 3 Absatz
@@ -110,8 +113,8 @@ g.
 die Verlängerung eines bestehenden Tarifvertrages zwischen Leistungserbringern
 oder deren Verbänden und Versicherern oder deren Verbänden (Art. 47 Abs. 3
 KVG),
-6
 7
+8
 
 SRL Nr. 800
 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die
@@ -181,7 +184,7 @@ Die Stelle gemäss § 5 Absatz 1 führt eine elektronische Liste, in die obligat
 nachkommen. Nicht in der Liste aufgeführt werden dürfen
 a.
 Personen, die Ergänzungsleistungen zur AHV/IV, wirtschaftliche Sozialhilfe gemäss den §§ 28 Absatz 1 oder 61 Absatz 1 oder Mutterschaftsbeihilfe gemäss den
-§§ 54 ff. des Sozialhilfegesetzes vom 24. Oktober 19898 beziehen,
+§§ 54 ff. des Sozialhilfegesetzes vom 24. Oktober 19899 beziehen,
 b.
 Kinder bis zum vollendeten 18. Lebensjahr.
 2
@@ -223,13 +226,13 @@ Verordnung. Er kann das Einsichtsrecht nach Absatz 5 einschränken und die Einsi
 die Liste für kostenpflichtig erklären.
 8
 
-Im Übrigen gelten die §§ 15 und 17–20 des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 19909.
+Im Übrigen gelten die §§ 15 und 17–20 des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 199010.
 9
 
 Für die Kosten, die aus der Führung der Liste entstehen, gilt sinngemäss der Kostenteiler gemäss § 5 Absatz 4.
 
-8
 9
+10
 
 SRL Nr. 892
 SRL Nr. 38
@@ -243,16 +246,16 @@ Nr. 865
 
 Kantonales Versicherungsgericht
 
-Das Kantonsgericht10 beurteilt als kantonales Versicherungsgericht Streitigkeiten der
+Das Kantonsgericht11 beurteilt als kantonales Versicherungsgericht Streitigkeiten der
 Versicherer unter sich (Art. 87 KVG) oder mit Versicherten oder mit Dritten (Art. 58
-Abs. 1 ATSG11), welche die obligatorische Krankenpflegeversicherung und die freiwillige Taggeldversicherung betreffen. Es beurteilt ferner Entscheide der zuständigen kantonalen Behörde betreffend die Abgeltung der stationären Leistungen von Spitälern und
+Abs. 1 ATSG12), welche die obligatorische Krankenpflegeversicherung und die freiwillige Taggeldversicherung betreffen. Es beurteilt ferner Entscheide der zuständigen kantonalen Behörde betreffend die Abgeltung der stationären Leistungen von Spitälern und
 Geburtshäusern durch den Kanton und betreffend die Bewilligung zur Inanspruchnahme
 eines nicht auf der kantonalen Spitalliste aufgeführten Spitals aus medizinischen Gründen (Art. 41 Abs. 3 KVG) gemäss § 6c des Spitalgesetzes vom 11. September 2006.
 1
 
 2
 
-Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 197212, wobei die Anforderungen von Artikel 61 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000
+Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 197213, wobei die Anforderungen von Artikel 61 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000
 (ATSG) gewährleistet sein müssen.
 
 § 7
@@ -277,10 +280,10 @@ betreffenden Partei ausgewählt.
 Das Kantonsgericht regelt das Verfahren im Rahmen von Artikel 89 Absätze 5 und 6
 KVG durch Verordnung.
 
-10
-
 11
+
 12
+13
 
 Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
 2013 (G 2012 189), wurden in den §§ 6 und 7 die Bezeichnungen «Verwaltungsgericht», «kantonales
@@ -296,7 +299,8 @@ Nr. 865
 
 Zivilgerichte
 Die Bezirksgerichte beurteilen Streitigkeiten zwischen Versicherern und Versicherten
-aus Zusatzversicherungen zur sozialen Krankenversicherung im Sinn von Artikel 12 Absatz 2 KVG.
+aus Zusatzversicherungen zur sozialen Krankenversicherung im Sinn von Artikel 2 Absatz 2 des Bundesgesetzes betreffend die Aufsicht über die soziale Krankenversicherung
+vom 26. September 201414. *
 1
 
 4 Schlussbestimmungen
@@ -305,34 +309,36 @@ aus Zusatzversicherungen zur sozialen Krankenversicherung im Sinn von Artikel 12
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a.
-Gesetz über die Einführung des Bundesgesetzes über die Kranken- und Unfallversicherung vom 2. Juli 196813,
+Gesetz über die Einführung des Bundesgesetzes über die Kranken- und Unfallversicherung vom 2. Juli 196815,
 b.
 Gesetz über die obligatorische Krankenversicherung ausländischer Arbeitnehmer
-vom 14. Mai 195714,
+vom 14. Mai 195716,
 c.
 Gesetz über die Versicherung der Betriebsunfälle und die Unfallverhütung in der
-Landwirtschaft vom 4. Oktober 195515.
+Landwirtschaft vom 4. Oktober 195517.
 1
 
 § 9a *
 
 Übergangsbestimmung der Änderung vom 7. November 2011
 Die Übernahme von ausstehenden Prämien und Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung sowie von Verzugszinsen und Betreibungskosten,
-welche bis zum Inkrafttreten der Änderung des Bundesgesetzes über die Krankenversicherung vom 19. März 201016 fällig geworden sind, richtet sich nach bisherigem Recht.
+welche bis zum Inkrafttreten der Änderung des Bundesgesetzes über die Krankenversicherung vom 19. März 201018 fällig geworden sind, richtet sich nach bisherigem Recht.
 1
 
 § 10
 
 Inkrafttreten
-Das Gesetz tritt am 1. August 1998 in Kraft. Es unterliegt dem fakultativen Referendum17.
+Das Gesetz tritt am 1. August 1998 in Kraft. Es unterliegt dem fakultativen Referendum19.
 1
 
-13
 14
 15
 16
 17
+18
+19
 
+SR 832.12
 G XVII 351 (SRL Nr. 865)
 G XV 218 (SRL Nr. 867)
 G XV 99 (SRL Nr. 868)
@@ -349,6 +355,8 @@ Erlass
 Ingress
 § 1 Abs. 3
 § 1 Abs. 4
+§ 1 Abs. 4
+§ 1 Abs. 5
 § 2 Abs. 1, a.
 § 3 Abs. 2, i.
 § 3 Abs. 2, j.
@@ -360,6 +368,7 @@ Ingress
 § 5a
 §6
 §8
+§ 8 Abs. 1
 § 9a
 
 Beschlussdatum
@@ -367,6 +376,8 @@ Beschlussdatum
 28.04.2008
 12.09.2011
 13.09.2010
+07.11.2016
+07.11.2016
 12.09.2011
 12.09.2011
 12.09.2011
@@ -378,6 +389,7 @@ Beschlussdatum
 07.11.2011
 12.09.2011
 10.05.2010
+07.11.2016
 07.11.2011
 
 Inkrafttreten
@@ -385,6 +397,8 @@ Inkrafttreten
 01.08.2008
 01.01.2012
 01.01.2011
+01.02.2017
+01.02.2017
 01.01.2012
 01.01.2012
 01.01.2012
@@ -396,6 +410,7 @@ Inkrafttreten
 01.10.2012
 01.01.2012
 01.01.2011
+01.02.2017
 01.10.2012
 
 Änderung
@@ -403,6 +418,8 @@ Erstfassung
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -414,6 +431,7 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
 
 Fundstelle G
@@ -421,6 +439,8 @@ K 1998 799 | G 1998 125
 G 2008 256
 G 2011 290
 G 2010 276
+G 2017-008
+G 2017-008
 G 2011 290
 G 2011 290
 G 2011 290
@@ -432,6 +452,7 @@ G 2012 85
 G 2012 85
 G 2011 290
 G 2010 129
+G 2017-008
 G 2012 85
 
 8
@@ -456,6 +477,9 @@ Beschlussdatum
 07.11.2011
 07.11.2011
 07.11.2011
+07.11.2016
+07.11.2016
+07.11.2016
 
 Inkrafttreten
 01.08.1998
@@ -474,6 +498,9 @@ Inkrafttreten
 01.10.2012
 01.10.2012
 01.10.2012
+01.02.2017
+01.02.2017
+01.02.2017
 
 Element
 Erlass
@@ -492,6 +519,9 @@ Ingress
 §5
 § 5a
 § 9a
+§ 1 Abs. 4
+§ 1 Abs. 5
+§ 8 Abs. 1
 
 Änderung
 Erstfassung
@@ -510,6 +540,9 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 
 Fundstelle G
 K 1998 799 | G 1998 125
@@ -528,3 +561,6 @@ G 2012 85
 G 2012 85
 G 2012 85
 G 2012 85
+G 2017-008
+G 2017-008
+G 2017-008
