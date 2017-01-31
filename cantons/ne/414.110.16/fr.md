@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.16"
 title: "Règlement de la filière de culture générale et maturité spécialisée"
 lang: "fr"
-version: "2016-08-15"
-source: "https://www.lexfind.ch/tolv/53974/fr"
+version: "2017-02-01"
+source: "https://www.lexfind.ch/tolv/53975/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10149"
 format: "pdf"
 ---
@@ -17,8 +17,9 @@ mai
 Règlement
 de la filière de culture générale et maturité spécialisée
 
-Etat en
-août 2016
+Etat au
+er
+1 février 2017
 
 La cheffe du Département de l'éducation et de la famille,
 vu le règlement de la Conférence suisse des Directeurs cantonaux de
@@ -421,15 +422,19 @@ Conditions
 d'admission pour
 l'option pédagogie
 
-Art. 26 En sus des conditions de promotion, les personnes en formation
+Art. 261) 1En sus des conditions de promotion, les personnes en formation
 doivent satisfaire aux conditions cumulatives suivantes en fin de 1ère année du
 certificat de culture générale :
 a) une moyenne de français égale ou supérieure à 4.5 ;
 b) une seule insuffisance dans les disciplines de mathématiques ou
 d'allemand, pas inférieure à 3.5 ;
 c) un minimum de 8 points en additionnant les moyennes des deux disciplines
-"biologie, chimie, physique" et "histoire-géographie-civisme (HGC)".
+"biologie, chimie, physique" et "histoire, géographie, civisme (HGC)".
+2
 
+Les admissions sont limitées à la capacité d’accueil d’une classe. Une
+éventuelle régulation s’effectue selon des critères de sélection précisés dans
+une directive interne.
 Conditions
 d'admission pour
 l'option santé
@@ -453,26 +458,25 @@ a) validation du dossier stage.
 Décision de
 promotion
 
-Promotion
-conditionnelle
+Art. 29 La direction, sur préavis du conseil de classe, décide de :
+– la promotion ;
+– la promotion conditionnelle dans le semestre suivant ;
+– la non-promotion impliquant une répétition de l'année ;
+1)
 
 6
 
-Art. 29 La direction, sur préavis du conseil de classe, décide de :
-–
-–
-–
-–
+er
 
-la promotion ;
-la promotion conditionnelle dans le semestre suivant ;
-la non-promotion impliquant une répétition de l'année ;
-la non-promotion impliquant une exclusion de la formation.
+Teneur selon A du 15 février 2017 (FO 2017 N° 9) avec effet rétroactif au 1 février 2017
+
+414.110.16
+– la non-promotion impliquant une exclusion de la formation.
+Promotion
+conditionnelle
 
 Art. 30 1L'élève mis au bénéfice d'une promotion conditionnelle doit, au terme
 du premier semestre de l'année scolaire suivante, remplir les conditions de
-
-414.110.16
 promotion. Dans le cas contraire, l'élève doit reprendre sa formation au degré
 inférieur.
 2
@@ -541,17 +545,24 @@ bureautique, informatique, communication ;
 domaine "histoire, géographie, civisme / économie, droit et société" ;
 mathématiques ;
 travail personnel.
-
-b) en sus pour l'option pédagogie :
-– domaine "psychologie / philosophie, éthique / pédagogie" ;
-– biologie ;
-– chimie ;
 7
 
 414.110.16
-– physique ;
-– domaine "dessin, arts visuels / éducation musicale" ;
-– domaine "expression / éducation physique et sportive".
+b) en sus pour l'option pédagogie :
+–
+–
+–
+–
+–
+–
+
+domaine "psychologie / philosophie, éthique / pédagogie" ;
+biologie ;
+chimie ;
+physique ;
+domaine "dessin, arts visuels / éducation musicale" ;
+domaine "expression / éducation physique et sportive".
+
 c) en sus pour l'option santé :
 –
 –
@@ -641,16 +652,16 @@ Seuls les résultats de la dernière année enseignée sont pris en compte.
 
 Dans les domaines, la pondération des notes de disciplines est faite au
 prorata du nombre d'heures enseignées.
-4
-
-Restent réservées les conditions particulières relatives aux dispenses
-d'examen.
 
 8
 
 414.110.16
+4
+
+Restent réservées les conditions particulières relatives aux dispenses
+d'examen.
 Examens du
-Art. 36
+Art. 362)
 certificat de culture final :
 générale
 
@@ -660,10 +671,72 @@ Les disciplines ou domaines suivants sont soumis à un examen
 
 Disciplines ou domaines
 
+écrit
+
+oral
+
 Toutes options
+
+- français
+- 2e langue nationale
+- anglais
+
+x
+x
+x
+
+x
+x
+x
 
 Option
 pédagogie
+
+- mathématiques
+- psychologie
+- "philosophie,
+éthique"
+ou
+"histoire,
+géographie,
+civisme"
+- mathématiques
+- biologie
+- chimie
+ou
+physique
+- psychologie
+ou
+"histoire,
+géographie,
+civisme"
+- mathématiques
+- psychologie
+- "philosophie,
+éthique"
+ou
+"histoire,
+géographie,
+civisme"
+- créativité
+- mathématiques
+- psychologie
+- "philosophie,
+éthique"
+ou
+"histoire,
+géographie,
+civisme"
+- dessin
+- mathématiques
+- psychologie
+- "philosophie,
+éthique"
+
+x
+
+x
+x
 
 Option santé
 
@@ -676,11 +749,48 @@ visuels
 Option
 musique
 
+2)
+
+Genre d'examens
+pratique
+
+x
+
+x
+x
+x
+x
+
+x
+x
+
+x
+
+x
+x
+x
+
+x
+
+x
+x
+x
+
+er
+
+Teneur selon A du 15 février 2017 (FO 2017 N° 9) avec effet rétroactif au 1 février 2017
+
+9
+
+414.110.16
+
 Option sport
 
-- français
-- 2e langue nationale
-- anglais
+ou
+"histoire,
+géographie,
+civisme"
+- instrument principal
 - mathématiques
 - psychologie
 - "philosophie,
@@ -689,94 +799,13 @@ ou
 "histoire,
 géographie,
 civisme"
-- biologie
-- chimie
-ou
-physique
-- psychologie
-ou
-"histoire,
-géographie,
-civisme"
-- psychologie
-- "philosophie,
-éthique"
-ou
-"histoire,
-géographie,
-civisme"
-- créativité
-- psychologie
-- "philosophie,
-éthique"
-ou
-"histoire,
-géographie,
-civisme"
-- dessin
-- psychologie
-- "philosophie,
-éthique"
-ou
-"histoire,
-géographie,
-civisme"
-- instrument principal
-- psychologie
-- "philosophie,
-éthique"
-
-Genre d'examens
-écrit
-
-oral
-
-x
-x
-x
-x
-
-x
-x
-x
-
-pratique
-
-x
-
-x
-
-x
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-
-x
-x
-
-x
-
-x
-x
-
-9
-
-414.110.16
-ou
-"histoire,
-géographie,
-civisme"
 - disciplines sportives
 
+x
+
+x
+x
+x
 x
 
 x
@@ -832,18 +861,18 @@ alinéa 4.
 Conditions de
 réussite
 
+10
+
 Art. 39 Pour obtenir le certificat de culture générale les candidats doivent
 satisfaire aux conditions cumulatives suivantes :
+
+414.110.16
 a) une moyenne générale égale ou supérieure à 4.0 ;
 b) pas plus de trois moyennes de disciplines ou domaines insuffisantes après
 les combinaisons prévues à l’article 22 alinéa 3 ;
 c) la somme des écarts entre les notes insuffisantes après les combinaisons et
 la note 4.0 inférieure ou égale à 2.0 ;
 d) un dossier stage validé.
-
-10
-
-414.110.16
 Mention
 
 Art. 40 La mention "Très bien" est décernée aux candidats obtenant le
@@ -904,7 +933,9 @@ critères définis dans une directive séparée.
 2
 
 La maturité spécialisée santé comprend :
+11
 
+414.110.16
 a) le certificat de culture générale ;
 b) des cours théoriques et pratiques validés selon les critères définis par une
 directive séparée ;
@@ -912,9 +943,6 @@ c) des stages pratiques validés selon les critères définis par une directive
 séparée ;
 d) un travail de maturité en lien avec le domaine santé, selon les critères
 définis dans une directive séparée.
-11
-
-414.110.16
 3
 
 La maturité spécialisée travail social comprend :
@@ -960,28 +988,36 @@ a) les stages pratiques ont été réussis et validés ;
 b) le travail de maturité a obtenu au moins la mention « suffisant ».
 Échec
 
-Art. 46 1En cas d’échec en maturité spécialisée option pédagogie, il n'est
-possible de se représenter qu'une seule fois à l'examen. Tous les examens
-des disciplines insuffisantes doivent être répétés, en ayant suivi ou non les
-cours au préalable. En cas de répétition de l'examen, seule la nouvelle note
-compte.
+Art. 463) 1Tout retrait pendant la formation est considéré comme un échec de
+l’année en cours.
 2
+
+En cas d’échec en maturité spécialisée option pédagogie, il n'est possible de
+se représenter qu'une seule fois à l'examen. Tous les examens des disciplines
+insuffisantes doivent être répétés, en ayant suivi ou non les cours au préalable.
+En cas de répétition de l'examen, seule la nouvelle note compte.
+3)
+
+12
+
+er
+
+Teneur selon A du 15 février 2017 (FO 2017 N° 9) avec effet rétroactif au 1 février 2017
+
+414.110.16
+3
 
 En cas d’échec en maturité spécialisée option santé, il n’est possible de se
 représenter qu’une seule fois. Un travail de maturité insuffisant implique un
 échec à la maturité spécialisée. Une directive séparée de l'école précise le
 calendrier et les modalités d’une répétition.
-3
+4
 
 En cas d’échec en maturité spécialisée option travail social, il n’est possible
 de se représenter qu’une seule fois. Un échec au stage spécifique implique un
 échec à la maturité spécialisée. Un travail de maturité insuffisant implique un
 échec à la maturité spécialisée. Le travail de maturité et le stage spécifique de
 20 semaines au minimum doivent être refaits.
-
-12
-
-414.110.16
 Indications figurant Art. 47
 sur le certificat
 
@@ -1008,7 +1044,7 @@ Art. 48 Le présent règlement abroge :
 – le règlement des études, admission, promotion, examens, option santé,
 option socio-pédagogique de l'École du secteur tertiaire du Centre
 interrégional de formation des Montagnes neuchâteloise, du 16 janvier
-20061).
+20064).
 
 Recours
 
@@ -1018,7 +1054,7 @@ Château, 2001 Neuchâtel.
 2
 
 Le recours doit être adressé par écrit conformément à la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 19792).
+et la juridiction administratives (LPJA), du 27 juin 19795).
 Entrée en vigueur
 
 Art. 50 1Le présent règlement entre en vigueur au début de l'année scolaire
@@ -1027,15 +1063,18 @@ Art. 50 1Le présent règlement entre en vigueur au début de l'année scolaire
 
 Pour les élèves qui ont commencé la filière menant au certificat de culture
 générale avant 2016, des dispositions transitoires sont fixées par directive.
-3
-
-Il sera publié dans la Feuille officielle et sera inséré au Recueil de la
-législation neuchâteloise.
-
-1)
-2)
+4)
+5)
 
 FO 2006 N° 6
 RSN 152.130
 
 13
+
+414.110.16
+3
+
+Il sera publié dans la Feuille officielle et sera inséré au Recueil de la
+législation neuchâteloise.
+
+14
