@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "865"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2013-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/865/versions/2811/show_as_json"
+version: "2017-02-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/865/versions/2965/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11035"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Einführungsgesetz<br>zum Bundesgesetz über die Krankenversicherung
 
-vom 23.03.1998 (Stand 01.06.2013)
+vom 23.03.1998 (Stand 01.02.2017)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -31,13 +31,13 @@ beschliesst:
 
 <sup>3</sup> Für die Finanzierung der stationären Leistungen der Spitäler und Geburtshäuser gilt das Spitalgesetz vom 11. September 2006[^4]. \*
 
-<sup>4</sup> Für die Finanzierung der Pflegeleistungen im Sinn von Artikel 25a KVG gilt das Pflegefinanzierungsgesetz vom 13. September 2010[^5]. \*
+<sup>4</sup> Für die Finanzierung der Pflegeleistungen im Sinn von Artikel 25a KVG[^5] gilt das Betreuungs- und Pflegegesetz vom 13. September 2010[^6]. \*
 
-<sup>5</sup> Die Voraussetzungen für die Gleichstellung der Ärzte und Ärztinnen mit einer kantonalen Bewilligung zur Führung einer Apotheke mit den zugelassenen Apothekern und Apothekerinnen (Art. 37 Abs. 3 KVG) sind im Gesetz über das Gesundheitswesen (Gesundheitsgesetz) vom 29. Juni 1981[^6] geregelt.
+<sup>5</sup> Die Voraussetzungen für die Gleichstellung der Ärzte und Ärztinnen mit einer kantonalen Bewilligung zur Führung einer Apotheke mit den zugelassenen Apothekern und Apothekerinnen (Art. 37 Abs. 3 KVG) sind im Gesundheitsgesetz vom 13. September 2005[^7] geregelt. \*
 
 # 2 Vollzug der obligatorischen Krankenpflegeversicherung
 
-###### § 2 Aufgaben des Kantonsrates[^7]
+###### § 2 Aufgaben des Kantonsrates[^8]
 
 <sup>1</sup> Der Kantonsrat ist zuständig für
 
@@ -84,7 +84,7 @@ beschliesst:
 
 <sup>1</sup> Die Stelle gemäss § 5 Absatz 1 führt eine elektronische Liste, in die obligatorisch versicherte Personen aufgenommen werden, die ihrer Prämienpflicht trotz Betreibung nicht nachkommen. Nicht in der Liste aufgeführt werden dürfen
 
-- a. Personen, die Ergänzungsleistungen zur AHV/IV, wirtschaftliche Sozialhilfe gemäss den §§ 28 Absatz 1 oder 61 Absatz 1 oder Mutterschaftsbeihilfe gemäss den §§ 54 ff. des Sozialhilfegesetzes vom 24. Oktober 1989[^8] beziehen,
+- a. Personen, die Ergänzungsleistungen zur AHV/IV, wirtschaftliche Sozialhilfe gemäss den §§ 28 Absatz 1 oder 61 Absatz 1 oder Mutterschaftsbeihilfe gemäss den §§ 54 ff. des Sozialhilfegesetzes vom 24. Oktober 1989[^9] beziehen,
 - b. Kinder bis zum vollendeten 18. Lebensjahr.
 
 <sup>2</sup> Die zuständige Gemeinde teilt der Stelle aufgrund der Meldung gemäss § 5 Absatz 2 mit, ob die versicherte Person wirtschaftliche Sozialhilfe oder Mutterschaftsbeihilfe im Sinn von § 5a Absatz 1a bezieht. Die Ausgleichskasse Luzern teilt der Stelle mit, ob die versicherte Person Ergänzungsleistungen der AHV/IV bezieht.
@@ -106,7 +106,7 @@ Die Versicherer geben der Stelle die Daten gemäss den Unterabsätzen a–c im R
 
 <sup>7</sup> Der Regierungsrat regelt das Nähere zur Liste, insbesondere das Zugriffsrecht, durch Verordnung. Er kann das Einsichtsrecht nach Absatz 5 einschränken und die Einsicht in die Liste für kostenpflichtig erklären.
 
-<sup>8</sup> Im Übrigen gelten die §§ 15 und 17–20 des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990[^9].
+<sup>8</sup> Im Übrigen gelten die §§ 15 und 17–20 des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990[^10].
 
 <sup>9</sup> Für die Kosten, die aus der Führung der Liste entstehen, gilt sinngemäss der Kostenteiler gemäss § 5 Absatz 4.
 
@@ -114,9 +114,9 @@ Die Versicherer geben der Stelle die Daten gemäss den Unterabsätzen a–c im R
 
 ###### § 6 \* Kantonales Versicherungsgericht
 
-<sup>1</sup> Das Kantonsgericht[^10] beurteilt als kantonales Versicherungsgericht Streitigkeiten der Versicherer unter sich (Art. 87 KVG) oder mit Versicherten oder mit Dritten (Art. 58 Abs. 1 ATSG[^11]), welche die obligatorische Krankenpflegeversicherung und die freiwillige Taggeldversicherung betreffen. Es beurteilt ferner Entscheide der zuständigen kantonalen Behörde betreffend die Abgeltung der stationären Leistungen von Spitälern und Geburtshäusern durch den Kanton und betreffend die Bewilligung zur Inanspruchnahme eines nicht auf der kantonalen Spitalliste aufgeführten Spitals aus medizinischen Gründen (Art. 41 Abs. 3 KVG) gemäss § 6c des Spitalgesetzes vom 11. September 2006.
+<sup>1</sup> Das Kantonsgericht[^11] beurteilt als kantonales Versicherungsgericht Streitigkeiten der Versicherer unter sich (Art. 87 KVG) oder mit Versicherten oder mit Dritten (Art. 58 Abs. 1 ATSG[^12]), welche die obligatorische Krankenpflegeversicherung und die freiwillige Taggeldversicherung betreffen. Es beurteilt ferner Entscheide der zuständigen kantonalen Behörde betreffend die Abgeltung der stationären Leistungen von Spitälern und Geburtshäusern durch den Kanton und betreffend die Bewilligung zur Inanspruchnahme eines nicht auf der kantonalen Spitalliste aufgeführten Spitals aus medizinischen Gründen (Art. 41 Abs. 3 KVG) gemäss § 6c des Spitalgesetzes vom 11. September 2006.
 
-<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^12], wobei die Anforderungen von Artikel 61 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000 (ATSG) gewährleistet sein müssen.
+<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^13], wobei die Anforderungen von Artikel 61 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000 (ATSG) gewährleistet sein müssen.
 
 ###### § 7 Kantonales Schiedsgericht
 
@@ -131,7 +131,7 @@ Die Versicherer geben der Stelle die Daten gemäss den Unterabsätzen a–c im R
 
 ###### § 8 \* Zivilgerichte
 
-<sup>1</sup> Die Bezirksgerichte beurteilen Streitigkeiten zwischen Versicherern und Versicherten aus Zusatzversicherungen zur sozialen Krankenversicherung im Sinn von Artikel 12 Absatz 2 KVG.
+<sup>1</sup> Die Bezirksgerichte beurteilen Streitigkeiten zwischen Versicherern und Versicherten aus Zusatzversicherungen zur sozialen Krankenversicherung im Sinn von Artikel 2 Absatz 2 des Bundesgesetzes betreffend die Aufsicht über die soziale Krankenversicherung vom 26. September 2014[^14]. \*
 
 # 4 Schlussbestimmungen
 
@@ -139,17 +139,17 @@ Die Versicherer geben der Stelle die Daten gemäss den Unterabsätzen a–c im R
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a. Gesetz über die Einführung des Bundesgesetzes über die Kranken- und Unfallversicherung vom 2. Juli 1968[^13],
-- b. Gesetz über die obligatorische Krankenversicherung ausländischer Arbeitnehmer vom 14. Mai 1957[^14],
-- c. Gesetz über die Versicherung der Betriebsunfälle und die Unfallverhütung in der Landwirtschaft vom 4. Oktober 1955[^15].
+- a. Gesetz über die Einführung des Bundesgesetzes über die Kranken- und Unfallversicherung vom 2. Juli 1968[^15],
+- b. Gesetz über die obligatorische Krankenversicherung ausländischer Arbeitnehmer vom 14. Mai 1957[^16],
+- c. Gesetz über die Versicherung der Betriebsunfälle und die Unfallverhütung in der Landwirtschaft vom 4. Oktober 1955[^17].
 
 ###### § 9a \* Übergangsbestimmung der Änderung vom 7. November 2011
 
-<sup>1</sup> Die Übernahme von ausstehenden Prämien und Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung sowie von Verzugszinsen und Betreibungskosten, welche bis zum Inkrafttreten der Änderung des Bundesgesetzes über die Krankenversicherung vom 19. März 2010[^16] fällig geworden sind, richtet sich nach bisherigem Recht.
+<sup>1</sup> Die Übernahme von ausstehenden Prämien und Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung sowie von Verzugszinsen und Betreibungskosten, welche bis zum Inkrafttreten der Änderung des Bundesgesetzes über die Krankenversicherung vom 19. März 2010[^18] fällig geworden sind, richtet sich nach bisherigem Recht.
 
 ###### § 10 Inkrafttreten
 
-<sup>1</sup> Das Gesetz tritt am 1. August 1998 in Kraft. Es unterliegt dem fakultativen Referendum[^17].
+<sup>1</sup> Das Gesetz tritt am 1. August 1998 in Kraft. Es unterliegt dem fakultativen Referendum[^19].
 
 K 1998 799 | G 1998 125
 
@@ -161,6 +161,8 @@ K 1998 799 | G 1998 125
 | Ingress | 28.04.2008 | 01.08.2008 | geändert | G 2008 256 |
 | § 1 Abs. 3 | 12.09.2011 | 01.01.2012 | eingefügt | G 2011 290 |
 | § 1 Abs. 4 | 13.09.2010 | 01.01.2011 | eingefügt | G 2010 276 |
+| § 1 Abs. 4 | 07.11.2016 | 01.02.2017 | geändert | G 2017-008 |
+| § 1 Abs. 5 | 07.11.2016 | 01.02.2017 | geändert | G 2017-008 |
 | § 2 Abs. 1, a. | 12.09.2011 | 01.01.2012 | geändert | G 2011 290 |
 | § 3 Abs. 2, i. | 12.09.2011 | 01.01.2012 | geändert | G 2011 290 |
 | § 3 Abs. 2, j. | 12.09.2011 | 01.01.2012 | eingefügt | G 2011 290 |
@@ -172,6 +174,7 @@ K 1998 799 | G 1998 125
 | § 5a | 07.11.2011 | 01.10.2012 | eingefügt | G 2012 85 |
 | § 6 | 12.09.2011 | 01.01.2012 | geändert | G 2011 290 |
 | § 8 | 10.05.2010 | 01.01.2011 | geändert | G 2010 129 |
+| § 8 Abs. 1 | 07.11.2016 | 01.02.2017 | geändert | G 2017-008 |
 | § 9a | 07.11.2011 | 01.10.2012 | eingefügt | G 2012 85 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -194,21 +197,26 @@ K 1998 799 | G 1998 125
 | 07.11.2011 | 01.10.2012 | § 5 | geändert | G 2012 85 |
 | 07.11.2011 | 01.10.2012 | § 5a | eingefügt | G 2012 85 |
 | 07.11.2011 | 01.10.2012 | § 9a | eingefügt | G 2012 85 |
+| 07.11.2016 | 01.02.2017 | § 1 Abs. 4 | geändert | G 2017-008 |
+| 07.11.2016 | 01.02.2017 | § 1 Abs. 5 | geändert | G 2017-008 |
+| 07.11.2016 | 01.02.2017 | § 8 Abs. 1 | geändert | G 2017-008 |
 
 [^1]: GR 1997 703
 [^2]: SR 832.10, Bundesgesetz über die Krankenversicherung vom 18. März 1994. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^3]: SRL Nr. 866
 [^4]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^5]: SRL Nr. 867 (G 2010 276)
-[^6]: SRL Nr. 800
-[^7]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
-[^8]: SRL Nr. 892
-[^9]: SRL Nr. 38
-[^10]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurden in den §§ 6 und 7 die Bezeichnungen «Verwaltungsgericht», «kantonales Verwaltungsgericht» und «Verwaltungsrichter» durch «Kantonsgericht» bzw. «Kantonsrichter» ersetzt.
-[^11]: SR 830.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^12]: SRL Nr. 40
-[^13]: G XVII 351 (SRL Nr. 865)
-[^14]: G XV 218 (SRL Nr. 867)
-[^15]: G XV 99 (SRL Nr. 868)
-[^16]: AS 2011 3523. Der Bundesrat setzte die Gesetzesänderung auf den 1. Januar 2012 in Kraft.
-[^17]: Die Referendumsfrist lief am 27. Mai 1998 unbenützt ab (K 1998 1410).
+[^5]: SR 832.10
+[^6]: SRL Nr. 867
+[^7]: SRL Nr. 800
+[^8]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
+[^9]: SRL Nr. 892
+[^10]: SRL Nr. 38
+[^11]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurden in den §§ 6 und 7 die Bezeichnungen «Verwaltungsgericht», «kantonales Verwaltungsgericht» und «Verwaltungsrichter» durch «Kantonsgericht» bzw. «Kantonsrichter» ersetzt.
+[^12]: SR 830.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^13]: SRL Nr. 40
+[^14]: SR 832.12
+[^15]: G XVII 351 (SRL Nr. 865)
+[^16]: G XV 218 (SRL Nr. 867)
+[^17]: G XV 99 (SRL Nr. 868)
+[^18]: AS 2011 3523. Der Bundesrat setzte die Gesetzesänderung auf den 1. Januar 2012 in Kraft.
+[^19]: Die Referendumsfrist lief am 27. Mai 1998 unbenützt ab (K 1998 1410).
