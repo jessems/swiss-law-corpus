@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 35.01"
 title: "Règlement d’application de la loi générale sur les zones de développement"
 lang: "fr"
-version: "2015-05-06"
-source: "https://www.lexfind.ch/tolv/171890/fr"
+version: "2017-02-01"
+source: "https://www.lexfind.ch/tolv/171891/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31082"
 format: "pdf"
 ---
@@ -49,11 +49,11 @@ développement, du 29 juin 1957.(10)
 5 La réponse à une demande de renseignement contresignée par la majorité, en surface et en nombre, des propriétaires et ayants droit des terrains directement concernés donne à
 ceux-ci un droit à demander au Conseil d’Etat le réexamen ou l’adoption d'un plan localisé de quartier ou d’un plan et règlement directeur de zone de développement industriel, aux
 conditions fixées par l'article 13A de la loi d'application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987.
-Art. 3 Règlements de quartier
+Art. 3 (15) Règlements de quartier
 1 A défaut de règlement de quartier adopté spécialement ou de conventions particulières, les dispositions du règlement type ci-annexé sont applicables et le Conseil d’Etat fixe de cas
-en cas les participations aux frais d’équipement et les conditions relatives à la limitation des loyers ou des prix.
-2 Dans certains cas, des conventions particulières peuvent déterminer, en complément du plan localisé de quartier, les conditions imposées aux constructeurs en application des
-articles 3, 4 et 5 de la loi.(6)
+en cas les conditions relatives à la limitation des loyers ou des prix.
+2 Dans certains cas, moyennant l’accord du Fonds intercommunal d’équipement, des conventions particulières peuvent déterminer, en complément du plan localisé de quartier et au
+besoin en application de l’article 3A, alinéa 6, de la loi, les conditions imposées aux constructeurs par les articles 3, 3A, 4, 4A et 5 de celle-ci.
 
 Chapitre II Procédure
 Art. 4 Communication des conditions
@@ -69,49 +69,31 @@ Lors d’une demande de modification ou de complément d’importance secondaire
 particulières fixées pour le projet principal, qui sont applicables par analogie.
 
 Chapitre III Taxes d’équipement
-Art. 8 (4) Principe
-A défaut de règlement de quartier adopté spécialement ou de conventions particulières, les prestations prévues par l'article 4, lettre a, de la loi sont assurées par le paiement d'une taxe
-d'équipement proportionnelle aux frais d'équipement public de base du quartier considéré et à l'importance du projet présenté.
-Art. 9 (4) Frais d'équipement public
-1 Par frais d'équipement public, il faut entendre le coût de réalisation ou de modification des voies de communication publiques prévues par le programme d’équipement tel que défini à
-l’article 3, alinéa 2, lettre a, de la loi, y compris leurs canalisations.
-2 Le plan localisé de quartier ainsi que le règlement de quartier doivent contenir les indications précises à propos des équipements qui devront être assumés par la collectivité et ceux
-assumés par les propriétaires.
-3 Sont réservées les contributions prévues par la loi sur les eaux, du 5 juillet 1961.
+[Art. 8, 9] (15)
 Art. 10(4) Assujettissement
-1 Le débiteur de la taxe d'équipement au sens de l'article 4 de la loi est le propriétaire ou le superficiaire du terrain sur lequel doit être érigé le projet qui fait l'objet d'une autorisation
-définitive de construire.
+1 Le débiteur de la taxe d'équipement au sens de l'article 3A de la loi est le propriétaire ou le superficiaire du terrain sur lequel doit être érigé le projet qui fait l'objet d'une autorisation
+définitive de construire. (15)
 2 En cas d'aliénation du terrain suite à la délivrance de l'autorisation de construire et de réalisation du projet prévu par celle-ci par le nouveau propriétaire, la taxe d'équipement est
 transférée à ce dernier.
-Art. 11(4) Calcul
-1 La taxe d'équipement est due par chaque propriétaire ou superficiaire à raison de l'importance des surfaces brutes de plancher assignées à sa parcelle, selon l’autorisation de
-construire considérée.
-2 La taxe d'équipement se monte en principe à 40 F le m 2 de surface brute de plancher à créer, sous réserve des alinéas 3, 4 et 5.
-3 Lorsque le montant total des frais d'équipement publics nécessités par la réalisation du plan localisé de quartier considéré est connu et résulte du crédit que la commune intéressée
-est tenue d’adopter en vue du financement des travaux nécessaires, le montant de la taxe d'équipement à percevoir pour l'ensemble des constructions et installations prévues par ce
-plan doit correspondre à 75% du montant total de ces frais. La taxe est répartie entre les différents propriétaires concernés proportionnellement aux surfaces brutes de plancher, telles
-qu’elles résultent du tableau de répartition des droits à bâtir afférent au plan localisé de quartier considéré.
-4 Dans tous les cas, la taxe d'équipement nécessaire à la réalisation des équipements publics nécessaires à la réalisation de l’ouvrage projeté par l'autorisation définitive de construire
-ne doit pas excéder 2,5% du coût de construction de cet ouvrage.
-
-5 Le montant de 40 F le m 2 de surface brute de plancher à créer, visé à l'alinéa 2, est adapté à l'indice suisse des prix de la construction applicable à la région lémanique à compter du
-1 er janvier 2004, lors de chaque écart égal ou supérieur de 5%.
-Art. 11A(4) Exonération
-L'Etat, les communes, les établissements ou fondations de droit public sont exonérés des taxes d'équipement liées à la réalisation d’équipements publics socio-culturels, tels qu'écoles
-ou crèches, autres que du logement.
-Art. 11B(4) Taxation
-La taxation s'opère sur la base d'un bordereau notifié par le département (5) simultanément à la délivrance d'une autorisation définitive de construire. L'article 11C est réservé.
-Art. 11C(4) Perception
-1 La créance découlant de la taxe visée à l'article 11A est exigible au plus tard lors de l'ouverture du chantier de construction découlant de l'autorisation de construire considérée.
-2 Toutefois, conformément à l’article 3, alinéa 10, de la loi, en cas de défaillance de la commune relative à son obligation d’équiper, et dans les cas où les propriétaires font l’avance des
-frais d’équipement nécessaires, la taxe d’équipement n’est exigible :
+Art. 11(15) Calcul
+1 La taxe d'équipement est due à raison de l'importance des surfaces brutes de plancher assignées à la parcelle du débiteur, selon l’autorisation de construire considérée.
+2 La taxe d'équipement se monte à 47 F le m 2 de surface brute de plancher à créer selon l'autorisation de construire considérée.
+Art. 11A(15)
+Art. 11B(15) Taxation
+La taxation s’opère sur la base d’un bordereau notifié à la suite de la délivrance d’une autorisation définitive de construire.
+Art. 11C(15) Perception
+1 La créance résultant de la taxe visée à l'article 3A de la loi est exigible au plus tard lors de l'ouverture du chantier de construction découlant de l'autorisation de construire considérée,
+sauf indication contraire de la décision de taxation.
+2 Toutefois, conformément à l’article 3C, alinéa 3, de la loi, en cas de défaillance de la commune relative à son obligation d’équiper, et dans les cas où les propriétaires font l’avance
+des frais d’équipement nécessaires, la taxe d’équipement n’est exigible :
 a) qu’après l’achèvement des travaux d’équipement à charge de la commune et
 b) qu’après remboursement par la commune des avances de frais faites par les propriétaires, y compris les intérêts.
 Art. 11D(4) Prescription
 La taxe d'équipement se prescrit par dix ans à compter de sa notification; l'article 22 est cependant réservé.
-Art. 11E (4) Révision
+
+Art. 11E (15) Révision
 Au cas où, postérieurement à la décision de taxation, l'un des éléments entrant dans le calcul de celle-ci subit une modification de nature à entraîner une modification de l'ordre de 10%
-du montant de la taxe, le département peut, d'office ou à la demande de la commune ou du propriétaire concerné, procéder à une révision de la taxe.
+du montant de la taxe, le Fonds intercommunal d’équipement peut, d'office ou à la demande de la commune ou du propriétaire concerné, procéder à une révision de la taxe.
 
 Chapitre IV Remaniement parcellaire
 Art. 12 Principe
@@ -181,7 +163,6 @@ c) 2 membres présentés par les associations professionnelles représentatives 
 5 Les membres de la commission sont rémunérés conformément aux dispositions du règlement sur les commissions officielles, du 10 mars 2010.
 
 Chapitre VI Mesures administratives – Sanctions –
-
 Recouvrement des taxes, des amendes et des frais
 Section 1 Mesures et sanctions
 Art. 15(1) Dispositions applicables
@@ -196,18 +177,20 @@ Art. 17 Compétences
 Les mesures sont ordonnées et les amendes infligées par le département, sous réserve de celles relatives à l’article 5 de la loi, qui ressortissent au département des finances. (3)
 
 Section 2 Recouvrement
-Art. 18 Taxes d’équipement et frais des mesures d’office
-1 Les taxes d’équipement et les frais résultant des mesures exécutées d’office sont mis à la charge des intéressés par la notification d’un bordereau par le département. Ce bordereau
-peut être frappé d’un recours, conformément aux dispositions de l’article 7 de la loi et de l’article 23 du présent règlement.
-2 Lorsque plusieurs personnes sont propriétaires d’un immeuble, elles sont solidairement obligées envers l’Etat au paiement de ces frais.
-3 La créance de l’Etat est productive d’intérêts au taux de 5% l’an dès la notification du bordereau.
+Art. 18(15) Taxes d’équipement et frais des mesures d’office
+1 Les taxes d’équipement sont mises à la charge des intéressés par la notification d’un bordereau par le Fonds intercommunal d’équipement.
+
+2 Les frais résultant des mesures exécutées d’office sont mis à la charge des intéressés par la notification d’un bordereau par le département.
+3 Les bordereaux visés aux alinéas 1 et 2 peuvent être frappés d’un recours, conformément aux dispositions de l’article 7 de la loi et de l’article 23 du présent règlement.
+4 Lorsque plusieurs personnes sont propriétaires d’un immeuble, elles sont solidairement obligées envers l’Etat au paiement de ces taxes et frais.
+5 Les créances découlant des taxes et frais visés aux alinéas 1 et 2 sont productives d’intérêts au taux de 5% l’an dès leur échéance.
 Art. 19 Poursuites
 1 Les décisions définitives infligeant une amende, ainsi que les bordereaux définitifs relatifs aux paiements des taxes d’équipement et aux frais des mesures exécutées d’office, sont
 assimilés à des jugements exécutoires au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite.
 Légitimation
 
-2 Le recouvrement est poursuivi à la requête du conseiller d’Etat chargé du département représentant l’Etat de Genève, conformément aux dispositions de la loi fédérale sur la
-poursuite pour dettes et la faillite.
+2 Le recouvrement est poursuivi à la requête du Fonds intercommunal d’équipement, respectivement du département, conformément aux dispositions de la loi fédérale sur la poursuite
+pour dettes et la faillite, du 11 avril 1889.(15)
 For de la poursuite
 
 3 Les poursuites sont exercées dans le canton, quel que soit le domicile du débiteur.
@@ -220,14 +203,14 @@ Art. 21 Echéance
 Les restrictions de droit public prennent fin à l’expiration du délai de 10 ans prévu à l’article 5, alinéa 1, lettre b, de la loi, dans la mesure où elles concernent la limitation des loyers ou
 des prix.
 Art. 22 Hypothèque légale
-1 Le paiement des taxes d’équipement, des frais résultant des mesures exécutées d’office, des amendes et des autres prestations prévues par la loi et le présent règlement est garanti
-par une hypothèque légale.
-2 L’hypothèque prend naissance, sans inscription, en même temps que la créance qu’elle garantit.
-3 L’hypothèque est en premier rang, en concours avec les autres hypothèques légales de droit public, et prime tout autre gage immobilier; toutefois, le Conseil d’Etat peut céder le rang
-de l’hypothèque en faveur de gages immobiliers conventionnels dont le montant ne doit cependant pas excéder 80% de la valeur de l’immeuble à dire d’expert.
+1 Le paiement des taxes d'équipement, des frais résultant des mesures exécutées d'office, des amendes et des autres prestations prévues par la loi et le présent règlement est garanti
+par une hypothèque légale, conformément à la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012.(15)
+2 L’hypothèque est inscrite au registre foncier à titre déclaratif, sur la seule réquisition du Fonds intercommunal d’équipement ou du département, accompagnée du bordereau ou de la
+décision.(15)
+3 L’hypothèque est en premier rang, en concours avec les autres hypothèques légales de droit public, et prime tout autre gage immobilier; toutefois, le Fonds intercommunal
+d’équipement ou le département peuvent céder le rang de l’hypothèque en faveur de gages immobiliers conventionnels dont le montant ne doit cependant pas excéder 80% de la
+valeur de l’immeuble à dire d’expert.(15)
 4 Les intérêts, les frais de réalisation et autres légitimes accessoires de la créance sont garantis au même rang que le capital.
-5 L’hypothèque est inscrite au registre foncier à titre déclaratif, sur la seule réquisition du département, accompagnée de la décision ou du bordereau dûment visé par le conseiller
-d’Etat chargé de ce département.
 
 Chapitre VIII Recours
 Art. 23 Dispositions applicables
@@ -251,6 +234,10 @@ Modifications du 17 décembre 2007
 Modification du 29 avril 2015
 
 4 Le premier mandat des membres de la commission instituée à l'article 14B échoit simultanément au mandat des membres des autres commissions officielles. (14)
+Modifications du 11 janvier 2017
+
+5 Les modifications du 11 janvier 2017 s'appliquent à toutes les autorisations de construire délivrées après leur entrée en vigueur, ainsi qu'aux autorisations déjà délivrées et dont la
+taxe demeure due, sous réserve du montant de ladite taxe. (15)
 
 RSG
 
@@ -282,6 +269,7 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 29.04.2015
+11.01.2017
 
 30.06.1988
 01.10.1992
@@ -297,6 +285,7 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 06.05.2015
+01.02.2017
 
 Modifications :
 1. n.t. : 15-16
@@ -313,3 +302,6 @@ Modifications :
 12. n.t. : rectification selon 7C/1, B 2 05 (1, 2/4 phr. 1)
 13. n.t. : rectification selon 7C/1, B 2 05 (1)
 14. n. : 14A, 14B, 25/4
+15. n. : 25/5;
+n.t. : 3, 10/1, 11, 11B, 11C, 11E, 18, 19/2, 22/1, 22/2, 22/3;
+a. : 8, 9, 11A, 22/5
