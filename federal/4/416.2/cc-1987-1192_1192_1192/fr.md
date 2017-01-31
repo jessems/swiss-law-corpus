@@ -4,235 +4,127 @@ sr: "416.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1192_1192_1192"
 title: "Loi fédérale du 19 juin 1987 concernant l'attribution de bourses à des étudiants et artistes étrangers en Suisse"
 lang: "fr"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1192_1192_1192/20130301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1192_1192_1192-20130301-fr-pdf-a.pdf"
-format: "pdf"
+version: "2017-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1192_1192_1192/20170201/fr/xml/fedlex-data-admin-ch-eli-cc-1987-1192_1192_1192-20170201-fr-xml-6.xml"
+format: "akn"
 ---
 
-Loi fédérale
-concernant l’attribution de bourses à des étudiants
-et artistes étrangers en Suisse
-
 416.2
 
-du 19 juin 1987 (Etat le 1er mars 2013)
+Loi fédérale<br>concernant l’attribution de bourses à des étudiants et artistes étrangers en Suisse[^1]*
+
+du 19 juin 1987 (État le 1<sup>er</sup> février 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 66 de la Constitution1,
-vu la compétence de la Confédération en matière de relations extérieures,
-vu le message du Conseil fédéral du 3 septembre 19862,3
+
+vu l’art. 66 de la Constitution[^2],<br>vu la compétence de la Confédération en matière de relations extérieures,<br>vu le message du Conseil fédéral du 3 septembre 1986[^3],[^4]
+
 arrête:
-Art. 1
 
-Buts
+###### Art. 1 Buts
 
-1 La présente loi vise à donner à la Confédération les moyens:
+<sup>1</sup>
 
-a.
+La présente loi vise à donner à la Confédération les moyens:
 
-d’offrir, au titre de la coopération au développement, à des étudiants et à des
-jeunes scientifiques qui viennent de pays en développement la possibilité
-d’acquérir une formation supérieure ou de parfaire leur formation;
+- a. d’offrir, au titre de la coopération au développement, à des étudiants et à des jeunes scientifiques qui viennent de pays en développement la possibilité d’acquérir une formation supérieure ou de parfaire leur formation;
+- b. d’offrir à des étudiants et à des jeunes scientifiques qui viennent de pays industrialisés la possibilité de parfaire leur formation;
+- c. de permettre à de jeunes artistes étrangers de parfaire leur formation.
 
-b.
+<sup>2</sup> …[^5]
 
-d’offrir à des étudiants et à des jeunes scientifiques qui viennent de pays
-industrialisés la possibilité de parfaire leur formation;
+###### Art. 2 Moyens
 
-c.
+<sup>1</sup>
 
-de permettre à de jeunes artistes étrangers de parfaire leur formation.
+Les contributions peuvent être versées sous la forme:[^6]
 
-2 …4
+- a. de bourses;
+- b. d’allocations pour dépenses spéciales;
+- c.[^7] …
 
-Art. 2
+<sup>2</sup> Les bourses sont calculées de manière à couvrir les frais d’entretien des boursiers à l’endroit où ils acquièrent leur formation.[^8]
 
-Moyens
+<sup>3</sup> Le Conseil fédéral règle les modalités.
 
-1 Les contributions peuvent être versées sous la forme:5
+###### Art. 3 Nouvelles bourses
 
-a.
+<sup>1</sup> La Confédération accorde, pour chaque année de formation, un nombre déterminé de nouvelles bourses à l’intention de pays choisis.
 
-de bourses;
+<sup>2</sup> Les neuf dixièmes des bourses disponibles sont répartis entre des étudiants de pays en développement et des étudiants de pays industrialisés. Le reste est destiné à des artistes.
 
-b.
+<sup>3</sup> En règle générale, des bourses ne sont accordées à des étudiants de pays industrialisés qu’à la condition que la réciprocité soit garantie.
 
-d’allocations pour dépenses spéciales;
+###### Art. 4 Critères
 
-c.6 …
-2 Les bourses sont calculées de manière à couvrir les frais d’entretien des boursiers à
+<sup>1</sup>
 
-l’endroit où ils acquièrent leur formation.7
-RO 1987 1192
-1
-RS 101
-2
-FF 1986 III 157
-3
-Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
-1er mars 2013 (RO 2013 547; FF 2012 2857).
-4
-Abrogé par le ch. I de la LF du 28 sept. 2012, avec effet au 1er mars 2013 (RO 2013 547;
-FF 2012 2857).
-5
-Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
-1er mars 2013 (RO 2013 547; FF 2012 2857).
-6
-Abrogée par le ch. I de la LF du 28 sept. 2012, avec effet au 1er mars 2013 (RO 2013 547;
-FF 2012 2857).
-7
-Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
-1er mars 2013 (RO 2013 547; FF 2012 2857).
+Les critères déterminants pour l’attribution de bourses sont:
 
-1
+- a. Les qualifications scientifiques ou techniques ou la maturité artistique du candidat;
+- b. Les possibilités de spécialisation dans la discipline souhaitée ainsi que les places de formation disponibles en Suisse;
+- c. Le niveau des connaissances du candidat dans la langue d’enseignement.
 
-416.2
+<sup>2</sup>
 
-Aides à la formation
+Dans le cas des candidats venant de pays en développement, on examinera en outre:
 
-3 Le Conseil fédéral règle les modalités.
+- a. Si la formation choisie est utile au développement du pays concerné;
+- b. S’il existe des raisons suffisantes de penser que les candidats rentreront dans leur pays après avoir achevé leur formation et pourront y utiliser judicieusement les connaissances acquises.
 
-Art. 3
+<sup>3</sup> Lorsque plusieurs candidats à une bourse ont des qualifications égales, on retiendra celui dont la situation financière est la plus modeste.
 
-Nouvelles bourses
+###### Art. 5 Attribution
 
-1 La Confédération accorde, pour chaque année de formation, un nombre déterminé
+<sup>1</sup> Les bourses sont attribuées chaque fois pour une année d’études, exceptionnellement pour une durée plus courte.
 
-de nouvelles bourses à l’intention de pays choisis.
-2 Les neuf dixièmes des bourses disponibles sont répartis entre des étudiants de pays
+<sup>2</sup> Les bourses peuvent être renouvelées d’une année à l’autre lorsque cela est nécessaire pour atteindre la formation visée et que les critères d’attribution sont encore satisfaits.
 
-en développement et des étudiants de pays industrialisés. Le reste est destiné à des
-artistes.
-3 En règle générale, des bourses ne sont accordées à des étudiants de pays industriali-
+###### Art. 6 Suspension et restitution
 
-sés qu’à la condition que la réciprocité soit garantie.
-Art. 4
+<sup>1</sup> Une bourse n’est pas ou n’est plus versée lorsqu’il s’avère que les critères fixés à l’art. 4 ne sont pas ou plus satisfaits.
 
-Critères
+<sup>2</sup> …[^9]
 
-1 Les critères déterminants pour l’attribution de bourses sont:
+<sup>3</sup> Si les bourses et allocations on été attribuées sur la foi de renseignements faux ou incomplets, le candidat peut être tenu de restituer des montants déjà versés.
 
-a.
+###### Art. 7 Compétence
 
-Les qualifications scientifiques ou techniques ou la maturité artistique du
-candidat;
+<sup>1</sup> Le Département fédéral de l’économie, de la formation et de la recherche[^10] attribue les bourses; pour les bourses universitaires, il le fait sur proposition de la Commission fédérale des bourses.
 
-b.
+<sup>2</sup> Il peut déléguer cette compétence au Secrétariat d’Etat à la formation, à la recherche et à l’innovation[^11].[^12]
 
-Les possibilités de spécialisation dans la discipline souhaitée ainsi que les
-places de formation disponibles en Suisse;
+###### Art. 8[^13] Commission fédérale des bourses pour étudiants étrangers
 
-c.
+<sup>1</sup> La Commission fédérale des bourses pour étudiants étrangers comprend des représentants des hautes écoles suisses, de la Conférence des recteurs des hautes écoles suisses et des étudiants. Elle peut, selon le cas, faire appel à d’autres spécialistes.
 
-Le niveau des connaissances du candidat dans la langue d’enseignement.
+<sup>2</sup> Le Conseil fédéral nomme le président et les membres de la commission. Les hautes écoles suisses et la Conférence des recteurs des hautes écoles suisses proposent leurs représentants.
 
-2 Dans le cas des candidats venant de pays en développement, on examinera en
+###### Art. 9[^14] Financement
 
-outre:
-a.
+L’Assemblée fédérale vote, par voie d’arrêté fédéral simple, un crédit d’engagement pluriannuel pour les contributions visées à l’art. 2, al. 1.
 
-Si la formation choisie est utile au développement du pays concerné;
-
-b.
-
-S’il existe des raisons suffisantes de penser que les candidats rentreront dans
-leur pays après avoir achevé leur formation et pourront y utiliser judicieusement les connaissances acquises.
-
-3 Lorsque plusieurs candidats à une bourse ont des qualifications égales, on retiendra
-
-celui dont la situation financière est la plus modeste.
-Art. 5
-
-Attribution
-
-1 Les bourses sont attribuées chaque fois pour une année d’études, exceptionnelle-
-
-ment pour une durée plus courte.
-2 Les bourses peuvent être renouvelées d’une année à l’autre lorsque cela est néces-
-
-saire pour atteindre la formation visée et que les critères d’attribution sont encore
-satisfaits.
-Art. 6
-
-Suspension et restitution
-
-1 Une bourse n’est pas ou n’est plus versée lorsqu’il s’avère que les critères fixés à
-
-l’art. 4 ne sont pas ou plus satisfaits.
-
-2
-
-Etudiants et artistes étrangers en Suisse. LF
-
-416.2
-
-2 …8
-3 Si les bourses et allocations on été attribuées sur la foi de renseignements faux ou
-
-incomplets, le candidat peut être tenu de restituer des montants déjà versés.
-Art. 7
-
-Compétence
-
-1 Le Département fédéral de l’économie, de la formation et de la recherche9 attribue
-
-les bourses; pour les bourses universitaires, il le fait sur proposition de la Commission fédérale des bourses.
-2 Il
-
-peut déléguer cette compétence au Secrétariat d’Etat à l’éducation et à la
-recherche.10
-
-Art. 811
-
-Commission fédérale des bourses pour étudiants étrangers
-
-1 La Commission fédérale des bourses pour étudiants étrangers comprend des repré-
-
-sentants: des hautes écoles suisses, de la Conférence des recteurs des universités
-suisses, de la Conférence des recteurs des hautes écoles spécialisées suisses ainsi que
-des étudiants. Elle peut, selon le cas, faire appel à d’autres spécialistes.
-2 Le Conseil fédéral nomme le président et les membres de la commission. Les
-
-hautes écoles suisses, la Conférence des recteurs des universités suisses et la Conférence des recteurs des hautes écoles spécialisées suisses proposent leurs représentants.
-Art. 912
-
-Financement
-
-L’Assemblée fédérale vote, par voie d’arrêté fédéral simple, un crédit d’engagement
-pluriannuel pour les contributions visées à l’art. 2, al. 1.
-Art. 10
-
-Exécution
+###### Art. 10 Exécution
 
 Le Conseil fédéral édicte les dispositions d’exécution.
-Art. 11
 
-Référendum et entrée en vigueur
+###### Art. 11 Référendum et entrée en vigueur
 
-1 La présente loi est sujette au référendum facultatif.
-2 Elle entre en vigueur le 1er janvier 1988.
+<sup>1</sup> La présente loi est sujette au référendum facultatif.
 
-8
-9
-10
-11
-12
+<sup>2</sup> Elle entre en vigueur le 1<sup>er</sup> janvier 1988.
 
-Abrogé par le ch. I de la LF du 28 sept. 2012, avec effet au 1er mars 2013 (RO 2013 547;
-FF 2012 2857).
-Nouvelle expression selon le ch. I 12 de l’O du 15 juin 2012 (Réorganisation des
-départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
-Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013
-(RO 2013 547; FF 2012 2857).
-Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
-1er mars 2013 (RO 2013 547; FF 2012 2857).
-Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
-1er mars 2013 (RO 2013 547; FF 2012 2857).
-
-3
-
-416.2
-
-4
-
-Aides à la formation
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 101
+[^3]: FF 1986 III 157
+[^4]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 547; FF 2012 2857).
+[^5]: Abrogé par le ch. I de la LF du 28 sept. 2012, avec effet au 1er mars 2013 (RO 2013 547; FF 2012 2857).
+[^6]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 547; FF 2012 2857).
+[^7]: Abrogée par le ch. I de la LF du 28 sept. 2012, avec effet au 1er mars 2013 (RO 2013 547; FF 2012 2857).
+[^8]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 547; FF 2012 2857).
+[^9]: Abrogé par le ch. I de la LF du 28 sept. 2012, avec effet au 1er mars 2013 (RO 2013 547; FF 2012 2857).
+[^10]: Nouvelle expression selon le ch. I 12 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
+[^11]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RO 2004 4937).
+[^12]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 547; FF 2012 2857).
+[^13]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le 1er fév. 2017 (RO 2017 161; FF 2016 2917).
+[^14]: Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mars 2013 (RO 2013 547; FF 2012 2857).
