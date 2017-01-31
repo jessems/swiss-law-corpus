@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/122763/de"
+version: "2017-02-01"
+source: "https://www.lexfind.ch/tolv/122767/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22118"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ und des Volkes zu schützen und die Einheit und Würde des Staates zu
 wahren. Die Pflichten meines Amtes will ich gewissenhaft erfüllen.»22
 3 Das Amtsgelübde kann auch durch schriftliche Erklärung abgelegt werden.
 
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 1
 
@@ -133,7 +133,7 @@ der Beratung. Ist die Ausstandspflicht strittig, entscheidet der Rat.
 Kantonsrat die Öffentlichkeit für die Behandlung eines einzelnen
 Geschäftes ausschliessen.
 
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 3
 
@@ -223,7 +223,7 @@ Geschäftsreglementes des Kantonsrates5 oder auf die Organisation der
 Ratsarbeit, wird die Geschäftsleitung verpflichtet, eine entsprechende
 Vorlage vorzulegen.
 
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 5
 
@@ -321,7 +321,7 @@ jeder einzelnen zum Gegenstand einer Abstimmung gemacht werden.
 § 24. 1 Der Regierungsrat erstattet zu einem überwiesenen Postu- Berichtlat innert zwei Jahren Bericht über das Ergebnis der Prüfung. Der Kan- erstattung
 tonsrat kann diese Frist anlässlich der Überweisung auf ein Jahr verkürzen.53
 
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 7
 
@@ -402,7 +402,7 @@ rates
 werden. Diese teilt dem Regierungsrat den Eingang eines Begehrens
 umgehend mit.
 
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 9
 
@@ -501,7 +501,7 @@ und rechtlicher Hinsicht sind der Kantonsrat und seine Organe nicht
 befugt.
 § 34 b.40
 
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 11
 
@@ -574,7 +574,7 @@ eingesetzt werden.
 einen Kantonsratsbeschluss, der den Auftrag an die Untersuchungskommission festlegt, die Mitglieder sowie das Kommissionspräsidium
 bezeichnet und das Sekretariat bestimmt.
 
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 13
 
@@ -649,7 +649,7 @@ zu bezeichnen.
 3 Nach Abschluss der Ermittlungen und vor der Berichterstattung
 an den Kantonsrat ist den Personen, denen gegenüber Vorwürfe erhoben werden, Gelegenheit zu geben, sich dazu vor der Untersuchungskommission zu äussern.
 
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 15
 
@@ -738,7 +738,7 @@ sei.29
 aus. Hält er die Haftungs- oder Rückgriffsansprüche für begründet,
 beschliesst er, gegen wen Klage zu erheben ist.29
 5 Für die Klageerhebung bestellt die Geschäftsleitung einen besondern Beauftragten.22
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 17
 
@@ -794,6 +794,25 @@ Kantonsratsgesetz (KRG)
 
 171.1
 
+7 a. Petitionen des Jugendparlaments59
+§ 38 a.59 1 Das kantonale Jugendparlament wird vom Regierungs- Allgemeines
+rat anerkannt, wenn es
+a. sich als privatrechtlicher Verein organisiert hat,
+b. sich für die Anliegen der Jugend einsetzt,
+c. für Jugendliche von 12 bis 21 Jahren zugänglich, nach demokratischen Grundsätzen zusammengesetzt und nach parlamentarischen
+Regeln organisiert ist.
+2 Der Regierungsrat regelt die genauen Anerkennungsvoraussetzungen, das Anerkennungsverfahren und den Umfang der Unterstützung in einer Verordnung.
+§ 38 b.59 1 Das Jugendparlament kann seine Beschlüsse in Form Beschlüsse
+des Jugendeiner Petition gemäss Art. 16 KV2 beim Kantonsrat einreichen.
+parlaments
+2 Die Geschäftsleitung prüft die Petition summarisch vor und weist
+sie einer Kommission zur abschliessenden Behandlung zu.
+3 Die Kommission prüft, ob das Anliegen der Petition in einen parlamentarischen Vorstoss umgewandelt werden kann. Sie kann eine
+Vertretung des Jugendparlaments anhören.
+4 Sie reicht im Kantonsrat einen parlamentarischen Vorstoss ein
+oder teilt dem Jugendparlament und dem Kantonsrat schriftlich mit,
+aus welchen Gründen keine Umwandlung in einen Vorstoss erfolgt.
+
 8. Verschiedene Bestimmungen
 § 39.53 Die schriftliche Ausfertigung der Beschlüsse des Kantons- Ausfertigung
 rates trägt die Unterschriften des Präsidiums und einer Ratssekretärin von Beschlüssen
@@ -808,17 +827,31 @@ von Fr. 100 bis Fr. 1000 und die Verfahrenskosten erheben.
 § 40 a.22, 55 Über die Verhandlungen des Kantonsrates, der Ge- Protokolle
 schäftsleitung und der Kommissionen werden Protokolle geführt. Das
 Geschäftsreglement5 regelt die Einzelheiten.
-§ 40 b.22, 55 Der Regierungsrat stellt an den Sitzungen des Rates Weibeldienst
+1. 1. 17 - 95
+
+19
+
+171.1
+
+Kantonsratsgesetz (KRG)
+
+Weibeldienst
+
+§ 40 b.22, 55 Der Regierungsrat stellt an den Sitzungen des Rates
 den Weibeldienst sicher.
-§ 40 c.52 Setzt der Kantonsrat seine Sitzungen um mehr als zwei Stillstand des
-Wochen aus, stehen höchstens halbjährige Fristen zur Behandlung par- Fristenlaufs
-lamentarischer Vorstösse zwischen dem Tag des ersten Sitzungsausfalls
+
+Stillstand des
+Fristenlaufs
+
+§ 40 c.52 Setzt der Kantonsrat seine Sitzungen um mehr als zwei
+Wochen aus, stehen höchstens halbjährige Fristen zur Behandlung parlamentarischer Vorstösse zwischen dem Tag des ersten Sitzungsausfalls
 und der Wiederaufnahme der Sitzungen still.
 
 III. Organe des Rates
 1. Geschäftsleitung22
-§ 41.53 1 Die Geschäftsleitung besteht aus mindestens 15 Mitglie- Zusammensetzung
-dern. Sie setzt sich zusammen aus
+Zusammensetzung
+
+§ 41.53 1 Die Geschäftsleitung besteht aus mindestens 15 Mitgliedern. Sie setzt sich zusammen aus
 a. dem Präsidium sowie dem ersten und zweiten Vizepräsidium,
 b. dem Ratssekretariat,
 c. den Präsidentinnen und Präsidenten der Fraktionen,
@@ -827,15 +860,6 @@ d. den weiteren Mitgliedern.
 mit Mitgliedern von Fraktionen besetzt, welche aufgrund ihrer Grösse
 Anspruch auf höchstens einen Sitz in der Geschäftsleitung haben, wird
 diese um die entsprechende Anzahl Sitze erweitert.
-
-1. 1. 15 - 87
-
-19
-
-171.1
-
-Kantonsratsgesetz (KRG)
-
 3 Das Präsidium sowie das erste und das zweite Vizepräsidium bilden die Verwaltungskommission der Geschäftsleitung.43
 
 Wahl
@@ -854,6 +878,13 @@ a. Allgemeines
 2 Die Geschäftsleitung prüft Bericht und Antrag des Regierungsrates über die gegen die Kantonsratswahlen erhobenen Rekurse und
 stellt Antrag.
 3 Sie übt die Oberaufsicht über die Finanzkontrolle, die Ombudsperson und die Beauftragte oder den Beauftragten für den Datenschutz aus.
+
+20
+
+Kantonsratsgesetz (KRG)
+
+171.1
+
 4 Sie kann die Aufsichtskommissionen mit Abklärungen beauftragen, die sie im Zusammenhang mit der Oberaufsicht des Kantonsrates als notwendig erachtet. Die beauftragte Kommission erstattet der
 Geschäftsleitung Bericht über das Ergebnis ihrer Untersuchung.
 5 Sie kann zur Behandlung aller dem Rat vorliegenden Geschäfte
@@ -862,31 +893,23 @@ Antrag stellen.
 7 Sie setzt eine Redaktionskommission ein, die für die redaktionelle
 Bereinigung der vom Kantonsrat zu beschliessenden Erlasse sorgt.
 
-b. Geschäftsplanung
+§ 43 a.21 Der Geschäftsleitung obliegt die Planung der Rats- b. Geschäftsgeschäfte. Sie berücksichtigt dabei die politische Planung des Regie- planung
+rungsrates.
+§ 43 b.49 1 Die Geschäftsleitung weist die Vorhaben der interkan- c. Zuweisung
+tonalen und internationalen Zusammenarbeit anhand des Berichts der Vorhaben
+der interkantogemäss § 34 q den Sachkommissionen zu.
+nalen und
+2 Sie bestimmt die Vertretungen des Kantonsrates in interkantona- internationalen
+Zusammenlen und internationalen Gremien.
+arbeit
 
-§ 43 a.21 Der Geschäftsleitung obliegt die Planung der Ratsgeschäfte. Sie berücksichtigt dabei die politische Planung des Regierungsrates.
+57
 
-c. Zuweisung
-der Vorhaben
-der interkantonalen und
-internationalen
-Zusammenarbeit
+1
 
-§ 43 b.49 1 Die Geschäftsleitung weist die Vorhaben der interkantonalen und internationalen Zusammenarbeit anhand des Berichts
-gemäss § 34 q den Sachkommissionen zu.
-2 Sie bestimmt die Vertretungen des Kantonsrates in interkantonalen und internationalen Gremien.
-
-d. Informationszugang
-
-§ 43 c.57 1 Die Geschäftsleitung entscheidet über Gesuche auf
+§ 43 c.
+Die Geschäftsleitung entscheidet über Gesuche auf d. Informationszugang
 Zugang zu den beim Kantonsrat vorhandenen Informationen.
-
-20
-
-Kantonsratsgesetz (KRG)
-
-171.1
-
 2 Ist der Kantonsrat für den Entscheid über das Gesuch nicht zuständig, überweist er es der zuständigen Behörde. Unzuständig ist er
 insbesondere, wenn er die verlangte Information nicht selbst erstellt
 oder als Hauptadressat empfangen hat.
@@ -896,13 +919,21 @@ vorgängig zur Stellungnahme einzuladen.
 einer ständigen Aufsichtskommission teilgenommen haben, Einsicht
 in den entsprechenden Auszug aus dem Protokoll. Im Übrigen ist der
 Zugang zu den Akten der ständigen Aufsichtskommissionen ausgeschlossen.
-
 § 44. 1 Die Geschäftsleitung nimmt entgegen:53
 e. Petitionen,
 Aufsichtseingaa. an den Kantonsrat gerichtete Petitionen,
 ben, Ausstandsb. Aufsichtseingaben über den Regierungsrat und die Verwaltung begehren
 sowie die Justizverwaltung,
 c. Ausstandsbegehren, die gemäss Gesetz vom Kantonsrat zu behandeln sind.
+
+1. 1. 17 - 95
+
+21
+
+171.1
+
+Kantonsratsgesetz (KRG)
+
 2 Sie leitet Aufsichtseingaben an eine der Aufsichtskommissionen
 oder an die Ombudsperson weiter. Die Aufsichtskommissionen können mit der abschliessenden Erledigung oder mit der Antragstellung
 zuhanden der Geschäftsleitung beauftragt werden.
@@ -913,22 +944,17 @@ der Geschäftsleitung.
 4 Die Geschäftsleitung kann Petitionen an die zuständigen Kommissionen weiterleiten und diese mit der direkten Beantwortung beauftragen.
 5 Schuldet eine Person, die eine Eingabe an den Kantonsrat macht,
 aus früheren Verfahren Gebühren oder Kosten oder hat sie ihren Wohnsitz ausserhalb der Schweiz, so kann ihr der Rat oder die Geschäftsleitung einen Kostenvorschuss in Höhe der mutmasslichen Staatsgebühr und der Kosten auferlegen.
-§ 44 a.37 1 Die Geschäftsleitung ist dem Gesetz über Controlling f.53 Controlling
-und Rechnungslegung (CRG)9 und den Ausführungserlassen des Re- und Rechnungslegung
-gierungsrates zu diesem Gesetz unterstellt.
+
+f.53 Controlling
+und Rechnungslegung
+
+§ 44 a.37 1 Die Geschäftsleitung ist dem Gesetz über Controlling
+und Rechnungslegung (CRG)9 und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
 2 Sie erarbeitet das Budget des Kantonsrates, eine Übersicht über
 die Entwicklung der Leistungen und Finanzen und erstellt eine Rechnung.
-1. 1. 15 - 87
-
-21
-
-171.1
-
-Kantonsratsgesetz (KRG)
-
 3 Sie ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG9 gelten sinngemäss.
-
 § 45.55
+
 Parlamentsdienste
 
 § 46.22 1 Der Kantonsrat verfügt über verwaltungsunabhängige
@@ -945,12 +971,16 @@ Personalrecht
 
 § 47.22 Das Personal der Parlamentsdienste untersteht dem Personalrecht der kantonalen Verwaltung.
 § 48.55
+22
+
+Kantonsratsgesetz (KRG)
+
+171.1
 
 2. Kommissionen
-Ständige
-Kommissionen
-
-§ 48 a.52 1 Als ständige Kommissionen bestehen die im Geschäftsreglement5 zu bezeichnenden Sachkommissionen sowie folgende Aufsichtskommissionen:
+§ 48 a.52 1 Als ständige Kommissionen bestehen die im Geschäfts- Ständige
+reglement5 zu bezeichnenden Sachkommissionen sowie folgende Auf- Kommissionen
+sichtskommissionen:
 a. Finanzkommission (FIKO),
 b. Geschäftsprüfungskommission (GPK),
 c. Justizkommission (JUKO),
@@ -963,20 +993,10 @@ der Amtsdauer Mitglieder der Kommission und das Präsidium absetzen.
 4 Die Kommissionen konstituieren sich im Übrigen selbst.
 5 Die Kommissionen verfügen über Kommissionssekretariate. Diese
 sind den Parlamentsdiensten administrativ unterstellt.
-
-Sachkommissionen
-
-§ 49.53 1 Die Sachkommissionen behandeln die ihnen zugewiesenen Vorlagen und Leistungsgruppenbudgets aus einem bestimmten
+§ 49.53 1 Die Sachkommissionen behandeln die ihnen zugewiese- Sachnen Vorlagen und Leistungsgruppenbudgets aus einem bestimmten kommissionen
 Sachbereich.
-22
-
-Kantonsratsgesetz (KRG)
-
-171.1
-
 2 Will der Regierungsrat einen Indikator eines Leistungsgruppenbudgets streichen, ändern oder neu schaffen, orientiert er die Sachkommission vorgängig über seine Absicht und die Gründe.
 3 In dringenden Fällen kann das Präsidium des Kantonsrates Geschäfte den Kommissionen zuweisen.
-
 § 49 a.53 1 Die Finanzkommission überwacht die Führung des AufsichtsFinanzhaushalts des Regierungsrates und der Verwaltung, der Justiz- kommissionen
 verwaltung sowie weiterer Behörden und Anstalten nach Massgabe a. Finanzdes Gesetzes über Controlling und Rechnungslegung vom 9. Januar kommission
 20069.
@@ -985,6 +1005,15 @@ a. die Vorlage zur Festsetzung des Staatssteuerfusses,
 b. den Tätigkeitsbericht der Finanzkontrolle,
 c. die Geschäfte betreffend den Lotteriefonds,
 d. weitere, ihr zugewiesene Berichte und Geschäfte.
+
+1. 1. 17 - 95
+
+23
+
+171.1
+
+Kantonsratsgesetz (KRG)
+
 3 Sie prüft in Koordination mit den zuständigen Sachkommissionen,
 der Justizkommission sowie der Geschäftsleitung:
 a. die Auswirkungen der mittelfristigen Planung,
@@ -994,9 +1023,11 @@ d. die Jahresrechnung und konsolidierte Rechnung.
 4 Die Finanzkommission erhält die Einladungen und Protokolle der
 Sachkommissionen. Sie kann eine Vertretung an deren Sitzungen delegieren, wenn die Leistungsgruppenbudgets, Nachtragskreditbegehren,
 die Rechnung oder Geschäfte mit erheblichen finanziellen Auswirkungen beraten werden.
+
+b. Geschäftsprüfungskommission
+
 § 49 b.53 1 Die Geschäftsprüfungskommission prüft:
-b. Geschäftsprüfungsa. die Geschäftsführung des Regierungsrates und der Verwaltung,
-kommission
+a. die Geschäftsführung des Regierungsrates und der Verwaltung,
 b. die vom Regierungsrat beschlossenen Geschäfte,
 c. die Geschäftsführung der Sozialversicherungsanstalt, der kantonalen Familienausgleichskasse und der BVG- und Stiftungsaufsicht
 des Kantons Zürich, soweit diese nicht der Aufsicht des Bundes
@@ -1004,14 +1035,6 @@ unterstehen,
 d. die ihr zugewiesenen Eingaben betreffend parlamentarische Kontrolle über den Regierungsrat und die Verwaltung,
 e. weitere, ihr zugewiesene Berichte und Geschäfte.
 2 Sie übt die Oberaufsicht über die anerkannten kantonalen kirchlichen Körperschaften und die anerkannten weiteren Religionsgemeinschaften aus.
-1. 1. 15 - 87
-
-23
-
-171.1
-
-Kantonsratsgesetz (KRG)
-
 3 Sie stellt Antrag zu Postulaten und Motionen, die mit dem
 Geschäftsbericht zur Abschreibung beantragt worden sind.22
 4 Sie überwacht die Einhaltung der Fristen zur Behandlung der
@@ -1023,37 +1046,6 @@ c. Justizkommission
 § 49 c.53 1 Die Justizkommission prüft:
 a. den Geschäftsgang der Gerichte und die Geschäftsführung der Justizverwaltung der Gerichte samt den beigeordneten Amtsstellen,
 b. die Geschäftsführung der Strafverfolgungsbehörden, ausgenommen Polizei und Statthalterämter.
-2 Sie prüft ferner:
-a. Eingaben betreffend parlamentarische Kontrolle über die Justizverwaltung,
-b. vom Regierungsrat unterbreitete Begnadigungsgesuche,
-c. Ermächtigungsgesuche gemäss § 38,
-d. weitere, ihr zugewiesene Berichte und Geschäfte.
-3 Sie prüft die Richterkandidaturen der für das gesamte Kantonsgebiet zuständigen Gerichte gemäss Art. 75 Abs. 1 KV2.47
-
-d. Aufsichtskommissionen
-über die selbstständigen
-Anstalten
-
-§ 49 d.53 Die Aufsichtskommissionen über die selbstständigen Anstalten prüfen deren Geschäftsführung nach Massgabe der spezialgesetzlichen Bestimmungen.
-
-Vorstösse
-
-§ 49 e.53 Geschäftsleitung und ständige Kommissionen können zu
-Gegenständen ihres Aufgabenbereichs Motionen, Postulate, Parlamentarische Initiativen und Anträge für Stellungnahmen zu den dem Kantonsrat unterbreiteten Plänen staatlicher Tätigkeit einreichen. Ein solcher Beschluss bedarf der Mehrheit aller Kommissionsmitglieder.
-
-Kommissionsbudgets
-
-§ 49 f.53 Jede ständige Kommission verfügt über ein eigenes Budget. Dessen Höhe richtet sich nach den Aufgaben der Kommission und
-wird auf deren Antrag von der Geschäftsleitung festgelegt.
-§§ 49 g–i.23
-
-Spezialkommissionen
-
-§ 50.53 1 Der Kantonsrat kann Spezialkommissionen einsetzen
-und ihnen Geschäfte zur Prüfung und Antragstellung zuweisen.
-2 Er bestimmt die Zahl der Mitglieder einer Spezialkommission.
-Die Wahl des Präsidiums und der weiteren Mitglieder überträgt er in
-der Regel der Geschäftsleitung.
 
 24
 
@@ -1061,51 +1053,83 @@ Kantonsratsgesetz (KRG)
 
 171.1
 
+2
+
+Sie prüft ferner:
+a. Eingaben betreffend parlamentarische Kontrolle über die Justizverwaltung,
+b. vom Regierungsrat unterbreitete Begnadigungsgesuche,
+c. Ermächtigungsgesuche gemäss § 38,
+d. weitere, ihr zugewiesene Berichte und Geschäfte.
+3 Sie prüft die Richterkandidaturen der für das gesamte Kantonsgebiet zuständigen Gerichte gemäss Art. 75 Abs. 1 KV2.47
+§ 49 d.53 Die Aufsichtskommissionen über die selbstständigen An- d. Aufsichtsstalten prüfen deren Geschäftsführung nach Massgabe der spezial- kommissionen
+über die selbstgesetzlichen Bestimmungen.
+ständigen
+Anstalten
+
+§ 49 e.53 Geschäftsleitung und ständige Kommissionen können zu Vorstösse
+Gegenständen ihres Aufgabenbereichs Motionen, Postulate, Parlamentarische Initiativen und Anträge für Stellungnahmen zu den dem Kantonsrat unterbreiteten Plänen staatlicher Tätigkeit einreichen. Ein solcher Beschluss bedarf der Mehrheit aller Kommissionsmitglieder.
+§ 49 f.53 Jede ständige Kommission verfügt über ein eigenes Bud- Kommissionsget. Dessen Höhe richtet sich nach den Aufgaben der Kommission und budgets
+wird auf deren Antrag von der Geschäftsleitung festgelegt.
+§§ 49 g–i.23
+§ 50.53 1 Der Kantonsrat kann Spezialkommissionen einsetzen Spezialkommissionen
+und ihnen Geschäfte zur Prüfung und Antragstellung zuweisen.
+2 Er bestimmt die Zahl der Mitglieder einer Spezialkommission.
+Die Wahl des Präsidiums und der weiteren Mitglieder überträgt er in
+der Regel der Geschäftsleitung.
 3 Aus wichtigen Gründen kann das Wahlorgan das Präsidium oder
 einzelne Mitglieder absetzen.
 4 Vorbehalten bleiben die Bestimmungen über die Parlamentarischen Untersuchungskommissionen.
-
 § 51. Gelangt eine Kommission zu wichtigen Bemerkungen oder Stellungnahme
 Anträgen, hat sie vor dem Abschluss ihrer Beratungen der zuständigen
 Behörde die Möglichkeit zur Stellungnahme zu bieten.
 § 52.18 1 Der Regierungsrat hat das Recht, seine Vorlagen in den Vertretung des
 Regierungsrates
 Kommissionen durch ein Mitglied vertreten zu lassen.
-2 Die Mitglieder des Regierungsrates können dafür auch Angestellte der Verwaltung und sachverständige Dritte zur Mitwirkung
-heranziehen.22
-§ 53. Kommissionssitzungen sind nicht öffentlich.
 
-Öffentlichkeit
-
-§ 53 a.52 Die Kommissionen behandeln die ihnen zugewiesenen Behandlung
-von Vorlagen
-Vorlagen des Regierungsrates ohne Verzug.
-
-3. Fraktionen
-§ 54. 1 Mindestens fünf Mitglieder des Kantonsrates können sich Fraktionsbildung
-zu einer Fraktion zusammenschliessen.
-2 Jedes Mitglied des Kantonsrates kann nur einer Fraktion angehören.
-3 Die Fraktionen können Sekretariate einrichten. Das Geschäftsreglement5 des Kantonsrates bestimmt die Kommissionsunterlagen,
-die den Fraktionssekretariaten zugestellt werden können. Die Zustellung an ein Sekretariat setzt voraus, dass sich dessen Mitarbeitende zur
-Wahrung der Vertraulichkeit verpflichtet haben.52
-§ 55. 1 Die Fraktionen erhalten einen Beitrag an die Auslagen Beitrag
-ihrer Tätigkeit. Dieser setzt sich zusammen aus einem Grundbetrag
-und einem Zuschlag für jedes Fraktionsmitglied.
-2 Der Rat setzt die Entschädigung fest6.
-§ 56.53 1 Die Interfraktionelle Konferenz besteht aus zwei Mit- Interfraktionelle
-gliedern jeder Fraktion.
-Konferenz
-2 Sie konstituiert sich selbst.
-3 Sie ist insbesondere zuständig für die Vorbereitung der durch den
-Rat vorzunehmenden Wahlen.
-
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 25
 
 171.1
 
 Kantonsratsgesetz (KRG)
+
+2 Die Mitglieder des Regierungsrates können dafür auch Angestellte der Verwaltung und sachverständige Dritte zur Mitwirkung
+heranziehen.22
+
+§ 53. Kommissionssitzungen sind nicht öffentlich.
+
+Öffentlichkeit
+Behandlung
+von Vorlagen
+
+§ 53 a.52 Die Kommissionen behandeln die ihnen zugewiesenen
+Vorlagen des Regierungsrates ohne Verzug.
+
+3. Fraktionen
+Fraktionsbildung
+
+§ 54. 1 Mindestens fünf Mitglieder des Kantonsrates können sich
+zu einer Fraktion zusammenschliessen.
+2 Jedes Mitglied des Kantonsrates kann nur einer Fraktion angehören.
+3 Die Fraktionen können Sekretariate einrichten. Das Geschäftsreglement5 des Kantonsrates bestimmt die Kommissionsunterlagen,
+die den Fraktionssekretariaten zugestellt werden können. Die Zustellung an ein Sekretariat setzt voraus, dass sich dessen Mitarbeitende zur
+Wahrung der Vertraulichkeit verpflichtet haben.52
+
+Beitrag
+
+§ 55. 1 Die Fraktionen erhalten einen Beitrag an die Auslagen
+ihrer Tätigkeit. Dieser setzt sich zusammen aus einem Grundbetrag
+und einem Zuschlag für jedes Fraktionsmitglied.
+2 Der Rat setzt die Entschädigung fest6.
+
+Interfraktionelle
+Konferenz
+
+§ 56.53 1 Die Interfraktionelle Konferenz besteht aus zwei Mitgliedern jeder Fraktion.
+2 Sie konstituiert sich selbst.
+3 Sie ist insbesondere zuständig für die Vorbereitung der durch den
+Rat vorzunehmenden Wahlen.
 
 IV. Schlussbestimmungen
 Geschäftsreglement
@@ -1119,21 +1143,23 @@ bisherigen
 Rechts
 
 § 58. Das Gesetz über die Haftung des Staates und der Gemeinden sowie ihrer Behörden und Beamten (Haftungsgesetz) vom 14. September 19694 wird wie folgt geändert: . . .15
+26
 
-Aufhebung
+Kantonsratsgesetz (KRG)
+
+171.1
+
+§ 59. Das Gesetz über die Organisation und die Geschäftsord- Aufhebung
 bisherigen
+nung des Kantonsrates vom 26. September 1971 wird aufgehoben.
 Rechts
 
-§ 59. Das Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates vom 26. September 1971 wird aufgehoben.
-
-Übergangsbestimmung
-
-§ 60. Vor Inkrafttreten dieses Gesetzes eingereichte parlamentarische Vorstösse werden nach altem Recht behandelt.
-
-Inkrafttreten
-
+§ 60. Vor Inkrafttreten dieses Gesetzes eingereichte parlamenta- Übergangsbestimmung
+rische Vorstösse werden nach altem Recht behandelt.
 § 61. 1 Dieses Gesetz untersteht der Volksabstimmung.
 2 Der Kantonsrat bestimmt den Zeitpunkt des Inkrafttretens16.
+
+Inkrafttreten
 
 Übergangsbestimmung zur Änderung vom 23. April 2012 (OS 68, 133)
 Hat der Kantonsrat vor Inkrafttreten dieser Gesetzesänderung eine
@@ -1153,18 +1179,8 @@ LS 101.
 10 LS 732.1.
 11 LS 951.1.
 12 SR 101.
-2
-
-26
-
-Kantonsratsgesetz (KRG)
-
-171.1
-
-13
-
-SR 272.
-SR 311.0.
+13 SR 272.
+14 SR 311.0.
 15 Text siehe OS 48, 158.
 16 In Kraft seit 1. Oktober 1981 (OS 48, 181).
 17 Eingefügt durch G vom 8. Dezember 1991 (OS 52, 56). In Kraft seit 25. Juli
@@ -1173,7 +1189,18 @@ SR 311.0.
 1992 (OS 52, 159).
 19 Fassung gemäss G vom 24. September 1995 (OS 53, 290). In Kraft seit 1. Januar 1996 (OS 53, 293).
 20 Fassung gemäss G vom 27. September 1998 (OS 54, 793). In Kraft seit 1. Januar 1999 (OS 54, 904).
-21 Eingefügt durch G vom 29. November 1998 (OS 55, 77). In Kraft seit 31. Mai
+2
+
+1. 1. 17 - 95
+
+27
+
+171.1
+21
+
+Kantonsratsgesetz (KRG)
+
+Eingefügt durch G vom 29. November 1998 (OS 55, 77). In Kraft seit 31. Mai
 1999 (OS 55, 179).
 22 Fassung gemäss G vom 29. November 1998 (OS 55, 77). In Kraft seit 31. Mai
 1999 (OS 55, 179).
@@ -1204,18 +1231,7 @@ Kraft seit 1. April 2008.
 seit 1. April 2008.
 37 Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar
 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
-14
-
-1. 1. 15 - 87
-
-27
-
-171.1
-38
-
-Kantonsratsgesetz (KRG)
-
-Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar
+38 Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar
 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
 39 Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63,
 317).
@@ -1225,7 +1241,16 @@ Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar
 In Kraft seit 1. Januar 2010 (OS 63, 152).
 42 Fassung gemäss G über die politischen Rechte vom 14. September 2009 (OS
 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
-43 Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+
+28
+
+Kantonsratsgesetz (KRG)
+
+171.1
+
+43
+
+Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
 44 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
@@ -1243,8 +1268,8 @@ der interkantonalen und internationalen Zusammenarbeit vom 10. September
 50 Fassung gemäss G über den verstärkten Einbezug des Kantonsrates im Bereich
 der interkantonalen und internationalen Zusammenarbeit vom 10. September
 2012 (OS 68, 103; ABl 2011, 1270). In Kraft seit 1. April 2013.
-51 Fassung gemäss Gesetz über die politischen Rechte vom 23. April 2012 (OS 68,
-133; ABl 2011, 3157). In Kraft seit 1. Mai 2013.
+51 Fassung gemäss G über die politischen Rechte vom 23. April 2012 (OS 68, 133;
+ABl 2011, 3157). In Kraft seit 1. Mai 2013.
 52 Eingefügt durch G vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In
 Kraft seit 6. Mai 2013.
 53 Fassung gemäss G vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In
@@ -1253,23 +1278,15 @@ Kraft seit 6. Mai 2013.
 Kraft seit 6. Mai 2013.
 55 Nummerierung gemäss G vom 17. Dezember 2012 (OS 68, 149; ABl 2012,
 189). In Kraft seit 6. Mai 2013.
-
-28
-
-Kantonsratsgesetz (KRG)
-
-171.1
-
-56
-
-Eingefügt durch Gesetz über die Stärkung der Informationsrechte der Aufsichtskommissionen vom 26. Mai 2014 (OS 69, 482; ABl 2014-01-10). In Kraft
+56 Eingefügt durch G über die Stärkung der Informationsrechte der Aufsichtskommissionen vom 26. Mai 2014 (OS 69, 482; ABl 2014-01-10). In Kraft seit
+1. Januar 2015.
+57 Fassung gemäss G über die Stärkung der Informationsrechte der Aufsichtskommissionen vom 26. Mai 2014 (OS 69, 482; ABl 2014-01-10). In Kraft seit
+1. Januar 2015.
+58 Nummerierung gemäss G über die Stärkung der Informationsrechte der Aufsichtskommissionen vom 26. Mai 2014 (OS 69, 482; ABl 2014-01-10). In Kraft
 seit 1. Januar 2015.
-57 Fassung gemäss Gesetz über die Stärkung der Informationsrechte der Aufsichtskommissionen vom 26. Mai 2014 (OS 69, 482; ABl 2014-01-10). In Kraft
-seit 1. Januar 2015.
-58 Nummerierung gemäss Gesetz über die Stärkung der Informationsrechte der
-Aufsichtskommissionen vom 26. Mai 2014 (OS 69, 482; ABl 2014-01-10). In
-Kraft seit 1. Januar 2015.
+59 Eingefügt durch G vom 16. November 2015 (OS 71, 437; ABl 2015-03-27). In
+Kraft seit 1. Februar 2017.
 
-1. 1. 15 - 87
+1. 1. 17 - 95
 
 29
