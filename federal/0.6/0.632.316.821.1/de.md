@@ -4,6153 +4,1556 @@ sr: "0.632.316.821.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/606"
 title: "Landwirtschaftsabkommen vom 17. Dezember 2009 zwischen der Schweizerischen Eidgenossenschaft und der Republik Serbien (mit Anhängen)"
 lang: "de"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/606/20101001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-606-20101001-de-pdf-a.pdf"
-format: "pdf"
+version: "2017-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/606/20170201/de/xml/fedlex-data-admin-ch-eli-cc-2010-606-20170201-de-xml-1.xml"
+format: "akn"
 ---
 
 0.632.316.821.1
 
-Übersetzung1
+AS **2010** 4159; BBl **2010** 479
 
-Landwirtschaftsabkommen
-zwischen der Schweizerischen Eidgenossenschaft und
-der Republik Serbien
-Abgeschlossen am 17. Dezember 2009
-Von der Bundesversammlung genehmigt am 15. März 20102
-In Kraft getreten am 1. Oktober 2010
+Übersetzung*[^1]*
 
-(Stand am 1. Oktober 2010)
+Landwirtschaftsabkommen <br>zwischen der Schweizerischen Eidgenossenschaft und <br>der Republik Serbien
 
-Art. 1
+Abgeschlossen am 17. Dezember 2009 <br>Von der Bundesversammlung genehmigt am 15. März 2010[^2] <br>In Kraft getreten am 1. Oktober 2010
 
-Anwendungs- und Geltungsbereich
+(Stand am 1. Februar 2017)
 
-1. Dieses Abkommen über den Handel mit landwirtschaftlichen Erzeugnissen
-zwischen der Schweizerischen Eidgenossenschaft (nachfolgend als «Schweiz»
-bezeichnet) und der Republik Serbien (nachfolgend als «Serbien» bezeichnet) wird
-abgeschlossen im Anschluss an das am 17. Dezember 20093 unterzeichnete Freihandelsabkommen zwischen den EFTA-Staaten und Serbien (nachfolgend als «das
-Freihandelsabkommen» bezeichnet), insbesondere nach Artikel 6 Absatz 2 des
-Freihandelsabkommens.
-2. Dieses Abkommen gilt ebenso für das Fürstentum Liechtenstein, so lange der
-Zollunionsvertrag vom 29. März 19234 zwischen der Schweiz und dem Fürstentum
-Liechtenstein in Kraft ist.
-Art. 2
+###### Art. 1 Anwendungs- und Geltungsbereich
 
-Zollkonzessionen
+<sup>1.</sup> Dieses Abkommen über den Handel mit landwirtschaftlichen Erzeugnissen zwischen der Schweizerischen Eidgenossenschaft (nachfolgend als «Schweiz» bezeichnet) und der Republik Serbien (nachfolgend als «Serbien» bezeichnet) wird abgeschlossen im Anschluss an das am 17. Dezember 2009[^3] unterzeichnete Freihandelsabkommen zwischen den EFTA-Staaten und Serbien (nachfolgend als «das Freihandelsabkommen» bezeichnet), insbesondere nach Artikel 6 Absatz 2 des Freihandelsabkommens.
+
+<sup>2.</sup> Dieses Abkommen gilt ebenso für das Fürstentum Liechtenstein, so lange der Zollunionsvertrag vom 29. März 1923[^4] zwischen der Schweiz und dem Fürstentum Liechtenstein in Kraft ist.
+
+###### Art. 2 Zollkonzessionen
 
 Serbien gewährt Zollkonzessionen auf landwirtschaftliche Erzeugnisse schweizerischen Ursprungs nach Anhang 1. Die Schweiz gewährt Zollkonzessionen auf landwirtschaftliche Erzeugnisse serbischen Ursprungs nach Anhang 2.
-Art. 3
 
-Ursprungsregeln und Zollverfahren
+###### Art. 3 Ursprungsregeln und Zollverfahren
 
-1. Die Ursprungsregeln und die Bestimmungen zur Zusammenarbeit in Zollangelegenheiten in Protokoll B des Freihandelsabkommens gelten für dieses Abkommen
-unter Vorbehalt der Ausnahme nach Absatz 2. Jeder Verweis auf «EFTA-Staaten»
-in diesem Protokoll ist als Verweis auf die Schweiz zu verstehen.
-2. Für den Zweck dieses Abkommens gelten Artikel 3 und 4 von Protokoll B des
-Freihandelsabkommens nicht für unter dieses Abkommen fallende Erzeugnisse, die
-von einem EFTA-Staat in einen anderen ausgeführt werden.
+<sup>1.</sup> Die Ursprungsregeln und die Bestimmungen zur Zusammenarbeit in Zollangelegenheiten in Protokoll B des Freihandelsabkommens gelten für dieses Abkommen unter Vorbehalt der Ausnahme nach Absatz 2. Jeder Verweis auf «EFTA-Staaten» in diesem Protokoll ist als Verweis auf die Schweiz zu verstehen.
 
-AS 2010 4159; BBl 2010 479
-1
-Übersetzung des englischen Originaltextes.
-2
-Art. 1 Abs. 1 Bst. b des BB vom 15. März 2010 (AS 2010 4135).
-3
-SR 0.632.316.821
-4
-SR 0.631.112.514
+<sup>2.</sup> Für den Zweck dieses Abkommens gelten Artikel 3 und 4 von Protokoll B des Freihandelsabkommens nicht für unter dieses Abkommen fallende Erzeugnisse, die von einem EFTA-Staat in einen anderen ausgeführt werden.
 
-1
+###### Art. 4 Dialog
 
-0.632.316.821.1
-Art. 4
+Die Vertragsparteien untersuchen alle Schwierigkeiten, die sich aus dem gegenseitigen Handel mit landwirtschaftlichen Erzeugnissen ergeben könnten, und sind bestrebt, angemessene Lösungen zu finden.
 
-Zollbehandlung EFTA
+###### Art. 5 Weitere Liberalisierung
 
-Dialog
+Die Vertragsparteien verpflichten sich, ihre Bemühungen zur Erreichung einer weiteren Liberalisierung ihres Handels mit landwirtschaftlichen Erzeugnissen fortzuführen, wobei sie die Struktur dieses Handels zwischen ihnen, die besondere Empfindlichkeit solcher Erzeugnisse und die Entwicklung der Landwirtschaftspolitik auf beiden Seiten berücksichtigen. Auf Ersuchen einer Vertragspartei konsultieren die Vertragsparteien einander um dieses Ziel einschliesslich durch Verbesserungen beim Marktzugang durch Senkung oder Aufhebung von Zöllen auf landwirtschaftliche Erzeugnisse und durch Ausdehnung des Bereichs von landwirtschaftlichen Erzeugnissen, die von diesem Abkommen erfasst werden, zu erreichen.
 
-Die Vertragsparteien untersuchen alle Schwierigkeiten, die sich aus dem gegenseitigen Handel mit landwirtschaftlichen Erzeugnissen ergeben könnten, und sind
-bestrebt, angemessene Lösungen zu finden.
-Art. 5
+###### Art. 6 WTO-Übereinkommen über die Landwirtschaft
 
-Weitere Liberalisierung
+Die Vertragsparteien bekräftigen ihre Rechte und Pflichten aus dem WTO-Übereinkommen über die Landwirtschaft[^5].
 
-Die Vertragsparteien verpflichten sich, ihre Bemühungen zur Erreichung einer
-weiteren Liberalisierung ihres Handels mit landwirtschaftlichen Erzeugnissen fortzuführen, wobei sie die Struktur dieses Handels zwischen ihnen, die besondere
-Empfindlichkeit solcher Erzeugnisse und die Entwicklung der Landwirtschaftspolitik auf beiden Seiten berücksichtigen. Auf Ersuchen einer Vertragspartei konsultieren die Vertragsparteien einander um dieses Ziel einschliesslich durch Verbesserungen beim Marktzugang durch Senkung oder Aufhebung von Zöllen auf
-landwirtschaftliche Erzeugnisse und durch Ausdehnung des Bereichs von landwirtschaftlichen Erzeugnissen, die von diesem Abkommen erfasst werden, zu erreichen.
-Art. 6
+###### Art. 7 Bestimmungen des Freihandelsabkommens
 
-WTO-Übereinkommen über die Landwirtschaft
+Die Bestimmungen zum territorialen Anwendungsbereich (Art. 3), zu zentralen, regionalen und lokalen Regierungen (Art. 4), mengenmässige Beschränkungen (Art. 10), gesundheitspolizeilichen und pflanzenschutzrechtlichen Massnahmen (Art. 12), technischen Vorschriften (Art. 13), Antidumping (Art. 18) und bilateralen Schutzmassnahmen (Art. 21) des Freihandelsabkommens gelten ebenso wie dessen Kapitel 8[^6] über die Streitbeilegung *mutatis mutandis* zwischen den Vertragsparteien dieses Abkommens.
 
-Die Vertragsparteien bekräftigen ihre Rechte und Pflichten aus dem WTO-Übereinkommen über die Landwirtschaft5.
-Art. 7
+###### Art. 8 Inkrafttreten und Verhältnis zwischen diesem Abkommen und <br>dem Freihandelsabkommen
 
-Bestimmungen des Freihandelsabkommens
+Dieses Abkommen tritt zum selben Zeitpunkt in Kraft oder wird zum selben Zeitpunkt vorläufig angewendet, wie das Freihandelsabkommen zwischen der Schweiz und Serbien in Kraft tritt oder vorläufig angewendet wird. Dieses Abkommen bleibt so lange in Kraft, wie das Freihandelsabkommen zwischen ihnen in Kraft bleibt.
 
-Die Bestimmungen zum territorialen Anwendungsbereich (Art. 3), zu zentralen,
-regionalen und lokalen Regierungen (Art. 4), mengenmässige Beschränkungen
-(Art. 10), gesundheitspolizeilichen und pflanzenschutzrechtlichen Massnahmen
-(Art. 12), technischen Vorschriften (Art. 13), Antidumping (Art. 18) und bilateralen
-Schutzmassnahmen (Art. 21) des Freihandelsabkommens gelten ebenso wie dessen
-Kapitel 7 über die Streitbeilegung mutatis mutandis zwischen den Vertragsparteien
-dieses Abkommens.
-Art. 8
+*Zu Urkund dessen* haben die hierzu gehörig befugten Unterzeichnenden dieses Abkommen unterzeichnet.
 
-Inkrafttreten und Verhältnis zwischen diesem Abkommen und
-dem Freihandelsabkommen
-
-Dieses Abkommen tritt zum selben Zeitpunkt in Kraft oder wird zum selben Zeitpunkt vorläufig angewendet, wie das Freihandelsabkommen zwischen der Schweiz
-und Serbien in Kraft tritt oder vorläufig angewendet wird. Dieses Abkommen bleibt
-so lange in Kraft, wie das Freihandelsabkommen zwischen ihnen in Kraft bleibt.
-
-5
-
-2
-
-SR 0.632.20, Anhang 1A.3
-
-Landwirtschaftsabkommen mit Serbien
-
-0.632.316.821.1
-
-Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichnenden dieses
-Abkommen unterzeichnet.
 Geschehen zu Genf, am 17. Dezember 2009, in zwei Originalausfertigungen.
 
-Für die
-Schweizerische Eidgenossenschaft:
-
-Für die
-Republik Serbien:
-
-Doris Leuthard
-
-Mladan Dinkić
-
-3
+| Für die <br>Schweizerische Eidgenossenschaft: | Für die <br>Republik Serbien: |
+|---|---|
+| Doris Leuthard | Mladan Dinkić |
 
 Anhang 1
+
 (Art. 2)
 
-0.632.316.821.1
-
-Live horses, asses, mules and hinnies
-(except for slaughtering)
-
-Live bovine animals (except for slaughtering)
-
-Live swine (except for slaughtering)
-
-Live sheep and goats (except for slaughtering)
-
-Meat of bovine animals, fresh or chilled
-
-Meat of bovine animals, frozen
-
-Meat of swine, fresh, chilled or frozen
-
-Edible offal of bovine animals, swine, sheep, goats,
-horses, asses, mules or hinnies, fresh, chilled or frozen:
-– Of swine, fresh or chilled
-
-0101
-
-0102
-
-0103
-
-0104
-
-0201
-
-0202
-
-0203
-
-0206
-
-4
-
-0206 30 00 00
-
-Description of Products
-
-Tariff Code
-
-30 %
-
-30 %
-
-30 %
-
-30 %
-
-1%
-
-1%
-
-1%
-
-1–5 %
-
-25–44
-
-25–40
-
-26–50
-
-10 %
-
-10 %
-
-10 %
-
-10 %
-
-100 %
-
-100 %
-
-100 %
-
-100 %
-
-Ad valorem
-
-10 %
-
-10 %
-
-10 %
-
-Specific
-duty
-
-Quota
-
-Ad valorem
-
-Specific duty Seasonal
-in RSD/kg
-duty
-
-Duty reduction granted to Switzerland
-
-MFN Duty (Basic duties)
-
-Seasonal
-duty
-
-Wird vor, bei oder nach Inkrafttreten dieses Abkommens eine Zollsenkung erga omnes vorgenommen, ersetzen diese gesenkten Zollsätze die
-Ausgangszollsätze dieses Anhangs ab dem Zeitpunkt, zu dem diese Senkungen Anwendung finden, oder ab Inkrafttreten des Abkommens, sofern
-dies später erfolgt. Gesenkte Zollsätze werden auf eine Dezimalstelle oder, im Fall von spezifischen Zöllen, auf zwei Dezimalstellen gerundet.
-
-Zollkonzessionen Serbiens
-
-Zollbehandlung EFTA
-
-Meat and edible meat offal, salted, in brine, dried or
-smoked; edible flours and meals of meat or meat offal:
-– Meat of bovine animals
-
-0210
-
-Milk and cream, concentrated or containing added sugar
-or other sweetening matter
-
-Buttermilk, curdled milk and cream, yogurt, kephir and
-other fermented or acidified milk and cream, whether
-or not concentrated or containing added sugar or other
-sweetening matter or flavoured or containing added fruit,
-nuts or cocoa (other than those covered by Protocol A)
-
-Whey, whether or nor concentrated or containing added
-sugar or other sweetening matter; products consisting of
-natural milk constituents, whether or not containing added
-sugar or other sweetening matter, not elsewhere specified
-or included: whey powder
-
-Butter and other fats and oils derived from milk;
-dairy spreads
-
-Cheese and curd:
-– Other cheese:
-– – Other:
-– – – Emmentaler
-– – – Gruyère, Sbrinz
-
-0402
-
-0403
-
-0404
-
-0405
-
-0406
-0406 90
-
-5
-
-0406 90 13 00
-0406 90 15 00
-
-Milk and cream, not concentrated nor containing added
-sugar or other sweetening matter
-
-0401
-
-0210 20
-
-Description of Products
-
-Tariff Code
-
-Landwirtschaftsabkommen mit Serbien
-
-30 %
-30 %
-
-30 %
-
-20 %
-
-20 %
-
-20 %
-
-20 %
-
-30 %
-
-80
-80
-
-50–70
-
-10
-
-70
-
-8–10
-
-30
-
-100 %
-100 %
-
-10 %
-
-10 %
-
-20 %
-
-10 %
-
-10 %
-
-20 %
-
-100 %
-100 %
-
-20 %
-
-20 %
-
-20 %
-
-10 %
-
-20 %
-
-Specific
-duty
-
-Quota
-
-Ad valorem
-
-Duty reduction granted to Switzerland
-
-Ad valorem
-
-Specific duty Seasonal
-in RSD/kg
-duty
-
-MFN Duty (Basic duties)
-
-Seasonal
-duty
-
-0.632.316.821.1
-
-– – – Bergkäse, Appenzell
-– – – Fromage fribourgeois, Vacherin Mont d’Or
-and Tête de Moine
-– – – Glarus herb cheese (known as Schabziger) made
-from skimmed milk and mixed with finely ground
-herbs
-– – – Tilsit
-– – – Butterkäse
-– – – Brie
-
-Natural honey
-
-Guts, bladders and stomachs of animals (other than fish),
-whole and pieces thereof, fresh, chilled, frozen, salted, in
-brine, dried or smoked
-
-Animal products not elsewhere specified or included; dead
-animals of Chapter 1 or 3, unfit for human consumption:
-Bovine semen
-
-Seed potatoes, fresh or chilled
-
-Vegetables (uncooked or cooked by steaming or boiling in
-water), frozen (other than those covered by Protocol A)
-
-Dried vegetables, whole, cut, sliced, broken or in powder,
-but not further prepared, onions
-– Mushrooms, wood ears (Auricularia spp.),
-jelly fungi (Tremella spp.) and truffles:
-– – Mushrooms of the genus Agaricus
-– – Wood ears (Auricularia spp.)
-
-0406 90 17 00
-0406 90 18 00
-
-0409
-
-0504
-
-0511 10 00 00
-
-0701 10
-
-0710
-
-0712 20 00 00
-
-6
-
-0712 31 00 00
-0712 32 00 00
-
-0406 90 25 00
-0406 90 27 00
-0406 90 84 00
-
-0406 90 19 00
-
-Description of Products
-
-Tariff Code
-
-Zollbehandlung EFTA
-
-20 %
-20 %
-
-20 %
-
-15–20 %
-
-5%
-
-3–5 %
-
-3%
-
-30 %
-
-30 %
-30 %
-30 %
-
-30 %
-
-30 %
-30 %
-
-15–18
-
-15
-
-80
-80
-80
-
-80
-
-80
-80
-
-40 %
-40 %
-
-40 %
-
-40 %
-
-100 %
-
-100 %
-
-100 %
-
-20 %
-
-100 %
-100 %
-100 %
-
-150 tons 100 %
-in total
-
-100 %
-100 %
-
-40 %
-
-100 %
-
-100 %
-100 %
-100 %
-
-100 %
-
-100 %
-100 %
-
-Specific
-duty
-
-Quota
-
-Ad valorem
-
-Duty reduction granted to Switzerland
-
-Ad valorem
-
-Specific duty Seasonal
-in RSD/kg
-duty
-
-MFN Duty (Basic duties)
-
-Seasonal
-duty
-
-0.632.316.821.1
-
-20 %
-20 %
-
-10 %
-10 %
-20 %
-
-10 %
-
-Fruit and nuts, uncooked or cooked by steaming or boiling
-in water, frozen, whether or not containing added sugar or
-other sweetening matter:
-– Strawberries:
-– – Containing added sugar or other sweetening matter:
-– – – With a sugar content exceeding 13 % by weight
-– – – Other
-– – Other
-– Raspberries, blackberries, mulberries, loganberries,
-black-, white- or red-currants and gooseberries:
-– – Containing added sugar or other sweetening matter
-
-– – Other:
-– – – Raspberries
-
-– – – Black-currants
-– – – Red-currants
-– – – – Blackberries
-
-– – – – Mulberries
-
-0811
-
-7
-
-0811 20 31 10
-0811 20 31 20
-0811 20 31 30
-0811 20 31 40
-0811 20 31 50
-0811 20 31 90
-0811 20 39 00
-0811 20 51 00
-0811 20 59 11
-0811 20 59 12
-0811 20 59 13
-0811 20 59 19
-0811 20 59 90
-
-0811 20 11 00
-0811 20 19 00
-
-0811 10 11
-0811 10 19
-0811 10 90
-0811 20
-
-0811 10
-
-Apples, pears and quinces, fresh
-
-0808
-
-15 %
-20 %
-20 %
-
-15 %
-
-20 %
-20 %
-10 %
-
-– – Jelly fungi (Tremella spp.)
-– – Other
-– Other vegetables; mixtures of vegetables
-
-0712 33 00 00
-0712 39 00 00
-0712 90
-10
-
-20
-
-50 %
-
-50 %
-50 %
-100 %
-
-100 %
-
-50 %
-
-50 %
-50 %
-50 %
-
-33 %
-
-20 %
-40 %
-40 %
-33 %
-
-Specific
-duty
-
-Quota
-
-Ad valorem
-
-Duty reduction granted to Switzerland
-
-Specific duty Seasonal
-in RSD/kg
-duty
-
-Ad valorem
-
-0%
-
-Seasonal
-duty
-
-0.632.316.821.1
-
-MFN Duty (Basic duties)
-
-Description of Products
-
-Tariff Code
-
-Landwirtschaftsabkommen mit Serbien
-
-10 %
-15 %
-20 %
-
-– – – Tropical fruit and tropical nuts
-– – – Other:
-– – – Apricots, Peaches
-
-– – – – Other
-
-Vegetable saps and extracts; pectic substances, pectinates
-and pectates; agar-agar and other mucilages and
-thickeners, whether or not modified, derived from vegetable products:
-– – Other (Other than those covered by Protocol A)
-
-1302
-
-8
-
-1302 19
-
-Lac; natural gums, resins, gum-resins and oleoresins
-(for example, balsams)
-
-3%
-
-1%
-
-20 %
-
-50 %
-
-20 %
-
-– – – Cherries
-
-Starches; inulin:
-– Starches:
-– – Maize (corn) starch
-
-50 %
-
-10 %
-
-– – Other:
-– – – Fruit of the species Vaccinium
-
-100 %
-
-100 %
-
-20 %
-
-50 %
-
-50 %
-
-50 %
-
-50 %
-
-10 %
-
-1301
-
-1108 12 00 00
-
-1108
-
-0811 90 50 00
-0811 90 70 00
-0811 90 75 10
-0811 90 75 20
-0811 90 75 90
-0811 90 80 00
-0811 90 85 00
-0811 90 95
-0811 90 95 10
-0811 90 95 20
-0811 90 95 90
-
-50 %
-
-10 %
-
-0811 20 90 00
-0811 90
-0811 90 11 00
-0811 90 19 00
-0811 90 31 00
-0811 90 39 00
-
-Specific
-duty
-
-Quota
-
-Ad valorem
-
-Duty reduction granted to Switzerland
-
-Specific duty Seasonal
-in RSD/kg
-duty
-
-Ad valorem
-
-Seasonal
-duty
-
-0.632.316.821.1
-
-MFN Duty (Basic duties)
-
-– – – Other
-– Other:
-– – Containing added sugar or other sweetening
-matter
-
-Description of Products
-
-Tariff Code
-
-Zollbehandlung EFTA
-
-Margarine; edible mixtures or preparations of animal or
-vegetable fats or oils or of fractions of different fats or oils
-of this Chapter, other than edible fats or oils or their
-fractions of heading No 1516:
-– Other:
-– – Other:
-– – – Fixed vegetable oils, fluid, mixed
-– – – Other
-
-1517
-
-Vegetables, fruit, nuts and other edible parts of plants,
-prepared or preserved by vinegar or acetic acid:
-– Other:
-– – Mango chutney
-
-2001
-
-Other vegetables prepared or preserved otherwise than
-by vinegar or vinegar or acetic acid, frozen, other than
-products of heading 2006
-
-2004
-
-9
-
-Mushrooms and truffles, prepared or preserved otherwise
-than by vinegar or acetic acid
-
-2003
-
-2002 10
-
-2002
-
-Tomatoes prepared or preserved otherwise than
-by vinegar or acetic acid:
-– Tomatoes, whole or in pieces
-
-Other prepared or preserved meat, meat offal or blood
-
-1602
-
-2001 90
-2001 90 10 00
-
-Sausages and similar products, of meat, meat offal or
-blood; food preparations based on these products
-
-1601
-
-1517 90 91 00
-1517 90 99 00
-
-1517 90
-
-Description of Products
-
-Tariff Code
-
-Landwirtschaftsabkommen mit Serbien
-
-20 %
-
-20 %
-
-20 %
-
-20 %
-
-30 %
-
-30 %
-
-30 %
-30 %
-
-40
-
-40
-
-20 %
-
-50 %
-
-25 %
-
-50 %
-
-30 %
-
-30 %
-
-20 %
-20 %
-
-30 %
-
-30 %
-
-Specific
-duty
-
-Quota
-
-Ad valorem
-
-Duty reduction granted to Switzerland
-
-Ad valorem
-
-Specific duty Seasonal
-in RSD/kg
-duty
-
-MFN Duty (Basic duties)
-
-Seasonal
-duty
-
-0.632.316.821.1
-
-Vegetables, fruit, nuts, fruit-peel and other parts of plants,
-preserved by of plants, preserved by sugar (drained, glacé
-or crystallized):
-– Ginger
-– Other:
-– – With a sugar content exceeding 13 % by weight:
-– – – Cherries
-– – – Tropical fruit and tropical nuts
-– – – Other
-– – Other:
-– – – Tropical fruit and tropical nuts
-– – – Other
-
-2006 00
-
-30 %
-100 %
-
-20 %
-20 %
-5%
-
-– – – Of a Brix value not exceeding 67
-
-– – Not frozen, of a Brix value not exceeding 20
-– – Other:
-– – – Of a Brix value exceeding 67
-
-10
-
-30 %
-
-100 %
-
-5%
-
-2009 11
-2009 11 11 00
-2009 11 19 00
-2009 11 91 00
-2009 11 99 00
-2009 12 00 00
-2009 19
-2009 19 11 00
-2009 19 19 00
-2009 19 91 00
-
-Fruit juices (including grape must) and vegetable juices,
-unfermented and not containing added spirit, whether or
-not containing added sugar or other sweetening matter:
-– Orange juice:
-– – Frozen:
-– – – Of a Brix value exceeding 67
-
-20 %
-
-2009
-
-20 %
-
-50 %
-40 %
-
-40 %
-50 %
-40 %
-
-20 %
-
-Fruit, nuts and other edible parts of plants, otherwise
-prepared or preserved, whether or not containing added
-sugar or other sweetining matter or spirit, not elsewhere
-specified or included
-
-20 %
-20 %
-
-20 %
-20 %
-20 %
-
-20 %
-
-Specific
-duty
-
-Quota
-
-Ad valorem
-
-Duty reduction granted to Switzerland
-
-Specific duty Seasonal
-in RSD/kg
-duty
-
-Ad valorem
-
-Seasonal
-duty
-
-0.632.316.821.1
-
-MFN Duty (Basic duties)
-
-2008
-
-2006 00 91 00
-2006 00 99 00
-
-2006 00 31 00
-2006 00 35 00
-2006 00 38 00
-
-2006 00 10 00
-
-Description of Products
-
-Tariff Code
-
-Zollbehandlung EFTA
-
-11
-
-2009 31
-2009 39
-2009 39 11 00
-2009 39 19 00
-2009 39 31 00
-2009 39 39 00
-2009 39 51 00
-2009 39 55 00
-2009 39 59 00
-2009 39 91 00
-2009 39 95 00
-2009 39 99 00
-2009 41
-2009 49
-2009 50
-2009 61
-2009 69
-2009 71
-2009 79
-2009 80
-2009 90
-2009 90 11 00
-2009 90 19 00
-2009 90 21 00
-2009 90 29 00
-
-2009 21 00 00
-2009 29
-
-100 %
-
-30 %
-30 %
-
-5%
-20 %
-
-20 %
-20 %
-20 %
-20 %
-20 %
-20 %
-
-– – – Of a Brix value exceeding 20 but not exceeding 67
-
-– Pineapple juice
-
-– Tomato juice
-– Grape juice (including grape must)
-
-– Apple juice
-
-– Juice of any other single fruit or vegetable
-– Mixtures of juices:
-– – Of a Brix value exceeding 67
-
-30 %
-
-30 %
-30 %
-
-30 %
-
-30 %
-
-30 %
-30 %
-
-30 %
-
-30 %
-
-20 %
-20 %
-
-20 %
-
-20 %
-
-2009 19 98 00
-
-Specific
-duty
-
-Quota
-
-Ad valorem
-
-Duty reduction granted to Switzerland
-
-Specific duty Seasonal
-in RSD/kg
-duty
-
-Ad valorem
-
-Seasonal
-duty
-
-0.632.316.821.1
-
-MFN Duty (Basic duties)
-
-– – – Of a Brix value not exceeding 67
-– Grapefruit (including pomelo) juice:
-– – Of a Brix value not exceeding 20
-– – Other
-– Juice of any other single citrus fruit:
-– – Of a Brix value not exceeding 20:
-– – Other:
-– – – Of a Brix value exceeding 67
-
-Description of Products
-
-Tariff Code
-
-Landwirtschaftsabkommen mit Serbien
-
-Other fermented beverages (for example, cider, perry,
-mead); mixtures of fermented beverages and mixtures of
-fermented beverages and non-alcoholic beverages, not
-elsewhere specified or included
-
-2206
-
-12
-
-Wine of fresh grapes, including fortified wines; grape must
-other than that of heading 2009
-
-– – – Other:
-– – – – Of a value exceeding 30 Euro per 100 kg net
-weight:
-– – – – – Mixtures of citrus fruit juices and pineapple
-juice
-– – – – – Other:
-– – – – – – Containing added sugar
-– – – – – – Other
-– – – – Of a value not exceeding Euro 30 per 100 kg net
-weight
-
-– – Of a Brix value not exceeding 67:
-– – – Mixtures of apple and pear juice
-
-Description of Products
-
-2204
-
-2009 90 51 00
-2009 90 59 00
-2009 90 71 00
-2009 90 73 00
-2009 90 79 00
-2009 90 92 00
-2009 90 94 00
-2009 90 95 00
-2009 90 96 00
-2009 90 97 00
-2009 90 98 00
-
-2009 90 41 00
-2009 90 49 00
-
-2009 90 31 00
-2009 90 39 00
-
-Tariff Code
-
-Zollbehandlung EFTA
-
-30 %
-
-30 %
-
-20 %
-20 %
-20 %
-
-20 %
-
-20 %
-
-10 %
-
-33 %
-
-30 %
-40 %
-30 %
-
-30 %
-
-30 %
-
-Specific
-duty
-
-Quota
-
-Ad valorem
-
-Duty reduction granted to Switzerland
-
-Ad valorem
-
-Specific duty Seasonal
-in RSD/kg
-duty
-
-MFN Duty (Basic duties)
-
-Seasonal
-duty
-
-0.632.316.821.1
-
-13
-
-2309 90 99 00
-
-2309 90 95 00
-
-2309 90 91 00
-
-2309.90 31 00
-2309.90 33 00
-2309.90 35 00
-2309.90 39 00
-2309.90 41 00
-2309.90 43 00
-2309.90 49 00
-2309.90 51 00
-2309.90 53 00
-2309.90 59 00
-2309.90 70 00
-
-2309
-2309.10
-2309.90
-2309.90 10 00
-2309.90 20 00
-
-– – – Other:
-– – – – Beet-pulp with added molasses
-– – – – Other:
-– – – – – Containing by weight 49 % or more of choline
-chloride, on an organic or inorganic base
-– – – – – Other
-
-Preparations of a kind used in animal feeding
-– Dog or cat food, put up for retail sale
-– Other:
-– – Fish or marine mammal solubles
-– – Products referred to in additional note 5 to
-this chapter
-– – Other, including premixes:
-– – – Containing starch, glucose, glucose syrup,
-maltodextrine or maltodextrine syrup
-of subheadings 1702 30 51 to 1702 30 99,
-1702 40 90, 1702 90 50 and 2106 90 55 or milk
-products
-
-Undenatured ethyl alcohol of an alcoholic strength by
-volume of 80 % vol or higher; ethyl alcohol and other
-spirits, denatured,of any strength:
-– Undenatured ethyl alcohol of an alcoholic strength
-by volume of 80 % vol or higher
-
-2207
-
-2207 10 00 00
-
-Description of Products
-
-Tariff Code
-
-Landwirtschaftsabkommen mit Serbien
-
-20 %
-
-15 %
-
-15 %
-
-15 %
-
-30 %
-
-20 %
-
-20 %
-
-20 %
-
-20 %
-20 %
-
-20 %
-20 %
-
-10 %
-
-20 %
-
-30
-
-20 %
-
-30 %
-
-10 %
-
-Specific
-duty
-
-Quota
-
-Ad valorem
-
-Duty reduction granted to Switzerland
-
-Ad valorem
-
-Specific duty Seasonal
-in RSD/kg
-duty
-
-MFN Duty (Basic duties)
-
-Seasonal
-duty
-
-0.632.316.821.1
-
-14
-
-3504
-
-Peptones and their derivatives; other protein substances
-and their derivatives, not elsewhere specified or included;
-hide powder, whether or not chromed: protein concentrates
-
-Other manufactured tobacco and manufactured
-substitutes; «homogenized» or «reconstituted» tobacco;
-extracts and essences:
-– Other:
-– – «Homogenized» or «reconstituted» tobacco
-
-2403
-
-2403 91
-
-Description of Products
-
-Tariff Code
-
-Zollbehandlung EFTA
-
-1%
-
-30 %
-
-100 %
-
-17 %
-
-Specific
-duty
-
-Quota
-
-Ad valorem
-
-Duty reduction granted to Switzerland
-
-Ad valorem
-
-Specific duty Seasonal
-in RSD/kg
-duty
-
-MFN Duty (Basic duties)
-
-Seasonal
-duty
-
-0.632.316.821.1
-
-0.632.316.821.1
-
-Landwirtschaftsabkommen mit Serbien
+# Zollkonzessionen Serbiens
+
+Wird vor, bei oder nach Inkrafttreten dieses Abkommens eine Zollsenkung *erga omnes*vorgenommen, ersetzen diese gesenkten Zollsätze die Ausgangszollsätze dieses Anhangs ab dem Zeitpunkt, zu dem diese Senkungen Anwendung finden, oder ab Inkrafttreten des Abkommens, sofern dies später erfolgt. Gesenkte Zollsätze werden auf eine Dezimalstelle oder, im Fall von spezifischen Zöllen, auf zwei Dezimalstellen gerundet.
+
+| Tariff Code | Description of Products | MFN Duty (Basic duties) |  |  | Duty reduction granted to Switzerland |  |  |  |
+|---|---|---|---|---|---|---|---|---|
+|  |  | Ad valorem | Specific duty in RSD/kg | Seasonal duty | Quota | Ad valorem | Specific duty | Seasonal duty |
+| 0101 | Live horses, asses, mules and hinnies (except for slaughtering) | 1–5 % |  |  |  | 100 % |  |  |
+| 0102 | Live bovine animals (except for slaughtering) | 1 % |  |  |  | 100 % |  |  |
+| 0103 | Live swine (except for slaughtering) | 1 % |  |  |  | 100 % |  |  |
+| 0104 | Live sheep and goats (except for slaughtering) | 1 % |  |  |  | 100 % |  |  |
+| 0201 | Meat of bovine animals, fresh or chilled | 30 % | 26–50 |  |  | 10 % | 10 % |  |
+| 0202 | Meat of bovine animals, frozen | 30 % | 25–40 |  |  | 10 % | 10 % |  |
+| 0203 | Meat of swine, fresh, chilled or frozen | 30 % | 25–44 |  |  | 10 % | 10 % |  |
+| 0206 | Edible offal of bovine animals, swine, sheep, goats, horses, asses, mules or hinnies, fresh, chilled or frozen: |  |  |  |  |  |  |  |
+| 0206 30 00 00 | – Of swine, fresh or chilled | 30 % |  |  |  | 10 % |  |  |
+| 0210 | Meat and edible meat offal, salted, in brine, dried or smoked; edible flours and meals of meat or meat offal: |  |  |  |  |  |  |  |
+| 0210 20 | – Meat of bovine animals | 30 % | 30 |  |  | 20 % | 20 % |  |
+| 0401 | Milk and cream, not concentrated nor containing added sugar or other sweetening matter | 20 % | 8–10 |  |  | 10 % | 10 % |  |
+| 0402 | Milk and cream, concentrated or containing added sugar or other sweetening matter | 20 % | 70 |  |  | 10 % | 20 % |  |
+| 0403 | Buttermilk, curdled milk and cream, yogurt, kephir and other fermented or acidified milk and cream, whether or not concentrated or containing added sugar or other sweetening matter or flavoured or containing added fruit, nuts or cocoa (other than those covered by Protocol A) | 20 % | 10 |  |  | 20 % | 20 % |  |
+| 0404 | Whey, whether or nor concentrated or containing added sugar or other sweetening matter; products consisting of natural milk constituents, whether or not containing added sugar or other sweetening matter, not elsewhere specified or included: whey powder | 20 % |  |  |  | 10 % |  |  |
+| 0405 | Butter and other fats and oils derived from milk; dairy spreads | 30 % | 50–70 |  |  | 10 % | 20 % |  |
+| 0406 | Cheese and curd: |  |  |  |  |  |  |  |
+| 0406 90 | – Other cheese: |  |  |  |  |  |  |  |
+|  | – – Other: |  |  |  |  |  |  |  |
+| 0406 90 13 00 | – – – Emmentaler | 30 % | 80 |  |  | 100 % | 100 % |  |
+| 0406 90 15 00 | – – – Gruyère, Sbrinz | 30 % | 80 |  |  | 100 % | 100 % |  |
+| 0406 90 17 00 | – – – Bergkäse, Appenzell | 30 % | 80 |  | 150 tons in total | 100 % | 100 % |  |
+| 0406 90 18 00 | – – – Fromage fribourgeois, Vacherin Mont d’Or and Tête de Moine | 30 % | 80 |  |  | 100 % | 100 % |  |
+| 0406 90 19 00 | – – – Glarus herb cheese (known as Schabziger) made from skimmed milk and mixed with finely ground herbs | 30 % | 80 |  |  | 100 % | 100 % |  |
+| 0406 90 25 00 | – – – Tilsit | 30 % | 80 |  |  | 100 % | 100 % |  |
+| 0406 90 27 00 | – – – Butterkäse | 30 % | 80 |  |  | 100 % | 100 % |  |
+| 0406 90 84 00 | – – – Brie | 30 % | 80 |  |  | 100 % | 100 % |  |
+| 0409 | Natural honey | 30 % | 15 |  |  | 20 % | 100 % |  |
+| 0504 | Guts, bladders and stomachs of animals (other than fish), whole and pieces thereof, fresh, chilled, frozen, salted, in brine, dried or smoked | 3 % |  |  |  | 100 % |  |  |
+| 0511 10 00 00 | Animal products not elsewhere specified or included; dead animals of Chapter 1 or 3, unfit for human consumption: Bovine semen | 3–5 % |  |  |  | 100 % |  |  |
+| 0701 10 | Seed potatoes, fresh or chilled | 5 % |  |  |  | 100 % |  |  |
+| 0710 | Vegetables (uncooked or cooked by steaming or boiling in water), frozen (other than those covered by Protocol A) | 15–20 % | 15–18 |  |  | 40 % | 40 % |  |
+| 0712 20 00 00 | Dried vegetables, whole, cut, sliced, broken or in powder, but not further prepared, onions | 20 % |  |  |  | 40 % |  |  |
+|  | – Mushrooms, wood ears (Auricularia spp.), jelly fungi (Tremella spp.) and truffles: |  |  |  |  |  |  |  |
+| 0712 31 00 00 | – – Mushrooms of the genus Agaricus | 20 % |  |  |  | 40 % |  |  |
+| 0712 32 00 00 | – – Wood ears (Auricularia spp.) | 20 % |  |  |  | 40 % |  |  |
+| 0712 33 00 00 | – – Jelly fungi (Tremella spp.) | 20 % |  |  |  | 20 % |  |  |
+| 0712 39 00 00 | – – Other | 20 % |  |  |  | 40 % |  |  |
+| 0712 90 | – Other vegetables; mixtures of vegetables | 10 % |  |  |  | 40 % |  |  |
+| 0808 | Apples, pears and quinces, fresh | 15 % | 10 | 20 |  | 33 % | 33 % | 0 % |
+| 0811 | Fruit and nuts, uncooked or cooked by steaming or boiling in water, frozen, whether or not containing added sugar or other sweetening matter: |  |  |  |  |  |  |  |
+| 0811 10 | – Strawberries: |  |  |  |  |  |  |  |
+|  | – – Containing added sugar or other sweetening matter: |  |  |  |  |  |  |  |
+| 0811 10 11 | – – – With a sugar content exceeding 13 % by weight | 15 % |  |  |  | 50 % |  |  |
+| 0811 10 19 | – – – Other | 20 % |  |  |  | 50 % |  |  |
+| 0811 10 90 | – – Other | 20 % |  |  |  | 50 % |  |  |
+| 0811 20 | – Raspberries, blackberries, mulberries, loganberries, black-, white- or red-currants and gooseberries: |  |  |  |  |  |  |  |
+| 0811 20 11 00 0811 20 19 00 | – – Containing added sugar or other sweetening matter | 20 % |  |  |  | 50 % |  |  |
+|  | – – Other: |  |  |  |  |  |  |  |
+| 0811 20 31 10 0811 20 31 20 0811 20 31 30 0811 20 31 40 0811 20 31 50 0811 20 31 90 | – – – Raspberries | 20 % |  |  |  | 100 % |  |  |
+| 0811 20 39 00 | – – – Black-currants | 10 % |  |  |  | 50 % |  |  |
+| 0811 20 51 00 | – – – Red-currants | 10 % |  |  |  | 50 % |  |  |
+| 0811 20 59 11 0811 20 59 12 0811 20 59 13 0811 20 59 19 | – – – – Blackberries | 20 % |  |  |  | 100 % |  |  |
+| 0811 20 59 90 | – – – – Mulberries | 10 % |  |  |  | 50 % |  |  |
+| 0811 20 90 00 | – – – Other | 10 % |  |  |  | 50 % |  |  |
+| 0811 90 | – Other: |  |  |  |  |  |  |  |
+| 0811 90 11 00 0811 90 19 00 0811 90 31 00 0811 90 39 00 | – – Containing added sugar or other sweetening matter | 10 % |  |  |  | 50 % |  |  |
+|  | – – Other: |  |  |  |  |  |  |  |
+| 0811 90 50 00 0811 90 70 00 | – – – Fruit of the species Vaccinium | 10 % |  |  |  | 50 % |  |  |
+| 0811 90 75 10 0811 90 75 20 0811 90 75 90 0811 90 80 00 | – – – Cherries | 20 % |  |  |  | 50 % |  |  |
+| 0811 90 85 00 | – – – Tropical fruit and tropical nuts | 10 % |  |  |  | 50 % |  |  |
+| 0811 90 95 | – – – Other: |  |  |  |  |  |  |  |
+| 0811 90 95 10 0811 90 95 20 | – – – Apricots, Peaches | 15 % |  |  |  | 50 % |  |  |
+| 0811 90 95 90 | – – – – Other | 20 % |  |  |  | 50 % |  |  |
+| 1108 | Starches; inulin: |  |  |  |  |  |  |  |
+|  | – Starches: |  |  |  |  |  |  |  |
+| 1108 12 00 00 | – – Maize (corn) starch | 20 % |  |  |  | 20 % |  |  |
+| 1301 | Lac; natural gums, resins, gum-resins and oleoresins (for example, balsams) | 1 % |  |  |  | 100 % |  |  |
+| 1302 | Vegetable saps and extracts; pectic substances, pectinates and pectates; agar-agar and other mucilages and thickeners, whether or not modified, derived from vegetable products: |  |  |  |  |  |  |  |
+| 1302 19 | – – Other (Other than those covered by Protocol A) | 3 % |  |  |  | 100 % |  |  |
+| 1517 | Margarine; edible mixtures or preparations of animal or vegetable fats or oils or of fractions of different fats or oils of this Chapter, other than edible fats or oils or their fractions of heading No 1516: |  |  |  |  |  |  |  |
+| 1517 90 | – Other: |  |  |  |  |  |  |  |
+|  | – – Other: |  |  |  |  |  |  |  |
+| 1517 90 91 00 | – – – Fixed vegetable oils, fluid, mixed | 30 % |  |  |  | 20 % |  |  |
+| 1517 90 99 00 | – – – Other | 30 % |  |  |  | 20 % |  |  |
+| 1601 | Sausages and similar products, of meat, meat offal or blood; food preparations based on these products | 30 % | 40 |  |  | 30 % | 30 % |  |
+| 1602 | Other prepared or preserved meat, meat offal or blood | 30 % | 40 |  |  | 30 % | 30 % |  |
+| 2001 | Vegetables, fruit, nuts and other edible parts of plants, prepared or preserved by vinegar or acetic acid: |  |  |  |  |  |  |  |
+| 2001 90 | – Other: |  |  |  |  |  |  |  |
+| 2001 90 10 00 | – – Mango chutney | 20 % |  |  |  | 50 % |  |  |
+| 2002 | Tomatoes prepared or preserved otherwise than by vinegar or acetic acid: |  |  |  |  |  |  |  |
+| 2002 10 | – Tomatoes, whole or in pieces | 20 % |  |  |  | 25 % |  |  |
+| 2003 | Mushrooms and truffles, prepared or preserved otherwise than by vinegar or acetic acid | 20 % |  |  |  | 50 % |  |  |
+| 2004 | Other vegetables prepared or preserved otherwise than by vinegar or vinegar or acetic acid, frozen, other than products of heading 2006 | 20 % |  |  |  | 20 % |  |  |
+| 2006 00 10 00 | – Ginger | 20 % |  |  |  | 20 % |  |  |
+|  | – Other: |  |  |  |  |  |  |  |
+|  | – – With a sugar content exceeding 13 % by weight: |  |  |  |  |  |  |  |
+| 2006 00 31 00 | – – – Cherries | 20 % |  |  |  | 40 % |  |  |
+| 2006 00 35 00 | – – – Tropical fruit and tropical nuts | 20 % |  |  |  | 50 % |  |  |
+| 2006 00 38 00 | – – – Other | 20 % |  |  |  | 40 % |  |  |
+|  | – – Other: |  |  |  |  |  |  |  |
+| 2006 00 91 00 | – – – Tropical fruit and tropical nuts | 20 % |  |  |  | 50 % |  |  |
+| 2006 00 99 00 | – – – Other | 20 % |  |  |  | 40 % |  |  |
+| 2008 | Fruit, nuts and other edible parts of plants, otherwise prepared or preserved, whether or not containing added sugar or other sweetining matter or spirit, not elsewhere specified or included | 20 % |  |  |  | 20 % |  |  |
+| 2009 | Fruit juices (including grape must) and vegetable juices, unfermented and not containing added spirit, whether or not containing added sugar or other sweetening matter: |  |  |  |  |  |  |  |
+|  | – Orange juice: |  |  |  |  |  |  |  |
+| 2009 11 | – – Frozen: |  |  |  |  |  |  |  |
+| 2009 11 11 00 2009 11 19 00 | – – – Of a Brix value exceeding 67 | 5 % |  |  |  | 100 % |  |  |
+| 2009 11 91 00 2009 11 99 00 | – – – Of a Brix value not exceeding 67 | 20 % |  |  |  | 30 % |  |  |
+| 2009 12 00 00 | – – Not frozen, of a Brix value not exceeding 20 | 20 % |  |  |  | 30 % |  |  |
+| 2009 19 | – – Other: |  |  |  |  |  |  |  |
+| 2009 19 11 00 2009 19 19 00 2009 19 91 00 | – – – Of a Brix value exceeding 67 | 5 % |  |  |  | 100 % |  |  |
+| 2009 19 98 00 | – – – Of a Brix value not exceeding 67 | 20 % |  |  |  | 30 % |  |  |
+|  | – Grapefruit (including pomelo) juice: |  |  |  |  |  |  |  |
+| 2009 21 00 00 | – – Of a Brix value not exceeding 20 | 20 % |  |  |  | 30 % |  |  |
+| 2009 29 | – – Other | 20 % |  |  |  | 30 % |  |  |
+|  | – Juice of any other single citrus fruit: |  |  |  |  |  |  |  |
+| 2009 31 | – – Of a Brix value not exceeding 20: | 20 % |  |  |  | 30 % |  |  |
+| 2009 39 | – – Other: |  |  |  |  |  |  |  |
+| 2009 39 11 00 2009 39 19 00 | – – – Of a Brix value exceeding 67 | 5 % |  |  |  | 100 % |  |  |
+| 2009 39 31 00 2009 39 39 00 2009 39 51 00 2009 39 55 00 2009 39 59 00 2009 39 91 00 2009 39 95 00 2009 39 99 00 | – – – Of a Brix value exceeding 20 but not exceeding 67 | 20 % |  |  |  | 30 % |  |  |
+| 2009 41 2009 49 | – Pineapple juice | 20 % |  |  |  | 30 % |  |  |
+| 2009 50 | – Tomato juice | 20 % |  |  |  | 30 % |  |  |
+| 2009 61 2009 69 | – Grape juice (including grape must) | 20 % |  |  |  | 30 % |  |  |
+| 2009 71 2009 79 | – Apple juice | 20 % |  |  |  | 30 % |  |  |
+| 2009 80 | – Juice of any other single fruit or vegetable | 20 % |  |  |  | 30 % |  |  |
+| 2009 90 | – Mixtures of juices: |  |  |  |  |  |  |  |
+| 2009 90 11 00 2009 90 19 00 2009 90 21 00 2009 90 29 00 | – – Of a Brix value exceeding 67 | 20 % |  |  |  | 30 % |  |  |
+|  | – – Of a Brix value not exceeding 67: |  |  |  |  |  |  |  |
+| 2009 90 31 00 2009 90 39 00 | – – – Mixtures of apple and pear juice | 20 % |  |  |  | 30 % |  |  |
+|  | – – – Other: |  |  |  |  |  |  |  |
+|  | – – – – Of a value exceeding 30 Euro per 100 kg net weight: |  |  |  |  |  |  |  |
+| 2009 90 41 00 2009 90 49 00 | – – – – – Mixtures of citrus fruit juices and pineapple juice | 20 % |  |  |  | 30 % |  |  |
+|  | – – – – – Other: |  |  |  |  |  |  |  |
+| 2009 90 51 00 | – – – – – – Containing added sugar | 20 % |  |  |  | 30 % |  |  |
+| 2009 90 59 00 | – – – – – – Other | 20 % |  |  |  | 40 % |  |  |
+| 2009 90 71 00 2009 90 73 00 2009 90 79 00 2009 90 92 00 2009 90 94 00 2009 90 95 00 2009 90 96 00 2009 90 97 00 2009 90 98 00 | – – – – Of a value not exceeding Euro 30 per 100 kg net weight | 20 % |  |  |  | 30 % |  |  |
+| 2204 | Wine of fresh grapes, including fortified wines; grape must other than that of heading 2009 | 30 % |  |  |  | 33 % |  |  |
+| 2206 | Other fermented beverages (for example, cider, perry, mead); mixtures of fermented beverages and mixtures of fermented beverages and non-alcoholic beverages, not elsewhere specified or included | 30 % |  |  |  | 10 % |  |  |
+| 2207 | Undenatured ethyl alcohol of an alcoholic strength by volume of 80 % vol or higher; ethyl alcohol and other spirits, denatured,of any strength: |  |  |  |  |  |  |  |
+| 2207 10 00 00 | – Undenatured ethyl alcohol of an alcoholic strength by volume of 80 % vol or higher | 30 % | 30 |  |  | 10 % | 10 % |  |
+| 2309 | Preparations of a kind used in animal feeding |  |  |  |  |  |  |  |
+| 2309.10 | – Dog or cat food, put up for retail sale | 20 % |  |  |  | 20 % |  |  |
+| 2309.90 | – Other: |  |  |  |  |  |  |  |
+| 2309.90 10 00 | – – Fish or marine mammal solubles | 20 % |  |  |  | 20 % |  |  |
+| 2309.90 20 00 | – – Products referred to in additional note 5 to this chapter | 20 % |  |  |  | 20 % |  |  |
+|  | – – Other, including premixes: |  |  |  |  |  |  |  |
+| 2309.90 31 00 2309.90 33 00 2309.90 35 00 2309.90 39 00 2309.90 41 00 2309.90 43 00 2309.90 49 00 2309.90 51 00 2309.90 53 00 2309.90 59 00 2309.90 70 00 | – – – Containing starch, glucose, glucose syrup, maltodextrine or maltodextrine syrup of subheadings 1702 30 51 to 1702 30 99, 1702 40 90, 1702 90 50 and 2106 90 55 or milk products | 15 % |  |  |  | 20 % |  |  |
+|  | – – – Other: |  |  |  |  |  |  |  |
+| 2309 90 91 00 | – – – – Beet-pulp with added molasses | 15 % |  |  |  | 20 % |  |  |
+|  | – – – – Other: |  |  |  |  |  |  |  |
+| 2309 90 95 00 | – – – – – Containing by weight 49 % or more of choline chloride, on an organic or inorganic base | 15 % |  |  |  | 20 % |  |  |
+| 2309 90 99 00 | – – – – – Other | 20 % |  |  |  | 30 % |  |  |
+| 2403 | Other manufactured tobacco and manufactured substitutes; «homogenized» or «reconstituted» tobacco; extracts and essences: |  |  |  |  |  |  |  |
+|  | – Other: |  |  |  |  |  |  |  |
+| 2403 91 | – – «Homogenized» or «reconstituted» tobacco | 30 % |  |  |  | 17 % |  |  |
+| 3504 | Peptones and their derivatives; other protein substances and their derivatives, not elsewhere specified or included; hide powder, whether or not chromed: protein concentrates | 1 % |  |  |  | 100 % |  |  |
 
 Anhang 2
+
 (Art. 2)
 
-Zollkonzessionen der Schweiz
-Tarifnummer
-
-Warenbezeichnung
-
-I
-
-Lebende Tiere und Waren tierischen
-Ursprungs
-Lebende Tiere
-Hausgeflügel: Hühner, Enten, Gänse,
-Truthühner und Perlhühner, lebend
-– mit einem Gewicht von nicht mehr
-als 185 g:
-– – Hühner
-– – Truthühner
-– – andere
-Andere Tiere, lebend
-– Säugetiere:
-– – Primaten
-– – Wale, Delfine und Tümmler
-(Säugetiere der Ordnung der
-Cetacea); Sirenen und Seekühe
-(Säugetiere der Ordnung der Sirenen)
-– – andere
-– Reptilien (einschliesslich Schlangen
-und Meeresschildkröten)
-– Vögel:
-– – Greifvögel
-– – Papageienvögel (einschliesslich
-Papageien, Sittiche, Aras und
-Kakadus)
-– – andere:
-– – – andere
-– andere
-Fleisch und geniessbare Schlachtnebenprodukte
-Fleisch von Tieren der Rindviehgattung,
-frisch oder gekühlt
-– in ganzen oder halben Tierkörpern:
-– – andere:
-– – – innerhalb des Zollkontingents
-(K-Nr. 5) eingeführt
-– andere Stücke, nicht ausgebeint:
-– – andere:
-– – – innerhalb des Zollkontingents
-(K-Nr. 5) eingeführt
-
-01
-0105
-
-0105.1100
-0105.1200
-0105.1900
-0106
-0106.1100
-0106.1200
-
-0106.1900
-0106.2000
-0106.3100
-0106.3200
-
-0106.3990
-0106.9000
-02
-0201
-
-0201.1091
-
-0201.2091
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-je 100 kg
-brutto
-
-je 100 kg
-brutto
-
-0.00
-0.00
-0.00
-0.00
-0.00
-
-0.00
-0.00
-0.00
-0.00
-
-0.00
-0.00
-
-9.00
-
-9.00
-
-15
-
-0.632.316.821.1
-
-Tarifnummer
-
-Warenbezeichnung
-
-0210
-
-Fleisch und geniessbare Schlachtnebenprodukte, gesalzen oder in Salzlake,
-getrocknet oder geräuchert; geniessbares
-Mehl und Pulver von Fleisch oder
-Schlachtnebenprodukten
-– Fleisch von Tieren der Schweinegattung:
-– – Schinken, Schultern und Stücke
-davon, nicht ausgebeint:
-– – anderes:
-– – – anderes:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 6) eingeführt
-– Fleisch von Tieren der Rindviehgattung:
-– – innerhalb des Zollkontingents
-(K-Nr. 5) eingeführt
-Milch und Molkereiprodukte; Vogeleier;
-natürlicher Honig; geniessbare Waren
-tierischen Ursprungs, anderweit weder
-genannt noch inbegriffen
-Käse und Quark
-– Frischkäse (ungereift), einschliesslich
-Molkenkäse, und Quark:
-– – andere
-– – – Caciocavallo, Canestrato (Pecorino
-Siciliano), Aostataler Fontina,
-Parmigiano Reggiano, Grana
-Padano, Pecorino (Pecorino
-Romano, Fiore Sardo, anderer
-Pecorino), Provolone:
-– – – – Halbhartkäse
-– – – – andere
-– – – Asiago, Bitto, Brà, Fontal,
-Montasio, Saint-Paulin
-(Port-Salut), Saint Nectaire:
-– – – – Halbhartkäse
-– – – – andere
-– – – Cantal
-– – – andere:
-– – – – Halbhartkäse
-– – – – andere
-Natürlicher Honig
-Natürlicher Honig
-
-0210.1991
-0210.2010
-04
-
-0406
-0406.1090
-
-0406.9031
-0406.9039
-
-0406.9051
-0406.9059
-0406.9060
-0406.9091
-0406.9099
-0409
-0409.0000
-
-16
-
-Zollbehandlung EFTA
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-187.00
-238.00
-
-0.00
-
-0.00
-0.00
-
-0.00
-0.00
-0.00
-0.00
-0.00
-8.00
-19.00
-
-Akazienhonig
-anderer als
-Akazienhonig
-
-0.632.316.821.1
-
-Landwirtschaftsabkommen mit Serbien
-
-Tarifnummer
-
-Warenbezeichnung
-
-05
-
-Andere Waren tierischen Ursprungs,
-anderweit weder genannt noch inbegriffen
-Därme, Blasen und Magen von anderen
-Tieren als Fischen, ganz oder geteilt,
-frisch, gekühlt, gefroren, gesalzen oder in
-Salzlake, getrocknet oder geräuchert
-– Labmagen
-– andere Magen von Tieren der
-Nrn. 0101–0104; Kutteln:
-– – andere
-– andere
-Knochen und Stirnbeinzapfen, roh,
-entfettet, einfach bearbeitet (aber nicht
-zugeschnitten), mit Säure behandelt oder
-entleimt; Mehl und Abfälle dieser Stoffe
-– Knochenknorpel (Ossein) und mit
-Säure behandelte Knochen
-– andere
-Waren tierischen Ursprungs, anderweit
-weder genannt noch inbegriffen; nichtlebende Tiere der Kapitel 1 oder 3, zur
-menschlichen Ernährung nicht geeignet
-– Samen von Stieren:
-– – innerhalb des Zollkontingents
-(K-Nr. 12) eingeführt
-– andere:
-– – Waren aus Fischen oder aus Krebstieren, Weichtieren oder anderen
-wirbellosen Wassertieren; nichtlebende Tiere des Kapitels 3:
-– – andere:
-– – – zu Futterzwecken:
-– – – andere
-
-0504
-
-0504.0010
-0504.0039
-0504.0090
-0506
-
-0506.1000
-0506.9000
-0511
-
-0511.1010
-
-0511.9980
-II
-06
-0601
-
-0601.1010
-0601.1090
-
-0601.2010
-
-Waren pflanzlichen Ursprungs
-Lebende Pflanzen und Waren des
-Blumenhandels
-Bulben, Zwiebeln, Knollen, Wurzelknollen, Luftwurzeln und Wurzelstöcke,
-ruhend, im Wachstum oder in Blüte;
-Zichoriensetzlinge, -pflanzen und
--wurzeln, andere als Wurzeln der Nr. 1212
-– Bulben, Zwiebeln, Knollen, Wurzelknollen, Luftwurzeln und Wurzelstöcke,
-ruhend:
-– – Tulpen
-– – andere
-– Bulben, Zwiebeln, Knollen, Wurzelknollen, Luftwurzeln und Wurzelstöcke,
-im Wachstum oder in Blüte; Zichoriensetzlinge, -pflanzen und -wurzeln:
-– – Zichoriensetzlinge
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-0.00
-0.00
-0.00
-
-0.00
-0.00
-je Anwendungseinheit
-
-je Anwendungseinheit
-
-0.00
-je 100 kg
-brutto
-
-je 100 kg
-brutto
-
-0.00
-
-0.00
-
-17.00
-
-1.40
-
-17
-
-0.632.316.821.1
-
-Tarifnummer
-
-Warenbezeichnung
-
-0601.2020
-
-– – mit Erdballen, auch in Kübeln oder
-Töpfen, ausgenommen Tulpen und
-Zichoriensetzlinge
-– – andere:
-– – – mit Knospen oder Blüten
-– – – andere
-Andere lebende Pflanzen (einschliesslich
-ihrer Wurzeln), Stecklinge und Pfropfreiser; Pilzmyzel
-– Stecklinge, unbewurzelt, und
-Pfropfreiser
-– Rhododendren und Azaleen,
-auch veredelt
-– Rosen, auch veredelt:
-– – Rosenwildlinge und Rosenwildstämme
-– andere:
-– – Setzlinge (Sämlinge, Pflänzlinge)
-von Nutzpflanzen; Pilzmyzel:
-– – – Pilzmyzel
-– – andere:
-– – – andere
-Blüten (Blumen) und Blütenknospen,
-geschnitten, zu Binde- oder Zierzwecken,
-frisch, getrocknet, gebleicht, gefärbt,
-imprägniert oder anders behandelt
-– frisch:
-– – Rosen:
-– – – vom 1. Mai bis 25. Oktober:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 13) eingeführt
-– – – vom 26. Oktober bis 30. April
-– – Nelken:
-– – – vom 1. Mai bis 25. Oktober:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 13) eingeführt
-– – – vom 26. Oktober bis 30. April
-– – Orchideen:
-– – – vom 1. Mai bis 25. Oktober:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 13) eingeführt
-– – – vom 26. Oktober bis 30. April
-– – Chrysanthemen:
-– – – vom 1. Mai bis 25. Oktober:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 13) eingeführt
-– – – vom 26. Oktober bis 30. April
-– – andere:
-– – – vom 1. Mai bis 25. Oktober:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 13) eingeführt:
-– – – – – verholzend
-– – – – – andere
-
-0601.2091
-0601.2099
-0602
-0602.1000
-0602.3000
-0602.4010
-
-0602.9012
-0602.9099
-0603
-
-0603.1110
-0603.1130
-0603.1210
-0603.1230
-0603.1310
-0603.1330
-0603.1410
-0603.1430
-
-0603.1911
-0603.1919
-
-18
-
-Zollbehandlung EFTA
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-0.00
-
-0.00
-0.00
-
-0.00
-0.00
-5.20
-
-0.20
-4.60
-
-0.00
-0.00
-0.00
-0.00
-20.00
-0.00
-20.00
-0.00
-
-20.00
-20.00
-
-0.632.316.821.1
-
-Landwirtschaftsabkommen mit Serbien
-
-Tarifnummer
-
-0603.1930
-0603.1931
-0603.1939
-0603.9010
-0603.9090
-0604
-
-0604.1010
-0604.1090
-
-0604.9111
-0604.9119
-0604.9190
-0604.9910
-0604.9990
-07
-0701
-0701.1010
-0701.9010
-0702
-0702.0010
-0702.0020
-
-0702.0030
-0702.0090
-
-Warenbezeichnung
-
-– – – vom 26. Oktober bis 30. April:
-– – – – Tulpen
-– – – – andere:
-– – – – – verholzend
-– – – – – andere
-– andere:
-– – getrocknet, im Naturzustand
-– – andere (gebleicht, gefärbt,
-imprägniert usw.)
-Blattwerk, Blätter, Zweige und andere
-Pflanzenteile, ohne Blüten oder Blütenknospen, sowie Gräser, Moose und
-Flechten, zu Binde- oder Zierzwecken,
-frisch, getrocknet, gebleicht, gefärbt,
-imprägniert oder anders behandelt
-– Moose und Flechten:
-– – frisch oder bloss getrocknet
-– – andere
-– andere:
-– – frisch:
-– – – verholzend:
-– – – – Weihnachtsbäume und
-Nadelholzzweige
-– – – – andere
-– – – andere
-– – andere:
-– – – bloss getrocknet
-– – – andere (gebleicht, gefärbt,
-imprägniert usw.)
-Gemüse, Pflanzen, Wurzeln und Knollen,
-zu Ernährungszwecken
-Kartoffeln, frisch oder gekühlt
-– Saatkartoffeln:
-– – innerhalb des Zollkontingents
-(K-Nr. 14) eingeführt
-– andere:
-– – innerhalb des Zollkontingents
-(K-Nr. 14) eingeführt
-Tomaten, frisch oder gekühlt
-– Cherry-Tomaten (Kirschentomaten):
-– – vom 21. Oktober bis 30. April
-– Peretti-Tomaten (längliche Form):
-– – vom 21. Oktober bis 30. April
-– andere Tomaten, mit einem
-Durchmesser von 80 mm und mehr
-(sog. Fleischtomaten):
-– – vom 21. Oktober bis 30. April
-– andere:
-– – vom 21. Oktober bis 30. April
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-0.00
-0.00
-0.00
-0.00
-0.00
-
-0.00
-0.00
-
-0.00
-0.00
-
-5.00
-
-0.00
-0.00
-
-1.40
-3.00
-
-0.00
-0.00
-
-0.00
-0.00
-
-19
-
-0.632.316.821.1
-
-Tarifnummer
-
-Warenbezeichnung
-
-0703
-
-Speisezwiebeln, Schalotten, Knoblauch,
-Lauch und andere Gemüse der AlliumArten, frisch oder gekühlt
-– Speisezwiebeln und Schalotten:
-– – Setzzwiebeln:
-– – – vom 1. Mai bis 30. Juni
-– – – vom 1. Juli bis 30. April:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – andere Speisezwiebeln und
-Schalotten:
-– – – weisse Speisezwiebeln,
-mit grünem Rohr (Cipollotte):
-– – – – vom 31. Oktober bis 31. März
-– – – – vom 1. April bis 30. Oktober:
-– – – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – – weisse flache Speisezwiebeln,
-mit einem Durchmesser von 35 mm
-oder weniger:
-– – – – vom 31. Oktober bis 31. März
-– – – – vom 1. April bis 30. Oktober:
-– – – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – – Wildzwiebeln (Lampagioni):
-– – – – vom 16. Mai bis 29. Mai
-– – – – vom 30. Mai bis 15. Mai:
-– – – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – – Speisezwiebeln mit einem Durchmesser von 70 mm oder mehr:
-– – – – vom 16. Mai bis 29. Mai
-– – – – vom 30. Mai bis 15. Mai:
-– – – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – – Speisezwiebeln mit einem Durchmesser von weniger als 70 mm,
-rote und weisse Sorten, andere als
-solche der Nrn. 0703.1030/1039:
-– – – – vom 16. Mai bis 29. Mai
-– – – – vom 30. Mai bis 15. Mai:
-– – – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – – andere Speisezwiebeln:
-– – – – vom 16. Mai bis 29. Mai
-– – – – vom 30. Mai bis 15. Mai:
-– – – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – – Schalotten
-– Knoblauch
-
-0703.1011
-0703.1013
-
-0703.1020
-0703.1021
-
-0703.1030
-0703.1031
-0703.1040
-0703.1041
-
-0703.1050
-0703.1051
-
-0703.1060
-0703.1061
-0703.1070
-0703.1071
-0703.1080
-0703.2000
-
-20
-
-Zollbehandlung EFTA
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-0.00
-0.00
-
-0.00
-0.00
-
-0.00
-0.00
-0.00
-0.00
-
-0.00
-0.00
-
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
-0.632.316.821.1
-
-Landwirtschaftsabkommen mit Serbien
-
-Tarifnummer
-
-0703.9010
-0703.9011
-0703.9020
-0703.9021
-0703.9090
-0704
-
-0704.1010
-0704.1011
-0704.1020
-0704.1021
-0704.1090
-0704.1091
-0704.2010
-0704.2011
-
-0704.9011
-0704.9018
-0704.9020
-0704.9021
-0704.9030
-
-Warenbezeichnung
-
-– Lauch und andere Gemüse
-der Allium-Arten:
-– – langschaftiger Lauch (höchstens
-1/6 der Schaftlänge grün, wenn
-geschnitten nur weiss), zum
-Abpacken in Verkaufsschalen:
-– – – vom 16. Februar bis Ende Februar
-– – – vom 1. März bis 15. Februar:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – anderer Lauch:
-– – – vom 16. Februar bis Ende Februar
-– – – vom 1. März bis 15. Februar:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – andere
-Kohl, Blumenkohl, Wirsingkohl, Kohlrabi
-und ähnliche essbare Kohlarten der
-Gattung Brassica, frisch oder gekühlt
-– Blumenkohl, einschliesslich
-Winterblumenkohl:
-– – Cimone:
-– – – vom 1. Dezember bis 30. April
-– – – vom 1. Mai bis 30. November:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – Romanesco:
-– – – vom 1. Dezember bis 30. April
-– – – vom 1. Mai bis 30. November:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – andere:
-– – – vom 1. Dezember bis 30. April
-– – – vom 1. Mai bis 30. November:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– Rosenkohl:
-– – vom 1. Februar bis 31. August
-– – vom 1. September bis 31. Januar:
-– – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– andere:
-– – Rotkohl:
-– – – vom 16. Mai bis 29. Mai
-– – – vom 30. Mai bis 15. Mai:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – Weisskohl:
-– – – vom 2. Mai bis 14. Mai
-– – – vom 15. Mai bis 1. Mai:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – Spitzkabis:
-– – – vom 16. März bis 31. März
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-5.00
-5.00
-5.00
-5.00
-3.50
-
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-5.00
-5.00
-
-0.00
-0.00
-0.00
-0.00
-0.00
-
-21
-
-0.632.316.821.1
-
-Tarifnummer
-
-0704.9031
-0704.9040
-0704.9041
-0704.9050
-0704.9051
-0704.9060
-0704.9061
-0704.9063
-0704.9064
-0704.9070
-0704.9071
-0704.9080
-0704.9081
-0704.9090
-0705
-
-0705.1111
-0705.1118
-0705.1120
-0705.1121
-0705.1191
-0705.1198
-
-22
-
-Warenbezeichnung
-
-– – – vom 1. April bis 15. März:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – Wirsing:
-– – – vom 11. Mai bis 24. Mai
-– – – vom 25. Mai bis 10. Mai:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – Broccoli:
-– – – vom 1. Dezember bis 30. April
-– – – vom 1. Mai bis 30. November:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – Chinakohl:
-– – – vom 2. März bis 9. April
-– – – vom 10. April bis 1. März:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – Pak-Choi:
-– – – vom 2. März bis 9. April
-– – – vom 10. April bis 1. März:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – Kohlrabi:
-– – – vom 16. Dezember bis 14. März
-– – – vom 15. März bis 15. Dezember:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – Federkohl:
-– – – vom 11. Mai bis 24. Mai
-– – – vom 25. Mai bis 10. Mai:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – andere
-Salate (Lactuca sativa) und Zichorien
-(Cichorium spp.), frisch oder gekühlt
-– Salate:
-– – Kopfsalat:
-– – – Eisbergsalat ohne Umblatt:
-– – – – vom 1. Januar bis Ende Februar
-– – – – vom 1. März bis 31. Dezember:
-– – – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – – Batavia und andere Eisbergsalate:
-– – – – vom 1. Januar bis Ende Februar
-– – – – vom 1. März bis 31. Dezember:
-– – – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – – anderer:
-– – – – vom 11. Dezember bis Ende
-Februar
-– – – – vom 1. März bis 10. Dezember:
-– – – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-
-Zollbehandlung EFTA
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-0.00
-0.00
-0.00
-0.00
-0.00
-5.00
-5.00
-5.00
-5.00
-5.00
-5.00
-5.00
-5.00
-5.00
-
-3.50
-3.50
-3.50
-3.50
-5.00
-5.00
-
-0.632.316.821.1
-
-Landwirtschaftsabkommen mit Serbien
-
-Tarifnummer
-
-0705.1910
-0705.1911
-
-0705.1920
-
-0705.1921
-0705.1930
-
-0705.1931
-0705.1940
-
-0705.1941
-0705.1950
-
-0705.1951
-0705.1990
-
-0705.1991
-
-0705.2110
-0705.2111
-
-Warenbezeichnung
-
-– – andere:
-– – – Lattich:
-– – – – vom 21. Dezember bis Ende
-Februar
-– – – – vom 1. März bis 20. Dezember:
-– – – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – – Lattughino:
-– – – – Eichenlaubsalat:
-– – – – – vom 21. Dezember bis Ende
-Februar
-– – – – – vom 1. März bis
-20. Dezember:
-– – – – – – innerhalb des Zollkontingents (K-Nr. 15) eingeführt
-– – – – Lollo, rot:
-– – – – – vom 21. Dezember bis
-Ende Februar
-– – – – – vom 1. März bis
-20. Dezember:
-– – – – – – innerhalb des Zollkontingents (K-Nr. 15) eingeführt
-– – – – anderer Lollo:
-– – – – – vom 21. Dezember bis
-Ende Februar
-– – – – – vom 1. März bis
-20. Dezember:
-– – – – – – innerhalb des Zollkontingents (K-Nr. 15) eingeführt
-– – – – anderer:
-– – – – – vom 21. Dezember bis
-Ende Februar
-– – – – – vom 1. März bis
-20. Dezember:
-– – – – – – innerhalb des Zollkontingents (K-Nr. 15) eingeführt
-– – – andere:
-– – – – vom 21. Dezember bis
-14. Februar
-– – – – vom 15. Februar bis
-20. Dezember:
-– – – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– Zichorien:
-– – Witloof-Zichorie (Cichorium intybus
-var. foliosum):
-– – – vom 21. Mai bis 30. September
-– – – vom 1. Oktober bis 20. Mai:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-5.00
-5.00
-
-5.00
-
-5.00
-5.00
-
-5.00
-5.00
-
-5.00
-5.00
-
-5.00
-5.00
-
-5.00
-
-3.50
-3.50
-
-23
-
-0.632.316.821.1
-
-Tarifnummer
-
-Warenbezeichnung
-
-0706
-
-Karotten (Möhren), Weissrüben, Rotrüben
-(Randen), Schwarzwurzeln, Knollensellerie, Rettiche und ähnliche geniessbare
-Wurzeln, frisch oder gekühlt
-– Karotten (Möhren) und Weissrüben:
-– – Karotten (Möhren):
-– – – mit Laub, in Bündeln:
-– – – – vom 11. Mai bis 24. Mai
-– – – – vom 25. Mai bis 10. Mai:
-– – – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – – andere:
-– – – – vom 11. Mai bis 24. Mai
-– – – – vom 25. Mai bis 10. Mai:
-– – – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – Weissrüben:
-– – – vom 16. Januar bis 31. Januar
-– – – vom 1. Februar bis 15. Januar:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– andere:
-– – Salatrüben (Rotrüben, Randen):
-– – – vom 16. Juni bis 29. Juni
-– – – vom 30. Juni bis 15. Juni:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – Schwarzwurzeln:
-– – – vom 16. Mai bis 14. September
-– – – vom 15. September bis 15. Mai:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – Knollensellerie:
-– – – Suppensellerie (mit Laub, Knollendurchmesser weniger als 7 cm):
-– – – – vom 1. Januar bis 14. Januar
-– – – – vom 15. Januar bis
-31. Dezember:
-– – – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – – anderer:
-– – – – vom 16. Juni bis 29. Juni
-– – – – vom 30. Juni bis 15. Juni:
-– – – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – Rettiche (ausgenommen Meerrettich):
-– – – vom 16. Januar bis Ende Februar
-– – – vom 1. März bis 15. Januar:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – Radieschen:
-– – – vom 11. Januar bis 9. Februar
-
-0706.1010
-0706.1011
-0706.1020
-0706.1021
-0706.1030
-0706.1031
-
-0706.9011
-0706.9018
-0706.9021
-0706.9028
-
-0706.9030
-0706.9031
-0706.9040
-0706.9041
-0706.9050
-0706.9051
-0706.9060
-
-24
-
-Zollbehandlung EFTA
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-2.00
-2.00
-2.00
-2.00
-2.00
-2.00
-
-2.00
-2.00
-3.50
-3.50
-
-5.00
-5.00
-5.00
-5.00
-5.00
-5.00
-5.00
-
-0.632.316.821.1
-
-Landwirtschaftsabkommen mit Serbien
-
-Tarifnummer
-
-0706.9061
-0706.9090
-0707
-
-0707.0010
-0707.0011
-0707.0020
-0707.0021
-
-0707.0030
-0707.0031
-0707.0040
-0707.0041
-0707.0050
-0708
-
-0708.1010
-0708.1011
-0708.1020
-0708.1021
-0708.2010
-0708.2021
-0708.2028
-
-0708.2031
-
-Warenbezeichnung
-
-– – – vom 10. Februar bis 10. Januar:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – andere
-Gurken und Cornichons, frisch oder
-gekühlt
-– Gurken:
-– – Salatgurken:
-– – – vom 21. Oktober bis 14. April
-– – – vom 15. April bis 20. Oktober:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – Nostrano- oder Slicer-Gurken:
-– – – vom 21. Oktober bis 14. April
-– – – vom 15. April bis 20. Oktober:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – Einmachgurken mit einer Länge
-von mehr als 6 cm, jedoch nicht
-mehr als 12 cm:
-– – – vom 21. Oktober bis 14. April
-– – – vom 15. April bis 20. Oktober:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – andere Gurken:
-– – – vom 21. Oktober bis 14. April
-– – – vom 15. April bis 20. Oktober:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– Cornichons
-Hülsenfrüchte, auch ausgelöst, frisch
-oder gekühlt
-– Erbsen (Pisum sativum):
-– – Kefen:
-– – – vom 16. August bis 19. Mai
-– – – vom 20. Mai bis 15. August:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – andere:
-– – – vom 16. August bis 19. Mai
-– – – vom 20. Mai bis 15. August:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– Bohnen (Vigna spp., Phaseolus spp.):
-– – Auskernbohnen
-– – Schwertbohnen (sog. Piattoni- oder
-Cocobohnen):
-– – – vom 16. November bis 14. Juni
-– – – vom 15. Juni bis 15. November:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – Spargel- oder Schnurbohnen
-(long beans):
-– – – vom 16. November bis 14. Juni
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-5.00
-5.00
-
-5.00
-5.00
-5.00
-5.00
-
-5.00
-5.00
-5.00
-5.00
-3.50
-
-0.00
-5.00
-0.00
-5.00
-0.00
-0.00
-0.00
-
-0.00
-
-25
-
-0.632.316.821.1
-
-Tarifnummer
-
-0708.2038
-
-0708.2041
-0708.2048
-0708.2091
-0708.2098
-
-0708.9080
-0708.9081
-0708.9090
-0709
-0709.2010
-0709.2011
-0709.2090
-0709.3010
-0709.3011
-
-0709.4010
-0709.4011
-0709.4020
-0709.4021
-0709.4090
-0709.4091
-0709.5100
-0709.5900
-
-26
-
-Warenbezeichnung
-
-– – – vom 15. Juni bis 15. November:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – extrafeine Bohnen (mind. 500 Stück
-je kg):
-– – – vom 16. November bis 14. Juni
-– – – vom 15. Juni bis 15. November:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – andere:
-– – – vom 16. November bis 14. Juni
-– – – vom 15. Juni bis 15. November:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– andere Hülsenfrüchte:
-– – andere:
-– – – zur menschlichen Ernährung:
-– – – – vom 1. November bis 31. Mai
-– – – – vom 1. Juni bis 31. Oktober:
-– – – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – – andere
-Andere Gemüse, frisch oder gekühlt
-– Spargeln:
-– – Grünspargeln:
-– – – vom 16. Juni bis 30. April
-– – – vom 1. Mai bis 15. Juni:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – andere
-– Auberginen:
-– – vom 16. Oktober bis 31. Mai
-– – vom 1. Juni bis 15. Oktober:
-– – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– Sellerie, ausgenommen Knollensellerie:
-– – grüner Stangensellerie:
-– – – vom 1. Januar bis 30. April
-– – – vom 1. Mai bis 31. Dezember:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – gebleichter Stangensellerie:
-– – – vom 1. Januar bis 30. April
-– – – vom 1. Mai bis 31. Dezember:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – anderer:
-– – – vom 1. Januar bis 14. Januar
-– – – vom 15. Januar bis 31. Dezember:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– Pilze und Trüffeln:
-– – Pilze der Gattung Agaricus
-– – andere
-
-Zollbehandlung EFTA
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-0.00
-
-0.00
-0.00
-0.00
-0.00
-
-0.00
-5.00
-0.00
-
-0.00
-0.00
-2.50
-0.00
-5.00
-
-5.00
-5.00
-5.00
-5.00
-5.00
-5.00
-0.00
-0.00
-
-0.632.316.821.1
-
-Landwirtschaftsabkommen mit Serbien
-
-Tarifnummer
-
-0709.6011
-0709.6012
-0709.6090
-
-0709.7010
-0709.7011
-0709.7090
-
-0709.9040
-0709.9041
-
-0709.9050
-0709.9051
-
-0709.9080
-0709.9083
-0709.9084
-0709.9099
-0711
-
-0711.2000
-0711.4000
-0711.5100
-0711.5900
-0711.9010
-
-Warenbezeichnung
-
-– Früchte der Gattungen Capsicum oder
-Pimenta:
-– – Peperoni:
-– – – vom 1. November bis 31. März
-– – – vom 1. April bis 31. Oktober
-– – andere
-– Spinat, Neuseelandspinat (Tetragonia)
-und Gartenmelde:
-– – Spinat, Neuseelandspinat
-(Tetragonia):
-– – – vom 16. Dezember bis 14. Februar
-– – – vom 15. Februar bis 15. Dezember:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – andere
-– andere:
-– – Kardy:
-– – Fenchel:
-– – Rhabarber:
-– – Petersilie:
-– – – vom 1. Januar bis 14. März
-– – – vom 15. März bis 31. Dezember:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – Zucchetti (einschliesslich
-Zucchettiblüten):
-– – – vom 31. Oktober bis 19. April
-– – – vom 20. April bis 30. Oktober:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – Mangold (Krautstiele und
-Schnittmangold):
-– – Nüsslisalat:
-– – Kresse, Löwenzahn
-– – Artischocken:
-– – – vom 1. November bis 31. Mai
-– – – vom 1. Juni bis 31. Oktober:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 15) eingeführt
-– – andere:
-– – – andere
-Gemüse, vorläufig haltbar gemacht (z.B.
-durch Schwefeldioxid oder in Wasser mit
-Zusatz von Salz, Schwefeldioxid oder
-anderen vorläufig konservierenden Stoffen), jedoch in diesem Zustand zum
-unmittelbaren Genuss nicht geeignet
-– Oliven
-– Gurken und Cornichons
-– Pilze und Trüffeln:
-– – Pilze der Gattung Agaricus
-– – andere
-– andere Gemüse; Gemüsemischungen:
-– – Zuckermais
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-0.00
-5.00
-0.00
-
-5.00
-5.00
-3.50
-
-5.00
-5.00
-
-5.00
-5.00
-
-3.50
-0.00
-5.00
-3.50
-
-0.00
-0.00
-0.00
-0.00
-0.00
-
-27
-
-0.632.316.821.1
-
-Tarifnummer
-
-Warenbezeichnung
-
-0711.9020
-0711.9090
-
-– – Kapern
-– – andere
-
-0712
-
-0712.9081
-
-Gemüse, getrocknet, auch in Stücke oder
-Scheiben geschnitten, oder anders zerkleinert oder in Pulverform, aber nicht weiter
-zubereitet
-– Speisezwiebeln
-– Pilze, Judasohren (Auricularia spp.),
-Zitterlinge, Silberohren (Tremella spp.)
-und Trüffeln:
-– – Pilze der Gattung Agaricus
-– – Judasohren (Auricularia spp.)
-– – Zitterlinge, Silberohren (Tremella
-spp.)
-– – andere
-– andere Gemüse; Gemüsemischungen:
-– – Kartoffeln, auch in Stücke oder
-Scheiben geschnitten, aber nicht
-weiter zubereitet:
-– – – innerhalb des Zollkontingents
-(K-Nr. 14) eingeführt
-– – Zuckermais, zu Futterzwecken
-– – andere:
-– – – in Behältnissen von mehr als 5 kg
-
-0712.9089
-
-– – – andere
-
-0713
-
-Trockene Hülsenfrüchte, ausgelöste,
-auch geschält oder zerkleinert
-– Erbsen (Pisum sativum):
-– – ganz, unbearbeitet:
-– – – andere
-– – andere:
-– – – andere
-– Kichererbsen:
-– – ganz, unbearbeitet:
-– – – andere
-– – andere:
-– – – andere
-– Bohnen (Vigna spp., Phaseolus spp.):
-– – Bohnen der Arten Vigna mungo (L.)
-Hepper oder Vigna radiata (L.)
-Wilczek:
-– – – ganz, unbearbeitet:
-– – – – andere
-– – – andere:
-– – – – andere
-
-0712.2000
-
-0712.3100
-0712.3200
-0712.3300
-0712.3900
-
-0712.9021
-0712.9070
-
-0713.1019
-0713.1099
-0713.2019
-0713.2099
-
-0713.3119
-0713.3199
-
-28
-
-Zollbehandlung EFTA
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-0.00
-0.00
-
-Früchte der
-Gattungen
-Capsicum
-oder Pimenta
-
-0.00
-
-0.00
-0.00
-0.00
-0.00
-
-10.00
-15.00
-0.00
-0.00
-
-0.00
-0.00
-0.00
-0.00
-
-0.00
-0.00
-
-Knoblauch
-und Tomaten,
-unvermischt
-Knoblauch
-und Tomaten,
-unvermischt
-
-0.632.316.821.1
-
-Landwirtschaftsabkommen mit Serbien
-
-Tarifnummer
-
-0713.3219
-0713.3299
-0713.3319
-0713.3399
-0713.3919
-0713.3999
-0713.4019
-0713.4099
-
-0713.5015
-0713.5018
-0713.5019
-0713.5099
-0713.9019
-0713.9099
-0714
-
-0714.1090
-0714.2090
-0714.9090
-
-Warenbezeichnung
-
-– – Adzukibohnen (Phaseolus oder
-Vigna angularis):
-– – – ganz, unbearbeitet:
-– – – – andere
-– – – andere:
-– – – – andere
-– – Gartenbohnen (Phaseolus vulgaris):
-– – – ganz, unbearbeitet:
-– – – – andere
-– – – andere:
-– – – – andere
-– – andere:
-– – – ganz, unbearbeitet:
-– – – – andere
-– – – andere:
-– – – – andere
-– Linsen:
-– – ganz, unbearbeitet:
-– – – andere
-– – andere:
-– – – andere
-– Puffbohnen, Saubohnen oder Dicke
-Bohnen (Vicia faba var. major) und
-Pferdebohnen oder Ackerbohnen (Vicia
-faba var. equina, Vicia faba var. minor):
-– – ganz, unbearbeitet:
-– – – zur Aussaat:
-– – – – Ackerbohnen (Vicia faba var.
-minor)
-– – – – andere
-– – – andere
-– – andere:
-– – – andere
-– andere:
-– – ganz, unbearbeitet:
-– – – andere
-– – andere:
-– – – andere
-Wurzeln von Maniok, Maranta oder Salep,
-Topinambur, Süsskartoffeln und ähnliche
-Wurzeln und Knollen mit hohem Gehalt
-an Stärke oder Inulin, frisch, gekühlt,
-gefroren oder getrocknet, auch in Stücke
-zerteilt oder agglomeriert in Form von
-Pellets; Mark des Sagobaumes
-– Wurzeln von Maniok:
-– – andere
-– Süsskartoffeln:
-– – andere
-– andere:
-– – andere
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
-0.00
-0.00
-0.00
-
-29
-
-0.632.316.821.1
-
-Tarifnummer
-
-Warenbezeichnung
-
-08
-
-Geniessbare Früchte; Schalen von
-Zitrusfrüchten oder von Melonen
-Kokosnüsse, Paranüsse und Acajounüsse,
-frisch oder getrocknet, auch ohne Schalen
-oder enthäutet
-– Kokosnüsse:
-– – getrocknet
-– – andere
-– Paranüsse:
-– – in der Schale
-– – ohne Schale
-– Acajounüsse:
-– – in der Schale
-– – ohne Schale
-Andere Schalenfrüchte, frisch oder
-getrocknet, auch ohne Schalen oder
-enthäutet
-– Mandeln:
-– – in der Schale
-– – ohne Schale
-– Haselnüsse (Corylus spp.):
-– Walnüsse:
-– – in der Schale:
-– – – andere
-– – ohne Schale:
-– – – andere
-– Esskastanien und Maronen
-(Castanea spp.)
-– Pistazien
-– Macadamianüsse
-– andere:
-– – tropische Früchte
-– – andere
-Datteln, Feigen, Ananas, Avocadobirnen,
-Guaven, Mangofrüchte und Mangostanen,
-frisch oder getrocknet
-– Datteln
-– Feigen:
-– – frisch
-– – getrocknet
-– Ananas
-– Avocadobirnen
-– Guaven, Mangofrüchte und
-Mangostanen
-Zitrusfrüchte, frisch oder getrocknet
-– Orangen
-– Mandarinen (einschliesslich Tangerinen
-und Satsumas); Clementinen, Wilkings
-und ähnliche Kreuzungen von
-Zitrusfrüchten
-– Pampelmusen und Grapefruits
-
-0801
-
-0801.1100
-0801.1900
-0801.2100
-0801.2200
-0801.3100
-0801.3200
-0802
-
-0802.1100
-0802.1200
-
-0802.3190
-0802.3290
-0802.4000
-0802.5000
-0802.6000
-0802.9020
-0802.9090
-0804
-0804.1000
-0804.2010
-0804.2020
-0804.3000
-0804.4000
-0804.5000
-0805
-0805.1000
-0805.2000
-
-0805.4000
-
-30
-
-Zollbehandlung EFTA
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
-0.00
-0.00
-
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
-0.00
-
-0.632.316.821.1
-
-Landwirtschaftsabkommen mit Serbien
-
-Tarifnummer
-
-Warenbezeichnung
-
-0805.5000
-
-– Zitronen (Citrus limon, Citrus limonum)
-und Limetten (Citrus aurantifolia, Citrus
-latifolia)
-– andere
-Weintrauben, frisch oder getrocknet
-– frisch:
-– getrocknet
-Melonen (einschliesslich Wassermelonen)
-und Papayafrüchte, frisch
-– Melonen (einschliesslich
-Wassermelonen):
-– – Wassermelonen
-– – andere
-– Papayafrüchte
-Äpfel, Birnen und Quitten, frisch
-– Äpfel:
-– – zu Most- und Brennzwecken:
-– – – innerhalb des Zollkontingents
-(K-Nr. 20) eingeführt
-– – andere Äpfel:
-– – – in offener Packung:
-– – – – vom 15. Juni bis 14. Juli
-– – – – vom 15. Juli bis 14. Juni:
-– – – – – innerhalb des Zollkontingents
-(K-Nr. 17) eingeführt
-– – – in anderer Packung:
-– – – – vom 15. Juni bis 14. Juli
-– – – – vom 15. Juli bis 14. Juni:
-– – – – – innerhalb des Zollkontingents
-(K-Nr. 17) eingeführt
-– Birnen und Quitten:
-– – zu Most- und Brennzwecken:
-– – – innerhalb des Zollkontingents
-(K-Nr. 20) eingeführt
-– – andere Birnen und Quitten:
-– – – in offener Packung:
-– – – – vom 1. April bis 30. Juni
-– – – – vom 1. Juli bis 31. März:
-– – – – – innerhalb des Zollkontingents
-(K-Nr. 17) eingeführt
-– – – in anderer Packung:
-– – – – vom 1. April bis 30. Juni
-– – – – vom 1. Juli bis 31. März:
-– – – – – innerhalb des Zollkontingents
-(K-Nr. 17) eingeführt
-Aprikosen, Kirschen, Pfirsiche (einschliesslich Brugnolen und Nektarinen),
-Pflaumen und Schlehen, frisch
-– Aprikosen:
-– – in offener Packung:
-– – – vom 1. September bis 30. Juni
-
-0805.9000
-0806
-0806.2000
-0807
-
-0807.1100
-0807.1900
-0807.2000
-0808
-0808.1011
-
-0808.1021
-0808.1022
-0808.1031
-0808.1032
-
-0808.2011
-
-0808.2021
-0808.2022
-0808.2031
-0808.2032
-0809
-
-0809.1011
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-0.00
-0.00
-0.00
-
-0.00
-0.00
-0.00
-
-0.00
-
-0.00
-0.00
-2.50
-2.50
-
-0.00
-
-0.00
-0.00
-2.50
-2.50
-
-0.00
-
-31
-
-0.632.316.821.1
-
-Tarifnummer
-
-0809.1018
-0809.1091
-0809.1098
-0809.2010
-0809.2011
-
-0809.4012
-0809.4013
-0809.4015
-0809.4092
-0809.4093
-0809.4095
-0810
-0810.1010
-0810.1011
-
-0810.2010
-0810.2011
-0810.2020
-0810.2021
-0810.2030
-0810.4000
-0810.5000
-0810.6000
-
-32
-
-Warenbezeichnung
-
-– – – vom 1. Juli bis 31. August:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 18) eingeführt
-– – in anderer Packung:
-– – – vom 1. September bis 30. Juni
-– – – vom 1. Juli bis 31. August:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 18) eingeführt
-– Kirschen:
-– – vom 1. September bis 19. Mai
-– – vom 20. Mai bis 31. August:
-– – – innerhalb des Zollkontingents
-(K-Nr. 18) eingeführt
-– Pfirsiche, einschliesslich Brugnolen
-und Nektarinen:
-– Pflaumen und Schlehen:
-– – in offener Packung:
-– – – Pflaumen:
-– – – – vom 1. Oktober bis 30. Juni
-– – – – vom 1. Juli bis 30. September:
-– – – – – innerhalb des Zollkontingents
-(K-Nr. 18) eingeführt
-– – – Schlehen
-– – in anderer Packung:
-– – – Pflaumen:
-– – – – vom 1. Oktober bis 30. Juni
-– – – – vom 1. Juli bis 30. September:
-– – – – – innerhalb des Zollkontingents
-(K-Nr. 18) eingeführt
-– – – Schlehen
-Andere Früchte, frisch
-– Erdbeeren:
-– – vom 1. September bis 14. Mai
-– – vom 15. Mai bis 31. August:
-– – – innerhalb des Zollkontingents
-(K-Nr. 19) eingeführt
-– Himbeeren, Brombeeren, Maulbeeren
-und Loganbeeren:
-– – Himbeeren:
-– – – vom 15. September bis 31. Mai
-– – – vom 1. Juni bis 14. September:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 19) eingeführt
-– – Brombeeren:
-– – – vom 1. November bis 30. Juni
-– – – vom 1. Juli bis 31. Oktober:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 19) eingeführt
-– – Maulbeeren und Loganbeeren
-– Preiselbeeren, Heidelbeeren und andere
-Früchte der Gattung Vaccinium
-– Kiwi
-– Durian
-
-Zollbehandlung EFTA
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-0.00
-0.00
-0.00
-0.00
-0.00
-
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
-0.632.316.821.1
-
-Landwirtschaftsabkommen mit Serbien
-
-Tarifnummer
-
-0810.9092
-0810.9093
-0810.9094
-0810.9096
-0810.9099
-0811
-0811.1000
-
-0811.2010
-0811.2090
-
-Warenbezeichnung
-
-– andere:
-– – tropische Früchte
-– – Johannisbeeren, einschliesslich
-Cassis:
-– – – vom 16. September bis 14. Juni
-– – – vom 15. Juni bis 15. September:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 19) eingeführt
-– – Stachelbeeren
-– – andere
-Früchte, nicht gekocht oder in Wasser oder
-Dampf gekocht, gefroren, auch mit Zusatz
-von Zucker oder anderen Süssstoffen
-– Erdbeeren
-
-– Himbeeren, Brombeeren, Maulbeeren,
-Loganbeeren, Johannisbeeren und
-Stachelbeeren:
-– – Himbeeren mit Zusatz von Zucker
-oder anderen Süssstoffen
-– – andere
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-0.00
-0.00
-0.00
-0.00
-0.00
-
-15.50
-
-26.00
-0.00
-
-15.50
-
-0811.9010
-0811.9021
-0811.9029
-0811.9090
-
-– andere:
-– – Heidelbeeren
-– – tropische Früchte:
-– – – Karambolen
-– – – andere
-– – andere
-
-für die industrielle Weiterverarbeitung,
-ohne Zusatz
-von Zucker
-oder anderen
-Süssstoffen
-
-Himbeeren für
-die industrielle
-Weiterverarbeitung, ohne
-Zusatz von
-Zucker oder
-anderen
-Süssstoffen
-andere als
-Himbeeren,
-für die industrielle Weiterverarbeitung,
-ohne Zusatz
-von Zucker
-oder anderen
-Süssstoffen
-
-0.00
-0.00
-0.00
-0.00
-
-33
-
-0.632.316.821.1
-
-Tarifnummer
-
-Warenbezeichnung
-
-0812
-
-Früchte, vorläufig haltbar gemacht
-(z.B. durch Schwefeldioxid oder in Wasser
-mit Zusatz von Salz, Schwefeldioxid oder
-anderen vorläufig konservierenden
-Stoffen), jedoch in diesem Zustand zum
-unmittelbaren Genuss nicht geeignet
-– andere:
-– – tropische Früchte
-– – andere
-
-0812.9010
-0812.9080
-0813
-
-0813.1000
-0813.2010
-0813.2090
-0813.3000
-0813.4011
-0813.4019
-0813.4089
-
-0813.5019
-0813.5029
-0814
-
-0814.0000
-
-34
-
-Früchte, getrocknet, andere als solche
-der Nrn. 0801 bis 0806; Mischungen
-von getrockneten Früchten oder von
-Schalenfrüchten dieses Kapitels
-– Aprikosen
-– Pflaumen:
-– – ganz
-– – andere
-– Äpfel
-– andere Früchte:
-– – Birnen:
-– – – ganze
-– – – andere
-– – andere:
-– – – Steinobst, anderes, ganz:
-– – – – andere
-– Mischungen von getrockneten Früchten
-oder von Schalenfrüchten dieses
-Kapitels:
-– – von Schalenfrüchten der Nrn. 0801
-oder 0802:
-– – – mehr als 50 Gewichtsprozent
-Mandeln und/oder Walnüsse
-enthaltend:
-– – – – andere
-– – – andere:
-– – – – andere
-Schalen von Zitrusfrüchten oder von
-Melonen (einschliesslich Wassermelonen),
-frisch, gefroren, in Wasser mit Zusatz
-von Salz, Schwefeldioxid oder anderen
-vorläufig konservierenden Stoffen oder
-getrocknet
-Schalen von Zitrusfrüchten oder von
-Melonen (einschliesslich Wassermelonen),
-frisch, gefroren, in Wasser mit Zusatz
-von Salz, Schwefeldioxid oder anderen
-vorläufig konservierenden Stoffen oder
-getrocknet
-
-Zollbehandlung EFTA
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-0.00
-6.50
-3.50
-
-0.00
-0.00
-0.00
-29.00
-7.60
-0.00
-0.00
-
-1.00
-1.00
-
-0.00
-
-Erdbeeren
-andere als
-Erdbeeren
-
-0.632.316.821.1
-
-Landwirtschaftsabkommen mit Serbien
-
-Tarifnummer
-
-Warenbezeichnung
-
-09
-0901
-
-Kaffee, Tee, Mate und Gewürze
-Kaffee, auch geröstet oder entkoffeiniert;
-Kaffeeschalen und Kaffeehäutchen;
-Kaffee-Ersatzmittel mit beliebigem Gehalt
-an Kaffee
-– andere:
-– – Kaffeeschalen und Kaffeehäutchen:
-– – – zu Futterzwecken
-Pfeffer der Gattung Piper; Früchte der
-Gattungen Capsicum oder Pimenta, getrocknet oder zerrieben oder in Pulverform
-– Pfeffer:
-– – weder zerrieben noch in Pulverform
-– – zerrieben oder in Pulverform
-– Früchte der Gattungen Capsicum
-oder Pimenta, getrocknet oder zerrieben
-oder in Pulverform:
-– – nicht verarbeitet
-– – andere
-Vanille
-Vanille
-Zimt und Zimtblüten
-– weder zerrieben noch in Pulverform:
-– – Cinnamon (Cinnamomum zeylanicum
-Blume)
-– – andere
-– zerrieben oder in Pulverform
-Gewürznelken (Mutternelken,
-Nelkenstiele)
-Gewürznelken (Mutternelken,
-Nelkenstiele)
-Muskatnüsse, Muskatblüten, Amomen
-und Kardamomen
-– Muskatnüsse:
-– – nicht verarbeitet
-– – andere
-– Muskatblüten:
-– – nicht verarbeitet
-– – andere
-– Amomen und Kardamomen:
-– – nicht verarbeitet
-– – andere
-Anis-, Sternanis-, Fenchel-, Koriander-,
-Kreuzkümmel- oder Kümmelfrüchte;
-Wacholderbeeren
-– Anis- oder Sternanisfrüchte
-– Korianderfrüchte
-– Kreuzkümmelfrüchte
-– Kümmelfrüchte
-– Fenchelfrüchte; Wacholderbeeren
-
-0901.9011
-0904
-
-0904.1100
-0904.1200
-
-0904.2010
-0904.2090
-0905
-0905.0000
-0906
-0906.1100
-0906.1900
-0906.2000
-0907
-0907.0000
-0908
-0908.1010
-0908.1090
-0908.2010
-0908.2090
-0908.3010
-0908.3090
-0909
-0909.1000
-0909.2000
-0909.3000
-0909.4000
-0909.5000
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-0.00
-
-0.00
-0.00
-
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
-0.00
-
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
-0.00
-0.00
-0.00
-0.00
-0.00
-
-35
-
-0.632.316.821.1
-
-Tarifnummer
-
-Warenbezeichnung
-
-0910
-
-Ingwer, Safran, Kurkuma, Thymian,
-Lorbeerblätter, Curry und andere Gewürze
-– Ingwer
-– Safran
-– Kurkuma
-– andere Gewürze:
-– – Mischungen im Sinne der
-Anmerkung 1 b) zu diesem Kapitel
-– – andere
-Getreide
-Weizen und Mengkorn
-– andere:
-– – andere:
-– – – andere
-Roggen
-– – anderer
-Gerste
-– andere:
-– – andere
-Hafer
-– anderer:
-– – anderer
-Mais
-– anderer:
-– – anderer:
-– – – anderer
-Reis
-– Reis in Strohhülse (Paddy-Reis):
-– – anderer
-– Reis, geschält (Cargo-Reis oder
-Braunreis):
-– – anderer
-– Reis, geschliffen oder halbgeschliffen,
-auch poliert oder glasiert:
-– – anderer
-– Bruchreis:
-– – anderer
-Buchweizen, Hirse und Kanariensaat;
-anderes Getreide
-– Buchweizen:
-– – anderer:
-– – – anderer
-– Hirse:
-– – andere:
-– – – andere
-– Kanariensaat:
-– – andere:
-– – – andere
-
-0910.1000
-0910.2000
-0910.3000
-0910.9100
-0910.9900
-10
-1001
-1001.9080
-1002
-1002.0080
-1003
-1003.0090
-1004
-1004.0090
-1005
-1005.9090
-1006
-1006.1090
-1006.2090
-1006.3090
-1006.4090
-1008
-
-1008.1090
-1008.2090
-1008.3090
-
-36
-
-Zollbehandlung EFTA
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-0.00
-0.00
-0.00
-0.00
-0.00
-
-0.00
-0.00
-0.00
-0.00
-
-0.00
-0.00
-0.00
-0.00
-0.00
-
-0.00
-0.00
-0.00
-
-0.632.316.821.1
-
-Landwirtschaftsabkommen mit Serbien
-
-Tarifnummer
-
-1008.9038
-
-1008.9052
-1008.9099
-11
-1101
-1101.0090
-1102
-1102.1090
-1102.2090
-1102.9018
-1102.9069
-1106
-
-1106.2090
-1106.3090
-1108
-1108.1190
-1108.1290
-1108.1390
-1108.1490
-1108.1919
-1108.1999
-1108.2090
-
-Warenbezeichnung
-
-– anderes Getreide:
-– – Triticale:
-– – – anderer:
-– – – – anderer
-– – anderes:
-– – – anderes:
-– – – – – anderes:
-– – – – – – Wildreis (Zizania aquatica)
-– – – – anderes
-Müllereierzeugnisse; Malz; Stärke; Inulin;
-Kleber von Weizen
-Mehl von Weizen oder Mengkorn
-– anderes
-Mehl von Getreide, anderes als
-von Weizen oder Mengkorn
-– Mehl von Roggen:
-– – anderes
-– Mehl von Mais:
-– – anderes
-– anderes:
-– – von Triticale:
-– – – anderes
-– – von Reis:
-– – anderes:
-– – – anderes
-Mehl, Griess und Pulver von trockenen
-Hülsenfrüchten der Nr. 0713, von Sagomark oder von Wurzeln oder Knollen
-der Nr. 0714 und von Erzeugnissen des
-Kapitels 8
-– von Sagomark oder von Wurzeln
-oder Knollen der Nr. 0714:
-– – andere
-– von Erzeugnissen des Kapitels 8:
-– – andere
-Stärke; Inulin
-– Stärke:
-– – Weizenstärke:
-– – – andere
-– – Maisstärke:
-– – – andere
-– – Kartoffelstärke:
-– – – andere
-– – Maniokstärke (Cassavestärke):
-– – – andere
-– – andere Stärke:
-– – – Reisstärke:
-– – – – andere
-– – – andere:
-– – – – andere
-– Inulin:
-– – anderes
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-0.00
-
-0.00
-0.00
-
-0.00
-
-0.00
-0.00
-0.00
-0.00
-
-0.00
-0.00
-
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
-37
-
-0.632.316.821.1
-
-Tarifnummer
-
-Warenbezeichnung
-
-12
-
-Ölsaaten und ölhaltige Früchte; verschiedene Samen und Früchte; Pflanzen zum
-Gewerbe- oder Heilgebrauch; Stroh und
-Futter
-Erdnüsse, weder geröstet noch auf andere
-Weise hitzebehandelt, auch geschält oder
-geschrotet
-– in der Schale:
-– – andere:
-– – – für die menschliche Ernährung
-– – – andere
-– geschält oder geschrotet:
-– – andere:
-– – – für die menschliche Ernährung
-– – – andere
-Leinsamen, auch geschrotet
-– andere:
-– – zu technischen Zwecken
-Mehl von Ölsaaten oder ölhaltigen
-Früchten, ausgenommen Senfmehl
-– von Sojabohnen:
-– – anderes
-– anderes:
-– – anderes
-Samen, Früchte und Sporen, zur Aussaat
-– Samen von Zuckerrüben:
-– – andere
-– Samen von Futterpflanzen:
-– – von Luzerne
-– – von Klee (Trifolium spp.)
-– – von Schwingel
-– – von Wiesenrispengras
-(Poa pratensis L.)
-– – von Weidelgras (Lolium multiflorum
-Lam., Lolium perenne L.)
-– – andere:
-– – – von Wicken und Lupinen:
-– – – – andere
-– – – von Wiesenlieschgras
-– – – von Knaulgras, Goldhafer,
-Fromental, Trespe und anderen
-Grassamen
-– – – andere
-– Samen von krautartigen Pflanzen,
-die hauptsächlich ihrer Blüten
-wegen kultiviert werden
-– andere:
-– – Samen von Gemüsen
-– – andere:
-– – – andere:
-– – – – andere
-
-1202
-
-1202.1091
-1202.1099
-1202.2091
-1202.2099
-1204
-1204.0091
-1208
-1208.1090
-1208.9090
-1209
-1209.1090
-1209.2100
-1209.2200
-1209.2300
-1209.2400
-1209.2500
-
-1209.2919
-1209.2960
-1209.2980
-1209.2990
-1209.3000
-
-1209.9100
-1209.9999
-
-38
-
-Zollbehandlung EFTA
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-0.00
-0.00
-0.00
-0.00
-0.00
-
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
-0.00
-0.00
-0.00
-0.00
-0.00
-
-0.00
-0.00
-
-0.632.316.821.1
-
-Landwirtschaftsabkommen mit Serbien
-
-Tarifnummer
-
-Warenbezeichnung
-
-1210
-
-Hopfen (Blütenzapfen), frisch oder
-getrocknet, auch zerkleinert, gemahlen
-oder in Form von Pellets; Hopfenmehl
-(Lupulin)
-– Hopfen (Blütenzapfen), weder
-zerkleinert, noch gemahlen noch
-in Form von Pellets
-– Hopfen (Blütenzapfen), zerkleinert
-oder gemahlen, auch in Form von
-Pellets; Hopfenmehl (Lupulin)
-Pflanzen, Pflanzenteile, Samen und
-Früchte der hauptsächlich zur Riechmittelherstellung oder zu Zwecken der Medizin,
-Insektenvertilgung, Schädlingsbekämpfung oder dergleichen verwendeten Arten,
-frisch oder getrocknet, auch zerschnitten,
-zerstossen oder in Pulverform
-– Ginsengwurzeln
-– Cocablätter
-– Mohnstroh
-– andere
-Johannisbrot, Algen, Zuckerrüben und
-Zuckerrohr, frisch, gekühlt, gefroren oder
-getrocknet, auch in Pulverform; Fruchtkerne und Fruchtsteine und andere pflanzliche Waren (einschliesslich Zichorienwurzeln der Varietät Cichorium intybus
-sativum, nicht geröstet), der hauptsächlich
-zur menschlichen Ernährung dienenden
-Art, anderweit weder genannt noch
-inbegriffen
-– Algen:
-– – andere
-– andere:
-– – Zuckerrüben:
-– – – andere
-– – andere:
-– – – Zichorienwurzeln, getrocknet:
-– – – – andere
-– – – Johannisbrot, einschliesslich
-Johannisbrotkerne:
-– – – – Johannisbrotkerne
-– – – – andere:
-– – – – – andere
-– – – andere:
-– – – – andere
-Stroh und Spreu von Getreide, roh,
-auch gehäckselt, gemahlen, gepresst
-oder agglomeriert in Form von Pellets
-– zu technischen Zwecken
-
-1210.1000
-1210.2000
-1211
-
-1211.2000
-1211.3000
-1211.4000
-1211.9000
-1212
-
-1212.2090
-1212.9190
-1212.9919
-1212.9921
-1212.9929
-1212.9999
-1213
-1213.0010
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-0.00
-0.00
-
-0.00
-0.00
-0.00
-0.00
-
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
-0.00
-
-39
-
-0.632.316.821.1
-
-Tarifnummer
-
-Warenbezeichnung
-
-1214
-
-Kohlrüben, Runkelrüben, Wurzeln zu
-Futterzwecken, Heu, Luzerne, Klee,
-Esparsette, Futterkohl, Lupinen, Wicken
-und ähnliches Futter, auch agglomeriert
-in Form von Pellets
-– Mehl und Agglomerate in Form
-von Pellets, von Luzerne:
-– – andere
-– andere:
-– – andere
-Gummis, Harze und andere Pflanzensäfte
-und -auszüge
-Schellack; natürliche Gummis,
-Harze, Gummiharze und Oleoresine
-(z.B. Balsame)
-– Gummi arabicum
-– andere:
-– – natürliche Balsame
-– – andere
-Pflanzensäfte und -auszüge; Pektinstoffe,
-Pektinate und Pektate; Agar-Agar und
-andere Schleime und Verdickungsstoffe
-von Pflanzen, auch modifiziert
-– Pflanzensäfte und -auszüge:
-– – andere
-
-1214.1090
-1214.9090
-13
-1301
-1301.2000
-1301.9010
-1301.9080
-1302
-
-1302.1900
-
-Zollbehandlung EFTA
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-0.00
-0.00
-
-0.00
-0.00
-0.00
-
-0.00
-
-andere Erzeugnisse als
-solche gem.
-Prot. A
-
-1504.1098
-
-Tierische und pflanzliche Fette und Öle;
-Erzeugnisse ihrer Spaltung; zubereitete
-Speisefette; Wachse tierischen oder
-pflanzlichen Ursprungs
-Tierische und pflanzliche Fette und Öle;
-Erzeugnisse ihrer Spaltung; zubereitete
-Speisefette; Wachse tierischen oder
-pflanzlichen Ursprungs
-Fette und Öle und ihre Fraktionen, von
-Fischen oder Meeressäugetieren, auch
-raffiniert, aber nicht chemisch modifiziert
-– Fischleberöle und ihre Fraktionen:
-– – andere:
-– – – andere:
-– – – – in Zisternen oder Metallfässern
-
-0.00
-
-1504.1099
-
-– – – – andere
-
-0.00
-
-1504.2091
-
-– Fette und Öle und ihre Fraktionen,
-von Fischen, ausgenommen Leberöle:
-– – andere:
-– – – in Zisternen oder Metallfässern
-
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-
-0.00
-
-III
-
-15
-
-1504
-
-40
-
-zu technischen
-Zwecken
-
-0.632.316.821.1
-
-Landwirtschaftsabkommen mit Serbien
-
-Tarifnummer
-
-Warenbezeichnung
-
-1504.2099
-
-– – – andere
-
-0.00
-
-1504.3091
-
-– Fette und Öle und ihre Fraktionen,
-von Meeressäugetieren:
-– – andere:
-– – – in Zisternen oder Metallfässern
-
-zu technischen
-Zwecken
-
-0.00
-
-1504.3099
-
-– – – andere
-
-0.00
-
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-
-1508
-1508.1090
-
-Erdnussöl und seine Fraktionen, auch
-raffiniert, aber nicht chemisch modifiziert
-– rohes Öl:
-– – anderes
-
-0.00
-
-1508.9018
-
-– andere:
-– – Fraktionen mit einem Schmelzpunkt,
-der über demjenigen des Erdnussöls
-liegt:
-– – – andere:
-– – – – in Zisternen oder Metallfässern
-
-zu technischen
-Zwecken
-
-0.00
-
-1508.9019
-
-– – – – andere
-
-0.00
-
-1508.9098
-
-– – andere:
-– – – andere:
-– – – – in Zisternen oder Metallfässern
-
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-
-0.00
-
-1508.9099
-
-– – – – andere
-
-0.00
-
-1509
-
-Olivenöl und seine Fraktionen, auch
-raffiniert, aber nicht chemisch modifiziert
-– nicht behandelt:
-– – andere:
-– – – in Behältnissen aus Glas,
-mit einem Fassungsvermögen
-von nicht mehr als 2 l
-– – – andere
-
-1509.1091
-1509.1099
-
-1509.9091
-1509.9099
-1510
-
-1510.0091
-
-– andere:
-– – andere:
-– – – in Behältnissen aus Glas,
-mit einem Fassungsvermögen
-von nicht mehr als 2 l
-– – – andere
-Andere ausschliesslich aus Oliven gewonnene Öle und ihre Fraktionen, auch raffiniert, aber nicht chemisch modifiziert, und
-Mischungen dieser Öle oder Fraktionen
-mit Ölen oder Fraktionen der Nr. 1509
-– andere:
-– – roh
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-
-0.00
-
-zu technischen
-Zwecken
-
-0.00
-
-zu technischen
-Zwecken
-
-0.00
-
-zu technischen
-Zwecken
-
-0.00
-
-zu technischen
-Zwecken
-
-0.00
-
-zu technischen
-Zwecken
-
-41
-
-0.632.316.821.1
-
-Zollbehandlung EFTA
-
-Tarifnummer
-
-Warenbezeichnung
-
-1510.0099
-
-– – andere
-
-0.00
-
-zu technischen
-Zwecken
-
-1511
-1511.1090
-
-Palmöl und seine Fraktionen, auch
-raffiniert, aber nicht chemisch modifiziert
-– rohes Öl:
-– – anderes
-
-0.00
-
-1511.9018
-
-– andere:
-– – Fraktionen mit einem Schmelzpunkt,
-der über demjenigen des Palmöls
-liegt:
-– – – andere:
-– – – – in Zisternen oder Metallfässern
-
-zu technischen
-Zwecken
-
-0.00
-
-1511.9019
-
-– – – – anderes
-
-0.00
-
-1511.9098
-
-– – andere:
-– – – andere:
-– – – – in Zisternen oder Metallfässern
-
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-
-0.00
-
-1511.9099
-
-– – – – anderes
-
-0.00
-
-1512
-
-Sonnenblumenöl, Safloröl oder Baumwollsamenöl und ihre Fraktionen, auch raffiniert, aber nicht chemisch modifiziert
-– Sonnenblumenöl oder Safloröl und
-ihre Fraktionen:
-– – rohe Öle:
-– – – andere
-
-0.00
-
-zu technischen
-Zwecken
-
-0.00
-
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-
-1512.1190
-
-1512.1918
-1512.1919
-
-– – andere:
-– – – Fraktionen mit einem Schmelzpunkt, der über demjenigen des
-Sonnenblumen- oder Safloröls
-liegt:
-– – – – andere:
-– – – – – in Zisternen oder Metallfässern
-– – – – – anderes
-
-1512.1999
-
-– – – andere:
-– – – – andere:
-– – – – – in Zisternen oder Metallfässern
-– – – – – anderes
-
-1512.2190
-
-– Baumwollsamenöl und seine
-Fraktionen:
-– – rohes Öl, auch von Gossypol befreit:
-– – – anderes
-
-1512.1998
-
-42
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-0.00
-
-0.00
-0.00
-
-0.00
-
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-
-zu technischen
-Zwecken
-
-0.632.316.821.1
-
-Landwirtschaftsabkommen mit Serbien
-
-Tarifnummer
-
-Warenbezeichnung
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-1512.2991
-
-– – andere:
-– – – andere:
-– – – – in Zisternen oder Metallfässern
-
-0.00
-
-1512.2999
-
-– – – – anderes
-
-0.00
-
-1513
-
-Kokosöl (Kopraöl), Palmkernöl oder
-Babassuöl und ihre Fraktionen, auch
-raffiniert, aber nicht chemisch modifiziert
-– Kokosöl (Kopraöl) und seine
-Fraktionen:
-– – rohes Öl:
-– – – anderes
-
-0.00
-
-zu technischen
-Zwecken
-
-0.00
-
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-
-1513.1190
-
-1513.1918
-1513.1919
-
-– – andere:
-– – – Fraktionen mit einem Schmelzpunkt, der über demjenigen des
-Kokosöls (Kopraöl) liegt:
-– – – – andere:
-– – – – – in Zisternen oder Metallfässern
-– – – – – andere
-
-1513.1999
-
-– – – andere:
-– – – – andere:
-– – – – – in Zisternen oder Metallfässern
-– – – – – andere
-
-1513.2190
-
-– Palmkernöl oder Babassuöl und
-ihre Fraktionen:
-– – rohe Öle:
-– – – andere
-
-1513.1998
-
-1513.2918
-1513.2919
-
-1513.2998
-1513.2999
-
-– – andere:
-– – – Fraktionen mit einem Schmelzpunkt, der über demjenigen
-des Palmkern- oder Babassuöls
-liegt:
-– – – – andere:
-– – – – – in Zisternen oder Metallfässern
-– – – – – andere
-– – – andere:
-– – – – andere:
-– – – – – in Zisternen oder Metallfässern
-– – – – – andere
-
-0.00
-
-0.00
-0.00
-
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-
-0.00
-
-zu technischen
-Zwecken
-
-0.00
-
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-
-0.00
-
-0.00
-0.00
-
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-
-43
-
-0.632.316.821.1
-
-Zollbehandlung EFTA
-
-Tarifnummer
-
-Warenbezeichnung
-
-1514
-
-1514.1190
-
-Rüböl, Rapsöl oder Senföl und ihre
-Fraktionen, auch raffiniert, aber nicht
-chemisch modifiziert
-– Rüb- oder Rapsöl mit geringem Gehalt
-an Erucasäure und ihre Fraktionen:
-– – rohe Öle:
-– – – andere
-
-0.00
-
-1514.1991
-
-– – andere:
-– – – andere:
-– – – – in Zisternen oder Metallfässern
-
-zu technischen
-Zwecken
-
-0.00
-
-1514.1999
-
-– – – – andere
-
-0.00
-
-1514.9190
-
-– andere:
-– – rohe Öle:
-– – – andere
-
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-
-0.00
-
-1514.9991
-
-– – andere:
-– – – andere:
-– – – – in Zisternen oder Metallfässern
-
-zu technischen
-Zwecken
-
-0.00
-
-1514.9999
-
-– – – – andere
-
-0.00
-
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-
-1515
-
-1515.1190
-
-Andere pflanzliche Fette und andere fette
-pflanzliche Öle (einschliesslich Jojoba-Öl)
-und ihre Fraktionen, auch raffiniert, aber
-nicht chemisch modifiziert
-– Leinöl und seine Fraktionen:
-– – rohes Öl:
-– – – anderes
-
-0.00
-
-1515.2190
-
-– Maisöl und seine Fraktionen:
-– – rohes Öl:
-– – – anderes
-
-zu technischen
-Zwecken
-
-0.00
-
-1515.2991
-
-– – andere:
-– – – andere:
-– – – – in Zisternen oder Metallfässern
-
-zu technischen
-Zwecken
-
-0.00
-
-1515.2999
-
-– – – – andere
-
-0.00
-
-1515.3091
-
-– Rizinusöl und seine Fraktionen:
-– – andere:
-– – – in Zisternen oder Metallfässern
-
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-
-0.00
-
-1515.3099
-
-– – – andere
-
-0.00
-
-1515.5019
-
-– Sesamöl und seine Fraktionen:
-– – rohes Öl:
-– – – anderes
-
-0.00
-
-44
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-
-0.632.316.821.1
-
-Landwirtschaftsabkommen mit Serbien
-
-Tarifnummer
-
-Warenbezeichnung
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-1515.5091
-
-– – andere:
-– – – andere:
-– – – – in Zisternen oder Metallfässern
-
-0.00
-
-1515.5099
-
-– – – – andere
-
-0.00
-
-1515.9013
-
-– andere:
-– – Getreidekeimöl:
-– – – anderes:
-– – – – roh
-
-0.00
-
-zu technischen
-Zwecken
-
-0.00
-
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-
-1515.9019
-
-– – – – anderes:
-– – – – – in Zisternen oder Metallfässern
-– – – – – anderes
-
-1515.9028
-
-– – Jojoba-Öl und seine Fraktionen:
-– – – andere:
-– – – – in Zisternen oder Metallfässern
-
-0.00
-
-1515.9029
-
-– – – – andere
-
-0.00
-
-1515.9038
-
-– – Tungöl (Holzöl) und seine
-Fraktionen:
-– – – andere:
-– – – – in Zisternen oder Metallfässern
-
-0.00
-
-1515.9039
-
-– – – – andere
-
-0.00
-
-1515.9098
-
-– – andere:
-– – – andere:
-– – – – in Zisternen oder Metallfässern
-
-0.00
-
-1515.9099
-
-– – – – andere
-
-0.00
-
-1516
-
-1516.1091
-
-Tierische oder pflanzliche Fette und Öle
-und ihre Fraktionen, ganz oder teilweise
-hydriert, umgeestert, wiederverestert oder
-elaidiniert, auch raffiniert, jedoch nicht
-anders zubereitet
-– tierische Fette und Öle und ihre
-Fraktionen:
-– – andere:
-– – – in Zisternen oder Metallfässern
-
-0.00
-
-1516.1099
-
-– – – andere
-
-0.00
-
-1516.2093
-
-– pflanzliche Fette und Öle und
-ihre Fraktionen:
-– – andere:
-– – – in Zisternen oder Metallfässern:
-– – – – andere
-
-0.00
-
-1515.9018
-
-0.00
-
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-
-zu technischen
-Zwecken
-
-45
-
-0.632.316.821.1
-
-Tarifnummer
-
-Warenbezeichnung
-
-Zollbehandlung EFTA
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-– – – andere:
-– – – – andere
-
-0.00
-
-zu technischen
-Zwecken
-
-1518.0019
-
-Tierische oder pflanzliche Fette und Öle
-und ihre Fraktionen, gekocht, oxidiert,
-dehydratisiert, geschwefelt, geblasen,
-durch Hitze im Vakuum oder in inertem
-Gas polymerisiert oder anders chemisch
-modifiziert, ausgenommen solche der
-Nr. 1516; nicht geniessbare Mischungen
-oder Zubereitungen von tierischen oder
-pflanzlichen Fetten oder Ölen oder von
-Fraktionen verschiedener Fette oder Öle
-dieses Kapitels, anderweit weder genannt
-noch inbegriffen
-– nicht geniessbare Mischungen
-pflanzlicher Öle:
-– – andere
-
-0.00
-
-1518.0089
-
-– Sojaöl, epoxidiert:
-– – andere
-
-zu technischen
-Zwecken
-
-0.00
-
-1516.2098
-1518
-
-IV
-
-16
-1601
-
-1601.0021
-1601.0031
-1601.0049
-1602
-1602.1010
-1602.2010
-
-46
-
-Waren der Nahrungsmittelindustrie;
-Getränke, alkoholische Flüssigkeiten
-und Essig; Tabak und verarbeitete
-Tabakersatzstoffe
-Zubereitungen von Fleisch, Fischen,
-Krebstieren, Weichtieren oder anderen
-wirbellosen Wassertieren
-Würste und ähnliche Erzeugnisse, aus
-Fleisch, Schlachtnebenprodukten oder
-Blut; Nahrungsmittelzubereitungen auf
-der Grundlage dieser Erzeugnisse
-– andere:
-– – von denen in den Nrn. 0101–0104
-genannten Tieren, ausgenommen
-von Wildschweinen:
-– – – innerhalb des Zollkontingents
-(K-Nr. 6) eingeführt
-– – von Geflügel der Nr. 0105:
-– – – innerhalb des Zollkontingents
-(K-Nr. 6) eingeführt
-– – andere
-Andere Zubereitungen und Konserven aus
-Fleisch, Schlachtnebenprodukten oder Blut
-– homogenisierte Zubereitungen:
-– – innerhalb des Zollkontingents
-(K-Nr. 5) eingeführt
-– aus Lebern aller Tierarten:
-– – auf der Grundlage von Gänseleber
-
-110.00
-15.00
-110.00
-
-42.50
-0.00
-
-0.632.316.821.1
-
-Landwirtschaftsabkommen mit Serbien
-
-Tarifnummer
-
-1602.3110
-1602.3210
-1602.3910
-
-1602.4111
-17
-1702
-
-1702.2020
-
-18
-1801
-1801.0000
-1802
-1802.0090
-20
-2001
-
-2001.9011
-
-Warenbezeichnung
-
-– von Geflügel der Nr. 0105:
-– – von Truthühnern:
-– – – innerhalb des Zollkontingents
-(K-Nr. 6) eingeführt
-– – von Hühnern:
-– – – innerhalb des Zollkontingents
-(K-Nr. 6) eingeführt
-– – andere:
-– – – innerhalb des Zollkontingents
-(K-Nr. 6) eingeführt
-– von Schweinen:
-– – Schinken und Stücke davon:
-– – – Dosenschinken:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 6) eingeführt
-Zucker und Zuckerwaren
-Andere Zucker, einschliesslich chemisch
-reine Lactose, Maltose, Glucose und
-Fructose (Lävulose), fest; Zuckersirupe
-ohne Zusatz von Aroma- oder Farbstoffen;
-Kunsthonig, auch mit natürlichem Honig
-vermischt; Zucker und Melassen, karamellisiert
-– Ahornzucker und Ahornsirup:
-– – in Sirupform
-– Glucose und Glucosesirup, keine
-Fructose enthaltend oder mit einem
-Gehalt an Fructose, auf die Trockensubstanz bezogen, von weniger als
-20 Gewichtsprozent:
-Kakao und Zubereitungen aus Kakao
-Kakaobohnen und Kakaobohnenbruch,
-roh oder geröstet
-Kakaobohnen und Kakaobohnenbruch,
-roh oder geröstet
-Kakaoschalen, Kakaohäutchen und
-andere Kakaoabfälle
-– andere
-Zubereitungen von Gemüse, Früchten
-oder anderen Pflanzenteilen
-Gemüse, Früchte und andere geniessbare
-Pflanzenteile, mit Essig oder Essigsäure
-zubereitet oder haltbar gemacht
-– andere:
-– – Früchte:
-– – – tropische
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-25.00
-25.00
-25.00
-
-15.00
-
-0.00
-
-0.00
-
-0.00
-
-0.00
-
-47
-
-0.632.316.821.1
-
-Tarifnummer
-
-2001.9098
-
-2002
-
-2002.1010
-2002.1020
-2003
-2003.1000
-2003.2000
-2003.9000
-2004
-
-2004.9011
-2004.9012
-2004.9018
-2004.9039
-2004.9041
-2004.9042
-2004.9049
-2004.9069
-2005
-
-2005.4090
-2005.5190
-2005.6090
-2005.7010
-2005.7090
-
-48
-
-Warenbezeichnung
-
-– – Gemüse und andere geniessbare
-Pflanzenteile:
-– – – andere:
-– – – – andere
-
-Tomaten, in anderer Weise als mit Essig
-oder Essigsäure zubereitet oder haltbar
-gemacht
-– Tomaten, ganz oder in Stücken:
-– – in Behältnissen von mehr als 5 kg
-– – in Behältnissen von nicht mehr
-als 5 kg
-Essbare Pilze und Trüffeln, in anderer
-Weise als mit Essig oder Essigsäure
-zubereitet oder haltbar gemacht
-– Pilze der Gattung Agaricus
-– Trüffeln
-– andere
-Andere Gemüse, in anderer Weise als
-mit Essig oder Essigsäure zubereitet
-oder haltbar gemacht, gefroren, andere
-als Erzeugnisse der Nr. 2006
-– andere Gemüse und Gemüsemischungen:
-– – in Behältnissen von mehr als 5 kg:
-– – – Spargeln
-– – – Oliven
-– – – andere Gemüse
-– – – Gemüsemischungen:
-– – – – andere Mischungen
-– – in Behältnissen von nicht mehr
-als 5 kg:
-– – – Spargeln
-– – – Oliven
-– – – andere Gemüse
-– – – Gemüsemischungen:
-– – – – andere Mischungen
-Andere Gemüse, in anderer Weise als
-mit Essig oder Essigsäure zubereitet oder
-haltbar gemacht, nicht gefroren, andere
-als Erzeugnisse der Nr. 2006
-– Erbsen (Pisum sativum):
-– – andere
-– Bohnen (Vigna spp., Phaseolus spp.):
-– – Bohnen, ausgelöst:
-– – – andere
-– Spargeln:
-– – andere
-– Oliven:
-– – in Behältnissen von mehr als 5 kg
-– – andere
-
-Zollbehandlung EFTA
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-17.50
-
-2.50
-4.50
-
-0.00
-0.00
-0.00
-
-20.60
-0.00
-32.50
-32.50
-11.00
-0.00
-45.50
-45.50
-
-45.50
-45.50
-8.00
-0.00
-0.00
-
-Früchte der
-Gattungen
-Capsicum
-oder Pimenta
-
-0.632.316.821.1
-
-Landwirtschaftsabkommen mit Serbien
-
-Tarifnummer
-
-Warenbezeichnung
-
-2006
-
-Gemüse, Früchte, Fruchtschalen und
-andere Pflanzenteile, mit Zucker haltbar
-gemacht (durchtränkt und abgetropft,
-glasiert oder kandiert)
-– tropische Früchte, Schalen tropischer
-Früchte
-– andere
-Früchte und andere geniessbare Pflanzenteile, in anderer Weise zubereitet oder
-haltbar gemacht, auch mit Zusatz von
-Zucker oder anderen Süssstoffen oder
-von Alkohol, anderweit weder genannt
-noch inbegriffen
-– Schalenfrüchte, Erdnüsse und andere
-Samen, auch untereinander gemischt:
-– – andere, einschliesslich Mischungen:
-– – – tropische Früchte
-– – – andere
-– Ananas
-– Zitrusfrüchte:
-– – Pulpe, ohne Zusatz von Zucker oder
-anderen Süssstoffen
-– Erdbeeren
-– andere, einschliesslich Mischungen,
-ausgenommen solche der Nr. 2008.19:
-– – Mischungen:
-– – – von tropischen Früchten
-– – – andere
-– – andere:
-– – – Pulpe, ohne Zusatz von Zucker
-oder anderen Süssstoffen:
-– – – – von tropischen Früchten
-– – – – andere
-– – – andere:
-– – – – andere Früchte:
-– – – – – tropische Früchte
-– – – – – andere
-Fruchtsäfte (einschliesslich Traubenmost)
-oder Gemüsesäfte, nicht gegoren, ohne
-Zusatz von Alkohol, auch mit Zusatz
-von Zucker oder anderen Süssstoffen
-– Orangensaft:
-– – gefroren:
-– – – ohne Zusatz von Zucker oder
-anderen Süssstoffen
-– – – mit Zusatz von Zucker oder
-anderen Süssstoffen
-– – nicht gefroren, mit einem Brix-Wert
-von nicht mehr als 20:
-– – – ohne Zusatz von Zucker oder
-anderen Süssstoffen
-– – – mit Zusatz von Zucker oder
-anderen Süssstoffen
-
-2006.0010
-2006.0080
-2008
-
-2008.1910
-2008.1990
-2008.2000
-2008.3010
-2008.8000
-
-2008.9211
-2008.9299
-
-2008.9911
-2008.9919
-2008.9996
-2008.9997
-2009
-
-2009.1110
-2009.1120
-
-2009.1210
-2009.1220
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-0.00
-9.50
-
-0.00
-3.50
-0.00
-5.50
-19.50
-
-0.00
-8.00
-
-0.00
-13.00
-0.00
-20.00
-
-0.00
-
-eingedickt
-
-35.00
-
-0.00
-
-eingedickt
-
-35.00
-
-49
-
-0.632.316.821.1
-
-Tarifnummer
-
-2009.1930
-2009.1940
-
-2009.2120
-2009.2910
-2009.2920
-
-2009.3111
-2009.3119
-
-2009.3911
-2009.3919
-
-2009.4110
-2009.4120
-2009.4910
-2009.4920
-2009.5000
-
-2009.6910
-2009.8010
-
-2009.8081
-2009.8089
-
-50
-
-Warenbezeichnung
-
-– – anderer:
-– – – ohne Zusatz von Zucker oder
-anderen Süssstoffen
-– – – mit Zusatz von Zucker oder
-anderen Süssstoffen
-– Pampelmusen oder Grapefruitsaft:
-– – mit einem Brix-Wert von nicht
-mehr als 20:
-– – – mit Zusatz von Zucker oder
-anderen Süssstoffen
-– – anderer:
-– – – ohne Zusatz von Zucker oder
-anderen Süssstoffen
-– – – mit Zusatz von Zucker oder
-anderen Süssstoffen
-– Saft anderer Zitrusfrüchte:
-– – mit einem Brix-Wert von nicht
-mehr als 20:
-– – – ohne Zusatz von Zucker oder
-anderen Süssstoffen:
-– – – – Zitronensaft, roh
-(auch stabilisiert)
-– – – – anderer
-– – anderer:
-– – – ohne Zusatz von Zucker oder
-anderen Süssstoffen:
-– – – – Agro-cotto
-– – – – anderer
-– Ananassaft:
-– – mit einem Brix-Wert von nicht
-mehr als 20:
-– – – ohne Zusatz von Zucker oder
-anderen Süssstoffen
-– – – mit Zusatz von Zucker oder
-anderen Süssstoffen
-– – anderer:
-– – – ohne Zusatz von Zucker oder
-anderen Süssstoffen
-– – – mit Zusatz von Zucker oder
-anderen Süssstoffen
-– Tomatensaft
-– Traubensaft (einschliesslich
-Traubenmost):
-– – anderer:
-– – – innerhalb des Zollkontingents
-(K-Nr. 22) eingeführt
-– Saft anderer Früchte oder Gemüse:
-– – Gemüsesaft
-– – andere:
-– – – ohne Zusatz von Zucker oder
-anderen Süssstoffen:
-– – – – von tropischen Früchten
-– – – – andere
-
-Zollbehandlung EFTA
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-0.00
-35.00
-
-35.00
-0.00
-35.00
-
-0.00
-6.00
-
-0.00
-6.00
-
-0.00
-0.00
-0.00
-0.00
-0.00
-
-50.00
-10.00
-
-0.00
-0.00
-
-0.632.316.821.1
-
-Landwirtschaftsabkommen mit Serbien
-
-Tarifnummer
-
-2009.8098
-2009.8099
-
-Warenbezeichnung
-
-– – – mit Zusatz von Zucker oder
-anderen Süssstoffen:
-– – – – von tropischen Früchten
-– – – – andere
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-0.00
-0.00
-45.50
-
-2009.9011
-2009.9029
-
-2009.9061
-2009.9069
-
-2009.9098
-2009.9099
-21
-2101
-
-2101.2019
-
-– Mischungen von Säften:
-– – Gemüsesäfte:
-– – – Kernobstsaft enthaltend:
-– – – – innerhalb des Zollkontingents
-(K-Nr. 21) eingeführt
-– – – andere
-– – andere:
-– – – andere, ohne Zusatz von Zucker
-oder anderen Süssstoffen:
-– – – – andere:
-– – – – – auf der Grundlage von
-tropischen Früchten
-– – – – – andere
-– – – andere, mit Zusatz von Zucker
-oder anderen Süssstoffen:
-– – – – andere:
-– – – – – auf der Grundlage von
-tropischen Früchten
-– – – – – andere
-Verschiedene Nahrungsmittelzubereitungen
-Auszüge, Essenzen und Konzentrate aus
-Kaffee, Tee oder Mate und Zubereitungen
-auf der Grundlage dieser Waren oder auf
-der Grundlage von Kaffee, Tee oder Mate;
-geröstete Zichorie und andere geröstete
-Kaffee-Ersatzmittel und ihre Auszüge,
-Essenzen und Konzentrate
-– Auszüge, Essenzen und Konzentrate
-aus Tee oder Mate und Zubereitungen
-auf der Grundlage solcher Auszüge,
-Essenzen oder Konzentrate oder auf
-der Grundlage von Tee oder Mate:
-– – Auszüge, Essenzen und Konzentrate
-aus Tee oder Mate und Zubereitungen
-auf der Grundlage dieser Auszüge,
-Essenzen oder Konzentrate:
-– – – andere
-
-aus Himbeeren oder
-Sauerkirschen
-aus anderen
-Früchten als
-Himbeeren
-oder Sauerkirschen
-
-16.00
-13.00
-
-0.00
-0.00
-
-0.00
-0.00
-
-0.00
-
-51
-
-0.632.316.821.1
-
-Tarifnummer
-
-Warenbezeichnung
-
-22
-
-Getränke, alkoholische Flüssigkeiten und
-Essig
-Wein aus frischen Weintrauben, einschliesslich mit Alkohol angereicherter
-Wein; Traubenmost, anderer als solcher
-der Nr. 2009
-– Schaumwein
-– anderer Wein; Traubenmost, dessen
-Gärung durch Zusatz von Alkohol
-verhindert oder aufgehalten wurde:
-– – in Behältnissen mit einem Fassungsvermögen von nicht mehr als 2 l:
-– – – Süssweine, Weinspezialitäten und
-Mistellen
-– – andere:
-– – – Süssweine, Weinspezialitäten und
-Mistellen
-Ethylalkohol, nicht denaturiert, mit einem
-Alkoholgehalt von 80 % Vol oder mehr;
-Ethylalkohol und Branntwein, denaturiert,
-mit beliebigem Alkoholgehalt
-– Ethylalkohol, nicht denaturiert, mit
-einem Alkoholgehalt von 80 % Vol
-oder mehr
-Rückstände und Abfälle der Nahrungsmittelindustrie; zubereitete Tierfutter
-Mehl, Pulver und Agglomerate in Form
-von Pellets, von Fleisch, Schlachtnebenprodukten, Fischen, Krebstieren, Weichtieren oder anderen wirbellosen Wassertieren,
-zur menschlichen Ernährung nicht geeignet; Grieben
-– Mehl, Pulver und Agglomerate in Form
-von Pellets, von Fleisch oder
-Schlachtnebenprodukten; Grieben:
-– – andere
-– Mehl, Pulver und Agglomerate in Form
-von Pellets, von Fischen, Krebstieren,
-Weichtieren oder anderen wirbellosen
-Wassertieren:
-– – andere
-Kleie und andere Rückstände vom Sichten,
-Mahlen oder von anderen Bearbeitungen
-von Getreide oder Hülsenfrüchten, auch
-agglomeriert in Form von Pellets
-– von Mais:
-– – andere
-– von Weizen:
-– – andere
-– von anderem Getreide:
-– – von Reis:
-– – – andere
-
-2204
-
-2204.1000
-
-2204.2150
-2204.2950
-2207
-
-2207.1000
-23
-2301
-
-2301.1090
-
-2301.2090
-2302
-
-2302.1090
-2302.3090
-2302.4080
-
-52
-
-Zollbehandlung EFTA
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-65.00
-
-0.00
-0.00
-
-0.00
-
-0.00
-
-0.00
-
-0.00
-0.00
-0.00
-
-0.632.316.821.1
-
-Landwirtschaftsabkommen mit Serbien
-
-Tarifnummer
-
-2302.4099
-2302.5090
-2303
-
-2303.1090
-
-2303.2090
-2303.3090
-2304
-2304.0090
-2305
-
-2305.0090
-2306
-
-2306.1090
-2306.2090
-2306.3090
-
-2306.4190
-2306.4990
-2306.5090
-2306.6090
-2306.9019
-
-Warenbezeichnung
-
-– – andere:
-– – – andere
-– von Hülsenfrüchten:
-– – andere
-Rückstände von der Stärkegewinnung und
-ähnliche Rückstände, ausgelaugte Rübenschnitzel, Bagasse und andere Abfälle von
-der Zuckergewinnung, Treber und Abfälle
-aus Brauereien oder Brennereien, auch
-agglomeriert in Form von Pellets
-– Rückstände von der Stärkegewinnung
-und ähnliche Rückstände:
-– – andere
-– ausgelaugte Rübenschnitzel, Bagasse
-und andere Abfälle von der Zuckergewinnung:
-– – andere
-– Treber und Abfälle aus Brauereien
-oder Brennereien:
-– – andere
-Ölkuchen und andere feste Rückstände aus
-der Gewinnung von Sojaöl, auch zerkleinert oder agglomeriert in Form von Pellets
-– andere
-Ölkuchen und andere feste Rückstände
-aus der Gewinnung von Erdnussöl, auch
-zerkleinert oder agglomeriert in Form
-von Pellets
-– andere
-Ölkuchen und andere feste Rückstände
-aus der Gewinnung pflanzlicher Fette oder
-Öle, auch zerkleinert oder agglomeriert
-in Form von Pellets, ausgenommen solche
-der Nrn. 2304 oder 2305
-– aus Baumwollsamen:
-– – andere
-– aus Leinsamen:
-– – andere
-– aus Sonnenblumensamen:
-– – andere
-– aus Rübsen- oder Rapssamen:
-– – aus Rübsen- oder Rapssamen mit
-geringem Gehalt an Erucasäure:
-– – – andere
-– – andere:
-– – – andere
-– aus Kokosnüssen oder Kopra:
-– – andere
-– aus Palmnüssen oder Palmkernen:
-– – andere
-– andere:
-– – aus Maiskeimen:
-– – – andere
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-0.00
-0.00
-
-0.00
-
-0.00
-0.00
-
-0.00
-
-0.00
-
-0.00
-0.00
-0.00
-
-0.00
-0.00
-0.00
-0.00
-0.00
-
-53
-
-0.632.316.821.1
-
-Tarifnummer
-
-2306.9029
-2307
-2307.0000
-2308
-
-2308.0090
-2309
-2309.9020
-
-2309.9090
-24
-2401
-2401.1010
-
-2401.2010
-
-2401.3010
-2403
-
-2403.9930
-
-54
-
-Warenbezeichnung
-
-– – andere:
-– – – andere
-Weinhefe (Weintrub); Weinstein, roh
-Weinhefe (Weintrub); Weinstein, roh
-Pflanzliche Stoffe und pflanzliche Abfälle,
-pflanzliche Rückstände und pflanzliche
-Nebenprodukte der für die Tierfütterung
-verwendeten Art, auch agglomeriert
-in Form von Pellets, anderweit weder
-genannt noch inbegriffen
-– andere
-Zubereitungen der für die Tierfütterung
-verwendeten Art
-– andere:
-– – Tierfutter aus Muschelschalenschrot;
-Vogelfutter aus mineralischen Stoffen
-– – Solubles von Fischen oder Meeressäugetieren, unvermischt, auch
-eingedickt oder in Pulverform:
-– – andere:
-– – – andere
-Tabak und verarbeitete Tabakersatzstoffe
-Tabak, roh oder unverarbeitet;
-Tabakabfälle
-– Tabak, nicht entrippt:
-– – zur gewerbsmässigen Herstellung
-von Zigarren, Zigaretten, Rauchtabak,
-Kau-, Rollen- und Schnupftabak
-– Tabak, teilweise oder ganz entrippt:
-– – zur gewerbsmässigen Herstellung
-von Zigarren, Zigaretten, Rauchtabak,
-Kau-, Rollen- und Schnupftabak
-– Tabakabfälle:
-– – zur gewerbsmässigen Herstellung
-von Zigarren, Zigaretten, Rauchtabak,
-Kau-, Rollen- und Schnupftabak
-Anderer Tabak und andere Tabakersatzstoffe, verarbeitet; homogenisierter oder
-rekonstituierter Tabak; Tabakextrakte und
-Tabaklaugen
-– andere:
-– – andere:
-– – – Tabaklauge
-
-Zollbehandlung EFTA
-
-AngewendePräferen- Besondere
-ter präferen- zieller Zoll- Bestimmungen
-zieller Zoll- ansatz MFN
-ansatz Fr.
-minus Fr.
-
-0.00
-0.00
-
-0.00
-
-0.00
-
-0.00
-
-0.00
-
-0.00
-
-0.00
-
-0.00
+# Zollkonzessionen der Schweiz
+
+| Tarif-<br>nummer | Warenbezeichnung | Angewendeter präferenzieller Zollansatz Fr. | Präferenzieller Zollansatz MFN minus Fr. | Besondere <br>Bestimmungen |
+|---|---|---|---|---|
+| I | Lebende Tiere und Waren tierischen Ursprungs |  |  |  |
+| 01 | Lebende Tiere |  |  |  |
+| 0105 | Hausgeflügel: Hühner, Enten, Gänse, Truthühner und Perlhühner, lebend | je 100 kg brutto | je 100 kg brutto |  |
+|  | – mit einem Gewicht von nicht mehr <br> als 185 g: |  |  |  |
+| 0105.1100 | – – Hühner | 0.00 |  |  |
+| 0105.1200 | – – Truthühner | 0.00 |  |  |
+| 0105.1900 | – – andere | 0.00 |  |  |
+| 0106 | Andere Tiere, lebend |  |  |  |
+|  | – Säugetiere: |  |  |  |
+| 0106.1100 | – – Primaten | 0.00 |  |  |
+| 0106.1200 | – – Wale, Delfine und Tümmler <br> (Säugetiere der Ordnung der <br> Cetacea); Sirenen und Seekühe <br> (Säugetiere der Ordnung der Sirenen) | 0.00 |  |  |
+| 0106.1900 | – – andere | 0.00 |  |  |
+| 0106.2000 | – Reptilien (einschliesslich Schlangen <br> und Meeresschildkröten) | 0.00 |  |  |
+|  | – Vögel: |  |  |  |
+| 0106.3100 | – – Greifvögel | 0.00 |  |  |
+| 0106.3200 | – – Papageienvögel (einschliesslich <br> Papageien, Sittiche, Aras und <br> Kakadus) | 0.00 |  |  |
+|  | – – andere: |  |  |  |
+| 0106.3990 | – – – andere | 0.00 |  |  |
+| 0106.9000 | – andere | 0.00 |  |  |
+| 02 | Fleisch und geniessbare Schlachtnebenprodukte |  |  |  |
+| 0201 | Fleisch von Tieren der Rindviehgattung, frisch oder gekühlt |  |  |  |
+|  | – in ganzen oder halben Tierkörpern: |  |  |  |
+|  | – – andere: |  |  |  |
+| 0201.1091 | – – – innerhalb des Zollkontingents <br> (K-Nr. 5) eingeführt |  | 9.00 |  |
+|  | – andere Stücke, nicht ausgebeint: |  |  |  |
+|  | – – andere: |  |  |  |
+| 0201.2091 | – – – innerhalb des Zollkontingents <br> (K-Nr. 5) eingeführt |  | 9.00 |  |
+| 0210 | Fleisch und geniessbare Schlachtnebenprodukte, gesalzen oder in Salzlake, getrocknet oder geräuchert; geniessbares Mehl und Pulver von Fleisch oder Schlachtnebenprodukten |  |  |  |
+|  | – Fleisch von Tieren der Schweine-<br> gattung: |  |  |  |
+|  | – – Schinken, Schultern und Stücke <br> davon, nicht ausgebeint: |  |  |  |
+|  | – – anderes: |  |  |  |
+|  | – – – anderes: |  |  |  |
+| 0210.1991 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 6) eingeführt | 187.00 |  |  |
+|  | – Fleisch von Tieren der Rindviehgattung: |  |  |  |
+| 0210.2010 | – – innerhalb des Zollkontingents <br> (K-Nr. 5) eingeführt | 238.00 |  |  |
+| 04 | Milch und Molkereiprodukte; Vogeleier; natürlicher Honig; geniessbare Waren tierischen Ursprungs, anderweit weder genannt noch inbegriffen |  |  |  |
+| 0406 | Käse und Quark |  |  |  |
+|  | – Frischkäse (ungereift), einschliesslich <br> Molkenkäse, und Quark: |  |  |  |
+| 0406.1090 | – – andere | 0.00 |  |  |
+|  | – – – Caciocavallo, Canestrato (Pecorino <br> Siciliano), Aostataler Fontina, <br> Parmigiano Reggiano, Grana <br> Padano, Pecorino (Pecorino <br> Romano, Fiore Sardo, anderer <br> Pecorino), Provolone: |  |  |  |
+| 0406.9031 | – – – – Halbhartkäse | 0.00 |  |  |
+| 0406.9039 | – – – – andere | 0.00 |  |  |
+|  | – – – Asiago, Bitto, Brà, Fontal, <br> Montasio, Saint-Paulin <br> (Port-Salut), Saint Nectaire: |  |  |  |
+| 0406.9051 | – – – – Halbhartkäse | 0.00 |  |  |
+| 0406.9059 | – – – – andere | 0.00 |  |  |
+| 0406.9060 | – – – Cantal | 0.00 |  |  |
+|  | – – – andere: |  |  |  |
+| 0406.9091 | – – – – Halbhartkäse | 0.00 |  |  |
+| 0406.9099 | – – – – andere | 0.00 |  |  |
+| 0409 | Natürlicher Honig |  |  |  |
+| 0409.0000 | Natürlicher Honig | 8.00 |  | Akazienhonig |
+|  |  | 19.00 |  | anderer als Akazienhonig |
+| 05 | Andere Waren tierischen Ursprungs, anderweit weder genannt noch inbegriffen |  |  |  |
+| 0504 | Därme, Blasen und Magen von anderen Tieren als Fischen, ganz oder geteilt, frisch, gekühlt, gefroren, gesalzen oder in Salzlake, getrocknet oder geräuchert |  |  |  |
+| 0504.0010 | – Labmagen | 0.00 |  |  |
+|  | – andere Magen von Tieren der <br> Nrn. 0101–0104; Kutteln: |  |  |  |
+| 0504.0039 | – – andere | 0.00 |  |  |
+| 0504.0090 | – andere | 0.00 |  |  |
+| 0506 | Knochen und Stirnbeinzapfen, roh, <br>entfettet, einfach bearbeitet (aber nicht zugeschnitten), mit Säure behandelt oder entleimt; Mehl und Abfälle dieser Stoffe |  |  |  |
+| 0506.1000 | – Knochenknorpel (Ossein) und mit <br> Säure behandelte Knochen | 0.00 |  |  |
+| 0506.9000 | – andere | 0.00 |  |  |
+| 0511 | Waren tierischen Ursprungs, anderweit weder genannt noch inbegriffen; nichtlebende Tiere der Kapitel 1 oder 3, zur menschlichen Ernährung nicht geeignet | je Anwendungs-<br>einheit | je Anwendungs-<br>einheit |  |
+|  | – Samen von Stieren: |  |  |  |
+| 0511.1010 | – – innerhalb des Zollkontingents <br> (K-Nr. 12) eingeführt | 0.00 |  |  |
+|  | – andere: |  |  |  |
+|  | – – Waren aus Fischen oder aus Krebs-<br> tieren, Weichtieren oder anderen <br> wirbellosen Wassertieren; nicht-<br> lebende Tiere des Kapitels 3: | je 100 kg brutto | je 100 kg brutto |  |
+|  | – – andere: |  |  |  |
+|  | – – – zu Futterzwecken: |  |  |  |
+| 0511.9980 | – – – andere | 0.00 |  |  |
+| II | Waren pflanzlichen Ursprungs |  |  |  |
+| 06 | Lebende Pflanzen und Waren des <br>Blumenhandels |  |  |  |
+| 0601 | Bulben, Zwiebeln, Knollen, Wurzelknollen, Luftwurzeln und Wurzelstöcke, ruhend, im Wachstum oder in Blüte; Zichoriensetzlinge, -pflanzen und ‑wurzeln, andere als Wurzeln der Nr. 1212 |  |  |  |
+|  | – Bulben, Zwiebeln, Knollen, Wurzel-<br> knollen, Luftwurzeln und Wurzelstöcke, <br> ruhend: |  |  |  |
+| 0601.1010 | – – Tulpen |  | 17.00 |  |
+| 0601.1090 | – – andere | 0.00 |  |  |
+|  | – Bulben, Zwiebeln, Knollen, Wurzel-<br> knollen, Luftwurzeln und Wurzelstöcke, <br> im Wachstum oder in Blüte; Zichorien-<br> setzlinge, -pflanzen und -wurzeln: |  |  |  |
+| 0601.2010 | – – Zichoriensetzlinge |  | 1.40 |  |
+| 0601.2020 | – – mit Erdballen, auch in Kübeln oder <br> Töpfen, ausgenommen Tulpen und <br> Zichoriensetzlinge | 0.00 |  |  |
+|  | – – andere: |  |  |  |
+| 0601.2091 | – – – mit Knospen oder Blüten | 0.00 |  |  |
+| 0601.2099 | – – – andere | 0.00 |  |  |
+| 0602 | Andere lebende Pflanzen (einschliesslich ihrer Wurzeln), Stecklinge und Pfropfreiser; Pilzmyzel |  |  |  |
+| 0602.1000 | – Stecklinge, unbewurzelt, und <br> Pfropfreiser | 0.00 |  |  |
+| 0602.3000 | – Rhododendren und Azaleen, <br> auch veredelt | 0.00 |  |  |
+|  | – Rosen, auch veredelt: |  |  |  |
+| 0602.4010 | – – Rosenwildlinge und Rosenwild-<br> stämme |  | 5.20 |  |
+|  | – andere: |  |  |  |
+|  | – – Setzlinge (Sämlinge, Pflänzlinge) <br> von Nutzpflanzen; Pilzmyzel: |  |  |  |
+| 0602.9012 | – – – Pilzmyzel |  | 0.20 |  |
+|  | – – andere: |  |  |  |
+| 0602.9099 | – – – andere | 4.60 |  |  |
+| 0603 | Blüten (Blumen) und Blütenknospen, geschnitten, zu Binde- oder Zierzwecken, frisch, getrocknet, gebleicht, gefärbt, imprägniert oder anders behandelt |  |  |  |
+|  | – frisch: |  |  |  |
+|  | – – Rosen: |  |  |  |
+|  | – – – vom 1. Mai bis 25. Oktober: |  |  |  |
+| 0603.1110 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 13) eingeführt | 0.00 |  |  |
+| 0603.1130 | – – – vom 26. Oktober bis 30. April | 0.00 |  |  |
+|  | – – Nelken: |  |  |  |
+|  | – – – vom 1. Mai bis 25. Oktober: |  |  |  |
+| 0603.1210 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 13) eingeführt | 0.00 |  |  |
+| 0603.1230 | – – – vom 26. Oktober bis 30. April | 0.00 |  |  |
+|  | – – Orchideen: |  |  |  |
+|  | – – – vom 1. Mai bis 25. Oktober: |  |  |  |
+| 0603.1310 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 13) eingeführt | 20.00 |  |  |
+| 0603.1330 | – – – vom 26. Oktober bis 30. April | 0.00 |  |  |
+|  | – – Chrysanthemen: |  |  |  |
+|  | – – – vom 1. Mai bis 25. Oktober: |  |  |  |
+| 0603.1410 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 13) eingeführt | 20.00 |  |  |
+| 0603.1430 | – – – vom 26. Oktober bis 30. April | 0.00 |  |  |
+|  | – – andere: |  |  |  |
+|  | – – – vom 1. Mai bis 25. Oktober: |  |  |  |
+|  | – – – – innerhalb des Zollkontingents <br> (K-Nr. 13) eingeführt: |  |  |  |
+| 0603.1911 | – – – – – verholzend | 20.00 |  |  |
+| 0603.1919 | – – – – – andere | 20.00 |  |  |
+|  | – – – vom 26. Oktober bis 30. April: |  |  |  |
+| 0603.1930 | – – – – Tulpen | 0.00 |  |  |
+|  | – – – – andere: |  |  |  |
+| 0603.1931 | – – – – – verholzend | 0.00 |  |  |
+| 0603.1939 | – – – – – andere | 0.00 |  |  |
+|  | – andere: |  |  |  |
+| 0603.9010 | – – getrocknet, im Naturzustand | 0.00 |  |  |
+| 0603.9090 | – – andere (gebleicht, gefärbt, <br> imprägniert usw.) | 0.00 |  |  |
+| 0604 | Blattwerk, Blätter, Zweige und andere Pflanzenteile, ohne Blüten oder Blütenknospen, sowie Gräser, Moose und <br>Flechten, zu Binde- oder Zierzwecken, frisch, getrocknet, gebleicht, gefärbt, imprägniert oder anders behandelt |  |  |  |
+|  | – Moose und Flechten: |  |  |  |
+| 0604.1010 | – – frisch oder bloss getrocknet | 0.00 |  |  |
+| 0604.1090 | – – andere | 0.00 |  |  |
+|  | – andere: |  |  |  |
+|  | – – frisch: |  |  |  |
+|  | – – – verholzend: |  |  |  |
+| 0604.9111 | – – – – Weihnachtsbäume und <br> Nadelholzzweige | 0.00 |  |  |
+| 0604.9119 | – – – – andere |  | 5.00 |  |
+| 0604.9190 | – – – andere | 0.00 |  |  |
+|  | – – andere: |  |  |  |
+| 0604.9910 | – – – bloss getrocknet | 0.00 |  |  |
+| 0604.9990 | – – – andere (gebleicht, gefärbt, <br> imprägniert usw.) | 0.00 |  |  |
+| 07 | Gemüse, Pflanzen, Wurzeln und Knollen, zu Ernährungszwecken |  |  |  |
+| 0701 | Kartoffeln, frisch oder gekühlt |  |  |  |
+|  | – Saatkartoffeln: |  |  |  |
+| 0701.1010 | – – innerhalb des Zollkontingents <br> (K-Nr. 14) eingeführt |  | 1.40 |  |
+|  | – andere: |  |  |  |
+| 0701.9010 | – – innerhalb des Zollkontingents <br> (K-Nr. 14) eingeführt |  | 3.00 |  |
+| 0702 | Tomaten, frisch oder gekühlt |  |  |  |
+|  | – Cherry-Tomaten (Kirschentomaten): |  |  |  |
+| 0702.0010 | – – vom 21. Oktober bis 30. April | 0.00 |  |  |
+|  | – Peretti-Tomaten (längliche Form): |  |  |  |
+| 0702.0020 | – – vom 21. Oktober bis 30. April | 0.00 |  |  |
+|  | – andere Tomaten, mit einem <br> Durchmesser von 80 mm und mehr <br> (sog. Fleischtomaten): |  |  |  |
+| 0702.0030 | – – vom 21. Oktober bis 30. April | 0.00 |  |  |
+|  | – andere: |  |  |  |
+| 0702.0090 | – – vom 21. Oktober bis 30. April | 0.00 |  |  |
+| 0703 | Speisezwiebeln, Schalotten, Knoblauch, Lauch und andere Gemüse der Allium-Arten, frisch oder gekühlt |  |  |  |
+|  | – Speisezwiebeln und Schalotten: |  |  |  |
+|  | – – Setzzwiebeln: |  |  |  |
+| 0703.1011 | – – – vom 1. Mai bis 30. Juni | 0.00 |  |  |
+|  | – – – vom 1. Juli bis 30. April: |  |  |  |
+| 0703.1013 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 0.00 |  |  |
+|  | – – andere Speisezwiebeln und <br> Schalotten: |  |  |  |
+|  | – – – weisse Speisezwiebeln, <br> mit grünem Rohr (Cipollotte): |  |  |  |
+| 0703.1020 | – – – – vom 31. Oktober bis 31. März | 0.00 |  |  |
+|  | – – – – vom 1. April bis 30. Oktober: |  |  |  |
+| 0703.1021 | – – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 0.00 |  |  |
+|  | – – – weisse flache Speisezwiebeln, <br> mit einem Durchmesser von 35 mm <br> oder weniger: |  |  |  |
+| 0703.1030 | – – – – vom 31. Oktober bis 31. März | 0.00 |  |  |
+|  | – – – – vom 1. April bis 30. Oktober: |  |  |  |
+| 0703.1031 | – – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 0.00 |  |  |
+|  | – – – Wildzwiebeln (Lampagioni): |  |  |  |
+| 0703.1040 | – – – – vom 16. Mai bis 29. Mai | 0.00 |  |  |
+|  | – – – – vom 30. Mai bis 15. Mai: |  |  |  |
+| 0703.1041 | – – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 0.00 |  |  |
+|  | – – – Speisezwiebeln mit einem Durch-<br> messer von 70 mm oder mehr: |  |  |  |
+| 0703.1050 | – – – – vom 16. Mai bis 29. Mai | 0.00 |  |  |
+|  | – – – – vom 30. Mai bis 15. Mai: |  |  |  |
+| 0703.1051 | – – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 0.00 |  |  |
+|  | – – – Speisezwiebeln mit einem Durch-<br> messer von weniger als 70 mm, <br> rote und weisse Sorten, andere als <br> solche der Nrn. 0703.1030/1039: |  |  |  |
+| 0703.1060 | – – – – vom 16. Mai bis 29. Mai | 0.00 |  |  |
+|  | – – – – vom 30. Mai bis 15. Mai: |  |  |  |
+| 0703.1061 | – – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 0.00 |  |  |
+|  | – – – andere Speisezwiebeln: |  |  |  |
+| 0703.1070 | – – – – vom 16. Mai bis 29. Mai | 0.00 |  |  |
+|  | – – – – vom 30. Mai bis 15. Mai: |  |  |  |
+| 0703.1071 | – – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 0.00 |  |  |
+| 0703.1080 | – – – Schalotten | 0.00 |  |  |
+| 0703.2000 | – Knoblauch | 0.00 |  |  |
+|  | – Lauch und andere Gemüse <br> der Allium-Arten: |  |  |  |
+|  | – – langschaftiger Lauch (höchstens <br> <sup>1</sup>/<sub>6</sub> der Schaftlänge grün, wenn <br> geschnitten nur weiss), zum <br> Abpacken in Verkaufsschalen: |  |  |  |
+| 0703.9010 | – – – vom 16. Februar bis Ende Februar | 5.00 |  |  |
+|  | – – – vom 1. März bis 15. Februar: |  |  |  |
+| 0703.9011 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 5.00 |  |  |
+|  | – – anderer Lauch: |  |  |  |
+| 0703.9020 | – – – vom 16. Februar bis Ende Februar | 5.00 |  |  |
+|  | – – – vom 1. März bis 15. Februar: |  |  |  |
+| 0703.9021 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 5.00 |  |  |
+| 0703.9090 | – – andere | 3.50 |  |  |
+| 0704 | Kohl, Blumenkohl, Wirsingkohl, Kohlrabi und ähnliche essbare Kohlarten der <br>Gattung Brassica, frisch oder gekühlt |  |  |  |
+|  | – Blumenkohl, einschliesslich <br> Winterblumenkohl: |  |  |  |
+|  | – – Cimone: |  |  |  |
+| 0704.1010 | – – – vom 1. Dezember bis 30. April | 0.00 |  |  |
+|  | – – – vom 1. Mai bis 30. November: |  |  |  |
+| 0704.1011 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 0.00 |  |  |
+|  | – – Romanesco: |  |  |  |
+| 0704.1020 | – – – vom 1. Dezember bis 30. April | 0.00 |  |  |
+|  | – – – vom 1. Mai bis 30. November: |  |  |  |
+| 0704.1021 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 0.00 |  |  |
+|  | – – andere: |  |  |  |
+| 0704.1090 | – – – vom 1. Dezember bis 30. April | 0.00 |  |  |
+|  | – – – vom 1. Mai bis 30. November: |  |  |  |
+| 0704.1091 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 0.00 |  |  |
+|  | – Rosenkohl: |  |  |  |
+| 0704.2010 | – – vom 1. Februar bis 31. August | 5.00 |  |  |
+|  | – – vom 1. September bis 31. Januar: |  |  |  |
+| 0704.2011 | – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 5.00 |  |  |
+|  | – andere: |  |  |  |
+|  | – – Rotkohl: |  |  |  |
+| 0704.9011 | – – – vom 16. Mai bis 29. Mai | 0.00 |  |  |
+|  | – – – vom 30. Mai bis 15. Mai: |  |  |  |
+| 0704.9018 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 0.00 |  |  |
+|  | – – Weisskohl: |  |  |  |
+| 0704.9020 | – – – vom 2. Mai bis 14. Mai | 0.00 |  |  |
+|  | – – – vom 15. Mai bis 1. Mai: |  |  |  |
+| 0704.9021 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 0.00 |  |  |
+|  | – – Spitzkabis: |  |  |  |
+| 0704.9030 | – – – vom 16. März bis 31. März | 0.00 |  |  |
+|  | – – – vom 1. April bis 15. März: |  |  |  |
+| 0704.9031 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 0.00 |  |  |
+|  | – – Wirsing: |  |  |  |
+| 0704.9040 | – – – vom 11. Mai bis 24. Mai | 0.00 |  |  |
+|  | – – – vom 25. Mai bis 10. Mai: |  |  |  |
+| 0704.9041 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 0.00 |  |  |
+|  | – – Broccoli: |  |  |  |
+| 0704.9050 | – – – vom 1. Dezember bis 30. April | 0.00 |  |  |
+|  | – – – vom 1. Mai bis 30. November: |  |  |  |
+| 0704.9051 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 0.00 |  |  |
+|  | – – Chinakohl: |  |  |  |
+| 0704.9060 | – – – vom 2. März bis 9. April | 5.00 |  |  |
+|  | – – – vom 10. April bis 1. März: |  |  |  |
+| 0704.9061 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 5.00 |  |  |
+|  | – – Pak-Choi: |  |  |  |
+| 0704.9063 | – – – vom 2. März bis 9. April | 5.00 |  |  |
+|  | – – – vom 10. April bis 1. März: |  |  |  |
+| 0704.9064 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 5.00 |  |  |
+|  | – – Kohlrabi: |  |  |  |
+| 0704.9070 | – – – vom 16. Dezember bis 14. März | 5.00 |  |  |
+|  | – – – vom 15. März bis 15. Dezember: |  |  |  |
+| 0704.9071 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 5.00 |  |  |
+|  | – – Federkohl: |  |  |  |
+| 0704.9080 | – – – vom 11. Mai bis 24. Mai | 5.00 |  |  |
+|  | – – – vom 25. Mai bis 10. Mai: |  |  |  |
+| 0704.9081 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 5.00 |  |  |
+| 0704.9090 | – – andere | 5.00 |  |  |
+| 0705 | Salate (Lactuca sativa) und Zichorien (Cichorium spp.), frisch oder gekühlt |  |  |  |
+|  | – Salate: |  |  |  |
+|  | – – Kopfsalat: |  |  |  |
+|  | – – – Eisbergsalat ohne Umblatt: |  |  |  |
+| 0705.1111 | – – – – vom 1. Januar bis Ende Februar | 3.50 |  |  |
+|  | – – – – vom 1. März bis 31. Dezember: |  |  |  |
+| 0705.1118 | – – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 3.50 |  |  |
+|  | – – – Batavia und andere Eisbergsalate: |  |  |  |
+| 0705.1120 | – – – – vom 1. Januar bis Ende Februar | 3.50 |  |  |
+|  | – – – – vom 1. März bis 31. Dezember: |  |  |  |
+| 0705.1121 | – – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 3.50 |  |  |
+|  | – – – anderer: |  |  |  |
+| 0705.1191 | – – – – vom 11. Dezember bis Ende <br> Februar | 5.00 |  |  |
+|  | – – – – vom 1. März bis 10. Dezember: |  |  |  |
+| 0705.1198 | – – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 5.00 |  |  |
+|  | – – andere: |  |  |  |
+|  | – – – Lattich: |  |  |  |
+| 0705.1910 | – – – – vom 21. Dezember bis Ende <br> Februar | 5.00 |  |  |
+|  | – – – – vom 1. März bis 20. Dezember: |  |  |  |
+| 0705.1911 | – – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 5.00 |  |  |
+|  | – – – Lattughino: |  |  |  |
+|  | – – – – Eichenlaubsalat: |  |  |  |
+| 0705.1920 | – – – – – vom 21. Dezember bis Ende <br> Februar | 5.00 |  |  |
+|  | – – – – – vom 1. März bis <br> 20. Dezember: |  |  |  |
+| 0705.1921 | – – – – – – innerhalb des Zollkontin-<br> gents (K-Nr. 15) eingeführt | 5.00 |  |  |
+|  | – – – – Lollo, rot: |  |  |  |
+| 0705.1930 | – – – – – vom 21. Dezember bis <br> Ende Februar | 5.00 |  |  |
+|  | – – – – – vom 1. März bis <br> 20. Dezember: |  |  |  |
+| 0705.1931 | – – – – – – innerhalb des Zollkontin-<br> gents (K-Nr. 15) eingeführt | 5.00 |  |  |
+|  | – – – – anderer Lollo: |  |  |  |
+| 0705.1940 | – – – – – vom 21. Dezember bis <br> Ende Februar | 5.00 |  |  |
+|  | – – – – – vom 1. März bis <br> 20. Dezember: |  |  |  |
+| 0705.1941 | – – – – – – innerhalb des Zollkontin-<br> gents (K-Nr. 15) eingeführt | 5.00 |  |  |
+|  | – – – – anderer: |  |  |  |
+| 0705.1950 | – – – – – vom 21. Dezember bis <br> Ende Februar | 5.00 |  |  |
+|  | – – – – – vom 1. März bis <br> 20. Dezember: |  |  |  |
+| 0705.1951 | – – – – – – innerhalb des Zollkontin-<br> gents (K-Nr. 15) eingeführt | 5.00 |  |  |
+|  | – – – andere: |  |  |  |
+| 0705.1990 | – – – – vom 21. Dezember bis <br> 14. Februar | 5.00 |  |  |
+|  | – – – – vom 15. Februar bis <br> 20. Dezember: |  |  |  |
+| 0705.1991 | – – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 5.00 |  |  |
+|  | – Zichorien: |  |  |  |
+|  | – – Witloof-Zichorie (Cichorium intybus <br> var. foliosum): |  |  |  |
+| 0705.2110 | – – – vom 21. Mai bis 30. September | 3.50 |  |  |
+|  | – – – vom 1. Oktober bis 20. Mai: |  |  |  |
+| 0705.2111 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 3.50 |  |  |
+| 0706 | Karotten (Möhren), Weissrüben, Rotrüben (Randen), Schwarzwurzeln, Knollensellerie, Rettiche und ähnliche geniessbare Wurzeln, frisch oder gekühlt |  |  |  |
+|  | – Karotten (Möhren) und Weissrüben: |  |  |  |
+|  | – – Karotten (Möhren): |  |  |  |
+|  | – – – mit Laub, in Bündeln: |  |  |  |
+| 0706.1010 | – – – – vom 11. Mai bis 24. Mai | 2.00 |  |  |
+|  | – – – – vom 25. Mai bis 10. Mai: |  |  |  |
+| 0706.1011 | – – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 2.00 |  |  |
+|  | – – – andere: |  |  |  |
+| 0706.1020 | – – – – vom 11. Mai bis 24. Mai | 2.00 |  |  |
+|  | – – – – vom 25. Mai bis 10. Mai: |  |  |  |
+| 0706.1021 | – – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 2.00 |  |  |
+|  | – – Weissrüben: |  |  |  |
+| 0706.1030 | – – – vom 16. Januar bis 31. Januar | 2.00 |  |  |
+|  | – – – vom 1. Februar bis 15. Januar: |  |  |  |
+| 0706.1031 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 2.00 |  |  |
+|  | – andere: |  |  |  |
+|  | – – Salatrüben (Rotrüben, Randen): |  |  |  |
+| 0706.9011 | – – – vom 16. Juni bis 29. Juni | 2.00 |  |  |
+|  | – – – vom 30. Juni bis 15. Juni: |  |  |  |
+| 0706.9018 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 2.00 |  |  |
+|  | – – Schwarzwurzeln: |  |  |  |
+| 0706.9021 | – – – vom 16. Mai bis 14. September | 3.50 |  |  |
+|  | – – – vom 15. September bis 15. Mai: |  |  |  |
+| 0706.9028 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 3.50 |  |  |
+|  | – – Knollensellerie: |  |  |  |
+|  | – – – Suppensellerie (mit Laub, Knollen-<br> durchmesser weniger als 7 cm): |  |  |  |
+| 0706.9030 | – – – – vom 1. Januar bis 14. Januar | 5.00 |  |  |
+|  | – – – – vom 15. Januar bis <br> 31. Dezember: |  |  |  |
+| 0706.9031 | – – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 5.00 |  |  |
+|  | – – – anderer: |  |  |  |
+| 0706.9040 | – – – – vom 16. Juni bis 29. Juni | 5.00 |  |  |
+|  | – – – – vom 30. Juni bis 15. Juni: |  |  |  |
+| 0706.9041 | – – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 5.00 |  |  |
+|  | – – Rettiche (ausgenommen Meerrettich): |  |  |  |
+| 0706.9050 | – – – vom 16. Januar bis Ende Februar | 5.00 |  |  |
+|  | – – – vom 1. März bis 15. Januar: |  |  |  |
+| 0706.9051 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 5.00 |  |  |
+|  | – – Radieschen: |  |  |  |
+| 0706.9060 | – – – vom 11. Januar bis 9. Februar | 5.00 |  |  |
+|  | – – – vom 10. Februar bis 10. Januar: |  |  |  |
+| 0706.9061 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 5.00 |  |  |
+| 0706.9090 | – – andere | 5.00 |  |  |
+| 0707 | Gurken und Cornichons, frisch oder gekühlt |  |  |  |
+|  | – Gurken: |  |  |  |
+|  | – – Salatgurken: |  |  |  |
+| 0707.0010 | – – – vom 21. Oktober bis 14. April | 5.00 |  |  |
+|  | – – – vom 15. April bis 20. Oktober: |  |  |  |
+| 0707.0011 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 5.00 |  |  |
+|  | – – Nostrano- oder Slicer-Gurken: |  |  |  |
+| 0707.0020 | – – – vom 21. Oktober bis 14. April | 5.00 |  |  |
+|  | – – – vom 15. April bis 20. Oktober: |  |  |  |
+| 0707.0021 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 5.00 |  |  |
+|  | – – Einmachgurken mit einer Länge <br> von mehr als 6 cm, jedoch nicht <br> mehr als 12 cm: |  |  |  |
+| 0707.0030 | – – – vom 21. Oktober bis 14. April | 5.00 |  |  |
+|  | – – – vom 15. April bis 20. Oktober: |  |  |  |
+| 0707.0031 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 5.00 |  |  |
+|  | – – andere Gurken: |  |  |  |
+| 0707.0040 | – – – vom 21. Oktober bis 14. April | 5.00 |  |  |
+|  | – – – vom 15. April bis 20. Oktober: |  |  |  |
+| 0707.0041 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 5.00 |  |  |
+| 0707.0050 | – Cornichons | 3.50 |  |  |
+| 0708 | Hülsenfrüchte, auch ausgelöst, frisch <br>oder gekühlt |  |  |  |
+|  | – Erbsen (Pisum sativum): |  |  |  |
+|  | – – Kefen: |  |  |  |
+| 0708.1010 | – – – vom 16. August bis 19. Mai | 0.00 |  |  |
+|  | – – – vom 20. Mai bis 15. August: |  |  |  |
+| 0708.1011 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 5.00 |  |  |
+|  | – – andere: |  |  |  |
+| 0708.1020 | – – – vom 16. August bis 19. Mai | 0.00 |  |  |
+|  | – – – vom 20. Mai bis 15. August: |  |  |  |
+| 0708.1021 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 5.00 |  |  |
+|  | – Bohnen (Vigna spp., Phaseolus spp.): |  |  |  |
+| 0708.2010 | – – Auskernbohnen | 0.00 |  |  |
+|  | – – Schwertbohnen (sog. Piattoni- oder <br> Cocobohnen): |  |  |  |
+| 0708.2021 | – – – vom 16. November bis 14. Juni | 0.00 |  |  |
+|  | – – – vom 15. Juni bis 15. November: |  |  |  |
+| 0708.2028 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 0.00 |  |  |
+|  | – – Spargel- oder Schnurbohnen <br> (long beans): |  |  |  |
+| 0708.2031 | – – – vom 16. November bis 14. Juni | 0.00 |  |  |
+|  | – – – vom 15. Juni bis 15. November: |  |  |  |
+| 0708.2038 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 0.00 |  |  |
+|  | – – extrafeine Bohnen (mind. 500 Stück <br> je kg): |  |  |  |
+| 0708.2041 | – – – vom 16. November bis 14. Juni | 0.00 |  |  |
+|  | – – – vom 15. Juni bis 15. November: |  |  |  |
+| 0708.2048 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 0.00 |  |  |
+|  | – – andere: |  |  |  |
+| 0708.2091 | – – – vom 16. November bis 14. Juni | 0.00 |  |  |
+|  | – – – vom 15. Juni bis 15. November: |  |  |  |
+| 0708.2098 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 0.00 |  |  |
+|  | – andere Hülsenfrüchte: |  |  |  |
+|  | – – andere: |  |  |  |
+|  | – – – zur menschlichen Ernährung: |  |  |  |
+| 0708.9080 | – – – – vom 1. November bis 31. Mai | 0.00 |  |  |
+|  | – – – – vom 1. Juni bis 31. Oktober: |  |  |  |
+| 0708.9081 | – – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 5.00 |  |  |
+| 0708.9090 | – – – andere | 0.00 |  |  |
+| 0709 | Andere Gemüse, frisch oder gekühlt |  |  |  |
+|  | – Spargeln: |  |  |  |
+|  | – – Grünspargeln: |  |  |  |
+| 0709.2010 | – – – vom 16. Juni bis 30. April | 0.00 |  |  |
+|  | – – – vom 1. Mai bis 15. Juni: |  |  |  |
+| 0709.2011 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 0.00 |  |  |
+| 0709.2090 | – – andere | 2.50 |  |  |
+|  | – Auberginen: |  |  |  |
+| 0709.3010 | – – vom 16. Oktober bis 31. Mai | 0.00 |  |  |
+|  | – – vom 1. Juni bis 15. Oktober: |  |  |  |
+| 0709.3011 | – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 5.00 |  |  |
+|  | – Sellerie, ausgenommen Knollensellerie: |  |  |  |
+|  | – – grüner Stangensellerie: |  |  |  |
+| 0709.4010 | – – – vom 1. Januar bis 30. April | 5.00 |  |  |
+|  | – – – vom 1. Mai bis 31. Dezember: |  |  |  |
+| 0709.4011 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 5.00 |  |  |
+|  | – – gebleichter Stangensellerie: |  |  |  |
+| 0709.4020 | – – – vom 1. Januar bis 30. April | 5.00 |  |  |
+|  | – – – vom 1. Mai bis 31. Dezember: |  |  |  |
+| 0709.4021 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 5.00 |  |  |
+|  | – – anderer: |  |  |  |
+| 0709.4090 | – – – vom 1. Januar bis 14. Januar | 5.00 |  |  |
+|  | – – – vom 15. Januar bis 31. Dezember: |  |  |  |
+| 0709.4091 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 5.00 |  |  |
+|  | – Pilze und Trüffeln: |  |  |  |
+| 0709.5100 | – – Pilze der Gattung Agaricus | 0.00 |  |  |
+| 0709.5900 | – – andere | 0.00 |  |  |
+|  | – Früchte der Gattungen Capsicum oder <br> Pimenta: |  |  |  |
+|  | – – Peperoni: |  |  |  |
+| 0709.6011 | – – – vom 1. November bis 31. März | 0.00 |  |  |
+| 0709.6012 | – – – vom 1. April bis 31. Oktober | 5.00 |  |  |
+| 0709.6090 | – – andere | 0.00 |  |  |
+|  | – Spinat, Neuseelandspinat (Tetragonia) <br> und Gartenmelde: |  |  |  |
+|  | – – Spinat, Neuseelandspinat <br> (Tetragonia): |  |  |  |
+| 0709.7010 | – – – vom 16. Dezember bis 14. Februar | 5.00 |  |  |
+|  | – – – vom 15. Februar bis 15. Dezember: |  |  |  |
+| 0709.7011 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 5.00 |  |  |
+| 0709.7090 | – – andere | 3.50 |  |  |
+|  | – andere: |  |  |  |
+|  | – – Kardy: |  |  |  |
+|  | – – Fenchel: |  |  |  |
+|  | – – Rhabarber: |  |  |  |
+|  | – – Petersilie: |  |  |  |
+| 0709.9040 | – – – vom 1. Januar bis 14. März | 5.00 |  |  |
+|  | – – – vom 15. März bis 31. Dezember: |  |  |  |
+| 0709.9041 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 5.00 |  |  |
+|  | – – Zucchetti (einschliesslich <br> Zucchettiblüten): |  |  |  |
+| 0709.9050 | – – – vom 31. Oktober bis 19. April | 5.00 |  |  |
+|  | – – – vom 20. April bis 30. Oktober: |  |  |  |
+| 0709.9051 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 5.00 |  |  |
+|  | – – Mangold (Krautstiele und <br> Schnittmangold): |  |  |  |
+|  | – – Nüsslisalat: |  |  |  |
+| 0709.9080 | – – Kresse, Löwenzahn | 3.50 |  |  |
+|  | – – Artischocken: |  |  |  |
+| 0709.9083 | – – – vom 1. November bis 31. Mai | 0.00 |  |  |
+|  | – – – vom 1. Juni bis 31. Oktober: |  |  |  |
+| 0709.9084 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 15) eingeführt | 5.00 |  |  |
+|  | – – andere: |  |  |  |
+| 0709.9099 | – – – andere | 3.50 |  |  |
+| 0711 | Gemüse, vorläufig haltbar gemacht (z.B. durch Schwefeldioxid oder in Wasser mit Zusatz von Salz, Schwefeldioxid oder anderen vorläufig konservierenden Stoffen), jedoch in diesem Zustand zum unmittelbaren Genuss nicht geeignet |  |  |  |
+| 0711.2000 | – Oliven | 0.00 |  |  |
+| 0711.4000 | – Gurken und Cornichons | 0.00 |  |  |
+|  | – Pilze und Trüffeln: |  |  |  |
+| 0711.5100 | – – Pilze der Gattung Agaricus | 0.00 |  |  |
+| 0711.5900 | – – andere | 0.00 |  |  |
+|  | – andere Gemüse; Gemüsemischungen: |  |  |  |
+| 0711.9010 | – – Zuckermais | 0.00 |  |  |
+| 0711.9020 | – – Kapern | 0.00 |  |  |
+| 0711.9090 | – – andere | 0.00 |  | Früchte der Gattungen Capsicum oder Pimenta |
+| 0712 | Gemüse, getrocknet, auch in Stücke oder Scheiben geschnitten, oder anders zerkleinert oder in Pulverform, aber nicht weiter zubereitet |  |  |  |
+| 0712.2000 | – Speisezwiebeln | 0.00 |  |  |
+|  | – Pilze, Judasohren (Auricularia spp.), <br> Zitterlinge, Silberohren (Tremella spp.) <br> und Trüffeln: |  |  |  |
+| 0712.3100 | – – Pilze der Gattung Agaricus | 0.00 |  |  |
+| 0712.3200 | – – Judasohren (Auricularia spp.) | 0.00 |  |  |
+| 0712.3300 | – – Zitterlinge, Silberohren (Tremella <br> spp.) | 0.00 |  |  |
+| 0712.3900 | – – andere | 0.00 |  |  |
+|  | – andere Gemüse; Gemüsemischungen: |  |  |  |
+|  | – – Kartoffeln, auch in Stücke oder <br> Scheiben geschnitten, aber nicht <br> weiter zubereitet: |  |  |  |
+| 0712.9021 | – – – innerhalb des Zollkontingents <br> (K-Nr. 14) eingeführt | 10.00 |  |  |
+| 0712.9070 | – – Zuckermais, zu Futterzwecken |  | 15.00 |  |
+|  | – – andere: |  |  |  |
+| 0712.9081 | – – – in Behältnissen von mehr als 5 kg | 0.00 |  | Knoblauch und Tomaten, unvermischt |
+| 0712.9089 | – – – andere | 0.00 |  | Knoblauch und Tomaten, unvermischt |
+| 0713 | Trockene Hülsenfrüchte, ausgelöste, <br>auch geschält oder zerkleinert |  |  |  |
+|  | – Erbsen (Pisum sativum): |  |  |  |
+|  | – – ganz, unbearbeitet: |  |  |  |
+| 0713.1019 | – – – andere | 0.00 |  |  |
+|  | – – andere: |  |  |  |
+| 0713.1099 | – – – andere | 0.00 |  |  |
+|  | – Kichererbsen: |  |  |  |
+|  | – – ganz, unbearbeitet: |  |  |  |
+| 0713.2019 | – – – andere | 0.00 |  |  |
+|  | – – andere: |  |  |  |
+| 0713.2099 | – – – andere | 0.00 |  |  |
+|  | – Bohnen (Vigna spp., Phaseolus spp.): |  |  |  |
+|  | – – Bohnen der Arten Vigna mungo (L.) <br> Hepper oder Vigna radiata (L.) <br> Wilczek: |  |  |  |
+|  | – – – ganz, unbearbeitet: |  |  |  |
+| 0713.3119 | – – – – andere | 0.00 |  |  |
+|  | – – – andere: |  |  |  |
+| 0713.3199 | – – – – andere | 0.00 |  |  |
+|  | – – Adzukibohnen (Phaseolus oder <br> Vigna angularis): |  |  |  |
+|  | – – – ganz, unbearbeitet: |  |  |  |
+| 0713.3219 | – – – – andere | 0.00 |  |  |
+|  | – – – andere: |  |  |  |
+| 0713.3299 | – – – – andere | 0.00 |  |  |
+|  | – – Gartenbohnen (Phaseolus vulgaris): |  |  |  |
+|  | – – – ganz, unbearbeitet: |  |  |  |
+| 0713.3319 | – – – – andere | 0.00 |  |  |
+|  | – – – andere: |  |  |  |
+| 0713.3399 | – – – – andere | 0.00 |  |  |
+|  | – – andere: |  |  |  |
+|  | – – – ganz, unbearbeitet: |  |  |  |
+| 0713.3919 | – – – – andere | 0.00 |  |  |
+|  | – – – andere: |  |  |  |
+| 0713.3999 | – – – – andere | 0.00 |  |  |
+|  | – Linsen: |  |  |  |
+|  | – – ganz, unbearbeitet: |  |  |  |
+| 0713.4019 | – – – andere | 0.00 |  |  |
+|  | – – andere: |  |  |  |
+| 0713.4099 | – – – andere | 0.00 |  |  |
+|  | – Puffbohnen, Saubohnen oder Dicke <br> Bohnen (Vicia faba var. major) und <br> Pferdebohnen oder Ackerbohnen (Vicia <br> faba var. equina, Vicia faba var. minor): |  |  |  |
+|  | – – ganz, unbearbeitet: |  |  |  |
+|  | – – – zur Aussaat: |  |  |  |
+| 0713.5015 | – – – – Ackerbohnen (Vicia faba var. <br> minor) | 0.00 |  |  |
+| 0713.5018 | – – – – andere | 0.00 |  |  |
+| 0713.5019 | – – – andere | 0.00 |  |  |
+|  | – – andere: |  |  |  |
+| 0713.5099 | – – – andere | 0.00 |  |  |
+|  | – andere: |  |  |  |
+|  | – – ganz, unbearbeitet: |  |  |  |
+| 0713.9019 | – – – andere | 0.00 |  |  |
+|  | – – andere: |  |  |  |
+| 0713.9099 | – – – andere | 0.00 |  |  |
+| 0714 | Wurzeln von Maniok, Maranta oder Salep, Topinambur, Süsskartoffeln und ähnliche Wurzeln und Knollen mit hohem Gehalt <br>an Stärke oder Inulin, frisch, gekühlt, gefroren oder getrocknet, auch in Stücke zerteilt oder agglomeriert in Form von Pellets; Mark des Sagobaumes |  |  |  |
+|  | – Wurzeln von Maniok: |  |  |  |
+| 0714.1090 | – – andere | 0.00 |  |  |
+|  | – Süsskartoffeln: |  |  |  |
+| 0714.2090 | – – andere | 0.00 |  |  |
+|  | – andere: |  |  |  |
+| 0714.9090 | – – andere | 0.00 |  |  |
+| 08 | Geniessbare Früchte; Schalen von <br>Zitrusfrüchten oder von Melonen |  |  |  |
+| 0801 | Kokosnüsse, Paranüsse und Acajounüsse, frisch oder getrocknet, auch ohne Schalen oder enthäutet |  |  |  |
+|  | – Kokosnüsse: |  |  |  |
+| 0801.1100 | – – getrocknet | 0.00 |  |  |
+| 0801.1900 | – – andere | 0.00 |  |  |
+|  | – Paranüsse: |  |  |  |
+| 0801.2100 | – – in der Schale | 0.00 |  |  |
+| 0801.2200 | – – ohne Schale | 0.00 |  |  |
+|  | – Acajounüsse: |  |  |  |
+| 0801.3100 | – – in der Schale | 0.00 |  |  |
+| 0801.3200 | – – ohne Schale | 0.00 |  |  |
+| 0802 | Andere Schalenfrüchte, frisch oder <br>getrocknet, auch ohne Schalen oder <br>enthäutet |  |  |  |
+|  | – Mandeln: |  |  |  |
+| 0802.1100 | – – in der Schale | 0.00 |  |  |
+| 0802.1200 | – – ohne Schale | 0.00 |  |  |
+|  | – Haselnüsse (Corylus spp.): |  |  |  |
+|  | – Walnüsse: |  |  |  |
+|  | – – in der Schale: |  |  |  |
+| 0802.3190 | – – – andere | 0.00 |  |  |
+|  | – – ohne Schale: |  |  |  |
+| 0802.3290 | – – – andere | 0.00 |  |  |
+| 0802.4000 | – Esskastanien und Maronen <br> (Castanea spp.) | 0.00 |  |  |
+| 0802.5000 | – Pistazien | 0.00 |  |  |
+| 0802.6000 | – Macadamianüsse | 0.00 |  |  |
+|  | – andere: |  |  |  |
+| 0802.9020 | – – tropische Früchte | 0.00 |  |  |
+| 0802.9090 | – – andere | 0.00 |  |  |
+| 0804 | Datteln, Feigen, Ananas, Avocadobirnen, Guaven, Mangofrüchte und Mangostanen, frisch oder getrocknet |  |  |  |
+| 0804.1000 | – Datteln | 0.00 |  |  |
+|  | – Feigen: |  |  |  |
+| 0804.2010 | – – frisch | 0.00 |  |  |
+| 0804.2020 | – – getrocknet | 0.00 |  |  |
+| 0804.3000 | – Ananas | 0.00 |  |  |
+| 0804.4000 | – Avocadobirnen | 0.00 |  |  |
+| 0804.5000 | – Guaven, Mangofrüchte und <br> Mangostanen | 0.00 |  |  |
+| 0805 | Zitrusfrüchte, frisch oder getrocknet |  |  |  |
+| 0805.1000 | – Orangen | 0.00 |  |  |
+| 0805.2000 | – Mandarinen (einschliesslich Tangerinen <br> und Satsumas); Clementinen, Wilkings <br> und ähnliche Kreuzungen von <br> Zitrusfrüchten | 0.00 |  |  |
+| 0805.4000 | – Pampelmusen und Grapefruits | 0.00 |  |  |
+| 0805.5000 | – Zitronen (Citrus limon, Citrus limonum) <br> und Limetten (Citrus aurantifolia, Citrus <br> latifolia) | 0.00 |  |  |
+| 0805.9000 | – andere | 0.00 |  |  |
+| 0806 | Weintrauben, frisch oder getrocknet |  |  |  |
+|  | – frisch: |  |  |  |
+| 0806.2000 | – getrocknet | 0.00 |  |  |
+| 0807 | Melonen (einschliesslich Wassermelonen) und Papayafrüchte, frisch |  |  |  |
+|  | – Melonen (einschliesslich <br> Wassermelonen): |  |  |  |
+| 0807.1100 | – – Wassermelonen | 0.00 |  |  |
+| 0807.1900 | – – andere | 0.00 |  |  |
+| 0807.2000 | – Papayafrüchte | 0.00 |  |  |
+| 0808 | Äpfel, Birnen und Quitten, frisch |  |  |  |
+|  | – Äpfel: |  |  |  |
+|  | – – zu Most- und Brennzwecken: |  |  |  |
+| 0808.1011 | – – – innerhalb des Zollkontingents <br> (K-Nr. 20) eingeführt | 0.00 |  |  |
+|  | – – andere Äpfel: |  |  |  |
+|  | – – – in offener Packung: |  |  |  |
+| 0808.1021 | – – – – vom 15. Juni bis 14. Juli | 0.00 |  |  |
+|  | – – – – vom 15. Juli bis 14. Juni: |  |  |  |
+| 0808.1022 | – – – – – innerhalb des Zollkontingents <br> (K-Nr. 17) eingeführt | 0.00 |  |  |
+|  | – – – in anderer Packung: |  |  |  |
+| 0808.1031 | – – – – vom 15. Juni bis 14. Juli |  | 2.50 |  |
+|  | – – – – vom 15. Juli bis 14. Juni: |  |  |  |
+| 0808.1032 | – – – – – innerhalb des Zollkontingents <br> (K-Nr. 17) eingeführt |  | 2.50 |  |
+|  | – Birnen und Quitten: |  |  |  |
+|  | – – zu Most- und Brennzwecken: |  |  |  |
+| 0808.2011 | – – – innerhalb des Zollkontingents <br> (K-Nr. 20) eingeführt | 0.00 |  |  |
+|  | – – andere Birnen und Quitten: |  |  |  |
+|  | – – – in offener Packung: |  |  |  |
+| 0808.2021 | – – – – vom 1. April bis 30. Juni | 0.00 |  |  |
+|  | – – – – vom 1. Juli bis 31. März: |  |  |  |
+| 0808.2022 | – – – – – innerhalb des Zollkontingents <br> (K-Nr. 17) eingeführt | 0.00 |  |  |
+|  | – – – in anderer Packung: |  |  |  |
+| 0808.2031 | – – – – vom 1. April bis 30. Juni |  | 2.50 |  |
+|  | – – – – vom 1. Juli bis 31. März: |  |  |  |
+| 0808.2032 | – – – – – innerhalb des Zollkontingents <br> (K-Nr. 17) eingeführt |  | 2.50 |  |
+| 0809 | Aprikosen, Kirschen, Pfirsiche (einschliesslich Brugnolen und Nektarinen), Pflaumen und Schlehen, frisch |  |  |  |
+|  | – Aprikosen: |  |  |  |
+|  | – – in offener Packung: |  |  |  |
+| 0809.1011 | – – – vom 1. September bis 30. Juni | 0.00 |  |  |
+|  | – – – vom 1. Juli bis 31. August: |  |  |  |
+| 0809.1018 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 18) eingeführt | 0.00 |  |  |
+|  | – – in anderer Packung: |  |  |  |
+| 0809.1091 | – – – vom 1. September bis 30. Juni | 0.00 |  |  |
+|  | – – – vom 1. Juli bis 31. August: |  |  |  |
+| 0809.1098 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 18) eingeführt | 0.00 |  |  |
+|  | – Kirschen: |  |  |  |
+| 0809.2010 | – – vom 1. September bis 19. Mai | 0.00 |  |  |
+|  | – – vom 20. Mai bis 31. August: |  |  |  |
+| 0809.2011 | – – – innerhalb des Zollkontingents <br> (K-Nr. 18) eingeführt | 0.00 |  |  |
+|  | – Pfirsiche, einschliesslich Brugnolen <br> und Nektarinen: |  |  |  |
+|  | – Pflaumen und Schlehen: |  |  |  |
+|  | – – in offener Packung: |  |  |  |
+|  | – – – Pflaumen: |  |  |  |
+| 0809.4012 | – – – – vom 1. Oktober bis 30. Juni | 0.00 |  |  |
+|  | – – – – vom 1. Juli bis 30. September: |  |  |  |
+| 0809.4013 | – – – – – innerhalb des Zollkontingents <br> (K-Nr. 18) eingeführt | 0.00 |  |  |
+| 0809.4015 | – – – Schlehen | 0.00 |  |  |
+|  | – – in anderer Packung: |  |  |  |
+|  | – – – Pflaumen: |  |  |  |
+| 0809.4092 | – – – – vom 1. Oktober bis 30. Juni | 0.00 |  |  |
+|  | – – – – vom 1. Juli bis 30. September: |  |  |  |
+| 0809.4093 | – – – – – innerhalb des Zollkontingents <br> (K-Nr. 18) eingeführt | 0.00 |  |  |
+| 0809.4095 | – – – Schlehen | 0.00 |  |  |
+| 0810 | Andere Früchte, frisch |  |  |  |
+|  | – Erdbeeren: |  |  |  |
+| 0810.1010 | – – vom 1. September bis 14. Mai | 0.00 |  |  |
+|  | – – vom 15. Mai bis 31. August: |  |  |  |
+| 0810.1011 | – – – innerhalb des Zollkontingents <br> (K-Nr. 19) eingeführt | 0.00 |  |  |
+|  | – Himbeeren, Brombeeren, Maulbeeren <br> und Loganbeeren: |  |  |  |
+|  | – – Himbeeren: |  |  |  |
+| 0810.2010 | – – – vom 15. September bis 31. Mai | 0.00 |  |  |
+|  | – – – vom 1. Juni bis 14. September: |  |  |  |
+| 0810.2011 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 19) eingeführt | 0.00 |  |  |
+|  | – – Brombeeren: |  |  |  |
+| 0810.2020 | – – – vom 1. November bis 30. Juni | 0.00 |  |  |
+|  | – – – vom 1. Juli bis 31. Oktober: |  |  |  |
+| 0810.2021 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 19) eingeführt | 0.00 |  |  |
+| 0810.2030 | – – Maulbeeren und Loganbeeren | 0.00 |  |  |
+| 0810.4000 | – Preiselbeeren, Heidelbeeren und andere <br> Früchte der Gattung Vaccinium | 0.00 |  |  |
+| 0810.5000 | – Kiwi | 0.00 |  |  |
+| 0810.6000 | – Durian | 0.00 |  |  |
+|  | – andere: |  |  |  |
+| 0810.9092 | – – tropische Früchte | 0.00 |  |  |
+|  | – – Johannisbeeren, einschliesslich <br> Cassis: |  |  |  |
+| 0810.9093 | – – – vom 16. September bis 14. Juni | 0.00 |  |  |
+|  | – – – vom 15. Juni bis 15. September: |  |  |  |
+| 0810.9094 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 19) eingeführt | 0.00 |  |  |
+| 0810.9096 | – – Stachelbeeren | 0.00 |  |  |
+| 0810.9099 | – – andere | 0.00 |  |  |
+| 0811 | Früchte, nicht gekocht oder in Wasser oder Dampf gekocht, gefroren, auch mit Zusatz von Zucker oder anderen Süssstoffen |  |  |  |
+| 0811.1000 | – Erdbeeren | 15.50 |  | für die industrielle Weiterverarbeitung, ohne Zusatz von Zucker oder anderen Süssstoffen |
+|  | – Himbeeren, Brombeeren, Maulbeeren, <br> Loganbeeren, Johannisbeeren und <br> Stachelbeeren: |  |  |  |
+| 0811.2010 | – – Himbeeren mit Zusatz von Zucker <br> oder anderen Süssstoffen | 26.00 |  |  |
+| 0811.2090 | – – andere | 0.00 |  | Himbeeren für die industrielle Weiterverarbeitung, ohne Zusatz von Zucker oder anderen Süssstoffen |
+|  |  | 15.50 |  | andere als Himbeeren, für die industrielle Weiterverarbeitung, ohne Zusatz von Zucker oder anderen Süssstoffen |
+|  | – andere: |  |  |  |
+| 0811.9010 | – – Heidelbeeren | 0.00 |  |  |
+|  | – – tropische Früchte: |  |  |  |
+| 0811.9021 | – – – Karambolen | 0.00 |  |  |
+| 0811.9029 | – – – andere | 0.00 |  |  |
+| 0811.9090 | – – andere | 0.00 |  |  |
+| 0812 | Früchte, vorläufig haltbar gemacht <br>(z.B. durch Schwefeldioxid oder in Wasser mit Zusatz von Salz, Schwefeldioxid oder anderen vorläufig konservierenden <br>Stoffen), jedoch in diesem Zustand zum unmittelbaren Genuss nicht geeignet |  |  |  |
+|  | – andere: |  |  |  |
+| 0812.9010 | – – tropische Früchte | 0.00 |  |  |
+| 0812.9080 | – – andere | 6.50 |  | Erdbeeren |
+|  |  | 3.50 |  | andere als Erdbeeren |
+| 0813 | Früchte, getrocknet, andere als solche <br>der Nrn. 0801 bis 0806; Mischungen <br>von getrockneten Früchten oder von Schalenfrüchten dieses Kapitels |  |  |  |
+| 0813.1000 | – Aprikosen | 0.00 |  |  |
+|  | – Pflaumen: |  |  |  |
+| 0813.2010 | – – ganz | 0.00 |  |  |
+| 0813.2090 | – – andere | 0.00 |  |  |
+| 0813.3000 | – Äpfel | 29.00 |  |  |
+|  | – andere Früchte: |  |  |  |
+|  | – – Birnen: |  |  |  |
+| 0813.4011 | – – – ganze | 7.60 |  |  |
+| 0813.4019 | – – – andere | 0.00 |  |  |
+|  | – – andere: |  |  |  |
+|  | – – – Steinobst, anderes, ganz: |  |  |  |
+| 0813.4089 | – – – – andere | 0.00 |  |  |
+|  | – Mischungen von getrockneten Früchten <br> oder von Schalenfrüchten dieses <br> Kapitels: |  |  |  |
+|  | – – von Schalenfrüchten der Nrn. 0801 <br> oder 0802: |  |  |  |
+|  | – – – mehr als 50 Gewichtsprozent <br> Mandeln und/oder Walnüsse <br> enthaltend: |  |  |  |
+| 0813.5019 | – – – – andere | 1.00 |  |  |
+|  | – – – andere: |  |  |  |
+| 0813.5029 | – – – – andere | 1.00 |  |  |
+| 0814 | Schalen von Zitrusfrüchten oder von Melonen (einschliesslich Wassermelonen), frisch, gefroren, in Wasser mit Zusatz <br>von Salz, Schwefeldioxid oder anderen vorläufig konservierenden Stoffen oder getrocknet |  |  |  |
+| 0814.0000 | Schalen von Zitrusfrüchten oder von Melonen (einschliesslich Wassermelonen), frisch, gefroren, in Wasser mit Zusatz <br>von Salz, Schwefeldioxid oder anderen vorläufig konservierenden Stoffen oder getrocknet | 0.00 |  |  |
+| 09 | Kaffee, Tee, Mate und Gewürze |  |  |  |
+| 0901 | Kaffee, auch geröstet oder entkoffeiniert; Kaffeeschalen und Kaffeehäutchen; Kaffee-Ersatzmittel mit beliebigem Gehalt an Kaffee |  |  |  |
+|  | – andere: |  |  |  |
+|  | – – Kaffeeschalen und Kaffeehäutchen: |  |  |  |
+| 0901.9011 | – – – zu Futterzwecken | 0.00 |  |  |
+| 0904 | Pfeffer der Gattung Piper; Früchte der Gattungen Capsicum oder Pimenta, getrocknet oder zerrieben oder in Pulverform |  |  |  |
+|  | – Pfeffer: |  |  |  |
+| 0904.1100 | – – weder zerrieben noch in Pulverform | 0.00 |  |  |
+| 0904.1200 | – – zerrieben oder in Pulverform | 0.00 |  |  |
+|  | – Früchte der Gattungen Capsicum <br> oder Pimenta, getrocknet oder zerrieben<br> oder in Pulverform: |  |  |  |
+| 0904.2010 | – – nicht verarbeitet | 0.00 |  |  |
+| 0904.2090 | – – andere | 0.00 |  |  |
+| 0905 | Vanille |  |  |  |
+| 0905.0000 | Vanille | 0.00 |  |  |
+| 0906 | Zimt und Zimtblüten |  |  |  |
+|  | – weder zerrieben noch in Pulverform: |  |  |  |
+| 0906.1100 | – – Cinnamon (Cinnamomum zeylanicum <br> Blume) | 0.00 |  |  |
+| 0906.1900 | – – andere | 0.00 |  |  |
+| 0906.2000 | – zerrieben oder in Pulverform | 0.00 |  |  |
+| 0907 | Gewürznelken (Mutternelken, <br>Nelkenstiele) |  |  |  |
+| 0907.0000 | Gewürznelken (Mutternelken, <br>Nelkenstiele) | 0.00 |  |  |
+| 0908 | Muskatnüsse, Muskatblüten, Amomen <br>und Kardamomen |  |  |  |
+|  | – Muskatnüsse: |  |  |  |
+| 0908.1010 | – – nicht verarbeitet | 0.00 |  |  |
+| 0908.1090 | – – andere | 0.00 |  |  |
+|  | – Muskatblüten: |  |  |  |
+| 0908.2010 | – – nicht verarbeitet | 0.00 |  |  |
+| 0908.2090 | – – andere | 0.00 |  |  |
+|  | – Amomen und Kardamomen: |  |  |  |
+| 0908.3010 | – – nicht verarbeitet | 0.00 |  |  |
+| 0908.3090 | – – andere | 0.00 |  |  |
+| 0909 | Anis-, Sternanis-, Fenchel-, Koriander-, Kreuzkümmel- oder Kümmelfrüchte; Wacholderbeeren |  |  |  |
+| 0909.1000 | – Anis- oder Sternanisfrüchte | 0.00 |  |  |
+| 0909.2000 | – Korianderfrüchte | 0.00 |  |  |
+| 0909.3000 | – Kreuzkümmelfrüchte | 0.00 |  |  |
+| 0909.4000 | – Kümmelfrüchte | 0.00 |  |  |
+| 0909.5000 | – Fenchelfrüchte; Wacholderbeeren | 0.00 |  |  |
+| 0910 | Ingwer, Safran, Kurkuma, Thymian, Lorbeerblätter, Curry und andere Gewürze |  |  |  |
+| 0910.1000 | – Ingwer | 0.00 |  |  |
+| 0910.2000 | – Safran | 0.00 |  |  |
+| 0910.3000 | – Kurkuma | 0.00 |  |  |
+|  | – andere Gewürze: |  |  |  |
+| 0910.9100 | – – Mischungen im Sinne der <br> Anmerkung 1 b) zu diesem Kapitel | 0.00 |  |  |
+| 0910.9900 | – – andere | 0.00 |  |  |
+| 10 | Getreide |  |  |  |
+| 1001 | Weizen und Mengkorn |  |  |  |
+|  | – andere: |  |  |  |
+|  | – – andere: |  |  |  |
+| 1001.9080 | – – – andere | 0.00 |  |  |
+| 1002 | Roggen |  |  |  |
+| 1002.0080 | – – anderer | 0.00 |  |  |
+| 1003 | Gerste |  |  |  |
+|  | – andere: |  |  |  |
+| 1003.0090 | – – andere | 0.00 |  |  |
+| 1004 | Hafer |  |  |  |
+|  | – anderer: |  |  |  |
+| 1004.0090 | – – anderer | 0.00 |  |  |
+| 1005 | Mais |  |  |  |
+|  | – anderer: |  |  |  |
+|  | – – anderer: |  |  |  |
+| 1005.9090 | – – – anderer | 0.00 |  |  |
+| 1006 | Reis |  |  |  |
+|  | – Reis in Strohhülse (Paddy-Reis): |  |  |  |
+| 1006.1090 | – – anderer | 0.00 |  |  |
+|  | – Reis, geschält (Cargo-Reis oder <br> Braunreis): |  |  |  |
+| 1006.2090 | – – anderer | 0.00 |  |  |
+|  | – Reis, geschliffen oder halbgeschliffen, <br> auch poliert oder glasiert: |  |  |  |
+| 1006.3090 | – – anderer | 0.00 |  |  |
+|  | – Bruchreis: |  |  |  |
+| 1006.4090 | – – anderer | 0.00 |  |  |
+| 1008 | Buchweizen, Hirse und Kanariensaat; anderes Getreide |  |  |  |
+|  | – Buchweizen: |  |  |  |
+|  | – – anderer: |  |  |  |
+| 1008.1090 | – – – anderer | 0.00 |  |  |
+|  | – Hirse: |  |  |  |
+|  | – – andere: |  |  |  |
+| 1008.2090 | – – – andere | 0.00 |  |  |
+|  | – Kanariensaat: |  |  |  |
+|  | – – andere: |  |  |  |
+| 1008.3090 | – – – andere | 0.00 |  |  |
+|  | – anderes Getreide: |  |  |  |
+|  | – – Triticale: |  |  |  |
+|  | – – – anderer: |  |  |  |
+| 1008.9038 | – – – – anderer | 0.00 |  |  |
+|  | – – anderes: |  |  |  |
+|  | – – – anderes: |  |  |  |
+|  | – – – – – anderes: |  |  |  |
+| 1008.9052 | – – – – – – Wildreis (Zizania aquatica) | 0.00 |  |  |
+| 1008.9099 | – – – – anderes | 0.00 |  |  |
+| 11 | Müllereierzeugnisse; Malz; Stärke; Inulin; Kleber von Weizen |  |  |  |
+| 1101 | Mehl von Weizen oder Mengkorn |  |  |  |
+| 1101.0090 | – anderes | 0.00 |  |  |
+| 1102 | Mehl von Getreide, anderes als <br>von Weizen oder Mengkorn |  |  |  |
+|  | – Mehl von Roggen: |  |  |  |
+| 1102.1090 | – – anderes | 0.00 |  |  |
+|  | – Mehl von Mais: |  |  |  |
+| 1102.2090 | – – anderes | 0.00 |  |  |
+|  | – anderes: |  |  |  |
+|  | – – von Triticale: |  |  |  |
+| 1102.9018 | – – – anderes | 0.00 |  |  |
+|  | – – von Reis: |  |  |  |
+|  | – – anderes: |  |  |  |
+| 1102.9069 | – – – anderes | 0.00 |  |  |
+| 1106 | Mehl, Griess und Pulver von trockenen Hülsenfrüchten der Nr. 0713, von Sagomark oder von Wurzeln oder Knollen <br>der Nr. 0714 und von Erzeugnissen des Kapitels 8 |  |  |  |
+|  | – von Sagomark oder von Wurzeln <br> oder Knollen der Nr. 0714: |  |  |  |
+| 1106.2090 | – – andere | 0.00 |  |  |
+|  | – von Erzeugnissen des Kapitels 8: |  |  |  |
+| 1106.3090 | – – andere | 0.00 |  |  |
+| 1108 | Stärke; Inulin |  |  |  |
+|  | – Stärke: |  |  |  |
+|  | – – Weizenstärke: |  |  |  |
+| 1108.1190 | – – – andere | 0.00 |  |  |
+|  | – – Maisstärke: |  |  |  |
+| 1108.1290 | – – – andere | 0.00 |  |  |
+|  | – – Kartoffelstärke: |  |  |  |
+| 1108.1390 | – – – andere | 0.00 |  |  |
+|  | – – Maniokstärke (Cassavestärke): |  |  |  |
+| 1108.1490 | – – – andere | 0.00 |  |  |
+|  | – – andere Stärke: |  |  |  |
+|  | – – – Reisstärke: |  |  |  |
+| 1108.1919 | – – – – andere | 0.00 |  |  |
+|  | – – – andere: |  |  |  |
+| 1108.1999 | – – – – andere | 0.00 |  |  |
+|  | – Inulin: |  |  |  |
+| 1108.2090 | – – anderes | 0.00 |  |  |
+| 12 | Ölsaaten und ölhaltige Früchte; verschiedene Samen und Früchte; Pflanzen zum Gewerbe- oder Heilgebrauch; Stroh und Futter |  |  |  |
+| 1202 | Erdnüsse, weder geröstet noch auf andere Weise hitzebehandelt, auch geschält oder geschrotet |  |  |  |
+|  | – in der Schale: |  |  |  |
+|  | – – andere: |  |  |  |
+| 1202.1091 | – – – für die menschliche Ernährung | 0.00 |  |  |
+| 1202.1099 | – – – andere | 0.00 |  |  |
+|  | – geschält oder geschrotet: |  |  |  |
+|  | – – andere: |  |  |  |
+| 1202.2091 | – – – für die menschliche Ernährung | 0.00 |  |  |
+| 1202.2099 | – – – andere | 0.00 |  |  |
+| 1204 | Leinsamen, auch geschrotet |  |  |  |
+|  | – andere: |  |  |  |
+| 1204.0091 | – – zu technischen Zwecken | 0.00 |  |  |
+| 1208 | Mehl von Ölsaaten oder ölhaltigen <br>Früchten, ausgenommen Senfmehl |  |  |  |
+|  | – von Sojabohnen: |  |  |  |
+| 1208.1090 | – – anderes | 0.00 |  |  |
+|  | – anderes: |  |  |  |
+| 1208.9090 | – – anderes | 0.00 |  |  |
+| 1209 | Samen, Früchte und Sporen, zur Aussaat |  |  |  |
+|  | – Samen von Zuckerrüben: |  |  |  |
+| 1209.1090 | – – andere | 0.00 |  |  |
+|  | – Samen von Futterpflanzen: |  |  |  |
+| 1209.2100 | – – von Luzerne | 0.00 |  |  |
+| 1209.2200 | – – von Klee (Trifolium spp.) | 0.00 |  |  |
+| 1209.2300 | – – von Schwingel | 0.00 |  |  |
+| 1209.2400 | – – von Wiesenrispengras <br> (Poa pratensis L.) | 0.00 |  |  |
+| 1209.2500 | – – von Weidelgras (Lolium multiflorum <br> Lam., Lolium perenne L.) | 0.00 |  |  |
+|  | – – andere: |  |  |  |
+|  | – – – von Wicken und Lupinen: |  |  |  |
+| 1209.2919 | – – – – andere | 0.00 |  |  |
+| 1209.2960 | – – – von Wiesenlieschgras | 0.00 |  |  |
+| 1209.2980 | – – – von Knaulgras, Goldhafer, <br> Fromental, Trespe und anderen <br> Grassamen | 0.00 |  |  |
+| 1209.2990 | – – – andere | 0.00 |  |  |
+| 1209.3000 | – Samen von krautartigen Pflanzen, <br> die hauptsächlich ihrer Blüten <br> wegen kultiviert werden | 0.00 |  |  |
+|  | – andere: |  |  |  |
+| 1209.9100 | – – Samen von Gemüsen | 0.00 |  |  |
+|  | – – andere: |  |  |  |
+|  | – – – andere: |  |  |  |
+| 1209.9999 | – – – – andere | 0.00 |  |  |
+| 1210 | Hopfen (Blütenzapfen), frisch oder <br>getrocknet, auch zerkleinert, gemahlen oder in Form von Pellets; Hopfenmehl (Lupulin) |  |  |  |
+| 1210.1000 | – Hopfen (Blütenzapfen), weder <br> zerkleinert, noch gemahlen noch <br> in Form von Pellets | 0.00 |  |  |
+| 1210.2000 | – Hopfen (Blütenzapfen), zerkleinert <br> oder gemahlen, auch in Form von <br> Pellets; Hopfenmehl (Lupulin) | 0.00 |  |  |
+| 1211 | Pflanzen, Pflanzenteile, Samen und <br>Früchte der hauptsächlich zur Riechmittelherstellung oder zu Zwecken der Medizin, Insektenvertilgung, Schädlingsbekämpfung oder dergleichen verwendeten Arten, frisch oder getrocknet, auch zerschnitten, zerstossen oder in Pulverform |  |  |  |
+| 1211.2000 | – Ginsengwurzeln | 0.00 |  |  |
+| 1211.3000 | – Cocablätter | 0.00 |  |  |
+| 1211.4000 | – Mohnstroh | 0.00 |  |  |
+| 1211.9000 | – andere | 0.00 |  |  |
+| 1212 | Johannisbrot, Algen, Zuckerrüben und Zuckerrohr, frisch, gekühlt, gefroren oder getrocknet, auch in Pulverform; Fruchtkerne und Fruchtsteine und andere pflanzliche Waren (einschliesslich Zichorienwurzeln der Varietät Cichorium intybus sativum, nicht geröstet), der hauptsächlich zur menschlichen Ernährung dienenden Art, anderweit weder genannt noch <br>inbegriffen |  |  |  |
+|  | – Algen: |  |  |  |
+| 1212.2090 | – – andere | 0.00 |  |  |
+|  | – andere: |  |  |  |
+|  | – – Zuckerrüben: |  |  |  |
+| 1212.9190 | – – – andere | 0.00 |  |  |
+|  | – – andere: |  |  |  |
+|  | – – – Zichorienwurzeln, getrocknet: |  |  |  |
+| 1212.9919 | – – – – andere | 0.00 |  |  |
+|  | – – – Johannisbrot, einschliesslich <br> Johannisbrotkerne: |  |  |  |
+| 1212.9921 | – – – – Johannisbrotkerne | 0.00 |  |  |
+|  | – – – – andere: |  |  |  |
+| 1212.9929 | – – – – – andere | 0.00 |  |  |
+|  | – – – andere: |  |  |  |
+| 1212.9999 | – – – – andere | 0.00 |  |  |
+| 1213 | Stroh und Spreu von Getreide, roh, <br>auch gehäckselt, gemahlen, gepresst <br>oder agglomeriert in Form von Pellets |  |  |  |
+| 1213.0010 | – zu technischen Zwecken | 0.00 |  |  |
+| 1214 | Kohlrüben, Runkelrüben, Wurzeln zu Futterzwecken, Heu, Luzerne, Klee, Esparsette, Futterkohl, Lupinen, Wicken und ähnliches Futter, auch agglomeriert <br>in Form von Pellets |  |  |  |
+|  | – Mehl und Agglomerate in Form <br> von Pellets, von Luzerne: |  |  |  |
+| 1214.1090 | – – andere | 0.00 |  |  |
+|  | – andere: |  |  |  |
+| 1214.9090 | – – andere | 0.00 |  |  |
+| 13 | Gummis, Harze und andere Pflanzensäfte und -auszüge |  |  |  |
+| 1301 | Schellack; natürliche Gummis, <br>Harze, Gummiharze und Oleoresine <br>(z.B. Balsame) |  |  |  |
+| 1301.2000 | – Gummi arabicum | 0.00 |  |  |
+|  | – andere: |  |  |  |
+| 1301.9010 | – – natürliche Balsame | 0.00 |  |  |
+| 1301.9080 | – – andere | 0.00 |  |  |
+| 1302 | Pflanzensäfte und -auszüge; Pektinstoffe, Pektinate und Pektate; Agar-Agar und andere Schleime und Verdickungsstoffe von Pflanzen, auch modifiziert |  |  |  |
+|  | – Pflanzensäfte und -auszüge: |  |  |  |
+| 1302.1900 | – – andere | 0.00 |  | andere Erzeugnisse als solche gem. Prot. A |
+| III | Tierische und pflanzliche Fette und Öle; Erzeugnisse ihrer Spaltung; zubereitete Speisefette; Wachse tierischen oder pflanzlichen Ursprungs |  |  |  |
+| 15 | Tierische und pflanzliche Fette und Öle; Erzeugnisse ihrer Spaltung; zubereitete Speisefette; Wachse tierischen oder pflanzlichen Ursprungs |  |  |  |
+| 1504 | Fette und Öle und ihre Fraktionen, von Fischen oder Meeressäugetieren, auch raffiniert, aber nicht chemisch modifiziert |  |  |  |
+|  | – Fischleberöle und ihre Fraktionen: |  |  |  |
+|  | – – andere: |  |  |  |
+|  | – – – andere: |  |  |  |
+| 1504.1098 | – – – – in Zisternen oder Metallfässern | 0.00 |  | zu technischen Zwecken |
+| 1504.1099 | – – – – andere | 0.00 |  | zu technischen Zwecken |
+|  | – Fette und Öle und ihre Fraktionen, <br> von Fischen, ausgenommen Leberöle: |  |  |  |
+|  | – – andere: |  |  |  |
+| 1504.2091 | – – – in Zisternen oder Metallfässern | 0.00 |  | zu technischen Zwecken |
+| 1504.2099 | – – – andere | 0.00 |  | zu technischen Zwecken |
+|  | – Fette und Öle und ihre Fraktionen, <br> von Meeressäugetieren: |  |  |  |
+|  | – – andere: |  |  |  |
+| 1504.3091 | – – – in Zisternen oder Metallfässern | 0.00 |  | zu technischen Zwecken |
+| 1504.3099 | – – – andere | 0.00 |  | zu technischen Zwecken |
+| 1508 | Erdnussöl und seine Fraktionen, auch raffiniert, aber nicht chemisch modifiziert |  |  |  |
+|  | – rohes Öl: |  |  |  |
+| 1508.1090 | – – anderes | 0.00 |  | zu technischen Zwecken |
+|  | – andere: |  |  |  |
+|  | – – Fraktionen mit einem Schmelzpunkt, <br> der über demjenigen des Erdnussöls <br> liegt: |  |  |  |
+|  | – – – andere: |  |  |  |
+| 1508.9018 | – – – – in Zisternen oder Metallfässern | 0.00 |  | zu technischen Zwecken |
+| 1508.9019 | – – – – andere | 0.00 |  | zu technischen Zwecken |
+|  | – – andere: |  |  |  |
+|  | – – – andere: |  |  |  |
+| 1508.9098 | – – – – in Zisternen oder Metallfässern | 0.00 |  | zu technischen Zwecken |
+| 1508.9099 | – – – – andere | 0.00 |  | zu technischen Zwecken |
+| 1509 | Olivenöl und seine Fraktionen, auch raffiniert, aber nicht chemisch modifiziert |  |  |  |
+|  | – nicht behandelt: |  |  |  |
+|  | – – andere: |  |  |  |
+| 1509.1091 | – – – in Behältnissen aus Glas, <br> mit einem Fassungsvermögen <br> von nicht mehr als 2 l | 0.00 |  | zu technischen Zwecken |
+| 1509.1099 | – – – andere | 0.00 |  | zu technischen Zwecken |
+|  | – andere: |  |  |  |
+|  | – – andere: |  |  |  |
+| 1509.9091 | – – – in Behältnissen aus Glas, <br> mit einem Fassungsvermögen <br> von nicht mehr als 2 l | 0.00 |  | zu technischen Zwecken |
+| 1509.9099 | – – – andere | 0.00 |  | zu technischen Zwecken |
+| 1510 | Andere ausschliesslich aus Oliven gewonnene Öle und ihre Fraktionen, auch raffiniert, aber nicht chemisch modifiziert, und Mischungen dieser Öle oder Fraktionen mit Ölen oder Fraktionen der Nr. 1509 |  |  |  |
+|  | – andere: |  |  |  |
+| 1510.0091 | – – roh | 0.00 |  | zu technischen Zwecken |
+| 1510.0099 | – – andere | 0.00 |  | zu technischen Zwecken |
+| 1511 | Palmöl und seine Fraktionen, auch <br>raffiniert, aber nicht chemisch modifiziert |  |  |  |
+|  | – rohes Öl: |  |  |  |
+| 1511.1090 | – – anderes | 0.00 |  | zu technischen Zwecken |
+|  | – andere: |  |  |  |
+|  | – – Fraktionen mit einem Schmelzpunkt, <br> der über demjenigen des Palmöls <br> liegt: |  |  |  |
+|  | – – – andere: |  |  |  |
+| 1511.9018 | – – – – in Zisternen oder Metallfässern | 0.00 |  | zu technischen Zwecken |
+| 1511.9019 | – – – – anderes | 0.00 |  | zu technischen Zwecken |
+|  | – – andere: |  |  |  |
+|  | – – – andere: |  |  |  |
+| 1511.9098 | – – – – in Zisternen oder Metallfässern | 0.00 |  | zu technischen Zwecken |
+| 1511.9099 | – – – – anderes | 0.00 |  | zu technischen Zwecken |
+| 1512 | Sonnenblumenöl, Safloröl oder Baumwollsamenöl und ihre Fraktionen, auch raffiniert, aber nicht chemisch modifiziert |  |  |  |
+|  | – Sonnenblumenöl oder Safloröl und <br> ihre Fraktionen: |  |  |  |
+|  | – – rohe Öle: |  |  |  |
+| 1512.1190 | – – – andere | 0.00 |  | zu technischen Zwecken |
+|  | – – andere: |  |  |  |
+|  | – – – Fraktionen mit einem Schmelz-<br> punkt, der über demjenigen des <br> Sonnenblumen- oder Safloröls <br> liegt: |  |  |  |
+|  | – – – – andere: |  |  |  |
+| 1512.1918 | – – – – – in Zisternen oder Metall-<br> fässern | 0.00 |  | zu technischen Zwecken |
+| 1512.1919 | – – – – – anderes | 0.00 |  | zu technischen Zwecken |
+|  | – – – andere: |  |  |  |
+|  | – – – – andere: |  |  |  |
+| 1512.1998 | – – – – – in Zisternen oder Metall-<br> fässern | 0.00 |  | zu technischen Zwecken |
+| 1512.1999 | – – – – – anderes | 0.00 |  | zu technischen Zwecken |
+|  | – Baumwollsamenöl und seine <br> Fraktionen: |  |  |  |
+|  | – – rohes Öl, auch von Gossypol befreit: |  |  |  |
+| 1512.2190 | – – – anderes | 0.00 |  | zu technischen Zwecken |
+|  | – – andere: |  |  |  |
+|  | – – – andere: |  |  |  |
+| 1512.2991 | – – – – in Zisternen oder Metallfässern | 0.00 |  | zu technischen Zwecken |
+| 1512.2999 | – – – – anderes | 0.00 |  | zu technischen Zwecken |
+| 1513 | Kokosöl (Kopraöl), Palmkernöl oder Babassuöl und ihre Fraktionen, auch raffiniert, aber nicht chemisch modifiziert |  |  |  |
+|  | – Kokosöl (Kopraöl) und seine <br> Fraktionen: |  |  |  |
+|  | – – rohes Öl: |  |  |  |
+| 1513.1190 | – – – anderes | 0.00 |  | zu technischen Zwecken |
+|  | – – andere: |  |  |  |
+|  | – – – Fraktionen mit einem Schmelz-<br> punkt, der über demjenigen des <br> Kokosöls (Kopraöl) liegt: |  |  |  |
+|  | – – – – andere: |  |  |  |
+| 1513.1918 | – – – – – in Zisternen oder Metall-<br> fässern | 0.00 |  | zu technischen Zwecken |
+| 1513.1919 | – – – – – andere | 0.00 |  | zu technischen Zwecken |
+|  | – – – andere: |  |  |  |
+|  | – – – – andere: |  |  |  |
+| 1513.1998 | – – – – – in Zisternen oder Metall-<br> fässern | 0.00 |  | zu technischen Zwecken |
+| 1513.1999 | – – – – – andere | 0.00 |  | zu technischen Zwecken |
+|  | – Palmkernöl oder Babassuöl und <br> ihre Fraktionen: |  |  |  |
+|  | – – rohe Öle: |  |  |  |
+| 1513.2190 | – – – andere | 0.00 |  | zu technischen Zwecken |
+|  | – – andere: |  |  |  |
+|  | – – – Fraktionen mit einem Schmelz-<br> punkt, der über demjenigen <br> des Palmkern- oder Babassuöls <br> liegt: |  |  |  |
+|  | – – – – andere: |  |  |  |
+| 1513.2918 | – – – – – in Zisternen oder Metall-<br> fässern | 0.00 |  | zu technischen Zwecken |
+| 1513.2919 | – – – – – andere | 0.00 |  | zu technischen Zwecken |
+|  | – – – andere: |  |  |  |
+|  | – – – – andere: |  |  |  |
+| 1513.2998 | – – – – – in Zisternen oder Metall-<br> fässern | 0.00 |  | zu technischen Zwecken |
+| 1513.2999 | – – – – – andere | 0.00 |  | zu technischen Zwecken |
+| 1514 | Rüböl, Rapsöl oder Senföl und ihre <br>Fraktionen, auch raffiniert, aber nicht chemisch modifiziert |  |  |  |
+|  | – Rüb- oder Rapsöl mit geringem Gehalt <br> an Erucasäure und ihre Fraktionen: |  |  |  |
+|  | – – rohe Öle: |  |  |  |
+| 1514.1190 | – – – andere | 0.00 |  | zu technischen Zwecken |
+|  | – – andere: |  |  |  |
+|  | – – – andere: |  |  |  |
+| 1514.1991 | – – – – in Zisternen oder Metallfässern | 0.00 |  | zu technischen Zwecken |
+| 1514.1999 | – – – – andere | 0.00 |  | zu technischen Zwecken |
+|  | – andere: |  |  |  |
+|  | – – rohe Öle: |  |  |  |
+| 1514.9190 | – – – andere | 0.00 |  | zu technischen Zwecken |
+|  | – – andere: |  |  |  |
+|  | – – – andere: |  |  |  |
+| 1514.9991 | – – – – in Zisternen oder Metallfässern | 0.00 |  | zu technischen Zwecken |
+| 1514.9999 | – – – – andere | 0.00 |  | zu technischen Zwecken |
+| 1515 | Andere pflanzliche Fette und andere fette pflanzliche Öle (einschliesslich Jojoba-Öl) und ihre Fraktionen, auch raffiniert, aber nicht chemisch modifiziert |  |  |  |
+|  | – Leinöl und seine Fraktionen: |  |  |  |
+|  | – – rohes Öl: |  |  |  |
+| 1515.1190 | – – – anderes | 0.00 |  | zu technischen Zwecken |
+|  | – Maisöl und seine Fraktionen: |  |  |  |
+|  | – – rohes Öl: |  |  |  |
+| 1515.2190 | – – – anderes | 0.00 |  | zu technischen Zwecken |
+|  | – – andere: |  |  |  |
+|  | – – – andere: |  |  |  |
+| 1515.2991 | – – – – in Zisternen oder Metallfässern | 0.00 |  | zu technischen Zwecken |
+| 1515.2999 | – – – – andere | 0.00 |  | zu technischen Zwecken |
+|  | – Rizinusöl und seine Fraktionen: |  |  |  |
+|  | – – andere: |  |  |  |
+| 1515.3091 | – – – in Zisternen oder Metallfässern | 0.00 |  | zu technischen Zwecken |
+| 1515.3099 | – – – andere | 0.00 |  | zu technischen Zwecken |
+|  | – Sesamöl und seine Fraktionen: |  |  |  |
+|  | – – rohes Öl: |  |  |  |
+| 1515.5019 | – – – anderes | 0.00 |  | zu technischen Zwecken |
+|  | – – andere: |  |  |  |
+|  | – – – andere: |  |  |  |
+| 1515.5091 | – – – – in Zisternen oder Metallfässern | 0.00 |  | zu technischen Zwecken |
+| 1515.5099 | – – – – andere | 0.00 |  | zu technischen Zwecken |
+|  | – andere: |  |  |  |
+|  | – – Getreidekeimöl: |  |  |  |
+|  | – – – anderes: |  |  |  |
+| 1515.9013 | – – – – roh | 0.00 |  | zu technischen Zwecken |
+|  | – – – – anderes: |  |  |  |
+| 1515.9018 | – – – – – in Zisternen oder Metall-<br> fässern | 0.00 |  | zu technischen Zwecken |
+| 1515.9019 | – – – – – anderes | 0.00 |  | zu technischen Zwecken |
+|  | – – Jojoba-Öl und seine Fraktionen: |  |  |  |
+|  | – – – andere: |  |  |  |
+| 1515.9028 | – – – – in Zisternen oder Metallfässern | 0.00 |  | zu technischen Zwecken |
+| 1515.9029 | – – – – andere | 0.00 |  | zu technischen Zwecken |
+|  | – – Tungöl (Holzöl) und seine <br> Fraktionen: |  |  |  |
+|  | – – – andere: |  |  |  |
+| 1515.9038 | – – – – in Zisternen oder Metallfässern | 0.00 |  | zu technischen Zwecken |
+| 1515.9039 | – – – – andere | 0.00 |  | zu technischen Zwecken |
+|  | – – andere: |  |  |  |
+|  | – – – andere: |  |  |  |
+| 1515.9098 | – – – – in Zisternen oder Metallfässern | 0.00 |  | zu technischen Zwecken |
+| 1515.9099 | – – – – andere | 0.00 |  | zu technischen Zwecken |
+| 1516 | Tierische oder pflanzliche Fette und Öle und ihre Fraktionen, ganz oder teilweise hydriert, umgeestert, wiederverestert oder elaidiniert, auch raffiniert, jedoch nicht anders zubereitet |  |  |  |
+|  | – tierische Fette und Öle und ihre <br> Fraktionen: |  |  |  |
+|  | – – andere: |  |  |  |
+| 1516.1091 | – – – in Zisternen oder Metallfässern | 0.00 |  | zu technischen Zwecken |
+| 1516.1099 | – – – andere | 0.00 |  | zu technischen Zwecken |
+|  | – pflanzliche Fette und Öle und <br> ihre Fraktionen: |  |  |  |
+|  | – – andere: |  |  |  |
+|  | – – – in Zisternen oder Metallfässern: |  |  |  |
+| 1516.2093 | – – – – andere | 0.00 |  | zu technischen Zwecken |
+|  | – – – andere: |  |  |  |
+| 1516.2098 | – – – – andere | 0.00 |  | zu technischen Zwecken |
+| 1518 | Tierische oder pflanzliche Fette und Öle und ihre Fraktionen, gekocht, oxidiert, dehydratisiert, geschwefelt, geblasen, durch Hitze im Vakuum oder in inertem Gas polymerisiert oder anders chemisch modifiziert, ausgenommen solche der Nr. 1516; nicht geniessbare Mischungen oder Zubereitungen von tierischen oder pflanzlichen Fetten oder Ölen oder von Fraktionen verschiedener Fette oder Öle dieses Kapitels, anderweit weder genannt noch inbegriffen |  |  |  |
+|  | – nicht geniessbare Mischungen <br> pflanzlicher Öle: |  |  |  |
+| 1518.0019 | – – andere | 0.00 |  | zu technischen Zwecken |
+|  | – Sojaöl, epoxidiert: |  |  |  |
+| 1518.0089 | – – andere | 0.00 |  |  |
+| IV | Waren der Nahrungsmittelindustrie; Getränke, alkoholische Flüssigkeiten und Essig; Tabak und verarbeitete Tabakersatzstoffe |  |  |  |
+| 16 | Zubereitungen von Fleisch, Fischen, Krebstieren, Weichtieren oder anderen wirbellosen Wassertieren |  |  |  |
+| 1601 | Würste und ähnliche Erzeugnisse, aus Fleisch, Schlachtnebenprodukten oder Blut; Nahrungsmittelzubereitungen auf <br>der Grundlage dieser Erzeugnisse |  |  |  |
+|  | – andere: |  |  |  |
+|  | – – von denen in den Nrn. 0101–0104 <br> genannten Tieren, ausgenommen <br> von Wildschweinen: |  |  |  |
+| 1601.0021 | – – – innerhalb des Zollkontingents <br> (K-Nr. 6) eingeführt | 110.00 |  |  |
+|  | – – von Geflügel der Nr. 0105: |  |  |  |
+| 1601.0031 | – – – innerhalb des Zollkontingents <br> (K-Nr. 6) eingeführt |  | 15.00 |  |
+| 1601.0049 | – – andere | 110.00 |  |  |
+| 1602 | Andere Zubereitungen und Konserven aus Fleisch, Schlachtnebenprodukten oder Blut |  |  |  |
+|  | – homogenisierte Zubereitungen: |  |  |  |
+| 1602.1010 | – – innerhalb des Zollkontingents <br> (K-Nr. 5) eingeführt |  | 42.50 |  |
+|  | – aus Lebern aller Tierarten: |  |  |  |
+| 1602.2010 | – – auf der Grundlage von Gänseleber | 0.00 |  |  |
+|  | – von Geflügel der Nr. 0105: |  |  |  |
+|  | – – von Truthühnern: |  |  |  |
+| 1602.3110 | – – – innerhalb des Zollkontingents <br> (K-Nr. 6) eingeführt |  | 25.00 |  |
+|  | – – von Hühnern: |  |  |  |
+| 1602.3210 | – – – innerhalb des Zollkontingents <br> (K-Nr. 6) eingeführt |  | 25.00 |  |
+|  | – – andere: |  |  |  |
+| 1602.3910 | – – – innerhalb des Zollkontingents <br> (K-Nr. 6) eingeführt |  | 25.00 |  |
+|  | – von Schweinen: |  |  |  |
+|  | – – Schinken und Stücke davon: |  |  |  |
+|  | – – – Dosenschinken: |  |  |  |
+| 1602.4111 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 6) eingeführt |  | 15.00 |  |
+| 17 | Zucker und Zuckerwaren |  |  |  |
+| 1702 | Andere Zucker, einschliesslich chemisch reine Lactose, Maltose, Glucose und Fructose (Lävulose), fest; Zuckersirupe ohne Zusatz von Aroma- oder Farbstoffen; Kunsthonig, auch mit natürlichem Honig vermischt; Zucker und Melassen, karamellisiert |  |  |  |
+|  | – Ahornzucker und Ahornsirup: |  |  |  |
+| 1702.2020 | – – in Sirupform | 0.00 |  |  |
+|  | – Glucose und Glucosesirup, keine <br> Fructose enthaltend oder mit einem <br> Gehalt an Fructose, auf die Trocken-<br> substanz bezogen, von weniger als <br> 20 Gewichtsprozent: |  |  |  |
+| 18 | Kakao und Zubereitungen aus Kakao |  |  |  |
+| 1801 | Kakaobohnen und Kakaobohnenbruch, <br>roh oder geröstet |  |  |  |
+| 1801.0000 | Kakaobohnen und Kakaobohnenbruch, <br>roh oder geröstet | 0.00 |  |  |
+| 1802 | Kakaoschalen, Kakaohäutchen und <br>andere Kakaoabfälle |  |  |  |
+| 1802.0090 | – andere | 0.00 |  |  |
+| 20 | Zubereitungen von Gemüse, Früchten <br>oder anderen Pflanzenteilen |  |  |  |
+| 2001 | Gemüse, Früchte und andere geniessbare Pflanzenteile, mit Essig oder Essigsäure zubereitet oder haltbar gemacht |  |  |  |
+|  | – andere: |  |  |  |
+|  | – – Früchte: |  |  |  |
+| 2001.9011 | – – – tropische | 0.00 |  |  |
+|  | – – Gemüse und andere geniessbare <br> Pflanzenteile: |  |  |  |
+|  | – – – andere: |  |  |  |
+| 2001.9098 | – – – – andere | 17.50 |  | Früchte der Gattungen Capsicum oder Pimenta |
+| 2002 | Tomaten, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar gemacht |  |  |  |
+|  | – Tomaten, ganz oder in Stücken: |  |  |  |
+| 2002.1010 | – – in Behältnissen von mehr als 5 kg | 2.50 |  |  |
+| 2002.1020 | – – in Behältnissen von nicht mehr <br> als 5 kg | 4.50 |  |  |
+| 2003 | Essbare Pilze und Trüffeln, in anderer Weise als mit Essig oder Essigsäure zubereitet oder haltbar gemacht |  |  |  |
+| 2003.1000 | – Pilze der Gattung Agaricus | 0.00 |  |  |
+| 2003.2000 | – Trüffeln | 0.00 |  |  |
+| 2003.9000 | – andere | 0.00 |  |  |
+| 2004 | Andere Gemüse, in anderer Weise als <br>mit Essig oder Essigsäure zubereitet <br>oder haltbar gemacht, gefroren, andere <br>als Erzeugnisse der Nr. 2006 |  |  |  |
+|  | – andere Gemüse und Gemüse-<br> mischungen: |  |  |  |
+|  | – – in Behältnissen von mehr als 5 kg: |  |  |  |
+| 2004.9011 | – – – Spargeln | 20.60 |  |  |
+| 2004.9012 | – – – Oliven | 0.00 |  |  |
+| 2004.9018 | – – – andere Gemüse | 32.50 |  |  |
+|  | – – – Gemüsemischungen: |  |  |  |
+| 2004.9039 | – – – – andere Mischungen | 32.50 |  |  |
+|  | – – in Behältnissen von nicht mehr <br> als 5 kg: |  |  |  |
+| 2004.9041 | – – – Spargeln | 11.00 |  |  |
+| 2004.9042 | – – – Oliven | 0.00 |  |  |
+| 2004.9049 | – – – andere Gemüse | 45.50 |  |  |
+|  | – – – Gemüsemischungen: |  |  |  |
+| 2004.9069 | – – – – andere Mischungen | 45.50 |  |  |
+| 2005 | Andere Gemüse, in anderer Weise als <br>mit Essig oder Essigsäure zubereitet oder haltbar gemacht, nicht gefroren, andere <br>als Erzeugnisse der Nr. 2006 |  |  |  |
+|  | – Erbsen (Pisum sativum): |  |  |  |
+| 2005.4090 | – – andere | 45.50 |  |  |
+|  | – Bohnen (Vigna spp., Phaseolus spp.): |  |  |  |
+|  | – – Bohnen, ausgelöst: |  |  |  |
+| 2005.5190 | – – – andere | 45.50 |  |  |
+|  | – Spargeln: |  |  |  |
+| 2005.6090 | – – andere | 8.00 |  |  |
+|  | – Oliven: |  |  |  |
+| 2005.7010 | – – in Behältnissen von mehr als 5 kg | 0.00 |  |  |
+| 2005.7090 | – – andere | 0.00 |  |  |
+| 2006 | Gemüse, Früchte, Fruchtschalen und andere Pflanzenteile, mit Zucker haltbar gemacht (durchtränkt und abgetropft, glasiert oder kandiert) |  |  |  |
+| 2006.0010 | – tropische Früchte, Schalen tropischer <br> Früchte | 0.00 |  |  |
+| 2006.0080 | – andere | 9.50 |  |  |
+| 2008 | Früchte und andere geniessbare Pflanzenteile, in anderer Weise zubereitet oder haltbar gemacht, auch mit Zusatz von Zucker oder anderen Süssstoffen oder <br>von Alkohol, anderweit weder genannt noch inbegriffen |  |  |  |
+|  | – Schalenfrüchte, Erdnüsse und andere <br> Samen, auch untereinander gemischt: |  |  |  |
+|  | – – andere, einschliesslich Mischungen: |  |  |  |
+| 2008.1910 | – – – tropische Früchte | 0.00 |  |  |
+| 2008.1990 | – – – andere | 3.50 |  |  |
+| 2008.2000 | – Ananas | 0.00 |  |  |
+|  | – Zitrusfrüchte: |  |  |  |
+| 2008.3010 | – – Pulpe, ohne Zusatz von Zucker oder <br> anderen Süssstoffen | 5.50 |  |  |
+| 2008.8000 | – Erdbeeren | 19.50 |  |  |
+|  | – andere, einschliesslich Mischungen, <br> ausgenommen solche der Nr. 2008.19: |  |  |  |
+|  | – – Mischungen: |  |  |  |
+| 2008.9211 | – – – von tropischen Früchten | 0.00 |  |  |
+| 2008.9299 | – – – andere | 8.00 |  |  |
+|  | – – andere: |  |  |  |
+|  | – – – Pulpe, ohne Zusatz von Zucker <br> oder anderen Süssstoffen: |  |  |  |
+| 2008.9911 | – – – – von tropischen Früchten | 0.00 |  |  |
+| 2008.9919 | – – – – andere | 13.00 |  |  |
+|  | – – – andere: |  |  |  |
+|  | – – – – andere Früchte: |  |  |  |
+| 2008.9996 | – – – – – tropische Früchte | 0.00 |  |  |
+| 2008.9997 | – – – – – andere | 20.00 |  |  |
+| 2009 | Fruchtsäfte (einschliesslich Traubenmost) oder Gemüsesäfte, nicht gegoren, ohne Zusatz von Alkohol, auch mit Zusatz <br>von Zucker oder anderen Süssstoffen |  |  |  |
+|  | – Orangensaft: |  |  |  |
+|  | – – gefroren: |  |  |  |
+| 2009.1110 | – – – ohne Zusatz von Zucker oder <br> anderen Süssstoffen | 0.00 |  | eingedickt |
+| 2009.1120 | – – – mit Zusatz von Zucker oder <br> anderen Süssstoffen | 35.00 |  |  |
+|  | – – nicht gefroren, mit einem Brix-Wert <br> von nicht mehr als 20: |  |  |  |
+| 2009.1210 | – – – ohne Zusatz von Zucker oder <br> anderen Süssstoffen | 0.00 |  | eingedickt |
+| 2009.1220 | – – – mit Zusatz von Zucker oder <br> anderen Süssstoffen | 35.00 |  |  |
+|  | – – anderer: |  |  |  |
+| 2009.1930 | – – – ohne Zusatz von Zucker oder <br> anderen Süssstoffen | 0.00 |  |  |
+| 2009.1940 | – – – mit Zusatz von Zucker oder <br> anderen Süssstoffen | 35.00 |  |  |
+|  | – Pampelmusen oder Grapefruitsaft: |  |  |  |
+|  | – – mit einem Brix-Wert von nicht <br> mehr als 20: |  |  |  |
+| 2009.2120 | – – – mit Zusatz von Zucker oder <br> anderen Süssstoffen | 35.00 |  |  |
+|  | – – anderer: |  |  |  |
+| 2009.2910 | – – – ohne Zusatz von Zucker oder <br> anderen Süssstoffen | 0.00 |  |  |
+| 2009.2920 | – – – mit Zusatz von Zucker oder <br> anderen Süssstoffen | 35.00 |  |  |
+|  | – Saft anderer Zitrusfrüchte: |  |  |  |
+|  | – – mit einem Brix-Wert von nicht <br> mehr als 20: |  |  |  |
+|  | – – – ohne Zusatz von Zucker oder <br> anderen Süssstoffen: |  |  |  |
+| 2009.3111 | – – – – Zitronensaft, roh <br> (auch stabilisiert) | 0.00 |  |  |
+| 2009.3119 | – – – – anderer | 6.00 |  |  |
+|  | – – anderer: |  |  |  |
+|  | – – – ohne Zusatz von Zucker oder <br> anderen Süssstoffen: |  |  |  |
+| 2009.3911 | – – – – Agro-cotto | 0.00 |  |  |
+| 2009.3919 | – – – – anderer | 6.00 |  |  |
+|  | – Ananassaft: |  |  |  |
+|  | – – mit einem Brix-Wert von nicht <br> mehr als 20: |  |  |  |
+| 2009.4110 | – – – ohne Zusatz von Zucker oder <br> anderen Süssstoffen | 0.00 |  |  |
+| 2009.4120 | – – – mit Zusatz von Zucker oder <br> anderen Süssstoffen | 0.00 |  |  |
+|  | – – anderer: |  |  |  |
+| 2009.4910 | – – – ohne Zusatz von Zucker oder <br> anderen Süssstoffen | 0.00 |  |  |
+| 2009.4920 | – – – mit Zusatz von Zucker oder <br> anderen Süssstoffen | 0.00 |  |  |
+| 2009.5000 | – Tomatensaft | 0.00 |  |  |
+|  | – Traubensaft (einschliesslich <br> Traubenmost): |  |  |  |
+|  | – – anderer: |  |  |  |
+| 2009.6910 | – – – innerhalb des Zollkontingents <br> (K-Nr. 22) eingeführt | 50.00 |  |  |
+|  | – Saft anderer Früchte oder Gemüse: |  |  |  |
+| 2009.8010 | – – Gemüsesaft | 10.00 |  |  |
+|  | – – andere: |  |  |  |
+|  | – – – ohne Zusatz von Zucker oder <br> anderen Süssstoffen: |  |  |  |
+| 2009.8081 | – – – – von tropischen Früchten | 0.00 |  |  |
+| 2009.8089 | – – – – andere | 0.00 |  |  |
+|  | – – – mit Zusatz von Zucker oder <br> anderen Süssstoffen: |  |  |  |
+| 2009.8098 | – – – – von tropischen Früchten | 0.00 |  |  |
+| 2009.8099 | – – – – andere | 0.00 |  | aus Himbeeren oder Sauerkirschen |
+|  |  | 45.50 |  | aus anderen Früchten als Himbeeren oder Sauerkirschen |
+|  | – Mischungen von Säften: |  |  |  |
+|  | – – Gemüsesäfte: |  |  |  |
+|  | – – – Kernobstsaft enthaltend: |  |  |  |
+| 2009.9011 | – – – – innerhalb des Zollkontingents <br> (K-Nr. 21) eingeführt | 16.00 |  |  |
+| 2009.9029 | – – – andere | 13.00 |  |  |
+|  | – – andere: |  |  |  |
+|  | – – – andere, ohne Zusatz von Zucker <br> oder anderen Süssstoffen: |  |  |  |
+|  | – – – – andere: |  |  |  |
+| 2009.9061 | – – – – – auf der Grundlage von <br> tropischen Früchten | 0.00 |  |  |
+| 2009.9069 | – – – – – andere | 0.00 |  |  |
+|  | – – – andere, mit Zusatz von Zucker <br> oder anderen Süssstoffen: |  |  |  |
+|  | – – – – andere: |  |  |  |
+| 2009.9098 | – – – – – auf der Grundlage von <br> tropischen Früchten | 0.00 |  |  |
+| 2009.9099 | – – – – – andere | 0.00 |  |  |
+| 21 | Verschiedene Nahrungsmittel-<br>zubereitungen |  |  |  |
+| 2101 | Auszüge, Essenzen und Konzentrate aus Kaffee, Tee oder Mate und Zubereitungen auf der Grundlage dieser Waren oder auf der Grundlage von Kaffee, Tee oder Mate; geröstete Zichorie und andere geröstete Kaffee-Ersatzmittel und ihre Auszüge, Essenzen und Konzentrate |  |  |  |
+|  | – Auszüge, Essenzen und Konzentrate <br> aus Tee oder Mate und Zubereitungen <br> auf der Grundlage solcher Auszüge, <br> Essenzen oder Konzentrate oder auf <br> der Grundlage von Tee oder Mate: |  |  |  |
+|  | – – Auszüge, Essenzen und Konzentrate <br> aus Tee oder Mate und Zubereitungen <br> auf der Grundlage dieser Auszüge, <br> Essenzen oder Konzentrate: |  |  |  |
+| 2101.2019 | – – – andere | 0.00 |  |  |
+| 22 | Getränke, alkoholische Flüssigkeiten und Essig |  |  |  |
+| 2204 | Wein aus frischen Weintrauben, einschliesslich mit Alkohol angereicherter Wein; Traubenmost, anderer als solcher der Nr. 2009 |  |  |  |
+| 2204.1000 | – Schaumwein | 65.00 |  |  |
+|  | – anderer Wein; Traubenmost, dessen <br> Gärung durch Zusatz von Alkohol <br> verhindert oder aufgehalten wurde: |  |  |  |
+|  | – – in Behältnissen mit einem Fassungs-<br> vermögen von nicht mehr als 2 l: |  |  |  |
+| 2204.2150 | – – – Süssweine, Weinspezialitäten und <br> Mistellen | 0.00 |  |  |
+|  | – – andere: |  |  |  |
+| 2204.2950 | – – – Süssweine, Weinspezialitäten und <br> Mistellen | 0.00 |  |  |
+| 2207 | Ethylalkohol, nicht denaturiert, mit einem Alkoholgehalt von 80 % Vol oder mehr; Ethylalkohol und Branntwein, denaturiert, mit beliebigem Alkoholgehalt |  |  |  |
+| 2207.1000 | – Ethylalkohol, nicht denaturiert, mit <br> einem Alkoholgehalt von 80 % Vol <br> oder mehr | 0.00 |  |  |
+| 23 | Rückstände und Abfälle der Nahrungsmittelindustrie; zubereitete Tierfutter |  |  |  |
+| 2301 | Mehl, Pulver und Agglomerate in Form von Pellets, von Fleisch, Schlachtnebenprodukten, Fischen, Krebstieren, Weichtieren oder anderen wirbellosen Wassertieren, zur menschlichen Ernährung nicht geeignet; Grieben |  |  |  |
+|  | – Mehl, Pulver und Agglomerate in Form <br> von Pellets, von Fleisch oder <br> Schlachtnebenprodukten; Grieben: |  |  |  |
+| 2301.1090 | – – andere | 0.00 |  |  |
+|  | – Mehl, Pulver und Agglomerate in Form <br> von Pellets, von Fischen, Krebstieren, <br> Weichtieren oder anderen wirbellosen <br> Wassertieren: |  |  |  |
+| 2301.2090 | – – andere | 0.00 |  |  |
+| 2302 | Kleie und andere Rückstände vom Sichten, Mahlen oder von anderen Bearbeitungen von Getreide oder Hülsenfrüchten, auch agglomeriert in Form von Pellets |  |  |  |
+|  | – von Mais: |  |  |  |
+| 2302.1090 | – – andere | 0.00 |  |  |
+|  | – von Weizen: |  |  |  |
+| 2302.3090 | – – andere | 0.00 |  |  |
+|  | – von anderem Getreide: |  |  |  |
+|  | – – von Reis: |  |  |  |
+| 2302.4080 | – – – andere | 0.00 |  |  |
+|  | – – andere: |  |  |  |
+| 2302.4099 | – – – andere | 0.00 |  |  |
+|  | – von Hülsenfrüchten: |  |  |  |
+| 2302.5090 | – – andere | 0.00 |  |  |
+| 2303 | Rückstände von der Stärkegewinnung und ähnliche Rückstände, ausgelaugte Rübenschnitzel, Bagasse und andere Abfälle von der Zuckergewinnung, Treber und Abfälle aus Brauereien oder Brennereien, auch agglomeriert in Form von Pellets |  |  |  |
+|  | – Rückstände von der Stärkegewinnung <br> und ähnliche Rückstände: |  |  |  |
+| 2303.1090 | – – andere | 0.00 |  |  |
+|  | – ausgelaugte Rübenschnitzel, Bagasse <br> und andere Abfälle von der Zucker-<br> gewinnung: |  |  |  |
+| 2303.2090 | – – andere | 0.00 |  |  |
+|  | – Treber und Abfälle aus Brauereien <br> oder Brennereien: |  |  |  |
+| 2303.3090 | – – andere | 0.00 |  |  |
+| 2304 | Ölkuchen und andere feste Rückstände aus der Gewinnung von Sojaöl, auch zerkleinert oder agglomeriert in Form von Pellets |  |  |  |
+| 2304.0090 | – andere | 0.00 |  |  |
+| 2305 | Ölkuchen und andere feste Rückstände <br>aus der Gewinnung von Erdnussöl, auch zerkleinert oder agglomeriert in Form <br>von Pellets |  |  |  |
+| 2305.0090 | – andere | 0.00 |  |  |
+| 2306 | Ölkuchen und andere feste Rückstände <br>aus der Gewinnung pflanzlicher Fette oder Öle, auch zerkleinert oder agglomeriert <br> in Form von Pellets, ausgenommen solche der Nrn. 2304 oder 2305 |  |  |  |
+|  | – aus Baumwollsamen: |  |  |  |
+| 2306.1090 | – – andere | 0.00 |  |  |
+|  | – aus Leinsamen: |  |  |  |
+| 2306.2090 | – – andere | 0.00 |  |  |
+|  | – aus Sonnenblumensamen: |  |  |  |
+| 2306.3090 | – – andere | 0.00 |  |  |
+|  | – aus Rübsen- oder Rapssamen: |  |  |  |
+|  | – – aus Rübsen- oder Rapssamen mit <br> geringem Gehalt an Erucasäure: |  |  |  |
+| 2306.4190 | – – – andere | 0.00 |  |  |
+|  | – – andere: |  |  |  |
+| 2306.4990 | – – – andere | 0.00 |  |  |
+|  | – aus Kokosnüssen oder Kopra: |  |  |  |
+| 2306.5090 | – – andere | 0.00 |  |  |
+|  | – aus Palmnüssen oder Palmkernen: |  |  |  |
+| 2306.6090 | – – andere | 0.00 |  |  |
+|  | – andere: |  |  |  |
+|  | – – aus Maiskeimen: |  |  |  |
+| 2306.9019 | – – – andere | 0.00 |  |  |
+|  | – – andere: |  |  |  |
+| 2306.9029 | – – – andere | 0.00 |  |  |
+| 2307 | Weinhefe (Weintrub); Weinstein, roh |  |  |  |
+| 2307.0000 | Weinhefe (Weintrub); Weinstein, roh | 0.00 |  |  |
+| 2308 | Pflanzliche Stoffe und pflanzliche Abfälle, pflanzliche Rückstände und pflanzliche Nebenprodukte der für die Tierfütterung verwendeten Art, auch agglomeriert <br>in Form von Pellets, anderweit weder genannt noch inbegriffen |  |  |  |
+| 2308.0090 | – andere | 0.00 |  |  |
+| 2309 | Zubereitungen der für die Tierfütterung verwendeten Art |  |  |  |
+|  | – andere: |  |  |  |
+| 2309.9020 | – – Tierfutter aus Muschelschalenschrot; <br> Vogelfutter aus mineralischen Stoffen | 0.00 |  |  |
+|  | – – Solubles von Fischen oder Meeres-<br> säugetieren, unvermischt, auch <br> eingedickt oder in Pulverform: |  |  |  |
+|  | – – andere: |  |  |  |
+| 2309.9090 | – – – andere | 0.00 |  |  |
+| 24 | Tabak und verarbeitete Tabakersatzstoffe |  |  |  |
+| 2401 | Tabak, roh oder unverarbeitet; <br>Tabakabfälle |  |  |  |
+|  | – Tabak, nicht entrippt: |  |  |  |
+| 2401.1010 | – – zur gewerbsmässigen Herstellung <br> von Zigarren, Zigaretten, Rauchtabak, <br> Kau-, Rollen- und Schnupftabak | 0.00 |  |  |
+|  | – Tabak, teilweise oder ganz entrippt: |  |  |  |
+| 2401.2010 | – – zur gewerbsmässigen Herstellung <br> von Zigarren, Zigaretten, Rauchtabak, <br> Kau-, Rollen- und Schnupftabak | 0.00 |  |  |
+|  | – Tabakabfälle: |  |  |  |
+| 2401.3010 | – – zur gewerbsmässigen Herstellung <br> von Zigarren, Zigaretten, Rauchtabak, <br> Kau-, Rollen- und Schnupftabak | 0.00 |  |  |
+| 2403 | Anderer Tabak und andere Tabakersatzstoffe, verarbeitet; homogenisierter oder rekonstituierter Tabak; Tabakextrakte und Tabaklaugen |  |  |  |
+|  | – andere: |  |  |  |
+|  | – – andere: |  |  |  |
+| 2403.9930 | – – – Tabaklauge | 0.00 |  |  |
+
+[^1]: Übersetzung des englischen Originaltextes.
+[^2]: Art. 1 Abs. 1 Bst. b des BB vom 15. März 2010 (AS 2010 4135).
+[^3]: SR 0.632.316.821
+[^4]: SR 0.631.112.514
+[^5]: SR 0.632.20, Anhang 1A.3
+[^6]: Verweis gemäss Art. 6 des Prot. vom 20. Mai 2015, von der BVers genehmigt am 17. März 2016 und in Kraft für die Schweiz seit 1. Febr. 2017 (AS 2017 455 453; BBl 2016 951).
