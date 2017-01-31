@@ -1,96 +1,71 @@
 ---
 jurisdiction: "OW"
 number: "814.411"
-title: "Ausführungsbestimmungen zum Bundesgesetz über den Verkehr mit Giften"
+title: "Ausführungsbestimmungen zur Chemikaliengesetzgebung"
 lang: "de"
-version: "1973-11-19"
-source: "https://gdb.ow.ch/api/de/texts_of_law/814.411/versions/695/show_as_json"
+version: "2017-02-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/814.411/versions/1765/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13555"
 format: "lexwork"
 ---
 
 814.411
 
-Ausführungsbestimmungen<br>zum Bundesgesetz über den Verkehr mit Giften
+Ausführungsbestimmungen<br>zur Chemikaliengesetzgebung
 
-vom 24.09.1973 (Stand 19.11.1973)
+vom 20.12.2016 (Stand 01.02.2017)
 
 Der Regierungsrat des Kantons Obwalden,
 
-gestützt auf Artikel 21 des Bundesgesetzes über den Verkehr mit Giften (Giftgesetz) vom 21. März 1969[^1] und die dazugehörige Vollziehungsverordnung vom 23. Dezember 1971[^2],
+in Ausführung der Artikel 31 und 32 des Bundesgesetzes über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikaliengesetz, ChemG) vom 15. Dezember 2000[^1],
+
+gestützt auf Artikel 75 Ziffer 1 der Kantonsverfassung vom 19. Mai 1968[^2],
 
 beschliesst:
 
-# 1. Zuständige Behörden
+###### Art. 1 Zweck
 
-###### Art. 1
+<sup>1</sup> Diese Ausführungsbestimmungen regeln den Vollzug der Bundesgesetzgebung über das Chemikalienrecht[^3] durch die kantonalen Amtsstellen.
 
-<sup>1</sup> Der Vollzug der Bundesgesetzgebung über den Verkehr mit Giften obliegt, soweit er dem Kanton zusteht, dem Laboratorium der Urkantone (Konkordat vom Februar 1970[^3] und ergänzende Vereinbarung vom 1. April 1972[^4]).
+###### Art. 2 Zuständigkeiten
 
-###### Art. 2
+<sup>1</sup> Der Vollzug obliegt dem Laboratorium der Urkantone, dem Amt für Landwirtschaft und Umwelt, dem Amt für Wald und Landschaft, dem Amt für Arbeit, dem Hochbauamt[^4] und dem Tiefbauamt[^5].
 
-<sup>1</sup> Die im Bundesgesetz über den Verkehr mit Giften vorgeschriebenen Massnahmen zum Schutze der Arbeitnehmer in Betrieben, die dem eidgenössischen Arbeitsgesetz unterstehen, werden von den in der Vollziehungsverordnung zu diesem Gesetz bezeichneten Behörden vollzogen.
+<sup>2</sup> Die Ämter nehmen in ihrem jeweiligen fachlichen Zuständigkeitsbereich die dem Kanton aus der Chemikaliengesetzgebung erwachsenden Vollzugsaufgaben wahr. Soweit für den Vollzug nicht eine andere Amtsstelle zuständig ist, obliegt er dem Laboratorium der Urkantone[^6].
 
-###### Art. 3
+<sup>3</sup> Das Laboratorium der Urkantone ist die kantonale Fachstelle für Chemikalien. Es ist Ansprechstelle für Behörden und Private, sorgt für die Koordination des Vollzugs zwischen den beteiligten Amtsstellen und führt ein Handbuch der Vollzugsaufgaben und Zuständigkeiten.
 
-<sup>1</sup> Das Laboratorium der Urkantone (Giftinspektorat) erteilt die allgemeinen Bewilligungen zum Verkehr mit Giften, Bewilligungen A bis D und die Sonderbewilligungen zur Schädlingsbekämpfung mit hochgiftigen Gasen oder Nebeln.
+###### Art. 3 Rechtsschutz
 
-<sup>2</sup> Es stellt die Giftbücher und die Giftscheine aus.
+<sup>1</sup> Gegen Verfügungen des Laboratoriums der Urkantone kann innert 20 Tagen beim Kantonschemiker Einsprache erhoben werden.
 
-<sup>3</sup> Giftscheine für Gifte der Klasse 2 im Sinne des Bundesgesetzes werden auch von den Gemeinden ausgestellt. Diese bezeichnen die zuständigen Stellen.
+<sup>2</sup> Gegen Einspracheentscheide des Kantonschemikers kann innert 20 Tagen beim Regierungsrat Beschwerde erhoben werden.
 
-<sup>4</sup> Das Laboratorium der Urkantone (Giftinspektorat) kann sich vorbehalten, für bestimmte Gifte der Klasse 2 die Giftscheine ausschliesslich selbst auszustellen.
+**Informationen zum Erlass**
 
-# 2. Unschädlichmachung von Giften
+Ursprüngliche Fundstelle: OGS 2017, 1
 
-###### Art. 4
+Ursprüngliches Inkrafttreten: 1. Februar 2017
 
-<sup>1</sup> Das Laboratorium der Urkantone sorgt für die Unschädlichmachung der Gifte, die der Besitzer nicht mehr aufbewahren will oder die er nicht mehr vorschriftsgemäss aufbewahren kann, soweit der Besitzer nicht selbst dazu imstande ist.
+Aufgehobener Erlass: Ausführungsbestimmungen zum Bundesgesetz über den Verkehr mit Giften vom 24. September 1973 (OGS 1974, 79)
 
-<sup>2</sup> Im Kleinverkauf bezogene Gifte sind dem Abgeber zurückzugeben.
-
-<sup>3</sup> Annahmestelle für unschädlich zu machende Gifte ist das Laboratorium der Urkantone in Brunnen.
-
-# 3. Gebühren
-
-###### Art. 5
-
-<sup>1</sup> Das Laboratorium der Urkantone und die Gemeinden erheben gemäss Art. 82 der Vollziehungsverordnung zum Bundesgesetz über den Verkehr mit Giften für ihre Tätigkeit Gebühren.
-
-<sup>2</sup> Für die Unschädlichmachung von Giften sind kostendeckende Gebühren zu erheben.
-
-# 4. Beschwerderecht
-
-###### Art. 6
-
-<sup>1</sup> Gegen Verfügungen des Laboratoriums der Urkantone (Giftinspektorat) und der Gemeinden kann von den Betroffenen binnen 20 Tagen nach der Zustellung beim Regierungsrat Beschwerde erhoben werden.
-
-<sup>2</sup> Gegen Verfügungen im Sinne von Art. 2 dieser Verordnung steht den Beschwerdeführern das Rekursrecht nach der kantonalen Vollziehungsverordnung zum Arbeitsgesetz offen.
-
-# 5. Schlussbestimmungen
-
-###### Art. 7
-
-<sup>1</sup> Die Ausführungsbestimmungen treten nach Genehmigung durch den Bundesrat in Kraft.[^5]
-
-<sup>2</sup> Mit dem Inkrafttreten sind alle damit in Widerspruch stehenden Verordnungen, Verfügungen, Reglemente und Giftlisten aufgehoben.
-
-OGS 1974, 79
+OGS 2017, 1
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 24.09.1973 | 19.11.1973 | Erlass | Erstfassung | OGS 1974, 79 |
+| 20.12.2016 | 01.02.2017 | Erlass | Erstfassung | OGS 2017, 1 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 24.09.1973 | 19.11.1973 | Erstfassung | OGS 1974, 79 |
+| Erlass | 20.12.2016 | 01.02.2017 | Erstfassung | OGS 2017, 1 |
 
-[^1]: Heute: Chemikaliengesetz, SR 813.1
-[^2]: Heute: Chemikalienverordnung, SR 813.11
-[^3]: OGS 1971, 81
-[^4]: OGS 1974, 80
-[^5]: Vom Bundesrat am 19. November 1973 genehmigt
+[^1]: SR 813.1
+[^2]: GDB 101.0
+[^3]: Bundesgesetz über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikaliengesetz, ChemG, SR 813.1) vom 15. Dezember 2000; Verordnung über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung, ChemV, SR 813.11) vom 5. Juni 2015; Verordnung über das Inverkehrbringen von und den Umgang mit Biozidprodukten (Biozidprodukteverordnung, VBP, SR 813.12) vom 18. Mai 2005; Bundesgesetz über den Umweltschutz (Umweltschutzgesetz, USG, SR 814.01) vom 7. Oktober 1983; Verordnung zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV, SR 814.81) vom 18. Mai 2005; Pflanzenschutzmittelverordnung (PSMV, SR 916.161) vom 12. Mai 2010; Dünger-Verordnung (DüV, SR 916.171) vom 10. Januar 2001
+[^4]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Januar 2023 angepasst (OGS 2022, 25)
+[^5]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Januar 2023 angepasst (OGS 2022, 25)
+[^6]: Art. 1 f. Konkordat betreffend das Laboratorium der Urkantone (GDB 816.2)
