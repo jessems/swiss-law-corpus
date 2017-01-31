@@ -4,8 +4,8 @@ sr: "420.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/786"
 title: "Bundesgesetz vom 14. Dezember 2012 über die Förderung der Forschung und der Innovation (FIFG)"
 lang: "en"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20170101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2013-786-20170101-en-pdf-a.pdf"
+version: "2017-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20170201/en/pdf-a/fedlex-data-admin-ch-eli-cc-2013-786-20170201-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,18 +15,22 @@ provided for information purposes only and has no legal force.
 
 Federal Act on the Promotion of Research and Innovation
 (RIPA)
-of 14 December 2012 (Status as of 1 January 2015)
-
-Please note: this translation does not yet include the amendments of 01.01.2017
+of 14 December 2012 (Status as of 1 January 2017)
+Note: this translation does not yet include the amendments of 1 February 2017
 
 The Federal Assembly of the Swiss Confederation,
 based on Article 64 paragraphs 1 and 3 of the Federal Constitution1,
 and having considered the Federal Council Dispatch of 9 November 20112,
 decrees:
 
-Chapter 1: General Provisions
+Chapter 1
+
+General Provisions
+
 Art. 1
+
 Purpose
+
 With this Act, the Confederation aims to:
 a.
 
@@ -60,10 +64,6 @@ knowledge; it covers in particular:
 1. basic research: research, the main goal of which is to gain knowledge,
 2. applied research: research, the main goal of which is to contribute solutions to practical problems;
 
-b.
-
-science-based innovation (innovation) means the development of new products, methods, processes and services in industry and society through research, particularly applied research and the exploitation of its results.
-
 AS 2013 4425
 1
 SR 101
@@ -73,9 +73,14 @@ BBl 2011 8827
 1
 
 420.1
-Art. 3
 
 Promotion of Research and Innovation
+
+b.
+
+science-based innovation (innovation) means the development of new products, methods, processes and services in industry and society through research, particularly applied research and the exploitation of its results.
+
+Art. 3
 
 Scope of application
 
@@ -124,29 +129,28 @@ Pursuant to this Act, non-commercial research centres outside the higher educati
 sector are defined as institutions with public or private funding bodies which are not
 research bodies under Article 4, whose aim is to conduct research activities and
 which meet the following requirements:
+a.
 
 3
 4
 
 2
 
-a.
-
 the funding bodies and owners of the institution do not gain pecuniary advantage from its research activities;
-
-b.
-
-the level and quality of the research is comparable to that of research carried
-out by higher education research centres.
 
 In force since 1 Jan. 2015
 SR 414.20
 
 Promotion of research and innovation. FA
 
-Art. 6
+b.
 
 420.1
+
+the level and quality of the research is comparable to that of research carried
+out by higher education research centres.
+
+Art. 6
 
 Principles and missions
 
@@ -191,8 +195,12 @@ international collaboration undertaken by other research bodies and the Confeder
 
 ness, value creation and employment in Switzerland.
 
-Chapter 2: Promotion
-Section 1: The Confederation’s Tasks and Competences
+Chapter 2
+Section 1
+
+Promotion
+The Confederation’s Tasks and Competences
+
 Art. 7
 
 Tasks
@@ -221,15 +229,6 @@ supporting research facilities of national importance;
 e.
 
 its own research, including setting up and operating federal research institutes;
-
-f.
-
-appointing the CTI and other measures for the promotion of innovation;
-
-g.
-
-international scientific collaboration.
-
 In force since 1 Jan. 2015
 SR 414.20
 
@@ -238,6 +237,14 @@ SR 414.20
 420.1
 
 Promotion of Research and Innovation
+
+f.
+
+appointing the CTI and other measures for the promotion of innovation;
+
+g.
+
+international scientific collaboration.
 
 2 The Confederation may support the creation of a Swiss Innovation Park in order to
 
@@ -259,8 +266,8 @@ research bodies and other beneficiaries specified in this Act.
 
 Education and Research (EAER) or to the competent administrative unit.
 
-Section 2:
-Tasks, Promotion Principles and Contributionsof the Research
+Section 2
+Tasks, Promotion Principles and Contributions of the Research
 Funding Institutions
 Art. 9
 
@@ -300,13 +307,13 @@ Swiss National Science Foundation
 1 The Swiss National Science Foundation (SNSF) is the Confederation’s funding
 
 body for research in all academic disciplines that are represented at a higher education research centre.
-2 It uses the contributions granted by the Confederation for, in particular:
-
 4
 
 Promotion of research and innovation. FA
 
 420.1
+
+2 It uses the contributions granted by the Confederation for, in particular:
 
 a.
 
@@ -370,6 +377,13 @@ any financial year, the total of the reserves may not exceed 10 per cent of the 
 Education, Research and Innovation (SERI) periodically draws up a service level
 agreement with the SNSF. In this agreement, additional tasks conferred by the
 Federal Council are also specified.
+
+5
+
+420.1
+
+Promotion of Research and Innovation
+
 Art. 11
 
 Swiss Academies of Arts and Sciences
@@ -379,11 +393,6 @@ Swiss Academies of Arts and Sciences
 association of Swiss academies is the Confederation’s funding body for
 strengthening cooperation in and between all academic disciplines and for rooting
 science in society.
-5
-
-420.1
-
-Promotion of Research and Innovation
 
 2 It uses the contributions granted by the Confederation for the following purposes in
 
@@ -436,11 +445,16 @@ to the rules of scientific integrity and good scientific practice.
 
 within their promotion and controlling mechanisms, obtain information from national or foreign institutions or persons concerned and provide information to such
 institutions or persons.
+
+6
+
+Promotion of research and innovation. FA
+
+420.1
+
 3 They shall set out administrative sanctions in their regulations for violations of
 scientific integrity and good scientific practice in connection with the acquisition
 and use of their funding. They may apply one or more of the following measures:
-
-6
 
 a.
 
@@ -450,8 +464,6 @@ b.
 
 written warning;
 
-Promotion of research and innovation. FA
-
 c.
 
 reduction, suspension or repayment of the contributions;
@@ -459,8 +471,6 @@ reduction, suspension or repayment of the contributions;
 d.
 
 temporary exclusion from making further applications.
-
-420.1
 
 4 They may inform the employing institution of violations and sanctions.
 5 Offences under Article 37 or 38 of the Subsidies Act of 5 October 19907 in relation
@@ -493,7 +503,7 @@ with their consent to the complainant.
 
 administration of federal justice.
 
-Section 3:
+Section 3
 Research and Research Promotion by the Federal Administration
 Art. 14
 
@@ -501,16 +511,6 @@ Reservation of specific legal provisions
 
 This Act applies to the Federal Administration insofar as it carries out or funds
 research; specific legal provisions relating to government research are reserved.
-Art. 15
-
-Contributions to research facilities of national importance
-
-1 As part of its approved budget, the Federal Council may make contributions to
-
-research facilities of national importance. Federal contributions may be linked to
-certain conditions, namely the condition of reorganising or merging the research
-facilities concerned.
-2 It may delegate to the EAER the responsibility for decisions regarding contributions. Rules of jurisdiction in specific legal provisions are reserved.
 
 7
 8
@@ -523,9 +523,18 @@ SR 172.021
 7
 
 420.1
+Art. 15
 
 Promotion of Research and Innovation
 
+Contributions to research facilities of national importance
+
+1 As part of its approved budget, the Federal Council may make contributions to
+
+research facilities of national importance. Federal contributions may be linked to
+certain conditions, namely the condition of reorganising or merging the research
+facilities concerned.
+2 It may delegate to the EAER the responsibility for decisions regarding contributions. Rules of jurisdiction in specific legal provisions are reserved.
 3 Research facilities under paragraph 1 may be legally independent facilities of the
 
 following types:
@@ -580,6 +589,13 @@ projects and the support provided by cantons, other public institutions, univers
 6 The Federal Council shall specify the assessment criteria under paragraph 5. In
 
 order to develop new areas of activity of centres of technological excellence, he may
+
+8
+
+Promotion of research and innovation. FA
+
+420.1
+
 put in place special temporary regulations relating to the qualifying income from
 competitive research funding.
 7 If the support measures affect the remit of other research bodies, the Swiss Univer-
@@ -592,12 +608,6 @@ Federal government research
 1 Government research is research initiated by the Federal Administration because it
 
 needs the results of this research to fulfil its tasks.
-8
-
-Promotion of research and innovation. FA
-
-420.1
-
 2 Government research may include the following measures:
 
 a.
@@ -634,8 +644,7 @@ ity.
 6 In the case of measures under paragraph 2 letters b and c, the responsible adminis-
 
 trative units shall make contributions to compensate for indirect research costs
-(overheads). The Federal Council regulates the principle for calculation of the
-contributions.
+(overheads). The Federal Council regulates the principles for calculating the contributions.
 7 Provisions on funding under Section 8 do not apply to government research.
 
 Art. 17
@@ -652,6 +661,13 @@ education research centres.
 3 The Federal Council shall ensure that federal research institutes are appropriately
 
 organised.
+
+9
+
+420.1
+
+Promotion of Research and Innovation
+
 4 Under paragraph 3, it may delegate decision-making powers to the department
 
 responsible. Regulations on responsibilities contained in specific legal provisions are
@@ -660,13 +676,10 @@ reserved.
 
 the Swiss University Conference or the ETH Board, they shall be consulted beforehand.
 
-9
+Section 4
 
-420.1
+Innovation Promotion
 
-Promotion of Research and Innovation
-
-Section 4: Innovation Promotion
 Art. 18
 
 Tasks of the Confederation
@@ -728,6 +741,13 @@ the project contributes to the practice-oriented training of young researchers.
 3 The Confederation may fund feasibility studies, prototypes and testing facilities
 
 even without implementation partner(s) if they are realised by higher education
+
+10
+
+Promotion of research and innovation. FA
+
+420.1
+
 research centres or non-commercial research institutes outside the university domain
 and the project has significant potential for innovation.
 4 It may in addition provide for instruments for participation in the costs of effec-
@@ -736,13 +756,6 @@ tiveness and feasibility studies for projects by public or private enterprises.
 5 In particular, it shall promote projects under paragraphs 1 and 3 which make a
 
 contribution to the sustainable use of resources.
-
-10
-
-Promotion of research and innovation. FA
-
-420.1
-
 6 The projects promoted must follow the principles of scientific integrity and good
 
 scientific practice. If this is not the case, the sanctions and the duty to provide information under Article 12 paragraphs 2–4 apply.
@@ -805,6 +818,12 @@ proposals.
 6 The CTI makes decisions independently.
 7 It is administratively affiliated to the EAER.
 
+11
+
+420.1
+
+Promotion of Research and Innovation
+
 Art. 22
 
 The CTI Secretariat
@@ -814,13 +833,6 @@ The CTI Secretariat
 
 the CTI’s decisions. It shall deal with the parties involved, third parties and any
 authorities directly.
-
-11
-
-420.1
-
-Promotion of Research and Innovation
-
 3 The Federal Council shall appoint the Director of the Secretariat. The CTI Board
 
 shall appoint the senior staff. The Director shall appoint the rest of the staff.
@@ -865,7 +877,11 @@ b.
 
 the other support measures under Article 18 paragraph 2.
 
-3 …10
+3 Within the scope of its funding, it shall make contributions to compensate for
+
+indirect research costs (overheads) incurred by higher education research centres
+and by non-commercial research centres outside the university domain. The Federal
+Council regulates the principles for calculating the contributions.
 4 It takes appropriate measures and decisions in the context of international innova-
 
 tion funding under Article 28 paragraph 2 letter c, unless another agency is responsible under international treaties.
@@ -875,31 +891,27 @@ partners in cross-border innovation projects.
 6 Within its area of responsibility, it promotes the provision of information on na-
 
 tional and international programmes and the filing of applications.
-7 It submits an annual report to the Federal Council. In this report, it may make
-
-recommendations to administrative units which are also active in the field of innovation funding.
-
-10
 
 12
 
-Not yet in force.
-
 Promotion of research and innovation. FA
-
-Art. 25
 
 420.1
 
+7 It submits an annual report to the Federal Council. In this report, it may make
+
+recommendations to administrative units which are also active in the field of innovation funding.
+Art. 25
+
 Prosecution
 
-Offences referred to in Article 37 or 38 of the Subsidies Act of 5 October 199011 in
+Offences referred to in Article 37 or 38 of the Subsidies Act of 5 October 199010 in
 relation to the promotion of innovation shall be prosecuted by the EAER under the
-provisions of the Federal Act of 22 March 197412 on Administrative Criminal Law.
+provisions of the Federal Act of 22 March 197411 on Administrative Criminal Law.
 
-Section 5:
-Responsibility of the Federal Council for additional Eligibility
-Conditions
+Section 5
+Responsibility of the Federal Council for additional
+Eligibility Conditions
 Art. 26
 
 Compliance with scientific integrity and good scientific practice
@@ -950,14 +962,8 @@ knowledge and technology transfer between universities and public or private ent
 2 It may additionally make the granting of federal funding contingent on one or more
 
 of the following requirements:
-a.
-
+10
 11
-12
-
-the intellectual property rights or the rights of use to the results of federally
-funded research are transferred to the employer higher education research
-centre;
 
 SR 616.1
 SR 313.0
@@ -967,6 +973,12 @@ SR 313.0
 420.1
 
 Promotion of Research and Innovation
+
+a.
+
+the intellectual property rights or the rights of use to the results of federally
+funded research are transferred to the employer higher education research
+centre;
 
 b.
 
@@ -983,7 +995,7 @@ property and rights of use.
 
 under paragraph 2 letter b, the creators may request the reassignment of the intellectual property rights or the rights of use.
 
-Section 6:
+Section 6
 International Cooperation in the Field of Research and Innovation
 Art. 28
 
@@ -1023,38 +1035,37 @@ Contributions and measures
 1 Within the limits of the credits authorised, the Federal Council may make the
 
 following contributions and provide for the following measures:
+a.
 
 14
-
-a.
 
 contributions to research and technology programmes and projects which
 enable or facilitate Swiss participation in international organisations and
 programmes’ experiments and schemes or Swiss use of international research facilities;
+
+Promotion of research and innovation. FA
+
+420.1
 
 b.
 
 contributions to higher education research centres and non-commercial research centres outside the higher education sector, to enable or facilitate
 Swiss participation in the experiments and schemes of international organisations and programmes;
 
-Promotion of research and innovation. FA
-
 c.
-
-420.1
 
 contributions to higher education research centres for bilateral or multilateral
 cooperation in research outside international programmes and organisations;
 in this context it may make its contribution contingent on the beneficiary
 making its own suitable contributions in the interests of Switzerland’s international research and innovation policy;
 
-d.13 contributions to Swiss public or private enterprises for devising project proposals for participation in the European Union’s framework research programmes;
-e.14 contributions to Swiss public or private enterprises for the promotion of their
+d.12 contributions to Swiss public or private enterprises for devising project proposals for participation in the European Union’s framework research programmes;
+e.13 contributions to Swiss public or private enterprises for the promotion of their
 participation in the European Union’s framework research programmes and
 the initiatives and programmes co-financed by these framework programmes, provided provision is made for the enterprise to receive government contributions for such participation;
-f.15 promoting the provision of information on activities and programmes for international cooperation in research and innovation among interested parties
+f.14 promoting the provision of information on activities and programmes for international cooperation in research and innovation among interested parties
 in Switzerland;
-g.16 counselling and support for interested parties in Switzerland in relation to
+g.15 counselling and support for interested parties in Switzerland in relation to
 the drafting and filing of applications regarding international research and
 innovation programmes and projects.
 2 The Federal Council shall regulate the assessment of the contributions and the
@@ -1067,10 +1078,10 @@ Tasks for the SNSF
 The Federal Council may give the SNSF the following tasks within its remit and
 expertise:
 
+12
 13
 14
 15
-16
 
 a.
 
@@ -1100,9 +1111,10 @@ Originally let. e.
 15
 
 420.1
-Art. 31
 
 Promotion of Research and Innovation
+
+Art. 31
 
 Conclusion of international treaties by the Federal Council
 
@@ -1140,7 +1152,10 @@ or public research institutions involved in Switzerland.
 
 Swiss University Conference or the ETH Board, they must be consulted beforehand.
 
-Section 7: Swiss Innovation Park
+Section 7
+
+Swiss Innovation Park
+
 Art. 32
 
 Requirements for support from the Confederation
@@ -1277,7 +1292,10 @@ c.
 the way in which funding should be reimbursed to the Confederation if the
 aim fails.
 
-Section 8: Financing
+Section 8
+
+Financing
+
 Art. 35
 
 Applications of the Federal Council
@@ -1338,7 +1356,7 @@ Promotion of research and innovation. FA
 
 3 The payment of approved federal contributions is made in accordance with Article
 
-23 of the Subsidies Act of 5 October 199017.
+23 of the Subsidies Act of 5 October 199016.
 4 The approval and payment of federal contributions in the context of international
 
 cooperation depends on:
@@ -1350,7 +1368,10 @@ b.
 
 the provisions of rulings on contributions and agreements.
 
-Section 9: Repayment of Funds
+Section 9
+
+Repayment of Funds
+
 Art. 38
 
 Repayment in the case of a breach of duty
@@ -1384,8 +1405,12 @@ an appropriate share of profits.
 
 the Confederation. They shall provide information on this in their annual reports.
 
-Chapter 3: Coordination and Planning
-Section 1: Self-Coordination
+Chapter 3
+Section 1
+
+Coordination and Planning
+Self-Coordination
+
 Art. 40
 1 Every research body shall coordinate the activities to be carried out under its
 
@@ -1393,7 +1418,7 @@ authority or with its support.
 2 Research bodies shall coordinate their activities between themselves by providing
 
 each other with information in good time.
-17
+16
 
 SR 616.1
 
@@ -1408,9 +1433,12 @@ Promotion of Research and Innovation
 as they promote research and innovation, shall coordinate their activities by adjusting their promotion measures and collaboration within the scope of their promotion
 activities. They shall in their coordination efforts take account of teaching needs,
 research carried out without government funding, research abroad and coordination
-under the HEdA18.
+under the HEdA17.
 
-Section 2: Coordination by the Federal Council
+Section 2
+
+Coordination by the Federal Council
+
 Art. 41
 
 Principles
@@ -1457,7 +1485,7 @@ Federal Assembly regarding promotional measures under paragraph 5, including
 decisions on financing and implementation, in agreement with the Swiss University
 Conference.
 
-18
+17
 
 20
 
@@ -1469,8 +1497,8 @@ Art. 42
 
 420.1
 
-Interdepartmental coordination committee
-for the Confederation’s government research
+Interdepartmental coordination committee for the Confederation’s
+government research
 
 1 The Federal Council shall set up an interdepartmental committee for the Confeder-
 
@@ -1493,7 +1521,10 @@ It issues guidelines on quality assurance in the field of government research.
 
 of government research.
 
-Section 3: Research and Innovation Policy Planning
+Section 3
+
+Research and Innovation Policy Planning
+
 Art. 43
 
 Planning resources
@@ -1581,13 +1612,13 @@ d.
 
 offices of the Federal Administration designated by the Federal Council.
 
-2 The universities which receive contributions under Chapter 8 of the HEdA19 shall
+2 The universities which receive contributions under Chapter 8 of the HEdA18 shall
 
-provide the necessary information on their research in accordance with the procedures specified in the HEdA.20
+provide the necessary information on their research in accordance with the procedures specified in the HEdA.
 3 The two federal institutes of technology and the research institutes in the ETH
 
 Domain shall provide the necessary information on their research in accordance with
-the procedures specified in the ETH Act of 4 October 199121.
+the procedures specified in the ETH Act of 4 October 199119.
 Art. 47
 
 Procedures
@@ -1597,9 +1628,8 @@ Procedures
 grammes.
 2 The multi-year programmes shall be presented to:
 
+18
 19
-20
-21
 
 22
 
@@ -1617,7 +1647,6 @@ c.
 if it concerns the ETH Domain: the ETH Board for comment.
 
 SR 414.20
-In force since 1 January 2015.
 SR 414.110
 
 Promotion of research and innovation. FA
@@ -1644,7 +1673,10 @@ submit it to the EAER for approval.
 Federal Administration shall clarify in the explanatory statements on the
 budget how funds for government research tasks should be used.
 
-Chapter 4: Information and Reporting Obligations, Quality Control
+Chapter 4
+
+Information and Reporting Obligations, Quality Control
+
 Art. 49
 
 Information on promotion activities
@@ -1699,22 +1731,28 @@ appropriate in the context of the service level agreement concluded.
 
 Dispatch.
 
-Chapter 5: Statistics
+Chapter 5
+
+Statistics
+
 Art. 53
 1 The Federal Council shall order the statistical survey required for the application of
 
 this Act.
 2 It shall first consult the research bodies concerned and, if the statistical survey
 
-concerns recipients of funding under the HEdA22 or the ETH Act of 4 October
-199123, the Swiss University Conference or the ETH Board.
+concerns recipients of funding under the HEdA20 or the ETH Act of 4 October
+199121, the Swiss University Conference or the ETH Board.
 3 It shall guarantee the provision of information on the research and innovation
 
 activities of the Federal Administration and the ETH Domain whenever possible
 according to Article 50.
 4 SERI runs a database for government research projects.
 
-Chapter 6: Swiss Science and Technology Council
+Chapter 6
+
+Swiss Science and Technology Council
+
 Art. 54
 
 Tasks
@@ -1722,14 +1760,14 @@ Tasks
 1 The Swiss Science and Technology Council (SSTC) is an extra-parliamentary
 
 commission under Article 57a paragraph 1 of the Government and Administration
-Organisation Act of 21 March 199724. It advises the Federal Council on all questions
+Organisation Act of 21 March 199722. It advises the Federal Council on all questions
 relating to research and innovation policy on its own initiative or when mandated by
 the Federal Council or the EAER.
 2 On behalf of the Federal Council or the EAER, it has the following tasks:
 
+20
+21
 22
-23
-24
 
 24
 
@@ -1774,7 +1812,10 @@ in science, vocational education and training and innovation.
 
 These shall be approved by the Federal Council.
 
-Chapter 7: Final Provisions
+Chapter 7
+
+Final Provisions
+
 Art. 56
 
 Implementation
@@ -1784,28 +1825,28 @@ Art. 57
 
 Repeal and amendment of existing legislation
 
-1 The Research and Innovation Promotion Act of 7 October 198325 is repealed,
+1 The Research and Innovation Promotion Act of 7 October 198323 is repealed,
 
 subject to paragraph 2 below.
-2 Until the entry into force of the HEdA26, Article 5 letter b numbers 2 and 3, 6
+2 Until the entry into force of the HEdA24, Article 5 letter b numbers 2 and 3, 6
 paragraph 1 letters b and c and 24 paragraph 2 of the Federal Act on Research and
 Innovation of 7 October 1983 continue to apply.
 3 The HEdA is amended as follows:
 
-…27
+…25
 Art. 58
 
 Referendum and commencement
 
 1 This Act is subject to an optional referendum.
 2 The Federal Council shall determine the commencement date.
-3 It shall bring the following provisions into force at the same time as the HEdA 28:
+3 It shall bring the following provisions into force at the same time as the HEdA 26:
 
+23
+
+24
 25
-
 26
-27
-28
 
 a.
 
@@ -1834,15 +1875,19 @@ Promotion of Research and Innovation
 
 4 Articles 5 letter b numbers 2 and 3, 6 paragraph 1 letters b and c and 24 paragraph
 
-2 of the Research and Innovation Promotion Act of 7 October 198329 shall be repealed at the same time as the HEdA comes into force.
-Commencement date: 1 January 201430
-Article 4 letter c number 2, 7 paragraph 1 letter b and 46 paragraph 2 comes into force at the
-same time as the HEdA (Art. 58 par. 3).
-Article 24 paragraph 3 comes into force at the same time as the provisions on funding and
-federal contributions under Chapters 7 and 8 of the HEdA come into force, at the latest on 1
-January 2017. Until Article 24 paragraph 3 comes into force, Articles 8 paragraph 5 and 16b
-paragraph 4 of the Federal Act on Research and Innovation of 7 October 1983 apply.
+2 of the Research and Innovation Promotion Act of 7 October 198327 shall be repealed at the same time as the HEdA comes into force.
+Commencement date: 1 January 201428
+Article 4 letter c number 2, 7 paragraph 1 letter b and 46 paragraph 2 come into force at the
+same time as the HEdA29 (Art. 58 par. 3).
 
+Article 22 paragraph 5 in the Innosuisse Act30
+5 The level of the grants, the financial contributions from businesses and the repay-
+
+ment terms for interest-free loans are regulated in the Innosuisse Contributions
+Ordinance.
+
+27
+28
 29
 30
 
@@ -1850,25 +1895,6 @@ paragraph 4 of the Federal Act on Research and Innovation of 7 October 1983 appl
 
 [AS 1984 28, 2008 433, 2010 651]
 Federal Council Decree of 29 Nov. 2013
-
-Promotion of research and innovation. FA
-
-420.1
-
-Provisions of the Federal Act on Research and Innovation of 7 October
-1983 which are still in force
-Art. 8 para. 5
-5 In the context of its promotion of bodies for university research and other research
-
-institutes which are funded using public funds, it may pay subsidies to the institutes
-for compensation for indirect research costs (overheads).
-Art. 16b para. 4
-4 Article 8 paragraph 5 and 11a paragraphs 1 and 2 apply mutatis mutandis.
-
-27
-
-420.1
-
-28
-
-Promotion of Research and Innovation
+SR 414.20, in force since 1. Jan. 2015 (AS 2014 4103)
+Inserted by Annex No 2 of the Innosuisse Act of 17 June 2016, in force since 1 Jan. 2017
+(AS 2016 4259; BBl 2015 9487).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/786"
 title: "Loi fédérale du 14 décembre 2012 sur l'encouragement de la recherche et de l'innovation (LERI)"
 short: "LERI"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-786-20170101-fr-pdf-a.pdf"
+version: "2017-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20170201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-786-20170201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’encouragement de la recherche et de l’innovation
 420.1
 
 (LERI)
-du 14 décembre 2012 (Etat le 1er janvier 2017)
+du 14 décembre 2012 (Etat le 1er février 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 64, al. 1 et 3, de la Constitution1,
@@ -81,9 +81,10 @@ FF 2011 8089
 1
 
 420.1
-Art. 3
 
 Encouragement de la recherche et de l’innovation
+
+Art. 3
 
 Champ d’application
 
@@ -105,14 +106,17 @@ les institutions ci-après chargées d’encourager la recherche:
 – l’Académie suisse des sciences médicales (ASSM)
 – l’Académie suisse des sciences techniques (ASST);
 
-b.3 l’Agence suisse pour l’encouragement de l’innovation (Innosuisse) au sens
-de la loi du 17 juin 2016 sur Innosuisse4;
+b.
+
+la Commission pour la technologie et l’innovation (CTI);
+
 c.
 
 les établissements de recherche du domaine des hautes écoles ci-après:
-1. les écoles polytechniques fédérales (EPF) et les établissements de recherche du domaine des EPF,
+1. les écoles polytechniques fédérales (EPF) et les établissements de
+recherche du domaine des EPF,
 2. les hautes écoles et les autres institutions du domaine des hautes écoles
-accréditées en vertu de la loi du 30 septembre 2011 sur l’encouragement et la coordination des hautes écoles5 (LEHE),
+accréditées en vertu de la loi du 30 septembre 2011 sur l’encouragement et la coordination des hautes écoles (LEHE)3,
 3. les établissements de recherche d’importance nationale soutenus par la
 Confédération en vertu de la présente loi (art. 15);
 
@@ -120,33 +124,23 @@ d.
 
 l’administration fédérale, dans la mesure où elle remplit l’une des conditions
 suivantes:
-1. elle fait de la recherche dans le cadre de l’exécution de ses tâches (recherche de l’administration),
+1. elle fait de la recherche dans le cadre de l’exécution de ses tâches
+(recherche de l’administration);
 2. elle assume des tâches en matière d’encouragement de la recherche et
 de l’innovation.
 
 Art. 5
 
-Etablissements de recherche à but non lucratif situés en dehors
-du domaine des hautes écoles
+Etablissements de recherche à but non lucratif situés en dehors du
+domaine des hautes écoles
 
 Les établissements de recherche à but non lucratif situés en dehors du domaine des
 hautes écoles sont les institutions de droit privé ou public qui ne sont pas des organes de recherche au sens de l’art. 4, dont le but est de faire de la recherche et qui
 remplissent les conditions suivantes:
 
 3
-4
-5
 
 2
-
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 17 juin 2016 sur Innosuisse, en
-vigueur depuis le 1er janv. 2017 (RO 2016 4259; FF 2015 8661).
-RS 420.2
-RS 414.20
-
-Encouragement de la recherche et de l’innovation. LF
-
-420.1
 
 a.
 
@@ -156,7 +150,13 @@ b.
 
 leur recherche est comparable en niveau et en qualité à celle des établissements de recherche du domaine des hautes écoles.
 
+RS 414.20
+
+Encouragement de la recherche et de l’innovation. LF
+
 Art. 6
+
+420.1
 
 Principes et tâches
 
@@ -169,7 +169,8 @@ la liberté de la recherche, la qualité scientifique de la recherche et de l’
 
 b.
 
-la liberté de l’enseignement et le lien étroit entre l’enseignement et la recherche;
+la liberté de l’enseignement et le lien étroit entre l’enseignement et la
+recherche;
 
 c.
 
@@ -194,7 +195,8 @@ le développement durable de la société, de l’économie et de l’environnem
 
 b.
 
-les activités des autres organes de recherche et de la Confédération en matière de coopération internationale.
+les activités des autres organes de recherche et de la Confédération en
+matière de coopération internationale.
 
 4 Dans le cadre de l’encouragement de l’innovation, ils veillent en outre à l’apport
 
@@ -214,7 +216,7 @@ Tâches
 
 ment à la présente loi et aux lois spéciales:
 
-6
+4
 
 a.
 
@@ -223,19 +225,12 @@ EPF;
 
 b.
 
-elle alloue des contributions en vertu de la LEHE6;
+elle alloue des contributions en vertu de la LEHE4;
 
 c.
 
-elle alloue des contributions aux institutions chargées d’encourager la recherche;
-
-RS 414.20
-
-3
-
-420.1
-
-Encouragement de la recherche et de l’innovation
+elle alloue des contributions aux institutions chargées d’encourager la
+recherche;
 
 d.
 
@@ -247,24 +242,31 @@ e.
 elle développe la recherche de l’administration, notamment en instituant et
 en gérant des établissements fédéraux de recherche;
 
-f.7
+RS 414.20
 
-elle exploite Innosuisse et prend d’autres mesures en matière d’encouragement de l’innovation;
+3
 
-g.8 elle assume des tâches de coopération internationale dans le domaine de la
-recherche et de l’innovation.
+420.1
+
+Encouragement de la recherche et de l’innovation
+
+f.
+
+elle institue la CTI et prend d’autres mesures d’encouragement de l’innovation;
+
+g.
+
+elle assume des tâches de coopération scientifique internationale.
+
 2 Afin d’asseoir la position de la Suisse en tant que pôle de recherche et d’innova-
 
 tion, la Confédération peut soutenir la création d’un parc suisse d’innovation.
-3 Le
+3 Le Conseil fédéral peut charger les institutions chargées d’encourager la recherche
 
-Conseil fédéral peut charger Innosuisse9 et les institutions chargées
-d’encourager la recherche d’exécuter des programmes d’encouragement thématiques.
+ainsi que la CTI d’exécuter seules ou conjointement des programmes d’encouragement thématiques.5
+4 Il peut confier aux institutions chargées d’encourager la recherche des tâches de
 
-4 Il peut confier aux institutions chargées d’encourager la recherche et à Innosuisse
-
-des tâches de coopération internationale dont l’exécution requiert leurs compétences
-spécifiques.10
+coopération internationale dont l’exécution requiert leurs compétences spécifiques.
 Art. 8
 
 Conventions de prestations
@@ -290,41 +292,39 @@ judicieux de réaliser dans un cadre d’autonomie scientifique.
 2 Elles encouragent des activités de recherche qui ne visent pas directement des buts
 
 commerciaux.
-7
-8
-9
+3 Elles édictent les dispositions nécessaires à l’encouragement de la recherche dans
 
-10
+leurs statuts et règlements. Ceux-ci doivent être approuvés par le Conseil fédéral
+lorsqu’ils règlent des tâches pour lesquelles des moyens de la Confédération sont
+utilisés. Les institutions chargées d’encourager la recherche peuvent déléguer à des
+organes subordonnés l’édiction de dispositions d’exécution de portée mineure sur les
+statuts et règlements soumis à approbation. Ces dispositions sont exemptées de
+l’approbation du Conseil fédéral.6
+4 Les institutions chargées d’encourager la recherche accordent un poids particulier à
+
+l’encouragement de la recherche fondamentale.
+
+5
+6
 
 4
 
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 17 juin 2016 sur Innosuisse, en
-vigueur depuis le 1er janv. 2017 (RO 2016 4259; FF 2015 8661).
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 17 juin 2016 sur Innosuisse, en
-vigueur depuis le 1er janv. 2017 (RO 2016 4259; FF 2015 8661).
-Nouvelle expression selon le ch. 2 de l’annexe à la LF du 17 juin 2016 sur Innosuisse, en
-vigueur depuis le 1er janv. 2017 (RO 2016 4259; FF 2015 8661). Il a été tenu compte de
-cette mod. dans tout le texte.
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 17 juin 2016 sur Innosuisse, en
-vigueur depuis le 1er janv. 2017 (RO 2016 4259; FF 2015 8661).
+Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le
+1er fév. 2017 (RO 2017 163; FF 2016 2917).
+Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur depuis le
+1er fév. 2017 (RO 2017 163; FF 2016 2917).
 
 Encouragement de la recherche et de l’innovation. LF
 
 420.1
 
-3 Elles encouragent la recherche conformément à leurs statuts et règlements. Ceux-ci
-
-doivent être approuvés par le Conseil fédéral lorsqu’ils règlent des tâches pour
-lesquelles des moyens de la Confédération sont utilisés.
-4 Les institutions chargées d’encourager la recherche accordent un poids particulier à
-
-l’encouragement de la recherche fondamentale.
 5 Elles encouragent la recherche menée par des établissements de recherche à but
 
 non lucratif situés en dehors du domaine des hautes écoles aux conditions suivantes:
 a.
 
-l’indépendance scientifique des personnes chargées de la recherche est garantie;
+l’indépendance scientifique des personnes chargées de la recherche est
+garantie;
 
 b.
 
@@ -385,12 +385,6 @@ c.
 les infrastructures de recherche qui servent le développement de domaines
 scientifiques en Suisse et ne relèvent pas de la compétence des établissements de recherche du domaine des hautes écoles ou de la Confédération;
 
-5
-
-420.1
-
-Encouragement de la recherche et de l’innovation
-
 d.
 
 la coopération internationale en matière de recherche compte tenu des objectifs et des mesures de la Confédération.
@@ -400,12 +394,19 @@ la coopération internationale en matière de recherche compte tenu des objectif
 aux établissements de recherche du domaine des hautes écoles et à des établissements de recherche à but non lucratif situés en dehors du domaine des hautes écoles
 afin de compenser les coûts de recherche indirects (overhead) qu’ils encourent. Le
 Conseil fédéral règle les principes de calcul.
+5
+
+420.1
+
+Encouragement de la recherche et de l’innovation
+
 5 Le FNS participe aux procédures qui précèdent les décisions relatives aux pro-
 
 grammes nationaux de recherche, aux pôles de recherche nationaux et autres programmes de recherche qui lui sont confiés.
 6 Il peut utiliser une part de la contribution fédérale à la constitution de réserves afin
 
-d’assurer la continuité de son encouragement de la recherche. Dans le compte annuel, le total des réserves ne doit pas dépasser 10 % de la contribution fédérale
+d’assurer la continuité de son encouragement de la recherche. Dans le compte
+annuel, le total des réserves ne doit pas dépasser 10 % de la contribution fédérale
 versée pour l’année concernée.
 7 Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI)
 
@@ -439,7 +440,8 @@ les chances et les risques liés aux innovations et aux technologies.
 3 Les
 
 académies coordonnent leurs activités d’encouragement dans le cadre de
-l’association et assurent notamment la coopération avec les établissements de recherche du domaine des hautes écoles.
+l’association et assurent notamment la coopération avec les établissements de
+recherche du domaine des hautes écoles.
 
 4 Elles encouragent la coopération de scientifiques et d’experts dans des sociétés
 
@@ -450,12 +452,6 @@ cette coopération dans la réalisation de leurs tâches.
 geant ou en gérant des structures appropriées, notamment des plateformes nationales
 de coordination et des secrétariats scientifiques de programmes coordonnés sur le
 plan international et auxquels la Suisse participe.
-6
-
-Encouragement de la recherche et de l’innovation. LF
-
-420.1
-
 6 Elles peuvent soutenir des bases de données, des systèmes de documentation, des
 
 revues scientifiques, des éditions ou des structures analogues qui constituent des
@@ -463,12 +459,20 @@ infrastructures de recherche utiles au développement de domaines scientifiques 
 Suisse et qui ne relèvent pas de la compétence du FNS ou des établissements de
 recherche du domaine des hautes écoles en matière d’encouragement ni ne sont
 soutenus directement par la Confédération.
+
+6
+
+Encouragement de la recherche et de l’innovation. LF
+
+420.1
+
 7 Le SEFRI conclut périodiquement une convention de prestations avec l’association
 
 Académies suisses des sciences, fondée sur les arrêtés financiers de l’Assemblée
 fédérale. Il peut y charger l’association et des académies de la réalisation
 d’évaluations, de la conduite de projets scientifiques, de l’exploitation de structures
-au sens de l’al. 6 et d’autres tâches spéciales dans le cadre des tâches qui leur incombent en vertu des al. 1 à 4.
+au sens de l’al. 6 et d’autres tâches spéciales dans le cadre des tâches qui leur
+incombent en vertu des al. 1 à 4.
 Art. 12
 
 Intégrité scientifique et bonnes pratiques scientifiques; sanctions
@@ -508,8 +512,8 @@ l’exclusion temporaire de la procédure de soumission des requêtes.
 et les sanctions à la connaissance de l’institution qui emploie la personne concernée.
 5 Les infractions au sens des art. 37 ou 38 de la loi du 5 octobre 1990 sur les subven-
 
-tions11 commises dans le domaine de l’encouragement de la recherche sont poursuivies par le SEFRI selon les dispositions de la loi fédérale du 22 mars 1974 sur le
-droit pénal administratif12.
+tions7 commises dans le domaine de l’encouragement de la recherche sont poursuivies par le SEFRI selon les dispositions de la loi fédérale du 22 mars 1974 sur le
+droit pénal administratif8.
 Art. 13
 
 Procédure et voies de recours
@@ -517,11 +521,18 @@ Procédure et voies de recours
 1 Les institutions chargées d’encourager la recherche fixent chacune leur procédure
 
 régissant les décisions relatives aux contributions. Cette procédure doit répondre aux
-11
-12
+exigences des art. 10 et 26 à 38 de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)9.
+2 En cas de procédure d’encouragement transfrontière, l’art. 11b PA s’applique à la
+
+notification de décisions à des requérants à l’étranger.
+
+7
+8
+9
 
 RS 616.1
 RS 313.0
+RS 172.021
 
 7
 
@@ -529,10 +540,6 @@ RS 313.0
 
 Encouragement de la recherche et de l’innovation
 
-exigences des art. 10 et 26 à 38 de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)13.
-2 En cas de procédure d’encouragement transfrontière, l’art. 11b PA s’applique à la
-
-notification de décisions à des requérants à l’étranger.
 3 Le requérant peut former un recours:
 
 a.
@@ -575,11 +582,6 @@ butions au DEFR. Les règles de compétence fixées par les lois spéciales sont
 3 Les établissements de recherche visés à l’al. 1 peuvent être des établissements
 
 juridiquement autonomes des catégories suivantes:
-
-13
-
-8
-
 a.
 
 infrastructures de recherche à but non lucratif établies en dehors des hautes
@@ -591,13 +593,7 @@ b.
 institutions de recherche à but non lucratif établies en dehors des hautes
 écoles ou associées à des hautes écoles;
 
-RS 172.021
-
-Encouragement de la recherche et de l’innovation. LF
-
 c.
-
-420.1
 
 centres de compétences technologiques collaborant avec des hautes écoles et
 des entreprises sur une base non lucrative.
@@ -605,10 +601,18 @@ des entreprises sur une base non lucrative.
 4 Pour bénéficier de contributions, les établissements de recherche doivent remplir
 
 les conditions suivantes:
+
+8
+
+Encouragement de la recherche et de l’innovation. LF
+
+420.1
+
 a.
 
 accomplir des tâches d’importance nationale qu’il n’est pas judicieux de
-faire réaliser par des hautes écoles ou d’autres institutions existantes du domaine des hautes écoles;
+faire réaliser par des hautes écoles ou d’autres institutions existantes du
+domaine des hautes écoles;
 
 b.
 
@@ -666,29 +670,27 @@ b.
 allocation de contributions à des établissements de recherche du domaine
 des hautes écoles pour la réalisation de programmes de recherche;
 
+c.
+
+réalisation de ses propres programmes de recherche, notamment en collaboration avec des établissements de recherche du domaine des hautes écoles,
+des institutions chargées d’encourager la recherche, la CTI et d’autres organismes d’encouragement;
+
+d.
+
+octroi de mandats de recherche (recherche contractuelle).
 9
 
 420.1
 
 Encouragement de la recherche et de l’innovation
 
-c.
-
-réalisation de ses propres programmes de recherche, notamment en collaboration avec des établissements de recherche du domaine des hautes écoles,
-des institutions chargées d’encourager la recherche, Innosuisse et d’autres
-organismes d’encouragement;
-
-d.
-
-octroi de mandats de recherche (recherche contractuelle).
-
 3 Les institutions de la recherche de l’administration qui, sans être des établissements
 
 fédéraux de recherche, doivent mener, en complément des mesures visées à l’al. 2,
 leurs propres projets de recherche pour exécuter leurs tâches de manière judicieuse
-peuvent également participer à des concours auprès d’Innosuisse ou auprès d’autres
-organismes d’encouragement nationaux ou internationaux dans le but d’obtenir des
-fonds ou participer par voie de concours à des programmes de tels organismes.14
+peuvent également participer à des concours auprès d’organismes d’encouragement
+nationaux et internationaux dans le but d’obtenir des fonds ou participer par voie de
+concours à des programmes de tels organismes.
 4 La recherche de l’administration est soumise aux principes définis à l’art. 6, al. 1,
 
 let. a et c, 3 et 4.
@@ -723,22 +725,6 @@ compétent. Les règles de compétence fixées par les lois spéciales sont rés
 
 Conseil des EPF sont préalablement consultés lorsque les mesures visées aux al. 1 et
 2 touchent des tâches qui leur incombent.
-6 Les établissements fédéraux de recherche peuvent participer à des concours auprès
-d’Innosuisse ou auprès d’autres organismes d’encouragement nationaux ou interna-
-
-14
-
-10
-
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 17 juin 2016 sur Innosuisse, en
-vigueur depuis le 1er janv. 2017 (RO 2016 4259; FF 2015 8661).
-
-Encouragement de la recherche et de l’innovation. LF
-
-420.1
-
-tionaux dans le but d’obtenir des fonds ou participer par voie de concours à des
-programmes de tels organismes.15
 
 Section 4
 
@@ -751,6 +737,8 @@ Tâches de la Confédération
 1 La Confédération peut encourager des projets d’innovation.
 2 Elle peut également soutenir:
 
+10
+
 a.
 
 les mesures visant à promouvoir l’entrepreneuriat fondé sur la science;
@@ -760,12 +748,15 @@ b.
 les mesures en faveur de la création et du développement d’entreprises dont
 les activités sont fondées sur la science;
 
+Encouragement de la recherche et de l’innovation. LF
+
 c.
 
-la mise en valeur du savoir et le transfert de savoir et de technologie entre les
-hautes écoles, les entreprises et la société;
+420.1
 
-d.16 la relève dans le domaine de l’innovation.
+la mise en valeur du savoir et le transfert de savoir et de technologie entre les
+hautes écoles, les entreprises et la société.
+
 3 La Confédération élabore les bases de l’encouragement de l’innovation.
 4 Elle assure l’évaluation de ses activités en matière d’encouragement.
 
@@ -773,24 +764,13 @@ Art. 19
 
 Encouragement de projets d’innovation
 
-1 En
+1 La Confédération encourage des projets d’innovation en allouant des contributions
 
-tant qu’organisme fédéral d’encouragement de l’innovation fondée sur la
-science au sens de la loi du 17 juin 2016 sur Innosuisse17, Innosuisse encourage des
-projets d’innovation en allouant des contributions à des établissements de recherche
-du domaine des hautes écoles et à des établissements de recherche sans but lucratif
-situés en dehors du domaine des hautes écoles.18
-
+à des établissements de recherche du domaine des hautes écoles et à des établissements de recherche sans but lucratif situés en dehors du domaine des hautes écoles.
 2 Les
 
 contributions sont uniquement accordées si les conditions suivantes sont
 remplies:
-
-15
-16
-17
-18
-
 a.
 
 le projet est mené conjointement avec un ou plusieurs partenaires privés ou
@@ -806,20 +786,6 @@ c.
 le projet ne peut vraisemblablement pas être réalisé sans l’encouragement de
 la Confédération;
 
-Introduit par le ch. 2 de l’annexe à la LF du 17 juin 2016 sur Innosuisse, en vigueur
-depuis le 1er janv. 2017 (RO 2016 4259; FF 2015 8661).
-Introduite par le ch. 2 de l’annexe à la LF du 17 juin 2016 sur Innosuisse, en vigueur
-depuis le 1er janv. 2017 (RO 2016 4259; FF 2015 8661).
-RS 420.2
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 17 juin 2016 sur Innosuisse, en
-vigueur depuis le 1er janv. 2017 (RO 2016 4259; FF 2015 8661).
-
-11
-
-420.1
-
-Encouragement de la recherche et de l’innovation
-
 d.
 
 les partenaires chargés de la mise en valeur participent pour moitié au financement du projet; le Conseil fédéral peut prévoir des exceptions à cette règle
@@ -832,67 +798,52 @@ e.
 
 le projet contribue à la formation axée sur la pratique de la relève scientifique.
 
-3 Innosuisse peut encourager des études de faisabilité ainsi que la réalisation de
+3 La Confédération peut encourager des études de faisabilité ainsi que la réalisation
 
-prototypes et de dispositifs pilotes sans qu’il y ait de partenaire chargé de la mise en
-valeur s’ils sont réalisés par des établissements de recherche du domaine des hautes
-écoles ou des établissements de recherche sans but lucratif situés en dehors du
-domaine des hautes écoles et que leur potentiel d’innovation est important.19
-4 Innosuisse peut en outre prévoir des instruments permettant de participer aux coûts
+de prototypes et de dispositifs pilotes sans qu’il y ait de partenaire chargé de la mise
+en valeur s’ils sont réalisés par des établissements de recherche du domaine des
+hautes écoles ou des établissements de recherche sans but lucratif situés en dehors
+du domaine des hautes écoles et que leur potentiel d’innovation est important.
+4 La Confédération peut en outre prévoir des instruments permettant de participer
 
-d’études destinées à évaluer si les projets des entreprises peuvent être mis en œuvre
-de manière efficace.20
+aux coûts d’études destinées à évaluer si les projets des entreprises peuvent être mis
+en œuvre de manière efficace.
 5 Elle encourage tout particulièrement les projets visés aux al. 1 et 3 qui contribuent
 
-à l’utilisation durable des ressources.21
+à l’utilisation durable des ressources.
 6 Les projets encouragés doivent respecter les principes de l’intégrité scientifique et
 
 des bonnes pratiques scientifiques. Les sanctions et l’obligation d’informer au sens
 de l’art. 12, al. 2 à 4, s’appliquent aux infractions.
+
+11
+
+420.1
+
+Encouragement de la recherche et de l’innovation
+
 Art. 20
 
 Autres mesures de soutien
 
-1 Innosuisse
+1 La Confédération peut soutenir l’entrepreneuriat basé sur la science en prenant les
 
-peut soutenir l’entrepreneuriat fondé sur la science en prenant les
-mesures suivantes:22
-a.23 sensibilisation et formation des personnes qui souhaitent créer une entreprise
-ou qui viennent d’en créer une ou qui veulent en reprendre une;
+mesures suivantes:
+a.
+
+sensibilisation et formation des personnes qui souhaitent créer une entreprise
+ou qui viennent d’en créer une;
+
 b.
 
 mise en place d’offres d’information et de conseil.
 
-2 Elle peut soutenir la création et le développement d’entreprises dont les activités
+2 La Confédération peut soutenir la création et le développement d’entreprises dont
 
-sont fondées sur la science en prenant les mesures suivantes:24
+les activités sont basées sur la science en prenant les mesures suivantes:
 a.
 
-19
-20
-21
-22
-23
-24
-
-12
-
 encadrement, conseil et suivi des jeunes entrepreneurs;
-
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 17 juin 2016 sur Innosuisse, en
-vigueur depuis le 1er janv. 2017 (RO 2016 4259; FF 2015 8661).
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 17 juin 2016 sur Innosuisse, en
-vigueur depuis le 1er janv. 2017 (RO 2016 4259; FF 2015 8661).
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 17 juin 2016 sur Innosuisse, en
-vigueur depuis le 1er janv. 2017 (RO 2016 4259; FF 2015 8661).
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 17 juin 2016 sur Innosuisse, en
-vigueur depuis le 1er janv. 2017 (RO 2016 4259; FF 2015 8661).
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 17 juin 2016 sur Innosuisse, en
-vigueur depuis le 1er janv. 2017 (RO 2016 4259; FF 2015 8661).
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 17 juin 2016 sur Innosuisse, en
-vigueur depuis le 1er janv. 2017 (RO 2016 4259; FF 2015 8661).
-
-Encouragement de la recherche et de l’innovation. LF
 
 b.
 
@@ -902,72 +853,110 @@ c.
 
 mise en place d’offres d’information et de conseil.
 
+3 La Confédération peut soutenir la mise en valeur du savoir et le transfert de savoir
+
+et de technologie, notamment en encourageant l’échange d’informations entre les
+hautes écoles et les entreprises.
+Art. 21
+
+Institution et organisation de la Commission pour la technologie
+et l’innovation
+
+1 Dans le but d’encourager l’innovation, la Confédération institue une commission
+
+décisionnelle intitulée «Commission pour la technologie et l’innovation (CTI)».
+2 La CTI se compose de représentants des milieux scientifiques et économiques et,
+
+dans des cas justifiés, de représentants d’institutions publiques.
+3 Elle s’organise en domaines dotés de compétences décisionnelles.
+4 Le Conseil fédéral nomme le président de la CTI et les présidents des domaines
+
+d’encouragement, qui forment la présidence.
+5 Le Conseil fédéral nomme les autres membres sur proposition de la présidence.
+6 La CTI prend ses décisions sans instructions.
+7 Elle est rattachée au DEFR.
+
+Art. 22
+
+Secrétariat de la CTI
+
+1 La CTI dispose d’un secrétariat.
+2 Le secrétariat prépare les dossiers de la CTI et exécute ses décisions. Il traite
+
+directement avec les parties concernées, les tiers et les autorités.
+3 Le Conseil fédéral désigne le directeur du secrétariat. La présidence de la CTI
+
+désigne les cadres. Le directeur désigne le reste du personnel.
+4 Les rapports de service sont régis par la législation applicable au personnel de la
+
+Confédération.
+5 La surveillance du secrétariat incombe au président de la CTI.
+
+12
+
+Encouragement de la recherche et de l’innovation. LF
+
+Art. 23
+
 420.1
 
-3 Elle peut soutenir la mise en valeur du savoir et le transfert de savoir et de techno-
+Règlement interne et règlement des contributions de la CTI
 
-logie, notamment en encourageant l’échange d’informations entre les hautes écoles
-et les entreprises.25
-Art. 2126
-
-Contributions pour l’encadrement, le conseil, le suivi et le conseil
-en innovation
-
-1 En ce qui concerne l’encadrement, le conseil et le suivi au sens de l’art. 20, al. 2,
-
-let. a, ainsi que l’encouragement de l’échange d’informations entre les hautes écoles
-et les entreprises sous la forme du conseil en innovation au sens de l’art. 20, al. 3,
-seules sont indemnisées les prestations de fournisseurs de prestation qui se sont
-qualifiés dans une procédure de sélection d’Innosuisse.
-2 Innosuisse tient un registre public des fournisseurs de prestation qualifiés.
-3 Les contributions sont versées:
+1 La CTI se dote des règlements suivants:
 
 a.
 
-aux jeunes entrepreneurs ou à leurs jeunes entreprises, pour financer
-l’encadrement, le conseil et le suivi (art. 20, al. 2, let. a);
+un règlement interne précisant son organisation, y compris celle du secrétariat;
 
 b.
 
-aux entreprises, pour financer le conseil en innovation (art. 20, al. 3).
+un règlement des contributions qui définit ses instruments d’encouragement
+et les principes de calcul des contributions, règle les modalités de versement
+de ces dernières et fixe les sanctions ainsi que le droit et l’obligation d’informer au sens de l’art. 12, al. 2 à 4.
 
-4 Les prestations soutenues par Innosuisse ainsi que le montant maximal disponible à
+2 Le règlement interne et le règlement des contributions sont soumis à l’approbation
 
-cet effet sont déterminés dans un contrat passé avec les bénéficiaires des contributions visés à l’al. 3. Dans les cas simples, la contribution est accordée par voie de
-décision.
-Art. 2227
+du Conseil fédéral.
+Art. 24
 
-Encouragement de la relève
+Tâches de la CTI
 
-1 Innosuisse
+1 La CTI est l’organe de la Confédération chargé d’encourager l’innovation basée
 
-peut encourager la relève hautement qualifiée dans le domaine de
-l’innovation sous la forme de bourses ou de prêts sans intérêt.
+sur la science dans toutes les disciplines représentées dans les établissements de
+recherche du domaine des hautes écoles.
+2 La CTI prend, dans le cadre des objectifs fixés par l’Assemblée fédérale et par le
 
-2 Les contributions visées à l’al. 1 sont allouées dans le cadre d’un programme
-d’encouragement personnalisé défini par Innosuisse. Ce programme prévoit un
-séjour:
-
-25
-26
-27
-
+Conseil fédéral et dans le cadre des crédits ouverts par l’Assemblée fédérale, des
+décisions concernant:
 a.
 
-dans une entreprise dont les activités sont fondées sur la science dans le but
-d’acquérir des compétences pratiques, ou
+l’encouragement de projets d’innovation;
 
 b.
 
-dans un établissement de recherche au sens des art. 4, let. c, ou 5 dans le but
-d’approfondir les compétences en recherche appliquée.
+les autres mesures de soutien prévues à l’art. 18, al. 2.
 
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 17 juin 2016 sur Innosuisse, en
-vigueur depuis le 1er janv. 2017 (RO 2016 4259; FF 2015 8661).
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 17 juin 2016 sur Innosuisse, en
-vigueur depuis le 1er janv. 2017 (RO 2016 4259; FF 2015 8661).
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 17 juin 2016 sur Innosuisse, en
-vigueur depuis le 1er janv. 2017 (RO 2016 4259; FF 2015 8661).
+3 La CTI alloue, dans le cadre de ses activités d’encouragement, aux établissements
+
+de recherche du domaine des hautes écoles et aux établissements de recherche sans
+but lucratif situés en dehors du domaine des hautes écoles des contributions pour
+compenser les coûts de recherche indirects (overhead) encourus. Le Conseil fédéral
+règle les principes de calcul.
+4 La CTI prend des mesures et des décisions dans le cadre de l’encouragement
+
+international de l’innovation au sens de l’art. 28, al. 2, let. c, dans la mesure où les
+accords internationaux ne prévoient pas d’autres compétences.
+5 La CTI peut coopérer avec des organisations d’encouragement étrangères pour
+
+soutenir des partenaires de recherche suisses dans des projets d’innovation transfrontières.
+6 Elle
+
+encourage, dans son domaine de compétence, l’information sur les programmes nationaux et internationaux ainsi que le dépôt de requêtes.
+
+7 La CTI remet un rapport d’activité annuel au Conseil fédéral. Elle peut y émettre
+
+des recommandations adressées aux unités administratives qui déploient des activités dans le domaine de l’encouragement de l’innovation.
 
 13
 
@@ -975,70 +964,28 @@ vigueur depuis le 1er janv. 2017 (RO 2016 4259; FF 2015 8661).
 
 Encouragement de la recherche et de l’innovation
 
-3 Les contributions visées à l’al. 1 sont allouées uniquement si le programme visé à
-l’al. 2 ne peut pas être réalisé dans le cadre d’un projet d’innovation au sens de
-l’art. 19 ou comme mesure au sens de l’art. 20.
-4 La durée maximale du séjour visé à l’al. 2 est de 3 ans.
-5 Le montant des bourses, la participation financière des entreprises ainsi que les
-
-modalités de remboursement des prêts sans intérêt sont fixés dans l’ordonnance sur
-les contributions d’Innosuisse.
-Art. 2328
-
-Compensation des coûts de recherche indirects
-
-1 Dans le cadre de ses activités d’encouragement, Innosuisse alloue des contributions
-
-aux établissements de recherche du domaine des hautes écoles et aux établissements
-de recherche à but non lucratif situés en-dehors du domaine des hautes écoles afin de
-compenser les coûts de recherche indirects (overhead).
-2 Le Conseil fédéral arrête les principes du calcul des contributions.
-
-Art. 2429
-
-Applicabilité de la loi sur les subventions
-
-La loi du 5 octobre 1990 sur les subventions30 est applicable à l’encouragement de
-l’innovation par Innosuisse.
 Art. 25
 
 Poursuite pénale
 
-Les infractions au sens de l’art. 37 ou 38 de la loi du 5 octobre 1990 sur les subventions31 commises dans le domaine de l’encouragement de l’innovation sont sanctionnées par le DEFR conformément aux dispositions de la loi fédérale du 22 mars
-1974 sur le droit pénal administratif32.
+Les infractions au sens de l’art. 37 ou 38 de la loi du 5 octobre 1990 sur les subventions10 commises dans le domaine de l’encouragement de l’innovation sont sanctionnées par le DEFR conformément aux dispositions de la loi fédérale du 22 mars
+1974 sur le droit pénal administratif11.
 
 Section 5
 Compétence du Conseil fédéral d’édicter des conditions
 d’encouragement supplémentaires
 Art. 26
 
-Respect de l’intégrité scientifique et des bonnes pratiques
-scientifiques
+Respect de l’intégrité scientifique et des bonnes
+pratiques scientifiques
 
 1 Le Conseil fédéral peut lier l’octroi d’une aide financière aux établissements de
 
 recherche du domaine des hautes écoles aux conditions suivantes:
 a.
-28
-29
-30
-31
-32
 
-14
-
-ils prennent des mesures pour assurer la qualité de la recherche soutenue financièrement par la Confédération;
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 17 juin 2016 sur Innosuisse, en
-vigueur depuis le 1er janv. 2017 (RO 2016 4259; FF 2015 8661).
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 17 juin 2016 sur Innosuisse, en
-vigueur depuis le 1er janv. 2017 (RO 2016 4259; FF 2015 8661).
-RS 616.1
-RS 616.1
-RS 313.0
-
-Encouragement de la recherche et de l’innovation. LF
-
-420.1
+ils prennent des mesures pour assurer la qualité de la recherche soutenue
+financièrement par la Confédération;
 
 b.
 
@@ -1079,6 +1026,18 @@ et du transfert de savoir et de technologie entre les hautes écoles et les entr
 
 sement de recherche du domaine des hautes-écoles à une ou plusieurs des conditions
 suivantes:
+10
+11
+
+14
+
+RS 616.1
+RS 313.0
+
+Encouragement de la recherche et de l’innovation. LF
+
+420.1
+
 a.
 
 la propriété intellectuelle ou la possession des droits sur les résultats de la
@@ -1088,12 +1047,14 @@ emploie le bénéficiaire;
 b.
 
 l’établissement prend les mesures propres à encourager la mise en valeur des
-résultats de la recherche, notamment leur exploitation commerciale, et à garantir aux inventeurs une part équitable des revenus générés;
+résultats de la recherche, notamment leur exploitation commerciale, et à
+garantir aux inventeurs une part équitable des revenus générés;
 
 c.
 
-le partenaire chargé de la recherche et le partenaire chargé de la mise en valeur présentent une réglementation concernant la propriété intellectuelle et la
-titularité des droits.
+le partenaire chargé de la recherche et le partenaire chargé de la mise en
+valeur présentent une réglementation concernant la propriété intellectuelle et
+la titularité des droits.
 
 3 Si un établissement ne prend pas les mesures prévues à l’al. 2, let. b, les inventeurs
 
@@ -1109,12 +1070,6 @@ Objectifs, tâches et compétences
 1 La Confédération encourage la coopération internationale de la Suisse en matière
 
 de recherche et d’innovation, aussi bien dans l’intérêt du développement de la Suisse
-15
-
-420.1
-
-Encouragement de la recherche et de l’innovation
-
 en tant que pôle de recherche et d’innovation et du développement des hautes écoles
 suisses, que dans l’intérêt de l’économie, de la société et de l’environnement.
 2 Elle peut, dans le cadre des objectifs supérieurs de la politique internationale de la
@@ -1136,7 +1091,8 @@ mise en œuvre et l’évaluation d’activités d’encouragement au sein d’o
 
 d.
 
-les autres formes de coopération bilatérale et multilatérale en matière de recherche et d’innovation.
+les autres formes de coopération bilatérale et multilatérale en matière de
+recherche et d’innovation.
 
 Art. 29
 
@@ -1151,6 +1107,11 @@ contributions à des programmes et des projets de recherche et de technologie
 qui permettent ou facilitent la participation de la Suisse à des expériences et
 des projets d’organisations et de programmes internationaux ou l’utilisation
 par la Suisse d’installations de recherche internationales;
+15
+
+420.1
+
+Encouragement de la recherche et de l’innovation
 
 b.
 
@@ -1165,31 +1126,17 @@ contributions à des établissements de recherche du domaine des hautes
 de la recherche, en dehors de programmes et d’organisations internationaux;
 le Conseil fédéral peut exiger en contrepartie que les bénéficiaires fournissent des prestations appropriées qui répondent aux intérêts de la politique internationale de la Suisse en matière de recherche et d’innovation;
 
-d.33 contributions à des entreprises suisses pour l’élaboration de propositions de
+d.12 contributions à des entreprises suisses pour l’élaboration de propositions de
 projets en vue de la participation aux programmes-cadres de recherche de
 l’Union européenne;
-e.34 contributions à des entreprises suisses pour encourager leur participation aux
+e.13 contributions à des entreprises suisses pour encourager leur participation aux
 programmes-cadres de recherche de l’Union européenne et à des initiatives
-33
-34
-
-16
-
-Introduite par le ch. I de la LF du 27 sept. 2013, en vigueur depuis le 1er mars 2014
-(RO 2014 463; FF 2013 1759).
-Introduite par le ch. I de la LF du 27 sept. 2013, en vigueur depuis le 1er mars 2014
-(RO 2014 463; FF 2013 1759).
-
-Encouragement de la recherche et de l’innovation. LF
-
-420.1
-
 et programmes cofinancés par ces programmes-cadres, dans la mesure où la
 participation suppose que les entreprises reçoivent des contributions de
 l’Etat;
-f.35 soutien à la diffusion d’informations relatives aux activités et aux programmes de coopération scientifique internationale en matière de recherche
+f.14 soutien à la diffusion d’informations relatives aux activités et aux programmes de coopération scientifique internationale en matière de recherche
 et d’innovation dans les milieux intéressés en Suisse;
-g.36 conseil et soutien aux milieux intéressés en Suisse pour l’élaboration et le
+g.15 conseil et soutien aux milieux intéressés en Suisse pour l’élaboration et le
 dépôt des requêtes dans le cadre de programmes et de projets internationaux
 en matière de recherche et d’innovation.
 2 Le Conseil fédéral règle le calcul des contributions et la procédure.
@@ -1200,6 +1147,14 @@ Mandats au FNS
 
 Le Conseil fédéral peut charger le FNS d’accomplir, dans le cadre de ses tâches et
 de ses compétences techniques, notamment les tâches suivantes:
+
+12
+13
+14
+15
+
+16
+
 a.
 
 représentation des intérêts suisses dans des organes internationaux chargés
@@ -1214,6 +1169,16 @@ c.
 
 mise en œuvre de mesures nationales d’encouragement destinées à soutenir
 des mesures d’encouragement de la Confédération sur le plan international;
+Introduite par le ch. I de la LF du 27 sept. 2013, en vigueur depuis le 1er mars 2014
+(RO 2014 463; FF 2013 1759).
+Introduite par le ch. I de la LF du 27 sept. 2013, en vigueur depuis le 1er mars 2014
+(RO 2014 463; FF 2013 1759).
+Anciennement let. d.
+Anciennement let. e.
+
+Encouragement de la recherche et de l’innovation. LF
+
+420.1
 
 d.
 
@@ -1227,9 +1192,6 @@ Conclusion d’accords internationaux par le Conseil fédéral
 
 tion internationale dans le domaine de la recherche et de l’innovation.
 2 Dans le cadre de ces accords, il peut également régler:
-
-35
-36
 
 a.
 
@@ -1257,17 +1219,9 @@ f.
 
 les activités de contrôle exercées par des représentants d’Etats tiers et par
 des organisations internationales auprès d’établissements de recherche du
-Anciennement let. d.
-Anciennement let. e.
-
-17
-
-420.1
-
-Encouragement de la recherche et de l’innovation
-
 domaine des hautes écoles et d’autres institutions de recherche privées ou
 publiques concernées en Suisse.
+
 3 Les organes de recherche concernés, la Conférence suisse des hautes écoles ou le
 
 Conseil des EPF sont préalablement consultés lorsqu’un accord au sens de l’al. 1
@@ -1311,6 +1265,12 @@ Suisse sur le plan des institutions et des régions.
 2 L’Assemblée fédérale autorise par voie d’arrêté fédéral simple le soutien de la
 
 Confédération en faveur d’un parc suisse d’innovation.
+17
+
+420.1
+
+Encouragement de la recherche et de l’innovation
+
 Art. 33
 
 Mesures de soutien et conditions afférentes
@@ -1346,12 +1306,6 @@ instruments de financement appropriés.
 
 2 Le soutien peut être accordé aux conditions suivantes:
 
-18
-
-Encouragement de la recherche et de l’innovation. LF
-
-420.1
-
 a.
 
 à l’adoption de l’arrêté fédéral visé à l’art. 32, al. 2, l’affectation des biensfonds est entièrement compatible avec les exigences en matière de gestion
@@ -1360,7 +1314,8 @@ territoriale et de planification des zones relatives à l’affectation des bien
 b.
 
 la mise en place du parc d’innovation est confiée à une institution de droit
-privé ou public portée par un large partenariat national et comprenant la participation de plusieurs cantons et d’entreprises privées; sa création prend effet au plus tard à l’adoption de l’arrêté fédéral;
+privé ou public portée par un large partenariat national et comprenant la participation de plusieurs cantons et d’entreprises privées; sa création prend
+effet au plus tard à l’adoption de l’arrêté fédéral;
 
 c.
 
@@ -1371,7 +1326,8 @@ du parc d’innovation,
 2. le respect des dispositions légales s’appliquant aux investisseurs publics
 et privés en matière de droit des constructions et des soumissions,
 3. une structure d’organisation et de direction claire adaptée à son statut
-juridique, qui satisfasse aux principes auxquels sont soumis les établissements publics en matière de présentation des comptes, de contrôle financier et de présentation de rapports à l’intention des entités responsables,
+juridique, qui satisfasse aux principes auxquels sont soumis les établissements publics en matière de présentation des comptes, de contrôle
+financier et de présentation de rapports à l’intention des entités responsables,
 4. une réglementation prévoyant la participation du Conseil des EPF,
 d’institutions du domaines des EPF et d’autres hautes écoles intéressées
 aux décisions portant sur des objets qui concernent leurs tâches et leurs
@@ -1380,7 +1336,15 @@ intérêts.
 3 Le parc suisse d’innovation est érigé sur plusieurs sites. Les institutions respon-
 
 sables des différents sites peuvent prévoir différents partenariats au sens de l’al. 2,
-let. b. Les conditions visées à l’al. 2, let. c, s’appliquent à chacune de ces institutions. Par ailleurs, les institutions responsables des différents sites doivent garantir
+let. b. Les conditions visées à l’al. 2, let. c, s’appliquent à chacune de ces institu-
+
+18
+
+Encouragement de la recherche et de l’innovation. LF
+
+420.1
+
+tions. Par ailleurs, les institutions responsables des différents sites doivent garantir
 une mise en réseau suffisante des sites.
 Art. 34
 
@@ -1405,12 +1369,6 @@ c.
 les modalités de la restitution du soutien à la Confédération au cas où le but
 n’est pas atteint.
 
-19
-
-420.1
-
-Encouragement de la recherche et de l’innovation
-
 Section 8
 
 Financement
@@ -1428,7 +1386,8 @@ recherche et de l’innovation (message FRI);
 
 b.
 
-au besoin, d’autres messages spécifiques relatifs à l’encouragement de la recherche et de l’innovation.
+au besoin, d’autres messages spécifiques relatifs à l’encouragement de la
+recherche et de l’innovation.
 
 2 Dans ses messages, le Conseil fédéral propose à l’Assemblée fédérale d’adopter les
 
@@ -1446,14 +1405,25 @@ d’encourager la recherche;
 
 b.
 
-le plafond de dépenses des contributions destinées aux établissements de recherche d’importance nationale;
+le plafond de dépenses des contributions destinées aux établissements de
+recherche d’importance nationale;
 
-c.37 le plafond de dépenses pour l’encouragement de l’innovation par Innosuisse;
+c.
+
+le crédit d’engagement destiné à la CTI pour l’encouragement de l’innovation;
+
 d.
+
+les crédits d’engagements des contributions destinées à la coopération internationale en matière de recherche et d’innovation.
+
+19
+
+420.1
+
+Encouragement de la recherche et de l’innovation
 
 Art. 37
 
-les crédits d’engagements des contributions destinées à la coopération internationale en matière de recherche et d’innovation.
 Libération et versement des contributions
 
 1 Les contributions allouées aux institutions chargées d’encourager la recherche sont
@@ -1466,16 +1436,10 @@ institutions et approuvés par les services fédéraux compétents (art. 48).
 concernées.
 3 Les contributions fédérales libérées sont versées conformément à l’art. 23 de la loi
 
-du 5 octobre 1990 sur les subventions38.
+du 5 octobre 1990 sur les subventions16.
 4 Les contributions fédérales allouées dans le cadre de la coopération internationale
 
 sont libérées et versées conformément aux actes suivants:
-
-37
-38
-
-20
-
 a.
 
 les accords internationaux concernés;
@@ -1484,12 +1448,6 @@ b.
 
 les décisions et conventions de prestations concernées.
 
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 17 juin 2016 sur Innosuisse, en
-vigueur depuis le 1er janv. 2017 (RO 2016 4259; FF 2015 8661).
-RS 616.1
-
-Encouragement de la recherche et de l’innovation. LF
-
 Section 9
 
 Restitution et remboursement
@@ -1497,8 +1455,6 @@ Restitution et remboursement
 Art. 38
 
 Restitution en cas de manquement aux obligations
-
-420.1
 
 1 Les
 
@@ -1534,8 +1490,18 @@ une participation équitable au bénéfice.
 
 sés et les participations aux bénéfices aux tâches que la Confédération leur a confiées. Elles rendent compte de cette affectation dans leurs rapports annuels.
 
+16
+
+20
+
+RS 616.1
+
+Encouragement de la recherche et de l’innovation. LF
+
 Chapitre 3
 Section 1
+
+420.1
 
 Coordination et planification
 Coordination autonome
@@ -1547,22 +1513,13 @@ responsabilité ou avec son appui.
 2 Les organes de recherche coordonnent leurs activités en échangeant des informa-
 
 tions à un stade précoce.
-3 Les institutions chargées d’encourager la recherche, Innosuisse et l’administration
+3 Les institutions chargées d’encourager la recherche, la CTI et l’administration
 
 fédérale, dans la mesure où elle assume des tâches d’encouragement de la recherche
 ou de l’innovation, coordonnent leurs activités en concertant leurs mesures d’encouragement et en coopérant dans le cadre de leurs activités d’encouragement. Elles
 tiennent compte dans leurs efforts de coordination des exigences de l’enseignement,
 de la recherche exécutée sans l’aide de la Confédération, de la recherche exécutée à
-l’étranger et de la coordination au sens de la LEHE39.
-39
-
-RS 414.20
-
-21
-
-420.1
-
-Encouragement de la recherche et de l’innovation
+l’étranger et de la coordination au sens de la LEHE17.
 
 Section 2
 
@@ -1596,7 +1553,17 @@ rence entre les mesures d’encouragement de la recherche et de l’innovation d
 suivantes:
 a.
 
+17
+
 la planification du développement dans le domaine des EPF;
+
+RS 414.20
+
+21
+
+420.1
+
+Encouragement de la recherche et de l’innovation
 
 b.
 
@@ -1605,8 +1572,8 @@ répartition des tâches dans des domaines particulièrement onéreux.
 
 5 Le Conseil fédéral coordonne la planification et l’exécution de projets d’encou-
 
-ragement nationaux dans le domaine de la recherche et de l’innovation qui ne peuvent pas être réalisés dans le cadre des tâches ordinaires d’encouragement des institutions chargées d’encourager la recherche et de Innosuisse en raison de leur
-dimension organisationnelle et financière.
+ragement nationaux dans le domaine de la recherche et de l’innovation qui ne peuvent pas être réalisés dans le cadre des tâches ordinaires d’encouragement des institutions chargées d’encourager la recherche et de la CTI en raison de leur dimension
+organisationnelle et financière.
 6 Le Conseil fédéral veille ce faisant à ce que les organes de recherche, la Confé-
 
 rence suisse des hautes écoles et le Conseil des EPF soient associés à la planification. Les propositions à l’Assemblée fédérale concernant des mesures
@@ -1623,12 +1590,6 @@ de l’administration
 cherche de l’administration.
 2 Il définit la procédure de nomination des membres du comité.
 3 Le comité assume les tâches suivantes:
-
-22
-
-Encouragement de la recherche et de l’innovation. LF
-
-420.1
 
 a.
 
@@ -1652,6 +1613,9 @@ Eléments de planification
 
 Les éléments de la planification de la politique de la recherche et de l’innovation
 sont les suivants:
+
+22
+
 a.
 
 l’examen de l’orientation stratégique de la politique d’encouragement de la
@@ -1665,7 +1629,11 @@ c.
 
 la planification annuelle.
 
+Encouragement de la recherche et de l’innovation. LF
+
 Art. 44
+
+420.1
 
 Examen de l’orientation stratégique de la politique d’encouragement
 de la Confédération
@@ -1674,14 +1642,17 @@ de la Confédération
 
 examiner périodiquement la politique suisse d’encouragement de la recherche et de
 l’innovation ou des éléments de celle-ci.
-2 Il demande au Conseil suisse de la science40 une mise en perspective des résultats
-de l’expertise.
-3 Il peut charger au cas par cas le Conseil suisse de la science de procéder à des
-examens au sens de l’al. 1 ou d’assurer leur coordination.
+2 Il demande au Conseil suisse de la science et de l’innovation une mise en perspec-
+
+tive des résultats de l’expertise.
+3 Il peut charger au cas par cas le Conseil suisse de la science et de l’innovation de
+
+procéder à des examens au sens de l’al. 1 ou d’assurer leur coordination.
 4 Le Conseil fédéral définit l’orientation stratégique de la politique d’encouragement
+
 de la recherche et de l’innovation de la Confédération en se fondant sur les expertises visées à l’al. 1. A cette fin, il consulte préalablement la Conférence suisse des
-hautes écoles, le Conseil des EPF, le FNS, Innosuisse et, au besoin, d’autres organes
-de recherche concernés.
+hautes écoles, le Conseil des EPF, le FNS, la CTI et, au besoin, d’autres organes de
+recherche concernés.
 5 Le Conseil fédéral adapte l’orientation de la politique d’encouragement aux cir-
 
 constances.
@@ -1689,18 +1660,6 @@ constances.
 
 sur les résultats des expertises au sens de l’al. 1 et sur sa stratégie en matière de
 politique d’encouragement de la recherche et de l’innovation.
-40
-
-Nouvelle expression selon le ch. 2 de l’annexe à la LF du 17 juin 2016 sur Innosuisse, en
-vigueur depuis le 1er janv. 2017 (RO 2016 4259; FF 2015 8661). Il a été tenu compte de
-cette mod. dans tout le texte.
-
-23
-
-420.1
-
-Encouragement de la recherche et de l’innovation
-
 Art. 45
 
 Programmes pluriannuels
@@ -1717,8 +1676,8 @@ et les institutions chargées d’encourager la recherche.
 3 Les programmes pluriannuels de la recherche de l’administration prennent la forme
 
 de plans directeurs de recherche plurisectoriels. L’administration fédérale y décrit
-les points forts thématiques de sa propre recherche. A cet égard, elle tient notamment compte des pôles de recherche des hautes écoles, des programmes d’encouragement conduits par le FNS sur mandat de la Confédération et des activités de
-Innosuisse.
+les points forts thématiques de sa propre recherche. A cet égard, elle tient notamment compte des pôles de recherche des hautes écoles, des programmes d’encouragement conduits par le FNS sur mandat de la Confédération et des activités de la
+CTI.
 Art. 46
 
 Obligation d’établir des programmes pluriannuels
@@ -1731,7 +1690,13 @@ les institutions chargées d’encourager la recherche;
 
 b.
 
-Innosuisse;
+la CTI;
+
+23
+
+420.1
+
+Encouragement de la recherche et de l’innovation
 
 c.
 
@@ -1744,12 +1709,12 @@ les unités de l’administration fédérale désignées par le Conseil fédéra
 
 2 Les hautes écoles qui reçoivent des contributions en vertu du chapitre 8 de la
 
-LEHE41 fournissent les informations nécessaires sur leurs recherches dans le cadre
+LEHE18 fournissent les informations nécessaires sur leurs recherches dans le cadre
 de la procédure prévue par la LEHE.
 3 Les deux EPF et les établissements de recherche du domaine des EPF fournissent
 
 les informations nécessaires sur leurs recherches dans le cadre de la procédure
-prévue par la loi du 4 octobre 1991 sur les EPF42.
+prévue par la loi du 4 octobre 1991 sur les EPF19.
 Art. 47
 
 Procédure
@@ -1758,11 +1723,6 @@ Procédure
 
 les programmes pluriannuels.
 2 Les programmes pluriannuels sont soumis:
-
-41
-42
-
-24
 
 a.
 
@@ -1776,12 +1736,6 @@ recherche des hautes écoles;
 c.
 
 au Conseil des EPF, pour avis, lorsqu’ils concernent le domaine des EPF.
-RS 414.20
-RS 414.110
-
-Encouragement de la recherche et de l’innovation. LF
-
-420.1
 
 3 Le Conseil fédéral peut exiger un remaniement des programmes pluriannuels s’ils
 
@@ -1805,13 +1759,25 @@ compétente.
 
 ment elle envisage d’utiliser les crédits pour accomplir ses tâches de recherche.
 
+18
+19
+
+24
+
+RS 414.20
+RS 414.110
+
+Encouragement de la recherche et de l’innovation. LF
+
+420.1
+
 Chapitre 4
 Obligation d’informer et de faire rapport, assurance de la qualité
 Art. 49
 
 Obligation d’informer sur les activités d’encouragement
 
-1 Les institutions chargées d’encourager la recherche, Innosuisse et l’administration
+1 Les institutions chargées d’encourager la recherche, la CTI et l’administration
 
 fédérale informent le public de leurs activités d’encouragement sous une forme
 appropriée.
@@ -1822,30 +1788,24 @@ Art. 50
 
 Accès aux résultats de la recherche
 
-Les institutions chargées d’encourager la recherche, Innosuisse et l’administration
-fédérale veillent à ce que les résultats de la recherche soient accessibles au public
-dans le cadre prévu par la loi.
+Les institutions chargées d’encourager la recherche, la CTI et l’administration fédérale veillent à ce que les résultats de la recherche soient accessibles au public dans le
+cadre prévu par la loi.
 Art. 51
 
 Assurance de la qualité
 
-1 Les institutions chargées d’encourager la recherche et Innosuisse se dotent d’un
+1 Les institutions chargées d’encourager la recherche et la CTI se dotent d’un sys-
 
-système d’assurance de la qualité appropriée concernant les processus de décisions
-et l’exécution des programmes qu’elles soutiennent.
+tème d’assurance de la qualité appropriée concernant les processus de décisions et
+l’exécution des programmes qu’elles soutiennent.
 2 De plus, elles contrôlent périodiquement l’adéquation des instruments et la forme
 
 de l’encouragement dans le cadre des tâches et des compétences qui leur sont confiées.
 3 L’assurance de la qualité dans le domaine de la recherche de l’administration obéit
 
-aux directives édictées par le comité interdépartemental de coordination de la recherche de l’administration. Les règles fixées dans les lois spéciales sont réservées.
-
-25
-
-420.1
+aux directives édictées par le comité interdépartemental de coordination de la
+recherche de l’administration. Les règles fixées dans les lois spéciales sont réservées.
 Art. 52
-
-Encouragement de la recherche et de l’innovation
 
 Rapports
 
@@ -1861,6 +1821,12 @@ concernée.
 
 cadre du message FRI.
 
+25
+
+420.1
+
+Encouragement de la recherche et de l’innovation
+
 Chapitre 5
 
 Statistique
@@ -1871,7 +1837,7 @@ Art. 53
 présente loi.
 2 Il consulte auparavant les organes de recherche concernés, ainsi que la Conférence
 
-suisse des hautes écoles lorsque ces relevés concernent des bénéficiaires de contributions au sens de la LEHE43 ou le Conseil des EPF lorsqu’ils concernent des bénéficiaires de contributions au sens de la loi du 4 octobre 1991 sur les EPF44.
+suisse des hautes écoles lorsque ces relevés concernent des bénéficiaires de contributions au sens de la LEHE20 ou le Conseil des EPF lorsqu’ils concernent des bénéficiaires de contributions au sens de la loi du 4 octobre 1991 sur les EPF21.
 3 Le Conseil fédéral assure l’information sur les projets de recherche et d’innovation
 
 de l’administration fédérale et du domaine des EPF, dans la mesure où cette activité
@@ -1882,36 +1848,24 @@ stration.
 
 Chapitre 6
 
-Conseil suisse de la science
+Conseil suisse de la science et de l’innovation
 
 Art. 54
 
 Tâches
 
-1 Le Conseil suisse de la science (CSS45) est une commission extraparlementaire au
+1 Le Conseil suisse de la science et de l’innovation (CSSI) est une commission
 
-sens de l’art. 57a, al. 1, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration46. Il conseille le Conseil fédéral de sa propre initiative ou
-sur mandat du gouvernement ou du DEFR sur toutes les questions relevant de la
-politique de la recherche et de l’innovation.
-2 Sur mandat du gouvernement ou du DEFR, le CSS exerce les tâches suivantes:
-43
-44
-45
+extraparlementaire au sens de l’art. 57a, al. 1, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration22. Il conseille le Conseil fédéral de
+sa propre initiative ou sur mandat du gouvernement ou du DEFR sur toutes les
+questions relevant de la politique de la recherche et de l’innovation.
+2 Sur mandat du gouvernement ou du DEFR, le CSSI exerce les tâches suivantes:
 
-46
+20
+21
+22
 
 26
-
-RS 414.20
-RS 414.110
-Nouvelle expression selon le ch. 2 de l’annexe à la LF du 17 juin 2016 sur Innosuisse, en
-vigueur depuis le 1er janv. 2017 (RO 2016 4259; FF 2015 8661). Il a été tenu compte de
-cette mod. dans tout le texte.
-RS 172.010
-
-Encouragement de la recherche et de l’innovation. LF
-
-420.1
 
 a.
 
@@ -1919,30 +1873,41 @@ a.
 1. les mesures d’encouragement de la Confédération,
 2. les organes de recherche sous l’angle de l’exécution de leurs tâches,
 3. les instruments d’encouragement des institutions d’encouragement de la
-recherche et de Innosuisse,
-4. les mesures de la recherche de l’administration sous l’angle de leur efficacité;
+recherche et de la CTI,
+4. les mesures de la recherche de l’administration sous l’angle de leur
+efficacité;
 
 b.
 
-émettre des avis sur des projets ou des problèmes spécifiques relatifs à la politique de la recherche et de l’innovation;
+émettre des avis sur des projets ou des problèmes spécifiques relatifs à la
+politique de la recherche et de l’innovation;
 
 c.
 
-assister le DEFR dans son examen périodique de la politique suisse de la recherche et de l’innovation;
+assister le DEFR dans son examen périodique de la politique suisse de la
+recherche et de l’innovation;
 
 d.
 
 conseiller le Conseil fédéral dans la mise en œuvre de la présente loi.
 
+RS 414.20
+RS 414.110
+RS 172.010
+
+Encouragement de la recherche et de l’innovation. LF
+
 Art. 55
+
+420.1
 
 Nomination et organisation
 
-1 Le Conseil fédéral nomme les membres du CSS et en désigne le président.
-2 Le CSS se compose de dix à quinze membres. Ces derniers disposent de compé-
+1 Le Conseil fédéral nomme les membres du CSSI et en désigne le président.
+2 Le CSSI se compose de dix à quinze membres. Ces derniers disposent de compé-
 
 tences interdisciplinaires reconnues en matière de science, de formation professionnelle et d’innovation.
-3 Le CSS se donne un règlement d’organisation et de gestion. Ce règlement est
+3 Le CSSI se donne un règlement d’organisation et de gestion. Ce règlement est
 
 soumis à l’approbation du Conseil fédéral.
 
@@ -1959,47 +1924,23 @@ Art. 57
 
 Abrogation et modification du droit en vigueur
 
-1 La loi du 7 octobre 1983 sur l’encouragement de la recherche et de l’innovation47
+1 La loi du 7 octobre 1983 sur l’encouragement de la recherche et de l’innovation23
 
 est abrogée, sous réserve de l’al. 2.
 2 Les art. 5, let. b, ch. 2 et 3, 6, al. 1, let. b et c, et 24, al. 2, de la loi du 7 octobre
 
 1983 sur la recherche et l’innovation ont effet jusqu’à l’entrée en vigueur de la
-LEHE48.
+LEHE24.
 3 La LEHE est modifiée comme suit:
 
-…49
-47
-
-48
-49
-
-[RO 1984 28, 1992 1027 art. 19, 1993 901 annexe ch. 4 2080 annexe ch. 9, 1996 99,
-2000 1858, 2003 4265, 2004 4261, 2006 2197 annexe ch. 39, 2008 433, 2010 651,
-2011 4497 ch. I 1, 2012 3655 ch. I 13, 2013 2639]
-RS 414.20; en vigueur depuis le 1er janv. 2015
-La mod. peut être consultée au RO 2013 4425.
-
-27
-
-420.1
-
-Encouragement de la recherche et de l’innovation
-
-Art. 57a50
-
-Disposition transitoire relative à la modification du 17 juin 2016
-
-Les conseillers qui exercent l’une des activités visées à l’art. 20, al. 2, let. a, et 3, au
-moment de l’entrée en vigueur de la modification du 17 juin 2016, sont réputés
-qualifiés au sens de l’art. 21 dans le cadre du contrat en cours.
+…25
 Art. 58
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-3 Il met en vigueur les dispositions ci-après en même temps que la LEHE51:
+3 Il met en vigueur les dispositions ci-après en même temps que la LEHE26:
 
 a.
 
@@ -2015,21 +1956,44 @@ art. 46, al. 2.
 
 4 Les art. 5, let. b, ch. 2 et 3, 6, al. 1, let. b et c, et 24, al. 2, de la loi du 7 octobre
 
-1983 sur la recherche et l’innovation52 sont abrogés à l’entrée en vigueur de la
+1983 sur la recherche et l’innovation27 sont abrogés à l’entrée en vigueur de la
 LEHE.
-Date de l’entrée en vigueur: 1er janvier 201453.
+23
+
+24
+25
+26
+27
+
+[RO 1984 28, 1992 1027 art. 19, 1993 901 annexe ch. 4 2080 annexe ch. 9, 1996 99,
+2000 1858, 2003 4265, 2004 4261, 2006 2197 annexe ch. 39, 2008 433, 2010 651,
+2011 4497 ch. I 1, 2012 3655 ch. I 13, 2013 2639]
+RS 414.20; en vigueur depuis le 1er janv. 2015
+La mod. peut être consultée au RO 2013 4425.
+RS 414.20
+[RO 1984 28, 2008 433]
+
+27
+
+420.1
+
+Encouragement de la recherche et de l’innovation
+
+Date de l’entrée en vigueur: 1er janvier 201428.
 Les art. 4, let. c, ch. 2, art. 7, al. 1, let. b, et art. 46, al. 2 entrent en vigueur en même temps que
 la LEHE (art. 58, al. 3). RS 414.20; en vigueur depuis le 1er janv. 2015 (RO 2014 4103).
 
-50
-51
-52
-53
+Art. 22 al. 5 dans le teneur de la LF sur Innosuisse29
+5 Le montant des bourses, la participation financière des entreprises ainsi que les
+
+modalités de remboursement des prêts sans intérêt sont fixés dans l’ordonnance sur
+les contributions d’Innosuisse.
+
+28
+29
 
 28
 
+ACF du 29 nov. 2013
 Introduit par le ch. 2 de l’annexe à la LF du 17 juin 2016 sur Innosuisse, en vigueur
 depuis le 1er janv. 2017 (RO 2016 4259; FF 2015 8661).
-RS 414.20
-[RO 1984 28, 2008 433]
-ACF du 29 nov. 2013
