@@ -1,330 +1,225 @@
 ---
 jurisdiction: "VS"
 number: "817.101"
-title: "Beschluss betreffend die Trinkwasseranlagen"
+title: "Verordnung über die Trinkwasserversorgungsanlagen"
 lang: "fr"
-version: "1993-01-01"
-source: "https://www.lexfind.ch/tolv/94389/fr"
+version: "2017-02-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/817.101/versions/2267/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18728"
-format: "pdf"
+format: "lexwork"
 ---
 
 817.101
--1-
 
-Arrêté
-concernant les installations d'alimentation en eau
-potable
-du 8 janvier 1969
-Le Grand Conseil du canton du Valais
-vu les articles 78 et 83 de la loi sur la santé publique du 18 novembre 1961;
-vu l'article 38 du décret du 13 mai 1966 concernant l'application de la loi
-fédérale du 8 décembre 1905 et de ses ordonnances sur le commerce des
-denrées alimentaires et de divers objets usuels.
-sur proposition du Département de la santé publique,
-arrête:
+Ordonnance<br>concernant les installations d'alimentation en eau potable
 
-1. Généralités
-Article premier
-But
-Les installations d'alimentation en eau potable ont pour but de fournir à la
-population en quantité suffisante une eau potable irréprochable au point de
-vue de l'hygiène.
-Art. 2
-Qualité de l'eau distribuée
-L'eau potable distribuée par les réseaux publics ou privés doit constamment
-répondre aux exigences de l'ordonnance fédérale des denrées alimentaires. Il
-en est de même de l'eau qui alimente les fontaines accessibles au public.
-Art. 3
-Conservation de l'eau potable
-Les sources et eaux de fond doivent être préservées de toute contamination ou
-diminution de rendement, en vue d'assurer l'eau nécessaire aux installations
-d'alimentation en eau potable.
-Tous travaux de construction ou ouvrages pouvant mettre en danger les
-sources ou l'eau de fond, ne pourront s'exécuter qu'avec une autorisation du
-Département des travaux publics, prise après consultation du Service du génie
-sanitaire. Cette disposition s'applique en particulier aux travaux de
-terrassement et aux ouvrages pouvant avoir une influence sur l'eau.
-Sont en outre réservées les dispositions fédérales et cantonales sur la
-protection des eaux contre la pollution.
-Art. 4
-Installations collectives
-Lors du dépôt d'un projet, l'autorité compétente examine s'il n'est pas
-techniquement et économique préférable de grouper plusieurs communes ou
-plusieurs agglomérations en une seule installation intercommunale.
+du 21.12.2016 (état 01.02.2017)
 
-817.101
--2Art. 5
-Ravitaillement en eau potable, fourniture de l'eau
-Les communes veillent à ce que les agglomérations habitées disposent d'eau
-potable en suffisance pour assurer les besoins des services publics et des
-particuliers.
-Les propriétaires d'installations publiques d'alimentation en eau (communes
-ou consortages), sont tenus de fournir de l'eau aux tiers. Ils sont en droit de
-restreindre occasionnellement, en cas de pénurie, la consommation d'eau
-proportionnellement à la quantité disponible.
-Les communes ont la faculté de prendre, dans l'intérêt public, à leur charge les
-installations de consortages ou de réseaux privés, en allouant à leurs
-propriétaires une indemnité correspondant à la valeur des installations. Pour le
-surplus, font règle les dispositions légales sur l'expropriation.
-Art. 6
-Entraide communale
-Chaque commune peu, par décision du Conseil d'Etat, être tenue, moyennant
-le paiement d'une taxe ou d'une équitable indemnité:
-a) d'inclure dans son service de distribution les habitations excentriques d'une
-autre commune;
-b) de laisser passer sur son territoire les conduites assurant l'eau à d'autres
-communes;
-c) de fournir temporairement l'eau à d'autres communes ayant pénurie d'eau.
-Art. 7
-Financement
-Les ouvrages et les travaux de distribution de l'eau potable sont à la charge
-des communes ou des consortages.
-Toutefois les propriétaires des immeubles éloignés des réservoirs ou des
-grandes conduites de distribution d'eau, peuvent être tenus de contribuer aux
-frais.
-Art. 8
-Prix de l'eau
-Une installation d'alimentation en eau doit, en règle générale, se subvenir à
-elle-même, c'est-à-dire que le prix de l'eau doit être calculé de manière que,
-après déduction des subsides provenant de la commune ou d'ailleurs, les
-recettes permettent de couvrir les dépenses d'exploitation, d'entretien, du
-service des intérêts et de l'amortissement du capital investi, ainsi que celles
-résultant de la création et de l'alimentation d'un fonds de renouvellement.
-Des contributions minima peuvent être fixées en vue d'assurer ces recettes.
-Art. 9
-Garantie commune pour nouvelle construction
-Toute demande de construction d'une nouvelle habitation ou d'un autre
-bâtiment ayant besoin d'eau potable, doit être accompagnée d'une garantie de
-la commune de fournir l'eau potable en quantité suffisante.
-Art. 10
-Refus de demandes de construction
-Lorsqu'il y a pénurie constante d'eau potable dans une agglomération habitée,
-la demande pour toute nouvelle construction peut être refusée par le conseil
-communal ou par la Commission cantonale de constructions, les possibilités
-de recours au Conseil d'Etat restant réservées.
+Le Conseil d'Etat du canton du Valais
 
-817.101
--3-
+vu la loi concernant l'application de la loi fédérale sur les denrées alimentaires et les objets usuels du 8 janvier 1996;
 
-2. Obligations et attributions des communes
-Art. 11
-Responsabilité de la commune
-La surveillance de l'alimentation en eau potable dans les communes incombe
-au conseil communal. Les communes sont responsables de la qualité de l'eau
-distribuée par les réseaux publics, y compris les consortages, ou de celle
-provenant de réseaux privés.
-Art. 12
-Projet de captage
-Aucun projet visant à l'installation ou à la modification d'un captage ou d'une
-dérivation d'eau destinée à l'alimentation humaine ne peut être exécuté sans
-l'approbation du Laboratoire cantonal et du Service du génie sanitaire.
-Les consortages soumettent préalablement leur projet au conseil communal
-qui le transmet avec son préavis au Laboratoire cantonal.
-Les projets concernant des captages ou d'autres ouvrages ayant droit à une
-subvention cantonale ou fédérale sont transmis, après étude et une fois les
-analyses nécessaires effectuées par le Laboratoire cantonal, au département
-compétent. Par décision du Conseil d'Etat, un projet peut être refusé si une
-solution plus avantageuse, dans le sens de l'article 4 du présent arrêté, doit être
-envisagée.
-Art. 13
-Exécution des travaux
-L'exécution de projets de captage et d'installations d'eau potable en général,
-doit être réalisée selon les directives de la Société suisse de l'industrie du gaz
-et des eaux.
-Les nouvelles installations ne peuvent être mises en charge qu'après
-reconnaissance par le Service cantonal du génie sanitaire.
-Art. 14
-Zone de protection
-Toute source, tout captage ou pompage dont l'eau est utilisée pour la
-consommation publique sont protégés contre toute pollution et ont, si
-nécessaire, une zone de protection reconnue, délimitée, au besoin, par le
-Service du génie sanitaire.
-Tout terrain où une souillure quelconque peut altérer directement la qualité de
-l'eau de la source, du captage, du pompage ou du puits, doit entrer dans la
-zone de protection.
-La zone de protection doit, cas échéant, être expropriée, clôturée ou même
-boisée.
-Art. 15
-Contrôle des installations, nettoyage des ouvrages
-Pour prévenir toute pollution de l'eau captée, les personnes responsables d'une
-installations d'eau potable doivent exercer une surveillance continue du bassin
-d'alimentation, de la zone de protection, de la zone d'adduction et des
-ouvrages de distribution.
-La surveillance doit s'étendre en particulier à l'étanchéité des chambres d'eau,
-des réservoirs, des regards, des canalisations d'amenée et de distribution, ainsi
-qu'à la mise en danger du bassin d'alimentation par de nouvelles constructions.
-Un nettoyage périodique (au moins deux fois par an), avec brossage et lavage
-des parois et du fond de chaque ouvrage doit s'étendre à toutes les chambres
+vu la loi cantonale sur la protection des eaux du 16 mai 2013;
 
-817.101
--4d'eau et réservoirs. Pendant les nettoyages, les eaux sont mises en décharge.
-Les bassins des fontaines publiques doivent être propres et bien entretenus.
-Le conseil communal établira un cahier des charges pour les personnes
-responsables de l'eau.
-Art. 16
-Contrôle de l'eau
-Les communes ont l'obligation de faire procéder périodiquement aux
-prélèvements de l'eau de chaque captage en vue d'analyses bactériologiques.
-Les ordres nécessaires à ce sujet doivent être donnés par les communes aux
-consortages et aux propriétaires de réseaux privés.
-L'eau des réseaux publics doit être analysée au moins deux fois par an. L'eau
-alimentant à titre temporaire ou régulier 4000 habitants ou plus doit, dans la
-règle, être analysée au moins six fois pas an.
-Les eaux traitées (chlorées, ozonisées, etc.) doivent faire l'objet d'une analyse
-bactériologique au moins une fois pas mois. Ces eaux et les installations de
-traitement doivent d'ailleurs être surveillées en permanence sur place par la
-personne responsable désignée par la commune.
-Les propriétaires de sources privées font analyser l'eau une fois par an le
-printemps ou pendant l'été.
-Art. 17
-Eau polluée, mesures de précaution
-Lors d'une pollution de l'eau, dûment constatée, les organes responsables de la
-commune doivent prendre les mesures suivantes:
-a) aviser immédiatement le Laboratoire cantonal;
-b) détourner, si possible, l'eau polluée du réseau de distribution;
-c) couper l'eau des fontaines publiques ou les munir d'écriteaux portant
-l'inscription "Eau non potable";
-d) aviser la population de faire bouillir l'eau avant de s'en servir;
-e) procéder à la désinfection des installations.
-Art. 18
-Cadastre sanitaire communal des eaux
-Chaque commune établira un cadastre sanitaire des eaux potables de son
-territoire.
-Ce cadastre, à établir jusqu'au 31 décembre 1969, et à tenir constamment à
-jour, comprend:
-a) un plan cadastral ou un plan topographique à l'échelle d'un cinq millième
-ou d'un dix millième sur lequel sont dessinés les captages, les réservoirs et
-les chambres de chaque installation d'eau potable publique ou privée. Les
-plans sont dessinés sur fond clair par un bureau de génie civil compétent;
-b) un registre de tous les captages avec le nom des propriétaires et le lieu des
-sources captées;
-c) les rapports géologiques et techniques qui ont trait aux ouvrages se
-rapportant à ces eaux;
-d) les rapports d'analyses chimiques et bactériologiques;
-e) les rapports des inspections et des contrôles.
-Un exemplaire du plan et du registre prévus au présent article doivent être
-envoyés au Laboratoire cantonal jusqu'au 31 décembre 1969.
+sur proposition du Département de la santé, des affaires sociales et de la culture,
 
-817.101
--5-
+ordonne:
 
-3. Contrôle du Laboratoire cantonal
-Art. 19
-Attributions du Laboratoire cantonal
-Aux termes des dispositions des articles 260 et 261 de l'ordonnance fédérale
-des denrées alimentaires du 26 mai 1936, les attributions du Laboratoire
-cantonal sont les suivantes:
-a) l'approbation, d'entente avec le Service du génie sanitaire, des projets de
-captage et d'installation d'eau potable en général, soumis au laboratoire par
-les communes;
-b) le contrôle de l'entretien des captages et des autres ouvrages se rapportant
-à l'eau potable;
-c) l'exécution des analyses bactériologiques des eaux prélevées selon les
-dispositions de l'article 16 du présent arrêté;
-d) le contrôle officiel périodique des eaux potables par analyses chimiques et
-bactériologiques. Les prélèvements en vue de ces analyses sont effectués
-par les chimistes du laboratoire, par l'inspecteur cantonal des denrées
-alimentaires et par les experts locaux.
-Art. 20
-Communication des résultats
-Les résultats des analyses ainsi que les ordres des mesures à prendre cas
-échéant sont communiqués aux intéressés et, dans tous les cas, à l'autorité
-communale.
-Art. 21
-Installations non conformes
-Lorsqu'une installation d'alimentation en eau potable n'a pas été reconnue
-conforme aux exigences de l'hygiène, le Laboratoire cantonal donne un délai
-aux intéressés par l'exécution des travaux selon les directives de la Société
-suisse de l'industrie du gaz et des eaux.
-L'usage de l'installation peut être interdit aussi longtemps qu'il n'y aura pas été
-apporté les améliorations exigées.
-Art. 22
-Cadastre sanitaire cantonal des eaux
-Le Laboratoire cantonal tient le cadastre sanitaire des eaux se rapportant à
-l'ensemble des eaux potables du canton.
-Ce cadastre a le même contenu que le cadastre sanitaire des communes.
+# 1 Généralités
 
-4. Frais des contrôles
-Art. 23
-Tarif
-Les frais résultant des contrôles sont calculés selon le tarif établi pour les
-laboratoires officiels de contrôle des denrées alimentaires.
-Art. 24
-Frais à la charge des intéressés
-Les frais des contrôles suivants sont à la charge des intéressés:
-a) les frais résultat de l'étude de nouveaux projets de captation, y compris les
-frais d'analyse;
-b) les frais d'analyses bactériologiques périodiques selon les dispositions de
-l'article 16 du présent arrêté;
+###### Art. 1 But
 
-817.101
--6c) les frais des contrôles officiels effectués par le Laboratoire cantonal, si les
-contrôles amènent à la contestation d'une installation ou de l'eau;
-d) les frais découlant de l'établissement du cadastre sanitaire communal en
-vertu de l'article 18, alinéa a, du présent arrêté.
-Art. 25
-Frais à la charge de l'Etat
-Les frais des contrôles officiels selon l'article 19, alinéas b et d du présent
-arrêté sont à la charge de l'Etat si ces contrôles ne donnent pas lieu à des
-contestations.
+<sup>1</sup> Les installations d'alimentation en eau potable ont pour but de fournir à la population une eau irréprochable du point de vue qualitatif et en quantité suffisante.
 
-5. Dispositions pénales
-Art. 26
-Pénalités
-Celui qui tolère, en sa qualité de personnes responsable d'une installation
-d'eau potable, la pollution de l'eau, celui qui empêche, entrave, trouble ou met
-en danger l'exploitation d'un service de distribution d'eau potable, celui qui
-empêche ou entrave l'exercice du contrôle, est puni conformément aux articles
-38 et 40 de la loi fédérale sur le commerce des denrées alimentaires du 8
-décembre 1905.
-Les contraventions aux dispositions du présent arrêté sont punies de l'amende
-jusqu'à 500 francs.
-Est réservé l'article 234 du Code pénal suisse.
-Art. 27 1
-Abrogé.
-Art. 28
-Département de police
-Le Département de police instruit:
-a) les infractions aux articles 38 et 40 de la loi fédérale sur le commerce des
-denrées alimentaires (art. 26, al. 1, 2 et 3 du présent arrêté), s'il estime que
-ces infractions peuvent être punies d'une amende de 300 francs au plus.
-Les infractions plus graves sont déférées au Tribunal cantonal en application
-de l'article 27, alinéa 1, précité;
-b) les contraventions aux dispositions du présent arrêté.
-L'amende est prononcée par le chef du Département de police ou par le chef
-de service auquel il aura expressément délégué ses pouvoirs à cet effet.
-Le prononcé est susceptible de recours au Conseil d'Etat, dans les dix jours
-dès sa notification.
+###### Art. 2 Qualité de l'eau distribuée
 
-6. Dispositions finales
-Art. 29
-Le Département de police est chargé de l'application du présent arrêté qui
-abroge celui du 3 février 1942.
-Art. 30
-Le présent arrêté entre en vigueur dès sa parution dans le Bulletin officiel.
-Ainsi arrêté en Conseil d'Etat, à Sion, le 8 janvier 1969.
+<sup>1</sup> L'eau potable distribuée par les réseaux publics ou privés doit constamment répondre aux exigences de la législation fédérale sur les denrées alimentaires.
 
-817.101
--7Le président du Conseil d'Etat: W. Loretan
-Le chancelier d'Etat: N. Roten
-Intitulé et modifications
-A concernant les installations
-d'alimentation en eau potable du 8 janvier
-1969
-1
-modification du 13 mai 1992: a.: art. 27
-a.: abrogé; n.: nouveau; n.t: nouvelle teneur
+<sup>2</sup> Il en est de même de l'eau qui alimente les fontaines accessibles au public.
 
-Powered by TCPDF (www.tcpdf.org)
+###### Art. 3 Conservation des ressources d'eau nécessaires pour la fourniture de l'eau potable
 
-Publication
-RO/VS 1969, 117
+<sup>1</sup> Les eaux superficielles et souterraines destinées à la fourniture de l'eau potable doivent être préservées de toute contamination ou diminution de rendement, en vue d'assurer la conservation des ressources d'eau nécessaires pour la fourniture de l'eau potable.
 
-Entrée en
-vigueur
-24.1.1969
+<sup>2</sup> Les installations et activités pouvant mettre en danger les eaux nécessitent une autorisation selon la législation fédérale et cantonale sur la protection des eaux.
 
-RO/VS 1992, 99
+<sup>3</sup> Demeure réservée la législation sur les constructions.
 
-1.1.1993
+###### Art. 4 Fourniture de l'eau de potable
+
+<sup>1</sup> Les communes veillent à ce que les agglomérations habitées disposent d'eau potable en suffisance pour assurer les besoins des services publics et des particuliers.
+
+<sup>2</sup> Les propriétaires d'installations publiques d'alimentation en eau (communes ou consortages) sont tenus de fournir de l'eau aux tiers. Ils sont en droit de restreindre occasionnellement, en cas de pénurie, la consommation d'eau proportionnellement à la quantité disponible.
+
+<sup>3</sup> Les communes ont la faculté de prendre à leur charge, dans l'intérêt public, les installations de consortages ou de réseaux privés, en allouant à leurs propriétaires une indemnité correspondant à la valeur des installations. Pour le surplus, les dispositions légales sur l'expropriation sont applicables
+
+###### Art. 5 Entraide communale
+
+<sup>1</sup> Chaque commune peut, par décision du Conseil d'Etat, être tenue, moyennant le paiement d'une taxe ou d'une équitable indemnité:
+
+- a) d'inclure dans son service de distribution les habitations excentriques d'une autre commune;
+- b) de laisser passer sur son territoire les conduites assurant l'approvisionnement de l'eau potable à d'autres communes;
+- c) de fournir temporairement l'eau potable à d'autres communes souffrant d'une pénurie d'eau.
+
+###### Art. 6 Financement
+
+<sup>1</sup> Les ouvrages et les travaux de distribution de l'eau potable sont à la charge des communes ou des consortages.
+
+<sup>2</sup> Les propriétaires dont les biens fonciers se trouvent à une distance importante du réservoir ou du réseau principal de la commune peuvent être contraints de participer aux frais liés à l'installation de conduites de raccordement.
+
+###### Art. 7 Prix de l'eau
+
+<sup>1</sup> Les communes garantissent, par la perception de taxes causales, l'autofinancement des frais pour l'étude, la construction, l'entretien, l'assainissement et le remplacement des infrastructures publiques pour l'approvisionnement en eau potable.
+
+<sup>2</sup> Le montant des taxes, fixés dans un règlement à faire préaviser par le Service en charge de la consommation, est établi sur la base d'une planification à long terme qui prend en considération la charge financière prévisible. Les communes garantissent le financement sur un compte spécial prévu à cet effet.
+
+<sup>3</sup> Les taxes sont perçues annuellement. Elles sont composées:
+
+- a) d'une part, d'une partie de base pour la couverture des frais d'infrastructure, établie sur le principe de causalité, en fonction de la surface de l'actif immobilier, de la surface bâtie, de la zone à bâtir brute, du volume de construction SIA (mètres cubes), du nombre de pièces disponibles par maison d'habitation ou du nombre de raccordements;
+- b) d'autre part, d'une partie proportionnelle à la quantité de l'eau potable consommée.
+
+<sup>4</sup> Dans le cas d'un raccordement au réseau de distribution d'eau potable, dans celui d'une nouvelle construction ou d'une rénovation, ou si des changements entraînent une augmentation de la consommation, une taxe spéciale unique peut être exigée.
+
+<sup>5</sup> Les alinéas 1 à 4 sont également applicables aux consortages et approvisionnements en eau potable privés.
+
+###### Art. 8 Garantie de raccordement en eau potable par la commune pour une nouvelle construction
+
+<sup>1</sup> Toute demande de construction d'une nouvelle habitation ou d'un autre bâtiment ayant besoin d'eau potable doit être accompagnée d'une garantie de la commune de fournir l'eau potable en quantité suffisante.
+
+###### Art. 9 Refus de demandes d'autorisation de construire
+
+<sup>1</sup> Lorsqu'il y a pénurie constante d'eau potable dans une agglomération habitée, la demande d'autorisation pour toute nouvelle construction peut être refusée par le Conseil communal ou par la Commission cantonale de constructions.
+
+<sup>2</sup> Les voies de recours au Conseil d'Etat sont réservées.
+
+# 2 Obligations et attributions des communes
+
+###### Art. 10 Responsabilité de la commune
+
+<sup>1</sup> La surveillance de l'alimentation en eau potable dans les communes incombe au conseil communal. Les communes sont responsables de la qualité de l'eau distribuée par les réseaux publics, y compris les consortages, ou de celle provenant de réseaux privés.
+
+###### Art. 11 Construction, installation ou modification d'une installation
+
+<sup>1</sup> La construction, installation ou modification d'une infrastructure d'approvisionnement en eau potable d'une commune, d'un consortage ou d'un approvisionnement privé nécessite une annonce préalable auprès du Service de la consommation.
+
+###### Art. 12 Exécution des travaux
+
+<sup>1</sup> L'exécution de projets de captage et d'installations d'eau potable en général doit être réalisée selon les directives en vigueur dans la branche professionnelle.
+
+<sup>2</sup> Les nouvelles installations ne peuvent être mises en service qu'après approbation par le Service de la consommation.
+
+###### Art. 13 Assurance qualité et autocontrôle
+
+<sup>1</sup> Dans le cadre de l'assurance de qualité, chaque approvisionnement en eau potable doit disposer d'un concept d'autocontrôle adapté.
+
+<sup>2</sup> Le concept d'autocontrôle doit être établi conformément à la législation sur les denrées alimentaires et aux directives de la branche professionnelle. Il fait mention des directives de contrôle, des travaux d'entretien, du suivi de toutes les tâches du service communal des eaux et du respect des prescriptions liées aux zones et périmètres de protection des eaux souterraines, ainsi qu'au secteur de protection des eaux superficielles.
+
+###### Art. 14 Contrôle de la qualité de l'eau
+
+<sup>1</sup> Les communes ont l'obligation de faire procéder périodiquement aux prélèvements de l'eau de chaque captage en vue d'analyses. Les instructions nécessaires à ce sujet doivent être données par les communes aux consortages et aux propriétaires de réseaux privés.
+
+<sup>2</sup> La fréquence minimale des prélèvements est établie selon les directives de la branche professionnelle et l'analyse de risque. La fréquence minimale pour une eau non traitée qui aliment moins que 4'000 consommateurs est de deux échantillons par année.
+
+<sup>3</sup> L'analyse de l'eau potable traitée (p.ex. UV, javel, filtration, ozonation, etc.) doit être basée sur le risque, avant et après le traitement.
+
+<sup>4</sup> Les propriétaires de sources privées font analyser l'eau au moins une fois par an, au printemps ou pendant l'été.
+
+###### Art. 15 Mesures de précaution en cas de pollution
+
+<sup>1</sup> Dans le cadre de l'assurance de qualité, une procédure en cas de pollution de l'eau potable distribuée doit être établie.
+
+<sup>2</sup> En cas de pollution de l'eau dûment constatée, les organes responsables de la commune doivent immédiatement prendre les mesures suivantes:
+
+- a) aviser le Service de la consommation;
+- b) détourner, si possible, l'eau polluée du réseau de distribution;
+- c) couper l'eau des fontaines publiques ou les munir d'écriteaux portant l'inscription "Eau non potable";
+- d) aviser la population de faire bouillir l'eau avant de s'en servir;
+- e) procéder à la désinfection des installations;
+- f) rechercher l'origine du problème et éliminer les causes.
+
+###### Art. 16 Cadastre communal des eaux potables
+
+<sup>1</sup> Chaque commune établit un cadastre sanitaire des eaux potables de son territoire.
+
+<sup>2</sup> Ce cadastre fait partie du système d'autocontrôle et comprend au moins les éléments suivants:
+
+- a) un plan cadastral ou un plan topographique à l'échelle d'un cinq millième ou d'un dix millième sur lequel sont dessinés les captages, les réservoirs et les chambres de chaque installation d'eau potable publique ou privée;
+- b) un schéma hydraulique;
+- c) un registre de tous les captages publics ou privés avec le nom des propriétaires et le lieu des sources captées, avec les coordonnées des captages;
+- d) les rapports hydrogéologiques et techniques qui ont trait aux ouvrages se rapportant à ces eaux;
+- e) les rapports d'analyses chimiques et bactériologiques;
+- f) les rapports des inspections et des contrôles.
+
+<sup>3</sup> Un exemplaire des plans actuels et du schéma hydraulique doivent être remis au Service de la consommation.
+
+<sup>4</sup> Le Service de la consommation peut en tout temps exiger des informations touchant le cadastre.
+
+# 3 Contrôle du Service de la consommation
+
+###### Art. 17 Attributions du Service de la consommation
+
+<sup>1</sup> Les attributions au Service de la consommation sont les suivantes:
+
+- a) l'approbation des plans de captages et des installations techniques s'ils sont accompagnés d'un projet de délimitation des zones de protection des eaux souterraines réalisées conformément aux exigences du Service cantonal en charge de la protection des eaux;
+- b) l'inspection des documents de l'autocontrôle et le contrôle de l'application des prescriptions concernant les zones et périmètres de protection des eaux souterraines, ainsi que du secteur de protection des eaux superficielles;
+- c) le contrôle de l'entretien des captages et des autres ouvrages se rapportant à l'eau potable;
+- d) l'exécution des analyses bactériologiques des eaux prélevées selon les dispositions de l'article 14 de la présente ordonnance;
+- e) le contrôle officiel périodique des eaux potables dans le cadre du contrôle des denrées alimentaires;
+- f) la coordination avec le Service cantonal en charge de la protection des eaux pour les aspects liés aux mesures d'organisation du territoire relatives aux eaux afin de garantir la protection des ressources en eau potable dans le bassin versant.
+
+###### Art. 18 Communication des résultats
+
+<sup>1</sup> Les résultats des analyses ainsi que les mesures à prendre le cas échéant sont communiqués aux intéressés, aux services de l'état concernés, notamment le Service cantonal en charge de la protection des eaux et dans tous les cas, à l'autorité communale.
+
+###### Art. 19 Cadastre des eaux potables
+
+<sup>1</sup> Le Service de la consommation détient le cadastre des eaux potables des communes.
+
+<sup>2</sup> Ce cadastre contient:
+
+- a) les rapports sur les analyses d'eau chimiques et bactériologiques;
+- b) les rapports sur les inspections et les contrôles des installations;
+- c) un exemplaire des plans actuels;
+- d) un schéma hydraulique.
+
+# 4 Frais des contrôles
+
+###### Art. 20 Tarif
+
+<sup>1</sup> Les frais résultant des contrôles sont calculés selon le tarif établi pour les laboratoires officiels de contrôle des denrées alimentaires.
+
+###### Art. 21 Frais à la charge de l'Etat
+
+<sup>1</sup> Les frais des contrôles officiels selon l'article 17 lettres b, c et e de la présente ordonnance sont à la charge de l'Etat si ces contrôles ne donnent pas lieu à des contestations.
+
+###### Art. 22 Frais à la charge des intéressés
+
+<sup>1</sup> Les frais des contrôles suivants sont à la charge des intéressés:
+
+- a) étude de nouveaux projets de captation, y compris les frais d'analyse;
+- b) analyses bactériologiques périodiques (autocontrôle) selon les dispositions de l'article 14 de la présente ordonnance;
+- c) contrôles officiels effectués par le Service de la consommation, si les contrôles amènent à la contestation d'une installation ou de l'eau.
+
+# 5 Sanctions et dispositions finales
+
+###### Art. 23 Sanctions
+
+<sup>1</sup> Les infractions à la présente ordonnance sont sanctionnées conformément à la loi fédérale sur les denrées alimentaires et les objets usuels et à la loi fédérale sur la protection des eaux.
+
+###### Art. 24
+
+<sup>1</sup> Le Département de la santé, des affaires sociales et de la culture est chargé de l'application de la présente ordonnance.
+
+RCV BO/Abl. 53/2016
+
+# Tableau des modifications par date de décision
+
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 21.12.2016 | 01.02.2017 | Acte législatif | première version | BO/Abl. 53/2016 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 21.12.2016 | 01.02.2017 | première version | BO/Abl. 53/2016 |

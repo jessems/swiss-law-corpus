@@ -1,253 +1,225 @@
 ---
 jurisdiction: "VS"
 number: "817.101"
-title: "Beschluss betreffend die Trinkwasseranlagen"
+title: "Verordnung über die Trinkwasserversorgungsanlagen"
 lang: "de"
-version: "1993-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/817.101/versions/2094/show_as_json"
+version: "2017-02-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/817.101/versions/2267/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18728"
 format: "lexwork"
 ---
 
 817.101
 
-Beschluss<br>betreffend die Trinkwasseranlagen
+Verordnung<br>über die Trinkwasserversorgungsanlagen
 
-vom 08.01.1969 (Stand 01.01.1993)
+vom 21.12.2016 (Stand 01.02.2017)
 
 Der Staatsrat des Kantons Wallis
 
-eingesehen Artikel 78 und 83 des Gesetzes über das öffentliche Gesundheitswesen vom 18. November 1961;
+eingesehen das Gesetz betreffend die Anwendung des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände vom 21. Mai 1996;
 
-eingesehen Artikel 38 des Dekretes vom 13. Mai 1966 betreffend die Vollziehung des Bundesgesetzes vom 8. Dezember 1905 und seine Verordnungen über den Verkehr mit Lebensmitteln und Gebrauchsgegenständen;
+eingesehen das kantonale Gewässerschutzgesetz vom 16. Mai 2013;
 
-auf Antrag des Sanitätsdepartementes,
+auf Antrag des Departements für Gesundheit, Soziales und Kultur,
 
-beschliesst:
+verordnet:
 
 # 1 Allgemeines
 
 ###### Art. 1 Zweck
 
-<sup>1</sup> Die Trinkwasseranlagen bezwecken die Versorgung der Bevölkerung mit hygienisch einwandfreiem Trinkwasser in genügender Menge.
+<sup>1</sup> Die Trinkwasserversorgungsanlagen bezwecken die Versorgung der Bevölkerung mit qualitativ einwandfreiem Trinkwasser in ausreichender Menge.
 
 ###### Art. 2 Qualität des Trinkwassers
 
-<sup>1</sup> Das Trinkwasser aller öffentlichen und privaten Anlagen muss dauernd den Anforderungen der eidgenössischen Lebensmittelverordnung entsprechen. Diese Vorschrift gilt auch für das Wasser aller öffentlichen Brunnen.
+<sup>1</sup> Das Trinkwasser aller öffentlichen und privaten Anlagen muss jederzeit den Anforderungen der eidgenössischen Lebensmittelgesetzgebung entsprechen.
 
-###### Art. 3 Erhaltung der Trinkwasser-Vorkommen
+<sup>2</sup> Dasselbe gilt für das Wasser der öffentlichen Brunnen.
 
-<sup>1</sup> Zur Sicherstellung des für die Trinkwasserversorgungen notwendigen Wassers sind Quellen und verwendbare Grundwasser-Vorkommen gegen Verunreinigungen oder Ertragsverminderungen zu schützen.
+###### Art. 3 Erhaltung der zu Trinkwasserzwecken nutzbaren Wasserressourcen
 
-<sup>2</sup> Bauliche Massnahmen jeder Art, durch welche die Quellen oder das Grundwasser gefährdet werden, bedürfen der Prüfung durch das Sanitätstechnische Amt und der Bewilligung des Baudepartementes.
+<sup>1</sup> Um die Erhaltung der zu Trinkwasserzwecken nutzbaren Wasserressourcen zu gewährleisten, sind Oberflächenwasser und Grundwasser vor Verunreinigung oder Ertragsverminderung zu schützen.
 
-<sup>3</sup> Vorbehalten bleiben die eidgenössischen und kantonalen Bestimmungen über den Schutz der Gewässer gegen die Verunreinigungen.
+<sup>2</sup> Installationen und Aktivitäten, welche das Wasser gefährden können, bedürfen einer Bewilligung gemäss der eidgenössischen und kantonalen Gewässerschutzgesetzgebung.
 
-###### Art. 4 Gruppenversorgungen
+<sup>3</sup> Die Baugesetzgebung bleibt vorbehalten.
 
-<sup>1</sup> Bei Einreichung von Projektplänen für Trinkwasserversorgungen hat die zuständige Amtsstelle zu prüfen, ob durch Zusammenschluss mehrerer Siedlungen oder Gemeinden technische oder wirtschaftliche Vorteile gegenüber Einzelanlagen erzielt werden können.
+###### Art. 4 Abgabe von Trinkwasser
 
-###### Art. 5 Wasserabgabe
+<sup>1</sup> Die Gemeinden achten darauf, dass die bewohnten Siedlungen mit genügend Trinkwasser versorgt werden, um den öffentlichen und privaten Bedarf zu decken.
 
-<sup>1</sup> Die Gemeinden sorgen dafür, dass bewohnte Siedlungen mit genügend Trinkwasser versorgt werden.
+<sup>2</sup> Die Eigentümer von öffentlichen Wasserversorgungsanlagen (Gemeinden oder Genossenschaften) sind verpflichtet, Wasser an Dritte abzugeben. Sie sind berechtigt, bei Wassermangel gelegentlich den Wasserverbrauch entsprechend der verfügbaren Wassermenge einzuschränken.
 
-<sup>2</sup> Die Eigentümer von öffentlichen Wasserversorgungen (Gemeinden und Genossenschaften) sind verpflichtet, Wasser ans Dritte abzugeben. Sie sind berechtigt, gelegentlich bei Wassermangel den Wasserverbrauch entsprechend der verfügbaren Wassermenge einzuschränken.
+<sup>3</sup> Die Gemeinden sind berechtigt, im öffentlichen Interesse die Trinkwasseranlagen von Genossenschaften oder Privatpersonen gegen Vergütung ihres Wertes zu übernehmen. Im Übrigen gelten die Gesetzesbestimmungen über Enteignung.
 
-<sup>3</sup> Die Gemeinden sind im Interesse des öffentlichen Wohles berechtigt, von Genossenschaften oder von Privatpersonen Trinkwasseranlagen gegen Vergütung ihres Wertes zu übernehmen. Im übrigen gelten die Bestimmungen des Expropriationsgesetzes.
+###### Art. 5 Hilfeleistung unter den Gemeinden
 
-###### Art. 6 Hilfe unter den Gemeinden
+<sup>1</sup> Jede Gemeinde kann durch Staatsratsentscheid verpflichtet werden, gegen Bezahlung einer Gebühr oder einer angemessenen Entschädigung:
 
-<sup>1</sup> Jede Gemeinde kann durch Staatsratsbeschluss verpflichtet werden, gegen Bezahlung einer Gebühr oder einer angemessenen Entschädigung:
+- a) entlegene Siedlungen anderer Gemeinden an ihr Trinkwasserverteilnetz anzuschliessen;
+- b) die Wasserleitungen anderen Gemeinden durch ihr Gebiet führen zu lassen;
+- c) anderen Gemeinden bei Wassermangel vorübergehend Trinkwasser zu liefern.
 
-- a) entlegene Siedlungen einer anderen Gemeinde mit Trinkwasser zu versorgen;
-- b) anderen Gemeinden das Durchgangsrecht für ihre Trinkwasserleitung zu gewähren;
-- c) vorübergehend anderen Gemeinden bei Wassermangel Trinkwasser zu liefern.
+###### Art. 6 Finanzierung
 
-###### Art. 7 Finanzierung
+<sup>1</sup> Die Gemeinden oder Genossenschaften tragen die Kosten für die Wasserversorgung und die entsprechenden Anlagen.
 
-<sup>1</sup> Die Gemeinden oder Genossenschaften tragen in der Regel die Erstellungskosten der öffentlichen Wasserversorgungen.
+<sup>2</sup> Eigentümer, deren Liegenschaften weit vom Reservoir oder von der Hauptleitung der Gemeinde entfernt sind, können zur Beteiligung an den Kosten der Anschlussleitungen verpflichtet werden.
 
-<sup>2</sup> Eigentümer, deren Liegenschaften eine bedeutende Entfernung vom Reservoir und der Hauptleitung aufweisen, können an die Beteiligung der Kosten für die Erstellung der Anschlussleitungen verpflichtet werden.
+###### Art. 7 Wasserpreis
 
-###### Art. 8 Wasserpreis
+<sup>1</sup> Die Gemeinden stellen durch Erhebung einer kausalen Abgabe die Selbstfinanzierung der Kosten für die Studien, den Bau, den Unterhalt, die Sanierung und den Ersatz der öffentlichen Trinkwasserversorgungsanlagen sicher.
 
-<sup>1</sup> Eine Wasserversorgungsanlage soll sich in der Regel selbst erhalten, d.h. der Wasserpreis ist so zu bemessen, dass er nach Abzug allfälliger Gemeinde- und anderer Beiträge mindestens die Aufwendung für den Betrieb, den Unterhalt, die Verzinsung und Abschreibung des Anlagekapitals sowie die Schaffung eines Erneuerungsfonds ermöglicht.
+<sup>2</sup> Die Höhe der Abgabe, die in einem Reglement festgelegt ist, welches eine Vormeinung der Dienststelle für Verbraucherschutz benötigt, wird auf der Grundlage einer langfristig angelegten Planung, welche die absehbaren Kosten berücksichtigt, festgelegt. Die Gemeinden gewährleisten die Finanzierung über ein dazu vorgesehenes Spezialfinanzierungskonto.
 
-<sup>2</sup> Zur Sicherung dieses Ertrages kann eine Minimalgebühr festgesetzt werden.
+<sup>3</sup> Die Abgaben werden jährlich erhoben. Sie setzen sich zusammen aus:
 
-###### Art. 9 Neubauten - Garantie für Wasseranschluss
+- a) einerseits einer Grundabgabe zur Deckung der Infrastrukturkosten, die nach dem Verursacherprinzip anhand der Liegenschaftsfläche, der überbauten Fläche, der Brutto-Bauzonenfläche, dem SIA-Bauvolumen (Kubikmeter), der Anzahl Räume pro Wohnhaus oder der Anzahl Anschlüsse festgelegt wird;
+- b) andererseits einem variablen Abgabenanteil, der sich nach der Menge des verbrauchten Trinkwassers richtet.
 
-<sup>1</sup> Für jedes Baubewilligungsgesuch für Bauten, in denen ein Trinkwasseranschluss unentbehrlich ist, hat der Gesuchsteller den Beweis zu hinterlegen, dass der Wasseranschluss von der Gemeinde zugesichert ist.
+<sup>4</sup> Im Falle eines Anschlusses an das Trinkwasserversorgungsnetz, eines Neubaus oder einer Renovation, oder wenn Änderungen zu einer Erhöhung des Trinkwasserverbrauchs führen, kann eine einmalige Sonderabgabe erhoben werden.
 
-###### Art. 10 Ablehnung von Baubewilligungsgesuchen
+<sup>5</sup> Die Absätze 1 bis 4 sind ebenfalls auf Genossenschaften und private Trinkwasserversorgungen anwendbar.
 
-<sup>1</sup> Besteht in einer Wohnsiedlung ein ständiger Wassermangel, so kann der Gemeinderat oder die kantonale Baukommission jedes neue Baubewilligungsgesuch ablehnen. Die Rekursmöglichkeit an den Staatsrat bleibt vorbehalten.
+###### Art. 8 Garantie für Trinkwasseranschluss durch die Gemeinde für Neubauten
+
+<sup>1</sup> Jedem Baugesuch für ein neues Wohngebäude oder ein anderes Gebäude, das mit Trinkwasser versorgt werden muss, ist eine Zusicherung der Gemeinde, dass genügend Trinkwasser geliefert wird, beizulegen.
+
+###### Art. 9 Ablehnung von Baugesuchen
+
+<sup>1</sup> Besteht in einer Wohnsiedlung ein ständiger Wassermangel, kann der Gemeinderat oder die kantonale Baukommission jedes Gesuch für einen Neubau ablehnen.
+
+<sup>2</sup> Die Beschwerdemöglichkeit an den Staatsrat bleibt vorbehalten.
 
 # 2 Pflichten und Befugnisse der Gemeinden
 
-###### Art. 11 Verantwortung der Gemeinde
+###### Art. 10 Verantwortung der Gemeinde
 
-<sup>1</sup> Die Überwachung der Trinkwasserversorgungen in den Gemeinden obliegt dem Gemeinderat. Die Gemeinden sind verantwortlich für die Qualität des Trinkwassers aller öffentlichen und privaten Trinkwasserversorgungen.
+<sup>1</sup> Die Überwachung der Trinkwasserversorgung in den Gemeinden obliegt dem Gemeinderat. Die Gemeinden sind verantwortlich für die Qualität des Wassers aller öffentlichen Versorgungsnetze, einschliesslich jener der Genossenschaften, oder des Wassers aus privaten Netzen.
 
-###### Art. 12 Fassungsprojekte
+###### Art. 11 Bau, Installation oder Änderung einer Anlage
 
-<sup>1</sup> Trinkwasserprojekte, handle es sich um neue oder um die Erneuerung von bestehenden Anlagen, dürfen nur mit Genehmigung der Kantonalen Laboratoriums und des Sanitätstechnischen Amtes ausgeführt werden.
+<sup>1</sup> Für den Bau, die Installation oder Änderung einer Trinkwasserversorgungsanlage einer Gemeinde, einer Genossenschaft oder einer Privatversorgung ist eine vorgängige Meldung bei der Dienststelle für Verbraucherschutz erforderlich.
 
-<sup>2</sup> Genossenschaften haben die Projekte dem Gemeinderat zu unterbreiten, welcher dieselben nach Einsicht mit ihrem Antrag an das Kantonale Laboratorium weiterleitet.
+###### Art. 12 Durchführung der Arbeiten
 
-<sup>3</sup> Projekte für Quellfassungen, Grundwasserbohrungen oder andere Trinkwasser-Anlagen, für welche allfällige kantonale oder eidgenössische Beiträge beansprucht werden, werden nach Prüfung und Ausführung der notwendigen Analysen durch das Kantonale Laboratorium an das zuständige Departement weitergeleitet. Durch Beschluss des Staatsrates kann ein Projekt abgelehnt werden, wenn die Akten ergeben, dass einer Lösung im Sinne von Artikel 4 dieses Beschlusses der Vorzug zu geben ist.
+<sup>1</sup> Projekte von Trinkwasserfassungen und -anlagen im Allgemeinen sind gemäss den geltenden Weisungen der Fachbranche auszuführen.
 
-###### Art. 13 Ausführung der Projekte
+<sup>2</sup> Neue Anlagen dürfen erst nach Genehmigung durch die Dienststelle für Verbraucherschutz in Betrieb genommen werden.
 
-<sup>1</sup> Für die Ausführung der Projekte von Trinkwasserfassungen und Anlagen im allgemeinen sind die geltenden Leitsätze des Schweizerischen Vereins von Gas- und Wasserfachmännern massgebend.
+###### Art. 13 Qualitätssicherung und Selbstkontrolle
 
-<sup>2</sup> Die Inbetriebsetzung neuer Trinkwasseranlagen darf erst nach Anerkennung durch das Sanitätstechnische Amt erfolgen.
+<sup>1</sup> Im Rahmen der Qualitätssicherung muss jede Trinkwasserversorgung über ein angepasstes Selbstkontrollkonzept verfügen.
 
-###### Art. 14 Schutzzone
+<sup>2</sup> Das Selbstkontrollkonzept ist entsprechend der Lebensmittelgesetzgebung und den Weisungen der Fachbranche zu erstellen. Darin werden die Kontrollvorgaben, die Unterhaltsarbeiten, die Überwachung aller Aufgaben der Wasserversorgung und die Vorschriften betreffend die Grundwasserschutzzonen und Zustrombereiche oberirdischer Gewässer aufgeführt.
 
-<sup>1</sup> Jede Quelle, Fassung oder Pumpanlage, deren Wasser für eine öffentliche Trinkwasserversorgung verwendet werden, sind gegen Verunreinigungen zu schützen und nötigenfalls mit Schutzzonen zu versehen, welche vom Sanitätstechnischen Amt abgegrenzt werden können.
+###### Art. 14 Kontrolle der Wasserqualität
 
-<sup>2</sup> Jedes Gelände, wo Verunreinigungen die Qualität des Wassers einer Quelle, einer Fassung oder einer Pumpanlage beeinflussen können, ist von der Schutzzone zu erfassen.
+<sup>1</sup> Die Gemeinden sind verpflichtet, periodisch Trinkwasserproben aus jeder Fassung analysieren zu lassen. Die Gemeinden müssen den Genossenschaften und den Eigentümern von privaten Versorgungsnetzen entsprechende Anweisungen geben.
 
-<sup>3</sup> Schutzzonen müssen unter Umständen enteignet, umzäunt, sonstwie abgeschlossen oder aufgeforstet werden.
+<sup>2</sup> Die minimale Beprobungsfrequenz richtet sich nach den Weisungen der Fachbranche und nach der Risikoanalyse. Die minimale Frequenz für unbehandeltes Wasser, mit dem weniger als 4'000 Konsumenten versorgt werden, liegt bei zwei Proben pro Jahr.
 
-###### Art. 15 Kontrolle der Anlage
+<sup>3</sup> Die Analyse von behandeltem Trinkwasser (z.B. UV, Chlor, Filtration, Ozonierung usw.) muss vor und nach der Behandlung risikobasiert sein.
 
-<sup>1</sup> Um jeder Verunreinigung des Trinkwassers vorzubeugen, ist von Seiten der verantwortlichen Personen eine dauernde und sorgfältige Überwachung des Einzugsgebietes, der Wasserfassung, der Schutzzonen, der Zuleitungen und der Verteilung unerlässlich.
+<sup>4</sup> Die Eigentümer von Privatquellen lassen ihr Wasser mindestens einmal jährlich im Frühling oder während des Sommers analysieren.
 
-<sup>2</sup> Zu überwachen sind vor allem die Dichtigkeit der Brunnstuben, der Reservoire, der Kontrollschächte und der Leitungen, ferner die Gefährdung des Einzugsgebietes durch Neubauten.
+###### Art. 15 Vorsichtsmassnahmen bei Verunreinigung
 
-<sup>3</sup> Sämtliche Brunnstuben und Reservoire sind periodisch (mindestens zweimal jährlich) zu entleeren und gründlich zu reinigen. Während der Reinigung ist das Wasser abzuleiten.
+<sup>1</sup> Im Rahmen der Qualitätssicherung muss ein Vorgehen bei Trinkwasserverunreinigungen festgelegt werden.
 
-<sup>4</sup> Die öffentlichen Brunnen sind rein und in gutem Zustand zu halten.
+<sup>2</sup> Wird ordnungsgemäss eine Verunreinigung des Trinkwassers festgestellt, müssen die verantwortlichen Organe der Gemeinde unverzüglich folgende Massnahmen ergreifen:
 
-<sup>5</sup> Der Gemeinderat erstellt ein ausführliches Pflichtenheft für die mit der Überwachung beauftragten und verantwortlichen Personen.
+- a) die Dienststelle für Verbraucherschutz benachrichtigen;
+- b) das verunreinigte Wasser wenn möglich aus dem Verteilnetz ableiten;
+- c) die öffentlichen Brunnen abstellen oder Schilder mit der Aufschrift "kein Trinkwasser" anbringen;
+- d) der Bevölkerung mitteilen, dass das Wasser vor Gebrauch abzukochen ist;
+- e) die Anlagen desinfizieren;
+- f) die Ursache abklären und beheben.
 
-###### Art. 16 Wasserkontrolle
+###### Art. 16 Trinkwasserkataster der Gemeinde
 
-<sup>1</sup> Die Gemeinden sind verpflichtet, periodisch das Trinkwasser aller Fassungen durch bakteriologische Analysen kontrollieren zu lassen. Sie erteilen den Genossenschaften sowie den Eigentümern von Privatversorgungen entsprechende Anweisungen.
+<sup>1</sup> Jede Gemeinde erstellt ein Trinkwasserkataster für ihr Gebiet.
 
-<sup>2</sup> Das Wasser öffentlicher Anlagen soll mindestens zweimal jährlich analysiert werden; in Ortschaften, die vorübergehend oder dauernd mehr als 4'000 Einwohner zählen, mindestens sechsmal jährlich.
+<sup>2</sup> Dieses Kataster ist Teil der Selbstkontrolle und umfasst mindestens folgende Punkte:
 
-<sup>3</sup> Behandeltes Trinkwasser (z.B. chloriertes oder ozonisiertes Wasser) muss mindestens einmal im Monat kontrolliert werden. Solches Wasser und die betreffenden Anlagen unterstehen übrigens der permanenten Kontrolle durch die von der Gemeinde beauftragten Personen.
+- a) einen Katasterplan oder eine topografische Landeskarte im Massstab 1:5'000 oder 1:10'000, in welchen die Fassungen, die Reservoire und die Brunnstuben jeder öffentlichen und privaten Trinkwasseranlage eingezeichnet sind;
+- b) ein hydraulisches Schema;
+- c) ein Verzeichnis aller öffentlichen und privaten Fassungen mit Angabe der Namen der Eigentümer und der Ortsnamen der gefassten Quellen mit den Koordinaten der Fassungen;
+- d) die hydrogeologischen und technischen Berichte zu den Wasserversorgungsanlagen;
+- e) die Berichte über chemische und bakteriologische Wasseranalysen;
+- f) die Berichte über die Inspektionen und Kontrollen.
 
-<sup>4</sup> Eigentümer von Privatversorgungen lassen ihr Wasser einmal jährlich im Frühling oder während des Sommers kontrollieren.
+<sup>3</sup> Je ein Exemplar der aktuellen Pläne und des hydraulischen Schemas sind der Dienststelle für Verbraucherschutz zuzustellen.
 
-###### Art. 17 Verunreinigtes Wasser - Vorsichtsmassnahmen
+<sup>4</sup> Die Dienststelle für Verbraucherschutz kann jederzeit Informationen zum Kataster verlangen.
 
-<sup>1</sup> Wird eine Verunreinigung des Trinkwassers einwandfrei festgestellt, so müssen durch die verantwortlichen Organe der Gemeinde die nachfolgend aufgeführten Massnahmen ergriffen werden:
+# 3 Kontrolle durch die Dienststelle für Verbraucherschutz
 
-- a) sofortige Benachrichtigung des Kantonalen Laboratoriums;
-- b) wenn möglich das verunreinigte Wasser vom Verteilungsnetz fernhalten;
-- c) abstellen der öffentlichen Brunnen oder Anbringen von Schildern mit der Aufschrift "Kein Trinkwasser";
-- d) umgehende Aufforderung an die Bevölkerung, das Wasser vor Gebrauch zu kochen;
-- e) Desinfektion der Anlagen.
+###### Art. 17 Befugnisse der Dienststelle für Verbraucherschutz
 
-###### Art. 18 Trinkwasser Kataster der Gemeinde
+<sup>1</sup> Der Dienststelle für Verbraucherschutz obliegen folgende Aufgaben:
 
-<sup>1</sup> Jede Gemeinde erstellt über ihre gesamten Wasserversorgungsanlagen ein Trinkwasser-Kataster.
+- a) Genehmigung von Fassungsplänen und technischen Anlagen im Allgemeinen, denen ein Projekt betreffend die Ausscheidung der Schutzzonen für unterirdische Gewässer beigelegt ist. Diese sind nach den Anforderungen der kantonalen Dienststelle, die für den Gewässerschutz zuständig ist zu erstellen;
+- b) Inspektion der Unterlagen der Selbstkontrolle sowie Überprüfung der Richtlinien betreffend die Anwendung der Vorschriften der Schutzzonen und Perimeter unterirdischer Gewässer, sowie den Schutz der Zustrombereiche oberirdischer Gewässer;
+- c) Kontrolle des Unterhalts der Trinkwasserfassungen und der anderen diesbezüglichen Anlagen;
+- d) Durchführung der bakteriologischen Analysen der Wasserproben gemäss Artikel 14 der vorliegenden Verordnung;
+- e) offizielle periodische Trinkwasserkontrolle im Rahmen der Lebensmittelkontrolle;
+- f) Koordination der Aspekte, die mit dem planerischen Schutz des Wassers zusammenhängen, mit der kantonalen Dienststelle, die für den Gewässerschutz zuständig ist, um die Trinkwasserqualität im Einzugsgebiet zu gewährleisten.
 
-<sup>2</sup> Das Kataster, welches bis 31. Dezember 1969 zu erstellen und in der Folge dauernd nachzuführen ist, enthält:
+###### Art. 18 Mitteilung der Ergebnisse
 
-- a) einen Katasterplan oder eine topographische Landeskarte im Massstab 1:5'000 oder 1:10'000, in welchen die Fassungen, die Reservoire und die Brunnstuben jeder öffentlichen und privaten Installation eingezeichnet sind. Die Pläne werden durch ein zuständiges Baubüro auf weissem Grund ausgeführt;
-- b) ein Verzeichnis aller Fassungen mit Angaben der Eigentümer und dem Ortsnamen der Fassungen;
-- c) die geologischen und technischen Expertenberichte betreffend die Wasserversorgungen;
-- d) die Berichte über chemische und bakteriologische Wasseruntersuchungen;
-- e) die Berichte über die Besichtigungen und Kontrollen der Anlage.
+<sup>1</sup> Die Analyseergebnisse sowie die gegebenenfalls zu ergreifenden Massnahmen werden den Interessierten, den betroffenen Dienststellen des Staates, namentlich der kantonalen Dienststelle, die für den Gewässerschutz zuständig ist und auf jeden Fall der Gemeindebehörde mitgeteilt.
 
-<sup>3</sup> Ein Exemplar der Pläne und des in diesem Artikel verlangten Verzeichnisses sind bis 31. Dezember 1969 dem Kantonalen Laboratorium zu überreichen.
+###### Art. 19 Trinkwasserkataster
 
-# 3 Ausübung der Kontrolle durch das Kantonale Laboratorium
+<sup>1</sup> Die Dienststelle für Verbraucherschutz ist im Besitz des Trinkwasserkatasters der Gemeinden.
 
-###### Art. 19 Befugnisse des Kant. Laboratoriums
+<sup>2</sup> Dieses Kataster enthält:
 
-<sup>1</sup> Im Sinne der Artikel 260 und 261 der eidgenössischen Lebensmittelverordnung vom 26. Mai 1936 obliegen dem Kantonalen Laboratorium folgende Aufgaben:
-
-- a) die Genehmigung von Fassungsplänen und von Projekten der Anlagen im allgemeinen, nachdem diese von Sanitätstechnischen Amt geprüft worden sind;
-- b) die Kontrolle der Quellfassungen und sämtlicher Anlagen für Trinkwasser;
-- c) die Ausführung der Analysen aller Wasserproben, welche laut Artikel 16 dieses Beschlusses erhoben werden;
-- d) die allgemeine offizielle Kontrolle des Trinkwassers. Die Probeentnahme erfolgt durch die Chemiker des Kantonalen Laboratoriums, durch den kantonalen Lebensmittelinspektor oder durch die Ortsexperten.
-
-###### Art. 20 Mitteilung der Resultate
-
-<sup>1</sup> Die Interessenten und in jedem Fall die Gemeindebehörde werden von den Analysenergebnissen und den zu ergreifenden Massnahmen unverzüglich in Kenntnis gesetzt.
-
-###### Art. 21 Beanstandete Anlagen
-
-<sup>1</sup> Entspricht eine Trinkwasserversorgung nicht den hygienischen Anforderungen, so erteilt das Kantonale Laboratorium den Interessenten eine Frist, um die nötigen Arbeiten nach den Leitsätzen des Schweizerischen Vereins von Gas- und Wasserfachmännern auszuführen.
-
-<sup>2</sup> Die Benützung von Trinkwasseranlagen kann bis zur Behebung der Übelstände verboten werden.
-
-###### Art. 22 Kantonales Trinkwasser-Kataster
-
-<sup>1</sup> Das Kantonale Laboratorium erstellt ein Trinkwasser-Kataster sämtlicher Trinkwasserversorgungen des Kantons.
-
-<sup>2</sup> Das Kataster enthält dieselbe Aktensammlung wie dasjenige der Gemeinden.
+- a) die Berichte über die chemischen und bakteriologischen Wasseranalysen;
+- b) die Berichte über die Inspektionen und Kontrollen der Anlagen;
+- c) ein Exemplar der aktuellen Pläne;
+- d) ein hydraulisches Schema.
 
 # 4 Kosten der Kontrollen
 
-###### Art. 23 Tarif
+###### Art. 20 Tarif
 
-<sup>1</sup> Die Kosten der Kontrollen werden nach dem Gebühren-Tarif für amtliche Lebensmittel-Untersuchungsanstalten verrechnet.
+<sup>1</sup> Die Kosten der Kontrollen werden nach dem Tarif der offiziellen Labors für Lebensmittelkontrollen verrechnet.
 
-###### Art. 24 Kosten zu Lasten der Interessenten
+###### Art. 21 Kosten zu Lasten des Staates
 
-<sup>1</sup> Folgende, sich aus der Kontrolle ergebende Kosten, gehen zu Lasten der Interessenten:
+<sup>1</sup> Die Kosten der amtlichen Kontrollen gemäss Artikel 17 Buchstaben b, c und e der vorliegenden Verordnung gehen zu Lasten des Staates, wenn diese Kontrollen zu keinen Beanstandungen führen.
 
-- a) die Kosten welche sich aus der Prüfung neuer Projekte, einschliesslich der Analysen, ergeben;
-- b) die Kosten der nach Artikel 16 dieses Beschlusses periodisch auszuführenden bakteriologischen Analysen;
-- c) die Kosten der durch das Kantonale Laboratorium ausgeführten Kontrollen, wenn diese Kontrollen zur Beanstandung des Wassers oder der Anlage führen;
-- d) die Kosten, welche sich durch die Erstellung des Trinkwasser-Katasters laut Artikel 18 dieses Beschlusses ergeben.
+###### Art. 22 Kosten zu Lasten der Interessierten
 
-###### Art. 25 Kosten zu Lasten des Staates
+<sup>1</sup> Die Kosten der folgenden Kontrollen gehen zu Lasten der Interessierten:
 
-<sup>1</sup> Die kosten der offiziellen Kontrollen laut Artikel 19 Buchstaben b und c gehen zu Lasten des Staates, wenn diese Kontrollen zu keiner Beanstandung Anlass geben.
+- a) Prüfung neuer Fassungsprojekte, einschliesslich der Analysekosten;
+- b) periodische bakteriologische Analysen (Selbstkontrolle) gemäss Artikel 14 der vorliegenden Verordnung;
+- c) offizielle Kontrollen, welche von der Dienststelle für Verbraucherschutz durchgeführt werden, wenn die Kontrollen zur Beanstandung einer Anlage oder des Wassers führen.
 
-# 5 Strafbestimmungen
+# 5 Straf- und Schlussbestimmungen
 
-###### Art. 26 Strafen
+###### Art. 23 Sanktionen
 
-<sup>1</sup> Wer in seiner Eigenschaft als verantwortliche Person einer Trinkwasseranlage die Verunreinigung des Trinkwassers duldet; wer den Betrieb einer zur allgemeinen Versorgung mit Trinkwasser dienenden Anstalt oder Anlage hindert, stört oder gefährdet; wer die Kontrollen verhindert oder erschwert; wird gemäss Artikel 38 und 40 des Bundesgesetzes, betreffend den Verkehr mit Lebensmitteln und Gebrauchsgegenständen vom 8. Dezember 1905 bestraft.
+<sup>1</sup> Widerhandlungen gegen die vorliegende Verordnung werden gemäss dem Bundesgesetz über Lebensmittel und Gebrauchsgegenstände und dem Bundesgesetz über den Schutz der Gewässer geahndet.
 
-<sup>2</sup> Übertretungen gegen Bestimmungen des vorliegenden Beschlusses werden mit Busse bis zu 500 Franken bestraft.
+###### Art. 24
 
-<sup>3</sup>
+<sup>1</sup> Das Departement für Gesundheit, Soziales und Kultur wird mit dem Vollzug der vorliegenden Verordnung beauftragt.
 
-###### Art. 27 \* …
-
-###### Art. 28 Polizeidepartement
-
-<sup>1</sup> Das Polizeidepartement untersucht:
-
-- a) Zuwiderhandlungen gegen die Artikel 38 und 40 des Lebensmittelgesetzes (Art. 26 Abs. 1, 2 und 3 dieses Beschlusses), wenn es eine Busse bis 300 Franken als genügend erachtet. Schwere Fälle werden gemäss Artikel 27 Absatz 1 dem Kantonsgericht überwiesen;
-- b) Übertretungen gegen Bestimmungen des vorliegenden Beschlusses.
-
-<sup>2</sup> Die Busse wird durch den Departementsvorsteher oder, gestützt auf ausdrückliche Delegation, durch den Dienstchef verhängt.
-
-<sup>3</sup> Der Bussenentscheid kann binnen zehn Tagen an den Staatsrat weitergezogen werden.
-
-# 6 Schlussbestimmungen
-
-###### Art. 29
-
-<sup>1</sup> Das Polizeidepartment ist mit der Ausführung dieses Beschlusses, welcher denjenigen vom 3. Februar 1942 aufhebt, beauftragt.
-
-###### Art. 30
-
-<sup>1</sup> Dieser Beschluss tritt nach seiner Veröffentlichung im Amtsblatt sofort in Kraft.
-
-CSW RO/AGS 1969 f 117 | d 148
+CSW BO/Abl. 53/2016
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| 08.01.1969 | 24.01.1969 | Erlass | Erstfassung | RO/AGS 1969 f 117 \| d 148 |
-| 13.05.1992 | 01.01.1993 | Art. 27 | aufgehoben | RO/AGS 1992 f 99 \| d 103 |
+| 21.12.2016 | 01.02.2017 | Erlass | Erstfassung | BO/Abl. 53/2016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| Erlass | 08.01.1969 | 24.01.1969 | Erstfassung | RO/AGS 1969 f 117 \| d 148 |
-| Art. 27 | 13.05.1992 | 01.01.1993 | aufgehoben | RO/AGS 1992 f 99 \| d 103 |
+| Erlass | 21.12.2016 | 01.02.2017 | Erstfassung | BO/Abl. 53/2016 |
