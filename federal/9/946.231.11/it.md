@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordinanza del 29 novembre 2002 sul commercio internazionale di diamanti grezzi (Ordinanza sui diamanti)"
 lang: "it"
-version: "2015-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20151115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20151115-it-pdf-a.pdf"
+version: "2017-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20170201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20170201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul commercio internazionale di diamanti grezzi
 946.231.11
 
 (Ordinanza sui diamanti)
-del 29 novembre 2002 (Stato 15 novembre 2015)
+del 29 novembre 2002 (Stato 1° febbraio 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi;
@@ -292,6 +292,7 @@ Togo
 Turchia
 Ucraina
 Unione europea
+Venezuela
 Vietnam
 Zimbabwe
 
@@ -310,5 +311,5 @@ nov. 2006 (RU 2006 4865), del 19 feb. 2007 (RU 2007 509), del 24 mag. 2007 (RU 2
 2423), del 28 ago. 2007 (RU 2007 4155), dell’11 dic. 2007 (RU 2007 6877), del 27 gen.
 2009 (RU 2009 489), del 30 gen. 2012 (RU 2012 613), del 26 ott. 2012 (RU 2012 5853),
 del del 25 mar. 2013 (RU 2013 951), del 1° giu. 2013 (RU 2013 2153), del 23 set. 2013
-(RU 2013 3271), dell’11 nov. 2014 (RU 2014 3707) e del 15 ott. 2015, in vigore dal 15
-nov. 2015 (RU 2015 4063).
+(RU 2013 3271), dell’11 nov. 2014 (RU 2014 3707), del 15 ott. 2015 (RU 2015 4063) e
+del 21 dic. 2016, in vigore dal 1° feb. 2017 (RU 2017 29).

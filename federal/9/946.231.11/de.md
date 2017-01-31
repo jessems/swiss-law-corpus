@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Verordnung vom 29. November 2002 über den internationalen Handel mit Rohdiamanten (Diamantenverordnung)"
 lang: "de"
-version: "2015-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20151115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20151115-de-pdf-a.pdf"
+version: "2017-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20170201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20170201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ mit Rohdiamanten
 946.231.11
 
 (Diamantenverordnung)
-vom 29. November 2002 (Stand am 15. November 2015)
+vom 29. November 2002 (Stand am 1. Februar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021,
@@ -273,8 +273,8 @@ Laos
 Lesotho
 Libanon
 Liberia
-
 Malaysia
+
 Mali
 Mauritius
 Mexiko
@@ -297,16 +297,17 @@ Thailand
 Togo
 Türkei
 Ukraine
+Venezuela
 Vereinigte Arabische Emirate
 Vereinigte Staaten von Amerika
 Vietnam
 Zentralafrikanische Republik
 
 Der Handel mit Rohdiamanten ist auch mit dem Chinesischen Taipei gestattet.
+
 10
 
-Fassung gemäss Ziff. I der V des WBF vom 20. Mai 2003 (AS 2003 1200). Bereinigt
-gemäss Ziff. I der V des WBF vom 28. Aug. 2003 (AS 2003 3260), vom 22. Sept. 2003
+Fassung gemäss Ziff. I der V des WBF vom 20. Mai 2003 (AS 2003 1200). Bereinigt gemäss Ziff. I der V des WBF vom 28. Aug. 2003 (AS 2003 3260), vom 22. Sept. 2003
 (AS 2003 3493), vom 20. Okt. 2003 (AS 2003 3771), vom 13. Nov. 2003
 (AS 2003 4075), vom 4. Mai 2004 (AS 2004 2415), vom 30. Juni 2004 (AS 2004 3387),
 vom 13. Juli 2004 (AS 2004 3449), vom 15. Aug. 2005 (AS 2005 4389), vom
@@ -315,8 +316,8 @@ vom 13. Juli 2004 (AS 2004 3449), vom 15. Aug. 2005 (AS 2005 4389), vom
 vom 11. Dez. 2007 (AS 2007 6877), vom 27. Jan. 2009 (AS 2009 489), vom
 30. Jan. 2012 (AS 2012 613), vom 26. Okt. 2012 (AS 2012 5835), vom 25. März 2013
 (AS 2013 951), vom 1. Juni 2013 (AS 2013 2153), vom 23. Sept. 2013 (AS 2013 3271),
-vom 11. Nov. 2014 (AS 2014 3707) und vom 15. Okt. 2015, in Kraft seit 15. Nov. 2015
-(AS 2015 4063).
+vom 11. Nov. 2014 (AS 2014 3707), vom 15. Okt. 2015 (AS 2015 4063) und vom
+21. Dez. 2016, in Kraft seit 1. Febr. 2017 (AS 2017 29).
 
 5
 
