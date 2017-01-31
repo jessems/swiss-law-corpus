@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 65.01"
 title: "Règlement d’exécution de la loi sur les cimetières"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/170588/fr"
+version: "2017-02-01"
+source: "https://www.lexfind.ch/tolv/170590/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30960"
 format: "pdf"
 ---
@@ -125,14 +125,20 @@ Chapitre V(2)
 Art. 23(2)
 
 Chapitre VI Pompes funèbres
-Art. 24(14)
+Art. 24(16) Formation ou expérience professionnelle de l'entrepreneur
+L'entrepreneur de pompes funèbres doit être au bénéfice d'un brevet fédéral d'entrepreneur/entrepreneuse de pompes funèbres délivré par le Secrétariat d’Etat à la formation, à la
+recherche et à l’innovation, ou au bénéfice d'une expérience d'au moins 5 ans dans une entreprise de pompes funèbres.
 Art. 25 Registre
 1 L’entrepreneur tient régulièrement à jour un registre des personnes décédées de l’inhumation desquelles il est chargé.
 2 Ce registre doit contenir :
 a) les nom, prénoms, profession, âge et domicile de la personne décédée;
 b) le lieu du décès;
 c) la date et le lieu de l’inhumation.
-Art. 26(14)
+Art. 26(16) Respect des règles et usages professionnels
+1 L'entrepreneur et son personnel doivent, en toutes circonstances, observer une conduite conforme à la décence et au respect dus aux morts.
+2 Dans le contact avec les familles en deuil, ils font preuve de la discrétion et des égards exigés par les circonstances.
+3 Ils veillent à accomplir les soins mortuaires dans le respect de la dignité de la personne décédée.
+4 Au cours des services, cérémonies et convois funèbres, ils respectent les consignes qui leur sont données par le personnel communal et par les familles.
 Art. 27 Avis du décès
 Tout entrepreneur de pompes funèbres chargé de faire la déclaration d’un décès à l’officier de l’état civil doit présenter une procuration écrite.
 
@@ -196,12 +202,14 @@ R d’exécution de la loi sur les cimetières
 01.10.2013
 
 15.05.2014
+11.01.2017
 
 15.05.2014
+01.02.2017
 
 Modifications :
 1. n.t. : 6/2b
-Création du RSG
+Création du rs/GE
 2. n.t. : chap. II, 10-14, 15;
 a. : chap. III, 16-17, chap. V, 23
 3. n. : 7/4
@@ -219,3 +227,4 @@ a. : chap. III, 16-17, chap. V, 23
 n.t. : 3, 4/2, 11/2, 11/4, 11/6, 11/7, 12, 13/2, 14, 18, 20/1, 21;
 a. : 7/2 (d. : 7/3-4 >> 7/2-3), 9, 10, 11/3 ( d. : 11/4-8 >> 11/3-7), 13/1 ( d. : 13/2-3 >> 13/1-2), 15, 20/1 ( d. : 20/2-3 >> 20/1‑2), 22, 24, 26, 28
 15. n.t. : rectification selon 7C/1, B 2 05 (20/1)
+16. n. : 24, 26
