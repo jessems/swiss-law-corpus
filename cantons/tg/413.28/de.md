@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "413.28"
 title: "Vereinbarung über die Thurgauisch-Schaffhauserische Maturitätsschule für Erwachsene"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/413.28/versions/778/show_as_json"
+version: "2017-02-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/413.28/versions/1361/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17661"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vereinbarung über die Thurgauisch-Schaffhauserische Maturitätsschule für Erwachsene[^1]
 
-vom 13.04.1993 (Stand 01.01.2005)
+vom 13.04.1993 (Stand 01.02.2017)
 
 Die Kantone Thurgau und Schaffhausen
 
@@ -31,7 +31,7 @@ vereinbaren:
 
 <sup>1</sup> Die Maturitätsschule führt Erwachsene zur Maturität und erteilt ihnen nach erfolgreichem Abschluss ein schweizerisch anerkanntes Maturitätszeugnis.
 
-<sup>2</sup> Sie führt einen Kurs zur Vorbereitung von Personen mit einer Berufsmaturität auf die schweizerisch anerkannte Ergänzungsprüfung zur generellen Zulassung für universitäre Hochschulen.
+<sup>2</sup> Sie führt einen Kurs zur Vorbereitung von Personen mit einer Berufs- oder Fachmaturität auf die schweizerisch anerkannte Ergänzungsprüfung zur generellen Zulassung für universitäre Hochschulen. \*
 
 ###### § 3 Schulort
 
@@ -68,7 +68,7 @@ vereinbaren:
 - f. Beurteilung von Rekursen gegen Entscheide unterer Organe der Schule;
 - g. Überwachung der Schulführung durch Schulbesuche;
 - h. Bewilligung der zu führenden Klassen;
-- i. \* Regelung des Kurses zur Vorbereitung auf die schweizerisch anerkannte Ergänzungsprüfung für Personen mit einer Berufsmaturität;
+- i. \* Regelung des Kurses zur Vorbereitung auf die schweizerisch anerkannte Ergänzungsprüfung für Personen mit einer Berufs- oder Fachmaturität;
 - k. Wahl der Experten für die Maturitätsprüfungen;
 - l. Abschluss von Verträgen;
 - m. Erlass besonderer Disziplinar- und Ordnungsvorschriften für Studierende.
@@ -155,9 +155,11 @@ vereinbaren:
 |---|---|---|---|---|
 | Erlass | 13.04.1993 | 01.01.1994 | Erstfassung | 40/1993 |
 | § 2 | 26.10.2004 | 01.01.2005 | geändert | 44/2004 |
+| § 2 Abs. 2 | 17.01.2017 | 01.02.2017 | geändert | 3/2017 |
 | § 4 | 26.10.2004 | 01.01.2005 | aufgehoben | 44/2004 |
 | § 6 Abs. 2, b. | 26.10.2004 | 01.01.2005 | geändert | 44/2004 |
 | § 6 Abs. 2, i. | 26.10.2004 | 01.01.2005 | geändert | 44/2004 |
+| § 6 Abs. 2, i. | 17.01.2017 | 01.02.2017 | geändert | 3/2017 |
 
 [^1]: Vom RR des Kantons Thurgau am 13. April 1993, vom GR des Kantons Schaffhausen am 20. September 1993 genehmigt.
 [^2]: 177.22
