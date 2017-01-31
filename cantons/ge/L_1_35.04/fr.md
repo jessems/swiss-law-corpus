@@ -1,20 +1,22 @@
 ---
 jurisdiction: "GE"
 number: "L 1 35.04"
-title: "Annexe au règlement d’application de la loi générale sur les zones de développement (RGZD2)Règlement de quartierProjet type"
+title: "Annexe au règlement d’application de la loi générale sur les zones de développement (RGZD2) Règlement de quartier Projet type"
 lang: "fr"
-version: "2015-12-23"
-source: "https://www.lexfind.ch/tolv/176746/fr"
+version: "2017-02-01"
+source: "https://www.lexfind.ch/tolv/176748/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31536"
 format: "pdf"
 ---
 
 Annexe au règlement d’application de la loi
 générale sur les zones de développement
-(RGZD2)Règlement de quartierProjet type
+(RGZD2)
 
 L 1 35.04
 
+Règlement de quartier
+Projet type
 Tableau historique
 du 20 décembre 1978
 
@@ -56,9 +58,9 @@ Chapitre II Conditions financières et foncières
 Art. 8 Equipement privé
 Les frais d’aménagement extérieur et d’équipement des terrains privés (voies d’accès, canalisations, espaces verts, notamment) sont à la charge exclusive des constructeurs.
 Art. 9 (3) Equipement public
-1 Les constructeurs sont tenus de participer au coût des travaux et aménagements d’utilité publique (voies de communication publiques et leur canalisation) par le paiement d’une taxe
-calculée en fonction de l’importance et de la destination des constructions et installations, selon les modalités fixées par le règlement d'application de la loi générale sur les zones de
-développement, du 20 décembre 1978.
+1 Les constructeurs sont tenus de participer au coût des travaux de réalisation, de modification ou d'adaptation des voies de communication publiques, en particulier celles prévues par
+le programme d’équipement tel que défini à l’article 3, alinéa 3, lettre a, de la loi, selon les modalités fixées par le règlement d'application de la loi générale sur les zones de
+développement, du 20 décembre 1978. (10)
 2 Sont réservées les contributions prévues par la loi sur les eaux, du 5 juillet 1961.
 Art. 10 Hors-ligne
 Les emprises nécessaires à l’élargissement, la correction ou la création de voies publiques sont en principe cédées gratuitement à l’Etat ou à la commune.
@@ -69,11 +71,11 @@ Art. 12(1)
 Art. 13(1) Compensation
 Lorsque les conditions de l’article 1, alinéas 3 et 4 de l’article 11 ne peuvent être réalisées immédiatement et s’il n’en résulte pas de gêne pour la suite des opérations, il peut y être
 renoncé moyennant compensation financière destinée à assurer l’exécution ultérieure de ces conditions.
-Art. 14(3) Paiement
-1 Le paiement des participations et compensations prévues aux articles 9 et 13 est exigible au plus tard lors de l'ouverture du chantier de construction découlant de l'autorisation de
-construire considérée.
-2 Toutefois, conformément à l’article 3, alinéa 10, de la loi, en cas de défaillance de la commune relative à son obligation d’équiper, et dans les cas où les propriétaires font l’avance des
-frais d’équipement nécessaires, la taxe d’équipement n’est exigible :
+Art. 14(10) Paiement
+1 Le paiement des contributions et compensations prévues aux articles 9 et 13 est exigible au plus tard lors de l'ouverture du chantier de construction découlant de l'autorisation de
+construire considérée. Pour le paiement des participations, la décision de taxation peut toutefois prévoir un autre terme.
+2 Toutefois, conformément à l’article 3C, alinéa 3, de la loi, en cas de défaillance de la commune relative à son obligation d’équiper, et dans les cas où les propriétaires font l’avance
+des frais d’équipement nécessaires, la taxe d’équipement n’est exigible :
 a) qu’après l’achèvement des travaux d’équipement à charge de la commune et
 b) qu’après remboursement par la commune des avances de frais faites par les propriétaires, y compris les intérêts.
 Art. 15 Loyers ou prix
@@ -109,6 +111,7 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 23.12.2015
+11.01.2017
 
 19.10.1989
 01.01.1994
@@ -119,6 +122,7 @@ Entrée en vigueur
 03.09.2012
 15.05.2014
 23.12.2015
+01.02.2017
 
 Modifications :
 1. n.t. : 1, 7/2, 13; a. : 12, 17
@@ -130,3 +134,4 @@ Modifications :
 7. n.t. : rectification selon 7C/1, B 2 05 (1/2, 6)
 8. n.t. : rectification selon 7C/1, B 2 05 (1/2, 6)
 9. n.t. : rectification selon 7C/1, B 2 05 (3/3)
+10. n.t. : 9/1, 14
