@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "400a"
 title: "Gesetz über die Volksschulbildung"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/54037/de"
+version: "2017-02-01"
+source: "https://www.lexfind.ch/tolv/54038/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10156"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 400a
 Gesetz
 über die Volksschulbildung
 (VBG)
-vom 22. März 1999 (Stand 1. August 2016)
+vom 22. März 1999 (Stand 1. Februar 2017)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 21. November 1997 1,
@@ -597,7 +597,7 @@ Der Kanton erbringt das kantonale Volksschulangebot als Träger selber oder durc
 4
 
 Die Gemeinden erbringen das kommunale Volksschulangebot als Trägerinnen selber
-oder durch den Zusammenschluss mehrerer Gemeinden; sie können es an öffentlich-rechtliche oder privatrechtliche Dritte als Leistungserbringer übertragen.
+oder durch den Zusammenschluss mehrerer Gemeinden; sie können es an öffentlichrechtliche oder privatrechtliche Dritte als Leistungserbringer übertragen.
 5
 
 Der Kantonsrat kann durch Dekret neue Sonderschulen errichten und bestehende aufheben. *
@@ -990,15 +990,33 @@ Der Regierungsrat kann zu diesem Zweck ein Unternehmen gründen, sich an einem b
 Er wird ermächtigt, die für die Verselbständigung des Lehrmittelverlages, für den Zusammenschluss mit anderen Lehrmittelverlagen, für die Beteiligung an einem neuen
 Lehrmittel-Unternehmen oder für andere Verträge erforderlichen Mittel in eigener Kompetenz zu sprechen.
 
+§ 49b *
+
+Schuladministration
+Der Kanton und die Gemeinden sorgen gemeinsam für die einheitliche elektronische
+Erfassung und Bearbeitung der schuladministrativen Daten.
+1
+
+2
+
+Der Kanton stellt den Gemeinden dafür unentgeltlich die Software zur Verfügung und
+wartet diese. Die übrigen Kosten tragen die Gemeinden.
+3
+
+Die zuständige Dienststelle erlässt für die einheitliche Anwendung Weisungen.
+
 § 50
 1
+2
 
 Interessenvertretung
 Der Verband Luzerner Gemeinden wählt eine Volksschuldelegation.
 
-2
-
 Die Volksschuldelegation vertritt die allgemeinen Interessen der Gemeinden im Bereich der Volksschule.
+
+Nr. 400a
+
+17
 
 11 Private Anbieterinnen
 § 51
@@ -1007,10 +1025,6 @@ Begriff
 Private Anbieterinnen sind Schulen und Institutionen mit einer privaten Trägerschaft
 oder Personen, die Privatunterricht erteilen.
 1
-
-Nr. 400a
-
-17
 
 § 52
 1
@@ -1061,6 +1075,10 @@ Förderung der Zusatzangebote
 Der Kanton kann Zusatzangebote zur Volksschule, die dem Erreichen der Bildungsziele dienen, fördern.
 1
 
+18
+
+Nr. 400a
+
 § 55a *
 
 Frühe Sprachförderung
@@ -1072,11 +1090,6 @@ im Jahr vor dem obligatorischen Schuleintrittsalter ein Angebot der frühen Spra
 
 Soweit angezeigt, klären die Gemeinden im Jahr vor dem freiwilligen Kindergartenjahr
 den Stand der Deutschkenntnisse der Kinder ab.
-
-18
-
-Nr. 400a
-
 3
 
 Die frühe Sprachförderung kann von den Gemeinden im Rahmen des ersten freiwilligen Kindergartenjahres, der bestehenden Strukturen der vorschulischen Angebote (z.B.
@@ -1122,6 +1135,14 @@ Der freiwillige Schulsport richtet sich nach dem Gesetz über die Förderung von
 und Bewegung (Kantonales Sportförderungsgesetz) vom 9. Dezember 2013 4.
 1
 
+4
+
+SRL Nr. 804a
+
+Nr. 400a
+
+19
+
 § 58
 
 Ausserschulische musische Erziehung
@@ -1136,13 +1157,6 @@ Der Kanton kann Beiträge an die ausserschulische musische Erziehung, wie Kinder
 
 Der Regierungsrat regelt die Förderung der ausserschulischen musischen Erziehung in
 einer Verordnung.
-4
-
-SRL Nr. 804a
-
-Nr. 400a
-
-19
 
 13 Finanzen
 § 59
@@ -1183,6 +1197,10 @@ Tagesstrukturen sind die finanziellen Verhältnisse der Erziehungsberechtigten z
 
 Der Regierungsrat und die Gemeinderäte erlassen die Gebührentarife in ihren Zuständigkeitsbereichen. *
 
+20
+
+Nr. 400a
+
 § 61
 
 Abgeltung zwischen Gemeinden
@@ -1199,11 +1217,6 @@ Für den Besuch von regionalen Schulzentren der Sekundarstufe I, von Förderange
 Der Regierungsrat legt die Höhe der Abgeltung fest, sofern sich die Wohnortsgemeinde
 und die Standortgemeinde oder die Träger der Förderangebote und der schulischen
 Dienste nicht einigen können.
-
-20
-
-Nr. 400a
-
 4
 
 An die Kosten der Sonderschulung gemäss § 7 entrichten die Gemeinden Beiträge im
@@ -1242,21 +1255,22 @@ Der Kanton kann Beiträge an private Anbieterinnen ausrichten.
 
 Der Regierungsrat regelt das Nähere in einer Verordnung.
 
+Nr. 400a
+
+21
+
 14 Disziplinar-, Straf- und
 Rechtsmittelbestimmungen
 § 63
 1
-2
 
 Disziplinar- und Strafbestimmungen
 Der Regierungsrat erlässt eine Disziplinar- und Strafordnung für die Volksschule.
 
+2
+
 Er kann in Verordnungen für Verstösse gegen Bestimmungen dieses Gesetzes oder gegen Verordnungsbestimmungen, die gestützt auf dieses Gesetz erlassen werden, Bussen
 bis zu 3000 Franken vorsehen.
-
-Nr. 400a
-
-21
 
 § 64
 
@@ -1291,7 +1305,22 @@ Besondere Bestimmungen in den übrigen Bereichsgesetzen bleiben vorbehalten.
 
 § 66
 
+5
+6
+7
+8
+
 Änderung des Gemeindegesetzes8
+
+SRL Nr. 40
+G XIV 361 (SRL Nr. 400)
+G XIV 361 (SRL Nr. 400)
+Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
+betreffend Fremdänderungen aus dem Erlass entfernt.
+
+22
+
+Nr. 400a
 
 § 67
 
@@ -1318,22 +1347,8 @@ widersprechen.
 Die Gemeinden haben das zweijährige Kindergartenangebot innert fünf Jahren seit Inkrafttreten der Änderung dieses Gesetzes vom 24. Januar 2011 zu realisieren. *
 
 § 67a *
-5
-6
-7
-8
 
 …
-
-SRL Nr. 40
-G XIV 361 (SRL Nr. 400)
-G XIV 361 (SRL Nr. 400)
-Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
-betreffend Fremdänderungen aus dem Erlass entfernt.
-
-22
-
-Nr. 400a
 
 § 67b *
 
@@ -1716,6 +1731,7 @@ Element
 § 48 Abs. 2, i.
 § 48 Abs. 2, j.
 § 49a
+§ 49b
 § 55a
 § 56
 § 56 Abs. 4
@@ -1778,6 +1794,7 @@ Beschlussdatum
 14.03.2016
 14.03.2016
 19.03.2007
+07.11.2016
 14.03.2016
 26.01.2009
 14.03.2016
@@ -1839,6 +1856,7 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.07.2007
+01.02.2017
 01.08.2016
 01.08.2010
 01.08.2016
@@ -1896,6 +1914,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1961,6 +1980,7 @@ G 2016 73
 G 2016 73
 G 2016 73
 G 2007 171
+G 2017-002
 G 2016 73
 G 2010 65
 G 2016 73
@@ -2366,6 +2386,7 @@ Beschlussdatum
 14.03.2016
 14.03.2016
 14.03.2016
+07.11.2016
 
 Nr. 400a
 Inkrafttreten
@@ -2428,6 +2449,7 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+01.02.2017
 
 Element
 § 21 Abs. 3
@@ -2489,6 +2511,7 @@ Element
 § 67b
 Anhang 1
 Anhang 2
+§ 49b
 
 Änderung
 geändert
@@ -2550,6 +2573,7 @@ aufgehoben
 eingefügt
 Inhalt geändert
 Inhalt geändert
+eingefügt
 
 Fundstelle G
 G 2016 73
@@ -2611,6 +2635,7 @@ G 2016 73
 G 2016 73
 G 2016 73
 G 2016 73
+G 2017-002
 
 Nr. 400a-A1
 
