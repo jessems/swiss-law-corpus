@@ -4,8 +4,8 @@ sr: "672.201.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/1711_1759_1753"
 title: "Verordnung 1 des EFD vom 6. Dezember 1967 über die pauschale Steueranrechnung"
 lang: "de"
-version: "2016-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1711_1759_1753/20160201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1711_1759_1753-20160201-de-pdf-a.pdf"
+version: "2017-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1711_1759_1753/20170201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1711_1759_1753-20170201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung 1 des EFD
 
 672.201.1
 
-vom 6. Dezember 1967 (Stand am 1. Februar 2016)
+vom 6. Dezember 1967 (Stand am 1. Februar 2017)
 
 Das Eidgenössische Finanzdepartement (EFD)2,
 gestützt auf die Artikel 9, 10, 11 und 24 der Verordnung vom 22. August 19673
@@ -100,10 +100,12 @@ mit zweijähriger Pränumerandobesteuerung
 Für natürliche Personen und Kollektiv- und Kommanditgesellschaften
 Für die direkte Bundessteuer
 massgebendes Einkommen
-Fr.
 
 Für den Maximalbetrag
 massgebender Steuersatz
+
+Fr.
+
 %
 
 unter 10 000
@@ -135,6 +137,7 @@ von 166 000 bis 182 999
 von 183 000 bis 204 999
 von 205 000 bis 229 999
 von 230 000 bis 254 999
+von 255 000 bis 286 999
 
 3*)
 5
@@ -165,6 +168,7 @@ von 230 000 bis 254 999
 30
 31
 32
+33
 
 10
 
@@ -181,17 +185,17 @@ Doppelbesteuerung
 
 Für die direkte Bundessteuer
 massgebendes Einkommen
-Fr.
 
 Für den Maximalbetrag
 massgebender Steuersatz
+
+Fr.
+
 %
 
-von 255 000 bis 286 999
 von 287 000 bis 331 999
 32 000 und mehr
 
-33
 34
 35
 
@@ -199,27 +203,26 @@ von 287 000 bis 331 999
 
 4
 
-Pauschale Steueranrechnung. V1 des EFD
-
 672.201.1
 
+Pauschale Steueranrechnung. V1 des EFD
+
 II.11 Liste der Vertragsstaaten
-(Gilt für die im Jahr 2015 fällig gewordenen Erträgnisse)12
+
+(Gilt für die im Jahr 2016 fällig gewordenen Erträgnisse)12
 Die pauschale Steueranrechnung ist zurzeit aufgrund der in der nachstehenden Liste
 genannten Doppelbesteuerungsabkommen anzuwenden und wird für die zu jedem
 Vertragsstaat angeführten Erträgnisse und Steuern gewährt.13
-Vertragsstaaten
-Datum des Abkommens
+Vertragsstaaten Datum des Abkommens
 
 Erträgnisse [A1]14
-
-Nicht rückforderbare
-Steuern der Vertragsstaaten % [A2]
 
 Ägypten
 20.5.1987
 
 Dividenden
+– von Tochtergesellschaften (ab 25 %)
+– übrige Dividenden
 Zinsen
 Lizenzgebühren
 Dividenden
@@ -242,10 +245,6 @@ Dividenden
 Zinsen
 Lizenzgebühren
 
-0 [B4]
-15 [C1] [C2]
-9,75 [D22]
-
 Albanien
 12.11.1999
 
@@ -263,26 +262,33 @@ Armenien
 
 14
 
+Nicht rückforderbare
+Steuern der Vertragsstaaten % [A2]
+
 5
 10 [B1]
+15 [C1] [C2]
+9,75 [D22]
+5
+15
 5
 5
 5
 15
 10 [C1]
 10 [D23]
-10 [B1]
-12
+10 [B4]
+12 [C1]
 15 [D6]
 15
 5 [B5]
 10 [B1]
-10 [C1]
+10 [C1] [C29]
 5
 
-Fassung gemäss Ziff. I der V des SIF vom 7. Jan. 2016, in Kraft seit 1. Febr. 2016
-(AS 2016 291).
-Für die 2014 fällig gewordenen Erträgnisse siehe AS 2015 2753.
+Fassung gemäss Ziff. I der V des SIF vom 21. Dez. 2016, in Kraft seit 1. Febr. 2017
+(AS 2017 75).
+Für die 2015 fällig gewordenen Erträgnisse siehe AS 2016 291.
 Die vorliegende Übersicht stellt die Steuerentlastungen aufgrund der von der Schweiz
 abgeschlossenen Doppelbesteuerungsabkommen dar. Art. 15 des Zinsbesteuerungsabkommens vom 26. Okt. 2004 zwischen der Schweiz und der EG (SR 0.641.926.81)
 sieht unter bestimmten Voraussetzungen ein ausschliessliches Besteuerungsrecht im Ansässigkeitsstaat der empfangenden Person für zwischen verbundenen Gesellschaften gezahlte Dividenden, Zinsen und Lizenzgebühren vor. Es versteht sich von selbst, dass eine
@@ -297,8 +303,7 @@ Die Anmerkungen finden sich am Schluss der Liste.
 
 Doppelbesteuerung
 
-Vertragsstaaten
-Datum des Abkommens
+Vertragsstaaten Datum des Abkommens
 
 Erträgnisse [A1]
 
@@ -394,7 +399,7 @@ Steuern der Vertragsstaaten % [A2]
 10 [C1] [C23]
 10
 5
-12 [B1]
+13 [B1]
 8 [C1] [C3]
 3
 5
@@ -424,8 +429,7 @@ Steuern der Vertragsstaaten % [A2]
 
 Pauschale Steueranrechnung. V1 des EFD
 
-Vertragsstaaten
-Datum des Abkommens
+Vertragsstaaten Datum des Abkommens
 
 Erträgnisse [A1]
 
@@ -434,16 +438,28 @@ Deutschland
 
 Dividenden
 – von Grenzkraftwerken
+5
 – von Tochtergesellschaften (ab 10 %)
-– Einkünfte aus Genussrechten,
-Gewinnobligationen, stillen Beteiligungen
-und partiarischen Darlehen
+0
+– Einkünfte aus Genussrechten, Gewinn26,375 [B9]
+obligationen, stillen Beteiligungen und partiarischen Darlehen
 – übrige Dividenden
+15
 Dividenden
+[B10]
 Zinsen
+10 [C1] [C7]
+10
 Lizenzgebühren
 Dividenden
+10 [B11]
 Zinsen
+15 [C1] [C27]
+[C10]
+10
+Lizenzgebühren
+Dividenden
+[B12]
 
 Ecuador
 28.11.1994
@@ -470,10 +486,6 @@ Indien
 Indonesien
 29.8.1988
 
-Lizenzgebühren
-Dividenden
-Zinsen
-Lizenzgebühren
 Dividenden
 – von Tochtergesellschaften (ab 10 %)
 – übrige Dividenden
@@ -510,20 +522,6 @@ Dienstleistungsvergütungen
 Nicht rückforderbare
 Steuern der Vertragsstaaten % [A2]
 
-5
-0
-26,375 [B9]
-15
-[B10]
-10 [C1] [C7]
-10
-10 [B11]
-15 [C1] [C27]
-[C10]
-10
-[B12]
-[C4]
-10 [D3]
 0
 10
 0 [B13]
@@ -537,8 +535,8 @@ Steuern der Vertragsstaaten % [A2]
 8
 8 [E1]
 5
-10
-7 [C1]
+10 [B1]
+7
 5
 3
 [B2]
@@ -557,45 +555,91 @@ Steuern der Vertragsstaaten % [A2]
 
 Doppelbesteuerung
 
-Vertragsstaaten
-Datum des Abkommens
+Vertragsstaaten Datum des Abkommens
 
 Erträgnisse [A1]
-
-Nicht rückforderbare
-Steuern der Vertragsstaaten % [A2]
 
 Iran
 27.10.2002
 
 Dividenden
-Zinsen
-Lizenzgebühren
-Dividenden
-– von Tochtergesellschaften (ab 25 %)
-– übrige Dividenden
-Dividenden
-– von Tochtergesellschaften (ab 10 %)
-– von Tochtergesellschaften (ab 10 %),
-jedoch keine ordentliche Besteuerung der
-ausschüttenden israelischen Gesellschaft
-– übrige Dividenden
-Zinsen
-Lizenzgebühren
-Dividenden
-Zinsen
-Lizenzgebühren (inkl. Leasing)
-Dividenden
-– von Tochtergesellschaften (ab 10 %)
-– übrige Dividenden
-Zinsen
-
 [B14]
+Zinsen
 3 [C1] [C4]
+Lizenzgebühren
 5
+Dividenden
+– von Tochtergesellschaften (ab 10 %)
+0
+– übrige Dividenden
+15
+5
+Lizenzgebühren
+Dividenden
+– von Tochtergesellschaften (ab 10 %)
+5
+– von Tochtergesellschaften (ab 10 %), je10
+doch keine ordentliche Besteuerung der ausschüttenden israelischen Gesellschaft
+– übrige Dividenden
+15
+Zinsen
+10 [C1] [C3]
+[C28]
+Lizenzgebühren
+5
+Dividenden
+15
+Zinsen
+12,5 [C30]
+Lizenzgebühren (inkl. Leasing)
+5
+Dividenden
+– von Tochtergesellschaften (ab 10 %)
+10
+– übrige Dividenden
+15
+Zinsen
+10 [C1] [C2]
+[C3]
+Lizenzgebühren
+10 [D5] [D8]
+Dienstleistungsvergütungen
+10 [E2]
+Dividenden
+– von Tochtergesellschaften (ab 50 %)
+0
+– von Tochtergesellschaften (ab 10 %)
+5
+– übrige Dividenden
+10
+Zinsen
+10 [C1]
+Dividenden
+– von Tochtergesellschaften (ab 10 %)
+5
+– übrige Dividenden
+15
+Zinsen
+– an verbundene Personen
+10 [C1]
+– an unverbundene Personen
+0
+Lizenzgebühren
+10 [D1]
+Dividenden
+– von Tochtergesellschaften (ab 10 %)
+5 [B17] [B39]
+– übrige Dividenden
+15
+Zinsen
+10 [C1]
+Lizenzgebühren (inkl. Leasing)
+10 [D9]
+Dividenden
+[B16]
 
 Island
-3.6.1988
+10.07.2014
 Israel
 2.7.2003
 
@@ -620,62 +664,15 @@ Kirgisistan
 
 8
 
-Lizenzgebühren
-Dienstleistungsvergütungen
-Dividenden
-– von Tochtergesellschaften (ab 50 %)
-– von Tochtergesellschaften (ab 10 %)
-– übrige Dividenden
-Zinsen
-Dividenden
-– von Tochtergesellschaften (ab 10 %)
-– übrige Dividenden
-Zinsen
-– an verbundene Personen
-– an unverbundene Personen
-Lizenzgebühren
-Dividenden
-– von Tochtergesellschaften (ab 10 %)
-– übrige Dividenden
-Zinsen
-Lizenzgebühren (inkl. Leasing)
-Dividenden
 Dividenden
 – von Tochtergesellschaften (ab 25 %)
 – übrige Dividenden
 Zinsen
 Lizenzgebühren
 
-5
-15
-5
-10
-15
-10 [C1] [C28]
-5
-15
-12,5
-5
-10
-15
-10 [C1] [C2]
-[C3]
-10 [D5] [D8]
-10 [E2]
-0
-5
-10
-10 [C1]
-5
-15
-10 [C1]
-0
-10 [D1]
-5 [B17]
-15
-10 [C1]
-10 [D9]
-[B16]
+Nicht rückforderbare
+Steuern der Vertragsstaaten % [A2]
+
 5
 10 [B1]
 5
@@ -685,8 +682,7 @@ Pauschale Steueranrechnung. V1 des EFD
 
 672.201.1
 
-Vertragsstaaten
-Datum des Abkommens
+Vertragsstaaten Datum des Abkommens
 
 Erträgnisse [A1]
 
@@ -713,9 +709,14 @@ Dividenden
 Zinsen
 Dividenden
 – von Tochtergesellschaften (ab 20 %)
+– an juristische Personen
 – übrige Dividenden
 Zinsen
+– an juristische Personen
+– andere
 Lizenzgebühren
+– an juristische Personen
+– andere
 Dividenden
 – von Tochtergesellschaften (ab 20 %)
 – übrige Dividenden
@@ -730,7 +731,7 @@ Lizenzgebühren
 Dividenden
 
 [B38]
-10 [C26]
+10 [C1] [C26]
 10
 
 Korea (Süd)
@@ -757,8 +758,16 @@ Marokko
 
 Mazedonien
 14.4.2000
-Mexiko
-3.8.1993
+
+Dividenden
+– von Tochtergesellschaften (ab 25 %)
+– übrige Dividenden
+Zinsen
+Lizenzgebühren
+Dividenden
+– von Tochtergesellschaften (ab 25 %)
+– übrige Dividenden
+Zinsen
 
 5
 15
@@ -771,8 +780,11 @@ Mexiko
 12 [B1]
 5
 0 [B3]
+0 [B1]
 10 [B1]
+0 [C4]
 10 [C1] [C13]
+0 [D2]
 10 [D3]
 5
 15
@@ -784,24 +796,31 @@ Mexiko
 10 [C24]
 10 [D11]
 [B1] [B21]
+7
+15
+10 [C2]
+10
+5
+10 [B1]
+10 [C1]
+
+9
+
+672.201.1
+
+Doppelbesteuerung
+
+Vertragsstaaten Datum des Abkommens
+
+Erträgnisse [A1]
+
+Mexiko
+3.8.1993
 
 Dividenden
-– von Tochtergesellschaften (ab 25 %)
-7
+– von Tochtergesellschaften (ab 10 %)
+0
 – übrige Dividenden
-15
-Zinsen
-10 [C2]
-Lizenzgebühren
-10
-Dividenden
-– von Tochtergesellschaften (ab 25 %)
-5
-– übrige Dividenden
-10 [B1]
-Zinsen
-10 [C1]
-Dividenden
 10 [B1]
 Zinsen
 [C1] [C15]
@@ -811,74 +830,83 @@ mit dem Mexiko ein DBA abgeschlossen hat,
 gehandelte Wertpapiere
 – andere
 10
+Lizenzgebühren
 10 [D24]
-Lizenzgebühren
-
-9
-
-672.201.1
-
-Doppelbesteuerung
-
-Vertragsstaaten
-Datum des Abkommens
-
-Erträgnisse [A1]
-
-Moldau
-13.1.1999
-
 Dividenden
 – von Tochtergesellschaften (ab 25 %)
+5
 – übrige Dividenden
+6 [B1]
 Zinsen
+10 [C1]
 Dividenden
 – von Tochtergesellschaften (ab 25 %)
+5
 – übrige Dividenden
+15
 Zinsen
+10 [C1]
 Dividenden
 – von Tochtergesellschaften (ab 20 %)
+5
 – übrige Dividenden
+9 [B1]
 Zinsen
+9 [C4]
 Dividenden
+15
 Zinsen
+10 [C16]
 Lizenzgebühren
+10
+Dividenden
+[B19]
+– von Tochtergesellschaften (ab 10 %)
+0
+– übrige Dividenden
+15
 Dividenden
 – von Tochtergesellschaften (ab 10 %)
+0
 – übrige Dividenden
-Dividenden
-– von Tochtergesellschaften (ab 10 %)
-– übrige Dividenden
-Dividenden
-– von Tochtergesellschaften (ab 20 %)
-– übrige Dividenden
+15
 Dividenden
 – von Tochtergesellschaften (ab 20 %)
+0
 – übrige Dividenden
+15
+Dividenden
+– von Tochtergesellschaften (ab 20 %)
+10
+– übrige Dividenden
+10 [B22]
 Zinsen
+10 [C17]
 Lizenzgebühren
+10
 Gebühren für technische Dienstleistungen
+6 bis 7.5 [E3]
 Dividenden
+6,8 [B37]
 Zinsen
+15 [C25]
 Lizenzgebühren
+15
 Vergütungen für technische und numerische
+10
 Dienste
 Dividenden
 – von Tochtergesellschaften (ab 10 %)
+10
 – übrige Dividenden
+15
 Zinsen
-Lizenzgebühren
-Dividenden
-– von Tochtergesellschaften (ab 10 %)
-– übrige Dividenden
-Zinsen
-Lizenzgebühren
-Dividenden
-– von Tochtergesellschaften (ab 25 %)
-– übrige Dividenden
-Zinsen
+10
+10 [D12]
 Lizenzgebühren
 
+Moldau
+13.1.1999
 Mongolei
 20.9.1999
 Montenegro
@@ -900,70 +928,32 @@ Peru
 Philippinen
 24.6.1998
 
-Polen
-2.9.1991
-
-Portugal
-26.9.1974
-
 10
 
 Nicht rückforderbare
 Steuern der Vertragsstaaten % [A2]
 
-5
-6 [B1]
-10 [C1]
-5
-15
-10 [C1]
-5
-9 [B1]
-9 [C4]
-15
-10 [C16]
-10
-[B19]
-0
-15
-0
-15
-0
-15
-10
-10 [B22]
-10 [C17]
-10
-6 bis 7.5 [E3]
-6,8 [B37]
-15 [C25]
-15
-10
-10
-15
-10
-10 [D12]
-0
-15
-5 [C6] [C18]
-5 [D13] [D14]
-5 [B35]
-15
-10 [C1]
-5
-
 672.201.1
 
 Pauschale Steueranrechnung. V1 des EFD
 
-Vertragsstaaten
-Datum des Abkommens
+Vertragsstaaten Datum des Abkommens
 
 Erträgnisse [A1]
 
-Rumänien
-25.10.1993
+Polen
+2.9.1991
 
+Dividenden
+– von Tochtergesellschaften (ab 10 %)
+– übrige Dividenden
+Zinsen
+Lizenzgebühren
+Dividenden
+– von Tochtergesellschaften (ab 25 %)
+– übrige Dividenden
+Zinsen
+Lizenzgebühren
 Dividenden
 – von Tochtergesellschaften (ab 25 %)
 – übrige Dividenden
@@ -1003,12 +993,12 @@ Dividenden
 – von Tochtergesellschaften (ab 20 %)
 – übrige Dividenden
 Zinsen
-Dividenden
-– von Tochtergesellschaften (ab 20 %)
-– übrige Dividenden
-Zinsen
-Lizenzgebühren
 
+Portugal
+26.9.1974
+
+Rumänien
+25.10.1993
 Russland
 15.11.1995
 Schweden
@@ -1029,12 +1019,18 @@ Sri Lanka
 
 Südafrika
 8.5.2007
-Tadschikistan
-23.6.2010
 
 Nicht rückforderbare
 Steuern der Vertragsstaaten % [A2]
 
+0
+15
+5 [C6] [C18]
+5 [D13] [D14]
+5 [B35]
+15
+10 [C1]
+5
 0
 15
 5 [C1] [C6]
@@ -1065,10 +1061,6 @@ Steuern der Vertragsstaaten % [A2]
 5
 5
 15 [B26]
-5 [C5]
-5
-12 [B1]
-10 [C1]
 5
 
 11
@@ -1077,20 +1069,27 @@ Steuern der Vertragsstaaten % [A2]
 
 Doppelbesteuerung
 
-Vertragsstaaten
-Datum des Abkommens
+Vertragsstaaten Datum des Abkommens
 
 Erträgnisse [A1]
 
-Thailand
-12.2.1996
+Tadschikistan
+23.6.2010
 
+Dividenden
+– von Tochtergesellschaften (ab 20 %)
+– übrige Dividenden
+Zinsen
+Lizenzgebühren
 Dividenden
 – von Tochtergesellschaften (ab 10 %)
 – übrige Dividenden
 Zinsen
-Lizenzgebühren (inkl. Leasing)
 
+Thailand
+12.2.1996
+
+Lizenzgebühren (inkl. Leasing)
 Trinidad und Tobago
 1.2.1973
 Tschechische Republik
@@ -1110,8 +1109,6 @@ Ungarn
 9.4.1981
 Uruguay
 18.10.2010
-USA
-2.10.1996
 
 12
 
@@ -1153,13 +1150,14 @@ Dividenden
 – von Tochtergesellschaften (ab 25 %)
 – übrige Dividenden
 Zinsen
-Dividenden
-– von Tochtergesellschaften (ab 10 %)
-– übrige Dividenden
 
 Nicht rückforderbare
 Steuern der Vertragsstaaten % [A2]
 
+5 [B40]
+12 [B1] [B40]
+10 [C1]
+5
 10 [B27]
 10 [B1] [B27]
 10 [C1] [C9]
@@ -1197,21 +1195,21 @@ Steuern der Vertragsstaaten % [A2]
 5
 7 [B1]
 10 [C11]
-5 [B29]
-15 [B29]
 
 672.201.1
 
 Pauschale Steueranrechnung. V1 des EFD
 
-Vertragsstaaten
-Datum des Abkommens
+Vertragsstaaten Datum des Abkommens
 
 Erträgnisse [A1]
 
-Usbekistan
-3.4.2002
+USA
+2.10.1996
 
+Dividenden
+– von Tochtergesellschaften (ab 10 %)
+– übrige Dividenden
 Dividenden
 – von Tochtergesellschaften (ab 20 %)
 – übrige Dividenden
@@ -1221,6 +1219,9 @@ Dividenden
 Zinsen
 Lizenzgebühren
 Dividenden
+
+Usbekistan
+3.4.2002
 
 Venezuela
 20.12.1996
@@ -1232,9 +1233,14 @@ Vereinigtes Königreich
 Vietnam
 6.5.1996
 
+Zypern
+25.7.2014
+
 Nicht rückforderbare
 Steuern der Vertragsstaaten % [A2]
 
+5 [B29]
+15 [B29]
 5
 10 [B1]
 5 [C1]
@@ -1254,6 +1260,7 @@ Zinsen
 Lizenzgebühren (inkl. Leasing)
 – an Gesellschaften
 – an natürliche Personen
+Dividenden
 
 [B32]
 0
@@ -1266,6 +1273,7 @@ Lizenzgebühren (inkl. Leasing)
 5 [C12]
 10 [D10]
 5 [D2] [D10]
+[B1]
 
 Anmerkungen
 A. Allgemein
@@ -1277,7 +1285,7 @@ A. Allgemein
 Bei Dividenden von Tochtergesellschaften wird in Klammern die Mindestbeteiligung
 angegeben.
 Die Steuersätze gelten für den Normalfall. In einigen Fällen sind die effektiv erhobenen
-Steuern niedriger. Einzelne Gesetzgebungen sehen für bestimmte Erträgnisse Steuerermässigungen oder –befreiungen vor; in diesen Fällen wird die pauschale Steueranrechnung nur für die tatsächlich erhobene Steuer gewährt. Ausnahmen gelten für
+Steuern niedriger. Einzelne Gesetzgebungen sehen für bestimmte Erträgnisse Steuerermässigungen oder -befreiungen vor; in diesen Fällen wird die pauschale Steueranrechnung nur für die tatsächlich erhobene Steuer gewährt. Ausnahmen gelten für
 Ägypten, China, Jamaika, Malaysia, Marokko, Pakistan, Singapur, Thailand, Trinidad
 und Tobago, Tunesien, Türkei und Vietnam (s. Anm. [C10] [B23] [C24, D11] [D15]
 [C2, D8, E2] [B14] [B1] [B27, C20, D19] [B33, C12, D10] [C17] [D2] [C22, D20]).
@@ -1288,18 +1296,15 @@ dem 1. Januar 2011 anwendbar.
 B. Dividenden
 [1]
 [2]
-[3]
 
 Berechtigung des Quellenstaats nach DBA zur Erhebung einer Quellensteuer von 15 %.
 Berechtigung des Quellenstaats nach DBA zur Erhebung einer Quellensteuer von 10 %.
-Berechtigung des Quellenstaats nach DBA zur Erhebung einer Quellensteuer von 5 %.
 
 13
 
 672.201.1
-
+[3]
 [4]
-
 [5]
 [6]
 [7]
@@ -1319,15 +1324,16 @@ Berechtigung des Quellenstaats nach DBA zur Erhebung einer Quellensteuer von 5 %
 [18]
 [19]
 [20]
+[21]
 
 14
 
 Doppelbesteuerung
 
-Ägypten erhebt eine Quellensteuer von 10 % auf Dividenden. Wenn die Beteiligung am
-Kapital mindestens 25 % beträgt und während mindestens 2 Jahren gehalten wird, wird
-die Steuer auf 5 % reduziert. Nach DBA wäre Ägypten berechtigt, eine Quellensteuer
-von 15 % bzw. 5 % bei einer Beteiligung von mindestens 25 % des Kapitals zu erheben.
+Berechtigung des Quellenstaats nach DBA zur Erhebung einer Quellensteuer von 5 %.
+Argentinien erhebt eine Quellensteuer von 10 % auf Dividenden. Nach DBA wäre
+Argentinien berechtigt, eine Quellensteuer von 15 % bzw. 10 % bei einer Beteiligung
+von mindestens 25 % des Kapitals zu erheben.
 Vorausgesetzt, das ausländisch investierte Kapital übersteigt CHF 200 000 oder deren
 Gegenwert in anderer Währung.
 Vorausgesetzt, die getätigten Investitionen betragen mindestens USD 200 000.
@@ -1341,13 +1347,10 @@ Gilt nur, wenn diese Beträge bei der Gewinnermittlung des Schuldners abzugsfäh
 von 30 % zu erheben.
 Ecuador erhebt keine Quellensteuern auf Dividenden, wenn sie aus besteuerten Gewinnen ausbezahlt werden. Nach DBA wäre es berechtigt, eine Quellensteuer von 15 % zu
 erheben.
-10 % auf ausgeschütteten Dividenden von kotierten Gesellschaften, 15 % auf ausgeschütteten Dividenden von nicht kotierten Gesellschaften, wenn die Gewinne der
-Gewinnsteuer unterliegen. Keine pauschale Steueranrechnung wird gewährt für die
-ivorische Quellensteuer von 15 % auf Dividenden, die aus nicht der Gesellschaftssteuer
+10 % auf ausgeschütteten Dividenden von kotierten Gesellschaften, 15 % auf ausgeschütteten Dividenden von nicht kotierten Gesellschaften, wenn die Gewinne der Gewinnsteuer unterliegen. Keine pauschale Steueranrechnung wird gewährt für die ivorische Quellensteuer von 15 % auf Dividenden, die aus nicht der Gesellschaftssteuer
 unterworfenen Gewinnen stammen.
 Estland erhebt keine Quellensteuern auf Dividenden. Nach DBA wäre es berechtigt,
-eine Quellensteuer auf Dividenden von 15 % bzw. 5 % bei einer Beteiligung von
-mindestens 20 % des Kapitals zu erheben.
+eine Quellensteuer auf Dividenden von 10 % bzw. 0 % bei einer Beteiligung von mindestens 10 % des Kapitals zu erheben.
 Bei wesentlichen ausländischen Interessen von nicht in der EU ansässigen Personen an
 der schweizerischen Gesellschaft allenfalls 15 % (Art. 11 Abs. 2 Bst. B (iii)).
 Iran erhebt keine Quellensteuern auf Dividendenzahlungen an nicht ansässige Personen.
@@ -1357,10 +1360,9 @@ von maximal 5 % («branch profits tax») erhoben werden (nach innerstaatlichem t
 steuerbefreit sind. Die Steuerbefreiung der Betriebsstätten ist in Artikel 52 DBG und in
 den einschlägigen kantonalen Bestimmungen verankert.
 Katar erhebt keine Quellensteuern auf Dividenden. Nach DBA wäre es berechtigt, je
-nachdem eine Quellensteuer von 5 % bzw. 15 % zu erheben.
+nachdem eine Quellensteuer von 5 %, 10 % bzw. 15 % zu erheben.
 Keine Quellensteuer für Dividenden aus Beteiligungen ab 50 % und im Mindestwert
-von 1 Mio. USD, sofern die Investition von der Regierung Kasachstans genehmigt
-worden ist und seitens der Schweiz vollumfänglich garantiert oder versichert ist.
+von 1 Mio. USD, sofern die Investition von der Regierung Kasachstans genehmigt worden ist und seitens der Schweiz vollumfänglich garantiert oder versichert ist.
 Wenn die Beteiligung, aufgrund derer die Dividende bezahlt wird, nicht während eines
 ununterbrochenen Zeitraums von zwei Jahren vor der Zahlung der Dividende gehalten
 worden ist, beträgt die nicht rückforderbare Steuer 5 %.
@@ -1368,10 +1370,10 @@ Zinsen aus Gewinnobligationen werden wie Dividenden behandelt.
 Malaysia erhebt keine Quellensteuern auf Dividenden. Nach DBA wäre es berechtigt,
 eine Quellensteuer von 15 % bzw. 5 % bei einer Beteiligung von mindestens 25 % zu
 erheben.
+Malta erhebt zurzeit keine Quellensteuern auf Dividenden.
 
 Pauschale Steueranrechnung. V1 des EFD
 
-[21]
 [22]
 [23]
 
@@ -1396,28 +1398,22 @@ Pauschale Steueranrechnung. V1 des EFD
 
 672.201.1
 
-Malta erhebt zurzeit keine Quellensteuern auf Dividenden.
-Pakistan wäre nach DBA berechtigt, eine Quellensteuer von 20 % zu erheben.
+Pakistan wäre nach DBA berechtigt, eine Quellensteuer von 20 % zu erheben. Verschiedene Dividenden werden zu Sätzen über oder unter 10 % besteuert, weshalb im
+Einzelfall Anrechnungen von bis zu 20 % gewährt werden müssen.
 Singapur erhebt auf Dividenden, mit Ausnahme von Dividenden von REIT («Real
 Estate Investment Trusts»), keine Quellensteuern. Nach DBA wäre es berechtigt, eine
-Quellensteuer von 15 % bzw. 5 % bei einer Beteiligung von mindestens 10 % am
-Kapital zu erheben.
+Quellensteuer von 15 % bzw. 5 % bei einer Beteiligung von mindestens 10 % am Kapital zu erheben.
 Die Slowakische Republik erhebt keine Quellensteuern auf Dividenden. Nach DBA
 wäre sie berechtigt, eine Quellensteuer von 15 % zu erheben, es sei denn, es liegt eine
 Beteiligung von mindestens 10 % vor.
 Keine Sockelsteuer, wenn die Bedingungen von Artikel 10 Absatz 2 Buchstabe B erfüllt
 sind. Keine pauschale Steueranrechnung für Dividenden von Beteiligungen ab 10 %, die
-ab dem 24. August 2013 fällig wurden und somit vom Nullsatz gemäss Abkommen
-profitieren.
+ab dem 24. August 2013 fällig wurden und somit vom Nullsatz gemäss Abkommen profitieren.
 Für natürliche Personen gewährt die «secondary tax on companies» Anspruch auf eine
-Anrechnung im Umfang des tieferen Betrags entweder der effektiven erhobenen
-Zweitsteuer oder von 15 % des Bruttobetrags der Dividenden. Diese «secondary tax on
-companies» ist per 1. April 2012 durch eine gewöhnliche «dividends tax» ersetzt
-worden.
+Anrechnung im Umfang des tieferen Betrags entweder der effektiven erhobenen Zweitsteuer oder von 15 % des Bruttobetrags der Dividenden. Diese «secondary tax on companies» ist per 1. April 2012 durch eine gewöhnliche «dividends tax» ersetzt worden.
 Bei Dividenden, die nach dem «Investment Promotion Act» (B.E. 2520) oder nach dem
 «Revenue Code» (B.E. 2481) oder nach einer anderen besonderen Gesetzgebung zur
-Förderung der Wirtschaft von der thailändischen Steuer befreit sind oder niedriger
-besteuert werden als zu dem im Abkommen vorgesehenen Satz, beträgt die pauschale
+Förderung der Wirtschaft von der thailändischen Steuer befreit sind oder niedriger besteuert werden als zu dem im Abkommen vorgesehenen Satz, beträgt die pauschale
 Steueranrechnung 10 %.
 5 %, falls die erhaltende Gesellschaft 50 % der bezahlenden Gesellschaft hält.
 Keine pauschale Steueranrechnung für Einkünfte aus den USA, die aufgrund von
@@ -1429,40 +1425,44 @@ Gewinnen ausbezahlt werden. Nach DBA wäre es berechtigt, eine Quellensteuer von
 Die Vereinigten Arabischen Emirate erheben zurzeit keine Quellensteuern auf Dividenden. Nach DBA wären sie berechtigt, eine Quellensteuer von 15 % bzw. 5 % bei einer
 Beteiligung von mindestens 10 % des Kapitals zu erheben.
 Das Vereinigte Königreich erhebt keine Quellensteuern auf Dividenden mit Ausnahme
-von Dividenden von REIT («Real Estate Investment Trusts»). Nach DBA wäre es
-berechtigt, eine Quellensteuer von 15 % zu erheben, ausser es besteht eine Beteiligung
-von 10 % am Kapital.
+von Dividenden von REIT («Real Estate Investment Trusts»). Nach DBA wäre es berechtigt, eine Quellensteuer von 15 % zu erheben, ausser es besteht eine Beteiligung von
+10 % am Kapital.
 Bei Dividenden, die zum Zweck der Wirtschaftsförderung in Vietnam nicht oder zu
 einem niedrigeren als im Abkommen vorgesehenen Satz besteuert werden, wird die
 pauschale Steueranrechnung entsprechend den im Abkommen vorgesehenen Sätzen
 gewährt.
 Vietnam wäre nach DBA berechtigt, eine Quellensteuer wie folgt zu erheben: 7 % bei
-Dividenden an Gesellschaften mit einer Beteiligung ab 50 % an der ausschüttenden
-Gesellschaft, 10 % bei Dividenden an Gesellschaften mit einer Beteiligung ab 25 % an
-der ausschüttenden Gesellschaft und 15 % in den übrigen Fällen.
-0 %, wenn die Gesellschaft, welche die Dividenden erhält, direkt und während mindestens zwei Jahren mindestens 25 % des Kapitals an der die Dividenden zahlenden Gesellschaft hält, beide Gesellschaften der Steuer unterstellt sind, ohne von einer Steuer
-nach Artikel 2 des Abkommens befreit zu sein, keine dieser Gesellschaften gemäss
-einem mit einem Drittstaat abgeschlossenen Doppelbesteuerungsabkommen in diesem
-Drittstaat ansässig ist und beide Gesellschaften die Rechtsform einer Kapitalgesellschaft
-aufweisen.
+Dividenden an Gesellschaften mit einer Beteiligung ab 50 % an der ausschüttenden Gesellschaft, 10 % bei Dividenden an Gesellschaften mit einer Beteiligung ab 25 % an der
+ausschüttenden Gesellschaft und 15 % in den übrigen Fällen.
+0 %, wenn die Gesellschaft, welche die Dividenden erhält, direkt und während mindestens zwei Jahren mindestens 25 % des Kapitals an der die Dividenden zahlenden Gesellschaft hält, beide Gesellschaften der Steuer unterstellt sind, ohne von einer Steuer nach
+Artikel 2 des Abkommens befreit zu sein, keine dieser Gesellschaften gemäss einem mit
+einem Drittstaat abgeschlossenen Doppelbesteuerungsabkommen in diesem Drittstaat
+ansässig ist und beide Gesellschaften die Rechtsform einer Kapitalgesellschaft aufweisen.
 
 15
 
 672.201.1
-
 [36]
 [37]
 [38]
+[39]
+
+[40]
 
 Doppelbesteuerung
 
-Dies betrifft nur im Jahr 2014 erzielte Gewinne, die im Jahr 2015 ausbezahlt wurden;
-für ausbezahlte Gewinne, die vor 2014 erzielt wurden, gibt es keine pauschale Steueranrechnung.
+Tunesien erhebt eine Quellensteuer auf Dividenden, soweit sie auf Gewinnen beruhen,
+die ab 2014 erzielt wurden. Nach dem DBA wäre Tunesien berechtigt, eine Quellensteuer von 10 % zu erheben.
 Auf Dividenden erhebt Peru eine Quellensteuer von 6,8 %. Nach DBA wäre es berechtigt, eine Quellensteuer von 15 % zu erheben, ausser es besteht eine Beteiligung von
 10 % am Kapital. In diesem Fall darf die Quellensteuer 10 % nicht übersteigen.
 Kolumbien erhebt keine Quellensteuern auf Dividenden, wenn sie aus besteuerten
 Gewinnen ausbezahlt werden. Nach DBA wäre es berechtigt, eine Quellensteuer von
 15 % zu erheben, ausser es besteht eine Beteiligung von 20 % am Kapital.
+Nach kasachischem Recht wird keine Steuer erhoben, sofern die Beteiligung, für die die
+Dividenden bezahlt wird, vor der Bezahlung während dreier Jahren ununterbrochen gehalten wurde, die ausschüttende Gesellschaft keine Bodenschätze ausbeutet und auch
+nicht zu mehr als 50 % von einer Gesellschaft gehalten wird, die Bodenschätze ausbeutet.
+In den ersten fünf Jahren der Kotierung an der Börse wird keine Quellensteuer für
+Dividenden erhoben, die von börsenkotierten Gesellschaften ausgerichtet werden.
 
 C. Zinsen
 [1]
@@ -1481,8 +1481,6 @@ C. Zinsen
 
 [12]
 [13]
-[14]
-[15]
 
 16
 
@@ -1492,9 +1490,7 @@ Ohne Rücksicht auf den Betrag der tatsächlich abgezogenen Steuer, wenn das Abk
 Nettoertrags.
 5 % auf Zinsen von Bankdarlehen.
 Berechtigung des Quellenstaats nach DBA zur Erhebung einer Quellensteuer von 10 %.
-Pauschale Steueranrechnung von 5 % für Zinsen, die ab dem 1. März 2015 bezahlt
-wurden. Keine pauschale Steueranrechnung für Zinsen, die vor diesem Datum gezahlt
-wurden.
+[…]
 0 % zwischen verbundenen Unternehmen.
 Der ecuadorianische Quellensteuersatz beträgt 0 % auf Zinsen, die an private internationale oder multilaterale Finanzinstitute bezahlt werden.
 0 % auf Zinsen, die von einem Finanzinstitut in Chile an eine Bank, an ein ausländisches Finanzinstitut oder an ein internationales Finanzinstitut gezahlt werden. 4 % auf
@@ -1508,20 +1504,17 @@ mit einer Laufzeit von bis zu 12 Monaten.
 3 % Zinsen, die von Finanzinstitutionen auf Einlagen in uruguayischer Währung bezahlt
 wurden oder auf «indexed units» mit Verfalldatum von mehr als einem Jahr; 3 % auf
 Zinsen aus Obligationen mit Verfalldatum von mehr als 3 Jahren, die durch eine öffentliche Ausschreibung herausgegeben wurden und börsenkotiert sind; 5 % auf Zinsen von
-Einlagen während einer Dauer von einem Jahr oder weniger; 12 % in allen anderen
-Fällen.
+Einlagen während einer Dauer von einem Jahr oder weniger; 12 % in allen anderen Fällen.
 Bei Zinsen, die zum Zweck der Wirtschaftsförderung in Vietnam nicht oder zu einem
 niedrigeren als im Abkommen vorgesehenen Satz besteuert werden, wird die pauschale
 Steueranrechnung entsprechend den im Abkommen vorgesehenen Sätzen gewährt.
 Volle Entlastung im Quellenstaat auf Zinsen im Zusammenhang mit Kreditverkäufen
 zwischen nicht verbundenen Unternehmen.
-Für zwischen Banken bezahlte Zinsen ist keine Anrechnung möglich. Bei Zinsen, die
-bis zum 1. August 2017 aufgrund genehmigter Verträge gezahlt werden und unter dem
-Abkommen steuerbefreit sind, beträgt die Anrechnung 10 %.
-Die mexikanische Quellensteuer auf Bankzinsen beträgt 4,9 %.
 
 Pauschale Steueranrechnung. V1 des EFD
 
+[14]
+[15]
 [16]
 [17]
 [18]
@@ -1537,9 +1530,15 @@ Pauschale Steueranrechnung. V1 des EFD
 [26]
 [27]
 [28]
+[29]
+[30]
 
 672.201.1
 
+Für zwischen Banken bezahlte Zinsen ist keine Anrechnung möglich. Bei Zinsen, die
+bis zum 1. August 2017 aufgrund genehmigter Verträge gezahlt werden und unter dem
+Abkommen steuerbefreit sind, beträgt die Anrechnung 10 %.
+Die mexikanische Quellensteuer auf Bankzinsen beträgt 4,9 %.
 Keine pauschale Steueranrechnung, wenn anstelle der Quellensteuer eine «approved
 issuers levy» von 2 % erhoben wird.
 Steueranrechnung von 10 % der Bruttozinsen eines genehmigten Kredits.
@@ -1547,24 +1546,20 @@ Gilt seit dem 1. Juli 2013. Zuvor 10 % auf Zinsen.
 10 % für Zinsen auf Darlehen, die durch ein Finanzinstitut oder eine Versicherungsgesellschaft gewährt werden.
 Bei Zinsen, die nach dem «Investment Promotion Act» (B.E. 2520) oder nach dem
 «Revenue Code» (B.E. 2481) oder nach einer anderen besonderen Gesetzgebung zur
-Förderung der Wirtschaft von der thailändischen Steuer befreit sind oder niedriger
-besteuert werden als zu dem im Abkommen vorgesehenen Satz, beträgt die pauschale
+Förderung der Wirtschaft von der thailändischen Steuer befreit sind oder niedriger besteuert werden als zu dem im Abkommen vorgesehenen Satz, beträgt die pauschale
 Steueranrechnung 10 %.
 5 % für Zinsen, die an Banken mit Sitz ausserhalb Tunesiens bezahlt werden.
 Mit der Türkei wurden für die Quellenbesteuerung der Zinsen folgende Steuersätze
 vereinbart: 0 % für Zinsen, die einem Vertragsstaat oder seiner Zentralbank bezahlt
 werden; 5 % für Zinsen, die aufgrund eines von einer Export-Import-Bank oder einer
 ähnlichen Einrichtung, die die Exportförderung bezweckt, gewährten, garantierten oder
-versicherten Darlehens oder Kredits gezahlt werden; 10 % in allen anderen Fällen.
-Bezieht eine in der Schweiz ansässige Person Zinsen, die aufgrund des türkischen
-Rechts von der türkischen Steuer befreit sind oder ihr zu einem Satz unterliegen, der
-niedriger ist als die in Artikel 11 Absatz 2 vorgesehenen Sätze, so wird angenommen,
-die türkische Steuer auf diesen Zinsen sei erhoben worden zum Satz von 5 % (fiktive
-Steueranrechnung oder «tax sparing»).
+versicherten Darlehens oder Kredits gezahlt werden; 10 % in allen anderen Fällen. Bezieht eine in der Schweiz ansässige Person Zinsen, die aufgrund des türkischen Rechts
+von der türkischen Steuer befreit sind oder ihr zu einem Satz unterliegen, der niedriger
+ist als die in Artikel 11 Absatz 2 vorgesehenen Sätze, so wird angenommen, die türkische Steuer auf diesen Zinsen sei erhoben worden zum Satz von 5 % (fiktive Steueranrechnung oder «tax sparing»).
 Die Bestimmungen dieses Schreibens gelten nur während der ersten 5 Jahre, in denen
-das Abkommen Anwendung findet (das heisst bis 2017), vgl. Artikel 22 Absatz 1
+das Abkommen Anwendung findet (das heisst bis 31.12.2017), vgl. Artikel 22 Absatz 1
 Buchstabe c des Abkommens.
-5% für Zinsen auf Bankeinlagen.
+5 % für Zinsen auf Bankeinlagen.
 Gilt auch für unter dem Abkommen in Malaysia steuerbefreite Zinsen, die für von den
 malaysischen Behörden genehmigte Darlehen bezahlt werden.
 4,99 % für Zinsen, die von peruanischen Banken und Finanzinstituten auf ausländischen
@@ -1572,30 +1567,29 @@ Darlehen gezahlt werden, sowie Zinsen auf Obligationen, die durch peruanische Ba
 und Finanzinstitute herausgegeben werden.
 5 % auf Darlehen von mindestens 8 Jahren Laufzeit im Rahmen von öffentlich-privaten
 Partnerschaften.
-Pauschale Steueranrechnung von 10 % auf 95 % des Bruttobetrages der Zinsen.
+Es sind nur 95 % des Bruttoertrags der Zinsen zu versteuern. Der Betrag der pauschalen
+Steueranrechnung entspricht 10 % des vollen Bruttoertrags.
 Es bestehen zahlreiche Befreiungen in Israel. Insbesondere Zinsen an natürliche Personen werden in Israel nicht besteuert.
+0 % auf Zinsen von gewissen Staatsobligationen in ausländischer Währung.
+Der Quellensteuersatz kann in gewissen Fällen, wie z.B. für Zinsen aus gewissen
+Obligationen, niedriger sein als 12,5 %.
 
 D. Lizenzgebühren
 [1]
 [2]
 [3]
-[4]
-[5]
 
 Für Lizenzgebühren, die unter dem Abkommen von der Steuer im Quellenstaat befreit
 sind, wird keine pauschale Steueranrechnung gewährt.
 Berechtigung des Quellenstaates nach DBA zur Erhebung einer Quellensteuer von
 10 %.
 5 % für Leasingzahlungen.
-5 % auf die Bezahlung für Patente, Muster oder Modelle, Pläne, geheime Formeln oder
-Verfahren sowie Knowhow.
-Es wird nur auf 60 % des Bruttobetrags der Einkünfte aus Leasing eine Quellensteuer
-erhoben.
 
 17
 
 672.201.1
-
+[4]
+[5]
 [6]
 
 [7]
@@ -1617,14 +1611,14 @@ erhoben.
 
 [21]
 
-[22]
-[23]
-[24]
-
 18
 
 Doppelbesteuerung
 
+5 % auf die Bezahlung für Patente, Muster oder Modelle, Pläne, geheime Formeln oder
+Verfahren sowie Knowhow.
+Es wird nur auf 60 % des Bruttobetrags der Einkünfte aus Leasing eine Quellensteuer
+erhoben.
 10 % für die Benützung oder das Recht zur Benützung von industriellen, kaufmännischen oder wissenschaftlichen Ausrüstungen oder von Informationen über industrielle
 oder wissenschaftliche Erfahrung; 5 % für die Benützung oder das Recht zur Benützung
 von Urheberrechten an literarischen, dramaturgischen, musikalischen oder anderen
@@ -1662,17 +1656,23 @@ der niedriger ist als die in Artikel 12 Absatz 2 vorgesehenen Sätze, so wird an
 (fiktive Steueranrechnung oder «tax sparing»): 5 % im Falle von Leasingzahlungen und
 10 % im Falle aller anderen Lizenzgebühren.
 Die Bestimmungen dieses Schreibens gelten nur während der ersten 5 Jahre, in denen
-das Abkommen Anwendung findet (das heisst bis 2017), vgl. Artikel 22 Absatz 1
+das Abkommen Anwendung findet (das heisst bis 31.12.2017), vgl. Artikel 22 Absatz 1
 Buchstabe c des Abkommens.
 Volle Entlastung im Quellenstaat betreffend Lizenzgebühren für Urheberrechte an
 wissenschaftlichen Werken, für Patente, Marken, Muster oder Modelle, geheime Formeln oder Verfahren oder für die Mitteilung gewerblicher, kaufmännischer oder wissenschaftlicher Erfahrungen.
-Die pauschale Steueranrechnung wird in einer Höhe von 10 % von 97,5 % des Bruttobetrags der Lizenzgebühren gewährt.
-Die algerische Quellensteuer beträgt 4,8 % auf Software.
-5 % für die Benützung oder das Recht zur Benützung von Eisenbahnwagen.
 
 Pauschale Steueranrechnung. V1 des EFD
 
+[22]
+[23]
+[24]
+
 672.201.1
+
+Es sind nur 97,5 % des Bruttoertrags der Lizenzgebühren zu versteuern. Der Betrag der
+pauschalen Steueranrechnung entspricht 10 % des vollen Bruttoertrags.
+Die algerische Quellensteuer beträgt 4,8 % auf Software.
+5 % für die Benützung oder das Recht zur Benützung von Eisenbahnwagen.
 
 E. Dienstleistungsvergütungen
 [1]
