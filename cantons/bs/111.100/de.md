@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "111.100"
 title: "Verfassung des Kantons Basel-Stadt"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/13606/de"
+version: "2017-02-01"
+source: "https://www.lexfind.ch/tolv/13609/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3293"
 format: "pdf"
 ---
@@ -14,9 +14,9 @@ format: "pdf"
 Verfassung
 
 Verfassung des Kantons Basel-Stadt 1)
-Vom 23. März 2005 (Stand 1. Juli 2016)
+Vom 23. März 2005 (Stand 1. Februar 2017)
 In Verantwortung gegenüber der Schöpfung und im Wissen um die
-Grenzen menschlicher Macht, gibt sich das Volk des Kantons Basel-Stadt die folgende Verfassung:
+Grenzen menschlicher Macht, gibt sich das Volk des Kantons BaselStadt die folgende Verfassung:
 
 I. Allgemeine Bestimmungen
 § 1.
@@ -813,8 +813,8 @@ einen Gegenvorschlag gegenüberstellen.
 Die Volksabstimmungen über Initiative und Gegenvorschlag finden
 gleichzeitig statt.
 3
-Die Stimmberechtigten können beiden Vorlagen zustimmen und angeben, welcher sie im Falle der Annahme beider Vorlagen den Vorzug
-geben.
+Die Stimmberechtigten können beiden Vorlagen zustimmen und
+angeben, welcher sie im Falle der Annahme beider Vorlagen den Vorzug geben.
 1
 
 IV.5. Referendum
@@ -1122,6 +1122,12 @@ Kanton nicht stimmberechtigt sind.
 Das Gesetz regelt die Wählbarkeit der übrigen Behördenmitglieder.
 1
 
+16
+
+111.100
+
+Verfassung
+
 § 71.
 
 Unvereinbarkeit
@@ -1129,25 +1135,18 @@ Unvereinbarkeit
 Die Mitglieder des Grossen Rates und des Regierungsrates, der
 Staatsschreiber oder die Staatschreiberin, der Beauftragte oder die
 Beauftragte für das Beschwerdewesen, die Richter und Richterinnen
-aller richterlichen Behörden, die Gerichtsschreiber und Gerichtsschreiberinnen des Appellationsgerichtes sowie die Staatsanwälte und
-Staatsanwältinnen und die der Staatsanwaltschaft zugeteilten Mitglieder des Kriminalkommissariates können nur einer dieser Behörden
-angehören.
-1
-
-16
-
-111.100
-
-Verfassung
-
+aller richterlichen Behörden, die Vorsitzenden und die Mitglieder aller Schlichtungsbehörden, die Gerichtsschreiber und Gerichtsschreiberinnen des Appellationsgerichtes sowie die Staatsanwälte und
+Staatsanwältinnen können nur einer dieser Behörden angehören. 8)
+2
 Personen, die in leitender Stellung in der Verwaltung oder als persönliche Mitarbeiter und Mitarbeiterinnen des Regierungsrates oder
 von Mitgliedern des Regierungsrates regelmässig und massgeblich
 den Regierungsrat bei seinen Beschlüssen und Entscheiden beraten
 und bei deren Vorbereitung mitwirken, können dem Grossen Rat
-nicht angehören.
+nicht angehören. Das gilt auch für die Verwaltungschefin oder den
+Verwaltungschef des Appellationsgerichtes. 9)
 3
 Das Gesetz bestimmt das Nähere. Es kann weitere Unvereinbarkeiten für andere Behörden festlegen.
-2
+1
 
 § 72.
 
@@ -1188,20 +1187,36 @@ Information und Akteneinsicht
 Die Behörden informieren die Öffentlichkeit über ihre Tätigkeit.
 2
 Das Recht auf Einsicht in amtliche Akten besteht, soweit nicht überwiegende öffentliche oder private Interessen entgegenstehen.
-3
+1
+
+§ 71 Abs. 1 in der Fassung des GRB vom 3. 6. 2015, angenommen in der
+Volksabstimmung vom 15. 11. 2015 (wirksam seit 1. 2. 2017, Geschäftsnr.
+14.0147). Die eidgenössische Gewährleistung liegt noch nicht vor.
+9)
+§ 71 Abs. 2 in der Fassung des GRB vom 3. 6. 2015, angenommen in der
+Volksabstimmung vom 15. 11. 2015 (wirksam seit 1. 2. 2017, Geschäftsnr.
+14.0147). Die eidgenössische Gewährleistung liegt noch nicht vor.
+8)
+
+17
+
+111.100
+
+Kantonsverfassung
+
 Das Gesetz bestimmt das Nähere, wobei die Vertraulichkeit von
 Steuerdaten gewährleistet bleibt.
-1
+3
 
 § 76.
 
 Amtssprache
 
 Amtssprache ist Deutsch.
-2
 Behörden und Amtsstellen sind befugt, auch in anderen Sprachen zu
 verkehren.
 1
+2
 
 § 77.
 
@@ -1210,12 +1225,7 @@ Verantwortlichkeit
 Das Gesetz regelt die Verantwortlichkeit der Behörden und des Personals der kantonalen Verwaltung.
 1
 
-17
-
-111.100
 § 78.
-
-Kantonsverfassung
 
 Haftung
 
@@ -1260,6 +1270,12 @@ Die Mitglieder des Grossen Rates beraten und stimmen ohne Instruktionen.
 Sie legen unter Vorbehalt des Berufsgeheimnisses ihre Interessenbindungen offen.
 1
 
+18
+
+111.100
+
+Verfassung
+
 § 82.
 
 Amtszeitbeschränkung
@@ -1279,23 +1295,16 @@ Der Grosse Rat erlässt alle grundlegenden und wichtigen Bestimmungen in der For
 Grundlegend und wichtig sind Bestimmungen, für welche die Verfassung ausdrücklich das Gesetz vorsieht, sowie insbesondere Bestimmungen über:
 a)
 die Grundzüge der Rechtsstellung des Einzelnen,
-1
-
-18
-
-111.100
-
-Verfassung
-
 b)
+den Gegenstand der Abgaben, den Kreis der Abgabepflichtigen und die Bemessung der Abgaben mit Ausnahme der Gebühren von geringer Höhe,
 c)
+Zweck, Art und Rahmen von kantonalen Leistungen,
 d)
+die Grundzüge der Organisation und der Aufgaben der Behörden.
+1
 
 § 84.
 
-den Gegenstand der Abgaben, den Kreis der Abgabepflichtigen und die Bemessung der Abgaben mit Ausnahme der Gebühren von geringer Höhe,
-Zweck, Art und Rahmen von kantonalen Leistungen,
-die Grundzüge der Organisation und der Aufgaben der Behörden.
 Dringlichkeit
 
 Gesetze und Beschlüsse, deren Inkrafttreten keinen Aufschub erträgt, können sofort in Kraft gesetzt werden, wenn es der Grosse Rat
@@ -1330,7 +1339,12 @@ regierungsrätlichen Gesamtplanung mit.
 Er erlässt, genehmigt und behandelt Pläne, wo es das Gesetz vorsieht.
 1
 
+19
+
+111.100
 § 87.
+
+Kantonsverfassung
 
 Wichtige Verwaltungsakte
 
@@ -1339,7 +1353,6 @@ das Gesetz vorsieht.
 1
 
 § 88.
-1
 
 Finanzbeschlüsse
 
@@ -1353,24 +1366,18 @@ c)
 über die Genehmigung der Staatsrechnung,
 d)
 den Rahmen der Aufnahme von Fremdmitteln.
-
-19
-
-111.100
-
-Kantonsverfassung
-
+2
 Bewilligt der Grosse Rat Mittel als gesamthafte Ausgabe oder in
 Form eines Globalbudgets, verbindet er diesen Beschluss mit einem
 Leistungsauftrag.
-2
+1
 
 § 89.
 
 Wahlen
 
 Der Grosse Rat wählt auf Antrag seiner Kommission den Beauftragten oder die Beauftragte für das Beschwerdewesen sowie die Richter
-und Richterinnen, sofern das Gesetz nichts anderes vorsieht. 8)
+und Richterinnen, sofern das Gesetz nichts anderes vorsieht. 10)
 2
 Das Gesetz kann dem Grossen Rat weitere Wahlbefugnisse übertragen.
 1
@@ -1387,6 +1394,7 @@ Er genehmigt die jährlichen Rechenschaftsberichte des Regierungsrates, der Geri
 1
 
 § 91.
+1
 
 Weitere Aufgaben
 
@@ -1403,9 +1411,21 @@ beschliesst über Amnestie und Begnadigungen,
 e)
 entscheidet über Grenzbereinigungen des Kantons- und
 Stadtgebietes,
-f) 9)
-…
+f) 11) …
+
+10)
+
+§ 89 Abs. 1 geändert durch GRB vom 3. 6. 2015, angenommen in der Volks abstimmung vom 15. 11. 2015 (wirksam seit 30. 12. 2015, Geschäftsnr.
+14.0147). Die eidg. Gewährleistung liegt noch nicht vor.
+
+20
+
+111.100
+
+Verfassung
+
 g)
+
 entscheidet über die Zulässigkeit von Volksinitiativen oder
 legt diese Frage direkt dem Appellationsgericht zum Entscheid vor,
 h)
@@ -1414,24 +1434,6 @@ der kantonalen Anerkennung von privatrechtlichen Kirchen
 und Religionsgemeinschaften.
 2
 Das Gesetz kann dem Grossen Rat weitere Befugnisse übertragen.
-1
-
-§ 89 Abs. 1 geändert durch GRB vom 3. 6. 2015, angenommen in der Volks abstimmung vom 15. 11. 2015 (wirksam seit 30. 12. 2015, Geschäftsnr.
-14.0147). Die eidg. Gewährleistung liegt noch nicht vor.
-9)
-§ 91 Abs. 1 lit. f aufgehoben durch GRB vom 21. 9. 2011, angenommen in der
-Volksabstimmung vom 27. 11. 2011 (wirksam seit 1. 7. 2012; Geschäftsnr.
-08.2131); eidgenössische Gewährleistung erteilt durch die Beschlüsse des
-Ständerats vom 29. 2. 2016 und des Nationalrats vom 3. 3. 2016 (publiziert am
-23. 4. 2016).
-8)
-
-20
-
-111.100
-
-Verfassung
-
 § 92.
 
 Vorberatung
@@ -1447,7 +1449,7 @@ Keiner Vorberatung bedürfen verfahrensleitende Beschlüsse des
 Grossen Rates und der Beschluss über die Ergreifung des Kantonsreferendums.
 1
 
-§ 93. 10)
+§ 93. 12)
 
 Aufträge an den Regierungsrat
 
@@ -1480,7 +1482,21 @@ vom Gesetz bezeichneten Auskunftsrechte, Einsichtsrechte und Untersuchungsbefugn
 
 Die Verhandlungen des Grossen Rates sind öffentlich.
 
+§ 91 Abs. 1 lit. f aufgehoben durch GRB vom 21. 9. 2011, angenommen in der
+Volksabstimmung vom 27. 11. 2011 (wirksam seit 1. 7. 2012; Geschäftsnr.
+08.2131); eidgenössische Gewährleistung erteilt durch die Beschlüsse des
+Ständerats vom 29. 2. 2016 und des Nationalrats vom 3. 3. 2016 (publiziert am
+23. 4. 2016).
+12)
+§ 93 in der Fassung des GRB vom 9. 9. 2015, angenommen in der Volksab stimmung vom 28. 2. 2016 (wirksam seit 29. 2. 2016; Geschäftsnr. 15.5240).
+11)
+
+21
+
+111.100
 § 97.
+
+Kantonsverfassung
 
 Einberufung
 
@@ -1498,16 +1514,7 @@ b)
 auf eigenen Beschluss, um das Gemeinwesen betreffende Fragen zu beraten oder sich über solche unterrichten zu lassen.
 1
 
-10)
-
-§ 93 in der Fassung des GRB vom 9. 9. 2015, angenommen in der Volksab stimmung vom 28. 2. 2016 (wirksam seit 29. 2. 2016; Geschäftsnr. 15.5240).
-
-21
-
-111.100
 § 98.
-
-Kantonsverfassung
 
 Beschlussfähigkeit
 
@@ -1519,7 +1526,7 @@ Das Plenum des Grossen Rates und seine Kommissionen sind beschlussfähig, wenn d
 Organisation und Geschäftsordnung
 
 Das Gesetz regelt die Organisation und die Geschäftsordnung des
-Grossen Rates sowie den Verkehr mit dem Regierungsrat, den Gerichten und der Ombudsstelle. 11)
+Grossen Rates sowie den Verkehr mit dem Regierungsrat, den Gerichten und der Ombudsstelle. 13)
 2
 Ausführende Bestimmungen zu seiner Organisation und Geschäftsordnung kann der Grosse Rat durch Grossratsbeschluss erlassen.
 1
@@ -1552,20 +1559,9 @@ Regierungspräsidium
 
 Der Regierungspräsident oder die Regierungspräsidentin führt den
 Vorsitz im Regierungsrat für die Dauer einer Amtsperiode.
-2
-Er oder sie leitet, plant und koordiniert die Amtstätigkeit des Regierungsrates als Kollegialbehörde und vertritt ihn nach innen und aussen.
 1
 
-§ 103.
-
-Kollegialbehörde
-
-Der Regierungsrat fasst seine Beschlüsse als Kollegialbehörde.
-2
-Das Gesetz kann Aufgaben auf die zuständigen Mitglieder des Regierungsrates und auf die Departemente übertragen.
-1
-
-11)
+13)
 
 § 99 Abs. 1 in der Fassung des GRB vom 3. 6. 2015, angenommen in der
 Volksabstimmung vom 15. 11. 2015 (wirksam seit 1. 7. 2016, Geschäftsnr.
@@ -1576,6 +1572,18 @@ Volksabstimmung vom 15. 11. 2015 (wirksam seit 1. 7. 2016, Geschäftsnr.
 111.100
 
 Verfassung
+
+Er oder sie leitet, plant und koordiniert die Amtstätigkeit des Regierungsrates als Kollegialbehörde und vertritt ihn nach innen und aussen.
+2
+
+§ 103.
+
+Kollegialbehörde
+
+Der Regierungsrat fasst seine Beschlüsse als Kollegialbehörde.
+2
+Das Gesetz kann Aufgaben auf die zuständigen Mitglieder des Regierungsrates und auf die Departemente übertragen.
+1
 
 § 104.
 
@@ -1626,7 +1634,12 @@ Der Regierungsrat ist unter Vorbehalt des Genehmigungsrechts des
 Grossen Rates für den Abschluss von Verträgen zuständig.
 1
 
+23
+
+111.100
 § 107.
+
+Kantonsverfassung
 
 Finanzbeschlüsse
 
@@ -1643,12 +1656,7 @@ Er verwaltet das Finanzvermögen des Kantons und verfügt darüber,
 soweit seine Befugnisse nicht durch das Gesetz eingeschränkt werden.
 1
 
-23
-
-111.100
 § 108.
-
-Kantonsverfassung
 
 Leitung der Verwaltung
 
@@ -1688,7 +1696,7 @@ vorbehalten ist,
 c)
 die Wahlen, soweit sie nicht anderen Organen übertragen
 sind,
-d) 12) die Verleihung des Kantonsbürgerrechts,
+d) 14) die Verleihung des Kantonsbürgerrechts,
 e)
 die jährliche Rechenschaftsablage über alle Teile der kantonalen Verwaltung zuhanden des Grossen Rates,
 f)
@@ -1696,6 +1704,20 @@ die Erwahrung der kantonalen Volksabstimmungen.
 2
 Das Gesetz kann dem Regierungsrat weitere Aufgaben übertragen.
 1
+
+14)
+
+§ 110 Abs. 1 lit. d in der Fassung des GRB vom 21. 9. 2011, angenommen in
+der Volksabstimmung vom 27. 11. 2011 (wirksam seit 1. 7. 2012; Geschäftsnr.
+08.2131); eidgenössische Gewährleistung erteilt durch die Beschlüsse des
+Ständerats vom 29. 2. 2016 und des Nationalrats vom 3. 3. 2016 (publiziert am
+23. 4. 2016).
+
+24
+
+111.100
+
+Verfassung
 
 § 111.
 
@@ -1712,27 +1734,12 @@ Departement vor.
 4
 Der Regierungsrat regelt die Stellvertretung des Präsidiums und der
 Departementsleitungen.
-1
-
-12)
-
-§ 110 Abs. 1 lit. d in der Fassung des GRB vom 21. 9. 2011, angenommen in
-der Volksabstimmung vom 27. 11. 2011 (wirksam seit 1. 7. 2012; Geschäftsnr.
-08.2131); eidgenössische Gewährleistung erteilt durch die Beschlüsse des
-Ständerats vom 29. 2. 2016 und des Nationalrats vom 3. 3. 2016 (publiziert am
-23. 4. 2016).
-
-24
-
-111.100
-
-Verfassung
-
+5
 Durch Gesetz können selbstständige Verwaltungsbetriebe geschaffen
 werden.
 6
 Das Gesetz regelt die Anstellung des Personals der kantonalen Verwaltung.
-5
+1
 
 VI.4. Richterliche Behörden
 § 112.
@@ -1765,13 +1772,22 @@ Durch Gesetz können Verwaltungsstrafbefugnisse auch auf die Verwaltungsbehörde
 
 § 115.
 
-Verwaltungsgerichtsbarkeit 13)
+Verwaltungsgerichtsbarkeit 15)
 
 Die Verwaltungsgerichtsbarkeit obliegt dem Sozialversicherungsgericht, den vom Gesetz vorgesehenen Rekurskommissionen, dem Gericht für fürsorgerische Unterbringung und dem Appellationsgericht.
 1
 
+15)
+
+§ 115 in der Fassung des GRB vom 3. 6. 2015, angenommen in der Volksab stimmung vom 15. 11. 2015 (wirksam seit 1. 7. 2016, Geschäftsnr. 14.0147). Die
+eidgenössische Gewährleistung liegt noch nicht vor.
+
+25
+
+111.100
 § 116.
-1
+
+Kantonsverfassung
 
 Verfassungsgerichtsbarkeit
 
@@ -1787,18 +1803,7 @@ Beschwerden wegen Missachtung von Inhalt und Zweck einer unformulierten Initiati
 d)
 Streitigkeiten betreffend den Schutz der Autonomie der
 Gemeinden.
-
-13)
-
-§ 115 in der Fassung des GRB vom 3. 6. 2015, angenommen in der Volksab stimmung vom 15. 11. 2015 (wirksam seit 1. 7. 2016, Geschäftsnr. 14.0147). Die
-eidgenössische Gewährleistung liegt noch nicht vor.
-
-25
-
-111.100
-
-Kantonsverfassung
-
+2
 Beim Verfassungsgericht können durch Beschwerde nicht angefochten werden:
 a)
 Verfassungsbestimmungen,
@@ -1812,7 +1817,7 @@ d)
 die Dringlicherklärung eines Gesetzes,
 e)
 Beschlüsse, mit denen der Grosse Rat die kantonale Anerkennung von privatrechtlich organisierten Kirchen und Religionsgemeinschaften gewährt oder entzieht.
-2
+1
 
 § 117.
 
@@ -1829,10 +1834,22 @@ Das Gesetz kann im Rahmen regionaler Vereinbarungen bestimmte
 Zuständigkeiten in Rechtsstreitigkeiten auf regionale Gerichte übertragen.
 4
 Das Appellationsgericht übt die Aufsicht über die unteren Gerichte
-aus. 14)
+aus. 16)
 5
 Die Gerichte erstatten dem Grossen Rat jährlich Bericht.
 1
+
+16)
+
+§ 117 Abs. 4 in der Fassung des GRB vom 3. 6. 2015, angenommen in der
+Volksabstimmung vom 15. 11. 2015 (wirksam seit 1. 7. 2016, Geschäftsnr.
+14.0147). Die eidgenössische Gewährleistung liegt noch nicht vor.
+
+26
+
+111.100
+
+Verfassung
 
 VI.5. Ombudsstelle
 § 118.
@@ -1851,20 +1868,7 @@ Finanzhaushalt und Finanzplanung
 Der Finanzhaushalt des Kantons und der Gemeinden ist sparsam,
 wirtschaftlich sowie konjunktur- und verursachergerecht zu führen
 und auf die Bedürfnisse der Volkswirtschaft auszurichten. Er ist mittelfristig im Gleichgewicht zu halten.
-1
-
-14)
-
-§ 117 Abs. 4 in der Fassung des GRB vom 3. 6. 2015, angenommen in der
-Volksabstimmung vom 15. 11. 2015 (wirksam seit 1. 7. 2016, Geschäftsnr.
-14.0147). Die eidgenössische Gewährleistung liegt noch nicht vor.
-
-26
-
-111.100
-
-Verfassung
-
+2
 Der Kanton und die Gemeinden sorgen für eine umfassende Finanzplanung.
 3
 Das Budget und die Staatsrechnung berücksichtigen die Grundsätze
@@ -1872,7 +1876,7 @@ von Transparenz und Öffentlichkeit.
 4
 Vor der Übernahme einer neuen Aufgabe sind ihre wirtschaftlichen
 und finanziellen Folgen zu ermitteln.
-2
+1
 
 § 120.
 
@@ -1911,7 +1915,12 @@ Abgaben, die Kanton, staatliche Körperschaften oder Anstalten des
 öffentlichen Rechts erheben können.
 1
 
+27
+
+111.100
 § 123.
+
+Kantonsverfassung
 
 Grundsätze der Besteuerung
 
@@ -1936,16 +1945,9 @@ Finanzkontrolle
 
 Die Aufsicht über die staatlichen Finanzen ist durch unabhängige
 Kontrollorgane sicherzustellen.
-1
-
-27
-
-111.100
-
-Kantonsverfassung
-
-Das Gesetz regelt die Aufsicht über die Verwendung staatlicher Leistungen an Dritte.
 2
+Das Gesetz regelt die Aufsicht über die Verwendung staatlicher Leistungen an Dritte.
+1
 
 VIII. Kirchen und Religionsgemeinschaften
 VIII.1. Öffentlichrechtlich anerkannte Kirchen und
@@ -1979,6 +1981,12 @@ Innerhalb der vorstehenden Bestimmungen regelt das Gesetz das
 Verfahren über die Genehmigung der Verfassungen und der Steuerordnungen sowie die Oberaufsicht über die Vermögensverwaltung.
 1
 
+28
+
+111.100
+
+Verfassung
+
 § 128.
 
 Zugehörigkeit, Stimm- und Wahlrecht
@@ -1998,14 +2006,7 @@ Wahlrechtes.
 Untergeordnete Körperschaften und Anstalten
 
 Die öffentlichrechtlich anerkannten Kirchen und Religionsgemeinschaften können in ihren Verfassungen die Gliederung in Kirchgemeinden, Quartiergemeinden oder andere untergeordnete Körperschaften vorsehen.
-1
-
-28
-
-111.100
-
-Verfassung
-
+2
 Diese sind öffentlichrechtliche Körperschaften mit eigener Rechtspersönlichkeit.
 3
 Die Verfassungen der öffentlichrechtlich anerkannten Kirchen und
@@ -2014,7 +2015,7 @@ der Organisation der untergeordneten Körperschaften.
 4
 Die öffentlichrechtlich anerkannten Kirchen und Religionsgemeinschaften können für ihre Bedürfnisse öffentlichrechtliche Anstalten
 mit eigener Rechtspersönlichkeit errichten.
-2
+1
 
 § 130.
 
@@ -2036,12 +2037,19 @@ Die öffentlichrechtlich anerkannten Kirchen und Religionsgemeinschaften ordnen 
 2
 Erlasse und letztinstanzliche Entscheide der öffentlichrechtlich anerkannten Kirchen und Religionsgemeinschaften können durch ihre
 Mitglieder und ihre eigenen Körperschaften und Anstalten beim Appellationsgericht angefochten werden.
-3
+1
+
+29
+
+111.100
+
+Kantonsverfassung
+
 Das Gericht überprüft die Übereinstimmung des angefochtenen
 Akts mit Bundesrecht und mit kantonalem Recht. Es überprüft ferner
 die Übereinstimmung mit dem Recht der öffentlichrechtlich anerkannten Kirchen und Religionsgemeinschaft, sofern es deren eigenes
 Recht vorsieht.
-1
+3
 
 VIII.2. Andere Kirchen und Religionsgemeinschaften
 § 132.
@@ -2051,12 +2059,7 @@ Rechtsstellung
 Alle nicht öffentlichrechtlich anerkannten Kirchen und Religionsgemeinschaften unterstehen dem Privatrecht.
 1
 
-29
-
-111.100
 § 133.
-
-Kantonsverfassung
 
 Kantonale Anerkennung anderer Kirchen und Religionsgemeinschaften
 
@@ -2097,6 +2100,12 @@ Alle Kirchen und Religionsgemeinschaften kommen grundsätzlich
 selbst für die Kosten des Kultus auf.
 1
 
+30
+
+111.100
+
+Verfassung
+
 § 136.
 
 Staatliche Leistungen an Kirchen und Religionsgemeinschaften
@@ -2115,12 +2124,6 @@ Revidierbarkeit
 Die Kantonsverfassung kann jederzeit ganz oder teilweise revidiert
 werden.
 1
-
-30
-
-111.100
-
-Verfassung
 
 § 138.
 
@@ -2160,15 +2163,20 @@ X. Übergangsbestimmungen
 Inkrafttreten
 
 Diese Verfassung tritt am Heinrichstag, 13. Juli 2006, in Kraft.
+2
 Auf diesen Tag ist die Verfassung des Kantons Basel-Stadt vom 2.
 Dezember 1889 aufgehoben.
 3
 Aufgehoben sind ferner alle Bestimmungen des bis dahin geltenden
 kantonalen Rechts, die sich mit unmittelbar anwendbarem Recht dieser Verfassung nicht vereinbaren lassen.
 1
-2
 
+31
+
+111.100
 § 142.
+
+Kantonsverfassung
 
 Erlass neuen Rechts
 
@@ -2192,12 +2200,7 @@ Verfassung eingereicht worden sind, gelten die Bestimmungen des
 IRG gemäss der Verfassung vom 2. Dezember 1889.
 1
 
-31
-
-111.100
 § 144.
-
-Kantonsverfassung
 
 Behörden
 
@@ -2234,6 +2237,12 @@ Riehen
 Das Amt der Einzelrichter und Einzelrichterinnen in den Gemeinden Bettingen und Riehen endet mit dem Inkrafttreten dieser Verfassung. Zu diesem Zeitpunkt unerledigte Verfahren sind dem Zivilgericht zu übergeben.
 1
 
+32
+
+111.100
+
+Verfassung
+
 § 148.
 
 Dringliche Grossratsbeschlüsse
@@ -2249,13 +2258,7 @@ Ausgabenbeschlüsse (§ 88 Abs. 2)
 Ausgabenbeschlüsse, die nach bisherigem Recht ohne Leistungsauftrag gefasst wurden, bleiben in Kraft, auch wenn das neue Recht solche Ausgaben an einen Leistungsauftrag bindet.
 1
 
-32
-
-111.100
-
-Verfassung
-
-§ 150. 15)
+§ 150. 17)
 
 Änderung der Kantonsverfassung vom 3. Juni 2015
 
@@ -2269,7 +2272,7 @@ Ersatzrichterinnen und Ersatzrichter des Sozialversicherungsgerichts
 wird bis zum Beginn der Amtsdauer der nach neuem Recht zu wählenden Richterinnen und Richter des Sozialversicherungsgerichts verlängert.
 1
 
-15)
+17)
 
 § 150 beigefügt durch GRB vom 3. 6. 2015, angenommen in der Volksabstimmung vom 15. 11. 2015 (wirksam seit 30. 12. 2015, Geschäftsnr. 14.0147). Die
 eidg. Gewährleistung liegt noch nicht vor.
