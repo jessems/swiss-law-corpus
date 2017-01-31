@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione e l'esportazione di verdura, frutta e prodotti della floricoltura (OIEVFF)"
 short: "OIEVFF"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20170101-it-pdf-a.pdf"
+version: "2017-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20170201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20170201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di verdura, frutta e prodotti della floricoltura
 916.121.10
 
 (OIEVFF)
-del 7 dicembre 1998 (Stato 1° gennaio 2017)
+del 7 dicembre 1998 (Stato 1° febbraio 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10, 21 capoversi 2 e 4, 177, 180 capoverso 3, 181 capoverso 3 e
@@ -587,10 +587,7 @@ Allegato 153
 
 Legumi e frutti
 Le norme di commercializzazione comunitarie per le merci di seguito elencate sono
-fissate nel regolamento di esecuzione (UE) n. 543/2011 della Commissione, del
-7 giugno 201154, recante modalità di applicazione del regolamento (CE)
-n. 1234/2007 del Consiglio nei settori degli ortofrutticoli freschi e degli ortofrutticoli
-trasformati.
+fissate nel regolamento di esecuzione (UE) n. 543/201154.
 Voce di tariffa
 
 Designazione delle merci
@@ -601,8 +598,8 @@ Pomodori freschi o refrigerati
 
 0703
 
-Cipolle, scalogni, agli, porri ed altri ortaggi agliacei, freschi
-o refrigerati
+Cipolle, scalogni, agli, porri ed altri ortaggi agliacei,
+freschi o refrigerati
 
 0704
 
@@ -638,38 +635,36 @@ germinazione di semi della voce 0709.
 
 ex 0802
 
-53
+Altra frutta a guscio, fresca o secca, anche sgusciata
+o decorticata, escluse le mandorle amare della voce
+0802.1100, le mandorle sgusciate della voce 0802.1200,
+le nocciole sgusciate della voce 0802.22, le noci comuni
+sgusciate della voce 0802.32, i pistacchi delle voci 0802.51
+e 0802.52, le noci macadamia delle voci 0802.61 e 0802.62,
+noci di cola (Cola spp.) della voce 0802.7000, noci
+di arec (o di betel) della voce 0802.8000 e altra frutta a
+guscio della voce 0802.90
 
+ex 0803.1000
+
+Banane da cuocere, fresche
+
+53
 54
 
 10
 
-Altre frutta a guscio, fresche o secche, anche sgusciate o
-decorticate, escluse le mandorle amare della voce
-0802.1100, le mandorle sgusciate della voce 0802.1200, le
-nocciole sgusciate della voce 0802.22, le noci comuni
-sgusciate della voce 0802.32, i pistacchi delle voci 0802.51
-e 0802.52, le noci macadamia delle voci 0802.61 e 0802.62,
-noci di cola (Cola spp.) della voce 0802.7000, noci di arec
-
-Originario all. 2. Nuovo testo giusta il n. I dell’O del 5 ott. 2011 (RU 2011 5695).
-Aggiornato dal n. 7 dell’all. 7 dell’O del 26 ott. 2011 sulle importazioni agricole, in
-vigore dal 1° gen. 2012 (RU 2011 5325).
-GU L 157 del 15.6.2011, pag. 1.
+Originario all. 2. Nuovo testo giusta il n. I dell’O dell’UFAG del 20 dic. 2016, in vigore
+dal 1° feb. 2017 (RU 2017 103).
+Regolamento di esecuzione (UE) n. 543/2011 della Commissione, del 7 giugno 2011,
+recante modalità di applicazione del regolamento (CE) n. 1234/2007 nei settori degli ortofrutticoli freschi e degli ortofrutticoli trasformati, versione della GU L 157 del 15.6.2011,
+pag. 1.
 
 Importazione e esportazione di verdura, frutta e prodotti della floricoltura. O
 
 Voce di tariffa
 
-916.121.10
-
 Designazione delle merci
-
-(o di betel) della voce 0802.8000 e le altre frutta a guscio
-della voce 0802.90
-ex 0803.1000
-
-Banane da cuocere, fresche
 
 0804.2010
 
@@ -681,11 +676,17 @@ Ananassi
 
 0804.4000
 
-Avocadi
+Avocado
 
 0804.5000
 
 Guaiave, manghi e mangostani
+
+0805
+
+Agrumi, freschi
+
+916.121.10
 
 0806.1011, 0806.1012 Uve da tavola, fresche
 0807

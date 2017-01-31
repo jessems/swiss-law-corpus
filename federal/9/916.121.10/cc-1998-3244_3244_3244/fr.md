@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Ordonnance du 7 décembre 1998 sur l'importation et l'exportation de légumes, de fruits et de plantes horticoles (OIELFP)"
 short: "OIELFP"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20170101-fr-pdf-a.pdf"
+version: "2017-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20170201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20170201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de fruits et de plantes horticoles
 916.121.10
 
 (OIELFP)
-du 7 décembre 1998 (Etat le 1er janvier 2017)
+du 7 décembre 1998 (Etat le 1er février 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 10, 21, al. 2 et 4, 177, 180, al. 3, 181, al. 3, et 185, al. 3, de la loi du
@@ -633,8 +633,7 @@ Annexe 153
 
 Légumes et fruits
 Les normes de commercialisation communautaires pour les marchandises énumérées
-ci-après sont fixées dans le règlement d’exécution (UE) no 543/2011 de la Commission du 7 juin 2011 portant modalités d’application du règlement (CE) no 1234/2007
-du Conseil en ce qui concerne les secteurs des fruits et légumes et des fruits et légumes transformés54.
+ci-après sont fixées dans le règlement d’exécution (UE) no 543/201154.
 No du tarif
 
 Désignation des marchandises
@@ -662,7 +661,8 @@ l’état frais ou réfrigéré
 0706
 
 Carottes, navets, betteraves à salade, salsifis, céleris-raves,
-radis et racines comestibles similaires, à l’état frais ou réfrigéré
+radis et racines comestibles similaires, à l’état frais
+ou réfrigéré
 
 0707
 
@@ -682,14 +682,16 @@ germes comestibles issus de la germination de semences de la
 position 0709
 
 53
-
 54
 
 10
 
-Anciennement annexe 2. Nouvelle teneur selon le ch. I de l’O de l’OFAG du 5 oct. 2011
-(RO 2011 5695). Mise à jour selon le ch. 7 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325
-JO L 157 du 15.6.2011, p. 1.
+Anciennement annexe 2. Nouvelle teneur selon le ch. I de l’O de l’OFAG du
+20 déc. 2016, en vigueur depuis le 1er fév. 2017 (RO 2017 103).
+Règlement d’exécution (UE) no 543/2011 de la Commission du 7 juin 2011 portant
+modalités d’application du règlement (CE) no 1234/2007 du Conseil en ce qui concerne
+les secteurs des fruits et légumes et des fruits et légumes transformés, version du JO L 157
+du 15.6.2011, p. 1.
 
 Importation et exportation de légumes, de fruits et de plantes horticoles. O
 
@@ -707,12 +709,12 @@ ou décortiqués, à l’exclusion des amandes amères de la position 0802.1100,
 des noix communes sans coques de la position 0802.32, des
 pistaches des positions 0802.51 et 0802.52, des noix macadamia des positions 0802.61 et 0802.62, des noix de cola
 (Cola spp.) de la position 0802.7000, des noix d’arec de la
-position 0802.8000 et des autres fruits à coques de la position
-0802.90
+position 0802.8000 et des autres fruits à coques de la
+position 0802.90
 
 ex 0803.1000
 
-Plantains frais
+Plantains, frais
 
 0804.2010
 
@@ -730,7 +732,15 @@ Avocats
 
 Goyaves, mangues et mangoustans
 
-0806.1011, 0806.1012Raisins de table frais
+0805
+
+Agrumes, frais
+
+0806.1011,
+0806.1012
+
+Raisins de table, frais
+
 0807
 
 Melons (y compris les pastèques) et papayes, frais
@@ -753,7 +763,8 @@ Thym, à l’état frais ou réfrigéré
 
 ex 1211.9000
 
-Basilic, mélisse, menthe, origanum vulgare (origan/marjolaine vulgaire), romarin, sauge, à l’état frais ou
+Basilic, mélisse, menthe, origanum vulgare
+(origan/marjolaine vulgaire), romarin, sauge, à l’état frais ou
 réfrigéré
 
 ex 1212.9299
