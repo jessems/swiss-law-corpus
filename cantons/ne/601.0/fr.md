@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.0"
 title: "Règlement général d'exécution de la loi sur les finances de l'Etat et des Communes"
 lang: "fr"
-version: "2016-08-29"
-source: "https://www.lexfind.ch/tolv/64605/fr"
+version: "2017-02-01"
+source: "https://www.lexfind.ch/tolv/64606/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12408"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ général d'exécution de la loi sur les finances de l'Etat et
 des Communes (RLFinEC)
 
 Etat au
-29 août 2016
+er
+1 février 2017
 
 Le Conseil d'Etat de de la République et Canton de Neuchâtel,
 vu la loi sur les finances de l'Etat et des communes (LFinEC), du 24 juin
@@ -76,6 +77,9 @@ FO 2014 N 35
 1)
 RSN 601
 
+1
+
+601.0
 4
 
 Toutefois, son pouvoir s’étend aussi aux questions d’opportunité lorsque:
@@ -137,8 +141,10 @@ m) les remboursements de prêts;
 n) les transferts de participations;
 o) les remboursements de propres subventions d'investissement;
 p) les subventions d'investissement redistribuées;
-q) les recettes d’investissement extraordinaires.
+2
 
+601.0
+q) les recettes d’investissement extraordinaires.
 Principes régissant Art. 6
 la gestion des
 suit:
@@ -183,7 +189,7 @@ admis au niveau national et international.
 Cautions et autres
 garanties
 
-Art. 8 1Les cautions et autres garanties peuvent être octroyées à des
+Art. 82) 1Les cautions et autres garanties peuvent être octroyées à des
 institutions soutenues par la collectivité et qui, à défaut, n'auraient pas accès
 au marché des crédits, ou seulement à des conditions préjudiciables à
 l'exercice de leurs activités.
@@ -198,15 +204,20 @@ Les cautions et autres garanties peuvent également être octroyées en vue de
 répondre à des exigences légales ou à des standards reconnus que se doivent
 d'appliquer des institutions juridiquement autonomes créées par la collectivité
 ou dans lesquelles la collectivité est partenaire.
+2)
+
+er
+
+Teneur selon A du 1 février 2017 (FO 2017 N° 5) avec effet immédiat
+
+601.0
 4
 
 Les cautions et autres garanties servent prioritairement à couvrir:
 
 a) le financement d'investissements;
 b) le fonds de roulement.
-
 5
-
 Les cautions et autres garanties font l’objet de crédits d’engagement,
 conformément à l’article 38 LFinEC, moyennant une évaluation financière
 préalable détaillée de la situation du bénéficiaire et du projet à garantir.
@@ -237,16 +248,25 @@ sont autorisées.
 Sauf dispositions contraires prévues par la loi, les cautions et autres garanties
 sont rémunérées par un taux fixe annuel compris entre 0,5 à 1,5% déterminé
 selon la durée initiale de cautionnement et l'analyse du risque. Le taux est
-appliqué au montant résiduel des engagements couverts, conformément au
-barème figurant à l’annexe 1 du présent règlement. En cas de non-paiement
-des intérêts, le cautionnement sera dénoncé, moyennant un préavis de 2 mois,
-et les conditions-cadre seront réexaminées.
+appliqué au montant total du cautionnement accordé pour le fonds de
+roulement, et aux engagements couverts auprès des instituts financiers pour
+les investissements, conformément au barème figurant à l’annexe 1 du présent
+règlement. En cas de non-paiement des intérêts, le cautionnement sera
+dénoncé, moyennant un préavis de 2 mois, et les conditions-cadre seront
+réexaminées.
 10
 
 Sauf dispositions contraires prévues par la loi, les services financiers de l'Etat
 et des communes sont compétents pour formaliser les cautions et autres
 garanties en faveur des institutions bénéficiaires, dans les limites des crédits
 d'engagement ouverts à cet effet.
+11
+
+Un taux de rémunération unique de 0,75% est appliqué durant les trois
+premières années sur les cautionnements octroyés par la collectivité en faveur
+de nouveaux projets, pour lesquels aucun historique comptable n'existe. Pour
+les années ultérieures, une nouvelle analyse de la situation financière est
+effectuée, et c'est le modèle ordinaire selon les dispositions de l'alinéa 9 cidessus qui s'applique.
 Subventions en
 nature
 
@@ -257,7 +277,9 @@ internes de la collectivité incluses, dans le budget et les comptes annuels.
 
 Les avantages accordés selon l’alinéa précédent sont conjointement comptabilisés en tant que charge de transfert et revenu financier dans le compte
 d’exploitation.
+4
 
+601.0
 CHAPITRE 2
 Plan financier et des tâches
 Objet et but du
@@ -274,7 +296,6 @@ présumés.
 Le plan financier et des tâches doit:
 
 a) créer les conditions propres à permettre l’établissement de budgets
-
 conformes aux dispositions relatives à l'équilibre financier et à la limitation
 de l'endettement, et tenir compte des objectifs budgétaires du législatif;
 b) montrer que les tâches, prestations et projets de la collectivité peuvent être
@@ -333,6 +354,8 @@ MCH2 selon les modalités définies par le service des communes.
 
 Les collectivités peuvent présenter leur budget à titre principal selon la
 classification institutionnelle ou fonctionnelle.
+
+601.0
 3
 
 Une présentation agrégée selon la classification fonctionnelle doit au
@@ -349,7 +372,6 @@ présentées par unité administrative ou par groupe fonctionnel, selon la
 classification par nature du MCH2; le budget des unités administratives
 gérées par enveloppe budgétaire et mandat de prestations peut déroger au
 principe de la spécialité;
-
 c) Exhaustivité: l’ensemble des charges et revenus attendus ainsi que des
 dépenses et recettes attendues sont inscrits dans le budget, les charges ou
 les revenus ne doivent pas être enregistrés directement dans les comptes
@@ -376,7 +398,7 @@ comptes
 
 Art. 17 Le contrôle cantonal des finances et les organes de révision des
 communes procèdent à un contrôle ordinaire au sens de l'article 728 du Code
-des obligations (CO)2). Ce contrôle comprend la vérification et l'attestation de
+des obligations (CO)3). Ce contrôle comprend la vérification et l'attestation de
 l'existence d'un système de contrôle interne. L'article 727b, alinéa 2 CO est
 applicable.
 
@@ -402,6 +424,13 @@ a) l’appartenance au Conseil communal, à la commission financière ou des
 rapports de service avec la commune;
 b) une relation étroite entre la personne qui dirige la révision et l’un des
 membres du Conseil communal, de la commission financière ou le caissier;
+3)
+
+6
+
+RS 220
+
+601.0
 c) la collaboration à la tenue de la comptabilité ainsi que la fourniture d’autres
 prestations qui entraînent le risque de devoir contrôler son propre travail en
 tant qu’organe de révision;
@@ -417,10 +446,6 @@ personnes participant à la révision. Si l’organe de révision est une socié
 personnes ou une personne morale, ces dispositions s’appliquent également
 aux membres de l’organe supérieur de direction ou d’administration et aux
 autres personnes qui exercent des fonctions décisionnelles.
-2)
-
-RS 220
-
 4
 
 Même s’il ne participe pas à la révision, un employé de l’organe de révision ne
@@ -479,6 +504,8 @@ Le tableau des capitaux propres contient:
 a) une présentation de l’état des capitaux propres en francs à la fin de l’année
 précédant l'exercice passé sous revue;
 b) une présentation de l’état des capitaux propres en francs à la fin de
+
+601.0
 l'exercice passé sous revue;
 c) un commentaire sur l’évolution des capitaux propres.
 Tableau des
@@ -500,7 +527,6 @@ précédant l'exercice passé sous revue;
 c) une présentation de l’état de la provision en francs à la fin de l'exercice
 passé sous revue;
 d) un commentaire sur le montant de la provision;
-
 e) la justification du maintien de la provision.
 Tableau des
 participations
@@ -545,6 +571,9 @@ a) les engagements conditionnels par lesquels la collectivité s’engage au pro
 de tiers, en particulier les cautionnements, les garanties, les garanties de
 déficit;
 b) d'autres états de fait ayant un caractère conditionnel, à condition qu’ils ne
+8
+
+601.0
 soient pas encore pris en considération en tant que provisions, tels que les
 peines conventionnelles ou les dédits.
 3
@@ -564,7 +593,6 @@ g) la rémunération de la collectivité en contrepartie de la garantie octroyé
 
 Les entités bénéficiant d'une garantie de la collectivité transmettent à cette
 dernière le bilan et le compte de résultats consolidés des derniers comptes
-
 annuels de l’organisation, avec indications sur les normes de présentation des
 comptes appliquées.
 Tableau des
@@ -607,6 +635,8 @@ l'endettement, Etat
 
 c'est-à-dire déductions faites des subventions reçues et des autres recettes
 d’investissement.
+
+601.0
 2
 
 Les placements sous forme d'investissement du patrimoine financier n'entrent
@@ -632,7 +662,6 @@ d'intérêts sur les montants investis.
 
 La charge d'intérêts selon lettre c) de l'alinéa précédent est définie à partir de
 l'investissement net, réduit des montants d'amortissement annuels, et sur la
-
 base du taux d'intérêt moyen des emprunts de l'Etat au moment où le crédit
 est sollicité.
 
@@ -662,6 +691,9 @@ soumis, les dépenses engagées doivent être compensées par une réduction
 de crédit équivalente sur un poste du budget de fonctionnement ou
 d’investissement.
 
+10
+
+601.0
 CHAPITRE 2
 Crédit d'engagement et crédit complémentaire
 Engagements du
@@ -701,7 +733,6 @@ Art. 34 1Pour les crédits complémentaires ne servant pas à compenser le
 renchérissement au sens de l'article 42, alinéa 2 LFinEC, la compétence de
 décision est la suivante:
 a) lorsque le crédit initial a été décidé par le Grand Conseil, le Conseil d'Etat
-
 peut l’augmenter jusqu'à la limite de ses compétences financières, en
 tenant compte de la somme de tous les compléments autorisés ou sollicités
 pour le même crédit;
@@ -728,6 +759,7 @@ h) le cas échéant, tout document utile à la prise de décision.
 
 Pour les crédits complémentaires, le dossier motive en outre:
 
+601.0
 a) la justification du dépassement;
 b) le caractère urgent de la dépense;
 c) les éventuelles compensations proposées.
@@ -764,7 +796,6 @@ finances.
 
 L’exécutif peut déléguer en partie ses compétences financières en matière de
 dépassement de crédit.
-
 3
 
 Les dépassements de crédits pour lesquels l'exécutif n'est pas compétent,
@@ -778,16 +809,15 @@ l'appui des comptes annuels.
 Dépassements de
 crédits, Etat
 
-Art. 38 1Pour les dépassements de crédits relevant du Conseil d'Etat, la limite
-de compétence se calcule en tenant compte de la somme de tous les
-dépassements autorisés ou sollicités pour le même compte de charges du
-budget.
+Art. 384) 1Pour les dépassements de crédits relevant du Conseil d'Etat, la
+limite de compétence se calcule en tenant compte de la somme de tous les
+dépassements autorisés ou sollicités pour le même crédit budgétaire.
 2
 
 Le chef ou la cheffe du département responsable peut, avec l'accord du chef
-du département en charge des finances, autoriser par délégation les crédits
-supplémentaires n'excédant pas 100.000 francs pour le même compte de
-charges du budget.
+du département en charge des finances, autoriser par délégation les
+dépassements de crédits jusqu'à 100.000 francs par crédit budgétaire, sur
+l'ensemble d'un exercice.
 3
 
 En cas de divergences entre le département responsable et le département
@@ -800,6 +830,15 @@ a) indexations salariales (y. c. traitements subventionnés);
 b) charges sociales liées aux traitements;
 c) charges financières résultant de corrections de valeur (p. ex. disagio) ou de
 charges liées à la gestion de la dette;
+4)
+
+12
+
+er
+
+Teneur selon A du 1 février 2017 (FO 2017 N° 5) avec effet immédiat
+
+601.0
 d) amortissements;
 e) dépréciations d’actifs;
 f) provisions;
@@ -810,18 +849,21 @@ j) subventions à redistribuer;
 k) soldes de financements spéciaux reportés au bilan.
 5
 
-Les dépassements autorisés par le Conseil d'Etat et dépassant ses
-compétences au sens de l’article 46, alinéa 2 LFinEC doivent faire l’objet d’une
-annexe aux comptes indiquant les rubriques concernées et les compensations
-proposées.
+Les dépassements autorisés par le Conseil d'Etat au sens de l’article 46,
+alinéa 2 LFinEC doivent faire l’objet d’une annexe aux comptes indiquant les
+crédits budgétaires concernés tant par les dépassements que par les
+compensations.
 6
 
 Le département en charge des finances règle les modalités de mise en
 œuvre. Il peut fixer des dispositions particulières pour les entités GEM.
-Expiration et report Art. 39 1Une réserve affectée au sens de l'article 47, alinéas 2 et 3, lettre a)
+Expiration et report Art. 39
 de crédits
-LFinEC ne peut être constituée qu'aux conditions suivantes:
 
+1
+
+Une réserve affectée au sens de l'article 47, alinéas 2 et 3, lettre a)
+LFinEC ne peut être constituée qu'aux conditions suivantes:
 a) le projet a pris du retard en raison de circonstances qui ne sont pas liées au
 processus décisionnel ou à des erreurs de planification internes à la
 collectivité;
@@ -829,7 +871,6 @@ b) la dépense a déjà été contractuellement engagée, mais la prestation n'a
 pas été délivrée, ni facturée;
 c) le compte de résultats total demeure en principe excédentaire ou à
 l'équilibre, ou reste au moins supérieur au résultat budgété, après
-
 l'attribution prévue.
 2
 
@@ -860,6 +901,8 @@ physiques (impôt à la source et impôt des travailleurs frontaliers inclus) et
 des personnes morales;
 b) diminution des revenus perçus d'une autre collectivité;
 c) augmentation brutale d'un poste de charges;
+
+601.0
 d) financement d’un programme de relance clairement identifié, lors d’une
 récession économique.
 2
@@ -895,7 +938,6 @@ suisse de présentation des comptes publics (CSPCP).
 
 Le département consulte auparavant l'organe consultatif en matière
 financière.
-
 Principes de
 présentation des
 comptes
@@ -922,6 +964,10 @@ f) Fiabilité: les informations doivent refléter la réalité des faits et êtr
 comptes (perspective économique). Les informations doivent exclure l’arbitraire et être objectives (neutralité). La présentation des comptes doit être
 effectuée selon le principe de prudence, c'est-à-dire qu’elle doit intégrer
 tous les risques susceptibles de modifier la valeur. Il convient de ne pas
+
+14
+
+601.0
 omettre des informations importantes (exhaustivité);
 g) Comparabilité: les comptes de la collectivité dans son ensemble ainsi que
 ceux des différentes unités administratives qui la composent doivent être
@@ -932,7 +978,7 @@ de ne pas créer des confusions et des inconséquences.
 
 CHAPITRE 2
 Etablissement du bilan, évaluation et amortissements
-Règles d'activation Art. 43
+Règles d'activation Art. 435)
 
 1
 
@@ -956,9 +1002,10 @@ Communes de plus de 10'000 habitants
 10.000 francs
 
 Etablissements autonomes de droit public
-2
 
 2.000 et 10.000 francs
+
+2
 
 Les acquisitions de marchandises telles que matériel de bureau et
 équipements informatiques (PC, routers, accessoires, etc.), dont le prix unitaire
@@ -966,13 +1013,18 @@ est inférieur aux montants figurant à l'alinéa précédent, sont dans un prem
 temps comptabilisées par le biais d'opérations de bilan (stock à disponibilités).
 Leur utilisation (sortie du stock) est budgétée et comptabilisée dans un
 deuxième temps par le biais du compte de résultats (charge à stock). La
-
 collectivité ne gérant pas des stocks comptabilise ces acquisitions directement
 en tant que charges.
 3
 
-Les stocks de marchandises doivent être tenus et activés au bilan, selon les
-règles définies par la collectivité publique.
+Les stocks de marchandises doivent être tenus et comptabilisés dans les
+actifs du bilan selon les règles définies par la collectivité publique. Ils ne
+peuvent en principe dépasser une année de consommation. Les services
+responsables veillent à assurer une gestion optimale en limitant le niveau de
+stock au minimum indispensable, compte tenu des besoins planifiés, des
+délais de réapprovisionnement, des conditions d'achats, des coûts de
+passation de commande, des coûts de possession du stock, ainsi que de
+l’obsolescence des articles.
 4
 
 Les premières acquisitions de marchandises effectuées dans le cadre d'un
@@ -989,6 +1041,13 @@ Concernant les transformations ou rénovations, seules sont activées celles
 apportant une plus-value durable et/ou prolongeant la durée de vie d'un bien
 d'investissement. Dans ce cas, elles doivent obligatoirement être rattachées à
 l'immobilisation principale concernée par les travaux.
+5)
+
+er
+
+Teneur selon A du 1 février 2017 (FO 2017 N° 5) avec effet immédiat
+
+601.0
 7
 
 Les crédits d'études relatifs à un investissement doivent être amortis selon le
@@ -996,8 +1055,11 @@ tableau des taux d'amortissement. En cas de non-réalisation, les crédits
 d'études seront amortis immédiatement.
 8
 
-Les prestations internes qu'une collectivité apporte lors d'études principales
-ou de travaux en lien avec des biens investissements doivent être activées.
+Les prestations internes qu'une collectivité apporte lors de la réalisation de
+projets d'investissement, en particulier lors d'études principales, de suivi de
+travaux ou de développement de projets informatiques doivent en règle
+générale être comptabilisées dans les actifs du bilan. Peuvent faire exception
+les projets occasionnels de peu d'importance.
 9
 
 Ne sont pas activées les dépenses en lien avec la réalisation d’un bien
@@ -1034,7 +1096,6 @@ Les passifs de régularisation sont portés au bilan pour:
 a) des recettes ou des revenus facturés ou encaissés avant la date de clôture
 du bilan, qui doivent être crédités en tant que revenus de la période
 comptable suivante ou;
-
 b) des prestations fournies par des tiers avant la date de clôture du bilan
 (dépenses ou charges), qui seront facturées seulement au cours de la
 nouvelle période comptable.
@@ -1049,8 +1110,12 @@ annuels.
 
 S’il existe un lien étroit entre les charges et les revenus, tous deux doivent
 être régularisés selon les mêmes règles.
+
+16
+
+601.0
 Evaluation des
-Art. 453) 1Les éléments du bilan suivants sont évalués à la valeur nominale:
+Art. 456) 1Les éléments du bilan suivants sont évalués à la valeur nominale:
 capitaux de tiers et
 du patrimoine
 a) disponibilités et placements à court terme;
@@ -1100,11 +1165,6 @@ le service en charge de l'agriculture et de la viticulture.
 Les forêts du patrimoine financier sont estimées et comptabilisées à la valeur
 vénale moyenne déterminée périodiquement par le Département du
 développement territorial et de l’environnement.
-
-3)
-
-Teneur selon A du 29 août 2016 (FO 2016 N° 35) avec effet immédiat
-
 8
 
 Les réévaluations ultérieures sont comptabilisées sur les comptes
@@ -1117,11 +1177,19 @@ Les actifs du patrimoine financier et les capitaux de tiers libellés en monnaie
 le 31 décembre de chaque année par les établissements financiers ou par
 l'Administration fédérale des contributions (AFC).
 Evaluation et
-Art. 464) 1Les biens du patrimoine administratif figurant à l'actif du bilan de la
+Art. 467) 1Les biens du patrimoine administratif figurant à l'actif du bilan de la
 amortissements du collectivité sont amortis compte tenu de leur nature et de leur durée
 patrimoine
 d'utilisation.
 administratif
+
+6)
+7)
+
+Teneur selon A du 29 août 2016 (FO 2016 N° 35) avec effet immédiat
+Teneur selon A du 29 août 2016 (FO 2016 N° 35) avec effet immédiat
+
+601.0
 2
 
 Les catégories d'immobilisations et les durées d'utilisation sont définies à
@@ -1177,25 +1245,29 @@ Comptabilisation
 des
 immobilisations
 
-Art. 47 La comptabilité des immobilisations doit présenter en tout temps, par
-immobilisation, les données suivantes:
+Art. 478) La comptabilité des immobilisations (patrimoine administratif et
+financier) doit présenter en tout temps, par immobilisation, les données
+suivantes:
 a) Coûts d’acquisition ou de fabrication (coûts d’acquisition / de construction)
-4)
-
-Teneur selon A du 29 août 2016 (FO 2016 N° 35) avec effet immédiat
-
 - Entrées;
 - Restructuration (transfert de patrimoine);
 - Sorties.
 b) Amortissements cumulés (méthode d’amortissement)
--
+8)
+
+18
 
 Amortissements ordinaires;
 Amortissements non planifiés;
 Dépréciations (moins-values);
 Revalorisations (plus-values);
 Restructuration (transfert de patrimoine);
-Valeur résiduelle (valeurs comptables).
+er
+
+Teneur selon A du 1 février 2017 (FO 2017 N° 5) avec effet immédiat
+
+601.0
+- Valeur résiduelle (valeurs comptables).
 
 CHAPITRE 3
 Consolidation
@@ -1242,7 +1314,6 @@ ces organisations.
 
 On pourra toutefois renoncer à consolider des entités en raison de la nature
 particulière de leurs activités.
-
 6
 
 La consolidation ou non des fondations et associations parapubliques sera
@@ -1257,6 +1328,7 @@ stratégie de la collectivité et la situation financière globale de l'organism
 Méthodes de
 consolidation
 
+601.0
 Art. 49 1La consolidation consiste à rassembler les informations financières
 de plusieurs entités juridiquement autonomes et de présenter ces informations
 comme si l'on était en présence d'une seule et unique entité.
@@ -1311,6 +1383,10 @@ domaines couverts gestion afin d’assurer le suivi et le contrôle des coûts e
 par le contrôle de
 et groupe de prestations ainsi que le respect des objectifs fixés.
 gestion
+
+20
+
+601.0
 2
 
 Il vise à collaborer à la mise en place d'une gestion efficace et efficiente en
@@ -1369,7 +1445,6 @@ comptabilité
 
 Art. 52 Les principes qui régissent la tenue de la comptabilité sont définis
 comme suit:
-
 a) Exhaustivité: toutes les opérations financières et tous les éléments
 comptables doivent être enregistrés intégralement et par période; il convient
 de renoncer à enregistrer des charges ou des recettes directement dans les
@@ -1378,6 +1453,8 @@ b) Véracité: les écritures comptables doivent correspondre aux faits et doive
 être effectuées conformément aux directives;
 c) Ponctualité: la comptabilité doit être tenue à jour et les mouvements de
 fonds doivent être enregistrés chaque jour; les opérations doivent être
+
+601.0
 consignées par ordre chronologique;
 d) Traçabilité: les opérations doivent être enregistrées de manière claire et
 compréhensible; les corrections doivent être marquées comme telles et les
@@ -1396,7 +1473,7 @@ administratives.
 Comptabilité des
 immobilisations
 
-Art. 54 1Les actifs (biens d'investissement du patrimoine financier et
+Art. 549) 1Les actifs (biens d'investissement du patrimoine financier et
 administratif) qui sont utilisés sur plusieurs années sont inscrits dans la
 comptabilité des immobilisations.
 2
@@ -1411,8 +1488,8 @@ complémentaires (données d’inventaire, données de base, etc.) peuvent être
 fournies sur l’état de l’objet.
 4
 
-Un inventaire physique des biens-fonds, des biens meubles, des
-marchandises et des stocks doit être effectué au minimum une fois par année.
+Un inventaire physique des biens-fonds et des stocks figurant au bilan doit
+être effectué au minimum une fois par année.
 
 CHAPITRE 3
 Placements du patrimoine financier
@@ -1433,7 +1510,6 @@ dépôts portant la dénomination d'épargne;
 d) en immeubles ou en prêts hypothécaires;
 e) en prêts à terme à des collectivités ou à des établissements de droit public
 neuchâtelois;
-
 f) lorsqu'elle gère des fonds, en d'autres valeurs mobilières correspondant au
 but poursuivi, sur demande de l'organe de direction ou de son représentant.
 2
@@ -1442,7 +1518,15 @@ Les valeurs mobilières et immobilières du patrimoine financier acquises par le
 biais de dons, legs ou successions, ainsi que celles qui étaient détenues avant
 l'entrée en vigueur du présent règlement, peuvent être conservées même si
 elles ne répondent pas aux exigences de l'alinéa précédent.
+9)
 
+22
+
+er
+
+Teneur selon A du 1 février 2017 (FO 2017 N° 5) avec effet immédiat
+
+601.0
 TITRE VI
 Gestion par enveloppe budgétaire et mandat de prestations (GEM)
 Mandats de
@@ -1505,12 +1589,13 @@ a) Taux d'endettement net: ce ratio correspond à la dette nette I, qui est la
 différence entre les capitaux de tiers et le patrimoine financier (ou la
 différence entre le patrimoine administratif et le capital propre), exprimée en
 pourcentage des revenus fiscaux;
-
 b) Degré d’autofinancement: ce ratio correspond à l’autofinancement exprimé
 en pourcentage de l'investissement net;
 c) Part des charges d’intérêts: ce ratio correspond à la différence entre les
 charges d’intérêts et les revenus des intérêts exprimée en pourcentage des
 revenus courants;
+
+601.0
 d) Degré de couverture des revenus déterminants: ce ratio correspond au
 solde du compte de résultats exprimé en pourcentage des revenus
 déterminants (hors subventions à redistribuer et imputations internes);
@@ -1550,34 +1635,45 @@ règlement dans un délai d'une année.
 Présentation des
 comptes
 
-Art. 59 1Le délai du 30 juin pour l'examen annuel des comptes par le législatif
-au sens de l'article 23, alinéa 1 LFinEC s'applique à partir de l'année 2015
-pour les comptes de l'exercice 2014.
+Art. 5910) 1Le délai du 30 juin pour l'examen annuel des comptes par le
+législatif au sens de l'article 23, alinéa 1 LFinEC s'applique à partir de l'année
+2015 pour les comptes de l'exercice 2014.
 2
 
 Pour l'Etat, jusqu'à la présentation des comptes selon les normes du MCH2,
-mais au plus tard au terme de l'exercice 2017, le contrôle cantonal des
+mais au plus tard au terme de l'exercice 2018, le contrôle cantonal des
 finances transmet à la commission des finances en préambule à ses travaux,
 un rapport détaillé de l'audit de bouclement sans recommandation au législatif.
 3
 
 Pour les communes, jusqu'à la présentation des comptes selon les normes du
-MCH2, mais au plus tard au terme de l'exercice 2017, l'organe de révision
+MCH2, mais au plus tard au terme de l'exercice 2018, l'organe de révision
 agréé procède au minimum à un contrôle restreint des comptes et transmet
 son rapport à la commission financière en préambule à ses travaux.
-
 Amortissements
 
-Art. 60 Dès le 1er janvier 2015, mais au plus tard jusqu'au 31 décembre 2016,
-peuvent encore s'appliquer les règles et taux d'amortissement en vigueur le 31
-décembre 2014.
+Art. 6011) Dès le 1er janvier 2015, mais au plus tard jusqu'au 31 décembre
+2017, peuvent encore s'appliquer les règles et taux d'amortissement en
+vigueur le 31 décembre 2014.
+10)
+11)
 
+24
+
+er
+
+Teneur selon A du 1 février 2017 (FO 2017 N° 5) avec effet immédiat
+er
+Teneur selon A du 1 février 2017 (FO 2017 N° 5) avec effet immédiat
+
+601.0
 Retraitement au
-Art. 61 1Le retraitement du patrimoine financier lors du passage aux normes
-bilan du patrimoine du MCH2 s'effectue selon les règles et principes décrits à l'article 45 du
+Art. 6112) 1Le retraitement du patrimoine financier lors du passage aux
+bilan du patrimoine
+normes du MCH2 s'effectue selon les règles et principes décrits à l'article 45
 financier
 
-présent règlement.
+du présent règlement.
 2
 
 Lors du passage au MCH2, les corrections de valeurs (plus- ou moins-values)
@@ -1585,13 +1681,11 @@ doivent figurer au passif du bilan dans la rubrique 296 "Réserve liée à la
 réévaluation du patrimoine financier".
 3
 
-La réserve liée au retraitement du patrimoine financier doit être dissoute et
-virée au compte "2999 Résultat cumulé des années précédentes" l'année qui
-suit la réévaluation (année n+1).
+Abrogé.
+
 Retraitement au
-Art. 625) 1Les biens immobiliers, créances et titres de participation au capital
-bilan du patrimoine
-d'entreprises ou de sociétés du patrimoine administratif font l'objet d'un
+Art. 6213) 1Les biens immobiliers, créances et titres de participation au capital
+bilan du patrimoine d'entreprises ou de sociétés du patrimoine administratif font l'objet d'un
 administratif
 
 retraitement lors du passage aux normes du MCH2, conformément à l'article
@@ -1628,25 +1722,37 @@ comptes des
 entités à
 consolider
 
-Art. 63 1Les états financiers des entités à consolider devant être joints en
+Art. 6314) 1Les états financiers des entités à consolider devant être joints en
 annexe des comptes de la collectivité au sens de l'article 81, alinéa 2 LFinEC
-comprennent le bilan et le compte d'exploitation synthétiques avant audit.
+comprennent le bilan, le compte d'exploitation et le compte des
+investissements synthétiques avant audit.
 2
 
 Sont annexés aux comptes de l'Etat, les états financiers synthétiques d'HNe,
 du CNP, de NOMAD, de l'Université, du SCAN, du CNERN et du CNIP.
-
-5)
-
-Teneur selon A du 29 août 2016 (FO 2016 N° 35) avec effet immédiat
-
 Mise en œuvre
 différée des
 dispositions
 financières
 
-Art. 64 1Le département est compétent pour autoriser les communes à
-reporter au plus tard au 1er janvier 2017 la mise en œuvre de certaines
+Art. 6415) 1Le département est compétent pour autoriser les communes à
+reporter au plus tard au 1er janvier 2018 la mise en œuvre de certaines
+
+12)
+
+er
+
+Teneur selon A du 1 février 2017 (FO 2017 N° 5) avec effet immédiat
+Teneur selon A du 29 août 2016 (FO 2016 N° 35) avec effet immédiat
+14)
+er
+Teneur selon A du 1 février 2017 (FO 2017 N° 5) avec effet immédiat
+15)
+er
+Teneur selon A du 1 février 2017 (FO 2017 N° 5) avec effet immédiat
+13)
+
+601.0
 dispositions de la LFinEC ou du présent règlement, pour des questions
 techniques ou organisationnelles.
 2
@@ -1662,11 +1768,11 @@ en vigueur
 Les actes juridiques suivants sont abrogés:
 
 a) règlement sur les finances et la comptabilité des communes (RFC), du 18
-mai 19926);
+mai 199216);
 b) arrêté fixant provisoirement des conditions pour le calcul des subsides
-d'exploitation accordés par l'Etat, du 7 janvier 19947);
+d'exploitation accordés par l'Etat, du 7 janvier 199417);
 c) arrêté concernant le placement des disponibilités des fonds qui
-appartiennent à l'Etat ou qui sont gérés par l'Etat, du 13 janvier 20048);
+appartiennent à l'Etat ou qui sont gérés par l'Etat, du 13 janvier 200418);
 d) arrêté du Conseil d'Etat autorisant la cheffe du DFAS à octroyer
 annuellement une garantie de l'Etat envers les banques concernées pour
 l'ouverture de comptes courants au nom des établissements spécialisés, du
@@ -1675,7 +1781,7 @@ Modification du
 droit en vigueur
 
 Art. 66 Le règlement d'exécution de la loi sur les subventions (RELSub), du 5
-février 20039), est modifié comme suit:
+février 200319), est modifié comme suit:
 Article 6 (conditions et charges)
 Alinéa 1
 d) d'autres conditions en termes de gestion.
@@ -1697,83 +1803,96 @@ Le présent règlement entre en vigueur le 1er janvier 2015.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-6)
-7)
-8)
-9)
+16)
 
 RLN XVI37
 FO 1994 N° 3
+18)
 FO 2004 N° 5
+19)
 RSN 601.80
+17)
+
+26
 
 601.0
-Annexe 1
+Annexe 120)
 (art. 8 RLFinEC)
-
-Echelle de rémunération des cautionnements
 A. Institutions de droit public relevant exclusivement de l'Etat ou d'une
 commune
-Pour les établissements autonomes de droit public relevant exclusivement de l'Etat ou
-d'une commune, la garantie de la collectivité à laquelle ils appartiennent existe déjà
-dans les faits, même si elle n'est pas formalisée. En ce sens, l'octroi d'un
-cautionnement formel n'induit pas de risques financiers nouveaux pour les collectivités.
-La rémunération est fixée à 0,5%, indépendamment de la situation financière des
-entités et de la durée du cautionnement.
-B. Sociétés privées
-Le cautionnement d'institutions privées implique un nouveau risque pour l'Etat ou les
-communes. La rémunération du cautionnement est fixée au minimum à 0,5% et peut
-augmenter jusqu'à 1,5% selon quatre critères correspondant chacun à 0,25 point de
-pourcentage. Les critères doivent être réévalués tous les 5 ans, lorsque le
-cautionnement excède cette durée.
-o
-
-Critère n 1: Durée
+Pour les établissements autonomes de droit public relevant exclusivement de
+l'Etat ou d'une commune, la garantie de la collectivité à laquelle ils
+appartiennent existe déjà dans les faits, même si elle n'est pas formalisée. En
+ce sens, l'octroi d'un cautionnement formel n'induit pas de risques financiers
+nouveaux pour les collectivités. La rémunération est fixée à 0,5%,
+indépendamment de la situation financière des entités et de la durée du
+cautionnement.
+B. Nouveaux projets
+Un taux de rémunération unique de 0,75% est appliqué durant les trois
+premières années sur les cautionnements octroyés par la collectivité en faveur
+de nouveaux projets, pour lesquels aucun historique comptable n'existe. Pour
+les années ultérieures, une nouvelle analyse de la situation financière est
+effectuée, et c'est le modèle appliqué pour les sociétés privées selon lettre C.
+ci-après qui s'applique.
+C. Sociétés privées
+Le cautionnement d'institutions privées implique un nouveau risque pour l'État
+ou les communes. La rémunération du cautionnement est fixée au minimum à
+0,5% et peut augmenter jusqu'à 1,5% selon quatre critères correspondant
+chacun à 0,25 point de pourcentage. Les critères doivent être réévalués tous
+les 5 ans, lorsque le cautionnement excède cette durée.
+Critère no 1: Durée
 Indicateur: le règlement distingue deux types de cautions; celles relatives à la
 couverture de fonds de roulement, limitées à 5 ans, et celles relatives aux
 investissements, prévues sur la durée de vie du projet et limitées à 25 ans au
 maximum.
-Seuil: Durée < 5 ans
-Rémunération: il n'est pas tenu compte d'un risque lié à la durée pour les cautions
-relatives au fonds de roulement. Un risque lié à la durée est pris en compte pour les
-cautions relatives à des investissements qui courent sur plus de 5 ans et dans ce cas
-la rémunération est majorée de 0,25 point de pourcentage.
-o
-
-Critère n 2: Résultat
-Indicateur : le critère de résultat est évalué sur la base du cash-flow réalisé lors des 3
-derniers exercices.
-Seuil: Cash-flow > 0
-Rémunération: si le seuil déterminé n'est pas respecté (cash-flow négatif) sur 2 des 3
-dernières années, la rémunération du cautionnement est majorée de 0,25 point de
+Seuil : Durée < 5 ans
+Rémunération: il n'est pas tenu compte d'un risque lié à la durée pour les
+cautions relatives au fonds de roulement. Un risque lié à la durée est pris en
+compte pour les cautions relatives à des investissements qui courent sur plus
+de 5 ans et dans ce cas la rémunération est majorée de 0,25 point de
 pourcentage.
-o
+Critère no 2: Résultat
+Indicateur: le critère de résultat est évalué sur la base du cash-flow réalisé lors
+des 3 derniers exercices.
+Seuil: Cash-flow > 0
 
-Critère n 3: Liquidités
-Indicateur: le critère de liquidités est évalué sur la base de la trésorerie nette des 3
-derniers exercices.
-Seuil: Trésorerie nette > 0
-Rémunération: si le seuil déterminé n'est pas respecté (trésorerie nette négative) sur 2
-des 3 dernières années, la rémunération du cautionnement est majorée de 0,25 point
-de pourcentage.
-o
+20)
 
-Critère n 4: Endettement
-Indicateur: le critère d'endettement est évalué sur la base du degré d'endettement des
-3 derniers exercices.
-Seuil: Degré d'endettement < 70%
-Rémunération: si le seuil déterminé n'est pas respecté sur 2 des 3 dernières années,
-la rémunération du cautionnement est majorée de 0,25 point de pourcentage.
+er
+
+Teneur selon A du 1 février 2017 (FO 2017 N° 5) avec effet immédiat
+
+27
 
 601.0
+Rémunération: si le seuil déterminé n'est pas respecté (cash-flow négatif) sur 2
+des 3 dernières années, la rémunération du cautionnement est majorée de
+0,25 point de pourcentage.
+Critère no 3: Liquidités
+Indicateur: le critère de liquidités est évalué sur la base de la trésorerie nette
+des 3 derniers exercices.
+Seuil: Trésorerie nette > 0
+Rémunération: si le seuil déterminé n'est pas respecté (trésorerie nette
+négative) sur 2 des 3 dernières années, la rémunération du cautionnement est
+majorée de 0,25 point de pourcentage.
+Critère no 4: Endettement
+Indicateur: le critère d'endettement est évalué sur la base du degré
+d'endettement des 3 derniers exercices.
+Seuil: Degré d'endettement < 70%
+Rémunération: si le seuil déterminé n'est pas respecté sur 2 des 3 dernières
+années, la rémunération du cautionnement est majorée de 0,25 point de
+pourcentage.
 Définition des indicateurs
-1. Cash-flow = Bénéfice net (Déficit) + Amort. + Attrib. réserves et provisions
-2. Trésorerie nette = fonds de roulement net – besoin en fonds de roulement
+1) Cash-flow = Bénéfice net (Déficit) + Amort. + Attrib. réserves et provisions
+- Prélèv. réserves et provisions
+2) Trésorerie nette = Fonds de roulement net – besoin en fonds de roulement
 
-FRN = Actifs circulants – Engagements à c.t.
+FRN = Actifs circulants – Engagements à c. t.
 BFR = Créances clients – Dettes fournisseurs
-3. Degré
-d'endettement
+3)
+Degré d'endettement
+
+28
 
 =
 
@@ -1906,6 +2025,9 @@ Molocks, containers enterrés
 
 10.0%
 
+29
+
+601.0
 Taux d'amortissement applicables par catégories d'objets (suite)
 Durée
 d’utilisation
@@ -2045,9 +2167,11 @@ Chauffage à distance
 Les subventions à l'investissement octroyées sont amorties sur une durée de 20 ans (5%), si les
 éléments auxquelles elles se réfèrent ne sont pas clairement identifiables (p. ex. forfaits globaux).
 
+30
+
 601.0
 Valeurs approximatives des durées techniques (en années), sans le
-terrain (pas amorti)10)
+terrain (pas amorti)21)
 
 BÂTIMENT (sans équipements et
 aménagements extérieurs)
@@ -2114,7 +2238,6 @@ globales
 3.5%
 3.5%
 3.5%
-30
 
 50
 20
@@ -2162,6 +2285,8 @@ globales
 5.0%
 10.0%
 
+30
+
 40
 
 30
@@ -2177,7 +2302,7 @@ Remarques:
 
 
 
-10)
+21)
 
 Abrogé.
 Abrogé.
@@ -2191,11 +2316,11 @@ aménagements intérieurs, équipements d'exploitation, aménagements extérieur
 - les différents taux indiqués pour les éléments de détail.
 Pour des travaux de nature identique, la collectivité est tenue d'appliquer systématiquement
 dans la durée la même méthode.
-
 Teneur selon A du 29 août 2016 (FO 2016 N° 35) avec effet immédiat
 
-601.0
+31
 
+601.0
 Annexe 3
 (art. 56 RLFinEC)
 
@@ -2208,6 +2333,10 @@ Taux d'endettement net
 
 Dette nette I
 Revenus fiscaux
+
+x
+
+100
 
 x
 
@@ -2265,7 +2394,6 @@ Revenus
 déterminants
 
 - Solde du compte de résultats: total des charges moins total des revenus
-
 - Revenus déterminants: cf. chiffres-clés (16)
 
 e)
@@ -2277,23 +2405,11 @@ Dette brute par rapport aux revenus
 Dette brute
 Revenus courants
 
-x
-
-100
-
-x
-
-100
-
-x
-
-100
-
-x
-
-100
-
 - Dette brute: cf. chiffres-clés (2)
+
+32
+
+601.0
 - Revenus courants: cf. chiffres-clés (10)
 
 f)
@@ -2304,6 +2420,22 @@ Proportion des investissements
 
 Investissements bruts
 Dépenses totales
+
+x
+
+100
+
+x
+
+100
+
+x
+
+100
+
+x
+
+100
 
 - Investissements bruts: cf. chiffres-clés (1)
 - Dépenses totales: cf. chiffres-clés (3) (7) (1)
@@ -2349,6 +2481,10 @@ Revenus courants
 j)
 
 Poids des intérêts passifs
+- Charges d'intérêts: total groupe de charges n°34
+- Revenus fiscaux directs: cf. chiffres-clés (17)
+
+Chiffres-clés
 
 =
 
@@ -2356,16 +2492,17 @@ Charges d'intérêts
 Revenus fiscaux
 directs
 
-x
-
-- Charges d'intérêts: total groupe de charges n°34
-- Revenus fiscaux directs: cf. chiffres-clés (17)
-
-Chiffres-clés
+601.0
 
 1.
 
 2.
+
+3.
+
+4.
+
+34
 
 Investissements bruts
 
@@ -2404,41 +2541,29 @@ Investissements bruts
 
 +
 +
+-
 
 [200]
 [201]
 [2016]
 [206]
+[2068]
 
 Dette brute
 
 +
 +
+-
 
 Engagements courants
 Engagements financiers à court terme
 Instruments financiers dérivés
 Engagements financiers à long terme
-
-100
-
-3.
-
-4.
-
-5.
-
--
-
 Subventions d'investissements inscrites au passif
 
 =
 
 Dette brute
-
--
-
-[2068]
 
 Dépenses totales
 
@@ -2468,6 +2593,10 @@ Recettes totales
 cf. chiffres-clés (9)
 cf. chiffres-clés (5)
 
+601.0
+
+5.
+
 Recettes d'investissements
 
 +
@@ -2493,11 +2622,7 @@ Recettes d'investissements
 +
 +
 
-+
-+
-+
-+
-+
+6.
 
 [60]
 [61]
@@ -2513,27 +2638,6 @@ Recettes d'investissements
 +
 
 [68]
-
-6.
-
-Service de la dette
-
-+
-+
-+
-+
-=
-
-7.
-
-Charges d'intérêts
-Revenus des intérêts
-Amortissements du PADM
-Réévaluations emprunts PADM
-Réévaluations participations PADM
-Amortissements des subventions d'investissements
-Dissolution des subventions d'investissements portées
-au passif
 
 +
 +
@@ -2553,11 +2657,32 @@ au passif
 
 Service de la dette
 
++
++
++
++
+=
+
+7.
+
++
++
++
++
++
+
+Charges d'intérêts
+Revenus des intérêts
+Amortissements du PADM
+Réévaluations emprunts PADM
+Réévaluations participations PADM
+Amortissements des subventions d'investissements
+Dissolution des subventions d'investissements portées
+au passif
+Service de la dette
+
 Dépenses courantes
 Charges de personnel
-+
-+
-+
 +
 +
 +
@@ -2568,14 +2693,6 @@ Réévaluations sur créances
 Charges financières
 Réévaluations, immobilisations PFIN
 Charges de transfert
-Réévaluations emprunts PADM
-Réévaluations participations PADM
-Amortissements des subventions d'investissements
-Charges de personnel extraordinaires
-Charges de biens et services et charges d'exploitation
-extraordinaires
-Charges financières extraordinaires (avec incidence sur
-la trésorerie)
 
 [30]
 +
@@ -2584,16 +2701,45 @@ la trésorerie)
 
 +
 +
-+
 
 [3180]
 [34]
 [344]
 [36]
-[364]
-[365]
-[366]
-[380]
+
+601.0
++
+
++
+
+Réévaluations emprunts PADM
+Réévaluations participations PADM
+Amortissements des subventions d'investissements
+Charges de personnel extraordinaires
+Charges de biens et services et charges d'exploitation
+extraordinaires
+Charges financières extraordinaires (avec incidence sur
+la trésorerie)
+Charges de transfert extraordinaires
+
+=
+
+Dépenses courantes
+
++
++
+
+8.
+
++
++
++
++
++
++
++
++
+=
 
 +
 
@@ -2603,34 +2749,9 @@ la trésorerie)
 
 [3840]
 
-8.
-
 +
-
-Charges de transfert extraordinaires
-
-=
-
-Dépenses courantes
 
 [386]
-
-Charges courantes
-
-+
-+
-+
-+
-+
-+
-+
-+
-+
-=
-
-9.
-
-+
 
 Charges de personnel
 Charges de biens et services et autres charges
@@ -2677,7 +2798,6 @@ Charges de transfert extraordinaires
 +
 +
 +
--
 
 [40]
 [41]
@@ -2685,8 +2805,6 @@ Charges de transfert extraordinaires
 [430]
 [439]
 [44]
-[444]
-[4490]
 
 Charges courantes
 
@@ -2697,7 +2815,21 @@ Recettes courantes
 +
 +
 +
--
+
+36
+
+[364]
+[365]
+[366]
+[380]
+
+Charges courantes
+
++
+
+9.
+
++
 
 Revenus fiscaux
 Patentes et concessions
@@ -2705,9 +2837,8 @@ Taxes
 Revenus d'exploitation divers
 Autres revenus (avec incidence sur la trésorerie)
 Revenus financiers
-Réévaluations, immobilisations PFIN
-Réévaluations PADM
 
+601.0
 +
 +
 +
@@ -2719,20 +2850,10 @@ Réévaluations PADM
 
 10.
 
-Revenus de transfert
-Dissolution des subventions d'investissements portées
-au passif
-Revenus fiscaux extraordinaires
-Revenus extraordinaires de patentes, concessions
-Contributions extraordinaires
-Revenus divers extraordinaires
-Revenus financiers extraordinaires
-Parts aux revenus extraordinaires
-Dissolution extraordinaire des subventions
-d'investissements portées à l'actif
-
 +
 
+[444]
+[4490]
 [46]
 
 -
@@ -2817,6 +2938,20 @@ Revenus courants
 
 11.
 
+Réévaluations, immobilisations PFIN
+Réévaluations PADM
+Revenus de transfert
+Dissolution des subventions d'investissements portées
+au passif
+Revenus fiscaux extraordinaires
+Revenus extraordinaires de patentes, concessions
+Contributions extraordinaires
+Revenus divers extraordinaires
+Revenus financiers extraordinaires
+Parts aux revenus extraordinaires
+Dissolution extraordinaire des subventions
+d'investissements portées à l'actif
+
 Investissements nets
 Investissements bruts
 - Recettes d'investissements
@@ -2824,6 +2959,7 @@ Investissements bruts
 cf. chiffres-clés (1)
 cf. chiffres-clés (5)
 
+601.0
 = Investissements nets
 
 12.
@@ -2851,6 +2987,7 @@ Capitaux de tiers
 [144]
 [145]
 [2068]
+[29]
 
 = Dette nette I
 ou
@@ -2866,13 +3003,8 @@ Patrimoine administratif (PADM)
 - Prêts
 - Participations, capital social
 - Subventions d'investissements inscrites au passif
-
 - Capital propre
-
--
-
 = Dette nette II
-
 ou
 Capitaux de tiers
 Subventions d'investissements
@@ -2880,6 +3012,9 @@ inscrites au passif
 - Patrimoine financier (PFIN)
 - Prêts
 - Participations, capital social
+= Dette nette II
+
+38
 
 [20]
 -
@@ -2891,6 +3026,14 @@ inscrites au passif
 [10]
 [144]
 [145]
+
+601.0
+
+14.
+
+Charges d'intérêts nets
+Charges d'intérêts
+- Revenus des intérêts
 
 -
 
@@ -2910,52 +3053,9 @@ inscrites au passif
 [45]
 
 +
++
 
 [364]
-
-= Dette nette II
-
-14.
-
-Charges d'intérêts nets
-Charges d'intérêts
-- Revenus des intérêts
-= Charges d'intérêts nets
-
-15.
-
-Autofinancement
-Solde du compte de résultats
-+ Amortissements du PADM
-Attributions aux fonds et
-+
-financements spéciaux
-Prélèvements sur les fonds et
-financements spéciaux
-+ Réévaluations emprunts PADM
-
-[29]
-
-+ Réévaluations participations PADM
-Amortissements des subventions
-+
-d'investissements
-Dissolution des subventions
-d'investissements portées au passif
-Amortissements suppl. des
-+ immobilisations corporelles et
-incorporelles PADM
-Amortissements suppl. des prêts,
-+
-participations et subventions d’inv.
-Dissolution suppl. des subventions
-d’investissements portées au passif
-+ Attributions au capital propre
-- Prélèvements sur le capital propre
-- Réévaluations PADM
-
-+
-
 [365]
 
 +
@@ -2985,9 +3085,51 @@ d’investissements portées au passif
 [489]
 [4490]
 
--
+= Charges d'intérêts nets
+
+15.
+
+Autofinancement
+Solde du compte de résultats
++ Amortissements du PADM
+Attributions aux fonds et
++
+financements spéciaux
+Prélèvements sur les fonds et
+financements spéciaux
++ Réévaluations emprunts PADM
++ Réévaluations participations PADM
+Amortissements des subventions
++
+d'investissements
+Dissolution des subventions
+d'investissements portées au passif
+Amortissements suppl. des
++ immobilisations corporelles et
+incorporelles PADM
+Amortissements suppl. des prêts,
++
+participations et subventions d’inv.
+Dissolution suppl. des subventions
+d’investissements portées au passif
++ Attributions au capital propre
+- Prélèvements sur le capital propre
+- Réévaluations PADM
+= Autofinancement
+
+16.
+
+Revenus déterminants
+Revenus totaux
 
 [4]
+
+601.0
+- Subventions à redistribuer
+- Imputations internes
+
+-
+
 [47]
 [49]
 
@@ -2996,14 +3138,6 @@ d’investissements portées au passif
 [400]
 [401]
 
-= Autofinancement
-
-16.
-
-Revenus déterminants
-Revenus totaux
-- Subventions à redistribuer
-- Imputations internes
 = Revenus déterminants
 
 17.
@@ -3011,7 +3145,6 @@ Revenus totaux
 Revenus fiscaux directs
 Impôts personnes physiques
 + Impôts personnes morales
-
 = revenus fiscaux directs
 
 18.
@@ -3021,13 +3154,14 @@ Selon le chiffre officiel du recensement cantonal de la population, établi par 
 de la statistique et validé par arrêté du Conseil d'Etat, en février de chaque année, pour
 l'année précédente. Il s'agit aussi de la population résidante permanente.
 
-601.0
+40
 
+601.0
 Annexe 4
 (art. 45, 46, 61 et 62 RLFinEC)
 
 Méthodes applicables pour la réévaluation des biens des patrimoines
-administratifs et financiers11)
+administratifs et financiers22)
 Postes du bilan
 
 Valeur de reprise MCH2
@@ -3063,10 +3197,6 @@ cours
 Valeur d’acquisition en tenant compte de leur obsolescence
 et de leur vétusté
 
-11)
-
-Teneur selon A du 29 août 2016 (FO 2016 N° 35) avec effet immédiat
-
 Placements financiers supérieurs à un an Valeur boursière (ou valeur vénale estimée pour les titres
 non cotés)
 – papiers valeurs
@@ -3075,6 +3205,14 @@ Placements financiers supérieurs à un an
 créances (ajustée au cours de change pour les monnaies
 – autres
 étrangères)
+
+22)
+
+Teneur selon A du 29 août 2016 (FO 2016 N° 35) avec effet immédiat
+
+41
+
+601.0
 Immobilisations corporelles (immobilier) – Selon règles définies à l'article 45, alinéas 4 à 7 RLFinEC
 patrimoine financier
 Créances envers les financements
@@ -3094,6 +3232,9 @@ plus basse
 Immobilisations incorporelles – patrimoine Valeur d'acquisition moins perte de valeur économique
 constatée
 administratif
+
+42
+
 Prêts
 
 Valeur nominale moins ducroire justifié éventuel (ajustée au
