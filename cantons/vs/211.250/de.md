@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.250"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/95538/de"
+version: "2017-02-01"
+source: "https://www.lexfind.ch/tolv/95540/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18889"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über den Kindes- und Erwachsenenschutz
 (VKES)
-vom 22.08.2012 (Stand 01.01.2016)
+vom 22.08.2012 (Stand 01.02.2017)
 
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 57 Absatz 2 der Kantonsverfassung;
@@ -268,39 +268,24 @@ zu abonnieren.
 2
 
 Art. 15
+1
 
 Ausbildung
 
-Mindestens zu Beginn jeder Amtsperiode organisiert das Departement zusammen mit den Inspektoren und den Universitäten oder Fachhochschulen
-ein Seminar über das Kindes- und Erwachsenenschutzrecht.
-1
+Das Departement sorgt für die Ausbildung der Mitglieder der KESB. *
 
-Das für die Jugend beauftragte Departement nimmt ebenfalls an diesem
-Seminar teil und übermittelt den KESB sämtliche notwendigen Informationen im Bereich des Kindesschutzes. Es stellt ihnen ein Verzeichnis der verschiedenen Institutionen und der verschiedenen zuständigen Dienststellen
-im Bereich des Jugendschutzes zur Verfügung.
+Das für die Jugend beauftragte Departement stellt den KESB ein Verzeichnis der verschiedenen Institutionen und der verschiedenen zuständigen Dienststellen im Bereich des Jugendschutzes zur Verfügung. *
 2
+
+Die Ausbildungskosten gehen zu Lasten der Gemeinde oder der Gemeindevereinigung.
+3
 
 5
 
 211.250
-Die Ausbildungskosten gehen zu Lasten der Gemeinde oder der Gemeindevereinigung.
-3
+Art. 16 *
 
-Art. 16
-
-Jährliche Sitzung
-
-Zu Beginn eines jeden Jahres hält die KESB eine spezielle Sitzung, um
-den Bestand der ihrer Gerichtsbarkeit unterliegenden Schutzmassnahmen
-und der anderen laufenden Interventionen der eigenen Vorsorge (Art. 368,
-373 ZGB) sowie der Massnahmen von Gesetzes wegen (Art. 376, 385
-ZGB) aufzunehmen. Sie prüft bei dieser Gelegenheit, ob die Massnahmen
-beizubehalten, zu ändern oder aufzuheben sind, oder ob in anderen Fällen
-derartige Massnahmen anzuordnen sind.
-1
-
-Sie führt ein Inventar der laufenden Massnahmen, datiert dieses und klassiert es als Beilage zum Personenverzeichnis.
-2
+…
 
 Art. 17
 
@@ -315,19 +300,18 @@ die Geschäftsführung, die Führung der Inventare, der Rechnungen und Geschäft
 Art. 18
 1
 
+Grundsätze
+
 Die KESB hat die Verpflichtung zu führen:
 
 a)
 
-b)
-c)
-2
-
 für die Erwachsenen und für die Minderjährigen eine elektronische
 Datenbank der persönlichen Daten, die mindestens die vom Departement verlangten Informationen enthält und welche zur Führung der
 Fälle und der Statistik dient;
-ein Personenverzeichnis;
-ein Verzeichnis der Akten.
+b) * …
+c) * …
+2
 
 Im Übrigen führt sie für jeden Fall:
 
@@ -335,63 +319,17 @@ a)
 b)
 c)
 
-6
-
-Grundsätze
-
 eine auf den Namen lautende Akte;
 die Übernahme-, Ergänzungs- und Korrekturinventare;
 eine Schlussrechnung.
 
-211.250
-Art. 19
+Art. 19 *
 
-Personenverzeichnis
+…
 
-Das Personenverzeichnis enthält in alphabetischer Reiheinfolge alle Familiennamen sowie alle notwendigen Angaben zu einer Person, deren Fall
-eine Intervention der KESB erfordert hat, sofern diese Daten nicht schon in
-der elektronisch erfassten Datenbank verzeichnet sind.
-1
+Art. 20 *
 
-2
-
-Für jede Person wird angegeben:
-
-a)
-b)
-c)
-d)
-e)
-
-der Name und Vorname des Inhabers;
-das genaue Geburtsdatum und die Abstammung;
-der Wohnsitz und Aufenthaltsort;
-die verschiedenen Schutzmassnahmen, ihre Errichtungsdaten mit
-dem Hinweis auf die entsprechende Akte;
-alle Vorgänge, welche Gegenstand eines Beschlusses oder einer Verhandlung sind, ihr Datum sowie der Hinweis auf die entsprechende
-Akte.
-
-Art. 20
-
-Verzeichnis der Akten
-
-Das Verzeichnis der Akten wird in elektronischer Form geführt und bildet
-Gegenstand einer jährlichen Klassierung in chronologischer Reihenfolge.
-1
-
-2
-
-Das Verzeichnis enthält:
-
-a)
-b)
-c)
-d)
-
-das Eröffnungsjahr der Akten;
-die Aktennummer in chronologischer Reihenfolge nach Eröffnung;
-die Identität der betroffenen Person;
-eine kurze Beschreibung des Akteninhalts.
+…
 
 Art. 21
 
@@ -403,14 +341,14 @@ Akte.
 
 2
 
+6
+
 Jede Akte ist nummeriert und in einer Kartei verzeichnet.
 
+211.250
 Ein und dieselbe Akte folgt der gleichen Schutzmassnahme von deren Errichtung bis zur Aufhebung.
 3
 
-7
-
-211.250
 Art. 22
 
 Archivierung
@@ -462,7 +400,7 @@ Kindes genehmigt, enthält den Unterhaltsbeitrag sowie die Angaben, die
 seine Festlegung ermöglichten.
 4
 
-8
+7
 
 211.250
 5 Inventar, Rechnung und Berichterstattung
@@ -487,7 +425,8 @@ Die Rechnung muss entsprechend den bei der kaufmännischen Buchführung zu beach
 Beistand ermächtigen, die Rechnung in Form von Bankauszügen vorzulegen.
 1
 
-Die Rechnung muss die Rechnungsbelege (Quittungen, Erklärungen, Urkunden usw.) und eine Berichterstattung (Art. 27) enthalten.
+Die Rechnung muss die Rechnungsbelege (Quittungen, Erklärungen, Urkunden, usw.) und eine Berichterstattung (Art. 27) enthalten. Der Beistand
+unterschreibt die Rechnung und die Berichterstattung. *
 2
 
 Wenn mit Zustimmung der KESB eine Einnahme oder Ausgabe erzielt
@@ -508,6 +447,9 @@ des Rechnungsjahres vorgenommenen Handlungen sowie die persönlichen
 Kontakte des Beistandes mit der betroffenen Person, über die ihr zur Verfügung stehenden Mittel, ihre Bedürfnisse, ihre Lebensbedingungen und Erziehung, ihr Verhalten sowie alle anderen, aussagekräftigen und wissenswerten Umstände.
 1
 
+8
+
+211.250
 Art. 28
 
 Schlussrechnung
@@ -517,12 +459,6 @@ Vorgänge wieder. Sie enthält in chronologischer Reihenfolge:
 1
 
 a)
-
-die vom Beistand in Zusammenarbeit mit der KESB, ja sogar mit der
-ÖBB, erstellten Inventare;
-9
-
-211.250
 b)
 
 c)
@@ -532,6 +468,8 @@ f)
 
 g)
 
+die vom Beistand in Zusammenarbeit mit der KESB, ja sogar mit der
+ÖBB, erstellten Inventare;
 die Inventare des Kindesgutes, welche im Anschluss an die von der
 KESB erlassenen Massnahmen zum Schutze des Kindesgutes erstellt und hinterlegt wurden;
 die öffentlichen Inventare;
@@ -564,6 +502,9 @@ festgesetzten Frist hinterlegt werden. Wenn die Rechnung nach zweimaliger Mahnun
 Beistandes durch einen Dritten erstellen. Im Übrigen sind die Bestimmungen über die Zwangsvollstreckung von Verwaltungsentscheiden anwendbar.
 1
 
+9
+
+211.250
 Die KESB prüft die Berichte und die Rechnung sowohl unter dem Gesichtspunkt der Einhaltung der gesetzlichen Bestimmungen als auch der
 Notwendigkeit der verschiedenen Handlungen und der Richtigkeit der
 Buchführung.
@@ -573,9 +514,6 @@ Die KESB kann vom Beistand sämtliche zusätzliche Auskünfte verlangen
 und falls erforderlich eine Frist zur Ergänzung oder Berichtigung der Rechnung festlegen. Sie kann dies auch selber auf Kosten des Beistandes vornehmen.
 3
 
-10
-
-211.250
 Unter Vorbehalt einer Befreiung der KESB werden die Rechnung und die
 Berichte der Beistandschaft von Angehörigen wie die Rechnung und die
 Berichte einer ordentlichen Beistandschaft von der KESB geprüft.
@@ -613,6 +551,9 @@ Vorbehalten bleibt das Gesetz über die Information der Öffentlichkeit, den
 Datenschutz und die Archivierung.
 3
 
+10
+
+211.250
 5a Entlöhnung des Beistandes *
 Art. 32a * Entlöhnung und Spesenentschädigung des Beistandes
 Die Entlöhnung und Spesenentschädigung des privaten oder Berufsbeistandes werden ganz oder teilweise vom Vermögen der betroffenen Person
@@ -626,9 +567,6 @@ Die Entlöhnung des Beistandes oder des Vormundes eines Minderjährigen und sein
 geregelt.
 3
 
-11
-
-211.250
 Art. 32b * Ermitteln der Bedürftigkeit
 Die Bedürftigkeit der betroffenen Person wird sinngemäss zu den Bestimmungen über den gerichtlichen Rechtsbeistand ermittelt.
 1
@@ -654,6 +592,9 @@ Ansonsten gelten sinngemäss die Bestimmungen des Gesetzes über die
 Eingliederung und die Sozialhilfe.
 4
 
+11
+
+211.250
 Art. 32d * Entscheid der KESB
 Stellt die KESB die Entlöhnung und Spesenentschädigung des Beistandes
 ein, entweder grundsätzlich durch einen Genehmigungsentscheid betreffend den Tätigkeitsbericht und die Konten, bezeichnet sie ebenfalls den
@@ -674,9 +615,6 @@ Vormundschaft stehen, wird durch die Bundesverordnung über die Vermögensverwal
 geregelt.
 1
 
-12
-
-211.250
 Art. 34
 
 Kosten und Entschädigungen
@@ -701,6 +639,9 @@ das Schweizerische Zivilgesetzbuch geregelt.
 Ein Gesuch um Amtshilfe sollte schriftlich und mit entsprechender Begründung erfolgen.
 2
 
+12
+
+211.250
 Art. 36
 
 Aufnahme in der für die fürsorgerische Unterbringung geeigneten Anstalt
@@ -728,9 +669,6 @@ Zentrum für Indikation und Weiterbehandlung
 Das ZIW ist das zuständige Organ für den Vollzug der Unterbringungsentscheide im Sinne des Artikels 36 Absatz 2.
 1
 
-13
-
-211.250
 Es umfasste zwei Zentren, für das Ober- und Unterwallis, bestehend aus
 Vertretern:
 2
@@ -753,6 +691,9 @@ Anhand eines Berichtes der Fachorganisation, beauftragt das ZIW mit einem Leistu
 Sobald das ZIW beauftragt wird, kann es im Rahmen eines Platzierungsentscheides alle geeigneten Massnahmen bis zur Aufnahme in der geeigneten Einrichtung anordnen.
 5
 
+13
+
+211.250
 Anhand des GTar erlässt der Staatsrat Weisungen über die Untersuchungskosten des ZIW und der mit der Beurteilung beauftragten Fachorganisation (Abs. 3). Das ZIW wacht über das Inkasso der Kosten durch die
 KESB.
 6
@@ -784,9 +725,6 @@ das mit dem Sozialwesen beauftragte Departement, welches sämtliche
 nützlichen Massnahmen ergreift.
 3
 
-14
-
-211.250
 Art. 40
 
 Massnahmen zur Einschränkung der Bewegungsfreiheit
@@ -807,6 +745,9 @@ Berechtigung hin überprüft werden muss.
 Für die dem Departement für Gesundheitswesen unterstellten Krankenanstalten und -institutionen sind subsidiär die Bestimmungen des Gesundheitsgesetzes über die Zwangsmassnahmen anwendbar.
 2
 
+14
+
+211.250
 Art. 41
 
 Begutachtung - Kostenvorschuss
@@ -864,6 +805,14 @@ Beschluss
 13.04.2016
 13.04.2016
 13.04.2016
+25.01.2017
+25.01.2017
+25.01.2017
+25.01.2017
+25.01.2017
+25.01.2017
+25.01.2017
+25.01.2017
 
 16
 
@@ -882,6 +831,14 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
 
 Element
 Erlass
@@ -898,6 +855,14 @@ Art. 9 Abs. 1
 Art. 9 Abs. 3, a)
 Art. 9 Abs. 3, b)
 Art. 10 Abs. 1
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 16
+Art. 18 Abs. 1, b)
+Art. 18 Abs. 1, c)
+Art. 19
+Art. 20
+Art. 26 Abs. 2
 
 Änderung
 Erstfassung
@@ -913,6 +878,14 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 
 Quelle Publikation
@@ -930,6 +903,14 @@ BO/Abl. 17/2016
 BO/Abl. 17/2016
 BO/Abl. 17/2016
 BO/Abl. 17/2016
+BO/Abl 5/2017
+BO/Abl 5/2017
+BO/Abl 5/2017
+BO/Abl 5/2017
+BO/Abl 5/2017
+BO/Abl 5/2017
+BO/Abl 5/2017
+BO/Abl 5/2017
 
 211.250
 
@@ -944,6 +925,14 @@ Art. 9 Abs. 1
 Art. 9 Abs. 3, a)
 Art. 9 Abs. 3, b)
 Art. 10 Abs. 1
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 16
+Art. 18 Abs. 1, b)
+Art. 18 Abs. 1, c)
+Art. 19
+Art. 20
+Art. 26 Abs. 2
 Titel 5a
 Art. 32a
 Art. 32b
@@ -960,6 +949,14 @@ Beschluss
 13.04.2016
 13.04.2016
 13.04.2016
+25.01.2017
+25.01.2017
+25.01.2017
+25.01.2017
+25.01.2017
+25.01.2017
+25.01.2017
+25.01.2017
 27.05.2015
 27.05.2015
 27.05.2015
@@ -976,6 +973,14 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
 01.07.2015
 01.07.2015
 01.07.2015
@@ -991,6 +996,14 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 eingefügt
 eingefügt
@@ -1008,6 +1021,14 @@ BO/Abl. 17/2016
 BO/Abl. 17/2016
 BO/Abl. 17/2016
 BO/Abl. 17/2016
+BO/Abl 5/2017
+BO/Abl 5/2017
+BO/Abl 5/2017
+BO/Abl 5/2017
+BO/Abl 5/2017
+BO/Abl 5/2017
+BO/Abl 5/2017
+BO/Abl 5/2017
 BO/Abl. 23/2015
 BO/Abl. 23/2015
 BO/Abl. 23/2015

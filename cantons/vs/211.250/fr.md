@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.250"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/95538/fr"
+version: "2017-02-01"
+source: "https://www.lexfind.ch/tolv/95540/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18889"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la protection de l'enfant et de l'adulte
 (OPEA)
-du 22.08.2012 (état 01.01.2016)
+du 22.08.2012 (état 01.02.2017)
 
 Le Conseil d'Etat du canton du Valais
 vu l'article 57 alinéa 2 de la Constitution cantonale;
@@ -270,40 +270,24 @@ adultes (RMA).
 2
 
 Art. 15
+1
 
 Formation
 
-Au début de chaque période administrative au moins, le département organise, en collaboration avec les inspecteurs et des Universités ou Hautes
-Ecoles spécialisées, un séminaire sur le droit de protection de l'enfant et de
-l'adulte.
-1
+Le département veille à la formation des membres des APEA. *
 
-Le département en charge de la jeunesse participe également à ce séminaire en donnant aux APEA toutes les informations nécessaires en matière
-de protection des enfants. Il met à leur disposition un répertoire des différentes institutions et différents services compétents dans le domaine de la
-protection de la jeunesse.
+Le département en charge de la jeunesse met à la disposition des APEA
+un répertoire des différentes institutions et différents services compétents
+dans le domaine de la protection de la jeunesse. *
 2
 
 Les frais de formation sont à la charge de la commune ou du groupement
 de communes.
 3
 
-5
+Art. 16 *
 
-211.250
-Art. 16
-
-Séance annuelle
-
-Au début de chaque année, l'APEA tient une séance spéciale afin de
-dresser un état des mesures de protection soumises à sa juridiction et des
-autres interventions en cours se rapportant aux mesures personnelles anticipées (art. 368, 373 CC) et aux mesures appliquées de plein droit (art.
-376, 385 CC). Elle examine à cette occasion s'il y a lieu de maintenir, de
-modifier ou de lever ces mesures, ou s'il y a lieu d'en ordonner dans
-d'autres cas.
-1
-
-Elle tient un inventaire des mesures en cours, le date et le classe en annexe au répertoire nominatif.
-2
+…
 
 Art. 17
 
@@ -312,24 +296,24 @@ Curatelle confiée à des proches
 Les prescriptions de la présente ordonnance relatives à la gestion des affaires, aux inventaires, comptes et rapports d'activité s'appliquent à la curatelle confiée à des proches, sauf dispense de l'APEA.
 1
 
+5
+
+211.250
 4 Gestion des affaires
 Art. 18
 1
+
+Principes
 
 L'APEA a l'obligation de tenir:
 
 a)
 
-b)
-c)
-2
-
-Principes
-
 pour les adultes et pour les mineurs, une base de données personnelles informatisée, contenant au minimum les informations exigées
 par le département, qui sert à la gestion des cas et à la statistique;
-un répertoire nominatif;
-un répertoire des dossiers.
+b) * …
+c) * …
+2
 
 En outre, pour chaque cause, elle tient:
 
@@ -341,56 +325,13 @@ un dossier nominatif;
 des inventaires d'entrée, complémentaires et rectificatifs;
 un compte final.
 
-Art. 19
+Art. 19 *
 
-Répertoire nominatif
+…
 
-Le répertoire nominatif contient, d'après l'ordre alphabétique du nom de
-famille, toutes les données nécessaires relatives à une personne dont la
-cause a nécessité une intervention de l'APEA, pour autant que ces données ne figurent pas déjà dans la base de données informatisée.
-1
+Art. 20 *
 
-6
-
-211.250
-2
-
-Pour chaque personne sont mentionnés:
-
-a)
-b)
-c)
-d)
-e)
-
-le nom et le prénom du titulaire;
-la date exacte de sa naissance et sa filiation;
-le domicile et le lieu de séjour;
-les différentes mesures de protection, leur date d'institution ainsi que
-leurs références au dossier correspondant;
-toutes les opérations faisant l'objet d'une décision ou d'une délibération, leur date ainsi que leurs références au dossier correspondant.
-
-Art. 20
-
-Répertoire des dossiers
-
-Le répertoire des dossiers est tenu en la forme informatique et fait l’objet
-d'un classement chronologique annuel.
-1
-
-2
-
-Le répertoire contient:
-
-a)
-b)
-c)
-d)
-
-l'année d'ouverture du dossier;
-le numéro du dossier suivant l'ordre chronologique d'ouverture;
-l'identité de la personne concernée;
-une brève description de l'objet du dossier.
+…
 
 Art. 21
 
@@ -423,7 +364,7 @@ Sous réserve de dispositions communales contraires, les dossiers archivés sont
 être détruites 10 ans après avoir été versées aux archives.
 3
 
-7
+6
 
 211.250
 Les dispositions de la loi sur l’information du public, la protection des données et l’archivage s’appliquent pour le surplus.
@@ -478,10 +419,10 @@ Les comptes doivent être présentés conformément aux principes à observer da
 présenter les comptes sous la forme d'un relevé de compte bancaire.
 1
 
-8
+7
 
 211.250
-Les comptes doivent être accompagnés des pièces justificatives (quittances, déclarations, actes, etc.) et d'un rapport d'activité (art. 27).
+Les comptes doivent être accompagnés des pièces justificatives (quittances, déclarations, actes, etc.) et d'un rapport d'activité (art. 27). Le curateur appose sa signature sur les comptes et le rapport d'activité. *
 2
 
 Si une recette ou une dépense a été faite avec le consentement de
@@ -535,7 +476,7 @@ Le compte final est signé par le curateur; il est approuvé par le président
 de l'APEA ou son remplaçant et le greffier ou son remplaçant.
 2
 
-9
+8
 
 211.250
 Art. 29
@@ -597,7 +538,7 @@ sous sa responsabilité, dans un local approprié. L'APEA peut en délivrer
 une copie au curateur, sur requête motivée.
 1
 
-10
+9
 
 211.250
 Le département peut émettre des instructions sur la conservation des
@@ -646,7 +587,7 @@ Pour le reste, les dispositions de la loi sur l'intégration et l'aide sociale
 s'appliquent par analogie.
 4
 
-11
+10
 
 211.250
 Art. 32d * Décision de l'APEA
@@ -690,7 +631,7 @@ Une demande d'assistance administrative doit être faite en la forme écrite
 et être motivée.
 2
 
-12
+11
 
 211.250
 Art. 36
@@ -748,7 +689,7 @@ d'instruction du CIS et de l'organisme chargé de l'évaluation (al. 3). Le CIS
 veille à l'encaissement de ces frais auprès de l'APEA.
 6
 
-13
+12
 
 211.250
 Art. 38
@@ -811,7 +752,7 @@ Si une partie demande une expertise, l'APEA peut en subordonner la mise
 en œuvre à une avance de frais.
 2
 
-14
+13
 
 211.250
 Art. 42
@@ -839,7 +780,7 @@ Entrée en vigueur
 La présente ordonnance sera publiée au Bulletin officiel pour entrer en vigueur le 1er janvier 2013.
 1
 
-15
+14
 
 211.250
 
@@ -875,6 +816,14 @@ BO/Abl 39/2012
 13.04.2016
 13.04.2016
 13.04.2016
+25.01.2017
+25.01.2017
+25.01.2017
+25.01.2017
+25.01.2017
+25.01.2017
+25.01.2017
+25.01.2017
 
 01.07.2015
 01.07.2015
@@ -889,6 +838,14 @@ BO/Abl 39/2012
 01.01.2016
 01.01.2016
 01.01.2016
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
 
 Titre 5a
 Art. 32a
@@ -903,6 +860,14 @@ Art. 9 al. 1
 Art. 9 al. 3, a)
 Art. 9 al. 3, b)
 Art. 10 al. 1
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 16
+Art. 18 al. 1, b)
+Art. 18 al. 1, c)
+Art. 19
+Art. 20
+Art. 26 al. 2
 
 première
 version
@@ -919,22 +884,38 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
 
-16
+BO/Abl. 23/2015
+BO/Abl. 23/2015
+BO/Abl. 23/2015
+BO/Abl. 23/2015
+BO/Abl. 23/2015
+BO/Abl. 17/2016
+BO/Abl. 17/2016
+BO/Abl. 17/2016
+BO/Abl. 17/2016
+BO/Abl. 17/2016
+BO/Abl. 17/2016
+BO/Abl. 17/2016
+BO/Abl. 17/2016
+BO/Abl 5/2017
+BO/Abl 5/2017
+BO/Abl 5/2017
+BO/Abl 5/2017
+BO/Abl 5/2017
+BO/Abl 5/2017
+BO/Abl 5/2017
+BO/Abl 5/2017
 
-BO/Abl. 23/2015
-BO/Abl. 23/2015
-BO/Abl. 23/2015
-BO/Abl. 23/2015
-BO/Abl. 23/2015
-BO/Abl. 17/2016
-BO/Abl. 17/2016
-BO/Abl. 17/2016
-BO/Abl. 17/2016
-BO/Abl. 17/2016
-BO/Abl. 17/2016
-BO/Abl. 17/2016
-BO/Abl. 17/2016
+15
 
 211.250
 
@@ -959,6 +940,14 @@ Art. 9 al. 1
 Art. 9 al. 3, a)
 Art. 9 al. 3, b)
 Art. 10 al. 1
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 16
+Art. 18 al. 1, b)
+Art. 18 al. 1, c)
+Art. 19
+Art. 20
+Art. 26 al. 2
 Titre 5a
 Art. 32a
 Art. 32b
@@ -973,6 +962,14 @@ Art. 32d
 13.04.2016
 13.04.2016
 13.04.2016
+25.01.2017
+25.01.2017
+25.01.2017
+25.01.2017
+25.01.2017
+25.01.2017
+25.01.2017
+25.01.2017
 27.05.2015
 27.05.2015
 27.05.2015
@@ -987,11 +984,21 @@ Art. 32d
 01.01.2016
 01.01.2016
 01.01.2016
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
 01.07.2015
 01.07.2015
 01.07.2015
 01.07.2015
 01.07.2015
+
+16
 
 Modification
 
@@ -1006,6 +1013,14 @@ abrogé
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
 modifié
 introduit
 introduit
@@ -1022,10 +1037,16 @@ BO/Abl. 17/2016
 BO/Abl. 17/2016
 BO/Abl. 17/2016
 BO/Abl. 17/2016
+BO/Abl 5/2017
+BO/Abl 5/2017
+BO/Abl 5/2017
+BO/Abl 5/2017
+BO/Abl 5/2017
+BO/Abl 5/2017
+BO/Abl 5/2017
+BO/Abl 5/2017
 BO/Abl. 23/2015
 BO/Abl. 23/2015
 BO/Abl. 23/2015
 BO/Abl. 23/2015
 BO/Abl. 23/2015
-
-17
