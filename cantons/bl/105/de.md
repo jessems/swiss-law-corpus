@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "105"
 title: "Gesetz über die Haftung des Kantons und der Gemeinden"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/15701/de"
+version: "2017-02-01"
+source: "https://www.lexfind.ch/tolv/206877/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3679"
 format: "pdf"
 ---
@@ -16,10 +16,10 @@ format: "pdf"
 Gesetz
 über die Haftung des Kantons und der Gemeinden
 (Haftungsgesetz)
-Vom 24. April 2008 (Stand 1. Januar 2014)
+Vom 24. April 2008 (Stand 1. Februar 2017)
 
 Der Landrat des Kantons Basel-Landschaft,
-gestützt auf § 13, § 60 und § 63 Absatz 1 der Kantonsverfassung1),
+gestützt auf § 13, § 60 und § 63 Abs. 1 der Kantonsverfassung1),
 beschliesst:2)
 
 1 Allgemeines
@@ -31,7 +31,7 @@ die weiteren Körperschaften und Organe gemäss dem Gemeindegesetz sowie
 die juristischen Personen des kantonalen öffentlichen Rechts mit Ausnahme
 der Basellandschaftlichen Kantonalbank, der Basellandschaftlichen Pensionskasse und der Landeskirchen.
 2
-Als Mitarbeitende im Sinne dieses Gesetzes gelten, wer
+Als Mitarbeitende im Sinne dieses Gesetzes gelten, wer:
 a.
 in einem Arbeitsverhältnis zum Staat steht;
 b.
@@ -44,18 +44,6 @@ d.
 Mitglied des Regierungsrates oder von exekutiven Organen und Behörden gemäss Gemeindegesetz ist;
 e.
 Ombudsman ist.
-
-1) GS 29.276, SGS 100
-2) Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 26. Juni 2008.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0732
-
-2
-
-105
-
 § 2
 Anzuwendendes Recht
 1
@@ -63,8 +51,20 @@ Soweit die Haftung des Staates und der Mitarbeitenden durch Bundesrecht
 oder andere kantonale Gesetze geregelt ist, findet dieses Gesetz keine Anwendung.
 2
 Soweit dieses Gesetz keine eigene Regelung trifft, sind die Bestimmungen
-des Schweizerischen Obligationenrechts1) anzuwenden.
+des Schweizerischen Obligationenrechts3) anzuwenden.
+1) SGS 100
+2) Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 26. Juni 2008.
+3) SR 220
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0732
+
+105
+
+2
 3
+
 Soweit der Staat als Subjekt des Zivilrechts auftritt, ist dieses anzuwenden.
 
 2 Haftung des Staates
@@ -79,7 +79,7 @@ Gegenüber den fehlbaren Mitarbeitenden steht der geschädigten Person kein
 vermögensrechtlicher Anspruch zu.
 3
 Wird eine Verfügung oder ein Entscheid im Rechtsmittelverfahren geändert,
-haftet der Staat nur, wenn Mitarbeitende einer Vorinstanz eine Amtspflicht vor sätzlich verletzt haben.
+haftet der Staat nur, wenn Mitarbeitende einer Vorinstanz eine Amtspflicht vorsätzlich verletzt haben.
 4
 Für Schaden aus unrichtiger Auskunft oder Empfehlung haftet der Staat nur
 bei Vorsatz oder grober Fahrlässigkeit der Mitarbeitenden.
@@ -90,7 +90,7 @@ Die Bestimmungen des Schweizerischen Obligationenrechts über die Leistung von G
 § 5
 Herabsetzungsgründe und Haftungsausschluss
 1
-Die Haftung des Staates entfällt insbesondere, wenn
+Die Haftung des Staates entfällt insbesondere, wenn:
 a.
 der Schaden aufgrund höherer Gewalt, durch das Verhalten einer dritten
 oder der geschädigten Person eingetreten ist;
@@ -104,7 +104,6 @@ herabgesetzt oder ausgeschlossen werden.
 3
 Im Übrigen sind die Herabsetzungs- und Ausschliessungsgründe gemäss den
 Bestimmungen des Schweizerischen Obligationenrechts anwendbar.
-1) SR 220
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -117,10 +116,9 @@ GS 36.0732
 § 6
 Haftung für rechtmässiges Verhalten des Staates
 1
-Der Staat haftet auch für den Schaden, den seine Mitarbeitenden rechtmässig
-verursacht haben, wenn einzelne unverhältnismässig schwer betroffen sind
+Der Staat haftet auch für den Schaden, den seine Mitarbeitenden rechtmässig verursacht haben, wenn einzelne unverhältnismässig schwer betroffen sind
 und ihnen daher nicht zugemutet werden kann, den Schaden selbst zu tragen
-(§ 13 Absatz 2 KV).
+(§ 13 Abs. 2 KV1)).
 2
 Die Haftung des Staates für rechtmässiges Verhalten entfällt insbesondere,
 wenn:
@@ -137,15 +135,18 @@ Verfahren
 1
 Forderungen geschädigter Personen werden aufgrund verwaltungsgerichtlicher Klage vom Kantonsgericht, Abteilung Verfassungs- und Verwaltungsrecht,
 beurteilt.
+1bis
+Forderungen geschädigter Personen, die zu einer Beschwerde in Zivilsachen an das Bundesgericht gemäss Art. 72 Abs. 2 des Bundesgesetzes über
+das Bundesgericht vom 17. Juni 20052) führen könnten, werden durch die zuständige Stelle gemäss Abs. 3 mittels Verfügung entschieden. Die Verfügung
+ist mit Verwaltungsgerichtsbeschwerde an das Kantonsgericht anfechtbar. *
 2
-Für Forderungen von Mitarbeitenden gegen den Staat aus dem Arbeitsverhältnis ist das Verfahren gemäss Personalgesetz1) anwendbar.
+Für Forderungen von Mitarbeitenden gegen den Staat aus dem Arbeitsverhältnis ist das Verfahren gemäss Personalgesetz 3) anwendbar.
 3
 Forderungen gegen den Staat können für Einigungsverhandlungen bei der
 zuständigen Instanz angemeldet werden. Zuständig ist: *
 a.
 die sachlich zuständige Direktion für die Kantonsverwaltung;
-b.
-die jeweilige Spitaldirektion für die Belange ihres Spitalbetriebs;
+b. * …
 c. * die Geschäftsleitung des Kantonsgerichts für die Gerichte;
 d.
 der Ombudsman für die Ombudsstelle;
@@ -153,6 +154,19 @@ e.
 die jeweilige Gemeindeverwaltung für kommunale Angelegenheiten;
 f.
 die jeweilige juristische Person des öffentlichen Rechts für ihre Angelegenheiten.
+
+1) SGS 100
+2) SR 173.110
+3) SGS 150
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0732
+
+4
+
+105
+
 § 8
 Mehrere Gemeinwesen
 1
@@ -166,16 +180,6 @@ gewählt oder angestellt worden, so haften diese solidarisch.
 3
 Die beteiligten Gemeinwesen tragen den Schaden im internen Verhältnis
 nach Massgabe ihrer Interessen an der amtlichen Verrichtung.
-1) SGS 150
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0732
-
-4
-
-105
-
 § 9
 Prüfungsbefugnis bei formeller Rechtskraft
 1
@@ -195,7 +199,8 @@ Mit der Forderungsanmeldung steht die Verjährung für die Dauer der Einigungsve
 § 11
 Direkter Schaden (Eigenschadenforderung)
 1
-Mitarbeitende haften dem Staat für den Schaden, den sie ihm rechtswidrig sowie vorsätzlich oder grobfahrlässig verursacht haben.
+Mitarbeitende haften dem Staat für den Schaden, den sie ihm rechtswidrig
+sowie vorsätzlich oder grobfahrlässig verursacht haben.
 § 12
 Rückgriff bei Schädigung Dritter (Rückgriffsforderung)
 1
@@ -206,13 +211,6 @@ Gemeinsame Schadensverursachung
 1
 Haben mehrere Mitarbeitende den Schaden gemeinsam und grobfahrlässig
 verursacht, sind sie je anteilsmässig nach dem Grad ihres Verschuldens zu belangen.
-2
-Haben mehrere Mitarbeitende den Schaden gemeinsam und vorsätzlich verursacht, so haften sie solidarisch.
-§ 14
-Haftungsausschluss bei Behördenbeschlüssen
-1
-Haben Behördenmitglieder nicht für einen Beschluss gestimmt, haften sie
-nicht für den daraus resultierenden Schaden.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -222,6 +220,14 @@ GS 36.0732
 
 105
 
+2
+
+Haben mehrere Mitarbeitende den Schaden gemeinsam und vorsätzlich verursacht, so haften sie solidarisch.
+§ 14
+Haftungsausschluss bei Behördenbeschlüssen
+1
+Haben Behördenmitglieder nicht für einen Beschluss gestimmt, haften sie
+nicht für den daraus resultierenden Schaden.
 § 15
 Schadloshaltung der persönlich haftenden Mitarbeitenden
 1
@@ -245,41 +251,42 @@ Verjährung
 Die Verjährung der Haftung der Mitarbeitenden richtet sich unter Vorbehalt
 dieses oder eines anderen Gesetzes nach den Bestimmungen des Schweizerischen Obligationenrechts.
 2
-Die Verjährung der Rückgriffsforderung beginnt mit der Anerkennung oder der
-rechtskräftigen Feststellung der Schadenersatzpflicht des Staates.
+Die Verjährung der Rückgriffsforderung beginnt mit der Anerkennung oder
+der rechtskräftigen Feststellung der Schadenersatzpflicht des Staates.
 § 19
 Verfahren
 1
 Zum Entscheid über Eigenschaden- und Rückgriffsforderungen sowie Schadloshaltung ist die Anstellungs- oder Wahlbehörde oder aber die juristische Person des öffentlichen Rechts, die die oder den Mitarbeitenden angestellt hat, zuständig.
 2
-Abweichend von Absatz 1 ist zuständig:
+Abweichend von Abs. 1 ist zuständig:
 a.
-der Landrat bei Forderungen gegen Mitglieder des Regierungsrates oder
+der Landrat bei Forderungen gegen Mitglieder des Regierungsrats oder
 gegen den Ombudsman;
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0732
+
+105
+
+6
 b.
+
 die Geschäftsleitung des Kantonsgerichts bei Forderungen gegen Mitglieder der Gerichte der unteren Instanzen
 c.
 der Gemeinderat bei Forderungen gegen Mitarbeitende der Gemeinden
 und Mitglieder von Behörden der Gemeinden;
 d.
-der Regierungsrat bei Forderungen gegen Mitglieder des Gemeinderates.
+der Regierungsrat bei Forderungen gegen Mitglieder des Gemeinderats.
 3
-Entscheide des Landrates und des Regierungsrates können mit Beschwerde
-an das Kantonsgericht, Abteilung Verfassungs- und Verwaltungsrecht, weitergezogen werden.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0732
-
-6
-
-105
-
+Entscheide des Landrats und des Regierungsrats können mit Beschwerde an
+das Kantonsgericht, Abteilung Verfassungs- und Verwaltungsrecht, weitergezogen werden.
 § 20
 Prüfungsbefugnis bei Rückgriffsforderungen
 1
-Bei der Beurteilung von Rückgriffsforderungen ist die Entscheidinstanz an das
-Urteil über die Ansprüche der geschädigten Drittperson gegen den Staat nicht
-gebunden.
+Bei der Beurteilung von Rückgriffsforderungen ist die Entscheidinstanz an
+das Urteil über die Ansprüche der geschädigten Drittperson gegen den Staat
+nicht gebunden.
 
 4 Schluss- und Übergangsbestimmungen
 § 21
@@ -295,56 +302,70 @@ Das Gesetz vom 25. September 1997 1) über die Arbeitsverhältnisse der Mitarbei
 Änderung des Gemeindegesetzes
 1
 Das Gesetz vom 28. Mai 19703) über die Organisation und die Verwaltung der
-Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...4)
+Gemeinden (Gemeindegesetz) wird wie folgt geändert: ... 4)
 § 24
 Änderung der Verwaltungsprozessordnung
 1
-Das Gesetz vom 16. Dezember 19935) über die Verfassungs- und Verwaltungsprozessordnung
+Das Gesetz vom 16. Dezember 1993 5) über die Verfassungs- und Verwaltungsprozessordnung
 (Verwaltungsprozessordnung)
 wird
 wie
 folgt
 geändert: ...6)
-§ 25
-Änderung des EG ZGB
-1
-Das Gesetz vom 16. November 2006 7) über die Einführung des Zivilgesetzbuches (EG ZGB) wird wie folgt geändert: ...8)
-§ 26
-Änderung des Polizeigesetzes
-1
-Das Polizeigesetz (PolG) vom 28. November 19969) wird wie folgt
-geändert: ...10)
-1) GS 32.1008, SGS 150
-2) GS 36.737
-3) GS 24.293, SGS 180
-4) GS 36.737
-5) GS 31.847, SGS 271
-6) GS 36.738
-7) GS 36.153, SGS 211
-8) GS 36.738
-9) GS 32.778, SGS 700
-10) GS 36.738
+
+1)
+2)
+3)
+4)
+5)
+6)
+
+GS 32.1008, SGS 150
+GS 36.737
+GS 24.293, SGS 180
+GS 36.737
+GS 31.847, SGS 271
+GS 36.738
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0732
 
-7
-
 105
 
+7
+
+§ 25
+Änderung des EG ZGB
+1
+Das Gesetz vom 16. November 2006 3) über die Einführung des Zivilgesetzbuches (EG ZGB) wird wie folgt geändert: ... 4)
+§ 26
+Änderung des Polizeigesetzes
+1
+Das Polizeigesetz (PolG) vom 28. November 1996 5) wird wie folgt
+geändert: ...6)
 § 27
 Aufhebung bisherigen Rechts
 1
-Das Gesetz vom 25. November 18511) für die Verantwortlichkeit der Behörden
-und Beamten wird aufgehoben.
+Das Gesetz vom 25. November 1851 7) für die Verantwortlichkeit der Behörden und Beamten wird aufgehoben.
 § 28
 Inkrafttreten
 1
-Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes 2).
+Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes.8)
 
-1) GS 5.194, SGS 105
-2) Vom Regierungsrat am 19. August 2008 auf den 1. September 2008 in Kraft gesetzt.
+3)
+4)
+5)
+6)
+7)
+8)
+
+GS 36.153, SGS 211
+GS 36.738
+GS 32.778, SGS 700
+GS 36.738
+GS 5.194, SGS 105
+Vom Regierungsrat am 19. August 2008 auf den 1. September 2008 in Kraft gesetzt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -405,6 +426,36 @@ geändert
 
 GS 38.246
 
+22.09.2016
+
+01.02.2017
+
+§ 7 Abs. 1bis
+
+eingefügt
+
+GS 2016.075
+
+22.09.2016
+
+01.02.2017
+
+§ 7 Abs. 3, lit. b.
+
+aufgehoben
+
+GS 2016.075
+
+22.09.2016
+
+01.02.2017
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2016.075
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0732
@@ -444,6 +495,16 @@ geändert
 
 GS 38.246
 
+§ 7 Abs. 1bis
+
+22.09.2016
+
+01.02.2017
+
+eingefügt
+
+GS 2016.075
+
 § 7 Abs. 3
 
 12.03.2009
@@ -454,6 +515,16 @@ geändert
 
 GS 37.94
 
+§ 7 Abs. 3, lit. b.
+
+22.09.2016
+
+01.02.2017
+
+aufgehoben
+
+GS 2016.075
+
 § 7 Abs. 3, lit. c.
 
 12.03.2009
@@ -463,6 +534,16 @@ GS 37.94
 geändert
 
 GS 37.94
+
+Anhang 1
+
+22.09.2016
+
+01.02.2017
+
+Name und Inhalt geändert
+
+GS 2016.075
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -498,6 +579,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+22.09.2016
+
+2016.075
+
+01.02.2017
+
+LRV 2016-072
 
 07.02.2013
 
