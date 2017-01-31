@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordonnance du 29 novembre 2002 sur le commerce international des diamants bruts (Ordonnance sur les diamants)"
 lang: "fr"
-version: "2015-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20151115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20151115-fr-pdf-a.pdf"
+version: "2017-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20170201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20170201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur le commerce international des diamants bruts
 (Ordonnance sur les diamants)
-du 29 novembre 2002 (Etat le 15 novembre 2015)
+du 29 novembre 2002 (Etat le 1er février 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos1,
@@ -142,9 +142,16 @@ Art. 76
 Trafic d’entrepôts douaniers
 
 Les prescriptions applicables à l’importation et à l’exportation s’appliquent également à l’entrée et à la sortie d’un entrepôt douanier ouvert, d’un entrepôt de marchandises de grande consommation ou d’un dépôt franc sous douane.
+Art. 87
 
+Bureaux de douane compétents
+
+1 Les diamants bruts ne peuvent être placés sous régime douanier qu’aux bureaux de
+
+douane des aéroports de Bâle, de Genève et de Zurich.
 5
 6
+7
 
 2
 
@@ -152,18 +159,13 @@ Nouvelle teneur selon le ch. 66 de l’annexe 4 à l’O du 1er nov. 2006 sur le
 vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Nouvelle teneur selon le ch. 66 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
 vigueur depuis le 1er mai 2007 (RO 2007 1469).
+Nouvelle teneur selon le ch. 66 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
+vigueur depuis le 1er mai 2007 (RO 2007 1469).
 
 O sur les diamants
 
-Art. 87
-
 946.231.11
 
-Bureaux de douane compétents
-
-1 Les diamants bruts ne peuvent être placés sous régime douanier qu’aux bureaux de
-
-douane des aéroports de Bâle, de Genève et de Zurich.
 2 La Direction générale des douanes peut, en accord avec le SECO, déclarer des
 
 bureaux de douane supplémentaires compétents pour le placement sous régime
@@ -214,12 +216,10 @@ Art. 14
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2003.
-7
+
 8
 9
 
-Nouvelle teneur selon le ch. 66 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
-vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Nouvelle teneur selon le ch. 66 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
 vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Les mod. peuvent être consultées au RO 2002 4357.
@@ -286,6 +286,7 @@ Togo
 Turquie
 Ukraine
 Union européenne
+Venezuela
 Vietnam
 Zimbabwe
 
@@ -304,5 +305,5 @@ jour selon le ch. I des O du DEFR du 28 août 2003 (RO 2003 3260), du 22 sept. 2
 (RO 2007 2423), du 28 août 2007 (RO 2007 4155), du 11 déc. 2007 (RO 2007 6877), du
 27 janv. 2009 (RO 2009 489), du 30 janv. 2012 (RO 2012 613), du 26 oct. 2012
 (RO 2012 5835), du 25 mars 2013 (RO 2013 951), du 1er juin 2013 (RO 2013 2153), du
-23 sept. 2013 (RO 2013 3271), du 11 nov. 2014 (RO 2014 3707) et du 15 oct. 2015, en
-vigueur depuis le 15 nov. 2015 (RO 2015 4063).
+23 sept. 2013 (RO 2013 3271), du 11 nov. 2014 (RO 2014 3707), du 15 oct. 2015
+(RO 2015 4063) et du 21 déc. 2016, en vigueur depuis le 1er fév. 2017 (RO 2017 29).
