@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/270"
 title: "Verordnung vom 4. Mai 2016 über Gebühren für Verfügungen und Dienstleistungen des Bundesamtes für Polizei (Gebührenverordnung fedpol, GebV-fedpol)"
 short: "GebV-fedpol"
 lang: "de"
-version: "2016-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/270/20160601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-270-20160601-de-pdf-a.pdf"
+version: "2017-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/270/20170201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-270-20170201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über Gebühren für Verfügungen und Dienstleistungen
 des Bundesamtes für Polizei
 (Gebührenverordnung fedpol, GebV-fedpol)
-vom 4. Mai 2016 (Stand am 1. Juni 2016)
+vom 4. Mai 2016 (Stand am 1. Februar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes
@@ -49,19 +49,13 @@ Staaten;
 
 d.
 
-Verfügungen und Dienstleistungen gestützt auf Artikel 2 Absatz 1 der Verordnung vom 14. Juni 19935 zum Bundesgesetz über den Datenschutz.
+Verfügungen und Dienstleistungen gestützt auf Artikel 2 Absatz 1 der Verordnung vom 14. Juni 19935 zum Bundesgesetz über den Datenschutz;
 
+e.6 Sicherheitsbescheinigungen, die von Schweizer Staatsangehörigen für die
+von ausländischen Behörden verlangten Personensicherheitskontrollen beantragt werden und dem Zweck der erleichterten Einreise in deren Hoheitsgebiet dienen.
 2 Diese Verordnung gilt nicht für Verfügungen und Dienstleistungen, die fedpol
 
 gestützt auf die folgenden Erlasse erlässt oder erbringt:
-a.
-
-Öffentlichkeitsgesetz vom 17. Dezember 20046;
-
-b.
-
-Bundesgesetz vom 23. Dezember 20117 über den ausserprozessualen Zeugenschutz;
-
 AS 2016 1369
 1
 SR 172.010
@@ -74,9 +68,8 @@ SR 360
 5
 SR 235.11
 6
-SR 152.3
-7
-SR 312.2
+Eingefügt durch Ziff. I der V vom 11. Jan. 2017, in Kraft seit 1. Febr. 2017
+(AS 2017 245).
 
 1
 
@@ -84,23 +77,31 @@ SR 312.2
 
 Bundesrat und Bundesverwaltung
 
+a.
+
+Öffentlichkeitsgesetz vom 17. Dezember 20047;
+
+b.
+
+Bundesgesetz vom 23. Dezember 20118 über den ausserprozessualen Zeugenschutz;
+
 c.
 
-Ausweisverordnung vom 20. September 20028;
+Ausweisverordnung vom 20. September 20029;
 
 d.
 
-Waffenverordnung vom 2. Juli 20089;
+Waffenverordnung vom 2. Juli 200810;
 
 e.
 
-Sprengstoffverordnung vom 27. November 200010.
+Sprengstoffverordnung vom 27. November 200011.
 
 Art. 2
 
 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200411.
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200412.
 Art. 3
 
 Gebührenbemessung
@@ -125,21 +126,25 @@ dern.
 2 Im Ausland sind die Gebühren im Voraus in der entsprechenden Landeswährung
 
 zu bezahlen. Ist die Landeswährung nicht in Schweizerfranken konvertierbar, so gilt
-Artikel 7 Absatz 2 der Gebührenverordnung EDA vom 7. Oktober 201512.
+Artikel 7 Absatz 2 der Gebührenverordnung EDA vom 7. Oktober 201513.
 Art. 6
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juni 2016 in Kraft.
 
+7
 8
 9
 10
 11
 12
+13
 
 2
 
+SR 152.3
+SR 312.2
 SR 143.11
 SR 514.541
 SR 941.411
