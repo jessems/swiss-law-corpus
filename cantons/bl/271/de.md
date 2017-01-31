@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "271"
 title: "Gesetz über die Verfassungs- und Verwaltungsprozessordnung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/10246/de"
+version: "2017-02-01"
+source: "https://www.lexfind.ch/tolv/10251/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2788"
 format: "pdf"
 ---
@@ -16,8 +16,7 @@ format: "pdf"
 Gesetz
 über die Verfassungs- und Verwaltungsprozessordnung
 (Verwaltungsprozessordnung, VPO)
-Vom 16. Dezember 1993 (Stand 1. Januar 2015)
-
+Vom 16. Dezember 1993 (Stand 1. Februar 2017)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 87 der Verfassung des Kantons Basel-Landschaft vom 17. Mai
 19841),
@@ -34,21 +33,21 @@ Das Kantonsgericht tagt als Verfassungs- und Verwaltungsgericht in Fünferbesetz
 3
 Die präsidierende Person entscheidet durch Präsidialentscheid bei: *
 a.
-Rückzug der Beschwerde oder Klage,
+Rückzug der Beschwerde oder Klage;
 b.
-Anerkennung der Beschwerde oder Klage,
+Anerkennung der Beschwerde oder Klage;
 c.
-nachträglicher Gegenstandslosigkeit,
+nachträglicher Gegenstandslosigkeit;
 d.
 Nichtbefolgen einer Anordnung gemäss § 5 Absatz 3 oder § 20 Absatz 5
-dieses Gesetzes,
+dieses Gesetzes;
 e.
-offensichtlichem Fehlen einer Eintretensvoraussetzung,
+offensichtlichem Fehlen einer Eintretensvoraussetzung;
 f.
-Beschwerden gegen Zwischenverfügungen gemäss § 43 Absatz 2bis dieses Gesetzes,
+Beschwerden gegen Zwischenverfügungen gemäss § 43 Absatz 2bis dieses Gesetzes;
 g.
-Beschwerden gegen selbständig anfechtbare prozess- und verfahrensleitende Verfügungen gemäss Artikel 52 Absatz 1 des Bundesgesetzes vom
-6. Oktober 20003) über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG).
+Beschwerden gegen selbständig anfechtbare prozess- und verfahrensleitende Verfügungen gemäss Art. 52 Absatz 1 des Bundesgesetzes vom
+6. Oktober 20003) über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG);
 
 1) GS 29.276, SGS 100
 2) In der Volksabstimmung vom 12. Juni 1994 angenommen.
@@ -64,7 +63,7 @@ GS 31.847
 
 h. *
 
-Streitigkeiten im Verfahren gemäss Artikel 281 Absatz 3 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 2) (Zivilprozessordnung, ZPO), sofern die Parteien nicht unterschiedliche Anträge stellen.
+Streitigkeiten im Verfahren gemäss Art. 281 Absatz 3 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 2) (Zivilprozessordnung, ZPO), sofern die Parteien nicht unterschiedliche Anträge stellen.
 4
 Ist ein Rechtsmittel offensichtlich unbegründet, so kann das Kantonsgericht
 bei Einstimmigkeit im Zirkulationsverfahren entscheiden. *
@@ -113,8 +112,6 @@ GS 31.847
 
 271
 
-2
-
 Bei Beschwerden wegen Verletzung der Volksrechte gemäss § 39 Absatz 2
 dieses Gesetzes sowie bei Beschwerden oder Klagen in Sozialversicherungsund Steuersachen ist innert der gesetzlich vorgeschriebenen Frist auch eine
 Begründung mit Angabe der Tatsachen und Beweismittel einzureichen. In den
@@ -124,6 +121,8 @@ Die präsidierende Person weist unklare, unvollständige, ehrverletzende oder
 anstössige Rechtsschriften zur Verbesserung zurück. Sie setzt eine kurze
 Nachfrist und verbindet sie mit der Androhung, nach unbenütztem Fristablauf
 aufgrund der Akten zu entscheiden oder, falls Begehren, Unterschrift oder Begründung fehlen, auf die Eingabe nicht einzutreten. Ehrverletzende oder anstössige Eingaben gelten als zurückgezogen, wenn innerhalb der Nachfrist keine Verbesserung erfolgt.
+2
+
 § 6
 Neue Anträge und Tatsachen
 1
@@ -145,18 +144,18 @@ Gegen verfahrensleitende Verfügungen kann bei der Kammer der jeweiligen
 Abteilung innert 5 Tagen Einsprache erhoben werden, wenn die Kammer zum
 Endentscheid zuständig ist und die verfahrensleitenden Verfügungen zum Gegenstand haben: *
 a.
-die Zuständigkeit,
+die Zuständigkeit;
 b.
-den Ausstand,
+den Ausstand;
 c.
-die Auskunfts- oder Editionspflicht,
+die Auskunfts- oder Editionspflicht;
 d.
-die Verweigerung der Akteneinsicht,
+die Verweigerung der Akteneinsicht;
 e.
-die Nichtabnahme gefährdeter Beweise,
+die Nichtabnahme gefährdeter Beweise;
 *
 f.
-vorsorgliche Massnahmen sowie die Erteilung und den Entzug der aufschiebenden Wirkung,
+vorsorgliche Massnahmen sowie die Erteilung und den Entzug der aufschiebenden Wirkung;
 g.
 die Verweigerung der unentgeltlichen Rechtspflege.
 
@@ -168,9 +167,9 @@ GS 31.847
 
 271
 
+Die Einsprache gegen verfahrensleitende Verfügungen gemäss § 7 Absatz 2 Buchstabe f dieses Gesetzes hat keine aufschiebende Wirkung. Abweichende Anordnungen trifft die präsidierende Person endgültig. *
 3
 
-Die Einsprache gegen verfahrensleitende Verfügungen gemäss § 7 Absatz 2 Buchstabe f dieses Gesetzes hat keine aufschiebende Wirkung. Abweichende Anordnungen trifft die präsidierende Person endgültig. *
 § 7a *
 Vereinigung und Trennung von Verfahren
 1
@@ -199,7 +198,7 @@ die offensichtliche Unzulässigkeit der Beschwerde;
 b.
 ein öffentliches Interesse, welches den sofortigen Vollzug einer belastenden Verfügung erfordert;
 c.
-ein privates Interesse an der sofortigen Wirksamkeit einer begünstigenden Verfügung, sofern dadurch der Ausgang des Verfahrens nicht beeinflusst wird oder eine summarische Prüfung ergibt, dass die Beschwerde
+ein privates Interesse an der sofortigen Wirksamkeit einer begünstigenden Verfügung, sofern dadurch der Ausgang des Verfahrens nicht beein flusst wird oder eine summarische Prüfung ergibt, dass die Beschwerde
 oder Klage offensichtlich unbegründet ist.
 3
 *
@@ -246,7 +245,7 @@ Die präsidierende Person entscheidet über das Akteneinsichtsrecht nach Anhöre
 § 12
 Feststellung des Sachverhalts
 1
-Das Gericht stellt von Amtes wegen die für den Entscheid wesentlichen Tatsachen fest. Es ist in der Beweiswürdigung frei.
+Das Gericht stellt von Amtes wegen die für den Entscheid wesentlichen Tat sachen fest. Es ist in der Beweiswürdigung frei.
 2
 Die präsidierende Person und das Gericht können von sich aus oder auf Antrag und unter Mitteilung an die Parteien die Akten ergänzen, Erhebungen und
 Augenscheine vornehmen sowie Sachverständige und Zeugen bzw. Zeuginnen
@@ -297,7 +296,7 @@ ob die Eintretensvoraussetzungen erfüllt sind.
 § 17
 Urteil
 1
-Erachtet das Gericht eine Beschwerde oder Klage für begründet, so entscheidet es in der Sache selbst oder weist diese mit verbindlichen Weisungen an die
+Erachtet das Gericht eine Beschwerde oder Klage für begründet, so entschei det es in der Sache selbst oder weist diese mit verbindlichen Weisungen an die
 Vorinstanz zurück.
 2
 Bei Rechtsverweigerung oder Rechtsverzögerung kann nur auf Rückweisung
@@ -327,12 +326,12 @@ GS 31.847
 
 271
 
-2
-
 Findet eine Parteiverhandlung statt, so kann das Urteil mündlich eröffnet werden; es ist den Parteien auch in diesen Fällen nachträglich schriftlich zuzustellen.
 3
 Die Beschwerdefrist beginnt in jedem Fall erst mit der schriftlichen Zustellung
 des Urteils zu laufen.
+2
+
 § 20
 Verfahrenskosten
 1
@@ -362,15 +361,15 @@ gemeinsam auferlegten Verfahrenskosten zu gleichen Teilen und in solidarischer H
 § 21
 Parteientschädigung
 1
-Der ganz oder teilweise obsiegenden Partei kann für den Beizug eines Anwalts bzw. einer Anwältin eine angemessene Parteientschädigung zulasten der
+Der ganz oder teilweise obsiegenden Partei kann für den Beizug einer Anwältin bzw. eines Anwalts eine angemessene Parteientschädigung zulasten der
 Gegenpartei zugesprochen werden. Mehrere Gegenparteien haben die Parteientschädigung anteilsmässig zu tragen, sofern nicht die Umstände oder die
 Natur der Streitsache eine andere Aufteilung rechtfertigen.
 2
 Dem Kanton wird keine Parteientschädigung zugesprochen. Gemeinden und
-andere Träger öffentlicher Aufgaben haben Anspruch auf eine Parteientschädigung, sofern der Beizug eines Anwalts bzw. einer Anwältin gerechtfertigt war.
+andere Träger öffentlicher Aufgaben haben Anspruch auf eine Parteientschädigung, sofern der Beizug einer Anwältin bzw. eines Anwalts gerechtfertigt war.
 3
 Bei Beschwerden in Steuersachen kann der ganz oder teilweise obsiegenden
-Partei für den Beizug eines Vertreters bzw. einer Vertreterin eine angemessene Parteientschädigung zulasten der Gegenpartei zugesprochen werden. *
+Partei für den Beizug einer Vertreterin bzw. eines Vertreters eine angemessene Parteientschädigung zulasten der Gegenpartei zugesprochen werden. *
 1) GS 29.677, SGS 175
 
 * Änderungstabellen am Schluss des Erlasses
@@ -381,10 +380,10 @@ GS 31.847
 
 271
 
+In Verfahren in Sozialversicherungssachen hat die obsiegende beschwerdeführende oder klagende versicherte Person Anspruch auf Ersatz der Parteikos ten. Diese werden ohne Rücksicht auf den Streitwert nach der Bedeutung der
+Streitsache und nach der Schwierigkeit des Prozesses bemessen. *
 4
 
-In Verfahren in Sozialversicherungssachen hat die obsiegende beschwerdeführende oder klagende versicherte Person Anspruch auf Ersatz der Parteikosten. Diese werden ohne Rücksicht auf den Streitwert nach der Bedeutung der
-Streitsache und nach der Schwierigkeit des Prozesses bemessen. *
 § 22
 Unentgeltliche Rechtspflege
 1
@@ -408,20 +407,20 @@ Die Sicherheitsdirektion ist für die Vollstreckung rechtskräftiger Urteile zus
 Der Regierungsrat regelt das Vollstreckungsverfahren.
 3
 Urteile, die Private zur Geldzahlung oder zur Sicherheitsleistung verpflichten,
-werden bei Verzug des bzw. der Pflichtigen nach den Bestimmungen des Bundesgesetzes über Schuldbetreibung und Konkurs3) vollzogen.
+werden bei Verzug des bzw. der Pflichtigen nach den Bestimmungen des Bundesgesetzes über Schuldbetreibung und Konkurs 3) vollzogen.
 
 2 Verfahren in Verfassungssachen
 § 25
 Verfassungsgericht
 1
 Das Kantonsgericht beurteilt als Verfassungsgericht: *
-a. * Beschwerden betreffend Verfassungsmässigkeit von Erlassen,
+a. * Beschwerden betreffend Verfassungsmässigkeit von Erlassen;
 b.
-Beschwerden wegen Verletzung verfassungsmässiger Rechte,
+Beschwerden wegen Verletzung verfassungsmässiger Rechte;
 c.
-Beschwerden wegen Verletzung der Volksrechte,
+Beschwerden wegen Verletzung der Volksrechte;
 d.
-Beschwerden wegen Verletzung der Gemeindeautonomie,
+Beschwerden wegen Verletzung der Gemeindeautonomie;
 1) SR 272
 2) GS 29.677, SGS 175
 3) SR 281.1
@@ -448,37 +447,37 @@ Zulässigkeit
 1
 Angefochten werden können:
 a.
-Kantonale Vorschriften in Erlassen unterhalb der Gesetzesstufe, insbesondere
+kantonale Vorschriften in Erlassen unterhalb der Gesetzesstufe, insbesondere:
 1.
-Dekrete des Landrates,
+Dekrete des Landrates;
 2.
-Verordnungen des Regierungsrates,
+Verordnungen des Regierungsrates;
 *
 3.
 ...
-b. * Erlasse der Gemeinden,
+b. * Erlasse der Gemeinden;
 c.
 Erlasse der Landeskirchen und anderer Träger öffentlicher Aufgaben.
 2
 Nicht angefochten werden können:
 a.
-Verfassungsbestimmungen,
+Verfassungsbestimmungen;
 b.
-Gesetze,
+Gesetze;
 c.
-Staatsverträge,
+Staatsverträge;
 d.
-Richtpläne,
+Richtpläne;
 *
 e.
-Kantonale und kommunale Nutzungspläne mit den dazugehörigen Zonenreglementen.
+kantonale und kommunale Nutzungspläne mit den dazugehörigen Zonenreglementen.
 § 28 *
 Beschwerdebefugnis
 1
 Zur Beschwerde sind befugt:
 a.
 jede Person, auf die der angefochtene Erlass künftig einmal angewendet
-werden könnte.
+werden könnte;
 b.
 die obersten Verwaltungsbehörden des Kantons und der Gemeinden, der
 Landeskirchen und anderer Träger öffentlicher Aufgaben, wenn der
@@ -544,27 +543,28 @@ GS 31.847
 
 271
 
-4
-
 Ohne dass der Instanzenzug ausgeschöpft werden muss, ist die Beschwerde
 auch zulässig gegen die Verweigerung oder Verzögerung von Verfügungen,
 Entscheiden oder Beschlüssen, die in die Kompetenz der Behörden und Gerichte im Sinne der Absätze 1 und 2 fallen.
 5
-Im weiteren ist die Beschwerde unzulässig gegen:
+Im Weiteren ist die Beschwerde unzulässig gegen:
 a.
-Beschlüsse des Landrates über Begnadigung und Amnestie,
+Beschlüsse des Landrates über Begnadigung und Amnestie;
 b. * ...
 c.
-Beschlüsse des Landrates über den jährlichen Voranschlag,
+Beschlüsse des Landrates über den jährlichen Voranschlag;
 d.
-Beschlüsse des Landrates über Planungen,
+Beschlüsse des Landrates über Planungen;
 e.
-Urteile der Gerichte in Zivil- und Strafsachen,
+Urteile der Gerichte in Zivil- und Strafsachen;
 f.
-Entscheide der Aufsichtsbehörde über Schuldbetreibung und Konkurs,
-g. * Entscheide der Beschwerdeinstanz im Sinne von Artikel 20 StPO1)
-(§ 15 Absatz 2 EG StPO}}),
-h. * Nutzungspläne des Kantons und der Gemeinden.
+Entscheide der Aufsichtsbehörde über Schuldbetreibung und Konkurs;
+g. * Entscheide der Beschwerdeinstanz im Sinne von Art. 20 StPO1) (§ 15 Absatz 2 EG StPO2));
+*
+h.
+Nutzungspläne des Kantons und der Gemeinden.
+4
+
 § 33
 Beschwerdebefugnis
 1
@@ -591,6 +591,7 @@ Die Rüge der Verletzung verfassungsmässiger Rechte wird vom Verwaltungsbzw. Ve
 verwaltungsrechtlicher bzw. sozialversicherungsrechtlicher Natur ist.
 
 1) SR 312.0
+2) GS 37.0085, SGS 250
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -606,11 +607,11 @@ Zulässigkeit und Umfang der Beurteilung
 1
 Wegen Verletzung der Volksrechte kann beim Verfassungsgericht Beschwerde erhoben werden. Gerügt werden kann insbesondere:
 a.
-die Verletzung des Stimmrechts,
+die Verletzung des Stimmrechts;
 b.
-die mangelhafte Vorbereitung und Durchführung von Wahlen und Abstimmungen,
+die mangelhafte Vorbereitung und Durchführung von Wahlen und Abstimmungen;
 c.
-die Missachtung von Volksbegehren durch den Landrat,
+die Missachtung von Volksbegehren durch den Landrat;
 d.
 die unzulässige Übertragung von Befugnissen des Volkes auf andere Organe.
 2
@@ -627,7 +628,7 @@ c.
 Verfügungen der Landeskanzlei nach dem Gesetz über die politischen
 Rechte1);
 d.
-sonstige Handlungen und Unterlassungen des Landrates und des Regierungsrates, sofern ein Anfechtungsobjekt gemäss Buchstaben a–c dieses
+sonstige Handlungen und Unterlassungen des Landrates und des Regierungsrates, sofern ein Anfechtungsobjekt gemäss Buchstaben a-c dieses
 Absatzes fehlt.
 4
 Nicht angefochten werden kann die Dringlicherklärung eines Gesetzes.
@@ -715,17 +716,17 @@ Die Beschwerde ist auch zulässig gegen Verfügungen und Entscheide anderer Beh�
 Zwischenverfügungen können selbständig mit der verwaltungsgerichtlichen
 Beschwerde angefochten werden, wenn sie zum Gegenstand haben: *
 a.
-die Zuständigkeit,
+die Zuständigkeit;
 b.
-den Ausstand,
+den Ausstand;
 c.
-die Auskunfts- oder Editionspflicht,
+die Auskunfts- oder Editionspflicht;
 d.
-die Verweigerung der Akteneinsicht,
+die Verweigerung der Akteneinsicht;
 e.
-die Nichtabnahme gefährdeter Beweise,
+die Nichtabnahme gefährdeter Beweise;
 f.
-vorsorgliche Massnahmen und den Entzug sowie die Erteilung der aufschiebenden Wirkung,
+vorsorgliche Massnahmen und den Entzug sowie die Erteilung der aufschiebenden Wirkung;
 g.
 die Verweigerung der unentgeltlichen Rechtspflege.
 3
@@ -735,10 +736,11 @@ Unzulässigkeit
 1
 Die Beschwerde ist unzulässig in den Fällen, in denen das Bundesrecht die
 Anfechtung von Verfügungen letztinstanzlicher kantonaler Behörden zulässt: *
-a. * beim Bundesverwaltungsgericht,
+a. * beim Bundesverwaltungsgericht;
 b. * bei einer Bundesverwaltungsbehörde.
 2
-Mit Ausnahme der Streitigkeiten über zivilrechtliche Ansprüche und Verpflichtungen im Sinne von Artikel 6 EMRK 1) ist die Beschwerde im weiteren unzulässig gegen:
+Mit Ausnahme der Streitigkeiten über zivilrechtliche Ansprüche und Verpflichtungen im Sinne von Art. 6 EMRK1) ist die Beschwerde im weiteren unzulässig
+gegen:
 a.
 Verfügungen und Entscheide zur Wahrung der gestörten öffentlichen Ordnung;
 b. * die Genehmigung von Erlassen der Gemeinden;
@@ -775,7 +777,8 @@ Missbrauch des Ermessens;
 b.
 unrichtige oder unvollständige Feststellung des Sachverhalts;
 c. * Unangemessenheit von Entscheiden über Nachbetreuung und ambulante
-Massnahmen sowie von Disziplinarmassnahmen gegenüber auf Amtsperiode Gewählten.
+Massnahmen, von Disziplinarmassnahmen gegenüber auf Amtsperiode
+Gewählten sowie von Verfügungen gemäss § 7 Absatz 1bis des Haftungsgesetzes vom 24. April 20081).
 2
 Mit der Beschwerde in Steuersachen können alle Mängel des angefochtenen
 Entscheids und des vorangegangenen Verfahrens gerügt werden.
@@ -799,9 +802,8 @@ Zur Beschwerde sind befugt:
 a.
 wer durch die angefochtene Verfügung oder den angefochtenen Entscheid berührt ist und ein schutzwürdiges Interesse an der Änderung oder
 Aufhebung hat;
-b.
-jede andere Person, Organisation oder Behörde, die durch besondere
-Vorschrift zur Beschwerde ermächtigt ist;
+
+1) GS 36.0732, SGS 105
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -811,8 +813,11 @@ GS 31.847
 
 271
 
-c.
+b.
 
+jede andere Person, Organisation oder Behörde, die durch besondere
+Vorschrift zur Beschwerde ermächtigt ist;
+c.
 die vollziehende Behörde der Gemeinde bei Verfügungen und Entscheiden letztinstanzlicher Verwaltungsbehörden des Kantons.
 2
 Zur Anfechtung von regierungsrätlichen Entscheiden betreffend kommunale
@@ -836,17 +841,17 @@ Zulässigkeit
 1
 Das Kantonsgericht beurteilt auf Klage hin als einzige Instanz: *
 a.
-Streitigkeiten aus öffentlich-rechtlichen Verträgen und Konzessionen,
+Streitigkeiten aus öffentlich-rechtlichen Verträgen und Konzessionen;
 b.
-vermögensrechtliche Ansprüche aus öffentlichem Recht.
+vermögensrechtliche Ansprüche aus öffentlichem Recht;
 c. * Haftungsforderungen Dritter nach Massgabe des Bundesrechts und nach
 dem Haftungsgesetz vom 24. April 20081).
 2
-Die Klage ist unzulässig,
+Die Klage ist unzulässig:
 a.
-wenn die zuständige Behörde eine Verfügung erlassen hat, die der Verwaltungs- oder Verwaltungsgerichtsbeschwerde unterliegt, oder
+wenn die zuständige Behörde eine Verfügung erlassen hat, die der Verwaltungs- oder Verwaltungsgerichtsbeschwerde unterliegt; oder
 b. * ...
-c. * bei Streitigkeiten aus öffentlich-rechtlichen Arbeitsverträgen.
+c. * bei Streitigkeiten aus öffentlich-rechtlichen Arbeitsverträgen;
 d. * bei Streitigkeiten aus öffentlich-rechtlichen Verträgen im Zusammenhang
 mit Erschliessungsabgaben.
 
@@ -877,7 +882,7 @@ Kostenregelung und bei der Zusprechung einer Parteientschädigung berücksichtig
 § 53
 Umfang der Beurteilung
 1
-Das Gericht würdigt die Vorbringen der Parteien in tatsächlicher und rechtlicher Hinsicht nach pflichtgemässem Ermessen.
+Das Gericht würdigt die Vorbringen der Parteien in tatsächlicher und rechtli cher Hinsicht nach pflichtgemässem Ermessen.
 
 4 Verfahren in Sozialversicherungssachen
 
@@ -889,15 +894,16 @@ Das Kantonsgericht beurteilt als Versicherungsgericht als einzige gerichtliche
 Instanz des Kantons folgende bundesrechtliche Streitigkeiten:
 a.
 Beschwerden gegen Einspracheentscheide der Versicherungsträger oder
-gegen Verfügungen der Versicherungsträger, gegen welche eine Einsprache ausgeschlossen ist, gemäss Artikel 56 des Bundesgesetzes vom 6.
-Oktober 20001) über den Allgemeinen Teil des Sozialversicherungsrechts
+gegen Verfügungen der Versicherungsträger, gegen welche eine Einsprache ausgeschlossen ist, gemäss Art. 56 des Bundesgesetzes vom 6. Oktober 20001) über den Allgemeinen Teil des Sozialversicherungsrechts
 (ATSG);
 b.
-Beschwerden gegen Verfügungen der kantonalen IV-Stelle gemäss Artikel 69 Absatz 1 Buchstabe a des Bundesgesetzes vom 19. Juni 19592)
+Beschwerden gegen Verfügungen der kantonalen IV-Stelle gemäss
+Art. 69 Absatz 1 Buchstabe a des Bundesgesetzes vom 19. Juni 1959 2)
 über die Invalidenversicherung (IVG);
 c.
-Streitigkeiten zwischen Vorsorgeeinrichtungen, Arbeitgebern und Anspruchsberechtigten gemäss Artikel 73 des Bundesgesetzes vom 25.
-Juni 19823) über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG);
+Streitigkeiten zwischen Vorsorgeeinrichtungen, Arbeitgebern und Anspruchsberechtigten gemäss Art. 73 des Bundesgesetzes vom 25. Juni
+19823) über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+(BVG);
 1) SR 830.1
 2) SR 831.20
 3) SR 831.40
@@ -924,7 +930,7 @@ KVG).
 § 55
 Präsidialentscheid
 1
-Streitigkeiten bis zu einem Streitwert von 10'000 Franken entscheidet die präsidierende Person der Abteilung Sozialversicherungsrecht des Kantonsgerichts
+Streitigkeiten bis zu einem Streitwert von CHF 10'000 entscheidet die präsidierende Person der Abteilung Sozialversicherungsrecht des Kantonsgerichts
 durch Präsidialentscheid. *
 2
 Der Landrat kann durch Dekret die Streitwertgrenze der Teuerung anpassen.
@@ -941,7 +947,7 @@ Vor dem Kantonsgericht können gerügt werden: *
 a. * Rechtsverletzungen einschliesslich Überschreitung, Unterschreitung oder
 Missbrauch des Ermessens;
 b.
-unrichtige oder unvollständige Feststellung des Sachverhalts,
+unrichtige oder unvollständige Feststellung des Sachverhalts;
 c.
 Unangemessenheit.
 § 57a * Beschwerdebefugnis
@@ -963,16 +969,16 @@ GS 32.474, SGS 362
 
 GS 31.847
 
-19
-
 271
+
+19
 
 § 57b * Fristen
 1
 Die Beschwerde ist vorbehältlich spezialgesetzlicher Bestimmungen des Bundesrechts innerhalb von 30 Tagen nach Eröffnung des Einspracheentscheides
 oder der Verfügung einzureichen.
 2
-Die Artikel 38 - 41 des Bundesgesetzes vom 6. Oktober 20001) über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) sind sinngemäss anwendbar.
+Die Art. 38-41 des Bundesgesetzes vom 6. Oktober 20001) über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) sind sinngemäss anwendbar.
 § 58 *
 
 Änderung der angefochtenen Verfügung oder des Einspracheentscheides
@@ -986,7 +992,7 @@ zur Stellungnahme sowie zum Rückzug der Beschwerde zu geben ist.
 Im Klageverfahren kann es der klagenden Partei mehr zusprechen, als diese
 verlangt hat, wobei den Parteien vorher Gelegenheit zur Stellungnahme zu geben ist.
 
-4.2 Verfahren vor Schiedsgericht (Artikel 89 KVG und Artikel 57 UVG) *
+4.2 Verfahren vor Schiedsgericht (Art. 89 KVG und Art. 57 UVG) *
 § 59
 Geltungsbereich
 1
@@ -996,8 +1002,9 @@ entscheidet ein Schiedsgericht von 3 Mitgliedern.
 § 60
 Zusammensetzung
 1
-Den Vorsitz führt die präsidierende Person der Abteilung Sozialversicherungsrecht des Kantonsgerichts. Jede Partei ernennt ein Mitglied des Schiedsgerichts. Die vorsitzende Person setzt für die Ernennung eine angemessene
-Frist. Verstreicht diese unbenützt, so bestimmt die vorsitzende Person die Mitglieder des Schiedsgerichts aus Vertretern bzw. Vertreterinnen der Parteien. *
+Den Vorsitz führt die präsidierende Person der Abteilung Sozialversicherungsrecht des Kantonsgerichts. Jede Partei ernennt 1 Mitglied des Schiedsgerichts. Die vorsitzende Person setzt für die Ernennung eine angemessene Frist.
+Verstreicht diese unbenützt, so bestimmt die vorsitzende Person die Mitglieder
+des Schiedsgerichts aus Vertreterinnen bzw. Vertretern der Parteien. *
 2
 Ein Gerichtsschreiber oder eine Gerichtsschreiberin der Abteilung Sozialversicherungsrecht des Kantonsgerichts führt das Protokoll und fertigt die Entscheide aus. Er oder sie hat beratende Stimme und kann Anträge stellen. *
 § 61
@@ -1045,7 +1052,7 @@ Die vorsitzende Person und der Gerichtsschreiber oder die Gerichtsschreiberin ü
 Änderung des Verantwortlichkeitsgesetzes
 1
 Das Gesetz vom 25. November 1851 1) für Verantwortlichkeit der Behörden
-und Beamten (Verantwortlichkeitsgesetz) wird wie folgt geändert: ...2)
+und Beamten (Verantwortlichkeitsgesetz) wird wie folgt geändert: ... 2)
 § 66
 Änderung des Gerichtsverfassungsgesetzes
 1
@@ -1072,7 +1079,7 @@ GS 31.847
 § 67
 Änderung des Jugendstrafrechtspflegegesetzes
 1
-Das Gesetz vom 1. Dezember 1980 1) über die Jugendstrafrechtspflege (Jugendstrafrechtspflegegesetz) wird wie folgt geändert: ...2)
+Das Gesetz vom 1. Dezember 1980 1) über die Jugendstrafrechtspflege (Jugendstrafrechtspflegegesetz) wird wie folgt geändert: ... 2)
 § 68
 Änderung des Steuer- und Finanzgesetzes
 1
@@ -1083,7 +1090,7 @@ geändert: ...4)
 Änderung des Enteignungsgesetzes
 1
 Das Gesetz vom 19. Juni 1950 5) über die Enteignung (Enteignungsgesetz)
-wird wie folgt geändert: ...6)
+wird wie folgt geändert: ... 6)
 § 70
 Änderung des Felderregulierungsgesetzes
 1
@@ -1092,12 +1099,12 @@ Das Gesetz vom 2. September 18957) betreffend Felderregulierungen und Anlegung v
 Änderung des Gemeindegesetzes
 1
 Das Gesetz vom 28. Mai 19709) über die Organisation und die Verwaltung der
-Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...10)
+Gemeinden (Gemeindegesetz) wird wie folgt geändert: ... 10)
 § 72
 Änderung des EG ZGB
 1
 Das Gesetz vom 30. Mai 1911 11) über die Einführung des Zivilgesetzbuches
-(EG ZGB) wird wie folgt geändert: ...12)
+(EG ZGB) wird wie folgt geändert: ... 12)
 § 73
 Änderung des Verwaltungsverfahrensgesetzes
 1
@@ -1128,16 +1135,16 @@ GS 31.847
 § 74
 Änderung des Pflegekindergesetzes
 1
-Das Pflegekindergesetz vom 22. April 19821) wird wie folgt geändert: ...2)
+Das Pflegekindergesetz vom 22. April 19821) wird wie folgt geändert: ... 2)
 
 § 75
 Änderung des EG OR
 1
-Das Gesetz vom 19. November 19813) über die Einführung des Obligationenrechts (EG OR) wird wie folgt geändert: ...4)
+Das Gesetz vom 19. November 19813) über die Einführung des Obligationenrechts (EG OR) wird wie folgt geändert: ... 4)
 § 76
 Änderung des Advokaturgesetzes
 1
-Das Advokaturgesetz vom 6. Dezember 19765) wird wie folgt geändert: ...6)
+Das Advokaturgesetz vom 6. Dezember 19765) wird wie folgt geändert: ... 6)
 § 77
 Aufhebung bisherigen Rechts
 1
@@ -1147,7 +1154,7 @@ das Gesetz vom 22. Juni 1959 7) über die Rechtspflege in Verwaltungsund Sozialv
 b.
 die Verordnung vom 13. Dezember 1984 8) über die Rechtspflege in Sozialversicherungssachen;
 c.
-das Gesetz vom 8. April 18789) betreffend die Patentierung der Geschäftsmänner (Schuldenboten) und die Erhöhung der von denselben zu
+das Gesetz vom 8. April 1878 9) betreffend die Patentierung der Geschäftsmänner (Schuldenboten) und die Erhöhung der von denselben zu
 leistenden Kaution;
 d.
 das Reglement vom 20. August 1878 10) zu dem Gesetz vom 8. April 1878
@@ -1159,9 +1166,9 @@ Für die bei Inkrafttreten dieses Gesetzes vor dem Verfassungs-, Verwaltungs-, u
 § 79
 Inkrafttreten
 1
-Der Regierungsrat beschliesst das Inkrafttreten11) dieses Gesetzes.
+Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes. 11)
 2
-Die Bestimmungen über das Verfahren in Sozialversicherungssachen bedürfen der Genehmigung des Bundesrates12).
+Die Bestimmungen über das Verfahren in Sozialversicherungssachen bedürfen der Genehmigung des Bundesrates.12)
 
 1) GS 28.145, SGS 853
 2) GS 31.869
@@ -2099,6 +2106,26 @@ Name und Inhalt geändert
 
 GS 2014.067
 
+22.09.2016
+
+01.02.2017
+
+§ 45 Abs. 1, lit. c.
+
+geändert
+
+GS 2016.075
+
+22.09.2016
+
+01.02.2017
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2016.075
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 31.847
@@ -2715,6 +2742,16 @@ geändert
 
 wg. GS 37.893
 
+§ 45 Abs. 1, lit. c.
+
+22.09.2016
+
+01.02.2017
+
+geändert
+
+GS 2016.075
+
 § 46
 
 22.02.2001
@@ -2915,16 +2952,6 @@ eingefügt
 
 GS 36.678
 
-§ 58
-
-24.01.2008
-
-01.08.2008
-
-totalrevidiert
-
-GS 36.678
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 31.847
@@ -2941,6 +2968,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 58
+
+24.01.2008
+
+01.08.2008
+
+totalrevidiert
+
+GS 36.678
 
 Titel 4.2
 
@@ -3018,11 +3055,22 @@ Anhang 1
 
 01.01.2015
 
-Name und Inhalt geändert
+Name und Inhalt geän-
 
 GS 2014.067
 
+dert
+Anhang 1
+
+22.09.2016
+
+01.02.2017
+
 * Änderungstabellen am Schluss des Erlasses
+
+Inhalt geändert
+
+GS 2016.075
 
 GS 31.847
 
@@ -3055,6 +3103,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+22.09.2016
+
+2016.075
+
+01.02.2017
+
+LRV 2016-072
 
 13.02.2014
 
@@ -3134,6 +3190,14 @@ LRV 2007-082
 
 01.08.2008
 
+24.01.2008
+
+36.579
+
+01.05.2008
+
+LRV 2007-129
+
 17.11.2005
 
 35.895
@@ -3181,3 +3245,5 @@ LRV 1997-125
 01.04.1998
 
 LRV 1996-177
+
+2
