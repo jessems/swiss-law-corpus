@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2017-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170123/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170123-it-pdf-a.pdf"
+version: "2017-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 23 gennaio 2017)
+del 18 novembre 2015 (Stato 1° febbraio 2017)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -268,8 +268,8 @@ Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
 14 gen. 2016 (RU 2016 55), del 30 mar. 2016 (RU 2016 1045), del 31 mar. 2016 (RU
 2016 1047), del 27 mag. 2016 (RU 2016 1661), dell’11 lug. 2016 (RU 2016 2557),
 dell’11 ago. 2016 (RU 2016 2911), dell’11 ott. 2016 (RU 2016 3437), del 13 ott. 2016
-(RU 2016 3441), del 3 nov. 2016 (RU 2016 3701), del 31 ott. 2016 (RU 2016 3697) e del
-4 gen. 2017, in vigore dal 23 gen. 2017 (RU 2017 107).
+(RU 2016 3441), del 3 nov. 2016 (RU 2016 3701), del 31 ott. 2016 (RU 2016 3697), del 4
+gen. 2017 (RU 2017 107) e del 30 gen. 2017, in vigore dal 1° feb. 2017 (RU 2017 471).
 
 4
 
@@ -293,8 +293,8 @@ relativa alle condizioni di polizia sanitaria e alla certificazione
 veterinaria cui è subordinata la reintroduzione di cavalli registrati per
 corse, competizioni e manifestazioni culturali dopo un’esportazione
 temporanea, GU L 86 del 6.4.1993, pag. 1; modificata da ultimo dalla
-decisione di esecuzione (UE) 2016/1775, GU L 271 del 6.10.2016,
-pag. 9.
+decisione di esecuzione (UE) 2017/99, GU L 16 del 20.01.2017,
+pag. 44.
 
 8.
 
@@ -344,9 +344,9 @@ e preparazioni di carni e che abroga la decisione 97/29/CE, GU L 240
 del 23.9.2000, pag. 19; modificata da ultimo dalla decisione di esecuzione (UE) 2016/1832, GU L 280 del 18.10.2016, pag. 13.
 
 13. Regolamento (CE) Regolamento (CE) n. 999/2001 del Parlamento europeo e del Conn. 999/2001
-siglio, del 22 maggio 2001, recante disposizioni per la prevenzione, il
-controllo e l’eradicazione di alcune encefalopatie spongiformi trasmissibili, GU L 147 del 31.5.2001, pag. 1; modificato da ultimo dal
-regolamento (UE) 2016/1396, GU L 225 del 19.8.2016, pag. 76.
+siglio, del 22 maggio 2001, recante disposizioni per la prevenzione,
+il controllo e l’eradicazione di alcune encefalopatie spongiformi trasmissibili, GU L 147 del 31.5.2001, pag. 1; modificato da ultimo dal
+regolamento (UE) 2017/110, GU L 18 del 24.01.2017, pag. 42.
 14. Regolamento (CE) Regolamento (CE) n. 178/2002 del Parlamento europeo e del Consin. 178/2002
 glio, del 28 gennaio 2002, che stabilisce i principi e i requisiti generali
 della legislazione alimentare, istituisce l’Autorità europea per la
@@ -432,7 +432,7 @@ stabilisce l’elenco dei paesi terzi e delle parti di territorio dei paesi
 terzi da cui gli Stati membri autorizzano le importazioni di equidi vivi
 nonché di sperma, ovuli ed embrioni della specie equina e che modifica le decisioni 93/195/CEE e 94/63/CE, GU L 73 dell’11.3.2004,
 pag. 1; modificata da ultimo dalla decisione di esecuzione (UE)
-2016/1899, GU L 293 del 28.10.2016, pag. 42.
+2017/99, GU L 16 del 20.01.2017, pag. 44.
 
 6
 
@@ -882,8 +882,8 @@ n. 743/2013
 Regolamento di esecuzione (UE) n. 743/2013 della Commissione, del
 31 luglio 2013, recante misure di protezione sulle importazioni di
 molluschi bivalvi originari della Turchia destinati al consumo umano,
-GU L 205 del 1.8.2013, pag. 1; modificato da ultimo dal regolamento
-di esecuzione (UE) 2015/1205, GU L 196 del 24.7.2015, pag. 2.
+GU L 205 dell’1.8.2013, pag. 1; modificato da ultimo dal regolamento
+di esecuzione (UE) 2017/129, GU L 21 del 25.01.2017, pag. 99.
 
 72. Decisione di
 esecuzione
@@ -904,37 +904,20 @@ esecuzione
 Decisione di esecuzione 2013/519/UE della Commissione, del
 21 ottobre 2013, che stabilisce l’elenco dei territori e dei paesi terzi da
 cui sono autorizzate le importazioni di cani, gatti e furetti e i modelli
-di certificati sanitari per tali importazioni, versione della GU L 281 del
-23.10.2013, pag. 20.
+di certificati sanitari per tali importazioni, GU L 281 del 23.10.2013,
+pag. 20; modificata da ultimo dalla decisione di esecuzione (UE)
+2017/98, GU L 16 del 20.01.2017, pag. 37.
 
-74. Regolamento (UE) Regolamento (UE) n. 1079/2013 della Commissione, del 31 ottobre
-n. 1079/2013
-2013, che fissa disposizioni transitorie per l’applicazione dei regolamenti (CE) n. 853/2004 e (CE) n. 854/2004 del Parlamento europeo e
-del Consiglio, versione della GU L 292 del 1.11.2013, pag. 10.
-75. ...
-76. ...
-77. ...
+74. a 77 ...
 78. Regolamento di
 esecuzione (UE)
 2015/262
-
-12
 
 Regolamento di esecuzione (UE) 2015/262 della Commissione, del
 17 febbraio 2015, recante disposizioni a norma delle direttive
 90/427/CEE e 2009/156/CE del Consiglio per quanto riguarda i
 metodi di identificazione degli equidi (regolamento sul passaporto
 equino), versione della GU L 59 del 3.3.2015, pag. 1.
-
-Importazione, transito ed esportazione di animali
-e prodotti animali nel traffico con Paesi terzi. O del DFI
-
-916.443.106
-
-Atto normativo di base UE
-
-Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
-date di pubblicazione
 
 79. Decisione di
 esecuzione (UE)
@@ -946,6 +929,18 @@ certificato sanitario per l’importazione nell’Unione di partite di
 animali vivi e di prodotti di origine animale dalla Nuova Zelanda e
 che abroga la decisione 2003/56/CE, versione della GU L 277 del
 22.10.2015, pag. 32.
+
+12
+
+Importazione, transito ed esportazione di animali
+e prodotti animali nel traffico con Paesi terzi. O del DFI
+
+916.443.106
+
+Atto normativo di base UE
+
+Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
+date di pubblicazione
 
 80. Decisione di
 esecuzione (UE)
