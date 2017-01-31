@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "840.110"
 title: "Verordnung zum Brandschutzgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/52129/de"
+version: "2017-02-01"
+source: "https://www.lexfind.ch/tolv/52136/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9825"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 840.110
 
 Verordnung zum Brandschutzgesetz
-Vom 26. Oktober 2010 (Stand 1. Januar 2015)
+Vom 26. Oktober 2010 (Stand 1. Februar 2017)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 26. Oktober 2010
@@ -22,10 +22,8 @@ von der Regierung erlassen am 26. Oktober 2010
 Art. 1
 Brandschutzvorschriften
 1
-Als verbindliche Vorschriften für den vorbeugenden Brandschutz gelten die Brandschutzvorschriften der Vereinigung Kantonaler Feuerversicherungen, die von ihr für
-verbindlich erklärten Richtlinien und Leitsätze von Fachorganisationen sowie die
-von der Gebäudeversicherung erlassenen Weisungen gemäss Anhang 1 in der jeweils
-aktuellen Fassung.
+Als verbindliche Vorschriften für den vorbeugenden Brandschutz gelten die Brandschutzvorschriften der Vereinigung Kantonaler Feuerversicherungen gemäss Anhang
+1 in der jeweils aktuellen Fassung. *
 Art. 2
 
 Definition
@@ -45,6 +43,7 @@ f) * ebenerdige Gastwirtschaftsbetriebe und Verkaufsräume mit einer Belegung bi
 maximal 100 Personen;
 g) * Gebäude mit geringen Abmessungen;
 h) * Nebenbauten (z.B. Gartenhäuser, Velounterstände, Kleintierställe, Kleinlager);
+i) * technische Brandschutzeinrichtungen und haustechnische Anlagen für die Gebäude und Anlagen gemäss Litera a bis h.
 1)
 
 BR 110.100
@@ -54,10 +53,6 @@ BR 110.100
 1
 
 840.110
-i) *
-
-technische Brandschutzeinrichtungen und haustechnische Anlagen für die Gebäude und Anlagen gemäss Litera a bis h.
-
 Art. 3
 2. Gebäude und Anlagen mit besonderer Gefährdung
 1
@@ -67,12 +62,12 @@ Gebäude und Anlagen, die nicht in Artikel 2 aufgeführt sind;
 b)
 Gebäude und Anlagen, die von den Standardmassnahmen der Brandschutznorm und den Brandschutzrichtlinien der Vereinigung Kantonaler Feuerversicherungen abweichen.
 
-1.2. BRANDSCHUTZBEWILLIGUNG
+1.2. FEUERPOLIZEILICHE BEWILLIGUNG *
 Art. 4
 Veranstaltungen mit besonderer Gefährdung
 1
-Veranstaltungen mit besonderer Gefährdung für Personen, Tiere, Sachen und die
-Umwelt sind insbesondere:
+Veranstaltungen mit besonderer Gefährdung für Personen, Tiere und Sachen sind
+insbesondere: *
 a)
 Anlässe mit einer Personenbelegung, welche die für die Festlegung der erforderlichen Fluchtwege massgebende Personenbelegung der Räume übersteigt;
 b)
@@ -111,8 +106,8 @@ Gebinden oder Tanks bis 250 000 Liter je Gebäude.
 Art. 7
 Übertragung Brandschutztätigkeit
 1
-Für die Entschädigung der Gebäudeversicherung für Leistungen, welche im Auftrag der Gemeinde erbracht werden, gelten die Verrechnungsansätze des Kantons für
-Dienstleistungen an Dritte.
+Leistungen, welche die Gebäudeversicherung im Auftrag der Gemeinde erbringt,
+werden der Gemeinde gemäss den Verrechnungsansätzen des Kantons für Dienstleistungen an Dritte in Rechnung gestellt. *
 
 1.3. BRANDSCHUTZKONTROLLEN
 Art. 8
@@ -165,25 +160,21 @@ Art. 10
 2. Kontrollperioden
 1
 Alle zwei Jahre sind zu kontrollieren:
-a)
-Gebäude, welche feuer- und explosionsgefährdet sind;
-b) * Verkaufsgeschäfte mit einer gesamten, brandabschnittsmässig zusammenhängenden Fläche von mehr als 2400 m².
+a) * Gebäude, welche feuer- und explosionsgefährdet sind.
+b) * …
 c) * …
 d) * …
 e) * …
 2
 Alle fünf Jahre sind zu kontrollieren:
-a) * Beherbergungsbetriebe wie Krankenhäuser, Alters- und Pflegeheime, in denen
-dauernd oder vorübergehend 20 oder mehr Personen aufgenommen werden,
-die auf fremde Hilfe angewiesen sind;
-b) * Beherbergungsbetriebe wie Hotels, Pensionen und Ferienheime, in denen dauernd oder vorübergehend 20 oder mehr Personen aufgenommen werden, die
-nicht auf fremde Hilfe angewiesen sind;
-c) * abgelegene, nicht vollständig erschlossene Beherbergungsbetriebe, in denen
-dauernd oder vorübergehend 20 oder mehr berggängige Personen aufgenommen werden;
+a) * Beherbergungsbetriebe, in denen dauernd oder vorübergehend 20 oder mehr
+Personen aufgenommen werden;
+b) * …
+c) * …
 d) * Hochhäuser mit mehr als 30 m Gesamthöhe;
 e) * landwirtschaftliche Ökonomie- und Betriebsbauten mit einem Rauminhalt von
 mehr als 3000 m³;
-f) * Verkaufsgeschäfte mit einer gesamten brandabschnittsmässig zusammenhängenden Fläche von mehr als 1200 bis 2400 m²;
+f) * Verkaufsgeschäfte mit einer gesamten brandabschnittsmässig zusammenhängenden Fläche von mehr als 1200 m²;
 g) * Verkaufsräume mit einer Verkaufsfläche von mehr als 600 bis 1200 m²;
 h) * Räume mit grosser Personenbelegung, in denen sich mehr als 300 Personen
 aufhalten können, insbesondere Mehrzweck-, Sport-, und Ausstellungshallen,
@@ -207,6 +198,7 @@ mangelhafter brandschutztechnischer Ordnung verkleinern.
 5
 Die Brandschutzbehörde kann Dritte mit den erforderlichen Kenntnissen mit der
 Kontrolle beauftragen.
+
 4
 
 840.110
@@ -228,7 +220,9 @@ Mit der Aufwandentschädigung werden die objektbezogenen Reinigungskosten
 einschliesslich Benutzung von Geräten, Werkzeugen und Maschinen, die Beratung,
 die Administration sowie die allfälligen Aufwendungen für die Meldung von Brandschutzmängeln abgegolten.
 4
-Der maximal verrechenbare Aufwand wird in Anhang 3 geregelt. Die Zeitaufwandvorgaben entsprechen dem durchschnittlichen Aufwand bei einem normalen Verschmutzungsgrad.
+Der maximal verrechenbare Zeitaufwand und der Entschädigungssatz werden in
+Anhang 3 geregelt. Die Zeitaufwandvorgaben entsprechen dem durchschnittlichen
+Aufwand bei einem normalen Verschmutzungsgrad. *
 
 2. Feuerwehrwesen
 2.1. GEBÄUDEVERSICHERUNG
@@ -249,8 +243,7 @@ flächendeckendem Mannschaftsalarmierungssystem;
 e)
 die konzeptionelle Planung der Organisation des Feuerwehrwesens und die
 Koordination bei der Umsetzung auf kommunaler Ebene;
-f)
-den Abschluss von Stützpunktverträgen mit den Trägern der Stützpunktfeuerwehren im Auftrag des Kantons;
+f) * den Abschluss von Leistungsvereinbarungen mit den Infrastrukturbetreiberinnen und Infrastrukturbetreibern sowie mit den Trägern der Stützpunktfeuerwehren;
 g)
 die gemeinsame Beschaffung von Geräten und Mitteln.
 
@@ -299,25 +292,23 @@ Die Gemeinden haben sich dem Mannschaftsalarmierungssystem der Gebäudeversicher
 Art. 16
 Vorsorgliche Einsatzplanung
 1
-Die Gemeinden haben die Feuer-, Umwelt- und Elementargefahren in ihrem Einsatzgebiet zu beurteilen und den Risiken entsprechende Einsatzpläne zu erstellen.
-Für hohe Risiken sind spezielle Einsatzpläne zu erstellen. Die Einsatzpläne sind zu
-beüben.
+Die Gemeinden haben die Feuer-, Umwelt- und Elementargefahren in ihrem Einsatzgebiet zu beurteilen und den Risiken entsprechende Einsatzpläne der Feuerwehren zu erstellen. Für hohe Risiken sind spezielle Einsatzpläne zu erstellen. Die Einsatzpläne sind zu beüben. *
 Art. 17
 Schadenplatzorganisation
 1
-Der Einsatzleiter Feuerwehr ist auf dem Schadenplatz für den Bereich Feuerwehr
-zuständig. Er kann bei Einsätzen, welche spezielle Fachkenntnisse erfordern, Sachverständige anfordern. Der Einsatzleiter Feuerwehr ist Teil der Gesamteinsatzleitung.
+Die Einsatzleitung Feuerwehr ist auf dem Schadenplatz für den Bereich Feuerwehr
+zuständig. Sie kann bei Einsätzen, welche spezielle Fachkenntnisse erfordern, Sachverständige anfordern. Die Einsatzleitung Feuerwehr ist Teil der Gesamteinsatzleitung. *
 2
-Nach Abschluss des Feuerwehreinsatzes übergibt er die Verantwortung über den
-Schadenplatz im Bereich Feuerwehr der Polizei.
+Nach Abschluss des Feuerwehreinsatzes übergibt sie die Verantwortung über den
+Schadenplatz im Bereich Feuerwehr der Polizei. *
 6
 
 840.110
 3
 
-Der Einsatzleiter Feuerwehr kann die Räumung des Schadenplatzes veranlassen,
+Die Einsatzleitung Feuerwehr kann die Räumung des Schadenplatzes veranlassen,
 soweit dies für das vollständige Löschen des Feuers oder für die Beseitigung von
-Gefahren für Menschen, Tiere, Umwelt oder Sachwerte notwendig ist. Weitergehende Aufräumarbeiten sind mit der Gebäudeversicherung und der Polizei abzusprechen.
+Gefahren für Menschen, Tiere, Umwelt oder Sachwerte notwendig ist. Weitergehende Aufräumarbeiten sind mit der Gebäudeversicherung und der Polizei abzusprechen. *
 Art. 18
 Sorgfaltspflicht
 1
@@ -334,7 +325,7 @@ Die Einsatzbereitschaft der Feuerwehr muss auch während eines Ereignisses siche
 Art. 20
 Auflagen
 1
-Die Beitragsempfänger oder dessen Rechtsnachfolger haben die Anlagen, Einrichtungen, Fahrzeuge, Geräte und Gebäude
+Die Beitragsempfänger oder deren Rechtsnachfolger haben die Anlagen, Einrichtungen, Fahrzeuge, Geräte und Gebäude: *
 a)
 einwandfrei zu unterhalten;
 b)
@@ -359,15 +350,14 @@ Art. 23
 Beitragsberechtigte Massnahmen
 1
 Beitragsberechtigte Brandschutzmassnahmen sind die Anschaffung und Montage
-von Brandmelde-, Sprinkler- und Blitzschutzanlagen, die von Vereinigung Kantonaler Feuerversicherungen anerkannt sind.
+von Brandmelde- und Sprinkleranlagen sowie Blitzschutzsystemen, die den Brandschutzvorschriften entsprechen. *
 2
 Beiträge werden nur für Gebäude ausgerichtet, die dem Versicherungsobligatorium
 unterstehen.
 3
 Keine Beiträge ausgerichtet werden:
-a)
-für Anlagen, die feuerpolizeilich vorgeschrieben sind oder als Ersatz für eine
-andere Brandschutzmassnahme errichtet werden;
+a) * für Anlagen, die in den Brandschutzvorschriften vorgeschrieben sind oder als
+Ersatz für eine andere Brandschutzmassnahme errichtet werden;
 b)
 für Anlagen, die betriebsnotwendig sind oder der Überwachung und dem
 Schutz von technischen Einrichtungen dienen.
@@ -391,20 +381,17 @@ Gemeindefeuerwehren
 1.
 Grundbeitrag Feuerwehrmagazine: 15 Prozent; Übrige Investitionen: 20
 Prozent
-2.
-Zusatzbeitrag nach finanzieller Leistungsfähigkeit: 0 – 10 Prozent
+2. * …
 b)
 Interkommunale Feuerwehren
 1.
 Grundbeitrag Feuerwehrmagazine: 15 Prozent; Übrige Investitionen: 20
 Prozent
-2.
-Zusatzbeitrag nach finanzieller Leistungsfähigkeit: 0 – 10 Prozent
-3.
-Verbandszuschlag: 2.5 – 7.5 Prozent. Der Verbandszuschlag wird nach
+2. * …
+3. * Verbandszuschlag: 2,5 – 7,5 Prozent. Der Verbandszuschlag wird nach
 Zweckmässigkeit der Investitionen für die Erhöhung der Einsatzbereitschaft abgestuft. Der Beitrag kann an neu gegründete interkommunale
-Feuerwehren während maximal drei Jahren um bis zu 20 Prozent auf
-höchstens 50 Prozent erhöht werden.
+Feuerwehren während maximal drei Jahren um bis zu 20 Prozent erhöht
+werden.
 c)
 Betriebsfeuerwehren
 1.
@@ -414,9 +401,14 @@ Feuerwehrmagazine: 15 Prozent
 8
 
 840.110
+d) * Sammelbeschaffungen durch die Gebäudeversicherung
+1.
+Beteiligen sich die Feuerwehren an Sammelbeschaffungen der Gebäudeversicherung, kann der Gesamtbeitrag auf höchstens 50 Prozent erhöht werden.
+1bis
+Die übrigen betriebsnotwendigen Anschaffungen, die nicht in der von der Gebäudeversicherung definierten Liste der betriebstechnisch notwendigen Investitionen
+aufgeführt sind, werden mit einer von der Gebäudeversicherung festgelegten jährlichen Pauschale abgegolten. *
 2
-
-Der Zusatzbeitrag an die Feuerwehren wird ausschliesslich Gemeinden mit durchschnittlicher oder schwacher finanzieller Leistungsfähigkeit gewährt.
+…*
 3
 Feuerwehren von fusionierten Gemeinden gelten während drei Jahren nach der Fu sion als interkommunale Feuerwehren.
 Art. 26
@@ -449,20 +441,22 @@ Beitragsvoraussetzungen
 Löschwasserversorgungen sind beitragsberechtigt, wenn sie bezüglich Menge und
 Druck dem Bedarf der Feuerwehr und der Löschanlagen in Gebäuden genügen.
 2
-Für Wasserverteilnetzanlagen mit den notwendigen Überflurhydranten werden Beiträge ab Nennweite 100 Millimeter gewährt. Ab Nennweite 100 Millimeter bis
-Nennweite 200 Millimeter wird der volle Beitrag geleistet, ab Nennweite 200 Milli meter wird der Beitrag anteilig im Verhältnis von Löschwasser- zu Brauchwassernutzung der Wasserversorgung geleistet.
+Für Wasserverteilnetzanlagen mit den notwendigen Überflurhydranten werden Beiträge ab einem Innendurchmesser von100 Millimeter gewährt. Ab einem Innendurchmesser von 100 Millimeter bis zu einem Innendurchmesser von 200 Millimeter
+wird der volle Beitrag geleistet, ab einem Innendurchmesser von 200 Millimeter
+wird der Beitrag anteilig im Verhältnis von Löschwasser- zu Brauchwassernutzung
+der Wasserversorgung geleistet. *
+
+9
+
+840.110
 3
+
 Die Anforderungen an die Ausgestaltung der Löschwasserversorgung sind in Erhaltungszonen, für ständig bewohnte Gebäude ausserhalb des Baugebietes und für
 Landwirtschaftgebäude so festzulegen, dass die daraus entstehenden Kosten den
 Gemeinden beziehungsweise den betroffenen Gebäudeeigentümern zugemutet werden können.
 4
 Hydrantenanlagen sind beitragsberechtigt, wenn sie nach den schweizweit anerkannten Normen erstellt werden.
-
-9
-
-840.110
 5
-
 Erneuerungsinvestitionen sind beitragsberechtigt, wenn die Anlage die in den
 Richtlinien des Schweizerischen Vereins des Gas- und Wasserfaches festgelegte
 Betriebsdauer erreicht hat. Die Gebäudeversicherung kann in begründeten Fällen
@@ -470,28 +464,35 @@ auch Beiträge an die Erneuerung von Anlagen gewähren, welche die in den Richtl
 Art. 29
 Beiträge
 1
-Die Gebäudeversicherung leistet an die anrechenbaren Erstellungskosten von
-Löschwasserversorgungsanlagen folgende Beiträge:
-a)
-Erstinvestitionen
+Die Gebäudeversicherung leistet an die anrechenbaren Erstellungskosten und an
+die Betriebskosten von Löschwasserversorgungsanlagen folgende Beiträge: *
+a) * Neuinvestitionen
 1.
 Grundbeitrag: 15 Prozent
-2.
-Zusatzbeitrag nach finanzieller Leistungsfähigkeit: 0 – 10 Prozent
-b)
-Erneuerungsinvestitionen
+2. * …
+b) * Ersatzinvestitionen
 1.
 Grundbeitrag: 10 Prozent
+2. * …
+c) * Betriebsbeiträge
+1.
+Grundbeitrag: 2500 Franken;
 2.
-Zusatzbeitrag nach finanzieller Leistungsfähigkeit: 0 – 10 Prozent
+Zusatzbeitrag: 4 Franken pro Million Versicherungssumme der Gebäude.
 2
-Der Zusatzbeitrag wird ausschliesslich Gemeinden mit durchschnittlicher oder
-schwacher finanzieller Leistungsfähigkeit gewährt.
+…*
 3
 Für Gebiete mit geringer baulicher Entwicklung und für Bauten ausserhalb der
 Baugebiete, ausgenommen landwirtschaftliche Ökonomie- und Betriebsbauten mit
-mehr als 3000 m³ umbautem Raum, dürfen die Beiträge zwei Prozent der Gebäude versicherungswerte nicht übersteigen.
+mehr als 3000 m³ umbautem Raum, dürfen die Investitionsbeiträge zwei Prozent der
+Gebäudeversicherungswerte nicht übersteigen. *
+4
+Die Gebäudeversicherung prüft periodisch alle fünf Jahre, ob die Löschwasserver sorgungen die Voraussetzungen nach Artikel 41 Absatz 3 des Gesetzes erfüllen. Bei
+festgestellten Mängel entfällt die Beitragsberechtigung bis zur Behebung der Mängel, mindestens aber für das betreffende Beitragsjahr. *
 
+10
+
+840.110
 4. Schlussbestimmungen
 Art. 30
 Inkrafttreten, Aufhebung bisherigen Rechts
@@ -514,13 +515,13 @@ Kaminfegertarif vom 17. Oktober 19955).
 4)
 5)
 
-10
-
 BR 840.100
 1. Januar 2011
 AGS 2000, 3906; BR 838.150
 AGS 1995, 3278; BR 838.200
 AGS 1995, 3449; BR 838.350
+
+11
 
 840.110
 
@@ -554,6 +555,41 @@ Beschluss
 16.12.2014
 16.12.2014
 16.12.2014
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+
+12
 
 Inkrafttreten
 01.01.2011
@@ -584,6 +620,39 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
 
 Element
 Erlass
@@ -614,6 +683,39 @@ Art. 10 Abs. 3, b)
 Art. 10 Abs. 3, c)
 Art. 10 Abs. 3, d)
 Anhang 1
+Art. 1 Abs. 1
+Titel 1.2.
+Art. 4 Abs. 1
+Art. 7 Abs. 1
+Art. 10 Abs. 1, a)
+Art. 10 Abs. 1, b)
+Art. 10 Abs. 2, a)
+Art. 10 Abs. 2, b)
+Art. 10 Abs. 2, c)
+Art. 10 Abs. 2, f)
+Art. 12 Abs. 4
+Art. 13 Abs. 1, f)
+Art. 16 Abs. 1
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 20 Abs. 1
+Art. 23 Abs. 1
+Art. 23 Abs. 3, a)
+Art. 25 Abs. 1, a), 2.
+Art. 25 Abs. 1, b), 2.
+Art. 25 Abs. 1, b), 3.
+Art. 25 Abs. 1, d)
+Art. 25 Abs. 1bis
+Art. 25 Abs. 2
+Art. 28 Abs. 2
+Art. 29 Abs. 1
+Art. 29 Abs. 1, a)
+Art. 29 Abs. 1, a), 2.
+Art. 29 Abs. 1, b)
+Art. 29 Abs. 1, b), 2.
+Art. 29 Abs. 1, c)
+Art. 29 Abs. 2
 
 Änderung
 Erstfassung
@@ -644,6 +746,39 @@ geändert
 geändert
 geändert
 Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+aufgehoben
 
 AGS Fundstelle
 2014-040
@@ -673,30 +808,112 @@ AGS Fundstelle
 2014-040
 2014-040
 2014-040
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
 
-11
+840.110
+Beschluss
+14.03.2017
+14.03.2017
+14.03.2017
+
+Inkrafttreten
+01.02.2017
+01.02.2017
+01.02.2017
+
+Element
+Art. 29 Abs. 3
+Art. 29 Abs. 4
+Anhang 1
+
+14.03.2017
+14.03.2017
+
+01.02.2017
+01.02.2017
+
+Anhang 2
+Anhang 3
+
+Änderung
+geändert
+eingefügt
+Name und Inhalt geändert
+Inhalt geändert
+Name und Inhalt geändert
+
+AGS Fundstelle
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+
+13
 
 840.110
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 1 Abs. 1
 Art. 2 Abs. 1, a)
 Art. 2 Abs. 1, b)
 Art. 2 Abs. 1, f)
 Art. 2 Abs. 1, g)
 Art. 2 Abs. 1, h)
 Art. 2 Abs. 1, i)
+Titel 1.2.
+Art. 4 Abs. 1
 Art. 4 Abs. 1, c)
+Art. 7 Abs. 1
+Art. 10 Abs. 1, a)
+Art. 10 Abs. 1, b)
 Art. 10 Abs. 1, b)
 Art. 10 Abs. 1, c)
 Art. 10 Abs. 1, d)
 Art. 10 Abs. 1, e)
 Art. 10 Abs. 2, a)
+Art. 10 Abs. 2, a)
 Art. 10 Abs. 2, b)
+Art. 10 Abs. 2, b)
+Art. 10 Abs. 2, c)
 Art. 10 Abs. 2, c)
 Art. 10 Abs. 2, d)
 Art. 10 Abs. 2, e)
+Art. 10 Abs. 2, f)
 Art. 10 Abs. 2, f)
 Art. 10 Abs. 2, g)
 Art. 10 Abs. 2, h)
@@ -707,12 +924,62 @@ Art. 10 Abs. 3, a)
 Art. 10 Abs. 3, b)
 Art. 10 Abs. 3, c)
 Art. 10 Abs. 3, d)
-Anhang 1
+Art. 12 Abs. 4
+Art. 13 Abs. 1, f)
+Art. 16 Abs. 1
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 20 Abs. 1
+Art. 23 Abs. 1
+Art. 23 Abs. 3, a)
+Art. 25 Abs. 1, a), 2.
+Art. 25 Abs. 1, b), 2.
+Art. 25 Abs. 1, b), 3.
+Art. 25 Abs. 1, d)
+Art. 25 Abs. 1bis
+Art. 25 Abs. 2
+Art. 28 Abs. 2
+Art. 29 Abs. 1
+Art. 29 Abs. 1, a)
+Art. 29 Abs. 1, a), 2.
+Art. 29 Abs. 1, b)
+Art. 29 Abs. 1, b), 2.
+Art. 29 Abs. 1, c)
+Art. 29 Abs. 2
+Art. 29 Abs. 3
 
-12
+14
 
 Beschluss
 26.10.2010
+14.03.2017
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+14.03.2017
+14.03.2017
+16.12.2014
+14.03.2017
+14.03.2017
+16.12.2014
+14.03.2017
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+14.03.2017
+16.12.2014
+14.03.2017
+16.12.2014
+14.03.2017
+16.12.2014
+16.12.2014
+16.12.2014
+14.03.2017
 16.12.2014
 16.12.2014
 16.12.2014
@@ -722,27 +989,60 @@ Beschluss
 16.12.2014
 16.12.2014
 16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
-16.12.2014
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
+14.03.2017
 
 Inkrafttreten
 01.01.2011
+01.02.2017
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.02.2017
+01.02.2017
+01.01.2015
+01.02.2017
+01.02.2017
+01.01.2015
+01.02.2017
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.02.2017
+01.01.2015
+01.02.2017
+01.01.2015
+01.02.2017
+01.01.2015
+01.01.2015
+01.01.2015
+01.02.2017
 01.01.2015
 01.01.2015
 01.01.2015
@@ -752,24 +1052,30 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
+01.02.2017
 
 Änderung
 Erstfassung
@@ -778,14 +1084,24 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
 geändert
 geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -799,9 +1115,59 @@ geändert
 geändert
 geändert
 geändert
-Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+geändert
 
 AGS Fundstelle
+2017-012
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2017-012
+2017-012
+2014-040
+2017-012
+2017-012
+2014-040
+2017-012
+2014-040
+2014-040
+2014-040
+2014-040
+2017-012
+2014-040
+2017-012
+2014-040
+2017-012
+2014-040
+2014-040
+2014-040
+2017-012
 2014-040
 2014-040
 2014-040
@@ -811,31 +1177,77 @@ AGS Fundstelle
 2014-040
 2014-040
 2014-040
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+2017-012
+
+840.110
+Element
+Art. 29 Abs. 4
+Anhang 1
+Anhang 1
+
+Beschluss
+14.03.2017
+16.12.2014
+14.03.2017
+
+Inkrafttreten
+01.02.2017
+01.01.2015
+01.02.2017
+
+Anhang 2
+Anhang 3
+
+14.03.2017
+14.03.2017
+
+01.02.2017
+01.02.2017
+
+Änderung
+eingefügt
+Inhalt geändert
+Name und Inhalt geändert
+Inhalt geändert
+Name und Inhalt geändert
+
+AGS Fundstelle
+2017-012
 2014-040
-2014-040
-2014-040
-2014-040
-2014-040
-2014-040
-2014-040
-2014-040
-2014-040
-2014-040
-2014-040
-2014-040
-2014-040
-2014-040
-2014-040
-2014-040
-2014-040
-2014-040
+2017-012
+2017-012
+2017-012
+
+15
 
 840.110-A1
 
-Anhang 1: Art. 1
-(Stand 1. Januar 2015)
+Anhang 1: Art. 1 Brandschutz
+(Stand 1. Februar 2017)
 
-1.
 Brandschutzvorschriften der Vereinigung Kantonaler
 Feuerversicherungen
 
@@ -887,36 +1299,13 @@ Anerkennungsverfahren, Nr. 28-15
 
 1
 
-840.110-A1
-
-2.
-–
-–
-–
-–
-–
-–
-
-2
-
-Weisungen der Gebäudeversicherung
-Weisung „Brandschutzorganisation in den Gemeinden“
-Weisung „Ausrichtung von Beiträgen an Brandmelde-, Feuerlösch- und Blitzschutzanlagen“
-Weisung „Brandschutz auf Baustellen“
-Weisung „Projektprüfung, Abnahme und periodische Kontrolle von Sprinkleranlagen“
-Weisung „Kontroll- und Reinigungsfristen von Feuerungsanlagen“
-Weisung „Pflichtenheft für Sicherheitsbeauftragte in Hotels, Heimen, Anstalten,
-Spitäler und dergleichen"
-
 840.110-A2
 
 Anhang 2: Art. 11 Feuerpolizei
-(Stand 1. Januar 2013)
+(Stand 1. Februar 2017)
 
-1.
+Feuerpolizeiliche Bewilligungsgebühren
 1
-
-Bewilligungsgebühren
 
 Für die Erteilung von Bewilligungen werden folgende Gebühren erhoben:
 a) Beherbergungsbetriebe,
@@ -971,29 +1360,17 @@ Fr. 100.– bis Fr.
 840.110-A2
 2
 
-In der Bewilligungsgebühr sind zusätzlich die Kosten für die Bau-, die Abnahmeund die erste Nachkontrolle enthalten. Für weitere Nachkontrollen werden Gebühren
-nach Zeitaufwand gemäss den Verrechnungsansätzen für Dienstleistungen der kantonalen Verwaltung an Dritte erhoben.
-
-2.
-
-Gebühren für periodische Kontrollen
-
-Für die Vornahme der periodischen Kontrollen gemäss Artikel 10 wird eine Gebühr
-nach Zeitaufwand gemäss den Verrechnungsansätzen für Dienstleistungen der kantonalen Verwaltung an Dritte erhoben.
-
-3.
-
-Kosten für Untersuchungen und Gutachten
-
-Die Kosten für Untersuchungen und Gutachten durch Fachstellen, die zur Abklärung
-von Bewilligungsgesuchen notwendig sind, sind von den Gesuchstellern zu tragen.
+In der Bewilligungsgebühr sind die Kosten für die Bau-, die Abnahme- und die
+erste Nachkontrolle enthalten. Für weitere Nachkontrollen werden Gebühren nach
+Zeitaufwand gemäss den Verrechnungsansätzen für Dienstleistungen der kantonalen
+Verwaltung an Dritte erhoben.
 
 2
 
 840.110-A3
 
-Anhang 3: Art. 12 Abs. 4: Kaminfegerwesen
-(Stand 1. Januar 2013)
+Anhang 3: Art. 12 Abs. 4 Kaminfegerwesen
+(Stand 1. Februar 2017)
 
 1.
 
@@ -1143,7 +1520,7 @@ Zuschlag für Bratöfen
 
 2.3.
 HEIZ-, SITZ-, TRAG-, KACHEL-, BADE-, BACKÖFEN
-UND DERGLEICHEN ANLAGEN
+UND ÄHNLICHE ANLAGEN
 Grundansatz inkl. 1 Zug
 Zuschlag für jeden weite- (2 Züge unter je 50 cm gelten als 1
 ren Zug
@@ -1171,7 +1548,6 @@ Zuschlag für Warmwasserund Boilereinbauten
 2.5.
 
 4 Minuten
-
 4 Minuten
 
 PLATTENHERDE
@@ -1204,15 +1580,15 @@ Verbrennungsluftventilator
 
 2.7.
 CHEMINÉES, RAUCHKAMMERN, RAUCHKÜCHEN
-UND DERGLEICHEN ANLAGEN
+UND ÄHNLICHE ANLAGEN
 nach Aufwand
 
 2.8.
 
 KAMINE UND VERBINDUNGSWEGE
 
-Bei Zentralheizungen (Ziff. 1) sind Kontrolle und Reinigung der Kamine und bis 3
-m lange Verbindungswege in der Vorgabezeit eingeschlossen. Längere Verbindungswege werden nach Pos. 8.4 verrechnet. Bei allen speziellen Zentralheizungen
+Bei Zentralheizungen (Ziff. 1) sind Kontrolle und Reinigung der Kamine und bis
+3 m lange Verbindungswege in der Vorgabezeit eingeschlossen. Längere Verbindungswege werden nach Pos. 8.4 verrechnet. Bei allen speziellen Zentralheizungen
 (Ziff. 2) und Einzelfeuerstellen (Ziff. 3–7) werden Kontrolle und Reinigung des
 Kamins und von über 1 m langen Verbindungswegen separat berechnet.
 
@@ -1252,7 +1628,7 @@ Feuerungs- und Rauchabzugsanlagen
 
 GEWERBLICHE FEUERUNGSANLAGEN
 
-Nicht der Raumheizung dienend, in gewerblichen, industriellen und dergleichen Betrieben
+Nicht der Raumheizung dienend, in gewerblichen, industriellen und ähnlichen Betrieben
 
 2.11.
 
@@ -1278,7 +1654,8 @@ Zeitaufwand und Grundtaxe abzurechnen.
 
 Entschädigungsansatz
 
-Der Entschädigungsansatz für Meister und Geselle beträgt 1.30 Franken pro Minute.
+Der Entschädigungsansatz für Meister und Geselle beträgt exklusiv Mehrwertsteuer
+1.33 Franken pro Minute.
 
 4.
 
@@ -1286,7 +1663,7 @@ Zuschläge
 
 4.1.
 REINIGUNG IN NICHT MIT MOTORFAHRZEUGEN
-ERREICHBAREN GEBÄUDE
+ERREICHBAREN GEBÄUDEN
 Bei Reinigungsarbeiten in Siedlungen abseits von mit Motorfahrzeugen erreichbaren
 beziehungsweise befahrbaren Strassen kann der entsprechende Fussweg nach Zeitaufwand verrechnet werden. Die Kosten für den Zeitaufwand zur Bewältigung des
 Fussweges sowie allfällige Fahrbewilligungsgebühren und Transportkosten sind auf
