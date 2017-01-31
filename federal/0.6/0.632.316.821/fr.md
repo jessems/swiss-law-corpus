@@ -4,8 +4,8 @@ sr: "0.632.316.821"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/605"
 title: "Accord de libre-échange du 17 décembre 2009 entre les États de l'AELE et la République de Serbie (avec annexes, prot. et décl.)"
 lang: "fr"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/605/20101001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-605-20101001-fr-pdf-a.pdf"
+version: "2017-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/605/20170201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-605-20170201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,37 +20,43 @@ Approuvé par l’Assemblée fédérale le 15 mars 20102
 Instrument de ratification suisse déposé le 15 avril 2010
 Entré en vigueur pour la Suisse le 1er octobre 2010
 
-(Etat le 1er octobre 2010)
+(Etat le 1er février 2017)
 
-Préambule
-L’Islande, la Principauté de Liechtenstein, le Royaume de Norvège,
+Préambule3
+L’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et
 la Confédération suisse
-(ci-après dénommés «les Etats de l’AELE»),
+(ci-après dénommés «Etats de l’AELE»),
 d’une part,
 et
-la République de Serbie
+la République de Serbie,
 (ci-après dénommée «Serbie»),
 d’autre part,
 ci-après dénommés individuellement «Partie» ou collectivement «Parties»:
 reconnaissant leur vœu commun de renforcer les liens entre les Etats de l’AELE,
-d’une part, et la Serbie, d’autre part, en établissant des relations étroites et durables,
-rappelant leur intention de participer activement au processus euro-méditerranéen
+d’une part, et la Serbie, d’autre part, en établissant des relations étroites et durables;
+rappelant leur intention de participer activement au processus euroméditerranéen
 d’intégration économique et exprimant leur disposition à coopérer pour chercher des
-voies et des moyens permettant de renforcer ce processus,
+voies et des moyens permettant de renforcer ce processus;
 réaffirmant leur attachement à la démocratie, aux droits de l’homme, aux libertés
 fondamentales et aux libertés politiques et économiques, conformément à leurs
-obligations régies par le droit international, y compris la Charte des Nations-Unies3
-et la Déclaration universelle des droits de l’homme,
-réaffirmant leur engagement pour le développement économique et social, la protection de la santé et de la sécurité, et le respect des droits fondamentaux des travailleurs, y compris les principes inscrits dans les conventions afférentes de l’Organisation internationale du travail (OIT),
-voulant créer de nouveaux emplois et améliorer la santé et le niveau de vie sur leurs
-territoires respectifs,
+obligations découlant du droit international, y compris la Charte des Nations Unies4
+et la Déclaration universelle des droits de l’homme;
+réaffirmant leur attachement à atteindre l’objectif du développement durable et
+reconnaissant l’importance de la cohérence et du soutien réciproque des politiques
+commerciales, environnementales et du travail à cet égard;
+réaffirmant leurs droits et obligations en vertu d’accords environnementaux multilatéraux auxquels ils sont parties, ainsi que le respect des droits fondamentaux des
+travailleurs, y compris les principes inscrits dans les conventions pertinentes de
 
 RO 2010 4137; FF 2010 415
 1
-Traduction du texte original anglais.
+Texte original anglais.
 2
-Art. 1 al. 1 let. a de l'AF du 15 mars 2010 (RO 2010 4135).
+Art. 1 al. 1 let. a de l’AF du 15 mars 2010 (RO 2010 4135)
 3
+Nouvelle teneur selon l’art. 1 du Prot. du 20 mai 2015, approuvé par l’Ass. féd. le
+17 mars 2016, en vigueur pour la Suisse depuis le 1er fév. 2017 (RO 2017 455 453;
+FF 2016 727).
+4
 RS 0.120
 
 1
@@ -59,32 +65,56 @@ RS 0.120
 
 Régime tarifaire AELE
 
+l’Organisation internationale du travail5 (ci-après dénommée «OIT») auxquelles ils
+sont parties;
+désireux de créer des perspectives d’emploi et d’améliorer la santé et le niveau de
+vie, tout en garantissant un haut niveau de protection de la santé, de sécurité et de
+protection de l’environnement sur leurs territoires respectifs;
 désireux de créer des conditions favorables au développement et à la diversification
-des échanges commerciaux entre eux et à la promotion de leur coopération commerciale et économique dans des domaines d’intérêt commun, en se fondant sur
-l’égalité, le bénéfice mutuel, la non discrimination et le droit international,
+des échanges commerciaux entre eux et à la promotion de leur coopération commerciale et économique dans des domaines d’intérêt commun, en se fondant sur l’égalité, le bénéfice mutuel, la non-discrimination et le droit international;
 déterminés à promouvoir et à poursuivre le renforcement du système commercial
-multilatéral, à partir de leurs droits et obligations respectifs découlant de l’Accord de
-Marrakech instituant l’Organisation mondiale du commerce4 (ci-après dénommé
-«Accord sur l’OMC») et des autres accords négociés dans ce cadre, contribuant ainsi
-au développement et à l’expansion harmonieux du commerce mondial,
+multilatéral en se fondant sur leurs droits et obligations respectifs découlant de
+l’Accord de Marrakech instituant l’Organisation mondiale du commerce6 (ci-après
+dénommée «OMC») et des autres accords négociés dans ce cadre, contribuant ainsi à
+l’expansion et au développement harmonieux du commerce mondial;
 considérant qu’aucune disposition du présent Accord ne peut être interprétée de
-manière à exempter les Parties de leurs obligations au titre d’autres accords internationaux, notamment l’Accord sur l’OMC et les autres accords négociés dans ce
-cadre,
-déterminés à mettre le présent Accord en œuvre dans l’intention de préserver et de
-protéger l’environnement et de garantir une utilisation des ressources naturelles
-conforme au principe du développement durable,
-affirmant leur attachement aux règles de droit pour prévenir et combattre la corruption dans les échanges et les investissements internationaux et pour promouvoir les
-principes de transparence et de bonne gouvernance,
+manière à exempter les Parties de leurs obligations au titre d’autres accords internationaux, notamment l’Accord de Marrakech instituant l’OMC et les autres accords
+négociés dans ce cadre;
+déterminés à appliquer le présent Accord en vue de préserver et de protéger
+l’environnement par le biais d’une gestion écologiquement rationnelle et de garantir
+une utilisation optimale des ressources mondiales conformément à l’objectif du
+développement durable;
+affirmant leur attachement à l’Etat de droit pour prévenir et combattre la corruption
+dans les échanges commerciaux et les investissements internationaux et pour promouvoir les principes de transparence et de bonne gouvernance;
 reconnaissant l’importance que revêt une gestion d’entreprise responsable et sa
 contribution au développement économique durable et affirmant leur soutien aux
-efforts déployés pour promouvoir les normes internationales correspondantes,
+efforts déployés pour promouvoir les normes internationales correspondantes;
 déclarant leur disposition à examiner la possibilité de développer et d’approfondir
-leurs relations économiques en vue de les étendre à des champs non couverts par le
-présent Accord,
+leurs relations économiques en vue de les étendre à des domaines non couverts par
+le présent Accord;
 convaincus que le présent Accord renforcera la compétitivité de leurs entreprises sur
-les marchés globaux et qu’il créera des conditions encourageant entre eux les relations dans les domaines de l’économie, du commerce et des investissements,
-ont décidé, dans l’intention de poursuivre les objectifs mentionnés ci-dessus,
-de conclure l’Accord suivant (ci-après dénommé «présent Accord»):
+les marchés mondiaux et qu’il créera des conditions favorisant les relations entre eux
+en matière d’économie, de commerce et d’investissement;
+reconnaissant l’importance de la gouvernance d’entreprise et de la responsabilité
+sociétale des entreprises pour le développement durable et affirmant leur volonté
+d’encourager les entreprises à respecter les directives et principes internationalement
+reconnus en la matière, tels que les Principes directeurs de l’OCDE à l’intention des
+entreprises multinationales, les Principes de gouvernement d’entreprise de l’OCDE
+et le Pacte mondial des Nations Unies,
+5
+6
+
+2
+
+RS 0.820.1
+RS 0.632.20
+
+Libre-échange. Ac. entre l’AELE et la Serbie
+
+0.632.316.821
+
+ont décidé, dans l’intention de poursuivre les objectifs mentionnés ci-dessus, de
+conclure l’Accord suivant (ci-après dénommé «présent Accord»):
 
 Chapitre 1
 
@@ -97,23 +127,12 @@ Objectifs
 1. Les Etats de l’AELE et la Serbie établissent par le présent Accord et les accords
 complémentaires sur le commerce des produits agricoles, conclus simultanément
 entre chaque Etat de l’AELE et la Serbie, une zone de libre-échange en vue de
-stimuler la prospérité et le développement économique sur leurs territoires.
-
-4
-
-2
-
-RS 0.632.20
-
-Ac. de libre-échange entre les Etats de l’AELE et la République de Serbie
-
-0.632.316.821
-
+stimuler la prospérité et le développement durable sur leurs territoires.7
 2. Les objectifs du présent Accord, qui est basé sur les relations commerciales entre
 des économies de marché et sur le respect des principes démocratiques et des droits
 de l’homme, sont les suivants:
 (a) réaliser la libéralisation du commerce des marchandises, conformément à
-l’art. XXIV de l’Accord général sur les tarifs douaniers et le commerce5
+l’art. XXIV de l’Accord général sur les tarifs douaniers et le commerce8
 (ci-après dénommé «GATT 1994»);
 (b) accroître mutuellement les possibilités d’investissement entre les Parties et
 développer progressivement un environnement propice au renforcement du
@@ -122,7 +141,9 @@ commerce des services;
 droits de propriété intellectuelle;
 (d) réaliser progressivement, sur une base mutuelle, la libéralisation des marchés
 publics des Parties; et
-(e) contribuer ainsi au développement et à l’expansion harmonieux du commerce mondial.
+(e)9 développer le commerce international de manière à contribuer à la réalisation de l’objectif du développement durable et à garantir que cet objectif soit
+reflété et intégré dans les relations commerciales entre les Parties; et
+(f)10 contribuer ainsi à l’expansion et au développement harmonieux du commerce mondial.
 Art. 2
 
 Relations commerciales régies par le présent Accord
@@ -131,7 +152,26 @@ Le présent Accord s’applique aux relations commerciales entre, d’une part, 
 des Etats de l’AELE et, d’autre part, la Serbie, mais ne s’applique pas aux relations
 commerciales entre les différents Etats de l’AELE, sauf disposition contraire du
 présent Accord.
+7
+
+8
+9
+10
+
+Nouvelle teneur selon l’art. 2 du Prot. du 20 mai 2015, approuvé par l’Ass. féd. le
+17 mars 2016, en vigueur pour la Suisse depuis le 1er fév. 2017 (RO 2017 455 453;
+FF 2016 727).
+RS 0.632.20, Annexe 1A.1
+Introduit par l’art. 2 du Prot. du 20 mai 2015, approuvé par l’Ass. féd. le 17 mars 2016, en
+vigueur pour la Suisse depuis le 1er fév. 2017 (RO 2017 455 453; FF 2016 727).
+Anciennement let. e.
+
+3
+
+0.632.316.821
 Art. 3
+
+Régime tarifaire AELE
 
 Application territoriale
 
@@ -149,16 +189,7 @@ Gouvernements centraux, régionaux et locaux
 Chaque Partie garantit sur son territoire que toutes les obligations et tous les engagements prévus par le présent Accord sont respectés par ses gouvernements et
 autorités centraux, régionaux et locaux, ainsi que par ses organismes non gouvernementaux dans l’exercice de pouvoirs gouvernementaux qui leur sont délégués par les
 gouvernements ou autorités centraux, régionaux et locaux.
-5
-
-RS 0.632.20, annexe 1A.1
-
-3
-
-0.632.316.821
 Art. 5
-
-Régime tarifaire AELE
 
 Transparence
 
@@ -178,13 +209,20 @@ Champ d’application
 
 1. Le présent chapitre s’applique aux produits suivants originaires d’un Etat de
 l’AELE ou de Serbie:
-(a) tous les produits couverts par les chap. 25 à 97 du Système harmonisé de
-désignation et de codification des marchandises (SH)6, à l’exclusion des
-produits énumérés à l’Annexe I;
-(b) les produits agricoles transformés figurant dans le Protocole A, compte
-dûment tenu des arrangements prévus dans ce Protocole; et
+(a) tous les produits couverts par les chap. 25 à 97 du Système harmonisé de désignation et de codification des marchandises (SH)11, à l’exclusion des produits énumérés à l’Annexe I;
+(b) les produits agricoles transformés figurant dans le Protocole A, compte dûment tenu des arrangements prévus dans ce Protocole; et
 (c) le poisson et les autres produits de la mer, selon les dispositions de
 l’Annexe II.
+11
+
+4
+
+RS 0.632.11
+
+Libre-échange. Ac. entre l’AELE et la Serbie
+
+0.632.316.821
+
 2. Chaque Etat de l’AELE et la Serbie ont conclu bilatéralement des accords sur le
 commerce des produits agricoles. Ces accords font partie des instruments établissant
 une zone de libre-échange entre les Etats de l’AELE et la Serbie.
@@ -203,21 +241,10 @@ douane et taxes d’effet équivalent aux droits de douane sur les importations 
 exportations des produits originaires d’un Etat de l’AELE ou de la Serbie couverts
 par l’art. 6, al. 1, let. a, sauf disposition contraire de l’Annexe III. Aucun nouveau
 droit de douane n’est introduit.
-
-6
-
-4
-
-RS 0.632.11
-
-Ac. de libre-échange entre les Etats de l’AELE et la République de Serbie
-
-0.632.316.821
-
 2. Les droits de douane et taxes d’effet équivalent aux droits de douane comprennent tout droit ou taxe, quelle que soit sa nature, y compris toute forme de surtaxe ou
 de surcoût imposé en relation avec l’importation ou l’exportation d’un produit, à
 l’exception toutefois de toute taxe imposée conformément aux art. III et VIII du
-GATT 19947.
+GATT 199412.
 Art. 9
 
 Droits de base
@@ -237,13 +264,25 @@ Art. 10
 Restrictions quantitatives
 
 Les droits et obligations des Parties quant aux restrictions quantitatives, hormis les
-dispositions prévues à l’art. XII du GATT 19948, sont régies par l’art. XI du GATT
+dispositions prévues à l’art. XII du GATT 199413, sont régies par l’art. XI du GATT
 1994, qui est incorporé au présent Accord et en fait partie intégrante.
+
+12
+13
+
+RS 0.632.20, Annexe 1A.1
+RS 0.632.20, Annexe 1A.1
+
+5
+
+0.632.316.821
 Art. 11
+
+Régime tarifaire AELE
 
 Impositions et réglementations internes
 
-1. Les Parties s’engagent à appliquer toute taxe interne ou autre mesure ou réglementation en conformité avec l’art. III du GATT 19949 et avec les autres accords
+1. Les Parties s’engagent à appliquer toute taxe interne ou autre mesure ou réglementation en conformité avec l’art. III du GATT 199414 et avec les autres accords
 pertinents de l’OMC.
 2. Les exportateurs ne peuvent pas, pour les produits exportés vers le territoire
 d’une Partie, bénéficier d’une remise d’impositions internes dépassant le montant
@@ -252,32 +291,17 @@ Art. 12
 
 Mesures sanitaires et phytosanitaires
 
-1. Les droits et obligations des Parties quant aux mesures sanitaires et phytosanitaires sont régis par l’Accord sur l’application des mesures sanitaires et phytosanitaires de l’OMC10.
+1. Les droits et obligations des Parties quant aux mesures sanitaires et phytosanitaires sont régis par l’Accord sur l’application des mesures sanitaires et phytosanitaires de l’OMC15.
 2. Les Parties échangent les noms et adresses de points de contact dotés d’expertise
 en matière sanitaire et phytosanitaire, afin de faciliter la communication et l’échange
 d’informations.
-7
-8
-9
-10
-
-RS 0.632.20, annexe 1A.1
-RS 0.632.20, annexe 1A.1
-RS 0.632.20, annexe 1A.1
-RS 0.632.20, annexe 1A.4
-
-5
-
-0.632.316.821
 Art. 13
-
-Régime tarifaire AELE
 
 Réglementations techniques
 
 1. Les droits et obligations des Parties en matière de réglementations techniques, de
 normes et d’évaluation de la conformité sont régis par les dispositions de l’Accord
-sur les obstacles techniques au commerce de l’OMC11.
+sur les obstacles techniques au commerce de l’OMC16.
 2. Les Parties renforcent leur coopération en matière de réglementations techniques,
 de normes et d’évaluation de la conformité en vue d’accroître la compréhension
 mutuelle de leurs systèmes respectifs et de faciliter l’accès à leurs marchés respectifs.
@@ -288,50 +312,46 @@ Facilitation du commerce
 Conformément aux dispositions prévues à l’Annexe IV visant à faciliter le commerce entre les Etats de l’AELE et la Serbie, les Parties:
 (a) simplifient, dans toute la mesure possible, les procédures pour le commerce
 des marchandises et des services qui leur sont liés;
-(b) encouragent entre elles la coopération dans le but de renforcer leur participation au développement et à la mise en œuvre des conventions et des
-recommandations internationales en matière de facilitation du commerce; et
+(b) encouragent entre elles la coopération dans le but de renforcer leur participation au développement et à la mise en œuvre des conventions et des recommandations internationales en matière de facilitation du commerce; et
 (c) coopèrent à la facilitation du commerce dans le cadre du Comité mixte.
+
+14
+15
+16
+
+6
+
+RS 0.632.20, Annexe 1A.1
+RS 0.632.20, Annexe 1A.4
+RS 0.632.20, Annexe 1A.6
+
+Libre-échange. Ac. entre l’AELE et la Serbie
+
 Art. 15
 
-Sous-comité sur les règles d’origine, les procédures douanières et
-la facilitation du commerce
+0.632.316.821
 
-1. Un sous-comité du Comité mixte sur les règles d’origine, les procédures douanières et la facilitation du commerce (ci-après dénommé «sous-comité») est institué en
-référence aux art. 7 et 14.
+Sous-comité sur les règles d’origine, les procédures douanières et la
+facilitation du commerce
+
+1. Un sous-comité du Comité mixte sur les règles d’origine, les procédures douanières et la facilitation du commerce (ci-après dénommé «sous-comité») est institué
+en référence aux art. 7 et 14.
 2. L’Annexe V précise le mandat du sous-comité.
 Art. 16
 
 Entreprises commerciales étatiques
 
 Les droits et obligations des Parties quant aux entreprises commerciales étatiques
-sont régis par l’art. XVII du GATT 199412 et le Mémorandum d’accord sur
-l’interprétation de l’art. XVII du GATT 199413, qui sont incorporés au présent
+sont régis par l’art. XVII du GATT 199417 et le Mémorandum d’accord sur
+l’interprétation de l’art. XVII du GATT 199418, qui sont incorporés au présent
 Accord et en font partie intégrante.
 Art. 17
 
 Subventions et mesures compensatoires
 
 1. Les droits et obligations des Parties concernant les subventions et les mesures
-compensatoires sont régis par les art. VI et XVI du GATT 199414 et par l’Accord sur
-les subventions et les mesures compensatoires de l’OMC15, sous réserve des dispositions prévues à l’al. 2.
-11
-12
-13
-14
-15
-
-6
-
-RS 0.632.20, annexe 1A.6
-RS 0.632.20, annexe 1A.1
-RS 0.632.20, annexe 1A.1b
-RS 0.632.20, annexe 1A.1
-RS 0.632.20, annexe 1A.13
-
-Ac. de libre-échange entre les Etats de l’AELE et la République de Serbie
-
-0.632.316.821
-
+compensatoires sont régis par les art. VI et XVI du GATT 199419 et par l’Accord sur
+les subventions et les mesures compensatoires de l’OMC20, sous réserve des dispositions prévues à l’al. 2.
 2. Avant qu’un Etat de l’AELE ou la Serbie, selon le cas, n’entame une enquête
 visant à déterminer l’existence, le degré et l’impact de toute subvention alléguée
 dans un Etat de l’AELE ou en Serbie, conformément à l’art. 11 de l’Accord sur les
@@ -345,15 +365,34 @@ Art. 18
 Mesures anti-dumping
 
 1. Aucune Partie n’applique de mesures antidumping, telles que prévues à l’art. VI
-du GATT 199416 et dans l’Accord sur la mise en œuvre de l’art. VI du GATT 1994
-de l’OMC17, en relation avec des produits originaires d’une autre Partie.
+du GATT 199421 et dans l’Accord sur la mise en œuvre de l’art. VI du GATT 1994
+de l’OMC22, en relation avec des produits originaires d’une autre Partie.
 2. Les Parties reconnaissent que la mise en œuvre effective des règles de concurrence peut viser les causes économiques amenant au dumping.
+
+17
+18
+19
+20
+21
+22
+
+RS 0.632.20, Annexe 1A.1
+RS 0.632.20, Annexe 1A.1b
+RS 0.632.20, Annexe 1A.1
+RS 0.632.20, Annexe 1A.13
+RS 0.632.20, Annexe 1A.1
+RS 0.632.20, Annexe 1A.8
+
+7
+
+0.632.316.821
 Art. 19
+
+Régime tarifaire AELE
 
 Règles de concurrence pour les entreprises
 
-1. Sont incompatibles avec le bon fonctionnement du présent Accord, dans la
-mesure où ils sont susceptibles d’affecter les échanges entre un Etat de l’AELE et la
+1. Sont incompatibles avec le bon fonctionnement du présent Accord, dans la mesure où ils sont susceptibles d’affecter les échanges entre un Etat de l’AELE et la
 Serbie:
 (a) tous les accords entre entreprises, toutes les décisions d’association d’entreprises et toutes les pratiques concertées entre entreprises qui ont pour objet
 ou pour effet de prévenir, de restreindre ou de fausser la concurrence; et
@@ -373,23 +412,12 @@ dans les délais fixés par le Comité mixte ou si le Comité mixte ne parvient 
 accord après consultations ou au terme d’une période de 30 jours après le dépôt de la
 demande de consultations, l’autre Partie peut adopter les mesures appropriées afin
 de remédier aux difficultés résultant de la pratique incriminée.
-16
-17
-
-RS 0.632.20, annexe 1A.1
-RS 0.632.20, annexe 1A.8
-
-7
-
-0.632.316.821
 Art. 20
-
-Régime tarifaire AELE
 
 Mesures de sauvegarde globales
 
-1. Les droits et obligations des Parties en matière de mesures de sauvegarde globales sont régis par l’art. XIX du GATT 199418 et par l’Accord sur les sauvegardes de
-l’OMC19.
+1. Les droits et obligations des Parties en matière de mesures de sauvegarde globales sont régis par l’art. XIX du GATT 199423 et par l’Accord sur les sauvegardes
+de l’OMC24.
 2. Lorsqu’elle prend des mesures de sauvegarde globales, une Partie exclut les
 importations d’un produit originaire d’une ou de plusieurs Parties si ces importations, en elles-mêmes et à elles seules, ne causent pas ou ne menacent pas de causer
 un préjudice grave. La Partie qui prend la mesure démontre qu’une telle exclusion
@@ -398,24 +426,31 @@ Art. 21
 
 Mesures de sauvegarde bilatérales
 
-1. Si la réduction ou l’élimination des droits de douane prévues par le présent
-Accord cause un accroissement si important des importations d’un quelconque
-produit originaire d’une Partie sur le territoire d’une autre Partie, en volumes absolus
-ou relativement à la production domestique, et ce dans des conditions telles qu’il
-constitue une cause substantielle ou une menace de préjudice sérieux pour l’industrie
-domestique qui produit ces mêmes marchandises ou des produits directement
-concurrents sur le territoire de la Partie importatrice, celle-ci peut prendre des mesures de sauvegarde bilatérales dans les proportions minimales requises pour remédier
-au préjudice ou pour le prévenir, tout en respectant les conditions fixées aux al. 2 à
-10.
+1. Si la réduction ou l’élimination des droits de douane prévues par le présent Accord cause un accroissement si important des importations d’un quelconque produit
+originaire d’une Partie sur le territoire d’une autre Partie, en volumes absolus ou
+relativement à la production domestique, et ce dans des conditions telles qu’il consti23
+24
+
+8
+
+RS 0.632.20, Annexe 1A.1
+RS 0.632.20, Annexe 1A.14
+
+Libre-échange. Ac. entre l’AELE et la Serbie
+
+0.632.316.821
+
+tue une cause substantielle ou une menace de préjudice sérieux pour l’industrie
+domestique qui produit ces mêmes marchandises ou des produits directement concurrents sur le territoire de la Partie importatrice, celle-ci peut prendre des mesures
+de sauvegarde bilatérales dans les proportions minimales requises pour remédier au
+préjudice ou pour le prévenir, tout en respectant les conditions fixées aux al. 2 à 10.
 2. Des mesures de sauvegarde bilatérales ne sont prises que si la preuve est clairement fournie, sur la base d’une enquête conduite conformément aux procédures de
-l’Accord sur les sauvegardes de l’OMC20, que l’accroissement des importations a
+l’Accord sur les sauvegardes de l’OMC25, que l’accroissement des importations a
 causé ou menace de causer un préjudice sérieux.
 3. La Partie qui entend prendre une mesure de sauvegarde bilatérale aux termes du
-présent article le notifie immédiatement, dans tous les cas avant de prendre la
-mesure, aux autres Parties et au Comité mixte. La notification contient toutes les
-informations pertinentes, notamment la preuve d’un préjudice sérieux ou de la
-menace d’un tel préjudice en raison de l’accroissement des importations, une description précise du produit concerné, la mesure proposée et la date proposée de son
-introduction, la durée probable de la mesure et le calendrier de son retrait progressif.
+présent article le notifie immédiatement, dans tous les cas avant de prendre la mesure, aux autres Parties et au Comité mixte. La notification contient toutes les informations pertinentes, notamment la preuve d’un préjudice sérieux ou de la menace
+d’un tel préjudice en raison de l’accroissement des importations, une description
+précise du produit concerné, la mesure proposée et la date proposée de son introduction, la durée probable de la mesure et le calendrier de son retrait progressif.
 4. Si les conditions visées à l’al. 1 sont remplies, la Partie importatrice peut prendre
 des mesures consistant à:
 (a) suspendre la réduction supplémentaire d’un taux de droits de douane prévu
@@ -423,21 +458,6 @@ par le présent Accord pour le produit visé; ou
 (b) relever le taux de droits de douane du produit concerné à un niveau
 n’excédant pas la plus faible valeur entre:
 (i) le taux NPF appliqué au moment où la mesure est imposée, ou
-
-18
-19
-20
-
-8
-
-RS 0.632.20, annexe 1A.1
-RS 0.632.20, annexe 1A.14
-RS 0.632.20, annexe 1A.14
-
-Ac. de libre-échange entre les Etats de l’AELE et la République de Serbie
-
-0.632.316.821
-
 (ii) le taux NPF appliqué le jour précédant immédiatement celui de l’entrée
 en vigueur du présent Accord.
 5. Les mesures de sauvegarde bilatérales sont prises pour une période n’excédant
@@ -455,6 +475,16 @@ mixte. Elle fait l’objet des consultations périodiques du Comité mixte, en p
 afin d’établir un calendrier de leur suppression dès que les circonstances le permettent.
 7. A l’expiration de la mesure, le taux de droits de douane est le taux qui aurait été
 appliqué en l’absence de la mesure.
+25
+
+RS 0.632.20, Annexe 1A.14
+
+9
+
+0.632.316.821
+
+Régime tarifaire AELE
+
 8. Si les circonstances sont critiques et qu’un délai entraînerait un dommage difficile à réparer, une Partie peut prendre une mesure de sauvegarde bilatérale provisoire, suite à une preuve préliminaire claire démontrant que l’accroissement des
 importations constitue une cause substantielle de préjudice sérieux ou de menace
 d’un tel préjudice pour son industrie domestique. La Partie qui entend prendre une
@@ -475,23 +505,14 @@ Art. 22
 Exceptions générales
 
 Les droits et obligations des Parties quant aux exceptions générales sont régis par
-l’art. XX du GATT 199421, qui est incorporé au présent Accord et en fait partie
+l’art. XX du GATT 199426, qui est incorporé au présent Accord et en fait partie
 intégrante.
-21
-
-RS 0.632.20, annexe 1A.1
-
-9
-
-0.632.316.821
 Art. 23
-
-Régime tarifaire AELE
 
 Exceptions au titre de la sécurité
 
 Les droits et obligations des Parties quant aux exceptions en matière de sécurité sont
-régis par l’art. XXI du GATT 199422, qui est incorporé au présent Accord et en fait
+régis par l’art. XXI du GATT 199427, qui est incorporé au présent Accord et en fait
 partie intégrante.
 
 Chapitre 3
@@ -507,7 +528,19 @@ faire respecter ces droits en cas d’infraction, de contrefaçon et de pirateri
 2. Les Parties accordent aux ressortissants des autres Parties un traitement non
 moins favorables que celui qu’elles réservent à leurs propres ressortissants. Les
 exceptions à cette obligation doivent être conformes aux dispositions matérielles des
-art. 3 et 5 de l’Accord sur les aspects des droits de propriété intellectuelle qui touchent au commerce de l’OMC23 (ci-après dénommé «Accord sur les ADPIC»).
+26
+27
+
+10
+
+RS 0.632.20, Annexe 1A.1
+RS 0.632.20, Annexe 1A.1
+
+Libre-échange. Ac. entre l’AELE et la Serbie
+
+0.632.316.821
+
+art. 3 et 5 de l’Accord sur les aspects des droits de propriété intellectuelle qui touchent au commerce de l’OMC28 (ci-après dénommé «Accord sur les ADPIC»).
 3. Les Parties accordent aux ressortissants des autres Parties un traitement non
 moins favorable que celui octroyé aux ressortissants de tout Etat tiers. Les exceptions à cette obligation doivent être conformes aux dispositions matérielles de
 l’Accord sur les ADPIC, en particulier à ses art. 4 et 5.
@@ -529,18 +562,6 @@ effectuent ou cherchent à effectuer des investissements sur leurs territoires.
 2. Les Parties admettent les investissements des investisseurs des autres Parties
 conformément à leurs lois et règlements. Elles conviennent qu’il est inopportun
 d’encourager l’investissement en abaissant les normes relatives à la santé, à la sécurité ou à l’environnement.
-22
-23
-
-10
-
-RS 0.632.20, annexe 1A.1
-RS 0.632.20, annexe 1C
-
-Ac. de libre-échange entre les Etats de l’AELE et la République de Serbie
-
-0.632.316.821
-
 3. Les Parties reconnaissent l’importance de la promotion des flux d’investissement
 et de technologies en tant que moyen de réaliser la croissance et le développement
 économiques. La coopération en la matière peut comprendre:
@@ -557,6 +578,16 @@ autre Partie.
 et la Serbie, d’autre part, s’abstiennent de toute mesure arbitraire ou discriminatoire
 à l’égard des investissements d’investisseurs d’une autre Partie mentionnée au
 présent alinéa et observent les obligations qu’elles ont contractées concernant des
+28
+
+RS 0.632.20, Annexe 1C
+
+11
+
+0.632.316.821
+
+Régime tarifaire AELE
+
 investissements spécifiques d’un investisseur d’une autre Partie mentionnée au
 présent alinéa.
 Art. 26
@@ -565,7 +596,7 @@ Commerce des services
 
 1. Les Parties s’engagent à réaliser une libéralisation graduelle et l’ouverture de
 leurs marchés dans le commerce des services, conformément aux dispositions de
-l’Accord général sur le commerce des services24 (ci-après dénommé «AGCS»), en
+l’Accord général sur le commerce des services29 (ci-après dénommé «AGCS»), en
 tenant compte des travaux en cours sous les auspices de l’OMC.
 2. Lorsqu’après l’entrée en vigueur du présent Accord, une Partie accorde à une
 non-partie des avantages supplémentaires en matière d’accès à ses marchés de
@@ -582,16 +613,6 @@ Marchés publics
 marchés publics respectifs sur une base de non-discrimination et de réciprocité.
 2. Aux fins d’améliorer la transparence, les Parties publient leurs lois ou rendent
 autrement public leurs lois, règlements et règles administratives d’application générale de même que leurs accords internationaux respectifs susceptibles d’affecter
-24
-
-RS 0.632.20, annexe 1B
-
-11
-
-0.632.316.821
-
-Régime tarifaire AELE
-
 leurs marchés publics. Les Parties répondent promptement aux questions spécifiques
 et se transmettent l’une à l’autre, sur demande, les informations qui s’y rapportent.
 3. Lorsqu’après l’entrée en vigueur du présent Accord une Partie accorde à une nonpartie des avantages supplémentaires en matière d’accès à ses marchés publics, elle
@@ -614,6 +635,16 @@ Mouvements de capitaux
 
 1. Les Parties veillent à ce que les capitaux destinés à des investissements effectués
 dans des entreprises créées conformément à leurs lois respectives, les revenus en
+29
+
+12
+
+RS 0.632.20, Annexe 1B
+
+Libre-échange. Ac. entre l’AELE et la Serbie
+
+0.632.316.821
+
 découlant et les montants résultant de la liquidation des investissements soient
 librement transférables.
 2. Les Parties se consultent en vue de faciliter les mouvements de capitaux entre les
@@ -625,7 +656,7 @@ Difficultés de balance des paiements
 
 Si un Etat de l’AELE ou la Serbie se trouve dans de graves difficultés de balance des
 paiements ou en est menacé, l’Etat de l’AELE concerné ou la Serbie peut, conformément aux conditions fixées par le GATT et les art. VIII et XIV des Statuts du
-Fonds monétaire international25, adopter des mesures restrictives sur les transactions
+Fonds monétaire international30, adopter des mesures restrictives sur les transactions
 courantes, à condition qu’elles soient strictement nécessaires. L’Etat de l’AELE
 concerné ou la Serbie, selon le cas, en informe immédiatement les autres Parties et
 leur fournit dans les moindres délais un calendrier de la levée de ces mesures.
@@ -639,23 +670,198 @@ de décisions judiciaires, de jugements et de procédures administratives. Il es
 afférents à son investissement est sans préjudice de toute obligation fiscale pouvant
 lui incomber.
 
-25
-
-12
-
-RS 0.979.1
-
-Ac. de libre-échange entre les Etats de l’AELE et la République de Serbie
-
-Chapitre 6
-
-Dispositions institutionnelles
-
+Chapitre 631 Commerce et développement durable
 Art. 32
 
-Le Comité mixte
+Contexte et objectifs
+
+1. Les Parties rappellent la Déclaration de Stockholm de 1972 sur l’environnement
+humain, la Déclaration de Rio de 1992 sur l’environnement et le développement,
+l’Action 21 de 1992 en matière de développement et d’environnement, le Plan de
+mise en œuvre de Johannesburg de 2002 pour le développement durable, le document final de Rio+20 de 2012 intitulé «L’avenir que nous voulons», la Déclaration
+de l’OIT de 1998 relative aux principes et droits fondamentaux au travail et son
+suivi, la Déclaration ministérielle du Conseil économique et social des Nations
+Unies de 2006 sur le plein emploi, la création d’emplois productifs et le travail
+décent pour tous, et la Déclaration de l’OIT de 2008 sur la justice sociale pour une
+mondialisation équitable.
+2. Les Parties reconnaissent que le développement économique, le développement
+social et la protection de l’environnement sont des éléments interdépendants du
+développement durable qui se renforcent mutuellement. Elles soulignent les avan30
+31
+
+RS 0.979.1
+Introduit par l’art. 3 du Prot. du 20 mai 2015, approuvé par l’Ass. féd. le 17 mars 2016, en
+vigueur pour la Suisse depuis le 1er fév. 2017 (RO 2017 455 453; FF 2016 727).
+
+13
 
 0.632.316.821
+
+Régime tarifaire AELE
+
+tages que présente la coopération sur les questions de travail et d’environnement
+liées au commerce dans le cadre d’une approche globale du commerce et du développement durable.
+3. Les Parties réaffirment leur engagement à promouvoir le développement du
+commerce international de manière à contribuer à la réalisation de l’objectif de
+développement durable et à garantir que cet objectif soit reflété et intégré dans leurs
+relations commerciales.
+Art. 33
+
+Portée
+
+Sauf disposition contraire du présent chapitre, celui-ci s’applique aux mesures
+adoptées ou maintenues par les Parties qui touchent aux aspects liés au commerce et
+aux investissements des questions de travail32 et d’environnement.
+Art. 34
+
+Droit de réglementer et niveaux de protection
+
+1. Reconnaissant le droit des Parties, sous réserve des dispositions du présent
+Accord, à déterminer leur propre niveau de protection de l’environnement et des
+standards de travail et à adopter ou à modifier en conséquence leurs lois et politiques
+pertinentes, chaque Partie cherche à garantir que ses lois, politiques et pratiques
+assurent et promeuvent des niveaux de protection de l’environnement et des standards de travail élevés et conformes aux normes, aux principes et aux accords visés
+aux art. 36 et 37, et s’efforce d’améliorer le niveau de protection garanti par ces lois
+et politiques.
+2. Les Parties reconnaissent l’importance, lors de l’élaboration et de la mise en
+œuvre de mesures concernant l’environnement et les conditions de travail touchant
+aux échanges commerciaux et aux investissements entre elles, de prendre en considération les informations scientifiques, techniques et autres informations pertinentes,
+ainsi que les normes, les lignes directrices et les recommandations internationales en
+la matière.
+Art. 35
+
+Maintien des niveaux de protection dans l’application et l’exécution
+de lois, de règlements ou de normes
+
+1. Les Parties ne doivent pas faillir à appliquer de manière effective leurs lois,
+règlements ou normes relatives à l’environnement et au travail, de telle sorte que ce
+manquement affecterait les échanges commerciaux ou les investissements entre les
+Parties.
+2. Sous réserve de l’art. 34, une Partie:
+(a) n’atténue ni ne réduit le niveau de protection de l’environnement ou des
+standards de travail prévu par ses lois, règlements ou normes dans le seul but
+d’encourager les investissements provenant d’une autre Partie ou de chercher à obtenir ou à renforcer un avantage compétitif pour les producteurs ou
+les fournisseurs de services exerçant sur son territoire; ni
+32
+
+14
+
+Lorsque le présent chapitre fait référence au travail, celui-ci inclut les questions relevant
+de l’Agenda pour le travail décent, tel que convenu au sein de l’OIT.
+
+Libre-échange. Ac. entre l’AELE et la Serbie
+
+0.632.316.821
+
+(b) ne renonce ni ne déroge d’une autre manière, ni n’offre de renoncer ou de
+déroger d’une autre manière, à ces lois, règlements ou normes dans le seul
+but d’encourager les investissements provenant d’une autre Partie ou de
+chercher à obtenir ou à renforcer un avantage compétitif pour les producteurs ou les fournisseurs de services exerçant sur son territoire.
+Art. 36
+
+Conventions et standards internationaux du travail
+
+1. Les Parties rappellent leurs obligations découlant de leur qualité de membre de
+l’OIT et de la Déclaration de l’OIT relative aux principes et droits fondamentaux au
+travail et son suivi, adoptée par la Conférence internationale du travail à sa 86e session en 1998, de respecter, de promouvoir et de réaliser les principes relatifs aux
+droits fondamentaux, à savoir:
+(a) la liberté d’association et la reconnaissance effective du droit de négociation
+collective;
+(b) l’élimination de toute forme de travail forcé ou obligatoire;
+(c) l’abolition effective du travail des enfants, et
+(d) l’élimination de la discrimination en matière d’emploi et de profession.
+2. Les Parties réaffirment leur engagement, en vertu de la Déclaration ministérielle
+du Conseil économique et social des Nations Unies de 2006 sur le plein emploi, la
+création d’emplois productifs et le travail décent pour tous, à reconnaître que le plein
+emploi productif et décent pour tous est un élément central du développement
+durable pour tous les pays et qu’il s’agit d’un objectif prioritaire de la coopération
+internationale, et à encourager le développement du commerce international de sorte
+qu’ils favorisent le plein emploi productif et décent pour tous.
+3. Les Parties rappellent leurs obligations découlant de leur qualité de membre de
+l’OIT de mettre en œuvre de manière effective les conventions de l’OIT qu’elles ont
+ratifiées, et de poursuivre et de maintenir leurs efforts en vue de ratifier les conventions fondamentales de l’OIT ainsi que les autres conventions classées «à jour» par
+l’OIT.
+4. Le non-respect de principes et de droits fondamentaux au travail ne peut être
+avancé ou utilisé comme un avantage comparatif légitime. Les normes du travail ne
+peuvent pas être utilisées à des fins protectionnistes.
+Art. 37
+
+Accords environnementaux multilatéraux et principes
+environnementaux
+
+1. Les Parties rappellent leurs obligations découlant d’accords environnementaux
+multilatéraux auxquels elles sont parties, et réaffirment leur engagement à mettre en
+œuvre ces accords de manière effective dans leurs lois, règlements et pratiques, ainsi
+qu’à respecter les principes environnementaux reflétés dans les instruments internationaux visés à l’art. 32.
+2. Les Parties rappellent également leur obligation d’appliquer de manière effective
+leurs lois, règlements et normes internes en matière d’environnement.
+
+15
+
+0.632.316.821
+Art. 38
+
+Régime tarifaire AELE
+
+Promotion du commerce et des investissements bénéfiques au
+développement durable
+
+1. Les Parties s’efforcent de faciliter et de promouvoir les investissements étrangers,
+ainsi que le commerce et la diffusion de biens et services bénéfiques à l’environnement, en adressant également les obstacles non tarifaires en la matière. Cela peut
+inclure, à cet effet, la promotion des technologies respectueuses de l’environnement,
+de la recherche, du développement et de l’innovation en matière d’économie verte,
+des énergies renouvelables durables ainsi que des biens et services efficaces sur le
+plan énergétique ou portant un label écologique.
+2. Les Parties s’efforcent de faciliter et de promouvoir les investissements étrangers,
+ainsi que le commerce et la diffusion de produits et services contribuant au développement durable, y compris les produits et services faisant l’objet de programmes
+en faveur du commerce équitable et éthique.
+3. A cette fin, les Parties conviennent d’échanger leurs vues et peuvent envisager, le
+cas échéant, une coopération multilatérale ou bilatérale dans ce domaine.
+4. Les Parties encouragent la coopération entre entreprises concernant les produits,
+services et technologies qui contribuent au développement durable et qui sont bénéfiques à l’environnement.
+Art. 39
+
+Coopération dans des forums internationaux
+
+Les Parties s’efforcent de renforcer leur coopération sur les questions d’intérêt
+commun relevant du travail et de l’environnement liées au commerce et aux investissements dans les forums bilatéraux, régionaux et multilatéraux auxquels elles
+participent.
+Art. 40
+
+Mise en œuvre et consultations
+
+1. Les Parties désignent les unités administratives servant de point de contact aux
+fins de la mise en œuvre du présent chapitre.
+2. Par le biais des points de contact visés à l’al. 1, une Partie peut demander la
+consultation d’experts ou des consultations au sein du Comité mixte pour toutes les
+questions relevant du présent chapitre. Les Parties s’efforcent de parvenir à une
+résolution mutuellement satisfaisante de la question. Le cas échéant, et sous réserve
+de l’accord des Parties, celles-ci peuvent demander conseil aux organisations ou
+entités internationales pertinentes.
+3. Lorsqu’une Partie considère qu’une mesure prise par une autre Partie n’est pas
+conforme aux obligations découlant du présent chapitre, elle peut demander des
+consultations selon l’art. 43.
+Art. 41
+
+Réexamen
+
+Les Parties réexaminent périodiquement au sein du Comité mixte les progrès
+accomplis dans la réalisation des objectifs fixés par le présent chapitre, et prennent
+en considération les développements internationaux en la matière pour identifier des
+
+16
+
+Libre-échange. Ac. entre l’AELE et la Serbie
+
+0.632.316.821
+
+domaines dans lesquels des actions supplémentaires pourraient promouvoir ces
+objectifs.
+
+Chapitre 733 Dispositions institutionnelles
+Art. 42
+
+Le Comité mixte
 
 1. Par le présent Accord, les Parties instituent le Comité mixte AELE-Serbie. Il se
 compose de représentants des Parties et est dirigé par des ministres ou par de hauts
@@ -689,29 +895,34 @@ Comité mixte établit ses règles de procédure.
 autres Parties, la tenue d’une réunion spéciale du Comité mixte. Une telle réunion a
 lieu dans les 30 jours à compter de la réception de la demande, à moins que les
 Parties n’en conviennent autrement.
+33
+
+Suite à l’introduction du nouveau Chap. 6, les anciens Chap. 6 à 8 ont été renumérotés 7 à
+9 et les art. 32 à 45 ont été renumérotés 42 à 55 (RO 2017 455 art. 3).
+
+17
+
+0.632.316.821
+
+Régime tarifaire AELE
+
 7. Le Comité peut décider d’amender les Annexes et les Protocoles du présent
 Accord. Sous réserve des dispositions de l’al. 8, le Comité mixte peut fixer une date
 d’entrée en vigueur de telles décisions.
 8. Si un représentant d’une Partie au Comité mixte a accepté une décision soumise à
 l’accomplissement d’exigences constitutionnelles, la décision entre en vigueur le
 jour où la dernière Partie notifie que ses exigences internes ont été accomplies, à
-13
-
-0.632.316.821
-
-Régime tarifaire AELE
-
 moins que la décision ne spécifie elle-même une date ultérieure. Le Comité mixte
 peut décider que la décision entre en vigueur pour les Parties qui ont accompli leurs
 exigences internes, à la condition que la Serbie soit l’une de ces Parties. Une Partie
 peut appliquer une décision du Comité mixte provisoirement, jusqu’à son entrée en
 vigueur pour cette Partie, sous réserve de ses exigences constitutionnelles.
 
-Chapitre 7
+Chapitre 8
 
 Règlement des différends
 
-Art. 33
+Art. 43
 
 Consultations
 
@@ -729,8 +940,8 @@ visée à l’al. 2, en vue de trouver une solution mutuellement acceptable. Si 
 requise conformément à l’al. 2 ne répond pas dans les dix jours ou si elle n’entre pas
 en consultations dans les 20 jours à compter de la réception de la demande, la Partie
 requérante est en droit de demander la constitution d’un panel arbitral au sens de
-l’art. 34.
-Art. 34
+l’art. 4434.
+Art. 44
 
 Arbitrage
 
@@ -739,22 +950,23 @@ directes ou au sein du Comité mixte dans les 60 jours à compter de la date de 
 visée par la plainte. Une copie de cette notification est communiquée à toutes les
 autres Parties, de manière à ce que chacune d’elles puisse déterminer si elle entend
 participer au différend.
-2. Lorsque plus d’une Partie demande la constitution d’un panel arbitral concernant
-la même affaire, et pour autant que cela soit possible, on constituera un seul panel
-arbitral chargé d’examiner ces différends26.
-3. Une Partie qui n’est pas impliquée dans le différend est en droit, sous condition
-d’en faire la demande par écrit aux parties au différend, de soumettre des observations écrites au panel arbitral, de recevoir les communications écrites, y compris des
-26
+34
 
-14
+18
 
-Aux fins du présent chapitre, les termes «Partie» et «partie au différend» sont utilisés
-indépendamment de savoir si deux ou plusieurs Parties sont impliquées dans le différend.
+Nouvelle référence selon l’art. 4 du Prot. du 20 mai 2015, approuvé par l’Ass. féd. le
+17 mars 2016, en vigueur pour la Suisse depuis le 1er fév. 2017 (RO 2017 455 453;
+FF 2016 727).
 
-Ac. de libre-échange entre les Etats de l’AELE et la République de Serbie
+Libre-échange. Ac. entre l’AELE et la Serbie
 
 0.632.316.821
 
+2. Lorsque plus d’une Partie demande la constitution d’un panel arbitral concernant
+la même affaire, et pour autant que cela soit possible, on constituera un seul panel
+arbitral chargé d’examiner ces différends35.
+3. Une Partie qui n’est pas impliquée dans le différend est en droit, sous condition
+d’en faire la demande par écrit aux parties au différend, de soumettre des observations écrites au panel arbitral, de recevoir les communications écrites, y compris des
 annexes, de la part des parties au différend, d’assister aux auditions et de s’exprimer
 par oral.
 4. Le panel arbitral se compose de trois membres. Dans les 25 jours à compter de la
@@ -762,9 +974,10 @@ réception de la notification visée à l’al. 1, chaque partie au différend n
 membre, à moins qu’un seul panel arbitral ne soit constitué conformément à l’al. 2.
 Dans ce dernier cas, les Etats de l’AELE nomment un membre et la Serbie nomme
 un membre. Les deux membres ainsi nommés conviennent de la nomination du
-troisième membre dans les 30 jours à compter de la nomination du deuxième membre. Le troisième membre ne saurait être un ressortissant d’une Partie ni résider de
-manière permanente sur le territoire d’une Partie. Le troisième membre ainsi nommé
-assure la présidence du panel arbitral.
+troisième membre dans les 30 jours à compter de la nomination du deuxième
+membre. Le troisième membre ne saurait être un ressortissant d’une Partie ni résider
+de manière permanente sur le territoire d’une Partie. Le troisième membre ainsi
+nommé assure la présidence du panel arbitral.
 5. Le panel arbitral examine l’affaire qui lui est soumise dans la demande de constitution d’un panel arbitral à la lumière des dispositions du présent Accord, appliquées
 et interprétées conformément aux règles d’interprétation du droit public international. La sentence du panel arbitral est définitive et contraignante pour les parties au
 différend.
@@ -777,7 +990,7 @@ en charge à parts égales par les parties au différend.
 au différend n’en conviennent différemment, le Règlement facultatif de la Cour
 permanente d’arbitrage pour l’arbitrage des différends entre deux Etats (CPA), entré
 en vigueur le 20 octobre 1992, s’applique.
-Art. 35
+Art. 45
 
 Mise en œuvre de la sentence arbitrale
 
@@ -788,6 +1001,18 @@ d’une telle entente dans les 30 jours à compter de la date de la sentence ren
 panel arbitral, l’une ou l’autre partie au différend peut, dans les dix jours suivant
 l’expiration de cette période, demander au panel arbitral d’origine de déterminer la
 durée d’une période raisonnable.
+
+35
+
+Aux fins du présent chapitre, les termes «Partie» et «partie au différend» sont utilisés
+indépendamment de savoir si deux ou plusieurs Parties sont impliquées dans le différend.
+
+19
+
+0.632.316.821
+
+Régime tarifaire AELE
+
 2. La Partie concernée notifie à l’autre partie au différend la mesure adoptée pour
 mettre en œuvre la sentence du panel arbitral.
 3. Si la Partie concernée manque de se conformer dans un délai raisonnable à la
@@ -796,66 +1021,59 @@ mise en œuvre ou que le différend ait été autrement résolu, et sous réserv
 notification adressée 30 jours au préalable, suspendre l’application des avantages
 conférés découlant du présent Accord, mais seulement dans une proportion équivalente à ceux affectés par la mesure que le panel arbitral a jugée violer le présent
 Accord.
-15
-
-0.632.316.821
-
-Régime tarifaire AELE
-
 4. Tout différend concernant la mise en œuvre de la sentence arbitrale ou la notification de suspension est soumis à la décision du panel arbitral, à la demande de
 l’une ou l’autre partie au différend, avant que la compensation ne puisse être revendiquée ou que la suspension d’avantages ne puisse être appliquée. Le panel arbitral
 peut également juger, pour toute mesure de mise en œuvre adoptée après la suspension des avantages, si elle est conforme à sa sentence et si la suspension des avantages doit être levée ou modifiée. La décision du panel arbitral visée au présent
 alinéa est normalement rendue dans les 45 jours à compter de la date de réception de
 la demande.
-Art. 36
+Art. 46
 
 Non application
 
 Le présent chapitre ne s’applique pas aux art. 12 et 13, à l’art. 17, al. 1, et à l’art. 20,
 al. 1, si le Mémorandum d’accord sur les règles et procédures régissant le règlement
-des différends de l’OMC27 s’applique.
+des différends de l’OMC36 s’applique.
 
-Chapitre 8
+Chapitre 9
 
 Dispositions finales
 
-Art. 37
+Art. 47
 
 Exécution des obligations
 
 Les Parties prennent toutes les mesures générales ou spécifiques requises pour
 remplir leurs obligations aux termes du présent Accord.
-Art. 38
+Art. 48
 
 Annexes et protocoles
 
 Les annexes et protocoles du présent Accord, y compris leurs appendices, font partie
 intégrante du présent Accord.
-Art. 39
+Art. 49
 
 Clause évolutive
 
 1. Les Parties entreprennent de réexaminer le présent Accord à la lumière des développements futurs dans les relations économiques internationales, notamment dans
 le cadre de l’OMC, et d’examiner dans ce contexte et à la lumière de tout facteur
 pertinent, la possibilité de développer et d’approfondir leurs relations de coopération
+36
+
+20
+
+RS 0.632.20, Annexe 2
+
+Libre-échange. Ac. entre l’AELE et la Serbie
+
+0.632.316.821
+
 établies par le présent Accord, et de l’étendre à des domaines non encore couverts.
 Le Comité mixte examine régulièrement cette possibilité et, au besoin, fait des
 recommandations aux Parties, en particulier dans l’optique d’ouvrir des négociations.
 2. Les accords résultant de la procédure à laquelle il est fait référence à l’al. 1 sont
 soumis à la ratification, l’acceptation ou l’approbation par les Parties, selon les
 procédures qui leur sont propres.
-
-27
-
-16
-
-RS 0.632.20, annexe 2
-
-Ac. de libre-échange entre les Etats de l’AELE et la République de Serbie
-
-Art. 40
-
-0.632.316.821
+Art. 50
 
 Amendements
 
@@ -864,7 +1082,7 @@ que les Parties n’en conviennent autrement, les amendements entrent en vigueur
 premier jour du troisième mois suivant le dépôt du dernier instrument de ratification,
 d’acceptation ou d’approbation.
 2. Le texte des amendements, de même que les instruments de ratification, d’acceptation ou d’approbation sont déposés auprès du Dépositaire.
-Art. 41
+Art. 51
 
 Relation avec les autres accords internationaux
 
@@ -878,7 +1096,7 @@ régime des relations commerciales instauré par le présent Accord.
 3. Lorsqu’une Partie adhère à une union douanière ou à un accord de libre-échange
 avec une tierce partie, elle fournit, sur requête de toute autre Partie, une possibilité
 adéquate de conduire des consultations avec la Partie requérante.
-Art. 42
+Art. 52
 
 Adhésion
 
@@ -888,7 +1106,13 @@ déposé auprès du Dépositaire.
 2. A l’égard d’un Etat qui décide d’y adhérer, le présent Accord entre en vigueur le
 premier jour du troisième mois suivant le dépôt de son instrument d’adhésion ou
 l’approbation des termes de son adhésion par les Parties existantes, si celle-ci intervient ultérieurement.
-Art. 43
+
+21
+
+0.632.316.821
+Art. 53
+
+Régime tarifaire AELE
 
 Dénonciation et expiration
 
@@ -899,13 +1123,7 @@ de la notification par le Dépositaire.
 dénonciation prend effet.
 3. Tout Etat de l’AELE qui dénonce la Convention instituant l’Association européenne de libre-échange cesse ipso facto d’être Partie au présent Accord le jour
 même où cette dénonciation prend effet.
-
-17
-
-0.632.316.821
-Art. 44
-
-Régime tarifaire AELE
+Art. 54
 
 Entrée en vigueur
 
@@ -932,196 +1150,254 @@ des produits agricoles entre cet Etat de l’AELE et la Serbie n’entre pas en 
 simultanément ou n’est pas appliqué simultanément à titre provisoire. Le présent
 Accord reste en vigueur entre cet Etat de l’AELE et la Serbie aussi longtemps que
 l’accord complémentaire demeure en vigueur entre eux.
-Art. 45
+Art. 55
 
 Dépositaire
 
 Le Gouvernement de la Norvège agit en qualité de Dépositaire.
+
+22
+
+Libre-échange. Ac. entre l’AELE et la Serbie
+
+0.632.316.821
+
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent
 Accord.
 Fait à Genève, le 17 décembre 2009, en un exemplaire original. Le Dépositaire
 transmet des copies certifiées à toutes les Parties.
 (Suivent les signatures)
 
-18
-
-Ac. de libre-échange entre les Etats de l’AELE et la République de Serbie
+23
 
 0.632.316.821
-
-Tables des matières
-Préambule
-Chapitre 1: Dispositions générales
-Art. 1
-Objectifs
-Art. 2
-Relations commerciales régies par le présent Accord
-Art. 3
-Application territoriale
-Art. 4
-Gouvernements centraux, régionaux et locaux
-Art. 5
-Transparence
-Chapitre 2: Commerce des marchandises
-Art. 6
-Champ d’application
-Art. 7
-Règles d’origine et méthodes de coopération administrative
-Art. 8
-Droits de douane
-Art. 9
-Droits de base
-Art. 10
-Restrictions quantitatives
-Art. 11
-Impositions et réglementations internes
-Art. 12
-Mesures sanitaires et phytosanitaires
-Art. 13
-Réglementations techniques
-Art. 14
-Facilitation du commerce
-Art. 15
-Sous-comité sur les règles d’origine, les procédures douanières et la
-facilitation du commerce
-Art. 16
-Entreprises commerciales étatiques
-Art. 17
-Subventions et mesures compensatoires
-Art. 18
-Mesures anti-dumping
-Art. 19
-Règles de concurrence pour les entreprises
-Art. 20
-Mesures de sauvegarde globales
-Art. 21
-Mesures de sauvegarde bilatérales
-Art. 22
-Exceptions générales
-Art. 23
-Exceptions au titre de la sécurité
-Chapitre 3: Protection de la propriété intellectuelle
-Art. 24
-Protection de la propriété intellectuelle
-Chapitre 4: Investissements, services et marchés publics
-Art. 25
-Investissements
-Art. 26
-Commerce des services
-Art. 27
-Marchés publics
-Chapitre 5: Paiements et mouvements de capitaux
-Art. 28
-Paiements pour transactions courantes
-Art. 29
-Mouvements de capitaux
-Art. 30
-Difficultés de balance des paiements
-Art. 31
-Clarifications
-Chapitre 6: Dispositions institutionnelles
-Art. 32
-Le Comité mixte
-
-19
-
-0.632.316.821
-
-Chapitre 7: Règlement des différends
-Art. 33
-Consultations
-Art. 34
-Arbitrage
-Art. 35
-Mise en œuvre de la sentence arbitrale
-Art. 36
-Non application
-Chapitre 8: Dispositions finales
-Art. 37
-Exécution des obligations
-Art. 38
-Annexes et protocoles
-Art. 39
-Clause évolutive
-Art. 40
-Amendements
-Art. 41
-Relation avec les autres accords internationaux
-Art. 42
-Adhésion
-Art. 43
-Dénonciation et expiration
-Art. 44
-Entrée en vigueur
-Art. 45
-Dépositaire
-
-20
 
 Régime tarifaire AELE
 
-Ac. de libre-échange entre les Etats de l’AELE et la République de Serbie
+Tables des matières
+Préambule
+Chapitre 1
+Art. 1
+Art. 2
+Art. 3
+Art. 4
+Art. 5
+
+Dispositions générales
+Objectifs
+Relations commerciales régies par le présent Accord
+Application territoriale
+Gouvernements centraux, régionaux et locaux
+Transparence
+
+Chapitre 2
+Art. 6
+Art. 7
+Art. 8
+Art. 9
+Art. 10
+Art. 11
+Art. 12
+Art. 13
+Art. 14
+Art. 15
+
+Commerce des marchandises
+Champ d’application
+Règles d’origine et méthodes de coopération administrative
+Droits de douane
+Droits de base
+Restrictions quantitatives
+Impositions et réglementations internes
+Mesures sanitaires et phytosanitaires
+Réglementations techniques
+Facilitation du commerce
+Sous-comité sur les règles d’origine, les procédures douanières et la
+facilitation du commerce
+Entreprises commerciales étatiques
+Subventions et mesures compensatoires
+Mesures anti-dumping
+Règles de concurrence pour les entreprises
+Mesures de sauvegarde globales
+Mesures de sauvegarde bilatérales
+Exceptions générales
+Exceptions au titre de la sécurité
+
+Art. 16
+Art. 17
+Art. 18
+Art. 19
+Art. 20
+Art. 21
+Art. 22
+Art. 23
+
+Chapitre 3 Protection de la propriété intellectuelle
+Art. 24
+Protection de la propriété intellectuelle
+Chapitre 4
+Art. 25
+Art. 26
+Art. 27
+
+Investissements, services et marchés publics
+Investissements
+Commerce des services
+Marchés publics
+
+Chapitre 5
+Art. 28
+Art. 29
+Art. 30
+Art. 31
+
+Paiements et mouvements de capitaux
+Paiements pour transactions courantes
+Mouvements de capitaux
+Difficultés de balance des paiements
+Clarifications
+
+Chapitre 6
+Art. 32
+Art. 33
+Art. 34
+
+Paiements et mouvements de capitaux
+Contexte et objectifs
+Portée
+Droit de réglementer et niveaux de protection
+
+24
+
+Libre-échange. Ac. entre l’AELE et la Serbie
+
+Art. 35
+Art. 36
+Art. 37
+Art. 38
+Art. 39
+Art. 40
+Art. 41
 
 0.632.316.821
 
-Liste des annexes28
+Maintien des niveaux de protection dans l’application et l’exécution de
+lois, de règlements ou de normes
+Conventions et standards internationaux du travail
+Accords environnementaux multilatéraux et principes environnementaux
+Promotion du commerce et des investissements bénéfiques au développement durable
+Coopération dans des forums internationaux
+Mise en œuvre et consultations
+Réexamen
+
+Chapitre 7 Dispositions institutionnelles
+Art. 42
+Le Comité mixte
+Chapitre 8
+Art. 43
+Art. 44
+Art. 45
+Art. 46
+
+Règlement des différends
+Consultations
+Arbitrage
+Mise en œuvre de la sentence arbitrale
+Non application
+
+Chapitre 9
+Art. 47
+Art. 48
+Art. 49
+Art. 50
+Art. 51
+Art. 52
+Art. 53
+Art. 54
+Art. 55
+
+Dispositions finales
+Exécution des obligations
+Annexes et protocoles
+Clause évolutive
+Amendements
+Relation avec les autres accords internationaux
+Adhésion
+Dénonciation et expiration
+Entrée en vigueur
+Dépositaire
+
+25
+
+0.632.316.821
+
+Régime tarifaire AELE
+
+Liste des annexes37
 Annex I
-Annex II
-Annex III
 
 Referred to in Subparagraph 1 (a) of Article 6 – Excluded products
-Referred to in Subparagraph 1 (c) of Article 6 – Fish and other marine products
+
+Annex II
+
+Referred to in Subparagraph 1 (c) of Article 6 – Fish and other marine
+products
+
+Annex III
+
 Referred to in Paragraph 1 of Article 8 – Tariff dismantling
 Table A of Annex III
 Table B of Annex III
 Table C of Annex III
+
 Annex IV
+
 Referred to in Article 14 – Tariff facilitation
+
 Annex V
-Referred to in Paragraph 2 of Article 15 – Mandate of the Sub-Committee on
-rules of origin, customs procedures and trade facilitation
+
+Referred to in Paragraph 2 of Article 15 – Mandate of the SubCommittee on rules of origin, customs procedures and trade facilitation
+
 Annex VI
+
 Referred to in Article 24 – Protection of intellectual property
+
 Annex VII
-Regarding transitional rules covering certain articles of the Free Trade Agreement between the EFTA States and the Republic of Serbia
+
+Regarding transitional rules covering certain articles of the Free Trade
+Agreement between the EFTA States and the Republic of Serbia
+
 Protocol A
-Referred to in Subparagraph 1 (b) of Article 6 – Processed agricultural products
-Table 1 of Protocol A
-Tariff concessions EFTA
-Table 2 of Protocol A
-Tariff concessions Serbia
+
+Referred to in Subparagraph 1 (b) of Article 6 – Processed agricultural
+products
+Table 1 of Protocol A – Tariff concessions EFTA
+Table 2 of Protocol A – Tariff concessions Serbia
+
 Protocol B
-Referred to in Article 7 – Definition of the concept of «originating products»
-and methods of administrative cooperation
-Appendix 1 to Protocol B
-Introductory notes to the list in Appendix 2
-Appendix 2 to Protocol B
-List of working or processing required to be
-carried out on non-originating materials in order
-that the product manufactured can obtain originating status
-Appendix 3A to Protocol B Specimens of movement certificate EUR.1 and
-application for a movement certificate EUR.1
-Appendix 3B to Protocol B Specimens of movement certificate EUR-MED
-and application for a movement certificate EURMED
-Appendix 4A to Protocol B Text of the invoice declaration
-Appendix 4B to Protocol B Text of the invoice declaration EUR-MED
-Appendix 5 to Protocol B
-List of countries or territories participating in the
-Euro-Mediterranean Partnership based on the
-Barcelona Declaration
-Declaration by Norway regarding Article 25 of the Free Trade Agreement between the EFTA
-States and the Republic of Serbia
 
-28
+Referred to in Article 7 – Definition of the concept of «originating
+products» and methods of administrative cooperation
+Appendix 1 to Protocol B – Introductory notes to the list in Appendix
+2
+Appendix 2 to Protocol B – List of working or processing required to
+be carried out on non-originating materials in order that the product
+manufactured can obtain originating status
+Appendix 3A to Protocol B – Specimens of movement certificate
+EUR.1 and application for a movement certificate EUR.1
+Appendix 3B to Protocol B – Specimens of movement certificate
+EUR-MED and application for a movement certificate EUR-MED
+Appendix 4A to Protocol B – Text of the invoice declaration
+Appendix 4B to Protocol B – Text of the invoice declaration EURMED
+Appendix 5 to Protocol B – List of countries or territories participating
+in the Euro-Mediterranean Partnership based on the Barcelona Declaration
 
-Les annexes, protocoles et déclarations ne sont publiées ni au RO ni au RS. Elles ne sont
-disponibles qu’en anglais et peuvent être consultés sur le site Internet de l’AELE, à
-l’adresse suivante: http://www.efta.int/free-trade/free-trade-agreements/serbia/
+Joint committee
 
-21
+37
 
-0.632.316.821
+26
 
-22
+Decision No 1-12 - Rules of Procedure
 
-Régime tarifaire AELE
+Ces documents ne sont pas publié au RO. Ils ne sont disponibles qu’en anglais. Consultation sur le site Internet de l’AELE: www.efta.int/free-trade/free-trade-agreements/serbia/

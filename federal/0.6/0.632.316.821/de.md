@@ -4,8 +4,8 @@ sr: "0.632.316.821"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/605"
 title: "Freihandelsabkommen vom 17. Dezember 2009 zwischen den EFTA-Staaten und der Republik Serbien (mit Anhängen, Prot. und Erkl.)"
 lang: "de"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/605/20101001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-605-20101001-de-pdf-a.pdf"
+version: "2017-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/605/20170201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-605-20170201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ Von der Bundesversammlung genehmigt am 15. März 20102
 Schweizerische Ratifikationsurkunde hinterlegt am 15. April 2010
 Für die Schweiz in Kraft getreten am 1. Oktober 2010
 
-(Stand am 1. Oktober 2010)
+(Stand am 1. Februar 2017)
 
-Präambel
+Präambel3
 Island, das Fürstentum Liechtenstein, das Königreich Norwegen und
 die Schweizerische Eidgenossenschaft
 (nachfolgend als «die EFTA-Staaten» bezeichnet),
@@ -33,24 +33,26 @@ die Republik Serbien
 andererseits,
 nachfolgend jeder einzelne Staat als «Vertragspartei» und gemeinsam als «die
 Vertragsparteien» bezeichnet:
-in Anerkennung des gemeinsamen Wunsches, die Bande zwischen den EFTAStaaten einerseits und Serbien andererseits durch die Errichtung enger und dauerhafter Beziehungen zu festigen;
+in Anerkennung des gemeinsamen Wunsches, die Bande zwischen den EFTAStaaten einerseits und Serbien andererseits durch die Errichtung enger und dauerhafter Beziehungen zu festigen,
 eingedenk ihrer Absicht, sich am Prozess der wirtschaftlichen Integration innerhalb
 der Region Euro-Mittelmeer aktiv zu beteiligen, und ihre Bereitschaft ausdrückend,
-bei der Suche nach Mitteln und Wegen zur Festigung dieses Prozesses zusammenzuarbeiten;
+bei der Suche nach Mitteln und Wegen zur Festigung dieses Prozesses zusammenzuarbeiten,
 in Bekräftigung ihres Bekenntnisses zur Demokratie, zu den Menschenrechten und
 Grundfreiheiten und zu den politischen und wirtschaftlichen Freiheiten im Einklang
-mit ihren völkerrechtlichen Verpflichtungen, einschliesslich der Charta der Vereinten Nationen3 und der Allgemeinen Erklärung der Menschenrechte;
+mit ihren völkerrechtlichen Verpflichtungen, einschliesslich der Charta der Vereinten Nationen4 und der Allgemeinen Erklärung der Menschenrechte,
 in Bekräftigung ihres Bekenntnisses zu wirtschaftlicher und sozialer Entwicklung,
 dem Schutz von Gesundheit und Sicherheit und zur Einhaltung der grundlegenden
-Rechte der Arbeiter, einschliesslich der Grundsätze der massgeblichen Übereinkommen der Internationalen Arbeitsorganisationen (IAO);
-mit dem Ziel, in ihren jeweiligen Hoheitsgebieten neue Beschäftigungsmöglichkeiten zu schaffen und die Gesundheits- und Lebensbedingungen zu verbessern;
-
+Rechte der Arbeiter, einschliesslich der Grundsätze der massgeblichen Übereinkommen der Internationalen Arbeitsorganisationen (IAO),
 AS 2010 4137; BBl 2010 479
 1
 Übersetzung des englischen Originaltextes.
 2
-Art. 1 Abs. 1 Bst. a des BB vom 15. März 2010 (AS 2010 4135).
+Art. 1 Abs. 1 Bst. a des BB vom 15. März 2010 (AS 2010 4135)
 3
+Fassung gemäss Art. 1 des Prot. vom 20. Mai 2015, von der BVers genehmigt am
+17. März 2016 und in Kraft für die Schweiz seit 1. Febr. 2017 (AS 2017 455 453;
+BBl 2016 951).
+4
 SR 0.120
 
 1
@@ -59,33 +61,34 @@ SR 0.120
 
 Zollbehandlung EFTA
 
+mit dem Ziel, in ihren jeweiligen Hoheitsgebieten neue Beschäftigungsmöglichkeiten zu schaffen und die Gesundheits- und Lebensbedingungen zu verbessern,
 mit dem Wunsch, günstige Voraussetzungen für die Entwicklung und Diversifizierung des gegenseitigen Handels zu schaffen und die handels- und wirtschaftspolitische Zusammenarbeit in Bereichen von gemeinsamem Interesse auf der Grundlage
 der Gleichberechtigung, des beiderseitigen Nutzens, der Nichtdiskriminierung und
-des Völkerrechts zu fördern;
+des Völkerrechts zu fördern,
 entschlossen, auf ihren jeweiligen Rechten und Pflichten aus dem Abkommen von
-Marrakesch zur Errichtung der Welthandelsorganisation4 (nachfolgend als «WTOAbkommen» bezeichnet) und den anderen darunter fallenden Abkommen aufbauend
-das multilaterale Handelssystem zu fördern und zu stärken und damit zur harmonischen Entwicklung und Ausweitung des Welthandels beizutragen;
+Marrakesch zur Errichtung der Welthandelsorganisation5 (nachfolgend als «WTOAbkommen» bezeichnet) und den anderen darunter fallenden Abkommen aufbauend
+das multilaterale Handelssystem zu fördern und zu stärken und damit zur harmonischen Entwicklung und Ausweitung des Welthandels beizutragen,
 in Erwägung, dass keine Bestimmung dieses Abkommens dahingehend ausgelegt
 werden kann, dass sie die Vertragsparteien von ihren Pflichten aus anderen internationalen Verträgen, insbesondere dem Abkommen von Marrakesch zur Errichtung
-der WTO und den anderen darunter fallenden Abkommen, entbindet;
+der WTO und den anderen darunter fallenden Abkommen, entbindet,
 entschlossen, dieses Abkommen mit dem Ziel zu verwirklichen, die Umwelt zu
 erhalten und zu schützen und die Nutzung der natürlichen Ressourcen im Einklang
-mit dem Grundsatz der nachhaltigen Entwicklung sicherzustellen;
+mit dem Grundsatz der nachhaltigen Entwicklung sicherzustellen,
 in Bekräftigung ihres Bekenntnisses zur Rechtsstaatlichkeit, zur Verhinderung und
-Bekämpfung von Korruption in internationalem Handel und internationalen Investitionen und zur Förderung der Grundsätze von Transparenz und guter Regierungsführung;
+Bekämpfung von Korruption in internationalem Handel und internationalen Investitionen und zur Förderung der Grundsätze von Transparenz und guter Regierungsführung,
 in Anerkennung der Bedeutung von verantwortungsvollem Unternehmensverhalten
 und dessen Beitrags zur nachhaltigen Wirtschaftsentwicklung und in Bekräftigung
 ihrer Unterstützung für Bemühungen zur Förderung einschlägiger internationaler
-Normen;
+Normen,
 ihre Bereitschaft bekundend, die Möglichkeiten zur Entwicklung und Vertiefung
 ihrer Wirtschaftsbeziehungen zu prüfen, um sie auf Bereiche auszudehnen, die nicht
-unter dieses Abkommen fallen;
+unter dieses Abkommen fallen,
 überzeugt, dass dieses Abkommen die Wettbewerbsfähigkeit ihrer Unternehmen auf
-den Weltmärkten verbessern und Bedingungen schaffen wird, die für die Wirtschafts-, Handels- und Investitionsbeziehungen zwischen ihnen förderlich sind;
+den Weltmärkten verbessern und Bedingungen schaffen wird, die für die Wirtschafts-, Handels- und Investitionsbeziehungen zwischen ihnen förderlich sind,
 haben zur Erreichung dieser Ziele folgendes Abkommen (nachfolgend als «dieses
 Abkommen» bezeichnet) abgeschlossen:
 
-4
+5
 
 2
 
@@ -102,18 +105,23 @@ Ziele
 
 1. Die EFTA-Staaten und Serbien errichten mit diesem Abkommen und den Zusatzabkommen über den Handel mit landwirtschaftlichen Erzeugnissen, die gleichzeitig
 zwischen jedem einzelnen EFTA-Staat und Serbien abgeschlossen werden, eine
-Freihandelszone, um den Wohlstand und die wirtschaftliche Entwicklung in ihren
-Hoheitsgebieten zu fördern.
+Freihandelszone, um den Wohlstand und die nachhaltige Entwicklung in ihren
+Hoheitsgebieten zu fördern.6
 2. Die Ziele dieses Abkommens, das auf den Handelsbeziehungen zwischen marktwirtschaftlich orientierten Ländern und dem Respekt der demokratischen Grundsätze und der Menschenrechte beruht, sind:
-(a) den Warenverkehr im Einklang mit Artikel XXIV des Allgemeinen Zollund Handelsabkommens5 (nachfolgend als «GATT 1994» bezeichnet) zu liberalisieren;
+(a) den Warenverkehr im Einklang mit Artikel XXIV des Allgemeinen Zollund Handelsabkommens7 (nachfolgend als «GATT 1994» bezeichnet) zu
+liberalisieren;
 (b) die gegenseitige Ausweitung von Investitionsmöglichkeiten zwischen den
 Vertragsparteien und die schrittweise Schaffung eines für die Zunahme des
 Dienstleistungshandels förderlichen Rahmens;
 (c) für gerechte Wettbewerbsbedingungen im Handel zwischen den Vertragsparteien zu sorgen und einen angemessenen und wirksamen Schutz der
 Rechte an geistigem Eigentum sicherzustellen;
 (d) die schrittweise Erreichung einer weiteren Liberalisierung der öffentlichen
-Beschaffungsmärkte der Vertragsparteien auf der Grundlage der Gegenseitigkeit; und
-(e) auf diese Weise einen Beitrag zur harmonischen Entwicklung und Ausweitung des Welthandels zu leisten.
+Beschaffungsmärkte der Vertragsparteien auf der Grundlage der Gegenseitigkeit;
+(e)8 die Entwicklung des internationalen Handels auf eine Weise, die zum Ziel
+der nachhaltigen Entwicklung beiträgt und sicherstellt, dass dieses Ziel in
+der Handelsbeziehung der Vertragsparteien eingeschlossen ist und in ihr
+Ausdruck findet; und
+(f)9 auf diese Weise einen Beitrag zur harmonischen Entwicklung und Ausweitung des Welthandels zu leisten.
 Art. 2
 
 Diesem Abkommen unterliegende Handelsbeziehungen
@@ -121,7 +129,28 @@ Diesem Abkommen unterliegende Handelsbeziehungen
 Dieses Abkommen gilt für Handelsbeziehungen zwischen den einzelnen EFTAStaaten einerseits und Serbien andererseits, nicht jedoch für die Handelsbeziehungen
 zwischen einzelnen EFTA-Staaten, sofern in diesem Abkommen nichts anderes
 vorgesehen ist.
+6
+
+7
+8
+
+9
+
+Fassung gemäss Art. 2 des Prot. vom 20. Mai 2015, von der BVers genehmigt am
+17. März 2016 und in Kraft für die Schweiz seit 1. Febr. 2017 (AS 2017 455 453;
+BBl 2016 951).
+SR 0.632.20, Anhang 1A.1
+Eingefügt durch Art. 2 des Prot. vom 20. Mai 2015, von der BVers genehmigt am
+17. März 2016 und in Kraft für die Schweiz seit 1. Febr. 2017 (AS 2017 455 453;
+BBl 2016 951).
+Ursprünglich: Bst. (e)
+
+3
+
+0.632.316.821
 Art. 3
+
+Zollbehandlung EFTA
 
 Territorialer Anwendungsbereich
 
@@ -129,16 +158,6 @@ Territorialer Anwendungsbereich
 (a) auf das Festland, Binnengewässer und die Hoheitsgewässer einer Vertragspartei sowie auf den Luftraum über ihrem Hoheitsgebiet in Übereinstimmung mit dem Völkerrecht; sowie
 (b) ausserhalb der Hoheitsgewässer in Bezug auf Massnahmen, die von einer
 Vertragspartei in Ausübung ihrer Souveränitätsrechte oder ihrer Gerichtsbarkeit gemäss Völkerrecht getroffen werden.
-5
-
-SR 0.632.20, Anhang 1A.1
-
-3
-
-0.632.316.821
-
-Zollbehandlung EFTA
-
 2. Dieses Abkommen gilt mit Ausnahme des Warenverkehrs nicht für das norwegische Hoheitsgebiet von Svalbard.
 Art. 4
 
@@ -167,11 +186,21 @@ Geltungsbereich
 1. Dieses Kapitel gilt für die folgenden Waren mit Ursprung in einem EFTA-Staat
 oder Serbien:
 (a) alle Erzeugnisse, die unter die Kapitel 25–97 des Harmonisierten Systems
-zur Bezeichnung und Codierung der Waren6 (HS) fallen, ausgenommen die
+zur Bezeichnung und Codierung der Waren10 (HS) fallen, ausgenommen die
 in Anhang I aufgeführten Erzeugnisse;
 (b) verarbeitete Landwirtschaftsprodukte nach Protokoll A unter Beachtung der
 in diesem Protokoll vorgesehenen Bestimmungen; und
 (c) Fische und andere Meeresprodukte nach Anhang II.
+10
+
+4
+
+SR 0.632.11
+
+Freihandelsabkommen zwischen den EFTA-Staaten und Serbien
+
+0.632.316.821
+
 2. Jeder EFTA-Staat und Serbien haben bilateral ein Abkommen über den Handel
 mit landwirtschaftlichen Erzeugnissen geschlossen. Diese Abkommen bilden Bestandteil der Instrumente zur Errichtung einer Freihandelszone zwischen den EFTAStaaten und Serbien.
 Art. 7
@@ -180,18 +209,7 @@ Ursprungsregeln und Methoden der administrativen Zusammenarbeit
 
 Die Bestimmungen zu den Ursprungsregeln und den Methoden der administrativen
 Zusammenarbeit sind in Protokoll B aufgeführt.
-
-6
-
-4
-
-SR 0.632.11
-
-Freihandelsabkommen zwischen den EFTA-Staaten und Serbien
-
 Art. 8
-
-0.632.316.821
 
 Zölle
 
@@ -203,7 +221,7 @@ keine neuen Zölle eingeführt.
 2. Als Zoll gilt jede Abgabe oder Gebühr jeglicher Art, einschliesslich jeglicher Art
 von Zusatzbesteuerung oder Zusatzgebühr, die im Zusammenhang mit der Ein- oder
 Ausfuhr einer Ware erhoben wird, nicht jedoch eine Abgabe, die im Einklang mit
-den Artikeln III und VIII GATT 19947 erhoben wird
+den Artikeln III und VIII GATT 199411 erhoben wird
 Art. 9
 
 Ausgangszollsätze
@@ -221,35 +239,31 @@ Art. 10
 Mengenmässige Beschränkungen
 
 Die Rechte und Pflichten der Vertragsparteien in Bezug auf mengenmässige Beschränkungen richten sich, unter Vorbehalt der Ausnahmen nach Artikel XII GATT
-19948, nach Artikel XI GATT 1994, der hiermit zum Bestandteil dieses Abkommens
-erklärt wird.
-Art. 11
+199412, nach Artikel XI GATT 1994, der hiermit zum Bestandteil dieses Abkommens erklärt wird.
 
-Interne Steuern und Regelungen
+11
+12
 
-1. Die Vertragsparteien verpflichten sich, alle internen Steuern und anderen Gebühren und Regelungen in Übereinstimmung mit Artikel III GATT 19949 sowie anderen
-massgebenden WTO-Abkommen anzuwenden.
-2. Exporteuren darf keine Rückerstattung von inländischen Steuern gewährt werden, die über den Betrag der indirekten Steuern hinausgeht, der auf den für die
-Ausfuhr in das Hoheitsgebiet einer Vertragspartei bestimmten Waren erhoben wird.
-
-7
-8
-9
-
-SR 0.632.20, Anhang 1A.1
 SR 0.632.20, Anhang 1A.1
 SR 0.632.20, Anhang 1A.1
 
 5
 
 0.632.316.821
-Art. 12
+Art. 11
 
 Zollbehandlung EFTA
 
+Interne Steuern und Regelungen
+
+1. Die Vertragsparteien verpflichten sich, alle internen Steuern und anderen Gebühren und Regelungen in Übereinstimmung mit Artikel III GATT 199413 sowie anderen massgebenden WTO-Abkommen anzuwenden.
+2. Exporteuren darf keine Rückerstattung von inländischen Steuern gewährt werden, die über den Betrag der indirekten Steuern hinausgeht, der auf den für die
+Ausfuhr in das Hoheitsgebiet einer Vertragspartei bestimmten Waren erhoben wird.
+Art. 12
+
 Gesundheitspolizeiliche und pflanzenschutzrechtliche Massnahmen
 
-1. Die Rechte und Pflichten der Vertragsparteien in Bezug auf gesundheitspolizeiliche und pflanzenschutzrechtliche Massnahmen richten sich nach dem WTO-Übereinkommen über die Anwendung gesundheitspolizeilicher und pflanzenschutzrechtlicher Massnahmen10.
+1. Die Rechte und Pflichten der Vertragsparteien in Bezug auf gesundheitspolizeiliche und pflanzenschutzrechtliche Massnahmen richten sich nach dem WTO-Übereinkommen über die Anwendung gesundheitspolizeilicher und pflanzenschutzrechtlicher Massnahmen14.
 2. Die Vertragsparteien tauschen Namen und Adressen von Kontaktstellen mit
 gesundheitspolizeilichen und pflanzenschutzrechtlichen Fachkenntnissen aus, um
 die Kommunikation und den Informationsaustausch zu erleichtern.
@@ -259,7 +273,7 @@ Technische Vorschriften
 
 1. Die Rechte und Pflichten der Vertragsparteien in Bezug auf die technischen
 Vorschriften, die Normen und die Konformitätsbewertung richten sich nach dem
-WTO-Übereinkommen über technische Handelshemmnisse11.
+WTO-Übereinkommen über technische Handelshemmnisse15.
 2. Die Vertragsparteien verstärken ihre Zusammenarbeit auf dem Gebiet der technischen Vorschriften, der Normen und der Konformitätsbewertung, um das gegenseitige Verständnis ihrer jeweiligen Systeme zu verbessern und den Zugang zu ihren
 jeweiligen Märkten zu erleichtern.
 Art. 14
@@ -273,41 +287,43 @@ Warenverkehr und die damit verbundenen Dienstleistungen;
 (b) fördern die Vertragsparteien die multilaterale Zusammenarbeit untereinander, um ihre Teilnahme an der Entwicklung und Umsetzung von internationalen Konventionen und Empfehlungen zur Handelserleichterung zu
 verstärken; und
 (c) arbeiten die Vertragsparteien innerhalb des Gemischten Ausschusses im Bereich der Handelserleichterung zusammen.
+
+13
+14
+15
+
+6
+
+SR 0.632.20, Anhang 1A.1
+SR 0.632.20, Anhang 1A.4
+SR 0.632.20, Anhang 1A.6
+
+Freihandelsabkommen zwischen den EFTA-Staaten und Serbien
+
 Art. 15
+
+0.632.316.821
 
 Unterausschuss über Ursprungsregeln, Zollverfahren und
 Handelserleichterung
 
 1. Mit Verweis auf die Artikel 7 und 14 wird hiermit ein Unterausschuss des Gemischten Ausschusses über Ursprungsregeln, Zollverfahren und Handelserleichterung (nachfolgend als «der Unterausschuss» bezeichnet) eingesetzt.
 2. Die Aufgaben des Unterausschusses sind in Anhang V aufgeführt.
-
-10
-11
-
-6
-
-SR 0.632.20, Anhang 1A.4
-SR 0.632.20, Anhang 1A.6
-
-Freihandelsabkommen zwischen den EFTA-Staaten und Serbien
-
 Art. 16
-
-0.632.316.821
 
 Staatliche Handelsunternehmen
 
-Die Rechte und Pflichten der Vertragsparteien in Bezug auf staatliche Handelsunternehmen richten sich nach Artikel XVII GATT 199412 und nach der Vereinbarung
+Die Rechte und Pflichten der Vertragsparteien in Bezug auf staatliche Handelsunternehmen richten sich nach Artikel XVII GATT 199416 und nach der Vereinbarung
 zur Auslegung des Artikels XVII des Allgemeinen Zoll- und Handelsabkommens
-199413, die hiermit zu Bestandteilen dieses Abkommens erklärt werden.
+199417, die hiermit zu Bestandteilen dieses Abkommens erklärt werden.
 Art. 17
 
 Subventionen und Ausgleichsmassnahmen
 
 1. Die Rechte und Pflichten der Vertragsparteien in Bezug auf Subventionen und
 Ausgleichsmassnahmen richten sich vorbehältlich Absatz 2 nach den Artikeln VI
-und XVI GATT 199414 und nach dem WTO-Übereinkommen über Subventionen
-und Ausgleichsmassnahmen15.
+und XVI GATT 199418 und nach dem WTO-Übereinkommen über Subventionen
+und Ausgleichsmassnahmen19.
 2. Bevor, je nach Fall, ein EFTA-Staat oder Serbien nach Artikel 11 des WTOÜbereinkommens über Subventionen und Ausgleichsmassnahmen eine Untersuchung einleitet, um das Vorliegen, die Höhe und die Auswirkungen einer vermuteten
 Subvention in einem EFTA-Staat oder in Serbien festzustellen, benachrichtigt die
 Vertragspartei, die eine Untersuchung einleiten will, schriftlich diejenige Vertragspartei, deren Waren untersucht werden sollen, und gewährt ihr eine Frist von
@@ -319,24 +335,16 @@ Art. 18
 Antidumping
 
 1. Eine Vertragspartei darf bezüglich Waren mit Ursprung in einer anderen Vertragspartei keine Antidumpingmassnahmen anwenden, wie sie in Artikel VI GATT
-199416 und im WTO-Übereinkommen zur Durchführung des Artikels VI GATT
-199417 vorgesehen sind.
+199420 und im WTO-Übereinkommen zur Durchführung des Artikels VI GATT
+199421 vorgesehen sind.
 2. Die Vertragsparteien anerkennen, dass die wirkungsvolle Umsetzung von Wettbewerbsregeln die wirtschaftlichen Ursachen angehen kann, die zu Dumping führen.
-Art. 19
 
-Wettbewerbsregeln betreffend Unternehmen
-
-1. Soweit sie geeignet sind, den Handel zwischen einem EFTA-Staat und Serbien zu
-beeinträchtigen, sind mit dem guten Funktionieren dieses Abkommens unvereinbar:
-(a) alle Vereinbarungen zwischen Unternehmen, Beschlüsse von Unternehmensvereinigungen und abgesprochene Verhaltensweisen zwischen Unternehmen, die eine Verhinderung, Einschränkung oder Verfälschung des
-Wettbewerbs bezwecken oder bewirken; und
-
-12
-13
-14
-15
 16
 17
+18
+19
+20
+21
 
 SR 0.632.20, Anhang 1A.1
 SR 0.632.20, Anhang 1A.1b
@@ -348,9 +356,16 @@ SR 0.632.20, Anhang 1A.8
 7
 
 0.632.316.821
+Art. 19
 
 Zollbehandlung EFTA
 
+Wettbewerbsregeln betreffend Unternehmen
+
+1. Soweit sie geeignet sind, den Handel zwischen einem EFTA-Staat und Serbien zu
+beeinträchtigen, sind mit dem guten Funktionieren dieses Abkommens unvereinbar:
+(a) alle Vereinbarungen zwischen Unternehmen, Beschlüsse von Unternehmensvereinigungen und abgesprochene Verhaltensweisen zwischen Unternehmen, die eine Verhinderung, Einschränkung oder Verfälschung des
+Wettbewerbs bezwecken oder bewirken; und
 (b) das missbräuchliche Ausnutzen einer marktbeherrschenden Stellung im gesamten Hoheitsgebiet einer Vertragspartei oder in einem wesentlichen Teil
 davon durch ein oder mehrere Unternehmen.
 2. Die Bestimmungen von Absatz 1 gelten für die Tätigkeiten von öffentlichen
@@ -370,13 +385,26 @@ Art. 20
 
 Allgemeine Schutzmassnahmen
 
-1. Die Rechte und Pflichten der Vertragsparteien in Bezug auf allgemeine Schutzmassnahmen richten sich nach Artikel XIX GATT 199418 und nach dem WTOÜbereinkommen über Schutzmassnahmen19.
+1. Die Rechte und Pflichten der Vertragsparteien in Bezug auf allgemeine Schutzmassnahmen richten sich nach Artikel XIX GATT 199422 und nach dem WTOÜbereinkommen über Schutzmassnahmen23.
 2. Ergreift eine Vertragspartei allgemeine Schutzmassnahmen, so erstreckt sie diese
 nicht auf Einfuhren von Ursprungserzeugnissen aus einer oder mehreren Vertragsparteien, falls solche Einfuhren nicht allein für sich selber einen ernsthaften Schaden
 verursachen oder zu verursachen drohen. Die Vertragspartei, die die Massnahme
 ergreift, führt einen solchen Ausschluss im Einklang mit den WTO-Regeln und der
 WTO-Praxis durch.
+
+22
+23
+
+8
+
+SR 0.632.20, Anhang 1A.1
+SR 0.632.20, Anhang 1A.14
+
+Freihandelsabkommen zwischen den EFTA-Staaten und Serbien
+
 Art. 21
+
+0.632.316.821
 
 Bilaterale Schutzmassnahmen
 
@@ -386,23 +414,11 @@ Verhältnis zur inländischen Produktion in derart erhöhten Mengen und unter de
 Ursache dafür ist, dass dem inländischen Wirtschaftszweig, der gleichartige oder
 unmittelbar konkurrierende Waren in der einführenden Vertragspartei herstellt,
 ernsthafter Schaden zugefügt wird oder zugefügt zu werden droht, so kann die
-18
-19
-
-8
-
-SR 0.632.20, Anhang 1A.1
-SR 0.632.20, Anhang 1A.14
-
-Freihandelsabkommen zwischen den EFTA-Staaten und Serbien
-
-0.632.316.821
-
 einführende Vertragspartei zur Verhütung oder Behebung des Schadens gemäss den
 Bestimmungen der Absätze 2–10 die minimal erforderlichen Schutzmassnahmen
 ergreifen.
 2. Bilaterale Schutzmassnahmen dürfen nur ergriffen werden, wenn nach einer
-entsprechend den Verfahren des WTO-Übereinkommens über Schutzmassnahmen20
+entsprechend den Verfahren des WTO-Übereinkommens über Schutzmassnahmen24
 durchgeführten Untersuchung eindeutige Beweise vorliegen, dass die erhöhten
 Einfuhren ernsthaften Schaden verursacht haben oder zu verursachen drohen.
 3. Die Vertragspartei, die beabsichtigt, eine Schutzmassnahme nach diesem Artikel
@@ -427,12 +443,7 @@ werden, das bereits zuvor Gegenstand einer solchen Massnahme war.
 6. Der Gemischte Ausschuss prüft innerhalb von 30 Tagen nach dem Zeitpunkt der
 Notifikation die nach Absatz 3 vorgelegten Informationen, um eine gegenseitig
 annehmbare Lösung in der Angelegenheit zu erleichtern. Wird keine solche Lösung
-erreicht, kann die einführende Vertragspartei eine Massnahme nach Absatz 4 ergreifen, um das Problem zu beheben. Bei der Wahl der bilateralen Schutzmassnahme ist
-der Massnahme Vorrang einzuräumen, die das gute Funktionieren dieses Abkommens am wenigsten beeinträchtigt. Die bilaterale Schutzmassnahme wird unverzüglich den anderen Vertragsparteien und dem Gemischten Ausschuss notifiziert
-und ist im Gemischten Ausschuss Gegenstand regelmässiger Konsultationen, um
-insbesondere einen Zeitplan zu erstellen, nach dem die Massnahme aufgehoben
-wird, sobald die Umstände es erlauben.
-20
+24
 
 SR 0.632.20, Anhang 1A.14
 
@@ -442,6 +453,11 @@ SR 0.632.20, Anhang 1A.14
 
 Zollbehandlung EFTA
 
+erreicht, kann die einführende Vertragspartei eine Massnahme nach Absatz 4 ergreifen, um das Problem zu beheben. Bei der Wahl der bilateralen Schutzmassnahme ist
+der Massnahme Vorrang einzuräumen, die das gute Funktionieren dieses Abkommens am wenigsten beeinträchtigt. Die bilaterale Schutzmassnahme wird unverzüglich den anderen Vertragsparteien und dem Gemischten Ausschuss notifiziert
+und ist im Gemischten Ausschuss Gegenstand regelmässiger Konsultationen, um
+insbesondere einen Zeitplan zu erstellen, nach dem die Massnahme aufgehoben
+wird, sobald die Umstände es erlauben.
 7. Bei Beendigung der Massnahme beträgt der Zollansatz die Höhe, die ohne die
 Massnahme gegolten hätte.
 8. Liegen kritische Umstände vor, unter denen ein Aufschub einen schwer wiedergutzumachenden Schaden verursachen würde, kann eine Vertragspartei eine vorläufige
@@ -460,26 +476,17 @@ Art. 22
 
 Allgemeine Ausnahmen
 
-Die Rechte und Pflichten der Vertragsparteien in Bezug auf die allgemeinen Ausnahmen richten sich nach Artikel XX GATT 199421, der hiermit zum Bestandteil
+Die Rechte und Pflichten der Vertragsparteien in Bezug auf die allgemeinen Ausnahmen richten sich nach Artikel XX GATT 199425, der hiermit zum Bestandteil
 dieses Abkommens erklärt wird.
 Art. 23
 
 Nationale Sicherheit
 
-Die Rechte und Pflichten der Vertragsparteien in Bezug auf Ausnahmen aus Gründen der nationalen Sicherheit richten sich nach Artikel XXI GATT 199422, der
+Die Rechte und Pflichten der Vertragsparteien in Bezug auf Ausnahmen aus Gründen der nationalen Sicherheit richten sich nach Artikel XXI GATT 199426, der
 hiermit zum Bestandteil dieses Abkommens erklärt wird.
 
-3. Kapitel: Schutz des geistigen Eigentums
-Art. 24
-
-Schutz des geistigen Eigentums
-
-1. Die Vertragsparteien gewähren und gewährleisten einen angemessenen, wirksamen und nichtdiskriminierenden Schutz der Rechte an geistigem Eigentum und
-treffen in Übereinstimmung mit den Bestimmungen dieses Artikels, mit Anhang VI
-und den darin genannten internationalen Abkommen Massnahmen zur Durchsetzung
-dieser Rechte gegen deren Verletzung, Fälschung und Piraterie.
-21
-22
+25
+26
 
 10
 
@@ -490,9 +497,18 @@ Freihandelsabkommen zwischen den EFTA-Staaten und Serbien
 
 0.632.316.821
 
+3. Kapitel: Schutz des geistigen Eigentums
+Art. 24
+
+Schutz des geistigen Eigentums
+
+1. Die Vertragsparteien gewähren und gewährleisten einen angemessenen, wirksamen und nichtdiskriminierenden Schutz der Rechte an geistigem Eigentum und
+treffen in Übereinstimmung mit den Bestimmungen dieses Artikels, mit Anhang VI
+und den darin genannten internationalen Abkommen Massnahmen zur Durchsetzung
+dieser Rechte gegen deren Verletzung, Fälschung und Piraterie.
 2. Die Vertragsparteien gewähren den Staatsangehörigen der anderen Vertragsparteien eine Behandlung, die nicht ungünstiger ist als diejenige, die sie ihren eigenen
 Staatsangehörigen gewähren. Ausnahmen von dieser Verpflichtung müssen in
-Übereinstimmung mit den materiellen Bestimmungen der Artikel 3 und 5 des WTOAbkommens über handelsbezogene Aspekte der Rechte an geistigem Eigentum23
+Übereinstimmung mit den materiellen Bestimmungen der Artikel 3 und 5 des WTOAbkommens über handelsbezogene Aspekte der Rechte an geistigem Eigentum27
 (nachfolgend als «TRIPS-Abkommen» bezeichnet) stehen.
 3. Die Vertragsparteien gewähren den Staatsangehörigen der anderen Vertragsparteien eine Behandlung, die nicht ungünstiger ist als diejenige, die sie den Staatsangehörigen eines jeden anderen Staates gewähren. Ausnahmen von dieser Verpflichtung müssen in Übereinstimmung mit den materiellen Bestimmungen des TRIPSAbkommens, insbesondere mit dessen Artikeln 4 und 5, stehen.
 4. Die Vertragsparteien vereinbaren auf Ersuchen einer Vertragspartei an den Gemischten Ausschuss, die Bestimmungen über den Schutz der Rechte an geistigem
@@ -514,12 +530,7 @@ zu sorgen.
 Gesundheits-, Sicherheits- oder Umweltnormen.
 3. Die Vertragsparteien anerkennen die Bedeutung der Förderung von Investitionsund Technologieflüssen als ein Mittel zur Erreichung von Wirtschaftswachstum und
 Entwicklung. In dieser Hinsicht kann die Zusammenarbeit Folgendes umfassen:
-(a) angemessene Massnahmen zur Identifizierung von Investitionsmöglichkeiten sowie Informationskanäle bezüglich investitionsrelevanter Vorschriften;
-(b) den Informationsaustausch zu Massnahmen bezüglich der Förderung von
-Auslandinvestitionen; und
-(c) die Förderung eines rechtlichen Umfelds, das zunehmenden Investitionsflüssen förderlich ist.
-
-23
+27
 
 SR 0.632.20, Anhang 1C
 
@@ -529,6 +540,10 @@ SR 0.632.20, Anhang 1C
 
 Zollbehandlung EFTA
 
+(a) angemessene Massnahmen zur Identifizierung von Investitionsmöglichkeiten sowie Informationskanäle bezüglich investitionsrelevanter Vorschriften;
+(b) den Informationsaustausch zu Massnahmen bezüglich der Förderung von
+Auslandinvestitionen; und
+(c) die Förderung eines rechtlichen Umfelds, das zunehmenden Investitionsflüssen förderlich ist.
 4. Die Vertragsparteien bekräftigen ihr Bekenntnis, spätestens fünf Jahre nach
 Inkrafttreten dieses Abkommens im Gemischten Ausschuss investitionsbezogene
 Angelegenheiten einschliesslich des Rechts von Investoren einer Vertragspartei, sich
@@ -542,7 +557,7 @@ Art. 26
 
 Dienstleistungshandel
 
-1. Die Vertragsparteien streben in Übereinstimmung mit dem Allgemeinen Abkommen über den Handel mit Dienstleistungen24 (nachfolgend als «GATS» bezeichnet) und unter Berücksichtigung der laufenden Arbeiten im Rahmen der WTO
+1. Die Vertragsparteien streben in Übereinstimmung mit dem Allgemeinen Abkommen über den Handel mit Dienstleistungen28 (nachfolgend als «GATS» bezeichnet) und unter Berücksichtigung der laufenden Arbeiten im Rahmen der WTO
 eine schrittweise Liberalisierung und Öffnung ihrer Märkte für den Dienstleistungshandel an.
 2. Gewährt eine Vertragspartei einer Nicht-Partei nach Inkrafttreten dieses Abkommens zusätzliche Vorteile für den Zugang zu ihren Dienstleistungsmärkten, so
 bietet sie angemessene Verhandlungsgelegenheit, um diese Vorteile auf Grundlage
@@ -561,13 +576,8 @@ schrittweise zu liberalisieren.
 Vorschriften, allgemein gültigen Verwaltungsentscheide sowie ihre jeweiligen
 internationalen Abkommen, die ihre Beschaffungsmärkte berühren können, oder
 machen sie anderweitig öffentlich zugänglich. Die Vertragsparteien antworten
-unverzüglich auf spezifische Fragen und stellen einander auf Ersuchen Informationen zu solchen Angelegenheiten zur Verfügung.
-3. Gewährt eine Vertragspartei einer Nicht-Vertragspartei nach Inkrafttreten dieses
-Abkommens in Bezug auf den Zugang zu ihren Beschaffungsmärkten zusätzliche
-Vorteile, so willigt sie in die Aufnahme von Verhandlungen ein, um diese Vorteile
-auf Grundlage der Gegenseitigkeit auf eine andere Vertragspartei auszudehnen.
 
-24
+28
 
 12
 
@@ -576,6 +586,12 @@ SR 0.632.20, Anhang 1B
 Freihandelsabkommen zwischen den EFTA-Staaten und Serbien
 
 0.632.316.821
+
+unverzüglich auf spezifische Fragen und stellen einander auf Ersuchen Informationen zu solchen Angelegenheiten zur Verfügung.
+3. Gewährt eine Vertragspartei einer Nicht-Vertragspartei nach Inkrafttreten dieses
+Abkommens in Bezug auf den Zugang zu ihren Beschaffungsmärkten zusätzliche
+Vorteile, so willigt sie in die Aufnahme von Verhandlungen ein, um diese Vorteile
+auf Grundlage der Gegenseitigkeit auf eine andere Vertragspartei auszudehnen.
 
 5. Kapitel: Zahlungen und Kapitalverkehr
 Art. 28
@@ -600,7 +616,7 @@ Zahlungsbilanzschwierigkeiten
 
 Bei bestehenden oder drohenden schwerwiegenden Zahlungsbilanzschwierigkeiten
 eines EFTA-Staates oder Serbiens kann, je nach Fall, dieser EFTA-Staat oder Serbien in Übereinstimmung mit den Bedingungen nach GATT sowie den Artikeln VIII
-und XIV der Statuten des Internationalen Währungsfonds25 Beschränkungen für
+und XIV der Statuten des Internationalen Währungsfonds29 Beschränkungen für
 laufende Zahlungen erlassen, sofern solche Massnahmen unbedingt erforderlich
 sind. Der betreffende EFTA-Staat oder Serbien unterrichtet die anderen Vertragsparteien unverzüglich hiervon und unterbreitet ihnen so schnell wie möglich einen
 Zeitplan für die Beseitigung dieser Massnahmen.
@@ -614,15 +630,7 @@ von Massnahmen gemäss Gerichtsbeschlüssen oder -urteilen und Verwaltungsverfah
 Investors, Beträge im Zusammenhang mit seiner Investition frei zu transferieren, die
 Steuerpflicht eines solchen Investors unberührt lässt.
 
-6. Kapitel: Institutionelle Bestimmungen
-Art. 32
-
-Gemischter Ausschuss
-
-1. Die Vertragsparteien setzen hiermit den Gemischten Ausschuss EFTA-Serbien
-ein. Er besteht aus Vertretern der Vertragsparteien, die von Ministern oder zu diesem Zweck von diesen delegierten hohen Beamten angeführt werden.
-
-25
+29
 
 SR 0.979.1
 
@@ -632,8 +640,193 @@ SR 0.979.1
 
 Zollbehandlung EFTA
 
+6. Kapitel:30 Handel und nachhaltige Entwicklung
+Art. 32
+
+Hintergrund und Ziele
+
+1. Die Vertragsparteien erinnern an die Stockholmer Erklärung von 1972 über die
+Umwelt des Menschen, die Rio-Erklärung von 1992 über Umwelt und Entwicklung,
+die Agenda 21 von 1992 für Umwelt und Entwicklung, den Aktionsplan von Johannesburg von 2002 für nachhaltige Entwicklung, das Ergebnisdokument von Rio+20
+von 2012 mit dem Titel «Die Zukunft, die wir wollen», die Erklärung der IAO von
+1998 über grundlegende Prinzipien und Rechte bei der Arbeit und ihre Folgemassnahmen, die Ministererklärung des Wirtschafts- und Sozialrats der Vereinten Nationen von 2006 zu Vollbeschäftigung und menschenwürdiger Arbeit sowie an die
+Erklärung der IAO von 2008 über soziale Gerechtigkeit für eine faire Globalisierung.
+2. Die Vertragsparteien anerkennen, dass die Wirtschaftsentwicklung, die soziale
+Entwicklung und der Umweltschutz Elemente der nachhaltigen Entwicklung sind,
+die voneinander abhängig sind und sich gegenseitig unterstützen. Sie betonen den
+Nutzen der Zusammenarbeit in handelsbezogenen Arbeits- und Umweltangelegenheiten als Teil eines umfassenden Ansatzes für Handel und nachhaltige Entwicklung.
+3. Die Vertragsparteien bekräftigen ihre Verpflichtung, die Entwicklung des internationalen Handels in einer Weise zu fördern, die einen Beitrag zum Ziel der nachhaltigen Entwicklung leistet, sowie dieses Ziel in ihre Handelsbeziehung einzubeziehen und zu berücksichtigen.
+Art. 33
+
+Anwendungsbereich
+
+Vorbehältlich anderslautender Bestimmungen dieses Kapitels gilt dieses Kapitel für
+von den Vertragsparteien getroffene oder beibehaltene Massnahmen, die handelsund investitionsrelevante Aspekte von Arbeits31- und Umweltfragen betreffen.
+Art. 34
+
+Recht auf Regulierungstätigkeit und Schutzniveaus
+
+1. Unter Anerkennung des Rechts jeder Vertragspartei, gemäss den Bestimmungen
+dieses Abkommens ihr eigenes Arbeitsschutz- und Umweltschutzniveau zu bestimmen und ihre massgebenden Gesetze und Politiken entsprechend festzulegen oder zu
+ändern, ist jede Vertragspartei bestrebt, sicherzustellen, dass ihre Gesetze, Politiken
+und Praktiken ein hohes Umweltschutz- und Arbeitsschutzniveau vorsehen und
+fördern, das mit den Normen, Grundsätzen und Übereinkommen nach den Artikeln 36 und 37 im Einklang steht, und bemüht sich, die in diesen Gesetzen und
+Politiken vorgesehenen Schutzniveaus weiter zu verbessern.
+30
+
+31
+
+14
+
+Eingefügt durch Art. 3 des Prot. vom 20. Mai 2015, von der BVers genehmigt am
+17. März 2016 und in Kraft für die Schweiz seit 1. Febr. 2017 (AS 2017 455 453;
+BBl 2016 951).
+Wird in diesem Kapitel auf Arbeit Bezug genommen, so schliesst dies die Punkte ein, die
+für die in der IAO vereinbarten Agenda für menschenwürdige Arbeit massgebend sind.
+
+Freihandelsabkommen zwischen den EFTA-Staaten und Serbien
+
+0.632.316.821
+
+2. Die Vertragsparteien anerkennen die Bedeutung der Berücksichtigung von wissenschaftlichen, technischen und sonstigen Informationen sowie der einschlägigen
+internationalen Normen, Richtlinien und Empfehlungen bei der Vorbereitung und
+Umsetzung von Massnahmen, die im Zusammenhang mit Umwelt- und Arbeitsbedingungen stehen und Auswirkungen auf den Handel und die Investitionen zwischen
+den Vertragsparteien haben.
+Art. 35
+
+Aufrechterhaltung der Schutzniveaus bei der Anwendung und
+Durchsetzung von Gesetzen, Vorschriften oder Normen
+
+1. Die Vertragsparteien setzen ihre Gesetze, Vorschriften oder Normen im Bereich
+des Umwelt- und Arbeitsschutzes in einer Weise wirksam durch, die den Handel
+oder die Investitionen zwischen den Vertragsparteien nicht beeinflusst.
+2. Vorbehältlich Artikel 34 darf keine Vertragspartei:
+(a) das in ihren Gesetzen, Vorschriften oder Normen vorgesehene Umweltschutz- oder Arbeitsschutzniveau allein als Anreiz für Investitionen aus einer
+anderen Vertragspartei oder zur Erreichung oder Vergrösserung eines Wettbewerbsvorteils zugunsten von in ihrem Hoheitsgebiet tätigen Herstellern
+oder Dienstleistungserbringern abschwächen oder senken; oder
+(b) auf solche Gesetze, Vorschriften und Normen verzichten oder sonst von
+ihnen abweichen, noch einen solchen Verzicht oder eine solche Abweichung
+anbieten, um Investitionen aus einer anderen Vertragspartei zu fördern oder
+einen Wettbewerbsvorteil zugunsten von in ihrem Hoheitsgebiet tätigen
+Herstellern oder Dienstleistungserbringern zu erzielen oder zu vergrössern.
+Art. 36
+
+Internationale Arbeitsnormen und Arbeitsübereinkommen
+
+1. Die Vertragsparteien erinnern an die sich aus der Mitgliedschaft in der IAO und
+der von der Internationalen Arbeitskonferenz an ihrer 86. Tagung 1998 angenommenen Erklärung der IAO über grundlegende Prinzipien und Rechte bei der Arbeit
+und ihre Folgemassnahmen ergebenden Verpflichtungen, wonach die Grundsätze
+betreffend die grundlegenden Rechte einzuhalten, zu fördern und zu verwirklichen
+sind, nämlich:
+(a) die Vereinigungsfreiheit und die effektive Anerkennung des Rechts auf Kollektivverhandlungen;
+(b) die Beseitigung aller Formen von Zwangs- oder Pflichtarbeit;
+(c) die effektive Abschaffung der Kinderarbeit; und
+(d) die Beseitigung der Diskriminierung in Beschäftigung und Beruf.
+2. Die Vertragsparteien bekräftigen ihre Verpflichtung im Rahmen der Ministererklärung des Wirtschafts- und Sozialrats der Vereinten Nationen von 2006 zu Vollbeschäftigung und menschenwürdiger Arbeit, die produktive Vollbeschäftigung und
+eine menschenwürdige Arbeit für alle als Schlüsselelement der nachhaltigen Entwicklung aller Länder und als vorrangiges Ziel der internationalen Zusammenarbeit
+anzuerkennen und die Entwicklung des internationalen Handels in einer Weise zu
+
+15
+
+0.632.316.821
+
+Zollbehandlung EFTA
+
+fördern, die der produktiven Vollbeschäftigung und menschenwürdigen Arbeit für
+alle förderlich ist.
+3. Die Vertragsparteien erinnern an die sich aus der Mitgliedschaft in der IAO
+ergebenden Verpflichtungen, die von ihnen ratifizierten IAO-Übereinkommen wirksam umzusetzen und sich beständig und nachhaltig um die Ratifikation der grundlegenden Übereinkommen der IAO und der weiteren von dieser als «up-to-date»
+qualifizierten Übereinkommen zu bemühen.
+4. Die Verletzung von grundlegenden Prinzipien und Rechten bei der Arbeit wird
+nicht als legitimer Wettbewerbsvorteil geltend gemacht oder sonst zu diesem Zweck
+verwendet. Arbeitsstandards dürfen nicht für handelsprotektionistische Zwecke
+verwendet werden.
+Art. 37
+
+Multilaterale Umweltübereinkommen und Umweltprinzipien
+
+1. Die Vertragsparteien erinnern an ihre Verpflichtungen aus den multilateralen
+Umweltübereinkommen, denen sie angehören, und bekräftigen ihre Verpflichtung,
+diese in ihren jeweiligen Gesetzen, Vorschriften und Normen sowie in ihren innerstaatlichen Praktiken wirksam umzusetzen sowie die Umweltprinzipien, die in den
+in Artikel 32 genannten internationalen Instrumenten enthalten sind, zu befolgen.
+2. Die Vertragsparteien erinnern zudem an ihre Verpflichtung, ihre innerstaatlichen
+Umweltschutzgesetze, -vorschriften und -normen wirksam durchzusetzen.
+Art. 38
+
+Förderung eines nachhaltigen Handels und nachhaltiger
+Investitionen
+
+1. Die Vertragsparteien sind bestrebt, Auslandsinvestitionen in sowie den Handel
+mit und die Verbreitung von umweltfreundlichen Waren und Dienstleistungen zu
+erleichtern und zu fördern, unter anderem indem damit zusammenhängende nichttarifäre Handelshemmnisse angegangen werden. Dazu gehört auch die Förderung von
+nachhaltigen Umwelttechnologien, von Forschung, Entwicklung und Innovation zur
+Unterstützung einer grünen Wirtschaft sowie von nachhaltigen erneuerbaren Energien und energieeffizienten oder mit einem Umweltzeichen versehenen Waren und
+Dienstleistungen.
+2. Die Vertragsparteien sind bestrebt, Auslandsinvestitionen in sowie den Handel
+mit und die Verbreitung von Waren und Dienstleistungen zu erleichtern und zu
+fördern, die einen Beitrag zur nachhaltigen Entwicklung leisten, einschliesslich
+Waren und Dienstleistungen im Rahmen von Programmen für fairen oder ethischen
+Handel.
+3. Zu diesem Zweck vereinbaren die Vertragsparteien einen Meinungsaustausch
+und können gemeinsam oder bilateral in diesem Bereich eine Zusammenarbeit in
+Betracht ziehen.
+4. Die Vertragsparteien ermutigen die Zusammenarbeit zwischen Unternehmen
+bezüglich Waren, Dienstleistungen und Technologien, die einen Beitrag zur nachhaltigen Entwicklung leisten und umweltfreundlich sind.
+
+16
+
+Freihandelsabkommen zwischen den EFTA-Staaten und Serbien
+
+Art. 39
+
+0.632.316.821
+
+Zusammenarbeit in internationalen Foren
+
+Die Vertragsparteien sind bestrebt, ihre Zusammenarbeit hinsichtlich handels- und
+investitionsbezogener Arbeits- und Umweltfragen von gegenseitigem Interesse in
+relevanten bilateralen, regionalen und multilateralen Foren, denen sie angehören, zu
+verstärken.
+Art. 40
+
+Durchführung und Konsultationen
+
+1. Die Vertragsparteien bezeichnen die Verwaltungsstellen, die für die Durchführung dieses Kapitels als Kontaktstellen dienen.
+2. Eine Vertragspartei kann über die Kontaktstellen nach Absatz 1 zu jeder Angelegenheit, die sich aus diesem Kapitel ergibt, um Konsultationen auf Expertenebene
+oder im Gemischten Ausschuss ersuchen. Die Vertragsparteien unternehmen jegliche Anstrengung, um zu einer gegenseitig zufriedenstellenden Lösung der Angelegenheit zu gelangen. Wo angebracht und zwischen den Vertragsparteien vereinbart,
+können sie einschlägige internationale Organisationen oder Gremien um Rat angehen.
+3. Ist eine Vertragspartei der Auffassung, dass eine Massnahme einer anderen
+Vertragspartei die Verpflichtungen aus diesem Kapitel nicht erfüllt, so kann sie
+Konsultationen nach Artikel 43 in Anspruch nehmen.
+Art. 41
+
+Überprüfung
+
+Die Vertragsparteien überprüfen im Gemischten Ausschuss regelmässig den Fortschritt, der bei der Verfolgung der in diesem Kapitel aufgeführten Ziele erreicht
+wurde, und tragen entsprechenden internationalen Entwicklungen Rechnung, um
+Bereiche zu ermitteln, in denen weitere Massnahmen diese Ziele fördern könnten.
+
+7. Kapitel:32 Institutionelle Bestimmungen
+Art. 42
+
+Gemischter Ausschuss
+
+1. Die Vertragsparteien setzen hiermit den Gemischten Ausschuss EFTA-Serbien
+ein. Er besteht aus Vertretern der Vertragsparteien, die von Ministern oder zu diesem Zweck von diesen delegierten hohen Beamten angeführt werden.
 2. Der Gemischte Ausschuss:
 (a) beaufsichtigt und überprüft die Umsetzung dieses Abkommens unter anderem durch eine Gesamtprüfung der Anwendung der Vorschriften dieses Abkommens, unter Beachtung spezifischer Überprüfungsklauseln dieses Abkommens;
+
+32
+
+In Folge Einfügung des neuen 6. Kapitels wurden die ursprünglichen Kap. 6–8 zu
+Kap. 7–9 und ihre Art. 32–45 zu Art. 42–55 (AS 2017 455 Art. 3).
+
+17
+
+0.632.316.821
+
+Zollbehandlung EFTA
+
 (b) prüft die Möglichkeit der Beseitigung weiterer Handelsschranken und anderer den Handel zwischen den EFTA-Staaten und Serbien einschränkenden
 Massnahmen;
 (c) beaufsichtigt die weitere Entwicklung dieses Abkommens;
@@ -664,17 +857,17 @@ das Inkrafttreten solcher Beschlüsse festlegen.
 unter dem Vorbehalt der Erfüllung verfassungsrechtlicher Bestimmungen angenommen, so tritt der Beschluss zum Zeitpunkt in Kraft, an dem die letzte Vertragspartei dem Depositar notifiziert, dass ihre innerstaatlichen Vorschriften erfüllt worden sind, sofern der Beschluss selbst keinen späteren Zeitpunkt bestimmt. Der
 Gemischte Ausschuss kann beschliessen, dass der Beschluss für diejenigen Vertragsparteien in Kraft tritt, die ihre innerstaatlichen Vorschriften erfüllt haben, sofern
 Serbien unter diesen Vertragsparteien ist. Eine Vertragspartei kann einen Beschluss
-14
+des Gemischten Ausschusses bis zu dessen Inkrafttreten für diese Vertragspartei
+unter Vorbehalt ihrer verfassungsrechtlichen Bestimmungen vorläufig anwenden.
+
+18
 
 Freihandelsabkommen zwischen den EFTA-Staaten und Serbien
 
 0.632.316.821
 
-des Gemischten Ausschusses bis zu dessen Inkrafttreten für diese Vertragspartei
-unter Vorbehalt ihrer verfassungsrechtlichen Bestimmungen vorläufig anwenden.
-
-7. Kapitel: Streitbeilegung
-Art. 33
+8. Kapitel: Streitbeilegung
+Art. 43
 
 Konsultationen
 
@@ -691,8 +884,8 @@ unter Angabe aller sachdienlichen Informationen.
 nach Absatz 2 im Gemischten Ausschuss statt, falls eine der Vertragsparteien dies
 verlangt, um eine gemeinsam annehmbare Lösung zu finden. Antwortet die Vertragspartei, an die ein Gesuch nach Absatz 2 gerichtet ist, nicht innert 10 Tagen oder
 tritt sie nicht innert 20 Tagen nach Eingang des Gesuchs in Konsultationen ein, so
-kann die ersuchende Vertragspartei die Einsetzung eines Schiedsgerichts in Übereinstimmung mit Artikel 34 verlangen.
-Art. 34
+kann die ersuchende Vertragspartei die Einsetzung eines Schiedsgerichts in Übereinstimmung mit Artikel 4433 verlangen.
+Art. 44
 
 Schiedsverfahren
 
@@ -704,24 +897,29 @@ wird den anderen Vertragsparteien zugestellt, damit diese entscheiden können, o
 sie sich an dem Streitfall beteiligen wollen.
 2. Beantragt mehr als eine Vertragspartei die Einsetzung eines Schiedsgerichts in
 derselben Angelegenheit, so wird nach Möglichkeit ein einziges Schiedsgericht zur
-Beurteilung dieser Streitigkeit eingesetzt26.
+Beurteilung dieser Streitigkeit eingesetzt34.
+3. Eine Vertragspartei, die nicht Streitpartei ist, kann mit schriftlichem Gesuch an
+die Streitparteien dem Schiedsgericht schriftliche Eingaben unterbreiten, schriftliche
+Eingaben einschliesslich Anhängen der Streitparteien erhalten, den Anhörungen
+beiwohnen und mündliche Stellungnahmen abgeben.
 
-26
+33
 
+34
+
+Verweis gemäss Art. 4 des Prot. vom 20. Mai 2015, von der BVers genehmigt am
+17. März 2016 und in Kraft für die Schweiz seit 1. Febr. 2017 (AS 2017 455 453;
+BBl 2016 951).
 Für den Zweck dieses Kapitels werden die Begriffe «Vertragspartei» und «Streitpartei»
 unabhängig davon verwendet, ob zwei oder mehr Vertragsparteien an einer Streitigkeit
 beteiligt sind.
 
-15
+19
 
 0.632.316.821
 
 Zollbehandlung EFTA
 
-3. Eine Vertragspartei, die nicht Streitpartei ist, kann mit schriftlichem Gesuch an
-die Streitparteien dem Schiedsgericht schriftliche Eingaben unterbreiten, schriftliche
-Eingaben einschliesslich Anhängen der Streitparteien erhalten, den Anhörungen
-beiwohnen und mündliche Stellungnahmen abgeben.
 4. Das Schiedsgericht besteht aus drei Mitgliedern. Innert 25 Tagen nach Erhalt der
 Notifikation nach Absatz 1 ernennt jede Streitpartei ein Mitglied, sofern nicht ein
 einziges Schiedsgericht in Übereinstimmung mit Absatz 2 eingesetzt wird. In diesem
@@ -738,7 +936,7 @@ Präsidenten des Schiedsgerichts. Dieser Zeitraum kann um höchstens 90 Tage ver
 8. Sofern in diesem Abkommen nicht anders bestimmt oder von den Streitparteien
 vereinbart, gelten die freiwilligen Regeln der Streitbeilegung zwischen zwei Staaten
 des Ständigen Schiedshofes (CPA), Stand 20. Oktober 1992.
-Art. 35
+Art. 45
 
 Umsetzung des Urteils
 
@@ -755,40 +953,39 @@ der Streitigkeit 30 Tage nach vorgängiger Notifikation Vorteile, die nach diese
 Abkommen gewährt wurden, aussetzen, jedoch nur im gleichwertigen Umfang wie
 die Vorteile, die von der Massnahme, die vom Schiedsgericht für abkommenswidrig
 befunden wurde, betroffen sind.
-
-16
+4. Jede Streitigkeit in Bezug auf die Umsetzung des Urteils oder die notifizierte
+Aussetzung wird auf Ersuchen einer Streitpartei vom Schiedsgericht entschieden,
+bevor ein Ausgleich gesucht oder die Aussetzung von Vorteilen angewendet werden
+kann. Das Schiedsgericht kann auch darüber befinden, ob die Umsetzungsmassnahmen, die nach der Aussetzung von Vorteilen ergriffen wurden, mit dem Urteil
+vereinbar sind und ob die Aussetzung von Vorteilen zu beenden oder zu ändern
+20
 
 Freihandelsabkommen zwischen den EFTA-Staaten und Serbien
 
 0.632.316.821
 
-4. Jede Streitigkeit in Bezug auf die Umsetzung des Urteils oder die notifizierte
-Aussetzung wird auf Ersuchen einer Streitpartei vom Schiedsgericht entschieden,
-bevor ein Ausgleich gesucht oder die Aussetzung von Vorteilen angewendet werden
-kann. Das Schiedsgericht kann auch darüber befinden, ob die Umsetzungsmassnahmen, die nach der Aussetzung von Vorteilen ergriffen wurden, mit dem Urteil
-vereinbar sind und ob die Aussetzung von Vorteilen zu beenden oder zu ändern ist.
-Das Urteil des Schiedsgerichts nach diesem Absatz ergeht in der Regel innert
+ist. Das Urteil des Schiedsgerichts nach diesem Absatz ergeht in der Regel innert
 45 Tagen nach Eingang des Gesuchs.
-Art. 36
+Art. 46
 
 Nichtanwendung
 
 Dieses Kapitel gilt nicht für die Artikel 12 und 13 sowie für Artikel 17 Absatz 1 und
 Artikel 20 Absatz 1, bei denen die WTO-Vereinbarung über Regeln und Verfahren
-für die Streitbeilegung27 anwendbar ist.
+für die Streitbeilegung35 anwendbar ist.
 
-8. Kapitel: Schlussbestimmungen
-Art. 37
+9. Kapitel: Schlussbestimmungen
+Art. 47
 
 Einhaltung von Verpflichtungen
 
 Die Vertragsparteien treffen zur Einhaltung von Verpflichtungen aus diesem Abkommen alle erforderlichen Massnahmen allgemeiner oder besonderer Art.
-Art. 38
+Art. 48
 
 Anhänge und Protokolle
 
 Die Anhänge und Protokolle zu diesem Abkommen sind einschliesslich ihrer Appendizes Bestandteile dieses Abkommens.
-Art. 39
+Art. 49
 
 Entwicklungsklausel
 
@@ -800,17 +997,7 @@ Bereiche auszudehnen. Der Gemischte Ausschuss prüft diese Möglichkeit regelmä
 2. Abkommen, die aus dem in Absatz 1 genannten Verfahren hervorgehen, bedürfen
 der Ratifizierung, Annahme oder Genehmigung durch die Vertragsparteien nach
 deren eigenen Verfahren.
-
-27
-
-SR 0.632.20, Anhang 2
-
-17
-
-0.632.316.821
-Art. 40
-
-Zollbehandlung EFTA
+Art. 50
 
 Änderungen
 
@@ -818,7 +1005,17 @@ Zollbehandlung EFTA
 Sofern von den Vertragsparteien nicht anders vereinbart, treten Änderungen am
 ersten Tag des dritten Monats nach Hinterlegung der letzten Ratifikations-, Annahme- oder Genehmigungsurkunde in Kraft.
 2. Der Änderungstext sowie die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Depositar hinterlegt.
-Art. 41
+
+35
+
+SR 0.632.20, Anhang 2
+
+21
+
+0.632.316.821
+Art. 51
+
+Zollbehandlung EFTA
 
 Verhältnis zu anderen internationalen Abkommen
 
@@ -831,7 +1028,7 @@ Freihandelszonen, Grenzverkehrsregelungen und anderen präferenziellen Abkommen 
 einer Nicht-Partei bei, so räumt sie, auf Ersuchen jeder anderen Vertragspartei,
 angemessene Gelegenheit für Konsultationen mit der ersuchenden Vertragspartei
 ein.
-Art. 42
+Art. 52
 
 Beitritt
 
@@ -842,7 +1039,7 @@ einigen. Die Beitrittsurkunde wird beim Depositar hinterlegt.
 2. Für einen beitretenden Staat tritt dieses Abkommen am ersten Tag des dritten
 Monats in Kraft, nachdem seine Beitrittsurkunde hinterlegt oder die Beitrittsbedingungen durch die bisherigen Vertragsparteien genehmigt worden sind, je nachdem,
 welcher Zeitpunkt der spätere ist.
-Art. 43
+Art. 53
 
 Rücktritt und Beendigung
 
@@ -853,14 +1050,7 @@ wird.
 3. Jeder EFTA-Staat, der vom Übereinkommen zur Errichtung der Europäischen
 Freihandelsassoziation zurücktritt, hört am Tag, an dem der Rücktritt Wirkung
 erlangt, ipso facto auf, Vertragspartei dieses Abkommens zu sein.
-
-18
-
-Freihandelsabkommen zwischen den EFTA-Staaten und Serbien
-
-Art. 44
-
-0.632.316.821
+Art. 54
 
 Inkrafttreten
 
@@ -868,7 +1058,13 @@ Inkrafttreten
 Übereinstimmung mit den jeweiligen verfassungsrechtlichen Bestimmungen der
 Vertragsparteien. Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Depositar hinterlegt.
 2. Dieses Abkommen tritt am 1. April 2010 für diejenigen Vertragsparteien in
-Kraft, die mindestens zwei Monate vor diesem Zeitpunkt ihre Ratifikations-, Annahme- oder Genehmigungsurkunden beim Depositar hinterlegt oder ihm die vorläufige Anwendung notifiziert haben, vorausgesetzt, Serbien gehöre zu diesen Vertragsparteien.
+Kraft, die mindestens zwei Monate vor diesem Zeitpunkt ihre Ratifikations-, Annahme- oder Genehmigungsurkunden beim Depositar hinterlegt oder ihm die vorläu22
+
+Freihandelsabkommen zwischen den EFTA-Staaten und Serbien
+
+0.632.316.821
+
+fige Anwendung notifiziert haben, vorausgesetzt, Serbien gehöre zu diesen Vertragsparteien.
 3. Falls dieses Abkommen nicht am 1. April 2010 in Kraft tritt, so tritt es am ersten
 Tag des dritten Monats in Kraft, nachdem mindestens ein EFTA-Staat sowie Serbien
 ihre Ratifikations-, Annahme- oder Genehmigungsurkunden beim Depositar hinterlegt oder diesem die vorläufige Anwendung notifiziert haben.
@@ -880,7 +1076,7 @@ Genehmigung durch diese Vertragspartei vorläufig anwenden. Die vorläufige Anwe
 oder wird erst vorläufig angewendet, wenn gleichzeitig das Zusatzabkommen zwischen dem EFTA-Staat und Serbien über den Handel mit landwirtschaftlichen
 Erzeugnissen in Kraft tritt oder vorläufig angewendet wird. Es bleibt zwischen
 diesem EFTA-Staat und Serbien so lange in Kraft, wie zwischen ihnen das Zusatzabkommen in Kraft bleibt.
-Art. 45
+Art. 55
 
 Depositar
 
@@ -890,7 +1086,7 @@ Abkommen unterzeichnet.
 Geschehen zu Genf, am 17. Dezember 2009, in einer Urschrift. Der Depositar übermittelt den Vertragsparteien beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
-19
+23
 
 0.632.316.821
 
@@ -929,7 +1125,8 @@ Technische Vorschriften
 Art. 14
 Handelserleichterung
 Art. 15
-Unterausschuss über Ursprungsregeln, Zollverfahren und Handelserleichterung
+Unterausschuss über Ursprungsregeln,
+Zollverfahren und Handelserleichterung
 Art. 16
 Staatliche Handelsunternehmen
 Art. 17
@@ -965,102 +1162,127 @@ Art. 30
 Zahlungsbilanzschwierigkeiten
 Art. 31
 Klarstellungen
-6. Kapitel: Institutionelle Bestimmungen
+6. Kapitel: Handel und nachhaltige Entwicklung
 Art. 32
-Gemischter Ausschuss
-
-20
+Hintergrund und Ziele
+Art. 33
+Anwendungsbereich
+Art. 34
+Recht auf Regulierungstätigkeit und Schutzniveaus
+24
 
 Freihandelsabkommen zwischen den EFTA-Staaten und Serbien
 
+Art. 35
+Art. 36
+Art. 37
+Art. 38
+Art. 39
+Art. 40
+Art. 41
+
 0.632.316.821
 
-7. Kapitel: Streitbeilegung
-Art. 33
-Konsultationen
-Art. 34
-Schiedsverfahren
-Art. 35
-Umsetzung des Urteils
-Art. 36
-Nichtanwendung
-8. Kapitel: Schlussbestimmungen
-Art. 37
-Einhaltung von Verpflichtungen
-Art. 38
-Anhänge und Protokolle
-Art. 39
-Entwicklungsklausel
-Art. 40
-Änderungen
-Art. 41
-Verhältnis zu anderen internationalen Abkommen
+Aufrechterhaltung der Schutzniveaus bei der Anwendung und
+Durchsetzung von Gesetzen, Vorschriften oder Normen
+Internationale Arbeitsnormen und Arbeitsübereinkommen
+Multilaterale Umweltübereinkommen und Umweltprinzipien
+Förderung eines nachhaltigen Handels und nachhaltiger Investitionen
+Zusammenarbeit in internationalen Foren
+Durchführung und Konsultationen
+Überprüfung
+
+7. Kapitel: Institutionelle Bestimmungen
 Art. 42
-Beitritt
+Gemischter Ausschuss
+8. Kapitel: Streitbeilegung
 Art. 43
-Rücktritt und Beendigung
+Konsultationen
 Art. 44
-Inkrafttreten
+Schiedsverfahren
 Art. 45
+Umsetzung des Urteils
+Art. 46
+Nichtanwendung
+9. Kapitel: Schlussbestimmungen
+Art. 47
+Einhaltung von Verpflichtungen
+Art. 48
+Anhänge und Protokolle
+Art. 49
+Entwicklungsklausel
+Art. 50
+Änderungen
+Art. 51
+Verhältnis zu anderen internationalen Abkommen
+Art. 52
+Beitritt
+Art. 53
+Rücktritt und Beendigung
+Art. 54
+Inkrafttreten
+Art. 55
 Depositar
 
-21
+25
 
 0.632.316.821
 
 Zollbehandlung EFTA
 
-Liste der Anhänge28
+Liste der Anhänge36
 Annex I
 Annex II
 Annex III
 
+Annex IV
+Annex V
+Annex VI
+Annex VII
+
+Protocol A
+
+Protocol B
+
 Referred to in Subparagraph 1 (a) of Article 6 – Excluded products
-Referred to in Subparagraph 1 (c) of Article 6 – Fish and other marine products
+Referred to in Subparagraph 1 (c) of Article 6 – Fish and other marine
+products
 Referred to in Paragraph 1 of Article 8 – Tariff dismantling
 Table A of Annex III
 Table B of Annex III
 Table C of Annex III
-Annex IV
 Referred to in Article 14 – Tariff facilitation
-Annex V
 Referred to in Paragraph 2 of Article 15 – Mandate of the Sub-Committee on
 rules of origin, customs procedures and trade facilitation
-Annex VI
 Referred to in Article 24 – Protection of intellectual property
-Annex VII
-Regarding transitional rules covering certain articles of the Free Trade Agreement between the EFTA States and the Republic of Serbia
-Protocol A
-Referred to in Subparagraph 1 (b) of Article 6 – Processed agricultural products
-Table 1 of Protocol A
-Tariff concessions EFTA
-Table 2 of Protocol A
-Tariff concessions Serbia
-Protocol B
+Regarding transitional rules covering certain articles of the Free Trade
+Agreement between the EFTA States and the Republic of Serbia
+Referred to in Subparagraph 1 (b) of Article 6 – Processed agricultural
+products
+Table 1 of Protocol A – Tariff concessions EFTA
+Table 2 of Protocol A – Tariff concessions Serbia
 Referred to in Article 7 – Definition of the concept of «originating products»
 and methods of administrative cooperation
-Appendix 1 to Protocol B
-Introductory notes to the list in Appendix 2
-Appendix 2 to Protocol B
-List of working or processing required to be
-carried out on non-originating materials in order
-that the product manufactured can obtain originating status
-Appendix 3A to Protocol B Specimens of movement certificate EUR.1 and
+Appendix 1 to Protocol B – Introductory notes to the list in Appendix 2
+Appendix 2 to Protocol B – List of working or processing required to be
+carried out on non-originating materials in order that the product manufactured can obtain originating status
+Appendix 3A to Protocol B – Specimens of movement certificate EUR.1 and
 application for a movement certificate EUR.1
-Appendix 3B to Protocol B Specimens of movement certificate EUR-MED
-and application for a movement certificate EURMED
-Appendix 4A to Protocol B Text of the invoice declaration
-Appendix 4B to Protocol B Text of the invoice declaration EUR-MED
-Appendix 5 to Protocol B
-List of countries or territories participating in the
-Euro-Mediterranean Partnership based on the
-Barcelona Declaration
-Declaration by Norway regarding Article 25 of the Free Trade Agreement between the EFTA
-States and the Republic of Serbia
+Appendix 3B to Protocol B – Specimens of movement certificate EUR-MED
+and application for a movement certificate EUR-MED
+Appendix 4A to Protocol B – Text of the invoice declaration
+Appendix 4B to Protocol B – Text of the invoice declaration EUR-MED
+Appendix 5 to Protocol B – List of countries or territories participating in the
+Euro-Mediterranean Partnership based on the Barcelona Declaration
 
-28
+Joint Committee
+Decisions
+No 1-12
+Rules of Procedure
 
-22
+36
 
-Die Anhänge, Protokolle und Erklärungen sind nur in englischer Originalsprache verfügbar und können eingesehen werden auf der Internetseite der EFTA unter folgender
-Adresse: http://www.efta.int/free-trade/free-trade-agreements/serbia/
+26
+
+Diese Dokumente sind nur in englischer Originalsprache verfügbar und können eingesehen werden auf der Internetseite der EFTA unter folgender Adresse:
+http://www.efta.int/free-trade/free-trade-agreements/serbia/
