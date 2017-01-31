@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.250"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "de"
-version: "2016-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.250/versions/1409/show_as_json"
+version: "2017-02-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.250/versions/2291/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18889"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Kindes- und Erwachsenenschutz
 
 (VKES)
 
-vom 22.08.2012 (Stand 01.01.2016)
+vom 22.08.2012 (Stand 01.02.2017)
 
 Der Staatsrat des Kantons Wallis
 
@@ -145,17 +145,13 @@ verordnet:[^1]
 
 ###### Art. 15 Ausbildung
 
-<sup>1</sup> Mindestens zu Beginn jeder Amtsperiode organisiert das Departement zusammen mit den Inspektoren und den Universitäten oder Fachhochschulen ein Seminar über das Kindes- und Erwachsenenschutzrecht.
+<sup>1</sup> Das Departement sorgt für die Ausbildung der Mitglieder der KESB. \*
 
-<sup>2</sup> Das für die Jugend beauftragte Departement nimmt ebenfalls an diesem Seminar teil und übermittelt den KESB sämtliche notwendigen Informationen im Bereich des Kindesschutzes. Es stellt ihnen ein Verzeichnis der verschiedenen Institutionen und der verschiedenen zuständigen Dienststellen im Bereich des Jugendschutzes zur Verfügung.
+<sup>2</sup> Das für die Jugend beauftragte Departement stellt den KESB ein Verzeichnis der verschiedenen Institutionen und der verschiedenen zuständigen Dienststellen im Bereich des Jugendschutzes zur Verfügung. \*
 
 <sup>3</sup> Die Ausbildungskosten gehen zu Lasten der Gemeinde oder der Gemeindevereinigung.
 
-###### Art. 16 Jährliche Sitzung
-
-<sup>1</sup> Zu Beginn eines jeden Jahres hält die KESB eine spezielle Sitzung, um den Bestand der ihrer Gerichtsbarkeit unterliegenden Schutzmassnahmen und der anderen laufenden Interventionen der eigenen Vorsorge (Art. 368, 373 ZGB) sowie der Massnahmen von Gesetzes wegen (Art. 376, 385 ZGB) aufzunehmen. Sie prüft bei dieser Gelegenheit, ob die Massnahmen beizubehalten, zu ändern oder aufzuheben sind, oder ob in anderen Fällen derartige Massnahmen anzuordnen sind.
-
-<sup>2</sup> Sie führt ein Inventar der laufenden Massnahmen, datiert dieses und klassiert es als Beilage zum Personenverzeichnis.
+###### Art. 16 \* …
 
 ###### Art. 17 Beistandschaft von Angehörigen
 
@@ -168,8 +164,8 @@ verordnet:[^1]
 <sup>1</sup> Die KESB hat die Verpflichtung zu führen:
 
 - a) für die Erwachsenen und für die Minderjährigen eine elektronische Datenbank der persönlichen Daten, die mindestens die vom Departement verlangten Informationen enthält und welche zur Führung der Fälle und der Statistik dient;
-- b) ein Personenverzeichnis;
-- c) ein Verzeichnis der Akten.
+- b) \* …
+- c) \* …
 
 <sup>2</sup> Im Übrigen führt sie für jeden Fall:
 
@@ -177,28 +173,9 @@ verordnet:[^1]
 - b) die Übernahme-, Ergänzungs- und Korrekturinventare;
 - c) eine Schlussrechnung.
 
-###### Art. 19 Personenverzeichnis
+###### Art. 19 \* …
 
-<sup>1</sup> Das Personenverzeichnis enthält in alphabetischer Reiheinfolge alle Familiennamen sowie alle notwendigen Angaben zu einer Person, deren Fall eine Intervention der KESB erfordert hat, sofern diese Daten nicht schon in der elektronisch erfassten Datenbank verzeichnet sind.
-
-<sup>2</sup> Für jede Person wird angegeben:
-
-- a) der Name und Vorname des Inhabers;
-- b) das genaue Geburtsdatum und die Abstammung;
-- c) der Wohnsitz und Aufenthaltsort;
-- d) die verschiedenen Schutzmassnahmen, ihre Errichtungsdaten mit dem Hinweis auf die entsprechende Akte;
-- e) alle Vorgänge, welche Gegenstand eines Beschlusses oder einer Verhandlung sind, ihr Datum sowie der Hinweis auf die entsprechende Akte.
-
-###### Art. 20 Verzeichnis der Akten
-
-<sup>1</sup> Das Verzeichnis der Akten wird in elektronischer Form geführt und bildet Gegenstand einer jährlichen Klassierung in chronologischer Reihenfolge.
-
-<sup>2</sup> Das Verzeichnis enthält:
-
-- a) das Eröffnungsjahr der Akten;
-- b) die Aktennummer in chronologischer Reihenfolge nach Eröffnung;
-- c) die Identität der betroffenen Person;
-- d) eine kurze Beschreibung des Akteninhalts.
+###### Art. 20 \* …
 
 ###### Art. 21 Aktenführung
 
@@ -244,7 +221,7 @@ verordnet:[^1]
 
 <sup>1</sup> Die Rechnung muss entsprechend den bei der kaufmännischen Buchführung zu beachtenden Grundsätzen vorgelegt werden. Die KESB kann den Beistand ermächtigen, die Rechnung in Form von Bankauszügen vorzulegen.
 
-<sup>2</sup> Die Rechnung muss die Rechnungsbelege (Quittungen, Erklärungen, Urkunden usw.) und eine Berichterstattung (Art. 27) enthalten.
+<sup>2</sup> Die Rechnung muss die Rechnungsbelege (Quittungen, Erklärungen, Urkunden, usw.) und eine Berichterstattung (Art. 27) enthalten. Der Beistand unterschreibt die Rechnung und die Berichterstattung. \*
 
 <sup>3</sup> Wenn mit Zustimmung der KESB eine Einnahme oder Ausgabe erzielt wurde, muss das Datum dieser Einwilligung angegeben werden.
 
@@ -432,6 +409,14 @@ CSW BO/Abl 39/2012
 | 13.04.2016 | 01.01.2016 | Art. 9 Abs. 3, a) | geändert | BO/Abl. 17/2016 |
 | 13.04.2016 | 01.01.2016 | Art. 9 Abs. 3, b) | geändert | BO/Abl. 17/2016 |
 | 13.04.2016 | 01.01.2016 | Art. 10 Abs. 1 | geändert | BO/Abl. 17/2016 |
+| 25.01.2017 | 01.02.2017 | Art. 15 Abs. 1 | geändert | BO/Abl 5/2017 |
+| 25.01.2017 | 01.02.2017 | Art. 15 Abs. 2 | geändert | BO/Abl 5/2017 |
+| 25.01.2017 | 01.02.2017 | Art. 16 | aufgehoben | BO/Abl 5/2017 |
+| 25.01.2017 | 01.02.2017 | Art. 18 Abs. 1, b) | aufgehoben | BO/Abl 5/2017 |
+| 25.01.2017 | 01.02.2017 | Art. 18 Abs. 1, c) | aufgehoben | BO/Abl 5/2017 |
+| 25.01.2017 | 01.02.2017 | Art. 19 | aufgehoben | BO/Abl 5/2017 |
+| 25.01.2017 | 01.02.2017 | Art. 20 | aufgehoben | BO/Abl 5/2017 |
+| 25.01.2017 | 01.02.2017 | Art. 26 Abs. 2 | geändert | BO/Abl 5/2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -446,6 +431,14 @@ CSW BO/Abl 39/2012
 | Art. 9 Abs. 3, a) | 13.04.2016 | 01.01.2016 | geändert | BO/Abl. 17/2016 |
 | Art. 9 Abs. 3, b) | 13.04.2016 | 01.01.2016 | geändert | BO/Abl. 17/2016 |
 | Art. 10 Abs. 1 | 13.04.2016 | 01.01.2016 | geändert | BO/Abl. 17/2016 |
+| Art. 15 Abs. 1 | 25.01.2017 | 01.02.2017 | geändert | BO/Abl 5/2017 |
+| Art. 15 Abs. 2 | 25.01.2017 | 01.02.2017 | geändert | BO/Abl 5/2017 |
+| Art. 16 | 25.01.2017 | 01.02.2017 | aufgehoben | BO/Abl 5/2017 |
+| Art. 18 Abs. 1, b) | 25.01.2017 | 01.02.2017 | aufgehoben | BO/Abl 5/2017 |
+| Art. 18 Abs. 1, c) | 25.01.2017 | 01.02.2017 | aufgehoben | BO/Abl 5/2017 |
+| Art. 19 | 25.01.2017 | 01.02.2017 | aufgehoben | BO/Abl 5/2017 |
+| Art. 20 | 25.01.2017 | 01.02.2017 | aufgehoben | BO/Abl 5/2017 |
+| Art. 26 Abs. 2 | 25.01.2017 | 01.02.2017 | geändert | BO/Abl 5/2017 |
 | Titel 5a | 27.05.2015 | 01.07.2015 | eingefügt | BO/Abl. 23/2015 |
 | Art. 32a | 27.05.2015 | 01.07.2015 | eingefügt | BO/Abl. 23/2015 |
 | Art. 32b | 27.05.2015 | 01.07.2015 | eingefügt | BO/Abl. 23/2015 |
