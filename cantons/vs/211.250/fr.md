@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.250"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "fr"
-version: "2016-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.250/versions/1409/show_as_json"
+version: "2017-02-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.250/versions/2291/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18889"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur la protection de l'enfant et de l'adulte
 
 (OPEA)
 
-du 22.08.2012 (état 01.01.2016)
+du 22.08.2012 (état 01.02.2017)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -145,17 +145,13 @@ ordonne:[^1]
 
 ###### Art. 15 Formation
 
-<sup>1</sup> Au début de chaque période administrative au moins, le département organise, en collaboration avec les inspecteurs et des Universités ou Hautes Ecoles spécialisées, un séminaire sur le droit de protection de l'enfant et de l'adulte.
+<sup>1</sup> Le département veille à la formation des membres des APEA. \*
 
-<sup>2</sup> Le département en charge de la jeunesse participe également à ce séminaire en donnant aux APEA toutes les informations nécessaires en matière de protection des enfants. Il met à leur disposition un répertoire des différentes institutions et différents services compétents dans le domaine de la protection de la jeunesse.
+<sup>2</sup> Le département en charge de la jeunesse met à la disposition des APEA un répertoire des différentes institutions et différents services compétents dans le domaine de la protection de la jeunesse. \*
 
 <sup>3</sup> Les frais de formation sont à la charge de la commune ou du groupement de communes.
 
-###### Art. 16 Séance annuelle
-
-<sup>1</sup> Au début de chaque année, l'APEA tient une séance spéciale afin de dresser un état des mesures de protection soumises à sa juridiction et des autres interventions en cours se rapportant aux mesures personnelles anticipées (art. 368, 373 CC) et aux mesures appliquées de plein droit (art. 376, 385 CC). Elle examine à cette occasion s'il y a lieu de maintenir, de modifier ou de lever ces mesures, ou s'il y a lieu d'en ordonner dans d'autres cas.
-
-<sup>2</sup> Elle tient un inventaire des mesures en cours, le date et le classe en annexe au répertoire nominatif.
+###### Art. 16 \* …
 
 ###### Art. 17 Curatelle confiée à des proches
 
@@ -168,8 +164,8 @@ ordonne:[^1]
 <sup>1</sup> L'APEA a l'obligation de tenir:
 
 - a) pour les adultes et pour les mineurs, une base de données personnelles informatisée, contenant au minimum les informations exigées par le département, qui sert à la gestion des cas et à la statistique;
-- b) un répertoire nominatif;
-- c) un répertoire des dossiers.
+- b) \* …
+- c) \* …
 
 <sup>2</sup> En outre, pour chaque cause, elle tient:
 
@@ -177,28 +173,9 @@ ordonne:[^1]
 - b) des inventaires d'entrée, complémentaires et rectificatifs;
 - c) un compte final.
 
-###### Art. 19 Répertoire nominatif
+###### Art. 19 \* …
 
-<sup>1</sup> Le répertoire nominatif contient, d'après l'ordre alphabétique du nom de famille, toutes les données nécessaires relatives à une personne dont la cause a nécessité une intervention de l'APEA, pour autant que ces données ne figurent pas déjà dans la base de données informatisée.
-
-<sup>2</sup> Pour chaque personne sont mentionnés:
-
-- a) le nom et le prénom du titulaire;
-- b) la date exacte de sa naissance et sa filiation;
-- c) le domicile et le lieu de séjour;
-- d) les différentes mesures de protection, leur date d'institution ainsi que leurs références au dossier correspondant;
-- e) toutes les opérations faisant l'objet d'une décision ou d'une délibération, leur date ainsi que leurs références au dossier correspondant.
-
-###### Art. 20 Répertoire des dossiers
-
-<sup>1</sup> Le répertoire des dossiers est tenu en la forme informatique et fait l’objet d'un classement chronologique annuel.
-
-<sup>2</sup> Le répertoire contient:
-
-- a) l'année d'ouverture du dossier;
-- b) le numéro du dossier suivant l'ordre chronologique d'ouverture;
-- c) l'identité de la personne concernée;
-- d) une brève description de l'objet du dossier.
+###### Art. 20 \* …
 
 ###### Art. 21 Tenue des dossiers
 
@@ -244,7 +221,7 @@ ordonne:[^1]
 
 <sup>1</sup> Les comptes doivent être présentés conformément aux principes à observer dans la comptabilité commerciale. L'APEA peut autoriser le curateur à présenter les comptes sous la forme d'un relevé de compte bancaire.
 
-<sup>2</sup> Les comptes doivent être accompagnés des pièces justificatives (quittances, déclarations, actes, etc.) et d'un rapport d'activité (art. 27).
+<sup>2</sup> Les comptes doivent être accompagnés des pièces justificatives (quittances, déclarations, actes, etc.) et d'un rapport d'activité (art. 27). Le curateur appose sa signature sur les comptes et le rapport d'activité. \*
 
 <sup>3</sup> Si une recette ou une dépense a été faite avec le consentement de l'APEA, la date de cette autorisation doit être indiquée.
 
@@ -432,6 +409,14 @@ RCV BO/Abl 39/2012
 | 13.04.2016 | 01.01.2016 | Art. 9 al. 3, a) | modifié | BO/Abl. 17/2016 |
 | 13.04.2016 | 01.01.2016 | Art. 9 al. 3, b) | modifié | BO/Abl. 17/2016 |
 | 13.04.2016 | 01.01.2016 | Art. 10 al. 1 | modifié | BO/Abl. 17/2016 |
+| 25.01.2017 | 01.02.2017 | Art. 15 al. 1 | modifié | BO/Abl 5/2017 |
+| 25.01.2017 | 01.02.2017 | Art. 15 al. 2 | modifié | BO/Abl 5/2017 |
+| 25.01.2017 | 01.02.2017 | Art. 16 | abrogé | BO/Abl 5/2017 |
+| 25.01.2017 | 01.02.2017 | Art. 18 al. 1, b) | abrogé | BO/Abl 5/2017 |
+| 25.01.2017 | 01.02.2017 | Art. 18 al. 1, c) | abrogé | BO/Abl 5/2017 |
+| 25.01.2017 | 01.02.2017 | Art. 19 | abrogé | BO/Abl 5/2017 |
+| 25.01.2017 | 01.02.2017 | Art. 20 | abrogé | BO/Abl 5/2017 |
+| 25.01.2017 | 01.02.2017 | Art. 26 al. 2 | modifié | BO/Abl 5/2017 |
 
 # Tableau des modifications par disposition
 
@@ -446,6 +431,14 @@ RCV BO/Abl 39/2012
 | Art. 9 al. 3, a) | 13.04.2016 | 01.01.2016 | modifié | BO/Abl. 17/2016 |
 | Art. 9 al. 3, b) | 13.04.2016 | 01.01.2016 | modifié | BO/Abl. 17/2016 |
 | Art. 10 al. 1 | 13.04.2016 | 01.01.2016 | modifié | BO/Abl. 17/2016 |
+| Art. 15 al. 1 | 25.01.2017 | 01.02.2017 | modifié | BO/Abl 5/2017 |
+| Art. 15 al. 2 | 25.01.2017 | 01.02.2017 | modifié | BO/Abl 5/2017 |
+| Art. 16 | 25.01.2017 | 01.02.2017 | abrogé | BO/Abl 5/2017 |
+| Art. 18 al. 1, b) | 25.01.2017 | 01.02.2017 | abrogé | BO/Abl 5/2017 |
+| Art. 18 al. 1, c) | 25.01.2017 | 01.02.2017 | abrogé | BO/Abl 5/2017 |
+| Art. 19 | 25.01.2017 | 01.02.2017 | abrogé | BO/Abl 5/2017 |
+| Art. 20 | 25.01.2017 | 01.02.2017 | abrogé | BO/Abl 5/2017 |
+| Art. 26 al. 2 | 25.01.2017 | 01.02.2017 | modifié | BO/Abl 5/2017 |
 | Titre 5a | 27.05.2015 | 01.07.2015 | introduit | BO/Abl. 23/2015 |
 | Art. 32a | 27.05.2015 | 01.07.2015 | introduit | BO/Abl. 23/2015 |
 | Art. 32b | 27.05.2015 | 01.07.2015 | introduit | BO/Abl. 23/2015 |
