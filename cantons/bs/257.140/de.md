@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.140"
 title: "Verordnung über das Informatiksystem der Staatsanwaltschaft"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/257.140/versions/2908/show_as_json"
+version: "2017-02-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/257.140/versions/4009/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4582"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Informatiksystem der Staatsanwaltschaft
 
-Vom 2. November 2010 (Stand 1. Januar 2011)
+Vom 2. November 2010 (Stand 1. Februar 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -27,13 +27,13 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung regelt den Aufbau und die Benutzung des Informatiksystems der Staatsanwaltschaft.
 
-<sup>2</sup> Sie gilt für die Mitarbeitenden der Staatsanwaltschaft, der Kantonspolizei und der Kanzlei des Strafgerichts, die ermächtigt sind, auf das Informatiksystem der Staatsanwaltschaft zuzugreifen.
+<sup>2</sup> … \*
 
-<sup>3</sup> Die Staatsanwaltschaft kann im Rahmen des Bundesgesetzes über die polizeilichen Informationssysteme (Nationaler Polizeiindex) dem Bund und den angeschlossenen Kantonen elektronischen Zugriff auf das Informatiksystem gewähren.
+<sup>3</sup> … \*
 
 ###### § 2 Zweck des Informatiksystems
 
-<sup>1</sup> Das Informatiksystem der Staatsanwaltschaft dient den Zugriffsberechtigten bei der Erfüllung folgender Aufgaben:
+<sup>1</sup> Das Informatiksystem der Staatsanwaltschaft dient der Erfüllung folgender Aufgaben: \*
 
 - a) Verhütung und Verfolgung von Straftaten
 - b) Statistische Erhebungen und wissenschaftliche Untersuchungen
@@ -61,7 +61,7 @@ beschliesst:
 - f) Ausweis und Sprache
 - g) Zivilstand und Namen, Vornamen, Ledignamen und Sprache der Ehegattin oder eingetragenen Partnerin oder des Ehegatten oder eingetragenen Partners
 - h) Wohn- oder Aufenthaltsort, Privat- und Geschäftsadresse
-- i) Angaben der Kommunikationsmittel wie Telefon, Fax, E-Mail und Pager
+- i) \* Angaben zu sämtlichen Kommunikationsmitteln
 - j) Namen, Vornamen, Ledignamen und Sprache der Eltern
 - k) Beruf, Arbeitgeberin oder Arbeitgeber, Inhaberverhältnisse von Firmen
 - l) Namen, Vornamen und Sprache von Bezugspersonen
@@ -70,7 +70,8 @@ beschliesst:
 - o) Alarmhinweise
 - p) Personenverbindungen
 - q) Personenfahndung
-- r) erkennungsdienstliche Daten.
+- r) \* erkennungsdienstliche Daten
+- s) \* Namen, Vornamen und Adresse von Rechtsbeiständen.
 
 <sup>4</sup> Es können insbesondere folgende Grunddaten über juristische Personen gespeichert werden:
 
@@ -107,30 +108,38 @@ beschliesst:
 
 - a) Eröffnungs- und Abschlussdatum
 - b) Verfahrensstand
-- c) beschuldigte Person und Rechtsbeistand
+- c) \* beschuldigte Person
 - d) Verfahrensleitung und Aktenstandort
 - e) Verbindung zu Akten, Grund- und Falldaten
 - f) Erledigungsart und Erledigungsgrund.
 
-# III. Datensicherheits und Zugriffsberechtigung
+# III. Datenbearbeitung \*
 
-###### § 7 Datensicherheit
+###### § 7 Verantwortung \*
 
-<sup>1</sup> Hinsichtlich der Datensicherheit gilt die Verordnung zur Informatiksicherheit (ISV) vom 9. April 2002.
+<sup>1</sup> Die Erste Staatsanwältin oder der Erste Staatsanwalt ist verantwortlich für das Informatiksystem im Sinne von § 6 IDG[^3]. \*
 
-###### § 8 Zugriffsberechtigung
+<sup>2</sup> … \*
 
-<sup>1</sup> Die Zugriffsberechtigung unterteilt sich in eine Abfrage- und eine Bearbeitungsberechtigung (Erfassungs-, Mutations- und Löschungsberechtigung).
+###### § 8 Berechtigung zur Bearbeitung von Informationen \*
 
-<sup>2</sup> Sie ist personenbezogen denjenigen Mitarbeitenden der Staatsanwaltschaft, der Kantonspolizei und der Kanzlei des Strafgerichts zu erteilen, die sie zur Erfüllung ihres Auftrages benötigen. Der Zugriff über den nationalen Polizeiindex gemäss § 1 Abs. 3 bleibt vorbehalten.
+<sup>1</sup> Die Erste Staatsanwältin oder der Erste Staatsanwalt erteilt Mitarbeiterinnen und Mitarbeitern der Staatsanwaltschaft, der Kantonspolizei und des Untersuchungsgefängnisses die Berechtigung zur Bearbeitung derjenigen Informationen, die sie zur Erfüllung ihrer gesetzlichen Aufgaben benötigen. \*
 
-<sup>3</sup> Die erste Staatsanwältin oder der erste Staatsanwalt entscheidet über Erteilung, Veränderung und Rückzug der Zugriffsberechtigungen und erlässt die nötigen Weisungen für den Datenzugriff sowie die Datensicherung.
+<sup>2</sup> Die Staatsanwaltschaft kann im Rahmen des Bundesgesetzes über die polizeilichen Informationssysteme (Nationaler Polizeiindex) dem Bund und den angeschlossenen Kantonen elektronischen Zugriff auf das Informatiksystem gewähren. \*
+
+<sup>3</sup> … \*
+
+###### § 8a \* Datenaustausch mit dem Strafgericht und dem Appellationsgericht
+
+<sup>1</sup> Informationen, die dem Strafgericht und dem Appellationsgericht bekanntgegeben werden, werden in einem gesonderten Bereich des Informatiksystems der Staatsanwaltschaft bereitgestellt.
+
+<sup>2</sup> Die Erste Staatsanwältin oder der Erste Staatsanwalt erteilt Mitarbeiterinnen und Mitarbeitern des Strafgerichts und des Appellationsgerichts den Zugriff auf diesen gesonderten Bereich.
 
 # IV. Rechte der betroffenen Personen
 
 ###### § 9 Auskunfts-, Einsichts- und Berichtigungsrecht
 
-<sup>1</sup> Die Rechte der betroffenen Personen richten sich nach dem Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 18. März 1992 oder in hängigen Verfahren nach denentsprechenden Verfahrensordnungen.
+<sup>1</sup> Die Rechte der betroffenen Personen richten sich nach dem Gesetz über die Information und den Datenschutz (Informations- und Datenschutzgesetz) vom 9. Juni 2010 oder in hängigen Verfahren nach den entsprechenden Verfahrensordnungen. \*
 
 ###### § 10 Zuständigkeit
 
@@ -148,35 +157,36 @@ beschliesst:
 
 <sup>2</sup> Nach Ablauf der Löschfrist werden die Daten vom System automatisch gelöscht.
 
-###### § 13 Personen mit laufenden Verfahren
+###### § 13 Personen mit laufenden Verfahren und nach rechtskräftigem Abschluss von Verfahren \*
 
-<sup>1</sup> Personen mit laufenden Verfahren sind beschuldigte Personen sowie Beteiligte (Mittäterin/Mittäter, Gehilfen und Anstiftende).
+<sup>1</sup> … \*
 
 <sup>2</sup> Für Personen mit laufenden Verfahren entspricht die Löschfrist der Verfolgungsverjährungsfrist des Deliktes.
 
-<sup>3</sup> Bei rechtskräftiger Verfahrenserledigung durch Nichtanhandnahme, Einstellung, Freispruch oder Verurteilung sind die in der Kategorie Personen mit laufenden Verfahren gespeicherten Daten mit den gemäss § 15 lit. c-e für diese Personenkategorien geltenden Löschfristen zu versehen.
+<sup>3</sup> Nach rechtskräftigem Abschluss des Verfahrens durch Nichtanhandnahme, Einstellung oder Freispruch entspricht die Löschfrist der Verfolgungsverjährungsfrist. Bei rechtskräftiger Verurteilung gilt die Vollstreckungsverjährungsfrist der ausgesprochenen Strafe als Löschfrist. \*
+
+<sup>4</sup> Bei Eröffnung eines neuen Verfahrens innerhalb der Löschfrist eines alten Verfahrens gegen dieselbe Person, verlängern sich die Löschfristen des alten Verfahrens automatisch bis zum rechtskräftigen Abschluss des neuen Verfahrens. \*
 
 ###### § 14 Personen mit erkennungsdienstlicher Behandlung
 
 <sup>1</sup> Für Personen mit erkennungsdienstlicher Behandlung gelten für die automatische Löschung die in Art. 261 StPO festgelegten Fristen.
 
-<sup>2</sup> In Bezug auf die im Rahmen erkennungsdienstlicher Massnahmen erstellten DNA-Profile gelten die Löschfristen des eidgenössischen DNA-Profil-Gesetzes vom 20. Juni 2003. Diese gelten auch für die erkennungsdienstlichen Daten.
+<sup>2</sup> In Bezug auf die im Rahmen erkennungsdienstlicher Massnahmen erstellten DNA-Profile gelten die Löschfristen des eidgenössischen DNA-Profil-Gesetzes vom 20. Juni 2003. \*
 
 ###### § 15 Weitere Personenkategorien
 
-<sup>1</sup> Für die folgenden Personenkategorien gelten die nachfolgenden Löschfristen:
+<sup>1</sup> Im Übrigen gelten folgende Löschfristen: \*
 
 - a) Personen mit Haft- oder Strafvollzugs-Daten: 5 Jahre ab Entlassung bzw. Durch- oder Zuführung
 - b) Anzeigestellende, Geschädigte, Opfer nach OHG sowie deren Vertretung: Verfolgungsverjährungsfrist des Deliktes
-- c) Personen mit Nichtanhandnahme, Einstellungen bzw. Freisprüchen: Verfolgungsverjährungsfrist des Deliktes
-- d) Verurteilte
-  -  bei schweren Delikten (vorsätzlilcher Tötung, qualifizierter Raub, Geiselnahme, strafbare Handlungen gegen die sexuelle Integrität, Brandstiftung, Beteiligung an einer kriminellen Organisation, qualifizierte Betäubungsmitteldelikte): 30 Jahre ab dem Urteilsdatum
-  -  bei anderen Urteilen des Strafgerichts: 15 Jahre ab dem Urteilsdatum
-  -  bei Strafbefehlen: 10 Jahren ab dem Urteilsdatum
-- e) Kinder und Jugendliche
-  -  bei verurteilenden Entscheiden des Jugendstrafgerichts: 10 Jahre ab dem Datum des Entscheids
-  -  [^3]
-  -  bei Strafbefehlen bei Verbrechen und Vergehen: 10 Jahre ab dem Datum des Entscheids
+- c) \* …
+- d) \* …
+- e) \* Jugendliche
+  -  bei verurteilenden Entscheiden eines Gerichts: 10 Jahre ab dem Datum des Entscheids
+
+  -
+
+  -  bei Strafbefehlen bei Verbrechen und Vergehen: 10 Jahre ab dem Datum des Entscheids[^4]
   -  bei Übertretungen: 5 Jahre ab dem Datum des Entscheids
   -  bei Freispruch, Einstellung oder Abtretung: 5 Jahre ab dem Datum des Entscheids
 - f) Brandentdeckende: Verfolgungsverjährungsfrist des Deliktes
@@ -194,13 +204,68 @@ KB 06.11.2010
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 02.11.2010 | 01.01.2011 | Erlass | Erstfassung | KB 06.11.2010 |
+| 28.06.2016 | 01.02.2017 | § 1 Abs. 2 | aufgehoben | KB 02.07.2016 |
+| 28.06.2016 | 01.02.2017 | § 1 Abs. 3 | aufgehoben | KB 02.07.2016 |
+| 28.06.2016 | 01.02.2017 | § 2 Abs. 1 | geändert | KB 02.07.2016 |
+| 28.06.2016 | 01.02.2017 | § 4 Abs. 3, lit. i) | geändert | KB 02.07.2016 |
+| 28.06.2016 | 01.02.2017 | § 4 Abs. 3, lit. r) | geändert | KB 02.07.2016 |
+| 28.06.2016 | 01.02.2017 | § 4 Abs. 3, lit. s) | eingefügt | KB 02.07.2016 |
+| 28.06.2016 | 01.02.2017 | § 6 Abs. 2, lit. c) | geändert | KB 02.07.2016 |
+| 28.06.2016 | 01.02.2017 | Titel III. | geändert | KB 02.07.2016 |
+| 28.06.2016 | 01.02.2017 | § 7 Abs. 1 | geändert | KB 02.07.2016 |
+| 28.06.2016 | 01.02.2017 | § 8 | Titel geändert | KB 02.07.2016 |
+| 28.06.2016 | 01.02.2017 | § 8 Abs. 1 | geändert | KB 02.07.2016 |
+| 28.06.2016 | 01.02.2017 | § 8 Abs. 2 | geändert | KB 02.07.2016 |
+| 28.06.2016 | 01.02.2017 | § 8 Abs. 3 | aufgehoben | KB 02.07.2016 |
+| 28.06.2016 | 01.02.2017 | § 8a | eingefügt | KB 02.07.2016 |
+| 28.06.2016 | 01.02.2017 | § 9 Abs. 1 | geändert | KB 02.07.2016 |
+| 28.06.2016 | 01.02.2017 | § 13 | Titel geändert | KB 02.07.2016 |
+| 28.06.2016 | 01.02.2017 | § 13 Abs. 1 | aufgehoben | KB 02.07.2016 |
+| 28.06.2016 | 01.02.2017 | § 13 Abs. 3 | geändert | KB 02.07.2016 |
+| 28.06.2016 | 01.02.2017 | § 13 Abs. 4 | eingefügt | KB 02.07.2016 |
+| 28.06.2016 | 01.02.2017 | § 14 Abs. 2 | geändert | KB 02.07.2016 |
+| 28.06.2016 | 01.02.2017 | § 15 Abs. 1 | geändert | KB 02.07.2016 |
+| 28.06.2016 | 01.02.2017 | § 15 Abs. 1, lit. c) | aufgehoben | KB 02.07.2016 |
+| 28.06.2016 | 01.02.2017 | § 15 Abs. 1, lit. d) | aufgehoben | KB 02.07.2016 |
+| 28.06.2016 | 01.02.2017 | § 15 Abs. 1, lit. e) | geändert | KB 02.07.2016 |
+| 28.06.2016 | 01.02.2017 | § 15 Abs. 1, lit. e), ea) | geändert | KB 02.07.2016 |
+| 13.12.2016 | 01.02.2017 | § 7 | Titel geändert | KB 17.12.2016 |
+| 13.12.2016 | 01.02.2017 | § 7 Abs. 2 | aufgehoben | KB 17.12.2016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.11.2010 | 01.01.2011 | Erstfassung | KB 06.11.2010 |
+| § 1 Abs. 2 | 28.06.2016 | 01.02.2017 | aufgehoben | KB 02.07.2016 |
+| § 1 Abs. 3 | 28.06.2016 | 01.02.2017 | aufgehoben | KB 02.07.2016 |
+| § 2 Abs. 1 | 28.06.2016 | 01.02.2017 | geändert | KB 02.07.2016 |
+| § 4 Abs. 3, lit. i) | 28.06.2016 | 01.02.2017 | geändert | KB 02.07.2016 |
+| § 4 Abs. 3, lit. r) | 28.06.2016 | 01.02.2017 | geändert | KB 02.07.2016 |
+| § 4 Abs. 3, lit. s) | 28.06.2016 | 01.02.2017 | eingefügt | KB 02.07.2016 |
+| § 6 Abs. 2, lit. c) | 28.06.2016 | 01.02.2017 | geändert | KB 02.07.2016 |
+| Titel III. | 28.06.2016 | 01.02.2017 | geändert | KB 02.07.2016 |
+| § 7 | 13.12.2016 | 01.02.2017 | Titel geändert | KB 17.12.2016 |
+| § 7 Abs. 1 | 28.06.2016 | 01.02.2017 | geändert | KB 02.07.2016 |
+| § 7 Abs. 2 | 13.12.2016 | 01.02.2017 | aufgehoben | KB 17.12.2016 |
+| § 8 | 28.06.2016 | 01.02.2017 | Titel geändert | KB 02.07.2016 |
+| § 8 Abs. 1 | 28.06.2016 | 01.02.2017 | geändert | KB 02.07.2016 |
+| § 8 Abs. 2 | 28.06.2016 | 01.02.2017 | geändert | KB 02.07.2016 |
+| § 8 Abs. 3 | 28.06.2016 | 01.02.2017 | aufgehoben | KB 02.07.2016 |
+| § 8a | 28.06.2016 | 01.02.2017 | eingefügt | KB 02.07.2016 |
+| § 9 Abs. 1 | 28.06.2016 | 01.02.2017 | geändert | KB 02.07.2016 |
+| § 13 | 28.06.2016 | 01.02.2017 | Titel geändert | KB 02.07.2016 |
+| § 13 Abs. 1 | 28.06.2016 | 01.02.2017 | aufgehoben | KB 02.07.2016 |
+| § 13 Abs. 3 | 28.06.2016 | 01.02.2017 | geändert | KB 02.07.2016 |
+| § 13 Abs. 4 | 28.06.2016 | 01.02.2017 | eingefügt | KB 02.07.2016 |
+| § 14 Abs. 2 | 28.06.2016 | 01.02.2017 | geändert | KB 02.07.2016 |
+| § 15 Abs. 1 | 28.06.2016 | 01.02.2017 | geändert | KB 02.07.2016 |
+| § 15 Abs. 1, lit. c) | 28.06.2016 | 01.02.2017 | aufgehoben | KB 02.07.2016 |
+| § 15 Abs. 1, lit. d) | 28.06.2016 | 01.02.2017 | aufgehoben | KB 02.07.2016 |
+| § 15 Abs. 1, lit. e) | 28.06.2016 | 01.02.2017 | geändert | KB 02.07.2016 |
+| § 15 Abs. 1, lit. e), ea) | 28.06.2016 | 01.02.2017 | geändert | KB 02.07.2016 |
 
 [^1]: SR 312.0.
 [^2]: SG 510.100.
-[^3]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
+[^3]: SG 153.260
+[^4]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
