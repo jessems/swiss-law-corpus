@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "822.210"
 title: "Regolamento sulla coltivazione della canapa e sulla vendita al dettaglio dei suoi prodotti"
 lang: "it"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/100165/it"
+version: "2017-02-03"
+source: "https://www.lexfind.ch/tolv/100169/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19554"
 format: "pdf"
 ---
@@ -92,25 +92,25 @@ Segnalazione al Ministero pubblico
 9
 Art. 6
 Se ci sono indizi che il raccolto delle coltivazioni può essere utilizzato per estrarre
-sostanze stupefacenti o che vengono offerti prodotti con un tenore di THC superiore allo 0.3%, la
-10
-Sezione segnala il caso al Ministero pubblico.
+sostanze stupefacenti o che vengono offerti prodotti con un tenore di THC superiore al 1.0%, la
+Sezione segnala il caso al Ministero Pubblico.
 Spese (art. 12 cpv. 2, art. 13 cpv. 2)
-1Qualora dai controlli risulti che il tenore di THC è superiore allo 0,3%, le spese di
+10
+1Qualora dai controlli risulti che il tenore di THC è superiore al 1.0%, le spese di analisi
 Art. 7
-analisi vengono addossate ai responsabili.
-2Al momento del prelievo per le analisi la Sezione11 è autorizzata ad incassare una cauzione a
+vengono addossate ai responsabili.
+2Al momento del prelievo per le analisi la Sezione è autorizzata ad incassare una cauzione a
 copertura delle presumibili spese.
 Informazione
+11
 12
-13
 Art. 8
 I Municipi comunicano alla Sezione l’esistenza di coltivazioni di canapa sul loro
 territorio.
 Entrata in vigore
 Art. 9
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-14
+13
 esecutivi e entra immediatamente in vigore.
 
 Pubblicato nel BU 2004, 98.
@@ -120,15 +120,15 @@ Pubblicato nel BU 2004, 98.
 Denominazione modificata in «Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 456.
 Denominazione modificata in «Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 456.
 9
-Art. modificato dal R 29.4.2009; in vigore dal 1.5.2009 - BU 2009, 196.
+Art. modificato dal R 1.2.2017; in vigore dal 3.2.2017 – BU 2017, 7; precedenti modifiche: BU 2009,
+196; BU 2014, 456.
 10
-Denominazione modificata in «Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 456.
+Art. modificato dal R 1.2.2017; in vigore dal 3.2.2017 – BU 2017, 7; precedente modifica: BU 2014,
+456.
 11
-Denominazione modificata in «Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 456.
-12
 Art. modificato dal R 29.4.2009; in vigore dal 1.5.2009 - BU 2009, 196.
-13
+12
 Denominazione modificata in «Sezione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU 2014, 456.
-14
+13
 Entrata in vigore: 20 febbraio 2004 - BU 2004, 93.
 8
