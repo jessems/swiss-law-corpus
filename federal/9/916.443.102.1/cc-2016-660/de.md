@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Verordnung des BLV vom 21. November 2016 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2017-01-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20170128/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20170128-de-pdf-a.pdf"
+version: "2017-02-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20170204/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20170204-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Aviären Influenza aus bestimmten Mitgliedstaaten
 der Europäischen Union
-vom 21. November 2016 (Stand am 28. Januar 2017)
+vom 21. November 2016 (Stand am 4. Februar 2017)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -125,6 +125,7 @@ Bulgarien
 Deutschland
 Frankreich
 Griechenland
+Italien
 Kroatien
 Österreich
 Polen
@@ -148,15 +149,15 @@ Publikationsdaten
 
 Durchführungsbeschluss Durchführungsbeschluss (EU) 2016/2122 der Kommission vom
 (EU) 2016/2122
-2. Dezember 2016 betreffend Massnahmen zum Schutz vor Ausbrüchen der hochpathogenen Aviären Influenza des Subtyps H5N8 in
-bestimmten Mitgliedstaaten, ABl. L 329 vom 3.12.2016, S. 75;
-zuletzt geändert durch Durchführungsbeschluss (EU) 2017/116,
-ABl. L 18 vom 24.1.2017, S. 53.
+2. Dezember 2016 betreffend Massnahmen zum Schutz vor Ausbrüchen der hochpathogenen Aviären Influenza des Subtyps H5N8
+in bestimmten Mitgliedstaaten, ABl. L 329 vom 3.12.2016, S. 75;
+zuletzt geändert durch Durchführungsbeschluss (EU) 2017/155,
+ABl. L 23 vom 28.1.2017, S. 25.
 
 6
 
-Fassung gemäss Ziff. I der V des BLV vom 26. Jan. 2017, in Kraft seit 28. Jan. 2017
-(AS 2017 241).
+Fassung gemäss Ziff. I der V des BLV vom 1. Febr. 2017, in Kraft seit 4. Febr. 2017
+(AS 2017 475).
 
 3
 

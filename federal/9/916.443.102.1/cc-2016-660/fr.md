@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Ordonnance de l'OSAV du 21 novembre 2016 instituant des mesures destinées à prévenir l'introduction en Suisse de l'influenza aviaire présente dans certains Etats membres de l'Union européenne"
 lang: "fr"
-version: "2017-01-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20170128/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20170128-fr-pdf-a.pdf"
+version: "2017-02-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20170204/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20170204-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 en Suisse de l’influenza aviaire présente dans certains Etats
 membres de l’Union européenne
-du 21 novembre 2016 (Etat le 28 janvier 2017)
+du 21 novembre 2016 (Etat le 4 février 2017)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -130,6 +130,7 @@ Croatie
 France
 Grèce
 Hongrie
+Italie
 Pologne
 République tchèque
 Roumanie
@@ -154,14 +155,14 @@ Décision d’exécution
 Décision d’exécution (UE) 2016/2122 de la Commission du
 2 décembre 2016 concernant des mesures de protection motivées par
 l’apparition de foyers d’influenza aviaire hautement pathogène de
-sous-type H5N8 dans certains États membres, JO L 329 du 3.12.2016,
+sous-type H5N8 dans certains Etats membres, JO L 329 du 3.12.2016,
 p. 75; modifiée en dernier lieu par la décision d’exécution (UE)
-2017/116, JO L 18 du 24.1.2017, p. 53.
+2017/155, JO L 23 du 28.1.2017, p. 25.
 
 6
 
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 26 janv. 2017, en vigueur depuis le
-28 janv. 2017 (RO 2017 241).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 1er fév. 2017, en vigueur depuis le
+4 fév. 2017 (RO 2017 475).
 
 3
 
