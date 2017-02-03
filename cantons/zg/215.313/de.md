@@ -1,21 +1,21 @@
 ---
 jurisdiction: "ZG"
 number: "215.313"
-title: "Verordnung über die Führung des Grundbuchs mit elektronischer Datenverarbeitung"
+title: "Verordnung über die Führung des Grundbuchs mittels Informatik"
 lang: "de"
-version: "2008-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/215.313/versions/903/show_as_json"
+version: "2017-02-04"
+source: "https://bgs.zg.ch/api/de/texts_of_law/215.313/versions/1608/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20703"
 format: "lexwork"
 ---
 
 215.313
 
-Verordnung<br>über die Führung des Grundbuchs mit elektronischer Datenverarbeitung
+Verordnung<br>über die Führung des Grundbuchs mittels Informatik \*
 
-(EDV-Grundbuch)
+(IT-Grundbuch-Verordnung)
 
-Vom 3. Oktober 1995 (Stand 1. Januar 2008)
+Vom 3. Oktober 1995 (Stand 4. Februar 2017)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -23,35 +23,44 @@ in Vollziehung von Art. 52 der Anwendungs- und Ausführungsbestimmungen zum Schw
 
 beschliesst:
 
-###### § 1 Anlage und Führung des EDV-Grundbuchs
+###### § 1 Anlage und Führung des informatisierten Grundbuchs \*
 
-<sup>1</sup> Die Anlage und Führung des Grundbuchs erfolgt mit elektronischer Datenverarbeitung.
+<sup>1</sup> Die Anlage und Führung des Grundbuchs erfolgt mittels Informatik. \*
 
-<sup>2</sup> Die Voraussetzungen und Anforderungen an die Grundbuchführung richten sich nach der Verordnung des Bundesrates betreffend das Grundbuch (Grundbuchverordnung) und nach dieser Verordnung.
+<sup>2</sup> Die Voraussetzungen und Anforderungen an die Grundbuchführung richten sich nach der Grundbuchverordnung vom 23. September 2011 (GBV)[^4], der Technischen Verordnung des EJPD und des VBS über das Grundbuch vom 28. Dezember 2012 (TGBV)[^5] und nach dieser Verordnung. \*
 
-###### § 2 Rechtswirkung des EDV-Grundbuchs
+###### § 2 Rechtswirkung des informatisierten Grundbuchs \*
 
-<sup>1</sup> Die Führung des Grundbuchs mit elektronischer Datenverarbeitung ersetzt die bisherigen kantonalen Eintragungsformen und die Führung des Grundbuchs auf Papier.
+<sup>1</sup> Die Führung des Grundbuchs mittels Informatik ersetzt die bisherigen kantonalen Eintragungsformen und die Führung des Grundbuchs auf Papier. \*
 
-<sup>2</sup> Den Eintragungen im EDV-Grundbuch kommt unter Vorbehalt der nachfolgenden Bestimmung Grundbuchwirkung zu.
+<sup>2</sup> Den Eintragungen im informatisierten Grundbuch kommt unter Vorbehalt der nachfolgenden Bestimmung Grundbuchwirkung zu. \*
 
 <sup>3</sup> Es besteht hingegen keine Grundbuchwirkung zugunsten gutgläubiger Dritter, solange die Bereinigung der dinglichen Rechte noch nicht durchgeführt ist.
 
 ###### § 3 \* Personendaten
 
-<sup>1</sup> Die Personendaten, die in jedem Fall mindestens in den Anmeldungsbelegen enthalten sein müssen (Art. 13a Abs. 1 GBV), werden elektronisch gesichert. Der Zivilstand wird dabei mit dem Ausdruck «verheiratet» bzw. «nicht verheiratet» oder «in eingetragener Partnerschaft» bzw. «nicht in eingetragener Partnerschaft» angegeben.
+<sup>1</sup> Die Personendaten, die in den Anmeldungsbelegen enthalten sein müssen (Art. 51 Abs. 1 GBV[^6]), werden elektronisch gesichert. \*
+
+###### § 3a \* Hilfsregister und Bemerkungen
+
+<sup>1</sup> Das Grundbuch- und Vermessungsamt führt folgende Hilfsregister:
+
+- a) Adressen- und Zustelladressenverzeichnis;
+- b) Papier-Schuldbrief-Register (Titelkontrolle).
+
+<sup>2</sup> Bemerkungen im Sinne von Art. 130 Abs. 1 GBV[^7], können zu allen Einträgen angebracht werden.
 
 ###### § 4 Datenbezug
 
 <sup>1</sup> Das Grundbuch- und Vermessungsamt kann auf dem Weg der elektronischen Übermittlung Daten von andern Informationssystemen beziehen. \*
 
-<sup>2</sup> Der Datenbezug darf nur in dem von der Grundbuchverordnung vorgesehenen Rahmen und unter Berücksichtigung der Bestimmungen der Datenschutzgesetzgebung erfolgen.
+<sup>2</sup> Der Datenbezug darf nur in dem von der GBV[^8] und der TGBV[^9] vorgesehenen Rahmen und unter Berücksichtigung der Bestimmungen der Datenschutzgesetzgebung erfolgen. \*
 
 ###### § 5 Datenzugriff
 
-<sup>1</sup> Das Grundbuch- und Vermessungsamt gewährt der amtlichen Vermessung direkten Zugriff auf Daten des EDV-Grundbuchs in dem von der Grundbuchverordnung vorgesehenen Rahmen. \*
+<sup>1</sup> Das Grundbuch- und Vermessungsamt gewährt der amtlichen Vermessung direkten Zugriff auf Daten des informatisierten Grundbuchs in dem von der GBV[^10] und der TGBV[^11] vorgesehenen Rahmen. \*
 
-<sup>2</sup> Das Grundbuch- und Vermessungsamt bewilligt im Einzelfall den Zugriff auf Grundbuchdaten im Abrufverfahren nach Art. 111m GBV und regelt die Einzelheiten nach den Vorgaben des eidgenössischen Amtes für Grundbuch- und Bodenrecht. \*
+<sup>2</sup> Die Direktion des Innern bewilligt im Einzelfall den erweiterten Zugang auf Grundbuchdaten im Abrufverfahren nach den Art. 28–30 GBV[^12] und regelt die Einzelheiten nach den Vorgaben des eidgenössischen Amtes für Grundbuch- und Bodenrecht. \*
 
 ###### § 6 Datensicherheit und Datenschutz
 
@@ -61,15 +70,13 @@ beschliesst:
 
 ###### § 7 Systemänderungen
 
-<sup>1</sup> Das Grundbuch- und Vermessungsamt meldet wesentliche Änderungen des EDV-Grundbuch-Systems dem eidgenössischen Amt für Grundbuch- und Bodenrecht. \*
+<sup>1</sup> Das Grundbuch- und Vermessungsamt meldet wesentliche Änderungen des informatisierten Grundbuch-Systems dem eidgenössischen Amt für Grundbuch- und Bodenrecht. \*
 
-###### § 8 Übertragung der Verifikationspflicht
-
-<sup>1</sup> Die Direktion des Innern kann die Pflicht des Grundbuchverwalters oder der Grundbuchverwalterin zur Verifikation der Grundbucheintragungen geeigneten Mitarbeitern oder Mitarbeiterinnen des Grundbuch- und Vermessungsamtes übertragen. \*
+###### § 8 \* …
 
 ###### § 9 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt nach ihrer Genehmigung durch den Bund[^4] auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^5].
+<sup>1</sup> Diese Verordnung tritt nach ihrer Genehmigung durch den Bund[^13] auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^14].
 
 <sup>2</sup> Das EDV-Grundbuch wird mit Inkrafttreten dieser Verordnung eingeführt.
 
@@ -89,22 +96,59 @@ GS 25, 183
 | 29.08.2006 | 01.01.2007 | § 8 Abs. 1 | geändert | GS 28, 771 |
 | 19.12.2006 | 23.12.2006 | § 5 Abs. 2 | geändert | GS 28, 951 |
 | 02.10.2007 | 01.01.2008 | § 3 | totalrevidiert | GS 29, 349 |
+| 27.09.2016 | 04.02.2017 | Erlasstitel | geändert | GS 2017/009 |
+| 27.09.2016 | 04.02.2017 | § 1 | Titel geändert | GS 2017/009 |
+| 27.09.2016 | 04.02.2017 | § 1 Abs. 1 | geändert | GS 2017/009 |
+| 27.09.2016 | 04.02.2017 | § 1 Abs. 2 | geändert | GS 2017/009 |
+| 27.09.2016 | 04.02.2017 | § 2 | Titel geändert | GS 2017/009 |
+| 27.09.2016 | 04.02.2017 | § 2 Abs. 1 | geändert | GS 2017/009 |
+| 27.09.2016 | 04.02.2017 | § 2 Abs. 2 | geändert | GS 2017/009 |
+| 27.09.2016 | 04.02.2017 | § 3 Abs. 1 | geändert | GS 2017/009 |
+| 27.09.2016 | 04.02.2017 | § 3a | eingefügt | GS 2017/009 |
+| 27.09.2016 | 04.02.2017 | § 4 Abs. 2 | geändert | GS 2017/009 |
+| 27.09.2016 | 04.02.2017 | § 5 Abs. 1 | geändert | GS 2017/009 |
+| 27.09.2016 | 04.02.2017 | § 5 Abs. 2 | geändert | GS 2017/009 |
+| 27.09.2016 | 04.02.2017 | § 7 Abs. 1 | geändert | GS 2017/009 |
+| 27.09.2016 | 04.02.2017 | § 8 | aufgehoben | GS 2017/009 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.10.1995 | 01.01.1996 | Erstfassung | GS 25, 183 |
+| Erlasstitel | 27.09.2016 | 04.02.2017 | geändert | GS 2017/009 |
+| § 1 | 27.09.2016 | 04.02.2017 | Titel geändert | GS 2017/009 |
+| § 1 Abs. 1 | 27.09.2016 | 04.02.2017 | geändert | GS 2017/009 |
+| § 1 Abs. 2 | 27.09.2016 | 04.02.2017 | geändert | GS 2017/009 |
+| § 2 | 27.09.2016 | 04.02.2017 | Titel geändert | GS 2017/009 |
+| § 2 Abs. 1 | 27.09.2016 | 04.02.2017 | geändert | GS 2017/009 |
+| § 2 Abs. 2 | 27.09.2016 | 04.02.2017 | geändert | GS 2017/009 |
 | § 3 | 02.10.2007 | 01.01.2008 | totalrevidiert | GS 29, 349 |
+| § 3 Abs. 1 | 27.09.2016 | 04.02.2017 | geändert | GS 2017/009 |
+| § 3a | 27.09.2016 | 04.02.2017 | eingefügt | GS 2017/009 |
 | § 4 Abs. 1 | 29.08.2006 | 01.01.2007 | geändert | GS 28, 771 |
+| § 4 Abs. 2 | 27.09.2016 | 04.02.2017 | geändert | GS 2017/009 |
 | § 5 Abs. 1 | 29.08.2006 | 01.01.2007 | geändert | GS 28, 771 |
+| § 5 Abs. 1 | 27.09.2016 | 04.02.2017 | geändert | GS 2017/009 |
 | § 5 Abs. 2 | 19.12.2006 | 23.12.2006 | geändert | GS 28, 951 |
+| § 5 Abs. 2 | 27.09.2016 | 04.02.2017 | geändert | GS 2017/009 |
 | § 7 Abs. 1 | 29.08.2006 | 01.01.2007 | geändert | GS 28, 771 |
+| § 7 Abs. 1 | 27.09.2016 | 04.02.2017 | geändert | GS 2017/009 |
+| § 8 | 27.09.2016 | 04.02.2017 | aufgehoben | GS 2017/009 |
 | § 8 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 8 Abs. 1 | 29.08.2006 | 01.01.2007 | geändert | GS 28, 771 |
 
 [^1]: SR 210
 [^2]: SR 211.432.1 (AS 1995, 14)
 [^3]: BGS 211.1
-[^4]: Vom Bund genehmigt am 11. Dez. 1995
-[^5]: Inkrafttreten gemäss RRB vom 19. Dez. 1995 am 1. Jan. 1996
+[^4]: SR 211.432.1
+[^5]: SR 211.432.11
+[^6]: SR 211.432.1
+[^7]: SR 211.432.1
+[^8]: SR 211.432.1
+[^9]: SR 211.432.11
+[^10]: SR 211.432.1
+[^11]: SR 211.432.11
+[^12]: SR 211.432.1
+[^13]: Vom Bund genehmigt am 11. Dez. 1995
+[^14]: Inkrafttreten gemäss RRB vom 19. Dez. 1995 am 1. Jan. 1996
