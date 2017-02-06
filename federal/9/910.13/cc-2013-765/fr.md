@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/765"
 title: "Ordonnance du 23 octobre 2013 sur les paiements directs versés dans l'agriculture (Ordonnance sur les paiements directs, OPD)"
 short: "OPD"
 lang: "fr"
-version: "2017-01-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20170117/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-765-20170117-fr-pdf-a.pdf"
+version: "2017-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20170207/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-765-20170207-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -5041,7 +5041,7 @@ ou de compost. Si l’ensemble de l’exploitation est seulement équipé de sys
 
 Mise à jour selon le ch. II al. 1 de l’O du 29 oct. 2014 (RO 2014 3909), le ch. II des O du
 28 oct. 2015 (RO 2015 4497) et du 16 sept. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3291).
+(RO 2016 3291). Erratum du 7 fév. 2017 (RO 2017 513).
 
 69
 
@@ -5303,7 +5303,7 @@ Niveau de qualité I
 9.1.1
 
 Définition: surfaces qui, avant d’être ensemencées, étaient utilisées comme
-terres assolées ou pour des cultures pérennes.
+terres ouvertes ou pour des cultures pérennes.
 
 9.1.2
 

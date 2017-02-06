@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/765"
 title: "Ordinanza del 23 ottobre 2013 concernente i pagamenti diretti all'agricoltura (Ordinanza sui pagamenti diretti, OPD)"
 short: "OPD"
 lang: "it"
-version: "2017-01-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20170117/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-765-20170117-it-pdf-a.pdf"
+version: "2017-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20170207/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-765-20170207-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente i pagamenti diretti all’agricoltura
 910.13
 
 (Ordinanza sui pagamenti diretti, OPD)
-del 23 ottobre 2013 (Stato 17 gennaio 2017)
+del 23 ottobre 2013 (Stato 7 febbraio 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 70 capoverso 3, 70a capoversi 3–5, 70b capoverso 3,
@@ -4686,7 +4686,7 @@ per spandere il liquame completo sono ammesse piccole dosi (massimo
 
 Aggiornato dal n. II cpv. 1 dell’O del 29 ott. 2014 (RU 2014 3909), dai n. II delle O del
 28 ott. 2015 (RU 2015 4497) e del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016
-3291).
+3291). La correzione del 7 feb. 2017 concerne soltanto il testo francese (RU 2017 513).
 
 67
 
