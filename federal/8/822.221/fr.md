@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031"
 title: "Ordonnance du 19 juin 1995 sur la durée du travail et du repos des conducteurs professionnels de véhicules automobiles (Ordonnance sur les chauffeurs, OTR 1)"
 short: "OTR 1"
 lang: "fr"
-version: "2015-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20150501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20150501-fr-pdf-a.pdf"
+version: "2017-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20170207/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20170207-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ professionnels de véhicules automobiles
 822.221
 
 (Ordonnance sur les chauffeurs, OTR 1)
-du 19 juin 1995 (Etat le 1er mai 2015)
+du 19 juin 1995 (Etat le 7 février 2017)
 
 Le Conseil fédéral suisse,
-vu les art. 56 et 103 de la loi fédérale du 19 décembre 1958
-sur la circulation routière1,
+vu les art. 56 et 103 de la loi fédérale du 19 décembre 1958 sur la
+circulation routière1,
 arrête:
 
 Section 1
@@ -493,8 +493,8 @@ lisé dans l’une ou l’autre des semaines, mais pas dans les deux.
 Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3239).
 Abrogé par le ch. I de l’O du 30 juin 2010, avec effet au 1er janv. 2011 (RO 2010 3239).
-Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3239).
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010 (RO 2010 3239). Correction du 7
+fév. 2017, en vigueur depuis le 7 fév. 2017 (RO 2017 511).
 
 7
 
@@ -502,9 +502,10 @@ Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1e
 
 Protection des travailleurs
 
-6 Les temps de repos hebdomadaires loin du point d’attache peuvent être pris à bord
+6 Les temps de repos hebdomadaires réduits loin du point d’attache peuvent être pris
 
-de véhicule, à condition que celui-ci soit équipé d’un matériel de couchage convenable pour chaque conducteur et qu’il soit à l’arrêt.
+à bord de véhicule, à condition que celui-ci soit équipé d’un matériel de couchage
+convenable pour chaque conducteur et qu’il soit à l’arrêt.
 Art. 11a42
 
 Ajournement du repos hebdomadaire lors de circuits internationaux
@@ -1427,8 +1428,8 @@ Dispositions spéciales
 
 Art. 19104
 
-Personnes suivant une formation professionnelle initiale
-de conducteur de véhicules lourds CFC
+Personnes suivant une formation professionnelle initiale de
+conducteur de véhicules lourds CFC
 
 1 Les
 
