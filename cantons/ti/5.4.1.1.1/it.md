@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "5.4.1.1.1"
 title: "Decreto legislativo concernente l’adesione del Canton Ticino all’Accordo intercantonale del 18 febbraio 1993 sul riconoscimento dei diplomi scolastici e professionali"
 lang: "it"
-version: "2007-03-23"
-source: "https://www.lexfind.ch/tolv/131279/it"
+version: "2017-02-07"
+source: "https://www.lexfind.ch/tolv/131282/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23346"
 format: "pdf"
 ---
@@ -17,8 +17,9 @@ e professionali
 (del 6 febbraio 1995)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
-visto il messaggio 11 ottobre 1994 n. 4309 del Consiglio di Stato,
 decreta:
+
+visto il messaggio 11 ottobre 1994 n. 4309 del Consiglio di Stato,
 Art. 1
 È ratificata l’adesione del Cantone Ticino all’Accordo intercantonale del 18 febbraio
 1993 sul riconoscimento dei diplomi scolastici e professionali.
@@ -72,3 +73,31 @@ Entrata in vigore: 17 marzo 1995.
 3
 Entrata in vigore: 23 marzo 2007.
 2
+
+5.4.1.1.1
+Decreto legislativo
+concernente la ratifica della modifica della Convenzione sulla frequenza
+delle scuole medie superiori e delle scuole professionali di base e
+specializzate superiori del Ticino da parte di allievi provenienti dal Grigioni
+italiano dell’11 / 18 dicembre 2007
+(del 14 dicembre 2016)
+IL GRAN CONSIGLIO
+DELLA REPUBBLICA E CANTONE TICINO
+visto il messaggio 28 giugno 2016 n. 7197 del Consiglio di Stato,
+decreta:
+
+Art. 1
+È ratificata la modifica della Convenzione dell’11 dicembre 2007, rispettivamente del 18
+dicembre 2007, tra il Cantone Ticino e il Cantone dei Grigioni, sulla frequenza delle scuole medie
+superiori e delle scuole professionali di base e specializzate superiori del Ticino da parte di allievi
+provenienti dal Grigioni Italiano.
+Art. 2
+Trascorsi i termini per l’esercizio del diritto di referendum, il presente decreto legislativo
+4
+è pubblicato nel Bollettino ufficiale delle leggi ed entra immediatamente in vigore .
+
+Pubblicato nel BU 2017, 11.
+
+4
+
+Entrata in vigore: 7 febbraio 2017.
