@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "132.12"
 title: "Regierungsratsbeschluss über die Zahl der in jeder politischen Gemeinde zu wählenden Mitglieder des Landrates"
 lang: "de"
-version: "2013-03-20"
-source: "https://www.lexfind.ch/tolv/68256/de"
+version: "2017-02-07"
+source: "https://www.lexfind.ch/tolv/68257/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13314"
 format: "pdf"
 ---
@@ -13,16 +13,15 @@ format: "pdf"
 Regierungsratsbeschluss
 über die Zahl der in jeder politischen Gemeinde zu
 wählenden Mitglieder des Landrates
-vom 20. März 20131
+vom 7. Februar 20171
 
-De r Regieru ngsr a t von Nidwal den,
+De r Reg ieru ngsr a t von N idw alden ,
 gestützt auf Art. 65 der Kantonsverfassung und Art. 53 des Wahl- und
-Abstimmungsgesetzes vom 22. März 19972,
-b e sch li e s st:
+Abstimmungsgesetzes vom 22. März 1997 (WAG)2,
+beschliess t:
 1.
-Aufgrund der kantonalen Einwohnerstatistik vom 31. Dezember
-20123 haben in den Landrat des Kantons Nidwalden zu wählen:
-1
+1 Aufgrund der kantonalen Einwohnerstatistik vom 31. Dezember
+20163 haben in den Landrat des Kantons Nidwalden zu wählen:
 
 Politische Gemeinde
 Beckenried
@@ -38,17 +37,17 @@ Stansstad
 Wolfenschiessen
 
 Einwohner
-3‘314
-5‘385
-1‘777
-1‘321
-4‘464
-2‘080
-5‘438
-3‘104
-8‘013
-4‘401
-2‘074
+3‘568
+5‘369
+1‘832
+1‘386
+4‘507
+2‘110
+5‘652
+3‘135
+8‘137
+4‘420
+2‘119
 
 Landratsmitglieder
 5
@@ -63,26 +62,25 @@ Landratsmitglieder
 6
 3
 
-Diese Mandatsverteilung findet bei der Gesamterneuerungswahl des
-Landrates im Jahre 2014 Anwendung.
-2
+2 Diese Mandatsverteilung findet bei der Gesamterneuerungswahl des
+Landrates im Jahre 2018 Anwendung.
 
 2.
-Dieser Beschluss kann binnen 20 Tagen nach erfolgter Veröffentlichung
-beim Verfassungsgericht angefochten werden.
+Dieser Beschluss kann gemäss Art. 78 Abs. 2 und Art. 78a WAG binnen
+3 Tagen nach erfolgter Veröffentlichung beim Verfassungsgericht angefochten werden.
 
-Stand: 1. Mai 2013
+Stand: 1. März 2017
 
 1
 
 132.12
-_____________________
+
 1
 
-A 2013, 468
+A 2017, 245
 NG 132.2
 3
-A 2013, 149
+A 2017, 140
 2
 
 2
