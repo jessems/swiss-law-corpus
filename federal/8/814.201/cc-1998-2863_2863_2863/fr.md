@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Ordonnance du 28 octobre 1998 sur la protection des eaux (OEaux)"
 short: "OEaux"
 lang: "fr"
-version: "2016-02-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20160202/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20160202-fr-pdf-a.pdf"
+version: "2017-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20170207/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20170207-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des eaux
 814.201
 
 (OEaux)
-du 28 octobre 1998 (Etat le 2 février 2016)
+du 28 octobre 1998 (Etat le 7 février 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 9, 14, al. 7, 16, 19, al. 1, 27, al. 2, 36a, al. 2, 46, al. 2, 47, al. 1, et 57, al. 4,
@@ -162,8 +162,8 @@ Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er 
 RS 814.12
 Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
 (RO 2011 1955).
-Nouvelle teneur selon le ch. II 9 de l’O du 18 mai 2005 sur l’abrogation et la modification
-du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
+Nouvelle teneur selon le ch. II 9 de l’O du 18 mai 2005 sur l’abrogation et la mod. du
+droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
 1er août 2005 (RO 2005 2695).
 
 Protection des eaux. O
@@ -450,8 +450,8 @@ b.
 d’évacuer des substances d’une façon non conforme aux indications apportées par le fabricant sur l’étiquette ou le mode d’emploi.
 
 Section 4
-Construction et exploitation d’installations d’évacuation et d’épuration
-des eaux
+Construction et exploitation d’installations d’évacuation
+et d’épuration des eaux
 Art. 11
 
 Séparation des eaux à évacuer dans les bâtiments
@@ -862,8 +862,8 @@ les installations de stockage (y compris les conduites) sont étanches;
 
 Nouvelle teneur selon le ch. II de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5881).
-Nouvelle teneur selon le ch. III de l’O du 25 mai 2011, en vigueur depuis le
-1er juil. 2011 (RO 2011 2407). Voir aussi la disp. trans. de cette mod. à la fin du texte.
+Nouvelle teneur selon le ch. III de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
+(RO 2011 2407). Voir aussi la disp. trans. de cette mod. à la fin du texte.
 Introduite par le ch. III de l’O du 25 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2407). Voir aussi la disp. trans. de cette mod. à la fin du texte.
 Nouvelle teneur selon le ch. 2 de l’annexe 9 à l’O du 23 oct. 2013 sur les paiements
@@ -1735,24 +1735,23 @@ production de la centrale et le débit du cours d’eau;
 c.
 
 les mesures réalisées et prévues afin de réduire l’effet des éclusées;
-Nouvelle teneur selon le ch. I 4 de l’O du 28 janv. 2015 sur les adaptations d’ordonnances
-dans le domaine de l’environnement, liées en particulier aux conventions-programmes à
-conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er janv. 2016
-(RO 2015 427).
+
+d.
+
+les résultats d’études disponibles sur les effets des éclusées;
+
+Nouvelle teneur selon le ch. I 4 de l’O du 28 janv. 2015 sur les adaptations d’O dans le
+domaine de l’environnement, liées en particulier aux conventions-programmes à conclure
+pour la période allant de 2016 à 2019, en vigueur depuis le 1er janv. 2016 (RO 2015 427).
 Introduite par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
 (RO 2011 1955).
 
 23
 
 814.201
+e.
 
 Protection de l’équilibre écologique
-
-d.
-
-les résultats d’études disponibles sur les effets des éclusées;
-
-e.
 
 les travaux de construction et les mesures d’exploitation prévues pour modifier l’installation.
 
@@ -2187,8 +2186,7 @@ tions qui ont été approuvées.
 
 Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
 (RO 2011 1955).
-Introduit par le ch. 7 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation,
-en vigueur depuis le 1er juil. 2008 (RO 2008 2809).
+Introduit par le ch. 7 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation, en vigueur depuis le 1er juil. 2008 (RO 2008 2809).
 RS 510.620
 Abrogé par le ch. II 2 de l’O du 12 août 2015, avec effet au 1er oct. 2015 (RO 2015 2903).
 Nouvelle teneur selon le ch. II 12 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision (RO 2000 703).
@@ -2364,9 +2362,10 @@ substances dont le ruissellement et le lessivage sont empêchés chaque année.
 2 Pour les mesures qui entraînent des modifications des structures d’exploitation, le
 
 montant des indemnités est en outre fonction des coûts imputables.
-3 Le montant des indemnités globales est négocié entre l’OFAG et le canton con-
+3 Le
 
-cerné.
+montant des indemnités globales est négocié entre l’Office fédéral de
+l’agriculture (OFAG) et le canton concerné.
 Art. 54a88
 
 Planification des mesures de revitalisation
@@ -3115,16 +3114,16 @@ en eau potable:
 5,6 mg/l N (correspond à 25 mg/l NO3¯)
 0,01 mg/l Pb (total)1
 0,001 mg/l Pb (dissous)
-0,2 g/l Cd (total)1
-0,05 g/l Cd (dissous)
+0,2 µg/l Cd (total)1
+0,05 µg/l Cd (dissous)
 0,005 mg/l Cr (total)1
 0,002 mg/l Cr (III et VI)
 0,005 mg/l Cu (total)1
 0,002 mg/l Cu (dissous)
 0,01 mg/l Ni (total)1
 0,005 mg/l Ni (dissous)
-0,03 g/l Hg (total)1
-0,01 g/l Hg (dissous)
+0,03 µg/l Hg (total)1
+0,01 µg/l Hg (dissous)
 0,02 mg/l Zn (total)1
 0,005 mg/l Zn (dissous)
 0,1 µg/l pour chaque substance, sauf disposition
@@ -3337,7 +3336,7 @@ Dans des conditions anoxiques: 0,4 mg/l N
 
 44
 
-0,1 g/l pour chaque substance
+0,1 µg/l pour chaque substance
 
 814.201
 
@@ -3417,11 +3416,11 @@ formulées aux annexes correspondantes.
 
 104
 
-Mise à jour selon le ch. I de l’O du 31 oct. 2001 (RO 2001 3168) et le ch. III de l’O
-du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4791). Voir aussi les
-disp. trans. ci-devant.
-105 Un EH correspond à une charge polluante organique biologiquement dégradable
-déterminée par une demande biochimique en oxygène de 60 g O2/jour pendant 5 jours.
+Mise à jour selon le ch. I de l’O du 31 oct. 2001 (RO 2001 3168) et le ch. III de l’O du
+4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4791). Voir aussi les
+disp. trans. ci-devant. L’erratum du 7 fév. 2017 ne concerne que le texte italien
+(RO 2017 509).
+105 Un EH correspond à une charge polluante organique biologiquement dégradable déterminée par une demande biochimique en oxygène de 60 g O2/jour pendant 5 jours.
 
 46
 
@@ -3729,17 +3728,17 @@ demande biochimique en oxygène (DBO5)
 
 –
 
+50
+
 phosphore pour les installations de 10 000 EH et plus
 
 0,8 mg/l P
 
+814.201
+
+Protection des eaux. O
+
 Tableau des dépassements admissibles
-Nombre de prélèvements
-annuels
-
-Nombre de dépassements
-admissibles
-
 Nombre de prélèvements
 annuels
 
@@ -3754,6 +3753,23 @@ admissibles
 54– 67
 68– 81
 82– 95
+96–110
+111–125
+126–140
+141–155
+156–171
+172–187
+188–203
+204–219
+220–235
+236–251
+252–268
+269–284
+285–300
+301–317
+318–334
+335–350
+351–365
 
 1
 2
@@ -3763,16 +3779,11 @@ admissibles
 6
 7
 8
-
-172–187
-188–203
-204–219
-220–235
-236–251
-252–268
-269–284
-285–300
-
+9
+10
+11
+12
+13
 14
 15
 16
@@ -3781,42 +3792,6 @@ admissibles
 19
 20
 21
-
-50
-
-814.201
-
-Protection des eaux. O
-
-Nombre de prélèvements
-annuels
-
-Nombre de dépassements
-admissibles
-
-Nombre de prélèvements
-annuels
-
-Nombre de dépassements
-admissibles
-
-96–110
-111–125
-126–140
-141–155
-156–171
-
-9
-10
-11
-12
-13
-
-301–317
-318–334
-335–350
-351–365
-
 22
 23
 24
@@ -3921,9 +3896,8 @@ No
 
 Paramètres
 
-Colonne 1:
-exigences applicables au déversement
-dans les eaux
+Colonne 1: exigences applicables au
+déversement dans les eaux
 
 1
 
@@ -3979,9 +3953,8 @@ halogénés volatils
 
 16
 
-Colonne 2:
-exigences applicables au déversement
-dans les égouts publics
+Colonne 2: exigences applicables au
+déversement dans les égouts publics
 
 6,5 à 9,0; des écarts sont autorisés si le mélange avec les autres
 eaux dans les égouts est suffisant.
@@ -4050,6 +4023,8 @@ l’art. 51 sont applicables sur l’ensemble du territoire suisse.108
 31
 No
 
+32
+
 Préparation des denrées alimentaires
 Branches industrielles/Procédés
 
@@ -4058,39 +4033,46 @@ exigences applicables au
 déversement dans les eaux
 
 Colonne 2:
-exigences applicables au
-déversement dans les
-égouts publics
+exigences applicables au déversement dans les égouts publics
 
-Les établissements
-Les exigences fixées à
 – Transformation du lait
-l’annexe 3.1 pour les eaux de conditionnement
-– Fabrication de produits à base de
-polluées communales sont des graisses et des
-fruits et de légumes
-huiles doivent
-– Fabrication et mise en bouteille de applicables.
-boissons rafraîchissantes
-Sont exceptées les exigen- s’équiper au besoin
-– Transformation des pommes
-ces relatives au phosphore de séparateurs.
-de terre
-total dans les cas où
+– Fabrication de produits à
+base de fruits et de légumes
+– Fabrication et mise en
+bouteille de boissons
+rafraîchissantes
+– Transformation des
+pommes de terre
 – Industrie de la viande
-l’adjonction de phosphore
 – Brasseries
-dans la station d’épuration
-– Fabrication d’alcool et de boissons est nécessaire pour le traitealcoolisées
-ment biologique des eaux
-– Fabrication d’aliments pour animaux polluées.
-à partir de produits végétaux
-– Fabrication de gélatine et de colle à
-partir de peaux et d’os
+– Fabrication d’alcool et de
+boissons alcoolisées
+– Fabrication d’aliments pour
+animaux à partir de produits
+végétaux
+– Fabrication de gélatine et de
+colle à partir de peaux et d’os
 – Malteries
 – Transformation du poisson
 
-32
+Les établissements de
+Les exigences fixées
+conditionnement des
+à l’annexe 3.1 pour les
+graisses et des huiles
+eaux polluées
+doivent s’équiper au becommunales sont
+soin de séparateurs.
+applicables.
+Sont exceptées les
+exigences relatives au
+phosphore total dans les
+cas où l’adjonction de
+phosphore dans la station
+d’épuration est nécessaire
+pour le traitement
+biologique des eaux
+polluées.
 
 Industrie secondaire du fer et de l’acier
 
@@ -4229,8 +4211,7 @@ Traitement de surface
 Hydrocarbures halogénés volatils:
 – 0,1 mg/l (moyenne journalière)
 Cyanure (CN-):
-– 0,2 mg/l CN (légèrement libérable)
-(moyenne journalière)
+– 0,2 mg/l CN (légèrement libérable) (moyenne journalière)
 Mercure (Hg):
 – 0,05 mg/l Hg (moyenne journalière) ou
 – 0,03 kg/t de mercure utilisé (moyenne journalière)
@@ -4248,7 +4229,7 @@ Nickel (Ni):
 – 0,5 mg/l Ni (moyenne journalière)a
 Zinc (Zn):
 – 0,5 mg/l Zn (moyenne journalière);
-dans des cas justifiés, l’autorité peut autoriser jus qu’à
+dans des cas justifiés, l’autorité peut autoriser jusqu’à
 2 mg/l Zn (moyenne journalière)
 Argent (Ag):
 – 0,1 mg/l Ag (moyenne journalière)
@@ -4270,8 +4251,8 @@ No
 Branches industrielles/
 Procédés
 
-Paramètres/Exigences applicables au déversement dans les eaux e
-dans les égouts publics
+Paramètres/Exigences applicables au déversement dans les eaux et dans
+les égouts publics
 
 1
 
@@ -4320,18 +4301,21 @@ Fabrication de papier ou
 de carton
 
 Substances non dissoutes totales: L’autorité fixe les
-– 1 kg/t de production de papier exigences cas par cas.
-ou de carton (moyenne journalière) ou 50 mg/l (moyenne
-journalière)
-Demande chimique en oxygène
-(DCO)/ carbone organique
-dissous (COD):
-– selon le type de papier:
-– 2,5–5 kg DCO/t de production
-de papier ou de carton
-(moyenne journalière) ou
-1,5–2,5 kg COD/t de production de papier ou de carton
+– 1 kg/t de production de
+exigences cas par cas.
+papier ou de carton (moyenne
+journalière) ou 50 mg/l
 (moyenne journalière)
+Demande chimique en oxygène
+(DCO)/ carbone organique dissous
+(COD):
+– selon le type de papier:
+– 2,5–5 kg DCO/t de
+production de papier ou de
+carton (moyenne journalière)
+ou 1,5–2,5 kg COD/t de
+production de papier ou de
+carton (moyenne journalière)
 Demande biochimique en oxygène
 (DBO5):
 – selon le type de papier:
@@ -4395,9 +4379,8 @@ No
 Branches industrielles/
 Procédés
 
-Colonne 1: exigences
-applicables au déversement
-dans les eaux
+Colonne 1: exigences applicables
+au déversement dans les eaux
 
 Colonne 2: exigences applicables
 au déversement dans les égouts
@@ -4429,9 +4412,8 @@ No
 Branches industrielles/
 Procédés
 
-Colonne 1: exigences
-applicables au déversement
-dans les eaux
+Colonne 1: exigences applicables
+au déversement dans les eaux
 
 2
 
@@ -4892,12 +4874,11 @@ partie de la pollution des eaux superficielles.
 
 64
 
-Mise à jour selon le ch. 4 de l’annexe 2 à l’O du 23 juin 1999 sur les produits
-phytosanitaires (RO 1999 2045), le ch. II 9 de l’O du 18 mai 2005 sur l’abrogation et la
-modification du droit en vigueur du fait de la loi sur les produits chimiques
-(RO 2005 2695), le ch. II de l’O du 18 oct. 2006 (RO 2006 4291), le ch. II al. 1 de l’O du
-4 mai 2011 (RO 2011 1955) et le ch. III de l’O du 4 nov. 2015, en vigueur depuis le
-1er janv. 2016 (RO 2015 4791). Voir aussi les disp. trans. ci-devant.
+Mise à jour selon le ch. 4 de l’annexe 2 à l’O du 23 juin 1999 sur les produits phytosanitaires (RO 1999 2045), le ch. II 9 de l’O du 18 mai 2005 sur l’abrogation et la mod. du
+droit en vigueur du fait de la loi sur les produits chimiques (RO 2005 2695), le ch. II de
+l’O du 18 oct. 2006 (RO 2006 4291), le ch. II al. 1 de l’O du 4 mai 2011 (RO 2011 1955)
+et le ch. III de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4791).
+Voir aussi les disp. trans. ci-devant.
 
 Protection des eaux. O
 
