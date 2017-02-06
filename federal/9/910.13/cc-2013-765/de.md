@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/765"
 title: "Verordnung vom 23. Oktober 2013 über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV)"
 short: "DZV"
 lang: "de"
-version: "2017-01-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20170117/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-765-20170117-de-pdf-a.pdf"
+version: "2017-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20170207/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-765-20170207-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 910.13
 
 (Direktzahlungsverordnung, DZV)
-vom 23. Oktober 2013 (Stand am 17. Januar 2017)
+vom 23. Oktober 2013 (Stand am 7. Februar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 70 Absatz 3, 70a Absätze 3–5, 70b Absatz 3, 71 Absatz 2,
@@ -4660,7 +4660,8 @@ erhoben. Diese weisen auf einen nährstoffarmen Boden und artenreichen Bestand h
 
 Bereinigt gemäss Ziff. II Abs. 1 der V vom 29. Okt. 2014 (AS 2014 3909), Ziff. II der V
 vom 28. Okt. 2015 (AS 2015 4497) und vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 3291).
+(AS 2016 3291). Die Berichtigung vom 7. Febr. 2017 betrifft nur den französischen Text
+(AS 2017 513).
 
 Direktzahlungsverordnung
 
