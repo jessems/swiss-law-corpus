@@ -4,12 +4,12 @@ sr: "0.632.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/590_635_621"
 title: "Convenzione del 4 gennaio 1960 istitutiva dell'Associazione europea di libero scambio (AELS) (con allegati, Alto finale e Dichiarazioni)"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20160101-it-pdf-a.pdf"
+version: "2017-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20170208/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20170208-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.632.31
 
@@ -17,22 +17,21 @@ Convenzione istitutiva
 dell’Associazione europea di libero scambio
 (AELS)
 Conchiusa a Stoccolma il 4 gennaio 1960
-Versione consolidata dell’Acc. di Vaduz del 21 giugno 20012
-Approvata dall’Assemblea federale il 14 dicembre 20013
+Versione consolidata dell’Acc. di Vaduz del 21 giugno 20011
+Approvata dall’Assemblea federale il 14 dicembre 20012
 Istrumenti di ratificazione depositati dalla Svizzera il 12 aprile 2002
 Entrata in vigore 1° giugno 2002
 
-(Stato 1° gennaio 2016)
+(Stato 8 febbraio 2017)
 
 La Repubblica d’Islanda,
 il Principato del Liechtenstein,
 il Regno di Norvegia
 e la Confederazione Svizzera
 (in seguito denominati «Stati membri»),
-considerando la conclusione, il 4 gennaio 1960, della Convenzione istitutiva
-dell’Associazione europea di libero scambio (in seguito denominata «Convenzione») tra la Repubblica d’Austria, il Regno di Danimarca, il Regno di Norvegia, la
-Repubblica Portoghese, il Regno di Svezia, la Confederazione Svizzera e il Regno
-Unito di Gran Bretagna e d’Irlanda del Nord,
+considerando la conclusione, il 4 gennaio 1960, della Convenzione istitutiva dell’Associazione europea di libero scambio (in seguito denominata «Convenzione»)
+tra la Repubblica d’Austria, il Regno di Danimarca, il Regno di Norvegia, la Repubblica Portoghese, il Regno di Svezia, la Confederazione Svizzera e il Regno Unito di
+Gran Bretagna e d’Irlanda del Nord,
 considerando l’associazione con la Repubblica di Finlandia e la sua successiva
 adesione, il 1° gennaio 1986, come pure le adesioni della Repubblica d’Islanda, il
 1° gennaio 1970, e del Principato del Liechtenstein, il 1° settembre 1991,
@@ -51,12 +50,11 @@ risoluti a intensificare la collaborazione in seno all’Associazione europea di
 scambio nella prospettiva di facilitare ulteriormente la libera circolazione delle
 merci, di promuovere progressivamente la libera circolazione delle persone e la
 liberalizzazione graduale degli scambi di servizi e degli investimenti, a proseguire
+
 RU 1960 621; FF 1960 I 365
 1
-Dal testo originale francese.
-2
 RU 2003 2685 All. XX
-3
+2
 RU 2003 2684
 
 1
@@ -68,7 +66,7 @@ Tariffe doganali
 l’apertura dei mercati pubblici negli Stati dell’AELS e a garantire una protezione
 adeguata dei diritti di proprietà intellettuale in condizioni di concorrenza leale,
 fondandosi sui propri diritti e obblighi conformemente all’Accordo che istituisce
-l’Organizzazione mondiale del commercio4 e ad altri strumenti di cooperazione
+l’Organizzazione mondiale del commercio3 e ad altri strumenti di cooperazione
 multilaterale o bilaterale,
 riconoscendo la necessità di politiche commerciali e ambientali che si sostengano
 reciprocamente allo scopo di realizzare uno sviluppo sostenibile,
@@ -90,7 +88,7 @@ Obiettivi
 
 Gli obiettivi dell’Associazione sono:
 
-4
+3
 
 2
 
@@ -131,7 +129,7 @@ AELS. Conv. istitutiva
 
 0.632.31
 
-Capitolo II: Libera circolazione delle merci5
+Capitolo II: Libera circolazione delle merci4
 Art. 3
 
 Dazi d’importazione e d’esportazione e gravami con effetto
@@ -149,12 +147,12 @@ che gravano direttamente o indirettamente i prodotti nazionali analoghi.
 2. Inoltre, nessuno Stato membro grava i prodotti degli altri Stati membri con imposte interne in modo da proteggere indirettamente altre produzioni.
 3. I prodotti esportati verso il territorio di uno Stato membro non possono beneficiare di alcun rimborso di imposte interne superiore alle imposte interne di cui sono
 stati gravati direttamente o indirettamente.
-Art. 56
+Art. 55
 
 Regole d’origine e cooperazione amministrativa
 
 1. I diritti e gli obblighi degli Stati membri in materia di regole d’origine e la cooperazione amministrativa tra le autorità doganali degli Stati membri sono disciplinati
-dalla Convenzione regionale del 15 giugno 20117 sulle norme di origine preferenziali paneuromediterranee (qui appresso Convenzione PEM); ciò vale, mutatis
+dalla Convenzione regionale del 15 giugno 20116 sulle norme di origine preferenziali paneuromediterranee (qui appresso Convenzione PEM); ciò vale, mutatis
 mutandis e impregiudicato il disposto dell’articolo 15, come parte integrante della
 presente Convenzione.
 2. Per i prodotti agricoli di base di cui all’allegato V e i prodotti agricoli trasformati
@@ -167,11 +165,11 @@ regole d’origine contemplate dalla Convenzione PEM e rimangono mutatis mutandi
 parte integrante della presente Convenzione; è ammesso esclusivamente il cumulo
 tra Stati membri.
 
+4
+
 5
 
 6
-
-7
 
 In virtù dell’unione doganale stabilita dal Trattato del 29 marzo 1923 tra la Confederazione Svizzera e il Principato del Liechtenstein (RS 0.631.112.514), la Svizzera rappresenta il Principato del Liechtenstein nelle questioni disciplinate dal suddetto Trattato.
 Nuovo testo giusta il n. I della Dec. n. 2/2012 del Consiglio del 21 giu. 2012, approvata
@@ -195,23 +193,22 @@ l’applicazione corretta della loro legislazione doganale.
 coperti o no dalla presente Convenzione.
 Art. 7
 
-Restrizioni quantitative delle importazioni e delle esportazioni
-e provvedimenti di effetto equivalente
+Restrizioni quantitative delle importazioni e delle esportazioni e
+provvedimenti di effetto equivalente
 
 Le restrizioni quantitative delle importazioni e delle esportazioni come pure tutti i
 provvedimenti di effetto equivalente sono vietati tra gli Stati membri.
-Art. 88
+Art. 87
 
 Prodotti agricoli
 
 Tenuto conto delle considerazioni particolari relative all’agricoltura, gli articoli 2, 3,
 4 e 7, il capitolo IV sugli aiuti statali, il capitolo VI sulle regole in materia di concorrenza e il capitolo XII sugli appalti pubblici non si applicano ai prodotti agricoli di
-cui ai capitoli 1‒24 della Convenzione internazionale del 14 giugno 19839 sul
-Sistema armonizzato di designazione e di codificazione delle merci (SA) oppure
+cui ai capitoli 1‒24 della Convenzione internazionale del 14 giugno 19838 sul Sistema armonizzato di designazione e di codificazione delle merci (SA) oppure
 all’allegato X, fatte salve le disposizioni contemplate:
 (a) dall’allegato V sui prodotti agricoli di base; oppure
 (b) dall’allegato W sui prodotti agricoli trasformati.
-Art. 910
+Art. 99
 Art. 10
 
 Pesci e altri prodotti di mare
@@ -225,10 +222,10 @@ Sementi e agricoltura biologica
 1. Le disposizioni specifiche relative alle sementi figurano nell’allegato E.
 2. Le disposizioni specifiche relative all’agricoltura biologica figurano nell’allegato F.
 
-8
+7
 
+8
 9
-10
 
 4
 
@@ -236,9 +233,9 @@ Nuovo testo giusta il n. I della Dec. n. 2/2012 del Consiglio del 21 giu. 2012, 
 dall’AF il 13 mar. 2013, in vigore per la Svizzera dal 1° lug. 2013 (RU 2013 2033 2031;
 FF 2013 1119 1235).
 RS 0.632.11
-Abrogato dal n. I della Dec. n. 2/2012 del Consiglio del 21 giu. 2012, approvata dall’AF
-il 13 mar. 2013, con effetto per la Svizzera dal 1° lug. 2013 (RU 2013 2033 2031;
-FF 2013 1119 1235).
+Abrogato dal n. I della Dec. n. 2/2012 del Consiglio del 21 giu. 2012, approvata dall’AF il
+13 mar. 2013, con effetto per la Svizzera dal 1° lug. 2013 (RU 2013 2033 2031; FF 2013
+1119 1235).
 
 AELS. Conv. istitutiva
 
@@ -283,14 +280,14 @@ Art. 16
 Aiuti statali
 
 1. I diritti e gli obblighi degli Stati membri concernenti gli aiuti statali sono retti
-dall’articolo XVI dell’Accordo GATT del 199411 e dall’Accordo OMC12 sulle
+dall’articolo XVI dell’Accordo GATT del 199410 e dall’Accordo OMC11 sulle
 sovvenzioni e sulle misure compensative, che sono integrati nella presente Convenzione e ne sono parte integrante, fatte salve le norme specifiche contenute
 nell’allegato Q.
 2. Conformemente all’articolo 36 della presente Convenzione, gli Stati membri non
 applicano, nei confronti di altri Stati membri, le misure compensative menzionate
 nella Parte V dell’Accordo OMC sulle sovvenzioni e sulle misure compensative.
+10
 11
-12
 
 RS 0.632.20 All. 1A.1
 RS 0.632.20 All. 1A.13
@@ -377,7 +374,7 @@ diritti di proprietà intellettuale. Prendono provvedimenti per far rispettare t
 in caso d’infrazione, di contraffazione e di pirateria, conformemente alle disposizioni del presente articolo, dell’allegato J e delle convenzioni internazionali che fanno
 riferimento a quest’ultimo.
 2. Gli Stati membri accordano ai cittadini degli altri Stati membri un trattamento
-non meno favorevole di quello che riservano ai propri cittadini. Le esenzioni a quest’obbligo devono essere conformi alle disposizioni materiali dell’articolo 3 dell’Accordo sugli aspetti dei diritti di proprietà intellettuale attinenti al commercio13 (in
+non meno favorevole di quello che riservano ai propri cittadini. Le esenzioni a quest’obbligo devono essere conformi alle disposizioni materiali dell’articolo 3 dell’Accordo sugli aspetti dei diritti di proprietà intellettuale attinenti al commercio12 (in
 seguito «Accordo TRIPS»).
 3. Gli Stati membri accordano ai cittadini degli altri Stati membri un trattamento
 non meno favorevole di quello che riservano ai cittadini di qualsiasi altro Stato. Le
@@ -388,7 +385,7 @@ presente articolo e nell’allegato J nell’intento di migliorare il livello di
 di evitare o correggere le distorsioni commerciali qualora provengano dal livello
 effettivo di protezione dei diritti di proprietà intellettuale.
 
-13
+12
 
 RS 0.632.20 All. 1C
 
@@ -408,9 +405,8 @@ libera circolazione delle persone tra il Liechtenstein e la Svizzera.
 2. Il presente articolo si prefigge, a favore dei cittadini degli Stati membri, di:
 a)
 
-conferire un diritto di ingresso, di soggiorno e di accesso a un’attività
-economica dipendente, un diritto di stabilimento quale lavoratore autonomo
-e il diritto di rimanere sul territorio degli Stati membri;
+conferire un diritto di ingresso, di soggiorno e di accesso a un’attività economica dipendente, un diritto di stabilimento quale lavoratore autonomo e il
+diritto di rimanere sul territorio degli Stati membri;
 
 b)
 
@@ -441,9 +437,7 @@ la determinazione della legislazione applicabile;
 
 c)
 
-il computo totale, per la concessione e il mantenimento del diritto alle
-prestazioni come pure per il calcolo di queste, di tutti i periodi presi in
-considerazione dalle diverse legislazioni nazionali;
+il computo totale, per la concessione e il mantenimento del diritto alle prestazioni come pure per il calcolo di queste, di tutti i periodi presi in considerazione dalle diverse legislazioni nazionali;
 
 d)
 
@@ -503,9 +497,7 @@ con l’economia di tale Stato membro.
 al diritto di stabilimento. Gli Stati membri si sforzano di eliminare progressivamente
 le discriminazioni rimanenti che possono mantenere secondo gli allegati da L a O.
 Gli Stati membri riesaminano la presente disposizione, compresi i relativi allegati,
-nei due anni seguenti l’entrata in vigore dell’Accordo di emendamento della
-Convenzione istitutiva dell’AELS del 21 giugno 2001, nell’intento di ridurre e, in
-definitiva, di eliminare le restrizioni rimanenti.
+nei due anni seguenti l’entrata in vigore dell’Accordo di emendamento della Convenzione istitutiva dell’AELS del 21 giugno 2001, nell’intento di ridurre e, in definitiva, di eliminare le restrizioni rimanenti.
 4. Dopo l’entrata in vigore dell’Accordo di emendamento della Convenzione istitutiva dell’AELS del 21 giugno 2001, nessuno degli Stati membri adotta nuovi provvedimenti o provvedimenti supplementari legati allo stabilimento e alle operazioni
 delle società di un altro Stato membro, che siano discriminatori rispetto al trattamento riservato alle proprie società.
 5. Nei settori coperti da un’eccezione contenuta negli allegati da L a O, ogni Stato
@@ -596,9 +588,9 @@ nella presente Convenzione è inteso ad impedire l’adozione, l’applicazione 
 mantenimento, da parte di uno Stato membro, di misure:
 a)
 
-14
+13
 
-incompatibili con l’articolo 24, purché il trattamento differenziato sia finalizzato a garantire l’imposizione o la riscossione equa o efficace14 di imposte
+incompatibili con l’articolo 24, purché il trattamento differenziato sia finalizzato a garantire l’imposizione o la riscossione equa o efficace13 di imposte
 
 Le misure finalizzate a garantire l’equa o efficace imposizione o riscossione delle imposte
 dirette comprendono i provvedimenti adottati da uno Stato membro a norma del suo regime fiscale, che:
@@ -778,7 +770,7 @@ nella presente Convenzione è inteso ad impedire l’adozione, l’applicazione 
 mantenimento, da parte di uno Stato membro, di misure:
 a)
 
-incompatibili con l’articolo 30, purché il trattamento differenziato sia finalizzato a garantire l’imposizione o la riscossione equa o efficace15 di imposte
+incompatibili con l’articolo 30, purché il trattamento differenziato sia finalizzato a garantire l’imposizione o la riscossione equa o efficace14 di imposte
 dirette per quanto concerne i servizi o i fornitori di servizi di altri Stati
 membri;
 
@@ -810,12 +802,12 @@ Stati membri.
 Capitolo XII: Appalti pubblici
 Art. 37
 1. Gli Stati membri riaffermano i propri diritti e obblighi derivanti dall’Accordo
-OMC sugli appalti pubblici16 (AAP). Nell’ambito della presente Convenzione, gli
+OMC sugli appalti pubblici15 (AAP). Nell’ambito della presente Convenzione, gli
 Stati membri estendono la portata degli impegni che hanno assunto con l’Accordo
 OMC sugli appalti pubblici nell’intento di proseguire la liberalizzazione degli appalti pubblici secondo l’allegato R.
 2. A tal fine, gli Stati membri assicurano un accesso non discriminatorio, trasparente e reciproco ai propri appalti pubblici come pure una concorrenza aperta ed effettiva basata su un trattamento equo.
+14
 15
-16
 
 Vedi nota dell’art. 27 n. 3 lett. a.
 RS 0.632.231.422
@@ -869,9 +861,9 @@ che meno ostacolano la messa in atto della presente Convenzione.
 3. Le misure di salvaguardia si applicano nei confronti di tutti gli Stati membri.
 4. Il presente articolo si applica impregiudicate le misure specifiche di salvaguardia
 che figurano negli allegati della presente Convenzione o nell’articolo 5 dell’Accordo
-OMC sull’agricoltura17.
+OMC sull’agricoltura16.
 
-17
+16
 
 16
 
@@ -1064,7 +1056,7 @@ Obblighi derivanti da altri accordi internazionali
 1. La presente Convenzione non libera gli Stati membri dagli obblighi che hanno
 assunto in virtù di accordi con Stati terzi o di accordi multilaterali di cui sono parte.
 2. La presente Convenzione si applica, impregiudicate le norme che vincolano gli
-Stati membri parte all’Accordo sullo spazio economico europeo18, alla cooperazione
+Stati membri parte all’Accordo sullo spazio economico europeo17, alla cooperazione
 nordica o all’unione regionale tra la Svizzera e il Liechtenstein.
 Art. 50
 
@@ -1090,7 +1082,7 @@ Sempreché agiscano in virtù della presente Convenzione, i rappresentanti, i de
 e gli esperti degli Stati membri, come pure i funzionari e gli altri agenti sono tenuti a
 non divulgare, anche dopo la cessazione delle proprie funzioni, le informazioni che,
 per loro natura, sono coperte dal segreto professionale, in particolare quelle relative
-18
+17
 
 20
 
@@ -1138,8 +1130,7 @@ Allegato G
 Misure sanitarie e fitosanitarie
 
 Allegato H
-Procedura di notifica relativa ai progetti di regolamentazioni
-tecniche e di regole relative ai servizi della società dell’informazione
+Procedura di notifica relativa ai progetti di regolamentazioni tecniche e di regole relative ai servizi della società dell’informazione
 Allegato I
 
 Riconoscimento reciproco in materia di valutazione della conformità
@@ -1202,8 +1193,7 @@ Prodotti agricoli trasformati
 
 Allegato X
 
-Prodotti agricoli non compresi nei capitoli 1‒24 del Sistema
-armonizzato (SA)
+Prodotti agricoli non compresi nei capitoli 1‒24 del Sistema armonizzato (SA)
 
 Il Consiglio può decidere di emendare le disposizioni del presente paragrafo.
 
@@ -1217,7 +1207,7 @@ Tariffe doganali
 appendici degli allegati E, F, K, P, Q, e R, salvo disposizione contraria menzionata
 negli allegati.
 4. Il Comitato nominato in base all’allegato I può decidere di emendare l’articolo 3
-di tale allegato come pure la relativa appendice.19 Esso informa il Consiglio sulle
+di tale allegato come pure la relativa appendice.18 Esso informa il Consiglio sulle
 sue procedure di decisione corrispondenti.
 Art. 54
 
@@ -1239,8 +1229,7 @@ Art. 56
 
 Adesione e associazione
 
-1. Qualsiasi Stato potrà aderire alla presente Convenzione a condizione che il
-Consiglio decida di approvarne l’adesione ai termini e alle condizioni enunciati nella
+1. Qualsiasi Stato potrà aderire alla presente Convenzione a condizione che il Consiglio decida di approvarne l’adesione ai termini e alle condizioni enunciati nella
 decisione stessa. Lo strumento di adesione sarà depositato presso il depositario che
 ne darà comunicazione a tutti gli altri Stati membri. Per lo Stato che aderisce, la
 Convenzione entrerà in vigore alla data indicata nella decisione del Consiglio.
@@ -1253,7 +1242,7 @@ strumenti di accettazione saranno depositati presso il depositario, che ne darà
 divenire Parte agli accordi di libero scambio conclusi tra gli Stati membri, da un
 lato, e Stati terzi, unioni di Stati o organizzazioni internazionali, dall’altro.
 
-19
+18
 
 22
 
@@ -1303,9 +1292,9 @@ e che verrà depositato presso il Governo di Norvegia.
 
 Tariffe doganali
 
-Allegato A20
+Allegato A19
 
-20
+19
 
 24
 
@@ -1324,7 +1313,7 @@ Art. 1
 Definizioni
 
 Ai fini del presente allegato si intende per:
-(a) «merci», le merci di cui ai capitoli da 1 a 97 del sistema armonizzato21, indipendentemente dal campo di applicazione della Convenzione istitutiva
+(a) «merci», le merci di cui ai capitoli da 1 a 97 del sistema armonizzato20, indipendentemente dal campo di applicazione della Convenzione istitutiva
 dell’Associazione europea di libero scambio (di seguito «Convenzione
 AELS»);
 (b) «legislazione doganale», le disposizioni legali o regolamentari adottate dagli
@@ -1349,7 +1338,7 @@ autorità amministrativa degli Stati membri competente per la sua applicazione. 
 non pregiudica le disposizioni che disciplinano l’assistenza reciproca in materia
 penale. Del pari, essa non si applica alle informazioni ottenute grazie ai poteri esercitati su richiesta dell’autorità giudiziaria, salvo accordo di quest’ultima.
 
-21
+20
 
 RS 0.632.11
 
@@ -1580,9 +1569,9 @@ neppure un’assistenza reciproca più estesa concessa conformemente a tali acco
 AELS. Conv. istitutiva
 
 0.632.31
-Allegati C e D22
+Allegati C e D21
 
-22
+21
 
 Abrogati dal n. I della Dec. n. 2/2012 del Consiglio del 21 giu. 2012, con effetto per la
 Svizzera dal 1° lug. 2013 (RU 2013 2033).
@@ -1739,7 +1728,7 @@ certificati, autorizzazioni e marchi rilasciati da organismi di valutazione dell
 
 AELS. Conv. istitutiva
 
-Allegato E – Appendice 123
+Allegato E – Appendice 122
 
 Legislazione
 Sezione 1 (riconoscimento della conformità delle legislazioni)
@@ -1748,7 +1737,7 @@ Disposizioni nazionali adottate in conformità ai testi legislativi sottoelencat
 integrati nell’Accordo SEE:
 1. Testi di base
 
-23
+22
 
 –
 
@@ -1794,6 +1783,7 @@ direttiva 2010/46/UE (GU L 169 del 3.7.2010, pag. 7–12).
 Direttiva 2003/91/CE della Commissione, del 6 ottobre 2003, che stabilisce
 modalità di applicazione dell’articolo 7 della direttiva 2002/55/CE del Consiglio per quanto riguarda i caratteri minimi sui quali deve vertere l’esame e
 le condizioni minime per l’esame di alcune varietà delle specie di ortaggi
+
 Nuovo testo giusta la Dec. n. 3/2012 del Consiglio del 2 lug. 2012, in vigore per la
 Svizzera dal 2 lug. 2012 (RU 2012 4873).
 
@@ -1805,9 +1795,9 @@ Tariffe doganali
 
 (GU L 254 dell’8.10.2003, pag. 11–13), modificata da ultimo dalla direttiva
 2010/46/UE (GU L 169 del 3.7.2010, pag. 7–12).
-2. Testi di applicazione24
+2. Testi di applicazione23
 
-24
+23
 
 36
 
@@ -1831,8 +1821,7 @@ di ortaggi (GU L 8 dell’11.1.1989, pag. 9–10).
 
 –
 
-Decisione n. 89/374/CEE della Commissione, del 2 giugno 1989, concernente l’organizzazione di un esperimento temporaneo nel quadro della direttiva 66/402/CEE del Consiglio relativa alla commercializzazione delle
-sementi di cereali, al fine di stabilire le condizioni cui devono rispondere le
+Decisione n. 89/374/CEE della Commissione, del 2 giugno 1989, concernente l’organizzazione di un esperimento temporaneo nel quadro della direttiva 66/402/CEE del Consiglio relativa alla commercializzazione delle sementi di cereali, al fine di stabilire le condizioni cui devono rispondere le
 colture e le sementi degli ibridi di segala (GU L 166 del 16.6.1989, pag. 66–
 67), modificata da ultimo dalla decisione n. 92/520/CEE (GU L 325
 dell’11.11.1992, pag. 25).
@@ -1845,8 +1834,7 @@ Decisione n. 89/540/CEE della Commissione, del 22 settembre 1989, relativa all�
 –
 
 Decisione n. 90/639/CEE della Commissione, del 12 novembre 1990, che
-stabilisce le denominazioni delle varietà derivate da varietà di specie di
-ortaggi elencate nella decisione 89/7/CEE della Commissione (GU L 348 del
+stabilisce le denominazioni delle varietà derivate da varietà di specie di ortaggi elencate nella decisione 89/7/CEE della Commissione (GU L 348 del
 12.12.1990, pag. 1–59).
 
 –
@@ -1949,8 +1937,7 @@ Tariffe doganali
 
 Decisione 2004/11/CE della Commissione, del 18 dicembre 2003, recante
 disposizioni per l’esecuzione di prove ed analisi comparative comunitarie
-sulle sementi e sui materiali di moltiplicazione di talune piante agricole e
-ortaggi e della vite a norma delle direttive 66/401/CEE, 66/402/CEE,
+sulle sementi e sui materiali di moltiplicazione di talune piante agricole e ortaggi e della vite a norma delle direttive 66/401/CEE, 66/402/CEE,
 68/193/CEE, 92/33/CEE, 2002/54/CE, 2002/55/CE, 2002/56/CE e
 2002/57/CE del Consiglio negli anni 2004 e 2005 (GU L 3 del 7.1.2004,
 pag. 38–42).
@@ -2012,8 +1999,7 @@ AELS. Conv. istitutiva
 
 –
 
-Decisione 2004/893/CE della Commissione, del 20 dicembre 2004, che prevede la commercializzazione temporanea di talune sementi della specie
-Secale cereale che non soddisfano i requisiti della direttiva 66/402/CEE del
+Decisione 2004/893/CE della Commissione, del 20 dicembre 2004, che prevede la commercializzazione temporanea di talune sementi della specie Secale cereale che non soddisfano i requisiti della direttiva 66/402/CEE del
 Consiglio (GU L 375 del 23.12.2004, pag. 31–32).
 
 –
@@ -2023,10 +2009,9 @@ aestivum che non soddisfano i requisiti della direttiva 66/402/CEE del Consiglio
 
 –
 
-Decisione 2005/5/CE della Commissione, del 27 dicembre 2004, recante
-disposizioni per l’esecuzione di prove ed analisi comparative comunitarie
-sulle sementi e sui materiali di moltiplicazione di alcune specie di piante
-agricole e di ortaggi nonché della vite a norma delle direttive 66/401/CEE,
+Decisione 2005/5/CE della Commissione, del 27 dicembre 2004, recante disposizioni per l’esecuzione di prove ed analisi comparative comunitarie sulle
+sementi e sui materiali di moltiplicazione di alcune specie di piante agricole
+e di ortaggi nonché della vite a norma delle direttive 66/401/CEE,
 66/402/CEE, 68/193/CEE, 92/33/CEE, 2002/54/CE, 2002/55/CE,
 2002/56/CE e 2002/57/CE del Consiglio per gli anni 2005–2009 (GU L 2
 del 5.1.2005, pag. 12–16), modificata da ultimo dalla decisione
@@ -2049,9 +2034,7 @@ Glycine max che non soddisfano le condizioni poste dalla direttiva
 –
 
 Decisione 2005/435/CE della Commissione, del 9 giugno 2005, che prevede
-la commercializzazione temporanea di talune sementi delle specie Pisum
-sativum, Vicia faba e Linum usitatissimum che non soddisfano i requisiti,
-rispettivamente, delle direttive 66/401/CEE del Consiglio o 2002/57/CE del
+la commercializzazione temporanea di talune sementi delle specie Pisum sativum, Vicia faba e Linum usitatissimum che non soddisfano i requisiti, rispettivamente, delle direttive 66/401/CEE del Consiglio o 2002/57/CE del
 Consiglio (GU L 151 del 14.6.2005, pag. 23–25).
 
 –
@@ -2064,8 +2047,7 @@ durum che non soddisfano i requisiti della direttiva 66/402/CEE del Consiglio (G
 
 Decisione 2005/947/CE della Commissione, del 23 dicembre 2005, relativa
 alla prosecuzione nel 2006 delle prove ed analisi comparative comunitarie
-sulle sementi e sui materiali di moltiplicazione di Agrostis spp., D. glomerata L., Festuca spp., Lolium spp., Phleum spp., Poa spp., comprese le
-miscele, e di Asparagus officinalis a norma delle direttive del Consiglio
+sulle sementi e sui materiali di moltiplicazione di Agrostis spp., D. glomerata L., Festuca spp., Lolium spp., Phleum spp., Poa spp., comprese le miscele, e di Asparagus officinalis a norma delle direttive del Consiglio
 66/401/CEE e 2002/55/CE iniziate nel 2005 (GU L 342 del 24.12.2005,
 pag. 103).
 
@@ -2091,9 +2073,8 @@ comune delle varietà delle specie di piante agricole, a norma della direttiva
 
 –
 
-Decisione 2006/338/CE della Commissione, dell’8 maggio 2006, che autorizza la Repubblica di Polonia a vietare sul proprio territorio l’impiego di
-alcune varietà di granturco iscritte al catalogo comune delle varietà delle
-specie di piante agricole in conformità della direttiva 2002/53/CE del Consiglio (GU L 125 del 12.5.2006, pag. 31–37).
+Decisione 2006/338/CE della Commissione, dell’8 maggio 2006, che autorizza la Repubblica di Polonia a vietare sul proprio territorio l’impiego di alcune varietà di granturco iscritte al catalogo comune delle varietà delle specie di piante agricole in conformità della direttiva 2002/53/CE del Consiglio
+(GU L 125 del 12.5.2006, pag. 31–37).
 
 –
 
@@ -2154,7 +2135,7 @@ quanto riguarda le condizioni alle quali è autorizzata la commercializzazione
 di piccoli imballaggi di miscugli di sementi standard di più varietà della
 stessa specie (GU L 78 del 24.3.2011, pag. 55–56).
 
-B. Atti legislativi applicabili alla Svizzera25:
+B. Atti legislativi applicabili alla Svizzera24:
 –
 
 Legge federale del 29 aprile 1998 sull’agricoltura, modificata da ultimo il
@@ -2167,13 +2148,12 @@ Ordinanza del 7 dicembre 1998 concernente la produzione e la commercializzazione
 
 –
 
-Ordinanza del DFE26 del 7 dicembre 1998 concernente le sementi e i tuberiseme delle specie campicole, delle piante foraggere e degli ortaggi, modificata da ultimo il 7 giugno 2010 (RU 2010 2763).
+Ordinanza del DFE25 del 7 dicembre 1998 concernente le sementi e i tuberiseme delle specie campicole, delle piante foraggere e degli ortaggi, modificata da ultimo il 7 giugno 2010 (RU 2010 2763).
 
 –
 
-Ordinanza dell’UFAG del 7 dicembre 1998 concernente il catalogo delle
-varietà di cereali, patate, piante foraggere, piante oleaginose e da fibra nonché di barbabietole, modificata da ultimo il 14 maggio 2012 (RU 2012
-2835).27
+Ordinanza dell’UFAG del 7 dicembre 1998 concernente il catalogo delle varietà di cereali, patate, piante foraggere, piante oleaginose e da fibra nonché
+di barbabietole, modificata da ultimo il 14 maggio 2012 (RU 2012 2835).26
 
 Sezione 2 (riconoscimento reciproco dei certificati)
 A. Atti legislativi applicabili agli Stati dell’AELS parti allo SEE:
@@ -2187,16 +2167,17 @@ dell’11.7.1966, pag. 2298/2308), modificata da ultimo dalla direttiva della
 Commissione 2009/74/CE (GU L 166 del 27.6.2009, pag. 40–70 corretta
 dalla GU L 154 del 19.6.2010, pag. 31).
 
-2. Testi di applicazione28
+2. Testi di applicazione27
 –
 
+24
 25
 26
 27
-28
 
 Decisione n. 81/675/CEE della Commissione, del 28 luglio 1981, che constata che alcuni sistemi di chiusura sono «sistemi di chiusura non riutilizzabili» ai sensi delle direttive 66/400/CEE, 66/401/CEE, 66/402/CEE,
-69/208/CEE e 70/458/CEE (GU L 246 del 29.8.1981, pag. 26‒27), modifica-
+69/208/CEE e 70/458/CEE (GU L 246 del 29.8.1981, pag. 26‒27), modificata da ultimo dalla decisione n. 86/563/CEE (GU L 327 del 22.11.1986,
+pag. 50).
 
 Restano escluse le sementi delle varietà locali la cui commercializzazione è autorizzata in
 Svizzera.
@@ -2208,12 +2189,9 @@ Se del caso, con l’esclusione delle sementi di cereali.
 
 0.632.31
 
-Tariffe doganali
-
-ta da ultimo dalla decisione n. 86/563/CEE (GU L 327 del 22.11.1986,
-pag. 50).
-
 42
+
+Tariffe doganali
 
 –
 
@@ -2226,8 +2204,7 @@ ultimo dalla direttiva 91/376/CEE (GU L 203 del 26.7.1991, pag. 108).
 –
 
 Decisione n. 87/309/CEE della Commissione, del 2 giugno 1987, che autorizza l’apposizione delle indicazioni prescritte sugli imballaggi delle sementi
-di alcune specie di piante foraggere (GU L 155 del 16.6.1987, pag. 26),
-modificata da ultimo dalla decisione n. 97/125/CE (GU L 48 del 19.2.1997,
+di alcune specie di piante foraggere (GU L 155 del 16.6.1987, pag. 26), modificata da ultimo dalla decisione n. 97/125/CE (GU L 48 del 19.2.1997,
 pag. 35‒36).
 
 –
@@ -2246,8 +2223,7 @@ materia inerte nelle sementi di soia (GU L 91 del 15.4.1993, pag. 27–28).
 –
 
 Decisione n. 94/650/CE della Commissione, del 9 settembre 1994, che organizza un esperimento temporaneo per la vendita al consumatore finale di
-sementi alla rinfusa (GU L 252 del 28.9.1994, pag. 15–16), modificata da
-ultimo dalla decisione n. 98/174/CE (GU L 63 del 4.3.1998, pag. 31).
+sementi alla rinfusa (GU L 252 del 28.9.1994, pag. 15–16), modificata da ultimo dalla decisione n. 98/174/CE (GU L 63 del 4.3.1998, pag. 31).
 
 –
 
@@ -2273,16 +2249,15 @@ CEE e 69/208/ CEE del Consiglio (GU L 140 del 12.5.1998, pag. 14–16),
 modificata da ultimo dalla decisione 2004/626/CE (GU L 99 del 3.4.2004,
 pag. 3).
 
+–
+
+Decisione 2002/454/CE della Commissione, del 12 giugno 2002, che organizza un esperimento temporaneo riguardante l’aumento del peso massimo
+
 AELS. Conv. istitutiva
 
 0.632.31
 
-–
-
-Decisione 2002/454/CE della Commissione, del 12 giugno 2002, che organizza un esperimento temporaneo riguardante l’aumento del peso massimo
-ammesso per un lotto di talune sementi di piante foraggere a norma della
-direttiva 66/401/CEE del Consiglio (GU L 155 del 14.6.2002, pag. 57–58).
-
+ammesso per un lotto di talune sementi di piante foraggere a norma della direttiva 66/401/CEE del Consiglio (GU L 155 del 14.6.2002, pag. 57–58).
 –
 
 Decisione 2004/266/CE della Commissione, del 17 marzo 2004, che autorizza l’apposizione indelebile delle indicazioni prescritte sugli imballaggi
@@ -2299,24 +2274,17 @@ germinativa minima (GU L 38 del 9.2.2006, pag. 17–18).
 
 –
 
-Direttiva 2008/62/CE della Commissione, del 20 giugno 2008, recante
-deroghe per l’ammissione di ecotipi e varietà agricole naturalmente adattate
-alle condizioni locali e regionali e minacciate di erosione genetica, nonché
-per la commercializzazione di sementi e di tuberi di patata a semina di tali
-ecotipi e varietà (GU L 162 del 21.6.2008, pag. 13–19).
+Direttiva 2008/62/CE della Commissione, del 20 giugno 2008, recante deroghe per l’ammissione di ecotipi e varietà agricole naturalmente adattate alle
+condizioni locali e regionali e minacciate di erosione genetica, nonché per la
+commercializzazione di sementi e di tuberi di patata a semina di tali ecotipi e
+varietà (GU L 162 del 21.6.2008, pag. 13–19).
 
 –
 
 Direttiva 2009/145/CE della Commissione, del 26 novembre 2009, che prevede talune deroghe per l’ammissione di ecotipi e varietà vegetali tradizionalmente coltivati in particolari località e regioni e minacciati dall’erosione
-genetica, nonché di varietà vegetali prive di valore intrinseco per la produzione vegetale a fini commerciali ma sviluppate per la coltivazione in
-condizioni particolari e per la commercializzazione di sementi di tali ecotipi
-e varietà (GU L 312 del 27.11.2009, pag. 44–54).
+genetica, nonché di varietà vegetali prive di valore intrinseco per la produzione vegetale a fini commerciali ma sviluppate per la coltivazione in condizioni particolari e per la commercializzazione di sementi di tali ecotipi e varietà (GU L 312 del 27.11.2009, pag. 44–54).
 
 B. Atti legislativi applicabili alla Svizzera:
-
-29
-30
-
 –
 
 Legge federale del 29 aprile 1998 sull’agricoltura, modificata da ultimo il
@@ -2329,13 +2297,19 @@ Ordinanza del 7 dicembre 1998 concernente la produzione e la commercializzazione
 
 –
 
-Ordinanza del DFE29 del 7 dicembre 1998 concernente le sementi e i tuberiseme delle specie campicole, delle piante foraggere e degli ortaggi, modificata da ultimo il 7 giugno 2010 (RU 2010 2763).
+Ordinanza del DFE28 del 7 dicembre 1998 concernente le sementi e i tuberiseme delle specie campicole, delle piante foraggere e degli ortaggi, modificata da ultimo il 7 giugno 2010 (RU 2010 2763).
 
 –
 
-Ordinanza dell’UFAG del 7 dicembre 1998 concernente il catalogo delle
-varietà di cereali, patate, piante foraggere, piante oleaginose e da fibra nonché di barbabietole, modificata da ultimo il 14 maggio 2012, (RU 2012
-2835).30
+Ordinanza dell’UFAG del 7 dicembre 1998 concernente il catalogo delle varietà di cereali, patate, piante foraggere, piante oleaginose e da fibra nonché
+di barbabietole, modificata da ultimo il 14 maggio 2012, (RU 2012 2835).29
+
+C. Certificati richiesti all’atto delle importazioni:
+Le etichette ufficiali di imballaggio CE o OCSE rilasciate dagli organismi elencati
+all’appendice 2 del presente allegato nonché, per ciascuna partita di sementi, i bollettini arancioni o verdi dell’ISTA o un certificato di analisi equivalente.
+
+28
+29
 
 Ora: DEFR (vedi RU 2012 3631).
 Se del caso, solo per quanto riguarda le sementi di cereali.
@@ -2346,17 +2320,7 @@ Se del caso, solo per quanto riguarda le sementi di cereali.
 
 Tariffe doganali
 
-C. Certificati richiesti all’atto delle importazioni:
-Le etichette ufficiali di imballaggio CE o OCSE rilasciate dagli organismi elencati
-all’appendice 2 del presente allegato nonché, per ciascuna partita di sementi, i bollettini arancioni o verdi dell’ISTA o un certificato di analisi equivalente.
-
-44
-
-0.632.31
-
-AELS. Conv. istitutiva
-
-Allegato E - Appendice 231
+Allegato E - Appendice 230
 
 Autorità nazionali responsabili del recepimento della legislazione
 Islanda
@@ -2392,18 +2356,17 @@ CH-3003 Berna
 Telefono: +41 31 322 25 50
 Fax: +41 31 322 26 34
 
-31
+30
+
+44
 
 Nuovo testo giusta la Dec. n. 3/2012 del Consiglio del 2 lug. 2012, in vigore per la
 Svizzera dal 2 lug. 2012 (RU 2012 4873).
 
-45
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
-
-Allegato E – Appendice 332
+Allegato E – Appendice 331
 
 Elenco dei Paesi terzi
 Il riconoscimento si basa, per quanto riguarda l’ispezione in campo delle colture di
@@ -2436,17 +2399,14 @@ Lussemburgo
 Malta
 Marocco
 Nuova Zelanda
-32
-
-46
+31
 
 Nuovo testo giusta la Dec. n. 3/2012 del Consiglio del 2 lug. 2012, in vigore per la
 Svizzera dal 2 lug. 2012 (RU 2012 4873).
 
-AELS. Conv. istitutiva
+45
 
 0.632.31
-
 Paesi bassi
 Polonia
 Portogallo
@@ -2463,12 +2423,13 @@ Turchia
 Ungheria
 Uruguay
 
-47
-
-0.632.31
+46
 
 Tariffe doganali
 
+AELS. Conv. istitutiva
+
+0.632.31
 Allegato F
 
 Agricoltura biologica
@@ -2512,13 +2473,12 @@ membro di cui all’appendice 1.
 marchi nazionali rispettivi utilizzati per i prodotti biologici in relazione a tutti i
 prodotti previsti dall’articolo 2, conformi agli atti normativi di un altro Stato membro di cui all’appendice 1.
 
-48
-
-AELS. Conv. istitutiva
-
-Art. 5
+47
 
 0.632.31
+Art. 5
+
+Tariffe doganali
 
 Etichettatura
 
@@ -2566,58 +2526,68 @@ degli Stati membri nei settori contemplati dal presente allegato. In particolare
 esso compete:
 (a) verificare l’equivalenza degli atti normativi degli Stati membri in vista del
 loro inserimento nell’appendice 1;
-49
+48
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 (b) raccomandare al Consiglio, se necessario, l’introduzione nell’appendice 2
 del presente allegato delle norme necessarie a garantire un’attuazione coerente degli atti normativi contemplati dal presente allegato nei rispettivi territori degli Stati membri;
 (c) raccomandare al Consiglio l’estensione del campo d’applicazione del presente allegato ad altri prodotti, oltre a quelli di cui all’articolo 2 paragrafo 1;
 (d) raccomandare al Consiglio la modifica delle prescrizioni delle appendici.
 
-50
-
-AELS. Conv. istitutiva
+49
 
 0.632.31
-Allegato F – Appendice 1
 
+Tariffe doganali
+
+Allegato F – Appendice 1
 Disposizioni regolamentari applicabili negli Stati dell’AELS parti all’Accordo SEE
 Disposizioni regolamentari nazionali adottate in applicazione dei seguenti atti della
 CE, come sono stati integrati nell’Accordo SEE:
-Regolamento (CEE) n. 2092/91 del Consiglio, del 24 giugno 1991, relativo al metodo di produzione biologico di prodotti agricoli e alla indicazione di tale metodo sui
-prodotti agricoli e sulle derrate alimentari (GU L 198/1 del 22.7.91), modificato da
-ultimo dal regolamento (CE) n. 1900/98 della Commissione, del 4 settembre 1998
-(GU L 247 del 5.9.1998, pag. 6).
-Regolamento (CEE) n. 94/92 della Commissione, del 14 gennaio 1992, che stabilisce le modalità di applicazione del regime d’importazione dai Paesi terzi di cui al
-regolamento (CEE) n. 2092/91 del Consiglio relativo al metodo di produzione
-biologico di prodotti agricoli e alla indicazione di tale metodo sui prodotti agricoli e
-sulle derrate alimentari (GU L 11 del 17.01.1992, pag. 14).
-Regolamento (CEE) n. 3457/92 della Commissione, del 30 novembre 1992, recante
-modalità di esecuzione concernenti il certificato di controllo previsto per le importazioni nella Comunità in provenienza dai Paesi terzi dal regolamento (CEE)
-n. 2092/91 del Consiglio relativo al metodo di produzione biologico di prodotti
-agricoli e alla indicazione di tale metodo sui prodotti agricoli e sulle derrate alimentari (GU L 350/56 del 1.12.92, pag. 56).
-Regolamento (CEE) n. 207/93 della Commissione, del 29 gennaio 1993, che definisce il contenuto dell’Allegato VI del regolamento (CEE) n. 2092/91 relativo al
-metodo di produzione biologico di prodotti agricoli e all’indicazione di tale metodo
-sui prodotti agricoli e sulle derrate alimentari e recante le norme di attuazione delle
-disposizioni dell’articolo 5 paragrafo 4 di detto regolamento (GU L 25/5 del 2.2.93),
-modificato da ultimo dal regolamento (CE) n. 345/97 della Commissione (GU L 58
-del 27.02.1997, pag. 38).
+Regolamento (CEE) n. 2092/91 del Consiglio, del 24 giugno 1991, relativo
+al metodo di produzione biologico di prodotti agricoli e alla indicazione di
+tale metodo sui prodotti agricoli e sulle derrate alimentari (GU L 198/1 del
+22.7.91), modificato da ultimo dal regolamento (CE) n. 1900/98 della Commissione, del 4 settembre 1998 (GU L 247 del 5.9.1998, pag. 6).
+Regolamento (CEE) n. 94/92 della Commissione, del 14 gennaio 1992, che
+stabilisce le modalità di applicazione del regime d’importazione dai Paesi
+terzi di cui al regolamento (CEE) n. 2092/91 del Consiglio relativo al metodo di produzione biologico di prodotti agricoli e alla indicazione di tale metodo sui prodotti agricoli e sulle derrate alimentari (GU L 11 del 17.01.1992,
+pag. 14).
+Regolamento (CEE) n. 3457/92 della Commissione, del 30 novembre 1992,
+recante modalità di esecuzione concernenti il certificato di controllo previsto
+per le importazioni nella Comunità in provenienza dai Paesi terzi dal regolamento (CEE) n. 2092/91 del Consiglio relativo al metodo di produzione
+biologico di prodotti agricoli e alla indicazione di tale metodo sui prodotti
+agricoli e sulle derrate alimentari (GU L 350/56 del 1.12.92, pag. 56).
+Regolamento (CEE) n. 207/93 della Commissione, del 29 gennaio 1993, che
+definisce il contenuto dell’Allegato VI del regolamento (CEE) n. 2092/91 relativo al metodo di produzione biologico di prodotti agricoli e all’indicazione di tale metodo sui prodotti agricoli e sulle derrate alimentari e recante le norme di attuazione delle disposizioni dell’articolo 5 paragrafo 4 di detto regolamento (GU L 25/5 del 2.2.93), modificato da ultimo dal regolamento
+(CE) n. 345/97 della Commissione (GU L 58 del 27.02.1997, pag. 38).
 Disposizioni regolamentari applicabili in Svizzera
 Ordinanza del 22 settembre 1997 sull’agricoltura biologica e la designazione dei
 prodotti vegetali e delle derrate alimentari biologici (Ordinanza sull’agricoltura
 biologica), modificata da ultimo il 23 agosto 2000 (RU 2000 2491).
-Ordinanza del DFE33 del 22 settembre 1997 sull’agricoltura biologica, modificata da
+Ordinanza del DFE32 del 22 settembre 1997 sull’agricoltura biologica, modificata da
 ultimo il 23 agosto 2000 (RU 2000 2508).
 Esclusione dal regime di equivalenza
 Prodotti svizzeri a base di componenti prodotte nel quadro della riconversione
 all’agricoltura biologica.
 
-33
+32
+
+50
 
 Ora: DEFR (vedi RU 2012 3631).
+
+AELS. Conv. istitutiva
+
+0.632.31
+Allegato F – Appendice 2
+
+Modalità d’applicazione
+–
+
+nessuna
 
 51
 
@@ -2625,35 +2595,23 @@ Ora: DEFR (vedi RU 2012 3631).
 
 Tariffe doganali
 
-Allegato F – Appendice 2
-Modalità d’applicazione
-–
-
-52
-
-nessuna
-
-AELS. Conv. istitutiva
-
-0.632.31
 Allegato G
 
 Misure sanitarie e fitosanitarie
 (art. 12 della Convenzione)
 Per quanto riguarda le misure sanitarie e fitosanitarie, i diritti e gli obblighi degli
 Stati membri sono disciplinati dall’Accordo sulle misure sanitarie e fitosanitarie
-dell’OMC34.
+dell’OMC33.
 
-34
+33
+
+52
 
 RS 0.632.20 All. 1A.4
 
-53
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
-
 Allegato H
 
 Procedura di notifica relativa ai progetti di regolamentazioni
@@ -2704,11 +2662,11 @@ per un prodotto per motivi di tutela, in particolare dei consumatori o dell’am
 concernente il suo ciclo di vita dopo la commercializzazione, quali le sue condizioni
 di utilizzazione, di riciclaggio, di reimpiego o di eliminazione qualora tali condizioni
 
-54
-
-AELS. Conv. istitutiva
+53
 
 0.632.31
+
+Tariffe doganali
 
 possano influenzare in modo significativo la composizione o la natura del prodotto o
 la sua commercializzazione.
@@ -2761,11 +2719,11 @@ la cui osservanza è obbligatoria, de jure o de facto, per la commercializzazion
 prestazione di servizi, lo stabilimento di un prestatore di servizi o l’utilizzo degli
 stessi in uno Stato membro o in una parte importante di esso, nonché, fatte salve
 quelle di cui all’articolo 4, le disposizioni legislative, regolamentari e amministrative
-55
+54
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 degli Stati membri che vietano la fabbricazione, l’importazione, la commercializzazione o l’utilizzo di un prodotto oppure la prestazione o l’utilizzo di un servizio o lo
 stabilimento come fornitore di servizi.
@@ -2807,11 +2765,11 @@ semplice informazione sulla norma stessa. Essi comunicano al Consiglio anche i
 motivi che rendono necessario adottare una simile regola tecnica, a meno che i
 motivi non risultino già dal progetto:
 
-56
-
-AELS. Conv. istitutiva
+55
 
 0.632.31
+
+Tariffe doganali
 
 (a) alla comunicazione va annesso il testo integrale del progetto di prescrizione
 tecnica redatto in lingua originale e una traduzione completa o un riassunto
@@ -2841,11 +2799,11 @@ quanto possibile, nella stesura definitiva della regola tecnica.
 regola tecnica.
 4. Le informazioni fornite ai sensi del presente articolo non sono considerate riservate, a meno che lo Stato membro autore della notifica ne presenti richiesta esplicita.
 Qualsiasi richiesta in tal senso deve essere motivata. In caso di una simile richiesta,
-57
+56
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 il comitato e le amministrazioni nazionali, prese le debite precauzioni, hanno la
 facoltà di consultare persone fisiche o morali che possono appartenere al settore
@@ -2885,11 +2843,11 @@ brevissimi regole tecniche da adottare e mettere in vigore con effetto immediato
 tutela dei depositanti, degli investitori e degli assicurati, si trovi nella necessità di adottare e mettere in vigore in tempi brevissimi regole relative ai servizi finanziari.
 7. Lo Stato membro indica, nella comunicazione di cui all’articolo 2, i motivi che
 giustificano l’urgenza delle misure in questione. Questa giustificazione, che deve
-58
-
-AELS. Conv. istitutiva
+57
 
 0.632.31
+
+Tariffe doganali
 
 essere dettagliata e spiegata in modo chiaro, è intesa a sottolineare in particolare
 l’imprevedibilità e la gravità del pericolo che le autorità in questione devono affrontare, come pure l’assoluta necessità di prendere misure immediate per porvi rimedio.
@@ -2911,13 +2869,13 @@ Art. 5
 4. Il comitato si riunisce in una composizione specifica per esaminare le questioni
 relative ai servizi della società dell’informazione.
 
-59
+58
 
 0.632.31
 
-Tariffe doganali
+AELS. Conv. istitutiva
 
-Allegato I35
+Allegato I34
 
 Riconoscimento reciproco in materia di valutazione della
 conformità
@@ -2950,9 +2908,7 @@ Definizioni
 
 1. Ai fini del presente allegato:
 
-35
-
-60
+34
 
 –
 
@@ -2970,22 +2926,21 @@ Nuovo testo giusta il n. 2 della Dec. n. 2/2009 del Consiglio del 16 giu. 2009,
 (RU 2011 2983) e dal n. 1/2013 del 4 dic. 2013, in vigore per la Svizzera dal 4 dic. 2013
 (RU 2014 2263).
 
-AELS. Conv. istitutiva
+59
 
 0.632.31
 
-–
-
-per «organismo di valutazione della conformità» si intende un’entità di
-diritto pubblico o privato le cui attività consistono nell’esecuzione
-dell’intero processo di valutazione della conformità o di qualsiasi parte di
-esso;
+Tariffe doganali
 
 –
 
-per «autorità designatrice» si intende un’autorità investita del potere giuridico di designare, sospendere, revocare la designazione o annullare la
-sospensione degli organismi di valutazione della conformità posti sotto la
-sua giurisdizione.
+per «organismo di valutazione della conformità» si intende un’entità di diritto pubblico o privato le cui attività consistono nell’esecuzione dell’intero
+processo di valutazione della conformità o di qualsiasi parte di esso;
+
+–
+
+per «autorità designatrice» si intende un’autorità investita del potere giuridico di designare, sospendere, revocare la designazione o annullare la sospensione degli organismi di valutazione della conformità posti sotto la sua
+giurisdizione.
 
 2. Per stabilire il significato dei termini generali relativi alla valutazione della
 conformità contenuti nella presente Convenzione si possono utilizzare le definizioni
@@ -2996,7 +2951,7 @@ Campo d’applicazione e oggetto
 
 1. Il campo d’applicazione del presente allegato è identico a quello dell’Accordo tra
 la Confederazione Svizzera e la Comunità europea sul reciproco riconoscimento in
-materia di valutazione della conformità36 nella versione da ultimo emendata mediante decisione del Comitato misto n. 1/2012 del 17 dicembre 201237.
+materia di valutazione della conformità35 nella versione da ultimo emendata mediante decisione del Comitato misto n. 1/2012 del 17 dicembre 201236.
 2. Qualora l’oggetto dell’Accordo tra la Confederazione Svizzera e la Comunità
 europea sul reciproco riconoscimento in materia di valutazione della conformità
 dovesse essere emendato, le Parti alla presente Convenzione provvedono a emendare
@@ -3011,17 +2966,20 @@ valutazione della conformità.
 amministrative pertinenti coperte dal presente allegato sono contenute nell’Accordo
 sullo Spazio economico europeo.
 3. Se la Svizzera e la Comunità europea convengono che la loro rispettiva legislazione è equivalente, la legislazione svizzera viene pure ritenuta equivalente alla
-legislazione SEE38.
-Art. 539
+legislazione SEE37.
+Art. 538
 
 Origine
 
 Le disposizioni dell’allegato si applicano ai prodotti coperti dal presente allegato,
 indipendentemente dalla loro origine.
+
+35
 36
 37
 38
-39
+
+60
 
 RS 0.946.526.81; GU L 114 del 30.4.2002, pag. 369.
 GU L 136 del 23.5.2013, pag. 17.
@@ -3029,12 +2987,11 @@ A tale proposito si rimanda al par. 2 dell’art. 1 del MRA Svizzera-CE.
 Emendato mediante la Dec. n. 1/2007, del 23.4.2007, del Comitato nominato ai sensi
 dell’all. I.
 
-61
+AELS. Conv. istitutiva
 
-0.632.31
 Art. 6
 
-Tariffe doganali
+0.632.31
 
 Organismi di valutazione della conformità riconosciuti
 
@@ -3042,7 +2999,7 @@ Gli organismi di valutazione della conformità che sono notificati o accettati s
 l’Accordo tra la Confederazione Svizzera e la Comunità europea sul reciproco
 riconoscimento in materia di valutazione della conformità o sotto l’Accordo sullo
 Spazio economico europeo, sono riconosciuti sotto il presente allegato. Le informazioni su tali organismi di valutazione della conformità devono essere rese accessibili
-sul sito Internet del segretariato dell’AELS40.
+sul sito Internet del segretariato dell’AELS39.
 Art. 7
 
 Autorità designatrici
@@ -3077,15 +3034,15 @@ presente allegato.
 2. Le autorità designatrici accertano con mezzi adeguati se gli organismi di verifica
 della conformità soggetti alla loro giurisdizione osservano i principi generali di
 designazione in conformità alle disposizioni applicabili di cui all’articolo 4.
-40
-
-62
+39
 
 www.efta.int/mra/recognised-cabs
 
-AELS. Conv. istitutiva
+61
 
 0.632.31
+
+Tariffe doganali
 
 3. Le autorità designatrici chiedono agli organismi di valutazione della conformità
 riconosciuti di collaborare in modo adeguato al fine di garantire che le procedure di
@@ -3115,8 +3072,9 @@ Scambio di informazioni
 
 1. Gli Stati membri si scambiano informazioni rilevanti concernenti l’attuazione e
 l’applicazione del presente allegato.
-2. Ciascuno Stato membro informa gli altri Stati membri delle modifiche che
-intende apportare alle disposizioni legislative, regolamentari e amministrative relative all’oggetto del presente allegato e comunica loro per scritto le nuove disposizioni al più tardi 60 giorni prima della loro entrata in vigore.
+2. Ciascuno Stato membro informa gli altri Stati membri delle modifiche che intende apportare alle disposizioni legislative, regolamentari e amministrative relative
+all’oggetto del presente allegato e comunica loro per scritto le nuove disposizioni al
+più tardi 60 giorni prima della loro entrata in vigore.
 3. Nei casi in cui la legislazione di uno Stato membro prevede che una determinata
 informazione debba essere fornita all’autorità competente da una persona stabilita
 nel suo territorio, per ottenere tale informazione detta autorità competente può anche
@@ -3129,11 +3087,11 @@ Art. 12
 Composizione delle controversie
 
 Ciascuno Stato membro può sottoporre qualsiasi controversia risultante dall’interpretazione o dall’applicazione del presente allegato al Comitato di cui all’articolo 10. Al Comitato, che si sforza di comporre la controversia, devono essere
-fornite tutte le informazioni utili per consentire un esame approfondito della situa63
+fornite tutte le informazioni utili per consentire un esame approfondito della situa62
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 zione al fine di trovare una soluzione accettabile. A tale scopo, il Comitato prende in
 considerazione tutti i metodi possibili per garantire il funzionamento corretto del
@@ -3166,16 +3124,16 @@ marchi di conformità e le dichiarazioni di conformità dei fabbricanti rilascia
 notifica di sospensione del presente allegato o di denuncia della Convenzione; e
 (b) i rapporti, i certificati, le autorizzazioni, i marchi di conformità e le dichiarazioni di conformità dei fabbricanti siano stati rilasciati prima che la sospensione o la denuncia abbia avuto effetto.
 
-64
-
-AELS. Conv. istitutiva
+63
 
 0.632.31
-Appendice 1
 
-Autorità designatrici41
-La presente appendice elenca le autorità designatrici degli Stati membri per i
-seguenti settori di prodotti:
+Tariffe doganali
+
+Allegato I – Appendice 1
+
+Autorità designatrici40
+La presente appendice elenca le autorità designatrici degli Stati membri per i seguenti settori di prodotti:
 1.
 
 Macchine
@@ -3221,29 +3179,30 @@ Materiale elettrico e compatibilità elettromagnetica
 dei medicinali
 16. Prodotti per costruzioni
 17. Ascensori
-18. e 19. ...42
+18. e 19. …41
 20. Esplosivi per uso civile (munizioni escluse)
 
+40
 41
-42
+
+64
 
 Il Governo del Liechtenstein è autorizzato a designare a una data ulteriore organi nazionali appropriati dell’amministrazione quali organismi di valutazione della conformità.
 Non ancora pubblicati nella RU.
 
-65
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 1. Macchine
 Stati AELS parti allo SEE
 Islanda:
-Liechtenstein:
-Norvegia:
 
 Ministry of Social Affairs
-Governo del Liechtenstein
+
+Liechtenstein: Governo del Liechtenstein
+Norvegia:
+
 Ministry of Labour and Social Inclusion
 
 Svizzera:
@@ -3253,11 +3212,12 @@ Segreteria di Stato dell’economia (SECO)
 2. Dispositivi di protezione individuale
 Stati AELS parti allo SEE
 Islanda:
-Liechtenstein:
-Norvegia:
 
 Ministry of Social Affairs
-Governo del Liechtenstein
+
+Liechtenstein: Governo del Liechtenstein
+Norvegia:
+
 Ministry of Justice and the Police;
 Per i dispositivi di protezione individuale marittimi:
 Ministry of Trade and Industry
@@ -3269,11 +3229,12 @@ Segreteria di Stato dell’economia (SECO)
 3. Giocattoli
 Stati AELS parti allo SEE
 Islanda:
-Liechtenstein:
-Norvegia:
 
 Ministry of Business Affairs
-Governo del Liechtenstein
+
+Liechtenstein: Governo del Liechtenstein
+Norvegia:
+
 Ministry of Children and Equality
 
 Svizzera:
@@ -3283,46 +3244,50 @@ Ufficio federale della sanità pubblica (UFSP)
 4. Dispositivi medici
 Stati AELS parti allo SEE
 Islanda:
-Liechtenstein:
-Norvegia:
 
 Ministry of Health and Social Security
-Governo del Liechtenstein
+
+Liechtenstein: Governo del Liechtenstein
+Norvegia:
+
 Ministry of Health and Care Services
 
 Svizzera:
 
 Swissmedic, Istituto svizzero per gli agenti terapeutici
 
-66
+65
 
 0.632.31
 
-AELS. Conv. istitutiva
+Tariffe doganali
 
 5. Apparecchi a gas e caldaie
 Disposizioni di cui all’articolo 1 paragrafo 1 (caldaie ad acqua calda)
 Stati AELS parti allo SEE
 Islanda:
-Liechtenstein:
-Norvegia:
 
 Ministry of Social Affairs
-Governo del Liechtenstein
+
+Liechtenstein: Governo del Liechtenstein
+Norvegia:
+
 Ministry of Local Government and Regional Development
 
 Svizzera:
 
 Ufficio federale dell’ambiente (UFAM)
 
-Disposizioni di cui all’articolo 1 paragrafo 2 (apparecchi a combustibili gassosi)
+Disposizioni di cui all’articolo 1 paragrafo 2 (apparecchi a combustibili
+gassosi)
 Stati AELS parti allo SEE
 Islanda:
-Liechtenstein:
-Norvegia:
 
 Ministry of Social Affairs
-Governo del Liechtenstein
+
+Liechtenstein: Governo del Liechtenstein
+Norvegia:
+
 Ministry of Justice and the Police
 
 Svizzera:
@@ -3334,11 +3299,12 @@ Disposizioni di cui all’articolo 1 paragrafo 1
 (apparecchi a pressione trasportabili)
 Stati AELS parti allo SEE
 Islanda:
-Liechtenstein:
-Norvegia:
 
 Ministry of Social Affairs
-Governo del Liechtenstein
+
+Liechtenstein: Governo del Liechtenstein
+Norvegia:
+
 Ministry of Justice and the Police
 
 Svizzera:
@@ -3350,47 +3316,51 @@ Disposizioni di cui all’articolo 1 paragrafo 2
 (apparecchi a pressione e semplici contenitori a pressione)
 Stati AELS parti allo SEE
 Islanda:
-Liechtenstein:
-Norvegia:
 
 Ministry of Social Affairs
-Governo del Liechtenstein
+
+Liechtenstein: Governo del Liechtenstein
+
+66
+
+Norvegia:
+
 Ministry of Justice and the Police
 
 Svizzera:
 
 Segreteria di Stato dell’economia (SECO)
 
-67
+AELS. Conv. istitutiva
 
 0.632.31
 
-Tariffe doganali
-
-7. Apparecchiature radio e apparecchiature terminali
-di telecomunicazione
+7. Apparecchiature radio e apparecchiature terminali di
+telecomunicazione
 Stati AELS parti allo SEE
 Islanda:
-Liechtenstein:
-Norvegia:
 
 Ministry of Communications
-Governo del Liechtenstein
+
+Liechtenstein: Governo del Liechtenstein
+Norvegia:
+
 Ministry of Transport and Communications
 
 Svizzera:
 
 Ufficio federale della comunicazione (UFCOM)
 
-8. Apparecchi e sistemi di protezione destinati a essere utilizzati
-in atmosfera potenzialmente esplosiva
+8. Apparecchi e sistemi di protezione destinati a essere utilizzati in
+atmosfera potenzialmente esplosiva
 Stati AELS parti allo SEE
 Islanda:
-Liechtenstein:
-Norvegia:
 
 Ministry of Social Affairs
-Governo del Liechtenstein
+
+Liechtenstein: Governo del Liechtenstein
+Norvegia:
+
 Ministry of Justice and the Police
 
 Svizzera:
@@ -3400,39 +3370,36 @@ Ufficio federale dell’energia (UFE)
 9. Materiale elettrico e compatibilità elettromagnetica
 Stati AELS parti allo SEE
 Islanda:
-Liechtenstein:
-Norvegia:
-
-Svizzera:
-
-68
 
 Ministry of Business Affairs
 Ministry of Transport and Communication
-Governo del Liechtenstein
+
+Liechtenstein: Governo del Liechtenstein
+Norvegia:
+
 Ministry of Justice and the Police
-Ministry of Transport and Communications (per aspetti di
-compatibilità elettromagnetica relativi alle apparecchiature
-radio e alle apparecchiature terminali di telecomunicazione)
+Ministry of Transport and Communications (per aspetti di compatibilità elettromagnetica relativi alle apparecchiature radio e alle apparecchiature terminali di telecomunicazione)
+
+Svizzera:
+
 Ufficio federale dell’energia (UFE)
-Ufficio federale della comunicazione (UFCOM) (per aspetti
-di compatibilità elettromagnetica relativi alle apparecchiature
-radio e alle apparecchiature terminali di telecomunicazione)
+Ufficio federale della comunicazione (UFCOM) (per aspetti di
+compatibilità elettromagnetica relativi alle apparecchiature radio
+e alle apparecchiature terminali di telecomunicazione)
+
+67
 
 0.632.31
 
-AELS. Conv. istitutiva
+Tariffe doganali
 
 10. Macchine e materiali per cantieri
 Stati AELS parti allo SEE
 Islanda:
-Liechtenstein:
-Norvegia:
 
 Ministry of Industry
-Governo del Liechtenstein
-Ministry of Local Government and Regional Development
 
+Liechtenstein: Governo del Liechtenstein
 Svizzera:
 
 Ufficio federale dell’ambiente (UFAM)
@@ -3441,11 +3408,12 @@ Ufficio federale dell’ambiente (UFAM)
 Disposizioni di cui all’articolo 1 paragrafo 1
 Stati AELS parti allo SEE
 Islanda:
-Liechtenstein:
-Norvegia:
 
 Ministry of Commerce
-Governo del Liechtenstein
+
+Liechtenstein: Governo del Liechtenstein
+Norvegia:
+
 Ministry of Trade and Industry
 
 Svizzera:
@@ -3455,11 +3423,12 @@ Ufficio federale di metrologia (METAS)
 Disposizioni di cui all’articolo 1 paragrafo 2
 Stati AELS parti allo SEE
 Islanda:
-Liechtenstein:
-Norvegia:
 
 Ministry of Business Affairs
-Governo del Liechtenstein
+
+Liechtenstein: Governo del Liechtenstein
+Norvegia:
+
 Ministry of Trade and Industry
 
 Svizzera:
@@ -3469,34 +3438,36 @@ Ufficio federale di metrologia (METAS)
 12. Veicoli a motore
 Stati AELS parti allo SEE
 Islanda:
-Liechtenstein:
-Norvegia:
 
 Ministry of Communications
-Governo del Liechtenstein
+
+Liechtenstein: Governo del Liechtenstein
+Norvegia:
+
 Ministry of Transport and Communications
 
 Svizzera:
 
 Ufficio federale delle strade (USTRA)
 
-69
-
-0.632.31
-
-Tariffe doganali
-
 13. Trattori agricoli e forestali
 Stati AELS parti allo SEE
 Islanda:
-Liechtenstein:
-Norvegia:
 
 Ministry of Communications
-Governo del Liechtenstein
+
+Liechtenstein: Governo del Liechtenstein
+Norvegia:
+
+68
+
 Ministry of Transport and Communications
 
+AELS. Conv. istitutiva
+
 Svizzera:
+
+0.632.31
 
 Ufficio federale delle strade (USTRA)
 
@@ -3505,11 +3476,15 @@ Ai fini del presente capitolo settoriale, per «autorità designatrici» si inte
 autorità di controllo ufficiali GLP degli Stati membri.
 Stati AELS parti allo SEE
 Islanda:
-Liechtenstein:
-Norvegia:
 
 Ministry of Business Affairs
+
+Liechtenstein:
+
 Governo del Liechtenstein
+
+Norvegia:
+
 Norwegian Accreditation
 
 Svizzera:
@@ -3518,7 +3493,8 @@ Per studi ambientali su tutti i prodotti:
 Ufficio federale dell’ambiente (UFAM)
 Per studi sanitari su prodotti farmaceutici:
 Swissmedic, Istituto svizzero per gli agenti terapeutici
-Per studi sanitari su tutti i prodotti, tranne i prodotti farmaceutici: Ufficio federale della sanità pubblica (UFSP)
+Per studi sanitari su tutti i prodotti, tranne i prodotti farmaceutici:
+Ufficio federale della sanità pubblica (UFSP)
 
 15. Ispezioni della buona pratica di fabbricazione e certificazione
 delle partite dei medicinali
@@ -3526,80 +3502,81 @@ Ai fini del presente capitolo, per «organismi di valutazione della conformità�
 intendono i servizi ufficiali di ispezione GMP di ciascuno Stato membro.
 Stati AELS parti allo SEE
 Islanda:
-Liechtenstein:
-Norvegia:
 
 Icelandic Medicines Control Agency
-Ufficio della sanità
+
+Liechtenstein: Ufficio della sanità
+Norvegia:
+
 Norwegian Medicines Agency
 
 Svizzera:
 
-Swissmedic, Istituto svizzero per gli agenti terapeutici
-(per tutti i prodotti per uso umano e veterinario, eccetto i
-prodotti immunologici per uso veterinario)
-Istituto di virologia e d’immunoprofilassi (per i prodotti
-immunobiologici per uso veterinario)
-
-70
-
-0.632.31
-
-AELS. Conv. istitutiva
+Swissmedic, Istituto svizzero per gli agenti terapeutici (per tutti i
+prodotti per uso umano e veterinario, eccetto i prodotti immunologici per uso veterinario)
+Istituto di virologia e d’immunoprofilassi (per i prodotti immunobiologici per uso veterinario)
 
 16. Prodotti per costruzioni
 Stati AELS parti allo SEE
 Islanda:
-Liechtenstein:
-Norvegia:
 
 Ministry of Business Affairs
-Governo del Liechtenstein
+
+Liechtenstein: Governo del Liechtenstein
+Norvegia:
+
 National Office of Building Technology and Administration
 
+69
+
+0.632.31
 Svizzera:
+
+Tariffe doganali
 
 Ufficio federale delle costruzioni e della logistica (UFCL)
 
 17. Ascensori
 Stati AELS parti allo SEE
 Islanda:
-Liechtenstein:
-Norvegia:
 
 Ministry of Welfare
-Amt für Handel und Transport
+
+Liechtenstein: Amt für Handel und Transport
+Norvegia:
+
 National Office of Building Technology and Administration
 
 Svizzera:
 
 Segreteria di Stato dell’economia (SECO)
 
-18. e 19. ....43
+18. e 19. ....42
 20. Esplosivi per uso civile (munizioni escluse)
 Stati AELS parti allo SEE
 Islanda:
-Liechtenstein:
-Norvegia:
 
 Ministry of the Interior (Innanríkisráðuneyti)
-Amt für Volkswirtschaft (Office of Economic Affairs)
+
+Liechtenstein: Amt für Volkswirtschaft (Office of Economic Affairs)
+
+42
+
+70
+
+Norvegia:
+
 Norwegian directorate for Civil Protection
 
 Svizzera:
 
 Ufficio federale di polizia
 
-43
-
 Non ancora pubblicati nella RU.
 
-71
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
-
 Allegato J
 
 Protezione della proprietà intellettuale
@@ -3620,22 +3597,22 @@ Convenzioni internazionali
 incombono loro in virtù degli accordi internazionali dei quali sono parte, e segnatamente le convenzioni multilaterali seguenti:
 –
 
-l’Accordo dell’OMC del 15 aprile 199444 sugli aspetti dei diritti di proprietà
+l’Accordo dell’OMC del 15 aprile 199443 sugli aspetti dei diritti di proprietà
 intellettuale attinenti al commercio (Accordo TRIPS);
 
 –
 
 la Convenzione di Parigi del 20 marzo 1883 per la protezione della proprietà
-industriale (Atto di Stoccolma, 196745);
+industriale (Atto di Stoccolma, 196744);
 
 –
 
 la Convenzione di Berna del 9 settembre 1886 per la protezione delle opere
-letterarie e artistiche (Atto di Parigi, 197146); e
+letterarie e artistiche (Atto di Parigi, 197145); e
 
 –
 
-la Convenzione internazionale del 26 ottobre 196147 sui diritti degli artisti
+la Convenzione internazionale del 26 ottobre 196146 sui diritti degli artisti
 interpreti o esecutori e dei produttori di registrazioni sonore (Convenzione di
 Roma).
 
@@ -3643,7 +3620,7 @@ Roma).
 s’impegnano ad aderirvi prima del 1°° gennaio 2005:
 –
 
-l’Atto di Ginevra (1999) relativo all’Accordo dell’Aja concernente la registrazione internazionale dei disegni e modelli industriali48;
+l’Atto di Ginevra (1999) relativo all’Accordo dell’Aja concernente la registrazione internazionale dei disegni e modelli industriali47;
 
 –
 
@@ -3657,13 +3634,11 @@ il Trattato dell’OMPI sulle interpretazioni ed esecuzioni e sui fonogrammi
 3. Gli Stati membri, su richiesta di uno di essi, convengono di avviare rapidamente
 le consultazioni di esperti in merito alle attività relative alle convenzioni internazionali summenzionate o alle convenzioni future che concernono l’armonizzazione,
 l’amministrazione e il rispetto dei diritti di proprietà intellettuale, nonché alle attività
+43
 44
 45
 46
 47
-48
-
-72
 
 RS 0.632.20, All. 1C
 RS 0.232.04
@@ -3671,9 +3646,11 @@ RS 0.231.15
 RS 0.231.171
 RS 0.232.121.4
 
-AELS. Conv. istitutiva
+71
 
 0.632.31
+
+Tariffe doganali
 
 delle organizzazioni internazionali, quali l’OMC e l’Organizzazione mondiale della
 proprietà intellettuale (OMPI), e alle relazioni degli Stati membri con Stati terzi
@@ -3686,7 +3663,7 @@ Gli Stati membri assicurano nelle loro leggi nazionali almeno ciò che segue:
 a)
 
 la protezione adeguata e effettiva dei brevetti d’invenzione in tutti i settori
-tecnologici. Per il Liechtenstein e la Svizzera significa protezione a un livello corrispondente a quello previsto nella Convenzione del 5 ottobre 197349
+tecnologici. Per il Liechtenstein e la Svizzera significa protezione a un livello corrispondente a quello previsto nella Convenzione del 5 ottobre 197348
 sul brevetto europeo, come applicata nel diritto nazionale. Per l’Islanda e la
 Norvegia, significa protezione a un livello corrispondente a quello previsto
 nell’Accordo del 2 maggio 1992 sullo Spazio economico europeo, come applicato nel diritto nazionale;
@@ -3720,16 +3697,17 @@ Gli Stati membri assicurano nelle loro leggi nazionali i mezzi adeguati e effett
 la protezione delle indicazioni geografiche, ivi comprese le denominazioni d’origine,
 in relazione a tutti i prodotti e servizi.
 
-49
+48
+
+72
 
 RS 0.232.142.2
 
-73
+AELS. Conv. istitutiva
 
-0.632.31
 Art. 6
 
-Tariffe doganali
+0.632.31
 
 Acquisizione e mantenimento dei diritti di proprietà intellettuale
 
@@ -3745,11 +3723,12 @@ Gli Stati membri fanno in modo che le loro leggi nazionali contengano disposizio
 di tutela dei diritti di proprietà intellettuale di un livello identico a quello previsto
 dall’Accordo TRIPS, segnatamente agli articoli 41–61.
 
-74
-
-AELS. Conv. istitutiva
+73
 
 0.632.31
+
+Tariffe doganali
+
 Allegato K
 
 Libera circolazione delle persone
@@ -3805,11 +3784,11 @@ Prestazione di servizi
 1. Fatti salvi altri accordi specifici tra gli Stati membri relativi alla prestazione di
 servizi (compreso l’Accordo su alcuni aspetti relativi agli appalti pubblici, purché
 copra la prestazione di servizi), un prestatore di servizi, comprese le società conformemente alle disposizioni dell’appendice 1, gode del diritto di fornire, sul territorio
-75
+74
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 di uno Stato membro, un servizio per una prestazione di durata non superiore a
 90 giorni di lavoro effettivo per anno civile.
@@ -3843,9 +3822,6 @@ Altri diritti
 
 Conformemente all’appendice 1, gli Stati membri disciplinano in particolare i diritti
 elencati qui di seguito legati alla libera circolazione delle persone:
-
-76
-
 a)
 
 il diritto alla parità di trattamento con i cittadini nazionali per quanto riguarda l’accesso a un’attività economica e il suo esercizio, nonché le condizioni
@@ -3877,11 +3853,11 @@ il diritto di acquistare immobili nella misura in cui ciò sia collegato all’e
 g)
 
 durante il periodo transitorio, il diritto, al termine di un’attività economica o
-di un soggiorno sul territorio di uno Stato membro, di ritornarvi per esercita-
-
-AELS. Conv. istitutiva
+di un soggiorno sul territorio di uno Stato membro, di ritornarvi per esercita75
 
 0.632.31
+
+Tariffe doganali
 
 re un’attività economica, nonché il diritto alla trasformazione di un titolo
 temporaneo di soggiorno in titolo permanente.
@@ -3928,25 +3904,25 @@ Art. 10
 
 Disposizioni transitorie ed evoluzione dell’allegato
 
-1. Durante i cinque50 anni successivi all’entrata in vigore dell’Accordo tra la Comunità europea e i suoi Stati membri, da una parte, e la Confederazione Svizzera,
-dall’altra, sulla libera circolazione delle persone51 (qui di seguito Accordo SvizzeraCE sulla libera circolazione delle persone) la Svizzera può mantenere contingenti
+1. Durante i cinque49 anni successivi all’entrata in vigore dell’Accordo tra la Comunità europea e i suoi Stati membri, da una parte, e la Confederazione Svizzera,
+dall’altra, sulla libera circolazione delle persone50 (qui di seguito Accordo SvizzeraCE sulla libera circolazione delle persone) la Svizzera può mantenere contingenti
 per quanto riguarda l’accesso a un’attività economica per le seguenti due categorie
 di soggiorno: di durata superiore a quattro mesi e inferiore a un anno e di durata
 uguale o superiore a un anno. I soggiorni di durata inferiore a quattro mesi non sono
 soggetti a limitazioni quantitative.
 
+49
 50
-51
+
+76
 
 Il periodo transitorio dovrebbe spirare contemporaneamente al periodo corrispondente
 nell’Acc. tra la Svizzera e la CE.
 RS 0.142.112.681
 
-77
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 A decorrere dall’inizio del sesto anno, cessa l’applicazione di tutti i contingenti nei
 confronti dei cittadini degli altri Stati membri.
@@ -3981,13 +3957,12 @@ paragrafo 2. Ciascuno Stato membro può chiedere che la situazione venga esamina
 8. Le disposizioni transitorie in materia di sicurezza sociale e di trasferimento dei
 contributi ai fondi per la disoccupazione sono disciplinate dai protocolli l, 2 e 3
 all’appendice 2.
-78
-
-AELS. Conv. istitutiva
-
-Art. 11
+77
 
 0.632.31
+Art. 11
+
+Tariffe doganali
 
 Trattazione dei ricorsi
 
@@ -4038,11 +4013,11 @@ Riferimento al diritto comunitario
 1. Per conseguire gli obiettivi definiti dal presente allegato, gli Stati membri prendono tutte le misure necessarie affinché nelle loro relazioni siano applicati diritti e
 obblighi equivalenti a quelli contenuti negli atti giuridici della Comunità europea ai
 
-79
+78
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 quali viene fatto riferimento, come incorporati nell’Accordo SEE e nell’Accordo
 Svizzera-CE sulla libera circolazione delle persone.
@@ -4091,11 +4066,11 @@ sociale e dalla doppia imposizione
 1. Fatte salve le disposizioni degli articoli 18 e 19, il presente allegato non incide
 sugli accordi tra gli Stati membri quali ad esempio quelli riguardanti i privati, gli
 
-80
-
-AELS. Conv. istitutiva
+79
 
 0.632.31
+
+Tariffe doganali
 
 operatori economici, la cooperazione transfrontaliera o il piccolo traffico frontaliero,
 nella misura in cui gli stessi siano compatibili con il presente allegato.
@@ -4107,12 +4082,11 @@ Diritti acquisiti
 In caso di denuncia o di mancato rinnovo, i diritti acquisiti dai privati restano immutati. Gli Stati membri decideranno di comune accordo sul seguito da dare ai diritti in
 fase di acquisizione.
 
-81
+80
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
-
 Allegato K – Appendice 1
 
 Libera circolazione delle persone
@@ -4153,11 +4127,11 @@ Tale diritto è comprovato dal rilascio di una carta di soggiorno o di una carta
 I cittadini degli Stati membri hanno altresì il diritto di recarsi in un altro Stato membro o di rimanervi al termine di un impiego di durata inferiore a un anno, per cercare
 un impiego e soggiornarvi per un periodo ragionevole, che può essere di sei mesi,
 che consenta loro di informarsi in merito alle offerte di lavoro corrispondenti alle
-82
-
-AELS. Conv. istitutiva
+81
 
 0.632.31
+
+Tariffe doganali
 
 loro qualifiche professionali e di prendere, all’occorrenza, le misure necessarie per
 essere assunti. Coloro che cercano un impiego hanno il diritto di ricevere, sul territorio dello Stato membro interessato, la stessa assistenza prestata dagli uffici di collocamento di tale Stato ai propri cittadini nazionali. Essi possono essere esclusi
@@ -4201,6 +4175,9 @@ vive nel Paese di provenienza sotto il tetto del cittadino di uno Stato membro.
 3. Per il rilascio della carta di soggiorno ai membri della famiglia di un cittadino di
 uno Stato membro, gli Stati membri possono esigere soltanto i documenti indicati
 qui di seguito:
+
+82
+
 a)
 
 il documento in forza del quale sono entrati nel loro territorio;
@@ -4216,11 +4193,9 @@ per le persone a carico, un documento rilasciato dall’autorità competente
 dello Stato d’origine o di provenienza, da cui risulti che sono a carico della
 persona di cui al paragrafo 1 o che convivono con essa in detto Stato.
 
-83
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 4. La carta di soggiorno rilasciata a un membro della famiglia ha la medesima
 validità di quella rilasciata alla persona da cui dipende.
@@ -4241,7 +4216,7 @@ economica.
 2. Conformemente all’articolo 16 dell’allegato, si fa riferimento al regolamento
 (CEE) n. 1251/70 (GU L 142 del 1970, pag. 24) e alla direttiva 75/34/CEE (GU L 14
 del 1975, pag. 10), come incorporati nell’Accordo SEE e nell’Accordo Svizzera-CE
-sulla libera circolazione delle persone e in vigore il 21 giugno 199952.
+sulla libera circolazione delle persone e in vigore il 21 giugno 199951.
 Art. 5
 
 Ordine pubblico
@@ -4264,15 +4239,15 @@ Disciplina del soggiorno
 lavoratore dipendente) che occupa un impiego di durata uguale o superiore a un
 anno al servizio di un datore di lavoro dello Stato ospitante riceve una carta di soggiorno della durata di almeno cinque anni a decorrere dalla data del rilascio, automaticamente rinnovabile per almeno cinque anni. In occasione del primo rinnovo, la
 validità della carta di soggiorno può essere limitata, per un periodo non inferiore a
-52
-
-84
+51
 
 RS 0.142.112.681
 
-AELS. Conv. istitutiva
+83
 
 0.632.31
+
+Tariffe doganali
 
 un anno, qualora il possessore si trovi in una situazione di disoccupazione involontaria da oltre 12 mesi consecutivi.
 2. Il lavoratore dipendente che occupa un impiego di durata superiore a tre mesi e
@@ -4323,11 +4298,11 @@ Mobilità professionale e geografica
 1. I lavoratori dipendenti hanno diritto alla mobilità professionale e geografica su
 tutto il territorio dello Stato ospitante.
 
-85
+84
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 2. La mobilità professionale comprende il cambiamento di datore di lavoro, di
 impiego, di professione e il passaggio da un’attività dipendente a un’attività autonoma. La mobilità geografica comprende il cambiamento di luogo di lavoro e di
@@ -4364,11 +4339,11 @@ cui necessita.
 Nella regione in cui è occupato detto lavoratore può iscriversi, allo stesso titolo dei
 cittadini nazionali, negli elenchi dei richiedenti alloggio delle località ove tali elenchi esistono e gode dei vantaggi e delle precedenze che ne derivano.
 
-86
-
-AELS. Conv. istitutiva
+85
 
 0.632.31
+
+Tariffe doganali
 
 La sua famiglia, rimasta nello Stato di provenienza, è considerata a tal fine come se
 fosse residente nella predetta regione, nei limiti in cui un’analoga presunzione valga
@@ -4420,11 +4395,11 @@ di un altro Stato membro e ritorna al luogo del proprio domicilio di norma ogni
 giorno o almeno una volta alla settimana.
 2. I frontalieri autonomi non hanno bisogno di una carta di soggiorno.
 
-87
+86
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 Tuttavia, l’autorità competente dello Stato interessato può concedere al lavoratore
 autonomo frontaliero una carta speciale della durata di almeno cinque anni, purché
@@ -4461,9 +4436,6 @@ Prestazione di servizi
 
 Nell’ambito di una prestazione di servizi, ai sensi dell’articolo 5 dell’allegato, è
 vietata:
-
-88
-
 a)
 
 qualsiasi limitazione a una prestazione di servizi transfrontaliera sul territorio di uno Stato membro, che non superi 90 giorni di lavoro effettivo per anno civile;
@@ -4477,10 +4449,11 @@ ii) i lavoratori dipendenti, a prescindere dalla nazionalità, di un prestatore
 di servizi integrati nel mercato regolare del lavoro di uno Stato membro
 che sono distaccati per la prestazione di un servizio sul territorio di un
 altro Stato membro, fatte salve le disposizioni dell’articolo 1.
-
-AELS. Conv. istitutiva
+87
 
 0.632.31
+
+Tariffe doganali
 
 Art. 17
 Le disposizioni di cui all’articolo 16 della presente appendice si applicano a società
@@ -4521,11 +4494,11 @@ Art. 21
 1. Le disposizioni degli articoli 16 e 18 della presente appendice non si applicano
 alle attività legate anche occasionalmente all’esercizio della pubblica autorità nello
 Stato membro interessato.
-89
+88
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 2. Le disposizioni degli articoli 16 e 18 della presente appendice nonché le misure
 adottate ai sensi di tali disposizioni, non pregiudicano l’applicabilità delle disposizioni legislative, regolamentari e amministrative che prevedono l’applicazione di
@@ -4571,18 +4544,17 @@ di almeno cinque anni, purché dimostri alle autorità nazionali competenti di d
 per sé e per i membri della propria famiglia:
 a)
 
-90
-
 di mezzi finanziari sufficienti per non dover ricorrere all’assistenza sociale
 durante il soggiorno;
 
-AELS. Conv. istitutiva
-
-b)
+89
 
 0.632.31
+b)
 
-di un’assicurazione malattia che copra tutti i rischi53.
+Tariffe doganali
+
+di un’assicurazione malattia che copra tutti i rischi52.
 
 Qualora lo ritengano necessario, gli Stati membri possono esigere che la validità
 della carta di soggiorno sia riconfermata al termine dei primi due anni di soggiorno.
@@ -4618,16 +4590,16 @@ motivate dall’assolvimento di obblighi militari non infirmano la validità del
 8. Il diritto di soggiorno sussiste finché i beneficiari del medesimo soddisfano le
 condizioni di cui al paragrafo 1.
 
-53
+52
+
+90
 
 In Svizzera, la copertura dell’assicurazione malattia per le persone che non hanno il
 domicilio nel Paese deve comprendere anche prestazioni in caso d’infortunio e maternità.
 
-91
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 VI. Acquisto di immobili
 Art. 24
@@ -4671,11 +4643,11 @@ esercitare un’attività economica. Una nuova carta di soggiorno viene rilascia
 purché il lavoratore dipendente dimostri di poter esercitare un’attività economica e
 che i limiti quantitativi previsti all’articolo 10 dell’allegato non siano raggiunti.
 
-92
-
-AELS. Conv. istitutiva
+91
 
 0.632.31
+
+Tariffe doganali
 
 Conformemente all’articolo 23 della presente appendice, non vi è alcun obbligo di
 lasciare il Paese tra un contratto di lavoro e l’altro.
@@ -4684,7 +4656,7 @@ membro può esigere, per rilasciare una carta di soggiorno iniziale, un contratt
 scritto o una proposta di contratto.
 3. a)
 
-Coloro che abbiano occupato precedentemente un posto di lavoro temporaneo sul territorio dello Stato ospitante per almeno 30 mesi hanno automaticamente il diritto di accettare un impiego di durata illimitata54, senza che
+Coloro che abbiano occupato precedentemente un posto di lavoro temporaneo sul territorio dello Stato ospitante per almeno 30 mesi hanno automaticamente il diritto di accettare un impiego di durata illimitata53, senza che
 possa essere contestato loro l’eventuale esaurimento del numero garantito
 delle carte di soggiorno.
 
@@ -4721,16 +4693,16 @@ di un controllo delle condizioni di retribuzione e di lavoro qualora si tratti d
 dipendente, nei due anni successivi all’entrata in vigore dell’allegato, e purché
 dimostri alle autorità nazionali competenti di poter esercitare un’attività economica.
 
-54
+53
+
+92
 
 Essi non sono soggetti né alla precedenza data ai lavoratori cittadini nazionali, né al
 controllo del rispetto delle condizioni di lavoro e di retribuzione nel settore e nel posto.
 
-93
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 3. I giovani che hanno lasciato il territorio di uno Stato membro dopo avervi soggiornato per almeno cinque anni prima di compiere 21 anni potranno ritornarvi entro
 quattro anni ed esercitare un’attività economica.
@@ -4776,13 +4748,12 @@ un’attività indipendente. Tale periodo di sei mesi può essere prorogato, all
 richiesta.
 3. La carta speciale è valida per tutta la zona frontaliera dello Stato che l’ha rilasciata.
 
-94
-
-AELS. Conv. istitutiva
-
-Art. 32
+93
 
 0.632.31
+Art. 32
+
+Tariffe doganali
 
 Diritto al ritorno dei lavoratori autonomi
 
@@ -4803,13 +4774,13 @@ Mobilità geografica e professionale dei lavoratori autonomi
 Le carte speciali rilasciate ai lavoratori frontalieri autonomi danno diritto alla mobilità professionale e geografica all’interno delle zone frontaliere della Svizzera o
 degli Stati limitrofi. Le carte di soggiorno (per i frontalieri: le carte speciali) preliminari della durata di sei mesi danno diritto soltanto alla mobilità geografica.
 
-95
+94
 
 0.632.31
 
-Tariffe doganali
+AELS. Conv. istitutiva
 
-Allegato K – Appendice 255
+Allegato K – Appendice 254
 
 Coordinamento dei sistemi di sicurezza sociale
 (art. 21 della Convenzione)
@@ -4821,8 +4792,7 @@ equivalenti.
 della presente appendice si intendono gli Stati membri della presente Convenzione.
 Art. 2
 1. Ai fini dell’applicazione della presente appendice, gli Stati membri prendono in
-considerazione gli atti comunitari cui è fatto riferimento nella sezione B della
-presente appendice, o come da essa modificati.
+considerazione gli atti comunitari cui è fatto riferimento nella sezione B della presente appendice, o come da essa modificati.
 2. Ai fini dell’applicazione della presente appendice, gli Stati membri prendono atto
 degli atti comunitari cui è fatto riferimento nella sezione C della presente appendice,
 o come da essa modificati.
@@ -4839,22 +4809,21 @@ sociale (GU L 166 del 30.4.2004, pag. 1), rettificato dalla GU L 200 del 7.6.200
 pag. 1 e dalla GU L 204 del 4.8.2007, pag. 30, quale modificato da:
 –
 
-55
-
-96
+54
 
 32009 R 0988: Regolamento (CE) n. 988/2009 del Parlamento europeo e del
 Consiglio, del 16 settembre 2009, che modifica il regolamento (CE)
-
+n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale e determina il contenuto dei relativi allegati (GU L 284 del 30.10.2009, pag. 43);
 Aggiornata dalla mod. adottata il 13 lug. 2004 (RU 2005 1525) e dalle Dec. del Consiglio
 n. 4/2007 del 27 nov. 2007 (RU 2009 605) e n. 5/2015 del 12 nov. 2015, in vigore per la
 Svizzera dal 1° gen. 2016 (RU 2015 5877).
 
-AELS. Conv. istitutiva
+95
 
 0.632.31
 
-n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale e determina il contenuto dei relativi allegati (GU L 284 del 30.10.2009, pag. 43);
+Tariffe doganali
+
 –
 
 32010 R 1244: Regolamento (UE) n. 1244/2010 della Commissione, del 9
@@ -4885,7 +4854,9 @@ dieci anni inizia a decorrere a partire dalla data di entrata in vigore del rego
 22 maggio 2012, nelle relazioni tra gli Stati AELS. Le date menzionate
 all’articolo 87bis paragrafo 1 sono adeguate di conseguenza.
 
-2. All’allegato I, sezione I, è aggiunto quanto segue:
+2.
+
+All’allegato I, sezione I, è aggiunto quanto segue:
 «Islanda
 Anticipi sugli assegni alimentari ai sensi della legge sulla sicurezza sociale
 n. 100/2007.
@@ -4898,30 +4869,33 @@ Svizzera
 Legislazione cantonale riguardante gli anticipi sugli assegni alimentari basata sull’articolo 131 capoverso 2 e sull’articolo 293 capoverso 2 del Codice
 civile svizzero.»
 
-97
+3.
+
+All’allegato I, sezione II, è aggiunto quanto segue:
+«Islanda
+
+96
+
+AELS. Conv. istitutiva
 
 0.632.31
 
-Tariffe doganali
-
-3. All’allegato I, sezione II, è aggiunto quanto segue:
-«Islanda
 Assegni forfettari destinati a compensare il costo dell’adozione internazionale ai sensi della legge sugli assegni di adozione n. 152/2006.
 Norvegia
 Assegni forfettari di nascita conformemente alla legge nazionale sulla previdenza.
 Assegni forfettari di adozione conformemente alla legge nazionale sulla previdenza.
 Svizzera
-Gli assegni di nascita e di adozione in applicazione della legislazione cantonale pertinente sulla base dell'articolo 3 capoverso 2 della legge federale
-sugli assegni familiari.»
-4. All’allegato II è aggiunto quanto segue:
+Gli assegni di nascita e di adozione in applicazione della legislazione cantonale pertinente sulla base dell'articolo 3 capoverso 2 della legge federale sugli assegni familiari.»
+4.
+
+All’allegato II è aggiunto quanto segue:
 «Islanda–Norvegia
 Articolo 7 della convenzione nordica sulla sicurezza sociale del 12 giugno
-2012 (riguardante la copertura delle spese supplementari necessarie per il viaggio di ritorno nel paese di residenza in caso di malattia sopravvenuta
-durante un soggiorno in un altro paese nordico).
+2012 (riguardante la copertura delle spese supplementari necessarie per il
+viaggio di ritorno nel paese di residenza in caso di malattia sopravvenuta durante un soggiorno in un altro paese nordico).
 Liechtenstein–Svizzera
 (a) L’articolo 14 paragrafo 1 della convenzione di sicurezza sociale dell’8
-marzo 1989 modificata dalle convenzioni complementari n. 1 del 9
-febbraio 1996 e n. 2 del 29 novembre 2000, con la seguente riserva: i
+marzo 1989 modificata dalle convenzioni complementari n. 1 del 9 febbraio 1996 e n. 2 del 29 novembre 2000, con la seguente riserva: i
 provvedimenti di integrazione accordati conformemente alla legislazione dello Stato dell’ultima occupazione sono concessi solo per tre anni.
 In seguito, l’assicurazione dello Stato di residenza applica i provvedimenti come se il diritto a tali provvedimenti fosse sorto conformemente
 alla propria normativa.
@@ -4934,20 +4908,27 @@ contro la disoccupazione.
 Norvegia–Svizzera
 Articolo 6 della convenzione di sicurezza sociale del 21 febbraio 1979.»
 
-98
-
-AELS. Conv. istitutiva
+97
 
 0.632.31
+5.
 
-5. All’allegato III è aggiunto quanto segue:
+Tariffe doganali
+
+All’allegato III è aggiunto quanto segue:
 «Islanda
 Norvegia»
-6. All’allegato IV è aggiunto quanto segue:
+
+6.
+
+All’allegato IV è aggiunto quanto segue:
 «Islanda
 Liechtenstein
 Svizzera»
-7. All’allegato VIII, parte 1, è aggiunto quanto segue:
+
+7.
+
+All’allegato VIII, parte 1, è aggiunto quanto segue:
 «Islanda
 Tutte le domande presentate nell’ambito del regime di base per le pensioni
 di vecchiaia e del regime a prestazione definita dei funzionari statali.
@@ -4962,7 +4943,10 @@ Svizzera
 Tutte le domande di rendite di vecchiaia, per i superstiti e d’invalidità del
 regime di base (legge federale sull’assicurazione per la vecchiaia e per i superstiti e legge federale sull’assicurazione per l’invalidità) e di rendite di
 vecchiaia del regime di previdenza professionale (legge federale sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità).»
-8. All’allegato VIII, parte 2, è aggiunto quanto segue:
+
+8.
+
+All’allegato VIII, parte 2, è aggiunto quanto segue:
 «Islanda
 Regime di pensioni di vecchiaia dei dipendenti.
 Liechtenstein
@@ -4971,29 +4955,31 @@ Norvegia
 Pensioni di vecchiaia secondo la legge nazionale sulla previdenza (cap. 20) e
 dei regimi pensionistici a contribuzione definita secondo la legge sulla previdenza professionale obbligatoria.
 
-99
+98
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 Svizzera
 Rendite di vecchiaia, per i superstiti e d’invalidità del regime di previdenza
 professionale (legge federale sulla previdenza professionale per la vecchiaia,
 i superstiti e l’invalidità).»
-9. All’allegato IX, sezione I, è aggiunto quanto segue:
+9.
+
+All’allegato IX, sezione I, è aggiunto quanto segue:
 «Islanda
 Pensione per i minori ai sensi della legge sulla sicurezza sociale n. 100/2007
 e pensione per i minori ai sensi della legge sull’assicurazione pensionistica
 obbligatoria e sulle attività dei fondi pensioni n. 129/1997.»
+
 10. All’allegato IX, sezione II, è aggiunto quanto segue:
 «Islanda
 Pensione di invalidità sotto forma di pensione di base, complemento di pensione e complemento di pensione legato all’età ai sensi della legge sulla sicurezza sociale n. 100/2007.
 Pensione di invalidità ai sensi della legge sull’assicurazione pensionistica
 obbligatoria e sulle attività dei fondi pensioni n. 129/1997.
 Norvegia
-Pensioni norvegesi di invalidità, anche quando convertite in pensioni di
-vecchiaia al raggiungimento dell’età pensionabile e tutte le pensioni (di reversibilità e di vecchiaia) proporzionali al reddito di una persona deceduta.
+Pensioni norvegesi di invalidità, anche quando convertite in pensioni di vecchiaia al raggiungimento dell’età pensionabile e tutte le pensioni (di reversibilità e di vecchiaia) proporzionali al reddito di una persona deceduta.
 Svizzera
 Rendite per i superstiti e d’invalidità del regime di previdenza professionale
 (legge federale sulla previdenza professionale per la vecchiaia, i superstiti e
@@ -5011,11 +4997,11 @@ all’assicurazione vecchiaia, superstiti e invalidità del Liechtenstein del
 Norvegia
 (a) pensione complementare minima garantita ai disabili dalla nascita o dai
 primi anni di vita ai sensi della legge nazionale sulla previdenza;
-100
-
-AELS. Conv. istitutiva
+99
 
 0.632.31
+
+Tariffe doganali
 
 (b) sussidi speciali in conformità con la legge n. 21, del 29 aprile 2005,
 relativa all’indennità supplementare per le persone che risiedono per
@@ -5043,18 +5029,17 @@ AELS hanno diritto a una pensione sociale islandese solo qualora risiedano in Is
 esercitato un’attività subordinata in Islanda, né agli studenti o ai loro
 familiari.
 2. Qualora l’attività autonoma o subordinata in Islanda sia giunta a termine e l’evento pensionabile si verifichi durante l’espletamento di
-un’attività subordinata o autonoma in un altro Stato cui si applica il
-presente regolamento e nel caso in cui la pensione di invalidità, sia del
-regime della sicurezza sociale sia dei regimi pensionistici complementari (fondi pensione) in Islanda, non comprenda più il periodo intercorrente tra l’evento pensionabile e l’età pensionabile (periodi futuri), si
-tiene conto dei periodi assicurativi sotto la legislazione di un altro Stato
-cui si applica il presente regolamento ai fini dei periodi futuri come se
-si trattasse di periodi assicurativi in Islanda.
+un’attività subordinata o autonoma in un altro Stato cui si applica il presente regolamento e nel caso in cui la pensione di invalidità, sia del regime della sicurezza sociale sia dei regimi pensionistici complementari
+(fondi pensione) in Islanda, non comprenda più il periodo intercorrente
+tra l’evento pensionabile e l’età pensionabile (periodi futuri), si tiene
+conto dei periodi assicurativi sotto la legislazione di un altro Stato cui si
+applica il presente regolamento ai fini dei periodi futuri come se si trattasse di periodi assicurativi in Islanda.
 
-101
+100
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 Norvegia
 1. Le disposizioni transitorie della legislazione norvegese che comportano
@@ -5093,9 +5078,9 @@ dopo un periodo assicurativo ininterrotto di almeno cinque anni.
 dell’assicurazione svizzera per la vecchiaia, i superstiti e l’invalidità
 dopo un periodo assicurativo ininterrotto di almeno cinque anni, essa ha
 diritto a continuare l’assicurazione con l’accordo del datore di lavoro
-102
+101
 
-AELS. Conv. istitutiva
+0.632.31
 
 3.
 
@@ -5106,7 +5091,9 @@ AELS. Conv. istitutiva
 
 7.
 
-0.632.31
+102
+
+Tariffe doganali
 
 qualora essa lavori in uno Stato in cui la presente convenzione non si
 applica per conto di un datore di lavoro in Svizzera, e qualora essa ne
@@ -5129,23 +5116,21 @@ costi fatturati.
 I periodi di assicurazione d’indennità giornaliera compiuti presso
 l’assicurazione di un altro Stato cui si applica la presente convenzione
 sono conteggiati per ridurre o togliere un’eventuale riserva
-sull’assicurazione di indennità giornaliera in caso di maternità o di malattia, allorché la persona si assicura presso un assicuratore svizzero
-entro tre mesi dall’uscita dall’assicurazione straniera.
+sull’assicurazione di indennità giornaliera in caso di maternità o di malattia, allorché la persona si assicura presso un assicuratore svizzero entro tre mesi dall’uscita dall’assicurazione straniera.
 Quando una persona che esercita in Svizzera un’attività lucrativa autonoma o dipendente che copre i fabbisogni vitali, ha dovuto cessare la
 sua attività in seguito a infortunio o malattia e non è più sottoposta alla
 legislazione svizzera sull’assicurazione invalidità, si considera assicurata da tale assicurazione per la concessione di provvedimenti
 d’integrazione fino all’erogazione di una rendita di invalidità e nel periodo durante il quale essa beneficia di tali provvedimenti, purché non
 abbia ripreso una nuova attività al di fuori della Svizzera.
-(a) Se, in applicazione degli articoli 12 e 16, una persona rimane
-assoggettata alle disposizioni legali di uno Stato membro mentre esercita un’attività lucrativa sul territorio di un altro Stato membro, lo stesso
-vale per il coniuge o i figli che soggiornano con essa sul territorio di tale Stato e che non esercitano un’attività lucrativa.
+(a) Se, in applicazione degli articoli 12 e 16, una persona rimane assoggettata alle disposizioni legali di uno Stato membro mentre esercita
+un’attività lucrativa sul territorio di un altro Stato membro, lo stesso vale per il coniuge o i figli che soggiornano con essa sul territorio di tale
+Stato e che non esercitano un’attività lucrativa.
 (b) Se, conformemente alla lettera a), le disposizioni legali svizzere sono applicabili ai coniugi e ai figli, questi sono assicurati
 nell’assicurazione per la vecchiaia, i superstiti e l’invalidità.»
-103
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 2.
 32009 R 0987: Regolamento (CE) n. 987/2009 del Parlamento europeo e
@@ -5192,11 +5177,11 @@ Norvegia»
 3. 31971 R 1408: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno
 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati e ai loro familiari che si spostano all’interno della Comunità (GU L 149 del
 5.7.1971, pag. 2), modificato da ultimo dal regolamento (CE) n. 592/2008 del Parlamento europeo e del Consiglio del 17 giugno 2008 (GU L 177 del 4.7.2008, pag.
-104
-
-AELS. Conv. istitutiva
+103
 
 0.632.31
+
+Tariffe doganali
 
 1), quando vi si fa riferimento nel regolamento (CE) n. 883/2004 o nel regolamento
 (CE) n. 987/2009 o quando si tratta di casi verificatisi in passato.
@@ -5231,8 +5216,8 @@ dello Stato di competenza (GU C 106 del 24.4.2010, pag. 5).
 
 6.3
 
-32010 D 0608(01): Decisione A3, del 17 dicembre 2009, relativa alla totalizzazione dei periodi di distacco ininterrotti maturati a norma del regolamento (CEE) n. 1408/71 del Consiglio e del regolamento (CE) n. 883/2004 del
-Parlamento europeo e del Consiglio (GU C 149 dell’8.6.2010, pag. 3).
+32010 D 0608(01): Decisione A3, del 17 dicembre 2009, relativa alla totalizzazione dei periodi di distacco ininterrotti maturati a norma del regolamento (CEE) n. 1408/71 del Consiglio e del regolamento (CE) n. 883/2004
+del Parlamento europeo e del Consiglio (GU C 149 dell’8.6.2010, pag. 3).
 
 7.1
 
@@ -5244,19 +5229,18 @@ Parlamento europeo e del Consiglio (GU C 106 del 24.4.2010, pag. 9).
 
 32010 D 0710(01): Decisione E2, del 3 marzo 2010, relativa
 all’instaurazione di una procedura di gestione delle modifiche applicabile alle coordinate degli organismi quali definiti dall’articolo 1 del regolamento
-(CE) n. 883/2004 del Parlamento europeo e del Consiglio e figuranti
-nell'elenco elettronico che è parte integrante del sistema EESSI (GU C 187
-del 10.7.2010, pag. 5).
+(CE) n. 883/2004 del Parlamento europeo e del Consiglio e figuranti nell'elenco elettronico che è parte integrante del sistema EESSI (GU C 187 del
+10.7.2010, pag. 5).
 
 7.3
 
 32012 D 0114(01): Decisione E3, del 19 ottobre 2011, concernente il periodo transitorio quale definito all’articolo 95 del regolamento (CE) n.
 
-105
+104
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 987/2009 del Parlamento europeo e del Consiglio (GU C 12 del 14.1.2012,
 pag. 6).
@@ -5308,19 +5292,17 @@ sociale (GU C 149 dell’8.6.2010, pag. 5).
 
 32011 D 0212(01): Decisione H6, del 16 dicembre 2010, concernente
 l’applicazione dei principi riguardanti la totalizzazione dei periodi a norma
-dell’articolo 6 del regolamento (CE) n. 883/2004 sul coordinamento dei
-sistemi di sicurezza sociale (GU C 45 del 12.2.2011, pag. 5).
+dell’articolo 6 del regolamento (CE) n. 883/2004 sul coordinamento dei sistemi di sicurezza sociale (GU C 45 del 12.2.2011, pag. 5).
 
 10.1
 
 32010 D 0424(07): Decisione P1, del 12 giugno 2009, relativa
 all’interpretazione dell’articolo 50, paragrafo 4, dell’articolo 58 e
-
-106
-
-AELS. Conv. istitutiva
+105
 
 0.632.31
+
+Tariffe doganali
 
 dell’articolo 87, paragrafo 5 del regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, che riguardano le pensioni di invalidità, di
 vecchiaia e ai superstiti (GU C 106 del 24.4.2010, pag. 21).
@@ -5335,7 +5317,7 @@ europea di assicurazione malattia (GU C 106 del 24.4.2010, pag. 23).
 del 24.4.2010, pag. 26).
 Ai fini della presente convenzione, le disposizioni della decisione si intendono adattate come segue:
 fatto salvo il punto 3.3.2 dell’allegato della decisione, gli Stati AELS possono comunque inserire le stelle europee nelle tessere europee di assicurazione
-malattie da essi rilasciate56.
+malattie da essi rilasciate55.
 
 11.3
 
@@ -5348,8 +5330,9 @@ pag. 40).
 
 11.4
 
-32010 D 0424(14): Decisione S4, del 2 ottobre 2009, riguardante le procedure di rimborso relative all’applicazione degli articoli 35 e 41 del regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio (GU C 106
-del 24.4.2010, pag. 52).
+32010 D 0424(14): Decisione S4, del 2 ottobre 2009, riguardante le procedure di rimborso relative all’applicazione degli articoli 35 e 41 del regolamento
+(CE) n. 883/2004 del Parlamento europeo e del Consiglio (GU C 106 del
+24.4.2010, pag. 52).
 
 11.5
 
@@ -5375,15 +5358,15 @@ del 27.4.2010, pag. 6).
 32010 D 0427(03): Decisione S7, del 22 dicembre 2009, relativa al passaggio dai regolamenti (CEE) n. 1408/71 e (CEE) n. 574/72 ai regolamenti (CE)
 n. 883/2004 e (CE) n. 987/2009 e all’applicazione delle procedure di rimborso (GU C 107 del 27.4.2010, pag. 8).
 
-56
+55
+
+106
 
 GU L 262 del 6.10.2011, pag. 33 e Supplemento SEE n. 54 del 6.10.2011, pag. 46.
 
-107
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 11.8
 
@@ -5423,8 +5406,7 @@ Sezione C: Atti di cui gli Stati membri prendono atto
 
 32010 H 0424(02): Raccomandazione U1 della Commissione amministrativa per il coordinamento dei sistemi di sicurezza sociale, del 12 giugno 2009,
 riguardante la legislazione applicabile a disoccupati che esercitano
-un’attività professionale o commerciale a tempo parziale in uno Stato
-membro diverso dallo Stato di residenza (GU C 106 del 24.4.2010, pag. 49).
+un’attività professionale o commerciale a tempo parziale in uno Stato membro diverso dallo Stato di residenza (GU C 106 del 24.4.2010, pag. 49).
 
 13.2
 
@@ -5440,13 +5422,14 @@ per il coordinamento dei sistemi di sicurezza sociale, del 15 marzo 2012,
 concernente gli aspetti finanziari delle donazioni transfrontaliere di organi da
 viventi (GU C 240 del 10.8.2012, pag. 3).
 
-108
-
-AELS. Conv. istitutiva
+107
 
 0.632.31
 
+Tariffe doganali
+
 Protocollo 1 all’appendice 2
+
 Assegni per grandi invalidi della Svizzera
 Gli assegni per grandi invalidi previsti dalla legge federale del 19 giugno 1959
 sull’assicurazione per l’invalidità (LAI) e dalla legge federale del 20 dicembre 1946
@@ -5463,19 +5446,20 @@ l’invalidità
 Fatto salvo l’articolo 10, paragrafo 2 del regolamento (CEE) n. 1408/71 del Consiglio, la prestazione di uscita prevista dalla legge federale svizzera sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità, del 17
 dicembre 1993, è versata a richiesta a un lavoratore dipendente o autonomo che
 intenda lasciare definitivamente la Svizzera e che non sarà più soggetto alla legislazione svizzera in forza del titolo II del regolamento, a condizione che detta persona
-lasci la Svizzera entro cinque anni dall’entrata in vigore dell’allegato K57.
+lasci la Svizzera entro cinque anni dall’entrata in vigore dell’allegato K56.
 
-57
+56
 
-L’allegato K alla convenzione AELS è entrato in vigore il 1° giugno 2002.
+108
 
-109
+L’all. K alla Conv. AELS è entrato in vigore il 1° giu. 2002.
+
+AELS. Conv. istitutiva
 
 0.632.31
 
-Tariffe doganali
-
 Protocollo 2 all’appendice 2
+
 Le sezioni A e B dell’appendice 2 sono applicabili alle relazioni fra il Liechtenstein
 e la Svizzera, fatte salve le disposizioni del presente protocollo:
 
@@ -5505,8 +5489,8 @@ interessata in base alla sua attività lucrativa.
 1.3
 
 I lavoratori assoggettati alle disposizioni legali svizzere in virtù del numero 1.1 lettera a) e che sono assoggettati alle disposizioni del Liechtenstein in
-virtù del numero 1.2 hanno diritto a un sussidio del datore di lavoro nel
-Liechtenstein corrispondente al contributo al pagamento dei premi all'assicurazione malattie a carico del datore di lavoro nel Liechtenstein per i lavoratori affiliati al sistema obbligatorio di questo Stato.
+virtù del numero 1.2 hanno diritto a un sussidio del datore di lavoro nel Liechtenstein corrispondente al contributo al pagamento dei premi all'assicurazione malattie a carico del datore di lavoro nel Liechtenstein per i lavoratori
+affiliati al sistema obbligatorio di questo Stato.
 
 1.4
 
@@ -5522,13 +5506,13 @@ Un lavoratore subordinato o autonomo in disoccupazione completa che soddisfa,
 conformemente all'articolo 64 paragrafo 1 del regolamento, le condizioni per accedere al diritto alle prestazioni secondo la legislazione di uno Stato e che si reca
 nell'altro Stato per cercare un impiego riceve prestazioni dalla competente istituzione del primo Stato e deve assoggettarli alle relative prescrizioni di controllo.
 
-110
+109
 
 0.632.31
 
-AELS. Conv. istitutiva
+Tariffe doganali
 
-Allegato K – Appendice 358
+Allegato K – Appendice 357
 
 Reciproco riconoscimento delle qualifiche professionali
 (diplomi, certificati e altri titoli)
@@ -5536,7 +5520,7 @@ Reciproco riconoscimento delle qualifiche professionali
 1. Gli Stati membri convengono di applicare fra di loro, nel campo del reciproco
 riconoscimento delle qualifiche professionali, gli atti comunitari ai quali è fatto
 riferimento, come integrati nell’Accordo SEE e nell’Accordo Svizzera – CE sulla
-libera circolazione delle persone59, entrati in vigore il 21 giugno 1999 e modificati
+libera circolazione delle persone58, entrati in vigore il 21 giugno 1999 e modificati
 dalla sezione A della presente appendice, o norme ad essi equivalenti.
 2. Ai fini dell’applicazione della presente appendice, gli Stati membri prendono atto
 degli atti comunitari ai quali è fatto riferimento nella sezione B della presente appendice, come integrati nell’Accordo SEE e nell’Accordo Svizzera – CE sulla libera
@@ -5553,11 +5537,6 @@ e riconoscimento automatico
 del 7 settembre 2005, relativa al riconoscimento delle qualifiche professionali (GU
 L 255 del 30.9.2005, pag. 22), ), rettificata da GU L 271 del 16.10.2007, pag. 18 e
 da GU L 93 del 4.4.2008, pag. 28, modificata da:
-
-58
-
-59
-
 –
 
 32006 L 0100: direttiva 2006/100/CE del Consiglio, del 20 novembre 2006,
@@ -5575,16 +5554,21 @@ motivo dell’adesione della Bulgaria e della Romania (GU L 363 del
 
 32008 R 0755: regolamento (CE) n. 755/2008 della Commissione, del
 31 luglio 2008, recante modifica dell’allegato II della direttiva 2005/36/CE
+
+57
+
+58
+
+110
+
 Aggiornata dalla Dec. del Consiglio n. 1/2013 del 18 apr. 2013, in vigore per la Svizzera
 dal 18 apr. 2013, ad eccezione del titolo II della direttiva 2005/36 CE in vigore per la
 Svizzera dal 2 set. (RU 2014 803).
 RS 0.142.112.681
 
-111
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 del Parlamento europeo e del Consiglio relativa al riconoscimento delle qualifiche professionali (GU L 205 dell’1.8.2008, pag. 10),
 –
@@ -5610,56 +5594,44 @@ cui all’articolo 11, lettera c), punto ii)» è aggiunto il testo seguente:
 (a) nella rubrica «1. Settore paramedico e sociopedagogico»:
 «in Svizzera:
 – Ottico diplomato, diplomierter Augenoptiker, opticien diplômé
-Il ciclo di formazione ha una durata di almeno 17 anni, di cui
-almeno 9 anni di istruzione di base, quattro anni di istruzione e di
+Il ciclo di formazione ha una durata di almeno 17 anni, di cui almeno 9 anni di istruzione di base, quattro anni di istruzione e di
 formazione professionale, in parte acquisita sul posto di lavoro e in
-parte dispensata da un istituto d’insegnamento professionale,
-seguiti da quattro anni di apprendistato o tirocinio, di cui due possono essere dedicati a seguire un corso di insegnamento privato a
-tempo pieno, con un esame finale di formazione professionale
-superiore. Il titolare di tale diploma è autorizzato ad adattare lenti a
+parte dispensata da un istituto d’insegnamento professionale, seguiti da quattro anni di apprendistato o tirocinio, di cui due possono essere dedicati a seguire un corso di insegnamento privato a
+tempo pieno, con un esame finale di formazione professionale superiore. Il titolare di tale diploma è autorizzato ad adattare lenti a
 contatto o a svolgere esami della vista, sia a titolo di lavoro autonomo che di lavoro dipendente.
 – Audioprotesista con attestato professionale federale, HörgeräteAkustiker mit eidg. Fachausweis, audioprothésiste avec brevet
 fédéral
-Il ciclo di formazione ha una durata di almeno 15 anni, di cui
-almeno nove anni di istruzione di base, almeno tre anni di istruzione e di formazione professionale, in parte acquisita sul posto di
-lavoro e in parte dispensata da un istituto d’insegnamento professionale, seguiti da tre anni di apprendistato o tirocinio, comprensivo di un corso di insegnamento privato, e con un esame finale di
-formazione professionale. Il titolare di tale attestato può esercitare
-questa professione sia come lavoratore autonomo sia come dipendente.
-
-112
-
-AELS. Conv. istitutiva
+Il ciclo di formazione ha una durata di almeno 15 anni, di cui almeno nove anni di istruzione di base, almeno tre anni di istruzione
+e di formazione professionale, in parte acquisita sul posto di lavoro
+e in parte dispensata da un istituto d’insegnamento professionale,
+seguiti da tre anni di apprendistato o tirocinio, comprensivo di un
+corso di insegnamento privato, e con un esame finale di formazione professionale. Il titolare di tale attestato può esercitare questa
+professione sia come lavoratore autonomo sia come dipendente.
+– Calzolaio ortopedico diplomato, diplomierter Orthopädie-Schuhmachermeister, bottier-orthopédiste diplômé
+111
 
 0.632.31
 
-–
+Tariffe doganali
 
-Calzolaio ortopedico diplomato, diplomierter Orthopädie-Schuhmachermeister, bottier-orthopédiste diplômé
-Il ciclo di formazione ha una durata di almeno 17 anni, di cui
-almeno nove anni di istruzione di base, quattro anni di istruzione e
+Il ciclo di formazione ha una durata di almeno 17 anni, di cui almeno nove anni di istruzione di base, quattro anni di istruzione e
 di formazione professionale, in parte acquisita sul posto di lavoro e
 in parte dispensata da un istituto d’insegnamento professionale,
 seguiti da quattro anni di apprendistato o tirocinio, comprensivo di
 un corso di insegnamento privato, e con un esame finale di formazione professionale. Il titolare di tale diploma può esercitare questa
 professione sia come lavoratore autonomo sia come dipendente.
-– Odontotecnico, maestro, diplomierter Zahntechnikermeister,
-technicien dentiste, maître
-Il ciclo di formazione ha una durata di almeno 18 anni, di cui
-almeno nove anni di istruzione di base, quattro anni di istruzione e
+– Odontotecnico, maestro, diplomierter Zahntechnikermeister, technicien dentiste, maître
+Il ciclo di formazione ha una durata di almeno 18 anni, di cui almeno nove anni di istruzione di base, quattro anni di istruzione e
 di formazione professionale, in parte acquisita sul posto di lavoro e
 in parte dispensata da un istituto d’insegnamento professionale,
 seguiti da cinque anni di apprendistato o tirocinio, comprensivo di
-un corso di insegnamento privato, e con un esame finale di formazione professionale superiore. Il titolare di tale diploma può esercitare questa professione sia come lavoratore autonomo sia come
-dipendente.
-– Ortopedista diplomato, diplomierter Orthopädist, orthopédiste
-diplômé
-Il ciclo di formazione ha una durata di almeno 18 anni, di cui
-almeno nove anni di istruzione di base, quattro anni di istruzione e
+un corso di insegnamento privato, e con un esame finale di formazione professionale superiore. Il titolare di tale diploma può esercitare questa professione sia come lavoratore autonomo sia come dipendente.
+– Ortopedista diplomato, diplomierter Orthopädist, orthopédiste diplômé
+Il ciclo di formazione ha una durata di almeno 18 anni, di cui almeno nove anni di istruzione di base, quattro anni di istruzione e
 di formazione professionale, in parte acquisita sul posto di lavoro e
 in parte dispensata da un istituto d’insegnamento professionale,
 seguiti da cinque anni di apprendistato o tirocinio, comprensivo di
-un corso di insegnamento privato, e con un esame finale di formazione professionale superiore. Il titolare di tale attestato può esercitare questa professione sia come lavoratore autonomo sia come
-dipendente.»
+un corso di insegnamento privato, e con un esame finale di formazione professionale superiore. Il titolare di tale attestato può esercitare questa professione sia come lavoratore autonomo sia come dipendente.»
 (b) Nella rubrica «2. Settore dei mastri artigiani («Mester»/«Meister»/
 «Maître») che rappresenta formazioni relative alle attività artigianali
 non contemplate dal titolo III, capo II della presente direttiva»:
@@ -5672,14 +5644,14 @@ scuola professionale secondaria superiore e due anni di apprendistato – per l�
 operaio qualificato per almeno quattro anni, ulteriori studi teorici
 di qualificazione per almeno un anno e un programma di un anno
 in teoria e pratica dell’istruzione.»
-113
+(c) Nella rubrica «3. Settore marittimo»:
+(i) nella sottorubrica «(a) Navigazione marittima»:
+112
+
+AELS. Conv. istitutiva
 
 0.632.31
 
-Tariffe doganali
-
-(c) Nella rubrica «3. Settore marittimo»:
-(i) nella sottorubrica «(a) Navigazione marittima»:
 «in Norvegia:
 – capocuoco di bordo (skipskokk),
 qualifica acquisita dopo nove anni di istruzione primaria, seguiti
@@ -5718,16 +5690,15 @@ termine si sostiene l’esame di Stato (diploma nazionale di idoneità
 di impiegato commerciale).
 Dopo tre anni di esperienza pratica in un’impresa, combinata con
 un’ulteriore formazione teorica di quattro anni, che si può seguire
-
-114
-
-AELS. Conv. istitutiva
-
-0.632.31
-
 contemporaneamente, si può sostenere l’esame di Stato che conferisce il summenzionato titolo professionale.
 In genere la durata complessiva della formazione varia dai 16 ai
 19 anni.
+113
+
+0.632.31
+
+Tariffe doganali
+
 Regolamentazione:
 La professione è disciplinata dalla normativa nazionale. Ogni candidato è libero di scegliere le modalità di preparazione all’esame
 (scuole professionali, scuole private, insegnamento a distanza).
@@ -5751,27 +5722,39 @@ professionale sotto la supervisione di personale qualificato, comprensiva di un 
 – Maestro di sport sulla neve con attestato professionale federale,
 Schneesportlehrer mit eidg. Fachausweis, professeur de sports de
 neige avec brevet fédéral
-Il ciclo di formazione ha una durata di almeno 15 anni, di cui
-almeno nove anni di istruzione di base, quattro anni di istruzione e
+Il ciclo di formazione ha una durata di almeno 15 anni, di cui almeno nove anni di istruzione di base, quattro anni di istruzione e
 di formazione professionale, in parte acquisita sul posto di lavoro e
 in parte dispensata da un istituto d’insegnamento professionale o
 quattro anni di esperienza professionale, seguiti da un insegnamento e da un’esperienza di apprendistato di due anni, con un esame
-finale di formazione professionale. Il titolare di tale diploma è
-autorizzato ad esercitare la sua professione a titolo di lavoro autonomo.»
+finale di formazione professionale. Il titolare di tale diploma è autorizzato ad esercitare la sua professione a titolo di lavoro autonomo.»
+(D) Nell’allegato V «Riconoscimento in base al coordinamento delle condizioni
+minime di formazione» è aggiunto il testo seguente:
 
-115
+114
 
 0.632.31
 
-Tariffe doganali
+AELS. Conv. istitutiva
 
-(D) Nell’allegato V «Riconoscimento in base al coordinamento delle condizioni
-minime di formazione» è aggiunto il testo seguente:
 (a) Nella rubrica «V.1 Medici»:
 (i) Nella rubrica «5.1.1 Titoli di formazione medica di base»:
 Paese
 
 Titolo di formazione
+
+Islanda
+
+Embættispróf í læknisfræði, Háskóli Íslands
+candidatus medicinae
+(cand. med.)
+Autorità compeDiplomi, certificati e altri
+tenti
+titoli rilasciati in un altro
+Stato, a cui si applica la
+presente direttiva e che sono
+elencati nel presente allegato
+
+Liechtenstein
 
 Ente che rilascia il
 titolo di formazione
@@ -5783,30 +5766,12 @@ di formazione
 Data di
 riferimento
 
-Islanda
-
-Embættispróf í læknisfræði,
-candidatus medicinae
-(cand. med.)
-
-Háskóli Íslands
-
-Vottorð um viðbótar- 1° gennaio
-nám (kandidatsár)
+Vottorð um viðbótar- 1° gennám (kandidatsár)
+naio
 útgefið af Landlækni 1994
-
-Liechtenstein
-
-Diplomi, certificati e altri
-Autorità competitoli rilasciati in un altro
-tenti
-Stato, a cui si applica la
-presente direttiva e che sono
-elencati nel presente allegato
-
 Certificato di tirocinio 1° mag–
-gio 1995
 rilasciato dalle
+gio 1995
 autorità competenti
 
 Norvegia
@@ -5826,15 +5791,14 @@ naio
 
 Svizzera
 
-Diploma federale di medico
-
-Dipartimento
-federale
+Diploma federale di medico Dipartimento
+Eidgenössisches Arztdiplom federale
 dell’interno
-Eidgenössisches Arztdiplom Eidgenössisches
+Diplôme fédéral de médecin
+Eidgenössisches
 Departement des
 Innern
-Diplôme fédéral de médecin Département
+Département
 fédéral de
 l’intérieur
 
@@ -5858,13 +5822,14 @@ Landlæknir
 1° gennaio
 1994
 
-Liechtenstein
+(ii) Nella rubrica «5.1.2 Titoli di formazione di medico specializzato»:
 
-Autorità competenti
-Diplomi, certificati e altri titoli
-rilasciati in un altro Stato, a cui si
-applica la presente direttiva e che
-sono elencati nel presente allegato
+Liechtens- Diplomi, certificati e altri titoliAutorità competenti
+tein
+rilasciati in un altro Stato, a
+cui si applica la presente
+direttiva e che sono elencati
+nel presente allegato
 
 1° maggio 1995
 
@@ -5872,43 +5837,29 @@ Norvegia
 
 Spesialistgodkjenning
 
-Den norske lægeforening
-
 1° gennaio
 1994
 
 Svizzera
 
-Diploma di medico specialista
-
-Dipartimento federale dell’interno e 1° giuFederazione dei medici svizzeri
+Diploma di medico specialista Dipartimento federale dell’interno e
+1° giuFederazione dei medici svizzeri
 gno 2002
-Eidgenössisches Departement des
-Innern und Verbindung der Schweizer Ärztinnen und Ärzte
-
-(ii) Nella rubrica «5.1.2 Titoli di formazione di medico specializzato»:
-
 Diplom als Facharzt
-
-116
-
-0.632.31
-
-AELS. Conv. istitutiva
-
-Paese
-
-Titolo di formazione
-
-Ente che rilascia il titolo di formazione
-
-Diplôme de médecin spécialiste
-
+Diplôme de médecin spécia- Eidgenössisches Departement des Innern
+und Verbindung der Schweizer Ärztinnen
+liste
+und Ärzte
 Département fédéral de l’intérieur
 et Fédération des médecins suisses
 
-Data di
-riferimento
+Den norske lægeforening
+
+115
+
+0.632.31
+
+Tariffe doganali
 
 (iii) Nella rubrica «5.1.3 Denominazioni delle formazioni mediche
 specializzate»:
@@ -5987,14 +5938,16 @@ Fødselshjelp og kvinnesykdommer
 Svizzera
 
 Neurochirurgia
-Neurochirurgie
-Neurochirurgie
 
 Ginecologia e ostetricia
-Gynäkologie und Geburtshilfe
-Gynécologie et obstétrique
 
-Paese
+Neurochirurgie
+
+Gynäkologie und Geburtshilfe
+
+Neurochirurgie
+
+Gynécologie et obstétrique
 
 Medicina interna
 Durata minima della formazione:
@@ -6008,12 +5961,13 @@ Titolo
 
 Titolo
 
-Islanda
-
 Lyflækningar
 
 Augnlækningar
 
+Paese
+
+Islanda
 Liechtenstein
 
 Lyflækningar
@@ -6029,18 +5983,22 @@ Indremedisin
 Svizzera
 
 Medicina interna
-Innere Medizin
-Médecine interne
 
 Oftalmologia
+
+Innere Medizin
+
 Ophthalmologie
+
+Médecine interne
+
 Ophtalmologie
 
-117
+116
 
 0.632.31
 
-Tariffe doganali
+AELS. Conv. istitutiva
 
 Otorinolaringologia
 Durata minima della formazione:
@@ -6075,14 +6033,16 @@ Barnesykdommer
 Svizzera
 
 Otorinolaringoiatria
-Oto-Rhino-Laryngologie
-Oto-rhino-laryngologie
 
 Pediatria
-Kinder- und Jugendmedizin
-Pédiatrie
 
-Paese
+Oto-Rhino-Laryngologie
+
+Kinder- und Jugendmedizin
+
+Oto-rhino-laryngologie
+
+Pédiatrie
 
 Pneumologia
 Durata minima della formazione:
@@ -6117,14 +6077,16 @@ Urologi
 Svizzera
 
 Pneumologia
-Pneumologie
-Pneumologie
 
 Urologia
-Urologie
+
+Pneumologie
+
 Urologie
 
-Paese
+Pneumologie
+
+Urologie
 
 Ortopedia e traumatologia
 Durata minima della formazione:
@@ -6133,6 +6095,10 @@ Durata minima della formazione:
 Anatomia patologica
 Durata minima della formazione:
 4 anni
+
+Paese
+
+Paese
 
 Paese
 
@@ -6160,18 +6126,19 @@ Patologi
 
 Svizzera
 
-Chirurgia ortopedica e
-Patologia
-traumatologia del sistema motorio Pathologie
-Orthopädische Chirurgie und Trau- Pathologie
-matologie des Bewegungsapparates
+Chirurgia ortopedica e traumatologia Patologia
+del sistema motorio
+Pathologie
+Orthopädische Chirurgie und Traumatologie des Bewegungsapparates Pathologie
 Chirurgie orthopédique et traumatologie de l’appareil locomoteur
 
-118
+117
 
 0.632.31
 
-AELS. Conv. istitutiva
+Paese
+
+Tariffe doganali
 
 Neurologia
 Durata minima della formazione:
@@ -6206,11 +6173,15 @@ Psykiatri
 Svizzera
 
 Neurologia
-Neurologie
-Neurologie
 
 Psichiatria e psicoterapia
+
+Neurologie
+
 Psychiatrie und Psychotherapie
+
+Neurologie
+
 Psychiatrie et psychothérapie
 
 Paese
@@ -6227,8 +6198,6 @@ Titolo
 
 Titolo
 
-Paese
-
 Islanda
 
 Geislagreining
@@ -6244,14 +6213,16 @@ Radiologi
 Svizzera
 
 Radiologia
-Radiologie
-Radiologie
 
 Radio-oncologia/radioterapia
-Radio-Onkologie/Strahlentherapie
-Radio-oncologie/radiothérapie
 
-Paese
+Radiologie
+
+Radio-Onkologie/Strahlentherapie
+
+Radiologie
+
+Radio-oncologie/radiothérapie
 
 Chirurgia plastica
 Durata minima della formazione:
@@ -6260,6 +6231,10 @@ Durata minima della formazione:
 Dermatologia e venereologia
 Durata minima della formazione:
 4 anni
+
+Paese
+
+Medizinische Radiologie/RadioOnkologie
 
 Titolo
 
@@ -6287,22 +6262,24 @@ Svizzera
 
 Chirurgia plastica, ricostruttiva ed
 estetica
-Plastische, Rekonstruktive und
-Ästhetische Chirurgie
-Chirurgie plastique, reconstructive
-et esthétique
 
 Dermatologia e venereologia
-Dermatologie und Venerologie
+
+Plastische, Rekonstruktive und
+Ästhetische Chirurgie
+
 Dermatologie et vénéréologie
 
-Medizinische Radiologie/RadioOnkologie
+Chirurgie plastique, reconstructive et
+esthétique
 
-119
+118
+
+Dermatologie und Venerologie
 
 0.632.31
 
-Tariffe doganali
+AELS. Conv. istitutiva
 
 Microbiologia-batteriologia
 Durata minima della formazione:
@@ -6368,9 +6345,6 @@ toracici
 Herz- und thorakale Gefässchirurgie
 Chirurgie cardiaque et vasculaire
 thoracique
-Chirurgia vascolare
-Durata minima della formazione:
-5 anni
 
 Paese
 
@@ -6398,16 +6372,18 @@ Barnekirurgi
 Svizzera
 
 Chirurgia pediatrica
-Kinderchirurgie
-Chirurgie pédiatrique
 
-120
+Chirurgia vascolare
+Durata minima della formazione:
+5 anni
 
 Karkirurgi
 
-0.632.31
+Kinderchirurgie
+Chirurgie pédiatrique
+Paese
 
-AELS. Conv. istitutiva
+Islanda
 
 Cardiologia
 Durata minima della formazione:
@@ -6421,11 +6397,15 @@ Titolo
 
 Titolo
 
-Islanda
-
 Hjartalækningar
 
 Meltingarlækningar
+
+119
+
+0.632.31
+
+Tariffe doganali
 
 Liechtenstein
 
@@ -6442,14 +6422,16 @@ Fordøyelsessykdommer
 Svizzera
 
 Cardiologia
-Kardiologie
-Cardiologie
 
 Gastroenterologia
-Gastroenterologie
-Gastroentérologie
 
-Paese
+Kardiologie
+
+Gastroenterologie
+
+Cardiologie
+
+Gastroentérologie
 
 Reumatologia
 Durata minima della formazione:
@@ -6463,12 +6445,13 @@ Titolo
 
 Titolo
 
-Islanda
-
 Gigtarlækningar
 
 Blóðmeinafræði
 
+Paese
+
+Islanda
 Liechtenstein
 
 Rheumatologie
@@ -6484,14 +6467,16 @@ Blodsykdommer
 Svizzera
 
 Reumatologia
-Rheumatologie
-Rhumatologie
 
 Ematologia
-Hämatologie
-Hématologie
 
-Paese
+Rheumatologie
+
+Hämatologie
+
+Rhumatologie
+
+Hématologie
 
 Endocrinologia
 Durata minima della formazione:
@@ -6530,20 +6515,14 @@ Svizzera
 
 Endocrinologia-diabetologia
 Endokrinologie-Diabetologie
-Endocrinologie-diabétologie
 
 Medicina fisica e riabilitazione
 Physikalische Medizin und
 Rehabilitation
+
+Endocrinologie-diabétologie
+
 Médecine physique et réadaptation
-
-121
-
-0.632.31
-
-Paese
-
-Tariffe doganali
 
 Medicina tropicale
 Durata minima della formazione:
@@ -6557,17 +6536,24 @@ Titolo
 
 Titolo
 
+Paese
+
 Islanda
 Liechtenstein
+Norvegia
+
+120
 
 Barna- og unglingageðlækningar
 Tropenmedizin
 
-Norvegia
-
 Kinder- und Jugendpsychiatrie und
 -psychotherapie
 Barne- og ungdomspsykiatri
+
+0.632.31
+
+AELS. Conv. istitutiva
 
 Svizzera
 
@@ -6577,14 +6563,14 @@ Tropen- und Reisemedizin
 Médecine tropicale et médecine
 des voyages
 
+Paese
+
 Psichiatria e psicoterapia infantile e
 dell’adolescenza
 Kinder- und Jugendpsychiatrie und
 -psychotherapie
 Psychiatrie et psychothérapie
 d’enfants et d’adolescents
-
-Paese
 
 Geriatria
 Durata minima della formazione:
@@ -6597,8 +6583,6 @@ Durata minima della formazione:
 Titolo
 
 Titolo
-
-Islanda
 
 Öldrunarlækningar
 
@@ -6616,20 +6600,24 @@ Geriatri
 
 Nyresykdommer
 
+Islanda
+
 Svizzera
 
 Nefrologia
 Nephrologie
 Néphrologie
-Medicina comunitaria
-Durata minima della formazione:
-4 anni
 
 Paese
 
 Malattie trasmissibili
 Durata minima della formazione:
 4 anni
+
+Medicina comunitaria
+Durata minima della formazione:
+4 anni
+
 Titolo
 
 Titolo
@@ -6655,18 +6643,18 @@ Samfunnsmedisin
 Svizzera
 
 Malattie infettive
-Infektiologie
-Infectiologie
 
 Prevenzione e salute pubblica
+
+Infektiologie
+
 Prävention und Gesundheitswesen
+
+Infectiologie
+
 Prévention et santé publique
 
-122
-
-0.632.31
-
-AELS. Conv. istitutiva
+Paese
 
 Farmacologia
 Durata minima della formazione:
@@ -6681,16 +6669,13 @@ Titolo
 Titolo
 
 Islanda
-
-Lyfjafræði
-
-Atvinnulækningar
-
 Liechtenstein
 
+Lyfjafræði
 Klinische Pharmakologie und
 Toxikologie
 
+Atvinnulækningar
 Arbeitsmedizin
 
 Norvegia
@@ -6699,19 +6684,28 @@ Klinisk farmakologi
 
 Arbeidsmedisin
 
+121
+
+0.632.31
+
 Svizzera
+
+Tariffe doganali
 
 Farmacologia e tossicologia
 cliniche
-Klinische Pharmakologie und
-Toxikologie
-Pharmacologie et toxicologie
-cliniques
 
 Medicina del lavoro
-Arbeitsmedizin
+
+Klinische Pharmakologie und
+Toxikologie
+
 Médecine du travail
 
+Arbeitsmedizin
+
+Pharmacologie et toxicologie
+cliniques
 Paese
 
 Allergologia
@@ -6739,28 +6733,28 @@ Immunologie
 
 Nuklearmedizin
 
-Paese
-
 Norvegia
-
-Nukleærmedisin
-
 Svizzera
 
+Nukleærmedisin
 Allergologia e immunologia
 clinica
-Allergologie und klinische
-Immunologie
-Allergologie et immunologie
-clinique
 
 Medicina nucleare
-Nuklearmedizin
+
+Allergologie und klinische
+Immunologie
+
 Médecine nucléaire
 
+Nuklearmedizin
+
+Allergologie et immunologie
+clinique
 Paese
 
-Neurofisiologia clinica
+Islanda
+
 Durata minima della formazione:
 4 anni
 
@@ -6774,7 +6768,7 @@ Titolo
 
 Titolo
 
-Islanda
+Neurofisiologia clinica
 
 Klínísk taugalífeðlisfræði
 
@@ -6788,31 +6782,13 @@ Klinisk nevrofysiologi
 Kjevekirurgi og munnhulesykdommer
 Chirurgia oro-maxillo-facciale
 Mund-, Kiefer- und Gesichtschirurgie
+Chirurgie orale et maxillo-faciale
 
-123
+122
 
 0.632.31
 
-Paese
-
-Tariffe doganali
-
-Durata minima della formazione:
-4 anni
-
-Chirurgia dentaria, della bocca e
-maxillofacciale (formazione di base medica
-e odontoiatrica)
-Durata minima della formazione:
-4 anni
-
-Titolo
-
-Titolo
-
-Neurofisiologia clinica
-
-Chirurgie orale et maxillo-faciale
+AELS. Conv. istitutiva
 
 (iv) Nella rubrica «5.1.4 Titoli di formazione di medico generico»:
 Paese
@@ -6834,8 +6810,6 @@ Almennur heimilislæknir
 
 31 dicembre 1994
 
-Norvegia
-
 Bevis for kompetanse som
 allmennpraktiserende lege
 
@@ -6843,20 +6817,22 @@ Allmennpraktiserende lege
 
 31 dicembre 1994
 
-Svizzera
-
 Diploma di medico generico
+
+Medico generico
+
 Diplom als praktischer
 Arzt/praktische Ärztin
 Diplôme de médecin praticien
 
-Medico generico
 Praktischer Arzt
 
 1° giugno
 2002
 
 Liechtenstein
+Norvegia
+Svizzera
 
 Médecin praticien
 
@@ -6888,14 +6864,18 @@ Hjúkrunarfræðingur
 1° gennaio
 1994
 
-2. Háskólinn á
-Akureyri
-3. Hjúkrunarskóli
-Íslands
+Krankenschwester –
+Krankenpfleger
 
-Liechtenstein
+1° maggio 1995
 
-Diplomi, certificati e
+Sykepleier
+
+1° gennaio
+1994
+
+Liechtens- Diplomi, certificati e
+tein
 altri titoli rilasciati in
 un altro Stato, a cui si
 applica la presente
@@ -6903,12 +6883,11 @@ direttiva e che sono
 elencati nel presente
 allegato
 
+2. Háskólinn á
+Akureyri
+3. Hjúkrunarskóli
+Íslands
 Autorità competenti
-
-Krankenschwester –
-Krankenpfleger
-
-1° maggio 1995
 
 Norvegia
 
@@ -6917,37 +6896,33 @@ sykepleier-utdanning
 
 Høgskole
 
-Sykepleier
+Svizzera
 
-1° gennaio
-1994
+1. Infermiera diplomata e infermiere
+diplomato
 
-124
+Scuole che proponInfermiera, infermiere 1° giugono dei cicli di formagno 2002
+zione riconosciuti dallo
+Stato
+
+123
 
 0.632.31
 
-AELS. Conv. istitutiva
-
 Paese
+
+Tariffe doganali
 
 Titolo di formazione
 
 Ente che rilascia il titolo di
 formazione
 
-Svizzera
-
-1. Infermiera diplomata e infermiere
-diplomato
-
 Titolo professionale
 
 Data di
 riferimento
 
-Scuole che proponInfermiera, infermiere 1° giugono dei cicli di formagno 2002
-zione riconosciuti dallo
-Stato
 Diplomierte Pflege- Schulen, die staatlich Pflegefachfrau,
 Pflegefachmann
 fachfrau, diplomier- anerkannte Bilter Pflegefachmann dungsgänge durchführen
@@ -6995,16 +6970,14 @@ allegato
 Norvegia
 
 Vitnemål for
-Odontologisk
 fullført grad
-universitetscandidata/
-fakultet
-candidatus odontologiae, forma
-abbreviata: cand.
-odont.
+candidata/
 
 Tannlæknadeild
 Háskóla Íslands
+
+Odontologisk
+universitetsfakultet
 
 Certificato che
 Titolo
@@ -7020,8 +6993,8 @@ riferimento
 1° gennaio
 1994
 
-Certificato
 Zahnarzt
+Certificato
 attestante il
 completamento
 di un tirocinio
@@ -7035,27 +7008,37 @@ Tannlege
 1° gennaio
 1994
 
-125
+Medicodentista
+
+1° giugno 2002
+
+candidatus odontologiae, forma
+abbreviata: cand.
+odont.
+Svizzera
+
+124
+
+Diploma federale Dipartimento
+di medicofederale
+dentista
+dell’interno
+EidgenössiEidgenössisches
+sches ZahnDepartement des
+arztdiplom
+Innern
+
+Zahnarzt
 
 0.632.31
 
-Tariffe doganali
+AELS. Conv. istitutiva
 
 Paese
 
 Titolo di formazione Ente che rilascia il
 titolo di formazione
 
-Svizzera
-
-Diploma federale Dipartimento
-di medicofederale
-dentista
-dell’interno
-Eidgenössisches
-EidgenössiDepartement des
-sches ZahnInnern
-arztdiplom
 Diplôme fédéral Département
 de médecinfédéral de
 dentiste
@@ -7067,14 +7050,9 @@ accompagna il
 professionale
 titolo di formazione
 
-Medicodentista
-
 Data di
 riferimento
 
-1° giugno 2002
-
-Zahnarzt
 Médecindentiste
 
 (ii) Nella rubrica «5.3.3 Titoli di formazione di dentista specialista»:
@@ -7094,28 +7072,30 @@ Bevis for gjennomgått
 spesialistutdanning i
 kjeveortopedi
 
-Odontologisk
-universitetsfakultet
-
-1° gennaio
+Odontologisk universitetsfakultet 1° gennaio
 1994
 
 Svizzera
 
 Diploma di ortodontista
+Diplom für Kieferorthopädie
+Diplôme fédéral
+d’orthodontiste
 
-Dipartimento federale
-dell’interno e Società Svizzera
-di Odontologia e Stomatologia
-Eidgenössisches Departement
-des Innern und Schweizerische
+Dipartimento federale dell’interno 1° giugno
+e Società Svizzera di Odontologia 2002
+e Stomatologia
+Eidgenössisches Departement des
+Innern und Schweizerische
 Zahnärzte-Gesellschaft
-Département fédéral de
-l’intérieur et Société Suisse
-d’Odonto-stomatologie
+Département fédéral de l’intérieur
+et Société Suisse d’Odontostomatologie
 
-1° giugno
-2002
+Islanda
+Liechtenstein
+
+Chirurgia odontostomatologia
+Paese
 
 Titolo di formazione
 
@@ -7124,11 +7104,8 @@ Ente che rilascia il titolo di formazione
 Data di
 riferimento
 
-Norvegia
-
 Bevis for gjennomgått
 spesialistutdanning
-i oralkirurgi
 
 Odontologisk
 universitetsfakultet
@@ -7136,56 +7113,37 @@ universitetsfakultet
 1° gennaio
 1994
 
-Svizzera
-
-Diploma di chirurgia orale
-
 Dipartimento federale
 dell’interno e Società Svizzera
 di Odontologia e Stomatologia
-Eidgenössisches Departement
-des Innern und Schweizerische
-Zahnärzte-Gesellschaft
 
 30 aprile
 2004
 
 Islanda
 Liechtenstein
+Norvegia
 
-Diplom für Kieferorthopädie
-Diplôme fédéral
-d’orthodontiste
-Chirurgia odontostomatologia
-Paese
+i oralkirurgi
+Svizzera
 
-Islanda
-Liechtenstein
-
+Diploma di chirurgia orale
 Diplom für Oralchirurgie
-
-126
-
-0.632.31
-
-AELS. Conv. istitutiva
-
-Chirurgia odontostomatologia
-Paese
-
-Titolo di formazione
-
-Ente che rilascia il titolo di formazione
-
 Diplôme fédéral
 de chirurgie orale
 
+Eidgenössisches Departement
+des Innern und Schweizerische
+Zahnärzte-Gesellschaft
 Département fédéral
 de l’intérieur et Société Suisse
 d’Odonto-stomatologie
 
-Data di
-riferimento
+125
+
+0.632.31
+
+Tariffe doganali
 
 (d) Nella rubrica «5.4.2 Titolo di formazione di veterinario», nella rubrica
 «V.4 Veterinario»:
@@ -7241,26 +7199,30 @@ competenti
 Norvegia
 
 Vitnemål for fullført
-Norges vetegrad candidata/ candi- rinærhøgskole
-datus medicinae veterinariae, forma abbreviata: cand. med. vet.
+grad candidata/ candidatus medicinae veterinariae, forma abbreviata: cand. med. vet.
+
+Norges veterinærhøgskole
 
 1° gennaio
 1994
 
 Svizzera
 
-Diploma federale
-di veterinario
-Eidgenössisches
-Tierarztdiplom
-Diplôme fédéral
-de vétérinaire
-
-1° giugno 2002
+Diploma federale di
+veterinario
 
 Dipartimento federale
 dell’interno
+
+1° giugno 2002
+
+Eidgenössisches Tierarztdiplom
+
 Eidgenössisches Departement des Innern
+
+Diplôme fédéral de
+vétérinaire
+
 Département fédéral
 de l’intérieur
 
@@ -7293,6 +7255,11 @@ Ljósmóðir
 
 Diplomi, certificati e
 altri titoli rilasciati in
+un altro Stato, a cui si
+applica la presente
+direttiva e che sono
+elencati nel presente
+allegato
 
 Autorità competenti
 
@@ -7302,16 +7269,16 @@ Hebamme
 
 Liechtenstein
 
+126
+
 2. Ljósmæðraskóli
 Íslands
 
-127
-
 0.632.31
 
-Paese
+AELS. Conv. istitutiva
 
-Tariffe doganali
+Paese
 
 Titolo di formazione
 
@@ -7323,22 +7290,17 @@ Titolo professionale
 Data di
 riferimento
 
+Norvegia
+
+Vitnemål for bestått
+jordmorutdanning
+
 Høgskole
 
 Jordmor
 
 1° gennaio
 1994
-
-un altro Stato, a cui si
-applica la presente
-direttiva e che sono
-elencati nel presente
-allegato
-Norvegia
-
-Vitnemål for bestått
-jordmorutdanning
 
 Svizzera
 
@@ -7410,8 +7372,6 @@ Apothekerdiplom
 Diplôme fédéral de
 pharmacien
 
-128
-
 Dipartimento federale
 dell’interno
 Eidgenössisches
@@ -7426,9 +7386,11 @@ riferimento
 
 1° gennaio 1994
 
+127
+
 0.632.31
 
-AELS. Conv. istitutiva
+Tariffe doganali
 
 (g) Nella rubrica «5.7.1 Titoli di formazione di architetto riconosciuti ai
 sensi dell’articolo 46», nella rubrica «V.7 Architetto»:
@@ -7478,8 +7440,8 @@ condizione che nell’anno
 accademico 2001/2002
 abbiano seguito una
 formazione supplementare compensatoria.
--Master of Science in
 Hochschule
+-Master of Science in
 Liechtenstein
 Architecture
 (MScArch)
@@ -7489,6 +7451,8 @@ Norvegia
 – Sivilarkitekt
 
 – Master i arkitektur
+
+128
 
 1. Norges teknisknaturvitenskaplige universitet (NTNU);
 2. Arkitektur- og designhøgskolen i Oslo
@@ -7522,23 +7486,13 @@ Skole (BAS)
 2001/
 2002
 
-129
-
 0.632.31
 
-Tariffe doganali
+AELS. Conv. istitutiva
 
 Paese
 
 Titolo di formazione
-
-Ente che rilascia il titolo
-di formazione
-
-Certificato che accompagna Anno
-il titolo di formazione
-accademico di
-riferimento
 
 Svizzera
 
@@ -7554,36 +7508,22 @@ spécialisée bernoise
 (Berner Fachhochschule
 BFH)
 Master of Arts BFH/
-Haute école spécialisée
-HES-SO in Architekde Suisse occidentale
-tur, Master of Arts
-(HES-SO) en collaboraBFH/HES-SO in
-tion avec la Haute école
+HES-SO in Architektur, Master of Arts
+BFH/HES-SO in
 Architecture
+
+Ente che rilascia il titolo
+di formazione
+
+Haute école spécialisée
+de Suisse occidentale
+(HES-SO) en collaboration avec la Haute école
 spécialisée bernoise
 (Berner Fachhochschule
 BFH)
-Master of Arts FHNW Fachhochschule Nord- –
-in Architektur
-westschweiz FHNW
-Master of Arts FHZ in Fachhochschule Zentral- –
+
+Master of Arts ZFH in
 Architektur
-schweiz (FHZ)
-Master of Arts ZFH in Zürcher Fachhochschule –
-Architektur
-(ZFH), Zürcher Hochschule für Angewandte
-Wissenschaften
-(ZHAW), Departement
-Architekur, Gestaltung
-und Bauingenieurwesen
-Master of Science MSc Ecole Polytechnique
-Fédérale de Lausanne
-in Architecture,
-Architecte (arch. dipl.
-EPF)
-Master of Science ETH Eidgenössische Techniin Architektur, «MSc
-sche Hochschule Zürich
-ETH Arch»
 
 1996–
 1997
@@ -7593,26 +7533,72 @@ ETH Arch»
 2007–
 2008
 
-2007–
-2008
-2007–
-2008
-2007–
-2008
+–
 
 2007–
 2008
+
+Fachhochschule Zentral- –
+schweiz (FHZ)
+Zürcher Fachhochschule –
+(ZFH), Zürcher Hochschule für Angewandte
+Wissenschaften
+(ZHAW), Departement
+Architekur, Gestaltung
+und Bauingenieurwesen
+
+2007–
+2008
+
+Master of Arts FHNW in Fachhochschule NordArchitektur
+westschweiz FHNW
+Master of Arts FHZ in
+Architektur
+
+Certificato che accompagna Anno
+il titolo di formazione
+accademico di
+riferimento
+
+2007–
+2008
+
+Master of Science MSc Ecole Polytechnique
+in Architecture,
+Fédérale de Lausanne
+Architecte (arch. dipl.
+EPF)
+
+2007–
+2008
+
+Master of Science ETH Eidgenössische Techniin Architektur, «MSc
+sche Hochschule Zürich
+ETH Arch»
+
 2007–
 2008
 
 (E) Nell’allegato VI è aggiunto il testo seguente: «Diritti acquisiti applicabili
 alle professioni che sono oggetto di riconoscimento in base al coordinamento delle condizioni minime di formazione»:
+Paese
 
-130
+Titolo di formazione
 
-AELS. Conv. istitutiva
+Islanda
+
+Diplomi, certificati e altri titoli rilasciati in un altro Stato, a cui
+si applica la presente direttiva e che sono elencati nel presente
+allegato
+
+Anno accademico
+di riferimento
+
+129
 
 0.632.31
+
+Tariffe doganali
 
 Paese
 
@@ -7621,20 +7607,16 @@ Titolo di formazione
 Anno accademico
 di riferimento
 
-Islanda
-
-Diplomi, certificati e altri titoli rilasciati in un altro Stato, a cui
-si applica la presente direttiva e che sono elencati nel presente
-allegato
-
 Liechtenstein
 
 Diplomi rilasciati dalla «Fachhochschule» [Dipl.-Arch. (FH)]
 
+1997/1998
+
 Norvegia
 
-– Diplomi (sivilarkitekt) rilasciati dalla «Norges tekniske
 1996/1997
+– Diplomi (sivilarkitekt) rilasciati dalla «Norges tekniske
 høgskole (NTH)», che dal 1° gennaio 1996 è la «Norges teknisk-naturvitenskaplige universitet (NTNU)», dalla «Arkitekt-høgskolen i Oslo» e dalla «Bergen Arkitekt Skole
 (BAS)»;
 – certificati di membro della «Norske Arkitekters Landsforbund» (NAL) se gli interessati hanno compiuto la loro formazione in uno Stato cui si applica la presente direttiva
@@ -7649,9 +7631,8 @@ arch. dipl. EPF
 Architekt REG A
 Architecte REG A
 
-1997/1998
-
 2004/2005
+
 2004/2005
 2004/2005
 
@@ -7687,11 +7668,12 @@ l’Unione europea (GU L 236 del 23.9.2003, pag. 33),
 
 32206 L 0100: Direttiva 2006/100/CE del Consiglio, del 20 novembre 2006,
 che adegua determinate direttive sulla libera circolazione delle persone, a
-131
+
+130
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 motivo dell’adesione della Bulgaria e della Romania (GU L 363 del
 20.12.2006, pag. 141).
@@ -7714,9 +7696,9 @@ permanente in uno Stato membro diverso da quello in cui è stata acquisita la qu
 –
 
 1 03 T: Atto relativo alle condizioni di adesione della Repubblica ceca, della
-Repubblica di Estonia, della Repubblica di Cipro, della Repubblica di Lettonia, della Repubblica di Lituania, della Repubblica di Ungheria, della
-Repubblica di Malta, della Repubblica di Polonia, della Repubblica di Slovenia e della Repubblica slovacca e agli adattamenti dei trattati sui quali si
-fonda l’Unione europea (GU L 236 del 23.9.2003, pag. 33),
+Repubblica di Estonia, della Repubblica di Cipro, della Repubblica di Lettonia, della Repubblica di Lituania, della Repubblica di Ungheria, della Repubblica di Malta, della Repubblica di Polonia, della Repubblica di Slovenia
+e della Repubblica slovacca e agli adattamenti dei trattati sui quali si fonda
+l’Unione europea (GU L 236 del 23.9.2003, pag. 33),
 
 –
 
@@ -7738,6 +7720,7 @@ Advokat, Rechtsanwalt, Anwalt, Fürsprecher,
 Fürsprech
 Avocat
 Avvocato»
+
 C. Commercio e intermediari
 Commercio e distribuzione di prodotti tossici
 4. 374 L 0556: Direttiva 74/556/CEE del Consiglio, del 4 giugno 1974, relativa alle
@@ -7745,11 +7728,11 @@ modalità delle misure transitorie nel settore delle attività attinenti al comm
 alla distribuzione dei prodotti tossici e alle attività che comportano l’utilizzazione
 professionale di tali prodotti, comprese le attività di intermediari (GU L 307 del
 18.11.1974, pag. 1).
-132
-
-AELS. Conv. istitutiva
+131
 
 0.632.31
+
+Tariffe doganali
 
 5. 374 L 0557: Direttiva 74/557/CEE del Consiglio, del 4 giugno 1974, relativa
 all’attuazione della libertà di stabilimento e della libera prestazione di servizi nel
@@ -7792,11 +7775,11 @@ Tutti i prodotti e le sostanze tossiche di cui alla legge sui prodotti chimici (
 sostanze tossiche per l’ambiente (RS 814.812.31, 814.812.32
 e 814.812.33).»
 
-133
+132
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 Agenti commerciali indipendenti
 6. 386 L 0653: Direttiva 86/653/CEE del Consiglio, del 18 dicembre 1986, relativa
@@ -7810,11 +7793,11 @@ Gli Stati membri prendono atto del contenuto degli atti seguenti:
 al coordinamento dei diritti degli Stati Membri concernenti gli agenti commerciali
 indipendenti (GU L 382 del 31.12.1986, pag. 17).
 
-134
-
-AELS. Conv. istitutiva
+133
 
 0.632.31
+
+Tariffe doganali
 
 Protocollo
 concernente la libera circolazione delle persone
@@ -7856,16 +7839,16 @@ del Liechtenstein e della Svizzera in vista della revisione della Convenzione
 AELS,
 hanno convenuto quanto segue:
 
-135
+134
+
+AELS. Conv. istitutiva
 
 0.632.31
 
-Tariffe doganali
-
-A) In relazione al punto 29 (Circolazione delle persone) e all’allegato VIII
-dell’Accordo di emendamento della Convenzione istitutiva dell’Associazione
-europea di libero scambio (art. 20 e allegato K della versione consolidata della
-Convenzione AELS):
+A) In relazione al punto 29 (Circolazione delle persone) e all’allegato
+VIII dell’Accordo di emendamento della Convenzione istitutiva
+dell’Associazione europea di libero scambio (art. 20 e allegato K della
+versione consolidata della Convenzione AELS):
 1. Princìpi
 1.1. Il Liechtenstein e la Svizzera stabiliscono che il Liechtenstein applicherà la
 parità di trattamento tra i cittadini svizzeri e i cittadini dello SEE, in virtù della
@@ -7897,11 +7880,11 @@ misure di compensazione adeguate indispensabili alla soppressione dello squilibr
 Conviene adottare prima di tutto misure suscettibili di perturbare il meno possibile
 l’applicazione del presente accordo.
 
-136
-
-AELS. Conv. istitutiva
+135
 
 0.632.31
+
+Tariffe doganali
 
 2. Applicazione
 2.1. Un anno dopo l’entrata in vigore dell’Accordo di emendamento della Convenzione istitutiva dell’Associazione europea di libero scambio, il Liechtenstein applicherà la parità di trattamento tra i cittadini svizzeri già residenti nel Liechtenstein e i
@@ -7916,25 +7899,29 @@ settore dell’industria.
 tra i cittadini svizzeri e i cittadini dello SEE non domiciliati nel Liechtenstein, rispettivamente l’introduzione della parità di trattamento tra i cittadini del Liechtenstein e
 i cittadini dell’UE o dell’AELS non domiciliati in Svizzera.
 
-B) In relazione al punto 29 (Coordinamento dei sistemi di sicurezza sociale),
-all’allegato VIII e all’appendice 2 dell’allegato VIII dell’Accordo di emendamento della Convenzione istitutiva dell’Associazione europea di libero scambio
-(art. 21 e allegato K, versione consolidata della Convenzione AELS):
+B) In relazione al punto 29 (Coordinamento dei sistemi di sicurezza
+sociale), all’allegato VIII e all’appendice 2 dell’allegato VIII
+dell’Accordo di emendamento della Convenzione istitutiva
+dell’Associazione europea di libero scambio (art. 21 e allegato K,
+versione consolidata della Convenzione AELS):
 Le relazioni tra la Svizzera e il Liechtenstein sono rette dalle disposizioni dell’allegato VIII (allegato K, versione consolidata della Convenzione AELS) e dell’appendice 2 dell’allegato VIII (allegato K, versione consolidata della Convenzione AELS)
 dell’Accordo di emendamento della Convenzione istitutiva dell’Associazione europea di libero scambio.
 
-C) In relazione al punto 29 (Riconoscimento dei diplomi), all’allegato VIII e
-all’appendice 3 dell’allegato VIII dell’Accordo di emendamento della Convenzione istitutiva dell’Associazione europea di libero scambio (art. 22 e allegato
-K, versione consolidata della Convenzione AELS):
+C) In relazione al punto 29 (Riconoscimento dei diplomi), all’allegato
+VIII e all’appendice 3 dell’allegato VIII dell’Accordo di emendamento
+della Convenzione istitutiva dell’Associazione europea di libero
+scambio (art. 22 e allegato K, versione consolidata della Convenzione
+AELS):
 Sono applicabili le disposizioni dell’allegato VIII (allegato K, versione consolidata
 della Convenzione AELS) e dell’appendice 3 dell’allegato VIII (allegato K, versione
 consolidata della Convenzione AELS) dell’Accordo di emendamento della Convenzione istitutiva dell’Associazione europea di libero scambio tra la Svizzera e il
 Liechtenstein conformemente alle prescrizioni sulla circolazione delle persone
 convenute tra le Parti.
-137
+136
 
 0.632.31
 
-Tariffe doganali
+AELS. Conv. istitutiva
 
 Il presente protocollo costituisce una parte integrante dell’Accordo di emendamento
 della Convenzione istitutiva dell’Associazione europea di libero scambio e entra in
@@ -7945,22 +7932,22 @@ Per la
 Confederazione svizzera:
 
 Per il
-Principato del Liechtenstein
+Principato del Liechtenstein:
 
 Pascal Couchepin
 
 Ernst Walch
 
-138
+137
 
 0.632.31
 
-AELS. Conv. istitutiva
+Tariffe doganali
 
-Dichiarazione
-dei Governi della Svizzera e del Liechtenstein concernente le trattative
-aggiuntive tra la Svizzera e il Liechtenstein relative alla parità di
-trattamento dei cittadini di un Paese nell’altro
+Dichiarazione dei Governi della Svizzera e del Liechtenstein
+concernente le trattative aggiuntive tra la Svizzera e il Liechtenstein
+relative alla parità di trattamento dei cittadini di un Paese nell’altro
+
 Nella prospettiva di una regolamentazione dei numeri 2.1.-2.3. del presente protocollo (persone domiciliate nell’altro Stato rispettivo), la Svizzera e il Liechtenstein
 esaminano insieme, entro la fine del 2001, la situazione giuridica e l’opportunità di
 stabilire una regolamentazione in vista di elaborare tra le due Parti un’intesa in
@@ -7973,11 +7960,26 @@ Per la
 Confederazione svizzera:
 
 Per il
-Principato del Liechtenstein
+Principato del Liechtenstein:
 
 Pascal Couchepin
 
 Ernst Walch
+
+138
+
+0.632.31
+
+AELS. Conv. istitutiva
+
+Allegato L59
+
+Riserve dell’Islanda relative agli investimenti e ai servizi
+
+59
+
+Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto, sotto forma
+di estratto, presso la SECO, 3003 Berna.
 
 139
 
@@ -7985,29 +7987,28 @@ Ernst Walch
 
 Tariffe doganali
 
-Allegato L60
+Allegato M60
 
-Riserve dell’Islanda relative agli investimenti e ai servizi
+Riserve del Liechtenstein relative agli investimenti e ai servizi
 
 60
 
 140
 
-Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto, sotto forma
-di estratto, presso la SECO, 3003 Berna.
-
-0.632.31
+Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto,
+sotto forma di estratto, presso la SECO, 3003 Berna.
 
 AELS. Conv. istitutiva
 
-Allegato M61
+0.632.31
+Allegato N61
 
-Riserve del Liechtenstein relative agli investimenti e ai servizi
+Riserve della Norvegia relative agli investimenti e ai servizi
 
 61
 
-Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto,
-sotto forma di estratto, presso la SECO, 3003 Berna.
+Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto, sotto forma
+di estratto, presso la SECO, 3003 Berna.
 
 141
 
@@ -8015,36 +8016,20 @@ sotto forma di estratto, presso la SECO, 3003 Berna.
 
 Tariffe doganali
 
-Allegato N62
+Allegato O62
 
-Riserve della Norvegia relative agli investimenti e ai servizi
+Riserve della Svizzera relative agli investimenti e ai servizi
 
 62
 
 142
 
-Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto, sotto forma
-di estratto, presso la SECO, 3003 Berna.
-
-0.632.31
-
-AELS. Conv. istitutiva
-
-Allegato O63
-
-Riserve della Svizzera relative agli investimenti e ai servizi
-
-63
-
 Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto,
 sotto forma di estratto, presso la SECO, 3003 Berna.
 
-143
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
-
 Allegato P
 
 Trasporti terrestri
@@ -8065,7 +8050,7 @@ di trasporto.
 dell’applicazione del presente allegato.
 4. L’applicazione del presente allegato è parimenti fondata, entro i limiti delle
 competenze degli Stati membri, sui princìpi e sugli obiettivi di una mobilità sostenibile e di una politica dei trasporti coordinata nelle regioni alpine così come menzionati nel capitolo 4 dell’Accordo del 21 giugno 1999 sui trasporti terrestri fra la
-Svizzera e la CE64 (di seguito Accordo Svizzera-CE).
+Svizzera e la CE63 (di seguito Accordo Svizzera-CE).
 Art. 2
 
 Campo d’applicazione
@@ -8079,17 +8064,16 @@ urbani, extraurbani o regionali.
 3. Il presente allegato si applica alle operazioni di trasporto effettuate da imprese di
 trasporto su strada o da imprese ferroviarie con sede in uno degli Stati membri.
 
-64
-
-144
+63
 
 RS 0.740.72
 
-AELS. Conv. istitutiva
-
-Art. 3
+143
 
 0.632.31
+Art. 3
+
+Tariffe doganali
 
 Definizioni
 
@@ -8152,13 +8136,14 @@ legislazione dello Stato membro;
 Ai fini del presente allegato si intende per:
 –
 
+144
+
 impresa ferroviaria: qualsiasi impresa, privata o pubblica, la cui attività principale sia la prestazione di servizi di trasporto di merci e/o passeggeri per
 ferrovia e che garantisca obbligatoriamente la trazione;
-145
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 –
 
@@ -8222,11 +8207,11 @@ cabotaggio, il transito e i trasporti triangolari.
 3. Gli accordi citati nel paragrafo 1 sono menzionati nell’appendice 9 del presente
 allegato.
 
-146
-
-AELS. Conv. istitutiva
+145
 
 0.632.31
+
+Tariffe doganali
 
 Titolo II: Trasporti stradali internazionali
 A. Disposizioni comuni
@@ -8281,11 +8266,11 @@ paragrafi 2 e 3.
 2. L’Islanda riceve un contingente di 4 autorizzazioni, il Liechtenstein un contingente di 4000 autorizzazioni e la Norvegia un contingente di 900 autorizzazioni sia
 per il 2001 che per il 2002.
 
-147
+146
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 3. L’Islanda riceve un contingente di 7 autorizzazioni, il Liechtenstein un contingente di 5000 autorizzazioni e la Norvegia un contingente di 1200 autorizzazioni sia
 per il 2003 che per il 2004.
@@ -8329,11 +8314,11 @@ comune accordo dopo la conclusione dell’accordo necessario fra uno qualsiasi d
 Stati membri ed il Paese terzo interessato. Tale regime è volto a garantire la reciprocità di trattamento fra gli operatori degli Stati membri relativamente a tale tipo di
 trasporti.
 
-148
-
-AELS. Conv. istitutiva
+147
 
 0.632.31
+
+Tariffe doganali
 
 2. In attesa della conclusione di accordi fra gli Stati membri e i Paesi terzi interessati, il presente allegato non modifica le disposizioni relative ai trasporti triangolari
 contenute negli accordi bilaterali conclusi fra gli Stati membri riguardo al trasporto
@@ -8384,11 +8369,11 @@ Accesso al mercato
 1. I servizi occasionali definiti nell’articolo 1 numero 2.1 dell’appendice 7 sono
 esentati da qualsiasi autorizzazione.
 
-149
+148
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 2. I servizi regolari specializzati, definiti nell’articolo 1 numero 1.2 dell’appendice 7
 sono esentati da qualsiasi autorizzazione purché siano regolati, nel territorio degli
@@ -8432,13 +8417,12 @@ Procedure
 Le procedure in materia di rilascio, uso, rinnovo e scadenza delle autorizzazioni e le
 procedure relative alla reciproca assistenza sono disciplinate dalle disposizioni dell’appendice 7 del presente allegato.
 
-150
-
-AELS. Conv. istitutiva
-
-Art. 18
+149
 
 0.632.31
+Art. 18
+
+Tariffe doganali
 
 Disposizione transitoria
 
@@ -8487,11 +8471,11 @@ ferroviaria o per ogni domanda di transito, e, di conseguenza, per il diritto di
 cui è stabilita. Gli Stati membri non rilasciano licenze né prorogano la loro validità
 nei casi in cui non siano riuniti i requisiti fissati dal presente allegato.
 
-151
+150
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 3. Le licenze sono rilasciate dall’autorità responsabile e appositamente designata,
 alle imprese esistenti ed ad imprese nuove, sotto la responsabilità degli Stati membri.
@@ -8538,11 +8522,11 @@ di assegnazione di capacità di infrastruttura ferroviaria, informa immediatamen
 altri organismi corrispondenti interessati. Questi ultimi adottano una decisione al più
 tardi entro un mese dalla data di ricevimento delle informazioni necessarie; ciascun
 organismo di ripartizione può respingere una domanda. L’organismo di ripartizione
-152
-
-AELS. Conv. istitutiva
+151
 
 0.632.31
+
+Tariffe doganali
 
 cui è stata presentata la domanda decide in merito ad essa, di concerto con gli altri
 organismi corrispondenti interessati, al più tardi entro due mesi dalla data di presentazione di tutte le informazioni necessarie. Le procedure per il trattamento di una
@@ -8584,11 +8568,11 @@ consultazione del gestore dell’infrastruttura. Le tariffe per servizi di natur
 6. Il gestore dell’infrastruttura comunica in tempo utile alle imprese ferroviarie o ai
 raggruppamenti internazionali che usano le sue infrastrutture per effettuare i servizi
 
-153
+152
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 di cui all’articolo 20 ogni modifica rilevante della qualità o capacità dell’infrastruttura in questione.
 Art. 25
@@ -8638,23 +8622,22 @@ Comitato
 
 1. Il Consiglio istituisce un Comitato dei trasporti terrestri responsabile della gestione e della corretta applicazione del presente allegato.
 
-154
-
-AELS. Conv. istitutiva
-
-0.632.31
-
-2. A tal fine, il comitato formula raccomandazioni e adotta decisioni nei casi previsti dal presente allegato.
-3. Può raccomandare in particolare al Consiglio di modificare le disposizioni delle
-appendici 1 e 3–9 del presente allegato.
-
-155
+153
 
 0.632.31
 
 Tariffe doganali
 
-Allegato P – Appendice 165
+2. A tal fine, il comitato formula raccomandazioni e adotta decisioni nei casi previsti dal presente allegato.
+3. Può raccomandare in particolare al Consiglio di modificare le disposizioni delle
+appendici 1 e 3–9 del presente allegato.
+
+154
+
+AELS. Conv. istitutiva
+
+0.632.31
+Allegato P – Appendice 164
 
 Disposizioni applicabili
 Per conseguire gli obiettivi del presente allegato e in base alle scadenze stabilite
@@ -8671,38 +8654,42 @@ riconoscimento reciproco di diplomi, certificati e altri titoli allo scopo di fa
 dei trasporti nazionali ed internazionali. (GU L 124 del 23.5.1996, pag. 1)
 modificata da ultimo dalla direttiva 98/76/CE del Consiglio, del 1º ottobre
 1998 (GU L 277 del 14.10.1998, pag. 17).
-
 Le disposizioni della direttiva devono essere lette con gli adeguamenti seguenti:
-Nell’articolo 3(3)(c), riguardante gli Stati membri, l’espressione «monete nazionali che
-non partecipano alla terza fase dell’Unione monetaria» è sostituita da «monete nazionali degli Stati membri» e l’espressione «pubblicati nella GU» è sostituita da «pubblicati ufficialmente da ogni Stato membro»;
-Gli Stati membri riconoscono gli attestati rilasciati dagli altri Stati membri conformemente all’articolo 3(4)(d) della direttiva, così come figura nell’Accordo SEE e
-nell’Accordo Svizzera-CE.
+nell’articolo 3(3)(c), riguardante gli Stati membri, l’espressione «monete
+nazionali che non partecipano alla terza fase dell’Unione monetaria» è sostituita da «monete nazionali degli Stati membri» e l’espressione «pubblicati nella GU» è sostituita da «pubblicati ufficialmente da ogni Stato
+membro»;
+gli Stati membri riconoscono gli attestati rilasciati dagli altri Stati
+membri conformemente all’articolo 3(4)(d) della direttiva, così come
+figura nell’Accordo SEE e nell’Accordo Svizzera-CE.
 
 Sezione 2:
 –
 
-Regolamento (CEE) n. 3821/85 del Consiglio, del 20 dicembre 1985,
-relativo all’apparecchio di controllo nel settore dei trasporti su strada
-(GU L 370 del 31.12.1985, pag. 8), modificato da ultimo dal regolamento (CE) n. 68/2009 della Commissione del 23 gennaio 2009 (GU
-L 21 del 24.1.2009, pag. 3).
-
+Regolamento (CEE) n. 3821/85 del Consiglio, del 20 dicembre 1985, relativo all’apparecchio di controllo nel settore dei trasporti su strada (GU L 370
+del 31.12.1985, pag. 8), modificato da ultimo dal regolamento (CE) n.
+68/2009 della Commissione del 23 gennaio 2009 (GU L 21 del 24.1.2009,
+pag. 3).
 Ai fini della Convenzione le disposizioni del regolamento sono modificate
 come segue:
 Il punto 1 (Dati visibili) del capitolo IV dell’allegato I B, relativo al lato
 anteriore della carta del conducente è modificato come segue:
-i) La tabella che figura come stampa di fondo della carta è completata
-come segue:
-65
 
-156
+64
 
 Aggiornato dai n. 1 delle Dec. del Consiglio n. 3/2010 del 20 set. 2010 (RU 2011 1551) e
-n. 6/2001 del 4 ott. 2011, in vigore per la Svizzera dal 4 ott. 2011 (RU 2012 6929).
+n. 6/2001 del 4 ott. 2011 (RU 2012 6929) e n. 3/2015 del 25 ago. 2015, in vigore per la
+Svizzera dal 25 ago. 2015 (RU 2017 5077).
+
+155
 
 0.632.31
 
-AELS. Conv. istitutiva
+Tariffe doganali
 
+i)
+
+La tabella che figura come stampa di fondo della carta è completata
+come segue:
 «IS
 «FL
 «NO
@@ -8726,46 +8713,57 @@ ii)
 La frase introduttiva concernente i segni distintivi è modificata come
 segue:
 «Il segno distintivo dello Stato membro che rilascia la carta, cerchiato dall’ellisse menzionato nell’articolo 37 della Convenzione ONU
-dell’8 novembre 1968 sulla circolazione stradale, ha il medesimo
-sfondo della carta del conducente; i segni distintivi sono i seguenti:»
+dell’8 novembre 1968 sulla circolazione stradale, ha il medesimo sfondo della carta del conducente; i segni distintivi sono i seguenti:»
 iii) L’elenco dei segni distintivi è completato come segue:
 «IS Islanda
 FL Liechtenstein
 N Norvegia
 CH Svizzera».
-– Regolamento (CE) n. 484/2002 del Parlamento europeo e del Consiglio,
-del 1° marzo 2002, che modifica il regolamento (CEE) n. 881/92 del
-Consiglio e il regolamento (CEE) n. 3118/93 del Consiglio al fine di
-istituire un attestato di conducente (GU L 76 del 19.3.2002, pag. 1).
+–
 
+Regolamento (CE) n. 484/2002 del Parlamento europeo e del Consiglio, del
+1° marzo 2002, che modifica il regolamento (CEE) n. 881/92 del Consiglio e
+il regolamento (CEE) n. 3118/93 del Consiglio al fine di istituire un attestato
+di conducente (GU L 76 del 19.3.2002, pag. 1).
 Ai fini della Convenzione, le disposizioni del regolamento sono modificate
 come segue:
 (a) È applicabile solo l’articolo 1.
-(b) Gli Stati membri esentano reciprocamente i cittadini degli altri Stati
-membri dall’obbligo di possedere un attestato di conducente.
-– Direttiva 2006/22/CE del Parlamento europeo e del Consiglio, del
-15 marzo 2006, sulle norme minime per l’applicazione dei regolamenti (CEE) n. 3820/85 e (CEE) n. 3821/85 del Consiglio relativi a disposizioni in materia sociale nel settore dei trasporti su
-strada e che abroga la direttiva 88/599/CEE del Consiglio (GU
-L 102 dell’11.4.2006, pag. 35).
-– Direttiva 2003/59/CE del Parlamento europeo e del Consiglio, del
-15 luglio 2003, sulla qualificazione iniziale e formazione periodica dei conducenti di taluni veicoli stradali adibiti al trasporto di
-merci o passeggeri, che modifica il regolamento (CEE) 3820/85
-del Consiglio e la direttiva 91/439/CEE del Consiglio e che abroga
-la direttiva 76/914/CEE del Consiglio (GU L 226 del 10.9.2003,
-pag. 4).
+(b) Gli Stati membri esentano reciprocamente i cittadini degli altri
+Stati
+membri dall’obbligo di possedere un attestato di condu
+cente.
+
+–
+
+Direttiva 2006/22/CE del Parlamento europeo e del Consiglio, del 15 marzo
+2006, sulle norme minime per l’applicazione dei regolamenti (CEE) n.
+3820/85 e (CEE) n. 3821/85 del Consiglio relativi a disposizioni in materia
+sociale nel settore dei trasporti su strada e che abroga la direttiva
+88/599/CEE del Consiglio (GU L 102 dell’11.4.2006, pag. 35).
+
+–
+
+Direttiva 2003/59/CE del Parlamento europeo e del Consiglio, del 15 luglio
+2003, sulla qualificazione iniziale e formazione periodica dei conducenti di
+taluni veicoli stradali adibiti al trasporto di merci o passeggeri, che modifica
+il regolamento (CEE) 3820/85 del Consiglio e la direttiva 91/439/CEE del
+Consiglio e che abroga la direttiva 76/914/CEE del Consiglio (GU L 226 del
+10.9.2003, pag. 4).
 Ai fini della Convenzione, le disposizioni della direttiva sono modificate
 come segue:
 (a) All’articolo 9 va aggiunto il seguente paragrafo:
-«I conducenti di cui all’articolo 1 solitamente residenti e operanti nel
-Liechtenstein sono legittimati in via sussidiaria ad assolvere la formazione periodica di cui all’articolo 7 in Svizzera, Austria e Germania,
-qualora la formazione periodica offerta in questi Stati rispetti completamente le disposizioni della presente direttiva.»
+«I conducenti di cui all’articolo 1 solitamente residenti e operanti
+nel Liechtenstein sono legittimati in via sussidiaria ad assolvere la
+formazione periodica di cui all’articolo 7 in Svizzera, Austria e
 
-157
+156
+
+AELS. Conv. istitutiva
 
 0.632.31
 
-Tariffe doganali
-
+Germania, qualora la formazione periodica offerta in questi Stati
+rispetti completamente le disposizioni della presente direttiva.»
 (b) Gli Stati membri possono rilasciare una carta di qualificazione del conducente in ottemperanza alle disposizioni di questa direttiva, modificate
 come segue:
 (i) Al punto 2 (c) dell’allegato II concernente la facciata 1 della carta,
@@ -8785,8 +8783,7 @@ dell’allegato II concernente la facciata 1 della carta, la dicitura
 va aggiunto quanto segue:
 «atvinnuskírteini ökumanns
 yrkessjåførbevis/yrkessjåførprov»
-(iv) Il punto 2 (f) dell’allegato II concernente la facciata 1 della
-carta non si applica agli Stati membri che sono parti contraenti
+(iv) Il punto 2 (f) dell’allegato II concernente la facciata 1 della carta non si applica agli Stati membri che sono parti contraenti
 dell’Accordo sullo Spazio Economico Europeo.
 (v) Al punto 2 (b) dell’allegato II concernente la facciata 2 della carta,
 le parole «svedese e tedesco» vanno sostituite da «svedese, tedesco, islandese e norvegese».
@@ -8794,9 +8791,87 @@ le parole «svedese e tedesco» vanno sostituite da «svedese, tedesco, islandes
 va aggiunto il seguente paragrafo:
 «Ogni riferimento alla lingua norvegese va inteso come riferimento sia al norvegese standard (‹yrkessjåførbevis›) sia al nuovo
 norvegese (‹yrkessjåførprov›).»
-– Regolamento (CE) n. 561/2006 del Parlamento europeo e del Consiglio, del 15 marzo 2006, relativo all’armonizzazione di alcune disposizioni in materia sociale nel settore dei trasporti su strada e che modifica i regolamenti del Consiglio (CEE) n. 3821/85 e (CE) n. 2135/98
-e abroga il regolamento (CEE) n. 3820/85 del Consiglio (GU L 102
-dell’11.4.2006, pag. 1).
+–
+
+Regolamento (CE) n. 561/2006 del Parlamento europeo e del Consiglio, del
+15 marzo 2006, relativo all’armonizzazione di alcune disposizioni in materia
+sociale nel settore dei trasporti su strada e che modifica i regolamenti del
+Consiglio (CEE) n. 3821/85 e (CE) n. 2135/98 e abroga il regolamento
+(CEE) n. 3820/85 del Consiglio (GU L 102 dell’11.4.2006, pag. 1).
+
+–
+
+Direttiva 2002/15/CE del Parlamento europeo e del Consiglio, dell’11 marzo
+2002, concernente l’organizzazione dell’orario di lavoro delle persone che
+effettuano operazioni mobili di autotrasporto, GU L 80 del 23.3.2002, pag.
+35.
+
+157
+
+0.632.31
+–
+
+Tariffe doganali
+
+Regolamento (UE) n. 581/2010 della Commissione, del 1o luglio 2010, sui
+periodi massimi per il trasferimento dei dati pertinenti dalle unità elettroniche di bordo e dalle carte del conducente, GU L 168 del 2.7.2010, pag. 16.
+
+Sezione 3:
+–
+
+Regolamento (CE) n. 2411/98 del Consiglio, del 3 novembre 1998, relativo
+al riconoscimento intracomunitario del segno distintivo dello Stato membro
+di immatricolazione dei veicoli a motore e dei loro rimorchi (GU L 299 del
+10.11.1998, pag. 1).
+
+–
+
+Direttiva 91/542/CEE del Consiglio, del 1° ottobre 1991, che modifica la direttiva 88/77/CEE concernente il ravvicinamento delle legislazioni degli Stati membri relative ai provvedimenti da prendere contro l’emissione di gas
+inquinanti prodotti dai motori ad accensione spontanea destinati alla propulsione di veicoli (GU L 295 del 25.10.1991, pag. 1).
+
+–
+
+Direttiva 92/6/CEE del Consiglio, del 10 febbraio 1992, concernente il montaggio e l’impiego di limitatori di velocità per talune categorie di autoveicoli
+nella Comunità (GU L 57 del 23.2.1992, pag. 27), modificata da ultimo dalla
+direttiva 2002/85/CE del Parlamento europeo e del Consiglio del 5 novembre 2002 (GU L 327 del 4.12.2002, pag. 8).
+
+–
+
+Direttiva 92/24/CEE del Consiglio, del 31 marzo 1992, relativa ai dispositivi
+di limitazione della velocità o sistemi analoghi di limitazione della velocità
+montati a bordo di talune categorie di veicoli a motore (GU L 129 del
+14.5.1992, pag. 154).
+
+–
+
+Direttiva 92/97/CEE del Consiglio, del 10 novembre 1992, che modifica la
+direttiva 70/157/CEE concernente il ravvicinamento delle legislazioni degli
+Stati membri relative al livello sonoro ammissibile e al dispositivo di scappamento dei veicoli a motore (GU L 371 del 19.12.1992, pag. 1).
+
+–
+
+Direttiva 96/53/CE del Consiglio, del 25 luglio 1996, che stabilisce, per taluni veicoli stradali che circolano nella Comunità, le dimensioni massime
+autorizzate nel traffico nazionale e internazionale e i pesi massimi autorizzati nel traffico internazionale (GU L 235 del 17.9.1996, pag. 59), modificata
+da ultimo dalla direttiva 2002/7/CE del Parlamento europeo e del Consiglio
+del 18 febbraio 2002 (GU L 67 del 9.3.2002, pag. 47).
+
+–
+
+Direttiva 2000/30/CE del Parlamento europeo e del Consiglio, del 6 giugno
+2000, relativa ai controlli tecnici su strada dei veicoli commerciali circolanti
+nella Comunità (GU L 203 del 10.8.2000, pag. 1).
+
+–
+
+Direttiva 2003/20/CE del Parlamento europeo e del Consiglio, dell’8 aprile
+2003, che modifica la direttiva 91/671/CEE del Consiglio per il ravvicinamento delle legislazioni degli Stati membri relative all’uso obbligatorio delle
+cinture di sicurezza sugli autoveicoli di peso inferiore a 3,5 tonnellate (GU L
+115 del 9.5.2003, pag. 63).
+
+–
+
+Direttiva 2003/26/CE della Commissione, del 3 aprile 2003, che adegua al
+progresso tecnico la direttiva 2000/30/CE del Parlamento europeo e del
 
 158
 
@@ -8804,227 +8879,204 @@ AELS. Conv. istitutiva
 
 0.632.31
 
-Sezione 3:
+Consiglio relativamente ai limitatori di velocità e alle emissioni di gas di
+scarico dei veicoli commerciali (GU L 90 dell’8.4.2003, pag. 37).
 –
+
+Direttiva 95/50/CE del Consiglio, del 6 ottobre 1995, sull’adozione di procedure uniformi in materia di controllo dei trasporti su strada di merci pericolose (GU L 249 del 17.10.1995, pag. 35), modificata da ultimo dalla direttiva 2004/112/CE della Commissione del 13 dicembre 2004 (GU L 367 del
+14.12.2004, pag. 23).
 
 –
 
-–
+Direttiva 2009/40/CE del Parlamento europeo e del Consiglio, del 6 maggio
+2009, concernente il controllo tecnico dei veicoli a motore e dei loro rimorchi (rifusione) (GU L 141 del 6.6.2009, pag. 12).
 
 –
 
-–
-
-–
-
-–
-–
-
-–
-
-–
-
-Regolamento (CE) n. 2411/98 del Consiglio, del 3 novembre 1998,
-relativo al riconoscimento intracomunitario del segno distintivo dello
-Stato membro di immatricolazione dei veicoli a motore e dei loro
-rimorchi (GU L 299 del 10.11.1998, pag. 1).
-Direttiva 91/542/CEE del Consiglio, del 1° ottobre 1991, che modifica
-la direttiva 88/77/CEE concernente il ravvicinamento delle legislazioni
-degli Stati membri relative ai provvedimenti da prendere contro l’emissione di gas inquinanti prodotti dai motori ad accensione spontanea
-destinati alla propulsione di veicoli (GU L 295 del 25.10.1991, pag. 1).
-Direttiva 92/6/CEE del Consiglio, del 10 febbraio 1992, concernente il
-montaggio e l’impiego di limitatori di velocità per talune categorie di
-autoveicoli nella Comunità (GU L 57 del 23.2.1992, pag. 27), modificata da ultimo dalla direttiva 2002/85/CE del Parlamento europeo e del
-Consiglio del 5 novembre 2002 (GU L 327 del 4.12.2002, pag. 8).
-Direttiva 92/24/CEE del Consiglio, del 31 marzo 1992, relativa ai
-dispositivi di limitazione della velocità o sistemi analoghi di limitazione
-della velocità montati a bordo di talune categorie di veicoli a motore
-(GU L 129 del 14.5.1992, pag. 154).
-Direttiva 92/97/CEE del Consiglio, del 10 novembre 1992, che modifica la direttiva 70/157/CEE concernente il ravvicinamento delle
-legislazioni degli Stati membri relative al livello sonoro ammissibile
-e al dispositivo di scappamento dei veicoli a motore (GU L 371 del
-19.12.1992, pag. 1).
-Direttiva 96/53/CE del Consiglio, del 25 luglio 1996, che stabilisce, per
-taluni veicoli stradali che circolano nella Comunità, le dimensioni massime autorizzate nel traffico nazionale e internazionale e i pesi massimi
-autorizzati nel traffico internazionale (GU L 235 del 17.9.1996,
-pag. 59), modificata da ultimo dalla direttiva 2002/7/CE del Parlamento
-europeo e del Consiglio del 18 febbraio 2002 (GU L 67 del 9.3.2002,
-pag. 47).
-Direttiva 2000/30/CE del Parlamento europeo e del Consiglio, del
-6 giugno 2000, relativa ai controlli tecnici su strada dei veicoli commerciali circolanti nella Comunità (GU L 203 del 10.8.2000, pag. 1).
-Direttiva 2003/20/CE del Parlamento europeo e del Consiglio,
-dell’8 aprile 2003, che modifica la direttiva 91/671/CEE del Consiglio
-per il ravvicinamento delle legislazioni degli Stati membri relative
-all’uso obbligatorio delle cinture di sicurezza sugli autoveicoli di peso
-inferiore a 3,5 tonnellate (GU L 115 del 9.5.2003, pag. 63).
-Direttiva 2003/26/CE della Commissione, del 3 aprile 2003, che adegua
-al progresso tecnico la direttiva 2000/30/CE del Parlamento europeo e
-del Consiglio relativamente ai limitatori di velocità e alle emissioni di
-gas di scarico dei veicoli commerciali (GU L 90 dell’8.4.2003, pag. 37).
-Direttiva 95/50/CE del Consiglio, del 6 ottobre 1995, sull’adozione di
-procedure uniformi in materia di controllo dei trasporti su strada di
+Direttiva 2008/68/CE del Parlamento europeo e del Consiglio, del
+24 settembre 2008, relativa al trasporto interno di merci pericolose (GU L
+260 del 30.9.2008, pag. 13).
+Ai fini della Convenzione, le disposizioni della direttiva sono modificate
+come segue:
+1. Trasporto su strada
+Deroghe per la Svizzera ai sensi dell’articolo 6 paragrafo 2 lettera a) della
+direttiva 2008/68/CE del 24 settembre 2008 relativa al trasporto interno di
+merci pericolose
+RO-a-CH-1
+Oggetto: trasporto di combustibile diesel e gasolio per riscaldamento con
+numero ONU 1202 in container cisterna.
+Riferimento all’allegato I capo I.1 della presente direttiva: 1.1.3.6 e 6.8.
+Contenuto dell’allegato della direttiva: esenzioni relative alle quantità trasportate per unità di trasporto, norme relative alla costruzione di cisterne.
+Contenuto della normativa nazionale: container cisterna non costruiti ai sensi
+del punto 6.8 ma secondo la normativa nazionale, con una capacità pari o inferiore a 1210 l e che sono utilizzati per il trasporto di gasolio da riscaldamento o combustibile diesel con numero ONU 1202 possono beneficiare
+delle esenzioni di cui al punto 1.1.3.6 dell’ADR.
+Riferimento iniziale alla normativa nazionale: appendice 1 punti 1.1.3.6.3
+(b) e 6.14 dell’ordinanza sul trasporto di merci pericolose su strada (SDR;
+RS 741.621).
+Data di scadenza: 1° gennaio 2017.
+RO-a-CH-2
+Oggetto: esenzione dall’obbligo di detenere un documento di trasporto per
+determinate quantità di merci pericolose come specificato al punto 1.1.3.6
+dell’ADR.
+Riferimento all’allegato I capo I.1 della presente direttiva: 1.1.3.6 e 5.4.1.
 159
 
 0.632.31
 
-–
-–
-
 Tariffe doganali
 
-merci pericolose (GU L 249 del 17.10.1995, pag. 35), modificata da
-ultimo dalla direttiva 2004/112/CE della Commissione del 13 dicembre
-2004 (GU L 367 del 14.12.2004, pag. 23).
-Direttiva 2009/40/CE del Parlamento europeo e del Consiglio, del
-6 maggio 2009, concernente il controllo tecnico dei veicoli a motore e
-dei loro rimorchi (rifusione) (GU L 141 del 6.6.2009, pag. 12).
-Direttiva 2008/68/CE del Parlamento europeo e del Consiglio, del
-24 settembre 2008, relativa al trasporto interno di merci pericolose (GU
-L 260 del 30.9.2008, pag. 13).
-
-Ai fini della Convenzione, le disposizioni della direttiva sono modificate
-come segue:
-
-1. Trasporto su strada
-Deroghe per la Svizzera ai sensi dell’articolo 6 paragrafo 2 lettera a) della direttiva
-2008/68/CE del 24 settembre 2008 relativa al trasporto interno di merci pericolose
-RO-a-CH-1
-Oggetto: trasporto di combustibile diesel e gasolio per riscaldamento con numero
-ONU 1202 in container cisterna.
-Riferimento all’allegato I capo I.1 della presente direttiva: 1.1.3.6 e 6.8.
-Contenuto dell’allegato della direttiva: esenzioni relative alle quantità trasportate per
-unità di trasporto, norme relative alla costruzione di cisterne.
-Contenuto della normativa nazionale: container cisterna non costruiti ai sensi del
-punto 6.8 ma secondo la normativa nazionale, con una capacità pari o inferiore
-a 1210 l e che sono utilizzati per il trasporto di gasolio da riscaldamento o combustibile diesel con numero ONU 1202 possono beneficiare delle esenzioni di cui al
-punto 1.1.3.6 dell’ADR.
-Riferimento iniziale alla normativa nazionale: appendice 1 punti 1.1.3.6.3 (b) e 6.14
-dell’ordinanza sul trasporto di merci pericolose su strada (SDR; RS 741.621).
-Data di scadenza: 1° gennaio 2017.
-RO-a-CH-2
-Oggetto: esenzione dall’obbligo di detenere un documento di trasporto per determinate quantità di merci pericolose come specificato al punto 1.1.3.6 dell’ADR.
-Riferimento all’allegato I capo I.1 della presente direttiva: 1.1.3.6 e 5.4.1.
 Contenuto dell’allegato della direttiva: obbligo di documento di trasporto.
-Contenuto della normativa nazionale: il trasporto di container vuoti non puliti appartenenti alla categoria di trasporto 4 e di bombole di gas vuote o piene per apparecchi
-respiratori (per interventi di emergenza o come attrezzature per immersioni), in
-quantità non superiori ai limiti di cui al punto 1.1.3.6, non è soggetto all’obbligo di
-detenere un documento di trasporto di cui al punto 5.4.1.
+Contenuto della normativa nazionale: il trasporto di container vuoti non puliti appartenenti alla categoria di trasporto 4 e di bombole di gas vuote o piene
+per apparecchi respiratori (per interventi di emergenza o come attrezzature
+per immersioni), in quantità non superiori ai limiti di cui al punto 1.1.3.6,
+non è soggetto all’obbligo di detenere un documento di trasporto di cui al
+punto 5.4.1.
+Riferimento iniziale alla normativa nazionale: appendice 1 punto 1.1.3.6.3 c)
+dell’ordinanza sul trasporto di merci pericolose su strada (SDR;
+RS 741.621).
+Data di scadenza: 1° gennaio 2017.
+RO-a-CH-3
+Oggetto: trasporto di cisterne vuote non pulite da parte di aziende che servono strutture di stoccaggio per liquidi pericolosi per l’acqua.
+Riferimento all’allegato I capo I.1 della presente direttiva: 6.5, 6.8, 8.2 e 9.
+Contenuto dell’allegato della direttiva: costruzione, equipaggiamento e ispezione di cisterne e veicoli; formazione dei conducenti.
+Contenuto della normativa nazionale: i veicoli e cisterne/container vuoti non
+puliti, utilizzati da imprese che forniscono assistenza a impianti di stoccaggio di liquidi pericolosi per l’acqua per contenere liquidi mentre le cisterne
+fisse sono sottoposte ad interventi di assistenza, non sono soggetti agli obblighi di costruzione, equipaggiamento e ispezione né agli obblighi in materia di etichettatura e marcatura con pannello arancione previste dall’ADR.
+Sono soggetti a obblighi speciali in materia di etichettatura e identificazione
+e non è obbligatorio che il conducente abbia seguito la formazione di cui al
+punto 8.2.
+Riferimento iniziale alla normativa nazionale: appendice 1 punto
+1.1.3.6.3.10 dell’ordinanza sul trasporto di merci pericolose su strada (SDR;
+RS 741.621).
+Data di scadenza: 1° gennaio 2017.
+Deroghe per la Svizzera ai sensi dell’articolo 6 paragrafo 2 lettera b) punto i)
+della direttiva 2008/68/CE del 24 settembre 2008, relativa al trasporto interno di merci pericolose.
+RO-bi-CH-1
+Oggetto: trasporto di rifiuti domestici contenenti merci pericolose a impianti
+per lo smaltimento dei rifiuti.
+Riferimento all’allegato I capo I.1 della presente direttiva: 2, 4.1.10, 5.2 e
+5.4.
+Contenuto dell’allegato della direttiva: classificazione, imballaggio combinato, etichettatura e indicazioni poste sull’imballaggio, documentazione.
+
 160
 
 AELS. Conv. istitutiva
 
 0.632.31
 
-Riferimento iniziale alla normativa nazionale: appendice 1 punto 1.1.3.6.3 c)
-dell’ordinanza sul trasporto di merci pericolose su strada (SDR; RS 741.621).
+Contenuto della normativa nazionale: le norme contengono disposizioni relative alla classificazione semplificata di rifiuti domestici contenenti merci
+pericolose (domestiche) svolta da un esperto riconosciuto dall’autorità competente, all’uso di recipienti adeguati e alla formazione del conducente. I rifiuti domestici che non possono essere classificati dall’esperto possono essere trasportati presso un centro di trattamento in piccole quantità identificate
+per imballaggio e unità di trasporto.
+Riferimento iniziale alla normativa nazionale: appendice 1 punto 1.1.3.7
+dell’ordinanza sul trasporto di merci pericolose su strada (SDR; RS
+741.621).
+Commenti: queste norme si applicano solo al trasporto di rifiuti domestici
+contenenti merci pericolose tra i siti pubblici per il trattamento e gli impianti
+per lo smaltimento dei rifiuti.
 Data di scadenza: 1° gennaio 2017.
-RO-a-CH-3
-Oggetto: trasporto di cisterne vuote non pulite da parte di aziende che servono
-strutture di stoccaggio per liquidi pericolosi per l’acqua.
-Riferimento all’allegato I capo I.1 della presente direttiva: 6.5, 6.8, 8.2 e 9.
-Contenuto dell’allegato della direttiva: costruzione, equipaggiamento e ispezione di
-cisterne e veicoli; formazione dei conducenti.
-Contenuto della normativa nazionale: i veicoli e cisterne/container vuoti non puliti,
-utilizzati da imprese che forniscono assistenza a impianti di stoccaggio di liquidi
-pericolosi per l’acqua per contenere liquidi mentre le cisterne fisse sono sottoposte
-ad interventi di assistenza, non sono soggetti agli obblighi di costruzione, equipaggiamento e ispezione né agli obblighi in materia di etichettatura e marcatura con
-pannello arancione previste dall’ADR. Sono soggetti a obblighi speciali in materia
-di etichettatura e identificazione e non è obbligatorio che il conducente abbia seguito
-la formazione di cui al punto 8.2.
-Riferimento iniziale alla normativa nazionale: appendice 1 punto 1.1.3.6.3.10
-dell’ordinanza sul trasporto di merci pericolose su strada (SDR; RS 741.621).
+RO-bi-CH-2
+Oggetto: trasporto per la restituzione di fuochi d’artificio
+Riferimento all’allegato I capo I.1 della presente direttiva: 2.1.2 e 5.4.
+Contenuto dell’allegato della direttiva: classificazione e documentazione.
+Contenuto della normativa nazionale: allo scopo di facilitare il trasporto per
+la restituzione di fuochi d’artificio con numeri ONU 0335, 0336 e 0337 dai
+dettaglianti ai fornitori, sono previste esenzioni relative all’indicazione della
+massa netta e della classificazione del prodotto sul documento di trasporto.
+Riferimento iniziale alla normativa nazionale: appendice 1 punto 1.1.3.8
+dell’ordinanza sul trasporto di merci pericolose su strada (SDR; RS
+741.621).
+Commenti: il controllo dettagliato del contenuto esatto di ogni elemento invenduto in ogni confezione è praticamente impossibile per i prodotti destinati alla vendita al dettaglio.
 Data di scadenza: 1° gennaio 2017.
-Deroghe per la Svizzera ai sensi dell’articolo 6 paragrafo 2 lettera b) punto i) della
-direttiva 2008/68/CE del 24 settembre 2008, relativa al trasporto interno di merci
-pericolose.
-RO-bi-CH-1
-Oggetto: trasporto di rifiuti domestici contenenti merci pericolose a impianti per lo
-smaltimento dei rifiuti.
-Riferimento all’allegato I capo I.1 della presente direttiva: 2, 4.1.10, 5.2 e 5.4.
-Contenuto dell’allegato della direttiva: classificazione, imballaggio combinato,
-etichettatura e indicazioni poste sull’imballaggio, documentazione.
-Contenuto della normativa nazionale: le norme contengono disposizioni relative alla
-classificazione semplificata di rifiuti domestici contenenti merci pericolose (domestiche) svolta da un esperto riconosciuto dall’autorità competente, all’uso di recipienti adeguati e alla formazione del conducente. I rifiuti domestici che non possono
-essere classificati dall’esperto possono essere trasportati presso un centro di trattamento in piccole quantità identificate per imballaggio e unità di trasporto.
-Riferimento iniziale alla normativa nazionale: appendice 1 punto 1.1.3.7 dell’ordinanza sul trasporto di merci pericolose su strada (SDR; RS 741.621).
-
+RO-bi-CH-3
+Oggetto: certificato di formazione ADR per i viaggi compiuti al fine di trasportare veicoli guasti, di svolgere riparazioni, di acquisire esperienza nella
+guida di cisterne/ container e per i viaggi compiuti su veicoli cisterna da
+esperti responsabili dell’esame del veicolo in questione.
+Riferimento all’allegato I capo I.1 della presente direttiva: 8.2.1.
+Contenuto dell’allegato della direttiva: i conducenti dei veicoli devono seguire appositi corsi di formazione.
+Contenuto della normativa nazionale: la formazione e i certificati ADR non
+sono richiesti nel caso di viaggi finalizzati a trasportare veicoli guasti o per
+eseguire prove relative alle riparazioni, viaggi effettuati su veicoli cisterna
 161
 
 0.632.31
 
 Tariffe doganali
 
-Commenti: queste norme si applicano solo al trasporto di rifiuti domestici contenenti
-merci pericolose tra i siti pubblici per il trattamento e gli impianti per lo smaltimento
-dei rifiuti.
-Data di scadenza: 1° gennaio 2017.
-RO-bi-CH-2
-Oggetto: trasporto per la restituzione di fuochi d’artificio
-Riferimento all’allegato I capo I.1 della presente direttiva: 2.1.2 e 5.4.
-Contenuto dell’allegato della direttiva: classificazione e documentazione.
-Contenuto della normativa nazionale: allo scopo di facilitare il trasporto per la
-restituzione di fuochi d’artificio con numeri ONU 0335, 0336 e 0337 dai dettaglianti
-ai fornitori, sono previste esenzioni relative all’indicazione della massa netta e della
-classificazione del prodotto sul documento di trasporto.
-Riferimento iniziale alla normativa nazionale: appendice 1 punto 1.1.3.8 dell’ordinanza sul trasporto di merci pericolose su strada (SDR; RS 741.621).
-Commenti: il controllo dettagliato del contenuto esatto di ogni elemento invenduto
-in ogni confezione è praticamente impossibile per i prodotti destinati alla vendita al
-dettaglio.
-Data di scadenza: 1° gennaio 2017.
-RO-bi-CH-3
-Oggetto: certificato di formazione ADR per i viaggi compiuti al fine di trasportare
-veicoli guasti, di svolgere riparazioni, di acquisire esperienza nella guida di cisterne/
-container e per i viaggi compiuti su veicoli cisterna da esperti responsabili
-dell’esame del veicolo in questione.
-Riferimento all’allegato I capo I.1 della presente direttiva: 8.2.1.
-Contenuto dell’allegato della direttiva: i conducenti dei veicoli devono seguire
-appositi corsi di formazione.
-Contenuto della normativa nazionale: la formazione e i certificati ADR non sono
-richiesti nel caso di viaggi finalizzati a trasportare veicoli guasti o per eseguire prove
-relative alle riparazioni, viaggi effettuati su veicoli cisterna per acquisire esperienza
-in questo campo e viaggi compiuti da esperti responsabili dell’esame del veicolo
-cisterna.
-Riferimento iniziale alla normativa nazionale: istruzioni del 30 settembre 2008 del
-Dipartimento federale dell’ambiente, dei trasporti, dell’energia e della comunicazione (DATEC) sul trasporto su strada di merci pericolose.
-Commenti: in alcuni casi i veicoli guasti o sottoposti a riparazioni e i veicoli cisterna
-che vengono preparati per un’ispezione tecnica o sottoposti a controlli durante tale
-ispezione contengono ancora merci pericolose.
+per acquisire esperienza in questo campo e viaggi compiuti da esperti responsabili dell’esame del veicolo cisterna.
+Riferimento iniziale alla normativa nazionale: istruzioni del 30 settembre
+2008 del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
+della comunicazione (DATEC) sul trasporto su strada di merci pericolose.
+Commenti: in alcuni casi i veicoli guasti o sottoposti a riparazioni e i veicoli
+cisterna che vengono preparati per un’ispezione tecnica o sottoposti a controlli durante tale ispezione contengono ancora merci pericolose.
 Le disposizioni di cui ai punti 1.3. e 8.2.3 rimangono di applicazione.
 Data di scadenza: 1° gennaio 2017.
+2. Trasporto ferroviario
+Deroghe per la Svizzera ai sensi dell’articolo 6 paragrafo 2 lettera a) della
+direttiva 2008/68/CE del 24 settembre 2008 relativa al trasporto interno di
+merci pericolose
+RA-a-CH-1
+Oggetto: trasporto di combustibile diesel e gasolio per riscaldamento con
+numero ONU 1202 in container cisterna.
+Riferimento all’allegato II capo II.1 della presente direttiva: 6.8.
+Contenuto dell’allegato della direttiva: norme relative alla costruzione delle
+cisterne.
+Contenuto della normativa nazionale: sono autorizzati i container cisterna
+non costruiti ai sensi del punto 6.8 ma secondo la normativa nazionale, con
+una capacità pari o inferiore a 1210 l e che sono utilizzati per il trasporto di
+gasolio da riscaldamento o combustibile diesel con numero ONU 1202.
+Riferimento iniziale alla normativa nazionale: allegato all’ordinanza del
+DATEC del 3 dicembre 1996 relativa al trasporto di merci pericolose per
+ferrovia e tramite impianti di trasporto a fune (RSD; RS 742.401.6) e appendice 1 capitolo 6.14 dell’ordinanza relativa al trasporto di merci pericolose
+su strada (SDR; RS 741.621).
+Data di scadenza: 1° gennaio 2017.
+RA-a-CH-2
+Oggetto: obbligo di documento di trasporto.
+Riferimento all’allegato II capo II.1 della presente direttiva: 5.4.1.1.1.
+Contenuto dell’allegato della direttiva: informazioni di carattere generale richieste nel documento di trasporto.
+Contenuto della normativa nazionale: uso di un termine collettivo nel documento di trasporto e di un elenco allegato contenente le informazioni obbligatorie come stabilito sopra.
+
 162
 
 AELS. Conv. istitutiva
 
 0.632.31
 
-2. Trasporto ferroviario
-Deroghe per la Svizzera ai sensi dell’articolo 6 paragrafo 2 lettera a) della direttiva
-2008/68/CE del 24 settembre 2008 relativa al trasporto interno di merci pericolose
-RA-a-CH-1
-Oggetto: trasporto di combustibile diesel e gasolio per riscaldamento con numero
-ONU 1202 in container cisterna.
-Riferimento all’allegato II capo II.1 della presente direttiva: 6.8.
-Contenuto dell’allegato della direttiva: norme relative alla costruzione delle cisterne.
-Contenuto della normativa nazionale: sono autorizzati i container cisterna non
-costruiti ai sensi del punto 6.8 ma secondo la normativa nazionale, con una capacità
-pari o inferiore a 1210 l e che sono utilizzati per il trasporto di gasolio da riscaldamento o combustibile diesel con numero ONU 1202.
-Riferimento iniziale alla normativa nazionale: allegato all’ordinanza del DATEC del
-3 dicembre 1996 relativa al trasporto di merci pericolose per ferrovia e tramite
-impianti di trasporto a fune (RSD; RS 742.401.6) e appendice 1 capitolo 6.14
-dell’ordinanza relativa al trasporto di merci pericolose su strada (SDR; RS 741.621).
+Riferimento iniziale alla normativa nazionale: allegato all’ordinanza del
+DATEC del 3 dicembre 1996 relativa al trasporto di merci pericolose per
+ferrovia e tramite impianti di trasporto a fune (RSD; RS 742.401.6).
 Data di scadenza: 1° gennaio 2017.
-RA-a-CH-2
-Oggetto: obbligo di documento di trasporto.
-Riferimento all’allegato II capo II.1 della presente direttiva: 5.4.1.1.1.
-Contenuto dell’allegato della direttiva: informazioni di carattere generale richieste
-nel documento di trasporto.
-Contenuto della normativa nazionale: uso di un termine collettivo nel documento di
-trasporto e di un elenco allegato contenente le informazioni obbligatorie come
-stabilito sopra.
-Riferimento iniziale alla normativa nazionale: allegato all’ordinanza del DATEC
-del 3 dicembre 1996 relativa al trasporto di merci pericolose per ferrovia e tramite
-impianti di trasporto a fune (RSD; RS 742.401.6).
-Data di scadenza: 1° gennaio 2017.
+–
+
+Direttiva 2007/34/CE della Commissione, del 14 giugno 2007, che modifica,
+ai fini dell’adattamento al progresso tecnico, la direttiva 70/157/CEE del
+Consiglio relativa al livello sonoro ammissibile e al dispositivo di scappamento dei veicoli a motore, GU L 155 del 15.6.2007, pag. 49.
+Le disposizioni della direttiva si intendono adattate come in appresso:
+Al punto 4.2 dell’allegato II è aggiunto il seguente testo:
+«IS per Islanda
+FL per Liechtenstein
+16 per Norvegia».
+
+–
+
+Regolamento (CE) n. 595/2009 del Parlamento europeo e del Consiglio, del
+18 giugno 2009, relativo all’omologazione dei veicoli a motore e dei motori
+riguardo alle emissioni dei veicoli pesanti (euro VI) e all’accesso alle informazioni relative alla riparazione e alla manutenzione del veicolo e che modifica il regolamento (CE) n. 715/2007 e la direttiva 2007/46/CE e che abroga
+le direttive 80/1269/CEE, 2005/55/CE e 2005/78/CE, GU L 188 del
+18.7.2009, pag. 1.
+
+–
+
+Regolamento (UE) n. 582/2011 della Commissione, del 25 maggio 2011,
+recante attuazione e modifica del regolamento (CE) n. 595/2009 del Parlamento europeo e del Consiglio per quanto riguarda le emissioni dei veicoli
+pesanti (Euro VI) e recante modifica degli allegati I e III della direttiva
+2007/46/CE del Parlamento europeo e del Consiglio, GU L 167 del
+25.6.2011, pag. 1.
+Le disposizioni del regolamento si intendono adattate come in appresso:
+Al punto 3.2.1 dell’allegato I e al punto 3.2 dell’allegato XI è aggiunto
+il seguente testo:
+«IS per Islanda
+FL per Liechtenstein
+16 per Norvegia».
 
 Sezione 4:
 –
@@ -9046,18 +9098,299 @@ Direttiva 91/440/CEE del Consiglio, del 29 luglio 1991, relativa allo sviluppo d
 
 Tariffe doganali
 
-Sezione 5:
 –
+
+Direttiva 2004/49/CE del Parlamento europeo e del Consiglio, del 29 aprile
+2004, relativa alla sicurezza delle ferrovie comunitarie e recante modifica
+della direttiva 95/18/CE del Consiglio relativa alle licenze delle imprese ferroviarie e della direttiva 2001/14/CE relativa alla ripartizione della capacità
+di infrastruttura ferroviaria, all’imposizione dei diritti per l’utilizzo
+dell’infrastruttura ferroviaria e alla certificazione di sicurezza (direttiva sulla
+sicurezza delle ferrovie) (GU L 164 del 30.4.2004, pag. 44), modificata da
+ultimo dalla direttiva 2009/149/CE della Commissione, del 27 novembre
+2009, GU L 313 del 28.11.2009, p. 65.
+
+–
+
+Regolamento (CE) n. 62/2006 della Commissione, del 23 dicembre 2005,
+relativo alla specifica tecnica di interoperabilità (STI) per il sottosistema
+Applicazioni telematiche per il trasporto merci del sistema ferroviario transeuropeo convenzionale (GU L 13 del 18.1.2006, pag. 1), modificato dal regolamento (UE) n. 328/2012 della Commissione, del 17 aprile 2012 recante
+modifica al regolamento (CE) n. 62/2006 della Commissione, del 23 dicembre 2005, relativo alla specifica tecnica di interoperabilità (STI) per il sottosistema Applicazioni telematiche per il trasporto merci del sistema ferroviario transeuropeo convenzionale, GU L 106 del 18.04.2012, pag. 14.
+
+–
+
+Regolamento (CE) n. 653/2007 della Commissione, del 13 giugno 2007
+sull’uso di un formato europeo comune per i certificati di sicurezza e i relativi modelli di domanda conformemente all’articolo 10 della direttiva
+2004/49/CE del Parlamento europeo e del Consiglio e sulla validità dei certificati di sicurezza rilasciati nell’ambito della direttiva 2001/14/CE del Parlamento europeo e del Consiglio (GU L 153 del 14.6.2007, pag. 9), modificato dal regolamento (UE) n. 445/2011 della Commissione, del 10 maggio
+2011, GU L 122 dell’11.05.2011, pag. 22.
+
+–
+
+Decisione 2007/756/CE della Commissione, del 9 novembre 2007, che adotta una specifica comune per il registro di immatricolazione nazionale di cui
+all’articolo 14, paragrafi 4 e 5, delle direttive 96/48/CE e 2001/16/CE (GU L
+305 del 23.11.2007, pag. 30), modificata dalla decisione 2011/107/UE della
+Commissione, del 10 febbraio 2011, GU L 43 del 17.02.2011, pag. 33.
+
+–
+
+Direttiva 2008/57/CE del Parlamento europeo e del Consiglio, del 17 giugno
+2008, relativa all’interoperabilità del sistema ferroviario comunitario (riveduta) (GU L 191 del 18.7.2008, pag. 1), modificata da ultimo dalla direttiva
+2013/9/UE della Commissione, dell’11 marzo 2013, GU L 68 del
+12.03.2013, pag. 55.
+
+–
+
+Decisione 2008/163/CE della Commissione, del 20 dicembre 2007, relativa
+alla specifica tecnica di interoperabilità concernente la «sicurezza nelle gallerie ferroviarie» nel sistema ferroviario transeuropeo convenzionale e ad alta velocità (GU L 64 del 7.3.2008, pag. 1), modificata da ultimo dalla decisione 2012/464/UE della Commissione, del 23 luglio 2012, GU L 217 del
+14.08.2012, pag. 20.
+
+–
+
+Decisione 2008/164/CE della Commissione, del 21 dicembre 2007, relativa
+ad una specifica tecnica di interoperabilità concernente le «persone a mobilità ridotta» nel sistema ferroviario transeuropeo convenzionale e ad alta velo-
 
 164
 
-Direttiva 2004/54/CE del Parlamento europeo e del Consiglio, del 29
-aprile 2004, relativa ai requisiti minimi di sicurezza per le gallerie della
-Rete stradale transeuropea (GU L 167 del 30.4.2004, pag. 39).
+AELS. Conv. istitutiva
 
 0.632.31
 
+cità (GU L 64 del 7.3.2008, pag. 72), modificata dalla decisione
+2012/464/UE della Commissione, del 23 luglio 2012, GU L 217 del
+14.08.2012, pag. 20.
+Le disposizioni della decisione si intendono adattate come in appresso:
+Alla fine della sezione 7.4.1.2 (Distanza dei marciapiedi) dell’allegato è
+aggiunto il seguente testo:
+Norvegia «P»
+41000
+bq0(inside) = 1670 + ——–
+R
+31000
+bq0(outside) = 1670 + ——–
+R
+–
+
+Decisione 2008/232/CE della Commissione, del 21 febbraio 2008, relativa a
+una specifica tecnica di interoperabilità per il sottosistema «materiale rotabile» del sistema ferroviario transeuropeo ad alta velocità (GU L 84 del
+26.3.2008, pag. 132), modificata dalla decisione 2012/464/UE della Commissione, del 23 luglio 2012, GU L 217 del 14.08.2012, pag. 20,.
+
+–
+
+Regolamento (CE) n. 352/2009 della Commissione, del 24 aprile 2009, relativo all’adozione di un metodo comune di determinazione e di valutazione
+dei rischi di cui all’articolo 6, paragrafo 3, lettera a), della direttiva
+2004/49/CE del Parlamento europeo e del Consiglio, GU L 108 del
+29.04.2009, pag. 4.
+
+–
+
+Decisione 2010/713/UE della Commissione, del 9 novembre 2010, concernente i moduli per le procedure di valutazione della conformità, dell’idoneità
+all’impiego e della verifica CE da utilizzare per le specifiche tecniche di interoperabilità adottate nell’ambito della direttiva 2008/57/CE del Parlamento
+europeo e del Consiglio, GU L 319 del 4.12.2010, pag. 1.
+
+–
+
+Regolamento (UE) n. 1158/2010 della Commissione, del 9 dicembre 2010,
+relativo a un metodo di sicurezza comune per valutare la conformità ai requisiti di ottenimento di certificati di sicurezza della rete ferroviaria, GU L
+326 del 10.12.2010, pag. 11.
+
+–
+
+Regolamento (UE) n. 1169/2010 della Commissione, del 10 dicembre 2010,
+concernente un metodo di sicurezza comune per la valutazione della conformità ai requisiti per ottenere un’autorizzazione di sicurezza per
+l’infrastruttura ferroviaria, GU L 327 dell’11.12.2010, pag. 13.
+
+–
+
+Regolamento (UE) n. 201/2011 della Commissione, del 1o marzo 2011, relativo al modello di dichiarazione di conformità a un tipo autorizzato di veicolo ferroviario, GU L 57 del 2.03.2011, pag. 8.
+
+165
+
+0.632.31
+–
+
+Tariffe doganali
+
+Decisione 2011/229/UE della Commissione, del 4 aprile 2011, relativa alla
+specifica tecnica di interoperabilità riguardante il sottosistema «Materiale
+rotabile – Rumore» del sistema ferroviario transeuropeo convenzionale (GU
+L 99, del 13.04.2011, pag. 1), modificata dalla decisione 2012/464/UE della
+Commissione, del 23 luglio 2012, GU L 217 del 14.08.2012, pag. 20.
+Le disposizioni della decisione si intendono adattate come in appresso:
+Al punto 7.7.2.4 dell’allegato alla decisione le parole «e Norvegia»
+sono aggiunte dopo la parola «Lituania».
+
+–
+
+Decisione 2011/274/UE della Commissione, del 26 aprile 2011, relativa a
+una specifica tecnica di interoperabilità per il sottosistema «Energia» del
+sistema ferroviario transeuropeo convenzionale (GU L 126 del 14.5.2011,
+pag. 1), modificata dalla decisione 2012/464/UE della Commissione, del 23
+luglio 2012, GU L 217 del 14.08.2012, pag. 20.
+
+–
+
+Decisione 2011/275/UE della Commissione, del 26 aprile 2011, relativa a
+una specifica tecnica di interoperabilità per il sottosistema «Infrastruttura»
+del sistema ferroviario transeuropeo convenzionale (GU L 126 del
+14.05.2011, pag. 53), modificata dalla decisione 2012/464/UE della Commissione, del 23 luglio 2012, GU L 217 del 14.08.2012, pag. 20.
+
+–
+
+Decisione 2011/291/UE della Commissione, del 26 aprile 2011, relativa ad
+una specifica tecnica di interoperabilità per il sottosistema «Locomotive e
+materiale rotabile per il trasporto di passeggeri» del sistema ferroviario transeuropeo convenzionale (GU L 139 del 26.05.2011, pag. 1) modificata da ultimo dalla decisione 2012/464/UE della Commissione, del 23 luglio 2012,
+GU L 217 del 14.08.2012, pag. 20.
+Le disposizioni della decisione si intendono adattate come in appresso:
+(a) alla sezione 7.3.2.3 dell’allegato alla decisione è aggiunto il seguente
+testo:
+«Caso specifico Norvegia
+(«P») Per ottenere l’accesso illimitato alla rete norvegese le unità devono rispettare la sagoma cinematica NO1. Le linee che accettano sagome
+più larghe sono specificate nella dichiarazione relativa alla rete.
+Ciò non impedisce l’accesso alla rete nazionale del materiale rotabile
+conforme alla STI.»
+(b) dopo la sezione 7.3.2.13 dell’allegato alla decisione è inserita la seguente sezione:
+«7.3.2.13bis Fattore di potenza (4.2.8.2.6)
+Caso specifico Norvegia
+(«P») Per la circolazione senza restrizioni sulla rete norvegese si applica quanto segue ai mezzi di trazione elettrici:
+– il fattore di potenza capacitivo non deve essere inferiore a 0,95 per
+tensioni alla linea di contatto superiori a 16,5 Kv quando la motrice sta attivamente consumando potenza,
+– il potere capacitivo non deve superare 60 KVAr quando la motrice
+rigenera potenza,
+
+166
+
 AELS. Conv. istitutiva
+
+0.632.31
+
+–
+
+(c)
+
+(d)
+
+(e)
+
+(f)
+
+–
+
+il fattore di potenza induttivo non deve essere inferiore a 0.95 per
+tensioni alla linea di contatto inferiori a 16,5 Kv quando la motrice
+rigenera potenza.»
+alla sezione 7.3.2.16 dell’allegato alla decisione è aggiunto il seguente
+testo:
+«Caso specifico Norvegia
+(«T») Questo caso specifico si applica ad unità utilizzate su linee con
+un sistema catenario non ristrutturato. Nella dichiarazione relativa alla
+rete sono indicate le linee dotate di sistema catenario conforme alla STI.
+La geometria degli archetti del pantografo deve essere conforme a EN
+50367:2011 Figure B.6 (1 800 mm).»
+dopo la sezione 7.3.2.16 dell’allegato alla decisione è inserita la seguente sezione:
+«7.3.2.16bis Forza statica di contatto del pantografo (4.2.8.2.9.5)
+Caso specifico Norvegia
+(«P») Questo caso specifico si applica a unità utilizzate su linee con un
+sistema catenario non ristrutturato. Nella dichiarazione relativa alla rete
+sono indicate le linee dotate di sistema catenario conforme alla STI.
+A treno fermo i pantografi dovrebbero avere una forza statica di contatto pari a 55 N.»
+alla sezione 7.3.2.17 dell’allegato alla decisione è aggiunto il seguente
+testo:
+«Caso specifico Norvegia
+(«P») Questo caso specifico si applica ad unità utilizzate su linee
+con un sistema catenario non ristrutturato. Nella dichiarazione relativa alla rete sono indicate le linee dotate di sistema catenario
+conforme alla STI.
+Oltre ai requisiti della STI i pantografi devono essere conformi alla
+curva basata sulla seguente formula: Fm = 0,00097v2 + 55, con
+una tolleranza di ± 10 %.»
+alla sezione 7.4 dell’allegato alla decisione è aggiunto il seguente testo:
+«Caso specifico Norvegia
+(«P») Per ottenere l’accesso illimitato del materiale rotabile alla rete norvegese in condizioni atmosferiche invernali è necessario dimostrare che il materiale rotabile soddisfi i seguenti requisiti:
+– deve essere selezionata l’area temperatura T2 come specificata al punto 4.2.6.1.2,
+– devono essere selezionate le condizioni rigide di neve, ghiaccio e grandine specificate al punto 4.2.6.1.5. »
+
+Regolamento (UE) n. 445/2011 della Commissione, del 10 maggio 2011,
+relativo ad un sistema di certificazione dei soggetti responsabili della manutenzione di carri merci e che modifica il regolamento (CE) n. 653/2007, GU
+L 122 dell’11.05.2011, pag. 22.
+
+167
+
+0.632.31
+
+Tariffe doganali
+
+–
+
+Regolamento (UE) n. 454/2011 della Commissione, del 5 maggio 2011, relativo alle specifiche tecniche di interoperabilità per il sottosistema «applicazioni telematiche per i passeggeri» del sistema ferroviario transeuropeo (GU
+L 123 del 12.5.2011, pag. 11), modificato dal regolamento (UE) n. 665/2012
+della Commissione, del 20 luglio 2012, GU L 194 del 21.07.2012, pag. 1.
+
+–
+
+Decisione di esecuzione 2011/633/UE della Commissione, del 15 settembre
+2011, concernente le specifiche comuni del registro delle infrastrutture ferroviarie, GU L 256 del 01.10.2011, pag. 1.
+
+–
+
+Decisione di esecuzione 2011/665/UE della Commissione, del 4 ottobre
+2011, relativa al registro europeo dei tipi di veicoli ferroviari autorizzati, GU
+L 264 del 08.10.2011, pag. 32.
+
+–
+
+Decisione 2012/88/UE della Commissione, del 25 gennaio 2012, relativa alla specifica tecnica di interoperabilità per il sottosistema «controllocomando e segnalamento» del sistema ferroviario transeuropeo, GU L 51 del
+23.02.2012, pag. 1.
+
+–
+
+Decisione 2012/757/UE della Commissione, del 14 novembre 2012, relativa
+alla specifica tecnica di interoperabilità per il sottosistema «Esercizio e gestione del traffico» del sistema ferroviario nell’Unione europea e che modifica la decisione 2007/756/CE, GU L 345 del 15.12.2012, pag. 1.
+
+–
+
+Regolamento (UE) n. 1077/2012 della Commissione, del 16 novembre 2012,
+relativo a un metodo di sicurezza comune per la supervisione da parte delle
+autorità nazionali preposte alla sicurezza dopo il rilascio di un certificato di
+sicurezza o di un’autorizzazione di sicurezza, GU L 320 del 17.11.2012,
+pag. 3.
+
+–
+
+Regolamento (UE) n. 1078/2012 della Commissione, del 16 novembre 2012,
+relativo a un metodo di sicurezza comune per il monitoraggio che devono
+applicare le imprese ferroviarie, i gestori dell’infrastruttura che hanno ottenuto un certificato di sicurezza o un’autorizzazione di sicurezza e i soggetti
+responsabili della manutenzione, GU L 320 del 17.12.2012, pag. 8.
+
+–
+
+Regolamento (UE) n. 321/2013 della Commissione, del 13 marzo 2013, relativo alla specifica tecnica di interoperabilità per il sottosistema «materiale
+rotabile – carri merci» del sistema ferroviario nell’Unione europea e che
+abroga la decisione 2006/861/CE della Commissione, GU L 104 del
+12.04.2013, pag. 1.
+Le disposizioni del regolamento si intendono adattate come in appresso:
+Al punto 7.4 dell’allegato al regolamento, le parole «e Norvegia» sono
+aggiunte dopo la parola «Svezia» e le parole «e norvegese» sono aggiunte dopo la parola «svedese».
+
+168
+
+AELS. Conv. istitutiva
+
+0.632.31
+
+Sezione 5:
+–
+
+Direttiva 2004/54/CE del Parlamento europeo e del Consiglio, del 29 aprile
+2004, relativa ai requisiti minimi di sicurezza per le gallerie della Rete stradale transeuropea (GU L 167 del 30.4.2004, pag. 39).
+
+–
+
+Direttiva 2008/96/CE del Parlamento europeo e del Consiglio, del 19 novembre 2008, sulla gestione della sicurezza delle infrastrutture stradali, GU
+L 319 del 29.11.2008, pag. 59.
+
+169
+
+0.632.31
+
+Tariffe doganali
 
 Allegato P – Appendice 2
 
@@ -9072,11 +9405,11 @@ supera 40 t e che percorrono una distanza di 300 km attraverso la catena alpina,
 di 300 CHF per un veicolo che non soddisfa le norme EURO, 240 CHF per un
 veicolo che soddisfa la norma EURO I e 210 CHF per un veicolo che rispetta almeno la norma EURO II.
 
-165
+170
 
 0.632.31
 
-Tariffe doganali
+AELS. Conv. istitutiva
 
 Allegato P – Appendice 3
 
@@ -9086,7 +9419,7 @@ Modello d’autorizzazione
 (Testo redatto nella lingua ufficiale o in una delle lingue ufficiali dello Stato AELS
 che rilascia l’autorizzazione)
 Stato che rilascia l’autorizzazione
-Sigla distintiva dello Stato66
+Sigla distintiva dello Stato65
 
 Denominazione dell’autorità o
 dell’organismo competente
@@ -9098,9 +9431,9 @@ La presente autorizzazione permette a
 ......................................................................................................................................
 ......................................................................................................................................
 di effettuare, su tutte le relazioni di traffico, per i tragitti o parti di tragitti effettuati
-sul territorio della Comunità europea, dell’Islanda, del Liechtenstein e della Norvegia67 trasporti internazionali di merci su strada per conto terzi secondo la definizione
+sul territorio della Comunità europea, dell’Islanda, del Liechtenstein e della Norvegia66 trasporti internazionali di merci su strada per conto terzi secondo la definizione
 del regolamento (CEE) n. 881/92 del Consiglio, del 26 marzo 1992 adeguato agli
-obiettivi dell’Accordo sullo Spazio economico europeo68 (Accordo SEE), e conformemente alle disposizioni generali della presente autorizzazione.
+obiettivi dell’Accordo sullo Spazio economico europeo67 (Accordo SEE), e conformemente alle disposizioni generali della presente autorizzazione.
 Osservazioni particolari:
 ......................................................................................................................................
 ......................................................................................................................................
@@ -9108,23 +9441,23 @@ Osservazioni particolari:
 ......................................................................................................................................
 La presente autorizzazione è valida dal ...................................... al ............................
 Rilasciata a......................................................................., il .......................................
-.................................................................................................................................. 69
+.................................................................................................................................. 68
 
+65
 66
 67
 68
-69
-
-166
 
 Sigla distintiva del Paese: IS (Islanda), FL (Liechtenstein), N (Norvegia).
 Designati di seguito «Stati dell’AELS».
 FF 1992 IV 481
 Firma e timbro dell’autorità o organismo competente che rilascia l’autorizzazione.
 
-AELS. Conv. istitutiva
+171
 
 0.632.31
+
+Tariffe doganali
 
 (Seconda pagina dell’autorizzazione)
 La presente autorizzazione è rilasciata a norma del regolamento (CEE) n. 881/92 del
@@ -9165,7 +9498,7 @@ abbia omesso di osservare tutte le condizioni cui è soggetto l’uso dell’aut
 abbia fornito informazioni inesatte circa i dati richiesti per il rilascio o il rinnovo dell’autorizzazione.
 
 L’originale dell’autorizzazione deve essere conservato dall’impresa di trasporto.
-Una copia certificata conforme dell’autorizzazione deve trovarsi a bordo del veicolo70.
+Una copia certificata conforme dell’autorizzazione deve trovarsi a bordo del veicolo69.
 Nel caso di un veicolo combinato, essa deve accompagnare il veicolo a motore e si
 riferisce al veicolo combinato anche nel caso in cui il rimorchio o il semirimorchio
 non siano immatricolati o ammessi alla circolazione a nome del titolare dell’autorizzazione stessa o siano immatricolati o ammessi alla circolazione in un altro Stato
@@ -9173,32 +9506,32 @@ membro della CE o dell’AELS.
 L’autorizzazione deve essere esibita ogniqualvolta gli agenti preposti al controllo ne
 facciano richiesta.
 
-70
+69
+
+172
 
 Per «veicolo» s’intende un veicolo a motore immatricolato in uno Stato membro
 dell’AELS o un veicolo combinato di cui almeno il veicolo a motore sia immatricolato in
 uno Stato membro dell’AELS, adibiti esclusivamente al trasporto merci.
 
-167
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 Il titolare è tenuto a rispettare sul territorio di ogni Stato membro della CE o
 dell’AELS le disposizioni legislative, regolamentari e amministrative in vigore in
 tale Stato, in particolare quelle in materia di trasporto e di circolazione.
 
-168
+173
 
 0.632.31
 
-AELS. Conv. istitutiva
+Tariffe doganali
 
 Allegato P – Appendice 4
 
-Categorie di trasporti esonerate da qualsiasi sistema
-di licenza o autorizzazione
+Categorie di trasporti esonerate da qualsiasi sistema di licenza o
+autorizzazione
 1. I trasporti postali effettuati nell’ambito di un regime di servizio pubblico.
 2. I trasporti di veicoli danneggiati o da riparare.
 3. I trasporti di merci con autoveicoli il cui peso totale a carico autorizzato, compreso quello dei rimorchi, non superi 6 tonnellate o il cui carico utile autorizzato, compreso quello dei rimorchi, non superi 3,5 tonnellate.
@@ -9236,12 +9569,11 @@ le attività dell’impresa.
 
 5. I trasporti di medicinali, apparecchi e attrezzature mediche, nonché di altri articoli necessari in caso di soccorsi urgenti, soprattutto in caso di calamità naturali.
 
-169
+174
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
-
 Allegato P – Appendice 5
 
 Elenco delle disposizioni contenute negli accordi bilaterali
@@ -9249,23 +9581,24 @@ stradali conclusi fra i diversi Stati membri relativi al trasporto di
 merci nel traffico triangolare:
 –
 
-Accordo del 26 maggio 199871 fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone
+Accordo del 26 maggio 199870 fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone
 e di merci su strada
 Art. 4: trasporti di merci
 
-71
-
-170
+70
 
 RS 0.741.619.598
 
-AELS. Conv. istitutiva
+175
 
 0.632.31
+
+Tariffe doganali
+
 Allegato P – Appendice 6
 
-Esenzioni dal limite di peso e dal divieto di circolare la notte
-e la domenica:
+Esenzioni dal limite di peso e dal divieto di circolare la notte e la
+domenica:
 1. Esenzione dal limite di peso per il periodo che scade il 31 dicembre 2004
 Per viaggi che hanno origine all’estero a destinazione della zona svizzera vicina alla
 frontiera, così come definiti nell’appendice 10, (e viceversa), sono autorizzate eccezioni, senza versamento di corrispettivi in denaro, per merci di qualunque tipo fino
@@ -9318,30 +9651,30 @@ notte e, per motivi fondati, di domenica, vale a dire
 civile;
 – suini e pollame destinati alla macellazione;
 – latte fresco e prodotti lattiero-caseari deperibili;
-171
 
-0.632.31
+176
 
-Tariffe doganali
+AELS. Conv. istitutiva
 
 –
+–
+
+0.632.31
 
 materiale da circo, strumenti musicali di orchestre, accessori di teatro
 ecc.;
 quotidiani con articoli redazionali e invii postali spediti nel quadro del
 mandato legale di prestazione di servizi.
 
-–
-
 Per agevolare le procedure di autorizzazione, possono essere rilasciate autorizzazioni valide per un periodo massimo di 12 mesi per un numero indeterminato di viaggi, a condizione che questi siano della stessa natura.
 4. Le esenzioni dal divieto di circolare la notte sono concesse in via non discriminatoria e possono essere ritirate presso un unico sportello. Esse sono concesse pagando
 un importo destinato a coprire i costi amministrativi.
 
-172
+177
 
 0.632.31
 
-AELS. Conv. istitutiva
+Tariffe doganali
 
 Allegato P – Appendice 7
 
@@ -9389,11 +9722,11 @@ la procedura di cui alla sezione I.
 agiscono per conto del medesimo committente. I nomi dei trasportatori, nonché, se
 del caso, i punti in cui si effettuano le coincidenze durante il percorso, sono comuni-
 
-173
+178
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 cati alle autorità competenti degli Stati membri secondo modalità da definirsi ad
 opera del Comitato.
@@ -9451,11 +9784,11 @@ riguardo ai documenti di trasporto dei viaggiatori mediante autobus (GU L 268 de
 3.10.1998, pag. 10), così come integrati nell’Accordo SEE e nell’Accordo SvizzeraCE.
 5. L’autorizzazione abilita il suo titolare o i suoi titolari ad effettuare servizi regolari
 sul territorio degli Stati membri.
-174
-
-AELS. Conv. istitutiva
+179
 
 0.632.31
+
+Tariffe doganali
 
 6. L’impresa che gestisce un servizio regolare può utilizzare veicoli di rinforzo per
 far fronte a situazioni temporanee ed eccezionali. In tal caso, il trasportatore deve
@@ -9482,7 +9815,7 @@ Stati membri all’infuori della Svizzera è effettuata conformemente alle dispo
 dell’articolo 6 del regolamento (CEE) n. 684/92, modificato dal regolamento (CE)
 n. 11/98 e integrato nell’Accordo SEE e nell’Accordo Svizzera-CE sui trasporti
 terrestri, e la presentazione delle domande di autorizzazione da parte degli operatori
-svizzeri conformemente alle disposizioni del capitolo 5 dell’ordinanza del 25 novembre 199872 sulle concessioni per il trasporto di viaggiatori (OCTV). Per i servizi
+svizzeri conformemente alle disposizioni del capitolo 5 dell’ordinanza del 25 novembre 199871 sulle concessioni per il trasporto di viaggiatori (OCTV). Per i servizi
 esonerati da autorizzazione in uno Stato membro ma soggetti ad autorizzazione in un
 altro Stato membro, la presentazione delle domande di autorizzazione da parte degli
 operatori svizzeri sarà effettuata presso le autorità competenti dello Stato in cui
@@ -9506,16 +9839,16 @@ L’autorità di rilascio inoltra a queste ultime – nonché alle autorità com
 Stati membri il cui territorio è attraversato senza che siano presi a bordo o deposti
 viaggiatori – una copia della domanda e di ogni altra documentazione utile, insieme
 con la propria valutazione.
-72
+71
+
+180
 
 [RU 1999 721, 2000 2103 all. n. II 5, 2005 1167 app. n. II 5, 2008 3547. RU 2009 6027
 art. 82 n. 1]. Vedi ora l’O del 4 nov. 2009 sul trasporto di viaggiatori (RS 745.11).
 
-175
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 2. Le autorità competenti degli Stati membri cui è stato chiesto l’accordo notificano
 entro due mesi la loro decisione alle autorità di rilascio. Tale termine decorre dalla
@@ -9565,11 +9898,11 @@ effettuato da altri trasportatori stradali, non può costituire di per sé una g
 compatibili con il presente allegato.
 6. Se la procedura per il raggiungimento dell’accordo di cui al paragrafo 1 non ha
 esito positivo, si può adire il Comitato.
-176
-
-AELS. Conv. istitutiva
+181
 
 0.632.31
+
+Tariffe doganali
 
 7. Il Comitato adotta quanto prima una decisione, che entra in vigore entro 30 giorni
 dalla sua notifica agli Stati membri interessati.
@@ -9614,11 +9947,11 @@ a tali informazioni.
 d’intesa con il titolare dell’autorizzazione, modifiche alle condizioni di esercizio di
 un servizio regolare.
 
-177
+182
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 Sezione II:
 Servizi occasionali e altri servizi non soggetti ad autorizzazione
@@ -9676,11 +10009,11 @@ esibita agli agenti preposti al controllo che ne facciano richiesta, l’attesta
 una copia conforme di essa). Nel caso dei servizi di cui all’articolo 14 paragrafo 2
 dell’allegato, il contratto, o una copia autenticata di esso, funge da documento di
 controllo.
-178
-
-AELS. Conv. istitutiva
+183
 
 0.632.31
+
+Tariffe doganali
 
 2. I trasportatori che effettuano trasporti internazionali di viaggiatori con autobus
 autorizzano i controlli intesi a garantire che i servizi siano effettuati correttamente,
@@ -9722,11 +10055,11 @@ Tali sanzioni sono determinate in funzione della gravità dell’infrazione comm
 dal titolare della licenza rilasciata da uno Stato membro, e del numero totale delle
 copie conformi di cui egli dispone per il suo traffico internazionale.
 
-179
+184
 
 0.632.31
 
-Tariffe doganali
+AELS. Conv. istitutiva
 
 Allegato P – Appendice 8
 
@@ -9735,7 +10068,7 @@ bilaterali conclusi fra gli Stati membri relative al rilascio di
 autorizzazioni al trasporto di viaggiatori nel traffico triangolare:
 –
 
-Accordo del 4 marzo 199973 fra il Consiglio federale svizzero e il Governo
+Accordo del 4 marzo 199972 fra il Consiglio federale svizzero e il Governo
 del Principato del Liechtenstein relativo ai trasporti transfrontalieri stradali
 di viaggiatori
 Art. 3: trasporti occasionali di viaggiatori
@@ -9744,74 +10077,74 @@ Art. 5: trasporti interni
 
 –
 
-Accordo del 26 maggio 199874 fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone
+Accordo del 26 maggio 199873 fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone
 e di merci su strada
 Art. 3: trasporti di persone
 Art. 6: divieto di trasporti all’interno del Paese
 
+72
 73
-74
-
-180
 
 RS 0.741.619.514.1
 RS 0.741.619.598
 
-AELS. Conv. istitutiva
-
-0.632.31
-Allegato P – Appendice 9
-
-Elenco degli accordi bilaterali conclusi fra gli Stati membri e
-interamente o parzialmente relativi al campo di applicazione
-materiale dell’allegato:
-
-75
-76
-77
-
-–
-
-Accordo del 26 maggio 199875 fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone
-e di merci su strada
-
-–
-
-Trattato del 29 marzo 192376 di unione doganale conchiuso tra la Confederazione Svizzera e il Principato del Liechtenstein
-
-–
-
-Accordo del 4 marzo 199977 fra il Consiglio federale svizzero e il Governo
-del Principato del Liechtenstein relativo ai trasporti transfrontalieri stradali
-di viaggiatori
-
-RS 0.741.619.598
-RS 0.631.112.514
-RS 0.741.619.514.1
-
-181
+185
 
 0.632.31
 
 Tariffe doganali
 
+Allegato P – Appendice 9
+
+Elenco degli accordi bilaterali conclusi fra gli Stati membri e
+interamente o parzialmente relativi al campo di applicazione
+materiale dell’allegato:
+–
+
+Accordo del 26 maggio 199874 fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone
+e di merci su strada
+
+–
+
+Trattato del 29 marzo 192375 di unione doganale conchiuso tra la Confederazione Svizzera e il Principato del Liechtenstein
+
+–
+
+Accordo del 4 marzo 199976 fra il Consiglio federale svizzero e il Governo
+del Principato del Liechtenstein relativo ai trasporti transfrontalieri stradali
+di viaggiatori
+
+74
+75
+76
+
+186
+
+RS 0.741.619.598
+RS 0.631.112.514
+RS 0.741.619.514.1
+
+AELS. Conv. istitutiva
+
+0.632.31
 Allegato P – Appendice 10
 
 Zona di frontiera della Svizzera
 La zona di frontiera è definita nell’allegato 4 del verbale della 5a riunione del Comitato misto istituito nel quadro dell’Accordo del 1992, svoltasi a Bruxelles il 2 aprile
 1998. In linea di massima, si tratta di una zona di un raggio di 10 km misurato a
-partire dall’ufficio doganale78.
+partire dall’ufficio doganale77.
 
-78
-
-182
+77
 
 Questo doc. può essere ottenuto presso il Ministero dei trasporti di qualsiasi Stato membro (in Svizzera: Ufficio federale dei trasporti, 3003 Berna).
 
-AELS. Conv. istitutiva
+187
 
 0.632.31
-Allegato Q79
+
+Tariffe doganali
+
+Allegato Q78
 
 Trasporto aereo
 (art. 29 della Convenzione)
@@ -9848,21 +10181,21 @@ Società
 
 1. Nel campo di applicazione del presente allegato le società costituite conformemente alla legislazione di uno Stato membro e aventi la sede sociale, l’amministrazione centrale o il centro d’attività principale nel territorio di uno Stato membro sono equiparate alle persone fisiche aventi la cittadinanza di uno Stato membro.
 
-79
+78
+
+188
 
 Aggiornato dalle Dec. del Consiglio n. 3/2004 del 5 nov. 2004 (RU 2005 1639 2201), n.
 1/2006 del 3 feb. 2006 (RU 2009 297), n. 5/2007 del 13 dic. 2007 (RU 2009 299), n.
 4/2009 del 19 nov. 2009 (RU 2012 627), n. 7/2011 del 4 ott. 2011 (RU 2012 907), n.
 1/2012 del 22 mar. 2012 (RU 2012 2897), n. 4/2012 del 6 nov. 2012 (RU 2013 961), n.
 2/2013 del 18 apr. 2013 (RU 2013 2097), n. 1/2014 del 2 ott. 2014 (RU 2014 4425)
-n. 2/2015 del 17 giu. 2015 (RU 2016 363) e n. 4/2015 del 12 nov. 2015, in vigore per la
-Svizzera dal 12 nov. 2015 (RU 2016 427).
+n. 2/2015 del 17 giu. 2015 (RU 2016 363), n. 4/2015 del 12 nov. 2015 (RU 2016 427) e n.
+1/2017 dell'8 feb. 2017, in vigore per la Svizzera dall'8 feb. 2017 (RU 2018 2771).
 
-183
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 2. Per «società» si intendono le società di diritto civile o di diritto commerciale, ivi
 comprese le società cooperative, e le altre persone giuridiche contemplate dal diritto
@@ -9921,11 +10254,11 @@ esistenti nello Stato membro interessato. Ciascuno Stato membro provvede a infor
 delle disposizioni dell’articolo 6 e, se necessario, può presentare osservazioni prima
 che sia assunta una decisione definitiva. Su richiesta di uno Stato membro, il Consi-
 
-184
-
-AELS. Conv. istitutiva
+189
 
 0.632.31
+
+Tariffe doganali
 
 glio esamina qualsiasi misura opportuna che si renda necessaria ai fini e per gli
 effetti del presente allegato.
@@ -9959,11 +10292,11 @@ della stagione aeronautica in corso a tali date.
 presente allegato e delle norme del regolamento (CEE) n. 2407/92 del Consiglio
 richiamate dall’appendice al presente allegato.
 
-185
+190
 
 0.632.31
 
-Tariffe doganali
+AELS. Conv. istitutiva
 
 Allegato Q – Appendice
 Ai fini della presente appendice:
@@ -9987,11 +10320,6 @@ assicurare il buon funzionamento del presente allegato il Consiglio, su richiest
 uno Stato membro, determina le implicazioni della giurisprudenza posteriore al
 21 giugno 1999.
 1. Liberalizzazione e altre norme in materia di aviazione civile
-N. 2299/89
-Regolamento del Consiglio, del 24 luglio 1989, relativo ad un codice di comportamento in materia di sistemi telematici di prenotazione, così come modificato dal
-regolamento del Consiglio n. 3089/93 e dal regolamento n. 323/1999 del Consiglio,
-dell’8 febbraio 1999
-(Art. 1–22)
 N. 2002/30
 Direttiva del Parlamento europeo e del Consiglio del 26 marzo 2002 che istituisce le
 norme e procedure per l’introduzione di restrizioni operative ai fini del contenimento
@@ -10007,19 +10335,19 @@ e della Repubblica slovacca e agli adattamenti dei trattati del 16 aprile 2003
 N. 2000/79
 Direttiva del Consiglio, del 27 novembre 2000, relativa all’attuazione dell’accordo
 europeo sull’organizzazione dell’orario di lavoro del personale di volo
-nell’aviazione civile concluso da Association of European Airlines (AEA), Euro186
-
-AELS. Conv. istitutiva
-
-0.632.31
-
-pean Transport Workers’ Federation (ETF), European Cockpit Association (ECA),
+nell’aviazione civile concluso da Association of European Airlines (AEA), European Transport Workers’ Federation (ETF), European Cockpit Association (ECA),
 European Regions Airline Association (ERA) e International Air Carrier Association
 (IACA).
 N. 93/104
 Direttiva del Consiglio, del 23 novembre 1993, concernente taluni aspetti
 dell’organizzazione dell’orario di lavoro, modificata dalla direttiva 2000/34/CE del
 22 giugno 2000.
+191
+
+0.632.31
+
+Tariffe doganali
+
 N. 785/2004
 Regolamento del Parlamento europeo e del Consiglio del 21 aprile 2004 relativo ai
 requisiti assicurativi applicabili ai vettori aerei e agli esercenti di aeromobili.
@@ -10047,17 +10375,18 @@ N. 2027/97
 Regolamento del Consiglio, del 9 ottobre 1997, sulla responsabilità del vettore aereo
 in caso di incidenti
 (Art. 1–8)
-187
-
-0.632.31
-
-Tariffe doganali
-
 N. 889/2002
 Regolamento del Parlamento europeo e del Consiglio, del 13 maggio 2002, che
 modifica il regolamento (CE) n. 2027/97 sulla responsabilità del vettore aereo in
 caso di incidenti.
 (Art. 1 e 2)
+
+192
+
+AELS. Conv. istitutiva
+
+0.632.31
+
 N. 285/2010
 Regolamento della Commissione del 6 aprile 2010 che modifica il regolamento (CE)
 n. 785/2004 del Parlamento europeo e del Consiglio relativo ai requisiti assicurativi
@@ -10070,6 +10399,11 @@ diritti aeroportuali.
 Ai fini della convenzione le disposizioni di questo regolamento devono essere lette
 con l’adattamento seguente:
 Questo regolamento non è applicabile sul territorio del Liechtenstein.
+N. 80/2009
+Regolamento del Parlamento europeo e del Consiglio, del 14 gennaio 2010, relativo
+a un codice di comportamento in materia di sistemi telematici di prenotazione e che
+abroga il regolamento (CEE) n. 2299/89 del Consiglio (GU L 35 del 4.2.2009, pag.
+47).
 2. Armonizzazione tecnica
 N. 3922/91
 Regolamento del Consiglio, del 16 dicembre 1991, concernente l’armonizzazione di
@@ -10088,11 +10422,11 @@ dell’aviazione civile.
 N. 8/2008
 Regolamento della Commissione dell’11 dicembre 2007 recante modifica del regolamento (CEE) n. 3922/91 del Consiglio per quanto riguarda i requisiti tecnici co-
 
-188
-
-AELS. Conv. istitutiva
+193
 
 0.632.31
+
+Tariffe doganali
 
 muni e le procedure amministrative applicabili al trasporto commerciale mediante
 aeromobili.
@@ -10125,11 +10459,11 @@ N. 473/2006
 Regolamento della Commissione del 22 marzo 2006 che stabilisce le norme di
 attuazione relative all’elenco comunitario dei vettori aerei soggetti a un divieto
 
-189
+194
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 operativo all’interno della Comunità ai sensi del Capo II del regolamento (CE) n.
 2111/2005 del Parlamento europeo e del Consiglio.
@@ -10163,11 +10497,11 @@ regole comuni nel settore dell’aviazione civile e che istituisce un’Agenzia 
 per la sicurezza aerea, e che abroga la direttiva 91/670/CEE del Consiglio, il regolamento (CE) n. 1592/2002 e la direttiva 2004/36/CE.
 Ai fini della Convenzione il testo del regolamento si intende modificato come segue:
 (a) Nell’articolo 12 paragrafo 1 dopo il termine «Comunità» è inserita l’espressione «o uno Stato membro dell’AELS».
-190
-
-AELS. Conv. istitutiva
+195
 
 0.632.31
+
+Tariffe doganali
 
 (b) L’articolo 12 paragrafo 2 non si applica.
 (c) L’allegato II del regolamento è esteso ai seguenti aeromobili, in quanto prodotti disciplinati dall’articolo 2 paragrafo 3 lettera a) punto ii) del regolamento (CE) n. 1702/2003 della Commissione del 24 settembre 2003, che
@@ -10195,20 +10529,18 @@ N. 646/2012
 Regolamento della Commissione del 16 luglio 2012 che stabilisce norme attuative
 concernenti le multe e le sanzioni pecuniarie periodiche irrogate per violazione delle
 disposizioni del regolamento (CE) n. 216/2008 del Parlamento europeo e del Consiglio.
-N. 805/2011
-Regolamento della Commissione del 10 agosto 2011, che stabilisce norme dettagliate in materia di licenze e di taluni certificati dei controllori del traffico aereo ai sensi
-del regolamento (CE) n. 216/2008 del Parlamento europeo e del Consiglio.
 N. 1178/2011
 Regolamento della Commissione del 3 novembre 2011, che stabilisce i requisiti
 tecnici e le procedure amministrative relativamente agli equipaggi dell’aviazione
-191
+civile ai sensi del regolamento (CE) n. 216/2008 del Parlamento europeo e del
+Consiglio.
+
+196
+
+AELS. Conv. istitutiva
 
 0.632.31
 
-Tariffe doganali
-
-civile ai sensi del regolamento (CE) n. 216/2008 del Parlamento europeo e del
-Consiglio.
 N. 1332/2011
 Regolamento della Commissione del 16 dicembre 2011, che stabilisce i requisiti
 comuni per l’utilizzo dello spazio aereo e procedure operative comuni per prevenire
@@ -10238,17 +10570,18 @@ N. 7/2013
 Regolamento della Commissione, dell’8 gennaio 2013, che modifica il regolamento
 (UE) n. 748/2012 che stabilisce le regole di attuazione per la certificazione di aeronavigabilità e ambientale di aeromobili e relativi prodotti, parti e pertinenze nonché
 per la certificazione delle imprese di progettazione e di produzione.
-
-192
-
-AELS. Conv. istitutiva
-
-0.632.31
-
 N. 628/2013
 Regolamento di esecuzione della Commissione, del 28 giugno 2013, concernente i
 metodi di lavoro dell’Agenzia europea per la sicurezza aerea per quanto riguarda
-l’esecuzione di ispezioni in materia di standardizzazione e il controllo dell’applicazione delle norme del regolamento (CE) n. 216/2008 del Parlamento europeo e del
+l’esecuzione di ispezioni in materia di standardizzazione e il controllo dell’applica-
+
+197
+
+0.632.31
+
+Tariffe doganali
+
+zione delle norme del regolamento (CE) n. 216/2008 del Parlamento europeo e del
 Consiglio e che abroga il regolamento (CE) n. 736/2006 della Commissione.
 N. 70/2014
 Regolamento (UE) n. 1178/2011 della Commissione del 27 gennaio 2014 recante
@@ -10265,10 +10598,6 @@ Ai fini della Convenzione il testo del regolamento si intende modificato come se
 Negli articoli 18 paragrafo 5 e 19 paragrafo 1 è aggiunto il seguente testo «Considerato che il Liechtenstein e la Svizzera hanno una base di dati comune ai sensi della
 direttiva 2003/42/CE, i dati pertinenti trasmessi dal Liechtenstein sono integrati nel
 repertorio centrale con quelli trasmessi dalla Svizzera».
-N. 368/2014
-Regolamento di esecuzione della Commissione del 10 aprile 2014 recante modifica
-del regolamento (CE) n. 474/2006 che istituisce un elenco comunitario dei vettori
-aerei soggetti a un divieto operativo all’interno della Comunità.
 N. 69/2014
 Regolamento della Commissione del 27 gennaio 2014 che modifica il regolamento
 (UE) n. 748/2012 che stabilisce le regole di attuazione per la certificazione di aeronavigabilità e ambientale di aeromobili e relativi prodotti, parti e pertinenze nonché
@@ -10278,19 +10607,19 @@ Regolamento della Commissione del 7 aprile 2014 recante modifica del regolamento
 (UE) n. 965/2012 della Commissione, che stabilisce i requisiti tecnici e le procedure
 amministrative per quanto riguarda le operazioni di volo ai sensi del regolamento
 (CE) n. 216/2008 del Parlamento europeo e del Consiglio.
-
-193
-
-0.632.31
-
-Tariffe doganali
-
 N. 2012/780/UE
 Decisione della Commissione del 5 dicembre 2012 sui diritti d’accesso al repertorio
 centrale europeo delle raccomandazioni di sicurezza e delle risposte ricevute stabiliti
 dall’articolo 18, paragrafo 5, del regolamento (UE) n. 996/2010 del Parlamento
 europeo e del Consiglio sulle inchieste e la prevenzione di incidenti e inconvenienti
 nel settore dell’aviazione civile e che abroga la direttiva 94/56/CE.
+
+198
+
+AELS. Conv. istitutiva
+
+0.632.31
+
 N. 319/2014
 Regolamento della Commissione del 27 marzo relativo ai diritti e agli onorari riscossi dall’Agenzia europea per la sicurezza aerea, e che abroga il regolamento (CE)
 n. 593/2007.
@@ -10300,10 +10629,6 @@ uno Stato membro dell’AELS».
 N. 2015/445
 Regolamento della Commissione del 17 marzo 2015, che modifica il regolamento
 (UE) n. 1178/2011 per quanto riguarda i requisiti tecnici e le procedure amministrative relative agli equipaggi dell’aviazione civile.
-N. 1318/2014
-Regolamento di esecuzione della Commissione dell’11 dicembre 2014, recante
-modifica del regolamento (CE) n. 474/2006 che istituisce un elenco comunitario dei
-vettori aerei soggetti a un divieto operativo all’interno della Comunità.
 N. 2015/140
 Regolamento della Commissione del 29 gennaio 2015, recante modifica del regolamento (UE) n. 965/2012 per quanto riguarda la cabina di pilotaggio sterile, nonché
 rettifica dello stesso regolamento.
@@ -10316,13 +10641,68 @@ Regolamento della Commissione del 26 novembre 2014, sul mantenimento
 dell’aeronavigabilità di aeromobili e di prodotti aeronautici, parti e pertinenze,
 nonché sull’approvazione delle organizzazioni e del personale autorizzato a tali
 mansioni.
+N. 376/2014
+Regolamento del Parlamento europeo e del Consiglio, del 3 aprile 2014, concernente
+la segnalazione, l’analisi e il monitoraggio di eventi nel settore dell’aviazione civile,
+che modifica il regolamento (UE) n. 996/2010 del Parlamento europeo e del Consiglio e che abroga la direttiva 2003/42/CE del Parlamento europeo e del Consiglio e i
+regolamenti (CE) n. 1321/2007 e (CE) n. 1330/2007 della Commissione (GU L 122
+del 24.4.2014, pag. 18).
+Ai fini della Convenzione il testo del regolamento si intende modificato come segue:
+Il Liechtenstein e la Svizzera hanno una base dati comune relativa agli inconvenienti
+nell’aviazione civile. I dati pertinenti provenienti dal Liechtenstein saranno integrati
+nel registro centrale insieme ai dati svizzeri. Data la cooperazione internazionale con
+la Svizzera in materia di inconvenienti nell’aviazione civile che si verificano in
+Liechtenstein, il Liechtenstein tratterà le richieste ricevute in conformità con il
+suddetto regolamento in stretta collaborazione con la Svizzera.
+199
 
-194
+0.632.31
+
+Tariffe doganali
+
+N. 2015/2322
+Regolamento di esecuzione della Commissione, del 10 dicembre 2015, recante
+modifica del regolamento (CE) n. 474/2006 che istituisce un elenco comunitario dei
+vettori aerei soggetti a un divieto operativo all’interno della Comunità (GU L 328
+del 12.12.2015, pag. 67).
+N. 2015/1039
+Regolamento della Commissione, del 30 giugno 2015, che modifica il regolamento
+(UE) n. 748/2012 per quanto riguarda le prove in volo (GU L 167 del 1.7.2015, pag.
+1).
+N. 2015/1329
+Regolamento della Commissione, del 31 luglio 2015, che modifica il regolamento
+(UE) n. 965/2012 per quanto riguarda l’esercizio, da parte di vettori aerei
+dell’Unione, di aeromobili registrati in un paese terzo (GU L 206 del 1.8.2015, pag.
+21).
+N. 2015/640
+Regolamento della Commissione, del 23 aprile 2015, relativo a specifiche di aeronavigabilità supplementari per determinati tipi di operazioni e che modifica il regolamento (UE) n. 965/2012 (GU L 106 del 24.4.2015, pag. 18).
+N. 2015/1088
+Regolamento della Commissione, del 3 luglio 2015, che modifica il regolamento
+(UE) n. 1321/2014 per snellire talune procedure di manutenzione degli aeromobili dell’aviazione generale (GU L 176 del 7.7.2015, pag. 4).
+N. 2015/1536
+Regolamento della Commissione, del 16 settembre 2015, che modifica il regolamento (UE) n. 1321/2014 per quanto riguarda l’allineamento delle norme per il
+mantenimento dell’aeronavigabilità al regolamento (CE) n. 216/2008, gli interventi
+critici di manutenzione e il controllo del mantenimento dell’aeronavigabilità degli
+aeromobili (GU L 241 del 17.9.2015, pag. 16).
+N. 2015/340
+Regolamento della Commissione, del 20 febbraio 2015, che stabilisce i requisiti
+tecnici e le procedure amministrative concernenti licenze e certificati dei controllori
+del traffico aereo ai sensi del regolamento (CE) n. 216/2008 del Parlamento europeo
+e del Consiglio, modifica il regolamento di esecuzione (UE) n. 923/2012 della
+Commissione e abroga il regolamento (UE) n. 805/2011 della Commissione (GU L
+63 del 6.3.2015, pag. 1).
+N. 2015/1018
+Regolamento di esecuzione della Commissione, del 29 giugno 2015, che stabilisce
+un elenco per la classificazione di eventi nel settore dell’aviazione civile che devono
+
+200
 
 AELS. Conv. istitutiva
 
 0.632.31
 
+essere obbligatoriamente segnalati a norma del regolamento (UE) n. 376/2014 del
+Parlamento europeo e del Consiglio (GU L 163 del 30.6.2015, pag. 1).
 4. Protezione della navigazione aerea
 N. 300/2008
 Regolamento del Parlamento europeo e del Consiglio dell’11 marzo 2008 che istituisce norme comuni per la sicurezza dell’aviazione civile e che abroga il regolamento
@@ -10347,239 +10727,38 @@ N. 1254/2009
 Regolamento della Commissione del 18 dicembre 2009 che definisce i criteri per
 consentire agli Stati membri di derogare alle norme fondamentali comuni per la
 sicurezza dell’aviazione civile e di adottare misure di sicurezza alternative.
-N. 185/2010
-Regolamento della Commissione del 4 marzo 2010 che stabilisce disposizioni particolareggiate per l’attuazione delle norme fondamentali comuni sulla sicurezza
-dell’aviazione civile.
-N. 357/2010
-Regolamento della Commissione del 23 aprile 2010 recante modifica del regolamento (UE) n. 185/2010, del 4 marzo 2010, che stabilisce disposizioni particolareggiate
-per l’attuazione delle norme fondamentali comuni sulla sicurezza dell’aviazione
-civile.
-
-195
-
-0.632.31
-
-Tariffe doganali
-
-N. 358/2010
-Regolamento della Commissione del 23 aprile 2010 recante modifica del regolamento (UE) n. 185/2010, del 4 marzo 2010, che stabilisce disposizioni particolareggiate
-per l’attuazione delle norme fondamentali comuni sulla sicurezza dell’aviazione
-civile.
-N. 573/2010
-Regolamento della Commissione, del 23 aprile 2010, recante modifica del regolamento (UE) n. 185/2010, del 4 marzo 2010, che stabilisce disposizioni particolareggiate per l’attuazione delle norme fondamentali comuni sulla sicurezza dell’aviazione civile.
-N. 334/2011
-Regolamento della Commissione, del 23 aprile 2010, recante modifica del regolamento (UE) n. 185/2010, del 4 marzo 2010, che stabilisce disposizioni particolareggiate per l’attuazione delle norme fondamentali comuni sulla sicurezza
-dell’aviazione civile.
 N. 720/2011
 Regolamento della Commissione, del 22 luglio 2011, recante modifica del regolamento (CE) n. 272/2009 che integra le norme fondamentali comuni in materia di
 sicurezza dell’aviazione civile in merito alla graduale introduzione di controlli su
 liquidi, aerosol e gel negli aeroporti dell’Unione europea.
-N. 774/2010
-Decisione della Commissione, del 13 aprile 2010, che stabilisce disposizioni particolareggiate per l’attuazione delle norme fondamentali comuni sulla sicurezza
-dell’aviazione civile contenente le informazioni di cui all’articolo 18, lettera a), del
-regolamento (CE) n. 300/2008.
-N. 2604/2010
-Decisione della Commissione, del 23 aprile 2010, che modifica la decisione
-774/2010/UE della Commissione, del 13 aprile 2010, che stabilisce disposizioni
-particolareggiate per l’attuazione delle norme fondamentali comuni sulla sicurezza
-dell’aviazione civile contenente le informazioni di cui all’articolo 18, lettera a), del
-regolamento (CE) n. 300/2008.
-N. 3572/2010
-Decisione della Commissione, del 30 aprile 2010, che modifica la decisione
-774/2010/UE della Commissione, del 13 aprile 2010, che stabilisce disposizioni
-particolareggiate per l’attuazione delle norme fondamentali comuni sulla sicurezza
-dell’aviazione civile contenente le informazioni di cui all’articolo 18, lettera a), del
-regolamento (CE) n. 300/2008.
-
-196
-
-AELS. Conv. istitutiva
-
-0.632.31
-
-N. 9139/2010
-Decisione della Commissione, del 20 dicembre 2010 che modifica la decisione
-774/2010/UE della Commissione, del 13 aprile 2010, che stabilisce disposizioni
-particolareggiate per l’attuazione delle norme fondamentali comuni sulla sicurezza
-dell’aviazione civile contenente le informazioni di cui all’articolo 18, lettera a), del
-regolamento (CE) n. 300/2008.
-N. 983/2010
-Regolamento della Commissione, del 3 novembre 2010, recante modifica del regolamento (UE) n. 185/2010 che stabilisce disposizioni particolareggiate per
-l’attuazione delle norme fondamentali comuni sulla sicurezza dell’aviazione civile.
-N. 1087/2011
-Regolamento di esecuzione della Commissione, del 27 ottobre 2011, recante modifica del regolamento (UE) n. 185/2010 che stabilisce disposizioni particolareggiate
-per l’attuazione delle norme fondamentali comuni sulla sicurezza dell’aviazione
-civile per quanto concerne i sistemi per il rivelamento di esplosivi.
-N. 1141/2011
-Regolamento della Commissione, del 10 novembre 2011, recante modifica del
-regolamento (CE) n. 272/2009 che integra le norme fondamentali comuni in materia
-di sicurezza dell’aviazione civile sull’impiego degli scanner di sicurezza (security
-scanner) negli aeroporti dell’Unione europea.
 N. 1147/2011
 Decisione di esecuzione della Commissione, dell’11 novembre 2011, recante modifica del regolamento (UE) n. 185/2010 che stabilisce disposizioni particolareggiate
 per l’attuazione delle norme fondamentali comuni sulla sicurezza dell’aviazione
-civile per quanto concerne l’impiego degli scanner di sicurezza (security scanner)
-negli aeroporti dell’Unione europea.
-N. 8042/2011
-Decisione della Commissione, del 14 novembre 2011, che modifica la decisione
-2010/774/UE della Commissione del 13 aprile 2010, che stabilisce disposizioni
-particolareggiate per l’attuazione delle norme fondamentali comuni sulla sicurezza
-dell’aviazione per quanto concerne l’impiego degli scanner di sicurezza (security
-scanner) negli aeroporti dell’Unione europea.
-N. 859/2011
-Regolamento della Commissione del 25 agosto 2011 recante modifica del regolamento (UE) n. 185/2010 che stabilisce disposizioni particolareggiate per l’attuazione
-delle norme fondamentali comuni sulla sicurezza dell’aviazione civile, in relazione
-al trasporto di merci e di posta.
-
-197
+201
 
 0.632.31
 
 Tariffe doganali
 
-N. 173/2012
-Regolamento di esecuzione della Commissione del 29 febbraio 2012 recante modifica del regolamento (UE) n. 185/2010 per quanto riguarda la chiarificazione e la
-semplificazione di determinate misure specifiche di sicurezza nel settore
-dell’aviazione.
-N. 711/2011
-Regolamento di esecuzione della Commissione del 3 agosto 2012 recante modifica
-del regolamento (CE) n. 185/2010 che stabilisce disposizioni particolareggiate per
-l’attuazione delle norme fondamentali comuni sulla sicurezza dell’aviazione civile
-per quanto riguarda i metodi utilizzati per il controllo delle persone diverse dai
-passeggeri e degli oggetti da esse trasportati.
-N. 5862/2011
-Decisione di esecuzione della Commissione del 17 agosto 2011 recante modifica
-della decisione 2010/774/UE che stabilisce disposizioni particolareggiate per
-l’attuazione delle norme fondamentali comuni sulla sicurezza dell’aviazione civile,
-in relazione al trasporto di merci e di posta.
-N. 9407/2011
-Decisione di esecuzione della Commissione del 21 dicembre 2011 che modifica la
-decisione 2010/774/UE in relazione al trasporto di merci e di posta.
-N. 1228/2012
-Decisione di esecuzione della Commissione del 29 febbraio 2012 che modifica la
-decisione 2010/774/UE per quanto riguarda la chiarificazione e la semplificazione di
-determinate misure specifiche di sicurezza nel settore dell’aviazione.
-N. 5672/2012
-Decisione di esecuzione della Commissione del 10 agosto 2012 recante modifica
-della decisione 2010/774/UE che stabilisce disposizioni particolareggiate per
-l’attuazione delle norme fondamentali comuni sulla sicurezza dell’aviazione civile,
-in relazione al trasporto di merci e di posta.
-N. 5880/2012
-Decisione di esecuzione della Commissione del 23 agosto 2012 recante modifica
-della decisione 774/2010/UE che stabilisce disposizioni particolareggiate per
-l’attuazione delle norme fondamentali comuni sulla sicurezza dell’aviazione civile
-per quanto riguarda i metodi utilizzati per il controllo delle persone diverse dai
-passeggeri e degli oggetti da esse trasportati.
-N. 1082/2012
-Regolamento di esecuzione della Commissione del 9 novembre 2012 recante modifica del regolamento (UE) n. 185/2010 per quanto riguarda la convalida della sicurezza dell’aviazione civile UE.
-
-198
-
-AELS. Conv. istitutiva
-
-0.632.31
-
-N. 104/2013
-Regolamento di esecuzione della Commissione del 4 febbraio 2013 recante modifica
-del regolamento (UE) n. 185/2010 per quanto riguarda il controllo (screening) dei
-passeggeri e delle persone diverse dai passeggeri tramite dispositivi di rilevamento
-di tracce di esplosivi (ETD) combinati con dispositivi elettromagnetici portatili per
-la rilevazione dei metalli (HHMD).
+civile per quanto concerne l’impiego degli scanner di sicurezza (security scanner)
+negli aeroporti dell’Unione europea.
 N. 245/2013
 Regolamento della Commissione del 4 febbraio 2013 che modifica il regolamento
 (CE) n. 272/2009 in merito al controllo (screening) di liquidi, aerosol e gel negli
 aeroporti dell’UE.
-N. 246/2013
-Regolamento della Commissione del 19 marzo 2013 che modifica il regolamento
-(UE) n. 185/2010 in merito al controllo (screening) di liquidi, aerosol e gel negli
-aeroporti dell’UE.
-N. 511/2013
-Decisione di esecuzione della Commissione del 4 febbraio 2013 recante modifica
-della decisione C(2010)774 per quanto riguarda il controllo (screening) dei passeggeri e delle persone diverse dai passeggeri tramite dispositivi di rilevamento di
-tracce di esplosivi (ETD) combinati con dispositivi elettromagnetici portatili per la
-rilevazione dei metalli (HHMD).
-N. 645/2013
-Regolamento di esecuzione della Commissione, del 10 luglio 2013, recante modifica
-del regolamento (UE) n. 185/2010 per quanto riguarda le liste di controllo per la
-convalida di soggetti di paesi terzi ai fini della sicurezza dell’aviazione civile UE.
-N. 1103/2013
-Regolamento di esecuzione della Commissione, del 6 novembre 2013, che modifica
-il regolamento (UE) n. 185/2010 per quanto riguarda il riconoscimento dell’equivalenza delle norme di sicurezza di paesi terzi.
-N. 1587/2013
-Decisione di esecuzione della Commissione del 19 marzo 2013 che modifica la
-decisione C(2010)774 in merito al controllo (screening) di liquidi, aerosol e gel negli
-aeroporti dell’UE.
-N. 2045/2013
-Decisione di esecuzione della Commissione del 17 aprile 2013 che modifica la
-decisione C(2010)774 in merito al controllo (screening) di liquidi, aerosol e gel negli
-aeroporti dell’UE.
-
-199
-
-0.632.31
-
-Tariffe doganali
-
-N. 4180/2013
-Decisione di esecuzione della Commissione del 9 luglio 2013 che modifica la decisione C(2010)774 che stabilisce disposizioni particolareggiate per l’attuazione delle
-norme fondamentali comuni sulla sicurezza dell’aviazione civile, in relazione al
-trasporto di merci e di posta.
-N. 1116/2013
-Regolamento di esecuzione della Commissione del 6 novembre 2013 recante modifica del regolamento (CE) n. 185/2010 per quanto riguarda la chiarificazione,
-l’armonizzazione e la semplificazione di determinate misure specifiche di sicurezza
-nel settore dell’aviazione.
-N. 7275/2013
-Decisione di esecuzione della Commissione del 6 novembre 2013 recante modifica
-della decisione C(2010)774 per quanto riguarda la chiarificazione, l’armonizzazione
-e la semplificazione di determinate misure specifiche di sicurezza nel settore
-dell’aviazione.
-N. 278/2014
-Regolamento di esecuzione della Commissione del 19 marzo 2014, che modifica il
-regolamento (UE) n. 185/2010 per quanto riguarda la chiarificazione,
-l’armonizzazione e la semplificazione dell’uso dei dispositivi di rilevamento di
-tracce di esplosivi.
-N. 687/2014
-Regolamento di esecuzione della Commissione del 20 giugno 2014, recante modifica del regolamento (UE) n. 185/2010 per quanto riguarda la chiarificazione,
-l’armonizzazione e la semplificazione delle misure di sicurezza dell’aviazione,
-l’equivalenza delle norme di sicurezza e misure di sicurezza delle merci e della
-posta.
-N. 1200/2014
-Decisione di esecuzione della Commissione del 5 marzo 2014, che modifica la
-decisione C(2010)774 della Commissione che stabilisce disposizioni particolareggiate per l’attuazione delle norme fondamentali comuni sulla sicurezza
-dell’aviazione civile, in relazione al trasporto di merci e di posta.
-N. 1635/2014
-Decisione di esecuzione della Commissione del 17 marzo 2014, che modifica la
-decisione C(2010)774 della Commissione per quanto riguarda la chiarificazione,
-l’armonizzazione e la semplificazione dell’utilizzo di dispositivi di rilevamento di
-tracce di esplosivi.
-N. 3870/2014
-Decisione di esecuzione della Commissione del 17 giugno 2014, che modifica la
-decisione C(2010)774 della Commissione per quanto riguarda la chiarificazione,
-200
-
-AELS. Conv. istitutiva
-
-0.632.31
-
-l’armonizzazione e la semplificazione dell’utilizzo di dispositivi di rilevamento di
-tracce di esplosivi.
-N. 4054/2014
-Decisione di esecuzione della Commissione del 20 giugno 2014, recante modifica
-della decisione C(2010)774 per quanto riguarda la chiarificazione, l’armonizzazione
-e la semplificazione delle misure di sicurezza aerea e per quanto riguarda il trasporto
-aereo di merci e posta trasportate nell’Unione.
-N. 2015/187
-Regolamento di esecuzione della Commissione del 6 febbraio 2015 recante modifica
-del regolamento (UE) n. 185/2010 per quanto riguarda il controllo del bagaglio a
-mano.
-N. 561/2015
-Decisione di esecuzione della Commissione del 6 febbraio 2015 recante modifica
-della decisione di esecuzione della Commissione C(2010) 774 per quanto riguarda il
-controllo del bagaglio a mano.
-N. 984/2015
-Decisione di esecuzione della Commissione del 16 dicembre 2010 recante modifica
-della decisione della Commissione C(2010) 774 che stabilisce disposizioni particolareggiate per l’attuazione delle norme fondamentali comuni sulla sicurezza
-dell’aviazione civile, in relazione al trasporto di merci e di posta.
+N. 2015/1998
+Regolamento di esecuzione della Commissione, del 5 novembre 2015, che stabilisce
+disposizioni particolareggiate per l’attuazione delle norme fondamentali comuni
+sulla sicurezza aerea (GU L 299 del 14.11.2015, pag. 1).
+N. 2015/2426
+Regolamento di esecuzione della Commissione, del 18 dicembre 2015, che modifica
+il regolamento (UE) 2015/1998 per quanto riguarda i paesi terzi che si considera
+applichino norme di sicurezza equivalenti alle norme fondamentali comuni in materia di sicurezza dell’aviazione civile (GU L 334 del 22.12.2015, pag. 5).
+N. 2015/8005
+Decisione di esecuzione della Commissione, del 16 novembre 2015, che stabilisce
+disposizioni particolareggiate per l’attuazione delle norme fondamentali comuni
+sulla sicurezza aerea contenenti le informazioni di cui all’articolo 18, lettera a), del
+regolamento (CE) n. 300/2008 (non pubblicata nella GU).
 5. Gestione del traffico aereo
 N. 549/2004
 Ai fini della Convenzione il testo del regolamento si intende modificato come segue:
@@ -10606,12 +10785,13 @@ modificato come segue:
 «assicurano la coerenza con la rete europea delle rotte istituita in virtù
 dell’articolo 6 del regolamento sullo spazio aereo o con la rete delle rotte
 istituita nella regione ICAO NAT;»
-201
+202
 
-0.632.31
+AELS. Conv. istitutiva
+
 b)
 
-Tariffe doganali
+0.632.31
 
 Per quanto concerne l’Islanda, l’articolo 9bis paragrafo 2, lettera i si intende
 modificato come segue:
@@ -10622,7 +10802,7 @@ c)
 
 Per quanto concerne l’Islanda, l’ultimo periodo dell’articolo 14 si intende
 modificato come segue:
-«Questo sistema è compatibile con l’articolo 15 della convenzione di Chicago del 1944 relativa all’aviazione civile internazionale80 e con il sistema tariffario di Eurocontrol per le tariffe di rotta o con l’accordo di finanziamento
+«Questo sistema è compatibile con l’articolo 15 della convenzione di Chicago del 1944 relativa all’aviazione civile internazionale79 e con il sistema tariffario di Eurocontrol per le tariffe di rotta o con l’accordo di finanziamento
 congiunto, amministrato dall’ICAO, per la regione nord-atlantica.»
 
 d)
@@ -10663,15 +10843,15 @@ N. 2150/2005
 Regolamento n. 2150/2005 della Commissione, del 23 dicembre 2005, recante
 norme comuni per l’uso flessibile dello spazio aereo.
 
-80
-
-202
+79
 
 RS 0.748.0
 
-AELS. Conv. istitutiva
+203
 
 0.632.31
+
+Tariffe doganali
 
 N. 730/2006
 Regolamento della Commissione dell’11 maggio 2006 riguardante la classificazione
@@ -10713,11 +10893,12 @@ b)
 
 Nell’allegato I parte B è aggiunta l’espressione «Norvegia FIR a sud di 61°
 30.
-203
+
+204
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 N. 262/2009
 Regolamento della Commissione del 30 marzo 2009 che fissa i requisiti per
@@ -10754,11 +10935,11 @@ N. 1070/2009
 Regolamento del Parlamento europeo e del Consiglio del 21 ottobre 2009 recante
 modifica dei regolamenti (CE) n. 549/2004, (CE) n. 550/2004, (CE) n. 551/2004 e
 
-204
-
-AELS. Conv. istitutiva
+205
 
 0.632.31
+
+Tariffe doganali
 
 (CE) n. 552/2004 al fine di migliorare il funzionamento e la sostenibilità del sistema
 aeronautico europeo.
@@ -10796,11 +10977,11 @@ Regolamento di esecuzione della Commissione del 22 novembre 2011 che stabilisce
 i requisiti relativi all’identificazione degli aeromobili ai fini della sorveglianza nel
 cielo unico europeo.
 Ai fini della Convenzione il testo del regolamento si intende modificato come segue:
-205
+206
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 Nell’allegato I è aggiunta l’espressione «Svizzera UIR».
 N. 1207/2011
@@ -10832,12 +11013,21 @@ N. 1028/2014
 Regolamento di esecuzione della Commissione del 26 settembre 2014 che modifica
 il regolamento di esecuzione (UE) n. 1207/2011 che stabilisce requisiti di prestazione e interoperabilità per la sorveglianza del cielo unico europeo.
 
-206
-
-AELS. Conv. istitutiva
+207
 
 0.632.31
 
+Tariffe doganali
+
+N. 73/2010
+Regolamento della Commissione, del 26 gennaio 2010, che stabilisce i requisiti
+relativi alla qualità dei dati aeronautici e delle informazioni aeronautiche per il cielo
+unico europeo (GU L 23 del 27.1.2010, pag. 6).
+N. 1029/2014
+Regolamento di esecuzione della Commissione, del 26 settembre 2014, che modifica
+il regolamento (UE) n. 73/2010 che stabilisce i requisiti relativi alla qualità dei dati
+aeronautici e delle informazioni aeronautiche per il cielo unico europeo (GU L 284
+del 30.9.2014, pag. 9).»
 6. Altri
 N. 90/314
 Direttiva del Consiglio, del 13 giugno 1990, concernente i viaggi, le vacanze ed i
@@ -10862,7 +11052,15 @@ Ai fini della presente Convenzione, le disposizioni di questo regolamento devono
 essere lette con l’adattamento seguente:
 Il regolamento non è applicabile sul territorio del Liechtenstein
 N. 1358/2003
-Regolamento della Commissione del 31 luglio 2003 recante attuazione del regolamento (CE) n. 437/2003 del Parlamento europeo e del Consiglio relativo alle statistiche sui trasporti aerei di passeggeri, merci e posta nonché modifica degli allegati I
+Regolamento della Commissione del 31 luglio 2003 recante attuazione del regolamento (CE) n. 437/2003 del Parlamento europeo e del Consiglio relativo alle stati-
+
+208
+
+0.632.31
+
+AELS. Conv. istitutiva
+
+stiche sui trasporti aerei di passeggeri, merci e posta nonché modifica degli allegati I
 e II dello stesso.
 Ai fini della presente Convenzione, le disposizioni di questo regolamento devono
 essere lette con l’adattamento seguente:
@@ -10873,12 +11071,6 @@ Il regolamento non è applicabile sul territorio del Liechtenstein.
 b)
 
 Per quanto concerne l’Islanda e la Norvegia, è aggiunta la tabella seguente:
-
-207
-
-0.632.31
-
-Tariffe doganali
 
 Islanda: Elenco degli aeroporti comunitari
 Codice ICAO dell’aeroporto
@@ -10912,9 +11104,6 @@ Bakki
 1
 
 Norvegia: Elenco degli aeroporti comunitari
-
-208
-
 Codice ICAO dell’aeroporto
 
 Denominazione dell’aeroporto
@@ -10941,18 +11130,6 @@ ENKB
 ENKR
 ENLK
 ENMH
-ENML
-ENMS
-ENNA
-ENNK
-ENNM
-ENRA
-ENRM
-ENSB
-ENSD
-ENSG
-ENSH
-ENSK
 
 Ålesund Vigra
 Andenes Andøya
@@ -10974,6 +11151,64 @@ Kristiansund Kvernberget
 Kirkenes Høybuktmoen
 Leknes
 Mehamn
+
+2
+1
+2
+1
+1
+2
+3
+0
+2
+2
+2
+1
+3
+2
+1
+0
+2
+2
+1
+0
+209
+
+0.632.31
+
+210
+
+Tariffe doganali
+
+Codice ICAO dell’aeroporto
+
+Denominazione dell’aeroporto
+
+Airport category in 2007
+
+ENML
+ENMS
+ENNA
+ENNK
+ENNM
+ENRA
+ENRM
+ENSB
+ENSD
+ENSG
+ENSH
+ENSK
+ENSN
+ENSO
+ENSR
+ENSS
+ENST
+ENTC
+ENTO
+ENVA
+ENVD
+ENZV
+
 Molde Årø
 Mosjøen Kjærstad
 Lakselv Banak
@@ -10986,61 +11221,6 @@ Sandane Anda
 Sogndal Haukåsen
 Svolvær Helle
 Stokmarknes Skagen
-
-2
-1
-2
-1
-1
-2
-3
-0
-2
-2
-2
-1
-3
-2
-1
-0
-2
-2
-1
-0
-2
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-
-0.632.31
-
-AELS. Conv. istitutiva
-
-Codice ICAO dell’aeroporto
-
-Denominazione dell’aeroporto
-
-Airport category in 2007
-
-ENSN
-ENSO
-ENSR
-ENSS
-ENST
-ENTC
-ENTO
-ENVA
-ENVD
-ENZV
-
 Skien Geitryggen
 Stord Sørstokken
 Sørkjosen
@@ -11052,6 +11232,18 @@ Trondheim Værnes
 Vadsø
 Stavanger Sola
 
+2
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
 1
 1
 0
@@ -11063,12 +11255,9 @@ Stavanger Sola
 1
 3
 
-209
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
-
 Allegato R
 
 Appalti pubblici
@@ -11101,10 +11290,8 @@ servizio al pubblico nel campo della produzione, del trasporto o della
 distribuzione di gas o di calore o l’approvvigionamento di queste reti in
 gas o calore,
 (ii) lo sfruttamento di un’area geografica per la prospezione o l’estrazione
-di petrolio, gas, carbone o altri combustibili solidi81;
-81
-
-210
+di petrolio, gas, carbone o altri combustibili solidi80;
+80
 
 In seguito ai cambiamenti delle norme nazionali concernenti gli enti che assicurano un
 servizio al pubblico in Norvegia, ed essendo state stabilite norme alternative che
@@ -11118,11 +11305,13 @@ sua richiesta, in seguito a una Dec. dell’Autorità di vigilanza AELS che sanc
 Norvegia ha correttamente trasposto la Direttiva 94/22/CE del Parlamento europeo e del
 Consiglio del 30 mag. 1994, una condizione indispensabile per la concessione di una simile esenzione.
 
-AELS. Conv. istitutiva
+211
 
 0.632.31
 
-(c) «enti privati che forniscono un servizio al pubblico» gli enti che, pur esulando dall’ambito dell’AAP82, beneficiano di diritti esclusivi o speciali loro attribuiti ai fini dell’esercizio di questa attività dalla competente autorità di
+Tariffe doganali
+
+(c) «enti privati che forniscono un servizio al pubblico» gli enti che, pur esulando dall’ambito dell’AAP81, beneficiano di diritti esclusivi o speciali loro attribuiti ai fini dell’esercizio di questa attività dalla competente autorità di
 uno degli Stati membri, tra le cui attività rientrino una o più di quelle citate
 ai punti da (i) a (v) qui di seguito:
 (i) la messa a disposizione o la gestione di reti fisse destinate a fornire un
@@ -11160,16 +11349,17 @@ Servizi
 Per quanto concerne i servizi, compresi quelli di costruzione, il presente allegato si
 applica a quelli enumerati alle appendici 10 e 11 del presente allegato.
 
-82
+81
+
+212
 
 RS 0.632.231.422. Testo in vigore il 21 giu. 2001.
 
-211
+AELS. Conv. istitutiva
 
-0.632.31
 Art. 5
 
-Tariffe doganali
+0.632.31
 
 Valori soglia
 
@@ -11197,7 +11387,7 @@ Per quanto riguarda le procedure e le pratiche di aggiudicazione degli appalti a
 sotto dei valori soglia fissati nell’articolo 5, gli Stati membri s’impegnano a incoraggiare i rispettivi enti interessati a trattare i fornitori e i prestatori di servizi di altri
 Stati membri conformemente alle disposizioni dell’articolo 37 paragrafo 2 della
 Convenzione. Tale disposizione non pregiudica i provvedimenti resi necessari dallo
-sviluppo del mercato interno svizzero83 o altri provvedimenti notificati dagli Stati
+sviluppo del mercato interno svizzero82 o altri provvedimenti notificati dagli Stati
 membri e che figurano nell’appendice 12 del presente allegato.
 Art. 8
 
@@ -11212,20 +11402,19 @@ Gli Stati membri assicurano che le procedure di aggiudicazione e di contestazion
 siano non discriminatorie e trasparenti. Le procedure di aggiudicazione e di contestazione specificate nell’appendice 14 sono applicabili agli enti previsti dal presente
 allegato.
 
-83
-
-212
+82
 
 Questa esenzione interessa unicamente le procedure di contestazione previste dalla LF del
 6 ott. 1995 sul mercato interno mediante procedure di aggiudicazione al di sotto dei valori
 soglia (RS 943.02). La legge tratta dello sviluppo del mercato interno svizzero tenendo
 conto della struttura federale della Svizzera.
 
-AELS. Conv. istitutiva
-
-Art. 10
+213
 
 0.632.31
+Art. 10
+
+Tariffe doganali
 
 Scambio d’informazioni
 
@@ -11242,11 +11431,11 @@ allegato.
 allegato e delle appendici.
 3. Il Consiglio può modificare l’articolo 5 e le appendici del presente allegato.
 
-213
+214
 
 0.632.31
 
-Tariffe doganali
+AELS. Conv. istitutiva
 
 Allegato R – Appendice 1
 
@@ -11265,11 +11454,11 @@ Enti di produzione, trasporto e distribuzione di acqua potabile. Tali enti opera
 conformemente alla legislazione cantonale o locale, oppure in base ad accordi individuali conformi a tale legislazione.
 Ad esempio: Wasserversorgung Zug AG, Wasserversorgung Düdingen.
 
-214
+215
 
 0.632.31
 
-AELS. Conv. istitutiva
+Tariffe doganali
 
 Allegato R – Appendice 2
 
@@ -11290,16 +11479,18 @@ jf. kap. V (LOV 1917-12-14 16, kap. 1), oppure
 Vassdragsreguleringsloven (LOV 1917-12-14 17) oppure Energiloven (LOV 199006-29 50).
 Svizzera
 Enti di trasporto e di distribuzione di energia elettrica ai quali può essere accordato il
-diritto di esproprio a norma della legge federale del 24 giugno 190284 concernente
+diritto di esproprio a norma della legge federale del 24 giugno 190283 concernente
 gli impianti elettrici a corrente forte e a corrente debole.
 Enti di produzione di energia elettrica a norma della legge federale del 22 dicembre
-191685 sull’utilizzazione delle forze idriche e della legge federale del 23 dicembre
-195986 sull’uso pacifico dell’energia nucleare e la protezione contro le radiazioni.
+191684 sull’utilizzazione delle forze idriche e della legge federale del 23 dicembre
+195985 sull’uso pacifico dell’energia nucleare e la protezione contro le radiazioni.
 Ad esempio: CKW, ATEL, EGL.
 
+83
 84
 85
-86
+
+216
 
 RS 734.0
 RS 721.80
@@ -11307,11 +11498,9 @@ RS 721.80
 n. 1, 1995 4954, 2002 3673 art. 17 n. 3, 2004 3503 all. n. 4. RU 2004 4719 all. n. I 1].
 Vedi ora la LF del 21 mar. 2003 sull’energia nucleare (RS 732.1).
 
-215
-
 0.632.31
 
-Tariffe doganali
+AELS. Conv. istitutiva
 
 Allegato R – Appendice 3
 
@@ -11327,21 +11516,22 @@ Enti che trasportano o distribuiscono il calore secondo la Lov om produksjon, om
 (Energiloven).
 Svizzera
 Enti preposti al trasporto o alla distribuzione di gas in virtù di una concessione a
-norma dell’articolo 2 della legge federale del 4 ottobre 196387 sugli impianti di
+norma dell’articolo 2 della legge federale del 4 ottobre 196386 sugli impianti di
 trasporto in condotta di combustibili e carburanti liquidi o gassosi.
 Enti che si occupano di trasporto o di distribuzione del calore in virtù di una concessione cantonale.
 Ad esempio: SWISSGAS AG, Gaznat SA, Gasverbund Ostschweiz AG, REFUNA
 AG, Cadbar SA.
 
-87
-
-216
+86
 
 RS 746.1
 
-AELS. Conv. istitutiva
+217
 
 0.632.31
+
+Tariffe doganali
+
 Allegato R – Appendice 4
 
 Prospezione ed estrazione di petrolio o gas
@@ -11356,21 +11546,20 @@ undersøkelse etter og utvinning av petroleum i grunnen under norsk landomrade
 (LOV 1973-05-04 21).
 Svizzera
 Enti preposti alla prospezione e allo sfruttamento di giacimenti di petrolio o di gas in
-conformità del Concordato del 24 settembre 195588 concernente la ricerca e lo
+conformità del Concordato del 24 settembre 195587 concernente la ricerca e lo
 sfruttamento di giacimenti petroliferi tra i Cantoni di Zurigo, Svitto, Glarona, Zugo,
 Sciaffusa, Appenzello esterno, Appenzello interno, San Gallo, Argovia e Turgovia.
 Ad esempio : Seag AG.
 
-88
+87
+
+218
 
 RU 1957 169
 
-217
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
-
 Allegato R – Appendice 5
 
 Prospezione ed estrazione di carbone e di altri combustibili solidi
@@ -11383,11 +11572,11 @@ Norvegia
 Svizzera
 –
 
-218
+219
 
 0.632.31
 
-AELS. Conv. istitutiva
+Tariffe doganali
 
 Allegato R – Appendice 6
 
@@ -11403,21 +11592,21 @@ jernbane, herunder sporvei, tunnelbane og forstadsbane m.m (LOV 1993-06-11 100)
 Svizzera
 Ferrovie federali svizzere (FFS)
 Enti ai sensi dell’articolo 1 capoverso 2 e dell’articolo 2 capoverso 1 della legge
-federale del 20 dicembre 195789 sulle ferrovie, nella misura in cui gestiscano servizi
-di trasporto pubblico per ferrovia a scartamento normale e ridotto.90
+federale del 20 dicembre 195788 sulle ferrovie, nella misura in cui gestiscano servizi
+di trasporto pubblico per ferrovia a scartamento normale e ridotto.89
 Ad esempio: BLS, MthB, Chemin de fer du Jura, RhB, FO, GFM.
 
+88
 89
-90
+
+220
 
 RS 742.101
 Ad eccezione delle partecipazioni finanziarie e delle imprese che non operano direttamente nel settore dei trasporti.
 
-219
-
 0.632.31
 
-Tariffe doganali
+AELS. Conv. istitutiva
 
 Allegato R – Appendice 7
 
@@ -11436,23 +11625,21 @@ av jernbane, herunder sporvei, tunnelbane og forstadsbane m.m (LOV 1993-06-11
 100) (Jernbaneloven).
 Svizzera
 Enti che gestiscono servizi di tramvia a norma dell’articolo 2 capoverso 1 della
-legge federale del 20 dicembre 195791 sulle ferrovie.
+legge federale del 20 dicembre 195790 sulle ferrovie.
 Enti che offrono servizi di trasporto pubblico a norma dell’articolo 4 capoverso 1
-della legge federale del 29 marzo 195092 sulle imprese filoviarie.
+della legge federale del 29 marzo 195091 sulle imprese filoviarie.
 Enti che, a titolo professionale, effettuano percorsi regolari di trasporto di passeggeri
 secondo un orario in forza di una concessione a norma dell’articolo 4 della legge
-federale del 18 giugno 199393 sul trasporto di viaggiatori e l’accesso alle professioni
+federale del 18 giugno 199392 sul trasporto di viaggiatori e l’accesso alle professioni
 di trasportatore su strada qualora le loro linee abbiano una funzione di collegamento
-ai sensi dell’articolo 5 capoverso 3 dell’ordinanza del 18 dicembre 199594 concernente le indennità, i prestiti e gli aiuti finanziari secondo la legge federale sulle
+ai sensi dell’articolo 5 capoverso 3 dell’ordinanza del 18 dicembre 199593 concernente le indennità, i prestiti e gli aiuti finanziari secondo la legge federale sulle
 ferrovie.
 
+90
 91
 92
+
 93
-
-94
-
-220
 
 RS 742.101
 RS 744.21
@@ -11463,9 +11650,11 @@ RS 744.21
 l’O del 4 nov. 2009 sulle concessioni e sul finanziamentodell’infrastruttura ferroviaria
 (RS 742.120).
 
+221
+
 0.632.31
 
-AELS. Conv. istitutiva
+Tariffe doganali
 
 Allegato R – Appendice 8
 
@@ -11479,19 +11668,18 @@ Enti attivi nel campo degli impianti aeroportuali secondo la Luftfartsloven (LOV
 1993-06-11 101).
 Svizzera
 Enti che gestiscono aeroporti in forza di una concessione a norma dell’articolo 37
-capoverso 1 della legge federale del 21 dicembre 194895 sulla navigazione aerea.
+capoverso 1 della legge federale del 21 dicembre 194894 sulla navigazione aerea.
 Ad esempio: Bern-Belp, Birrfeld, Grenchen, Samedan.
 
-95
+94
+
+222
 
 RS 748.0
 
-221
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
-
 Allegato R – Appendice 9
 
 Enti contraenti nel campo degli impianti portuali marittimi o
@@ -11507,11 +11695,11 @@ Enti secondo la Havneloven (LOV 1984-06-08 51).
 Svizzera
 –
 
-222
+223
 
 0.632.31
 
-AELS. Conv. istitutiva
+Tariffe doganali
 
 Allegato R – Appendice 10
 
@@ -11526,7 +11714,7 @@ Servizi di manutenzione e riparazione
 
 6112, 6122, 633, 886
 
-Servizi di trasporto terrestre96, compresi quelli
+Servizi di trasporto terrestre95, compresi quelli
 effettuati con veicoli blindati e i servizi di corriere,
 ma esclusi i trasporti di posta
 
@@ -11545,7 +11733,7 @@ di trasporti per ferrovia) e per via aerea
 
 Servizi di telecomunicazione
 
-75297
+75296
 
 Servizi finanziari:
 
@@ -11557,7 +11745,7 @@ servizi assicurativi
 
 b)
 
-servizi bancari e d’investimento98
+servizi bancari e d’investimento97
 
 812, 814
 
@@ -11577,7 +11765,7 @@ Servizi di studio di mercato e di sondaggio
 Servizi di consulenza nel campo della gestione e
 servizi connessi
 
-865, 86699
+865, 86698
 
 867
 Servizi d’architettura; servizi d’ingegneria,
@@ -11588,11 +11776,13 @@ Servizi pubblicitari
 871
 Servizi di pulizia degli edifici e servizi di gestione di 874, 82201-82206
 proprietà immobiliari
+95
 96
 97
+
 98
 
-99
+224
 
 Esclusi i servizi di trasporto per ferrovia.
 Esclusi i servizi di telefonia vocale, di telex, di radiotelefonia, di radioavviso e di
@@ -11602,11 +11792,9 @@ trasferimento di titoli o di altri strumenti finanziari, come pure dei servizi f
 banche centrali.
 Esclusi i servizi d’arbitraggio e di conciliazione.
 
-223
-
 0.632.31
 
-Tariffe doganali
+AELS. Conv. istitutiva
 
 Oggetto
 
@@ -11623,12 +11811,16 @@ rifiuti: servizi di risanamento e servizi affini
 Gli impegni presi dagli Stati membri nel campo dei servizi in forza dell’allegato,
 compresi quelli relativi all’edilizia, sono circoscritti agli impegni iniziali specificati
 negli elenchi degli impegni specifici del 15 aprile 1994 presentati nell’ambito
-dell’Accordo generale sugli scambi di servizi100.
+dell’Accordo generale sugli scambi di servizi99.
 Il presente allegato non si applica:
+
+99
+100
+
 1.
 
 agli appalti di servizi aggiudicati a un ente che sia esso stesso un’amministrazione aggiudicatrice ai sensi del presente allegato e degli allegati 1, 2 o 3
-dell’AAP101 in base a un diritto esclusivo, di cui tale ente beneficia in forza
+dell’AAP100 in base a un diritto esclusivo, di cui tale ente beneficia in forza
 di disposizioni legislative, regolamentari o amministrative pubblicate;
 
 2.
@@ -11654,17 +11846,14 @@ all’appalto di manodopera;
 agli appalti riguardanti l’acquisto, lo sviluppo, la produzione o la coproduzione di elementi di programmi da parte di organismi radiotelevisivi e agli
 appalti relativi alle fasce orarie per le trasmissioni.
 
-100
-101
-
-224
-
 RS 0.632.20 All. 1B
 RS 0.632.231.422
 
+225
+
 0.632.31
 
-AELS. Conv. istitutiva
+Tariffe doganali
 
 Allegato R – Appendice 11
 
@@ -11709,37 +11898,37 @@ Altri servizi
 
 Gli impegni presi dagli Stati membri nell’ambito dei servizi di costruzione conformemente al presente allegato sono circoscritti agli impegni iniziali specificati negli
 elenchi degli impegni specifici del 15 aprile 1994 presentati nell’ambito
-dell’Accordo generale sugli scambi di servizi102 (GATS).
+dell’Accordo generale sugli scambi di servizi101 (GATS).
 
-102
+101
+
+226
 
 RS 0.632.20 All. 1B
 
-225
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
-
 Allegato R – Appendice 12
 
 Provvedimenti notificati dagli Stati membri
 Provvedimenti notificati dalla Svizzera:
 –
 
-103
-
-226
+102
 
 I mezzi di ricorso di cui all’articolo 9 dell’allegato introdotti nei Cantoni e
 nei Comuni per gli appalti inferiori alle soglie disposte dalla legge federale
-sul mercato interno del 6 ottobre 1995103.
+sul mercato interno del 6 ottobre 1995102.
 
 RS 943.02
 
-AELS. Conv. istitutiva
+227
 
 0.632.31
+
+Tariffe doganali
+
 Allegato R – Appendice 13
 
 Eccezioni
@@ -11775,11 +11964,11 @@ attribuiscono per fini diversi dal perseguimento delle loro attività di cui all
 dell’allegato, ovvero per perseguire le proprie attività al di fuori di ciascuno Stato
 membro, non utilizzando la rete o l’area geografica di tale Stato membro.
 
-227
+228
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 Rivendita o affitto a terzi
 Le disposizioni dell’allegato non si applicano agli appalti aggiudicati a fini di rivendita o di affitto a terzi, quando l’ente aggiudicatore non goda di diritti speciali o
@@ -11811,16 +12000,16 @@ agli acquisti che esercitano un’attività ai sensi dell’articolo 2(a) dell�
 questi contratti hanno per oggetto il rifinanziamento secondo il modello «sale and
 lease back» di un appalto aggiudicato conformemente alle regole dell’allegato.
 
-228
+229
 
 0.632.31
 
-AELS. Conv. istitutiva
+Tariffe doganali
 
 Allegato R – Appendice 14
 
 Procedure di aggiudicazione e di contestazione
-Le seguenti disposizioni dell’AAP104 sono applicabili all’allegato:
+Le seguenti disposizioni dell’AAP103 sono applicabili all’allegato:
 Articolo II
 
 Valutazione degli appalti
@@ -11894,33 +12083,33 @@ Articolo XXIV (6) (a & b)
 
 Disposizioni finali (Rettifiche o modifiche)
 
-104
+103
+
+230
 
 RS 0.632.231.422
 
-229
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
-
 Allegato S
 
 Organi, comitati e altri organismi istituiti dal Consiglio
 (art. 43 par. 3 della Convenzione)
+
 Comitati
-1. …105
-2. Comitato degli esperti in materia di ostacoli tecnici agli scambi106
-3. Comitato degli esperti in materia di origine e dogana107
-4. …108
-5. Comitato economico109
-6. …110
-7. Comitato di parlamentari111
-8. Comitato consultivo112
-9. Comitato del bilancio113
-10. Commissione di revisione dei conti114
-11. …115
-12. Comitato per le relazioni con i Paesi terzi116
+1. 104 …
+2. Comitato degli esperti in materia di ostacoli tecnici agli scambi105
+3. Comitato degli esperti in materia di origine e dogana106
+4. 107 …
+5. Comitato economico108
+6. 109 …
+7. Comitato di parlamentari110
+8. Comitato consultivo111
+9. Comitato del bilancio112
+10. Commissione di revisione dei conti113
+11. 114 …
+12. Comitato per le relazioni con i Paesi terzi115
 13. Comitato in materia di sementi (allegato E)
 14. Comitato in materia di agricoltura biologica (allegato F)
 15. Comitato istituito nell’allegato I
@@ -11928,6 +12117,7 @@ Comitati
 17. Comitato in materia di trasporti terrestri (allegato P)
 18. Comitato in materia di trasporto aereo (allegato Q)
 
+104
 105
 106
 107
@@ -11939,9 +12129,6 @@ Comitati
 113
 114
 115
-116
-
-230
 
 Dec. del Consiglio n. 2/2010 (RU 2010 3531).
 Dec. del Consiglio n. 10/84, emendata dalle Dec. n. 8/88 e 4/94.
@@ -11958,35 +12145,36 @@ Consiglio n. 6/98.
 Dec. del Consiglio n. 2/2010 (RU 2010 3531).
 Dec. del Consiglio n. 2/96.
 
-AELS. Conv. istitutiva
+231
 
 0.632.31
-
 19. Comitato in materia di appalti pubblici (allegato R)
-20. Comitato di facilitazione del commercio117
-Gruppo di esperti
-1. a 6. …118
+20. Comitato di facilitazione del commercio116
 
+Gruppo di esperti
+1. a 6. …117
+
+116
 117
-118
+
+232
 
 Dec. del Consiglio n. 1/2010 (RU 2010 3989).
 Dec. del Consiglio n. 2/2010 (RU 2010 3531).
 
-231
-
-0.632.31
-
 Tariffe doganali
 
+AELS. Conv. istitutiva
+
+0.632.31
 Allegato T
 
 Arbitrato
 (art. 48 della Convenzione)
 Art. 1
 
-Costituzione e funzionamento del tribunale arbitrale,
-esecuzione delle sentenze
+Costituzione e funzionamento del tribunale arbitrale, esecuzione
+delle sentenze
 
 1. Il tribunale arbitrale si compone di tre membri.
 2. Con la notifica scritta, conformemente all’articolo 48 della Convenzione, lo Stato
@@ -12020,11 +12208,11 @@ formulare proposte orali.
 del tribunale arbitrale. Con l’accordo delle parti della controversia, è possibile prorogare questo termine di tre mesi.
 10. Le parti della controversia si assumono in misura uguale le spese del tribunale
 arbitrale, compresi gli onorari dei suoi membri. Gli onorari e le spese dovuti ai
-232
-
-AELS. Conv. istitutiva
+233
 
 0.632.31
+
+Tariffe doganali
 
 membri del tribunale arbitrale fissati in virtù dei presenti articoli sottostanno alle
 tariffe stabilite dal Consiglio e in vigore al momento della costituzione del tribunale
@@ -12072,12 +12260,11 @@ un effetto equivalente al pregiudizio subìto.
 giorni dalla data della richiesta di cui al paragrafo 2 o entro un altro termine pattuito
 dalle parti della controversia.
 
-233
+234
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
-
 Allegato U
 
 Applicazione territoriale
@@ -12087,17 +12274,20 @@ dell’AELS del 21 giugno 2001, il Regno di Norvegia può esentare il territorio
 Svalbard dall’applicazione della Convenzione, eccetto nell’ambito degli scambi di
 merci.
 
-234
-
-AELS. Conv. istitutiva
+235
 
 0.632.31
-Allegato V119
+
+Tariffe doganali
+
+Allegato V118
 (art. 8)
 
 Prodotti agricoli di base
 
-119
+118
+
+236
 
 Introdotto dal n. II della Dec. n. 2/2012 del Consiglio del 21 giu. 2012 (RU 2013 2033).
 Aggiornato dalla Dec. n. 4/2013 del Consiglio del 22 ott. 2013, in vigore per la Svizzera
@@ -12105,48 +12295,46 @@ dal 1° apr. 2014 (RU 2014 759).
 La versione originale inglese dell’all. V della Conv. è l’unica disponibile. Può essere consultata sul sito Internet della Segreteria dell’AELS:
 www.efta.int/legal-texts/efta-convention/annexes
 
-235
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
-
-Allegato W120
+Allegato W119
 (art. 8)
 
 Prodotti agricoli trasformati
 
-120
-
-236
+119
 
 Introdotto dal n. II della Dec. n. 2/2012 del Consiglio del 21 giu. 2012, in vigore per la
 Svizzera dal 1° lug. 2013 (RU 2013 2033). La versione originale inglese dell’all. W della
 Conv. è l’unica disponibile. Può essere consultata sul sito Internet della Segreteria
 dell’AELS: www.efta.int > Legal Texts > EFTA Convention > Annexes and Protocols.
 
-AELS. Conv. istitutiva
-
-0.632.31
-Allegato X121
-(art. 8)
-
-Prodotti agricoli non compresi nei capitoli 1‒24 del Sistema
-armonizzato (SA)122
-
-121
-
-Introdotto dal n. II della Dec. n. 2/2012 del Consiglio del 21 giu. 2012, in vigore per la
-Svizzera dal 1° lug. 2013 (RU 2013 2033). La versione originale inglese dell’all. X della
-Conv. è l’unica disponibile. Può essere consultata sul sito Internet della Segreteria
-dell’AELS: www.efta.int > Legal Texts > EFTA Convention > Annexes and Protocols.
-122 RS 0.632.11
-
 237
 
 0.632.31
 
 Tariffe doganali
+
+Allegato X120
+(art. 8)
+
+Prodotti agricoli non compresi nei capitoli 1‒24 del Sistema
+armonizzato (SA)121
+
+120
+
+Introdotto dal n. II della Dec. n. 2/2012 del Consiglio del 21 giu. 2012, in vigore per la
+Svizzera dal 1° lug. 2013 (RU 2013 2033). La versione originale inglese dell’all. X della
+Conv. è l’unica disponibile. Può essere consultata sul sito Internet della Segreteria
+dell’AELS: www.efta.int > Legal Texts > EFTA Convention > Annexes and Protocols.
+121 RS 0.632.11
+
+238
+
+AELS. Conv. istitutiva
+
+0.632.31
 
 Atto finale
 Concluso a Vaduz il 21 giugno 2001
@@ -12180,8 +12368,6 @@ Allegato VI
 Allegato VII
 Allegato VIII
 
-238
-
 Allegato Dbis della Convenzione – Elenco delle concessioni
 tariffali relative ai prodotti agricoli
 Allegato J della Convenzione – Sementi
@@ -12206,7 +12392,9 @@ Protocollo 3
 Appendice 3 Riconoscimento reciproco delle qualifiche
 professionali (diplomi, certificati e altri titoli)
 
-AELS. Conv. istitutiva
+239
+
+0.632.31
 
 Annexe IX
 Allegato X
@@ -12217,7 +12405,9 @@ Allegato XIII
 Allegato XIV
 Allegato XV
 
-0.632.31
+240
+
+Tariffe doganali
 
 Allegato P della Convenzione – Riserve dell’Islanda relative agli
 investimenti e ai servizi
@@ -12265,11 +12455,9 @@ Appendice 7 Enti preposti agli acquisti nel campo dei trasporti
 urbani su rotaia, delle tramvie, delle filovie o delle
 linee d’autobus
 
-239
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
 
 Appendice 8
 
@@ -12327,11 +12515,11 @@ Contingenti per i veicoli pesanti;
 
 Protezione degli investimenti in relazione con Stati terzi.
 
-240
-
-AELS. Conv. istitutiva
+241
 
 0.632.31
+
+Tariffe doganali
 
 I plenipotenziari degli Stati dell’AELS hanno pure preso atto della Dichiarazione
 della Norvegia e della Svizzera relativa al protocollo 1, appendice 2 dell’allegato K
@@ -12343,11 +12531,11 @@ sarà depositato presso il Governo di Norvegia.
 
 (Seguono le firme)
 
-241
+242
 
 0.632.31
 
-Tariffe doganali
+AELS. Conv. istitutiva
 
 Campo d’applicazione dell’emendamento il 1° giugno 2002
 Stati partecipanti
@@ -12363,8 +12551,6 @@ Svizzera
 24 aprile
 8 marzo
 12 aprile
-
-242
 
 Entrata in vigore
 
@@ -12383,33 +12569,35 @@ Entrata in vigore
 2002
 2002
 
-AELS. Conv. istitutiva
-
-0.632.31
-Dichiarazione comune
-
-Evoluzione del diritto
-Gli Stati membri assicurano un aggiornamento regolare della Convenzione in modo
-da adeguarla all’evoluzione dell’Accordo sullo Spazio economico europeo123 e agli
-Accordi bilaterali del 21 giugno 1999124 tra la Confederazione Svizzera, da una
-parte, e la CE ed eventualmente i suoi Stati membri, dall’altra. Nei tre mesi successivi all’entrata in vigore dell’Accordo di emendamento della Convenzione istitutiva
-dell’AELS del 21 giugno 2001, gli Stati membri adeguano la Convenzione tenendo
-conto degli sviluppi comuni dell’Accordo SEE e degli Accordi bilaterali Svizzera–
-CE.
-
-123
-124
-
-FF 1992 IV 481
-RS 0.142.112.681, 0.172.052.68, 0.420.513.1, 0.740.72, 0.748.127.192.68, 0.916.026.81,
-0.946.526.81
-
 243
 
 0.632.31
 
 Tariffe doganali
 
+Dichiarazione comune
+
+Evoluzione del diritto
+Gli Stati membri assicurano un aggiornamento regolare della Convenzione in modo
+da adeguarla all’evoluzione dell’Accordo sullo Spazio economico europeo122 e agli
+Accordi bilaterali del 21 giugno 1999123 tra la Confederazione Svizzera, da una
+parte, e la CE ed eventualmente i suoi Stati membri, dall’altra. Nei tre mesi successivi all’entrata in vigore dell’Accordo di emendamento della Convenzione istitutiva
+dell’AELS del 21 giugno 2001, gli Stati membri adeguano la Convenzione tenendo
+conto degli sviluppi comuni dell’Accordo SEE e degli Accordi bilaterali Svizzera–
+CE.
+
+122
+123
+
+244
+
+FF 1992 IV 481
+RS 0.142.112.681, 0.172.052.68, 0.420.513.1, 0.740.72, 0.748.127.192.68, 0.916.026.81,
+0.946.526.81
+
+AELS. Conv. istitutiva
+
+0.632.31
 Dichiarazione comune
 
 Concorrenza
@@ -12423,11 +12611,11 @@ particolare le notifiche, le consultazioni e gli scambi di informazioni, allo sc
 facilitare un’applicazione efficace dell’articolo 18 (ex art. 15). Gli Stati membri
 concludono accordi di cooperazione qualora lo ritengano auspicabile.
 
-244
+245
 
 0.632.31
 
-AELS. Conv. istitutiva
+Tariffe doganali
 
 Dichiarazione comune
 
@@ -12438,12 +12626,11 @@ reciproco riconoscimento in materia di valutazione della conformità a condizion
 che le modalità previste agli articoli 53 e 59 della Convenzione (versione consolidata) e all’articolo 10 dell’allegato I non ostacolino il buon funzionamento della cooperazione in questo ambito, anche nei confronti della Comunità europea. Gli Stati
 membri riesaminano tali modalità se necessario.
 
-245
+246
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
-
 Dichiarazione comune
 
 Applicazione parallela dell’Allegato I (versione consolidata) sul
@@ -12451,21 +12638,22 @@ reciproco riconoscimento in materia di valutazione della
 conformità e dell’Accordo sul reciproco riconoscimento tra la
 Svizzera e la CE
 Gli Stati membri convengono che l’allegato deve essere applicato parallelamente
-all’accordo tra la Svizzera e la CE sul reciproco riconoscimento in materia di valutazione della conformità125.
+all’accordo tra la Svizzera e la CE sul reciproco riconoscimento in materia di valutazione della conformità124.
 Gli Stati membri si impegnano ad aggiornare le appendici dell’allegato I (versione
 consolidata) al più tardi un mese dopo l’entrata in vigore di quest’ultimo.
 Per evitare ogni dubbio gli Stati membri confermano che, ai sensi dell’allegato, i
 rapporti, i certificati, le autorizzazioni e i marchi di conformità rilasciati da organismi riconosciuti in virtù dell’ARR tra la Svizzera e la CE sono accettati.
 
-125
-
-246
+124
 
 RS 0.946.526.81
 
-AELS. Conv. istitutiva
+247
 
 0.632.31
+
+Tariffe doganali
+
 Dichiarazione comune
 
 Reciproco riconoscimento delle buone pratiche cliniche e delle
@@ -12482,12 +12670,11 @@ delle sperimentazioni cliniche nella Comunità europea, il reciproco riconoscime
 del controllo ufficiale di dette sperimentazioni dovrà essere esaminato dettagliatamente in un futuro prossimo e le modalità pratiche dovranno essere fissate in un
 capitolo distinto.
 
-247
+248
+
+AELS. Conv. istitutiva
 
 0.632.31
-
-Tariffe doganali
-
 Dichiarazione comune
 
 Contingenti per i veicoli pesanti
@@ -12495,11 +12682,11 @@ Per quanto concerne gli articoli 8 paragrafi 2 e 3 e 26 dell’allegato P sui tr
 terrestri (versione consolidata), gli Stati membri dichiarano di riesaminare gli accordi conclusi in considerazione delle proprie esperienze e dei propri bisogni. La Svizzera trasmetterà regolarmente al Consiglio le statistiche e le informazioni riguardanti
 l’utilizzazione dei contingenti per i veicoli pesanti.
 
-248
+249
 
 0.632.31
 
-AELS. Conv. istitutiva
+Tariffe doganali
 
 Dichiarazione comune
 
@@ -12507,23 +12694,7 @@ Protezione degli investimenti in relazione con Stati terzi
 Gli Stati membri intendono convenire linee direttive comuni per proteggere gli
 investimenti dei loro rispettivi investitori in Stati terzi.
 
-249
-
-0.632.31
-
-Tariffe doganali
-
-Dichiarazione comune126
-
-Ulteriore liberalizzazione relativa ai prodotti agricoli di base
-
-126
-
 250
-
-Introdotta dal n. III della Dec. n. 2/2012 del Consiglio del 21 giu. 2012, in vigore per la
-Svizzera dal 1° lug. 2013 (RU 2013 2033). La versione originale inglese della dichiarazione comune è l’unica disponibile. Può essere consultata sul sito Internet della Segreteria
-dell’AELS: www.efta.int > Legal Texts > EFTA Convention > Annexes and Protocols.
 
 0.632.31
 
@@ -12543,6 +12714,16 @@ di emendamento della Convenzione istitutiva dell’AELS del 21 giugno 2001.
 
 0.632.31
 
+Tariffe doganali
+
+Dichiarazione comune125
+
+Ulteriore liberalizzazione relativa ai prodotti agricoli di base
+
+125
+
 252
 
-Tariffe doganali
+Introdotta dal n. III della Dec. n. 2/2012 del Consiglio del 21 giu. 2012, in vigore per la
+Svizzera dal 1° lug. 2013 (RU 2013 2033). La versione originale inglese della dichiarazione comune è l’unica disponibile. Può essere consultata sul sito Internet della Segreteria
+dell’AELS: www.efta.int > Legal Texts > EFTA Convention > Annexes and Protocols.
