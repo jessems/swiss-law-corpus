@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.08"
 title: "Règlement sur l'organe de médiation de la police"
 lang: "fr"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/180393/fr"
+version: "2017-02-08"
+source: "https://www.lexfind.ch/tolv/180394/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32001"
 format: "pdf"
 ---
@@ -93,9 +93,11 @@ verbal;
 c) le chef du département, pour des situations parvenues à sa connaissance et susceptibles de se résoudre par la médiation;
 d) le commandant, pour des situations parvenues à sa connaissance et susceptibles de se résoudre par la médiation;
 e) le Ministère public, pour des situations parvenues à sa connaissance et susceptibles de se résoudre par la médiation au sens de l'article 34A de la loi d'application du code
-pénal suisse et d'autres lois fédérales en matière pénale, du 27 août 2009.
-2 L'organe de médiation n'a pas compétence pour examiner une affaire qui fait l'objet d'une procédure pénale en cours, à moins que cette dernière soit suspendue en vue d'un
+pénal suisse et d'autres lois fédérales en matière pénale, du 27 août 2009;
+f) le Tribunal des mineurs, pour des situations parvenues à sa connaissance et susceptibles de se résoudre par la médiation au sens de l'article 17 de la loi fédérale sur la
 
+procédure pénale applicable aux mineurs, du 20 mars 2009. (1)
+2 L'organe de médiation n'a pas compétence pour examiner une affaire qui fait l'objet d'une procédure pénale en cours, à moins que cette dernière soit suspendue en vue d'un
 règlement à l'amiable devant lui.
 3 L’organe de médiation ne connaît pas des conflits internes à la police, de ceux qui concernent les relations de travail entre l'administration et ses collaborateurs ni de ceux qui lui sont
 signalés de façon anonyme.
@@ -126,10 +128,17 @@ F 1 05.08
 
 R sur l’organe de médiation de la police
 
-Modification : néant
-
 Date d'adoption
-24.02.2016
 
 Entrée en vigueur
+
+24.02.2016
+
 01.05.2016
+
+01.02.2017
+
+08.02.2017
+
+Modification :
+1. n. : 13/1f
