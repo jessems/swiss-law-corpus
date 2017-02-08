@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "419.111"
 title: "Ausführungsbestimmungen über die Ausrichtung von Ausbildungsbeiträgen"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/68056/de"
+version: "2017-02-09"
+source: "https://www.lexfind.ch/tolv/68058/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13269"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 419.111
 Ausführungsbestimmungen
 über die Ausrichtung von Ausbildungsbeiträgen
-vom 10. Juni 2014 (Stand 1. August 2014)
+vom 10. Juni 2014 (Stand 9. Februar 2017)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 21 der Stipendienverordnung vom 16. April 2014 1)
 beschliesst:
@@ -40,11 +40,7 @@ Berufslehren, Berufsfachschulen, berufspraktische Bildungen und
 eidgenössische Berufsmaturitätsschulen nach dem Bundesgesetz
 über die Berufsbildung;
 c.
-Handelsmittelschulen, Fachmittelschulen und Gymnasien, PH-Vorbereitungskurse
-sowie
-Passerellen
-(eingeschlossen
-Austauschjahre).
+Handelsmittelschulen, Fachmittelschulen und Gymnasien, PH-Vorbereitungskurse sowie Passerellen (eingeschlossen Austauschjahre).
 
 1)
 
@@ -184,7 +180,7 @@ für jedes minderjährige oder in Ausbildung stehende Kind, für dessen Unterhal
 3
 
 Im Fall von Art. 8 Abs. 2 dieser Ausführungsbestimmungen werden die
-Beträge gemäss Art. 7 und Art. 8 Abs. 1 dieser Ausführungsbestimmungen nicht mehr berücksichtigt.
+Beträge gemäss Art. 7 und Art. 8 Abs. 1 dieser Ausführungsbestimmun gen nicht mehr berücksichtigt.
 Art. 9
 
 Zumutbare Eigenleistung
@@ -274,7 +270,7 @@ Verhältnis zwischen Stipendien und Darlehen
 
 1
 
-Für die erste Ausbildung auf der Tertiärstufe werden Stipendien und Darlehen gesplittet: 80 Prozent werden als Stipendium, 20 Prozent als Darlehen ausbezahlt.
+Für die erste Ausbildung auf der Tertiärstufe werden Stipendien und Darlehen gesplittet: 70 Prozent werden als Stipendium, 30 Prozent als Darlehen ausbezahlt. *
 2
 
 Ergibt sich aus dem Splitting ein Darlehensbetrag von weniger als 500
@@ -371,6 +367,9 @@ Aufgehobene Erlasse:
 AB über Ausbildungsbeiträge vom 30. Juni 1992 ( OGS 1993, 41, OGS
 1997, 100, OGS 1999, 20, OGS 2000, 17, OGS 2004, 51, OGS 2005, 23,
 OGS 2006, 65, OGS 2007, 26 und 35, OGS 2012, 48)
+Geändert durch:
+Nachtrag vom 7. Februar 2017, in Kraft seit 9. Februar 2017 (OGS 2017,
+7)
 
 8
 
@@ -388,14 +387,19 @@ Element
 Fundstelle
 
 10.06.2014
+07.02.2017
 
 01.08.2014
+09.02.2017
 
 Erlass
+Art. 13 Abs. 1
 
 Erstfassung
+geändert
 
 OGS 2014, 28
+OGS 2017, 7
 
 9
 
@@ -413,13 +417,18 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 13 Abs. 1
 
 10.06.2014
+07.02.2017
 
 01.08.2014
+09.02.2017
 
 Erstfassung
+geändert
 
 OGS 2014, 28
+OGS 2017, 7
 
 10
