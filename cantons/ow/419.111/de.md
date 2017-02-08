@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "419.111"
 title: "Ausführungsbestimmungen über die Ausrichtung von Ausbildungsbeiträgen"
 lang: "de"
-version: "2014-08-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/419.111/versions/867/show_as_json"
+version: "2017-02-09"
+source: "https://gdb.ow.ch/api/de/texts_of_law/419.111/versions/1178/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13269"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Ausrichtung von Ausbildungsbeiträgen
 
-vom 10.06.2014 (Stand 01.08.2014)
+vom 10.06.2014 (Stand 09.02.2017)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -141,7 +141,7 @@ beschliesst:
 
 ###### Art. 13 Verhältnis zwischen Stipendien und Darlehen
 
-<sup>1</sup> Für die erste Ausbildung auf der Tertiärstufe werden Stipendien und Darlehen gesplittet: 80 Prozent werden als Stipendium, 20 Prozent als Darlehen ausbezahlt.
+<sup>1</sup> Für die erste Ausbildung auf der Tertiärstufe werden Stipendien und Darlehen gesplittet: 70 Prozent werden als Stipendium, 30 Prozent als Darlehen ausbezahlt. \*
 
 <sup>2</sup> Ergibt sich aus dem Splitting ein Darlehensbetrag von weniger als 500 Franken, so wird dieser Betrag als Stipendium ausbezahlt.
 
@@ -197,6 +197,10 @@ Aufgehobene Erlasse:
 
 AB über Ausbildungsbeiträge vom 30. Juni 1992 ( OGS 1993, 41, OGS 1997, 100, OGS 1999, 20, OGS 2000, 17, OGS 2004, 51, OGS 2005, 23, OGS 2006, 65, OGS 2007, 26 und 35, OGS 2012, 48)
 
+Geändert durch:
+
+Nachtrag vom 7. Februar 2017, in Kraft seit 9. Februar 2017 (OGS 2017, 7)
+
 OGS 2014, 28
 
 # Änderungstabelle - Nach Beschluss
@@ -204,11 +208,13 @@ OGS 2014, 28
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 10.06.2014 | 01.08.2014 | Erlass | Erstfassung | OGS 2014, 28 |
+| 07.02.2017 | 09.02.2017 | Art. 13 Abs. 1 | geändert | OGS 2017, 7 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 10.06.2014 | 01.08.2014 | Erstfassung | OGS 2014, 28 |
+| Art. 13 Abs. 1 | 07.02.2017 | 09.02.2017 | geändert | OGS 2017, 7 |
 
 [^1]: GDB 419.11
