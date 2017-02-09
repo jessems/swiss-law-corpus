@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2017-01-28"
-source: "https://www.lexfind.ch/tolv/171599/fr"
+version: "2017-02-10"
+source: "https://www.lexfind.ch/tolv/171600/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -88,9 +88,9 @@ e) possède 3 ans au moins de pratique professionnelle utile au poste, stage d�
 f) jouit d’une bonne réputation et ne fait l’objet d’aucune condamnation pour un crime ou un délit relatif à des faits portant atteinte à la probité ou à l’honneur; (11)
 g) ne fait pas l’objet d’un acte de défaut de biens et n’est pas en état de faillite. (11)
 2 Les exigences posées à l’alinéa 1, lettres d et e, ne s’appliquent pas aux juges assesseurs.
-3 Les exigences posées à l’alinéa 1, lettres a à e, ne s’appliquent pas aux juges prud’hommes et aux juges conciliateurs-assesseurs du Tribunal des prud’hommes. (27)
-4 Les exigences posées à l’alinéa 1, lettres a à c, ne s’appliquent pas aux juges conciliateurs du Tribunal des prud’hommes. (27)
-5 Demeurent réservées les dispositions légales imposant d'autres qualités particulières aux magistrats. (27)
+3 Les exigences posées à l’alinéa 1, lettres a à e, ne s’appliquent pas aux juges prud’hommes et aux juges conciliateurs-assesseurs du Tribunal des prud’hommes. (28)
+4 Les exigences posées à l’alinéa 1, lettres a à c, ne s’appliquent pas aux juges conciliateurs du Tribunal des prud’hommes. (28)
+5 Demeurent réservées les dispositions légales imposant d'autres qualités particulières aux magistrats. (28)
 Art. 6 Incompatibilités à raison de la fonction
 1 Les magistrats du pouvoir judiciaire ne peuvent :
 a) être membres du Conseil national ou du Conseil des Etats;
@@ -106,7 +106,7 @@ fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889;(1)
 i) être membres d’une commission officielle au sens de la loi sur les commissions officielles, du 18 septembre 2009, sauf lorsque la loi prévoit que l’un d’eux est membre de droit
 d’une commission. (11)
 2 L’alinéa 1, lettres c, g et i, ne s’applique pas : (11)
-a) aux juges prud’hommes, aux juges conciliateurs et aux juges conciliateurs-assesseurs du Tribunal des prud’hommes; (27)
+a) aux juges prud’hommes, aux juges conciliateurs et aux juges conciliateurs-assesseurs du Tribunal des prud’hommes; (28)
 b) aux juges assesseurs;
 c) aux juges de la Cour d’appel du pouvoir judiciaire.
 3 En dérogation à l’alinéa 1, lettres c et g, les juges suppléants peuvent :
@@ -145,7 +145,7 @@ b) aux juges prud'hommes pour autant toutefois que les juges concernés ne sièg
 Art. 10 Limite d’âge
 1 Les magistrats du pouvoir judiciaire doivent se retirer à la fin du mois dans lequel ils atteignent l’âge de 65 ans.
 2 Cette limite d’âge est portée à 72 ans pour :
-a) les juges prud’hommes, les juges conciliateurs et les juges conciliateurs-assesseurs du Tribunal des prud’hommes; (27)
+a) les juges prud’hommes, les juges conciliateurs et les juges conciliateurs-assesseurs du Tribunal des prud’hommes; (28)
 b) les juges assesseurs;(11)
 c) les juges suppléants; (11)
 d) les juges à la Cour d’appel du pouvoir judiciaire. (11)
@@ -184,7 +184,7 @@ d) en matière de gestion, lorsque leurs fonctions l’exigent.
 Art. 14 Décharges
 Lorsque l’ampleur de leur formation continue l’exige, les magistrats peuvent obtenir les décharges nécessaires.
 
-Chapitre III Surveillance
+Chapitre III(27) Surveillance des magistrats
 Art. 15(17) Conseil supérieur de la magistrature
 Les magistrats sont soumis à la surveillance du conseil supérieur de la magistrature (ci-après : conseil).
 Art. 16 Fonction du conseil
@@ -196,18 +196,27 @@ Art. 17 Composition du conseil
 1 Le conseil est composé :
 a) du procureur général;
 b) du président de la Cour de justice;
-c) de 4 magistrats titulaires ou anciens magistrats titulaires du pouvoir judiciaire, élus par les magistrats titulaires en fonction;
+c) de 2 magistrats titulaires élus par les magistrats titulaires en fonction; (27)
 d) de 3 membres désignés par le Conseil d’Etat, qui ne peuvent être magistrats ou avocats; (11)
 e) de 2 avocats au barreau, élus par les avocats inscrits au registre cantonal.
-2 Le mandat des membres visés à l’alinéa 1, lettres c à e, est de 3 ans, immédiatement renouvelable.
+2 Le mandat des membres visés à l’alinéa 1, lettres c à e, est de 3 ans, renouvelable une seule fois. (27)
 3 Un magistrat ou un avocat ayant fait l’objet d’une sanction disciplinaire ne peut siéger au conseil pendant une période de 5 ans à compter du prononcé de la sanction.
 4 Si le magistrat ou l’avocat sanctionné disciplinairement est membre du conseil, ses fonctions au sein de ce dernier prennent immédiatement fin et il est procédé à une élection
 complémentaire. Si le magistrat est membre de droit du conseil, les articles 32 et 82 s’appliquent.
-5 La liste des membres du conseil fait l’objet d’un arrêté du Conseil d’Etat et est publiée dans la Feuille d’avis officielle.
+Art. 17A(27) Suppléants
+Le conseil dispose des suppléants suivants :
+a) le procureur général est suppléé en cas d’absence par le premier en rang des premiers procureurs;
+b) le président de la Cour de justice est suppléé en cas d’absence par le premier en rang des vice-présidents;
+c) les magistrats titulaires sont suppléés en cas d’absence par un magistrat titulaire élu selon le même mode de scrutin que les titulaires, sur une liste séparée;
+d) les membres désignés par le Conseil d’Etat sontsuppléés en cas d’absence par un autre membre désigné comme suppléant par le Conseil d’Etat;
+e) les avocats au barreau sont suppléés en cas d’absence par un avocat au barreau, élu selon le même mode de scrutin que les titulaires, sur une liste séparée.
+Art. 17B(27) Conditions d’éligibilité, incompatibilités et limite d’âge
+Les articles 5, alinéa 1, lettres a, f et g, 6, alinéa 1, lettres a et b, 9, alinéas 1 et 2, et 10, alinéa 2, s’appliquent par analogie aux membres et aux membres suppléants du conseil.
+Art. 17C(27) Publication
+La liste des membres et des membres suppléants du conseil fait l’objet d’un arrêté du Conseil d’Etat et est publiée dans la Feuille d’avis officielle.
 Art. 18 Organisation du conseil
 1 Le président de la Cour de justice préside le conseil.
-2 Le conseil délibère valablement lorsque 7 de ses membres au moins sont présents. Il ne peut toutefois prononcer la destitution au sens de l’article 20, alinéa 1, lettre d, que si 9 de ses
-membres au moins sont présents.
+2 Le conseil délibère valablement lorsque 7 de ses membres au moins sont présents ou suppléés. (27)
 3 Il statue à la majorité simple. En cas d’égalité, la voix du président est prépondérante.
 4 Le président de juridiction à laquelle appartient le magistrat mis en cause participe à la délibération avec voix consultative, même lorsqu’il est par ailleurs membre du conseil.
 5 Le conseil délibère à huis clos.
@@ -217,16 +226,13 @@ Art. 18A(17) Convocation
 2 Le président convoque le conseil notamment lorsque :
 a) il prend connaissance de faits susceptibles, s’ils sont avérés, d’entraîner à l’égard du magistrat l’une des sanctions disciplinaires ou mesures prévues aux articles 20 et 21;
 b) le conseil est saisi d’une demande de préavis selon l’article 22.
-Art. 19 Procédure devant le conseil
-1 Le président peut classer les plaintes qui lui apparaissent manifestement mal fondées et en informe alors les membres du conseil. Ce dernier doit se réunir si le plaignant persiste
-dans sa plainte. Si le conseil estime que la plainte est téméraire, il peut prononcer un avertissement et, en cas de récidive, infliger au plaignant une amende de 1000 F au plus. L’article
-357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique.(17)
-2 Le conseil est libre d’ordonner dans chaque cas toutes les mesures préparatoires qui lui paraissent utiles. Il peut déléguer l’instruction d’un dossier à un ou plusieurs de ses
-membres.(17)
-3 Le conseil entend le plaignant et le magistrat mis en cause. Ces derniers peuvent se faire assister d’un avocat. (17)
-4 Les décisions sont communiquées au plaignant. (17)
-5 La loi sur la procédure administrative, du 12 septembre 1985, s’applique pour le surplus. (17)
-6 S’il l’estime opportun, le conseil peut ordonner la publication de ses décisions. (17)
+Art. 19(27) Procédure devant le conseil
+1 La loi sur la procédure administrative, du 12 septembre 1985, s’applique.
+2 Le président peut classer les dénonciations qui lui apparaissent manifestement mal fondées et en informe alors les membres du conseil. Ce dernier doit se réunir si le dénonciateur
+persiste. Si le conseil estime que la dénonciation est téméraire, il peut prononcer un avertissement et, en cas de récidive, infliger au dénonciateur une amende de 1 000 F au plus.
+3 Le conseil peut déléguer l’instruction d’un dossier à un ou plusieurs de ses membres.
+4 Le conseil ne peut prononcer une sanction disciplinaire sans avoir auparavant entendu le magistrat mis en cause, ainsi que le plaignant, lesquels peuvent se faire assister d’un avocat.
+5 Les décisions sont communiquées au dénonciateur, pour information.
 Art. 20 Sanctions disciplinaires
 1 Le magistrat qui, intentionnellement ou par négligence, viole les devoirs de sa charge, adopte un comportement portant atteinte à la dignité de la magistrature ou ne respecte pas les
 décisions du conseil est passible des sanctions disciplinaires suivantes :
@@ -245,13 +251,12 @@ c) est incapable de l’exercer, notamment en raison de son état de santé.
 2 Le conseil peut enjoindre un magistrat de compléter sa formation professionnelle.
 Art. 22(17) Préavis
 1 Celui qui sollicite le préavis du conseil supérieur de la magistrature indique s’il entend briguer un poste de magistrat titulaire, de juge suppléant, de juge assesseur, de juge
-prud’homme, de juge conciliateur ou de juge conciliateur-assesseur du Tribunal des prud’hommes.(27)
+prud’homme, de juge conciliateur ou de juge conciliateur-assesseur du Tribunal des prud’hommes.(28)
 2 Le préavis porte sur les compétences du candidat et son aptitude à devenir magistrat ou à être élu ou réélu dans la catégorie de fonction concernée. Lorsque le préavis est négatif, il
-est sommairement motivé et mentionne la position du candidat. Lorsque le préavis porte sur un magistrat en fonction, il mentionne les sanctions disciplinaires prononcées contre lui et
-les procédures disciplinaires en cours.
-3 Le conseil peut confier aux services centraux du pouvoir judiciaire la mission de réunir des informations sur le candidat et celle de l’assister dans sa tâche. En cas de préavis négatif,
-le conseil doit avoir préalablement entendu lui-même le candidat.
-4 La participation d’un membre du conseil à une procédure de préavis ne constitue pas une cause ultérieure de récusation.
+est sommairement motivé et mentionne la position du candidat. Ce dernier doit avoir été préalablement entendu par le conseil et peut se faire assister d’un avocat. Lorsque le préavis
+porte sur un magistrat en fonction, il mentionne les sanctions disciplinaires prononcées contre lui depuis la dernière élection des magistrats du pouvoir judiciaire et les procédures
+disciplinaires en cours.(27)
+3 La participation d’un membre du conseil à une procédure de préavis ne constitue pas une cause ultérieure de récusation. (27)
 Art. 23 Rapport annuel
 Le conseil présente au Grand Conseil un rapport annuel sur ses activités.
 Art. 24 Règlement électoral
@@ -264,12 +269,12 @@ Art. 25 Principe
 2 En séance plénière,les tribunaux adoptent à cet effet un règlement.
 3 Ce dernier est publié au recueil systématique de la législation genevoise.
 Art. 26 Rapport d’activité
+
 Chaque année civile, les juridictions adressent à la commission de gestion du pouvoir judiciaire un rapport écrit de leurs activités.
 Art. 27 Dotation
 Le nombre de postes de magistrat titulaire alloué à chaque juridiction aux termes de la 2 e partie de la présente loi s’entend en autant de pleines charges.
 Art. 28 Pleines charges et demi-charges
 1 Les fonctions suivantes doivent être exercées à pleine charge :
-
 a) magistrat du Ministère public;
 b) président et vice-président des tribunaux.
 2 A concurrence de 20% de la dotation de la juridiction, les autres fonctions peuvent être exercées à demi-charge.
@@ -345,12 +350,12 @@ c) d’un magistrat d’une juridiction ou d’une cour pénales; (11)
 d) d’un magistrat d’un tribunal ou d’une cour de droit public; (11)
 e) d’un membre du personnel du pouvoir judiciaire.
 2 Le membre du personnel titulaire a un suppléant, qui le remplace s’il est empêché ou récusé.
+
 Art. 39 Election
 1 Seuls les magistrats exerçant une pleine charge et les membres du personnel du pouvoir judiciaire occupant un poste à un plein temps peuvent être élus et siéger au sein de la
 commission de gestion.
 2 Ils sont élus pour 3 ans et rééligibles une fois.
 3 Les magistrats sont élus par la conférence des présidents de juridiction. L’article 30 s’applique par analogie.
-
 4 Le membre du personnel et son suppléant sont élus à bulletin secret selon le système majoritaire prévu par la législation genevoise sur les droits politiques. Peuvent participer à
 l’élection les membres du personnel qui, au 31 décembre de l’année précédente, sont au service du pouvoir judiciaire depuis 2 ans et exercent leur activité à mi-temps au moins.
 Art. 40 Présidence
@@ -429,12 +434,12 @@ Art. 51 Personnel administratif des services centraux
 2 Il procède à leur assermentation.
 
 Chapitre VI Personnel du pouvoir judiciaire
+
 Art. 52 Statut
 1 Le personnel du pouvoir judiciaire est rattaché hiérarchiquement à la commission de gestion, soit par délégation au secrétaire général.
 2 Il est soumis au statut de la fonction publique selon :
 a) la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements public médicaux, du 4 décembre 1997;
 b) la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre
-
 1973.
 Art. 53 Gestion administrative
 D’entente avec le Conseil d’Etat, la commission de gestion peut déléguer tout ou partie de la gestion administrative du personnel du pouvoir judiciaire à l’office du personnel de l’Etat.
@@ -509,12 +514,12 @@ a) les curateurs et tuteurs;(12)
 b) les administrateurs d’office de la succession et les représentants de la communauté héréditaire.
 Art. 58A(11) Compétence de la Cour d’appel du pouvoir judiciaire
 La Cour d’appel du pouvoir judiciaire est compétente pour statuer sur la levée du secret de fonction auquel sont tenus :
+
 a) les membres du Conseil supérieur de la magistrature;
 b) les magistrats qui la composent.
 Art. 59 Compétence de la commission de gestion du pouvoir judiciaire
 1 La commission de gestion du pouvoir judiciaire est compétente pour statuer sur la levée du secret de fonction auquel est tenu le personnel du pouvoir judiciaire.
 2 Le cas échéant, elle consulte le président de la juridiction concernée.
-
 Art. 60 Conditions
 Le secret de fonction n’est levé que si la révélation est indispensable à la protection d’intérêts supérieurs publics ou privés.
 
@@ -594,13 +599,13 @@ Art. 72 Sanctions disciplinaires
 le Conseil d’Etat.
 2 Les sanctions peuvent consister, selon la gravité du manquement, en :
 a) un avertissement;
+
 b) un blâme;
 c) une amende jusqu’à 10 000 F;
 d) une radiation provisoire pour un an ou plus;
 e) une radiation définitive.
 3 Ces sanctions peuvent être combinées.
 4 La poursuite et la sanction disciplinaires se prescrivent par 7 ans.
-
 Art. 73 Mesures
 Le Conseil d’Etat retire l’autorisation d’exercer leur fonction aux médiateurs qui :
 a) ne remplissent pas ou ne remplissent plus les conditions énumérées à l’article 67;
@@ -674,13 +679,13 @@ Section 1 Tribunal de première instance
 Art. 85 Composition
 Le Tribunal de première instance siège dans la composition d’un juge unique.
 Art. 86 Compétence
+
 1 Le Tribunal de première instance est compétent pour tous les actes de la juridiction civile contentieuse ou non contentieuse que la loi n’attribue pas à une autre autorité judiciaire ou
 administrative.
 2 Il exerce notamment, sauf si la loi désigne une autre autorité, les compétences que le CPC attribue : (7)
 a) à l’autorité de jugement de première instance;
 b) à l’autorité de conciliation; (7)
 c) au tribunal de l’exécution; (7)
-
 d) au tribunal désigné à l’article 356, alinéa 2, CPC en matière d’arbitrage.
 3 Il exerce en outre les compétences attribuées au juge par :
 a) la LP;
@@ -757,6 +762,7 @@ Le Tribunal criminel connaît des infractions à propos desquelles le Ministère
 
 Section 5 Tribunal d’application des peines et des mesures
 Art. 101 Composition
+
 1 Le Tribunal d’application des peines et des mesures siège dans la composition d’un juge unique.
 2 Toutefois, il siège dans la composition de 3 juges dans les procédures postérieures aux jugements rendus par le Tribunal correctionnel ou le Tribunal criminel, relatives aux mesures
 thérapeutiques et à l’internement (art. 56 à 65 CP) ainsi qu’à la libération conditionnelle de l’exécution d’une peine privative de liberté (art. 86 à 89 CP).(26)
@@ -774,7 +780,7 @@ b) psychologues;
 c) travailleurs sociaux ou autres spécialistes du domaine social;
 d) membres d'organisations se vouant statutairement depuis 5 ans au moins à la défense des droits des patients.
 4 Les juges assesseurs sont pris en dehors de l’administration. La commission de gestion du pouvoir judiciaire en fixe le nombre. Le Conseil d’Etat fixe par voie réglementaire les
-exigences de qualification professionnelle et d’expérience des juges assesseurs.(27)
+exigences de qualification professionnelle et d’expérience des juges assesseurs.(28)
 Art. 104 (12) Composition
 1 Le Tribunal de protection de l’adulte et de l’enfant siège dans la composition d'un juge, qui le préside, d'un juge assesseur psychiatre et d'un juge assesseur psychologue ou d'un juge
 assesseur travailleur social ou autre spécialiste du domaine social.
@@ -822,7 +828,7 @@ Art. 114 Dotation
 1 Le Tribunal administratif de première instance est doté de 5 postes de juge titulaire. (11)
 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal administratif de première instance.
 3 Des juges assesseurs sont rattachés au Tribunal administratif de première instance. Ils sont pris en dehors de l’administration. La commission de gestion du pouvoir judiciaire en fixe
-le nombre.(27)
+le nombre.(28)
 Art. 115 Composition
 1 Le Tribunal administratif de première instance siège dans la composition d’un juge unique.
 2 Dans les cas prévus par la loi, il s’adjoint le nombre indiqué de juges assesseurs. (11)
@@ -837,7 +843,6 @@ Titre VIII Cour de justice
 Chapitre I Dispositions générales
 Art. 117 Dotation
 1 La Cour de justice est dotée de 35 postes de juge titulaire. (21)
-
 2 Un nombre équivalent de juges suppléants sont en outre affectés à la Cour de justice.
 3 10 juges assesseurs, soit 5 représentants des groupements de locataires et 5 représentants des milieux immobiliers, sont rattachés à la chambre des baux et loyers.
 4 5 juges prud’hommes employeurs et 5 juges prud’hommes salariés pour chacun des groupes professionnels visés à l’article 3 de la loi sur le Tribunal des prud’hommes, du 11 février
@@ -912,12 +917,12 @@ Chapitre III(11) Cour pénale
 Section 1 Chambre pénale de recours
 Art. 127 Composition
 1 La chambre pénale de recours siège dans la composition de 3 juges.
+
 2 L’article 395 CPP est réservé. (26)
 Art. 128 Compétence
 1 La chambre pénale de recours est la juridiction prévue par :
 a) l’article 20, alinéa 1, CPP;
 b) l’article 7, alinéa 1, lettre c, PPMin.
-
 2 Elle exerce les compétences que :
 a) le CPP attribue à l’autorité de recours;
 b) la PPMin attribue à l’autorité de recours des mineurs.
@@ -997,21 +1002,20 @@ septembre 1952,
 8° la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982,
 9° la loi fédérale sur les allocations familiales dans l’agriculture, du 20 juin 1952,
 10° la loi fédérale sur les allocations familiales, du 24 mars 2006; (11)
+
 b) des contestations relatives à la prévoyance professionnelle opposant institutions de prévoyance, employeurs et ayants droit, y compris en cas de divorce ou de dissolution du
 partenariat enregistré, ainsi qu’aux prétentions en responsabilité (art. 331 à 331e CO; art. 52, 56a, al. 1, et 73 de la loi fédérale sur la prévoyance professionnelle, vieillesse,
 survivants et invalidité, du 25 juin 1982; art. 142 CC);
 c) des contestations relatives aux assurances complémentaires à l’assurance-maladie obligatoire prévue par la loi fédérale sur l’assurance-maladie, du 18 mars 1994.
 2 La chambre des assurances sociales connaît des recours contre les décisions du Tribunal administratif de première instance relatives aux assurances complémentaires à
 l’assurance-accidents obligatoire prévue par la loi fédérale sur l’assurance-accidents, du 20 mars 1981.
-
 3 La chambre des assurances sociales connaît en outre :
 a) des contestations prévues à l'article 43 de la loi sur les prestations complémentaires cantonales, du 25 octobre 1968; (10)
 b) des contestations prévues à l’article 49, alinéa 3, de la loi en matière de chômage, du 11 novembre 1983, en matière de prestations cantonales complémentaires;
 c) des contestations prévues à l’article 66, alinéa 1, de la loi sur la formation professionnelle, du 15 juin 2007;
 d) (9)
 e) des contestations prévues à l’article 38A de la loi sur les allocations familiales, du 1 er mars 1996;
-f) des contestations prévues à l’article 20 de la loi instituant une assurance en cas de maternité et d’adoption, du 21 avril 2005;
-g) des contestations prévues à l’article 20, alinéa 2, du règlement relatif à la reprise des mesures de formation scolaire spéciale de l’assurance-invalidité, du 10 décembre 2007.
+f) des contestations prévues à l’article 20 de la loi instituant une assurance en cas de maternité et d’adoption, du 21 avril 2005.
 
 Titre IX Cour d’appel du pouvoir judiciaire
 Art. 135 (11) Dotation et composition
@@ -1021,8 +1025,7 @@ Art. 135 (11) Dotation et composition
 Art. 136 Eligibilité
 1 Les juges et les juges suppléants à la Cour d’appel du pouvoir judiciaire doivent avoir exercé une activité professionnelle pendant 10 ans au moins après l’obtention du brevet
 d’avocat ou avoir obtenu depuis 5 ans au moins le titre de professeur à la faculté de droit de l’Université de Genève.
-2 Les professeurs à la faculté de droit de l’Université de Genève sont éligibles à la Cour d’appel du pouvoir judiciaire nonobstant l’article 6, alinéa 1, lettre g, et alors même qu’ils ne
-seraient pas titulaires du brevet d’avocat.
+2 Les professeurs à la faculté de droit de l’Université de Genève sont éligibles même s’ils ne sont pas titulaires du brevet d’avocat, en dérogation à l’article 5, alinéa 1, lettre d. (27)
 Art. 137 Statut
 La Cour d’appel du pouvoir judiciaire n’est pas soumise :
 a) à la surveillance du conseil supérieur de la magistrature;
@@ -1034,7 +1037,7 @@ b) de la commission de gestion et du secrétaire général du pouvoir judiciaire
 c) de la Cour de justice lorsque la loi le prévoit.
 Art. 139 Procédure
 1 La procédure devant la Cour d’appel du pouvoir judiciaire est régie par la loi sur la procédure administrative, du 12 septembre 1985.
-2 Dans le cas visé à l’article 138, lettre a, la Cour d’appel du pouvoir judiciaire transmet une copie de son arrêt au plaignant.
+2 Dans le cas visé à l’article 138, lettre a, la Cour d’appel du pouvoir judiciaire transmet une copie de son arrêt au dénonciateur. (27)
 3 La chancellerie d’Etat tient le greffe de la Cour d’appel du pouvoir judiciaire.
 4 La Cour d’appel du pouvoir judiciaire statue en dernière instance cantonale.
 
@@ -1087,11 +1090,11 @@ d) Tribunal des conflits.
 a) les juges d’instruction sont transférés de plein droit au Ministère public;
 b) les juges titulaires d’une chambre civile du Tribunal de première instance ou d’une chambre du Tribunal des baux et loyers sont transférés de plein droit au Tribunal civil;
 c) les juges suppléants du Tribunal de première instance sont transférés de plein droit au Tribunal civil;
+
 d) les juges assesseurs du Tribunal des baux et loyers y sont maintenus de plein droit;
 e) les juges et les conciliateurs de la juridiction des prud’hommes sont transférés de plein droit au Tribunal des prud’hommes; (11)
 f) les juges titulaires d’une chambre du Tribunal de police ou du Tribunal d’application des peines et des mesures sont transférés de plein droit au Tribunal pénal;
 g) les juges titulaires, les juges assesseurs, les juges suppléants et les juges assesseurs suppléants du Tribunal de la jeunesse sont transférés de plein droit au Tribunal des
-
 mineurs;
 h) les juges titulaires, les juges suppléants et les juges assesseurs de la commission cantonale de recours en matière administrative sont transférés de plein droit au Tribunal
 administratif de première instance;
@@ -1120,7 +1123,7 @@ au Tribunal de protection de l’adulte et de l’enfant.(12)
 Modification du 25 novembre 2016
 
 10 Les modifications relatives à la fonction des conciliateurs et des conciliateurs-assesseurs découlant de la loi 11958 du 25 novembre 2016 ne sont pas applicables aux conciliateurs
-et aux conciliateurs-assesseurs du Tribunal des prud’hommes en activité lors de son entrée en vigueur. (27)
+et aux conciliateurs-assesseurs du Tribunal des prud’hommes en activité lors de son entrée en vigueur. (28)
 Art. 145 Autres dispositions transitoires
 1 A l’entrée en vigueur de la présente loi, sont maintenus de plein droit dans leurs fonctions :
 a) les membres du conseil supérieur de la magistrature;
@@ -1224,6 +1227,11 @@ n.t. : 1/h 3°, 117/1, 118/2c, 132/1 phr. 2
 26. n. : 127/2, 129/4;
 23.09.2016 01.01.2017
 n.t. : 101/2, 129/2, 129/3
-27. n. : (d. : 5/4 >> 5/5) 5/4, 144/10;
-25.11.2016 28.01.2017
+27. n. : 17A, 17B, 17C;
+24.11.2016 10.02.2017
+n.t. : chap. III du titre III de la 1 re partie, 17/1c, 17/2, 18/2, 19, 22/2, 136/2, 139/2;
+a. : 17/5, 22/3 (d. : 22/4 >> 22/3), 134/3g
+28. n. : (d. : 5/4 >> 5/5) 5/4, 144/10;
 n.t. : 5/3, 6/2a, 10/2a, 22/1, 103/4, 114/3
+
+25.11.2016 28.01.2017
