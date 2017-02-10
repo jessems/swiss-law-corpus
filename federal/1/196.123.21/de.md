@@ -4,8 +4,8 @@ sr: "196.123.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/323"
 title: "Verordnung vom 25. Mai 2016 über die Sperrung von Vermögenswerten im Zusammenhang mit Ägypten (Ägypten-Verordnung)"
 lang: "de"
-version: "2016-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/323/20161201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-323-20161201-de-pdf-a.pdf"
+version: "2017-02-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/323/20170211/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-323-20170211-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ im Zusammenhang mit Ägypten
 196.123.21
 
 (Ägypten-Verordnung)
-vom 25. Mai 2016 (Stand am 1. Dezember 2016)
+vom 25. Mai 2016 (Stand am 11. Februar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 30 des Bundesgesetzes vom 18. Dezember 20151
@@ -68,14 +68,20 @@ Art. 4
 
 Inkrafttreten und Geltungsdauer
 
-Diese Verordnung tritt am 1. Juli 2016 in Kraft und gilt bis zum 10. Februar 2017.
+1 Diese Verordnung tritt am 1. Juli 2016 in Kraft und gilt bis zum 10. Februar 2017.
+2 Die Geltungsdauer dieser Verordnung wird bis zum 10. Februar 2018 verlängert.2
 
 2
+
+2
+
+Eingefügt durch Ziff. I der V vom 9. Dez. 2016, in Kraft seit 11. Febr. 2017
+(AS 2016 4819).
 
 Ägypten-Verordnung
 
 196.123.21
-Anhang2
+Anhang3
 (Art. 1)
 
 Ausländische politisch exponierte Personen und
@@ -87,7 +93,6 @@ Alaa Mubarak, Sohn von Hosni Mubarak
 Heidi Rasekh, Ehefrau von Alaa Mubarak
 Gamal Mubarak, Sohn von Hosni Mubarak
 Chadiga el Gammal, Ehefrau von Gamal Mubarak
-Mounir Thabet, Bruder von Suzanne Thabet
 Ahmed Alaa El Din Amin El-Maghrabi, ehemaliger Minister für Wohnungsbau,
 Dienstleistungen und Stadtentwicklung
 Mohamed Zoheir Mohamed Wahid Garana, ehemaliger Tourismusminister
@@ -95,45 +100,24 @@ Habib Ibrahim El Adli, ehemaliger Innenminister
 Ahmed Ezz, ehemaliger Organisationssekretär der Nationaldemokratischen Partei
 Rachid Mohamed Rachid, ehemaliger Handels- und Industrieminister
 Elham Sayed Salem Sharshar, Ehefrau des ehemaligen Innenministers Habib Ibrahim El Adli
-Sherif Habib Ibrahim El Adli, Sohn des ehemaligen Innenministers Habib Ibrahim
-El Adli
-Hussein Kamal El Din Ibrahim Salem, geboren am 11. November 1933, Unternehmer
-Nazima Abdel Hamid Ismail Mohamed, geboren am 9. Juli 1936, Ehefrau von
-Hussein Kamal El Din Ibrahim Salem
-Khaled Hussein Kamal El Din Ibrahim Salem, geboren am 4. August 1961, Sohn
-von Hussein Kamal El Din Ibrahim Salem
-Ain Al Hayah Abbas Mosaad Alhamamy, geboren am 14. August 1969, Ehefrau von
-Khaled Hussein Kamal El Din Ibrahim Salem (Passnummer 99133)
 Mohamed Ibrahim Ibrahim Soliman, geboren am 6. Juni 1946, ehemaliger Minister
 für Wohnungsbau
 Mona Salah El Din El Monayeri, geboren am 7. November 1954, Ehefrau von
 Mohamed Ibrahim Ibrahim Soliman
-2
-
-Bereinigt gemäss Ziff. I der V des EDA vom 14. Okt. 2016, in Kraft seit 1. Dez. 2016
-(AS 2016 3817).
-
-3
-
-196.123.21
-
-Unrechtmässig erworbene Vermögenswerte
-
-Gamal Eddin Abdel Aziz Amin Rashid, geboren am 16. Oktober 1936, ehemaliger
-Sekretär von Hosni Mubarak
-Magda Abdel Fattah Elbendary, geboren am 12. Mai 1936, Ehefrau von Gamal
-Eddin Abdel Aziz Amin Rashid
-Ahmed Mahmoud Nazief, geboren am 8. Juli 1952, ehemaliger Premierminister
-Atef Mohamed Mohamed Ebid, geboren am 14. April 1932, ehemaliger Premierminister (Passnummer 324)
-Nagd Mohamed Khames Hemedah, geboren am 11. Januar 1941, Ehefrau von Atef
-Mohamed Mohamed Ebid (Passnummer 323)
-Amin Sameh Samir Fahmy, geboren am 14. August 1949, ehemaliger Ölminister
-(Passnummer A01490000 und Diplomatenpassnummer 20469)
-Nahed Tewfik Mahmoud Saad, geboren am 15. Juli 1957, Ehefrau von Amin Sameh
-Samir Fahmy (Passnummer A01495444 und Diplomatenpassnummer 23156)
 Mohamed Magdy Hussein Rasikh, geboren am 23. Dezember 1943, Schwiegervater
 von Alaa Mubarak, ehemaliger Präsident von Arabia Gaz (Passnummer A01499775)
 Mervat Abd El Kader Saleh Eid, geboren am 24. März 1945, Ehefrau von Mohamed
 Magdy Hussein Rasikh (Passnummer A00533208)
 
+3
+
+Bereinigt gemäss Ziff. I der V des EDA vom 14. Okt. 2016 (AS 2016 3817) und vom
+21. Dez. 2016, in Kraft seit 11. Febr. 2017 (AS 2017 247).
+
+3
+
+196.123.21
+
 4
+
+Unrechtmässig erworbene Vermögenswerte
