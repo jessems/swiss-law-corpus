@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "6.4.6.1.4"
 title: "Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi"
 lang: "it"
-version: "2016-11-23"
-source: "https://www.lexfind.ch/tolv/123959/it"
+version: "2017-02-14"
+source: "https://www.lexfind.ch/tolv/123963/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22271"
 format: "pdf"
 ---
@@ -665,3 +665,40 @@ Cooperativa di acquisti Helsana, Sanitas, CPT (HSK) - del 23 novembre 2016 (BU 2
 DE conc. la convenzione e i relativi allegati sottoscritti tra l’Associazione Svizzera dei Chiropratici
 (ASC) ChiroSuisse e il gruppo CSS Assicurazione malattie SA per la remunerazione delle
 prestazioni dei chiropratici - del 23 novembre 2016 (BU 2017, 4).
+DE conc. la convenzione e i relativi allegati stipulati tra la Clinica psichiatrica di giorno Dr.ssa med.
+Simonetta Colmegna e la Cooperativa di acquisti Helsana, Sanitas, CPT (HSK), per quanto attiene
+alla
+remunerazione
+delle
+prestazioni
+ambulatoriali
+secondo
+LAMal
+presso
+la clinica psichiatrica diurna (BU 2017, 57).
+DE conc. la convenzione e i relativi allegati sottoscritti tra l’Associazione Comunità familiare,
+Lugano e tarifsuisse, per la remunerazione delle prestazioni inerenti alla terapia sostitutiva per
+pazienti dipendenti dagli oppiacei tramite metadone e/o buprenorfina (subutex) e/o Sevre Long
+(morfina a lento rilascio) (BU 2017, 58).
+DE conc. la convenzione e i relativi allegati stipulati tra l’Ente ospedaliero cantonale e la
+Cooperativa di acquisti Helsana, Sanitas, CPT (HSK), per quanto attiene alla remunerazione delle
+prestazioni per cure ambulatoriali ospedaliere ad eccezione di quanto previsto nel TarMed (BU
+2017, 59).
+DE conc. la convenzione e i relativi allegati sottoscritti tra Ingrado Servizi per le dipendenze e
+tarifsuisse, per la remunerazione delle prestazioni inerenti alla terapia sostitutiva per pazienti
+dipendenti dagli oppiacei tramite metadone e/o buprenorfina (subutex) e/o Sevre Long (morfina a
+lento rilascio) (BU 2017, 60).
+DE conc. la convenzione e i relativi allegati stipulati tra la My Way Services SA e la Cooperativa di
+acquisti Helsana, Sanitas, CPT (HSK), per quanto attiene alla remunerazione delle prestazioni
+ambulatoriali secondo LAMal presso la clinica psichiatrica diurna (BU 2017, 61).
+
+DE conc. la convenzione e i relativi allegati stipulati tra la Clinica psichiatrica di giorno Nautilus e la
+Cooperativa di acquisti Helsana, Sanitas, CPT (HSK), per quanto attiene alla remunerazione delle
+prestazioni ambulatoriali secondo LAMal presso la clinica psichiatrica diurna (BU 2017, 62).
+DE conc. la convenzione e i relativi allegati stipulati tra il Centro di terapia cognitiva
+comportamentale Dr.ssa med. Patrizia Salari-Widmer e la Cooperativa di acquisti Helsana,
+Sanitas, CPT (HSK), per quanto attiene alla remunerazione delle prestazioni ambulatoriali
+secondo LAMal presso la clinica psichiatrica diurna (BU 2017, 63).
+DE conc. la convenzione e i relativi allegati riguardanti il valore del punto per prestazioni
+fisioterapiche sottoscritta tra l’Associazione svizzera dei fisioterapisti indipendenti (ASPI), e
+tarifsuisse (BU 2017, 64).
