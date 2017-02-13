@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Verordnung des BLV vom 21. Oktober 2014 über Massnahmen zur Verhinderung der Einschleppung der Afrikanischen Schweinepest aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2016-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20161217/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20161217-de-pdf-a.pdf"
+version: "2017-02-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20170214/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20170214-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Afrikanischen Schweinepest aus bestimmten
 Mitgliedstaaten der Europäischen Union
-vom 21. Oktober 2014 (Stand am 17. Dezember 2016)
+vom 21. Oktober 2014 (Stand am 14. Februar 2017)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes vom
@@ -202,9 +202,11 @@ Afrikanischen Schweinepest infizierten Wildschweinpopulation
 Estland
 
 Die folgenden Gebiete in Estland:
-Hiiu maakond.
+–
 
 1.2
+
+Hiiumaa maakond
 
 Lettland
 
@@ -273,8 +275,8 @@ Jelgava republikas pilsēta;
 
 Ventspils republikas pilsēta.
 
-Fassung gemäss Ziff. I der V des BLV vom 15. Dez. 2016, in Kraft seit 17. Dez. 2016
-(AS 2016 4797).
+Fassung gemäss Ziff. I der V des BLV vom 10. Febr. 2017, in Kraft seit 14. Febr. 2017
+(AS 2017 517).
 
 Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
 Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
@@ -359,8 +361,9 @@ Kościelna, Łapy und Poświętne;
 
 im powiat bielski die gminy Brańsk mit der Stadt Brańsk, Boćki, Rudka,
 Wyszki, der Teil der gmina Bielsk Podlaski, der westlich der Linie gelegen
-ist, die durch die Strasse Nr. 19 (verlässt die Stadt Bielsk Podlaski in nördlicher Richtung) gebildet und durch die östliche Grenze der Stadt Bielsk Podlaski und die Strasse Nr. 66 (verlässt die Stadt Bielsk Podlaski in südlicher
-Richtung) verlängert wird, die Stadt Bielsk Podlaski, der Teil der gmina Orla, der westlich der Strasse Nr. 66 gelegen ist;
+ist, die durch die Strasse Nr. 19 (verlässt die Stadt Bielsk Podlaski in nördlicher Richtung) gebildet und durch die östliche Grenze der Stadt Bielsk
+Podlaski und die Strasse Nr. 66 (verlässt die Stadt Bielsk Podlaski in südlicher Richtung) verlängert wird, die Stadt Bielsk Podlaski, der Teil der gmina
+Orla, der westlich der Strasse Nr. 66 gelegen ist;
 
 –
 
@@ -444,9 +447,6 @@ im powiat łosicki die gminy Olszanka, Łosice und Platerów;
 powiat ostrowski.
 
 In der województwo lubelskie:
-
-6
-
 –
 
 im powiat włodawski die gmina Hanna;
@@ -462,13 +462,8 @@ im powiat bialski die gminy Miedzyrzec Podlaski mit der Stadt Miedzyrzec
 Podlaski, Drelów, Rossosz, Sławatycze, Wisznice, Sosnówka, Łomazy und
 Tuczna.
 
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
 2
 2.1
-
-916.443.107
 
 Risiko hervorgerufen durch die mit dem Virus
 der Afrikanischen Schweinepest infizierte
@@ -477,8 +472,12 @@ Estland
 
 Die folgenden Gebiete in Estland:
 –
+6
 
 Elva linn;
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
 
 –
 
@@ -487,6 +486,8 @@ Võhma linn;
 –
 
 Kuressaare linn;
+
+916.443.107
 
 –
 
@@ -589,12 +590,6 @@ Rannu vald;
 
 Konguta vald;
 
-7
-
-916.443.107
-
-8
-
 –
 
 Puhja vald;
@@ -618,7 +613,9 @@ Kihelkonna vald;
 –
 
 Kõpu vald;
+7
 
+916.443.107
 –
 
 Lääne-Saare vald;
@@ -715,18 +712,16 @@ Viru-Nigula vald;
 
 Võnnu vald.
 
-Landwirtschaftliche Produktion
-
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
 2.2
 
-916.443.107
+Landwirtschaftliche Produktion
 
 Lettland
 
 Die folgenden Gebiete in Lettland:
+
+8
+
 –
 
 im Apes novads die pagasti Trapenes, Gaujienas und Apes sowie die Ape
@@ -743,9 +738,16 @@ im Bauskas novads die pagasti Mežotnes, Codes, Dāviņu und Vecsaules;
 
 –
 
-im Daugavpils novads die pagasti Vaboles, Līksnas, Sventes, Medumu, Demenas, Kalkūnes, Laucesas, Tabores, Maļinovas, Ambeļu, Biķernieku, Naujenes, Vecsalienas, Salienas und Skrudalienas;
+im Daugavpils novads die pagasti Vaboles, Līksnas, Sventes, Medumu,
+Demenas, Kalkūnes, Laucesas, Tabores, Maļinovas, Ambeļu, Biķernieku,
+Naujenes, Vecsalienas, Salienas und Skrudalienas;
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
 
 –
+
+916.443.107
 
 im Dobeles novads der östlich der Strasse P98 gelegene Teil der pagasts
 Jaunbērzes;
@@ -765,6 +767,17 @@ pilsēta Kandava;
 
 –
 
+im Krimuldas novads der nordöstlich der Strassen V89 und V81 gelegene
+Teil der pagasts Krimuldas und der nordöstlich der Strassen V81 und V128
+gelegene Teil der pagasts Lēdurgas,
+
+–
+
+im Limbažu novads die pagasti Skultes, Limbažu, Umurgas, Katvaru, Pāles,
+Viļķenes und die Limbaži pilsēta,
+
+–
+
 im Preiļu novads die pagasts Saunas;
 
 –
@@ -778,6 +791,10 @@ im Riebiņu novads die pagasti Sīļukalna, Stabulnieku, Galēnu und Silajāņu;
 –
 
 im Rugāju novads die pagasts Lazdukalna;
+
+–
+
+im Siguldas novads die pagasts Mores und der südlich der Strasse P3 gelegene Teil der pagasts Allažu,
 
 –
 
@@ -832,11 +849,6 @@ Baldones novads;
 –
 
 Baltinavas novads;
-9
-
-916.443.107
-
-10
 
 –
 
@@ -849,6 +861,11 @@ Burtnieku novads;
 –
 
 Carnikavas novads;
+9
+
+916.443.107
+
+10
 
 –
 
@@ -896,10 +913,6 @@ Ilūkstes novads;
 
 –
 
-Inčukalna novads;
-
-–
-
 Jaunjelgavas novads;
 
 –
@@ -932,10 +945,6 @@ Krāslavas novads;
 
 –
 
-Krimuldas novads;
-
-–
-
 Krustpils novads;
 
 –
@@ -945,10 +954,6 @@ Lielvārdes novads;
 –
 
 Līgatnes novads;
-
-–
-
-Limbažu novads;
 
 –
 
@@ -974,11 +979,6 @@ Mālpils novads;
 
 Mārupes novads;
 
-Landwirtschaftliche Produktion
-
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
 –
 
 Mazsalacas novads;
@@ -1002,6 +1002,11 @@ Ogres novads;
 –
 
 Olaines novads;
+
+Landwirtschaftliche Produktion
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
 
 –
 
@@ -1050,14 +1055,6 @@ Salaspils novads;
 –
 
 Saulkrastu novads;
-
-–
-
-Sējas novads;
-
-–
-
-Siguldas novads;
 
 –
 
@@ -1111,11 +1108,6 @@ Daugavpils republikas pilsēta;
 
 Jēkabpils republikas pilsēta;
 
-916.443.107
-
-11
-
-916.443.107
 –
 
 Jūrmala republikas pilsēta;
@@ -1130,22 +1122,28 @@ Valmiera republikas pilsēta.
 
 2.3
 
-Landwirtschaftliche Produktion
+916.443.107
 
 Litauen
 
 Die folgenden Gebiete in Litauen:
+–
+
+im Anykščiai rajono savivaldybė die seniūnijos Kavarskas und Kurkliai
+sowie der südwestlich der Strassen Nr. 121 und Nr. 119 gelegene Teil von
+Anykščiai;
+11
+
+916.443.107
 
 12
 
-–
-
-im Anykščiai rajono savivaldybė die seniūnijos Kavarskas und Kurkliai sowie der südwestlich der Strassen Nr. 121 und Nr. 119 gelegene Teil von
-Anykščiai;
+Landwirtschaftliche Produktion
 
 –
 
-im Jonava rajono savivaldybė die seniūnijos Šilų und Bukonių, in der seniūnija Žeimių die Dörfer Biliuškiai, Drobiškiai, Normainiai II, Normainėliai, Juškonys, Pauliukai, Mitėniškiai, Zofijauka und Naujokai;
+im Jonava rajono savivaldybė die seniūnijos Šilų und Bukonių, in der
+seniūnija Žeimių die Dörfer Biliuškiai, Drobiškiai, Normainiai II, Normainėliai, Juškonys, Pauliukai, Mitėniškiai, Zofijauka und Naujokai;
 
 –
 
@@ -1206,9 +1204,6 @@ Kaunas miesto savivaldybė;
 
 Panevėžys miesto savivaldybė;
 
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
 –
 
 Prienai miesto savivaldybė;
@@ -1244,6 +1239,9 @@ Molėtai rajono savivaldybė;
 –
 
 Rokiškis rajono savivaldybė;
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
 
 –
 
@@ -1300,25 +1298,20 @@ Choroszcz;
 –
 
 im powiat bielski der Teil der gmina Podlaski, der östlich der Linie gelegen
-ist, die durch die Strasse Nr. 19 (verlässt die Stadt Bielsk Podlaski in nördlicher Richtung) gebildet und durch die östliche Grenze der Stadt Bielsk Podlaski und die Strasse Nr. 66 (verlässt die Stadt Bielsk Podlaski in südlicher
-Richtung) verlängert wird, im powiat bielski der Teil der gmina Orla, der
-östlich der Strasse Nr. 66 gelegen ist;
+ist, die durch die Strasse Nr. 19 (verlässt die Stadt Bielsk Podlaski in nördlicher Richtung) gebildet und durch die östliche Grenze der Stadt Bielsk
+Podlaski und die Strasse Nr. 66 (verlässt die Stadt Bielsk Podlaski in südlicher Richtung) verlängert wird, im powiat bielski der Teil der gmina Orla,
+der östlich der Strasse Nr. 66 gelegen ist;
 
 –
 
 powiat sokólski.
 
 In der województwo lubelskie:
-13
-
-916.443.107
 –
 
 3
 
 3.1
-
-Landwirtschaftliche Produktion
 
 im powiat bialski die gminy Piszczac und Kodeń.
 
@@ -1336,6 +1329,12 @@ Jõgevamaa maakond;
 –
 
 Järvamaa maakond;
+
+13
+
+916.443.107
+
+Landwirtschaftliche Produktion
 
 –
 
@@ -1398,9 +1397,14 @@ Valjala vald.
 Lettland
 
 Die folgenden Gebiete in Lettland:
-–
 
 14
+
+–
+
+im Apes novads die pagasts Virešu;
+
+–
 
 im Balvu novads die pagasti Kubuļu und Balvu sowie die Balvi pilsēta;
 
@@ -1416,6 +1420,20 @@ und Lejasciema sowie die Gulbene pilsēta;
 
 –
 
+im Krimuldas novads der südwestlich der Strassen V89 und V81 gelegene
+Teil der pagasts Krimuldas und der südwestlich der Strassen V81 und V128
+gelegene Teil der pagasts Lēdurgas;
+
+–
+
+im Limbažu novads die pagasts Vidrižu;
+
+–
+
+Inčukalna novads
+
+–
+
 Jaunpiebalgas novads;
 
 –
@@ -1424,12 +1442,12 @@ im Raunas novads die pagasts Drustu;
 
 –
 
+im Siguldas novads die pagasts Siguldas und der nördlich der Strasse P3
+gelegene Teil der pagasts Allažu und die Sigulda pilsēta,
+
+–
+
 im Smiltenes novads die pagasti Launkalnes, Variņu und Palsmanes;
-
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
-916.443.107
 
 –
 
@@ -1439,6 +1457,11 @@ im Apes novads die pagasts Virešu;
 
 im Rugāju novads die pagasts Rugāju;
 
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
+916.443.107
+
 –
 
 im Preiļu novads die pagasti Preiļu, Aizkalnes und Pelēču, die Preiļi pilsēta;
@@ -1446,6 +1469,10 @@ im Preiļu novads die pagasti Preiļu, Aizkalnes und Pelēču, die Preiļi pils�
 –
 
 im Riebiņu novads die pagasti Riebiņu und Rušonas;
+
+–
+
+Sējas novads;
 
 –
 
@@ -1528,6 +1555,7 @@ Kaišiadorys miesto savivaldybė;
 –
 
 Trakai rajono savivaldybė.
+
 15
 
 916.443.107
@@ -1564,9 +1592,6 @@ In der województwo mazowieckie:
 im powiat łosicki die gminy Sarnaki, Stara Kornica und Huszlew.
 
 In der województwo lubelskie:
-
-4
-
 –
 
 im powiat bialski die gminy Konstantynów, Janów Podlaski, Leśna Podlaska, Rokitno, Biała Podlaska, Zalesie und Terespol mit der Stadt Terespol;
@@ -1575,12 +1600,16 @@ im powiat bialski die gminy Konstantynów, Janów Podlaski, Leśna Podlaska, Rok
 
 powiat M. Biała Podlaska.
 
+4
+
 Risiko hervorgerufen durch mit dem Virus der Afrikanischen
 Schweinepest infizierte Schweinehaltungsbetriebe und
 durch die mit diesem Virus infizierte Wildschweinpopulation:
 Gebiete, in denen die Krankheit endemisch vorkommt
 
 Die folgenden Gebiete in Italien:
-Alle Gebiete Sardiniens.
+–
 
 16
+
+Alle Gebiete Sardiniens.
