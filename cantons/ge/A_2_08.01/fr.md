@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 08.01"
 title: "Règlement d'application de la loi sur l'information du public, l'accès aux documents et la protection des données personnelles"
 lang: "fr"
-version: "2016-08-29"
-source: "https://www.lexfind.ch/tolv/179987/fr"
+version: "2017-02-15"
+source: "https://www.lexfind.ch/tolv/179988/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31889"
 format: "pdf"
 ---
@@ -30,7 +30,6 @@ vu l’article 2B de la loi générale relative au personnel de l’administrati
 vu l’article 125 de la loi sur l’instruction publique, du 17 septembre 2015; (12)
 vu les articles 6 et 19 de la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013 (6);
 vu les articles 7 et 12 de la loi sur l’université, du 13 juin 2008;
-vu l’article 26C de la loi sur la police, du 26 octobre 1957;
 vu l’article 6B de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984;
 vu les articles 1 et suivants, notamment 13, alinéa 4, 18A, alinéa 4, 25, 46, alinéa 2, 87, alinéa 3, et 89H, alinéas 1 et 4, de la loi sur la procédure administrative, du 12 septembre 1985,
 arrête :
@@ -54,14 +53,9 @@ duquel elles sont placées. Cette liste est régulièrement mise à jour et rend
 2 En ce qui concerne l’administration et les commissions dépendant du pouvoir exécutif, tiennent lieu de liste faisant foi :
 a) pour l’administration, le règlement sur l'organisation de l'administration cantonale, du 11 décembre 2013 (9);
 b) pour les commissions dépendant du Conseil d'Etat, de la chancellerie d'Etat ou d'un département, le règlement sur les commissions officielles, du 10 mars 2010.
-3 S’agissant des administrations communales et des commissions qui en dépendent, le service de surveillance des communes du département présidentiel (7) dresse, après
-consultation de l’Association des communes genevoises, au début de chaque législature municipale un inventaire des subdivisions administratives des communes genevoises et des
-commissions qui en dépendent, au sens de l’article 3, alinéa 1, lettre b, de la loi.
-4 La chancellerie d’Etat publie en outre sur le site Internet du service de la législation une liste semestriellement mise à jour des institutions autonomes de droit public, au sens de
-l’article 3, alinéa 1, lettre c, de la loi, ainsi qu’une liste des groupements visés à l’article 3, alinéa 1, lettre d, de la loi.
-5 Les personnes physiques et morales de droit privé sur lesquelles une institution publique exerce une maîtrise effective ou qui sont chargées de remplir des tâches de droit public
+3 Les personnes physiques et morales de droit privé sur lesquelles une institution publique exerce une maîtrise effective ou qui sont chargées de remplir des tâches de droit public
 cantonal ou communal en vertu de l’article 3, alinéa 2, de la loi font l’objet d’une liste établie et publiée chaque année par le département des finances, au plus tard simultanément au
-dépôt du budget annuel.
+dépôt du budget annuel. (15)
 
 Chapitre II Information du public et accès aux documents
 Art. 4 Information active (art. 18 de la loi)
@@ -99,11 +93,11 @@ d) le fichier contenant l’ensemble des données relatives au personnel (systè
 a) entre membres du Conseil d’Etat, de délégations de celui-ci, du collège des secrétaires généraux ou des collèges spécialisés;
 b) entre cadres supérieurs de la fonction publique ou collaborateurs de l’entourage immédiat des conseillers d’Etat et du chancelier d’Etat ainsi qu’entre ces cadres ou proches
 collaborateurs et les membres des collèges visés à la lettre a.
-
 Art. 8 Anonymisation (art. 27, al. 2, de la loi)
 L’éventuelle anonymisation de données soustraites au droit d’accès survenant en application de l’article 27, alinéa 2, de la loi intervient indépendamment du fait que le requérant
 connaisse ou non l’identité de la personne concernée.
 Art. 9 Interpellation de tiers ou d’institutions
+
 (art. 28, al. 4, de la loi)
 1 Ne constitue pas un tiers devant être consulté au sens de l’article 28, alinéa 4, de la loi :
 a) le mandataire, le prestataire de service lié à une institution par un contrat de droit privé ou public ou le représentant autorisé de l’institution;
@@ -170,39 +164,30 @@ Art. 12 Signalement spontané de données erronées (art. 36, al. 2, de la loi)
 L'administration fiscale cantonale et les offices des poursuites et des faillites signalent spontanément à l'office cantonal de la population et des migrations (7) les données personnelles
 inexactes, incomplètes ou obsolètes relatives au domicile des personnes, à l'exception de celles se rapportant aux personnes en situation irrégulière au sens de la législation fédérale
 réglant le séjour des étrangers.
-Art. 13 Sécurité des données personnelles (art. 37, al. 2, de la loi)
+Art. 13(15) Sécurité des données personnelles (art. 37 de la loi)
 En général
 
-1 Les mesures techniques et organisationnelles nécessaires à la sécurité des données personnelles sont définies notamment :
-a) par le respect des prescriptions :
-1° du règlement sur l’organisation et la gouvernance des systèmes d’information et de communication, du 26 juin 2013,
-2° du règlement relatif à la désignation du centre de compétence du système d’information du territoire à Genève, du 21 août 2001; (5)
-b) par le respect des directives techniques et des prescriptions d’utilisation des systèmes d’information définies par le collège spécialisé des systèmes d’information, par le comité
-sécurité et par la direction générale des systèmes d’information, sur la base des compétences qui sont dévolues à ces organes par les règlements visés à la lettre a dans leur état
-au jour de l’entrée en vigueur du présent règlement;(10)
-c) par le respect des prescriptions réglementaires interdépartementales ou départementales en matière d’archivage et de sécurité.
-2 Les directives spécifiques du collège des secrétaires généraux sont accessibles sur Intranet et Internet.
-Gestion des droits d'accès aux systèmes d'information
+1 Les institutions publiques prennent les mesures organisationnelles et techniques propres à assurer la sécurité des données personnelles.
+2 Pour l’administration cantonale, les mesures techniques et organisationnelles nécessaires à la sécurité des données personnelles sont définies notamment par le respect :
+a) du règlement sur l’organisation et la gouvernance des systèmes d’information et de communication, du 26 juin 2013;
+b) de l’article 23A, alinéa 5, du règlement d’application de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics
+médicaux, du 24 février 1999;
+c) des directives approuvées par la commission de gouvernance des systèmes d’information et de communication;
+d) des règles et mesures de sécurité édictées par les maîtres de fichiers, les responsables départementaux de la sécurité de l’information et la direction générale des systèmes
+d’information, sur la base des compétences définies par les règlements visés aux lettres a et b;
+e) des prescriptions réglementaires et des directives en matière d’archivage.
+Accès aux systèmes d'information
 
-3 Chaque département doit tenir à jour un répertoire des personnes ayant accès aux systèmes d’information contenant des données personnelles; la gestion de ces droits d’accès est
-centralisée auprès des responsables de systèmes d’information de chaque institutionou de chaque office au sein d’une même institution, sous l’autorité du secrétaire général ou du
-vice-chancelier, qui peut en déléguer le contrôle.
-4 Pour les autres institutions publiques, la gestion des droits d’accès mentionnée à l’alinéa 3 relève du responsable désigné par les instances énumérées à l’article 50, alinéa 2, de la
-loi.
-Traitement transfrontières de données
-
-5 Les systèmes d’information et les systèmes informatiques d’une institution soumise au présent règlement permettant le traitement des données sensibles, des données fiscales, des
-données relatives à des élèves ou à des mineurs, ainsi que des données relatives au personnel, doivent garantir que, quelle que soit la technologie utilisée, aucun traitement de
-données ne survienne hors du territoire suisse.
-Systèmes informatiques délocalisés
-
-6 Le recours à des systèmes informatiques délocalisés ou dématérialisés (informatique en nuage) permettant l’exportation sur des serveurs distants de traitements traditionnellement
-localisés sur des serveurs locaux ou sur le poste de l’utilisateur, notamment par la fourniture d’une plateforme technique adaptée fournie par un hébergeur tiers :
-a) est interdit pour toutes les données personnelles sensibles, quel que le soit le type de traitement envisagé;
-b) n’est possible pour les autres données que pour autant que l’intégralité du traitement survienne sur territoire suisse et que les institutions soumises au présent règlement
-concluent un contrat de droit public ou de droit privé tendant au traitement de données placées sous leur responsabilité. Il incombe alors à l’institution de veiller au respect de
-toutes les prescriptions visées aux alinéas 1 à 6.
-
+3 Les institutions publiques tiennent à jour un répertoire des personnes ayant accès aux systèmes d’information contenant des données personnelles.
+Art. 13A(15) Sous-traitance (art. 37, al. 2, de la loi)
+1 Le traitement de données personnelles peut être confié à un tiers pour autant qu'aucune obligation légale ou contractuelle de garder le secret ne l'interdise.
+2 L'institution demeure responsable des données personnelles qu'elle fait traiter au même titre que si elle les traitait elle-même.
+3 La sous-traitance de données personnelles fait l'objet d'un contrat de droit privé ou de droit public avec le prestataire tiers, prévoyant pour chaque étape du traitement le respect des
+prescriptions de la loi et du présent règlement ainsi que la possibilité d'effectuer des audits sur le site du sous-traitant.
+4 Le recours par un sous-traitant à un autre sous-traitant (sous-traitance en cascade) n'est possible qu'avec l'accord préalable écrit de l'institution et moyennant le respect, à chaque
+niveau de substitution, de toutes les prescriptions du présent article.
+5 S'il implique un traitement à l'étranger, le recours à un prestataire tiers n'est possible que si la législation de l'Etat destinataire assure un niveau de protection adéquat.
+6 Le préposé cantonal publie une liste des Etats qui disposent d'une législation assurant un niveau de protection adéquat.
 Art. 14 Communication de données personnelles (art. 39 de la loi)
 1 Aux fins du présent règlement, et en exécution de l’article 39, alinéa 1, de la loi :
 a) doit être considérée comme une « instance hiérarchique supérieure » au bénéfice du droit d’être renseignée toute personne exerçant un pouvoir hiérarchique sur l’organe
@@ -211,6 +196,7 @@ b) doit être considérée comme intervenant « au sein » d’une même institu
 services généraux, office, service, direction générale, direction), pour autant que celle-ci soit définie dans le règlement sur l'organisation de l'administration cantonale, du
 11 décembre 2013(9);
 c) doit être considérée comme émanant d’une « autre institution publique soumise à la loi » la requête formée par une personne ou un organe non membre de la même unité
+
 organisationnelle, ne revêtant pas la qualité d’instance hiérarchique supérieure, mais faisant partie d’une institution entrant dans le champ d’application de la loi et du présent
 règlement.
 2 La démonstration du respect des conditions posées à l’article 39, alinéa 1, lettres a et b, peut s’effectuer de manière simplifiée en indiquant cumulativement :
@@ -223,7 +209,7 @@ a) une liste indicative des communications d’ores et déjà prévues par la l�
 b) une liste des cas dans lesquels la législation genevoise fait obstacle à la communication souhaitée, au sens de l’article 39, alinéas 1, lettre b, 4, lettre b, 6, lettre b, et 7, de la
 loi.
 4 Ne constitue pas une communication à un tiers de droit privé au sens de l’article 39, alinéa 9, de la loi la transmission d’informations à un mandataire, à un prestataire de service lié à
-une institution par un contrat de droit privé ou public ou à un représentant autorisé.
+une institution par un contrat de droit privé ou public ou à un représentant autorisé. L'article 13A du présent règlement est applicable.(15)
 5 Constitue notamment un travail disproportionné, au sens de l’article 39, alinéa 10, de la loi :
 a) la consultation de personnes concernées sans résidence ou domicile connus;
 b) l’identification et la consultation d’héritiers des personnes concernées lorsque celles-ci sont décédées.
@@ -298,7 +284,8 @@ Fichiers éphémères (art. 43, al. 2, de la loi)
 a) des extraits ou des copies à un moment donné d’un fichier régulièrement mis à jour et accessible à un cercle restreint de personnes;
 b) une liste d’adresses de personnes physiques ou morales constituée en vue de mettre sur pied des manifestations protocolaires, récréatives, scientifiques, culturelles, sportives
 ou de promotion économique;
-c) un récapitulatif de candidatures dans le cadre des procédures de recrutement du personnel.
+c) un récapitulatif de candidatures dans le cadre des procédures de recrutement du personnel;
+d) les journaux techniques qui permettent à l’institution de maîtriser ses risques en matière de sécurité de l’information. (15)
 Art. 18 Catalogue des fichiers (art. 43 de la loi)
 1 Les informations imposées par l’article 43 de la loi sont les seules qui doivent figurer dans le catalogue des fichiers, à l’exclusion notamment des fichiers eux-mêmes, des requêtes
 formées en vertu des articles 24 ou 39 de la loi et de leur issue et, d’une manière générale, des traitements, statistiques, rapports ou activités des organes des institutions.
@@ -308,13 +295,13 @@ pas recensés dans le catalogue des fichiers et n’ont pas à être annoncés a
 d’actualiser la liste de ceux-ci; une déclaration subséquente ou parallèle de l’institution à qui l’accès a été octroyé est exclue.
 4 La publicité du catalogue des fichiers n’implique pas celle des fichiers eux-mêmes ni des documents d’annonce de ceux-ci.
 5 La compétence de mettre à jour et de dresser le catalogue des fichiers incombant au préposé cantonal en vertu de l’article 43, alinéa 1, de la loi doit être exercée au moyen des
-
 ressources budgétaires propres allouées en vertu de la loi.
 6 Cette compétence n’implique pas le pouvoir de donner des instructions ou d’impartir des délais aux membres des institutions, y compris les responsables LIPAD chargés de
 l’annonce des fichiers, ou de réquisitionner tout ou partie des moyens de celles-ci.
 7 Le catalogue des fichiers ne constitue qu’une source d’information générique pour le public; aucune requête individuelle d’accès à un document ou requête de communication de
 données personnelles ne peut survenir au travers de celui-ci. Le catalogue doit indiquer les coordonnées d’une personne de contact désignée par l’institution pour répondre à des
 requêtes individuelles au regard de chaque fichier dont la déclaration s’impose en vertu de la loi.
+
 Art. 19 Annonces liées à des fichiers (art. 51 de la loi)
 En général
 
@@ -346,10 +333,11 @@ Compétences et formation
 protection des données, et portant un intérêt aux nouvelles technologies.
 2 Le responsable LIPAD est chargé d’exercer les compétences visées aux articles 39, alinéas 2 et 5, 42, alinéa 3, 44, alinéas 1 et 2, 49 et 51 de la loi. Il a en outre la tâche de défendre
 la position de l’institution devant les autorités judiciaires dans le cadre de recours intentés en matière de protection des données et de transparence.
-3 Le responsable LIPAD collabore dans toute la mesure utile avec la direction et les organes de l’unité administrative concernée, ainsi qu’avec le responsable des systèmes
-d’information du département.
+3 Le responsable LIPAD collabore dans toute la mesure utile avec la direction et les organes de l’unité administrative concernée, ainsi qu’avec les responsables départementaux de la
+sécurité de l’information et la direction générale des systèmes d’information. (15)
 4 Il est institué un groupe interdépartemental constitué des responsables LIPAD visés à l’alinéa 1, qui coordonne l’application de la loi au sein des départements et échange
 régulièrement sur les pratiques en matière de transparence et de protection des données.
+5 Un membre de la direction générale des systèmes d'information est invité aux séances du groupe interdépartemental, mais s'abstient lors de prises de décision. (15)
 Art. 22 Mesures de substitution (art. 50, al. 3, de la loi)
 Le délai de mise en demeure après lequel le Conseil d’Etat, après préavis du préposé cantonal, peut prescrire des mesures de substitution est adapté à l’ampleur des lacunes à
 combler, à la taille de l’institution concernée et à la complexité du processus décisionnel interne nécessaire à la prise de prescriptions autonomes appropriées; il n’excède en principe
@@ -410,12 +398,12 @@ Remise de copies de documents (art. 28, al. 7, de la loi)
 
 1 La remise d’une copie d'un document dont l'accès a été octroyé intervient contre le paiement d'un émolument qui est calculé de la manière suivante :
 a) par photocopie, télécopie ou impression de page (ou fraction de page), au-delà de 10 pages et jusqu’à 20 pages, il est perçu un montant forfaitaire de 30 F, puis 1 F
-
 supplémentaire par page à partir de la 21e page;
 b) lorsque la requête implique un traitement informatique, des recherches ou des opérations dont le temps consacré excède la demi-heure, il est perçu en sus 50 F par demiheure supplémentaire;
 c) la remise de copies de documents par voie électronique demeure gratuite, sous réserve de la lettre b du présent alinéa;
 d) la remise d'une copie ou d'un tirage d'un document se prêtant à une commercialisation intervient au prix du marché, moyennant accord préalable portant sur le prix convenu
 entre le requérant et l'institution, à défaut d’un tarif spécifique prévu par règlement du Conseil d’Etat pour l'institution ou la prestation concernée.
+
 e) sont réservés les tarifs de prestations particulières prévus par des règlements spécifiques.
 Accès aux données personnelles concernant le requérant (art. 44 de la loi)
 
@@ -481,6 +469,7 @@ données personnelles
 20.01.2016
 29.06.2016
 27.07.2016
+08.02.2017
 
 03.09.2012
 20.03.2013
@@ -496,6 +485,7 @@ données personnelles
 27.01.2016
 06.07.2016
 29.08.2016
+15.02.2017
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/3, 16/1, 16/2)
@@ -512,3 +502,6 @@ Modifications :
 12. n.t. : 6°cons.
 13. n.t. : 16/8
 14. n.t. : 7/2c
+15. n. : 13A, 14/4 phr. 2, 17/2d, 21/5;
+n.t. : 13, 21/3;
+a. : 9°cons., 3/3, 3/4 ( d. : 3/5 >> 3/3)
