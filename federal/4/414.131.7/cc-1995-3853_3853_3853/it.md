@@ -4,8 +4,8 @@ sr: "414.131.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853"
 title: "Ordinanza del Consiglio dei PF del 31 maggio 1995 sulle tasse riscosse nel settore dei Politecnici federali (Ordinanza sulle tasse nel settore dei PF)"
 lang: "it"
-version: "2011-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853/20110501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3853_3853_3853-20110501-it-pdf-a.pdf"
+version: "2017-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853/20170215/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3853_3853_3853-20170215-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del Consiglio dei PF
 sulle tasse riscosse nel settore dei Politecnici federali
 (Ordinanza sulle tasse nel settore dei PF)1
-del 31 maggio 1995 (Stato 1° maggio 2011)
+del 31 maggio 1995 (Stato 15 febbraio 2017)
 
 Il Consiglio dei Politecnici federali (Consiglio dei PF),
 visto l’articolo 34d capoverso 3 della legge federale del 4 ottobre 19912 sui PF,3
@@ -47,11 +47,6 @@ c.
 
 alla presentazione agli esami.
 
-3 Gli studenti in congedo, gli studenti ospiti e gli uditori versano una tassa per ogni
-
-ora settimanale di corso seguita durante il semestre. L’ammontare di questa tassa
-non supera quello della tassa d’iscrizione applicabile agli studenti.
-
 RU 1995 3853
 1
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 3 apr. 2008, in vigore dal
@@ -71,6 +66,10 @@ Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 3 mar. 2011, in vig
 
 Scuola universitaria
 
+3 Gli studenti in congedo, gli studenti ospiti e gli uditori versano una tassa per ogni
+
+ora settimanale di corso seguita durante il semestre. L’ammontare di questa tassa
+non supera quello della tassa d’iscrizione applicabile agli studenti.
 4 Gli studenti di altre scuole universitarie iscritti nel quadro dei programmi «mobilità» sono esonerati dal pagamento della tassa durante due semestri al massimo.
 5 Le direzioni dei PF esonerano dal pagamento della tassa d’iscrizione gli studenti di
 
@@ -134,7 +133,7 @@ Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 3 mar. 2011, in vig
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 3 mar. 2011, in vigore dal
 1° mag. 2011 (RU 2011 1201).
 
-Tasse riscosse nel settore dei Politecnici federali
+O sulle tasse nel settore dei PF
 
 Art. 57
 
@@ -162,6 +161,9 @@ mento di un certificato o di un diploma di formazione continua «Certificate of
 Advanced Studies (CAS)», «Diploma of Advanced Studies (DAS)» versano una
 tassa per l’intero programma; questa tassa è pari a quella semestrale di cui
 all’articolo 2 capoverso 1.
+2bis Le persone che seguono un programma di postformazione che non sottostà ai
+capoversi 1 e 2 versano per l’intero programma una tassa d’iscrizione. L’ammontare
+della tassa è fissato nel numero 1.2.4 dell’allegato.9
 3 I partecipanti ai programmi di postformazione versano inoltre un contributo ai
 
 costi, in linea con i prezzi di mercato, destinato a coprire le spese accresciute che ne
@@ -183,24 +185,25 @@ Tasse per l’utilizzazione d’installazioni speciali
 Per l’utilizzazione d’installazioni speciali, quali biblioteche, centri di calcolo, centri
 di lingue e locali, le direzioni degli istituti possono determinare e riscuotere tasse
 nella misura in cui tale utilizzazione non sia già coperta da altre tasse.
-
 7
 8
+9
 
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 3 mar. 2011, in vigore dal
 1° mag. 2011 (RU 2011 1201).
 Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 3 mar. 2011, in vigore dal
 1° mag. 2011 (RU 2011 1201).
+Introdotto dal n. I dell’O del Consiglio dei PF dell’8 dic. 2016, in vigore dal 15 feb. 2017
+(RU 2017 479).
 
 3
 
 414.131.7
+Art. 810
 
 Scuola universitaria
 
 Esenzione dalla tassa d’iscrizione e da altre tasse di utilizzazione
-
-Art. 89
 
 Le direzioni degli istituti possono, su domanda, accordare alle persone bisognose
 l’esenzione totale o parziale dalla tassa d’iscrizione e da altre tasse di utilizzazione.
@@ -214,16 +217,22 @@ sono esonerati dalla tassa d’iscrizione qualora la postformazione seguita sia 
 autorizzata dai loro superiori.
 2 Gli agenti del settore dei PF che si iscrivono come uditori sono esonerati dal paga-
 
-mento della tassa d’iscrizione.10
+mento della tassa d’iscrizione.11
 
 Sezione 3: Tasse amministrative
-Art. 1011
+Art. 1012
 1 Devono essere corrisposte tasse amministrative per:
 
 a.
 
 l’iscrizione a un PF quale studente o dottorando;
 
+a.13
+
+l’iscrizione a un PF come studente o dottorando o come candidato all’esame
+di ammissione;
+
+abis.14 la partecipazione al test di idoneità agli studi di bachelor in medicina umana;
 b.
 
 gli esami di ammissione di studenti o dottorandi;
@@ -249,13 +258,34 @@ g.
 il disbrigo delle domande di riesame di una decisione.
 
 2 L’ammontare delle tasse amministrative è disciplinato nel numero 2 dell’allegato.
-3 Le direzioni dei PF possono determinare altre tasse per:
+2bis La direzione del PF di Zurigo può adeguare il numero 2.2.5 dell’allegato riguardante la tassa riscossa per la partecipazione al test di idoneità agli studi di bachelor
 
-9
 10
 11
+12
+13
+14
 
 4
+
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 3 apr. 2008, in vigore dal
+1° ago. 2008 (RU 2008 2263).
+Introdotto dal n. I dell’O del Consiglio dei PF del 3 apr. 2008, in vigore dal 1° ago. 2008
+(RU 2008 2263).
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 3 mar. 2011, in vigore dal
+1° mag. 2011 (RU 2011 1201).
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’8 dic. 2016, in vigore dal
+15 feb. 2017 (RU 2017 479).
+Introdotta dal n. I dell’O del Consiglio dei PF dell’8 dic. 2016, in vigore dal 15 feb. 2017
+(RU 2017 479).
+
+O sulle tasse nel settore dei PF
+
+414.131.7
+
+in medicina umana. A tale scopo si basa sulle decisioni della Conferenza svizzera
+delle scuole universitarie.15
+3 Le direzioni dei PF possono determinare altre tasse per:
 
 a.
 
@@ -274,17 +304,6 @@ ingiunzioni di pagamento;
 d.
 
 premi per l’assicurazione facoltativa contro gli infortuni.
-
-Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 3 apr. 2008, in vigore dal
-1° ago. 2008 (RU 2008 2263).
-Introdotto dal n. I dell’O del Consiglio dei PF del 3 apr. 2008, in vigore dal 1° ago. 2008
-(RU 2008 2263).
-Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 3 mar. 2011, in vigore dal
-1° mag. 2011 (RU 2011 1201).
-
-Tasse riscosse nel settore dei Politecnici federali
-
-414.131.7
 
 Sezione 4: Tasse per prestazioni di servizi degli istituti
 Art. 11
@@ -321,20 +340,25 @@ Genere e commisurazione della tassa
 
 1 Le direzioni degli istituti determinano il genere e l’ammontare delle tasse. Tengono
 
-conto dei principi della copertura delle spese e dell’equivalenza.12
+conto dei principi della copertura delle spese e dell’equivalenza.16
 2 Le tariffe tengono conto dell’ampiezza e della difficoltà della prestazione.
 3 Nel calcolo dei costi vanno considerati in particolare gli elementi seguenti:
+15
+16
 
-a.13 il costo del lavoro del personale impiegato, compresi i contributi per le assicurazioni sociali;
+Introdotto dal n. I dell’O del Consiglio dei PF dell’8 dic. 2016, in vigore dal 15 feb. 2017
+(RU 2017 479).
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 3 mar. 2011, in vigore dal
+1° mag. 2011 (RU 2011 1201).
 
-12
-13
-14
+5
 
-b.
+414.131.7
 
-.. 14
+Scuola universitaria
 
+a.17 il costo del lavoro del personale impiegato, compresi i contributi per le assicurazioni sociali;
+b. 18 …
 c.
 
 costo dell’infrastruttura generale, comprese le spese per i locali, per l’utilizzazione di grandi calcolatori e di altre installazioni costose;
@@ -348,19 +372,7 @@ e.
 costi, determinati proporzionalmente, per le spese generali di funzionamento
 e di amministrazione;
 
-Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 3 mar. 2011, in vigore dal
-1° mag. 2011 (RU 2011 1201).
-Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 3 mar. 2011, in vigore dal
-1° mag. 2011 (RU 2011 1201).
-Abrogata dal n. I dell’O del Consiglio dei PF del 3 mar. 2011, con effetto dal 1° mag.
-2011 (RU 2011 1201).
-
-5
-
-414.131.7
 f.
-
-Scuola universitaria
 
 contributo supplementare per la gestione, destinato a coprire le spese amministrative generali e a compensare il rischio inerente alla prestazione.
 
@@ -382,14 +394,23 @@ Art. 15
 Spese
 
 Oltre alle tasse sono fatturate le spese. Sono considerate spese i costi supplementari
-riconducibili alle singole prestazioni di servizi, in particolare:15
-a.16 gli onorari per periti e incaricati;
+riconducibili alle singole prestazioni di servizi, in particolare:19
+a.20 gli onorari per periti e incaricati;
 b.
 
 le spese risultanti dall’assunzione di prove, da perizie scientifiche, da esami
 speciali o dall’allestimento di una documentazione;
 
-c.17 le spese di porto, telefoniche, di telefax e altre spese di trasmissione;
+c.21 le spese di porto, telefoniche, di telefax e altre spese di trasmissione;
+
+17
+18
+19
+20
+21
+
+6
+
 d.
 
 le spese di viaggio e di trasporto;
@@ -399,7 +420,22 @@ e.
 le spese relative a lavori affidati dagli istituti a terzi per l’esecuzione della
 prestazione;
 
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 3 mar. 2011, in vigore dal
+1° mag. 2011 (RU 2011 1201).
+Abrogata dal n. I dell’O del Consiglio dei PF del 3 mar. 2011, con effetto dal 1° mag.
+2011 (RU 2011 1201).
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 3 mar. 2011, in vigore dal
+1° mag. 2011 (RU 2011 1201).
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 3 mar. 2011, in vigore dal
+1° mag. 2011 (RU 2011 1201).
+Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 3 mar. 2011, in vigore dal
+1° mag. 2011 (RU 2011 1201).
+
+O sulle tasse nel settore dei PF
+
 f.
+
+414.131.7
 
 le spese per l’acquisto o la locazione di strumenti o macchine speciali necessari per l’esecuzione della prestazione;
 
@@ -418,13 +454,6 @@ Condono ed esenzione dal pagamento delle tasse
 1 Le direzioni degli istituti possono decidere un’esenzione integrale o parziale dalle
 
 tasse ove:
-
-15
-16
-17
-
-6
-
 a.
 
 la prestazione di servizi presenti un interesse o un vantaggio particolare per
@@ -433,17 +462,6 @@ gli istituti;
 b.
 
 la prestazione di servizi comporti spese trascurabili;
-
-Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 3 mar. 2011, in vigore dal
-1° mag. 2011 (RU 2011 1201).
-Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 3 mar. 2011, in vigore dal
-1° mag. 2011 (RU 2011 1201).
-Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 3 mar. 2011, in vigore dal
-1° mag. 2011 (RU 2011 1201).
-
-Tasse riscosse nel settore dei Politecnici federali
-
-414.131.7
 
 c.
 
@@ -462,10 +480,10 @@ Anticipazione
 
 Le direzioni degli istituti possono esigere un anticipo da parte delle persone soggette
 alla tassa.
-Art. 18 a 2018
+Art. 18 a 2022
 
-Sezione 5:19…
-Art. 21 e 22
+Sezione 5: …
+Art. 21 e 2223
 
 Sezione 6: Tasse di posteggio
 Art. 23
@@ -475,33 +493,14 @@ Competenza e disposizioni applicabili
 1 Le direzioni degli istituti emanano i propri regolamenti concernenti i posteggi nel
 
 loro settore.
-2 Salvo che le disposizioni della presente sezione dispongano altrimenti, è applica-
 
-bile l’ordinanza del 20 maggio 199220 concernente l’assegnazione di posteggi
-nell’amministrazione federale (detta qui di seguito: ordinanza).
-Art. 24
-
-Criteri di assegnazione
-
-1 I criteri di assegnazione previsti dall’articolo 3 dell’ordinanza21 si applicano per
-
-analogia. L’articolo 3 capoverso 3 lettera a è applicabile anche alle persone menomate fisicamente appartenenti agli istituti ma ad essi non vincolate da un rapporto di
-servizio, in particolare agli studenti.
-2 Per quanto concerne l’assegnazione agli altri agenti, conformemente all’articolo 3
-
-capoverso 3 lettera d dell’ordinanza, è possibile, in funzione delle condizioni locali e
-d’esercizio, derogare al principio secondo cui va data la priorità agli agenti che lavorano nell’immobile di cui si tratta.
-18
-19
-20
-21
+22
+23
 
 Abrogati dal n. I dell’O del Consiglio dei PF del 3 mar. 2011, con effetto dal 1° mag.
 2011 (RU 2011 1201).
-Abrogata dal n. I dell’O del Consiglio dei PF del 3 mar. 2011, con effetto dal 1° mag.
+Abrogati dal n. I dell’O del Consiglio dei PF del 3 mar. 2011, con effetto dal 1° mag.
 2011 (RU 2011 1201).
-RS 172.058.41
-RS 172.058.41
 
 7
 
@@ -509,6 +508,22 @@ RS 172.058.41
 
 Scuola universitaria
 
+2 Salvo che le disposizioni della presente sezione dispongano altrimenti, è applica-
+
+bile l’ordinanza del 20 maggio 199224 concernente l’assegnazione di posteggi
+nell’amministrazione federale (detta qui di seguito: ordinanza).
+Art. 24
+
+Criteri di assegnazione
+
+1 I criteri di assegnazione previsti dall’articolo 3 dell’ordinanza25 si applicano per
+
+analogia. L’articolo 3 capoverso 3 lettera a è applicabile anche alle persone menomate fisicamente appartenenti agli istituti ma ad essi non vincolate da un rapporto di
+servizio, in particolare agli studenti.
+2 Per quanto concerne l’assegnazione agli altri agenti, conformemente all’articolo 3
+
+capoverso 3 lettera d dell’ordinanza, è possibile, in funzione delle condizioni locali e
+d’esercizio, derogare al principio secondo cui va data la priorità agli agenti che lavorano nell’immobile di cui si tratta.
 3 Gli appartenenti agli istituti a questi non vincolati da un rapporto di servizio sono
 tenuti a corrispondere una tassa per l’utilizzazione di posteggi.
 
@@ -519,7 +534,7 @@ Deroghe alla tariffa delle tasse
 1 Gli istituti possono, in casi debitamente giustificati e tenendo in particolare conto
 
 delle condizioni locali e d’esercizio e della configurazione degli edifici, derogare
-alle tariffe delle tasse menzionate nell’articolo 5 capoverso 2 dell’ordinanza22.
+alle tariffe delle tasse menzionate nell’articolo 5 capoverso 2 dell’ordinanza26.
 2 I criteri determinanti per tali deroghe sono, in particolare:
 
 a.
@@ -533,10 +548,27 @@ gli studi siano ripartiti in due o più luoghi.
 
 3 In occasione di manifestazioni, le aree di posteggio possono essere date in locazione contro pagamento di una tassa.
 
-Sezione 7:23 Scadenza, decisione sulla tassa e prescrizione
+Sezione 7:27 Scadenza, decisione sulla tassa e prescrizione
 Art. 25a
 1 La tassa è esigibile dalla notificazione della fattura a chi è tenuto al suo pagamento.
 2 Il termine di pagamento è di 30 giorni dalla data della notificazione.
+
+24
+25
+26
+27
+
+8
+
+RS 172.058.41
+RS 172.058.41
+RS 172.058.41
+Introdotta dal n. I dell’O del Consiglio dei PF del 3 mar. 2011, in vigore dal 1° mag. 2011
+(RU 2011 1201).
+
+O sulle tasse nel settore dei PF
+
+414.131.7
 
 Art. 25b
 1 In caso di controversia in relazione alla tassa riscossa, la direzione dell’istituto
@@ -553,20 +585,7 @@ esigibili.
 
 fatto valere nei confronti della persona tenuta a pagarlo.
 
-22
-23
-
-8
-
-RS 172.058.41
-Introdotta dal n. I dell’O del Consiglio dei PF del 3 mar. 2011, in vigore dal 1° mag. 2011
-(RU 2011 1201).
-
-Tasse riscosse nel settore dei Politecnici federali
-
-414.131.7
-
-Sezione 8:24 Disposizioni finali
+Sezione 8:28 Disposizioni finali
 Art. 26
 
 Esecuzione
@@ -579,26 +598,26 @@ Diritto previgente: abrogazione
 Sono abrogate:
 a.
 
-l’ordinanza del 12 settembre 198425 sulle tasse d’iscrizione degli uditori e
+l’ordinanza del 12 settembre 198429 sulle tasse d’iscrizione degli uditori e
 degli altri utenti dei Politecnici federali;
 
 b.
 
-l’ordinanza transitoria del 31 marzo 199326 sulla tassa d’iscrizione ai Politecnici federali.
+l’ordinanza transitoria del 31 marzo 199330 sulla tassa d’iscrizione ai Politecnici federali.
 
-Art. 2827
+Art. 2831
 Art. 29
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1995.
 
-24
-25
-26
-27
+28
+29
+30
+31
 
-Originaria sez. 7
+Originaria Sez. 7
 [RU 1986 734]
 [RU 1993 1443]
 Abrogato dal n. I dell’O del Consiglio dei PF del 3 mar. 2011, con effetto dal 1° mag.
@@ -610,17 +629,18 @@ Abrogato dal n. I dell’O del Consiglio dei PF del 3 mar. 2011, con effetto dal
 
 Scuola universitaria
 
-Allegato28
-(art. 2 cpv. 9 e 10 cpv. 2)
+Allegato32
+(art. 2 cpv. 9, 6 cpv. 2bis e 10 cpv. 2)
 
 Tassa d’iscrizione e altre tasse di utilizzazione e amministrative
+
+1.
+
 PFZ
 (in CHF)
 
 PFL
 (in CHF)
-
-1.
 
 Tassa d’iscrizione
 
@@ -656,10 +676,29 @@ oppure per unità di crediti formativi (PFL)
 
 1160
 
-580
+Certificato o diploma di formazione continua (DAS, CAS)
+– tassa d’iscrizione (nel primo semestre)
+– contributo ai costi variabile secondo il corso
 
 580
 
+580
+
+1.2.4
+
+Programmi di postformazione secondo l’art. 6 cpv. 2bis
+
+580
+
+580
+
+2.
+
+Altre tasse di utilizzazione e amministrative
+
+2.1
+
+Tasse per semestre
 7
 
 9
@@ -667,13 +706,9 @@ oppure per unità di crediti formativi (PFL)
 50
 150
 150
-50
-150
 
 50
 150
-150
-50
 150
 
 1.2
@@ -694,19 +729,8 @@ nel secondo semestre)
 
 1.2.3
 
-2.
-
-Certificato o diploma di formazione continua (DAS, CAS)
-– tassa d’iscrizione (nel primo semestre)
-– contributo ai costi variabile secondo il corso
-Altre tasse di utilizzazione e amministrative
-
-2.1
-
-Tasse per semestre
 Contributo al Fondo borse di studio, dovuto da studenti,
 studenti in congedo e dottorandi
-
 2.2
 
 Tasse uniche
@@ -718,17 +742,16 @@ Tassa d’iscrizione per la trattazione di domande
 – Studenti con certificati svizzeri
 – Studenti con certificati stranieri
 – Studenti ospiti
-– Dottorandi con diplomi di università svizzere
-– Dottorandi con diplomi di università straniere
 
-28
+32
 
 10
 
 Originario all. 1. Nuovo testo giusta il n. II cpv. 1 dell’O del Consiglio dei PF del 3 mar.
-2011, in vigore dal 1° mag. 2011 (RU 2011 1201).
+2011 (RU 2011 1201). Aggiornato dal n. II dell’O del Consiglio dei PF dell’8 dic. 2016,
+in vigore dal 15 feb. 2017 (RU 2017 479).
 
-Tasse riscosse nel settore dei Politecnici federali
+O sulle tasse nel settore dei PF
 
 414.131.7
 
@@ -738,11 +761,20 @@ PFZ
 PFL
 (in CHF)
 
-– Supplemento per domande presentate in ritardo
-(nella misura in cui possono ancora essere trattate)
+50
+150
+
+50
+150
 
 200
 
+150
+
+–
+–
+
+50
 150
 
 Esame d’ammissione
@@ -792,7 +824,29 @@ Altre tasse
 –
 100
 
+200
+
+–
+
+–
+–
+–
+
+Dottorandi con diplomi di università svizzere
+Dottorandi con diplomi di università straniere
+Supplemento per domande presentate in ritardo
+(nella misura in cui possono ancora essere trattate)
+
+2.2.1a Iscrizione a un PF come candidato all’esame di
+ammissione
+– candidati provenienti dal sistema formativo svizzero
+– candidati provenienti da un sistema formativo estero
 2.2.2
+
+2.2.5
+
+Tassa per la partecipazione al test di idoneità agli studi
+di bachelor in medicina umana:
 
 11
 
@@ -800,9 +854,9 @@ Altre tasse
 
 Scuola universitaria
 
-Allegato 229
+Allegato 233
 
-29
+33
 
 12
 
