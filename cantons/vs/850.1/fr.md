@@ -3,926 +3,3188 @@ jurisdiction: "VS"
 number: "850.1"
 title: "Gesetz über die Eingliederung und die Sozialhilfe"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/96488/fr"
+version: "2017-02-16"
+source: "https://www.lexfind.ch/tolv/192032/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19026"
 format: "pdf"
 ---
 
 850.1
--1-
 
 Loi
 sur l'intégration et l'aide sociale
-du 29 mars 1996
+(LIAS)
+du 29.03.1996 (état 16.02.2017)
+
 Le Grand Conseil du canton du Valais
 vu les articles 45 et 48 de la Constitution fédérale;
 vu les articles 31 et 42 de la Constitution cantonale;
-vu la loi fédérale en matière d'assistance (LAS) du 24 juin 1977;
+vu la loi fédérale sur la compétence en matière d'assistance des personnes
+dans le besoin du 24 juin 1977 (Loi fédérale en matière d'assistance, LAS);
 sur la proposition du Conseil d'Etat,
 ordonne:
 
-Chapitre 1: Dispositions générales
-Art. 1 5
+1 Dispositions générales
+Art. 1
 
 But
 
+La présente loi basée sur le principe de la solidarité a pour buts le renforcement de la cohésion sociale, la prévention de l’exclusion et la coordination de l’action sociale dans le canton. *
 1
 
-La présente loi basée sur le principe de la solidarité a pour buts le
-renforcement de la cohésion sociale, la prévention de l’exclusion et la
-coordination de l’action sociale dans le canton.
-2
-Elle est destinée à venir en aide aux personnes ayant des difficultés
-d'intégration sociale ou dépourvues des moyens nécessaires à la satisfaction
+Elle est destinée à venir en aide aux personnes ayant des difficultés d'intégration sociale ou dépourvues des moyens nécessaires à la satisfaction
 de leurs besoins vitaux et personnels indispensables.
-3
+2
+
 Elle favorise l'intégration sociale et économique des bénéficiaires qui sont
-appelés à participer activement à la sauvegarde ou au rétablissement de leur
-autonomie.
+appelés à participer activement à la sauvegarde ou au rétablissement de
+leur autonomie.
+3
+
+Elle encourage la recherche des causes des difficultés sociales, les mesures préventives, la formation et le perfectionnement professionnels ainsi
+que l'information.
 4
-Elle encourage la recherche des causes des difficultés sociales, les mesures
-préventives, la formation et le perfectionnement professionnels ainsi que
-l'information.
-Art. 2 5
+
+* Tableaux des modifications à la fin du document
+
 1
+
+850.1
+Art. 2
 
 Subsidiarité
 
-L’unité familiale pourvoit à l'entretien de ses membres. A défaut, la
-commune et l'Etat interviennent de façon appropriée. En outre, la
-collaboration des institutions privées doit être requise, afin d'offrir une aide
-adéquate aux personnes dans le besoin.
-2
-L'aide sociale est subsidiaire à toute autre source de revenus, auxquels
-peuvent prétendre les membres de l’unité familiale, notamment aux
-prestations des assurances sociales et aux autres prestations sociales,
-fédérales, cantonales ou communales. Elle peut, le cas échéant, être accordée
-en complément. Le Conseil d’Etat règle les exceptions.
-3
-L’aide sociale est également subsidiaire aux montants de fortune des
-membres de l’unité familiale. En cas de dessaisissement de la fortune par l’un
-des membres de l’unité familiale, antérieurement au dépôt de la demande
-d’aide sociale, la commune prend en considération la part de fortune dont il
-s’est dessaisi, conformément aux dispositions de la loi fédérale sur les
-prestations complémentaires à l’AVS et à l’AI. Le Conseil d’Etat règle les
+L’unité familiale pourvoit à l'entretien de ses membres. A défaut, la commune et l'Etat interviennent de façon appropriée. En outre, la collaboration
+des institutions privées doit être requise, afin d'offrir une aide adéquate aux
+personnes dans le besoin. *
+1
 
-850.1
--2exceptions.
+L'aide sociale est subsidiaire à toute autre source de revenus, auxquels
+peuvent prétendre les membres de l’unité familiale, notamment aux prestations des assurances sociales et aux autres prestations sociales, fédérales,
+cantonales ou communales. Elle peut, le cas échéant, être accordée en
+complément. Le Conseil d’Etat règle les exceptions. *
+2
+
+L’aide sociale est également subsidiaire aux montants de fortune des
+membres de l’unité familiale. En cas de dessaisissement de la fortune par
+l’un des membres de l’unité familiale, antérieurement au dépôt de la demande d’aide sociale, la commune prend en considération la part de fortune dont il s’est dessaisi, conformément aux dispositions de la loi fédérale
+sur les prestations complémentaires à l’AVS et à l’AI. Le Conseil d’Etat
+règle les exceptions. *
+3
+
+L’unité familiale est composée du demandeur, de son conjoint, concubin
+ou partenaire enregistré vivant en ménage commun avec lui et de leurs enfants à charge. *
 4
-L’unité familiale est composée du demandeur, de son conjoint, concubin ou
-partenaire enregistré vivant en ménage commun avec lui et de leurs enfants à
-charge.
-Art. 3 5
+
+Art. 3
 
 Champ d'application
 
+Les dispositions de la présente loi s'appliquent aux personnes domiciliées,
+séjournant ou de passage dans le canton. *
 1
 
-Les dispositions de la présente loi s'appliquent aux personnes domiciliées,
-séjournant ou de passage dans le canton.
+Les dispositions de la loi fédérale sur la compétence en matière d’assistance et du Code civil suisse sont applicables à la notion de domicile. *
 2
-Les dispositions de la loi fédérale sur la compétence en matière d’assistance
-et du Code civil suisse sont applicables à la notion de domicile.
-3
-Les dispositions de la législation fédérale et des conventions internationales
-demeurent réservées.
-4
-La présente loi ne s’applique pas aux personnes soumises à la loi fédérale sur
-l’asile, sauf dispositions contraires prévues par une loi cantonale, un règlement
-du Conseil d’Etat ou une directive d’un département.
 
-Chapitre 2: Organisation de l'aide sociale
-Art. 4 5
+Les dispositions de la législation fédérale et des conventions internationales demeurent réservées. *
+3
+
+La présente loi ne s’applique pas aux personnes soumises à la loi fédérale sur l’asile, sauf dispositions contraires prévues par une loi cantonale,
+un règlement du Conseil d’Etat ou une directive d’un département. *
+4
+
+2
+
+850.1
+2 Organisation de l'aide sociale
+Art. 4
 
 L'autorité communale
 
+L'aide sociale incombe à la commune de domicile d’assistance ou de séjour, au sens de la LAS. *
 1
 
-L'aide sociale incombe à la commune de domicile d’assistance ou de séjour,
-au sens de la LAS.
 2
-Les communes:
-a) sont responsables de l'organisation et de l'application de l'aide;
-b) sont chargées de régler les cas d’urgence, avant le délai légal imparti pour
-statuer sur les demandes d’aide sociale;
-c) font valoir les contributions d’entretien au titre du droit de la famille;
-d) sont compétentes pour dénoncer aux autorités pénales les infractions à la
-présente loi;
-e) signalent aux autorités tutélaires les cas pour lesquels une mesure de
-protection devrait être instaurée;
-f) transmettent au département chargé des affaires sociales les décomptes
-d’assistance nécessaires à la répartition des charges, ainsi que les
-informations nécessaires à la conduite de la politique sociale cantonale.
+
+Les communes: *
+
+a)
+b)
+c)
+d)
+e)
+f)
+
 3
-Elles peuvent déléguer leurs tâches aux centres médico-sociaux.
-Art. 5 2
-Abrogé
-Art. 6 5
+
+sont responsables de l'organisation et de l'application de l'aide;
+sont chargées de régler les cas d'urgence, avant le délai légal imparti
+pour statuer sur les demandes d'aide sociale;
+font valoir les contributions d'entretien au titre du droit de la famille;
+sont compétentes pour dénoncer aux autorités pénales les infractions
+à la présente loi;
+signalent aux autorités tutélaires les cas pour lesquels une mesure de
+protection devrait être instaurée;
+transmettent au département chargé des affaires sociales les décomptes d'assistance nécessaires à la répartition des charges, ainsi
+que les informations nécessaires à la conduite de la politique sociale
+cantonale.
+
+Elles peuvent déléguer leurs tâches aux centres médico-sociaux. *
+
+Art. 5 *
+
+…
+
+Art. 6
+
 Le Conseil d'Etat
-Le Conseil d'Etat:
-a) veille à l'application de la présente loi;
-b) statue sur les recours formulés contre les décisions prises en vertu de
-l'article 13;
-c) nomme les membres du Conseil de l'action sociale en veillant à leur
-représentativité et en fixe le mandat par voie d’ordonnance;
-
-850.1
--3d) conclut des conventions intercantonales, sous réserve des compétences
-dévolues à d'autres instances par la Constitution cantonale;
-e) règle les modalités du droit fédéral en la matière, sous les mêmes réserves
-les indiquées sous lettre d.
-f) statue sur les reconnaissances d’utilité publique;
-g) règle, par la convention de collaboration interinstitutionnelle, les modalités
-de coordination de l’aide sociale avec les autres signataires de la
-convention;
-h) arrête, par règlement d’exécution, les normes applicables en matière d’aide
-sociale.
-Art. 7 5
-
-Le Département chargé des affaires sociales
 
 1
 
-Le Département chargé des affaires sociales:
-a) contrôle l'application de l'aide sociale par les communes;
-b) traite avec les cantons, le cas échéant avec le Département fédéral de
-justice et police et les représentations diplomatiques concernées;
-c) coordonne son action avec celle des organes signataires de la convention
-de collaboration interinstitutionnelle, ainsi qu'avec toute autre institution
-publique ou privée ayant un mandat d'aide sociale;
-d) règle l'établissement, l'analyse et la publication des statistiques que
-requiert l'application de la présente loi, notamment celles demandées par
-l’office fédéral de la statistique, tout en veillant au respect de la protection
-des données;
-e) décide des montants et mesures nécessaires au règlement des cas
-d'urgence;
-f) détermine les montants reconnus par l’aide sociale et soumis à la
-répartition entre les autorités communales et cantonales;
-g) s'occupe de l'information du public et des communes;
-h) émet les directives nécessaires au fonctionnement de l'action sociale;
-i) détermine, en cas de difficulté, la commune de domicile d’assistance;
-j) soutient et conseille les organes d’application de l’aide sociale;
-k) met en place les programmes et les mesures de prévention au niveau
-cantonal.
-2
-Le Département confie l'exécution de ses tâches au service cantonal de
-l'action sociale.
-Art. 8 5
-Le Conseil de l'action sociale
-Le Conseil de l'action sociale, composé de neuf à quinze membres se
-rencontre au moins une fois par an et a les tâches suivantes:
-a) rechercher les causes des difficultés sociales et proposer les mesures
-préventives appropriées;
-b) évaluer les effets de la politique sociale mise en oeuvre par le canton et les
-communes, en signaler les insuffisances et proposer les moyens d'y
-remédier;
-c) donner son préavis sur des projets de lois, de décrets et d'ordonnances,
-ainsi que sur d'autres questions se rapportant à l'action sociale.
+Le Conseil d'Etat:
+
+a)
+b)
+
+veille à l'application de la présente loi;
+statue sur les recours formulés contre les décisions prises en vertu
+de l'article 13;
+c) * nomme les membres du Conseil de l'action sociale en veillant à leur
+représentativité et en fixe le mandat par voie d'ordonnance;
+d)
+conclut des conventions intercantonales, sous réserve des compétences dévolues à d'autres instances par la Constitution cantonale;
+e)
+règle les modalités du droit fédéral en la matière, sous les mêmes réserves les indiquées sous lettre d;
+f) * statue sur les reconnaissances d'utilité publique;
+
+3
 
 850.1
--4-
+g) * règle, par la convention de collaboration interinstitutionnelle, les modalités de coordination de l'aide sociale avec les autres signataires de
+la convention;
+h) * arrête, par règlement d'exécution, les normes applicables en matière
+d'aide sociale.
+Art. 7
+1
 
-Chapitre 3: Prestations
-Art. 9 5
+Le département en charge des affaires sociales
+
+Le département en charge des affaires sociales:
+
+a)
+b)
+c)
+
+d) *
+
+e) *
+f) *
+g)
+h) *
+i) *
+j) *
+k) *
+
+contrôle l'application de l'aide sociale par les communes;
+traite avec les cantons, le cas échéant avec le Département fédéral
+de justice et police et les représentations diplomatiques concernées;
+coordonne son action avec celle des organes signataires de la
+convention de collaboration interinstitutionnelle, ainsi qu'avec toute
+autre institution publique ou privée ayant un mandat d'aide sociale;
+règle l'établissement, l'analyse et la publication des statistiques que
+requiert l'application de la présente loi, notamment celles demandées
+par l'office fédéral de la statistique, tout en veillant au respect de la
+protection des données;
+décide des montants et mesures nécessaires au règlement des cas
+d'urgence;
+détermine les montants reconnus par l'aide sociale et soumis à la répartition entre les autorités communales et cantonales;
+s'occupe de l'information du public et des communes;
+émet les directives nécessaires au fonctionnement de l'action sociale;
+détermine, en cas de difficulté, la commune de domicile d'assistance;
+soutient et conseille les organes d'application de l'aide sociale;
+met en place les programmes et les mesures de prévention au niveau
+cantonal.
+
+Le département confie l'exécution de ses tâches au service cantonal de
+l'action sociale.
+2
+
+Art. 8
+
+Le Conseil de l'action sociale
+
+Le Conseil de l'action sociale, composé de neuf à quinze membres se
+rencontre au moins une fois par an et a les tâches suivantes: *
+1
+
+a)
+
+4
+
+rechercher les causes des difficultés sociales et proposer les mesures
+préventives appropriées;
+
+850.1
+b)
+
+c)
+
+évaluer les effets de la politique sociale mise en oeuvre par le canton
+et les communes, en signaler les insuffisances et proposer les
+moyens d'y remédier;
+donner son préavis sur des projets de lois, de décrets et d'ordonnances, ainsi que sur d'autres questions se rapportant à l'action sociale.
+
+3 Prestations
+Art. 9
 
 Aides non matérielles
 
+Les aides non matérielles favorisent la prévention de l’exclusion, l'intégration sociale et l'autonomie de la personne. Elles comprennent l'activité d'encadrement, de soutien et de conseil dispensée par le personnel des
+centres médico-sociaux ou d'autres institutions et partenaires publics et privés. *
 1
 
-Les aides non matérielles favorisent la prévention de l’exclusion, l'intégration
-sociale et l'autonomie de la personne. Elles comprennent l'activité
-d'encadrement, de soutien et de conseil dispensée par le personnel des centres
-médico-sociaux ou d'autres institutions et partenaires publics et privés.
-2
 Le personnel chargé de l'aide sociale doit disposer des compétences et
 qualifications nécessaires à l'accomplissement de ses fonctions.
-Art. 10 5
+2
+
+Art. 10
 
 Aides matérielles
 
+Les aides matérielles sont des prestations allouées en argent ou en nature.
 1
 
-Les aides matérielles sont des prestations allouées en argent ou en nature.
-Elles doivent non seulement couvrir ce qui est strictement indispensable à la
-vie matérielle, mais également assurer un minimum social.
-3
-Elles sont accordées lorsque les mesures propres à assurer l'autonomie
-financière, par l'intégration professionnelle notamment, ne peuvent être prises
-ou ne sont pas envisageables, eu égard à la situation particulière des personnes
-concernées.
-4
-La nature, l'importance et la durée des aides matérielles doivent tenir compte
-de la situation de la personne intéressée et des circonstances locales. L'aide est
-adaptée aux changements de conditions et est prioritairement orientée vers le
-recouvrement de l'autonomie de la personne.
-5
-La situation de toutes les personnes vivant dans le ménage du demandeur
-d’aide est prise en considération.
-6
-Les normes pour la détermination de l’aide matérielle sont fixées par le
-règlement d’exécution de la présente loi et, subsidiairement, par les
-recommandations de la conférence suisse des institutions d’action sociale
-(CSIAS).
+Elles doivent non seulement couvrir ce qui est strictement indispensable à
+la vie matérielle, mais également assurer un minimum social.
 2
 
-Art. 11 5
-1
+Elles sont accordées lorsque les mesures propres à assurer l'autonomie
+financière, par l'intégration professionnelle notamment, ne peuvent être
+prises ou ne sont pas envisageables, eu égard à la situation particulière
+des personnes concernées.
+3
+
+La nature, l'importance et la durée des aides matérielles doivent tenir
+compte de la situation de la personne intéressée et des circonstances locales. L'aide est adaptée aux changements de conditions et est prioritairement orientée vers le recouvrement de l'autonomie de la personne.
+4
+
+La situation de toutes les personnes vivant dans le ménage du demandeur d’aide est prise en considération. *
+5
+
+5
+
+850.1
+Les normes pour la détermination de l’aide matérielle sont fixées par le règlement d’exécution de la présente loi et, subsidiairement, par les recommandations de la Conférence suisse des institutions d’action sociale
+(CSIAS). *
+6
+
+Art. 11 *
 
 Contrat d'insertion sociale et professionnelle
 
 La commune prend les mesures adéquates afin de favoriser l'intégration
 sociale et professionnelle des personnes domiciliées sur son territoire.
 Celles-ci sont tenues d'y participer activement.
-2
-L'aide sociale est liée à la mise en place de mesures permettant la sauvegarde
-ou le rétablissement de l'autonomie financière des personnes à faibles revenus.
-3
-Pour la procédure d'évaluation, le bénéficiaire d'aide sociale est assigné:
-a) à la vérification de sa capacité de travail sous forme de stages ou d'emplois
-à durée déterminée;
-b) au bilan de ses aptitudes professionnelles;
-c) et au besoin à une évaluation médicale par le médecin traitant ou l'Office
-cantonal AI.
-4
-Dans les trois mois suivant le début de l'aide sociale, l'évaluation et la
-vérification de la capacité de travail des bénéficiaires doivent être effectuées
-par une organisation agréée par le département. Les modalités d'application
-sont fixées par règlement.
+1
 
-850.1
--5Sur la base de cette évaluation, la commune et la personne qui sollicite l'aide
-sociale concluent, avec le soutien du département compétent, un contrat
-d'insertion sociale ou professionnelle. Le département règle les exceptions.
-6
-Par ce contrat, la personne s'engage à participer à une activité d'utilité
-publique ou à entreprendre une démarche de formation ou d'intégration
-professionnelle. Le contrat peut en outre comprendre toute autre disposition
-de nature à favoriser le recouvrement de l'autonomie.
-7
-Le contrat est généralement conclu pour une durée maximale de six mois,
-renouvelable, après nouvel accord entre les parties.
-8
-L'organisation et l'application du contrat d'insertion professionnelle
-s’inscrivent dans le cadre de la collaboration interinstitutionnelle. Les autorités
-d’aide sociale, les offices régionaux de placement et l’Office cantonal AI
-collaborent étroitement pour coordonner les mesures d’insertion des
-bénéficiaires de l’aide. Ils concluent notamment des conventions fixant les
-objectifs à atteindre et les modalités de mise en oeuvre.
-9
-Des conventions de collaboration peuvent être conclues avec d’autres
-organismes publics ou privés oeuvrant à la réinsertion sociale ou économique
-des bénéficiaires de l’aide.
-10
-En cas d'obtention frauduleuse des montants d'aide sociale, la commune
-peut en exiger le remboursement, selon les dispositions prévues à l'article 21
-alinéa 3.
-11
-Les mesures et les modalités d'application du contrat d'insertion sociale et
-professionnelle sont définies par directives du département compétent qui
-assure la coordination au niveau cantonal.
+L'aide sociale est liée à la mise en place de mesures permettant la sauvegarde ou le rétablissement de l'autonomie financière des personnes à
+faibles revenus.
+2
+
+3
+
+Pour la procédure d'évaluation, le bénéficiaire d'aide sociale est assigné:
+
+a)
+b)
+c)
+
+à la vérification de sa capacité de travail sous forme de stages ou
+d'emplois à durée déterminée;
+au bilan de ses aptitudes professionnelles;
+et au besoin à une évaluation médicale par le médecin traitant ou l'Office cantonal AI.
+
+Dans les trois mois suivant le début de l'aide sociale, l'évaluation et la vérification de la capacité de travail des bénéficiaires doivent être effectuées
+par une organisation agréée par le département. Les modalités d'application sont fixées par règlement.
+4
+
+Sur la base de cette évaluation, la commune et la personne qui sollicite
+l'aide sociale concluent, avec le soutien du département compétent, un
+contrat d'insertion sociale ou professionnelle. Le département règle les exceptions.
 5
 
-Chapitre 4: Procédure et recours
-Art. 12 5
+Par ce contrat, la personne s'engage à participer à une activité d'utilité publique ou à entreprendre une démarche de formation ou d'intégration professionnelle. Le contrat peut en outre comprendre toute autre disposition
+de nature à favoriser le recouvrement de l'autonomie.
+6
+
+Le contrat est généralement conclu pour une durée maximale de six mois,
+renouvelable, après nouvel accord entre les parties.
+7
+
+L'organisation et l'application du contrat d'insertion professionnelle s’inscrivent dans le cadre de la collaboration interinstitutionnelle. Les autorités
+d’aide sociale, les offices régionaux de placement et l’Office cantonal AI collaborent étroitement pour coordonner les mesures d’insertion des bénéficiaires de l’aide. Ils concluent notamment des conventions fixant les objectifs à atteindre et les modalités de mise en oeuvre.
+8
+
+6
+
+850.1
+Des conventions de collaboration peuvent être conclues avec d’autres organismes publics ou privés oeuvrant à la réinsertion sociale ou économique
+des bénéficiaires de l’aide.
+9
+
+En cas d'obtention frauduleuse des montants d'aide sociale, la commune
+peut en exiger le remboursement, selon les dispositions prévues à l'article
+21 alinéa 3.
+10
+
+Les mesures et les modalités d'application du contrat d'insertion sociale
+et professionnelle sont définies par directives du département compétent
+qui assure la coordination au niveau cantonal.
+11
+
+4 Procédure et recours
+Art. 12
 
 Demande d'aide sociale
 
+La personne qui recourt à l'aide sociale doit s'annoncer, verbalement ou
+par écrit, soit à la commune, soit au centre médico-social régional. Le demandeur d'aide sociale et tous les membres de l'unité familiale doivent
+fournir les renseignements complets sur leur situation et autoriser l'instance
+saisie à prendre des informations à leur sujet, nécessaires à établir le droit
+à des prestations. Ils doivent notamment permettre aux assistants sociaux
+et aux inspecteurs chargés des enquêtes d'accéder à leur domicile et, le
+cas échéant, à leurs véhicules ainsi qu'à leurs propres locaux de travail, en
+leur présence et durant des horaires convenables. Ils sont informés qu'en
+cas de soupçons de fraude, ils pourront faire l'objet d'une enquête. Ils sont
+tenus de signaler sans retard tout changement de leur situation pouvant
+entraîner la réduction ou la suppression des prestations. La requête peut
+être déposée par un mandataire. La procédure est gratuite. *
 1
 
-La personne qui recourt à l'aide sociale doit s'annoncer, verbalement ou par
-écrit, soit à la commune, soit au centre médico-social régional. Le demandeur
-d’aide sociale et tous les membres de l’unité familiale doivent fournir les
-renseignements complets sur leur situation et autoriser l'instance saisie à
-prendre des informations à leur sujet, nécessaires à établir le droit à des
-prestations. Ils sont tenus de signaler sans retard tout changement de leur
-situation pouvant entraîner la réduction ou la suppression des prestations. La
-requête peut être déposée par un mandataire. La procédure est gratuite.
+Le Conseil d'Etat arrête par voie de règlement les autres obligations du
+demandeur d'aide sociale. *
+1bis
+
+Le centre médico-social mandaté examine le cas et établit un rapport
+avec proposition à la commune. *
 2
-Le centre médico-social mandaté examine le cas et établit un rapport avec
-proposition à la commune.
-3
-Les bénéficiaires de l’aide sociale peuvent demander en tout temps un
-réexamen de leur droit à l’aide sociale en cas de changement de situation ou
+
+Les bénéficiaires de l’aide sociale peuvent demander en tout temps un réexamen de leur droit à l’aide sociale en cas de changement de situation ou
 d’élément nouveau. Les requêtes répétées sans changement de situation
-peuvent être rejetées sans motivation.
-Art. 12bis 5
-1
+peuvent être rejetées sans motivation. *
+3
 
-Soins et transports en urgence
+4
 
-Les médecins ou établissements hospitaliers qui fournissent des soins urgents
-à une personne dans le besoin peuvent réclamer le remboursement des frais,
-en cas d’impossibilité de recouvrement de la créance par voie de la poursuite
+…*
+
+7
 
 850.1
--6ou par l’intermédiaire d’une maison d’encaissement. Le Conseil d’Etat précise
-les conditions et les modalités de prise en charge de ces frais. Les dispositions
-des législations fédérales et cantonales sur l'assurance-maladie restent
-réservées.
-2
-Il en est de même pour les frais de transports commandés par les médecins,
-les hôpitaux ou la police.
-3
-Les frais remboursés sont répartis entre l’Etat et les communes, sur la base de
-la loi sur l’harmonisation du financement des régimes sociaux et d’insertion
-socioprofessionnelle.
-Art. 12ter 5
-
-Assurance-maladie
-
+Art. 12a * Soins et transports en urgence
+Les médecins ou établissements hospitaliers qui fournissent des soins urgents à une personne dans le besoin peuvent réclamer le remboursement
+des frais, en cas d’impossibilité de recouvrement de la créance par voie de
+la poursuite ou par l’intermédiaire d’une maison d’encaissement. Le Conseil
+d’Etat précise les conditions et les modalités de prise en charge de ces
+frais. Les dispositions des législations fédérales et cantonales sur l'assurance-maladie restent réservées.
 1
 
-Dans le cadre de la procédure de subventionnement des primes
-d'assurance-maladie sur acte de défaut de biens, le décompte des primes, des
-franchises et participations est effectué par la Caisse cantonale de
-compensation, sous la responsabilité du Service de la santé publique.
+Il en est de même pour les frais de transports commandés par les médecins, les hôpitaux ou la police.
 2
-Le Service de la santé publique refacture régulièrement au Service de l'action
-sociale le montant des franchises et participations.
+
+Les frais remboursés sont répartis entre l’Etat et les communes, sur la
+base de la loi sur l’harmonisation du financement des régimes sociaux et
+d’insertion socioprofessionnelle.
 3
-La dépense globale des frais de franchises et participations est répartie entre
-l'Etat et les communes, sur la base de la loi sur l’harmonisation du
-financement des régimes sociaux et d’insertion socioprofessionnelle.
-Art. 13 5
+
+Art. 12b * Assurance-maladie
+Dans le cadre de la procédure de subventionnement des primes d'assurance-maladie sur acte de défaut de biens, le décompte des primes, des
+franchises et participations est effectué par la Caisse cantonale de compensation, sous la responsabilité du Service de la santé publique.
+1
+
+Le Service de la santé publique refacture régulièrement au Service de
+l'action sociale le montant des franchises et participations.
+2
+
+La dépense globale des frais de franchises et participations est répartie
+entre l'Etat et les communes, sur la base de la loi sur l’harmonisation du financement des régimes sociaux et d’insertion socioprofessionnelle.
+3
+
+Art. 13
 
 Décision
 
+La commune communique par écrit sa décision à la personne intéressée
+dans les 30 jours dès la demande d’aide sociale et, le cas échéant, à son
+mandataire, en indiquant les voies de recours, ainsi qu'au département,
+pour information. La décision doit être motivée. *
 1
 
-La commune communique par écrit sa décision à la personne intéressée dans
-les 30 jours dès la demande d’aide sociale et, le cas échéant, à son mandataire,
-en indiquant les voies de recours, ainsi qu'au département, pour information.
-La décision doit être motivée.
+Le Service de l’action sociale rend les décisions concernant la prise en
+charge des frais médicaux liés aux soins et transports en urgence. Il détermine l’instance responsable du paiement. *
 2
-Le Service de l’action sociale rend les décisions concernant la prise en charge
-des frais médicaux liés aux soins et transports en urgence. Il détermine
-l’instance responsable du paiement.
-Art. 14 5
+
+8
+
+850.1
+Art. 14
 
 Recours
 
+Les décisions des communes et du Service de l’action sociale peuvent
+faire l’objet d’un recours auprès du Conseil d’Etat dans les 30 jours dès la
+notification. *
 1
 
-Les décisions des communes et du Service de l’action sociale peuvent faire
-l’objet d’un recours auprès du Conseil d’Etat dans les 30 jours dès la
-notification.
+Les modalités de recours sont réglées conformément aux dispositions de
+la loi sur la procédure et la juridiction administratives. *
 2
-Les modalités de recours sont réglées conformément aux dispositions de la
-loi sur la procédure et la juridiction administratives.
+
+Le Service de l’action sociale est chargé de l’instruction des recours
+contre les décisions communales. Il fait des propositions d’arrangement par
+écrit ou dans le cadre d’une séance de conciliation. *
 3
-Le Service de l’action sociale est chargé de l’instruction des recours contre
-les décisions communales. Il fait des propositions d’arrangement par écrit ou
-dans le cadre d’une séance de conciliation.
-4
-Le département décide des mesures urgentes à prendre jusqu’à l’issue de la
-procédure. Il peut déléguer cette tâche au Service de l’action sociale.
-Art. 15
-Secret de fonction
-1
-Les personnes qui ont connaissance des dossiers d'aide sociale sont tenues à
-la plus grande discrétion sur les renseignements concernant la personne ayant
 
-850.1
--7besoin de l'aide.
-2
+Le département décide des mesures urgentes à prendre jusqu’à l’issue de
+la procédure. Il peut déléguer cette tâche au Service de l’action sociale. *
+4
+
+Art. 15
+
+Secret de fonction
+
+Les personnes qui ont connaissance des dossiers d'aide sociale sont tenues à la plus grande discrétion sur les renseignements concernant la personne ayant besoin de l'aide.
+1
+
 Elles sont soumises au secret de fonction ou au secret professionnel. Les
 infractions seront réprimées conformément aux dispositions du Code pénal
 suisse.
-Art. 15bis 5
+2
 
-Collaboration et entraide
-
+Art. 15a * Collaboration et entraide
+Des renseignements et documents peuvent être échangés entre les autorités administratives et judiciaires et les différents services publics octroyant
+des prestations financières ou s'occupant des bénéficiaires d’aide sociale,
+lorsque cette communication est nécessaire à l'exécution de leurs tâches et
+qu’aucun intérêt prépondérant ne s’y oppose.
 1
 
-Des renseignements et documents peuvent être échangés entre les autorités
-administratives et judiciaires et les différents services publics octroyant des
-prestations financières ou s'occupant des bénéficiaires d’aide sociale, lorsque
-cette communication est nécessaire à l'exécution de leurs tâches et qu’aucun
-intérêt prépondérant ne s’y oppose.
+Les différents organes des assurances sociales, les employeurs et les organismes privés octroyant des prestations financières ou s’occupant d’un
+bénéficiaire de l’aide, fournissent gratuitement à l’autorité d’aide sociale,
+sur demande écrite et motivée, les renseignements liés à l’exécution de
+ses tâches, lorsque ces données sont nécessaires pour:
 2
-Les différents organes des assurances sociales, les employeurs et les
-organismes privés octroyant des prestations financières ou s’occupant d’un
-bénéficiaire de l’aide, fournissent gratuitement à l’autorité d’aide sociale, sur
-demande écrite et motivée, les renseignements liés à l’exécution de ses tâches,
-lorsque ces données sont nécessaires pour:
-a) aider le bénéficiaire à se réinsérer socialement ou économiquement;
-b) fixer ou modifier des prestations ou en réclamer la restitution ou le
+
+a)
+b)
+c)
+d)
+
+aider le bénéficiaire à se réinsérer socialement ou économiquement;
+fixer ou modifier des prestations ou en réclamer la restitution ou le
 remboursement;
-c) prévenir les versements indus;
-d) faire valoir une prétention financière en qualité d’organe subrogé dans les
-droits d’un bénéficiaire de l’aide sociale.
+prévenir les versements indus;
+faire valoir une prétention financière en qualité d'organe subrogé dans
+les droits d'un bénéficiaire de l'aide sociale.
+9
+
+850.1
 3
-L’abus d’aide sociale est assimilé à un abus d’assurance sociale. En ce sens,
-les articles 11 et 12 de la loi fédérale sur le travail au noir sont applicables.
-Ainsi, les autorités d’aide sociale collaborent avec les organes de contrôle
-cantonaux et peuvent recevoir le résultat des contrôles effectués.
-4
+
+…*
+
 Le Service cantonal des contributions communique, sur demande, aux
 autorités fédérales, cantonales et communales, tous les renseignements
-nécessaires à la demande en remboursement des articles 21ss et à l’application
-de l’article 20 de la présente loi.
-5
-Les différentes autorités administratives et judiciaires qui, dans l’exercice de
-leur fonction, auraient connaissance d’un abus d’aide sociale sont tenues de le
-dénoncer.
+nécessaires à la demande en remboursement des articles 21 et suivants et
+à l’application de l’article 20 de la présente loi.
+4
 
-Chapitre 5: Répartition des charges
-Art. 16 5
+Les différentes autorités administratives et judiciaires qui, dans l’exercice
+de leur fonction, auraient connaissance d’un abus d’aide sociale sont tenues de le dénoncer.
+5
+
+4a Inspection spécialisée *
+Art. 15b * Mandat d'inspection
+S'il y a des raisons de soupçonner qu'une personne perçoit, a perçu ou
+tente de percevoir des prestations de manière illicite et si tous les moyens
+à leur disposition pour établir les faits ont été utilisés, les organes de l'aide
+sociale (art. 4) font appel, par l'entremise du Service de l'action sociale, à
+des inspecteurs spécialisés pour établir des faits spécifiques.
 1
+
+Le mandat d'inspection donné par le Service de l'action sociale doit indiquer les faits motivant les soupçons. Les inspecteurs spécialisés reçoivent
+avec le mandat les données requises pour procéder à leur enquête.
+2
+
+Les inspecteurs spécialisés sont rattachés au Service de protection des
+travailleurs et des relations du travail, au sein de l'inspection cantonale de
+l'emploi. Ils sont assermentés et doivent disposer des connaissances requises dans le domaine juridique et social ainsi qu'en matière d'enquêtes.
+3
+
+Art. 15c * Enquête et administration des preuves
+Les inspecteurs spécialisés enquêtent sur la situation personnelle des bénéficiaires de l'aide sociale dans le but de prévenir une obtention illicite de
+l'aide sociale, en particulier en ce qui concerne:
+1
+
+a)
+b)
+c)
+d)
+
+10
+
+leur activité lucrative;
+leur situation de logement;
+leur capacité de travail;
+leur revenu et leur fortune.
+
+850.1
+Les inspecteurs spécialisés procèdent à l’administration des preuves
+conformément à la loi sur la procédure et la juridiction administratives
+(LPJA) et, subsidiairement, conformément au code de procédure civil
+suisse (art. 28 let. a LPJA).
+2
+
+Le service chargé des enquêtes est habilité à recevoir des organes de
+l'aide sociale, des autorités administratives cantonales et communales, des
+institutions d'assurances sociales et des employeurs, toute information utile
+à ses investigations, tel que prévu à l'article 15a alinéa 2. Ces renseignements lui sont fournis gratuitement.
+3
+
+Le bénéficiaire de l'aide sociale doit fournir au service chargé des enquêtes, à sa demande, toute information nécessaire à l'établissement des
+faits. Cette obligation s'applique également aux proches ou familiers, au
+sens des dispositions de l'article 110 alinéas 1 et 2 du code pénal suisse.
+Les personnes concernées peuvent être convoquées aux fins d'audition par
+un inspecteur spécialisé.
+4
+
+Si nécessaire, les inspecteurs spécialisés peuvent recourir aux moyens
+de preuve suivants:
+5
+
+a)
+b)
+c)
+
+observation de la personne concernée à son insu (art. 15d);
+visite inopinée sur son lieu de travail;
+visite inopinée à son domicile.
+
+Au besoin, les inspecteurs spécialisés peuvent solliciter la collaboration
+des polices municipales et intercommunales. Cette collaboration n'est pas
+indemnisée.
+6
+
+Art. 15d * Observation
+Les personnes concernées peuvent être observées secrètement sur le
+domaine public ou sur une portion du domaine privé visible de tout un chacun depuis le domaine public pendant une durée maximale de deux mois et
+dans le respect des principes de proportionnalité et de finalité. En cas de
+nécessité, le service responsable des enquêtes peut requérir une prolongation des mesures d'observation auprès du chef du Département en charge
+des affaires sociales.
+1
+
+Les inspecteurs spécialisés ne doivent pas influencer le comportement
+des personnes qu’ils observent.
+2
+
+3
+
+L'observation peut inclure l'usage de moyens d'enregistrement d'images.
+
+11
+
+850.1
+Art. 15e * Visite à domicile ou sur le lieu de travail
+Les inspecteurs spécialisés ne sont pas autorisés à accéder au lieu de
+travail, au domicile ou au véhicule de la personne concernée sans le
+consentement de l'ayant droit.
+1
+
+Lors de visites à domicile, ils peuvent demander aux proches et familiers
+de justifier de leur identité au moyen d'un document officiel.
+2
+
+Art. 15f *
+
+Résultat des enquêtes
+
+Les inspecteurs spécialisés informent le Service de l'action sociale du résultat des enquêtes, établissent un rapport en cas de mise en évidence
+d'infractions, lui remettent les preuves exploitables et détruisent immédiatement ceux qui ne sont pas utilisables.
+1
+
+Les données recueillies dans le cadre de l'inspection spécialisée sont ensuite versées au dossier de la personne concernée, qui peut y accéder en
+tout temps sur demande.
+2
+
+En cas de mise en évidence d'infractions, les organes de l'aide sociale informent la personne concernée du résultat de l'enquête.
+3
+
+Pour les infractions poursuivies d'office, le service chargé des enquêtes
+dénonce les faits aux autorités compétentes. Pour les autres infractions,
+les autorités de l'aide sociale prononcent les sanctions prévues par la loi et
+en informent le Service de l'action sociale.
+4
+
+Les données personnelles doivent être détruites au plus tard cinq ans
+après leur collecte ou, lorsqu'une sanction a encore effet contre la personne concernée à l'échéance de ces cinq ans, au moment où l'exécution
+de la sanction est terminée. Les durées de conservation plus longues prévues par d'autres lois sont réservées.
+5
+
+5 Répartition des charges
+Art. 16
+1
+
+Font l'objet d'une répartition entre l'Etat et les communes: *
+
+a)
+
+12
 
 Charges soumises à la répartition
 
-Font l'objet d'une répartition entre l'Etat et les communes:
-a) les aides matérielles et les avances pour autant qu’elles n’aient pas été
-versées de façon indue par la commune, en violation de son devoir de
-diligence;
-b) les dépenses de procédure engagées par l'autorité pour faire valoir les
-droits à des contributions alimentaires ou au remboursement de l'aide. Le
-département fixe les montants admis;
-c) les frais d’organisation des mesures prévues à l’article 11 de la présente loi.
-2
-Certains frais ne sont pas admis dans la répartition entre le canton et les
-communes. Il s’agit notamment:
+les aides matérielles et les avances pour autant qu'elles n'aient pas
+été versées de façon indue par la commune, en violation de son devoir de diligence;
 
 850.1
--8a) des frais de sépulture;
-b) des dépenses d’aide sociale non reconnues par le département;
-c) des frais administratifs des autorités d'aide sociale.
-Art. 17 1
+b)
+
+c)
+
+les dépenses de procédure engagées par l'autorité pour faire valoir
+les droits à des contributions alimentaires ou au remboursement de
+l'aide. Le département fixe les montants admis;
+les frais d'organisation des mesures prévues à l'article 11 de la présente loi.
+
+Certains frais ne sont pas admis dans la répartition entre le canton et les
+communes. Il s’agit notamment: *
+2
+
+a)
+b)
+c)
+
+des frais de sépulture;
+des dépenses d'aide sociale non reconnues par le département;
+des frais administratifs des autorités d'aide sociale.
+
+Art. 17
 
 Répartition financière
 
+Les communes établissent chaque semestre le montant net de leurs
+charges et le communiquent au département.
 1
 
-Les communes établissent chaque semestre le montant net de leurs charges et
-le communiquent au département.
+Les dépenses nettes de l'ensemble du canton sont prises en charge par
+l'Etat et les communes conformément aux dispositions de la loi sur l'harmonisation du financement des régimes sociaux et d'insertion socio-professionnelle. *
 2
-Les dépenses nettes de l'ensemble du canton sont prises en charge par l'Etat
-et les communes conformément aux dispositions de la loi sur l'harmonisation
-du financement des régimes sociaux et d'insertion socio-professionnelle.
+
 3
-Abrogé
+
+…*
+
 4
-Abrogé
+
+…*
+
 5
-Abrogé
-Art. 18 1
-Abrogé
-Art. 19 1,5 Obligations des communes
+
+…*
+
+Art. 18 *
+
+…
+
+Art. 19
+
+Obligations des communes
+
 Durant les deux premières années de domicile ou de séjour dans une
-commune, les frais d'aide sociale sont imputés au compte de la commune de
-domicile précédent, sous réserve des dispositions de la loi fédérale en matière
-d'assistance.
-
-Chapitre 5bis:
-Art. 19bis
+commune, les frais d'aide sociale sont imputés au compte de la commune
+de domicile précédent, sous réserve des dispositions de la loi fédérale en
+matière d'assistance. *
 1
 
-5
-
-Sanctions dans les prestations d'aide sociale
-
-Réduction
-
-Les prestations d'aide financière peuvent être réduites à titre de sanction, si le
-bénéficiaire d’aide sociale ne collabore pas pleinement au recouvrement de
-son autonomie sociale ou financière. C’est le cas notamment si le bénéficiaire:
-a) n’a pas transmis, intentionnellement, les informations nécessaires au calcul
-précis de son droit à l’aide sociale;
-b) a caché des ressources financières qu’il a perçues durant une période d’aide
-sociale;
-c) a refusé une mesure d’insertion raisonnablement exigible ou n’a pas
-collaboré avec les organismes chargés de son insertion.
 2
-La réduction se justifie également si le bénéficiaire refuse de restituer une
-prestation sociale ou d'assurance sociale perçue avec effet rétroactif pour une
-période durant laquelle il bénéficiait des prestations d'aide financière.
+
+…*
+
 3
-Les ressources financières, auxquelles la personne renonce ou dont elle se
-dessaisit, peuvent être partiellement ou entièrement prises en compte comme
-revenu dans le budget.
-4
-En principe, sauf motif indépendant du comportement du demandeur, l’octroi
-des prestations matérielles de l’aide sociale est soumis à l’exécution des
-mesures imposées par l’article 11 alinéa 3.
-5
-Les autorités d'aide sociale peuvent lier les aides financières à des conditions
-à remplir en vue du recouvrement de l'autonomie sociale et financière du
+
+…*
+
+13
 
 850.1
--9bénéficiaire. La personne doit être préalablement informée des conséquences
-du non-respect des conditions de collaboration qui lui sont posées.
-6
-Le Conseil d’Etat précise dans le règlement, les taux de réduction
-applicables, ainsi que les durées de sanction, dérogeant aux normes CSIAS.
-Dans tous les cas, le bénéficiaire doit disposer d’un montant correspondant à
-l’aide financière d’urgence versée aux étrangers non titulaires d’une
-autorisation de séjour régulière. Les sanctions doivent être appliquées de
-manière proportionnelle.
-Art. 19ter 5
-
-Refus, suspension et suppression de l’aide sociale
-
+5a Sanctions dans les prestations d'aide sociale *
+Art. 19a * Réduction
+Les prestations d'aide financière peuvent être réduites à titre de sanction,
+si le bénéficiaire d’aide sociale ne collabore pas pleinement au recouvrement de son autonomie sociale ou financière. C’est le cas notamment si le
+bénéficiaire:
 1
 
+a)
+
+n'a pas transmis, intentionnellement, les informations nécessaires au
+calcul précis de son droit à l'aide sociale;
+b)
+a caché des ressources financières qu'il a perçues durant une période d'aide sociale;
+c) * a refusé une mesure d'insertion raisonnablement exigible ou n'a pas
+collaboré avec les organismes chargés de son insertion;
+d) * a refusé de collaborer avec le service chargé des enquêtes.
+La réduction se justifie également si le bénéficiaire refuse de restituer une
+prestation sociale ou d'assurance sociale perçue avec effet rétroactif pour
+une période durant laquelle il bénéficiait des prestations d'aide financière.
+2
+
+Les ressources financières, auxquelles la personne renonce ou dont elle
+se dessaisit, peuvent être partiellement ou entièrement prises en compte
+comme revenu dans le budget.
+3
+
+En principe, sauf motif indépendant du comportement du demandeur, l’octroi des prestations matérielles de l’aide sociale est soumis à l’exécution
+des mesures imposées par l’article 11 alinéa 3.
+4
+
+Les autorités d'aide sociale peuvent lier les aides financières à des conditions à remplir en vue du recouvrement de l'autonomie sociale et financière
+du bénéficiaire. La personne doit être préalablement informée des conséquences du non-respect des conditions de collaboration qui lui sont posées.
+5
+
+Le Conseil d’Etat précise dans le règlement, les taux de réduction applicables, ainsi que les durées de sanction, dérogeant aux normes CSIAS.
+Dans tous les cas, le bénéficiaire doit disposer d’un montant correspondant
+à l’aide financière d’urgence versée aux étrangers non titulaires d’une autorisation de séjour régulière. Les sanctions doivent être appliquées de manière proportionnelle.
+6
+
+14
+
+850.1
+Art. 19b * Refus, suspension et suppression de l'aide sociale
 Si la personne qui demande l’aide refuse, après mise en demeure écrite
 stipulant les conséquences de son attitude, de transmettre les documents
-nécessaires à démontrer son indigence, la commune peut refuser
-temporairement l’aide matérielle.
-2
-Les mesures de suspension ou de suppression de l’aide sont prises en dernier
-recours, si les autres sanctions n’ont pas permis de modifier le comportement
-du bénéficiaire de l’aide. La commune doit avoir au préalable mis en demeure
-le bénéficiaire des conséquences de son attitude.
-3
-En outre, les prestations d’aide sociale peuvent être suspendues, refusées ou
-supprimées à titre exceptionnel, si le bénéficiaire commet un abus de droit.
-Art. 19quater 5
-
-Décision de sanction
-
+nécessaires à démontrer son indigence, la commune peut refuser temporairement l’aide matérielle.
 1
 
-Avant qu’une sanction ne soit décidée, la personne qui demande de l’aide
-doit être rendue attentive aux conséquences de son attitude par une mise en
-demeure écrite.
+Les mesures de suspension ou de suppression de l’aide sont prises en
+dernier recours, si les autres sanctions n’ont pas permis de modifier le
+comportement du bénéficiaire de l’aide. La commune doit avoir au préalable mis en demeure le bénéficiaire des conséquences de son attitude.
 2
-L’autorité d’aide sociale qui décide la sanction rend une décision écrite
-dûment motivée et la notifie à la personne concernée, avec indication des
-voies et délais de recours. La décision précise le type de sanction et sa durée.
-L’autorité d’aide sociale doit avoir entendu au préalable le bénéficiaire, si
-celui-ci le demande.
+
+En outre, les prestations d’aide sociale peuvent être suspendues, refusées ou supprimées à titre exceptionnel, si le bénéficiaire commet un abus
+de droit.
 3
+
+Art. 19c * Décision de sanction
+Avant qu’une sanction ne soit décidée, la personne qui demande de l’aide
+doit être rendue attentive aux conséquences de son attitude par une mise
+en demeure écrite.
+1
+
+L’autorité d’aide sociale qui décide la sanction rend une décision écrite dûment motivée et la notifie à la personne concernée, avec indication des
+voies et délais de recours. La décision précise le type de sanction et sa durée. L’autorité d’aide sociale doit avoir entendu au préalable le bénéficiaire,
+si celui-ci le demande.
+2
+
 La sanction prise doit respecter le principe de proportionnalité et tenir
-compte notamment de la situation de santé de la personne concernée et de
-celle de ses enfants à charge.
-4
+compte notamment de la situation de santé de la personne concernée et
+de celle de ses enfants à charge.
+3
+
 Si la durée de la sanction est liée à l’attitude du bénéficiaire de l’aide, la
 décision doit contenir les exigences et instructions claires permettant d’y
 mettre fin.
-5
+4
+
 En cas de recours au Conseil d’Etat contre la décision de sanction, l’effet
 suspensif est en principe retiré. Le département peut toutefois rendre une
 décision de mesures provisoires urgentes, pour la durée de la procédure.
-Art. 19quinquies 5
-Sanctions pénales
-Celui qui, sciemment, par des indications fausses ou incomplètes, orales ou
-écrites, ou de toute autre manière, obtient ou tente d’obtenir pour lui-même ou
-pour autrui, des prestations d’aide financière indues ou celui qui, au bénéfice
-d'une aide financière, aura sciemment omis de signaler à l'autorité un
-changement de situation pouvant entraîner la modification de l'aide, est puni
+5
+
+15
 
 850.1
-- 10 d’une amende pouvant aller jusqu’à 10'000 francs au plus, à moins d'encourir
-une peine plus sévère en vertu du Code pénal suisse.
+Art. 19d * Sanctions pénales
+Celui qui, sciemment, par des indications fausses ou incomplètes, orales
+ou écrites, ou de toute autre manière, obtient ou tente d’obtenir pour luimême ou pour autrui, des prestations d’aide financière indues ou celui qui,
+au bénéfice d'une aide financière, aura sciemment omis de signaler à l'autorité un changement de situation pouvant entraîner la modification de
+l'aide, est puni d’une amende pouvant aller jusqu’à 10'000 francs au plus, à
+moins d'encourir une peine plus sévère en vertu du Code pénal suisse.
+1
 
-Chapitre 6: A. Obligation d'entretien et dette alimentaire fondée
-sur le droit de la famille
-Art. 20 5
+6
+6.1 Obligation d'entretien et dette alimentaire fondée sur le droit de la
+famille
+Art. 20
 
 Obligation d'entretien et dette alimentaire
-
-1
 
 La commune, respectivement le canton sont tenus de faire valoir les
 contributions au titre de l'obligation d'entretien des articles 276 et 277 du
 Code civil suisse ou de la dette alimentaire de l’article 328 du Code civil
-suisse pour lesquelles la collectivité publique est subrogée dans les droits du
-bénéficiaire de l'aide en vertu des articles 289 alinéa 2 et 329 alinéa 3 du Code
-civil suisse. Les bases de calcul sont fixées par le règlement d’application de
-la présente loi.
-2
-S'il n'est pas possible d'arriver à un accord, l'action sera portée devant
-l'autorité judiciaire ordinaire.
+suisse pour lesquelles la collectivité publique est subrogée dans les droits
+du bénéficiaire de l'aide en vertu des articles 289 alinéa 2 et 329 alinéa 3
+du Code civil suisse. Les bases de calcul sont fixées par le règlement d’application de la présente loi. *
+1
 
-B. Remboursement de l'aide sociale
-Art. 21 5
+S'il n'est pas possible d'arriver à un accord, l'action sera portée devant
+l'autorité judiciaire ordinaire. *
+2
+
+6.2 Remboursement de l'aide sociale
+Art. 21
 
 Principes généraux
 
+La personne qui, après l'âge de la majorité civile, a obtenu une aide sociale est tenue de la rembourser, si elle est revenue à meilleure fortune au
+sens de la loi sur la poursuite pour dettes et la faillite. Il en va de même
+lorsque le bénéficiaire est entré en possession d'une fortune importante,
+notamment d’un héritage ou d’un gain de loterie ou lorsque l'équité l'exige
+pour d'autres raisons. Le calcul des montants à rembourser est effectué
+sur la base des principes établis par le règlement d’exécution de la présente loi. *
 1
 
-La personne qui, après l'âge de la majorité civile, a obtenu une aide sociale
-est tenue de la rembourser, si elle est revenue à meilleure fortune au sens de la
-loi sur la poursuite pour dettes et la faillite. Il en va de même lorsque le
-bénéficiaire est entré en possession d'une fortune importante, notamment d’un
-héritage ou d’un gain de loterie ou lorsque l'équité l'exige pour d'autres
-raisons. Le calcul des montants à rembourser est effectué sur la base des
-principes établis par le règlement d’exécution de la présente loi.
+16
+
+850.1
+Tous les membres de l’unité familiale ayant bénéficié de prestations de
+l’aide sociale sont solidairement responsables du remboursement des montants d’aide sociale. Les membres qui étaient mineurs ou en cours de formation de base au moment de l’octroi de l’aide sont tenus au remboursement uniquement s’ils entrent en possession d’un héritage, dans le cadre
+de l’article 23 alinéa 1 de la présente loi. *
 2
-Tous les membres de l’unité familiale ayant bénéficié de prestations de l’aide
-sociale sont solidairement responsables du remboursement des montants
-d’aide sociale. Les membres qui étaient mineurs ou en cours de formation de
-base au moment de l’octroi de l’aide sont tenus au remboursement uniquement
-s’ils entrent en possession d’un héritage, dans le cadre de l’article 23 alinéa 1
-de la présente loi.
-3
-Les montants à rembourser sont non productifs d'intérêts, sauf s'ils ont été
-obtenus frauduleusement.
-4
-Il n'existe pas d'obligation de rembourser l'aide sociale lorsque le dossier a
-été ouvert au nom d’une personne mineure ou d’un jeune jusqu'à la fin de sa
-formation professionnelle de base.
-Art. 21bis 5
 
-Remboursement de l’aide sociale versée à titre d’avance sur
+Les montants à rembourser sont non productifs d'intérêts, sauf s'ils ont
+été obtenus frauduleusement. *
+3
+
+Il n'existe pas d'obligation de rembourser l'aide sociale lorsque le dossier
+a été ouvert au nom d’une personne mineure ou d’un jeune jusqu'à la fin de
+sa formation professionnelle de base. *
+4
+
+5
+
+…*
+
+Art. 21a * Remboursement de l'aide sociale versée à titre d'avance sur
 une prestation financière
-1
 Si une aide sociale a été octroyée à titre d’avance, dans l’attente d’une
 prestation financière, le remboursement est dû dès que ladite prestation est
 perçue, à concurrence du montant d’aide octroyé durant la période d'attente.
-2
-Si les prestations prévues par la présente loi ont été accordées dans l'attente
-d’une rente ou d’indemnités journalières d’une assurance sociale, l'autorité
+1
 
-850.1
-- 11 d'aide sociale en informe l’assurance concernée. Celle-ci doit alors lui verser
-les arriérés de prestations, jusqu'à concurrence des prestations qu'elle a
-fournies pour les périodes en cause. L’accord du bénéficiaire de l’aide n’est
-pas nécessaire. L’article 22 alinéa 2 lettre a de la loi sur la partie générale du
-droit des assurances sociales (LPGA) s’applique.
-3
+Si les prestations prévues par la présente loi ont été accordées dans l'attente d’une rente ou d’indemnités journalières d’une assurance sociale,
+l'autorité d'aide sociale en informe l’assurance concernée. Celle-ci doit alors
+lui verser les arriérés de prestations, jusqu'à concurrence des prestations
+qu'elle a fournies pour les périodes en cause. L’accord du bénéficiaire de
+l’aide n’est pas nécessaire. L’article 22 alinéa 2 lettre a de la loi sur la partie
+générale du droit des assurances sociales (LPGA) s’applique.
+2
+
 Lorsqu’il s’agit d’un autre fournisseur de prestations, une cession écrite du
-bénéficiaire est nécessaire pour que le versement de l’arriéré de prestation se
-fasse en mains de l’autorité d’aide sociale. La personne qui demande l’aide
-sociale doit alors signer une cession en faveur de l’autorité d’aide sociale,
-avant le début de l’octroi de l’avance.
-4
-Si le rétroactif est malgré tout versé au bénéficiaire, ce dernier doit
-immédiatement restituer à l’autorité d’aide sociale la part des avances pour la
+bénéficiaire est nécessaire pour que le versement de l’arriéré de prestation
+se fasse en mains de l’autorité d’aide sociale. La personne qui demande
+l’aide sociale doit alors signer une cession en faveur de l’autorité d’aide sociale, avant le début de l’octroi de l’avance.
+3
+
+Si le rétroactif est malgré tout versé au bénéficiaire, ce dernier doit immédiatement restituer à l’autorité d’aide sociale la part des avances pour la
 période concernée. S’il ne le fait pas, l’autorité d’aide sociale ordonne sans
 délai le remboursement. Cette décision peut être liée à une décision de
 sanction.
-Art. 21ter 5
+4
 
-Restitution des prestations versées indûment
+17
 
-1
-
-Si la prestation a été touchée sans droit, par suite de la négligence ou de la
-faute du bénéficiaire ou s’il n’était pas de bonne foi, la restitution de l’aide
+850.1
+Art. 21b * Restitution des prestations versées indûment
+Si la prestation a été touchée sans droit, par suite de la négligence ou de
+la faute du bénéficiaire ou s’il n’était pas de bonne foi, la restitution de l’aide
 peut être demandée en tout temps, pour autant que la personne concernée
-conserve son minimum vital défini par le règlement d’exécution. Les montants
-à rembourser sont alors productifs d’intérêts. La commune peut ordonner le
-remboursement.
-2
-Si l’autorité d’aide sociale a versé un montant d’aide sociale indu, suite à une
-erreur de sa part ou en vue d’un événement qui ne s’est pas produit et que le
-bénéficiaire était de bonne foi, l’autorité d’aide sociale peut opérer une
-compensation dans les budgets des mois suivants, en respectant le principe de
-proportionnalité. Si le bénéficiaire le demande, la commune lui notifie une
-décision formelle sujette à recours.
-Art. 22 5
+conserve son minimum vital défini par le règlement d’exécution. Les montants à rembourser sont alors productifs d’intérêts. La commune peut ordonner le remboursement.
 1
+
+Si l’autorité d’aide sociale a versé un montant d’aide sociale indu, suite à
+une erreur de sa part ou en vue d’un événement qui ne s’est pas produit et
+que le bénéficiaire était de bonne foi, l’autorité d’aide sociale peut opérer
+une compensation dans les budgets des mois suivants, en respectant le
+principe de proportionnalité. Si le bénéficiaire le demande, la commune lui
+notifie une décision formelle sujette à recours.
+2
+
+Art. 22
 
 Hypothèque volontaire
 
 Si une aide sociale est accordée à un propriétaire d’un bien immobilier, la
 commune peut soumettre l’octroi de l’aide à l’inscription en sa faveur d’une
 hypothèque au sens de l’article 824 du Code civil suisse, auprès du registre
-foncier. La commune examine l’opportunité de cette condition préalable.
+foncier. La commune examine l’opportunité de cette condition préalable. *
+1
+
+Conformément à l’article 807 du Code civil suisse, l’inscription d’une hypothèque rend la dette d'assistance imprescriptible. *
 2
-Conformément à l’article 807 du Code civil suisse, l’inscription d’une
-hypothèque rend la dette d'assistance imprescriptible.
+
+Cette hypothèque prend rang après celles qui sont inscrites antérieurement. Elle profite des cases libres. *
 3
-Cette hypothèque prend rang après celles qui sont inscrites antérieurement.
-Elle profite des cases libres.
-4
+
 Si le bien immobilier est à l’étranger, la commune analyse l’opportunité
-d’exiger la constitution d’un gage immobilier.
-5
-Le remboursement des prestations versées est exigible en cas d'aliénation de
-l'immeuble ou si le bénéficiaire de l’aide revient à meilleure fortune.
+d’exiger la constitution d’un gage immobilier. *
+4
 
-850.1
-- 12 Art. 23
-
+Le remboursement des prestations versées est exigible en cas d'aliénation de l'immeuble ou si le bénéficiaire de l’aide revient à meilleure for tune. *
 5
+
+6
+
+…*
+
+Art. 23
 
 Héritiers
 
+Les héritiers sont solidairement responsables du remboursement de l'aide
+touchée par le défunt jusqu'à concurrence des biens recueillis. *
 1
 
-Les héritiers sont solidairement responsables du remboursement de l'aide
-touchée par le défunt jusqu'à concurrence des biens recueillis.
-2
 L'action de remboursement se prescrit par deux ans après le décès de la
 personne ayant bénéficié de l'aide.
-3
-Toutefois, sur les biens dont le conjoint survivant conserve la jouissance tout
-en demeurant personnellement au bénéfice de prestations, le remboursement
-ne peut être demandé qu'au décès dudit survivant.
-Art. 24 3,5 Remboursement
-1
-
-Le remboursement peut être ordonné par la commune, respectivement par le
-canton, jusqu'à concurrence du montant de l'aide avancée, si aucun accord n’a
-été trouvé.
 2
-La prétention de la commune à un remboursement se prescrit dix ans après le
-versement de la dernière prestation.
 
-Chapitre 7: Autres mesures de prévoyance
-A. Subventions aux institutions sociales spécialisées
-Art. 24bis 5
-Définition
-Peuvent être reconnues comme institutions sociales spécialisées au sens de la
-présente loi:
-a) les services chargés d’une mission spécifique dans le domaine de
-l’accompagnement social, de l’éducation, du désendettement ou de la
-prévention de l’exclusion;
-b) les entreprises sociales engageant des bénéficiaires d’aide sociale;
-c) les organisations chargées de l’insertion et du suivi de bénéficiaires d’aide
-sociale auprès d’employeurs privés ou publics;
-d) les institutions chargées de l’hébergement et du soutien de personnes en
-situation de grande précarité.
-Art. 25 5 Conditions d'octroi
-Pour obtenir une subvention d'investissement ou d'exploitation, une institution
-spécialisée publique ou privée doit remplir les conditions suivantes:
-a) être reconnue d'utilité publique par le Conseil d'Etat;
-b) être liée à l'Etat par une convention en force;
-c) ne pas disposer de ressources suffisantes;
-d) garantir une exploitation rationnelle et économique;
-e) utiliser la totalité de ses droits aux subventions fédérales;
-f) percevoir auprès des personnes accueillies ou de leurs représentants une
-contribution adéquate dont le Conseil d'Etat fixe le montant;
-g) produire les informations statistiques requises par le département.
-Art. 26
-Reconnaissance d'utilité publique
-Pour être reconnue d'utilité publique, une institution spécialisée doit:
+18
 
 850.1
-- 13 a) justifier son existence par le but recherché et les besoins cantonaux dans
-son domaine spécifique;
-b) respecter les exigences du département concernant la répartition
+Toutefois, sur les biens dont le conjoint survivant conserve la jouissance
+tout en demeurant personnellement au bénéfice de prestations, le remboursement ne peut être demandé qu'au décès dudit survivant.
+3
+
+Art. 24 *
+
+Remboursement
+
+Le remboursement peut être ordonné par la commune, respectivement
+par le canton, jusqu'à concurrence du montant de l'aide avancée, si aucun
+accord n’a été trouvé.
+1
+
+La prétention de la commune à un remboursement se prescrit 20 ans
+après le versement de la dernière prestation. *
+2
+
+7 Autres mesures de prévoyance
+7.1 Subventions aux institutions sociales spécialisées *
+Art. 24a * Définition
+Peuvent être reconnues comme institutions sociales spécialisées au sens
+de la présente loi:
+1
+
+a)
+
+b)
+c)
+d)
+
+les services chargés d'une mission spécifique dans le domaine de
+l'accompagnement social, de l'éducation, du désendettement ou de la
+prévention de l'exclusion;
+les entreprises sociales engageant des bénéficiaires d'aide sociale;
+les organisations chargées de l'insertion et du suivi de bénéficiaires
+d'aide sociale auprès d'employeurs privés ou publics;
+les institutions chargées de l'hébergement et du soutien de personnes
+en situation de grande précarité.
+
+Art. 25
+
+Conditions d'octroi
+
+Pour obtenir une subvention d'investissement ou d'exploitation, une institution spécialisée publique ou privée doit remplir les conditions suivantes: *
+1
+
+a)
+b)
+c)
+d)
+
+être reconnue d'utilité publique par le Conseil d'Etat;
+être liée à l'Etat par une convention en force;
+ne pas disposer de ressources suffisantes;
+garantir une exploitation rationnelle et économique;
+19
+
+850.1
+e)
+f)
+g)
+
+utiliser la totalité de ses droits aux subventions fédérales;
+percevoir auprès des personnes accueillies ou de leurs représentants
+une contribution adéquate dont le Conseil d'Etat fixe le montant;
+produire les informations statistiques requises par le département.
+
+Art. 26
+1
+
+Reconnaissance d'utilité publique
+
+Pour être reconnue d'utilité publique, une institution spécialisée doit:
+
+a)
+b)
+
+justifier son existence par le but recherché et les besoins cantonaux
+dans son domaine spécifique;
+respecter les exigences du département concernant la répartition
 fonctionnelle et géographique des activités.
-Art. 27 5
+
+Art. 27
 
 Subventions aux investissements
 
+L'Etat alloue des subventions pour l'achat, la construction, l'agrandissement, la rénovation, la transformation et l'équipement des établissements
+reconnus au sens des articles 25 et 26.
 1
 
-L'Etat alloue des subventions pour l'achat, la construction, l'agrandissement,
-la rénovation, la transformation et l'équipement des établissements reconnus
-au sens des articles 25 et 26.
 2
-Abrogé
+
+…*
+
+La loi sur la gestion et le contrôle administratifs et financiers du canton est
+applicable.
 3
-La loi du 24 juin 1980 sur la gestion et le contrôle administratifs et financiers
-du canton est applicable.
+
 Art. 28
+
 Taux
-Le taux de subventionnement varie de 10 à 40 pour cent, selon la capacité
-financière de l'institution et la nature de l'investissement.
+
+Le taux de subventionnement varie de 10 à 40 pour cent, selon la capacité financière de l'institution et la nature de l'investissement.
+1
+
 Art. 29
+
 Remboursement
-L'obtention d'une subvention oblige à assurer durant 30 ans le but recherché.
-Une cessation d'activité ou un changement d'affectation entraînent un
-remboursement pro rata temporis de la subvention. L'obligation de rembourser
-fait l'objet d'une décision du Conseil d'Etat.
+
+L'obtention d'une subvention oblige à assurer durant 30 ans le but recherché. Une cessation d'activité ou un changement d'affectation entraînent un
+remboursement pro rata temporis de la subvention. L'obligation de rembourser fait l'objet d'une décision du Conseil d'Etat.
+1
+
 Art. 30
+
 Etablissements hors canton
-Une subvention ne peut être versée hors canton qu'en échange de droits de
-placement correspondant à des besoins cantonaux permanents.
-Art. 31 5
+
+Une subvention ne peut être versée hors canton qu'en échange de droits
+de placement correspondant à des besoins cantonaux permanents.
+1
+
+20
+
+850.1
+Art. 31
 
 Subventions à l'exploitation
 
+L'Etat participe aux frais d'exploitation des établissements et institutions
+au bénéfice d'une convention en force.
 1
 
-L'Etat participe aux frais d'exploitation des établissements et institutions au
-bénéfice d'une convention en force.
 2
-Abrogé
-Art. 32 5
+
+…*
+
+Art. 32
 
 Taux
 
+La subvention n'excède pas, en principe, 80 pour cent du déficit reconnu.
+Lors du calcul du déficit, il est fait abstraction des recettes propres: revenu
+des biens, produits des collectes et autres apports de même nature.
 1
 
-La subvention n'excède pas, en principe, 80 pour cent du déficit reconnu.
-Lors du calcul du déficit, il est fait abstraction des recettes propres: revenu des
-biens, produits des collectes et autres apports de même nature.
-2
 Ne sont pas admises au subventionnement les charges d'intérêts et
-d'amortissement des immeubles, sauf dispositions contraires fixées par mandat
-de prestations.
+d'amortissement des immeubles, sauf dispositions contraires fixées par
+mandat de prestations. *
+2
+
 3
-La subvention est en principe octroyée par mandat de prestations.
+
+La subvention est en principe octroyée par mandat de prestations. *
+
 Art. 33
+
 Placement hors canton
-Les subventions aux frais d'exploitation d'établissements situés à l'extérieur du
-canton sont accordées, sauf convention particulière passée par le Conseil
-d'Etat, exclusivement pour les personnes dont le placement a été
+
+Les subventions aux frais d'exploitation d'établissements situés à l'extérieur du canton sont accordées, sauf convention particulière passée par le
+Conseil d'Etat, exclusivement pour les personnes dont le placement a été
 préalablement autorisé par le département. Cette subvention peut couvrir la
+totalité du déficit provenant du placement.
+1
 
-850.1
-- 14 totalité du déficit provenant du placement.
-
-B. Aides aux associations et institutions
-Art. 34 5
+7.2 Aides aux associations et institutions
+Art. 34
 
 Aides aux associations et institutions
 
+Le département encourage l'activité des associations et institutions publiques et privées qui visent à promouvoir la prévention, l'entraide, l'intégration sociale et l'autonomie de la personne. Il peut les soutenir financièrement. *
 1
 
-Le département encourage l'activité des associations et institutions publiques
-et privées qui visent à promouvoir la prévention, l'entraide, l'intégration
-sociale et l'autonomie de la personne. Il peut les soutenir financièrement.
-2
 Des aides peuvent également être accordées à des associations et des
-institutions à caractère social, dans la mesure où leurs activités correspondent
-au but fixé par l'article 1 alinéa 4.
-3
-Les conditions et modalités d'octroi de ces aides sont arrêtées par le Conseil
-d'Etat.
-
-C. Répartition des frais
-Art. 35 4,5 Répartition des frais
-La dépense globale des subventions à l’exploitation des institutions sociales
-spécialisées et des aides octroyées aux institutions et associations est répartie
-entre l'Etat et les communes conformément aux dispositions de la loi sur
-l'harmonisation du financement des régimes sociaux et d'insertion
-socioprofessionnelle.
-
-D. Subvention aux centres médicosociaux
-Art. 35bis 4
-Répartition des frais
-La participation du canton aux dépenses d'exploitation du secteur social des
-centres médico-sociaux s'élève à 62,5 pour cent de l'excédent de dépenses
-retenues, le solde étant pris en charge par les communes desservies par le
-centre concerné.
-
-Chapitre 8: Dispositions finales
-Art. 36
-1
-La présente loi abroge la loi du 2 juin 1955 sur l'assistance publique et toutes
-les dispositions légales qui lui sont contraires.
+institutions à caractère social, dans la mesure où leurs activités corres pondent au but fixé par l'article 1 alinéa 4. *
 2
-Le Conseil d'Etat est chargé de l'exécution de la loi et édictera à cet effet les
-dispositions nécessaires; il fixe la date d'entrée en vigueur.
+
+Les conditions et modalités d'octroi de ces aides sont arrêtées par le
+Conseil d'Etat. *
 3
-La présente loi est soumise au référendum facultatif.
-Ainsi adopté en seconds débats en séance du Grand Conseil, à Sion, le 29
-mars 1996.
-Le président du Grand Conseil: Jean-René Fournier
-Les secrétaires: Florian Boisset, Herbert Marty
+
+21
 
 850.1
-- 15 Dispositions transitoires de la modification du 17 mars 2011
-Jusqu'à la modification de la loi sur l'harmonisation du financement des
-régimes sociaux et d'insertion socioprofessionnelle, la participation du canton
-aux dépenses d'exploitation du secteur social des centres médico-sociaux
-s'élève à 62,5 pour cent de l'excédent des dépenses retenues, le solde étant pris
-en charge par les communes desservies par le centre concerné.
-Intitulé et modifications
+7.3 Répartition des frais
+Art. 35 *
+
+Répartition des frais
+
+La dépense globale des subventions à l’exploitation des institutions sociales spécialisées et des aides octroyées aux institutions et associations
+est répartie entre l'Etat et les communes conformément aux dispositions de
+la loi sur l'harmonisation du financement des régimes sociaux et d'insertion
+socioprofessionnelle.
 1
 
-Nouvelle teneur selon la loi sur
-l'harmonisation du financement des régimes
-sociaux et d'insertion socio-professionnelle du
-8.04.2004
+7.4 Subvention aux centres médicosociaux
+Art. 35a * Répartition des frais
+La participation du canton aux dépenses d'exploitation du secteur social
+des centres médico-sociaux s'élève à 62.5 pour cent de l'excédent de dépenses retenues, le solde étant pris en charge par les communes desservies par le centre concerné.
+1
+
+8 Dispositions finales
+Art. 36
+La présente loi abroge la loi sur l'assistance publique du 2 juin 1955 et
+toutes les dispositions légales qui lui sont contraires.
+1
+
+Le Conseil d'Etat est chargé de l'exécution de la loi et édictera à cet effet
+les dispositions nécessaires; il fixe la date d'entrée en vigueur.
 2
-Novelle teneur selon la loi sur le contrôle
-d'habitat du 14.11.2008
+
 3
-Nouvelle teneur selon l'art. 10 ch. 15 de la loi
-d'application du code de procédure civile
-suisse (LACPC) du 11.02.2009
-4
-Nouvelle teneur selon le ch. II/13 de la loi
-concernant la mise en oeuvre de la réforme de
-la péréquation financière et de la répartition de
-tâches entre la Confédération, le canton et les
-communes du 16.06.2010
-5
-Modification du 17.03.2011
 
-Powered by TCPDF (www.tcpdf.org)
+22
 
-Publication
-RO/VS 1996, 164
-RO/VS 2004, 66
+La présente loi est soumise au référendum facultatif.
+
+850.1
+T1 Disposition transitoire de la modification du 17.03.2011 *
+Art. T1-1 *
+Jusqu'à la modification de la loi sur l'harmonisation du financement des
+régimes sociaux et d'insertion socioprofessionnelle, la participation du canton aux dépenses d'exploitation du secteur social des centres médico-sociaux s'élève à 62.5 pour cent de l'excédent des dépenses retenues, le
+solde étant pris en charge par les communes desservies par le centre
+concerné.
+1
+
+T2 Disposition transitoire de la modification du 16.02.2017 *
+Art. T2-1 *
+L'article 24 alinéa 2 dans sa nouvelle teneur s'applique à toutes les
+créances qui ne sont pas prescrites à la date d'entrée en vigueur de la modification. Il y a lieu de tenir compte du temps écoulé pour les prescriptions
+commencées avant la date d'entrée en vigueur de la modification.
+1
+
+Toutes les dispositions contraires de la loi sur l'intégration et l'aide sociale
+sont suspendues.
+2
+
+23
+
+850.1
+
+Tableau des modifications par date de décision
+Décision
+
+Elément
+
+Modification
+
+Source publication
+
+29.03.1996
 
 Entrée en
 vigueur
-1.01.1997
-1.01.2005
+01.01.1997
 
-BO No 49/2009
+Acte législatif
 
-1.03.2009
+08.04.2004
+08.04.2004
+08.04.2004
+08.04.2004
+08.04.2004
+08.04.2004
+08.04.2004
+14.11.2008
+11.02.2009
 
-BO No 26/2010
+01.01.2005
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2005
+01.01.2005
+01.01.2005
+01.03.2009
+01.01.2011
 
-1.01.2011
+Art. 17 al. 2
+Art. 17 al. 3
+Art. 17 al. 4
+Art. 17 al. 5
+Art. 18
+Art. 19 al. 2
+Art. 19 al. 3
+Art. 5
+Art. 24
 
-BO No 28/2010
+RO/AGS 1996 f 164 | d
+169
+BO/Abl. 19/2004
+BO/Abl. 19/2004
+BO/Abl. 19/2004
+BO/Abl. 19/2004
+BO/Abl. 19/2004
+BO/Abl. 19/2004
+BO/Abl. 19/2004
+BO/Abl. 49/2009
+BO/Abl. 26/2010
 
-1.01.2011
+16.06.2010
 
-BO No 15/2011
+01.01.2011
+
+Art. 35
+
+16.06.2010
+17.03.2011
+
+01.01.2011
+01.01.2012
+
+Art. 35a
+Art. 1 al. 1
+
+première
+version
+modifié
+abrogé
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+révisé
+totalement
+révisé
+totalement
+introduit
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 2 al. 1
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 2 al. 2
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 2 al. 3
+
+introduit
+
+17.03.2011
+
+01.01.2012
+
+Art. 2 al. 4
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 3 al. 1
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 3 al. 2
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 3 al. 3
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 3 al. 4
+
+introduit
+
+17.03.2011
+
+01.01.2012
+
+Art. 4 al. 1
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 4 al. 2
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 4 al. 3
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 6 al. 1, c)
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 6 al. 1, f)
+
+introduit
+
+17.03.2011
+
+01.01.2012
+
+Art. 6 al. 1, g)
+
+introduit
+
+17.03.2011
+
+01.01.2012
+
+Art. 6 al. 1, h)
+
+introduit
+
+17.03.2011
+
+01.01.2012
+
+Art. 7 al. 1, d)
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 7 al. 1, e)
+
+modifié
+
+24
+
+BO/Abl. 28/2010
+BO/Abl. 28/2010
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
 50/2011
 
-1.01.2012
+850.1
+Décision
+
+Elément
+
+Modification
+
+Source publication
+
+17.03.2011
+
+Entrée en
+vigueur
+01.01.2012
+
+Art. 7 al. 1, f)
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 7 al. 1, h)
+
+introduit
+
+17.03.2011
+
+01.01.2012
+
+Art. 7 al. 1, i)
+
+introduit
+
+17.03.2011
+
+01.01.2012
+
+Art. 7 al. 1, j)
+
+introduit
+
+17.03.2011
+
+01.01.2012
+
+Art. 7 al. 1, k)
+
+introduit
+
+17.03.2011
+
+01.01.2012
+
+Art. 8 al. 1
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 9 al. 1
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 10 al. 5
+
+introduit
+
+17.03.2011
+
+01.01.2012
+
+Art. 10 al. 6
+
+introduit
+
+17.03.2011
+
+01.01.2012
+
+Art. 11
+
+17.03.2011
+
+01.01.2012
+
+Art. 12 al. 1
+
+révisé
+totalement
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 12 al. 2
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 12 al. 3
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 12 al. 4
+
+abrogé
+
+17.03.2011
+
+01.01.2012
+
+Art. 12a
+
+introduit
+
+17.03.2011
+
+01.01.2012
+
+Art. 12b
+
+introduit
+
+17.03.2011
+
+01.01.2012
+
+Art. 13 al. 1
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 13 al. 2
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 14 al. 1
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 14 al. 2
+
+introduit
+
+17.03.2011
+
+01.01.2012
+
+Art. 14 al. 3
+
+introduit
+
+17.03.2011
+
+01.01.2012
+
+Art. 14 al. 4
+
+introduit
+
+17.03.2011
+
+01.01.2012
+
+Art. 15a
+
+introduit
+
+17.03.2011
+
+01.01.2012
+
+Art. 16 al. 1
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 16 al. 2
+
+introduit
+
+17.03.2011
+
+01.01.2012
+
+Art. 19 al. 1
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Titre 5a
+
+introduit
+
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+
+25
+
+850.1
+Décision
+
+Elément
+
+Modification
+
+Source publication
+
+17.03.2011
+
+Entrée en
+vigueur
+01.01.2012
+
+Art. 19a
+
+introduit
+
+17.03.2011
+
+01.01.2012
+
+Art. 19b
+
+introduit
+
+17.03.2011
+
+01.01.2012
+
+Art. 19c
+
+introduit
+
+17.03.2011
+
+01.01.2012
+
+Art. 19d
+
+introduit
+
+17.03.2011
+
+01.01.2012
+
+Art. 20 al. 1
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 20 al. 2
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 21 al. 1
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 21 al. 2
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 21 al. 3
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 21 al. 4
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 21 al. 5
+
+abrogé
+
+17.03.2011
+
+01.01.2012
+
+Art. 21a
+
+introduit
+
+17.03.2011
+
+01.01.2012
+
+Art. 21b
+
+introduit
+
+17.03.2011
+
+01.01.2012
+
+Art. 22 al. 1
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 22 al. 2
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 22 al. 3
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 22 al. 4
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 22 al. 5
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 22 al. 6
+
+abrogé
+
+17.03.2011
+
+01.01.2012
+
+Art. 23 al. 1
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 24
+
+17.03.2011
+
+01.01.2012
+
+Titre 7.1
+
+révisé
+totalement
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 24a
+
+introduit
+
+17.03.2011
+
+01.01.2012
+
+Art. 25 al. 1
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 27 al. 2
+
+abrogé
+
+17.03.2011
+
+01.01.2012
+
+Art. 31 al. 2
+
+abrogé
+
+17.03.2011
+
+01.01.2012
+
+Art. 32 al. 2
+
+modifié
+
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+
+26
+
+850.1
+Décision
+
+Elément
+
+Modification
+
+Source publication
+
+17.03.2011
+
+Entrée en
+vigueur
+01.01.2012
+
+Art. 32 al. 3
+
+introduit
+
+17.03.2011
+
+01.01.2012
+
+Art. 34 al. 1
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 34 al. 2
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 34 al. 3
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+Art. 35
+
+17.03.2011
+
+01.01.2012
+
+Titre T1
+
+révisé
+totalement
+introduit
+
+17.03.2011
+
+01.01.2012
+
+Art. T1-1
+
+introduit
+
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+
+Art. 12 al. 1
+Art. 12 al. 1bis
+Art. 15a al. 3
+Titre 4a
+Art. 15b
+Art. 15c
+Art. 15d
+Art. 15e
+Art. 15f
+Art. 16 al. 2
+Art. 19a al. 1, c)
+Art. 19a al. 1, d)
+Art. 24 al. 2
+Titre T2
+Art. T2-1
+
+modifié
+introduit
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 10/2017
+BO/Abl. 10/2017
+BO/Abl. 10/2017
+BO/Abl. 10/2017
+BO/Abl. 10/2017
+BO/Abl. 10/2017
+BO/Abl. 10/2017
+BO/Abl. 10/2017
+BO/Abl. 10/2017
+BO/Abl. 10/2017
+BO/Abl. 10/2017
+BO/Abl. 10/2017
+BO/Abl. 10/2017
+BO/Abl. 10/2017
+BO/Abl. 10/2017
+
+27
+
+850.1
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Acte législatif
+
+29.03.1996
+
+Entrée en
+vigueur
+01.01.1997
+
+Modification
+
+Source publication
+
+01.01.2012
+
+première
+version
+modifié
+
+01.01.2012
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 2 al. 3
+
+17.03.2011
+
+01.01.2012
+
+introduit
+
+Art. 2 al. 4
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 3 al. 1
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 3 al. 2
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 3 al. 3
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 3 al. 4
+
+17.03.2011
+
+01.01.2012
+
+introduit
+
+Art. 4 al. 1
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 4 al. 2
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 4 al. 3
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 5
+Art. 6 al. 1, c)
+
+14.11.2008
+17.03.2011
+
+01.03.2009
+01.01.2012
+
+abrogé
+modifié
+
+Art. 6 al. 1, f)
+
+17.03.2011
+
+01.01.2012
+
+introduit
+
+Art. 6 al. 1, g)
+
+17.03.2011
+
+01.01.2012
+
+introduit
+
+Art. 6 al. 1, h)
+
+17.03.2011
+
+01.01.2012
+
+introduit
+
+Art. 7 al. 1, d)
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 7 al. 1, e)
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 7 al. 1, f)
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 7 al. 1, h)
+
+17.03.2011
+
+01.01.2012
+
+introduit
+
+Art. 7 al. 1, i)
+
+17.03.2011
+
+01.01.2012
+
+introduit
+
+Art. 7 al. 1, j)
+
+17.03.2011
+
+01.01.2012
+
+introduit
+
+Art. 7 al. 1, k)
+
+17.03.2011
+
+01.01.2012
+
+introduit
+
+Art. 8 al. 1
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+RO/AGS 1996 f 164 | d
+169
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 49/2009
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+
+Art. 1 al. 1
+
+17.03.2011
+
+Art. 2 al. 1
+
+17.03.2011
+
+Art. 2 al. 2
+
+28
+
+850.1
+Elément
+
+Décision
+
+Modification
+
+Source publication
+
+17.03.2011
+
+Entrée en
+vigueur
+01.01.2012
+
+Art. 9 al. 1
+Art. 10 al. 5
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+introduit
+
+Art. 10 al. 6
+
+17.03.2011
+
+01.01.2012
+
+introduit
+
+Art. 11
+
+17.03.2011
+
+01.01.2012
+
+Art. 12 al. 1
+
+17.03.2011
+
+01.01.2012
+
+révisé
+totalement
+modifié
+
+Art. 12 al. 1
+Art. 12 al. 1bis
+Art. 12 al. 2
+
+16.02.2017
+16.02.2017
+17.03.2011
+
+16.02.2017
+16.02.2017
+01.01.2012
+
+modifié
+introduit
+modifié
+
+Art. 12 al. 3
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 12 al. 4
+
+17.03.2011
+
+01.01.2012
+
+abrogé
+
+Art. 12a
+
+17.03.2011
+
+01.01.2012
+
+introduit
+
+Art. 12b
+
+17.03.2011
+
+01.01.2012
+
+introduit
+
+Art. 13 al. 1
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 13 al. 2
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 14 al. 1
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 14 al. 2
+
+17.03.2011
+
+01.01.2012
+
+introduit
+
+Art. 14 al. 3
+
+17.03.2011
+
+01.01.2012
+
+introduit
+
+Art. 14 al. 4
+
+17.03.2011
+
+01.01.2012
+
+introduit
+
+Art. 15a
+
+17.03.2011
+
+01.01.2012
+
+introduit
+
+Art. 15a al. 3
+Titre 4a
+Art. 15b
+Art. 15c
+Art. 15d
+Art. 15e
+Art. 15f
+Art. 16 al. 1
+
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+17.03.2011
+
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+16.02.2017
+01.01.2012
+
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+
+Art. 16 al. 2
+
+17.03.2011
+
+01.01.2012
+
+introduit
+
+Art. 16 al. 2
+Art. 17 al. 2
+Art. 17 al. 3
+Art. 17 al. 4
+Art. 17 al. 5
+Art. 18
+Art. 19 al. 1
+
+16.02.2017
+08.04.2004
+08.04.2004
+08.04.2004
+08.04.2004
+08.04.2004
+17.03.2011
+
+16.02.2017
+01.01.2005
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2005
+01.01.2012
+
+modifié
+modifié
+abrogé
+abrogé
+modifié
+abrogé
+modifié
+
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 10/2017
+BO/Abl. 10/2017
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 10/2017
+BO/Abl. 10/2017
+BO/Abl. 10/2017
+BO/Abl. 10/2017
+BO/Abl. 10/2017
+BO/Abl. 10/2017
+BO/Abl. 10/2017
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 10/2017
+BO/Abl. 19/2004
+BO/Abl. 19/2004
+BO/Abl. 19/2004
+BO/Abl. 19/2004
+BO/Abl. 19/2004
+BO/Abl. 15/2011,
+50/2011
+
+29
+
+850.1
+Elément
+
+Décision
+
+Modification
+
+Source publication
+
+08.04.2004
+08.04.2004
+17.03.2011
+
+Entrée en
+vigueur
+01.01.2005
+01.01.2005
+01.01.2012
+
+Art. 19 al. 2
+Art. 19 al. 3
+Titre 5a
+
+abrogé
+abrogé
+introduit
+
+Art. 19a
+
+17.03.2011
+
+01.01.2012
+
+introduit
+
+Art. 19a al. 1, c)
+Art. 19a al. 1, d)
+Art. 19b
+
+16.02.2017
+16.02.2017
+17.03.2011
+
+16.02.2017
+16.02.2017
+01.01.2012
+
+modifié
+introduit
+introduit
+
+Art. 19c
+
+17.03.2011
+
+01.01.2012
+
+introduit
+
+Art. 19d
+
+17.03.2011
+
+01.01.2012
+
+introduit
+
+Art. 20 al. 1
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 20 al. 2
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 21 al. 1
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 21 al. 2
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 21 al. 3
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 21 al. 4
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 21 al. 5
+
+17.03.2011
+
+01.01.2012
+
+abrogé
+
+Art. 21a
+
+17.03.2011
+
+01.01.2012
+
+introduit
+
+Art. 21b
+
+17.03.2011
+
+01.01.2012
+
+introduit
+
+Art. 22 al. 1
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 22 al. 2
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 22 al. 3
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 22 al. 4
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 22 al. 5
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 22 al. 6
+
+17.03.2011
+
+01.01.2012
+
+abrogé
+
+Art. 23 al. 1
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 24
+
+11.02.2009
+
+01.01.2011
+
+Art. 24
+
+17.03.2011
+
+01.01.2012
+
+Art. 24 al. 2
+Titre 7.1
+
+16.02.2017
+17.03.2011
+
+16.02.2017
+01.01.2012
+
+révisé
+totalement
+révisé
+totalement
+modifié
+modifié
+
+BO/Abl. 19/2004
+BO/Abl. 19/2004
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 10/2017
+BO/Abl. 10/2017
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 26/2010
+
+Art. 24a
+
+17.03.2011
+
+01.01.2012
+
+introduit
+
+30
+
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 10/2017
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+
+850.1
+Elément
+
+Décision
+
+Modification
+
+Source publication
+
+17.03.2011
+
+Entrée en
+vigueur
+01.01.2012
+
+Art. 25 al. 1
+Art. 27 al. 2
+
+modifié
+
+17.03.2011
+
+01.01.2012
+
+abrogé
+
+Art. 31 al. 2
+
+17.03.2011
+
+01.01.2012
+
+abrogé
+
+Art. 32 al. 2
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 32 al. 3
+
+17.03.2011
+
+01.01.2012
+
+introduit
+
+Art. 34 al. 1
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 34 al. 2
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 34 al. 3
+
+17.03.2011
+
+01.01.2012
+
+modifié
+
+Art. 35
+
+16.06.2010
+
+01.01.2011
+
+Art. 35
+
+17.03.2011
+
+01.01.2012
+
+Art. 35a
+Titre T1
+
+16.06.2010
+17.03.2011
+
+01.01.2011
+01.01.2012
+
+révisé
+totalement
+révisé
+totalement
+introduit
+introduit
+
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 28/2010
+
+Art. T1-1
+
+17.03.2011
+
+01.01.2012
+
+introduit
+
+Titre T2
+Art. T2-1
+
+16.02.2017
+16.02.2017
+
+16.02.2017
+16.02.2017
+
+introduit
+introduit
+
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 28/2010
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 15/2011,
+50/2011
+BO/Abl. 10/2017
+BO/Abl. 10/2017
+
+31
