@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 35"
 title: "Loi générale sur les zones de développement"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/176554/fr"
+version: "2017-02-21"
+source: "https://www.lexfind.ch/tolv/176556/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31521"
 format: "pdf"
 ---
@@ -294,9 +294,9 @@ Décision sur opposition et adoption du plan
 10 Le Conseil d’Etat statue sur les oppositions en principe dans un délai de 60 jours après la fin de la procédure d’opposition, le cas échéant modifie le projet et adopte ensuite le plan
 localisé de quartier. S’il a apporté des modifications à celui-ci, le Conseil d’Etat examine préalablement s’il y a lieu de rouvrir tout ou partie de la procédure prévue au présent article.
 L’alinéa 6 est applicable en cas de modifications essentielles. Le délai prévu par la présente disposition est suspendu dans les cas suivants :
-a) application de l'alinéa 10;
+a) application de l'alinéa 11 (46);
 b) ouverture d’une nouvelle procédure d’opposition, ou
-c) procédure menée simultanément avec celle relative à un projet de modification du régime des zones, dans l’hypothèse visée à l’alinéa 12, dernière phrase.
+c) procédure menée simultanément avec celle relative à un projet de modification du régime des zones, dans l’hypothèse visée à l’alinéa 13 (46), dernière phrase.
 L’adoption du plan fait l’objet d’une publication dans la Feuille d’avis officielle. (45)
 11 Toutefois, dans l’hypothèse où une commune a formé une opposition au projet et que le Conseil d’Etat entend la rejeter, il en saisit préalablement le Grand Conseil qui statue sur
 celle-ci en principe dans un délai de 90 jours à compter de sa réception, sous forme de résolution. Si l’opposition est acceptée, le Conseil d’Etat doit modifier le plan en conséquence. Il
@@ -340,7 +340,7 @@ Le Conseil d’Etat édicte, par voie réglementaire, les dispositions d’exéc
 Art. 11(8) Disposition finale
 1 La zone de développement 3 formant le « périmètre de développement de l’agglomération urbaine genevoise », créée par la loi du 29 juin 1957, demeure inchangée.
 2 Sous réserve des dispositions de la présente loi, les normes de la 3 e zone de construction, au sens de la loi sur les constructions et les installations diverses, du 14 avril 1988, sont
-applicables aux terrains compris dans cette zone, dont les limites sont fixées par le plan ci-annexé, qui est déposé aux Archives d’Etat de Genève(34).(11)
+applicables aux terrains compris dans cette zone, dont les limites sont fixées par le plan ci-annexé, qui est déposé aux Archives d’Etat de Genève(34).
 Art. 12(20) Disposition transitoire (a)
 1 (40)
 2 L’article 3, alinéa 8, de la présente loi est applicable aux plans localisés de quartier adoptés après le 1 er janvier 1980.(40)
@@ -483,6 +483,10 @@ Entrée en vigueur
 19.11.2016
 19.11.2016
 
+21.02.2017
+
+21.02.2017
+
 Modifications et commentaire :
 1. n.t. : 1, 7
 2. n. : 8-10; n.t. : 5
@@ -544,3 +548,4 @@ a. : 3/9, 3/10, 3/11, 3/12, 3/13, 3/14, 4/1a, 4/1c ( d. : 4/1b, 4/1d >> 4/1a-b),
 44. n. : 8A; n.t. : 5/1b, 9
 45. n. : (d. : 6/2-15 >> 6/3-16) 6/2;
 n.t. : 6/4, 6/5, 6/6, 6/11
+46. n.t. : rectification selon 7C/1, B 2 05 (6/10a, 6/10c)
