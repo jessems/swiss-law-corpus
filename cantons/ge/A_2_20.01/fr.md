@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2016-10-12"
-source: "https://www.lexfind.ch/tolv/179777/fr"
+version: "2017-02-21"
+source: "https://www.lexfind.ch/tolv/179778/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -263,7 +263,7 @@ ordinaires, tels qu’un rapport détaillé ou une décision motivée sur un dos
 établi et signé par l’intéressé.
 2 L’indemnité est calculée au tarif fixé à l’article 24.
 3 L’autorité compétente est informée préalablement des tâches extraordinaires à fournir afin d’assurer le respect du cadre budgétaire.
-4 Cas échéant, la demande de paiement est présentée, conformément à l’article 24, alinéa 10 (31).
+4 Cas échéant, la demande de paiement est présentée, conformément à l’article 24, alinéa 11 (40).
 Art. 26 Correction d’examens écrits; examens oraux
 La correction d’examens écrits respectivement la participation comme juré à des examens oraux sont rémunérées au tarif fixé à l’article 24.
 Art. 27 Calcul de la durée
@@ -274,7 +274,7 @@ Art. 28 Remboursement de frais
 1 Le règlement fixant les débours, frais de représentation et de déplacement et autres dépenses en faveur du personnel de l'administration cantonale, du 21 février 2007, s’applique
 par analogie en ce qui concerne le remboursement aux membres de la commission des frais extraordinaires liés à l’exercice de leur fonction.
 2 Les frais envisagés sont soumis à l’autorité compétente avant d’être engagés.
-3 Cas échéant, la demande de remboursement est présentée avec les pièces justificatives, conformément à l’article 24, alinéa 10 (31).
+3 Cas échéant, la demande de remboursement est présentée avec les pièces justificatives, conformément à l’article 24, alinéa 11 (40).
 Art. 29 Membres de la fonction publique
 
 Les dispositions relatives au personnel de l’administration cantonale concernant l’exercice d’une activité accessoire sont applicables.
@@ -409,10 +409,12 @@ Entrée en vigueur
 27.07.2016
 27.07.2016
 05.10.2016
+21.02.2017
 
 03.08.2016
 03.08.2016
 12.10.2016
+21.02.2017
 
 Modifications :
 1. n. : 7/k
@@ -459,3 +461,4 @@ a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
 37. n. : 4/ii, ( d. : 24/10 >> 24/11) 24/10
 38. n.t. : 3/e
 39. n.t. : 3/a
+40. n.t. : rectification selon 7C/1, B 2 05 (25/4, 28/3)
