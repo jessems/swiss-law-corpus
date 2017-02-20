@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 60"
 title: "Loi sur l’application de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre"
 lang: "fr"
-version: "2014-02-15"
-source: "https://www.lexfind.ch/tolv/172340/fr"
+version: "2017-02-21"
+source: "https://www.lexfind.ch/tolv/172341/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31136"
 format: "pdf"
 ---
@@ -73,12 +73,12 @@ procédure prévue à l’article 8.
 
 Section 3 Procédure d’adoption et effets juridiques des plans directeurs
 Art. 8 Plans directeurs des chemins pour piétons
-1 La procédure d’adoption des plans directeurs des chemins pour piétons est régie par l’article 5, alinéas 1 à 3, de la loi sur l’extension des voies de communication et l’aménagement
-des quartiers ou localités, du 9 mars 1929, applicable par analogie.
+1 La procédure d’adoption des plans directeurs des chemins pour piétons est régie par l’article 5, alinéas 1 à 4 (8), de la loi sur l’extension des voies de communication et
+l’aménagement des quartiers ou localités, du 9 mars 1929, applicable par analogie.
 2 Le projet de plan est ensuite soumis à l’approbation du Conseil municipal de la commune intéressée, qui statue sous forme de résolution.
 3 Il est soumis à l’approbation du Conseil d’Etat, qui vérifie notamment la conformité du projet aux exigences légales ainsi qu’au plan directeur cantonal.
 Art. 9 Plan directeur des chemins de randonnée pédestre
-1 La procédure d’adoption du plan directeur des chemins de randonnée pédestre est régie par l’article 5, alinéas 1 à 5, de la loi sur l’extension des voies de communication et
+1 La procédure d’adoption du plan directeur des chemins de randonnée pédestre est régie par l’article 5, alinéas 1 à 6 (8), de la loi sur l’extension des voies de communication et
 l’aménagement des quartiers ou localités, du 9 mars 1929, applicable par analogie. Le préavis des communes est cependant exprimé sous forme de résolution.
 2 Le projet de plan est ensuite soumis à l’approbation du Conseil d’Etat.
 Art. 10 Dispositions communes de procédure
@@ -105,9 +105,9 @@ Art. 13 Elaboration et procédure d’adoption
 1 L’élaboration et la procédure d’adoption des plans localisés de chemin pédestre fixant le tracé d’un chemin pour piétons ou de randonnée pédestre, de même que les voies de
 recours contre ceux-ci sont régies par les articles 1 et 5 de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, applicables
 par analogie.
-2 Les associations au sens des articles 5, alinéa 6, de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et 35, alinéa 3, de
-la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, de même que les organisations spécialisées d’importance nationale au sens de l’article 14, alinéa 1,
-lettre b, de la loi fédérale sur les chemins pour piétons et de randonnée pédestre, du 4 octobre 1985, ou leurs sections cantonales, ont qualité pour former opposition contre ces plans
+2 Les associations au sens des articles 5, alinéa 9 (8), de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et 35, alinéa 3,
+de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, de même que les organisations spécialisées d’importance nationale au sens de l’article 14, alinéa
+1, lettre b, de la loi fédérale sur les chemins pour piétons et de randonnée pédestre, du 4 octobre 1985, ou leurs sections cantonales, ont qualité pour former opposition contre ces plans
 et, le cas échéant, recourir à la chambre administrative de la Cour de justice(4).
 Art. 14 Effets juridiques
 1 Les plans localisés de chemin pédestre, fixant le tracé d’un chemin pour piétons ou de randonnée pédestre, ont force obligatoire pour chacun.
@@ -170,6 +170,7 @@ Entrée en vigueur
 03.09.2012
 04.10.2013
 15.02.2014
+21.02.2017
 
 29.05.2004
 30.05.2006
@@ -178,6 +179,7 @@ Entrée en vigueur
 03.09.2012
 01.01.2014
 15.02.2014
+21.02.2017
 
 Modifications :
 1. n.t. : 14/3
@@ -187,3 +189,4 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (2, 14/2, 14/4)
 6. n.t. : 18
 7. n.t. : rectification selon 7C/1, B 2 05 (2, 14/2, 14/4)
+8. n.t. : rectification selon 7C/1, B 2 05 (8/1, 9/1, 13/2)
