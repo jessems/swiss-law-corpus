@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968"
 title: "Verordnung vom 19. Dezember 1983 über die Verhütung von Unfällen und Berufskrankheiten (Verordnung über die Unfallverhütung, VUV)"
 short: "VUV"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20170101-de-pdf-a.pdf"
+version: "2017-02-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20170221/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20170221-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Berufskrankheiten
 832.30
 
 (Verordnung über die Unfallverhütung, VUV)
-vom 19. Dezember 1983 (Stand am 1. Januar 2017)
+vom 19. Dezember 1983 (Stand am 21. Februar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001 über den
@@ -1283,7 +1283,7 @@ Gerbereien, Lederwaren- und Schuhfabriken;
 
 Druckereien;
 
-10.68 forstwirtschaftliche Betriebe und Betriebe der Baumpflege;
+10.68forstwirtschaftliche Betriebe und Betriebe der Baumpflege;
 
 65
 
@@ -1307,16 +1307,16 @@ Verordnung über die Unfallverhütung
 
 832.30
 
-11.69 Betriebe des Bauhauptgewerbes, des Ausbaus und der Gebäudehülle sowie
+11.69Betriebe des Bauhauptgewerbes, des Ausbaus und der Gebäudehülle sowie
 andere Betriebe, die auf deren Baustellen Arbeiten ausführen;
 12. Betriebe, die Gestein und andere Materialien über oder unter Tag gewinnen,
 be- oder verarbeiten;
 13. Ziegeleien und Betriebe der keramischen Industrie;
 14. Betriebe, die Glas herstellen;
 15. Betriebe, die Gips, Kalk, Kunststein oder Zement herstellen;
-16.70 Betriebe, die Abfälle, Sonderabfälle und Industrieabfälle verwerten, unschädlich machen oder beseitigen;
-17.71 militärische Regiebetriebe;
-18.72 Transportunternehmungen;
+16.70Betriebe, die Abfälle, Sonderabfälle und Industrieabfälle verwerten, unschädlich machen oder beseitigen;
+17.71militärische Regiebetriebe;
+18.72Transportunternehmungen;
 19. Hilfs- und Nebenbetriebe. der Luftfahrtbetriebe (Art. 2 Abs. 3 Bst. c);
 20. Betriebe, die asbesthaltige Produkte herstellen;
 21. Kernanlagen und andere Betriebe, in denen radioaktive Stoffe gehandhabt
@@ -1324,8 +1324,8 @@ oder ionisierende Strahlen erzeugt werden; vorbehalten bleibt Artikel 2 Absatz 2
 22. Betriebe der Textilindustrie;
 23. Betriebe, die Elektrizität oder Gas erzeugen oder verteilen;
 24. Betriebe, die Wasser aufbereiten oder verteilen;
-25.73 Betriebe der Holzindustrie und des holzverarbeitenden Gewerbes;
-26.74 Betriebe, die nach dem Arbeitsvermittlungsgesetz vom 6. Oktober 198975
+25.73Betriebe der Holzindustrie und des holzverarbeitenden Gewerbes;
+26.74Betriebe, die nach dem Arbeitsvermittlungsgesetz vom 6. Oktober 198975
 bewilligungspflichtig Personal verleihen.
 2 Die Suva beaufsichtigt ferner die Anwendung der Vorschriften über die Verhütung
 
@@ -1402,7 +1402,7 @@ technische Anlagen der Armee, die in Friedenszeiten von Arbeitnehmern der
 Regiebetriebe instandgehalten oder betrieben werden;
 
 10. Flugsicherungsanlagen (Art. 2 Abs. 3 Bst. d);
-11.77 Druckgeräte.
+11.77Druckgeräte.
 3 Die Suva beaufsichtigt in allen Betrieben die Anwendung der Vorschriften über die
 
 Verhütung von besonderen in der Person des Arbeitnehmers liegenden Berufsunfallgefahren.
@@ -1626,7 +1626,8 @@ zung zusammen und koordiniert gleichartige Bestrebungen.
 83
 
 Fassung gemäss Anhang Ziff. 2 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 4393).
+(AS 2016 4393). Die Berichtigung vom 21. Febr. 2017 betrifft nur den französischen Text
+(AS 2017 651).
 
 25
 

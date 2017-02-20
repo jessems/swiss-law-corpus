@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968"
 title: "Ordinanza del 19 dicembre 1983 sulla prevenzione degli infortuni e delle malattie professionali (Ordinanza sulla prevenzione degli infortuni, OPI)"
 short: "OPI"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20170101-it-pdf-a.pdf"
+version: "2017-02-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20170221/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20170221-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e delle malattie professionali
 832.30
 
 (Ordinanza sulla prevenzione degli infortuni, OPI)
-del 19 dicembre 1983 (Stato 1° gennaio 2017)
+del 19 dicembre 1983 (Stato 21 febbraio 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale
@@ -1688,6 +1688,7 @@ Consulenza
 i loro rappresentanti nell’azienda sui loro obblighi e sulle loro possibilità in materia
 di sicurezza sul lavoro.106
 102
+
 103
 104
 105
@@ -1696,7 +1697,8 @@ di sicurezza sul lavoro.106
 26
 
 Nuovo testo giusta il n. 2 dell’all. all’O del 9 nov. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4393).
+(RU 2016 4393). La correzione del 21 feb. 2017 concerne soltanto il testo francese
+(RU 2017 651).
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1393).
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
