@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968"
 title: "Ordonnance du 19 décembre 1983 sur la prévention des accidents et des maladies professionnelles (Ordonnance sur la prévention des accidents, OPA)"
 short: "OPA"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20170101-fr-pdf-a.pdf"
+version: "2017-02-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20170221/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20170221-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des maladies professionnelles
 832.30
 
 (Ordonnance sur la prévention des accidents, OPA)
-du 19 décembre 1983 (Etat le 1er janvier 2017)
+du 19 décembre 1983 (Etat le 21 février 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des
@@ -1670,7 +1670,7 @@ Rapports d’activité
 1 Les organes d’exécution présentent chaque année à la commission de coordination
 
 un rapport sur leur activité en matière de sécurité au travail.
-2 Chaque année, jusqu’à la fin juillet au plus tard, la commission de coordination
+2 Chaque année, jusqu’à la fin juin au plus tard, la commission de coordination
 
 soumet à l’approbation du Conseil fédéral un rapport sur son activité de l’année
 précédente. Une fois approuvé, ce rapport est rendu public.96
@@ -1711,7 +1711,7 @@ un rapport sur l’activité qu’il a déployée durant l’année précédente
 26
 
 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 9 nov. 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4393).
+1er janv. 2017 (RO 2016 4393). Erratum du 21 fév. 2017 (RO 2017 651).
 Nouvelle teneur selon le ch. I de l’O du 25 avr. 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
 Nouvelle teneur selon le ch. I de l’O du 25 avr. 2001, en vigueur depuis le 1er juin 2001
