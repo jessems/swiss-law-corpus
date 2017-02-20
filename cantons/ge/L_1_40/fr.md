@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 40"
 title: "Loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 lang: "fr"
-version: "2016-11-19"
-source: "https://www.lexfind.ch/tolv/173523/fr"
+version: "2017-02-21"
+source: "https://www.lexfind.ch/tolv/173526/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31245"
 format: "pdf"
 ---
@@ -168,21 +168,17 @@ Décision sur opposition et adoption du plan
 
 10 Le Conseil d’Etat statue sur les oppositions en principe dans un délai de 60 jours après la fin de la procédure d’opposition, le cas échéant modifie le projet et adopte ensuite le plan
 localisé de quartier. S’il a apporté des modifications à celui-ci, le Conseil d’Etat examine préalablement s’il y a lieu de rouvrir tout ou partie de la procédure prévue au présent article.
-L’alinéa 6 est applicable en cas de modifications essentielles. Le délai prévu par la présente disposition est suspendu en cas d'application de l'alinéa 10, d’ouverture d’une nouvelle
-procédure d’opposition ou de procédure menée simultanément avec celle relative à un projet de modification du régime des zones, dans l’hypothèse visée à l’alinéa 12, dernière phrase.
-L’adoption du plan fait l’objet d’une publication dans la Feuille d’avis officielle.(48)
+L’alinéa 7 (49) est applicable en cas de modifications essentielles. Le délai prévu par la présente disposition est suspendu en cas d'application de l'alinéa 11 (49), d’ouverture d’une
+nouvelle procédure d’opposition ou de procédure menée simultanément avec celle relative à un projet de modification du régime des zones, dans l’hypothèse visée à l’alinéa 13(49),
+dernière phrase. L’adoption du plan fait l’objet d’une publication dans la Feuille d’avis officielle.(48)
 11 Toutefois, dans l’hypothèse où une commune a formé une opposition au projet et que le Conseil d’Etat entend la rejeter, il en saisit préalablement le Grand Conseil qui statue sur
 celle-ci en principe dans un délai de 4 mois à compter de sa réception, sous forme de résolution. Si l’opposition est acceptée, le Conseil d’Etat doit modifier le plan en conséquence. Il
 est ensuite procédé conformément à l’alinéa 10.(48)
-Recours
-
-12 Le recours contre l’adoption du plan est régi par l’article 35 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. (48)
-Concours avec une modification du régime des zones
-
-13 Lorsqu’une modification des limites de zones est mise à l’enquête publique en vertu de l’article 16 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin
-1987, le département peut mettre simultanément, ou sitôt après, à l’enquête publique un projet de plan localisé de quartier portant sur un périmètre situé à l’intérieur de la nouvelle zone
-à créer; il peut procéder de même pour solliciter le préavis de la commune et ouvrir la procédure d’opposition. Dans cette hypothèse, le Conseil d’Etat ne peut toutefois pas approuver
-le plan localisé de quartier tant que la modification des limites des zones n’a pas été adoptée par le Grand Conseil.(48)
+Recours12 Le recours contre l’adoption du plan est régi par l’article 35 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. (48)
+Concours avec une modification du régime des zones 13 Lorsqu’une modification des limites de zones est mise à l’enquête publique en vertu de l’article 16 de la loi d’application de la
+loi fédérale sur l’aménagement du territoire, du 4 juin 1987, le département peut mettre simultanément, ou sitôt après, à l’enquête publique un projet de plan localisé de quartier portant
+sur un périmètre situé à l’intérieur de la nouvelle zone à créer; il peut procéder de même pour solliciter le préavis de la commune et ouvrir la procédure d’opposition. Dans cette
+hypothèse, le Conseil d’Etat ne peut toutefois pas approuver le plan localisé de quartier tant que la modification des limites des zones n’a pas été adoptée par le Grand Conseil.(48)
 Modification
 
 14 Le plan fait l’objet d’un réexamen périodique. Sa modification ou son abrogation est soumise à la même procédure. (48)
@@ -204,10 +200,10 @@ Art. 10(23)
 1 Le plan localisé de quartier, en vertu duquel la réalisation des voies de communication et des équipements publics est déclarée d’utilité publique conformément à l’article 9, est
 annexé à la loi de déclaration d’utilité publique; ce plan est qualifié de plan d’extension.
 2 Lorsqu’un plan localisé de quartier qui a qualité de plan d’extension est modifié, le Conseil d’Etat adopte le nouveau plan selon la procédure prévue à l’article 5.
-
 3 Toutefois lorsque le plan comporte la création ou la suppression de voies de communication ou d’équipements publics, le Conseil d’Etat subordonne son entrée en vigueur à
+
 l’adoption, par le Grand Conseil, des modifications dudit plan d’extension. A cet effet il propose au Grand Conseil, dans un délai de 6 mois, d’abroger tout ou partie, ou d’adopter le plan
-d’extension en suivant la procédure prévue à l’article 16, alinéas 4 in fine, 5 et 6, de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987.
+d’extension en suivant la procédure prévue à l’article 16, alinéas 5 (49)in fine, 6 (49) et 7 (49), de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987.
 Art. 11
 En cas d’expropriation, il ne peut être opposé à l’Etat aucun bail de plus de 5 ans portant sur tout ou partie d’immeuble grevé de l’interdiction de bâtir et postérieur à l’adoption par le
 Grand Conseil d’un plan d’extension.
@@ -257,7 +253,7 @@ Les règlements d’application définissent les taux de répartition dans les d
 l’administration, tant publique que privée, et les secteurs de détente.
 Art. 15D(20)
 Tout projet de plan d’utilisation du sol et son règlement d’application doivent obligatoirement être soumis :
-a) à une enquête publique aussi large que possible menée conformément à l’article 5, alinéas 1 et 2; (29)
+a) à une enquête publique aussi large que possible menée conformément à l’article 5, alinéas 1 à 3 (49);
 b) à l’approbation du conseil municipal de la commune intéressée;
 c) à l’approbation du Conseil d’Etat, qui vérifie notamment leur conformité aux plans de zones ainsi qu’au plan directeur cantonal et aux plans directeurs localisés. (29)
 Art. 15E (14)
@@ -265,7 +261,7 @@ Art. 15E (14)
 2 Toute modification proposée par la commune ou le Conseil d’Etat est soumise à la même procédure que celle prévue à l’article 15D.
 Art. 15F(15)
 1 Les plans d’utilisation du sol et leurs règlements d’application sont susceptibles d’un recours dans les 30 jours, dès la publication de l’arrêté d’approbation du Conseil d’Etat dans la
-Feuille d’avis officielle, auprès de la chambre administrative de la Cour de justice (37).(19)
+Feuille d’avis officielle, auprès de la chambre administrative de la Cour de justice (37).
 2 A qualité pour recourir quiconque est atteint par le plan ou le règlement d’application et a un intérêt digne de protection à ce qu’il soit annulé ou modifié. Les communes et les
 associations d’importance cantonale qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives à l’aménagement du territoire, à la protection de
 l’environnement, des monuments, de la nature et des sites ont qualité pour recourir. Ont également qualité pour recourir les associations qui, aux termes de leurs statuts, se vouent par
@@ -285,8 +281,8 @@ Art. 19
 1 Lorsque l’Etat ou les communes décident l’exécution de partie des travaux prévus par les plans localisés de quartier ou d’extension, les propriétaires qui bénéficient de ces travaux
 sont appelés à contribuer à leur exécution.(15)
 2 La contribution du propriétaire de chaque immeuble intéressé est égale à la moitié de la plus-value directe que lui donne l’exécution du travail en prenant comme base la valeur de
-
 l’immeuble à l’époque où cette exécution est entreprise. Elle est fixée, à dire d’expert, dès l’achèvement de la voie ou, si le sectionnement est décidé, de la section de voie exécutée.
+
 3 Si l’ensemble des contributions dépasse le coût total du travail, il est fait une réduction proportionnelle sur chacune d’elles. Le coût du travail comprend les sommes à verser pour
 l’acquisition de gré à gré ou pour l’expropriation des immeubles et toutes les autres dépenses incombant à l’Etat ou aux communes du fait de la création ou de l’élargissement des voies
 projetées.
@@ -310,7 +306,7 @@ conformément aux articles 145, 146 et 149 de la loi sur les constructions et le
 comme en matière d’impôts.
 Art. 24
 1 Elles produisent intérêt à 4% l’an dès l’approbation par l’autorité compétente du compte de construction de la voie exécutée ou, si le sectionnement en a été décidé, de la section de
-voie exécutée. Elle sont exigibles, en capital et intérêts, comme suit :
+voie exécutée. Elles sont exigibles, en capital et intérêts, comme suit :
 a) pour les immeubles bâtis, sitôt après cette approbation de compte;
 b) pour les immeubles non bâtis :
 1° au fur et à mesure et dans la proportion de la revente,
@@ -501,12 +497,16 @@ Entrée en vigueur
 23.12.2015
 19.11.2016
 
+21.02.2017
+
+21.02.2017
+
 Modifications :
 1. n. : 1bis, 4/2 phr. 2; n.t. : chap. V, 33
 2. n.t. : 35-36
 3. n.t. : 35 phr. 2
 4. a. : 37, 40, 42 ( d. : 43 >> 42)
-Création du RSG
+Création du rs/GE
 5. n.t. : 21/2
 6. a. : 35-36
 7. n.t. : 2/2 phr. 2, 20/3, 23 phr. 2
@@ -560,3 +560,4 @@ a. : 35/1
 47. n.t. : rectification selon 7C/1, B 2 05 (3/6)
 48. n. : (d. : 5/2-14 >> 5/3-15) 5/2;
 n.t. : 5/4, 5/5, 5/6, 5/11
+49. n.t. : rectification selon 7C/1, B 2 05 (5/10, 10/3, 15D/a)
