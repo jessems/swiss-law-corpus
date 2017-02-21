@@ -4,8 +4,8 @@ sr: "0.632.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117"
 title: "Accord du 15 avril 1994 instituant l'Organisation mondiale du commerce (avec annexes)"
 lang: "fr"
-version: "2017-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117/20170123/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2117_2117_2117-20170123-fr-pdf-a.pdf"
+version: "2017-02-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117/20170222/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2117_2117_2117-20170222-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 16 décembre 19941
 Instrument de ratification déposé par la Suisse le 1er juin 1995
 Entré en vigueur pour la Suisse le 1er juillet 1995
 
-(Etat le 23 janvier 2017)
+(Etat le 22 février 2017)
 
 Les Parties au présent accord,
 reconnaissant que leurs rapports dans le domaine commercial et économique devraient être orientés vers le relèvement des niveaux de vie, la réalisation du plein
@@ -291,15 +291,12 @@ les trois quartsa des Membres.
 
 RS 0.632.21
 L’organe concerné sera réputé avoir pris une décision par consensus sur une question dont
-il a été saisi si aucun Membre, présent à la réunion au cours de laquelle la décision est
-prise, ne s’oppose formellement à la décision proposée.
+il a été saisi si aucun Membre, présent à la réunion au cours de laquelle la décision est prise, ne s’oppose formellement à la décision proposée.
 6
-Le nombre de voix des Communautés européennes et de leurs Etats membres ne
-dépassera en aucun cas le nombre des Etats membres des Communautés européennes.
+Le nombre de voix des Communautés européennes et de leurs Etats membres ne dépassera en aucun cas le nombre des Etats membres des Communautés européennes.
 7
-Les décisions du Conseil général lorsque celui-ci se réunira en tant qu’Organe de
-règlement des différends ne seront prises que conformément aux dispositions du
-par. 4 de l’art. 2 du Mémorandum d’accord sur le règlement des différends.
+Les décisions du Conseil général lorsque celui-ci se réunira en tant qu’Organe de règlement des différends ne seront prises que conformément aux dispositions du par. 4 de l’art.
+2 du Mémorandum d’accord sur le règlement des différends.
 8 et a Une décision d’accorder une dérogation pour ce qui est de toute obligation soumise à une
 période de transition ou à un délai pour une mise en œuvre échelonnée dont le Membre
 requérant ne se sera pas acquitté à la fin de la période ou du délai en question sera prise
@@ -343,6 +340,10 @@ d’application. S’il y a consensus, la Conférence ministérielle présentera
 ou non aux Membres, pour acceptation, l’amendement proposé. Sous réserve des
 dispositions des par. 2, 5 et 6, les dispositions du par. 3 seront applicables à l’amendement proposé, à moins que la Conférence ministérielle ne décide, à une majorité
 des trois quarts des Membres, que les dispositions du par. 4 seront d’application.
+2. Les amendements aux dispositions du présent article et aux dispositions des
+articles ci-après ne prendront effet que lorsqu’ils auront été acceptés par tous les
+Membres:
+Art. IX du présent accord;
 
 7
 
@@ -350,10 +351,6 @@ des trois quarts des Membres, que les dispositions du par. 4 seront d’applicat
 
 Tarifs douaniers
 
-2. Les amendements aux dispositions du présent article et aux dispositions des
-articles ci-après ne prendront effet que lorsqu’ils auront été acceptés par tous les
-Membres:
-Art. IX du présent accord;
 Art. I et II du GATT de 1994;
 Art. II:1 de l’AGCS;
 Art. 4 de l’Accord sur les ADPIC.
@@ -386,16 +383,15 @@ pourront être adoptés par la Conférence ministérielle sans autre processus d
 7. Tout Membre qui acceptera un amendement au présent accord ou à un Accord
 commercial multilatéral figurant à l’Annexe 1 déposera un instrument d’acceptation
 auprès du Directeur général de l’OMC dans le délai fixé par la Conférence ministérielle pour l’acceptation.
-
-8
+8. Tout Membre de l’OMC pourra prendre l’initiative d’une proposition d’amendement des dispositions des Accords commerciaux multilatéraux figurant aux Annexes 2 et 3 en présentant ladite proposition à la Conférence ministérielle. La décision d’approuver des amendements à l’Accord commercial multilatéral figurant à
+l’Annexe 2 sera prise uniquement par consensus et lesdits amendements prendront
+effet à l’égard de tous les Membres dès qu’ils auront été approuvés par la Confé8
 
 Institution de l’OMC. Ac.
 
 0.632.20
 
-8. Tout Membre de l’OMC pourra prendre l’initiative d’une proposition d’amendement des dispositions des Accords commerciaux multilatéraux figurant aux Annexes 2 et 3 en présentant ladite proposition à la Conférence ministérielle. La décision d’approuver des amendements à l’Accord commercial multilatéral figurant à
-l’Annexe 2 sera prise uniquement par consensus et lesdits amendements prendront
-effet à l’égard de tous les Membres dès qu’ils auront été approuvés par la Conférence ministérielle. Les décisions d’approuver des amendements à l’Accord commercial multilatéral figurant à l’Annexe 3 prendront effet à l’égard de tous les
+rence ministérielle. Les décisions d’approuver des amendements à l’Accord commercial multilatéral figurant à l’Annexe 3 prendront effet à l’égard de tous les
 Membres dès qu’ils auront été approuvés par la Conférence ministérielle.
 9. La Conférence ministérielle, à la demande des Membres parties à un accord
 commercial, pourra décider exclusivement par consensus d’ajouter cet accord à
@@ -432,17 +428,7 @@ multilatéraux qui y sont annexés.
 La Conférence ministérielle approuvera l’accord concernant les modalités d’accession à une majorité des deux tiers des Membres de l’OMC.
 3. L’accession à un Accord commercial plurilatéral sera régie par les dispositions
 dudit accord.
-
-9
-
-RS 0.632.21
-
-9
-
-0.632.20
 Art. XIII
-
-Tarifs douaniers
 
 Non-application des Accords commerciaux multilatéraux entre
 des Membres
@@ -450,6 +436,16 @@ des Membres
 1. Le présent accord et les Accords commerciaux multilatéraux figurant aux
 Annexes 1 et 2 ne s’appliqueront pas entre un Membre et tout autre Membre si l’un
 des deux, au moment où il devient Membre, ne consent pas à cette application.
+9
+
+RS 0.632.21
+
+9
+
+0.632.20
+
+Tarifs douaniers
+
 2. Le par. 1 ne pourra être invoqué entre des Membres originels de l’OMC qui
 étaient parties contractantes au GATT de 194710 que dans les cas où l’art. XXXV
 dudit accord avait été invoqué précédemment et était en vigueur entre ces parties
@@ -486,6 +482,11 @@ entrée en vigueur.
 Accords commerciaux multilatéraux sera déposé auprès du Directeur général des
 Parties contractantes du GATT de 1947. Le Directeur général remettra dans les
 moindres délais une copie certifiée conforme du présent accord et des Accords
+commerciaux multilatéraux et une notification de chaque acceptation à chaque
+gouvernement et aux Communautés européennes ayant accepté le présent accord. Le
+présent accord et les Accords commerciaux multilatéraux, ainsi que tous amendements qui y auront été apportés, seront, à l’entrée en vigueur du présent accord,
+déposés auprès du Directeur général de l’OMC.
+
 10
 11
 
@@ -498,10 +499,6 @@ Institution de l’OMC. Ac.
 
 0.632.20
 
-commerciaux multilatéraux et une notification de chaque acceptation à chaque
-gouvernement et aux Communautés européennes ayant accepté le présent accord. Le
-présent accord et les Accords commerciaux multilatéraux, ainsi que tous amendements qui y auront été apportés, seront, à l’entrée en vigueur du présent accord,
-déposés auprès du Directeur général de l’OMC.
 4. L’acceptation et l’entrée en vigueur d’un Accord commercial plurilatéral seront
 régies par les dispositions dudit accord. Les Accords de ce type seront déposés
 auprès du Directeur général des Parties contractantes du GATT de 1947. A l’entrée
@@ -534,7 +531,10 @@ figurant en annexe.
 présent accord. Il ne pourra être formulé de réserves en ce qui concerne des dispositions des Accords commerciaux multilatéraux que dans la mesure prévue dans
 lesdits accords. Les réserves concernant une disposition d’un Accord commercial
 plurilatéral seront régies par les dispositions dudit accord.
-
+6. Le présent accord sera enregistré conformément aux dispositions de l’art. 102 de
+la Charte des Nations Unies.
+Fait à Marrakech le quinze avril mil neuf cent quatre-vingt-quatorze, en un seul
+exemplaire, en langues française, anglaise et espagnole, les trois textes faisant foi.
 12
 
 RS 0.632.21
@@ -545,10 +545,6 @@ RS 0.632.21
 
 Tarifs douaniers
 
-6. Le présent accord sera enregistré conformément aux dispositions de l’art. 102 de
-la Charte des Nations Unies.
-Fait à Marrakech le quinze avril mil neuf cent quatre-vingt-quatorze, en un seul
-exemplaire, en langues française, anglaise et espagnole, les trois textes faisant foi.
 Notes explicatives:
 Le terme «pays» tel qu’il est utilisé dans le présent accord et dans les Accords commerciaux
 multilatéraux doit être interprété comme incluant tout territoire douanier distinct Membre de
@@ -583,6 +579,7 @@ Accord sur les règles d’origine
 Accord sur les procédures de licences d’importation
 Accord sur les subventions et les mesures compensatoires
 Accord sur les sauvegardes
+Accord sur la facilitation des échanges
 Annexe 1B:
 Accord général sur le commerce des services et Annexes
 Annexe 1C:
@@ -785,9 +782,9 @@ Tarifs douaniers
 
 Annexe 1A.1.a
 
-Mémorandum d’accord sur l’interprétation
-de l’art. II:1 b) de l’accord général sur les tarifs douaniers
-et le commerce de 1994
+Mémorandum d’accord
+sur l’interprétation de l’art. II:1 b) de l’accord général sur les
+tarifs douaniers et le commerce de 1994
 
 Les Membres conviennent de ce qui suit:
 1. Pour assurer la transparence des droits et obligations juridiques découlant du
@@ -965,10 +962,10 @@ sur les prix et le droit consolidé clairement et séparément, conformément au
 22
 
 Aucune disposition du présent mémorandum d’accord ne vise à modifier les droits et
-obligations des Membres découlant des art. XII ou XVIII:B du GATT de 1994. Les dispositions des art. XXII et XXIII du GATT de 1994, telles qu’elles sont précisées et
-mises en application par le Mémorandum d’accord sur le règlement des différends,
-pourront être invoquées pour toutes questions soulevées par l’application de mesures de
-restriction des importations prises à des fins de balance des paiements.
+obligations des Membres découlant des art. XII ou XVIII:B du GATT de 1994. Les dispositions des art. XXII et XXIII du GATT de 1994, telles qu’elles sont précisées et mises
+en application par le Mémorandum d’accord sur le règlement des différends, pourront être
+invoquées pour toutes questions soulevées par l’application de mesures de restriction des
+importations prises à des fins de balance des paiements.
 
 Institution de l’OMC. Ac.
 
@@ -1668,13 +1665,11 @@ l’importation d’un produit agricole, pour lequel des mesures visées au par.
 Ces mesures comprennent les restrictions quantitatives à l’importation, les prélèvements
 variables à l’importation, les prix minimaux à l’importation, les régimes d’importation
 discrétionnaires, les mesures non tarifaires appliquées par l’intermédiaire d’entreprises
-commerciales d’Etat, les autolimitations des exportations, et les mesures à la frontière
-similaires autres que les droits de douane proprement dits, que ces mesures soient ou non
+commerciales d’Etat, les autolimitations des exportations, et les mesures à la frontière similaires autres que les droits de douane proprement dits, que ces mesures soient ou non
 appliquées au titre de dérogations aux dispositions du GATT de 1947 (RS 0.632.21) dont
-bénéficient certains pays, mais non les mesures appliquées au titre de dispositions
-relatives à la balance des paiements ou au titre d’autres dispositions générales ne
-concernant pas spécifiquement l’agriculture du GATT de 1994 ou des autres Accords
-commerciaux multilatéraux figurant à l’Annexe 1A de l’Accord sur l’OMC.
+bénéficient certains pays, mais non les mesures appliquées au titre de dispositions relatives à la balance des paiements ou au titre d’autres dispositions générales ne concernant
+pas spécifiquement l’agriculture du GATT de 1994 ou des autres Accords commerciaux
+multilatéraux figurant à l’Annexe 1A de l’Accord sur l’OMC.
 
 39
 
@@ -1730,8 +1725,7 @@ inférieures ou égales à 10 %, le niveau de déclenchement de base sera égal 
 125 %;
 
 Le prix de référence utilisé pour invoquer les dispositions de cet alinéa sera, en règle
-générale, la valeur unitaire c.a.f. moyenne du produit considéré, ou sera sinon un prix
-approprié eu égard à la qualité du produit et à son stade de transformation. Après avoir été
+générale, la valeur unitaire c.a.f. moyenne du produit considéré, ou sera sinon un prix approprié eu égard à la qualité du produit et à son stade de transformation. Après avoir été
 utilisé pour la première fois, il sera publié et mis à la disposition du public dans la mesure
 nécessaire pour permettre aux autres Membres d’évaluer le droit additionnel qui peut être
 perçu.
@@ -2414,8 +2408,7 @@ Institution de l’OMC. Ac.
 0.632.20
 
 Annexe 2
-Soutien interne:
-Base de l’exemption des engagements de réduction
+Soutien interne: Base de l’exemption des engagements de réduction
 
 1. Les mesures de soutien interne qu’il est demandé d’exempter des engagements de
 réduction répondront à une prescription fondamentale, à savoir que leurs effets de
@@ -2466,6 +2459,7 @@ e)
 services d’inspection, y compris les services de caractère général et
 l’inspection de produits particuliers, pour des raisons de santé, de sécurité,
 de contrôle de la qualité ou de normalisation;
+
 53
 
 0.632.20
@@ -2512,18 +2506,14 @@ clairement définis liés à des objectifs en matière de nutrition. Une telle a
 54
 
 Aux fins du par. 3 de la présente annexe, les programmes gouvernementaux de détention
-de stocks à des fins de sécurité alimentaire dans les pays en développement dont le
-fonctionnement est transparent et assuré conformément àdes critères ou directives
-objectifs publiés officiellement seront considérés comme étant conformes aux dispositions
-du présent paragraphe, y compris les programmes en vertu desquels des stocks de produits
-alimentaires à des fins de sécurité alimentaire sont acquis et débloqués à des prix
-administrés, à condition que la différence entre le prix d’acquisition et le prix de référence
+de stocks à des fins de sécurité alimentaire dans les pays en développement dont le fonctionnement est transparent et assuré conformément àdes critères ou directives objectifs
+publiés officiellement seront considérés comme étant conformes aux dispositions du
+présent paragraphe, y compris les programmes en vertu desquels des stocks de produits
+alimentaires à des fins de sécurité alimentaire sont acquis et débloqués à des prix administrés, à condition que la différence entre le prix d’acquisition et le prix de référence
 extérieur soit prise en compte dans la MGS.
 Aux fins des par. 3 et 4 de la présente annexe, la fourniture de produits alimentaires à des
-prix subventionnés ayant pour objectif de répondre aux besoins alimentaires des
-populations pauvres urbaines et rurales des pays en développement sur une base régulière
-à des prix raisonnables sera considérée comme étant conforme aux dispositions de ce
-paragraphe.
+prix subventionnés ayant pour objectif de répondre aux besoins alimentaires des populations pauvres urbaines et rurales des pays en développement sur une base régulière à des
+prix raisonnables sera considérée comme étant conforme aux dispositions de ce paragraphe.
 
 Institution de l’OMC. Ac.
 
@@ -2783,8 +2773,7 @@ Institution de l’OMC. Ac.
 0.632.20
 
 Annexe 3
-Soutien interne:
-Calcul de la mesure globale du soutien
+Soutien interne: Calcul de la mesure globale du soutien
 
 1. Sous réserve des dispositions de l’art. 6, une mesure globale du soutien (MGS)
 sera calculée individuellement pour chaque produit agricole initial qui bénéficie d’un
@@ -2817,15 +2806,14 @@ compte des différences de qualité.
 10. Versements directs non exemptés: les versements directs non exemptés qui
 dépendent d’un écart des prix seront calculés soit d’après l’écart entre le prix de
 référence fixe et le prix administré appliqué multiplié par la quantité produite pouvant bénéficier du prix administré, soit d’après les dépenses budgétaires.
-
+11. Le prix de référence fixe sera établi sur la base des années 1986 à 1988 et sera
+généralement le prix réel utilisé pour déterminer les taux de versement.
 59
 
 0.632.20
 
 Tarifs douaniers
 
-11. Le prix de référence fixe sera établi sur la base des années 1986 à 1988 et sera
-généralement le prix réel utilisé pour déterminer les taux de versement.
 12. Les versements directs non exemptés qui sont fondés sur des facteurs autres que
 le prix seront calculés d’après les dépenses budgétaires.
 13. Autres mesures non exemptées, y compris les subventions aux intrants et autres
@@ -2843,8 +2831,7 @@ Institution de l’OMC. Ac.
 0.632.20
 
 Annexe 4
-Soutien interne:
-Calcul de la mesure équivalente du soutien
+Soutien interne: Calcul de la mesure équivalente du soutien
 
 1. Sous réserve des dispositions de l’art. 6, des mesures équivalentes du soutien
 seront calculées pour ce qui est de tous les produits agricoles initiaux dans les cas où
@@ -3082,8 +3069,8 @@ Adoptée le 7 décembre 2013
 Entrée en vigueur pour la Suisse le 7 décembre 2013
 
 La Conférence ministérielle,
-eu égard au par. 1 de l’art. IX de l’Accord de Marrakech instituant
-l’Organisation mondiale du commerce,
+eu égard au par. 1 de l’art. IX de l’Accord de Marrakech instituant l’Organisation
+mondiale du commerce,
 décide ce qui suit:
 Sans préjudice de la conclusion globale des négociations du Cycle de Doha sur la
 base de l’engagement unique et de la poursuite du processus de réforme prévue à
@@ -3328,8 +3315,8 @@ Adoptée le 7 décembre 2013
 Entrée en vigueur pour la Suisse le 7 décembre 2013
 
 La Conférence ministérielle,
-eu égard au par. 1 de l’art. IX de l’Accord de Marrakech instituant
-l’Organisation mondiale du commerce,
+eu égard au par. 1 de l’art. IX de l’Accord de Marrakech instituant l’Organisation
+mondiale du commerce,
 décide ce qui suit:
 1. Les Membres conviennent de mettre en place un mécanisme provisoire tel que
 défini ci-après et de négocier un accord pour une solution permanente42 concernant
@@ -3664,9 +3651,7 @@ mesures sanitaires ou phytosanitaires spécifiées.
 
 Aux fins du par. 3 de l’art. 3, il y a une justification scientifique si, sur la base d’un
 examen et d’une évaluation des renseignements scientifiques disponibles conformément
-aux dispositions pertinentes du présent accord, un Membre détermine que les normes,
-directives ou recommandations internationales pertinentes ne sont pas suffisantes pour
-obtenir le niveau de protection sanitaire ou phytosanitaire qu’il juge approprié.
+aux dispositions pertinentes du présent accord, un Membre détermine que les normes, directives ou recommandations internationales pertinentes ne sont pas suffisantes pour obtenir le niveau de protection sanitaire ou phytosanitaire qu’il juge approprié.
 
 81
 
@@ -3755,9 +3740,8 @@ les écosystèmes, la surveillance épidémiologique et l’efficacité des cont
 
 Aux fins du par. 6 de l’art. 5, une mesure n’est pas plus restrictive pour le commerce qu’il
 n’est requis à moins qu’il n’existe une autre mesure raisonnablement applicable compte
-tenu de la faisabilité technique et économique qui permette d’obtenir le niveau de
-protection sanitaire ou phytosanitaire approprié et soit sensiblement moins restrictive pour
-le commerce.
+tenu de la faisabilité technique et économique qui permette d’obtenir le niveau de protection sanitaire ou phytosanitaire approprié et soit sensiblement moins restrictive pour le
+commerce.
 
 83
 
@@ -4151,8 +4135,7 @@ fournir, sur demande, le texte de la réglementation aux autres Membres;
 
 Lorsqu’il est question de «ressortissants» dans le présent accord, ce terme sera réputé
 couvrir, pour ce qui est d’un territoire douanier distinct Membre de l’OMC, les personnes,
-physiques ou morales, qui sont domiciliées ou ont un établissement industriel ou
-commercial réel et effectif sur ce territoire douanier.
+physiques ou morales, qui sont domiciliées ou ont un établissement industriel ou commercial réel et effectif sur ce territoire douanier.
 
 91
 
@@ -4251,8 +4234,8 @@ g)
 que les critères employés pour le choix de l’emplacement des installations
 utilisées pour les procédures et le prélèvement des échantillons soient les
 
-Les procédures de contrôle, d’inspection et d’homologation comprennent, entre autres,
-les procédures d’échantillonnage, d’essai et de certification.
+Les procédures de contrôle, d’inspection et d’homologation comprennent, entre autres, les
+procédures d’échantillonnage, d’essai et de certification.
 
 93
 
@@ -4380,8 +4363,8 @@ qu’elle vise des produits ou des Membres, ne sera introduite, sauf en applicat
 96
 
 RS 0.632.21
-L’année d’application de l’accord s’entend d’une période de 12 mois commençant
-à compter de la date d’entrée en vigueur de l’Accord sur l’OMC et des intervalles de
+L’année d’application de l’accord s’entend d’une période de 12 mois commençant à
+compter de la date d’entrée en vigueur de l’Accord sur l’OMC et des intervalles de
 12 mois ultérieurs.
 
 Institution de l’OMC. Ac.
@@ -4767,12 +4750,10 @@ provenance d’autres sources, de la part de marché, ainsi que des prix à l’
 104
 
 Une union douanière pourra appliquer une mesure de sauvegarde en tant qu’entité ou pour
-le compte d’un Etat membre. Lorsqu’une union douanière appliquera une mesure de
-sauvegarde en tant qu’entité, toutes les prescriptions pour la détermination de l’existence
+le compte d’un Etat membre. Lorsqu’une union douanière appliquera une mesure de sauvegarde en tant qu’entité, toutes les prescriptions pour la détermination de l’existence
 d’un préjudice grave ou d’une menace réelle de préjudice grave au titre du présent accord
 seront fondées sur les conditions existant dans l’ensemble de l’union douanière.
-Lorsqu’une mesure de sauvegarde sera appliquée pour le compte d’un Etat membre,
-toutes les prescriptions pour la détermination de l’existence d’un préjudice grave ou d’une
+Lorsqu’une mesure de sauvegarde sera appliquée pour le compte d’un Etat membre, toutes les prescriptions pour la détermination de l’existence d’un préjudice grave ou d’une
 menace réelle de préjudice grave seront fondées sur les conditions existant dans cet Etat et
 la mesure sera limitée à cet Etat.
 L’accroissement imminent sera mesurable et il ne sera pas conclu à sa matérialité sur la
@@ -8289,9 +8270,9 @@ autre Membre.
 64
 
 Dans le présent accord, le terme «ressortissants» sera réputé couvrir, pour ce qui est d’un
-territoire douanier distinct Membre de l’OMC, les personnes, physiques ou morales,
-qui sont domiciliées ou ont un établissement industriel ou commercial réel et effectif sur
-ce territoire douanier.
+territoire douanier distinct Membre de l’OMC, les personnes, physiques ou morales, qui
+sont domiciliées ou ont un établissement industriel ou commercial réel et effectif sur ce
+territoire douanier.
 
 155
 
@@ -9052,8 +9033,8 @@ dans le pays d’origine majoré d’un montant raisonnable pour les frais d’a
 69
 
 Le terme «ouverte» tel qu’il est utilisé dans le présent accord se réfère à l’action de
-procédure par laquelle un Membre ouvre formellement une enquête conformément
-à l’art. 5.
+procédure par laquelle un Membre ouvre formellement une enquête conformément à
+l’art. 5.
 Les ventes du produit similaire destiné à la consommation sur le marché intérieur du pays
 exportateur seront normalement considérées comme une quantité suffisante pour la détermination de la valeur normale si elles constituent 5 % ou plus des ventes du produit
 considéré au Membre importateur, étant entendu qu’une proportion plus faible devrait être
@@ -9107,14 +9088,12 @@ d’opérations commerciales normales, du produit similaire par l’exportateur 
 
 Dans le présent accord, le terme «autorités» s’entend d’autorités d’un niveau supérieur
 approprié.
-Cette longue période devrait normalement être d’un an, mais ne sera en aucun cas
-inférieure à six mois.
-Les ventes à des prix inférieurs aux coûts unitaires sont effectuées en quantités
-substantielles lorsque les autorités établissent que le prix de vente moyen pondéré des
-transactions prises en considération pour la détermination de la valeur normale est
-inférieur aux coûts unitaires moyens pondérés ou que le volume des ventes à des prix
-inférieurs aux coûts unitaires ne représente pas moins de 20 % du volume vendu dans les
-transactions prises en considération pour la détermination de la valeur normale.
+Cette longue période devrait normalement être d’un an, mais ne sera en aucun cas inférieure à six mois.
+Les ventes à des prix inférieurs aux coûts unitaires sont effectuées en quantités substantielles lorsque les autorités établissent que le prix de vente moyen pondéré des transactions
+prises en considération pour la détermination de la valeur normale est inférieur aux coûts
+unitaires moyens pondérés ou que le volume des ventes à des prix inférieurs aux coûts
+unitaires ne représente pas moins de 20 % du volume vendu dans les transactions prises
+en considération pour la détermination de la valeur normale.
 L’ajustement effectué pour les opérations de démarrage tiendra compte des frais à la fin
 de la période de démarrage ou, si cette période est plus longue que la période couverte par
 l’enquête, des frais les plus récents que les autorités peuvent raisonnablement prendre en
@@ -9163,8 +9142,7 @@ charge de la preuve qu’elles imposeront à ces parties ne sera pas déraisonna
 74
 
 Il est entendu que certains de ces facteurs peuvent chevaucher, et les autorités feront en
-sorte de ne pas répéter des ajustements qui auront déjà été opérés au titre de cette
-disposition.
+sorte de ne pas répéter des ajustements qui auront déjà été opérés au titre de cette disposition.
 
 175
 
@@ -9208,9 +9186,8 @@ soit pas semblable à tous égards, présente des caractéristiques ressemblant 
 
 176
 
-Normalement, la date de la vente devrait être la date du contrat, de la commande,
-de la confirmation de la commande ou de la facture, selon le document qui établit les
-conditions matérielles de la vente.
+Normalement, la date de la vente devrait être la date du contrat, de la commande, de la
+confirmation de la commande ou de la facture, selon le document qui établit les conditions matérielles de la vente.
 
 Institution de l’OMC. Ac.
 
@@ -9260,8 +9237,7 @@ de jugement déterminante.
 Pour les besoins du présent accord, le terme «dommage» s’entendra, sauf indication
 contraire, d’un dommage important causé à une branche de production nationale, d’une
 menace de dommage important pour une branche de production nationale ou d’un retard
-important dans la création d’une branche de production nationale; il sera interprété
-conformément aux dispositions de cet article.
+important dans la création d’une branche de production nationale; il sera interprété conformément aux dispositions de cet article.
 
 177
 
@@ -9515,10 +9491,10 @@ les besoins de l’enquête en question.
 
 182
 
-En règle générale, le délai imparti aux exportateurs courra à compter de la date de
-réception du questionnaire qui, à cette fin, sera réputé avoir été reçu au bout d’une
-semaine à compter de la date à laquelle il aura été envoyé à l’intéressé ou transmis au représentant diplomatique approprié du Membre exportateur ou, dans le cas d’un territoire
-douanier distinct Membre de l’OMC, à un représentant officiel du territoire exportateur.
+En règle générale, le délai imparti aux exportateurs courra à compter de la date de réception du questionnaire qui, à cette fin, sera réputé avoir été reçu au bout d’une semaine à
+compter de la date à laquelle il aura été envoyé à l’intéressé ou transmis au représentant
+diplomatique approprié du Membre exportateur ou, dans le cas d’un territoire douanier
+distinct Membre de l’OMC, à un représentant officiel du territoire exportateur.
 
 Institution de l’OMC. Ac.
 
@@ -9709,8 +9685,7 @@ de prix soient moindres que la marge de dumping si de telles augmentations suffi
 186
 
 Le terme «pourra» ne sera pas interprété comme autorisant simultanément la poursuite de
-la procédure et la mise en œuvre d’engagements en matière de prix, si ce n’est
-conformément au par. 4.
+la procédure et la mise en œuvre d’engagements en matière de prix, si ce n’est conformément au par. 4.
 
 Institution de l’OMC. Ac.
 
@@ -9944,10 +9919,9 @@ intérêt en la matière, recevront une notification et un avis sera rendu publi
 
 La détermination du montant final des droits antidumping à acquitter, telle qu’elle est
 prévue au par. 3 de l’art. 9, ne constitue pas en soi un réexamen au sens du présent article.
-Lorsque le montant du droit antidumping est fixé sur une base rétrospective,
-si la procédure d’évaluation la plus récente au titre de l’al. 3.1 de l’art. 9 a conduit à la
-conclusion qu’aucun droit ne doit être perçu, cela n’obligera pas en soi les autorités
-à supprimer le droit définitif.
+Lorsque le montant du droit antidumping est fixé sur une base rétrospective, si la procédure d’évaluation la plus récente au titre de l’al. 3.1 de l’art. 9 a conduit à la conclusion
+qu’aucun droit ne doit être perçu, cela n’obligera pas en soi les autorités à supprimer le
+droit définitif.
 
 191
 
@@ -10011,9 +9985,8 @@ v)
 
 les principales raisons qui ont conduit à la détermination.
 
-Dans les cas où les autorités fourniront des renseignements et des explications
-conformément aux dispositions de cet article dans un rapport distinct, elles feront en sorte
-que ce rapport soit facilement accessible au public.
+Dans les cas où les autorités fourniront des renseignements et des explications conformément aux dispositions de cet article dans un rapport distinct, elles feront en sorte que
+ce rapport soit facilement accessible au public.
 
 Institution de l’OMC. Ac.
 
@@ -11367,11 +11340,10 @@ Quantité par vente
 
 Prix unitaire
 
-Nombre
-de vente
+Nombre de vente
 
-Quantité totale vendue
-à chaque prix
+Quantité totale
+vendue à chaque prix
 
 1 à 10 unités
 
@@ -11383,23 +11355,19 @@ Quantité totale vendue
 
 95
 
+10 ventes de 5 unités
+5 ventes de 3 unités
+5 ventes de 11 unités
+1 vente de 30 unités
+1 vente de 50 unités
+
+80
+
 plus de 25 unités
 
 90
 
-10 ventes
-de 5 unités
-5 ventes
-de 3 unités
-5 ventes
-de 11 unités
-1 vente
-de 30 unités
-1 vente
-de 50 unités
-
 55
-80
 
 Le plus grand nombre d’unités vendues à un prix donné est de 80; en conséquence,
 le prix unitaire correspondant aux ventes totalisant la quantité la plus élevée est de
@@ -11413,8 +11381,6 @@ des prix différents.
 a)
 
 b)
-
-220
 
 Ventes
 Quantité par vente
@@ -11452,13 +11418,16 @@ Prix unitaire
 100
 105
 
+Dans cet exemple, le plus grand nombre d’unités vendues à un prix donné est de 65;
+en conséquence, le prix unitaire correspondant aux ventes totalisant la quantité la
+plus élevée est de 90.
+
+220
+
 Institution de l’OMC. Ac.
 
 0.632.20
 
-Dans cet exemple, le plus grand nombre d’unités vendues à un prix donné est de 65;
-en conséquence, le prix unitaire correspondant aux ventes totalisant la quantité la
-plus élevée est de 90.
 5. Une vente effectuée dans le pays d’importation, dans les conditions décrites au
 paragraphe 1 ci-dessus, à une personne qui fournit, directement ou indirectement et
 sans frais ou à coût réduit, pour être utilisé dans la production et dans la vente pour
@@ -11494,18 +11463,17 @@ se fonderont sur des données objectives et quantifiables relatives au coût de 
 travail. Les calculs s’effectueront sur la base des formules, recettes et méthodes de
 calcul admises dans la branche de production, et des autres pratiques de cette
 branche.
-
-221
+12. Il est reconnu que la méthode d’évaluation visée au par. 2 de l’art. 5 ne serait
+normalement pas applicable lorsque, par suite d’ouvraison ou de transformation
+ultérieure, les marchandises importées ont perdu leur identité. Toutefois, il peut y
+avoir des cas où, bien que les marchandises importées aient perdu leur identité, la
+valeur ajoutée par l’ouvraison ou la transformation peut être déterminée avec préci221
 
 0.632.20
 
 Tarifs douaniers
 
-12. Il est reconnu que la méthode d’évaluation visée au par. 2 de l’art. 5 ne serait
-normalement pas applicable lorsque, par suite d’ouvraison ou de transformation
-ultérieure, les marchandises importées ont perdu leur identité. Toutefois, il peut y
-avoir des cas où, bien que les marchandises importées aient perdu leur identité, la
-valeur ajoutée par l’ouvraison ou la transformation peut être déterminée avec précision sans difficulté excessive. A l’inverse, il peut se présenter des cas où les marchandises importées conservent leur identité, mais constituent un élément tellement
+sion sans difficulté excessive. A l’inverse, il peut se présenter des cas où les marchandises importées conservent leur identité, mais constituent un élément tellement
 mineur des marchandises vendues dans le pays d’importation que le recours à cette
 méthode d’évaluation serait injustifié. Etant donné les considérations qui précèdent,
 les situations de ce type doivent être examinées cas par cas.
@@ -11539,15 +11507,15 @@ son nom, à moins que les chiffres qu’il communique ne soient incompatibles av
 ceux qui correspondent normalement aux ventes de marchandises de la même espèce
 ou de la même nature que les marchandises à évaluer, réalisées par des producteurs
 du pays d’exportation pour l’exportation à destination du pays d’importation.
+5. Il convient de noter, à ce sujet, que le «montant pour les bénéfices et frais généraux» doit être considéré comme un tout. Il s’ensuit que, si, dans un cas particulier,
+le bénéfice du producteur est faible et ses frais généraux élevés, son bénéfice et ses
+frais généraux pris ensemble pourront néanmoins être compatibles avec ceux qui
 222
 
 Institution de l’OMC. Ac.
 
 0.632.20
 
-5. Il convient de noter, à ce sujet, que le «montant pour les bénéfices et frais généraux» doit être considéré comme un tout. Il s’ensuit que, si, dans un cas particulier,
-le bénéfice du producteur est faible et ses frais généraux élevés, son bénéfice et ses
-frais généraux pris ensemble pourront néanmoins être compatibles avec ceux qui
 correspondent normalement aux ventes de marchandises de la même espèce ou de la
 même nature. Tel pourrait être le cas, par exemple, si on lançait un produit dans le
 pays d’importation et si le producteur se contentait d’un bénéfice nul ou faible pour
@@ -11582,16 +11550,17 @@ lesquelles les renseignements nécessaires peuvent être fournis. Aux fins de l�
 les «marchandises de la même espèce ou de la même nature» doivent provenir du
 même pays que les marchandises à évaluer.
 
+Note relative à l’art. 7
+1. Les valeurs en douane déterminées par application des dispositions de l’art. 7
+devraient, dans la plus grande mesure possible, se fonder sur des valeurs en douane
+déterminées antérieurement.
+
 223
 
 0.632.20
 
 Tarifs douaniers
 
-Note relative à l’art. 7
-1. Les valeurs en douane déterminées par application des dispositions de l’art. 7
-devraient, dans la plus grande mesure possible, se fonder sur des valeurs en douane
-déterminées antérieurement.
 2. Les méthodes d’évaluation à employer en vertu de l’art. 7 devraient être celles
 que définissent les art. 1 à 6 inclus, mais une souplesse raisonnable dans l’application de ces méthodes serait conforme aux objectifs et aux dispositions de l’art. 7.
 3. Quelques exemples montreront ce qu’il faut entendre par souplesse raisonnable:
@@ -11631,18 +11600,17 @@ Par. 1 b) ii)
 par. 1 b) ii) de l’art. 8, sur les marchandises importées, à savoir la valeur de
 l’élément lui-même et la façon dont cette valeur doit être imputée sur les marchandises importées. L’imputation de ces éléments devrait s’opérer de façon raisonnable,
 appropriée aux circonstances et conforme aux principes de comptabilité généralement admis.
-
+2. En ce qui concerne la valeur de l’élément, si l’importateur acquiert ledit élément
+d’un vendeur qui ne lui est pas lié, pour un coût donné, ce coût constitue la valeur de
+l’élément. Si l’élément a été produit par l’importateur ou par une personne qui lui est
+liée, sa valeur serait le coût de sa production. Si l’élément a été utilisé précédemment
+par l’importateur, qu’il ait ou non été acquis ou produit par celui-ci, le coût initial
 224
 
 Institution de l’OMC. Ac.
 
 0.632.20
 
-2. En ce qui concerne la valeur de l’élément, si l’importateur acquiert ledit élément
-d’un vendeur qui ne lui est pas lié, pour un coût donné, ce coût constitue la valeur de
-l’élément. Si l’élément a été produit par l’importateur ou par une personne qui lui est
-liée, sa valeur serait le coût de sa production. Si l’élément a été utilisé précédemment
-par l’importateur, qu’il ait ou non été acquis ou produit par celui-ci, le coût initial
 d’acquisition ou de production devrait être minoré pour tenir compte de cette utilisation, afin d’obtenir la valeur de l’élément.
 3. Une fois déterminée la valeur de l’élément, il est nécessaire de l’imputer sur les
 marchandises importées. Il existe diverses possibilités à cet effet. Par exemple, la
@@ -11678,6 +11646,9 @@ imputables sur un produit donné. En pareil cas, un ajustement direct pourra êt
 opéré de façon appropriée par application des dispositions de l’art. 8.
 5. D’autre part, il peut arriver qu’une entreprise passe les coûts de son centre de
 design, situé hors du pays d’importation, dans ses frais généraux, sans les imputer
+sur des produits déterminés. En pareils cas, il serait possible d’opérer, par application des dispositions de l’art. 8, un ajustement approprié en ce qui concerne les
+marchandises importées, en imputant le total des coûts du centre de design sur
+l’ensemble de la production qui bénéficie des services de ce centre et en ajoutant les
 
 225
 
@@ -11685,9 +11656,6 @@ design, situé hors du pays d’importation, dans ses frais généraux, sans les
 
 Tarifs douaniers
 
-sur des produits déterminés. En pareils cas, il serait possible d’opérer, par application des dispositions de l’art. 8, un ajustement approprié en ce qui concerne les
-marchandises importées, en imputant le total des coûts du centre de design sur
-l’ensemble de la production qui bénéficie des services de ce centre et en ajoutant les
 coûts ainsi imputés au prix des marchandises importées, en fonction du nombre
 d’unités.
 6. Les variations des circonstances susmentionnées nécessiteront, bien entendu, la
@@ -11723,15 +11691,15 @@ l’acheteur et le vendeur), il serait inapproprié de tenter d’ajouter un él
 sur les marchandises importées et peut être facilement quantifié, on peut ajouter un
 élément au prix effectivement payé ou à payer.
 
+Note relative à l’art. 9
+Aux fins de l’art. 9, le «moment de l’importation» peut être celui de la déclaration en
+douane.
+
 226
 
 Institution de l’OMC. Ac.
 
 0.632.20
-
-Note relative à l’art. 9
-Aux fins de l’art. 9, le «moment de l’importation» peut être celui de la déclaration en
-douane.
 
 Note relative à l’art. 11
 1. L’art. 11 confère à l’importateur un droit d’appel contre une détermination de la
@@ -12121,8 +12089,7 @@ renseignements ne sont pas déjà publiés, généralement accessibles à des ti
 236
 
 Une norme internationale est une norme adoptée par un organisme gouvernemental ou
-non gouvernemental ouvert à tous les Membres, dont l’une des activités reconnues se
-situe dans le domaine de la normalisation.
+non gouvernemental ouvert à tous les Membres, dont l’une des activités reconnues se situe dans le domaine de la normalisation.
 
 Institution de l’OMC. Ac.
 
@@ -12281,8 +12248,7 @@ avant expédition tiendront dûment compte des modalités du contrat de vente
 et des facteurs d’ajustement généralement applicables relatifs à la transac-
 
 Les obligations des Membres utilisateurs en ce qui concerne les services des entités
-d’inspection avant expédition en relation avec l’évaluation en douane seront les
-obligations qu’ils ont acceptées dans le GATT de 1994 et les autres Accords commerciaux multilatéraux figurant à l’Annexe 1A de l’Accord sur l’OMC.
+d’inspection avant expédition en relation avec l’évaluation en douane seront les obligations qu’ils ont acceptées dans le GATT de 1994 et les autres Accords commerciaux multilatéraux figurant à l’Annexe 1A de l’Accord sur l’OMC.
 
 239
 
@@ -12683,8 +12649,7 @@ En ce qui concerne les règles d’origine appliquées aux fins des marchés pub
 disposition ne créera pas d’obligations en sus de celles qui sont déjà assumées par les
 Membres au titre du GATT de 1994.
 104 En ce qui concerne les demandes faites pendant la première année à compter de la date
-d’entrée en vigueur de l’Accord sur l’OMC, les Membres seront seulement tenus de
-fournir ces appréciations aussitôt que possible.
+d’entrée en vigueur de l’Accord sur l’OMC, les Membres seront seulement tenus de fournir ces appréciations aussitôt que possible.
 
 247
 
@@ -13291,11 +13256,9 @@ résultats des discussions.
 
 111
 
-Celles qui sont désignées par le terme «licences», ainsi que d’autres procédures
-administratives similaires.
+Celles qui sont désignées par le terme «licences», ainsi que d’autres procédures administratives similaires.
 112 Aucune disposition du présent accord ne sera réputée impliquer que la base, le champ
-d’application ou la durée d’une mesure mise en oeuvre par voie de licences peut être
-remis en question en vertu du présent accord.
+d’application ou la durée d’une mesure mise en oeuvre par voie de licences peut être remis en question en vertu du présent accord.
 113 Aux fins du présent accord, le terme «gouvernement» est réputé comprendre les autorités
 compétentes des Communautés européennes.
 
@@ -13347,8 +13310,8 @@ sont accordées dans tous les cas suite à la présentation d’une demande et c
 
 260
 
-Les procédures de licences d’importation imposant le dépôt d’un cautionnement,
-qui n’exercent pas d’effets de restriction sur les importations, sont à considérer comme relevant des dispositions des par. 1 et 2.
+Les procédures de licences d’importation imposant le dépôt d’un cautionnement, qui
+n’exercent pas d’effets de restriction sur les importations, sont à considérer comme relevant des dispositions des par. 1 et 2.
 
 Institution de l’OMC. Ac.
 
@@ -13401,8 +13364,7 @@ Un pays en développement Membre, autre qu’un pays en développement Membre qu
 (RS 0.632.231.43), en date du 12 avril 1979, auquel les prescriptions des al. a) ii) et a) iii)
 causeront des difficultés spécifiques, pourra, sur notification au Comité, différer
 l’application des dispositions de ces alinéas pour une période qui n’excédera pas deux ans
-à compter de la date d’entrée en vigueur de l’Accord sur l’OMC pour le Membre en
-question.
+à compter de la date d’entrée en vigueur de l’Accord sur l’OMC pour le Membre en question.
 
 261
 
@@ -13705,12 +13667,8 @@ et
 
 266
 
-Conformément aux dispositions de l’art. XVI du GATT de 1994 (note relative
-à l’art. XVI) et aux dispositions des Annexes I à III du présent accord, l’exonération, en
-faveur d’un produit exporté, des droits ou taxes qui frappent le produit similaire lorsque
-celui-ci est destiné à la consommation intérieure, ou la remise de ces droits ou taxes
-à concurrence des montants dus ou versés, ne seront pas considérées comme une
-subvention.
+Conformément aux dispositions de l’art. XVI du GATT de 1994 (note relative à
+l’art. XVI) et aux dispositions des Annexes I à III du présent accord, l’exonération, en faveur d’un produit exporté, des droits ou taxes qui frappent le produit similaire lorsque celui-ci est destiné à la consommation intérieure, ou la remise de ces droits ou taxes à concurrence des montants dus ou versés, ne seront pas considérées comme une subvention.
 
 Institution de l’OMC. Ac.
 
@@ -13760,8 +13718,8 @@ taux d’imposition d’application générale par les autorités publiques de t
 119
 
 L’expression «critères ou conditions objectifs» telle qu’elle est utilisée ici s’entend de
-critères ou conditions neutres, qui ne favorisent pas certaines entreprises par rapport
-à d’autres, et qui sont de caractère économique et d’application horizontale, par exemple
+critères ou conditions neutres, qui ne favorisent pas certaines entreprises par rapport à
+d’autres, et qui sont de caractère économique et d’application horizontale, par exemple
 nombre de salariés ou taille de l’entreprise.
 120 A cet égard, en particulier, il sera tenu compte de renseignements sur la fréquence avec
 laquelle des demandes concernant une subvention ont été refusées ou approuvées et les
@@ -13818,12 +13776,10 @@ de préciser les faits et d’arriver à une solution mutuellement convenue.
 
 Cette condition est remplie lorsque les faits démontrent que l’octroi d’une subvention,
 sans avoir été juridiquement subordonné aux résultats à l’exportation, est en fait lié aux
-exportations ou recettes d’exportation effectives ou prévues. Le simple fait qu’une
-subvention est accordée à des entreprises qui exportent ne sera pas pour cette seule raison
+exportations ou recettes d’exportation effectives ou prévues. Le simple fait qu’une subvention est accordée à des entreprises qui exportent ne sera pas pour cette seule raison
 considéré comme une subvention à l’exportation au sens de cette disposition.
-122 Les mesures désignées dans l’Annexe I comme ne constituant pas des subventions
-à l’exportation ne seront pas prohibées en vertu de cette disposition, ni d’aucune autre
-disposition du présent accord.
+122 Les mesures désignées dans l’Annexe I comme ne constituant pas des subventions à
+l’exportation ne seront pas prohibées en vertu de cette disposition, ni d’aucune autre disposition du présent accord.
 
 268
 
@@ -14020,11 +13976,9 @@ Le subventionnement ad valorem total sera calculé conformément aux disposition
 l’Annexe IV.
 134 Etant donné qu’il est prévu que les aéronefs civils seront soumis à des règles multilatérales spécifiques, le seuil indiqué dans cet alinéa ne s’applique pas aux aéronefs civils.
 135 Les Membres reconnaissent que le fait qu’un financement fondé sur les redevances dont
-bénéficie un programme de construction d’aéronefs civils n’est pas entièrement
-remboursé parce que le niveau des ventes effectives est inférieur au niveau des ventes
-prévues, ne constitue pas en soi un préjudice grave aux fins de cet alinéa.
-136 Sauf si d’autres règles spécifiques convenues au plan multilatéral s’appliquent au
-commerce du produit primaire ou du produit de base en question.
+bénéficie un programme de construction d’aéronefs civils n’est pas entièrement remboursé parce que le niveau des ventes effectives est inférieur au niveau des ventes prévues, ne
+constitue pas en soi un préjudice grave aux fins de cet alinéa.
+136 Sauf si d’autres règles spécifiques convenues au plan multilatéral s’appliquent au commerce du produit primaire ou du produit de base en question.
 
 271
 
@@ -14073,9 +14027,8 @@ pays ou d’autres pays;
 272
 
 Le fait que certaines circonstances sont visées dans ce paragraphe ne leur confère pas en
-soi un statut juridique quelconque au regard du GATT de 1994 ou du présent accord.
-Ces circonstances ne doivent pas avoir un caractère isolé ou sporadique ni être par ailleurs
-insignifiantes.
+soi un statut juridique quelconque au regard du GATT de 1994 ou du présent accord. Ces
+circonstances ne doivent pas avoir un caractère isolé ou sporadique ni être par ailleurs insignifiantes.
 
 Institution de l’OMC. Ac.
 
@@ -14129,8 +14082,7 @@ Annexe 1 A.3
 Annexe 1 A.3
 Si la demande porte sur une subvention réputée causer un préjudice grave au sens du
 par. 1 de l’art. 6, les éléments de preuve disponibles au sujet du préjudice grave pourront
-être limités à ceux dont on disposera pour savoir si les conditions énoncées audit
-paragraphe ont été ou non remplies.
+être limités à ceux dont on disposera pour savoir si les conditions énoncées audit paragraphe ont été ou non remplies.
 
 273
 
@@ -14242,23 +14194,16 @@ Etant donné qu’il est prévu que les aéronefs civils seront soumis à des r�
 Au plus tard 18 mois après la date d’entrée en vigueur de l’Accord sur l’OMC, le Comité
 des subventions et des mesures compensatoires visé à l’art. 24 (dénommé dans le présent
 accord le «Comité») examinera le fonctionnement des dispositions de l’al. 2 a) en vue
-d’apporter toutes les modifications nécessaires pour améliorer ce fonctionnement.
-Lorsqu’il envisagera d’éventuelles modifications, le Comité réexaminera soigneusement
-les définitions des catégories indiquées dans cet alinéa à la lumière de l’expérience
-acquise par les Membres dans le cadre des programmes de recherche et des travaux
-d’autres institutions internationales compétentes.
-Les dispositions du présent accord ne s’appliquent pas aux activités de recherche
-fondamentale menées indépendamment par des établissements d’enseignement supérieur
-ou de recherche. L’expression «recherche fondamentale» s’entend d’un élargissement des
-connaissances scientifiques et techniques générales qui n’est pas lié à des objectifs industriels ou commerciaux.
+d’apporter toutes les modifications nécessaires pour améliorer ce fonctionnement. Lorsqu’il envisagera d’éventuelles modifications, le Comité réexaminera soigneusement les
+définitions des catégories indiquées dans cet alinéa à la lumière de l’expérience acquise
+par les Membres dans le cadre des programmes de recherche et des travaux d’autres institutions internationales compétentes.
+Les dispositions du présent accord ne s’appliquent pas aux activités de recherche fondamentale menées indépendamment par des établissements d’enseignement supérieur ou de
+recherche. L’expression «recherche fondamentale» s’entend d’un élargissement des connaissances scientifiques et techniques générales qui n’est pas lié à des objectifs industriels
+ou commerciaux.
 Les niveaux admissibles d’aide ne donnant pas lieu à une action visés dans cet alinéa
-seront établis par référence aux coûts totaux pouvant être pris en compte supportés
-pendant la durée d’un projet donné.
+seront établis par référence aux coûts totaux pouvant être pris en compte supportés pendant la durée d’un projet donné.
 L’expression «recherche industrielle» s’entend de la recherche planifiée ou des enquêtes
-critiques visant à acquérir de nouvelles connaissances, l’objectif étant que ces
-connaissances puissent être utiles pour mettre au point de nouveaux produits, procédés ou
-services ou entraîner une amélioration notable des produits, procédés ou services
-existants.
+critiques visant à acquérir de nouvelles connaissances, l’objectif étant que ces connaissances puissent être utiles pour mettre au point de nouveaux produits, procédés ou services ou entraîner une amélioration notable des produits, procédés ou services existants.
 
 275
 
@@ -14299,10 +14244,8 @@ produits, procédés ou services nouveaux, modifiés ou améliorés, qu’ils so
 être utilisé commercialement. Elle peut en outre comprendre la formulation conceptuelle
 et le dessin d’autres produits, procédés ou services ainsi que des projets de démonstration
 initiale ou des projets pilotes, à condition que ces projets ne puissent pas être convertis ou
-utilisés pour des applications industrielles ou une exploitation commerciale. Elle ne
-comprend pas les modifications de routine ou modifications périodiques apportées à des
-produits, lignes de production, procédés de fabrication, services existants et autres
-opérations en cours, même si ces modifications peuvent représenter des améliorations.
+utilisés pour des applications industrielles ou une exploitation commerciale. Elle ne comprend pas les modifications de routine ou modifications périodiques apportées à des produits, lignes de production, procédés de fabrication, services existants et autres opérations
+en cours, même si ces modifications peuvent représenter des améliorations.
 152 Dans le cas de programmes qui englobent des travaux de recherche industrielle et une
 activité de développement préconcurrentielle, le niveau admissible d’aide ne donnant pas
 lieu à une action n’excédera pas la moyenne simple des niveaux admissibles d’aide ne
@@ -14312,8 +14255,7 @@ alinéa.
 153 L’expression «cadre général de développement régional» signifie que les programmes
 régionaux de subventions font partie d’une politique de développement régional cohérente
 au plan interne et généralement applicable, et que les subventions pour le développement
-régional ne sont pas accordées en des points géographiques isolés n’ayant aucune ou
-pratiquement aucune influence sur le développement d’une région.
+régional ne sont pas accordées en des points géographiques isolés n’ayant aucune ou pratiquement aucune influence sur le développement d’une région.
 
 276
 
@@ -14361,12 +14303,11 @@ aussi au Comité une mise à jour annuelle de ces notifications, en particulier 
 
 L’expression «critères neutres et objectifs» s’entend de critères qui ne favorisent pas
 certaines régions au-delà de ce qui est approprié pour éliminer ou réduire les disparités
-régionales dans le cadre de la politique de développement régional. A cet égard, les
-programmes régionaux de subventions fixeront des plafonds au montant de l’aide qui
-pourra être accordée à chaque projet subventionné. Ces plafonds devront être différenciés
-selon les différents niveaux de développement des régions aidées et devront être définis
-en fonction du coût des investissements ou du coût de la création d’emplois. Dans la
-limite de ces plafonds, la répartition de l’aide sera suffisamment large et égale pour éviter
+régionales dans le cadre de la politique de développement régional. A cet égard, les programmes régionaux de subventions fixeront des plafonds au montant de l’aide qui pourra
+être accordée à chaque projet subventionné. Ces plafonds devront être différenciés selon
+les différents niveaux de développement des régions aidées et devront être définis en
+fonction du coût des investissements ou du coût de la création d’emplois. Dans la limite
+de ces plafonds, la répartition de l’aide sera suffisamment large et égale pour éviter
 l’utilisation dominante d’une subvention par certaines entreprises, ou l’octroi à certaines
 entreprises de montants de subvention disproportionnés, ainsi qu’il est prévu à l’art. 2.
 155 L’expression «installations existantes» s’entend des installations qui ont fonctionné
@@ -14416,9 +14357,8 @@ sera de préciser les faits et d’arriver à une solution mutuellement acceptab
 9.3 Si les consultations au titre du par. 2 n’ont pas abouti à une solution mutuellement acceptable dans un délai de 60 jours à compter de la date à laquelle elles ont
 156
 
-Il est reconnu que rien dans cette disposition en matière de notification n’oblige
-à communiquer des renseignements confidentiels, y compris des renseignements
-commerciaux confidentiels.
+Il est reconnu que rien dans cette disposition en matière de notification n’oblige à communiquer des renseignements confidentiels, y compris des renseignements commerciaux
+confidentiels.
 157 Annexe 2
 
 278
@@ -14455,20 +14395,16 @@ accord et de l’Accord sur l’agriculture161.
 
 158
 
-Les dispositions de la Partie II ou de la Partie III pourront être invoquées parallèlement
-à celles de la Partie V; toutefois, en ce qui concerne les effets d’une subvention
-particulière sur le marché intérieur du Membre importateur, il ne pourra être recouru qu’à
-une seule forme de réparation (soit un droit compensateur si les prescriptions de la Partie
-V sont respectées, soit une contre-mesure conformément aux art. 4 ou 7). Les dispositions
-des Parties III et V ne seront pas invoquées au sujet de mesures considérées comme ne
-donnant pas lieu à une action conformément aux dispositions de la Partie IV. Toutefois,
-les mesures visées au par. 1 a) de l’art. 8 pourront faire l’objet d’une enquête destinée
-à déterminer si elles sont ou non spécifiques au sens de l’art. 2. En outre, dans le cas
-d’une subvention visée au par. 2 de l’art. 8, accordée en application d’un programme qui
-n’a pas été notifié conformément au par. 3 de l’art. 8, les dispositions de la Partie III ou de
-la Partie V pourront être invoquées, mais une telle subvention sera traitée comme une
-subvention ne donnant pas lieu à une action s’il est constaté qu’elle satisfait aux critères
-énoncés au par. 2 de l’art. 8.
+Les dispositions de la Partie II ou de la Partie III pourront être invoquées parallèlement à
+celles de la Partie V; toutefois, en ce qui concerne les effets d’une subvention particulière
+sur le marché intérieur du Membre importateur, il ne pourra être recouru qu’à une seule
+forme de réparation (soit un droit compensateur si les prescriptions de la Partie V sont
+respectées, soit une contre-mesure conformément aux art. 4 ou 7). Les dispositions des
+Parties III et V ne seront pas invoquées au sujet de mesures considérées comme ne donnant pas lieu à une action conformément aux dispositions de la Partie IV. Toutefois, les
+mesures visées au par. 1 a) de l’art. 8 pourront faire l’objet d’une enquête destinée à déterminer si elles sont ou non spécifiques au sens de l’art. 2. En outre, dans le cas d’une
+subvention visée au par. 2 de l’art. 8, accordée en application d’un programme qui n’a pas
+été notifié conformément au par. 3 de l’art. 8, les dispositions de la Partie III ou de la Partie V pourront être invoquées, mais une telle subvention sera traitée comme une subvention ne donnant pas lieu à une action s’il est constaté qu’elle satisfait aux critères énoncés
+au par. 2 de l’art. 8.
 159 L’expression «droit compensateur» s’entend d’un droit spécial perçu en vue de neutraliser
 toute subvention accordée, directement ou indirectement, à la fabrication, à la production
 ou à l’exportation d’un produit, ainsi qu’il est prévu au par. 3 de l’art. VI du GATT de
@@ -14572,10 +14508,8 @@ ad valorem.
 Dans le cas de branches de production fragmentées comptant un nombre exceptionnellement élevé de producteurs, les autorités pourront déterminer dans quelle mesure il y a
 soutien ou opposition en utilisant des techniques d’échantillonnage valables d’un point de
 vue statistique.
-163 Les Membres ont conscience du fait que sur le territoire de certains Membres,
-les employés des producteurs nationaux du produit similaire ou les représentants de ces
-employés peuvent présenter ou soutenir une demande d’ouverture d’enquête au titre du
-par. 1.
+163 Les Membres ont conscience du fait que sur le territoire de certains Membres, les employés des producteurs nationaux du produit similaire ou les représentants de ces employés peuvent présenter ou soutenir une demande d’ouverture d’enquête au titre du par.
+1.
 
 281
 
@@ -14619,11 +14553,10 @@ protéger le caractère confidentiel de ces renseignements étant dûment prise 
 
 164
 
-En règle générale, le délai imparti aux exportateurs courra à compter de la date de
-réception du questionnaire qui, à cette fin, sera réputé avoir été reçu au bout d’une
-semaine à compter de la date à laquelle il aura été envoyé à l’intéressé ou transmis au
-représentant diplomatique approprié du Membre exportateur ou, dans le cas d’un territoire
-douanier distinct Membre de l’OMC, à un représentant officiel du territoire exportateur.
+En règle générale, le délai imparti aux exportateurs courra à compter de la date de réception du questionnaire qui, à cette fin, sera réputé avoir été reçu au bout d’une semaine à
+compter de la date à laquelle il aura été envoyé à l’intéressé ou transmis au représentant
+diplomatique approprié du Membre exportateur ou, dans le cas d’un territoire douanier
+distinct Membre de l’OMC, à un représentant officiel du territoire exportateur.
 165 Etant entendu que, lorsque le nombre des exportateurs en cause sera particulièrement
 élevé, le texte intégral de la demande ne devrait être communiqué qu’aux autorités du
 Membre exportateur ou au groupement professionnel pertinent, qui devraient ensuite en
@@ -14674,9 +14607,7 @@ enquêtes à la disposition des entreprises qu’ils concernent, ou prévoiront 
 Les Membres ont connaissance du fait que, sur le territoire de certains Membres, une
 divulgation peut être requise par ordonnance conservatoire étroitement libellée.
 167 Les Membres conviennent que les demandes de traitement confidentiel ne devraient pas
-être rejetées de façon arbitraire et que les autorités chargées de l’enquête pourront
-demander une dérogation au traitement confidentiel uniquement en ce qui concerne des
-renseignements utiles pour la procédure.
+être rejetées de façon arbitraire et que les autorités chargées de l’enquête pourront demander une dérogation au traitement confidentiel uniquement en ce qui concerne des renseignements utiles pour la procédure.
 
 283
 
@@ -14776,10 +14707,8 @@ obtenir sur le marché. Dans ce cas, l’avantage correspondra à la différence
 entre ces deux montants;
 
 Il importe particulièrement, conformément aux dispositions de ce paragraphe, qu’aucune
-détermination positive, qu’elle soit préliminaire ou finale, ne soit établie sans qu’une
-possibilité raisonnable de procéder à des consultations ait été ménagée. Ces consultations
-pourront définir la base sur laquelle il sera procédé en vertu des dispositions de la
-Partie II, de la Partie III ou de la Partie X.
+détermination positive, qu’elle soit préliminaire ou finale, ne soit établie sans qu’une possibilité raisonnable de procéder à des consultations ait été ménagée. Ces consultations
+pourront définir la base sur laquelle il sera procédé en vertu des dispositions de la Partie II, de la Partie III ou de la Partie X.
 
 285
 
@@ -14832,15 +14761,13 @@ autorités chargées des enquêtes ne pourront procéder à une évaluation cumu
 169
 
 Pour les besoins du présent accord, le terme «dommage» s’entendra, sauf indication
-contraire, d’un dommage important causé à une branche de production nationale,
-d’une menace de dommage important pour une branche de production nationale ou d’un
-retard important dans la création d’une branche de production nationale; il sera interprété
-conformément aux dispositions de cet article.
+contraire, d’un dommage important causé à une branche de production nationale, d’une
+menace de dommage important pour une branche de production nationale ou d’un retard
+important dans la création d’une branche de production nationale; il sera interprété conformément aux dispositions de cet article.
 170 Dans le présent accord, l’expression «produit similaire» («like product») s’entend d’un
-produit identique, c’est-à-dire semblable à tous égards au produit considéré, ou,
-en l’absence d’un tel produit, d’un autre produit qui, bien qu’il ne soit pas semblable
-à tous égards, présente des caractéristiques ressemblant étroitement à celles du produit
-considéré.
+produit identique, c’est-à-dire semblable à tous égards au produit considéré, ou, en
+l’absence d’un tel produit, d’un autre produit qui, bien qu’il ne soit pas semblable à tous
+égards, présente des caractéristiques ressemblant étroitement à celles du produit considéré.
 
 286
 
@@ -14943,12 +14870,10 @@ désignant le reste des producteurs.
 
 Aux fins de ce paragraphe, un producteur ne sera réputé être lié à un exportateur ou à un
 importateur que a) si l’un d’eux, directement ou indirectement, contrôle l’autre; b) si tous
-deux, directement ou indirectement, sont contrôlés par un tiers; ou c) si, ensemble,
-directement ou indirectement, ils contrôlent un tiers, à condition qu’il y ait des raisons de
+deux, directement ou indirectement, sont contrôlés par un tiers; ou c) si, ensemble, directement ou indirectement, ils contrôlent un tiers, à condition qu’il y ait des raisons de
 croire ou de soupçonner que l’effet de la relation est tel que le producteur concerné se
-comporte différemment des producteurs non liés. Aux fins de ce paragraphe, l’un sera
-réputé contrôler l’autre lorsqu’il est, en droit ou en fait, en mesure d’exercer sur celui-ci
-un pouvoir de contrainte ou d’orientation.
+comporte différemment des producteurs non liés. Aux fins de ce paragraphe, l’un sera réputé contrôler l’autre lorsqu’il est, en droit ou en fait, en mesure d’exercer sur celui-ci un
+pouvoir de contrainte ou d’orientation.
 
 Institution de l’OMC. Ac.
 
@@ -15195,9 +15120,7 @@ s’appliqueront à tout réexamen effectué au titre du présent article. Tout 
 
 176
 
-Lorsque le montant du droit compensateur est fixé sur une base rétrospective,
-si la procédure d’évaluation la plus récente a conduit à la conclusion qu’aucun droit ne
-doit être perçu, cela n’obligera pas en soi les autorités à supprimer le droit définitif.
+Lorsque le montant du droit compensateur est fixé sur une base rétrospective, si la procédure d’évaluation la plus récente a conduit à la conclusion qu’aucun droit ne doit être perçu, cela n’obligera pas en soi les autorités à supprimer le droit définitif.
 
 293
 
@@ -15254,9 +15177,8 @@ fait et de droit qui ont entraîné l’acceptation ou le rejet des arguments. C
 
 294
 
-Dans les cas où les autorités fourniront des renseignements et des explications
-conformément aux dispositions de cet article dans un rapport distinct, elles feront en sorte
-que ce rapport soit facilement accessible au public.
+Dans les cas où les autorités fourniront des renseignements et des explications conformément aux dispositions de cet article dans un rapport distinct, elles feront en sorte que ce
+rapport soit facilement accessible au public.
 
 Institution de l’OMC. Ac.
 
@@ -15872,8 +15794,8 @@ Institution de l’OMC. Ac.
 0.632.20
 
 Annexe II
-Directives concernant la consommation d’intrants dans le processus de
-production182
+Directives concernant la consommation d’intrants dans le processus
+de production182
 
 I
 1. Les systèmes d’abattement d’impôts indirects peuvent prévoir l’exonération, la
@@ -15907,9 +15829,8 @@ perçus sur des intrants consommés dans la production du produit exporté, les 
 182
 
 Les intrants consommés dans le processus de production sont des intrants physiquement
-incorporés, de l’énergie, des combustibles et carburants utilisés dans le processus de
-production et des catalyseurs qui sont consommés au cours de leur utilisation pour obtenir
-le produit exporté.
+incorporés, de l’énergie, des combustibles et carburants utilisés dans le processus de production et des catalyseurs qui sont consommés au cours de leur utilisation pour obtenir le
+produit exporté.
 
 307
 
@@ -16052,8 +15973,7 @@ autorités différentes sur le territoire d’un Membre seront totalisées.
 183
 
 Un arrangement entre les Membres devrait être élaboré, selon qu’il sera nécessaire, sur les
-points qui ne sont pas spécifiés dans cette annexe ou qui appellent de plus amples
-éclaircissements aux fins du par. 1 a) de l’art. 6.
+points qui ne sont pas spécifiés dans cette annexe ou qui appellent de plus amples éclaircissements aux fins du par. 1 a) de l’art. 6.
 184 L’entreprise bénéficiaire s’entend d’une entreprise située sur le territoire du Membre qui
 accorde la subvention.
 185 Dans le cas d’une subvention d’ordre fiscal, la valeur du produit sera calculée comme
@@ -16061,8 +15981,7 @@ accorde la subvention.
 pendant lequel cette entreprise aura bénéficié de cette subvention.
 186 Les situations de démarrage comprennent les cas où des engagements financiers ont été
 contractés pour le développement d’un produit ou la construction d’installations pour la
-fabrication de produits bénéficiant de la subvention, même si la production n’a pas
-commencé.
+fabrication de produits bénéficiant de la subvention, même si la production n’a pas commencé.
 
 311
 
@@ -16275,16 +16194,13 @@ de produits similaires ou directement concurrents.
 190
 
 Une union douanière pourra appliquer une mesure de sauvegarde en tant qu’entité ou pour
-le compte d’un Etat membre. Lorsqu’une union douanière appliquera une mesure de
-sauvegarde en tant qu’entité, toutes les prescriptions pour la détermination de l’existence
-d’un dommage grave ou d’une menace de dommage grave au titre du présent accord
-seront fondées sur les conditions existant dans l’ensemble de l’union douanière.
-Lorsqu’une mesure de sauvegarde sera appliquée pour le compte d’un Etat membre,
-toutes les prescriptions pour la détermination de l’existence d’un dommage grave ou
-d’une menace de dommage grave seront fondées sur les conditions existant dans cet Etat
-membre et la mesure sera limitée à cet Etat membre. Aucune disposition du présent
-accord ne préjuge l’interprétation du rapport entre l’art. XIX et le par. 8 de l’art. XXIV du
-GATT de 1994.
+le compte d’un Etat membre. Lorsqu’une union douanière appliquera une mesure de sauvegarde en tant qu’entité, toutes les prescriptions pour la détermination de l’existence
+d’un dommage grave ou d’une menace de dommage grave au titre du présent accord seront fondées sur les conditions existant dans l’ensemble de l’union douanière. Lorsqu’une
+mesure de sauvegarde sera appliquée pour le compte d’un Etat membre, toutes les
+prescriptions pour la détermination de l’existence d’un dommage grave ou d’une menace
+de dommage grave seront fondées sur les conditions existant dans cet Etat membre et la
+mesure sera limitée à cet Etat membre. Aucune disposition du présent accord ne préjuge
+l’interprétation du rapport entre l’art. XIX et le par. 8 de l’art. XXIV du GATT de 1994.
 
 317
 
@@ -16548,9 +16464,8 @@ du par. 1 de l’art. 9.
 aux dispositions pertinentes du GATT de 1994 et du présent accord pourra, par accord
 mutuel, être administré par le Membre exportateur.
 194 Exemples de mesures similaires: modération des exportations, systèmes de surveillance
-des prix à l’exportation ou à l’importation, surveillance des exportations ou des
-importations, cartels d’importation imposés et régimes de licences d’exportation ou
-d’importation discrétionnaires qui assurent une protection.
+des prix à l’exportation ou à l’importation, surveillance des exportations ou des importations, cartels d’importation imposés et régimes de licences d’exportation ou d’importation
+discrétionnaires qui assurent une protection.
 
 322
 
@@ -16697,7 +16612,7 @@ f)
 
 recevoir et examiner toutes les notifications prévues dans le présent accord et
 présenter un rapport au Conseil du commerce des marchandises selon qu’il
-sera approprié; et
+sera approprié, et
 
 g)
 
@@ -16731,19 +16646,2128 @@ Membres concernés
 
 Produits
 
-Date d’expiration
-
 CE/Japon
 
-Voitures particulières,véhicules tout
-terrain, véhicules utilitaires légers,
-camions légers (jusqu’à 5 tonnes) et
-mêmes véhicules entièrement en pièces
-détachées.
-
-31 décembre 1999
+Voitures particulières,véhicules tout terrain, 31 décembre 1999
+véhicules utilitaires légers, camions légers
+(jusqu’à 5 tonnes) et mêmes véhicules
+entièrement en pièces détachées.
 
 326
+
+Date d’expiration
+
+Institution de l’OMC. Ac.
+
+0.632.20
+Annexe 1A.15197
+
+Accord sur la facilitation des échanges
+Conclu à Genève le 27 novembre 2014
+Approuvé par l’Assemblée fédérale le 20 mars 2015198
+Instrument de ratification déposé par la Suisse le 2 septembre 2015
+Entré en vigueur pour la Suisse le 22 février 2017
+
+Préambule
+Les Membres,
+eu égard aux négociations engagées au titre de la Déclaration ministérielle de Doha;
+rappelant et réaffirmant le mandat et les principes énoncés au par. 27 de la Déclaration ministérielle de Doha (WT/MIN(01)/DEC/1), à l’Annexe D de la Décision sur
+le Programme de travail de Doha adoptée par le Conseil général le 1er août 2004
+(WT/L/579) et au par. 33 et à l’Annexe E de la Déclaration ministérielle de Hong
+Kong (WT/MIN(05)/DEC);
+désireux de clarifier et d’améliorer les aspects pertinents des art. V, VIII et X du
+GATT de 1994 en vue d’accélérer encore le mouvement, la mainlevée et le dédouanement des marchandises, y compris les marchandises en transit;
+reconnaissant les besoins particuliers des pays en développement Membres et spécialement ceux des pays les moins avancés Membres et désireux d’accroître l’assistance et le soutien pour le renforcement des capacités dans ce domaine;
+reconnaissant la nécessité d’une coopération effective entre les Membres sur les
+questions de facilitation des échanges et de respect des exigences en matière douanière;
+conviennent de ce qui suit:
+
+Section I
+Art. 1
+
+Publication et disponibilité des renseignements
+
+1 Publication
+1.1 Chaque Membre publiera dans les moindres délais les renseignements ci-après
+d’une manière non discriminatoire et facilement accessible afin de permettre aux
+
+197
+198
+
+RO 2017 2105; FF 2015 1361 1483
+RO 2017 2103
+
+327
+
+0.632.20
+
+Tarifs douaniers
+
+gouvernements, aux négociants et aux autres parties intéressées d’en prendre connaissance:
+(a) procédures d’importation, d’exportation et de transit (y compris dans les
+ports, les aéroports et aux autres points d’entrée) et formulaires et documents
+requis;
+(b) taux de droits appliqués et taxes de toute nature imposés à l’importation ou à
+l’exportation, ou à l’occasion de l’importation ou de l’exportation;
+(c) redevances et impositions imposées par ou pour des organismes gouvernementaux à l’importation, à l’exportation ou en transit, ou à l’occasion de
+l’importation, de l’exportation ou du transit;
+(d) règles pour la classification ou l’évaluation des produits à des fins douanières;
+(e) lois, réglementations et décisions administratives d’application générale relatives aux règles d’origine;
+(f) restrictions ou prohibitions à l’importation, à l’exportation ou en transit;
+(g) pénalités prévues en cas de non-respect des formalités d’importation,
+d’exportation ou de transit;
+(h) procédures de recours ou de réexamen;
+(i)
+
+accords ou parties d’accords conclus avec un ou plusieurs pays concernant
+l’importation, l’exportation ou le transit; et
+
+(j)
+
+procédures relatives à l’administration des contingents tarifaires.
+
+1.2 Rien dans les présentes dispositions ne sera interprété comme imposant la publication ou la communication de renseignements dans une autre langue que celle du
+Membre, sous réserve des dispositions du par. 2.2.
+2 Renseignements disponibles sur Internet
+2.1 Chaque Membre mettra à disposition sur Internet, et y mettra à jour dans la
+mesure du possible et selon qu’il sera approprié, les renseignements ci-après:
+(a) une description199 de ses procédures d’importation, d’exportation et de transit, y compris les procédures de recours ou de réexamen, qui informe les
+gouvernements, les négociants et les autres parties intéressées des démarches
+pratiques nécessaires aux fins de l’importation, de l’exportation et du transit;
+(b) les formulaires et documents requis pour l’importation sur, ou l’exportation
+à partir de, son territoire, ou pour le transit par son territoire;
+(c) les coordonnées de son (ses) point(s) d’information.
+2.2 Chaque fois que cela sera réalisable, la description mentionnée au par. 2.1 (a)
+sera aussi mise à disposition dans une des langues officielles de l’OMC.
+
+199
+
+328
+
+Chaque Membre est libre d’indiquer les limites juridiques de cette description sur son site
+Web.
+
+Institution de l’OMC. Ac.
+
+0.632.20
+
+2.3 Les Membres sont encouragés à mettre à disposition sur Internet d’autres renseignements relatifs au commerce, y compris la législation relative au commerce
+pertinente et les autres éléments mentionnés au par. 1.1.
+3 Points d’information
+3.1 Chaque Membre établira ou maintiendra, dans la limite des ressources dont il
+dispose, un ou plusieurs points d’information pour répondre aux demandes raisonnables présentées par des gouvernements, des négociants et d’autres parties intéressées au sujet des renseignements visés au par. 1.1, et pour fournir les formulaires et
+documents requis mentionnés au par. 1.1 (a).
+3.2 Les Membres qui font partie d’une union douanière ou qui participent à un
+processus d’intégration régionale pourront établir ou maintenir des points d’information communs au niveau régional pour satisfaire à la prescription énoncée au
+par. 3.1 en ce qui concerne les procédures communes.
+3.3 Les Membres sont encouragés à ne pas exiger le paiement d’une redevance pour
+les réponses aux demandes de renseignements ni pour la fourniture des formulaires
+et documents requis. Le cas échéant, les Membres limiteront le montant de leurs
+redevances et impositions au coût approximatif des services rendus.
+3.4 Les points d’information répondront aux demandes de renseignements et fourniront les formulaires et documents dans un délai raisonnable fixé par chaque
+Membre, qui pourra varier selon la nature ou la complexité de la demande.
+4 Notification
+Chaque Membre notifiera au Comité de la facilitation des échanges institué en vertu
+du par. 1.1 de l’art. 23 (dénommé le «Comité» dans le présent Accord):
+(a) le(s) support(s) officiel(s) où sont publiés les renseignements visés au
+par. 1.1 (a) à (j);
+(b) l’adresse universelle du (des) site(s) Web visé(s) au par. 2.1, et
+(c) les coordonnées des points d’information mentionnés au par. 3.1.
+Art. 2
+
+Possibilité de présenter des observations, renseignements avant
+l’entrée en vigueur et consultations
+
+1 Possibilité de présenter des observations et renseignements avant l’entrée en
+vigueur
+1.1 Chaque Membre ménagera aux négociants et aux autres parties intéressées, dans
+la mesure où cela sera réalisable et d’une manière compatible avec son droit interne
+et son système juridique, des possibilités et un délai approprié pour formuler des
+observations sur l’introduction ou la modification projetées des lois et réglementations d’application générale relatives au mouvement, à la mainlevée et au dédouanement des marchandises, y compris les marchandises en transit.
+1.2 Chaque Membre fera en sorte, dans la mesure où cela sera réalisable et d’une
+manière compatible avec son droit interne et son système juridique, que les lois et
+réglementations d’application générale nouvelles ou modifiées relatives au mouve329
+
+0.632.20
+
+Tarifs douaniers
+
+ment, à la mainlevée et au dédouanement des marchandises, y compris les marchandises en transit, soient publiées ou que des renseignements à leur sujet soient mis à la
+disposition du public d’une autre manière, le plus tôt possible avant leur entrée en
+vigueur, afin de permettre aux négociants et aux autres parties intéressées d’en
+prendre connaissance.
+1.3 Les modifications des taux de droits ou des taux de tarifs, les mesures d’atténuation, les mesures dont l’efficacité serait amoindrie du fait du respect des par. 1.1
+ou 1.2, les mesures appliquées en cas d’urgence ou les petites modifications du droit
+interne et du système juridique sont toutes exclues des par. 1.1 et 1.2.
+2 Consultations
+Chaque Membre prévoira, selon qu’il sera approprié, des consultations régulières
+entre ses organismes présents aux frontières et les négociants ou les autres parties
+prenantes implantés sur son territoire.
+Art. 3
+
+Décisions anticipées
+
+1. Chaque Membre rendra une décision anticipée d’une manière raisonnable, dans
+un délai donné, à l’intention du requérant qui aura présenté une demande écrite
+contenant tous les renseignements nécessaires. Si un Membre refuse de rendre une
+décision anticipée, il le notifiera au requérant par écrit dans les moindres délais en
+indiquant les faits pertinents et le fondement de sa décision.
+2. Un Membre pourra refuser de rendre une décision anticipée à l’intention du
+requérant dans les cas où la question soulevée dans la demande:
+(a) fait déjà l’objet d’une procédure engagée par le requérant auprès d’un organisme gouvernemental ou devant une cour d’appel ou un tribunal, ou
+(b) a déjà fait l’objet d’une décision d’une cour d’appel ou d’un tribunal.
+3. La décision anticipée sera valable pendant une période raisonnable après qu’elle
+aura été rendue, à moins que le droit, les faits ou les circonstances l’ayant motivée
+n’aient changé.
+4. Dans les cas où le Membre abrogera, modifiera ou invalidera la décision anticipée, il le notifiera au requérant par écrit en indiquant les faits pertinents et le fondement de sa décision. Dans les cas où le Membre abrogera, modifiera ou invalidera
+une décision anticipée avec effet rétroactif, il ne pourra le faire que si la décision
+était fondée sur des renseignements incomplets, inexacts, faux ou de nature à induire
+en erreur.
+5. Une décision anticipée rendue par un Membre sera contraignante pour ce
+Membre en ce qui concerne le requérant l’ayant demandée. Le Membre pourra
+prévoir que la décision anticipée sera contraignante pour le requérant.
+6. Chaque Membre publiera, au minimum:
+(a) les prescriptions relatives à l’application d’une décision anticipée, y compris
+les renseignements devant être communiqués et leur mode de présentation;
+(b) le délai dans lequel il rendra une décision anticipée, et
+
+330
+
+Institution de l’OMC. Ac.
+
+0.632.20
+
+(c) la durée de validité de la décision anticipée.
+7. Chaque Membre prévoira, à la demande écrite d’un requérant, un réexamen de la
+décision anticipée ou de la décision de l’abroger, de la modifier ou de l’invalider.200
+8. Chaque Membre s’efforcera de mettre à la disposition du public tous renseignements sur les décisions anticipées dont il considérera qu’ils présentent un intérêt
+notable pour les autres parties intéressées, en tenant compte de la nécessité de protéger les renseignements commerciaux confidentiels.
+9. Définitions et portée:
+(a) L’expression «décision anticipée» s’entend d’une décision écrite communiquée par un Membre au requérant avant l’importation d’une marchandise
+visée par la demande qui indique le traitement que le Membre accordera à la
+marchandise au moment de l’importation en ce qui concerne:
+(i) le classement tarifaire de la marchandise, et
+(ii) l’origine de la marchandise.201
+(b) Outre les décisions anticipées définies à l’al. a), les Membres sont encouragés à rendre des décisions anticipées concernant:
+(i) la méthode ou les critères appropriés à utiliser pour déterminer la valeur
+en douane à partir d’un ensemble particulier de faits, et leur application;
+(ii) l’applicabilité des prescriptions du Membre en matière d’exonération
+ou d’exemption des droits de douane;
+(iii) l’application des prescriptions du Membre en matière de contingents, y
+compris les contingents tarifaires, et
+(iv) toutes questions additionnelles pour lesquelles un Membre considérera
+qu’il est approprié de rendre une décision anticipée.
+(c) Le terme «requérant» s’entend d’un exportateur, d’un importateur ou de
+toute personne ayant des motifs valables, ou de son représentant.
+(d) Un Membre pourra exiger que le requérant ait une représentation juridique
+ou soit enregistré sur son territoire. Dans la mesure du possible, ces prescriptions ne restreindront pas les catégories de personnes pouvant demander à
+bénéficier de décisions anticipées, compte tenu en particulier des besoins
+200
+
+Au titre de ce paragraphe: a) un réexamen pourra, avant ou après qu’il ait été donné suite
+à la décision, être prévu par le fonctionnaire, le service ou l’autorité ayant rendu la décision, une autorité administrative supérieure ou indépendante, ou une autorité judiciaire; et
+b) un Membre n’est pas tenu de ménager au requérant la possibilité d’invoquer le par. 1
+de l’art. 4.
+201 Il est entendu qu’une décision anticipée sur l’origine d’une marchandise pourra être une
+évaluation de l’origine aux fins de l’Accord sur les règles d’origine dans les cas où la
+décision satisfera aux prescriptions du présent Accord et de l’Accord sur les règles
+d’origine. De même, une évaluation de l’origine au titre de l’Accord sur les règles
+d’origine pourra être une décision anticipée sur l’origine d’une marchandise aux fins du
+présent Accord dans les cas où la décision satisfera aux prescriptions des deux accords.
+Les Membres ne sont pas tenus d’établir des arrangements distincts au titre de la présente
+disposition en plus de ceux établis conformément à l’Accord sur les règles d’origine en ce
+qui concerne l’évaluation de l’origine, à condition qu’il ait été satisfait aux prescriptions
+du présent article.
+
+331
+
+0.632.20
+
+Tarifs douaniers
+
+spécifiques des petites et moyennes entreprises. Ces prescriptions seront
+claires et transparentes et ne constitueront pas un moyen de discrimination
+arbitraire ou injustifiable.
+Art. 4
+
+Procédures de recours ou de réexamen
+
+1. Chaque Membre prévoira que toute personne faisant l’objet d’une décision administrative202 rendue par les douanes a droit, sur son territoire:
+a)
+
+à un recours ou à un réexamen administratif devant une autorité administrative supérieure au fonctionnaire ou au service ayant rendu la décision, ou
+indépendante de lui,
+et/ou
+
+(b) à un recours ou à un réexamen judiciaire concernant la décision.
+2. La législation d’un Membre pourra exiger que le recours ou le réexamen administratif soit engagé avant le recours ou le réexamen judiciaire.
+3. Chaque Membre fera en sorte que ses procédures de recours ou de réexamen
+soient appliquées d’une manière non discriminatoire.
+4. Chaque Membre fera en sorte que, dans le cas où la décision sur le recours ou le
+réexamen au titre du par. 1 (a) n’aura pas été rendue soit:
+(a) dans les délais fixes spécifiés dans ses lois ou réglementations, ou
+(b) sans retard indu
+le requérant ait le droit soit de demander un autre recours ou un autre réexamen
+devant l’autorité administrative ou l’autorité judiciaire, soit de saisir autrement
+l’autorité judiciaire.203
+5. Chaque Membre fera en sorte que la personne visée au par. 1 se voie communiquer les raisons de la décision administrative, afin de permettre à cette personne
+d’engager des procédures de recours ou de réexamen dans les cas où cela sera nécessaire.
+6. Chaque Membre est encouragé à rendre les dispositions du présent article applicables à une décision administrative rendue par un organisme pertinent présent aux
+frontières autre que les douanes.
+
+202
+
+Aux fins de cet article, l’expression «décision administrative» s’entend d’une décision
+produisant un effet juridique qui affecte les droits et obligations d’une personne spécifique dans un cas donné. Il est entendu qu’aux fins du présent article l’expression «décision administrative» couvre une mesure administrative au sens de l’article X du GATT de
+1994 ou l’absence de mesure ou de décision administrative conformément au droit interne
+et au système juridique d’un Membre. Afin de traiter ce défaut, les Membres pourront
+maintenir un autre mécanisme administratif ou un recours judiciaire pour ordonner aux
+autorités douanières de rendre dans les meilleurs délais une décision administrative, au
+lieu du droit à un recours ou à un réexamen prévu au par. 1 a).
+203 Rien dans ce paragraphe n’empêchera un Membre de reconnaître un silence administratif
+concernant un recours ou un réexamen comme une décision favorable au requérant conformément à ses lois et réglementations.
+
+332
+
+Institution de l’OMC. Ac.
+
+Art. 5
+
+0.632.20
+
+Autres mesures visant à renforcer l’impartialité, la
+non-discrimination et la transparence
+
+1 Notification de contrôles ou d’inspections renforcés
+Dans les cas où un Membre adoptera ou maintiendra un système d’émission de
+notifications ou d’orientations à ses autorités concernées au sujet du relèvement du
+niveau des contrôles ou des inspections à la frontière visant les produits alimentaires,
+les boissons ou les aliments pour animaux faisant l’objet d’une notification ou d’une
+orientation aux fins de la protection de la vie et de la santé des personnes et des
+animaux ou de la préservation des végétaux sur son territoire, les disciplines ci-après
+s’appliqueront aux modalités d’émission, d’abrogation ou de suspension de ces
+notifications ou orientations:
+(a) le Membre pourra, selon qu’il sera approprié, émettre la notification ou
+l’orientation sur la base du risque;
+(b) le Membre pourra émettre la notification ou l’orientation de sorte qu’elle
+s’applique de manière uniforme uniquement aux points d’entrée où les conditions sanitaires et phytosanitaires sur lesquelles la notification ou l’orientation sont fondées s’appliquent;
+(c) le Membre mettra fin à la notification ou à l’orientation ou la suspendra dans
+les moindres délais lorsque les circonstances qui l’ont motivée n’existent
+plus, ou s’il est possible de répondre aux circonstances nouvelles d’une
+manière moins restrictive pour le commerce, et
+(d) lorsqu’un Membre décidera d’abroger ou de suspendre la notification ou
+l’orientation, il publiera dans les moindres délais, selon qu’il sera approprié,
+l’annonce de l’abrogation ou de la suspension de la notification ou de
+l’orientation d’une manière non discriminatoire et facilement accessible, ou
+informera le Membre exportateur ou l’importateur.
+2 Rétention
+Un Membre informera dans les moindres délais le transporteur ou l’importateur dans
+le cas où des marchandises déclarées pour l’importation sont retenues aux fins
+d’inspection par les douanes ou toute autre autorité compétente.
+3 Procédures d’essai
+3.1 Sur demande, un Membre pourra ménager la possibilité d’un second essai en cas
+de conclusion défavorable du premier essai effectué sur un échantillon prélevé à
+l’arrivée de marchandises déclarées pour l’importation.
+3.2 Un Membre soit publiera, d’une manière non discriminatoire et facilement
+accessible, le nom et l’adresse du laboratoire où l’essai peut être effectué, soit fournira ces renseignements à l’importateur quand la possibilité lui en sera ménagée au
+titre du par. 3.1.
+3.3 Un Membre examinera le résultat du second essai effectué, le cas échéant, au
+titre du par. 3.1, pour la mainlevée et le dédouanement des marchandises, et, si cela
+est approprié, pourra accepter les résultats de cet essai.
+
+333
+
+0.632.20
+Art. 6
+
+Tarifs douaniers
+
+Disciplines concernant les redevances et impositions imposées à
+l’importation et à l’exportation ou à l’occasion de l’importation et de
+l’exportation, et les pénalités
+
+1 Disciplines générales concernant les redevances et impositions imposées à
+l’importation et à l’exportation ou à l’occasion de l’importation et de l’exportation
+1.1 Les dispositions du par. 1 s’appliqueront à toutes les redevances et impositions
+autres que les droits d’importation et d’exportation et autres que les taxes relevant de
+l’art. III du GATT de 1994 imposées par les Membres à l’importation ou à l’exportation ou à l’occasion de l’importation ou de l’exportation de marchandises.
+1.2 Des renseignements sur les redevances et impositions seront publiés conformément à l’article premier. Ils incluront les redevances et impositions qui seront appliquées, le motif de ces redevances et impositions, l’autorité responsable et le moment
+et les modalités du paiement.
+1.3 Un délai adéquat sera ménagé entre la publication des redevances et impositions
+nouvelles ou modifiées et leur entrée en vigueur, sauf en cas d’urgence. Ces redevances et impositions ne seront pas appliquées tant que des renseignements à leur
+sujet n’auront pas été publiés.
+1.4 Chaque Membre examinera périodiquement ses redevances et impositions en
+vue d’en réduire le nombre et la diversité, dans les cas où cela sera réalisable.
+2 Disciplines spécifiques concernant les redevances et impositions aux fins du
+traitement douanier imposées à l’importation et à l’exportation ou à l’occasion de
+l’importation et de l’exportation
+Les redevances et impositions aux fins du traitement douanier:
+(i)
+
+seront limitées au montant correspondant au coût approximatif des services
+rendus pour l’opération d’importation ou d’exportation spécifique en question ou à l’occasion de cette opération, et
+
+(ii) ne seront pas obligatoirement liées à une opération d’importation ou
+d’exportation spécifique, à condition qu’elles soient perçues pour des services étroitement liés au traitement douanier des marchandises.
+3 Disciplines concernant les pénalités
+3.1 Aux fins du par. 3, le terme «pénalités» s’entend des pénalités imposées par
+l’administration des douanes d’un Membre en cas d’infraction aux lois, réglementations ou prescriptions procédurales de ce Membre en matière douanière.
+3.2 Chaque Membre fera en sorte que les pénalités prévues en cas d’infraction à une
+loi, à une réglementation ou à une prescription procédurale en matière douanière
+soient imposées uniquement à la (aux) personne(s) responsable(s) de l’infraction en
+vertu de sa législation.
+3.3 La pénalité imposée dépendra des faits et des circonstances de l’affaire et elle
+sera proportionnelle au degré et à la gravité de l’infraction.
+3.4 Chaque Membre fera en sorte de maintenir des mesures visant à éviter:
+
+334
+
+Institution de l’OMC. Ac.
+
+0.632.20
+
+(a) les conflits d’intérêts lors de la fixation et du recouvrement des pénalités et
+des droits, et
+(b) la création d’une incitation à fixer ou à recouvrer une pénalité incompatible
+avec le par. 3.3.
+3.5 Chaque Membre fera en sorte, lorsqu’une pénalité sera imposée pour infraction
+à une loi, à une réglementation ou à une prescription procédurale en matière douanière, que soit fournie à la (aux) personne(s) à laquelle (auxquelles) la pénalité est
+imposée une explication écrite précisant la nature de l’infraction et la loi, la réglementation ou la procédure applicables en vertu desquelles le montant ou la fourchette de la pénalité relative à l’infraction a été prescrit.
+3.6 Lorsqu’une personne divulguera volontairement à l’administration des douanes
+d’un Membre les circonstances d’une infraction à une loi, à une réglementation ou à
+une prescription procédurale en matière douanière avant que l’administration des
+douanes ne se rende compte de l’infraction, le Membre sera encouragé, dans les cas
+où cela sera approprié, à considérer ce fait comme un facteur atténuant potentiel
+pour l’établissement d’une pénalité à l’encontre de cette personne.
+3.7 Les dispositions du présent paragraphe s’appliqueront aux pénalités concernant
+le trafic en transit mentionnées au paragraphe 3.1.
+Art. 7
+
+Mainlevée et dédouanement des marchandises
+
+1 Traitement avant arrivée
+1.1 Chaque Membre adoptera ou maintiendra des procédures permettant de présenter les documents relatifs à l’importation et les autres renseignements requis, y
+compris les manifestes, pour commencer le traitement avant l’arrivée des marchandises en vue d’accélérer la mainlevée de celles-ci à l’arrivée.
+1.2 Chaque Membre prévoira, selon qu’il sera approprié, le dépôt préalable des
+documents sous forme électronique pour le traitement avant arrivée de ces documents.
+2 Paiement par voie électronique
+Chaque Membre adoptera ou maintiendra, dans la mesure où cela sera réalisable, des
+procédures permettant de payer par voie électronique les droits, taxes, redevances et
+impositions recouvrés par les douanes à l’importation ou à l’exportation.
+3 Séparation de la mainlevée de la détermination finale des droits de douane, taxes,
+redevances et impositions
+3.1 Chaque Membre adoptera ou maintiendra des procédures permettant la mainlevée des marchandises avant la détermination finale des droits de douane, taxes,
+redevances et impositions, lorsque ceux-ci n’auront pas été déterminés avant l’arrivée, ou à l’arrivée, ou le plus rapidement possible après l’arrivée et à condition qu’il
+ait été satisfait à toutes les autres prescriptions réglementaires.
+3.2 Comme condition de cette mainlevée, un Membre pourra exiger:
+
+335
+
+0.632.20
+
+Tarifs douaniers
+
+(a) le paiement des droits de douane, taxes, redevances et impositions déterminés avant ou au moment de l’arrivée des marchandises et une garantie pour
+tout montant n’ayant pas encore été déterminé, sous la forme d’une caution,
+d’un dépôt ou d’un autre instrument approprié prévu dans ses lois et réglementations, ou
+(b) une garantie sous la forme d’une caution, d’un dépôt ou d’un autre instrument approprié prévu dans ses lois et réglementations.
+3.3 La garantie ne sera pas supérieure au montant exigé par le Membre pour assurer
+le paiement des droits de douane, taxes, redevances et impositions dus en définitive
+pour les marchandises couvertes par la garantie.
+3.4 Dans les cas où une infraction passible de pénalités pécuniaires ou d’amendes
+aura été détectée, une garantie pourra être exigée pour les pénalités et les amendes
+pouvant être imposées.
+3.5 La garantie visée aux par. 3.2 et 3.4 sera libérée quand elle ne sera plus requise.
+3.6 Rien dans les présentes dispositions n’affectera le droit d’un Membre d’examiner, de retenir, de saisir ou de confisquer ou de traiter des marchandises d’une
+manière qui ne soit pas par ailleurs incompatible avec les droits et obligations du
+Membre dans le cadre de l’OMC.
+4 Gestion des risques
+4.1 Chaque Membre adoptera ou maintiendra, dans la mesure du possible, un système de gestion des risques pour le contrôle douanier.
+4.2 Chaque Membre concevra et appliquera la gestion des risques de manière à
+éviter toute discrimination arbitraire ou injustifiable ou toute restriction déguisée au
+commerce international.
+4.3 Chaque Membre concentrera le contrôle douanier et, dans la mesure du possible,
+les autres contrôles pertinents à la frontière sur les envois présentant un risque élevé
+et accélérera la mainlevée des envois présentant un risque faible. Un Membre pourra
+aussi sélectionner, sur une base aléatoire, des envois devant faire l’objet de ces
+contrôles dans le cadre de son système de gestion des risques.
+4.4 Chaque Membre fondera la gestion des risques sur une évaluation des risques
+reposant sur des critères de sélection appropriés. Ces critères pourront inclure, entre
+autres, le code du Système harmonisé, la nature et la description des marchandises,
+le pays d’origine, le pays de départ de l’expédition, la valeur des marchandises, les
+antécédents des négociants pour ce qui est du respect des exigences, et le type de
+moyens de transport.
+5 Contrôle après dédouanement
+5.1 En vue d’accélérer la mainlevée des marchandises, chaque Membre adoptera ou
+maintiendra un contrôle après dédouanement pour assurer le respect des lois et
+réglementations douanières et des autres lois et réglementations connexes.
+5.2 Chaque Membre sélectionnera une personne ou un envoi aux fins du contrôle
+après dédouanement d’une manière fondée sur les risques, ce qui pourra inclure des
+
+336
+
+Institution de l’OMC. Ac.
+
+0.632.20
+
+critères de sélection appropriés. Chaque Membre effectuera les contrôles après
+dédouanement d’une manière transparente. Dans les cas où la personne participera
+au processus de contrôle et où des résultats concluants auront été obtenus, le
+Membre notifiera sans retard à la personne dont le dossier aura été contrôlé les
+résultats, ses droits et obligations et les raisons ayant motivé les résultats.
+5.3 Les renseignements obtenus lors du contrôle après dédouanement pourront être
+utilisés dans des procédures administratives ou judiciaires ultérieures.
+5.4 Les Membres utiliseront, chaque fois que cela sera réalisable, le résultat du
+contrôle après dédouanement pour appliquer la gestion des risques.
+6 Établissement et publication des temps moyens nécessaires à la mainlevée
+6.1 Les Membres sont encouragés à mesurer et à publier le temps moyen qui leur
+est nécessaire pour la mainlevée des marchandises, périodiquement et d’une manière
+uniforme, au moyen d’outils tels que, entre autres, l’Étude sur le temps nécessaire
+pour la mainlevée de l’Organisation mondiale des douanes (dénommée l’«OMD»
+dans le présent Accord).204
+6.2 Les Membres sont encouragés à faire part au Comité de leurs expériences en
+matière de mesure des temps moyens nécessaires à la mainlevée, y compris les
+méthodes utilisées, les goulets d’étranglement identifiés, et toutes répercussions sur
+le plan de l’efficacité.
+7 Mesures de facilitation des échanges pour les opérateurs agréés
+7.1 Chaque Membre prévoira des mesures de facilitation des échanges additionnelles concernant les formalités et procédures d’importation, d’exportation ou de
+transit, conformément au par. 7.3, pour les opérateurs qui remplissent des critères
+spécifiés, ci-après dénommés opérateurs agréés. Un Membre pourra également offrir
+ces mesures de facilitation des échanges par le biais de procédures douanières généralement disponibles à tous les opérateurs, sans être tenu d’établir un système distinct.
+7.2 Les critères spécifiés à remplir pour pouvoir être considéré comme un opérateur
+agréé seront liés au respect, ou au risque de non-respect, des prescriptions spécifiées
+dans les lois, réglementations ou procédures d’un Membre.
+(a) Ces critères, qui seront publiés, pourront inclure:
+(i) des antécédents appropriés en matière de respect des lois et réglementations douanières et autres lois et réglementations connexes;
+(ii) un système de gestion des dossiers permettant les contrôles internes
+nécessaires;
+(iii) la solvabilité financière, y compris, dans les cas où cela sera approprié,
+la fourniture d’une caution ou d’une garantie suffisante, et
+(iv) la sécurité de la chaîne d’approvisionnement.
+(b) Ces critères:
+204
+
+Chaque Membre pourra déterminer la portée et la méthode utilisée pour ce qui est de cette
+mesure du temps moyen nécessaire à la mainlevée en fonction de ses besoins et capacités.
+
+337
+
+0.632.20
+
+Tarifs douaniers
+
+(i)
+
+ne seront pas conçus ni appliqués de manière à permettre ou à créer une
+discrimination arbitraire ou injustifiable entre les opérateurs pour lesquels les mêmes conditions existent, et
+(ii) dans la mesure du possible, ne restreindront pas la participation des
+petites et moyennes entreprises.
+7.3 Les mesures de facilitation des échanges prévues conformément au par. 7.1
+incluront au moins trois des mesures suivantes:205
+(a) des prescriptions peu astreignantes en matière de documents et de données
+requis, selon qu’il sera approprié;
+(b) un faible taux d’inspections matérielles et d’examens, selon qu’il sera
+approprié;
+(c) une mainlevée rapide, selon qu’il sera approprié;
+(d) le paiement différé des droits, taxes, redevances et impositions;
+(e) l’utilisation de garanties globales ou de garanties réduites;
+(f) une déclaration en douane unique pour toutes les importations ou exportations pendant une période donnée, et
+(g) le dédouanement des marchandises dans les locaux de l’opérateur agréé ou
+dans un autre lieu agréé par les douanes.
+7.4 Les Membres sont encouragés à élaborer des systèmes d’opérateurs agréés sur la
+base des normes internationales, dans les cas où de telles normes existent, sauf
+lorsque ces normes seraient inappropriées ou inefficaces pour réaliser les objectifs
+légitimes recherchés.
+7.5 Afin d’améliorer les mesures de facilitation des échanges prévues pour les
+opérateurs, les Membres ménageront aux autres Membres la possibilité de négocier
+la reconnaissance mutuelle des systèmes d’opérateurs agréés.
+7.6 Les Membres échangeront des renseignements pertinents dans le cadre du
+Comité au sujet des systèmes d’opérateurs agréés en vigueur.
+8 Envois accélérés
+8.1 Chaque Membre adoptera ou maintiendra des procédures permettant la mainlevée accélérée au moins des marchandises entrées par des installations de fret aérien
+aux personnes qui demanderont un tel traitement, tout en maintenant le contrôle
+douanier.206 Si un Membre utilise des critères207 de limitation en ce qui concerne les
+personnes pouvant demander un tel traitement, il pourra, dans des critères publiés,
+
+205
+
+Une mesure indiquée au par. 7.3 a) à g) sera réputée être prévue pour les opérateurs
+agréés si elle est généralement disponible pour tous les opérateurs.
+206 Dans les cas où un Membre aura une procédure existante prévoyant le traitement visé au
+par. 8.2, cette disposition n’obligera pas ce Membre à introduire des procédures de mainlevée accélérée distinctes.
+207 Ces critères en matière de demande, le cas échéant, s’ajouteront aux prescriptions du
+Membre applicables en ce qui concerne toutes les marchandises ou tous les envois entrés
+par des installations de fret aérien.
+
+338
+
+Institution de l’OMC. Ac.
+
+0.632.20
+
+exiger que le requérant, comme conditions d’admissibilité à l’application du traitement décrit au par. 8.2 à ses envois accélérés:
+(a) fournisse l’infrastructure adéquate et assure le paiement des dépenses douanières liées au traitement des envois accélérés, dans les cas où le requérant
+satisfera aux prescriptions du Membre pour que ce traitement soit effectué
+dans une installation dédiée;
+(b) présente avant l’arrivée d’un envoi accéléré les renseignements nécessaires
+pour la mainlevée;
+(c) se voie appliquer des redevances dont le montant sera limité au coût
+approximatif des services rendus pour assurer le traitement décrit au par. 8.2;
+(d) maintienne un degré élevé de contrôle sur les envois accélérés en assurant la
+sécurité, la logistique et la technologie de suivi internes, depuis la prise en
+charge jusqu’à la livraison;
+(e) assure l’envoi accéléré depuis la prise en charge jusqu’à la livraison;
+(f) assume la responsabilité du paiement de tous les droits de douane, taxes,
+redevances et impositions à l’autorité douanière pour les marchandises;
+(g) ait de bons antécédents en matière de respect des lois et réglementations
+douanières et autres lois et réglementations connexes;
+(h) remplisse les autres conditions directement liées à l’application effective des
+lois, des réglementations et des prescriptions procédurales du Membre, qui
+se rapportent spécifiquement à l’octroi du traitement décrit au par. 8.2.
+8.2 Sous réserve des par. 8.1 et 8.3, les Membres:
+(a) réduiront au minimum les documents requis pour la mainlevée des envois
+accélérés, conformément au par. 1 de l’art. 10 et, dans la mesure du possible,
+prévoiront la mainlevée sur la base d’une présentation unique de renseignements concernant certains envois;
+(b) prévoiront la mainlevée des envois accélérés dans des circonstances normales le plus rapidement possible après l’arrivée, à condition que les renseignements requis pour la mainlevée aient été présentés;
+(c) s’efforceront d’appliquer le traitement prévu aux alinéas a) et b) aux envois,
+quels que soient leur poids ou leur valeur, en reconnaissant qu’un Membre
+est autorisé à prescrire des procédures d’entrée additionnelles, y compris la
+présentation de déclarations et de documents justificatifs et le paiement de
+droits et de taxes, et de limiter ce traitement en fonction du type de marchandises à condition que le traitement ne soit pas limité à des marchandises de
+faible valeur telles que des documents, et
+(d) prévoiront, dans la mesure du possible, une valeur d’envoi ou un montant
+imposable de minimis, pour lesquels ni droits de douane ni taxes ne seront
+recouvrés, sauf pour certaines marchandises prescrites. Les taxes intérieures,
+telles que les taxes sur la valeur ajoutée et les droits d’accise, appliquées aux
+importations d’une manière compatible avec l’art. III du GATT de 1994, ne
+sont pas visées par cette disposition.
+339
+
+0.632.20
+
+Tarifs douaniers
+
+8.3 Rien dans les par. 8.1 et 8.2 n’affectera le droit d’un Membre d’examiner, de
+retenir, de saisir, de confisquer des marchandises ou d’en refuser l’entrée, ou
+d’effectuer des contrôles après dédouanement, y compris en rapport avec l’utilisation de systèmes de gestion des risques. En outre, rien dans les par. 8.1 et 8.2
+n’empêchera un Membre d’exiger, comme condition de la mainlevée, la présentation
+de renseignements additionnels et le respect des prescriptions en matière de licences
+non automatiques.
+9 Marchandises périssables208
+9.1 Afin d’empêcher toute perte ou détérioration évitable de marchandises périssables, et à condition que toutes les prescriptions réglementaires aient été remplies,
+chaque Membre prévoira d’accorder la mainlevée des marchandises périssables:
+(a) dans des circonstances normales, le plus rapidement possible, et
+(b) dans des circonstances exceptionnelles et dans les cas où cela serait approprié, en dehors des heures d’ouverture des bureaux des douanes et des autres
+autorités pertinentes.
+9.2 Chaque Membre accordera le degré de priorité approprié aux marchandises
+périssables lorsqu’il planifiera les examens pouvant être requis.
+9.3 Chaque Membre prendra des dispositions, ou autorisera un importateur à prendre des dispositions, pour l’entreposage approprié des marchandises périssables dans
+l’attente de leur mainlevée. Le Membre pourra exiger que les installations d’entreposage mises en place par l’importateur aient été agréées ou désignées par ses autorités pertinentes. Le mouvement de ces marchandises vers ces installations d’entreposage, y compris l’autorisation donnée à l’opérateur pour le mouvement des
+marchandises, pourra être soumis, dans les cas où cela sera requis, à l’approbation
+des autorités pertinentes. Dans les cas où cela sera réalisable et compatible avec la
+législation intérieure, et à la demande de l’importateur, le Membre prévoira les
+procédures nécessaires pour que la mainlevée ait lieu dans ces installations d’entreposage.
+9.4 En cas de retard important dans la mainlevée de marchandises périssables, et sur
+demande écrite, le Membre importateur communiquera, dans la mesure où cela sera
+réalisable, les raisons de ce retard.
+Art. 8
+
+Coopération entre les organismes présents aux frontières
+
+1. Chaque Membre fera en sorte que ses autorités et ses organismes chargés des
+contrôles et des procédures à la frontière en ce qui concerne l’importation, l’exportation et le transit de marchandises coopèrent entre eux et coordonnent leurs activités
+afin de faciliter les échanges.
+2. Chaque Membre coopérera, dans la mesure du possible et de ce qui sera réalisable, selon des modalités mutuellement convenues avec les autres Membres avec
+208
+
+340
+
+Aux fins de cette disposition, les marchandises périssables sont des marchandises se
+décomposant rapidement en raison de leurs caractéristiques naturelles, en particulier faute
+de conditions d’entreposage appropriées.
+
+Institution de l’OMC. Ac.
+
+0.632.20
+
+lesquels il a une frontière commune, en vue de coordonner les procédures aux points
+de passage des frontières pour faciliter le commerce transfrontières. Cette coopération et cette coordination pourront inclure:
+(a) l’harmonisation des jours et des heures de travail;
+(b) l’harmonisation des procédures et des formalités;
+(c) la mise en place et le partage d’installations communes;
+(d) des contrôles conjoints;
+(e) l’établissement d’un guichet unique pour le contrôle à la frontière.
+Art. 9
+
+Mouvement des marchandises destinées à l’importation sous
+contrôle douanier
+
+Chaque Membre autorisera, dans la mesure où cela sera réalisable et à condition que
+toutes les prescriptions réglementaires soient remplies, le mouvement sur son territoire de marchandises destinées à l’importation sous contrôle douanier d’un bureau
+d’entrée à un autre bureau de douane sur son territoire d’où la mainlevée ou le
+dédouanement des marchandises seraient effectués.
+Art. 10
+
+Formalités se rapportant à l’importation, à l’exportation et au transit
+
+1 Formalités et prescriptions en matière de documents requis
+1.1 En vue de réduire au minimum les effets et la complexité des formalités
+d’importation, d’exportation et de transit et de réduire et de simplifier les prescriptions en matière de documents requis à l’importation, à l’exportation et pour le
+transit, et en tenant compte des objectifs de politique légitimes et d’autres facteurs
+tels que l’évolution des circonstances, les nouveaux renseignements pertinents, les
+pratiques commerciales, les techniques et la technologie disponibles, les meilleures
+pratiques internationales et les contributions des parties intéressées, chaque Membre
+examinera ces formalités et prescriptions en matière de documents requis, et, sur la
+base des résultats de l’examen, fera en sorte, selon qu’il sera approprié, que ces
+formalités et prescriptions en matière de documents requis:
+(a) soient adoptées et/ou appliquées en vue d’assurer une mainlevée et un
+dédouanement rapides des marchandises, en particulier des marchandises
+périssables;
+(b) soient adoptées et/ou appliquées d’une manière qui vise à réduire le temps et
+le coût nécessaires pour le respect des exigences par les négociants et les
+opérateurs;
+(c) constituent la mesure choisie la moins restrictive pour le commerce lorsque
+deux options ou plus sont raisonnablement disponibles pour atteindre
+l’objectif ou les objectifs de politique en question, et
+(d) ne soient pas maintenues, même en partie, si elles ne sont plus requises.
+1.2 Le Comité élaborera des procédures pour l’échange, par les Membres, des
+renseignements pertinents et des meilleures pratiques selon qu’il sera approprié.
+
+341
+
+0.632.20
+
+Tarifs douaniers
+
+2 Acceptation de copies
+2.1 Chaque Membre s’efforcera, dans les cas où cela sera approprié, d’accepter les
+copies sur papier ou sous forme électronique des documents justificatifs requis pour
+les formalités d’importation, d’exportation ou de transit.
+2.2 Dans les cas où un organisme gouvernemental d’un Membre détiendra déjà
+l’original d’un tel document, tout autre organisme de ce Membre acceptera, dans les
+cas où cela sera applicable, au lieu de l’original, une copie sur papier ou sous forme
+électronique délivrée par l’organisme détenant l’original.
+2.3 Un Membre n’exigera pas l’original ou la copie des déclarations d’exportation
+présentées aux autorités douanières du Membre exportateur comme condition de
+l’importation.209
+3 Utilisation des normes internationales
+3.1 Les Membres sont encouragés à utiliser les normes internationales pertinentes
+ou des parties de ces normes, comme base pour leurs formalités et procédures
+d’importation, d’exportation ou de transit, sauf disposition contraire du présent
+Accord.
+3.2 Les Membres sont encouragés à prendre part, dans les limites de leurs ressources, à l’élaboration et à l’examen périodique par les organisations internationales appropriées des normes internationales pertinentes.
+3.3 Le Comité élaborera des procédures pour l’échange, par les Membres, des
+renseignements pertinents et des meilleures pratiques concernant la mise en œuvre
+des normes internationales, selon qu’il sera approprié. Le Comité pourra aussi inviter les organisations internationales pertinentes pour discuter de leurs travaux sur les
+normes internationales. Selon qu’il sera approprié, le Comité pourra identifier des
+normes spécifiques présentant un intérêt particulier pour les Membres.
+4 Guichet unique
+4.1 Les Membres s’efforceront d’établir ou de maintenir un guichet unique, permettant aux négociants de présenter les documents et/ou les données requis pour
+l’importation, l’exportation ou le transit de marchandises à un point d’entrée unique
+aux autorités ou organismes participants. Après que les autorités ou organismes
+participants auront examiné les documents et/ou les données, les résultats seront
+notifiés aux requérants par le guichet unique en temps utile.
+4.2 Dans les cas où les documents et/ou les données requis auront déjà été reçus par
+le guichet unique, ces mêmes documents et/ou données ne seront pas demandés par
+les autorités ou organismes participants, sauf en cas d’urgence et sous réserve
+d’autres exceptions limitées rendues publiques.
+4.3 Les Membres notifieront au Comité les détails du fonctionnement du guichet
+unique.
+209
+
+342
+
+Rien dans ce paragraphe n’empêchera un Membre d’exiger des documents tels que des
+certificats, permis ou licences comme condition de l’importation de marchandises contrôlées ou réglementées.
+
+Institution de l’OMC. Ac.
+
+0.632.20
+
+4.4 Les Membres utiliseront, dans la mesure du possible et de ce qui sera réalisable,
+les technologies de l’information à l’appui du guichet unique.
+5 Inspection avant expédition
+5.1 Les Membres n’exigeront pas le recours à des inspections avant expédition en
+rapport avec le classement tarifaire et l’évaluation en douane.
+5.2 Sans préjudice du droit des Membres d’utiliser d’autres types d’inspections
+avant expédition non visées au par. 5.1, les Membres sont encouragés à ne pas
+introduire ni appliquer de nouvelles prescriptions concernant leur utilisation.210
+6 Recours aux courtiers en douane
+6.1 Sans préjudice des importantes préoccupations de politique générale de certains
+Membres qui maintiennent actuellement un rôle spécial pour les courtiers en douane,
+à compter de l’entrée en vigueur du présent Accord, les Membres n’introduiront pas
+de recours obligatoire à des courtiers en douane.
+6.2 Chaque Membre notifiera au Comité et publiera ses mesures concernant le
+recours à des courtiers en douane. Toutes modifications ultérieures de ces mesures
+seront notifiées et publiées dans les moindres délais.
+6.3 En ce qui concerne l’octroi de licences à des courtiers en douane, les Membres
+appliqueront des règles qui seront transparentes et objectives.
+7 Procédures communes à la frontière et prescriptions uniformes en matière de
+documents requis
+7.1 Chaque Membre appliquera, sous réserve du par. 7.2, des procédures douanières
+communes et des prescriptions uniformes en matière de documents requis pour la
+mainlevée et le dédouanement des marchandises sur l’ensemble de son territoire.
+7.2 Rien dans le présent article n’empêchera un Membre:
+(a) de différencier ses procédures et ses prescriptions en matière de documents
+requis en fonction de la nature et du type de marchandises ou de leur moyen
+de transport;
+(b) de différencier ses procédures et ses prescriptions en matière de documents
+requis pour les marchandises sur la base de la gestion des risques;
+(c) de différencier ses procédures et ses prescriptions en matière de documents
+requis pour prévoir une exonération totale ou partielle des droits ou taxes
+d’importation;
+(d) de pratiquer le dépôt ou le traitement électroniques, ou
+(e) de différencier ses procédures et ses prescriptions en matière de documents
+requis d’une manière compatible avec l’Accord sur l’application des mesures
+sanitaires et phytosanitaires.
+210
+
+Ce paragraphe fait référence aux inspections avant expédition visées par l’Accord sur
+l’inspection avant expédition (annexe 1A.10) et n’empêche pas les inspections avant expédition à des fins sanitaires et phytosanitaires.
+
+343
+
+0.632.20
+
+Tarifs douaniers
+
+8 Marchandises refusées
+8.1 Dans les cas où des marchandises présentées pour l’importation seront refusées
+par l’autorité compétente d’un Membre pour cause de non-respect des réglementations sanitaires ou phytosanitaires ou des règlements techniques prescrits, le
+Membre, sous réserve de ses lois et réglementations et conformément à celles-ci,
+autorisera l’importateur à réexpédier ou à renvoyer à l’exportateur ou à une autre
+personne désignée par l’exportateur les marchandises refusées.
+8.2 Lorsque la possibilité visée au paragraphe 8.1 est donnée à l’importateur et que
+celui-ci ne l’utilise pas dans un délai raisonnable, l’autorité compétente pourra
+adopter une solution différente pour ces marchandises non conformes.
+9 Admission temporaire de marchandises et perfectionnement actif et passif
+9.1 Admission temporaire de marchandises
+Chaque Membre autorisera, ainsi qu’il est prévu dans ses lois et réglementations,
+l’admission de marchandises sur son territoire douanier, en suspension totale ou
+partielle sous condition des droits et taxes d’importation, si ces marchandises sont
+admises sur son territoire douanier dans un but spécifique et avec l’intention de les
+réexporter dans un délai spécifique et qu’elles n’ont subi aucune modification,
+exception faite de leur dépréciation et usure normales par suite de l’usage qui en est
+fait.
+9.2 Perfectionnement actif et passif
+(a) Chaque Membre autorisera, ainsi qu’il est prévu dans ses lois et réglementations, le perfectionnement actif et passif de marchandises. Les marchandises
+autorisées pour perfectionnement passif pourront être réimportées en exonération totale ou partielle des droits et taxes d’importation conformément aux
+lois et réglementations du Membre.
+(b) Aux fins du présent article, l’expression «perfectionnement actif» s’entend
+de la procédure douanière dans le cadre de laquelle certaines marchandises
+peuvent être admises sur le territoire douanier d’un Membre, en suspension
+totale ou partielle sous condition des droits et taxes d’importation, ou avec
+admissibilité au bénéfice d’une ristourne de droits, pour autant qu’elles sont
+destinées à subir une ouvraison, une transformation ou une réparation et à
+être ultérieurement exportées.
+(c) Aux fins du présent article, l’expression «perfectionnement passif» s’entend
+de la procédure douanière dans le cadre de laquelle des marchandises qui se
+trouvent en libre circulation sur le territoire douanier d’un Membre peuvent
+être exportées temporairement pour subir à l’étranger une ouvraison, une
+transformation ou une réparation et pour être ensuite réimportées.
+Art. 11
+
+Liberté de transit
+
+1. Les réglementations ou formalités relatives au trafic en transit imposées par un
+Membre:
+
+344
+
+Institution de l’OMC. Ac.
+
+0.632.20
+
+(a) ne seront pas maintenues si les circonstances ou les objectifs qui ont motivé
+leur adoption ont cessé d’exister ou ont changé de telle sorte qu’il est possible d’y répondre d’une manière moins restrictive pour le commerce et
+raisonnablement disponible;
+(b) ne seront pas appliquées de façon à constituer une restriction déguisée au trafic en transit.
+2. Le trafic en transit ne sera pas subordonné au recouvrement de redevances ou
+d’impositions imposées en ce qui concerne le transit, à l’exception des frais de
+transport ou des redevances ou impositions qui correspondent aux dépenses administratives occasionnées par le transit ou au coût des services rendus.
+3. Les Membres ne chercheront pas à prendre, ne prendront ni ne maintiendront de
+mesure d’autolimitation ou toute autre mesure semblable concernant le trafic en
+transit. Cela est sans préjudice des réglementations nationales et arrangements
+bilatéraux ou multilatéraux existants et futurs relatifs à la réglementation du transport et compatibles avec les règles de l’OMC.
+4. Chaque Membre accordera aux produits qui transiteront par le territoire de tout
+autre Membre un traitement non moins favorable que celui qui serait accordé à ces
+produits s’ils étaient transportés de leur lieu d’origine à leur lieu de destination sans
+passer par le territoire de cet autre Membre.
+5. Les Membres sont encouragés à mettre à disposition, dans les cas où cela sera
+réalisable, une infrastructure physiquement distincte (comme des voies, des postes
+d’amarrage et autres) pour le trafic en transit.
+6. Les formalités, prescriptions en matière de documents requis et contrôles douaniers relatifs au trafic en transit ne seront pas plus contraignants qu’il n’est nécessaire pour:
+(a) identifier les marchandises, et
+(b) assurer le respect des prescriptions en matière de transit.
+7. Une fois que les marchandises auront fait l’objet d’une procédure de transit et
+auront été autorisées à être acheminées à partir du point d’origine situé sur le territoire d’un Membre, elles ne seront pas soumises à des impositions douanières ni à
+des retards ou restrictions non nécessaires jusqu’à ce que le transit au point de destination sur le territoire du Membre soit achevé.
+8. Les Membres n’appliqueront pas aux marchandises en transit de règlements
+techniques ni de procédures d’évaluation de la conformité au sens de l’Accord sur
+les obstacles techniques au commerce.
+9 Les Membres permettront et prévoiront le dépôt et le traitement préalables des
+documents et données relatifs au transit avant l’arrivée des marchandises.
+10. Une fois que le trafic en transit sera arrivé au bureau de douane par lequel il doit
+quitter le territoire d’un Membre, ce bureau mettra fin à l’opération de transit dans
+les moindres délais si les prescriptions en matière de transit ont été remplies.
+
+345
+
+0.632.20
+
+Tarifs douaniers
+
+11. Dans les cas où un Membre exigera une garantie sous la forme d’une caution,
+d’un dépôt ou d’un autre instrument monétaire ou non monétaire211 approprié pour
+le trafic en transit, cette garantie permettra seulement de s’assurer que les prescriptions découlant dudit trafic en transit sont respectées.
+12. Une fois que le Membre aura déterminé qu’il a été satisfait à ses prescriptions
+en matière de transit, la garantie sera libérée sans retard.
+13. Chaque Membre permettra, d’une manière compatible avec ses lois et réglementations, des garanties globales incluant des transactions multiples pour les mêmes
+opérateurs ou le renouvellement des garanties sans libération pour les expéditions
+ultérieures.
+14. Chaque Membre mettra à la disposition du public les renseignements pertinents
+qu’il utilise pour fixer la garantie, y compris les garanties couvrant les transactions
+uniques et, dans les cas où cela sera applicable, les garanties couvrant les transactions multiples.
+15. Chaque Membre pourra exiger le recours au convoyage douanier ou à l’escorte
+douanière pour le trafic en transit, uniquement dans des circonstances présentant des
+risques élevés ou lorsque l’utilisation de garanties ne permet pas d’assurer le respect
+des lois et réglementations douanières. Les règles générales applicables au convoyage douanier ou à l’escorte douanière seront publiées conformément à l’article
+premier.
+16. Les Membres s’efforceront de coopérer et de coordonner leurs activités en vue
+de renforcer la liberté de transit. Cette coopération et cette coordination pourront
+inclure, mais non exclusivement, une entente sur:
+(a) les impositions;
+(b) les formalités et les prescriptions juridiques, et
+(c) le fonctionnement pratique des régimes de transit.
+17. Chaque Membre s’efforcera de désigner un coordonnateur national du transit
+auquel pourront être adressées toutes les demandes d’information et propositions
+émanant d’autres Membres au sujet du bon fonctionnement des opérations de transit.
+Art. 12
+
+Coopération douanière
+
+1 Mesures favorisant le respect des exigences et la coopération
+1.1 Les Membres conviennent qu’il est important de faire en sorte que les négociants connaissent leurs obligations en matière de respect des exigences, d’encourager le respect volontaire pour permettre aux importateurs, dans des circonstances
+appropriées, d’effectuer eux-mêmes des rectifications sans pénalité, et d’appliquer
+
+211
+
+346
+
+Rien dans cette disposition n’empêchera un Membre de maintenir des procédures existantes en vertu desquelles le moyen de transport peut être utilisé comme une garantie pour
+le trafic en transit.
+
+Institution de l’OMC. Ac.
+
+0.632.20
+
+des mesures visant à assurer le respect des exigences pour prendre des mesures plus
+strictes à l’encontre des négociants qui ne respectent pas ces exigences.212
+1.2 Les Membres sont encouragés à échanger des renseignements sur les meilleures
+pratiques en matière de gestion du respect des exigences en matière douanière, y
+compris par l’intermédiaire du Comité. Les Membres sont encouragés à coopérer en
+ce qui concerne les orientations techniques ou l’assistance et le soutien pour le
+renforcement des capacités aux fins de l’administration des mesures visant à assurer
+le respect des exigences et pour le renforcement de l’efficacité de ces mesures.
+2 Échange de renseignements
+2.1 Sur demande et sous réserve des dispositions du présent article, les Membres
+échangeront les renseignements mentionnés au par. 6.1 b) et/ou 6.1 c) aux fins de la
+vérification d’une déclaration d’importation ou d’exportation dans des cas déterminés où il y a des motifs raisonnables de douter de la véracité ou de l’exactitude de
+la déclaration.
+2.2 Chaque Membre notifiera au Comité les coordonnées de son point de contact
+pour l’échange de ces renseignements.
+3 Vérification
+Un Membre présentera une demande de renseignements uniquement après avoir
+mené à bien les procédures appropriées de vérification d’une déclaration d’importation ou d’exportation et après avoir inspecté les documents pertinents disponibles.
+4 Demande
+4.1 Le Membre demandeur présentera au Membre auquel la demande est adressée
+une demande écrite, sur papier ou sous forme électronique, dans une langue officielle de l’OMC ou une autre langue mutuellement convenue, indiquant:
+(a) la question dont il s’agit, y compris, dans les cas où cela sera approprié et
+lorsqu’il existera, le numéro identifiant la déclaration d’exportation correspondant à la déclaration d’importation en question;
+(b) les fins auxquelles le Membre demandeur souhaite obtenir les renseignements ou les documents, ainsi que les noms et coordonnées des personnes
+auxquelles se rapporte la demande, si ces renseignements sont connus;
+(c) si le Membre auquel la demande est adressée l’exige et dans les cas où cela
+sera approprié, la confirmation213 de la vérification;
+(d) les renseignements ou documents spécifiques demandés;
+(e) l’identité du bureau qui est à l’origine de la demande;
+
+212
+
+L’objectif général est de réduire la fréquence des cas de non-respect et donc la nécessité
+d’échanger des renseignements pour faire respecter les exigences.
+213 Cela pourra inclure les renseignements pertinents se rapportant à la vérification effectuée
+au titre du par. 3. Le niveau de protection et de confidentialité qui s’appliquera à ces
+renseignements sera celui spécifié par le Membre effectuant la vérification.
+
+347
+
+0.632.20
+
+Tarifs douaniers
+
+(f) une référence aux dispositions du droit interne et du système juridique du
+Membre demandeur qui régissent la collecte, la protection, l’utilisation, la
+divulgation, la conservation et la destruction des renseignements confidentiels et des données personnelles.
+4.2 Si le Membre demandeur n’est pas en mesure de respecter les dispositions de
+l’un quelconque des alinéas du par. 4.1, il le précisera dans sa demande.
+5 Protection et confidentialité
+5.1 Sous réserve du paragraphe 5.2, le Membre demandeur:
+(a) gardera strictement confidentiels tous les renseignements ou documents
+fournis par le Membre auquel la demande est adressée et leur accordera au
+moins le même niveau de protection et de confidentialité que celui qui est
+accordé en vertu du droit interne et du système juridique du Membre auquel
+la demande est adressée, tel qu’il est décrit par celui-ci conformément aux
+dispositions du par. 6.1 (b) ou 6.1 (c);
+(b) fournira les renseignements ou documents uniquement aux autorités douanières chargées de la question dont il s’agit et utilisera ces renseignements
+ou documents uniquement aux fins indiquées dans la demande, à moins que
+le Membre auquel la demande est adressée n’en convienne autrement par
+écrit;
+(c) ne divulguera pas les renseignements ou documents sans l’autorisation écrite
+spécifique du Membre auquel la demande est adressée;
+(d) n’utilisera pas de renseignements ou documents non vérifiés fournis par le
+Membre auquel la demande est adressée comme élément déterminant permettant de lever le doute dans des circonstances données;
+(e) respectera les conditions définies pour un cas spécifique par le Membre
+auquel la demande est adressée en ce qui concerne la conservation et la
+destruction des renseignements ou documents confidentiels et des données
+personnelles, et
+(f) sur demande, informera le Membre auquel la demande est adressée des décisions et actions menées au sujet de la question dont il s’agit sur la base des
+renseignements ou documents fournis.
+5.2 Compte tenu de son droit interne et de son système juridique, un Membre demandeur pourra ne pas être en mesure de respecter l’un quelconque des alinéas du
+par. 5.1. Si c’est le cas, le Membre demandeur le précisera dans sa demande.
+5.3 Le Membre auquel la demande est adressée accordera à toute demande et à tout
+renseignement se rapportant à la vérification reçus au titre du paragraphe 4 au moins
+le même niveau de protection et de confidentialité que celui qu’il accorde à ses
+propres renseignements semblables.
+6 Fourniture de renseignements
+6.1 Sous réserve des dispositions du présent article et dans les moindres délais, le
+Membre auquel la demande est adressée:
+
+348
+
+Institution de l’OMC. Ac.
+
+0.632.20
+
+(a) répondra par écrit, sur papier ou sous forme électronique;
+(b) fournira les renseignements spécifiques mentionnés dans la déclaration
+d’importation ou d’exportation, ou la déclaration, dans la mesure où ils
+seront disponibles, ainsi qu’une description du niveau de protection et de
+confidentialité requis du Membre demandeur;
+(c) sur demande, fournira les renseignements spécifiques mentionnés dans les
+documents ci-après, ou les documents, présentés à l’appui de la déclaration
+d’importation ou d’exportation, dans la mesure où ils seront disponibles: facture commerciale, liste de colisage, certificat d’origine et connaissement, tels
+qu’ils ont été présentés, sur papier ou sous forme électronique, ainsi qu’une
+description du niveau de protection et de confidentialité requis du Membre
+demandeur;
+(d) confirmera que les documents fournis sont des copies conformes;
+(e) fournira les renseignements ou répondra par d’autres moyens à la demande,
+dans la mesure du possible, dans un délai de 90 jours à compter de la date de
+la demande.
+6.2 Le Membre auquel la demande est adressée pourra exiger en vertu de son droit
+interne et de son système juridique, avant la fourniture des renseignements, l’assurance que les renseignements spécifiques ne seront pas utilisés comme éléments de
+preuve dans des enquêtes pénales, des procédures judiciaires ou des procédures
+autres que douanières sans son autorisation écrite spécifique. Si le Membre demandeur n’est pas en mesure de respecter cette prescription, il devrait le préciser au
+Membre auquel la demande est adressée.
+7 Report de la réponse ou refus de répondre à une demande
+7.1 Un Membre auquel une demande est adressée pourra reporter sa réponse ou
+refuser de répondre à une partie ou à la totalité d’une demande de renseignements et
+en indiquera les raisons au Membre demandeur dans les cas où:
+(a) la demande serait contraire à l’intérêt public tel qu’il est inscrit dans le droit
+interne et le système juridique du Membre auquel la demande est adressée;
+(b) son droit interne et son système juridique empêchent la diffusion de renseignements. Dans ce cas, il fournira au Membre demandeur une copie de la
+référence spécifique pertinente;
+(c) la fourniture des renseignements ferait obstacle à l’application des lois ou
+interférerait d’une autre manière avec une enquête, des poursuites ou une
+procédure administratives ou judiciaires en cours;
+(d) le consentement de l’importateur ou de l’exportateur est requis par son droit
+interne et son système juridique qui régissent la collecte, la protection,
+l’utilisation, la divulgation, la conservation et la destruction des renseignements confidentiels ou des données personnelles et ce consentement n’est
+pas donné, ou
+
+349
+
+0.632.20
+
+Tarifs douaniers
+
+(e) la demande de renseignements est reçue après l’expiration de la prescription
+juridique du Membre auquel la demande est adressée relative à la conservation des documents.
+7.2 Dans les circonstances prévues aux par. 4.2, 5.2 ou 6.2, l’exécution d’une telle
+demande sera laissée à la discrétion du Membre auquel la demande est adressée.
+8 Réciprocité
+Si le Membre demandeur estime qu’il ne serait pas en mesure de répondre à une
+demande semblable présentée par le Membre auquel elle est adressée, ou s’il n’a pas
+encore mis en œuvre le présent article, il l’indiquera dans sa demande. L’exécution
+d’une telle demande sera laissée à la discrétion du Membre auquel la demande est
+adressée.
+9 Charge administrative
+9.1 Le Membre demandeur tiendra compte des ressources requises et des coûts qui
+résultent pour le Membre auquel la demande est adressée pour une réponse aux
+demandes de renseignements. Le Membre demandeur examinera la proportionnalité
+entre son intérêt financier à présenter sa demande et les efforts à consentir par le
+Membre auquel la demande est adressée pour fournir les renseignements.
+9.2 Si un Membre auquel une demande est adressée reçoit un nombre ingérable de
+demandes de renseignements ou une demande de renseignements d’une portée
+ingérable de la part d’un ou de plusieurs Membre(s) demandeur(s) et qu’il ne peut
+pas répondre à ces demandes dans un délai raisonnable, il pourra demander à l’un ou
+à plusieurs des Membres demandeurs d’établir un ordre de priorité en vue de convenir d’une limite réalisable compte tenu des ressources dont il dispose. En l’absence
+d’une approche mutuellement convenue, l’exécution de telles demandes sera laissée
+à la discrétion du Membre auquel la demande est adressée sur la base de l’ordre de
+priorité qu’il aura lui-même établi.
+10 Limitations
+Le Membre auquel la demande est adressée ne sera pas tenu:
+(a) de modifier le modèle de ses déclarations ou ses procédures d’importation
+ou d’exportation;
+(b) de demander des documents autres que ceux qui ont été présentés avec la déclaration d’importation ou d’exportation et qui sont mentionnés au
+par. 6.1 (c);
+(c) de faire des recherches pour obtenir les renseignements;
+(d) de modifier la durée pendant laquelle les renseignements sont conservés;
+(e) d’utiliser des documents sur papier dans les cas où la forme électronique a
+déjà été adoptée;
+(f) de traduire les renseignements;
+(g) de vérifier l’exactitude des renseignements, ou
+
+350
+
+Institution de l’OMC. Ac.
+
+0.632.20
+
+(h) de fournir des renseignements qui porteraient préjudice aux intérêts commerciaux légitimes de certaines entreprises publiques ou privées.
+11 Utilisation ou divulgation non autorisée
+11.1 En cas de violation des conditions d’utilisation ou de divulgation des renseignements échangés au titre du présent article, le Membre demandeur qui aura reçu
+les renseignements communiquera dans les moindres délais au Membre auquel la
+demande est adressée qui aura fourni les renseignements les détails concernant cette
+utilisation ou cette divulgation non autorisée et il:
+(a) prendra les mesures nécessaires pour remédier à cette violation;
+(b) prendra les mesures nécessaires, pour empêcher toute violation à l’avenir, et
+(c) notifiera au Membre auquel la demande est adressée les mesures prises au
+titre des al. (a) et (b).
+11.2 Le Membre auquel la demande est adressée pourra suspendre ses obligations à
+l’égard du Membre demandeur au titre du présent article jusqu’à ce que les mesures
+prévues au par. 11.1 soient prises.
+12 Accords bilatéraux et régionaux
+12.1 Rien dans le présent article n’empêchera un Membre de conclure ou de maintenir un accord bilatéral, plurilatéral ou régional aux fins du partage ou de l’échange
+de données et renseignements douaniers, y compris par des moyens sûrs et rapides,
+par exemple de façon automatique ou avant l’arrivée de l’envoi.
+12.2 Rien dans le présent article ne sera interprété comme modifiant ou affectant les
+droits ou obligations des Membres au titre de tels accords bilatéraux, plurilatéraux
+ou régionaux, ni comme régissant l’échange de données et renseignements douaniers
+au titre d’autres accords de ce type.
+
+Section II
+Dispositions relatives au traitement spécial et différencié pour les pays
+en développement membres et les pays les moins avancés membres
+Art. 13
+
+Principes généraux
+
+1. Les dispositions des art. 1 à 12 du présent Accord seront mises en œuvre par les
+pays en développement Membres et les pays les moins avancés Membres conformément à la présente section, qui est fondée sur les modalités convenues à
+l’Annexe D de l’Accord-cadre de juillet 2004 (WT/L/579) et au par. 33 et à
+l’Annexe E de la Déclaration ministérielle de Hong Kong (WT/MIN(05)/DEC).
+2. Une assistance et un soutien pour le renforcement des capacités214 devraient être
+fournis pour aider les pays en développement Membres et les pays les moins avan214
+
+Aux fins du présent Accord, «une assistance et un soutien pour le renforcement des
+capacités» pourront prendre la forme de la fourniture d’une assistance technique ou financière ou toute autre forme mutuellement convenue.
+
+351
+
+0.632.20
+
+Tarifs douaniers
+
+cés Membres à mettre en œuvre les dispositions du présent Accord, conformément à
+leur nature et à leur portée. L’étendue et le moment de la mise en œuvre des dispositions du présent Accord seront liés aux capacités de mise en œuvre des pays en
+développement Membres et des pays les moins avancés Membres. Dans les cas où
+un pays en développement Membre ou un pays moins avancé Membre continuera de
+ne pas avoir la capacité nécessaire, la mise en œuvre de la (des) disposition(s) concernée(s) ne sera pas exigée jusqu’à ce que cette capacité de mise en œuvre ait été
+acquise.
+3. Les pays les moins avancés Membres ne seront tenus de contracter des engagements que dans la mesure compatible avec les besoins du développement, des finances et du commerce de chacun d’entre eux ou avec leurs capacités administratives et
+institutionnelles.
+4. Les présents principes seront appliqués au moyen des dispositions figurant dans
+la section II.
+Art. 14
+
+Catégories de dispositions
+
+1. Il y a trois catégories de dispositions:
+(a) La catégorie A contient les dispositions qu’un pays en développement
+Membre ou un pays moins avancé Membre désignera pour mise en œuvre au
+moment de l’entrée en vigueur du présent Accord, ou dans le cas d’un pays
+moins avancé Membre dans un délai d’un an après l’entrée en vigueur, ainsi
+qu’il est prévu à l’art. 15.
+(b) La catégorie B contient les dispositions qu’un pays en développement
+Membre ou un pays moins avancé Membre désignera pour mise en œuvre à
+une date postérieure à une période de transition suivant l’entrée en vigueur
+du présent Accord, ainsi qu’il est prévu à l’art. 16.
+(c) La catégorie C contient les dispositions qu’un pays en développement
+Membre ou un pays moins avancé Membre désignera pour mise en œuvre à
+une date postérieure à une période de transition suivant l’entrée en vigueur
+du présent Accord et exigeant l’acquisition de la capacité de mise en œuvre
+grâce à la fourniture d’une assistance et d’un soutien pour le renforcement
+des capacités, ainsi qu’il est prévu à l’art. 16.
+2. Chaque pays en développement et pays moins avancé Membre désignera
+lui-même, individuellement, les dispositions qu’il inclura dans chacune des catégories A, B et C.
+Art. 15
+
+Notification et mise en œuvre de la catégorie A
+
+1. Dès l’entrée en vigueur du présent Accord, chaque pays en développement
+Membre mettra en œuvre ses engagements de la catégorie A. Ces engagements
+désignés comme relevant de la catégorie A feront ainsi partie intégrante du présent
+Accord.
+2. Un pays moins avancé Membre pourra notifier au Comité les dispositions qu’il
+aura désignées comme relevant de la catégorie A jusqu’à un an après l’entrée en
+352
+
+Institution de l’OMC. Ac.
+
+0.632.20
+
+vigueur du présent Accord. Les engagements désignés comme relevant de la catégorie A de chaque pays moins avancé Membre feront ainsi partie intégrante du
+présent Accord.
+Art. 16
+
+Notification des dates définitives pour la mise en œuvre de la
+catégorie B et de la catégorie C
+
+1. Pour ce qui est des dispositions qu’il n’aura pas désignées comme relevant de la
+catégorie A, un pays en développement Membre pourra différer la mise en œuvre
+conformément au processus indiqué dans le présent article.
+Catégorie B pour les pays en développement Membres
+(a) Dès l’entrée en vigueur du présent Accord, chaque pays en développement
+Membre notifiera au Comité les dispositions qu’il aura désignées comme
+relevant de la catégorie B et ses dates indicatives correspondantes pour la
+mise en œuvre.215
+(b) Au plus tard un an après l’entrée en vigueur du présent Accord, chaque pays
+en développement Membre notifiera au Comité ses dates définitives pour la
+mise en œuvre des dispositions qu’il aura désignées comme relevant de la
+catégorie B. Si un pays en développement Membre, avant l’expiration de ce
+délai, estime qu’il a besoin d’un délai additionnel pour notifier ses dates
+définitives, il pourra demander que le Comité prolonge la période suffisamment pour pouvoir notifier ses dates.
+Catégorie C pour les pays en développement Membres
+(c) Dès l’entrée en vigueur du présent Accord, chaque pays en développement
+Membre notifiera au Comité les dispositions qu’il aura désignées comme
+relevant de la catégorie C et ses dates indicatives correspondantes pour la
+mise en œuvre. À des fins de transparence, les notifications présentées incluront des renseignements sur l’assistance et le soutien pour le renforcement
+des capacités dont le Membre aura besoin pour la mise en œuvre.216
+(d) Dans un délai de un an suivant l’entrée en vigueur du présent Accord, les
+pays en développement Membres et les Membres donateurs pertinents,
+compte tenu des arrangements existants déjà en place, des notifications présentées au titre du par. 1 de l’art. 22 et des renseignements présentés au titre
+de l’al. (c), fourniront au Comité des renseignements sur les arrangements
+maintenus ou conclus qui seront nécessaires pour la fourniture d’une assistance et d’un soutien pour le renforcement des capacités visant à permettre la
+
+215
+
+Les notifications présentées pourront aussi inclure les autres renseignements que le
+Membre notifiant jugera appropriés. Les Membres sont encouragés à fournir des renseignements sur l’entité ou l’organisme interne chargé de la mise en œuvre.
+216 Les Membres pourront aussi inclure des renseignements sur les plans ou projets nationaux
+de mise en œuvre en matière de facilitation des échanges, sur l’entité ou l’organisme
+interne chargé de la mise en œuvre, et sur les donateurs avec lesquels ils auront éventuellement mis en place un arrangement pour la fourniture d’une assistance.
+
+353
+
+0.632.20
+
+Tarifs douaniers
+
+mise en œuvre de la catégorie C.217 Le pays en développement Membre participant informera dans les moindres délais le Comité de tels arrangements.
+Le Comité invitera aussi les donateurs non Membres à fournir des renseignements sur les arrangements existants ou conclus.
+(e) Dans un délai de 18 mois à compter de la date de communication des renseignements mentionnée à l’al. (d), les Membres donateurs et les pays en développement Membres respectifs informeront le Comité des progrès concernant la fourniture de l’assistance et du soutien pour le renforcement des
+capacités. Chaque pays en développement Membre notifiera en même temps
+sa liste de dates définitives pour la mise en œuvre.
+2. Pour ce qui est des dispositions qu’un pays moins avancé Membre n’aura pas
+désignées comme relevant de la catégorie A, les pays les moins avancés Membres
+pourront différer la mise en œuvre conformément au processus indiqué dans le
+présent article.
+Catégorie B pour les pays les moins avancés Membres
+(a) Au plus tard un an après l’entrée en vigueur du présent Accord, un pays
+moins avancé Membre notifiera au Comité ses dispositions de la catégorie B
+et pourra notifier ses dates indicatives correspondantes pour la mise en
+œuvre de ces dispositions, en tenant compte des flexibilités maximales
+ménagées aux pays les moins avancés Membres.
+(b) Au plus tard deux ans après la date de la notification mentionnée à l’al. (a),
+chaque pays moins avancé Membre présentera une notification au Comité
+pour confirmer les dispositions qu’il aura désignées et les dates pour la mise
+en œuvre. Si un pays moins avancé Membre, avant l’expiration de ce délai,
+estime qu’il a besoin d’un délai additionnel pour notifier ses dates définitives, il pourra demander que le Comité prolonge la période suffisamment
+pour pouvoir notifier ses dates.
+Catégorie C pour les pays les moins avancés Membres
+(c) À des fins de transparence et pour faciliter les arrangements avec les donateurs, un an après l’entrée en vigueur du présent Accord, chaque pays moins
+avancé Membre notifiera au Comité les dispositions qu’il aura désignées
+comme relevant de la catégorie C, en tenant compte des flexibilités maximales ménagées aux pays les moins avancés Membres.
+(d) Un an après la date mentionnée à l’al. (c), les pays les moins avancés
+Membres notifieront des renseignements sur l’assistance et le soutien pour le
+renforcement des capacités dont le Membre aura besoin pour la mise en
+œuvre.218
+217
+
+Ces arrangements seront conclus suivant des modalités mutuellement convenues, au
+niveau bilatéral ou par l’intermédiaire des organisations internationales appropriées,
+conformément au par. 3 de l’art. 21.
+218 Les Membres pourront aussi inclure des renseignements sur les plans ou projets nationaux
+de mise en œuvre en matière de facilitation des échanges, sur l’entité ou l’organisme
+interne chargé de la mise en œuvre, et sur les donateurs avec lesquels ils auront éventuellement mis en place un arrangement pour la fourniture d’une assistance.
+
+354
+
+Institution de l’OMC. Ac.
+
+0.632.20
+
+(e) Au plus tard deux ans après la notification prévue à l’al. (d), les pays les
+moins avancés Membres et les Membres donateurs pertinents, en tenant
+compte des renseignements présentés au titre de l’al. (d), fourniront au
+Comité des renseignements sur les arrangements maintenus ou conclus qui
+seront nécessaires pour la fourniture d’une assistance et d’un soutien pour le
+renforcement des capacités visant à permettre la mise en œuvre de la catégorie C.219 Le pays moins avancé Membre participant informera dans les
+moindres délais le Comité de tels arrangements. Le pays moins avancé
+Membre notifiera en même temps ses dates indicatives pour la mise en
+œuvre des engagements de la catégorie C correspondants couverts par les
+arrangements en matière d’assistance et de soutien. Le Comité invitera aussi
+les donateurs non Membres à fournir des renseignements sur les arrangements existants et conclus.
+(f) Au plus tard 18 mois à compter de la date de fourniture des renseignements
+mentionnée à l’al. e), les Membres donateurs pertinents et les pays les moins
+avancés Membres respectifs informeront le Comité des progrès concernant la
+fourniture de l’assistance et du soutien pour le renforcement des capacités.
+Chaque pays moins avancé Membre notifiera en même temps au Comité sa
+liste de dates définitives pour la mise en œuvre.
+3. Les pays en développement Membres et les pays les moins avancés Membres
+ayant des difficultés à communiquer les dates définitives pour la mise en œuvre dans
+les délais indiqués aux par. 1 et 2, faute de soutien d’un donateur ou en raison de
+l’absence de progrès concernant la fourniture de l’assistance et du soutien pour le
+renforcement des capacités, devraient notifier ces difficultés au Comité le plus tôt
+possible avant l’expiration de ces délais. Les Membres conviennent de coopérer pour
+aider à faire face à ces difficultés, en tenant compte des circonstances particulières et
+des problèmes spéciaux du Membre concerné. Le Comité mènera, selon qu’il sera
+approprié, une action pour faire face à ces difficultés, y compris, dans les cas où cela
+sera nécessaire, en prolongeant les délais pour la notification des dates définitives
+par le Membre concerné.
+4. Trois mois avant l’expiration du délai mentionné aux al. 1 (b) ou (e), ou, dans le
+cas d’un pays moins avancé Membre, aux al. 2 (b) ou (f), le Secrétariat adressera un
+rappel à un Membre si celui-ci n’a pas notifié de date définitive pour la mise en
+œuvre des dispositions qu’il aura désignées comme relevant de la catégorie B ou C.
+Si le Membre n’invoque pas le par. 3 ou, dans le cas d’un pays en développement
+Membre, l’al. 1 (b) ou, dans le cas d’un pays moins avancé Membre, l’al. 2 (b), en
+vue d’une prolongation du délai et ne notifie toujours pas de date définitive pour la
+mise en œuvre, il mettra en œuvre les dispositions dans un délai de un an après
+l’expiration du délai mentionné aux al. 1 (b) ou (e) ou, dans le cas d’un pays moins
+avancé Membre, aux al. 2 (b) ou (f), ou le délai prolongé en vertu du par. 3.
+5. Au plus tard 60 jours après les dates pour la notification des dates définitives
+pour la mise en œuvre des dispositions de la catégorie B et de la catégorie C con219
+
+Ces arrangements seront conclus suivant des modalités mutuellement convenues, au
+niveau bilatéral ou par l’intermédiaire des organisations internationales appropriées,
+conformément au par. 3 de l’art. 21.
+
+355
+
+0.632.20
+
+Tarifs douaniers
+
+formément aux par. 1, 2 ou 3, le Comité prendra note des annexes contenant les
+dates définitives de chaque Membre pour la mise en œuvre des dispositions de la
+catégorie B et de la catégorie C, y compris toutes dates fixées conformément au
+par. 4, ces annexes faisant ainsi partie intégrante du présent Accord.
+Art. 17
+
+Mécanisme d’avertissement rapide: report des dates de mise en
+œuvre pour les dispositions des catégories B et C
+
+1. (a) Un pays en développement Membre ou un pays moins avancé Membre qui
+considérera qu’il a des difficultés à mettre en œuvre une disposition qu’il
+aura désignée comme relevant de la catégorie B ou de la catégorie C pour la
+date définitive fixée conformément aux al. 1 (b) ou (e) de l’art. 16 ou, dans
+le cas d’un pays moins avancé Membre, aux al. 2 (b) ou (f) de l’art. 16,
+devrait présenter une notification au Comité. Les pays en développement
+Membres présenteront une notification au Comité au plus tard 120 jours
+avant la date d’expiration de la période de mise en œuvre. Les pays les
+moins avancés Membres présenteront une notification au Comité au plus
+tard 90 jours avant cette date.
+(b) La notification au Comité indiquera la nouvelle date pour laquelle le pays en
+développement Membre ou le pays moins avancé Membre compte pouvoir
+mettre en œuvre la disposition en question. La notification indiquera également les raisons du retard attendu dans la mise en œuvre. Ces raisons pourront inclure un besoin d’assistance et de soutien pour le renforcement des
+capacités qui n’aurait pas été prévu ou une assistance et un soutien additionnels pour aider à renforcer les capacités.
+2. Dans les cas où une demande de délai additionnel présentée par un pays en développement Membre pour la mise en œuvre ne dépassera pas 18 mois ou qu’une
+demande de délai additionnel présentée par un pays moins avancé Membre ne
+dépassera pas trois ans, le Membre demandeur sera admis à bénéficier de ce délai
+additionnel sans autre action du Comité.
+3. Dans les cas où un pays en développement ou un pays moins avancé Membre
+considérera qu’il a besoin d’une première prolongation plus longue que celle qui est
+prévue au par. 2 ou d’une deuxième prolongation, ou d’une prolongation ultérieure,
+il présentera au Comité une demande à cet effet contenant les renseignements mentionnés à l’al. 1 (b) au plus tard 120 jours dans le cas d’un pays en développement
+Membre et 90 jours dans le cas d’un pays moins avancé Membre avant la date
+définitive initiale d’expiration de la période de mise en œuvre ou d’expiration de la
+période de mise en œuvre ultérieurement prolongée.
+4. Le Comité examinera avec compréhension la possibilité d’accéder aux demandes
+de prolongation en tenant compte des circonstances spécifiques du Membre présentant la demande. Ces circonstances pourront inclure des difficultés et des retards
+dans l’obtention d’une assistance et d’un soutien pour le renforcement des capacités.
+
+356
+
+Institution de l’OMC. Ac.
+
+Art. 18
+
+0.632.20
+
+Mise en œuvre de la catégorie B et de la catégorie C
+
+1. Conformément au par. 2 de l’art. 13, si un pays en développement Membre ou un
+pays moins avancé Membre, après avoir mené à bien les procédures énoncées aux
+par. 1 ou 2 de l’art. 16 et à l’art. 17, et dans les cas où une prolongation demandée
+n’aura pas été accordée ou dans les cas où le pays en développement Membre ou le
+pays moins avancé Membre se trouve autrement confronté à des circonstances
+imprévues qui empêchent qu’une prolongation soit accordée au titre de l’art. 17,
+détermine lui-même que sa capacité à mettre en œuvre une disposition relevant de la
+catégorie C demeure insuffisante, ce Membre notifiera au Comité son incapacité à
+mettre en œuvre la disposition pertinente.
+2. Le Comité établira un groupe d’experts immédiatement, et, en tout état de cause,
+dans un délai de 60 jours au plus après que le Comité aura reçu la notification du
+pays en développement Membre ou pays moins avancé Membre pertinent. Le
+Groupe d’experts examinera la question et adressera une recommandation au Comité
+dans les 120 jours suivant sa composition.
+3. Le Groupe d’experts sera composé de cinq personnes indépendantes qui seront
+hautement qualifiées dans les domaines de la facilitation des échanges et de l’assistance et du soutien pour le renforcement des capacités. La composition du Groupe
+d’experts garantira l’équilibre entre ressortissants de pays en développement et de
+pays développés Membres. Dans les cas où un pays moins avancé Membre sera
+concerné, le Groupe d’experts comprendra au moins un ressortissant d’un pays
+moins avancé Membre. Si le Comité ne peut s’entendre sur la composition du
+Groupe d’experts dans les 20 jours suivant son établissement, le Directeur général,
+en consultation avec le Président du Comité, déterminera la composition du Groupe
+d’experts suivant les termes du présent paragraphe.
+4. Le Groupe d’experts examinera la détermination faite par le Membre lui-même
+concernant l’insuffisance de capacité et adressera une recommandation au Comité.
+Lorsqu’il examinera la recommandation du Groupe d’experts concernant un pays
+moins avancé Membre, le Comité mènera, selon qu’il sera approprié, une action qui
+facilitera l’acquisition d’une capacité de mise en œuvre durable.
+5. Le Membre ne fera pas l’objet de procédures au titre du Mémorandum d’accord
+sur le règlement des différends à ce sujet depuis le moment où le pays en développement Membre notifiera au Comité son incapacité à mettre en œuvre la disposition
+pertinente et jusqu’à la première réunion du Comité après qu’il aura reçu la recommandation du Groupe d’experts. À cette réunion, le Comité examinera la recommandation du Groupe d’experts. Pour un pays moins avancé Membre, les procédures
+au titre du Mémorandum d’accord sur le règlement des différends ne s’appliqueront
+pas pour la disposition concernée à compter de la date à laquelle il aura notifié au
+Comité son incapacité à mettre en œuvre la disposition et jusqu’à ce que le Comité
+prenne une décision à ce sujet, ou, si cette période est plus courte, pendant les
+24 mois suivant la date de la première réunion du Comité mentionnée ci-dessus.
+6. Dans les cas où un pays moins avancé Membre ne sera plus capable de mettre en
+œuvre un engagement de la catégorie C, il pourra en informer le Comité et suivre les
+procédures énoncées dans le présent article.
+
+357
+
+0.632.20
+Art. 19
+
+Tarifs douaniers
+
+Transfert entre les catégories B et C
+
+1. Les pays en développement Membres et les pays les moins avancés Membres qui
+auront notifié les dispositions relevant des catégories B et C pourront transférer des
+dispositions d’une catégorie à l’autre en présentant une notification au Comité. Dans
+les cas où un Membre proposera de transférer une disposition de la catégorie B à la
+catégorie C, il fournira des renseignements sur l’assistance et le soutien nécessaires
+pour renforcer la capacité.
+2. Dans les cas où un délai additionnel sera requis pour mettre en œuvre une disposition transférée de la catégorie B à la catégorie C, le Membre:
+(a) pourra utiliser les dispositions de l’art. 17, y compris la possibilité d’obtenir
+une prolongation automatique, ou
+(b) pourra demander au Comité d’examiner la demande du Membre visant à
+obtenir un délai additionnel pour mettre en œuvre la disposition et, si nécessaire, une assistance et un soutien pour le renforcement des capacités, y
+compris la possibilité d’un examen et d’une recommandation par le Groupe
+d’experts, conformément à l’art. 18, ou
+(c) devra demander, dans le cas d’un pays moins avancé Membre, l’approbation
+du Comité pour toute nouvelle date de mise en œuvre fixée à plus de quatre
+ans après la date initialement notifiée pour la catégorie B. En outre, un pays
+moins avancé Membre continuera d’avoir recours à l’art. 17. Il est entendu
+qu’une assistance et un soutien pour le renforcement des capacités seront
+requis pour un pays moins avancé Membre opérant un tel transfert.
+Art. 20
+
+Période de grâce pour l’application du mémorandum d’accord sur les
+règles et procédures régissant le règlement des différends
+
+1. Pendant une période de deux ans suivant l’entrée en vigueur du présent Accord,
+les dispositions des art. XXII et XXIII du GATT de 1994, telles qu’elles sont précisées et mises en application par le Mémorandum d’accord sur les règles et procédures régissant le règlement des différends, ne s’appliqueront pas au règlement des
+différends concernant un pays en développement Membre pour ce qui est de toute
+disposition que ce Membre aura désignée comme relevant de la catégorie A.
+2. Pendant une période de six ans suivant l’entrée en vigueur du présent Accord, les
+dispositions des art. XXII et XXIII du GATT de 1994, telles qu’elles sont précisées
+et mises en application par le Mémorandum d’accord sur les règles et procédures
+régissant le règlement des différends, ne s’appliqueront pas au règlement des différends concernant un pays moins avancé Membre pour ce qui est de toute disposition
+que ce Membre aura désignée comme relevant de la catégorie A.
+3. Pendant une période de huit ans suivant la mise en œuvre d’une disposition
+relevant de la catégorie B ou C par un pays moins avancé Membre, les dispositions
+des art. XXII et XXIII du GATT de 1994, telles qu’elles sont précisées et mises en
+application par le Mémorandum d’accord sur les règles et procédures régissant le
+règlement des différends, ne s’appliqueront pas au règlement des différends concernant ce pays moins avancé Membre pour ce qui est de cette disposition.
+
+358
+
+Institution de l’OMC. Ac.
+
+0.632.20
+
+4. Nonobstant la période de grâce pour l’application du Mémorandum d’accord sur
+les règles et procédures régissant le règlement des différends, avant de demander
+l’ouverture de consultations conformément à l’art. XXII ou XXIII du GATT de
+1994, et à tous les stades d’une procédure de règlement des différends concernant
+une mesure d’un pays moins avancé Membre, un Membre accordera une attention
+particulière à la situation spéciale des pays les moins avancés Membres. À cet égard,
+les Membres feront preuve de modération lorsqu’ils soulèveront des questions
+concernant des pays moins avancés Membres au titre du Mémorandum d’accord sur
+les règles et procédures régissant le règlement des différends.
+5. Chaque Membre, si demande lui en est faite, pendant la période de grâce accordée au titre du présent article, ménagera aux autres Membres des possibilités adéquates de discussion au sujet de toute question se rapportant à la mise en œuvre du
+présent Accord.
+Art. 21
+
+Fourniture d’une assistance et d’un soutien pour le renforcement
+des capacités
+
+1. Les Membres donateurs conviennent de faciliter la fourniture d’une assistance et
+d’un soutien pour le renforcement des capacités aux pays en développement
+Membres et aux pays les moins avancés Membres, suivant des modalités mutuellement convenues soit sur le plan bilatéral, soit par l’intermédiaire des organisations
+internationales appropriées. L’objectif est d’aider les pays en développement
+Membres et les pays les moins avancés Membres à mettre en œuvre les dispositions
+de la section I du présent Accord.
+2. Étant donné les besoins particuliers des pays les moins avancés Membres, une
+assistance et un soutien ciblés devraient être fournis à ces pays pour les aider à
+renforcer durablement leur capacité à mettre en œuvre leurs engagements. Par le
+biais des mécanismes de coopération pour le développement pertinents et conformément aux principes d’assistance technique et de soutien pour le renforcement des
+capacités énoncés au par. 3, les partenaires de développement s’efforceront de
+fournir une assistance et un soutien pour le renforcement des capacités dans ce
+domaine d’une manière qui ne compromette pas les priorités existantes en matière de
+développement.
+3. Les Membres s’efforceront d’appliquer les principes ci-après pour la fourniture
+d’une assistance et d’un soutien pour le renforcement des capacités en ce qui concerne la mise en œuvre du présent Accord:
+(a) tenir compte du cadre de développement global des pays et régions bénéficiaires et, dans les cas où cela sera pertinent et approprié, des programmes de
+réforme et d’assistance technique en cours;
+(b) inclure, dans les cas où cela sera pertinent et approprié, des activités visant à
+résoudre les difficultés rencontrées aux niveaux régional et sous-régional et à
+promouvoir l’intégration à ces niveaux;
+(c) faire en sorte que les activités de réforme en cours dans le secteur privé en
+matière de facilitation des échanges soient prises en compte dans les activités d’assistance;
+359
+
+0.632.20
+
+Tarifs douaniers
+
+(d) promouvoir la coordination parmi les Membres, parmi les autres institutions
+pertinentes et entre les uns et les autres, y compris les communautés économiques régionales, afin que l’assistance soit la plus effective possible et
+qu’elle produise un maximum de résultats; à cette fin:
+(i) la coordination, principalement dans le pays ou la région où l’assistance
+doit être fournie, entre Membres partenaires et donateurs, et entre donateurs bilatéraux et multilatéraux, devrait avoir pour but d’éviter les chevauchements et répétitions dans les programmes d’assistance et les
+incohérences dans les activités de réforme, au moyen d’une coordination étroite des interventions en matière d’assistance technique et de
+renforcement des capacités,
+(ii) pour les pays les moins avancés Membres, le Cadre intégré renforcé
+pour l’assistance liée au commerce en faveur des pays les moins avancés devrait faire partie de ce processus de coordination, et
+(iii) les Membres devraient aussi promouvoir une coordination interne entre
+leurs fonctionnaires chargés du commerce et du développement, dans
+les capitales et à Genève, pour la mise en œuvre du présent Accord et
+l’assistance technique.
+(e) encourager l’utilisation des structures de coordination existantes dans les
+pays et les régions, comme les tables rondes et les groupes consultatifs, afin
+de coordonner les activités de mise en œuvre et d’en assurer le suivi, et
+(f) encourager les pays en développement Membres à fournir un renforcement
+des capacités à d’autres pays en développement et pays moins avancés
+Membres et envisager de soutenir de telles activités, dans les cas où cela sera
+possible.
+4. Le Comité tiendra au moins une session spécifique par an pour:
+(a) discuter de tous problèmes relatifs à la mise en œuvre de dispositions ou parties de dispositions du présent Accord;
+(b) examiner les progrès concernant la fourniture d’une assistance et d’un soutien pour le renforcement des capacités pour soutenir la mise en œuvre de
+l’Accord, y compris en ce qui concerne tout pays en développement ou pays
+moins avancé Membre qui n’en bénéficierait pas d’une manière adéquate;
+(c) échanger des données d’expérience et des renseignements sur les programmes d’assistance et de soutien pour le renforcement des capacités et sur
+les programmes de mise en œuvre en cours, y compris les difficultés rencontrées et les succès obtenus;
+(d) examiner les notifications présentées par les donateurs au titre de l’art. 22, et
+(e) examiner le fonctionnement du par. 2.
+Art. 22
+
+Renseignements sur l’assistance et le soutien pour le renforcement
+des capacités devant être présentés au comité
+
+1. Afin de garantir la transparence aux pays en développement Membres et aux pays
+les moins avancés Membres en ce qui concerne la fourniture d’une assistance et d’un
+360
+
+Institution de l’OMC. Ac.
+
+0.632.20
+
+soutien pour le renforcement des capacités pour la mise en œuvre de la section I,
+chaque Membre donateur fournissant une assistance pour la mise en œuvre du présent Accord à des pays en développement Membres et à des pays moins avancés
+Membres présentera au Comité, au moment de l’entrée en vigueur du présent Accord puis chaque année, les renseignements ci-après sur l’assistance et le soutien
+pour le renforcement des capacités au titre desquels il a effectué des décaissements
+au cours des 12 mois précédents, et s’est engagé à effectuer des décaissements au
+cours des 12 mois suivants dans les cas où ces renseignements seront disponibles220:
+(a) une description de l’assistance et du soutien pour le renforcement des capacités;
+(b) l’état d’avancement et les montants engagés/décaissés;
+(c) les procédures de décaissement au titre de l’assistance et du soutien;
+(d) le Membre ou, le cas échéant, la région bénéficiaire, et
+(e) l’organisme chargé de la mise en œuvre du Membre fournissant l’assistance
+et le soutien.
+Les renseignements seront fournis suivant le modèle figurant à l’Annexe 1. Dans le
+cas des membres de l’Organisation de coopération et de développement économiques (dénommée l’«OCDE» dans le présent Accord), ils pourront être fondés sur
+les renseignements pertinents du Système de notification des pays créanciers de
+l’OCDE. Les pays en développement Membres qui se déclarent en mesure de fournir
+une assistance et un soutien pour le renforcement des capacités sont encouragés à
+fournir les renseignements ci-dessus.
+2. Les Membres donateurs qui fourniront une assistance à des pays en développement Membres et à des pays moins avancés Membres communiqueront au Comité:
+(a) les points de contact de leurs organismes chargés de fournir une assistance et
+un soutien pour le renforcement des capacités en rapport avec la mise en
+œuvre de la section I du présent Accord, y compris, dans les cas où cela sera
+réalisable, des renseignements sur ces points de contact dans le pays ou la
+région où l’assistance et le soutien doivent être fournis, et
+(b) des renseignements sur le processus et les mécanismes de demande d’assistance et de soutien pour le renforcement des capacités.
+Les pays en développement Membres qui se déclarent en mesure de fournir une
+assistance et un soutien sont encouragés à fournir les renseignements ci-dessus.
+3. Les pays en développement Membres et les pays les moins avancés Membres
+ayant l’intention de demander une assistance et un soutien pour le renforcement des
+capacités en matière de facilitation des échanges fourniront au Comité des renseignements sur le(s) point(s) de contact du (des) service(s) chargé(s) de coordonner
+cette assistance et ce soutien et d’en établir les priorités.
+
+220
+
+Les renseignements fournis refléteront le fait que la fourniture d’une assistance et d’un
+soutien pour le renforcement des capacités est déterminée par la demande.
+
+361
+
+0.632.20
+
+Tarifs douaniers
+
+4. Les Membres pourront fournir les renseignements mentionnés aux par. 2 et 3 par
+l’intermédiaire de sites Internet et mettront à jour les renseignements selon qu’il sera
+nécessaire. Le Secrétariat mettra tous ces renseignements à la disposition du public.
+5. Le Comité invitera les organisations internationales et régionales pertinentes
+(telles que la Banque mondiale, la Conférence des Nations Unies sur le commerce et
+le développement, les Commissions régionales de l’ONU, le Fonds monétaire international, l’OCDE, l’OMD, ou leurs organes subsidiaires, et les banques régionales
+de développement) et les autres agences de coopération à fournir les renseignements
+mentionnés aux par. 1, 2 et 4.
+
+Section III
+
+Dispositions institutionnelles et dispositions finales
+
+Art. 23
+
+Dispositions institutionnelles
+
+1 Comité de la facilitation des échanges
+1.1 Un Comité de la facilitation des échanges est institué.
+1.2 Le Comité sera ouvert à la participation de tous les Membres et élira son
+Président. Le Comité se réunira selon qu’il sera nécessaire et conformément aux
+dispositions pertinentes du présent Accord, mais au moins une fois l’an, pour donner
+aux Membres la possibilité de procéder à des consultations sur toutes questions
+concernant le fonctionnement du présent Accord ou la réalisation de ses objectifs. Le
+Comité exercera les attributions qui lui seront confiées en vertu du présent Accord
+ou par les Membres. Le Comité établira son propre règlement intérieur.
+1.3 Le Comité pourra établir les organes subsidiaires nécessaires. Tous ces organes
+feront rapport au Comité.
+1.4 Le Comité élaborera des procédures pour l’échange, par les Membres, des
+renseignements pertinents et des meilleures pratiques, selon qu’il sera approprié.
+1.5 Le Comité entretiendra des relations étroites avec d’autres organisations internationales dans le domaine de la facilitation des échanges, telles que l’OMD, dans le
+but d’obtenir les meilleurs avis disponibles pour la mise en œuvre et l’administration
+du présent Accord et afin d’éviter les chevauchements inutiles des activités. À cette
+fin, le Comité pourra inviter des représentants de ces organisations ou leurs organes
+subsidiaires:
+(a) à assister aux réunions du Comité, et
+(b) à discuter de questions spécifiques relatives à la mise en œuvre du présent
+Accord.
+1.6 Le Comité examinera le fonctionnement et la mise en œuvre du présent Accord
+dans un délai de quatre ans à compter de son entrée en vigueur, puis périodiquement.
+1.7 Les Membres sont encouragés à soumettre au Comité les questions se rapportant
+à des points concernant la mise en œuvre et l’application du présent Accord.
+
+362
+
+Institution de l’OMC. Ac.
+
+0.632.20
+
+1.8 Le Comité encouragera et facilitera des discussions spéciales entre les Membres
+sur des questions spécifiques relevant du présent Accord, en vue d’arriver dans les
+moindres délais à une solution mutuellement satisfaisante.
+2 Comité national de la facilitation des échanges
+Chaque Membre établira et/ou maintiendra un comité national de la facilitation des
+échanges, ou désignera un mécanisme existant, pour faciliter à la fois la coordination
+et la mise en œuvre des dispositions du présent Accord au plan interne.
+Art. 24
+
+Dispositions finales
+
+1. Aux fins du présent Accord, le terme «Membre» est réputé inclure l’autorité
+compétente du Membre.
+2. Toutes les dispositions du présent Accord sont contraignantes pour tous les
+Membres.
+3. Les Membres mettront en œuvre le présent Accord à compter de la date de son
+entrée en vigueur. Les pays en développement Membres et les pays les moins avancés Membres qui choisiront de recourir aux dispositions de la section II mettront en
+œuvre le présent accord conformément à la section II.
+4. Un Membre qui accepte le présent Accord après son entrée en vigueur mettra en
+œuvre ses engagements de la catégorie B et de la catégorie C, les délais pertinents
+courant à compter de la date d’entrée en vigueur du présent Accord.
+5. Les Membres qui font partie d’une union douanière ou d’un arrangement économique régional pourront adopter des approches régionales pour aider à la mise en
+œuvre de leurs obligations au titre du présent Accord, y compris par l’établissement
+d’organismes régionaux et le recours à ces organismes.
+6. Nonobstant la Note interprétative générale relative à l’Annexe 1A de l’Accord de
+Marrakech instituant l’Organisation mondiale du commerce, rien dans le présent
+Accord ne sera interprété comme diminuant les obligations des Membres au titre du
+GATT de 1994. En outre, rien dans le présent Accord ne sera interprété comme
+diminuant les droits et obligations des Membres au titre de l’Accord sur les obstacles
+techniques au commerce et de l’Accord sur l’application des mesures sanitaires et
+phytosanitaires.
+7. Toutes les exceptions et exemptions221 au titre du GATT de 1994 s’appliqueront
+aux dispositions du présent Accord. Les dérogations applicables au GATT de 1994
+ou à une quelconque de ses parties, accordées conformément à l’art. IX:3 et à
+l’art. IX:4 de l’Accord de Marrakech instituant l’Organisation mondiale du commerce et toutes modifications s’y rapportant à la date d’entrée en vigueur du présent
+Accord, s’appliqueront aux dispositions du présent Accord.
+8. Les dispositions des art. XXII et XXIII du GATT de 1994, telles qu’elles sont
+précisées et mises en application par le Mémorandum d’accord sur le règlement des
+
+221
+
+Cela inclut les art. V:7 et X:1 du GATT de 1994 et la note additionnelle relative à
+l’art. VIII du GATT de 1994.
+
+363
+
+0.632.20
+
+Tarifs douaniers
+
+différends, s’appliqueront aux consultations et au règlement des différends dans le
+cadre du présent Accord, sauf disposition contraire expresse du présent Accord.
+9. Il ne pourra être formulé de réserves en ce qui concerne l’une quelconque des
+dispositions du présent Accord sans le consentement des autres Membres.
+10. Les engagements de la catégorie A des pays en développement Membres et des
+pays les moins avancés Membres annexés au présent Accord conformément aux
+par. 1 et 2 de l’art. 15 feront partie intégrante du présent Accord.
+11. Les engagements des catégories B et C des pays en développement Membres et
+des pays les moins avancés Membres consignés par le Comité et annexés au présent
+Accord conformément au par. 5 de l’art. 16 feront partie intégrante du présent
+Accord.
+
+364
+
+Institution de l’OMC. Ac.
+
+0.632.20
+
+Annexe 1
+Modèle de notification au titre du par. 1 de l’art. 22
+
+Membre donateur:
+Période couverte par la notification:
+État d’avancePays/région Organisme chargé Procédures
+Description
+de décaissement et montants bénéficiaire
+de la mise en
+de l’assisment de
+tance tech- engagés/décaissés (si néces- œuvre du Membre
+l’assistance
+saire)
+fournissant
+nique et
+l’assistance
+financière et
+des ressources pour
+le renforcement des
+capacités
+
+365
+
+0.632.20
+
+Tarifs douaniers
+
+Champ d’application le 8 mars 2017
+Etats parties
+
+Ratification
+
+Afghanistan
+Albanie
+Allemagne
+Arabie Saoudite
+Australie
+Autriche
+Bahreïn
+Bangladesh
+Belgique
+Belize
+Botswana
+Brunéi
+Brésil
+Bulgarie
+Cambodge
+Canada
+Chili
+Chine
+Chine-Hong Kong
+Chine-Macao
+Chine-Taïwan (Taipei chinois)
+Chypre
+Corée (Sud)
+Croatie
+Côte d’Ivoire
+Danemark
+Dominique
+El Salvador
+Emirats arabes unis
+Espagne
+Estonie
+Etats-Unis
+Finlande
+France
+Gabon
+Ghana
+Grenade
+Grèce
+Guyana
+Géorgie
+Honduras
+
+29 juillet
+10 mai
+5 octobre
+28 juillet
+9 juin
+5 octobre
+23 septembre
+27 septembre
+5 octobre
+2 septembre
+18 juin
+15 décembre
+29 mars
+5 octobre
+12 février
+16 décembre
+21 novembre
+4 septembre
+8 décembre
+11 avril
+17 août
+5 octobre
+30 juillet
+5 octobre
+8 décembre
+5 octobre
+28 novembre
+4 juillet
+18 avril
+5 octobre
+5 octobre
+23 janvier
+5 octobre
+5 octobre
+5 décembre
+4 janvier
+8 décembre
+5 octobre
+30 novembre
+4 janvier
+14 juillet
+
+222
+
+366
+
+Entrée en vigueur222
+
+2016
+2016
+2015
+2016
+2015
+2015
+2016
+2016
+2015
+2015
+2015
+2015
+2016
+2015
+2016
+2016
+2016
+2015
+2014
+2016
+2015
+2015
+2015
+2015
+2015
+2015
+2016
+2016
+2016
+2015
+2015
+2015
+2015
+2015
+2016
+2017
+2015
+2015
+2015
+2016
+2016
+
+L’Ac. sur la facilitation des échanges est entré en vigueur le 22 février 2017 pour les Etats
+parties mentionnés dans le champ d’application suivant.
+
+0.632.20
+
+Institution de l’OMC. Ac.
+
+Etats parties
+
+Ratification
+
+Hongrie
+Inde
+Irlande
+Islande
+Italie
+Jamaïque
+Japon
+Jordanie
+Kazakhstan
+Kenya
+Kirghizistan
+Laos
+Lesotho
+Lettonie
+Liechtenstein
+Lituanie
+Luxembourg
+Macédoine
+Madagascar
+Malaisie
+Mali
+Malte
+Maurice
+Mexique
+Moldova
+Mongolie
+Monténégro
+Mozambique
+Myanmar
+Nicaragua
+Niger
+Nigéria
+Norvège
+Nouvelle-Zélande
+Népal
+Oman
+Pakistan
+Panama
+Paraguay
+Pays-Bas
+Philippines
+Pologne
+Portugal
+Pérou
+Roumanie
+Royaume-Uni
+
+5 octobre
+22 avril
+5 octobre
+31 octobre
+5 octobre
+19 janvier
+1er juin
+22 février
+26 mai
+10 décembre
+6 décembre
+29 septembre
+4 janvier
+5 octobre
+18 septembre
+5 octobre
+5 octobre
+19 octobre
+20 juin
+26 mai
+20 janvier
+5 octobre
+5 mars
+26 juillet
+24 juin
+28 novembre
+10 mai
+6 janvier
+16 décembre
+4 août
+6 août
+16 janvier
+16 décembre
+29 septembre
+24 janvier
+22 février
+27 octobre
+17 novembre
+1er mars
+5 octobre
+27 octobre
+5 octobre
+5 octobre
+27 juillet
+5 octobre
+5 octobre
+
+Entrée en vigueur222
+
+2015
+2016
+2015
+2016
+2015
+2016
+2015
+2017
+2016
+2015
+2016
+2015
+2016
+2015
+2015
+2015
+2015
+2015
+2016
+2015
+2016
+2015
+2015
+2016
+2016
+2016
+2016
+2017
+2015
+2015
+2015
+2017
+2015
+2015
+2017
+2017
+2015
+2015
+2016
+2015
+2016
+2015
+2015
+2016
+2015
+2015
+367
+
+0.632.20
+
+Tarifs douaniers
+
+Etats parties
+
+Ratification
+
+Russie
+Rwanda
+République dominicaine
+République tchèque
+Saint-Kitts-et-Nevis
+Saint-Vincent-et-les Grenadines
+Sainte-Lucie
+Samoa
+Seychelles
+Singapour
+Slovaquie
+Slovénie
+Sri Lanka
+Suisse
+Suède
+Swaziland
+Sénégal
+Tchad
+Thaïlande
+Togo
+Trinité-et-Tobago
+Turquie
+Ukraine
+Uruguay
+Vietnam
+Zambie
+
+22 avril
+22 février
+28 février
+5 octobre
+17 juin
+9 janvier
+8 décembre
+21 avril
+11 janvier
+8 janvier
+5 octobre
+5 octobre
+31 mai
+2 septembre
+5 octobre
+21 novembre
+24 août
+22 février
+5 octobre
+1er octobre
+27 juillet
+16 mars
+16 décembre
+30 août
+15 décembre
+16 décembre
+
+368
+
+Entrée en vigueur222
+
+2016
+2017
+2017
+2015
+2016
+2017
+2015
+2016
+2016
+2015
+2015
+2015
+2016
+2015
+2015
+2016
+2016
+2017
+2015
+2015
+2015
+2016
+2015
+2016
+2015
+2015
 
 Institution de l’OMC. Ac.
 
@@ -16858,7 +18882,7 @@ Négociation des engagements spécifiques
 Art. XX
 
 Listes d’engagements spécifiques
-327
+369
 
 0.632.20
 
@@ -16918,13 +18942,13 @@ Annexe sur les négociations sur les services de transport maritime
 Annexe sur les télécommunications
 Annexe sur les négociations sur les télécommunications de base.
 
-328
+370
 
 Institution de l’OMC. Ac.
 
 0.632.20
 
-Accord général sur le commerce des services197
+Accord général sur le commerce des services223
 Les Membres,
 reconnaissant l’importance grandissante du commerce des services pour la croissance et le développement de l’économie mondiale,
 désireux d’établir un cadre multilatéral de principes et de règles pour le commerce
@@ -16959,13 +18983,13 @@ Portée et définition
 2. Aux fins du présent accord, le commerce des services est défini comme étant la
 fourniture d’un service:
 
-197
+223
 
 La liste d’engagements spécifiques et la liste finale d’exemptions de l’article II (NPF) de
 la Suisse peuvent être obtenues auprès de l’Office central fédéral des imprimés et du
 matériel, Section gestion, 3000 Berne.
 
-329
+371
 
 0.632.20
 
@@ -17031,7 +19055,7 @@ un Membre de conférer ou d’accorder des avantages à des pays limitrophes pou
 faciliter les échanges, limités aux zones frontières contiguës, de services qui sont
 produits et consommés localement.
 
-330
+372
 
 Institution de l’OMC. Ac.
 
@@ -17081,7 +19105,7 @@ Participation croissante des pays en développement
 mondial sera facilitée par des engagements spécifiques négociés pris par différents
 Membres conformément aux Parties III et IV du présent accord et se rapportant:
 
-331
+373
 
 0.632.20
 
@@ -17132,7 +19156,7 @@ Intégration économique
 plus, à condition que cet accord:
 a)
 
-couvre un nombre substantiel de secteurs198, et
+couvre un nombre substantiel de secteurs224, et
 
 b)
 
@@ -17145,9 +19169,9 @@ discriminatoires,
 soit à l’entrée en vigueur dudit accord, soit sur la base d’un calendrier raisonnable, sauf pour les mesures autorisées au titre des art. XI, XII, XIV et
 XIVbis.
 
-198
+224
 
-332
+374
 
 Cette condition s’entend du point de vue du nombre de secteurs, du volume des échanges
 affectés et des modes de fourniture. Pour y satisfaire, les accords ne devraient pas prévoir
@@ -17207,7 +19231,7 @@ c)
 
 Sur la base des rapports des groupes de travail visés aux al. a) et b), le Conseil pourra adresser aux parties les recommandations qu’il jugera appropriées.
 
-333
+375
 
 0.632.20
 
@@ -17220,7 +19244,7 @@ Art. Vbis
 
 Accords d’intégration des marchés du travail
 
-Le présent accord n’empêchera aucun des Membres d’être partie à un accord établissant une intégration totale199 des marchés du travail entre deux parties audit accord
+Le présent accord n’empêchera aucun des Membres d’être partie à un accord établissant une intégration totale225 des marchés du travail entre deux parties audit accord
 ou plus, à condition que cet accord:
 a)
 
@@ -17262,9 +19286,9 @@ d’une demande jugée complète au regard des lois et réglementations intérie
 la décision concernant la demande. A la demande du requérant, les autorités compétentes du Membre fourniront, sans retard indu, des renseignements sur ce qu’il
 advient de la demande.
 4. Afin de faire en sorte que les mesures en rapport avec les prescriptions et procédures en matière de qualifications, les normes techniques et les prescriptions en
-199
+225
 
-334
+376
 
 Une telle intégration se caractérise par le fait qu’elle donne aux citoyens des parties
 concernées un droit de libre admission sur les marchés de l’emploi des parties et inclut
@@ -17306,7 +19330,7 @@ ont été pris.
 b)
 
 Pour déterminer si un Membre se conforme à l’obligation énoncée au par. 5
-a), on tiendra compte des normes internationales des organisations internationales compétentes200 appliquées par ce Membre.
+a), on tiendra compte des normes internationales des organisations internationales compétentes226 appliquées par ce Membre.
 
 6. Dans les secteurs où des engagements spécifiques concernant des services professionnels seront contractés, chaque Membre prévoira des procédures adéquates pour
 vérifier la compétence des professionnels de tout autre Membre.
@@ -17323,13 +19347,13 @@ ou arrangement avec le pays concerné ou être accordée de manière autonome.
 2. Un Membre partie à un accord ou arrangement du type visé au par. 1, existant ou
 futur, ménagera aux autres Membres intéressés une possibilité adéquate de négocier
 leur accession à cet accord ou arrangement ou de négocier des accords ou arrangements qui lui sont comparables. Dans les cas où un Membre accordera la reconnaissance de manière autonome, il ménagera à tout autre Membre une possibilité adéquate de démontrer que l’éducation ou l’expérience acquise, les licences ou les
-200
+226
 
 L’expression «organisations internationales compétentes» s’entend des organismes
 internationaux auxquels peuvent adhérer les organismes compétents d’au moins tous les
 Membres de l’OMC.
 
-335
+377
 
 0.632.20
 
@@ -17383,7 +19407,7 @@ territoire d’une manière incompatible avec ces engagements.
 des raisons de croire qu’un fournisseur monopolistique d’un service de tout autre
 Membre agit d’une manière incompatible avec les par. 1 ou 2, inviter le Membre qui
 
-336
+378
 
 Institution de l’OMC. Ac.
 
@@ -17426,7 +19450,7 @@ l’art. XXI se soit écoulée.
 3. Les dispositions du par. 2 cesseront de s’appliquer trois ans après la date d’entrée
 en vigueur de l’Accord sur l’OMC.
 
-337
+379
 
 0.632.20
 Art. XI
@@ -17488,7 +19512,7 @@ secteur de services donné.
 qui y aura été apportée, sera notifiée dans les moindres délais au Conseil général.
 5. a)
 
-338
+380
 
 Les Membres appliquant les dispositions du présent article entreront en
 consultation dans les moindres délais avec le Comité des restrictions appli-
@@ -17501,7 +19525,7 @@ quées pour des raisons de balance des paiements au sujet des restrictions
 adoptées au titre du présent article.
 b)
 
-La Conférence ministérielle établira des procédures201 de consultation périodique dans le but de permettre que les recommandations qu’elle pourra juger
+La Conférence ministérielle établira des procédures227 de consultation périodique dans le but de permettre que les recommandations qu’elle pourra juger
 appropriées soient faites au Membre concerné.
 
 c)
@@ -17540,12 +19564,12 @@ commerce ou pour servir à la fourniture de services destinés à la vente dans 
 présent accord auront lieu dans un délai de deux ans à compter de la date d’entrée en
 vigueur de l’Accord sur l’OMC.
 
-201
+227
 
 Il est entendu que les procédures visées au par. 5 seront les mêmes que celles du GATT
 de 1994.
 
-339
+381
 
 0.632.20
 Art. XIV
@@ -17562,7 +19586,7 @@ l’application par tout Membre de mesures:
 a)
 
 nécessaires à la protection de la moralité publique ou au maintien de l’ordre
-public202;
+public228;
 
 b)
 
@@ -17578,9 +19602,9 @@ contrats de services;
 ii) à la protection de la vie privée des personnes pour ce qui est du traitement et de la dissémination de données personnelles, ainsi qu’à la protection du caractère confidentiel des dossiers et comptes personnels;
 iii) à la sécurité;
 
-202
+228
 
-340
+382
 
 L’exception concernant l’ordre public ne peut être invoquée que dans les cas où une
 menace véritable et suffisamment grave pèse sur l’un des intérêts fondamentaux de la société.
@@ -17592,7 +19616,7 @@ Institution de l’OMC. Ac.
 d)
 
 incompatibles avec l’art. XVII, à condition que la différence de traitement
-vise à assurer l’imposition ou le recouvrement équitable ou effectif203
+vise à assurer l’imposition ou le recouvrement équitable ou effectif229
 d’impôts directs pour ce qui est des services ou des fournisseurs de services
 d’autres Membres;
 
@@ -17608,7 +19632,7 @@ Exceptions concernant la sécurité
 
 1. Aucune disposition du présent accord ne sera interprétée:
 
-203
+229
 
 a)
 
@@ -17635,27 +19659,23 @@ fiscal qui:
 i) s’appliquent aux fournisseurs de services non résidents en reconnaissance du fait que
 l’obligation fiscale des non-résidents est déterminée pour ce qui concerne les éléments
 imposables ayant leur source ou situés sur le territoire du Membre; ou
-ii) s’appliquent aux non-résidents afin d’assurer l’imposition ou le recouvrement des
-impôts sur le territoire du Membre; ou
+ii) s’appliquent aux non-résidents afin d’assurer l’imposition ou le recouvrement des impôts sur le territoire du Membre; ou
 iii) s’appliquent aux non-résidents ou aux résidents afin d’empêcher l’évasion ou la fraude
 fiscales, y compris les mesures d’exécution; ou
 iv) s’appliquent aux consommateurs de services fournis sur le territoire ou en provenance
 du territoire d’un autre Membre afin d’assurer l’imposition ou le recouvrement des
-impôts frappant ces consommateurs provenant de sources qui se trouvent sur le
-territoire du Membre; ou
-v) distinguent les fournisseurs de services assujettis à l’impôt sur les éléments
-imposables au niveau mondial des autres fournisseurs de services, en reconnaissance
-de la différence de nature de la base d’imposition qui existe entre eux; ou
+impôts frappant ces consommateurs provenant de sources qui se trouvent sur le territoire du Membre; ou
+v) distinguent les fournisseurs de services assujettis à l’impôt sur les éléments imposables au niveau mondial des autres fournisseurs de services, en reconnaissance de la
+différence de nature de la base d’imposition qui existe entre eux; ou
 vi) déterminent, attribuent ou répartissent les revenus, les bénéfices, les gains, les pertes,
-les déductions ou les avoirs des personnes ou succursales résidentes, ou entre
-personnes liées ou succursales de la même personne, afin de préserver la base
+les déductions ou les avoirs des personnes ou succursales résidentes, ou entre personnes liées ou succursales de la même personne, afin de préserver la base
 d’imposition du Membre.
 Les termes ou concepts relatifs à la fiscalité figurant au par. d) de l’art. XIV et dans la
 présente note de bas de page sont déterminés conformément aux définitions et concepts
 relatifs à la fiscalité, ou aux définitions et concepts équivalents ou similaires, contenus
 dans la législation intérieure du Membre qui prend la mesure.
 
-341
+383
 
 0.632.20
 
@@ -17669,7 +19689,7 @@ Subventions
 
 1. Les Membres reconnaissent que, dans certaines circonstances, les subventions
 peuvent avoir des effets de distorsion sur le commerce des services. Les Membres
-engageront des négociations en vue d’élaborer les disciplines multilatérales nécessaires pour éviter ces effets de distorsion.204 Les négociations porteront aussi sur le
+engageront des négociations en vue d’élaborer les disciplines multilatérales nécessaires pour éviter ces effets de distorsion.230 Les négociations porteront aussi sur le
 bien-fondé de procédures de compensation. Ces négociations reconnaîtront le rôle
 des subventions en rapport avec les programmes de développement des pays en
 développement et tiendront compte des besoins des Membres, en particulier des pays
@@ -17682,7 +19702,7 @@ Membre à ce sujet. Ces demandes seront examinées avec compréhension.
 
 Partie III
 
-Engagements spécifiques205
+Engagements spécifiques231
 
 Art. XVI
 
@@ -17691,28 +19711,25 @@ Accès aux marchés
 1. En ce qui concerne l’accès aux marchés suivant les modes de fourniture identifiés
 à l’article premier, chaque Membre accordera aux services et fournisseurs de services de tout autre Membre un traitement qui ne sera pas moins favorable que celui
 qui est prévu en application des modalités, limitations et conditions convenues et
-spécifiées dans sa Liste.206
+spécifiées dans sa Liste.232
 2. Dans les secteurs où des engagements en matière d’accès aux marchés seront
 contractés, les mesures qu’un Membre ne maintiendra pas, ni n’adoptera, que ce soit
 au niveau d’une subdivision régionale ou au niveau de l’ensemble de son territoire, à
 moins qu’il ne soit spécifié autrement dans sa Liste, se définissent comme suit:
 
-204
+230
 
 Un programme de travail futur déterminera de quelle manière et dans quels délais les
 négociations sur ces disciplines multilatérales seront menées.
-205 La liste d’engagements spécifiques de la Suisse peut être obtenue auprès de l’Office
+231 La liste d’engagements spécifiques de la Suisse peut être obtenue auprès de l’Office
 central fédéral des imprimés et du matériel, Section gestion, 3000 Berne.
-206 Si un Membre contracte un engagement en matière d’accès aux marchés en relation avec
-la fourniture d’un service suivant le mode de fourniture visé à l’al. 2 a) de
-l’article premier et si le mouvement transfrontières de capitaux constitue une partie
-essentielle du service lui-même, ledit Membre s’engage par là à permettre ce mouvement
-de capitaux. Si un Membre contracte un engagement en matière d’accès aux marchés en
-relation avec la fourniture d’un service suivant le mode de fourniture visé à l’al. 2 c) de
-l’article premier, il s’engage par là à permettre les transferts de capitaux connexes vers
-son territoire.
+232 Si un Membre contracte un engagement en matière d’accès aux marchés en relation avec
+la fourniture d’un service suivant le mode de fourniture visé à l’al. 2 a) de l’article premier et si le mouvement transfrontières de capitaux constitue une partie essentielle du service lui-même, ledit Membre s’engage par là à permettre ce mouvement de capitaux. Si
+un Membre contracte un engagement en matière d’accès aux marchés en relation avec la
+fourniture d’un service suivant le mode de fourniture visé à l’al. 2 c) de l’article premier,
+il s’engage par là à permettre les transferts de capitaux connexes vers son territoire.
 
-342
+384
 
 Institution de l’OMC. Ac.
 
@@ -17733,7 +19750,7 @@ c)
 
 limitations concernant le nombre total d’opérations de services ou la quantité
 totale de services produits, exprimées en unités numériques déterminées,
-sous forme de contingents ou de l’exigence d’un examen des besoins économiques207
+sous forme de contingents ou de l’exigence d’un examen des besoins économiques233
 
 d)
 
@@ -17759,7 +19776,7 @@ Traitement national
 1. Dans les secteurs inscrits dans sa Liste, et compte tenu des conditions et restrictions qui y sont indiquées, chaque Membre accordera aux services et fournisseurs de
 services de tout autre Membre, en ce qui concerne toutes les mesures affectant la
 fourniture de services, un traitement non moins favorable que celui qu’il accorde à
-ses propres services similaires et à ses propres fournisseurs de services similaires.208
+ses propres services similaires et à ses propres fournisseurs de services similaires.234
 2. Un Membre pourra satisfaire à la prescription du paragraphe 1 en accordant aux
 services et fournisseurs de services de tout autre Membre soit un traitement formellement identique à celui qu’il accorde à ses propres services similaires et à ses
 propres fournisseurs de services similaires, soit un traitement formellement différent.
@@ -17767,15 +19784,13 @@ propres fournisseurs de services similaires, soit un traitement formellement dif
 comme étant moins favorable s’il modifie les conditions de concurrence en faveur
 des services ou fournisseurs de services du Membre par rapport aux services similaires ou aux fournisseurs de services similaires de tout autre Membre.
 
-207
+233
 
-L’al. 2 c) ne couvre pas les mesures d’un Membre qui limitent les intrants servant
-à la fourniture de services.
-208 Les engagements spécifiques contractés en vertu du présent article ne seront pas interprétés comme obligeant un Membre à compenser tous désavantages concurrentiels
-intrinsèques qui résultent du caractère étranger des services ou fournisseurs de services
-pertinents.
+L’al. 2 c) ne couvre pas les mesures d’un Membre qui limitent les intrants servant à la
+fourniture de services.
+234 Les engagements spécifiques contractés en vertu du présent article ne seront pas interprétés comme obligeant un Membre à compenser tous désavantages concurrentiels intrinsèques qui résultent du caractère étranger des services ou fournisseurs de services pertinents.
 
-343
+385
 
 0.632.20
 Art. XVIII
@@ -17823,7 +19838,7 @@ de négociations, par voie de négociations bilatérales, plurilatérales ou mul
 destinées à accroître le niveau général des engagements spécifiques contractés par
 les Membres au titre du présent accord.
 
-344
+386
 
 Institution de l’OMC. Ac.
 
@@ -17901,7 +19916,7 @@ Si un accord n’intervient pas entre le Membre apportant la modification et
 tout Membre affecté avant la fin de la période prévue pour les négociations,
 ledit Membre affecté pourra soumettre la question à arbitrage. Tout Membre
 
-345
+387
 
 0.632.20
 
@@ -17945,7 +19960,7 @@ Consultations
 1. Chaque Membre examinera avec compréhension les représentations que pourra
 lui adresser tout autre Membre au sujet de toute question affectant le fonctionnement
 du présent accord et ménagera des possibilités adéquates de consultation sur ces
-représentations. Le Mémorandum d’accord sur le règlement des différends209 s’appliquera à ces consultations.
+représentations. Le Mémorandum d’accord sur le règlement des différends235 s’appliquera à ces consultations.
 2. Le Conseil du commerce des services ou l’Organe de règlement des différends
 (ORD) pourra, à la demande d’un Membre, entrer en consultation avec un ou plusieurs Membres, sur une question pour laquelle une solution satisfaisante n’aura pas
 pu être trouvée au moyen des consultations prévues au paragraphe 1.
@@ -17953,11 +19968,11 @@ pu être trouvée au moyen des consultations prévues au paragraphe 1.
 article ou au titre de l’art. XXIII, pour ce qui est d’une mesure d’un autre Membre
 qui relève d’un accord international conclu entre eux pour éviter la double imposition. En cas de désaccord entre les Membres sur la question de savoir si une mesure
 relève d’un tel accord conclu entre eux, l’un ou l’autre Membre aura la faculté de
-porter cette question devant le Conseil du commerce des services.210 Le Conseil
-209
-210
+porter cette question devant le Conseil du commerce des services.236 Le Conseil
+235
+236
 
-346
+388
 
 Annexe 2
 Pour ce qui est des accords visant à éviter la double imposition qui existent à la date
@@ -18008,7 +20023,7 @@ Coopération technique
 auront accès aux services des points de contact visés au par. 2 de l’art. IV.
 2. L’assistance technique aux pays en développement sera fournie au plan multilatéral par le Secrétariat et sera déterminée par le Conseil du commerce des services.
 
-347
+389
 
 0.632.20
 Art. XXVI
@@ -18072,7 +20087,7 @@ ii) l’accès et le recours, à l’occasion de la fourniture d’un service, �
 services dont ces Membres exigent qu’ils soient offerts au public en
 général;
 
-348
+390
 
 Institution de l’OMC. Ac.
 
@@ -18082,7 +20097,7 @@ iii) la présence, y compris la présence commerciale, de personnes d’un
 Membre pour la fourniture d’un service sur le territoire d’un autre
 Membre;
 
-211
+237
 
 d)
 
@@ -18115,7 +20130,7 @@ services de cet autre Membre;
 g)
 
 l’expression «fournisseur de services» s’entend de toute personne qui fournit
-un service211;
+un service237;
 
 h)
 
@@ -18134,13 +20149,11 @@ j)
 le terme «personne» s’entend soit d’une personne physique soit d’une personne morale;
 Dans les cas où le service n’est pas fourni directement par une personne morale mais
 grâce à d’autres formes de présence commerciale, telles qu’une succursale ou un bureau
-de représentation, le fournisseur de services (c’est-à-dire la personne morale) n’en
-bénéficiera pas moins, grâce à une telle présence, du traitement prévu pour les
-fournisseurs de services en vertu de l’Accord. Ce traitement sera accordé à la présence
-grâce à laquelle le service est fourni et ne devra pas nécessairement être étendu à d’autres
-parties du fournisseur situées hors du territoire où le service est fourni.
+de représentation, le fournisseur de services (c’est-à-dire la personne morale) n’en bénéficiera pas moins, grâce à une telle présence, du traitement prévu pour les fournisseurs de
+services en vertu de l’Accord. Ce traitement sera accordé à la présence grâce à laquelle le
+service est fourni et ne devra pas nécessairement être étendu à d’autres parties du fournisseur situées hors du territoire où le service est fourni.
 
-349
+391
 
 0.632.20
 
@@ -18180,7 +20193,7 @@ ii) dans le cas de la fourniture d’un service grâce à une présence commerci
 2. par des personnes morales de ce Membre telles qu’elles sont identifiées à l’al. i);
 n)
 
-350
+392
 
 une personne morale
 i) «est détenue» par des personnes d’un Membre si plus de 50 % de son
@@ -18210,7 +20223,7 @@ Annexes
 
 Les annexes du présent accord font partie intégrante de cet accord.
 
-351
+393
 
 0.632.20
 
@@ -18252,10 +20265,10 @@ par. 1 de l’art. II de l’Accord.
 
 Liste d’exemptions des obligations énoncées à l’art. II
 [Les listes convenues des exemptions au titre du par. 2 de l’art. II seront annexées ici
-dans la version sur papier de traité de l’Accord sur l’OMC212.]
-212
+dans la version sur papier de traité de l’Accord sur l’OMC238.]
+238
 
-352
+394
 
 La liste finale d’exemptions de l’article II (NPF) de la Suisse peut être obtenue auprès de
 l’Office central fédéral des imprimés et du matériel, Section gestion, 3000 Berne.
@@ -18283,15 +20296,15 @@ conformément aux modalités de cet engagement.
 4. L’Accord n’empêchera pas un Membre d’appliquer des mesures pour réglementer l’admission ou le séjour temporaire de personnes physiques sur son territoire, y
 compris les mesures nécessaires pour protéger l’intégrité de ses frontières et assurer
 le passage ordonné de ses frontières par les personnes physiques, à condition que ces
-mesures ne soient pas appliquées de manière à annuler ou à compromettre les avantages découlant pour tout Membre des modalités d’un engagement spécifique.213
+mesures ne soient pas appliquées de manière à annuler ou à compromettre les avantages découlant pour tout Membre des modalités d’un engagement spécifique.239
 
-213
+239
 
 Le seul fait d’exiger un visa pour les personnes physiques de certains Membres et non
 pour celles d’autres Membres ne sera pas considéré comme annulant ou compromettant
 des avantages en vertu d’un engagement spécifique.
 
-353
+395
 
 0.632.20
 
@@ -18300,13 +20313,13 @@ Tarifs douaniers
 Troisième Protocole
 concernant l’Annexe sur le mouvement des personnes physiques
 fournissant des services relevant de l’Accord général sur le
-commerce des services214
+commerce des services240
 Conclu à Genève le 6 octobre 1995
 Entré en vigueur pour la Suisse le 29 décembre 1996
 
 Texte original
 Les Membres de l’Organisation mondiale du commerce dont les Listes d’engagements spécifiques annexées à l’Accord général sur le commerce des services qui
-concerne le mouvement des personnes physiques sont annexées au présent protocole215,
+concerne le mouvement des personnes physiques sont annexées au présent protocole241,
 ayant mené des négociations conformément aux dispositions de la Décision ministérielle sur les négociations sur le mouvement des personnes physiques adoptée à Marrakech le 15 avril 1994,
 eu égard aux résultats de ces négociations,
 eu égard à la Décision sur le mouvement des personnes physiques adoptée par le
@@ -18333,10 +20346,10 @@ entrera en vigueur le trentième jour qui suivra la date de chaque acceptation.
 Si un Membre dont la liste est annexée au présent protocole n’accepte pas
 celui-ci d’ici à cette date, la question sera portée devant le Conseil du commerce des services pour qu’il l’examine et prenne les dispositions appropriées.
 
-214
-215
+240
+241
 
-354
+396
 
 RO 1998 2047
 Ces listes ne seront pas publiées dans le Recueil officiel du droit fédéral. Elles seront
@@ -18362,7 +20375,7 @@ l’art. 102 de la Charte des Nations Unies.
 Fait à Genève, le 6 octobre 1995, en un seul exemplaire, en langues française,
 anglaise et espagnole, les trois textes faisant également foi, sauf dispositions contraires concernant les Listes annexées au présent protocole.
 
-355
+397
 
 0.632.20
 
@@ -18423,7 +20436,7 @@ de commercialiser librement ses services de transport aérien, y compris tous
 les aspects de la commercialisation tels que l’étude des marchés, la publicité
 et la distribution. Ces activités ne comprennent pas la tarification des services de transport aérien ni les conditions applicables.
 
-356
+398
 
 Institution de l’OMC. Ac.
 
@@ -18446,7 +20459,7 @@ fournir, les tarifs à appliquer et leurs conditions, et les critères de désig
 des compagnies aériennes, dont des critères tels que le nombre, la propriété
 et le contrôle.
 
-357
+399
 
 0.632.20
 
@@ -18501,7 +20514,7 @@ Membre à révéler des renseignements en rapport avec les affaires et les
 comptes des différents clients ou tout autre renseignement confidentiel ou
 exclusif en la possession des entités publiques.
 
-358
+400
 
 Institution de l’OMC. Ac.
 
@@ -18553,7 +20566,7 @@ iv) Services auxiliaires de l’assurance, par exemple service de consultation,
 service actuariel, service d’évaluation du risque et service de liquidation
 des sinistres.
 
-359
+401
 
 0.632.20
 
@@ -18590,7 +20603,7 @@ de crédit et analyse financière, recherche et conseil en investissements
 et en placements et conseil en matière d’acquisitions, de restructurations et de stratégies d’entreprises.
 b)
 
-360
+402
 
 Un fournisseur de services financiers s’entend de toute personne physique ou
 morale d’un Membre qui souhaite fournir ou qui fournit des services financiers, mais l’expression «fournisseur de services financiers» n’englobe pas
@@ -18610,7 +20623,7 @@ toute entité principalement engagée dans la fourniture de services financiers 
 ii) d’une entité privée, s’acquittant de fonctions dont s’acquitte normalement une banque centrale ou une autorité monétaire, lorsqu’elle exerce
 ces fonctions.
 
-361
+403
 
 0.632.20
 
@@ -18630,7 +20643,7 @@ l’OMC, améliorer, modifier ou retirer en totalité ou en partie les engagemen
 3. Le Conseil du commerce des services établira toutes procédures nécessaires à
 l’application des par. 1 et 2.
 
-362
+404
 
 Institution de l’OMC. Ac.
 
@@ -18638,7 +20651,7 @@ Institution de l’OMC. Ac.
 
 Deuxième Protocole
 concernant la Seconde Annexe sur les services financiers de
-l’Accord général sur le commerce des services216
+l’Accord général sur le commerce des services242
 Conclu à Genève le 6 octobre 1995
 Entré en vigueur pour la Suisse le 1er septembre 1996
 
@@ -18646,7 +20659,7 @@ Texte original
 Les Membres de l’Organisation mondiale du commerce (ci-après dénommée
 l’«OMC») dont les Listes d’engagements spécifiques et les Listes d’exemptions des
 obligations énoncées à l’article II de l’Accord général sur le commerce des services
-concernant les services financiers sont annexées au présent protocole217 (ci-après
+concernant les services financiers sont annexées au présent protocole243 (ci-après
 dénommés les «Membres concernés»),
 ayant procédé à des négociations conformément aux dispositions de la Décision
 ministérielle sur les services financiers adoptée à Marrakech le 15 avril 1994,
@@ -18655,8 +20668,8 @@ l’application de cette annexe adoptée par le Conseil du commerce des services
 30 juin 1995,
 conviennent des dispositions suivantes:
 
-216
-217
+242
+243
 
 1.
 
@@ -18684,7 +20697,7 @@ rassemblées dans une publication spéciale ayant pour titre: «Suisse – Liste
 spécifiques». Cette publication sera disponible en langue française auprès de l’Office
 central fédéral des imprimés et du matériel, Section Gestion, 3000 Berne.
 
-363
+405
 
 0.632.20
 
@@ -18705,7 +20718,7 @@ l’art. 102 de la Charte des Nations Unies.
 Fait à Genève, le 6 octobre 1995, en un seul exemplaire, en langues française,
 anglaise et espagnole, les trois textes faisant également foi, sauf dispositions contraires concernant les Listes annexées au présent protocole.
 
-364
+406
 
 Institution de l’OMC. Ac.
 
@@ -18736,7 +20749,7 @@ services de transport maritime qui est inscrit dans la Liste d’un Membre.
 date de mise en œuvre, un Membre pourra améliorer, modifier ou retirer en totalité
 ou en partie ses engagements spécifiques dans ce secteur sans offrir de compensation, nonobstant les dispositions de l’art. XXI.
 
-365
+407
 
 0.632.20
 
@@ -18756,7 +20769,7 @@ a)
 
 La présente annexe s’appliquera à toutes les mesures d’un Membre qui
 affectent l’accès et le recours aux réseaux et services publics de transport des
-télécommunications.218
+télécommunications.244
 
 b)
 
@@ -18774,14 +20787,13 @@ d’obliger les fournisseurs de services relevant de sa juridiction) à établir
 ou services de transport des télécommunications qui ne sont pas offerts
 au public en général.
 
-218
+244
 
-366
+408
 
 Ce paragraphe est interprété comme signifiant que chaque Membre fera en sorte que les
-obligations énoncées dans la présente annexe soient appliquées, pour ce qui est des
-fournisseurs de réseaux et services publics de transport des télécommunications,
-au moyen de toutes les mesures nécessaires.
+obligations énoncées dans la présente annexe soient appliquées, pour ce qui est des fournisseurs de réseaux et services publics de transport des télécommunications, au moyen de
+toutes les mesures nécessaires.
 
 Institution de l’OMC. Ac.
 
@@ -18834,7 +20846,7 @@ l’adoption de normes affectant cet accès et ce recours; les conditions à rem
 le raccordement des équipements terminaux ou autres; et les prescriptions en matière
 de notification, d’enregistrement ou d’octroi de licences, le cas échéant.
 
-367
+409
 
 0.632.20
 
@@ -18848,7 +20860,7 @@ Chaque Membre fera en sorte que tout fournisseur de services de tout autre
 Membre se voie accorder l’accès aux réseaux et services publics de transport
 des télécommunications et l’usage de ces réseaux et services suivant des
 modalités et à des conditions raisonnables et non discriminatoires, pour assurer la fourniture d’un service repris dans sa Liste. Cette obligation sera mise
-en œuvre, entre autres, par l’application des par. b) à f).219
+en œuvre, entre autres, par l’application des par. b) à f).245
 
 b)
 
@@ -18883,9 +20895,9 @@ des messages, pour autant que ces mesures ne soient pas appliquées de façon
 à constituer soit un moyen de discrimination arbitraire ou injustifiable, soit
 une restriction déguisée au commerce des services.
 
-219
+245
 
-368
+410
 
 L’expression «non discriminatoire» est interprétée comme désignant le traitement NPF et
 le traitement national défini dans l’Accord et comme ayant le sens, propre au secteur, de
@@ -18942,7 +20954,7 @@ a)
 Les Membres reconnaissent qu’une infrastructure de télécommunication
 efficace et perfectionnée dans les pays, en particulier dans les pays en développement, est essentielle à l’expansion de leur commerce des services. A
 cette fin, les Membres approuvent et encouragent la participation, dans toute
-369
+411
 
 0.632.20
 
@@ -18989,7 +21001,7 @@ des services nationaux et mondiaux de télécommunication, et en particulier
 celui de l’Union internationale des télécommunications. Les Membres prendront des dispositions appropriées, lorsqu’il y aura lieu, en vue de consultations avec ces organisations sur des questions découlant de la mise en œuvre
 de la présente annexe.
 
-370
+412
 
 Institution de l’OMC. Ac.
 
@@ -19014,7 +21026,7 @@ de négociation sur les télécommunications de base prévue dans cette décisio
 
 2. Le par. 1 ne s’appliquera à aucun engagement spécifique concernant les télécommunications de base qui est inscrit dans la Liste d’un Membre.
 
-371
+413
 
 0.632.20
 
@@ -19022,7 +21034,7 @@ Tarifs douaniers
 
 Quatrième Protocole
 concernant l’Annexe sur les négociations sur les télécommunications de
-base de l’Accord général sur le commerce des services220
+base de l’Accord général sur le commerce des services246
 Conclu à Genève le 15 avril 1997
 Entré en vigueur pour la Suisse le 5 février 1998
 
@@ -19030,7 +21042,7 @@ Texte original
 Les Membres de l’Organisation mondiale du commerce (ci-après dénommée
 l’«OMC») dont les Listes d’engagements spécifiques et les Listes d’exemptions des
 obligations énoncées à l’art. II de l’Accord général sur le commerce des services
-concernant les télécommunications de base sont annexées au présent protocole221
+concernant les télécommunications de base sont annexées au présent protocole247
 (ci-après dénommés les «Membres concernés»),
 ayant mené des négociations conformément aux dispositions de la Décision ministérielle sur les négociations sur les télécommunications de base adoptée à Marrakech
 le 15 avril 1994,
@@ -19054,10 +21066,10 @@ accepté par tous les Membres concernés. Si, au 1er décembre 1997, le Protocol
 l’auront accepté à cette date pourront, avant le 1er janvier 1998, prendre une
 décision concernant son entrée en vigueur.
 
-220
-221
+246
+247
 
-372
+414
 
 RO 1998 2049
 Ces listes ne seront pas publiées dans le Recueil officiel du droit fédéral. Elles seront
@@ -19084,13 +21096,13 @@ l’art. 102 de la Charte des Nations Unies.
 Fait à Genève, le 15 avril 1997, en un seul exemplaire, en langues française, anglaise
 et espagnole, les trois textes faisant également foi, sauf dispositions contraires concernant les Listes annexées au présent protocole.
 
-373
+415
 
 0.632.20
 
 Tarifs douaniers
 
-Annexe 1.C222
+Annexe 1.C248
 
 Accord
 sur les aspects des droits de propriété intellectuelle qui touchent
@@ -19137,9 +21149,9 @@ Dispositions transitoires
 
 Partie VII Dispositions institutionnelles; dispositions finales
 
-222
+248
 
-374
+416
 
 Mise à jour selon l’Am. du Conseil général de l’OMC du 6 déc. 2005, en vigueur pour la
 Suisse depuis le 23 janv. 2017 (RO 2017 679).
@@ -19197,7 +21209,7 @@ désireux d’instaurer un soutien mutuel entre l’OMC et l’Organisation Mond
 Propriété Intellectuelle (ci-après dénommée l’«OMPI») et d’autres organisations
 internationales compétentes,
 conviennent de ce qui suit:
-375
+417
 
 0.632.20
 
@@ -19218,10 +21230,10 @@ de déterminer la méthode appropriée pour mettre en œuvre les dispositions du
 2. Aux fins du présent accord, l’expression «propriété intellectuelle» désigne tous
 les secteurs de la propriété intellectuelle qui font l’objet des sections 1 à 7 de la
 Partie II.
-3. Les Membres accorderont le traitement prévu dans le présent accord aux ressortissants des autres Membres.223 Pour ce qui est du droit de propriété intellectuelle
+3. Les Membres accorderont le traitement prévu dans le présent accord aux ressortissants des autres Membres.249 Pour ce qui est du droit de propriété intellectuelle
 pertinent, les ressortissants des autres Membres s’entendront des personnes physiques ou morales qui rempliraient les critères requis pour bénéficier d’une protection prévus dans la Convention de Paris (1967), la Convention de Berne (1971), la
 Convention de Rome et le Traité sur la propriété intellectuelle en matière de circuits
-intégrés, si tous les Membres de l’OMC étaient membres de ces conventions.224
+intégrés, si tous les Membres de l’OMC étaient membres de ces conventions.250
 Tout Membre qui se prévaudra des possibilités offertes par le par. 3 de l’art. 5 ou le
 par. 2 de l’art. 6 de la Convention de Rome présentera une notification, comme il est
 prévu dans ces dispositions, au Conseil des aspects des droits de propriété intellectuelle qui touchent au commerce (ci-après dénommé le «Conseil des ADPIC»).
@@ -19233,26 +21245,25 @@ Conventions relatives à la propriété intellectuelle
 2. Aucune disposition des Parties I à IV du présent accord ne dérogera aux obligations que les Membres peuvent avoir les uns à l’égard des autres en vertu de la
 Convention de Paris, de la Convention de Berne, de la Convention de Rome ou du
 Traité sur la propriété intellectuelle en matière de circuits intégrés.
-223
+249
 
 Lorsqu’il est question de «ressortissants» dans le présent accord, ce terme sera réputé
 couvrir, pour ce qui est d’un territoire douanier distinct Membre de l’OMC, les personnes,
-physiques ou morales, qui sont domiciliées ou ont un établissement industriel ou
-commercial réel et effectif sur ce territoire douanier.
-224 Dans le présent accord, la «Convention de Paris» désigne la Convention de Paris pour la
+physiques ou morales, qui sont domiciliées ou ont un établissement industriel ou commercial réel et effectif sur ce territoire douanier.
+250 Dans le présent accord, la «Convention de Paris» désigne la Convention de Paris pour la
 protection de la propriété industrielle; la «Convention de Paris (1967)» désigne l’Acte de
 Stockholm de ladite Convention, en date du 14 juillet 1967 (RS 0.232.04).
 La «Convention de Berne» désigne la Convention de Berne pour la protection des œuvres
 littéraires et artistiques; la «Convention de Berne (1971)» désigne l’Acte de Paris de ladite
 Convention, en date du 24 juillet 1971 (RS 0.231.15). La «Convention de Rome» désigne
-la Convention internationale sur la protection des artistes interprètes ou exécutants,
-des producteurs de phonogrammes et des organismes de radiodiffusion, adoptée à Rome
-le 26 octobre 1961 (RS 0.231.171). Le «Traité sur la propriété intellectuelle en matière de
+la Convention internationale sur la protection des artistes interprètes ou exécutants, des
+producteurs de phonogrammes et des organismes de radiodiffusion, adoptée à Rome le
+26 octobre 1961 (RS 0.231.171). Le «Traité sur la propriété intellectuelle en matière de
 circuits intégrés» (Traité IPIC) désigne le Traité sur la propriété intellectuelle en matière
 de circuits intégrés, adopté à Washington le 26 mai 1989. L’«Accord sur l’OMC» désigne
 l’Accord instituant l’OMC.
 
-376
+418
 
 Institution de l’OMC. Ac.
 
@@ -19264,7 +21275,7 @@ Traitement national
 
 1. Chaque Membre accordera aux ressortissants des autres Membres un traitement
 non moins favorable que celui qu’il accorde à ses propres ressortissants en ce qui
-concerne la protection225 de la propriété intellectuelle, sous réserve des exceptions
+concerne la protection251 de la propriété intellectuelle, sous réserve des exceptions
 déjà prévues dans, respectivement, la Convention de Paris (1967), la Convention de
 Berne (1971), la Convention de Rome ou le Traité sur la propriété intellectuelle en
 matière de circuits intégrés. En ce qui concerne les artistes interprètes ou exécutants,
@@ -19289,7 +21300,7 @@ autre pays seront, immédiatement et sans condition, étendus aux ressortissants
 tous les autres Membres. Sont exemptés de cette obligation tous les avantages,
 faveurs, privilèges ou immunités accordés par un Membre:
 
-225
+251
 
 a)
 
@@ -19318,7 +21329,7 @@ Aux fins des art. 3 et 4, la «protection» englobera les questions concernant l
 l’acquisition, la portée, le maintien des droits de propriété intellectuelle et les moyens de
 les faire respecter ainsi que les questions concernant l’exercice des droits de propriété intellectuelle dont le présent accord traite expressément.
 
-377
+419
 
 0.632.20
 
@@ -19361,7 +21372,7 @@ ces mesures soient compatibles avec les dispositions du présent accord.
 droits de propriété intellectuelle par les détenteurs de droits ou le recours à des
 pratiques qui restreignent de manière déraisonnable le commerce ou sont préjudiciables au transfert international de technologie.
 
-378
+420
 
 Institution de l’OMC. Ac.
 
@@ -19414,7 +21425,7 @@ d’une personne physique, cette durée sera d’au moins 50 ans à compter de l
 l’année civile de la publication autorisée, ou, si une telle publication autorisée n’a
 pas lieu dans les 50 ans à compter de la réalisation de l’œuvre, d’au moins 50 ans à
 compter de la fin de l’année civile de la réalisation.
-379
+421
 
 0.632.20
 Art. 13
@@ -19461,7 +21472,7 @@ inférieure à une période de 20 ans à compter de la fin de l’année civile 
 3, prévoir des conditions, limitations, exceptions et réserves dans la mesure autorisée
 par la Convention de Rome. Toutefois, les dispositions de l’art. 18 de la Convention
 de Berne (1971) s’appliqueront aussi, mutatis mutandis, aux droits des artistes
-380
+422
 
 Institution de l’OMC. Ac.
 
@@ -19510,7 +21521,7 @@ cours d’opérations commerciales de signes identiques ou similaires pour des p
 fabrique ou de commerce est enregistrée dans les cas où un tel usage entraînerait un
 risque de confusion. En cas d’usage d’un signe identique pour des produits ou services identiques, un risque de confusion sera présumé exister. Les droits décrits ci-
 
-381
+423
 
 0.632.20
 
@@ -19564,7 +21575,7 @@ Autres prescriptions
 
 L’usage d’une marque de fabrique ou de commerce au cours d’opérations commerciales ne sera pas entravé de manière injustifiable par des prescriptions spéciales,
 telles que l’usage simultané d’une autre marque, l’usage sous une forme spéciale, ou
-382
+424
 
 Institution de l’OMC. Ac.
 
@@ -19619,7 +21630,7 @@ véritable lieu d’origine.
 la région ou de la localité dont les produits sont originaires, donne à penser à tort au
 public que les produits sont originaires d’un autre territoire.
 
-383
+425
 
 0.632.20
 
@@ -19635,7 +21646,7 @@ pour des vins qui ne sont pas originaires du lieu indiqué par l’indication g�
 originaires du lieu indiqué par l’indication géographique en question, même dans les
 cas où la véritable origine du produit est indiquée ou dans ceux où l’indication
 géographique est employée en traduction ou accompagnée d’expressions telles que
-«genre», «type», «style», «imitation» ou autres.226
+«genre», «type», «style», «imitation» ou autres.252
 2. L’enregistrement d’une marque de fabrique ou de commerce pour des vins qui
 contient une indication géographique identifiant des vins ou qui est constituée par
 une telle indication, ou l’enregistrement d’une marque de fabrique ou de commerce
@@ -19665,9 +21676,9 @@ de la présente section; il procédera au premier examen dans un délai de deux 
 compter de l’entrée en vigueur de l’Accord sur l’OMC. Toute question concernant le
 respect des obligations découlant de ces dispositions pourra être portée à l’attention
 du Conseil, qui, à la demande d’un Membre, tiendra des consultations avec tout
-226
+252
 
-384
+426
 
 Nonobstant la première phrase de l’art. 42, les Membres pourront, pour ce qui est de ces
 obligations, prévoir des mesures administratives pour les faire respecter.
@@ -19717,7 +21728,7 @@ section au sujet de l’usage ou de l’enregistrement d’une marque de fabriqu
 commerce devra être présentée dans un délai de cinq ans après que l’usage préjudiciable de l’indication protégée sera devenu généralement connu dans ce Membre ou
 après la date d’enregistrement de la marque de fabrique ou de commerce dans ce
 Membre, à condition que la marque ait été publiée à cette date, si celle-ci est antérieure à la date à laquelle l’usage préjudiciable sera devenu généralement connu dans
-385
+427
 
 0.632.20
 
@@ -19769,7 +21780,7 @@ causent un préjudice injustifié aux intérêts légitimes du titulaire du dess
 protégé, compte tenu des intérêts légitimes des tiers.
 3. La durée de la protection offerte atteindra au moins dix ans.
 
-386
+428
 
 Institution de l’OMC. Ac.
 
@@ -19786,7 +21797,7 @@ Objet brevetable
 1. Sous réserve des dispositions des par. 2 et 3, un brevet pourra être obtenu pour
 toute invention, de produit ou de procédé, dans tous les domaines technologiques, à
 condition qu’elle soit nouvelle, qu’elle implique une activité inventive et qu’elle soit
-susceptible d’application industrielle.227 Sous réserve des dispositions du par. 4 de
+susceptible d’application industrielle.253 Sous réserve des dispositions du par. 4 de
 l’art. 65, du par. 8 de l’art. 70 et du par. 3 du présent article, des brevets pourront
 être obtenus et il sera possible de jouir de droits de brevet sans discrimination quant
 au lieu d’origine de l’invention, au domaine technologique et au fait que les produits
@@ -19818,7 +21829,7 @@ a)
 
 dans les cas où l’objet du brevet est un produit, empêcher des tiers agissant
 sans son consentement d’accomplir les actes ci-après: fabriquer, utiliser,
-offrir à la vente, vendre ou importer228 à ces fins ce produit;
+offrir à la vente, vendre ou importer254 à ces fins ce produit;
 
 b)
 
@@ -19827,16 +21838,14 @@ sans son consentement d’accomplir l’acte consistant à utiliser le procédé
 les actes ci-après: utiliser, offrir à la vente, vendre ou importer à ces fins, au
 moins le produit obtenu directement par ce procédé.
 
-227
+253
 
 Aux fins de cet article, les expressions «activité inventive» et «susceptible d’application
-industrielle» pourront être considérées par un Membre comme synonymes,
-respectivement, des termes «non évidente» et «utile».
-228 Ce droit, comme tous les autres droits conférés en vertu du présent accord en ce qui
-concerne l’utilisation, la vente, l’importation ou d’autres formes de distribution de
-marchandises, est subordonné aux dispositions de l’art. 6.
+industrielle» pourront être considérées par un Membre comme synonymes, respectivement, des termes «non évidente» et «utile».
+254 Ce droit, comme tous les autres droits conférés en vertu du présent accord en ce qui
+concerne l’utilisation, la vente, l’importation ou d’autres formes de distribution de marchandises, est subordonné aux dispositions de l’art. 6.
 
-387
+429
 
 0.632.20
 
@@ -19867,7 +21876,7 @@ Art. 31
 
 Autres utilisations sans autorisation du détenteur du droit
 
-Dans les cas où la législation d’un Membre permet d’autres utilisations229 de l’objet
+Dans les cas où la législation d’un Membre permet d’autres utilisations255 de l’objet
 d’un brevet sans l’autorisation du détenteur du droit, y compris l’utilisation par les
 pouvoirs publics ou des tiers autorisés par ceux-ci, les dispositions suivantes seront
 respectées:
@@ -19892,9 +21901,9 @@ raisons démontrables de savoir qu’un brevet valide est ou sera utilisé par l
 pouvoirs publics ou pour leur compte, le détenteur du droit en sera avisé
 dans les moindres délais;
 
-229
+255
 
-388
+430
 
 On entend par «autres utilisations» les utilisations autres que celles qui sont autorisées en
 vertu de l’art. 30.
@@ -19967,7 +21976,7 @@ ii) le titulaire du premier brevet aura droit à une licence réciproque à des
 conditions raisonnables pour utiliser l’invention revendiquée dans le
 second brevet; et
 
-389
+431
 
 0.632.20
 
@@ -20008,7 +22017,7 @@ Accord autres que les par. f) et h) de l’art. 31, y compris ceux qui ont été
 mesure dans laquelle les produits pharmaceutiques produits dans le cadre d’une
 licence obligatoire peuvent être exportés au titre des dispositions de l’art. 31f).
 
-390
+432
 
 Institution de l’OMC. Ac.
 
@@ -20024,7 +22033,7 @@ Art. 33
 Durée de la protection
 
 La durée de la protection offerte ne prendra pas fin avant l’expiration d’une période
-de 20 ans à compter de la date du dépôt.230
+de 20 ans à compter de la date du dépôt.256
 Art. 34
 
 Brevets de procédé: charge de la preuve
@@ -20064,13 +22073,13 @@ de configuration») conformément aux art. 2 à 7 (sauf le par. 3 de l’art. 6)
 et au par. 3 de l’art. 16 du Traité sur la propriété intellectuelle en matière de circuits
 intégrés et, en outre, de respecter les dispositions ci-après.
 
-230
+256
 
 Il est entendu que les Membres qui n’ont pas un système de délivrance initiale pourront
 disposer que la durée de protection sera calculée à compter de la date du dépôt dans le
 système de délivrance initiale.
 
-391
+433
 
 0.632.20
 Art. 36
@@ -20080,7 +22089,7 @@ Tarifs douaniers
 Portée de la protection
 
 Sous réserve des dispositions du par. 1 de l’art. 37, les Membres considéreront
-comme illégaux les actes ci-après s’ils sont accomplis sans l’autorisation du détenteur du droit231: importer, vendre ou distribuer de toute autre manière, à des fins
+comme illégaux les actes ci-après s’ils sont accomplis sans l’autorisation du détenteur du droit257: importer, vendre ou distribuer de toute autre manière, à des fins
 commerciales, un schéma de configuration protégé, un circuit intégré dans lequel un
 schéma de configuration protégé est incorporé, ou un article incorporant un tel
 circuit intégré, uniquement dans la mesure où cet article continue de contenir un
@@ -20117,9 +22126,9 @@ ans à compter de la date de la première exploitation commerciale où que ce so
 le monde.
 3. Nonobstant les dispositions des par. 1 et 2, un Membre pourra disposer que la
 protection prendra fin quinze ans après la création du schéma de configuration.
-231
+257
 
-392
+434
 
 L’expression «détenteur du droit» employée dans cette section sera interprétée comme
 ayant le même sens que le terme «titulaire» employé dans le Traité IPIC.
@@ -20137,7 +22146,7 @@ Art. 39
 renseignements non divulgués conformément au par. 2 et les données communiquées aux pouvoirs publics ou à leurs organismes conformément au par. 3.
 2. Les personnes physiques et morales auront la possibilité d’empêcher que des renseignements licitement sous leur contrôle ne soient divulgués à des tiers ou acquis
 ou utilisés par eux sans leur consentement et d’une manière contraire aux usages
-commerciaux honnêtes232, sous réserve que ces renseignements:
+commerciaux honnêtes258, sous réserve que ces renseignements:
 a)
 
 soient secrets en ce sens que, dans leur globalité ou dans la configuration et
@@ -20170,15 +22179,13 @@ Art. 40
 1. Les Membres conviennent que certaines pratiques ou conditions en matière de
 concession de licences touchant aux droits de propriété intellectuelle qui limitent la
 
-232
+258
 
-Aux fins de cette disposition, l’expression «d’une manière contraire aux usages
-commerciaux honnêtes» s’entendra au moins des pratiques telles que la rupture de contrat,
-l’abus de confiance et l’incitation au délit, et comprend l’acquisition de renseignements
-non divulgués par des tiers qui savaient que ladite acquisition impliquait de telles
-pratiques ou qui ont fait preuve d’une grave négligence en l’ignorant.
+Aux fins de cette disposition, l’expression «d’une manière contraire aux usages commerciaux honnêtes» s’entendra au moins des pratiques telles que la rupture de contrat, l’abus
+de confiance et l’incitation au délit, et comprend l’acquisition de renseignements non divulgués par des tiers qui savaient que ladite acquisition impliquait de telles pratiques ou
+qui ont fait preuve d’une grave négligence en l’ignorant.
 
-393
+435
 
 0.632.20
 
@@ -20222,7 +22229,7 @@ Art. 41
 énoncées dans la présente partie, de manière à permettre une action efficace contre
 tout acte qui porterait atteinte aux droits de propriété intellectuelle couverts par le
 présent accord, y compris des mesures correctives rapides destinées à prévenir toute
-394
+436
 
 Institution de l’OMC. Ac.
 
@@ -20257,7 +22264,7 @@ Art. 42
 
 Procédures loyales et équitables
 
-Les Membres donneront aux détenteurs de droits233 accès aux procédures judiciaires
+Les Membres donneront aux détenteurs de droits259 accès aux procédures judiciaires
 civiles destinées à faire respecter les droits de propriété intellectuelle couverts par le
 présent accord. Les défendeurs devront être informés en temps opportun par un avis
 écrit suffisamment précis indiquant, entre autres choses, les fondements des allégations. Les parties seront autorisées à se faire représenter par un conseil juridique
@@ -20266,12 +22273,12 @@ matière de comparution personnelle obligatoire. Toutes les parties à de telles
 éléments de preuve pertinents. La procédure comportera un moyen d’identifier et de
 protéger les renseignements confidentiels, à moins que cela ne soit contraire aux
 prescriptions constitutionnelles existantes.
-233
+259
 
 Aux fins de la présente partie, l’expression «détenteur du droit» comprend les fédérations
 et associations habilitées à revendiquer un tel droit.
 
-395
+437
 
 0.632.20
 Art. 43
@@ -20325,7 +22332,7 @@ contrevenant, qui s’est livré à une activité portant une telle atteinte en 
 en ayant des motifs raisonnables de le savoir.
 2. Les autorités judiciaires seront également habilitées à ordonner au contrevenant
 de payer au détenteur du droit les frais, qui pourront comprendre les honoraires
-396
+438
 
 Institution de l’OMC. Ac.
 
@@ -20376,7 +22383,7 @@ respect des droits de propriété intellectuelle, les Membres ne dégageront aus
 les autorités que les agents publics de leur responsabilité qui les expose à des mesures correctives appropriées que dans les cas où ils auront agi ou eu l’intention
 d’agir de bonne foi dans le cadre de l’administration de ladite loi.
 
-397
+439
 
 0.632.20
 Art. 49
@@ -20429,7 +22436,7 @@ l’identification des marchandises considérées par l’autorité qui exécute
 base des par. 1 et 2 seront abrogées ou cesseront de produire leurs effets d’une autre
 manière, à la demande du défendeur, si une procédure conduisant à une décision au
 fond n’est pas engagée dans un délai raisonnable qui sera déterminé par l’autorité
-398
+440
 
 Institution de l’OMC. Ac.
 
@@ -20447,28 +22454,27 @@ au requérant, à la demande du défendeur, d’accorder à ce dernier un dédom
 substance à ceux qui sont énoncés dans la présente section.
 
 Section 4
-Prescriptions spéciales concernant les mesures à la frontière234
+Prescriptions spéciales concernant les mesures à la frontière260
 Art. 51
 
 Suspension de la mise en circulation par les autorités douanières
 
 Les Membres adopteront, conformément aux dispositions énoncées ci-après, des
-procédures235 permettant au détenteur d’un droit qui a des motifs valables de soupçonner que l’importation de marchandises de marque contrefaites ou de marchandises pirates portant atteinte au droit d’auteur236 est envisagée, de présenter aux
+procédures261 permettant au détenteur d’un droit qui a des motifs valables de soupçonner que l’importation de marchandises de marque contrefaites ou de marchandises pirates portant atteinte au droit d’auteur262 est envisagée, de présenter aux
 autorités administratives ou judiciaires compétentes une demande écrite visant à
 faire suspendre la mise en libre circulation de ces marchandises par les autorités
 douanières. Les Membres pourront permettre qu’une telle demande soit faite en ce
 qui concerne des marchandises qui impliquent d’autres atteintes à des droits de
 propriété intellectuelle, à condition que les prescriptions énoncées dans la présente
-section soient observées. Les Membres pourront aussi prévoir des procédures cor234
+section soient observées. Les Membres pourront aussi prévoir des procédures cor260
 
-Dans les cas où un Membre aura démantelé l’essentiel de ses mesures de contrôle
-touchant le mouvement de marchandises par-delà sa frontière avec un autre Membre
-membre de la même union douanière que lui, il ne sera pas tenu d’appliquer les
-dispositions de la présente section à cette frontière.
-235 Il est entendu qu’il ne sera pas obligatoire d’appliquer ces procédures aux importations de
+Dans les cas où un Membre aura démantelé l’essentiel de ses mesures de contrôle touchant le mouvement de marchandises par-delà sa frontière avec un autre Membre membre
+de la même union douanière que lui, il ne sera pas tenu d’appliquer les dispositions de la
+présente section à cette frontière.
+261 Il est entendu qu’il ne sera pas obligatoire d’appliquer ces procédures aux importations de
 marchandises mises sur le marché d’un autre pays par le détenteur du droit ou avec son
 consentement, ni aux marchandises en transit.
-236 Aux fins du présent accord:
+262 Aux fins du présent accord:
 a) l’expression «marchandises de marque contrefaites» s’entend de toutes les marchan
 dises, y compris leur emballage, portant sans autorisation une marque de fabrique ou
 de commerce qui est identique à la marque de fabrique ou de commerce valablement
@@ -20483,7 +22489,7 @@ indirectement à partir d’un article dans les cas où la réalisation de ces c
 constitué une atteinte au droit d’auteur ou à un droit connexe en vertu de la législa tion
 du pays d’importation.
 
-399
+441
 
 0.632.20
 
@@ -20535,7 +22541,7 @@ Durée de la suspension
 Si, dans un délai ne dépassant pas dix jours ouvrables après que le requérant aura été
 avisé de la suspension, les autorités douanières n’ont pas été informées qu’une
 procédure conduisant à une décision au fond a été engagée par une partie autre que
-le défendeur ou que l’autorité dûment habilitée à cet effet a pris des mesures provi400
+le défendeur ou que l’autorité dûment habilitée à cet effet a pris des mesures provi442
 
 Institution de l’OMC. Ac.
 
@@ -20592,7 +22598,7 @@ c)
 les Membres ne dégageront aussi bien les autorités que les agents publics de
 leur responsabilité qui les expose à des mesures correctives appropriées que
 dans les cas où ils auront agi ou eu l’intention d’agir de bonne foi.
-401
+443
 
 0.632.20
 Art. 59
@@ -20639,7 +22645,7 @@ Art. 62
 des droits de propriété intellectuelle prévus aux sections 2 à 6 de la Partie II, que
 soient respectées des procédures et formalités raisonnables. Ces procédures et formalités seront compatibles avec les dispositions du présent accord.
 2. Dans les cas où l’acquisition d’un droit de propriété intellectuelle est subordonnée à la condition que ce droit soit octroyé ou enregistré, les Membres feront en
-sorte que les procédures d’octroi ou d’enregistrement, sous réserve que les condi402
+sorte que les procédures d’octroi ou d’enregistrement, sous réserve que les condi444
 
 Institution de l’OMC. Ac.
 
@@ -20683,7 +22689,7 @@ l’art. 6ter de la Convention de Paris (1967).
 3. Chaque Membre devra être prêt à fournir à un autre Membre qui lui en fait la
 demande par écrit des renseignements du genre de ceux qui sont mentionnés au
 
-403
+445
 
 0.632.20
 
@@ -20734,7 +22740,7 @@ problèmes spéciaux dans l’élaboration et la mise en œuvre de lois et régl
 en matière de propriété intellectuelle, pourra aussi bénéficier d’un délai comme il est
 prévu au par. 2.
 
-404
+446
 
 Institution de l’OMC. Ac.
 
@@ -20789,7 +22795,7 @@ Conseil des aspects des droits de propriété intellectuelle qui touchent
 au commerce
 
 Le Conseil des ADPIC suivra le fonctionnement du présent accord et, en particulier,
-contrôlera si les Membres s’acquittent des obligations qui en résultent, et il ménage405
+contrôlera si les Membres s’acquittent des obligations qui en résultent, et il ménage447
 
 0.632.20
 
@@ -20836,7 +22842,7 @@ investissement important a été effectué, avant la date d’acceptation de l�
 l’OMC par ce Membre, tout Membre pourra prévoir de limiter les mesures correctives que peut obtenir le détenteur du droit en ce qui concerne la continuation de ces
 actes après la date d’application du présent accord pour ce Membre. Dans de tels
 
-406
+448
 
 Institution de l’OMC. Ac.
 
@@ -20889,7 +22895,7 @@ sur l’OMC, une demande de brevet ait été déposée et un brevet ait été d�
 ce produit dans un autre Membre et qu’une approbation de commercialisation ait été
 obtenue dans cet autre Membre.
 
-407
+449
 
 0.632.20
 Art. 71
@@ -20945,7 +22951,7 @@ ou comme empêchant un Membre de prendre des mesures en application de
 ses engagements au titre de la Charte des Nations Unies, en vue du maintien
 de la paix et de la sécurité internationales.
 
-408
+450
 
 Institution de l’OMC. Ac.
 
@@ -20960,17 +22966,17 @@ produit fabriqué au moyen d’un procédé breveté, du secteur pharmaceutique
 nécessaire pour remédier aux problèmes de santé publique tels qu’ils sont
 reconnus au par. 1 de la Déclaration sur l’Accord sur les ADPIC et la santé
 publique (WT/MIN(01)/DEC/2). Il est entendu qu’elle inclurait les principes
-actifs nécessaires à la fabrication du produit et les kits de diagnostic nécessaires à son utilisation237;
+actifs nécessaires à la fabrication du produit et les kits de diagnostic nécessaires à son utilisation263;
 
 b)
 
 l’expression «Membre importateur admissible» s’entend de tout pays moins
-avancé Membre et de tout autre Membre qui a notifié238 au Conseil des
+avancé Membre et de tout autre Membre qui a notifié264 au Conseil des
 ADPIC son intention d’utiliser le système décrit à l’art. 31bis et dans la présente annexe («système») en tant qu’importateur, étant entendu qu’un
 Membre pourra notifier à tout moment qu’il utilisera le système en totalité
 ou d’une manière limitée, par exemple uniquement dans des situations d’urgence nationale ou d’autres circonstances d’extrême urgence ou en cas
 d’utilisation publique à des fins non commerciales. Il est à noter que certains
-Membres n’utiliseront pas le système décrit en tant que Membres importateurs239 et que certains autres Membres ont déclaré que, s’ils utilisent le système, ce serait uniquement dans des situations d’urgence nationale ou
+Membres n’utiliseront pas le système décrit en tant que Membres importateurs265 et que certains autres Membres ont déclaré que, s’ils utilisent le système, ce serait uniquement dans des situations d’urgence nationale ou
 d’autres circonstances d’extrême urgence;
 
 c)
@@ -20981,30 +22987,30 @@ importateur admissible et les exporter vers ce Membre.
 2. Les modalités mentionnées au par. 1 de l’art. 31bis prévoient que:
 a)
 
-le(s) Membre(s) importateur(s) admissible(s)240 a (ont) présenté au Conseil
+le(s) Membre(s) importateur(s) admissible(s)266 a (ont) présenté au Conseil
 des ADPIC une notification, qui:
-i) spécifie les noms et les quantités attendues du (des) produit(s) nécessaire(s)241,
+i) spécifie les noms et les quantités attendues du (des) produit(s) nécessaire(s)267,
 ii) confirme que le Membre importateur admissible en question, autre
 qu’un pays moins avancé Membre, a établi qu’il avait des capacités de
 fabrication insuffisantes ou n’en disposait pas dans le secteur pharma-
 
-237
-238
+263
+264
 
 Cet alinéa est sans préjudice de l’al. 1b).
 Il est entendu que la notification n’a pas à être approuvée par un organe de l’OMC pour
 que le système puisse être utilisé.
-239 Australie, Canada, Communautés européennes avec, aux fins de l’art. 31bis et de la
+265 Australie, Canada, Communautés européennes avec, aux fins de l’art. 31bis et de la
 présente annexe, leurs États membres, États-Unis, Islande, Japon, Norvège,
 Nouvelle-Zélande et Suisse.
-240 Des notifications conjointes contenant les renseignements requis au titre de cet alinéa
+266 Des notifications conjointes contenant les renseignements requis au titre de cet alinéa
 peuvent être présentées par les organisations régionales visées au par. 3 de l’art. 31bis, au
 nom des Membres importateurs admissibles utilisant le système qui sont parties à ces
 organisations, avec l’accord de ces parties.
-241 La notification sera rendue publique par le Secrétariat de l’OMC par affichage sur une
+267 La notification sera rendue publique par le Secrétariat de l’OMC par affichage sur une
 page du site Web de l’OMC consacrée au système.
 
-409
+451
 
 0.632.20
 
@@ -21015,7 +23021,7 @@ dans l’Appendice de la présente annexe, et
 iii) confirme que, dans les cas où un produit pharmaceutique est breveté sur
 son territoire, il a accordé ou entend accorder une licence obligatoire
 conformément aux art. 31 et 31bis du présent Accord et aux dispositions
-de la présente annexe242;
+de la présente annexe268;
 b)
 
 la licence obligatoire délivrée par le Membre exportateur dans le cadre du
@@ -21029,7 +23035,7 @@ ii) les produits produits dans le cadre de la licence seront clairement identifi
 coloration/mise en forme spéciale des produits eux-mêmes, à condition
 que cette distinction soit matériellement possible et n’ait pas une incidence importante sur le prix, et
 iii) avant que l’expédition commence, le titulaire de la licence affichera sur
-un site Web243 les renseignements suivants:
+un site Web269 les renseignements suivants:
 – les quantités fournies à chaque destination comme il est mentionné
 à l’al. i) ci-dessus, et
 – les caractéristiques distinctives du (des) produit(s) mentionnées à
@@ -21037,8 +23043,8 @@ l’al. ii) ci-dessus;
 
 c)
 
-le Membre exportateur notifiera244 au Conseil des ADPIC l’octroi de la
-licence, y compris les conditions qui y sont attachées.245 Les renseignements
+le Membre exportateur notifiera270 au Conseil des ADPIC l’octroi de la
+licence, y compris les conditions qui y sont attachées.271 Les renseignements
 fournis comprendront le nom et l’adresse du titulaire de la licence, le(s) produit(s) pour lequel (lesquels) la licence a été accordée, la (les) quantité(s)
 pour laquelle (lesquelles) elle a été accordée, le(s) pays auquel (auxquels)
 le(s) produit(s) doit (doivent) être fourni(s) et la durée de la licence. La
@@ -21047,18 +23053,18 @@ ci-dessus.
 
 3. Afin de garantir que les produits importés dans le cadre du système sont utilisés
 aux fins de santé publique qui sous-tendent leur importation, les Membres importateurs admissibles prendront, dans la limite de leurs moyens, des mesures raisonnables proportionnées à leurs capacités administratives et au risque de détournement
-242
-243
+268
+269
 
 Cet alinéa est sans préjudice de l’art. 66.1 du présent Accord.
 Le titulaire de la licence pourra utiliser à cet effet son propre site Internet ou, avec l’aide
 du Secrétariat de l’OMC, la page du site Web de l’OMC consacrée au système.
-244 Il est entendu que la notification n’a pas à être approuvée par un organe de l’OMC pour
+270 Il est entendu que la notification n’a pas à être approuvée par un organe de l’OMC pour
 que le système puisse être utilisé.
-245 La notification sera rendue publique par le Secrétariat de l’OMC par affichage sur une
+271 La notification sera rendue publique par le Secrétariat de l’OMC par affichage sur une
 page du site Web de l’OMC consacrée au système.
 
-410
+452
 
 Institution de l’OMC. Ac.
 
@@ -21096,7 +23102,7 @@ publique ainsi que de tous autres travaux pertinents du Conseil des ADPIC.
 afin d’assurer son application effective et présentera chaque année un rapport sur son
 application au Conseil général.
 
-411
+453
 
 0.632.20
 
@@ -21121,7 +23127,7 @@ insuffisante pour répondre à ses besoins. Lorsqu’il sera établi que cette
 capacité est devenue suffisante pour répondre aux besoins du Membre, le
 système ne s’appliquera plus.
 
-412
+454
 
 Institution de l’OMC. Ac.
 
@@ -21167,7 +23173,7 @@ Administration
 
 1. L’Organe de règlement des différends est institué pour administrer les présentes
 règles et procédures et, sauf disposition contraire d’un accord visé, les dispositions
-des accords visés relatives aux consultations et au règlement des différends. En con413
+des accords visés relatives aux consultations et au règlement des différends. En con455
 
 0.632.20
 
@@ -21185,13 +23191,13 @@ mesures qu’engagera l’ORD en ce qui concerne ce différend.
 des différends en rapport avec des dispositions des accords visés respectifs.
 3. L’ORD se réunira aussi souvent qu’il sera nécessaire pour s’acquitter de ses
 fonctions dans les délais prévus par le présent mémorandum d’accord.
-4. Dans les cas où les règles et procédures du présent mémorandum d’accord prévoient que l’ORD doit prendre une décision, celui-ci le fera par consensus.246
+4. Dans les cas où les règles et procédures du présent mémorandum d’accord prévoient que l’ORD doit prendre une décision, celui-ci le fera par consensus.272
 Art. 3
 
 Dispositions générales
 
 1. Les Membres affirment leur adhésion aux principes du règlement des différends
-appliqués jusqu’ici conformément aux art. XXII et XXIII du GATT de 1947247, et
+appliqués jusqu’ici conformément aux art. XXII et XXIII du GATT de 1947273, et
 aux règles et procédures telles qu’elles sont précisées et modifiées dans le présent
 mémorandum d’accord.
 2. Le système de règlement des différends de l’OMC est un élément essentiel pour
@@ -21207,14 +23213,14 @@ obligations des Membres.
 la régler de manière satisfaisante conformément aux droits et obligations résultant du
 présent mémorandum d’accord et des accords visés.
 
-246
+272
 
 L’ORD sera réputé avoir pris une décision par consensus sur une question dont il a été
 saisi si aucun Membre, présent à la réunion de l’ORD au cours de laquelle la décision est
 prise, ne s’oppose formellement à la décision proposée.
-247 RS 0.632.21
+273 RS 0.632.21
 
-414
+456
 
 Institution de l’OMC. Ac.
 
@@ -21256,7 +23262,7 @@ visés relatives aux consultations à la date d’entrée en vigueur de l’Acco
 l’OMC, ou après celle-ci. S’agissant des différends pour lesquels une demande de
 consultations au titre du GATT de 1947 ou de tout autre accord ayant précédé les
 accords visés a été présentée avant la date d’entrée en vigueur de l’Accord sur
-415
+457
 
 0.632.20
 
@@ -21264,7 +23270,7 @@ Tarifs douaniers
 
 l’OMC, les règles et procédures pertinentes de règlement des différends applicables
 immédiatement avant la date d’entrée en vigueur de l’Accord sur l’OMC resteront
-d’application.248
+d’application.274
 12. Nonobstant le par. 11, si une plainte est déposée par un pays en développement
 Membre contre un pays développé Membre, sur la base de l’un des accords visés, la
 partie plaignante aura le droit d’invoquer, au lieu des dispositions contenues dans les
@@ -21281,7 +23287,7 @@ Consultations
 1. Les Membres affirment leur résolution de renforcer et d’améliorer l’efficacité des
 procédures de consultation utilisées par les Membres.
 2. Chaque Membre s’engage à examiner avec compréhension toutes représentations
-que pourra lui adresser un autre Membre au sujet de mesures affectant le fonctionnement de tout accord visé prises sur son territoire et à ménager des possibilités adéquates de consultation sur ces représentations.249
+que pourra lui adresser un autre Membre au sujet de mesures affectant le fonctionnement de tout accord visé prises sur son territoire et à ménager des possibilités adéquates de consultation sur ces représentations.275
 3. Si une demande de consultations est formulée en vertu d’un accord visé, le
 Membre auquel la demande est adressée y répondra, sauf accord mutuel, dans les dix
 jours suivant la date de sa réception et engagera des consultations de bonne foi au
@@ -21296,16 +23302,16 @@ Conseils et Comités compétents par le Membre qui demande l’ouverture de cons
 visé, avant de poursuivre leur action au titre du présent mémorandum d’accord, les
 Membres devraient s’efforcer d’arriver à un règlement satisfaisant de la question.
 
-248
+274
 
 Ce paragraphe s’appliquera aussi aux différends au sujet desquels les rapports des groupes
 spéciaux n’ont pas été adoptés ou n’ont pas été pleinement mis en œuvre.
-249 Dans les cas où les dispositions de tout autre accord visé au sujet de mesures prises par
+275 Dans les cas où les dispositions de tout autre accord visé au sujet de mesures prises par
 des gouvernements ou administrations régionaux ou locaux sur le territoire d’un Membre
 diffèrent des dispositions du présent paragraphe, les dispositions de cet autre accord visé
 prévaudront.
 
-416
+458
 
 Institution de l’OMC. Ac.
 
@@ -21324,7 +23330,7 @@ effort pour accélérer la procédure dans toute la mesure du possible.
 10. Au cours des consultations, les Membres devraient accorder une attention spéciale aux problèmes et intérêts particuliers des pays en développement Membres.
 11. Chaque fois qu’un Membre autre que les Membres qui prennent part aux consultations considérera qu’il a un intérêt commercial substantiel dans les consultations
 tenues en vertu du par. 1 de l’art. XXII du GATT de 1994, du par. 1 de l’art. XXII
-de l’AGCS ou des dispositions correspondantes des autres accords visés250, il pourra
+de l’AGCS ou des dispositions correspondantes des autres accords visés276, il pourra
 informer lesdits Membres ainsi que l’ORD, dans les dix jours suivant la date de
 transmission de la demande de consultations au titre dudit article, de son désir d’être
 admis à participer aux consultations. Ledit Membre sera admis à participer aux
@@ -21334,7 +23340,7 @@ informeront l’ORD. S’il n’est pas donné suite à la demande de participer
 du par. 1 de l’art. XXII ou du par. 1 de l’art. XXIII de l’AGCS, ou des dispositions
 correspondantes des autres accords visés.
 
-250
+276
 
 Les dispositions correspondantes des accords visés relatives aux consultations sont les
 suivantes: Accord sur l’agriculture, art. 19; Accord sur l’application des mesures sanitaires et phytosanitaires, par. 1 de l’art. 11; Accord sur les textiles et les vêtements, par. 4
@@ -21342,14 +23348,12 @@ de l’art. 8; Accord sur les obstacles techniques au commerce, par. 1 de l’ar
 sur les mesures concernant les investissements et liées au commerce, art. 8; Accord sur la
 mise en œuvre de l’art. VI du GATT de 1994, par. 2 de l’art. 17; Accord sur la mise en
 œuvre de l’art. VII du GATT de 1994, par. 2 de l’art. 19; Accord sur l’inspection avant
-expédition, art. 7; Accord sur les règles d’origine, art. 7; Accord sur les procédures de
-licences d’importation, art. 6; Accord sur les subventions et les mesures compensatoires,
+expédition, art. 7; Accord sur les règles d’origine, art. 7; Accord sur les procédures de licences d’importation, art. 6; Accord sur les subventions et les mesures compensatoires,
 art. 30; Accord sur les sauvegardes, art. 14; Accord sur les aspects des droits de propriété
 intellectuelle qui touchent au commerce, art. 64.1; et les dispositions correspondantes des
-Accords commerciaux plurilatéraux relatives aux consultations, telles qu’elles sont
-déterminées par les organes compétents de chaque Accord et notifiées à l’ORD.
+Accords commerciaux plurilatéraux relatives aux consultations, telles qu’elles sont déterminées par les organes compétents de chaque Accord et notifiées à l’ORD.
 
-417
+459
 
 0.632.20
 Art. 5
@@ -21384,16 +23388,16 @@ Etablissement de groupes spéciaux
 1. Si la partie plaignante le demande, un groupe spécial sera établi au plus tard à la
 réunion de l’ORD qui suivra celle à laquelle la demande aura été inscrite pour la
 première fois à l’ordre du jour de l’ORD, à moins qu’à ladite réunion l’ORD ne
-décide par consensus de ne pas établir de groupe spécial.251
+décide par consensus de ne pas établir de groupe spécial.277
 2. La demande d’établissement d’un groupe spécial sera présentée par écrit. Elle
 précisera si des consultations ont eu lieu, indiquera les mesures spécifiques en cause
 et contiendra un bref exposé du fondement juridique de la plainte, qui doit être suffisant pour énoncer clairement le problème. Dans le cas où la partie requérante
 demande l’établissement d’un groupe spécial dont le mandat diffère du mandat type,
 sa demande écrite contiendra le texte du mandat spécial proposé.
 
-251
+277
 
-418
+460
 
 Si la partie plaignante le demande, l’ORD sera convoqué pour une réunion à cette fin dans
 les 15 jours suivant la présentation de la demande, à condition qu’il soit donné un préavis
@@ -21426,28 +23430,28 @@ Composition des groupes spéciaux
 1. Les groupes spéciaux seront composés de personnes très qualifiées ayant ou non
 des attaches avec des administrations nationales, y compris des personnes qui ont
 fait partie d’un groupe spécial ou présenté une affaire devant un tel groupe, qui ont
-été représentants d’un Membre ou d’une partie contractante au GATT de 1947252, ou
+été représentants d’un Membre ou d’une partie contractante au GATT de 1947278, ou
 représentants auprès du Conseil ou du Comité d’un accord visé ou de l’accord qui l’a
 précédé, ou qui ont fait partie du Secrétariat, qui ont enseigné le droit ou la politique
 commercial international ou publié des ouvrages dans ces domaines, ou qui ont été
 responsables de la politique commerciale d’un Membre.
 2. Les membres des groupes spéciaux devraient être choisis de façon à assurer
 l’indépendance des membres, la participation de personnes d’origines et de formations suffisamment diverses, ainsi qu’un large éventail d’expérience.
-3. Aucun ressortissant des Membres dont le gouvernement253 est partie à un différend, ou tierce partie au sens du par. 2 de l’art. 10, ne siégera au groupe spécial
+3. Aucun ressortissant des Membres dont le gouvernement279 est partie à un différend, ou tierce partie au sens du par. 2 de l’art. 10, ne siégera au groupe spécial
 appelé à en connaître, à moins que les parties au différend n’en conviennent autrement.
 4. Pour aider au choix des personnes appelées à faire partie de groupes spéciaux, le
 Secrétariat tiendra une liste indicative de personnes ayant ou non des attaches avec
 des administrations nationales et possédant les qualifications indiquées au par. 1,
 parmi lesquelles les membres des groupes spéciaux seront choisis selon qu’il sera
-approprié. Cette liste comprendra la liste des personnes sans attaches avec des administrations nationales appelées à faire partie de groupes spéciaux établie le 30 no252
-253
+approprié. Cette liste comprendra la liste des personnes sans attaches avec des administrations nationales appelées à faire partie de groupes spéciaux établie le 30 no278
+279
 
 RS 0.632.21
 Dans le cas où une union douanière ou un marché commun est partie à un différend, cette
 disposition s’applique aux ressortissants de tous les pays membres de l’union douanière
 ou du marché commun.
 
-419
+461
 
 0.632.20
 
@@ -21490,7 +23494,7 @@ les frais de déplacement et les indemnités de subsistance, seront mis à la ch
 budget de l’OMC conformément aux critères qu’adoptera le Conseil général sur la
 base de recommandations du Comité du budget, des finances et de l’administration.
 
-420
+462
 
 Institution de l’OMC. Ac.
 
@@ -21543,7 +23547,7 @@ un groupe spécial devrait procéder à une évaluation objective de la question
 est saisi, y compris une évaluation objective des faits de la cause, de l’applicabilité
 des dispositions des accords visés pertinents et de la conformité des faits avec ces
 
-421
+463
 
 0.632.20
 
@@ -21588,7 +23592,7 @@ faire savoir qu’une solution a été trouvée.
 procédera à son examen, depuis la date à laquelle sa composition et son mandat
 auront été arrêtés jusqu’à celle à laquelle le rapport final sera remis aux parties au
 différend, ne dépassera pas, en règle générale, six mois. En cas d’urgence, y compris
-422
+464
 
 Institution de l’OMC. Ac.
 
@@ -21634,7 +23638,7 @@ jugerait ces renseignements nécessaires et appropriés. Les renseignements conf
 2. Les groupes spéciaux pourront demander des renseignements à toute source
 qu’ils jugeront appropriée et consulter des experts pour obtenir leur avis sur certains
 aspects de la question. A propos d’un point de fait concernant une question scientifique ou une autre question technique soulevée par une partie à un différend, les
-groupes spéciaux pourront demander un rapport consultatif écrit à un groupe con423
+groupes spéciaux pourront demander un rapport consultatif écrit à un groupe con465
 
 0.632.20
 
@@ -21680,14 +23684,14 @@ examiné.
 3. Les parties à un différend auront le droit de participer pleinement à l’examen du
 rapport du groupe spécial par l’ORD et leurs vues seront dûment consignées.
 
-424
+466
 
 Institution de l’OMC. Ac.
 
 0.632.20
 
 4. Dans les 60 jours suivant la date de distribution du rapport d’un groupe spécial
-aux Membres, ce rapport sera adopté à une réunion de l’ORD254, à moins qu’une
+aux Membres, ce rapport sera adopté à une réunion de l’ORD280, à moins qu’une
 partie au différend ne notifie formellement à l’ORD sa décision de faire appel ou que
 l’ORD ne décide par consensus de ne pas adopter le rapport. Si une partie a notifié
 sa décision de faire appel, le rapport du groupe spécial ne sera pas examiné par
@@ -21724,13 +23728,12 @@ présenter des communications écrites à l’Organe d’appel et avoir la possi
 faire entendre par lui.
 5. En règle générale, la durée de la procédure, entre la date à laquelle une partie au
 différend notifiera formellement sa décision de faire appel et la date à laquelle
-l’Organe d’appel distribuera son rapport, ne dépassera pas 60 jours. Lorsqu’il éta254
+l’Organe d’appel distribuera son rapport, ne dépassera pas 60 jours. Lorsqu’il éta280
 
-S’il n’est pas prévu de réunion de l’ORD pendant cette période, à un moment qui
-permette de satisfaire aux prescriptions des par. 1 et 4 de l’art. 16, l’ORD tiendra une
-réunion à cette fin.
+S’il n’est pas prévu de réunion de l’ORD pendant cette période, à un moment qui permette de satisfaire aux prescriptions des par. 1 et 4 de l’art. 16, l’ORD tiendra une réunion
+à cette fin.
 
-425
+467
 
 0.632.20
 
@@ -21764,7 +23767,7 @@ Adoption des rapports de l’Organe d’appel
 14. Un rapport de l’Organe d’appel sera adopté par l’ORD et accepté sans condition
 par les parties au différend, à moins que l’ORD ne décide par consensus de ne pas
 adopter le rapport de l’Organe d’appel, dans les 30 jours suivant sa distribution aux
-Membres.255 Cette procédure d’adoption est sans préjudice du droit des Membres
+Membres.281 Cette procédure d’adoption est sans préjudice du droit des Membres
 d’exprimer leurs vues sur un rapport de l’Organe d’appel.
 Art. 18
 
@@ -21775,9 +23778,9 @@ d’appel en ce qui concerne les questions que l’un ou l’autre examine.
 2. Les communications écrites présentées au groupe spécial ou à l’Organe d’appel
 seront traitées comme confidentielles, mais elles seront tenues à la disposition des
 parties au différend. Aucune disposition du présent mémorandum d’accord
-n’empêchera une partie à un différend de communiquer au public ses propres posi255
+n’empêchera une partie à un différend de communiquer au public ses propres posi281
 
-426
+468
 
 S’il n’est pas prévu de réunion de l’ORD pendant cette période, celui-ci tiendra une
 réunion à cette fin.
@@ -21796,8 +23799,8 @@ Art. 19
 Recommandations d’un groupe spécial ou de l’Organe d’appel
 
 1. Dans les cas où un groupe spécial ou l’Organe d’appel conclura qu’une mesure
-est incompatible avec un accord visé, il recommandera que le Membre concerné256
-la rende conforme audit accord.257 Outre les recommandations qu’il fera, le groupe
+est incompatible avec un accord visé, il recommandera que le Membre concerné282
+la rende conforme audit accord.283 Outre les recommandations qu’il fera, le groupe
 spécial ou l’Organe d’appel pourra suggérer au Membre concerné des façons de
 mettre en œuvre ces recommandations.
 2. Conformément au par. 2 de l’art. 3, dans leurs constatations et leurs recommandations, le groupe spécial et l’Organe d’appel ne pourront pas accroître ou diminuer les
@@ -21821,17 +23824,17 @@ Membres, il est indispensable de donner suite dans les moindres délais aux reco
 2. Une attention particulière devrait être accordée aux questions qui affecteraient les
 intérêts des pays en développement Membres pour ce qui est des mesures qui
 auraient fait l’objet des procédures de règlement des différends.
-3. A une réunion de l’ORD qui se tiendra dans les 30 jours258 suivant la date
-d’adoption du rapport du groupe spécial ou de l’Organe d’appel, le Membre concerné informera l’ORD de ses intentions au sujet de la mise en œuvre des recommandations et décisions de celui-ci. S’il est irréalisable pour un Membre de se con256
+3. A une réunion de l’ORD qui se tiendra dans les 30 jours284 suivant la date
+d’adoption du rapport du groupe spécial ou de l’Organe d’appel, le Membre concerné informera l’ORD de ses intentions au sujet de la mise en œuvre des recommandations et décisions de celui-ci. S’il est irréalisable pour un Membre de se con282
 
 Le «Membre concerné» est la partie au différend à laquelle le groupe spécial ou l’Organe
 d’appel adressent leurs recommandations.
-257 Pour ce qui est des recommandations dans les affaires qui ne comportent pas de violation
+283 Pour ce qui est des recommandations dans les affaires qui ne comportent pas de violation
 du GATT de 1994 ni de tout autre accord visé, voir l’art. 26.
-258 S’il n’est pas prévu de réunion de l’ORD pendant cette période, celui-ci tiendra une
+284 S’il n’est pas prévu de réunion de l’ORD pendant cette période, celui-ci tiendra une
 réunion à cette fin.
 
-427
+469
 
 0.632.20
 
@@ -21851,8 +23854,8 @@ suivant la date d’adoption des recommandations et décisions; ou, en l’absen
 c)
 
 un délai déterminé par arbitrage contraignant dans les 90 jours suivant la
-date d’adoption des recommandations et décisions.259 Dans cette procédure
-d’arbitrage, l’arbitre260 devrait partir du principe que le délai raisonnable
+date d’adoption des recommandations et décisions.285 Dans cette procédure
+d’arbitrage, l’arbitre286 devrait partir du principe que le délai raisonnable
 pour la mise en œuvre des recommandations du groupe spécial ou de
 l’Organe d’appel ne devrait pas dépasser quinze mois à compter de la date
 d’adoption du rapport du groupe spécial ou de l’Organe d’appel. Toutefois,
@@ -21882,14 +23885,14 @@ recommandations ou décisions sera inscrite à l’ordre du jour de la réunion 
 après une période de six mois suivant la date à laquelle le délai raisonnable prévu au
 par. 3 aura été fixée et restera inscrite à l’ordre du jour des réunions de l’ORD
 jusqu’à ce qu’elle soit résolue. Dix jours au moins avant chacune de ces réunions, le
-259
+285
 
 Si les parties ne parviennent pas à s’entendre sur le choix d’un arbitre dans un délai de
 10 jours après que la question aura été soumise à arbitrage, le Directeur général désignera
 l’arbitre dans les dix jours, après avoir consulté les parties.
-260 Le terme «arbitre» s’entendra soit d’une personne, soit d’un groupe.
+286 Le terme «arbitre» s’entendra soit d’une personne, soit d’un groupe.
 
-428
+470
 
 Institution de l’OMC. Ac.
 
@@ -21940,7 +23943,7 @@ si cette partie considère qu’il n’est pas possible ou efficace de suspendre
 concessions ou d’autres obligations en ce qui concerne d’autres secteurs au
 titre du même accord, et que les circonstances sont suffisamment graves, elle
 
-429
+471
 
 0.632.20
 
@@ -21968,7 +23971,7 @@ f)
 
 aux fins du présent paragraphe, le terme «secteur» désigne:
 i) pour ce qui est des marchandises, toutes les marchandises;
-ii) pour ce qui est des services, un secteur principal recensé dans la «Classification sectorielle des services», qui recense ces secteurs261;
+ii) pour ce qui est des services, un secteur principal recensé dans la «Classification sectorielle des services», qui recense ces secteurs287;
 iii) pour ce qui est des aspects des droits de propriété intellectuelle qui touchent au commerce, chacune des catégories de droits de propriété intellectuelle visées dans la section 1, 2, 3, 4, 5, 6 ou 7 de la Partie II, ou les
 obligations résultant de la Partie III ou de la Partie IV de l’Accord sur
 les ADPIC;
@@ -21989,9 +23992,9 @@ un accord visé interdit une telle suspension.
 6. Lorsque la situation décrite au par. 2 se produira, l’ORD accordera, sur demande,
 l’autorisation de suspendre des concessions ou d’autres obligations dans un délai de
 30 jours à compter de l’expiration du délai raisonnable, à moins qu’il ne décide par
-261
+287
 
-430
+472
 
 La liste qui figure dans le document MTN.GNS/W/120 recense onze secteurs.
 
@@ -22003,10 +24006,10 @@ consensus de rejeter la demande. Toutefois, si le Membre concerné conteste le
 niveau de la suspension proposée, ou affirme que les principes et procédures énoncés au par. 3 n’ont pas été suivis dans les cas où une partie plaignante a demandé
 l’autorisation de suspendre des concessions ou d’autres obligations conformément
 au par. 3 b) ou c), la question sera soumise à arbitrage. Cet arbitrage sera assuré par
-le groupe spécial initial, si les membres sont disponibles, ou par un arbitre262 désigné
+le groupe spécial initial, si les membres sont disponibles, ou par un arbitre288 désigné
 par le Directeur général, et sera mené à bien dans les 60 jours suivant la date à
 laquelle le délai raisonnable sera venu à expiration. Les concessions ou autres obligations ne seront pas suspendues pendant l’arbitrage.
-7. L’arbitre263, agissant en vertu du par. 6, n’examinera pas la nature des concessions ou des autres obligations à suspendre, mais déterminera si le niveau de ladite
+7. L’arbitre289, agissant en vertu du par. 6, n’examinera pas la nature des concessions ou des autres obligations à suspendre, mais déterminera si le niveau de ladite
 suspension est équivalent au niveau de l’annulation ou de la réduction des avantages.
 L’arbitre pourra aussi déterminer si la suspension de concessions ou d’autres obligations proposée est autorisée en vertu de l’accord visé. Toutefois, si la question soumise à arbitrage comprend l’affirmation selon laquelle les principes et procédures
 énoncés au par. 3 n’ont pas été suivis, l’arbitre examinera cette affirmation. Dans le
@@ -22030,21 +24033,21 @@ prises par des gouvernements ou administrations régionaux ou locaux sur le terr
 visé n’a pas été observée, le Membre responsable prendra toutes mesures raisonnables en son pouvoir pour faire en sorte qu’elle le soit. Dans les cas où il n’aura pas
 été possible d’obtenir que cette disposition soit observée, les dispositions des
 
-262
-263
+288
+289
 
 Le terme «arbitre» s’entend soit d’une personne, soit d’un groupe.
 Le terme «arbitre» s’entend soit d’une personne, soit d’un groupe, soit des membres du
 groupe spécial initial siégeant en qualité d’arbitre.
 
-431
+473
 
 0.632.20
 
 Tarifs douaniers
 
 accords visés et du présent mémorandum d’accord relatives à la compensation et à la
-suspension de concessions ou d’autres obligations seront d’application.264
+suspension de concessions ou d’autres obligations seront d’application.290
 Art. 23
 
 Renforcement du système multilatéral
@@ -22089,13 +24092,12 @@ a pour effet d’annuler ou de compromettre des avantages, les parties plaignant
 feront preuve de modération lorsqu’elles demanderont une compensation ou l’autorisation de suspendre l’application de concessions ou d’autres obligations conformément aux présentes procédures.
 2. Dans toute affaire soumise au règlement des différends concernant un pays moins
 avancé Membre pour laquelle aucune solution satisfaisante n’aura été trouvée au
-264
+290
 
-432
+474
 
 Dans les cas où les dispositions de tout accord visé au sujet de mesures prises par des
-gouvernements ou administrations régionaux ou locaux sur le territoire d’un Membre
-diffèrent des dispositions de ce paragraphe, les dispositions de l’accord visé prévaudront.
+gouvernements ou administrations régionaux ou locaux sur le territoire d’un Membre diffèrent des dispositions de ce paragraphe, les dispositions de l’accord visé prévaudront.
 
 Institution de l’OMC. Ac.
 
@@ -22150,7 +24152,7 @@ b)
 dans les cas où il a été constaté qu’une mesure annule ou compromet des
 avantages résultant de l’accord visé en l’espèce ou entrave la réalisation des
 
-433
+475
 
 0.632.20
 
@@ -22202,7 +24204,7 @@ d’offrir des services de secrétariat et un soutien technique.
 2. A la demande d’un Membre, le Secrétariat lui apportera son concours dans le
 règlement d’un différend, mais il sera peut-être aussi nécessaire de donner des avis
 et une aide juridiques additionnels aux pays en développement Membres en ce qui
-434
+476
 
 Institution de l’OMC. Ac.
 
@@ -22217,7 +24219,7 @@ Membres intéressés, qui porteront sur les présentes procédures et les pratiq
 règlement des différends, de manière à permettre aux experts des Membres d’être
 mieux informés en la matière.
 
-435
+477
 
 0.632.20
 
@@ -22241,19 +24243,19 @@ des différends
 C) Accords commerciaux plurilatéraux
 Annexe 4:
 Accord sur le commerce des aéronefs civils
-Accord sur les marchés publics265
-Accord international sur le secteur laitier266
-Accord international sur la viande bovine267
+Accord sur les marchés publics291
+Accord international sur le secteur laitier292
+Accord international sur la viande bovine293
 L’applicabilité du présent mémorandum d’accord aux Accords commerciaux plurilatéraux sera subordonnée à l’adoption, par les parties à chacun des accords, d’une
 décision établissant les modalités d’application du Mémorandum d’accord à l’accord
 en question, y compris toute règle ou procédure spéciale ou additionnelle à inclure
 dans l’Appendice 2, telle qu’elle aura été notifiée à l’ORD.
 
-265
-266
-267
+291
+292
+293
 
-436
+478
 
 RS 0.632.231.422
 RS 0.632.231.51
@@ -22322,7 +24324,7 @@ La liste des règles et procédures figurant dans le présent appendice comprend
 dispositions dont une partie seulement peut être pertinente dans ce contexte.
 Règles ou procédures spéciales ou additionnelles contenues dans les Accords commerciaux plurilatéraux, telles qu’elles auront été déterminées par les organes compétents pour chacun des accords et notifiées à l’ORD.
 
-437
+479
 
 0.632.20
 
@@ -22363,7 +24365,7 @@ demander de donner des explications, soit lors d’une réunion avec elles, soit
 conformément à l’art. 10, mettront à la disposition du groupe spécial une version
 écrite de leurs déclarations orales.
 
-438
+480
 
 Institution de l’OMC. Ac.
 
@@ -22452,7 +24454,7 @@ h)
 
 Le calendrier ci-dessus pourra être modifié en cas d’imprévu. Des réunions supplémentaires avec les parties seront organisées si besoin est.
 
-439
+481
 
 0.632.20
 
@@ -22493,7 +24495,7 @@ différend en vue de recueillir leurs observations et d’en tenir compte, selon
 approprié, dans le rapport final, qui sera également remis aux parties au différend
 lorsqu’il sera soumis au groupe spécial. Le rapport final du groupe consultatif
 d’experts aura uniquement valeur d’avis.
-440
+482
 
 Institution de l’OMC. Ac.
 
@@ -22536,7 +24538,7 @@ systèmes, tout en admettant que la transparence interne doit être assurée d�
 manière volontaire et qui tienne compte des systèmes juridique et politique de
 chaque Membre.
 
-441
+483
 
 0.632.20
 
@@ -22584,7 +24586,7 @@ compte rendu de la réunion de l’OEPC, seront publiés dans les moindres
 délais après l’examen.
 vii) Ces documents seront communiqués à la Conférence ministérielle, qui en
 prendra note.
-442
+484
 
 Institution de l’OMC. Ac.
 
@@ -22626,7 +24628,7 @@ ans après l’entrée en vigueur de l’Accord instituant l’OMC. Les résulta
 suite procéder à des évaluations du MEPC à intervalles qu’il déterminera ou à la
 demande de la Conférence ministérielle.
 
-443
+485
 
 0.632.20
 
@@ -22640,7 +24642,7 @@ commercial multilatéral. Ce tour d’horizon s’appuiera sur un rapport annuel
 Directeur général décrivant les principales activités de l’OMC et mettant en lumière
 les problèmes posés par les grandes orientations qui affectent le système commercial.
 
-444
+486
 
 Institution de l’OMC. Ac.
 
@@ -22650,7 +24652,7 @@ Annexe 4
 Accords
 commerciaux plurilatéraux
 
-445
+487
 
 0.632.20
 
@@ -22661,12 +24663,12 @@ Annexe 4.a
 Accord
 relatif au commerce des aéronefs civils
 
-L’Accord relatif au commerce des aéronefs civils, fait à Genève le 12 avril 1979268,
+L’Accord relatif au commerce des aéronefs civils, fait à Genève le 12 avril 1979294,
 tel qu’il a été modifié, rectifié ou amendé ultérieurement.
 
-268
+294
 
-446
+488
 
 RS 0.632.231.8
 
@@ -22675,13 +24677,13 @@ Institution de l’OMC. Ac.
 0.632.20
 Annexe 4.b
 
-Accord sur les marchés publics269
+Accord sur les marchés publics295
 
-269
+295
 
 RS 0.632.231.422
 
-447
+489
 
 0.632.20
 
@@ -22690,11 +24692,11 @@ Tarifs douaniers
 Annexe 4.c
 
 Accord
-international sur le secteur laitier270
+international sur le secteur laitier296
 
-270
+296
 
-448
+490
 
 [RO 1995 2555. RO 1998 2698]
 
@@ -22703,19 +24705,19 @@ Institution de l’OMC. Ac.
 0.632.20
 Annexe 4.d
 
-Accord international sur la viande bovine271
+Accord international sur la viande bovine297
 
-271
+297
 
 [RO 1995 2597. RO 1998 2699]
 
-449
+491
 
 0.632.20
 
 Tarifs douaniers
 
-Champ d’application le 10 février 2016272
+Champ d’application le 10 février 2016298
 Gouvernements
 
 Afrique du Sud
@@ -22757,9 +24759,9 @@ Corée (Sud)
 Costa Rica
 Côte d'Ivoire
 Croatie
-272
+298
 
-450
+492
 
 Ratification
 
@@ -22998,7 +25000,7 @@ Statut de Membre
 1999
 1995
 2001
-451
+493
 
 0.632.20
 
@@ -23049,7 +25051,7 @@ République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
-452
+494
 
 Tarifs douaniers
 
@@ -23090,6 +25092,7 @@ Statut de Membre
 1er janvier
 1er janvier
 1er janvier
+1er janvier
 
 1995
 2003
@@ -23123,8 +25126,8 @@ Statut de Membre
 1995
 1995
 1995
+1995
 
-1er janvier
 1er janvier
 1er janvier
 1er janvier
@@ -23137,7 +25140,6 @@ Statut de Membre
 1er janvier
 1er janvier
 
-1995
 1995
 1995
 1995
@@ -23290,7 +25292,7 @@ Du 1er janv. 1995 au 19 déc. 1999, Macao était membre fondateur de l’OMC en 
 colonie du Portugal. Le 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. Cependant Macao reste membre de
 l’OMC en utilisant le nom, Macao, Chine.
 
-453
+495
 
 0.632.20
 
@@ -23309,4 +25311,4 @@ Depuis le 1er janv. 2002, le Territoire douanier distinct Taiwan, Penghu, Kinmen
 (Taipei chinois) est membre de l’Organisation mondiale du Commerce (OMC) sous le nom
 de Taipei chinois.
 
-454
+496
