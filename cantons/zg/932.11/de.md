@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "932.11"
 title: "Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/932.11/versions/1495/show_as_json"
+version: "2017-02-25"
+source: "https://bgs.zg.ch/api/de/texts_of_law/932.11/versions/1610/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20409"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Jagd und den Schutz wildlebender Säugetiere und Vögel
 
 (Jagdverordnung)
 
-Vom 21. Mai 1991 (Stand 1. Januar 2016)
+Vom 21. Mai 1991 (Stand 25. Februar 2017)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -40,10 +40,10 @@ beschliesst:
 
 - a) Patentgesuch;
 - b) Jagdpass oder Prüfungsausweis;
-- c) Versicherungsausweis;
-- d) \* Erklärung über die Schiesspraxis.
+- c) \* Versicherungsnachweis;
+- d) \* Treffsicherheitsnachweis.
 
-<sup>2</sup> Bei Bedarf können weitere sachdienliche Unterlagen eingefordert werden, wie Bescheinigungen betreffend Handlungsfähigkeit (Handlungsfähigkeitszeugnis) oder Niederlassung (Wohnsitzbescheinigung), Strafregisterauszug und Zeugnis des Kantonsarztes.
+<sup>2</sup> Das Amt für Wald und Wild kann weitere sachdienliche Unterlagen einfordern, wie insbesondere Handlungsfähigkeitszeugnis, Wohnsitzbescheinigung, Arztzeugnis oder Strafregisterauszug. \*
 
 ###### § 2<sup>bis</sup> \* Anerkennung von Jagdprüfungen
 
@@ -148,17 +148,21 @@ beschliesst:
 
 <sup>3</sup> Die Direktion des Innern kann bei Bedarf die Übertragung von Abschusskontingenten einschränken.
 
-###### § 13 Munition und Schusswaffen
+###### § 13 Munition, Schusswaffen und Schussdistanzen \*
 
-<sup>1</sup> Für die Jagd auf Hirsche darf nur Teilmantelmunition (Deformations- und Zerlegungsgeschosse) im Mindestkaliber von 7 mm verwendet werden. Die Munition muss bei einer Distanz von 200 m eine minimale Auftreffenergie von 2000 J aufweisen. Es dürfen auch kombinierte Waffen verwendet werden. \*
+<sup>1</sup> Für die Hochwildjagd und die Jagd auf Schwarzwild dürfen nur Deformations- und/oder Teilzerlegungsgeschosse im Mindestkaliber von 7 mm verwendet werden. Die Jagdkugelpatronen müssen bei einer Distanz von 200 m eine minimale Auftreffenergie von 2000 J aufweisen. Es dürfen auch kombinierte Waffen verwendet werden. Bei der Jagd auf Schwarzwild sind zusätzlich Flintenlaufgeschosse zugelassen. \*
 
-<sup>2</sup> Bei den übrigen mit Schusswaffen betriebenen Jagden dürfen nur Flinten mit Kaliber 12 und 16 verwendet werden. Der maximal erlaubte Schrotdurchmesser beträgt 4,1 mm; Postenschrote oder Flintenlaufgeschosse dürfen nur für die Bejagung von Wildschweinen verwendet werden. \*
+<sup>1<sup>bis</sup></sup> Für die ausserordentlichen Hege- und Reduktionsabschüsse gemäss § 5 dieser Verordnung können in der jeweiligen Sonderbewilligung kombinierte Waffen zugelassen werden. \*
 
-<sup>3</sup> Zur Abgabe des Fangschusses aus naher Distanz dürfen auch Faustfeuerwaffen sowie Fangschussgeber verwendet werden. \*
+<sup>2</sup> Bei den übrigen mit Schusswaffen betriebenen Jagden dürfen nur Flinten mit Flintenkaliber 12, 16 oder 20 mit einer Schrotvorladung von mindestens 28 g verwendet werden. Die verwendeten Schrotdurchmesser sind der bejagten Tierart anzupassen, wobei der maximal erlaubte Schrotdurchmesser 4,1 mm beträgt. \*
 
-<sup>4</sup> Die Direktion des Innern kann das Führen von kombinierten Waffen beim Ansitz während der Haarraubwildjagd erlauben. Zugelassen werden darf nur der Schuss aus dem Schrotlauf. \*
+<sup>3</sup> Zur Abgabe des Fangschusses aus naher Distanz dürfen auch Faustfeuerwaffen sowie Fangschussgeber verwendet werden. Als Mindestkaliber ist Kaliber 0.22 long rifle erforderlich. \*
 
-<sup>5</sup> Für die Funktionstüchtigkeit und Betriebssicherheit der auf der Jagd verwendeten Waffen ist die jagdausübende Person verantwortlich. \*
+<sup>4</sup> Die maximal zulässigen Schussdistanzen betragen beim Kugelschuss 200 m, beim Flintenlaufgeschoss 50 m und beim Schrotschuss 35 m. \*
+
+<sup>5</sup> … \*
+
+<sup>5<sup>bis</sup></sup> Die Direktion des Innern kann zur Erprobung neu entwickelter Waffen und Munition, die den Vorschriften in Abs. 1 bis Abs. 4 nicht entsprechen, in den Jagdbetriebsvorschriften Praxistests mit Wirkungskontrollen erlauben. \*
 
 ###### § 14 \* …
 
@@ -176,12 +180,16 @@ beschliesst:
 
 ###### § 17 Jagdhunde
 
-<sup>1</sup> Folgende Jagdhunde sind zugelassen:
+<sup>1</sup> Folgende Hunde sind zugelassen: \*
 
-- a) spurlaute Jagdgebrauchshunde für die Niederwildjagd;
-- b) \* auf Schweiss; erfolgreich geprüfte Hunde für die Nachsuche (Mindeststandard: TKJ 500-m-Übernachtfährte);
-- c) \* apportiertüchtige Hunde für die Jagd auf Flugwild;
-- d) Bodenhunde für die Winterjagd auf Haarraubwild.
+- a) \* Für die Niederwildjagd auf das Haarwild spur- und/oder fährtenlaute Jagdgebrauchshunde;
+- b) \* für die Nachsuche auf beschossenes Wild erfolgreich geprüfte Hunde (Mindeststandard: TKJ 500-m-Übernachtfährte);
+- c) \* für das Vorstehen, das Apportieren und die Wasserarbeit Jagdgebrauchshunde, die eine geeignete Ausbildung absolviert haben; die Direktion des Innern bezeichnet die geeigneten Ausbildungen in den Jagdbetriebsvorschriften;
+- d) \* …
+- e) \* für die Baujagd erfolgreich am Kunstbau ausgebildete Jagdgebrauchshunde (Mindeststandard: Nachweis der Ausbildung für die Baujagd; solange in der Schweiz keine geeigneten Ausbildungsmöglichkeiten bestehen, entfällt diese Anforderung);
+- f) \* für die Jagd auf Schwarzwild im Schwarzwildgatter erfolgreich ausgebildete Jagdgebrauchshunde (Mindeststandard: Nachweis der Ausbildung im Schwarzwildgatter; solange in der Schweiz keine geeignete Ausbildungsmöglichkeiten bestehen, entfällt diese Anforderung).
+
+<sup>1<sup>bis</sup></sup> Der Ausbildungsnachweis entfällt für Hunde, die im Zeitpunkt des Inkrafttretens der neuen Fassung von Abs. 1 älter als fünf volle Jahre sind. Für Hunde, die zu diesem Zeitpunkt jünger als fünf volle Jahre sind, ist der Ausbildungsnachweis binnen zweier Jahre nach Inkrafttreten der neuen Fassung von Abs. 1 zu erbringen. Für die Baujagd und die Jagd auf Schwarzwild beträgt die Übergangsfrist für den Ausbildungsnachweis zwei Jahre, nachdem eine entsprechende Ausbildungsmöglichkeit in der Schweiz besteht. \*
 
 <sup>2</sup> Innerhalb einer Zone von 200 m entlang einer Schongebietsgrenze dürfen Jagdhunde nicht von der Leine gelassen werden. Während der Jagd sind Jagdhunde vor und nach ihrem jagdlichen Einsatz an der Leine zu führen. \*
 
@@ -525,6 +533,25 @@ GS 23, 825
 | 08.03.2011 | 01.01.2012 | § 39 Abs. 3 | geändert | GS 31, 71 |
 | 08.03.2011 | 01.01.2012 | § 42 Abs. 1 | geändert | GS 31, 71 |
 | 25.08.2015 | 01.01.2016 | § 37 Abs. 3 | geändert | GS 2015/055 |
+| 21.02.2017 | 25.02.2017 | § 2 Abs. 1, c) | geändert | GS 2017/010 |
+| 21.02.2017 | 25.02.2017 | § 2 Abs. 1, d) | geändert | GS 2017/010 |
+| 21.02.2017 | 25.02.2017 | § 2 Abs. 2 | geändert | GS 2017/010 |
+| 21.02.2017 | 25.02.2017 | § 13 | Titel geändert | GS 2017/010 |
+| 21.02.2017 | 25.02.2017 | § 13 Abs. 1 | geändert | GS 2017/010 |
+| 21.02.2017 | 25.02.2017 | § 13 Abs. 1<sup>bis</sup> | eingefügt | GS 2017/010 |
+| 21.02.2017 | 25.02.2017 | § 13 Abs. 2 | geändert | GS 2017/010 |
+| 21.02.2017 | 25.02.2017 | § 13 Abs. 3 | geändert | GS 2017/010 |
+| 21.02.2017 | 25.02.2017 | § 13 Abs. 4 | geändert | GS 2017/010 |
+| 21.02.2017 | 25.02.2017 | § 13 Abs. 5 | aufgehoben | GS 2017/010 |
+| 21.02.2017 | 25.02.2017 | § 13 Abs. 5<sup>bis</sup> | eingefügt | GS 2017/010 |
+| 21.02.2017 | 25.02.2017 | § 17 Abs. 1 | geändert | GS 2017/010 |
+| 21.02.2017 | 25.02.2017 | § 17 Abs. 1, a) | geändert | GS 2017/010 |
+| 21.02.2017 | 25.02.2017 | § 17 Abs. 1, b) | geändert | GS 2017/010 |
+| 21.02.2017 | 25.02.2017 | § 17 Abs. 1, c) | geändert | GS 2017/010 |
+| 21.02.2017 | 25.02.2017 | § 17 Abs. 1, d) | aufgehoben | GS 2017/010 |
+| 21.02.2017 | 25.02.2017 | § 17 Abs. 1, e) | eingefügt | GS 2017/010 |
+| 21.02.2017 | 25.02.2017 | § 17 Abs. 1, f) | eingefügt | GS 2017/010 |
+| 21.02.2017 | 25.02.2017 | § 17 Abs. 1<sup>bis</sup> | eingefügt | GS 2017/010 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -533,7 +560,10 @@ GS 23, 825
 | Erlass | 21.05.1991 | 01.06.1991 | Erstfassung | GS 23, 825 |
 | § 2 Abs. 1 | 09.12.1998 | 01.01.1999 | geändert | GS 26, 251 |
 | § 2 Abs. 1 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
+| § 2 Abs. 1, c) | 21.02.2017 | 25.02.2017 | geändert | GS 2017/010 |
 | § 2 Abs. 1, d) | 18.05.2004 | 10.07.2004 | eingefügt | GS 28, 155 |
+| § 2 Abs. 1, d) | 21.02.2017 | 25.02.2017 | geändert | GS 2017/010 |
+| § 2 Abs. 2 | 21.02.2017 | 25.02.2017 | geändert | GS 2017/010 |
 | § 2<sup>bis</sup> | 18.05.2004 | 10.07.2004 | eingefügt | GS 28, 155 |
 | § 2<sup>bis</sup> Abs. 1 | 15.12.2009 | 01.04.2010 | geändert | GS 30, 395 |
 | § 2<sup>bis</sup> Abs. 2 | 15.12.2009 | 01.04.2010 | geändert | GS 30, 395 |
@@ -567,16 +597,32 @@ GS 23, 825
 | § 11 Abs. 1, d) | 18.05.2004 | 10.07.2004 | geändert | GS 28, 155 |
 | § 12 Abs. 1 | 07.09.1994 | 07.09.1994 | geändert | GS 24, 473 |
 | § 12 Abs. 2 | 18.05.2004 | 10.07.2004 | geändert | GS 28, 155 |
+| § 13 | 21.02.2017 | 25.02.2017 | Titel geändert | GS 2017/010 |
 | § 13 Abs. 1 | 18.05.2004 | 10.07.2004 | geändert | GS 28, 155 |
+| § 13 Abs. 1 | 21.02.2017 | 25.02.2017 | geändert | GS 2017/010 |
+| § 13 Abs. 1<sup>bis</sup> | 21.02.2017 | 25.02.2017 | eingefügt | GS 2017/010 |
 | § 13 Abs. 2 | 18.05.2004 | 10.07.2004 | geändert | GS 28, 155 |
+| § 13 Abs. 2 | 21.02.2017 | 25.02.2017 | geändert | GS 2017/010 |
 | § 13 Abs. 3 | 18.05.2004 | 10.07.2004 | geändert | GS 28, 155 |
+| § 13 Abs. 3 | 21.02.2017 | 25.02.2017 | geändert | GS 2017/010 |
 | § 13 Abs. 4 | 18.05.2004 | 10.07.2004 | eingefügt | GS 28, 155 |
+| § 13 Abs. 4 | 21.02.2017 | 25.02.2017 | geändert | GS 2017/010 |
 | § 13 Abs. 5 | 18.05.2004 | 10.07.2004 | eingefügt | GS 28, 155 |
+| § 13 Abs. 5 | 21.02.2017 | 25.02.2017 | aufgehoben | GS 2017/010 |
+| § 13 Abs. 5<sup>bis</sup> | 21.02.2017 | 25.02.2017 | eingefügt | GS 2017/010 |
 | § 14 | 18.05.2004 | 10.07.2004 | aufgehoben | GS 28, 155 |
 | § 15 | 18.05.2004 | 10.07.2004 | aufgehoben | GS 28, 155 |
 | § 16 Abs. 4 | 18.05.2004 | 10.07.2004 | eingefügt | GS 28, 155 |
+| § 17 Abs. 1 | 21.02.2017 | 25.02.2017 | geändert | GS 2017/010 |
+| § 17 Abs. 1, a) | 21.02.2017 | 25.02.2017 | geändert | GS 2017/010 |
 | § 17 Abs. 1, b) | 18.05.2004 | 10.07.2004 | geändert | GS 28, 155 |
+| § 17 Abs. 1, b) | 21.02.2017 | 25.02.2017 | geändert | GS 2017/010 |
 | § 17 Abs. 1, c) | 18.05.2004 | 10.07.2004 | geändert | GS 28, 155 |
+| § 17 Abs. 1, c) | 21.02.2017 | 25.02.2017 | geändert | GS 2017/010 |
+| § 17 Abs. 1, d) | 21.02.2017 | 25.02.2017 | aufgehoben | GS 2017/010 |
+| § 17 Abs. 1, e) | 21.02.2017 | 25.02.2017 | eingefügt | GS 2017/010 |
+| § 17 Abs. 1, f) | 21.02.2017 | 25.02.2017 | eingefügt | GS 2017/010 |
+| § 17 Abs. 1<sup>bis</sup> | 21.02.2017 | 25.02.2017 | eingefügt | GS 2017/010 |
 | § 17 Abs. 2 | 18.05.2004 | 10.07.2004 | geändert | GS 28, 155 |
 | § 17 Abs. 3 | 18.05.2004 | 10.07.2004 | geändert | GS 28, 155 |
 | § 17 Abs. 4 | 07.09.1994 | 07.09.1994 | eingefügt | GS 24, 473 |
