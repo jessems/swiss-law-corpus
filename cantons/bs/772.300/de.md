@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.300"
 title: "Gesetz über die Industriellen Werke Basel"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/10506/de"
+version: "2017-02-26"
+source: "https://www.lexfind.ch/tolv/10507/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2834"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ IWB-Gesetz
 772.300
 
 Gesetz über die Industriellen Werke Basel (IWB-Gesetz)
-Vom 11. Februar 2009 (Stand 1. Januar 2010)
+Vom 11. Februar 2009 (Stand 26. Februar 2017)
 Der Grosse Rat des Kantons Basel-Stadt,
 nach Einsichtnahme in den Ratschlag des Regierungsrates
 Nr. 08.1344.01 vom 16. September 2008 sowie in den Bericht der Umwelt-, Verkehrs- und Energiekommission und den Mitbericht der Finanzkommission Nr. 08.1344.02 vom 17. Dezember 2008,
@@ -165,8 +165,6 @@ von Elektrizität aus solchen Grosskraftwerken.
 III. Organisation der IWB
 III. 1. Organe
 § 8.
-1
-
 Die Organe der IWB sind
 a)
 der Verwaltungsrat;
@@ -174,29 +172,54 @@ b)
 die Geschäftsleitung;
 c)
 die Revisionsstelle.
+2
+Personen, die miteinander verheiratet sind, in eingetragener Partnerschaft oder in einem gefestigten Konkubinat leben, im ersten oder
+zweiten Grad verwandt oder verschwägert sind, dürfen nicht gleichzeitig den Organen gemäss Abs. 1 angehören. 2)
+1
 
 III. 2. Wahl des Verwaltungsrates
 § 9.
-Der Verwaltungsrat besteht aus sieben Mitgliedern. Drei der Mitglieder werden vom Grossen Rat und vier der Mitglieder vom Regierungsrat für eine Amtsdauer von vier Jahren gewählt. Wiederwahl ist
-möglich. Die Mitglieder des Verwaltungsrates stehen in keinem Anstellungsverhältnis mit den IWB.
+Der Verwaltungsrat besteht aus sieben Mitgliedern. Die Mitglieder
+werden vom Regierungsrat für eine Amtsdauer von vier Jahren
+gewählt. Wiederwahl ist möglich, insgesamt darf die Amtszeit eines
+Mitglieds 16 Jahre nicht überschreiten. Die Mitglieder des Verwaltungsrates stehen in keinem Anstellungsverhältnis mit den IWB. 3)
 2
 Der Regierungsrat bestimmt die Präsidentin oder den Präsidenten.
-3
-Bei der Wahl der Mitglieder des Verwaltungsrates und der Präsidentin oder des Präsidenten berücksichtigen der Regierungsrat und der
-Grosse Rat die fachlichen Qualifikationen und die relevanten Erfahrungen der Mitglieder des Verwaltungsrates. Der Regierungsrat wählt
-die von ihm zu wählenden Mitglieder des Verwaltungsrates erst, nachdem der Grosse Rat die von diesem zu wählenden Mitglieder des Verwaltungsrates gewählt hat.
-4
-Der Regierungsrat legt die Entschädigung der Verwaltungsratsmitglieder fest.
-5
-Der Regierungsrat und der Grosse Rat können die von ihnen
-gewählten Mitglieder des Verwaltungsrates jederzeit abberufen.
 1
 
+2)
+3)
+
 4
+
+Eingefügt am 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
+Fassung vom 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
 
 IWB-Gesetz
 
 772.300
+
+Bei der Wahl der Mitglieder des Verwaltungsrates und der Präsidentin oder des Präsidenten berücksichtigt der Regierungsrat die fachlichen Qualifikationen und die relevanten Erfahrungen der Mitglieder
+des Verwaltungsrates. Der Verwaltungsrat ist ausgewogen zusammenzusetzen, sodass er in seiner Gesamtheit alle für die Führung der
+IWB wesentlichen Kompetenzen abdeckt. Die Mitglieder des Verwaltungsrates müssen für ihre Tätigkeit bei den IWB qualifiziert und in
+der Lage sein, die Aktivitäten der IWB selbständig zu beurteilen. Darüber hinaus müssen sie Verständnis für den Leistungsauftrag und die
+öffentliche Aufgabe der IWB aufweisen. 4)
+3bis
+Nicht wählbar in den Verwaltungsrat sind 5)
+a)
+Mitglieder des Grossen Rates;
+b)
+Mitglieder des Regierungsrat und weitere Magistratspersonen;
+c)
+Mitarbeitende der kantonalen Verwaltung, denen Aufgaben
+im Zusammenhang mit den IWB übertragen sind;
+d)
+Mitglieder von Strategie- und Aufsichtsorganen von öffentlich-rechtlichen Anstalten, die vollumfänglich von öffentlichen Organen des Kantons bestellt werden.
+4
+Der Regierungsrat legt die Entschädigung der Verwaltungsratsmitglieder fest.
+5
+Der Regierungsrat kann die Mitglieder des Verwaltungsrates jederzeit abberufen. 6)
+3
 
 III. 3. Aufgaben des Verwaltungsrates
 § 10.
@@ -209,8 +232,8 @@ Oberste Leitung des Unternehmens und Überwachung der
 Geschäftsleitung;
 b)
 Wahl der Mitglieder der Geschäftsleitung;
-c)
-Erlass des Organisationsreglements und des Kaderreglements;
+c) 7) Erlass des Organisationsreglements und des Kaderreglements
+unter Vorbehalt der Genehmigung durch den Regierungsrat;
 d)
 Festlegung der strategischen Unternehmensziele im Rahmen
 des Leistungsauftrages, des Investitionsprogramms und der
@@ -220,17 +243,35 @@ Genehmigung der Geschäftsplanung und des Budgets;
 f)
 Erlass oder Änderungen der Allgemeinen Anstellungsbedingungen sowie Genehmigung eines Gesamtarbeitsvertrages
 (GAV);
-g)
-Durchführung einer angemessenen Risikokontrolle;
+1
+
+Fassung vom 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
+Eingefügt am 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
+Fassung vom 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
+7)
+Fassung vom 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
+4)
+5)
+6)
+
+5
+
+772.300
+g) 8)
+
 h)
+
+i)
+j)
+
+Energie- und Wasserversorgung
+
+Durchführung einer angemessenen Risikokontrolle insbesondere durch Errichtung und Aufrechterhaltung eines der Risikostruktur der IWB angepassten Risikomanagements und eines internen Kontrollsystems (IKS);
 Erlass der Gebührentarife für Leistungen im Bereich der öffentlichen Aufgaben unter Vorbehalt der Genehmigung durch
 den Regierungsrat sowie Erlass weiterer Ausführungsbestimmungen;
-i)
 Antragstellung an den Regierungsrat betreffend Genehmigung der Jahresrechnung und der Gewinnverwendung;
-j)
 Genehmigung der Gründung von Tochtergesellschaften sowie
 der Beteiligung an anderen Unternehmen.
-1
 
 III. 4. Geschäftsleitung
 § 11.
@@ -245,12 +286,6 @@ Die Geschäftsleitung hat unter Vorbehalt der Kompetenzen vorgesetzter Instanzen
 Organisationsreglement festgelegt.
 1
 
-5
-
-772.300
-
-Energie- und Wasserversorgung
-
 III. 5. Revisionsstelle
 § 12.
 Die Revisionsstelle wird vom Regierungsrat für eine Amtsdauer von
@@ -259,7 +294,22 @@ einem Jahr gewählt. Wiederwahl ist möglich.
 Die Revisionsstelle prüft die Buchführung und Jahresrechnung. Sie
 erstattet dem Verwaltungsrat und dem Regierungsrat schriftlich über
 das Ergebnis ihrer Prüfung Bericht.
+3
+Die Finanzaufsicht wird durch die Finanzkontrolle des Kantons Basel-Stadt wahrgenommen. Der Aufsichtsbereich richtet sich nach dem
+Finanzkontrollgesetz. 9)
 1
+
+8)
+9)
+
+6
+
+Fassung vom 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
+Eingefügt am 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
+
+IWB-Gesetz
+
+772.300
 
 III. 6. Personal, Anstellungsverhältnis
 § 13.
@@ -289,12 +339,6 @@ Bedingungen für das Personal entsprechen denjenigen, die für das
 Personal des Kantons Basel-Stadt gelten. Vorbehalten bleiben abweichende Regelungen im Kaderreglement.
 1
 
-6
-
-IWB-Gesetz
-
-772.300
-
 III. 8. Verantwortlichkeiten
 § 15.
 Für die Verantwortlichkeit der Mitglieder des Verwaltungsrats und
@@ -303,6 +347,12 @@ der Geschäftsleitung sowie der Revisionsstelle der IWB gelten sinngemäss die B
 2
 Streitigkeiten aus Verantwortlichkeitsansprüchen gemäss Abs. 1 werden durch die Zivilgerichte beurteilt. Der Kanton hat in einem solchen Verfahren die Stellung eines Aktionärs und eines Gesellschaftsgläubigers. Zuständig ist der Regierungsrat.
 1
+
+7
+
+772.300
+
+Energie- und Wasserversorgung
 
 III. 9. Rechnungslegung
 § 16.
@@ -327,12 +377,6 @@ den IWB aus dem Finanzvermögen Fremdkapital zur Verfügung stellen, welches zu 
 Sämtliche Infrastrukturanlagen, namentlich Produktionsmittel, Verteilnetze, Leitungen, Anlagen, Netze sowie immaterielle Rechte stehen im Eigentum der IWB.
 1
 
-7
-
-772.300
-
-Energie- und Wasserversorgung
-
 IV. 2. Gewinn
 § 19.
 Die IWB richten ihre Tätigkeit darauf aus, jedes Jahr einen angemessenen Gewinn zu erwirtschaften.
@@ -345,12 +389,19 @@ namentlich aus der Lieferung von Energie und Trinkwasser sowie der
 Erbringung von Dienstleistungen und der Erfüllung von Leistungsaufträgen.
 2
 Die Finanzierung durch Fremdkapital ist zulässig.
-3
+1
+
+8
+
+IWB-Gesetz
+
+772.300
+
 Die Eigenkapitalquote (Anteil Eigenkapital an der Bilanzsumme)
 beträgt mindestens 40 Prozent.
 4
 Die IWB können Reserven für einen angemessenen Eigenerzeugungsanteil bilden.
-1
+3
 
 IV. 4. Kooperationen, Beteiligungen und Veräusserungen
 § 21.
@@ -371,18 +422,10 @@ des Regierungsrates. Vorbehalten ist Abs. 2 hiervor.
 V. Gebühren und Marktpreise
 V. 1. Grundsatz
 § 22.
-1
-
 Die IWB erbringen ihre Leistungen gegen Entgelt.
-
-8
-
-IWB-Gesetz
-
-772.300
-
 Leistungen gemäss öffentlichem Auftrag werden durch Gebühren,
 gewerbliche Leistungen durch marktkonforme Preise abgegolten.
+1
 2
 
 V. 2. Gebühren für Leistungen gemäss öffentlichem Auftrag
@@ -400,12 +443,20 @@ d)
 für die Lieferung von Elektrizität an feste Endverbraucher
 und Endverbraucher, die auf den Netzzugang verzichten (Art.
 6 Abs. 1 StromVG);
+1
+
+9
+
+772.300
+
+Energie- und Wasserversorgung
+
 e)
+
 für die Entgegennahme von Abfällen, die in der Kehrichtverwertungsanlage (KVA) verbrannt werden.
 2
 Die IWB sind berechtigt, bei besonderen Verhältnissen das Entgelt
 für Leistungen unter Beachtung der in diesem Gesetz verankerten gebührenrechtlichen Grundsätze vertraglich zu regeln. Der Gebührentarif legt dafür die Rahmenbedingungen fest.
-1
 
 V. 3. Grundsätze der Gebührentarife
 § 24.
@@ -424,14 +475,7 @@ Energiegesetz zu erheben und auf den Rechnungen auszuweisen.
 V. 4. Gebührenelemente
 § 25.
 Die Gebühren der einzelnen Produkte bestehen aus einer Grundgebühr und einer Einheitsgebühr.
-1
-
-9
-
-772.300
-
-Energie- und Wasserversorgung
-
+2
 Die Grundgebühren werden aufgrund eines oder mehrerer der folgenden Kriterien festgelegt:
 a)
 installierte Leistung;
@@ -454,11 +498,18 @@ d)
 Jahreszeit;
 e)
 Gesamtbezugsmenge.
-5
+1
+
+10
+
+IWB-Gesetz
+
+772.300
+
 Grundgebühren dürfen bei Elektrizitätsgebühren nur als Leistungsgebühren für industrielle und gewerbliche Bezügerinnen und Bezüger
 erhoben werden, wobei Sockeltarife, die an die Gebühr angerechnet
 werden, für alle Bezügerinnen und Bezüger zulässig sind. Die Einheitsgebühren sind bei den Elektrizitätsgebühren verbrauchsunabhängig zu gestalten.
-2
+5
 
 V. 5. Preise
 § 26.
@@ -479,27 +530,34 @@ Für den Abschluss des Leistungsauftrages ist auf der Seite des
 Kantons der Regierungsrat zuständig. Der Leistungsauftrag und die
 Gesamtinvestitionen werden dem Grossen Rat zur Genehmigung vorgelegt. Der Entscheid des Grossen Rates zu den Gesamtinvestitionen
 untersteht dem fakultativen Referendum.
-1
-
-10
-
-IWB-Gesetz
-
-772.300
-
+3
 Investitionen betreffend den Aufbau eines Netzes für eine neue netzgebundene Technologie bedürfen einer eigenen Genehmigung durch
 den Grossen Rat. Der entsprechende Beschluss des Grossen Rates
-untersteht dem fakultativen Referendum.
+untersteht dem fakultativen Referendum. Die Eignerstrategie des Regierungsrates für die IWB wird dem Grossen Rat zusammen mit dem
+Leistungsauftrag zur Kenntnis gebracht. 10)
 4
 Investitionen in Neu- und Ersatzbauten von Anlagen auf dem Gebiet des Kantons Basel-Stadt mit einem Volumen von über 30 Millionen Franken bedürfen einer eigenen Genehmigung durch den
 Grossen Rat. Der entsprechende Beschluss des Grossen Rates untersteht dem fakultativen Referendum.
-3
+1
+
+10)
+
+Fassung vom 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
+
+11
+
+772.300
+
+Energie- und Wasserversorgung
 
 VI. 2. Aufsicht und Genehmigung von Gebührentarifen
 § 28.
 Die IWB unterstehen der Aufsicht des Regierungsrates. Er nimmt
 seine Aufsichtsfunktion im Rahmen der gemäss diesem Gesetz übertragenen Zuständigkeit wahr und berichtet dem Grossen Rat alle vier
 Jahre über die Einhaltung des Leistungsauftrags gemäss § 27.
+1bis
+Der Regierungsrat genehmigt das Organisationsreglement und das
+Kaderreglement der IWB. 11)
 2
 Der Regierungsrat ist berechtigt, im Rahmen seiner Aufsichtsbefugnisse Auskünfte zu verlangen und in Unterlagen Einsicht zu nehmen.
 Er ist gegenüber Dritten und anderen Behörden zur Wahrung des Geschäftsgeheimnisses der IWB verpflichtet.
@@ -514,20 +572,40 @@ Massnahmen zur Risikokontrolle.
 Der Regierungsrat genehmigt die Gebührentarife für Leistungen gemäss öffentlichem Auftrag gemäss § 23.
 1
 
-VI. 3. Genehmigung der Jahresrechnung und Gewinnverwendung
+§ 28bis 12)
+Dem Grossen Rat obliegt die Oberaufsicht.
+Die zuständigen Oberaufsichtskommissionen haben alle für die
+Oberaufsicht notwendigen Einsichts- und Informationsrechte, sofern
+diesen nicht schwerwiegende private oder öffentliche Interessen entgegenstehen.
+1
+2
+
+VI. 3. Genehmigung der Jahresrechnung und Gewinnverwendung,
+Entlastung des Verwaltungsrats 13)
 § 29.
-Der Regierungsrat genehmigt die Jahresrechnung und den Bericht
-der Revisionsstelle und entscheidet über die Ausschüttungen an den
-Kanton, die Zuweisung an die Reserven und den Gewinnvortrag auf
-die neue Rechnung. Die Jahresrechnung wird vom Regierungsrat dem
-Grossen Rat zur Kenntnis gebracht.
+Der Regierungsrat genehmigt die Jahresrechnung unter Kenntnisnahme des Berichts der Revisionsstelle und entscheidet über die Ausschüttungen an den Kanton, die Zuweisung an die Reserven und den
+Gewinnvortrag auf die neue Rechnung. Die Jahresrechnung wird vom
+Regierungsrat dem Grossen Rat zur Kenntnis gebracht. 14)
+2
+Mit der Genehmigung der Jahresrechnung entscheidet der Regierungsrat über die Entlastung der Mitglieder des Verwaltungsrats. 15)
 1
 
-11
+Eingefügt am 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
+Eingefügt am 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
+Fassung vom 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
+14)
+Fassung vom 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
+15)
+Eingefügt am 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
+11)
+12)
+13)
+
+12
+
+IWB-Gesetz
 
 772.300
-
-Energie- und Wasserversorgung
 
 VI. 4. Konzession zur Nutzung von Allmend und
 Wasserentnahmen aus öffentlichen Gewässern
@@ -562,11 +640,11 @@ Die IWB sind in die kantonale Planung, welche die Wasser- und
 Energieversorgung betrifft, einzubeziehen.
 1
 
-12
-
-IWB-Gesetz
+13
 
 772.300
+
+Energie- und Wasserversorgung
 
 VII. Verhältnis zu Dritten
 VII. 1. Enteignungsrecht und Duldungspflichten
@@ -607,11 +685,11 @@ Für die Auswahl und Kennzeichnung der überwachten Orte sowie
 die Aufbewahrungsfristen gelten die anwendbaren Datenschutzbestimmungen.
 1
 
-13
+14
+
+IWB-Gesetz
 
 772.300
-
-Energie- und Wasserversorgung
 
 VIII. Haftung und Rechtspflege
 VIII. 1. Haftung
@@ -644,11 +722,11 @@ Die IWB erlangen eigene Rechtspersönlichkeit mit Wirksamwerden
 dieses Gesetzes.
 1
 
-14
+15
 
 772.300
 
-IWB-Gesetz
+Energie- und Wasserversorgung
 
 IX. 2. Eigentumsverhältnisse
 § 39.
@@ -678,13 +756,13 @@ Personal gewählten Personalvertretung.
 IX. 5. Änderung und Aufhebung bisherigen Rechts
 § 42.
 
-Änderung bisherigen Rechts 2)
+Änderung bisherigen Rechts 16)
 
-a) Energiegesetz: Das Energiegesetz (EnG) vom 9. September 1998 3)
-wird wie folgt geändert:
+a) Energiegesetz: Das Energiegesetz (EnG) vom 9. September
+1998 17) wird wie folgt geändert:
 b) Gesetz über die Geschäftsordnung des Grossen Rates (GO): Das
 Gesetz über die Geschäftsordnung des Grossen Rates (GO) vom 29.
-Juni 2006 4) wird wie folgt geändert:
+Juni 2006 18) wird wie folgt geändert:
 1
 
 § 43.
@@ -696,16 +774,16 @@ Das Gesetz über die Versorgung des Kantons Basel-Stadt mit Energie und Trinkwas
 
 § 42: Diese Änderungen werden hier nicht abgedruckt.
 SG 772.100.
-4)
+18)
 SG 152.100.
-2)
-3)
+16)
+17)
 
-15
+16
 
 772.300
 
-Energie- und Wasserversorgung
+IWB-Gesetz
 
 IX. 6. Ergänzende Vorschriften
 § 44.
@@ -716,12 +794,26 @@ legt insbesondere das Verhältnis zwischen Dotationskapital und dem
 an den Kanton rückzahlbaren Fremdkapital fest.
 1
 
+§ 45. 19)
+
+Übergangsbestimmung zur Änderung betr. § 9 Abs. 1 und
+Abs. 3bis 20)
+
+Die Neuwahl des Verwaltungsrats durch den Regierungsrat erfolgt
+auf Beginn der Amtsperiode vom 1. Januar 2018 bis 31. Dezember
+2021.
+1
+
 Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Der
 Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt
-der Wirksamkeit. 5)
+der Wirksamkeit. 21)
 
-5)
-
+Eingefügt am 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
+Änderung vom 11. 1. 2017.
+21)
 Wirksam seit 1. 1. 2010.
+19)
 
-16
+20)
+
+17
