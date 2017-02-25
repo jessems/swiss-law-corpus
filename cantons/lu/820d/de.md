@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "820d"
 title: "Reglement über die Tarife für die stationäre und ambulante Behandlung von Patientinnen und Patienten im Luzerner Kantonsspital"
 lang: "de"
-version: "2016-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/820d/versions/2891/show_as_json"
+version: "2017-02-26"
+source: "https://srl.lu.ch/api/de/texts_of_law/820d/versions/2973/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11679"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die Tarife für die stationäre und ambulante Behandlung von 
 
 (Tarifreglement LUKS)
 
-vom 27.10.2011 (Stand 01.01.2016)
+vom 27.10.2011 (Stand 26.02.2017)
 
 Der Spitalrat des Luzerner Kantonsspitals,
 
@@ -159,6 +159,8 @@ Für kranke Säuglinge gelten die Tagespauschalen gemäss den Buchstaben a bis c
 
 <sup>4</sup> Für Begleitpersonen werden die Gebühren von der Verwaltung im Einzelfall festgesetzt.
 
+<sup>5</sup> Bei fehlender Akutspitalbedürftigkeit gilt auf der Akutabteilung für die Kosten für Verpflegung und Unterkunft eine Tagespauschale von Fr. 300.–. \*
+
 ###### § 15 Zusätzliche Kosten
 
 <sup>1</sup> Zu den Tagespauschalen gemäss § 14 Absatz 1 sind zusätzlich zu bezahlen
@@ -298,6 +300,7 @@ G 2011 303
 | § 3 Abs. 2 | 13.12.2012 | 01.01.2013 | geändert | G 2012 395 |
 | § 14 Abs. 1 | 19.12.2013 | 01.01.2014 | geändert | G 2014 12 |
 | § 14 Abs. 3 | 13.12.2012 | 01.01.2013 | aufgehoben | G 2012 395 |
+| § 14 Abs. 5 | 16.02.2017 | 26.02.2017 | eingefügt | G 2017-047 |
 | § 15 Abs. 1, c. | 19.12.2013 | 01.01.2014 | geändert | G 2014 12 |
 | § 15 Abs. 1, d. | 19.12.2013 | 01.01.2014 | eingefügt | G 2014 12 |
 | § 15 Abs. 1, e. | 19.12.2013 | 01.01.2014 | eingefügt | G 2014 12 |
@@ -339,6 +342,7 @@ G 2011 303
 | 22.10.2015 | 01.01.2016 | § 21 Abs. 1, 1., b. | geändert | G 2016-42 |
 | 22.10.2015 | 01.01.2016 | § 21 Abs. 1, 2., a. | geändert | G 2016-42 |
 | 22.10.2015 | 01.01.2016 | § 21 Abs. 1, 2., b. | geändert | G 2016-42 |
+| 16.02.2017 | 26.02.2017 | § 14 Abs. 5 | eingefügt | G 2017-047 |
 
 [^1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SR 832.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
