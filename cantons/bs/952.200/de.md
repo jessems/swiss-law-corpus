@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "952.200"
 title: "Verordnung über den Strassenverkehr"
 lang: "de"
-version: "2016-10-30"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/952.200/versions/3972/show_as_json"
+version: "2017-02-26"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/952.200/versions/4087/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3829"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Strassenverkehr
 
 (Strassenverkehrsverordnung, StVO)
 
-Vom 17. Mai 2011 (Stand 30. Oktober 2016)
+Vom 17. Mai 2011 (Stand 26. Februar 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -143,11 +143,11 @@ beschliesst:
 
 <sup>2</sup> Die gewerbsmässige Vermieterin oder der gewerbsmässige Vermieter von Motorfahrzeugen hat ausserdem ein Verzeichnis der Mieterinnen und Mieter zu führen, in das die Polizei jederzeit Einsicht nehmen kann.
 
-###### § 14 Umzüge und andere Veranstaltungen
+###### § 14 Umzüge, Demonstrationen und Kundgebungen \*
 
-<sup>1</sup> Zur Durchführung von öffentlichen Umzügen mit mehr als 60 Zugteilnehmenden oder mit einer Zuglänge von über 30 m und zur Abhaltung anderer Veranstaltungen (Versammlungen, Kundgebungen usw.) auf öffentlichen Strassen und Plätzen bedarf es einer Bewilligung des Justiz- und Sicherheitsdepartements.
+<sup>1</sup> Zur Durchführung von öffentlichen Umzügen sowie Versammlungen und zur Abhaltung von Demonstrationen und Kundgebungen auf öffentlichen Strassen und Plätzen bedarf es einer Bewilligung des Justiz- und Sicherheitsdepartements. Bewilligungen für Umzüge (Veranstaltungen) werden im Rahmen des Verfahrens auf Nutzung des öffentlichen Raumes, welches das Tiefbauamt koordiniert, erteilt. \*
 
-<sup>2</sup> Gesuche sind in der Regel mindestens drei Wochen vor der Veranstaltung mit folgenden Angaben einzureichen: Datum, Zeit, Ort, zu benützende Strassen sowie die oder der Verantwortliche; bei Umzügen überdies Angaben über die Zusammensetzung des Zuges und der mitgeführten Fahrzeuge.
+<sup>2</sup> Gesuche für Demonstrationen und Kundgebungen sind in der Regel mindestens drei Wochen vor der Durchführung mit folgenden Angaben einzureichen: Datum, Zeit, Ort, zu benützende Strassen sowie die oder der Verantwortliche; bei Umzügen überdies Angaben über die Zusammensetzung des Zuges und der mitgeführten Fahrzeuge. \*
 
 <sup>3</sup> Die Bewilligung kann aus verkehrspolizeilichen Gründen oder aus Gründen der öffentlichen Ordnung und Sicherheit verweigert werden.
 
@@ -155,27 +155,21 @@ beschliesst:
 
 ###### § 15 Sportliche Veranstaltungen
 
-<sup>1</sup> Werden zur Durchführung von sportlichen Veranstaltungen öffentliche Strassen und Plätze beansprucht, so ist eine Bewilligung der Abteilung Verkehr der Kantonspolizei einzuholen (Art. 52 SVG, Art. 94 und 95 VRV).
+<sup>1</sup> Werden zur Durchführung von sportlichen Veranstaltungen öffentliche Strassen und Plätze beansprucht, so erfolgt das Bewilligungsverfahren der Abteilung Verkehr der Kantonspolizei (Art. 52 SVG, Art. 94 und 95 VRV) im Rahmen des Verfahrens auf Nutzung des öffentlichen Raumes. \*
 
-<sup>2</sup> Besondere bauliche Einrichtungen auf der Allmend bedürfen einer Allmendbewilligung des Bau- und Verkehrsdepartementes.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die Bewilligung für nichtmotor- oder radsportliche Veranstaltungen kann vom Nachweis einer Haftpflichtversicherung abhängig gemacht werden.
 
 <sup>4</sup> Für die Gesuchseingabe gelten die Voraussetzungen von § 14 Abs. 2 dieser Verordnung sinngemäss.
 
-###### § 16 Reklamewagen
-
-<sup>1</sup> Reklamewagen bedürfen einer Bewilligung der Abteilung Verkehr der Kantonspolizei. Mit der Bewilligung können besondere Auflagen verbunden werden; insbesondere kann für das Aufstellen von Reklamewagen auf der Allmend eine Allmendbewilligung des Bau- und Verkehrsdepartementes verlangt werden.
-
-<sup>2</sup> Für die Bewilligungen sind Gebühren zu erheben.
+###### § 16 \* …
 
 ###### § 17 Störung des Verkehrs durch Fussgängerinnen und Fussgänger
 
 <sup>1</sup> Verkehrshemmende Ansammlungen von Personen sind auf Allmend verboten. Die Polizeiorgane können Veranstaltungen und Ankündigungen, welche Ansammlungen hervorrufen, verbieten.
 
-###### § 18 Verteilen von Drucksachen
-
-<sup>1</sup> Das Verteilen von Drucksachen auf Allmend ist verboten; ausgenommen hievon sind Drucksachen, mit denen ausschliesslich gemeinnützige, wohltätige, wissenschaftliche, politische oder religiöse Zwecke verfolgt werden.
+###### § 18 \* …
 
 # III. … \*
 
@@ -542,6 +536,13 @@ KB 25.05.2011
 | 25.10.2016 | 30.10.2016 | § 23 Abs. 3, Tabelle, "a) Atemluft- und Drogenvortest" | eingefügt | KB 29.10.2016 |
 | 25.10.2016 | 30.10.2016 | § 23 Abs. 3, Tabelle, "b) Beweissichere Atemalkoholprobe" | eingefügt | KB 29.10.2016 |
 | 25.10.2016 | 30.10.2016 | § 23 Abs. 5 | eingefügt | KB 29.10.2016 |
+| 14.02.2017 | 26.02.2017 | § 14 | Titel geändert | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 14 Abs. 1 | geändert | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 14 Abs. 2 | geändert | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 15 Abs. 1 | geändert | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 15 Abs. 2 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 16 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 18 | aufgehoben | KB 25.02.2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -558,6 +559,13 @@ KB 25.05.2011
 | § 12 Abs. 3 | 25.10.2016 | 30.10.2016 | geändert | KB 29.10.2016 |
 | § 12 Abs. 4 | 25.10.2016 | 30.10.2016 | eingefügt | KB 29.10.2016 |
 | § 12a | 25.10.2016 | 30.10.2016 | eingefügt | KB 29.10.2016 |
+| § 14 | 14.02.2017 | 26.02.2017 | Titel geändert | KB 25.02.2017 |
+| § 14 Abs. 1 | 14.02.2017 | 26.02.2017 | geändert | KB 25.02.2017 |
+| § 14 Abs. 2 | 14.02.2017 | 26.02.2017 | geändert | KB 25.02.2017 |
+| § 15 Abs. 1 | 14.02.2017 | 26.02.2017 | geändert | KB 25.02.2017 |
+| § 15 Abs. 2 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 16 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 18 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
 | Titel III. | 25.10.2016 | 30.10.2016 | aufgehoben | KB 29.10.2016 |
 | § 19 | 25.10.2016 | 30.10.2016 | aufgehoben | KB 29.10.2016 |
 | § 20 | 25.10.2016 | 30.10.2016 | aufgehoben | KB 29.10.2016 |
