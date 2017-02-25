@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "497.110"
 title: "Verordnung betreffend die Denkmalpflege"
 lang: "de"
-version: "2010-06-20"
-source: "https://www.lexfind.ch/tolv/16344/de"
+version: "2017-02-26"
+source: "https://www.lexfind.ch/tolv/16349/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3798"
 format: "pdf"
 ---
@@ -14,113 +14,109 @@ Denkmalpflege: Verordnung
 497.110
 
 Verordnung betreffend die Denkmalpflege
-Vom 9. Dezember 2008 (Stand 20. Juni 2010)
+(Denkmalpflegeverordnung, DPV)
+Vom 20. Dezember 2016 (Stand 26. Februar 2017)
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf das Gesetz über den Denkmalschutz vom 20. März
-1980 1),
-beschliesst nachfolgende Verordnung:
+gestützt auf § 34 des Gesetzes über den Denkmalschutz vom
+20. März 1980 1), unter Verweis auf seine Erläuterungen Nr. P161940,
+beschliesst:
 
-I. Organisation und Kompetenzen
-§ 1.
+1. Allgemeine Bestimmungen
+§ 1
 
-Bezeichnung der zuständigen Organe
+Geltungsbereich
 
-Das Bau- und Verkehrsdepartement ist das für die Denkmalpflege
-zuständige Departement. Ihm untersteht die Denkmalpflege.
+Diese Verordnung regelt den Vollzug des Gesetzes über den Denkmalschutz, soweit Fragen der Denkmalpflege betroffen sind.
+1
+
+§ 2
+
+Allgemeine Zuständigkeit
+
+Das Bau- und Verkehrsdepartement ist das für die Fragen der Denkmalpflege zuständige Departement. Die Kantonale Denkmalpflege ist
+das zuständige Amt. Bei Fragen der Gartendenkmalpflege zieht sie
+die Stadtgärtnerei bei.
 2
 Dem Bau- und Verkehrsdepartement steht als beratendes Organ der
 Denkmalrat zur Seite.
 1
 
-(I.)1. Denkmalrat 2)
-§ 2.
+§ 3
 
-Organisation
+Spezielle Zuständigkeit in der Schonzone
 
-Dem elfgliedrigen Denkmalrat gehören eine Vertreterin oder ein
-Vertreter der Bürgergemeinde Basel und je eine Vertreterin oder ein
-Vertreter der Gemeinden Riehen und Bettingen an; die Gemeinden
-Riehen und Bettingen können eine gemeinsame Vertretung bestimmen. Die übrigen Mitglieder wählt der Regierungsrat auf Antrag des
-Bau- und Verkehrsdepartements aus den fachlich und kulturell interessierten Kreisen. 3)
+Die Zulässigkeit von Veränderungen in der Stadt- und DorfbildSchonzone beurteilen die nach dem Bau- und Planungsrecht für die
+Beurteilung der Gestaltung von Bauten und Anlagen zuständigen
+Kommissionen gestützt auf die Bestimmung über die Gestaltung von
+Bauten und Anlagen, die Zonenvorschriften und gegebenenfalls das
+Bundesinventar der schützenswerten Ortsbilder von nationaler Bedeutung.
 2
-Die Amtsdauer beträgt vier Jahre.
+Bei Fällen von grosser Tragweite oder grundsätzlicher Natur sind
+ihre Beurteilungen von der Kantonalen Denkmalpflege zu visieren.
 3
-Die Denkmalpflegerin oder der Denkmalpfleger nimmt an den Sitzungen des Denkmalrates mit beratender Stimme teil.
-4
-Die Kantonsarchäologin oder der Kantonsarchäologe sowie die
-Kantonsbaumeisterin oder der Kantonsbaumeister können mit beratender Stimme an den Sitzungen teilnehmen.
+Ist die Kantonale Denkmalpflege mit der Beurteilung der zuständigen Kommission nicht einverstanden, nimmt sie selbst Stellung zuhanden des Bau- und Gastgewerbeinspektorats bzw. der Allmendverwaltung. Ihre Stellungnahme geht derjenigen der Kommission vor.
 1
 
-§ 3.
-
-Aufgaben
-
-Der Denkmalrat erfüllt die ihm von Gesetzes wegen obliegenden
-Aufgaben.
-2
-Er hat dem Bau- und Verkehrsdepartement jährlich über seine Tätigkeit Bericht zu erstatten.
-1
-
-SG 497.100.
-Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder
--ziffern.
-3)
-§ 2 Abs. 1 in der Fassung des RRB vom 1. 6. 2010 (wirksam seit 20. 6. 2010).
 1)
-2)
+
+SG 497.100
 
 1
 
 497.110
+§ 4
 
-Denkmalpflege / Archäologische Forschung
+Denkmalschutz / Archäologische Forschung
 
-(I.)2. Denkmalpflege
-§ 4.
+Einbezug der Kantonalen Denkmalpflege beim Erlass
+von Bebauungsplänen
 
-Aufgaben
-
-Die Denkmalpflege erfüllt die ihr nach Gesetz zustehenden Aufgaben. Im Hinblick auf die Denkmäler gemäss § 5 Abs. 2 Ziff. 1–6 des
-Gesetzes hat sie insbesondere die folgenden Pflichten:
-1.
-Inventarisation und Erforschung.
-2.
-Durchführung baugeschichtlicher Untersuchungen insbesondere für allfällige Bauarbeiten und für eine Eintragung ins
-Denkmalverzeichnis. Die Kosten gehen zu Lasten der im
-Budget bewilligten Beträge; für grössere Vorhaben bleiben
-Spezialvorlagen vorbehalten.
-3.
-Beratung der Bauherrschaft und Architektinnen und Architekten in denkmalpflegerischen Fragen; Bearbeitung von
-Subventionsbegehren; Mitwirkung im Baubewilligungsverfahren. Vorbehalten bleibt die Zuständigkeit der Stadtbildkommission.
-4.
-Fachliche Bearbeitung im Verfahren auf Eintragung ins
-Denkmalverzeichnis und im Beitragswesen.
-5.
-Führung des Denkmalverzeichnisses. Überwachung der eingetragenen Denkmäler.
-6.
-Erstellen und Revidieren eines Inventars über alle ihr bekannten Denkmäler, welche die Voraussetzungen des § 5 des
-Gesetzes erfüllen, jedoch nicht im Denkmalverzeichnis eingetragen sind.
-7.
-Grundlagenbeschaffung für die denkmalpflegerische Arbeit,
-Öffentlichkeitsarbeit sowie die Beratung von Privaten und
-Behörden.
-8.
-Erstattung des Jahresberichtes zuhanden des Denkmalrates
-und des Bau- und Verkehrsdepartements.
+Betrifft der Erlass eines Bebauungsplans Liegenschaften, deren Erhaltenswürdigkeit vermutet wird, insbesondere Inventarobjekte, oder
+Gebiete, Baugruppen und Einzelelemente gemäss Bundesinventar der
+schützenswerten Ortsbilder von nationaler Bedeutung mit Erhaltungsziel A oder B, bezieht die zuständige planende Behörde frühzeitig die Kantonale Denkmalpflege mit ein.
+2
+Diese prüft die Anordnung einer Schutzmassnahme gemäss dem Gesetz über den Denkmalschutz und stellt der planenden Behörde einen
+Antrag.
+3
+Die Stellungnahme der Kantonalen Denkmalpflege ist in die Berichte und Erläuterungen zum Planentwurf zu integrieren. Wird der Antrag der Kantonalen Denkmalpflege im Bebauungsplan nicht umgesetzt, ist im Bericht darauf hinzuweisen und die Abweichung durch
+die planende Behörde zu begründen.
 1
 
-(I.)3. Abgrenzung der Bereiche Denkmalpflege und kantonale
-Archäologie
-§ 5.
+§ 5
 
-Grundsatz
+Denkmalrat
 
-Für Untersuchungen am aufgehenden Mauerwerk ist in der Regel
-die Denkmalpflege zuständig, für Grabungen die Archäologische Bodenforschung.
+Der Denkmalrat wird auf die Dauer von vier Jahren gewählt.
+Wer dem Denkmalrat ununterbrochen während drei Amtsperioden
+angehört hat, ist nicht mehr wählbar. Angebrochene Amtsperioden
+werden vollen Amtsperioden gleichgestellt.
+3
+An den Sitzungen des Denkmalrats können mit beratender Stimme
+teilnehmen:
+1.
+die Kantonale Denkmalpflegerin oder der Kantonale Denkmalpfleger;
+2.
+die Kantonsarchäologin oder der Kantonsarchäologe;
+3.
+die Leiterin oder der Leiter des Amtes Städtebau & Architektur;
+4.
+bei Fragen der Gartendenkmalpflege eine Vertretung der
+Stadtgärtnerei.
+1
 2
-Bei sich überschneidenden Aufgaben legen die beiden Ämter die Art
-der Zusammenarbeit und die Abgrenzung der Zuständigkeiten fest.
-Können sich die beiden Ämter nicht einigen, so entscheidet der Regierungsrat endgültig.
+
+§ 6
+
+Abgrenzung zur kantonalen Archäologie
+
+Für Untersuchungen am aufgehenden Mauerwerk ist die Kantonale
+Denkmalpflege zuständig, für Grabungen das für die kantonale
+Archäologie zuständige Amt.
+2
+Bei sich überschneidenden Aufgaben regeln die beiden Ämter die
+Zuständigkeiten und die Art der Zusammenarbeit im Einzelfall.
+3
+Werden sie sich nicht einig, entscheidet der Regierungsrat.
 1
 
 2
@@ -129,172 +125,214 @@ Denkmalpflege: Verordnung
 
 497.110
 
-II. Denkmäler
-(II.)1. Denkmalverzeichnis, eingetragene Denkmäler
-§ 6. 4)
+2. Eintragung ins Denkmalverzeichnis
+2.1 Eintragung durch öffentlich-rechtlichen Vertrag
+§ 7
 
-Antrag auf Eintragung ins Denkmalverzeichnis
+Verhandlung und Abschluss
 
-Der Denkmalrat unterbreitet dem Bau- und Verkehrsdepartement
-von sich aus oder auf Gesuch der Denkmalpflege oder der Eigentümerschaft das Antragsbegehren auf Eintragung ins Denkmalverzeichnis.
+Die Kantonale Denkmalpflege führt für den Kanton die Verhandlung über die vertragliche Eintragung eines Denkmals ins Denkmalverzeichnis.
 2
-Das Begehren muss insbesondere enthalten:
-1.
-Begründung;
-2.
-wissenschaftliche Würdigung des Objektes durch die Denkmalpflege;
-3.
-Schutzumfang.
+Sie schliesst den Vertrag unter Vorbehalt der Genehmigung durch
+den Regierungsrat ab.
 1
 
-§ 6a. 5)
+§ 8
 
-Einholung der Stellungnahme der Eigentümerschaft
+Genehmigung durch den Regierungsrat
 
-Das Bau- und Verkehrsdepartement gibt der betroffenen Eigentümerin oder dem betroffenen Eigentümer Kenntnis vom Begehren.
-Das Schreiben soll insbesondere enthalten:
-1.
-Die wissenschaftliche Würdigung und Begründung;
-2.
-Orientierung über die Rechtsfolgen;
-3.
-eine Frist zur schriftlichen Stellungnahme.
+Das Bau- und Verkehrsdepartement legt die von der Kantonalen
+Denkmalpflege abgeschlossenen Unterschutzstellungsverträge dem
+Regierungsrat zur Genehmigung vor.
 2
-Bei Staatsliegenschaften holt das Bau- und Verkehrsdepartement die
-Stellungnahme der für die kantonalen Immobilien zuständigen Behörde ein. Diese entscheidet ihrerseits, ob und inwieweit sie die Nutzerin oder den Nutzer der betroffenen Liegenschaft beiziehen will.
+Bei Objekten auf Gemeindegebiet ist dem Bericht eine Stellungnahme der betroffenen Gemeinde beizulegen.
 1
 
-§ 6b. 6)
+§ 9
 
-Einholung von Mitberichten
+Publikation
 
-Sobald die Stellungnahme der Eigentümerschaft vorliegt, lädt die
-Denkmalpflege das Präsidialdepartement und das Finanzdepartement
-zum Mitbericht ein. Das Schreiben soll insbesondere enthalten:
-1.
-Die wissenschaftliche Würdigung und Begründung;
-2.
-die Stellungnahme der Eigentümerschaft;
-3.
-Ausführungen des Hochbau- und Planungsamtes über den
-baulichen Zustand der Liegenschaft sowie über die raumplanerischen Konsequenzen einer Unterschutzstellung;
-4.
-allfällige weitere Informationen über den Einzelfall.
+Die Staatskanzlei veröffentlicht den Genehmigungsbeschluss des Regierungsrates mit Rechtsmittelbelehrung im Kantonsblatt.
+1
+
+§ 10
+
+Akteneinsicht während der Rekursfrist
+
+Während der Rekursfrist liegen die Unterlagen, insbesondere der genehmigte Vertrag, beim Kundenzentrum des Bau- und Verkehrsdepartements für Interessierte zur Einsichtnahme auf.
+1
+
+2.2 Eintragung durch Bebauungsplan
+§ 11
+
+Erlass eines Bebauungsplans auf Antrag der Kantonalen
+Denkmalpflege
+
+Die Kantonale Denkmalpflege kann nach Rücksprache mit dem
+Denkmalrat der zuständigen planenden Behörde beantragen, zum
+Schutz von Denkmälern, insbesondere Ensembles, einen Bebauungsplan auszuarbeiten.
 2
-Die zum Mitbericht eingeladenen Departemente leiten die Anfrage
-den im Einzelfall betroffenen Dienststellen zur direkten Erledigung
-weiter.
+Die planende Behörde und die Kantonale Denkmalpflege erarbeiten
+die entsprechenden Planentwürfe und die dazugehörenden Berichte
+und Erläuterungen gemeinsam.
 3
-Die Frist zur Einreichung eines Mitberichts beträgt zwei Monate.
+Im Übrigen richtet sich das Verfahren nach dem Bau- und Planungsgesetz.
 1
-
-§ 6 in der Fassung des RRB vom 1. 6. 2010 (wirksam seit 20. 6. 2010).
-§ 6a eingefügt durch RRB vom 1. 6. 2010 (wirksam seit 20. 6. 2010).
-6)
-§ 6b eingefügt durch RRB vom 1. 6. 2010 (wirksam seit 20. 6. 2010).
-4)
-5)
 
 3
 
 497.110
-§ 6c.
 
-Denkmalpflege / Archäologische Forschung
+Denkmalschutz / Archäologische Forschung
 
-Beschluss über die Eintragung 7)
+2.3 Eintragung durch Verfügung
+§ 12
 
-Nach Vorliegen der Mitberichte und der Stellungnahme der Eigentümerschaft legt das Bau- und Verkehrsdepartement dem Regierungsrat
-seinen Antrag über die Eintragung ins Denkmalverzeichnis zur Beschlussfassung vor.
+Antrag des Denkmalrates
+
+Kann der Schutz eines Denkmals weder vertraglich noch planerisch
+sichergestellt werden, legt die Kantonale Denkmalpflege das Geschäft
+dem Denkmalrat vor.
 2
-Der Regierungsrat kann auf die Eintragung ins Denkmalverzeichnis
-verzichten, wenn überwiegende Gründe des öffentlichen Interesses
-dies verlangen.
+Der Denkmalrat prüft das Geschäft und unterbreitet der Vorsteherin
+oder dem Vorsteher des Bau- und Verkehrsdepartements gegebenenfalls ein Antragsbegehren mit Schutzumfang.
 1
 
-§ 7.
+§ 13
 
-Schutzumfang
+Einholung der Stellungnahme der Eigentümerschaft
 
-Der Eintragungsbeschluss des Regierungsrates bezeichnet den
-Schutzumfang. Sollen nur Teile von Objekten in das Denkmalverzeichnis aufgenommen werden, sind diese genau zu bezeichnen.
+Das Bau- und Verkehrsdepartement stellt der betroffenen Eigentümerschaft das Antragsbegehren des Denkmalrates sowie alle weiteren
+Verfahrensunterlagen zu und setzt ihr Frist zur schriftlichen Stellungnahme.
+2
+Sind Staatsliegenschaften betroffen, nimmt das Finanzdepartement
+(Immobilien Basel-Stadt) Stellung. Es entscheidet über den Einbezug
+der Nutzerin oder des Nutzers der betroffenen Liegenschaft.
 1
 
-§ 8.
+§ 14
 
-Mitteilung des Beschlusses
+Einholung weiterer Stellungnahmen
 
-Die Staatskanzlei teilt den Beschluss des Regierungsrates der Eigentümerschaft und den rekursberechtigten Organisationen schriftlich
+Sobald die Stellungnahme der Eigentümerschaft vorliegt, stellt die
+Kantonale Denkmalpflege dem Präsidialdepartement (Kantons- und
+Stadtentwicklung, Abteilung Kultur/Archäologische Bodenforschung), dem Finanzdepartement (Immobilien Basel-Stadt) und bei
+Objekten auf Gemeindegebiet der betroffenen Gemeinde alle Verfahrensunterlagen zu und lädt sie zur Stellungnahme ein.
+2
+Die Frist zur Einreichung einer Stellungnahme beträgt zwei Monate.
+1
+
+§ 15
+
+Beschluss über die Eintragung
+
+Nach Vorliegen aller Stellungnahmen legt das Bau- und Verkehrsdepartement dem Regierungsrat das Geschäft zur Beschlussfassung vor.
+2
+Weicht der Antrag des Bau- und Verkehrsdepartements vom Antrag
+des Denkmalrates ab, ist im Bericht darauf hinzuweisen und die Abweichung zu begründen.
+3
+Der Regierungsrat nimmt bei Bedarf einen Augenschein vor.
+1
+
+§ 16
+
+Mitteilung des Beschlusses und Publikation
+
+Die Staatskanzlei teilt den Beschluss des Regierungsrates mit Begründung und Rechtsmittelbelehrung der Eigentümerschaft schriftlich
 mit.
 2
-Die Mitteilung hat eine Begründung und eine Rechtsmittelbelehrung
-zu enthalten. Für die Begründung kann auf die Unterlagen verwiesen
-werden, die der Eigentümerschaft bei der Aufforderung zur Stellungnahme zugestellt worden sind.
-3
 Die Staatskanzlei veröffentlicht den Beschluss über die Eintragung
 mit Rechtsmittelbelehrung im Kantonsblatt.
 1
 
-§ 9.
-
-Streichung
-
-Beabsichtigt der Regierungsrat von sich aus oder auf Begehren der
-Eigentümerschaft, ein Denkmal aus dem Verzeichnis zu streichen,
-wird das Bau- und Verkehrsdepartement beauftragt, die Stellungnahme des Denkmalrates einzuholen.
-2
-Der Denkmalrate holt seinerseits die Stellungnahme der Denkmalpflege ein.
-3
-Nach Einholen der Stellungnahmen stellt das Bau- und Verkehrsdepartement dem Regierungsrat Antrag. 8)
 4
-Die Staatskanzlei teilt den Beschluss des Regierungsrates der antragstellenden Eigentümerschaft und den rekursberechtigten Organisationen mit.
-5
-Die Staatskanzlei veröffentlicht den Streichungsbeschluss mit
-Rechtsmittelbelehrung im Kantonsblatt.
-1
-
-7)
-8)
-
-4
-
-§ 6c eingefügt durch RRB vom 1. 6. 2010 (wirksam seit 20. 6. 2010).
-§ 9 Abs. 3 in der Fassung des RRB vom 1. 6. 2010 (wirksam seit 20. 6. 2010).
 
 Denkmalpflege: Verordnung
 
+§ 17
+
 497.110
 
-Veränderungen an einem eingetragenen Denkmal
-§ 10. 9)
+Akteneinsicht während der Rekursfrist
+
+Während der Rekursfrist liegen die Unterlagen, insbesondere der begründete Beschluss des Regierungsrats, beim Kundenzentrum des
+Bau- und Verkehrsdepartements für Interessierte zur Einsichtnahme
+auf.
+1
+
+§ 18
+
+Verfahren nach Erlass einer vorsorglichen Massnahme
+
+Erfolgt das Verfahren auf Eintragung durch Verfügung nach Erlass
+einer vorsorglichen Massnahme, werden alle Stellungnahmen parallel
+eingeholt.
+2
+Die Frist zur Stellungnahme beträgt vier Wochen und ist nicht erstreckbar.
+3
+Im Übrigen richtet sich das Verfahren nach den §§ 12 bis 17.
+1
+
+2.4 Gemeinsame Bestimmungen
+§ 19
+
+Grundbucheintragungen
+
+Nach Eintritt der Rechtskraft des Genehmigungsbeschlusses, der
+Unterschutzstellungsverfügung oder des Bebauungsplans veranlasst
+die Kantonale Denkmalpflege die Eintragung der Anmerkung «Denkmalschutz» im Grundbuch.
+1
+
+§ 20
+
+Öffentlichkeit des Denkmalverzeichnisses
+
+Zum gleichen Zeitpunkt veranlasst das Justiz- und Sicherheitsdepartement die Aufnahme des geschützten Objekts ins Denkmalverzeichnis.
+2
+Das Denkmalverzeichnis ist samt Unterschutzstellungsverträgen und
+-verfügungen mittels direktem elektronischen Zugriff öffentlich zugänglich. Ausgenommen sind Unterlagen, welche die Privatsphäre
+betreffen, beispielsweise Raumbücher, Pläne oder Fotografien.
+1
+
+3. Veränderungen an eingetragenen Denkmälern
+§ 21
+
+Bewilligungspflicht
+
+Für jede Veränderung an einem eingetragenen Denkmal hat die
+Eigentümerschaft dem Bau- und Gastgewerbeinspektorat bzw. der
+Allmendverwaltung ein entsprechendes Gesuch einzureichen.
+2
+Bedarf die Veränderung keiner Baubewilligung, leitet das Bau- und
+Gastgewerbeinspektorat bzw. die Allmendverwaltung das Gesuch an
+die Kantonale Denkmalpflege zur direkten Erledigung weiter.
+1
+
+5
+
+497.110
+§ 22
+
+Denkmalschutz / Archäologische Forschung
+
+Vorgängige Information und Beratung
+
+Beabsichtigt die Eigentümerschaft eines eingetragenen Denkmals
+eine Veränderung am Denkmal, informiert sie die Kantonale Denkmalpflege möglichst frühzeitig, jedenfalls vor Einreichen eines entsprechenden Gesuchs.
+2
+Die Kantonale Denkmalpflege berät die Eigentümerschaft.
+1
+
+§ 23
+
+Zulässigkeit
+
 Veränderungen an einem eingetragenen Denkmal sind zulässig,
-wenn sie den Denkmalcharakter nicht beeinträchtigen.
+wenn sie den Denkmalcharakter nicht beeinträchtigen. Dies ist dann
+der Fall, wenn sie mit dem festgelegten Schutzumfang vereinbar sind.
 2
-Für jede Veränderung an einem Denkmal hat die Bauherrschaft dem
-Bauinspektorat 10) ein Baubegehren oder ein Gesuch einzureichen.
-3
-Vor Einreichen des Baubegehrens bzw. des Gesuches hat die Bauherrschaft die Denkmalpflege über das Vorhaben mündlich oder
-schriftlich zu informieren.
-4
-Die Denkmalpflege unterstützt die Bauherrschaft und berät sie, wie
-die Veränderungen auszuführen sind, damit der Denkmalcharakter
-nicht beeinträchtigt wird.
-1
-
-§ 10a. 11)
-Die Bauherrschaft kann zur Abklärung von Grundsatzfragen oder
-wesentlichen Teilfragen vor Einreichung eines Baubegehrens oder eines Gesuches einen Vorentscheid beantragen.
-2
-Der Vorentscheid beantwortet die von der Bauherrschaft gestellten
-Fragen. Er hält ausserdem fest, welche der in § 10b genannten Beurteilungskriterien im konkreten Fall zur Anwendung kommen und wie
-sie ausgelegt werden.
-3
-Die weiteren Einzelheiten des Verfahrens regelt die Bau- und Planungsverordnung.
-1
-
-§ 10b. 12)
-Die Denkmalpflege beurteilt das Begehren insbesondere auf Basis
-folgender Kriterien:
+Im Übrigen beurteilt die Kantonale Denkmalpflege Veränderungen
+insbesondere auf Basis folgender Kriterien:
 1.
 Schutzwürdigkeit der von der beantragten Veränderung
 betroffenen Substanz;
@@ -310,283 +348,291 @@ Auswirkungen der beantragten Veränderung auf den Denkmalcharakter, insbesondere
 Reversibilität der beantragten Veränderung;
 7.
 restaurativer Umgang mit der schutzwürdigen Substanz.
+1
+
+4. Inventar
+§ 24
+
+Erstellung
+
+Die Kantonale Denkmalpflege erstellt im Einvernehmen mit dem
+Denkmalrat das Inventar gemäss § 24a des Gesetzes und revidiert es
+periodisch.
 2
-Die Beurteilung des Begehrens hat eine Begründung zu enthalten
-und ist in Form einer anfechtbaren Verfügung zu erlassen.
+Sie legt Eintragungen der Vorsteherin oder dem Vorsteher des Bauund Verkehrsdepartements zur Genehmigung vor.
 1
 
-§ 10 in der Fassung des RRB vom 1. 6. 2010 (wirksam seit 20. 6. 2010).
-§ 10 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
-§ 10a eingefügt durch RRB vom 1. 6. 2010 (wirksam seit 20. 6. 2010).
-12)
-§ 10b eingefügt durch RRB vom 1. 6. 2010 (wirksam seit 20. 6. 2010).
-9)
+§ 25
 
-10)
-11)
+Erhalt der Inventarobjekte
 
-5
-
-497.110
-§ 11.
-
-Denkmalpflege / Archäologische Forschung
-
-Archäologische und naturgeschichtliche Denkmäler
-
-Das Verfahren bezüglich archäologischer und naturgeschichtlicher
-Denkmäler richtet sich nach der Verordnung betreffend die kantonale
-Archäologie.
-1
-
-(II.)2. Inventar, nicht eingetragene Denkmäler
-§ 12.
-
-Inventar
-
-Die Denkmalpflege erstellt ein Inventar der Denkmäler, welche nach
-ihrer Bewertung die Voraussetzungen gemäss § 5 Abs. 2 Ziff. 1–6 des
-Gesetzes erfüllen, jedoch nicht im Denkmalverzeichnis eingetragen
-sind. Diesem Inventar kommt keine Rechtswirkung zu; es dient lediglich der Information.
+Das Bau- und Gastgewerbeinspektorat bzw. die Allmendverwaltung
+informiert die Kantonale Denkmalpflege über Gesuche, welche Inventarobjekte betreffen.
 2
-Das Inventar ist der Vorsteherin oder dem Vorsteher des Bau- und
-Verkehrsdepartements zur Genehmigung vorzulegen und periodisch
-zu revidieren. Es ist bei der Denkmalpflege und beim Bauinspektorat 13) öffentlich aufzulegen. Soweit Objekte einer Gemeinde von Bettingen oder Riehen betroffen sind, ist das Inventar ausserdem in der
-Gemeindekanzlei öffentlich aufzulegen. Die Aufnahme eines Objektes in das Inventar und jede Änderung ist nach Genehmigung durch
-das Bau- und Verkehrsdepartement der Eigentümerschaft und der
-entsprechenden Gemeinde durch die Denkmalpflege mitzuteilen.
-3
-Die Denkmalpflege fördert die Erhaltung der ins Inventar aufgenommenen Objekte durch Beratung der Eigentümer- und Bauherrschaft. Das Bauinspektorat 14) unterbreitet Begehren für bewilligungspflichtige bauliche Änderungen der Denkmalpflege zur Stellungnahme.
-4
-Auf Gesuch der Eigentümerin oder des Eigentümers leitet der
-Denkmalrat unverzüglich das Verfahren auf Eintragung in das Denkmalverzeichnis ein.
+Die Kantonale Denkmalpflege fördert die Erhaltung der Inventarobjekte durch Beratung der Eigentümerschaften.
 1
 
-§ 13.
+§ 26
 
-Vorsorgliche Massnahmen
+Aufhebung oder Abänderung der Eintragung
 
-Der Antrag auf eine vorsorgliche Massnahme ist vom Denkmalrat
-mit Begründung dem Bau- und Verkehrsdepartement einzureichen.
-Bei Objekten, die auf Gemeindegebiet liegen, ist vorgängig die Stellungnahme des Gemeinderates einzuholen.
-2
-Liegt Gefahr im Verzug, so kann der Antrag auch durch die Denkmalpflege direkt an das Bau- und Verkehrsdepartement erfolgen.
+Bei Aufhebungen oder Abänderungen richtet sich das Verfahren
+analog nach der Erstellung.
 1
-
-13)
-14)
 
 6
 
-§ 12 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
-§ 12 Abs. 3: Jetzt: Bau- und Gastgewerbeinspektorat.
-
 Denkmalpflege: Verordnung
+
+§ 27
 
 497.110
 
-(II.)3. Funde
-§ 14.
+Öffentlichkeit des Inventars
+
+Das Inventar wird bei der Kantonalen Denkmalpflege, beim Bauund Gastgewerbeinspektorat und bei Objekten auf Gemeindegebiet
+in der jeweiligen Gemeindekanzlei öffentlich aufgelegt.
+2
+Es ist samt Inventarblättern mittels direktem elektronischen Zugriff
+öffentlich zugänglich. Ausgenommen sind Unterlagen, welche die Privatsphäre betreffen, beispielsweise Raumbücher, Pläne oder Fotografien.
+1
+
+5. Funde
+§ 28
+
+Verhältnis zu anderen Erlassen
+
+Die nachfolgenden Bestimmungen regeln den Umgang mit Funden,
+soweit nicht Bundesrecht oder die Verordnung betreffend die kantonale Archäologie zur Anwendung kommt.
+1
+
+§ 29
 
 Meldepflicht
 
-Die Meldepflicht besteht für Fundobjekte und Befunde mit kulturellem, geschichtlichem, künstlerischem, städtebaulichem, naturwissenschaftlichem und anthropologischem Wert. Sie sind wie vorgefunden
-unverändert zu belassen.
-2
-Der Meldepflicht unterstehen die Finderin oder der Finder und allfällige weitere Betroffene, insbesondere die Eigentümerschaft und bei
-Bauten die Bauleitung.
-3
-Objekte, welche unterirdisch gelegen sind, sind der Archäologischen
-Bodenforschung zu melden, die übrigen der Denkmalpflege.
-4
-Die Meldung hat unverzüglich, mündlich oder schriftlich, zu erfolgen.
+Folgende Funde sind der Kantonalen Denkmalpflege unverzüglich
+zu melden:
+1.
+Entdeckungen von und an unbeweglichen Denkmälern, insbesondere unbekannte Bauteile und Zubehör (Malereien, Täfer, Decken, skulptierte Teile, Spolien und dergleichen);
+2.
+Entdeckungen von beweglichen Kulturgütern in Denkmälern,
+insbesondere Kunst- oder Gebrauchsgegenstände (Urkunden, Handschriften, Drucke, Münzen, Siegel und dergleichen).
 1
 
-§ 15.
+§ 30
 
-Zuständigkeit für Funde
+Information der Eigentümerschaft
 
-Die beiden Ämter regeln ihre Zuständigkeiten im Einzelfall.
-2
-Ist dies nicht möglich, so entscheidet der Regierungsrat endgültig
-über die Zuständigkeit nach Anhörung des Denkmalrates und der
-Kommission für Bodenfunde.
-3
-Ist die Denkmalpflege das zuständige Amt, richtet sich das Verfahren
-nach der vorliegenden Verordnung. Ist die Archäologische Bodenforschung das zuständige Amt, richtet sich das Verfahren nach der Verordnung betreffend die kantonale Archäologie.
+Die Kantonale Denkmalpflege informiert die Eigentümerschaft der
+Fundortliegenschaft, soweit diese nicht bereits vom Fund Kenntnis
+hat.
 1
 
-§ 16.
+§ 31
 
-Prüfung der Funde und weitere Massnahmen
+Belassung
 
-Die Denkmalpflege entscheidet über den Wert und die Bedeutung
-des Fundes und trifft unverzüglich die weiteren Massnahmen, im Einvernehmen mit dem Denkmalrat.
-2
-Die Denkmalpflege überweist den Fund, soweit er nicht an Ort und
-Stelle belassen wird, an die Sammlung des zuständigen staatlichen
-Museums im Kanton Basel-Stadt.
-3
-Die Konservierung, Restaurierung, definitive Magazinierung und
-Ausstellung der Funde in den Museen erfolgt unter deren alleiniger
-Verantwortung.
-4
-Bei Meinungsverschiedenheiten entscheidet über die Zuweisung der
-Regierungsrat endgültig.
+Die Funde sind bis zum Entscheid über die weiteren Massnahmen
+wie vorgefunden unverändert zu belassen.
 1
 
-§ 17.
+§ 32
 
-Entschädigungspflicht, Finderlohn
+Untersuchung
 
-Die Denkmalpflege nimmt die Begehren um Entschädigung und Finderlohn entgegen und legt diese dem Denkmalrat vor.
-2
-Der Denkmalrat hat dem Bau- und Verkehrsdepartement über Entschädigung und Finderlohn Antrag zu stellen, sofern im Einzelfall der
-Betrag von CHF 2000 überschritten wird.
-3
-Das Bau- und Verkehrsdepartement unterbreitet diese Begehren
-dem Regierungsrat zum Entscheid.
-4
-Das Verfahren gemäss Enteignungsgesetz bleibt vorbehalten.
+Die Finderin oder der Finder und die Eigentümerschaft der Fundortliegenschaft haben die Untersuchung des Fundes durch die Kantonale
+Denkmalpflege zu dulden.
 1
 
 7
 
 497.110
+§ 33
 
-Denkmalpflege / Archäologische Forschung
+Denkmalschutz / Archäologische Forschung
 
-III. Subventionsbegehren
-§ 18.
+Prüfung und Massnahmen
 
-Subventionierbare Objekte
-
-Beiträge können in erster Linie an die Kosten der Erhaltung und Restaurierung eingetragener Denkmäler und von Objekten in der Stadtund Dorfbildschutzzone mit nach aussen sichtbarer historisch oder
-künstlerisch wertvoller Substanz entrichtet werden.
-2
-Beiträge können auch an die Kosten der freiwilligen Erhaltung und
-Restaurierung von Denkmälern entrichtet werden, welche in das Inventar aufgenommen sind.
-3
-Die Ausrichtung von Beiträgen kann mit Bedingungen und Auflagen
-verbunden werden. Als Auflagen kommen unter anderem in Betracht,
-1.
-dass vor einer Veränderung am Denkmal eine schriftliche, in
-der Regel innert zwei Wochen zu erlassende Stellungnahme
-der Denkmalpflege einzuholen ist;
-2.
-dass die gemäss Abs. 1 oder Abs. 2 ausgerichteten Beiträge
-zurückzuzahlen sind, wenn der Beitragszweck innert einer zu
-bestimmenden Frist vereitelt wird.
-Diese Auflagen sind als Dienstbarkeiten oder Pfandrechte zugunsten
-des Kantons im Grundbuch einzutragen.
+Die Kantonale Denkmalpflege beurteilt die Bedeutung des Fundes
+und trifft im Einvernehmen mit dem Denkmalrat die weiteren Massnahmen.
 1
 
-§ 19.
+6. Gewährung von Finanzhilfen
+§ 34
+
+Verhältnis zu anderen Erlassen
+
+Die nachfolgenden Bestimmungen regeln die Gewährung von Finanzhilfen im Bereich Denkmalschutz, soweit diese nicht durch die
+Richtlinien der Kommission für Denkmalsubventionen 2) geregelt ist.
+1
+
+§ 35
+
+Beitragsfähige Objekte
+
+Beitragsfähig sind eingetragene Denkmäler, erhaltenswürdige Objekte in der Stadt- und Dorfbildschutzzone und Inventarobjekte.
+2
+Die Kommission für Denkmalsubventionen kann Ausnahmen festlegen.
+1
+
+§ 36
+
+Beitragsfähige Arbeiten
+
+Beitragsfähig sind Arbeiten, die für die Erhaltung der schutzwürdigen Substanz erforderlich sind.
+2
+Die Arbeiten müssen von entsprechend ausgewiesenen Unternehmen fachgerecht und kostengünstig geplant und ausgeführt werden.
+3
+Von der Gewährung von Finanzhilfen ausgenommen sind Arbeiten,
+die im Zeitpunkt der Gesuchstellung bereits begonnen oder ausgeführt worden sind.
+1
+
+§ 37
 
 Einreichung des Gesuches
 
-Die Gesuchstellerin oder der Gesuchsteller hat das Subventionsgesuch bei der Denkmalpflege einzureichen.
+Beitragsgesuche sind schriftlich bei der Kantonalen Denkmalpflege
+einzureichen.
 2
-Das Subventionsbegehren muss mindestens enthalten:
-1.
-Gesuch mit Angaben über die vorgesehenen Arbeiten;
-2.
-detaillierter Kostenvoranschlag mit Plänen und Situationsplan;
-3.
-Photos des Objektes im bestehenden Zustand;
-4.
-Angabe über Eigentumsverhältnisse und Bezeichnung der
-verantwortlichen Fachperson.
-1
-
-§ 20.
-
-Behandlung des Gesuches
-
-Die Denkmalpflege prüft das Gesuch unter dem Gesichtspunkt der
-Erfordernisse der Denkmalpflege und der Erhaltung der historisch
-oder künstlerisch wertvollen Substanz.
-2
-Danach nimmt sie die Bestimmung der subventionierbaren Arbeiten
-vor.
+Sie sind von der Eigentümerschaft und der verantwortlichen Fachperson zu unterzeichnen.
 3
-Die Denkmalpflege leitet das Gesuch mit den erforderlichen Unterlagen und ihrer Empfehlung an den Denkmalrat weiter.
+Sie müssen mindestens enthalten:
+1.
+Angaben über die vorgesehenen Arbeiten;
+2.
+einen detaillierten Kostenvoranschlag mit Plänen und Situationsplan;
+3.
+Fotografien des Objektes im bestehenden Zustand;
+4.
+Angaben über die Eigentumsverhältnisse und die verantwortliche Fachperson.
 1
 
-§ 21.
-
-Antrag an die Kommission für Denkmalsubventionen
-
-Der Denkmalrat legt der Kommission für Denkmalsubventionen
-(§ 11 Abs. 2 des Gesetzes) seinen Antrag zur Beschlussfassung vor. Er
-legt diesem Antrag die Empfehlung der Denkmalpflege bei.
-1
+2)
 
 8
 
+Die Richtlinien der Kommission für Denkmalsubventionen sind bei der
+kantonalen Denkmalpflege einsehbar.
+
 Denkmalpflege: Verordnung
+
+§ 38
 
 497.110
 
-Vor der Festsetzung der Subvention durch die Kommission für
-Denkmalsubventionen darf nicht mit den Bauarbeiten begonnen werden.
+Prüfung und Behandlung der Gesuche
+
+Die Kantonale Denkmalpflege prüft, ob die Voraussetzungen für die
+Gewährung einer Finanzhilfe erfüllt sind.
 2
-
-§ 22.
-
-Überwachung der Arbeiten am subventionierten Objekt
-
-Die Denkmalpflege überwacht die Arbeiten am subventionierten
-Objekt.
-1
-
-IV. Rechte und Pflichten der Gemeinden
-§ 23.
-
-Rechte
-
-Anträge auf Eintragung oder Streichung im Denkmalverzeichnis und
-auf Erlass einer vorsorglichen Verfügung der Denkmäler im Gemeindegebiet hat das Bau- und Verkehrsdepartement dem Gemeinderat
-zur Stellungnahme vorzulegen.
-2
-Will der Gemeinderat von sich aus einen Antrag auf Eintragung oder
-Streichung im Denkmalverzeichnis von Denkmälern, die auf dem
-Gemeindegebiet liegen, stellen, so reicht er dem Bau- und Verkehrsdepartement diesen Antrag ein. Das Bau- und Verkehrsdepartement
-holt die Stellungnahme des Denkmalrates und der Denkmalpflege
-ein.
+Sie entscheidet über Gesuche, die unvollständig sind oder offensichtlich nicht beitragsfähige Objekte oder Arbeiten betreffen. Ihre Entscheide werden rechtskräftig, wenn die Gesuchstellerin oder der Gesuchsteller nicht innerhalb von zehn Tagen einen Entscheid der Kommission für Denkmalsubventionen verlangt.
 3
-Das Gleiche gilt für den Erlass vorsorglicher Verfügungen zum
-Schutz eines gefährdeten Denkmals im Gemeindegebiet.
-4
-Das Verfahren bezüglich archäologischer und naturgeschichtlicher
-Denkmäler richtet sich nach der Verordnung betreffend die kantonale
-Archäologie.
+Alle übrigen Gesuche legt die Kantonale Denkmalpflege mit Antrag
+zur Beschlussfassung der Kommission für Denkmalsubventionen vor.
 1
 
-§ 24.
+§ 39
 
-Pflichten
+Finanzielle Beteiligung der Gemeinden
 
-Die Gemeinden haben an die Kosten der Restaurierung und Erhaltung von Denkmälern auf Gemeindegebiet Beiträge zu leisten. Dabei
-gilt die Regel, dass die Kommission für Denkmalsubventionen die
-subventionierbaren Kosten bestimmt und den Subventionsrahmen
-festlegt. Die Gemeinde hat mindestens die Hälfte des so ermittelten
-Betrages zu übernehmen.
+Werden Finanzhilfen an Objekte auf Gemeindegebiet gewährt, hat
+die betroffene Gemeinde die Hälfte davon zu übernehmen.
 2
-Der Regierungsrat setzt nach Anhörung der betreffenden Gemeinde
-im Einzelfall den kantonalen Beitrag auf Antrag des Bau- und Verkehrsdepartements fest. Abweichende Spezialregelungen bleiben vorbehalten.
+Abweichende Spezialregelungen bleiben vorbehalten.
+1
+
+7. Vollzug und Abwehrmassnahmen
+§ 40
+
+Beratung und Aufsicht
+
+Die Kantonale Denkmalpflege berät Private und Behörden in denkmalpflegerischen Fragen.
+2
+Sie überwacht die eingetragenen Denkmäler mit Bezug auf deren
+Erhaltung und Sicherung.
+3
+Sie begleitet und beaufsichtigt die Arbeiten in der Stadt- und Dorfbild-Schutzzone sowie an eingetragenen Denkmälern und subventionierten Objekten.
+1
+
+§ 41
+
+Öffentlichkeitsarbeit
+
+Die Kantonale Denkmalpflege betreibt sachdienliche Öffentlichkeitsarbeit insbesondere durch
+1.
+Führungsangebote zu Denkmälern;
+2.
+Organisation und Durchführung des Europäischen Tages des
+Denkmals im Kanton Basel-Stadt;
+3.
+Erstellen und Veröffentlichen eines Jahresberichtes;
+4.
+Medieninformationen;
+5.
+Organisation von Ausstellungen im Museum Kleines Klingental.
+1
+
+§ 42
+
+Merkblätter
+
+Die Kantonale Denkmalpflege kann Merkblätter zum Umgang mit
+Denkmälern verfassen, insbesondere über die Rechte und Pflichten
+der Eigentümerschaften und die Zulässigkeit von Veränderungen.
 1
 
 9
 
 497.110
+§ 43
 
-Denkmalpflege / Archäologische Forschung
+Denkmalschutz / Archäologische Forschung
 
-V. Rekursberechtigte Organisationen
-§ 25.
+Vorsorgliche Massnahmen
 
-Anmeldung und Verfahren
+Auf Antrag der Kantonalen Denkmalpflege verfügt das Bau- und
+Verkehrsdepartement eine vorsorgliche Massnahme.
+2
+Die Kantonale Denkmalpflege nimmt unverzüglich die notwendigen baugeschichtlichen Untersuchungen vor. Gegebenenfalls führt sie
+mit der Eigentümerschaft Verhandlungen über die vertragliche Eintragung des Denkmals ins Denkmalverzeichnis.
+3
+Erklärt die Eigentümerschaft des Denkmals schriftlich, einer Unterschutzstellung durch Vertrag nicht zuzustimmen, beantragt das Bauund Verkehrsdepartement innerhalb eines Jahres beim Regierungsrat
+die Unterschutzstellung durch Verfügung. Ansonsten fällt die vorsorgliche Massnahme dahin.
+4
+Mit Zustimmung der Eigentümerschaft des Denkmals kann die Vorsteherin oder der Vorsteher des Bau- und Verkehrsdepartements die
+einjährige Frist zur Antragstellung an den Regierungsrat verlängern.
+1
+
+§ 44
+
+Ersatzvornahme
+
+Der Regierungsrat ordnet auf Antrag des Bau- und Verkehrsdepartements eine Ersatzvornahme auf Kosten der säumigen Eigentümerschaft an, wenn diese nach schriftlicher Aufforderung nicht binnen 30
+Tagen schriftlich bestätigt, dass sie die verlangten Massnahmen innerhalb der gesetzten Frist selber ausführen lässt, oder wenn die gesetzte
+Frist unbenützt verstreicht.
+2
+Liegt Gefahr im Verzug, kann die Vorsteherin oder der Vorsteher des
+Bau- und Verkehrsdepartements die Anordnung treffen.
+3
+Rechtsmittel gegen die Ersatzvornahme haben keine aufschiebende
+Wirkung.
+4
+Die Kantonale Denkmalpflege setzt die Kosten für die Ersatzvornahme durch besondere Verfügung fest.
+1
+
+§ 45
+
+Einleitung eines Strafverfahrens
+
+Die Kantonale Denkmalpflege kann zur Vollstreckung von Verfügungen ein Strafverfahren nach Art. 292 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 einleiten und an die Staatsanwaltschaft Basel-Stadt überweisen.
+2
+Die Einleitung eines Strafverfahrens ist vorgängig anzudrohen.
+1
+
+8. Rekursberechtigte Organisationen
+§ 46
+
+Liste der rekursberechtigten Organisationen
 
 Private Organisationen, welche in die Liste der rekursberechtigten
 Organisationen (Anhang dieser Verordnung) aufgenommen werden
@@ -594,31 +640,32 @@ wollen, haben in einem Gesuch an den Regierungsrat nachzuweisen,
 dass sie die gesetzlichen Voraussetzungen erfüllen.
 1
 
-VI. Schlussbestimmungen
-§ 26.
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung zum Gesetz über den Denkmalschutz vom 14. April
-1982 und der Anhang der Verordnung zum Gesetz über den Denkmalschutz vom 13. Juli 1982 werden aufgehoben.
-1
-
-§ 27.
-
-Publikation und Wirksamkeit
-
-Die Verordnung ist samt Anhang zu publizieren. Sie wird gleichzeitig
-mit der Änderung vom 10. Dezember 2008 des Organisationsgesetzes
-rückwirkend auf den 1. Januar 2009 wirksam. 15)
-1
-
-15)
-
-Publiziert am 14. 3. 2009.
-
 10
 
-Denkmalpflege: V
+Denkmalpflege: Verordnung
+
+497.110
+
+9. Übergangs- und Schlussbestimmungen
+§ 47
+
+Übergangsbestimmung
+
+Der Anhang der Verordnung betreffend die Denkmalpflege vom
+9. Dezember 2008 (Liste der rekursberechtigten Organisationen) wird
+als Anhang der vorliegenden Verordnung weitergeführt.
+2
+Bis zur elektronischen Verfügbarkeit der Unterlagen gemäss
+§ 20 Abs. 2 und § 27 Abs. 2 liegen diese bei der Kantonalen Denkmalpflege für Interessierte zur Einsichtnahme auf.
+1
+
+Schlussbestimmung
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam. Auf den
+gleichen Zeitpunkt wird die Verordnung betreffend die Denkmalpflege vom 9. Dezember 2008 aufgehoben.
+
+11
+
+Denkmalpflege: Verordnung
 
 Anhang
 
@@ -626,9 +673,9 @@ Anhang
 
 Anhang der Verordnung betreffend die Denkmalpflege Liste
 der rekursberechtigten Organisationen
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf § 29 Abs. 2
-des Gesetzes über den Denkmalschutz vom 20. März 1980 1 , nimmt
-folgende Organisationen in die Liste der rekursberechtigten Organisationen auf:
+Der Regierungsrat des Kantons Basel-Stadt, gestützt auf § 29 Abs. 2 des
+Gesetzes über den Denkmalschutz vom 20. März 19801, nimmt folgende
+Organisationen in die Liste der rekursberechtigten Organisationen auf:
 – Stiftung für das Basler Stadtbild
 – Basler Heimatschutz
 – Freiwillige Basler Denkmalpflege
