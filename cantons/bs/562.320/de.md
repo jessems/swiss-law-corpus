@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "562.320"
 title: "Verordnung betreffend Messen und Märkte in der Stadt Basel"
 lang: "de"
-version: "2015-03-29"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/562.320/versions/3337/show_as_json"
+version: "2017-02-26"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/562.320/versions/4084/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3471"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend Messen und Märkte in der Stadt Basel
 
-Vom 16. Juni 2009 (Stand 29. März 2015)
+Vom 16. Juni 2009 (Stand 26. Februar 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -277,17 +277,11 @@ beschliesst:
 
 ## 7. Abschnitt: Weihnachtsbaummarkt
 
-###### § 38 Begriff
+###### § 38 \* …
 
-<sup>1</sup> Am Weihnachtsbaummarkt werden ausschliesslich Weihnachtsbäume zum Verkauf angeboten.
+###### § 39 \* …
 
-###### § 39 Marktzeiten
-
-<sup>1</sup> Der Weihnachtsbaummarkt findet jeweils vom 1. bis zum 24. Dezember während der regulären Ladenöffnungszeiten statt.
-
-###### § 40 Marktstandorte
-
-<sup>1</sup> Der Verkauf von Weihnachtsbäumen wird auf geeigneten, von der Bewilligungsbehörde in Absprache mit dem Tiefbauamt bezeichneten Plätzen durchgeführt.
+###### § 40 \* …
 
 ## 8. Abschnitt: Zirkusse
 
@@ -357,6 +351,9 @@ KB 20.06.2009
 | 24.03.2015 | 29.03.2015 | § 23 Abs. 2 | aufgehoben | KB 28.03.2015 |
 | 24.03.2015 | 29.03.2015 | § 23 Abs. 3 | aufgehoben | KB 28.03.2015 |
 | 24.03.2015 | 29.03.2015 | § 23 Abs. 4 | aufgehoben | KB 28.03.2015 |
+| 14.02.2017 | 26.02.2017 | § 38 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 39 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 40 | aufgehoben | KB 25.02.2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -373,6 +370,9 @@ KB 20.06.2009
 | § 23 Abs. 4 | 24.03.2015 | 29.03.2015 | aufgehoben | KB 28.03.2015 |
 | § 26 | 17.09.2013 | 01.01.2014 | totalrevidiert | - |
 | § 27 | 17.09.2013 | 01.01.2014 | totalrevidiert | - |
+| § 38 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 39 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 40 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
 | § 41 | 17.09.2013 | 01.01.2014 | aufgehoben | - |
 | § 42 | 17.09.2013 | 01.01.2014 | aufgehoben | - |
 
