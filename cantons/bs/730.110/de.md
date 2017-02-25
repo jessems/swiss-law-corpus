@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.110"
 title: "Bau- und Planungsverordnung"
 lang: "de"
-version: "2016-10-02"
-source: "https://www.lexfind.ch/tolv/17114/de"
+version: "2017-02-26"
+source: "https://www.lexfind.ch/tolv/17117/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3935"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Bau- und Planungsverordnung
 730.110
 
 Bau- und Planungsverordnung 1) (BPV)
-Vom 19. Dezember 2000 (Stand 2. Oktober 2016)
+Vom 19. Dezember 2000 (Stand 26. Februar 2017)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Bau- und Planungsgesetz (BPG) vom 17. November
 1999 2),
@@ -23,7 +23,7 @@ beschliesst:
 1. Teil: Bauvorschriften
 1. Kapitel: Baureife (§§ 2ff. BPG)
 1. Zuständigkeit
-§ 1.
+§ 1
 Für die Beurteilung der Baureife von Grundstücken ist das
 Hochbau- und Planungsamt zuständig.
 2
@@ -32,7 +32,7 @@ Seine Entscheide im Baubewilligungsverfahren sind für die Bewilligungsbehörde 
 
 2. Bodenordnungskommission
 a) Aufgaben
-§ 2.
+§ 2
 Zur Prüfung der planungsrechtlichen Baureife wird dem Hochbauund Planungsamt eine Bodenordnungskommission beigeordnet.
 2
 Die Kommission bezeichnet die Grundstücke, deren Lage, Form oder
@@ -64,7 +64,7 @@ ihr weitere Baubegehren zur Prüfung überweisen.
 3
 
 b) Organisation
-§ 3.
+§ 3
 Die Kommission besteht aus je einem Vertreter oder einer Vertreterin des Hochbau- und Planungsamtes, des Bauinspektorates 4), des
 Grundbuch- und Vermessungsamtes und einer nicht der Verwaltung
 angehörenden, vom Hochbau- und Planungsamt im Einvernehmen
@@ -79,7 +79,7 @@ wegen oder auf Begehren eines beteiligten Amtes oder einer Gemeinde einberufen.
 1
 
 c) Wirkungen der Entscheide
-§ 4.
+§ 4
 Entscheide der Kommission im Baubewilligungsverfahren sind für
 das Hochbau- und Planungsamt verbindlich.
 2
@@ -90,7 +90,7 @@ und können nicht angefochten werden.
 
 2. Kapitel: Bebauung
 I. Nutzungsverlagerungen (§ 9 BPG)
-§ 5.
+§ 5
 Gesuche um Bewilligung von Nutzungsverlagerungen sind im Baubegehren zu stellen und schriftlich zu begründen.
 2
 Für die Beurteilung ist das Hochbau- und Planungsamt zuständig.
@@ -110,7 +110,7 @@ Bau- und Planungsverordnung
 730.110
 
 II. Vorragende Bauteile (§ 17 BPG)
-§ 6.
+§ 6
 Die Baulinie darf durch einzelne Gebäudeteile überschritten werden.
 Für den Verlauf der Bauflucht gilt § 28 BPG.
 2
@@ -124,7 +124,7 @@ Allmend.
 
 III. Einfriedungen (§ 57 BPG)
 (III.)1. Definition 6)
-§ 7.
+§ 7
 Einfriedungen im Sinne des Gesetzes sind Konstruktionen und Bepflanzungen zur Abgrenzung und Abschirmung von Grundstücken
 wie Mauern, Abschrankungen, Lärmschutzwände, Zäune und Hecken.
 2
@@ -133,7 +133,7 @@ versetzen lassen.
 1
 
 (III.)2. Höchsthöhe
-§ 8.
+§ 8
 Einfriedungen von Grundstücken dürfen nicht höher als 2 m sein.
 … 7)
 3
@@ -142,7 +142,7 @@ Einfriedungen von Grundstücken dürfen nicht höher als 2 m sein.
 2
 
 (III.)3. Verankerung
-§ 9.
+§ 9
 Einfriedungen müssen so verankert werden, dass sie den Belastungen Stand halten, denen sie normalerweise ausgesetzt sind, namentlich bei Gartenarbeiten und durch Hangdruck.
 1
 
@@ -169,7 +169,7 @@ gewährleistenden Material haben.
 2
 
 (III.)4. Messung
-§ 10.
+§ 10
 Die Höhe der Einfriedungen wird von der tiefer liegenden Seite aus
 bestimmt. Bei einem Höhenunterschied von mehr als 1 m darf die
 Höchsthöhe durch eine 1 m hohe Absturzsicherung überschritten werden.
@@ -181,7 +181,7 @@ Allmend wird von der Allmendoberfläche aus bestimmt.
 1
 
 (III.)5. Beschaffenheit
-§ 11.
+§ 11
 Einfriedungen von Grundstücken dürfen nicht mit Glasscherben und
 dergleichen bewehrt sein. Stacheldraht ist erst von einer Höhe von 2
 m an zulässig.
@@ -196,7 +196,7 @@ Einfriedungen im Einzelfall verfügt.
 IV. Gestaltung von Bauten und Anlagen (§ 58 BPG)
 (IV.)1. Zuständigkeit
 (IV.1.)a) Stadt- und Ortsbildkommission
-§ 12. 9)
+§ 12 9)
 
 Stadtbildkommission
 
@@ -229,7 +229,7 @@ oder dem Vorsitzenden der Stadtbildkommission über die Zuständigkeit.
 …
 4
 …
-§ 12a. 10)
+§ 12a 10)
 
 Dorf- und Ortsbildkommission
 
@@ -239,7 +239,7 @@ Die Gemeinden können Regeln erlassen, in welchen Fällen die Beurteilung durch 
 1
 
 (IV.1.)b) Denkmalschutz
-§ 13.
+§ 13
 Die Zulässigkeit von Veränderungen und die Gestaltung von eingetragenen Denkmälern sowie von Bauten und Anlagen in der Stadtund Dorfbild-Schutzzone beurteilen die nach der Gesetzgebung über
 den Denkmalschutz zuständigen Behörden nach den Vorschriften
 über den Denkmalschutz und den Zonenvorschriften.
@@ -254,7 +254,7 @@ und in der Stadt- und Dorfbild-Schutzzone bleiben vorbehalten.
 1
 
 (IV.1.)c) Abweichungen
-§ 14. 11)
+§ 14 11)
 
 Abweichungen
 
@@ -276,7 +276,7 @@ oder teilweise anders regeln.
 Hochbauten
 
 (IV.)2. Organisation des Stadt- und Ortsbildschutzes
-§ 15. 12)
+§ 15 12)
 
 Stadtbildkommission
 
@@ -293,7 +293,7 @@ Fachperson in der Regel Gelegenheit, ihr Projekt mündlich vorzustellen.
 …
 1
 
-§ 15a. 13)
+§ 15a 13)
 
 Fachsekretariat der Stadtbildkommission
 
@@ -304,7 +304,7 @@ Das Fachsekretariat steht regelmässig für Sprechstunden zur Verfügung.
 Seine Beurteilungen sind von der oder dem Vorsitzenden der Stadtbildkommission zu visieren.
 1
 
-§ 15b. 14)
+§ 15b 14)
 
 Dorf- bzw. Ortsbildkommission
 
@@ -315,7 +315,7 @@ Die Gemeinden können weitere Vorschriften zur Organisation und
 zu den Verfahren der Dorf- bzw. Ortsbildkommission erlassen.
 1
 
-§ 15c. 15)
+§ 15c 15)
 
 Gemeinsame Bestimmung
 
@@ -342,7 +342,7 @@ Bau- und Planungsverordnung
 
 (IV.)3. Entscheide
 (IV.3.)a) … 16)
-§ 16. 17)
+§ 16 17)
 
 Stadtbildkommission
 
@@ -366,7 +366,7 @@ Die Bewilligungsbehörden können Beurteilungen des Fachsekretariats vor Eröffn
 Überprüfung vorlegen. 21)
 1
 
-§ 16a. 22)
+§ 16a 22)
 
 Dorf- und Ortsbildkommission
 
@@ -397,7 +397,7 @@ Fassung vom 27. September 2016, wirksam seit 2. Oktober 2016 (KB
 Hochbauten
 
 (IV.3.)b) … 23)
-§ 17. 24)
+§ 17 24)
 
 Denkmalschutz
 
@@ -415,7 +415,7 @@ Die Vorsteherin oder der Vorsteher des Justiz- und Sicherheitsdepartements kann 
 wenn es die Verkehrssicherheit gebietet.
 1
 
-§ 17a. 25)
+§ 17a 25)
 
 Gemeinsame Bestimmung
 
@@ -426,7 +426,7 @@ den Vollzug zuständigen Behörden Antrag stellen.
 1
 
 (IV.)4. Beschränkung von Fremdreklamen
-§ 18.
+§ 18
 1
 
 Fremdreklamen in Vorgärten sind unzulässig.
@@ -449,7 +449,7 @@ Bau- und Planungsverordnung
 
 3. Kapitel: Bauweise und Ausstattung
 (3.)I. Technische Normen
-§ 19.
+§ 19
 Wenn Gesetze und Verordnungen nichts anderes vorschreiben, müssen Bauten und Anlagen nach den anerkannten Regeln der Technik
 und der Baukunde erstellt, ausgestattet, betrieben und unterhalten
 werden.
@@ -460,12 +460,12 @@ ab.
 1
 
 (3.)II. Behindertengerechtes Bauen (§ 62 BPG)
-§ 20.
+§ 20
 Als Beratungsstelle für behindertengerechtes Bauen wird die Bauberatungsstelle der Pro Infirmis bezeichnet.
 1
 
 (3.)III. Lüftung (§ 65 BPG)
-§ 21.
+§ 21
 Die Abluft aus Lüftungsanlagen muss nach den Vorschriften über die
 Luftreinhaltung über Dach ausgestossen werden. Die Bewilligungsbehörde kann Ausnahmen zulassen, wenn übermässige Immissionen mit
 anderen Mitteln vermieden werden oder wegen der Zusammensetzung der Abluft oder der Lage der Abluftkanäle wenig wahrscheinlich
@@ -474,7 +474,7 @@ sind.
 
 (3.)IV. Kennzeichnung der Gebäude (§ 76 BPG)
 (3.IV.)1. Strassennamen
-§ 22.
+§ 22
 Über die Namen von Strassen in der Stadt Basel und von Kantonsstrassen entscheidet das Justiz- und Sicherheitsdepartement auf Antrag der Nomenklaturkommission.
 2
 Über die Namen von Gemeindestrassen in den Gemeinden Bettingen und Riehen entscheidet der Gemeinderat.
@@ -491,7 +491,7 @@ sind.
 Hochbauten
 
 (3.IV.)2. Hausnummern
-§ 23.
+§ 23
 Das Tiefbauamt legt die Hausnummern fest. Es informiert die interessierten Amtsstellen und veranlasst die Nachführung der amtlichen
 Register.
 2
@@ -505,14 +505,14 @@ Von der Verwaltung veranlasste Änderungen der Hausnummerierung sind gebührenfr
 
 4. Kapitel: Abweichungen
 (4.)1. Befristete Bewilligungen (§§ 79 und 82 BPG)
-§ 24.
+§ 24
 Wenn die Erstellung oder Veränderung von Bauten und Anlagen
 Mehrwerte schafft, die bei der Enteignung nicht ersetzt werden, sind
 dem Baubegehren die für ihre Berechnung nötigen Angaben beizufügen.
 1
 
 (4.)2. Ausnahmebewilligungen (§ 80 BPG)
-§ 25.
+§ 25
 Gesuche um Ausnahmebewilligungen sind im Baubegehren zu stellen und schriftlich zu begründen.
 2
 Die Vorsteherin oder der Vorsteher des Bau- und Verkehrsdepartements kann Teile der Kompetenz zur Erteilung von Ausnahmebewilligungen allgemein oder im Einzelfall nachgeordneten Verwaltungseinheiten delegieren.
@@ -535,7 +535,7 @@ Bau- und Planungsverordnung
 (5.)A. Baubewilligungsverfahren
 (5.A.)I. Bewilligungspflicht
 (5.A.I.)1. Bewilligungspflichtige Bauten und Anlagen
-§ 26.
+§ 26
 Eine Baubewilligung ist erforderlich für die Erstellung, die Veränderung, die Erweiterung, den Wiederaufbau und die Beseitigung oberund unterirdischer Bauten und Anlagen sowie für den Abbruch von
 Wohnraum. 28)
 2
@@ -550,7 +550,7 @@ c) 30) Zweckentfremdungen von Wohnraum.
 
 (5.A.I.)2. Nicht bewilligungspflichtige Bauten und Anlagen
 (5.A.I.2.)a) Meldepflichtige Bauten und Anlagen
-§ 27.
+§ 27
 Bei geringfügigen Bauvorhaben genügt eine Anzeige an das Bauinspektorat 31). Das Bauinspektorat führt eine Liste von Vorhaben, welche dieser Anforderung genügen. 32)
 1
 
@@ -582,7 +582,7 @@ der Stadt- und Dorfbild-Schutzzone und an eingetragenen Denkmälern sind zwei Mo
 2
 
 (5.A.I.2.)b) Ohne Bewilligung und Meldung zulässige Vorhaben
-§ 28.
+§ 28
 Keiner Baubewilligung oder Anzeige bedürfen: 36)
 a)
 Bauten und Anlagen, für die nach Bundesrecht kein kantonales Bewilligungsverfahren erforderlich ist.
@@ -598,7 +598,7 @@ Pflicht, die Vorschriften des materiellen Rechts einzuhalten.
 1
 
 (5.A.I.2.)c) Ausnahmen
-§ 29.
+§ 29
 … 38)
 Veränderungen eingetragener Denkmäler, die keiner Baubewilligung
 bedürfen, sind der Denkmalpflege zur Bewilligung vorzulegen (§ 18
@@ -633,19 +633,19 @@ Bau- und Planungsverordnung
 
 (5.A.)II. Verfahrensarten
 (5.A.II.)1. Ordentliches Bewilligungsverfahren
-§ 30. 39)
+§ 30 39)
 Im ordentlichen Bewilligungsverfahren werden die Vorhaben öffentlich angezeigt. Das Bauinspektorat 40) legt fest, welche Unterlagen einzureichen sind.
 1
 
 (5.A.II.)2. Vereinfachtes Bewilligungsverfahren
-§ 31. 41)
+§ 31 41)
 Im vereinfachten Bewilligungsverfahren ohne Anzeige und mit beschränkter Abnahme werden Vorhaben von geringer Bedeutung geprüft. Das Bauinspektorat 42) führt eine Liste der Vorhaben, die dieser
 Anforderung genügen. Es legt fest, welche Unterlagen einzureichen
 sind.
 1
 
 (5.A.II.)3. Generelles Baubegehren 43)
-§ 32.
+§ 32
 Zur Abklärung von Grundsatzfragen oder wesentlichen Teilfragen
 kann bei Vorhaben, deren Ausführung ein Baubegehren voraussetzt,
 ein generelles Baubegehren eingereicht werden.
@@ -655,7 +655,7 @@ Das Verfahren endet mit dem Vorentscheid; er ist anfechtbar.
 
 (5.A.)III. Zuständigkeit
 (5.A.III.)1. Bauinspektorat 44)
-§ 33.
+§ 33
 Wenn nichts anderes bestimmt ist, ist das Bauinspektorat 45) für den
 Vollzug der Bauvorschriften zuständig. 46)
 1
@@ -695,7 +695,7 @@ Es erlässt die zur Erfüllung seiner Aufgaben nötigen Verfügungen.
 2
 
 (5.A.III.)2. Abweichungen
-§ 34. 47)
+§ 34 47)
 Die Stadtgärtnerei vollzieht die Vorschriften über Bäume und Sträucher an der Grenze zur Allmend (§ 61 Abs. 2 BPG).
 2
 Das Tiefbauamt oder die zuständige Gemeindeverwaltung leitet das
@@ -753,14 +753,14 @@ Bau- und Planungsverordnung
 
 (A.)IV. Verfahrenskoordination
 (A.IV.)1. Koordinationspflicht
-§ 35.
+§ 35
 Alle für ein bestimmtes Vorhaben erforderlichen Bewilligungsverfahren sind gleichzeitig einzuleiten und durchzuführen, wenn eine gesamthafte Beurteilung möglich ist.
 2
-Soll für Bauten und Anlagen Allmend in Anspruch genommen werden, muss die Zustimmung der für das Planzirkulationsverfahren zuständigen Behörde zu den Anträgen auf Verleihung von Allmendbenutzungsrechten und auf Erteilung von Bewilligungen vor der Einleitung des Bewilligungsverfahrens eingeholt werden. 55)
+Soll für Bauten und Anlagen Allmend in Anspruch genommen werden, muss die Zustimmung der für das Planzirkulationsverfahren zuständigen Behörde zu den Anträgen auf Erteilung einer Nutzungsbewilligung oder zur Errichtung von Dienstbarkeiten und auf Erteilung derselben vor der Einleitung des Bewilligungsverfahrens eingeholt werden. 55)
 1
 
 (A.IV.)2. Ausnahmen
-§ 36.
+§ 36
 Von der Koordinationspflicht ausgenommen sind Entscheide, die für
 die Zulässigkeit des Vorhabens nicht wesentlich sind. Dazu gehören
 namentlich Entscheide über die Zulässigkeit von:
@@ -789,7 +789,7 @@ der Koordinationspflicht bezeichnen.
 55)
 56)
 
-§ 35 Abs. 2 in der Fassung des RRB vom 16. 4. 2002 (wirksam seit 5. 5. 2002).
+Fassung vom 14. Februar 2017, wirksam seit 26. Februar 2017 (KB 25.02.2017)
 § 36 Abs. 3: Jetzt: Bau- und Gastgewerbeinspektorat.
 
 15
@@ -800,7 +800,7 @@ Hochbauten
 
 (A.)V. Baubegehren
 (A.V.)1. Fachliche Anforderungen
-§ 37.
+§ 37
 Wer Bauprojekte und Baubegehren verfasst, muss über die nötigen
 Fachkenntnisse verfügen und sich auf Verlangen des Bauinspektorates 57) darüber ausweisen.
 2
@@ -808,7 +808,7 @@ Auf Baubegehren, die ohne genügende Fachkenntnisse verfasst worden sind, tritt 
 1
 
 (A.V.)2. Form
-§ 38.
+§ 38
 Baubegehren sind auf dem amtlichen Formular einzureichen. Die zur
 Prüfung des Vorhabens nötigen Pläne und Beschreibungen sowie Anträge auf Ausnahmebewilligungen sind beizulegen.
 2
@@ -850,11 +850,11 @@ Bau- und Planungsverordnung
 730.110
 
 (A.V.)3. Ausfertigungen
-§ 39. 63)
+§ 39 63)
 
 (A.V.)4. Beurteilung
 (A.V.4.)a) Zulassungs- und Prüfungsverfahren
-§ 40.
+§ 40
 Das Bauinspektorat 64) führt eine Vorprüfung durch. Sind die Gesuchsunterlagen vollständig, überweist es das Baubegehren an die zur
 Mitwirkung zuständigen Behörden.
 2
@@ -866,7 +866,7 @@ Nach Abschluss des Zulassungsverfahrens wird das Prüfungsverfahren eingeleitet.
 1
 
 (A.V.4.)b) Stellungnahmen mitwirkender Behörden
-§ 41.
+§ 41
 Das Bauinspektorat 68) entscheidet aufgrund einer umfassenden Interessenabwägung über die Stellungnahmen mitwirkender Behörden.
 Ausgenommen sind Stellungnahmen, die eine Rechtsnorm als verbindlich bezeichnet.
 2
@@ -874,7 +874,7 @@ Ablehnende Stellungnahmen sowie Anträge für Auflagen oder Bedingungen sind von
 1
 
 (A.V.4.)c) Bearbeitungsfristen
-§ 42.
+§ 42
 
 69)
 
@@ -924,7 +924,7 @@ Bei komplizierten Bauvorhaben legt die Vorsteherin oder der Vorsteher des Bau- u
 3
 
 (A.V.4.)d) Fristüberschreitung
-§ 43.
+§ 43
 Werden Bearbeitungsfristen nicht eingehalten, kann das Bauinspektorat 72)
 a)
 die säumige Behörde nochmals zur Stellungnahme aufbieten,
@@ -933,13 +933,13 @@ andere Behörden oder Sachverständige mit den Beurteilungen beauftragen, die es
 1
 
 (A.V.4.)e) Sachverständige
-§ 44.
+§ 44
 Bei Vorhaben, deren Prüfung Sachwissen erfordert, über das die mitwirkenden Behörden selbst nicht verfügen, kann das Bauinspektorat 73) auf Kosten der Bauherrschaft externe Sachverständige beiziehen.
 1
 
 (A.V.)5. Auflage- und Einspracheverfahren
 (A.V.5.)a) Publikation
-§ 45.
+§ 45
 Das Bauinspektorat 74) zeigt das ordentliche Baubegehren im
 Kantonsblatt und im Internet an. 75)
 2
@@ -968,7 +968,7 @@ Bau- und Planungsverordnung
 730.110
 
 (A.V.5.)b) Hinweis im Gelände
-§ 46.
+§ 46
 Das Bauinspektorat 78) sorgt dafür, dass auf ordentliche Baubegehren
 während der Einsprachefrist mit einem oder mehreren Schildern im
 Gelände hingewiesen wird. Die Schilder müssen mindestens den Text
@@ -985,13 +985,13 @@ wenn auf andere Weise sichergestellt wird, dass die Einspracheberechtigten auf d
 1
 
 (A.V.5.)c) Einsichtnahme 80)
-§ 47. 81)
+§ 47 81)
 Die Gesuchsunterlagen können während der Einsprachefrist beim
 Bauinspektorat 82) eingesehen werden.
 1
 
 (A.V.5.)d) Einsprachen
-§ 48.
+§ 48
 Einsprachen sind innert 30 Tagen nach der Anzeige des Baubegehrens im Kantonsblatt im Doppel beim Bauinspektorat 83) einzureichen.
 Sie müssen eine Begründung enthalten.
 2
@@ -1028,18 +1028,18 @@ Es setzt ihr eine Frist zur Stellungnahme, wenn die Einwände nicht offensichtli
 Hochbauten
 
 (A.V.5.)e) Beschränkung der Einsprachen
-§ 49. 85)
+§ 49 85)
 Folgt einem Vorentscheid innerhalb von drei Jahren ein Baubegehren, so können mit einer Einsprache nur Einwendungen erhoben werden, die während der Auflage des generellen Baubegehrens nicht geltend gemacht werden konnten.
 1
 
 (A.V.5.)f) Verspätete Einsprachen
-§ 50.
+§ 50
 Das Bauinspektorat 86) kann verspätete Einsprachen entgegennehmen, wenn die Verspätung auf ein unverschuldetes Hindernis zurückzuführen ist.
 1
 
 (A.)VI. Bauentscheid
 (A.VI.)1. Form und Inhalt
-§ 51.
+§ 51
 Das Bauinspektorat 87) entscheidet über das Baubegehren in Verfügungsform.
 2
 Es eröffnet mit seinem Entscheid auch Entscheide, Bedingungen und
@@ -1048,7 +1048,7 @@ kantonalen und kommunalen Behörden.
 1
 
 (A.VI.)2. Einsprachebeantwortung
-§ 52.
+§ 52
 Einspracheantworten sind zur gleichen Zeit wie der Entscheid über
 das Baubegehren zu eröffnen.
 2
@@ -1071,7 +1071,7 @@ Bau- und Planungsverordnung
 730.110
 
 (A.VI.)3. Geltungsdauer der Baubewilligung
-§ 53.
+§ 53
 Die Baubewilligung erlischt: 88)
 a)
 wenn innerhalb von drei Jahren nach Eintritt der Rechtskraft
@@ -1087,12 +1087,12 @@ Ein begonnenes Bauwerk muss innerhalb angemessener Frist beendet werden. Das Bau
 1
 
 (A.VI.)4. Erlöschen der Baubewilligung 91)
-§ 54. 92)
+§ 54 92)
 Eine erloschene Baubewilligung kann nur durch ein neues Baubegehren erneuert werden.
 1
 
 (A.VI.)5. Widerruf der Baubewilligung
-§ 55.
+§ 55
 Bis zum Beginn der Arbeiten kann die Baubewilligung aus wichtigen
 Gründen widerrufen werden.
 2
@@ -1125,7 +1125,7 @@ Hochbauten
 (5.)B. Bauaufsicht
 (5.B.)I. Bauausführung
 (5.B.I.)1. Baubeginn
-§ 56.
+§ 56
 Mit der Ausführung bewilligungspflichtiger Bauvorhaben darf erst
 begonnen werden, wenn die Baubewilligung vollstreckbar geworden
 ist.
@@ -1134,7 +1134,7 @@ Soll während der Bauausführung wesentlich von den bewilligten Plänen abgewich
 1
 
 (5.B.I.)2. Verantwortliche Fachperson
-§ 57.
+§ 57
 Die Arbeiten sind durch eine verantwortliche Fachperson zu leiten.
 Fehlt bei der Ausführung eine verantwortliche Fachperson, so wird
 das Bauvorhaben eingestellt.
@@ -1145,7 +1145,7 @@ die für die Bauausführung nötigen Kenntnisse ausweist.
 2
 
 (5.B.I.)3. Anzeigen
-§ 58.
+§ 58
 Die verantwortliche Fachperson oder die Bauherrschaft hat den Beginn der Bauausführung, die Vollendung des Rohbaues und die Fertigstellung der Bauten und Anlagen dem Bauinspektorat 95) mit dem
 amtlichen Formular anzuzeigen.
 2
@@ -1181,7 +1181,7 @@ Bau- und Planungsverordnung
 (5.B.)II. Abnahme und Freigabe
 (5.B.II.)1. Abnahmen
 (5.B.II.1.)a) Durch das Bauinspektorat 99)
-§ 59.
+§ 59
 Nach Eingang der Fertigstellungsanzeigen ordnet das Bauinspektorat 100) die erforderlichen Abnahmen an. Wenn nötig bietet es dazu die
 mitwirkenden Behörden auf.
 2
@@ -1190,13 +1190,13 @@ Bauherrschaft vor Abnahmen zu technischen Prüfungen verpflichten.
 1
 
 (5.B.II.1.)b) Durch mitwirkende Behörden
-§ 60.
+§ 60
 Wenn bei der Abnahme durch das Bauinspektorat 102) eine abschliessende Prüfung nicht möglich ist, können die mitwirkende Behörden
 weitere Abnahmen anordnen.
 1
 
 (5.B.II.1.)c) Ausnahmen
-§ 61.
+§ 61
 Bei Vorhaben, die dem vereinfachten Bewilligungsverfahren unterliegen, unterbleibt die Abnahme, sofern das Bauinspektorat 103) oder
 eine mitwirkende Behörde nichts anderes bestimmt. 104)
 2
@@ -1204,7 +1204,7 @@ eine mitwirkende Behörde nichts anderes bestimmt. 104)
 1
 
 (5.B.II.)2. Fristen und Mängelbehebung
-§ 62.
+§ 62
 Abnahmen sind innerhalb von zwei Wochen nach den angezeigten
 Fertigstellungsterminen oder dem Eingang zusätzlich verlangter Prüfberichte vorzunehmen.
 1
@@ -1239,7 +1239,7 @@ oder gemeldet werden, hat die sachlich zuständige Behörde zu sorgen.
 2
 
 (5.B.II.)3. Freigabe
-§ 63.
+§ 63
 Das Bauinspektorat 107) verfügt die Freigabe der Bauten und Anlagen, wenn sie bei der Abnahme keine wesentlichen Sicherheitsmängel
 aufweisen und den Anforderungen des Umwelt- und Gesundheitsschutzes entsprechen.
 2
@@ -1253,7 +1253,7 @@ der Abnahme und Freigabe der Bau- und Einrichtungsarbeiten übernimmt die Behör
 
 (5.B.)III. Abwehrmassnahmen
 (5.B.III.)1. Gefahr
-§ 64.
+§ 64
 Bei drohender Gefahr erlässt das Bauinspektorat 109) sofort die nötigen mündlichen oder schriftlichen Verfügungen.
 1
 
@@ -1274,7 +1274,7 @@ Bau- und Planungsverordnung
 
 (5.B.III.)2. Ausführung bewilligungspflichtiger Vorhaben ohne
 Bewilligung oder in Abweichung der Bewilligung 110)
-§ 65. 111)
+§ 65 111)
 Sind bewilligungspflichtige Vorhaben ohne Bewilligung oder in wesentlicher Abweichung von einer erteilten Bewilligung ausgeführt
 worden, verfügt das Bau- und Gastgewerbeinspektorat die nachträgliche Durchführung des Baubewilligungsverfahrens. Gleichzeitig stellt
 es die Arbeiten ein und beschränkt oder verbietet die ungesetzmässige Verwendung von Bauten und Anlagen.
@@ -1283,7 +1283,7 @@ Bei offensichtlicher Gesetzwidrigkeit verfügt das Bau- und Gastgewerbeinspektor
 1
 
 (5.B.III.)3. Zwangsmittel
-§ 66.
+§ 66
 Zur Vollstreckung von Verfügungen ergreift das Bauinspektorat 112)
 folgende Massnahmen:
 a)
@@ -1329,13 +1329,13 @@ Fassung vom 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
 Hochbauten
 
 (5.)C. Ausführungsbestimmungen
-§ 67.
+§ 67
 Das Bauinspektorat 118) kann Ausführungsbestimmungen zu den Vorschriften über das Baubewilligungsverfahren und die Bauaufsicht erlassen. Sie bedürfen der Genehmigung des Bau- und Verkehrsdepartements.
 1
 
 (5.)D. Anmerkungen und Eintragungen im Grundbuch
 (5.D.)1. Anmerkungen
-§ 68.
+§ 68
 Die Anmerkung öffentlich-rechtlicher Eigentumsbeschränkungen im
 Grundbuch wird angeordnet:
 a)
@@ -1391,7 +1391,7 @@ Gemeinderäten zu, soweit das Gemeindegesetz dafür Raum lässt.
 4
 
 (5.D.)2. Eintragungen in die Grundbuchpläne (§ 119 BPG)
-§ 69.
+§ 69
 Die Eintragung von Linien und von Teilen öffentlicher Leitungsnetze in die Grundbuchpläne wird durch den Plangenehmigungsbeschluss oder von der Behörde angeordnet, die mit der Planauflage beauftragt war.
 1
 
@@ -1400,7 +1400,7 @@ Die Eintragung von Linien und von Teilen öffentlicher Leitungsnetze in die Grun
 (2.)A. Richtpläne (§ 94 BPG)
 (2.A.)I. Der kantonale Richtplan
 (2.A.I.)1. Die Grundlagen des Richtplanes
-§ 70.
+§ 70
 Der kantonale Richtplan wird aus den Teilplänen Landschaft, Siedlung, Verkehr, Versorgung und Entsorgung sowie öffentliche Bauten
 und Anlagen zusammengestellt.
 2
@@ -1427,7 +1427,7 @@ Hochbauten
 d) 123) für den Teilplan öffentliche Bauten und Anlagen: die Immobilien Basel-Stadt des Finanzdepartements.
 
 (2.A.I.)2. Teilpläne
-§ 71.
+§ 71
 Die beteiligten Behörden wirken gemeinsam darauf hin, dass die
 Teilpläne vollständig, aktuell und klar sind und dass sie in sich und untereinander keine Widersprüche enthalten. Auf verbleibende Differenzen ist im Entwurf des Richtplanes und im Erläuterungsbericht
 hinzuweisen.
@@ -1441,7 +1441,7 @@ Die Kommission kann Interessenvertreterinnen und Interessenvertreter sowie Sachv
 
 (2.A.I.)3. Die Ausarbeitung des Richtplans
 (2.A.I.3.)a) Planbereinigung
-§ 72.
+§ 72
 Eine Planungskommission besorgt die Planbereinigung. Sie besteht
 aus der Leiterin oder dem Leiter der Hauptabteilung Planung des
 Hochbau- und Planungsamtes (Vorsitz), den übrigen Mitgliedern des
@@ -1463,7 +1463,7 @@ Bau- und Planungsverordnung
 730.110
 
 (2.A.I.3.)b) Vorbereitung der Planbereinigung
-§ 73.
+§ 73
 Die Arbeiten der Planungskommission werden von einem Planungsausschuss vorbereitet, der sich aus der Leiterin oder dem Leiter der
 Hauptabteilung Planung des Hochbau- und Planungsamtes (Vorsitz),
 der oder dem Informationsbeauftragten des Regierungsrates 125), der
@@ -1483,7 +1483,7 @@ betroffener Träger raumwirksamer Aufgaben verlangt.
 1
 
 (2.A.I.)4. Information und Mitwirkung der Bevölkerung
-§ 74.
+§ 74
 Das Bau- und Verkehrsdepartement orientiert die Bevölkerung über
 die Ziele und über den zeitlichen und organisatorischen Ablauf der
 vorgesehenen Planungen.
@@ -1494,7 +1494,7 @@ Hochbau- und Planungsamt eingesehen werden kann.
 1
 
 (2.A.I.)5. Beschluss und Genehmigung
-§ 75.
+§ 75
 Die Planungskommission berichtet dem Regierungsrat über den wesentlichen Inhalt des Richtplanes und über die wichtigen Ergebnisse
 des Planbereinigungsverfahrens.
 1
@@ -1519,22 +1519,28 @@ Der Regierungsrat beschliesst den Richtplan.
 Die Staatskanzlei holt die Genehmigung des Bundesrates ein.
 
 (2.A.I.)6. Anpassung
-§ 76.
+§ 76
 Die mit raumwirksamen Aufgaben betrauten Behörden des Kantons
 und seiner Gemeinden, das für die Raumplanung zuständige eidgenössische Departement und die benachbarten Kantone und Länder
 können Anpassungen des Richtplanes im ordentlichen Verfahren beantragen.
 1
 
 (2.A.I.)7. Öffentlichkeit
-§ 77.
+§ 77
 Der Richtplan kann beim Hochbau- und Planungsamt und bei den
 Gemeinden eingesehen werden.
 2
 Der Regierungsrat kann andere Arten der Bekanntmachung beschliessen.
 1
 
+30
+
+Bau- und Planungsverordnung
+
+730.110
+
 (2.A.)II. Weitere Richtpläne
-§ 78.
+§ 78
 Für weitere Richtpläne des Regierungsrates gelten die Vorschriften
 über den kantonalen Richtplan sinngemäss.
 2
@@ -1544,24 +1550,17 @@ gewährleisten.
 
 (2.)B. Verfahren der Nutzungsplanung (§§ 109–118 BPG)
 (2.B.)1. Einleitung
-§ 79.
+§ 79
 Das Verfahren der Nutzungsplanung wird durch Anordnung der
 Planauflage eingeleitet. Zuständig ist die Vorsteherin oder der Vorsteher des Bau- und Verkehrsdepartements oder der Gemeinderat.
-1
-
-30
-
-Bau- und Planungsverordnung
-
-730.110
-
+2
 Wird durch die Planauflage eine Planungszone begründet, ist in den
 Bekanntmachungen darauf aufmerksam zu machen und festzuhalten,
 dass sich Einsprachen auch gegen die Planungszone richten können. 127)
-2
+1
 
 (2.B.)2. Vorprüfung
-§ 80.
+§ 80
 Vor der Planauflage unterbreiten die Gemeinden Bettingen und Riehen ihre Entwürfe von Zonen-, Linien- und Bebauungsplänen und der
 nach Art. 47 der Raumplanungsverordnung zu erstattenden Berichte
 dem Hochbau- und Planungsamt zur Vorprüfung.
@@ -1572,30 +1571,17 @@ die der Änderung nicht zugestimmt haben, berührt werden.
 1
 
 (2.B.)3. Planungszonen
-§ 80 a. 128)
+§ 80 a 128)
 Über die Vereinbarkeit von Bauvorhaben mit den Vorschriften über
 Planungszonen entscheidet das Bauinspektorat 129) auf Antrag der planenden Behörden.
-2
-Bei Verfügungen über Grundstücke ausserhalb des Baubewilligungsverfahrens entscheidet das Hochbau- und Planungsamt und bei Planungen der Gemeinden der Gemeinderat.
-3
-Ohne Zustimmung zulässig ist die Veräusserung oder Verpfändung
-von Grundstücken.
-1
-
-(2.B.)4. Öffentlichkeit der Pläne
-§ 80 b. 130)
-Die Gemeinden Bettingen und Riehen koordinieren mit der kantonalen Fachstelle für Raumplanung die Nachführung der Zonenpläne
-für die amtliche Vermessung.
 1
 
 § 79 Abs. 2 in der Fassung des RRB vom 16. 4. 2002 (wirksam seit 5. 5. 2002).
 § 80a eingefügt durch RRB vom 16. 4. 2002 (wirksam seit 5. 5. 2002). 34
+129)
 § 80a Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-130)
-§ 80b eingefügt durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
 127)
 128)
-129)
 
 31
 
@@ -1603,10 +1589,22 @@ für die amtliche Vermessung.
 
 Hochbauten
 
+Bei Verfügungen über Grundstücke ausserhalb des Baubewilligungsverfahrens entscheidet das Hochbau- und Planungsamt und bei Planungen der Gemeinden der Gemeinderat.
+3
+Ohne Zustimmung zulässig ist die Veräusserung oder Verpfändung
+von Grundstücken.
+2
+
+(2.B.)4. Öffentlichkeit der Pläne
+§ 80 b 130)
+Die Gemeinden Bettingen und Riehen koordinieren mit der kantonalen Fachstelle für Raumplanung die Nachführung der Zonenpläne
+für die amtliche Vermessung.
+1
+
 (2.)C. Ausgleich, Entschädigung, Heimschlag
 (2.C.)I. Mehrwertabgaben (§§ 120ff. BPG)
 (2.C.I.)1. Berechnungsgrundlagen
-§ 81.
+§ 81
 Die Mehrwertabgabe wird aufgrund der Differenz der Verkehrswerte des Bodens mit und ohne zusätzliche Nutzung berechnet.
 2
 Berücksichtigt werden nur Nutzungsmöglichkeiten, von denen Gebrauch gemacht wird.
@@ -1615,7 +1613,7 @@ Massgebend ist der Differenzwert bei Baubeginn.
 1
 
 (2.C.I.)2. Festsetzung
-§ 82.
+§ 82
 Mehrwertabgaben werden festgesetzt,
 a)
 wenn ein Baubegehren eingereicht wird, das von der vergrösserten zulässigen Geschossfläche Gebrauch macht;
@@ -1628,13 +1626,9 @@ Die Festsetzungsverfügung wird in der Regel mit der Baubewilligung
 eröffnet.
 1
 
-(2.C.I.)3. Zuständigkeit
-§ 83.
-Wenn es nicht anders geregelt ist, erlässt das Bau- und Verkehrsdepartement Verfügungen über die dem Kanton zustehenden und der
-Gemeinderat über die einer Gemeinden Bettingen und Riehen zustehenden Mehrwertabgaben.
-2
-Die Vorsteherin oder der Vorsteher des Bau- und Verkehrsdepartements kann die Verfügungskompetenz ganz oder teilweise nachgeordneten Verwaltungseinheiten übertragen.
-1
+130)
+
+§ 80b eingefügt durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
 
 32
 
@@ -1642,8 +1636,16 @@ Bau- und Planungsverordnung
 
 730.110
 
+(2.C.I.)3. Zuständigkeit
+§ 83
+Wenn es nicht anders geregelt ist, erlässt das Bau- und Verkehrsdepartement Verfügungen über die dem Kanton zustehenden und der
+Gemeinderat über die einer Gemeinden Bettingen und Riehen zustehenden Mehrwertabgaben.
+2
+Die Vorsteherin oder der Vorsteher des Bau- und Verkehrsdepartements kann die Verfügungskompetenz ganz oder teilweise nachgeordneten Verwaltungseinheiten übertragen.
+1
+
 (2.C.I.)4. Zahlungstermin
-§ 84.
+§ 84
 Die Mehrwertabgabe wird am Tage des Baubeginns fällig.
 Auf den Fälligkeitstermin und die Verzugsfolgen ist in der Festsetzungsverfügung hinzuweisen.
 3
@@ -1652,7 +1654,7 @@ Ist die Festsetzungsverfügung bei Baubeginn noch nicht rechtskräftig, sind die
 2
 
 (2.C.I.)5. Bezug
-§ 85.
+§ 85
 Das Bauinspektorat 131) orientiert die für den Bezug der Abgabe zuständigen Stelle des Bau- und Verkehrsdepartements oder der
 Gemeinde über den Baubeginn.
 2
@@ -1663,27 +1665,13 @@ Die Erhebung von Verzugszinsen kann unterbleiben, wenn die Verspätung geringfü
 1
 
 (2.C.I.)6. Verwendung des Ertrags
-§ 86. 132)
+§ 86 132)
 Als öffentliche Grünräume, die mit dem Ertrag der auf Grundstücke
 in der Stadt Basel entfallenden Mehrwertabgaben neu geschaffen
 oder aufgewertet werden können, gelten namentlich:
 a)
 Grünanlagen in der Grünzone (§ 40 BPG), insbesondere
 Parkanlagen.
-b)
-Öffentlich zugängliche Grünanlagen auf Freiflächen und auf
-Dachterrassen in anderen Zonen.
-c)
-Wälder auf Stadtgebiet.
-d)
-Grünanlagen, Alleen und andere mit Bäumen bestockte Flächen auf Allmend, die sich für den Aufenthalt der Bevölkerung im Freien eignen oder das Wohnumfeld verbessern.
-e)
-Fuss- und Wanderwege ausserhalb der Bauzonen.
-2
-Das Bau- und Verkehrsdepartement legt Rechnung über den Ertrag
-und die Verwendung der Mehrwertabgaben. Es berichtet in seinen
-Kreditbegehren für Grünanlagen über die zur Verfügung stehenden
-zweckgebundenen Mittel.
 1
 
 131)
@@ -1698,8 +1686,24 @@ zweckgebundenen Mittel.
 
 Hochbauten
 
+b)
+
+Öffentlich zugängliche Grünanlagen auf Freiflächen und auf
+Dachterrassen in anderen Zonen.
+c)
+Wälder auf Stadtgebiet.
+d)
+Grünanlagen, Alleen und andere mit Bäumen bestockte Flächen auf Allmend, die sich für den Aufenthalt der Bevölkerung im Freien eignen oder das Wohnumfeld verbessern.
+e)
+Fuss- und Wanderwege ausserhalb der Bauzonen.
+2
+Das Bau- und Verkehrsdepartement legt Rechnung über den Ertrag
+und die Verwendung der Mehrwertabgaben. Es berichtet in seinen
+Kreditbegehren für Grünanlagen über die zur Verfügung stehenden
+zweckgebundenen Mittel.
+
 (2.C.)II. Minderwertentschädigung (§§ 125f. BPG)
-§ 87.
+§ 87
 Entschädigungen für Eigentumsbeschränkungen kantonaler Behörden sind beim Bau- und Verkehrsdepartement und für Eigentumsbeschränkungen kommunaler Behörden beim zuständigen Gemeinderat
 zu beantragen.
 2
@@ -1709,7 +1713,7 @@ Stelle zu entscheiden hat.
 
 (2.C.)III. Heimschlag (§ 127 BPG)
 (2.C.III.)1. Zuständigkeit
-§ 88.
+§ 88
 Das Bau- und Verkehrsdepartement ist für den Landerwerb für
 Strassen und Wege des Kantons und der Einwohnergemeinde der
 Stadt Basel zuständig.
@@ -1721,9 +1725,15 @@ Die Zuständigkeit für den Landerwerb für Bauten und Anlagen der
 Gemeinden richtet sich nach dem Gemeindegesetz.
 1
 
+34
+
+Bau- und Planungsverordnung
+
+730.110
+
 (2.C.III.)2. Umfang
 (2.C.III.2.)a) Strassen und Wege
-§ 89.
+§ 89
 Das Heimschlagsrecht für Strassen und Wege erstreckt sich in der
 Regel auf Grundstücksteile, die nach den Nutzungsplänen zur Allmend abzutreten sind. Auf der neuen Grenze zur Allmend stehende
 Bauten und Anlagen sind vorher abzubrechen.
@@ -1735,21 +1745,15 @@ für bebaute Grundstücke.
 Die für Teile öffentlicher Strassen oder Wege unter Arkaden benötigten Rechte sind zu erwerben, wenn der dafür bestimmte Raum freigelegt ist.
 1
 
-34
-
-Bau- und Planungsverordnung
-
-730.110
-
 (2.C.III.2.)b) Grundstücke ausserhalb der Bauzonen
-§ 90.
+§ 90
 Das Heimschlagsrecht für Grundstücke und Grundstückteile ausserhalb der Bauzonen ist auf die zu beseitigenden Bauten und Anlagen
 und ihren nicht selbständig verwertbaren Umschwung beschränkt.
 1
 
 (2.)2. Kapitel: Bodenordnung
 (2.)1. Gesuche um Verfahrenseinleitung (§ 129 BPG)
-§ 91.
+§ 91
 Gesuche um Einleitung von Umlegungsverfahren sind an den Regierungsrat oder an den zuständigen Gemeinderat zu richten. Sie sind
 schriftlich zu begründen.
 2
@@ -1762,7 +1766,14 @@ zu erbringen.
 1
 
 (2.)2. Festsetzung des Gebietsabgrenzungsplans (§ 130 BPG)
-§ 92.
+§ 92
+
+35
+
+730.110
+
+Hochbauten
+
 Die Umlegungskommission lädt die Beteiligten vor der Festsetzung
 des Gebietsabgrenzungsplans zu einer Orientierungsversammlung
 und zur Stellungnahme ein.
@@ -1775,23 +1786,16 @@ Verkehrswerte nicht einigen können, ordnet die Umlegungskommission die amtliche
 1
 
 (2.)3. Umlegungsbann (§ 131 BPG)
-§ 93.
+§ 93
 Gegen Entscheide der Umlegungskommission über die Zulässigkeit
 von Verfügungen über Grundstücke, die dem Umlegungsbann unterstehen, kann beim Regierungsrat oder beim zuständigen Gemeinderat
 Rekurs erhoben werden.
+2
+… 133)
 1
 
-35
-
-730.110
-2
-
-Hochbauten
-
-… 133)
-
 (2.)4. Kosten (§ 146 BPG)
-§ 94.
+§ 94
 Zu den Umlegungskosten gehören sämtliche Kosten, die der Bildung
 baureifer Grundstücke dienen, namentlich:
 a)
@@ -1809,13 +1813,25 @@ in die Planwerke der amtlichen Vermessung.
 1
 
 (2.)5. Ausnahmen von der Zugangspflicht (§ 152 Abs. 3 BPG)
-§ 94 a. 134)
+§ 94 a 134)
 Die Vorsteherin oder der Vorsteher des Bau- und Verkehrsdepartements entscheidet über Ausnahmebewilligungen von der Zugangspflicht auf Antrag der Bodenordnungskommission (§ 2).
 1
 
+133)
+134)
+
+§ 93 Abs. 2 aufgehoben durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+§ 94a eingefügt durch § 3 Ziff. 74 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+
+36
+
+Bau- und Planungsverordnung
+
+730.110
+
 (2.)3. Kapitel: Erschliessung
 (2.3.)I. Kantonsstrassen (§ 154 BPG)
-§ 95.
+§ 95
 Folgende Strassen in den Gemeinden Bettingen und Riehen werden
 vom Kanton projektiert, gebaut, ausgebaut und unterhalten:
 a) 135) In Riehen: Äussere Baselstrasse, Baselstrasse, Lörracherstrasse, Weilstrasse, Inzlingerstrasse, Bettingerstrasse, Rauracherstrasse zwischen Äussere Baselstrasse und Kohlistieg, Hörnliallee zwischen Grenzacherstrasse und Kohlistieg, Kohlistieg
@@ -1825,23 +1841,9 @@ In Bettingen: Strassenzug Hauptstrasse–Chrischonarain–
 Hohe Strasse (ohne Abzweigung nach St. Chrischona).
 1
 
-§ 93 Abs. 2 aufgehoben durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-§ 94a eingefügt durch § 3 Ziff. 74 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-135)
-§ 95 lit. a in der Fassung des RRB vom 15. 4. 2014 (wirksam seit 25. 4. 2014).
-Berichtigung publiziert im KtBl 2014 II 1413.
-133)
-134)
-
-36
-
-Bau- und Planungsverordnung
-
-730.110
-
 (2.3.)II. Rechtserwerb und Impropriation (§ 158 BPG)
 (2.3.II.)1. Landabtretungsbeschlüsse
-§ 96.
+§ 96
 Das Grundbuch- und Vermessungsamt vollzieht die Änderungen der
 Grundbucheinträge und Pfandtitel, die wegen Landabtretungsbeschlüssen nötig werden.
 2
@@ -1851,7 +1853,7 @@ dem Betreibungs- und Konkursamt zur Verteilung überweisen.
 1
 
 (2.3.II.)2. Verträge
-§ 97.
+§ 97
 Der Abschluss von Landabtretungs- und Impropriationsverträgen
 sowie der Erwerb, die Änderung und die Löschung von Dienstbarkeiten ist Sache der für den Baubeschluss zuständigen Behörde.
 2
@@ -1863,10 +1865,21 @@ Wenn keine Einigung über die Impropriationsbedingungen zustande
 kommt, ist das Impropriationsverfahren nach § 53ff. des Enteignungsgesetzes vom 26. Juni 1974 einzuleiten.
 1
 
+135)
+
+§ 95 lit. a in der Fassung des RRB vom 15. 4. 2014 (wirksam seit 25. 4. 2014).
+Berichtigung publiziert im KtBl 2014 II 1413.
+
+37
+
+730.110
+
+Hochbauten
+
 (2.3.)III. Finanzierung
 (2.3.III.)1. Strassenbeiträge
 (2.3.III.1.)a) Einheitssätze (§ 166 BPG)
-§ 98.
+§ 98
 Die Beiträge an die Baukosten von Strassen werden aufgrund eines
 Vergleichsprojekts einer 10 m breiten Strasse mit beiderseitigen Trottoirs festgelegt.
 2
@@ -1875,21 +1888,14 @@ Als Strassenbreite gilt der Abstand der Strassenlinien
 Die weiteren kostenbestimmenden Eigenschaften des Vergleichsprojekts wie Fahrbahn- und Trottoirbreiten, Unterbau, Beläge, Trottoirrandsteine, Strassenentwässerung, Strassenbeleuchtung, Parkbuchten
 und Grünstreifen werden im Einzelfall festgelegt. Massgebend ist der
 quartierübliche Ausbaustandard oder jener der neuen Strasse.
-1
-
-37
-
-730.110
-
-Hochbauten
-
+4
 Durch Verordnung festgelegte pauschale Beitragssätze sind vor ihrer
 Anwendung zu überprüfen und nötigenfalls anzupassen, wenn sich die
 Berechnungsgrundlagen wesentlich geändert haben. 136)
-4
+1
 
 (2.3.III.1.)b) Verteilung des Ertrags
-§ 99.
+§ 99
 Wenn die IWB die Kosten der öffentlichen Beleuchtungsanlagen tragen, ist ihnen der darauf entfallende Anteil am Ertrag der Beiträge
 gutzuschreiben.
 2
@@ -1898,14 +1904,25 @@ Beiträge ihnen gutzuschreiben.
 1
 
 (2.3.III.)2. Zuständigkeit
-§ 100.
+§ 100
 Der Erlass von Verfügungen über Beiträge ist Sache der für den
 Baubeschluss zuständigen Behörde.
 1
 
 (2.3.III.)3. Kanalisationsbeiträge und Abwassergebühren (§§ 166
 und 174 BPG)
-§ 101.
+
+136)
+
+§ 98 Abs. 4 beigefügt durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+
+38
+
+Bau- und Planungsverordnung
+
+730.110
+
+§ 101
 Die nötigen Ausführungsbestimmungen über Kanalisationsbeiträge
 und Abwassergebühren werden in den Vollzugsverordnungen zu den
 Gesetzen über den Gewässerschutz erlassen.
@@ -1917,23 +1934,10 @@ Berechnungsgrundlagen wesentlich geändert haben. 137)
 
 (2.3.)IV. Strassenunterhalt (§ 161 BPG)
 (2.3.IV.)1. Beseitigung von Verunreinigungen
-§ 102.
+§ 102
 Vereinreinigungen auf Strassen und Wegen hat zu beseitigen, wer sie
 verursacht hat.
-1
-
-136)
-137)
-
-§ 98 Abs. 4 beigefügt durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-§ 101 Abs. 2 beigefügt durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-
-38
-
-Bau- und Planungsverordnung
-
-730.110
-
+2
 Als Verunreinigungen gelten auch Bemalungen, liegen gelassene
 oder weggeworfene Gegenstände, Scherben, Streumittelresten und
 dergleichen.
@@ -1943,10 +1947,10 @@ anbietet oder verteilt und damit rechnen muss, dass dies Verunreinigungen zur Fo
 4
 Vorbehalten bleibt die Pflicht zur Beseitigung von Verunreinigungen
 nach der Gesetzgebung über den Strassenverkehr.
-2
+1
 
 (2.3.IV.)2. Winterdienst für den Fussgängerverkehr
-§ 103.
+§ 103
 Bei Schnee und Eis müssen Trottoirs, für die Grundstückserschliessung nötige Wege und vom Fussgängerverkehr beanspruchte Randzonen von Strassen von den Eigentümerinnen und Eigentümern der angrenzenden Grundstücke oder ihren Beauftragten begehbar gehalten
 werden.
 2
@@ -1960,13 +1964,9 @@ Bei Schneefall oder Glatteisbildung in der Nacht nach 20.00 Uhr
 muss die Begehbarkeit am folgenden Morgen um 7.30 Uhr gewährleistet sein.
 1
 
-3. Teil: Übergangs- und Schlussbestimmungen
-(3.Teil).I. Übergangsbestimmungen
-(3.I.)1. Stadtbildkommission
-§ 104.
-Bis zum Ende der Amtsperiode 1997–2001 führt die Kantonsbaumeisterin oder der Kantonsbaumeister vom Amtes wegen den Vorsitz
-der Stadtbildkommission.
-1
+137)
+
+§ 101 Abs. 2 beigefügt durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
 
 39
 
@@ -1974,8 +1974,16 @@ der Stadtbildkommission.
 
 Hochbauten
 
+3. Teil: Übergangs- und Schlussbestimmungen
+(3.Teil).I. Übergangsbestimmungen
+(3.I.)1. Stadtbildkommission
+§ 104
+Bis zum Ende der Amtsperiode 1997–2001 führt die Kantonsbaumeisterin oder der Kantonsbaumeister vom Amtes wegen den Vorsitz
+der Stadtbildkommission.
+1
+
 (3.I.)2. Vorzeitig entrichtete Beiträge (§ 182 BPG)
-§ 105.
+§ 105
 Das Tiefbauamt ist für die Rückzahlung vorzeitig entrichteter Beiträge für die Korrektion von Kantonsstrassen und von Strassen in der
 Stadt Basel zuständig, die nicht mehr erhoben werden können. Es
 macht das Rückforderungsrecht öffentlich bekannt.
@@ -1983,7 +1991,7 @@ macht das Rückforderungsrecht öffentlich bekannt.
 
 (3.I.)3. Altrechtliche Eintragungen und Anmerkungen im
 Grundbuch
-§ 106. 138)
+§ 106 138)
 Das Bauinspektorat ist 139) für Verfügungen über Bauverbote und
 andere Dienstbarkeiten zuständig, deren Änderung oder Löschung
 der Zustimmung des Bau- und Verkehrsdepartements bedarf.
@@ -2001,7 +2009,23 @@ dem neuen Recht (§ 79 Abs. 1 oder § 82 Abs. 2 BPG) entsprechende Bewilligung e
 3
 Befristete Reverse können nach Ablauf der Frist auch von Amtes
 wegen im Grundbuch gelöscht werden.
-4
+1
+
+§ 106: Abs. 4 eingefügt durch RRB vom 16. 4. 2002 (wirksam seit 5. 5. 2002);
+da¬durch wurden die bisherigen Abs. 4 und 5 zu Abs. 5 und 6; Abs. 6 (bisher
+Abs. 5) in der Fassung des vorgenannten RRB.
+139)
+§ 106 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
+140)
+§ 106 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
+138)
+
+40
+
+Bau- und Planungsverordnung
+
+730.110
+
 Anmerkungen von Beschlüssen, mit denen Strassen als korrektionsbedürftig bezeichnet wurden, und der gestützt darauf ausgestellten
 Reverse werden auf Antrag des Tiefbauamtes, des Bauinspektorates 141) oder des zuständigen Gemeinderates im Grundbuch gelöscht.
 5
@@ -2012,27 +2036,10 @@ Grünzone zum Gegenstand haben.
 6
 Das Tiefbauamt oder der zuständige Gemeinderat veranlasst die Löschung von Haftungsanmerkungen und Grundlasten für Beiträge, die
 nicht mehr erhoben werden können.
-1
-
-§ 106: Abs. 4 eingefügt durch RRB vom 16. 4. 2002 (wirksam seit 5. 5. 2002);
-da¬durch wurden die bisherigen Abs. 4 und 5 zu Abs. 5 und 6; Abs. 6 (bisher
-Abs. 5) in der Fassung des vorgenannten RRB.
-139)
-§ 106 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-140)
-§ 106 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
-141)
-§ 106 Abs. 4: Jetzt: Bau- und Gastgewerbeinspektorat.
-138)
-
-40
-
-Bau- und Planungsverordnung
-
-730.110
+4
 
 (3.Teil)II. Aufgehobene Erlasse
-§ 107.
+§ 107
 1
 
 Folgende Erlasse werden aufgehoben:
@@ -2071,19 +2078,12 @@ Verordnung betreffend Aufstellen von Wohnwagen und Autos auf privatem Grund vom 
 Verordnung betreffend den Arbeiterschutz und die Unfallverhütung bei Bauten vom 27. Juni 1914
 
 (3.Teil)III. Geänderte Erlasse
-§ 108. 142)
-§ 109. 143)
-§ 110. 144)
-§ 111. 145)
-§ 108 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
-§ 109 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
-144)
-§ 110 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
-145)
-§ 111 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
+§ 108 142)
+141)
 142)
 
-143)
+§ 106 Abs. 4: Jetzt: Bau- und Gastgewerbeinspektorat.
+§ 108 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
 
 41
 
@@ -2091,17 +2091,25 @@ Verordnung betreffend den Arbeiterschutz und die Unfallverhütung bei Bauten vom
 
 Hochbauten
 
-§ 112. 146)
-§ 113. 147)
-§ 114. 148)
-§ 115. 149)
-§ 116. 150)
-§ 117. 151)
-§ 118. 152)
+§ 109 143)
+§ 110 144)
+§ 111 145)
+§ 112 146)
+§ 113 147)
+§ 114 148)
+§ 115 149)
+§ 116 150)
+§ 117 151)
+§ 118 152)
 
 Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2001 wirksam.
-
+§ 109 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
+§ 110 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
+145)
+§ 111 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
+146)
 § 112 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
+147)
 § 113 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
 148)
 § 114 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
@@ -2113,8 +2121,8 @@ Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2001 wirksam.
 § 117 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
 152)
 § 118 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
-146)
+143)
 
-147)
+144)
 
 42
