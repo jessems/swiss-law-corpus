@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.100"
 title: "Bau- und Planungsgesetz"
 lang: "de"
-version: "2014-11-02"
-source: "https://www.lexfind.ch/tolv/18201/de"
+version: "2017-02-26"
+source: "https://www.lexfind.ch/tolv/18205/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4252"
 format: "pdf"
 ---
@@ -14,14 +14,14 @@ Bau- und Planungsgesetz
 730.100
 
 Bau- und Planungsgesetz 1) (BPG)
-Vom 17. November 1999 (Stand 2. November 2014)
+Vom 17. November 1999 (Stand 26. Februar 2017)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf das Bundesgesetz vom 22. Juni 1979 über die Raumplanung 2), das Wohnbau- und Eigentumsförderungsgesetz vom 4. Oktober 1974 3), das Bundesgesetz über den Umweltschutz vom 7. Oktober
 1983 4) und ihre Ausführungserlasse, auf Antrag seiner Kommission für
 Raumplanungsfragen,
 beschliesst:
 
-§ 1.
+§ 1
 1
 
 Zweck
@@ -39,7 +39,7 @@ der Erhaltung und Verbesserung der Wohn- und Lebensqualität in der Stadt Basel 
 1. Teil: Bauvorschriften
 1. Kapitel: Baureife
 1.1.1. Grundsatz 5)
-§ 2.
+§ 2
 Bauten und Anlagen dürfen nur auf baureifen Grundstücken erstellt
 werden.
 2
@@ -78,7 +78,7 @@ wenn die Vorschriften über den Umweltschutz eine den Nutzungsplänen entspreche
 
 1.1.2. Erschliessung
 1.1.2.a) Anforderungen
-§ 3.
+§ 3
 Die Erschliessung eines Grundstücks ist hinreichend,
 a)
 wenn sie den Zielen und Grundsätzen des Raumplanungsrechts und dem Umweltschutzrecht entspricht;
@@ -94,7 +94,7 @@ werden. Dies ist im Grundbuch anzumerken. 6)
 1
 
 1.1.2.b) Zufahrten
-§ 4.
+§ 4
 Zufahrten müssen mindestens 3,5 m breit und 4,2 m hoch sein. Für
 Wohnhäuser mit insgesamt höchstens sechs Wohnungen genügen 3 m
 Breite, für ein einzelnes Ein- oder Zweifamilienhaus 2,5 m. Die Neigung darf bis 4 m hinter der Strassenlinie 5% und dahinter 15% nicht
@@ -121,14 +121,14 @@ Bau- und Planungsgesetz
 1. Abschnitt: Zonen 5a, 4, 3, 2 und 2a
 A. Mass der baulichen Nutzung
 A.I. Berechnungsarten
-§ 5.
+§ 5
 Das zulässige Mass der baulichen Nutzung eines Grundstücks wird
 durch ein Vergleichsprojekt oder die Ausnutzungsziffer bestimmt.
 Massgebend ist der höhere Wert.
 1
 
 A.II. Berechnung mit Vergleichsprojekt
-§ 6.
+§ 6
 Die Bruttogeschossfläche des Vergleichsprojekts entspricht der zulässigen Bruttogeschossfläche eines mehrgeschossigen Gebäudes im
 Blockrandbereich ohne vorragende Bauteile und Galerien und höchstens einem, auf der Strassen- und auf der Hofseite mindestens 1,5 m
 hinter die Vollgeschosse zurückgesetzten Dachgeschoss.
@@ -138,7 +138,7 @@ beschränkt, wird mit Geschosshöhen von 3 m und mit Erdgeschossböden auf der H
 1
 
 A.III. Ausnutzungsziffern
-§ 7.
+§ 7
 1
 
 Die Ausnutzungsziffern betragen:
@@ -170,7 +170,10 @@ Die Ausnutzungsziffer bezeichnet das Verhältnis der Bruttogeschossfläche zur G
 2
 
 A.IV. Bruttogeschossfläche
-§ 8. 8)
+§ 8
+
+8)
+
 Zur Bruttogeschossfläche gehört die Grundfläche
 a)
 abgeschlossener Teile oberirdischer Geschosse einschliesslich
@@ -197,34 +200,37 @@ für den Aufenthalt im Freien (Abs. 2 lit. a) zusammengenommen nicht grösser al
 Bruttogeschossfläche ist;
 b)
 weniger als 1,8 m hoher Teile von Räumen in der Dachschräge;
-c)
-mehr als 1,8 m hoher Teile von Räumen über dem ersten
-Dachgeschoss bis zu einer Grösse von 40% der Bruttogeschossfläche des obersten Vollgeschosses.
+c) 9) eines zweiten Dachgeschosses wie auch die entsprechende
+Fläche eines dem Aufenthalt im Freien dienenden Flachdaches über dem ersten Attikageschoss.
 4
 Die Grundfläche unterirdischer Geschosse oder Geschossteile wird
 vollumfänglich an die Bruttogeschossfläche angerechnet, wenn diese
 Geschosse oder Geschossteile
 a)
 der Erschliessung anrechenbarer Räume dienen oder
+1
+
+§ 8 Abs. 1, 2, 3 lit. a und b, 4, 5 und 6 in der Fassung des GRB vom 20. 1. 2005
+(wirksam seit 6. 3. 2005; Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
+9)
+Fassung vom 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
+8)
+
+4
+
+Bau- und Planungsgesetz
+
+730.100
+
 b)
+
 über einen den Vorschriften über Wohn- und Schlafzimmer
 entsprechenden Ausbau verfügen, es sei denn, sie belegen
 nicht mehr als 50% der mehrgeschossig überbaubaren
 Grundstücksfläche und können nicht als selbständige Wohneinheiten genutzt werden und sind, sofern sie in der Zone 2
 oder in der Zone 2a liegen, mit oberirdischen Wohnungen
 verbunden.
-1
-
-8)
-
-4
-
-§ 8 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Ratschlag Nr. 9230 , Kommissionsbericht Nr. 9422).
-
-Bau- und Planungsgesetz
-
-730.100
-
+5
 Die Grundfläche unterirdischer Geschosse oder Geschossteile, die
 nicht gemäss Abs. 4 vollumfänglich an die Bruttogeschossfläche anzurechnen ist, wird nur soweit angerechnet, als sie die Hälfte der zulässigen anrechenbaren Bruttogeschossfläche übersteigt. Ausgenommen
 sind unterirdische Einstellhallen für Fahrzeuge, deren Grundfläche generell nicht an die Bruttogeschossfläche angerechnet wird.
@@ -235,12 +241,11 @@ soweit sie vom ersten oberirdischen Vollgeschoss überlagert
 werden oder
 b)
 wenn ihre Decke nicht aus dem natürlichen oder abgegrabenen Boden ragt.
-5
 
 B. Anordnung
 B.I. Allgemeines
 1. Spielraum
-§ 9.
+§ 9
 Wenn sich aus den Bauvorschriften keine Einschränkungen ergeben,
 darf das zulässige Mass an baulicher Nutzung frei auf dem Grundstück verteilt werden.
 2
@@ -252,9 +257,15 @@ Nutzungsverlagerungen auf andere Grundstücke sind als Dienstbarkeiten im Grundb
 Zustimmung der Baubewilligungsbehörde weder geändert noch aufgehoben werden. Dies ist im Grundbuch anzumerken.
 1
 
+5
+
+730.100
+
+Hochbauten
+
 2. Geschosszahl
 a) Vollgeschosse
-§ 10.
+§ 10
 Die Zahl der zulässigen oberirdischen Vollgeschosse entspricht der
 Ziffer, mit der die Zone bezeichnet ist.
 2
@@ -262,45 +273,51 @@ Ein Geschoss gilt als oberirdisch, wenn der Boden des darüber liegenden Geschos
 Wandhöhe liegt. Bei einem Gebäudeabstand zur Strassenlinie von weniger als 3 m vermindert sich dieses Mass auf 1,2 m.
 1
 
-5
-
-730.100
-
-Hochbauten
-
 b) Dachgeschosse
-§ 11.
-
-9)
-
+§ 11
 Dachgeschosse werden nicht an die zulässige Geschosszahl angerechnet, wenn sie mindestens auf der Strassen- und auf der Hofseite
-hinter das oberste Vollgeschoss zurückgesetzt oder mit höchstens 1,4
-m hohen Kniestöcken angelegt werden.
+hinter das oberste Vollgeschoss zurückgesetzt (Attikageschosse) oder
+mit höchstens 1,4 m hohen Kniestöcken angelegt werden. 10)
 2
-Zurückgesetzte Dachgeschosse müssen zu den Wänden auf der
-Strassen- und auf der Hofseite des obersten Vollgeschosses einen Abstand von je 1,5 m einhalten. Dieser Abstand kann stellenweise bis auf
-0,8 m verringert werden, wenn dabei die gesamte Grundfläche des
-Dachgeschosses nicht vergrössert wird.
+Das erste Attikageschoss muss zu den Wänden auf der Strassen- und
+auf der Hofseite des obersten Vollgeschosses einen Abstand von je
+1,5 m einhalten. Dieser Abstand kann stellenweise bis auf 0,8 m verringert werden, wenn dabei die gesamte Grundfläche des Dachgeschosses nicht vergrössert wird. 11)
+2bis
+Treppenhaus und Liftschacht sind davon ausgenommen, sofern sie
+das erste Dachgeschoss nicht überragen und sich nicht über mehr als
+ein Drittel der Fassadenbreite erstrecken. 12)
 3
 Die Kniestockhöhe entspricht dem Abstand zwischen dem rohen
 Fussboden und der Oberkante der Dachbalken auf der Aussenseite.
 4
-Mehrere oder mehr als 3 m hohe Dachgeschosse sind nur zulässig,
-wenn sie unter einem gemeinsamen Giebeldach liegen, das über dem
-obersten Vollgeschoss ansetzt. Zum Aufenthalt von Menschen bestimmte Räume über dem ersten Dachgeschoss müssen mit darunter
-liegenden Wohnungen verbunden sein.
+Zwei Dachgeschosse sind nur zulässig, wenn sie innerhalb der Dachprofillinie liegen, die über dem obersten Vollgeschoss ansetzt. 13)
 1
 
 c) Untergeschosse
-§ 12.
+§ 12
 Die Zahl der zulässigen Untergeschosse ist unbegrenzt. Die sich aus
 den Vorschriften über das Mass der baulichen Nutzung und über den
 Schutz des Grundwassers ergebenden Beschränkungen bleiben vorbehalten.
 1
 
+Fassung vom 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
+Fassung vom 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
+Eingefügt am 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
+13)
+Fassung vom 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
+10)
+11)
+12)
+
+6
+
+Bau- und Planungsgesetz
+
+730.100
+
 B.II. Randbebauungen
 II.1. Definition
-§ 13.
+§ 13
 Als Randbebauungen gelten Gebäude und Gebäudeteile im Blockrandbereich.
 2
 Der Blockrandbereich wird durch die zulässigen Gebäudetiefen bestimmt.
@@ -311,20 +328,9 @@ Linien die Grundstücksgrenze massgebend.
 Wenn nichts anderes bestimmt ist, dürfen Randbebauungen die gesamte Fläche des Blockrandbereichs in Anspruch nehmen.
 1
 
-9)
-
-6
-
-§ 11 Abs. 1 und 2 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3.
-2005; Ratschlag Nr. 9230 , KommissionsberichtNr. 9422).
-
-Bau- und Planungsgesetz
-
-730.100
-
 II.2. Gebäudetiefen
 II.2.a) Höchstmass
-§ 14.
+§ 14
 Wenn sich aus den Vorschriften über Freiflächen und Grenzabstände
 keine weiter gehenden Beschränkungen ergeben, dürfen Randbebauungen folgende Tiefen erreichen:
 1
@@ -333,7 +339,7 @@ keine weiter gehenden Beschränkungen ergeben, dürfen Randbebauungen folgende T
 – 12 m in den Zonen 2 und 2a.
 
 II.2.b) Beschränkungen
-§ 15.
+§ 15
 Die Gebäudetiefe muss herabgesetzt werden, soweit es zur Einhaltung einer Freifläche von 50% der hinter der Baulinie liegenden
 Grundstücksfläche nötig ist, höchstens aber auf 12 m. Unterirdische
 und auf Freiflächen zulässige Bauten (§ 52) werden nicht berücksichtigt.
@@ -344,8 +350,14 @@ der der Hälfte der zulässigen Höhe der Gebäudewände entspricht,
 mindestens aber 6 m beträgt.
 1
 
+7
+
+730.100
+
+Hochbauten
+
 II.2.c) Mindestmass
-§ 16.
+§ 16
 Soweit es für Gebäudetiefen von 10 m nötig ist, darf der Grenzabstand herabgesetzt werden,
 a)
 wenn die für zulässige Nutzungen nötigen Lichteinfallswinkel
@@ -361,26 +373,19 @@ weniger als 3,5 m zur Folge haben könnten;
 b)
 Abstände von weniger als 7 m zwischen Randbebauungen,
 die in einem Winkel von weniger als 60°/360 aufeinandertreffen.
-1
-
-7
-
-730.100
-
-Hochbauten
-
+3
 Wenn nichts anderes vereinbart ist, dürfen Gebäudewände auf der
 Hofseite mit einem Grenzabstand von weniger als 3,5 m keine Fenster
-haben. 10)
+haben. 14)
 4
 Vereinbarungen über die Herabsetzung von Grenzabständen und
 über Fensterrechte sind als Dienstbarkeiten im Grundbuch einzutragen.
-3
+1
 
 II.3. Vorragende Bauteile
 II.3.a) Strassenseite
-aa) im Allgemeinen 11)
-§ 17. 12)
+aa) im Allgemeinen 15)
+§ 17 16)
 Baulinien dürfen um einen Zehntel des Baulinienabstandes, höchstens aber um 1,5 m durch Bauteile wie Dächer, Balkone, Freitreppen,
 Erker und Risalite sowie durch unterirdische Anbauten überschritten
 werden.
@@ -388,8 +393,24 @@ werden.
 Erker, Risalite und Balkone dürfen sich nicht über mehr als die Hälfte, Erker alleine sich nicht über mehr als einen Drittel der Fassadenbreite erstrecken.
 1
 
-bb) vor Strassenlinien 13)
-§ 18. 14)
+§ 16 Abs. 3 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
+Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
+Titel lit. aa in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
+Ratschlag Nr. 9230 , KommissionsberichtNr. 9422 ).
+16)
+§ 17 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Ratschlag Nr. 9230 , Kommissionsbericht Nr. 9422).
+14)
+
+15)
+
+8
+
+Bau- und Planungsgesetz
+
+730.100
+
+bb) vor Strassenlinien 17)
+§ 18 18)
 Vor Strassenlinien sind oberirdische Bauteile, die nicht ausschliesslich der Ausstattung und Verzierung der Gebäudewände dienen, nur
 zulässig:
 a)
@@ -398,38 +419,16 @@ Strassenteilen, die mit Motorfahrzeugen benutzt werden dürfen.
 b)
 2,8 m über Trottoirs und anderen Strassenteilen, die nicht mit
 Motorfahrzeugen benutzt werden dürfen.
-1
-
-§ 16 Abs. 3 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
-Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
-11)
-Titel lit. aa in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
-Ratschlag Nr. 9230 , KommissionsberichtNr. 9422 ).
-12)
-§ 17 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Ratschlag Nr. 9230 , Kommissionsbericht Nr. 9422).
-13)
-Titel lit. bb in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
-RatschlagNr. 9230 , Kommissionsbericht Nr. 9422 ).
-14)
-§ 18: Abs. 1 eingefügt durch GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
-Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422); dadurch wurden die bisherigen Abs. 1 und 2 zu Abs. 2 und 3.
-10)
-
-8
-
-Bau- und Planungsgesetz
-
-730.100
-
+2
 Lichtschächte dürfen bis 40 cm und Fundamente unterhalb des ersten Untergeschosses bis 10 cm über die Strassenlinie vorragen.
 3
 Andere oder weiter vorragende unterirdische Bauteile setzen besondere Rechte zur Benutzung des öffentlichen Grundes voraus. Zur
 Überbauung von Grundstücksteilen vor der Strassenlinie genügt die
 Zusicherung eines solchen Rechts.
-2
+1
 
 II.3.b) Hofseite
-§ 19.
+§ 19
 Auf der Hofseite darf die zulässige Gebäudetiefe durch Balkone und
 überdeckte Terrassen überschritten werden.
 2
@@ -442,24 +441,21 @@ Zur hinteren Grundstücksgrenze ist ein Abstand von 6 m einzuhalten.
 1
 
 II.3.c) Beschränkungen
-§ 20.
+§ 20
 Vorragende Bauteile dürfen nicht in die für anrechenbare Fensterflächen nötigen Lichteinfallswinkel der auf anderen Grundstücken zulässigen Gebäude ragen.
 2
 Die Lichteinfallswinkel sind auch zu gegenüberliegenden Baulinien
 einzuhalten.
-3
-Zu den seitlichen Grundstücksgrenzen oder zur Verlängerung der
-Grenzlinien auf öffentlichem Grund müssen vorragende Bauteile
-einen Abstand einhalten, der mindestens ihrer Tiefe entspricht.
-4
-Über dem obersten Vollgeschoss sind vorragende Bauteile nur über
-vorragenden Bauteilen des obersten Vollgeschosses zulässig.
 1
 
-II.3.d) Abweichende Vereinbarungen
-§ 21.
-Grenzabstände können herabgesetzt werden, wenn durch sie bestimmte Gebäudeabstände durch Dienstbarkeiten oder öffentlichrechtliche Eigentumsbeschränkungen sichergestellt sind.
-1
+17)
+
+18)
+
+Titel lit. bb in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
+RatschlagNr. 9230 , Kommissionsbericht Nr. 9422 ).
+§ 18: Abs. 1 eingefügt durch GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
+Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422); dadurch wurden die bisherigen Abs. 1 und 2 zu Abs. 2 und 3.
 
 9
 
@@ -467,10 +463,23 @@ Grenzabstände können herabgesetzt werden, wenn durch sie bestimmte Gebäudeabs
 
 Hochbauten
 
+Zu den seitlichen Grundstücksgrenzen oder zur Verlängerung der
+Grenzlinien auf öffentlichem Grund müssen vorragende Bauteile
+einen Abstand einhalten, der mindestens ihrer Tiefe entspricht.
+4
+Über dem obersten Vollgeschoss sind vorragende Bauteile nur über
+vorragenden Bauteilen des obersten Vollgeschosses zulässig.
+3
+
+II.3.d) Abweichende Vereinbarungen
+§ 21
+Grenzabstände können herabgesetzt werden, wenn durch sie bestimmte Gebäudeabstände durch Dienstbarkeiten oder öffentlichrechtliche Eigentumsbeschränkungen sichergestellt sind.
+1
+
 II.4. Höhen
 II.4.a) Gebäudewände
 4.a)aa) Höchsthöhe
-§ 22.
+§ 22
 Wenn nichts anderes bestimmt ist, dürfen Gebäudewände folgende
 Höhen erreichen:
 1
@@ -488,26 +497,11 @@ dürfen die Dachprofillinie bis zur Höhe des Dachfirsts überschreiten,
 wenn sie nicht in die für anrechenbare Fensterflächen nötigen Lichteinfallswinkel der auf anderen Grundstücken zulässigen mehrgeschossigen Gebäude ragen.
 
 4.a)bb) Beschränkung durch Lichteinfallswinkel
-§ 23.
+§ 23
 Gebäudewände dürfen nicht in die für anrechenbare Fensterflächen
 nötigen Lichteinfallswinkel der auf anderen Grundstücken zulässigen
 mehrgeschossigen Gebäude ragen. Der Lichteinfallswinkel gilt als eingehalten, wenn die Abstände sämtlicher Gebäudeteile mindestens so
 gross sind wie ihre Höhen.
-2
-Die Höhe von Gebäudeteilen auf der Strassenseite darf nicht grösser
-sein als ihr Abstand zur gegenüberliegenden Baulinie.
-1
-
-4.a)cc) Messung
-§ 24.
-Die Wandhöhe wird in der Regel von der Baulinie oder, wenn die
-Höhe der Baulinie nicht festgelegt ist, von der Strassenlinie aus gemessen. An Strassen ohne Linien ist die Höhe der Strasse an der
-Grundstücksgrenze massgebend.
-2
-Die Wandhöhe wird vom natürlichen oder abgegrabenen Boden an
-der höher liegenden Hauptfassade gemessen,
-a)
-wenn er mehr als einen Meter über oder unter der im Regelfall massgebenden Linie liegt und
 1
 
 10
@@ -516,8 +510,21 @@ Bau- und Planungsgesetz
 
 730.100
 
-b)
+Die Höhe von Gebäudeteilen auf der Strassenseite darf nicht grösser
+sein als ihr Abstand zur gegenüberliegenden Baulinie.
+2
 
+4.a)cc) Messung
+§ 24
+Die Wandhöhe wird in der Regel von der Baulinie oder, wenn die
+Höhe der Baulinie nicht festgelegt ist, von der Strassenlinie aus gemessen. An Strassen ohne Linien ist die Höhe der Strasse an der
+Grundstücksgrenze massgebend.
+2
+Die Wandhöhe wird vom natürlichen oder abgegrabenen Boden an
+der höher liegenden Hauptfassade gemessen,
+a)
+wenn er mehr als einen Meter über oder unter der im Regelfall massgebenden Linie liegt und
+b)
 wenn in einem Abstand von 3 m oder mehr zu dieser Linie
 gebaut wird.
 3
@@ -529,37 +536,28 @@ Wenn die Höhe der massgebenden Linie nicht überall gleich ist, wird
 die Wandhöhe von einer waagrechten Linie aus gemessen werden, die
 um die Hälfte der grössten Höhendifferenz, höchstens aber 1 m über
 dem tiefsten Punkt liegt. Die Unterteilung der Wand in Abschnitte mit
-verschiedenen Messpunkten ist zulässig. 15)
+verschiedenen Messpunkten ist zulässig. 19)
+1
 
 II.4.b) Dachprofilinie
 4.b)aa) Definition
-§ 25.
+§ 25
 Die Dachprofillinie bezeichnet die Höchsthöhe der über den Gebäudewänden liegenden Gebäudeteile.
 2
-Sie steigt bis zur zulässigen Firsthöhe in einem Winkel von 45°/360
-von den Linien aus, an denen Gebäudewände an der Baulinie und auf
-der von der Baulinie abgewandten Gebäudeseite ihre grösste Höhe
-erreichen können.
+Sie steigt in einem Winkel von 45°/360 von den Linien aus, an denen
+Gebäudewände an der Baulinie und auf der von der Baulinie abgewandten Gebäudeseite ihre grösste Höhe erreichen können. 20)
+3
+Vordächer sind nur innerhalb der Dachprofillinie zulässig. 21)
 1
-
-4.b)bb) Firsthöhe
-§ 26.
-Wenn der Schnittpunkt der Dachprofillinien nicht tiefer liegt, beträgt
-die zulässige Firsthöhe der Gebäude:
-1
-
-In der Zone 5a 24 m
-In der Zone 4 20 m
-In der Zone 3 17 m
-In den Zonen 2 und 2a 12,5 m
-2
-Die Firsthöhe wird von den gleichen Linien aus wie die Wandhöhe
-bestimmt.
-
-15)
 
 § 24 Abs. 4 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
 Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
+Fassung vom 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
+21)
+Eingefügt am 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
+19)
+
+20)
 
 11
 
@@ -567,25 +565,36 @@ Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
 Hochbauten
 
+4.b)bb) Firsthöhe
+§ 26
+1
+2
+
+… 22)
+… 23)
+
 II.5. Dachgestaltung
-§ 27. 16)
+§ 27
 Wenn sich aus anderen Vorschriften keine Einschränkungen ergeben,
 darf die Dachform innerhalb des zum Bauen zur Verfügung stehenden
-Raumes frei gewählt werden.
+Raumes unter der Dachprofillinie frei gewählt werden. Das erste
+Dachgeschoss darf vertikale Fassadenflächen mit einer maximalen
+Höhe von 3,5 m aufweisen. Ab dieser Höhe ist eine maximale Dachneigung von 60° bis zum Dachfirst zulässig. 24)
 2
-Wenn nichts anderes vereinbart ist, müssen Quergiebel und Dachaufbauten über dem obersten zulässigen Vollgeschoss zu den Nachbargrenzen einen Mindestabstand von 1 m einhalten. Die Summe ihrer Frontflächen darf auf keiner Gebäudeseite grösser sein als ein
-Rechteck von 60 cm Höhe und der Länge der Fassade.
+Wenn nichts anderes vereinbart ist, müssen Quergiebel und Dachaufbauten über dem obersten zulässigen Vollgeschoss zu den Nachbargrenzen einen Mindestabstand von 0,5 m einhalten. Die Summe
+ihrer Frontflächen darf auf keiner Gebäudeseite grösser sein als ein
+Rechteck von 60 cm Höhe und der Länge der Fassade. 25)
 3
-In der Zone 2 darf die Frontfläche der Dachaufbauten auf einer
-Längsseite bis auf das Doppelte erhöht werden, wenn dadurch die Erscheinung des Gebäudes nicht erheblich beeinträchtigt wird und wenn
-auf der andern Längsseite des Gebäudes ausser Gauben keine Dachaufbauten erstellt werden.
+Dacheinschnitte für Terrassen und Dachaufbauten sind nur im ersten
+Dachgeschoss zulässig. Dacheinschnitte für Terrassen müssen gegen
+vorne offen in Erscheinung treten und im Einklang mit der darunter
+liegenden Fassade stehen. 26)
 4
-Liftaufbauten über Dächern sind nur zulässig, wenn nicht mehr als
-ein Dachgeschoss erstellt wird, das nicht höher als 3,5 m ist.
+… 27)
 1
 
 II.6. Beschränkungen des Projektierungsspielraumes
-§ 28.
+§ 28
 Die Bauflucht von Gebäuden muss durch die an der Baulinie stehenden Teile der Gebäudewände dominiert werden. Vor oder hinter der
 Baulinie liegende Gebäudeteile müssen sich in die Fassaden einordnen.
 2
@@ -594,18 +603,23 @@ eine Bauweise angeordnet werden, die ihre Ausbreitung hindert.
 3
 Wenn nicht bis an die seitliche Grundstücksgrenze gebaut wird, muss
 der Abstand dazu mindestens 3 m betragen.
-4
-Der zur bestimmungsgemässen Nutzung nötige Lichteinfall auf bestehende Gebäude im gleichen Baublock muss gewahrt bleiben. 17)
 1
 
-16)
-
-17)
-
-§ 27 Abs. 2–4 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3.
-2005; Ratschlag Nr. 9230 , KommissionsberichtNr. 9422 ).
-§ 28 Abs. 4 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
-RatschlagNr. 9230 , KommissionsberichtNr. 9422).
+Aufgehoben am 11. Januar 2017, wirksam seit 26. Februar 2017 (KB
+14.01.2017)
+23)
+Aufgehoben am 11. Januar 2017, wirksam seit 26. Februar 2017 (KB
+14.01.2017)
+24)
+Fassung vom 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
+25)
+Fassung vom 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
+26)
+Fassung vom 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
+27)
+Aufgehoben am 11. Januar 2017, wirksam seit 26. Februar 2017 (KB
+14.01.2017)
+22)
 
 12
 
@@ -613,8 +627,11 @@ Bau- und Planungsgesetz
 
 730.100
 
+Der zur bestimmungsgemässen Nutzung nötige Lichteinfall auf bestehende Gebäude im gleichen Baublock muss gewahrt bleiben. 28)
+4
+
 B.III. Andere Bebauungen
-§ 29. 18)
+§ 29 29)
 Ausserhalb des Blockrandbereichs gelten die Vorschriften für Randbebauungen mit folgenden Abweichungen:
 a)
 Die Bebauung ist zulässig, soweit die hinter der Baulinie liegende Grundstücksfläche noch nicht zu 50% überbaut ist.
@@ -648,19 +665,14 @@ dürfen ihren Boden und ihre Decke auf der Höhe des Bodens
 und der Decke des zu erweiternden Erdgeschosses haben,
 wenn der Grenzabstand einer solchen Anbaute mindestens
 ihrer Höhe entspricht.
-h)
-Der Grenzabstand von Geländern und anderer Vorrichtungen zur Abgrenzung von Terrassen auf eingeschossigen Bauten muss mindestens ihrer Höhe entsprechen.
-2
-Die Vorschriften über Grenzabstände gelten nicht,
-a)
-wenn gemeinsam Baubewilligungen für Gebäude beantragt
-werden, die auf der Grenze zusammengebaut sind;
-b)
-wenn an ein bestehendes Gebäude angebaut werden kann;
 1
 
-18)
+28)
 
+29)
+
+§ 28 Abs. 4 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
+RatschlagNr. 9230 , KommissionsberichtNr. 9422).
 § 29 Abs. 1 und 2 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3.
 2005; Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
@@ -670,8 +682,17 @@ wenn an ein bestehendes Gebäude angebaut werden kann;
 
 Hochbauten
 
-c)
+h)
 
+Der Grenzabstand von Geländern und anderer Vorrichtungen zur Abgrenzung von Terrassen auf eingeschossigen Bauten muss mindestens ihrer Höhe entsprechen.
+2
+Die Vorschriften über Grenzabstände gelten nicht,
+a)
+wenn gemeinsam Baubewilligungen für Gebäude beantragt
+werden, die auf der Grenze zusammengebaut sind;
+b)
+wenn an ein bestehendes Gebäude angebaut werden kann;
+c)
 wenn ein Grenzbaurecht besteht und keine Rechte Dritter
 berührt werden.
 3
@@ -689,7 +710,7 @@ Dienstbarkeiten im Grundbuch einzutragen.
 
 B.IV. Zusätzliche Vorschriften für die Zone 2a
 B.IV.1. Allgemeine Regeln
-§ 30. 19)
+§ 30 30)
 In der Zone 2a müssen Gebäude und Gebäudegruppen innerhalb
 rechtwinkliger Flächen von höchstens 25 m Länge und 12 m Breite gebaut werden. Für Gruppen von mindestens zwei Einfamilienhäusern
 beträgt die Höchstlänge 35 m.
@@ -703,19 +724,9 @@ Mehr als 12 m tiefe Gebäude oder Gebäudegruppen dürfen nur gegen eine seitlic
 einen Grenzabstand von 9 m, eine Dienstbarkeit oder eine öffentlichrechtliche Eigentumsbeschränkung ein Gebäudeabstand von 12 m
 gesichert ist; dieser Gebäudeabstand darf herabgesetzt werden, soweit
 es zur Erstellung 12 m breiter Gebäude nötig ist und ein Grenzabstand von 6 m gewahrt bleibt.
-5
-Gebäude und Gebäudegruppen, zwischen denen der Abstand kleiner
-ist als die Summe der gesetzlichen Grenzabstände, werden der gleichen Gebäudegruppe zugerechnet.
-6
-Dachgeschosse müssen auf den 12 m Länge übersteigenden Seiten
-der Gebäude oder Gebäudegruppen zurückgesetzt oder mit einem
-Schrägdach überdeckt werden. Ist keine Seite länger als 12 m, darf
-zwischen zwei parallelen Seiten gewählt werden. Die zulässige Fläche
-zurückgesetzter Dachgeschosse wird durch einen Abstand von 1,5 m
-zu den längeren Seiten bestimmt.
 1
 
-19)
+30)
 
 § 30 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Rat schlag Nr. 9230 , Kommissionsbericht Nr. 9422).
 
@@ -725,8 +736,19 @@ Bau- und Planungsgesetz
 
 730.100
 
+Gebäude und Gebäudegruppen, zwischen denen der Abstand kleiner
+ist als die Summe der gesetzlichen Grenzabstände, werden der gleichen Gebäudegruppe zugerechnet.
+6
+Dachgeschosse müssen auf den 12 m Länge übersteigenden Seiten
+der Gebäude oder Gebäudegruppen zurückgesetzt oder mit einem
+Schrägdach überdeckt werden. Ist keine Seite länger als 12 m, darf
+zwischen zwei parallelen Seiten gewählt werden. Die zulässige Fläche
+zurückgesetzter Dachgeschosse wird durch einen Abstand von 1,5 m
+zu den längeren Seiten bestimmt.
+5
+
 B.IV.2. Einschränkungen
-§ 31. 20)
+§ 31 31)
 Innerhalb einer Entfernung von 10 m muss die Strassenfassade parallel zur Baulinie verlaufen, soweit es die Formen des Gebäudes oder
 der Baulinie zulassen.
 2
@@ -739,7 +761,7 @@ vorgesehene Grenzabstand eingehalten wird.
 1
 
 B.IV.3 Erleichterungen
-§ 32. 21)
+§ 32 32)
 Ausserhalb der Grundfläche für Bebauungen nach den Zonenvorschriften dürfen auf der ganzen Grundstücksfläche hinter der Baulinie
 erstellt werden:
 a)
@@ -757,20 +779,9 @@ können durch grössere Gebäudelängen kompensiert werden, wenn es
 die Abstandsvorschriften zulassen.
 1
 
-B.V. Unbeachtliche Bauteile
-§ 33.
-Wenn Nutzungspläne nichts anderes bestimmen, gelten die Vorschriften über Abstände und die Begrenzung der Gebäudetiefe nicht
-a)
-für Fensterläden, Fenstergitter, Gesimse und andere Bauteile,
-die ausschliesslich der Ausstattung oder Verzierung der Gebäudewände dienen;
-b)
-für Dachvorsprünge, Dachrinnen und Fallrohre, die nicht
-mehr als 1 m über die Baulinie oder über die zulässige Gebäudetiefe ragen.
-1
+31)
 
-20)
-
-21)
+32)
 
 § 31 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Rat schlag Nr. 9230 , Kommissionsbericht Nr. 9422 ).
 § 32 Abs. 1 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
@@ -779,21 +790,31 @@ Ratschlag Nr. 9230 , Kommissionsbericht Nr. 9422 ).
 15
 
 730.100
-2
 
 Hochbauten
 
-Höhenbegrenzungen und Lichteinfallswinkel gelten nicht für
+B.V. Unbeachtliche Bauteile
+§ 33
+Wenn Nutzungspläne nichts anderes bestimmen, gelten die Vorschriften über Abstände und die Begrenzung der Gebäudetiefe nicht
 a)
-Bauteile wie Kamine, Oberlichtanlagen und Liftaufbauten,
-die aus technischen Gründen über dem Dach liegen müssen;
+für Fensterläden, Fenstergitter, Gesimse und andere Bauteile,
+die ausschliesslich der Ausstattung oder Verzierung der Gebäudewände dienen;
+b)
+für Dachvorsprünge, Dachrinnen und Fallrohre, die nicht
+mehr als 1 m über die Baulinie oder über die zulässige Gebäudetiefe ragen.
+2
+Höhenbegrenzungen und Lichteinfallswinkel gelten nicht für
+a) 33) Bauteile wie Kamine, Oberlichtanlagen, Solaranlagen und
+Liftaufbauten, die aus technischen Gründen über dem Dach
+liegen müssen;
 b)
 Geländer von Dachterrassen.
+1
 
 2. Abschnitt: Andere Zonen
 2.I. Industrie- und Gewerbezone (Zone 7)
 2.I.1. Nutzungsart
-§ 34.
+§ 34
 Die Industrie- und Gewerbezone (Zone 7) ist bestimmt
 a)
 für Nutzungen, bei denen auf dem Grundstück Emissionen
@@ -808,11 +829,24 @@ Andere Nutzungen sind zulässig, wenn sie nicht mehr Verkehr erzeugen als bei de
 entsteht oder wenn sie der bestimmungsgemässen Nutzung dienen.
 3
 Wohnraum darf nur für Personal erstellt werden, das zur Beaufsichtigung des Betriebes ständig auf dem Betriebsareal anwesend sein
-muss. 22)
+muss. 34)
 1
 
+33)
+34)
+
+Fassung vom 11. Januar 2017, wirksam seit 26. Februar 2017 (KB 14.01.2017)
+§ 34 Abs. 3 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
+Ratschlag Nr. 9230 , Kommissionsbericht Nr. 9422 ).
+
+16
+
+Bau- und Planungsgesetz
+
+730.100
+
 2.I.2. Nutzungsmass
-§ 35.
+§ 35
 Wenn Bebauungspläne nichts anderes bestimmen und die Art der
 Nutzung keine Abweichungen erfordert, beträgt die Höchsthöhe der
 Gebäude 40 m.
@@ -827,19 +861,8 @@ von 4,5 m an zulässig. Ihre Ausladung darf 1,0 m nicht übersteigen.
 Dachvorsprünge über Nachbargrundstücken sind unzulässig.
 1
 
-22)
-
-§ 34 Abs. 3 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
-Ratschlag Nr. 9230 , Kommissionsbericht Nr. 9422 ).
-
-16
-
-Bau- und Planungsgesetz
-
-730.100
-
 2.II. Zonen 6 und 5
-§ 36.
+§ 36
 In den Zonen 6 und 5 gelten die Vorschriften für die Zonen 5a, 4, 3
 und 2 mit folgenden Abweichungen:
 a)
@@ -856,7 +879,7 @@ d)
 Gebäude, die nicht an die Grundstücksgrenze gebaut werden,
 müssen einen Mindestabstand von 3 m dazu einhalten. Ausgenommen sind eingeschossige Bauten und Anbauten, die
 den Vorschriften über das Bauen ausserhalb des Blockrandbereichs in den Zonen 5a, 4, 3 und 2 entsprechen.
-e) 23) Die Höhe der Gebäudewände darf 20 m in der Zone 6 und 18
+e) 35) Die Höhe der Gebäudewände darf 20 m in der Zone 6 und 18
 m in der Zone 5 nicht übersteigen.
 f)
 Die Gebäudehöhe ist auf 25 m in der Zone 6 und auf 24 m in
@@ -868,21 +891,7 @@ gegenüberliegenden Baulinie. In der Zone 6 gilt diese Beschränkung, wenn die G
 beschränkt werden.
 1
 
-2.III. Stadt- und Dorfbild-Schutzzone
-§ 37.
-In der Stadt- und Dorfbild-Schutzzone sind die nach aussen sichtbare historisch oder künstlerisch wertvolle Substanz und der entsprechende Charakter der bestehenden Bebauung zu erhalten. Fassaden,
-Dächer und Brandmauern dürfen nicht abgebrochen werden.
-2
-Der Abbruch von Gebäuden oder Gebäudeteilen ist nur zulässig:
-a)
-wenn keine Beeinträchtigung von historisch oder künstlerisch
-wertvoller Substanz eintritt oder ausnahmsweise, wenn deren
-Rekonstruktion gewährleistet ist;
-b)
-wenn überwiegende öffentliche Interessen den Abbruch erfordern.
-1
-
-23)
+35)
 
 § 36 lit. d in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
 Ratschlag Nr. 9230 , Kommissionsbericht Nr. 9422 ).
@@ -893,27 +902,57 @@ Ratschlag Nr. 9230 , Kommissionsbericht Nr. 9422 ).
 
 Hochbauten
 
+2.III. Stadt- und Dorfbild-Schutzzone
+§ 37
+In der Stadt- und Dorfbild-Schutzzone sind die nach aussen sichtbare historisch oder künstlerisch wertvolle Substanz und der entsprechende Charakter der bestehenden Bebauung zu erhalten. Fassaden,
+Dächer und Brandmauern dürfen nicht abgebrochen werden.
+2
+Der Abbruch von Gebäuden oder Gebäudeteilen ist nur zulässig:
+a)
+wenn keine Beeinträchtigung von historisch oder künstlerisch
+wertvoller Substanz eintritt oder ausnahmsweise, wenn deren
+Rekonstruktion gewährleistet ist;
+b)
+wenn überwiegende öffentliche Interessen den Abbruch erfordern.
+3
 Mit dem Abbruch darf erst begonnen werden, wenn die unverzügliche Durchführung der Bauarbeiten, die den Abbruch bedingen, gesichert ist.
 4
 Um-, Aus- und Neubauten sind nur zulässig, wenn keine nach aussen
 sichtbare historisch oder künstlerisch wertvolle Substanz beeinträchtigt wird. Sie haben sich an die historischen Baufluchten, Brandmauern, Geschosszahlen und Dachformen zu halten. Die zuständige Behörde kann Ausnahmen zulassen, namentlich solche, die zur Schaffung
 von Wohnraum oder zur Ausübung von Handel und Gewerbe sowie
 zur Gewährleistung eines zeitgemässen Wohnstandards oder zur Einhaltung umweltrechtlicher und energetischer Standards erforderlich
-sind, sofern der historische oder künstlerische Charakter der bestehenden Bebauung nicht beeinträchtigt wird. 24)
+sind, sofern der historische oder künstlerische Charakter der bestehenden Bebauung nicht beeinträchtigt wird. 36)
 4bis
 Sorgfältig in die Dächer resp. Fassaden integrierte Solaranlagen
 sind zulässig bei Gebäuden und Anlagen ausserhalb der historischen
-Ortskerne von Basel, Bettingen und Riehen. 25)
+Ortskerne von Basel, Bettingen und Riehen. 37)
 4ter
 Die Schutzzone Bäumlihof und die Schutzzone auf der St. Chrischona werden trotz ihrer Lage ausserhalb des historischen Ortskerns
 von Bettingen bzw Riehen nach Abs. 4 beurteilt.
 5
 Die zuständige Behörde kann im Interesse der Erhaltung oder Rekonstruktion historisch oder künstlerisch wertvoller Substanz Abweichungen von den gesetzlichen Vorschriften verlangen und zulassen,
-sofern keine überwiegenden öffentlichen Interessen entgegenstehen. 26)
-3
+sofern keine überwiegenden öffentlichen Interessen entgegenstehen. 38)
+1
+
+§ 37 Abs. 4 geändert durch Ziff. II des GRB vom 14. 11. 2012 (wirksam seit 1.
+1. 2013; Geschäftsnr. 11.1041).
+§ 37 Abs. 4bis eingefügt durch Ziff. II des GRB vom 14. 11. 2012 (wirksam seit
+1. 1. 2013; Geschäftsnr. 11.1041).
+38)
+§ 37 Abs. 4ter eingefügt durch Ziff. II des GRB vom 14. 11. 2012 (wirksam seit
+1. 1. 2013; Geschäftsnr. 11.1041).
+36)
+
+37)
+
+18
+
+Bau- und Planungsgesetz
+
+730.100
 
 2.IV. Stadt- und Dorfbild-Schonzone
-§ 38.
+§ 38
 In der Stadt- und Dorfbild Schonzone darf der nach aussen sichtbare
 historische oder künstlerische Charakter der bestehenden Bebauung
 nicht beeinträchtigt werden; insbesondere sollen Baukubus und Massstäblichkeit gewahrt bleiben.
@@ -924,34 +963,16 @@ sind, und zuzulassen, wenn ein öffentliches Interesse an ihrer Beibehaltung feh
 3
 Ferner können Ausnahmen von den gesetzlichen Vorschriften zugelassen werden, wenn die Verweigerung für die Eigentümerin oder den
 Eigentümer eine unzumutbare Härte darstellen würde.
-1
-
-§ 37 Abs. 4 geändert durch Ziff. II des GRB vom 14. 11. 2012 (wirksam seit 1.
-1. 2013; Geschäftsnr. 11.1041).
-§ 37 Abs. 4bis eingefügt durch Ziff. II des GRB vom 14. 11. 2012 (wirksam seit
-1. 1. 2013; Geschäftsnr. 11.1041).
-26)
-§ 37 Abs. 4ter eingefügt durch Ziff. II des GRB vom 14. 11. 2012 (wirksam seit
-1. 1. 2013; Geschäftsnr. 11.1041).
-24)
-
-25)
-
-18
-
-Bau- und Planungsgesetz
-
-730.100
-
+4
 Weder durch Abweichungen noch durch Ausnahmen darf der im
 Strassenbild sichtbare historische oder künstlerische Charakter der
 bestehenden Bebauung beeinträchtigt werden.
 5
 Für bauliche Änderungen gelten im übrigen die Vorschriften derjenigen Zone, die durch die Geschosszahl der zugelassenen Bebauung bestimmt wird.
-4
+1
 
 2.V. Zone für Nutzungen im öffentlichen Interesse
-§ 39.
+§ 39
 Die Nutzung von Grundstücken in der Zone für Nutzungen im öffentlichen Interesse wird festgelegt
 a)
 durch den Beschluss, mit dem die Zone festgesetzt wird,
@@ -963,39 +984,27 @@ durch Genehmigung der Bauprojekte in einem Planungsverfahren des Regierungsrates
 Am Zonenrand ist der Lichteinfallswinkel der Nachbarzone einzuhalten.
 1
 
-2.VI. Zonen für Freiraumnutzungen 27)
-2.VI.1. Grünzonen und Grünanlagenzonen 28)
-§ 40.
+19
 
-a) Allgemeine Bestimmungen 29)
+730.100
+
+Hochbauten
+
+2.VI. Zonen für Freiraumnutzungen 39)
+2.VI.1. Grünzonen und Grünanlagenzonen 40)
+§ 40
+
+a) Allgemeine Bestimmungen 41)
 
 Grünzonen und Grünanlagenzonen dienen der Sicherung von Flächen für Freiraumnutzungen wie Parks, Gärten, Gliederung und Gestaltung der Siedlung, Erholung und Sport, Kulturlandschaft und von
 Standorten heimischer Natur.
 2
 Grünzonen und Grünanlagenzonen können Allmend überlagern.
-a) 30) …
-b) 31) …
+a) 42) …
+b) 43) …
 1
 
-Titel 2.VI. in der Fassung von Ziff. XIV des GRB vom 15. 1. 2014 (wirksam
-seit 2. 3. 2014; Geschäftsnr. 12.0740).
-28)
-Titel 2.VI.1. in der Fassung von Ziff. XIV des GRB vom 15. 1. 2014 (wirksam
-seit 2. 3. 2014; Geschäftsnr. 12.0740).
-29)
-§ 40 samt Titel in der Fassung von Ziff. XIV des GRB vom 15. 1. 2014 (wirk sam seit 2. 3. 2014; Geschäftsnr. 12.0740).
-30)
-§ 40 Abs. 2 lit. a aufgehoben durch Ziff. XIV des GRB vom 15. 1. 2014 (wirk sam seit 2. 3. 2014; Geschäftsnr. 12.0740).
-31)
-§ 40 Abs. 2 lit. b aufgehoben durch Ziff. XIV des GRB vom 15. 1. 2014 (wirksam seit 2. 3. 2014; Geschäftsnr. 12.0740).
-27)
-
-19
-
-730.100
-§ 40a. 32)
-
-Hochbauten
+§ 40a 44)
 
 b) Grünzonen
 
@@ -1007,7 +1016,7 @@ heimische Natur im Sinne des ökologischen Ausgleichs, der naturräumlichen Vern
 Stadtklimas.
 1
 
-§ 40b. 33)
+§ 40b 45)
 
 c) Grünanlagenzonen
 
@@ -1022,7 +1031,33 @@ Erschliessungen von Nachbargrundstücken auf Allmend; sie
 müssen sich in die Grünanlagenzone einfügen.
 1
 
-§ 40c. 34)
+Titel 2.VI. in der Fassung von Ziff. XIV des GRB vom 15. 1. 2014 (wirksam
+seit 2. 3. 2014; Geschäftsnr. 12.0740).
+Titel 2.VI.1. in der Fassung von Ziff. XIV des GRB vom 15. 1. 2014 (wirksam
+seit 2. 3. 2014; Geschäftsnr. 12.0740).
+41)
+§ 40 samt Titel in der Fassung von Ziff. XIV des GRB vom 15. 1. 2014 (wirk sam seit 2. 3. 2014; Geschäftsnr. 12.0740).
+42)
+§ 40 Abs. 2 lit. a aufgehoben durch Ziff. XIV des GRB vom 15. 1. 2014 (wirk sam seit 2. 3. 2014; Geschäftsnr. 12.0740).
+43)
+§ 40 Abs. 2 lit. b aufgehoben durch Ziff. XIV des GRB vom 15. 1. 2014 (wirksam seit 2. 3. 2014; Geschäftsnr. 12.0740).
+44)
+§ 40a eingefügt durch Ziff. XIV des GRB vom 15. 1. 2014 (wirksam seit 2. 3.
+2014; Geschäftsnr. 12.0740).
+45)
+§ 40b eingefügt durch Ziff. XIV des GRB vom 15. 1. 2014 (wirksam seit 2. 3.
+2014; Geschäftsnr. 12.0740).
+39)
+
+40)
+
+20
+
+Bau- und Planungsgesetz
+
+§ 40c 46)
+
+730.100
 
 d) Spezielle Nutzungsvorschriften
 
@@ -1033,41 +1068,18 @@ In speziellen Nutzungsvorschriften kann vorgesehen werden, dass
 der Regierungsrat oder der Gemeinderat in einem weiteren Planungsverfahren ergänzende Bestimmungen für die Art der Nutzung und deren Gestaltung zu erlassen hat.
 1
 
-2.VI.2. Landwirtschaftszonen 35)
-§ 41. 36)
+2.VI.2. Landwirtschaftszonen 47)
+§ 41 48)
 Es gelten die Vorschriften des Bundesrechts für Landwirtschaftszonen.
-1
-
-§ 40a eingefügt durch Ziff. XIV des GRB vom 15. 1. 2014 (wirksam seit 2. 3.
-2014; Geschäftsnr. 12.0740).
-33)
-§ 40b eingefügt durch Ziff. XIV des GRB vom 15. 1. 2014 (wirksam seit 2. 3.
-2014; Geschäftsnr. 12.0740).
-34)
-§ 40c eingefügt durch Ziff. XIV des GRB vom 15. 1. 2014 (wirksam seit 2. 3.
-2014; Geschäftsnr. 12.0740).
-35)
-Titel 2.VI.2. in der Fassung von Ziff. XIV des GRB vom 15. 1. 2014 (wirksam
-seit 2. 3. 2014; Geschäftsnr. 12.0740).
-36)
-§ 41 in der Fassung von Ziff. XIV des GRB vom 15. 1. 2014 (wirksam seit 2. 3.
-2014; Geschäftsnr. 12.0740).
-32)
-
-20
-
-Bau- und Planungsgesetz
-
-730.100
-
+2
 Bei der Standortwahl für Bauten und Anlagen ist auf die rationelle
 Bewirtschaftung des Bodens, auf die Bedürfnisse des Betriebs, auf das
 Orts- und Landschaftsbild und auf Natur- und Kulturdenkmäler
 Rücksicht zu nehmen.
-2
+1
 
-2.VI.3. Zonen des Natur- und Landschaftsschutzes 37)
-§ 42. 38)
+2.VI.3. Zonen des Natur- und Landschaftsschutzes 49)
+§ 42 50)
 In den Nutzungsplänen werden auch Zonen des Natur- und Landschaftsschutzes gemäss Natur- und Landschaftsschutzgesetz festgesetzt, die andere Zonen überlagern. Natur- und Landschaftsschonzonen überlagern beliebige andere Zonen; Natur- und Landschaftsschutzzonen überlagern ausschliesslich Gebiete ausserhalb der Bauzonen, insbesondere Zonen für Freiraumnutzungen oder gegebenenfalls
 Allmend.
 2
@@ -1075,15 +1087,38 @@ In Natur- und Landschaftsschutzzonen sind Bauten und Anlagen einschliesslich Ver
 Anlagen, die dem Schutzzweck, der Trinkwassergewinnung, dem
 Wasserbau oder dem Langsamverkehr dienen, können ausnahmsweise zugelassen werden, wenn sie den Schutzzielen nicht entgegenstehen
 und sich gestalterisch gut in die Landschaft einfügen.
-3
+1
+
+§ 40c eingefügt durch Ziff. XIV des GRB vom 15. 1. 2014 (wirksam seit 2. 3.
+2014; Geschäftsnr. 12.0740).
+47)
+Titel 2.VI.2. in der Fassung von Ziff. XIV des GRB vom 15. 1. 2014 (wirksam
+seit 2. 3. 2014; Geschäftsnr. 12.0740).
+48)
+§ 41 in der Fassung von Ziff. XIV des GRB vom 15. 1. 2014 (wirksam seit 2. 3.
+2014; Geschäftsnr. 12.0740).
+49)
+Titel 2.VI.3. in der Fassung von Ziff. XIV des GRB vom 15. 1. 2014 (wirksam
+seit 2. 3. 2014; Geschäftsnr. 12.0740).
+50)
+§ 42 in der Fassung von Ziff. XIV des GRB vom 15. 1. 2014 (wirksam seit 2. 3.
+2014; Geschäftsnr. 12.0740).
+46)
+
+21
+
+730.100
+
+Hochbauten
+
 Bei der Festsetzung von Natur- und Landschaftsschutz- und -schonzonen sind zugleich der Zweck und der Umfang des Schutzes im
 Grundsatz festzulegen.
 4
 Der Regierungsrat oder der Gemeinderat kann in speziellen Schutzverordnungen die Nutzungsregelungen präzisieren.
-1
+3
 
 3. Abschnitt: Keiner Zone zugewiesene Gebiete
-§ 43.
+§ 43
 Keiner Zone werden zugewiesen:
 a)
 Gebiete, deren Nutzung noch nicht bestimmt ist;
@@ -1093,24 +1128,9 @@ Gebiete, in denen eine bestimmte Nutzung erst später zugelassen werden soll.
 Bauten und Anlagen in diesen Gebieten bedürfen einer Ausnahmebewilligung nach Art. 24 des Bundesgesetzes über die Raumplanung.
 1
 
-37)
-
-38)
-
-Titel 2.VI.3. in der Fassung von Ziff. XIV des GRB vom 15. 1. 2014 (wirksam
-seit 2. 3. 2014; Geschäftsnr. 12.0740).
-§ 42 in der Fassung von Ziff. XIV des GRB vom 15. 1. 2014 (wirksam seit 2. 3.
-2014; Geschäftsnr. 12.0740).
-
-21
-
-730.100
-
-Hochbauten
-
 4. Abschnitt: Besondere Verhältnisse
 4.1. Zonengrenzen
-§ 44. 39)
+§ 44 51)
 Gebäude auf Grenzen zwischen den Zonen 5a, 4, 3 und 2 dürfen
 nach den Vorschriften über die Anordnung der baulichen Nutzung in
 der Zone mit der grösseren Geschosszahl erstellt werden; Art und
@@ -1121,32 +1141,24 @@ Gegensätze nötig ist, muss die Bauweise den Vorschriften der Zone
 mit der kleineren Geschosszahl angepasst werden.
 1
 
-4.2. Gewässer 40)
-§ 45.
+4.2. Gewässer 52)
+§ 45
 
-41)
+53)
 
 Wo Nutzungspläne nichts Abweichendes bestimmen, beträgt der
 Mindestabstand von Gebäuden zum Uferbereich oberirdischer
 Gewässer 3 m.
-2
-Der Uferbereich umfasst die Uferböschung mit einer Neigung von
-1 : 2 und einen 3 Meter breiten Pufferstreifen.
-1
-
-4.3. Politische Grenzen
-§ 46.
-Gebäude müssen zu Kantons- oder Gemeindegrenzen einen Abstand von mindestens 2 m einhalten.
 1
 
 § 44: Abs. 1 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
 Ratschlag Nr. 9230 , Kommissionsbericht Nr. 9422); Abs. 3 und 4 aufgehoben
 durch denselben GRB.
-40)
+52)
 2. Titel in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
-41)
+53)
 § 45 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Rat schlag Nr. 9230 , Kommissionsbericht Nr. 9422 ).
-39)
+51)
 
 22
 
@@ -1154,10 +1166,19 @@ Bau- und Planungsgesetz
 
 730.100
 
+Der Uferbereich umfasst die Uferböschung mit einer Neigung von
+1 : 2 und einen 3 Meter breiten Pufferstreifen.
+2
+
+4.3. Politische Grenzen
+§ 46
+Gebäude müssen zu Kantons- oder Gemeindegrenzen einen Abstand von mindestens 2 m einhalten.
+1
+
 5. Abschnitt: Benutzung von Nachbargrundstücken
 5.I. Durch Bauten
 5.I.1. Bedingungen
-§ 47.
+§ 47
 Scheidemauern von Gebäuden dürfen zur Hälfte auf das Nachbargrundstück gestellt werden,
 a)
 wenn auf beiden Seiten Randbebauungen zulässig sind,
@@ -1175,7 +1196,7 @@ interessiert sind.
 1
 
 5.I.2. Kostenaufteilung
-§ 48.
+§ 48
 Wer an eine auf der Grenze stehende Gebäudemauer anbaut, hat
 den halben Wert der mitbenutzten Teile zu vergüten.
 2
@@ -1184,8 +1205,14 @@ Wer die Mauer zum Befestigen von Spalieren, Haken und dergleichen benutzt, hat d
 Muss die Mauer ersetzt, instand gestellt oder an eine Vorschrift angepasst werden, ist für die Kostenaufteilung massgebend, was für ein Interesse die Parteien daran haben.
 1
 
+23
+
+730.100
+
+Hochbauten
+
 5.I.3. Grenzänderungen
-§ 49.
+§ 49
 Wenn eine auf der Grenze stehende Mauer beim Anbau ersetzt werden müsste und überwiegende Interessen dagegen sprechen, ist die
 Grenze auf Antrag einer Partei an die Aussenseite der Mauer zu verlegen.
 2
@@ -1195,14 +1222,8 @@ worden ist und die andere Partei die neuen Teile mitbenutzen will.
 Es gelten die Vorschriften über die Grenzregulierung.
 1
 
-23
-
-730.100
-
-Hochbauten
-
 5.II. Vorübergehende Benutzung
-§ 50.
+§ 50
 Zur Errichtung und zum Unterhalt von Bauten an oder auf der
 Grundstücksgrenze darf das Nachbargrundstück bis auf 2,5 m Entfernung von der Grenze benutzt werden. Der dadurch entstehende Schaden ist zu ersetzen.
 2
@@ -1211,7 +1232,7 @@ der Sicherstellung werden durch Verfügung des Zivilgerichts bestimmt.
 1
 
 5.III. Streitigkeiten
-§ 51.
+§ 51
 Streitigkeiten über die Benutzung von Nachbargrundstücken und
 über die gegenseitigen finanziellen Ansprüche der Beteiligten unterstehen der Zivilgerichtsbarkeit.
 1
@@ -1219,15 +1240,9 @@ Streitigkeiten über die Benutzung von Nachbargrundstücken und
 6. Abschnitt: Nutzung der Freiflächen
 6.1. Hinter der Baulinie
 6.1.a) Gärten und Grünflächen
-§ 52.
+§ 52
 Von der Fläche hinter der Baulinie, die oberirdisch nicht überbaut
 werden darf, müssen mindestens zwei Drittel als Garten oder Grünfläche angelegt werden. Dies gilt nicht in den Zonen 7, 6 und 5.
-2
-In Gärten oder auf Grünflächen sind Bauten zulässig, die nach ortsüblicher Auffassung zur Ausstattung von Gärten gehören, wenn sie
-sich gut einordnen.
-3
-Bauten und Anlagen unter als Gärten oder Grünflächen anzulegenden Grundstücksteilen müssen mit einer ausreichenden Erdschicht
-überdeckt werden.
 1
 
 24
@@ -1236,8 +1251,21 @@ Bau- und Planungsgesetz
 
 730.100
 
+In Gärten oder auf Grünflächen sind Bauten zulässig, die nach ortsüblicher Auffassung zur Ausstattung von Gärten gehören, wenn sie
+sich gut einordnen.
+3
+Bauten und Anlagen unter als Gärten oder Grünflächen anzulegenden Grundstücksteilen müssen mit einer ausreichenden Erdschicht
+überdeckt werden.
+2
+
+25
+
+730.100
+
+Hochbauten
+
 6.1.b) Lager- und Abstellplätze
-§ 53.
+§ 53
 In ganz oder teilweise zum Wohnen bestimmten Zonen sind Lagerund Abstellplätze auf Freiflächen nur zulässig, soweit sie der Nutzung
 von Gebäuden auf demselben Grundstück dienen und keine öffentlichen und keine überwiegenden privaten Interessen beeinträchtigen.
 Sie dürfen keine als Gärten oder Grünflächen anzulegenden Grundstücksteile in Anspruch nehmen.
@@ -1247,17 +1275,17 @@ bleiben vorbehalten.
 1
 
 6.1.c) Unterirdische Bauten
-§ 54.
+§ 54
 Die über unterirdischen Bauten liegende Erdschicht darf die Höhe
 des natürlichen oder abgegrabenen Erdbodens nur übersteigen, wenn
 es die Gestaltung des Gartens oder der Grünfläche rechtfertigt.
 2
 Wenn nichts anderes vereinbart ist, muss ihr Mindestabstand zu
-Nachbargrenzen dem Mass entsprechen, um das sie die Höhe des natürlichen oder abgegrabenen Erdbodens übersteigt. 42)
+Nachbargrenzen dem Mass entsprechen, um das sie die Höhe des natürlichen oder abgegrabenen Erdbodens übersteigt. 54)
 1
 
 6.2. Vorgärten
-§ 55. 43)
+§ 55 55)
 Die zwischen der Bau- und der Strassenlinie liegende Grundstücksfläche ist als Garten oder Grünfläche anzulegen und vom öffentlichen
 Grund abzugrenzen, soweit sie nicht durch vorragende Bauteile, Zugänge und andere standortgebundene Bauten, Anlagen und Einrichtungen in Anspruch genommen wird.
 2
@@ -1271,22 +1299,22 @@ Bei einem Baulinienabstand von 18 m und mehr dürfen Aushängeschilder, Laternen
 höchstens aber 50 cm weiter als vorragende Bauteile über die Baulinie ragen.
 1
 
-42)
+54)
 
-43)
+55)
 
 § 54 Abs. 2 beigefügt durch GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
 Ratschlag Nr. 9230 , Kommissionsbericht Nr. 9422).
 § 55 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Rat schlag Nr. 9230 , Kommissionsbericht Nr. 9422 ).
 
-25
+26
+
+Bau- und Planungsgesetz
 
 730.100
 
-Hochbauten
-
 6.3. Vor Strassen- und Weglinien
-§ 56.
+§ 56
 Vor Strassen- und Weglinien können Bauten und Anlagen, die den
 Vorschriften über vorragende Bauteile nicht entsprechen, bewilligt
 werden:
@@ -1299,8 +1327,8 @@ Grundes, wenn ein Benutzungsrecht zugesichert ist.
 1
 
 6.4. Einfriedungen
-§ 57.
-Einfriedungen dürfen nicht höher als 2 m sein. 44)
+§ 57
+Einfriedungen dürfen nicht höher als 2 m sein. 56)
 Als Einfriedungen gelten auch Mauern.
 3
 Der Regierungsrat regelt, wie Einfriedungen zu verankern sind, wie
@@ -1309,7 +1337,7 @@ sie beschaffen sein dürfen und wie ihre Höhe zu messen ist.
 2
 
 7. Abschnitt: Gestaltung von Bauten und Anlagen
-§ 58.
+§ 58
 Bauten, Anlagen, Reklamen, Aufschriften und Bemalungen sind mit
 Bezug auf die Umgebung so zu gestalten, dass eine gute Gesamtwirkung entsteht.
 2
@@ -1322,21 +1350,21 @@ Durch Verordnung wird bestimmt, wo Fremdreklamen weitergehenden Beschränkungen 
 3. Kapitel: Bauweise und Ausstattung
 3.I. Sicherheit
 3.I.1. Grundsätze
-§ 59.
+§ 59
 1
 
 Bauten und Anlagen müssen sicher sein.
 
-44)
+56)
 
 § 57 Abs. 1 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
 Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
-26
-
-Bau- und Planungsgesetz
+27
 
 730.100
+
+Hochbauten
 
 Sie müssen so konzipiert, erstellt, ausgestattet, betrieben und unterhalten werden, dass Menschen keinen vermeidbaren Gefahren ausgesetzt werden.
 3
@@ -1348,7 +1376,7 @@ Nachbargrenzen durch Brandmauern abgeschlossen werden.
 2
 
 3.I.2. Sanierungen
-§ 60.
+§ 60
 Bauten und Anlagen, die dem für Neubauten geltenden Stand der Sicherheit nicht entsprechen, müssen saniert werden,
 a)
 wenn sie schwere Sicherheitsmängel aufweisen oder
@@ -1366,7 +1394,7 @@ Gemeinwesens gewährleisten soll.
 1
 
 3.II. Vermeidung von Störungen
-§ 61.
+§ 61
 Bauten und Bauteile sind so zu erstellen, dass sie die Benutzung des
 öffentlichen Grundes und der Nachbargrundstücke nicht behindern
 können.
@@ -1387,28 +1415,28 @@ Beim Bauen sind Vorkehren zum Schutz von Personen und Sachen
 vor vermeidbaren Einwirkungen zu treffen.
 1
 
-27
+28
+
+Bau- und Planungsgesetz
 
 730.100
 
-Hochbauten
-
 3.III. Behindertengerechtes Bauen
-§ 62.
+§ 62
 Bauten und Anlagen, die öffentlich zugänglich sind oder in denen
 Leistungen öffentlich angeboten werden sollen, müssen so erschlossen
 und eingerichtet werden, dass sie von Behinderten benutzt werden
-können, sofern dies gemäss den einschlägigen bundesrechtlichen Bestimmungen wirtschaftlich zumutbar ist. 45)
+können, sofern dies gemäss den einschlägigen bundesrechtlichen Bestimmungen wirtschaftlich zumutbar ist. 57)
 2
 Gebäude, die Wohnungen oder für Behinderte geeignete
 Arbeitsplätze enthalten, müssen einen für Behinderte geeigneten Zugang haben, sofern dies gemäss den einschlägigen bundesrechtlichen
 Bestimmungen wirtschaftlich zumutbar ist. Sie müssen so erstellt werden, dass sie ohne vermeidbare Umbauten den Bedürfnissen Behinderter angepasst werden können, soweit es ohne Nachteil möglich ist.
-Ausgenommen sind Einfamilienhäuser. 46)
+Ausgenommen sind Einfamilienhäuser. 58)
 3
 Der Regierungsrat bezeichnet eine Beratungsstelle für behindertengerechtes Bauen. Die Beratungsstelle kann Baueinsprache und Rekurs erheben.
 1
 
-§ 62a. 47)
+§ 62a 59)
 Eine behinderte Person kann für bestehende öffentlich zugängliche
 Bauten und Anlagen den Antrag auf Beseitigung einer baulichen Benachteiligung stellen, sofern sie dafür ein berechtigtes Bedürfnis nachweist. Zum Antrag berechtigt sind auch Organisationen, die gemäss
 ihrem statutarischen Zweck die Interessen von Behinderten vertreten
@@ -1438,19 +1466,18 @@ wenn die zu erwartenden Kosten der beantragten Massnahme den Maximalbetrag gemä
 2012; Geschätsnr. 10.0684).
 § 62 Abs. 2 in der Fassung des GRB vom 12. 9. 2012 (wirksam seit 28. 10.
 2012; Geschätsnr. 10.0684).
-47)
+59)
 § 62a eingefügt durch GRB vom 12. 9. 2012 (wirksam seit 28. 10. 2012; Ge schätsnr. 10.0684).
-45)
+57)
 
-46)
+58)
 
-28
-
-Bau- und Planungsgesetz
+29
 
 730.100
-
 d)
+
+Hochbauten
 
 wenn die beantragte Massnahme wirtschaftlich zumutbar ist,
 und
@@ -1478,7 +1505,8 @@ Person erheben, die geltend machen will, dass die in Frage stehende
 Benachteiligung auf andere Weise zu beseitigen sei.
 9
 Die Verfügung kann nach den allgemeinen Bestimmungen bei der
-Baurekurskommission angefochten werden. Neue Einwände sind ausgeschlossen, wenn sie bereits im Einspracheverfahren hätten vorgebracht werden können. Wer in einer Einigungsverhandlung eine Zustimmung erklärt hat, kann dagegen im Rekursverfahren keinen Einwand mehr erheben.
+Baurekurskommission angefochten werden. Neue Einwände sind ausgeschlossen, wenn sie bereits im Einspracheverfahren hätten vorgebracht werden können. Wer in einer Einigungsverhandlung eine Zustimmung erklärt hat, kann dagegen im Rekursverfahren keinen
+Einwand mehr erheben.
 10
 Soweit der Inhalt der Verfügung die Grundeigentümerschaft zur
 Realisierung einer baulichen Massnahme verpflichtet, sorgt die Baubewilligungsbehörde dafür, dass die Realisierung dieser Massnahme
@@ -1486,16 +1514,17 @@ innert angemessener Frist erfolgt. Soweit dazu die Durchführung eines Baubewill
 im Sinne des behindertengerechten Bauens auferlegt werden, die über
 den Gehalt der dem Verfahren zugrunde liegenden Verfügung hinausgehen.
 
-29
+3.IV. Belichtung und Lüftung
+
+30
+
+Bau- und Planungsgesetz
 
 730.100
 
-Hochbauten
-
-3.IV. Belichtung und Lüftung
 3.IV.1. Fenster
 IV.1.a) Mindestgrösse
-§ 63.
+§ 63
 Die Fensterfläche von Wohn- und Schlafzimmern sowie von Küchen
 und Wohnküchen darf nicht kleiner als ein Zehntel der Bodenfläche
 sein. In Dachgeschossen genügt ein Fünfzehntel.
@@ -1508,10 +1537,10 @@ Abweichende Vorschriften des Bundes bleiben vorbehalten.
 1
 
 IV.1b) Anrechenbare Flächen
-§ 64.
+§ 64
 Angerechnet werden Fenster mit einem Lichteinfallswinkel zur Horizontalen von höchstens 60°/360 in den Zonen 6 und 5 und 45°/360 in
 den anderen mit Ziffern bezeichneten Zonen. In Ecklagen und innerhalb des Blockrandbereichs wird seitliches Licht angerechnet, wenn es
-in einem Winkel von höchstens 30° vom Scheitelpunkt eines ausreichenden rechtwinklig zu einer Fensteröffnung angelegten Lichteinfallswinkels aus einfällt. 48)
+in einem Winkel von höchstens 30° vom Scheitelpunkt eines ausreichenden rechtwinklig zu einer Fensteröffnung angelegten Lichteinfallswinkels aus einfällt. 60)
 2
 Gegen eine Baulinie gerichtete Fensterflächen oberirdischer Geschosse werden auch angerechnet, wenn die Lichteinfallswinkel nicht
 eingehalten sind.
@@ -1526,27 +1555,26 @@ Dies ist im Grundbuch anzumerken.
 1
 
 IV.2. Lüftung
-§ 65.
+§ 65
 Zur Benutzung durch Menschen oder Tiere bestimmte Räume müssen genügend gelüftet werden können.
+2
+Wenn es zum Schutz von Menschen, Tieren oder Sachen nötig ist,
+sind Lüftungsanlagen einzubauen.
 1
 
-48)
+60)
 
 § 64 Abs. 1 Satz 2 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3.
 2005; Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
-30
-
-Bau- und Planungsgesetz
+31
 
 730.100
 
-Wenn es zum Schutz von Menschen, Tieren oder Sachen nötig ist,
-sind Lüftungsanlagen einzubauen.
-2
+Hochbauten
 
 IV.3. Raumhöhe
-§ 66. 49)
+§ 66 61)
 Zum dauernden Aufenthalt von Menschen bestimmte Räume müssen mindestens 2,5 m hoch sein. In den Zonen 2 und 2a genügen 2,3
 m.
 2
@@ -1554,14 +1582,14 @@ In abgeschrägten Räumen muss die Mindesthöhe über den zum Gehen oder Stehen 
 1
 
 3.V. Dämmung und Abdichtung
-§ 67.
+§ 67
 Gebäude sind den Anforderungen des Gesundheits- und des Umweltschutzes und einer sparsamen und rationellen Energienutzung
 entsprechend vor Kälte und Wärme, Feuchtigkeit und Lärm zu schützen.
 1
 
 3.VI. Ausstattung
 3.VI.1. Sanitäre Einrichtungen
-§ 68.
+§ 68
 Gebäude müssen die für ihre zweckentsprechende Verwendung nötigen sanitären Einrichtungen enthalten.
 2
 Tiefliegende Räume und Anlagen sind vor den Folgen des Rückstaus
@@ -1572,24 +1600,24 @@ taugen.
 1
 
 3.VI.2. Kochbereich
-§ 69.
+§ 69
 Wohnungen müssen einen Kochbereich mit Anschlüssen für Energie,
 Wasser und Abwasser enthalten.
 1
 
-49)
+61)
 
 § 66 Abs. 1 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
 Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
-31
+32
+
+Bau- und Planungsgesetz
 
 730.100
 
-Hochbauten
-
 3.VI.3. Abstellraum
-§ 70.
+§ 70
 Für Wohnungen muss Abstellraum zur Verfügung stehen, der 10 Prozent der Wohnfläche, mindestens jedoch 4 m² und höchstens 15 m²
 umfassen muss.
 2
@@ -1598,19 +1626,19 @@ entsprechend untergebracht und bereitgestellt werden können.
 1
 
 3.VI.4. Spiel- und Aufenthaltsflächen im Freien
-§ 71.
+§ 71
 Auf Grundstücken mit mehr als fünf für Familien geeigneten Wohnungen müssen alle Zugang zu einer Spiel- und Aufenthaltsfläche im
 Freien haben.
 1
 
 3.VI.5. Dachflächen
-§ 72.
+§ 72
 Ungenutzte Flachdächer sind mit einer Vegetationsschicht zu überdecken.
 1
 
 3.VI.6. Abstellplätze für Fahrzeuge
 VI.6.a) Velos, Mofas, Kinderwagen und Kinderfahrzeuge
-§ 73. 50)
+§ 73 62)
 Bei Neubauten, wesentlichen baulichen Änderungen oder Nutzungsänderungen sind die für die zweckentsprechende Verwendung erforderlichen Abstellplätze für Velos, Mofas, Kinderwagen und Kinderfahrzeuge zu erstellen, ausser es sprechen überwiegende Interessen
 dagegen.
 2
@@ -1621,20 +1649,20 @@ Die Details zu Anzahl, Lage, Zugänglichkeit und Ausrüstung der erforderlichen 
 Bei Neubauten, welche mehr als 4'000 m² Bruttogeschossfläche aufweisen, ist die VSS-Norm betreffend Bedarfsermittlung und Standortwahl von Veloparkierungsanlagen einzuhalten.
 1
 
-50)
+62)
 
 § 73 in der Fassung des GRB vom 17. 9. 2014 (wirksam seit 2. 11. 2014; Geschäftsnr. 13.1835).
 
-32
-
-Bau- und Planungsgesetz
+33
 
 730.100
 
-3.VI.6.b) Autos
-§ 74.
+Hochbauten
 
-51)
+3.VI.6.b) Autos
+§ 74
+
+63)
 
 Die zulässige Zahl der Abstellplätze für Personenwagen ist durch
 Verordnung zu bestimmen. Die Regelung hat zu berücksichtigen:
@@ -1654,7 +1682,7 @@ hinweisen.
 1
 
 3.VI.6.c) Lage
-§ 75. 52)
+§ 75 64)
 Die Abstellplätze müssen auf demselben Grundstück wie die Bauten
 und Anlagen oder in ihrer Nähe liegen.
 2
@@ -1666,20 +1694,20 @@ werden. Dies ist im Grundbuch anzumerken.
 § 74: Abs. 1 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
 Ratschlag Nr. 9230 , Kommissionsbericht Nr. 9422); Abs. 3 beigefügt durch
 denselben GRB.
-52)
+64)
 § 75 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Rat schlag Nr. 9230 , Kommissionsbericht Nr. 9422 ).
-51)
+63)
 
-33
+34
+
+Bau- und Planungsgesetz
 
 730.100
 
-Hochbauten
-
-3.VI.7. Fahrtenmodell 53)
+3.VI.7. Fahrtenmodell 65)
 3.VI.7a) Festlegung einer Jahresfahrtenzahl bei
 verkehrsintensiven Einrichtungen
-§ 75 a. 54)
+§ 75 a 66)
 Für verkehrsintensive Einrichtungen sind die zulässige Zahl der Abstellplätze für Personenwagen und die Zahl der pro Jahr zulässigen
 Fahrten festzulegen.
 2
@@ -1695,13 +1723,13 @@ die Lärmbelastung.
 1
 
 3.VI.7b) Berichterstattung
-§ 75 b. 55)
+§ 75 b 67)
 Der Eigentümer hat dem zuständigen Departement jährlich über die
 ausgelösten Fahrten Bericht zu erstatten.
 1
 
 3.VI.7c) Überschreitung der Jahresfahrtenzahl
-§ 75 c. 56)
+§ 75 c 68)
 Bei erstmaliger Überschreitung der bewilligten Fahrtenzahl werden
 eine Sockelabgabe von CHF 25 pro bewilligten Abstellplatz sowie
 eine Abgabe von CHF 3.50 pro überzählige Fahrt erhoben. Bei der
@@ -1711,19 +1739,19 @@ um ein Viertel, respektive um die Hälfte. Bei der vierten Überschreitung in Fo
 
 Ziff. 7 eingefügt durch GRB vom 3. 2. 2010 (wirksam seit 21. 3. 2010; Ratschlag Nr. 08.1544.01 ).
 § 75a eingefügt durch GRB vom 3. 2. 2010 (wirksam seit 21. 3. 2010; Ratschlag Nr. 08.1544.01 ).
-55)
+67)
 § 75b eingefügt durch GRB vom 3. 2. 2010 (wirksam seit 21. 3. 2010; Rat schlag Nr. 08.1544.01 ).
-56)
+68)
 § 75c eingefügt durch GRB vom 3. 2. 2010 (wirksam seit 21. 3. 2010; Rat schlag Nr. 08.1544.01).
-53)
+65)
 
-54)
+66)
 
-34
-
-Bau- und Planungsgesetz
+35
 
 730.100
+
+Hochbauten
 
 Bei Überschreitung der bewilligten Fahrtenzahl im ersten Betriebsjahr kann auf die Erhebung der Abgaben vorläufig verzichtet werden.
 Der Verzicht wird endgültig mit Einhaltung der bewilligten Fahrtenzahl im zweiten Betriebsjahr. Bei Überschreitung der bewilligten
@@ -1738,7 +1766,7 @@ Grundstück nach sechs Monaten die Hand ändert.
 2
 
 3.VII. Kennzeichnung der Gebäude
-§ 76.
+§ 76
 Jedes Gebäude wird mit einer Adresse bestehend aus einem
 Strassennamen und einer Hausnummer bezeichnet.
 2
@@ -1751,7 +1779,7 @@ Die Gebäude sind einheitlich zu kennzeichnen.
 4. Kapitel: Abweichungen
 4.I. Bestandesschutz
 4.I.1. Grundsatz
-§ 77.
+§ 77
 Rechtmässig erstellte Bauten und Anlagen sind in ihrem Bestand geschützt.
 2
 Sie dürfen unterhalten und wie bisher genutzt werden, auch wenn sie
@@ -1763,14 +1791,14 @@ in einer Bauzone liegen und wenn dadurch nicht stärker vom geltenden Recht abge
 Die Änderungen müssen den Vorschriften entsprechen, die ohne Beeinträchtigung des Besitzstandes eingehalten werden können.
 1
 
-35
+36
+
+Bau- und Planungsgesetz
 
 730.100
 
-Hochbauten
-
 4.I.2. Zusätzliche Dämmung
-§ 78. 57)
+§ 78 69)
 Strassen- und Weglinien, Baulinien und Baugrenzen sowie Begrenzungen der Höhe, der Tiefe und der Länge von Gebäuden dürfen zur
 Wärme- oder Schalldämmung bestehender Gebäude überschritten
 werden,
@@ -1787,7 +1815,7 @@ nicht erhoben.
 1
 
 4.I.3. Beschränkungen
-§ 79.
+§ 79
 Widersprechen die Bauten und Anlagen Nutzungsplänen, die zur
 Enteignung berechtigen, besteht kein Anspruch auf Entschädigung
 des durch die Veränderungen geschaffenen Mehrwerts. Erweiterungen
@@ -1795,30 +1823,31 @@ können nur als Provisorien bis zur Übertragung des Besitzes auf das
 zur Enteignung berechtigte Gemeinwesen oder Unternehmen bewilligt werden. Die Beschränkungen sind vor Baubeginn im Grundbuch
 anzumerken.
 2
-Der Bestandesschutz nicht mehr zonenkonformer Bauten und Anlagen ausserhalb der Bauzonen richtet sich nach Bundesrecht. 58)
+Der Bestandesschutz nicht mehr zonenkonformer Bauten und Anlagen ausserhalb der Bauzonen richtet sich nach Bundesrecht. 70)
 3
 Die Besitzstandgarantie entbindet nicht von gesetzlichen Unterhalts-, Anpassungs- und Sanierungspflichten und schützt nicht vor
 Enteignung, Bodenordnungsmassnahmen und allgemein verbindlichen Nutzungsbeschränkungen.
 1
 
-57)
+4.II. Ausnahmen
+4.II.1. Ausnahmebewilligungen
 
-58)
+69)
+
+70)
 
 § 78 in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 1. 3. 2009; Rat schlag Nr. 08.0999.01, Kommissionsbericht Nr. 08. 0999.02).
 § 79 Abs. 2 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
 Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
-36
-
-Bau- und Planungsgesetz
+37
 
 730.100
 
-4.II. Ausnahmen
-4.II.1. Ausnahmebewilligungen
+Hochbauten
+
 4.II.1.a) Grundsatz
-§ 80.
+§ 80
 Das zuständige Departement kann auf Gesuch Abweichungen von
 Bauvorschriften zulassen, wenn wichtige Gründe dafür sprechen und
 wenn die öffentlichen Interessen und wesentliche nachbarliche Interessen gewahrt werden.
@@ -1830,7 +1859,7 @@ die Verweigerung der Zustimmung kann Rekurs bei der Baurekurskommission erhoben 
 1
 
 4.II.1b) Einschränkungen
-§ 81. 59)
+§ 81 71)
 Grössere Geschossflächen oder Ausnutzungsziffern dürfen nur bewilligt werden,
 a)
 zur Vermehrung der unterirdischen Nutzung;
@@ -1848,30 +1877,29 @@ wenn der Heizwärmebedarf bei der Sanierung einer bestehenden Baute die kantonal
 2
 Grössere Gebäudehöhen dürfen nur bewilligt werden, um grössere
 Höhen von Geschossen zu ermöglichen, die ohne Ausnahmebewilligung errichtet werden könnten.
+3
+Von den Vorschriften über die Art und das Mass der Grundstücksnutzung abweichende Provisorien dürfen nur aus besonderem Anlass
+errichtet werden. Sie dürfen nicht länger bestehen bleiben als es der
+Zweck des Anlasses erfordert.
+4
+Für die Errichtung oder die Zweckänderung von Bauten und Anlagen ausserhalb der Bauzonen müssen die bundesrechtlichen Voraussetzungen erfüllt sein.
 1
 
-59)
+71)
 
 § 81: Abs. 1 lit. d und e beigefügt durch GRB vom 14. 1. 2009 (wirksam seit 1.
 3. 2009; Ratschlag Nr. 08.0999.01 , Kommissionsbericht Nr. 08. 0999.02 ); Abs.
 4 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Ratschlag
 Nr. 9230 , Kommissionsbericht Nr. 9422 ).
 
-37
+38
+
+Bau- und Planungsgesetz
 
 730.100
 
-Hochbauten
-
-Von den Vorschriften über die Art und das Mass der Grundstücksnutzung abweichende Provisorien dürfen nur aus besonderem Anlass
-errichtet werden. Sie dürfen nicht länger bestehen bleiben als es der
-Zweck des Anlasses erfordert.
-4
-Für die Errichtung oder die Zweckänderung von Bauten und Anlagen ausserhalb der Bauzonen müssen die bundesrechtlichen Voraussetzungen erfüllt sein.
-3
-
 4.II.1.c) Nebenbestimmungen
-§ 82.
+§ 82
 Zur Wahrung öffentlicher oder nachbarlicher Interessen können
 Ausnahmebewilligungen befristet, auf Widerruf, unter Bedingungen
 oder mit Auflagen erteilt werden.
@@ -1884,7 +1912,7 @@ werden, können angemerkt werden.
 1
 
 4.II.2. Ausnahmeverbote
-§ 83.
+§ 83
 Vorschriftsgemässen Bauvorhaben kann die Bewilligung verweigert
 werden,
 a)
@@ -1896,26 +1924,25 @@ ist.
 
 5. Kapitel: Vollzug
 5.Kapitel.I. Zuständigkeit
-§ 84.
+§ 84
 Der Vollzug der Bauvorschriften ist Sache des Kantons.
 Der Regierungsrat kann Vollzugsaufgaben den Gemeinden übertragen, wenn sie darum ersuchen.
 3
 Er kann die Vollzugsorgane ermächtigen, Prüfungs-, Überwachungsund Beratungsaufgaben Dritten zu übertragen.
+4
+Baubegehren für Vorhaben in einer Landgemeinde sind dem
+Gemeinderat zur Stellungnahme vorzulegen.
 1
 2
 
-38
-
-Bau- und Planungsgesetz
+39
 
 730.100
 
-Baubegehren für Vorhaben in einer Landgemeinde sind dem
-Gemeinderat zur Stellungnahme vorzulegen.
-4
+Hochbauten
 
 5.Kapitel.II. Art und Umfang
-§ 85.
+§ 85
 Der Regierungsrat bestimmt, wie die Bauvorschriften zu vollziehen
 sind.
 2
@@ -1926,7 +1953,7 @@ Rechtsschutz nicht beschränkt wird.
 1
 
 5.Kapitel.III. Koordination
-§ 86.
+§ 86
 Ist ein Bauvorhaben von mehreren Behörden zu prüfen, sind die
 Entscheide aufeinander abzustimmen.
 2
@@ -1938,7 +1965,7 @@ Entscheide vorsehen, die für die Zulässigkeit des Vorhabens nicht wesentlich s
 1
 
 5.Kapitel.IV. Behandlungsdauer
-§ 87.
+§ 87
 Über Baubegehren und Einsprachen entscheidet die Baubewilligungsbehörde in der Regel innerhalb von drei Monaten.
 2
 Über komplizierte Bauvorhaben, insbesondere solche mit Umweltverträglichkeitsprüfung, entscheidet die Baubewilligungsbehörde in
@@ -1947,24 +1974,23 @@ der Regel spätestens ein Jahr nach Einreichung des Baubegehrens.
 
 5.Kapitel.V. Befugnisse der Vollzugsorgane
 5.Kapitel.V.1. Kontrollen
-§ 88.
+§ 88
 Soweit es zum Vollzug der Bauvorschriften nötig ist, haben die Berechtigten den Vollzugsorganen und ihren Beauftragten das Betreten
 von Grundstücken und Räumen zu gestatten.
-1
-
-39
-
-730.100
-
-Hochbauten
-
+2
 Wenn es zur Feststellung wichtiger rechtserheblicher Tatsachen nötig
 ist, können die Vollzugsorgane und ihre Beauftragten Grundstücke
 und Räume auch ohne Wissen oder gegen den Willen der Berechtigten betreten und dazu polizeiliche Hilfe in Anspruch nehmen.
-2
+1
+
+40
+
+Bau- und Planungsgesetz
+
+730.100
 
 5.Kapitel.V.2. Abwehrmassnahmen
-§ 89.
+§ 89
 Das zuständige Vollzugsorgan verfügt die Einstellung der Bauarbeiten,
 a)
 wenn für das Vorhaben nötige Bewilligungen fehlen;
@@ -1984,7 +2010,7 @@ sofort vollstreckbar. Das zuständige Vollzugsorgan kann die Vollstrekung aufsch
 1
 
 5.Kapitel.V.3. Ersatzvornahme
-§ 90.
+§ 90
 Die Vollzugsorgane können Leistungen auf Kosten der säumigen
 oder verhinderten Pflichtigen erbringen oder durch Dritte erbringen
 lassen.
@@ -1997,20 +2023,24 @@ Ersatzvornahme durch ein der Handänderungssteuer unterliegendes
 Rechtsgeschäft veräussert wird.
 1
 
-40
-
-Bau- und Planungsgesetz
-
-730.100
-
 5.Kapitel.VI. Rechtspflege
 5.Kapitel.VI.1. Baueinsprache
-§ 91.
+§ 91
+1
+
 Baueinsprache kann erheben,
 a)
 wer durch das Baubegehren berührt ist und ein schutzwürdiges Interesse daran hat, dass es abgewiesen oder geändert
 wird;
+
+41
+
+730.100
+
+Hochbauten
+
 b)
+
 wer durch eine besondere Vorschrift zum Rekurs ermächtigt
 ist.
 2
@@ -2020,10 +2050,9 @@ Einspracheverfahren werden durch öffentliche Anzeige eingeleitet.
 Während der Einsprachefrist ist durch Hinweise im Gelände wie
 Schilder oder Profile auf das Bauvorhaben aufmerksam zu machen.
 Die Verordnung bestimmt die Einzelheiten und die Ausnahmen.
-1
 
 5.Kapitel.VI.2. Baurekurs
-§ 92.
+§ 92
 Verfügungen, die sich auf die Bauvorschriften stützen, können nach
 den allgemeinen Bestimmungen bei der Baurekurskommission angefochten werden.
 2
@@ -2033,21 +2062,15 @@ Neue Einwände sind ausgeschlossen, wenn sie bereits im Einspracheverfahren hät
 2. Teil: Planung, Bodenordnung, Erschliessung
 6. Kapitel: Planung
 6.1. Abschnitt: Grundsätze
-§ 93.
+§ 93
 Die in diesem Gesetz umschriebenen Planungsaufgaben sind nach
 den vom Bund festgelegten Grundsätzen der Raumplanung zu erfüllen.
 2
 Insbesondere haben sich alle Planungen und die Projektierung öffentlicher Bauten und Anlagen nach den Zielen und den Planungsgrundsätzen des Bundesgesetzes über die Raumplanung zu richten.
 1
 
-41
-
-730.100
-
-Hochbauten
-
 6.2. Abschnitt: Richtplanung
-§ 94.
+§ 94
 Der Regierungsrat erlässt den kantonalen Richtplan.
 Regierungsrat und Gemeindebehörden können weitere Richtpläne
 erlassen. Die Vorschriften des Bundesrechts über die Verbindlichkeit
@@ -2058,10 +2081,16 @@ verbindlich, wenn sie der Regierungsrat genehmigt hat.
 1
 2
 
+42
+
+Bau- und Planungsgesetz
+
+730.100
+
 6.3. Abschnitt: Nutzungsplanung
 3.A. Pläne
 3.A.I. Zonenpläne
-§ 95.
+§ 95
 Durch Zonenpläne werden festgelegt:
 1.
 Baugebiete und Gebiete ausserhalb der Bauzonen.
@@ -2087,17 +2116,10 @@ die dazu gehörenden Vorschriften erlassen.
 3.A.II. Linienpläne
 3.A.II.1. Strassen-, Weg- und Baulinien
 A.II.1.a) Definitionen
-§ 96.
+§ 96
 Strassenlinien bezeichnen die Grenzen der für Autos offenen
 Strassen; Weglinien die Grenzen von Verkehrswegen, die nicht für Autos bestimmt sind.
-1
-
-42
-
-Bau- und Planungsgesetz
-
-730.100
-
+2
 Strassen- und Weglinien können bezeichnen:
 a)
 Grundstücke oder Grundstücksteile, die erst abgetreten werden müssen, wenn die darauf stehenden Bauten und Anlagen
@@ -2108,10 +2130,16 @@ Teile öffentlicher Strassen oder Wege auf Grundstücken unter Arkaden (Arkadenl
 Baulinien bestimmen, wo die Fluchten von Randbebauungen an
 Strassen und an den zur Grundstückserschliessung bestimmten Wegen
 zu verlaufen haben.
-2
+1
 
-A.II.1.b) Erschliessungsplan 60)
-§ 97. 61)
+43
+
+730.100
+
+Hochbauten
+
+A.II.1.b) Erschliessungsplan 72)
+§ 97 73)
 Strassen-, Weg- und Baulinien müssen auf einem Erschliessungsplan
 beruhen.
 2
@@ -2143,7 +2171,7 @@ und über die Nutzung von Vorgärten
 1
 
 A.II.1.c) Projektierungsvorschriften
-§ 98.
+§ 98
 Der Erschliessungsplan muss auf den zu erwartenden Gebrauch der
 Strasse oder des Weges abgestimmt sein.
 2
@@ -2155,37 +2183,42 @@ Strassen und Wege mit Fussgängerverkehr behindertengerecht
 projektiert werden.
 1
 
-60)
+3.A.II.2. Baugrenzen 74)
+§ 99 75)
+1
 
-61)
-
-Titel b in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Rat schlag Nr. 9230 , Kommissionsbericht Nr. 9422).
-§ 97: Abs. 1 und Abs. 3 Ziff. 2 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Ratschlag Nr. 9230 , Kommissionsbericht Nr. 9422).
-
-43
-
-730.100
-
-Hochbauten
-
-3.A.II.2. Baugrenzen 62)
-§ 99. 63)
 Baugrenzen bezeichnen
 a)
 den kleinsten zulässigen Abstand der Gebäude von anderen
 Bauten und Anlagen oder Flächen mit anderer Nutzung,
+
+Titel b in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Rat schlag Nr. 9230 , Kommissionsbericht Nr. 9422).
+§ 97: Abs. 1 und Abs. 3 Ziff. 2 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Ratschlag Nr. 9230 , Kommissionsbericht Nr. 9422).
+74)
+2. Titel in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Ratschlag Nr. 9230 , Kommissionsbericht Nr. 9422).
+75)
+§ 99 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Rat schlag Nr. 9230 , Kommissionsbericht Nr. 9422). ).
+72)
+
+73)
+
+44
+
+Bau- und Planungsgesetz
+
+730.100
+
 b)
 Flächen, die nicht überbaut werden dürfen.
-2
 Baugrenzen gehen den Abstandsvorschriften vor.
 3
 Wenn in den Nutzungsplänen nichts anderes bestimmt ist, gelten
 Baugrenzen nur für oberirdische Gebäude und Gebäudeteile. Sie dürfen durch Dachvorsprünge, Fallrohre, Fensterläden, Fenstergitter, Gesimse und andere Bauteile überschritten werden, die ausschliesslich
 der Ausstattung oder Verzierung der Fassaden dienen.
-1
+2
 
 3.A.III. Leitungspläne
-§ 100.
+§ 100
 Leitungspläne bezeichnen Teile öffentlicher Leitungsnetze auf
 Grundstücken.
 2
@@ -2196,9 +2229,9 @@ Grundstücke durch Anschlussleitungen.
 1
 
 3.A.IV. Bebauungspläne
-§ 101.
+§ 101
 
-64)
+76)
 
 Bebauungspläne sollen in begrenzten Gebieten bessere Bebauungen
 gewährleisten als die baurechtliche Grundordnung oder die Koordination der Nutzungsplanung erleichtern. Sie gehen allgemeineren Regelungen vor.
@@ -2214,24 +2247,7 @@ die Lage, die Grösse, die Form und die Gestaltung von
 Grundstücken, Bauten und Freiflächen;
 d)
 die Erschliessung;
-1
-
-2. Titel in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Ratschlag Nr. 9230 , Kommissionsbericht Nr. 9422).
-§ 99 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Rat schlag Nr. 9230 , Kommissionsbericht Nr. 9422). ).
-64)
-§ 101 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Rat schlag Nr. 9230)., Kommissionsbericht Nr. 9422).).
-62)
-
-63)
-
-44
-
-Bau- und Planungsgesetz
-
-730.100
-
 e)
-
 die Ausstattung mit anderen Infrastrukturanlagen wie Sportund Freizeitanlagen, Versammlungsräumen, Schulen, Läden
 und Verwaltungsgebäuden;
 f)
@@ -2245,7 +2261,20 @@ i)
 Landschafts- und Ortsbilder, geschichtliche Stätten sowie Natur- und Kulturdenkmäler, die erhalten werden müssen;
 j)
 die Gestaltung von Strassenräumen;
+1
+
+76)
+
+§ 101 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Rat schlag Nr. 9230)., Kommissionsbericht Nr. 9422).).
+
+45
+
+730.100
+
+Hochbauten
+
 k)
+
 den Zweck oder wesentliche Eigenschaften des Planes, von
 denen Pläne unterer Stufen und Verfügungen nicht abweichen dürfen.
 3
@@ -2254,7 +2283,7 @@ ergänzende Bestimmungen über das Mass der baulichen Nutzung
 oder die Bebauung zu erlassen hat.
 
 3.A.V. Nutzungsüberlagerungen
-§ 102.
+§ 102
 Nutzungspläne können sich überlagernde Nutzungen derselben Fläche vorsehen.
 2
 Wird eine solche Fläche enteignet, können die Enteigneten bis zum
@@ -2264,7 +2293,7 @@ des Zwecks entbehrlichen Rechte zurückübertragen werden. Vorbehalten bleibt di
 
 3.B. Zuständigkeiten
 3.B.1. Gemeinden
-§ 103.
+§ 103
 Die Ortsplanung ist Sache der Gemeinden. Für die Einwohnergemeinde Basel handelt der Kanton.
 2
 Die Gemeinden sind verpflichtet, die erforderlichen Zonen- und
@@ -2273,26 +2302,27 @@ Erschliessungspläne festzusetzen.
 Sie können weitere Nutzungspläne festsetzen.
 1
 
-45
+3.B.2. Kanton
+§ 104
+Der Kanton ist für die Planung seiner öffentlichen Werke zuständig.
+Er setzt die dazu nötigen Nutzungspläne fest.
+1
+
+46
+
+Bau- und Planungsgesetz
 
 730.100
 
-Hochbauten
-
-3.B.2. Kanton
-§ 104.
-Der Kanton ist für die Planung seiner öffentlichen Werke zuständig.
-Er setzt die dazu nötigen Nutzungspläne fest.
-2
 Im Hinblick auf die Erfüllung öffentlicher Aufgaben, für die nicht
 der Kanton selbst oder eine seiner Gemeinden, sondern Dritte, namentlich der Bund oder eine private Trägerschaft, zuständig sind,
 kann der Kanton die dazu nötigen Nutzungspläne festsetzen, wenn es
 seine oder übergeordnete Interessen rechtfertigen. Die Genehmigungsbehörde hebt diese Nutzungspläne wieder auf, wenn die
-Gemeinden den kantonalen oder übergeordneten Interessen entsprechende Nutzungspläne festgesetzt haben. 65)
-1
+Gemeinden den kantonalen oder übergeordneten Interessen entsprechende Nutzungspläne festgesetzt haben. 77)
+2
 
 3.B.3. Legislative
-§ 105.
+§ 105
 Soweit nicht der Regierungsrat oder der Gemeinderat zuständig ist,
 beschliesst der Grosse Rat, die Gemeindeversammlung oder das
 Gemeindeparlament über
@@ -2300,15 +2330,15 @@ a)
 Zonenpläne;
 b)
 Bebauungspläne;
-c) 66) Baugrenzen;
-d) 67) Spezielle Nutzungsvorschriften auf Zonen für Freiraumnutzungen.
+c) 78) Baugrenzen;
+d) 79) Spezielle Nutzungsvorschriften auf Zonen für Freiraumnutzungen.
 2
 Der Grosse Rat, die Gemeindeversammlung und das Gemeindeparlament können Teile ihrer Planungskompetenzen dem Regierungsrat
 oder dem Gemeinderat delegieren.
 1
 
 3.B.4. Exekutive
-§ 106. 68)
+§ 106 80)
 1
 
 Der Regierungsrat oder der Gemeinderat beschliesst über
@@ -2318,34 +2348,34 @@ b)
 Baugrenzen an Strassen und Wegen;
 c)
 Leitungspläne;
-
-§ 104 Abs. 2 beigefügt durch GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
-Ratschlag Nr. 9230)., Kommissionsbericht Nr. 9422).).
-§ 105 Abs. 1 lit. c in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3.
-2005; Ratschlag Nr. 9230). , Kommissionsbericht Nr. 9422). ).
-67)
-§ 105 Abs. 1 lit. d beigefügt durch Ziff. XIV des GRB vom 15. 1. 2014 (wirksam seit 2. 3. 2014; Geschäftsnr. 12.0740).
-68)
-§ 106 Abs. 1 lit. b und e in der Fassung des GRB vom 20. 1. 2005 (wirksam
-seit 6. 3. 2005; Ratschlag Nr. 9230). , Kommissionsbericht Nr. 9422). ).
-65)
-
-66)
-
-46
-
-Bau- und Planungsgesetz
-
-730.100
-
 d)
-
 von den Nutzungsberechtigten einstimmig beantragte Änderungen von Zonenplänen, durch die das Baugebiet nicht vergrössert wird und gegen die keine zulässigen Einsprachen erhoben werden;
 e)
 Bebauungspläne, die weniger als 4000 m2 Grundstücksfläche
 umfassen und das von diesem Gesetz festgelegte Mass der
 baulichen Nutzung nicht vergrössern;
+
+§ 104 Abs. 2 beigefügt durch GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
+Ratschlag Nr. 9230)., Kommissionsbericht Nr. 9422).).
+§ 105 Abs. 1 lit. c in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3.
+2005; Ratschlag Nr. 9230). , Kommissionsbericht Nr. 9422). ).
+79)
+§ 105 Abs. 1 lit. d beigefügt durch Ziff. XIV des GRB vom 15. 1. 2014 (wirksam seit 2. 3. 2014; Geschäftsnr. 12.0740).
+80)
+§ 106 Abs. 1 lit. b und e in der Fassung des GRB vom 20. 1. 2005 (wirksam
+seit 6. 3. 2005; Ratschlag Nr. 9230). , Kommissionsbericht Nr. 9422). ).
+77)
+
+78)
+
+47
+
+730.100
+
+Hochbauten
+
 f)
+
 Ergänzungen und Änderungen von Bebauungsplänen des
 Grossen Rates, der Gemeindeversammlung oder des
 Gemeindeparlaments, für die er sachlich zuständig ist und die
@@ -2360,7 +2390,7 @@ Die Festsetzung von mehr als 20 m auseinanderliegenden Strassenlinien ist nur mi
 wenn der Abstand herabgesetzt wird.
 
 3.B.5. Planungskoordination
-§ 107.
+§ 107
 Kanton und Gemeinden stimmen ihre Planungen aufeinander ab.
 Kanton und Gemeinden suchen die Zusammenarbeit mit dem Bund
 und mit den Planungsträgern benachbarter Gebiete.
@@ -2373,31 +2403,32 @@ Teile beschränkt werden.
 
 6.C. Planungsverfahren
 6.C.I. Vorprüfung
-§ 108.
+§ 108
 Entwürfe von Zonen-, Linien- und Bebauungsplänen der Landgemeinden sind der kantonalen Fachstelle für Raumplanung vor der öffentlichen Auflage zur Vorprüfung vorzulegen.
 2
 Bei geringfügigen Änderungen, die nicht von allgemeinem Interesse
 sind, kann die Vorprüfung unterbleiben.
 3
-Das Ergebnis der Vorprüfung ist für die Gemeinde und die Genehmigungsbehörde unverbindlich. 69)
+Das Ergebnis der Vorprüfung ist für die Gemeinde und die Genehmigungsbehörde unverbindlich. 81)
 1
 
-69)
+6.C.II. Planauflage
+§ 109
+Planentwürfe und die dazu gehörenden Berichte und Erläuterungen
+sind während mindestens 30 Tagen öffentlich aufzulegen.
+1
+
+81)
 
 § 108 Abs. 3 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
 Ratschlag Nr. 9230)., KommissionsberichtNr. 9422).).
 
-47
+48
+
+Bau- und Planungsgesetz
 
 730.100
 
-Hochbauten
-
-6.C.II. Planauflage
-§ 109.
-Planentwürfe und die dazu gehörenden Berichte und Erläuterungen
-sind während mindestens 30 Tagen öffentlich aufzulegen.
-2
 Schwer verständliche Pläne sind durch Hilfsmittel wie Aussteckungen und Profile oder Modelle zu veranschaulichen.
 3
 Das Planauflageverfahren wird durch öffentliche Anzeige eingeleitet.
@@ -2407,11 +2438,11 @@ Anregungen einzureichen.
 Wer Eigentum an Grundstücken hat, die in Anspruch genommen
 oder anders nutzbar werden sollen, wird durch eine schriftliche Mitteilung auf die Planauflage aufmerksam gemacht. Die Zustellung der
 Mitteilung muss nicht nachgewiesen werden.
-1
+2
 
 6.C.III. Einsprachen und Anregungen
 C.III.1. Legitimation
-§ 110.
+§ 110
 Gegen Planentwürfe kann bis zum Ende der öffentlichen Auflage
 Einsprache erhoben werden.
 2
@@ -2428,33 +2459,35 @@ Wer nicht zur Einsprache berechtigt ist, kann Änderungen anregen.
 1
 
 C.II.2. Behandlung
-§ 111.
+§ 111
 Die planende Behörde prüft die Einsprachen und Anregungen und
 ändert die Entwürfe allenfalls ab. Sie unterrichtet die für die Antragstellung oder die Planfestsetzung zuständige Behörde über das Ergebnis und beantragt ihr die nötigen Entscheide.
 2
 Wesentlich geänderte Planentwürfe sind erneut aufzulegen. Einsprache kann erheben, wer von den Änderungen berührt wird.
 1
 
-48
+C.IV. Eröffnung
+§ 112
+1
 
-Bau- und Planungsgesetz
+Planfestsetzungsbeschlüsse sind zu publizieren.
+
+49
 
 730.100
 
-C.IV. Eröffnung
-§ 112.
-Planfestsetzungsbeschlüsse sind zu publizieren.
+Hochbauten
+
 Wer Eigentum an Grundstücken hat, die nach den Planentwürfen in
 Anspruch genommen oder anders nutzbar werden sollten, wird durch
 eine schriftliche Mitteilung auf die Planfestsetzung aufmerksam gemacht. Die Zustellung der Mitteilung muss nicht nachgewiesen werden.
 3
 Einspracheentscheide sind durch Zustellung zu eröffnen. Die Verordnung kann bei Masseneinsprachen und für andere besondere Fälle
 andere Arten der Eröffnung vorsehen.
-1
 2
 
 C.V. Rekurs
-§ 113.
+§ 113
 Gegen Verfügungen und Entscheide im Planfestsetzungsverfahren
 kann nach den allgemeinen Bestimmungen Rekurs erhoben werden.
 2
@@ -2468,7 +2501,7 @@ Neue Einwände sind ausgeschlossen, wenn sie bereits im Einspracheverfahren hät
 
 C.VI. Genehmigungsverfahren
 VI.1. Zuständigkeit
-§ 114. 70)
+§ 114 82)
 Zonen-, Linien- und Bebauungspläne der Landgemeinden sind dem
 für die Raumplanung zuständigen Departement zur Genehmigung
 vorzulegen.
@@ -2478,26 +2511,27 @@ Das Departement genehmigt die Pläne, wenn sie nach seiner Beurteilung rechtmäs
 Über die Genehmigung kann auch entschieden werden, wenn Rekurse gegen den Planfestsetzungsbeschluss hängig sind.
 1
 
-70)
+VI.2. Bekanntgabe
+§ 115
+Die Gemeinde eröffnet den Entscheid nach den für Planfestsetzungsbeschlüsse geltenden Vorschriften. Wenn die Genehmigung erteilt worden ist, genügt die Publikation.
+1
+
+82)
 
 § 114 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005; Ratschlag Nr. 9230)., Kommissionsbericht Nr. 9422).).
 
-49
+50
+
+Bau- und Planungsgesetz
 
 730.100
 
-Hochbauten
-
-VI.2. Bekanntgabe
-§ 115.
-Die Gemeinde eröffnet den Entscheid nach den für Planfestsetzungsbeschlüsse geltenden Vorschriften. Wenn die Genehmigung erteilt worden ist, genügt die Publikation.
-2
 Gegen die Verweigerung der Genehmigung kann nach den allgemeinen Bestimmungen Rekurs erhoben werden. Die Gemeinden sind rekursberechtigt.
-1
+2
 
 6.D. Planungszonen
 D.1. Voraussetzungen
-§ 116.
+§ 116
 Der Regierungsrat oder der Gemeinderat kann unter den vom Bundesrecht festgelegten Voraussetzungen Planungszonen bestimmen.
 2
 Planungszonen werden auch durch die öffentliche Auflage der Entwürfe von Nutzungsplänen begründet.
@@ -2509,7 +2543,7 @@ sie widerrufen werden können.
 1
 
 D.2. Geltungsdauer
-§ 117.
+§ 117
 Planungszonen werden mit ihrer Bekanntmachung wirksam. Ihre
 Geltungsdauer ist auf höchstens fünf Jahre zu befristen.
 2
@@ -2520,14 +2554,8 @@ kann, kann die Geltungsdauer auf höchstens acht Jahre verlängert
 werden.
 1
 
-50
-
-Bau- und Planungsgesetz
-
-730.100
-
 D.3. Verfahren
-§ 118.
+§ 118
 Für die öffentliche Auflage und die Anfechtung von Planungszonen
 gelten die Vorschriften über die Nutzungsplanung.
 2
@@ -2541,8 +2569,14 @@ Die Anzeige ist Grundlage für die Anmerkung der Planungszone im
 Grundbuch.
 1
 
+51
+
+730.100
+
+Hochbauten
+
 3.4. Abschnitt: Öffentlichkeit der Pläne
-§ 119.
+§ 119
 Raumpläne sind zu publizieren oder zur Einsicht bereitzuhalten.
 Pläne öffentlicher Versorgungsanlagen und von Kanalisationen sind
 auf Verlangen zur Einsicht vorzulegen, soweit dies zur Erstellung von
@@ -2559,40 +2593,45 @@ Linien und in Leitungsplänen festgelegte Teile öffentlicher Leitungsnetze auf 
 3.5. Abschnitt: Ausgleich, Entschädigung, Heimschlag
 5.Abschnitt: 1. Mehrwertabgaben
 3.5.1.a) Zweck
-§ 120.
+§ 120
 Mehrwertabgaben gelten die Vorteile ab, die entstehen, wenn die zulässige Geschossfläche durch Änderung der Zoneneinteilung oder der
 Zonenvorschriften, durch einen Bebauungsplan oder durch eine Bewilligung vergrössert wird.
 2
 Die auf Grundstücke in der Stadt Basel entfallenden Abgaben sind
-für die Schaffung neuer oder für die Aufwertung bestehender öffentlicher Grünräume wie Parkanlagen, Stadtwälder, Alleen und Promenaden zu verwenden. 71)
+für die Schaffung neuer oder für die Aufwertung bestehender öffentlicher Grünräume wie Parkanlagen, Stadtwälder, Alleen und Promenaden zu verwenden. 83)
 1
 
-71)
-
-§ 120 Abs. 2 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
-Ratschlag Nr. 9230). , Kommissionsbericht Nr. 9422).).
-
-51
-
-730.100
-
-Hochbauten
-
 3.5.1.b) Höhe
-§ 121.
+§ 121
 Die Höhe der Abgabe beträgt 50% des Bodenmehrwerts. Wegen
 derselben Mehrnutzung erhobene Erschliessungsbeiträge werden zum
-Zeitwert an die Mehrwertabgabe angerechnet. 72)
+Zeitwert an die Mehrwertabgabe angerechnet. 84)
 2
 Bei Bewilligung einer grösseren Geschossfläche ist für die Bestimmung der Bodenwertsteigerung massgebend, was tatsächlich erstellt
 wird.
-3
-Soweit das Mass der baulichen Nutzung zum Ausgleich von Nutzungsverlusten erhöht wird, wird der Bodenmehrwert vollständig mit
-der Entschädigung verrechnet.
 1
 
+83)
+
+84)
+
+§ 120 Abs. 2 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
+Ratschlag Nr. 9230). , Kommissionsbericht Nr. 9422).).
+§ 121 Abs. 1 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
+Ratschlag Nr. 9230)., Kommissionsbericht Nr. 9422).).
+
+52
+
+Bau- und Planungsgesetz
+
+730.100
+
+Soweit das Mass der baulichen Nutzung zum Ausgleich von Nutzungsverlusten erhöht wird, wird der Bodenmehrwert vollständig mit
+der Entschädigung verrechnet.
+3
+
 3.5.1.c) Erhebung
-§ 122.
+§ 122
 Die Mehrwertabgabe steht der Gemeinde zu, in der das belastete
 Grundstück liegt.
 2
@@ -2606,7 +2645,7 @@ Bei verspäteter Zahlung ist die Abgabeforderung zu dem für Enteignungsentschä
 1
 
 3.5.1.d) Haftung der Grundstücke
-§ 123.
+§ 123
 Mehrwertabgaben sind öffentlich-rechtliche Grundlasten. Die Abgabepflicht wird im Grundbuch angemerkt, wenn die Nutzungsänderung
 rechtskräftig geworden ist oder wenn mit der Erstellung zusätzlich bewilligter Geschossflächen begonnen wird.
 2
@@ -2614,24 +2653,15 @@ Bei fehlender Anmerkung erlischt die Abgabepflicht, wenn das
 Grundstück nach sechs Monaten die Hand ändert.
 1
 
-72)
-
-§ 121 Abs. 1 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
-Ratschlag Nr. 9230)., Kommissionsbericht Nr. 9422).).
-
-52
-
-Bau- und Planungsgesetz
-
-730.100
-
 3.5.1.e) Befreiung
-§ 124.
+§ 124
 Der Kanton, seine Gemeinden sowie die kantonalen und kommunalen Anstalten und Stiftungen sind von der Abgabepflicht befreit, soweit die grössere Geschossfläche unmittelbar der Erfüllung ihrer öffentlichen Aufgaben dient. Unter der gleichen Voraussetzung können
 sie die Ermässigung von Mehrwertabgaben verlangen, die auf Verbände und Gesellschaften entfallen, an denen sie beteiligt sind.
 2
 Die Abgabebefreiung gilt nicht, wenn die öffentliche Aufgabe im Erbringen von Leistungen besteht, die Private zu vergleichbaren Bedingungen anbieten.
 1
+
+5. Abschnitt: 2. Minderwertentschädigung
 
 53
 
@@ -2639,18 +2669,17 @@ Die Abgabebefreiung gilt nicht, wenn die öffentliche Aufgabe im Erbringen von L
 
 Hochbauten
 
-5. Abschnitt: 2. Minderwertentschädigung
 2. a) Forderungsanmeldung
-§ 125.
+§ 125
 Entschädigungen für Eigentumsbeschränkungen, die einer Enteignung gleichkommen, sind innerhalb eines Jahres beim Gemeinwesen
 zu beantragen, das die Beschränkung verfügt hat. Die zuständige Verwaltungsbehörde kann die Frist erstrecken.
 2
 Entschädigungen für Bauten und Anlagen in Zonen für Freiraumnutzungen, die nicht mehr bewilligt werden könnten, sind vor Beginn
-der Abbrucharbeiten geltend zu machen. 73)
+der Abbrucharbeiten geltend zu machen. 85)
 1
 
 2. b) Festsetzung
-§ 126.
+§ 126
 Das Gemeinwesen entscheidet, ob und inwieweit es die Ansprüche
 anerkennt.
 2
@@ -2661,18 +2690,28 @@ Entscheide der Expropriationskommission können nach den allgemeinen Bestimmunge
 1
 
 5. Abschnitt: 3. Heimschlag
-§ 127.
+§ 127
 Auf Verlangen der Berechtigen muss das zuständige Gemeinwesen
 erwerben:
 a)
 Grundstücke und Grundstücksteile, die nach den rechtskräftigen Nutzungsplänen für Erschliessungsanlagen oder andere
 öffentliche Bauten und Anlagen freigehalten werden müssen;
+b) 86) Grundstücke und Grundstücksteile, auf denen Bauten oder
+Anlagen stehen, die wegen der Zuweisung des Standorts zum
+Gebiet ausserhalb der Bauzonen zonenwidrig geworden sind,
+nicht mehr bewilligt werden könnten und nicht als schützenswert anerkannt sind. Beseitigen die Berechtigten die Bauten
+und Anlagen selbst, haben sie nur Anspruch auf Ersatz der
+Abbruchkosten.
 1
 
-73)
+85)
+
+86)
 
 § 125 Abs. 2 in der Fassung von Ziff. XIV des GRB vom 15. 1. 2014 (wirksam
 seit 2. 3. 2014; Geschäftsnr. 12.0740).
+§ 127 Abs. 1 lit. b in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3.
+2005; Ratschlag Nr. 9230 , Kommissionsbericht Nr. 9422).
 
 54
 
@@ -2680,15 +2719,6 @@ Bau- und Planungsgesetz
 
 730.100
 
-b) 74)
-
-Grundstücke und Grundstücksteile, auf denen Bauten oder
-Anlagen stehen, die wegen der Zuweisung des Standorts zum
-Gebiet ausserhalb der Bauzonen zonenwidrig geworden sind,
-nicht mehr bewilligt werden könnten und nicht als schützenswert anerkannt sind. Beseitigen die Berechtigten die Bauten
-und Anlagen selbst, haben sie nur Anspruch auf Ersatz der
-Abbruchkosten.
-2
 Das zuständige Departement oder der Gemeinderat kann das Heimschlagsrecht bis zum Ende der Geltungsdauer einer Planungszone
 aufheben.
 3
@@ -2697,11 +2727,12 @@ durch Klage bei der Expropriationskommission geltend gemacht werden.
 4
 Das Recht zum Heimschlag von Grundstücken wegen übermässiger
 Belastung durch öffentlich-rechtliche Eigentumsbeschränkungen richtet sich nach den Vorschriften des Enteignungsgesetzes über die Ausdehnung der Enteignung.
+2
 
 7. Kapitel: Bodenordnung
 7.A. Landumlegung
 7.A.I. Zweck
-§ 128.
+§ 128
 Landumlegungen dienen
 a)
 der Bildung baureifer Grundstücke;
@@ -2712,25 +2743,13 @@ Die Vorschriften über Landumlegungen mit anderem Zweck wie Boden- oder Grenzver
 1
 
 7.A.II. Einleitung
-§ 129.
+§ 129
 Umlegungsverfahren werden durch Einsetzung einer Umlegungskommission eingeleitet. Die Kommission besteht aus mindestens drei
 Mitgliedern, von denen eines im Besitz des eidgenössischen Patents
 für Ingenieur-Geometer sein muss.
 2
 Für Umlegungen in der Stadt Basel ist der Regierungsrat, für Umlegungen in den Landgemeinden der Gemeinderat zuständig.
-1
-
-74)
-
-§ 127 Abs. 1 lit. b in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3.
-2005; Ratschlag Nr. 9230 , Kommissionsbericht Nr. 9422).
-
-55
-
-730.100
-
-Hochbauten
-
+3
 Umlegungen, die an die Stelle von Enteignungsverfahren des
 Kantons, der Eidgenossenschaft oder Dritter treten, werden auch in
 den Landgemeinden vom Regierungsrat eingeleitet. Der Regierungsrat kann diese Zuständigkeit durch Vereinbarung im Einzelfall den
@@ -2743,14 +2762,21 @@ Hälfte der umzulegenden Grundstücksflächen gehört oder
 b)
 wenn die bis zur Festsetzung des Gebietsabgrenzungsplanes
 entstehenden Kosten vorgeschossen oder sichergestellt werden.
-5
+1
+
+55
+
+730.100
+
+Hochbauten
+
 Die Einleitung eines Umlegungsverfahrens kann nicht angefochten
 werden.
-3
+5
 
 7.A.III. Gebietsabgrenzungsplan
 III.1. Festsetzung
-§ 130.
+§ 130
 Die Umlegungskommission erstellt den Gebietsabgrenzungsplan
 und legt ihn der Behörde, die das Verfahren eingeleitet hat, zur Festsetzung vor.
 2
@@ -2764,14 +2790,24 @@ geltenden Verfahren festgesetzt und bekanntgemacht. Die Umlegungskommission hat 
 
 III.2. Wirkungen
 2.a) Umlegungsbann
-§ 131.
+§ 131
 Von der Auflage des Gebietsabgrenzungsplanes an sind die Umlegung behindernde oder verteuernde Verfügungen über Grundstücke
 verboten.
 2
-Auf Verlangen entscheidet die Umlegungskommission über die Zulässigkeit eines Vorhabens. 75)
+Auf Verlangen entscheidet die Umlegungskommission über die Zulässigkeit eines Vorhabens. 87)
+3
+Die Umlegungskommission veranlasst die Anmerkung des Umlegungsbannes auf den von der Umlegung betroffenen Grundstücken
+im Grundbuch, wenn der Gebietsabgrenzungsplan vollstreckbar
+geworden ist.
 1
 
-75)
+2.b) Umlegungsgenossenschaft
+§ 132
+Durch die Genehmigung des Gebietsabgrenzungsplans werden die
+Beteiligten zu einer öffentlich-rechtlichen Genossenschaft zusammengeschlossen.
+1
+
+87)
 
 § 131 Abs. 2 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
 Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
@@ -2782,24 +2818,14 @@ Bau- und Planungsgesetz
 
 730.100
 
-Die Umlegungskommission veranlasst die Anmerkung des Umlegungsbannes auf den von der Umlegung betroffenen Grundstücken
-im Grundbuch, wenn der Gebietsabgrenzungsplan vollstreckbar
-geworden ist.
-3
-
-2.b) Umlegungsgenossenschaft
-§ 132.
-Durch die Genehmigung des Gebietsabgrenzungsplans werden die
-Beteiligten zu einer öffentlich-rechtlichen Genossenschaft zusammengeschlossen.
-2
 Die Genossenschaft hat die für die Umlegung nötigen Rechte und
 Pflichten.
 3
 Die Geschäfte der Genossenschaft werden von der Umlegungskommission besorgt.
-1
+2
 
 7.A.IV. Zuteilungsplan
-§ 133.
+§ 133
 Die Umlegungskommission erstellt einen Zuteilungsplan und lässt
 die Beteiligten dazu Stellung nehmen.
 2
@@ -2819,17 +2845,10 @@ Raumplanung zur Vorprüfung vor.
 
 7.A.V. Zuteilungsgrundsätze
 V.1. Allgemeines
-§ 134.
+§ 134
 Durch die Umlegung soll sich am Verhältnis der Werte der eingebrachten und der zugeteilten Grundstücke nichts ändern. Abweichungen müssen durch überwiegende öffentliche Interessen gerechtfertigt
 sein.
-1
-
-57
-
-730.100
-
-Hochbauten
-
+2
 Anspruch auf Zuteilung hat, wer genügend Grundstücksfläche für
 ein zweckmässiges Grundstück einbringt. Bis zum Ende der Auflage
 des Gebietsabgrenzungsplanes können auch Beteiligte eine Zuteilung
@@ -2840,10 +2859,16 @@ Eigentum anstelle von Alleineigentum ist nur mit Zustimmung der
 Berechtigten möglich.
 4
 Mehr- oder Minderzuteilungen sind in Geld zu entschädigen.
-2
+1
+
+57
+
+730.100
+
+Hochbauten
 
 V.2. Bauten
-§ 135.
+§ 135
 Am Eigentum von Bauten, die nicht beseitigt werden müssen, soll
 die Umlegung möglichst nichts ändern.
 2
@@ -2853,7 +2878,7 @@ die Hinderungsgründe weggefallen sind.
 1
 
 V.3. Lastenbereinigung
-§ 136.
+§ 136
 Dienstbarkeiten, Grundlasten, Vormerkungen und Anmerkungen
 können aufgehoben oder auf die neuen Grundstücke übertragen und
 geändert werden.
@@ -2863,13 +2888,26 @@ Grundpfandrechte sind nach Art. 802–804 des Zivilgesetzbuches zu
 1
 
 V.4. Massgebliche Werte
-§ 137.
+§ 137
 Für die Zuteilung ist der Verkehrswert bei der Festsetzung des Gebietsabgrenzungsplanes; für Entschädigungen der Verkehrswert zu
 Beginn der Auflage des Zuteilungsplanes massgebend.
 1
 
 7.A.VI. Zurechnung von Allmend
 A.VI.1. Eingebrachte Allmendflächen
+1.a) Bei Zuteilung nach Flächen
+§ 138 88)
+Bei Zuteilung nach Flächen werden eingebrachte Strassen- und Wegflächen den anstossenden Grundstücken im Verhältnis der Anstosslängen zugerechnet.
+2
+Strassen und Wege, die das Umlegungsgebiet begrenzen, werden ihm
+bis zu ihrer Mitte zugerechnet.
+1
+
+88)
+
+§ 138: Abs. 3 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
+Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422 ); Abs. 4 aufgehoben durch
+denselben GRB.
 
 58
 
@@ -2877,26 +2915,19 @@ Bau- und Planungsgesetz
 
 730.100
 
-1.a) Bei Zuteilung nach Flächen
-§ 138. 76)
-Bei Zuteilung nach Flächen werden eingebrachte Strassen- und Wegflächen den anstossenden Grundstücken im Verhältnis der Anstosslängen zugerechnet.
-2
-Strassen und Wege, die das Umlegungsgebiet begrenzen, werden ihm
-bis zu ihrer Mitte zugerechnet.
-3
 Der Erschliessung von Bauland dienende Strassen- und Wegflächen
 werden dem Gemeinwesen zugerechnet, das sie eingebracht hat. Ob
 und wie weit die Beitragspflicht für bereits erschlossene Grundstücke
 als erfüllt gilt, wird als Wertunterschied der eingebrachten Flächen berücksichtigt.
-1
+3
 
 1.b) Bei Zuteilung nach Werten
-§ 139.
+§ 139
 Bei Zuteilung nach Werten gelten die in das Umlegungsgebiet einbezogenen Strassen- und Wegflächen als vom Gemeinwesen eingebrachte Werte.
 1
 
 A.VI.2. Zugeteilte Allmendflächen
-§ 140.
+§ 140
 Soweit die zugeteilte Allmendfläche grösser ist als der Zuteilungsanspruch des Gemeinwesens und die Beitragsflächen sämtlicher Grundstücke, gilt sie als Mehrzuteilung.
 2
 Wird die Beitragspflicht durch die Zuteilung von Allmendflächen
@@ -2904,7 +2935,7 @@ nicht vollständig erfüllt, kann die Gemeinde weitere Beiträge erheben.
 1
 
 A.VII. Ausschlagung der Zuteilung
-§ 141.
+§ 141
 Die Berechtigten können die Zuteilung eines Grundstücks bis zum
 Ende der Auflage des Zuteilungsplanes ausschlagen.
 2
@@ -2912,20 +2943,8 @@ Die Umlegungskommission lässt ausgeschlagene Grundstücke versteigern. Die Bere
 die Versteigerungskosten. Weitergehende Ansprüche sind ausgeschlossen.
 1
 
-76)
-
-§ 138: Abs. 3 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
-Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422 ); Abs. 4 aufgehoben durch
-denselben GRB.
-
-59
-
-730.100
-
-Hochbauten
-
 A.VIII. Planauflage
-§ 142.
+§ 142
 Der von der Umlegungskommission bereinigte Zuteilungsplan ist
 während mindestens 30 Tagen zur Einsicht aufzulegen.
 2
@@ -2936,8 +2955,14 @@ Planauflage nach den Vorschriften über das Planungsverfahren auch
 öffentlich anzuzeigen.
 1
 
+59
+
+730.100
+
+Hochbauten
+
 A.IX. Anfechtung des Zuteilungsplanes
-§ 143.
+§ 143
 Gegen den Zuteilungsplan können die Beteiligten während der Auflagefrist Einsprache bei der Expropriationskommission erheben.
 2
 Wer nicht zur Einsprache berechtigt ist, kann während der Auflagefrist Änderungen von projektierten Strassen-, Weg- und Baulinien anregen.
@@ -2953,7 +2978,7 @@ auch die Angemessenheit.
 1
 
 A.X. Umlegungsbeschluss
-§ 144.
+§ 144
 Die Behörde, die das Verfahren eingeleitet hat, beschliesst die Umlegung und setzt die neuen Linien fest, sobald die Einsprachefrist unbenutzt abgelaufen ist oder vollstreckbare Entscheide vorliegen. Sie
 kann die Umlegung für einzelne Teile des Umlegungsgebietes beschliessen, die von Änderungen des Zuteilungsplanes nicht betroffen
 werden können.
@@ -2961,14 +2986,8 @@ werden können.
 Die Rechtsänderungen sind von Amtes wegen im Grundbuch einzutragen, wenn der Umlegungsbeschluss rechtskräftig geworden ist.
 1
 
-60
-
-Bau- und Planungsgesetz
-
-730.100
-
 A.XI. Nutzungspflicht
-§ 145.
+§ 145
 Mit der Zuteilung kann die Auflage verbunden werden, die Grundstücke innerhalb einer zumutbaren Frist einer dem Zweck der Nutzungspläne entsprechenden Nutzung zuzuführen. Die Nutzungspflicht
 ist im Grundbuch anzumerken.
 2
@@ -2978,9 +2997,15 @@ eingetragenen Pfandrechten vorgeht. Es kann während eines Jahres
 nach Ablauf der Frist geltend gemacht werden. Über streitige Ansprüche entscheidet die Expropriationskommission.
 1
 
+60
+
+Bau- und Planungsgesetz
+
+730.100
+
 A.XII. Kosten
 XII.1. Verteiler
-§ 146.
+§ 146
 Die Kosten der Umlegung werden nach dem Massstab für die Zuteilung von Grundstücken aufgeteilt.
 2
 In Umlegungsverfahren, die anstelle von Enteignungsverfahren eingeleitet worden sind, trägt das zur Enteignung berechtigte Gemeinwesen oder Unternehmen die durch sein Vorhaben verursachten Mehrkosten.
@@ -3000,7 +3025,7 @@ Behörde erhoben werden, die das Verfahren eingeleitet hat.
 1
 
 XII.2. Vorschüsse
-§ 147.
+§ 147
 Der Kanton schiesst die Kosten der vom Regierungsrat, die Gemeinde der vom Gemeinderat eingeleiteten Umlegungen vor.
 2
 Die Beteiligten sind zur Leistung von Kostenvorschüssen berechtigt.
@@ -3011,21 +3036,26 @@ verpflichtet werden.
 Die Vorschüsse werden zum üblichen Satz verzinst.
 1
 
+XII.3. Kosten von Streitigkeiten
+§ 148
+Die Kosten von Rekursverfahren werden den Parteien nach den allgemeinen Bestimmungen auferlegt.
+2
+Die Kosten der Anfechtung des Zuteilungsplanes werden den Parteien unter sinngemässer Anwendung der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO), bei Streitigkeiten über Entschädigungen nach dem Enteignungsgesetz überbunden. 89)
+1
+
+89)
+
+§ 148 Abs. 2 in der Fassung von § 15 Ziff. 10 des EG ZPO vom 13. 10. 2010
+(wirksam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
+
 61
 
 730.100
 
 Hochbauten
 
-XII.3. Kosten von Streitigkeiten
-§ 148.
-Die Kosten von Rekursverfahren werden den Parteien nach den allgemeinen Bestimmungen auferlegt.
-2
-Die Kosten der Anfechtung des Zuteilungsplanes werden den Parteien unter sinngemässer Anwendung der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO), bei Streitigkeiten über Entschädigungen nach dem Enteignungsgesetz überbunden. 77)
-1
-
 XII.4. Grundstückshaftung
-§ 149.
+§ 149
 Die Kosten der Umlegung sind auf die zugeteilten Grundstücke verlegte öffentlich-rechtliche Grundlasten.
 2
 Die Grundlasten umfassen auch Verzugszinsen und Betreibungskosten.
@@ -3036,7 +3066,7 @@ Grundbuch anzumerken. Bei fehlender Anmerkung erlischt die Zahlungspflicht, wenn
 
 4.B. Grenzregulierung
 B.1. Voraussetzungen und Verfahren
-§ 150.
+§ 150
 Wer ein Interesse nachweist, kann die Verlegung von Grundstücksgrenzen verlangen, soweit es für die zweckmässige Nutzung benachbarter Grundstücke nötig ist und für die Beteiligten keine unzumutbaren Nachteile entstehen.
 2
 Lasten und Rechte sind nach den für Landumlegungen geltenden
@@ -3049,19 +3079,8 @@ Die Beteiligten können innert 30 Tagen nach Zustellung des Beschlusses Rekurs b
 weitere Verfahren richtet sich nach den Vorschriften über die Anfechtung des Zuteilungsplans im Umlegungsverfahren.
 1
 
-77)
-
-§ 148 Abs. 2 in der Fassung von § 15 Ziff. 10 des EG ZPO vom 13. 10. 2010
-(wirksam seit 1. 1. 2011, SG 221.100; Geschäftsnr. 09.0915).
-
-62
-
-Bau- und Planungsgesetz
-
-730.100
-
 B.2. Kosten
-§ 151.
+§ 151
 Die Kosten der Grenzregulierung werden den Parteien nach ihren
 Vorteilen überbunden.
 2
@@ -3074,8 +3093,14 @@ Für Kosten und Entschädigungen haften die Grundstücke wie für
 Umlegungskosten.
 1
 
+62
+
+Bau- und Planungsgesetz
+
+730.100
+
 4.C. Veränderungsverbot
-§ 152. 78)
+§ 152 90)
 Grundstücksgrenzen dürfen nicht in einer dem Zweck der Bauordnung zuwiderlaufenden Weise verändert werden.
 2
 Unzulässig ist namentlich die Abtrennung von Grundstücksteilen,
@@ -3088,7 +3113,25 @@ Nutzung genügenden Zugang zum öffentlichen Strassennetz zu verfügen. Das zust
 von § 80 Ausnahmen von der Zugangspflicht bewilligen.
 1
 
-78)
+8. Kapitel: Erschliessung
+8.1. Abschnitt: Erschliessungspflicht
+1.1. Umfang
+1.1.a) Gemeinden
+§ 153
+Die Gemeinden sorgen für die Erschliessung ihrer Bauzonen durch
+Strassen und Kanalisationen, soweit nicht der Kanton dafür geeignete
+Anlagen erstellt.
+2
+Sie können Erschliessungsaufgaben durch Vertrag dem Kanton,
+anderen Gemeinden oder Dritten übertragen.
+3
+Der Kanton kann die Gemeinden zur Ableitung von Abwasser aus
+ausserkantonalen Gebieten verpflichten. Mit Zustimmung des
+Kantons können sich die Gemeinden selbst dazu verpflichten. Der
+Kanton oder die Gemeinde, die den Anschluss zulässt, hat für die Deckung der Kosten einzustehen.
+1
+
+90)
 
 § 152: Abs. 2 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
 Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422 ); Abs. 3 beigefügt durch
@@ -3100,25 +3143,8 @@ Abschn. II. 15. des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; RatschlagNr. 
 
 Hochbauten
 
-8. Kapitel: Erschliessung
-8.1. Abschnitt: Erschliessungspflicht
-1.1. Umfang
-1.1.a) Gemeinden
-§ 153.
-Die Gemeinden sorgen für die Erschliessung ihrer Bauzonen durch
-Strassen und Kanalisationen, soweit nicht der Kanton dafür geeignete
-Anlagen erstellt.
-2
-Sie können Erschliessungsaufgaben durch Vertrag dem Kanton, anderen Gemeinden oder Dritten übertragen.
-3
-Der Kanton kann die Gemeinden zur Ableitung von Abwasser aus
-ausserkantonalen Gebieten verpflichten. Mit Zustimmung des
-Kantons können sich die Gemeinden selbst dazu verpflichten. Der
-Kanton oder die Gemeinde, die den Anschluss zulässt, hat für die Deckung der Kosten einzustehen.
-1
-
 1.1.b) Kanton
-§ 154.
+§ 154
 Der Kanton sorgt für
 a)
 die wichtigsten Strassenverbindungen von Kantonsteilen untereinander und mit ausserkantonalen Gebieten (Kantonsstrassen);
@@ -3135,27 +3161,20 @@ Gemeinden oder Dritten übertragen.
 1
 
 1.2. Zeitpunkt
-§ 155.
+§ 155
 Die Gemeinden bestimmen den Zeitpunkt der Erschliessung nach
 den Regeln des Bundesrechts.
-1
-
-64
-
-Bau- und Planungsgesetz
-
-730.100
-
+2
 Sie erschliessen unverzüglich, wenn die von ihnen und den Beitragspflichtigen zu tragenden Kostenanteile zinslos vorgeschossen oder sichergestellt werden.
 3
 Strassen, Anlagen für die Energie- und die Wasserversorgung und
 Kanalisationen dürfen nicht später betriebsbereit sein als die Bauten
 und Anlagen, die sie erschliessen sollen.
-2
+1
 
 1.3. Verfahren
 3.a) Baubeschluss
-§ 156.
+§ 156
 Das für die Erschliessung zuständige Departement beschliesst den
 Bau der vom Kanton geplanten, der Gemeinderat den Bau der von einer Landgemeinde geplanten Erschliessungsanlagen.
 2
@@ -3167,20 +3186,27 @@ an.
 Der Baubeschluss kann zur Schonung von Bauten, Anlagen und
 Bäumen, die nur unwesentlich über die Strassenlinie vortreten, Ausnahmen von der Abtretungspflicht bezeichnen. Er kann die Beiträge
 festsetzen.
-4
-Der Erlass eines Baubeschlusses kann unterbleiben, wenn keine
-Rechte zu erwerben und keine Beiträge zu erheben sind
 1
 
+64
+
+Bau- und Planungsgesetz
+
+730.100
+
+Der Erlass eines Baubeschlusses kann unterbleiben, wenn keine
+Rechte zu erwerben und keine Beiträge zu erheben sind
+4
+
 3.b) Zustellung und Anfechtung
-§ 157.
+§ 157
 Der Beschluss ist den Abtretungs- und den Beitragspflichtigen zuzustellen.
 2
 Durch Rekurs gegen den Baubeschluss können keine Einwände gegen Nutzungspläne erhoben werden. Die Beitragspflicht kann nur bestritten werden, wenn der Beschluss die Beiträge festsetzt.
 1
 
 3.c) Rechtserwerb
-§ 158.
+§ 158
 Die für die Erschliessung zuständige Behörde beschliesst den
 Vollzug der Abtretungen, über deren Bedingungen sie sich verständigt
 hat. In den übrigen Fällen leitet sie das Schätzungsverfahren ein.
@@ -3188,14 +3214,8 @@ hat. In den übrigen Fällen leitet sie das Schätzungsverfahren ein.
 Abtretungsbeschlüsse können durch Verträge ersetzt werden.
 1
 
-65
-
-730.100
-
-Hochbauten
-
 3.d) Rückerstattung von Kostenvorschüssen
-§ 159.
+§ 159
 Vorgeschossene Kostenanteile der Gemeinde werden am Ende des
 Jahres zurückerstattet, in dem die Erschliessung im Programm der
 Gemeinde vorgesehen war.
@@ -3209,9 +3229,15 @@ Ende des Jahres zurückerstattet, in dem die Erschliessungsanlagen
 fertiggestellt worden sind.
 1
 
+65
+
+730.100
+
+Hochbauten
+
 1.4. Besonderheiten
 4.a) Duldungspflicht
-§ 160.
+§ 160
 Zum Betrieb öffentlicher Erschliessungsanlagen nötige Schilder, Beleuchtungsanlagen, Hydranten, Uhren, Verankerungen, Vermessungszeichen und ähnliche Installationen sind auf den angrenzenden
 Grundstücken zu dulden. Auf entgegenstehende Interessen ist nach
 Möglichkeit Rücksicht zu nehmen. Bei Uneinigkeit wird die Duldungspflicht durch Verfügung festgestellt.
@@ -3224,7 +3250,7 @@ Expropriationskommission. Sein Entscheid ist beim Verwaltungsgericht anfechtbar.
 1
 
 4.b) Strassenunterhalt
-§ 161.
+§ 161
 Bei Schnee und Eis sind öffentliche Strassen und Wege begeh- und
 befahrbar zu halten,
 a)
@@ -3236,6 +3262,18 @@ tragbar ist.
 Zur Grundstückserschliessung nötige Trottoirs, Wege und vom Fussgängerverkehr beanspruchte Randzonen von Strassen und Plätzen
 sind von den Eigentümern und Eigentümerinnen der angrenzenden
 Grundstücke gangbar zu machen und nach dem Auftauen von Streumittelresten zu befreien.
+3
+Gefahren und Verunreinigungen auf Strassen hat zu beseitigen, wer
+sie verursacht hat.
+4
+Handelt das Gemeinwesen, haben ihm die Pflichtigen die Kosten zu
+ersetzen.
+1
+
+4.c) Kanalisationsanschlüsse
+c).aa) Erstellung und Beseitigung
+§ 162
+Die Erstellung und die Beseitigung von Kanalisationsanschlussleitungen ist Sache der zum Anschluss Verpflichteten.
 1
 
 66
@@ -3244,31 +3282,19 @@ Bau- und Planungsgesetz
 
 730.100
 
-Gefahren und Verunreinigungen auf Strassen hat zu beseitigen, wer
-sie verursacht hat.
-4
-Handelt das Gemeinwesen, haben ihm die Pflichtigen die Kosten zu
-ersetzen.
-3
-
-4.c) Kanalisationsanschlüsse
-c).aa) Erstellung und Beseitigung
-§ 162.
-Die Erstellung und die Beseitigung von Kanalisationsanschlussleitungen ist Sache der zum Anschluss Verpflichteten.
-2
 Mit Arbeiten auf öffentlichem Grund und an öffentlichen Kanalisationen dürfen nur dafür zugelassene Unternehmen beauftragt werden.
 3
 Die Zulassung wird Unternehmen erteilt, die gewährleisten, dass die
-Arbeiten nach dem Stand der Technik ausgeführt werden. 79)
-1
+Arbeiten nach dem Stand der Technik ausgeführt werden. 91)
+2
 
 c).bb) Unterhalt und Erneuerung
-§ 163.
+§ 163
 Der Unterhalt und die Erneuerung von Anschlussleitungen der auf
 öffentlichem Grund liegenden Kanalisationen ist bis zum ersten für
 Unterhaltsarbeiten geeigneten Zugang auf dem Grundstück Sache
 der Gemeinden. Der Zugang muss möglichst nahe an der Grenze liegen. Liegt er mehr als 3 m hinter der Strassenlinie, werden die Kosten
-für den Unterhalt und die Erneuerung der auf privatem Grund liegenden Teile der Anschlussleitung den zum Anschluss Verpflichteten auferlegt. 80)
+für den Unterhalt und die Erneuerung der auf privatem Grund liegenden Teile der Anschlussleitung den zum Anschluss Verpflichteten auferlegt. 92)
 2
 Schäden, die nicht auf das Alter oder einen erlaubten Gebrauch der
 Leitungen zurückzuführen sind, hat zu beheben, wer sie verursacht
@@ -3277,24 +3303,9 @@ hat.
 Die Landgemeinden können abweichende Vorschriften erlassen.
 1
 
-79)
-
-80)
-
-§ 162 Abs. 3 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
-Ratschlag Nr. 9230 , Kommissionsbericht Nr. 9422).
-§ 163 Abs. 1 Satz 3 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3.
-2005; Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
-
-67
-
-730.100
-
-Hochbauten
-
 8.2. Abschnitt: Finanzierung
 8.A. Allgemeines
-§ 164.
+§ 164
 Kanton und Gemeinden erheben Beiträge für die Erschliessung
 durch Strassen und die Kanalisation.
 2
@@ -3312,9 +3323,24 @@ Gebühren dürfen nur zur Deckung von Kosten erhoben werden, die
 nicht durch Beiträge oder andere Leistungen gedeckt sind oder gedeckt werden sollten.
 1
 
+91)
+
+92)
+
+§ 162 Abs. 3 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
+Ratschlag Nr. 9230 , Kommissionsbericht Nr. 9422).
+§ 163 Abs. 1 Satz 3 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3.
+2005; Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
+
+67
+
+730.100
+
+Hochbauten
+
 8.B. Erschliessungsbeiträge
 8.B.I. Beitragspflicht
-§ 165.
+§ 165
 Der Beitragspflicht unterliegen Grundstücke, die durch eine diesem
 Gesetz entsprechende öffentliche Strasse oder Kanalisation erschlossen werden.
 2
@@ -3324,24 +3350,12 @@ durch den Baubeschluss;
 b)
 durch nachträgliche Vergrösserung der für die Beitragsberechnung massgebenden Flächen.
 3
-… 81)
+… 93)
 1
 
 8.B.II. Höhe der Beiträge
 8.B.II.1. Strassenbeiträge
-
-81)
-
-§ 165 Abs. 3 aufgehoben durch GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
-Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422 ).
-
-68
-
-Bau- und Planungsgesetz
-
-730.100
-
-§ 166.
+§ 166
 Der Strassenbeitrag entspricht den Kosten einer Strassenfläche von
 einem Zehntel der massgebenden Grundstücksfläche und der massgebenden Geschossfläche.
 2
@@ -3354,7 +3368,7 @@ Beiträge neu festzusetzen.
 3
 Als Baukosten werden die Kosten einer 10 Meter breiten Strasse mit
 beiderseitigen Trottoirs in die Berechnung eingesetzt. Sie können im
-Einzelfall berechnet oder durch Verordnung festgelegt werden. 82)
+Einzelfall berechnet oder durch Verordnung festgelegt werden. 94)
 4
 Die für den Erlass des Baubeschlusses zuständige Behörde kann
 einen besonderen Ausbau oder eine besondere Ausstattung einer
@@ -3362,35 +3376,72 @@ Strasse davon abhängig machen, dass die Mehrkosten ganz oder zum
 Teil durch freiwillige Beiträge gedeckt werden. Sie kann dafür Sicherstellung verlangen.
 1
 
+93)
+
+94)
+
+§ 165 Abs. 3 aufgehoben durch GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
+Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422 ).
+§ 166 Abs. 3 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
+Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
+
+68
+
+Bau- und Planungsgesetz
+
+730.100
+
 8.B.II.2. Kanalisationsbeiträge
-§ 167.
+§ 167
 Der Kanalisationsbeitrag pro Quadratmeter massgebende Grundstücksfläche entspricht den Baukosten einer Kanalisation mit 80 cm
 Durchmesser, die im Durchschnitt auf eine Strecke von 2 cm entfallen.
 Die Kosten der Erdarbeiten werden nicht berücksichtigt.
 2
 Die Kosten können im Einzelfall berechnet oder durch Verordnung
-festgelegt werden. 83)
+festgelegt werden. 95)
 1
 
 8.B.II.3. Massgebende Flächen
 8.B.II.3.a) Grundstücksfläche
-§ 168.
-An die massgebende Grundstücksfläche werden nicht angerechnet: 84)
+§ 168
+An die massgebende Grundstücksfläche werden nicht angerechnet: 96)
 1.
 Flächen, die nicht mit der neuen Anlage verbunden werden
 können;
+2.
+Grundstücksteile, die mehr als 60 m hinter der Baulinie liegen;
+3. 97) zu Grünanlagenzonen und zur Grünzone gehörende Grundstücksteile;
+4.
+Grundstücksteile ausserhalb der Bauzone;
+5.
+Grundstücksteile, die zur Abtretung für ein im öffentlichen
+Interesse liegendes Werk bestimmt sind, das nicht der Beitragspflicht unterliegt.
+2
+Grundstücksteile, die zwischen 30 und 60 m hinter der Baulinie liegen, werden zur Hälfte angerechnet. 98)
+3
+Bei Bauten ausserhalb der Bauzonen, auf Grünanlagenzonen und in
+der Grünzone gilt das Doppelte der Gebäudegrundfläche als Grundstücksfläche. 99)
+4
+Bei Kanalisationen auf Grundstücken ist zur Bestimmung der anrechenbaren Grundstücksteile die Entfernung zur nächsten zulässigen
+Anschlussstelle massgebend, wenn sie kleiner ist als die Entfernung
+zur Baulinie.
 1
 
-§ 166 Abs. 3 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
-Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 § 167 Abs. 2 beigefügt durch GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
 Ratschlag Nr. 9230 , KommissionsberichtNr. 9422 ).
-84)
+96)
 § 168 Abs. 1 in der Fassung von Ziff. XIV des GRB vom 20. 1. 2005 (wirksam
 seit 6. 3. 2005; Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
-82)
-
-83)
+97)
+§ 168 Abs. 1 Ziff. 3 in der Fassung von Ziff. XIV des GRB vom 15. 1. 2014
+(wirksam seit 2. 3. 2014; Geschäftsnr. 12.0740).
+98)
+§ 168 Abs. 2 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
+Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
+99)
+§ 168 Abs. 3 in der Fassung von Ziff. XIV des GRB vom 15. 1. 2014 (wirksam
+seit 2. 3. 2014; Geschäftsnr. 12.0740).
+95)
 
 69
 
@@ -3398,27 +3449,8 @@ seit 6. 3. 2005; Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
 
 Hochbauten
 
-2.
-
-Grundstücksteile, die mehr als 60 m hinter der Baulinie liegen;
-3. 85) zu Grünanlagenzonen und zur Grünzone gehörende Grundstücksteile;
-4.
-Grundstücksteile ausserhalb der Bauzone;
-5.
-Grundstücksteile, die zur Abtretung für ein im öffentlichen
-Interesse liegendes Werk bestimmt sind, das nicht der Beitragspflicht unterliegt.
-2
-Grundstücksteile, die zwischen 30 und 60 m hinter der Baulinie liegen, werden zur Hälfte angerechnet. 86)
-3
-Bei Bauten ausserhalb der Bauzonen, auf Grünanlagenzonen und in
-der Grünzone gilt das Doppelte der Gebäudegrundfläche als Grundstücksfläche. 87)
-4
-Bei Kanalisationen auf Grundstücken ist zur Bestimmung der anrechenbaren Grundstücksteile die Entfernung zur nächsten zulässigen
-Anschlussstelle massgebend, wenn sie kleiner ist als die Entfernung
-zur Baulinie.
-
 8.B.II.3.b) Geschossfläche
-§ 169.
+§ 169
 Die massgebende Geschossfläche wird durch die Ausnutzungsziffern
 bestimmt.
 2
@@ -3427,11 +3459,11 @@ In der Zone 7 wird mit einer Ausnutzungsziffer von 2,0, in der Zone
 3
 Ist keine Ausnutzungsziffer festgelegt oder ist die Zoneneinteilung
 für die bauliche Nutzung nicht massgebend, wird mit der Ausnutzungsziffer der Zone gerechnet, der die zugelassene Bebauung am
-ehesten entspricht. 88)
+ehesten entspricht. 100)
 1
 
 8.B.III. Verfahren
-§ 170.
+§ 170
 1
 
 Die Beiträge werden festgesetzt:
@@ -3443,28 +3475,8 @@ massgebenden Flächen vergrössert werden, oder
 c)
 durch besondere Verfügungen.
 
-§ 168 Abs. 1 Ziff. 3 in der Fassung von Ziff. XIV des GRB vom 15. 1. 2014
-(wirksam seit 2. 3. 2014; Geschäftsnr. 12.0740).
-§ 168 Abs. 2 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
-Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
-87)
-§ 168 Abs. 3 in der Fassung von Ziff. XIV des GRB vom 15. 1. 2014 (wirksam
-seit 2. 3. 2014; Geschäftsnr. 12.0740).
-88)
-§ 169 Abs. 3 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
-Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
-85)
-
-86)
-
-70
-
-Bau- und Planungsgesetz
-
-730.100
-
 8.B.IV. Zahlungstermine
-§ 171.
+§ 171
 Die Zahlung der Beiträge darf frühestens 30 Tage vor dem Termin
 verlangt werden, an dem die Gemeinde ihrerseits zahlen muss.
 2
@@ -3476,24 +3488,40 @@ Beitragspflicht entstanden ist.
 4
 Kann ein Grundstück mangels Baureife nicht den Nutzungsplänen
 entsprechend bebaut werden, werden die Beiträge erst nach Wegfall
-des Hinderungsgrundes erhoben. 89)
+des Hinderungsgrundes erhoben. 101)
 1
 
 8.B.V. Zinsausgleich
-§ 172.
+§ 172
 Bei Zahlung vor dem festgesetzten Termin können Abzüge (Skonti)
 zugelassen werden.
-2
+1
+
+100)
+
+101)
+
+§ 169 Abs. 3 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
+Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
+§ 171 Abs. 4 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
+Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
+
+70
+
+Bau- und Planungsgesetz
+
+730.100
+
 Verspätete Zahlungen sind zum gleichen Satz wie Steuerschulden
 beim Kanton von der Fälligkeit an zu verzinsen.
 3
 Sind die Grundstücke sechs Monate nach der vollständigen Erfüllung der Beitragspflicht noch nicht so weit erschlossen, dass sie den
 Nutzungsplänen entsprechend bebaut werden können, sind die Beitragsleistungen in der zusätzlich beanspruchten Zeit zum gleichen
 Satz wie vorzeitig bezahlte kantonale Steuern zu verzinsen.
-1
+2
 
 8.B.VI. Haftung der Grundstücke
-§ 173.
+§ 173
 Erschliessungsbeiträge sind öffentlich-rechtliche Grundlasten, die
 den im Grundbuch eingetragenen Belastungen vorgehen.
 2
@@ -3505,20 +3533,9 @@ Beitragspflicht, wenn das Grundstück nach sechs Monaten die Hand
 ändert.
 1
 
-89)
-
-§ 171 Abs. 4 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
-Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422).
-
-71
-
-730.100
-
-Hochbauten
-
 8.C. Abwassergebühr
 C.1. Berechnung
-§ 174.
+§ 174
 Die Abwassergebühr wird aufgrund der Wasserbezüge und Wasserentnahmen und der durch öffentliche Abwasseranlagen abgeleiteten
 Niederschlagsmengen berechnet. Die Gebühren für die Ableitung von
 Niederschlagswasser werden nach Erfahrungswerten festgesetzt. Die
@@ -3534,13 +3551,19 @@ für die Beseitigung von ungenutztem Quellwasser, wenn die
 Einleitung in öffentliche Abwasseranlagen zulässig ist.
 1
 
+71
+
+730.100
+
+Hochbauten
+
 C.2. Verfahren
-§ 175.
+§ 175
 Soweit die Verordnung nichts anderes bestimmt, richten sich das Veranlagungs-, das Einsprache- und das Rekursverfahren, die Zahlungstermine und die Folgen bei verspäteter Zahlung nach den Vorschriften über die öffentliche Wasserversorgung und die Nutzung von öffentlichem Fluss- und Grundwasser.
 1
 
 8.D. Kantonsbeiträge
-§ 176.
+§ 176
 Der Kanton ersetzt den Gemeinden Kosten, die durch die Pflicht
 entstehen, das Abwasser aus anderen Gemeinden abzunehmen und
 der zentralen Abwasserreinigungsanlage zuzuführen.
@@ -3548,15 +3571,8 @@ der zentralen Abwasserreinigungsanlage zuzuführen.
 
 3. Teil: Übergangs- und Schlussvorschriften
 I. Übergangsbestimmungen
-
-72
-
-Bau- und Planungsgesetz
-
-730.100
-
 I.1. Änderung altrechtlicher Vorschriften und Pläne
-§ 177.
+§ 177
 Zuständigkeit und Verfahren für die Änderung oder Aufhebung der
 nach altem Recht erlassenen Vorschriften oder Pläne richten sich
 nach neuem Recht. Für die nach altem Recht erlassenen speziellen
@@ -3564,17 +3580,29 @@ Bauvorschriften und Vorschriften über die Gestaltung von Fassaden
 und Dächern gelten die Vorschriften über Bebauungspläne.
 2
 Die Verordnung betreffend Bauvorschriften für das Gebiet «Im
-Schlipf» in Riehen vom 15. Januar 1963 90) und der Beschluss des Regierungsrates betreffend Erlass spezieller Bauvorschriften für das Gebiet «In den Weilmatten» und «In den Mühlematten» in Riehen vom
-4. Februar 1958 91) bleiben als Bebauungspläne der Gemeinde Riehen
+Schlipf» in Riehen vom 15. Januar 1963 102) und der Beschluss des Regierungsrates betreffend Erlass spezieller Bauvorschriften für das Gebiet «In den Weilmatten» und «In den Mühlematten» in Riehen vom
+4. Februar 1958 103) bleiben als Bebauungspläne der Gemeinde Riehen
 wirksam.
 3
 Solange Zonenpläne nicht an die neuen Zonenvorschriften der Zonen für Freiraumnutzungen angepasst werden, gelten für die nach altem Recht festgesetzten Grünanlagen, Landwirtschaftsgebiete und
 übrige Gebiete in der Grünzone die entsprechenden Zonenvorschriften des neuen Rechts: Für Grünanlagen gilt § 40b, für Landwirtschaftsgebiete gilt § 41 und für die übrigen Gebiete in der Grünzone
-gilt § 40a dieses Gesetzes. 92)
+gilt § 40a dieses Gesetzes. 104)
 1
 
+102)
+103)
+
+SG 730.150, Nr. 82a.
+SG 730.150, Nr. 69.
+
+72
+
+Bau- und Planungsgesetz
+
+730.100
+
 I.2. Hängige Verfahren
-§ 178. 93)
+§ 178 105)
 Beim Inkrafttreten neuer Vorschriften hängige erstinstanzliche Verfahren unterstehen dem neuen Recht.
 2
 Rechtsmittelverfahren unterstehen dem Recht, das für den erstinstanzlichen Entscheid massgebend war.
@@ -3587,32 +3615,11 @@ dauern.
 Abweichende Übergangsbestimmungen bleiben vorbehalten.
 6
 § 73 Abs. 4 gilt für Neubauten, für die ab Inkrafttreten von § 73 Abs.
-4 ein Baugesuch eingereicht wird. 94)
+4 ein Baugesuch eingereicht wird. 106)
 1
 
-SG 730.150, Nr. 82a.
-SG 730.150, Nr. 69.
-92)
-§ 177 Abs. 3 beigefügt durch Ziff. XIV des GRB vom 15. 1. 2014 (wirksam seit
-2. 3. 2014; Geschäftsnr. 12.0740).
-93)
-§ 178: Abs. 1 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
-Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422); Abs. 5 beigefügt durch
-denselben GRB.
-94)
-§ 178 Abs. 6 beigefügt durch GRB vom 17. 9. 2014 (wirksam seit 2. 11. 2014;
-Geschäftsnr. 13.1835).
-90)
-91)
-
-73
-
-730.100
-
-Hochbauten
-
 I.3. Weitergeltung von Zonenvorschriften
-§ 179.
+§ 179
 Solange Zonenpläne nichts Abweichendes bestimmen, richten sich
 die zulässigen Arten der baulichen Nutzung nach altem Recht.
 2
@@ -3625,35 +3632,48 @@ Gesetzes wirksam.
 
 I.4. Erschliessungspflicht
 I.4.a) Provisorisch angelegte Strassen
-§ 180.
+§ 180
 Provisorisch angelegte Strassen und die ihnen gleichgestellten Allmendwege (§ 78 des Gesetzes vom 14. Januar 1937 über Anlegung und
 Korrektion von Strassen) sind diesem Gesetz entsprechend definitiv
 anzulegen,
 a)
 auf den Zeitpunkt der Fertigstellung von Neubauten, die eine
 gesetzmässige Erschliessung brauchen;
-b)
-wenn sie zu drei Vierteln der Bauordnung entsprechend bebaut sind. Nicht zur Bebauung bestimmte Grundstücke und
-Grundstücksbestandteile werden nicht mitgerechnet.
 1
 
+§ 177 Abs. 3 beigefügt durch Ziff. XIV des GRB vom 15. 1. 2014 (wirksam seit
+2. 3. 2014; Geschäftsnr. 12.0740).
+§ 178: Abs. 1 in der Fassung des GRB vom 20. 1. 2005 (wirksam seit 6. 3. 2005;
+Ratschlag Nr. 9230, Kommissionsbericht Nr. 9422); Abs. 5 beigefügt durch
+denselben GRB.
+106)
+§ 178 Abs. 6 beigefügt durch GRB vom 17. 9. 2014 (wirksam seit 2. 11. 2014;
+Geschäftsnr. 13.1835).
+104)
+
+105)
+
+73
+
+730.100
+b)
+
+Hochbauten
+
+wenn sie zu drei Vierteln der Bauordnung entsprechend bebaut sind. Nicht zur Bebauung bestimmte Grundstücke und
+Grundstücksbestandteile werden nicht mitgerechnet.
+
 I.4.b) Leistungen an die Landgemeinden
-§ 181.
+§ 181
 Für die vom Kanton zu übernehmenden Anteile an den Baukosten
 von Abwasseranlagen der Gemeinden, die beim Inkrafttreten dieses
 Gesetzes gebaut sind oder im Bau stehen, bleibt das alte Recht
 massgebend (§ 6 des Gesetzes vom 28. März 1912 betreffend die Kanalisation im Kantonsgebiete).
 1
 
-74
-
-Bau- und Planungsgesetz
-
-730.100
-
 I.5. Erschliessungsbeiträge
 I.5.a) Strassenbeiträge
-§ 182.
+§ 182
 Ist die Beitragspflicht vor dem Inkrafttreten des Erschliessungsbeitragsrechts dieses Gesetzes entstanden, bleibt das alte Recht massgebend. Nachzahlungen von Beiträgen für Korrektionen, die eine grössere Gebäudehöhe gestatten, werden nicht mehr erhoben.
 2
 Bei Strassenkorrektionen werden nur noch Beiträge erhoben, wenn
@@ -3676,8 +3696,14 @@ Haftungsanmerkungen für Beiträge, die nicht mehr erhoben werden
 können, werden von Amtes wegen im Grundbuch gelöscht.
 1
 
+74
+
+Bau- und Planungsgesetz
+
+730.100
+
 I.5.b) Kanalisationsbeiträge
-§ 183.
+§ 183
 Beiträge für Kanalisationen, mit deren Bau vor Inkrafttreten des
 Erschliessungsbeitragsrechts dieses Gesetzes begonnen worden ist,
 werden nach altem Recht fällig. Ihre Höhe richtet sich nach dem für
@@ -3688,14 +3714,7 @@ wird.
 Wird ein Grundstück durch eine weitere Kanalisation erschlossen,
 wird der Beitrag so festgesetzt, wie wenn die für bestehende Kanalisationen geleisteten Beiträge nach diesem Gesetz berechnet worden wären. Noch nicht geleistete Beiträge für früher erstellte Kanalisationen
 werden bei ihrer Erhebung entsprechend herabgesetzt.
-1
-
-75
-
-730.100
-
-Hochbauten
-
+3
 Bei Vergrösserung der Grundstücksfläche werden nach altem Recht
 geleistete Beiträge angerechnet, soweit damit eine längere Strecke der
 Kanalisation bezahlt worden ist als nach diesem Gesetz auf das
@@ -3705,10 +3724,10 @@ Bettingen werden 2% der Versicherungswerte der nach altem Recht
 an die Kanalisation angeschlossenen Gebäude an die massgeblichen
 Kosten der Kanalisationsstrecke angerechnet, die durch Beiträge nach
 diesem Gesetz zu finanzieren wäre.
-3
+1
 
 I.5.c) Übergangsfrist für die Landgemeinden
-§ 184.
+§ 184
 Für die Landgemeinden treten die Vorschriften dieses Gesetzes über
 Erschliessungsbeiträge fünf Jahre nach ihrem Erlass in Kraft.
 2
@@ -3717,43 +3736,29 @@ eigener Beitragsordnungen bleibt vorbehalten.
 1
 
 I.6. Mehrwertabgaben
-§ 185.
+§ 185
 Die Änderung der Zonenvorschriften des Hochbautengesetzes vom
 11. Mai 1939 durch dieses Gesetz begründet keine Abgabepflicht.
 1
 
 II. Aufgehobene Erlasse
-§ 186.
+§ 186
 1
 
 Folgende Erlasse werden aufgehoben:
 1.
 Hochbautengesetz vom 11. Mai 1939 mit Anhang;
+
+75
+
+730.100
 2.
-Verordnung betreffend die Bestimmung der Bruttogeschossfläche gemäss Hochbautengesetz vom 13. Dezember 1977;
 3.
-Beschluss des Regierungsrates betreffend die Anwendbarkeit
-der Vorschriften von § 147 des Hochbautengesetzes für die
-Messung der Wandhöhen an Halden und Böschungen vom 5.
-Dezember 1958;
+
 4.
-Verordnung betreffend minimale Mauerstärken im Kanton
-Basel-Stadt vom 20. August 1968;
 5.
-Verordnung betreffend Vorschriften über die Verwendung
-von hochwertigem und Sondermauerwerk aus Backsteinen
-im Kanton Basel-Stadt vom 20. August 1968;
 6.
-Gesetz über Bodenordnungsmassnahmen vom 20. November
-1969;
 7.
-Gesetz über Anlegung und Korrektion von Strassen vom 14.
-Januar 1937;
-
-76
-
-Bau- und Planungsgesetz
-
 8.
 9.
 10.
@@ -3762,8 +3767,22 @@ Bau- und Planungsgesetz
 13.
 14.
 
-730.100
+Hochbauten
 
+Verordnung betreffend die Bestimmung der Bruttogeschossfläche gemäss Hochbautengesetz vom 13. Dezember 1977;
+Beschluss des Regierungsrates betreffend die Anwendbarkeit
+der Vorschriften von § 147 des Hochbautengesetzes für die
+Messung der Wandhöhen an Halden und Böschungen vom 5.
+Dezember 1958;
+Verordnung betreffend minimale Mauerstärken im Kanton
+Basel-Stadt vom 20. August 1968;
+Verordnung betreffend Vorschriften über die Verwendung
+von hochwertigem und Sondermauerwerk aus Backsteinen
+im Kanton Basel-Stadt vom 20. August 1968;
+Gesetz über Bodenordnungsmassnahmen vom 20. November
+1969;
+Gesetz über Anlegung und Korrektion von Strassen vom 14.
+Januar 1937;
 Verordnung zum Gesetz über Anlegung und Korrektion von
 Strassen vom 23. Mai 1950;
 Verordnung betreffend Schutz der Allmend vor überragenden Baumästen vom 21. Mai 1940;
@@ -3775,14 +3794,14 @@ Verordnung betreffend die Konzession für Hausentwässerungsanlagen im Gebiet de
 1936;
 Gesetz betreffend die Abwasserreinigung vom 25. Juni 1975.
 
-III. Geänderte Erlasse 95)
+III. Geänderte Erlasse 107)
 
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Vorschriften, welche die Anmerkung öffentlich-rechtlicher Eigentumsbeschränkungen im Grundbuch vorsehen, sind dem Bund zur Genehmigung zu unterbreiten. Nach Eintritt der Rechtskraft setzt der Regierungsrat den Zeitpunkt der Wirksamkeit fest. 96)
+Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Vorschriften, welche die Anmerkung öffentlich-rechtlicher Eigentumsbeschränkungen im Grundbuch vorsehen, sind dem Bund zur Genehmigung zu unterbreiten. Nach Eintritt der Rechtskraft setzt der Regierungsrat den Zeitpunkt der Wirksamkeit fest. 108)
 
 Abschn. III. (§§ 187–194) enthält hier nicht abgedruckte, sondern an Ort und
 Stelle berücksichtigte Änderungen anderer Erlasse.
-96)
+108)
 Wirksam seit 1. 1. 2001.
-95)
+107)
 
-77
+76
