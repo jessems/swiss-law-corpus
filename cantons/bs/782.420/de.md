@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "782.420"
 title: "Verordnung betreffend Strassenmusik und Strassenkunst"
 lang: "de"
-version: "2012-03-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/782.420/versions/2053/show_as_json"
+version: "2017-02-26"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/782.420/versions/4086/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3546"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend Strassenmusik und Strassenkunst
 
-Vom 10. Januar 2012 (Stand 1. März 2012)
+Vom 10. Januar 2012 (Stand 26. Februar 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -24,6 +24,8 @@ beschliesst:
 ###### § 1
 
 <sup>1</sup> Die Darbietung von Strassenmusik bzw. von Strassenkunst, das heisst das mit einer Geldsammlung verbundene Musizieren oder Darbieten von Strassenkunst durch Einzelpersonen oder Gruppen bis maximal vier Personen ist auf dem Gebiet der Stadt Basel nur zu folgenden Zeiten gestattet: Montag bis Samstag, 11.00–12.30 Uhr; 16.00–20.30 Uhr.
+
+<sup>1<sup>bis</sup></sup> Die Darbietung von Strassenmusik bzw. von Strassenkunst in Gruppen von mehr als vier Personen richtet sich nach dem NöRG. \*
 
 <sup>2</sup> An Sonn- und Feiertagen ist die Darbietung von Strassenmusik bzw. von Strassenkunst verboten mit Ausnahme der verkaufsoffenen Sonntage von 13.00–18.30 Uhr.
 
@@ -58,12 +60,14 @@ KB 14.01.2012
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 10.01.2012 | 01.03.2012 | Erlass | Erstfassung | KB 14.01.2012 |
+| 14.02.2017 | 26.02.2017 | § 1 Abs. 1<sup>bis</sup> | eingefügt | KB 25.02.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 10.01.2012 | 01.03.2012 | Erstfassung | KB 14.01.2012 |
+| § 1 Abs. 1<sup>bis</sup> | 14.02.2017 | 26.02.2017 | eingefügt | KB 25.02.2017 |
 
 [^1]: SG 253.100.
 [^2]: SG 952.200.
