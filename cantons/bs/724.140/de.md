@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "724.140"
 title: "Verordnung über die Inanspruchnahme der Allmend"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/724.140/versions/3883/show_as_json"
+version: "2017-02-26"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/724.140/versions/4085/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3559"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Inanspruchnahme der Allmend
 
 (Allmendverordnung)
 
-Vom 4. August 2009 (Stand 1. Juli 2016)
+Vom 4. August 2009 (Stand 26. Februar 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -27,274 +27,127 @@ beschliesst:
 
 ## (I.) 1. [^3]Bewilligungspflichtige Allmendnutzung
 
-###### § 1
+###### § 1 \* …
 
-<sup>1</sup> Eine Bewilligung ist erforderlich für jede über den Gemeingebrauch hinausgehende Benutzung der Allmend, insbesondere für bauliche Massnahmen und Grabungen, die Benutzung durch Bauten und Anlagen, als Standort von Mobiliar, Pflanzentrögen und anderen Gegenständen; zur Licht- und Schallprojektion, zur Bewirtung, Unterhaltung, zur Werbung oder als Lagerplatz.
+###### § 2 \* …
 
-<sup>2</sup> Die besonderen Vorschriften über Messen und Märkte, das Gastgewerbe und über den Strassenverkehr bleiben vorbehalten.
+###### § 2a \* …
 
-<sup>3</sup> Soweit für die Allmendnutzung eine Verleihung von Benützungsrechten im Sinne von § 15ff. des Gesetzes über die Inanspruchnahme der Allmend durch die Verwaltung und durch Private vom 24. März 1927 erforderlich ist, richtet sich das Verfahren nach den entsprechenden Vorschriften dieses Gesetzes.
-
-###### § 2
-
-<sup>1</sup> Bewilligungen auf dem Areal der Rheinhäfen im Zusammenhang mit der Nutzung der Landflächen oder Gewässern können durch das Tiefbauamt koordiniert und erteilt werden. Die zuständige Behörde der Schweizerischen Rheinhäfen ist jeweils als prüfende Fachinstanz mit einzubeziehen. Deren Entscheid gilt als verbindlich.
-
-###### § 2a \*
-
-<sup>1</sup> Mit einer Zirkusbewilligung räumt die Bewilligungsbehörde das Recht ein, auf bestimmten Plätzen zirzensische Vorstellungen darzubieten.
-
-<sup>2</sup> Die von der Bewilligungsbehörde bewilligten Zirkusse spielen auf der Rosentalanlage.
-
-###### § 3
-
-<sup>1</sup> Die Landgemeinden ordnen die Benutzung der Allmend im Rahmen des übergeordneten Rechts selbständig.
+###### § 3 \* …
 
 ## (I.) 2. Nicht bewilligungspflichtige Allmendnutzung
 
-###### § 4
-
-<sup>1</sup> Von der Bewilligungspflicht ausgenommen sind folgende Arten der Allmendnutzung:
-
-- a) musikalische oder theatralische Darbietungen im Rahmen der Vorschriften der Verordnung betreffend Strassenmusizieren vom 17. März 1981;
-- b) der Aushang von Flaggen ohne Werbecharakter, oder Darstellungen an öffentlichen Feiertagen und während Anlässen, an denen die Beflaggung üblich ist oder im öffentlichen Interesse liegt.
-
-<sup>2</sup> Die Befreiung von der Bewilligungspflicht entbindet nicht von der Pflicht, die Vorschriften des materiellen Rechts einzuhalten.
-
-<sup>3</sup> Das Tiefbauamt kann im Einvernehmen mit der Stadtbildkommission weitere Arten der Allmendnutzung von der Bewilligungspflicht entbinden.
+###### § 4 \* …
 
 ## (I.) 3. Beschränkung der Bewilligung
 
-###### § 5
+###### § 5 \* …
 
-<sup>1</sup> Reklamereiter, Plakatständer und Ähnliches werden nur auf begründetes Gesuch bewilligt, wenn
-
-- a) sie auf Geschäftsräume hinweisen, die sich nicht im Erdgeschoss befinden oder die nicht über ein von der Strasse einzusehendes Schaufenster verfügen, und
-- b) der Zugang und die Sicht auf die Schaufenster sowie zum Eingang im Erdgeschoss nicht beeinträchtigt werden, und
-- c) die örtlichen Verhältnisse es zulassen.
-
-###### § 6
-
-<sup>1</sup> Werbeveranstaltungen auf der Allmend werden nur auf begründetes Gesuch bewilligt, wenn sie aufgrund eines präventiven, sportlichen oder kulturellen Charakters im öffentlichen Interesse liegen.
+###### § 6 \* …
 
 # II. Verfahrensarten
 
 ## (II.) 1. Ordentliches Bewilligungsverfahren
 
-###### § 7
-
-<sup>1</sup> Im ordentlichen Bewilligungsverfahren werden die Vorhaben öffentlich angezeigt. Das Tiefbauamt legt fest, welche Unterlagen einzureichen sind.
+###### § 7 \* …
 
 ## (II.) 2. Vereinfachtes Bewilligungsverfahren
 
-###### § 8
-
-<sup>1</sup> Im vereinfachten Bewilligungsverfahren ohne Publikation werden Vorhaben von geringer Bedeutung, die keine wesentliche Beeinträchtigung Dritter hervorrufen, geprüft. Das Tiefbauamt führt eine Liste der Vorhaben, die dieser Anforderung genügen. Es legt fest, welche Unterlagen einzureichen sind.
+###### § 8 \* …
 
 ## (II.) 3. Reservationen für Grossanlässe
 
-###### § 9
-
-<sup>1</sup> Reservationen von Veranstaltungsorten für Anlässe, welche ganze Plätze oder Anlagen beanspruchen, sind mittels Verfügung zu eröffnen. Reservationen verfallen automatisch 3 Monate vor dem ersten reservierten Zeitpunkt, wenn bis dahin kein vollständiges Begehren zur entsprechenden Reservation eingereicht wurde.
+###### § 9 \* …
 
 # III. Zuständigkeit und Koordination
 
 ## (III.) 1. Tiefbauamt
 
-###### § 10
-
-<sup>1</sup> Wenn nichts anderes bestimmt ist, ist das Tiefbauamt für den Vollzug der Vorschriften bezüglich Allmend zuständig.
+###### § 10 \* …
 
 ## (III.) 2. Koordinationspflicht
 
-###### § 11
+###### § 11 \* …
 
-<sup>1</sup> Das Tiefbauamt sorgt für eine ausreichende Koordination der Verfahren und der Beurteilungen, wenn ein Vorhaben von mehreren Stellen zu prüfen ist.
-
-<sup>2</sup> Es überwacht die Ausführung bzw. Durchführung.
-
-<sup>3</sup> Es erlässt die zur Erfüllung seiner Aufgaben nötigen Verfügungen.
-
-###### § 12
-
-<sup>1</sup> Ist ein Vorhaben auf der Allmend von mehreren Behörden zu prüfen, sind die Entscheide aufeinander abzustimmen.
+###### § 12 \* …
 
 # IV. Ablauf des Bewilligungsverfahrens
 
 ## (IV.) 1. Allmendnutzungsbegehren
 
-###### § 13
-
-<sup>1</sup> Begehren sind auf dem amtlichen Formular einzureichen. Die zur Prüfung des Vorhabens nötigen Pläne und Beschreibungen sowie Anträge auf Ausnahmebewilligungen sind beizulegen.
-
-<sup>2</sup> Das Begehren ist von der Gesuchstellerin oder dem Gesuchsteller und der von ihr bezeichneten verantwortlichen natürlichen Person im Original zu unterzeichnen, soweit es nicht mit Zustimmung des Tiefbauamtes per E-Mai eingereicht wird.
-
-<sup>3</sup> Auf unvollständige Begehren tritt das Tiefbauamt nicht ein.
+###### § 13 \* …
 
 ## (IV.) 2. Beurteilung
 
-###### § 14 a) Zulassungs- und Prüfungsverfahren
+###### § 14 \* …
 
-<sup>1</sup> Das Tiefbauamt führt eine Vorprüfung durch. Sind die Gesuchsunterlagen vollständig, überweist es das Begehren an die zur Mitwirkung zuständigen Behörden.
+###### § 15 \* …
 
-<sup>2</sup> Das Tiefbauamt kann zur Abklärung von Grundsatzfragen oder wesentlichen Teilfragen ein Zulassungsverfahren durchführen. Nach Abschluss des Zulassungsverfahrens wird das Prüfungsverfahren eingeleitet.
+###### § 16 \* …
 
-<sup>3</sup> Werden bei der Vorprüfung oder im Zulassungsverfahren schwerwiegende Verstösse gegen öffentlichrechtliche Vorschriften festgestellt, wird das Begehren ohne Publikation abgewiesen.
+###### § 17 \* …
 
-###### § 15 b) Stellungnahmen mitwirkender Behörden
-
-<sup>1</sup> Das Tiefbauamt entscheidet aufgrund einer umfassenden Interessenabwägung über die Stellungnahmen mitwirkender Behörden.
-
-<sup>2</sup> Ausgenommen sind Stellungnahmen, die eine Rechtsnorm als verbindlich bezeichnet.
-
-<sup>3</sup> Ablehnende Stellungnahmen sowie Anträge für Auflagen oder Bedingungen sind von den mitwirkenden Behörden zu begründen.
-
-###### § 16 c) Bearbeitungsfristen
-
-<sup>1</sup> Im Zulassungsverfahren erfolgt die Prüfung durch die mitwirkenden Behörden in der Regel parallel je innerhalb von zwei Wochen.
-
-<sup>2</sup> Im Prüfungsverfahren bearbeiten die mitwirkenden Behörden die Begehren je innerhalb von zwei Wochen. Bei komplizierten Begehren kann das Tiefbauamt eine Verlängerung der Frist für eine mitwirkende Behörde gewähren, soweit damit die Bearbeitungsfrist des Tiefbauamts gemäss § 22 eingehalten werden kann.
-
-###### § 17 d) Fristüberschreitung
-
-<sup>1</sup> Werden Bearbeitungsfristen nicht eingehalten, kann das Tiefbauamt die säumige Behörde nochmals zur Stellungnahme aufbieten oder andere Behörden oder Sachverständige mit den Beurteilungen beauftragen, die es für seinen Entscheid braucht.
-
-###### § 18 e) Sachverständige
-
-<sup>1</sup> Bei Vorhaben, deren Prüfung Sachwissen erfordert, über das die mitwirkenden Behörden selbst nicht verfügen, kann das Tiefbauamt auf Kosten der Gesuchstellerin oder des Gesuchstellers externe Sachverständige beiziehen.
+###### § 18 \* …
 
 ## (IV.) 3. Auflage- und Einspracheverfahren
 
-###### § 19 a) Publikation
+###### § 19 \* …
 
-<sup>1</sup> Das Tiefbauamt zeigt Gesuche, die im ordentlichen Verfahren behandelt werden, im Kantonsblatt an.
+###### § 20 \* …
 
-###### § 20 b) Einsichtnahme
-
-<sup>1</sup> Die Gesuchsunterlagen können während der Einsprachefrist beim Tiefbauamt (zentrale Anlaufstelle) eingesehen werden.
-
-###### § 21 c) Einsprachen
-
-<sup>1</sup> Einsprachen sind innert 30 Tagen nach der Publikation des Begehrens im Kantonsblatt im Doppel beim Tiefbauamt einzureichen. Sie müssen eine Begründung enthalten.
-
-<sup>2</sup> Privatrechtliche Ansprüche können nicht geltend gemacht werden.
-
-<sup>3</sup> Das Tiefbauamt stellt die Einsprachen der Gesuchstellerin oder dem Gesuchsteller zu. Es setzt ihr oder ihm eine Frist zur Stellungnahme, wenn die Einwände nicht offensichtlich unzulässig oder unbegründet sind.
+###### § 21 \* …
 
 # V. Entscheid
 
 ## (V.) 1. Form, Inhalt und Bearbeitungsfrist
 
-###### § 22
-
-<sup>1</sup> Das Tiefbauamt entscheidet über das Begehren in Verfügungsform.
-
-<sup>2</sup> Im Entscheid werden auch die Dauer, Gebühr und Auflagen sowie allfällige Abnahme-, Freigabe- und Anzeigebestimmungen festgelegt und die Entscheide, Bedingungen und Auflagen von übergeordneten und mitwirkenden eidgenössischen, kantonalen und kommunalen Behörden eröffnet.
-
-<sup>3</sup> Über Begehren und Einsprachen entscheidet das Tiefbauamt in der Regel innerhalb von drei Monaten. Die Frist bemisst sich ab Eingang eines prüfbaren Begehrens.
+###### § 22 \* …
 
 ## (V.) 2. Einsprachebeantwortung
 
-###### § 23
-
-<sup>1</sup> Einspracheantworten sind gleichzeitig mit der oder vor der Eröffnung des Entscheides über das Begehren zu eröffnen.
-
-<sup>2</sup> Bei einer grossen Zahl von Einsprecherinnen und Einsprechern können die Einsprachen durch Publikation im Kantonsblatt und im Internet beantwortet werden.
-
-<sup>3</sup> Bei Einsprachen mit mehreren Unterschriften wird die Einsprachebeantwortung nur der Erstunterzeichnerin oder dem Erstunterzeichner eröffnet.
+###### § 23 \* …
 
 ## (V.) 3. Rekurs
 
-###### § 24
-
-<sup>1</sup> Gegen einen Entscheid des Tiefbauamtes kann nach den allgemeinen Bestimmungen Rekurs erhoben werden.
+###### § 24 \* …
 
 # VI. Umsetzung des Entscheides
 
 ## (VI.) 1. Verantwortliche Person
 
-###### § 25
-
-<sup>1</sup> Die Bewilligungsinhaberin oder der Bewilligungsinhaber ist für die Einhaltung der Vorschriften verantwortlich.
-
-<sup>2</sup> Für juristische Personen ist der Bewilligungsbehörde entsprechend eine natürliche Person als die verantwortliche Person zu nennen.
+###### § 25 \* …
 
 ## (VI.) 2. Anzeigen
 
-###### § 26
-
-<sup>1</sup> Die verantwortliche Person oder die Gesuchstellerin resp. der Gesuchsteller hat den Beginn und das Ende der bewilligten Aktivitäten dem Tiefbauamt mit dem amtlichen Formular anzuzeigen, soweit dies im Entscheid vorgesehen ist.
+###### § 26 \* …
 
 # VII. Abnahme und Freigabe von Bauten und Anlagen
 
 ## (VII.) 1. Abnahmeanforderung
 
-###### § 27
-
-<sup>1</sup> Folgende Vorschriften betreffend Abnahme und Freigabe gelten bei Bauten und Anlagen, soweit dies im Entscheid vorgesehen ist.
+###### § 27 \* …
 
 ## (VII.) 2. Abnahmen
 
-###### § 28 a) Durch das Tiefbauamt
+###### § 28 \* …
 
-<sup>1</sup> Nach Eingang der Fertigstellungsanzeigen ordnet das Tiefbauamt die erforderlichen Abnahmen an. Wenn nötig bietet es dazu die mitwirkenden Behörden auf.
-
-<sup>2</sup> Das Tiefbauamt und die mitwirkenden Behörden können die Gesuchstellerin oder den Gesuchsteller vor Abnahmen zu technischen Prüfungen verpflichten.
-
-###### § 29 b) Durch mitwirkende Behörden
-
-<sup>1</sup> Wenn bei der Abnahme durch das Tiefbauamt eine abschliessende Prüfung nicht möglich ist, können die mitwirkenden Behörden weitere Abnahmen anordnen.
+###### § 29 \* …
 
 ## (VII.) 3. Fristen und Mängelbehebung
 
-###### § 30
-
-<sup>1</sup> Abnahmen sind innerhalb von zwei Wochen nach den angezeigten Fertigstellungsterminen oder dem Eingang zusätzlich verlangter Prüfberichte vorzunehmen.
-
-<sup>2</sup> Das Tiefbauamt oder die mitwirkende Behörde, die eine weitere Abnahme angeordnet hat, verzeichnet festgestellte und gemeldete Mängel in einem Abnahmeprotokoll und setzt der Gesuchstellerin oder dem Gesuchsteller Frist zu ihrer Behebung.
-
-<sup>3</sup> Für die Behebung von Mängeln, die nach der Abnahme festgestellt oder gemeldet werden, hat die sachlich zuständige Behörde zu sorgen.
+###### § 30 \* …
 
 ## (VII.) 4. Freigabe
 
-###### § 31
-
-<sup>1</sup> Das Tiefbauamt verfügt die Freigabe der Bauten und Anlagen, wenn sie bei der Abnahme keine wesentlichen Sicherheitsmängel aufweisen und den Anforderungen des Umwelt- und Gesundheitsschutzes entsprechen.
-
-<sup>2</sup> Bauten und Anlagen dürfen erst in Betrieb genommen werden, wenn sie vom Tiefbauamt freigegeben worden sind und wenn die nötigen Betriebsbewilligungen vorliegen.
-
-<sup>3</sup> Mit der Prüfung und Bewilligung einer Baute oder Anlage sowie mit der Abnahme und Freigabe der Bau- und Einrichtungsarbeiten übernimmt die Behörde keine Verantwortung für den durch die Benutzung der Baute oder Anlage oder deren Betrieb entstehenden Schaden.
+###### § 31 \* …
 
 # VIII. Abwehr- und Vollstreckungsmassahmen
 
-###### § 32
+###### § 32 \* …
 
-<sup>1</sup> Das zuständige Vollzugsorgan verfügt die Einstellung der Veränderung oder Nutzung der Allmend,
+###### § 33 \* …
 
-- a) wenn für das Vorhaben nötige Bewilligungen fehlen;
-- b) wenn vom bewilligten Projekt abgewichen wird oder Vorschriften missachtet werden;
-- c) bei drohender Gefahr.
-
-<sup>2</sup> Die gestützt auf diese Bestimmungen erlassenen Verfügungen werden sofort wirksam. Das zuständige Vollzugsorgan kann die Durchsetzung der Verfügung aufschieben, wenn es wichtige Interessen von Nutzungsberechtigten rechtfertigen.
-
-###### § 33
-
-<sup>1</sup> Zur Vollstreckung von Verfügungen ergreift das Tiefbauamt folgende Massnahmen:
-
-- a) Ersatzvornahme durch das Tiefbauamt selbst oder durch beauftragte Dritte auf Kosten der säumigen oder verhinderten Pflichtigen. Die Kosten sind durch besondere Verfügung festzusetzen.
-- b) \* Überweisung mit Antrag an die Staatsanwaltschaft wegen Widerhandlung gegen § 56 Übertretungsstrafgesetz.
-- c) \* Überweisung mit Antrag an die Staatsanwaltschaft wegen Ungehorsams nach Art. 292 des Schweizerischen Strafgesetzbuches, soweit keine andere Strafbestimmung anwendbar ist.
-
-<sup>2</sup> Bevor das Tiefbauamt zu Zwangsmitteln greift, droht es sie den Pflichtigen an und räumt ihnen eine angemessene Erfüllungsfrist ein.
-
-<sup>3</sup> Bei der Ersatzvornahme kann das Tiefbauamt auf die Androhung und die Einräumung einer Erfüllungsfrist verzichten, wenn Gefahr im Verzug ist.
-
-###### § 33a \*
-
-<sup>1</sup> Das zuständige Vollzugsorgan kann unrechtmässig auf Allmend angebrachte Plakate ohne vorgängige Androhung und Einräumung einer Erfüllungsfrist entfernen, bzw. ihre Entfernung veranlassen.
-
-<sup>2</sup> Die Kosten für die Entfernung werden der Verursacherin oder dem Verursacher auferlegt. Die Kosten sind durch besondere Verfügung festzusetzen.
-
-<sup>3</sup> Verursacherin oder Verursacher ist, wer das Plakat anbringt oder das Anbringen in Auftrag gibt.
+###### § 33a \* …
 
 # IX. Vorschriften über Arbeiten in der Allmend
 
@@ -446,20 +299,86 @@ KB 08.08.2009
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 04.08.2009 | 01.09.2009 | Erlass | Erstfassung | KB 08.08.2009 |
-| 04.05.2010 | 09.05.2010 | § 33a | eingefügt | - |
-| 17.09.2013 | 01.01.2014 | § 2a | eingefügt | - |
 | 28.06.2016 | 01.07.2016 | § 33 Abs. 1, lit. b) | geändert | KB 02.07.2016 |
 | 28.06.2016 | 01.07.2016 | § 33 Abs. 1, lit. c) | geändert | KB 02.07.2016 |
+| 14.02.2017 | 26.02.2017 | § 1 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 2 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 2a | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 3 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 4 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 5 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 6 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 7 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 8 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 9 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 10 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 11 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 12 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 13 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 14 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 15 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 16 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 17 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 18 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 19 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 20 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 21 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 22 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 23 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 24 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 25 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 26 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 27 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 28 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 29 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 30 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 31 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 32 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 33 | aufgehoben | KB 25.02.2017 |
+| 14.02.2017 | 26.02.2017 | § 33a | aufgehoben | KB 25.02.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.08.2009 | 01.09.2009 | Erstfassung | KB 08.08.2009 |
-| § 2a | 17.09.2013 | 01.01.2014 | eingefügt | - |
+| § 1 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 2 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 2a | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 3 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 4 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 5 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 6 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 7 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 8 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 9 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 10 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 11 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 12 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 13 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 14 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 15 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 16 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 17 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 18 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 19 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 20 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 21 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 22 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 23 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 24 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 25 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 26 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 27 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 28 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 29 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 30 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 31 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 32 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
+| § 33 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
 | § 33 Abs. 1, lit. b) | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
 | § 33 Abs. 1, lit. c) | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
-| § 33a | 04.05.2010 | 09.05.2010 | eingefügt | - |
+| § 33a | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
 
 [^1]: SG 724.100.
 [^2]: SG 730.100.
