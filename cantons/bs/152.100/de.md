@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.100"
 title: "Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/3973/show_as_json"
+version: "2017-02-26"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.100/versions/4079/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2877"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Geschäftsordnung des Grossen Rates
 
 (GO)
 
-Vom 29. Juni 2006 (Stand 1. Juli 2016)
+Vom 29. Juni 2006 (Stand 26. Februar 2017)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -692,7 +692,7 @@ erlässt folgendes Gesetz:
 - a) Kommission für Denkmalsubventionen;
 - b) Erziehungsrat;
 - c) \* …
-- d) Verwaltungsrat der Industriellen Werke Basel;
+- d) \* …
 - e) \* …
 
 <sup>2</sup> Die Amtsdauer der ratsexternen Gremien entspricht derjenigen der vom Regierungsrat gewählten Kommissionen.
@@ -792,6 +792,7 @@ KB 05.07.2006
 | 09.09.2015 | 25.10.2015 | § 74 Abs. 1 | geändert | KB 12.09.2015 |
 | 09.12.2015 | 06.06.2016 | § 85 Abs. 1, lit. c) | aufgehoben | KB 12.12.2015 |
 | 09.12.2015 | 06.06.2016 | § 85 Abs. 1, lit. e) | aufgehoben | KB 19.12.2015 |
+| 11.01.2017 | 26.02.2017 | § 85 Abs. 1, lit. d) | aufgehoben | KB 14.01.2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -856,6 +857,7 @@ KB 05.07.2006
 | Titel (4.)IV. | 17.10.2012 | 01.02.2013 | geändert | - |
 | § 85 | 17.10.2012 | 01.02.2013 | totalrevidiert | - |
 | § 85 Abs. 1, lit. c) | 09.12.2015 | 06.06.2016 | aufgehoben | KB 12.12.2015 |
+| § 85 Abs. 1, lit. d) | 11.01.2017 | 26.02.2017 | aufgehoben | KB 14.01.2017 |
 | § 85 Abs. 1, lit. e) | 09.12.2015 | 06.06.2016 | aufgehoben | KB 19.12.2015 |
 | § 88 | 17.10.2012 | 01.02.2013 | aufgehoben | - |
 
