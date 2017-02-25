@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.300"
 title: "Gesetz über die Industriellen Werke Basel"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.300/versions/3853/show_as_json"
+version: "2017-02-26"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.300/versions/4078/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2834"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Industriellen Werke Basel
 
 (IWB-Gesetz)
 
-Vom 11. Februar 2009 (Stand 1. Januar 2010)
+Vom 11. Februar 2009 (Stand 26. Februar 2017)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -112,19 +112,28 @@ beschliesst:
 - b) die Geschäftsleitung;
 - c) die Revisionsstelle.
 
+<sup>2</sup> Personen, die miteinander verheiratet sind, in eingetragener Partnerschaft oder in einem gefestigten Konkubinat leben, im ersten oder zweiten Grad verwandt oder verschwägert sind, dürfen nicht gleichzeitig den Organen gemäss Abs. 1 angehören. \*
+
 ## III. 2. Wahl des Verwaltungsrates
 
 ###### § 9
 
-<sup>1</sup> Der Verwaltungsrat besteht aus sieben Mitgliedern. Drei der Mitglieder werden vom Grossen Rat und vier der Mitglieder vom Regierungsrat für eine Amtsdauer von vier Jahren gewählt. Wiederwahl ist möglich. Die Mitglieder des Verwaltungsrates stehen in keinem Anstellungsverhältnis mit den IWB.
+<sup>1</sup> Der Verwaltungsrat besteht aus sieben Mitgliedern. Die Mitglieder werden vom Regierungsrat für eine Amtsdauer von vier Jahren gewählt. Wiederwahl ist möglich, insgesamt darf die Amtszeit eines Mitglieds 16 Jahre nicht überschreiten. Die Mitglieder des Verwaltungsrates stehen in keinem Anstellungsverhältnis mit den IWB. \*
 
 <sup>2</sup> Der Regierungsrat bestimmt die Präsidentin oder den Präsidenten.
 
-<sup>3</sup> Bei der Wahl der Mitglieder des Verwaltungsrates und der Präsidentin oder des Präsidenten berücksichtigen der Regierungsrat und der Grosse Rat die fachlichen Qualifikationen und die relevanten Erfahrungen der Mitglieder des Verwaltungsrates. Der Regierungsrat wählt die von ihm zu wählenden Mitglieder des Verwaltungsrates erst, nachdem der Grosse Rat die von diesem zu wählenden Mitglieder des Verwaltungsrates gewählt hat.
+<sup>3</sup> Bei der Wahl der Mitglieder des Verwaltungsrates und der Präsidentin oder des Präsidenten berücksichtigt der Regierungsrat die fachlichen Qualifikationen und die relevanten Erfahrungen der Mitglieder des Verwaltungsrates. Der Verwaltungsrat ist ausgewogen zusammenzusetzen, sodass er in seiner Gesamtheit alle für die Führung der IWB wesentlichen Kompetenzen abdeckt. Die Mitglieder des Verwaltungsrates müssen für ihre Tätigkeit bei den IWB qualifiziert und in der Lage sein, die Aktivitäten der IWB selbständig zu beurteilen. Darüber hinaus müssen sie Verständnis für den Leistungsauftrag und die öffentliche Aufgabe der IWB aufweisen. \*
+
+<sup>3<sup>bis</sup></sup> Nicht wählbar in den Verwaltungsrat sind \*
+
+- a) Mitglieder des Grossen Rates;
+- b) Mitglieder des Regierungsrat und weitere Magistratspersonen;
+- c) Mitarbeitende der kantonalen Verwaltung, denen Aufgaben im Zusammenhang mit den IWB übertragen sind;
+- d) Mitglieder von Strategie- und Aufsichtsorganen von öffentlich-rechtlichen Anstalten, die vollumfänglich von öffentlichen Organen des Kantons bestellt werden.
 
 <sup>4</sup> Der Regierungsrat legt die Entschädigung der Verwaltungsratsmitglieder fest.
 
-<sup>5</sup> Der Regierungsrat und der Grosse Rat können die von ihnen gewählten Mitglieder des Verwaltungsrates jederzeit abberufen.
+<sup>5</sup> Der Regierungsrat kann die Mitglieder des Verwaltungsrates jederzeit abberufen. \*
 
 ## III. 3. Aufgaben des Verwaltungsrates
 
@@ -136,11 +145,11 @@ beschliesst:
 
 - a) Oberste Leitung des Unternehmens und Überwachung der Geschäftsleitung;
 - b) Wahl der Mitglieder der Geschäftsleitung;
-- c) Erlass des Organisationsreglements und des Kaderreglements;
+- c) \* Erlass des Organisationsreglements und des Kaderreglements unter Vorbehalt der Genehmigung durch den Regierungsrat;
 - d) Festlegung der strategischen Unternehmensziele im Rahmen des Leistungsauftrages, des Investitionsprogramms und der Eigentümerstrategie;
 - e) Genehmigung der Geschäftsplanung und des Budgets;
 - f) Erlass oder Änderungen der Allgemeinen Anstellungsbedingungen sowie Genehmigung eines Gesamtarbeitsvertrages (GAV);
-- g) Durchführung einer angemessenen Risikokontrolle;
+- g) \* Durchführung einer angemessenen Risikokontrolle insbesondere durch Errichtung und Aufrechterhaltung eines der Risikostruktur der IWB angepassten Risikomanagements und eines internen Kontrollsystems (IKS);
 - h) Erlass der Gebührentarife für Leistungen im Bereich der öffentlichen Aufgaben unter Vorbehalt der Genehmigung durch den Regierungsrat sowie Erlass weiterer Ausführungsbestimmungen;
 - i) Antragstellung an den Regierungsrat betreffend Genehmigung der Jahresrechnung und der Gewinnverwendung;
 - j) Genehmigung der Gründung von Tochtergesellschaften sowie der Beteiligung an anderen Unternehmen.
@@ -162,6 +171,8 @@ beschliesst:
 <sup>1</sup> Die Revisionsstelle wird vom Regierungsrat für eine Amtsdauer von einem Jahr gewählt. Wiederwahl ist möglich.
 
 <sup>2</sup> Die Revisionsstelle prüft die Buchführung und Jahresrechnung. Sie erstattet dem Verwaltungsrat und dem Regierungsrat schriftlich über das Ergebnis ihrer Prüfung Bericht.
+
+<sup>3</sup> Die Finanzaufsicht wird durch die Finanzkontrolle des Kantons Basel-Stadt wahrgenommen. Der Aufsichtsbereich richtet sich nach dem Finanzkontrollgesetz. \*
 
 ## III. 6. Personal, Anstellungsverhältnis
 
@@ -317,7 +328,7 @@ beschliesst:
 
 <sup>2</sup> Für den Abschluss des Leistungsauftrages ist auf der Seite des Kantons der Regierungsrat zuständig. Der Leistungsauftrag und die Gesamtinvestitionen werden dem Grossen Rat zur Genehmigung vorgelegt. Der Entscheid des Grossen Rates zu den Gesamtinvestitionen untersteht dem fakultativen Referendum.
 
-<sup>3</sup> Investitionen betreffend den Aufbau eines Netzes für eine neue netzgebundene Technologie bedürfen einer eigenen Genehmigung durch den Grossen Rat. Der entsprechende Beschluss des Grossen Rates untersteht dem fakultativen Referendum.
+<sup>3</sup> Investitionen betreffend den Aufbau eines Netzes für eine neue netzgebundene Technologie bedürfen einer eigenen Genehmigung durch den Grossen Rat. Der entsprechende Beschluss des Grossen Rates untersteht dem fakultativen Referendum. Die Eignerstrategie des Regierungsrates für die IWB wird dem Grossen Rat zusammen mit dem Leistungsauftrag zur Kenntnis gebracht. \*
 
 <sup>4</sup> Investitionen in Neu- und Ersatzbauten von Anlagen auf dem Gebiet des Kantons Basel-Stadt mit einem Volumen von über 30 Millionen Franken bedürfen einer eigenen Genehmigung durch den Grossen Rat. Der entsprechende Beschluss des Grossen Rates untersteht dem fakultativen Referendum.
 
@@ -327,6 +338,8 @@ beschliesst:
 
 <sup>1</sup> Die IWB unterstehen der Aufsicht des Regierungsrates. Er nimmt seine Aufsichtsfunktion im Rahmen der gemäss diesem Gesetz übertragenen Zuständigkeit wahr und berichtet dem Grossen Rat alle vier Jahre über die Einhaltung des Leistungsauftrags gemäss § 27.
 
+<sup>1<sup>bis</sup></sup> Der Regierungsrat genehmigt das Organisationsreglement und das Kaderreglement der IWB. \*
+
 <sup>2</sup> Der Regierungsrat ist berechtigt, im Rahmen seiner Aufsichtsbefugnisse Auskünfte zu verlangen und in Unterlagen Einsicht zu nehmen. Er ist gegenüber Dritten und anderen Behörden zur Wahrung des Geschäftsgeheimnisses der IWB verpflichtet.
 
 <sup>3</sup> Der Verwaltungsrat erstattet dem Regierungsrat jährlich und auf Verlangen Bericht über die Unternehmensstrategie und über wichtige Projekte sowie über den Geschäftsgang.
@@ -335,11 +348,19 @@ beschliesst:
 
 <sup>5</sup> Der Regierungsrat genehmigt die Gebührentarife für Leistungen gemäss öffentlichem Auftrag gemäss § 23.
 
-## VI. 3. Genehmigung der Jahresrechnung und Gewinnverwendung
+###### § 28<sup>bis</sup> \*
+
+<sup>1</sup> Dem Grossen Rat obliegt die Oberaufsicht.
+
+<sup>2</sup> Die zuständigen Oberaufsichtskommissionen haben alle für die Oberaufsicht notwendigen Einsichts- und Informationsrechte, sofern diesen nicht schwerwiegende private oder öffentliche Interessen entgegenstehen.
+
+## VI. 3. Genehmigung der Jahresrechnung und Gewinnverwendung, Entlastung des Verwaltungsrats \*
 
 ###### § 29
 
-<sup>1</sup> Der Regierungsrat genehmigt die Jahresrechnung und den Bericht der Revisionsstelle und entscheidet über die Ausschüttungen an den Kanton, die Zuweisung an die Reserven und den Gewinnvortrag auf die neue Rechnung. Die Jahresrechnung wird vom Regierungsrat dem Grossen Rat zur Kenntnis gebracht.
+<sup>1</sup> Der Regierungsrat genehmigt die Jahresrechnung unter Kenntnisnahme des Berichts der Revisionsstelle und entscheidet über die Ausschüttungen an den Kanton, die Zuweisung an die Reserven und den Gewinnvortrag auf die neue Rechnung. Die Jahresrechnung wird vom Regierungsrat dem Grossen Rat zur Kenntnis gebracht. \*
+
+<sup>2</sup> Mit der Genehmigung der Jahresrechnung entscheidet der Regierungsrat über die Entlastung der Mitglieder des Verwaltungsrats. \*
 
 ## VI. 4. Konzession zur Nutzung von Allmend und Wasserentnahmen aus öffentlichen Gewässern
 
@@ -461,7 +482,11 @@ b) Gesetz über die Geschäftsordnung des Grossen Rates (GO): Das Gesetz über d
 
 <sup>1</sup> Der Regierungsrat erlässt die erforderlichen Übergangs- und Ausführungsbestimmungen auf dem Verordnungswege. Er ist zu allen Handlungen ermächtigt, die für die Überführung des Betriebs der IWB auf die öffentlich-rechtliche Anstalt IWB erforderlich sind und legt insbesondere das Verhältnis zwischen Dotationskapital und dem an den Kanton rückzahlbaren Fremdkapital fest.
 
-Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit.[^5]
+###### § 45 \* Übergangsbestimmung zur Änderung betr. § 9 Abs. 1 und Abs. 3<sup>bis</sup>[^5]
+
+<sup>1</sup> Die Neuwahl des Verwaltungsrats durch den Regierungsrat erfolgt auf Beginn der Amtsperiode vom 1. Januar 2018 bis 31. Dezember 2021.
+
+Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit.[^6]
 
 KB 14.02.2009
 
@@ -470,15 +495,46 @@ KB 14.02.2009
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 11.02.2009 | 01.01.2010 | Erlass | Erstfassung | KB 14.02.2009 |
+| 11.01.2017 | 26.02.2017 | § 8 Abs. 2 | eingefügt | KB 14.01.2017 |
+| 11.01.2017 | 26.02.2017 | § 9 Abs. 1 | geändert | KB 14.01.2017 |
+| 11.01.2017 | 26.02.2017 | § 9 Abs. 3 | geändert | KB 14.01.2017 |
+| 11.01.2017 | 26.02.2017 | § 9 Abs. 3<sup>bis</sup> | eingefügt | KB 14.01.2017 |
+| 11.01.2017 | 26.02.2017 | § 9 Abs. 5 | geändert | KB 14.01.2017 |
+| 11.01.2017 | 26.02.2017 | § 10 Abs. 2, lit. c) | geändert | KB 14.01.2017 |
+| 11.01.2017 | 26.02.2017 | § 10 Abs. 2, lit. g) | geändert | KB 14.01.2017 |
+| 11.01.2017 | 26.02.2017 | § 12 Abs. 3 | eingefügt | KB 14.01.2017 |
+| 11.01.2017 | 26.02.2017 | § 27 Abs. 3 | geändert | KB 14.01.2017 |
+| 11.01.2017 | 26.02.2017 | § 28 Abs. 1<sup>bis</sup> | eingefügt | KB 14.01.2017 |
+| 11.01.2017 | 26.02.2017 | § 28<sup>bis</sup> | eingefügt | KB 14.01.2017 |
+| 11.01.2017 | 26.02.2017 | Titel VI. 3. | geändert | KB 14.01.2017 |
+| 11.01.2017 | 26.02.2017 | § 29 Abs. 1 | geändert | KB 14.01.2017 |
+| 11.01.2017 | 26.02.2017 | § 29 Abs. 2 | eingefügt | KB 14.01.2017 |
+| 11.01.2017 | 26.02.2017 | § 45 | eingefügt | KB 14.01.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.02.2009 | 01.01.2010 | Erstfassung | KB 14.02.2009 |
+| § 8 Abs. 2 | 11.01.2017 | 26.02.2017 | eingefügt | KB 14.01.2017 |
+| § 9 Abs. 1 | 11.01.2017 | 26.02.2017 | geändert | KB 14.01.2017 |
+| § 9 Abs. 3 | 11.01.2017 | 26.02.2017 | geändert | KB 14.01.2017 |
+| § 9 Abs. 3<sup>bis</sup> | 11.01.2017 | 26.02.2017 | eingefügt | KB 14.01.2017 |
+| § 9 Abs. 5 | 11.01.2017 | 26.02.2017 | geändert | KB 14.01.2017 |
+| § 10 Abs. 2, lit. c) | 11.01.2017 | 26.02.2017 | geändert | KB 14.01.2017 |
+| § 10 Abs. 2, lit. g) | 11.01.2017 | 26.02.2017 | geändert | KB 14.01.2017 |
+| § 12 Abs. 3 | 11.01.2017 | 26.02.2017 | eingefügt | KB 14.01.2017 |
+| § 27 Abs. 3 | 11.01.2017 | 26.02.2017 | geändert | KB 14.01.2017 |
+| § 28 Abs. 1<sup>bis</sup> | 11.01.2017 | 26.02.2017 | eingefügt | KB 14.01.2017 |
+| § 28<sup>bis</sup> | 11.01.2017 | 26.02.2017 | eingefügt | KB 14.01.2017 |
+| Titel VI. 3. | 11.01.2017 | 26.02.2017 | geändert | KB 14.01.2017 |
+| § 29 Abs. 1 | 11.01.2017 | 26.02.2017 | geändert | KB 14.01.2017 |
+| § 29 Abs. 2 | 11.01.2017 | 26.02.2017 | eingefügt | KB 14.01.2017 |
+| § 45 | 11.01.2017 | 26.02.2017 | eingefügt | KB 14.01.2017 |
 
 [^1]: Softwarebedingte redaktionelle Einfügung von Gliederungsziffern und -buchstaben.
 [^2]: § 42: Diese Änderungen werden hier nicht abgedruckt.
 [^3]: SG 772.100.
 [^4]: SG 152.100.
-[^5]: Wirksam seit 1. 1. 2010.
+[^5]: Änderung vom 11. 1. 2017.
+[^6]: Wirksam seit 1. 1. 2010.
