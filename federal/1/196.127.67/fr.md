@@ -4,8 +4,8 @@ sr: "196.127.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/325"
 title: "Ordonnance du 25 mai 2016 de blocage de valeurs patrimoniales dans le contexte de l'Ukraine (O-Ukraine)"
 lang: "fr"
-version: "2016-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20161122/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20161122-fr-pdf-a.pdf"
+version: "2017-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20170228/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-325-20170228-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 de blocage de valeurs patrimoniales dans le contexte
 de l’Ukraine
 (O-Ukraine)
-du 25 mai 2016 (Etat le 22 septembre 2016)
+du 25 mai 2016 (Etat le 28 février 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 3 et 30 de la loi du 18 décembre 2015 sur les valeurs patrimoniales
@@ -67,15 +67,24 @@ Valeurs patrimoniales d’origine illicite
 
 Entrée en vigueur et durée de validité
 
-La présente ordonnance de blocage entre en vigueur le 1er juillet 2016 et a effet
+1 La présente ordonnance de blocage entre en vigueur le 1er juillet 2016 et a effet
+
 jusqu’au 27 février 2017.
+2 La durée de validité de la présente ordonnance est prolongée jusqu’au 27 février
+
+2018.2
 
 2
+
+2
+
+Introduit par le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 4823).
 
 O-Ukraine
 
 196.127.67
-Annexe2
+Annexe3
 (art. 1)
 
 Personnes politiquement exposées à l’étranger et
@@ -83,8 +92,6 @@ proches dont les valeurs patrimoniales font l’objet d’un blocage
 en vertu de l’art. 1
 Serhiy Hennadiyovych ARBUZOV, né le 24 mars 1976, ancien Premier Ministre
 Mykola (Nikolai) Yanovych AZAROV (né Nikolai Yanovich Pakhlo), né le 17 décembre 1947, Premier Ministre jusqu’en janvier 2014
-Mykhaylo (Mikhail) Markovych DOBKIN, né le 26 janvier 1970, gouverneur de la
-province de Kharkiv (Kharkov), fondateur du Front ukrainien
 Yuriy IVANYUSHCHENKO, né le 21 février 1959, parlementaire, proche de Viktor
 Yanukovych
 Oleksander Viktorovych KLYMENKO, né le 16 novembre 1980, ancien Ministre des
@@ -95,7 +102,6 @@ Serhiy Petrovych KLYUYEV (KLUEV/KLYUEV), né le 19 août 1969, homme
 d’affaires, frère d’Andriy Klyuyev
 Borys Viktorovych KOLESNIKOV, né le 25 octobre 1962, ancien Ministre des
 infrastructures durant le championnat d’Europe de football EURO 2012
-Yuriy Volodymyrovych KOLOBOV, né le 8 avril 1973, ancien Ministre des finances
 Volodymyr Vasylovych KOZAK, né le 9 août 1959, ancien Ministre des infrastructures
 Olena Leonidivna LUKASH, née le 12 novembre 1976, ancienne Ministre de la
 justice
@@ -109,10 +115,13 @@ Oleksandr (Aleksandr) Serhiyovych YEFREMOV, né le 22 août 1954, Chef du
 groupe politique du parti des régions
 Vitaliy Yuriyovych ZAKHARCHENKO, né le 20 janvier 1963, ancien Ministre de
 l’intérieur
-2
+Oleksii Mykolayovych AZAROV, fils de l’ancien premier ministre Azarov
+Serhiy Vitaliyovych KURCHENKO, né le 21 septembre 1985, homme d’affaires
 
-Mise à jour selon le ch. I de l’O du DFAE du 27 juil. 2016, en vigueur le 1er sept. 2016
-(RO 2016 2929). Erratum du 22 nov. 2016 (RO 2016 4141).
+3
+
+Mise à jour selon le ch. I de l’O du DFAE du 27 juil. 2016 (RO 2016 2929), l’erratum du
+22 nov. 2016 (RO 2016 4141) et le ch. I de l’O du DFAE du 21 déc. 2017, en vigueur depuis le 28 fév. 2017 (RO 2017 603).
 
 3
 
@@ -120,8 +129,6 @@ Mise à jour selon le ch. I de l’O du DFAE du 27 juil. 2016, en vigueur le 1er
 
 Valeurs patrimoniales d’origine illicite
 
-Oleksii Mykolayovych AZAROV, fils de l’ancien premier ministre Azarov
-Serhiy Vitaliyovych KURCHENKO, né le 21 septembre 1985, homme d’affaires
 Artem Viktorovych PSHONKA, né le 19 mars 1976, fils de l’ancien procureur général, chef adjoint du groupe du Parti des régions à la Verkhovna Rada (Conseil suprême)
 Viktor Ivanovych RATUSHNIAK, né le 16 octobre 1959, ancien vice-ministre de
 l’intérieur
