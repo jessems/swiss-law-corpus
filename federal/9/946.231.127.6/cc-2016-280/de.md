@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/280"
 title: "Verordnung vom 18. Mai 2016 über Massnahmen gegenüber der Demokratischen Volksrepublik Korea"
 lang: "de"
-version: "2017-02-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/280/20170222/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-280-20170222-de-pdf-a.pdf"
+version: "2017-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/280/20170228/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-280-20170228-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Demokratischen Volksrepublik Korea
 
 946.231.127.6
 
-vom 18. Mai 2016 (Stand am 22. Februar 2017)
+vom 18. Mai 2016 (Stand am 28. Februar 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -218,7 +218,7 @@ Demokratische Volksrepublik Korea befördert wurde; und
 
 b.
 
-die Transaktion nicht mit der Erzielung von Einnahmen für die Nuklearoder Raketenprogramme der Demokratischen Volksrepublik Korea oder mit
+die Transaktion nicht mit der Erzielung von Einnahmen für die Nuklear- oder Raketenprogramme der Demokratischen Volksrepublik Korea oder mit
 anderen nach dieser Verordnung verbotenen Aktivitäten verbunden ist.9
 
 2bis Das Verbot nach Absatz 1 gilt nicht für Kohle mit Ursprung in der Demokrati-
@@ -226,8 +226,7 @@ anderen nach dieser Verordnung verbotenen Aktivitäten verbunden ist.9
 schen Volksrepublik Korea, wenn:
 a.
 
-die in alle Mitgliedstaaten der Vereinten Nationen getätigten Ausfuhren
-einen Gesamtwert von jährlich 400 870 018 US-Dollar oder eine Gesamtmenge von jährlich 7 500 000 Tonnen nicht überschritten haben;
+die in alle Mitgliedstaaten der Vereinten Nationen getätigten Ausfuhren einen Gesamtwert von jährlich 400 870 018 US-Dollar oder eine Gesamtmenge von jährlich 7 500 000 Tonnen nicht überschritten haben;
 
 b.
 
@@ -1020,11 +1019,11 @@ Teile und Zubehör dazu;
 Bowlingbahnen, Glücksspiele und mit Münzen oder Banknoten betriebene
 Spiele;
 23. Infrastrukturinstallationen und Ausrüstungsgüter für Sportanlagen mit Luxuscharakter wie Skigebiete und Schwimmbadanlagen;
-24. Glaswaren aus Bleikristall;
 38
 
 Bereinigt gemäss Ziff. II Abs. 2 der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017
-(AS 2017 653).
+(AS 2017 653). Die Berichtigung vom 28. Febr. 2017 betrifft nur den italienischen Text
+(AS 2017 685).
 
 17
 
@@ -1032,6 +1031,7 @@ Bereinigt gemäss Ziff. II Abs. 2 der V vom 22. Febr. 2017, in Kraft seit 22. Fe
 
 Aussenhandel
 
+24. Glaswaren aus Bleikristall;
 25. Schneemobile.
 26. Porzellanwaren mit einem Verkaufspreis von mehr als Fr. 100.–/Stück;
 27. Jagd- und Sportwaffen mit dazugehöriger Munition.
