@@ -4,13 +4,12 @@ sr: "0.747.305.412"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326"
 title: "Convention internationale de 1969 sur le jaugeage des navires, du 23 juin 1969 (avec annexes et appendices)"
 lang: "fr"
-version: "2013-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20130531/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20130531-fr-pdf-a.pdf"
+version: "2017-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20170228/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20170228-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.747.305.412
-
 Texte original
 
 Convention internationale de 1969
@@ -20,14 +19,13 @@ Approuvée par l’Assemblée fédérale le 30 novembre 19761
 Instrument de ratification déposé par la Suisse le 21 juin 1977
 Entrée en vigueur pour la Suisse le 18 juillet 1982
 
-(Etat le 31 mai 2013)
+(Etat le 28 février 2017)
 
 Les Gouvernements contractants,
-Désireux d’établir des principes et des règles uniformes relatifs à la détermination de
+désireux d’établir des principes et des règles uniformes relatifs à la détermination de
 la jauge des navires effectuant des voyages internationaux;
-Considérant que le meilleur moyen de parvenir à cette fin est de conclure une
-Convention;
-Sont convenus des dispositions suivantes:
+considérant que le meilleur moyen de parvenir à cette fin est de conclure une Convention;
+sont convenus des dispositions suivantes:
 Art. 1
 
 Obligation générale découlant de la Convention
@@ -55,17 +53,13 @@ bat pavillon;
 l’expression «voyage international» désigne un voyage par mer entre un
 pays auquel s’applique la présente Convention et un port situé en dehors de
 ce pays, ou inversement. A cet égard, tout territoire dont les relations internationales sont assurées par un Gouvernement contractant ou dont
-l’Organisation des Nations Unies assure l’administration est considéré comme un pays distinct;
+l’Organisation des Nations Unies assure l’administration est considéré
+comme un pays distinct;
 
 4)
 
 l’expression «jauge brute» traduit les dimensions hors tout d’un navire,
 déterminées conformément aux dispositions de la présente Convention;
-
-5)
-
-l’expression «jauge nette» représente la capacité d’utilisation d’un navire,
-déterminée conformément aux dispositions de la présente Convention;
 
 RO 1982 1326; FF 1976 II 1153
 1
@@ -76,6 +70,11 @@ Art. 1 de l’AF du 30 nov. 1976 (RO 1978 167)
 0.747.305.412
 
 Navigation
+
+5)
+
+l’expression «jauge nette» représente la capacité d’utilisation d’un navire,
+déterminée conformément aux dispositions de la présente Convention;
 
 6)
 
@@ -145,19 +144,19 @@ de la Convention. Toutefois, ces navires, à l’exclusion de ceux qui sont ment
 jauges aux fins de l’application des dispositions pertinentes d’autres conventions internationales existantes.
 
 3) Dans le cas des navires existants auxquels la présente Convention devient applicable en vertu des dispositions de l’al. c) du par. 2 du présent article, les jauges ne
-peuvent être déterminées conformément aux dispositions que l’Administration
-appliquait, avant l’entrée en vigueur de la présente Convention, aux navires effectuant des voyages internationaux.
 2
 
 2
 
-Actuellement: «Organisation maritime internationale».
+Actuellement: Organisation maritime internationale.
 
-Jaugeage des navires
-
-Art. 4
+Jaugeage des navires. Conv internationale de 1969
 
 0.747.305.412
+
+peuvent être déterminées conformément aux dispositions que l’Administration
+appliquait, avant l’entrée en vigueur de la présente Convention, aux navires effectuant des voyages internationaux.
+Art. 4
 
 Exceptions
 
@@ -222,8 +221,7 @@ Navigation
 
 Délivrance d’un certificat par un autre gouvernement
 
-1) Un Gouvernement contractant peut, à la requête d’un autre Gouvernement
-contractant, déterminer les jauges brute et nette d’un navire et délivrer ou autoriser la
+1) Un Gouvernement contractant peut, à la requête d’un autre Gouvernement contractant, déterminer les jauges brute et nette d’un navire et délivrer ou autoriser la
 délivrance au navire d’un certificat international de jaugeage (1969), conformément
 aux dispositions de la présente Convention.
 2) Il est remis dès que possible, au gouvernement qui en a fait la demande, copie du
@@ -264,7 +262,7 @@ que possible après le changement de nationalité, copie du certificat dont le n
 
 4
 
-Jaugeage des navires
+Jaugeage des navires. Conv internationale de 1969
 
 Art. 11
 
@@ -316,23 +314,24 @@ les navires auxquels la présente Convention ne s’applique pas;
 
 b)
 
-les navires auxquels la présente Convention s’applique, pour tout ce qui touche aux questions qu’elle n’a pas expressément réglées.
+les navires auxquels la présente Convention s’applique, pour tout ce qui
+touche aux questions qu’elle n’a pas expressément réglées.
 
 2) Toutefois, dans la mesure où ces traités, conventions ou accords sont en conflit
 avec les dispositions de la présente Convention, ce sont les dispositions de cette
 dernière qui l’emportent.
-
-5
-
-0.747.305.412
 Art. 15
-
-Navigation
 
 Communication de renseignements
 
 Les Gouvernements contractants s’engagent à communiquer à l’Organisation et à
 déposer auprès de celle-ci:
+5
+
+0.747.305.412
+
+Navigation
+
 a)
 
 un nombre suffisant de modèles des certificats qu’ils délivrent en application
@@ -385,25 +384,23 @@ représentent au total 65 % au moins du tonnage brut de la flotte de commerce mo
 instrument d’approbation ou d’adhésion conformément à l’art. 16. L’Organisation
 informe tous les gouvernements qui ont signé la présente Convention, ou qui y ont
 adhéré, de la date de son entrée en vigueur.
-
+2) Pour les gouvernements qui déposent un instrument d’approbation de la présente
+Convention ou d’adhésion à celle-ci au cours de la période de vingt-quatre mois
+prévue au paragraphe 1 du présent article, l’approbation ou l’adhésion prend effet au
+moment de l’entrée en vigueur de la présente Convention ou trois mois après le
+dépôt de l’instrument d’approbation ou d’adhésion, si cette dernière date est postérieure.
 3
 
 6
 
 RS 0.193.501
 
-Jaugeage des navires
+Jaugeage des navires. Conv internationale de 1969
 
 0.747.305.412
 
-2) Pour les gouvernements qui déposent un instrument d’approbation de la présente
-Convention ou d’adhésion à celle-ci au cours de la période de vingt-quatre mois
-prévue au paragraphe 1 du présent article, l’approbation ou l’adhésion prend effet au
-moment de l’entrée en vigueur de la présente Convention ou trois mois après le
-dépôt de l’instrument d’approbation ou d’adhésion, si cette dernière date est postérieure.
 3) Pour les gouvernements qui déposent un instrument d’approbation de la présente
-Convention ou d’adhésion à celle-ci après la date de son entrée en vigueur, la
-Convention prend effet trois mois après la date de dépôt de l’instrument considéré.
+Convention ou d’adhésion à celle-ci après la date de son entrée en vigueur, la Convention prend effet trois mois après la date de dépôt de l’instrument considéré.
 4) Tout instrument d’approbation ou d’adhésion déposé après la date à laquelle ont
 été prises toutes les mesures nécessaires pour qu’un amendement à la présente
 Convention entre en vigueur, ou après la date à laquelle il est jugé, en vertu de
@@ -428,9 +425,8 @@ b)
 
 Tout amendement ainsi adopté entre en vigueur douze mois après la date de
 son approbation par tous les Gouvernements contractants, à moins que
-ceux-ci ne conviennent d’une date plus rapprochée. Un Gouvernement
-contractant qui n’a pas notifié à l’Organisation son approbation ou son refus
-de l’amendement dans un délai de vingt-quatre mois à compter de la date où
+ceux-ci ne conviennent d’une date plus rapprochée. Un Gouvernement contractant qui n’a pas notifié à l’Organisation son approbation ou son refus de
+l’amendement dans un délai de vingt-quatre mois à compter de la date où
 l’Organisation le lui a communiqué, est réputé avoir approuvé ledit amendement.
 
 3) Amendement après examen au sein de l’Organisation:
@@ -449,12 +445,6 @@ S’il est adopté à la majorité des deux tiers des Membres présents et votan
 de l’Assemblée, l’amendement est communiqué par l’Organisation à tous les
 Gouvernements contractants pour acceptation.
 
-7
-
-0.747.305.412
-
-Navigation
-
 c)
 
 Douze mois après la date de son acceptation par les deux tiers des Gouvernements contractants, l’amendement entre en vigueur pour tous les Gouvernements contractants à l’exception de ceux qui, avant son entrée en vigueur,
@@ -464,12 +454,17 @@ d)
 
 Au moment de l’adoption d’un amendement, l’Assemblée peut proposer, à la
 majorité des deux tiers des Membres présents et votants, y compris les deux
-tiers des gouvernements représentés au Comité de la sécurité maritime présents et votants à l’Assemblée, qu’il soit décidé que celui-ci revêt une importance telle que tout Gouvernement contractant qui fait une déclaration en
+tiers des gouvernements représentés au Comité de la sécurité maritime pré7
+
+0.747.305.412
+
+Navigation
+
+sents et votants à l’Assemblée, qu’il soit décidé que celui-ci revêt une importance telle que tout Gouvernement contractant qui fait une déclaration en
 vertu de l’alinéa c) ci-dessus et n’approuve pas l’amendement dans un délai
 de douze mois après son entrée en vigueur cessera, à l’expiration de ce délai,
 d’être partie à la présente Convention. Une telle décision doit recueillir
 l’approbation préalable des deux tiers des Gouvernements contractants.
-
 e)
 
 Aucune des dispositions du présent paragraphe n’empêche le Gouvernement
@@ -499,7 +494,8 @@ ont fait une déclaration aux termes de laquelle ils ne l’acceptent pas.
 d)
 
 Au moment de l’adoption d’un amendement, une conférence convoquée en
-vertu de l’al. a) ci-dessus peut décider, à la majorité des deux tiers des Membres présents et votants, que celui-ci revêt une importance telle que tout
+vertu de l’al. a) ci-dessus peut décider, à la majorité des deux tiers des
+Membres présents et votants, que celui-ci revêt une importance telle que tout
 Gouvernement contractant qui fait une déclaration en vertu de l’al. c)
 ci-dessus et n’approuve par l’amendement dans un délai de douze mois
 compté de la date de son entrée en vigueur, cessera, à l’expiration de ce
@@ -510,19 +506,19 @@ entre en vigueur en vertu du présent article, ainsi que de la date à laquelle 
 ces amendements prend effet.
 6) Toute acceptation ou déclaration faite en vertu du présent article donne lieu au
 dépôt d’un instrument auprès de l’Organisation, qui en informe tous les Gouvernements contractants.
-
-8
-
-Jaugeage des navires
-
 Art. 19
-
-0.747.305.412
 
 Dénonciation
 
 1) La présente Convention peut être dénoncée par l’un des quelconques Gouvernements contractants à tout moment après l’expiration d’une période de cinq ans à
 compter de la date à laquelle la Convention entre en vigueur à l’égard de ce gouvernement.
+
+8
+
+Jaugeage des navires. Conv internationale de 1969
+
+0.747.305.412
+
 2) La dénonciation s’effectue par le dépôt d’un instrument auprès de l’Organisation,
 qui fait connaître cette dénonciation et en communique la date de réception à tous les
 autres Gouvernements contractants.
@@ -572,18 +568,20 @@ Dépôt et enregistrement
 1) La présente Convention sera déposée auprès de l’Organisation et le Secrétaire
 général de l’Organisation en adressera des copies certifiées conformes à tous les
 Gouvernements signataires ainsi qu’à tous les gouvernements qui y adhèrent.
-
-9
-
-0.747.305.412
-
-Navigation
-
 2) Dès que la présente Convention entrera en vigueur, son texte sera transmis par le
 Secrétaire général de l’Organisation au Secrétariat de l’Organisation des Nations
 Unies pour y être enregistré et publié conformément à l’Art. 102 de la Charte des
 Nations Unies4.
+4
+
+RS 0.120
+
+9
+
+0.747.305.412
 Art. 22
+
+Navigation
 
 Langues
 
@@ -595,16 +593,12 @@ ont apposé leur signature à la présente Convention.
 Fait à Londres, ce vingt-trois juin mil neuf cent soixante-neuf.
 (Suivent les signatures)
 
-4
-
 10
 
-RS 0.120
-
-Jaugeage des navires
+Jaugeage des navires. Conv internationale de 1969
 
 0.747.305.412
-Annexe I
+Annexe I5
 
 Règles pour le calcul de la jauge brute et de la jauge
 nette des navires
@@ -615,10 +609,8 @@ Généralités
 1) La jauge d’un navire comprend la jauge brute et la jauge nette.
 2) La jauge brute et la jauge nette sont calculées conformément aux dispositions des
 présentes règles.
-3) La jauge brute et la jauge nette des nouveaux types d’engins dont les caractéristiques de construction sont telles que l’application des présentes règles serait malaisée
-ou conduirait à des résultats déraisonnables sont déterminées par l’Administration.
-Lorsqu’il en est ainsi, cette dernière communique les détails relatifs à la méthode
-utilisée à l’Organisation, qui les diffuse à titre indicatif aux Gouvernements contractants.
+3) La jauge brute et la jauge nette des nouveaux types d’engins dont les caractéristiques de construction sont telles que l’application des présentes règles serait malaisée ou conduirait à des résultats déraisonnables sont déterminées par
+l’Administration. Lorsqu’il en est ainsi, cette dernière communique les détails relatifs à la méthode utilisée à l’Organisation, qui les diffuse à titre indicatif aux Gouvernements contractants.
 Règle 2
 
 Définition des expressions utilisées dans les Annexes
@@ -632,6 +624,9 @@ de dispositifs permanents de fermeture étanches aux intempéries. Dans les cas 
 pont supérieur présente des décrochements, on prend comme pont supérieur la ligne
 de la partie inférieure du pont exposé aux intempéries et son prolongement parallèlement à la partie supérieure de ce pont.
 2) Creux sur quille
+
+5
+
 a)
 
 Le creux sur quille est la distance verticale mesurée du dessus de la quille à
@@ -642,12 +637,16 @@ de la partie plate du fond coupe les côtés de la quille.
 
 b)
 
-Sur un navire ayant une gouttière arrondie, le creux sur quille se mesure jusqu’au point d’intersection des lignes hors membres du pont et du bordé, prolongées comme si la gouttière était de forme angulaire.
+Sur un navire ayant une gouttière arrondie, le creux sur quille se mesure
+jusqu’au point d’intersection des lignes hors membres du pont et du bordé,
+prolongées comme si la gouttière était de forme angulaire.
 
 c)
 
 Lorsque le pont supérieur présente des décrochements et que la partie surélevée de ce pont se trouve au-dessus du point où l’on doit déterminer le
-creux sur quille, ce dernier est mesuré jusqu’à une ligne de référence prolon-
+
+Mise à jour selon le ch. I des Am. adoptés par l’Assemblée de l’OMI le 4 déc. 2013, en
+vigueur depuis le 28 fév. 2017 (RO 2018 973).
 
 11
 
@@ -655,7 +654,7 @@ creux sur quille, ce dernier est mesuré jusqu’à une ligne de référence pro
 
 Navigation
 
-geant la ligne de la partie inférieure du pont parallèlement à la partie surélevée.
+creux sur quille, ce dernier est mesuré jusqu’à une ligne de référence prolongeant la ligne de la partie inférieure du pont parallèlement à la partie surélevée.
 3) Largeur
 La largeur du navire est la largeur maximale au milieu du navire, mesurée hors
 membres pour les navires à coque métallique et mesurée hors bordé pour les navires
@@ -689,13 +688,11 @@ a) i)
 
 Les espaces situés à l’intérieur d’une construction en face d’une ouverture
 d’extrémité allant de pont à pont, exception faite d’un bandeau ne dépassant
-pas de plus de 25 millimètres (un pouce) la hauteur des barrots de pont
-contigus, et dont la largeur est égale ou supérieure à 90 % de la largeur du
-pont par le travers de l’ouverture. Cette disposition doit être appliquée de
-manière à n’exclure des espaces fermés que l’espace compris entre
-l’ouverture proprement dite et une ligne parallèle à la ligne ou au fronton de
-l’ouverture, tracée à une distance de celle-ci égale à la moitié de la largeur
-du pont par le travers de l’ouverture (figure 1, appendice 1).
+pas de plus de 25 millimètres (un pouce) la hauteur des barrots de pont contigus, et dont la largeur est égale ou supérieure à 90 % de la largeur du pont
+par le travers de l’ouverture. Cette disposition doit être appliquée de manière
+à n’exclure des espaces fermés que l’espace compris entre l’ouverture proprement dite et une ligne parallèle à la ligne ou au fronton de l’ouverture,
+tracée à une distance de celle-ci égale à la moitié de la largeur du pont par le
+travers de l’ouverture (figure 1, appendice 1).
 
 ii)
 
@@ -708,13 +705,13 @@ de la largeur du pont (figures 2, 3 et 4, appendice 1).
 iii) Quand un intervalle complètement ouvert, abstraction faite des pavois ou
 garde-corps, sépare deux espaces quelconques dont l’un au moins peut être
 exclu en vertu des al. a) i) et/ou ii), cette exclusion ne s’applique pas si la
-séparation entre les deux espaces en question est inférieure à la plus petite
 12
 
-Jaugeage des navires
+Jaugeage des navires. Conv internationale de 1969
 
 0.747.305.412
 
+séparation entre les deux espaces en question est inférieure à la plus petite
 demi-largeur du pont au droit de ladite séparation (figures 5 et 6, appendice 1).
 b)
 
@@ -780,18 +777,35 @@ Navigation
 8) Etanche aux intempéries
 Un dispositif est dit étanche aux intempéries lorsque dans toutes les conditions
 rencontrées en mer il ne laisse pas pénétrer l’eau.
+9) Audit
+Audit désigne un processus systématique, indépendant et dûment étayé qui vise à
+obtenir des preuves d’audit et à les analyser objectivement pour déterminer la
+mesure dans laquelle les critères d’audit sont remplis.
+10) Programme d’audit
+Programme d’audit désigne le Programme d’audit des Etats membres de l’OMI que
+l’Organisation a établi et qui tient compte des directives élaborées par l’Organisation6.
+11) Code d’application
+Code d’application désigne le Code d’application des instruments de l’OMI
+(Code III), que l’Organisation a adopté par la résolution A.1070(28).
+12) Norme d’audit
+Norme d’audit désigne le Code d’application.
 Règle 3
 
 Jauge brute
 
 La jauge brute (GT) d’un navire est calculée à l’aide de la formule suivante:
 GT = K1 V
-où V = volume total de tous les espaces fermés du navire, exprimé en mètres
-cubes,
-K1
+où V =
 
-= 0,2 + 0,02 log10 V (K1 peut aussi être obtenu au moyen de la table donnée à
-l’appendice 2).
+volume total de tous les espaces fermés du navire, exprimé en mètres
+cubes,
+
+=
+
+0,2 + 0,02 log10 V (K1 peut aussi être obtenu au moyen de la table donnée
+à l’appendice 2).
+
+K1
 
 Règle 4
 
@@ -805,10 +819,8 @@ N 
 
 NT = K 2 Vc 
   K 3  N1  2 ,
-3D
 10 
-
-
+ 3D 
 
 dans laquelle
 2
@@ -823,50 +835,96 @@ a) le facteur 
 b) le terme K2Vc 
  ne doit pas être inférieur à 0,25 GT;
  3D 
-c) NT ne doit pas être inférieur à 0,30 GT,
-et où Vc = volume total des espaces à cargaison, exprimé en mètres cubes,
-K2 = 0,2 + 0,02 log10 Vc (K2 peut aussi être obtenu au moyen de la table
-donnée à l’appendice 2),
-GT  10000
-,
-K3 = 1,25
-10000
-D = creux sur quille au milieu du navire, exprimé en mètres, tel qu’il est
-défini par la règle 2-2),
-d
-
-= tirant d’eau hors membres mesuré au milieu du navire, exprimé en
-mètres, tel qu’il est défini au paragraphe 2 de la présente règle,
-
-N1 = nombre de passagers en cabines ne contenant pas plus de 8 couchettes,
-N2 = nombre de passagers autres que ceux en cabines ne contenant pas plus
-de 8 couchettes,
-N1 + N2
+6
 
 14
 
-= nombre total de passagers que le navire est autorisé à transporter
-d’après les indications figurant sur le certificat pour navires à passagers; lorsque N1 + N2 est inférieur à 13, on considère que N1 et N2
-sont égaux à zéro,
+Se reporter au document-cadre et aux procédures pour le Programme d’audit des Etats
+membres de l’OMI (résolution A.1067(28)).
 
-Jaugeage des navires
+Jaugeage des navires. Conv internationale de 1969
 
 0.747.305.412
 
-GT = jauge brute du navire calculée conformément aux dispositions de la
+c) NT ne doit pas être inférieur à 0,30 GT,
+et où
+Vc
+
+=
+
+volume total des espaces à cargaison, exprimé en mètres cubes,
+
+K2
+
+=
+
+K3
+
+=
+
+0,2 + 0,02 log10 Vc (K2 peut aussi être obtenu au moyen de la table
+donnée à l’appendice 2),
+GT  10000
+1,25
+,
+10000
+
+D
+
+=
+
+creux sur quille au milieu du navire, exprimé en mètres, tel qu’il est
+défini par la règle 2-2),
+
+d
+
+=
+
+tirant d’eau hors membres mesuré au milieu du navire, exprimé en
+mètres, tel qu’il est défini au paragraphe 2 de la présente règle,
+
+N1
+
+=
+
+nombre de passagers en cabines ne contenant pas plus de 8 couchettes,
+
+N2
+
+=
+
+nombre de passagers autres que ceux en cabines ne contenant pas plus
+de 8 couchettes,
+
+N1 + N2 =
+
+nombre total de passagers que le navire est autorisé à transporter
+d’après les indications figurant sur le certificat pour navires à passagers; lorsque N1 + N2 est inférieur à 13, on considère que N1 et N2 sont
+égaux à zéro,
+
+GT
+
+jauge brute du navire calculée conformément aux dispositions de la
 règle 3.
+
+=
+
 2) Le tirant d’eau hors membres (d), dont il est question au par. 1 de la présente
 règle, est l’un des tirants d’eau suivants:
+
+7
+
 a)
 
 pour les navires auxquels s’applique la Convention internationale sur les
-lignes de charge5 en vigueur, le tirant d’eau correspondant à la ligne de charge d’été (autre que les lignes de charge pour le transport de bois en pontée)
-assignée conformément à ladite Convention;
+lignes de charge7 en vigueur, le tirant d’eau correspondant à la ligne de
+charge d’été (autre que les lignes de charge pour le transport de bois en pontée) assignée conformément à ladite Convention;
 
 b)
 
-pour les navires à passagers, le tirant d’eau correspondant à la ligne de charge de compartimentage la plus élevée qui est assignée conformément à la
-Convention internationale pour la sauvegarde de la vie humaine en mer en
+pour les navires à passagers, le tirant d’eau correspondant à la ligne de
+charge de compartimentage la plus élevée qui est assignée conformément à
+la Convention internationale pour la sauvegarde de la vie humaine en mer en
 vigueur ou, s’il y a lieu, à tout autre accord international;
 
 c)
@@ -885,7 +943,14 @@ e)
 pour les autres navires, 75 % du creux sur quille au milieu du navire tel qu’il
 est défini à la règle 2-2).
 
+RS 0.747.305.411
+
+15
+
+0.747.305.412
 Règle 5
+
+Navigation
 
 Modification de la jauge nette
 
@@ -905,17 +970,8 @@ obtenue, avant l’expiration d’un délai de douze mois à compter de la date 
 a été délivré le certificat en cours de validité; toutefois, la présente disposition n’est
 pas applicable:
 a)
-5
 
 si le navire change de pavillon; ou
-
-RS 0.747.305.411
-
-15
-
-0.747.305.412
-
-Navigation
 
 b)
 
@@ -948,10 +1004,9 @@ centimètre ou au 1/20 de pied le plus proche.
 2) Les volumes sont calculés selon des méthodes universellement admises pour
 l’espace considéré et avec une précision jugée acceptable par l’Administration.
 3) Le calcul sera suffisamment détaillé pour qu’il puisse être vérifié sans difficulté.
-
 16
 
-Jaugeage des navires
+Jaugeage des navires. Conv internationale de 1969
 
 0.747.305.412
 Appendice 1
@@ -986,9 +1041,9 @@ Fig. 3
 
 Navigation
 
-0.747.305.412
+Jaugeage des navires. Conv internationale de 1969
 
-Jaugeage des navires
+0.747.305.412
 
 Règle 2 (5) (a) (ii)
 
@@ -1026,7 +1081,7 @@ ou 0,75 m (2,5 pieds) selon celle qui est la plus grande.
 
 0.747.305.412
 
-Jaugeage des navires
+Jaugeage des navires. Conv internationale de 1969
 
 Règle 2 (5) (c)
 Cloison
@@ -1045,8 +1100,7 @@ H
 ou 0,75 m (2,5 pieds) selon celle qui est la plus grande.
 3
 
-Ouvertures latérales
-opposées
+Ouvertures latérales opposées
 
 Ouverture dans un côté seulement
 
@@ -1081,7 +1135,7 @@ Fig. 11
 
 0.747.305.412
 
-Jaugeage des navires
+Jaugeage des navires. Conv internationale de 1969
 
 Appendice 2
 
@@ -1391,7 +1445,7 @@ Navigation
 
 Annexe II
 
-Certificat International de Jaugeage des Navires (1968)
+Certificat International de Jaugeage des Navires (1969)
 (Cachet officiel)
 
 Délivré en vertu des dispositions de la Convention internationale de 1969
@@ -1457,7 +1511,7 @@ le présent certificat.
 
 0.747.305.412
 
-Jaugeage des navires
+Jaugeage des navires. Conv internationale de 1969
 
 ESPACES INCLUS DANS LA JAUGE
 JAUGE BRUTE
@@ -1506,15 +1560,61 @@ OBSERVATIONS:
 
 Navigation
 
-Champ d'application le 31 mai 20136
+Annexe III8
+
+Vérification du respect des dispositions de la Convention
+Règle 8
+
+Application
+
+Les Gouvernements contractants utilisent les dispositions du Code d’application
+lorsqu’ils s’acquittent des devoirs et responsabilités qui leur incombent en vertu de
+la présente Convention.
+Règle 9
+
+Vérification de la conformité
+
+1. Tout Gouvernement contractant fait l’objet d’audits périodiques qu’effectue
+l’Organisation conformément à la norme d’audit en vue de vérifier qu’il respecte et
+applique les dispositions de la présente Convention.
+2. Le Secrétaire général de l’Organisation est responsable de l’administration du
+Programme d’audit conformément aux directives élaborées par l’Organisation9.
+3. Il incombe à tout Gouvernement contractant de faciliter la conduite de l’audit et
+la mise en œuvre d’un programme de mesures visant à donner suite aux conclusions,
+en se fondant sur les directives adoptées par l’Organisation.
+4. L’audit de chaque Gouvernement contractant doit:
+
+8
+9
+
+26
+
+1)
+
+suivre un calendrier global établi par le Secrétaire général de l’Organisation
+qui tienne compte des directives élaborées par l’Organisation; et
+
+2)
+
+être effectué à des intervalles réguliers, compte tenu des directives élaborées
+par l’Organisation.
+
+Introduite par le ch. III des Am. adoptés par l’Assemblée de l’OMI le 4 déc. 2013, en
+vigueur depuis le 28 fév. 2017 (RO 2018 973).
+Se reporter au document-cadre et aux procédures pour le Programme d’audit des Etats
+membres de l’OMI (résolution A.1067(28)).
+
+0.747.305.412
+
+Jaugeage des navires. Conv internationale de 1969
+
+Champ d'application le 31 mai 201310
 Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-
-Entrée en vigueur
 
 Afrique du Sud
 Albanie
@@ -1552,156 +1652,174 @@ Congo (Brazzaville)
 Corée (Nord)
 Corée (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 
-24 novembre 1982 A
+24 novembre
 3 avril
-2003 A
 4 octobre
-1976 A
 7 mai
-1975
 4 octobre
-2001 A
 3 mars
-1987 A
 20 janvier
-1975 A
 24 janvier
-1979
 21 mai
-1982 A
 7 octobre
-1975 A
-1997 A
 1er juillet
 22 juillet
-1976 A
 21 octobre
-1985 A
-6 novembre 1981 A
-1er septembre 1982 A
+6 novembre
+1er septembre
 2 juin
-1975
 9 avril
-1991 A
-1er novembre 1985 A
+1er novembre
 4 juin
-1999 A
-30 novembre 1970
+30 novembre
 23 octobre
-1986 A
 14 octobre
-1982
-28 novembre 1994 A
+28 novembre
 18 juillet
-1994
 4 juillet
-2003 A
-22 novembre 1982 A
+22 novembre
 8 avril
-1980 A
 5 juin
-1997
-13 décembre 1999
+13 décembre
 9 mai
-1986 A
 16 juin
-1976 A
-22 novembre 2000 A
+22 novembre
 7 août
-2002 A
 18 octobre
-1989 A
 18 janvier
-1980
 27 mai
-2009 A
 5 octobre
+
+10
+
+Entrée en vigueur
+
+1982 A
+2003 A
+1976 A
+1975
+2001 A
+1987 A
+1975 A
+1979
+1982 A
+1975 A
+1997 A
+1976 A
+1985 A
+1981 A
+1982 A
+1975
+1991 A
+1985 A
+1999 A
+1970
+1986 A
+1982
+1994 A
+1994
+2003 A
+1982 A
+1980 A
+1997
+1999
+1986 A
+1976 A
+2000 A
+2002 A
+1989 A
+1980
+2009 A
 1987 A
 
 24 février
-1983
 3 juillet
-2003
 18 juillet
-1982
 18 juillet
-1982
 4 janvier
-2002
 3 juin
-1987
 18 juillet
-1982
 18 juillet
-1982
 21 août
-1982
 18 juillet
-1982
-1er octobre 1997
+1er octobre
 18 juillet
-1982
 21 janvier
-1986
 18 juillet
-1982
-1er décembre 1982
+1er décembre
 18 juillet
-1982
 9 juillet
-1991
 1er février
-1986
-4 septembre 1999
+4 septembre
 18 juillet
-1982
 23 janvier
-1987
 14 janvier
-1983
 28 février
-1995
 18 octobre
-1994
 4 octobre
-2003
 22 février
-1983
 17 juillet
-1982
 1er juillet
-1997
-20 décembre 1999
+20 décembre
 9 août
-1986
 18 juillet
-1982
 22 février
-2001
-7 novembre 2002
+7 novembre
 18 janvier
-1990
 18 juillet
-1982
 27 août
-2009
 5 janvier
+
+1983
+2003
+1982
+1982
+2002
+1987
+1982
+1982
+1982
+1982
+1997
+1982
+1986
+1982
+1982
+1982
+1991
+1986
+1999
+1982
+1987
+1983
+1995
+1994
+2003
+1983
+1982
+1997
+1999
+1986
+1982
+2001
+2002
+1990
+1982
+2009
 1988
-
-6
-
-26
 
 RO 1982 1326, 1983 234, 1984 269, 1985 245, 1986 833, 1987 1122, 1989 403,
 1990 1699, 2005 1299, 2008 671, 2010 847, 2013 2103.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
+27
+
 0.747.305.412
 
-Jaugeage des navires
+Navigation
 
 Etats parties
 
@@ -1799,6 +1917,8 @@ Kiribati
 7 mars
 15 décembre
 5 février
+
+28
 
 Entrée en vigueur
 
@@ -1936,11 +2056,10 @@ Entrée en vigueur
 1994
 1993
 2007
-27
 
 0.747.305.412
 
-Navigation
+Jaugeage des navires. Conv internationale de 1969
 
 Etats parties
 
@@ -2174,13 +2293,13 @@ Roumanie*
 1993
 1982
 
-28
-
 Entrée en vigueur
+
+29
 
 0.747.305.412
 
-Jaugeage des navires
+Navigation
 
 Etats parties
 
@@ -2274,6 +2393,8 @@ Yémen
 6 juillet
 18 décembre
 6 mars
+
+30
 
 Entrée en vigueur
 
@@ -2406,44 +2527,39 @@ Entrée en vigueur
 1991
 1982
 
-29
-
-0.747.305.412
+Jaugeage des navires. Conv internationale de 1969
 
 Etats parties
-
-*
-**
-
-a
-
-b
-
-30
-
-Navigation
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
+0.747.305.412
+
 Entrée en vigueur
 
-Réserves et déclarations.
-Objections.
+* Réserves et déclarations.
+** Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais
 peuvent être consultés à l’adresse du site Internet l’Organisation maritime internationale
-(OMI): www.imo.org/Conventions/mainframe.asp?topic_id=248 ou obtenus
-à la Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
-Du 18 juillet 1982 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base
-d’une déclaration d’extension territoriale du Royaume-Uni. A partir du
-1er juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la
-République populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997,
-la conv. est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-Du 19 nov. 1999 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une
-déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
-devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
-En vertu de la déclaration chinoise du 13 déc. 1999, la conv. est également applicable à la
-RAS Macao à partir du 20 déc. 1999.
+(OMI): www.imo.org/Conventions/mainframe.asp?topic_id=248 ou obtenus à la Direction
+du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a Du 18 juillet 1982 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une
+déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997, Hong
+Kong est devenue une Région administrative spéciale (RAS) de la République populaire de
+Chine. En vertu de la déclaration chinoise du 5 juin 1997, la conv. est également applicable
+à la RAS Hong Kong à partir du 1er juillet 1997.
+b Du 19 nov. 1999 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une
+déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En
+vertu de la déclaration chinoise du 13 déc. 1999, la conv. est également applicable à la RAS
+Macao à partir du 20 déc. 1999.
+
+31
+
+0.747.305.412
+
+32
+
+Navigation
