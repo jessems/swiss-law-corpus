@@ -4,29 +4,30 @@ sr: "0.747.305.412"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326"
 title: "Internationales Schiffsvermessungs-Übereinkommen von 1969 vom 23. Juni 1969 (mit Anlagen und Anhängen)"
 lang: "de"
-version: "2013-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20130531/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20130531-de-pdf-a.pdf"
+version: "2017-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20170228/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20170228-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.747.305.412
 
-Übersetzung1
+Übersetzung
 
 Internationales
 Schiffsvermessungs-Übereinkommen von 1969
 Abgeschlossen in London am 23. Juni 1969
-Von der Bundesversammlung genehmigt am 30. November 19762
+Von der Bundesversammlung genehmigt am 30. November 19761
 Schweizerische Ratifikationsurkunde hinterlegt am 21. Juni 1977
 In Kraft getreten für die Schweiz am 18. Juli 1982
 
-(Stand am 31. Mai 2013)
+(Stand am 28. Februar 2017)
 
 Die Vertragsregierungen,
 von dem Wunsche geleitet, einheitliche Grundsätze und Regeln hinsichtlich der
 Ermittlung des Vermessungsergebnisses von Schiffen aufzustellen, die in der Auslandfahrt eingesetzt sind,
 in der Erwägung, dass dieses Ziel am besten durch den Abschluss eines Übereinkommens erreicht werden kann,
 sind wie folgt übereingekommen:
+
 Art. 1
 
 Allgemeine Verpflichtung im Rahmen des Übereinkommens
@@ -52,15 +53,13 @@ Flagge das Schiff führt;
 3)
 
 der Ausdruck «Auslandfahrt» bezeichnet eine Seereise von einem Staat, auf
-den dieses Übereinkommen Anwendung findet, nach einem Hafen ausserhalb dieses Staates oder umgekehrt. Hierbei gilt jedes Hoheitsgebiet, für dessen internationale Beziehungen eine Vertragsregierung verantwortlich ist
+den dieses Übereinkommen Anwendung findet, nach einem Hafen ausserhalb dieses Staates oder umgekehrt. Hierbei gilt jedes Hoheitsgebiet, für
+dessen internationale Beziehungen eine Vertragsregierung verantwortlich ist
 oder das der Verwaltung der Vereinten Nationen untersteht, als besonderer
 Staat;
 
 AS 1982 1326; BBl 1976 II 1181
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechendenen Ausgabe dieser Sammlung.
-2
 Art. 1 des BB vom 30. Nov. 1976 (AS 1978 167).
 
 1
@@ -101,7 +100,7 @@ Wasserlinie, in der diese Länge gemessen wird, parallel zu der Konstruktionswas
 9)
 
 der Ausdruck «Organisation» bezeichnet die Zwischenstaatliche beratende
-Seeschifffahrtsorganisation3.
+Seeschifffahrtsorganisation2.
 
 Art. 3
 
@@ -122,7 +121,7 @@ nicht registrierte Schiffe, welche die Flagge eines Staates führen, dessen Regi
 
 2) Dieses Übereinkommen gilt für
 
-3
+2
 
 2
 
@@ -140,17 +139,18 @@ c)
 
 vorhandene Schiffe auf Antrag des Eigners sowie
 
+d)
+
+alle vorhandenen Schiffe zwölf Jahre nach dem Tag, an dem das Übereinkommen in Kraft tritt; jedoch behalten diese Schiffe – abgesehen von den
+unter den Buchstaben b) und c) erwähnten – für die Anwendung der ein-
+
 Heute: Internationale Seeschifffahrts-Organisation.
 
 Internationales Schiffsvermessungs-Übereinkommen von 1969
 
-d)
-
 0.747.305.412
 
-alle vorhandenen Schiffe zwölf Jahre nach dem Tag, an dem das Übereinkommen in Kraft tritt; jedoch behalten diese Schiffe – abgesehen von den
-unter den Buchstaben b) und c) erwähnten – für die Anwendung der einschlägigen Vorschriften anderer in Kraft befindlicher internationaler Übereinkünfte ihr zu jenem Zeitpunkt geltendes Vermessungsergebnis bei.
-
+schlägigen Vorschriften anderer in Kraft befindlicher internationaler Übereinkünfte ihr zu jenem Zeitpunkt geltendes Vermessungsergebnis bei.
 3) Das Vermessungsergebnis vorhandener Schiffe, auf die dieses Übereinkommen
 nach Absatz 2 Buchstabe c) angewendet worden ist, darf danach nicht wieder nach
 den Vorschriften ermittelt werden, welche die Verwaltung vor dem Inkrafttreten des
@@ -204,18 +204,18 @@ Die Ermittlung der Brutto- und Nettoraumzahlen erfolgt durch die Verwaltung, die
 jedoch die Ermittlung von ihr anerkannten Personen oder Stellen übertragen kann.
 Die betreffende Verwaltung trägt jedoch in jedem Fall die volle Verantwortung für
 die Ermittlung der Brutto- und Nettoraumzahlen.
-
-3
-
-0.747.305.412
 Art. 7
-
-Schifffahrt
 
 Ausstellung von Messbriefen
 
 1) Jedem Schiff, dessen Brutto- und Nettoraumzahl nach Massgabe dieses Übereinkommens ermittelt worden sind, wird ein Internationaler Schiffsmessbrief (1969)
 ausgestellt.
+3
+
+0.747.305.412
+
+Schifffahrt
+
 2) Dieser Messbrief wird von der Verwaltung oder von einer von ihr ordnungsgemäss ermächtigten Person oder Stelle ausgestellt. In jedem Fall trägt die Verwaltung die volle Verantwortung für den Messbrief.
 Art. 8
 
@@ -251,16 +251,16 @@ Tiefgang des Schiffes vorgenommen worden sind, die eine Vergrösserung der Brutt
 2) Abgesehen von den Vorschriften des Absatzes 3 wird der einem Schiff von einer
 Verwaltung ausgestellte Messbrief ungültig, sobald dieses Schiff zur Flagge eines
 anderen Staates überwechselt.
-4
+3) Wechselt ein Schiff zur Flagge eines anderen Staates über, dessen Regierung
+Vertragsregierung ist, so behält der Internationale Schiffsmessbrief (1969) seine
+Gültigkeit für einen Zeitraum von höchstens drei Monaten oder bis zu dem Zeitpunkt, an dem die Verwaltung einen neuen Internationalen Schiffsmessbrief (1969)
+als Ersatz ausstellt wenn dies vor Ablauf der drei Monate geschieht. Die Vertrags4
 
 Internationales Schiffsvermessungs-Übereinkommen von 1969
 
 0.747.305.412
 
-3) Wechselt ein Schiff zur Flagge eines anderen Staates über, dessen Regierung
-Vertragsregierung ist, so behält der Internationale Schiffsmessbrief (1969) seine
-Gültigkeit für einen Zeitraum von höchstens drei Monaten oder bis zu dem Zeitpunkt, an dem die Verwaltung einen neuen Internationalen Schiffsmessbrief (1969)
-als Ersatz ausstellt wenn dies vor Ablauf der drei Monate geschieht. Die Vertragsregierung des Staates, dessen Flagge das Schiff bis dahin geführt hat, übersendet der
+regierung des Staates, dessen Flagge das Schiff bis dahin geführt hat, übersendet der
 Verwaltung nach dem Wechsel so bald wie möglich eine Abschrift des Messbriefs,
 der sich zum Zeitpunkt des Wechsels an Bord befindet, sowie eine Abschrift der
 Berechnung des entsprechenden Vermessungsergebnisses.
@@ -306,13 +306,6 @@ Frühere Verträge, Übereinkommen und Vereinbarungen
 
 1) Alle anderen Verträge, Übereinkommen und Vereinbarungen über Vermessungsfragen, die gegenwärtig zwischen den an diesem Übereinkommen beteiligten Regierungen in Kraft sind, bleiben während ihrer jeweiligen Geltungsdauer unbeschränkt
 wirksam in Bezug auf
-
-5
-
-0.747.305.412
-
-Schifffahrt
-
 a)
 
 Schiffe, auf welche dieses Übereinkommen nicht angewendet wird;
@@ -321,6 +314,12 @@ b)
 
 Schiffe, auf welche dieses Übereinkommen angewendet wird, soweit es sich
 um darin nicht ausdrücklich geregelte Angelegenheiten handelt.
+
+5
+
+0.747.305.412
+
+Schifffahrt
 
 2) Soweit jedoch solche Verträge, Übereinkommen oder Vereinbarungen zu den
 Vorschriften dieses Übereinkommens im Widerspruch stehen, sind die letzteren
@@ -353,7 +352,7 @@ Unterzeichnung, Annahme und Beitritt
 1) Dieses Übereinkommen liegt sechs Monate, vom 23. Juni 1969 an gerechnet, zur
 Unterzeichnung und danach zum Beitritt auf. Die Regierungen der Mitgliedstaaten
 der Vereinten Nationen oder einer ihrer Sonderorganisationen oder der Internationalen Atomenergie-Organisation oder Vertragsparteien der Satzung des Internationalen
-Gerichtshofs4 können Vertragsparteien des Übereinkommens werden,
+Gerichtshofs3 können Vertragsparteien des Übereinkommens werden,
 a)
 
 indem sie es ohne Vorbehalt der Annahme unterzeichnen;
@@ -373,8 +372,13 @@ dieses Übereinkommen unterzeichnet haben oder ihm beigetreten sind, jede neue
 Annahme und jeden neuen Beitritt sowie den Zeitpunkt der Hinterlegung der betreffenden Urkunde mit. Die Organisation teilt ausserdem allen Regierungen, die das
 Übereinkommen bereits unterzeichnet haben, jede Unterzeichnung mit, die innerhalb
 von sechs Monaten nach dem 23. Juni 1969 erfolgt.
+Art. 17
 
-4
+Inkrafttreten
+
+1) Dieses Übereinkommen tritt 24 Monate nach dem Tag in Kraft, an dem mindestens 25 Regierungen von Staaten, deren Handelsflotten insgesamt mindestens
+65 v. H. des Bruttoraumgehalts aller Handelsschiffe der Welt ausmachen, es nach
+Artikel 16 ohne Vorbehalt der Annahme unterzeichnet oder Annahme- oder Bei3
 
 6
 
@@ -382,15 +386,9 @@ SR 0.193.501
 
 Internationales Schiffsvermessungs-Übereinkommen von 1969
 
-Art. 17
-
 0.747.305.412
 
-Inkrafttreten
-
-1) Dieses Übereinkommen tritt 24 Monate nach dem Tag in Kraft, an dem mindestens 25 Regierungen von Staaten, deren Handelsflotten insgesamt mindestens
-65 v. H. des Bruttoraumgehalts aller Handelsschiffe der Welt ausmachen, es nach
-Artikel 16 ohne Vorbehalt der Annahme unterzeichnet oder Annahme- oder Beitrittsurkunden hinterlegt haben. Die Organisation teilt allen Regierungen, die das
+trittsurkunden hinterlegt haben. Die Organisation teilt allen Regierungen, die das
 Übereinkommen unterzeichnet haben oder ihm beigetreten sind, den Zeitpunkt
 seines Inkrafttretens mit.
 2) Für Regierungen, die während der in Absatz 1 genannten 24 Monate eine Annahme- oder Beitrittsurkunde zu diesem Übereinkommen hinterlegt haben, wird die
@@ -411,9 +409,7 @@ der in diesem Artikel vorgesehenen Verfahren geändert werden.
 2) Änderung durch einstimmige Annahme:
 a)
 
-Auf Antrag einer Vertragsregierung teilt die Organisation eine von der
-betreffenden Regierung vorgeschlagene Änderung dieses Übereinkommens
-allen Vertragsregierungen zur Prüfung zwecks einstimmiger Annahme mit.
+Auf Antrag einer Vertragsregierung teilt die Organisation eine von der betreffenden Regierung vorgeschlagene Änderung dieses Übereinkommens allen Vertragsregierungen zur Prüfung zwecks einstimmiger Annahme mit.
 
 b)
 
@@ -428,18 +424,18 @@ a)
 
 Auf Antrag einer Vertragsregierung wird jede von ihr vorgeschlagene Änderung dieses Übereinkommens von der Organisation geprüft. Nimmt der
 Schiffssicherheitsausschuss der Organisation die Änderung mit Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder an, so wird die Änderung allen Mitgliedern der Organisation und allen Vertragsregierungen
+mindestens sechs Monate vor dem Zeitpunkt mitgeteilt, zu dem sie von der
+Versammlung der Organisation geprüft wird.
+
+b)
+
+Eine Änderung, welche die Versammlung mit Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder annimmt, wird von der Organisation allen Vertragsregierungen zur Annahme übermittelt.
 
 7
 
 0.747.305.412
 
 Schifffahrt
-
-mindestens sechs Monate vor dem Zeitpunkt mitgeteilt, zu dem sie von der
-Versammlung der Organisation geprüft wird.
-b)
-
-Eine Änderung, welche die Versammlung mit Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder annimmt, wird von der Organisation allen Vertragsregierungen zur Annahme übermittelt.
 
 c)
 
@@ -460,9 +456,6 @@ Dieser Absatz schliesst nicht aus, dass eine Vertragsregierung, die hinsichtlich
 2 oder 4 anwendet, das sie für wünschenswert hält.
 
 4) Änderung durch eine Konferenz:
-
-8
-
 a)
 
 Auf Antrag einer Vertragsregierung, der von mindestens einem Drittel der
@@ -485,14 +478,17 @@ Bei der Annahme einer Änderung kann eine nach Buchstabe a) einberufene
 Konferenz mit Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder feststellen, dass angesichts der dieser Änderung zukommenden Bedeutung jede Vertragsregierung, die eine Erklärung nach Buchstabe c) abgibt
 und die Änderung nicht binnen zwölf Monaten nach ihrem Inkrafttreten annimmt, nach Ablauf dieser Frist als Vertragspartei ausscheidet.
 
-Internationales Schiffsvermessungs-Übereinkommen von 1969
-
-0.747.305.412
-
 5) Die Organisation teilt allen Vertragsregierungen jede auf Grund dieses Artikels
 in Kraft tretende Änderung sowie den Zeitpunkt ihres Inkrafttretens mit.
 6) Jede Annahme oder Erklärung auf Grund dieses Artikels erfolgt durch die Hinterlegung einer Urkunde bei der Organisation; diese notifiziert allen Vertragsregierungen den Eingang der Annahme oder Erklärung.
+
+8
+
+Internationales Schiffsvermessungs-Übereinkommen von 1969
+
 Art. 19
+
+0.747.305.412
 
 Kündigung
 
@@ -539,19 +535,19 @@ Notifikation angegebenen Zeitabschnitt nicht mehr auf das in der Notifikation be
 Übereinkommens auf ein Hoheitsgebiet gemäss Absatz 1 sowie von der Beendigung
 einer solchen Erstreckung gemäss Absatz 2 in Kenntnis; hierbei gibt sie jeweils den
 Zeitpunkt an, zu dem die Erstreckung beginnt oder endet.
-
-9
-
-0.747.305.412
 Art. 21
-
-Schifffahrt
 
 Hinterlegung und Registrierung
 
 1) Dieses Übereinkommen wird bei der Organisation hinterlegt; der Generalsekretär
 der Organisation übermittelt allen Unterzeichnerregierungen, die diesem Übereinkommen beitreten, beglaubigte Abschriften.
-2) Der Generalsekretär der Organisation übermittelt den Wortlaut dieses Übereinkommens sogleich nach seinem Inkrafttreten dem Sekretariat der Vereinten Nationen zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen5.
+2) Der Generalsekretär der Organisation übermittelt den Wortlaut dieses Übereinkommens sogleich nach seinem Inkrafttreten dem Sekretariat der Vereinten Natio9
+
+0.747.305.412
+
+Schifffahrt
+
+nen zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen4.
 Art. 22
 
 Sprachen
@@ -562,7 +558,7 @@ Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterz
 Geschehen zu London am 23. Juni 1969.
 (Es folgen die Unterschriften)
 
-5
+4
 
 10
 
@@ -571,7 +567,7 @@ SR 0.120
 Internationales Schiffsvermessungs-Übereinkommen von 1969
 
 0.747.305.412
-Anlage 1
+Anlage 15
 
 Regeln für die Ermittlung
 der Brutto- und Nettoraumzahlen von Schiffen
@@ -594,6 +590,9 @@ Deck, das für alle Öffnungen in seinem freiliegenden Teil feste wetterdichte V
 mit Stufen im Oberdeck gelten die niedrigste Linie des freiliegenden Decks und ihre
 Verlängerung parallel zum oberen Teil des Decks als Oberdeck.
 2) Seitenhöhe
+
+5
+
 a)
 
 Die Seitenhöhe ist der senkrechte Abstand, gemessen von der Oberkante des
@@ -613,6 +612,9 @@ Weist das Oberdeck eine Stufe auf und erstreckt sich der erhöhte Teil des
 Decks über den Punkt hinaus, an dem die Seitenhöhe gemessen werden soll,
 so wird die Seitenhöhe bis zu einer Fluchtlinie des niedrigeren Teiles des
 Decks gemessen, die parallel zu dem erhöhten Teil verläuft.
+
+Bereinigt gemäss Ziff. I der Änd., durch die Generalversammlung der IMO vom 4. Dez.
+2013 angenommen, in Kraft seit 28. Febr. 2017 (AS 2018 973).
 
 11
 
@@ -699,8 +701,7 @@ Bild 8);
 
 d)
 
-ein Raum in einem Aufbau unmittelbar unter einer freien Öffnung im darüberliegenden Deck unter der Voraussetzung, dass diese Öffnung dem Wetter
-ausgesetzt ist und der nicht in den Inhalt der geschlossenen Räume eingerechnete Raum auf die Fläche der Öffnung beschränkt wird (s. Anhang 1
+ein Raum in einem Aufbau unmittelbar unter einer freien Öffnung im darüberliegenden Deck unter der Voraussetzung, dass diese Öffnung dem Wetter ausgesetzt ist und der nicht in den Inhalt der geschlossenen Räume eingerechnete Raum auf die Fläche der Öffnung beschränkt wird (s. Anhang 1
 Bild 9);
 
 e)
@@ -736,15 +737,38 @@ Schifffahrt
 8) Wetterdicht
 Wetterdicht bedeutet, dass unter allen vorkommenden Seeverhältnissen kein Wasser
 in das Schiff eindringt.
+9) Audit
+Der Ausdruck Audit bezeichnet ein systematisches, unabhängiges und dokumentiertes Verfahren, das dazu dient, Auditnachweise zu erlangen und objektiv auszuwerten, um zu ermitteln, inwieweit die Auditkriterien erfüllt sind.
+10) Auditsystem
+Der Ausdruck Auditsystem bezeichnet das von der Organisation unter Berücksichtigung der von der Organisation ausgearbeiteten Richtlinien eingerichtete Auditsystem der Mitgliedstaaten der IMO6.
+11) Anwendungscode
+Der Ausdruck Anwendungscode bezeichnet den von der Organisation mit Entschliessung A.1070(28) angenommenen Code für die Anwendung der Instrumente
+der IMO (III-Code).
+12) Auditnorm
+Der Ausdruck Auditnorm bezeichnet den Anwendungscode.
 Regel 3
 
 Bruttoraumzahl
 
 Die Bruttoraumzahl (BRZ) eines Schiffes wird nach der Formel
-BRZ = K1 V
+BRZ =
+
+K1 V
+
 ermittelt; hierin bedeuten
-V = Zahlenwert des in Kubikmeter gemessenen Inhalts aller geschlossenen Räume
-K1 = 0,2 + 0.02 log10 V (oder entsprechend dem Tabellenwert in Anhang 2).
+V
+
+=
+
+Zahlenwert des in Kubikmeter gemessenen Inhalts aller geschlossenen
+Räume
+
+K1
+
+=
+
+0,2 + 0.02 log10 V (oder entsprechend dem Tabellenwert in Anhang 2).
+
 Regel 4
 
 Nettoraumzahl
@@ -768,63 +792,89 @@ ermittelt; hierin dürfen
 a) der Faktor 
  Formel niemals grösser als eins,
  3H 
+
+6
+
+14
+
+Siehe Rahmenpapier und Vorgehensweise zum Auditsystem der Mitgliedstaaten der IMO
+(Resolution A.1067(28)).
+
+Internationales Schiffsvermessungs-Übereinkommen von 1969
+
+0.747.305.412
+
 2
  4T 
 b) der Ausdruck K2Vc 
  niemals kleiner als 0,25 BRZ und
  3H 
 c) NRZ niemals kleiner als 0,30 BRZ sein;
+
 in der Formel bedeuten
 Vc
 
-= Zahlenwert des in Kubikmeter gemessenen Inhalts aller Laderäume,
+=
+
+Zahlenwert des in Kubikmeter gemessenen Inhalts aller Laderäume,
 
 K2
 
-= 0,2 + 0,02 log10 Vc (oder entsprechend dem Tabellenwert in Anhang 2),
+=
 
 K3
 
 =
 
+0,2 + 0,02 log10 Vc (oder entsprechend dem Tabellenwert in
+Anhang 2),
+BRZ +10 000
+1,25
+10 000
+
 H
 
-= Seitenhöhe mittschiffs gemäss Regel 2 Abs. 2 (in Meter),
+=
+
+Seitenhöhe mittschiffs gemäss Regel 2 Abs. 2 (in Meter),
 
 T
 
-= Tiefgang mittschiffs gemäss Absatz 2 der vorliegenden Regel
+=
+
+Tiefgang mittschiffs gemäss Absatz 2 der vorliegenden Regel
 (in Meter),
 
 N1
 
-= Anzahl der Fahrgäste in Kabinen mit nicht mehr als 8 Betten,
+=
+
+Anzahl der Fahrgäste in Kabinen mit nicht mehr als 8 Betten,
 
 N2
 
-= Anzahl der sonstigen Fahrgäste,
+=
 
-1,25
+Anzahl der sonstigen Fahrgäste,
 
-BRZ +10 000
-10 000
+N1 + N2 =
 
-N1 + N2 = Gesamtzahl der nach dem Fahrgastzeugnis zulässigen Fahrgäste; falls
+Gesamtzahl der nach dem Fahrgastzeugnis zulässigen Fahrgäste; falls
 die Summe von N1 und N2 kleiner als 13 ist, bleibt sie unberücksichtigt,
+
 BRZ
 
-14
+Bruttoraumzahl des Schiffes gemäss Regel 3.
 
-= Bruttoraumzahl des Schiffes gemäss Regel 3.
-
-Internationales Schiffsvermessungs-Übereinkommen von 1969
-
-0.747.305.412
+=
 
 2) Als Tiefgang (T) im Sinne des Absatzes 1 gilt
+
+7
+
 a)
 
-für Schiffe, die dem in Kraft befindlichen Internationalen Freibord-Übereinkommen6 unterliegen, der Tiefgang, der dem nach jenem Übereinkommen
+für Schiffe, die dem in Kraft befindlichen Internationalen Freibord-Übereinkommen7 unterliegen, der Tiefgang, der dem nach jenem Übereinkommen
 erteilten Sommerfreibord (ohne Berücksichtigung eines Holzfreibords) entspricht;
 
 b)
@@ -848,7 +898,14 @@ e)
 für alle sonstigen Schiffe 75 v. H. der Seitenhöhe mittschiffs gemäss Regel 2
 Abs. 2.
 
+SR 0.747.305.411
+
+15
+
+0.747.305.412
 Regel 5
+
+Schifffahrt
 
 Änderung der Nettoraumzahl
 
@@ -864,9 +921,6 @@ Vc, T, N1, oder N2 verändert werden oder wenn der in Absatz 2 erwähnte Freibor
 bei einem Wechsel des Einsatzes des Schiffes verändert wird und eine solche Änderung zu einer Verminderung der nach Regel 4 ermittelten Nettoraumzahl führt, darf
 ein neuer Internationaler Schiffsmessbrief (1969) mit dieser kleineren Nettoraumzahl erst nach Ablauf von zwölf Monaten nach Ausstellung des bis dahin geltenden
 Messbriefs ausgestellt werden. Diese Vorschrift gilt jedoch nicht,
-
-6
-
 a)
 
 wenn das Schiff zur Flagge eines anderen Staates überwechselt,
@@ -881,14 +935,7 @@ c)
 
 für Fahrgastschiffe, die in einem besonderen Verkehr, wie z. B. der Pilgerfahrt, eine grosse Zahl von Decksfahrgästen befördern.
 
-SR 0.747.305.411
-
-15
-
-0.747.305.412
 Regel 6
-
-Schifffahrt
 
 Berechnung der Rauminhalte
 
@@ -910,7 +957,6 @@ Zentimeter oder ein Zwanzigstel Fuss gerundet.
 allgemein anerkannt sind und deren Genauigkeit den Anforderungen der Verwaltung
 genügt.
 3) Die Berechnungen müssen so viele Einzelheiten enthalten, dass sie leicht nachgeprüft werden können.
-
 16
 
 Internationales Schiffsvermessungs-Übereinkommen von 1969
@@ -920,16 +966,25 @@ Anhang I
 
 Bilder, auf die in Regel 2 Abs. 5 Bezug genommen wird
 In den folgenden Bildern bedeutet
-O = ausgesonderte Räume
-C = geschlossene Räume
-I = Räume, die als geschlossene Räume zu behandeln sind.
-Schraffierte Teile sind in den Inhalt der geschlossenen Räume einzurechnen.
-B = Decksbreite im Bereich der Öffnung.
-Bei Schiffen mit gerundetem Schergang ist die Breite wie in Bild 11
-dargestellt zu messen. ABCD = Öffnung im Deck
+O =
 
-Regel 2 Abs. 5
-Buchstabe a) Ziff. i)
+ausgesonderte Räume
+
+C =
+
+geschlossene Räume
+
+I =
+
+Räume, die als geschlossene Räume zu behandeln sind.
+Schraffierte Teile sind in den Inhalt der geschlossenen Räume einzurechnen.
+
+B =
+
+Decksbreite im Bereich der Öffnung.
+Bei Schiffen mit gerundetem Schergang ist die Breite wie in Bild 11 dargestellt zu messen. ABCD = Öffnung im Deck
+
+Regel 2 Abs. 5 Buchstabe a) Ziff. i)
 
 Bild 1
 
@@ -937,13 +992,11 @@ Bild 1
 
 0.747.305.412
 
-Regel 2 Abs. 5
-Buchstabe a) Ziff ii)
+Regel 2 Abs. 5 Buchstabe a) Ziff ii)
 
 Bild 2
 
-Regel 2 Abs. 5
-Buchstabe a) Ziff ii)
+Regel 2 Abs. 5 Buchstabe a) Ziff ii)
 
 Bild 3
 
@@ -955,12 +1008,10 @@ Internationales Schiffsvermessungs-Übereinkommen von 1969
 
 0.747.305.412
 
-Regel 2 Abs. 5
-Buchstabe a) Ziff ii)
+Regel 2 Abs. 5 Buchstabe a) Ziff ii)
 
 Bild 4
-Regel 2 Abs. 5
-Buchstabe a) Ziff iii)
+Regel 2 Abs. 5 Buchstabe a) Ziff iii)
 
 Offene Reling oder
 offenes Schanzkleid
@@ -973,8 +1024,7 @@ Bild 5
 
 Schifffahrt
 
-Regel 2 Abs. 5
-Buchstabe a) Ziff iii)
+Regel 2 Abs. 5 Buchstabe a) Ziff iii)
 
 Luke oder
 Aufbau
@@ -982,8 +1032,7 @@ Aufbau
 Offene Reling oder offenes Schanzkleid
 
 Bild 6
-Regel 2 Abs. 5
-Buchstabe b)
+Regel 2 Abs. 5 Buchstabe b)
 
 h
 
@@ -992,15 +1041,7 @@ H
 3
 
 Bild 7
-
-20
-
-Internationales Schiffsvermessungs-Übereinkommen von 1969
-
-0.747.305.412
-
-Regel 2 Abs. 5
-Buchstabe c)
+Regel 2 Abs. 5 Buchstabe c)
 querschiffs
 geschlossen
 querschiffs
@@ -1009,19 +1050,23 @@ Länge des ausgesonderten Raumes
 
 h
 
+20
+
 H
 , jedoch mindestens 0,75 m (2,5 Fuss)
 3
 
+Internationales Schiffsvermessungs-Übereinkommen von 1969
+
 Gegenüberliegende
 Seitenöffnungen
+
+0.747.305.412
 
 Öffnung nur an einer Seite
 
 Bild 8
-Regel 2 Abs. 5
-Buchstabe d)
-
+Regel 2 Abs. 5 Buchstabe d)
 ABCD = Öffnung im Deck
 Raum ABCDEFGH wird nicht
 in den Inhalt der geschlossenen
@@ -1035,8 +1080,7 @@ Bild 9
 
 Schifffahrt
 
-Regel 2 Abs. 5
-Buchstabe e)
+Regel 2 Abs. 5 Buchstabe e)
 
 Bild 10
 Radius
@@ -1366,7 +1410,6 @@ Für Zwischenwerte von V oder Vc sind die Beiwerte K1 oder K2 durch lineare Inte
 Schifffahrt
 
 Anlage II
-
 Internationaler Schiffsmessbrief (1969)
 (Dienstsiegel)
 
@@ -1488,7 +1531,46 @@ BEMERKUNGEN:
 
 Schifffahrt
 
-Geltungsbereich am 31. Mai 20137
+Anlage III8
+
+Überprüfung der Einhaltung dieses Übereinkommens
+Regel 8
+
+Anwendung
+
+Die Vertragsregierungen wenden bei der Wahrnehmung ihrer Verpflichtungen und
+Verantwortlichkeiten nach diesem Übereinkommen den Anwendungscode an.
+Regel 9
+
+Überprüfung der Anwendung
+
+1) Jede Vertragsregierung unterliegt regelmässigen Audits, welche die Organisation
+nach Massgabe der Auditnorm durchführt, um die Einhaltung und Durchführung
+dieses Übereinkommens zu überprüfen.
+2) Der Generalsekretär der Organisation ist für die verwaltungsmässige Durchführung des Auditsystems auf der Grundlage der von der Organisation ausgearbeiteten
+Richtlinien9 verantwortlich.
+3) Jede Vertragsregierung ist verantwortlich für die Erleichterung der Durchführung
+des Audits und die Umsetzung eines Massnahmenprogramms zum Umgang mit den
+Auditergebnissen auf der Grundlage der von der Organisation ausgearbeiteten Richtlinien.
+4) Das Audit jeder Vertragsregierung:
+.1) erfolgt auf der Grundlage eines Gesamtzeitplans, der von dem Generalsekretär der Organisation erstellt wird, unter Berücksichtigung der von der Organisation ausgearbeiteten Richtlinien und
+.2) wird in regelmässigen Abständen unter Berücksichtigung der von der Organisation ausgearbeiteten Richtlinien durchgeführt.
+
+8
+9
+
+26
+
+Eingefügt durch Ziff. III der Änd., durch die Generalversammlung der IMO vom 4. Dez.
+2013 angenommen, in Kraft seit 28. Febr. 2017 (AS 2018 973).
+Siehe Rahmenpapier und Vorgehensweise zum Auditsystem der Mitgliedstaaten der IMO
+(Resolution A.1067(28)).
+
+Internationales Schiffsvermessungs-Übereinkommen von 1969
+
+0.747.305.412
+
+Geltungsbereich am 31. Mai 201310
 Vertragsstaaten
 
 Ratifikation
@@ -1531,6 +1613,7 @@ Eritrea
 Estland
 Fidschi
 Finnland
+Frankreich*
 
 3. April
 4. Oktober
@@ -1568,10 +1651,9 @@ Finnland
 16. Dezember
 29. November
 6. Februar
+31. Oktober
 
-7
-
-26
+10
 
 Inkrafttreten
 
@@ -1611,6 +1693,7 @@ Inkrafttreten
 1991 B
 1972 B
 1973
+1980
 
 3. Juli
 18. Juli
@@ -1646,6 +1729,7 @@ Inkrafttreten
 25. Juli
 22. Juli
 16. März
+18. Juli
 18. Juli
 18. Juli
 
@@ -1685,13 +1769,18 @@ Inkrafttreten
 1992
 1982
 1982
+1982
 
 AS 1982 1326, 1983 234, 1984 269, 1985 245, 1986 833,1987 1122, 1989 403,
 1990 1699, 2005 1299, 2008 671, 2010 847 und 2013 2103.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
-Internationales Schiffsvermessungs-Übereinkommen von 1969
+27
+
+0.747.305.412
+
+Schifffahrt
 
 Vertragsstaaten
 
@@ -1699,7 +1788,6 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Frankreich*
 Gabun
 Gambia
 Georgien
@@ -1741,8 +1829,10 @@ Kuwait
 Lettland
 Libanon
 Liberia
+Libyen
+Litauen
+Luxemburg
 
-31. Oktober
 12. April
 1. November
 19. April
@@ -1784,12 +1874,14 @@ Liberia
 11. Mai
 16. Dezember
 25. September
+28. April
+4. Dezember
+14. Februar
 
-0.747.305.412
+28
 
 Inkrafttreten
 
-1980
 2005 B
 1991 B
 1994 B
@@ -1831,8 +1923,10 @@ Inkrafttreten
 1998 B
 1994 B
 1972
+2005 B
+1991 B
+1991 B
 
-18. Juli
 12. Juli
 1. Februar
 19. Juli
@@ -1874,8 +1968,10 @@ Inkrafttreten
 11. August
 16. März
 18. Juli
+28. Juli
+4. März
+14. Mai
 
-1982
 2005
 1992
 1994
@@ -1917,12 +2013,15 @@ Inkrafttreten
 1998
 1995
 1982
+2005
+1992
+1991
 
-27
+Internationales Schiffsvermessungs-Übereinkommen von 1969
 
 0.747.305.412
 
-Schifffahrt
+Inkrafttreten
 
 Vertragsstaaten
 
@@ -1930,9 +2029,6 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Libyen
-Litauen
-Luxemburg
 Malaysia
 Malediven
 Malta
@@ -1974,10 +2070,10 @@ Russland*
 Salomoninseln
 Samoa
 St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+São Tomé und Príncipe
 
-28. April
-4. Dezember
-14. Februar
 24. April
 2. Juni
 20. März
@@ -1999,9 +2095,6 @@ St. Kitts und Nevis
 16. Juni
 16. Juni
 
-2005 B
-1991 B
-1991 B
 1984 B
 1983 B
 1989 B
@@ -2023,9 +2116,6 @@ St. Kitts und Nevis
 1981
 1981
 
-28. Juli
-4. März
-14. Mai
 24. Juli
 2. September
 20. Juni
@@ -2047,9 +2137,6 @@ St. Kitts und Nevis
 18. Juli
 18. Juli
 
-2005
-1992
-1991
 1984
 1983
 1989
@@ -2091,6 +2178,9 @@ St. Kitts und Nevis
 30. Juni
 18. Mai
 11. Juni
+20. Mai
+28. Oktober
+29. Oktober
 
 1981
 1981
@@ -2112,6 +2202,9 @@ St. Kitts und Nevis
 2004 B
 2004 B
 2004 B
+2004 B
+1983 B
+1998 B
 
 18. Juli
 18. Juli
@@ -2133,6 +2226,9 @@ St. Kitts und Nevis
 30. September
 18. August
 11. September
+20. August
+28. Januar
+29. Januar
 
 1982
 1982
@@ -2154,12 +2250,14 @@ St. Kitts und Nevis
 2004
 2004
 2004
+2004
+1984
+1999
+29
 
-28
+0.747.305.412
 
-Inkrafttreten
-
-Internationales Schiffsvermessungs-Übereinkommen von 1969
+Schifffahrt
 
 Vertragsstaaten
 
@@ -2167,9 +2265,6 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-St. Lucia
-St. Vincent und die Grenadinen
-São Tomé und Príncipe
 Saudi-Arabien
 Schweden
 Schweiz
@@ -2210,10 +2305,9 @@ Guernsey
 Insel Man
 Jersey
 Kaimaninseln
+Vietnam
+Zypern
 
-20. Mai
-28. Oktober
-29. Oktober
 20. Januar
 11. Mai
 21. Juni
@@ -2254,14 +2348,13 @@ Kaimaninseln
 11. Oktober
 24. Oktober
 9. Mai
+18. Dezember
+9. Mai
 
-0.747.305.412
+30
 
 Inkrafttreten
 
-2004 B
-1983 B
-1998 B
 1975 B
 1979
 1977
@@ -2302,10 +2395,9 @@ Inkrafttreten
 1984
 2005
 1988
+1990 B
+1986 B
 
-20. August
-28. Januar
-29. Januar
 18. Juli
 18. Juli
 18. Juli
@@ -2346,10 +2438,9 @@ Inkrafttreten
 19. Oktober
 24. Oktober
 23. Juni
+18. März
+9. August
 
-2004
-1984
-1999
 1982
 1982
 1982
@@ -2390,12 +2481,10 @@ Inkrafttreten
 1984
 2005
 1988
+1991
+1986
 
-29
-
-0.747.305.412
-
-Schifffahrt
+Internationales Schiffsvermessungs-Übereinkommen von 1969
 
 Vertragsstaaten
 
@@ -2403,44 +2492,28 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Vietnam
-Zypern
-
-18. Dezember
-9. Mai
-
-*
-**
-
-a
-
-b
-
-30
+0.747.305.412
 
 Inkrafttreten
 
-1990 B
-1986 B
-
-18. März
-9. August
-
-1991
-1986
-
-Vorbehalte und Erklärungen.
-Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Vom 18. Juli 1982 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
+* Vorbehalte und Erklärungen.
+** Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die
+englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Vom 18. Juli 1982 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit
 dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
-Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das
-Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-Vom 19. Nov. 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer
+Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+b Vom 19. Nov. 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer
 Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet
 Macau eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der
-chinesischen Erklärung vom 13. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch
-in der SAR Macau anwendbar.
+chinesischen Erklärung vom 13. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in
+der SAR Macau anwendbar.
+
+31
+
+0.747.305.412
+
+32
+
+Schifffahrt
