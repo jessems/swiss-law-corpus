@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/280"
 title: "Ordinanza del 18 maggio 2016 che istituisce provvedimenti nei confronti della Repubblica popolare democratica di Corea"
 lang: "it"
-version: "2017-02-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/280/20170222/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-280-20170222-it-pdf-a.pdf"
+version: "2017-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/280/20170228/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-280-20170228-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica popolare democratica di Corea
-del 18 maggio 2016 (Stato 22 febbraio 2017)
+del 18 maggio 2016 (Stato 28 febbraio 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -963,11 +963,11 @@ indumenti e accessori di abbigliamento pregiati, calzature pregiate;
 
 7.
 
-tappeti il cui prezzo di vendita non è superiore a fr. 500.–/pezzo;
+tappeti il cui prezzo di vendita è superiore a fr. 500.–/pezzo;
 
 8.
 
-arazzi il cui prezzo di vendita non è superiore a fr. 500.–/pezzo;
+arazzi il cui prezzo di vendita è superiore a fr. 500.–/pezzo;
 
 9.
 
@@ -996,8 +996,8 @@ come piste da bowling, giochi d’azzardo e giochi a monete o a banconote;
 
 16
 
-Aggiornato dal n. II cpv. 2 dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017
-(RU 2017 653).
+Aggiornato dal n. II cpv. 2 dell’O del 22 feb. 2017 (RU 2017 653). Correzione del
+28 feb. 2017 (RU 2017 685).
 
 Provvedimenti nei confronti della Repubblica popolare
 democratica di Corea. O
@@ -1005,8 +1005,7 @@ democratica di Corea. O
 946.231.127.6
 
 25. motoslitte;
-26. articoli di porcellana il cui prezzo di vendita non è superiore a fr. 100.–/
-pezzo;
+26. articoli di porcellana il cui prezzo di vendita è superiore a fr. 100.–/pezzo;
 27. armi da caccia, per il tiro sportivo e relative munizioni.
 
 17

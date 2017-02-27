@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/280"
 title: "Ordonnance du 18 mai 2016 instituant des mesures à l'encontre de la République populaire démocratique de Corée"
 lang: "fr"
-version: "2017-02-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/280/20170222/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-280-20170222-fr-pdf-a.pdf"
+version: "2017-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/280/20170228/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-280-20170228-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre
 de la République populaire démocratique de Corée
-du 18 mai 2016 (Etat le 22 février 2017)
+du 18 mai 2016 (Etat le 28 février 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -1056,7 +1056,8 @@ l’introduction d’une pièce de monnaie ou d’un billet de banque.
 38
 
 Mise à jour selon le ch. II al. 2 de l’O du 22 fév. 2017, en vigueur depuis le 22 fév. 2017
-(RO 2017 653).
+(RO 2017 653). L’erratume du 28 fév. 2017 ne concerne que le texte italien
+(RO 2017 685).
 
 17
 
