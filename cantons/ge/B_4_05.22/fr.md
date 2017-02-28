@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.22"
 title: "Règlement de l’office du personnel"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/176477/fr"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/176480/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31517"
 format: "pdf"
 ---
@@ -63,7 +63,7 @@ Art. 6
 a) au corps enseignant du département de l’instruction publique, de la culture et du sport (7);
 b) aux préparateurs des laboratoires du département de l’instruction publique, de la culture et du sport (7);
 c) aux assistants du département de l’instruction publique, de la culture et du sport (7);
-d) au personnel du corps de police et de la prison;
+d) au personnel du corps de police et aux membres du personnel pénitentiaire; (10)
 e) au personnel ouvrier du département de l’aménagement, du logement et de l’énergie (9) et du département de l’environnement, des transports et de l’agriculture (9);
 f) aux aides-concierges engagés temporairement par le département des finances (9);
 g) (5)
@@ -86,25 +86,17 @@ B 4 05.22
 R de l’office du personnel
 
 Date d'adoption
-14.03.1952
 
 Entrée en vigueur
+
+14.03.1952
+
 19.03.1952
 
-Modifications et commentaire :
-a. ad 3/l-m : mise à jour dès la 1re éd. du RSG
-Création du RSG
-1. n.t. : dénomination du département (6/1e)
-2. n.t. : dénomination du département (6/1g)
-3. n.t. : 6/1h
-4. n.t. : dénomination du département (1, 3/l, 6/1c, 6/1e, 6/1f, 6/1g)
-5. a. : 6/1g
-6. n.t. : rectification selon 7C/1, B 2 05 (6)
-7. n.t. : rectification selon 7C/1, B 2 05 (3/a, 3/b, 6/1a, 6/1b, 6/1c, 6/1e)
-8. n.t. : rectification selon 7C/1, B 2 05 (6/1e, 6/1f)
-9. n.t. : rectification selon 7C/1, B 2 05 (6/1e, 6/1f)
+30.12.1958
 
-30.12.195801.04.1959
+01.04.1959
+
 27.02.1974
 20.12.1989
 10.12.1990
@@ -114,6 +106,7 @@ Création du RSG
 18.05.2010
 03.09.2012
 15.05.2014
+22.02.2017
 
 07.03.1974
 30.12.1989
@@ -124,3 +117,18 @@ Création du RSG
 18.05.2010
 03.09.2012
 15.05.2014
+01.03.2017
+
+Modifications et commentaire :
+a. ad 3/l-m : mise à jour dès la 1re éd. du rs/GE
+Création du rs/GE
+1. n.t. : dénomination du département (6/1e)
+2. n.t. : dénomination du département (6/1g)
+3. n.t. : 6/1h
+4. n.t. : dénomination du département (1, 3/l, 6/1c, 6/1e, 6/1f, 6/1g)
+5. a. : 6/1g
+6. n.t. : rectification selon 7C/1, B 2 05 (6)
+7. n.t. : rectification selon 7C/1, B 2 05 (3/a, 3/b, 6/1a, 6/1b, 6/1c, 6/1e)
+8. n.t. : rectification selon 7C/1, B 2 05 (6/1e, 6/1f)
+9. n.t. : rectification selon 7C/1, B 2 05 (6/1e, 6/1f)
+10. n.t. : 6/1d
