@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "251.300"
 title: "Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/5796/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/193670/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1525"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zur Schweizerischen
 Jugendstrafprozessordnung (EG JStPO)
-Vom 16. März 2010 (Stand 1. Juli 2015)
+Vom 16. März 2010 (Stand 1. März 2017)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 78 Abs. 1 der Kantonsverfassung,
@@ -23,7 +23,9 @@ beschliesst:
 § 1
 Gegenstand
 1
-Dieses Gesetz regelt insbesondere Wahl, Zusammensetzung, Organisation, Aufsicht und Befugnisse der Jugendstrafbehörden. Vorbehalten sind Bestimmungen anderer kantonaler Erlasse.
+Dieses Gesetz regelt insbesondere Wahl, Zusammensetzung, Organisation, Aufsicht
+und Befugnisse der Jugendstrafbehörden. Vorbehalten sind Bestimmungen anderer
+kantonaler Erlasse.
 2
 Die Bestimmungen des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010 1) gelten sinngemäss, wenn dieses Gesetz keine
 abweichenden Bestimmungen enthält.
@@ -38,7 +40,7 @@ SAR 251.200
 SR 312.1
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2010/5-4
+2010/5-04
 
 1
 
@@ -81,7 +83,7 @@ Jugendanwältinnen und Jugendanwälte
 1
 Der Regierungsrat stellt die Jugendanwältinnen und Jugendanwälte an.
 2
-Angestellt werden kann, wer über ein mit dem Lizentiat oder dem Master abge schlossenes juristisches Studium verfügt und stimmberechtigt ist.
+Angestellt werden kann, wer über ein mit dem Lizentiat oder dem Master abgeschlossenes juristisches Studium verfügt und stimmberechtigt ist.
 
 1)
 
@@ -141,7 +143,6 @@ c)
 Kontrolle des Geschäftsgangs,
 d)
 Entgegennahme des Jahresberichts,
-
 3
 
 251.300
@@ -182,6 +183,10 @@ Erscheinen zivilrechtliche Schutzmassnahmen geboten, beantragen die Untersuchung
 strafrechtlicher Schutzmassnahmen beauftragt werden.
 3
 Den Zivilbehörden wird Einsicht in die Akten gewährt, soweit es zu ihrer Aufgabenerfüllung notwendig ist.
+
+4
+
+251.300
 § 15
 Information an Schulbehörden
 1
@@ -189,11 +194,7 @@ Wird gegen eine Schülerin oder einen Schüler ein Jugendstrafverfahren wegen Ve
 Schulleitung, wenn ein hinreichender Tatverdacht vorliegt. Die Schulleitung ist über
 Verfahrenseröffnung, ambulante oder stationäre Abklärungen, Anordnung vorsorglicher Schutzmassnahmen und sämtliche verfahrensabschliessende Entscheide in
 Kenntnis zu setzen.
-4
-
-251.300
 2
-
 Die Schulleitung bestimmt aufgrund der Umstände des Einzelfalls, in welchem
 Umfang die ihr bekannt gegebenen Daten an Lehrpersonen weiterzugeben sind.
 3
@@ -203,7 +204,7 @@ Daten durch Verordnung.
 Information an weitere Behörden
 1
 Weitere Behörden können auf Verlangen oder von Amtes wegen über das Ergebnis
-der Untersuchung informiert werden, wenn es das öffentliche Interesse oder die In teressen der Jugendlichen erfordern.
+der Untersuchung informiert werden, wenn es das öffentliche Interesse oder die Interessen der Jugendlichen erfordern.
 § 17
 Mediationsverfahren
 1
@@ -215,16 +216,14 @@ Frist bis zum Vorliegen des Ergebnisses der Mediation. Diese Frist beträgt in d
 oder Person hin auf längstens zwei Jahre verlängert werden.
 3
 Die mit der Mediation beauftragte Organisation oder Person erstattet regelmässig
-schriftlich Bericht über ihre Bemühungen. Sie übermittelt der auftraggebenden
-Behörde das Ergebnis der Mediation in einem Protokoll zusammen mit der Kopie
-der allenfalls getroffenen Vereinbarung.
+schriftlich Bericht über ihre Bemühungen. Sie übermittelt der auftraggebenden Behörde das Ergebnis der Mediation in einem Protokoll zusammen mit der Kopie der
+allenfalls getroffenen Vereinbarung.
 4
-Nimmt die oder der Jugendliche unentschuldigt nicht an den Gesprächen teil, ver weigert sie oder er trotz Mahnung auf andere Weise die Mitarbeit oder begeht sie
+Nimmt die oder der Jugendliche unentschuldigt nicht an den Gesprächen teil, verweigert sie oder er trotz Mahnung auf andere Weise die Mitarbeit oder begeht sie
 oder er während der Dauer der Mediation weitere Straftaten, wird die Mediation abgebrochen und das Strafverfahren fortgesetzt. Die mit der Mediation beauftragte Organisation oder Person orientiert die auftraggebende Behörde unverzüglich über die
 Verweigerung der Mitarbeit.
 5
-Die Mediation ist gelungen, sobald die zustande gekommene Vereinbarung
-vollständig erfüllt worden ist.
+Die Mediation ist gelungen, sobald die zustande gekommene Vereinbarung vollständig erfüllt worden ist.
 6
 Keine der beteiligten Personen kann sich im späteren Straf- oder Zivilverfahren auf
 Äusserungen berufen, die vor der Mediatorin oder dem Mediator gemacht worden
@@ -240,12 +239,16 @@ Disziplinierung in der Unterbringung, Untersuchungs- oder Sicherheitshaft
 und im Freiheitsentzug
 1
 Schuldhafte Pflichtverletzungen von Jugendlichen, die zum Vollzug der Unterbringung, der Untersuchungshaft oder der Sicherheitshaft oder des Freiheitsentzugs in
-eine Einrichtung oder Anstalt eingewiesen worden sind, werden mit bis zu sieben
-Tagen Arrest oder anderen durch Verordnung festgelegten Disziplinarstrafen oder
-Disziplinarmassnahmen geahndet.
+eine Einrichtung oder eine Anstalt eingewiesen worden sind, können mit bis zu sieben Tagen Arrest oder anderen durch Verordnung festgelegten Disziplinarstrafen
+oder -massnahmen geahndet werden. *
+1bis
+Als Sicherungsmassnahme, namentlich bei Verdunklungsgefahr, kann vor Erlass
+des Disziplinarentscheids die Unterbringung in einem Einschliessungszimmer bis
+höchstens 24 Stunden angeordnet werden. *
 2
-Arrest darf nur von der Leitung der Einrichtung oder Anstalt angeordnet werden.
-Die Anordnung anderer Disziplinarstrafen oder Disziplinarmassnahmen kann an andere Mitarbeitende der Einrichtung oder Anstalt delegiert werden.
+Arrest und Sicherungsmassnahme dürfen nur von der Leitung der Einrichtung oder
+der Anstalt beziehungsweise deren Stellvertretung angeordnet werden. Die Anordnung anderer Disziplinarstrafen oder -massnahmen kann an andere Mitarbeitende
+der Einrichtung oder der Anstalt delegiert werden. *
 
 5. Übergangs- und Schlussbestimmungen
 § 19
@@ -280,6 +283,9 @@ Beschluss
 06.12.2011
 06.12.2011
 02.06.2015
+13.12.2016
+13.12.2016
+13.12.2016
 
 Inkrafttreten
 01.01.2013
@@ -287,6 +293,9 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.07.2015
+01.03.2017
+01.03.2017
+01.03.2017
 
 Element
 § 7 Abs. 1
@@ -294,6 +303,9 @@ Element
 § 8 Abs. 3
 § 9 Abs. 2
 § 14 Abs. 1
+§ 18 Abs. 1
+§ 18 Abs. 1bis
+§ 18 Abs. 2
 
 Änderung
 aufgehoben
@@ -301,13 +313,19 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+eingefügt
+geändert
 
 AGS Fundstelle
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2015/3-19
+2012/5-02
+2012/5-02
+2012/5-02
+2012/5-02
+2015/3-19
+2017/1-06
+2017/1-06
+2017/1-06
 
 7
 
@@ -320,6 +338,9 @@ Element
 § 8 Abs. 3
 § 9 Abs. 2
 § 14 Abs. 1
+§ 18 Abs. 1
+§ 18 Abs. 1bis
+§ 18 Abs. 2
 
 8
 
@@ -329,6 +350,9 @@ Beschluss
 06.12.2011
 06.12.2011
 02.06.2015
+13.12.2016
+13.12.2016
+13.12.2016
 
 Inkrafttreten
 01.01.2013
@@ -336,6 +360,9 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.07.2015
+01.03.2017
+01.03.2017
+01.03.2017
 
 Änderung
 aufgehoben
@@ -343,10 +370,16 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+eingefügt
+geändert
 
 AGS Fundstelle
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2012/5-2
-AGS 2015/3-19
+2012/5-02
+2012/5-02
+2012/5-02
+2012/5-02
+2015/3-19
+2017/1-06
+2017/1-06
+2017/1-06
