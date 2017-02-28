@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/673"
 title: "Ordonnance du 24 septembre 2004 sur les jeux de hasard et les maisons de jeu (Ordonnance sur les maisons de jeu, OLMJ)"
 short: "OLMJ"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/673/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-673-20160101-fr-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/673/20170301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-673-20170301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sur les jeux de hasard et les maisons de jeu
 935.521
 
 (Ordonnance sur les maisons de jeu, OLMJ)
-du 24 septembre 2004 (Etat le 1er janvier 2016)
+du 24 septembre 2004 (Etat le 1er mars 2017)
 
 Le Conseil fédéral suisse,
-vu les art. 58 et 59 de la loi du 18 décembre 1998 sur les maisons de jeu (LMJ)1,
-en application de la loi fédérale du 6 octobre 1995 sur les entraves techniques au
+vu les art. 58 et 59 de la loi du 18 décembre 1998 sur les maisons de jeu (LMJ)1, en
+application de la loi fédérale du 6 octobre 1995 sur les entraves techniques au
 commerce2,
 arrête:
 
@@ -160,7 +160,7 @@ e.
 
 les ayants droit économiques ne tombant pas sous le coup de l’art. 4, al. 1.
 
-Nouvelle teneur selon le ch. I de l'O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
+Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5545).
 
 O sur les maisons de jeu
@@ -262,7 +262,7 @@ saire à l’établissement de la bonne réputation ou d’une activité commerc
 
 4
 
-Introduit par le ch. I de l'O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
+Introduit par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5545).
 
 3
@@ -338,11 +338,11 @@ b.
 
 le tourisme;
 
-Introduit par le ch. I de l'O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
+Introduit par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5545).
-Introduit par le ch. I de l'O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
+Introduit par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5545).
-Abrogé par le ch. I de l'O du 24 nov. 2010, avec effet au 1er janv. 2011 (RO 2010 5545).
+Abrogé par le ch. I de l’O du 24 nov. 2010, avec effet au 1er janv. 2011 (RO 2010 5545).
 
 O sur les maisons de jeu
 
@@ -415,7 +415,7 @@ b.
 
 qu’il exploite un système efficace de gestion de la qualité (art. 22);
 
-Nouvelle teneur selon le ch. I de l'O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
+Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5545).
 
 5
@@ -643,8 +643,8 @@ l’ordonnance du 28 février 2000 sur les obligations de diligence des maisons
 de jeu en matière de blanchiment d’argent10;
 
 RS 955.0
-[RO 2000 808. RO 2007 2955 art. 30 al. 1]. Voir actuellement l’O du 12 juin 2007
-(RS 955.021).
+[RO 2000 808. RO 2007 2955 art. 30 al. 1]. Voir actuellement l’O de la CFMJ du
+12 juin 2007 sur le blanchiment d'argent (RS 955.021).
 
 O sur les maisons de jeu
 
@@ -720,7 +720,7 @@ marche.
 doivent être connectés au SEDC. Les jeux de table qui font l’objet d’une comptabilisation électronique doivent également être connectés au SEDC.
 11
 
-Introduit par le ch. I de l'O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
+Introduit par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5545).
 
 9
@@ -873,8 +873,8 @@ aux autres autorités que si elles en ont besoin pour accomplir leurs tâches l�
 14
 
 RS 955.0
-[RO 2000 808. RO 2007 2955 art. 30 al. 1]. Voir actuellement l’O du 12 juin 2007
-(RS 955.021).
+Voir actuellement l’O de la CFMJ du 12 juin 2007 sur le blanchiment d'argent
+(RS 955.021)
 
 11
 
@@ -944,20 +944,20 @@ c.
 
 la programmation des systèmes de jackpot et des appareils à sous;
 
-Introduit par le ch. I de l'O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
+d.
+
+les travaux pertinents d’entretien et la maintenance du matériel et des logiciels des tables de jeu, des appareils à sous servant aux jeux de hasard, des
+systèmes de jackpot, des systèmes de vidéo-surveillance et des SEDC. Sont
+
+Introduit par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5545).
 
 O sur les maisons de jeu
 
-d.
-
 935.521
 
-les travaux pertinents d’entretien et la maintenance du matériel et des logiciels des tables de jeu, des appareils à sous servant aux jeux de hasard, des
-systèmes de jackpot, des systèmes de vidéo-surveillance et des SEDC. Sont
 pertinents tous les travaux qui servent à maintenir la qualité ou qui peuvent
 modifier les caractéristiques des installations.
-
 Art. 32
 
 Enregistrement de gains obtenus aux jeux de tables
@@ -1023,13 +1023,6 @@ banque du tireur.
 2 Lorsqu’elle conserve l’argent de clients sous forme de dépôts qu’elle tient à leur
 
 disposition, la maison de jeu enregistre:
-
-13
-
-935.521
-
-Services
-
 a.
 
 le nom, le prénom, la date de naissance et l’adresse du titulaire du dépôt;
@@ -1042,6 +1035,11 @@ c.
 
 les retraits et les versements effectués sur le dépôt, en indiquant la date et
 l’heure de chaque opération.
+13
+
+935.521
+
+Services
 
 3 Lorsqu’elle enregistre les gains, la maison de jeu consigne:
 
@@ -1102,15 +1100,12 @@ Programme de mesures sociales
 1 La maison de jeu met en œuvre un programme de mesures sociales et prend les
 
 mesures nécessaires:
-a.
 
 14
 
+a.
+
 à la prévention de la dépendance au jeu;
-
-O sur les maisons de jeu
-
-935.521
 
 b.
 
@@ -1126,7 +1121,11 @@ d.
 
 au recensement des données relatives à la dépendance du jeu;
 
+O sur les maisons de jeu
+
 e.
+
+935.521
 
 à l’exclusion.
 
@@ -1184,13 +1183,6 @@ formation.
 
 mesures sociales sont dispensés par une personne ou une institution qualifiée; ils
 comprennent notamment:
-
-15
-
-935.521
-
-Services
-
 a.
 
 des échanges d’expériences;
@@ -1203,7 +1195,12 @@ c.
 
 un suivi sur le lieu de travail.
 
+15
+
+935.521
 Art. 40
+
+Services
 
 Rapport
 
@@ -1266,8 +1263,6 @@ le motif de l’exclusion.
 
 4 Elle enregistre en outre, dans la mesure du possible:
 
-16
-
 a.
 
 la situation professionnelle et familiale du joueur;
@@ -1285,14 +1280,17 @@ les mesures prises après le prononcé de l’exclusion, telles que des entretie
 des recommandations, un soutien financier ou l’indication de programmes
 d’information et d’assistance, ainsi que le résultat de ces mesures.
 
-O sur les maisons de jeu
-
-935.521
-
 5 La maison de jeu enregistre les personnes frappées d’exclusion et rend leur identité
 
 accessible aux autres maisons de jeu.
+
+16
+
+O sur les maisons de jeu
+
 Art. 42
+
+935.521
 
 Levée de l’exclusion
 
@@ -1352,16 +1350,15 @@ séparé des tables de jeux et des appareils à sous.
 
 Lorsqu’elle accepte une carte de crédit ou de débit, la maison de jeu documente la
 transaction.
+4 La maison de jeu qui accepte les paiements au moyen de cartes de crédit doit pré-
+
+senter le montant pour encaissement au plus tard le jour ouvrable suivant la transaction.
 
 17
 
 935.521
 
 Services
-
-4 La maison de jeu qui accepte les paiements au moyen de cartes de crédit doit pré-
-
-senter le montant pour encaissement au plus tard le jour ouvrable suivant la transaction.
 
 Chapitre 3
 Section 1
@@ -1413,25 +1410,7 @@ Nombre
 (art. 8 LMJ)
 
 Les maisons de jeu peuvent exploiter plusieurs systèmes de jackpot.
-
-16
-17
-18
-
-18
-
-Nouvelle teneur selon le ch. I de l'O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5545).
-Nouvelle teneur selon le ch. I de l'O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5545).
-Nouvelle teneur selon le ch. I de l'O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5545).
-
-O sur les maisons de jeu
-
 Art. 50
-
-935.521
 
 Connexion
 (art. 8, al. 1, LMJ)
@@ -1439,7 +1418,24 @@ Connexion
 Seules les maisons de jeu bénéficiant d’une concession A sont habilitées à établir
 entre elles une connexion de jeux permettant de créer des jackpots.
 
+16
+17
+18
+
+18
+
+Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5545).
+Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5545).
+Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5545).
+
+O sur les maisons de jeu
+
 Section 4
+
+935.521
 
 Tournois
 
@@ -1483,12 +1479,6 @@ mément aux règles du jeu.
 
 jusqu’à concurrence de la valeur maximale autorisée.
 
-19
-
-935.521
-
-Services
-
 Section 2
 
 Appareils à sous servant aux jeux de hasard
@@ -1503,7 +1493,12 @@ Maisons de jeu bénéficiant d’une concession A
 n’est imposée pour les appareils à sous servant aux jeux de hasard.
 2 Le gain maximal par jeu n’est pas limité.
 
+19
+
+935.521
 Art. 56
+
+Services
 
 Maisons de jeu bénéficiant d’une concession B
 (art. 8, al. 2, et art. 26 LMJ)
@@ -1558,26 +1553,26 @@ le distribue sur demande.
 
 3 Le département peut édicter des dispositions concernant les règles de jeu.
 
-19
-
-20
-
-Nouvelle teneur selon le ch. I de l'O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5545).
-
-O sur les maisons de jeu
-
 Art. 59
-
-935.521
 
 Manuel
 
 La maison de jeu soumet à l’approbation de la commission un manuel indiquant
 pour chaque jeu de table la manière de jouer, le déroulement du jeu ainsi que les responsabilités découlant du jeu.
 
+19
+
+20
+
+Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5545).
+
+O sur les maisons de jeu
+
 Chapitre 5
 Section 1
+
+935.521
 
 Distinction entre jeux d’adresse et jeux de hasard
 Jeux non automatiques
@@ -1626,17 +1621,19 @@ a.
 
 lorsqu’il est destiné à être utilisé dans les maisons de jeu et qu’il a été certifié par un laboratoire de contrôle reconnu par le département conformément
 à la procédure de certification;
+
+b.
+
+lorsque le même appareil à sous a déjà été présenté et que l’exploitant peut
+apporter la preuve que le type et le logiciel sont identiques à ceux de l’appareil présenté.
+
 21
 
 935.521
-b.
-
 Art. 63
 
 Services
 
-lorsque le même appareil à sous a déjà été présenté et que l’exploitant peut
-apporter la preuve que le type et le logiciel sont identiques à ceux de l’appareil présenté.
 Critères de distinction
 
 Le département fixe les critères de distinction entre appareil à sous servant aux jeux
@@ -1682,20 +1679,19 @@ Déclaration de conformité
 La maison de jeu qui met en exploitation des jeux de table, des appareils à sous servant aux jeux de hasard, des systèmes de jackpot ou un SEDC fournit à la commission une déclaration de conformité par laquelle elle confirme que ces jeux de table,
 ces appareils à sous servant aux jeux de hasard, ces systèmes de jackpot ou ce SEDC
 satisfont aux exigences techniques relatives aux jeux.
-
-22
-
-O sur les maisons de jeu
-
 Art. 67
-
-935.521
 
 Obligation d’établir une documentation
 
 1 Avant de mettre en exploitation un jeu de table, un appareil à sous servant aux jeux
 
-de hasard, un système de jackpot ou un SEDC, la maison de jeu fournit à la commission les indications et les documents, libellés dans l’une des langues officielles de la
+de hasard, un système de jackpot ou un SEDC, la maison de jeu fournit à la commis22
+
+O sur les maisons de jeu
+
+935.521
+
+sion les indications et les documents, libellés dans l’une des langues officielles de la
 Suisse ou en anglais, qui permettent à la commission de vérifier si les exigences
 techniques relatives aux jeux sont respectées.
 2 Le département fixe les indications et les documents à fournir.
@@ -1723,8 +1719,8 @@ Jeux de table
 période d’ouverture journalière de la maison de jeu.
 1bis La commission peut autoriser des dérogations pour les maisons de jeu bénéfi-
 
-ciant d’une concession B dont la région d’implantation dépend d’une activité touristique saisonnière et qui, malgré une saine gestion, n’obtiennent pas un rendement
-approprié, pendant 60 jours par an.20
+ciant d’une concession B dont la région d’implatation dépend d’une activité touristique saisonnière et qui, malgré une saine gestion, n’obtiennent pas un rendement
+approprié, pendant 270 jours par an.20
 2 Durant toute la période d’ouverture journalière du secteur réservé aux jeux de
 
 table, la maison de jeu met à disposition au moins les deux tiers des types de jeux de
@@ -1740,18 +1736,7 @@ des jeux en question.
 
 que la proportion entre le nombre d’appareils à sous et le nombre de tables de jeu
 reste conforme aux prescriptions.
-
-20
-
-Introduit par le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 20007
-(RO 2007 4387).
-
-23
-
-935.521
 Art. 70
-
-Services
 
 Appareils à sous servant aux jeux de hasard
 
@@ -1759,6 +1744,17 @@ Appareils à sous servant aux jeux de hasard
 
 la maison de jeu dépose, auprès de la commission, une copie du matériel et du logiciel ayant une influence décisive sur le jeu, ou apporte la preuve qu’une telle copie a
 été déposée auparavant.
+20
+
+Introduit par le ch. I de l’O du 5 sept. 2007 (RO 2007 4387). Nouvelle teneur selon le
+ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 27).
+
+23
+
+935.521
+
+Services
+
 2 Lorsqu’un appareil à sous servant aux jeux de hasard est échangé ou modifié, la
 
 maison de jeu dépose auprès de la commission une copie actualisée du matériel et du
@@ -1802,14 +1798,7 @@ les événements essentiels intervenus après la date de clôture du bilan.
 de la moitié des voix ou du capital dans une ou plusieurs sociétés ou si elle exerce
 sur elles une influence dominante d’une autre manière, elle dresse, en sus, des
 comptes annuels consolidés.
-
-24
-
-O sur les maisons de jeu
-
 Art. 74
-
-935.521
 
 Présentation des comptes
 
@@ -1822,6 +1811,13 @@ possible du patrimoine, de la situation financière et des résultats de la mais
 2 La maison de jeu et les entreprises annexes présentent leurs comptes conformé-
 
 ment aux normes suivantes:
+
+24
+
+O sur les maisons de jeu
+
+935.521
+
 a.
 
 Generally Accepted Accounting Principles des Etats-Unis d’Amérique (US
@@ -1864,25 +1860,10 @@ dépasser 10 % de son chiffre d’affaires.23
 qui:
 a.
 
-21
-22
-23
-
 est agréée en tant qu’expert-réviseur au sens de la loi du 16 décembre 2005
 sur la surveillance de la révision, et
 
-RS 221.302
-Nouvelle teneur selon le ch. II 9 de l’annexe à l’O du 22 août 2007 sur la surveillance de
-la révision, en vigueur depuis le 1er janv. 2008 (RO 2007 3989).
-Introduit par le ch. II 9 de l’annexe à l’O du 22 août 2007 sur la surveillance de
-la révision, en vigueur depuis le 1er janv. 2008 (RO 2007 3989).
-
-25
-
-935.521
 b.
-
-Services
 
 dispose de connaissances approfondies dans le domaine des maisons de jeu
 et d’expérience en matière de révision des entreprises de jeu ou d’entreprises
@@ -1894,6 +1875,24 @@ les réviseurs responsables doivent remplir.
 3 Lorsqu’une maison de jeu dispose d’un service d’inspection ou de controlling
 
 interne, l’organe de révision tient compte de ses rapports et coordonne son activité
+
+21
+22
+23
+24
+
+RS 221.302
+Nouvelle teneur selon le ch. II 9 de l’annexe à l’O du 22 août 2007 sur la surveillance de
+la révision, en vigueur depuis le 1er janv. 2008 (RO 2007 3989).
+Introduit par le ch. II 9 de l’annexe à l’O du 22 août 2007 sur la surveillance de la révision, en vigueur depuis le 1er janv. 2008 (RO 2007 3989).
+Introduit par le ch. II 9 de l’annexe à l’O du 22 août 2007 sur la surveillance de la révision, en vigueur depuis le 1er janv. 2008 (RO 2007 3989).
+
+25
+
+935.521
+
+Services
+
 avec celle de ce service. L’organe de révision extérieur à l’établissement demeure
 responsable.
 4 La maison de jeu met tous les documents nécessaires à la disposition de l’organe
@@ -1932,17 +1931,6 @@ maison de jeu.
 
 répondre.
 
-24
-25
-
-26
-
-Introduit par le ch. II 9 de l’annexe à l’O du 22 août 2007 sur la surveillance de
-la révision, en vigueur depuis le 1er janv. 2008 (RO 2007 3989).
-RS 220
-
-O sur les maisons de jeu
-
 Chapitre 9
 Section 1
 
@@ -1952,9 +1940,6 @@ Objet et taux de l’impôt
 Art. 77
 
 Objet de l’impôt
-
-935.521
-
 (art. 40 LMJ)
 
 L’impôt est perçu sur le produit brut des jeux.
@@ -1968,6 +1953,16 @@ et les gains réglementaires versés par la maison de jeu.
 2 Un gain est réputé réglementaire lorsqu’il a été obtenu dans le respect des règles du
 
 jeu, des prescriptions techniques et des tables de paiement.
+25
+
+26
+
+RS 220
+
+O sur les maisons de jeu
+
+935.521
+
 3 Les commissions (droits de table) prélevées par la maison de jeu sur le baccara, le
 
 poker et les autres jeux entrent dans la composition du produit brut des jeux.
@@ -2008,13 +2003,6 @@ aux jeux de hasard
 1 La maison de jeu définit la procédure de décompte applicable aux appareils à sous
 
 servant aux jeux de hasard dans un règlement. Elle soumet ce règlement à l’approbation de la commission.
-
-27
-
-935.521
-
-Services
-
 2 Pour permettre la vérification du produit brut des jeux, la maison de jeu établit
 
 quotidiennement, au moyen du SEDC, le procès-verbal des données dont l’enregistrement est prescrit par les dispositions de l’OJH26. La durée de conservation des
@@ -2028,7 +2016,16 @@ Tout écart par rapport aux données prescrites par les dispositions de l’OJH 
 mission.
 5 La commission définit le contenu et les modalités de remise du décompte global.
 
+26
+
+RS 935.521.21
+
+27
+
+935.521
 Art. 81
+
+Services
 
 Jetons gratuits
 
@@ -2059,23 +2056,7 @@ Réduction durant les quatre premières années d’exploitation
 
 La succession légale ou le changement de titulaire d’une concession ne confère
 aucun droit à la réduction prévue à l’art. 41, al. 4, LMJ.
-
-26
-27
-28
-
-28
-
-RS 935.521.21
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5037).
-Abrogé par le ch. I de l'O du 11 sept. 2009, avec effet au 1er janv. 2010 (RO 2009 5037).
-
-O sur les maisons de jeu
-
 Art. 85
-
-935.521
 
 Investissement de bénéfices dans des projets d’intérêt général ou
 d’utilité publique
@@ -2096,6 +2077,20 @@ d’intérêt général pour la région ou dans des projets d’utilité publiqu
 projets. Elle ne peut toutefois excéder 25 % de la dette fiscale. Le Conseil fédéral
 définit la procédure et le mode de calcul de la réduction dans la concession. Il tient
 compte en particulier du rapport entre le produit de la maison de jeu et le montant
+
+27
+28
+
+28
+
+Nouvelle teneur selon le ch. I de l’O du 11 sept. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 5037).
+Abrogé par le ch. I de l’O du 11 sept. 2009, avec effet au 1er janv. 2010 (RO 2009 5037).
+
+O sur les maisons de jeu
+
+935.521
+
 investi dans des projets d’intérêt général pour la région ou dans des projets d’utilité
 publique.
 4 Sont notamment réputés d’intérêt général pour la région ou d’utilité publique les
@@ -2140,12 +2135,6 @@ l’importance et de la durée de la saison touristique.
 bénéficiant d’une concession B et de la façon dont le personnel est rémunéré hors
 saison.
 
-29
-
-935.521
-
-Services
-
 Section 2
 
 Taxation et perception
@@ -2168,7 +2157,13 @@ l’assujettissement fiscal coïncident avec le début et la fin de l’exploita
 
 le produit brut des jeux est annualisé pour la détermination du taux d’imposition.
 L’annualisation est effectuée sur la base de la durée de la période fiscale abrégée.
+
+29
+
+935.521
 Art. 88
+
+Services
 
 Procédure de taxation
 
@@ -2208,13 +2203,6 @@ Prescription
 
 période fiscale. L’ouverture d’une procédure de perception d’un supplément d’impôt
 en vertu de l’art. 45 LMJ est réservée.
-
-30
-
-O sur les maisons de jeu
-
-935.521
-
 2 Les créances d’impôts se prescrivent par cinq ans à compter de l’entrée en force de
 
 la taxation.
@@ -2229,7 +2217,17 @@ Exigibilité et paiement
 1 L’impôt est exigible le 31 janvier de chaque année.
 2 Il est perçu par la commission et doit être directement transféré à la Confédération.
 
+29
+
+30
+
+RS 642.11
+
+O sur les maisons de jeu
+
 Art. 91
+
+935.521
 
 Versement d’acomptes
 (art. 44 LMJ)
@@ -2265,19 +2263,7 @@ d’impôts à partir de la date d’exigibilité de l’impôt.
 correspondent aux pourcentages fixés par le Département fédéral des finances dans
 l’ordonnance du 10 décembre 1992 sur l’échéance et les intérêts en matière d’impôt
 fédéral direct30.
-
-29
-30
-
-RS 642.11
-RS 642.124
-
-31
-
-935.521
 Art. 93
-
-Services
 
 Taxation et perception de l’impôt cantonal
 (art. 44, al. 2, LMJ)
@@ -2297,6 +2283,17 @@ comptabilisé dans le compte financier de la Confédération, en tant que recett
 2 Le produit net de l’impôt est le montant de l’impôt après déduction des frais de
 
 perception visés à l’art. 88, al. 5, et des intérêts dus sur les montants à restituer.
+
+30
+
+RS 642.124
+
+31
+
+935.521
+
+Services
+
 3 La Confédération verse le montant global visé à l’al. 1 au fonds de compensation
 
 de l’AVS au début de la deuxième année qui suit la perception de l’impôt.
@@ -2326,18 +2323,7 @@ tives aux affaires courantes de moindre importance et de prendre les mesures pro
 4 La commission a qualité d’autorité de surveillance instituée par une loi spéciale au
 
 sens de l’art. 16 LBA31.
-
-31
-
-32
-
-RS 955.0
-
-O sur les maisons de jeu
-
 Art. 97
-
-935.521
 
 Organisation de la commission
 (art. 47, al. 1, LMJ)
@@ -2361,6 +2347,17 @@ Recrutement du personnel du secrétariat
 
 le personnel de la Confédération. Le personnel du secrétariat est engagé sous contrat
 de droit public.
+
+31
+
+32
+
+RS 955.0
+
+O sur les maisons de jeu
+
+935.521
+
 3 Le secrétariat n’est pas soumis au plafonnement du montant affecté aux rétribu-
 
 tions du personnel de la Confédération.
@@ -2386,19 +2383,6 @@ tions applicables aux finances de la Confédération.
 
 programme au sens de l’art. 20, al. 3, de l’ordonnance du 5 avril 2006 sur les finances de la Confédération32. Il peut imputer sur ce crédit les dépenses de personnel
 et de biens et services de la commission et de son secrétariat.33
-
-32
-33
-
-RS 611.01
-Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 14 oct.. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de
-l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
-
-33
-
-935.521
-
-Services
 
 Section 2
 
@@ -2428,7 +2412,22 @@ documents aux autorités étrangères compétentes en matière d’exécution de
 2 La commission et le secrétariat sont habilités à communiquer aux autorités étrangè-
 
 res compétentes en matière d’exécution de la législation sur les jeux de hasard, dans
-le respect de l’art. 6 de la loi fédérale du 19 juin 1992 sur la protection des données34, des renseignements et des documents non destinés au public, à condition
+le respect de l’art. 6 de la loi fédérale du 19 juin 1992 sur la protection des don-
+
+32
+33
+
+RS 611.01
+Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 14 oct.. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de
+l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
+
+33
+
+935.521
+
+Services
+
+nées34, des renseignements et des documents non destinés au public, à condition
 d’avoir la garantie:
 a.
 
@@ -2459,18 +2458,7 @@ Art. 103
 But
 
 La commission tient un registre afin de faciliter l’exécution de ses tâches légales.
-
-34
-
-34
-
-RS 235.1
-
-O sur les maisons de jeu
-
 Art. 104
-
-935.521
 
 Contenu du registre
 
@@ -2512,8 +2500,20 @@ h.35 indications relatives à la formation professionnelle et aux qualifications
 personnes responsables de la gestion de la maison de jeu;
 i.
 
+34
+35
+
+34
+
 déclarations, demandes et documents que les maisons de jeu ont remis à la
 commission;
+RS 235.1
+Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5545).
+
+O sur les maisons de jeu
+
+935.521
 
 j.
 
@@ -2547,18 +2547,7 @@ autres informations que la commission juge importantes pour l’accomplissement 
 mesure où le but énoncé à l’art. 103 l’exige. Sont réputées tiers les entités qui ne
 sont pas une maison de jeu et les personnes qui ne sont ni propriétaires, membres,
 employées ou auxiliaires d’une maison de jeu, ni associées à une maison de jeu.
-
-35
-
-Nouvelle teneur selon le ch. I de l'O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5545).
-
-35
-
-935.521
 Art. 105
-
-Services
 
 Durée de conservation
 
@@ -2585,7 +2574,19 @@ Frais de la commission
 Art. 106
 1 Les frais de la commission se composent des dépenses de la commission et d’un
 
-supplément qui couvre les dépenses engagées par d’autres services pour la commission. Le supplément est fixé par le département et peut consister en un montant forfaitaire.
+supplément qui couvre les dépenses engagées par d’autres services pour la commis-
+
+36
+
+RS 152.1
+
+35
+
+935.521
+
+Services
+
+sion. Le supplément est fixé par le département et peut consister en un montant forfaitaire.
 2 Sont compris dans les frais de la commission:
 
 a.
@@ -2609,14 +2610,6 @@ Art. 107
 Les frais de surveillance sont couverts par les taxes de surveillance acquittées par les
 maisons de jeu bénéficiant d’une concession et par les émoluments.
 
-36
-
-36
-
-RS 152.1
-
-O sur les maisons de jeu
-
 Section 3
 
 Taxes de surveillance
@@ -2624,8 +2617,6 @@ Taxes de surveillance
 Art. 108
 
 Assujettissement
-
-935.521
 
 Les maisons de jeu doivent acquitter une taxe de surveillance annuelle.
 Art. 109
@@ -2657,6 +2648,10 @@ Montant
 
 Le département fixe chaque année, dans une décision, le montant de la taxe de surveillance due par chaque maison de jeu, sur proposition de la commission.
 
+36
+
+O sur les maisons de jeu
+
 Section 4
 
 Emoluments
@@ -2664,6 +2659,8 @@ Emoluments
 Art. 112
 
 Assujettissement
+
+935.521
 
 1 Toute personne qui sollicite de la commission ou occasionne à cette dernière une
 
@@ -2676,12 +2673,7 @@ ne procède à une répartition différente des frais.
 3 La commission peut exiger des avances sur les émoluments.
 4 Elle peut percevoir des émoluments sur les renseignements fournis.
 
-37
-
-935.521
 Art. 113
-
-Services
 
 Calcul
 (art. 53, al. 3, LMJ)
@@ -2736,7 +2728,12 @@ b.
 
 fournies ou arrêtées en dehors des horaires de travail ordinaires.
 
+37
+
+935.521
 Art. 117
+
+Services
 
 Renseignements
 
@@ -2748,10 +2745,6 @@ des émoluments.
 des coûts lorsque la bonne foi l’exige, en particulier lorsque la requête porte sur une
 décision en constatation ou concerne une prestation particulièrement onéreuse.
 
-38
-
-O sur les maisons de jeu
-
 Section 5
 
 Perception
@@ -2759,8 +2752,6 @@ Perception
 Art. 118
 
 Exigibilité et intérêts
-
-935.521
 
 1 Les taxes de surveillance et les émoluments sont exigibles 30 jours après la date de
 
@@ -2796,12 +2787,17 @@ Pouvoirs
 (art. 48, al. 3, et art. 50, LMJ)
 
 La commission peut ordonner toutes les mesures nécessaires à la vérification du respect des dispositions légales. Elle peut en particulier:
-
+a.
 37
 
-a.
+38
 
 exiger des preuves, des pièces et des informations;
+RS 642.124
+
+O sur les maisons de jeu
+
+935.521
 
 b.
 
@@ -2824,13 +2820,6 @@ les systèmes de jackpot;
 f.
 
 ordonner des expertises;
-RS 642.124
-
-39
-
-935.521
-
-Services
 
 g.
 
@@ -2860,7 +2849,6 @@ le mandat est de nature technique, la commission s’assure le concours
 d’organismes accrédités conformément à l’ordonnance du 17 juin 1996 sur
 l’accréditation et la désignation38 ou d’organismes titulaires d’une accréditation
 équivalente.
-
 4 Elle prend les mesures propres à garantir une exécution uniforme des mandats. Elle
 
 peut notamment assurer la formation et le perfectionnement des experts.
@@ -2882,21 +2870,18 @@ Lorsqu’ils constatent une violation des prescriptions légales ou d’autres i
 les experts mandatés ou les fonctionnaires cantonaux chargés de la surveillance des
 maisons de jeu en informent immédiatement la commission.
 
-Chapitre 13 …
-Art. 12439
-
 38
-39
-
-40
 
 RS 946.512
-Abrogé par le ch. IV 80 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
-O sur les maisons de jeu
+39
 
 935.521
+
+Services
+
+Chapitre 13 …
+Art. 12439
 
 Chapitre 14 Dispositions finales
 Art. 125
@@ -2929,17 +2914,14 @@ l’al. 2.
 
 vigueur avec effet rétroactif le 1er janvier 200441.
 
+39
 40
 41
 
+40
+
+Abrogé par le ch. IV 80 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 [RO 2000 766, 2002 3954]
-Ces dispositions remplacent les art. 80 et 103 à 107 de l’O du 23 fév. 2000 sur les
-maisons de jeu (RO 2000 766).
-
-41
-
-935.521
-
-42
-
-Services
+Ces disp. remplacent les art. 80 et 103 à 107 de l’O du 23 fév. 2000 sur les maisons de jeu
+(RO 2000 766).
