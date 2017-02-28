@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "444"
 title: "Reglement über die Berufsmaturität"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/53614/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/53616/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10089"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 444
 Reglement
 über die Berufsmaturität
-vom 2. Juli 2013 (Stand 1. Januar 2016)
+vom 2. Juli 2013 (Stand 1. März 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 20051,
@@ -230,6 +230,11 @@ Fachmittelschule oder eine gleichwertige Vorbildung zu absolvieren. Lernende von
 Fachmittelschulen müssen am Ende des Orientierungsjahres in der Regel promoviert
 sein. Über Ausnahmen entscheidet die Schulleitung. Sie kann die probeweise Aufnahme
 verfügen. Zusätzlich ist der Nachweis über einen Praktikumsplatz für das dritte Ausbildungsjahr erforderlich.
+4bis
+
+Die Aufnahme in die Informatikmittelschule setzt ein bestandenes Aufnahmeverfahren sowie den Nachweis über praktische Erfahrung in einem Informatikbetrieb oder über
+eine gleichwertige Vorbildung voraus. Die ersten zwei Semester nach der Aufnahme gelten als Probezeit. Lernende werden definitiv aufgenommen, wenn am Ende des zweiten
+Semesters die Voraussetzungen von § 17a erfüllt sind. *
 5
 
 Die ausserordentliche Aufnahme ist probeweise möglich. Die Schulleitung entscheidet
@@ -249,16 +254,17 @@ Mathematik voraus.
 
 Die Aufnahme in ein Angebot mit der Ausrichtung Wirtschaft und Dienstleistungen
 setzt das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch, Mathematik sowie Wirtschaft und Recht voraus.
+
+Nr. 444
+
+5
+
 3
 
 Die Aufnahme in ein Angebot mit der Ausrichtung Gestaltung und Kunst setzt das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik sowie einer gestalterischen Eignungsprüfung voraus.
 4
 
 Die ausserordentliche Aufnahme ist probeweise möglich. Im Übrigen gelten die Voraussetzungen und das Verfahren für die ordentliche Aufnahme sinngemäss.
-
-Nr. 444
-
-5
 
 § 13a *
 
@@ -308,6 +314,11 @@ nicht mehr als zwei Noten in den Promotionsfächern ungenügend sind.
 Wer ein schulisch organisiertes Angebot besucht und die Voraussetzungen für die definitive Promotion nicht erfüllt, kann einmal provisorisch promoviert werden. Wer danach
 die Voraussetzungen für die definitive Promotion nicht erfüllt, kann einmal das Schuljahr wiederholen oder wird vom Berufsmaturitätsangebot ausgeschlossen. Über den
 Umfang der Wiederholung entscheidet die Schulleitung. *
+
+6
+
+Nr. 444
+
 3bis
 
 Wer ein lehrbegleitendes Angebot besucht und die Voraussetzungen für die definitive
@@ -316,10 +327,6 @@ Voraussetzungen für die definitive Promotion nicht erfüllt, wird vom Berufsmat
 4
 
 Wer in allen übrigen Fällen die definitive Promotion nicht erfüllt, wird vom Berufsmaturitätsangebot ausgeschlossen.
-
-6
-
-Nr. 444
 
 § 16
 
@@ -363,6 +370,10 @@ Lehrabschlussprüfung zugelassen sein.
 
 Die Prüfung wird am Ort jenes Berufsmaturitätsangebotes abgelegt, an dem der Unterricht zuletzt besucht wurde.
 
+Nr. 444
+
+7
+
 § 19
 
 Wiederholung
@@ -378,10 +389,6 @@ Bei Unredlichkeiten im Zusammenhang mit der Berufsmaturitätsprüfung, insbesond
 durch Mitbringen und Gebrauch unerlaubter Hilfsmittel, kann die Prüfung von der
 Schulleitung als nicht bestanden erklärt werden.
 1
-
-Nr. 444
-
-7
 
 2
 
@@ -425,8 +432,14 @@ Gegen Entscheide über die Ergebnisse der Berufsmaturitätsprüfung kann innert 
 
 Gegen alle übrigen Entscheide nach diesem Reglement und gegen Einspracheentscheide kann gemäss § 51 des Gesetzes über die Berufsbildung und die Weiterbildung vom
 12. September 20052 schriftlich und begründet Beschwerde geführt werden.
+2
+
+SRL Nr. 430
+
+8
 3
 
+Nr. 444
 Die Beschwerdefrist beträgt 20 Tage.
 
 § 23
@@ -436,16 +449,6 @@ Aufhebung eines Erlasses
 Das Reglement über die Berufsmaturität im Kanton Luzern vom 13. Juni 2006 3 wird
 aufgehoben.
 1
-
-2
-3
-
-SRL Nr. 430
-G 2006 143 (SRL Nr. 444)
-
-8
-
-Nr. 444
 
 § 24
 
@@ -463,6 +466,7 @@ Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung vom
 § 25
 1
 
+3
 4
 
 5
@@ -471,6 +475,7 @@ Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung vom
 Inkrafttreten
 Das Reglement tritt am 1. August 2013 in Kraft. Es ist zu veröffentlichen.
 
+G 2006 143 (SRL Nr. 444)
 Die Erlassänderungen, die der Regierungsrat am 2. Juli 2013 zusammen mit dem Reglement über
 die Berufsmaturität beschlossen hat, bilden gemäss § 24 einen Bestandteil dieses Reglements. Sie
 wurden in einem Anhang wiedergegeben, der am 13. Juli 2013 in der Gesetzessammlung veröffentlicht wurde (G 2013 303). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs
@@ -487,6 +492,7 @@ Element
 Erlass
 §4
 § 12 Abs. 3
+§ 12 Abs. 4bis
 § 13a
 § 15 Abs. 2
 § 15 Abs. 3
@@ -496,6 +502,7 @@ Beschlussdatum
 02.07.2013
 10.11.2015
 10.11.2015
+14.02.2017
 06.01.2015
 10.11.2015
 10.11.2015
@@ -505,6 +512,7 @@ Inkrafttreten
 01.08.2013
 01.01.2016
 01.01.2016
+01.03.2017
 01.02.2015
 01.01.2016
 01.01.2016
@@ -515,6 +523,7 @@ Erstfassung
 aufgehoben
 geändert
 eingefügt
+eingefügt
 aufgehoben
 geändert
 eingefügt
@@ -523,6 +532,7 @@ Fundstelle G
 G 2013 296
 G 2015 315
 G 2015 315
+G 2017-041
 G 2015 22
 G 2015 315
 G 2015 315
@@ -541,6 +551,7 @@ Beschlussdatum
 10.11.2015
 10.11.2015
 10.11.2015
+14.02.2017
 
 Inkrafttreten
 01.08.2013
@@ -550,6 +561,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.03.2017
 
 Element
 Erlass
@@ -559,6 +571,7 @@ Erlass
 § 15 Abs. 2
 § 15 Abs. 3
 § 15 Abs. 3bis
+§ 12 Abs. 4bis
 
 Änderung
 Erstfassung
@@ -567,6 +580,7 @@ aufgehoben
 geändert
 aufgehoben
 geändert
+eingefügt
 eingefügt
 
 Fundstelle G
@@ -577,3 +591,4 @@ G 2015 315
 G 2015 315
 G 2015 315
 G 2015 315
+G 2017-041
