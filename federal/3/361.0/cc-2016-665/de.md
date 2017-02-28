@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/665"
 title: "Verordnung vom 26. Oktober 2016 über das automatisierte Polizeifahndungssystem (RIPOL-Verordnung)"
 lang: "de"
-version: "2016-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20161201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-665-20161201-de-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20170301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-665-20170301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 361.0
 
 (RIPOL-Verordnung)
-vom 26. Oktober 2016 (Stand am 1. Dezember 2016)
+vom 26. Oktober 2016 (Stand am 1. März 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15 und 19 des Bundesgesetzes vom 13. Juni 20081
@@ -235,11 +235,17 @@ der Nachrichtendienst des Bundes (NDB) für Zwecke nach Artikel 15 Absatz 1 Buch
 
 l.
 
-die Vollzugsstelle des Bundes für den Zivildienst für Zwecke nach Artikel 15 Absatz 1 Buchstabe a BPI.
+die Vollzugsstelle des Bundes für den Zivildienst für Zwecke nach Artikel 15 Absatz 1 Buchstabe a BPI;
 
+m.4 die für den Vollzug von Landesverweisungen zuständigen Behörden für
+Zwecke nach Artikel 15 Absatz 1 Buchstabe d BPI.
 2 Folgende am RIPOL beteiligte Behörden können Ausschreibungen im Rahmen der
 
 gesetzlichen Aufgaben auch direkt in das RIPOL eingeben:
+
+3
+4
+
 a.
 
 fedpol zur Bekämpfung des organisierten Verbrechens, für Fernhaltemassnahmen gegenüber Ausländern, welche die innere oder äussere Sicherheit
@@ -252,8 +258,19 @@ die Polizeibehörden der Kantone nach Artikel 15 Absatz 1 BPI;
 
 c.
 
-die Strassenverkehrsämter für Kennzeichen.
+die Strassenverkehrsämter für Kennzeichen;
 
+SR 0.211.230.02
+Eingefügt durch Ziff. I 11 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+
+3
+
+361.0
+
+Polizeikoordination und Dienstleistungen
+
+d.5 die für den Vollzug von Landesverweisungen zuständigen Behörden für
+Zwecke nach Artikel 15 Absatz 1 Buchstabe d BPI.
 Art. 5
 
 Auskunftspflicht der Zivilstandsämter
@@ -261,15 +278,6 @@ Auskunftspflicht der Zivilstandsämter
 Die Zivilstandsämter sind verpflichtet, fedpol und den ausschreibenden Behörden
 zur Feststellung der Personalien Auskunft über die auszuschreibende Person zu
 erteilen. Sie dürfen dafür keine Gebühren erheben.
-3
-
-SR 0.211.230.02
-
-3
-
-361.0
-
-Polizeikoordination und Dienstleistungen
 
 3. Abschnitt: Zugriff auf das RIPOL, Struktur und Inhalt
 Art. 6
@@ -281,8 +289,8 @@ Zugriffsberechtigte Behörden
 Behörden können zur Erfüllung ihrer gesetzlichen Aufgaben Daten
 mittels Abrufverfahren direkt abfragen:
 
-4
 5
+6
 
 4
 
@@ -323,11 +331,18 @@ der personenbezogenen Daten;
 
 h.
 
-die Bundesbehörden, die zuständig sind für die Durchführung von Personensicherheitsprüfungen im Sinne von Artikel 2 Absatz 4 Buchstabe c des Bundesgesetzes vom 21. März 19974 über Massnahmen zur Wahrung der inneren Sicherheit: nach Ausschreibungen von Personen und Ausweisen;
+die Bundesbehörden, die zuständig sind für die Durchführung von Personensicherheitsprüfungen im Sinne von Artikel 2 Absatz 4 Buchstabe c des Bundesgesetzes vom 21. März 19976 über Massnahmen zur Wahrung der inneren Sicherheit: nach Ausschreibungen von Personen und Ausweisen;
+
+Eingefügt durch Ziff. I 11 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+SR 120
+
+RIPOL-Verordnung
+
+361.0
 
 i.
 
-die ausstellenden Behörden gemäss dem Ausweisgesetz vom 22. Juni 20015:
+die ausstellenden Behörden gemäss dem Ausweisgesetz vom 22. Juni 20017:
 nach Ausschreibungen von Personen und Ausweisen zur Abklärung allfälliger Verweigerungsgründe;
 
 j.
@@ -342,14 +357,7 @@ k.
 die Straf- und Massnahmenvollzugsbehörden: nach Ausschreibungen von
 Personen sowie ungeklärten Straftaten;
 
-SR 120
-SR 143.1
-
-RIPOL-Verordnung
-
 l.
-
-361.0
 
 die Vollzugsstelle des Bundes für den Zivildienst: nach Ausschreibungen
 von Personen;
@@ -374,7 +382,12 @@ die Konsularische Direktion nach Ausschreibungen von Personen;
 q.
 
 Swissmedic, Abteilung Strafrecht: nach Ausschreibungen von Personen und
-Ausweisen.
+Ausweisen;
+
+r.8
+
+die für den Vollzug von Landesverweisungen zuständigen Behörden: nach
+Ausschreibungen von Personen.
 
 2 Führt die Anfrage zu einem Treffer, so sind der abfragenden Behörde alle Informa-
 
@@ -394,139 +407,104 @@ Warnungen und Hinweise
 
 1 Die nachfolgenden Warnungen gelten für alle Ausschreibungen:
 
+7
+8
+
 a.
 
-T
-
-für Terrorist;
+T für Terrorist;
 
 b.
 
-W
+W für bewaffnet;
 
-für bewaffnet;
+SR 143.1
+Eingefügt durch Ziff. I 11 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+
+5
+
+361.0
+
+Polizeikoordination und Dienstleistungen
 
 c.
 
-G
-
-für gewalttätig;
+G für gewalttätig;
 
 d.
 
-N
-
-für gefährlicher Stoff;
+N für gefährlicher Stoff;
 
 e.
 
-B
-
-für Betäubungsmittelhändler;
+B für Betäubungsmittelhändler;
 
 f.
 
-F
-
-für Fluchtgefahr;
+F für Fluchtgefahr;
 
 g.
 
-S
-
-für Freitodgefahr;
+S für Freitodgefahr;
 
 h.
 
-L
-
-für lebensgefährliche Krankheit;
+L für lebensgefährliche Krankheit;
 
 i.
 
-A
-
-für braucht Medikamente;
+A für braucht Medikamente;
 
 j.
 
-R
-
-für ionisierende Strahlung (Radioaktivität);
+R für ionisierende Strahlung (Radioaktivität);
 
 k.
 
->
-
-für Vorsicht.
+> für Vorsicht.
 
 2 Die nachfolgenden Hinweise gelten für alle Ausschreibungen:
 
 a.
 
-E
+E für in Auslieferungshaft nehmen;
 
-für in Auslieferungshaft nehmen;
-5
-
-361.0
 b.
 
-Polizeikoordination und Dienstleistungen
-
-Ü
-
-für diskrete Überwachung, die durch das Bundesamt für Justiz angeordnet ist;
+Ü für diskrete Überwachung, die durch das Bundesamt für Justiz angeordnet ist;
 
 c.
 
-M
-
-für minderjährig;
+M für minderjährig;
 
 d.
 
-V
-
-für polizeiliche Aufenthaltsnachforschung (international);
+V für polizeiliche Aufenthaltsnachforschung (international);
 
 e.
 
-X
-
-für Verfügung nicht eröffnet;
+X für Verfügung nicht eröffnet;
 
 f.
 
-Y
-
-für Umwandlungshaft oder Busse;
+Y für Umwandlungshaft oder Busse;
 
 g.
 
-Q
-
-für Antragsdelikt;
+Q für Antragsdelikt;
 
 h.
 
-Z
-
-für vermisste, kranke, unter umfassender Beistandschaft stehende,
-süchtige, verwahrloste und weitere aufgrund ziviler Angelegenheiten
-gesuchte Personen;
+Z für vermisste, kranke, unter umfassender Beistandschaft stehende, süchtige, verwahrloste und weitere aufgrund ziviler Angelegenheiten gesuchte
+Personen;
 
 i.
 
-§
-
-Information via Telefon oder Fax;
+§ Information via Telefon oder Fax;
 
 j.
 
-D
-
-für umgehend SIRENE anrufen.
+D für umgehend SIRENE anrufen.
 
 4. Abschnitt: Bekanntgabe der Daten
 Art. 9
@@ -540,6 +518,9 @@ schen Personenfahndungsregisters.
 
 BPI oder internationaler Verpflichtungen den folgenden Behörden bekanntgegeben
 werden:
+
+6
+
 a.
 
 Polizeibehörden;
@@ -556,7 +537,11 @@ d.
 
 Behörden, die ausländerrechtliche Aufgaben wahrnehmen;
 
+RIPOL-Verordnung
+
 e.
+
+361.0
 
 ausländischen Interpol-Stellen.
 
@@ -569,22 +554,11 @@ benötigen.
 
 Europäischen Polizeiamt (Europol) im Rahmen der Zusammenarbeit bei der
 Bekämpfung der internationalen Kriminalität in den Kriminalitätsbereichen nach
-Artikel 3 des Abkommens vom 24. September 20046 zwischen der Schweizerischen
+Artikel 3 des Abkommens vom 24. September 20049 zwischen der Schweizerischen
 Eidgenossenschaft und dem Europäischen Polizeiamt bekanntgeben.
-
-6
-
-6
-
-SR 0.362.2
-
-RIPOL-Verordnung
-
-361.0
-
 5 Die Bekanntgabe von Daten ist mit einem Hinweis zu versehen, wonach die Aus-
 
-kunft intern gemäss der Informationsschutzverordnung vom 4. Juli 20077 zu behandeln ist und nicht an weitere Interessierte weitergegeben werden darf.
+kunft intern gemäss der Informationsschutzverordnung vom 4. Juli 200710 zu behandeln ist und nicht an weitere Interessierte weitergegeben werden darf.
 Art. 10
 
 RIPOL-Offline
@@ -645,7 +619,17 @@ informatisiertes Zivilstandsregister (Infostar).
 RIPOL kann zusätzlich mit folgenden Informationssystemen elektronisch
 Daten austauschen:
 
+9
+10
+
+SR 0.362.2
+SR 510.411
+
 7
+
+361.0
+
+Polizeikoordination und Dienstleistungen
 
 a.
 
@@ -679,14 +663,6 @@ h.
 
 Infostar;
 
-SR 510.411
-
-7
-
-361.0
-
-Polizeikoordination und Dienstleistungen
-
 i.
 
 Informationssystem eVERA des Eidgenössischen Departements für auswärtige Angelegenheiten;
@@ -711,7 +687,7 @@ Rechte der Betroffenen
 
 Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und
 Löschungsrecht, richten sich nach den Bestimmungen des Bundesgesetzes vom
-19. Juni 19928 über den Datenschutz.
+19. Juni 199211 über den Datenschutz.
 
 2 Will eine betroffene Person Rechte geltend machen, so hat sie sich über ihre Identität auszuweisen und ein schriftliches Gesuch bei fedpol oder einer Polizeibehörde
 des Kantons einzureichen. Umfasst das Gesuch auch Auskünfte über Ausschreibungen auf der Grundlage eines ausländischen Ersuchens, hat das Gesuch eine Zustimmung zur Rücksprache mit der ausländischen Behörde zu enthalten.
@@ -727,31 +703,25 @@ Informatiksicherheit
 1 Die Datenübermittlung an die schweizerischen Vertretungen mit konsularischen
 
 Aufgaben und ausländischen Interpol-Stellen erfolgt chiffriert.
-2 Die Datensicherheit richtet sich nach den Bestimmungen der Verordnung vom
 
-14. Juni 19939 zum Bundesgesetz über den Datenschutz, der Verordnung vom
-9. Dezember 201110 über die Informatik und Telekommunikation in der Bundesverwaltung sowie nach den Weisungen des Bundesrates vom 1. Juli 201511 über die
-IKT-Sicherheit in der Bundesverwaltung.
-3 Die beteiligten Behörden treffen in ihren Bereichen die gemäss den datenschutz-
-
-rechtlichen Bestimmungen angemessenen organisatorischen und technischen Massnahmen.
-
-8
-9
-10
 11
 
 8
 
 SR 235.1
-SR 235.11
-SR 172.010.58
-BBl 2015 5795
 
 RIPOL-Verordnung
 
 361.0
 
+2 Die Datensicherheit richtet sich nach den Bestimmungen der Verordnung vom
+
+14. Juni 199312 zum Bundesgesetz über den Datenschutz, der Verordnung vom
+9. Dezember 201113 über die Informatik und Telekommunikation in der Bundesverwaltung sowie nach den Weisungen des Bundesrates vom 1. Juli 201514 über die
+IKT-Sicherheit in der Bundesverwaltung.
+3 Die beteiligten Behörden treffen in ihren Bereichen die gemäss den datenschutz-
+
+rechtlichen Bestimmungen angemessenen organisatorischen und technischen Massnahmen.
 4 Der vom EJPD beauftragte Informatik-Leistungserbringer sorgt dafür, dass die
 
 Daten und Programme des RIPOL nach allfälliger Zerstörung, Entwendung oder
@@ -802,20 +772,17 @@ begehen könnten, werden höchstens ein Jahr nach Eingabe aufbewahrt.
 
 a.
 
+12
+13
+14
+
 Ausschreibungen werden revoziert wenn:
 1. die Täterschaft ermittelt werden konnte und keine Sache und/oder kein
 Fahrzeug mehr gesucht wird,
-2. die Sache oder das Fahrzeug aufgefunden ist und nach keiner Täterschaft mehr gefahndet wird,
-3. die Täterschaft ermittelt und die gesuchte Sache und/oder das Fahrzeug
-aufgefunden wurde,
-4. die Straftat verjährt ist,
-5. die Täterschaft ermittelt worden ist und nach keiner Sache und/oder
-keinem Fahrzeug mehr gefahndet wird,
-6. die Ausschreibung irrtümlich erfasst wurde;
 
-b.
-
-Ist eine unter Buchstabe a Ziffer 1 bis 5 aufgeführte Voraussetzung eingetreten, so bleiben die Daten noch zwei Jahre abrufbar und werden dann automatisch im RIPOL gelöscht; ist die unter Buchstabe a Ziffer 6 aufgeführte
+SR 235.11
+SR 172.010.58
+BBl 2015 5795
 
 9
 
@@ -823,8 +790,25 @@ Ist eine unter Buchstabe a Ziffer 1 bis 5 aufgeführte Voraussetzung eingetreten
 
 Polizeikoordination und Dienstleistungen
 
+2.
+3.
+4.
+5.
+6.
+b.
+
+die Sache oder das Fahrzeug aufgefunden ist und nach keiner Täterschaft mehr gefahndet wird,
+die Täterschaft ermittelt und die gesuchte Sache und/oder das Fahrzeug
+aufgefunden wurde,
+die Straftat verjährt ist,
+die Täterschaft ermittelt worden ist und nach keiner Sache und/oder
+keinem Fahrzeug mehr gefahndet wird,
+die Ausschreibung irrtümlich erfasst wurde;
+
+Ist eine unter Buchstabe a Ziffer 1 bis 5 aufgeführte Voraussetzung eingetreten, so bleiben die Daten noch zwei Jahre abrufbar und werden dann automatisch im RIPOL gelöscht; ist die unter Buchstabe a Ziffer 6 aufgeführte
 Voraussetzung eingetreten, so bleiben die Daten noch einen Monat abrufbar
 und werden dann automatisch im RIPOL gelöscht.
+
 4 Ungeklärte Straftaten, die Waffen oder Kulturgüter umfassen und zum Zeitpunkt
 
 der Verjährung nicht revoziert sind, verbleiben im System.
@@ -863,6 +847,13 @@ Finanzielle und technische Anforderungen
 übernehmen die Anschaffungs- und Betriebskosten ihrer Geräte. Der Bund finanziert die Erschliessung und den Betrieb der Datenleitungen zu einem zentralen
 Anschlusspunkt (Hauptverteiler) am Kantonshauptort. Die Kantone übernehmen die
 Installations- und Betriebskosten für die Feinverteilung innerhalb der Kantone.
+
+10
+
+RIPOL-Verordnung
+
+361.0
+
 2 Die für den bundesexternen Gebrauch vorgesehenen Datenstationen müssen den
 
 technischen Vorschriften für Computeranlagen des Bundes entsprechen. Das EJPD
@@ -878,13 +869,13 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Dezember 2016 in Kraft.
 
-10
+11
 
 361.0
 
-RIPOL -Verordnung
+Polizeikoordination und Dienstleistungen
 
-Anhang 1
+Anhang 115
 (Art. 7)
 
 Berechtigung zur Bearbeitung oder Ansicht von im RIPOL gespeicherten Daten
@@ -898,26 +889,34 @@ Bundesanwaltschaft
 BJ
 Bundesamt für Justiz
 SEM
-Staatssekretariat für Migration
 BD
+
+Staatssekretariat für Migration
 Beschwerdedienst des EJPD
-EZV GWK Eidgenössische Zollverwaltung; Zollfahndung und GWK
-EZV ZIV Eidgenössische Zollverwaltung ausser Zollfahndung und GWK
+
+EZV GWK
+EZV ZIV
 ZISt
-Zentrale Inkassostelle der Finanzverwaltung
 ESBK
-Eidgenössische Spielbankenkommission
 MJ
-Militärjustizbehörden
 NDB
+
+Eidgenössische Zollverwaltung; Zollfahndung und GWK
+Eidgenössische Zollverwaltung ausser Zollfahndung und GWK
+Zentrale Inkassostelle der Finanzverwaltung
+Eidgenössische Spielbankenkommission
+Militärjustizbehörden
 Nachrichtendienst des Bundes des Eidgenössisches Departements für
 Verteidigung, Bevölkerungsschutz und Sport
-PPSP
 für Personensicherheitsprüfungen zuständige Behörden des Bundes
-VBZ
 Vollzugsstelle des Bundes für den Zivildienst
 
-11
+PPSP
+VBZ
+
+15
+
+12
 
 SM
 KAPO
@@ -933,6 +932,8 @@ SECO/KAA Staatssekretariat für Wirtschaft, Kantonale und kommunale
 Arbeitsämter
 GSR
 Gemeinde-, Stadt- und Regionalpolizei
+LV
+Vollzugbehörden von Landesverweisungen
 StraMa
 Straf- und Massnahmenvollzugsbehörden
 EDA
@@ -942,11 +943,12 @@ Interpolstellen und Generalsekretariat
 Mil Sich
 Militärische Sicherheit
 AwGB
+
 Ausstellende Behörden gem. Ausweisgesetz
 
-361.0
+Fassung gemäss Ziff. I 11 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 
-PPSP
+361.0
 
 VBZ
 
@@ -962,13 +964,9 @@ A
 
 A
 
-A
-
 A M A
 
-A M A
-
-A
+A M M A
 
 A
 
@@ -984,7 +982,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1016,7 +1014,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1048,7 +1046,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1080,7 +1078,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1113,7 +1111,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1145,7 +1143,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1153,7 +1151,7 @@ A
 
 AwGB
 
-NDB
+PPSP
 
 A
 
@@ -1161,13 +1159,21 @@ A
 
 Mil Sich
 
-MJ
+NDB
 
 A
 
 A
 
 IP
+
+MJ
+
+A
+
+A
+
+LV
 
 ESBK
 
@@ -1219,7 +1225,7 @@ BA
 
 SECO/KAA
 
-Polizeikoordination und Dienstleistungen
+RIPOL-Verordnung
 
 1. Personen-Datenbank
 a. Personendatensatz:
@@ -1250,7 +1256,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1282,7 +1288,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1314,7 +1320,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1346,7 +1352,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1378,7 +1384,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1412,7 +1418,7 @@ A
 
 A
 
-A M A
+A M M A
 
 A
 
@@ -1444,19 +1450,17 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
 A
 
-12
-
 A
+
+13
 
 361.0
-
-PPSP
 
 VBZ
 
@@ -1474,101 +1478,44 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
 A
 
-Bild (Foto), -name, Herkunft, Eingabedatum, Dateiname: M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A M A
-
-A M A
-
-A
-
-A
-
-AwGB
-
-NDB
-
-A
-
-Mil Sich
-
-MJ
-
-A
-
-IP
-
-ESBK
-
-A
-
-GSR
-
-ZISt
-
-A
-
-SVA
-
-EZV GWK
-
-A
-
-MIGRA
-
-BD
-
-A
-
-KAPO
-
-SEM
-
-A
-
-Akte, Aktennummer, Herkunft:
-
-EZV ZIV
-
-BJ
+Bild (Foto), -name, Herkunft, Eingabedatum, Dateiname:
 
 M A
 
-BAP
+A
 
-BA
+A
 
-SECO/KAA
+A
 
-RIPOL -Verordnung
+A
 
-b. Zusatzpersonalie:
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A M A
+
+A M M A
+
+A
+
+A
+
 Namensart, Status:
 
 M A
@@ -1595,7 +1542,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1627,7 +1574,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1659,7 +1606,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1691,7 +1638,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1723,11 +1670,75 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
 A
+
+AwGB
+
+PPSP
+
+A
+
+Mil Sich
+
+NDB
+
+A
+
+IP
+
+MJ
+
+A
+
+LV
+
+ESBK
+
+A
+
+GSR
+
+ZISt
+
+A
+
+SVA
+
+EZV GWK
+
+A
+
+MIGRA
+
+BD
+
+A
+
+KAPO
+
+SEM
+
+M A
+
+EZV ZIV
+
+BJ
+
+Akte, Aktennummer, Herkunft:
+
+BAP
+
+BA
+
+SECO/KAA
+
+Polizeikoordination und Dienstleistungen
+
+b. Zusatzpersonalie:
 
 Name, Ledigname, Vorname, Geschlecht:
 
@@ -1755,7 +1766,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1787,7 +1798,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1819,7 +1830,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1852,7 +1863,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1884,7 +1895,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1916,7 +1927,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1948,7 +1959,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1980,13 +1991,39 @@ A
 
 A M A
 
+A M M A
+
+A
+
+A
+
+14
+
+361.0
+
+VBZ
+
+SM
+
+StraMa
+
+EDA
+
+A
+
+A
+
+A
+
 A M A
 
-A
+A M M A
 
 A
 
-Akte, Aktennummer, Herkunft:
+A
+
+Revokationsdatum, -grund und -hinweis:
 
 M A
 
@@ -2012,35 +2049,7 @@ A
 
 A M A
 
-A M A
-
-A
-
-A
-
-13
-
-361.0
-
-PPSP
-
-VBZ
-
-SM
-
-StraMa
-
-EDA
-
-A
-
-A
-
-A
-
-A M A
-
-A M A
+A M M A
 
 A
 
@@ -2108,7 +2117,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -2140,7 +2149,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -2172,7 +2181,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -2204,7 +2213,78 @@ A
 
 A M A
 
-A M A
+A M M A
+
+A
+
+A
+
+AwGB
+
+PPSP
+
+A
+
+Mil Sich
+
+NDB
+
+A
+
+IP
+
+MJ
+
+A
+
+LV
+
+ESBK
+
+A
+
+GSR
+
+ZISt
+
+A
+
+SVA
+
+EZV GWK
+
+A
+
+MIGRA
+
+BD
+
+A
+
+KAPO
+
+SEM
+
+M A
+
+EZV ZIV
+
+BJ
+
+Akte, Aktennummer, Herkunft:
+
+BAP
+
+BA
+
+SECO/KAA
+
+RIPOL-Verordnung
+
+c. Signalement (bekannte Person):
+A
+
+A
 
 A
 
@@ -2236,7 +2316,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -2268,7 +2348,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -2300,7 +2380,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -2332,7 +2412,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -2364,7 +2444,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -2396,7 +2476,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -2428,7 +2508,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -2460,121 +2540,17 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-AwGB
-
-NDB
-
-A
-
-Mil Sich
-
-MJ
-
-A
-
-IP
-
-ESBK
-
-A
-
-GSR
-
-ZISt
-
-A
-
-SVA
-
-EZV GWK
-
-A
-
-MIGRA
-
-BD
-
-A
-
-KAPO
-
-SEM
-
-A
-
-Revokationsdatum, -grund und -hinweis:
-
-EZV ZIV
-
-BJ
-
-M A
-
-BAP
-
-BA
-
-SECO/KAA
-
-Polizeikoordination und Dienstleistungen
-
-c. Signalement (bekannte Person):
-A
-
-A
-
-A
-
-d. Fahndung:
-Fall-Nr. (automatisch generierte Nummer), Version:
-
-14
-
-A
-
-A
-
-A
-
-A
+15
 
 361.0
+
+NDB
 
 PPSP
 
@@ -2582,9 +2558,33 @@ VBZ
 
 SM
 
-StraMa
+KAPO
 
-EDA
+MIGRA
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 A
 
@@ -2596,7 +2596,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -2628,7 +2628,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -2660,11 +2660,87 @@ A
 
 A M A
 
+M M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+AwGB
+
+MJ
+
+A
+
+A
+
+Mil Sich
+
+ESBK
+
+A
+
+A
+
+IP
+
+ZISt
+
+A
+
+A
+
+EDA
+
+EZV GWK
+
+A
+
+A
+
+StraMa
+
+BD
+
+A
+
+LV
+
+SEM
+
+A
+
 M A
 
-A
+GSR
+
+BJ
 
 A
+
+Erfassung (Erfasser, Eingabedatum und -zeit):
+
+SVA
+
+BA
+
+Fall-Nr. (automatisch generierte Nummer), Version:
+
+EZV ZIV
+
+BAP
+
+SECO/KAA
+
+Polizeikoordination und Dienstleistungen
+
+d. Fahndung:
 
 Typ, Status, Verbreitung, International (Ja/Nein):
 
@@ -2692,7 +2768,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -2724,7 +2800,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -2756,7 +2832,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -2788,7 +2864,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -2820,7 +2896,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -2852,67 +2928,11 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
 A
-
-AwGB
-
-NDB
-
-A
-
-Mil Sich
-
-MJ
-
-A
-
-IP
-
-ESBK
-
-A
-
-GSR
-
-ZISt
-
-A
-
-SVA
-
-EZV GWK
-
-A
-
-MIGRA
-
-BD
-
-A
-
-KAPO
-
-SEM
-
-M A
-
-EZV ZIV
-
-BJ
-
-Erfassung (Erfasser, Eingabedatum und -zeit):
-
-BAP
-
-BA
-
-SECO/KAA
-
-RIPOL -Verordnung
 
 Tatort, -datum:
 
@@ -2940,7 +2960,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -2972,7 +2992,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -3004,7 +3024,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -3037,7 +3057,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -3069,7 +3089,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -3101,29 +3121,23 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
 A
 
-Widerruf-, Rechtskraftdatum:
+16
 
-M A
+361.0
 
-A
+VBZ
 
-A
+SM
 
-A
+StraMa
 
-A
-
-A
-
-A
-
-A
+EDA
 
 A
 
@@ -3133,7 +3147,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -3165,25 +3179,28 @@ A
 
 A M A
 
+M M A
+
+A
+
+A
+
+International (SIS, IP), Datum internationale
+Ausschreibung:
+
 M A
 
 A
 
 A
 
-15
+A
 
-361.0
+A
 
-PPSP
+A
 
-VBZ
-
-SM
-
-StraMa
-
-EDA
+A
 
 A
 
@@ -3195,7 +3212,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -3227,7 +3244,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -3260,7 +3277,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -3292,7 +3309,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -3324,7 +3341,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -3357,15 +3374,76 @@ A
 
 A M A
 
+M M A
+
+A
+
+A
+
+AwGB
+
+PPSP
+
+A
+
+Mil Sich
+
+NDB
+
+A
+
+IP
+
+MJ
+
+A
+
+LV
+
+ESBK
+
+A
+
+GSR
+
+ZISt
+
+A
+
+SVA
+
+EZV GWK
+
+A
+
+MIGRA
+
+BD
+
+A
+
+KAPO
+
+SEM
+
 M A
 
-A
+EZV ZIV
 
-A
+BJ
 
+Widerruf-, Rechtskraftdatum:
+
+BAP
+
+BA
+
+SECO/KAA
+
+RIPOL-Verordnung
+
+Meldung
 Gültigkeit der Meldung:
-
-A
 
 A
 
@@ -3425,7 +3503,15 @@ A
 
 A M A
 
-M A
+A
+
+A
+
+M M A
+
+A
+
+A
 
 A
 
@@ -3457,7 +3543,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -3499,76 +3585,11 @@ Betreff, Mitteilungstext:
 
 M M M M M M
 
-M M M
+M M M M
 
 M
 
-AwGB
-
-NDB
-
-A
-
-Mil Sich
-
-MJ
-
-A
-
-IP
-
-ESBK
-
-A
-
-GSR
-
-ZISt
-
-A
-
-SVA
-
-EZV GWK
-
-A
-
-MIGRA
-
-BD
-
-A
-
-KAPO
-
-SEM
-
-M A
-
-EZV ZIV
-
-BJ
-
-International (SIS, IP), Datum internationale
-Ausschreibung:
-
-BAP
-
-BA
-
-SECO/KAA
-
-Polizeikoordination und Dienstleistungen
-
-Meldung
-A
-
-A
-
 Mitteilung
-
-16
-
 A
 
 A
@@ -3579,9 +3600,11 @@ M M M M M M M M M
 
 A
 
-361.0
+A
 
-BJ
+17
+
+361.0
 
 SEM
 
@@ -3620,8 +3643,6 @@ IP
 Mil Sich
 
 AwGB
-
-A
 
 A
 
@@ -3689,11 +3710,9 @@ A
 
 A
 
-M A
+M A M A M
 
-M
-
-A M A
+A
 
 A
 
@@ -3727,17 +3746,21 @@ A
 
 A
 
-M A
-
-M
-
-A M A
+M A M A M
 
 A
 
 A
 
 A
+
+A
+
+A
+
+LV
+
+BJ
 
 A
 
@@ -3752,7 +3775,7 @@ VBZ
 
 BAP
 
-RIPOL -Verordnung
+Polizeikoordination und Dienstleistungen
 
 2. Ungeklärte Straftaten
 a. Hauptentität Sachfahndung:
@@ -3781,11 +3804,9 @@ A
 
 A
 
-M A
+M A M A M
 
-M
-
-A M A
+A
 
 A
 
@@ -3821,9 +3842,9 @@ A
 
 M A
 
-A
+A M
 
-A M A
+A
 
 A
 
@@ -3857,7 +3878,9 @@ A
 
 A
 
-M A M A M A
+M A M A M
+
+A
 
 A
 
@@ -3891,7 +3914,9 @@ A
 
 A
 
-M A M A M A
+M A M A M
+
+A
 
 A
 
@@ -3925,7 +3950,9 @@ A
 
 A
 
-M A M A M A
+M A M A M
+
+A
 
 A
 
@@ -3959,7 +3986,9 @@ A
 
 A
 
-M A M A M A
+M A M A M
+
+A
 
 A
 
@@ -3993,7 +4022,9 @@ A
 
 A
 
-M A M A M A
+M A M A M
+
+A
 
 A
 
@@ -4027,7 +4058,9 @@ A
 
 A
 
-M A M A M A
+M A M A M
+
+A
 
 A
 
@@ -4061,7 +4094,9 @@ A
 
 A
 
-M A M A M A
+M A M A M
+
+A
 
 A
 
@@ -4096,7 +4131,7 @@ A
 
 A
 
-M A M A M A
+M A M A M
 
 A
 
@@ -4106,11 +4141,13 @@ A
 
 A
 
-17
+A
+
+18
+
+A
 
 361.0
-
-ESBK
 
 MJ
 
@@ -4138,7 +4175,9 @@ A
 
 A
 
-M A M A M A
+M A M A M
+
+A
 
 A
 
@@ -4172,7 +4211,7 @@ A
 
 A
 
-M A M A M A
+M A M A M
 
 A
 
@@ -4182,7 +4221,9 @@ A
 
 A
 
-Spurart- und beschreibung:
+A
+
+Spurart und -beschreibung:
 
 M A
 
@@ -4206,7 +4247,9 @@ A
 
 A
 
-M A M A M A
+M A M A M
+
+A
 
 A
 
@@ -4240,7 +4283,7 @@ A
 
 A
 
-M A M A M A
+M A M A M
 
 A
 
@@ -4250,8 +4293,9 @@ A
 
 A
 
-Erfassung des Anhangs (Erfasser, Eingabedatum und
--zeit), Dateiname und Beschreibung zum Dokument:
+A
+
+Erfassung des Anhangs (Erfasser, Eingabedatum und zeit), Dateiname und Beschreibung zum Dokument:
 
 M A
 
@@ -4275,7 +4319,9 @@ A
 
 A
 
-M A M A M A
+M A M A M
+
+A
 
 A
 
@@ -4310,7 +4356,9 @@ A
 
 A
 
-M A M A M A
+M A M A M
+
+A
 
 A
 
@@ -4344,7 +4392,9 @@ A
 
 A
 
-M A M A M A
+M A M A M
+
+A
 
 A
 
@@ -4378,13 +4428,21 @@ A
 
 A
 
-M A M A M A
+M A M A M
 
 A
 
 A
 
 A
+
+A
+
+A
+
+LV
+
+ESBK
 
 A
 
@@ -4416,14 +4474,13 @@ SM
 
 SEM
 
-A
+M A
 
 VBZ
 
 BJ
 
-Modus Operandi, Sachverhalt, Tathilfsmittel, Örtlichkeit, M A
-Bemerkung:
+Modus Operandi, Sachverhalt, Tathilfsmittel, Örtlichkeit, Bemerkung:
 
 BAP
 
@@ -4431,7 +4488,7 @@ BA
 
 SECO/KAA
 
-Polizeikoordination und Dienstleistungen
+RIPOL-Verordnung
 
 b. Hauptentität Geschädigter, Zeugen, gesetzlicher
 Vertreter, Inhaber, Finder:
@@ -4507,7 +4564,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -4543,7 +4602,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -4579,7 +4640,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -4615,7 +4678,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -4651,7 +4716,7 @@ M A
 
 A
 
-A M A
+A M
 
 A
 
@@ -4659,11 +4724,11 @@ A
 
 A
 
-18
+A
+
+19
 
 361.0
-
-ZISt
 
 ESBK
 
@@ -4699,13 +4764,13 @@ A
 
 A
 
-A
-
 M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -4741,7 +4806,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -4750,6 +4817,12 @@ A
 A
 
 IP
+
+ZISt
+
+A
+
+LV
 
 EZV ZIV
 
@@ -4783,7 +4856,7 @@ BAP
 
 BA
 
-RIPOL -Verordnung
+Polizeikoordination und Dienstleistungen
 
 Geburtsdatum, Nationalität, Heimatort:
 
@@ -4813,7 +4886,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -4849,7 +4924,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -4885,7 +4962,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -4937,6 +5016,8 @@ A
 
 A
 
+A
+
 Erfassung (Erfasser, Eingabedatum und -zeit):
 
 M A
@@ -4965,7 +5046,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -5003,7 +5086,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -5041,7 +5126,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -5079,7 +5166,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -5117,7 +5206,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -5155,7 +5246,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -5193,7 +5286,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -5231,7 +5326,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -5269,7 +5366,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -5307,7 +5406,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -5319,13 +5420,9 @@ A
 
 c. Hauptentität Signalement (unbekannte Person):
 
-19
-
-A
+20
 
 361.0
-
-EZV ZIV
 
 ZISt
 
@@ -5367,13 +5464,13 @@ A
 
 A
 
-A
-
 M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -5411,7 +5508,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -5449,7 +5548,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -5488,7 +5589,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -5542,6 +5645,8 @@ A
 
 A
 
+A
+
 Erfassung (Erfasser, Eingabedatum und -zeit):
 
 M A
@@ -5570,7 +5675,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -5608,7 +5715,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -5646,7 +5755,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -5657,6 +5768,8 @@ A
 A
 
 Ausschreibung SIS, ASF (Status):
+
+A
 
 A
 
@@ -5728,7 +5841,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -5766,7 +5881,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -5804,7 +5921,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -5842,7 +5961,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -5880,7 +6001,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -5918,7 +6041,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -5956,13 +6081,21 @@ M A
 
 A
 
-A M A
+A M
 
 A
 
 A
 
 A
+
+A
+
+A
+
+LV
+
+EZV ZIV
 
 A
 
@@ -5994,19 +6127,13 @@ BAP
 
 BA
 
-Polizeikoordination und Dienstleistungen
+RIPOL-Verordnung
 
 d. Hauptentität Sache:
 
-20
-
-A
-
-A
+21
 
 361.0
-
-EZV ZIV
 
 ZISt
 
@@ -6052,7 +6179,7 @@ M A
 
 A
 
-A M A
+A M
 
 A
 
@@ -6062,7 +6189,11 @@ A
 
 A
 
-Steinanzahl, -art, -farbe, und -beschreibung, Masseinheit: M A
+A
+
+Steinanzahl, -art, -farbe, und -beschreibung, Masseinheit:
+
+M A
 
 A
 
@@ -6088,13 +6219,21 @@ M A
 
 A
 
-A M A
+A M
 
 A
 
 A
 
 A
+
+A
+
+A
+
+LV
+
+EZV ZIV
 
 A
 
@@ -6114,21 +6253,19 @@ SM
 
 SEM
 
-A
-
-Beschreibung, Werk von, Sachwert:
+M A
 
 VBZ
 
 BJ
 
-M A
+Beschreibung, Werk von, Sachwert:
 
 BAP
 
 BA
 
-RIPOL -Verordnung
+Polizeikoordination und Dienstleistungen
 
 Datenherkunft:
 
@@ -6158,7 +6295,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -6196,7 +6335,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -6235,7 +6376,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -6273,7 +6416,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -6311,7 +6456,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -6365,7 +6512,9 @@ A
 
 A
 
-Erfassung (Erfasser, Eingabedatum und -zeit):
+A
+
+Erfassung (Erfasser, Eingabedatum und –zeit):
 
 M A
 
@@ -6393,7 +6542,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -6405,7 +6556,6 @@ A
 
 e. Hauptentität Fahrzeug:
 Fahrzeugdatensatz:
-A
 
 Mutation (Mutierender, Mutationsdatum und -zeit):
 
@@ -6435,7 +6585,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -6473,7 +6625,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -6511,7 +6665,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -6549,7 +6705,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -6587,19 +6745,7 @@ M A
 
 A
 
-A M A
-
-A
-
-A
-
-A
-
-A
-
-Datenherkunft:
-
-M A
+A M
 
 A
 
@@ -6611,35 +6757,9 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-M A
-
-A
-
-A M A
-
-A
-
-A
-
-A
-
-A
-
-21
+22
 
 361.0
-
-EZV ZIV
 
 ZISt
 
@@ -6681,13 +6801,53 @@ A
 
 A
 
+M A
+
+A
+
+A M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Ausschreibung SIS, ASF (Status):
+
+M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 A
 
 M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -6725,7 +6885,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -6764,7 +6926,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -6802,7 +6966,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -6840,7 +7006,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -6874,7 +7042,9 @@ A
 
 A
 
-M A M A M A
+M A M A M
+
+A
 
 A
 
@@ -6908,7 +7078,7 @@ A
 
 A
 
-M A M A M A
+M A M A M
 
 A
 
@@ -6917,6 +7087,46 @@ A
 A
 
 A
+
+A
+
+LV
+
+EZV ZIV
+
+A
+
+GSR
+
+EZV GWK
+
+A
+
+KAPO
+
+BD
+
+A
+
+SM
+
+SEM
+
+M A
+
+VBZ
+
+BJ
+
+Datenherkunft:
+
+BAP
+
+BA
+
+RIPOL-Verordnung
+
+Kennzeichendatensatz:
 
 Mutation (Mutierender, Mutationsdatum und -zeit):
 
@@ -6942,7 +7152,9 @@ A
 
 A
 
-M A M A M A
+M A M A M
+
+A
 
 A
 
@@ -6976,7 +7188,9 @@ A
 
 A
 
-M A M A M A
+M A M A M
+
+A
 
 A
 
@@ -7010,7 +7224,9 @@ A
 
 A
 
-M A M A M A
+M A M A M
+
+A
 
 A
 
@@ -7044,7 +7260,7 @@ A
 
 A
 
-M A M A M A
+M A M A M
 
 A
 
@@ -7054,37 +7270,7 @@ A
 
 A
 
-GSR
-
-EZV GWK
-
 A
-
-KAPO
-
-BD
-
-A
-
-SM
-
-SEM
-
-M A
-
-VBZ
-
-BJ
-
-Ausschreibung SIS, ASF (Status):
-
-BAP
-
-BA
-
-Polizeikoordination und Dienstleistungen
-
-Kennzeichendatensatz:
 
 Datenherkunft, weitere Details:
 
@@ -7110,7 +7296,9 @@ A
 
 A
 
-M A M A M A
+M A M A M
+
+A
 
 A
 
@@ -7144,7 +7332,9 @@ A
 
 A
 
-M A M A M A
+M A M A M
+
+A
 
 A
 
@@ -7178,7 +7368,7 @@ A
 
 A
 
-M A M A M A
+M A M A M
 
 A
 
@@ -7190,54 +7380,19 @@ A
 
 A
 
-A
+Meldung
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Meldung:
-Gültigkeit der Meldung:
-
-22
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+23
 
 361.0
+
+BJ
+
+SEM
+
+BD
+
+EZV GWK
 
 EZV ZIV
 
@@ -7251,11 +7406,17 @@ NDB
 
 PPSP
 
+KAPO
+
 MIGRA
 
 SVA
 
 SECO/KAA
+
+GSR
+
+LV
 
 StraMa
 
@@ -7283,11 +7444,65 @@ A
 
 A
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Meldungstext:
+
 M A
 
 A
 
-A M A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+A
+
+A M M A
 
 A
 
@@ -7325,7 +7540,7 @@ M A
 
 A
 
-A M A
+A M M A
 
 A
 
@@ -7336,6 +7551,8 @@ A
 A
 
 Empfänger, Erfasser:
+
+A
 
 A
 
@@ -7423,58 +7640,47 @@ A
 
 A
 
-GSR
-
-EZV GWK
-
-A
-
-KAPO
-
-BD
-
 A
 
 SM
 
-SEM
+BA
 
-M A
+Gültigkeit der Meldung:
 
 VBZ
 
-BJ
-
-Meldungstext:
-
 BAP
-
-BA
-
-RIPOL -Verordnung
-
-Mitteilung:
-
-23
-
-361.0
 
 Polizeikoordination und Dienstleistungen
 
+Mitteilung
+
+24
+
+Ripol-Verordnung
+
+361.0
 Anhang 2
 (Art. 20)
 
 Aufhebung und Änderung anderer Erlasse
 I
-Die RIPOL-Verordnung vom 15. Oktober 200812 wird aufgehoben.
+Die RIPOL-Verordnung vom 15. Oktober 200816 wird aufgehoben.
 II
-…13
+…17
 
-12
-13
-
-24
+16
+17
 
 [AS 2008 5013, 2009 6937 Anhang 4 Ziff. II 15, 2011 1031 Anhang 3 Ziff. 4, 2014 3789
 Ziff. I 4]
 Die Änderung kann unter AS 2016 3931 konsultiert werden.
+
+25
+
+361.0
+
+26
+
+Polizeikoordination und Dienstleistungen

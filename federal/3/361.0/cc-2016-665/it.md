@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/665"
 title: "Ordinanza del 26 ottobre 2016 sul sistema di ricerca informatizzato di polizia (Ordinanza RIPOL)"
 lang: "it"
-version: "2016-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20161201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-665-20161201-it-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20170301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-665-20170301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul sistema di ricerca informatizzato di polizia
 361.0
 
 (Ordinanza RIPOL)
-del 26 ottobre 2016 (Stato 1° dicembre 2016)
+del 26 ottobre 2016 (Stato 1° marzo 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 15 e 19 delle legge federale del 13 giugno 20081 sui sistemi
@@ -234,17 +234,29 @@ l.
 l’organo federale incaricato dell’esecuzione del servizio civile per gli scopi
 di cui all’articolo 15 capoverso 1 lettera a LSIP;
 
+m.4 le autorità competenti per l’esecuzione dell’espulsione ai sensi dell’articolo 66a o 66abis del Codice penale o dell’articolo 49a o 49abis del Codice
+penale militare (espulsione giudiziaria) per gli scopi di cui all’articolo 15
+capoverso 1 lettera d LSIP.
 2 Nell’ambito
 
 dei loro compiti legali, anche le seguenti autorità partecipanti al
 RIPOL possono inserire le segnalazioni direttamente nel RIPOL:
+a.
 
 3
-
-a.
+4
 
 fedpol per la lotta contro la criminalità organizzata, per le misure di allontanamento nei confronti degli stranieri che mettono in pericolo la sicurezza interna o esterna della Svizzera nonché su richiesta di un’autorità estera o di
 un’autorità federale o cantonale per gli scopi di cui all’articolo 15 capoverso 1 LSIP;
+RS 0.211.230.02
+Introdotta dal n. I 11 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in
+vigore dal 1° mar. 2017 (RU 2017 563).
+
+3
+
+361.0
+
+Coordinamento e prestazioni di servizio della polizia
 
 b.
 
@@ -252,15 +264,12 @@ le autorità di polizia dei Cantoni in virtù dell’articolo 15 capoverso 1 LSI
 
 c.
 
-gli uffici della circolazione stradale per le targhe di controllo.
+gli uffici della circolazione stradale per le targhe di controllo;
 
-RS 0.211.230.02
+d.5
 
-3
-
-361.0
-
-Coordinamento e prestazioni di servizio della polizia
+le autorità competenti per l’esecuzione dell’espulsione giudiziaria per gli
+scopi di cui all’articolo 15 capoverso 1 lettera d LSIP.
 
 Art. 5
 
@@ -279,7 +288,6 @@ Autorità legittimate ad accedere ai dati
 
 mente i dati mediante procedura di richiamo:
 
-4
 5
 
 4
@@ -322,27 +330,28 @@ h.
 
 le autorità federali competenti per l’esecuzione dei controlli di sicurezza
 relativi alle persone ai sensi dell’articolo 2 capoverso 4 lettera c della legge
-federale del 21 marzo 19974 sulle misure per la salvaguardia della sicurezza
-interna: in relazione a segnalazioni di persone e di documenti d’identità;
 
+Introdotta dal n. I 11 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in
+vigore dal 1° mar. 2017 (RU 2017 563).
+
+361.0
+
+O RIPOL
+
+federale del 21 marzo 19976 sulle misure per la salvaguardia della sicurezza
+interna: in relazione a segnalazioni di persone e di documenti d’identità;
 i.
 
-le autorità di rilascio secondo la legge del 22 giugno 20015 sui documenti
+le autorità di rilascio secondo la legge del 22 giugno 20017 sui documenti
 d’identità: in relazione a segnalazioni di persone e di documenti d’identità
 per verificare eventuali motivi di rifiuto;
 
 j.
 
 il SIC: in relazione a segnalazioni di persone e di reati non chiariti per la
-ricerca del luogo di dimora di persone e per la ricerca di veicoli conformeRS 120
-RS 143.1
-
-361.0
-
-O RIPOL
-
-mente alla legge federale del 21 marzo 1997 sulle misure per la salvaguardia
+ricerca del luogo di dimora di persone e per la ricerca di veicoli conformemente alla legge federale del 21 marzo 1997 sulle misure per la salvaguardia
 della sicurezza interna;
+
 k.
 
 le autorità preposte all’esecuzione delle pene e delle misure: in relazione a
@@ -372,7 +381,11 @@ la Direzione consolare: in relazione a segnalazioni di persone;
 q.
 
 Swissmedic, Divisione Diritto penale: in relazione a segnalazioni di persone
-e di documenti d’identità.
+e di documenti d’identità;
+
+r.8
+
+le autorità competenti per l’esecuzione dell’espulsione giudiziaria: in relazione a segnalazioni di persone.
 
 2 In caso di riscontro positivo, occorre trasmettere all’autorità che ha effettuato la
 
@@ -388,6 +401,21 @@ contenuto del RIPOL e l’estensione dei diritti d’accesso sono disciplinati
 nell’allegato 1.
 
 3 Fedpol emana un regolamento sul trattamento dei dati.
+
+6
+7
+8
+
+RS 120
+RS 143.1
+Introdotta dal n. I 11 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in
+vigore dal 1° mar. 2017 (RU 2017 563).
+
+5
+
+361.0
+
+Coordinamento e prestazioni di servizio della polizia
 
 Art. 8
 
@@ -454,12 +482,8 @@ j.
 R
 
 per radiazioni ionizzanti (radioattività);
-5
 
-361.0
 k.
-
-Coordinamento e prestazioni di servizio della polizia
 
 >
 
@@ -540,7 +564,13 @@ dei segnalamenti.
 loro compiti legali in virtù dell’articolo 15 LSIP o degli obblighi internazionali:
 a.
 
+6
+
 le autorità di polizia;
+
+361.0
+
+O RIPOL
 
 b.
 
@@ -568,22 +598,12 @@ loro compiti legali.
 
 all’Ufficio europeo di polizia (Europol) nell’ambito della cooperazione per la lotta
 contro la criminalità internazionale nei settori della criminalità di cui all’articolo 3
-dell’accordo del 24 settembre 20046 tra la Confederazione svizzera e l’Ufficio
+dell’accordo del 24 settembre 20049 tra la Confederazione svizzera e l’Ufficio
 europeo di polizia.
-6
-
-6
-
-RS 0.362.2
-
-361.0
-
-O RIPOL
-
 5 La comunicazione dei dati deve essere corredata da un’indicazione dalla quale
 
 risulti che l’informazione ha carattere interno ai sensi dell’ordinanza del 4 luglio
-20077 sulla protezione delle informazioni e non può essere trasmessa ad altri interessati.
+200710 sulla protezione delle informazioni e non può essere trasmessa ad altri interessati.
 Art. 10
 
 RIPOL-Offline
@@ -604,6 +624,9 @@ Art. 11
 Interfacce tra RIPOL e altri sistemi d’informazione
 
 1 Tramite RIPOL è possibile consultare i dati dei sistemi d’informazione seguenti:
+
+9
+10
 
 a.
 
@@ -633,6 +656,15 @@ g.
 
 il sistema d’informazione per documenti di viaggio (ISR);
 
+RS 0.362.2
+RS 510.411
+
+7
+
+361.0
+
+Coordinamento e prestazioni di servizio della polizia
+
 h.
 
 il sistema d’informazione elettronico HOOGAN (HOOGAN);
@@ -644,9 +676,6 @@ il registro informatizzato dello stato civile (Infostar).
 2 Il RIPOL può inoltre scambiare elettronicamente dati con i sistemi d’informazione
 
 seguenti:
-
-7
-
 a.
 
 SIMIC;
@@ -679,14 +708,6 @@ h.
 
 Infostar;
 
-RS 510.411
-
-7
-
-361.0
-
-Coordinamento e prestazioni di servizio della polizia
-
 i.
 
 il sistema d’informazione eVERA del Dipartimento federale degli affari
@@ -710,7 +731,7 @@ Diritti degli interessati
 
 1 I diritti degli interessati, segnatamente il diritto di accesso, rettifica e cancellazione,
 
-sono retti dalle disposizioni della legge federale del 19 giugno 19928 sulla protezione dei dati.
+sono retti dalle disposizioni della legge federale del 19 giugno 199211 sulla protezione dei dati.
 2 La persona interessata che volesse far valere i propri diritti deve comprovare la sua
 
 identità e presentare una domanda scritta a fedpol o a un’autorità di polizia del
@@ -721,6 +742,17 @@ l’autorità estera.
 
 fatto iscrivere i dati nel sistema e notificano la decisione con atto impugnabile. Esse
 informano fedpol della loro decisione.
+
+11
+
+8
+
+RS 235.1
+
+361.0
+
+O RIPOL
+
 Art. 14
 
 Sicurezza informatica
@@ -730,9 +762,9 @@ Sicurezza informatica
 solari e ai servizi esteri Interpol avviene in forma cifrata.
 2 La sicurezza dei dati è disciplinata dalle disposizioni dell’ordinanza del 14 giugno
 
-19939 relativa alla legge federale sulla protezione dei dati, dell’ordinanza del
-9 dicembre 201110 sull’informatica e la telecomunicazione nell’Amministrazione
-federale nonché dalle istruzioni del Consiglio federale del 1° luglio 201511 sulla
+199312 relativa alla legge federale sulla protezione dei dati, dell’ordinanza del
+9 dicembre 201113 sull’informatica e la telecomunicazione nell’Amministrazione
+federale nonché dalle istruzioni del Consiglio federale del 1° luglio 201514 sulla
 sicurezza TIC nell’Amministrazione federale.
 3 Le autorità partecipanti adottano, nei rispettivi settori, le misure adeguate d’ordine
 
@@ -740,23 +772,6 @@ organizzativo e tecnico in virtù delle disposizioni in materia di protezione de
 4 Il fornitore di servizi informatici incaricato dal DFGP assicura che i dati e i pro-
 
 grammi del RIPOL possano essere ricostituiti in caso di distruzione, furto o perdita.
-
-8
-9
-10
-11
-
-8
-
-RS 235.1
-RS 235.11
-RS 172.010.58
-FF 2015 4787
-
-361.0
-
-O RIPOL
-
 Art. 15
 
 Verbalizzazione
@@ -775,6 +790,10 @@ Durata di conservazione dei dati
 
 appena una segnalazione di persona diventa priva di oggetto.
 2 Le disposizioni seguenti si applicano alle segnalazioni di persone:
+
+12
+13
+14
 
 a.
 
@@ -797,6 +816,16 @@ d.
 i dati relativi a bambini che presentano un rischio elevato di essere rapiti o a
 possibili autori di un tale rapimento sono conservati al massimo per un anno
 dal loro inserimento.
+
+RS 235.11
+RS 172.010.58
+FF 2015 4787
+
+9
+
+361.0
+
+Coordinamento e prestazioni di servizio della polizia
 
 3 Le disposizioni seguenti si applicano ai reati non chiariti:
 
@@ -821,12 +850,6 @@ cancellati automaticamente nel RIPOL.
 
 4 I reati non chiariti correlati ad armi o beni culturali restano nel sistema se non sono
 revocati nel momento in cui cadono in prescrizione.
-
-9
-
-361.0
-
-Coordinamento e prestazioni di servizio della polizia
 
 Sezione 6: Statistica e pianificazione
 Art. 17
@@ -856,6 +879,12 @@ Esigenze d’ordine finanziario e tecnico
 1 I Cantoni partecipanti e le altre autorità collegate al RIPOL assumono le spese
 
 d’acquisto e di gestione dei loro apparecchi. La Confederazione finanzia
+10
+
+361.0
+
+O RIPOL
+
 l’allacciamento e la gestione delle linee di trasmissione dei dati fino a un punto di
 raccordo centrale (distributore principale) del capoluogo cantonale. I Cantoni assumono i costi d’installazione e di gestione della distribuzione capillare sul loro territorio.
 2 Le stazioni di dati previste per l’utilizzazione esterna all’Amministrazione federale
@@ -873,18 +902,22 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° dicembre 2016.
 
-10
+11
 
 361.0
 
-O RIPOL
+Coordinamento e prestazioni di servizio della polizia
 
-Allegato 1
+Allegato 115
 (art. 7)
 
 Autorizzazione per il trattamento o la visualizzazione dei dati registrati nel RIPOL
-A = Visualizzazione
-M = Mutazione
+A =
+M =
+
+Visualizzazione
+Mutazione
+
 Abbreviazioni:
 UFP
 fedpol
@@ -893,26 +926,19 @@ Ministero pubblico della Confederazione
 UFG
 Ufficio federale di giustizia
 SEM
-Segreteria di Stato della migrazione
 SR
-Servizio dei ricorsi del DFGP
-AFD Cgcf Amministrazione federale delle dogane: Antifrode doganale e Cgcf
-AFD Civi Amministrazione federale delle dogane senza Antifrode doganale e Cgcf
+AFD Cgcf
+AFD Civi
 SIF
-Servizio centrale d’incasso dell’Amministrazione delle finanze
 CFCG
-Commissione federale delle case da gioco
 GM
-Autorità della giustizia militare
 SIC
-Servizio delle attività informative della Confederazione del Dipartimento
-federale della difesa, della protezione, della popolazione e dello sport
-SCSP
-Servizio controlli di sicurezza relativi alle persone
+ACSP
 OESC
-Organo d’esecuzione della Confederazione per il servizio civile
 
-11
+15
+
+12
 
 SM
 POLCA
@@ -922,84 +948,69 @@ Swissmedic
 Autorità di polizia dei Cantoni
 Autorità cantonali, regionali e comunali in materia di stranieri,
 autorità in materia di stranieri del Principato del Liechtenstein
+Segreteria di Stato della migrazione
 UCS
 Uffici della circolazione stradale
-SECO/UCL Segreteria di Stato dell’economia, uffici cantonali e comunali
-del lavoro
-PMCR
+Servizio dei ricorsi del DFGP
+SECO/UCL Segreteria di Stato dell’economia, uffici cantonali e comunali del
+lavoro
+Amministrazione federale delle dogane: Antifrode doganale e Cgcf PMCR
 Polizia municipale, comunale e regionale
+AEEG
+Autorità incaricate dell’esecuzione delle espulsioni giudiziarie
+Amministrazione federale delle dogane senza Antifrode doganale
+e Cgcf
+Servizio centrale d’incasso dell’Amministrazione delle finanze
 EPM
 Autorità di esecuzione delle pene e delle misure
 DFAE
 Dipartimento federale degli affari esteri
+Commissione federale delle case da gioco
+Autorità della giustizia militare
 IP
 Servizi Interpol e Segretariato generale
 Sic mil
 Sicurezza militare
+Servizio delle attività informative della Confederazione del
+Dipartimento federale della difesa, della protezione, della
+popolazione e dello sport
 ARDI
 Autorità di rilascio in base alla legge sui documenti d’identità
+Autorità della Confederazione competenti per i controlli di
+sicurezza relativi alle persone
+Organo d’esecuzione della Confederazione per il servizio civile
 
-ARDI
-
-IP
-
-DFAE
-
-EPM
-
-PMCR
-
-SECO/UCL
-
-UCS
-
-MIGRA
-
-POLCA
-
-SM
-
-OESC
-
-SCSP
-
-SIC
-
-GM
-
-CFCG
-
-SIF
-
-AFD Civi
-
-AFD Cgcf
-
-SR
-
-SEM
-
-UFG
-
-MPC
-
-UFP
-
-Sic mil
+Nuovo testo giusta n. I 11 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 
 361.0
 
-Coordinamento e prestazioni di servizio della polizia
+OESC
 
-1. Banca dei dati personali
-a. Schema dei dati personali:
-Provenienza dei dati, dati di:
+SM
+
+POLCA
+
+SECO/UCL
+
+PMCR
+
+EPM
+
+DFAE
+
+A
+
+A
+
+A
+
+A
 
 M A
 
 A
 
-A
+M M A
 
 A
 
@@ -1014,44 +1025,12 @@ A
 A
 
 A
-
-A
-
-A M A
-
-A M A
-
-A
-
-A
-
-Allarme:
 
 M A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A M A
-
-A M A
+M M A
 
 A
 
@@ -1081,9 +1060,13 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
@@ -1113,9 +1096,13 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
@@ -1145,9 +1132,13 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
@@ -1178,9 +1169,13 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
@@ -1210,9 +1205,13 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
@@ -1242,9 +1241,13 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
@@ -1274,9 +1277,13 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
@@ -1306,9 +1313,13 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
@@ -1339,9 +1350,13 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
@@ -1371,9 +1386,13 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
@@ -1406,25 +1425,110 @@ A
 
 A
 
-A M A
+A
+
+A
+
+M M A
 
 A
 
 A
 
-12
+ARDI
+
+ACSP
 
 A
+
+A
+
+Sic mil
+
+SIC
+
+A
+
+A
+
+IP
+
+GM
+
+A
+
+A
+
+AEEG
+
+CFCG
+
+A
+
+A
+
+UCS
+
+SIF
+
+A
+
+A
+
+MIGRA
+
+AFD Cgcf
+
+A
+
+A
+
+AFD Civ
+
+SR
+
+A
+
+M A
+
+UFG
+
+M A
+
+Allarme:
+
+MPC
+
+Provenienza dei dati, dati di:
+
+UFP
+
+SEM
+
+O RIPOL
+
+1. Banca dei dati personali
+a. Schema dei dati personali:
+
+13
 
 A
 
 361.0
 
-SCSP
+SIC
+
+ACSP
 
 OESC
 
 SM
+
+POLCA
+
+SECO/UCL
+
+PMCR
 
 EPM
 
@@ -1438,9 +1542,15 @@ A
 
 A
 
-A M A
+A
 
-A M A
+A
+
+M A
+
+A
+
+M M A
 
 A
 
@@ -1470,28 +1580,22 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
 A
 
-Immagine (foto), nome dell’immagine, provenienza, data M A
-del rilevamento, nome del file:
+Immagine (foto), nome dell’immagine, provenienza,
+data del rilevamento, nome del file:
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+M A
 
 A
 
@@ -1501,9 +1605,59 @@ A
 
 A
 
-A M A
+A
 
-A M A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+A
+
+M M A
+
+A
+
+A
+
+M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+A
+
+M M A
 
 A
 
@@ -1511,47 +1665,41 @@ A
 
 ARDI
 
-SIC
+GM
 
 A
 
 Sic mil
 
-GM
+CFCG
 
 A
 
 IP
 
-CFCG
-
-A
-
-PMCR
-
 SIF
 
 A
 
-UCS
+AEEG
 
 AFD Cgcf
 
 A
 
-MIGRA
+UCS
 
 SR
 
 A
 
-POLCA
+MIGRA
 
 SEM
 
 M A
 
-AFD Civi
+AFD Civ
 
 UFG
 
@@ -1561,43 +1709,10 @@ UFP
 
 MPC
 
-SECO/UCL
-
-O RIPOL
+Coordinamento e prestazioni di servizio della polizia
 
 b. Generalità supplementari:
 Genere di cognome, stato:
-
-M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A M A
-
-A M A
-
-A
-
-A
-
 Provenienza dei dati, dati di:
 
 M A
@@ -1622,9 +1737,13 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
@@ -1654,9 +1773,13 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
@@ -1686,9 +1809,13 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
@@ -1719,9 +1846,13 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
@@ -1751,9 +1882,13 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
@@ -1783,9 +1918,13 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
@@ -1815,9 +1954,13 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
@@ -1848,9 +1991,13 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
@@ -1880,9 +2027,13 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
@@ -1912,23 +2063,35 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
 A
 
-13
+14
 
 361.0
 
-SCSP
+SIC
+
+ACSP
 
 OESC
 
 SM
+
+POLCA
+
+SECO/UCL
+
+PMCR
 
 EPM
 
@@ -1942,9 +2105,15 @@ A
 
 A
 
-A M A
+A
 
-A M A
+A
+
+M A
+
+A
+
+M M A
 
 A
 
@@ -1974,9 +2143,13 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
@@ -2006,9 +2179,13 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
@@ -2038,72 +2215,18 @@ A
 
 A
 
-A M A
-
-A M A
-
 A
-
-A
-
-ARDI
-
-SIC
-
-A
-
-Sic mil
-
-GM
-
-A
-
-IP
-
-CFCG
-
-A
-
-PMCR
-
-SIF
-
-A
-
-UCS
-
-AFD Cgcf
-
-A
-
-MIGRA
-
-SR
-
-A
-
-POLCA
-
-SEM
 
 M A
 
-AFD Civi
+A
 
-UFG
+M M A
 
-Documento, numero di documento, Paese di rilascio,
-provenienza:
+A
 
-UFP
+A
 
-MPC
-
-SECO/UCL
-
-Coordinamento e prestazioni di servizio della polizia
-
-c. Connotati (persona conosciuta):
 Connotati (numero generato automaticamente):
 
 A
@@ -2138,6 +2261,14 @@ A
 
 A
 
+A
+
+A
+
+A
+
+A
+
 Rilevamento (operatore, data e ora del rilevamento):
 
 M A
@@ -2162,17 +2293,13 @@ A
 
 A
 
-A M A
+A
+
+M A
 
 A
 
-A
-
-A M A
-
-A
-
-A
+M M A
 
 A
 
@@ -2202,9 +2329,13 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
@@ -2235,9 +2366,13 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
@@ -2267,9 +2402,13 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
@@ -2299,12 +2438,68 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
 
 A
 
+M M A
+
+A
+
+A
+
+ARDI
+
+GM
+
+A
+
+Sic mil
+
+CFCG
+
+A
+
+IP
+
+SIF
+
+A
+
+AEEG
+
+AFD Cgcf
+
+A
+
+UCS
+
+SR
+
+A
+
+MIGRA
+
+SEM
+
+M A
+
+AFD Civ
+
+UFG
+
+Documento, numero di documento, Paese di rilascio,
+provenienza:
+
+UFP
+
+MPC
+
+O RIPOL
+
+c. Connotati (persona conosciuta):
 A
 
 Faccia, barba:
@@ -2331,15 +2526,20 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
 A
 
-Colore e tonalità capelli, lunghezza, pettinatura, parrucca:
+Colore e tonalità capelli, lunghezza, pettinatura,
+parrucca:
 
 M A
 
@@ -2363,9 +2563,13 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
@@ -2395,9 +2599,13 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
@@ -2427,23 +2635,35 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
 A
 
-14
+15
 
 361.0
 
-SCSP
+SIC
+
+ACSP
 
 OESC
 
 SM
+
+POLCA
+
+SECO/UCL
+
+PMCR
 
 EPM
 
@@ -2457,21 +2677,21 @@ A
 
 A
 
-A M A
-
-A M A
-
 A
-
-A
-
-Segno particolare del corpo, parte del corpo, posizione e
-descrizione:
 
 M A
 
 A
 
+M M A
+
+A
+
+A
+
+Segno particolare del corpo, parte del corpo, posizione M A
+e descrizione:
+
 A
 
 A
@@ -2490,9 +2710,15 @@ A
 
 A
 
-A M A
+A
 
-A M A
+A
+
+M A
+
+A
+
+M M A
 
 A
 
@@ -2522,42 +2748,103 @@ A
 
 A
 
-A M A
+A
 
-A M A
+M A
+
+A
+
+M M A
 
 A
 
 A
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+ARDI
+
+GM
+
+A
+
+Sic mil
+
+CFCG
+
+A
+
+IP
+
+SIF
+
+A
+
+AEEG
+
+AFD Cgcf
+
+A
+
+UCS
+
+SR
+
+A
+
+MIGRA
+
+SEM
+
+A
+
+Altri dettagli:
+
+AFD Civ
+
+UFG
+
+M A
+
+UFP
+
+MPC
+
+Coordinamento e prestazioni di servizio della polizia
+
+d. Ricerca:
 Numero del caso (numero generato automaticamente),
 versione:
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
 
 A
 
@@ -2591,9 +2878,11 @@ A
 
 A
 
-A M A
+A
 
 M A
+
+M M A
 
 A
 
@@ -2623,9 +2912,11 @@ A
 
 A
 
-A M A
+A
 
 M A
+
+M M A
 
 A
 
@@ -2656,76 +2947,18 @@ A
 
 A
 
-A M A
+A
 
 M A
 
-A
+M M A
 
-A
-
-ARDI
-
-SIC
-
-A
-
-Sic mil
-
-GM
-
-A
-
-IP
-
-CFCG
-
-A
-
-PMCR
-
-SIF
-
-A
-
-UCS
-
-AFD Cgcf
-
-A
-
-MIGRA
-
-SR
-
-A
-
-POLCA
-
-SEM
-
-M A
-
-AFD Civi
-
-UFG
-
-Altri dettagli:
-
-UFP
-
-MPC
-
-SECO/UCL
-
-O RIPOL
-
-d. Ricerca:
 A
 
 A
 
-Tipo, stato, diffusione messaggio, internazionale (sì/no):
+Tipo, stato, diffusione messaggio, internazionale
+(sì/no):
 
 M A
 
@@ -2749,9 +2982,11 @@ A
 
 A
 
-A M A
+A
 
 M A
+
+M M A
 
 A
 
@@ -2781,9 +3016,11 @@ A
 
 A
 
-A M A
+A
 
 M A
+
+M M A
 
 A
 
@@ -2813,9 +3050,11 @@ A
 
 A
 
-A M A
+A
 
 M A
+
+M M A
 
 A
 
@@ -2845,9 +3084,11 @@ A
 
 A
 
-A M A
+A
 
 M A
+
+M M A
 
 A
 
@@ -2877,9 +3118,11 @@ A
 
 A
 
-A M A
+A
 
 M A
+
+M M A
 
 A
 
@@ -2909,55 +3152,27 @@ A
 
 A
 
-A M A
+A
 
 M A
 
-A
-
-A
-
-Luogo del reato, data del reato:
-
-M A
+M M A
 
 A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A M A
-
-M A
-
-A
-
-A
-
-15
+16
 
 361.0
 
-SCSP
+ACSP
 
 OESC
 
 SM
+
+POLCA
 
 EPM
 
@@ -2971,9 +3186,45 @@ A
 
 A
 
-A M A
+A
 
 M A
+
+M M A
+
+A
+
+A
+
+Indizio del provvedimento, della ricerca, della segnalazione:
+
+M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+M M A
 
 A
 
@@ -3003,7 +3254,18 @@ A
 
 A
 
-A M A
+A
+
+M A
+
+M M A
+
+A
+
+A
+
+Autorità richiedente, telefono, n. CCP, referenza,
+numero d’incarto:
 
 M A
 
@@ -3011,9 +3273,6 @@ A
 
 A
 
-Autorità richiedente, telefono, n. CCP, referenza, numero M A
-d’incarto:
-
 A
 
 A
@@ -3031,12 +3290,10 @@ A
 A
 
 A
-
-A
-
-A M A
 
 M A
+
+M M A
 
 A
 
@@ -3066,9 +3323,11 @@ A
 
 A
 
-A M A
+A
 
 M A
+
+M M A
 
 A
 
@@ -3098,7 +3357,17 @@ A
 
 A
 
-A M A
+A
+
+M A
+
+M M A
+
+A
+
+A
+
+Data della revoca, data del passaggio in giudicato:
 
 M A
 
@@ -3106,34 +3375,27 @@ A
 
 A
 
-Data della revoca della condizionale, data della crescita
-in giudicato:
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 M A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A M A
-
-M A
+M M A
 
 A
 
@@ -3163,7 +3425,18 @@ A
 
 A
 
-A M A
+A
+
+M A
+
+M M A
+
+A
+
+A
+
+Internazionale (SIS, IP), data della segnalazione
+internazionale:
 
 M A
 
@@ -3171,37 +3444,87 @@ A
 
 A
 
-Internazionale (SIS, IP), data della segnalazione internazionale:
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 M A
 
-A
+M M A
 
 A
 
 A
 
-A
+ARDI
+
+SIC
 
 A
 
-A
+Sic mil
+
+GM
 
 A
 
-A
+IP
+
+CFCG
 
 A
 
+AEEG
+
+SIF
+
 A
 
-A M A
+PMCR
+
+AFD Cgcf
+
+A
+
+UCS
+
+SR
+
+A
+
+MIGRA
+
+SEM
 
 M A
 
-A
+AFD Civ
 
-A
+UFG
+
+Luogo del reato, data del reato:
+
+UFP
+
+MPC
+
+SECO/UCL
+
+O RIPOL
 
 Data di evasione, luogo di evasione:
 
@@ -3227,48 +3550,18 @@ A
 
 A
 
-A M A
+A
 
 M A
 
-A
-
-A
-
-Collegamento fra casi, motivo del collegamento, tipo di
-ricerca, provenienza:
-
-M A
+M M A
 
 A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A M A
-
-M A
-
-A
-
-A
-
-Cognome, tipo di documento dell’allegato:
+Collegamento fra casi, motivo del collegamento, tipo
+di ricerca, provenienza:
 
 M A
 
@@ -3292,9 +3585,45 @@ A
 
 A
 
-A M A
+A
 
 M A
+
+M M A
+
+A
+
+A
+
+Nome del file, tipo di documento dell’allegato:
+
+M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+M M A
 
 A
 
@@ -3324,9 +3653,11 @@ A
 
 A
 
-A M A
+A
 
 M A
+
+M M A
 
 A
 
@@ -3357,93 +3688,29 @@ A
 
 A
 
-A M A
+A
 
 M A
 
+M M A
+
+A
+
+A
+
+17
+
+361.0
+
 A
 
 A
 
-Messaggio
-
-16
-
-ARDI
-
-SIC
-
 A
-
-Sic mil
-
-GM
-
-A
-
-IP
-
-CFCG
-
-A
-
-PMCR
-
-SIF
-
-A
-
-UCS
-
-AFD Cgcf
-
-A
-
-MIGRA
-
-SR
-
-A
-
-POLCA
-
-SEM
 
 M A
 
-AFD Civi
-
-UFG
-
-Indizio del provvedimento, della ricerca, della segnalazione:
-
-UFP
-
-MPC
-
-SECO/UCL
-
-Coordinamento e prestazioni di servizio della polizia
-
-AFD Cgcf
-
-SIF
-
-CFCG
-
-GM
-
-SIC
-
-SCSP
-
-OESC
-
-SM
-
-POLCA
-
-MIGRA
+M M A
 
 A
 
@@ -3456,58 +3723,10 @@ A
 A
 
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Testo del messaggio ricerca:
 
 M A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Motivo dell’annullamento del messaggio:
-
-M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+M M A
 
 A
 
@@ -3535,47 +3754,51 @@ A
 
 A
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 Oggetto, testo della notificazione:
 
 M M M M M M
 
-A
-
-A
-
-A M A
-
-M A
-
-A
-
-A
-
-A
-
-A M A
-
-M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M M M
+M M M M
 
 M
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 ARDI
+
+A
+
+A
+
+A
+
+Sic mil
+
+A
+
+A
 
 A
 
@@ -3583,47 +3806,108 @@ IP
 
 A
 
-UCS
+A
+
+A
 
 DFAE
 
-SR
+A
+
+A
 
 A
 
 EPM
 
-SEM
+A
+
+A
+
+A
+
+AEEG
+
+A
+
+A
 
 A
 
 PMCR
 
+A
+
+A
+
+A
+
+UCS
+
+A
+
+M A
+
+MIGRA
+
+M A
+
+Motivo dell’annullamento del messaggio:
+
+POLCA
+
+Testo del messaggio:
+
+SM
+
+A
+
+OESC
+
+A
+
+ACSP
+
+AFD Cgcf
+
+A
+
+SIC
+
+SR
+
+A
+
+GM
+
+SEM
+
+A
+
+CFCG
+
 UFG
 
 A
 
-SECO/UCL
+SIF
 
 MPC
 
-A
+Validità del messaggio:
 
-AFD Civi
+AFD Civ
 
 UFP
 
-Validità del messaggio:
+SECO/UCL
 
-Sic mil
+Coordinamento e prestazioni di servizio della polizia
 
-361.0
-
-O RIPOL
-
-Notificazione
+Messaggio
 A
 
+Notificazione
 A
 
 A
@@ -3632,28 +3916,12 @@ M M M M M M M M M
 
 A
 
+A
+
 2. Reati non chiariti
 a. Entità principale ricerca d’oggetti:
-Ricerca d’oggetti (numero generato automaticamente),
+Ricerca d’oggetti (numero generato automaticamente), A
 versione:
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
 
 A
 
@@ -3703,20 +3971,6 @@ A
 
 A
 
-M A
-
-M
-
-A M A
-
-A
-
-A
-
-A
-
-A
-
 Detentore originale e detentore attivo dei dati:
 
 M A
@@ -3730,22 +3984,6 @@ A
 A
 
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M A
-
-M
-
-A M A
 
 A
 
@@ -3776,24 +4014,6 @@ A
 
 A
 
-A
-
-A
-
-M A
-
-M
-
-A M A
-
-A
-
-A
-
-A
-
-A
-
 WEB:
 
 M A
@@ -3803,26 +4023,6 @@ A
 A
 
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M A
-
-A
-
-A M A
 
 A
 
@@ -3850,13 +4050,7 @@ A
 
 A
 
-A
-
-A
-
-A
-
-M A M A M A
+18
 
 A
 
@@ -3866,7 +4060,75 @@ A
 
 A
 
-Autore e data del rapporto:
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+M A
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+M A
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+M A
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 M A
 
@@ -3874,7 +4136,7 @@ A
 
 A
 
-A
+M
 
 A
 
@@ -3890,7 +4152,13 @@ A
 
 A
 
-M A M A M A
+A
+
+M A
+
+M A
+
+M
 
 A
 
@@ -3899,8 +4167,6 @@ A
 A
 
 A
-
-17
 
 A
 
@@ -3912,7 +4178,11 @@ GM
 
 SIC
 
-SCSP
+ACSP
+
+SECO/UCL
+
+PMCR
 
 EPM
 
@@ -3936,21 +4206,11 @@ A
 
 A
 
-M A M A M A
-
-A
-
-A
-
-A
-
-A
-
-Genere d’incarto, numero d’incarto, detentore d’incarto:
+M A
 
 M A
 
-A
+M
 
 A
 
@@ -3961,68 +4221,87 @@ A
 A
 
 A
-
-A
-
-A
-
-A
-
-A
-
-M A M A M A
-
-A
-
-A
-
-A
-
-A
-
-PMCR
-
-SIF
-
-A
-
-UCS
-
-AFD Civi
-
-A
-
-MIGRA
-
-AFD Cgcf
-
-A
-
-POLCA
-
-SR
-
-A
-
-SM
-
-SEM
-
-M A
-
-OESC
-
-UFG
 
 Servizio inquirente:
 
-UFP
+M A
 
-MPC
+A
 
-SECO/UCL
+A
 
-Coordinamento e prestazioni di servizio della polizia
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+M A
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Genere d’incarto, numero d’incarto, detentore
+d’incarto:
+
+M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+M A
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
 
 Autorità richiedente:
 
@@ -4048,7 +4327,13 @@ A
 
 A
 
-M A M A M A
+M A
+
+M A
+
+M
+
+A
 
 A
 
@@ -4082,7 +4367,11 @@ A
 
 A
 
-M A M A M A
+M A
+
+M A
+
+M
 
 A
 
@@ -4091,6 +4380,50 @@ A
 A
 
 A
+
+A
+
+AEEG
+
+SIF
+
+A
+
+UCS
+
+AFD Civ
+
+A
+
+MIGRA
+
+AFD Cgcf
+
+A
+
+POLCA
+
+SR
+
+A
+
+SM
+
+SEM
+
+M A
+
+OESC
+
+UFG
+
+Autore e data del rapporto:
+
+UFP
+
+MPC
+
+O RIPOL
 
 Allarme:
 
@@ -4116,7 +4449,11 @@ A
 
 A
 
-M A M A M A
+M A
+
+M A
+
+M
 
 A
 
@@ -4126,8 +4463,9 @@ A
 
 A
 
-Articolo di legge, dettaglio della legislazione cantonale,
-prescrizione, fine del termine di conservazione:
+A
+
+Articolo di legge, dettaglio della legislazione cantonale, prescrizione, fine del termine di conservazione:
 
 M A
 
@@ -4151,7 +4489,11 @@ A
 
 A
 
-M A M A M A
+M A
+
+M A
+
+M
 
 A
 
@@ -4161,8 +4503,9 @@ A
 
 A
 
-Modo di operare, descrizione dei fatti, mezzo ausiliario
-utilizzato, posto, nota:
+A
+
+Modo di operare, descrizione dei fatti, mezzo ausiliario utilizzato, posto, nota:
 
 M A
 
@@ -4186,7 +4529,13 @@ A
 
 A
 
-M A M A M A
+M A
+
+M A
+
+M
+
+A
 
 A
 
@@ -4220,7 +4569,11 @@ A
 
 A
 
-M A M A M A
+M A
+
+M A
+
+M
 
 A
 
@@ -4230,7 +4583,9 @@ A
 
 A
 
-Genere e descrizione di traccia:
+A
+
+Genere e descrizione delle tracce:
 
 M A
 
@@ -4254,7 +4609,13 @@ A
 
 A
 
-M A M A M A
+M A
+
+M A
+
+M
+
+A
 
 A
 
@@ -4288,7 +4649,13 @@ A
 
 A
 
-M A M A M A
+M A
+
+M A
+
+M
+
+A
 
 A
 
@@ -4323,7 +4690,11 @@ A
 
 A
 
-M A M A M A
+M A
+
+M A
+
+M
 
 A
 
@@ -4333,8 +4704,10 @@ A
 
 A
 
-Ricerca e motivo del collegamento (collegamenti ad altri
-casi), dettaglio, detentore:
+A
+
+Ricerca e motivo del collegamento (collegamenti ad
+altri casi), dettaglio, detentore:
 
 M A
 
@@ -4358,7 +4731,13 @@ A
 
 A
 
-M A M A M A
+M A
+
+M A
+
+M
+
+A
 
 A
 
@@ -4392,17 +4771,9 @@ A
 
 A
 
-M A M A M A
+M A
 
-A
-
-A
-
-A
-
-A
-
-Data, indizio e nota del chiarimento parziale:
+M A
 
 M
 
@@ -4416,53 +4787,9 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-M A M A M A
-
-A
-
-A
-
-A
-
-A
-
-18
+19
 
 361.0
-
-SEM
-
-SR
-
-AFD Cgcf
-
-AFD Civi
-
-SIF
-
-CFCG
-
-GM
-
-SIC
-
-SCSP
-
-POLCA
-
-MIGRA
-
-UCS
 
 SECO/UCL
 
@@ -4472,11 +4799,93 @@ EPM
 
 DFAE
 
-Sic mil
+A
+
+A
+
+M A
+
+M A
+
+M
+
+A
+
+A
 
 ARDI
 
+ACSP
+
 A
+
+Sic mil
+
+SIC
+
+A
+
+IP
+
+GM
+
+A
+
+AEEG
+
+CFCG
+
+A
+
+UCS
+
+SIF
+
+A
+
+MIGRA
+
+AFD Civ
+
+A
+
+POLCA
+
+AFD Cgcf
+
+A
+
+SM
+
+SR
+
+A
+
+OESC
+
+SEM
+
+M
+
+UFG
+
+Data, indizio e nota del chiarimento parziale:
+
+MPC
+
+UFP
+
+Coordinamento e prestazioni di servizio della polizia
+
+A
+
+A
+
+A
+
+b. Entità principale: danneggiato, testimoni,
+rappresentante legale, detentore, ritrovatore:
+Danneggiati (numero generato automaticamente):
 
 A
 
@@ -4515,6 +4924,12 @@ A
 A
 
 A
+
+A
+
+A
+
+Chiave tecnica al sistema esterno:
 
 M A
 
@@ -4542,7 +4957,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -4578,7 +4997,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -4614,7 +5037,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -4651,7 +5078,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -4687,7 +5118,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -4723,7 +5158,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -4759,7 +5198,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -4795,7 +5238,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -4831,7 +5278,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -4867,7 +5318,9 @@ M A
 
 A
 
-A M A
+A
+
+M
 
 A
 
@@ -4875,118 +5328,60 @@ A
 
 A
 
-IP
-
-UFG
+A
 
 A
 
-Chiave tecnica al sistema esterno:
+A
 
-SM
+A
 
-MPC
+A
 
-Danneggiati (numero generato automaticamente):
+A
 
-OESC
+A
 
-UFP
+A
 
-O RIPOL
+A
 
-b. Entità principale: danneggiato, testimoni, rappresentante legale, detentore, ritrovatore:
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 c. Entità principale connotati (persona sconosciuta):
 Connotati (numero generato automaticamente):
 
-A
+20
 
 A
 
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Rilevamento (operatore, data e ora del rilevamento):
-
-M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M A
-
-A
-
-A M A
-
-A
-
-A
-
-A
-
-A
-
-19
 
 A
 
 361.0
 
-AFD Civi
+AFD Civ
 
 SIF
 
@@ -4996,13 +5391,15 @@ GM
 
 SIC
 
-SCSP
+ACSP
 
 MIGRA
 
 UCS
 
 SECO/UCL
+
+PMCR
 
 EPM
 
@@ -5034,7 +5431,9 @@ M A
 
 A
 
-A M A
+A
+
+M
 
 A
 
@@ -5043,6 +5442,81 @@ A
 A
 
 A
+
+A
+
+Mutazione (responsabile della mutazione, data e ora
+della mutazione):
+
+M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+AEEG
+
+AFD Cgcf
+
+A
+
+POLCA
+
+SR
+
+A
+
+SM
+
+SEM
+
+M A
+
+OESC
+
+UFG
+
+Rilevamento (operatore, data e ora del rilevamento):
+
+UFP
+
+MPC
+
+O RIPOL
 
 Genere connotati:
 
@@ -5072,7 +5546,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -5110,7 +5588,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -5148,7 +5630,9 @@ M A
 
 A
 
-A M A
+A
+
+M
 
 A
 
@@ -5158,7 +5642,10 @@ A
 
 A
 
-Colore e tonalità capelli, lunghezza, pettinatura, parrucca:
+A
+
+Colore e tonalità capelli, lunghezza, pettinatura,
+parrucca:
 
 M A
 
@@ -5186,7 +5673,9 @@ M A
 
 A
 
-A M A
+A
+
+M
 
 A
 
@@ -5196,36 +5685,7 @@ A
 
 A
 
-PMCR
-
-AFD Cgcf
-
 A
-
-POLCA
-
-SR
-
-A
-
-SM
-
-SEM
-
-M A
-
-OESC
-
-UFG
-
-Mutazione (responsabile della mutazione, data e ora
-della mutazione):
-
-UFP
-
-MPC
-
-Coordinamento e prestazioni di servizio della polizia
 
 Colore occhi, ausilio per la vista (occhiali):
 
@@ -5255,7 +5715,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -5293,7 +5757,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -5331,7 +5799,9 @@ M A
 
 A
 
-A M A
+A
+
+M
 
 A
 
@@ -5341,8 +5811,30 @@ A
 
 A
 
-Segno particolare del corpo, parte del corpo, posizione e
-descrizione:
+A
+
+Segno particolare del corpo, parte del corpo, posizione M A
+e descrizione:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 M A
 
@@ -5350,27 +5842,9 @@ A
 
 A
 
-A
+M
 
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M A
-
-A
-
-A M A
 
 A
 
@@ -5408,7 +5882,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -5446,7 +5924,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -5484,7 +5966,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -5523,7 +6009,9 @@ M A
 
 A
 
-A M A
+A
+
+M
 
 A
 
@@ -5533,9 +6021,29 @@ A
 
 A
 
-20
+A
+
+21
 
 361.0
+
+SEM
+
+SR
+
+AFD Cgcf
+
+AFD Civ
+
+SIF
+
+CFCG
+
+GM
+
+SIC
+
+ACSP
 
 POLCA
 
@@ -5585,11 +6093,51 @@ A
 
 A
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 M A
 
 A
 
-A M A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+A
+
+A
+
+M
+
+A
 
 A
 
@@ -5628,7 +6176,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -5666,7 +6218,9 @@ M A
 
 A
 
-A M A
+A
+
+M
 
 A
 
@@ -5675,8 +6229,34 @@ A
 A
 
 A
+
+A
+
+AEEG
+
+UFG
+
+A
+
+Rilevamento (operatore, data e ora del rilevamento):
+
+SM
+
+MPC
+
+Oggetto (numero generato automaticamente):
+
+OESC
+
+UFP
+
+Coordinamento e prestazioni di servizio della polizia
+
+d. Entità principale oggetto:
 
 Pubblicazione SIS, ASF (stato):
+
+A
 
 A
 
@@ -5748,7 +6328,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -5786,7 +6370,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -5824,7 +6412,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -5862,7 +6454,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -5900,7 +6496,9 @@ M A
 
 A
 
-A M A
+A
+
+M
 
 A
 
@@ -5910,7 +6508,29 @@ A
 
 A
 
-Unità di misura, calibro, materiale, colore dell’oggetto:
+A
+
+Unità di misura, calibro, materiale, colore dell’oggetto: M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 M A
 
@@ -5918,27 +6538,9 @@ A
 
 A
 
-A
+M
 
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M A
-
-A
-
-A M A
 
 A
 
@@ -5976,7 +6578,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -6014,7 +6620,9 @@ M A
 
 A
 
-A M A
+A
+
+M
 
 A
 
@@ -6024,8 +6632,10 @@ A
 
 A
 
-Numero, genere, colore, dimensione e descrizione delle
-pietre, unità di misura:
+A
+
+Numero, genere, colore, dimensione e descrizione
+delle pietre, unità di misura:
 
 M A
 
@@ -6053,7 +6663,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -6091,7 +6705,9 @@ M A
 
 A
 
-A M A
+A
+
+M
 
 A
 
@@ -6101,79 +6717,13 @@ A
 
 A
 
-SM
-
-A
 A
 
-OESC
-
-A
-A
-
-SCSP
-
-A
-A
-
-SIC
-
-A
-A
-
-GM
-
-A
-A
-
-CFCG
-
-A
-A
-
-SIF
-
-A
-A
-
-AFD Civi
-
-A
-A
-
-AFD Cgcf
-
-A
-
-M A
-
-SR
-
-A
-
-Rilevamento (operatore, data e ora del rilevamento):
-
-SEM
-
-MPC
-
-Oggetto (numero generato automaticamente):
-
-UFG
-
-UFP
-
-O RIPOL
-
-d. Entità principale oggetto:
-
-21
-
-A
+22
 
 361.0
 
-AFD Civi
+AFD Civ
 
 SIF
 
@@ -6183,13 +6733,15 @@ GM
 
 SIC
 
-SCSP
+ACSP
 
 MIGRA
 
 UCS
 
 SECO/UCL
+
+PMCR
 
 EPM
 
@@ -6221,7 +6773,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -6260,7 +6816,9 @@ M A
 
 A
 
-A M A
+A
+
+M
 
 A
 
@@ -6269,6 +6827,38 @@ A
 A
 
 A
+
+A
+
+AEEG
+
+AFD Cgcf
+
+A
+
+POLCA
+
+SR
+
+A
+
+SM
+
+SEM
+
+M A
+
+OESC
+
+UFG
+
+Foto e numero delle foto:
+
+UFP
+
+MPC
+
+O RIPOL
 
 Data e motivo della revoca:
 
@@ -6298,7 +6888,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -6336,7 +6930,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -6390,6 +6988,8 @@ A
 
 A
 
+A
+
 Rilevamento (operatore, data e ora del rilevamento):
 
 M A
@@ -6418,7 +7018,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -6457,7 +7061,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -6495,7 +7103,9 @@ M A
 
 A
 
-A M A
+A
+
+M
 
 A
 
@@ -6505,7 +7115,12 @@ A
 
 A
 
-Genere di veicolo, forma carrozzeria, marca, tipo, colore: M A
+A
+
+Genere di veicolo, forma carrozzeria, marca, tipo,
+colore:
+
+M A
 
 A
 
@@ -6531,7 +7146,9 @@ M A
 
 A
 
-A M A
+A
+
+M
 
 A
 
@@ -6540,6 +7157,11 @@ A
 A
 
 A
+
+A
+
+e. Entità principale veicolo:
+Dati del veicolo:
 
 VIN, numero matricola, numero motore:
 
@@ -6569,7 +7191,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -6607,7 +7233,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -6645,7 +7275,9 @@ M A
 
 A
 
-A M A
+A
+
+M
 
 A
 
@@ -6655,38 +7287,6 @@ A
 
 A
 
-PMCR
-
-AFD Cgcf
-
-A
-
-POLCA
-
-SR
-
-A
-
-SM
-
-SEM
-
-M A
-
-OESC
-
-UFG
-
-Foto e numero delle foto:
-
-UFP
-
-MPC
-
-Coordinamento e prestazioni di servizio della polizia
-
-e. Entità principale veicolo:
-Dati del veicolo:
 A
 
 Segnalazione SIS, ASF (stato):
@@ -6717,19 +7317,9 @@ M A
 
 A
 
-A M A
-
 A
 
-A
-
-A
-
-A
-
-Foto e numero delle foto:
-
-M A
+M
 
 A
 
@@ -6741,35 +7331,11 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-M A
-
-A
-
-A M A
-
-A
-
-A
-
-A
-
-A
-
-22
+23
 
 361.0
 
-AFD Civi
+AFD Civ
 
 SIF
 
@@ -6779,13 +7345,15 @@ GM
 
 SIC
 
-SCSP
+ACSP
 
 MIGRA
 
 UCS
 
 SECO/UCL
+
+PMCR
 
 EPM
 
@@ -6817,7 +7385,9 @@ M A
 
 A
 
-A M A
+A
+
+M
 
 A
 
@@ -6826,6 +7396,81 @@ A
 A
 
 A
+
+A
+
+Rilevamento (operatore, data e ora del rilevamento),
+nome del file, standard e descrizione della foto:
+
+M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+AEEG
+
+AFD Cgcf
+
+A
+
+POLCA
+
+SR
+
+A
+
+SM
+
+SEM
+
+M A
+
+OESC
+
+UFG
+
+Foto e numero delle foto:
+
+UFP
+
+MPC
+
+Coordinamento e prestazioni di servizio della polizia
 
 Data e motivo della revoca:
 
@@ -6855,7 +7500,11 @@ M A
 
 A
 
-A M A
+A
+
+M
+
+A
 
 A
 
@@ -6893,19 +7542,9 @@ M A
 
 A
 
-A M A
-
 A
 
-A
-
-A
-
-A
-
-M A
-
-A
+M
 
 A
 
@@ -6917,57 +7556,46 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-M A M A M A
-
-A
-
-A
-
-A
-
-A
-
-PMCR
-
-AFD Cgcf
-
-A
-
-POLCA
-
-SR
-
-A
-
-SM
-
-SEM
-
-M A
-
-OESC
-
-UFG
-
-Rilevamento (operatore, data e ora del rilevamento),
-nome del file, standard e descrizione della foto:
-
-UFP
-
-MPC
-
-O RIPOL
-
-Dati della targa:
 Targa (numero generato automaticamente):
+
+M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+M A
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
 Rilevamento (operatore, data e ora del rilevamento):
 
 M A
@@ -6992,7 +7620,13 @@ A
 
 A
 
-M A M A M A
+M A
+
+M A
+
+M
+
+A
 
 A
 
@@ -7027,7 +7661,13 @@ A
 
 A
 
-M A M A M A
+M A
+
+M A
+
+M
+
+A
 
 A
 
@@ -7061,7 +7701,13 @@ A
 
 A
 
-M A M A M A
+M A
+
+M A
+
+M
+
+A
 
 A
 
@@ -7095,7 +7741,13 @@ A
 
 A
 
-M A M A M A
+M A
+
+M A
+
+M
+
+A
 
 A
 
@@ -7129,7 +7781,13 @@ A
 
 A
 
-M A M A M A
+M A
+
+M A
+
+M
+
+A
 
 A
 
@@ -7163,7 +7821,11 @@ A
 
 A
 
-M A M A M A
+M A
+
+M A
+
+M
 
 A
 
@@ -7172,6 +7834,10 @@ A
 A
 
 A
+
+A
+
+Dati della targa:
 
 Data e motivo della revoca:
 
@@ -7197,7 +7863,13 @@ A
 
 A
 
-M A M A M A
+M A
+
+M A
+
+M
+
+A
 
 A
 
@@ -7231,64 +7903,30 @@ A
 
 A
 
-M A M A M A
-
-A
-
-A
-
-A
-
-A
-
-Validità del messaggio:
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Testo del messaggio:
+M A
 
 M A
 
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 A
 
 A
@@ -7309,11 +7947,7 @@ A
 
 A
 
-M A
-
 A
-
-A M A
 
 A
 
@@ -7324,18 +7958,31 @@ A
 A
 
 Messaggio
+Validità del messaggio:
 
-23
+24
+
+A
+
+A
+
+A
 
 A
 
 361.0
 
+AFD Civ
+
+SIF
+
+CFCG
+
 GM
 
 SIC
 
-SCSP
+ACSP
 
 MIGRA
 
@@ -7343,9 +7990,25 @@ UCS
 
 SECO/UCL
 
+PMCR
+
 EPM
 
 DFAE
+
+IP
+
+Sic mil
+
+ARDI
+
+A
+
+A
+
+A
+
+A
 
 A
 
@@ -7359,11 +8022,67 @@ M A
 
 A
 
-A M A
+A
+
+M M A
+
+A
+
+A
+
+A
+
+A
+
+Motivo dell’annullamento del messaggio::
+
+M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+A
+
+A
+
+M M A
+
+A
+
+A
+
+A
 
 A
 
 Destinatario, operatore:
+
+A
+
+A
+
+A
+
+A
 
 A
 
@@ -7439,25 +8158,15 @@ A
 
 A
 
-ARDI
-
-CFCG
+A
 
 A
 
-Sic mil
-
-SIF
+A
 
 A
 
-IP
-
-AFD Civi
-
-A
-
-PMCR
+AEEG
 
 AFD Cgcf
 
@@ -7473,67 +8182,41 @@ SM
 
 SEM
 
-A
-
-Motivo dell’annullamento del messaggio:
+M A
 
 OESC
 
 UFG
 
-M A
+Testo del messaggio:
 
 UFP
 
 MPC
 
-Coordinamento e prestazioni di servizio della polizia
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+O RIPOL
 
 Notificazione
 
-24
+25
 
 361.0
 
-O RIPOL
+Coordinamento e prestazioni di servizio della polizia
 
 Allegato 2
 (art. 20)
 
 Abrogazione e modifica di altri atti normativi
 I
-L’ordinanza RIPOL del 15 ottobre 200812 è abrogata.
+L’ordinanza RIPOL del 15 ottobre 200816 è abrogata.
 II
-...13
+...17
 
-12
-13
-
-[RU 2008 5013, 2009 6937 all. 4 n. II 15, 2011 1031 all. 3 n. 4, 2014 3789 n. I 4]
-La mod. può essere consultata alla RU 2016 3931.
-
-25
-
-361.0
+16
+17
 
 26
 
-Coordinamento e prestazioni di servizio della polizia
+[RU 2008 5013, 2009 6937 all. 4 n. II 15, 2011 1031 all. 3 n. 4, 2014 3789 n. I 4]
+La mod. può essere consultata alla RU 2016 3931.
