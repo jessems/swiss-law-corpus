@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "777"
 title: "Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/59363/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/59366/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11230"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ zum Gesetz über die Verkehrsabgaben und den
 Vollzug des eidgenössischen
 Strassenverkehrsrechtes *
 (Strassenverkehrsverordnung)
-vom 9. Dezember 1986 (Stand 1. Januar 2017)
+vom 9. Dezember 1986 (Stand 1. März 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 5, 7, 14, 15, 17, 18 und 19 des Gesetzes über die Verkehrsabgaben
@@ -75,21 +75,20 @@ Unterschrift.
 § 4*
 
 Steueransätze für besondere Fahrzeugarten
-Die jährlichen Verkehrssteuern betragen für:
+Die jährlichen Verkehrssteuern betragen für *
 a. * Leichtmotorfahrzeuge, Kleinmotorräder, landw. Motorfahrzeuge
-Fr. 50.–
-b.
-Loipenfahrzeuge, sofern sie ausschliesslich zur Herstellung von Langlaufspuren
+Fr. 51.–
+b. * Loipenfahrzeuge, sofern sie ausschliesslich zur Herstellung von Langlaufspuren
 verwendet werden
-Fr. 50.–
+Fr. 51.–
 c. * Arbeitsanhänger, landwirtschaftliche Anhänger sowie Anhänger an Motorrädern,
 Kleinmotorrädern, Leicht-, Klein- und dreirädrigen Motorfahrzeugen
-Fr. 30.–
+Fr. 31.–
 d. * Motorfahrräder
-Fr. 30.–
+Fr. 31.–
 2
 Für dreirädrige Motorfahrzeuge und Kleinmotorfahrzeuge bis 1 PS beträgt die Steuer
-Fr. 120.–; jede weitere PS beträgt Fr. 24.–. *
+Fr. 122.–; jede weitere PS beträgt Fr. 24.–. *
 1
 
 3
@@ -131,18 +130,14 @@ dass die Voraussetzungen erfüllt sind.
 
 Wechselschilder
 Die jährliche Verkehrssteuer für Wechselschilder beträgt für
-a.
-schwere Motorwagen
-Fr. 240.–
-b.
-leichte Motorwagen
-Fr. 80.–
-c.
-Transportanhänger über 2500 kg Gesamtgewicht
-Fr. 60.–
-d.
-Transportanhänger bis 2500 kg Gesamtgewicht, Motorräder, gewerblich verwendete Traktoren, Arbeitsmotorwagen, Motorkarren, Motoreinachser
-Fr. 30.–
+a. * schwere Motorwagen
+Fr. 245.–
+b. * leichte Motorwagen
+Fr. 82.–
+c. * Transportanhänger über 2500 kg Gesamtgewicht
+Fr. 61.–
+d. * Transportanhänger bis 2500 kg Gesamtgewicht, Motorräder, gewerblich verwendete Traktoren, Arbeitsmotorwagen, Motorkarren, Motoreinachser
+Fr. 31.–
 2
 Für die in § 15 des Gesetzes erwähnten Fahrzeugarten ist keine Verkehrssteuer für
 Wechselschilder zu entrichten.
@@ -173,25 +168,19 @@ Abgabe für Sonderbewilligungen
 Die jährliche Abgabe für Dauerbewilligungen beträgt für
 a.
 Ausnahmefahrzeuge und Ausnahmetransporte mit Gewichtsüberschreitung
-1.
-bis 40 t Gesamtgewicht
-Fr. 120.–
-2.
-bis 50 t Gesamtgewicht
-Fr. 240.–
-3.
-bis 60 t Gesamtgewicht
-Fr. 360.–
-4.
-über 60 t Gesamtgewicht
-Fr. 480.–
-b.
-Ausnahmefahrzeuge und Ausnahmetransporte mit Massüberschreitung (Breite,
+1. * bis 40 t Gesamtgewicht
+Fr. 122.–
+2. * bis 50 t Gesamtgewicht
+Fr. 245.–
+3. * bis 60 t Gesamtgewicht
+Fr. 367.–
+4. * über 60 t Gesamtgewicht
+Fr. 490.–
+b. * Ausnahmefahrzeuge und Ausnahmetransporte mit Massüberschreitung (Breite,
 Länge, Höhe)
-Fr. 120.–
-c.
-Ausnahmen vom Sonntags- und Nachtfahrverbot
-Fr. 120.–
+Fr. 122.–
+c. * Ausnahmen vom Sonntags- und Nachtfahrverbot
+Fr. 122.–
 2
 Keine Abgabe wird erhoben für landwirtschaftliche Fahrzeuge, Fahrzeuge im werkinternen Verkehr und Raupenfahrzeuge.
 1
@@ -266,6 +255,8 @@ für die nächsten 75 kW
 c.
 für die weiteren kW
 0,055
+Ist dieser Steuer-PS-Wert höher als der nach Hubraum berechnete Steuer-PS-Wert, gilt
+Letzterer für die Steuerberechnung.
 
 Nr. 777
 
@@ -637,24 +628,41 @@ Ingress
 § 1 Abs. 3
 §2
 §4
+§ 4 Abs. 1
 § 4 Abs. 1, a.
+§ 4 Abs. 1, a.
+§ 4 Abs. 1, b.
+§ 4 Abs. 1, c.
 § 4 Abs. 1, c.
 § 4 Abs. 1, d.
+§ 4 Abs. 1, d.
+§ 4 Abs. 2
 § 4 Abs. 2
 § 4 Abs. 3
 § 4 Abs. 3
 § 4a
 § 4a Abs. 1
 § 4b
+§ 4b Abs. 1, a.
+§ 4b Abs. 1, b.
+§ 4b Abs. 1, c.
+§ 4b Abs. 1, d.
 § 4c
 § 4d
 § 4e
+§ 4e Abs. 1, a., 1.
+§ 4e Abs. 1, a., 2.
+§ 4e Abs. 1, a., 3.
+§ 4e Abs. 1, a., 4.
+§ 4e Abs. 1, b.
+§ 4e Abs. 1, c.
 § 4f
 §5
 Titel 3
 §6
 §7
 § 7 Abs. 2
+§ 7 Abs. 3
 § 7 Abs. 3
 §8
 § 8 Abs. 1
@@ -673,23 +681,6 @@ Titel 4
 § 13 Abs. 2
 § 14
 § 14
-§ 14a
-§ 14a
-§ 14b
-§ 14b
-Titel 6
-§ 16a
-§ 16b
-§ 16c
-§ 16c Abs. 2, b.
-Titel 7
-Titel 7.1
-§ 17
-§ 18
-§ 19
-§ 19 Abs. 1
-§ 19 Abs. 3
-§ 20
 
 Beschlussdatum
 09.12.1986
@@ -699,25 +690,42 @@ Beschlussdatum
 02.12.2003
 07.12.1999
 09.08.1994
+24.01.2017
 19.12.1995
+24.01.2017
+24.01.2017
 19.12.1995
+24.01.2017
 10.12.1996
+24.01.2017
 19.12.1995
+24.01.2017
 21.06.2002
 22.03.2016
 21.06.2002
 22.03.2016
+09.08.1994
+24.01.2017
+24.01.2017
+24.01.2017
+24.01.2017
+09.08.1994
+21.02.2003
+09.08.1994
+24.01.2017
+24.01.2017
+24.01.2017
+24.01.2017
+24.01.2017
+24.01.2017
+21.06.2002
 09.08.1994
 09.08.1994
 21.02.2003
 09.08.1994
-21.06.2002
-09.08.1994
-09.08.1994
-21.02.2003
-09.08.1994
 22.03.2016
 22.03.2016
+23.05.2017
 12.12.2000
 11.12.2007
 16.12.2003
@@ -735,23 +743,6 @@ Beschlussdatum
 06.12.2016
 11.12.2007
 06.12.2016
-11.12.2007
-06.12.2016
-11.12.2007
-06.12.2016
-12.12.2000
-12.12.2000
-04.12.2012
-12.12.2000
-01.12.2006
-27.11.1987
-27.11.1987
-07.12.1999
-07.12.1999
-07.12.1999
-12.12.2006
-04.04.2006
-07.12.1999
 
 Inkrafttreten
 01.01.1987
@@ -761,23 +752,40 @@ Inkrafttreten
 01.01.2004
 01.01.2000
 01.10.1994
+01.03.2017
 01.01.1996
+01.03.2017
+01.03.2017
 01.01.1996
+01.03.2017
 01.01.1997
+01.03.2017
 01.01.1996
+01.03.2017
 01.01.2003
 01.01.2017
 01.01.2003
 01.01.2017
 01.10.1994
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
 01.10.1994
 01.04.2003
 01.10.1994
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
 01.01.2003
 01.10.1994
 01.10.1994
 01.04.2003
 01.10.1994
+01.01.2017
 01.01.2017
 01.01.2017
 01.01.2001
@@ -797,23 +805,6 @@ Inkrafttreten
 01.01.2017
 01.01.2008
 01.01.2017
-01.01.2008
-01.01.2017
-01.01.2008
-01.01.2017
-01.01.2001
-01.01.2001
-01.01.2013
-01.01.2001
-01.01.2007
-01.01.1988
-01.01.1988
-01.01.2000
-01.01.2000
-01.01.2000
-01.01.2007
-01.05.2006
-01.01.2000
 
 Änderung
 Erstfassung
@@ -826,15 +817,31 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
 eingefügt
 geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -842,6 +849,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 aufgehoben
@@ -859,23 +867,6 @@ geändert
 geändert
 geändert
 aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
 
 Fundstelle G
 G 1986 262
@@ -885,25 +876,42 @@ G 1999 338
 G 2003 381
 G 1999 338
 G 1994 175
+G 2017-011
 G 1995 544
+G 2017-011
+G 2017-011
 G 1995 544
+G 2017-011
 G 1996 355
+G 2017-011
 G 1995 544
+G 2017-011
 G 2002 177
 G 2016-49
 G 2002 177
 G 2016-49
+G 1994 175
+G 2017-011
+G 2017-011
+G 2017-011
+G 2017-011
+G 1994 175
+G 2003 25
+G 1994 175
+G 2017-011
+G 2017-011
+G 2017-011
+G 2017-011
+G 2017-011
+G 2017-011
+G 2002 177
 G 1994 175
 G 1994 175
 G 2003 25
 G 1994 175
-G 2002 177
-G 1994 175
-G 1994 175
-G 2003 25
-G 1994 175
 G 2016-49
 G 2016-49
+G 2017-059
 G 2000 408
 G 2007 539
 G 2003 442
@@ -921,26 +929,26 @@ G 2016-62
 G 2016-62
 G 2007 539
 G 2016-62
-G 2007 539
-G 2016-62
-G 2007 539
-G 2016-62
-G 2000 408
-G 2000 408
-G 2012 373
-G 2000 408
-G 2006 377
-G 1987 300
-G 1987 300
-G 1999 338
-G 1999 338
-G 1999 338
-G 2006 400
-G 2006 56
-G 1999 338
 
 12
 Element
+§ 14a
+§ 14a
+§ 14b
+§ 14b
+Titel 6
+§ 16a
+§ 16b
+§ 16c
+§ 16c Abs. 2, b.
+Titel 7
+Titel 7.1
+§ 17
+§ 18
+§ 19
+§ 19 Abs. 1
+§ 19 Abs. 3
+§ 20
 § 21
 § 22
 Titel 7.2
@@ -964,6 +972,23 @@ Titel 8
 
 Nr. 777
 Beschlussdatum
+11.12.2007
+06.12.2016
+11.12.2007
+06.12.2016
+12.12.2000
+12.12.2000
+04.12.2012
+12.12.2000
+01.12.2006
+27.11.1987
+27.11.1987
+07.12.1999
+07.12.1999
+07.12.1999
+12.12.2006
+04.04.2006
+07.12.1999
 07.12.1999
 07.12.1999
 27.11.1987
@@ -986,6 +1011,23 @@ Beschlussdatum
 27.11.1987
 
 Inkrafttreten
+01.01.2008
+01.01.2017
+01.01.2008
+01.01.2017
+01.01.2001
+01.01.2001
+01.01.2013
+01.01.2001
+01.01.2007
+01.01.1988
+01.01.1988
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2007
+01.05.2006
+01.01.2000
 01.01.2000
 01.01.2000
 01.01.1988
@@ -1008,6 +1050,23 @@ Inkrafttreten
 01.01.1988
 
 Änderung
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
@@ -1030,6 +1089,23 @@ geändert
 geändert
 
 Fundstelle G
+G 2007 539
+G 2016-62
+G 2007 539
+G 2016-62
+G 2000 408
+G 2000 408
+G 2012 373
+G 2000 408
+G 2006 377
+G 1987 300
+G 1987 300
+G 1999 338
+G 1999 338
+G 1999 338
+G 2006 400
+G 2006 56
+G 1999 338
 G 1999 338
 G 1999 338
 G 1987 300
@@ -1388,6 +1464,23 @@ Beschlussdatum
 06.12.2016
 06.12.2016
 06.12.2016
+24.01.2017
+24.01.2017
+24.01.2017
+24.01.2017
+24.01.2017
+24.01.2017
+24.01.2017
+24.01.2017
+24.01.2017
+24.01.2017
+24.01.2017
+24.01.2017
+24.01.2017
+24.01.2017
+24.01.2017
+24.01.2017
+23.05.2017
 
 Nr. 777
 Inkrafttreten
@@ -1411,6 +1504,23 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.01.2017
 
 Element
 § 19 Abs. 1
@@ -1433,6 +1543,23 @@ Titel 4
 § 14
 § 14a
 § 14b
+§ 4 Abs. 1
+§ 4 Abs. 1, a.
+§ 4 Abs. 1, b.
+§ 4 Abs. 1, c.
+§ 4 Abs. 1, d.
+§ 4 Abs. 2
+§ 4b Abs. 1, a.
+§ 4b Abs. 1, b.
+§ 4b Abs. 1, c.
+§ 4b Abs. 1, d.
+§ 4e Abs. 1, a., 1.
+§ 4e Abs. 1, a., 2.
+§ 4e Abs. 1, a., 3.
+§ 4e Abs. 1, a., 4.
+§ 4e Abs. 1, b.
+§ 4e Abs. 1, c.
+§ 7 Abs. 3
 
 Änderung
 geändert
@@ -1455,6 +1582,23 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2006 400
@@ -1477,3 +1621,20 @@ G 2016-62
 G 2016-62
 G 2016-62
 G 2016-62
+G 2017-011
+G 2017-011
+G 2017-011
+G 2017-011
+G 2017-011
+G 2017-011
+G 2017-011
+G 2017-011
+G 2017-011
+G 2017-011
+G 2017-011
+G 2017-011
+G 2017-011
+G 2017-011
+G 2017-011
+G 2017-011
+G 2017-059
