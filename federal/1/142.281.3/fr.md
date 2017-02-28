@@ -4,221 +4,105 @@ sr: "142.281.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/522"
 title: "Ordonnance du DFJP du 22 septembre 2014 sur les subventions de construction de la Confédération aux établissements d'exécution des mesures de contrainte relevant du droit des étrangers"
 lang: "fr"
-version: "2014-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/522/20141015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-522-20141015-fr-pdf-a.pdf"
-format: "pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/522/20170301/fr/xml/fedlex-data-admin-ch-eli-cc-2014-522-20170301-fr-xml-2.xml"
+format: "akn"
 ---
 
 142.281.3
-Ordonnance du DFJP
-sur les subventions de construction de la Confédération
-aux établissements d’exécution des mesures de contrainte
-relevant du droit des étrangers
-du 22 septembre 2014 (Etat le 15 octobre 2014)
 
-Le Département fédéral de justice et police (DFJP),
-en accord avec le Département fédéral des finances (DFF),
-vu l’art. 15l, al. 2, de l’ordonnance du 11 août 1999 sur l’exécution du renvoi et
-de l’expulsion d’étrangers (OERE)1,
+Ordonnance du DFJP<br>sur les subventions de construction de la Confédération aux établissements d’exécution des mesures de contrainte relevant du droit des étrangers
+
+du 22 septembre 2014 (Etat le 1<sup>er</sup> mars 2017)
+
+Le Département fédéral de justice et police (DFJP),<br>en accord avec le Département fédéral des finances (DFF),
+
+vu l’art. 15*l*, al. 2, de l’ordonnance du 11 août 1999 sur l’exécution du renvoi et de l’expulsion d’étrangers (OERE)[^1],[^2]
+
 arrête:
 
-Art. 1
+###### Art. 1 Secteurs, surfaces donnant droit à une subvention et prix de secteur
 
-Secteurs, surfaces donnant droit à une subvention et prix de secteur
+Les secteurs, les surfaces par place de détention donnant droit à une subvention et les prix de secteur au mètre carré sont fixés comme suit:
 
-Les secteurs, les surfaces par place de détention donnant droit à une subvention et
-les prix de secteur au mètre carré sont fixés comme suit:
-Secteur
+| Secteur | Surface par place de détention donnant droit à une subvention (en m<sup>2</sup>) | Prix de secteur au m<sup>2</sup>(état de l’indice au 1<sup>er</sup> octobre 2010)<sup>[^3]</sup> |
+|---|---|---|
+| 1 Sécurité | 1,7 | 5300 |
+| 2 Administration | 1,9 | 5300 |
+| 2a Autorités de migration | Jusqu’à 1,6 | 5300 |
+| 3 Personnel | 1,6 | 5100 |
+| 4 Détenus | 7,4 | 5100 |
+| 5 Entrée/sortie | 2,1 | 5100 |
+| 5a Transport | Jusqu’à 1,1 | 5100 |
+| 6 Habitat | 16,4 | 6700 |
+| 7 Occupation | 8,6 | 3600 |
+| 8 Economie domestique | 5,7 | 6700 |
+| Surface totale par place de détention | Jusqu’à 48,1 |  |
 
-Surface par place
-de détention
-donnant droit à
-une subvention
-(en m2)
-
-Prix de secteur
-au m2
-(état de l’indice au
-1er octobre 2010)2
-
-1 Sécurité
-2 Administration
-2a Autorités de migration
-3 Personnel
-4 Détenus
-5 Entrée/sortie
-5a Transport
-6 Habitat
-7 Occupation
-8 Economie domestique
-
-1,7
-1,9
-Jusqu’à 1,6
-1,6
-7,4
-2,1
-Jusqu’à 1,1
-16,4
-8,6
-5,7
-
-5300
-5300
-5300
-5100
-5100
-5100
-5100
-6700
-3600
-6700
-
-Surface totale par place de
-détention
-
-Jusqu’à 48,1
-
-Art. 2
-
-Supplément pour la sécurité
+###### Art. 2 Supplément pour la sécurité
 
 Le supplément pour la sécurité s’élève à 85 000 francs par place de détention.
 
-RO 2014 3111
-1
-RS 142.281
-2
-Indice suisse des prix à la consommation, sous-indice Bâtiment, TVA comprise
+###### Art. 3 Supplément pour les constructions destinées à la pratique du sport
 
-1
+Pour les bâtiments destinés à la pratique du sport, un supplément de surface jusqu’à 2,9 m<sup>2</sup> au maximum par place de détention est alloué lorsque l’établissement compte au moins 100 places de détention. Le supplément est affecté au secteur «Détenus».
 
-142.281.3
-Art. 3
+###### Art. 4 Supplément pour les aménagements extérieurs de nouvelles constructions
 
-Migration
+Le supplément pour les aménagements extérieurs, y compris les suppléments liés à la surface, s’élève à 9 % des frais reconnus selon les groupes 1 à 3 et 5 du code des frais de construction Bâtiment du Centre suisse d’études pour la rationalisation de la construction[^4].
 
-Supplément pour les constructions destinées à la pratique du sport
+###### Art. 5 Supplément pour l’équipement mobile de nouvelles constructions
 
-Pour les bâtiments destinés à la pratique du sport, un supplément de surface jusqu’à
-2,9 m2 au maximum par place de détention est alloué lorsque l’établissement compte
-au moins 100 places de détention. Le supplément est affecté au secteur «Détenus».
-Art. 4
+Le supplément pour l’équipement mobile, y compris les suppléments liés à la surface, s’élève à 5,7 % des frais reconnus selon les groupes 1 à 3 et 5 du code des frais de construction Bâtiment du Centre suisse d’études pour la rationalisation de la construction[^5].
 
-Supplément pour les aménagements extérieurs de nouvelles
-constructions
+###### Art. 6 Supplément pour les aménagements extérieurs et l’équipement mobile en cas de transformation
 
-Le supplément pour les aménagements extérieurs, y compris les suppléments liés à
-la surface, s’élève à 9 % des frais reconnus selon les groupes 1 à 3 et 5 du code des
-frais de construction Bâtiment du Centre suisse d’études pour la rationalisation de la
-construction3.
-Art. 5
+En cas de transformation d’un bâtiment, un supplément correspondant aux frais reconnus pour les aménagements extérieurs et l’équipement mobile est alloué.
 
-Supplément pour l’équipement mobile de nouvelles constructions
+###### Art. 7 Formule de calcul du forfait par place en cas de nouvelle construction
 
-Le supplément pour l’équipement mobile, y compris les suppléments liés à la surface, s’élève à 5,7 % des frais reconnus selon les groupes 1 à 3 et 5 du code des frais
-de construction Bâtiment du Centre suisse d’études pour la rationalisation de la
-construction4.
-Art. 6
+<sup>1</sup>
 
-Supplément pour les aménagements extérieurs et l’équipement
-mobile en cas de transformation
+En cas de nouvelle construction, le forfait par place est calculé comme suit:
 
-En cas de transformation d’un bâtiment, un supplément correspondant aux frais
-reconnus pour les aménagements extérieurs et l’équipement mobile est alloué.
-Art. 7
+- 1. Multiplier la surface en mètres carrés par le prix de secteur correspondant.
+- 2. Additionner les produits obtenus au ch. 1 pour les différents secteurs.
+- 3.
+  Ajouter à la somme obtenue au ch. 2:
+  - – la part en pourcentage prévue pour les aménagements extérieurs;
+  - – la part en pourcentage prévue pour les équipements mobiles;
+  - – le supplément prévu pour la sécurité.
 
-Formule de calcul du forfait par place en cas de nouvelle
-construction
+<sup>2</sup> Le montant de la contribution fédérale est fixé selon l’art. 15*k* OERE.
 
-1 En cas de nouvelle construction, le forfait par place est calculé comme suit:
+###### Art. 8 Formule de calcul du forfait par place en cas de transformation
 
-1.
+<sup>1</sup>
 
-Multiplier la surface en mètres carrés par le prix de secteur correspondant.
+En cas de transformation d’un bâtiment, le forfait par place est calculé comme suit:
 
-2.
+- 1. Multiplier la surface en mètres carrés par le prix de secteur correspondant.
+- 2. Additionner les produits obtenus au ch. 1 pour les différents secteurs.
+- 3. Multiplier la somme obtenue au ch. 2 par le degré d’intervention et la part de renouvellement.
+- 4.
+  Ajouter au produit obtenu au ch. 3:
+  - – le supplément pour les aménagements extérieurs et l’équipement mobile;
+  - – le supplément pour la sécurité multiplié par le degré d’intervention et la part de renouvellement.
 
-Additionner les produits obtenus au ch. 1 pour les différents secteurs.
+<sup>2</sup> Le montant de la contribution fédérale est fixé selon l’art. 15*k* OERE.
 
-3.
+###### Art. 9 Ajustement des frais reconnus en cas de transformation lorsque les surfaces minimales ne sont pas atteintes
 
-Ajouter à la somme obtenue au ch. 2:
-– la part en pourcentage prévue pour les aménagements extérieurs;
-– la part en pourcentage prévue pour les équipements mobiles;
-– le supplément prévu pour la sécurité.
+<sup>1</sup> Si, dans le cadre de travaux de transformation, un bâtiment n’atteint pas les surfaces de secteur définies pour l’établissement modèle, les frais reconnus par secteur sont réduits proportionnellement à la surface manquante, par rapport à la surface donnant droit à une subvention.
 
-2 Le montant de la contribution fédérale est fixé selon l’art. 15k OERE.
+<sup>2</sup> La surface manquante dans le secteur «Habitat» peut être compensée par un supplément de surface dans le secteur «Détenus». Dans ce cas, les frais déterminants pour le secteur «Détenus» peuvent être multipliés au maximum par un facteur de 1,15.
 
-3
-4
-
-2
-
-Numéro de référence: SN 506511: 2012 fr; édition et vente: CRB Centre suisse d’études
-pour la rationalisation de la construction, www.crb.ch
-Numéro de référence: SN 506511: 2012 fr; édition et vente: CRB Centre suisse d’études
-pour la rationalisation de la construction, www.crb.ch
-
-Subventions de construction de la Confédération aux établissements d’exécution
-des mesures de contrainte relevant du droit des étrangers. O du DFJP
-
-Art. 8
-
-142.281.3
-
-Formule de calcul du forfait par place en cas de transformation
-
-1 En cas de transformation d’un bâtiment, le forfait par place est calculé comme suit:
-
-1.
-
-Multiplier la surface en mètres carrés par le prix de secteur correspondant.
-
-2.
-
-Additionner les produits obtenus au ch. 1 pour les différents secteurs.
-
-3.
-
-Multiplier la somme obtenue au ch. 2 par le degré d’intervention et la part de
-renouvellement.
-
-4.
-
-Ajouter au produit obtenu au ch. 3:
-– le supplément pour les aménagements extérieurs et l’équipement
-mobile;
-– le supplément pour la sécurité multiplié par le degré d’intervention et la
-part de renouvellement.
-
-2 Le montant de la contribution fédérale est fixé selon l’art. 15k OERE.
-
-Art. 9
-
-Ajustement des frais reconnus en cas de transformation lorsque les
-surfaces minimales ne sont pas atteintes
-
-1 Si, dans le cadre de travaux de transformation, un bâtiment n’atteint pas les surfa-
-
-ces de secteur définies pour l’établissement modèle, les frais reconnus par secteur
-sont réduits proportionnellement à la surface manquante, par rapport à la surface
-donnant droit à une subvention.
-2 La surface manquante dans le secteur «Habitat» peut être compensée par un sup-
-
-plément de surface dans le secteur «Détenus». Dans ce cas, les frais déterminants
-pour le secteur «Détenus» peuvent être multipliés au maximum par un facteur de
-1,15.
-Art. 10
-
-Entrée en vigueur
+###### Art. 10 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 octobre 2014.
 
-3
-
-142.281.3
-
-4
-
-Migration
+[^1]: RS 142.281
+[^2]: La mod. selon le ch. I de l’O du DFJP du 25 janv. 2017, en vigueur depuis le 1er mars 2017, ne concerne que le texte allemand (RO 2017 601).
+[^3]: Indice suisse des prix à la consommation, sous-indice Bâtiment, TVA comprise
+[^4]: Numéro de référence: SN 506511: 2012 fr; édition et vente: CRB Centre suisse d’études pour la rationalisation de la construction, www.crb.ch
+[^5]: Numéro de référence: SN 506511: 2012 fr; édition et vente: CRB Centre suisse d’études pour la rationalisation de la construction, www.crb.ch
