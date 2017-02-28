@@ -3,25 +3,25 @@ jurisdiction: "ZH"
 number: "177.111"
 title: "Vollzugsverordnung zum Personalgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/119850/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/119853/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21707"
 format: "pdf"
 ---
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
 
 Vollzugsverordnung
-zum Personalgesetz
+zum Personalgesetz (VVO)42
 (vom 19. Mai 1999)1
 Der Regierungsrat beschliesst:
 
 I. Allgemeine Bestimmungen
-§ 1. 1 Die Verordnung gilt auch für die Lehrverhältnisse des Staa- Geltungstes gemäss der Bundesgesetzgebung über die Berufsbildung9 sowie für bereich,
+§ 1. 1 Die Verordnung gilt auch für die Lehrverhältnisse des Kan- Geltungstons42 gemäss der Bundesgesetzgebung über die Berufsbildung9 sowie bereich,
 Begriffe
-die Lehrverhältnisse der Berufe der Gesundheitspflege.
+für die Lehrverhältnisse der Berufe der Gesundheitspflege.
 2 Es werden bezeichnet
 a. als Amt: Ämter, Abteilungen und Betriebe, die einer Direktion
 des Regierungsrates oder der Staatskanzlei unmittelbar unterstellt sind,
@@ -38,13 +38,13 @@ Mitarbeiterbeurteilung.
 3 Das Obergericht und das Verwaltungsgericht erlassen für ihre
 Bereiche entsprechende Richtlinien.36
 
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 1
 
 177.111
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 II. Arbeitsverhältnis
 A. Stellenplan
@@ -87,13 +87,13 @@ der Stellenpläne
 
 § 6. 1 Die Direktionen gewährleisten gegenüber der Finanzdirektion den Überblick über die Stellenpläne und deren Auslastung.
 2 Die Direktionen bearbeiten die Stellenpläne mittels des zentralen
-EDV-Programms oder auf dezentralen Personalinformationssystemen.
-Sie können diese Aufgabe an ihre Ämter delegieren.
+Personalmanagement- und Lohnadministrationssystems oder mittels
+dezentralen Personalmanagementsystemen. Sie können diese Aufgabe
+an ihre Ämter delegieren.42
 3 Das Personalamt erlässt Weisungen zur Gestaltung und Bearbeitung der Stellenpläne.
-
 2
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
 
@@ -121,39 +121,44 @@ Einreihung der Stellen sowie die Aufsicht über die Stellenpläne der
 Rechtspflege.
 
 B. Begründung und Dauer
-§ 11. 1 Die öffentliche Ausschreibung von offenen Stellen erfolgt Ausschreibung
-in der Regel im Amtsblatt.
-2 Zuständig zur Ausschreibung ist die Anstellungsbehörde oder die
-von ihr bezeichnete Stelle.
-3 Die Ausschreibung erfolgt in weiblicher und in männlicher oder
+§ 11.42 1 Zuständig für die öffentliche Ausschreibung ist die An- Öffentliche
+Ausschreibung
+stellungsbehörde oder die von ihr bezeichnete Stelle.
+2 Die Ausschreibung erfolgt in weiblicher und in männlicher oder
 in geschlechtsneutraler Form. Sie enthält gegebenenfalls Hinweise auf
 die Eignung der Stelle für Teilzeitbeschäftigung und für den beruflichen Wiedereinstieg.
-1. 1. 17 - 95
+
+1. 4. 17 - 96
 
 3
 
 177.111
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
-4
+3
 
 Die Ausschreibung kann insbesondere unterbleiben
 a. wenn die Stelle durch Beförderung oder Versetzung innerhalb der
 Verwaltung oder der Rechtspflege oder auf dem Wege der Berufung besetzt wird,
 b. in Bereichen, in denen die öffentliche Ausschreibung aufgrund der
 erfahrungsgemäss grossen Fluktuation oder des fehlenden Stellenmarktes einen unverhältnismässigen Aufwand bedeuten würde.
+Bewerbungsverfahren
+
+§ 11 a.41 1 Bewerbungsunterlagen können physisch oder über kantonale Rekrutierungsplattformen verlangt werden.
+2 Referenzen, Leumundsberichte, Sicherheitsüberprüfungen und
+andere Eignungsabklärungen werden nur mit Einwilligung der Bewerbenden eingeholt oder durchgeführt.
+3 Nach Abschluss des Bewerbungsverfahrens werden die Bewerbungsunterlagen zurückgegeben oder vernichtet. Erfolgt eine Anstellung, werden die Bewerbungsunterlagen ins Personaldossier übertragen.
+Erfolgt keine Anstellung, können die Unterlagen mit Zustimmung der
+betroffenen Person länger aufbewahrt werden.
+
 Anstellungsbehörde
 
-Anstellung,
-Beginn
-des Arbeitsverhältnisses
-
 § 12.20 1 Die Direktionen sind zuständig für:
-die Anstellung und Festsetzung des Lohnes,
-die Änderung des Beschäftigungsgrades,
-die Versetzung,
-die Gewährung von Zulagen gemäss §§ 25, 26 Abs. 1 und 3 und 27
+a. die Anstellung und Festsetzung des Lohnes,
+b. die Änderung des Beschäftigungsgrades,
+c. die Versetzung,
+d. die Gewährung von Zulagen gemäss §§ 25, 26 Abs. 1 und 3 und 27
 Personalverordnung3,
 e.32 die Individuelle Lohnerhöhung und die Rückstufung,
 f.
@@ -165,31 +170,29 @@ Lohnerhöhungen, Rückstufungen und die Gewährung von Zulagen.
 Für die Staatsschreiberin oder den Staatsschreiber kommen die Befugnisse der Direktion der Präsidentin oder dem Präsidenten des Regierungsrates zu.32
 3 Für die Anstellung und Entlassung, die Festsetzung des Lohnes
 und die Versetzung von Chefärztinnen und Chefärzten ist die Gesundheitsdirektion zuständig.
-4 Die Direktionen können ihre Zuständigkeiten gemäss Abs. 1 und 3
-ganz oder teilweise an ihre Ämter und Betriebe delegieren.
-5 Für die Gewährung von Zulagen gemäss §§ 26 Abs. 1 und 27 Personalverordnung3 ist das Einvernehmen mit dem Personalamt erforderlich.
-a.
-b.
-c.
-d.
-
-§ 13. 1 Die Finanzdirektion und die obersten kantonalen Gerichte
-regeln die Einzelheiten der Anstellungsverfügung nach übereinstimmenden Grundsätzen.
-2 Das Arbeitsverhältnis beginnt am Tage des Eintrittes gemäss Anstellungsverfügung.
 
 4
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
 
+4 Die Direktionen können ihre Zuständigkeiten gemäss Abs. 1 und 3
+ganz oder teilweise an ihre Ämter und Betriebe delegieren.
+5 Für die Gewährung von Zulagen gemäss §§ 26 Abs. 1 und 27 Personalverordnung3 ist das Einvernehmen mit dem Personalamt erforderlich.
+
+§ 13. 1 Die Finanzdirektion und die obersten kantonalen Gerichte Anstellung,
+regeln die Einzelheiten der Anstellungsverfügung nach übereinstim- Beginn
+des Arbeitsmenden Grundsätzen.
+verhältnisses
+2 Das Arbeitsverhältnis beginnt am Tage des Eintrittes gemäss Anstellungsverfügung.
 § 14. 1 Zur Berechnung der Dienstjahre wird für alle Angestell- Fiktives
 ten ungeachtet der Zahl der Anstellungen ein fiktives Eintrittsdatum Eintrittsdatum
 festgesetzt. Dieses entspricht dem Zeitpunkt des Beginns der ersten,
 für die Berechnung der Dienstjahre zu berücksichtigenden Tätigkeit.
 2 Das fiktive Eintrittsdatum wird bei einem Wiedereintritt in den
-Staatsdienst angepasst, ebenso bei einmaligen oder mehrfachen unbezahlten Urlauben, deren Dauer insgesamt sechs Monate oder 132 Arbeitstage übersteigen, wobei nur die diese Dauer übersteigende Zeit
-zu berücksichtigen ist.
+Dienst des Kantons42 angepasst, ebenso bei einmaligen oder mehrfachen unbezahlten Urlauben, deren Dauer insgesamt sechs Monate
+oder 132 Arbeitstage übersteigen, wobei nur die diese Dauer übersteigende Zeit zu berücksichtigen ist.
 3 Das fiktive Eintrittsdatum wird durch die Anstellungsbehörde
 festgelegt und angepasst. Für Angestellte mit gleichzeitig mehreren
 Arbeitsverhältnissen ist diejenige Behörde zuständig, bei der die erste
@@ -203,30 +206,29 @@ Freistellung
 Lohnfortzahlung freistellen. Vorbehalten bleibt die Anrechnung eines
 anderweitig erzielten Verdienstes.
 3 Die Freistellung ist schriftlich zu verfügen oder zu vereinbaren.
-§ 16. 1 Ein sachlich zureichender Grund besteht namentlich, wenn Sachlich
-mangelhafte Leistungen oder unbefriedigendes Verhalten vorlie- zureichender
+§ 16.42 1 Ein sachlich zureichender Grund besteht namentlich, wenn Sachlich
+a. mangelhafte Leistungen oder unbefriedigendes Verhalten vorlie- zureichender
 Grund bei
 gen,
 Kündigung
-b. die Stelle aus organisatorischen oder wirtschaftlichen Gründen durch den Staat
+b. die Stelle aus organisatorischen oder wirtschaftlichen Gründen durch den
+Kanton42
 aufgehoben wird und eine andere, zumutbare Stelle nicht angeboten werden kann oder abgelehnt wird,
-c.20 die oder der Angestellte aus gesundheitlichen Gründen während
-langer Zeit wiederholt oder dauernd an der Erfüllung der Aufgaben verhindert ist. Die Lohnfortzahlung gemäss § 99 Abs. 2 und
-3 sowie § 108 Abs. 1 darf durch die Kündigung grundsätzlich nicht
-verkürzt werden.
-2 Vorbehalten bleiben die Bestimmungen der Statuten der Versicherungskasse für das Staatspersonal4 über die Entlassung altershalber.
-3 Kein sachlich zureichender Grund liegt insbesondere vor, wenn die
-Kündigung ausschliesslich als Folge einer Neubesetzung der Anstellungs- oder Aufsichtsbehörde erfolgt.
-a.
 
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 5
 
 177.111
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
+c.20 die oder der Angestellte aus gesundheitlichen Gründen während
+langer Zeit wiederholt oder dauernd an der Erfüllung der Aufgaben verhindert ist. Die Lohnfortzahlung gemäss § 99 Abs. 2 und
+3 sowie § 108 Abs. 1 darf durch die Kündigung grundsätzlich nicht
+verkürzt werden.
+2 Kein sachlich zureichender Grund liegt insbesondere vor, wenn die
+Kündigung ausschliesslich als Folge einer Neubesetzung der Anstellungs- oder Aufsichtsbehörde erfolgt.
 Restrukturierung,
 Stellenabbau,
 unverschuldete
@@ -248,7 +250,7 @@ Entlassungen
 § 16 b.25 1 Beschliesst der Kanton eine Restrukturierung oder
 einen Stellenabbau, prüft er alle Massnahmen zur Vermeidung von
 Kündigungen, insbesondere die Vermittlung von Arbeitsstellen, Versetzungen, Pensenreduktionen oder besondere Arbeitszeitmodelle.
-2 Angestellte, die von einer Restrukturierung oder einem Stellenabbau betroffen sind, haben bei der Neubesetzung anderer staatlicher
+2 Angestellte, die von einer Restrukturierung oder einem Stellenabbau betroffen sind, haben bei der Neubesetzung anderer kantonaler42
 Stellen Vorrang, sofern sie mindestens gleich qualifiziert sind wie externe Bewerberinnen oder Bewerber. Die Direktionen und die obersten kantonalen Gerichte informieren über freie Stellen.36
 
 c. Information
@@ -266,29 +268,26 @@ d. Sozialplan
 § 16 d.25 1 Führt eine Restrukturierung oder ein Stellenabbau bei
 mindestens fünf Angestellten zur Kündigung oder zu einer Weiterbeschäftigung unter schlechteren Bedingungen, erarbeitet die Direktion
 oder das oberste kantonale Gericht einen Sozialplan. Die Personalverbände werden beigezogen. Das Personalamt leistet Unterstützung.
+6
+
+177.111
+
+Vollzugsverordnung zum Personalgesetz (VVO)
+
 2 Beabsichtigt der Kanton eine Massenentlassung im Sinne von
 Art. 335 d OR8, darf er Kündigungen erst aussprechen, nachdem die
 Sozialpartner Gelegenheit hatten, Vorschläge im Sinne von Art. 335 f
 Abs. 2 OR8 zu unterbreiten. Für die Stellungnahme der Sozialpartner
 gilt in der Regel eine Frist von 20 Tagen.
 
-e. Begleitangebote
-
-§ 16 e.25 1 Der Kanton stellt ein Beratungsangebot zur Verfügung,
-um Angestellten, die von einer Restrukturierung oder einem Stellenabbau betroffen sind, baldmöglichst eine neue Stelle zu vermitteln.
-6
-
-177.111
-
-Vollzugsverordnung zum Personalgesetz
-
+§ 16 e.25 1 Der Kanton stellt ein Beratungsangebot zur Verfügung, e. Begleitum Angestellten, die von einer Restrukturierung oder einem Stellen- angebote
+abbau betroffen sind, baldmöglichst eine neue Stelle zu vermitteln.
 2 Für weiter gehende Unterstützungsmassnahmen wie Aus- oder
 Weiterbildungen, Hilfeleistungen für fremdsprachige Angestellte oder
 psychologische Beratungen kann der Kanton Beiträge bis zu höchstens
 vier Monatslöhnen leisten.
 3 Soweit die Kosten für Massnahmen nach Abs. 2 über Fr. 5000
 liegen, werden sie zur Hälfte von der Abfindung abgezogen. In Härtefällen kann von dieser Regelung abgewichen werden.
-
 § 16 f.25 Geraten Mitarbeitende durch eine Entlassung in eine f. Härtefälle
 Notlage, die durch die Leistungen gemäss den übrigen Bestimmungen
 dieser Verordnung nicht genügend aufgefangen wird, kann die Direktion im Einvernehmen mit dem Personalamt besondere Regelungen
@@ -350,14 +349,22 @@ ab 60
 9–15
 10–15
 
-3
-
-Berücksichtigt werden im Rahmen der persönlichen Verhältnisse
+3 Berücksichtigt werden im Rahmen der persönlichen Verhältnisse
 insbesondere Unterstützungspflichten der Angestellten, ihre Arbeitsmarktchancen, ihre finanziellen Verhältnisse und die Umstände des
 Stellenverlusts.
-§ 17.20 1 Die Abfindung wird festgesetzt durch:
+
+1. 4. 17 - 96
+
+7
+
+177.111
+
+Vollzugsverordnung zum Personalgesetz (VVO)
+
 h. Verfahren;
 Kürzung26
+
+§ 17.20 1 Die Abfindung wird festgesetzt durch:
 a. den Regierungsrat für das von ihm angestellte Personal,
 b. die obersten kantonalen Gerichte für das Personal der Gerichte,
 c. die vorgesetzte Direktion im Einvernehmen mit dem Personalamt
@@ -365,15 +372,6 @@ für das übrige Personal.
 2 Die Abfindung wird als Einmalzahlung mit der Beendigung des
 Arbeitsverhältnisses ausbezahlt, sofern nicht an Stelle einer Abfindung
 eine Verlängerung des Anstellungsverhältnisses vereinbart wurde.
-
-1. 1. 17 - 95
-
-7
-
-177.111
-
-Vollzugsverordnung zum Personalgesetz
-
 3 Wird einer oder einem Angestellten durch die bisherige Arbeitgeberin bzw. den bisherigen Arbeitgeber eine zumutbare neue Anstellung angeboten oder vermittelt, so wird die Abfindung unabhängig
 vom bisherigen und neuen Beschäftigungsgrad um das während der
 Abfindungsdauer erzielte Erwerbseinkommen gekürzt.
@@ -397,165 +395,137 @@ a. feststeht, dass die betroffene Person auch mit angemessenen Förderungsmassna
 b. die betroffene Person nicht gewillt ist, ihre Leistung oder ihr Verhalten während der Bewährungsfrist zu ändern.
 4 Fällt die Mitarbeiterbeurteilung innerhalb eines Jahres seit Ablauf der Bewährungsfrist erneut ungenügend aus, kann nach Klärung
 des Sachverhalts ohne Ansetzen einer neuen Bewährungsfrist gekündigt werden.
-5 Bevor die Kündigung ausgesprochen wird, räumt die Anstellungsbehörde der betroffenen Person Gelegenheit zur schriftlichen Stellungnahme ein. Ergeben sich aufgrund der Anhörung oder anderer Umstände erhebliche Zweifel an der Berechtigung der Vorwürfe, trifft die
-zur Kündigung zuständige Instanz von Amtes wegen die erforderlichen Abklärungen.
 
-Invalidität
-
-§ 19.24 1 Die Direktion, das zuständige oberste kantonale Gericht
-oder die von ihnen ermächtigten Amtsstellen können eine vertrauensärztliche Untersuchung veranlassen.
 8
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
 
-2 Ergibt sich aus dem vertrauensärztlichen Bericht, dass die betroffene Person voraussichtlich die volle Arbeitsfähigkeit in absehbarer
-Zeit nicht wieder erlangt, ist das Arbeitsverhältnis je nach dem Grad
-der Invalidität ganz oder teilweise aufzulösen. Dabei wird geprüft, ob
-eine Neuanstellung im Rahmen des Sozialstellenplans möglich ist.
-3 Die Auflösung erfolgt in der Regel auf das Ende des dritten der
-Invaliderklärung folgenden Monats. Falls der Invaliderklärung eine
-Dienstaussetzung von mehr als drei Monaten vorausgegangen ist,
-erfolgt die Auflösung auf das Ende des der Invaliderklärung folgenden
-Monats. Die Auflösung ist der betroffenen Person mindestens einen
-vollen Monat im Voraus mitzuteilen.
-4 Die Dauer der Lohnfortzahlung gemäss § 99 Abs. 2 und 3 sowie
+5 Bevor die Kündigung ausgesprochen wird, räumt die Anstellungsbehörde der betroffenen Person Gelegenheit zur schriftlichen Stellungnahme ein. Ergeben sich aufgrund der Anhörung oder anderer Umstände erhebliche Zweifel an der Berechtigung der Vorwürfe, trifft die
+zur Kündigung zuständige Instanz von Amtes wegen die erforderlichen Abklärungen.
+
+§ 19.42 1 Die Entlassung invaliditätshalber erfolgt in der Regel auf Entlassung
+das Ende des dritten der Invaliderklärung folgenden Monats. Ist der invaliditätsInvaliderklärung eine Dienstaussetzung von mehr als drei Monaten halber
+vorausgegangen, erfolgt die Auflösung auf das Ende des der Invaliderklärung folgenden Monats. Die Auflösung ist mindestens einen vollen Monat im Voraus zu verfügen.
+2 Die Dauer der Lohnfortzahlung gemäss § 99 Abs. 2 und 3 sowie
 § 108 Abs. 1 darf grundsätzlich nicht verkürzt werden.
+3 Bei jeder Entlassung invaliditätshalber ist eine Neuanstellung im
+Rahmen des Sozialstellenplans zu prüfen.
+§ 19 a.41 Die Angestellten können den Altersrücktritt in höchs- Altersrücktritt
+tens zwei Schritten vollziehen, wenn es die dienstlichen Verhältnisse
+zulassen.
 
 D. Rechtsschutz
 § 20. 1 Werden Angestellte im Zusammenhang mit ihrer amtlichen Kostenersatz
 Tätigkeit auf dem Rechtsweg belangt oder erweist sich zur Wahrung
 ihrer Rechte gegenüber Dritten die Beschreitung des Rechtsweges als
-notwendig, so übernimmt der Staat mindestens die Kosten des erstinstanzlichen Rechtsschutzes. Die betroffene Person informiert die
+notwendig, so übernimmt der Kanton42 mindestens die Kosten des erstinstanzlichen Rechtsschutzes. Die betroffene Person informiert die
 Direktion so rasch als möglich. Ausgenommen sind Auseinandersetzungen um geringfügige Übertretungen, die für Angestellte keine nachteiligen dienstlichen Folgen haben.
-2 In Auseinandersetzungen, bei denen der Staat Gegenpartei ist,
-bezahlt er angemessenen Ersatz der den Angestellten erwachsenden
-Kosten, wenn diesen keine schuldhafte Pflichtverletzung nachgewiesen wird.
+2 In Auseinandersetzungen, bei denen der Kanton42 Gegenpartei
+ist, bezahlt er angemessenen Ersatz der den Angestellten erwachsenden Kosten, wenn diesen keine schuldhafte Pflichtverletzung nachgewiesen wird.
 3 Ergibt das Verfahren, dass die oder der Angestellte die Amtspflichten vorsätzlich oder grobfahrlässig verletzt hat, kann sie oder er
 zur Rückerstattung der Kosten verpflichtet werden.
 4 Diese Bestimmungen sind auch nach der Beendigung des Arbeitsverhältnisses anwendbar.
 
-E. Datenschutz
-§ 21. 1 Personalakten im Sinne dieser Verordnung sind alle Doku- Begriffe und
-mente, die sich mit Angestellten und deren Arbeitsverhältnis befassen. Grundsätze
-a. Personalakten
-2 Zu den Personalakten gehören insbesondere
-a. der Personalbogen und andere Akten mit Personalien und Angaben über persönliche Verhältnisse,
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 9
 
 177.111
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
-b. Bewerbungsunterlagen,
-c. Akten, die im Rahmen des Anstellungsverfahrens angelegt werden,
-wie zusätzlich eingeholte Informationen, grafologische Gutachten,
-andere Eignungsabklärungen, Referenzauskünfte, Aktennotizen
-über Einstellungsgespräche, Auszüge aus dem Strafregister und
-Leumundsberichte,
-d. Verfügungen sowie die dazu gehörenden Akten,
-e. Akten über den Lohn und Versicherungen,
-f. Akten über Ferien, Urlaub und andere Dienstaussetzungen sowie
-über Nebenbeschäftigungen und öffentliche Ämter,
-g. Mitarbeiterbeurteilungen im Original,
-h. Akten über Aus- und Weiterbildung sowie Karriereplanung,
-i. ärztliche Zeugnisse und Gutachten,
-j. Korrespondenz zwischen Angestellten und Arbeitgeber,
-k. Akten über besondere Ereignisse und Verfahren.
-b. Personaldossier
+E. Datenschutz und Datenbearbeitung42
+Personaldossier
+a. Führung und
+Zuständigkeit
 
-§ 22. 1 Für alle Angestellten wird ein Personaldossier geführt. Es
-umfasst sämtliche Personalakten über diese Person.
-2 Das Personaldossier kann in ein Haupt- und in Nebendossiers
-unterteilt werden. Nebendossiers können insbesondere angelegt werden für den Lohn, Versicherungen, ärztliche Zeugnisse und Gutachten
-sowie für bestimmte Ereignisse. Nebendossiers können auch für Daten
-mehrerer Personen angelegt werden.
-3 Haupt- und Nebendossiers sind mit einem Inhaltsverzeichnis zu
-versehen. Das Hauptdossier enthält zudem ein Verzeichnis der Nebendossiers und gibt deren Standort an.
-4 Ausserhalb dieser Haupt- und Nebendossiers dürfen keine Personalakten geführt werden. Ausgenommen sind Aktennotizen, die ausschliesslich zum eigenen Gebrauch, als persönliche Arbeitshilfe oder
-Gedächtnisstütze, bestimmt sind und andern Stellen nicht bekannt gegeben werden dürfen. Sie sind zu vernichten, wenn
-a. sie in ihrer ursprünglichen oder einer andern Form zum Hauptoder Nebendossier gegeben werden,
+§ 21.42 1 Für alle Angestellten wird ein Personaldossier geführt.
+Dieses kann elektronisch geführt werden.
+2 Die Direktionen oder die dazu ermächtigten Ämter und das zuständige oberste kantonale Gericht bezeichnen die zur Führung der Personaldossiers zuständigen Stellen und regeln den Zugriff. Niemand darf
+sein eigenes Personaldossier führen.
+
+b. Gliederung
+und Inhalt
+
+§ 22.42 1 Das Personaldossier kann in ein Haupt- und in Nebendossiers unterteilt werden. Nebendossiers können insbesondere angelegt werden für den Lohn, Versicherungen, ärztliche Zeugnisse und
+Gutachten sowie für bestimmte Ereignisse. Nebendossiers können auch
+für Daten mehrerer Personen angelegt werden.
+2 Das Personaldossier enthält insbesondere
+a. Daten zur Person und über persönliche Verhältnisse,
+b. Daten aus dem Bewerbungsverfahren,
+c. Verfügungen sowie die dazugehörenden Unterlagen,
+d. Unterlagen zu Lohn und Versicherungen,
+e. Mitarbeiterbeurteilungen,
+f. Unterlagen zu Nebenbeschäftigungen und öffentlichen Ämtern,
+g. Unterlagen über Ferien, Urlaub und andere Dienstaussetzungen,
+h. Unterlagen über Aus- und Weiterbildung sowie Karriereplanung,
+i. ärztliche Zeugnisse, Gutachten und für das Arbeitsverhältnis notwendige Unterlagen zu Case Management,
+j. Unterlagen über besondere Ereignisse und Verfahren.
+3 Ausserhalb des Personaldossiers dürfen lediglich Personalunterlagen bearbeitet werden, die ausschliesslich zum eigenen Gebrauch, als
+persönliche Arbeitshilfe oder Gedächtnisstütze bestimmt sind. Diese
+Personalunterlagen dürfen anderen Stellen nicht bekannt gegeben werden. Sie werden vernichtet, wenn
+a. sie ins Personaldossier übergeführt werden,
 b. sie ihren Zweck erfüllt oder ihre Aktualität verloren haben,
-c. der oder die Angestellte die Stelle wechselt,
+c. die oder der Angestellte die Stelle wechselt,
 d. seit der Erstellung zwei Jahre vergangen sind.
-5 Grundsätzlich darf niemand sein eigenes Personaldossier führen.
 
-c. Elektronisch
-geführte Datensammlungen
+c. Aufbewahrung
 
-§ 23. Die Bestimmungen über die Personalakten und Personaldossiers sowie über die Beschaffung, Bekanntgabe und Aufbewahrung
-von Personendaten gelten auch für elektronisch geführte Datensammlungen.
+§ 23.42 Das Personaldossier wird durch organisatorische und technische Massnahmen vor dem Zugriff, der Einsichtnahme und vor Veränderungen durch unbefugte Personen geschützt.
+
 10
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
 
-§ 24. 1 Die Direktion, das zuständige oberste kantonale Gericht Organisasowie das Notariatsinspektorat bezeichnen für ihren Bereich die zur torische und
-Führung der Personaldossiers zuständigen Stellen und regeln den Zu- technische
-Massnahmen
-griff. Haupt- und Nebendossiers können durch verschiedene verantwortliche Organe geführt werden.
-2 Die Personalakten sind vor dem Zugriff, der Einsichtnahme und
-vor Veränderungen durch unbefugte Personen zu schützen, insbesondere, wenn sie zur Bearbeitung von Personalgeschäften durch verschiedene Stellen versandt werden müssen. Sie werden verschlossen aufbewahrt.
-§ 25. 1 Referenzen dürfen nur bei den Auskunftsstellen eingeholt Beschaffung von
-Personendaten
-werden, die von der sich bewerbenden Person angegeben werden.
-bei Dritten
-2 Leumundsberichte, Sicherheitsüberprüfungen, grafologische Gutachten und andere Eignungsabklärungen dürfen nur mit Einwilligung
-des Bewerbers oder der Bewerberin eingeholt oder durchgeführt werden.
-§ 26. 1 Die Direktionen und die obersten kantonalen Gerichte Meldepflichten
-geben ihrem Personal diejenigen Daten bekannt, die in Personalinfor- der
-mationssystemen gespeichert sind, und deren Änderung gemeldet wer- Angestellten
-den muss.
-2 Die vorgesetzte Stelle leitet die Meldungen den zur Führung der
-Personaldossiers und zur Bearbeitung der Personalinformationssysteme zuständigen Stellen weiter.
-§ 27. Anträgen zu Personalgeschäften an die zuständige Stelle Bekanntgabe
-sind die zur Beurteilung notwendigen Personalakten, bei Individuellen von PersonenLohnerhöhungen32 insbesondere die entsprechende Mitarbeiterbeurtei- daten
-lung beizulegen.
-§ 28. 1 Haupt- und Nebendossiers sind durch die zur Führung Aufbewahrung
-zuständige Dienststelle periodisch zu überprüfen. Personalakten, die der Daten
-weder für die Aufgabe der betreffenden Dienststelle noch zur Durchführung des Arbeitsverhältnisses oder zur Erstellung eines Arbeitszeugnisses geeignet und notwendig sind, werden vernichtet. Vorbehalten bleiben die Vorschriften zur Übergabe von Akten an die Archive
-gemäss Archivgesetz6 und Archivverordnung7.
-2 Bei Beendigung des Arbeitsverhältnisses werden aus dem Personaldossier alle Unterlagen entfernt, die nicht mehr aufgrund gesetzlicher
-Aufbewahrungspflichten, für die Erteilung von Referenzauskünften
-oder im Zusammenhang mit Ansprüchen des oder der Angestellten
-aus dem Arbeitsverhältnis notwendig oder geeignet sind.
+§ 24.42 1 Personaldossiers werden während der Anstellung perio- d. Überprüfung
+disch überprüft. Personendaten, die weder für die Aufgabe der betref- und
+fenden Dienststelle noch für die Begründung, Durchführung oder Aussonderung
+Beendigung des Arbeitsverhältnisses oder für die Erstellung eines Arbeitszeugnisses notwendig sind, werden im Hinblick auf eine spätere
+Archivierung ausgesondert.
+2 Bei Beendigung des Arbeitsverhältnisses werden aus dem Personaldossier alle Unterlagen ausgesondert, die nicht mehr aufgrund
+gesetzlicher Aufbewahrungspflichten, für die Erteilung von Referenzauskünften oder im Zusammenhang mit Ansprüchen aus dem Arbeitsverhältnis notwendig sind.
+§ 25.42 1 Ausgesonderte Unterlagen werden während des Arbeits- e. Archivierung
+und
+verhältnisses verschlossen aufbewahrt.
+Anbietepflicht
+2 Personaldossiers und ausgesonderte Unterlagen werden nach Beendigung des Arbeitsverhältnisses während zehn Jahren nach Ablauf
+des Austrittsjahres verschlossen aufbewahrt.
+3 Sowohl Personaldossiers als auch ausgesonderte Unterlagen werden dem Staatsarchiv gemäss § 8 des Archivgesetzes vom 24. September 19956 angeboten. Unterlagen, die das Staatsarchiv nicht übernimmt,
+werden vernichtet.
+§ 26.42 1 Bei einem Stellenwechsel in eine andere Verwaltungsein- f. Interner
+Stellenwechsel
+heit wird das Personaldossier nicht übertragen.
+2 Für die neue Verwaltungseinheit notwendige Informationen werden weitergegeben.
+§ 27.42 1 Der zuständige Personaldienst gewährt Mitarbeitenden Einsichtsrecht
+auf Gesuch Einsicht in ihr Personaldossier.
+2 Das Einsichtsrecht kann eingeschränkt werden, wenn überwiegende öffentliche oder private Interessen entgegenstehen.
+§ 28.42 1 Das Personalmanagement- und Lohnadministrationssys- Zentrales
+tem dient der Lohnverarbeitung, der einheitlichen Anwendung des PersonalPersonalrechts, dem Personalcontrolling, der Personalführung, der managementund LohnErstellung der Personal- und Lohnstatistik und des Geschäftsberichts administrationssowie dem Verkehr mit den Sozialversicherungen und der Vorsorge- system
+einrichtung.
+2 Im Personalmanagement- und Lohnadministrationssystem dürfen
+insbesondere folgende Personendaten bearbeitet werden:
+a. Name, Adresse, Telefonnummer, Geburtsdatum und Zivilstand,
+b. Staatsangehörigkeit, Bürgerort und Niederlassungsstatus ausländischer Staatsangehöriger,
 
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 11
 
 177.111
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
-3 Die noch notwendigen Unterlagen werden anschliessend während
-einer Dauer von zehn Jahren nach Ablauf des Austrittsjahres verschlossen aufbewahrt. Die zuständige Stelle legt ein Verzeichnis über
-diese Unterlagen an.
-4 Vorbehalten bleibt die längere Aufbewahrung von Unterlagen
-mit Zustimmung der oder des Angestellten.
-
-Zentrales
-Personalinformationssystem
-
-§ 29.20 1 Das Personalmanagement- und Lohnabrechnungssystem
-(PALAS) dient der Lohnverarbeitung, der einheitlichen Anwendung
-des Personalrechts, dem Personalcontrolling, der Personalführung, der
-Erstellung der Personal- und Lohnstatistik und des Geschäftsberichts
-sowie dem Verkehr mit den Sozialversicherungen und der Versicherungskasse für das Staatspersonal.
-2 In PALAS dürfen folgende Personendaten der Angestellten bearbeitet werden:
-a. Name, Adresse, Telefonnummer, Geburtsdatum und Zivilstand,
-b. Staatsangehörigkeit, Bürgerort und Niederlassungsstatus ausländischer Staatsangehöriger,
 c. Geburtsdatum der Ehegattin, des Ehegatten, der eingetragenen
 Partnerin oder des eingetragenen Partners,
 d. die notwendigen Daten zum Verkehr mit den Sozialversicherungsträgern und zur Erhebung der Quellensteuer,
 e. Hinweis auf andere Arbeitsverhältnisse,
-f. für den Bezug von Familienzulagen30: Name, Geburtsdatum und
+f. für den Bezug von Familienzulagen: Name, Geburtsdatum und
 gesetzliche Vertreterin oder gesetzlicher Vertreter des Kindes, der
-oder dem die Familienzulage30 ausgerichtet wird,
+oder dem die Familienzulage ausgerichtet wird,
 g. Stellenbeschreibung,
 h. Stellenplan,
 i. Ausbildung und berufliche Laufbahn,
@@ -565,32 +535,46 @@ l. Bezüge der Angestellten, wie Dienstkleider oder Schlüssel,
 m. Bewilligungen, insbesondere für Nebenbeschäftigungen und öffentliche Ämter,
 n. Mitarbeiterbeurteilung,
 o. weitere im Rahmen des Personalcontrollings notwendige Angaben.
+3 Zusätzlich werden die Daten zum Arbeitsverhältnis und zur Stelle
+bearbeitet, soweit dies für die Zweckbestimmung gemäss Abs. 1 notwendig ist, insbesondere Daten über Eintritt und Anstellungsdauer,
+Einreihung und Lohn, Beschäftigungsgrad, Zulagen und Zahlungsmodalitäten.
+4 Die Direktionen und die obersten kantonalen Gerichte sowie die
+Ämter, Gerichte und Notariate haben nur Zugriff auf die Personendaten ihres Personals. Die Direktionen und die obersten kantonalen
+Gerichte regeln die Zugriffsrechte im Einzelnen.
+5 Das Personalmanagement- und Lohnadministrationssystem wird
+vor dem Zugriff, der Einsichtnahme und vor Veränderungen durch
+unbefugte Personen geschützt. Änderungen werden protokolliert.
+6 Das Personalamt setzt die Anforderungen an die Schnittstellen
+zum zentralen Personalmanagement- und Lohnadministrationssystem
+fest.
+Dezentrale
+Personalmanagementsysteme
+
+§ 29.42 1 Der Regierungsrat setzt die Anforderungen an dezentrale Personalmanagementsysteme fest.
 
 12
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
 
-3 Zusätzlich werden die Daten zum Arbeitsverhältnis und zur Stelle
-bearbeitet, soweit dies für die Zweckbestimmung gemäss Abs. 1 notwendig ist, insbesondere die Daten über Eintritt und Anstellungsdauer, Einreihung und Lohn, Beschäftigungsgrad, Zulagen und Zahlungsmodalitäten.
-4 Die Direktionen und die obersten kantonalen Gerichte sowie die
-Ämter, Gerichte und Notariate haben nur Zugriff auf die Personendaten ihres Personals. Sie regeln die Zugriffsrechte im Einzelnen.
-
-§ 30.20 1 Zur Unterstützung ihres Personalwesens können die Dezentrale
-obersten kantonalen Gerichte sowie im Einvernehmen mit dem Per- Personalsonalamt die Direktionen folgende Daten in dezentralen Informa- informationssysteme
-tionssystemen bearbeiten:
-a. Daten aus PALAS gemäss § 29,
+2 In dezentralen Personalmanagementsystemen können bearbeitet
+werden:
+a. Daten aus dem Personalmanagement- und Lohnadministrationssystem,
 b. weitere für die Personalführung notwendige Daten, insbesondere
 für die Zeit- und Leistungserfassung.
-2 Die Direktionen und die obersten kantonalen Gerichte regeln die
-Zugriffsrechte im Einzelnen.
-3 Der Regierungsrat setzt die Anforderungen an solche Systeme
-fest, das Personalamt diejenigen an die Schnittstellen zum PALAS.
-§ 31. 1 Bei der Benützung technischer Einrichtungen, wie insbe- Benützung
-sondere Telefonanlagen sowie EDV-Systemen, dürfen die für den dienst- technischer
-lichen Gebrauch geeigneten und erforderlichen Daten aufgezeichnet Einrichtungen
-werden.
+
+§ 30.42 1 Die Angestellten melden Änderungen der Daten gemäss Meldepflichten
+§ 28. Die Direktionen und die obersten kantonalen Gerichte können der
+zusätzliche Daten festlegen, deren Änderungen durch die Angestell- Angestellten
+ten gemeldet werden müssen.
+2 Die vorgesetzte Stelle leitet die Meldungen den zur Führung der
+Personaldossiers und zur Bearbeitung der Personalmanagementsysteme
+zuständigen Stellen weiter.
+§ 31. 1 Bei der Benützung technischer Einrichtungen, namentlich Benützung
+Telefonanlagen und IT-Systemen, dürfen die für den dienstlichen Ge- technischer
+Einrichtungen
+brauch notwendigen Daten aufgezeichnet werden.42
 2 Daten über die private Benützung dieser Einrichtungen dürfen
 nur zur Gebührenverrechnung erhoben werden.
 3 Eine Aufzeichnung oder Auswertung der Daten zur Überwachung
@@ -599,29 +583,36 @@ und Kontrolle der Angestellten ist durch organisatorische und technische Massnah
 
 III. Lohn
 A. Allgemeine Bestimmungen
-§ 32. 1 Die Funktionen werden in folgende Bereiche gegliedert:
-1: Administrative Funktionen,
-2: Technische und handwerkliche Funktionen,
-3: Funktionen der Justiz (ohne Rechtspflege) und der Polizei,
-1. 1. 17 - 95
+1:
+2:
+3:
+4:
+5:
+6:
+
+§ 32. 1 Die Funktionen werden in folgende Bereiche gegliedert: Funktionsbereiche,
+Administrative Funktionen,
+Richtpositionsumschreibungen
+Technische und handwerkliche Funktionen,
+Funktionen der Justiz (ohne Rechtspflege) und der Polizei,
+Medizinische, erzieherische und soziale Funktionen sowie Funktionen der Forschung,
+Land-, forst- sowie hauswirtschaftliche Funktionen und Funktionen
+des Hausdienstes,
+Funktionen der Rechtspflege.
+2 Das Personalamt ordnet die Funktionen den Funktionsbereichen
+
+zu.
+1. 4. 17 - 96
 
 13
 
-Funktionsbereiche,
-Richtpositionsumschreibungen
-
 177.111
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
-4: Medizinische, erzieherische und soziale Funktionen sowie Funktionen der Forschung,
-5: Land-, forst- sowie hauswirtschaftliche Funktionen und Funktionen
-des Hausdienstes,
-6: Funktionen der Rechtspflege.
-2 Das Personalamt ordnet die Funktionen den Funktionsbereichen
-zu.
 3 Der Regierungsrat umschreibt die Richtpositionen für die Funktionsbereiche 1 bis 5, die obersten kantonalen Gerichte umschreiben
 übereinstimmend diejenigen für den Funktionsbereich 6.
+
 Klassenrahmen
 
 § 33. 1 Die zur Festsetzung des Stellenplans zuständige Instanz
@@ -652,24 +643,29 @@ obersten kantonalen Gericht genehmigt werden.32
 nach übereinstimmenden Grundsätzen Richtlinien zur Festlegung des
 Anfangslohnes erlassen.
 
-14
-
-Vollzugsverordnung zum Personalgesetz
-
-177.111
-
-§ 37.40 1 Ordentlicher Termin für Individuelle Lohnerhöhungen Termine für
+Termine für
 Individuelle
+Lohnerhöhungen, Rückstufungen
+und Zulagen32
+
+§ 37.40 1 Ordentlicher Termin für Individuelle Lohnerhöhungen
 ist der 1. April.
-Lohnerhöhun2 Individuelle Lohnerhöhungen als Anerkennung für den Erwerb
-gen, Rückeines besonderen Fachausweises oder den Abschluss einer beruflichen stufungen
-32
-Weiterbildung, an der ein hohes dienstliches Interesse besteht, können und Zulagen
+2 Individuelle Lohnerhöhungen als Anerkennung für den Erwerb
+eines besonderen Fachausweises oder den Abschluss einer beruflichen
+Weiterbildung, an der ein hohes dienstliches Interesse besteht, können
 ausnahmsweise auch ausserhalb des ordentlichen Termins auf Beginn
 eines Monats vorgenommen werden.
 3 Rückstufungen im Sinne der Personalverordnung3 sind unter Berücksichtigung der Kündigungsfrist jederzeit zulässig.20
+
+14
+
+Vollzugsverordnung zum Personalgesetz (VVO)
+
+177.111
+
 4 Zulagen für besondere Dienstleistungen, Funktionszulagen, Einmalzulagen und Anreize gemäss der Personalverordnung3 sind nicht
 an den Termin für Individuelle Lohnerhöhungen gebunden.
+
 § 38.32 1 Der Regierungsrat beschliesst mit dem Budget den pro- Ergänzende
 zentualen Anteil der Lohnsumme für Individuelle Lohnerhöhungen Bestimmungen
 und Einmalzulagen.
@@ -695,20 +691,19 @@ muss vom Amt, Gericht oder Notariat schriftlich bewilligt werden.
 § 41. 1 Bei Eintritt oder Austritt oder bei Änderung des Arbeits- b. Zeitpunkt
 verhältnisses im Verlaufe eines Monats wird der Lohn nach den zum des Ein- und
 Lohn berechtigenden Tagen einschliesslich der Sonntage berechnet. Austritts
-
-1. 1. 17 - 95
-
-15
-
-177.111
-
-Vollzugsverordnung zum Personalgesetz
-
 2 Bei Eintritt zu Beginn einer Woche wird der Lohn vom ersten
 Montag an, bei Austritt auf das Ende einer Woche bis und mit dem
 letzten Sonntag ausgerichtet.
 3 Bei Eintritt am ersten Arbeitstag eines Monats wird der Lohn vom
 ersten Kalendertag dieses Monats an, bei Austritt am letzten Arbeitstag eines Monats bis zum letzten Kalendertag dieses Monats ausgerichtet.
+
+1. 4. 17 - 96
+
+15
+
+177.111
+
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 Dienstkleider,
 militärische
@@ -750,18 +745,22 @@ werden. Budgetiert der Regierungsrat keinen prozentualen Anteil für
 Einmalzulagen, kann der Anteil für Individuelle Lohnerhöhungen auch
 für Einmalzulagen verwendet werden.40
 
-16
-
-Vollzugsverordnung zum Personalgesetz
-
-177.111
-
-§ 45. 1 Das Dienstaltersgeschenk wird nach dem Grundlohn Dienstalterszuzüglich Teuerungszulage und ständige Zulagen mit Lohncharakter, geschenk
+Dienstaltersgeschenk
 a. Bemessung
+
+§ 45. 1 Das Dienstaltersgeschenk wird nach dem Grundlohn
+zuzüglich Teuerungszulage und ständige Zulagen mit Lohncharakter,
 jedoch ohne Familienzulage30, berechnet.
 2 Das Dienstaltersgeschenk entspricht einem Achtzehntel, für 25
 Dienstjahre einem Zwölftel und für 40 Dienstjahre einem Neuntel des
 Jahresgrundlohnes.17
+
+16
+
+Vollzugsverordnung zum Personalgesetz (VVO)
+
+177.111
+
 § 46. 1 Bei unterschiedlichem Beschäftigungsgrad richtet sich die b. UnterHöhe des Dienstaltersgeschenkes nach dem durchschnittlichen Be- schiedlicher
 Beschäftigungsschäftigungsgrad der letzten zehn bzw. fünf Jahre.
 grad, Sonder2 In besondern Fällen wird das Dienstaltersgeschenk von der Direk- fälle
@@ -791,18 +790,14 @@ geschenkes erfolgt im Monat der Fälligkeit.
 2 Die oder der Angestellte muss in der Regel bis spätestens drei
 Monate vor Fälligkeit erklären, ob die Auszahlung gewünscht wird.
 
-1. 1. 17 - 95
+C. 13. Monatslohn
+§ 50. Der 13. Monatslohn wird jeweils im Dezember ausgerichtet. Auszahlung
+
+1. 4. 17 - 96
 
 17
 
 177.111
-
-Vollzugsverordnung zum Personalgesetz
-
-C. 13. Monatslohn
-§ 50. Der 13. Monatslohn wird jeweils im Dezember ausgerichtet.
-
-Auszahlung
 Besondere
 Anwendungsfälle
 
@@ -810,6 +805,8 @@ Ausnahmen
 vom Anspruch
 
 Sonderfälle
+
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 § 51. 1 Der 13. Monatslohn wird ausgerichtet auf
 a. Teil-Jahreslöhne gemäss §§ 30–32 Personalverordnung3,
@@ -844,21 +841,19 @@ pro Stunde entschädigt. Die Kommission kann im Einvernehmen mit
 der Direktion oder den obersten kantonalen Gerichten pauschale
 Stundenzahlen pro Aufgabe festlegen sowie für die Bearbeitung besonders anspruchsvoller Aufgaben den Stundenansatz auf höchstens das
 Doppelte erhöhen.
+4 Die Direktion und das Verwaltungsgericht können für die Übernahme besonderer Funktionen wie Präsidium oder Aktuariat pauschale
+Jahresentschädigungen bis höchstens Fr. 12 000 vorsehen.
 
 18
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
 
-4 Die Direktion und das Verwaltungsgericht können für die Übernahme besonderer Funktionen wie Präsidium oder Aktuariat pauschale
-Jahresentschädigungen bis höchstens Fr. 12 000 vorsehen.
 5 Den Kommissionen steht der Ersatz der Fahrauslagen vom Wohnort zum Sitzungsort zu.
 6 Beträgt die voraussichtliche oder tatsächliche Entschädigung der
-Kommissionstätigkeit mindestens 20% der Jahresbesoldung gemäss
-Lohnklasse 18, Lohnstufe 9, gelten die folgenden Bestimmungen des
-Personalrechts sinngemäss: §§ 43 und 44 der Personalverordnung3
-sowie §§ 58–77, 84–91 und 96–115 dieser Verordnung.
+Kommissionstätigkeit mindestens 20% des Jahreslohnes gemäss Lohnklasse 18, Lohnstufe 9, gelten die folgenden Bestimmungen des Personalrechts sinngemäss: §§ 43 und 44 der Personalverordnung3 sowie
+§§ 58–77, 84–91 und 96–115 dieser Verordnung.42
 
 IV. Teuerungszulage und Familienzulagen30
 A. Teuerungszulage
@@ -885,25 +880,22 @@ die Finanzdirektion und beim Personal der Rechtspflege die obersten
 kantonalen Gerichte.
 15
 
-1. 1. 17 - 95
+B. Familienzulagen30
+§ 58.30 Die Zulage wird bei Dienstaussetzung wegen Krankheit Anspruch bei
+oder Unfall auch dann ausgerichtet, wenn das jährliche Erwerbsein- Krankheit und
+kommen durch Lohnkürzung oder durch Anrechnung der Taggelder Unfall
+unter die Mindesthöhe gemäss dem massgebenden Bundesrecht und
+dem kantonalen Einführungsrecht fällt.
+
+1. 4. 17 - 96
 
 19
 
 177.111
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
-B. Familienzulagen30
-Anspruch bei
-Krankheit und
-Unfall
-
-§ 58.30 Die Zulage wird bei Dienstaussetzung wegen Krankheit
-oder Unfall auch dann ausgerichtet, wenn das jährliche Erwerbseinkommen durch Lohnkürzung oder durch Anrechnung der Taggelder
-unter die Mindesthöhe gemäss dem massgebenden Bundesrecht und
-dem kantonalen Einführungsrecht fällt.
 §§ 59–62.31
-
 Zuständigkeit,
 Zweifelsfälle
 
@@ -941,22 +933,24 @@ Klasse verrechnet werden.
 2 Wer regelmässig dienstlich öffentliche Verkehrsmittel benützt,
 erhält die Kosten eines Halbtaxabonnements vergütet. In diesen Fällen werden Billette zur halben Taxe entschädigt, in den übrigen Fällen
 zur vollen Taxe.
-
-20
-
-Vollzugsverordnung zum Personalgesetz
-
-177.111
-
 3 Die Direktion oder das oberste kantonale Gericht können bei
 dienstlichem Interesse Beiträge an weitere Abonnements bewilligen
 oder solche zur Verfügung stellen.
 
-§ 67. 1 Bei Benützung von Flugzeugen werden grundsätzlich die b. Flugzeuge
+b. Flugzeuge
+
+§ 67. 1 Bei Benützung von Flugzeugen werden grundsätzlich die
 Kosten der Economy-Klasse entschädigt. Die Vergütung der BusinessKlasse ist in Ausnahmefällen zulässig.
 2 Es sind die günstigsten Flugverbindungen zu wählen, wobei Rabattvereinbarungen mit Fluggesellschaften zu berücksichtigen sind.
+20
+
+Vollzugsverordnung zum Personalgesetz (VVO)
+
+177.111
+
 3 Die Finanzdirektion informiert über Rabattvereinbarungen und
 erlässt Richtlinien über das Buchen von Flugreisen.
+
 § 68. 1 Grundsätzlich sind für Dienstreisen öffentliche Verkehrs- c. Private
 Fahrzeuge
 mittel zu benützen.
@@ -982,19 +976,19 @@ abgeschlossenen Versicherung gedeckt. Einen Selbstbehalt dieser Versicherung tr�
 gen Verpflegung besteht nicht.
 2 Bei Auslagen für die Verpflegung im Zusammenhang mit dienstlichen Tätigkeiten werden die tatsächlichen Kosten, welche Fr. 15
 übersteigen, höchstens aber Fr. 30, vergütet.
-1. 1. 17 - 95
-
-21
-
-177.111
-
-Vollzugsverordnung zum Personalgesetz
-
 3 Der Regierungsrat und die obersten kantonalen Gerichte regeln
 nach übereinstimmenden Grundsätzen die Ausrichtung von Beiträgen
 an die Mittagsverpflegung, insbesondere an Lunch-Checks und die
 Vergünstigungen in Personalrestaurants.
 4 Wenn es im dienstlichen Interesse liegt, können Angestellte Drittpersonen einladen. Es werden die Gesamtkosten vergütet.
+
+1. 4. 17 - 96
+
+21
+
+177.111
+
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 Übernachtungskosten
 
@@ -1037,22 +1031,24 @@ Besondere
 Regelungen
 
 § 74. 1 Die Direktionen orientieren das Personalamt über Regelungen, die sie zum Vollzug der Vorschriften über den Ersatz von Barauslagen erlassen.
-
-22
-
-Vollzugsverordnung zum Personalgesetz
-
-177.111
-
 2 Sonderfälle, die durch die vorstehenden Bestimmungen nicht erfasst werden, werden von der Direktion im Einvernehmen mit dem
 Personalamt sowie von den obersten kantonalen Gerichten geregelt.
 
-§ 75. 1 Die private Benützung von Telekommunikationsmitteln Private
+Private
 Benützung
-ist zu vergüten, soweit sie einen angemessenen Umfang übersteigt.
 von Telefon, Fax
-2 Die Direktionen und die obersten kantonalen Gerichte regeln
 und Computer
+
+§ 75. 1 Die private Benützung von Telekommunikationsmitteln
+ist zu vergüten, soweit sie einen angemessenen Umfang übersteigt.
+
+22
+
+Vollzugsverordnung zum Personalgesetz (VVO)
+
+177.111
+
+2 Die Direktionen und die obersten kantonalen Gerichte regeln
 den regelmässigen Einzug dieser Taxen und deren Ablieferung an die
 Staatskasse.
 3 Für die private Benützung von Fotokopierern und Druckern
@@ -1060,10 +1056,11 @@ legen die Finanzdirektion für das Personal der Verwaltung, die obersten kantona
 4 Stellen Angestellte ihre privaten Bürogeräte sowie Telefone an
 ihrem Wohn- oder Arbeitsort regelmässig zur Verfügung, kann ihnen
 mit Zustimmung der nach Abs. 3 zuständigen Instanz eine Entschädigung oder ein Beitrag an die Anschaffungskosten ausgerichtet werden.
+
 § 76. 1 Angestellte, die für das Parkieren ihres privaten Motor- Parkplätze
-fahrzeuges einen Platz innerhalb staatlicher oder vom Staat gemieteter
-Liegenschaften benützen, haben dafür grundsätzlich eine Gebühr zu
-entrichten.
+fahrzeuges einen Platz innerhalb kantonaler42 oder vom Kanton42
+gemieteter Liegenschaften benützen, haben dafür grundsätzlich eine
+Gebühr zu entrichten.
 2 Der Regierungsrat und die obersten kantonalen Gerichte regeln
 die Einzelheiten nach übereinstimmenden Grundsätzen.
 § 77. Sachschäden als Folge eines erhöhten Berufsrisikos können Sachschäden
@@ -1075,28 +1072,29 @@ Militärdienst, Schutzdienst und Zivildienst
 gelten der Grundlohn zuzüglich ständige Zulagen mit Lohncharakter. Lohn
 
 A. Ferien
-§ 79.20 1 Den voll- und teilzeitbeschäftigten Angestellten steht im Ferienanspruch
-Kalenderjahr folgender Ferienanspruch zu:
-Bis und mit dem Kalenderjahr, in dem sie das
-20. Altersjahr vollenden, sowie als Lehrling
+§ 79. 1 Den voll- und teilzeitbeschäftigten Angestellten steht im Ferienanspruch
+Kalenderjahr folgender Ferienanspruch zu:42
+a. bis und mit dem Kalenderjahr, in dem sie das
+20. Altersjahr vollenden, sowie den Lernenden
 5 Wochen
-Vom Beginn des Kalenderjahres an, in dem sie das
+b. vom Beginn des Kalenderjahres an, in dem sie das
 21. Altersjahr vollenden
 4 Wochen
-1. 1. 17 - 95
+c. vom Beginn des Kalenderjahres an, in dem sie das
+50. Altersjahr vollenden
+5 Wochen
+d. vom Beginn des Kalenderjahres an, in dem sie das
+60. Altersjahr vollenden
+6 Wochen
+
+1. 4. 17 - 96
 
 23
 
 177.111
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
-Vom Beginn des Kalenderjahres an, in dem sie das
-50. Altersjahr vollenden
-5 Wochen
-Vom Beginn des Kalenderjahres an, in dem sie das
-60. Altersjahr vollenden
-6 Wochen
 2 Im Eintritts- und Austrittsjahr werden die Ferien im Verhältnis
 zur Dauer des Arbeitsverhältnisses im betreffenden Kalenderjahr gewährt. Der Anspruch wird auf halbe Tage aufgerundet. Für zu viel
 bezogene Ferientage im Austrittsjahr bleibt eine Lohnrückforderung
@@ -1111,6 +1109,7 @@ wieder ihr volles Pensum geleistet haben, werden frühere Dienstaussetzungen weg
 nächsten vollen Tag, ein Bruchteil eines ganzen Tages auf den nächsten
 halben Tag abgerundet. Sind die Ferien im laufenden Jahr bereits
 bezogen, erfolgt der Abzug vom Ferienanspruch des folgenden Jahres.
+
 Stundenlohn
 
 § 80. 1 Der Ferienanspruch von Angestellten im Stundenlohn
@@ -1129,16 +1128,15 @@ der Ferien
 § 81.20 1 Die Ferien sind so zu verteilen, dass sich die Angestellten
 ohne Anstellung von Aushilfen gegenseitig vertreten können. Grundsätzlich sind zwei Ferienwochen pro Jahr zusammenhängend und im
 laufenden Kalenderjahr zu beziehen.
-
-24
-
-Vollzugsverordnung zum Personalgesetz
-
-177.111
-
 2 Ferien, die im laufenden Kalenderjahr aus dienstlichen oder triftigen persönlichen Gründen nicht bezogen werden können, sollen in
 der Regel bis spätestens Mitte des folgenden Kalenderjahres nachbezogen werden. Übertragungen sowie der ausnahmsweise Vorbezug
 von Ferien bedürfen der Bewilligung der vorgesetzten Dienststelle.
+
+24
+
+Vollzugsverordnung zum Personalgesetz (VVO)
+
+177.111
 
 § 82. 1 Zusätzliche ganze oder halbe Ruhetage, die in die Ferien Ruhetage,
 fallen, werden nachgewährt, sofern es sich nicht um Samstage oder Krankheit,
@@ -1173,14 +1171,14 @@ bzw. dem Ehegatten auch für die Lebenspartnerin oder den Lebenspartner und die 
 2 Zur Familie gemäss Abs. 3 werden diejenigen Personen gezählt,
 die zueinander in einem Verhältnis nach Abs. 1 stehen.
 
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 25
 
 177.111
 3
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 Für familiäre Ereignisse wird wie folgt Urlaub gewährt:
 
@@ -1269,11 +1267,11 @@ mit dem Todesfall
 
 26
 
-177.111
-
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 i.
+
+177.111
 
 Ereignis
 
@@ -1336,13 +1334,13 @@ eingeschlossen obligatorische Dienstleistungen.
 Zeit gewährt, jedoch höchstens zehn Arbeitstage pro Kalenderjahr.
 2 Für Sitzungen mit der Verwaltung wird die notwendige Zeit gewährt, für die Teilnahme als Delegierte oder Delegierter an gesamtschweizerischen Tagungen der betreffenden Organisation die notwendige Zeit, jedoch höchstens drei Arbeitstage pro Kalenderjahr.
 
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 27
 
 177.111
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 3 Amtsstellen, bei denen Vorstandsmitglieder oder Delegierte im
 Sinne von Abs. 1 und 2 beschäftigt sind, berücksichtigen, soweit möglich, bei der Arbeitszuteilung die Beanspruchung für die Verbandstätigkeit angemessen.
@@ -1396,7 +1394,7 @@ wie an einen Kongress, eine Tagung, an Aus- und Weiterbildungskurse.
 
 28
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
 
@@ -1437,13 +1435,13 @@ ihren Urlaub bereits zwei Wochen vor der Niederkunft angetreten oder
 war sie die letzten zwei Wochen vor der Niederkunft wegen schwangerschaftsbedingter Beschwerden abwesend, wird diese Zeit an den
 Mutterschaftsurlaub angerechnet.
 
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 29
 
 177.111
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 3 Nach dem Mutterschaftsurlaub kann der Beschäftigungsgrad auf
 Gesuch der Angestellten unter Wahrung des Urlaubsanspruches reduziert werden, soweit die dienstlichen Verhältnisse es zulassen.
@@ -1456,8 +1454,10 @@ Kündigungsschutz,
 besondere
 Verhältnisse
 
-§ 97. 1 Der Staat darf das Arbeitsverhältnis während der Schwangerschaft von Angestellten und in den 16 Wochen nach der Niederkunft nicht kündigen. Die Kündigung während der Probezeit aus andern
-Gründen bleibt vorbehalten.
+§ 97. 1 Der Kanton42 darf das Arbeitsverhältnis während der
+Schwangerschaft von Angestellten und in den 16 Wochen nach der
+Niederkunft nicht kündigen. Die Kündigung während der Probezeit
+aus andern Gründen bleibt vorbehalten.
 2 Bei befristeten Arbeitsverhältnissen besteht der Anspruch auf
 Urlaub bis zum vereinbarten Austrittsdatum, sofern die Anstellungsbehörde nachweist, dass keine Fortsetzung des Arbeitsverhältnisses
 vorgesehen war.
@@ -1498,7 +1498,7 @@ anschliessend 75%
 3 Monate
 6 Monate
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
 
@@ -1524,40 +1524,45 @@ weniger als einer Woche ein ärztliches Zeugnis verlangen.
 Monat, reichen die Angestellten jeweils zu Beginn der folgenden
 Monate oder gemäss besonderer Weisung der Vorgesetzten oder der
 Personaldienste weitere ärztliche Zeugnisse ein.
-4 Die Direktionen, die obersten kantonalen Gerichte oder die von
-ihnen ermächtigten Amtsstellen können jederzeit eine dienstrechtliche vertrauensärztliche Untersuchung anordnen.
-§ 100 a.23 1 Die Vorgesetzten oder die Personaldienste halten Kon- Fallbegleitung
-takt mit den kranken oder verunfallten Angestellten.
-2 Sie klären die Möglichkeit einer Fallbegleitung (Case Management) ab:
-a. bei einer voraussichtlich länger dauernden vollen oder teilweisen
-Dienstaussetzung; die Abklärung erfolgt innerhalb der ersten zwei
-Monate Abwesenheit,
-b. bei Feststellung einer möglicherweise länger dauernden Leistungseinbusse am Arbeitsplatz, die auf Krankheit oder Unfall zurückgeführt werden kann.
+4 . . .43
+§ 100 a.42 1 Die kranken oder verunfallten Angestellten und die Case
+Vorgesetzten oder die Personaldienste halten regelmässigen Kontakt. Management
+2 Die Vorgesetzten oder die Personaldienste prüfen ein Case Management, wenn die volle oder teilweise Dienstaussetzung oder die
+Leistungseinbusse voraussichtlich länger als zwei Monate dauert.
+3 Kein Case Management wird durchgeführt, wenn
+a. Mitarbeitende ihre Hauptbeschäftigung bei einem oder mehreren
+anderen Arbeitgebern ausüben oder
+b. die Lohnfortzahlung eingestellt wurde.
 
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 31
 
 177.111
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
-3 Dauert die volle oder teilweise Dienstaussetzung länger als zwei
-Monate oder hält die Leistungseinbusse an, erstatten die Vorgesetzten
-oder die Personaldienste der Direktion, dem obersten kantonalen
-Gericht oder den von ihnen ermächtigten Amtsstellen einen schriftlichen Statusbericht. Sie äussern sich darin auch über die Möglichkeit
-einer Fallbegleitung.
-4 Die Direktion, das oberste kantonale Gericht oder die von ihnen
-ermächtigten Amtsstellen entscheiden über die Durchführung einer
-Fallbegleitung. Sie können hierzu eine vertrauensärztliche Untersuchung
-anordnen.
-5 Bei der Fallbegleitung wird der oder dem Angestellten eine Fallbegleiterin (Case Managerin) oder ein Fallbegleiter (Case Manager)
-beigegeben. Diese oder dieser wirkt in Zusammenarbeit mit der oder
-dem Angestellten, den Vorgesetzten, dem Arbeitgeber und weiteren
-betroffenen Stellen darauf hin, dass
-a. die oder der Angestellte möglichst rasch an den bisherigen, allenfalls angepassten Arbeitsplatz zurückkehren oder eine neue Arbeitsstelle besetzen kann,
-b. das Arbeitsverhältnis nicht wegen Invalidität ganz oder teilweise
-aufgelöst werden muss.
+4 Lediglich in begründeten Ausnahmefällen wird ein Case Management durchgeführt, wenn
+a. Mitarbeitende kurz vor dem Erreichen der Altersgrenze stehen,
+b. der kumulierte Beschäftigungsgrad beim Kanton kleiner als 25%
+ist oder
+c. die gesundheitliche Beeinträchtigung oder die Diagnose eine Wiedereingliederung aus medizinischer Sicht nicht zulässt.
+5 Die Direktion, das zuständige oberste kantonale Gericht oder die
+von ihnen ermächtigten Amtsstellen entscheiden über die Durchführung eines Case Managements.
+
+Durchführung
+des Case
+Managements
+
+§ 100 b.41 1 Das Case Management beginnt mit der Einsetzung
+einer Case Managerin oder eines Case Managers.
+2 Es endet infolge
+a. vollständiger oder teilweiser Wiedereingliederung am bisherigen
+oder an einem neuen Arbeitsplatz,
+b. (Teil-)Invalidisierung,
+c. Auflösung des Arbeitsverhältnisses,
+d. Abbruchs durch die Mitarbeiterin oder den Mitarbeiter oder durch
+den Arbeitgeber.
 
 Wiederholte
 Dienstaussetzungen,
@@ -1577,14 +1582,15 @@ Taggelder.20
 Unfallversicherung
 
 § 102. 1 Die Versicherungsverträge für die obligatorische Unfallversicherung der nicht bei der SUVA versicherten Angestellten werden von der Finanzdirektion abgeschlossen.
-2 Der Staat übernimmt die Hälfte der Prämien für die Nichtberufsunfallversicherung.
-3 Die Finanzdirektion regelt mit einem Kollektiv-Versicherungsvertrag zusätzliche Leistungen zum Obligatorium. Der Beitritt zu dieser Versicherung ist freiwillig. Die Prämien werden von den Angestellten getragen.
+2 Der Kanton42 übernimmt die Hälfte der Prämien für die Nichtberufsunfallversicherung.
+
 32
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
 
+3 Die Finanzdirektion regelt mit einem Kollektiv-Versicherungsvertrag zusätzliche Leistungen zum Obligatorium. Der Beitritt zu dieser Versicherung ist freiwillig. Die Prämien werden von den Angestellten getragen.
 4 Die Betreuung der Unfallversicherung, insbesondere der Verkehr
 mit dem Versicherungsträger, die Koordination mit den Direktionen
 und den obersten kantonalen Gerichten sowie die allgemeine Information des Personals, obliegt der Finanzdirektion.
@@ -1602,10 +1608,10 @@ Krankenversicherer.
 8 Die Ämter und Gerichte sorgen für die korrekte Meldung der
 Unfälle und die Weiterleitung des Unfallscheins an die Versicherungsträger.
 
-§ 103.24 1 Der Lohn kann gekürzt werden, wenn
+§ 103.42 1 Die Lohnfortzahlung kann gekürzt werden, wenn
 Kürzung
-Lohnforta. die Arbeitsunfähigkeit ganz oder teilweise auf Krankheiten oder der
-zahlung
+Lohna. die Arbeitsunfähigkeit ganz oder teilweise auf Krankheiten oder der
+fortzahlung
 Unfallfolgen zurückgeht, die beim Diensteintritt bereits bestanden
 haben,
 b. der Unfall oder eine Krankheit von der betroffenen Person absichtlich oder grobfahrlässig herbeigeführt worden oder die Folge einer
@@ -1613,24 +1619,24 @@ ausserberuflich bewusst eingegangenen, besonderen Gefährdung
 ist,
 c. ärztliche Zeugnisse nicht oder nicht rechtzeitig im Sinne von § 100
 eingereicht werden,
-d. der oder die Angestellte die zumutbare Mitwirkung im Rahmen
-der Fallbegleitung (Case Management) gemäss § 100 a verweigert,
+d. die oder der Angestellte die zumutbare Mitwirkung im Rahmen
+eines Case Managements gemäss § 100 a verweigert,
 e. die Durchführung einer vertrauensärztlichen Untersuchung verweigert oder verzögert wird.
 2 In solchen Fällen setzt die Direktion im Einvernehmen mit dem
-Personalamt oder das zuständige oberste kantonale Gericht den Lohn
-fest.
+Personalamt oder das zuständige oberste kantonale Gericht die Höhe
+der Lohnfortzahlung fest.
 
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 33
 
 177.111
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 3 Bei Nichtberufsunfällen, die wegen groben Selbstverschuldens
 oder durch Eingehen einer besonderen Gefährdung eingetreten sind,
-wird der Lohn in der Regel im gleichen Verhältnis gekürzt wie das Taggeld der obligatorischen Unfallversicherung.
+wird die Höhe der Lohnfortzahlung in der Regel im gleichen Verhältnis wie das Taggeld der obligatorischen Unfallversicherung gekürzt.
 
 Anrechnung
 a. Taggelder
@@ -1638,21 +1644,20 @@ a. Taggelder
 § 104. 1 Taggelder der Invalidenversicherung und der Militärversicherung während Dienstaussetzungen wegen Krankheit und Unfalls
 werden grundsätzlich auf den Lohn angerechnet.
 2 Taggelder der obligatorischen Unfallversicherung gehen an den
-Staat, soweit der Lohnanspruch höher ist. In dem Umfang, in dem sie
-den Lohn übersteigen, werden sie den Angestellten ausbezahlt.
+Kanton42, soweit der Lohnanspruch höher ist. In dem Umfang, in dem
+sie den Lohn übersteigen, werden sie den Angestellten ausbezahlt.
 
 b. Renten
 
 § 105. 1 Wird wegen Krankheit oder Unfalls eine Rente der obligatorischen Unfallversicherung, der Invalidenversicherung oder der
-Militärversicherung zugesprochen, hat der Staat das Recht, den Lohn,
-den er trotz fehlender oder eingeschränkter Arbeitsfähigkeit geleistet
-hat, bis zum Betrag der für die entsprechende Periode nachzuzahlenden Rente beim Versicherer zurückzufordern.
+Militärversicherung zugesprochen, hat der Kanton42 das Recht, den
+Lohn, den er trotz fehlender oder eingeschränkter Arbeitsfähigkeit
+geleistet hat, bis zum Betrag der für die entsprechende Periode nachzuzahlenden Rente beim Versicherer zurückzufordern.
 2 Im Falle künftiger Dienstaussetzungen wegen des Ereignisses, das
 zur Rente geführt hat, entscheidet die Direktion im Einvernehmen mit
 der Finanzdirektion oder das zuständige oberste kantonale Gericht
 über die Anrechnung auf den Lohn.
-3 Wurde die Rente vor Eintritt in den Staatsdienst zugesprochen,
-wird ihre Anrechnung bei der Anstellung geregelt.
+3 Wurde die Rente vor Eintritt in den Dienst des Kantons42 zugesprochen, wird ihre Anrechnung bei der Anstellung geregelt.
 4 Die Rente wird nicht angerechnet, soweit ihr Grund, namentlich
 herabgesetzte Leistungsfähigkeit oder Notwendigkeit häufiger Arztoder Therapiebesuche, bei der Festsetzung des Lohnes berücksichtigt
 wurde oder sich nicht auf das Arbeitsverhältnis auswirkt.
@@ -1661,7 +1666,7 @@ Ansprüche
 gegenüber
 Dritten
 
-§ 106. 1 Erkrankte oder verunfallte Angestellte haben Schadenersatzansprüche gegenüber Dritten bis zur Höhe des bezogenen Lohnes an den Staat abzutreten und bei der Geltendmachung solcher
+§ 106. 1 Erkrankte oder verunfallte Angestellte haben Schadenersatzansprüche gegenüber Dritten bis zur Höhe des bezogenen Lohnes an den Kanton42 abzutreten und bei der Geltendmachung solcher
 Ansprüche mitzuwirken.
 2 Im Falle der Weigerung kann der Lohn entsprechend gekürzt
 werden.
@@ -1673,7 +1678,7 @@ Gesundheitskontrolle
 
 34
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
 
@@ -1684,37 +1689,40 @@ wird den Angestellten während zwölf Monaten der volle Lohn ausgerichtet. Wiede
 für die Lohnzahlung nicht zusammengezählt.
 2 Vom dreizehnten Monat an wird der Lohn bis zur Wiederaufnahme der Arbeit oder bis zur Auflösung des Arbeitsverhältnisses
 wegen Invalidität auf 80% reduziert.
-3 Im Umfang der staatlichen Leistungen gehen Ansprüche der Angestellten gegen haftpflichtige Dritte auf den Staat über.
+3 Im Umfang der kantonalen42 Leistungen gehen Ansprüche der
+Angestellten gegen haftpflichtige Dritte auf den Kanton42 über.
 § 109. 1 Übersteigt der Bruttolohn den Höchstbetrag des in der Invalidität
-obligatorischen Unfallversicherung versicherten Verdienstes, richtet der und Tod
-Staat die vom UVG-Versicherer festgesetzte Invaliditäts- oder Hinterlassenenrente auch auf dem nicht versicherten Verdienst aus.
-2 Eine Komplementärrente der Versicherungskasse für das Staatspersonal4 wird auf die Leistungen gemäss Abs. 1 angerechnet.
+obligatorischen Unfallversicherung versicherten Verdienstes, richtet und Tod
+der Kanton42 die vom UVG-Versicherer festgesetzte Invaliditäts- oder
+Hinterlassenenrente auch auf dem nicht versicherten Verdienst aus.
+2 Eine Komplementärrente der Vorsorgeeinrichtung wird auf die
+Leistungen gemäss Abs. 1 angerechnet.42
 § 110. Bei Berufsunfällen von Angestellten und Mitgliedern von Nicht
 Behörden im Nebenamt, die nicht nach dem Bundesgesetz über die obligatorisch
-Unfallversicherung10 versichert sind, erbringt der Staat die dort vorge- versicherte
+Unfallversicherung10 versichert sind, erbringt der Kanton42 die dort vor- versicherte
 Personen
-sehenen Leistungen, wenn der Nebenerwerb beim Staat nicht durch
-die Unfallversicherung aufgrund des Haupterwerbs versichert ist.
+gesehenen Leistungen, wenn der Nebenerwerb beim Kanton42 nicht
+durch die Unfallversicherung aufgrund des Haupterwerbs versichert ist.
 
 E. Leistungen im Todesfall
-§ 111. 1 Im Todesfall wird der Lohn für den Sterbemonat weiter Bemessung
-ausgerichtet. Den Hinterbliebenen im Sinne der Bestimmungen über
-die Versicherungskasse für das Staatspersonal wird der Lohn auch für
-die beiden darauf folgenden Monate weiter ausgerichtet. Hätte ein
-befristetes Arbeitsverhältnis weniger lang gedauert, besteht der Anspruch in beiden Fällen nur bis zum Zeitpunkt der vorgesehenen Beendigung.30
-2 Für die Bemessung ist der volle Lohn, unabhängig von einer vorausgegangenen Kürzung, massgebend. Es besteht kein Anspruch auf Ausrichtung eines Dienstaltersgeschenkes.
+§ 111.42 1 Im Todesfall wird der Lohn für den Sterbemonat weiter Bemessung
+ausgerichtet. Den Hinterbliebenen im Sinne der Bestimmungen der
+Vorsorgeeinrichtung wird der Lohn auch für die beiden darauf folgenden Monate weiter ausgerichtet. Hätte ein befristetes Arbeitsverhältnis weniger lang gedauert, besteht der Anspruch in beiden Fällen nur
+bis zum Zeitpunkt der vorgesehenen Beendigung.
+2 Für die Bemessung ist der volle Lohn, unabhängig von einer
+vorausgegangenen Kürzung massgebend.
+3 Weitergehende Leistungen für Hinterbliebene von Angestellten,
+die nicht der Vorsorgeeinrichtung angehörten, sowie in anderen Sonderfällen werden im Einzelfall von der Direktion im Einvernehmen mit
+dem Personalamt und vom zuständigen obersten kantonalen Gericht
+festgelegt.
 
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 35
 
 177.111
 
-Vollzugsverordnung zum Personalgesetz
-
-3 Weiter gehende Leistungen für Hinterbliebene von Angestellten,
-die nicht der Versicherungskasse für das Staatspersonal4 angehört haben, sowie in andern Sonderfällen werden im Einzelfall von der Direktion im Einvernehmen mit dem Personalamt und vom zuständigen
-obersten kantonalen Gericht festgesetzt.
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 F. Militär-, Schutz- und Zivildienst
 Obligatorischer
@@ -1731,7 +1739,7 @@ freiwillig zur Leistung von Militärdienst oder Schutzdienst gemeldet
 haben.20
 3 Der Regierungsrat und die obersten kantonalen Gerichte regeln
 übereinstimmend die Voraussetzungen für die Rückforderung von
-Lohnleistungen in Fällen, in denen bei Auflösung des Arbeitsverhältnisses die gesamte Dauer der Abwesenheit wegen Militär-, Schutzoder Zivildienst die gesamte Dauer der Tätigkeit im Staatsdienst überschreitet.
+Lohnleistungen in Fällen, in denen bei Auflösung des Arbeitsverhältnisses die gesamte Dauer der Abwesenheit wegen Militär-, Schutzoder Zivildienst die gesamte Dauer der Tätigkeit im Dienst des Kantons42 überschreitet.
 
 Freiwilliger
 Militär- und
@@ -1760,9 +1768,10 @@ niedriger als die Entschädigung, wird der Betrag der Entschädigung
 ausbezahlt.
 2 Die Angestellten übergeben dem zuständigen Personaldienst die
 zur Geltendmachung des Erwerbsersatzes und von Unterstützungszulagen für Angehörige erforderlichen Unterlagen.
+
 36
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
 
@@ -1798,13 +1807,13 @@ festgesetzt.
 Sonntage fallen, werden nicht nachgewährt. Die gleiche Regelung gilt
 sinngemäss für Ämter, in denen am Samstag oder Sonntag voll oder
 teilweise gearbeitet wird.
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 37
 
 177.111
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 3 Teilzeitbeschäftigten wird unabhängig von der gewählten Regelarbeitszeit ein ihrem Beschäftigungsgrad entsprechender Anteil an
 Ruhetagen und Arbeitstagen mit reduzierter Sollzeit gewährt. Das
@@ -1852,7 +1861,7 @@ Arbeitszeitsaldo im Umfang von höchstens zwei Wochen-Sollzeiten
 übertragen werden.
 38
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
 
@@ -1893,13 +1902,13 @@ werden.
 Gründen möglich, gilt Arbeitsleistung gemäss Abs. 1 und 2 nicht als
 Überzeit.
 4 Als Überzeit gilt in jedem Fall die durch die Vorgesetzten angeordnete Beanspruchung an dienstfreien Tagen.
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 39
 
 177.111
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 5 Für Überzeit von mehr als 20 Stunden im Kalendermonat ist jedenfalls die Zustimmung der Direktion oder des zuständigen obersten
 kantonalen Gerichtes einzuholen. Die Direktionen können diese Befugnis auf ihre Ämter, Abteilungen und Betriebe übertragen.
@@ -1945,7 +1954,7 @@ bestehenden EDV-Infrastruktur.
 
 40
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
 
@@ -1984,13 +1993,13 @@ unfreiwilligen Arbeitsverhinderungen zusammen mit dem Lohn weiter ausgerichtet.
 dazu ermächtigten Ämter, Gerichte und das Notariatsinspektorat können bei besondern dienstlichen Verhältnissen für Angestellte Pikettdienst anordnen.
 2 Pikettdienst ist entweder Präsenzzeit am Arbeitsort oder Bereitschaft ausserhalb desselben.
 
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 41
 
 177.111
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 3 Pikettdienst gilt nicht als Arbeitszeit, wird jedoch mit Fr. 3.00 pro
 Stunde Präsenzdienst und mit Fr. 1.75 pro Stunde Bereitschaftsdienst
@@ -2017,10 +2026,8 @@ Verfahren
 bei sexueller
 Belästigung
 
-§ 135. 1 Der Staat sorgt durch geeignete präventive Massnahmen
-für den Schutz der Angestellten gegen sexuelle Belästigung und dafür,
-dass den Opfern sexueller Belästigungen keine weiteren Nachteile
-erwachsen.
+§ 135. 1 Der Kanton42 sorgt durch geeignete präventive Massnahmen für den Schutz der Angestellten gegen sexuelle Belästigung und
+dafür, dass den Opfern sexueller Belästigungen keine weiteren Nachteile erwachsen.
 2 Das Personalamt steht den von sexueller Belästigung betroffenen
 Personen als Anlaufstelle beratend und unterstützend zur Verfügung.
 Es kann mit der betroffenen Person und anderen Beteiligten, namentlich mit Vorgesetzten, Gespräche führen. Die obersten kantonalen
@@ -2039,7 +2046,7 @@ Verordnung eine zusätzliche Mitarbeiterbeurteilung vorschreiben.32
 
 42
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
 
@@ -2070,7 +2077,7 @@ Arbeitszeugnis
 3 Im Übrigen bestimmen die Direktionen oder die von ihnen ermächtigten Ämter die Zuständigkeiten. Mit dem Ausstellen von Arbeitszeugnissen können insbesondere die Personaldienste beauftragt werden.
 4 Für das Personal der Rechtspflege bestimmen die obersten kantonalen Gerichte die Zuständigkeiten.
 
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 43
 
@@ -2078,7 +2085,7 @@ Arbeitszeugnis
 Betriebliches
 Vorschlagswesen
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 § 140. Angestellten können für Vorschläge administrativer oder
 technischer Verbesserungen Prämien ausgerichtet werden. Der Regierungsrat und die obersten kantonalen Gerichte regeln das Verfahren
@@ -2120,7 +2127,7 @@ das Einholen einer Bewilligung verlangen.20
 
 44
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
 
@@ -2141,23 +2148,38 @@ Gericht oder das dazu ermächtigte Gericht oder Notariatsinspektorat.
 3 Die Angestellten können verpflichtet werden, einen angemessenen Teil der Nebeneinkünfte an die Staatskasse abzuliefern, wenn der
 vorgeschriebene Ausgleich von Arbeitszeit nicht oder nur teilweise
 möglich ist.
-§ 146. Zur Einleitung einer vertrauensärztlichen Untersuchung Vertrauensdurch die Versicherungskasse für das Staatspersonal4 ist die Direktion ärztliche
-oder das zuständige oberste kantonale Gericht zuständig. Die Gesund- Untersuchung
-heitsdirektion kann diese Befugnis auf ihre Betriebe übertragen.
-§ 147.20 1 Machen Angestellte bei Ausübung ihrer dienstlichen Erfindungen
-Tätigkeit eine Erfindung oder wirken sie daran mit, so steht die Erfin- und Urheberan
-dung im Eigentum des Kantons. Bei Computerprogrammen liegt das rechte
-Computerausschliessliche Verwendungsrecht beim Kanton. Die Direktion kann programmen
-den Angestellten die Auswertung oder das Verwendungsrecht überlassen.
+§ 146.42 1 Zuständig für die Einleitung von vertrauensärztlichen VertrauensUntersuchungen sind die Direktionen, die obersten kantonalen Ge- ärztliche
+richte oder die von ihnen ermächtigten Amtsstellen. Die Gesundheits- Untersuchung
+direktion kann diese Befugnis auf ihre Betriebe übertragen.
+2 Vorsorgerechtliche vertrauensärztliche Untersuchungen zur Prüfung einer Berufsinvalidität werden bei der Vorsorgeeinrichtung in
+Auftrag gegeben.
+3 Dienstrechtliche vertrauensärztliche Untersuchungen können
+jederzeit angeordnet werden:
+a. zur Prüfung der Arbeitsfähigkeit oder
+b. zur Durchführung eines Case Managements.
 
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 45
 
 177.111
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
+4 Die Finanzdirektion schliesst mit der Vorsorgeeinrichtung oder
+einer anderen geeigneten Einrichtung eine Leistungsvereinbarung über
+die Durchführung der vertrauensärztlichen Untersuchungen aus dienstrechtlichen Gründen ab. Darin werden insbesondere die Kosten, der
+Datenschutz, der Umgang mit sowie die Fristen für vertrauensärztliche
+Gutachten geregelt.
+
+Erfindungen
+und Urheberrechte an
+Computerprogrammen
+
+§ 147.20 1 Machen Angestellte bei Ausübung ihrer dienstlichen
+Tätigkeit eine Erfindung oder wirken sie daran mit, so steht die Erfindung im Eigentum des Kantons. Bei Computerprogrammen liegt das
+ausschliessliche Verwendungsrecht beim Kanton. Die Direktion kann
+den Angestellten die Auswertung oder das Verwendungsrecht überlassen.
 2 Angestellte, denen die Auswertung einer Erfindung oder die Verwendung eines Computerprogramms von erheblicher wirtschaftlicher
 oder technischer Bedeutung nicht überlassen wird, haben Anspruch auf
 eine angemessene Vergütung. Das Obligationenrecht gilt sinngemäss.
@@ -2184,6 +2206,13 @@ a. Allgemeines
 
 § 149. 1 Das Personalamt begutachtet alle Personalgeschäfte, die
 dem Regierungsrat zugewiesen oder von der Finanzdirektion zu genehmigen sind.
+
+46
+
+Vollzugsverordnung zum Personalgesetz (VVO)
+
+177.111
+
 2 Wo diese Verordnung im Einzelfall das Einvernehmen mit dem
 Personalamt vorsieht, wird das Geschäft diesem vorgängig zur Stellungnahme vorgelegt. Bei Uneinigkeit ist nach § 148 Abs. 2 vorzugehen.
 3 Das Personalamt verkehrt mit den Ämtern, namentlich mit den
@@ -2193,51 +2222,51 @@ erfordern, holt es von den Direktionen und Ämtern die notwendigen
 Informationen ein. Es nimmt Einsicht in die Verfügungen und in die
 Daten des zentralen Personalinformationssystems.
 
-46
-
-Vollzugsverordnung zum Personalgesetz
-
-177.111
-
 § 150. Das Personalamt
 b. Aufgaben
-a. erarbeitet und begutachtet rechtsetzende Erlasse, Richtlinien und im Einzelnen
-Weisungen und bearbeitet grundsätzliche Fragen und Massnahmen
-im Personalwesen,
+erarbeitet und begutachtet rechtsetzende Erlasse, Richtlinien und im Einzelnen
+Weisungen und bearbeitet grundsätzliche Fragen und Massnahmen im Personalwesen,
 b. stellt die Auslegung und Anwendung des Personalrechts und der
 Lohnordnung der Gesamtverwaltung nach rechtsgleichen und wirtschaftlichen Grundsätzen sicher, namentlich durch die Koordination der Praxis zwischen den Direktionen und die Abgabe von
 Empfehlungen,
-c. koordiniert zusammen mit der Finanzverwaltung die Budgetierung
-und Rechnungslegung des Personalaufwandes und erstellt die
-Personal- und Lohnstatistik,
-d. betreibt das zentrale Personalinformationssystem sowie die zentrale Lohnverarbeitung und koordiniert die Tätigkeit der dezentralen Zahlstellen,
+c. koordiniert zusammen mit der Finanzverwaltung die Budgetierung und Rechnungslegung des Personalaufwandes und erstellt
+die Personal- und Lohnstatistik,
+d.42 ist zuständig für das zentrale Personalmanagement- und Lohnadministrationssystem sowie die zentrale Lohnverarbeitung, koordiniert die Tätigkeit der dezentralen Zahlstellen und erlässt die
+notwendigen Weisungen,
 e. plant und entwickelt in Zusammenarbeit mit weiteren Fachstellen
-organisatorische, administrative und technische Hilfsmittel für die
-Personalführung,
-f. begutachtet Fragen aus einzelnen Arbeitsverhältnissen und wird
-zum Mitbericht eingeladen in personalrechtlichen Rekursverfahren
-der Direktionen und vor dem Regierungsrat sowie in Beschwerdeund Klageverfahren vor Gericht,
+organisatorische, administrative und technische Hilfsmittel für
+die Personalführung,
+f.
+begutachtet Fragen aus einzelnen Arbeitsverhältnissen und wird
+zum Mitbericht eingeladen in personalrechtlichen Rekursverfahren der Direktionen und vor dem Regierungsrat sowie in Beschwerde- und Klageverfahren vor Gericht,
+42
 g. plant und organisiert die zentrale Aus- und Weiterbildung, führt
 die Schulungsmassnahmen durch und ist verantwortlich für die
-Ausbildung der kaufmännischen und der Bürolehrlinge der Zentral- und der Bezirksverwaltung,
+Ausbildung der kaufmännischen Lernenden und der Informatiklernenden der Zentral- und Bezirksverwaltung,
 h. sorgt für die angemessene Information und Instruktion der Dienststellen und des Personals über personelle Angelegenheiten und
 leistet Öffentlichkeitsarbeit,
-i. berät im Einvernehmen mit den beteiligten Direktionen die Ämter
-und das Personal in personellen Angelegenheiten sowie in Versetzungs- und Wiedereingliederungsfällen, plant und koordiniert die
-Personalbetreuung,
-k. erledigt weitere ihm zugewiesene Aufgaben im Personalbereich.
-§ 151. 1 Planung und Steuerung der Personalpolitik der Verwal- Personaltung erfolgen durch das Personalcontrolling. Das Personalamt und die controlling
-Direktionen erheben dazu Kennzahlen.
-2 Das Personalamt wertet die Kennzahlen zuhanden des Regierungsrates aus, erstattet diesem regelmässig Bericht und schlägt Massnahmen vor.
+a.
 
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 47
 
 177.111
+i.
 
-Vollzugsverordnung zum Personalgesetz
+k.
 
+Vollzugsverordnung zum Personalgesetz (VVO)
+
+berät im Einvernehmen mit den beteiligten Direktionen die Ämter und das Personal in personellen Angelegenheiten sowie in
+Versetzungs- und Wiedereingliederungsfällen, plant und koordiniert die Personalbetreuung,
+erledigt weitere ihm zugewiesene Aufgaben im Personalbereich.
+
+Personalcontrolling
+
+§ 151. 1 Planung und Steuerung der Personalpolitik der Verwaltung erfolgen durch das Personalcontrolling. Das Personalamt und die
+Direktionen erheben dazu Kennzahlen.
+2 Das Personalamt wertet die Kennzahlen zuhanden des Regierungsrates aus, erstattet diesem regelmässig Bericht und schlägt Massnahmen vor.
 3 Der Regierungsrat regelt die Einzelheiten und legt insbesondere
 die Kennzahlen fest, welche durch die Direktionen zu erheben und an
 das Personalamt weiterzuleiten sind.
@@ -2264,24 +2293,21 @@ Direktion,
 d. stellt die Verbindung sicher zwischen der Direktion und dem Personalamt.
 3 Die Direktionen errichten nach Massgabe der Bedürfnisse Personaldienste in ihren Ämtern.
 
-X. Besondere Bestimmungen für einzelne Personalgruppen
-A. Klinisch tätige Assistenz-, Ober- sowie Spitalärztinnen und -ärzte14
-Arbeitszeit,
-Präsenzzeit
-
-§ 153. Der Regierungsrat regelt die Höchstarbeitszeit, die maximale Präsenzzeit sowie die Kompensationsansprüche.
-
-Versicherungen
-
-§ 154.14 Für die klinisch tätigen Assistenz-, Ober- sowie Spitalärztinnen und -ärzte bleiben besondere Regelungen der Finanzdirektion
-im Einvernehmen mit den vorgesetzten Direktionen hinsichtlich des
-Verhältnisses zur Versicherungskasse für das Staatspersonal4 vorbehalten.
-
 48
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
+
+X. Besondere Bestimmungen für einzelne Personalgruppen
+A. Klinisch tätige Assistenz-, Ober- sowie Spitalärztinnen und -ärzte14
+§ 153. Der Regierungsrat regelt die Höchstarbeitszeit, die maxi- Arbeitszeit,
+Präsenzzeit
+male Präsenzzeit sowie die Kompensationsansprüche.
+§ 154.42 Für die klinisch tätigen Assistenz-, Ober- sowie Spitalärz- Versicherungen
+tinnen und -ärzte bleiben besondere Regelungen der Finanzdirektion
+im Einvernehmen mit den zuständigen Direktionen hinsichtlich des
+Verhältnisses zur Vorsorgeeinrichtung vorbehalten.
 
 B. Betriebsangestellte
 § 155. Die zuständigen Direktionen legen mit Zustimmung der Betriebsangestellte
@@ -2304,30 +2330,37 @@ vom Amt für Landschaft und Natur festgelegte Entschädigung ausgerichtet.
 2 Das Amt für Landschaft und Natur regelt die tägliche Arbeitszeit.
 Bei Akkordarbeit darf die Arbeitszeit 50 Stunden in der Woche und
 2184 Stunden im Jahrestotal nicht überschreiten.
-§ 157.20 Die wöchentliche Arbeitszeit der landwirtschaftlichen Landwirtschaftliche Angestellte
-Angestellten beträgt im Jahresdurchschnitt höchstens 48 Stunden.
-§ 158. Die zuständigen Direktionen regeln mit Zustimmung der BetriebsFinanzdirektion die Vergütung für Angestellte, die vorübergehend an angestellte
-ZentralArbeitsplätzen mit besonders schwerer oder schmutziger Arbeit oder der
-wäscherei und
-solchen mit besonders starker Hitzeeinwirkung beschäftigt sind.
-des Wäschereibetriebes der
-Strafanstalt
 
-§ 159. 1 Das Hausdienstpersonal für die Gebäude und Räume der Hausdienst
-Zentralverwaltung sowie auch der allenfalls im Auftragsverhältnis
-vom Hochbauamt betreuten Objekte ist der Hausdienstorganisation
-des Hochbauamtes unterstellt. Das Hausdienstpersonal für alle Gebäude und Räume ausserhalb der Zentralverwaltung ist den von den
-zuständigen Direktionen beziehungsweise Organen der Rechtspflege
-bezeichneten Vorgesetzten der betreffenden Dienststelle unterstellt.
-
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 49
 
 177.111
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
+Landwirtschaftliche Angestellte
+
+§ 157.20 Die wöchentliche Arbeitszeit der landwirtschaftlichen
+Angestellten beträgt im Jahresdurchschnitt höchstens 48 Stunden.
+
+Betriebsangestellte
+des Wäschereibetriebs der
+Strafanstalt
+
+§ 158.42 Die zuständige Direktion regelt mit Zustimmung der
+Finanzdirektion die Vergütung für Angestellte, die vorübergehend an
+Arbeitsplätzen mit besonders schwerer oder schmutziger Arbeit oder
+solchen mit besonders starker Hitzeeinwirkung beschäftigt sind.
+
+Hausdienst
+
+§ 159. 1 Das Hausdienstpersonal für die Gebäude und Räume der
+Zentralverwaltung sowie auch der allenfalls im Auftragsverhältnis
+vom Hochbauamt betreuten Objekte ist der Hausdienstorganisation
+des Hochbauamtes unterstellt. Das Hausdienstpersonal für alle Gebäude und Räume ausserhalb der Zentralverwaltung ist den von den
+zuständigen Direktionen beziehungsweise Organen der Rechtspflege
+bezeichneten Vorgesetzten der betreffenden Dienststelle unterstellt.
 2 Befinden sich Dienststellen aus verschiedenen Zuständigkeitsbereichen in enger Nachbarschaft, ist der Reinigungsdienst innerhalb
 eines Gebäudes oder Gebäudekomplexes von derjenigen Stelle zu betreuen, der die Hausvorstandsaufgabe obliegt oder welche die grösste
 Reinigungsfläche aufweist.
@@ -2336,18 +2369,35 @@ Zulage als
 Gruppenführerin oder
 Gruppenführer
 
-§ 160. Betriebsangestellten der Ämter der Baudirektion und der
-Volkswirtschaftsdirektion sowie der Zentralwäscherei und des Wäschereibetriebs der Strafanstalt wird eine Zulage von Fr. 2.50 in der
-Stunde ausgerichtet, wenn sie vorübergehend als Vorarbeiterin oder
-Vorarbeiter einer Gruppe von in der Regel mindestens drei Mitarbeiterinnen oder Mitarbeitern tätig sind.
+§ 160.42 Betriebsangestellten der Ämter der Baudirektion und
+der Volkswirtschaftsdirektion sowie des Wäschereibetriebs der Strafanstalt wird eine Zulage von Fr. 2.75 in der Stunde ausgerichtet, wenn
+sie vorübergehend als Vorarbeiterin oder Vorarbeiter einer Gruppe
+von in der Regel mindestens drei Mitarbeiterinnen oder Mitarbeitern
+tätig sind.
 
 C. Besondere Arbeitsverhältnisse
+Wiederanstellung nach Erreichen der Altersgrenze
+
+§ 160 a.41 1 Angestellte können nach Erreichen der Altersgrenze
+gemäss § 24 c des Personalgesetzes2 für längstens ein Jahr befristet wiederangestellt werden, wenn die dienstlichen Verhältnisse es erfordern.
+In begründeten Fällen kann die befristete Anstellung jeweils um ein
+Jahr verlängert werden.
+2 Anstellung und Verlängerung bedürfen der Zustimmung der
+Direktion oder des zuständigen obersten kantonalen Gerichts.
+
 Aushilfen
 
 § 161. 1 Aushilfen sind Angestellte, die ausserhalb des Stellenplans
 befristet für längstens zwölf Monate angestellt werden. Aushilfen als
 Ersatz für arbeitsunfähige Angestellte können bis längstens zwei Jahre
 angestellt werden.24
+
+50
+
+Vollzugsverordnung zum Personalgesetz (VVO)
+
+177.111
+
 2 Die Direktionen, die obersten kantonalen Gerichte oder die von
 ihnen ermächtigten Amtsstellen können im Rahmen des Budgets
 Aushilfen anstellen.32
@@ -2355,79 +2405,70 @@ Aushilfen anstellen.32
 4 Der Lohn wird gemäss einer Lohnklasse des Einreihungsplans
 festgelegt.
 
-Praktikantinnen
-und
+§ 162. 1 Die Direktionen und die von ihnen ermächtigten Ämter Praktikantinnen
+können im Rahmen des Voranschlags Praktikantinnen und Praktikan- und
 Praktikanten,
+ten sowie Auditorinnen und Auditoren anstellen.
 Auditorinnen
-und Auditoren
-
-§ 162. 1 Die Direktionen und die von ihnen ermächtigten Ämter
-können im Rahmen des Voranschlags Praktikantinnen und Praktikanten sowie Auditorinnen und Auditoren anstellen.
-2 Für deren Arbeitsverhältnis gilt diese Verordnung, soweit der Regierungsrat keine besondern Vorschriften erlässt. Er regelt die Entlöhnung mit besondern Richtlinien.
+2 Für deren Arbeitsverhältnis gilt diese Verordnung, soweit der Re- und Auditoren
+gierungsrat keine besondern Vorschriften erlässt. Er regelt die Entlöhnung mit besondern Richtlinien.
 3 Die Anstellung und Entlöhnung von Auditorinnen und Auditoren
 der Rechtspflege wird durch übereinstimmende Vorschriften der obersten kantonalen Gerichte im Einvernehmen mit der Finanzdirektion
 geregelt.
-
-Lehrlinge
-
-§ 163. 1 Lehrstellen nach der Bundesgesetzgebung über die Berufsbildung9 sowie solche für die Berufe der Gesundheitspflege werden
-mit dem Stellenplan festgesetzt.
-
-50
-
-Vollzugsverordnung zum Personalgesetz
-
-177.111
-
-2 Die Löhne für Lehrlinge nach der Bundesgesetzgebung über die
-Berufsbildung9 werden von der Finanzdirektion und von den obersten
+§ 163.42 1 Lehrstellen nach der Bundesgesetzgebung über die Be- Lernende
+rufsbildung9 sowie solche für die Berufe der Gesundheitspflege werden mit dem Stellenplan festgesetzt.
+2 Die Löhne der Lernenden nach der Bundesgesetzgebung über die
+Berufsbildung werden von der Finanzdirektion und von den obersten
 kantonalen Gerichten im Einvernehmen mit der Finanzdirektion im
-Rahmen ortsüblicher Ansätze festgesetzt. Die Löhne für die Lehrlinge
-der Berufe der Gesundheitspflege werden von der Gesundheitsdirektion im Einvernehmen mit der Finanzdirektion festgelegt.
-3 Kaufmännische und Bürolehrlinge der Zentral- und Bezirksverwaltung werden vom Personalamt angestellt, andere Lehrlinge nach
-Abs. 2 Satz 1 vom zuständigen Amt. Die Anstellung von Lehrlingen
-der Rechtspflege erfolgt durch die obersten kantonalen Gerichte, die
-Gerichte und die Notariate.
+Rahmen ortsüblicher Ansätze festgesetzt. Die Löhne der Lernenden
+der Berufe der Gesundheitspflege werden von der Gesundheitsdirektion im Einvernehmen mit der Finanzdirektion festgesetzt.
+3 Kaufmännische Lernende und Informatiklernende der Zentralund Bezirksverwaltung werden vom Personalamt angestellt, andere
+Lernende nach Abs. 2 Satz 1 vom zuständigen Amt. Die Anstellung
+von Lernenden der Rechtspflege erfolgt durch die obersten kantonalen Gerichte, die Gerichte und die Notariate.
 4 Der Lehrvertrag untersteht dem öffentlichen Recht, vorbehältlich
 der zwingenden Bestimmungen des Schweizerischen Obligationenrechts8.
 
-XI. Übergangs- und Schlussbestimmungen
-§ 164. 1 Die Ämter und Gerichte übergeben den Angestellten das Abgabe von
-Personalgesetz2 und die massgebenden Verordnungen oder eine gleich- Gesetz und
-wertige Übersicht bei Beginn des Arbeitsverhältnisses und informie- Verordnungen
-ren über Änderungen.
-2 Die Angestellten haben Anspruch auf kostenlosen Bezug von
-neuen Ausgaben und Nachträgen der Verordnungen. Sie beziehen diese
-bei der für sie zuständigen Personaldienststelle.
-§ 165. Soweit diese Verordnung nicht ausdrücklich etwas anderes Tage, Wochen,
-Monate
-bestimmt, gelten für die Berechnung von Ansprüchen
-1
-a. als Arbeitstage die Arbeitstage der massgebenden 5-, 5 /2- oder 6Tage-Woche,
-b. als Wochen oder Monate volle Wochen zu sieben Tagen oder volle
-tatsächliche Kalendermonate.
-§ 166. Bei der Erteilung jeder Bewilligung wird deren Gültig- Dauer von
-Bewilligungen
-keitsdauer bestimmt.
-§ 167. Arbeitsverhältnisse, die bei der staatlichen Zentral- und Berechnung
-Bezirksverwaltung, einschliesslich Universität und Fachhochschulen, der Dienstjahre
-den Gerichten und Notariaten vor dem Inkrafttreten dieser Verordnung Bestand hatten, werden ungeachtet des Beschäftigungsgrades für
-die Berechnung der Dienstjahre mit berücksichtigt.
-
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 51
 
 177.111
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)
 
-Anpassung
-von Personaldossiers
+XI. Übergangs- und Schlussbestimmungen
+Abgabe von
+Gesetz und
+Verordnungen
 
-§ 168. Die Anpassung der bestehenden Personaldossiers an die
-Bestimmungen gemäss § 22 soll innert einer Legislaturperiode nach
-Inkrafttreten dieser Verordnung erfolgen.
+§ 164. 1 Die Ämter und Gerichte übergeben den Angestellten das
+Personalgesetz2 und die massgebenden Verordnungen oder eine gleichwertige Übersicht bei Beginn des Arbeitsverhältnisses und informieren über Änderungen.
+2 Die Angestellten haben Anspruch auf kostenlosen Bezug von
+neuen Ausgaben und Nachträgen der Verordnungen. Sie beziehen diese
+bei der für sie zuständigen Personaldienststelle.
+
+Tage, Wochen,
+Monate
+
+§ 165. Soweit diese Verordnung nicht ausdrücklich etwas anderes
+bestimmt, gelten für die Berechnung von Ansprüchen
+a. als Arbeitstage die Arbeitstage der massgebenden 5-, 51/2- oder 6Tage-Woche,
+b. als Wochen oder Monate volle Wochen zu sieben Tagen oder volle
+tatsächliche Kalendermonate.
+
+Dauer von
+Bewilligungen
+
+§ 166. Bei der Erteilung jeder Bewilligung wird deren Gültigkeitsdauer bestimmt.
+
+Berechnung
+der Dienstjahre
+
+§ 167. Arbeitsverhältnisse, die bei der kantonalen42 Zentral- und
+Bezirksverwaltung, einschliesslich Universität und Fachhochschulen,
+den Gerichten und Notariaten vor dem Inkrafttreten dieser Verordnung Bestand hatten, werden ungeachtet des Beschäftigungsgrades für
+die Berechnung der Dienstjahre mit berücksichtigt.
+§ 168.43
 
 Inkrafttreten;
 Aufhebung bisherigen Rechts
@@ -2444,12 +2485,22 @@ nicht widersprechen.
 OS 55, 249.
 LS 177.10.
 3 LS 177.11.
-4 LS 177.21.
+4 Obsolet.
 5 Aufgehoben; OS 48, 389.
 6 LS 432.11; heute: LS 170.6.
 7 LS 432.111; heute: LS 170.61.
-8 SR 220.
-9 SR 412.10.
+2
+
+52
+
+Vollzugsverordnung zum Personalgesetz (VVO)
+
+177.111
+
+8
+
+SR 220.
+SR 412.10.
 10 SR 832.20.
 11 Text siehe OS 55, 296.
 12 Fassung gemäss RRB vom 16. Mai 2001 (OS 56, 607). In Kraft seit 1. Juli 2001.
@@ -2466,17 +2517,7 @@ LS 177.10.
 2005.
 19 Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 451). In Kraft seit
 1. Januar 2005.
-2
-
-52
-
-Vollzugsverordnung zum Personalgesetz
-
-177.111
-
-20
-
-Fassung gemäss RRB vom 6. Dezember 2005 (OS 60, 520; ABl 2005, 1550). In
+20 Fassung gemäss RRB vom 6. Dezember 2005 (OS 60, 520; ABl 2005, 1550). In
 Kraft seit 1. Januar 2006.
 21 Aufgehoben durch RRB vom 6. Dezember 2005 (OS 60, 520; ABl 2005, 1550).
 In Kraft seit 1. Januar 2006.
@@ -2502,7 +2543,18 @@ Kraft seit 1. Januar 2009.
 In Kraft seit 1. Januar 2009.
 32 Fassung gemäss RRB vom 17. Juni 2009 (OS 65, 103; ABl 2010, 106). In Kraft
 seit 1. Januar 2010.
-33 Fassung gemäss RRB vom 2. Dezember 2009 (OS 65, 1; ABl 2009, 2421). In
+9
+
+1. 4. 17 - 96
+
+53
+
+177.111
+33
+
+Vollzugsverordnung zum Personalgesetz (VVO)
+
+Fassung gemäss RRB vom 2. Dezember 2009 (OS 65, 1; ABl 2009, 2421). In
 Kraft seit 1. Juli 2010.
 34 Fassung gemäss Berichtigung vom 12. März 2010 (OS 65, 155). In Kraft seit
 1. Juli 2010.
@@ -2518,13 +2570,17 @@ In Kraft seit 1. Januar 2015.
 Kraft seit 1. Januar 2016.
 40 Fassung gemäss RRB vom 7. Juni 2016 (OS 71, 369; ABl 2016-06-24). In Kraft
 seit 1. Januar 2017.
-1. 1. 17 - 95
+41 Eingefügt durch RRB vom 23. November 2016 (OS 72, 32; ABl 2016-12-09).
+In Kraft seit 1. März 2017.
+42 Fassung gemäss RRB vom 23. November 2016 (OS 72, 32; ABl 2016-12-09).
+In Kraft seit 1. März 2017.
+43 Aufgehoben durch RRB vom 23. November 2016 (OS 72, 32; ABl 2016-1209). In Kraft seit 1. März 2017.
 
-53
+54
+
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
-
-Vollzugsverordnung zum Personalgesetz
 
 Anhang 1: Einreihungsplan
 Klasse 1
@@ -2562,11 +2618,13 @@ Technische/r Angestellte/r
 Tierpflegergehilfe/-gehilfin
 Waldarbeiter/in
 
-54
+1. 4. 17 - 96
 
-Vollzugsverordnung zum Personalgesetz
+55
 
 177.111
+
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 Klasse 733
 Betriebsangestellte/r
@@ -2607,13 +2665,11 @@ Verwaltungsangestellte/r
 Waldarbeiter/in
 Weibel/in
 
-1. 1. 17 - 95
+56
 
-55
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
-
-Vollzugsverordnung zum Personalgesetz
 
 Klasse 933
 Chauffeur/Chauffeuse
@@ -2658,11 +2714,13 @@ Koch/Köchin
 Laborant/in
 Landwirtschaftliche/r Angestellte/r
 Magazinchef/in
-56
+1. 4. 17 - 96
 
-Vollzugsverordnung zum Personalgesetz
+57
 
 177.111
+
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 Medizinisch-Technische/r Assistent/in
 Notariatssekretär/in
@@ -2704,13 +2762,11 @@ Tierpfleger/in
 Verwaltungssekretär/in
 Weibel/in
 
-1. 1. 17 - 95
+58
 
-57
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
-
-Vollzugsverordnung zum Personalgesetz
 
 Klasse 1233
 Aufseher/in
@@ -2755,11 +2811,13 @@ Fachfrau/-mann Gesundheit mbA
 Forstwart/in mbA
 Gruppenchef/in
 Handwerkermeister/in
-58
+1. 4. 17 - 96
 
-Vollzugsverordnung zum Personalgesetz
+59
 
 177.111
+
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 Hausmeister/in
 Hauswirtschaftliche/r Betriebsleiter/in
@@ -2804,13 +2862,11 @@ Hauswirtschaftliche/r Betriebsleiter/in
 Hebamme
 Informatiker/in mbA
 Instruktor/in des Zivilschutzes
-1. 1. 17 - 95
+60
 
-59
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
-
-Vollzugsverordnung zum Personalgesetz
 
 Koch/Köchin mbA
 Laborant/in mbA
@@ -2855,11 +2911,13 @@ Hauswirtschaftliche/r Betriebsleiter/in
 Hebamme
 Hebamme mbA
 Informatiker/in mbA
-60
+1. 4. 17 - 96
 
-Vollzugsverordnung zum Personalgesetz
+61
 
 177.111
+
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 Instruktor/in des Zivilschutzes
 Koch/Köchin mbA
@@ -2904,13 +2962,11 @@ Fachfrau/-mann für medizinisch-technische Radiologie HF mbA
 Fachfrau/-mann Operationstechnik HF mbA
 Hauswirtschaftliche/r Betriebsleiter/in mbA
 Hebamme mbA
-1. 1. 17 - 95
+62
 
-61
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
-
-Vollzugsverordnung zum Personalgesetz
 
 Hebamme/Geburtshelfer FH
 Informatikspezialist/in
@@ -2957,11 +3013,13 @@ Verwaltungssekretär/in mbA
 Wachtmeister des Polizeikorps
 Werkstattchef/in
 Wissenschaftliche/r Mitarbeiter/in
-62
+1. 4. 17 - 96
 
-Vollzugsverordnung zum Personalgesetz
+63
 
 177.111
+
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 Klasse 1733, 36, 39
 Adjunkt/in
@@ -3007,13 +3065,11 @@ Rechnungssekretär/in
 Revisor/in
 Sektorleiter/in
 Sozialarbeiter/in
-1. 1. 17 - 95
+64
 
-63
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
-
-Vollzugsverordnung zum Personalgesetz
 
 Sozialpädagoge/-pädagogin FH mbA
 Sozialpädagoge/-pädagogin HF mbA
@@ -3058,11 +3114,13 @@ Logopäde/-pädin
 Notariatsassistent/in
 Notar/-Stellvertreter/in
 Organisator/in
-64
+1. 4. 17 - 96
 
-Vollzugsverordnung zum Personalgesetz
+65
 
 177.111
+
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 Personalbereichsleiter/in
 Pflegeexperte/-in
@@ -3107,13 +3165,11 @@ Leiter/in Gebärabteilung
 Leiter/in Labor
 Leiter/in medizinisch-technische Radiologie
 Leiter/in Operationstechnik
-1. 1. 17 - 95
+66
 
-65
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
-
-Vollzugsverordnung zum Personalgesetz
 
 Leiter/in Therapie
 Logopäde/-pädin
@@ -3158,11 +3214,13 @@ Leiter/in des Pflegedienstes
 Leiter/in Gebärabteilung
 Leiter/in Labor
 Leiter/in medizinisch-technische Radiologie
-66
+1. 4. 17 - 96
 
-Vollzugsverordnung zum Personalgesetz
+67
 
 177.111
+
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 Leiter/in Therapie
 Notar/-Stellvertreter/in
@@ -3207,13 +3265,11 @@ Leiter/in medizinisch-technische Radiologie
 Leiter/in Therapie
 Leutnant des Polizeikorps
 Notar/in-Stellvertreter/in
-1. 1. 17 - 95
+68
 
-67
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
-
-Vollzugsverordnung zum Personalgesetz
 
 Oberarzt/-ärztin
 Oberassistent/in
@@ -3256,11 +3312,13 @@ Wissenschaftliche/r Abteilungsleiter/in
 Wissenschaftliche/r Bibliothekar/in mbA
 Wissenschaftliche/r Mitarbeiter/in mbA
 
-68
+1. 4. 17 - 96
 
-Vollzugsverordnung zum Personalgesetz
+69
 
 177.111
+
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 Klasse 2333, 36, 39
 Abteilungschef/in
@@ -3305,13 +3363,11 @@ Richter/in am Steuerrekursgericht
 Staatsanwalt/-anwältin
 Statthalter/in
 Stellvertretende/r Kanzleichef/in des Baurekursgerichts
-1. 1. 17 - 95
+70
 
-69
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 177.111
-
-Vollzugsverordnung zum Personalgesetz
 
 Klasse 2533, 36, 39
 Amtschef/in
@@ -3355,11 +3411,13 @@ Präsident/in des Steuerrekursgerichts
 Stellvertreter/in des/der Staatsschreibers/-schreiberin
 Verwaltungsdirektor/in
 
-70
+1. 4. 17 - 96
 
-Vollzugsverordnung zum Personalgesetz
+71
 
 177.111
+
+Vollzugsverordnung zum Personalgesetz (VVO)
 
 Klasse 28
 Amtschef/in
@@ -3374,9 +3432,9 @@ Kommandant/in (Oberst) des Polizeikorps
 Leitende/r Oberstaatsanwalt/-anwältin
 Staatsschreiber/in
 
-1. 1. 17 - 95
+72
 
-71
+1. 4. 17 - 96
 
 Lohnstufe 29
 Lohnstufe 28
@@ -3851,11 +3909,11 @@ Anhang 2:37
 65 504 69 199 73 290
 63 185 66 746 70 690
 
+Vollzugsverordnung zum Personalgesetz (VVO)
+
 177.111
 
-72
-
-Vollzugsverordnung zum Personalgesetz
+73
 
 Lohnstufe 29
 Lohnstufe 28
@@ -3953,10 +4011,8 @@ Lohnklasse
 
 Beträge der Lohnklassen
 
-Vollzugsverordnung zum Personalgesetz
-
-1. 1. 17 - 95
-
 177.111
 
-73
+74
+
+Vollzugsverordnung zum Personalgesetz (VVO)
