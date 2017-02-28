@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "539c"
 title: "Statut der Universität Luzern"
 lang: "de"
-version: "2014-11-30"
-source: "https://www.lexfind.ch/tolv/52753/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/52755/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9909"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 539c
 Statut
 der Universität Luzern
-vom 12. Dezember 2001 (Stand 30. November 2014)
+vom 12. Dezember 2001 (Stand 1. März 2017)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1d des Universitätsgesetzes vom 17. Januar 2000 1,
@@ -244,14 +244,65 @@ erstattet Bericht an den Universitätsrat, kann für bestimmte Aufgaben Delegier
 bezeichnen und erledigt alle gesamtuniversitären Geschäfte, soweit die Universitätsgesetzgebung keine anderen Zuständigkeiten vorsieht,
 t. * kann nach Voranmeldung an Sitzungen der Fakultäten und ihrer Organisationseinheiten sowie von Kommissionen teilnehmen.
 3
-Die Rektorin oder der Rektor beantragt nach Anhören des Senats beim Universitätsrat
-zur Unterstützung bei den ihr oder ihm übertragenen Aufgaben die Wahl von zwei bis
-vier Prorektorinnen und Prorektoren. Sie oder er kann ihnen Aufgaben zur selbständigen
-Erledigung übertragen. Deren Amtsdauer beträgt zwei bis vier Jahre. Wiederwahl ist
-möglich. *
+Prorektorinnen und Prorektoren werden vom Universitätsrat auf Antrag der Rektorin
+oder des Rektors gewählt, nachdem sie oder er dazu den Senat angehört hat. *
 4
 
-Die Rektorin oder der Rektor regelt ihre beziehungsweise seine Stellvertretung.
+Prorektorinnen und Prorektoren sind Mitglieder der Universitätsleitung. *
+
+5
+
+Sie sind verantwortlich für die ihnen zugewiesenen Einrichtungen, Kommissionen und
+Arbeitsgruppen.
+Es bestehen folgende Zuständigkeiten: *
+a.
+Prorektorat Forschung: Forschungskommissionen, Forschungsförderung, Graduiertenakademie, Forschungsschwerpunkte,
+b.
+Prorektorat Lehre und Internationale Beziehungen: Lehrkommission, Zentrum
+Lehre, Studiendienste, International Relations Office,
+c.
+Prorektorat Universitätsentwicklung: Gleichstellungskommission und Chancengleichheit, Fundraising, Universitätsverein, Alumni-Organisationen.
+6
+Die Rektorin oder der Rektor regelt ihre beziehungsweise seine Stellvertretung. *
+
+§ 12a *
+
+Universitätsleitung
+Die Universitätsleitung umfasst die Rektorin oder den Rektor und die Leitungspersonen der Stabs- und Diensteinrichtungen:
+a.
+die Prorektorinnen und Prorektoren,
+b.
+die Verwaltungsdirektorin oder den Verwaltungsdirektor,
+c.
+die Generalsekretärin oder den Generalsekretär.
+2
+Die Mitglieder der Universitätsleitung
+a.
+erarbeiten Entscheidungsgrundlagen zuhanden der Rektorin oder des Rektors,
+b.
+unterstützen die Rektorin oder den Rektor in der Erfüllung ihrer oder seiner Aufgaben,
+c.
+leiten die ihnen unterstellten Einrichtungen,
+d.
+repräsentieren eine kohärente Auffassung über das Selbstverständnis und die Ausrichtung der Universität nach innen und aussen,
+e.
+erfüllen weitere Aufgaben.
+1
+
+§ 12b *
+
+Erweiterte Universitätsleitung
+Die erweiterte Universitätsleitung umfasst die Universitätsleitung gemäss § 12a, die
+Dekaninnen und Dekane sowie Leitungspersonen der direkt unterstellten Departemente.
+1
+
+2
+
+Die Rektorin oder der Rektor beruft die erweiterte Universitätsleitung ein, um Informationsflüsse in alle Richtungen sicherzustellen und jene Instanzen in Entscheidungsprozesse einzubeziehen, welche die Beschlüsse später umsetzen werden.
+
+6
+
+Nr. 539c
 
 § 13
 1
@@ -297,10 +348,6 @@ Der Senat versammelt sich auf Anordnung der Rektorin oder des Rektors oder auf V
 
 Der Senat erlässt ein Organisationsreglement.
 
-6
-
-Nr. 539c
-
 § 14
 
 Verwaltungsdirektorin oder Verwaltungsdirektor
@@ -311,6 +358,11 @@ Der Universitätsrat wählt auf Antrag der Rektorin oder des Rektors eine Verwal
 
 Die Verwaltungsdirektorin oder der Verwaltungsdirektor ist der Rektorin oder dem
 Rektor unterstellt und unterstützt sie oder ihn in der betrieblichen Leitung der Universität Luzern.
+
+Nr. 539c
+
+7
+
 3
 
 Sie oder er trägt die Verantwortung für das Finanz- und Rechnungswesen, das Personalmanagement, die Öffentlichkeitsarbeit, das Marketing, die Infrastruktur und das Beschaffungswesen der Universität Luzern. Insbesondere *
@@ -333,38 +385,29 @@ Die Rektorin oder der Rektor kann der Verwaltungsdirektorin oder dem Verwaltungs
 
 § 14a *
 
-Akademische Direktorin oder akademischer Direktor
-Der Universitätsrat wählt auf Antrag der Rektorin oder des Rektors eine akademische
-Direktorin oder einen akademischen Direktor.
+Generalsekretärin oder Generalsekretär *
+Die Generalsekretärin oder der Generalsekretär wird vom Universitätsrat auf Antrag
+der Rektorin oder des Rektors gewählt und ist ihr oder ihm unterstellt. *
 1
 
 2
 
-Die akademische Direktorin oder der akademische Direktor ist der Rektorin oder dem
-Rektor unterstellt und unterstützt sie oder ihn in der akademischen Leitung der Universität Luzern.
+Die Generalsekretärin oder der Generalsekretär *
+a. * ist Mitglied der Universitätsleitung,
+b. * koordiniert die Stabsaufgaben in der Universitätsleitung und stellt die notwendigen Instrumente bereit,
+c. * ist zuständig für die Beziehungen zu Hochschulnetzwerken und Partnerinstitutionen,
+d. * ist verantwortlich für die ihr oder ihm unterstellten Einrichtungen, Kommissionen
+und Arbeitsgruppen: Qualitätssicherung, Rechtsdienst, Bibliothek, Universitätsarchiv und Campusorganisationen.
 3
+…*
+4
 
-Sie oder er trägt die Verantwortung für die akademischen Angelegenheiten der Universität Luzern. Insbesondere
-a.
-erbringt sie oder er im Auftrag der Rektorin oder des Rektors zentrale Dienstleistungen für die Gesamtuniversität sowie für die Fakultäten und weitere Organisationseinheiten der Universität Luzern,
-b.
-stellt sie oder er den Führungsinstanzen der Universität Luzern Informationen, Instrumente und Dienstleistungen, die für die Führung und die Entwicklung der
-Universität erforderlich sind, stufengerecht zur Verfügung,
+Die Rektorin oder der Rektor kann der Generalsekretärin oder dem Generalsekretär
+weitere Aufgaben übertragen. *
+
+8
 
 Nr. 539c
-
-7
-
-c.
-d.
-
-leitet sie oder er die akademischen Dienste,
-nimmt sie oder er die Schnittstellenfunktion zu den Campusorganisationen,
-Bibliothekseinrichtungen und nationalen und internationalen Gremien zur Forschung und Lehre wahr,
-e.
-ist sie oder er verantwortlich für die operative Durchführung von gesamtuniversitären Qualitätssicherungsmassnahmen.
-4
-Die Rektorin oder der Rektor kann der akademischen Direktorin oder dem akademischen Direktor weitere Aufgaben zur selbständigen Erledigung übertragen.
 
 2.2 Organisation und Aufgaben der Fakultäten und
 weiteren Organisationseinheiten *
@@ -405,13 +448,7 @@ b.
 vertritt die Fakultät nach innen und nach aussen,
 c.
 erstellt das Budget der Fakultät zuhanden der Rektorin oder des Rektors,
-
-8
-
-Nr. 539c
-
 d.
-
 schliesst für die Fakultät Vereinbarungen und Verträge mit Dritten ab, ausgenommen Verträge über die Infrastruktur, insbesondere über die Miete von Räumen und
 die Beschaffung von Informatikmitteln,
 e.
@@ -425,6 +462,11 @@ h.
 ist im Rahmen der Vorgaben der Verwaltungsdirektion zuständig für die Durchführung der Anstellungsverfahren des wissenschaftlichen sowie des administrativen und technischen Personals,
 i.
 wirkt mit bei Berufungen,
+
+Nr. 539c
+
+9
+
 k.
 kann für bestimmte Aufgaben Delegierte bezeichnen,
 l.
@@ -477,11 +519,6 @@ Antrag auf Schaffung oder Änderung von Studiengängen und den Erlass oder die
 Änderung der entsprechenden Reglemente zu stellen,
 c.
 über den Budgetentwurf zuhanden der Rektorin oder des Rektors zu beschliessen,
-
-Nr. 539c
-
-9
-
 d.
 die Dekanin oder den Dekan bei der Erstellung des Budgetentwurfs zu beraten,
 e.
@@ -495,6 +532,10 @@ Kommissionen zu wählen.
 3
 Im Fakultätsreglement können der Fakultätsversammlung weitere Aufgaben übertragen
 werden.
+
+10
+
+Nr. 539c
 
 § 19
 
@@ -525,8 +566,7 @@ ist verantwortlich für einen für die Studierenden und für die Forschungstäti
 Dekans.
 3
 
-Für das Theologische Seminar Dritter Bildungsweg bleiben besondere Bestimmungen
-vorbehalten.
+…*
 
 2.2.3 Institute
 § 21
@@ -535,10 +575,6 @@ Organisation und Aufgaben
 Die Institute regeln ihre Organisation und die Wahl der Institutsleitung in einem Reglement. Reglement und Wahl der Leitung bedürfen der Genehmigung durch die Dekanin
 oder den Dekan. *
 1
-
-10
-
-Nr. 539c
 
 2
 
@@ -553,6 +589,10 @@ d.
 die Erstellung des Budgets des Instituts zuhanden der Dekanin oder des Dekans.
 3
 ... *
+
+Nr. 539c
+
+11
 
 2.3 Kommissionen auf Universitätsebene
 § 22
@@ -582,17 +622,14 @@ den Schweizerischen Nationalfonds und an andere Institutionen der Forschungsför
 
 2
 
-Die Forschungskommission besteht aus mindestens neun Mitgliedern, wobei die Fakultäten mit je zwei Professorinnen oder Professoren, die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter, die Studierenden sowie die akademische Direktion mit je einer Person vertreten sind. Die Kommission wird von der zuständigen Prorektorin oder dem
-zuständigen Prorektor geleitet. *
+Die Forschungskommission besteht aus mindestens elf Mitgliedern, wobei die Generalsekretärin oder der Generalsekretär, die Fakultäten mit je zwei Professorinnen oder Professoren, die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter sowie die Studierenden mit je einer Person vertreten sind.
+Die Kommission wird von der zuständigen Prorektorin oder dem zuständigen Prorektor
+geleitet. *
 3
 
-Der Senat wählt die Mitglieder der Forschungskommission auf Vorschlag der Fakultäten und der Rektorin oder des Rektors beziehungsweise der einzelnen Gruppierungen
-für eine Amtsdauer von zwei Jahren. Wiederwahl ist möglich. Die gesamte Amtszeit eines Mitgliedes sowie der Präsidentin oder des Präsidenten der Forschungskommission
-darf die Dauer von 12 Jahren nicht überschreiten.
-
-Nr. 539c
-
-11
+Der Senat wählt die Mitglieder der Forschungskommission auf Vorschlag der Fakultäten und der Rektorin oder des Rektors beziehungsweise der einzelnen Gruppierungen für
+eine Amtsdauer von zwei Jahren. Wiederwahl ist möglich. Die gesamte Amtszeit eines
+Mitgliedes der Forschungskommission darf die Dauer von zwölf Jahren nicht überschreiten. *
 
 § 23a *
 
@@ -606,13 +643,19 @@ angehende Forscherinnen und Forscher der Universität Luzern zuständig.
 Sie nimmt Stellung zu den aus der Universität Luzern beim Schweizerischen Nationalfonds eingereichten Gesuchen für Forschungsstipendien an fortgeschrittene Forscherinnen und Forscher.
 3
 
-Die Forschungskommission SNF besteht aus mindestens neun Mitgliedern, wobei die
+Die Forschungskommission SNF besteht aus mindestens zwölf Mitgliedern, wobei die
 Fakultäten angemessen vertreten sind. Sie setzt sich ausschliesslich aus Vertreterinnen
 und Vertretern des professoralen Lehrkörpers zusammen. *
+
+12
+
+Nr. 539c
+
 4
 
 Der Senat wählt die Mitglieder der Forschungskommission SNF auf Vorschlag der Fakultäten für eine Amtsdauer von zwei Jahren. Wiederwahl ist möglich. Die gesamte
-Amtszeit eines Mitgliedes sowie der Präsidentin oder des Präsidenten der Forschungskommission SNF darf die Dauer von 12 Jahren nicht überschreiten.
+Amtszeit eines Mitgliedes der Forschungskommission SNF darf die Dauer von acht
+Jahren nicht überschreiten. *
 5
 
 Die zuständige Prorektorin oder der zuständige Prorektor leitet die Forschungskommission SNF. Vorbehalten bleibt die Bestätigung durch den Nationalen Forschungsrat des
@@ -627,10 +670,8 @@ Technologien für die Lehre. Sie erarbeitet insbesondere Grundsätze für gute L
 
 2
 
-Die Lehrkommission besteht aus mindestens sechs Mitgliedern, wobei die Fakultäten
-mit je einer Professorin oder einem Professor, die wissenschaftlichen Mitarbeiterinnen
-und Mitarbeiter, die Studierenden sowie die akademische Direktion mit je einer Person
-vertreten sind. Die Kommission wird von der zuständigen Prorektorin oder dem zuständigen Prorektor geleitet. *
+Die Lehrkommission besteht aus mindestens sieben Mitgliedern, wobei die Generalsekretärin oder der Generalsekretär, die Fakultäten mit je einer Professorin oder einem
+Professor, die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter sowie die Studierenden mit je einer Person vertreten sind. Die Kommission wird von der zuständigen Prorektorin oder dem zuständigen Prorektor geleitet. *
 3
 
 Der Senat wählt die Mitglieder der Lehrkommission auf Vorschlag der Fakultäten beziehungsweise der einzelnen Gruppierungen für eine Amtsdauer von zwei Jahren. Wiederwahl ist möglich.
@@ -641,19 +682,18 @@ Gleichstellungskommission
 Die Gleichstellungskommission unterstützt die Universitätsorgane in ihren Bestrebungen zur Beseitigung von Diskriminierungen sowie zur Verwirklichung der Gleichstellung der Geschlechter und der Gleichstellung der Menschen mit Behinderung. Sie arbeitet zu diesem Zweck mit den zuständigen Instanzen der Universität Luzern und den Fakultäten, Seminaren, Instituten und weiteren Organisationseinheiten zusammen. Sie erhält dazu die notwendigen Informationen. *
 1
 
-12
-
-Nr. 539c
-
 2
 
-Die Gleichstellungskommission besteht aus fünf Mitgliedern, wobei die Fakultäten,
-das wissenschaftliche Personal, die Studierenden und das übrige Universitätspersonal
-mit je einer Person sowie die Gleichstellungsbeauftragte vertreten sind. Es ist auf eine
-ausgewogene Vertretung der Geschlechter zu achten.
+Die Gleichstellungskommission besteht aus mindestens sechs Mitgliedern, wobei die
+Fakultäten, das wissenschaftliche Personal, die Studierenden und das übrige Universitätspersonal mit je einer Person vertreten sind sowie die oder der Gleichstellungsbeauftragte und die Generalsekretärin oder der Generalsekretär Einsitz nehmen. Es ist auf eine
+ausgewogene Vertretung der Geschlechter zu achten. Die Kommission wird von der zuständigen Prorektorin oder dem zuständigen Prorektor geleitet. *
 3
 
 Der Senat wählt die Mitglieder der Gleichstellungskommission auf Vorschlag der Fakultäten und der einzelnen Gruppierungen auf eine Amtsdauer von zwei Jahren. Wiederwahl ist möglich.
+
+Nr. 539c
+
+13
 
 2.3a Ombudsstelle *
 § 25a *
@@ -669,19 +709,16 @@ Universitätsangehörigen an die Ombudsstelle wenden und diese um Vermittlung er
 Die Ombudsstelle berät die an sie gelangenden Mitarbeitenden und Studierenden und
 strebt eine einvernehmliche Regelung an.
 
-2.4 Bibliothekarische Versorgung
+2.4 Bibliothek *
 § 26
 1
 
-Die Universität Luzern wird bibliothekarisch durch die Zentral- und Hochschulbibliothek Luzern versorgt.
+Universitätsbibliothek *
+Die Zentral- und Hochschulbibliothek Luzern ist zugleich Universitätsbibliothek. *
+
 2
 
-Die Rektorin oder der Rektor der Universität Luzern ist verantwortlich für den Vollzug
-der Zusammenarbeit zwischen der Universität und der Zentral- und Hochschulbibliothek.
-
-Nr. 539c
-
-13
+Die Generalsekretärin oder der Generalsekretär ist verantwortlich für die Zusammenarbeit, einschliesslich der Leistungserbringung, der Qualitätskontrolle und der Abgeltung. *
 
 3 Angehörige der Universität
 3.1 Wissenschaftliches Universitätspersonal
@@ -701,7 +738,14 @@ Titularprofessorinnen und -professoren: sie haben sich während längerer Zeit i
 Lehre und Forschung in besonderer Weise verdient gemacht, sie nehmen einen
 Lehr- und Forschungsauftrag wahr oder sind als Lehr- und Forschungsbeauftragte
 angestellt,
+1
+
+14
+
+Nr. 539c
+
 d.
+
 Gastprofessorinnen und -professoren: sie haben als amtierende oder ehemalige
 Professorinnen und Professoren anderer universitärer Hochschulen einen Lehroder Forschungsauftrag an der Universität Luzern; ist ihre Verbindung mit der
 Universität Luzern auf längere Frist angelegt, so werden sie als ständige Gastprofessorinnen oder Gastprofessoren ernannt,
@@ -719,8 +763,6 @@ Leistungen um ein Wissenschaftsgebiet verdient gemacht.
 Die ordentlichen und die ausserordentlichen Professorinnen und Professoren sind
 grundsätzlich zur Mitarbeit in den Organen der Universität Luzern und zur Übernahme
 von weiteren Aufgaben der Universität Luzern verpflichtet.
-1
-
 3
 
 Der Universitätsrat erlässt für die Berufung von Professorinnen und Professoren ein
@@ -729,11 +771,6 @@ besonderes Berufungsreglement sowie Rahmenbestimmungen zuhanden der Fakultäten.
 
 Die Ernennung ständiger Gastprofessorinnen und Gastprofessoren durch die Fakultäten
 bedarf der Bestätigung durch den Senat und den Universitätsrat.
-
-14
-
-Nr. 539c
-
 5
 
 Für externe Gutachten, welche im Zusammenhang mit Berufungen oder Beförderungen
@@ -753,6 +790,10 @@ Lehr- und Forschungsbeauftragte
 Lehrbeauftragte beteiligen sich im Rahmen eines befristeten oder unbefristeten Lehrauftrags und im Einvernehmen mit den zuständigen Professorinnen und Professoren
 oder mit den zuständigen Instituts- und Seminarleitungen an der Lehre.
 1
+
+Nr. 539c
+
+15
 
 2
 
@@ -784,10 +825,6 @@ unterstützen die Forschung und Lehre der zuständigen Professorinnen und Profes
 b.
 nehmen selbständig wissenschaftliche Aufgaben wahr.
 
-Nr. 539c
-
-15
-
 3.2 Studierende
 § 31 *
 
@@ -817,6 +854,10 @@ Die Immatrikulation hat spätestens einen Monat nach Semesterbeginn zu erfolgen.
 4
 
 Die Rektorin oder der Rektor entscheidet in besonderen Härtefällen.
+
+16
+
+Nr. 539c
 
 § 32 *
 
@@ -848,10 +889,6 @@ Mobilitätsstudierende haben Anspruch auf Evaluationen, insbesondere Credit-Prü
 Der Status als Mobilitätsstudierende oder -studierender ist in der Regel auf zwei Semester beschränkt. Er kann auf begründetes Gesuch hin auf höchstens vier Semester
 ausgedehnt werden.
 
-16
-
-Nr. 539c
-
 § 33a *
 
 Internationale Gaststudierende
@@ -874,6 +911,10 @@ Credit-Prüfungen, nicht jedoch auf die Ausstellung von Abschlusszeugnissen.
 Gastnebenfachstudierende
 Gastnebenfachstudierende sind Personen, die an einer anderen schweizerischen Universität ihr Hauptfachstudium und an der Universität Luzern ihr Nebenfachstudium absolvieren.
 1
+
+Nr. 539c
+
+17
 
 2
 
@@ -913,10 +954,6 @@ Hörerinnen und Hörer haben in den besuchten Fächern keinen Anspruch auf Leist
 
 Hörerinnen und Hörer können keine Credit-Points erwerben.
 
-Nr. 539c
-
-17
-
 § 36
 
 Massnahmen bei Pflichtverletzungen
@@ -932,6 +969,10 @@ oder die Exmatrikulation für ein oder mehrere Semester oder die dauernde Exmatr
 
 Zuständig für die Anordnung von Massnahmen ist die Rektorin oder der Rektor. Die
 Fakultäten können entsprechend Antrag stellen.
+
+18
+
+Nr. 539c
 
 3.3 Administratives und technisches Personal
 § 37 *
@@ -962,11 +1003,7 @@ Sie fördern namentlich die tatsächliche Gleichstellung der Geschlechter durch 
 Sie streben eine ausgewogene Vertretung beider Geschlechter auf allen Stufen und
 durch alle Gremien an. Beim Erlass und beim Vollzug von Regelungen, insbesondere
 bezüglich Habilitation und Berufung, ist der Chancengleichheit der Geschlechter Rechnung zu tragen.
-
-18
 4
-
-Nr. 539c
 
 Sie unterstützen die Vereinbarkeit von Studium, Beruf und Familie.
 
@@ -979,6 +1016,10 @@ weiteren Organisationseinheiten in Gleichstellungsfragen.
 6
 
 Der Senat legt Grundsätze für die Gleichstellung der Geschlechter fest.
+
+Nr. 539c
+
+19
 
 § 39a *
 
@@ -1014,10 +1055,6 @@ Die Universität Luzern kann für ihre Angehörigen soziale und kulturelle Einri
 führen oder entsprechende Leistungen bei Dritten beziehen.
 1
 
-Nr. 539c
-
-19
-
 4 Forschung und Lehre
 4.1 Forschung
 § 43
@@ -1029,6 +1066,11 @@ In der Forschung hat die Universität Luzern die Aufgabe, die wissenschaftlichen
 2
 
 Im Rahmen der Forschung sollen interdisziplinäre, inner- und interuniversitäre beziehungsweise hochschulübergreifende Forschungspartnerschaften gefördert und eine entsprechende Forschungszusammenarbeit angestrebt werden.
+
+20
+
+Nr. 539c
+
 3
 
 Die Forscherinnen und Forscher beachten bei ihrer Arbeit die Würde des Menschen
@@ -1068,10 +1110,6 @@ unentgeltlich drei Exemplare abzugeben. Für Promotionsarbeiten sind die Bestimm
 
 Diese Bestimmung gilt für alle Publikationsmedien sinngemäss.
 
-20
-
-Nr. 539c
-
 4.2 Lehre
 4.2.1 Studiengänge
 § 46
@@ -1087,7 +1125,10 @@ Die Fakultäten unterstützen die Studierenden mit Wegleitungen oder Richtlinien
 Aufbau und bei der Gestaltung der Studiengänge.
 1
 
+Nr. 539c
 2
+
+21
 
 Sie sorgen für die Beratung der Studierenden in Fragen ihrer Studien.
 
@@ -1120,10 +1161,6 @@ Angehörigen des wissenschaftlichen Universitätspersonals. *
 Das in der Lehre tätige wissenschaftliche Universitätspersonal ist verpflichtet, sich
 hochschuldidaktisch weiterzubilden.
 
-Nr. 539c
-
-21
-
 4.2.2 Lehrveranstaltungen
 § 51
 
@@ -1145,6 +1182,10 @@ Das Angebot an Lehrveranstaltungen ermöglicht den Studierenden, die für den St
 Lehrveranstaltungen
 Die für die Studiengänge verantwortlichen Organisationseinheiten der Universität Luzern entscheiden über die zweckmässige Verteilung der Lehrveranstaltungen.
 1
+
+22
+
+Nr. 539c
 
 2
 
@@ -1171,10 +1212,6 @@ anderen schweizerischen Universitäten festgesetzt.
 2
 
 Besondere Veranstaltungen können auch in der lehrveranstaltungsfreien Zeit durchgeführt werden.
-
-22
-
-Nr. 539c
 
 5 Drittmittel und Eigenfinanzierung
 § 55
@@ -1208,6 +1245,10 @@ zu ihrer Finanzierung bei.
 
 Der Universitätsrat erlässt Richtlinien betreffend den Umgang mit Drittmitteln.
 
+Nr. 539c
+
+23
+
 6 Urheberrecht
 § 57
 1
@@ -1217,10 +1258,6 @@ Werks Nettoeinnahmen von mehr als 30 000 Franken pro Werk erzielt, ist das Unive
 2
 
 Die an der Schaffung eines urheberrechtlich geschützten Werks beteiligten Mitarbeiterinnen und Mitarbeiter sind angemessen an den entsprechenden Nettoeinnahmen zu beteiligen.
-
-Nr. 539c
-
-23
 
 7 Schlussbestimmungen
 § 58
@@ -1246,18 +1283,19 @@ Aufhebung eines Erlasses
 Die Statuten der Hochschule Luzern vom 27. September 19964 werden aufgehoben.
 
 § 60
-1
 
 Inkrafttreten
-Das Statut tritt rückwirkend auf den 1. Oktober 2001 in Kraft. Es ist zu veröffentlichen.
 
-Vom Senat genehmigt am 28. Oktober 2002.
+Das Statut tritt rückwirkend auf den 1. Oktober 2001 in Kraft. 5 Es ist zu veröffentlichen.
+1
 
 3
 4
+5
 
 SRL Nr. 539
 G 1996 210 (SRL Nr. 540)
+Vom Senat genehmigt am 28. Oktober 2002.
 
 24
 
@@ -1273,6 +1311,12 @@ Erlass
 § 12 Abs. 2, b.
 § 12 Abs. 2, t.
 § 12 Abs. 3
+§ 12 Abs. 3
+§ 12 Abs. 4
+§ 12 Abs. 5
+§ 12 Abs. 6
+§ 12a
+§ 12b
 § 13 Abs. 1
 § 13 Abs. 2, e.
 § 13 Abs. 2, m.
@@ -1281,24 +1325,295 @@ Erlass
 § 14 Abs. 3, a.
 § 14 Abs. 3, c.
 § 14a
+§ 14a
+§ 14a Abs. 1
+§ 14a Abs. 2
+§ 14a Abs. 2, a.
+§ 14a Abs. 2, b.
+§ 14a Abs. 2, c.
+§ 14a Abs. 2, d.
+§ 14a Abs. 3
+§ 14a Abs. 4
 Titel 2.2
 § 16
 § 18
+§ 20 Abs. 3
 § 21 Abs. 1
 § 21 Abs. 3
 § 23
 § 23 Abs. 2
+§ 23 Abs. 2
+§ 23 Abs. 3
 § 23a
 § 23a Abs. 3
+§ 23a Abs. 3
+§ 23a Abs. 4
 § 23a Abs. 5
 § 24 Abs. 1
 § 24 Abs. 2
+§ 24 Abs. 2
 § 25 Abs. 1
+§ 25 Abs. 2
 Titel 2.3a
 § 25a
+Titel 2.4
+§ 26
+§ 26 Abs. 1
+§ 26 Abs. 2
 § 27
 § 29
 § 30
+
+Beschlussdatum
+12.12.2001
+22.02.2013
+22.02.2013
+22.02.2013
+22.02.2013
+22.02.2013
+22.02.2013
+22.02.2013
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+22.02.2013
+22.02.2013
+22.02.2013
+27.06.2007
+22.02.2013
+22.02.2013
+22.02.2013
+22.02.2013
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+22.02.2013
+22.02.2013
+22.02.2013
+18.01.2017
+22.02.2013
+22.02.2013
+21.09.2005
+22.02.2013
+18.01.2017
+18.01.2017
+21.09.2005
+22.02.2013
+18.01.2017
+18.01.2017
+22.02.2013
+22.02.2013
+22.02.2013
+18.01.2017
+22.02.2013
+18.01.2017
+22.02.2013
+22.02.2013
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+22.02.2013
+22.02.2013
+22.02.2013
+
+Inkrafttreten
+01.10.2001
+01.08.2013
+01.08.2013
+30.11.2014
+30.11.2014
+01.08.2013
+01.08.2013
+01.08.2013
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.08.2013
+01.08.2013
+01.08.2013
+01.07.2007
+01.08.2013
+01.08.2013
+01.08.2013
+30.11.2014
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.08.2013
+30.11.2014
+01.08.2013
+01.03.2017
+01.08.2013
+01.08.2013
+01.10.2005
+01.08.2013
+01.03.2017
+01.03.2017
+01.10.2005
+01.08.2013
+01.03.2017
+01.03.2017
+01.08.2013
+01.08.2013
+01.08.2013
+01.03.2017
+30.11.2014
+01.03.2017
+01.08.2013
+01.08.2013
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.08.2013
+01.08.2013
+01.08.2013
+
+Änderung
+Erstfassung
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Fundstelle G
+G 2002 65
+G 2013 196
+G 2013 196
+G 2014 403
+G 2014 403
+G 2013 196
+G 2013 196
+G 2013 196
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2013 196
+G 2013 196
+G 2013 196
+G 2007 215
+G 2013 196
+G 2013 196
+G 2013 196
+G 2014 403
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2013 196
+G 2014 403
+G 2013 196
+G 2017-015
+G 2013 196
+G 2013 196
+G 2005 319
+G 2013 196
+G 2017-015
+G 2017-015
+G 2005 319
+G 2013 196
+G 2017-015
+G 2017-015
+G 2013 196
+G 2013 196
+G 2013 196
+G 2017-015
+G 2014 403
+G 2017-015
+G 2013 196
+G 2013 196
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2013 196
+G 2013 196
+G 2013 196
+
+Nr. 539c
+Element
 § 31
 § 32
 § 32 Abs. 2
@@ -1313,41 +1628,8 @@ Titel 2.3a
 § 48 Abs. 1
 § 50 Abs. 1
 
+25
 Beschlussdatum
-12.12.2001
-22.02.2013
-22.02.2013
-22.02.2013
-22.02.2013
-22.02.2013
-22.02.2013
-22.02.2013
-22.02.2013
-22.02.2013
-22.02.2013
-27.06.2007
-22.02.2013
-22.02.2013
-22.02.2013
-22.02.2013
-22.02.2013
-22.02.2013
-22.02.2013
-22.02.2013
-22.02.2013
-21.09.2005
-22.02.2013
-21.09.2005
-22.02.2013
-22.02.2013
-22.02.2013
-22.02.2013
-22.02.2013
-22.02.2013
-22.02.2013
-22.02.2013
-22.02.2013
-22.02.2013
 28.01.2009
 28.01.2009
 22.02.2013
@@ -1363,40 +1645,6 @@ Beschlussdatum
 22.02.2013
 
 Inkrafttreten
-01.10.2001
-01.08.2013
-01.08.2013
-30.11.2014
-30.11.2014
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.07.2007
-01.08.2013
-01.08.2013
-01.08.2013
-30.11.2014
-01.08.2013
-30.11.2014
-01.08.2013
-01.08.2013
-01.08.2013
-01.10.2005
-01.08.2013
-01.10.2005
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-30.11.2014
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
 01.08.2009
 01.08.2009
 01.08.2013
@@ -1412,40 +1660,6 @@ Inkrafttreten
 01.08.2013
 
 Änderung
-Erstfassung
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -1461,40 +1675,6 @@ geändert
 geändert
 
 Fundstelle G
-G 2002 65
-G 2013 196
-G 2013 196
-G 2014 403
-G 2014 403
-G 2013 196
-G 2013 196
-G 2013 196
-G 2013 196
-G 2013 196
-G 2013 196
-G 2007 215
-G 2013 196
-G 2013 196
-G 2013 196
-G 2014 403
-G 2013 196
-G 2014 403
-G 2013 196
-G 2013 196
-G 2013 196
-G 2005 319
-G 2013 196
-G 2005 319
-G 2013 196
-G 2013 196
-G 2013 196
-G 2013 196
-G 2014 403
-G 2013 196
-G 2013 196
-G 2013 196
-G 2013 196
-G 2013 196
 G 2009 37
 G 2009 37
 G 2013 196
@@ -1508,10 +1688,10 @@ G 2014 403
 G 2013 196
 G 2013 196
 G 2013 196
+
+26
 
 Nr. 539c
-
-25
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1562,6 +1742,19 @@ Beschlussdatum
 22.02.2013
 22.02.2013
 22.02.2013
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
 
 Inkrafttreten
 01.10.2001
@@ -1611,6 +1804,19 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
 
 Element
 Erlass
@@ -1660,6 +1866,19 @@ Titel 2.3a
 § 43 Abs. 3
 § 48 Abs. 1
 § 50 Abs. 1
+§ 12 Abs. 3
+§ 12 Abs. 4
+§ 12 Abs. 5
+§ 12 Abs. 6
+§ 12a
+§ 12b
+§ 14a
+§ 14a Abs. 1
+§ 14a Abs. 2
+§ 14a Abs. 2, a.
+§ 14a Abs. 2, b.
+§ 14a Abs. 2, c.
+§ 14a Abs. 2, d.
 
 Änderung
 Erstfassung
@@ -1709,6 +1928,19 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2002 65
@@ -1758,3 +1990,93 @@ G 2014 403
 G 2013 196
 G 2013 196
 G 2013 196
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+
+Nr. 539c
+Beschlussdatum
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+
+27
+Inkrafttreten
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+
+Element
+§ 14a Abs. 3
+§ 14a Abs. 4
+§ 20 Abs. 3
+§ 23 Abs. 2
+§ 23 Abs. 3
+§ 23a Abs. 3
+§ 23a Abs. 4
+§ 24 Abs. 2
+§ 25 Abs. 2
+Titel 2.4
+§ 26
+§ 26 Abs. 1
+§ 26 Abs. 2
+
+Änderung
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+
+Fundstelle G
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
