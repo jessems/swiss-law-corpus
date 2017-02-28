@@ -5,31 +5,40 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/746"
 title: "Verordnung vom 18. August 2010 über die Warnung, Alarmierung und das Sicherheitsfunknetz der Schweiz (Alarmierungs- und Sicherheitsfunkverordnung, VWAS)"
 short: "VWAS"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/746/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-746-20140101-de-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/746/20170301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-746-20170301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Verordnung
-über die Warnung und Alarmierung
+über die Warnung, die Alarmierung
+und das Sicherheitsfunknetz der Schweiz
 
 520.12
 
-(Alarmierungsverordnung, AV)
-vom 18. August 2010 (Stand am 1. Januar 2014)
+(Alarmierungs- und Sicherheitsfunkverordnung, VWAS)1
+vom 18. August 2010 (Stand am 1. März 2017)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 75 Absatz 1 des Bundesgesetzes vom 4. Oktober 20021 über
+gestützt auf Artikel 75 Absatz 1 des Bundesgesetzes vom 4. Oktober 20022 über
 den Bevölkerungsschutz und den Zivilschutz,
 verordnet:
 
 1. Abschnitt: Gegenstand
-Art. 1
-Diese Verordnung regelt die Zuständigkeiten und die Abläufe bei der Warnung und
-Alarmierung sowie bei der Verbreitung von Verhaltensanweisungen im Rahmen des
-Bevölkerungsschutzes.
+Art. 13
+Diese Verordnung regelt die Zuständigkeiten und das Verfahren:
+a.
 
-2. Abschnitt: Allgemeine Bestimmungen
+bei der Warnung und Alarmierung sowie bei der Erteilung und Verbreitung
+von Verhaltensanweisungen an die Bevölkerung;
+
+b.
+
+für den Betrieb, den Unterhalt und den Werterhalt eines Sicherheitsfunknetzes der Behörden und Organisationen für Rettung und Sicherheit, das von
+Bund, Kantonen und Betreibern von kritischen Infrastrukturen genutzt wird.
+
+2. Abschnitt:
+Allgemeine Bestimmungen zur Warnung und Alarmierung4
 Art. 2
 
 Vorwarnung, Warnung und Entwarnung
@@ -42,6 +51,25 @@ rechtzeitig die Einsatzbereitschaft für eine spätere Alarmierung erstellt werd
 
 dies der zuständigen Fachstelle gemäss Artikel 9 in der konkreten Situation notwendig erscheint. Bei hoher Dringlichkeit wird die Bevölkerung gleichzeitig gewarnt.
 Die Warnung kann mit unverbindlichen Verhaltensempfehlungen ergänzt werden.
+AS 2010 5179
+1
+Fassung gemäss Ziff. I der V vom 15. Febr. 2017, in Kraft seit 1. März 2017
+(AS 2017 605).
+2
+SR 520.1
+3
+Fassung gemäss Ziff. I der V vom 15. Febr. 2017, in Kraft seit 1. März 2017
+(AS 2017 605).
+4
+Fassung gemäss Ziff. I der V vom 15. Febr. 2017, in Kraft seit 1. März 2017
+(AS 2017 605).
+
+1
+
+520.12
+
+Bevölkerungs- und Zivilschutz
+
 3 Bei grösserer Unsicherheit, ob eine Naturgefahr eintreten wird, ergeht eine Vor-
 
 warnung an die Behörden.
@@ -52,17 +80,7 @@ Entwarnung gegeben werden.
 5 Die Bestimmungen für Warnungen vor Naturgefahren gelten für Erdbebenmeldun-
 
 gen sinngemäss.
-
-AS 2010 5179
-1
-SR 520.1
-
-1
-
-520.12
 Art. 3
-
-Bevölkerungs- und Zivilschutz
 
 Alarmierungsbereitschaft
 
@@ -117,7 +135,14 @@ die von den Kantonen bezeichneten Stellen bei Ereignissen, für deren Bewältigu
 3 Bei hoher Dringlichkeit ordnet die NAZ die Alarmierung in eigener Kompetenz
 
 an.
+
+2
+
+Alarmierungs- und Sicherheitsfunkverordnung
+
 Art. 5
+
+520.12
 
 Aufträge zur Alarmierung und zur Verbreitung
 von Verhaltensanweisungen
@@ -138,12 +163,6 @@ der schweizerischen Radio- und Fernsehgesellschaft sowie den anderen nationalen,
 2 Bei örtlich begrenzten Gefahren werden die Aufträge zur Alarmierung und zur
 
 Verbreitung von Verhaltensanweisungen wie folgt erteilt:
-2
-
-Alarmierungsverordnung
-
-520.12
-
 a.
 
 in Friedenszeiten: nach den Vorschriften der Kantone;
@@ -184,6 +203,12 @@ Kennzeichnung
 Behördliche Warnungen und Verhaltensanweisungen staatlicher Stellen sind als
 solche zu kennzeichnen.
 
+3
+
+520.12
+
+Bevölkerungs- und Zivilschutz
+
 3. Abschnitt:
 Besondere Bestimmungen für Warnungen bei Naturgefahren
 Art. 9
@@ -210,12 +235,6 @@ Eidgenössischen Forschungsanstalt für Wald, Schnee und Landschaft (WSL);
 d.
 
 Erdbeben: der Schweizerische Erdbebendienst (SED).
-
-3
-
-520.12
-
-Bevölkerungs- und Zivilschutz
 
 2 Sind in einer Gefahrensituation mehrere Fachstellen zuständig, so bestimmen sie
 
@@ -271,6 +290,12 @@ Stufe 5
 
 sehr grosse Gefahr
 
+4
+
+Alarmierungs- und Sicherheitsfunkverordnung
+
+520.12
+
 2 Sie bestimmen für die in ihre Zuständigkeit fallenden Naturgefahren in Absprache
 
 mit den zuständigen Stellen der Kantone, welche Kriterien für die Erreichung einer
@@ -289,12 +314,6 @@ Störfälle in Kernanlagen
 1 Die Betreiber von Kernanlagen sind verantwortlich dafür, dass das Erreichen von
 
 Warn- und Alarmierungskriterien rechtzeitig erkannt und gemeldet wird.
-4
-
-Alarmierungsverordnung
-
-520.12
-
 2 Sie melden das Erreichen der Kriterien unverzüglich den folgenden Stellen:
 
 a.
@@ -326,14 +345,28 @@ a.
 
 der zuständigen Stelle des Standortkantons;
 
-b.2 …
+b.5 …
 c.
 
 dem Bundesamt für Energie.
 
 3 Die zuständige Stelle des Standortkantons und das Bundesamt für Energie benach-
 
-richtigen unverzüglich die NAZ.3
+richtigen unverzüglich die NAZ.6
+
+5
+6
+
+Aufgehoben durch Ziff. I der V vom 29. Nov. 2013, mit Wirkung seit 1. Jan. 2014
+(AS 2013 4475).
+Eingefügt durch Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4475).
+
+5
+
+520.12
+
+Bevölkerungs- und Zivilschutz
 
 5. Abschnitt: Alarmierungszeichen
 Art. 13
@@ -359,22 +392,8 @@ Wasseralarm
 
 Wasseralarm besteht aus 12 Tönen mit der folgenden Frequenz, die je
 20 Sekunden dauern und in Abständen von 10 Sekunden aufeinander folgen:
-
-2
-3
-
-Aufgehoben durch Ziff. I der V vom 29. Nov. 2013, mit Wirkung seit 1. Jan. 2014
-(AS 2013 4475).
-Eingefügt durch Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4475).
-
-5
-
-520.12
-
-Bevölkerungs- und Zivilschutz
-
 200 Hz
+
 2 Geht eine unmittelbare Gefahr von einer Stauanlage aus, so wird die Bevölkerung
 
 im Überflutungsbereich, der innert 2 Stunden von der Flutwelle erreicht wird (Nahzone), anschliessend an den allgemeinen Alarm mit dem Wasseralarm alarmiert.
@@ -401,8 +420,17 @@ Bund
 
 erlässt im Einvernehmen mit dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation Vorschriften über das Verhalten der Bevölkerung
 bei Alarmierung.
-2 Das Bundesamt für Bevölkerungsschutz nimmt die folgenden Aufgaben wahr:
 
+6
+
+Alarmierungs- und Sicherheitsfunkverordnung
+
+520.12
+
+2 Es erlässt Bestimmungen über die Durchführung von Sirenen- und Systemtests.7
+3 Das Bundesamt für Bevölkerungsschutz (BABS) nimmt die folgenden Aufgaben
+
+wahr:
 a.
 
 Es legt die Anforderungen an die technischen Systeme zur Alarmierung der
@@ -415,9 +443,7 @@ Es sorgt für den Unterhalt und die ständige Betriebsbereitschaft der zentralen
 c.
 
 Es erteilt die Zulassungen für die Sirenen und legt die Mittel zur Verbreitung
-von Warnungen und Verhaltensanweisungen fest.4
-
-3 Es erlässt Weisungen über die Durchführung von Sirenen- und Systemtests.
+von Warnungen und Verhaltensanweisungen fest.8
 
 Art. 17
 
@@ -428,29 +454,18 @@ Kantone
 
 a.
 
-4
-
-6
-
 die technischen Systeme zur Warnung der Behörden;
-
-Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4475).
-
-Alarmierungsverordnung
 
 b.
 
-520.12
-
-die Sirenen.5
+die Sirenen.9
 
 2bis Sie sorgen für den Unterhalt und durch periodische Kontrollen für die ständige
 Betriebsbereitschaft der technischen Systeme zur Warnung der Behörden, der dezentralen Komponenten der technischen Systeme zur Alarmierung der Bevölkerung
-sowie der Sirenen.6
+sowie der Sirenen.10
 2ter Sie stellen die notwendigen externen Notstromsysteme bereit und unterhalten
 
-diese.7
+diese.11
 3 Sie legen die Massnahmen für die rechtzeitige Warnung der Behörden und die
 
 Alarmierung der Bevölkerung fest.
@@ -461,10 +476,34 @@ entgegenzunehmen und diese an die zuständigen Stellen weiterzuleiten.
 
 Fernsteuerung gesamthaft und in der Zone 2 sektorweise zentral ausgelöst werden
 können.
+
+7
+8
+9
+10
+11
+
+Fassung gemäss Ziff. I der V vom 15. Febr. 2017, in Kraft seit 1. März 2017
+(AS 2017 605).
+Fassung gemäss Ziff. I der V vom 15. Febr. 2017, in Kraft seit 1. März 2017
+(AS 2017 605).
+Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4475).
+Eingefügt durch Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4475).
+Eingefügt durch Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4475).
+
+7
+
+520.12
+
+Bevölkerungs- und Zivilschutz
+
 6 Sie informieren die Bevölkerung im Überflutungsgebiet (Nahzone und Fernzone)
 
 von Stauanlagen mit Merkblättern und Informationsschriften vorsorglich über das
-Verhalten bei Gefahr.8
+Verhalten bei Gefahr.12
 7 Sie regeln die Unterstützung der Betreiber von Stauanlagen mit Alarmierungs-
 
 personal.
@@ -497,32 +536,15 @@ c.
 die Meldewege nach aussen.
 
 2 Das Notfallreglement bedarf der Genehmigung durch das ENSI.
-5
-6
-7
-8
-
-Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4475).
-Eingefügt durch Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4475).
-Eingefügt durch Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4475).
-Fassung gemäss Art. 20 Ziff. 2 der Notfallschutzverordnung vom 20. Okt. 2010,
-in Kraft seit 1. Jan. 2011 (AS 2010 5191).
-
-7
-
-520.12
-
-Bevölkerungs- und Zivilschutz
 
 Art. 20
+1 Die
 
 Betreiber von Stauanlagen
 
-1 Die Betreiber von Stauanlagen legen in einem Notfallreglement insbesondere fest:9
+Betreiber von Stauanlagen legen in einem Notfallreglement insbesondere
 
+fest:13
 a.
 
 die technischen Kriterien für die Auslösung der Warnung und der Alarmierung;
@@ -538,14 +560,143 @@ die Meldewege nach aussen.
 2 Das Notfallreglement bedarf der Genehmigung durch das Bundesamt für Energie.
 3 Die Betreiber von Stauanlagen sorgen für den Unterhalt und die ständige Betriebs-
 
-bereitschaft der dezentralen Komponenten des Wasseralarmsystems.10
+bereitschaft der dezentralen Komponenten des Wasseralarmsystems.14
 4 Sie
 
 stellen die notwendigen externen Notstromsysteme bereit und unterhalten
-diese.11
+diese.15
+
+12
+13
+14
+15
+
+8
+
+Fassung gemäss Art. 20 Ziff. 2 der Notfallschutzverordnung vom 20. Okt. 2010,
+in Kraft seit 1. Jan. 2011 (AS 2010 5191).
+Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4475).
+Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4475).
+Eingefügt durch Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4475).
+
+Alarmierungs- und Sicherheitsfunkverordnung
+
+520.12
+
+6a. Abschnitt:16 Sicherheitsfunknetz
+Art. 20a
+1 Bund und Kantone errichten und betreiben ein Sicherheitsfunknetz für die inter-
+
+kantonale und organisationsübergreifende Zusammenarbeit der Stellen nach Artikel 1 Buchstabe b.
+2 Das BABS ist in Zusammenarbeit mit den Behörden und Organisationen für Ret-
+
+tung und Sicherheit des Bundes und der Kantone für die nationalen Komponenten
+des Sicherheitsfunknetzes zuständig. Zu den Aufgaben gehören:
+a.
+
+Ausarbeitung von technischen Vorgaben zur Nutzung des Sicherheitsfunknetzes;
+
+b.
+
+Funkfeldversorgungs-, Standort- und Funknetzplanung;
+
+c.
+
+Koordination der Vermaschung und Vernetzung der Teilnetze der Kantone
+und des Grenzwachtkorps (GWK);
+
+d.
+
+Sicherstellung des technischen Betriebs, des Parallelbetriebs und des Werterhalts des gesamten Netzverbunds auf nationaler Ebene;
+
+e.
+
+Betrieb des Key Management Center;
+
+f.
+
+Release-, Konfigurations-, Lebenszyklus- und Änderungsmanagement;
+
+g.
+
+Bereitstellung von normierten Schnittstellenelementen;
+
+h.
+
+Sicherstellung von Kapazitätserweiterungen;
+
+i.
+
+Bereitstellung von Gateways für den Parallelbetrieb der bestehenden und
+neuen Teilnetze der Kantone und des GWK;
+
+j.
+
+Beschaffung und Ausstellung schweizweiter Lizenzen;
+
+k.
+
+Migration auf die neue IP-Technologie, einschliesslich Parallelbetrieb;
+
+l.
+
+zentrale Ausbildung der Systemnutzer und -nutzerinnen;
+
+m. Sicherstellung der Notstromversorgung.
+3 Die
+
+Kantone sind für die kantonalen Komponenten des Sicherheitsfunknetzes
+zuständig. Zu den Aufgaben gehören:
+
+16
+
+a.
+
+Planung, Beschaffung, Realisierung, Betrieb und Instandhaltung der Teilnetze gemäss den Bedingungen und Vorgaben zum Sicherheitsfunknetz;
+
+b.
+
+Migration der Teilnetze auf die neue IP-Technologie, einschliesslich Parallelbetrieb;
+
+c.
+
+Sicherstellung von redundanten interkantonalen Verbindungen;
+
+d.
+
+Sicherstellung von Betrieb, Instandhaltung und Werterhalt der Leitstellen
+und des Management Center;
+
+Eingefügt durch Ziff. I der V vom 15. Febr. 2017, in Kraft seit 1. März 2017
+(AS 2017 605).
+
+9
+
+520.12
+
+Bevölkerungs- und Zivilschutz
+
+e.
+
+Sicherstellung der Leitstellenanbindungen über normierte Schnittstellen;
+
+f.
+
+dezentrale Ausbildung der Systemnutzer und -nutzerinnen;
+
+g.
+
+Sicherstellung der Notstromversorgung.
 
 7. Abschnitt: Kostentragung
-Art. 2112
+Art. 2117
+
+Kostentragung für die technischen Systeme zur Alarmierung
+der Bevölkerung18
+
 1 Der Bund trägt die Kosten für:
 
 a.
@@ -573,48 +724,104 @@ Erneuerung der baulichen Infrastruktur.
 dezentralen Komponenten der technischen Systeme zur Alarmierung der Bevölkerung nach Absatz 2 sowie des Wasseralarmsystems nach Absatz 3. Es legt die Höhe
 der Beträge fest und verrechnet diese den Kantonen weiter. Die Beträge können
 pauschal festgelegt werden. Sie werden regelmässig angepasst, insbesondere an den
-9
+Landesindex der Konsumentenpreise oder an technisch bedingte neue Anforderungen.
+Art. 21a19
+
+Kostentragung für das Sicherheitsfunknetz
+
+1 Der Bund trägt die Kosten für:
+
+17
+18
+19
+
 10
-11
-12
 
-8
+a.
+
+die Bereitstellung, den Betrieb und den Werterhalt der nationalen Komponenten des Sicherheitsfunknetzes;
+
+b.
+
+die Bereitstellung, den Betrieb und den Werterhalt von SicherheitsfunknetzStandorten des Bundes und von deren Infrastrukturen;
 
 Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 4475).
-Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4475).
-Eingefügt durch Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4475).
-Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4475).
+Eingefügt durch Ziff. I der V vom 15. Febr. 2017, in Kraft seit 1. März 2017
+(AS 2017 605).
+Eingefügt durch Ziff. I der V vom 15. Febr. 2017, in Kraft seit 1. März 2017
+(AS 2017 605).
 
-Alarmierungsverordnung
+Alarmierungs- und Sicherheitsfunkverordnung
 
 520.12
 
-Landesindex der Konsumentenpreise oder an technisch bedingte neue Anforderungen.
+c.
 
-8. Abschnitt: Inanspruchnahme von Eigentum und Haftung
+die Bereitstellung der Endgeräte und die Anbindung der Leitstellen der Behörden und Organisationen für Rettung und Sicherheit auf nationaler Ebene;
+
+d.
+
+die Bereitstellung der Endgeräte des Zivilschutzes.
+
+2 Die Kantone tragen die Kosten für:
+
+a.
+
+die Bereitstellung, den Betrieb und den Werterhalt der kantonalen Komponenten des Sicherheitsfunknetzes und der Infrastrukturen ihrer Teilnetze;
+
+b.
+
+die Anbindung der Infrastrukturen ihrer Teilnetze an die nationalen Komponenten;
+
+c.
+
+die redundante Verbindung zwischen den Teilnetzen;
+
+d.
+
+die Bereitstellung der Endgeräte und die Anbindung der Leitstellen der Behörden und Organisationen für Rettung und Sicherheit auf kantonaler Ebene.
+
+3 Das GWK und die Kantone legen zusammen mit dem BABS die Anteile der Kos-
+
+tenbeteiligung für die Mitbenutzung von Sendeanlagen der betroffenen Teilnetzbetreiber fest.
+4 Die Betreiber von kritischen Infrastrukturen tragen die Kosten ihrer Endgeräte.
+
+8. Abschnitt:20 Eigentumsbeschränkungen und Haftung
 Art. 22
-1 Eigentümer oder Eigentümerinnen sowie Mieter oder Mieterinnen müssen dem
+1 Eigentümer und Eigentümerinnen sowie Mieter und Mieterinnen müssen auf ihren
 
-Zivilschutz dienende technische Einrichtungen auf ihren Grundstücken dulden. Eine
-allfällige Wertverminderung wird angemessen entschädigt.
-2 Wird ein Dritter durch eine Alarmierungseinrichtung auf privatem Grund geschä-
+Grundstücken Infrastrukturen zur Warnung und Alarmierung dulden. Eine allfällige
+Wertverminderung wird angemessen entschädigt.
+2 Wird ein Dritter durch eine Einrichtung nach Absatz 1, die sich auf privatem
 
-digt, so haftet für den Schaden, wer für den Unterhalt der Alarmierungseinrichtung
-verantwortlich ist. Wird der Schaden durch vorsätzliches oder grobfahrlässiges
-Verhalten des Eigentümers oder der Eigentümerin verursacht, so haftet dieser oder
-diese dafür.
+Grund befindet, geschädigt, so haftet für den Schaden, wer für den Unterhalt der
+Einrichtung verantwortlich ist. Wird der Schaden durch vorsätzliches oder grobfahrlässiges Verhalten des Eigentümers oder der Eigentümerin verursacht, so haftet
+dieser oder diese dafür.
+3 Eigentumsbeschränkungen und Haftung für Infrastrukturen des Sicherheitsfunk-
+
+netzes richten sich nach dem Fernmeldegesetz vom 30. April 199721.
+
+20
+21
+
+Fassung gemäss Ziff. I der V vom 15. Febr. 2017, in Kraft seit 1. März 2017
+(AS 2017 605).
+SR 784.10
+
+11
+
+520.12
+
+Bevölkerungs- und Zivilschutz
 
 9. Abschnitt: Schlussbestimmungen
 Art. 23
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Alarmierungsverordnung vom 5. Dezember 200313 wird aufgehoben.
-2 …14
+1 Die Alarmierungsverordnung vom 5. Dezember 200322 wird aufgehoben.
+2 …23
 
 Art. 24
 
@@ -622,22 +829,30 @@ Art. 24
 
 Bis die NAZ ihre Aufgaben gemäss Artikel 9 Absatz 3 zweiter Satz wahrnehmen
 kann, nimmt MeteoSchweiz diese wahr, längstens jedoch bis zum 31. Dezember 2011.
+Art. 24a24
+
+Übergangsbestimmungen zur Änderung vom 15. Februar 2017
+
+1 Der Bund trägt seine Kosten für den Parallelbetrieb des Sicherheitsfunknetzes
+
+längstens bis 2025.
+2 Er kann den Kantonen die technische Nachrüstung ihrer nach 2012 beschafften
+
+Sendeanlagen vorfinanzieren, sofern damit der Parallelbetrieb verkürzt werden kann
+und diese Lösung insgesamt wirtschaftlicher ist. Die Kantone zahlen die Vorfinanzierung bis spätestens Ende 2027 zurück.
 Art. 25
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
-13
-14
+22
+23
+24
+
+12
 
 [AS 2003 5165, 2008 5747 Anhang Ziff. 10]
 Die Änderung kann unter AS 2010 5179 konsultiert werden.
-
-9
-
-520.12
-
-10
-
-Bevölkerungs- und Zivilschutz
+Eingefügt durch Ziff. I der V vom 15. Febr. 2017, in Kraft seit 1. März 2017
+(AS 2017 605).
