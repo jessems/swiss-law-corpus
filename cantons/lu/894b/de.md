@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "894b"
 title: "Verordnung zum Gesetz über soziale Einrichtungen"
 lang: "de"
-version: "2017-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/894b/versions/2950/show_as_json"
+version: "2017-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/894b/versions/2996/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32113"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über soziale Einrichtungen
 
-vom 11.12.2007 (Stand 01.01.2017)
+vom 11.12.2007 (Stand 01.03.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -93,7 +93,7 @@ beschliesst:
 
 ###### § 7 Leistungsvereinbarungen
 
-<sup>1</sup> Die Dienststelle Soziales und Gesellschaft handelt auf der Grundlage der Anerkennung und des Leistungsauftrages mit den anerkannten sozialen Einrichtungen jährlich eine Leistungsvereinbarung aus und stellt dem Gesundheits- und Sozialdepartement Antrag.
+<sup>1</sup> Die Dienststelle Soziales und Gesellschaft handelt auf der Grundlage der Anerkennung und des Leistungsauftrages mit den anerkannten sozialen Einrichtungen eine Leistungsvereinbarung aus und stellt dem Gesundheits- und Sozialdepartement Antrag. \*
 
 # 3 Anerkennung
 
@@ -259,7 +259,7 @@ beschliesst:
 
 ###### § 26 Grundsätze
 
-<sup>1</sup> Die Leistungspauschale wird jährlich in der Leistungsvereinbarung festgelegt.
+<sup>1</sup> Die Leistungspauschale wird in der Leistungsvereinbarung festgelegt. \*
 
 <sup>2</sup> Die Grundlage für die Festlegung der Leistungspauschale bilden der Nettoaufwand sowie die Auslastung der beiden letzten abgeschlossenen Betriebsjahre und des laufenden Budgetjahres, sofern sich die Struktur und das Angebot der anerkannten sozialen Einrichtung nicht wesentlich verändert haben. Quersubventionierungen anderer Angebote oder durch andere Angebote sind untersagt.
 
@@ -404,10 +404,12 @@ G 2007 544
 |---|---|---|---|---|
 | Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | G 2007 544 |
 | Ingress | 15.12.2009 | 01.01.2010 | geändert | G 2009 468 |
+| § 7 Abs. 1 | 17.02.2017 | 01.03.2017 | geändert | G 2017-046 |
 | § 14 Abs. 1 | 15.12.2009 | 01.01.2010 | geändert | G 2009 468 |
 | § 19 Abs. 1, a. | 09.12.2014 | 01.01.2015 | geändert | G 2014 421 |
 | § 19 Abs. 1, a., 1. | 20.12.2016 | 01.01.2017 | geändert | G 2016-73 |
 | § 19 Abs. 1, a., 2. | 20.12.2016 | 01.01.2017 | geändert | G 2016-73 |
+| § 26 Abs. 1 | 17.02.2017 | 01.03.2017 | geändert | G 2017-046 |
 | § 28 | 15.12.2009 | 01.01.2010 | geändert | G 2009 468 |
 | § 29 | 15.12.2009 | 01.01.2010 | aufgehoben | G 2009 468 |
 | § 31 Abs. 2 | 15.12.2009 | 01.01.2010 | geändert | G 2009 468 |
@@ -429,6 +431,8 @@ G 2007 544
 | 09.12.2014 | 01.01.2015 | § 19 Abs. 1, a. | geändert | G 2014 421 |
 | 20.12.2016 | 01.01.2017 | § 19 Abs. 1, a., 1. | geändert | G 2016-73 |
 | 20.12.2016 | 01.01.2017 | § 19 Abs. 1, a., 2. | geändert | G 2016-73 |
+| 17.02.2017 | 01.03.2017 | § 7 Abs. 1 | geändert | G 2017-046 |
+| 17.02.2017 | 01.03.2017 | § 26 Abs. 1 | geändert | G 2017-046 |
 
 [^1]: SRL Nr. 894
 [^2]: SRL Nr. 896
