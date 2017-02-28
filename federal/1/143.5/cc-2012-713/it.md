@@ -5,16 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/713"
 title: "Ordinanza del 14 novembre 2012 concernente il rilascio di documenti di viaggio per stranieri (ODV)"
 short: "ODV"
 lang: "it"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20160801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-713-20160801-it-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20170301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-713-20170301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-143.5
 Ordinanza
-concernente il rilascio di documenti di viaggio per stranieri
+concernente il rilascio di documenti
+di viaggio per stranieri
+
+143.5
+
 (ODV)
-del 14 novembre 2012 (Stato 1° agosto 2016)
+del 14 novembre 2012 (Stato 1° marzo 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 59 capoverso 6 e 111 capoverso 6 della legge federale
@@ -47,20 +50,9 @@ certificati d’identità per richiedenti l’asilo che lasciano definitivamente
 Svizzera o per persone la cui procedura d’asilo è conclusa e la cui decisione
 di allontanamento è passata in giudicato;
 
-d.
-
-documenti di viaggio sostitutivi per l’esecuzione dell’allontanamento o
-dell’espulsione di stranieri.
-
+d.6 documenti di viaggio sostitutivi per stranieri per l’esecuzione dell’allontanamento, dell’espulsione o dell’espulsione ai sensi dell’articolo 66a o 66abis
+del Codice penale7 oppure dell’articolo 49a o 49abis del Codice penale militare del 13 giugno 19278 (espulsione giudiziaria).
 2 La SEM può rilasciare un’autorizzazione al ritorno sotto forma di visto di ritorno.
-
-Art. 2
-
-Documenti di viaggio muniti di un microchip
-
-1 I documenti di viaggio di cui all’articolo 1 capoverso 1 lettere a e b sono muniti di
-
-un microchip.
 
 RU 2012 6049
 1
@@ -75,6 +67,12 @@ RS 0.142.40
 La designazione dell’unità amministrativa è adattata in applicazione dell’art. 16 cpv. 3
 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal
 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
+6
+Nuovo testo giusta il n. I 8 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+7
+RS 311.0
+8
+RS 321.0
 
 1
 
@@ -82,6 +80,13 @@ dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effe
 
 Documenti d’identità
 
+Art. 2
+
+Documenti di viaggio muniti di un microchip
+
+1 I documenti di viaggio di cui all’articolo 1 capoverso 1 lettere a e b sono muniti di
+
+un microchip.
 2 Il microchip contiene:
 
 a.
@@ -102,14 +107,14 @@ d.
 il numero e il tipo di documento.
 
 3 Il contenuto del microchip è certificato da una firma elettronica.
-4 È applicabile il regolamento (CE) n. 2252/20046.
+4 È applicabile il regolamento (CE) n. 2252/20049.
 
-Art. 2a7
+Art. 2a10
 
 Lettura del microchip
 
 Il Dipartimento federale di giustizia e polizia può concludere con gli Stati che si
-conformano al regolamento (CE) n. 2252/20048 e alle disposizioni d’esecuzione
+conformano al regolamento (CE) n. 2252/200411 e alle disposizioni d’esecuzione
 emanate in virtù dello stesso trattati concernenti la lettura delle impronte digitali
 registrate nel microchip.
 Art. 3
@@ -126,7 +131,7 @@ b.
 lo straniero che è stato riconosciuto come rifugiato ai sensi della Convenzione del 28 luglio 1951 sullo statuto dei rifugiati da un altro Stato, sempre
 che il trasferimento della responsabilità relativa ai rifugiati abbia avuto
 luogo conformemente all’articolo 2 dell’Accordo europeo del 16 ottobre
-19809 sul trasferimento della responsabilità relativa ai rifugiati.
+198012 sul trasferimento della responsabilità relativa ai rifugiati.
 
 Art. 4
 
@@ -135,22 +140,20 @@ Passaporto per stranieri
 1 Lo straniero ai sensi dell’articolo 59 capoverso 2 lettere b e c LStr ha diritto a un
 
 passaporto per stranieri.
-2 A uno straniero sprovvisto di documenti di viaggio titolare di un permesso di
-
-dimora o di una carta di legittimazione rilasciata conformemente all’articolo 17
-
-6
-
-7
-8
 
 9
+
+10
+11
+
+12
 
 2
 
 Regolamento (CE) n. 2252/2004 del Consiglio del 13 dic. 2004 relativo alle norme sulle
 caratteristiche di sicurezza e sugli elementi biometrici dei passaporti e dei documenti di
-viaggio rilasciati dagli Stati membri, GU L 385 del 29.12.2004, pag. 1; modificato da ultimo dal regolamento (CE) n.. 444/2009, GU L 142 del 6.6.2009, pag. 1.
+viaggio rilasciati dagli Stati membri, GU L 385 del 29.12.2004, pag. 1; modificato da
+ultimo dal regolamento (CE) n. 444/2009, GU L 142 del 6.6.2009, pag. 1.
 Introdotto dal n. I dell’O del 7 lug. 2016, in vigore dal 1° ago. 2016 (RU 2016 2637).
 Regolamento (CE) n. 2252/2004 del Consiglio del 13 dicembre 2004 relativo alle norme
 sulle caratteristiche di sicurezza e sugli elementi biometrici dei passaporti e dei documenti
@@ -162,7 +165,9 @@ Rilascio di documenti di viaggio per stranieri. O
 
 143.5
 
-capoverso 1 dell’ordinanza del 7 dicembre 200710 sullo Stato ospite può essere
+2 A uno straniero sprovvisto di documenti di viaggio titolare di un permesso di
+dimora o di una carta di legittimazione rilasciata conformemente all’articolo 17
+capoverso 1 dell’ordinanza del 7 dicembre 200713 sullo Stato ospite può essere
 rilasciato un passaporto per stranieri.
 3 L’apolidia è menzionata nel passaporto.
 4 A un richiedente l’asilo, a una persona bisognosa di protezione o a una persona
@@ -183,14 +188,14 @@ la partenza dalla Svizzera o la partenza definitiva per lo Stato d’origine o d
 2 Se la partenza dalla Svizzera ne risulta accelerata o agevolata, dopo il passaggio in
 
 giudicato della conclusione della procedura d’asilo può essere rilasciato un certificato d’identità anche a un richiedente l’asilo respinto.
-Art. 6
+Art. 614
 
 Documento di viaggio sostitutivo
 
-Per l’esecuzione dell’allontanamento o dell’espulsione, a uno straniero può essere
-rilasciato un documento di viaggio sostitutivo se tale documento rende possibile
-l’allontanamento nello Stato d’origine o di provenienza e un altro documento di
-viaggio non può o non può più essere ottenuto entro il termine di partenza stabilito.
+Per l’esecuzione dell’allontanamento, dell’espulsione o dell’espulsione giudiziaria, a
+uno straniero può essere rilasciato un documento di viaggio sostitutivo se tale documento rende possibile il rientro nello Stato d’origine o di provenienza e un altro
+documento di viaggio non può o non può più essere ottenuto entro il termine di
+partenza stabilito.
 Art. 7
 
 Visto di ritorno
@@ -199,35 +204,37 @@ Visto di ritorno
 
 di un documento di viaggio valido emesso dal loro Stato d’origine o di provenienza
 e riconosciuto dalla Svizzera devono ottenere, per viaggi all’estero, un visto di
-ritorno. Non è applicabile l’articolo 15 dell’ordinanza del 22 ottobre 200811 concernente l’entrata e il rilascio del visto.
+ritorno. Non è applicabile l’articolo 15 dell’ordinanza del 22 ottobre 200815 concernente l’entrata e il rilascio del visto.
 2 La SEM rilascia un visto di ritorno alle condizioni di cui all’articolo 9 capoversi 1
 
 e 4.
 3 Un richiedente l’asilo o un richiedente l’asilo respinto ottiene un visto di ritorno
 
 prima della partenza se lo Stato di destinazione lo richiede.
-4 Le persone che hanno ottenuto un passaporto per stranieri in virtù dell’articolo 4
-
-capoverso 4 non abbisognano di un visto di ritorno.
-
-10
-11
+13
+14
+15
 
 RS 192.121
+Nuovo testo giusta il n. I 8 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 RS 142.204
 
 3
 
 143.5
-Art. 8
 
 Documenti d’identità
+
+4 Le persone che hanno ottenuto un passaporto per stranieri in virtù dell’articolo 4
+
+capoverso 4 non abbisognano di un visto di ritorno.
+Art. 8
 
 Agevolazioni per scolari
 
 Gli scolari che viaggiano con la loro classe nello spazio Schengen non abbisognano
 di un documento di viaggio o di un visto di ritorno se figurano nell’elenco di cui
-all’allegato alla decisione 94/795/GAI12, che vale come documento di viaggio.
+all’allegato alla decisione 94/795/GAI16, che vale come documento di viaggio.
 Art. 9
 
 Motivi del viaggio
@@ -281,7 +288,7 @@ autorizzato solo in via eccezionale e in casi debitamente motivati. È escluso u
 viaggio di cui al capoverso 4 lettera b nello Stato d’origine o di provenienza.
 7 I capoversi 1–6 si applicano per analogia alle persone bisognose di protezione.
 
-12
+16
 
 4
 
@@ -370,7 +377,7 @@ b.
 
 il passaporto per stranieri rilasciato alle persone di cui all’articolo 4 capoversi 1 e 2: cinque anni;
 
-c.13 il passaporto per stranieri rilasciato alle persone di cui all’articolo 4 capoverso 4: dieci mesi; dopo il viaggio autorizzato conformemente all’articolo 9
+c.17 il passaporto per stranieri rilasciato alle persone di cui all’articolo 4 capoverso 4: dieci mesi; dopo il viaggio autorizzato conformemente all’articolo 9
 il passaporto per stranieri perde la propria validità;
 d.
 
@@ -415,7 +422,7 @@ ritorno o l’entrata in Svizzera.
 6 Previo versamento degli emolumenti per la registrazione della fotografia e delle
 
 impronte digitali nonché per le spese materiali e di produzione, la SEM invita il
-richiedente a far rilevare dalla competente autorità del luogo di domicilio la fotogra13
+richiedente a far rilevare dalla competente autorità del luogo di domicilio la fotogra17
 
 6
 
@@ -448,37 +455,37 @@ viaggio previsto.
 3 L’articolo 14 capoversi 3 e 4 è applicabile per analogia.
 4 La SEM decide in merito al rilascio del visto di ritorno e ne informa il richieden-
 
-te.14
+te.18
 5 Previo
 
 versamento dell’emolumento, il richiedente si presenta alla competente
 autorità nel luogo di domicilio per la registrazione della fotografia e delle impronte
-digitali secondo l’articolo 6 dell’ordinanza VIS del 18 dicembre 201315.16
+digitali secondo l’articolo 6 dell’ordinanza VIS del 18 dicembre 201319.20
 6 Una volta informata dell’avvenuto rilevamento dei dati, la SEM rilascia il visto di
 
 ritorno. Fa pervenire al richiedente il documento di viaggio munito del visto di
-ritorno.17
-7 Il Cantone è indennizzato per l’onere occasionato dal rilevamento biometrico.18
+ritorno.21
+7 Il Cantone è indennizzato per l’onere occasionato dal rilevamento biometrico.22
 
 Art. 16
 
 Registrazione della fotografia e delle impronte digitali
-per i documenti di viaggio19
+per i documenti di viaggio23
 
 1 L’autorità cantonale competente scatta una fotografia digitale del richiedente. Per
 
 quanto concerne i requisiti della fotografia, è applicabile per analogia l’articolo 9
-capoverso 2 dell’ordinanza del 20 settembre 200220 sui documenti d’identità. Se il
+capoverso 2 dell’ordinanza del 20 settembre 200224 sui documenti d’identità. Se il
 richiedente dispone di una fotografia digitale, la competente autorità cantonale ne
 controlla la qualità e decide se soddisfa i requisiti.
 
-14
-15
-16
-17
 18
 19
 20
+21
+22
+23
+24
 
 Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 20 nov. 2015
 (RU 2015 4237).
@@ -506,8 +513,8 @@ pollice.
 12 anni o se non è possibile rilevarle per motivi medici di natura non temporanea.
 4 Se le impronte digitali non possono essere registrate per motivi medici di natura
 
-temporanea, è rilasciato un documento di viaggio la cui validità non può superare 12
-mesi. Una durata di validità ridotta non influisce sull’importo degli emolumenti.
+temporanea, è rilasciato un documento di viaggio la cui validità non può superare
+12 mesi. Una durata di validità ridotta non influisce sull’importo degli emolumenti.
 Art. 17
 
 Restituzione e annullamento di documenti di viaggio
@@ -526,8 +533,6 @@ Art. 19
 Rifiuto
 
 1 La SEM rifiuta il rilascio di un documento di viaggio o di un visto di ritorno, se:
-
-8
 
 a.
 
@@ -551,20 +556,28 @@ la competente autorità federale o cantonale lo chiede perché lo straniero è
 stato condannato da un tribunale svizzero con sentenza passata in giudicato e
 la pena o la misura non è né prescritta né scontata;
 
+dbis.25 lo straniero è stato condannato, con sentenza passata in giudicato,
+all’espulsione giudiziaria;
 e.
+
+25
+
+8
 
 lo straniero è segnalato per arresto nel sistema informatizzato di ricerca di
 polizia (RIPOL) o nel Sistema d’informazione Schengen (SIS) per un crimine o un delitto;
+Introdotta dal n. I 8 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in
+vigore dal 1° mar. 2017 (RU 2017 563).
+
+Rilascio di documenti di viaggio per stranieri. O
 
 f.
+
+143.5
 
 l’ammissione provvisoria, il permesso di dimora o il permesso di domicilio
 su cui si basa lo statuto di soggiorno attuale dello straniero non sono più
 validi.
-
-Rilascio di documenti di viaggio per stranieri. O
-
-143.5
 
 2 Se da una perizia o da una sentenza del tribunale risulta che lo straniero ha contraf-
 
@@ -628,17 +641,17 @@ c.
 
 la competente autorità federale o cantonale lo chiede perché il titolare è perseguito penalmente in Svizzera per un crimine o un delitto;
 
-d.
-
-la competente autorità federale o cantonale lo chiede perché il titolare è stato
-condannato da un tribunale svizzero con sentenza passata in giudicato e la
-pena o la misura non è né prescritta né scontata;
-
 9
 
 143.5
 
 Documenti d’identità
+
+d.
+
+la competente autorità federale o cantonale lo chiede perché il titolare è stato
+condannato da un tribunale svizzero con sentenza passata in giudicato e la
+pena o la misura non è né prescritta né scontata;
 
 e.
 
@@ -685,16 +698,9 @@ Accertamenti all’estero
 
 Per accertamenti approfonditi all’estero, la SEM calcola l’emolumento in base al
 dispendio di tempo. Allo scopo applica la tariffa dell’ordinanza del 29 novembre
-200621 sulle tasse delle rappresentanze diplomatiche e consolari svizzere.
-Art. 26
+200626 sulle tasse delle rappresentanze diplomatiche e consolari svizzere.
 
-Riscossione degli emolumenti e delle spese
-
-Eccezion fatta per l’emolumento riscosso dai Cantoni per la ricezione della domanda
-di cui all’articolo 14 capoverso 3 o 15 capoverso 3, gli emolumenti e le spese sono
-riscossi insieme al momento dell’accoglimento della domanda.
-
-21
+26
 
 10
 
@@ -703,14 +709,21 @@ del DFAE (RS 191.11).
 
 Rilascio di documenti di viaggio per stranieri. O
 
-Art. 27
+Art. 26
 
 143.5
+
+Riscossione degli emolumenti e delle spese
+
+Eccezion fatta per l’emolumento riscosso dai Cantoni per la ricezione della domanda
+di cui all’articolo 14 capoverso 3 o 15 capoverso 3, gli emolumenti e le spese sono
+riscossi insieme al momento dell’accoglimento della domanda.
+Art. 27
 
 Applicabilità dell’ordinanza generale sugli emolumenti
 
 Nella misura in cui la presente ordinanza non comporta disciplinamenti speciali,
-vigono le disposizioni dell’ordinanza generale dell’8 settembre 200422 sugli emolumenti.
+vigono le disposizioni dell’ordinanza generale dell’8 settembre 200427 sugli emolumenti.
 Art. 28
 
 Sistema d’informazione per il rilascio di documenti di viaggio
@@ -743,7 +756,7 @@ che lo riguardano.
 dente memorizzati nell’ISR.
 3 Il rifiuto, la limitazione e il differimento dell’informazione richiesta sono retti
 
-dall’articolo 9 della legge federale del 19 giugno 199223 sulla protezione dei dati.
+dall’articolo 9 della legge federale del 19 giugno 199228 sulla protezione dei dati.
 4 Ogni persona interessata può richiedere la rettifica di dati personali inesatti.
 5 Le altre pretese degli interessati sono rette dall’articolo 25 della legge federale del
 19 giugno 1992 sulla protezione dei dati.
@@ -752,20 +765,12 @@ Art. 31
 
 Abrogazione e modifica del diritto vigente
 
-1 L’ordinanza del 20 gennaio 201024 concernente il rilascio di documenti di viaggio
+1 L’ordinanza del 20 gennaio 201029 concernente il rilascio di documenti di viaggio
 
 per stranieri è abrogata.
-2 La modifica del diritto vigente è disciplinata nell’allegato 4.
-
-Art. 32
-
-Disposizione transitoria
-
-Alle procedure relative al rilascio di un documento di viaggio, pendenti al momento
-dell’entrata in vigore della presente ordinanza, si applica il nuovo diritto.
-22
-23
-24
+27
+28
+29
 
 RS 172.041.1
 RS 235.1
@@ -774,9 +779,18 @@ RS 235.1
 11
 
 143.5
-Art. 33
 
 Documenti d’identità
+
+2 La modifica del diritto vigente è disciplinata nell’allegato 4.
+
+Art. 32
+
+Disposizione transitoria
+
+Alle procedure relative al rilascio di un documento di viaggio, pendenti al momento
+dell’entrata in vigore della presente ordinanza, si applica il nuovo diritto.
+Art. 33
 
 Entrata in vigore
 
@@ -788,7 +802,7 @@ La presente ordinanza entra in vigore il 1° dicembre 2012.
 
 Rilascio di documenti di viaggio per stranieri. O
 
-Allegato 125
+Allegato 130
 (art. 28)
 
 Autorizzazione per la consultazione
@@ -1055,7 +1069,7 @@ C
 
 C
 
-25
+30
 
 Nuovo testo giusta il n. II dell’O del 28 ott. 2015, in vigore dal 20 nov. 2015
 (RU 2015 4237).
@@ -1492,17 +1506,18 @@ lett. a e b ODV
 Registrazione di un
 visto di ritorno
 
+Emolumento per la
+perdita del documento
+per documento
+secondo l’art. 1 cpv. 1
+lett. a–c ODV
+
 CHF
 
 EUR
 
 CHF
 
-Emolumento per la
-perdita del documento
-per documento
-secondo l’art. 1 cpv. 1
-lett. a–c ODV
 CHF
 
 Minori
@@ -1557,19 +1572,26 @@ Servizio preposto
 SEM (DFGP)
 all’allestimento del
 documento di viaggio
-Quota per la produzione CHF
 
 Ricezione della
 domanda
 
-Quota della Confede- CHF
-razione in senso stretto
-CHF
-
 Rilevamento dei
 dati biometrici
+
+Quota per la produzione
+
+Quota della Confede- CHF
+razione in senso stretto
+
 Quota parte del
-centro CHF
+centro
+
+CHF
+
+CHF
+
+CHF
 
 Titolo di viaggio per rifugiati/passaporto per stranieri
 Minori
@@ -1592,7 +1614,6 @@ Adulti
 
 20.–
 
-Certificato d’identità
 Minori
 
 24.–
@@ -1613,7 +1634,9 @@ Adulti
 
 –
 
-Visto di ritorno senza dati biometrici26
+Certificato d’identità
+
+Visto di ritorno senza dati biometrici31
 Minori
 
 –
@@ -1641,7 +1664,7 @@ Minori
 Adulti
 
 importo
-residuo27
+residuo32
 
 25.–
 
@@ -1649,8 +1672,8 @@ residuo27
 
 Visto di ritorno con dati biometrici
 
-26
-27
+31
+32
 
 In una prima fase il visto di ritorno è rilasciato senza dati biometrici.
 I 20 franchi versati al Cantone sono dedotti dai 60 euro prelevati per il visto.
@@ -1666,9 +1689,9 @@ Allegato 4
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-…28
+…33
 
-28
+33
 
 18
 
