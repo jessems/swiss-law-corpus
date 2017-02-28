@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Ordonnance du 22 octobre 2008 sur l'entrée et l'octroi de visas (OEV)"
 short: "OEV"
 lang: "fr"
-version: "2016-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20161115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20161115-fr-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20170301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20170301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’entrée et l’octroi de visas
 142.204
 
 (OEV)
-du 22 octobre 2008 (Etat le 15 novembre 2016)
+du 22 octobre 2008 (Etat le 1er mars 2017)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -1510,13 +1510,11 @@ sont majeures;
 c.
 
 possèdent un passeport valable qui n’est signalé ni dans le RIPOL ni dans le
-SIS; et
+SIS, et
 
-d.
-
-ne font l’objet ni d’un signalement dans le RIPOL ou le SIS ni d’une mesure
-d’éloignement.
-
+d.129 ne font l’objet ni d’un signalement dans le RIPOL ou le SIS ni d’une mesure
+d’éloignement ou d’une expulsion au sens des art. 66a ou 66abis du code
+pénal130 ou 49a ou 49abis du code pénal militaire du 13 juin 1927131.
 2 La participation au contrôle automatisé à la frontière requiert un enregistrement
 
 préalable dans le système d’information visé à l’art. 39, sauf pour les titulaires d’un
@@ -1536,6 +1534,14 @@ une carte de participant au contrôle automatisé à la frontière.
 2 Afin d’établir la carte de participant au contrôle automatisé à la frontière, les
 
 autorités compétentes en matière de contrôle peuvent relever les données biométriques suivantes:
+
+126
+127
+128
+129
+130
+131
+
 a.
 
 empreintes digitales;
@@ -1544,25 +1550,28 @@ b.
 
 images faciales;
 
+[RO 2008 2229 4943 ch. I 21 6305 annexe ch. 17, 2009 6937 annexe 4 ch. II 18.
+RO 2013 855 art. 57]. Voir actuellement l’O N-SIS du 8 mars 2013 (RS 362.0).
+Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 4891).
+RS 0.142.112.681
+Nouvelle teneur selon le ch. I 2 de l’O du 1er fév. 2017 sur la mise en oeuvre de
+l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+RS 311.0
+RS 321.0
+
+21
+
+142.204
+
+Migration
+
 3 Une fois que les données sont enregistrées sur la carte, aucune donnée biométrique
 
 n’est conservée.
 4 Le contenu de la puce doit être sécurisé par des mesures appropriées.
 
-126
-
-[RO 2008 2229 4943 ch. I 21 6305 annexe ch. 17, 2009 6937 annexe 4 ch. II 18.
-RO 2013 855 art. 57]. Voir actuellement l’O N-SIS du 8 mars 2013 (RS 362.0).
-127 Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
-(RO 2012 4891).
-128 RS 0.142.112.681
-
-21
-
-142.204
 Art. 39
-
-Migration
 
 Système d’information
 
@@ -1638,7 +1647,14 @@ SIS peuvent être communiquées à l’autorité qui a diffusé le signalement.
 
 l’aéroport ou un tiers mandaté par lui quelles sont les personnes enregistrées dans le
 système d’information en vertu de l’art. 39.
+
+22
+
+Entrée et octroi de visas. O
+
 Art. 41
+
+142.204
 
 Responsabilité et effacement des données
 
@@ -1648,13 +1664,6 @@ d’information et du traitement des données personnelles.
 2 Les données d’une personne saisies dans le système d’information sont effacées
 
 sur-le-champ:
-
-22
-
-Entrée et octroi de visas. O
-
-142.204
-
 a.
 
 lorsque l’intéressé renonce à poursuivre sa participation au contrôle automatisé à la frontière;
@@ -1678,7 +1687,7 @@ protection des données applicable à l’aéroport.
 2 Si les dispositions cantonales de protection des données n’assurent pas un niveau
 
 de protection adéquat, la loi fédérale du 19 juin 1992 sur la protection des données
-(LPD)129 est applicable.
+(LPD)132 est applicable.
 3 Si une personne concernée veut faire valoir des droits, elle doit justifier de son
 
 identité et présenter une demande écrite à l’autorité responsable du contrôle à la
@@ -1694,24 +1703,16 @@ l’aéroport.
 2 Si les dispositions cantonales de protection des données n’assurent pas un niveau
 
 de protection adéquat, la sécurité des données est régie par l’ordonnance du 14 juin
-1993 relative à la loi fédérale sur la protection des données130, la section consacrée à
+1993 relative à la loi fédérale sur la protection des données133, la section consacrée à
 la sécurité informatique de l’ordonnance du 26 septembre 2003 sur l’informatique et
-la télécommunication dans l’administration fédérale131, ainsi que par les recommandations de l’Unité de stratégie informatique de la Confédération.
+la télécommunication dans l’administration fédérale134, ainsi que par les recommandations de l’Unité de stratégie informatique de la Confédération.
 3 Les autorités compétentes prennent, dans leurs domaines respectifs, les mesures
 
 organisationnelles et techniques propres à assurer la sécurité des données personnelles.
-Art. 44
 
-Statistique et analyse des données
-
-1 Si le système d’information est géré par une autorité cantonale, le traitement des
-
-données contenues dans le système d’information est régi par la loi cantonale sur la
-protection des données applicable à l’aéroport.
-
-129
-130
-131
+132
+133
+134
 
 RS 235.1
 RS 235.11
@@ -1721,12 +1722,19 @@ RO 2011 6093 art. 29 al. 1]. Voir actuellement l’O du 9 déc. 2011 (RS 172.010
 23
 
 142.204
+Art. 44
 
 Migration
 
+Statistique et analyse des données
+
+1 Si le système d’information est géré par une autorité cantonale, le traitement des
+
+données contenues dans le système d’information est régi par la loi cantonale sur la
+protection des données applicable à l’aéroport.
 2 Si les dispositions cantonales de protection des données n’assurent pas un niveau
 
-de protection adéquat, la LPD132 est applicable.
+de protection adéquat, la LPD135 est applicable.
 3 Les données doivent être traitées de manière à exclure toute identification de la
 
 personne concernée.
@@ -1788,16 +1796,8 @@ graphie faciale et enregistre les données biométriques recueillies.
 3 Les données visées à l’al. 1, let. a à f, sont extraites des documents de voyage et de
 
 vol. Lorsqu’elles ne peuvent être tirées de ces documents, on se référera aux déclarations de la personne concernée.
-Art. 47
 
-Conditions de la saisie des données
-
-Le système de reconnaissance des visages peut être utilisé lorsqu’une personne entre
-en Suisse par la voie aérienne, et qu’elle est soupçonnée d’immigrer illégalement ou
-de représenter une menace concrète pour la sûreté intérieure ou extérieure de la
-Suisse.
-
-132
+135
 
 24
 
@@ -1805,9 +1805,17 @@ RS 235.1
 
 Entrée et octroi de visas. O
 
-Art. 48
+Art. 47
 
 142.204
+
+Conditions de la saisie des données
+
+Le système de reconnaissance des visages peut être utilisé lorsqu’une personne entre
+en Suisse par la voie aérienne, et qu’elle est soupçonnée d’immigrer illégalement ou
+de représenter une menace concrète pour la sûreté intérieure ou extérieure de la
+Suisse.
+Art. 48
 
 Conditions de la consultation des données
 
@@ -1870,20 +1878,18 @@ effacées dès l’entrée en force de la décision ou dès la suspension de la 
 
 raison avec la photographie initiale, et les données biométriques y relatives doivent
 être détruites immédiatement après la consultation des données.
+25
+
+142.204
 Art. 52
+
+Migration
 
 Responsabilité
 
 Les autorités chargées des contrôles à la frontière sont responsables de la sécurité du
 système de reconnaissance des visages et de la légalité du traitement des données
 personnelles.
-
-25
-
-142.204
-
-Migration
-
 Art. 53
 
 Droits des personnes concernées, sécurité des données, statistiques et
@@ -1891,7 +1897,7 @@ analyse
 
 Les art. 41, al. 3 et 42 à 44 s’appliquent par analogie aux droits des personnes concernées, à la sécurité des données, aux statistiques et à l’analyse des données.
 
-Section 10a133
+Section 10a136
 Art. 53a
 
 Conseillers en matière de documents
@@ -1909,11 +1915,14 @@ conseillers en matière de documents sont autorisés à mener sur le territoire 
 Etat, la manière dont ils doivent s’annoncer et le statut qu’ils occupent.
 Art. 53b
 
-Collaboration134
+Collaboration137
 
 Le SEM, les autorités responsables du contrôle à la frontière qui détachent des
 conseillers en matière de documents et la Direction consulaire du DFAE (DC) se
-mettent d’accord sur les modalités de la collaboration, notamment:135
+mettent d’accord sur les modalités de la collaboration, notamment:138
+
+136
+
 a.
 
 les modalités du détachement de conseillers suisses en matière de documents;
@@ -1928,7 +1937,20 @@ c.
 les modalités du recours aux services de conseillers étrangers en matière de
 documents en Suisse.
 
-Art. 53c136
+Introduite par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5763).
+137 Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 4891).
+138 Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 4891).
+
+26
+
+Entrée et octroi de visas. O
+
+Art. 53c139
+
+142.204
 
 Recours aux services de conseillers suisses en matière de documents
 à l’étranger
@@ -1937,24 +1959,6 @@ Recours aux services de conseillers suisses en matière de documents
 
 de documents en accord avec les autorités responsables du contrôle à la frontière qui
 les détachent et la DC.
-
-133
-
-Introduite par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5763).
-134 Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
-(RO 2012 4891).
-135 Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
-(RO 2012 4891).
-136 Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
-(RO 2012 4891).
-
-26
-
-Entrée et octroi de visas. O
-
-142.204
-
 2 La
 
 DC peut, d’un commun accord avec le SEM et l’autorité responsable du
@@ -1978,7 +1982,7 @@ la réglementation relative à la formation mutuelle sur un lieu d’engagement.
 
 de documents ressortit aux autorités responsables du contrôle à la frontière qui
 détachent ces conseillers.
-Art. 53d137
+Art. 53d140
 
 Recours à des conseillers étrangers en matière de documents
 en Suisse
@@ -2010,35 +2014,34 @@ la réglementation relative à la formation mutuelle sur un lieu d’engagement.
 en matière de documents détachés en Suisse ressortit aux autorités responsables du
 contrôle à la frontière au lieu d’engagement.
 
-Section 11
+139
 
-Voies de droit
-
-Art. 54
-1 Les décisions visées aux art. 12, al. 3, 15, al. 1 et 2, ainsi que 29, al. 5, sont rendues
-
-au nom du SEM (art. 27) ou du DFAE (art. 30) au moyen du formulaire type figurant à l’annexe VI du code des visas CE138.139
-137
-
-Introduit par le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
+Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
 (RO 2012 4891).
-138 Cf. note de bas de page de l’art. 3, al. 2.
-139 Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
+140 Introduit par le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
 (RO 2012 4891).
 
 27
 
 142.204
 
+Section 11
+
 Migration
 
+Voies de droit
+
+Art. 54
+1 Les décisions visées aux art. 12, al. 3, 15, al. 1 et 2, ainsi que 29, al. 5, sont rendues
+
+au nom du SEM (art. 27) ou du DFAE (art. 30) au moyen du formulaire type figurant à l’annexe VI du code des visas CE141.142
 2 Lorsque l’entrée en Suisse est refusée à l’aéroport dans le cadre de l’examen des
 
 conditions d’entrée, le SEM rend une décision susceptible de recours conformément
 à l’art. 65, al. 2, LEtr.
 3 Les voies de droit cantonales sont ouvertes en cas de décision prononcée en vertu
 
-de l’art. 13b par une autorité cantonale compétente en matière d’étrangers.140
+de l’art. 13b par une autorité cantonale compétente en matière d’étrangers.143
 
 Section 12
 
@@ -2048,12 +2051,12 @@ Art. 55
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 24 octobre 2007 sur la procédure d’entrée et de visa141 est abrogée.
+L’ordonnance du 24 octobre 2007 sur la procédure d’entrée et de visa144 est abrogée.
 Art. 56
 
 Modification du droit en vigueur
 
-…142
+…145
 Art. 57
 
 Disposition transitoire
@@ -2066,50 +2069,54 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 12 décembre 2008.
 
-140
+141
+142
 
+Cf. note de bas de page de l’art. 3, al. 2.
 Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
 (RO 2012 4891).
-141 [RO 2007 5537 6657 annexe ch. 3]
-142 La mod. peut être consultée au RO 2008 5441.
+143 Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
+(RO 2012 4891).
+144 [RO 2007 5537 6657 annexe ch. 3]
+145 La mod. peut être consultée au RO 2008 5441.
 
 28
 
 Entrée et octroi de visas. O
 
 142.204
-Annexe 1143
+Annexe 1146
 (art. 1, al. 3)
 
 Accords d’association à Schengen
 Les accords d’association à Schengen comprennent les accords suivants:
 
-143
-144
-145
 146
 147
 148
 149
+150
+151
+152
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération
 suisse à la mise en œuvre, à l’application et au développement de l’acquis de
-Schengen144;
+Schengen147;
 
 b.
 
 Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil
 de l’Union européenne et la Confédération suisse concernant les Comités qui
-assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs145;
+assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs148;
 
 c.
 
 Arrangement du 22 septembre 2011 entre l’Union européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et
 la Confédération suisse sur la participation de ces Etats aux travaux des
 comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du
-développement de l’acquis de Schengen146;
+développement de l’acquis de Schengen149;
 
 d.
 
@@ -2117,19 +2124,19 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège147;
+d’asile introduite en Suisse, en Islande ou en Norvège150;
 
 e.
 
 Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de
 Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité
-instituant la Communauté européenne148;
+instituant la Communauté européenne151;
 
 f.
 
 Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur
 l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au
-développement de l’acquis de Schengen149.
+développement de l’acquis de Schengen152.
 
 Nouvelle teneur selon le ch. I de l’O du 18 sept. 2015, en vigueur depuis le 15 oct. 2015
 (RO 2015 3723).
@@ -2146,7 +2153,7 @@ RS 0.362.311
 
 Migration
 
-Annexe 2150
+Annexe 2153
 (art. 4, let. a)
 
 Etats dont les ressortissants sont soumis à l’obligation de visa dès
@@ -2159,7 +2166,7 @@ Monténégro
 Serbie
 Taïwan (Taipei chinois)
 
-150
+153
 
 30
 
@@ -2170,7 +2177,7 @@ Introduite par le ch. II de l’O du 12 juin 2015, en vigueur depuis le 1er juil
 
 Entrée et octroi de visas. O
 
-Annexe 3151
+Annexe 3154
 (art. 4, al. 4, let. b)
 
 Etats et collectivités territoriales dont les ressortissants sont
@@ -2266,7 +2273,7 @@ Venezuela
 Israël
 Kiribati
 Macao
-151
+154
 
 Introduite par le ch. II de l’O du 12 juin 2015 (RO 2015 1867). Nouvelle teneur selon le
 ch. I de l’O du DFJP du 21 oct. 2016, en vigueur depuis le 15 nov. 2016 (RO 2016 3721).

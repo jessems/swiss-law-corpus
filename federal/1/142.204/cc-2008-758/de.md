@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Verordnung vom 22. Oktober 2008 über die Einreise und die Visumerteilung (VEV)"
 short: "VEV"
 lang: "de"
-version: "2016-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20161115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20161115-de-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20170301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20170301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 142.204
 
 (VEV)
-vom 22. Oktober 2008 (Stand am 15. November 2016)
+vom 22. Oktober 2008 (Stand am 1. März 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 16. Dezember 20051 über die Ausländerinnen
@@ -1465,23 +1465,26 @@ c.
 
 einen gültigen Reisepass besitzen, der nicht im RIPOL oder im SIS ausgeschrieben ist; und
 
-d.
-
-nicht im RIPOL oder im SIS ausgeschrieben oder von einer Fernhaltemassnahme betroffen sind.
-
-2 Wer an der automatisierten Grenzkontrolle teilnehmen will, muss sich im Informa-
-
-tionssystem nach Artikel 39 registrieren lassen; davon ausgenommen sind Inhaberinnen und Inhaber eines biometrischen Passes.
-
+d.129 nicht im RIPOL oder im SIS ausgeschrieben oder von einer Fernhaltemassnahme oder von einer Landesverweisung nach Artikel 66a oder 66abis des
+Strafgesetzbuchs130 oder Artikel 49a oder 49abis des Militärstrafgesetzes
+vom 13. Juni 1927131 betroffen sind.
 125
 126
+127
+128
+129
+130
+131
 
 SR 361.0
 [AS 2008 2229 4943 Ziff. I 21 6305 Anhang Ziff. 17, 2009 6937 Anhang 4 Ziff. II 18.
 AS 2013 855 Art. 57]. Siehe heute: die V vom 8. März 2013 (SR 362.0).
-127 Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
+Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
 (AS 2012 4891).
-128 SR 0.142.112.681
+SR 0.142.112.681
+Fassung gemäss Ziff. I 2 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+SR 311.0
+SR 321.0
 
 21
 
@@ -1489,6 +1492,9 @@ AS 2013 855 Art. 57]. Siehe heute: die V vom 8. März 2013 (SR 362.0).
 
 Migration
 
+2 Wer an der automatisierten Grenzkontrolle teilnehmen will, muss sich im Informa-
+
+tionssystem nach Artikel 39 registrieren lassen; davon ausgenommen sind Inhaberinnen und Inhaber eines biometrischen Passes.
 3 Die für die Grenzkontrollen zuständigen Behörden informieren die Personen, die
 
 an der automatisierten Grenzkontrolle teilnehmen wollen, über die Details der Teilnahme.
@@ -1574,16 +1580,15 @@ Berechtigung zur Teilnahme an der automatisierten Grenzkontrolle.
 3 Im Informationssystem werden zudem Journale geführt über die bei der Registrie-
 
 rung erfolgte Überprüfung der Teilnahmevoraussetzungen.
-4 Die Personen, die sich für die automatisierte Grenzkontrolle registrieren, müssen
-
-ihre schriftliche Einwilligung zur Bearbeitung der Personendaten geben. Sie sind vor
-
 22
 
 Einreise und Visumerteilung. V
 
 142.204
 
+4 Die Personen, die sich für die automatisierte Grenzkontrolle registrieren, müssen
+
+ihre schriftliche Einwilligung zur Bearbeitung der Personendaten geben. Sie sind vor
 der Registrierung über den Inhaber des Informationssystems, den Zweck der Datenbearbeitung und die Kategorien der Datenempfänger zu informieren.
 Art. 40
 
@@ -1632,35 +1637,33 @@ kantonalen Datenschutzgesetz.
 2 Soweit
 
 die kantonalen Datenschutzvorschriften keinen angemessenen Schutz
-gewährleisten, findet das Bundesgesetz vom 19. Juni 1992129 über den Datenschutz
+gewährleisten, findet das Bundesgesetz vom 19. Juni 1992132 über den Datenschutz
 Anwendung.
 3 Will eine betroffene Person Rechte geltend machen, so hat sie sich über ihre Identität auszuweisen und ein schriftliches Gesuch bei der für die Grenzkontrollen zuständigen Behörde einzureichen.
 
-Art. 43
-
-Datensicherheit
-
-1 Wird das Informationssystem von einer kantonalen Behörde betrieben, so richtet
-
-sich die Datensicherheit nach dem für den Flughafen geltenden kantonalen Datenschutzgesetz.
-
-129
+132
 
 SR 235.1
 
 23
 
 142.204
+Art. 43
 
 Migration
 
+Datensicherheit
+
+1 Wird das Informationssystem von einer kantonalen Behörde betrieben, so richtet
+
+sich die Datensicherheit nach dem für den Flughafen geltenden kantonalen Datenschutzgesetz.
 2 Soweit
 
 die kantonalen Datenschutzvorschriften keinen angemessenen Schutz
 gewährleisten, richtet sich die Datensicherheit nach der Verordnung vom 14. Juni
-1993130 zum Bundesgesetz über den Datenschutz, nach dem Abschnitt über die
+1993133 zum Bundesgesetz über den Datenschutz, nach dem Abschnitt über die
 Informatiksicherheit in der Bundesinformatikverordnung vom 26. September
-2003131 sowie nach den Empfehlungen des Informatikstrategieorgans des Bundes.
+2003134 sowie nach den Empfehlungen des Informatikstrategieorgans des Bundes.
 3 Die zuständigen Behörden treffen in ihrem Bereich die angemessenen organisatori-
 
 schen und technischen Massnahmen zur Sicherung der Personendaten.
@@ -1675,7 +1678,7 @@ Flughafen geltenden kantonalen Datenschutzgesetz.
 2 Soweit
 
 die kantonalen Datenschutzvorschriften keinen angemessenen Schutz
-gewährleisten, findet das Bundesgesetz vom 19. Juni 1992132 über den Datenschutz
+gewährleisten, findet das Bundesgesetz vom 19. Juni 1992135 über den Datenschutz
 Anwendung.
 
 3 Die Daten müssen so bearbeitet werden, dass jegliche Zuordnung zu den betroffe-
@@ -1695,8 +1698,8 @@ Inhalt des Gesichtserkennungssystems
 
 1 Im Gesichtserkennungssystem werden folgende Daten erfasst und gespeichert:
 
-130
-131
+133
+134
 
 a.
 
@@ -1710,6 +1713,16 @@ c.
 
 Geburtsdatum;
 
+SR 235.11
+[AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 4491.
+AS 2011 6093 Art. 29 Abs. 1]. Siehe heute: die Bundesinformatikverordnung vom
+9. Dez. 2011 (SR 172.010.58).
+135 SR 235.1
+
+24
+
+Einreise und Visumerteilung. V
+
 d.
 
 Geschlecht;
@@ -1718,21 +1731,11 @@ e.
 
 Staatsangehörigkeit;
 
+142.204
+
 f.
 
 Abflugort;
-
-SR 235.11
-[AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 4491.
-AS 2011 6093 Art. 29 Abs. 1]. Siehe heute: die Bundesinformatikverordnung vom
-9. Dez. 2011 (SR 172.010.58).
-132 SR 235.1
-
-24
-
-Einreise und Visumerteilung. V
-
-142.204
 
 g.
 
@@ -1796,6 +1799,11 @@ benötigen:
 a.
 
 SEM;
+25
+
+142.204
+
+Migration
 
 b.
 
@@ -1805,12 +1813,7 @@ c.
 
 Auslandvertretungen.
 
-25
-
-142.204
 Art. 51
-
-Migration
 
 Löschung der Daten
 
@@ -1839,7 +1842,7 @@ Rechte der Betroffenen, Datensicherheit, Statistik und Auswertung
 Die Rechte der Betroffenen, die Datensicherheit, die Statistik und die Auswertung
 richten sich sinngemäss nach den Artikeln 41 Absatz 3 und 4244.
 
-10a. Abschnitt:133 Dokumentenberaterinnen und -berater
+10a. Abschnitt:136 Dokumentenberaterinnen und -berater
 Art. 53a
 
 Abkommen über den Einsatz von Dokumentenberaterinnen und
@@ -1854,28 +1857,24 @@ Staaten Abkommen über den Einsatz von Dokumentenberaterinnen und -beratern
 
 die Dokumentenberaterinnen und -berater im Hoheitsgebiet des anderen Staates
 nachgehen dürfen, wie sie sich anmelden müssen und welchen Status sie innehaben.
-Art. 53b
 
-Zusammenarbeit134
-
-Das SEM, die entsendenden Grenzkontrollbehörden und die konsularische Direktion
-des EDA (KD) regeln ihre Zusammenarbeit, insbesondere:135
-
-133
-
-Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5763).
-134 Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 4891).
-135 Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 4891).
+136
 
 26
 
+Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5763).
+
 Einreise und Visumerteilung. V
+
+Art. 53b
 
 142.204
 
+Zusammenarbeit137
+
+Das SEM, die entsendenden Grenzkontrollbehörden und die konsularische Direktion
+des EDA (KD) regeln ihre Zusammenarbeit, insbesondere:138
 a.
 
 die Modalitäten für die Entsendung der schweizerischen Dokumentenberaterinnen und -berater;
@@ -1889,7 +1888,7 @@ c.
 die Modalitäten für den Einsatz der ausländischen Dokumentenberaterinnen
 und -berater in der Schweiz.
 
-Art. 53c136
+Art. 53c139
 
 Einsatz schweizerischer Dokumentenberaterinnen und -berater
 im Ausland
@@ -1920,7 +1919,7 @@ die Regelung von gegenseitigen Ausbildungen am Einsatzort.
 3 Die entsendenden Grenzkontrollbehörden sind für die operative Umsetzung der
 
 Einsätze der Dokumentenberaterinnen und -berater zuständig.
-Art. 53d137
+Art. 53d140
 
 Einsatz ausländischer Dokumentenberaterinnen und -berater
 in der Schweiz
@@ -1931,6 +1930,24 @@ mentenberaterinnen und -berater im Einvernehmen mit den ausländischen Entsendun
 2 Das SEM kann im Einvernehmen mit den schweizerischen Grenzkontrollbehörden
 
 am Einsatzort mit den ausländischen Entsendungsbehörden Vereinbarungen über die
+
+137
+
+Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4891).
+138 Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4891).
+139 Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4891).
+140 Eingefügt durch Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4891).
+
+27
+
+142.204
+
+Migration
+
 operative Zusammenarbeit abschliessen. Die Vereinbarungen können namentlich
 beinhalten:
 a.
@@ -1945,19 +1962,6 @@ c.
 
 die Regelung von gegenseitigen Ausbildungen am Einsatzort.
 
-136
-
-Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 4891).
-137 Eingefügt durch Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 4891).
-
-27
-
-142.204
-
-Migration
-
 3 Die schweizerischen Grenzkontrollbehörden am Einsatzort sind für die operative
 
 Umsetzung der Einsätze ausländischer Dokumentenberaterinnen und -berater in der
@@ -1968,84 +1972,92 @@ Art. 54
 1 Die Verfügungen nach den Artikeln 12 Absatz 3, 15 Absätze 1 und 2 und 29
 
 Absatz 5 werden im Namen des SEM (Art. 27) oder des EDA (Art. 30) mit dem
-Standardformular nach Anhang VI des EG-Visakodex138 erlassen.139
+Standardformular nach Anhang VI des EG-Visakodex141 erlassen.142
 2 Wird einer Ausländerin oder einem Ausländer im Rahmen einer Kontrolle der
 
 Einreisevoraussetzungen am Flughafen die Einreise in die Schweiz verweigert, so
 erlässt das SEM eine beschwerdefähige Verfügung nach Artikel 65 Absatz 2 AuG.
 3 Gegen Verfügungen der kantonalen Ausländerbehörden nach Artikel 13b stehen
 
-die kantonalen Rechtswege offen.140
+die kantonalen Rechtswege offen.143
 
 12. Abschnitt: Schlussbestimmungen
 Art. 55
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 24. Oktober 2007141 über das Einreise- und Visumverfahren
+Die Verordnung vom 24. Oktober 2007144 über das Einreise- und Visumverfahren
 wird aufgehoben.
 Art. 56
 
 Änderung des bisherigen Rechts
 
-…142
+…145
 Art. 57
 
 Übergangsbestimmung
 
 Verfahren, die bei Inkrafttreten dieser Verordnung hängig sind, werden nach neuem
 Recht fortgeführt.
+141
+142
+
+Siehe Fussnote zu Art. 3 Abs. 2.
+Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4891).
+143 Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
+(AS 2012 4891).
+144 [AS 2007 5537 6657 Anhang Ziff. 3]
+145 Die Änderung kann unter AS 2008 5441 konsultiert werden.
+
+28
+
+Einreise und Visumerteilung. V
+
 Art. 58
+
+142.204
 
 Inkrafttreten
 
 Diese Verordnung tritt am 12. Dezember 2008 in Kraft.
 
-138
-139
-
-Siehe Fussnote zu Art. 3 Abs. 2.
-Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 4891).
-140 Fassung gemäss Ziff. I der V vom 14. Sept. 2012, in Kraft seit 1. Okt. 2012
-(AS 2012 4891).
-141 [AS 2007 5537 6657 Anhang Ziff. 3]
-142 Die Änderung kann unter AS 2008 5441 konsultiert werden.
-
-28
+29
 
 142.204
 
-Einreise und Visumerteilung. V
+Migration
 
-Anhang 1143
+Anhang 1146
 (Art. 1 Abs.3)
 
 Schengen-Assoziierungsabkommen
 Die Schengen-Assoziierungsabkommen umfassen:
 
-143
-144
-145
 146
 147
 148
 149
+150
+151
+152
+
+30
 
 a.
 
-Abkommen vom 26. Oktober 2004144 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft
+Abkommen vom 26. Oktober 2004147 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft
 über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und
 Entwicklung des Schengen-Besitzstands;
 
 b.
 
-Abkommen vom 26. Oktober 2004145 in Form eines Briefwechsels zwischen
+Abkommen vom 26. Oktober 2004148 in Form eines Briefwechsels zwischen
 dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
 
 c.
 
-Vereinbarung vom 22. September 2011146 zwischen der Europäischen Union
+Vereinbarung vom 22. September 2011149 zwischen der Europäischen Union
 sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich
 Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung
 dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission
@@ -2053,19 +2065,19 @@ bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anw
 
 d.
 
-Übereinkommen vom 17. Dezember 2004147 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 2004150 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
 e.
 
-Abkommen vom 28. April 2005148 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
+Abkommen vom 28. April 2005151 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
 und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
 
 f.
 
-Protokoll vom 28. Februar 2008149 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
+Protokoll vom 28. Februar 2008152 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
 dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft,
 der Europäischen Union und der Europäischen Gemeinschaft über die Asso-
 
@@ -2078,21 +2090,19 @@ SR 0.362.32
 SR 0.362.33
 SR 0.362.311
 
-29
+Einreise und Visumerteilung. V
+
+142.204
+
+ziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+
+31
 
 142.204
 
 Migration
 
-ziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
-
-30
-
-142.204
-
-Einreise und Visumerteilung. V
-
-Anhang 2150
+Anhang 2153
 (Art. 4 Bst. a)
 
 Staaten, deren Staatsangehörige ab dem ersten Tag der
@@ -2105,18 +2115,18 @@ Montenegro
 Serbien
 Taiwan (Chinesisches Taipei)
 
-150
+153
+
+32
 
 Eingefügt durch Ziff. II der V vom 12. Juni 2015, in Kraft seit 1. Juli 2015
 (AS 2015 1867).
 
-31
-
 142.204
 
-Migration
+Einreise und Visumerteilung. V
 
-Anhang 3151
+Anhang 3154
 (Art. 4 Abs. 4 Bst. b)
 
 Staaten und Gebietskörperschaften, deren Angehörige ab dem
@@ -2212,9 +2222,15 @@ Vereinigte Staaten
 Mauritius
 Mexiko
 Mikronesien
-151
-
-32
+154
 
 Eingefügt durch Ziff. II der V vom 12. Juni 2015 (AS 2015 1867). Fassung gemäss Ziff. I
 der V des EJPD vom 21. Okt. 2016, in Kraft seit 15. Nov. 2016 (AS 2016 3721).
+
+33
+
+142.204
+
+34
+
+Migration
