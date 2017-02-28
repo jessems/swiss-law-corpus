@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/855"
 title: "Verordnung vom 3. Dezember 2015 der Eidgenössischen Finanzmarktaufsicht über die Finanzmarktinfrastrukturen und das Marktverhalten im Effekten- und Derivatehandel (Finanzmarktinfrastrukturverordnung-FINMA, FinfraV-FINMA)"
 short: "FinfraV-FINMA"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-855-20160101-de-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20170301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-855-20170301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ der Eidgenössischen Finanzmarktaufsicht
 über die Finanzmarktinfrastrukturen und
 das Marktverhalten im Effekten- und Derivatehandel
 (Finanzmarktinfrastrukturverordnung-FINMA, FinfraV-FINMA)
-vom 3. Dezember 2015 (Stand am 1. Januar 2016)
+vom 3. Dezember 2015 (Stand am 1. März 2017)
 
 Die Eidgenössische Finanzmarktaufsicht (FINMA),
 gestützt auf Artikel 15 Absatz 3 des Börsengesetzes vom 24. März 19951 (BEHG),
@@ -295,7 +295,7 @@ Offenlegung von Beteiligungen und Übernahmesachen
 Art. 8
 
 Schriftverkehr
-(Art. 123 Abs. 1, Art. 139 Abs. 5 FinfraG)
+(Art. 123 Abs. 1, 139 Abs. 5 FinfraG)
 
 1 Per Telefax oder E-Mail übermittelte Meldungen und Eingaben betreffend die
 
@@ -341,46 +341,35 @@ ihrem Handelskalender für den börslichen Handel zur Verfügung steht.
 Art. 10
 
 Grundsätze
-(Art. 120 Abs. 1 und 3, Art. 123 Abs. 1 FinfraG)
+(Art. 120 Abs. 1 und 3, 123 Abs. 1 FinfraG)
 
 1 Meldepflichtig sind die wirtschaftlich Berechtigten an Beteiligungspapieren nach
 
 Artikel 120 Absatz 1 FinfraG. Als wirtschaftlich berechtigt gilt, wer die aus einer
 Beteiligung fliessenden Stimmrechte kontrolliert und das wirtschaftliche Risiko aus
 der Beteiligung trägt.
-2 Werden die Stimmrechte nicht direkt oder indirekt durch die wirtschaftlich berechtigte Person ausgeübt, so gilt Artikel 120 Absatz 3 FinfraG. Meldepflichtig ist, wer
-zur Ausübung der Stimmrechte nach freiem Ermessen ermächtigt ist. Als zur Ausübung der Stimmrechte nach freiem Ermessen ermächtigt gilt bei juristischen Personen, wer diese direkt oder indirekt beherrscht.
-3 Keine Meldepflicht entsteht, wenn:
-
-a.
+2 Werden die Stimmrechte nicht direkt oder indirekt durch die wirtschaftlich berechtigte Person ausgeübt, so ist nach Artikel 120 Absatz 3 FinfraG zudem meldepflichtig, wer zur Ausübung der Stimmrechte nach freiem Ermessen ermächtigt ist. Wird
+die Person, die zur Ausübung der Stimmrechte nach freiem Ermessen ermächtigt ist,
+direkt oder indirekt beherrscht, gilt deren Meldepflicht auch als erfüllt, wenn die
+beherrschende Person auf konsolidierter Basis meldet. Die beherrschende Person gilt
+in diesem Fall als meldepflichtig.8
 
 7
+8
 
-das Erreichen eines Grenzwerts gemeldet worden ist und dieser überschritten
-wird, ohne dass der nächsthöhere Grenzwert erreicht oder überschritten
-wird;
 SR 172.021.2
+Fassung gemäss Ziff. I der V der FINMA vom 26. Jan. 2017, in Kraft seit 1. März 2017
+(AS 2017 547).
 
 5
 
 958.111
+Art. 11
 
 Finanzmarktinfrastrukturen
 
-b.
-
-das Erreichen oder Überschreiten eines Grenzwerts gemeldet worden ist und
-dieser von oben wieder erreicht wird, ohne dass der nächsthöhere Grenzwert
-erreicht oder überschritten worden ist;
-
-c.
-
-ein Grenzwert innerhalb eines Börsentages vorübergehend erreicht, überoder unterschritten wird.
-
-Art. 11
-
 Indirekter Erwerb und indirekte Veräusserung
-(Art. 120 Abs. 5, Art. 123 Abs. 1 FinfraG)
+(Art. 120 Abs. 5, 123 Abs. 1 FinfraG)
 
 Als indirekter Erwerb oder indirekte Veräusserung einer Beteiligung gelten namentlich:
 a.
@@ -401,7 +390,7 @@ oder indirekt Beteiligungspapiere hält.
 Art. 12
 
 Handeln in gemeinsamer Absprache oder als organisierte Gruppe
-(Art. 120 Abs. 1, Art. 121, Art. 123 Abs. 1 FinfraG)
+(Art. 120 Abs. 1, 121, 123 Abs. 1 FinfraG)
 
 1 In gemeinsamer Absprache oder als organisierte Gruppe handelt, wer seine Verhal-
 
@@ -416,7 +405,7 @@ nenkreises und der Art der Absprache oder der Gruppe.
 Art. 13
 
 Entstehen der Meldepflicht
-(Art. 120 Abs. 1, 3 und 4, Art. 123 Abs. 1 FinfraG)
+(Art. 120 Abs. 1, 3 und 4, 123 Abs. 1 FinfraG)
 
 1 Die Meldepflicht gemäss Artikel 120 Absatz 1 FinfraG entsteht mit der Begrün-
 
@@ -425,13 +414,6 @@ damit keine Rechtspflichten verbunden sind, keine Meldepflicht aus.
 2 Die Entstehung der Meldepflicht im Zeitpunkt des Verpflichtungsgeschäfts gemäss
 
 Absatz 1 und ein damit verbundenes Auseinanderfallen von wirtschaftlicher Berechtigung und Stimmrechtsausübung lösen weder für den Erwerber noch für den Veräusserer eine separate Meldepflicht gemäss Artikel 120 Absatz 3 FinfraG aus.
-
-6
-
-Finanzmarktinfrastrukturverordnung-FINMA
-
-958.111
-
 3 Beim Erreichen, Über- oder Unterschreiten eines Grenzwerts infolge einer Erhö-
 
 hung, Herabsetzung oder Umstrukturierung des Gesellschaftskapitals entsteht die
@@ -439,10 +421,16 @@ Meldepflicht für Gesellschaften mit Sitz in der Schweiz mit der entsprechenden
 Veröffentlichung im Schweizerischen Handelsamtsblatt. Für Gesellschaften mit Sitz
 im Ausland, deren Beteiligungspapiere ganz oder teilweise in der Schweiz hauptkotiert sind, entsteht die Meldepflicht im Zeitpunkt der Veröffentlichung gemäss
 Artikel 115 Absatz 3 FinfraV .
+6
+
+Finanzmarktinfrastrukturverordnung-FINMA
+
 Art. 14
 
+958.111
+
 Berechnung der zu meldenden Positionen
-(Art. 120 Abs. 1 und 3, Art. 123 Abs. 1 FinfraG)
+(Art. 120 Abs. 1 und 3, 123 Abs. 1 FinfraG)
 
 1 Wer
 
@@ -475,7 +463,7 @@ massgebend.
 Art. 15
 
 Beteiligungsderivate
-(Art. 120 Abs. 1 , 4 und 5, Art. 123 Abs. 1 FinfraG)
+(Art. 120 Abs. 1 , 4 und 5, 123 Abs. 1 FinfraG)
 
 1 Beteiligungsderivate im Sinne dieser Verordnung sind Instrumente, deren Wert
 
@@ -485,12 +473,6 @@ sich zumindest teilweise vom Wert oder der Wertentwicklung von Beteiligungspapie
 a.
 
 der Erwerb oder die Veräusserung von Wandel- und Erwerbsrechten, insbesondere Call-Optionen, sowie von Veräusserungsrechten, insbesondere PutOptionen, die eine Realerfüllung vorsehen oder zulassen;
-
-7
-
-958.111
-
-Finanzmarktinfrastrukturen
 
 b.
 
@@ -507,10 +489,16 @@ weitere Differenzgeschäfte wie Contracts for Difference, Financial Futures.
 
 gungsderivaten ist erneut zu melden, wenn dadurch einer der Grenzwerte nach
 Artikel 120 Absatz 1 FinfraG erreicht, über- oder unterschritten wird.
+
+7
+
+958.111
 Art. 16
 
+Finanzmarktinfrastrukturen
+
 Weitere zu meldende Tatbestände
-(Art. 120 Abs. 1 und 4, Art. 123 Abs. 1 FinfraG)
+(Art. 120 Abs. 1 und 4, 123 Abs. 1 FinfraG)
 
 1 Eine
 
@@ -526,7 +514,7 @@ bei Erwerb oder Veräusserung eigener Beteiligungspapiere durch eine Gesellschaf
 
 c.
 
-bei Erwerb und Veräusserung von Beteiligungspapieren für interne Sondervermögen nach Artikel 4 des Kollektivanlagengesetzes vom 23. Juni 20068
+bei Erwerb und Veräusserung von Beteiligungspapieren für interne Sondervermögen nach Artikel 4 des Kollektivanlagengesetzes vom 23. Juni 20069
 (KAG);
 
 d.
@@ -544,7 +532,7 @@ Buchstaben c, d und f sowie 3 lösen erneut eine Meldepflicht aus.
 Art. 17
 
 Effektenleihe und vergleichbare Geschäfte
-(Art. 120 Abs. 1, Art. 123 Abs. 1 FinfraG)
+(Art. 120 Abs. 1, 123 Abs. 1 FinfraG)
 
 1 Leihgeschäfte und vergleichbare Geschäfte wie insbesondere die Veräusserung
 
@@ -552,11 +540,6 @@ von Effekten mit Rückkaufsverpflichtung (Repo-Geschäfte) oder Sicherungsübere
 2 Meldepflichtig ist nur die Vertragspartei, welche im Rahmen solcher Geschäfte die
 
 Effekten vorübergehend übernimmt:
-
-8
-
-8
-
 a.
 
 bei Leihgeschäften: der Borger oder die Borgerin;
@@ -565,13 +548,7 @@ b.
 
 bei Geschäften mit Rückkaufsverpflichtung: der Erwerber oder die Erwerberin; sowie
 
-SR 951.31
-
-Finanzmarktinfrastrukturverordnung-FINMA
-
 c.
-
-958.111
 
 bei Sicherungsübereignungen: der Sicherungsnehmer oder die Sicherungsnehmerin.
 
@@ -584,14 +561,25 @@ Absatz 1 FinfraG erneut eine Meldepflicht.
 4 Leihgeschäfte und Geschäfte mit Rückkaufsverpflichtungen sind nicht zu melden,
 
 sofern sie standardisiert über Handelsplattformen zum Zweck der Liquiditätsbewirtschaftung abgewickelt werden.
+
+9
+
+8
+
+SR 951.31
+
+Finanzmarktinfrastrukturverordnung-FINMA
+
 Art. 18
 
+958.111
+
 Kollektive Kapitalanlagen
-(Art. 120 Abs. 1, Art. 121, Art. 123 Abs. 1 FinfraG)
+(Art. 120 Abs. 1, 121, 123 Abs. 1 FinfraG)
 
 1 Die Meldepflichten gemäss Artikel 120 Absatz 1 FinfraG sind für Beteiligungen
 
-genehmigter kollektiver Kapitalanlagen gemäss KAG9 durch den Bewilligungsträger10 (Art. 13 Abs. 2 Bst. a–d KAG sowie Art. 15 i. V. m. Art. 120 Abs. 1 KAG) zu
+genehmigter kollektiver Kapitalanlagen gemäss KAG10 durch den Bewilligungsträger11 (Art. 13 Abs. 2 Bst. a–d KAG sowie Art. 15 i. V. m. Art. 120 Abs. 1 KAG) zu
 erfüllen.
 2 Für die Erfüllung der Meldepflicht gilt:
 
@@ -625,13 +613,24 @@ Absatz 1 FinfraG durch den Konzern erfüllt.
 5 Die Unabhängigkeit der Fondsleitung oder der Gesellschaft setzt namentlich Fol-
 
 gendes voraus:
+
+10
+11
+
 a.
 
-9
-10
-
-personelle Unabhängigkeit: Die die Ausübung des Stimmrechts kontrollierenden Personen der Fondsleitung oder der Gesellschaft handeln unabhängig
+Personelle Unabhängigkeit: Die die Ausübung des Stimmrechts kontrollierenden Personen der Fondsleitung oder der Gesellschaft handeln unabhängig
 von der Konzernobergesellschaft und von Gesellschaften, die von ihr beherrscht werden.
+
+b.
+
+Organisatorische Unabhängigkeit: Der Konzern gewährleistet durch seine
+Organisationsstrukturen, dass:
+1. die Konzernobergesellschaft und andere Gesellschaften, die von ihr beherrscht werden, nicht in Form von Weisungen oder in anderer Weise
+auf die Stimmrechtsausübung der Fondsleitung oder der Gesellschaft
+einwirken; und
+2. zwischen der Fondsleitung oder der Gesellschaft und der Konzernobergesellschaft oder anderen Gesellschaften, die von ihr beherrscht werden, keine Informationen ausgetauscht oder verbreitet werden, die sich
+auf die Stimmrechtsausübung auswirken können.
 
 SR 951.31
 Weil es sich bei den Bewilligungsträgern überwiegend um Gesellschaften handelt, wird
@@ -640,17 +639,8 @@ hier auf die Paarform verzichtet.
 9
 
 958.111
-b.
 
 Finanzmarktinfrastrukturen
-
-organisatorische Unabhängigkeit: Der Konzern gewährleistet durch seine
-Organisationsstrukturen, dass:
-1. die Konzernobergesellschaft und andere Gesellschaften, die von ihr beherrscht werden, nicht in Form von Weisungen oder in anderer Weise
-auf die Stimmrechtsausübung der Fondsleitung oder der Gesellschaft
-einwirken, und
-2. zwischen der Fondsleitung oder der Gesellschaft und der Konzernobergesellschaft oder anderen Gesellschaften, die von ihr beherrscht werden, keine Informationen ausgetauscht oder verbreitet werden, die sich
-auf die Stimmrechtsausübung auswirken können.
 
 6 In den Fällen nach Absatz 3 muss der Konzern der zuständigen Offenlegungsstelle
 
@@ -696,22 +686,11 @@ Abrechnung oder Abwicklung von Geschäften halten.
 
 2 Die Berechnung nach Absatz 1 ist nur zulässig, sofern für diese Anteile keine
 
-Absicht besteht, die Stimmrechte auszuüben oder anderweitig auf die Geschäftsführung des Emittenten11 Einfluss zu nehmen, und der Stimmrechtsanteil insgesamt
+Absicht besteht, die Stimmrechte auszuüben oder anderweitig auf die Geschäftsführung des Emittenten12 Einfluss zu nehmen, und der Stimmrechtsanteil insgesamt
 10 Prozent der Stimmrechte nicht übersteigt.
-11
+3 Beteiligungspapiere für interne Sondervermögen nach Artikel 4 KAG13 sind den
 
-10
-
-Weil es sich bei den Emittenten überwiegend um juristische Personen handelt, wird hier
-auf die Paarform verzichtet.
-
-Finanzmarktinfrastrukturverordnung-FINMA
-
-958.111
-
-3 Beteiligungspapiere für interne Sondervermögen nach Artikel 4 KAG12 sind den
 eigenen Beständen der Bank oder des Effektenhändlers zuzurechnen.
-
 Art. 20
 
 Übernahmeverfahren
@@ -723,9 +702,23 @@ der Veröffentlichung der Voranmeldung des Übernahmeangebots oder des
 Prospekts zu diesem Angebot (Angebotsprospekt) bis zum Ende der Nachfrist gelten
 für folgende Personen ausschliesslich die von der Übernahmekommission gestützt
 auf Artikel 134 Absatz 5 FinfraG erlassenen Meldepflichten:
+
+12
+13
+
+10
+
+Weil es sich bei den Emittenten überwiegend um juristische Personen handelt, wird hier
+auf die Paarform verzichtet.
+SR 951.31
+
+Finanzmarktinfrastrukturverordnung-FINMA
+
+958.111
+
 a.
 
-den Anbieter13;
+den Anbieter14;
 
 b.
 
@@ -770,18 +763,8 @@ Inhalt der Meldung
 (Art. 123 Abs. 1 FinfraG)
 
 1 Die Meldung enthält folgende Angaben:
-12
-13
 
-SR 951.31
-Weil es sich bei den Anbietern überwiegend um juristische Personen handelt, wird hier
-auf die Paarform verzichtet.
-
-11
-
-958.111
-
-Finanzmarktinfrastrukturen
+14
 
 a.
 
@@ -795,7 +778,19 @@ b.
 Meldepflicht auslösender Sachverhalt wie:
 1. Erwerb,
 2. Veräusserung,
-3. Übertragung der Stimmrechte zur Ausübung nach freiem Ermessen
+
+Weil es sich bei den Anbietern überwiegend um juristische Personen handelt, wird hier
+auf die Paarform verzichtet.
+
+11
+
+958.111
+
+Finanzmarktinfrastrukturen
+
+3.
+
+Übertragung der Stimmrechte zur Ausübung nach freiem Ermessen
 (Artikel 120 Absatz 3 FinfraG),
 4. Ausübung oder Nicht-Ausübung von Beteiligungsderivaten nach Artikel 15,
 5. Effektenleihe und vergleichbare Geschäfte nach Artikel 17,
@@ -804,7 +799,6 @@ Meldepflicht auslösender Sachverhalt wie:
 8. Begründung einer gemeinsamen Absprache,
 9. Änderung in der Zusammensetzung einer Gruppe, oder
 10. Änderung gemeldeter Angaben;
-
 c.
 
 Datum der Entstehung der Meldepflicht;
@@ -821,13 +815,16 @@ Name, Vorname und Wohnort beziehungsweise Firma und Sitz der erwerbenden oder de
 2 Die Angaben nach Absatz 1 sind in folgenden Fällen namentlich mit nachstehen-
 
 den Angaben zu ergänzen:
+a.15 in Fällen von Artikel 120 Absatz 3 FinfraG:
+1. in der Meldung der zur Ausübung der Stimmrechte nach freiem Ermessen berechtigten Person: der von der Ausübungsermächtigung erfasste
+Anteil der Stimmrechte,
+2. Hinweis, sofern die Meldung nicht durch den nach freiem Ermessen
+Ermächtigten erfolgt, sondern durch denjenigen, der diesen direkt oder
+indirekt beherrscht (konsolidierte Meldung);
+
+15
 
 12
-
-a.
-
-in Fällen von Artikel 120 Absatz 3 FinfraG: in der Meldung der zur Ausübung der Stimmrechte nach freiem Ermessen berechtigten Person der von
-der Ausübungsermächtigung erfasste Anteil der Stimmrechte;
 
 b.
 
@@ -849,6 +846,9 @@ sind: die Angabe der wesentlichen Bedingungen wie:
 4. den Ausübungspreis,
 5. die Ausübungsfrist,
 6. die Ausübungsart;
+
+Fassung gemäss Ziff. I der V der FINMA vom 26. Jan. 2017, in Kraft seit 1. März 2017
+(AS 2017 547).
 
 Finanzmarktinfrastrukturverordnung-FINMA
 
@@ -898,7 +898,7 @@ nach Entstehen der Meldepflicht sowohl die Meldung an die zuständige Offenlegun
 Art. 25
 
 Veröffentlichung
-(Art. 123 Abs. 1, Art. 124 FinfraG)
+(Art. 123 Abs. 1, 124 FinfraG)
 
 1 Die Gesellschaft veröffentlicht die Meldung nach Artikel 22 über die von der
 
@@ -920,7 +920,7 @@ vorgängig zu informieren.
 Art. 26
 
 Ausnahmen und Erleichterungen
-(Art. 123 Abs. 1 und 2, Art. 124 FinfraG)
+(Art. 123 Abs. 1 und 2, 124 FinfraG)
 
 1 Aus wichtigen Gründen können Ausnahmen oder Erleichterungen von der Melde-
 
@@ -948,7 +948,7 @@ Gesuche für bereits abgeschlossene Geschäfte tritt die zuständige Offenlegung
 Art. 27
 
 Offenlegungsstelle
-(Art. 123, Art. 124 FinfraG)
+(Art. 123, 124 FinfraG)
 
 1 Für
 
@@ -1022,7 +1022,7 @@ Offenlegungsstelle auf, ihre Akten vorzulegen.
 Art. 29
 
 Untersuchungen
-(Art. 8, Art. 31, Art. 123 Abs. 1 FinfraG)
+(Art. 8, 31, 123 Abs. 1 FinfraG)
 
 Die FINMA kann die Offenlegungsstellen anweisen, Untersuchungen durchzuführen.
 
@@ -1062,7 +1062,7 @@ Verordnung sinngemäss.
 Art. 33
 
 Handeln in gemeinsamer Absprache oder als organisierte Gruppe
-(Art. 135 Abs. 1 und 4, Art. 136 Abs. 2 FinfraG)
+(Art. 135 Abs. 1 und 4, 136 Abs. 2 FinfraG)
 
 Für Personen, die der Angebotspflicht unterliegende Beteiligungen der Zielgesellschaft im Hinblick auf die Beherrschung der Zielgesellschaft in gemeinsamer Absprache oder als organisierte Gruppe erwerben, gilt Artikel 12 Absatz 1.
 Art. 34
@@ -1098,7 +1098,7 @@ Nachfrist im Sinne von Artikel 130 Absatz 2 FinfraG ausgeübt werden.
 Art. 36
 
 Übergang der Angebotspflicht auf die erwerbende Person
-(Art. 135 Abs. 4, 136 Abs. 2, Art. 163 FinfraG)
+(Art. 135 Abs. 4, 136 Abs. 2, 163 FinfraG)
 
 Unterlag die Person, die bisher an den Beteiligungspapieren berechtigt war, nach der
 Übergangsregelung von Artikel 163 FinfraG der Pflicht, beim Überschreiten der
@@ -1124,7 +1124,7 @@ sie später den Grenzwert von 50 Prozent wieder überschreitet.
 Art. 38
 
 Pflichtangebot und Bedingungen
-(Art. 135 Abs. 1 und 4, Art. 136 Abs. 2 FinfraG)
+(Art. 135 Abs. 1 und 4, 136 Abs. 2 FinfraG)
 
 1 Das Pflichtangebot darf nicht an Bedingungen geknüpft werden, es sei denn, es
 
@@ -1160,7 +1160,7 @@ gewähren.
 Art. 40
 
 Allgemeine Ausnahmen
-(Art. 135 Abs. 4, Art. 136 FinfraG)
+(Art. 135 Abs. 4, 136 FinfraG)
 
 1 Die Angebotspflicht entfällt, wenn:
 
@@ -1189,7 +1189,7 @@ Buchstabe b auf Antrag verlängern.
 Art. 41
 
 Besondere Ausnahmen
-(Art. 135, Art. 136 Abs. 1 FinfraG)
+(Art. 135, 136 Abs. 1 FinfraG)
 
 1 In den Fällen nach Artikel 136 Absatz 1 FinfraG sowie in weiteren berechtigten
 
@@ -1353,9 +1353,9 @@ Art. 50
 
 1 Offenlegungsmeldungen, die nach bisherigem Recht erstattet wurden, behalten ihre
 
-Gültigkeit. Sachverhalte, die vor Inkrafttreten des FinfraG14 eingetreten sind und
-erst aufgrund dieses Gesetzes und dieser Verordnung zu melden sind, müssen bis
-zum 31. März 2016 gemeldet werden.
+Gültigkeit. Sachverhalte, die vor Inkrafttreten des FinfraG eingetreten sind und erst
+aufgrund dieses Gesetzes und dieser Verordnung zu melden sind, müssen bis zum
+31. März 2016 gemeldet werden.
 2 Zu meldende Sachverhalte, die nach Inkrafttreten dieser Verordnung eintreten,
 
 können mit entsprechendem Hinweis bei der Meldung und Veröffentlichung bis zum
@@ -1371,15 +1371,22 @@ Absatz 3 veröffentlicht die Gesellschaft die Meldungen im Schweizerischen Hande
 Börseninformationen verbreiten. Für die Fristwahrung nach Artikel 24 Absatz 2 ist
 der Zeitpunkt der Übermittlung der Meldung an die elektronischen Medien massgebend. Die Veröffentlichung ist gleichzeitig der zuständigen Offenlegungsstelle
 zuzusenden.
+Art. 50a16
+
+Übergangsbestimmung zur Änderung vom 26. Januar 2017
+
+Die Meldepflicht nach Artikel 10 Absatz 2 FinfraV-FINMA in der Fassung der
+Änderung vom 26. Januar 2017 ist bis zum 31. August 2017 zu erfüllen.
 Art. 51
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 
-14
+16
 
-SR 958.1
+Eingefügt durch Ziff. I der V der FINMA vom 26. Jan. 2017, in Kraft seit 1. März 2017
+(AS 2017 547).
 
 21
 
@@ -1391,9 +1398,9 @@ Anhang 1
 (Art. 6 Abs. 1)
 
 Über eine zentrale Gegenpartei abzurechnende
-Derivatekategorien15
+Derivatekategorien17
 
-15
+17
 
 22
 
@@ -1408,13 +1415,13 @@ Anhang 2
 
 Aufhebung und Änderung anderer Erlasse
 I
-Die Börsenverordnung-FINMA vom 25. Oktober 200816 wird aufgehoben.
+Die Börsenverordnung-FINMA vom 25. Oktober 200818 wird aufgehoben.
 II
 Die nachstehenden Erlasse werden wie folgt geändert:
-...17
+...19
 
-16
-17
+18
+19
 
 [AS 2008 6521, 2011 6285, 2013 1117]
 Die Änderungen können unter AS 2015 5509 konsultiert werden.

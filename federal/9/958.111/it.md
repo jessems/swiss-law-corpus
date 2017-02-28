@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/855"
 title: "Ordinanza del 3 dicembre 2015 dell'Autorità federale di vigilanza sui mercati finanziari sulle infrastrutture del mercato finanziario e il comportamento sul mercato nel commercio di valori mobiliari e derivati (Ordinanza FINMA sull'infrastruttura finanziaria, OInFi-FINMA)"
 short: "OInFi-FINMA"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-855-20160101-it-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20170301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-855-20170301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ dell’Autorità federale di vigilanza sui mercati finanziari sulle
 infrastrutture del mercato finanziario e il comportamento sul mercato
 nel commercio di valori mobiliari e derivati
 (Ordinanza FINMA sull’infrastruttura finanziaria, OInFi-FINMA)
-del 3 dicembre 2015 (Stato 1° gennaio 2016)
+del 3 dicembre 2015 (Stato 1° marzo 2017)
 
 L’Autorità federale di vigilanza sui mercati finanziari (FINMA),
 visto l’articolo 15 capoverso 3 della legge federale del 24 marzo 19951 sulle borse
@@ -33,7 +33,7 @@ sull’infrastruttura finanziaria (OInFi),
 ordina:
 
 Capitolo 1: Obbligo di registrazione e di tenere un giornale
-(art. 38 LInFi, art. 15 LBVM)
+(art. 38 LInFi; art. 15 LBVM)
 
 Art. 1
 1 I commercianti di valori mobiliari5 secondo la LBVM e i partecipanti6 ammessi a
@@ -117,7 +117,7 @@ principio essere registrati in forma standardizzata, cosicché possano essere fo
 alla FINMA, se essa le richiede, informazioni complete e tempestive.
 
 Capitolo 2: Obbligo di comunicazione
-(art. 39 LInFi, art. 15 LBVM)
+(art. 39 LInFi; art. 15 LBVM)
 
 Art. 2
 
@@ -297,7 +297,7 @@ partecipazioni e alle offerte pubbliche di acquisto
 Art. 8
 
 Corrispondenza
-(art. 123 cpv. 1, art. 139 cpv. 5 LInFi)
+(art. 123 cpv. 1, 139 cpv. 5 LInFi)
 
 1 Dichiarazioni trasmesse per telefax o per posta elettronica, nonché richieste con-
 
@@ -340,7 +340,7 @@ Sezione 1: Obbligo di comunicazione
 Art. 10
 
 Principi
-(art. 120 cpv. 1 e 3, art. 123 cpv. 1 LInFi)
+(art. 120 cpv. 1 e 3, 123 cpv. 1 LInFi)
 
 1 Sono soggetti all’obbligo di comunicazione gli aventi economicamente diritto a
 
@@ -349,25 +349,30 @@ avente economicamente diritto la persona che controlla i diritti di voto legati 
 partecipazione e sopporta il rischio derivante da quest’ultima.
 2 Se i diritti di voto non sono esercitati direttamente o indirettamente dall’avente
 
-economicamente diritto, si applica l’articolo 120 capoverso 3 LInFi. È soggetta
-all’obbligo di comunicazione la persona legittimata al libero esercizio dei diritti di
-voto. Per quanto riguarda le persone giuridiche, è legittimata al libero esercizio dei
-diritti di voto la persona che li controlla direttamente o indirettamente.
-3 Non sussiste alcun obbligo di comunicazione se:
-
-a.
+economicamente diritto, secondo l’articolo 120 capoverso 3 LInFi sottostà inoltre
+all’obbligo di comunicazione chiunque può esercitare liberamente i diritti di voto. Se
+la persona legittimata al libero esercizio dei diritti di voto è direttamente o indirettamente controllata, l’obbligo di comunicazione è altresì considerato adempiuto se la
+persona che esercita il controllo effettua la dichiarazione su base consolidata. In
+questo caso la persona che esercita il controllo sottostà all’obbligo di comunicazione.8
 
 7
-
-un valore soglia di cui è stato dichiarato il raggiungimento è in seguito superato senza che il valore soglia successivo sia raggiunto o superato;
+8
 
 RS 172.021.2
+Nuovo testo giusta il n. I dell’O della FINMA del 26 gen. 2017, in vigore dal
+1° mar. 2017 (RU 2017 547).
 
 5
 
 958.111
 
 Infrastrutture finanziarie
+
+3 Non sussiste alcun obbligo di comunicazione se:
+
+a.
+
+un valore soglia di cui è stato dichiarato il raggiungimento è in seguito superato senza che il valore soglia successivo sia raggiunto o superato;
 
 b.
 
@@ -382,7 +387,7 @@ nel corso di un solo giorno di borsa, temporaneamente si raggiunge, si supera o 
 Art. 11
 
 Acquisto e alienazione indiretti
-(art. 120 cpv. 5, art. 123 cpv. 1 LInFi)
+(art. 120 cpv. 5, 123 cpv. 1 LInFi)
 
 Sono considerati acquisto indiretto o alienazione indiretta di una partecipazione
 segnatamente:
@@ -402,7 +407,7 @@ l’acquisto e l’alienazione di una partecipazione che, direttamente o indiret
 Art. 12
 
 Operazioni effettuate d’intesa o come gruppo organizzato
-(art. 120 cpv. 1, art. 121, art. 123 cpv. 1 LInFi)
+(art. 120 cpv. 1, 121, 123 cpv. 1 LInFi)
 
 1 Agisce d’intesa o come gruppo organizzato chi si accorda con terzi, mediante
 
@@ -417,7 +422,7 @@ di persone e nella natura dell’intesa o del gruppo.
 Art. 13
 
 Sorgere dell’obbligo di comunicazione
-(art. 120 cpv. 1, 3 e 4, art. 123 cpv. 1 LInFi)
+(art. 120 cpv. 1, 3 e 4, 123 cpv. 1 LInFi)
 
 1 L’obbligo di comunicazione secondo l’articolo 120 capoverso 1 LInFi sorge non
 
@@ -425,17 +430,18 @@ appena sia costituito il diritto all’acquisto o all’alienazione di titoli di
 (negozio obbligatorio), indipendentemente dall’esistenza di un vincolo relativo a tale
 diritto. L’intenzione di acquisto o alienazione non origina l’obbligo di comunicazione, a condizione che non comporti obblighi giuridici.
 2 Il sorgere dell’obbligo di comunicazione al momento della costituzione del negozio obbligatorio di cui al capoverso 1 e la conseguente separazione di avente economicamente diritto ed esercizio di voto non determinano né per l’acquirente né per
-l’alienante un obbligo di comunicazione separato secondo l’articolo 120 capoverso 3
-LInFi.
-3 Se si raggiunge, si supera o si scende al di sotto di un valore soglia in seguito
 
-all’aumento, alla riduzione o alla ristrutturazione del capitale societario, per le
 6
 
 O FINMA sull’infrastruttura finanziaria
 
 958.111
 
+l’alienante un obbligo di comunicazione separato secondo l’articolo 120 capoverso 3
+LInFi.
+3 Se si raggiunge, si supera o si scende al di sotto di un valore soglia in seguito
+
+all’aumento, alla riduzione o alla ristrutturazione del capitale societario, per le
 società con sede in Svizzera l’obbligo di comunicazione sorge con la relativa pubblicazione sul Foglio ufficiale svizzero di commercio. Per le società con sede
 all’estero, i cui titoli di partecipazione sono, interamente o parzialmente, quotati
 principalmente in Svizzera, l’obbligo di comunicazione sorge al momento della
@@ -443,7 +449,7 @@ pubblicazione in conformità all’articolo 115 capoverso 3 OInFi.
 Art. 14
 
 Calcolo delle posizioni da dichiarare
-(art. 120 cpv. 1 e 3, art. 123 cpv. 1 LInFi)
+(art. 120 cpv. 1 e 3, 123 cpv. 1 LInFi)
 
 1 Chi in una o in entrambe delle seguenti posizioni raggiunge, supera o scende al di
 
@@ -472,7 +478,7 @@ late in base al numero complessivo dei diritti di voto secondo l’iscrizione ne
 Art. 15
 
 Derivati su titoli di partecipazione
-(art. 120 cpv. 1, 4 e 5, art. 123 cpv. 1 LInFi)
+(art. 120 cpv. 1, 4 e 5, 123 cpv. 1 LInFi)
 
 1 I derivati su titoli di partecipazione ai sensi della presente ordinanza sono strumenti
 
@@ -486,17 +492,18 @@ l’acquisto o l’alienazione di diritti di conversione e d’acquisto (segnata
 le opzioni call) nonché di diritti di alienazione (segnatamente le opzioni put)
 che prevedono o ammettono una consegna fisica;
 
+7
+
+958.111
+
+Infrastrutture finanziarie
+
 b.
 
 la concessione (sottoscrizione) di diritti di conversione e d’acquisto (segnatamente le opzioni call) nonché di diritti di alienazione (segnatamente le
 opzioni put) che prevedono o ammettono una consegna fisica; e
 
-7
-
-958.111
 c.
-
-Infrastrutture finanziarie
 
 derivati su titoli di partecipazione che prevedono o ammettono una liquidazione in contanti e altri contratti differenziali, come contracts for difference,
 financial futures.
@@ -509,7 +516,7 @@ valori soglia secondo l’articolo 120 capoverso 1 LInFi.
 Art. 16
 
 Altri fatti da dichiarare
-(art. 120 cpv. 1 e 4, art. 123 cpv. 1 LInFi)
+(art. 120 cpv. 1 e 4, 123 cpv. 1 LInFi)
 
 1 Un obbligo di comunicazione sussiste in particolare anche se si raggiunge, si
 
@@ -526,7 +533,7 @@ una società;
 
 c.
 
-in caso di acquisto e alienazione di titoli di partecipazione per portafogli collettivi interni secondo l’articolo 4 della legge del 23 giugno 20068 sugli investimenti collettivi (LICol);
+in caso di acquisto e alienazione di titoli di partecipazione per portafogli collettivi interni secondo l’articolo 4 della legge del 23 giugno 20069 sugli investimenti collettivi (LICol);
 
 d.
 
@@ -546,7 +553,7 @@ ed e, 2 lettere c, d e f nonché 3 determina un nuovo obbligo di comunicazione.
 Art. 17
 
 Prestito di valori mobiliari e operazioni analoghe
-(art. 120 cpv. 1, art. 123 cpv. 1 LInFi)
+(art. 120 cpv. 1, 123 cpv. 1 LInFi)
 
 1 Le operazioni di prestito e le operazioni analoghe, quali l’alienazione di valori
 
@@ -557,9 +564,13 @@ cessioni in garanzia con trapasso della proprietà devono essere dichiarate.
 soggetta all’obbligo di comunicazione unicamente la parte contraente che,
 nell’ambito di tali operazioni, detiene temporaneamente i valori mobiliari:
 
-8
+9
 
 8
+
+RS 951.31
+
+O FINMA sull’infrastruttura finanziaria
 
 a.
 
@@ -572,9 +583,6 @@ nel caso di operazioni con obbligo di riacquisto, l’acquirente;
 c.
 
 nel caso di cessioni di garanzia, il destinatario della garanzia.
-RS 951.31
-
-O FINMA sull’infrastruttura finanziaria
 
 958.111
 
@@ -589,12 +597,12 @@ piattaforme di negoziazione allo scopo di gestire la liquidità.
 Art. 18
 
 Investimenti collettivi di capitale
-(art. 120 cpv. 1, art. 121, art. 123 cpv. 1 LInFi)
+(art. 120 cpv. 1, 121, 123 cpv. 1 LInFi)
 
 1 Gli obblighi di comunicazione secondo l’articolo 120 capoverso 1 LInFi relativi
 
-alle partecipazioni in investimenti collettivi di capitale approvati secondo la LICol9
-devono essere adempiuti dal titolare dell’autorizzazione10 (art. 13 cpv. 2 lett. a–d
+alle partecipazioni in investimenti collettivi di capitale approvati secondo la LICol10
+devono essere adempiuti dal titolare dell’autorizzazione11 (art. 13 cpv. 2 lett. a–d
 LICol nonché art. 15 in combinato disposto con l’art. 120 cpv. 1 LICol).
 2 Per
 
@@ -629,24 +637,27 @@ Ai fini dell’adempimento dell’obbligo di comunicazione si applica il capover
 
 che sono dipendenti da un gruppo, gli obblighi di comunicazione secondo l’articolo
 120 capoverso 1 LInFi sono adempiuti dal gruppo.
-5 L’indipendenza della direzione del fondo o della società presuppone segnatamente:
 
-a.
-
-9
 10
+11
 
-l’indipendenza personale: le persone della direzione del fondo o della società che controllano l’esercizio dei diritti di voto operano in modo autonomo
-rispetto alla società madre del gruppo e alle società da essa controllate;
 RS 951.31
 Poiché i titolari dell’autorizzazione sono precipuamente società, si rinuncia al pari trattamento linguistico.
 
 9
 
 958.111
-b.
 
 Infrastrutture finanziarie
+
+5 L’indipendenza della direzione del fondo o della società presuppone segnatamente:
+
+a.
+
+l’indipendenza personale: le persone della direzione del fondo o della società che controllano l’esercizio dei diritti di voto operano in modo autonomo
+rispetto alla società madre del gruppo e alle società da essa controllate;
+
+b.
 
 l’indipendenza organizzativa: tramite le sue strutture organizzative, il gruppo garantisce che:
 1. la società madre del gruppo e le altre società da essa controllate non
@@ -685,6 +696,9 @@ Banche e commercianti di valori mobiliari
 vendita (art. 14 cpv. 1 lett. b), le banche e i commercianti di valori mobiliari secondo
 la LBVM hanno la facoltà di non considerare i titoli di partecipazione e derivati su
 titoli di partecipazione che:
+
+10
+
 a.
 
 detengono nel loro portafoglio commerciale, se tale quota non raggiunge il 5
@@ -701,25 +715,17 @@ c.
 detengono esclusivamente e per due giorni di borsa al massimo a fini di
 compensazione e regolamento.
 
-2 Il conteggio secondo il capoverso 1 è ammesso se non vi è l’intenzione di esercita-
-
-re i diritti di voto per le relative quote o di influire altrimenti sulla gestione operativa
-dell’emittente11 e se la quota dei diritti di voto non supera, in totale, il 10 per cento.
-
-11
-
-10
-
-Poiché gli emittenti sono precipuamente persone giuridiche, si rinuncia al pari trattamento
-linguistico.
-
 O FINMA sull’infrastruttura finanziaria
 
 958.111
 
+2 Il conteggio secondo il capoverso 1 è ammesso se non vi è l’intenzione di esercita-
+
+re i diritti di voto per le relative quote o di influire altrimenti sulla gestione operativa
+dell’emittente12 e se la quota dei diritti di voto non supera, in totale, il 10 per cento.
 3 I titoli di partecipazione per portafogli collettivi interni secondo l’articolo 4 LI-
 
-Col12 devono essere annoverati tra i titoli detenuti dalla banca o dal commerciante di
+Col13 devono essere annoverati tra i titoli detenuti dalla banca o dal commerciante di
 valori mobiliari per proprio conto.
 Art. 20
 
@@ -734,7 +740,7 @@ obblighi di comunicazione emanati dalla Commissione delle offerte pubbliche di
 acquisto ai sensi dell’articolo 134 capoverso 5 LInFi:
 a.
 
-l’offerente13;
+l’offerente14;
 
 b.
 
@@ -772,7 +778,10 @@ re anche richieste concernenti operazioni già concluse.
 
 12
 13
+14
 
+Poiché gli emittenti sono precipuamente persone giuridiche, si rinuncia al pari trattamento
+linguistico.
 RS 951.31
 Poiché gli offerenti sono precipuamente persone giuridiche, si rinuncia al pari trattamento
 linguistico.
@@ -829,13 +838,21 @@ o dell’alienante.
 2 Oltre alle indicazioni di cui al capoverso 1, nei casi elencati qui di seguito occorre
 
 fornire parimenti le seguenti indicazioni:
+a.15 nei casi di cui all’articolo 120 capoverso 3 LInFi:
+1. la quota dei diritti di voto interessata dal libero esercizio di tali diritti,
+che la persona legittimata è tenuta a specificare nella dichiarazione,
+2. se del caso, che la dichiarazione non è effettuata dalla persona legittimata al libero esercizio dei diritti di voto bensì dalla persona che li controlla direttamente o indirettamente (dichiarazione su base consolidata);
+
+15
 
 12
 
-a.
+Nuovo testo giusta il n. I dell’O della FINMA del 26 gen. 2017, in vigore dal
+1° mar. 2017 (RU 2017 547).
 
-nei casi di cui all’articolo 120 capoverso 3 LInFi, la quota dei diritti di voto
-interessata dal libero esercizio di tali diritti, che la persona legittimata è tenuta a specificare nella dichiarazione;
+O FINMA sull’infrastruttura finanziaria
+
+958.111
 
 b.
 
@@ -845,10 +862,6 @@ capoverso 3 della presente ordinanza;
 c.
 
 nel caso di derivati su titoli di partecipazione secondo l’articolo 15 che hanno un numero di valore dei titoli (ISIN), tale numero;
-
-O FINMA sull’infrastruttura finanziaria
-
-958.111
 
 d.
 
@@ -899,21 +912,22 @@ L’organo per la pubblicità mette a disposizione gli appositi moduli.
 2 In caso di acquisizione tramite successione, il termine secondo il capoverso 1 è di
 
 venti giorni di borsa.
+13
+
+958.111
+
+Infrastrutture finanziarie
+
 3 La società deve pubblicare la dichiarazione entro due giorni di borsa dal ricevi-
 
 mento della dichiarazione.
 4 In caso di operazioni in valori mobiliari propri, la società deve effettuare, entro
 
 quattro giorni di borsa dal sorgere dell’obbligo di comunicazione, sia la dichiarazione al competente organo per la pubblicità sia la pubblicazione.
-13
-
-958.111
 Art. 25
 
-Infrastrutture finanziarie
-
 Pubblicazione
-(art. 123 cpv. 1, art. 124 LInFi)
+(art. 123 cpv. 1, 124 LInFi)
 
 1 La società pubblica la dichiarazione secondo l’articolo 22 sull’apposita piattaforma
 
@@ -926,7 +940,7 @@ essere preventivamente informata.
 Art. 26
 
 Deroghe e agevolazioni
-(art. 123 cpv. 1 e 2, art. 124 LInFi)
+(art. 123 cpv. 1 e 2, 124 LInFi)
 
 1 Per ragioni importanti possono essere concesse deroghe o agevolazioni riguardo
 
@@ -954,7 +968,7 @@ Sezione 3: Sorveglianza
 Art. 27
 
 Organo per la pubblicità
-(art. 123, art. 124 LInFi)
+(art. 123, 124 LInFi)
 
 1 Le borse prevedono nella loro organizzazione un organo particolare (organo per la
 
@@ -964,18 +978,17 @@ nonché di deroga e di agevolazione (art. 26).
 
 to a un’altra borsa; l’accordo di collaborazione dev’essere sottoposto alla FINMA
 per approvazione.
-3 Gli organi per la pubblicità informano regolarmente il pubblico sulla loro prassi.
-
-Possono emanare comunicazioni e regolamenti e pubblicare, mediante i canali
-idonei, le informazioni necessarie all’adempimento del loro mandato legale. Le
-raccomandazioni devono essere pubblicate, in linea di principio, in forma anonimizzata.
-
 14
 
 O FINMA sull’infrastruttura finanziaria
 
 958.111
 
+3 Gli organi per la pubblicità informano regolarmente il pubblico sulla loro prassi.
+
+Possono emanare comunicazioni e regolamenti e pubblicare, mediante i canali
+idonei, le informazioni necessarie all’adempimento del loro mandato legale. Le
+raccomandazioni devono essere pubblicate, in linea di principio, in forma anonimizzata.
 4 Per i compiti da svolgere su incarico della FINMA e per la trattazione delle richie-
 
 ste, gli organi per la pubblicità possono chiedere un consono indennizzo. Le tariffe
@@ -983,7 +996,7 @@ devono essere sottoposte alla FINMA per approvazione.
 Art. 28
 
 Procedura
-(art. 123, art. 124 LInFi)
+(art. 123, 124 LInFi)
 
 1 Le richieste di decisione preliminare (art. 21), nonché di deroga e di agevolazione
 
@@ -1023,9 +1036,15 @@ pubblicità a trasmetterle gli atti.
 Art. 29
 
 Indagini
-(art. 8, art. 31, art. 123 cpv. 1 LInFi)
+(art. 8, 31, 123 cpv. 1 LInFi)
 
 La FINMA può ordinare agli organi per la pubblicità di svolgere indagini.
+
+15
+
+958.111
+
+Infrastrutture finanziarie
 
 Capitolo 6: Obbligo di presentare un’offerta
 Sezione 1: Offerta obbligatoria
@@ -1037,12 +1056,7 @@ Disposizioni applicabili
 Oltre all’articolo 135 LInFi e alle disposizioni seguenti, l’offerta obbligatoria soggiace agli articoli 125–134, 136–141, 151 e 163 LInFi nonché alle disposizioni
 d’esecuzione del Consiglio federale e della Commissione delle offerte pubbliche di
 acquisto.
-15
-
-958.111
 Art. 31
-
-Infrastrutture finanziarie
 
 Principio
 (art. 135 cpv. 1 e 4 LInFi)
@@ -1061,7 +1075,7 @@ l’articolo 11 della presente ordinanza.
 Art. 33
 
 Operazioni effettuate d’intesa o come gruppo organizzato
-(art. 135 cpv. 1 e 4, art. 136 cpv. 2 LInFi)
+(art. 135 cpv. 1 e 4, 136 cpv. 2 LInFi)
 
 Agli acquirenti di partecipazioni della società mirata soggette all’obbligo di presentare un’offerta che agiscono d’intesa o come gruppo organizzato in vista del controllo della società mirata si applica l’articolo 12 capoverso 1.
 Art. 34
@@ -1080,7 +1094,14 @@ esercitabili o meno.
 3 Non rientrano nel calcolo i diritti di voto il cui esercizio si basa esclusivamente su
 
 una procura a fini di rappresentanza a un’assemblea generale.
+
+16
+
+O FINMA sull’infrastruttura finanziaria
+
 Art. 35
+
+958.111
 
 Oggetto dell’offerta obbligatoria
 (art. 135 cpv. 1 e 4 LInFi)
@@ -1095,17 +1116,11 @@ della scadenza del termine suppletivo ai sensi dell’articolo 130 capoverso 2 L
 Art. 36
 
 Trasferimento all’acquirente dell’obbligo di presentare un’offerta
-(art. 135 cpv. 4, art. 136 cpv. 2, art. 163 LInFi)
+(art. 135 cpv. 4, 136 cpv. 2, 163 LInFi)
 
 Se il precedente avente diritto ai titoli di partecipazione era soggetto, conformemente alla disposizione transitoria dell’articolo 163 LInFi, all’obbligo di presentare
 un’offerta relativa a tutti i titoli di partecipazione in caso di superamento del valore
 soglia del 50 per cento dei diritti di voto, quest’obbligo è trasferito all’acquirente di
-16
-
-O FINMA sull’infrastruttura finanziaria
-
-958.111
-
 una partecipazione compresa tra il 33⅓ e il 50 per cento dei diritti di voto, se
 l’acquirente è esonerato secondo l’articolo 136 capoverso 2 LInFi dall’obbligo di
 presentare un’offerta.
@@ -1121,7 +1136,7 @@ qualora in seguito superi nuovamente il valore soglia del 50 per cento.
 Art. 38
 
 Offerta obbligatoria e condizioni
-(art. 135 cpv. 1 e 4, art. 136 cpv. 2 LInFi)
+(art. 135 cpv. 1 e 4, 136 cpv. 2 LInFi)
 
 1 Fatti salvi importanti motivi, l’offerta obbligatoria deve essere incondizionata.
 2 Importanti motivi sussistono in particolare se:
@@ -1152,11 +1167,17 @@ valore soglia.
 
 concedere una proroga del termine.
 
+17
+
+958.111
+
+Infrastrutture finanziarie
+
 Sezione 2: Deroghe all’obbligo di presentare un’offerta
 Art. 40
 
 Deroghe di ordine generale
-(art. 135 cpv. 4, art. 136 LInFi)
+(art. 135 cpv. 4, 136 LInFi)
 
 1 L’obbligo di presentare un’offerta decade se:
 
@@ -1170,15 +1191,9 @@ banche o commercianti di valori mobiliari secondo la LBVM, in autonomia
 o sotto forma di sindacato, assumono a fermo, nell’ambito di un’emissione,
 titoli di partecipazione e si impegnano ad alienare nuovamente il numero di
 titoli di partecipazione che supera il valore soglia stabilito entro tre mesi a
-
-17
-
-958.111
-
-Infrastrutture finanziarie
-
 decorrere dal superamento, e l’alienazione avviene parimenti effettivamente
 entro questo termine.
+
 2 La richiesta di deroga secondo il capoverso 1 o l’articolo 136 capoverso 2 LInFi
 
 deve essere dichiarata alla Commissione delle offerte pubbliche di acquisto.
@@ -1190,7 +1205,7 @@ sta, prorogare il termine di cui al capoverso 1 lettera b.
 Art. 41
 
 Deroghe speciali
-(art. 135, art. 136 cpv. 1 LInFi)
+(art. 135, 136 cpv. 1 LInFi)
 
 1 Nei casi di cui all’articolo 136 capoverso 1 LInFi e in altri casi giustificati, un
 
@@ -1224,6 +1239,12 @@ all’acquirente possono essere imposti obblighi per il futuro.
 una partecipazione di almeno il 33⅓ per cento, anche se quest’ultimo è esonerato
 dall’obbligo di presentare un’offerta ai sensi dell’articolo 136 capoverso 2 LInFi.
 
+18
+
+O FINMA sull’infrastruttura finanziaria
+
+958.111
+
 Sezione 3: Determinazione del prezzo offerto
 Art. 42
 
@@ -1241,12 +1262,6 @@ dell’annuncio preliminare.
 3 Il corso in borsa deve essere rettificato se durante questo periodo occorrono circo-
 
 stanze speciali, quali la ripartizione di dividendi o le transazioni di capitale, che lo
-18
-
-O FINMA sull’infrastruttura finanziaria
-
-958.111
-
 influenzano considerevolmente. Un organo di controllo secondo l’articolo 128
 capoverso 1 LInFi deve confermare in un rapporto l’adeguatezza delle rettifiche e
 indicare le basi del calcolo.
@@ -1281,7 +1296,13 @@ prestazioni in natura, il prezzo relativo all’acquisto anteriore è aumentato 
 
 zione dei titoli di partecipazione di cui al capoverso 3 e confermare l’adeguatezza
 dell’aumento o della diminuzione secondo il capoverso 4, esponendo il suo calcolo.
+
+19
+
+958.111
 Art. 44
+
+Infrastrutture finanziarie
 
 Acquisto anteriore indiretto
 (art. 135 cpv. 2–4 LInFi)
@@ -1300,13 +1321,6 @@ Pagamento del prezzo offerto
 1 Il prezzo offerto può essere pagato in contanti o mediante permuta di valori mobi-
 
 liari.
-
-19
-
-958.111
-
-Infrastrutture finanziarie
-
 2 È ammesso il pagamento mediante permuta di valori mobiliari, purché sia offerta
 
 l’alternativa dell’intero pagamento in contanti.
@@ -1322,15 +1336,15 @@ Art. 47
 Deroghe
 (art. 135 cpv. 2–4 LInFi)
 
-Per importanti motivi, la Commissione delle offerte pubbliche di acquisto
-può concedere, in singoli casi, deroghe alle disposizioni della presente sezione
-(art. 40–44).
+Per importanti motivi, la Commissione delle offerte pubbliche di acquisto può
+concedere, in singoli casi, deroghe alle disposizioni della presente sezione (art. 40–
+44).
 
 Capitolo 7:
 Collaborazione tra la FINMA, la Commissione delle offerte pubbliche
 di acquisto e le borse
 Art. 48
-(art. 122, art. 123 cpv. 1 LInFi; art. 39 cpv. 1 LFINMA)
+(art. 122, 123 cpv. 1 LInFi; art. 39 cpv. 1 LFINMA)
 1 La FINMA, la Commissione delle offerte pubbliche di acquisto, nonché gli organi
 
 responsabili per le autorizzazioni, la pubblicità e la sorveglianza delle borse si forniscono a vicenda – spontaneamente o su richiesta – tutte le informazioni e i documenti pertinenti e necessari a tali autorità e organi per adempiere i loro rispettivi compiti.
@@ -1341,6 +1355,11 @@ l’organo competente.
 
 d’affari e utilizzano le informazioni e i documenti pertinenti che hanno ricevuto
 esclusivamente per adempiere i compiti che spettano loro in virtù della legge.
+20
+
+O FINMA sull’infrastruttura finanziaria
+
+958.111
 
 Capitolo 8: Disposizioni finali
 Art. 49
@@ -1356,15 +1375,7 @@ partecipazioni
 1 Le dichiarazioni in materia di pubblicità delle partecipazioni effettuate secondo il
 
 diritto anteriore rimangono valide. I fatti che si sono verificati prima dell’entrata in
-
-20
-
-O FINMA sull’infrastruttura finanziaria
-
-958.111
-
-vigore della LInFi14 e che devono essere dichiarati solo secondo tale legge e la
-presente ordinanza devono essere dichiarati entro il 31 marzo 2016.
+vigore della LInFi e che devono essere dichiarati solo secondo tale legge e la presente ordinanza devono essere dichiarati entro il 31 marzo 2016.
 2 Le dichiarazioni relative a fatti che si verificano dopo l’entrata in vigore della
 
 presente ordinanza possono essere effettuate, facendone menzione all’atto della
@@ -1381,15 +1392,23 @@ di commercio e in almeno uno dei principali media elettronici che diffondono inf
 La pubblicazione deve essere trasmessa simultaneamente anche al competente
 organo per la pubblicità.
 
+Art. 50a16
+
+Disposizione transitoria della modifica del 26 gennaio 2017
+
+L’obbligo di comunicazione di cui all’articolo 10 capoverso 2 OInFi-FINMA
+nella versione della modifica del 26 gennaio 2017 deve essere adempiuto entro il
+31 agosto 2017.
 Art. 51
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2016.
 
-14
+16
 
-RS 958.1
+Introdotto dal n. I dell’O della FINMA del 26 gen. 2017, in vigore dal 1° mar. 2017
+(RU 2017 547).
 
 21
 
@@ -1401,9 +1420,9 @@ Allegato 1
 (art. 6 cpv. 1)
 
 Categorie di derivati soggetti a compensazione per il tramite
-di una controparte centrale15
+di una controparte centrale17
 
-15
+17
 
 22
 
@@ -1417,15 +1436,15 @@ Allegato 2
 
 Abrogazione e modifica di altri atti normativi
 I
-L’ordinanza FINMA del 25 ottobre 200816 sulle borse è abrogata.
+L’ordinanza FINMA del 25 ottobre 200818 sulle borse è abrogata.
 II
 I seguenti atti normativi sono modificati come segue:
-…17
+…19
 
-16
-17
+18
+19
 
-[RU 2008 6521, 2011 6285, 2013 1117], 2014 4563
+[RU 2008 6521, 2011 6285, 2013 1117, 2014 4563]
 Le mod. possono essere consultate alla RU 2015 5509.
 
 23

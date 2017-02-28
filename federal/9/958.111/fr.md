@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/855"
 title: "Ordonnance du 3 décembre 2015 de l'Autorité fédérale de surveillance des marchés financiers sur les infrastructures des marchés financiers et le comportement sur le marché en matière de négociation de valeurs mobilières et de dérivés (Ordonnance de la FINMA sur l'infrastructure des marchés financiers, OIMF-FINMA)"
 short: "OIMF-FINMA"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-855-20160101-fr-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/855/20170301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-855-20170301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,11 @@ Ordonnance
 958.111
 
 de l’Autorité fédérale de surveillance des marchés financiers sur les
-infrastructures des marchés financiers et le comportement sur le marché en matière de négociation de valeurs mobilières et de dérivés
+infrastructures des marchés financiers et le comportement sur le
+marché en matière de négociation de valeurs mobilières et de dérivés
 (Ordonnance de la FINMA sur l’infrastructure des marchés financiers,
 OIMF-FINMA)
-du 3 décembre 2015 (Etat le 1er janvier 2016)
+du 3 décembre 2015 (Etat le 1er mars 2017)
 
 L’Autorité fédérale de surveillance des marchés financiers (FINMA),
 vu l’art. 15, al. 3, de la loi du 24 mars 1995 sur les bourses (LBVM)1,
@@ -357,27 +358,31 @@ Principes
 
 cipation au sens de l’art. 120, al. 1, LIMF. Est considéré comme ayant droit économique celui qui contrôle les droits de vote découlant d’une participation et qui
 supporte le risque économique de la participation.
-2 L’art. 120, al. 3, LIMF s’applique si les droits de vote ne sont pas directement ou
+2 Si les droits de vote ne sont pas directement ou indirectement exercés par l’ayant
 
-indirectement exercés par l’ayant droit économique. Est soumis à l’obligation de
-déclarer quiconque peut exercer librement les droits de vote. Quiconque domine
-directement ou indirectement une personne morale est autorisé à exercer librement
-les droits de vote.
-3 Il n’y a aucune obligation de déclarer:
-
-a.
-
+droit économique, est également soumis à l’obligation de déclarer, selon l’art. 120,
+al. 3, LIMF, quiconque peut exercer librement les droits de vote. Si la personne
+pouvant exercer librement les droits de vote est dominée directement ou indirectement, l’obligation de déclarer est également considérée comme respectée si la personne dominante procède à une déclaration sur une base consolidée. Dans ce cas, la
+personne dominante est considérée comme soumise à l’obligation de déclarer.6
 5
+6
 
-lorsqu’un seuil, déclaré parce qu’atteint, est ensuite franchi à la hausse sans
-que le seuil suivant ne soit atteint ou franchi;
 RS 172.021.2
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 26 janv. 2017, en vigueur depuis le
+1er mars 2017 (RO 2017 547).
 
 5
 
 958.111
 
 Infrastructures des marchés financiers
+
+3 Il n’y a aucune obligation de déclarer:
+
+a.
+
+lorsqu’un seuil, déclaré parce qu’atteint, est ensuite franchi à la hausse sans
+que le seuil suivant ne soit atteint ou franchi;
 
 b.
 
@@ -439,17 +444,18 @@ participation ne fait pas naître l’obligation.
 conformément à l’al. 1 et un décalage entre la qualité d’ayant droit économique et
 l’exercice des droits de vote qui y est liée ne déclenchent d’obligation séparée de
 déclaration selon l’art. 120, al. 3, LIMF ni pour l’acquéreur ni pour le vendeur.
-3 Lorsqu’un seuil est atteint ou franchi, à la hausse ou à la baisse, par suite d’une
 
-augmentation, d’une réduction ou d’une restructuration du capital social, l’obligation
-de déclarer naît à la date de la publication de l’événement dans la Feuille officielle
-suisse du commerce pour les sociétés sises en Suisse. L’obligation de déclarer des
 6
 
 O de la FINMA sur l’infrastructure des marchés financiers
 
 958.111
 
+3 Lorsqu’un seuil est atteint ou franchi, à la hausse ou à la baisse, par suite d’une
+
+augmentation, d’une réduction ou d’une restructuration du capital social, l’obligation
+de déclarer naît à la date de la publication de l’événement dans la Feuille officielle
+suisse du commerce pour les sociétés sises en Suisse. L’obligation de déclarer des
 sociétés ayant leur siège à l’étranger et dont les titres sont cotés à titre principal en
 Suisse, partiellement ou entièrement, naît à la date de la publication d’après
 l’art. 115, al. 3, OIMF.
@@ -504,7 +510,12 @@ l’émission de droits d’échange ou d’acquisition (en particulier les opti
 d’achat) ainsi que de droits d’aliénation (en particulier les options de vente),
 qui prévoient ou permettent une exécution en nature;
 
+7
+
+958.111
 c.
+
+Infrastructures des marchés financiers
 
 les dérivés de participation qui prévoient ou permettent une exécution en
 espèces ainsi que les autres contrats à terme avec règlement en espèce tels
@@ -513,13 +524,6 @@ que les Contracts for Difference, Financial Futures.
 3 Les dérivés de participations déclarés en application de l’al. 2 doivent être déclarés
 
 à nouveau si, en raison de leur exercice ou de leur non-exercice, la participation
-
-7
-
-958.111
-
-Infrastructures des marchés financiers
-
 atteint le seuil défini par l’art. 120, al. 1, LIMF ou le franchit, à la hausse ou à la
 baisse.
 Art. 16
@@ -542,7 +546,7 @@ titres de participation;
 c.
 
 parce que des titres de participation sont achetés ou vendus pour des portefeuilles collectifs internes des banques au sens de l’art. 4 de la loi du 23 juin
-2006 sur les placements collectifs de capitaux (LPCC)6;
+2006 sur les placements collectifs de capitaux (LPCC)7;
 
 d.
 
@@ -571,6 +575,11 @@ garantie avec transfert de propriété, doivent être déclarées.
 2 L’obligation de déclarer incombe uniquement à la partie contractante qui, dans le
 
 cadre de telles opérations, détient temporairement les valeurs mobilières:
+
+7
+
+8
+
 a.
 
 en cas de prêt de titres, l’emprunteur;
@@ -583,6 +592,12 @@ c.
 
 en cas de cession à titre de garantie, le bénéficiaire de la garantie.
 
+RS 951.31
+
+O de la FINMA sur l’infrastructure des marchés financiers
+
+958.111
+
 3 A l’issue de l’opération, dès lors qu’un seuil selon l’art. 120, al. 1, LIMF est atteint
 
 ou franchi à la baisse, la partie tenue à restitution en vertu de l’al. 2 doit à nouveau
@@ -591,17 +606,7 @@ déclarer.
 
 de l’obligation de déclarer lorsqu’elles sont exécutées de façon standardisée par le
 biais de plates-formes de négociation et qu’elles ont pour but la gestion de liquidités.
-6
-
-8
-
-RS 951.31
-
-O de la FINMA sur l’infrastructure des marchés financiers
-
 Art. 18
-
-958.111
 
 Placements collectifs de capitaux
 (art. 120, al. 1, 121, et 123, al. 1, LIMF)
@@ -610,7 +615,7 @@ Placements collectifs de capitaux
 
 avec l’art. 120, al. 1, LPCC) sont tenus de déclarer au sens de l’art. 120, al. 1, LIMF
 les participations des placements collectifs de capitaux autorisés en vertu de la
-LPCC7.
+LPCC8.
 2 Les règles suivantes s’appliquent à l’obligation de déclarer:
 
 a.
@@ -640,6 +645,8 @@ distribution qui dépendent d’un groupe, les obligations de déclarer selon l�
 al. 1, LIMF sont remplies par le groupe.
 5 L’indépendance de la direction du fonds ou de la société suppose notamment:
 
+8
+
 a.
 
 l’indépendance personnelle: les personnes de la direction du fonds ou de la
@@ -651,17 +658,7 @@ b.
 l’indépendance organisationnelle: par ses structures organisationnelles, le
 groupe garantit:
 1. que la société-mère du groupe et les autres sociétés qu’elle domine
-n’interviennent pas sous la forme de directives ou de toute autre manière dans l’exercice des droits de vote par la direction du fonds ou la
-société, et
-2. qu’aucune information pouvant avoir une incidence sur l’exercice des
-droits de vote n’est échangée ou ne circule entre la direction du fonds
-ou la société et la société-mère du groupe ou d’autres sociétés qu’elle
-domine.
-
-6 Dans les cas prévus à l’al. 3, le groupe doit remettre les documents suivants à
-
-l’instance pour la publicité des participations compétente:
-7
+n’interviennent pas sous la forme de directives ou de toute autre ma-
 
 RS 951.31
 
@@ -669,8 +666,20 @@ RS 951.31
 
 958.111
 
+2.
+
 Infrastructures des marchés financiers
 
+nière dans l’exercice des droits de vote par la direction du fonds ou la
+société, et
+qu’aucune information pouvant avoir une incidence sur l’exercice des
+droits de vote n’est échangée ou ne circule entre la direction du fonds
+ou la société et la société-mère du groupe ou d’autres sociétés qu’elle
+domine.
+
+6 Dans les cas prévus à l’al. 3, le groupe doit remettre les documents suivants à
+
+l’instance pour la publicité des participations compétente:
 a.
 
 une liste nominative de toutes les directions de fonds ou des sociétés;
@@ -724,10 +733,20 @@ n’excède pas 10 % de l’ensemble des droits de vote.
 
 3 Les titres de participation pour des portefeuilles collectifs internes des banques au
 sens de l’art. 4 de la loi du 23 juin 2006 sur les placements collectifs de capitaux
-(LPCC)8 doivent être ajoutés aux titres détenus par la banque ou le négociant en
+(LPCC)9 doivent être ajoutés aux titres détenus par la banque ou le négociant en
 valeurs mobilières pour son propre compte.
 
+9
+
+10
+
+RS 951.31
+
+O de la FINMA sur l’infrastructure des marchés financiers
+
 Art. 20
+
+958.111
 
 Procédure d’offre publique d’acquisition
 (art. 123, al. 1, LIMF)
@@ -739,16 +758,8 @@ délai supplémentaire, les personnes suivantes ne sont soumises qu’aux obliga
 de déclarer émises par la Commission des offres publiques d’acquisition sur la base
 de l’art. 134, al. 5, LIMF:
 a.
-8
-
-10
 
 l’offrant;
-RS 951.31
-
-O de la FINMA sur l’infrastructure des marchés financiers
-
-958.111
 
 b.
 
@@ -804,7 +815,15 @@ b.
 les faits qui déclenchent l’obligation de déclarer, comme:
 1. l’acquisition,
 2. l’aliénation,
-3. la délégation de droits de vote visant un exercice libre (art. 120, al. 3,
+11
+
+958.111
+
+Infrastructures des marchés financiers
+
+3.
+
+la délégation de droits de vote visant un exercice libre (art. 120, al. 3,
 LIMF),
 4. l’exercice ou le non-exercice de dérivés de participation au sens de
 l’art. 15,
@@ -812,12 +831,6 @@ l’art. 15,
 l’art. 17,
 6. la modification du capital de la société,
 7. les décisions des tribunaux ou des autorités,
-11
-
-958.111
-
-Infrastructures des marchés financiers
-
 8. la constitution d’un groupe organisé,
 9. la modification du cercle des personnes au sein d’un groupe, ou
 10. la modification d’une information déclarée;
@@ -838,10 +851,16 @@ de l’aliénateur ou des personnes concernées.
 2 Dans les cas énumérés ci-après, les indications prévues à l’al. 1 doivent notamment
 
 être complétées comme suit:
-a.
+a.10 dans les cas prévus à l’art. 120, al. 3, LIMF:
+1. dans la déclaration de la personne autorisée à exercer librement les
+droits de vote, le pourcentage des droits de vote couvert par le droit
+d’exercice,
+2. si l’annonce est faite par la personne dominant directement ou indirectement celle autorisée à exercer librement les droits de vote (déclaration
+consolidée), l’indication que l’annonce n’est pas faite par cette dernière;
 
-dans les cas prévus à l’art. 120, al. 3, LIMF: dans la déclaration de la personne autorisée à exercer librement les droits de vote, le pourcentage des
-droits de vote couvert par le droit d’exercice;
+10
+
+12
 
 b.
 
@@ -864,7 +883,17 @@ d’un ISIN, les indications sur les caractéristiques essentielles, en particul
 3. les conditions d’exercice,
 4. le prix d’exercice,
 5. la durée d’exercice,
-6. le genre d’exercice;
+
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 26 janv. 2017, en vigueur depuis le
+1er mars 2017 (RO 2017 547).
+
+O de la FINMA sur l’infrastructure des marchés financiers
+
+6.
+
+958.111
+
+le genre d’exercice;
 
 e.
 
@@ -884,13 +913,7 @@ l’autre partie.
 
 indications complètes concernant tant l’acquéreur ou l’aliénateur direct que l’ayant
 droit économique.
-12
-
-O de la FINMA sur l’infrastructure des marchés financiers
-
 Art. 23
-
-958.111
 
 Informations complémentaires
 (art. 123, al. 1, LIMF)
@@ -925,7 +948,15 @@ Publication
 (art. 123, al. 1, et 124 LIMF)
 
 1 La société publie la déclaration prévue à l’art. 22 sur une plate-forme électronique
-de publication exploitée par l’instance pour la publicité des participations compétente. Elle doit renvoyer à la publication précédente de la même personne tenue de
+de publication exploitée par l’instance pour la publicité des participations compé-
+
+13
+
+958.111
+
+Infrastructures des marchés financiers
+
+tente. Elle doit renvoyer à la publication précédente de la même personne tenue de
 déclarer.
 2 Dès lors qu’une société omet une publication ou procède à une publication erronée
 
@@ -953,12 +984,6 @@ opérations qui ne sont liées à aucune intention d’exercer le droit de vote,
 c.
 
 opérations qui sont assorties de conditions.
-
-13
-
-958.111
-
-Infrastructures des marchés financiers
 
 2 Les demandes d’exemption ou d’allégement doivent être adressées à l’instance
 
@@ -995,6 +1020,12 @@ sous une forme anonyme.
 4 Les instances pour la publicité des participations peuvent demander un dédomma-
 
 gement équitable pour l’exécution des tâches qui leur sont confiées par la FINMA et
+14
+
+O de la FINMA sur l’infrastructure des marchés financiers
+
+958.111
+
 pour le traitement des demandes. Les tarifs sont soumis à l’approbation de la
 FINMA.
 Art. 28
@@ -1013,13 +1044,6 @@ FINMA.
 
 la société. Sont réservés les intérêts essentiels du requérant, notamment le secret
 d’affaires.
-
-14
-
-O de la FINMA sur l’infrastructure des marchés financiers
-
-958.111
-
 4 La FINMA rend une décision:
 
 a.
@@ -1052,6 +1076,12 @@ Enquêtes
 La FINMA peut ordonner aux instances pour la publicité des participations de
 procéder à des enquêtes.
 
+15
+
+958.111
+
+Infrastructures des marchés financiers
+
 Chapitre 6 Obligation de présenter une offre
 Section 1 Offre obligatoire
 Art. 30
@@ -1076,13 +1106,7 @@ Acquisition indirecte
 
 L’art. 120, al. 5, LIMF et l’art. 11 de la présente ordonnance s’appliquent par analogie à l’acquisition indirecte des participations de la société visée soumises à offre
 obligatoire.
-
-15
-
-958.111
 Art. 33
-
-Infrastructures des marchés financiers
 
 Action de concert avec des tiers et groupes organisés
 (art. 135, al. 1 et 4, et 136, al. 2, LIMF)
@@ -1113,6 +1137,13 @@ Objet de l’offre obligatoire
 1 L’offre obligatoire doit porter sur toutes les catégories de titres de participation
 
 cotées de la société visée.
+
+16
+
+O de la FINMA sur l’infrastructure des marchés financiers
+
+958.111
+
 2 Elle doit également porter sur les titres de participation qui sont nouvellement
 
 créés par le biais de dérivés de participation, lorsque les droits de vote y relatifs sont
@@ -1137,14 +1168,7 @@ Quiconque détenait, avant le 1er janvier 1998, 50 % ou plus des droits de vote 
 société et réduit par la suite sa participation à moins de 50 % des droits de vote, est
 tenu de présenter une offre en vertu de l’art. 135 LIMF, s’il dépasse à nouveau ce
 seuil.
-
-16
-
-O de la FINMA sur l’infrastructure des marchés financiers
-
 Art. 38
-
-958.111
 
 Offre obligatoire et conditions
 (art. 135, al. 1 et 4, et 136, al. 2, LIMF)
@@ -1178,6 +1202,12 @@ ment du seuil.
 
 de ce délai pour de justes motifs.
 
+17
+
+958.111
+
+Infrastructures des marchés financiers
+
 Section 2
 
 Dérogations à l’obligation de présenter une offre
@@ -1207,13 +1237,7 @@ de penser que les conditions de l’al. 1 ne sont pas satisfaites.
 3 La Commission des offres publiques d’acquisition peut, pour de justes motifs,
 
 prolonger sur demande le délai visé à l’al. 1, let. b.
-
-17
-
-958.111
 Art. 41
-
-Infrastructures des marchés financiers
 
 Dérogations spéciales
 (art. 135 et 136, al. 1, LIMF)
@@ -1250,6 +1274,10 @@ peut se voir imposer certaines obligations.
 de plus de 33⅓ % quand bien même il est dispensé de présenter une offre en vertu
 de l’art. 136, al. 2, LIMF.
 
+18
+
+O de la FINMA sur l’infrastructure des marchés financiers
+
 Section 3
 
 Calcul du prix de l’offre
@@ -1257,8 +1285,10 @@ Calcul du prix de l’offre
 Art. 42
 
 Cours de bourse
-(art. 135, al. 2 à 4, LIMF)
 
+958.111
+
+(art. 135, al. 2 à 4, LIMF)
 1 Le prix de l’offre doit correspondre au minimum au cours de bourse pour chaque
 
 catégorie de titres de participation.
@@ -1278,14 +1308,7 @@ l’offre ou de l’annonce préalable, l’organe de contrôle procède à une 
 l’entreprise. Le rapport décrit les méthodes et les bases d’évaluation et justifie si et
 dans quelle mesure il faut se référer au cours de la bourse ou à la valeur de
 l’entreprise lors de la détermination du prix minimum.
-
-18
-
-O de la FINMA sur l’infrastructure des marchés financiers
-
 Art. 43
-
-958.111
 
 Prix de l’acquisition préalable
 (art. 135, al. 2 à 4, LIMF)
@@ -1315,7 +1338,13 @@ montant correspondant à la valeur de ces prestations.
 
 aux titres de participation conformément à l’al. 3, atteste que la correction visée à
 l’al. 4 est adéquate et expose les calculs.
+
+19
+
+958.111
 Art. 44
+
+Infrastructures des marchés financiers
 
 Acquisition préalable indirecte
 (art. 135, al. 2 à 4, LIMF)
@@ -1342,13 +1371,7 @@ Evaluation des valeurs mobilières
 
 L’art. 42, al. 2 à 4, s’applique pour déterminer le prix des valeurs mobilières offertes
 en échange.
-
-19
-
-958.111
 Art. 47
-
-Infrastructures des marchés financiers
 
 Dérogations
 (art. 135, al. 2 à 4, LIMF)
@@ -1373,6 +1396,10 @@ l’instruction incombe à l’autorité ou à l’instance concernées.
 secret professionnel et le secret des affaires; elles n’utilisent les informations et les
 documents reçus que dans le cadre des tâches qui leur incombent en vertu de la loi.
 
+20
+
+O de la FINMA sur l’infrastructure des marchés financiers
+
 Chapitre 8
 
 Dispositions finales
@@ -1380,6 +1407,8 @@ Dispositions finales
 Art. 49
 
 Abrogation et modification d’autres actes
+
+958.111
 
 L’abrogation et la modification d’autres actes législatifs sont réglées dans
 l’annexe 2.
@@ -1389,26 +1418,14 @@ Disposition transitoire concernant la publicité des participations
 
 1 Les déclarations effectuées en vertu de l’ancien droit restent valables. Les faits qui
 
-se sont produits avant l’entrée en vigueur de la LIMF9 et qui ne doivent être déclarés
-qu’en vertu de cette loi et de la présente ordonnance doivent être déclarés jusqu’au
-31 mars 2016.
+se sont produits avant l’entrée en vigueur de la LIMF11 et qui ne doivent être déclarés qu’en vertu de cette loi et de la présente ordonnance doivent être déclarés
+jusqu’au 31 mars 2016.
 2 Les faits survenus après l’entrée en vigueur de la présente ordonnance peuvent,
 
 dans un premier temps, être déclarés conformément à l’ancien droit jusqu’au
 31 mars 2016, à condition de contenir une mention correspondante. La déclaration
 selon le nouveau droit doit parvenir à l’instance pour la publicité des participations
 compétente jusqu’au 31 mars 2016.
-
-9
-
-20
-
-RS 958.1
-
-O de la FINMA sur l’infrastructure des marchés financiers
-
-958.111
-
 3 Si une instance pour la publicité des participations ne dispose pas, à l’entrée en
 
 vigueur de la présente ordonnance, d’une plate-forme électronique de publication,
@@ -1418,11 +1435,24 @@ elle a jusqu’au 1er janvier 2017 pour mettre une telle plate-forme en service.
 l’al. 3, la société publie les déclarations dans la Feuille officielle suisse du commerce
 et dans au moins un des médias électroniques importants qui diffusent des informations boursières. Le moment de la communication de la déclaration aux médias
 électroniques est déterminant pour le respect du délai de l’art. 24, al. 2. La publication doit être transmise simultanément à l’instance pour la publicité des participations compétente.
+Art. 50a12
+
+Disposition transitoire relative à la modification du 26 janvier 2017
+
+L’obligation de déclarer prévue à l’art. 10, al. 2, OIMF-FINMA, dans sa version
+modifiée le 26 janvier 2017, doit être remplie d’ici le 31 août 2017.
 Art. 51
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2016.
+
+11
+12
+
+RS 958.1
+Introduit par le ch. I de l’O de la FINMA du 26 janv. 2017, en vigueur depuis le
+1er mars 2017 (RO 2017 547).
 
 21
 
@@ -1434,9 +1464,9 @@ Annexe 1
 (art. 6, al. 1)
 
 Catégories de dérivés à compenser par une contrepartie
-centrale10
+centrale13
 
-10
+13
 
 22
 
@@ -1451,13 +1481,13 @@ Annexe 2
 
 Abrogation et modification d’autres actes
 I
-L’ordonnance de la FINMA du 25 octobre 2008 sur les bourses11 est abrogée.
+L’ordonnance de la FINMA du 25 octobre 2008 sur les bourses14 est abrogée.
 II
 Les actes suivants sont modifiés comme suit:
-…12
+…15
 
-11
-12
+14
+15
 
 [RO 2008 6521, 2011 6285, 2013 1117, 2014 4563]
 Les mod. peuvent être consultées au RO 2015 5509.
