@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/786"
 title: "Legge federale del 14 dicembre 2012 sulla promozione della ricerca e dell'innovazione (LPRI)"
 short: "LPRI"
 lang: "it"
-version: "2017-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20170201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-786-20170201-it-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20170301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-786-20170301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla promozione della ricerca e dell’innovazione
 420.1
 
 (LPRI)
-del 14 dicembre 2012 (Stato 1° febbraio 2017)
+del 14 dicembre 2012 (Stato 1° marzo 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 64 capoversi 1 e 3 della Costituzione federale1;
@@ -1065,24 +1065,38 @@ d.12 sussidi a imprese svizzere per l’elaborazione di proposte di progetti per
 partecipazione ai programmi quadro di ricerca dell’Unione europea;
 e.13 sussidi a imprese svizzere per promuovere la loro partecipazione a programmi quadro di ricerca dell’Unione europea, nonché a iniziative e programmi cofinanziati da tali programmi quadro, per quanto la partecipazione
 presupponga che le imprese ricevano un sussidio statale;
-f.14 promozione dell’informazione delle cerchie interessate in Svizzera su attività e programmi di cooperazione scientifica internazionale nel settore della
-ricerca e dell’innovazione;
-g.15 consulenza e supporto alle cerchie interessate in Svizzera nell’elaborazione e
-nella presentazione di domande concernenti programmi e progetti internazionali nel settore della ricerca e dell’innovazione.
+f.14 sussidi a istituzioni e organizzazioni a scopo non lucrativo per le seguenti
+attività, nella misura in cui non vengono svolte direttamente dalla Confederazione:
+1. informazione delle cerchie interessate in Svizzera su attività e programmi di cooperazione scientifica internazionale nel settore della ricerca e dell’innovazione,
+2. consulenza e supporto alle cerchie interessate in Svizzera nell’elaborazione e nella presentazione di domande concernenti programmi e progetti internazionali nel settore della ricerca e dell’innovazione.
+g.15 …
 2 Il Consiglio federale disciplina il calcolo dei sussidi e la procedura.
-
-Art. 30
-
-Mandati al FNS
-
-Il Consiglio federale può attribuire al FNS, nell’ambito dei suoi compiti e delle sue
-competenze specifiche, segnatamente i seguenti compiti:
 
 12
 13
 14
 15
 
+Introdotta dal n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 463;
+FF 2013 1687).
+Introdotta dal n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 463;
+FF 2013 1687).
+Originaria lett. d. Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mar.
+2017 (RU 2017 163; FF 2016 2701).
+Originaria lett. e. Abrogata dal n. I della LF del 30 set. 2016, con effetto dal 1° mar. 2017
+(RU 2017 163; FF 2016 2701).
+
+15
+
+420.1
+Art. 30
+
+Promozione della ricerca e dell’innovazione
+
+Mandati al FNS
+
+Il Consiglio federale può attribuire al FNS, nell’ambito dei suoi compiti e delle sue
+competenze specifiche, segnatamente i seguenti compiti:
 a.
 
 rappresentare gli interessi svizzeri in seno a organi internazionali cui compete l’ideazione e pianificazione di programmi di promozione internazionali
@@ -1091,19 +1105,6 @@ con partecipazione svizzera;
 b.
 
 esaminare le domande concernenti programmi con partecipazione svizzera;
-
-Introdotta dal n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 463;
-FF 2013 1687).
-Introdotta dal n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 463;
-FF 2013 1687).
-Originaria lett. d
-Originaria lett. e
-
-15
-
-420.1
-
-Promozione della ricerca e dell’innovazione
 
 c.
 
@@ -1162,13 +1163,16 @@ Condizioni del sostegno della Confederazione
 1 La Confederazione può sostenere l’istituzione di un parco svizzero dell’innova-
 
 zione se questo:
+a.
 
 16
 
-a.
-
 risponde a un interesse nazionale superiore e contribuisce alla competitività,
 alla gestione efficiente delle risorse e allo sviluppo sostenibile;
+
+Promozione della ricerca e dell’innovazione. LF
+
+420.1
 
 b.
 
@@ -1187,10 +1191,6 @@ e.
 
 fornisce un contributo efficace all’interconnessione istituzionale e regionale
 delle attività di innovazione in Svizzera.
-
-Promozione della ricerca e dell’innovazione. LF
-
-420.1
 
 2 L’Assemblea federale autorizza mediante decreto federale semplice il sostegno
 
@@ -1250,18 +1250,22 @@ l’istituzione responsabile della realizzazione del parco dell’innovazione ga
 1. il parco dell’innovazione sia costituito con una prospettiva di lungo
 termine e ne sia garantito l’esercizio,
 2. siano rispettate le norme edilizie e sugli appalti vigenti per gli investitori pubblici e privati,
-3. la struttura organizzativa e direttiva sia adeguata alla forma giuridica e
-chiaramente regolamentata, e adempia i principi vigenti per le istituzioni pubbliche in materia di presentazione dei conti, controllo finanziario e presentazione dei rapporti agli enti responsabili,
-4.
 
-siano disciplinati i diritti di partecipazione di cui il Consiglio dei PF, le
-istituzioni del settore dei PF e altre scuole universitarie interessate dispongono nelle procedure decisionali su oggetti che concernono i loro
-compiti e interessi.
 17
 
 420.1
 
 Promozione della ricerca e dell’innovazione
+
+3.
+
+4.
+
+la struttura organizzativa e direttiva sia adeguata alla forma giuridica e
+chiaramente regolamentata, e adempia i principi vigenti per le istituzioni pubbliche in materia di presentazione dei conti, controllo finanziario e presentazione dei rapporti agli enti responsabili,
+siano disciplinati i diritti di partecipazione di cui il Consiglio dei PF, le
+istituzioni del settore dei PF e altre scuole universitarie interessate dispongono nelle procedure decisionali su oggetti che concernono i loro
+compiti e interessi.
 
 3 Il parco dell’innovazione è suddiviso in più sedi. Per le istituzioni responsabili
 
@@ -1317,8 +1321,11 @@ Art. 36
 Stanziamento dei mezzi finanziari
 
 L’Assemblea federale stabilisce per un periodo pluriennale, mediante decreto federale semplice:
-
 18
+
+Promozione della ricerca e dell’innovazione. LF
+
+420.1
 
 a.
 
@@ -1337,11 +1344,7 @@ d.
 
 i crediti d’impegno per i sussidi nell’ambito della cooperazione internazionale nel settore della ricerca e dell’innovazione.
 
-Promozione della ricerca e dell’innovazione. LF
-
 Art. 37
-
-420.1
 
 Liberazione e versamento dei mezzi finanziari
 
@@ -1355,8 +1358,8 @@ sono liberati conformemente a quanto disposto nelle relative decisioni e nelle c
 
 5 ottobre 199016 sui sussidi.
 4 I sussidi federali destinati alla cooperazione internazionale sono liberati e versati
-conformemente a quanto disposto:
 
+conformemente a quanto disposto:
 a.
 
 nei trattati internazionali; o
@@ -1388,6 +1391,16 @@ agli utili
 1 Se i risultati della ricerca finanziata in tutto o in parte dalla Confederazione sono
 
 sfruttati commercialmente, le istituzioni di promozione della ricerca possono esigere:
+16
+
+RS 616.1
+
+19
+
+420.1
+
+Promozione della ricerca e dell’innovazione
+
 a.
 
 il rimborso, proporzionale ai ricavi realizzati, dei mezzi da loro accordati; e
@@ -1400,16 +1413,6 @@ un’adeguata partecipazione agli utili.
 
 cipazioni agli utili per i compiti loro conferiti dalla Confederazione. Riferiscono in
 merito nei loro rapporti annuali.
-
-16
-
-RS 616.1
-
-19
-
-420.1
-
-Promozione della ricerca e dell’innovazione
 
 Capitolo 3: Coordinamento e pianificazione
 Sezione 1: Autocoordinamento
@@ -1445,6 +1448,10 @@ esistenti o appositamente istituite.
 
 3 Il Consiglio federale verifica periodicamente o all’occorrenza:
 
+17
+
+20
+
 a.
 
 l’armonizzazione tra la promozione nazionale e quella internazionale nel settore della ricerca e dell’innovazione;
@@ -1455,16 +1462,17 @@ la coerenza tra la cooperazione internazionale nel settore della ricerca e
 dell’innovazione e la politica economica esterna, la politica di sviluppo e la
 politica estera generale della Svizzera.
 
+RS 414.20
+
+Promozione della ricerca e dell’innovazione. LF
+
+420.1
+
 4 Prende inoltre i provvedimenti necessari, in particolare per quanto concerne le
 
 infrastrutture di ricerca particolarmente onerose, per assicurare un’armonizzazione
 coerente della promozione internazionale della ricerca e dell’innovazione della
 Confederazione con:
-
-17
-
-20
-
 a.
 
 i piani di sviluppo nel settore dei PF; e
@@ -1472,12 +1480,6 @@ i piani di sviluppo nel settore dei PF; e
 b.
 
 il coordinamento della politica universitaria a livello svizzero e la ripartizione dei compiti nei settori particolarmente onerosi.
-
-RS 414.20
-
-Promozione della ricerca e dell’innovazione. LF
-
-420.1
 
 5 Esso coordina la pianificazione e lo svolgimento di iniziative nazionali di promo-
 
@@ -1533,6 +1535,12 @@ c.
 
 la pianificazione annuale.
 
+21
+
+420.1
+
+Promozione della ricerca e dell’innovazione
+
 Art. 44
 
 Verifica dell’orientamento strategico della politica di promozione
@@ -1544,13 +1552,9 @@ verificare periodicamente la politica svizzera di promozione della ricerca e del
 2 Chiede al Consiglio svizzero della scienza e dell’innovazione un parere sui risul-
 
 tati.
-21
+3 In casi specifici può incaricare il Consiglio svizzero della scienza e dell’inno-
 
-420.1
-
-Promozione della ricerca e dell’innovazione
-
-3 In casi specifici può incaricare il Consiglio svizzero della scienza e dell’innovazione di effettuare o di coordinare le verifiche di cui al capoverso 1.
+vazione di effettuare o di coordinare le verifiche di cui al capoverso 1.
 4 Sulla base delle verifiche di cui al capoverso 1, il Consiglio federale definisce
 
 l’orientamento strategico della politica di promozione della ricerca e dell’innovazione della Confederazione. Al tal fine sente dapprima la Conferenza svizzera delle
@@ -1589,6 +1593,8 @@ Obbligo di elaborazione dei programmi pluriennali
 
 1 Devono elaborare programmi pluriennali:
 
+22
+
 a.
 
 le istituzioni di promozione della ricerca;
@@ -1602,7 +1608,11 @@ c.
 le strutture di ricerca d’importanza nazionale sostenute secondo la presente
 legge;
 
+Promozione della ricerca e dell’innovazione. LF
+
 d.
+
+420.1
 
 i servizi dell’Amministrazione federale designati dal Consiglio federale.
 
@@ -1610,17 +1620,6 @@ i servizi dell’Amministrazione federale designati dal Consiglio federale.
 
 forniscono le informazioni necessarie sulle loro ricerche nell’ambito della procedura
 prevista dalla LPSU.
-
-18
-
-22
-
-RS 414.20
-
-Promozione della ricerca e dell’innovazione. LF
-
-420.1
-
 3 I due PF e i centri di ricerca del settore dei PF forniscono le informazioni necessa-
 
 rie sulle loro ricerche nell’ambito della procedura prevista dalla legge del 4 ottobre
@@ -1678,9 +1677,10 @@ informano in modo adeguato il pubblico sulle loro attività di promozione.
 2 A tal fine gestiscono sistemi di informazione accessibili al pubblico sui progetti da
 
 essi promossi nel settore della ricerca e dell’innovazione.
-
+18
 19
 
+RS 414.20
 RS 414.110
 
 23

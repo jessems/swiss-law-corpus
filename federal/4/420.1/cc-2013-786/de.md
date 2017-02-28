@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/786"
 title: "Bundesgesetz vom 14. Dezember 2012 über die Förderung der Forschung und der Innovation (FIFG)"
 short: "FIFG"
 lang: "de"
-version: "2017-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20170201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-786-20170201-de-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20170301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-786-20170301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Innovation
 420.1
 
 (FIFG)
-vom 14. Dezember 2012 (Stand am 1. Februar 2017)
+vom 14. Dezember 2012 (Stand am 1. März 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 64 Absätze 1 und 3 der Bundesverfassung1,
@@ -1084,9 +1084,14 @@ Europäischen Union;
 e.13 Beiträge an Schweizer Unternehmen zur Förderung von deren Beteiligung
 an den Forschungsrahmenprogrammen der Europäischen Union und an Initiativen und Programmen, die von diesen Rahmenprogrammen mitfinanziert
 werden, sofern für solche Beteiligungen vorausgesetzt wird, dass die Unternehmen staatliche Beiträge erhalten;
-f.14 Förderung der Information über Aktivitäten und Programme der internationalen wissenschaftlichen Zusammenarbeit im Bereich von Forschung und
-Innovation bei den interessierten Stellen in der Schweiz;
-g.15 Beratung und Unterstützung interessierter Stellen in der Schweiz bei der Erarbeitung und Einreichung von Gesuchen bezüglich internationaler Programme und Projekte im Bereich von Forschung und Innovation.
+f.14 Beiträge an nichtkommerzielle Institutionen und Organisationen für die folgenden Tätigkeiten, soweit diese nicht vom Bund selbst ausgeübt werden:
+1. Information interessierter Kreise in der Schweiz über Aktivitäten und
+Programme der internationalen wissenschaftlichen Zusammenarbeit im
+Bereich von Forschung und Innovation,
+2. Beratung und Unterstützung interessierter Kreise in der Schweiz bei der
+Erarbeitung und Einreichung von Gesuchen bezüglich internationaler
+Programme und Projekte im Bereich von Forschung und Innovation.
+g.15 …
 2 Der Bundesrat regelt die Bemessung der Beiträge und das Verfahren.
 
 Art. 30
@@ -1119,14 +1124,27 @@ Abschluss völkerrechtlicher Verträge durch den Bundesrat
 1 Der Bundesrat kann völkerrechtliche Verträge über die internationale Zusammen-
 
 arbeit im Bereich von Forschung und Innovation abschliessen.
-2 In den Verträgen kann er auch Vereinbarungen treffen über:
-
 12
 13
 14
 15
 
 16
+
+Eingefügt durch Ziff. I des BG vom 27. Sept. 2013, in Kraft seit 1. März 2014
+(AS 2014 463; BBl 2013 1987).
+Eingefügt durch Ziff. I des BG vom 27. Sept. 2013, in Kraft seit 1. März 2014
+(AS 2014 463; BBl 2013 1987).
+Ursprünglich: Bst. d. Fassung gemäss Ziff. I des BG vom 30. Sept. 2016, in Kraft seit
+1. März 2017 (AS 2017 163; BBl 2016 3089).
+Ursprünglich: Bst. e. Aufgehoben durch Ziff. I des BG vom 30. Sept. 2016, mit Wirkung
+seit 1. März 2017 (AS 2017 163; BBl 2016 3089).
+
+Förderung der Forschung und Innovation. BG
+
+420.1
+
+2 In den Verträgen kann er auch Vereinbarungen treffen über:
 
 a.
 
@@ -1135,17 +1153,6 @@ die Finanzkontrolle und die Audits;
 b.
 
 die Personensicherheitsprüfungen;
-
-Eingefügt durch Ziff. I des BG vom 27. Sept. 2013, in Kraft seit 1. März 2014
-(AS 2014 463; BBl 2013 1987).
-Eingefügt durch Ziff. I des BG vom 27. Sept. 2013, in Kraft seit 1. März 2014
-(AS 2014 463; BBl 2013 1987).
-Ursprünglich: Bst. d.
-Ursprünglich: Bst. e.
-
-Förderung der Forschung und Innovation. BG
-
-420.1
 
 c.
 
@@ -1215,6 +1222,12 @@ Unterstützungsmassnahmen und deren Voraussetzungen
 
 Unterstützung des Bundes für den schweizerischen Innovationspark kann
 erfolgen durch:
+17
+
+420.1
+
+Förderung der Forschung und Innovation
+
 a.
 
 den Verkauf geeigneter Grundstücke im Bundesbesitz;
@@ -1223,12 +1236,6 @@ b.
 
 die Abgabe geeigneter Grundstücke des Bundes im Baurecht ohne Verzicht
 auf Baurechtszinsen;
-
-17
-
-420.1
-
-Förderung der Forschung und Innovation
 
 c.
 
@@ -1281,7 +1288,14 @@ Institutionen, die für die Standorte verantwortlich sind, können unterschiedli
 Trägerschaften nach Absatz 2 Buchstabe b vorgesehen werden. Die Voraussetzungen nach Absatz 2 Buchstabe c gelten für jede dieser Institutionen. Im Weiteren
 müssen die für die jeweiligen Standorte verantwortlichen Institutionen ausreichend
 Gewähr für eine sachgerechte Vernetzung der Standorte bieten.
+
+18
+
+Förderung der Forschung und Innovation. BG
+
 Art. 34
+
+420.1
 
 Öffentlich-rechtlicher Vertrag
 
@@ -1289,13 +1303,6 @@ Art. 34
 
 mit der verantwortlichen Institution nach Artikel 33 Absatz 2 Buchstabe b einen
 öffentlich-rechtlichen Vertrag ab.
-
-18
-
-Förderung der Forschung und Innovation. BG
-
-420.1
-
 2 Darin werden namentlich die folgenden Sachverhalte geregelt:
 
 a.
@@ -1367,20 +1374,15 @@ Bundesstellen genehmigten Förderpläne (Art. 48).
 Bundesbeiträge an die Forschungseinrichtungen von nationaler Bedeutung
 (Art. 15) werden gemäss den Bestimmungen der Beitragsverfügungen und den
 Leistungsvereinbarungen freigegeben.
-
-3 Die Auszahlung der freigegebenen Bundesbeiträge erfolgt nach Artikel 23 des
-
-Subventionsgesetzes vom 5. Oktober 199016.
-16
-
-SR 616.1
-
 19
 
 420.1
 
 Förderung der Forschung und Innovation
 
+3 Die Auszahlung der freigegebenen Bundesbeiträge erfolgt nach Artikel 23 des
+
+Subventionsgesetzes vom 5. Oktober 199016.
 4 Die Freigabe und die Auszahlung der Bundesbeiträge im Rahmen der internatio-
 
 nalen Zusammenarbeit richten sich nach:
@@ -1436,21 +1438,23 @@ Art. 40
 1 Jedes Forschungsorgan koordiniert die Tätigkeiten, die unter seiner Verantwortung
 
 oder mit seiner Unterstützung durchgeführt werden.
+16
+
+20
+
+SR 616.1
+
+Förderung der Forschung und Innovation. BG
+
+420.1
+
 2 Die Forschungsorgane koordinieren ihre Tätigkeiten untereinander durch rechtzei-
 
 tige gegenseitige Information.
 3 Die
 
 Forschungsförderungsinstitutionen, die KTI sowie die Bundesverwaltung,
-soweit sie Aufgaben der Forschungs- oder Innovationsförderung wahrnimmt, koor-
-
-20
-
-Förderung der Forschung und Innovation. BG
-
-420.1
-
-dinieren ihre Tätigkeiten durch Abstimmung ihrer Fördermassnahmen und Zusammenarbeit im Rahmen ihrer Förderaktivitäten. Sie berücksichtigen bei ihren Koordinationsanstrengungen die Bedürfnisse der Lehre, die ohne Bundeshilfe durchgeführte Forschung, die Forschung im Ausland und die Koordination nach dem
+soweit sie Aufgaben der Forschungs- oder Innovationsförderung wahrnimmt, koordinieren ihre Tätigkeiten durch Abstimmung ihrer Fördermassnahmen und Zusammenarbeit im Rahmen ihrer Förderaktivitäten. Sie berücksichtigen bei ihren Koordinationsanstrengungen die Bedürfnisse der Lehre, die ohne Bundeshilfe durchgeführte Forschung, die Forschung im Ausland und die Koordination nach dem
 HFKG17.
 
 2. Abschnitt: Koordination durch den Bundesrat
@@ -1497,8 +1501,6 @@ finanziellen Tragweite nicht im Rahmen der ordentlichen Förderaufgaben der Fors
 
 konferenz und der ETH-Rat in die Planung einbezogen werden. Anträge an die
 Bundesversammlung betreffend Fördermassnahmen nach Absatz 5, einschliesslich
-der Festlegung von Finanzierung und Durchführung, erstellt er im Einvernehmen
-mit der Schweizerischen Hochschulkonferenz.
 
 17
 
@@ -1507,9 +1509,12 @@ SR 414.20
 21
 
 420.1
-Art. 42
 
 Förderung der Forschung und Innovation
+
+der Festlegung von Finanzierung und Durchführung, erstellt er im Einvernehmen
+mit der Schweizerischen Hochschulkonferenz.
+Art. 42
 
 Interdepartementaler Koordinationsausschuss
 für die Ressortforschung des Bundes
@@ -1573,14 +1578,13 @@ Absatz 1 oder mit deren Koordination beauftragen.
 Ausrichtung der Forschungs- und Innovationsförderpolitik des Bundes fest. Er hört
 dazu vorgängig die Schweizerische Hochschulkonferenz, den ETH-Rat, den SNF,
 die KTI und nach Bedarf andere betroffene Forschungsorgane an.
-5 Er passt die Ausrichtung der Förderpolitik veränderten Verhältnissen an.
-
 22
 
 Förderung der Forschung und Innovation. BG
 
 420.1
 
+5 Er passt die Ausrichtung der Förderpolitik veränderten Verhältnissen an.
 6 Er
 
 unterbreitet der Bundesversammlung zusammen mit den BFI-Botschaften
