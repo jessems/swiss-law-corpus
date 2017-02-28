@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/1025/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/1026/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/316"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 und Partnerschaftsgesetz * (EG ZGB)
-Vom 27. März 1911 (Stand 1. Januar 2017)
+Vom 27. März 1911 (Stand 1. März 2017)
 
 Der Grosse Rat des Kantons Aargau,
 in Vollziehung des Art. 52 des Schlusstitels des Schweizerischen Zivilgesetzbuches 1),
@@ -28,6 +28,12 @@ nicht andere gesetzliche Bestimmungen darüber bestehen. *
 § 2
 1
 Wo das Zivilgesetzbuch von einer Behörde spricht, wird diese durch das gegenwärtige Einführungsgesetz bezeichnet.
+2
+Mit Beschwerde können angefochten werden: *
+a) * …
+b) * …
+c) * …
+d) * …
 
 1)
 
@@ -40,20 +46,13 @@ AGS Bd. 1 S. 603
 1
 
 210.100
-2
-
-Mit Beschwerde können angefochten werden: *
-a) * …
-b) * …
-c) * …
-d) * …
 e) * Entscheide des Regierungsrates über Namensänderungsgesuche, der Adoptionsbehörde und der kantonalen Aufsichtsbehörde im Zivilstandswesen, soweit
 sie nicht Disziplinarmassnahmen zum Gegenstand haben, beim Obergericht
 innert 20 Tagen seit Zustellung.
 § 2a *
-1
 Die in diesem Gesetz verwendeten Personenbezeichnungen beziehen sich auf beide
 Geschlechter.
+1
 
 0.2. … *
 § 3*
@@ -100,14 +99,14 @@ Geschlechter.
 
 …
 
-2
-
-210.100
 0.3. … *
 § 14 *
 
+2
+
 …
 
+210.100
 § 15 *
 
 …
@@ -173,8 +172,9 @@ Fernhaltung gemäss § 34 Abs. 2 und 3 des Gesetzes über die Gewährleistung de
 Wird die Verschollenerklärung ausgesprochen, so hat das Gericht den Zeitpunkt
 des Beginnes ihrer Wirkung (38 Abs. 2) genau festzustellen.
 § 24
-1
 Das Ergebnis des Verfahrens ist von Amtes wegen in das Gerichtsprotokoll einzutragen, öffentlich bekannt zu machen und dem Gesuchsteller mitzuteilen.
+1
+
 § 25 *
 
 …
@@ -362,10 +362,10 @@ letzten Wohnsitzes des verstorbenen Vaters.
 …
 
 § 54
+1
 Die Inkassohilfe gemäss Art. 131 Abs. 1 und Art. 290 ZGB richtet sich nach den
 Bestimmungen des Sozialhilfe- und Präventionsgesetzes (SPG) vom 6. März
 2001 1). *
-1
 
 1)
 
@@ -614,9 +614,9 @@ nicht persönliches Handeln oder Erscheinen nötig ist, vertreten lassen.
 
 § 62b * Verfahrensbeistandschaft
 1
-Die Verfahrensbeiständin oder der Verfahrensbeistand (314abis, 449a,
-Art. 299 Abs. 1 ZPO) wird nach dem üblichen Berufsansatz oder, wenn es sich um
-eine ordentliche Beiständin oder einen ordentlichen Beistand handelt, nach den Regelungen über die Entschädigung der Beiständinnen und Beistände entschädigt.
+Die Verfahrensbeiständin oder der Verfahrensbeistand (314abis, 449a, Art. 299
+Abs. 1 ZPO) wird nach dem üblichen Berufsansatz oder, wenn es sich um eine ordentliche Beiständin oder einen ordentlichen Beistand handelt, nach den Regelungen
+über die Entschädigung der Beiständinnen und Beistände entschädigt.
 2
 Handelt es sich bei der Verfahrensbeiständin oder dem Verfahrensbeistand um eine
 Rechtsanwältin oder einen Rechtsanwalt, kommen die Regelungen über die Entschädigung der Rechtsanwältinnen und Rechtsanwälte zur Anwendung.
@@ -723,7 +723,6 @@ Berufsbeistände oder geeignete Privatpersonen für die Führung von Beistandsch
 2
 Sie ist verantwortlich für die fachliche Führung, Instruktion und Unterstützung der
 Beiständinnen und Beistände. *
-
 1
 
 § 67
@@ -976,7 +975,25 @@ Der Regierungsrat regelt die Einzelheiten durch Verordnung. *
 In Wohn- oder Pflegeeinrichtungen sind Massnahmen zur Einschränkung der Bewegungsfreiheit bei urteilsunfähigen volljährigen Personen von Kaderpersonen primär aus dem ärztlichen oder pflegerischen Bereich anzuordnen (383–385).
 2
 Die Einrichtungen bezeichnen in einem Reglement die Funktionen der für die Anordnung zuständigen Kaderpersonen.
+§ 67tbis *
+Disziplinierung in stationären Einrichtungen
+1
+Schuldhafte Pflichtverletzungen von Jugendlichen, die zivilrechtlich zur Unterbringung in eine stationäre Einrichtung eingewiesen worden sind, können mit bis zu
+sieben Tagen Arrest oder anderen durch Verordnung festgelegten Disziplinarstrafen
+oder -massnahmen geahndet werden.
+2
+Als Sicherungsmassnahme, namentlich bei Verdunklungsgefahr, kann vor Erlass
+des Disziplinarentscheids die Unterbringung in einem Einschliessungszimmer bis
+höchstens 24 Stunden angeordnet werden.
+3
+Arrest und Sicherungsmassnahme dürfen nur von der Leitung der stationären Einrichtung beziehungsweise deren Stellvertretung angeordnet werden. Die Anordnung
+anderer Disziplinarstrafen oder -massnahmen kann an andere Mitarbeitende delegiert werden.
+
+22
+
+210.100
 § 67u * Regress
+1
 Hat der Kanton Schadenersatz oder Genugtuung gemäss Art. 454 ZGB geleistet,
 kann er gegen die Mitglieder und Mitarbeitenden der Kindes- und Erwachsenenschutzbehörde sowie die von der Kindes- und Erwachsenenschutzbehörde als Beiständinnen und Beistände ernannten Privatpersonen Rückgriff nehmen, wenn diese
 den Schaden vorsätzlich oder grobfahrlässig verursacht haben.
@@ -986,15 +1003,7 @@ oder weitere Stelle kein Verschulden trifft. Der Rückgriff des betroffenen Geme
 3
 Unter Vorbehalt von § 17 des Haftungsgesetzes (HG) vom 24. März 2009 1) sind
 Rückgriffsansprüche beim Verwaltungsgericht geltend zu machen.
-1
 
-1)
-
-22
-
-SAR 150.200
-
-210.100
 3. Ausführungsvorschriften zum Erbrecht
 3.1. Erbrechtliche Bestimmungen
 § 68 *
@@ -1018,6 +1027,13 @@ Dagegen können die nach Zivilgesetzbuch zulässigen mündlichen Verfügungen
 (506) auch bei jedem andern Gerichtspräsidenten des Kantons niedergelegt (507
 Abs. 1) oder zu Protokoll gegeben werden (507 Abs. 2).
 
+1)
+
+SAR 150.200
+
+23
+
+210.100
 3.3. Massnahmen für den Erbgang
 § 72 *
 1
@@ -1032,40 +1048,40 @@ Abs. 2 und 3) sowie der einer verschwundenen Person anfallende Erbteil (548
 Abs. 1) werden von der Kindes- und Erwachsenenschutzbehörde verwaltet. *
 2
 Sie entscheidet über die Höhe, die Art, die Dauer und die Rückgabe der Sicherheit.
-1
-
-1)
-
-Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
-18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
-
-23
-
-210.100
 3
-
 Die Kindes- und Erwachsenenschutzbehörde, die das Vermögen oder den Erbteil
 einer verschwundenen Person verwaltet, kann die Verschollenerklärung verlangen
 (550), sobald die gesetzlichen Voraussetzungen zutreffen. *
+1
+
 § 75
 1
 Die Aufnahme der erbrechtlichen Inventare lässt der Gerichtspräsident 1) in allen
 Fällen (490, 552, 553, 581 und 595) durch den Gemeinderat des Wohnortes vornehmen.
 § 76
+1
 Über die Anordnung der Siegelung (551, 552) und über das Verfahren bei der
 Aufnahme und Eröffnung der Inventare erlässt der Regierungsrat eine Verordnung.
-1
-
 § 76a *
 1
 Der Grosse Rat legt die Gebühren für die Ausstellung von Erbenverzeichnissen,
 die Aufnahme von Erbschaftsinventaren, die Siegelung von Erbschaften und die
 Verwaltung von Sicherheiten und Erbteilen fest.
 § 77
-1
 Die Eröffnung der letztwilligen Verfügungen und der Erbverträge (551, 556, 557,
 558) erfolgt durch den Gerichtspräsidenten. *
+1
+
+1)
+
+24
+
+Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
+18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
+
+210.100
 2
+
 Ist eine Nacherbeneinsetzung verfügt, ordnet der Gerichtspräsident die Inventuraufnahme an (490). *
 § 78 *
 
@@ -1080,14 +1096,6 @@ Ist eine Nacherbeneinsetzung verfügt, ordnet der Gerichtspräsident die Inventu
 
 …
 
-1)
-
-24
-
-Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
-18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
-
-210.100
 3.5. Besondere Vorschrift über Teilungen
 § 81
 1
@@ -1105,26 +1113,26 @@ Das öffentliche Gut, das dem Gebrauch von jedermann dient, wie Strassen, öffen
 3
 Der Gebrauch dieses öffentlichen Gutes wird geordnet durch die Gesetze und Erlasse über das Strassenwesen, die Gewässer, die Wasserwerke, die Fischerei und die
 öffentlichen Anlagen.
+
+25
+
+210.100
 § 83
+1
 Das zum Vermögen des Staates oder einer Gemeinde gehörende Gut, das nicht zu
 jedermanns Gebrauche dient, wie die öffentlichen Gebäude mit dem dazu gehörenden Grund und Boden sowie das Staats- und Gemeindeland, wird verwaltet und
 benützt gemäss den für das Staatsgut und die Gemeindegüter geltenden Gesetzen
 und Verordnungen.
-1
-
 § 84
 1
 Der Kultur nicht fähiges Land, wie Felswände und Schutthalden (herrenloses
 Land), gehört unter Vorbehalt anderweitigen Nachweises dem Staat.
 § 84a *
-1
 Wird ein im Grundbuch eingetragenes Grundstück, das im Kataster der belasteten
 Standorte eingetragen ist, nach Ausweis des Grundbuchs herrenlos, fällt es in das
 Eigentum des Kantons.
+1
 
-25
-
-210.100
 4.1.2. Inhalt und Beschränkungen des Grundeigentums
 4.1.2.1. Grenzstreitigkeiten
 § 85 *
@@ -1151,14 +1159,19 @@ einer Entfernung von 3 m, Zwergbäume, Zierbäume und Sträucher, die nicht höh
 sind als 3 m, nur in einer solchen von 1 m und Reben nur in einer solchen von ½ m
 von der Grenze gepflanzt werden. Zierbäume dürfen bis auf die Entfernung von 3 m
 gepflanzt werden, sofern sie eine Höhe von 6 m nicht übersteigen.
+26
+
+210.100
 3
+
 …*
-4
 Gegenüber Rebland erhöhen sich diese Entfernungen für Bäume, die nicht Zwergbäume sind, um je 2 m. *
 5
 Gegenüber Waldboden beträgt die Entfernung für alle Pflanzungen nur ½ m.
 6
 Gegenüber Grundstücken in der Landwirtschaftszone, die nicht zum Rebland zählen, muss ein Grenzabstand von 60 cm ab Gehölzrand eingehalten werden. *
+4
+
 § 89 *
 1
 Gegenüber Grundstücken in der Bauzone dürfen Gehölze, die nicht höher sind als
@@ -1169,19 +1182,15 @@ Gegenüber Grundstücken in der Landwirtschaftszone müssen sie einen Grenzabsta
 3
 Mit schriftlicher Zustimmung der betroffenen Eigentümer können die Abstände
 reduziert oder aufgehoben werden.
-
-26
-
-210.100
 § 90
 1
 Für die Abstände gegenüber den öffentlichen Strassen, Plätzen und Gewässern
 bleiben in allen Fällen besondere gesetzliche Bestimmungen vorbehalten.
 § 91 *
+1
 Der Eigentümer darf das Nachbargrundstück nach Vorankündigung betreten, um
 Gehölze an der Grenze zu schneiden sowie Mauern, Zäune und dergleichen an oder
 auf der Grenze zu unterhalten oder wieder in Stand zu setzen. Für daraus entstehenden Schaden hat er Ersatz zu leisten.
-1
 
 4.1.2.4. Betreten von Wald und Weide
 § 92
@@ -1196,6 +1205,9 @@ Gegen ein erlassenes Verbot kann jederzeit Beschwerde geführt werden.
 
 …
 
+27
+
+210.100
 4.1.2.6. Zerstückelung der Güter
 § 94
 1
@@ -1212,9 +1224,6 @@ vorliegen.
 Verträge, die diesen Vorschriften zuwiderlaufen oder deren Umgehung bezwecken,
 sind nichtig und geben kein Recht auf Eintragung in das Grundbuch.
 
-27
-
-210.100
 4.1.2.7. Bodenverbesserungen
 4.1.2.7.1. Betreffend Flurgrundstücke
 § 96 *
@@ -1239,6 +1248,10 @@ sind nichtig und geben kein Recht auf Eintragung in das Grundbuch.
 
 4.1.2.7.2. Betreffend Baugebiet
 § 103 * …
+
+28
+
+210.100
 § 104 * …
 § 105 * …
 § 106 * …
@@ -1246,10 +1259,6 @@ sind nichtig und geben kein Recht auf Eintragung in das Grundbuch.
 § 108 * …
 § 109 * …
 § 110 * …
-
-28
-
-210.100
 § 111 * …
 § 112 * …
 § 113 * …
@@ -1265,7 +1274,12 @@ und 721) ist die Gemeinde des Fundorts zuständig.
 § 117a *
 1
 Herrenlose Naturkörper und Altertümer von wissenschaftlichem Wert im Eigentum des Kantons können vom zuständigen Departement mit Zustimmung des Regierungsrates ausnahmsweise veräussert werden (724).
+
+29
+
+210.100
 2
+
 Legalitätsbescheinigungen für Besitzer von Sachen gemäss Absatz 1 werden vom
 zuständigen Departement ausgestellt.
 
@@ -1279,9 +1293,6 @@ betragen.
 Tretrechte können unter allen Umständen gegen Entschädigung abgelöst werden.
 § 119 * …
 
-29
-
-210.100
 4.2.2. Nutzniessung und Wohnrecht
 § 120 * …
 § 121 * …
@@ -1295,18 +1306,18 @@ geht allen eingetragenen Belastungen vor.
 § 124 * …
 § 125 * …
 § 126 * …
-§ 127 * …
-§ 128 * …
-§ 129 * …
-§ 130
-Zahlungen des Pfandschuldners durch Hinterlegung (851 Abs. 2) sind an die Aargauische Kantonalbank zu machen. *
-1
-
-§ 131 * …
 
 30
 
 210.100
+§ 127 * …
+§ 128 * …
+§ 129 * …
+§ 130
+1
+Zahlungen des Pfandschuldners durch Hinterlegung (851 Abs. 2) sind an die Aargauische Kantonalbank zu machen. *
+§ 131 * …
+
 4.2.4. Fahrnispfand
 § 132
 1
@@ -1329,6 +1340,9 @@ Verordnung geregelt.
 4.3.1. Besitzesklagen
 § 135 * …
 
+31
+
+210.100
 4.3.2. Grundbuch
 4.3.2.1. Organisation
 § 136 *
@@ -1339,10 +1353,6 @@ Grundbuchführung.
 Das Grundbuch kann mit elektronischer Datenverarbeitung (EDV-Grundbuch)
 geführt werden.
 § 137 * …
-
-31
-
-210.100
 § 138
 1
 Die Grundbuchverwalterin oder der Grundbuchverwalter muss über *
@@ -1360,6 +1370,10 @@ Rechtsgebiete beziehen, welche für eine fachlich qualifizierte Führung des Gru
 § 141 * …
 § 141a *…
 § 142 * …
+
+32
+
+210.100
 § 143 *
 1
 Der Regierungsrat trifft Anordnungen, damit in den Gemeinden die zur Führung
@@ -1370,9 +1384,6 @@ der Einwohner- und Objektregister und der Liegenschaftsbeurkundung erforderliche
 Die Aufsicht über die Grundbuchämter führt der Regierungsrat (956–956b). Er
 erlässt darüber eine Verordnung. *
 
-32
-
-210.100
 4.3.2.2. Grundbuchrecht
 § 146
 1
@@ -1383,11 +1394,14 @@ Für die Feststellung des Eigentümers sind die in diesem Gesetze enthaltenen Be
 § 147 * …
 § 148 * …
 § 148a *
+1
 Der Regierungsrat kann das öffentliche Bereinigungsverfahren (976c) einführen
 und regelt das Verfahren durch Verordnung. Er kann dabei gemäss Art. 976c Abs. 3
 ZGB weitere Erleichterungen und Abweichungen vom Bundesrecht vorsehen.
-1
 
+33
+
+210.100
 5. Anwendungs- und Einführungsbestimmungen
 5.1. Die Anwendung bisherigen und neuen Rechtes
 5.1.1. Eheliches Güterrecht
@@ -1402,14 +1416,6 @@ Schlusstitels zum Zivilgesetzbuch ist das Departement des Innern 1).
 Das auf den 31. Dezember 1987 abgeschlossene Güterrechtsregister (Art. 10e des
 Schlusstitels ZGB) und die Verzeichnisse gemäss Art. 9e Abs. 1 und 10b Abs. 1 des
 Schlusstitels zum Zivilgesetzbuch werden auf dem Handelsregisteramt aufbewahrt.
-
-1)
-
-Heute: Departement Volkswirtschaft und Inneres
-
-33
-
-210.100
 § 151b *
 1
 Zuständig zur Entgegennahme von Erklärungen gemäss Art. 20 Abs. 1 des Bundesgesetzes vom 25. Juni 1891 betreffend die zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter, Fassung gemäss Ziff. II/1 des Bundesgesetzes vom
@@ -1426,6 +1432,13 @@ Soweit auf sie das neue Recht zur Anwendung kommt, unterstehen sie den Bestimmun
 3
 Ihre spätere Ersetzung durch Titel des neuen Rechtes bleibt einer Verordnung des
 Grossen Rates vorbehalten.
+1)
+
+34
+
+Heute: Departement Volkswirtschaft und Inneres
+
+210.100
 § 154
 1
 Vom 1. Januar 1912 hinweg bis zur Einführung des eigentlichen Grundbuches
@@ -1445,10 +1458,6 @@ Wenn sich in der letzten Fertigung noch Überbindungen laufender Ansprachen
 vorfinden, die auf Grund der bis 1. Juli 1887 in Geltung gewesenen §§ 519 und 520
 des Aargauischen Bürgerlichen Gesetzbuches vorgenommen wurden, so erfolgt eine
 Übertragung dieser Ansprachen von Amtes wegen nicht mehr.
-
-34
-
-210.100
 § 156
 1
 Die bisherigen Fertigungsbehörden sind dem Staat dafür verantwortlich, dass ihre
@@ -1468,7 +1477,16 @@ Das Rückgriffsrecht für Schadenfälle, die vor Inkrafttreten des Haftungsgeset
 1
 Der Staat ist den Beteiligten für den Schaden verantwortlich, der ihnen aus der
 Führung der Interimregister entsteht.
+
+1)
+
+SAR 150.200
+
+35
+
+210.100
 2
+
 Er ist ihnen auch verantwortlich für den Schaden, der durch Unrichtigkeiten in der
 Bereinigung der bisherigen Fertigungsprotokolle entsteht, jedoch nicht für den
 Schaden, der dadurch verursacht wird, dass beim öffentlichen Aufruf Rechte nicht
@@ -1486,14 +1504,6 @@ den Zeitpunkt seines Inkrafttretens erlässt der Grosse Rat.
 1
 Für Gehölze in Baumschulen, die vor dem 1. Januar 2010 angepflanzt worden sind,
 beträgt der Grenzabstand (§ 88), ab Stockmitte gemessen, 60 cm.
-
-1)
-
-SAR 150.200
-
-35
-
-210.100
 § 160b *
 1
 Die Akten über bestehende Massnahmen und hängige Verfahren sind mit Inkrafttreten dieses Gesetzes unverzüglich der Kindes- und Erwachsenenschutzbehörde zu
@@ -1510,6 +1520,14 @@ Das Zivilrechtspflegegesetz (Zivilprozessordnung, ZPO) vom 18. Dezember
 1984 1) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 
+1)
+
+36
+
+AGS Bd. 12 S. 293, 503; Bd. 14 S. 371; 1997 S. 95, 357; 1999 S. 355; 2002 S. 378
+(SAR 221.100)
+
+210.100
 5.2.2. Änderung des Gesetzes über das Verfahren bei
 Verwaltungsstreitigkeiten vom 25. Juni 1841
 § 162
@@ -1524,14 +1542,6 @@ Text im betreffenden Erlass eingefügt.
 1
 Text im betreffenden Erlass eingefügt.
 
-1)
-
-36
-
-AGS Bd. 12 S. 293, 503; Bd. 14 S. 371; 1997 S. 95, 357; 1999 S. 355; 2002 S. 378
-(SAR 221.100)
-
-210.100
 5.2.4. Änderung des Gesetzes betreffend die Folgen des Konkurses
 und der fruchtlosen Pfändung vom 28. Mai 1894
 § 165
@@ -1555,7 +1565,16 @@ vom
 1
 Mit dem Inkrafttreten des Schweizerischen Zivilgesetzbuches treten alle ihm entgegenstehenden zivilrechtlichen Bestimmungen der kantonalen Gesetzgebung ausser
 Kraft.
+1)
+
+AGS Bd. 1 S. 662; Bd. 6 S. 276, 353; Bd. 10 S. 107; Bd. 12 S. 393; 2002 S. 387
+(SAR 210.200)
+
+37
+
+210.100
 § 167
+1
 Insbesondere treten mit 1. Januar 1912 ausser Kraft:
 1.
 das Allgemeine Bürgerliche Gesetzbuch des Kantons Aargau,
@@ -1567,27 +1586,16 @@ das Gesetz vom 29. Wintermonat 1867 betreffend Abänderung der Bestimmungen des 
 wegen Verschwendung und Verbeiständung der Weibspersonen und die Vollziehungsverordnung hiezu vom 17. Heumonat 1868,
 4. * die Vollziehungsverordnung zum eidgenössischen Zivilstandsgesetz vom
 24. Christmonat 1874,
-1
-
-1)
-
-AGS Bd. 1 S. 662; Bd. 6 S. 276, 353; Bd. 10 S. 107; Bd. 12 S. 393; 2002 S. 387
-(SAR 210.200)
-
-37
-
-210.100
 5.
-6.
-7.
-8.
-
 die zwei Gesetze vom 16. Wintermonat 1880 als Grundlage zu einer Hypothekarordnung,
+6.
 das Gesetz über Aufstellung von Bauvorschriften für Erweiterung von Ortschaften vom 24. Hornung 1875,
+7.
 die §§ 45 lit. a und 58 Abs. 2 des Forstgesetzes vom 29. Hornung 1860,
+8.
 die Regierungsverordnung vom 21. Christmonat 1847 betreffend Versicherung des Frauengutes.
-
 § 168
+1
 Durch nachfolgende Erlasse werden aufgehoben:
 1. * die Notariatsordnung vom 8. Mai 1811 und die beiden Gesetze vom
 5. Wintermonat 1849, soweit sie die Prüfung und die Beaufsichtigung der Notare betreffen, ferner die Verordnung über Prüfung der Fertigungsaktuare vom
@@ -1600,18 +1608,15 @@ mit dem Inkrafttreten der in diesem Einführungsgesetz vorgesehenen regierungsr�
 die Hypothekarordnung vom 1. März 1888, ferner die §§ 98–109 und 115 des
 Gemeindeorganisationsgesetzes vom 26. Wintermonat 1841 sowie die Bestimmung des Art. 47 lit. c der Staatsverfassung, wonach dem Gemeinderat
 das Fertigungs- und Hypothekarwesen zusteht, nach Massgabe der grossrätlichen Verordnung über die Einführung des Grundbuches.
-1
 
+38
+
+210.100
 5.4. Schlussbestimmung
 § 169
 1
 Der Regierungsrat hat dieses Gesetz der Volksabstimmung zu unterbreiten und
 dem Bundesrat zur Genehmigung vorzulegen.
-
-38
-
-210.100
-
 § 170 *
 1
 Der Regierungsrat regelt den Zeitpunkt und die Einzelheiten des Übergangs vom
@@ -3748,6 +3753,7 @@ Beschluss
 02.06.2015
 20.09.2016
 20.09.2016
+13.12.2016
 
 46
 
@@ -3805,6 +3811,7 @@ Inkrafttreten
 01.07.2015
 01.01.2017
 01.01.2017
+01.03.2017
 
 Element
 Titel 2.3.3.
@@ -3860,6 +3867,7 @@ Titel 2.3.3.
 § 67m Abs. 4
 § 67c Abs. 1
 § 67c Abs. 3
+§ 67tbis
 
 Änderung
 eingefügt
@@ -3914,6 +3922,7 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+eingefügt
 eingefügt
 
 AGS Fundstelle
@@ -3970,6 +3979,7 @@ AGS 2015/3-19
 AGS 2015/3-19
 AGS 2016/7-15
 AGS 2016/7-15
+AGS 2017/1-6
 
 210.100
 
@@ -5699,6 +5709,7 @@ Titel 2.3.3.
 § 67s Abs. 1
 § 67s Abs. 2
 § 67t
+§ 67tbis
 § 67u
 § 68
 § 69
@@ -5756,7 +5767,6 @@ Titel 2.3.3.
 § 121
 § 122
 § 122
-§ 124
 
 52
 
@@ -5770,6 +5780,7 @@ Beschluss
 06.12.2011
 06.12.2011
 06.12.2011
+13.12.2016
 06.12.2011
 25.02.2003
 23.06.1987
@@ -5827,7 +5838,6 @@ Beschluss
 23.03.2010
 25.02.2003
 23.03.2010
-18.12.1984
 
 Inkrafttreten
 01.01.2013
@@ -5839,6 +5849,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.03.2017
 01.01.2013
 01.09.2003
 01.01.1988
@@ -5896,7 +5907,6 @@ Inkrafttreten
 01.01.2011
 01.09.2003
 01.01.2011
-01.01.1988
 
 Änderung
 Titel geändert
@@ -5909,6 +5919,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
@@ -5965,7 +5976,6 @@ aufgehoben
 aufgehoben
 totalrevidiert
 aufgehoben
-totalrevidiert
 
 AGS Fundstelle
 AGS 2012/6-3
@@ -5977,6 +5987,7 @@ AGS 2012/6-3
 AGS 2012/6-3
 AGS 2012/6-3
 AGS 2012/6-3
+AGS 2017/1-6
 AGS 2012/6-3
 AGS 2003 S. 165
 AGS Bd. 12 S. 499
@@ -6034,10 +6045,10 @@ AGS 2010/5-7
 AGS 2010/5-7
 AGS 2003 S. 165
 AGS 2010/5-7
-AGS Bd. 12 S. 390
 
 210.100
 Element
+§ 124
 § 124
 § 125
 § 126
@@ -6093,6 +6104,7 @@ Titel 5.2.5.
 § 170
 
 Beschluss
+18.12.1984
 23.03.2010
 24.05.2011
 24.05.2011
@@ -6148,6 +6160,7 @@ Beschluss
 09.03.1999
 
 Inkrafttreten
+01.01.1988
 01.01.2011
 01.01.2012
 01.01.2012
@@ -6203,6 +6216,7 @@ Inkrafttreten
 01.08.1999
 
 Änderung
+totalrevidiert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -6258,6 +6272,7 @@ geändert
 eingefügt
 
 AGS Fundstelle
+AGS Bd. 12 S. 390
 AGS 2010/5-7
 AGS 2011/6-7
 AGS 2011/6-7
