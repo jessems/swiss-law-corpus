@@ -4,334 +4,763 @@ sr: "412.101.220.95"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/823"
 title: "Verordnung des SBFIvom 14. November 2008 über die berufliche Grundbildung Agrarpraktikerin/Agrarpraktiker mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/823/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2008-823-20130101-de-xml.xml"
-format: "akn"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/823/20170301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-823-20170301-de-pdf-a.pdf"
+format: "pdf"
 ---
+
+Verordnung des SBFI1
+über die berufliche Grundbildung
+Agrarpraktikerin/Agrarpraktiker
+mit eidgenössischem Berufsattest (EBA)
 
 412.101.220.95
 
-Verordnung des SBFI**<sup>[^1]</sup>** <br>über die berufliche Grundbildung <br>Agrarpraktikerin/Agrarpraktiker <br>mit eidgenössischem Berufsattest (EBA)
+vom 14. November 2008 (Stand am 1. März 2017)
 
-vom 14. November 2008 (Stand am 1. Januar 2013)
+15008
 
-| 15008 | Agrarpraktikerin EBA/Agrarpraktiker EBA Agropraticienne AFP/Agropraticien AFP Addetta alle attività agricole CFP/ Addetto alle attività agricole CFP |
-|---|---|
-| 15009 | Landwirtschaft |
-| 15010 | Spezialkulturen |
-| 15011 | Weinbereitung |
+Agrarpraktikerin EBA/Agrarpraktiker EBA
+Agropraticienne AFP/Agropraticien AFP
+Addetta alle attività agricole CFP/
+Addetto alle attività agricole CFP
+
+15009
+15010
+15011
+
+Landwirtschaft
+Spezialkulturen
+Weinbereitung
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
-
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^2] (BBG) und auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^3] (BBV),
-
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 20022 (BBG)
+und auf Artikel 12 der Berufsbildungsverordnung vom 19. November 20033 (BBV),
 verordnet:
 
-# 1. Abschnitt: Gegenstand, Fachrichtungen und Dauer
+1. Abschnitt: Gegenstand, Fachrichtungen und Dauer
+Art. 1
 
-###### Art. 1 Berufsbezeichnung und Berufsbild
+Berufsbezeichnung und Berufsbild
 
-<sup>1</sup> Die Berufsbezeichnung ist Agrarpraktikerin EBA oder Agrarpraktiker EBA.
+1 Die Berufsbezeichnung ist Agrarpraktikerin EBA oder Agrarpraktiker EBA.
+2 Agrarpraktikerinnen EBA/Agrarpraktiker EBA beherrschen namentlich folgende
 
-<sup>2</sup>
+Tätigkeiten und zeichnen sich durch folgende Haltungen aus:
+a.
 
-Agrarpraktikerinnen EBA/Agrarpraktiker EBA beherrschen namentlich folgende Tätigkeiten und zeichnen sich durch folgende Haltungen aus:
+Sie arbeiten als qualifizierte Mitarbeiterinnen und Mitarbeiter auf landwirtschaftlichen Produktions- und Verarbeitungsbetrieben. Sie führen einfache
+Arbeiten selbständig und fachgerecht aus. Flexibel und vielseitig einsetzbar,
+arbeiten sie nach Vorschriften und setzen die Richtlinien des Betriebes nach
+den Vorgaben ihrer Vorgesetzten verantwortungsvoll um. Sie kennen die
+Abläufe von der Produktion bis zum Verkauf;
 
-- a. Sie arbeiten als qualifizierte Mitarbeiterinnen und Mitarbeiter auf landwirtschaftlichen Produktions- und Verarbeitungsbetrieben. Sie führen einfache Arbeiten selbständig und fachgerecht aus. Flexibel und vielseitig einsetzbar, arbeiten sie nach Vorschriften und setzen die Richtlinien des Betriebes nach den Vorgaben ihrer Vorgesetzten verantwortungsvoll um. Sie kennen die Abläufe von der Produktion bis zum Verkauf;
-- b. Sie erkennen die Zusammenhänge zwischen Produktionstechnik, Wirtschaftlichkeit und Ökologie. Naturverbunden erfüllen sie ihre Aufgaben gewissenhaft und begegnen allen Lebewesen, mit denen sie arbeiten, mit Respekt. Sie arbeiten gerne und aktiv in Teams und beteiligen sich an der praxisorientierten Lösungsfindung der Alltagsarbeiten.
+b.
 
-<sup>3</sup>
+Sie erkennen die Zusammenhänge zwischen Produktionstechnik, Wirtschaftlichkeit und Ökologie. Naturverbunden erfüllen sie ihre Aufgaben gewissenhaft und begegnen allen Lebewesen, mit denen sie arbeiten, mit Respekt. Sie
 
-Innerhalb des Berufs der Agrarpraktikerin EBA oder des Agrarpraktikers EBA gibt es folgende Fachrichtungen:
+AS 2008 5961
+1
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
+2
+SR 412.10
+3
+SR 412.101
 
-- a. Fachrichtung Landwirtschaft (Bildungsplan: A, B, D);
-- b. Fachrichtung Spezialkulturen (Bildungsplan: A, D);
-- c. Fachrichtung Weinbereitung (Bildungsplan: A, C, D).
+1
 
-<sup>4</sup> Die Fachrichtung wird vor Beginn der beruflichen Grundbildung im Lehrvertrag festgehalten.
+412.101.220.95
 
-###### Art. 2 Dauer und Beginn
+Berufsbildung
 
-<sup>1</sup> Die berufliche Grundbildung dauert 2 Jahre.
+arbeiten gerne und aktiv in Teams und beteiligen sich an der praxisorientierten Lösungsfindung der Alltagsarbeiten.
+3 Innerhalb des Berufs der Agrarpraktikerin EBA oder des Agrarpraktikers EBA gibt
 
-<sup>2</sup> Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der zuständigen Berufsfachschule.
+es folgende Fachrichtungen:
+a.
 
-# 2. Abschnitt: Ziele und Anforderungen
+Fachrichtung Landwirtschaft (Bildungsplan: A, B, D);
 
-###### Art. 3 Kompetenzen
+b.
 
-<sup>1</sup> Die Ziele und Anforderungen der beruflichen Grundbildung werden in Form von Handlungskompetenzen nach den Artikeln 4–6 beschrieben.
+Fachrichtung Spezialkulturen (Bildungsplan: A, D);
 
-<sup>2</sup> Sie gelten für alle Lernorte.
+c.
 
-###### Art. 4 Fachkompetenz
+Fachrichtung Weinbereitung (Bildungsplan: A, C, D).
+
+4 Die Fachrichtung wird vor Beginn der beruflichen Grundbildung im Lehrvertrag
+
+festgehalten.
+Art. 2
+
+Dauer und Beginn
+
+1 Die berufliche Grundbildung dauert 2 Jahre.
+2 Der Beginn der beruflichen Grundbildung richtet sich nach dem Schuljahr der
+
+zuständigen Berufsfachschule.
+
+2. Abschnitt: Ziele und Anforderungen
+Art. 3
+
+Kompetenzen
+
+1 Die Ziele und Anforderungen der beruflichen Grundbildung werden in Form von
+
+Handlungskompetenzen nach den Artikeln 4–6 beschrieben.
+2 Sie gelten für alle Lernorte.
+
+Art. 4
+
+Fachkompetenz
 
 Die Fachkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden Bereichen:
-
 Tätigkeitsbereich A: Pflanzenbau
-
-- A.1 Boden bearbeiten;
-- A.2 Kulturen säen und pflanzen;
-- A.3 Kulturen ernähren und pflegen;
-- A.4 Kulturen ernten und nutzen;
-- [tab] A.5 Produkte lagern, konservieren und aufbereiten.
-
+A.1 Boden bearbeiten;
+A.2 Kulturen säen und pflanzen;
+A.3 Kulturen ernähren und pflegen;
+A.4 Kulturen ernten und nutzen;
+A.5 Produkte lagern, konservieren und aufbereiten.
 Tätigkeitsbereich B: Tierhaltung
-
-- B.1 Nutztiere halten und pflegen;
-- B.2 Nutztiere füttern und züchten;
-- B.3 Lebensmittel gewinnen und Qualität beachten.
-
+B.1 Nutztiere halten und pflegen;
+B.2 Nutztiere füttern und züchten;
+B.3 Lebensmittel gewinnen und Qualität beachten.
 Tätigkeitsbereich C: Weinbereitung
+C.1 Trauben keltern;
+2
 
-- C.1 Trauben keltern;
-- C.2 Weine pflegen und ausbauen.
+Berufliche Grundbildung Agrarpraktikerin/Agrarpraktiker
+mit EBA. V des SBFI
 
+412.101.220.95
+
+C.2 Weine pflegen und ausbauen.
 Tätigkeitsbereich D: Mechanisierung und technische Anlagen
+D.1 Maschinen, Geräte und Einrichtungen einsetzen und warten;
+D.2 Vorschriften über die Arbeitssicherheit einhalten.
+Art. 5
 
-- D.1 Maschinen, Geräte und Einrichtungen einsetzen und warten;
-- D.2 Vorschriften über die Arbeitssicherheit einhalten.
-
-###### Art. 5 Methodenkompetenz
+Methodenkompetenz
 
 Die Methodenkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden Bereichen:
+a.
 
-- a. Arbeitstechniken und Zeitmanagement;
-- b. Vernetztes Denken und Handeln;
-- c. Informations- und Kommunikationstechnik;
-- d. Lernstrategien;
-- e. Kreativität;
-- f. Problemlösefähigkeit.
+Arbeitstechniken und Zeitmanagement;
 
-###### Art. 6 Sozial- und Selbstkompetenz
+b.
 
-Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden Bereichen:
+Vernetztes Denken und Handeln;
 
-- a. Eigenverantwortliches Handeln;
-- b. Lebenslanges Lernen;
-- c. Kommunikationsfähigkeit;
-- d. Konfliktfähigkeit;
-- e. Teamfähigkeit;
-- f. Umgangsformen;
-- g. Belastbarkeit;
-- h. Selbständigkeit.
+c.
 
-# 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
+Informations- und Kommunikationstechnik;
 
-###### Art. 7
+d.
 
-<sup>1</sup> Die Anbieter der Bildung geben den Lernenden zu Beginn der Bildung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz ab und erklären sie ihnen.
+Lernstrategien;
 
-<sup>2</sup> Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in den Qualifikationsverfahren berücksichtigt.
+e.
 
-# 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
+Kreativität;
 
-###### Art. 8 Anteile der Lernorte
+f.
 
-<sup>1</sup> Die Bildung in beruflicher Praxis erfolgt über die ganze Dauer der beruflichen Grundbildung im Durchschnitt an 4.5 Tagen pro Woche.
+Problemlösefähigkeit.
 
-<sup>2</sup> Die schulische Bildung im obligatorischen Unterricht erfolgt in 720 Lektionen. Davon entfallen auf den Sportunterricht 80 Lektionen.
+Art. 6
 
-<sup>3</sup> Die überbetrieblichen Kurse umfassen insgesamt mindestens 5 und höchstens 8 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen Kurse mehr statt.
+Sozial- und Selbstkompetenz
 
-<sup>4</sup> Die Kantone ermöglichen den Lehrstellenwechsel auch überkantonal.
+Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
+Bereichen:
+a.
 
-###### Art. 9 Unterrichtssprache
+Eigenverantwortliches Handeln;
 
-<sup>1</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
+b.
 
-<sup>2</sup> Die Kantone können andere Unterrichtssprachen zulassen.
+Lebenslanges Lernen;
 
-# 5. Abschnitt: Bildungsplan und Allgemeinbildung
+c.
 
-###### Art. 10 Bildungsplan
+Kommunikationsfähigkeit;
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der verantwortlichen Organisation der Arbeitswelt erarbeitet und vom SBFI genehmigt ist.
+d.
 
-<sup>2</sup>
+Konfliktfähigkeit;
 
-Der Bildungsplan führt die Handlungskompetenzen nach den Artikeln 4–6 wie folgt näher aus:
+e.
 
-- a. Er begründet sie in ihrer Wichtigkeit für die berufliche Grundbildung.
-- b. Er bestimmt, welches Verhalten in bestimmten Handlungssituationen am Arbeitsplatz erwartet wird.
-- c. Er differenziert sie in konkrete Leistungsziele aus.
-- d. Er bezieht sie konsistent auf die Qualifikationsverfahren und beschreibt deren System.
+Teamfähigkeit;
 
-<sup>3</sup>
+f.
 
-Der Bildungsplan legt überdies fest:
+Umgangsformen;
 
-- a. die curriculare Gliederung der beruflichen Grundbildung;
-- b. die Aufteilung der überbetrieblichen Kurse über die Dauer der Grundbildung und ihre Organisation;
-- c. die Qualifikationsbereiche und die Erfahrungsnote, die im Notenausweis nach Artikel 21 Absatz 3 genannt werden und für die Wiederholungen nach Artikel 19 zählen;
-- d. die Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz.
+g.
 
-<sup>4</sup> Dem Bildungsplan angefügt ist die Liste der Unterlagen zur Umsetzung der beruflichen Grundbildung für Agrarpraktikerin und Agrarpraktiker EBA mit Titel, Datum und Bezugsquelle.
+Belastbarkeit;
 
-###### Art. 11 Allgemeinbildung
+h.
 
-Für den allgemein bildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^4] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Selbständigkeit.
 
-# 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten <br>Grundbildung
+3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz und Umweltschutz
+Art. 74
+1 Die Anbieter der Bildung geben den Lernenden zu Beginn und während der Bil-
 
-###### Art. 12 Fachliche Mindestanforderungen an Berufsbildnerinnen <br>und Berufsbildner
+dung Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz
+und zum Umweltschutz, insbesondere zur Gefahrenkommunikation (Gefahrensym4
 
-Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
+Fassung gemäss Ziff. I der V des SBFI vom 6. Dez. 2016, in Kraft seit 1. März 2017
+(AS 2017 9).
 
-- a. einschlägiger Abschluss auf Stufe Berufsprüfung, höhere Fachprüfung oder höhere Fachschule;
-- b. einschlägiger Abschluss auf der Hochschul- oder Fachhochschulstufe und mindestens 2 Jahre Berufspraxis in den entsprechenden Tätigkeitsbereichen.
+3
 
-###### Art. 13 Höchstzahl der Lernenden
+412.101.220.95
 
-<sup>1</sup>
+Berufsbildung
 
-In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
+bole, Piktogramme, Gebotszeichen) in diesen drei Bereichen, ab und erklären sie
+ihnen.
+2 Diese Vorschriften und Empfehlungen werden an allen Lernorten vermittelt und in
 
-- a. eine entsprechend qualifizierte Berufsbildnerin oder ein entsprechend qualifizierter Berufsbildner 100 Prozent beschäftigt wird; oder
-- b. zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizierte Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
+den Qualifikationsverfahren berücksichtigt.
+3 Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung,
 
-<sup>2</sup> Tritt eine lernende Person in das letzte Jahr der beruflichen Grundbildung ein, so kann eine weitere lernende Person ihre Bildung beginnen.
+insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und
+wirtschaftlichen Interessen vermittelt.
+4 Die Lernenden dürfen entsprechend ihrem Ausbildungsstand für gefährliche Arbei-
 
-<sup>3</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von 2 Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
+ten herangezogen werden. Voraussetzung ist, dass die Lernenden entsprechend den
+erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Bildungsplan als begleitende Massnahmen der
+Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
-<sup>4</sup> Als Fachkraft gilt, wer über ein eidgenössisches Fähigkeitszeugnis oder über ein eidgenössisches Berufsattest im Fachbereich der lernenden Person oder über eine gleichwertige Qualifikation verfügt.
+4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
+Art. 8
 
-<sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
+Anteile der Lernorte
 
-# 7. Abschnitt: Lern- und Leistungsdokumentation
+1 Die Bildung in beruflicher Praxis erfolgt über die ganze Dauer der beruflichen
 
-###### Art. 14 Im Betrieb
+Grundbildung im Durchschnitt an 4.5 Tagen pro Woche.
+2 Die schulische Bildung im obligatorischen Unterricht erfolgt in 720 Lektionen.
 
-<sup>1</sup> Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
+Davon entfallen auf den Sportunterricht 80 Lektionen.
+3 Die
 
-<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die Lerndokumentation einmal pro Quartal. Sie oder er bespricht sie mindestens einmal pro Quartal mit der lernenden Person.
+überbetrieblichen Kurse umfassen insgesamt mindestens 5 und höchstens
+8 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden
+keine überbetrieblichen Kurse mehr statt.
 
-<sup>3</sup> Sie oder er hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest.
+4 Die Kantone ermöglichen den Lehrstellenwechsel auch überkantonal.
 
-###### Art. 15 In der schulischen Bildung und in der schulisch organisierten Grundbildung
+Art. 9
 
-Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
+Unterrichtssprache
 
-# 8. Abschnitt: Qualifikationsverfahren
+1 Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
+2 Die Kantone können andere Unterrichtssprachen zulassen.
 
-###### Art. 16 Zulassung zum Qualifikationsverfahren
+5. Abschnitt: Bildungsplan und Allgemeinbildung
+Art. 10
 
-<sup>1</sup>
+Bildungsplan
 
-Zum Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung erworben hat:
+1 Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan vor, der von der
 
-- a. nach den Bestimmungen dieser Verordnung;
-- b. in einer vom Kanton dafür zugelassenen Bildungsinstitution; oder
-- c. ausserhalb eines geregelten Bildungsganges und glaubhaft macht, den Anforderungen der Abschlussprüfung gewachsen zu sein.
+verantwortlichen Organisation der Arbeitswelt erlassen und vom SBFI genehmigt
+ist.5
+2 Der Bildungsplan führt die Handlungskompetenzen nach den Artikeln 4–6 wie
 
-<sup>2</sup> Von der beruflichen Praxis, die nach Artikel 32 BBV für die Zulassung zu einem Qualifikationsverfahren verlangt ist, müssen mindestens 3 Jahre im Bereich der Agrarpraktikerin EBA/Agrarpraktiker EBA erworben worden sein.
+folgt näher aus:
+5
 
-###### Art. 17 Gegenstand, Umfang und Durchführung <br>des Qualifikationsverfahrens
+4
 
-<sup>1</sup> Im Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen nach den Artikeln 4–6 erworben worden sind.
+Fassung gemäss Ziff. I der V des SBFI vom 6. Dez. 2016, in Kraft seit 1. März 2017
+(AS 2017 9).
 
-<sup>2</sup>
+Berufliche Grundbildung Agrarpraktikerin/Agrarpraktiker
+mit EBA. V des SBFI
 
-In der Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie folgt geprüft:
+412.101.220.95
 
-- a. Praktische Arbeit im Umfang von 4 Stunden. Die lernende Person muss im Rahmen einer vorgegebenen Arbeit oder in gestellten Situationen zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
-- b. Berufskenntnisse im Umfang von 2 Stunden. Die lernende Person wird schriftlich und mündlich befragt. Die mündliche Prüfung dauert höchstens 1 Stunde.
-- c. Allgemeinbildung. Die Abschlussprüfung richtet sich nach der Verordnung des SBFI vom 27. April 2006[^5] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+a.
 
-###### Art. 18 Bestehen, Notenberechnung, Notengewichtung
+Er begründet sie in ihrer Wichtigkeit für die berufliche Grundbildung.
 
-<sup>1</sup>
+b.
 
-Die Abschlussprüfung ist bestanden, wenn:
+Er bestimmt, welches Verhalten in bestimmten Handlungssituationen am
+Arbeitsplatz erwartet wird.
 
-- a. der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher bewertet wird; und
-- b. die Gesamtnote 4 oder höher erreicht wird.
+c.
 
-<sup>2</sup> Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel der gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der gewichteten Erfahrungsnote.
+Er differenziert sie in konkrete Leistungsziele aus.
 
-<sup>3</sup> Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe aller Semesterzeugnisnoten des berufskundlichen Unterrichts.
+d.
 
-<sup>4</sup>
+Er bezieht sie konsistent auf die Qualifikationsverfahren und beschreibt
+deren System.
 
-Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
+3 Der Bildungsplan legt überdies fest:
 
-- a. praktische Arbeit: 60 %;
-- b. Berufskenntnisse: 10 %;
-- c. Allgemeinbildung: 20 %;
-- d. Erfahrungsnote: 10 %.
+a.
 
-###### Art. 19 Wiederholungen
+die curriculare Gliederung der beruflichen Grundbildung;
 
-<sup>1</sup> Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV. Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu wiederholen.
+b.
 
-<sup>2</sup> Wird das Qualifikationsverfahren ohne erneuten Besuch der Berufsfachschule wiederholt, so wird die bisherige Erfahrungsnote beibehalten. Wird der berufskundliche Unterricht während mindestens 2 Semestern wiederholt, so zählt nur die neue Erfahrungsnote.
+die Aufteilung der überbetrieblichen Kurse über die Dauer der Grundbildung
+und ihre Organisation;
 
-###### Art. 20 Spezialfall
+c.
 
-<sup>1</sup> Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen Grundbildung nach dieser Verordnung erworben, so entfällt die Erfahrungsnote.
+die Qualifikationsbereiche und die Erfahrungsnote, die im Notenausweis
+nach Artikel 21 Absatz 3 genannt werden und für die Wiederholungen nach
+Artikel 19 zählen;
 
-<sup>2</sup>
+d.
 
-Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
+die Vorschriften und Empfehlungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz.
 
-- a. praktische Arbeit: 60 %
-- b. Berufskenntnisse: 20 %
-- c. Allgemeinbildung: 20 %
+4 Dem Bildungsplan angefügt sind:
 
-# 9. Abschnitt: Ausweise und Titel
+a.
 
-###### Art. 21
+das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen
+Grundbildung mit Angabe der Bezugsquelle;
 
-<sup>1</sup> Wer das Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Berufsattest (EBA) .
+b.
 
-<sup>2</sup> Das Berufsattest berechtigt, den gesetzlich geschützten Titel «Agrarpraktikerin EBA/Agrarpraktiker EBA» zu führen.
+die begleitenden Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes.6
 
-<sup>3</sup>
+Art. 11
 
-Im Notenausweis werden aufgeführt:
+Allgemeinbildung
 
-- a. die Gesamtnote;
-- b. die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter dem Vorbehalt von Artikel 21 Absatz 1, die Erfahrungsnote;
-- c. die Fachrichtung.
+Für den allgemein bildenden Unterricht gilt die Verordnung des SBFI vom 27. April
+20067 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen
+Grundbildung.
 
-# 10. Abschnitt: Schweizerische Kommission für Berufsentwicklung und Qualität <br>für das Berufsfeld Landwirtschaft und deren Berufe
+6. Abschnitt:
+Anforderungen an die Anbieter der betrieblich organisierten
+Grundbildung
+Art. 12
 
-###### Art. 22
+Fachliche Mindestanforderungen an Berufsbildnerinnen
+und Berufsbildner
 
-<sup>1</sup>
+Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über
+eine der folgenden Qualifikationen verfügt:
 
-Die Schweizerische Kommission für Berufsentwicklung und Qualität für das Berufsfeld Landwirtschaft und deren Berufe (EFZ und EBA) setzt sich zusammen aus:
+6
+7
 
-- a. 9 Vertreterinnen oder Vertretern der OdA AgriAliForm;
-- b. 2 Vertreterinnen oder Vertretern der Fachlehrerschaft;
-- c. je mindestens 1 Vertreterin oder 1 Vertreter des Bundes und der Kantone.
+Fassung gemäss Ziff. I der V des SBFI vom 6. Dez. 2016, in Kraft seit 1. März 2017
+(AS 2017 9).
+SR 412.101.241
 
-<sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
+5
 
-<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^6]. Sie konstituiert sich selbst.
+412.101.220.95
 
-<sup>4</sup>
+Berufsbildung
 
-Die Kommission hat folgende Aufgaben:
+a.
 
-- a. Sie passt den Bildungsplan nach Artikel 10 den wirtschaftlichen, technologischen und didaktischen Entwicklungen laufend, mindestens aber alle 5 Jahre an. Dabei trägt sie allfälligen neuen organisatorischen Aspekten der beruflichen Grundbildung Rechnung. Die Anpassungen bedürfen der Zustimmung der Vertreterinnen und Vertreter des Bundes und der Kantone.
-- b. Sie beantragt dem SBFI Änderungen dieser Verordnung, sofern die beobachteten Entwicklungen Regelungen dieser Verordnung, namentlich die Kompetenzen nach den Artikeln 4–6, betreffen.
+einschlägiger Abschluss auf Stufe Berufsprüfung, höhere Fachprüfung oder
+höhere Fachschule;
 
-# 11. Abschnitt: Schlussbestimmungen
+b.
 
-###### Art. 23 Übergangsbestimmungen
+einschlägiger Abschluss auf der Hochschul- oder Fachhochschulstufe und
+mindestens 2 Jahre Berufspraxis in den entsprechenden Tätigkeitsbereichen.
 
-Über die Gleichwertigkeit bisheriger Pilotausbildungen und der entsprechenden Abschlüsse sowie über die Anrechnung solcher Bildungsleistungen an die Grundbildung zur Agrarpraktikerin oder zum Agrarpraktiker EBA entscheidet die zuständige kantonale Behörde.
+Art. 13
 
-###### Art. 24 Inkrafttreten
+Höchstzahl der Lernenden
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2009 in Kraft.
+1 In einem Betrieb darf eine lernende Person ausgebildet werden, wenn:
 
-<sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 16–21) treten am 1. Januar 2011 in Kraft.
+a.
 
-[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-[^2]: SR 412.10
-[^3]: SR 412.101
-[^4]: SR 412.101.241
-[^5]: SR 412.101.241
-[^6]: SR 172.31
+eine entsprechend qualifizierte Berufsbildnerin oder ein entsprechend qualifizierter Berufsbildner 100 Prozent beschäftigt wird; oder
+
+b.
+
+zwei entsprechend qualifizierte Berufsbildnerinnen oder entsprechend qualifizierte Berufsbildner zu je mindestens 60 Prozent beschäftigt werden.
+
+2 In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite
+
+lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.8
+3 Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von
+2 Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im
+Betrieb ausgebildet werden.
+4 Als Fachkraft gilt, wer über ein eidgenössisches Fähigkeitszeugnis oder über ein
+
+eidgenössisches Berufsattest im Fachbereich der lernenden Person oder über eine
+gleichwertige Qualifikation verfügt.
+5 In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren
+
+Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
+
+7. Abschnitt:
+Lerndokumentation, Bildungsbericht und Leistungsdokumentation9
+Art. 1410
+
+Lerndokumentation
+
+1 Die lernende Person führt während der Bildung in beruflicher Praxis eine Lerndo-
+
+kumentation, in der sie laufend alle wesentlichen Arbeiten im Zusammenhang mit
+den zu erwerbenden Handlungskompetenzen festhält.
+2 Die
+
+Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die
+Lerndokumentation mindestens einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
+
+8
+9
+10
+
+6
+
+Fassung gemäss Ziff. I der V des SBFI vom 6. Dez. 2016, in Kraft seit 1. März 2017
+(AS 2017 9).
+Fassung gemäss Ziff. I der V des SBFI vom 6. Dez. 2016, in Kraft seit 1. März 2017
+(AS 2017 9).
+Fassung gemäss Ziff. I der V des SBFI vom 6. Dez. 2016, in Kraft seit 1. März 2017
+(AS 2017 9).
+
+Berufliche Grundbildung Agrarpraktikerin/Agrarpraktiker
+mit EBA. V des SBFI
+
+Art. 14a11
+
+412.101.220.95
+
+Bildungsbericht
+
+1 Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den
+
+Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt
+sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über
+die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie
+oder er bespricht den Bildungsbericht mit der lernenden Person.
+2 Die Berufsbildnerin oder der Berufsbildner und die lernende Person vereinbaren
+
+wenn nötig Massnahmen zum Erreichen der Bildungsziele und setzen dafür Fristen.
+Sie halten die getroffenen Entscheide und Massnahmen schriftlich fest.
+3 Die Berufsbildnerin oder der Berufsbildner überprüft die Wirkung der vereinbarten
+
+Massnahmen nach der gesetzten Frist und hält den Befund im nächsten Bildungsbericht fest.
+4 Werden trotz der vereinbarten Massnahmen die Ziele nicht erreicht oder ist der
+
+Ausbildungserfolg gefährdet, so teilt die Berufsbildnerin oder der Berufsbildner dies
+den Vertragsparteien und der kantonalen Behörde schriftlich mit.
+Art. 15
+
+In der schulischen Bildung und in der schulisch organisierten
+Grundbildung
+
+Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter
+Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten
+Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
+
+8. Abschnitt: Qualifikationsverfahren
+Art. 16
+
+Zulassung zum Qualifikationsverfahren
+
+1 Zum Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung
+
+erworben hat:
+a.
+
+nach den Bestimmungen dieser Verordnung;
+
+b.
+
+in einer vom Kanton dafür zugelassenen Bildungsinstitution; oder
+
+c.
+
+ausserhalb eines geregelten Bildungsganges und glaubhaft macht, den
+Anforderungen der Abschlussprüfung gewachsen zu sein.
+
+2 Von der beruflichen Praxis, die nach Artikel 32 BBV für die Zulassung zu einem
+
+Qualifikationsverfahren verlangt ist, müssen mindestens 3 Jahre im Bereich der
+Agrarpraktikerin EBA/Agrarpraktiker EBA erworben worden sein.
+
+11
+
+Eingefügt durch Ziff. I der V des SBFI vom 6. Dez. 2016, in Kraft seit 1. März 2017
+(AS 2017 9).
+
+7
+
+412.101.220.95
+Art. 17
+
+Berufsbildung
+
+Gegenstand, Umfang und Durchführung
+des Qualifikationsverfahrens
+
+1 Im
+
+Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen
+nach den Artikeln 4–6 erworben worden sind.
+
+2 In der Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie
+
+folgt geprüft:
+a.12 Praktische Arbeit im Umfang von 3.5 Stunden. Die lernende Person muss im
+Rahmen einer vorgegebenen Arbeit oder in gestellten Situationen zeigen,
+dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfsund situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
+b.
+
+Berufskenntnisse im Umfang von 2 Stunden. Die lernende Person wird
+schriftlich und mündlich befragt. Die mündliche Prüfung dauert höchstens
+1 Stunde.
+
+c.
+
+Allgemeinbildung. Die Abschlussprüfung richtet sich nach der Verordnung
+des SBFI vom 27. April 200613 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+
+Art. 18
+
+Bestehen, Notenberechnung, Notengewichtung
+
+1 Die Abschlussprüfung ist bestanden, wenn:
+
+a.
+
+der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher
+bewertet wird; und
+
+b.
+
+die Gesamtnote 4 oder höher erreicht wird.
+
+2 Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel der gewichteten
+
+Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der gewichteten Erfahrungsnote.
+3 Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der
+
+Summe der vier Semesterzeugnisnoten des berufskundlichen Unterrichts.14
+4 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewich-
+
+tet:
+
+12
+13
+14
+
+8
+
+a.
+
+praktische Arbeit: 60 %;
+
+b.
+
+Berufskenntnisse: 10 %;
+
+c.
+
+Allgemeinbildung: 20 %;
+
+d.
+
+Erfahrungsnote: 10 %.
+
+Fassung gemäss Ziff. I der V des SBFI vom 6. Dez. 2016, in Kraft seit 1. März 2017
+(AS 2017 9 649). Siehe auch Art. 24a Abs. 2 hiernach.
+SR 412.101.241
+Fassung gemäss Ziff. I der V des SBFI vom 6. Dez. 2016, in Kraft seit 1. März 2017
+(AS 2017 9).
+
+Berufliche Grundbildung Agrarpraktikerin/Agrarpraktiker
+mit EBA. V des SBFI
+
+Art. 19
+
+412.101.220.95
+
+Wiederholungen
+
+1 Die Wiederholung des Qualifikationsverfahrens richtet sich nach Artikel 33 BBV.
+
+Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu
+wiederholen.
+2 Wird
+
+das Qualifikationsverfahren ohne erneuten Besuch der Berufsfachschule
+wiederholt, so wird die bisherige Erfahrungsnote beibehalten. Wird der berufskundliche Unterricht während mindestens 2 Semestern wiederholt, so zählt nur die neue
+Erfahrungsnote.
+Art. 20
+
+Spezialfall
+
+1 Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen
+
+Grundbildung nach dieser Verordnung erworben, so entfällt die Erfahrungsnote.
+2 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewich-
+
+tet:
+a.
+
+praktische Arbeit: 60 %
+
+b.
+
+Berufskenntnisse: 20 %
+
+c.
+
+Allgemeinbildung: 20 %
+
+9. Abschnitt: Ausweise und Titel
+Art. 21
+1 Wer das Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenös-
+
+sische Berufsattest (EBA) .
+2 Das
+
+Berufsattest berechtigt, den gesetzlich geschützten Titel «Agrarpraktikerin
+EBA/Agrarpraktiker EBA» zu führen.
+
+3 Im Notenausweis werden aufgeführt:
+
+a.
+
+die Gesamtnote;
+
+b.
+
+die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter
+dem Vorbehalt von Artikel 21 Absatz 1, die Erfahrungsnote;
+
+c.
+
+die Fachrichtung.
+
+9
+
+412.101.220.95
+
+Berufsbildung
+
+10. Abschnitt: Qualitätsentwicklung und Organisation15
+Art. 22
+1 Die
+
+Schweizerische Kommission für Berufsentwicklung und Qualität für das
+Berufsfeld Landwirtschaft und deren Berufe (EFZ und EBA) setzt sich zusammen
+aus:
+a.
+
+9 Vertreterinnen oder Vertretern der OdA AgriAliForm;
+
+b.
+
+2 Vertreterinnen oder Vertretern der Fachlehrerschaft;
+
+c.
+
+je mindestens 1 Vertreterin oder 1 Vertreter des Bundes und der Kantone.
+
+2 Die Sprachregionen müssen gebührend vertreten sein.
+3 Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung
+
+vom 3. Juni 199616. Sie konstituiert sich selbst.
+4 Die Kommission hat folgende Aufgaben:
+
+a.
+
+Sie überprüft die Bildungsverordnung und den Bildungsplan laufend, mindestens aber alle fünf Jahre, auf wirtschaftliche, technologische, ökologische
+und didaktische Entwicklungen; dabei berücksichtigt sie allfällige neue organisatorische Aspekte der beruflichen Grundbildung.
+
+b.
+
+Sie ersucht die zuständige Organisation der Arbeitswelt, dem SBFI Änderungen der Verordnung zu beantragen, sofern die beobachteten Entwicklungen eine Änderung der Verordnung erfordern.
+
+c.
+
+Sie stellt der zuständigen Organisation der Arbeitswelt Antrag auf Anpassung des Bildungsplans, sofern die beobachteten Entwicklungen eine Anpassung des Bildungsplans erfordern.
+
+d.
+
+Sie nimmt Stellung zu den Instrumenten für die Validierung von Bildungsleistungen.
+
+e.
+
+Sie nimmt Stellung zu Instrumenten zur Förderung der Qualität der beruflichen Grundbildung, insbesondere zu den Ausführungsbestimmungen über
+die Qualifikationsverfahren.17
+
+11. Abschnitt: Schlussbestimmungen
+Art. 23
+Übergangsbestimmungen
+Über die Gleichwertigkeit bisheriger Pilotausbildungen und der entsprechenden
+Abschlüsse sowie über die Anrechnung solcher Bildungsleistungen an die Grundbil-
+
+15
+16
+17
+
+10
+
+Fassung gemäss Ziff. I der V des SBFI vom 6. Dez. 2016, in Kraft seit 1. März 2017
+(AS 2017 9).
+SR 172.31
+Fassung gemäss Ziff. I der V des SBFI vom 6. Dez. 2016, in Kraft seit 1. März 2017
+(AS 2017 9).
+
+Berufliche Grundbildung Agrarpraktikerin/Agrarpraktiker
+mit EBA. V des SBFI
+
+412.101.220.95
+
+dung zur Agrarpraktikerin oder zum Agrarpraktiker EBA entscheidet die zuständige
+kantonale Behörde.
+Art. 24
+
+Inkrafttreten
+
+1 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
+2 Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 16–21)
+
+treten am 1. Januar 2011 in Kraft.
+Art. 24a18
+
+Übergangsbestimmung zur Änderung vom 6. Dezember 2016
+
+1 Lernende, die ihre Bildung vor dem 1. März 2017 begonnen haben und die Lehrab-
+
+schlussprüfung bis zum 31. Dezember 2020 wiederholen, können verlangen, nach
+bisherigem Recht19 beurteilt zu werden.
+2 Artikel 17 Absatz 2 Buchstabe a kommt erstmalig ab dem 1. Januar 2019 zur
+
+Anwendung.
+
+18
+19
+
+Eingefügt durch Ziff. I der V des SBFI vom 6. Dez. 2016, in Kraft seit 1. März 2017
+(AS 2017 9 649).
+AS 2008 5961
+
+11
+
+412.101.220.95
+
+12
+
+Berufsbildung
