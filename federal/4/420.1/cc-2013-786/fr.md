@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/786"
 title: "Loi fédérale du 14 décembre 2012 sur l'encouragement de la recherche et de l'innovation (LERI)"
 short: "LERI"
 lang: "fr"
-version: "2017-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20170201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-786-20170201-fr-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20170301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-786-20170301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’encouragement de la recherche et de l’innovation
 420.1
 
 (LERI)
-du 14 décembre 2012 (Etat le 1er février 2017)
+du 14 décembre 2012 (Etat le 1er mars 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 64, al. 1 et 3, de la Constitution1,
@@ -1134,11 +1134,15 @@ programmes-cadres de recherche de l’Union européenne et à des initiatives
 et programmes cofinancés par ces programmes-cadres, dans la mesure où la
 participation suppose que les entreprises reçoivent des contributions de
 l’Etat;
-f.14 soutien à la diffusion d’informations relatives aux activités et aux programmes de coopération scientifique internationale en matière de recherche
-et d’innovation dans les milieux intéressés en Suisse;
-g.15 conseil et soutien aux milieux intéressés en Suisse pour l’élaboration et le
-dépôt des requêtes dans le cadre de programmes et de projets internationaux
-en matière de recherche et d’innovation.
+f.14 contributions à des institutions et organisations sans but lucratif pour les
+activités suivantes, dans la mesure où celles-ci ne sont pas exercées par la
+Confédération elle-même:
+1. diffusion d’informations relatives aux activités et aux programmes de
+coopération scientifique internationale en matière de recherche et
+d’innovation dans les milieux intéressés en Suisse,
+2. conseil et soutien aux milieux intéressés en Suisse pour l’élaboration et
+le dépôt des requêtes dans le cadre de programmes et de projets internationaux en matière de recherche et d’innovation;
+g.15 …
 2 Le Conseil fédéral règle le calcul des contributions et la procédure.
 
 Art. 30
@@ -1155,6 +1159,22 @@ de ses compétences techniques, notamment les tâches suivantes:
 
 16
 
+er
+
+Introduite par le ch. I de la LF du 27 sept. 2013, en vigueur depuis le 1 mars 2014
+(RO 2014 463; FF 2013 1759).
+er
+Introduite par le ch. I de la LF du 27 sept. 2013, en vigueur depuis le 1 mars 2014
+(RO 2014 463; FF 2013 1759).
+Anciennement let. d. Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016, en vigueur
+depuis le 1er mars 2017 (RO 2017 163; FF 2016 2917).
+Anciennement let. e. Abrogée par le ch. I de la LF du 30 sept. 2016, avec effet au
+1er mars 2017 (RO 2017 163; FF 2016 2917).
+
+Encouragement de la recherche et de l’innovation. LF
+
+420.1
+
 a.
 
 représentation des intérêts suisses dans des organes internationaux chargés
@@ -1169,16 +1189,6 @@ c.
 
 mise en œuvre de mesures nationales d’encouragement destinées à soutenir
 des mesures d’encouragement de la Confédération sur le plan international;
-Introduite par le ch. I de la LF du 27 sept. 2013, en vigueur depuis le 1er mars 2014
-(RO 2014 463; FF 2013 1759).
-Introduite par le ch. I de la LF du 27 sept. 2013, en vigueur depuis le 1er mars 2014
-(RO 2014 463; FF 2013 1759).
-Anciennement let. d.
-Anciennement let. e.
-
-Encouragement de la recherche et de l’innovation. LF
-
-420.1
 
 d.
 
@@ -1247,6 +1257,12 @@ b.
 
 il est localisé dès le début sur plusieurs sites qui forment un réseau et collaborent avec les hautes écoles, dans le respect de l’équilibre entre les régions;
 
+17
+
+420.1
+
+Encouragement de la recherche et de l’innovation
+
 c.
 
 il ne peut pas être réalisé dans le cadre de l’encouragement ordinaire au sens
@@ -1265,12 +1281,6 @@ Suisse sur le plan des institutions et des régions.
 2 L’Assemblée fédérale autorise par voie d’arrêté fédéral simple le soutien de la
 
 Confédération en faveur d’un parc suisse d’innovation.
-17
-
-420.1
-
-Encouragement de la recherche et de l’innovation
-
 Art. 33
 
 Mesures de soutien et conditions afférentes
@@ -1306,6 +1316,8 @@ instruments de financement appropriés.
 
 2 Le soutien peut être accordé aux conditions suivantes:
 
+18
+
 a.
 
 à l’adoption de l’arrêté fédéral visé à l’art. 32, al. 2, l’affectation des biensfonds est entièrement compatible avec les exigences en matière de gestion
@@ -1327,8 +1339,15 @@ du parc d’innovation,
 et privés en matière de droit des constructions et des soumissions,
 3. une structure d’organisation et de direction claire adaptée à son statut
 juridique, qui satisfasse aux principes auxquels sont soumis les établissements publics en matière de présentation des comptes, de contrôle
+
+Encouragement de la recherche et de l’innovation. LF
+
+4.
+
+420.1
+
 financier et de présentation de rapports à l’intention des entités responsables,
-4. une réglementation prévoyant la participation du Conseil des EPF,
+une réglementation prévoyant la participation du Conseil des EPF,
 d’institutions du domaines des EPF et d’autres hautes écoles intéressées
 aux décisions portant sur des objets qui concernent leurs tâches et leurs
 intérêts.
@@ -1336,15 +1355,7 @@ intérêts.
 3 Le parc suisse d’innovation est érigé sur plusieurs sites. Les institutions respon-
 
 sables des différents sites peuvent prévoir différents partenariats au sens de l’al. 2,
-let. b. Les conditions visées à l’al. 2, let. c, s’appliquent à chacune de ces institu-
-
-18
-
-Encouragement de la recherche et de l’innovation. LF
-
-420.1
-
-tions. Par ailleurs, les institutions responsables des différents sites doivent garantir
+let. b. Les conditions visées à l’al. 2, let. c, s’appliquent à chacune de ces institutions. Par ailleurs, les institutions responsables des différents sites doivent garantir
 une mise en réseau suffisante des sites.
 Art. 34
 
@@ -1403,6 +1414,12 @@ a.
 le plafond de dépenses des contributions destinées aux institutions chargées
 d’encourager la recherche;
 
+19
+
+420.1
+
+Encouragement de la recherche et de l’innovation
+
 b.
 
 le plafond de dépenses des contributions destinées aux établissements de
@@ -1415,12 +1432,6 @@ le crédit d’engagement destiné à la CTI pour l’encouragement de l’innov
 d.
 
 les crédits d’engagements des contributions destinées à la coopération internationale en matière de recherche et d’innovation.
-
-19
-
-420.1
-
-Encouragement de la recherche et de l’innovation
 
 Art. 37
 
@@ -1477,6 +1488,16 @@ Remboursement en cas de gains et participation au bénéfice
 
 sont exploités commercialement, les institutions chargées d’encourager la recherche
 peuvent faire valoir les exigences suivantes:
+16
+
+20
+
+RS 616.1
+
+Encouragement de la recherche et de l’innovation. LF
+
+420.1
+
 a.
 
 le remboursement des moyens qu’elles ont alloués, dans la mesure des gains
@@ -1490,18 +1511,8 @@ une participation équitable au bénéfice.
 
 sés et les participations aux bénéfices aux tâches que la Confédération leur a confiées. Elles rendent compte de cette affectation dans leurs rapports annuels.
 
-16
-
-20
-
-RS 616.1
-
-Encouragement de la recherche et de l’innovation. LF
-
 Chapitre 3
 Section 1
-
-420.1
 
 Coordination et planification
 Coordination autonome
@@ -1538,6 +1549,8 @@ ne suffit pas à assurer la coopération entre les organes de recherche. A cet e
 peut notamment confier certaines tâches de coordination à des commissions existantes ou à des commissions ad hoc qu’il institue.
 3 Il examine de manière périodique ou ponctuelle:
 
+17
+
 a.
 
 la coordination des mesures d’encouragement de la recherche et de l’innovation déployées aux niveaux national et international;
@@ -1547,16 +1560,6 @@ b.
 la cohérence entre la coopération internationale en matière de recherche et
 d’innovation et la politique économique extérieure, la politique de développement et la politique étrangère générale de la Suisse.
 
-4 Le Conseil fédéral prend en outre les mesures nécessaires pour assurer la cohé-
-
-rence entre les mesures d’encouragement de la recherche et de l’innovation déployées par la Confédération au niveau international, en particulier en ce qui concerne les infrastructures de recherche particulièrement onéreuses, et les activités
-suivantes:
-a.
-
-17
-
-la planification du développement dans le domaine des EPF;
-
 RS 414.20
 
 21
@@ -1564,6 +1567,14 @@ RS 414.20
 420.1
 
 Encouragement de la recherche et de l’innovation
+
+4 Le Conseil fédéral prend en outre les mesures nécessaires pour assurer la cohé-
+
+rence entre les mesures d’encouragement de la recherche et de l’innovation déployées par la Confédération au niveau international, en particulier en ce qui concerne les infrastructures de recherche particulièrement onéreuses, et les activités
+suivantes:
+a.
+
+la planification du développement dans le domaine des EPF;
 
 b.
 
@@ -1613,13 +1624,14 @@ Eléments de planification
 
 Les éléments de la planification de la politique de la recherche et de l’innovation
 sont les suivants:
+a.
 
 22
 
-a.
-
 l’examen de l’orientation stratégique de la politique d’encouragement de la
 Confédération;
+
+Encouragement de la recherche et de l’innovation. LF
 
 b.
 
@@ -1628,8 +1640,6 @@ les programmes pluriannuels;
 c.
 
 la planification annuelle.
-
-Encouragement de la recherche et de l’innovation. LF
 
 Art. 44
 
@@ -1684,6 +1694,12 @@ Obligation d’établir des programmes pluriannuels
 
 1 Les organismes suivants sont tenus d’établir des programmes pluriannuels:
 
+23
+
+420.1
+
+Encouragement de la recherche et de l’innovation
+
 a.
 
 les institutions chargées d’encourager la recherche;
@@ -1691,12 +1707,6 @@ les institutions chargées d’encourager la recherche;
 b.
 
 la CTI;
-
-23
-
-420.1
-
-Encouragement de la recherche et de l’innovation
 
 c.
 
