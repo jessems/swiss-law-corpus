@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "894"
 title: "Gesetz über soziale Einrichtungen"
 lang: "de"
-version: "2015-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/894/versions/2723/show_as_json"
+version: "2017-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/894/versions/2995/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32116"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über soziale Einrichtungen
 
 (SEG)
 
-vom 19.03.2007 (Stand 01.07.2015)
+vom 19.03.2007 (Stand 01.03.2017)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -39,6 +39,8 @@ beschliesst:
 - b. stationären Einrichtungen sowie Werk-, Beschäftigungs- und Tagesstätten für erwachsene Personen mit Behinderungen,
 - c. stationären Therapie- und Rehabilitationsangebote im Suchtbereich,
 - d. Sonderschulinternate.
+
+<sup>1<sup>bis</sup></sup> Die Kommission kann auch soziale Einrichtungen anerkennen, die in den Bereichen gemäss Absatz 1a und b tätig sind und ihre Leistungen ambulant erbringen. \*
 
 <sup>2</sup> Einrichtungen und Bereiche von sozialen Einrichtungen des Straf- und Massnahmenvollzugs für Erwachsene und Jugendliche gemäss der schweizerischen Strafgesetzgebung, Einrichtungen für erwachsene Personen mit Behinderungen, die Leistungen zur beruflichen Eingliederung im Sinn der Artikel 16 und 17 des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959[^2] erbringen, und Einrichtungen für Betagte sowie Spitäler und andere medizinisch geleitete Einrichtungen sind nicht soziale Einrichtungen im Sinn dieses Gesetzes.
 
@@ -122,7 +124,7 @@ beschliesst:
 
 ###### § 11 Leistungsvereinbarungen
 
-<sup>1</sup> Das Gesundheits- und Sozialdepartement schliesst mit jeder anerkannten sozialen Einrichtung auf der Grundlage des Leistungsauftrages jährlich eine Leistungsvereinbarung ab. Darin werden insbesondere die zu erbringenden Leistungen und die Leistungspauschalen festgelegt. Bei kantonalen Dienststellen tritt das zuständige Departement als dritte Vertragspartei hinzu.
+<sup>1</sup> Das Gesundheits- und Sozialdepartement schliesst mit jeder anerkannten sozialen Einrichtung auf der Grundlage des Leistungsauftrages eine Leistungsvereinbarung ab. Die Leistungsvereinbarung kann längstens für die Dauer von vier Jahren abgeschlossen werden. Darin werden insbesondere die zu erbringenden Leistungen und die Leistungspauschalen festgelegt. Bei kantonalen Dienststellen tritt das zuständige Departement als dritte Vertragspartei hinzu. \*
 
 <sup>2</sup> Kommt zwischen dem Gesundheits- und Sozialdepartement und einer anerkannten sozialen Einrichtung keine Einigung zustande, setzt die Kommission für soziale Einrichtungen die Leistungen und die Einzelheiten der Leistungserfüllung fest.
 
@@ -375,7 +377,9 @@ K 2007 728 | G 2007 297
 |---|---|---|---|---|
 | Erlass | 19.03.2007 | 01.10.2007 | Erstfassung | K 2007 728 \| G 2007 297 |
 | § 2 Abs. 1, a. | 01.12.2014 | 01.07.2015 | geändert | G 2015 74 |
+| § 2 Abs. 1<sup>bis</sup> | 12.12.2016 | 01.03.2017 | eingefügt | G 2017-025 |
 | § 4 Abs. 2 | 13.12.2011 | 01.01.2013 | geändert | G 2012 45 |
+| § 11 Abs. 1 | 12.12.2016 | 01.03.2017 | geändert | G 2017-026 |
 | § 25 | 13.12.2011 | 01.01.2013 | geändert | G 2012 45 |
 | § 28 Abs. 1, d. | 01.12.2014 | 01.07.2015 | eingefügt | G 2015 66 |
 
@@ -388,6 +392,8 @@ K 2007 728 | G 2007 297
 | 13.12.2011 | 01.01.2013 | § 25 | geändert | G 2012 45 |
 | 01.12.2014 | 01.07.2015 | § 2 Abs. 1, a. | geändert | G 2015 74 |
 | 01.12.2014 | 01.07.2015 | § 28 Abs. 1, d. | eingefügt | G 2015 66 |
+| 12.12.2016 | 01.03.2017 | § 2 Abs. 1<sup>bis</sup> | eingefügt | G 2017-025 |
+| 12.12.2016 | 01.03.2017 | § 11 Abs. 1 | geändert | G 2017-026 |
 
 [^1]: GR 2007 181
 [^2]: SR 831.20
