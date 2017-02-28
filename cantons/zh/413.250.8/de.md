@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.8"
 title: "Reglement für die Aufnahme ins schweizerisch-italienische Liceo artistico (Kunstgymnasium) Zürich"
 lang: "de"
-version: "2014-08-18"
-source: "https://zh.odat.ch/cc/413.250.8-086.html"
+version: "2017-03-01"
+source: "https://zh.odat.ch/cc/413.250.8-096.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23558"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -60,24 +60,35 @@ Die Prüfungen sind nicht öffentlich.
 
 <sup>3</sup> An die gestalterischen Fähigkeiten der Kandidaten werden besondere Anforderungen gestellt.
 
-###### § 7 Prüfungsfächer
+###### § 7[^6] Prüfungsfächer
 
 <sup>1</sup> Die Prüfungsfächer sind Deutsch, Französisch und Mathematik. Es findet zudem eine Eignungsprüfung in gestalterischen Fächern statt.
 
-<sup>2</sup> Schüler, die das italienische Schulsystem durchlaufen haben und mit der Licenza di scuola media abgeschlossen haben, werden im Fach Italienisch statt in Französisch geprüft.
+<sup>2</sup> Schüler, die das italienische Schulsystem durchlaufen haben und mit der Licenza di scuola media abgeschlossen haben, haben die Möglichkeit, im Fach Italienisch statt Französisch geprüft zu werden.
 
-###### § 8[^4] Schriftliche Prüfung
+<sup>3</sup> Die Schulleitung kann auch Schülern, die nicht mit der Licenza di scuola media abgeschlossen haben, erlauben, die Prüfung im Fach Italienisch statt Französisch zu absolvieren.
 
-<sup>1</sup> Die schriftliche Prüfung findet verteilt auf zwei Tage statt. Sie umfasst folgende Teile:
+###### § 8[^6] Schriftliche Prüfung
 
-| Deutsch: | Verfassen eines Textes Textverständnis und Sprachbetrachtung | 90 Minuten 45 Minuten |
+<sup>1</sup> Die schriftliche Prüfung findet verteilt auf zwei Tage statt.
+
+<sup>2</sup> Geprüft werden:
+
+| Fach | Prüfungsteile | Dauer |
 |---|---|---|
+| Deutsch: | Verfassen eines Textes Textverständnis und Sprachbetrachtung | 90 Minuten 45 Minuten |
 | Französisch: | Textverständnis, Schreiben, Sprachbetrachtung | 60 Minuten |
 | Mathematik: | Arithmetik/Algebra und Geometrie | 90 Minuten |
 
-<sup>2</sup> Absolventen der italienischen scuola media legen anstelle der Französischprüfung eine Italienischprüfung von 60 Minuten ab.
+<sup>3</sup> Für Schüler, welche die Prüfung im Fach Italienisch absolvieren, umfasst die Prüfung folgende Teile:
 
-<sup>3</sup> Die schriftlichen Prüfungsaufgaben und die Bewertungsrichtlinien werden durch Fachkommissionen erstellt, die aus Mittelschul- und Sekundarlehrpersonen zusammengesetzt sind. Die Leistung wird von Mittelschullehrpersonen bewertet, Sekundarlehrpersonen wirken als Experten mit. Bei den Absolventen der scuola media werden Fachpersonen beigezogen, die mit dem italienischen Schulsystem vertraut sind.
+| Fach | Prüfungsteile | Dauer |
+|---|---|---|
+| Italienisch: | Verfassen eines Textes Textverständnis und Sprachbetrachtung | 90 Minuten 45 Minuten |
+| Deutsch: | Textverständnis, Schreiben, Sprachbetrachtung | 60 Minuten |
+| Mathematik: | Arithmetik/Algebra und Geometrie | 90 Minuten |
+
+<sup>4</sup> Die schriftlichen Prüfungsaufgaben und die Bewertungsrichtlinien werden durch Fachkommissionen erstellt, die aus Mittelschul- und Sekundarlehrpersonen zusammengesetzt sind. Die Leistung wird von Mittelschullehrpersonen bewertet, Sekundarlehrpersonen wirken als Experten mit. Bei den Absolventen der scuola media werden Fachpersonen beigezogen, die mit dem italienischen Schulsystem vertraut sind.
 
 ###### § 9 Gestalterische Eignungsabklärung
 
@@ -87,23 +98,34 @@ Die Prüfungen sind nicht öffentlich.
 
 ###### § 10 Mündliche Prüfung
 
-<sup>1</sup> Die mündliche Prüfung umfasst die Fächer Deutsch, Französisch und Mathematik. Für Absolventen der italienischen scuola media umfasst die mündliche Prüfung die Fächer Deutsch, Italienisch und Mathematik. Sie dauert pro Fach und Schüler etwa 15 Minuten.
+<sup>1</sup> Die mündliche Prüfung umfasst für Schüler gemäss § 8 Abs. 2 die Fächer Deutsch, Französisch und Mathematik. Für Schüler gemäss § 8 Abs. 3 umfasst die mündliche Prüfung die Fächer Deutsch, Italienisch und Mathematik. Sie dauert pro Fach und Schüler etwa 15 Minuten.[^6]
 
 <sup>2</sup> Die mündliche Prüfung wird in jedem Fach von einem Mittelschullehrer und einem Sekundarlehrer gemeinsam abgenommen; Kandidaten der italienischen scuola media werden von einem Mittelschullehrer und von einer mit dem italienischen Schulsystem vertrauten Fachperson geprüft.
 
-###### § 11[^4] Prüfungsnoten
+###### § 11[^6] Prüfungsnoten
 
-<sup>1</sup> Die Noten der einzelnen Prüfungsteile gemäss §§ 8 Abs. 1 und 10 Abs. 1 werden in ganzen, halben oder Viertelnoten ausgedrückt.
+<sup>1</sup> Die Noten der schriftlichen Prüfungsteile und der mündlichen Prüfungsfächer werden in Viertelnoten ausgedrückt.
 
-<sup>2</sup> Die Note der schriftlichen Prüfung setzt sich aus den Noten der drei Prüfungsteile zusammen mit folgender Gewichtung: Mathematik 40%, Deutsch 40%, Französisch 20%; für Absolventen der italienischen scuola media: Mathematik 40%, Deutsch 40%, Italienisch 20%. Sie wird in zwei Dezimalstellen ausgedrückt. Zur Ermittlung der schriftlichen Note im Fach Deutsch haben die Noten für den verfassten Text sowie für Textverständnis und Sprachbetrachtung je hälftiges Gewicht. Die Note im Fach Deutsch wird in zwei Dezimalstellen ausgedrückt.
+<sup>2</sup> Zur Ermittlung der Note der schriftlichen Prüfung im Fach mit zwei Prüfungsteilen haben die Noten der Prüfungsteile je hälftiges Gewicht. Die Note in diesem Fach wird in zwei Dezimalstellen ausgedrückt.
 
-<sup>3</sup> Die Note der mündlichen Prüfung setzt sich aus den Noten in den einzelnen Fächern zusammen mit folgender Gewichtung: Mathematik 40%, Deutsch 40%, Französisch 20%; für Absolventen der italienischen scuola media: Mathematik 40%, Deutsch 40%, Italienisch 20%. Sie wird in zwei Dezimalstellen ausgedrückt.
+<sup>3</sup> Die Noten der schriftlichen und der mündlichen Prüfungen setzen sich aus den Noten der Prüfungsfächer zusammen mit folgender Gewichtung:
 
-###### § 12[^6]
+- a. Bei Prüfungen gemäss § 8 Abs. 2:
+  - 1. Deutsch 40%,
+  - 2. Französisch 20%,
+  - 3. Mathematik 40%.
+- b. Bei Prüfungen gemäss § 8 Abs. 3:
+  - 1. Italienisch 40%,
+  - 2. Deutsch 20%,
+  - 3. Mathematik 40%.
+
+<sup>4</sup> Sie werden in zwei Dezimalstellen ausgedrückt.
+
+###### § 12[^7]
 
 ###### § 13
 
-###### § 14[^6]
+###### § 14[^7]
 
 ###### § 15[^4] Voraussetzung zur Aufnahme
 
@@ -177,12 +199,13 @@ Schulleitung oder zuständige Konvente können bei ihren Entscheiden über die A
 
 ###### § 25 Gültigkeit
 
-Das vorliegende Reglement tritt am 1. Januar 1989[^7] in Kraft.
+Das vorliegende Reglement tritt am 1. Januar 1989[^8] in Kraft.
 
 [^1]: OS 65, 96; Begründung siehe ABl 2010, 118.
 [^2]: Inkrafttreten: 1. März 2010.
 [^3]: LS 413.21.
 [^4]: Fassung gemäss RRB vom 8. Februar 2012 (OS 67, 152; ABl 2012, 289). In Kraft seit 18. August 2014.
 [^5]: Fassung gemäss RRB vom 6. Juli 2011 (OS 66, 575; ABl 2011, 1952). In Kraft seit 22. August 2011.
-[^6]: Aufgehoben durch RRB vom 8. Februar 2012 (OS 67, 152; ABl 2012, 289). In Kraft seit 18. August 2014.
-[^7]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates vom 5. Juli 1988.
+[^6]: Fassung gemäss RRB vom 15. November 2016 (OS 72, 29; ABl 2016-11-25). In Kraft seit 1. März 2017.
+[^7]: Aufgehoben durch RRB vom 8. Februar 2012 (OS 67, 152; ABl 2012, 289). In Kraft seit 18. August 2014.
+[^8]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates vom 5. Juli 1988.
