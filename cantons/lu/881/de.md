@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "881"
 title: "Gesetz über die Ergänzungsleistungen zur AHV/IV"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/58160/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/58161/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11001"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 881
 Gesetz
 über die Ergänzungsleistungen zur AHV/IV
-vom 10. September 2007 (Stand 1. Januar 2016)
+vom 10. September 2007 (Stand 1. März 2017)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 13. März 2007 1,
@@ -106,9 +106,9 @@ Gemeinde.
 
 Nr. 881
 
-§ 8
-
 3
+
+§ 8
 
 Information
 Die Ausgleichskasse informiert mögliche anspruchsberechtigte Personen in angemessener Weise über die Ergänzungsleistungen. Kantonale und kommunale Amtsstellen, Sozialdienste, Beratungsstellen und Heime stellen die dazu erforderlichen Daten auf Anfrage kostenlos zur Verfügung.
@@ -143,7 +143,9 @@ Bund, Kanton und Gemeinden finanzieren die Ergänzungsleistungen.
 2
 
 Vom Aufwand, der nach Abzug des Bundesbeitrags verbleibt, tragen der Kanton 30
-Prozent und die Gesamtheit der Gemeinden 70 Prozent.
+Prozent und die Gesamtheit der Gemeinden 70 Prozent. Vom 1. Januar 2018 bis zum
+31. Dezember 2019 trägt die Gesamtheit der Gemeinden 100 Prozent des verbleibenden
+Aufwands für Ergänzungsleistungen zu einer AHV-Rente. *
 3
 
 Der Anteil der einzelnen Gemeinden am Aufwand berechnet sich nach Massgabe der
@@ -201,21 +203,25 @@ Erlass
 § 3 Abs. 2
 § 5 Abs. 1
 § 7 Abs. 1
+§ 12 Abs. 2
 
 Beschlussdatum
 10.09.2007
 13.09.2010
 01.12.2014
 11.03.2013
+12.12.2016
 
 Inkrafttreten
 01.01.2008
 01.01.2011
 01.01.2016
 01.01.2014
+01.03.2017
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -225,6 +231,7 @@ K 2007 2497 | G 2007 372
 G 2010 276
 G 2015 70
 G 2013 231
+G 2017-034
 
 6
 
@@ -236,21 +243,25 @@ Beschlussdatum
 13.09.2010
 11.03.2013
 01.12.2014
+12.12.2016
 
 Inkrafttreten
 01.01.2008
 01.01.2011
 01.01.2014
 01.01.2016
+01.03.2017
 
 Element
 Erlass
 § 3 Abs. 2
 § 7 Abs. 1
 § 5 Abs. 1
+§ 12 Abs. 2
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -260,3 +271,4 @@ K 2007 2497 | G 2007 372
 G 2010 276
 G 2013 231
 G 2015 70
+G 2017-034
