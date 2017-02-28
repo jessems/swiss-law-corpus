@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Ordonnance du DFF du 9 janvier 2012 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20170101-fr-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20170301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20170301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,13 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 9 janvier 2012 (Etat le 1er janvier 2017)
+du 9 janvier 2012 (Etat le 1er mars 2017)
 
 Le Département fédéral des finances (DFF),
-vu les art. 6, al. 2 à 4, et 7, al. 1, de l’ordonnance du 23 novembre 2011
-sur les contributions à l’exportation1,
-en accord avec le Département fédéral de l’économie, de la formation et de la
-recherche2,
+vu les art. 6, al. 2 à 4, et 7, al. 1, de l’ordonnance du 23 novembre 2011 sur les
+contributions à l’exportation1,
+en accord avec le Département fédéral de l’économie, de la formation et
+de la recherche2,
 arrête:
 
 Art. 1
@@ -149,21 +149,21 @@ prot. n° 26
 Différence de prix
 déterminante Suisse – UE
 
-166.70
-285.25
-535.35
+159.05
+248.10
+548.80
 
-141.70
-242.45
-455.05
+135.20
+210.90
+466.50
 
-79.30
-255.55
-665.70
+201.10
+323.65
+642.80
 
-79.30
-242.45
-455.05
+135.20
+210.90
+466.50
 
 15
 15
@@ -203,21 +203,21 @@ réduction
 Différence de prix déterminante Suisse –
 autres pays
 
-176.05
-283.05
-583.20
+155.10
+245.05
+561.55
 
 15
 15
 15
 
-149.65
-240.60
-495.70
+131.85
+208.30
+477.30
 
-149.65
-240.60
-495.70
+131.85
+208.30
+477.30
 
 fr./100 kg
 
@@ -225,8 +225,8 @@ fr./100 kg
 monde
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 2 juin 2014 (RO 2014 1395). Mise à jour
-selon le ch. I de l’O du DFF du 1er fév. 2017, en vigueur depuis le 1er janv. 2017
-(RO 2017 541).
+selon le ch. I de l’O du DFF du 11 mars 2017, en vigueur depuis le 1er mars 2017
+(RO 2017 769).
 RS 632.10, annexe
 Prot. no 2 du 22 juillet 1972 concernant certains produits agricoles transformés
 (RS 0.632.401.2).
@@ -279,11 +279,11 @@ b
 
 =
 
-716.60
+435.30
 
 =
 
-224.50
+390.90
 
 3.2 Exportations vers d’autres pays, sous réserve de l’art. 2, al. 2
 Taux en fr.
@@ -323,11 +323,11 @@ MMP
 
 =
 
-509.70
+434.70
 
 =
 
-432.40
+381.10
 
 VMP
 
@@ -373,11 +373,11 @@ VMP
 
 =
 
-550.10
+565.80
 
 =
 
-397.70
+225.20
 
 BUT
 
@@ -427,11 +427,11 @@ VMP
 
 =
 
-600.40
+579.30
 
 =
 
-338.00
+230.80
 
 BUT
 
@@ -465,10 +465,10 @@ les Etats membres de l’UE
 Pour les exportations
 vers les autres pays
 
-24 %
+23 %
 15 %
 
-36 %
+37 %
 15 %
 
 Taux des contributions à l’exportation de produits agricoles de base.
@@ -511,35 +511,35 @@ les Etats membres de l’UE
 Pour les exportations
 vers les autres pays
 
-41.05a
-41.05a
-41.05a
-41.05a
-41.05a
-41.05a
-41.05a
-41.05a
-21.60c
+32.45a
+32.45a
+32.45a
+32.45a
+32.45a
+32.45a
+32.45a
+32.45a
+17.30c
 
-40.05b
-40.05b
-40.05b
-40.05b
-40.05b
-40.05b
-40.05b
-40.05b
-21.60c
+31.35b
+31.35b
+31.35b
+31.35b
+31.35b
+31.35b
+31.35b
+31.35b
+17.30c
 
 Le taux des contributions à l’exportation se calcule sur la base de la
 différence de prix Suisse – UE pour la farine de blé tendre reprise
-dans le prot. no 2 du 22 juillet 1972 concernant certains produits agricoles transformés (RS 0.632.401.2). Il est réduit de 25 %.
+dans le prot. no 2 du 22 juillet 1972 concernant certains produits agricoles transformés (RS 0.632.401.2). Il est réduit de 40 %.
 Le taux des contributions à l’exportation se calcule sur la base de la
 différence de prix Suisse – Marché mondial pour la farine de blé
-tendre. Il est réduit de 25 %.
+tendre. Il est réduit de 40 %.
 Le taux des contributions à l’exportation correspond au droit de
 douane perçu sur les germes de froment (blé) pour dégraissage partiel
-pour l’alimentation humaine. Il est réduit de 25 %.
+pour l’alimentation humaine. Il est réduit de 40 %.
 
 RS 632.10, annexe
 
