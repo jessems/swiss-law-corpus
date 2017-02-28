@@ -1,16 +1,17 @@
 ---
 jurisdiction: "GE"
 number: "B 5 33"
-title: "Loi sur la Caisse de prévoyance des fonctionnaires de police et de la prison"
+title: "Loi sur la Caisse de prévoyance des fonctionnaires de police et des établissements pénitentiaires"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/180202/fr"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/180203/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31940"
 format: "pdf"
 ---
 
 Loi sur la Caisse de prévoyance des
-fonctionnaires de police et de la prison
+fonctionnaires de police et des établissements
+pénitentiaires(1)
 (LCPFP)
 
 B 5 33
@@ -23,17 +24,19 @@ Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
 
 Chapitre I Généralités
-Art. 1 Objet
-La présente loi règle l'organisation de la Caisse de prévoyance des fonctionnaires de police et de la prison (ci-après : la Caisse) et définit les tâches et les compétences de celle-ci.
+Art. 1 (1) Objet
+La présente loi règle l’organisation de la Caisse de prévoyance des fonctionnaires de police et des établissements pénitentiaires (ci-après : la Caisse) et définit les tâches et les
+compétences de celle-ci.
 Art. 2 Forme juridique et siège
 1 La Caisse est un établissement de droit public du canton de Genève doté de la personnalité juridique.
 2 Le siège et l'administration de la Caisse sont dans le canton de Genève.
 Art. 3 Surveillance et inscription
 1 La Caisse est soumise à la surveillance de la prévoyance professionnelle et est inscrite au registre de la prévoyance professionnelle.
 2 Elle est également inscrite au registre du commerce.
-Art. 4 But
-La Caisse a pour but d'assurer les fonctionnaires de police et de la prison soumis aux dispositions des chapitres VI et VII de la loi sur la police, du 26 octobre 1957, et des chapitres III
-et IV de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984, contre les conséquences économiques de la retraite, de l'invalidité et du décès.
+Art. 4 (1) But
+La Caisse a pour but d’assurer les fonctionnaires de police et des établissements pénitentiaires soumis aux dispositions des chapitres VI et VII de la loi sur la police, du 26 octobre
+1957, et des chapitres II et IV de la loi sur l’organisation des établissements et le statut du personnel pénitentiaires, du 3 novembre 2016, contre les conséquences économiques de la
+retraite, de l’invalidité et du décès.
 Art. 5 Relation avec la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité
 1 La Caisse participe à l'assurance obligatoire prévue par la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité, du 25 juin 1982 (ci-après : la loi fédérale).
 2 Elle fournit des prestations conformément à la présente loi et à ses règlements, mais au moins les prestations prévues par la loi fédérale.
@@ -87,10 +90,10 @@ Art. 15 Traitement cotisant
 2 Le traitement cotisant correspond au traitement de base, moins une déduction de coordination.
 3 La détermination du traitement cotisant se fait sur une base annuelle.
 4 Si le taux réel d’activité est inférieur à 100%, le traitement cotisant est multiplié par le taux d’activité réel du sociétaire.
+
 Art. 16 Déduction de coordination
 La déduction de coordination prise en compte dans la détermination du traitement cotisant correspond à 10 905 F (base 2012); elle est adaptée automatiquement dans la même
 proportion que l’échelle des traitements.
-
 Art. 17 Salaire coordonné au sens de la loi fédérale
 Le salaire coordonné au sens de la loi fédérale sert de base pour la tenue des comptes individuels de vieillesse.
 Art. 18 Traitements assurés, durée d'assurance et taux moyen d'activité
@@ -168,11 +171,11 @@ soumis à rappel, en tenant compte du taux de rente maximum, du taux de prime un
 5 Les autres modalités relatives aux rappels de cotisations sont fixées par une directive de la Caisse.
 Art. 31 Rappels et cotisations extraordinaires
 1 Des rappels de cotisation ou des cotisations annuelles extraordinaires sont dus en cas soit d'augmentations de traitements limitées à un groupe particulier de sociétaires, soit
+
 d'augmentation générale des traitements assurés.
 2 Les taux des rappels ou des cotisations extraordinaires, ainsi que, pour ces dernières, leur durée de paiement, sont fixés par le comité de la Caisse en accord avec le Conseil d'Etat
 et doivent être approuvés par le Grand Conseil.
 3 Le non-paiement des rappels ou des cotisations extraordinaires entraîne une adaptation correspondante des prestations.
-
 Art. 32 Prestations d’entrée
 1 Lors de l'entrée dans la Caisse, le sociétaire doit informer et faire verser à la Caisse toutes les prestations de sortie provenant de ses précédentes institutions de prévoyance, y
 compris les comptes et polices de libre passage.
@@ -248,11 +251,11 @@ c) édicter et modifier les règlements;
 d) transmettre des propositions de modifications de la présente loi au Conseil d’Etat;
 e) établir et approuver les comptes annuels;
 f) définir le taux technique et les autres bases techniques;
+
 g) définir l’organisation, en particulier l’administration;
 h) organiser la comptabilité;
 i) garantir l’information des assurés;
 j) établir les règlements internes nécessaires, notamment pour l’application des législations fédérales et cantonales ainsi que du règlement général de la Caisse;
-
 k) nommer et révoquer l’expert en matière de prévoyance professionnelle et l’organe de révision;
 l) engager, nommer et révoquer l’administrateur;
 m) fixer le statut du personnel de l’administration de la Caisse;
@@ -333,10 +336,10 @@ peut ouvrir action auprès de la chambre des assurances sociales de la Cour de j
 Chapitre XIV Dispositions finales et transitoires
 Section 1 Dispositions finales
 Art. 60 Règlement de prévoyance
+
 1 Le règlement général de la Caisse sera approuvé, la première fois, par arrêté du Conseil d’Etat. Il entrera en vigueur le 1 er janvier 2014, le comité de la Caisse étant ensuite seul
 compétent pour l’édicter, l’amender, l’abroger.
 2 Le comité peut modifier, par l’adoption de dispositions réglementaires, le plan d’assurance jusqu’à l’entrée en vigueur du règlement de prévoyance de la Caisse le 1 er janvier 2014.
-
 Art. 61 Modification des dates
 Le Conseil d’Etat peut, en cas de besoin, modifier par voie d’arrêté les dates fixées au présent chapitre.
 Art. 62 Clause abrogatoire
@@ -356,8 +359,8 @@ traitement cotisant des sociétaires ayant atteint ou dépassé les 30 années d
 3 Le taux d'activité pris en considération ne peut plus dépasser le taux moyen d’activité atteint à l'échéance des 30 années d'assurance.
 4 Cette cotisation est prise en charge à raison de ⅔ par l’employeur et de ⅓ par le sociétaire.
 Art. 66 Gestion du pont-retraite selon la loi concernant le pont‑retraite en faveur du personnel assuré par la Caisse
-1 En vertu de la loi concernant un pont-retraite en faveur du personnel assuré par la Caisse de prévoyance des fonctionnaires de police et de la prison, du 3 décembre 2010, la gestion
-du pont-retraite est déléguée à la Caisse.
+1 En vertu de la loi concernant un pont-retraite en faveur du personnel assuré par la Caisse de prévoyance des fonctionnaires de police et des établissements pénitentiaires, du
+3 décembre 2010, la gestion du pont-retraite est déléguée à la Caisse.(1)
 2 Le coût de la rente pont et de la libération de l'obligation de cotiser sont facturés par la Caisse à l'Etat.
 3 Le résultat d'exploitation de la rente pont-retraite est attribué à la Caisse.
 
@@ -367,12 +370,19 @@ Intitulé
 
 B 5 33
 
-L sur la Caisse de prévoyance des fonctionnaires de police et de la prison
-
-Modification : néant
+L sur la Caisse de prévoyance des fonctionnaires de police et des établissements pénitentiaires
 
 Date d'adoption
-04.10.2013
 
 Entrée en vigueur
+
+04.10.2013
+
 01.01.2014
+
+03.11.2016
+
+01.03.2017
+
+Modifications :
+1. n.t. : intitulé de la loi, 1, 4, 66/1
