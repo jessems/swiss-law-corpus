@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 lang: "de"
-version: "2016-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/544/versions/2857/show_as_json"
+version: "2017-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/544/versions/2977/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9855"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Schul- und Studiengelder sowie die Gebühren an kantonal
 
 (Schulgeldverordnung)
 
-vom 03.03.2015 (Stand 01.08.2016)
+vom 03.03.2015 (Stand 01.03.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -117,7 +117,7 @@ beschliesst:
   -  Studierende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton (im Wiederholungsfall: Fr. 1000.–)
   -  Den übrigen Studierenden wird nebst dem allgemeinen Schulgeld eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
 
-###### § 4 Fachmittelschulen, Wirtschaftsmittelschulen, Gesundheitsmittelschule, Fachklasse Grafik
+###### § 4 Fachmittelschulen, Wirtschaftsmittelschulen, Gesundheitsmittelschule, Fachklasse Grafik, Informatikmittelschule \*
 
 <sup>1</sup> Es werden folgende Aufnahmegebühren erhoben:
 
@@ -322,6 +322,7 @@ G 2015 94
 | Erlass | 03.03.2015 | 01.07.2015 | Erstfassung | G 2015 94 |
 | § 2 Abs. 3, a.<sup>bis</sup> | 12.05.2015 | 01.08.2015 | eingefügt | G 2015 204 |
 | § 2 Abs. 3, c.<sup>bis</sup> | 31.05.2016 | 01.08.2016 | eingefügt | G 2016 90 |
+| § 4 | 14.02.2017 | 01.03.2017 | Titel geändert | G 2017-041 |
 | § 4 Abs. 2 | 31.05.2016 | 01.08.2016 | geändert | G 2016 90 |
 | § 5 Abs. 1 | 31.05.2016 | 01.08.2016 | aufgehoben | G 2016 90 |
 | § 6 Abs. 1 | 31.05.2016 | 01.08.2016 | geändert | G 2016 90 |
@@ -380,6 +381,7 @@ G 2015 94
 | 31.05.2016 | 01.08.2016 | § 6 Abs. 5 | aufgehoben | G 2016 90 |
 | 31.05.2016 | 01.08.2016 | § 6 Abs. 6 | aufgehoben | G 2016 90 |
 | 31.05.2016 | 01.08.2016 | § 16 Abs. 1 | geändert | G 2016 90 |
+| 14.02.2017 | 01.03.2017 | § 4 | Titel geändert | G 2017-041 |
 
 [^1]: SRL Nr. 680
 [^2]: SRL Nr. 400a
