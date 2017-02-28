@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "812.1"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2016-05-01"
-source: "https://zh.odat.ch/cc/812.1-093.html"
+version: "2017-03-01"
+source: "https://zh.odat.ch/cc/812.1-096.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21946"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -286,7 +286,7 @@ Mit Bewilligung der Kantonalen Ethikkommission dürfen durchgeführt werden:
 
 <sup>1</sup> Die Kantonale Ethikkommission erlässt ein Organisationsreglement. Es bedarf der Genehmigung der Gesundheitsdirektion.
 
-<sup>2</sup> Die Kantonale Ethikkommission erhebt für ihre Leistungen gemäss § 35 Gebühren. Diese richten sich nach dem Gebührenreglement von swissethics in der Fassung vom 19. August 2014, ergänzt am 26. August 2015\* .[^23]
+<sup>2</sup> Die Kantonale Ethikkommission erhebt für ihre Leistungen gemäss § 35 Gebühren. Diese richten sich nach dem Gebührenreglement von swissethics in der Fassung vom 19. August 2014, zuletzt revidiert am 16. August 2016\* .[^23]
 
 # 5. Abschnitt: Strafbestimmung
 
@@ -302,7 +302,7 @@ Mit Bewilligung der Kantonalen Ethikkommission dürfen durchgeführt werden:
 
 <sup>3</sup> Versuch, Anstiftung und Gehilfenschaft sind strafbar.
 
-<sup>4</sup> In besonders leichten Fällen kann auf Bestrafung verzichtet werden. \*Abrufbar unter www.swissethics.ch/templates.html , Rubrik «Für Ethikkommissionen».
+<sup>4</sup> In besonders leichten Fällen kann auf Bestrafung verzichtet werden. \* Abrufbar unter http://www.swissethics.ch/templates.html , Rubrik «Prozesse».
 
 # 6. Abschnitt: Schlussbestimmungen
 
@@ -388,5 +388,5 @@ Diese Verordnung tritt am 1. Juli 2008 in Kraft.
 [^20]: SR 810.31.
 [^21]: Eingefügt durch RRB vom 11. Februar 2015 (OS 70, 100; ABl 2014-02-27). In Kraft seit 1. Mai 2015.
 [^22]: SR 810.308.
-[^23]: Fassung gemäss RRB vom 19. Januar 2016 (OS 71, 119; ABl 2016-01-29). In Kraft seit 1. Mai 2016.
+[^23]: Fassung gemäss RRB vom 9. November 2016 (OS 72, 31; ABl 2016-11-18). In Kraft seit 1. März 2017.
 [^24]: Fassung gemäss RRB vom 24. November 2010 (OS 66, 120; ABl 2010, 2910). In Kraft seit 1. März 2011.
