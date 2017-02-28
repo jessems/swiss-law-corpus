@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 08.01"
 title: "Règlement d'application de la loi sur l'information du public, l'accès aux documents et la protection des données personnelles"
 lang: "fr"
-version: "2017-02-15"
-source: "https://www.lexfind.ch/tolv/179988/fr"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/179989/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31889"
 format: "pdf"
 ---
@@ -30,7 +30,6 @@ vu l’article 2B de la loi générale relative au personnel de l’administrati
 vu l’article 125 de la loi sur l’instruction publique, du 17 septembre 2015; (12)
 vu les articles 6 et 19 de la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013 (6);
 vu les articles 7 et 12 de la loi sur l’université, du 13 juin 2008;
-vu l’article 6B de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984;
 vu les articles 1 et suivants, notamment 13, alinéa 4, 18A, alinéa 4, 25, 46, alinéa 2, 87, alinéa 3, et 89H, alinéas 1 et 4, de la loi sur la procédure administrative, du 12 septembre 1985,
 arrête :
 
@@ -97,8 +96,8 @@ Art. 8 Anonymisation (art. 27, al. 2, de la loi)
 L’éventuelle anonymisation de données soustraites au droit d’accès survenant en application de l’article 27, alinéa 2, de la loi intervient indépendamment du fait que le requérant
 connaisse ou non l’identité de la personne concernée.
 Art. 9 Interpellation de tiers ou d’institutions
-
 (art. 28, al. 4, de la loi)
+
 1 Ne constitue pas un tiers devant être consulté au sens de l’article 28, alinéa 4, de la loi :
 a) le mandataire, le prestataire de service lié à une institution par un contrat de droit privé ou public ou le représentant autorisé de l’institution;
 b) un autre organe au sein de la même institution;
@@ -196,8 +195,8 @@ b) doit être considérée comme intervenant « au sein » d’une même institu
 services généraux, office, service, direction générale, direction), pour autant que celle-ci soit définie dans le règlement sur l'organisation de l'administration cantonale, du
 11 décembre 2013(9);
 c) doit être considérée comme émanant d’une « autre institution publique soumise à la loi » la requête formée par une personne ou un organe non membre de la même unité
-
 organisationnelle, ne revêtant pas la qualité d’instance hiérarchique supérieure, mais faisant partie d’une institution entrant dans le champ d’application de la loi et du présent
+
 règlement.
 2 La démonstration du respect des conditions posées à l’article 39, alinéa 1, lettres a et b, peut s’effectuer de manière simplifiée en indiquant cumulativement :
 a) le contexte légal ou réglementaire dans lequel s’inscrit la mission de l’institution requérante, y compris l’existence d’éventuelles règles spéciales ou la mention de leur défaut;
@@ -301,8 +300,8 @@ l’annonce des fichiers, ou de réquisitionner tout ou partie des moyens de cel
 7 Le catalogue des fichiers ne constitue qu’une source d’information générique pour le public; aucune requête individuelle d’accès à un document ou requête de communication de
 données personnelles ne peut survenir au travers de celui-ci. Le catalogue doit indiquer les coordonnées d’une personne de contact désignée par l’institution pour répondre à des
 requêtes individuelles au regard de chaque fichier dont la déclaration s’impose en vertu de la loi.
-
 Art. 19 Annonces liées à des fichiers (art. 51 de la loi)
+
 En général
 
 1 L’extraction d’un fichier de données pour un usage unique ou temporaire ne donne pas lieu à obligation d’annonce, pour autant que par ailleurs les conditions d’exploitation de cette
@@ -403,8 +402,8 @@ b) lorsque la requête implique un traitement informatique, des recherches ou de
 c) la remise de copies de documents par voie électronique demeure gratuite, sous réserve de la lettre b du présent alinéa;
 d) la remise d'une copie ou d'un tirage d'un document se prêtant à une commercialisation intervient au prix du marché, moyennant accord préalable portant sur le prix convenu
 entre le requérant et l'institution, à défaut d’un tarif spécifique prévu par règlement du Conseil d’Etat pour l'institution ou la prestation concernée.
-
 e) sont réservés les tarifs de prestations particulières prévus par des règlements spécifiques.
+
 Accès aux données personnelles concernant le requérant (art. 44 de la loi)
 
 2 La communication de données personnelles à la personne concernée est gratuite, sauf lorsque la requête implique un traitement informatique, des recherches ou des opérations dont
@@ -487,6 +486,10 @@ données personnelles
 29.08.2016
 15.02.2017
 
+22.02.2017
+
+01.03.2017
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/3, 16/1, 16/2)
 2. n.t. : 16/5, 16/7, 16/11
@@ -505,3 +508,4 @@ Modifications :
 15. n. : 13A, 14/4 phr. 2, 17/2d, 21/5;
 n.t. : 13, 21/3;
 a. : 9°cons., 3/3, 3/4 ( d. : 3/5 >> 3/3)
+16. a. : 9°cons.
