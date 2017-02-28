@@ -1,25 +1,25 @@
 ---
 jurisdiction: "LU"
 number: "506b"
-title: "Reglement über den Passerellen-Lehrgang und die Ergänzungsprüfungen für die Zulassung von Inhaberinnen und Inhabern einer Berufsmaturität zu den universitären Hochschulen"
+title: "Reglement über den Passerellen-Lehrgang und die Ergänzungsprüfungen für die Zulassung zu den universitären Hochschulen"
 lang: "de"
-version: "2012-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/506b/versions/2525/show_as_json"
+version: "2017-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/506b/versions/3000/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10022"
 format: "lexwork"
 ---
 
 506b
 
-Reglement<br>über den Passerellen-Lehrgang und die Ergänzungsprüfungen für die Zulassung von Inhaberinnen und Inhabern einer Berufsmaturität zu den universitären Hochschulen
+Reglement<br>über den Passerellen-Lehrgang und die Ergänzungsprüfungen für die Zulassung zu den universitären Hochschulen \*
 
-vom 16.11.2004 (Stand 01.07.2012)
+vom 16.11.2004 (Stand 01.03.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 36 Absatz 1 des Erziehungsgesetzes vom 28. Oktober 1953[^1] und § 25 Unterabsatz a des Gesetzes über die Gymnasialbildung vom 12. Februar 2001[^2],
+gestützt auf § 36 Absatz 1a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005[^1] und § 25 Absatz 1a des Gesetzes über die Gymnasialbildung vom 12. Februar 2001[^2],
 
-auf Antrag des Bildungs- und Kulturdepartementes,
+auf Antrag des Bildungs- und Kulturdepartementes, \*
 
 beschliesst:
 
@@ -27,15 +27,15 @@ beschliesst:
 
 ###### § 1 Grundsatz
 
-<sup>1</sup> Der Kanton Luzern bietet Inhaberinnen und Inhabern einer Berufsmaturität einen Passerellen-Lehrgang und Ergänzungsprüfungen für die Zulassung zu den universitären Hochschulen an.
+<sup>1</sup> Der Kanton Luzern bietet Inhaberinnen und Inhabern einer Berufsmaturität oder einer gesamtschweizerisch anerkannten Fachmaturität einen Passerellen-Lehrgang und Ergänzungsprüfungen für die Zulassung zu den universitären Hochschulen an. \*
 
-<sup>2</sup> Der Passerellen-Lehrgang bereitet Inhaberinnen und Inhaber einer Berufsmaturität auf die Ergänzungsprüfungen für die Zulassung zu den universitären Hochschulen vor.
+<sup>2</sup> Der Passerellen-Lehrgang bereitet auf die Ergänzungsprüfungen für die Zulassung zu den universitären Hochschulen vor. \*
 
-<sup>3</sup> Die erfolgreich abgelegten Ergänzungsprüfungen berechtigen zusammen mit einem Berufsmaturitätsausweis zur Zulassung zu den universitären Hochschulen.
+<sup>3</sup> Die erfolgreich abgelegten Ergänzungsprüfungen berechtigen zusammen mit einem Berufsmaturitätsausweis oder einem gesamtschweizerisch anerkannten Fachmaturitätsausweis zur Zulassung zu den universitären Hochschulen. \*
 
 ###### § 2 Organisation und Durchführung
 
-<sup>1</sup> Der Lehrgang und die Ergänzungsprüfungen richten sich, soweit dieses Reglement keine Regelungen trifft, nach der Verordnung über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen vom 2. Februar 2011[^3] sowie den Richtlinien der Schweizerischen Maturitätskommission zu Prüfungsinhalten und -verfahren der Passerelle «Berufsmatur – universitäre Hochschulen». \*
+<sup>1</sup> Der Lehrgang und die Ergänzungsprüfungen richten sich, soweit dieses Reglement keine Regelungen trifft, nach der Verordnung über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen vom 2. Februar 2011[^3] sowie den Richtlinien der Schweizerischen Maturitätskommission zu Prüfungsinhalten und -verfahren der Passerelle «Berufsmatur – universitäre Hochschulen». \*
 
 <sup>2</sup> Lehrgang und Ergänzungsprüfungen werden von der Maturitätsschule für Erwachsene der Kantonsschule Reussbühl organisiert und durchgeführt.
 
@@ -61,7 +61,7 @@ beschliesst:
 
 ###### § 6 Schulleitung
 
-<sup>1</sup> Die Schulleitung der Maturitätsschule für Erwachsene an der Kantonsschule Reussbühl ist für sämtliche Belange des Passerellen-Lehrgangs und der Ergänzungsprüfungen zuständig, soweit dieses Reglement keine anderen Zuständigkeiten vorsieht.
+<sup>1</sup> Die Schulleitung der Maturitätsschule für Erwachsene an der Kantonsschule Reussbühl Luzern ist für sämtliche Belange des Passerellen-Lehrgangs und der Ergänzungsprüfungen zuständig, soweit dieses Reglement keine anderen Zuständigkeiten vorsieht. \*
 
 # 3 Passerellen-Lehrgang
 
@@ -69,12 +69,12 @@ beschliesst:
 
 <sup>1</sup> Voraussetzungen für die Aufnahme in den Passerellen-Lehrgang sind:
 
-- a. ein Berufsmaturitätszeugnis und
+- a. \* ein Berufsmaturitätszeugnis oder ein gesamtschweizerisch anerkanntes Fachmaturitätszeugnis und
 - b. ein Aufnahmegespräch mit der Schulleitung.
 
 <sup>2</sup> Die Schulleitung entscheidet gestützt auf die eingereichten Anmeldeunterlagen und das Aufnahmegespräch über die Aufnahme.
 
-<sup>3</sup> Bei beschränkter Platzzahl werden Personen mit höherem Notendurchschnitt im Berufsmaturitätszeugnis zuerst berücksichtigt.
+<sup>3</sup> Bei beschränkter Platzzahl werden Personen mit höherem Notendurchschnitt im Berufsmaturitäts- beziehungsweise im Fachmaturitätszeugnis zuerst berücksichtigt. \*
 
 ###### § 8 Dauer
 
@@ -119,8 +119,17 @@ G 2004 523
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 16.11.2004 | 01.08.2004 | Erstfassung | G 2004 523 |
+| Erlasstitel | 14.02.2017 | 01.03.2017 | geändert | G 2017-038 |
+| Ingress | 14.02.2017 | 01.03.2017 | geändert | G 2017-038 |
+| § 1 Abs. 1 | 14.02.2017 | 01.03.2017 | geändert | G 2017-038 |
+| § 1 Abs. 2 | 14.02.2017 | 01.03.2017 | geändert | G 2017-038 |
+| § 1 Abs. 3 | 14.02.2017 | 01.03.2017 | geändert | G 2017-038 |
 | § 2 Abs. 1 | 12.06.2012 | 01.07.2012 | geändert | G 2012 130 |
+| § 2 Abs. 1 | 14.02.2017 | 01.03.2017 | geändert | G 2017-038 |
 | § 3 Abs. 1 | 27.10.2009 | 01.08.2010 | geändert | G 2009 341 |
+| § 6 Abs. 1 | 14.02.2017 | 01.03.2017 | geändert | G 2017-038 |
+| § 7 Abs. 1, a. | 14.02.2017 | 01.03.2017 | geändert | G 2017-038 |
+| § 7 Abs. 3 | 14.02.2017 | 01.03.2017 | geändert | G 2017-038 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -129,8 +138,17 @@ G 2004 523
 | 16.11.2004 | 01.08.2004 | Erlass | Erstfassung | G 2004 523 |
 | 27.10.2009 | 01.08.2010 | § 3 Abs. 1 | geändert | G 2009 341 |
 | 12.06.2012 | 01.07.2012 | § 2 Abs. 1 | geändert | G 2012 130 |
+| 14.02.2017 | 01.03.2017 | Erlasstitel | geändert | G 2017-038 |
+| 14.02.2017 | 01.03.2017 | Ingress | geändert | G 2017-038 |
+| 14.02.2017 | 01.03.2017 | § 1 Abs. 1 | geändert | G 2017-038 |
+| 14.02.2017 | 01.03.2017 | § 1 Abs. 2 | geändert | G 2017-038 |
+| 14.02.2017 | 01.03.2017 | § 1 Abs. 3 | geändert | G 2017-038 |
+| 14.02.2017 | 01.03.2017 | § 2 Abs. 1 | geändert | G 2017-038 |
+| 14.02.2017 | 01.03.2017 | § 6 Abs. 1 | geändert | G 2017-038 |
+| 14.02.2017 | 01.03.2017 | § 7 Abs. 1, a. | geändert | G 2017-038 |
+| 14.02.2017 | 01.03.2017 | § 7 Abs. 3 | geändert | G 2017-038 |
 
-[^1]: SRL Nr. 400
+[^1]: SRL Nr. 430
 [^2]: SRL Nr. 501
 [^3]: SR 413.14
 [^4]: SRL Nr. 506
