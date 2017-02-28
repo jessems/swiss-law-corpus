@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.191"
 title: "Verordnung über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/126692/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/126694/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22645"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Bau-, Verkehrs- und
 Energiedirektion (Organisationsverordnung BVE; OrV BVE)
-vom 18.10.1995 (Stand 01.04.2016)
+vom 18.10.1995 (Stand 01.03.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21, Artikel 25, Artikel 33 und Artikel 50 Buchstabe b des Ge setzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der
@@ -282,44 +282,49 @@ Amt für Wasser und Abfall (AWA)
 1
 Das Amt für Wasser und Abfall
 a
-b
-c
-d
-e
-f
-g
-h
-i
-k
-l
-m
 
 ist zuständig für die Planung, den Vollzug und die Kontrolle der ihm auf
 den Gebieten des Gewässerschutzes, der Abfallwirtschaft, der umweltgefährdenden Stoffe und der Störfallvorsorge übertragenen Aufgaben;
+b
 vollzieht die Vorschriften über den Bodenschutz im Siedlungsbereich und
 im Zusammenhang mit Bauprojekten;
+c
 hat die Aufsicht im Gewässerschutz und in der Abfallwirtschaft;
+d
 untersucht die ober- und unterirdischen Gewässer;
+e
 ermittelt und beurteilt Gewässergefährdungen und -verunreinigungen, Bodenbelastungen und Schadstoffquellen und trifft die erforderlichen Massnahmen;
+f
 prüft Projekte und behandelt Bewilligungs- und Beitragsgesuche;
+g
 verwaltet den Wasser-, den Abwasser- und den Abfallfonds;
+h
 ist zuständig für die Belange der Wassernutzung und der Wasserversorgung;
+i
 behandelt geologische Fragen und beschafft die nötigen hydrogeologischen und hydrometrischen Grundlagen;
+k
 überwacht und reguliert die Wasserstände der Hauptflüsse und Seen des
 Kantons;
+l
 ist zuständige Stelle im Bereich der Wassernutzungsabgaben;
-ist zuständig für die Vollzugsaufgaben im Bereich des Bergregals.
+m * ist zuständig für die Vollzugsaufgaben im Bereich des Bergregals;
 
-Art. 11 *
 1)
-
-…
 
 SR 510.622.4
 
 7
 
 152.221.191
+
+n*
+
+verwaltet die Grundstücke in seinem Geschäftsbereich, schliesst im Namen des Kantons die damit verbundenen Verträge ab und vertritt den
+Kanton als Eigentümer.
+
+Art. 11 *
+
+…
 
 Art. 12 *
 Tiefbauamt (TBA)
@@ -335,6 +340,8 @@ f
 g*
 h*
 
+i*
+
 plant, erstellt, unterhält und betreibt die Kantonsstrassen und erlässt die
 nötigen Verfügungen,
 erfüllt die Aufgaben im Bereich der Nationalstrassen,
@@ -348,7 +355,9 @@ verfügt und vollzieht signalisations- und verkehrstechnische Massnahmen
 auf Kantonsstrassen,
 analysiert die Kantonsstrassen auf Unfallschwerpunkte und Gefahrenstellen hin und plant die Massnahmen,
 bezeichnet die für den Verkehrssicherheitsbereich verantwortliche Ansprechperson (Sicherheitsbeauftragte oder Sicherheitsbeauftragter gemäss Art. 6a Abs. 4 des Strassenverkehrsgesetzes vom 19. Dezember
-1958 [SVG]1)).
+1958 [SVG]1)),
+verwaltet die Grundstücke in seinem Geschäftsbereich, schliesst im Namen des Kantons die damit verbundenen Verträge ab und vertritt den
+Kanton als Eigentümer.
 
 Art. 13 *
 Amt für öffentlichen Verkehr und Verkehrskoordination (AÖV)
@@ -357,27 +366,26 @@ Das Amt für öffentlichen Verkehr und Verkehrskoordination
 a
 b
 c
-d
-e
-f
-
 1)
 
 plant und koordiniert den öffentlichen Verkehr;
 erfüllt die ihm durch die Gesetzgebung über das öffentliche Verkehrswesen übertragenen Aufgaben;
 erarbeitet verkehrsträgerübergreifende Strategien und Grundlagen und
 plant und koordiniert verkehrsträgerübergreifende Projekte;
+SR 741.01
+
+152.221.191
+d
+e
+f
+
+8
+
 erfüllt Aufgaben aus der Seilbahngesetzgebung und erteilt insbesondere
 die Betriebsbewilligung für nicht eidgenössisch konzessionierte Skilifte,
 Seilbahnen und Schrägaufzüge;
 behandelt Geschäfte des Luftverkehrs;
 sorgt für die Abstimmung der Verkehrsplanung mit der kantonalen Raumplanung.
-
-SR 741.01
-
-152.221.191
-
-8
 
 Art. 14
 Amt für Grundstücke und Gebäude (AGG)
@@ -392,10 +400,9 @@ e
 f*
 g*
 
-steuert und bewirtschaftet das gesamte kantonale Grundeigentum mit
-Ausnahme der Kantons- und Nationalstrassen, schliesst im Namen des
-Kantons die damit verbundenen Verträge ab und vertritt den Kanton als
-Eigentümer;
+steuert und bewirtschaftet das gesamte kantonale Grundeigentum, soweit
+diese Aufgabe nicht einem anderen Amt übertragen ist, schliesst im Namen des Kantons die damit verbundenen Verträge ab und vertritt den
+Kanton als Eigentümer;
 schliesst im Namen des Kantons Kauf-, Miet-, Pacht und Baurechtsverträge mit Dritten ab;
 vertritt den Kanton als Bauherrn bei Baumassnahmen für Grundstücke
 und Gebäude des Kantons und erteilt die damit verbundenen Aufträge;
@@ -410,15 +417,24 @@ Prozessvertretung
 1
 Ämter mit eigenem Rechtsdienst vertreten die Direktion sowie den Regierungsrat im Geschäftsbereich der Bau-, Verkehrs- und Energiedirektion vor
 kantonalen und eidgenössischen Verwaltungsjustizbehörden und Gerichten.
+2
+
+Das Amt für Grundstücke und Gebäude vertritt die Direktion sowie den Regierungsrat in seinem Geschäftsbereich vor Schlichtungsbehörden. *
 
 5 Personal
 Art. 16
 1
 Die Direktion verfügt über folgende Kaderstellen:
 a
-b*
 
 eine Generalsekretärin oder einen Generalsekretär,
+
+9
+
+152.221.191
+
+b*
+
 zwei stellvertretende Generalsekretärinnen oder stellvertretende Generalsekretäre,
 c * sieben Amtsvorsteherinnen oder Amtsvorsteher.
 2
@@ -429,10 +445,8 @@ Art. 17
 1
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 
-9
 Bern, 18. Oktober 1995
 
-152.221.191
 Im Namen des Regierungsrates
 Die Präsidentin: Schaer
 Der Staatsschreiber: Nuspliger
@@ -586,8 +600,8 @@ geändert
 geändert
 geändert
 geändert
-geändert
 Titel geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -672,6 +686,12 @@ Beschluss
 11.11.2015
 17.02.2016
 17.02.2016
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
 
 152.221.191
 Inkrafttreten
@@ -683,6 +703,12 @@ Inkrafttreten
 01.01.2016
 01.04.2016
 01.04.2016
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
 
 Element
 Anhang 1
@@ -693,6 +719,12 @@ Art. 9 Abs. 1, a
 Art. 9 Abs. 1, h
 Art. 14 Abs. 1, f
 Art. 14 Abs. 1, g
+Art. 10 Abs. 1, m
+Art. 10 Abs. 1, n
+Art. 12 Abs. 1, h
+Art. 12 Abs. 1, i
+Art. 14 Abs. 1, a
+Art. 15 Abs. 2
 
 Änderung
 Inhalt geändert
@@ -701,6 +733,12 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
 geändert
 eingefügt
 
@@ -713,6 +751,12 @@ BAG-Fundstelle
 15-95
 16-019
 16-019
+17-004
+17-004
+17-004
+17-004
+17-004
+17-004
 
 152.221.191
 
@@ -754,14 +798,14 @@ Art. 9 Abs. 1, l
 Art. 9 Abs. 1, m
 Art. 9 Abs. 1, n
 Art. 10
+Art. 10 Abs. 1, m
+Art. 10 Abs. 1, n
 Art. 11
 Art. 12
 Art. 12 Abs. 1, e
 Art. 12 Abs. 1, g
 Art. 12 Abs. 1, h
-Art. 13
-Art. 14 Abs. 1, a
-Art. 14 Abs. 1, c
+Art. 12 Abs. 1, h
 
 Beschluss
 18.10.1995
@@ -798,14 +842,14 @@ Beschluss
 18.09.2013
 18.09.2013
 29.10.2008
+18.01.2017
+18.01.2017
 29.10.2008
 29.10.2008
 29.10.2014
 29.10.2014
 29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
+18.01.2017
 
 Inkrafttreten
 01.01.1996
@@ -842,14 +886,14 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2009
+01.03.2017
+01.03.2017
 01.01.2009
 01.01.2009
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
+01.03.2017
 
 Änderung
 Erstfassung
@@ -873,10 +917,10 @@ geändert
 geändert
 geändert
 geändert
-geändert
 Titel geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -886,13 +930,13 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
+eingefügt
 aufgehoben
 geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
 geändert
 
 BAG-Fundstelle
@@ -930,63 +974,93 @@ BAG-Fundstelle
 13-80
 13-80
 08-125
+17-004
+17-004
 08-125
 08-124
 14-100
 14-100
 14-100
-14-100
-14-100
-14-100
+17-004
 
 13
 Element
+Art. 12 Abs. 1, i
+Art. 13
+Art. 14 Abs. 1, a
+Art. 14 Abs. 1, a
+Art. 14 Abs. 1, c
 Art. 14 Abs. 1, d
 Art. 14 Abs. 1, f
 Art. 14 Abs. 1, f
 Art. 14 Abs. 1, g
 Art. 15
+Art. 15 Abs. 2
 Art. 16 Abs. 1, b
 Art. 16 Abs. 1, c
 Anhang 1
 
 152.221.191
 Beschluss
+18.01.2017
+29.10.2014
+29.10.2014
+18.01.2017
+29.10.2014
 29.10.2014
 05.11.2014
 17.02.2016
 17.02.2016
 26.10.2005
+18.01.2017
 02.07.1997
 29.10.2008
 29.10.2014
 
 Inkrafttreten
+01.03.2017
+01.01.2015
+01.01.2015
+01.03.2017
+01.01.2015
 01.01.2015
 01.01.2015
 01.04.2016
 01.04.2016
 01.01.2006
+01.03.2017
 01.01.1998
 01.01.2009
 01.01.2015
 
 Änderung
+eingefügt
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 eingefügt
 geändert
 eingefügt
 geändert
+eingefügt
 geändert
 geändert
 Inhalt geändert
 
 BAG-Fundstelle
+17-004
+14-100
+14-100
+17-004
+14-100
 14-100
 14-109
 16-019
 16-019
 05-129
+17-004
 97-54
 08-125
 14-100
