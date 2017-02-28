@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "775"
 title: "Gesetz über den öffentlichen Verkehr"
 lang: "de"
-version: "2015-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/775/versions/2502/show_as_json"
+version: "2017-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/775/versions/2989/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11250"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den öffentlichen Verkehr
 
 (öVG)
 
-vom 22.06.2009 (Stand 01.07.2015)
+vom 22.06.2009 (Stand 01.03.2017)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -279,8 +279,8 @@ beschliesst:
 
 <sup>1</sup> Der Kanton verwendet zur Finanzierung seiner Aufwendungen für den öffentlichen Personenverkehr und den Schienengüterverkehr folgende Mittel:
 
-- a. 20 Prozent des dem Kanton zufallenden Anteils aus der leistungsabhängigen Schwerverkehrsabgabe nach dem Bundesgesetz über eine leistungsabhängige Schwerverkehrsabgabe vom 19. Dezember 1997[^6],
-- b. 5 Prozent der aus den Verkehrssteuern resultierenden Einnahmen nach dem Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 1994[^7],
+- a. \* 25 Prozent des dem Kanton zufallenden Anteils aus der leistungsabhängigen Schwerverkehrsabgabe nach dem Bundesgesetz über eine leistungsabhängige Schwerverkehrsabgabe vom 19. Dezember 1997[^6],
+- b. \* 25 Prozent der aus den Verkehrssteuern resultierenden Einnahmen nach dem Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 1994[^7].
 - c. weitere dafür bereitgestellte Beträge.
 
 <sup>2</sup> Für Bauten und Anlagen für den öffentlichen Personenverkehr und den Schienengüterverkehr verwendet der Kanton zudem Programmbeiträge des Bundes aus dem Infrastrukturfonds an die Kosten für Massnahmen zur Verbesserung der Verkehrsinfrastruktur in Städten und Agglomerationen nach dem Bundesgesetz über den Infrastrukturfonds für den Agglomerationsverkehr, das Nationalstrassennetz sowie Hauptstrassen in Berggebieten und Randregionen vom 6. Oktober 2006[^8].
@@ -361,6 +361,8 @@ K 2009 1757 | G 2009 295
 | § 10 Abs. 2 | 10.09.2012 | 01.01.2013 | geändert | G 2012 247 |
 | § 13 Abs. 5 | 01.12.2014 | 01.07.2015 | geändert | G 2015 64 |
 | § 22 | 01.12.2014 | 01.07.2015 | geändert | G 2015 64 |
+| § 26 Abs. 1, a. | 12.12.2016 | 01.03.2017 | geändert | G 2017-027 |
+| § 26 Abs. 1, b. | 12.12.2016 | 01.03.2017 | geändert | G 2017-027 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -371,6 +373,8 @@ K 2009 1757 | G 2009 295
 | 10.09.2012 | 01.01.2013 | § 10 Abs. 2 | geändert | G 2012 247 |
 | 01.12.2014 | 01.07.2015 | § 13 Abs. 5 | geändert | G 2015 64 |
 | 01.12.2014 | 01.07.2015 | § 22 | geändert | G 2015 64 |
+| 12.12.2016 | 01.03.2017 | § 26 Abs. 1, a. | geändert | G 2017-027 |
+| 12.12.2016 | 01.03.2017 | § 26 Abs. 1, b. | geändert | G 2017-027 |
 
 [^1]: KR 2009 973
 [^2]: SRL Nr. 30
