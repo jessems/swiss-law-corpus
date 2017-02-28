@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "166.101.1"
 title: "Arrêté concernant les émoluments perçus par les autorités cantonales en matière de notariat"
 lang: "fr"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/57111/fr"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/57112/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10814"
 format: "pdf"
 ---
@@ -15,8 +15,12 @@ décembre
 1997
 
 Arrêté
-concernant les émoluments perçus par
-les autorités cantonales en matière de notariat
+concernant les émoluments perçus par les autorités
+cantonales en matière de notariat
+
+Etat au
+er
+1 mars 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le notariat, du 26 août 19961), et son règlement d'exécution, du 22
@@ -28,7 +32,7 @@ arrête:
 Admission au
 notariat
 
-Article premier Les émoluments
+Article premier3) Les émoluments
 d'admission au notariat:
 
 suivants
@@ -42,15 +46,18 @@ en
 matière
 Fr.
 
-a) autorisation de stage ....................................................................
-b) admission à l'examen ...................................................................
-c) délivrance du brevet .....................................................................
+a) autorisation de stage ...................................................................
+b) admission à l'examen (écrit et oral) ..............................................
+c) délivrance du brevet ....................................................................
+
+150.–
+1'350.–
+150.–
+
+Art. 1a4) En cas d’échec à l’examen écrit ou oral, l’émolument perçu pour
+l’admission à chaque nouvel examen est fixé à 675 francs.
 Procédure
 disciplinaire
-
-100.–
-150.–
-150.–
 
 Art. 2 1En matière disciplinaire, la commission de surveillance et l'autorité de
 recours du notariat perçoivent, pour les décisions qu'elles rendent, un
@@ -78,10 +85,18 @@ Le présent arrêté entre en vigueur le 1er janvier 1998.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-FO 1997 No 99
+o
+
+FO 1997 N 99
 1)
 RSN 166.10
 2)
 RSN 166.101
+3)
+er
+Teneur selon A du 15 février 2017 (FO 2017 N° 7) avec effet au 1 mars 2017
+4)
+er
+Introduit par A du 15 février 2017 (FO 2017 N° 7) avec effet au 1 mars 2017
 
 1
