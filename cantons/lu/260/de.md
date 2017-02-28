@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "260"
 title: "Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 lang: "de"
-version: "2015-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/260/versions/2190/show_as_json"
+version: "2017-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/260/versions/2975/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10480"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation der Gerichte und Behörden in Zivil-, Straf- un
 
 (Justizgesetz, JusG)
 
-vom 10.05.2010 (Stand 01.07.2015)
+vom 10.05.2010 (Stand 01.03.2017)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -219,13 +219,13 @@ beschliesst:
 
 <sup>1</sup> Der Einzelrichter oder die Einzelrichterin entscheidet in Zivil- und in Vollstreckungssachen über
 
-- a. Rechtsmittel und Klagen, wenn der Streitwert weniger als 10 000 Franken beträgt,
+- a. \* Rechtsmittel und Klagen, wenn der Streitwert weniger als 20 000 Franken beträgt,
 - b. Berufungen gegen Scheidungsurteile, vorsorgliche Massnahmen im Scheidungsverfahren und Eheschutzentscheide mit umfassender Einigung der Parteien über die Nebenfolgen vor zweiter Instanz,
 - c. Angelegenheiten des summarischen Verfahrens, soweit sie nicht Gegenstand eines Rechtsmittels bilden oder sie nicht in Zusammenhang mit internationalen Kindesentführungen stehen.
 
 <sup>2</sup> Der Einzelrichter oder die Einzelrichterin entscheidet in Verwaltungssachen über
 
-- a. Rechtsmittel und Klagen, wenn der Streitwert weniger als 10 000 Franken beträgt; die Berechnung des Streitwertes richtet sich sinngemäss nach den Bestimmungen des Bundesgesetzes vom 17. Juni 2005 über das Bundesgericht (Bundesgerichtsgesetz)[^9],
+- a. \* Rechtsmittel und Klagen, wenn der Streitwert weniger als 20 000 Franken beträgt; die Berechnung des Streitwertes richtet sich sinngemäss nach den Bestimmungen des Bundesgesetzes vom 17. Juni 2005 über das Bundesgericht (Bundesgerichtsgesetz)[^9],
 - b. Rechtsmittel betreffend administrative Massnahmen nach Strassenverkehrsrecht,
 - c. Rechtsmittel betreffend den Erlass von Steuern und anderen öffentlich-rechtlichen Abgaben,
 - d. Beschwerden, wenn die Sache wegen Verletzung von Verfahrensrechten oder wegen unvollständiger Feststellung des Sachverhalts ohne Entscheidung hinsichtlich der materiell strittigen Rechte und Pflichten an die verfügende Behörde zurückzuweisen ist,
@@ -1091,6 +1091,8 @@ K 2010 1415 | G 2010 129
 | § 17 | 14.05.2012 | 01.06.2013 | geändert | G 2012 189 |
 | § 18 | 14.05.2012 | 01.06.2013 | geändert | G 2012 189 |
 | § 18a | 14.05.2012 | 01.06.2013 | eingefügt | G 2012 189 |
+| § 18a Abs. 1, a. | 12.12.2016 | 01.03.2017 | geändert | G 2017-023 |
+| § 18a Abs. 2, a. | 12.12.2016 | 01.03.2017 | geändert | G 2017-023 |
 | § 20 Abs. 1 | 14.05.2012 | 01.06.2013 | geändert | G 2012 189 |
 | § 22 Abs. 1 | 14.05.2012 | 01.06.2013 | geändert | G 2012 189 |
 | § 22 Abs. 3 | 14.05.2012 | 01.06.2013 | eingefügt | G 2012 189 |
@@ -1175,6 +1177,8 @@ K 2010 1415 | G 2010 129
 | 14.05.2012 | 01.06.2013 | § 99 Abs. 1 | geändert | G 2012 207 |
 | 27.01.2014 | 01.05.2014 | § 87 Abs. 2<sup>bis</sup> | eingefügt | G 2014 166 |
 | 01.12.2014 | 01.07.2015 | § 98 Abs. 1<sup>bis</sup> | eingefügt | G 2015 54 |
+| 12.12.2016 | 01.03.2017 | § 18a Abs. 1, a. | geändert | G 2017-023 |
+| 12.12.2016 | 01.03.2017 | § 18a Abs. 2, a. | geändert | G 2017-023 |
 
 [^1]: KR 2010 534
 [^2]: SR 272 (AS 2010 1739). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
