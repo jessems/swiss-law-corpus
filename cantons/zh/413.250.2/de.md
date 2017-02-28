@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.2"
 title: "Reglement für die Aufnahme in die Gymnasien mit Anschluss an die 2. Klasse der Sekundarschule"
 lang: "de"
-version: "2014-08-18"
-source: "https://www.lexfind.ch/tolv/131162/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/131165/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23324"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ A. Allgemeine Bestimmungen
 (10. Schuljahr) der zürcherischen Sekundarstufe oder eine gleichwertige Ausbildung voraus.
 2 Es werden Schüler zu den Aufnahmeprüfungen zugelassen, die
 zum Zeitpunkt der Anmeldung die Abteilungen A oder B der Sekundarstufe besuchen.7
-§ 1a.
+§ 1 a.
 § 2. 1 In die 1. Klasse werden nur Bewerber zugelassen, die nicht Altersgrenze
 vor dem 1. Mai des Eintrittsjahres das 17. Altersjahr vollenden. Bei
 einem späteren Eintritt verschiebt sich diese Altersgrenze entsprechend.
@@ -40,7 +40,7 @@ des Wohnortes).
 len. Für ausserordentliche Prüfungen ist eine Gebühr zu entrichten.
 § 5. Die Prüfungen sind nicht öffentlich.
 
-1. 10. 14 - 86
+1. 4. 17 - 96
 
 Ausschluss der
 Öffentlichkeit
@@ -57,13 +57,20 @@ werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen 
 Prüfungsfächer
 
 § 7. Die Prüfungsfächer sind Deutsch, Französisch und Mathematik.
+§ 8.9 1 Die schriftliche Prüfung findet verteilt auf zwei Tage statt.
+2 Geprüft werden:
 
 Schriftliche
 Prüfung
 
-§ 8.7 1 Die schriftliche Prüfung findet verteilt auf zwei Tage statt.
-Sie umfasst folgende Teile:
+Fach
+
+Prüfungsteile
+
+Dauer
+
 Deutsch:
+
 Verfassen eines Textes
 90 Minuten
 Textverständnis und
@@ -77,9 +84,8 @@ Mathematik:
 Arithmetik/Algebra
 und Geometrie
 90 Minuten
-2 Die Prüfungsaufgaben und die Bewertungsrichtlinien werden
+3 Die Prüfungsaufgaben und die Bewertungsrichtlinien werden
 durch Fachkommissionen erstellt, die aus Mittelschul- und Sekundarlehrpersonen zusammengesetzt sind. Die Leistung wird von Mittelschullehrpersonen bewertet, Sekundarlehrpersonen wirken als Experten mit.
-
 Mündliche
 Prüfung
 
@@ -89,24 +95,24 @@ Sie dauert pro Fach und Schüler etwa 15 Minuten.
 
 Prüfungsnoten
 
-§ 10.7 1 Die Noten der einzelnen Prüfungsteile gemäss §§ 8 Abs. 1
-und 9 Abs. 1 werden in ganzen, halben oder Viertelnoten ausgedrückt.
-2 Die Note der schriftlichen Prüfung setzt sich aus den Noten der
-drei Prüfungsteile zusammen mit folgender Gewichtung: Mathematik
-40%, Deutsch 40%, Französisch 20%. Sie wird in zwei Dezimalstellen
-ausgedrückt. Zur Ermittlung der schriftlichen Note im Fach Deutsch
-haben die Noten für den verfassten Text sowie für Textverständnis und
-Sprachbetrachtung je hälftiges Gewicht. Die Note im Fach Deutsch
-wird in zwei Dezimalstellen ausgedrückt.
-3 Die Note der mündlichen Prüfung setzt sich aus den Noten in den
-einzelnen Fächern zusammen mit folgender Gewichtung: Mathematik
-40%, Deutsch 40%, Französisch 20%. Sie wird in zwei Dezimalstellen
-ausgedrückt.
+§ 10.9 1 Die Noten der schriftlichen Prüfungsteile und der mündlichen Prüfungsfächer werden in Viertelnoten ausgedrückt.
+2 Zur Ermittlung der Note der schriftlichen Prüfung im Fach Deutsch
+haben die Noten der Prüfungsteile je hälftiges Gewicht. Die Note im
+Fach Deutsch wird in zwei Dezimalstellen ausgedrückt.
+
 2
 
 Aufnahme in Gymnasien mit Anschluss an die 2. Klasse der Sek.
 
 413.250.2
+
+3 Die Noten der schriftlichen und der mündlichen Prüfungen setzen
+sich aus den Noten der Prüfungsfächer zusammen mit folgender Gewichtung:
+a. Deutsch
+40%,
+b. Französisch 20%,
+c. Mathematik 40%.
+4 Sie werden in zwei Dezimalstellen ausgedrückt.
 
 §§ 11 und 12.8
 § 13.7 1 Wer in der schriftlichen Prüfung eine Note von mindes- Aufnahmetens 4 erreicht, wird aufgenommen, wer eine solche von weniger als entscheid
@@ -131,9 +137,19 @@ Promotion in das neue Maturitätsprofil übertreten wollen oder wenn
 ein direkter, prüfungsfreier Übertritt in Frage gestellt ist. Diese Schüler werden, falls sie die Prüfung nach § 13 bestehen, gemäss § 16 in eine
 Probezeit aufgenommen und den Schülern, die aus der Sekundarstufe
 übertreten, hinsichtlich der Promotionsbestimmungen in jeder Beziehung gleichgestellt.
-§ 15. 1 Schüler anderer eidgenössisch anerkannter Gymnasien mit Übertritt aus
-eigenem Unterbau werden mit dem gleichen Promotionsstand prüfungs- anderen als
-frei übernommen, sofern sie an ihrer angestammten Schule in die nächste kantonalzürcherischen MittelKlasse übertreten könnten und sofern der Schulwechsel wegen eines schulen
+
+1. 4. 17 - 96
+
+3
+
+413.250.2 Aufnahme in Gymnasien mit Anschluss an die 2. Klasse der Sek.
+Übertritt aus
+anderen als
+kantonalzürcherischen Mittelschulen
+
+§ 15. 1 Schüler anderer eidgenössisch anerkannter Gymnasien mit
+eigenem Unterbau werden mit dem gleichen Promotionsstand prüfungsfrei übernommen, sofern sie an ihrer angestammten Schule in die nächste
+Klasse übertreten könnten und sofern der Schulwechsel wegen eines
 Wohnortswechsels der Inhaber der elterlichen Gewalt notwendig wird.
 Für die Anrechnung einer allfälligen Repetition oder provisorischen
 Promotion gilt § 14 Abs. 1 und 2 sinngemäss. Diese Schüler können auf
@@ -142,11 +158,6 @@ ablegen.
 2 Die übrigen Mittelschüler haben sich den gleichen Bedingungen
 zu unterziehen wie die Kandidaten gemäss § 13.
 
-1. 10. 14 - 86
-
-3
-
-413.250.2 Aufnahme in Gymnasien mit Anschluss an die 2. Klasse der Sek.
 Probezeit
 
 § 16. 1 Die Aufnahme in die 1. Klasse erfolgt für eine Probezeit
@@ -176,17 +187,18 @@ Aufnahmebedingungen
 werden mit dem gleichen Promotionsstand prüfungsfrei übernommen,
 sofern kein Profilwechsel vorliegt und sofern der Schulwechsel durch
 einen Wohnortswechsel der Eltern notwendig wird. Allfällige Repetitionen und Provisorien in den Klassenstufen, die den vierjährigen zürcherischen Maturitätsschulen entsprechen, werden angerechnet.
-2 Bei Übertritten aus Mittelschulen, die dem kantonalzürcherischen
-Gymnasium mit Anschluss an die 6. Klasse der Primarschule entsprechen, werden gemäss der Regelung in § 14 auch frühere Repetitionen
-und Provisorien berücksichtigt. Auf die Anrechnung solcher Promotionsentscheide wird verzichtet, wenn sich der Schüler einer Aufnahmeprüfung unterzieht.
-3 Alle andern Schüler haben eine Prüfung nach Anordnung der
-Schulleitung abzulegen. Repetitionen und Provisorien in den Klassenstufen, die den vierjährigen zürcherischen Maturitätsschulen entsprechen, werden angerechnet.
 
 4
 
 Aufnahme in Gymnasien mit Anschluss an die 2. Klasse der Sek.
 
 413.250.2
+
+2 Bei Übertritten aus Mittelschulen, die dem kantonalzürcherischen
+Gymnasium mit Anschluss an die 6. Klasse der Primarschule entsprechen, werden gemäss der Regelung in § 14 auch frühere Repetitionen
+und Provisorien berücksichtigt. Auf die Anrechnung solcher Promotionsentscheide wird verzichtet, wenn sich der Schüler einer Aufnahmeprüfung unterzieht.
+3 Alle andern Schüler haben eine Prüfung nach Anordnung der
+Schulleitung abzulegen. Repetitionen und Provisorien in den Klassenstufen, die den vierjährigen zürcherischen Maturitätsschulen entsprechen, werden angerechnet.
 
 § 19. Die Aufnahme in höhere Klassen und in die 1. Klasse im Probezeit
 Laufe des Schuljahres erfolgt auf eine Probezeit von in der Regel
@@ -206,8 +218,15 @@ len ohne Prüfung für eine beschränkte Zeit als Hospitanten aufzunehmen. Hospi
 E.
 § 23.
 
+1. 4. 17 - 96
+
+5
+
+413.250.2 Aufnahme in Gymnasien mit Anschluss an die 2. Klasse der Sek.
 F. Schlussbestimmung
-§ 24. Das vorliegende Reglement tritt auf den 1. Januar 19863 in Gültigkeit
+Gültigkeit
+
+§ 24. Das vorliegende Reglement tritt auf den 1. Januar 19863 in
 Kraft und ersetzt die folgenden Reglemente:
 – Reglement für die Aufnahme in die Gymnasien der Typen B, C, D
 und E mit Anschluss an die 2. Klasse der Sekundarschule vom
@@ -216,20 +235,10 @@ und E mit Anschluss an die 2. Klasse der Sekundarschule vom
 Lehramtsschulen.
 
 1
-2
 
 OS 65, 91; Begründung siehe ABl 2010, 118.
 Inkrafttreten: 1. März 2010.
-
-1. 10. 14 - 86
-
-5
-
-413.250.2 Aufnahme in Gymnasien mit Anschluss an die 2. Klasse der Sek.
-
-3
-
-Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März
+3 Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März
 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates
 vom 23. Juli 1985.
 4 LS 413.21.
@@ -241,5 +250,8 @@ Kraft seit 20. August 2012.
 Kraft seit 18. August 2014.
 8 Aufgehoben durch RRB vom 8. Februar 2012 (OS 67, 141; ABl 2012, 289). In
 Kraft seit 18. August 2014.
+9 Fassung gemäss RRB vom 15. November 2016 (OS 72, 19; ABl 2016-11-25).
+In Kraft seit 1. März 2017.
+2
 
 6
