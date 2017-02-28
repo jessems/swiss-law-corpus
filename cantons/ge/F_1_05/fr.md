@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05"
 title: "Loi sur la police"
 lang: "fr"
-version: "2016-11-17"
-source: "https://www.lexfind.ch/tolv/171195/fr"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/171196/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31017"
 format: "pdf"
 ---
@@ -337,12 +337,38 @@ Art. 55 Usage de l’arme à feu
 2 L’usage de l’arme, proportionné aux circonstances, est autorisé comme ultime moyen de permettre à la police de s’acquitter de sa mission. Le Conseil d’Etat en fixe les modalités.
 
 Section 9 Mesures préalables
-Art. 56(a)
-Art. 57(a)
-Art. 58(a)
+Art. 56(a) Observation préventive
+1 Avant l’ouverture d’une procédure pénale et afin de détecter la préparation de crimes ou de délits ou d’en empêcher la commission, la police peut observer secrètement des
+personnes et des choses dans des lieux librement accessibles aux conditions suivantes :
+a) il existe des indices sérieux qu’un crime ou un délit pourrait être commis; (2)
+b) d’autres mesures de recherche d’information n’ont pas abouti, n’auraient aucune chance d’aboutir ou seraient excessivement difficiles.
+2 Lors de l’observation, la police peut recourir à des enregistrements audio ou vidéo ou à d’autres moyens techniques.
+3 La poursuite d’une observation préventive ordonnée par la police au-delà d’un mois est soumise à l’autorisation du Ministère public. (2)
+
+4 La police informe le Ministère public de la fin de l’observation préventive. (2)
+5 L’article 283 du code de procédure pénale s’applique par analogie. (2)
+Art. 57(a) Recherches préventives secrètes
+1 Afin de détecter la préparation de crimes ou de délits ou d’en empêcher la commission, la police peut engager un de ses membres, dont l’identité et la fonction ne sont pas
+reconnaissables, au cours d’interventions de courte durée, aux conditions suivantes : (2)
+a) il existe des indices sérieux qu’un crime ou un délit pourrait être commis; (2)
+b) d’autres mesures de recherche d’information n’ont pas abouti, n’auraient aucune chance d’aboutir ou seraient excessivement difficiles.
+2 La poursuite des recherches préventives secrètes ordonnées par la police au‑delà d’un mois est soumise à l’autorisation du Ministère public. (2)
+3 Les policiers affectés aux recherches préventives secrètes ne sont pas munis d’une identité d’emprunt. Leur véritable identité ainsi que leur fonction figurent dans les dossiers de la
+procédure et sont divulguées lors des auditions.(2)
+4 Les articles 298, 298c et 298d, alinéas 1 à 3, du code de procédure pénale s’appliquent par analogie. (2)
+Art. 58(a) Enquête sous couverture
+1 Avant l’ouverture d’une procédure pénale et afin de détecter la préparation de crimes ou de délits ou d’en empêcher la commission, le Ministère public peut ordonner des enquêtes
+sous couverture aux conditions suivantes :(2)
+a) il existe des indices sérieux qu’un crime ou un délit visé à l’article 286, alinéa 2, du code de procédure pénale pourrait être commis; (2)
+b) la gravité de l’infraction considérée le justifie;
+c) d’autres mesures de recherche d’information n’ont pas abouti, n’auraient aucune chance d’aboutir ou seraient excessivement difficiles.
+2 Seul un policier peut procéder à des actes d’enquête sous couverture. (2)
+3 La police dote l’agent infiltré d’une identité d’emprunt. (2)
+4 La mise en œuvre d’actes d’enquête sous couverture est soumise à l’autorisation du Tribunal des mesures de contrainte auquel le Ministère public transmet, dans les 24 heures, la
+décision ordonnant l’enquête sous couverture et un exposé des motifs accompagné des pièces nécessaires à l’autorisation.(2)
+5 Les articles 151 et 288 à 298 du code de procédure pénale s’appliquent par analogie. (2)
 
 Section 10 Frais d’intervention
-
 Art. 59 Frais d’intervention
 1 Lorsqu’un administré, par son comportement contraire au droit, a justifié l’intervention de la police, celle-ci lui en facture les frais.
 2 Lorsque l’intervention résulte de circonstances qui la rendent nécessaire ou d’une demande particulière, la police peut en facturer les frais.
@@ -379,14 +405,10 @@ La loi sur la police, du 26 octobre 1957, est abrogée.
 Art. 66 Entrée en vigueur
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 Art. 67 Dispositions transitoires
-1 Jusqu’à l’entrée en vigueur d’une nouvelle grille salariale ayant fait l’objet d’une négociation avec les organisations représentatives du personnel, les éléments suivants, tels que
-prévus en faveur des policiers par les articles 47 et 52 de la loi sur la police, du 26 octobre 1957, sont maintenus :
+Jusqu’à l’entrée en vigueur d’une nouvelle grille salariale ayant fait l’objet d’une négociation avec les organisations représentatives du personnel, les éléments suivants, tels que prévus
+en faveur des policiers par les articles 47 et 52 de la loi sur la police, du 26 octobre 1957, sont maintenus :
 a) indemnité pour risques inhérents à la fonction;
 b) assurance-maladie.
-2 Compte tenu du recours (1C_518/2013) actuellement pendant contre les articles 21A, 21B et 22 de la loi sur la police, du 26 octobre 1957, les articles 56 à 58, s'ils sont frappés de
-recours, n'entreront en vigueur qu'après vérification de leur constitutionnalité par l'autorité judiciaire compétente. Pendant toute la durée de l'éventuelle procédure de recours contre les
-articles 56 à 58, les articles 21A, 21B et 22 de la loi sur la police, du 26 octobre 1957, resteront applicables, dans la mesure de leur constitutionnalité, y compris au‑delà de l'entrée en
-vigueur de la présente loi.
 
 RSG
 
@@ -406,10 +428,15 @@ Entrée en vigueur
 
 09.09.2014
 17.11.2016
+24.11.2016
 
-/
+01.03.2017
 17.11.2016
+01.03.2017
 
-Modification et commentaire :
-a. ad 56, 57, 58 : (date d’entrée en vigueur à fixer ultérieurement par le Conseil d’Etat)
+Modifications et commentaire :
+a. ad 56, 57, 58 : (autre date d’entrée en vigueur)
 1. a. : 44 (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/11/2016)
+2. n. : 56/4, 56/5, 57/2, 57/3, 57/4;
+n.t. : 56/1a, 56/3, 57/1 phr. 1, 57/1a, 58/1 phr. 1, 58/1a, 58/2, 58/3, 58/4, 58/5;
+a. : 67/2
