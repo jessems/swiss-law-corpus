@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/23"
 title: "Verordnung vom 6. Dezember 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-23-20150101-de-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20170301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-23-20170301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ erkennungsdienstlicher Daten
 
 361.3
 
-vom 6. Dezember 2013 (Stand am 1. Januar 2015)
+vom 6. Dezember 2013 (Stand am 1. März 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 354 Absatz 4 des Strafgesetzbuches1,
@@ -67,6 +67,10 @@ Aufgaben von fedpol
 1 Die zuständigen Dienste von fedpol bearbeiten erkennungsdienstliche Daten bei
 
 der Erfüllung folgender Aufgaben:
+a.
+
+Führung des automatisierten Fingerabdruck-Identifikationssystem (AFIS)
+zur zentralen Registrierung sowie zum automatisierten Abgleich und zur
 
 AS 2014 163
 1
@@ -82,12 +86,7 @@ SR 631.01
 
 Polizeikoordination und Dienstleistungen
 
-a.
-
-Führung des automatisierten Fingerabdruck-Identifikationssystem (AFIS)
-zur zentralen Registrierung sowie zum automatisierten Abgleich und zur
 Auswertung von biometrischen erkennungsdienstlichen Daten nach Artikel 2;
-
 b.
 
 Verwaltung der Sammlungen der übermittelten Fingerabdruckbogen und Fotografien;
@@ -156,21 +155,20 @@ e.
 
 die für die Erteilung von Visa zuständigen schweizerischen Vertretungen im
 Ausland;
-ISO/IEC 17025: 2005 Allgemeine Anforderungen an die Kompetenz von Prüf- und
-Kalibrierlaboratorien. Die Normen können bei fedpol kostenlos eingesehen werden oder
-bezogen werden bei der Schweizerischen Normenvereinigung (SNV), Bürglistr. 29,
-8400 Winterthur, www.snv.ch.
+
+f.
+
+der Nachrichtendienst des Bundes (NDB);
+
+ISO/IEC 17025: 2005 Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien. Die Normen können bei fedpol kostenlos eingesehen werden oder bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Bürglistr. 29, 8400
+Winterthur, www.snv.ch.
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015
 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 
 Bearbeitung biometrischer erkennungsdienstlicher Daten. V
 
 361.3
-
-f.
-
-der Nachrichtendienst des Bundes (NDB);
 
 g.
 
@@ -227,11 +225,13 @@ Inhalt des AFIS
 1 In das AFIS werden nach erfolgtem Abgleich aufgenommen:
 
 a.
+
 6
 7
 8
 
 die biometrischen erkennungsdienstlichen Daten, die erhoben worden sind:
+
 SR 235.1
 SR 235.1
 SR 152.1
@@ -532,11 +532,12 @@ b.
 im Falle ausländischen erkennungsdienstlichen Materials: 30 Jahre nach
 dessen Erfassung im IPAS.
 
-4 Beim
+4 Beim Vollzug einer Freiheitsstrafe, bei der Verwahrung, bei therapeutischen Mas-
 
-Vollzug einer Freiheitsstrafe, bei Verwahrung oder bei therapeutischen
-Massnahmen löscht fedpol die Daten 20 Jahre nach der Entlassung aus der Freiheitsstrafe oder der Verwahrung beziehungsweise nach dem Vollzug der therapeutischen
-Massnahme.
+snahmen oder bei Landesverweisungen nach Artikel 66a oder 66abis des Strafgesetzbuchs16 oder Artikel 49a oder 49abis des Militärstrafgesetzes vom 13. Juni
+192717 löscht fedpol die Daten 20 Jahre nach der Entlassung aus der Freiheitsstrafe
+oder der Verwahrung, beziehungsweise nach dem Vollzug der therapeutischen
+Massnahme oder dem Ende der Landesverweisung.18
 Art. 18
 
 Einzelheiten der Löschung
@@ -560,25 +561,31 @@ Zustimmungsbedürftige Löschungen
 1 In den Fällen nach Artikel 17 Absätze 1 Buchstaben e–k und 4 holt die auftrag-
 
 gebende Behörde die Zustimmung der zuständigen richterlichen Behörde ein. Diese
-kann die Zustimmung verweigern, wenn der konkrete Verdacht auf ein nicht verjährtes Verbrechen oder Vergehen nicht behoben ist oder eine Wiederholungstat
-befürchtet wird.
-2 Sobald ihr die Zustimmung der zuständigen richterlichen Behörde vorliegt, bean-
-
-tragt die auftraggebende Behörde dem für die Führung von AFIS zuständigen Dienst
-die Löschung der Daten.
-14
+kann die Zustimmung verweigern, wenn der konkrete Verdacht auf ein nicht ver14
 15
+16
+17
+18
 
 8
 
 SR 321.0
 Eingefügt durch Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 4479).
+SR 311.0
+SR 321.0
+Fassung gemäss Ziff. I 12 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 
 Bearbeitung biometrischer erkennungsdienstlicher Daten. V
 
 361.3
 
+jährtes Verbrechen oder Vergehen nicht behoben ist oder eine Wiederholungstat
+befürchtet wird.
+2 Sobald ihr die Zustimmung der zuständigen richterlichen Behörde vorliegt, bean-
+
+tragt die auftraggebende Behörde dem für die Führung von AFIS zuständigen Dienst
+die Löschung der Daten.
 3 Auf die Einholung der Zustimmung einer ausländischen Behörde kann verzichtet
 
 werden.
@@ -646,29 +653,29 @@ die Strafvollzugsbehörden.
 2 Die Meldung hat elektronisch und innert 30 Tagen nach Eintritt beziehungsweise
 
 Bekanntwerden des für die Löschung massgeblichen Ereignisses zu erfolgen.
-3 Die Kantone bestimmen eine zentrale Stelle, die für die Erstattung der Meldung
-
-verantwortlich ist.
-
 9
 
 361.3
-Art. 23
 
 Polizeikoordination und Dienstleistungen
+
+3 Die Kantone bestimmen eine zentrale Stelle, die für die Erstattung der Meldung
+
+verantwortlich ist.
+Art. 23
 
 Bearbeitung der Löschmeldungen
 
 Der für die Führung von AFIS zuständige Dienst löscht aufgrund der Meldung nach
 Artikel 22 die Daten im IPAS gemäss Artikel 9 der IPAS-Verordnung vom
-15. Oktober 200816. Gleichzeitig löst er die Löschung der biometrischen erkennungsdienstlichen Daten im AFIS aus.
+15. Oktober 200819. Gleichzeitig löst er die Löschung der biometrischen erkennungsdienstlichen Daten im AFIS aus.
 
 6. Abschnitt: Schlussbestimmungen
 Art. 24
 
 Aufhebung eines andern Erlasses
 
-Die Verordnung vom 21. November 200117 über die Bearbeitung biometrischer
+Die Verordnung vom 21. November 200120 über die Bearbeitung biometrischer
 erkennungsdienstlicher Daten wird aufgehoben.
 Art. 25
 
@@ -692,8 +699,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. September 2014 in Kraft.
 
-16
-17
+19
+20
 
 10
 
@@ -709,9 +716,9 @@ Anhang
 
 Änderung anderer Erlasse
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…18
+…21
 
-18
+21
 
 Die Änderungen können unter AS 2014 163 konsultiert werden.
 
