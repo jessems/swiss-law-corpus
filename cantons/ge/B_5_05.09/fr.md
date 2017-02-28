@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.09"
 title: "Règlement concernant les prestations complémentaires aux magistrats et aux membres du personnel de l’Etat en cas d’accidents"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/177135/fr"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/177136/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31574"
 format: "pdf"
 ---
@@ -75,19 +75,20 @@ Art. 15 Indemnité d’invalidité et de décès
 1 Dans les cas d’invalidité complète reconnue par l’assureur où le dernier traitement ou salaire est supérieur au gain maximum assuré selon la loi fédérale, l’Etat verse une rente
 complémentaire à concurrence de 75% de ce dernier traitement ou salaire.
 2 Si l’invalidité n’est que partielle, la rente complémentaire subit une réduction proportionnelle.
-3 Les droits des fonctionnaires du corps de police ou de la prison qui sont sociétaires de la Caisse de prévoyance des fonctionnaires de police et de la prison (ci-après : caisse) sont
-régis par les statuts de cette caisse.
+3 Les droits des fonctionnaires du corps de police ou des membres du personnel pénitentiaire qui sont affiliés à la Caisse de prévoyance des fonctionnaires de police et des
+établissements pénitentiaires (CP) ou à la Caisse de prévoyance de l’Etat de Genève (CPEG) sont régis par les statuts de ces caisses.(7)
 4 Lorsque, par suite d’un attentat, d’un accident, d’une catastrophe naturelle ou d’un fait de guerre survenus dans l’accomplissement du service, un fonctionnaire du corps de police ou
-de la prison décède ou est atteint d’une invalidité totale, sans que la caisse soit mise à contribution, le Conseil d’Etat peut compléter les prestations de la loi fédérale jusqu’à
-concurrence des montants prévus par les articles 22 et 23 des statuts de cette caisse.
+un membre du personnel pénitentiaire décède ou est atteint d’une invalidité totale, sans que la Caisse de prévoyance des fonctionnaires de police et des établissements pénitentiaires
+ou la Caisse de prévoyance de l’Etat de Genève soit mise à contribution, le Conseil d’Etat peut compléter les prestations de la loi fédérale jusqu’à concurrence des montants prévus par
+les statuts de ces caisses.(7)
 Art. 16 Allocation pour impotent
 1 L’Etat peut compléter l’allocation pour impotent versée par l’assureur selon la loi fédérale jusqu’à concurrence du montant de l’indemnité pour incapacité temporaire de travail prévue à
 l’article 14.
 2 Le montant de la rente complémentaire prévue à l’article 15 est pris en considération.
 Art. 17 Frais funéraires
 Si la victime décède des suites de l’accident, l’Etat complète les prestations de l’assureur selon la loi fédérale jusqu’à concurrence du montant total des frais funéraires.
-Art. 18 Indemnité de décès
 
+Art. 18 Indemnité de décès
 Conjoint et partenaire enregistré (4)
 
 1 Si le dernier traitement ou salaire de la victime était supérieur au gain maximum assuré par la loi fédérale, l’Etat verse des prestations complémentaires à concurrence de 40% du
@@ -159,6 +160,7 @@ en cas d’accidents
 01.11.2006
 09.06.2010
 31.08.2010
+22.02.2017
 
 01.01.1988
 01.01.1994
@@ -166,6 +168,7 @@ en cas d’accidents
 01.01.2007
 15.08.2010
 31.08.2010
+01.03.2017
 
 Modifications :
 1. n.t. : 21/2
@@ -174,3 +177,4 @@ Modifications :
 4. n.t. : 18/3, 22/2
 5. n.t. : 2/1
 6. n.t. : rectification selon 7C/1, B 2 05 (21/2)
+7. n.t. : 15/3, 15/4
