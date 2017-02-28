@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "750a"
 title: "Gebäudeversicherungsverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/750a/versions/2915/show_as_json"
+version: "2017-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/750a/versions/2987/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11312"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gebäudeversicherungsverordnung
 
 (GVV)
 
-vom 10.09.1976 (Stand 01.01.2017)
+vom 10.09.1976 (Stand 01.03.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -225,28 +225,34 @@ beschliesst:
 
 <sup>1</sup> Ein Schaden gilt als behoben, wenn das Gebäude oder beschädigte Teile davon wiederhergestellt sind.
 
-# 8 Schlussbestimmungen
+# 8 Prävention \*
 
-###### § 31 Feuerschutzbeiträge
+###### § 31 Beiträge \*
 
-<sup>1</sup> Feuerschutzbeiträge haben zu entrichten:
+<sup>1</sup> Die Gebäudeversicherung entrichtet Präventionsbeiträge zur Förderung des Feuer- und Elementarschadenschutzes in der Höhe von 15 Rappen je 1000 Franken Versicherungswert der Gebäude. \*
 
-- a. die privaten Versicherungsgesellschaften, die im Kanton Luzern Fahrhabe gegen Feuerschaden versichern, und zwar 5 Rappen je 1000 Franken Versicherungssumme;
-- b. die Gebäudeversicherung, und zwar 15 Rappen je 1000 Franken Versicherungswert der Gebäude.
+- a. \* …
+- b. \* …
 
-<sup>2</sup> Die Feuerschutzbeiträge der privaten Versicherungsgesellschaften sind der Gebäudeversicherung zu bezahlen. Sie hat über die Feuerschutzbeiträge gesondert Rechnung zu führen und über deren Einnahmen und Verwendung jährlich Bericht zu erstatten.
+<sup>2</sup> Die privaten Versicherungsgesellschaften, die im Kanton Luzern Fahrhabe gegen Feuerschäden versichern, entrichten Präventionsbeiträge zur Förderung des Feuerschutzes in der Höhe von 5 Rappen je 1000 Franken Versicherungssumme. Diese Beiträge sind der Gebäudeversicherung zu bezahlen. \*
 
-###### § 32 Verwendung der Feuerschutzbeiträge
+<sup>3</sup> Die Gebäudeversicherung hat über die Präventionsbeiträge gesondert Rechnung zu führen und über deren Einnahmen und Verwendung jährlich Bericht zu erstatten. \*
 
-<sup>1</sup> Die Feuerschutzbeiträge sind zu verwenden zur Förderung
+###### § 32 Verwendung der Beiträge \*
 
-- a. des Brandschutzes in Gebäuden;
-- b. der Erstellung und des Ausbaus angemessener Löschwassereinrichtungen;
-- c. einer guten Ausbildung und Ausrüstung der Feuerwehren;
-- d. einer wirksamen Alarmierung der Feuerwehren;
-- e. anderer Bestrebungen im Interesse der Schadenverhütung und -bekämpfung.
+<sup>1</sup> Die Verwendung der Präventionsbeiträge richtet sich nach § 43a GVG. \*
 
-<sup>2</sup> Die Gebäudeversicherung erlässt ein Reglement über die Verwendung der Feuerschutzbeiträge.
+- a. \* …
+- b. \* …
+- c. \* …
+- d. \* …
+- e. \* …
+
+<sup>2</sup> Mindestens 30 Prozent der Präventionsbeiträge gemäss § 31 Absatz 1 sind für Massnahmen des Kantons und der Gemeinden zum Schutz vor Naturgefahren zu verwenden. Über die Mitfinanzierung einzelner Massnahmen entscheidet die Verwaltungskommission auf Gesuch des Bau-, Umwelt- und Wirtschaftsdepartementes. \*
+
+<sup>3</sup> Die Gebäudeversicherung erlässt ein Reglement über die Verwendung der Präventionsbeiträge. \*
+
+# 9 Schlussbestimmungen \*
 
 ###### § 33 Aufhebung bisherigen Rechts
 
@@ -278,6 +284,23 @@ G 1976 179
 | § 17 Abs. 3 | 21.09.2010 | 01.01.2011 | geändert | G 2010 228 |
 | § 17 Abs. 3 | 06.09.2016 | 01.01.2017 | geändert | G 2016-41 |
 | § 17 Abs. 4 | 21.09.2010 | 01.01.2011 | eingefügt | G 2010 228 |
+| Titel 8 | 17.02.2017 | 01.03.2017 | geändert | G 2017-042 |
+| § 31 | 17.02.2017 | 01.03.2017 | Titel geändert | G 2017-042 |
+| § 31 Abs. 1 | 17.02.2017 | 01.03.2017 | geändert | G 2017-042 |
+| § 31 Abs. 1, a. | 17.02.2017 | 01.03.2017 | aufgehoben | G 2017-042 |
+| § 31 Abs. 1, b. | 17.02.2017 | 01.03.2017 | aufgehoben | G 2017-042 |
+| § 31 Abs. 2 | 17.02.2017 | 01.03.2017 | geändert | G 2017-042 |
+| § 31 Abs. 3 | 17.02.2017 | 01.03.2017 | eingefügt | G 2017-042 |
+| § 32 | 17.02.2017 | 01.03.2017 | Titel geändert | G 2017-042 |
+| § 32 Abs. 1 | 17.02.2017 | 01.03.2017 | geändert | G 2017-042 |
+| § 32 Abs. 1, a. | 17.02.2017 | 01.03.2017 | aufgehoben | G 2017-042 |
+| § 32 Abs. 1, b. | 17.02.2017 | 01.03.2017 | aufgehoben | G 2017-042 |
+| § 32 Abs. 1, c. | 17.02.2017 | 01.03.2017 | aufgehoben | G 2017-042 |
+| § 32 Abs. 1, d. | 17.02.2017 | 01.03.2017 | aufgehoben | G 2017-042 |
+| § 32 Abs. 1, e. | 17.02.2017 | 01.03.2017 | aufgehoben | G 2017-042 |
+| § 32 Abs. 2 | 17.02.2017 | 01.03.2017 | geändert | G 2017-042 |
+| § 32 Abs. 3 | 17.02.2017 | 01.03.2017 | eingefügt | G 2017-042 |
+| Titel 9 | 17.02.2017 | 01.03.2017 | eingefügt | G 2017-042 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -293,6 +316,23 @@ G 1976 179
 | 14.12.2010 | 01.01.2011 | § 1 Abs. 4 | geändert | G 2010 358 |
 | 19.05.2015 | 01.06.2015 | § 1 Abs. 2 | geändert | G 2015 189 |
 | 06.09.2016 | 01.01.2017 | § 17 Abs. 3 | geändert | G 2016-41 |
+| 17.02.2017 | 01.03.2017 | Titel 8 | geändert | G 2017-042 |
+| 17.02.2017 | 01.03.2017 | § 31 | Titel geändert | G 2017-042 |
+| 17.02.2017 | 01.03.2017 | § 31 Abs. 1 | geändert | G 2017-042 |
+| 17.02.2017 | 01.03.2017 | § 31 Abs. 1, a. | aufgehoben | G 2017-042 |
+| 17.02.2017 | 01.03.2017 | § 31 Abs. 1, b. | aufgehoben | G 2017-042 |
+| 17.02.2017 | 01.03.2017 | § 31 Abs. 2 | geändert | G 2017-042 |
+| 17.02.2017 | 01.03.2017 | § 31 Abs. 3 | eingefügt | G 2017-042 |
+| 17.02.2017 | 01.03.2017 | § 32 | Titel geändert | G 2017-042 |
+| 17.02.2017 | 01.03.2017 | § 32 Abs. 1 | geändert | G 2017-042 |
+| 17.02.2017 | 01.03.2017 | § 32 Abs. 1, a. | aufgehoben | G 2017-042 |
+| 17.02.2017 | 01.03.2017 | § 32 Abs. 1, b. | aufgehoben | G 2017-042 |
+| 17.02.2017 | 01.03.2017 | § 32 Abs. 1, c. | aufgehoben | G 2017-042 |
+| 17.02.2017 | 01.03.2017 | § 32 Abs. 1, d. | aufgehoben | G 2017-042 |
+| 17.02.2017 | 01.03.2017 | § 32 Abs. 1, e. | aufgehoben | G 2017-042 |
+| 17.02.2017 | 01.03.2017 | § 32 Abs. 2 | geändert | G 2017-042 |
+| 17.02.2017 | 01.03.2017 | § 32 Abs. 3 | eingefügt | G 2017-042 |
+| 17.02.2017 | 01.03.2017 | Titel 9 | eingefügt | G 2017-042 |
 
 [^1]: SRL Nr. 750
 [^2]: G X 415. Änderung: V XIII 530.
