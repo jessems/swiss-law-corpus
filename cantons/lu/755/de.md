@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "755"
 title: "Strassengesetz"
 lang: "de"
-version: "2015-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/755/versions/2765/show_as_json"
+version: "2017-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/755/versions/2988/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11304"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Strassengesetz
 
 (StrG)
 
-vom 21.03.1995 (Stand 01.06.2015)
+vom 21.03.1995 (Stand 01.03.2017)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -805,9 +805,9 @@ Für die Entscheidseröffnung gilt in diesen Fällen sinngemäss § 196 Absatz 3
 <sup>1</sup> Der Staat verwendet für den Bau der Kantonsstrassen und Wege, einschliesslich der strassenbedingten Schutzmassnahmen, folgende Mittel:
 
 - a. die Beiträge des Bundes an die Kosten der Hauptstrassen, seine weiteren werkgebundenen Beiträge sowie die dem Kanton zufallenden, nicht werkgebundenen Beiträge nach dem Bundesgesetz über die Verwendung der zweckgebundenen Mineralölsteuer,
-- b. 70 Prozent des dem Kanton zufallenden Anteils aus der leistungsabhängigen Schwerverkehrsabgabe nach dem Bundesgesetz über eine leistungsabhängige Schwerverkehrsabgabe,
+- b. \* 65 Prozent des dem Kanton zufallenden Anteils aus der leistungsabhängigen Schwerverkehrsabgabe nach dem Bundesgesetz über eine leistungsabhängige Schwerverkehrsabgabe[^8],
 - c. die Programmbeiträge des Bundes aus dem Infrastrukturfonds an die Kosten für Massnahmen zur Verbesserung der Verkehrsinfrastruktur in Städten und Agglomerationen nach dem Bundesgesetz über den Infrastrukturfonds für den Agglomerationsverkehr, das Nationalstrassennetz sowie Hauptstrassen in Berggebieten und Randregionen,
-- d. 70 Prozent der aus den Verkehrssteuern resultierenden Einnahmen nach dem Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes[^8],
+- d. \* 65 Prozent der aus den Verkehrssteuern resultierenden Einnahmen nach dem Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes[^9],
 - e. die Leistungen von Gemeinden und Privaten gemäss diesem Gesetz,
 - f. weitere dafür bereitgestellte Beträge.
 
@@ -974,7 +974,7 @@ Für die Entscheidseröffnung gilt in diesen Fällen sinngemäss § 196 Absatz 3
 
 ###### § 98 \* Rechtsmittel
 
-<sup>1</sup> Gegen Entscheide der Gemeinde über Grundeigentümerbeiträge (§§ 51 Abs. 2 und 3, 57 Abs. 3 und 4 und 97) und über die Kostenverteilung bei Privatstrassen (§§ 61 und 82 Abs. 2, 3 und 6) ist die Einsprache im Sinn des Verwaltungsrechtspflegegesetzes[^9] und gegen die Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig. \*
+<sup>1</sup> Gegen Entscheide der Gemeinde über Grundeigentümerbeiträge (§§ 51 Abs. 2 und 3, 57 Abs. 3 und 4 und 97) und über die Kostenverteilung bei Privatstrassen (§§ 61 und 82 Abs. 2, 3 und 6) ist die Einsprache im Sinn des Verwaltungsrechtspflegegesetzes[^10] und gegen die Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig. \*
 
 <sup>2</sup> Im Übrigen können alle in Anwendung dieses Gesetzes erlassenen Entscheide und Beschlüsse innert 20 Tagen mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht angefochten werden, soweit dieses Gesetz nichts anderes bestimmt.
 
@@ -1020,7 +1020,7 @@ Für die Entscheidseröffnung gilt in diesen Fällen sinngemäss § 196 Absatz 3
 
 ###### § 103 Anmerkung öffentlich-rechtlicher Eigentumsbeschränkungen
 
-<sup>1</sup> Zum Vollzug dieses Gesetzes und der gestützt darauf erlassenen Bestimmungen kann die zuständige Behörde Massnahmen, Auflagen und Bedingungen verfügen. Handelt es sich dabei um Eigentumsbeschränkungen gemäss Artikel 962 Absatz 1 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^10], so müssen sie im Grundbuch auf Kosten des Grundeigentümers angemerkt werden. \*
+<sup>1</sup> Zum Vollzug dieses Gesetzes und der gestützt darauf erlassenen Bestimmungen kann die zuständige Behörde Massnahmen, Auflagen und Bedingungen verfügen. Handelt es sich dabei um Eigentumsbeschränkungen gemäss Artikel 962 Absatz 1 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^11], so müssen sie im Grundbuch auf Kosten des Grundeigentümers angemerkt werden. \*
 
 <sup>2</sup> Die zuständige Behörde hat die öffentlich-rechtlichen Eigentumsbeschränkungen aufzuheben und im Grundbuch löschen zu lassen, wenn die Voraussetzungen weggefallen sind.
 
@@ -1052,14 +1052,14 @@ Für die Entscheidseröffnung gilt in diesen Fällen sinngemäss § 196 Absatz 3
 
 <sup>2</sup> Die Gemeinde reiht innerhalb von vier Jahren seit Inkrafttreten dieses Gesetzes die Güterstrassen ein. Die Einreihung bedarf der Genehmigung des Regierungsrates. \*
 
-###### § 108 Änderung von Erlassen[^11]
+###### § 108 Änderung von Erlassen[^12]
 
 ###### § 109 Aufhebung von Erlassen
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
-- a. das Strassengesetz vom 15. September 1964[^12],
-- b. das Dekret über die Festlegung des Netzes der Kantonsstrassen I. und II. Klasse vom 20. September 1966[^13].
+- a. das Strassengesetz vom 15. September 1964[^13],
+- b. das Dekret über die Festlegung des Netzes der Kantonsstrassen I. und II. Klasse vom 20. September 1966[^14].
 
 ###### § 110 Aufhebung und Anpassung von kommunalem Recht
 
@@ -1077,7 +1077,7 @@ Für die Entscheidseröffnung gilt in diesen Fällen sinngemäss § 196 Absatz 3
 
 ###### § 113 Inkrafttreten
 
-<sup>1</sup> Das Gesetz tritt am 1. Januar 1996 in Kraft. Es unterliegt dem fakultativen Referendum[^14].
+<sup>1</sup> Das Gesetz tritt am 1. Januar 1996 in Kraft. Es unterliegt dem fakultativen Referendum[^15].
 
 K 1995 949 | G 1995 207
 
@@ -1171,6 +1171,8 @@ K 1995 949 | G 1995 207
 | § 77 Abs. 2 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
 | § 82 Abs. 3 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
 | § 83 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
+| § 83 Abs. 1, b. | 12.12.2016 | 01.03.2017 | geändert | G 2017-027 |
+| § 83 Abs. 1, d. | 12.12.2016 | 01.03.2017 | geändert | G 2017-027 |
 | § 83a | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
 | § 83b | 10.09.2007 | 01.01.2008 | aufgehoben | G 2007 342 |
 | § 84 Abs. 3 | 17.06.2013 | 01.01.2014 | geändert | G 2013 490 |
@@ -1312,6 +1314,8 @@ K 1995 949 | G 1995 207
 | 17.06.2013 | 01.01.2014 | § 84 Abs. 3 | geändert | G 2013 490 |
 | 17.06.2013 | 01.01.2014 | § 93 Abs. 1 | geändert | G 2013 490 |
 | 03.11.2014 | 01.06.2015 | § 103 Abs. 1 | geändert | G 2015 1 |
+| 12.12.2016 | 01.03.2017 | § 83 Abs. 1, b. | geändert | G 2017-027 |
+| 12.12.2016 | 01.03.2017 | § 83 Abs. 1, d. | geändert | G 2017-027 |
 
 [^1]: GR 1994 561
 [^2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 10, 45, 46, 83a und 105 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
@@ -1320,10 +1324,11 @@ K 1995 949 | G 1995 207
 [^5]: SRL Nr. 775
 [^6]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde in den §§ 66, 98 und 111 die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
 [^7]: SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^8]: SRL Nr. 776
-[^9]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^10]: SR 210
-[^11]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
-[^12]: G XVI 537 (SRL Nr. 755)
-[^13]: G XVII 96 (SRL Nr. 756)
-[^14]: Die Referendumsfrist lief am 2. Juni 1995 unbenützt ab (K 1995 1691).
+[^8]: SR 641.81
+[^9]: SRL Nr. 776
+[^10]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^11]: SR 210
+[^12]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
+[^13]: G XVI 537 (SRL Nr. 755)
+[^14]: G XVII 96 (SRL Nr. 756)
+[^15]: Die Referendumsfrist lief am 2. Juni 1995 unbenützt ab (K 1995 1691).
