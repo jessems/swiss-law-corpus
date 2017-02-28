@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 55.08"
 title: "Règlement sur l’exécution des courtes peines privatives de liberté sous forme des arrêts domiciliaires"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/172731/fr"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/172732/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31170"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 (1) Champ d’application
-Une peine privative de liberté d'une durée de 20 jours au moins et de 6 mois au plus peut être exécutée sous forme d'arrêts domiciliaires avec l'accord de la personne condamnée.
+Une peine privative de liberté d'une durée de 20 jours au moins et de 6 mois au plus peut être exécutée sous forme d'arrêts domiciliaires avec l'accord de la personne condamnée. (1)
 Art. 2 Autorisation d’arrêts domiciliaires
 1 Sur demande, l’exécution de la peine sous forme d’arrêts domiciliaires est autorisée par la section du service de l’application des peines et mesures, en faveur du condamné qui, en
 raison de son caractère et de ses antécédents, paraît capable d’en respecter les conditions.
@@ -76,9 +76,8 @@ Art. 14 Exécution du solde de peine
 Si le condamné renonce à l’exécution de sa peine sous forme d’arrêts domiciliaires ou si ce mode est interrompu, le solde de sa peine est subi, à bref délai, en régime ordinaire.
 
 Chapitre V Voies de droit
-Art. 15 Recours
-1 Les décisions de la section du service sont susceptibles de recours, dans les 30 jours, auprès de la direction du service.
-2 Les décisions de la direction du service de l’application des peines et mesures sont susceptibles de recours, dans les 30 jours, auprès du Conseil d’Etat.
+Art. 15(3) Recours
+Les décisions du service sont susceptibles de recours, dans les 30 jours, auprès de la chambre pénale de recours de la Cour de justice.
 
 Chapitre VI Dispositions finales et transitoires
 Art. 16 Entrée en vigueur et validité
@@ -89,7 +88,6 @@ Art. 17 Dispositions transitoires
 Modification du 20 novembre 2002
 
 2 L'article 1 dans sa teneur résultant de la modification réglementaire du 20 novembre 2002 est également applicable aux peines qui ont été prononcées avant le 1 er janvier 2003 et
-
 dont l'exécution n'a pas encore commencé.(1)
 
 RSG
@@ -110,10 +108,13 @@ Entrée en vigueur
 
 20.11.2002
 01.01.2011
+22.02.2017
 
 01.01.2003
 01.01.2011
+01.03.2017
 
 Modifications :
 1. n. : 17/2; n.t. : 1
 2. n.t. : rectification selon 7C/1, B 2 05 (2/3)
+3. n.t. : 15
