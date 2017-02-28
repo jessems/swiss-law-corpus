@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.191"
 title: "Verordnung über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion"
 lang: "fr"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/126692/fr"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/126694/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22645"
 format: "pdf"
 ---
@@ -16,14 +16,11 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction des travaux publics, des
 transports et de l'énergie (Ordonnance d'organisation TTE, OO TTE)
-du 18.10.1995 (état au 01.04.2016)
+du 18.10.1995 (état au 01.03.2017)
 
 Le Conseil-exécutif du canton de Berne,
-vu les articles 21, 25, 33 et 50, lettre b de la loi du 20 juin 1995 sur
-l'organisation du Conseil-exécutif et de l'administration (loi d'organisation,
-LOCA)1),
-sur proposition de la Direction des travaux publics, des transports et de
-l'énergie,
+vu les articles 21, 25, 33 et 50, lettre b de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA) 1),
+sur proposition de la Direction des travaux publics, des transports et de l'énergie,
 arrête:
 
 1 Tâches de la Direction des travaux publics, des transports et de
@@ -97,15 +94,12 @@ Art. 3
 Commissions
 1
 Les commissions permanentes suivantes instituées par la législation spéciale
-sont attribuées à la Direction des travaux publics, des transports et de
-l'énergie:
+sont attribuées à la Direction des travaux publics, des transports et de l'énergie:
 a
 
-Commission cantonale pour l'étude des problèmes relatifs au bruit des
-aéronefs,
+Commission cantonale pour l'étude des problèmes relatifs au bruit des aéronefs,
 b
-Commission cantonale pour la lutte contre les dégâts dus aux
-hydrocarbures,
+Commission cantonale pour la lutte contre les dégâts dus aux hydrocarbures,
 c
 Commission des mines,
 d
@@ -115,12 +109,10 @@ e1 * Commission de géoinformation,
 f * Commission de nomenclature.
 2
 Le Conseil-exécutif et la Direction des travaux publics, des transports et de
-l'énergie peuvent instituer d'autres commissions consultatives non
-permanentes.
+l'énergie peuvent instituer d'autres commissions consultatives non permanentes.
 3
 
-La Direction peut faire appel à des experts ou expertes pour traiter des
-questions particulières.
+La Direction peut faire appel à des experts ou expertes pour traiter des questions particulières.
 
 3
 
@@ -130,14 +122,11 @@ questions particulières.
 Art. 4
 Directeur ou directrice
 1
-Le directeur ou la directrice est à la tête de la Direction et prend toutes les
-décisions du ressort de celle-ci pour autant que la compétence de décision n'ait
-pas été déléguée au Secrétariat général, à un office ou à une autre unité
-administrative par la législation ou le règlement de la Direction.
+Le directeur ou la directrice est à la tête de la Direction et prend toutes les décisions du ressort de celle-ci pour autant que la compétence de décision n'ait
+pas été déléguée au Secrétariat général, à un office ou à une autre unité administrative par la législation ou le règlement de la Direction.
 2
 
-Il ou elle édicte le règlement de la Direction et règle les détails de
-l'organisation de celle-ci, en particulier
+Il ou elle édicte le règlement de la Direction et règle les détails de l'organisation de celle-ci, en particulier
 a
 b
 c
@@ -161,19 +150,15 @@ Art. 5
 Chefs d'office
 1
 Le secrétaire général ou la secrétaire générale et les chefs des offices et des
-unités qui leur sont assimilées veillent à l'accomplissement des tâches
-attribuées à leur unité administrative. Ils ou elles collaborent dans la mesure
-requise avec les autres unités administratives de la Direction et de
-l'administration ainsi qu'avec les services externes à celle-ci.
+unités qui leur sont assimilées veillent à l'accomplissement des tâches attribuées à leur unité administrative. Ils ou elles collaborent dans la mesure requise avec les autres unités administratives de la Direction et de l'administration ainsi qu'avec les services externes à celle-ci.
 2
 
-Ils fixent les tâches, les compétences et les responsabilités de leurs
-collaborateurs et collaboratrices par écrit et définissent l'organisation et la
-marche des affaires de leur unité administrative dans un règlement qui
-complète dans la mesure requise celui de la Direction.
+Ils fixent les tâches, les compétences et les responsabilités de leurs collaborateurs et collaboratrices par écrit et définissent l'organisation et la marche des
+affaires de leur unité administrative dans un règlement qui complète dans la
+mesure requise celui de la Direction.
 3
 
-Les présentes dispositions sont applicables par analogie aux chefs d'étatmajor, aux chefs de section et aux chefs des services décentralisés.
+Les présentes dispositions sont applicables par analogie aux chefs d'état-major, aux chefs de section et aux chefs des services décentralisés.
 
 152.221.191
 
@@ -191,24 +176,19 @@ d
 
 e
 f
-
 g*
 
-conseille, seconde et décharge le directeur ou la directrice dans
-l'accomplissement de ses tâches;
+conseille, seconde et décharge le directeur ou la directrice dans l'accomplissement de ses tâches;
 s'occupe de la planification des tâches;
 coordonne les activités inter-offices et s'occupe de l'attribution des affaires
 qui ne relèvent de la compétence d'aucun office en particulier, pour autant
 qu'il ne les traite pas lui-même;
-assure les relations avec les organes du Grand Conseil, le Conseilexécutif, la Chancellerie d'Etat et les Directions ainsi qu'avec les autorités
-de la Confédération, des cantons et des communes, pour autant qu'elles
-ne soient pas attribuées à un office;
-informe le public, en collaboration avec les services cantonaux
-compétents;
-traite et coordonne les domaines des finances, de la comptabilité, du
-personnel, de l'organisation, du bilinguisme, de l'informatique et du
-contrôle de gestion ainsi que des autres tâches transversales de la
-Direction;
+assure les relations avec les organes du Grand Conseil, le Conseil-exécutif, la Chancellerie d'Etat et les Directions ainsi qu'avec les autorités de la
+Confédération, des cantons et des communes, pour autant qu'elles ne
+soient pas attribuées à un office;
+informe le public, en collaboration avec les services cantonaux compétents;
+traite et coordonne les domaines des finances, de la comptabilité, du personnel, de l'organisation, du bilinguisme, de l'informatique et du contrôle
+de gestion ainsi que des autres tâches transversales de la Direction;
 représente le canton au sein des organes administratifs des entreprises
 de transport concessionnaires ou en charge des tiers.
 
@@ -218,13 +198,11 @@ Office juridique (OJ TTE)
 L'Office juridique
 a
 
-prépare la législation relevant de la Direction ou assure le suivi de ces
-travaux, en collaboration avec les offices concernés;
+prépare la législation relevant de la Direction ou assure le suivi de ces travaux, en collaboration avec les offices concernés;
 b * dirige les procédures de recours pour la Direction et le Conseil-exécutif;
-c * représente la Direction et le Conseil-exécutif devant les autorités de
-justice administrative cantonales et fédérales et les tribunaux dans toutes
-les affaires ressortissant à la Direction des travaux publics, des transports
-et de l'énergie, sous réserve de l'article 15;
+c * représente la Direction et le Conseil-exécutif devant les autorités de justice administrative cantonales et fédérales et les tribunaux dans toutes les
+affaires ressortissant à la Direction des travaux publics, des transports et
+de l'énergie, sous réserve de l'article 15;
 d
 fournit une assistance juridique aux offices et coordonne l'application du
 droit;
@@ -251,20 +229,15 @@ f
 g
 h
 
-conseille le gouvernement et l’administration dans le domaine de
-l’énergie;
-encourage l’utilisation efficace de l’énergie et le recours aux énergies
-renouvelables au niveau cantonal, communal ainsi qu’auprès des privés;
-planifie et organise la mise en œuvre de la stratégie énergétique
-cantonale;
+conseille le gouvernement et l’administration dans le domaine de l’énergie;
+encourage l’utilisation efficace de l’énergie et le recours aux énergies renouvelables au niveau cantonal, communal ainsi qu’auprès des privés;
+planifie et organise la mise en œuvre de la stratégie énergétique cantonale;
 est le service spécialisé dans l’application de la législation cantonale sur
-l’énergie et exécute les tâches cantonales dans le domaine de
-l’approvisionnement en électricité;
+l’énergie et exécute les tâches cantonales dans le domaine de l’approvi sionnement en électricité;
 est le service spécialisé et, le cas échéant, l’autorité directrice dans le
 cadre de la procédure d’autorisation pour les conduites d’énergie;
 évalue, d’entente avec les services spécialisés concernés, les rapports
-d’impact sur l’environnement et propose les mesures nécessaires à
-l’autorité chargée de rendre la décision;
+d’impact sur l’environnement et propose les mesures nécessaires à l’autorité chargée de rendre la décision;
 est l’organe de coordination pour les questions relatives à l’environnement
 impliquant plusieurs offices ou plusieurs directions et traite ces questions,
 pour autant qu’aucun autre service spécialisé ne soit compétent;
@@ -285,15 +258,13 @@ h*
 
 exécute les tâches assignées au canton par les législations fédérale et
 cantonale en matière de géoinformation;
-coordonne et accomplit les tâches incombant à la Direction dans le
-domaine du remaniement parcellaire de terrains à bâtir et des
-rectifications des limites;
+coordonne et accomplit les tâches incombant à la Direction dans le domaine du remaniement parcellaire de terrains à bâtir et des rectifications
+des limites;
 dirige, surveille et vérifie les travaux concernant la mensuration officielle et
 les coordonne avec les autres travaux de mensuration;
 fournit les données géographiques de base et aide les autres offices à les
 appliquer;
-seconde d'autres services de l'administration cantonale dans les
-questions techniques de mensuration;
+seconde d'autres services de l'administration cantonale dans les questions techniques de mensuration;
 exerce la surveillance des mensurations cadastrales.
 conseille, soutient et coordonne les Directions et la Chancellerie d’Etat en
 matière d’informations géographiques et édicte les directives techniques
@@ -306,17 +277,14 @@ exerce la surveillance du cadastre des conduites;
 
 i*
 
-est compétent pour déterminer les noms géographiques de la
-mensuration officielle;
+est compétent pour déterminer les noms géographiques de la mensuration officielle;
 k * définit la localité après avoir entendu les communes concernées et La
 Poste Suisse, puis en fixe la délimitation, le nom et l’orthographe;
-l * coordonne les modifications du périmètre d’une localité avec les
-communes concernées et La Poste Suisse, fixe ces modifications
-territoriales et les communique à l’Office fédéral de topographie;
+l * coordonne les modifications du périmètre d’une localité avec les communes concernées et La Poste Suisse, fixe ces modifications territoriales
+et les communique à l’Office fédéral de topographie;
 m * est l’organisme responsable du cadastre des restrictions de droit public à
-la propriété foncière au sens de l’article 17 de l’ordonnance du Conseil
-fédéral du 2 septembre 2009 sur le cadastre des restrictions de droit
-public à la propriété foncière (OCRDP)1);
+la propriété foncière au sens de l’article 17 de l’ordonnance du Conseil fédéral du 2 septembre 2009 sur le cadastre des restrictions de droit public
+à la propriété foncière (OCRDP)1);
 n * a compétence pour produire et délivrer des extraits certifiés conformes du
 cadastre des restrictions de droit public à la propriété foncière.
 Art. 10 *
@@ -338,18 +306,14 @@ k
 
 est compétent en matière de planification, d'exécution et de contrôle des
 tâches qui lui incombent dans les domaines de la protection des eaux, de
-la gestion des déchets, des substances dangereuses pour
-l'environnement et de la prévention des accidents majeurs;
+la gestion des déchets, des substances dangereuses pour l'environnement et de la prévention des accidents majeurs;
 exécute les prescriptions concernant la protection des sols dans les sites
 bâtis et dans les cas liés à des projets de construction;
-exerce la surveillance sur la protection des eaux et la gestion des
-déchets;
+exerce la surveillance sur la protection des eaux et la gestion des déchets;
 réalise des études sur les eaux de surface et les eaux souterraines;
 identifie et évalue les pollutions et les risques de pollution des eaux, les
-atteintes au sol et les sources de pollution, et prend les mesures
-nécessaires;
-examine les projets et traite les demandes d’autorisations et de
-subventions;
+atteintes au sol et les sources de pollution, et prend les mesures nécessaires;
+examine les projets et traite les demandes d’autorisations et de subventions;
 gère le fonds pour l’alimentation en eau, le fonds pour l’assainissement et
 le fonds pour la gestion des déchets;
 est compétent en matière d’utilisation des eaux et d’approvisionnement en
@@ -366,13 +330,10 @@ RS 510.622.4
 
 l
 
-est le service compétent dans le domaine des redevances dues pour
-l’utilisation des eaux;
-est compétent pour accomplir les tâches d’exécution dans le domaine de
-la régale des mines.
-
-m
-
+est le service compétent dans le domaine des redevances dues pour l’utilisation des eaux;
+m * est compétent pour accomplir les tâches d’exécution dans le domaine de
+la régale des mines;
+n * gère les immeubles dans son domaine d'activité, conclut les contrats correspondants au nom du canton et représente celui-ci en sa qualité de propriétaire.
 Art. 11 *
 
 …
@@ -390,29 +351,34 @@ e*
 f
 g*
 h*
+i*
+
+1)
 
 assure la planification, la construction, l'entretien et l'exploitation des
 routes cantonales et rend les décisions nécessaires;
-accomplit les tâches qui lui incombent dans le domaine des routes
-nationales;
-accomplit les tâches qui lui incombent en vertu de la législation sur
-l'aménagement des eaux et de la législation sur les chemins pour piétons
-et les chemins de randonnée pédestre;
+accomplit les tâches qui lui incombent dans le domaine des routes nationales;
+accomplit les tâches qui lui incombent en vertu de la législation sur l'aménagement des eaux et de la législation sur les chemins pour piétons et les
+chemins de randonnée pédestre;
 exerce la surveillance du canton et la police des constructions dans les
 domaines des routes, de l'aménagement des eaux ainsi que des chemins
 pour piétons et des chemins de randonnée pédestre;
 s'occupe des subventions cantonales pour les itinéraires cyclables, les
 chemins de randonnée pédestre, les installations de type parkand- ride et
-bike-and-ride, les infrastructures de transport dans les villes et
-agglomérations auxquelles la Confédération alloue des contributions, les
-chemins longeant les rives et l'aménagement des eaux;
+bike-and-ride, les infrastructures de transport dans les villes et agglomérations auxquelles la Confédération alloue des contributions, les chemins
+longeant les rives et l'aménagement des eaux;
 arrête et exécute les mesures techniques relatives à la signalisation et au
 trafic des routes cantonales;
-examine si les routes cantonales présentent des points noirs ou des
-endroits dangereux et planifie les mesures à prendre;
-désigne la personne responsable de la sécurité routière (préposé ou
-préposée à la sécurité au sens de l'art. 6a de la loi fédérale du 19
-décembre 1958 sur la circulation routière [LCR]1)).
+examine si les routes cantonales présentent des points noirs ou des endroits dangereux et planifie les mesures à prendre;
+désigne la personne responsable de la sécurité routière (préposé ou préposée à la sécurité au sens de l'art. 6a de la loi fédérale du 19 décembre
+1958 sur la circulation routière [LCR]1));
+gère les immeubles dans son domaine d'activité, conclut les contrats correspondants au nom du canton et représente celui-ci en sa qualité de propriétaire.
+
+RS 741.01
+
+152.221.191
+
+8
 
 Art. 13 *
 
@@ -422,38 +388,29 @@ Office des transports publics et de la coordination des transports
 L'Office des transports publics et de la coordination des transports
 a
 b
-1)
-
-assure la planification et la coordination des transports publics;
-accomplit les tâches qui lui incombent en vertu de la législation sur les
-transports publics;
-RS 741.01
-
-152.221.191
 c
 d
 
 e
 f
 
-8
-
-assure l'élaboration des stratégies et des documents de base
-intermodaux ainsi que la planification et la coordination des projets
-intermodaux;
+assure la planification et la coordination des transports publics;
+accomplit les tâches qui lui incombent en vertu de la législation sur les
+transports publics;
+assure l'élaboration des stratégies et des documents de base intermodaux ainsi que la planification et la coordination des projets intermodaux;
 accomplit les tâches qui lui incombent en vertu de la législation sur les
 installations à câbles et accorde en particulier l'autorisation d'exploiter les
 téléskis, les téléphériques et les ascenseurs obliques non soumis à
 concession fédérale;
 traite les affaires relevant de la navigation aérienne;
-veille à ce que la planification des transports soit harmonisée avec
-l'aménagement du territoire cantonal.
+veille à ce que la planification des transports soit harmonisée avec l'aménagement du territoire cantonal.
 
 Art. 14
 Office des immeubles et des constructions (OIC)
 1
 L'Office des immeubles et des constructions
 a*
+
 b
 c*
 d*
@@ -461,22 +418,24 @@ e
 f*
 g*
 
-gère l'ensemble des propriétés foncières du canton, à l'exception des
-routes cantonales et nationales, conclut les contrats correspondants au
-nom du canton et représente celui-ci en sa qualité de propriétaire;
+gère l'ensemble des propriétés foncières du canton, pour autant que cette
+tâche ne soit pas déléguée à un autre office, conclut les contrats correspondants au nom du canton et représente celui-ci en sa qualité de pro priétaire;
 conclut avec des tiers, au nom du canton, des contrats d'achat, de bail à
 loyer et de bail à ferme, et des actes constitutifs d'un droit de superficie;
 représente le canton en sa qualité de maître de l'ouvrage lors de mesures
 de construction concernant les immeubles et les bâtiments du canton et
 attribue les mandats qui y sont liés;
 …
-accorde les autorisations et les concessions relatives à l'utilisation des
-objets soumis à la souveraineté du canton, dans la mesure où aucune
-autre unité administrative n'est compétente pour le faire;
+accorde les autorisations et les concessions relatives à l'utilisation des objets soumis à la souveraineté du canton, dans la mesure où aucune autre
+unité administrative n'est compétente pour le faire;
 est compétent pour les achats centralisés de prestations de management
 de l'entretien, d'exploitation des bâtiments et de mobilier de bureau;
 accorde l'autorisation pour le transfert en propriété de terrains sans
 maître.
+
+9
+
+152.221.191
 
 Art. 15 *
 Représentation dans les procès
@@ -485,10 +444,10 @@ Les offices disposant d’un office juridique propre représentent la Direction 
 le Conseil-exécutif devant les autorités de justice administrative cantonales et
 fédérales et les tribunaux dans toutes les affaires ressortissant à la Direction
 des travaux publics, des transports et de l’énergie.
+2
 
-9
-
-152.221.191
+L'Office des immeubles et des constructions représente la Direction et le
+Conseil-exécutif devant les autorités de conciliation dans son domaine d'activité. *
 
 5 Personnel
 Art. 16
@@ -498,8 +457,7 @@ a
 b*
 
 un secrétaire général ou une secrétaire générale,
-deux secrétaires généraux suppléants ou secrétaires
-suppléantes,
+deux secrétaires généraux suppléants ou secrétaires générales suppléantes,
 c * sept chefs ou cheffes d’office.
 2
 Le règlement de la Direction énumère les autres postes de cadre.
@@ -514,8 +472,6 @@ Berne, 18 octobre 1995
 Au nom du Conseil-exécutif,
 la présidente: Schaer
 le chancelier: Nuspliger
-
-générales
 
 152.221.191
 
@@ -565,8 +521,7 @@ Décision
 29.10.2014
 29.10.2014
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1996
 01.01.1998
 01.01.1998
@@ -668,8 +623,8 @@ modifié
 modifié
 modifié
 modifié
-modifié
 titre modifié
+modifié
 introduit
 modifié
 modifié
@@ -752,10 +707,15 @@ Décision
 11.11.2015
 17.02.2016
 17.02.2016
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
+18.01.2017
 
 152.221.191
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2015
 01.01.2015
 01.01.2015
@@ -765,6 +725,12 @@ vigueur
 01.01.2016
 01.04.2016
 01.04.2016
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
 
 Elément
 
@@ -781,6 +747,12 @@ Art. 9 al. 1, a
 Art. 9 al. 1, h
 Art. 14 al. 1, f
 Art. 14 al. 1, g
+Art. 10 al. 1, m
+Art. 10 al. 1, n
+Art. 12 al. 1, h
+Art. 12 al. 1, i
+Art. 14 al. 1, a
+Art. 15 al. 2
 
 abrogé
 Contenu modifié
@@ -791,6 +763,12 @@ modifié
 modifié
 modifié
 introduit
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
 
 14-100
 14-100
@@ -801,6 +779,12 @@ introduit
 15-95
 16-019
 16-019
+17-004
+17-004
+17-004
+17-004
+17-004
+17-004
 
 152.221.191
 
@@ -845,13 +829,13 @@ Art. 9 al. 1, l
 Art. 9 al. 1, m
 Art. 9 al. 1, n
 Art. 10
+Art. 10 al. 1, m
+Art. 10 al. 1, n
 Art. 11
 Art. 12
 Art. 12 al. 1, e
 Art. 12 al. 1, g
 Art. 12 al. 1, h
-Art. 13
-Art. 14 al. 1, a
 
 18.10.1995
 29.10.2014
@@ -887,16 +871,15 @@ Art. 14 al. 1, a
 18.09.2013
 18.09.2013
 29.10.2008
+18.01.2017
+18.01.2017
 29.10.2008
 29.10.2008
-29.10.2014
-29.10.2014
 29.10.2014
 29.10.2014
 29.10.2014
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1996
 01.01.2015
 01.03.2004
@@ -931,10 +914,10 @@ vigueur
 01.01.2014
 01.01.2014
 01.01.2009
+01.03.2017
+01.03.2017
 01.01.2009
 01.01.2009
-01.01.2015
-01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -964,10 +947,10 @@ modifié
 modifié
 modifié
 modifié
-modifié
 titre modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 modifié
@@ -977,13 +960,13 @@ introduit
 introduit
 introduit
 modifié
+modifié
+introduit
 abrogé
 modifié
 modifié
 modifié
 introduit
-modifié
-modifié
 
 95-96
 14-100
@@ -1019,10 +1002,10 @@ modifié
 13-80
 13-80
 08-125
+17-004
+17-004
 08-125
 08-124
-14-100
-14-100
 14-100
 14-100
 14-100
@@ -1035,34 +1018,51 @@ Elément
 
 Décision
 
+Art. 12 al. 1, h
+Art. 12 al. 1, i
+Art. 13
+Art. 14 al. 1, a
+Art. 14 al. 1, a
 Art. 14 al. 1, c
 Art. 14 al. 1, d
 Art. 14 al. 1, f
 Art. 14 al. 1, f
 Art. 14 al. 1, g
 Art. 15
+Art. 15 al. 2
 Art. 16 al. 1, b
 Art. 16 al. 1, c
 Annexe 1
 
+18.01.2017
+18.01.2017
+29.10.2014
+29.10.2014
+18.01.2017
 29.10.2014
 29.10.2014
 05.11.2014
 17.02.2016
 17.02.2016
 26.10.2005
+18.01.2017
 02.07.1997
 29.10.2008
 29.10.2014
 
-Entrée en
-vigueur
+Entrée en vigueur
+01.03.2017
+01.03.2017
+01.01.2015
+01.01.2015
+01.03.2017
 01.01.2015
 01.01.2015
 01.01.2015
 01.04.2016
 01.04.2016
 01.01.2006
+01.03.2017
 01.01.1998
 01.01.2009
 01.01.2015
@@ -1072,21 +1072,33 @@ Modification
 Référence ROB
 
 modifié
+introduit
+modifié
+modifié
+modifié
+modifié
 abrogé
 introduit
 modifié
 introduit
 modifié
+introduit
 modifié
 modifié
 Contenu modifié
 
+17-004
+17-004
+14-100
+14-100
+17-004
 14-100
 14-100
 14-109
 16-019
 16-019
 05-129
+17-004
 97-54
 08-125
 14-100
