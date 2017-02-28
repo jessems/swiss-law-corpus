@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protokoll Nr. 2 vom 22. Juli 1972 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse (mit Tabellen)"
 lang: "de"
-version: "2015-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20150401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20150401-de-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20170301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20170301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 3. Oktober 19722
 Schweizerische. Ratifikation mitgeteilt am 21. Dezember 1972
 In Kraft getreten am 1. Januar 1973
 
-(Stand am 1. April 2015)
+(Stand am 1. März 2017)
 
 Art. 1
 
@@ -194,8 +194,6 @@ gemacht, gefroren, ausgenommen Erzeugnisse der Position 2006:
 – Kartoffeln:
 – – in Form von Mehl, Griess und Flocken
 Anderes Gemüse, anders als mit Essig oder Essigsäure zubereitet oder haltbar
-gemacht, nicht gefroren, ausgenommen Erzeugnisse der Position 2006:
-– Kartoffeln:
 
 .10
 ex .10
@@ -222,27 +220,64 @@ ex .90
 .10
 ex .10
 2005
-.20
 6
 
 4
 
 Bereinigt gemäss Art. 1 des Beschlusses Nr. 2/2006 des Gemischten Ausschusses
-Schweiz–EU vom 31. Januar 2006 (AS 2006 1163).
+Schweiz–EU vom 31. Januar 2006, in Kraft seit 1. Febr. 2006 (AS 2006 1163).
 
 Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
-
-0.632.401.2
 
 HS-Position
 Nr.
 
-Warenbeschreibung
-
 ex
-.20
 2008
 
+.20
+.20
+
+.11
+ex .11
+2101
+
+.12
+ex .12
+.20
+ex .20
+2103
+.20
+.90
+ex .90
+2104
+2105
+2106
+
+.10
+ex .10
+
+2202
+
+.90
+
+.90
+ex.90
+2208
+.90
+ex.90
+3501
+.10
+.90
+ex
+.90
+
+0.632.401.2
+
+Warenbeschreibung
+
+gemacht, nicht gefroren, ausgenommen Erzeugnisse der Position 2006:
+– Kartoffeln:
 – – in Form von Mehl, Griess und Flocken
 Früchte, Nüsse und andere geniessbare Pflanzenteile, in anderer Weise zubereitet
 oder haltbar gemacht, auch mit Zusatz von Zucker, anderen Süssmitteln oder
@@ -296,40 +331,6 @@ Casein, Caseinate und andere Caseinderivate; Caseinleime:
 – andere:
 – – andere als Caseinleime
 
-.11
-ex .11
-2101
-
-.12
-ex .12
-.20
-ex .20
-2103
-.20
-.90
-ex .90
-2104
-2105
-2106
-
-.10
-ex .10
-
-2202
-
-.90
-
-.90
-ex.90
-2208
-.90
-ex.90
-3501
-.10
-.90
-ex
-.90
-
 5
 
 0.632.401.2
@@ -380,12 +381,6 @@ Kaffee, auch geröstet oder entkoffeiniert; Kaffeeschalen und Kaffeehäutchen;
 Kaffeemittel mit beliebigem Kaffeegehalt
 Tee
 Mate
-Johannisbrot, Algen, Tange, Zuckerrüben und Zuckerrohr, frisch, gekühlt,
-gefroren oder getrocknet, auch gemahlen; Steine und Kerne von Früchten sowie
-andere pflanzliche Waren (einschliesslich nichtgerösteter Zichorienwurzeln der
-Varietät Cichorium intybus sativum) der hauptsächlich zur menschlichen
-Ernährung verwendeten Art, anderweit weder genannt noch inbegriffen:
-– Algen und Tange (ausgenommen für Futterzwecke)
 
 0503
 0505
@@ -410,16 +405,15 @@ ex .90
 0901
 0902
 0903
-1212
-
-ex .20
 
 7
 
 6
 
 Bereinigt gemäss Art. 1 des Beschlusses Nr. 2/2006 des Gemischten Ausschusses
-Schweiz–EU vom 31. Januar 2006 (AS 2006 1163).
+Schweiz–EU vom 31. Januar 2006 (AS 2006 1163) und Art. 1 Bst. a des Beschlusses
+Nr. 1/2017 des Gemischten Ausschusses Schweiz–EU vom 8. Febr. 2017, in Kraft seit
+1. März 2017 (AS 2017 2149).
 
 Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
@@ -430,8 +424,14 @@ Nr.
 
 Warenbeschreibung
 
-1302
+1212
 
+Johannisbrot, Algen, Tange, Zuckerrüben und Zuckerrohr, frisch, gekühlt,
+gefroren oder getrocknet, auch gemahlen; Steine und Kerne von Früchten sowie
+andere pflanzliche Waren (einschliesslich nichtgerösteter Zichorienwurzeln der
+Varietät Cichorium intybus sativum) der hauptsächlich zur menschlichen
+Ernährung verwendeten Art, anderweit weder genannt noch inbegriffen:
+– Algen und Tange (ausgenommen für Futterzwecke)
 Pflanzensäfte und Pflanzenauszüge; Pektinstoffe, Pektinate und Pektate; AgarAgar und andere Schleime und Verdickungsstoffe von Pflanzen, auch modifiziert
 Pflanzliche Stoffe von der hauptsächlich zum Herstellen von Korb- oder Flechtwaren verwendeten Art (z.B. Bambus, Peddig- und Stuhlrohr, Schilf, Binsen,
 Korbweiden/Flechtweiden, Raffiabast, gereinigtes, gebleichtes oder gefärbtes
@@ -472,16 +472,9 @@ Glycerin, roh; Glycerinwasser und Glycerinunterlaugen
 Pflanzenwachse (ausgenommen Triglyceride), Bienenwachs, andere Insektenwachse und Walrat, auch raffiniert oder gefärbt
 Degras; Rückstände aus der Verarbeitung von Fettstoffen oder von tierischen oder
 pflanzlichen Wachsen
-Andere Zucker, einschliesslich chemisch reine Lactose, Maltose, Glucose und
-Fructose, fest; Zuckersirupe, ohne Zusatz von Aroma- oder Farbstoffen;
-Invertzuckercreme, auch mit natürlichem Honig vermischt; Zucker und Melassen,
-karamellisiert:
-– chemisch reine Fructose
-– und anderer Zucker und Zuckersirupe mit einem Gehalt an Fructose, bezogen
-auf die Trockenmasse, von 50 GHT:
-– – chemisch reine Maltose (ausgenommen für Futterzwecke)
-Kakaomasse, auch entfettet
 
+ex .20
+1302
 1401
 
 1402
@@ -507,12 +500,6 @@ ex .00
 1520
 1521
 1522
-1702
-
-.50
-.90
-ex .90
-1803
 
 7
 
@@ -525,10 +512,17 @@ Nr.
 
 Warenbeschreibung
 
-1804
-1805
-1903
+1702
 
+Andere Zucker, einschliesslich chemisch reine Lactose, Maltose, Glucose und
+Fructose, fest; Zuckersirupe, ohne Zusatz von Aroma- oder Farbstoffen;
+Invertzuckercreme, auch mit natürlichem Honig vermischt; Zucker und Melassen,
+karamellisiert:
+– chemisch reine Fructose
+– und anderer Zucker und Zuckersirupe mit einem Gehalt an Fructose, bezogen
+auf die Trockenmasse, von 50 GHT:
+– – chemisch reine Maltose (ausgenommen für Futterzwecke)
+Kakaomasse, auch entfettet
 Kakaobutter, Kakaofett und Kakaoöl
 Kakaopulver ohne Zusatz von Zucker oder anderen Süssmitteln
 Tapiokasago und Sago aus anderen Stärken, in Form von Flocken, Graupen,
@@ -572,16 +566,14 @@ von Kaffee:
 – – Auszüge, Essenzen und Konzentrate
 – – Zubereitungen auf der Grundlage dieser Auszüge, Essenzen und Konzentrate
 oder auf der Grundlage von Kaffee:
-– – – kein Milchfett, Milcheiweiss, Zucker oder Stärke enthaltend, oder weniger
-als 1,5 GHT Milchfett, 2,5 GHT Milcheiweiss, 5 GHT Zucker oder
-5 GHT Stärke enthaltend
-– Auszüge, Essenzen und Konzentrate aus Tee oder Mate und Zubereitungen
-auf der Grundlage dieser Auszüge, Essenzen und Konzentrate oder auf
-der Grundlage von Tee oder Mate:
-– – kein Milchfett, Milcheiweiss, Zucker oder Stärke enthaltend, oder weniger
-als 1,5 GHT Milchfett, 2,5 GHT Milcheiweiss, 5 GHT Zucker oder 5 GHT
-Stärke enthaltend
 
+.50
+.90
+ex .90
+1803
+1804
+1805
+1903
 2001
 .90
 ex .90
@@ -604,9 +596,6 @@ ex .99
 
 .11
 .12
-ex .12
-.20
-ex .20
 
 8
 
@@ -614,6 +603,10 @@ Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 HS-Position
 Nr.
+
+ex .12
+.20
+ex .20
 
 .30
 2102
@@ -633,24 +626,30 @@ ex .10
 2202
 
 .10
-.90
-ex.90
+.91
+.99
+ex.99
+
 2203
 2205
 2207
 2208
 .20
 .30
-.40
-.50
-.60
-.70
-2209
 
 0.632.401.2
 
 Warenbeschreibung
 
+– – – kein Milchfett, Milcheiweiss, Zucker oder Stärke enthaltend, oder weniger
+als 1,5 GHT Milchfett, 2,5 GHT Milcheiweiss, 5 GHT Zucker oder
+5 GHT Stärke enthaltend
+– Auszüge, Essenzen und Konzentrate aus Tee oder Mate und Zubereitungen
+auf der Grundlage dieser Auszüge, Essenzen und Konzentrate oder auf
+der Grundlage von Tee oder Mate:
+– – kein Milchfett, Milcheiweiss, Zucker oder Stärke enthaltend, oder weniger
+als 1,5 GHT Milchfett, 2,5 GHT Milcheiweiss, 5 GHT Zucker oder 5 GHT
+Stärke enthaltend
 – geröstete Zichorien und andere geröstete Kaffeemittel sowie Auszüge,
 Essenzen und Konzentrate hieraus
 Hefen (lebend oder nicht lebend); andere Einzeller-Mikroorganismen, nicht
@@ -672,16 +671,18 @@ Lebensmittelzubereitungen, anderweit weder genannt noch inbegriffen:
 – – ausgenommen mit einem Gehalt von mehr als 1 GHT Milchfett, 1 GHT
 andere Fette oder mehr als 5 GHT Zucker
 Wasser, einschliesslich natürliches oder künstliches Mineralwasser und kohlensäurehaltiges Wasser, ohne Zusatz von Zucker, anderen Süssmitteln oder Aromastoffen; Eis und Schnee
-Wasser, einschliesslich Mineralwasser und kohlensäurehaltiges Wasser,
-mit Zusatz von Zucker, anderen Süssmitteln oder Aromastoffen, und andere nicht
+Wasser, einschließlich Mineralwasser und kohlensäurehaltiges Wasser, mit
+Zusatz von Zucker, anderen Süßmitteln oder Aromastoffen, und andere nicht
 alkoholhaltige Getränke, ausgenommen Frucht- und Gemüsesäfte der Position
 2009
 – Wasser, einschliesslich Mineralwasser und kohlensäurehaltiges Wasser, mit
 Zusatz von Zucker, anderen Süssmitteln oder Aromastoffen
+– alkoholfreies Bier
 – andere:
-– – ausgenommen Frucht- oder Gemüsesäfte, mit Wasser verdünnt oder
-kohlensäurehaltig und ausgenommen Milcherzeugnisse der Positionen 0401
-und 0402 enthaltend
+– – andere als Gemüse- oder Fruchtsäfte der Positionen 2002 und 2009 sowie
+Mischungen davon, kohlensäurehaltig o-der mit Wasser oder wässrigen
+Auszügen von Tee, Kräutern, Kaffee oder Mate verdünnt, und andere als
+Milcherzeugnisse der Positionen 0401 und 0402 enthaltend
 Bier aus Malz
 Wermutwein und andere Weine aus frischen Weintrauben, mit Pflanzen oder
 anderen Stoffen aromatisiert
@@ -691,23 +692,49 @@ Ethylalkohol mit einem Alkoholgehalt von weniger als 80 % vol, unvergällt;
 Branntwein, Likör und andere alkoholhaltige Getränke:
 – Branntwein aus Wein oder Traubentrester
 – Whisky
+
+9
+
+0.632.401.2
+
+HS-Position
+Nr.
+
+.40
+.50
+.60
+.70
+2209
+
+10
+
+Warenbeschreibung
+
 – Rum und Taffia
 – Gin und Genever
 – Wodka
 – Likör
 Speiseessig
 
-9
-
-0.632.401.2
-
 Zolltarife
 
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
+
+0.632.401.2
 Tabelle III8
 
 Referenzpreise der EU und der Schweiz auf dem Inlandsmarkt
 Landwirtschaftlicher
 Rohstoff
+
+Art. 4 Abs. 1 auf Art. 3 Abs. 3 auf
+Schweizer Seite
+EU-Seite angeangewendet
+wendet
+Referenzpreis auf Referenzpreis auf
+dem Inlandsmarkt dem Inlandsmarkt
+der Schweiz
+der EU
 
 Weichweizen
 Hartweizen
@@ -725,29 +752,11 @@ Pflanzliche Fette
 
 8
 
-10
-
-Art. 4 Abs. 1
-auf Schweizer
-Seite angewendet
-
-Art. 3 Abs. 3
-auf EU-Seite
-angewendet
-
 Referenzpreisdifferenz
 Schweiz/EU
 
 Referenzpreisdifferenz
 Schweiz/EU
-
-Referenzpreis auf
-dem Inlandsmarkt
-der Schweiz
-
-Referenzpreis auf
-dem Inlandsmarkt
-der EU
 
 CHF je 100 kg
 Eigengewicht
@@ -761,46 +770,46 @@ Eigengewicht
 € per 100 kg
 Eigengewicht
 
-52.35
+52.10
 –
-44.30
-–
-–
-93.05
-648.75
-430.00
-1101.55
+42.75
 –
 –
-42.05
-–
-
-22.60
-–
-19.25
+90.40
+585.00
+396.20
+1010.90
 –
 –
-44.90
-393.20
-350.70
-435.85
-–
-–
-13.35
+43.25
 –
 
-29.75
+18.37
+–
+16.35
+–
+–
+40.20
+261.37
+195.08
+368.10
+–
+–
+17.66
+–
+
+33.75
 1.20
-25.05
+26.40
 –
 –
-48.15
-255.55
-79.30
-665.70
+50.20
+323.65
+201.10
+642.80
 –
 38.00
-28.70
+25.60
 170.00
 
 0.00
@@ -817,12 +826,15 @@ Eigengewicht
 0.00
 0.00
 
-Fassung gemäss Art. 1 Bst. a des Beschlusses Nr. 1/2015 des Gemischten Ausschusses
-Schweiz–EU vom 20. März 2015, in Kraft seit 1. April 2015 (AS 2015 1173).
+Fassung gemäss Art. 1 Bst. b des Beschlusses Nr. 1/2017 des Gemischten Ausschusses
+Schweiz–EU vom 8. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 2149).
 
-Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
+11
 
 0.632.401.2
+
+Zolltarife
+
 Tabelle IV9
 
 Schweizerische Einfuhrreglung
@@ -837,8 +849,7 @@ Grundbeträge für die landwirtschaftlichen Rohstoffe, die bei der Berechnung
 der Agrarteilbeträge berücksichtigt werden:
 Landwirtschaftlicher Rohstoff
 
-auf Schweizer Seite
-angewendeter Grundbetrag
+auf Schweizer Seite angewendeter Grundbetrag
 (Art. 3 Abs. 2)
 
 auf EU-Seite
@@ -849,19 +860,19 @@ CHF je 100 kg Eigengewicht
 
 € per 100 kg Eigengewicht
 
-25.00
+27.20
 1.00
-20.90
+20.95
 –
 –
-41.00
-215.95
-67.00
-560.60
+40.90
+262.65
+163.90
+523.90
 –
-32.00
-22.35
-145.00
+30.95
+19.90
+138.55
 
 0.00
 0.00
@@ -911,24 +922,24 @@ ex 2103.9000
 ex 2202.9090
 2208.9010
 2208.9099
-
 9
 
 10
+
+12
 
 ausgenommen Mango-Chutney, flüssig
 
 Milcherzeugnisse der Positionen 0401 und 0402 enthaltend
 
 Bereinigt durch Art. 1 des Beschlusses Nr. 2/2006 des Gemischten Ausschusses
-Schweiz–EU vom 31. Jan. 2006 (AS 2006 1163), Art. 1 Bst. b der Beschlüsse Nr. 1/2011
-des Gemischten Ausschusses Schweiz–EU vom 14. Jan. 2011 (AS 2011 1217) und
-Nr. 1/2015 vom 20. März 2015, in Kraft seit 1. April 2015 (AS 2015 1173).
+Schweiz–EU vom 31. Jan. 2006 (AS 2006 1163) und Art. 1 Bst. c des Beschlusses
+Nr. 1/2017 des Gemischten Ausschusses Schweiz–EU vom 8. Febr. 2017, in Kraft seit
+1. März 2017 (AS 2017 2149).
 SR 632.10 Anhang
 
-11
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
-0.632.401.2
 d)
 
 Mit der Anwendung dieses Protokolls werden die Zölle für die in der folgenden Tabelle aufgeführten Waren in drei einheitlichen jährlichen Schritten auf
@@ -941,9 +952,7 @@ Zollposition
 
 e)
 
-12
-
-Zolltarife
+0.632.401.2
 
 Zoll ab Inkrafttreten
 
@@ -976,9 +985,11 @@ am 1. Januar 2002 verwendeten Positionen. Abweichend von Artikel 12bis
 dieses Abkommens haben Änderungen, die gegebenenfalls an der Tarifnomenklatur vorgenommen werden, keinen Einfluss auf die Bestimmungen
 dieser Tabelle.
 
+13
+
 0.632.401.2
 
-Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
+Zolltarife
 
 Anlage zu Tabelle IV
 
@@ -1072,7 +1083,7 @@ mit einem Fettgehalt von
 39 GHT oder mehr, aber
 weniger als 75 GHT
 
-13
+14
 
 6
 
@@ -1088,7 +1099,7 @@ Fette
 
 0.632.401.2
 
-Zolltarife
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 Schweizerische Anmerkungen
 Zollposition
@@ -1177,7 +1188,7 @@ mit einem Milchfettgehalt von mehr als
 
 40
 
-14
+15
 
 6
 
@@ -1187,7 +1198,7 @@ mit einem Milchfettgehalt von mehr als
 
 0.632.401.2
 
-Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
+Zolltarife
 
 Schweizerische Anmerkungen
 Zollposition
@@ -1282,7 +1293,7 @@ mit einem Milchfettgehalt von mehr als
 
 1704.1010
 
-15
+16
 
 16
 
@@ -1290,7 +1301,7 @@ mit einem Milchfettgehalt von mehr als
 
 0.632.401.2
 
-Zolltarife
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 Schweizerische Anmerkungen
 Zollposition
@@ -1405,7 +1416,7 @@ kg Rohstoff je 100 kg Eigengewicht des Enderzeugnisses
 
 1806.2011
 
-16
+17
 
 105
 
@@ -1413,7 +1424,7 @@ kg Rohstoff je 100 kg Eigengewicht des Enderzeugnisses
 
 0.632.401.2
 
-Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
+Zolltarife
 
 Schweizerische Anmerkungen
 Zollposition
@@ -1546,7 +1557,7 @@ höchstens 15 GHT
 ex
 1806.2097
 
-17
+18
 
 mit einem Fettgehalt
 von mehr als 20 GHT
@@ -1557,7 +1568,7 @@ von mehr als 20 GHT
 
 0.632.401.2
 
-Zolltarife
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 Schweizerische Anmerkungen
 Zollposition
@@ -1693,11 +1704,11 @@ höchstens 8 GHT
 
 6
 
-18
+19
 
 0.632.401.2
 
-Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
+Zolltarife
 
 Schweizerische Anmerkungen
 Zollposition
@@ -1825,13 +1836,13 @@ mit einem Milchfettgehalt von mehr als
 
 4
 
-19
+20
 
 20
 
 0.632.401.2
 
-Zolltarife
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 Schweizerische Anmerkungen
 Zollposition
@@ -1982,11 +1993,11 @@ mit einem Milchfettgehalt von mehr als
 
 5
 
-20
+21
 
 0.632.401.2
 
-Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
+Zolltarife
 
 Schweizerische Anmerkungen
 Zollposition
@@ -2125,13 +2136,13 @@ mit einem Milchfettgehalt von mehr als
 
 5
 
-21
+22
 
 20
 
 0.632.401.2
 
-Zolltarife
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 Schweizerische Anmerkungen
 Zollposition
@@ -2258,7 +2269,7 @@ kg Rohstoff je 100 kg Eigengewicht des Enderzeugnisses
 
 1901.9047
 
-22
+23
 
 10
 
@@ -2282,7 +2293,7 @@ kg Rohstoff je 100 kg Eigengewicht des Enderzeugnisses
 
 0.632.401.2
 
-Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
+Zolltarife
 
 Schweizerische Anmerkungen
 Zollposition
@@ -2400,7 +2411,7 @@ Sonstige
 
 1902.2000
 
-23
+24
 
 20
 
@@ -2432,7 +2443,7 @@ Sonstige
 
 0.632.401.2
 
-Zolltarife
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 Schweizerische Anmerkungen
 Zollposition
@@ -2513,7 +2524,7 @@ ex
 
 1905.1020
 
-24
+25
 
 20
 
@@ -2553,7 +2564,7 @@ mit einem Milchfettgehalt von mehr als
 
 0.632.401.2
 
-Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
+Zolltarife
 
 Schweizerische Anmerkungen
 Zollposition
@@ -2676,11 +2687,11 @@ mit einem Milchfettgehalt von mehr als
 
 20
 
-25
+26
 
 0.632.401.2
 
-Zolltarife
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 Schweizerische Anmerkungen
 Zollposition
@@ -2794,7 +2805,7 @@ mit einem Milchfettgehalt von mehr als
 1905.9029
 1905.9031
 
-26
+27
 
 16
 
@@ -2808,7 +2819,7 @@ mit einem Milchfettgehalt von mehr als
 
 0.632.401.2
 
-Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
+Zolltarife
 
 Schweizerische Anmerkungen
 Zollposition
@@ -2923,7 +2934,7 @@ ex
 in Form von Mehl,
 Griess und Flocken
 
-27
+28
 
 35
 10
@@ -2955,7 +2966,7 @@ ex
 
 0.632.401.2
 
-Zolltarife
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 Schweizerische Anmerkungen
 Zollposition
@@ -3064,11 +3075,11 @@ mehr Stärke
 
 10
 
-28
+29
 
 0.632.401.2
 
-Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
+Zolltarife
 
 Schweizerische Anmerkungen
 Zollposition
@@ -3129,7 +3140,7 @@ mehr Stärke
 ex
 2105.0000
 
-29
+30
 
 5
 kein Milchfett enthaltend
@@ -3150,7 +3161,7 @@ Fett von höchstens
 
 0.632.401.2
 
-Zolltarife
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 Schweizerische Anmerkungen
 Zollposition
@@ -3249,11 +3260,11 @@ mit einem Milchfettgehalt von mehr als
 
 20
 
-30
+31
 
 0.632.401.2
 
-Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
+Zolltarife
 
 Schweizerische Anmerkungen
 Zollposition
@@ -3370,11 +3381,11 @@ mit einem Milchfettgehalt von mehr als
 
 50
 
-31
+32
 
 0.632.401.2
 
-Zolltarife
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 Schweizerische Anmerkungen
 Zollposition
@@ -3487,7 +3498,7 @@ mit einem Milchfettgehalt von mehr als
 40 GHT bis höchstens
 60 GHT
 
-32
+33
 
 20
 
@@ -3495,7 +3506,7 @@ mit einem Milchfettgehalt von mehr als
 
 0.632.401.2
 
-Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
+Zolltarife
 
 Schweizerische Anmerkungen
 Zollposition
@@ -3597,7 +3608,7 @@ bis höchstens 10 GHT
 ex
 3501.1010
 
-33
+34
 
 70
 
@@ -3609,7 +3620,7 @@ ausgenommen Caseinleime
 
 0.632.401.2
 
-Zolltarife
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
 
 Schweizerische Anmerkungen
 Zollposition
@@ -3649,7 +3660,7 @@ ausgenommen Caseinleime
 
 301
 
-34
+35
 
 Zucker
 
@@ -3659,9 +3670,8 @@ Kartoffeln, pflanzliche
 frisch
 Fette
 
-Zolltarife
-
 0.632.401.2
+Zolltarife
 Anlage zu Protokoll Nr. 2
 
 Besondere Bestimmungen über Verwaltungszusammenarbeit
@@ -3700,21 +3710,20 @@ ein Verstoss gegen die Verwaltungszusammenarbeit und/oder Unregelmässigkeiten o
 den Sachverhalt und die objektiven Informationen und nimmt unter Berücksichtigung sämtlicher sachdienlicher Informationen und objektiver Feststellungen im Gemischten Ausschuss Beratungen auf, um zu einer für beide
 Vertragsparteien annehmbaren Lösung zu gelangen.
 
-35
-
-0.632.401.2
-
-Zolltarife
-
 b)
 
 Haben die Vertragsparteien im Gemischten Ausschuss entsprechende Beratungen aufgenommen, ohne innerhalb von drei Monaten nach der Meldung
+36
+
+Bestimmte landwirtschaftliche Verarbeitungserzeugnisse. Prot. Nr. 2
+
+0.632.401.2
+
 zu einer Einigung über eine annehmbare Lösung zu gelangen, so kann die
 betroffene Vertragspartei die Gewährung der Präferenzbehandlung für
 das(die) jeweilige(n) Erzeugnis(se) zeitweilig aussetzen. Der Gemischte
 Ausschuss wird unverzüglich von der zeitweiligen Aussetzung in Kenntnis
 gesetzt.
-
 c)
 
 Die gemäss dieser Anlage vorgenommene zeitweilige Aussetzung einer Präferenzbehandlung wird auf das für den Schutz der finanziellen Interessen der
@@ -3730,4 +3739,10 @@ eine Mitteilung an Einführer veröffentlichen. Darin sollten Einführer darübe
 Verstoss gegen die Verwaltungszusammenarbeit und/oder Unregelmässigkeiten oder
 Betrug festgestellt wurden.
 
-36
+37
+
+0.632.401.2
+
+38
+
+Zolltarife
