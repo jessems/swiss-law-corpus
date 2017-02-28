@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "892b"
 title: "Kantonale Asylverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/57870/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/57877/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10951"
 format: "pdf"
 ---
 
 Nr. 892b
 Kantonale Asylverordnung
-vom 24. November 2015 (Stand 1. Januar 2017)
+vom 24. November 2015 (Stand 1. März 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die Artikel 27, 28 und 80–82a des Asylgesetzes vom 26. Juni 1998 1, die Artikel 85 und 86 des Bundesgesetzes über die Ausländerinnen und Ausländer vom 16. Dezember 20052 sowie auf die §§ 53 Absatz 4, 54 Absatz 4 und 55 Absatz 2 des Sozialhilfegesetzes vom 16. März 20153,
@@ -102,7 +102,8 @@ neuer Asylzentren ist die Standortgemeinde vorgängig in geeigneter Weise anzuh�
 Als individuelle Unterkünfte gelten Zimmer, Wohnungen und Wohnpavillons.
 
 SR 142.31. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SR 142.20. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+SR 142.20. Der Titel des Gesetzes lautet seit dem 1. Januar 2019 «Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration (AIG)». Auf dieses Gesetz wird im Folgenden nicht
+mehr hingewiesen.
 
 Nr. 892b
 
@@ -167,16 +168,16 @@ Betrag pro Person und tatsächlichen Anwesenheitstag
 9 Personen
 für jede weitere Person
 
-Fr. 11.50
-Fr. 11.–
-Fr. 9.65
-Fr. 8.50
-Fr. 7.80
-Fr. 7.35
-Fr. 7.–
-Fr. 6.75
-Fr. 6.55
-Fr. 5.–
+Fr. 11.-- *
+Fr. 10.50 *
+Fr. 9.25 *
+Fr. 8.15 *
+Fr. 7.45 *
+Fr. 7.05 *
+Fr. 6.70 *
+Fr. 6.45 *
+Fr. 6.25 *
+Fr. 4.80 *
 
 In diesen Ansätzen sind die Kosten für das Einkleiden, die Bettwäsche, das Hygieneset,
 das Essgeschirr sowie die Transportkosten nicht enthalten. Für diese Aufwandpositionen
@@ -199,16 +200,16 @@ Betrag pro Person und Tag
 9 Personen
 für jede weitere Person
 
-Fr. 14.–
-Fr. 13.–
-Fr. 11.90
-Fr. 10.60
-Fr. 9.80
-Fr. 9.30
-Fr. 9.–
-Fr. 8.70
-Fr. 8.50
-Fr. 6.80
+Fr. 13.50 *
+Fr. 12.55 *
+Fr. 11.45 *
+Fr. 10.20 *
+Fr. 9.45 *
+Fr. 8.95 *
+Fr. 8.70 *
+Fr. 8.40 *
+Fr. 8.20 *
+Fr. 6.55 *
 
 § 8
 
@@ -299,7 +300,8 @@ Für die Ablehnung, die Kürzung oder den Entzug von Sozialhilfeleistungen gilt 
 § 14
 
 Kostenersatzpflicht des Kantons
-Ist die Gemeinde gemäss § 53 Absatz 6 des Sozialhilfegesetzes für den Vollzug der Sozialhilfe für vorläufig aufgenommene Personen zuständig, ersetzt der Kanton ihr die
+Ist die Gemeinde gemäss § 53 Absatz 6 des Sozialhilfegesetzes für den Vollzug der
+Sozialhilfe für vorläufig aufgenommene Personen zuständig, ersetzt der Kanton ihr die
 Kosten der wirtschaftlichen Sozialhilfe für diejenigen Personen einer Unterstützungseinheit, die sich noch nicht zehn Jahre in der Schweiz aufhalten, anteilsmässig nach betroffenen Personen.
 1
 
@@ -349,9 +351,9 @@ nach den Bestimmungen des Sozialhilfegesetzes.
 § 17
 
 Kostenersatzpflicht des Kantons
-Ist die Gemeinde gemäss § 54 Absatz 6 des Sozialhilfegesetzes für den Vollzug der Sozialhilfe für Flüchtlinge zuständig, ersetzt der Kanton ihr die Kosten der wirtschaftlichen
-Sozialhilfe für diejenigen Personen einer Unterstützungseinheit, die sich noch nicht zehn
-Jahre in der Schweiz aufhalten, anteilsmässig nach betroffenen Personen.
+Ist die Gemeinde gemäss § 54 Absatz 6 des Sozialhilfegesetzes für den Vollzug der
+Sozialhilfe für Flüchtlinge zuständig, ersetzt der Kanton ihr die Kosten der wirtschaftlichen Sozialhilfe für diejenigen Personen einer Unterstützungseinheit, die sich noch nicht
+zehn Jahre in der Schweiz aufhalten, anteilsmässig nach betroffenen Personen.
 1
 
 2
@@ -366,8 +368,8 @@ Nothilfe gemäss § 55 des Sozialhilfegesetzes erhalten
 a.
 Personen mit einem rechtskräftigen Wegweisungsentscheid, denen eine Ausreisefrist angesetzt worden ist (Art. 82 Abs. 1 AsylG),
 b.
-Personen gemäss Absatz 1a und Asylsuchende während der Dauer eines ausser-ordentlichen Rechtsmittelverfahrens oder eines Asylverfahrens nach Artikel
-111c AsylG,
+Personen gemäss Absatz 1a und Asylsuchende während der Dauer eines ausserordentlichen Rechtsmittelverfahrens oder eines Asylverfahrens nach Artikel 111c
+AsylG,
 sofern sie sich gestützt auf das Asylgesetz in der Schweiz aufhalten, ihren Unterhalt
 nicht aus eigenen Mitteln bestreiten können und nicht Dritte aufgrund einer gesetzlichen
 oder vertraglichen Verpflichtung für sie aufkommen müssen (Art. 81 AsylG).
@@ -538,7 +540,8 @@ der dort lebenden Ausländerinnen und Ausländer angemessen zu berücksichtigen.
 § 26
 
 Abweichende Vereinbarungen
-Das Gesundheits- und Sozialdepartement kann mit Einwohnergemeinden Verein-barungen treffen, worin sich diese verpflichten, mehr Asylsuchende, Schutzbedürftige, vorläufig aufgenommene Personen und Flüchtlinge aufzunehmen, als nach dem Verteilschlüssel gemäss § 25 Absätze 1 und 2 vorgeschrieben ist.
+Das Gesundheits- und Sozialdepartement kann mit Einwohnergemeinden Vereinbarungen treffen, worin sich diese verpflichten, mehr Asylsuchende, Schutzbedürftige,
+vorläufig aufgenommene Personen und Flüchtlinge aufzunehmen, als nach dem Verteilschlüssel gemäss § 25 Absätze 1 und 2 vorgeschrieben ist.
 1
 
 § 27
@@ -641,44 +644,510 @@ Nr. 892b
 Element
 Erlass
 § 2 Abs. 1
+§ 7 Abs. 2, Tabelle, "1
+Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "2
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "3
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "4
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "5
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "6
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "7
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "8
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "9
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "für
+jede weitere Person" /
+"Betrag pro Person und
+tatsächlichen Anwesenheitstag"
+§ 7 Abs. 3, Tabelle, "1
+Person" / "Betrag pro Person und Tag"
+§ 7 Abs. 3, Tabelle, "2
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "3
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "4
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "5
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "6
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "7
+Personen" / "Betrag pro
+Person und Tag"
 
 Beschlussdatum
 24.11.2015
 30.08.2016
+20.12.2016
 
 Inkrafttreten
 01.01.2016
 01.01.2017
+01.03.2017
 
 Änderung
 Erstfassung
+geändert
 geändert
 
 Fundstelle G
 G 2015 285
 G 2016-38
+G 2016-72
+
+20.12.2016
+
+01.03.2017
+
+geändert
+
+G 2016-72
+
+20.12.2016
+
+01.03.2017
+
+geändert
+
+G 2016-72
+
+20.12.2016
+
+01.03.2017
+
+geändert
+
+G 2016-72
+
+20.12.2016
+
+01.03.2017
+
+geändert
+
+G 2016-72
+
+20.12.2016
+
+01.03.2017
+
+geändert
+
+G 2016-72
+
+20.12.2016
+
+01.03.2017
+
+geändert
+
+G 2016-72
+
+20.12.2016
+
+01.03.2017
+
+geändert
+
+G 2016-72
+
+20.12.2016
+
+01.03.2017
+
+geändert
+
+G 2016-72
+
+20.12.2016
+
+01.03.2017
+
+geändert
+
+G 2016-72
+
+20.12.2016
+
+01.03.2017
+
+geändert
+
+G 2016-72
+
+20.12.2016
+
+01.03.2017
+
+geändert
+
+G 2016-72
+
+20.12.2016
+
+01.03.2017
+
+geändert
+
+G 2016-72
+
+20.12.2016
+
+01.03.2017
+
+geändert
+
+G 2016-72
+
+20.12.2016
+
+01.03.2017
+
+geändert
+
+G 2016-72
+
+20.12.2016
+
+01.03.2017
+
+geändert
+
+G 2016-72
+
+20.12.2016
+
+01.03.2017
+
+geändert
+
+G 2016-72
 
 14
+Element
+§ 7 Abs. 3, Tabelle, "8
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "9
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "für
+jede weitere Person" /
+"Betrag pro Person und
+Tag"
 
 Nr. 892b
+Beschlussdatum
+20.12.2016
+
+Inkrafttreten
+01.03.2017
+
+Änderung
+geändert
+
+Fundstelle G
+G 2016-72
+
+20.12.2016
+
+01.03.2017
+
+geändert
+
+G 2016-72
+
+20.12.2016
+
+01.03.2017
+
+geändert
+
+G 2016-72
+
+Nr. 892b
+
+15
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 24.11.2015
 30.08.2016
+20.12.2016
 
 Inkrafttreten
 01.01.2016
 01.01.2017
+01.03.2017
+
+20.12.2016
+
+01.03.2017
+
+20.12.2016
+
+01.03.2017
+
+20.12.2016
+
+01.03.2017
+
+20.12.2016
+
+01.03.2017
+
+20.12.2016
+
+01.03.2017
+
+20.12.2016
+
+01.03.2017
+
+20.12.2016
+
+01.03.2017
+
+20.12.2016
+
+01.03.2017
+
+20.12.2016
+
+01.03.2017
+
+20.12.2016
+
+01.03.2017
+
+20.12.2016
+
+01.03.2017
+
+20.12.2016
+
+01.03.2017
+
+20.12.2016
+
+01.03.2017
+
+20.12.2016
+
+01.03.2017
+
+20.12.2016
+
+01.03.2017
+
+20.12.2016
+
+01.03.2017
 
 Element
 Erlass
 § 2 Abs. 1
+§ 7 Abs. 2, Tabelle, "1
+Person" / "Betrag pro Person und tatsächlichen Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "2
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "3
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "4
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "5
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "6
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "7
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "8
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "9
+Personen" / "Betrag pro
+Person und tatsächlichen
+Anwesenheitstag"
+§ 7 Abs. 2, Tabelle, "für
+jede weitere Person" /
+"Betrag pro Person und
+tatsächlichen Anwesenheitstag"
+§ 7 Abs. 3, Tabelle, "1
+Person" / "Betrag pro Person und Tag"
+§ 7 Abs. 3, Tabelle, "2
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "3
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "4
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "5
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "6
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "7
+Personen" / "Betrag pro
+Person und Tag"
 
 Änderung
 Erstfassung
+geändert
 geändert
 
 Fundstelle G
 G 2015 285
 G 2016-38
+G 2016-72
+
+geändert
+
+G 2016-72
+
+geändert
+
+G 2016-72
+
+geändert
+
+G 2016-72
+
+geändert
+
+G 2016-72
+
+geändert
+
+G 2016-72
+
+geändert
+
+G 2016-72
+
+geändert
+
+G 2016-72
+
+geändert
+
+G 2016-72
+
+geändert
+
+G 2016-72
+
+geändert
+
+G 2016-72
+
+geändert
+
+G 2016-72
+
+geändert
+
+G 2016-72
+
+geändert
+
+G 2016-72
+
+geändert
+
+G 2016-72
+
+geändert
+
+G 2016-72
+
+geändert
+
+G 2016-72
+
+16
+
+Nr. 892b
+
+Beschlussdatum
+20.12.2016
+
+Inkrafttreten
+01.03.2017
+
+20.12.2016
+
+01.03.2017
+
+20.12.2016
+
+01.03.2017
+
+Element
+§ 7 Abs. 3, Tabelle, "8
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "9
+Personen" / "Betrag pro
+Person und Tag"
+§ 7 Abs. 3, Tabelle, "für
+jede weitere Person" /
+"Betrag pro Person und
+Tag"
+
+Änderung
+geändert
+
+Fundstelle G
+G 2016-72
+
+geändert
+
+G 2016-72
+
+geändert
+
+G 2016-72
