@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.51"
 title: "Reglement für die Aufnahme in die kantonalen Informatikmittelschulen an Handelsmittelschulen"
 lang: "de"
-version: "2014-08-18"
-source: "https://www.lexfind.ch/tolv/131244/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/131247/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23336"
 format: "pdf"
 ---
@@ -33,7 +33,15 @@ Sekundarstufe besuchen.6
 die das 18. Altersjahr nach dem 1. Mai des Eintrittsjahres vollenden.9
 2 In Ausnahmefällen entscheidet die Schulleitung über die Zulassung.
 
-1. 10. 14 - 86
+B. Aufnahme9
+1. Eignungstest
+§ 5.9
+
+1. 4. 17 - 96
+
+1
+
+Kandidatinnen und Kandidaten legen einen Eignungstest ab.
 
 1
 
@@ -41,10 +49,9 @@ die das 18. Altersjahr nach dem 1. Mai des Eintrittsjahres vollenden.9
 
 Aufnahmereglement Informatikmittelschulen
 
-B. Aufnahme9
-1. Eignungstest
-§ 5.9 1 Kandidatinnen und Kandidaten legen einen Eignungstest ab.
-2 Die Schulleitung legt fest,
+2
+
+Die Schulleitung legt fest,
 a. welchen Eignungstest die Kandidatinnen und Kandidaten ablegen
 und
 b. bis wann die Auswertung des Eignungstests einzureichen ist.
@@ -77,11 +84,20 @@ Prüfungsfächer
 
 § 11. Die Prüfungsfächer der Aufnahmeprüfung sind Deutsch,
 Französisch und Mathematik.
+§ 12.11 1 Die schriftliche Prüfung findet verteilt auf zwei Tage statt.
+2 Geprüft werden:
 
+Schriftliche
 Prüfung
 
-§ 12.6 1 Die Prüfung wird schriftlich verteilt auf zwei Tage durchgeführt. Sie umfasst folgende Teile:
+Fach
+
 Deutsch:
+
+Prüfungsteile
+
+Dauer
+
 Verfassen eines Textes
 90 Minuten
 Textverständnis und
@@ -95,6 +111,8 @@ Mathematik:
 Arithmetik/Algebra
 und Geometrie
 90 Minuten
+3 Die Prüfungsaufgaben und die Bewertungsrichtlinien werden
+durch Fachkommissionen erstellt, die aus Mittelschul- und Sekundarlehrpersonen zusammengesetzt sind. Die Leistung wird von Mittelschullehrpersonen bewertet, Sekundarlehrpersonen wirken als Expertinnen und Experten mit.
 
 2
 
@@ -102,16 +120,18 @@ Aufnahmereglement Informatikmittelschulen
 
 413.250.51
 
-2 Die Prüfungsaufgaben und die Bewertungsrichtlinien werden
-durch Fachkommissionen erstellt, die aus Mittelschul- und Sekundarlehrpersonen zusammengesetzt sind. Die Leistung wird von Mittelschullehrpersonen bewertet, Sekundarlehrpersonen wirken als Expertinnen und Experten mit.
-
-§ 13.6 1 Die Noten der einzelnen Prüfungsteile gemäss § 12 Abs. 1 Prüfungsnoten
-werden in ganzen, halben oder Viertelnoten ausgedrückt.
-2 Die Note der Prüfung setzt sich aus den Noten der drei Prüfungsteile zusammen mit folgender Gewichtung: Mathematik 40%, Deutsch
-40%, Französisch 20%. Sie wird in zwei Dezimalstellen ausgedrückt.
-Zur Ermittlung der Note im Fach Deutsch haben die Noten für den
-verfassten Text sowie für Textverständnis und Sprachbetrachtung je
-hälftiges Gewicht. Die Note im Fach Deutsch wird in zwei Dezimalstellen ausgedrückt.
+§ 13.11 1 Die Noten der schriftlichen Prüfungsteile werden in Vier- Prüfungsnoten
+telnoten ausgedrückt.
+2 Zur Ermittlung der Note der schriftlichen Prüfung im Fach Deutsch
+haben die Noten der Prüfungsteile je hälftiges Gewicht. Die Note im
+Fach Deutsch wird in zwei Dezimalstellen ausgedrückt.
+3 Die Note der schriftlichen Prüfung setzt sich aus den Noten der
+Prüfungsfächer zusammen mit folgender Gewichtung:
+a. Deutsch
+40%,
+b. Französisch 20%,
+c. Mathematik 40%.
+4 Sie wird in zwei Dezimalstellen ausgedrückt.
 § 14.7
 § 15.
 § 16.7
@@ -133,7 +153,7 @@ ihrer angestammten Schulabteilung repetieren könnten.
 § 12 ablegen, wenn ein prüfungsfreier Übertritt infrage gestellt ist. § 4
 bleibt vorbehalten.
 
-1. 10. 14 - 86
+1. 4. 17 - 96
 
 3
 
@@ -199,8 +219,10 @@ Kraft seit 18. August 2014.
 Kraft seit 18. August 2014.
 10 Aufgehoben durch RRB vom 20. August 2014 (OS 69, 364; ABl 2014-08-29).
 In Kraft seit 18. August 2014.
+11 Fassung gemäss RRB vom 15. November 2016 (OS 72, 27; ABl 2016-11-25).
+In Kraft seit 1. März 2017.
 5
 
-1. 10. 14 - 86
+1. 4. 17 - 96
 
 5
