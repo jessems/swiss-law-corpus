@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/174239/fr"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/174240/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31310"
 format: "pdf"
 ---
@@ -28,7 +28,8 @@ Art. 1 (17) Champ d’application
 1 La présente loi s’applique :
 a) aux membres du personnel administratif, technique et manuel de l’administration cantonale; (25)
 b) aux fonctionnaires de police, sous réserve des dispositions particulières de la loi sur la police, du 9 septembre 2014; (24)
-c) aux fonctionnaires de la prison, sous réserve des dispositions particulières de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984;
+c) au personnel pénitentiaire des établissements pénitentiaires, sous réserve des dispositions particulières de la loi sur l’organisation des établissements et le statut du personnel
+pénitentiaires, du 3 novembre 2016;(28)
 d) aux membres du personnel du pouvoir judiciaire;
 e) au personnel des établissements publics médicaux, sous réserve des dispositions particulières applicables au personnel médical énoncées dans les règlements des services
 médicaux adoptés par les établissements publics médicaux;
@@ -89,8 +90,8 @@ Est un agent spécialisé le membre du personnel engagé en cette qualité, en r
 durée limitée.
 Art. 9 Personnel en formation
 1 Est un apprenti le membre du personnel engagé en cette qualité pour acquérir une formation professionnelle définie dans un règlement fédéral ou cantonal d’apprentissage.
-2 Est un stagiaire le membre du personnel engagé en cette qualité pour, notamment, acquérir ou compléter une formation professionnelle.
 
+2 Est un stagiaire le membre du personnel engagé en cette qualité pour, notamment, acquérir ou compléter une formation professionnelle.
 Art. 9A (4) Secret de fonction
 1 Les membres du personnel de la fonction publique sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la
 mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(18), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui.
@@ -170,8 +171,8 @@ Art. 17 Autorité compétente
 personnel de l’Etat pour les membres du personnel n’ayant pas la qualité de fonctionnaire.(12)
 6 Le conseil d’administration peut autoriser la sous-délégation de cette compétence en faveur des services de l’établissement pour les membres du personnel n’ayant pas la qualité de
 fonctionnaire.(12)
-Art. 18 Non-licenciement d’une femme enceinte
 
+Art. 18 Non-licenciement d’une femme enceinte
 1 Une femme enceinte ne peut pas être licenciée pendant la grossesse et au cours des 16 semaines qui suivent l’accouchement, période portée à 20 semaines en cas d’allaitement.
 2 Les cas de licenciement avec effet immédiat sont réservés.
 Art. 19 Non-licenciement pour fait syndical
@@ -250,8 +251,8 @@ l'intéressé.(12)
 3 La suspension provisoire peut entraîner la suppression de toute prestation à la charge de l’Etat ou de l’établissement.
 4 A l’issue de l’enquête administrative, il est veillé à ce que l’intéressé ne subisse aucun préjudice réel autre que celui qui découle de la décision finale. Une décision de révocation avec
 effet immédiat peut cependant agir rétroactivement au jour de l'ouverture de l'enquête administrative.(9)
-Art. 29 Coordination avec d’autres procédures administrative, civile et pénale
 
+Art. 29 Coordination avec d’autres procédures administrative, civile et pénale
 1 Lorsque les faits reprochés à un membre du personnel relèvent également d’une autre autorité disciplinaire administrative, celle-ci est saisie préalablement.
 2 Lorsque les faits reprochés à un membre du personnel peuvent faire l’objet d’une sanction civile ou pénale, l’autorité disciplinaire administrative applique, dans les meilleurs délais, les
 dispositions des articles 16, 21 et 27, sans préjudice de la décision de l’autorité judiciaire civile ou pénale saisie.
@@ -375,6 +376,8 @@ n.t. : intitulé de la loi, 2A phr. 1, 6/2, 10, 15/1, 16, 17/1, 23/1, 23/5, 26, 
 17.09.2015
 27. n. : 31/4; n.t. : 31/2, 31/3; a. : 30/3
 16.10.2015
+28. n.t. : 1/1c
+03.11.2016
 
 01.01.2000
 16.08.2001
@@ -407,3 +410,4 @@ Modifications :
 21.03.2015
 01.01.2016
 19.12.2015
+01.03.2017
