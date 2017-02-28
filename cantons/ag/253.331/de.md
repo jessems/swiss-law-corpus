@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "253.331"
 title: "Verordnung über die Organisation der Justizvollzugsanstalt Lenzburg"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.331/versions/1298/show_as_json"
+version: "2017-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.331/versions/2365/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/124"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Organisation der Justizvollzugsanstalt Lenzburg \*
 
-Vom 21.01.2004 (Stand 01.01.2011)
+Vom 21.01.2004 (Stand 01.03.2017)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -131,7 +131,7 @@ beschliesst:
 
 ###### § 9 6. Übrige Angestellte
 
-<sup>1</sup> Die übrigen Angestellten erfüllen die Aufgaben und Funktionen gemäss dem für ihre Stelle geltenden Pflichtenheft.
+<sup>1</sup> Die übrigen Angestellten erfüllen die Aufgaben und Funktionen gemäss ihrer Stellenbeschreibung, allenfalls ergänzt mit einem Pflichtenheft. \*
 
 ###### § 10 7. Gemeinsame Bestimmungen
 
@@ -302,6 +302,7 @@ Pfirter
 | 23.06.2010 | 01.01.2011 | § 13 Abs. 3 | geändert | 2010/5-12 |
 | 23.06.2010 | 01.01.2011 | § 14 Abs. 1 | geändert | 2010/5-12 |
 | 23.06.2010 | 01.01.2011 | § 14 Abs. 2 | geändert | 2010/5-12 |
+| 21.12.2016 | 01.03.2017 | § 9 Abs. 1 | geändert | 2017/1-10 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -350,6 +351,7 @@ Pfirter
 | § 8 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 8 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 8 Abs. 3 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 9 Abs. 1 | 21.12.2016 | 01.03.2017 | geändert | 2017/1-10 |
 | § 10 Abs. 4 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 11 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 367 |
 | § 11 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
