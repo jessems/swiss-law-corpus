@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "51"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/53264/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/53266/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10011"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 51
 Gesetz
 über das öffentlich-rechtliche Arbeitsverhältnis
 (Personalgesetz, PG)
-vom 26. Juni 2001 (Stand 1. August 2016)
+vom 26. Juni 2001 (Stand 1. März 2017)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 19. September 2000 1,
@@ -805,6 +805,27 @@ Die oberste Verwaltungsbehörde des Gemeinwesens kann das Streikrecht für besti
 der Schutz der Gesundheit und des Eigentums der Bevölkerung.
 1
 
+§ 46a *
+
+Meldungen und Anzeigen
+Bezeichnet das Gemeinwesen eine besondere Stelle, haben die Angestellten das Recht,
+dieser bei hinreichendem Verdacht Missstände, wie Verstösse gegen Gesetze oder Verordnungen, oder andere Unregelmässigkeiten sowie Mängel und Risiken zu melden, die
+sie in Ausübung ihrer Tätigkeit festgestellt haben.
+1
+
+Nr. 51
+
+15
+
+2
+
+Die Angestellten haben das Recht zur Strafanzeige bei den Strafverfolgungsbehörden,
+wenn sie bei ihrer Tätigkeit von einem Vergehen oder Verbrechen Kenntnis erhalten haben, das sie aufgrund hinreichender Verdachtsgründe einem oder einer anderen Angestellten zuschreiben und das nach den Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 19376 von Amtes wegen zu verfolgen ist.
+3
+
+Angestellte, die Meldung oder Anzeige gemäss den Absätzen 1 und 2 erstatten, dürfen
+im Arbeitsverhältnis weder direkt noch indirekt benachteiligt werden.
+
 § 47
 
 Ferien, Urlaub, Mutterschaft, öffentliche Dienstleistungen,
@@ -820,10 +841,6 @@ den Anspruch der Mitarbeiterinnen auf besoldeten Urlaub vor und nach der Geburt 
 d.
 die Rechte und Pflichten sowie den Anspruch auf Lohnzahlung bei Krankheit und
 Unfall, bei öffentlichen Dienstleistungen und bei humanitären Einsätzen.
-
-Nr. 51
-
-15
 
 § 48
 1
@@ -855,6 +872,14 @@ Die Angestellten erhalten auf Verlangen ein Zwischenzeugnis.
 Auf Verlangen der Angestellten hat sich das Zeugnis auf Angaben über die Art und die
 Dauer des Arbeitsverhältnisses zu beschränken.
 
+6
+
+SR 311.0
+
+16
+
+Nr. 51
+
 7 Pflichten
 § 50
 
@@ -885,10 +910,6 @@ Die Angestellten sind verpflichtet, einander bei der Erfüllung ihrer dienstlich
 Erfordern es die dienstlichen Bedürfnisse, können den Angestellten zumutbare Arbeiten, die nicht zu ihrem eigentlichen Aufgabenkreis gehören, vorübergehend übertragen
 werden.
 
-16
-
-Nr. 51
-
 § 52
 
 Geheimhaltungspflicht
@@ -903,6 +924,9 @@ Diese Verpflichtung bleibt nach Beendigung des Arbeitsverhältnisses bestehen.
 
 Die Entbindung von der Geheimhaltungspflicht durch die zuständige Behörde bleibt
 vorbehalten.
+4
+
+Für Meldungen und Anzeigen gemäss § 46a bedarf es keiner Entbindung von der Geheimhaltungspflicht. *
 
 § 53
 
@@ -914,6 +938,10 @@ bewilligen.
 2
 
 Der Regierungsrat regelt das Nähere.
+
+Nr. 51
+
+17
 
 § 54
 
@@ -942,16 +970,13 @@ Die Angestellten können verpflichtet werden, sich einer vertrauensärztlichen U
 8.1 Arbeitszeit und Weiterbildung
 § 57
 1
-2
 
 Arbeitszeit
 Der Regierungsrat setzt die Sollarbeitszeit fest.
 
+2
+
 Er regelt die Arbeitszeit. Er erlässt Bestimmungen über Arbeitszeitformen und Teilzeitarbeit und berücksichtigt dabei die Vereinbarkeit von Familien- und Erwerbsarbeit.
-
-Nr. 51
-
-17
 
 § 58
 
@@ -960,12 +985,21 @@ Die oberste Verwaltungsbehörde des Gemeinwesens fördert die berufliche Entwick
 und die Weiterbildung der Angestellten.
 1
 
-8.2 Dienststelle Personal6
+8.2 Dienststelle Personal7
 § 59
 1
 
+7
+
 Aufgaben
 Die Dienststelle Personal betreut als Stabsstelle das Personalwesen des Kantons.
+Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und
+der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli
+2007 (G 2007 33), wurde die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt.
+
+18
+
+Nr. 51
 
 2
 
@@ -1012,16 +1046,6 @@ Personen und das Festlegen von Zielvereinbarungen.
 
 Vorbehalten bleiben abweichende Bestimmungen für die Lehrpersonen und die Fachpersonen der schulischen Dienste.
 
-6
-
-Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und
-der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli
-2007 (G 2007 33), wurde die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt.
-
-18
-
-Nr. 51
-
 8.4 Mitsprache der Personalorganisationen
 und einzelner Angestellter
 § 61
@@ -1036,6 +1060,11 @@ das Nähere.
 
 Die Personalorganisationen werden über geplante Änderungen des Personalrechts
 rechtzeitig informiert. Sie können dazu Stellung nehmen.
+
+Nr. 51
+
+19
+
 3
 
 Die Personalorganisationen werden über wichtige allgemeine betriebliche und berufliche Angelegenheiten informiert. Die einzelnen Angestellten werden über betriebliche
@@ -1068,19 +1097,8 @@ eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und mit Si
 Luzern,
 b.
 eine selbständige, registrierte Vorsorgeeinrichtung im Sinn des Bundesgesetzes
-über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) 7.
-1
-
-7
-
-SR 831.40
-
-Nr. 51
-
-19
-
+über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) 8.
 2
-
 Die Luzerner Pensionskasse versichert die Angestellten des Kantons und seiner rechtsfähigen Anstalten und Körperschaften sowie die Lehrpersonen und Fachpersonen der
 schulischen Dienste der luzernischen Gemeinden im Sinn der beruflichen Vorsorge gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod.
 Es gelten folgende Abweichungen:
@@ -1093,9 +1111,20 @@ versichern.
 Der Vorstand
 a.
 ist das oberste Organ der Kasse und übt die Gesamtleitung aus,
+1
+
+8
+
+SR 831.40
+
+20
+
+Nr. 51
+
 b.
-erlässt die reglementarischen Kassenbestimmungen,
 c.
+
+erlässt die reglementarischen Kassenbestimmungen,
 besteht aus zwölf Mitgliedern, von denen sechs als Arbeitnehmervertretung von
 der Mitgliederversammlung und sechs als Arbeitgebervertretung durch den Regierungsrat für je eine Amtsdauer gewählt werden,
 d.
@@ -1131,14 +1160,10 @@ um den Koordinationsabzug.
 Der Koordinationsabzug erfolgt unter Berücksichtigung des Beschäftigungsgrades der
 versicherten Angestellten.
 
-20
-
-Nr. 51
-
 § 64
 
 Versicherung gegen Unfall und Berufskrankheiten
-Die Angestellten sind nach den Vorschriften des Bundesgesetzes über die Unfallversicherung (UVG)8 gegen Berufs- und Nichtberufsunfälle sowie gegen Berufskrankheiten
+Die Angestellten sind nach den Vorschriften des Bundesgesetzes über die Unfallversicherung (UVG)9 gegen Berufs- und Nichtberufsunfälle sowie gegen Berufskrankheiten
 versichert.
 1
 
@@ -1150,12 +1175,20 @@ Die Prämien der Versicherung gegen Berufsunfälle und Berufskrankheiten gehen z
 Die oberste Verwaltungsbehörde des Gemeinwesens bestimmt, wer die Prämien für die
 Nichtberufsunfallversicherung trägt.
 
+9
+
+SR 832.20
+
+Nr. 51
+
+21
+
 9 Verfahren, Zuständigkeit, Rechtsschutz
 9.1 Verfahren
 § 65
 
 Grundsatz
-Auf Verfahren, die durch personalrechtliche Entscheide zu erledigen sind, ist das Gesetz über die Verwaltungsrechtspflege 9 anzuwenden.
+Auf Verfahren, die durch personalrechtliche Entscheide zu erledigen sind, ist das Gesetz über die Verwaltungsrechtspflege 10 anzuwenden.
 1
 
 2
@@ -1176,29 +1209,26 @@ unterstellten Gerichte und Organisationseinheiten selber vornehmen,
 c.
 die oberste Verwaltungsbehörde eines Gemeinwesens für ihre Angestellten und für
 die Angestellten ihrer öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften,
-1
-
-8
-9
-
-SR 832.20
-SRL Nr. 40. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
-
-Nr. 51
-d. *
-
-21
-die Schulleitung für die Lehrpersonen, die Fachpersonen der schulischen Dienste
+d. * die Schulleitung für die Lehrpersonen, die Fachpersonen der schulischen Dienste
 und der Tagesstrukturen an den öffentlichen Schulen der Gemeinden; die Bildungskommission oder der Gemeinderat für die Schulleitung der öffentlichen
 Schulen der Gemeinden; die Schulkommissionen beziehungsweise andere vom
 Regierungsrat bezeichnete Organe für die Lehrpersonen der öffentlichen Schulen
 des Kantons.
+1
 
 § 67
 
 Zuständige Behörde für die übrigen personalrechtlichen Entscheide
 Die gemäss § 66 zuständige Behörde ist auch für die übrigen personalrechtlichen Entscheide zuständig.
 1
+
+10
+
+SRL Nr. 40. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+
+22
+
+Nr. 51
 
 2
 
@@ -1237,10 +1267,6 @@ Die Einleitung des Verfahrens vor der Schlichtungsstelle unterbricht allfällige
 
 Der Regierungsrat regelt das Nähere.
 
-22
-
-Nr. 51
-
 § 70 *
 
 Beschwerde gegen personalrechtliche Entscheide
@@ -1251,6 +1277,10 @@ werden. Das Kantonsgericht prüft auch das Ermessen.
 2
 
 Andere personalrechtliche Entscheide können beim Regierungsrat mit Verwaltungsbeschwerde angefochten werden. Der Beschwerdeentscheid ist mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht anfechtbar.
+
+Nr. 51
+
+23
 
 § 71 *
 
@@ -1296,15 +1326,15 @@ die Hälfte ermässigt.
 
 Vorbehalten bleiben Fälle mutwilliger Beschwerdeführung.
 
-Nr. 51
-
-23
-
 § 75
 
 Klage
-Im Klageverfahren beurteilt das Kantonsgericht Vermögensansprüche aus öffentlich-rechtlichen Arbeitsverhältnissen sowie Streitsachen aus öffentlichen Arbeitsverhältnissen, die mit öffentlich-rechtlichem Vertrag begründet worden sind.
+Im Klageverfahren beurteilt das Kantonsgericht Vermögensansprüche aus öffentlichrechtlichen Arbeitsverhältnissen sowie Streitsachen aus öffentlichen Arbeitsverhältnissen, die mit öffentlich-rechtlichem Vertrag begründet worden sind.
 1
+
+24
+
+Nr. 51
 
 10 Übergangs- und Schlussbestimmungen
 § 76
@@ -1313,41 +1343,46 @@ Aufhebung bisherigen Rechts
 Aufgehoben werden:
 a.
 Gesetz über das öffentlich-rechtliche Dienstverhältnis (Personalgesetz) vom
-13. September 198810,
+13. September 198811,
 b.
 die §§ 67 Absatz 1, 67a–70, 72–77, 80–82, 84–94, 96–98, 126 Absatz 1 Ziffer 4
-und 146 Absatz 1d des Erziehungsgesetzes vom 28. Oktober 195311.
+und 146 Absatz 1d des Erziehungsgesetzes vom 28. Oktober 195312.
 1
 
 § 77
 
 Änderung von Erlassen
 
-Folgende Erlasse werden gemäss Anhang12 geändert:
+Folgende Erlasse werden gemäss Anhang13 geändert:
 a.
-Stimmrechtsgesetz vom 25. Oktober 198813,
+Stimmrechtsgesetz vom 25. Oktober 198814,
 b.
-Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 199514,
+Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 199515,
 c.
-Haftungsgesetz vom 13. September 198815,
+Haftungsgesetz vom 13. September 198816,
 d.
-Gesetz über die Verwaltungsrechtspflege vom 3. Juli 197216,
+Gesetz über die Verwaltungsrechtspflege vom 3. Juli 197217,
 e.
 Gesetz über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden
-(Behördengesetz) vom 17. November 197017,
+(Behördengesetz) vom 17. November 197018,
 f.
-Besoldungsordnung für das Staatspersonal vom 29. November 198818,
+Besoldungsordnung für das Staatspersonal vom 29. November 198819,
 g.
-Gemeindegesetz vom 9. Oktober 196219,
+Gemeindegesetz vom 9. Oktober 196220,
 h.
-Grundbuch-Gesetz vom 14. Juli 193020,
+Grundbuch-Gesetz vom 14. Juli 193021,
+i.
+Gesetz über die öffentlichen Beurkundungen (Beurkundungsgesetz) vom 18. September 197322,
+k.
+Gesetz über die Gerichtsorganisation vom 28. Januar 191323,
+l.
+Gesetz über die Schlichtungsstelle nach dem eidgenössischen Gleichstellungsgesetz vom 29. Juni 199824,
 1
 
-10
 11
 12
-
 13
+
 14
 15
 16
@@ -1355,6 +1390,10 @@ Grundbuch-Gesetz vom 14. Juli 193020,
 18
 19
 20
+21
+22
+23
+24
 
 K 1988 1257 und G 1988 163 (SRL Nr. 51)
 SRL Nr. 400
@@ -1369,25 +1408,20 @@ SRL Nr. 50
 SRL Nr. 73
 SRL Nr. 150
 SRL Nr. 225
-
-24
+SRL Nr. 255
+SRL Nr. 260
+SRL Nr. 278
 
 Nr. 51
 
-i.
-
-Gesetz über die öffentlichen Beurkundungen (Beurkundungsgesetz) vom 18. September 197321,
-Gesetz über die Gerichtsorganisation vom 28. Januar 191322,
-Gesetz über die Schlichtungsstelle nach dem eidgenössischen Gleichstellungsgesetz vom 29. Juni 199823,
-Erziehungsgesetz vom 28. Oktober 195324,
-Gesetz über den Feuerschutz vom 5. November 195725,
-Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 7. September 199226,
+25
+Erziehungsgesetz vom 28. Oktober 195325,
+Gesetz über den Feuerschutz vom 5. November 195726,
+Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 7. September 199227,
 Gesetz über die Einführung des Bundesgesetzes über die Invalidenversicherung
-vom 7. September 199227,
-Sozialhilfegesetz vom 24. Oktober 198928.
+vom 7. September 199228,
+Sozialhilfegesetz vom 24. Oktober 198929.
 
-k.
-l.
 m.
 n.
 o.
@@ -1427,38 +1461,32 @@ Der Regierungsrat erlässt die Vollzugsbestimmungen, soweit nicht andere Behörd
 zuständig erklärt sind.
 1
 
-21
-22
-23
-24
+2
+
+Insoweit und solange neue Vollzugsverordnungen und Reglemente nicht erlassen sind,
+gelten die bisherigen Vorschriften weiter, sofern sie diesem Gesetz nicht widersprechen.
+
 25
 26
 27
 28
+29
 
-SRL Nr. 255
-SRL Nr. 260
-SRL Nr. 278
 SRL Nr. 400
 SRL Nr. 740
 SRL Nr. 880
 SRL Nr. 882
 SRL Nr. 892
 
+26
+
 Nr. 51
-
-25
-
-2
-
-Insoweit und solange neue Vollzugsverordnungen und Reglemente nicht erlassen sind,
-gelten die bisherigen Vorschriften weiter, sofern sie diesem Gesetz nicht widersprechen.
 
 § 81a *
 
 Übergangsbestimmung der Änderung vom 9. September 2013
 Die §§ 65–67 und 70–72c der Verordnung über die Luzerner Pensionskasse vom
-11. Mai 199929 sind in den reglementarischen Kassenbestimmungen der Luzerner Pensionskasse solange unverändert weiterzuführen, wie Versicherte der Luzerner Pensionskasse noch Ansprüche daraus ableiten können.
+11. Mai 199930 sind in den reglementarischen Kassenbestimmungen der Luzerner Pensionskasse solange unverändert weiterzuführen, wie Versicherte der Luzerner Pensionskasse noch Ansprüche daraus ableiten können.
 1
 
 2
@@ -1482,16 +1510,16 @@ Inkrafttreten
 
 1
 
-Der Regierungsrat bestimmt das Inkrafttreten. 30
+Der Regierungsrat bestimmt das Inkrafttreten. 31
 
 2
 
-Das Gesetz unterliegt dem fakultativen Referendum. 31
+Das Gesetz unterliegt dem fakultativen Referendum. 32
 
-29
 30
-
 31
+
+32
 
 SRL Nr. 131
 Der Regierungsrat setzte das Gesetz mit Beschluss vom 24. September 2002 in Kraft, und zwar für
@@ -1500,9 +1528,9 @@ Bildungswesen) auf den 1. Januar 2003, für die Lehrpersonen der höheren Fachsc
 und Fachpersonen der schulischen Dienste auf den 1. August 2003 (K 2002 2587).
 Die Referendumsfrist lief am 29. August 2001 unbenützt ab (K 2001 2239).
 
-26
-
 Nr. 51
+
+27
 
 Änderungstabelle - nach Paragraf
 Element
@@ -1521,6 +1549,8 @@ Erlass
 § 35
 § 36
 § 42
+§ 46a
+§ 52 Abs. 4
 § 63
 § 63a
 § 63b
@@ -1550,6 +1580,8 @@ Beschlussdatum
 01.12.2014
 12.09.2011
 11.03.2013
+07.11.2016
+07.11.2016
 09.09.2013
 09.09.2013
 09.09.2013
@@ -1579,6 +1611,8 @@ Inkrafttreten
 01.07.2015
 01.01.2012
 01.01.2014
+01.03.2017
+01.03.2017
 01.01.2014
 01.01.2014
 01.01.2014
@@ -1608,6 +1642,8 @@ aufgehoben
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -1637,6 +1673,8 @@ G 2011 281
 G 2015 52
 G 2011 281
 G 2013 223
+G 2017-001
+G 2017-001
 G 2013 582
 G 2013 582
 G 2013 582
@@ -1650,9 +1688,9 @@ G 2012 189
 G 2013 582
 G 2015 52
 
-Nr. 51
+28
 
-27
+Nr. 51
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1683,6 +1721,8 @@ Beschlussdatum
 16.03.2015
 14.03.2016
 02.05.2016
+07.11.2016
+07.11.2016
 
 Inkrafttreten
 01.01.2003
@@ -1712,6 +1752,8 @@ Inkrafttreten
 01.06.2015
 01.08.2016
 01.08.2016
+01.03.2017
+01.03.2017
 
 Element
 Erlass
@@ -1741,6 +1783,8 @@ Erlass
 § 23 Abs. 2
 § 66 Abs. 1, d.
 § 22 Abs. 3
+§ 46a
+§ 52 Abs. 4
 
 Änderung
 Erstfassung
@@ -1770,6 +1814,8 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 
 Fundstelle G
 K 2001 1707 | G 2002 305
@@ -1799,3 +1845,5 @@ G 2015 52
 G 2015 161
 G 2016 73
 G 2016 117
+G 2017-001
+G 2017-001
