@@ -3,16 +3,16 @@ jurisdiction: "ZH"
 number: "177.111"
 title: "Vollzugsverordnung zum Personalgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://zh.odat.ch/cc/177.111-095.html"
+version: "2017-03-01"
+source: "https://zh.odat.ch/cc/177.111-096.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21707"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Vollzugsverordnung zum Personalgesetz
+Vollzugsverordnung zum Personalgesetz (VVO)[^1]
 
-(vom 19. Mai 1999)[^1]
+(vom 19. Mai 1999)[^2]
 
 Der Regierungsrat beschliesst:
 
@@ -20,12 +20,12 @@ Der Regierungsrat beschliesst:
 
 ###### § 1 Geltungsbereich, Begriffe
 
-<sup>1</sup> Die Verordnung gilt auch für die Lehrverhältnisse des Staates gemäss der Bundesgesetzgebung über die Berufsbildung[^2] sowie für die Lehrverhältnisse der Berufe der Gesundheitspflege.
+<sup>1</sup> Die Verordnung gilt auch für die Lehrverhältnisse des Kantons[^1] gemäss der Bundesgesetzgebung über die Berufsbildung[^3] sowie für die Lehrverhältnisse der Berufe der Gesundheitspflege.
 
 <sup>2</sup> Es werden bezeichnet
 
 - a. als Amt: Ämter, Abteilungen und Betriebe, die einer Direktion des Regierungsrates oder der Staatskanzlei unmittelbar unterstellt sind,
-- b. [^3] als Gerichte: die dem Obergericht angegliederten Gerichte, die Bezirksgerichte, das Baurekursgericht und das Steuerrekursgericht,
+- b. [^4] als Gerichte: die dem Obergericht angegliederten Gerichte, die Bezirksgerichte, das Baurekursgericht und das Steuerrekursgericht,
 - c. als Betriebsangestellte: Angestellte des medizinisch-technischen, handwerklichen, land- und forstwirtschaftlichen, Ökonomie-, Aufseher- und Hausdienstbereiches.
 
 ###### § 2 Stellenbeschreibungen
@@ -34,7 +34,7 @@ Der Regierungsrat beschliesst:
 
 <sup>2</sup> Die Stellenbeschreibungen werden regelmässig sowie bei einer Änderung des Aufgabengebietes überprüft. Das Personalamt erlässt Richtlinien über den Inhalt und die Gestaltung der Stellenbeschreibungen.
 
-<sup>3</sup> Das Obergericht und das Verwaltungsgericht erlassen für ihre Bereiche entsprechende Richtlinien.[^3]
+<sup>3</sup> Das Obergericht und das Verwaltungsgericht erlassen für ihre Bereiche entsprechende Richtlinien.[^4]
 
 # II. Arbeitsverhältnis
 
@@ -71,7 +71,7 @@ Der Regierungsrat beschliesst:
 
 <sup>1</sup> Die Direktionen gewährleisten gegenüber der Finanzdirektion den Überblick über die Stellenpläne und deren Auslastung.
 
-<sup>2</sup> Die Direktionen bearbeiten die Stellenpläne mittels des zentralen EDV-Programms oder auf dezentralen Personalinformationssystemen. Sie können diese Aufgabe an ihre Ämter delegieren.
+<sup>2</sup> Die Direktionen bearbeiten die Stellenpläne mittels des zentralen Personalmanagement- und Lohnadministrationssystems oder mittels dezentralen Personalmanagementsystemen. Sie können diese Aufgabe an ihre Ämter delegieren.[^1]
 
 <sup>3</sup> Das Personalamt erlässt Weisungen zur Gestaltung und Bearbeitung der Stellenpläne.
 
@@ -79,7 +79,7 @@ Der Regierungsrat beschliesst:
 
 <sup>1</sup> Stellen bis Lohnklasse 23 werden von der zur Festsetzung des Stellenplans zuständigen Instanz eingereiht.
 
-<sup>2</sup> Die Einreihung ist gemäss §§ 8–10 Personalverordnung[^4] zu begründen und mit den zu ihrer Überprüfung notwendigen Unterlagen, insbesondere der Stellenbeschreibung, zu dokumentieren. Das Personalamt berät und unterstützt die zuständigen Instanzen.
+<sup>2</sup> Die Einreihung ist gemäss §§ 8–10 Personalverordnung[^5] zu begründen und mit den zu ihrer Überprüfung notwendigen Unterlagen, insbesondere der Stellenbeschreibung, zu dokumentieren. Das Personalamt berät und unterstützt die zuständigen Instanzen.
 
 <sup>3</sup> Einreihungen ab Lohnklasse 17 und solche, die durch den Einreihungsplan und die Richtpositionsumschreibungen nicht eindeutig bestimmt sind, sowie Klassenrahmen und Zweifelsfälle sind dem Personalamt vorgängig zur Begutachtung vorzulegen.
 
@@ -101,37 +101,43 @@ Die obersten kantonalen Gerichte regeln die Zuständigkeiten zur Festsetzung, Ä
 
 ## B. Begründung und Dauer
 
-###### § 11 Ausschreibung
+###### § 11[^1] Öffentliche Ausschreibung
 
-<sup>1</sup> Die öffentliche Ausschreibung von offenen Stellen erfolgt in der Regel im Amtsblatt.
+<sup>1</sup> Zuständig für die öffentliche Ausschreibung ist die Anstellungsbehörde oder die von ihr bezeichnete Stelle.
 
-<sup>2</sup> Zuständig zur Ausschreibung ist die Anstellungsbehörde oder die von ihr bezeichnete Stelle.
+<sup>2</sup> Die Ausschreibung erfolgt in weiblicher und in männlicher oder in geschlechtsneutraler Form. Sie enthält gegebenenfalls Hinweise auf die Eignung der Stelle für Teilzeitbeschäftigung und für den beruflichen Wiedereinstieg.
 
-<sup>3</sup> Die Ausschreibung erfolgt in weiblicher und in männlicher oder in geschlechtsneutraler Form. Sie enthält gegebenenfalls Hinweise auf die Eignung der Stelle für Teilzeitbeschäftigung und für den beruflichen Wiedereinstieg.
-
-<sup>4</sup> Die Ausschreibung kann insbesondere unterbleiben
+<sup>3</sup> Die Ausschreibung kann insbesondere unterbleiben
 
 - a. wenn die Stelle durch Beförderung oder Versetzung innerhalb der Verwaltung oder der Rechtspflege oder auf dem Wege der Berufung besetzt wird,
 - b. in Bereichen, in denen die öffentliche Ausschreibung aufgrund der erfahrungsgemäss grossen Fluktuation oder des fehlenden Stellenmarktes einen unverhältnismässigen Aufwand bedeuten würde.
 
-###### § 12[^5] Anstellungsbehörde
+###### § 11a[^6] Bewerbungsverfahren
+
+<sup>1</sup> Bewerbungsunterlagen können physisch oder über kantonale Rekrutierungsplattformen verlangt werden.
+
+<sup>2</sup> Referenzen, Leumundsberichte, Sicherheitsüberprüfungen und andere Eignungsabklärungen werden nur mit Einwilligung der Bewerbenden eingeholt oder durchgeführt.
+
+<sup>3</sup> Nach Abschluss des Bewerbungsverfahrens werden die Bewerbungsunterlagen zurückgegeben oder vernichtet. Erfolgt eine Anstellung, werden die Bewerbungsunterlagen ins Personaldossier übertragen. Erfolgt keine Anstellung, können die Unterlagen mit Zustimmung der betroffenen Person länger aufbewahrt werden.
+
+###### § 12[^7] Anstellungsbehörde
 
 <sup>1</sup> Die Direktionen sind zuständig für:
 
 - a. die Anstellung und Festsetzung des Lohnes,
 - b. die Änderung des Beschäftigungsgrades,
 - c. die Versetzung,
-- d. die Gewährung von Zulagen gemäss §§ 25, 26 Abs. 1 und 3 und 27 Personalverordnung[^4],
-- e. [^6] die Individuelle Lohnerhöhung und die Rückstufung,
+- d. die Gewährung von Zulagen gemäss §§ 25, 26 Abs. 1 und 3 und 27 Personalverordnung[^5],
+- e. [^8] die Individuelle Lohnerhöhung und die Rückstufung,
 - f. die Entlassung aus dem Arbeitsverhältnis.
 
-<sup>2</sup> Der Regierungsrat ist zuständig für die Anstellung und Entlassung, die Festsetzung des Lohnes und die Versetzung der Angestellten ab Lohnklasse 24, die einem Mitglied des Regierungsrates oder der Staatsschreiberin bzw. dem Staatsschreiber direkt unterstellt sind. Die Direktion ist zuständig für Änderungen des Beschäftigungsgrades, Individuelle Lohnerhöhungen, Rückstufungen und die Gewährung von Zulagen. Für die Staatsschreiberin oder den Staatsschreiber kommen die Befugnisse der Direktion der Präsidentin oder dem Präsidenten des Regierungsrates zu.[^6]
+<sup>2</sup> Der Regierungsrat ist zuständig für die Anstellung und Entlassung, die Festsetzung des Lohnes und die Versetzung der Angestellten ab Lohnklasse 24, die einem Mitglied des Regierungsrates oder der Staatsschreiberin bzw. dem Staatsschreiber direkt unterstellt sind. Die Direktion ist zuständig für Änderungen des Beschäftigungsgrades, Individuelle Lohnerhöhungen, Rückstufungen und die Gewährung von Zulagen. Für die Staatsschreiberin oder den Staatsschreiber kommen die Befugnisse der Direktion der Präsidentin oder dem Präsidenten des Regierungsrates zu.[^8]
 
 <sup>3</sup> Für die Anstellung und Entlassung, die Festsetzung des Lohnes und die Versetzung von Chefärztinnen und Chefärzten ist die Gesundheitsdirektion zuständig.
 
 <sup>4</sup> Die Direktionen können ihre Zuständigkeiten gemäss Abs. 1 und 3 ganz oder teilweise an ihre Ämter und Betriebe delegieren.
 
-<sup>5</sup> Für die Gewährung von Zulagen gemäss §§ 26 Abs. 1 und 27 Personalverordnung[^4] ist das Einvernehmen mit dem Personalamt erforderlich.
+<sup>5</sup> Für die Gewährung von Zulagen gemäss §§ 26 Abs. 1 und 27 Personalverordnung[^5] ist das Einvernehmen mit dem Personalamt erforderlich.
 
 ###### § 13 Anstellung, Beginn des Arbeitsverhältnisses
 
@@ -143,7 +149,7 @@ Die obersten kantonalen Gerichte regeln die Zuständigkeiten zur Festsetzung, Ä
 
 <sup>1</sup> Zur Berechnung der Dienstjahre wird für alle Angestellten ungeachtet der Zahl der Anstellungen ein fiktives Eintrittsdatum festgesetzt. Dieses entspricht dem Zeitpunkt des Beginns der ersten, für die Berechnung der Dienstjahre zu berücksichtigenden Tätigkeit.
 
-<sup>2</sup> Das fiktive Eintrittsdatum wird bei einem Wiedereintritt in den Staatsdienst angepasst, ebenso bei einmaligen oder mehrfachen unbezahlten Urlauben, deren Dauer insgesamt sechs Monate oder 132 Arbeitstage übersteigen, wobei nur die diese Dauer übersteigende Zeit zu berücksichtigen ist.
+<sup>2</sup> Das fiktive Eintrittsdatum wird bei einem Wiedereintritt in den Dienst des Kantons[^1] angepasst, ebenso bei einmaligen oder mehrfachen unbezahlten Urlauben, deren Dauer insgesamt sechs Monate oder 132 Arbeitstage übersteigen, wobei nur die diese Dauer übersteigende Zeit zu berücksichtigen ist.
 
 <sup>3</sup> Das fiktive Eintrittsdatum wird durch die Anstellungsbehörde festgelegt und angepasst. Für Angestellte mit gleichzeitig mehreren Arbeitsverhältnissen ist diejenige Behörde zuständig, bei der die erste Anstellung erfolgt ist.
 
@@ -157,19 +163,17 @@ Die obersten kantonalen Gerichte regeln die Zuständigkeiten zur Festsetzung, Ä
 
 <sup>3</sup> Die Freistellung ist schriftlich zu verfügen oder zu vereinbaren.
 
-###### § 16 Sachlich zureichender Grund bei Kündigung durch den Staat
+###### § 16[^1] Sachlich zureichender Grund bei Kündigung durch den Kanton
 
 <sup>1</sup> Ein sachlich zureichender Grund besteht namentlich, wenn
 
 - a. mangelhafte Leistungen oder unbefriedigendes Verhalten vorliegen,
 - b. die Stelle aus organisatorischen oder wirtschaftlichen Gründen aufgehoben wird und eine andere, zumutbare Stelle nicht angeboten werden kann oder abgelehnt wird,
-- c. [^5] die oder der Angestellte aus gesundheitlichen Gründen während langer Zeit wiederholt oder dauernd an der Erfüllung der Aufgaben verhindert ist. Die Lohnfortzahlung gemäss § 99 Abs. 2 und 3 sowie § 108 Abs. 1 darf durch die Kündigung grundsätzlich nicht verkürzt werden.
+- c. [^7] die oder der Angestellte aus gesundheitlichen Gründen während langer Zeit wiederholt oder dauernd an der Erfüllung der Aufgaben verhindert ist. Die Lohnfortzahlung gemäss § 99 Abs. 2 und 3 sowie § 108 Abs. 1 darf durch die Kündigung grundsätzlich nicht verkürzt werden.
 
-<sup>2</sup> Vorbehalten bleiben die Bestimmungen der Statuten der Versicherungskasse für das Staatspersonal[^7] über die Entlassung altershalber.
+<sup>2</sup> Kein sachlich zureichender Grund liegt insbesondere vor, wenn die Kündigung ausschliesslich als Folge einer Neubesetzung der Anstellungs- oder Aufsichtsbehörde erfolgt.
 
-<sup>3</sup> Kein sachlich zureichender Grund liegt insbesondere vor, wenn die Kündigung ausschliesslich als Folge einer Neubesetzung der Anstellungs- oder Aufsichtsbehörde erfolgt.
-
-###### § 16a[^8] Restrukturierung, Stellenabbau, unverschuldete Entlassung – a. Geltungsbereich
+###### § 16a[^9] Restrukturierung, Stellenabbau, unverschuldete Entlassung – a. Geltungsbereich
 
 <sup>1</sup> Für Restrukturierungen und Stellenabbau gemäss § 16 Abs. 1 lit. b gelten die §§ 16 b–17.
 
@@ -177,13 +181,13 @@ Die obersten kantonalen Gerichte regeln die Zuständigkeiten zur Festsetzung, Ä
 
 <sup>3</sup> Bezieht eine Institution Staatsbeiträge, gelten die Kosten für einen Sozialplan, der in Übereinstimmung mit den vorliegenden Regelungen ergeht, als ordentliche Personalkosten.
 
-###### § 16b[^8] b. Vermeiden von Entlassungen
+###### § 16b[^9] b. Vermeiden von Entlassungen
 
 <sup>1</sup> Beschliesst der Kanton eine Restrukturierung oder einen Stellenabbau, prüft er alle Massnahmen zur Vermeidung von Kündigungen, insbesondere die Vermittlung von Arbeitsstellen, Versetzungen, Pensenreduktionen oder besondere Arbeitszeitmodelle.
 
-<sup>2</sup> Angestellte, die von einer Restrukturierung oder einem Stellenabbau betroffen sind, haben bei der Neubesetzung anderer staatlicher Stellen Vorrang, sofern sie mindestens gleich qualifiziert sind wie externe Bewerberinnen oder Bewerber. Die Direktionen und die obersten kantonalen Gerichte informieren über freie Stellen.[^3]
+<sup>2</sup> Angestellte, die von einer Restrukturierung oder einem Stellenabbau betroffen sind, haben bei der Neubesetzung anderer kantonaler[^1] Stellen Vorrang, sofern sie mindestens gleich qualifiziert sind wie externe Bewerberinnen oder Bewerber. Die Direktionen und die obersten kantonalen Gerichte informieren über freie Stellen.[^4]
 
-###### § 16c[^8] c. Information
+###### § 16c[^9] c. Information
 
 <sup>1</sup> Beschliesst der Kanton eine Restrukturierung oder einen Stellenabbau, informiert er die betroffenen Angestellten frühzeitig darüber und über die geplanten Massnahmen zu ihren Gunsten.
 
@@ -191,13 +195,13 @@ Die obersten kantonalen Gerichte regeln die Zuständigkeiten zur Festsetzung, Ä
 
 <sup>3</sup> Ist ein Sozialplan erforderlich, informiert er in der Regel gleichzeitig die Sozialpartner.
 
-###### § 16d[^8] d. Sozialplan
+###### § 16d[^9] d. Sozialplan
 
 <sup>1</sup> Führt eine Restrukturierung oder ein Stellenabbau bei mindestens fünf Angestellten zur Kündigung oder zu einer Weiterbeschäftigung unter schlechteren Bedingungen, erarbeitet die Direktion oder das oberste kantonale Gericht einen Sozialplan. Die Personalverbände werden beigezogen. Das Personalamt leistet Unterstützung.
 
-<sup>2</sup> Beabsichtigt der Kanton eine Massenentlassung im Sinne von Art. 335 d OR[^9], darf er Kündigungen erst aussprechen, nachdem die Sozialpartner Gelegenheit hatten, Vorschläge im Sinne von Art. 335 f Abs. 2 OR[^9] zu unterbreiten. Für die Stellungnahme der Sozialpartner gilt in der Regel eine Frist von 20 Tagen.
+<sup>2</sup> Beabsichtigt der Kanton eine Massenentlassung im Sinne von Art. 335 d OR[^10], darf er Kündigungen erst aussprechen, nachdem die Sozialpartner Gelegenheit hatten, Vorschläge im Sinne von Art. 335 f Abs. 2 OR[^10] zu unterbreiten. Für die Stellungnahme der Sozialpartner gilt in der Regel eine Frist von 20 Tagen.
 
-###### § 16e[^8] e. Begleitangebote
+###### § 16e[^9] e. Begleitangebote
 
 <sup>1</sup> Der Kanton stellt ein Beratungsangebot zur Verfügung, um Angestellten, die von einer Restrukturierung oder einem Stellenabbau betroffen sind, baldmöglichst eine neue Stelle zu vermitteln.
 
@@ -205,13 +209,13 @@ Die obersten kantonalen Gerichte regeln die Zuständigkeiten zur Festsetzung, Ä
 
 <sup>3</sup> Soweit die Kosten für Massnahmen nach Abs. 2 über Fr. 5000 liegen, werden sie zur Hälfte von der Abfindung abgezogen. In Härtefällen kann von dieser Regelung abgewichen werden.
 
-###### § 16f[^8] f. Härtefälle
+###### § 16f[^9] f. Härtefälle
 
 Geraten Mitarbeitende durch eine Entlassung in eine Notlage, die durch die Leistungen gemäss den übrigen Bestimmungen dieser Verordnung nicht genügend aufgefangen wird, kann die Direktion im Einvernehmen mit dem Personalamt besondere Regelungen treffen.
 
-###### § 16g[^8] g. Höhe der Abfindung
+###### § 16g[^9] g. Höhe der Abfindung
 
-<sup>1</sup> Die Abfindung nach § 26 des Personalgesetzes[^10] und § 7 der Personalverordnung[^4] wird in Monatslöhnen berechnet. Als Monatslohn gilt ein Zwölftel des zuletzt bezahlten Jahres-Bruttolohnes zuzüglich ständiger Zulagen mit Lohncharakter.
+<sup>1</sup> Die Abfindung nach § 26 des Personalgesetzes[^11] und § 7 der Personalverordnung[^5] wird in Monatslöhnen berechnet. Als Monatslohn gilt ein Zwölftel des zuletzt bezahlten Jahres-Bruttolohnes zuzüglich ständiger Zulagen mit Lohncharakter.
 
 <sup>2</sup> Die Abfindung wird innerhalb des folgenden Rahmens anhand der persönlichen Verhältnisse festgesetzt:
 
@@ -225,7 +229,7 @@ Geraten Mitarbeitende durch eine Entlassung in eine Notlage, die durch die Leist
 
 <sup>3</sup> Berücksichtigt werden im Rahmen der persönlichen Verhältnisse insbesondere Unterstützungspflichten der Angestellten, ihre Arbeitsmarktchancen, ihre finanziellen Verhältnisse und die Umstände des Stellenverlusts.
 
-###### § 17[^5] h. Verfahren; Kürzung
+###### § 17[^7] h. Verfahren; Kürzung
 
 <sup>1</sup> Die Abfindung wird festgesetzt durch:
 
@@ -241,11 +245,11 @@ Geraten Mitarbeitende durch eine Entlassung in eine Notlage, die durch die Leist
 
 <sup>5</sup> Unterlässt die oder der Angestellte die Information der verfügenden Stelle, so erkundigt sich diese nach Ablauf der Abfindungsdauer nach dem erzielten Einkommen und verfügt die Rückforderung.
 
-###### § 18[^5] Kündigung im Zusammenhang mit der Leistung oder dem Verhalten
+###### § 18[^7] Kündigung im Zusammenhang mit der Leistung oder dem Verhalten
 
-<sup>1</sup> Wird eine Kündigung aufgrund mangelnder Leistung oder unbefriedigenden Verhaltens in Aussicht genommen, ist dies der oder dem Angestellten im Rahmen einer Mitarbeiterbeurteilung zu eröffnen. In Ausnahmefällen kann an ihre Stelle ein gleichwertiges Verfahren gemäss § 19 Abs. 2 PG[^10] treten. Die Bewährungsfrist beträgt ab dem zweiten Dienstjahr in der Regel drei bis sechs Monate; sie wird schriftlich angesetzt.
+<sup>1</sup> Wird eine Kündigung aufgrund mangelnder Leistung oder unbefriedigenden Verhaltens in Aussicht genommen, ist dies der oder dem Angestellten im Rahmen einer Mitarbeiterbeurteilung zu eröffnen. In Ausnahmefällen kann an ihre Stelle ein gleichwertiges Verfahren gemäss § 19 Abs. 2 PG[^11] treten. Die Bewährungsfrist beträgt ab dem zweiten Dienstjahr in der Regel drei bis sechs Monate; sie wird schriftlich angesetzt.
 
-<sup>2</sup> Nach Ablauf der Bewährungsfrist wird eine Mitarbeiterbeurteilung durchgeführt. In Ausnahmefällen kann an ihre Stelle ein gleichwertiges Verfahren gemäss § 19 Abs. 2 PG[^10] treten.
+<sup>2</sup> Nach Ablauf der Bewährungsfrist wird eine Mitarbeiterbeurteilung durchgeführt. In Ausnahmefällen kann an ihre Stelle ein gleichwertiges Verfahren gemäss § 19 Abs. 2 PG[^11] treten.
 
 <sup>3</sup> Im Einvernehmen mit der Direktion oder dem zuständigen obersten kantonalen Gericht kann in Ausnahmefällen auf das Ansetzen einer Bewährungsfrist verzichtet werden, insbesondere wenn
 
@@ -256,113 +260,104 @@ Geraten Mitarbeitende durch eine Entlassung in eine Notlage, die durch die Leist
 
 <sup>5</sup> Bevor die Kündigung ausgesprochen wird, räumt die Anstellungsbehörde der betroffenen Person Gelegenheit zur schriftlichen Stellungnahme ein. Ergeben sich aufgrund der Anhörung oder anderer Umstände erhebliche Zweifel an der Berechtigung der Vorwürfe, trifft die zur Kündigung zuständige Instanz von Amtes wegen die erforderlichen Abklärungen.
 
-###### § 19[^11] Invalidität
+###### § 19[^1] Entlassung invaliditätshalber
 
-<sup>1</sup> Die Direktion, das zuständige oberste kantonale Gericht oder die von ihnen ermächtigten Amtsstellen können eine vertrauensärztliche Untersuchung veranlassen.
+<sup>1</sup> Die Entlassung invaliditätshalber erfolgt in der Regel auf das Ende des dritten der Invaliderklärung folgenden Monats. Ist der Invaliderklärung eine Dienstaussetzung von mehr als drei Monaten vorausgegangen, erfolgt die Auflösung auf das Ende des der Invaliderklärung folgenden Monats. Die Auflösung ist mindestens einen vollen Monat im Voraus zu verfügen.
 
-<sup>2</sup> Ergibt sich aus dem vertrauensärztlichen Bericht, dass die betroffene Person voraussichtlich die volle Arbeitsfähigkeit in absehbarer Zeit nicht wieder erlangt, ist das Arbeitsverhältnis je nach dem Grad der Invalidität ganz oder teilweise aufzulösen. Dabei wird geprüft, ob eine Neuanstellung im Rahmen des Sozialstellenplans möglich ist.
+<sup>2</sup> Die Dauer der Lohnfortzahlung gemäss § 99 Abs. 2 und 3 sowie § 108 Abs. 1 darf grundsätzlich nicht verkürzt werden.
 
-<sup>3</sup> Die Auflösung erfolgt in der Regel auf das Ende des dritten der Invaliderklärung folgenden Monats. Falls der Invaliderklärung eine Dienstaussetzung von mehr als drei Monaten vorausgegangen ist, erfolgt die Auflösung auf das Ende des der Invaliderklärung folgenden Monats. Die Auflösung ist der betroffenen Person mindestens einen vollen Monat im Voraus mitzuteilen.
+<sup>3</sup> Bei jeder Entlassung invaliditätshalber ist eine Neuanstellung im Rahmen des Sozialstellenplans zu prüfen.
 
-<sup>4</sup> Die Dauer der Lohnfortzahlung gemäss § 99 Abs. 2 und 3 sowie § 108 Abs. 1 darf grundsätzlich nicht verkürzt werden.
+###### § 19a[^6] Altersrücktritt
+
+Die Angestellten können den Altersrücktritt in höchstens zwei Schritten vollziehen, wenn es die dienstlichen Verhältnisse zulassen.
 
 ## D. Rechtsschutz
 
 ###### § 20 Kostenersatz
 
-<sup>1</sup> Werden Angestellte im Zusammenhang mit ihrer amtlichen Tätigkeit auf dem Rechtsweg belangt oder erweist sich zur Wahrung ihrer Rechte gegenüber Dritten die Beschreitung des Rechtsweges als notwendig, so übernimmt der Staat mindestens die Kosten des erstinstanzlichen Rechtsschutzes. Die betroffene Person informiert die Direktion so rasch als möglich. Ausgenommen sind Auseinandersetzungen um geringfügige Übertretungen, die für Angestellte keine nachteiligen dienstlichen Folgen haben.
+<sup>1</sup> Werden Angestellte im Zusammenhang mit ihrer amtlichen Tätigkeit auf dem Rechtsweg belangt oder erweist sich zur Wahrung ihrer Rechte gegenüber Dritten die Beschreitung des Rechtsweges als notwendig, so übernimmt der Kanton[^1] mindestens die Kosten des erstinstanzlichen Rechtsschutzes. Die betroffene Person informiert die Direktion so rasch als möglich. Ausgenommen sind Auseinandersetzungen um geringfügige Übertretungen, die für Angestellte keine nachteiligen dienstlichen Folgen haben.
 
-<sup>2</sup> In Auseinandersetzungen, bei denen der Staat Gegenpartei ist, bezahlt er angemessenen Ersatz der den Angestellten erwachsenden Kosten, wenn diesen keine schuldhafte Pflichtverletzung nachgewiesen wird.
+<sup>2</sup> In Auseinandersetzungen, bei denen der Kanton[^1] Gegenpartei ist, bezahlt er angemessenen Ersatz der den Angestellten erwachsenden Kosten, wenn diesen keine schuldhafte Pflichtverletzung nachgewiesen wird.
 
 <sup>3</sup> Ergibt das Verfahren, dass die oder der Angestellte die Amtspflichten vorsätzlich oder grobfahrlässig verletzt hat, kann sie oder er zur Rückerstattung der Kosten verpflichtet werden.
 
 <sup>4</sup> Diese Bestimmungen sind auch nach der Beendigung des Arbeitsverhältnisses anwendbar.
 
-## E. Datenschutz
+## E. Datenschutz und Datenbearbeitung[^1]
 
-###### § 21 Begriffe und Grundsätze – a. Personalakten
+###### § 21[^1] Personaldossier – a. Führung und Zuständigkeit
 
-<sup>1</sup> Personalakten im Sinne dieser Verordnung sind alle Dokumente, die sich mit Angestellten und deren Arbeitsverhältnis befassen.
+<sup>1</sup> Für alle Angestellten wird ein Personaldossier geführt. Dieses kann elektronisch geführt werden.
 
-<sup>2</sup> Zu den Personalakten gehören insbesondere
+<sup>2</sup> Die Direktionen oder die dazu ermächtigten Ämter und das zuständige oberste kantonale Gericht bezeichnen die zur Führung der Personaldossiers zuständigen Stellen und regeln den Zugriff. Niemand darf sein eigenes Personaldossier führen.
 
-- a. der Personalbogen und andere Akten mit Personalien und Angaben über persönliche Verhältnisse,
-- b. Bewerbungsunterlagen,
-- c. Akten, die im Rahmen des Anstellungsverfahrens angelegt werden, wie zusätzlich eingeholte Informationen, grafologische Gutachten, andere Eignungsabklärungen, Referenzauskünfte, Aktennotizen über Einstellungsgespräche, Auszüge aus dem Strafregister und Leumundsberichte,
-- d. Verfügungen sowie die dazu gehörenden Akten,
-- e. Akten über den Lohn und Versicherungen,
-- f. Akten über Ferien, Urlaub und andere Dienstaussetzungen sowie über Nebenbeschäftigungen und öffentliche Ämter,
-- g. Mitarbeiterbeurteilungen im Original,
-- h. Akten über Aus- und Weiterbildung sowie Karriereplanung,
-- i. ärztliche Zeugnisse und Gutachten,
-- j. Korrespondenz zwischen Angestellten und Arbeitgeber,
-- k. Akten über besondere Ereignisse und Verfahren.
+###### § 22[^1] b. Gliederung und Inhalt
 
-###### § 22 b. Personaldossier
+<sup>1</sup> Das Personaldossier kann in ein Haupt- und in Nebendossiers unterteilt werden. Nebendossiers können insbesondere angelegt werden für den Lohn, Versicherungen, ärztliche Zeugnisse und Gutachten sowie für bestimmte Ereignisse. Nebendossiers können auch für Daten mehrerer Personen angelegt werden.
 
-<sup>1</sup> Für alle Angestellten wird ein Personaldossier geführt. Es umfasst sämtliche Personalakten über diese Person.
+<sup>2</sup> Das Personaldossier enthält insbesondere
 
-<sup>2</sup> Das Personaldossier kann in ein Haupt- und in Nebendossiers unterteilt werden. Nebendossiers können insbesondere angelegt werden für den Lohn, Versicherungen, ärztliche Zeugnisse und Gutachten sowie für bestimmte Ereignisse. Nebendossiers können auch für Daten mehrerer Personen angelegt werden.
+- a. Daten zur Person und über persönliche Verhältnisse,
+- b. Daten aus dem Bewerbungsverfahren,
+- c. Verfügungen sowie die dazugehörenden Unterlagen,
+- d. Unterlagen zu Lohn und Versicherungen,
+- e. Mitarbeiterbeurteilungen,
+- f. Unterlagen zu Nebenbeschäftigungen und öffentlichen Ämtern,
+- g. Unterlagen über Ferien, Urlaub und andere Dienstaussetzungen,
+- h. Unterlagen über Aus- und Weiterbildung sowie Karriereplanung,
+- i. ärztliche Zeugnisse, Gutachten und für das Arbeitsverhältnis notwendige Unterlagen zu Case Management,
+- j. Unterlagen über besondere Ereignisse und Verfahren.
 
-<sup>3</sup> Haupt- und Nebendossiers sind mit einem Inhaltsverzeichnis zu versehen. Das Hauptdossier enthält zudem ein Verzeichnis der Nebendossiers und gibt deren Standort an.
+<sup>3</sup> Ausserhalb des Personaldossiers dürfen lediglich Personalunterlagen bearbeitet werden, die ausschliesslich zum eigenen Gebrauch, als persönliche Arbeitshilfe oder Gedächtnisstütze bestimmt sind. Diese Personalunterlagen dürfen anderen Stellen nicht bekannt gegeben werden. Sie werden vernichtet, wenn
 
-<sup>4</sup> Ausserhalb dieser Haupt- und Nebendossiers dürfen keine Personalakten geführt werden. Ausgenommen sind Aktennotizen, die ausschliesslich zum eigenen Gebrauch, als persönliche Arbeitshilfe oder Gedächtnisstütze, bestimmt sind und andern Stellen nicht bekannt gegeben werden dürfen. Sie sind zu vernichten, wenn
-
-- a. sie in ihrer ursprünglichen oder einer andern Form zum Haupt- oder Nebendossier gegeben werden,
+- a. sie ins Personaldossier übergeführt werden,
 - b. sie ihren Zweck erfüllt oder ihre Aktualität verloren haben,
-- c. der oder die Angestellte die Stelle wechselt,
+- c. die oder der Angestellte die Stelle wechselt,
 - d. seit der Erstellung zwei Jahre vergangen sind.
 
-<sup>5</sup> Grundsätzlich darf niemand sein eigenes Personaldossier führen.
+###### § 23[^1] c. Aufbewahrung
 
-###### § 23 c. Elektronisch geführte Datensammlungen
+Das Personaldossier wird durch organisatorische und technische Massnahmen vor dem Zugriff, der Einsichtnahme und vor Veränderungen durch unbefugte Personen geschützt.
 
-Die Bestimmungen über die Personalakten und Personaldossiers sowie über die Beschaffung, Bekanntgabe und Aufbewahrung von Personendaten gelten auch für elektronisch geführte Datensammlungen.
+###### § 24[^1] d. Überprüfung und Aussonderung
 
-###### § 24 Organisatorische und technische Massnahmen
+<sup>1</sup> Personaldossiers werden während der Anstellung periodisch überprüft. Personendaten, die weder für die Aufgabe der betreffenden Dienststelle noch für die Begründung, Durchführung oder Beendigung des Arbeitsverhältnisses oder für die Erstellung eines Arbeitszeugnisses notwendig sind, werden im Hinblick auf eine spätere Archivierung ausgesondert.
 
-<sup>1</sup> Die Direktion, das zuständige oberste kantonale Gericht sowie das Notariatsinspektorat bezeichnen für ihren Bereich die zur Führung der Personaldossiers zuständigen Stellen und regeln den Zugriff. Haupt- und Nebendossiers können durch verschiedene verantwortliche Organe geführt werden.
+<sup>2</sup> Bei Beendigung des Arbeitsverhältnisses werden aus dem Personaldossier alle Unterlagen ausgesondert, die nicht mehr aufgrund gesetzlicher Aufbewahrungspflichten, für die Erteilung von Referenzauskünften oder im Zusammenhang mit Ansprüchen aus dem Arbeitsverhältnis notwendig sind.
 
-<sup>2</sup> Die Personalakten sind vor dem Zugriff, der Einsichtnahme und vor Veränderungen durch unbefugte Personen zu schützen, insbesondere, wenn sie zur Bearbeitung von Personalgeschäften durch verschiedene Stellen versandt werden müssen. Sie werden verschlossen aufbewahrt.
+###### § 25[^1] e. Archivierung und Anbietepflicht
 
-###### § 25 Beschaffung von Personendaten bei Dritten
+<sup>1</sup> Ausgesonderte Unterlagen werden während des Arbeitsverhältnisses verschlossen aufbewahrt.
 
-<sup>1</sup> Referenzen dürfen nur bei den Auskunftsstellen eingeholt werden, die von der sich bewerbenden Person angegeben werden.
+<sup>2</sup> Personaldossiers und ausgesonderte Unterlagen werden nach Beendigung des Arbeitsverhältnisses während zehn Jahren nach Ablauf des Austrittsjahres verschlossen aufbewahrt.
 
-<sup>2</sup> Leumundsberichte, Sicherheitsüberprüfungen, grafologische Gutachten und andere Eignungsabklärungen dürfen nur mit Einwilligung des Bewerbers oder der Bewerberin eingeholt oder durchgeführt werden.
+<sup>3</sup> Sowohl Personaldossiers als auch ausgesonderte Unterlagen werden dem Staatsarchiv gemäss § 8 des Archivgesetzes vom 24. September 1995[^12] angeboten. Unterlagen, die das Staatsarchiv nicht übernimmt, werden vernichtet.
 
-###### § 26 Meldepflichten der Angestellten
+###### § 26[^1] f. Interner Stellenwechsel
 
-<sup>1</sup> Die Direktionen und die obersten kantonalen Gerichte geben ihrem Personal diejenigen Daten bekannt, die in Personalinformationssystemen gespeichert sind, und deren Änderung gemeldet werden muss.
+<sup>1</sup> Bei einem Stellenwechsel in eine andere Verwaltungseinheit wird das Personaldossier nicht übertragen.
 
-<sup>2</sup> Die vorgesetzte Stelle leitet die Meldungen den zur Führung der Personaldossiers und zur Bearbeitung der Personalinformationssysteme zuständigen Stellen weiter.
+<sup>2</sup> Für die neue Verwaltungseinheit notwendige Informationen werden weitergegeben.
 
-###### § 27 Bekanntgabe von Personendaten
+###### § 27[^1] Einsichtsrecht
 
-Anträgen zu Personalgeschäften an die zuständige Stelle sind die zur Beurteilung notwendigen Personalakten, bei Individuellen Lohnerhöhungen[^6] insbesondere die entsprechende Mitarbeiterbeurteilung beizulegen.
+<sup>1</sup> Der zuständige Personaldienst gewährt Mitarbeitenden auf Gesuch Einsicht in ihr Personaldossier.
 
-###### § 28 Aufbewahrung der Daten
+<sup>2</sup> Das Einsichtsrecht kann eingeschränkt werden, wenn überwiegende öffentliche oder private Interessen entgegenstehen.
 
-<sup>1</sup> Haupt- und Nebendossiers sind durch die zur Führung zuständige Dienststelle periodisch zu überprüfen. Personalakten, die weder für die Aufgabe der betreffenden Dienststelle noch zur Durchführung des Arbeitsverhältnisses oder zur Erstellung eines Arbeitszeugnisses geeignet und notwendig sind, werden vernichtet. Vorbehalten bleiben die Vorschriften zur Übergabe von Akten an die Archive gemäss Archivgesetz[^12] und Archivverordnung[^13].
+###### § 28[^1] Zentrales Personalmanagement- und Lohnadministrationssystem
 
-<sup>2</sup> Bei Beendigung des Arbeitsverhältnisses werden aus dem Personaldossier alle Unterlagen entfernt, die nicht mehr aufgrund gesetzlicher Aufbewahrungspflichten, für die Erteilung von Referenzauskünften oder im Zusammenhang mit Ansprüchen des oder der Angestellten aus dem Arbeitsverhältnis notwendig oder geeignet sind.
+<sup>1</sup> Das Personalmanagement- und Lohnadministrationssystem dient der Lohnverarbeitung, der einheitlichen Anwendung des Personalrechts, dem Personalcontrolling, der Personalführung, der Erstellung der Personal- und Lohnstatistik und des Geschäftsberichts sowie dem Verkehr mit den Sozialversicherungen und der Vorsorgeeinrichtung.
 
-<sup>3</sup> Die noch notwendigen Unterlagen werden anschliessend während einer Dauer von zehn Jahren nach Ablauf des Austrittsjahres verschlossen aufbewahrt. Die zuständige Stelle legt ein Verzeichnis über diese Unterlagen an.
-
-<sup>4</sup> Vorbehalten bleibt die längere Aufbewahrung von Unterlagen mit Zustimmung der oder des Angestellten.
-
-###### § 29[^5] Zentrales Personalinformationssystem
-
-<sup>1</sup> Das Personalmanagement- und Lohnabrechnungssystem (PALAS) dient der Lohnverarbeitung, der einheitlichen Anwendung des Personalrechts, dem Personalcontrolling, der Personalführung, der Erstellung der Personal- und Lohnstatistik und des Geschäftsberichts sowie dem Verkehr mit den Sozialversicherungen und der Versicherungskasse für das Staatspersonal.
-
-<sup>2</sup> In PALAS dürfen folgende Personendaten der Angestellten bearbeitet werden:
+<sup>2</sup> Im Personalmanagement- und Lohnadministrationssystem dürfen insbesondere folgende Personendaten bearbeitet werden:
 
 - a. Name, Adresse, Telefonnummer, Geburtsdatum und Zivilstand,
 - b. Staatsangehörigkeit, Bürgerort und Niederlassungsstatus ausländischer Staatsangehöriger,
 - c. Geburtsdatum der Ehegattin, des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners,
 - d. die notwendigen Daten zum Verkehr mit den Sozialversicherungsträgern und zur Erhebung der Quellensteuer,
 - e. Hinweis auf andere Arbeitsverhältnisse,
-- f. für den Bezug von Familienzulagen[^14]: Name, Geburtsdatum und gesetzliche Vertreterin oder gesetzlicher Vertreter des Kindes, der oder dem die Familienzulage[^14] ausgerichtet wird,
+- f. für den Bezug von Familienzulagen: Name, Geburtsdatum und gesetzliche Vertreterin oder gesetzlicher Vertreter des Kindes, der oder dem die Familienzulage ausgerichtet wird,
 - g. Stellenbeschreibung,
 - h. Stellenplan,
 - i. Ausbildung und berufliche Laufbahn,
@@ -373,24 +368,32 @@ Anträgen zu Personalgeschäften an die zuständige Stelle sind die zur Beurteil
 - n. Mitarbeiterbeurteilung,
 - o. weitere im Rahmen des Personalcontrollings notwendige Angaben.
 
-<sup>3</sup> Zusätzlich werden die Daten zum Arbeitsverhältnis und zur Stelle bearbeitet, soweit dies für die Zweckbestimmung gemäss Abs. 1 notwendig ist, insbesondere die Daten über Eintritt und Anstellungsdauer, Einreihung und Lohn, Beschäftigungsgrad, Zulagen und Zahlungsmodalitäten.
+<sup>3</sup> Zusätzlich werden die Daten zum Arbeitsverhältnis und zur Stelle bearbeitet, soweit dies für die Zweckbestimmung gemäss Abs. 1 notwendig ist, insbesondere Daten über Eintritt und Anstellungsdauer, Einreihung und Lohn, Beschäftigungsgrad, Zulagen und Zahlungsmodalitäten.
 
-<sup>4</sup> Die Direktionen und die obersten kantonalen Gerichte sowie die Ämter, Gerichte und Notariate haben nur Zugriff auf die Personendaten ihres Personals. Sie regeln die Zugriffsrechte im Einzelnen.
+<sup>4</sup> Die Direktionen und die obersten kantonalen Gerichte sowie die Ämter, Gerichte und Notariate haben nur Zugriff auf die Personendaten ihres Personals. Die Direktionen und die obersten kantonalen Gerichte regeln die Zugriffsrechte im Einzelnen.
 
-###### § 30[^5] Dezentrale Personalinformationssysteme
+<sup>5</sup> Das Personalmanagement- und Lohnadministrationssystem wird vor dem Zugriff, der Einsichtnahme und vor Veränderungen durch unbefugte Personen geschützt. Änderungen werden protokolliert.
 
-<sup>1</sup> Zur Unterstützung ihres Personalwesens können die obersten kantonalen Gerichte sowie im Einvernehmen mit dem Personalamt die Direktionen folgende Daten in dezentralen Informationssystemen bearbeiten:
+<sup>6</sup> Das Personalamt setzt die Anforderungen an die Schnittstellen zum zentralen Personalmanagement- und Lohnadministrationssystem fest.
 
-- a. Daten aus PALAS gemäss § 29,
+###### § 29[^1] Dezentrale Personalmanagementsysteme
+
+<sup>1</sup> Der Regierungsrat setzt die Anforderungen an dezentrale Personalmanagementsysteme fest.
+
+<sup>2</sup> In dezentralen Personalmanagementsystemen können bearbeitet werden:
+
+- a. Daten aus dem Personalmanagement- und Lohnadministrationssystem,
 - b. weitere für die Personalführung notwendige Daten, insbesondere für die Zeit- und Leistungserfassung.
 
-<sup>2</sup> Die Direktionen und die obersten kantonalen Gerichte regeln die Zugriffsrechte im Einzelnen.
+###### § 30[^1] Meldepflichten der Angestellten
 
-<sup>3</sup> Der Regierungsrat setzt die Anforderungen an solche Systeme fest, das Personalamt diejenigen an die Schnittstellen zum PALAS.
+<sup>1</sup> Die Angestellten melden Änderungen der Daten gemäss § 28. Die Direktionen und die obersten kantonalen Gerichte können zusätzliche Daten festlegen, deren Änderungen durch die Angestellten gemeldet werden müssen.
+
+<sup>2</sup> Die vorgesetzte Stelle leitet die Meldungen den zur Führung der Personaldossiers und zur Bearbeitung der Personalmanagementsysteme zuständigen Stellen weiter.
 
 ###### § 31 Benützung technischer Einrichtungen
 
-<sup>1</sup> Bei der Benützung technischer Einrichtungen, wie insbesondere Telefonanlagen sowie EDV-Systemen, dürfen die für den dienstlichen Gebrauch geeigneten und erforderlichen Daten aufgezeichnet werden.
+<sup>1</sup> Bei der Benützung technischer Einrichtungen, namentlich Telefonanlagen und IT-Systemen, dürfen die für den dienstlichen Gebrauch notwendigen Daten aufgezeichnet werden.[^1]
 
 <sup>2</sup> Daten über die private Benützung dieser Einrichtungen dürfen nur zur Gebührenverrechnung erhoben werden.
 
@@ -418,7 +421,7 @@ Anträgen zu Personalgeschäften an die zuständige Stelle sind die zur Beurteil
 - b. für Stellen mit rasch änderndem Arbeitswert, insbesondere Stabsstellen, zur Vermeidung von Stellenplanänderungen in kurzen Abständen,
 - c. in Bereichen mit erfahrungsgemäss häufigem Personalwechsel in den Klassen 1 bis 8.
 
-<sup>2</sup> In den Fällen nach Abs. 1 bestimmt die zur Festsetzung der Stellenpläne zuständige Instanz nach § 10 Personalverordnung[^4] die jeweilige Einreihungsklasse. Deren Neufestsetzung setzt eine entsprechende Änderung des Arbeitswertes voraus.
+<sup>2</sup> In den Fällen nach Abs. 1 bestimmt die zur Festsetzung der Stellenpläne zuständige Instanz nach § 10 Personalverordnung[^5] die jeweilige Einreihungsklasse. Deren Neufestsetzung setzt eine entsprechende Änderung des Arbeitswertes voraus.
 
 ###### § 34 Teilzeitbeschäftigte
 
@@ -430,21 +433,21 @@ Wo diese Verordnung auf Lohnklassen abstellt, ist die persönliche Lohnklasse de
 
 ###### § 36 Anfangslohn
 
-<sup>1</sup> Anfangseinreihungen in einer Leistungsklasse müssen begründet und von der vorgesetzten Direktion oder vom zuständigen obersten kantonalen Gericht genehmigt werden.[^6]
+<sup>1</sup> Anfangseinreihungen in einer Leistungsklasse müssen begründet und von der vorgesetzten Direktion oder vom zuständigen obersten kantonalen Gericht genehmigt werden.[^8]
 
 <sup>2</sup> Der Regierungsrat und die obersten kantonalen Gerichte können nach übereinstimmenden Grundsätzen Richtlinien zur Festlegung des Anfangslohnes erlassen.
 
-###### § 37[^15] Termine für Individuelle Lohnerhöhungen, Rückstufungen und Zulagen
+###### § 37[^13] Termine für Individuelle Lohnerhöhungen, Rückstufungen und Zulagen
 
 <sup>1</sup> Ordentlicher Termin für Individuelle Lohnerhöhungen ist der 1. April.
 
 <sup>2</sup> Individuelle Lohnerhöhungen als Anerkennung für den Erwerb eines besonderen Fachausweises oder den Abschluss einer beruflichen Weiterbildung, an der ein hohes dienstliches Interesse besteht, können ausnahmsweise auch ausserhalb des ordentlichen Termins auf Beginn eines Monats vorgenommen werden.
 
-<sup>3</sup> Rückstufungen im Sinne der Personalverordnung[^4] sind unter Berücksichtigung der Kündigungsfrist jederzeit zulässig.[^5]
+<sup>3</sup> Rückstufungen im Sinne der Personalverordnung[^5] sind unter Berücksichtigung der Kündigungsfrist jederzeit zulässig.[^7]
 
-<sup>4</sup> Zulagen für besondere Dienstleistungen, Funktionszulagen, Einmalzulagen und Anreize gemäss der Personalverordnung[^4] sind nicht an den Termin für Individuelle Lohnerhöhungen gebunden.
+<sup>4</sup> Zulagen für besondere Dienstleistungen, Funktionszulagen, Einmalzulagen und Anreize gemäss der Personalverordnung[^5] sind nicht an den Termin für Individuelle Lohnerhöhungen gebunden.
 
-###### § 38[^6] Ergänzende Bestimmungen
+###### § 38[^8] Ergänzende Bestimmungen
 
 <sup>1</sup> Der Regierungsrat beschliesst mit dem Budget den prozentualen Anteil der Lohnsumme für Individuelle Lohnerhöhungen und Einmalzulagen.
 
@@ -474,7 +477,7 @@ Wo diese Verordnung auf Lohnklassen abstellt, ist die persönliche Lohnklasse de
 
 <sup>3</sup> Bei Eintritt am ersten Arbeitstag eines Monats wird der Lohn vom ersten Kalendertag dieses Monats an, bei Austritt am letzten Arbeitstag eines Monats bis zum letzten Kalendertag dieses Monats ausgerichtet.
 
-###### § 42[^5] Dienstkleider, militärische Uniform
+###### § 42[^7] Dienstkleider, militärische Uniform
 
 Soweit besondere Dienstkleider notwendig sind, werden sie unentgeltlich zur Verfügung gestellt. Die Direktionen, die obersten kantonalen Gerichte oder die von ihnen ermächtigten Amtsstellen regeln deren Art, Zuteilung und Verwendungszeit.
 
@@ -484,21 +487,21 @@ Die Finanzdirektion setzt im Rahmen ortsüblicher Mietzinse die Entschädigung f
 
 ## B. Anerkennung besonderer Leistungen, Dienstaltersgeschenk
 
-###### § 44[^6] Einmalzulagen und andere Anreize
+###### § 44[^8] Einmalzulagen und andere Anreize
 
-<sup>1</sup> Eine Einmalzulage gemäss § 26 Abs. 3 der Personalverordnung[^4] kann als Auszeichnung an einzelne Personen oder Gruppen ausgerichtet werden. Sie beträgt mindestens Fr. 500 und höchstens Fr. 8000 pro Person und Jahr.
+<sup>1</sup> Eine Einmalzulage gemäss § 26 Abs. 3 der Personalverordnung[^5] kann als Auszeichnung an einzelne Personen oder Gruppen ausgerichtet werden. Sie beträgt mindestens Fr. 500 und höchstens Fr. 8000 pro Person und Jahr.
 
 <sup>2</sup> Voraussetzungen für die Ausrichtung einer Einmalzulage sind qualitative oder quantitative Leistungen, welche die Erwartungen nach der entsprechenden Stellenbeschreibung übersteigen, wie eine sehr gute Leistung auf einem Gebiet oder Teilgebiet des Aufgabenbereichs, eine besonders erfolgreiche Problemlösung oder Auftragserledigung, eine besonders erfolgreiche Projektarbeit oder Teamarbeit oder ein Engagement, das zu einer Verbesserung der Zusammenarbeit oder des Arbeitsklimas führt. Eine Mitarbeiterbeurteilung ist nicht erforderlich.
 
-<sup>3</sup> Anstelle einer Einmalzulage gemäss § 26 Abs. 3 der Personalverordnung[^4] kann bezahlter Urlaub bis zu zehn Tagen gewährt oder ein Naturalgeschenk bis zu einem Wert von Fr. 500 ausgerichtet werden. Urlaub ist zu gewähren, sofern die oder der Angestellte dies wünscht und der Betrieb es zulässt.
+<sup>3</sup> Anstelle einer Einmalzulage gemäss § 26 Abs. 3 der Personalverordnung[^5] kann bezahlter Urlaub bis zu zehn Tagen gewährt oder ein Naturalgeschenk bis zu einem Wert von Fr. 500 ausgerichtet werden. Urlaub ist zu gewähren, sofern die oder der Angestellte dies wünscht und der Betrieb es zulässt.
 
-<sup>4</sup> Für Einmalzulagen können bis 0,4% der Lohnsumme budgetiert werden. Budgetiert der Regierungsrat keinen prozentualen Anteil für Einmalzulagen, kann der Anteil für Individuelle Lohnerhöhungen auch für Einmalzulagen verwendet werden.[^15]
+<sup>4</sup> Für Einmalzulagen können bis 0,4% der Lohnsumme budgetiert werden. Budgetiert der Regierungsrat keinen prozentualen Anteil für Einmalzulagen, kann der Anteil für Individuelle Lohnerhöhungen auch für Einmalzulagen verwendet werden.[^13]
 
 ###### § 45 Dienstaltersgeschenk – a. Bemessung
 
 <sup>1</sup> Das Dienstaltersgeschenk wird nach dem Grundlohn zuzüglich Teuerungszulage und ständige Zulagen mit Lohncharakter, jedoch ohne Familienzulage[^14], berechnet.
 
-<sup>2</sup> Das Dienstaltersgeschenk entspricht einem Achtzehntel, für 25 Dienstjahre einem Zwölftel und für 40 Dienstjahre einem Neuntel des Jahresgrundlohnes.[^16]
+<sup>2</sup> Das Dienstaltersgeschenk entspricht einem Achtzehntel, für 25 Dienstjahre einem Zwölftel und für 40 Dienstjahre einem Neuntel des Jahresgrundlohnes.[^15]
 
 ###### § 46 b. Unterschiedlicher Beschäftigungsgrad, Sonderfälle
 
@@ -508,7 +511,7 @@ Die Finanzdirektion setzt im Rahmen ortsüblicher Mietzinse die Entschädigung f
 
 <sup>3</sup> Vollbeschäftigte Angestellte, die noch in einer weiteren Funktion teilzeitbeschäftigt sind, erhalten das Dienstaltersgeschenk nur für die Vollbeschäftigung.
 
-<sup>4</sup> Bestehen mehrere Teilzeitanstellungen, wird das Dienstaltersgeschenk anteilmässig auf die Anstellungen aufgeteilt.[^5]
+<sup>4</sup> Bestehen mehrere Teilzeitanstellungen, wird das Dienstaltersgeschenk anteilmässig auf die Anstellungen aufgeteilt.[^7]
 
 ###### § 47 c. Teilbetrag
 
@@ -519,11 +522,11 @@ Die Finanzdirektion setzt im Rahmen ortsüblicher Mietzinse die Entschädigung f
 - c. 45%, wenn mehr als zwei, aber höchstens drei,
 - d. 30%, wenn mehr als drei, aber höchstens vier Dienstjahre fehlen.
 
-<sup>2</sup> ...[^17]
+<sup>2</sup> ...[^16]
 
 ###### § 48 d. Bezug als Urlaub
 
-<sup>1</sup> . . .[^17]
+<sup>1</sup> . . .[^16]
 
 <sup>2</sup> Der Urlaub kann in Abschnitte unterteilt oder tageweise oder in anderer geeigneter Form bezogen werden. Er kann bis zwei Jahre nach Fälligkeit bezogen werden. Das Amt, Gericht oder Notariat kann einen Aufschub bis zu einem weiteren Jahr gewähren.
 
@@ -545,8 +548,8 @@ Der 13. Monatslohn wird jeweils im Dezember ausgerichtet.
 
 <sup>1</sup> Der 13. Monatslohn wird ausgerichtet auf
 
-- a. Teil-Jahreslöhne gemäss §§ 30–32 Personalverordnung[^4],
-- b. ständigen, wiederkehrenden Zulagen mit Lohncharakter gemäss §§ 25, 26 Abs. 1 und 2 sowie 27 Personalverordnung[^4].
+- a. Teil-Jahreslöhne gemäss §§ 30–32 Personalverordnung[^5],
+- b. ständigen, wiederkehrenden Zulagen mit Lohncharakter gemäss §§ 25, 26 Abs. 1 und 2 sowie 27 Personalverordnung[^5].
 
 <sup>2</sup> Zulagen gemäss Abs. 1 lit. b werden in 12 gleichmässige Beträge aufgeteilt.
 
@@ -554,7 +557,7 @@ Der 13. Monatslohn wird jeweils im Dezember ausgerichtet.
 
 Kein Anspruch auf den 13. Monatslohn besteht auf:
 
-- a. Taggeldern und weiteren Vergütungen gemäss §§ 33–41 Personalverordnung[^4],
+- a. Taggeldern und weiteren Vergütungen gemäss §§ 33–41 Personalverordnung[^5],
 - b. Ersatz von Barauslagen,
 - c. Vergütungen für Nacht-, Sonntags- und Schichtdienst,
 - d. [^14] Familienzulagen.
@@ -563,13 +566,13 @@ Kein Anspruch auf den 13. Monatslohn besteht auf:
 
 Sonderfälle werden für das Personal der Verwaltung von der vorgesetzten Direktion des Regierungsrates im Einvernehmen mit dem Personalamt, für das Personal der Rechtspflege durch das zuständige oberste kantonale Gericht oder dessen Verwaltungskommission geregelt.
 
-## D. Kommissionen und Nebenämter[^18]
+## D. Kommissionen und Nebenämter[^17]
 
-###### § 54[^19]
+###### § 54[^18]
 
 ###### § 55 Taggelder, Sitzungsgelder, Spesen
 
-<sup>1</sup> Die Taggelder gemäss §§ 34, 38 und 39 der Personalverordnung[^4] betragen für eine ganztägige Beanspruchung <sup>1</sup>⁄<sub>260</sub> des Jahreslohnes gemäss Lohnstufe 1 der jeweiligen Einreihungsklasse.[^3]
+<sup>1</sup> Die Taggelder gemäss §§ 34, 38 und 39 der Personalverordnung[^5] betragen für eine ganztägige Beanspruchung <sup>1</sup>⁄<sub>260</sub> des Jahreslohnes gemäss Lohnstufe 1 der jeweiligen Einreihungsklasse.[^4]
 
 <sup>2</sup> Soweit Gesetz oder Verordnung keine andere Regelung enthalten, wird den Kommissionen des Regierungsrates und seiner Direktionen sowie der obersten kantonalen Gerichte ein Sitzungsgeld gemäss den Ansätzen für die Kommissionen des Kantonsrates ausgerichtet. Darin inbegriffen ist die ordentliche Sitzungsvorbereitung.
 
@@ -579,7 +582,7 @@ Sonderfälle werden für das Personal der Verwaltung von der vorgesetzten Direkt
 
 <sup>5</sup> Den Kommissionen steht der Ersatz der Fahrauslagen vom Wohnort zum Sitzungsort zu.
 
-<sup>6</sup> Beträgt die voraussichtliche oder tatsächliche Entschädigung der Kommissionstätigkeit mindestens 20% der Jahresbesoldung gemäss Lohnklasse 18, Lohnstufe 9, gelten die folgenden Bestimmungen des Personalrechts sinngemäss: §§ 43 und 44 der Personalverordnung[^4] sowie §§ 58–77, 84–91 und 96–115 dieser Verordnung.
+<sup>6</sup> Beträgt die voraussichtliche oder tatsächliche Entschädigung der Kommissionstätigkeit mindestens 20% des Jahreslohnes gemäss Lohnklasse 18, Lohnstufe 9, gelten die folgenden Bestimmungen des Personalrechts sinngemäss: §§ 43 und 44 der Personalverordnung[^5] sowie §§ 58–77, 84–91 und 96–115 dieser Verordnung.[^1]
 
 # IV. Teuerungszulage und Familienzulagen[^14]
 
@@ -589,13 +592,13 @@ Sonderfälle werden für das Personal der Verwaltung von der vorgesetzten Direkt
 
 Die Teuerungszulage wird ausgerichtet auf
 
-- a. Jahreslöhnen oder Teilen davon gemäss §§ 30, 31 und 32 Personalverordnung[^4],
-- b. ständigen, wiederkehrenden Zulagen mit Lohncharakter gemäss §§ 25, 26 Abs. 1 und 2 und 27 Personalverordnung[^4],
-- c. Taggeldern und Vergütungen gemäss §§ 34 bis 39 Personalverordnung[^4].
+- a. Jahreslöhnen oder Teilen davon gemäss §§ 30, 31 und 32 Personalverordnung[^5],
+- b. ständigen, wiederkehrenden Zulagen mit Lohncharakter gemäss §§ 25, 26 Abs. 1 und 2 und 27 Personalverordnung[^5],
+- c. Taggeldern und Vergütungen gemäss §§ 34 bis 39 Personalverordnung[^5].
 
 ###### § 57 Periodische Anpassung, besondere Vereinbarung, Zweifelsfälle
 
-<sup>1</sup> Der Regierungsrat passt periodisch der Teuerung an a.[^18] die Vergütungen für die Tätigkeit in Kommissionen und Nebenämtern,
+<sup>1</sup> Der Regierungsrat passt periodisch der Teuerung an a.[^17] die Vergütungen für die Tätigkeit in Kommissionen und Nebenämtern,
 
 - b. den Ersatz von Barauslagen,
 - c. Vergütungen für Nacht-, Sonntags-, Schicht- und Pikettdienst.
@@ -610,7 +613,7 @@ Die Teuerungszulage wird ausgerichtet auf
 
 Die Zulage wird bei Dienstaussetzung wegen Krankheit oder Unfall auch dann ausgerichtet, wenn das jährliche Erwerbseinkommen durch Lohnkürzung oder durch Anrechnung der Taggelder unter die Mindesthöhe gemäss dem massgebenden Bundesrecht und dem kantonalen Einführungsrecht fällt.
 
-§§ 59–62.[^20]
+§§ 59–62.[^19]
 
 ###### § 63 Zuständigkeit, Zweifelsfälle
 
@@ -618,9 +621,9 @@ Die Zulage wird bei Dienstaussetzung wegen Krankheit oder Unfall auch dann ausge
 
 <sup>2</sup> Zweifelsfälle über den Anspruch auf die Zulage, über deren Berechnung oder Ausrichtung werden im Einvernehmen mit dem Personalamt entschieden.[^14]
 
-<sup>3</sup> ...[^20]
+<sup>3</sup> ...[^19]
 
-<sup>4</sup> ...[^20]
+<sup>4</sup> ...[^19]
 
 # V. Ersatz der dienstlichen Auslagen, Sachschaden
 
@@ -634,7 +637,7 @@ Die Zulage wird bei Dienstaussetzung wegen Krankheit oder Unfall auch dann ausge
 
 <sup>1</sup> Grundsätzlich werden die anfallenden Spesen nach Spesenereignis und gegen Beleg abgerechnet und vergütet.
 
-<sup>2</sup> Die Direktionen, die obersten kantonalen Gerichte oder die von ihnen ermächtigten Amtsstellen können für Angestellte oder Berufsgruppen mit regelmässig anfallenden Spesen Pauschalen festlegen. Diese sind bei wesentlichen Änderungen der Verhältnisse, mindestens alle vier Jahre, zu überprüfen.[^5]
+<sup>2</sup> Die Direktionen, die obersten kantonalen Gerichte oder die von ihnen ermächtigten Amtsstellen können für Angestellte oder Berufsgruppen mit regelmässig anfallenden Spesen Pauschalen festlegen. Diese sind bei wesentlichen Änderungen der Verhältnisse, mindestens alle vier Jahre, zu überprüfen.[^7]
 
 ###### § 66 Fahrtkosten – a. Öffentliche Verkehrsmittel
 
@@ -658,7 +661,7 @@ Die Zulage wird bei Dienstaussetzung wegen Krankheit oder Unfall auch dann ausge
 
 <sup>2</sup> Die Kosten für den Gebrauch eines privaten Fahrzeuges werden nur vergütet, wenn durch dessen Benützung eine wesentliche Zeit- oder Kostenersparnis erzielt wird oder die Verwendung der öffentlichen Verkehrsmittel unzumutbar ist oder solche nicht zur Verfügung stehen.
 
-<sup>3</sup> Die Kilometerentschädigung beträgt für die Benützung eines[^21]
+<sup>3</sup> Die Kilometerentschädigung beträgt für die Benützung eines[^20]
 
 | Autos: | 70 Rp. |
 |---|---|
@@ -728,7 +731,7 @@ Bei Dienstreisen werden pro Tag Nebenauslagen pauschal gemäss folgenden Ansätz
 
 ###### § 76 Parkplätze
 
-<sup>1</sup> Angestellte, die für das Parkieren ihres privaten Motorfahrzeuges einen Platz innerhalb staatlicher oder vom Staat gemieteter Liegenschaften benützen, haben dafür grundsätzlich eine Gebühr zu entrichten.
+<sup>1</sup> Angestellte, die für das Parkieren ihres privaten Motorfahrzeuges einen Platz innerhalb kantonaler[^1] oder vom Kanton[^1] gemieteter Liegenschaften benützen, haben dafür grundsätzlich eine Gebühr zu entrichten.
 
 <sup>2</sup> Der Regierungsrat und die obersten kantonalen Gerichte regeln die Einzelheiten nach übereinstimmenden Grundsätzen.
 
@@ -744,15 +747,15 @@ Als Lohn im Sinne der Bestimmungen des VI. Abschnitts gelten der Grundlohn zuzü
 
 ## A. Ferien
 
-*Ferienanspruch*
+###### § 79 Ferienanspruch
 
-| § 79.<sup>[^5]</sup> <sup>1</sup>Den voll- und teilzeitbeschäftigten Angestellten steht Kalenderjahr folgender Ferienanspruch zu: Bis und mit dem Kalenderjahr, in dem sie das 20. Altersjahr vollenden, sowie als Lehrling | im 5 Wochen |
-|---|---|
-| Vom Beginn des Kalenderjahres an, in dem sie das 21. Altersjahr vollenden | 4 Wochen |
+<sup>1</sup> Den voll- und teilzeitbeschäftigten Angestellten steht im Kalenderjahr folgender Ferienanspruch zu:[^1]
 
-| Vom Beginn des Kalenderjahres an, in dem sie das 50. Altersjahr vollenden | 5 Wochen |
+| a. bis und mit dem Kalenderjahr, in dem sie das 20. Altersjahr vollenden, sowie den Lernenden | 5 Wochen |
 |---|---|
-| Vom Beginn des Kalenderjahres an, in dem sie das 60. Altersjahr vollenden | 6 Wochen |
+| b. vom Beginn des Kalenderjahres an, in dem sie das 21. Altersjahr vollenden | 4 Wochen |
+| c. vom Beginn des Kalenderjahres an, in dem sie das 50. Altersjahr vollenden | 5 Wochen |
+| d. vom Beginn des Kalenderjahres an, in dem sie das 60. Altersjahr vollenden | 6 Wochen |
 
 <sup>2</sup> Im Eintritts- und Austrittsjahr werden die Ferien im Verhältnis zur Dauer des Arbeitsverhältnisses im betreffenden Kalenderjahr gewährt. Der Anspruch wird auf halbe Tage aufgerundet. Für zu viel bezogene Ferientage im Austrittsjahr bleibt eine Lohnrückforderung vorbehalten.
 
@@ -772,7 +775,7 @@ Als Lohn im Sinne der Bestimmungen des VI. Abschnitts gelten der Grundlohn zuzü
 
 <sup>2</sup> Der Ferienanspruch kann grundsätzlich nur für Angestellte im Stundenlohn mit einer Anstellungsdauer von längstens drei Monaten oder einem Beschäftigungsgrad von unter 40% durch einen Zuschlag zum Stundenlohn berücksichtigt werden.
 
-###### § 81[^5] Bezug der Ferien
+###### § 81[^7] Bezug der Ferien
 
 <sup>1</sup> Die Ferien sind so zu verteilen, dass sich die Angestellten ohne Anstellung von Aushilfen gegenseitig vertreten können. Grundsätzlich sind zwei Ferienwochen pro Jahr zusammenhängend und im laufenden Kalenderjahr zu beziehen.
 
@@ -789,7 +792,7 @@ Als Lohn im Sinne der Bestimmungen des VI. Abschnitts gelten der Grundlohn zuzü
 <sup>1</sup> Nicht bezogene Ferien werden nicht in bar abgegolten. Ausgenommen bleiben
 
 - a. der Ferienanspruch im Austrittsjahr, wenn das Arbeitsverhältnis unter Wahrung der Kündigungsfrist aufgelöst wurde, die Ferien jedoch aus dienstlichen oder triftigen persönlichen Gründen vor Ablauf der Kündigungsfrist nicht mehr bezogen werden konnten,
-- b. [^5] Ferien, die beim Tod der oder des Angestellten noch nicht bezogen sind.
+- b. [^7] Ferien, die beim Tod der oder des Angestellten noch nicht bezogen sind.
 
 <sup>2</sup> Die Abgeltung von Ferien bedarf der Bewilligung der Direktion oder des zuständigen obersten kantonalen Gerichtes.
 
@@ -805,7 +808,7 @@ Als Lohn im Sinne der Bestimmungen des VI. Abschnitts gelten der Grundlohn zuzü
 
 ###### § 85 Bezahlter Urlaub – a. Familiäre Ereignisse
 
-<sup>1</sup> Die Bestimmungen für Ereignisse im Zusammenhang mit Eltern, Kindern oder Geschwistern gelten auch für Stief- und Pflegeverhältnisse und für die Kinder der eingetragenen Partnerin oder des eingetragenen Partners, solche im Zusammenhang mit der Ehegattin bzw. dem Ehegatten auch für die Lebenspartnerin oder den Lebenspartner und die eingetragene Partnerin oder den eingetragenen Partner.[^22]
+<sup>1</sup> Die Bestimmungen für Ereignisse im Zusammenhang mit Eltern, Kindern oder Geschwistern gelten auch für Stief- und Pflegeverhältnisse und für die Kinder der eingetragenen Partnerin oder des eingetragenen Partners, solche im Zusammenhang mit der Ehegattin bzw. dem Ehegatten auch für die Lebenspartnerin oder den Lebenspartner und die eingetragene Partnerin oder den eingetragenen Partner.[^21]
 
 <sup>2</sup> Zur Familie gemäss Abs. 3 werden diejenigen Personen gezählt, die zueinander in einem Verhältnis nach Abs. 1 stehen.
 
@@ -813,10 +816,10 @@ Als Lohn im Sinne der Bestimmungen des VI. Abschnitts gelten der Grundlohn zuzü
 |---|---|
 | a. Eigene Hochzeit oder Eintragung der eigenen Partnerschaft | 3 Arbeitstage |
 | b. Hochzeit oder Eintragung der Partnerschaft eines eigenen Kindes, von Geschwistern, Vater oder Mutter | 1 Arbeitstag |
-| c.<sup>[^23]</sup> Geburt eines eigenen Kindes | 5 Arbeitstage für den Vater im 1. Lebensjahr des Kindes |
-| d.<sup>[^23]</sup> Aufnahme eines Kindes in ein unentgeltliches dauerhaftes Pflegeverhältnis | 5 Arbeitstage für den Vater und die Mutter in den ersten zwei Monaten seit Aufnahme des Kindes |
+| c.<sup>[^22]</sup> Geburt eines eigenen Kindes | 5 Arbeitstage für den Vater im 1. Lebensjahr des Kindes |
+| d.<sup>[^22]</sup> Aufnahme eines Kindes in ein unentgeltliches dauerhaftes Pflegeverhältnis | 5 Arbeitstage für den Vater und die Mutter in den ersten zwei Monaten seit Aufnahme des Kindes |
 | e. Krankheit oder Unfall in der Familie – wenn andere Hilfe fehlt | die notwendige Zeit, höchstens 2 Arbeitstage pro Ereignis |
-| – bei Familien mit eigenen Kleinkindern oder Kindern höchstens im schulpflichtigen Alter – wenn ein Familienmitglied im Sterben liegt | die notwendige Zeit, 5 Arbeitstage pro Ereignis 2 Arbeitstage |
+| – bei Familien mit eigenen Kleinkindern oder Kindern im schulpflichtigen Alter – wenn ein Familienmitglied im Sterben liegt | die notwendige Zeit, höchstens 5 Arbeitstage pro Ereignis 2 Arbeitstage |
 | f. Tod der Ehegattin oder des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners, eines Kindes oder der Eltern | 3 Arbeitstage |
 | g. Tod der Schwiegereltern, von Schwiegertöchtern, Schwiegersöhnen und Geschwistern | 2 Arbeitstage |
 | h. Tod von Grosseltern, Ehegatten oder eingetragenen Partnerinnen und Partnern von Geschwistern, Geschwistern der Ehegattin, des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners, Enkeln, Tanten oder Onkeln | 1 Arbeitstag, im Falle der Erledigung von Formali-täten im Zusammenhang mit dem Todesfall 2 Arbeitstage |
@@ -856,7 +859,7 @@ Als Lohn im Sinne der Bestimmungen des VI. Abschnitts gelten der Grundlohn zuzü
 
 <sup>3</sup> Amtsstellen, bei denen Vorstandsmitglieder oder Delegierte im Sinne von Abs. 1 und 2 beschäftigt sind, berücksichtigen, soweit möglich, bei der Arbeitszuteilung die Beanspruchung für die Verbandstätigkeit angemessen.
 
-###### § 89[^5] e. Verschiedene Tätigkeiten
+###### § 89[^7] e. Verschiedene Tätigkeiten
 
 <sup>1</sup> Für die Teilnahme an Feuerwehrübungen und Kaderkursen werden pro Kalenderjahr höchstens 20 Arbeitstage Urlaub gewährt. Den Instruktorinnen und Instruktoren sowie für Einsätze in Ernstfällen wird die notwendige Zeit gewährt.
 
@@ -872,11 +875,11 @@ Für Einsätze im Rahmen friedenserhaltender Aktionen und Guter Dienste des Bund
 
 ###### § 91 g. Zuständigkeiten
 
-<sup>1</sup> Die Direktionen, das zuständige oberste kantonale Gericht oder die von ihnen ermächtigten Amtsstellen sind zuständig für die Gewährung von bezahltem Urlaub.[^5]
+<sup>1</sup> Die Direktionen, das zuständige oberste kantonale Gericht oder die von ihnen ermächtigten Amtsstellen sind zuständig für die Gewährung von bezahltem Urlaub.[^7]
 
-<sup>2</sup> Die Direktionen, das zuständige oberste kantonale Gericht und das Notariatsinspektorat können im Einzelfall für weitere Ereignisse, wie zur Erholung im Anschluss an eine schwere Krankheit oder einen Unfall, sowie in Zweifelsfällen bezahlten Urlaub gewähren.[^5]
+<sup>2</sup> Die Direktionen, das zuständige oberste kantonale Gericht und das Notariatsinspektorat können im Einzelfall für weitere Ereignisse, wie zur Erholung im Anschluss an eine schwere Krankheit oder einen Unfall, sowie in Zweifelsfällen bezahlten Urlaub gewähren.[^7]
 
-<sup>3</sup> ...[^24]
+<sup>3</sup> ...[^23]
 
 ###### § 92 Unbezahlter Urlaub
 
@@ -884,13 +887,13 @@ Für Einsätze im Rahmen friedenserhaltender Aktionen und Guter Dienste des Bund
 
 <sup>2</sup> Die Direktionen, das zuständige oberste kantonale Gericht oder die von ihnen ermächtigten Amtsstellen sind zuständig für die Gewährung von unbezahltem Urlaub.
 
-<sup>3</sup> ...[^24]
+<sup>3</sup> ...[^23]
 
 ###### § 93 Abordnung
 
 <sup>1</sup> Als Abordnung gilt jede Delegation an eine Veranstaltung, wie an einen Kongress, eine Tagung, an Aus- und Weiterbildungskurse.
 
-<sup>2</sup> Abordnungen sind formell zu verfügen, ausgenommen solche bis zu fünf Arbeitstagen und solche für den Besuch von Kursen der internen Aus- und Weiterbildung.[^5]
+<sup>2</sup> Abordnungen sind formell zu verfügen, ausgenommen solche bis zu fünf Arbeitstagen und solche für den Besuch von Kursen der internen Aus- und Weiterbildung.[^7]
 
 ###### § 94 Externe Weiterbildungsveranstaltungen
 
@@ -906,11 +909,11 @@ Für Einsätze im Rahmen friedenserhaltender Aktionen und Guter Dienste des Bund
 
 <sup>1</sup> Für Abordnungen und die Bewilligung von Beiträgen an externe Weiterbildungsveranstaltungen sind die Direktion, das zuständige oberste kantonale Gericht und das Notariatsinspektorat zuständig.
 
-<sup>2</sup> Sie können die Zuständigkeiten für Abordnungen an die Ämter, Gerichte und Notariate übertragen.[^5]
+<sup>2</sup> Sie können die Zuständigkeiten für Abordnungen an die Ämter, Gerichte und Notariate übertragen.[^7]
 
-## C. Elternschaft[^5]
+## C. Elternschaft[^7]
 
-###### § 96[^5] Mutterschaftsurlaub
+###### § 96[^7] Mutterschaftsurlaub
 
 <sup>1</sup> Die Angestellte hat Anspruch auf einen bezahlten Mutterschaftsurlaub von insgesamt 16 Kalenderwochen, der frühestens zwei Wochen vor dem ärztlich bestimmten Niederkunftstermin beginnt. Muss die Angestellte ihre Tätigkeit wegen schwangerschaftsbedingter Beschwerden früher niederlegen, werden die letzten zwei Wochen der Abwesenheit vor der Niederkunft an den Mutterschaftsurlaub angerechnet.
 
@@ -924,7 +927,7 @@ Für Einsätze im Rahmen friedenserhaltender Aktionen und Guter Dienste des Bund
 
 ###### § 97 Kündigungsschutz, besondere Verhältnisse
 
-<sup>1</sup> Der Staat darf das Arbeitsverhältnis während der Schwangerschaft von Angestellten und in den 16 Wochen nach der Niederkunft nicht kündigen. Die Kündigung während der Probezeit aus andern Gründen bleibt vorbehalten.
+<sup>1</sup> Der Kanton[^1] darf das Arbeitsverhältnis während der Schwangerschaft von Angestellten und in den 16 Wochen nach der Niederkunft nicht kündigen. Die Kündigung während der Probezeit aus andern Gründen bleibt vorbehalten.
 
 <sup>2</sup> Bei befristeten Arbeitsverhältnissen besteht der Anspruch auf Urlaub bis zum vereinbarten Austrittsdatum, sofern die Anstellungsbehörde nachweist, dass keine Fortsetzung des Arbeitsverhältnisses vorgesehen war.
 
@@ -932,7 +935,7 @@ Für Einsätze im Rahmen friedenserhaltender Aktionen und Guter Dienste des Bund
 
 <sup>4</sup> Für besondere Verhältnisse im Einzelfall kann die Direktion im Einvernehmen mit dem Personalamt oder das zuständige oberste kantonale Gericht eine angemessene Lösung treffen.
 
-###### § 98[^5] Urlaub bei Begründung eines Pflegekind-Verhältnisses
+###### § 98[^7] Urlaub bei Begründung eines Pflegekind-Verhältnisses
 
 Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine spätere Adoption wird § 96 sinngemäss angewendet. Die Direktion, das zuständige oberste kantonale Gericht oder das Notariatsinspektorat legen den Urlaub der Elternteile im Einzelfall fest.
 
@@ -942,22 +945,22 @@ Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine später
 
 ###### § 99 Lohnfortzahlung
 
-<sup>1</sup> Dienstaussetzungen wegen Krankheit und Unfalls im Sinne des Bundesgesetzes über die Unfallversicherung[^25] werden hinsichtlich der Lohnzahlung gleich behandelt.
+<sup>1</sup> Dienstaussetzungen wegen Krankheit und Unfalls im Sinne des Bundesgesetzes über die Unfallversicherung[^24] werden hinsichtlich der Lohnzahlung gleich behandelt.
 
-<sup>2</sup> Bei ganzer oder teilweiser Arbeitsunfähigkeit wird der Lohn wie folgt ausgerichtet:[^5]
+<sup>2</sup> Bei ganzer oder teilweiser Arbeitsunfähigkeit wird der Lohn wie folgt ausgerichtet:[^7]
 
 |  | 100% | anschliessend 75% |
 |---|---|---|
 | im ersten Dienstjahr | 3 Monate | 3 Monate |
 | im zweiten Dienstjahr | 6 Monate | 6 Monate |
 
-<sup>3</sup> Vom dritten Dienstjahr an besteht Anspruch auf vollen Lohn während längstens zwölf Monaten.[^5]
+<sup>3</sup> Vom dritten Dienstjahr an besteht Anspruch auf vollen Lohn während längstens zwölf Monaten.[^7]
 
-<sup>4</sup> Besteht nach Ablauf der ordentlichen Lohnfortzahlung begründete Aussicht, dass die oder der Angestellte in absehbarer Zeit wieder arbeitsfähig wird, oder ist die Wiederaufnahme der Arbeit oder die Auflösung des Arbeitsverhältnisses wegen Invalidität noch ungewiss, bewilligt die Direktion oder das zuständige oberste kantonale Gericht in der Regel die Weiterausrichtung von höchstens 75% des Lohnes bis zu einer gesamten Lohnfortzahlungsdauer von längstens zwei Jahren.[^5]
+<sup>4</sup> Besteht nach Ablauf der ordentlichen Lohnfortzahlung begründete Aussicht, dass die oder der Angestellte in absehbarer Zeit wieder arbeitsfähig wird, oder ist die Wiederaufnahme der Arbeit oder die Auflösung des Arbeitsverhältnisses wegen Invalidität noch ungewiss, bewilligt die Direktion oder das zuständige oberste kantonale Gericht in der Regel die Weiterausrichtung von höchstens 75% des Lohnes bis zu einer gesamten Lohnfortzahlungsdauer von längstens zwei Jahren.[^7]
 
 <sup>5</sup> Beim Entscheid ist den Umständen des einzelnen Falles, wie Versicherungsleistungen und Anzahl der Dienstjahre, angemessen Rechnung zu tragen. Taggelder der obligatorischen Unfallversicherung werden angerechnet.
 
-###### § 100[^11] Meldung, Arztzeugnisse
+###### § 100[^25] Meldung, Arztzeugnisse
 
 <sup>1</sup> Können Angestellte wegen Krankheit oder Unfall ihre Arbeit nicht uneingeschränkt ausüben, melden sie dies ihren Vorgesetzten so rasch als möglich.
 
@@ -965,25 +968,37 @@ Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine später
 
 <sup>3</sup> Dauert die volle oder teilweise Dienstaussetzung länger als einen Monat, reichen die Angestellten jeweils zu Beginn der folgenden Monate oder gemäss besonderer Weisung der Vorgesetzten oder der Personaldienste weitere ärztliche Zeugnisse ein.
 
-<sup>4</sup> Die Direktionen, die obersten kantonalen Gerichte oder die von ihnen ermächtigten Amtsstellen können jederzeit eine dienstrechtliche vertrauensärztliche Untersuchung anordnen.
+<sup>4</sup> ...[^26]
 
-###### § 100a[^26] Fallbegleitung
+###### § 100a[^1] Case Management
 
-<sup>1</sup> Die Vorgesetzten oder die Personaldienste halten Kontakt mit den kranken oder verunfallten Angestellten.
+<sup>1</sup> Die kranken oder verunfallten Angestellten und die Vorgesetzten oder die Personaldienste halten regelmässigen Kontakt.
 
-<sup>2</sup> Sie klären die Möglichkeit einer Fallbegleitung (Case Management) ab:
+<sup>2</sup> Die Vorgesetzten oder die Personaldienste prüfen ein Case Management, wenn die volle oder teilweise Dienstaussetzung oder die Leistungseinbusse voraussichtlich länger als zwei Monate dauert.
 
-- a. bei einer voraussichtlich länger dauernden vollen oder teilweisen Dienstaussetzung; die Abklärung erfolgt innerhalb der ersten zwei Monate Abwesenheit,
-- b. bei Feststellung einer möglicherweise länger dauernden Leistungseinbusse am Arbeitsplatz, die auf Krankheit oder Unfall zurückgeführt werden kann.
+<sup>3</sup> Kein Case Management wird durchgeführt, wenn
 
-<sup>3</sup> Dauert die volle oder teilweise Dienstaussetzung länger als zwei Monate oder hält die Leistungseinbusse an, erstatten die Vorgesetzten oder die Personaldienste der Direktion, dem obersten kantonalen Gericht oder den von ihnen ermächtigten Amtsstellen einen schriftlichen Statusbericht. Sie äussern sich darin auch über die Möglichkeit einer Fallbegleitung.
+- a. Mitarbeitende ihre Hauptbeschäftigung bei einem oder mehreren anderen Arbeitgebern ausüben oder
+- b. die Lohnfortzahlung eingestellt wurde.
 
-<sup>4</sup> Die Direktion, das oberste kantonale Gericht oder die von ihnen ermächtigten Amtsstellen entscheiden über die Durchführung einer Fallbegleitung. Sie können hierzu eine vertrauensärztliche Untersuchung anordnen.
+<sup>4</sup> Lediglich in begründeten Ausnahmefällen wird ein Case Management durchgeführt, wenn
 
-<sup>5</sup> Bei der Fallbegleitung wird der oder dem Angestellten eine Fallbegleiterin (Case Managerin) oder ein Fallbegleiter (Case Manager) beigegeben. Diese oder dieser wirkt in Zusammenarbeit mit der oder dem Angestellten, den Vorgesetzten, dem Arbeitgeber und weiteren betroffenen Stellen darauf hin, dass
+- a. Mitarbeitende kurz vor dem Erreichen der Altersgrenze stehen,
+- b. der kumulierte Beschäftigungsgrad beim Kanton kleiner als 25% ist oder
+- c. die gesundheitliche Beeinträchtigung oder die Diagnose eine Wiedereingliederung aus medizinischer Sicht nicht zulässt.
 
-- a. die oder der Angestellte möglichst rasch an den bisherigen, allenfalls angepassten Arbeitsplatz zurückkehren oder eine neue Arbeitsstelle besetzen kann,
-- b. das Arbeitsverhältnis nicht wegen Invalidität ganz oder teilweise aufgelöst werden muss.
+<sup>5</sup> Die Direktion, das zuständige oberste kantonale Gericht oder die von ihnen ermächtigten Amtsstellen entscheiden über die Durchführung eines Case Managements.
+
+###### § 100b[^6] Durchführung des Case Managements
+
+<sup>1</sup> Das Case Management beginnt mit der Einsetzung einer Case Managerin oder eines Case Managers.
+
+<sup>2</sup> Es endet infolge
+
+- a. vollständiger oder teilweiser Wiedereingliederung am bisherigen oder an einem neuen Arbeitsplatz,
+- b. (Teil-)Invalidisierung,
+- c. Auflösung des Arbeitsverhältnisses,
+- d. Abbruchs durch die Mitarbeiterin oder den Mitarbeiter oder durch den Arbeitgeber.
 
 ###### § 101 Wiederholte Dienstaussetzungen, Teilarbeitsfähigkeit
 
@@ -991,13 +1006,13 @@ Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine später
 
 <sup>2</sup> Dienstaussetzungen, die weniger als sechs Monate auseinander liegen, werden gesamthaft angerechnet, in der Regel jedoch längstens bis anderthalb Jahre vor der neuen Dienstaussetzung zurück.
 
-<sup>3</sup> Werden Angestellte, die nach Ablauf der Lohnzahlung bei Krankheit oder Unfall wieder vollständig arbeitsfähig waren, erneut teilweise arbeitsunfähig, wird ihnen der volle Lohn während längstens drei Monaten weiter ausgerichtet. Vorbehalten bleibt die Anrechnung allfälliger Taggelder.[^5]
+<sup>3</sup> Werden Angestellte, die nach Ablauf der Lohnzahlung bei Krankheit oder Unfall wieder vollständig arbeitsfähig waren, erneut teilweise arbeitsunfähig, wird ihnen der volle Lohn während längstens drei Monaten weiter ausgerichtet. Vorbehalten bleibt die Anrechnung allfälliger Taggelder.[^7]
 
 ###### § 102 Unfallversicherung
 
 <sup>1</sup> Die Versicherungsverträge für die obligatorische Unfallversicherung der nicht bei der SUVA versicherten Angestellten werden von der Finanzdirektion abgeschlossen.
 
-<sup>2</sup> Der Staat übernimmt die Hälfte der Prämien für die Nichtberufsunfallversicherung.
+<sup>2</sup> Der Kanton[^1] übernimmt die Hälfte der Prämien für die Nichtberufsunfallversicherung.
 
 <sup>3</sup> Die Finanzdirektion regelt mit einem Kollektiv-Versicherungsvertrag zusätzliche Leistungen zum Obligatorium. Der Beitritt zu dieser Versicherung ist freiwillig. Die Prämien werden von den Angestellten getragen.
 
@@ -1011,39 +1026,39 @@ Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine später
 
 <sup>8</sup> Die Ämter und Gerichte sorgen für die korrekte Meldung der Unfälle und die Weiterleitung des Unfallscheins an die Versicherungsträger.
 
-###### § 103[^11] Kürzung der Lohnfortzahlung
+###### § 103[^1] Kürzung der Lohnfortzahlung
 
-<sup>1</sup> Der Lohn kann gekürzt werden, wenn
+<sup>1</sup> Die Lohnfortzahlung kann gekürzt werden, wenn
 
 - a. die Arbeitsunfähigkeit ganz oder teilweise auf Krankheiten oder Unfallfolgen zurückgeht, die beim Diensteintritt bereits bestanden haben,
 - b. der Unfall oder eine Krankheit von der betroffenen Person absichtlich oder grobfahrlässig herbeigeführt worden oder die Folge einer ausserberuflich bewusst eingegangenen, besonderen Gefährdung ist,
 - c. ärztliche Zeugnisse nicht oder nicht rechtzeitig im Sinne von § 100 eingereicht werden,
-- d. der oder die Angestellte die zumutbare Mitwirkung im Rahmen der Fallbegleitung (Case Management) gemäss § 100 a verweigert,
+- d. die oder der Angestellte die zumutbare Mitwirkung im Rahmen eines Case Managements gemäss § 100 a verweigert,
 - e. die Durchführung einer vertrauensärztlichen Untersuchung verweigert oder verzögert wird.
 
-<sup>2</sup> In solchen Fällen setzt die Direktion im Einvernehmen mit dem Personalamt oder das zuständige oberste kantonale Gericht den Lohn fest.
+<sup>2</sup> In solchen Fällen setzt die Direktion im Einvernehmen mit dem Personalamt oder das zuständige oberste kantonale Gericht die Höhe der Lohnfortzahlung fest.
 
-<sup>3</sup> Bei Nichtberufsunfällen, die wegen groben Selbstverschuldens oder durch Eingehen einer besonderen Gefährdung eingetreten sind, wird der Lohn in der Regel im gleichen Verhältnis gekürzt wie das Taggeld der obligatorischen Unfallversicherung.
+<sup>3</sup> Bei Nichtberufsunfällen, die wegen groben Selbstverschuldens oder durch Eingehen einer besonderen Gefährdung eingetreten sind, wird die Höhe der Lohnfortzahlung in der Regel im gleichen Verhältnis wie das Taggeld der obligatorischen Unfallversicherung gekürzt.
 
 ###### § 104 Anrechnung – a. Taggelder
 
 <sup>1</sup> Taggelder der Invalidenversicherung und der Militärversicherung während Dienstaussetzungen wegen Krankheit und Unfalls werden grundsätzlich auf den Lohn angerechnet.
 
-<sup>2</sup> Taggelder der obligatorischen Unfallversicherung gehen an den Staat, soweit der Lohnanspruch höher ist. In dem Umfang, in dem sie den Lohn übersteigen, werden sie den Angestellten ausbezahlt.
+<sup>2</sup> Taggelder der obligatorischen Unfallversicherung gehen an den Kanton[^1], soweit der Lohnanspruch höher ist. In dem Umfang, in dem sie den Lohn übersteigen, werden sie den Angestellten ausbezahlt.
 
 ###### § 105 b. Renten
 
-<sup>1</sup> Wird wegen Krankheit oder Unfalls eine Rente der obligatorischen Unfallversicherung, der Invalidenversicherung oder der Militärversicherung zugesprochen, hat der Staat das Recht, den Lohn, den er trotz fehlender oder eingeschränkter Arbeitsfähigkeit geleistet hat, bis zum Betrag der für die entsprechende Periode nachzuzahlenden Rente beim Versicherer zurückzufordern.
+<sup>1</sup> Wird wegen Krankheit oder Unfalls eine Rente der obligatorischen Unfallversicherung, der Invalidenversicherung oder der Militärversicherung zugesprochen, hat der Kanton[^1] das Recht, den Lohn, den er trotz fehlender oder eingeschränkter Arbeitsfähigkeit geleistet hat, bis zum Betrag der für die entsprechende Periode nachzuzahlenden Rente beim Versicherer zurückzufordern.
 
 <sup>2</sup> Im Falle künftiger Dienstaussetzungen wegen des Ereignisses, das zur Rente geführt hat, entscheidet die Direktion im Einvernehmen mit der Finanzdirektion oder das zuständige oberste kantonale Gericht über die Anrechnung auf den Lohn.
 
-<sup>3</sup> Wurde die Rente vor Eintritt in den Staatsdienst zugesprochen, wird ihre Anrechnung bei der Anstellung geregelt.
+<sup>3</sup> Wurde die Rente vor Eintritt in den Dienst des Kantons[^1] zugesprochen, wird ihre Anrechnung bei der Anstellung geregelt.
 
 <sup>4</sup> Die Rente wird nicht angerechnet, soweit ihr Grund, namentlich herabgesetzte Leistungsfähigkeit oder Notwendigkeit häufiger Arzt- oder Therapiebesuche, bei der Festsetzung des Lohnes berücksichtigt wurde oder sich nicht auf das Arbeitsverhältnis auswirkt.
 
 ###### § 106 Ansprüche gegenüber Dritten
 
-<sup>1</sup> Erkrankte oder verunfallte Angestellte haben Schadenersatzansprüche gegenüber Dritten bis zur Höhe des bezogenen Lohnes an den Staat abzutreten und bei der Geltendmachung solcher Ansprüche mitzuwirken.
+<sup>1</sup> Erkrankte oder verunfallte Angestellte haben Schadenersatzansprüche gegenüber Dritten bis zur Höhe des bezogenen Lohnes an den Kanton[^1] abzutreten und bei der Geltendmachung solcher Ansprüche mitzuwirken.
 
 <sup>2</sup> Im Falle der Weigerung kann der Lohn entsprechend gekürzt werden.
 
@@ -1057,31 +1072,31 @@ Bei der Begründung eines Pflegekind-Verhältnisses im Hinblick auf eine später
 
 ###### § 108 Grundsätze
 
-<sup>1</sup> Bei Arbeitsunfähigkeit wegen Berufsunfalls und Berufskrankheit im Sinne des Bundesgesetzes über die Unfallversicherung[^25] wird den Angestellten während zwölf Monaten der volle Lohn ausgerichtet. Wiederholte Dienstaussetzungen wegen Berufsunfalls werden für die Lohnzahlung nicht zusammengezählt.
+<sup>1</sup> Bei Arbeitsunfähigkeit wegen Berufsunfalls und Berufskrankheit im Sinne des Bundesgesetzes über die Unfallversicherung[^24] wird den Angestellten während zwölf Monaten der volle Lohn ausgerichtet. Wiederholte Dienstaussetzungen wegen Berufsunfalls werden für die Lohnzahlung nicht zusammengezählt.
 
 <sup>2</sup> Vom dreizehnten Monat an wird der Lohn bis zur Wiederaufnahme der Arbeit oder bis zur Auflösung des Arbeitsverhältnisses wegen Invalidität auf 80% reduziert.
 
-<sup>3</sup> Im Umfang der staatlichen Leistungen gehen Ansprüche der Angestellten gegen haftpflichtige Dritte auf den Staat über.
+<sup>3</sup> Im Umfang der kantonalen[^1] Leistungen gehen Ansprüche der Angestellten gegen haftpflichtige Dritte auf den Kanton[^1] über.
 
 ###### § 109 Invalidität und Tod
 
-<sup>1</sup> Übersteigt der Bruttolohn den Höchstbetrag des in der obligatorischen Unfallversicherung versicherten Verdienstes, richtet der Staat die vom UVG-Versicherer festgesetzte Invaliditäts- oder Hinterlassenenrente auch auf dem nicht versicherten Verdienst aus.
+<sup>1</sup> Übersteigt der Bruttolohn den Höchstbetrag des in der obligatorischen Unfallversicherung versicherten Verdienstes, richtet der Kanton[^1] die vom UVG-Versicherer festgesetzte Invaliditäts- oder Hinterlassenenrente auch auf dem nicht versicherten Verdienst aus.
 
-<sup>2</sup> Eine Komplementärrente der Versicherungskasse für das Staatspersonal[^7] wird auf die Leistungen gemäss Abs. 1 angerechnet.
+<sup>2</sup> Eine Komplementärrente der Vorsorgeeinrichtung wird auf die Leistungen gemäss Abs. 1 angerechnet.[^1]
 
 ###### § 110 Nicht obligatorisch versicherte Personen
 
-Bei Berufsunfällen von Angestellten und Mitgliedern von Behörden im Nebenamt, die nicht nach dem Bundesgesetz über die Unfallversicherung[^25] versichert sind, erbringt der Staat die dort vorgesehenen Leistungen, wenn der Nebenerwerb beim Staat nicht durch die Unfallversicherung aufgrund des Haupterwerbs versichert ist.
+Bei Berufsunfällen von Angestellten und Mitgliedern von Behörden im Nebenamt, die nicht nach dem Bundesgesetz über die Unfallversicherung[^24] versichert sind, erbringt der Kanton[^1] die dort vorgesehenen Leistungen, wenn der Nebenerwerb beim Kanton[^1] nicht durch die Unfallversicherung aufgrund des Haupterwerbs versichert ist.
 
 ## E. Leistungen im Todesfall
 
-###### § 111 Bemessung
+###### § 111[^1] Bemessung
 
-<sup>1</sup> Im Todesfall wird der Lohn für den Sterbemonat weiter ausgerichtet. Den Hinterbliebenen im Sinne der Bestimmungen über die Versicherungskasse für das Staatspersonal wird der Lohn auch für die beiden darauf folgenden Monate weiter ausgerichtet. Hätte ein befristetes Arbeitsverhältnis weniger lang gedauert, besteht der Anspruch in beiden Fällen nur bis zum Zeitpunkt der vorgesehenen Beendigung.[^14]
+<sup>1</sup> Im Todesfall wird der Lohn für den Sterbemonat weiter ausgerichtet. Den Hinterbliebenen im Sinne der Bestimmungen der Vorsorgeeinrichtung wird der Lohn auch für die beiden darauf folgenden Monate weiter ausgerichtet. Hätte ein befristetes Arbeitsverhältnis weniger lang gedauert, besteht der Anspruch in beiden Fällen nur bis zum Zeitpunkt der vorgesehenen Beendigung.
 
-<sup>2</sup> Für die Bemessung ist der volle Lohn, unabhängig von einer vorausgegangenen Kürzung, massgebend. Es besteht kein Anspruch auf Ausrichtung eines Dienstaltersgeschenkes.
+<sup>2</sup> Für die Bemessung ist der volle Lohn, unabhängig von einer vorausgegangenen Kürzung massgebend.
 
-<sup>3</sup> Weiter gehende Leistungen für Hinterbliebene von Angestellten, die nicht der Versicherungskasse für das Staatspersonal[^7] angehört haben, sowie in andern Sonderfällen werden im Einzelfall von der Direktion im Einvernehmen mit dem Personalamt und vom zuständigen obersten kantonalen Gericht festgesetzt.
+<sup>3</sup> Weitergehende Leistungen für Hinterbliebene von Angestellten, die nicht der Vorsorgeeinrichtung angehörten, sowie in anderen Sonderfällen werden im Einzelfall von der Direktion im Einvernehmen mit dem Personalamt und vom zuständigen obersten kantonalen Gericht festgelegt.
 
 ## F. Militär-, Schutz- und Zivildienst
 
@@ -1089,9 +1104,9 @@ Bei Berufsunfällen von Angestellten und Mitgliedern von Behörden im Nebenamt, 
 
 <sup>1</sup> Die Angestellten erhalten während ihrer Abwesenheit wegen obligatorischen Militär- und Schutzdienstes sowie wegen Zivildienstes den vollen Lohn.
 
-<sup>2</sup> Als obligatorischer Militär- und Schutzdienst gelten sämtliche Dienstleistungen, zu denen Dienstpflichtige gemäss der Bundesgesetzgebung verpflichtet werden können, auch solche von Frauen, die sich freiwillig zur Leistung von Militärdienst oder Schutzdienst gemeldet haben.[^5]
+<sup>2</sup> Als obligatorischer Militär- und Schutzdienst gelten sämtliche Dienstleistungen, zu denen Dienstpflichtige gemäss der Bundesgesetzgebung verpflichtet werden können, auch solche von Frauen, die sich freiwillig zur Leistung von Militärdienst oder Schutzdienst gemeldet haben.[^7]
 
-<sup>3</sup> Der Regierungsrat und die obersten kantonalen Gerichte regeln übereinstimmend die Voraussetzungen für die Rückforderung von Lohnleistungen in Fällen, in denen bei Auflösung des Arbeitsverhältnisses die gesamte Dauer der Abwesenheit wegen Militär-, Schutz- oder Zivildienst die gesamte Dauer der Tätigkeit im Staatsdienst überschreitet.
+<sup>3</sup> Der Regierungsrat und die obersten kantonalen Gerichte regeln übereinstimmend die Voraussetzungen für die Rückforderung von Lohnleistungen in Fällen, in denen bei Auflösung des Arbeitsverhältnisses die gesamte Dauer der Abwesenheit wegen Militär-, Schutz- oder Zivildienst die gesamte Dauer der Tätigkeit im Dienst des Kantons[^1] überschreitet.
 
 ###### § 113 Freiwilliger Militär- und Schutzdienst
 
@@ -1169,13 +1184,13 @@ Die Angestellten müssen bevorstehende Militär- und Schutz- und Zivildienstleis
 
 <sup>2</sup> Ein diesen Umfang übersteigender negativer Arbeitszeitsaldo wird am Jahresende mit Überzeit oder Ferienguthaben verrechnet. Ein grösserer positiver Arbeitszeitsaldo verfällt grundsätzlich am Jahresende. Das Amt, Gericht oder Notariat kann den Übertrag bewilligen, wenn eine Kompensation innerhalb des Kalenderjahres aus dienstlichen oder triftigen persönlichen Gründen nicht möglich war.
 
-<sup>3</sup> Bei Auflösung des Arbeitsverhältnisses ist der Arbeitszeitsaldo auf den Zeitpunkt des Austritts auszugleichen. Ein positiver Arbeitszeitsaldo ist ohne Zuschlag zu vergüten, sofern eine Kompensation aus triftigen persönlichen Gründen nicht möglich war. Kann der positive Saldo aus zwingenden dienstlichen Gründen nicht mehr ausgeglichen werden, gilt er als Überzeit. Für Kaderangehörige ab Lohnklasse 24 wird nur Mehrzeit ausbezahlt, wenn sie zusammen mit Überzeit mehr als 120 Stunden beträgt. Ein negativer Arbeitszeitsaldo kann mit dem Lohn verrechnet werden.[^5]
+<sup>3</sup> Bei Auflösung des Arbeitsverhältnisses ist der Arbeitszeitsaldo auf den Zeitpunkt des Austritts auszugleichen. Ein positiver Arbeitszeitsaldo ist ohne Zuschlag zu vergüten, sofern eine Kompensation aus triftigen persönlichen Gründen nicht möglich war. Kann der positive Saldo aus zwingenden dienstlichen Gründen nicht mehr ausgeglichen werden, gilt er als Überzeit. Für Kaderangehörige ab Lohnklasse 24 wird nur Mehrzeit ausbezahlt, wenn sie zusammen mit Überzeit mehr als 120 Stunden beträgt. Ein negativer Arbeitszeitsaldo kann mit dem Lohn verrechnet werden.[^7]
 
 ###### § 122 Arbeit an Samstagen und Sonntagen sowie ausserhalb des Arbeitsplatzes
 
 An Samstagen und Sonntagen sowie ausserhalb des Tagesrahmens oder des Arbeitsplatzes geleistete Arbeitszeit kann mit Zustimmung des zuständigen Amtes, Gerichtes oder Notariates auf den Arbeitszeitsaldo angerechnet werden.
 
-###### § 123[^5] Private Abwesenheiten
+###### § 123[^7] Private Abwesenheiten
 
 Bei bezahlter privater Abwesenheit wird höchstens die vereinbarte Regelarbeitszeit als Arbeitszeit gutgeschrieben.
 
@@ -1205,21 +1220,21 @@ Bei bezahlter privater Abwesenheit wird höchstens die vereinbarte Regelarbeitsz
 
 <sup>2</sup> Ist ein Zeitausgleich aus betrieblichen Gründen nicht möglich, wird die Überzeit ausnahmsweise vergütet.
 
-<sup>3</sup> ...[^24]
+<sup>3</sup> ...[^23]
 
 ###### § 127 c. Zeitzuschlag und Vergütung
 
-<sup>1</sup> Angestellten bis Lohnklasse 16 wird bei Zeitausgleich für Überzeit ein Zeitzuschlag, bei Barvergütung ein Geldzuschlag von 25% gewährt.[^5]
+<sup>1</sup> Angestellten bis Lohnklasse 16 wird bei Zeitausgleich für Überzeit ein Zeitzuschlag, bei Barvergütung ein Geldzuschlag von 25% gewährt.[^7]
 
 <sup>2</sup> Der massgebende Stundenansatz für die Vergütung beträgt bei einer wöchentlichen Arbeitszeit von 42 Stunden = <sup>1</sup>⁄<sub>2184</sub> des Jahreslohnes. Besteht Anspruch auf eine Vergütung für Nacht-, Sonntags- und Schichtdienst, wird diese zusätzlich ausbezahlt, jedoch nicht zum massgebenden Stundenansatz hinzugezählt.
 
-<sup>3</sup> Im Kalenderjahr werden grundsätzlich höchstens 120 Überstunden vergütet. Die Direktion oder das zuständige oberste kantonale Gericht kann ausnahmsweise eine höhere Überstundenzahl vergüten.[^5]
+<sup>3</sup> Im Kalenderjahr werden grundsätzlich höchstens 120 Überstunden vergütet. Die Direktion oder das zuständige oberste kantonale Gericht kann ausnahmsweise eine höhere Überstundenzahl vergüten.[^7]
 
 ###### § 128 d. Kaderpersonal
 
 <sup>1</sup> Angestellten der Lohnklassen 24–29 steht bei erheblichen angeordneten Überzeitleistungen, soweit es der Dienst gestattet, ein Zeitausgleich ohne Zeitzuschlag zu. Als erheblich gelten Überzeitleistungen von mehr als 120 Stunden im Jahr.
 
-<sup>2</sup> Über die ausnahmsweise Vergütung der Überzeit für Angestellte der Klassen 24–29 entscheidet beim Personal der Verwaltung die Direktion, beim Personal der Rechtspflege das zuständige oberste kantonale Gericht. Die Vergütung erfolgt ohne Zuschlag.[^5]
+<sup>2</sup> Über die ausnahmsweise Vergütung der Überzeit für Angestellte der Klassen 24–29 entscheidet beim Personal der Verwaltung die Direktion, beim Personal der Rechtspflege das zuständige oberste kantonale Gericht. Die Vergütung erfolgt ohne Zuschlag.[^7]
 
 ###### § 129 Monatsabrechnung
 
@@ -1264,7 +1279,7 @@ Die Direktionen oder die von ihnen hiezu ermächtigten Ämter können, soweit be
 
 ###### § 134 Besondere Verhältnisse
 
-<sup>1</sup> Die Gesundheitsdirektion regelt für die Ober- und Spitalärztinnen und -ärzte sowie für ihre Angestellten, die dem eidgenössischen Arbeitsgesetz unterstellt sind, den Ausgleich und die Vergütung von Überzeit und von Nacht-, Sonntags-, Schicht- und Pikettdienst.[^5]
+<sup>1</sup> Die Gesundheitsdirektion regelt für die Ober- und Spitalärztinnen und -ärzte sowie für ihre Angestellten, die dem eidgenössischen Arbeitsgesetz unterstellt sind, den Ausgleich und die Vergütung von Überzeit und von Nacht-, Sonntags-, Schicht- und Pikettdienst.[^7]
 
 <sup>2</sup> Die Direktionen können im Einvernehmen mit dem Personalamt für weitere besondere Arbeitsverhältnisse pauschale Vergütungen für Nacht-, Sonntags- und Schichtdienst sowie für Pikettdienst festlegen. Sie können bei besondern Verhältnissen die Dauer des Nachtdienstes bis längstens 08.00 Uhr verlängern.
 
@@ -1276,7 +1291,7 @@ Die Direktionen oder die von ihnen hiezu ermächtigten Ämter können, soweit be
 
 ###### § 135 Schutz und Verfahren bei sexueller Belästigung
 
-<sup>1</sup> Der Staat sorgt durch geeignete präventive Massnahmen für den Schutz der Angestellten gegen sexuelle Belästigung und dafür, dass den Opfern sexueller Belästigungen keine weiteren Nachteile erwachsen.
+<sup>1</sup> Der Kanton[^1] sorgt durch geeignete präventive Massnahmen für den Schutz der Angestellten gegen sexuelle Belästigung und dafür, dass den Opfern sexueller Belästigungen keine weiteren Nachteile erwachsen.
 
 <sup>2</sup> Das Personalamt steht den von sexueller Belästigung betroffenen Personen als Anlaufstelle beratend und unterstützend zur Verfügung. Es kann mit der betroffenen Person und anderen Beteiligten, namentlich mit Vorgesetzten, Gespräche führen. Die obersten kantonalen Gerichte bezeichnen entsprechende Anlaufstellen für ihren Bereich.
 
@@ -1284,7 +1299,7 @@ Die Direktionen oder die von ihnen hiezu ermächtigten Ämter können, soweit be
 
 ###### § 136 Mitarbeiterbeurteilung – a. Grundsatz
 
-<sup>1</sup> Die Angestellten sind von den Vorgesetzten einmal pro Jahr zu beurteilen, ferner in denjenigen Fällen, in denen Gesetz und Verordnung eine zusätzliche Mitarbeiterbeurteilung vorschreiben.[^6]
+<sup>1</sup> Die Angestellten sind von den Vorgesetzten einmal pro Jahr zu beurteilen, ferner in denjenigen Fällen, in denen Gesetz und Verordnung eine zusätzliche Mitarbeiterbeurteilung vorschreiben.[^8]
 
 <sup>2</sup> Ziele der Mitarbeiterbeurteilung sind die Förderung des Personals sowie die Beurteilung der Leistungen und des Verhaltens.
 
@@ -1349,7 +1364,7 @@ Bestehen Zweifel, ob ein geringfügiges Höflichkeitsgeschenk die Unabhängigkei
 - a. für das Personal der Verwaltung die Direktion oder das von ihr ermächtigte Amt, im Falle der Mitwirkung in der Verwaltung einer juristischen Person mit wirtschaftlichen Interessen die Direktion,
 - b. für das Personal der Rechtspflege das zuständige oberste kantonale Gericht oder das dazu ermächtigte Gericht oder Notariatsinspektorat.
 
-<sup>2</sup> Vor der Übernahme einer Nebenbeschäftigung ist die Anstellungsbehörde zu informieren. Diese entscheidet, ob eine Bewilligung eingeholt werden muss. Sie kann auch nachträglich und von sich aus das Einholen einer Bewilligung verlangen.[^5]
+<sup>2</sup> Vor der Übernahme einer Nebenbeschäftigung ist die Anstellungsbehörde zu informieren. Diese entscheidet, ob eine Bewilligung eingeholt werden muss. Sie kann auch nachträglich und von sich aus das Einholen einer Bewilligung verlangen.[^7]
 
 <sup>3</sup> Arbeitszeit, die für eine überwiegend im dienstlichen Interesse ausgeübte Nebenbeschäftigung beansprucht wird, muss nicht ausgeglichen werden. Die Nebeneinkünfte sind mit Ausnahme von Spesenentschädigungen in einem angemessenen Verhältnis zur aufgewendeten Arbeitszeit an die Staatskasse abzuliefern, ausser wenn die Arbeitszeit ausgeglichen wird.
 
@@ -1366,11 +1381,20 @@ Bestehen Zweifel, ob ein geringfügiges Höflichkeitsgeschenk die Unabhängigkei
 
 <sup>3</sup> Die Angestellten können verpflichtet werden, einen angemessenen Teil der Nebeneinkünfte an die Staatskasse abzuliefern, wenn der vorgeschriebene Ausgleich von Arbeitszeit nicht oder nur teilweise möglich ist.
 
-###### § 146 Vertrauensärztliche Untersuchung
+###### § 146[^1] Vertrauensärztliche Untersuchung
 
-Zur Einleitung einer vertrauensärztlichen Untersuchung durch die Versicherungskasse für das Staatspersonal[^7] ist die Direktion oder das zuständige oberste kantonale Gericht zuständig. Die Gesundheitsdirektion kann diese Befugnis auf ihre Betriebe übertragen.
+<sup>1</sup> Zuständig für die Einleitung von vertrauensärztlichen Untersuchungen sind die Direktionen, die obersten kantonalen Gerichte oder die von ihnen ermächtigten Amtsstellen. Die Gesundheitsdirektion kann diese Befugnis auf ihre Betriebe übertragen.
 
-###### § 147[^5] Erfindungen und Urheberrechte an Computerprogrammen
+<sup>2</sup> Vorsorgerechtliche vertrauensärztliche Untersuchungen zur Prüfung einer Berufsinvalidität werden bei der Vorsorgeeinrichtung in Auftrag gegeben.
+
+<sup>3</sup> Dienstrechtliche vertrauensärztliche Untersuchungen können jederzeit angeordnet werden:
+
+- a. zur Prüfung der Arbeitsfähigkeit oder
+- b. zur Durchführung eines Case Managements.
+
+<sup>4</sup> Die Finanzdirektion schliesst mit der Vorsorgeeinrichtung oder einer anderen geeigneten Einrichtung eine Leistungsvereinbarung über die Durchführung der vertrauensärztlichen Untersuchungen aus dienstrechtlichen Gründen ab. Darin werden insbesondere die Kosten, der Datenschutz, der Umgang mit sowie die Fristen für vertrauensärztliche Gutachten geregelt.
+
+###### § 147[^7] Erfindungen und Urheberrechte an Computerprogrammen
 
 <sup>1</sup> Machen Angestellte bei Ausübung ihrer dienstlichen Tätigkeit eine Erfindung oder wirken sie daran mit, so steht die Erfindung im Eigentum des Kantons. Bei Computerprogrammen liegt das ausschliessliche Verwendungsrecht beim Kanton. Die Direktion kann den Angestellten die Auswertung oder das Verwendungsrecht überlassen.
 
@@ -1403,10 +1427,10 @@ Das Personalamt
 - a. erarbeitet und begutachtet rechtsetzende Erlasse, Richtlinien und Weisungen und bearbeitet grundsätzliche Fragen und Massnahmen im Personalwesen,
 - b. stellt die Auslegung und Anwendung des Personalrechts und der Lohnordnung der Gesamtverwaltung nach rechtsgleichen und wirtschaftlichen Grundsätzen sicher, namentlich durch die Koordination der Praxis zwischen den Direktionen und die Abgabe von Empfehlungen,
 - c. koordiniert zusammen mit der Finanzverwaltung die Budgetierung und Rechnungslegung des Personalaufwandes und erstellt die Personal- und Lohnstatistik,
-- d. betreibt das zentrale Personalinformationssystem sowie die zentrale Lohnverarbeitung und koordiniert die Tätigkeit der dezentralen Zahlstellen,
+- d. [^1] ist zuständig für das zentrale Personalmanagement- und Lohnadministrationssystem sowie die zentrale Lohnverarbeitung, koordiniert die Tätigkeit der dezentralen Zahlstellen und erlässt die notwendigen Weisungen,
 - e. plant und entwickelt in Zusammenarbeit mit weiteren Fachstellen organisatorische, administrative und technische Hilfsmittel für die Personalführung,
 - f. begutachtet Fragen aus einzelnen Arbeitsverhältnissen und wird zum Mitbericht eingeladen in personalrechtlichen Rekursverfahren der Direktionen und vor dem Regierungsrat sowie in Beschwerde- und Klageverfahren vor Gericht,
-- g. plant und organisiert die zentrale Aus- und Weiterbildung, führt die Schulungsmassnahmen durch und ist verantwortlich für die Ausbildung der kaufmännischen und der Bürolehrlinge der Zentral- und der Bezirksverwaltung,
+- g. [^1] plant und organisiert die zentrale Aus- und Weiterbildung, führt die Schulungsmassnahmen durch und ist verantwortlich für die Ausbildung der kaufmännischen Lernenden und der Informatiklernenden der Zentral- und Bezirksverwaltung,
 - h. sorgt für die angemessene Information und Instruktion der Dienststellen und des Personals über personelle Angelegenheiten und leistet Öffentlichkeitsarbeit,
 - i. berät im Einvernehmen mit den beteiligten Direktionen die Ämter und das Personal in personellen Angelegenheiten sowie in Versetzungs- und Wiedereingliederungsfällen, plant und koordiniert die Personalbetreuung,
 - k. erledigt weitere ihm zugewiesene Aufgaben im Personalbereich.
@@ -1444,9 +1468,9 @@ Das Personalamt
 
 Der Regierungsrat regelt die Höchstarbeitszeit, die maximale Präsenzzeit sowie die Kompensationsansprüche.
 
-###### § 154[^28] Versicherungen
+###### § 154[^1] Versicherungen
 
-Für die klinisch tätigen Assistenz-, Ober- sowie Spitalärztinnen und -ärzte bleiben besondere Regelungen der Finanzdirektion im Einvernehmen mit den vorgesetzten Direktionen hinsichtlich des Verhältnisses zur Versicherungskasse für das Staatspersonal[^7] vorbehalten.
+Für die klinisch tätigen Assistenz-, Ober- sowie Spitalärztinnen und -ärzte bleiben besondere Regelungen der Finanzdirektion im Einvernehmen mit den zuständigen Direktionen hinsichtlich des Verhältnisses zur Vorsorgeeinrichtung vorbehalten.
 
 ## B. Betriebsangestellte
 
@@ -1467,13 +1491,13 @@ Die zuständigen Direktionen legen mit Zustimmung der Finanzdirektion zusätzlic
 
 <sup>2</sup> Das Amt für Landschaft und Natur regelt die tägliche Arbeitszeit. Bei Akkordarbeit darf die Arbeitszeit 50 Stunden in der Woche und 2184 Stunden im Jahrestotal nicht überschreiten.
 
-###### § 157[^5] Landwirtschaftliche Angestellte
+###### § 157[^7] Landwirtschaftliche Angestellte
 
 Die wöchentliche Arbeitszeit der landwirtschaftlichen Angestellten beträgt im Jahresdurchschnitt höchstens 48 Stunden.
 
-###### § 158 Betriebsangestellte der Zentralwäscherei und des Wäschereibetriebes der Strafanstalt
+###### § 158[^1] Betriebsangestellte des Wäschereibetriebs der Strafanstalt
 
-Die zuständigen Direktionen regeln mit Zustimmung der Finanzdirektion die Vergütung für Angestellte, die vorübergehend an Arbeitsplätzen mit besonders schwerer oder schmutziger Arbeit oder solchen mit besonders starker Hitzeeinwirkung beschäftigt sind.
+Die zuständige Direktion regelt mit Zustimmung der Finanzdirektion die Vergütung für Angestellte, die vorübergehend an Arbeitsplätzen mit besonders schwerer oder schmutziger Arbeit oder solchen mit besonders starker Hitzeeinwirkung beschäftigt sind.
 
 ###### § 159 Hausdienst
 
@@ -1481,17 +1505,23 @@ Die zuständigen Direktionen regeln mit Zustimmung der Finanzdirektion die Verg�
 
 <sup>2</sup> Befinden sich Dienststellen aus verschiedenen Zuständigkeitsbereichen in enger Nachbarschaft, ist der Reinigungsdienst innerhalb eines Gebäudes oder Gebäudekomplexes von derjenigen Stelle zu betreuen, der die Hausvorstandsaufgabe obliegt oder welche die grösste Reinigungsfläche aufweist.
 
-###### § 160 Zulage als Gruppenführerin oder Gruppenführer
+###### § 160[^1] Zulage als Gruppenführerin oder Gruppenführer
 
-Betriebsangestellten der Ämter der Baudirektion und der Volkswirtschaftsdirektion sowie der Zentralwäscherei und des Wäschereibetriebs der Strafanstalt wird eine Zulage von Fr. 2.50 in der Stunde ausgerichtet, wenn sie vorübergehend als Vorarbeiterin oder Vorarbeiter einer Gruppe von in der Regel mindestens drei Mitarbeiterinnen oder Mitarbeitern tätig sind.
+Betriebsangestellten der Ämter der Baudirektion und der Volkswirtschaftsdirektion sowie des Wäschereibetriebs der Strafanstalt wird eine Zulage von Fr. 2.75 in der Stunde ausgerichtet, wenn sie vorübergehend als Vorarbeiterin oder Vorarbeiter einer Gruppe von in der Regel mindestens drei Mitarbeiterinnen oder Mitarbeitern tätig sind.
 
 ## C. Besondere Arbeitsverhältnisse
 
+###### § 160a[^6] Wiederanstellung nach Erreichen der Altersgrenze
+
+<sup>1</sup> Angestellte können nach Erreichen der Altersgrenze gemäss § 24 c des Personalgesetzes[^11] für längstens ein Jahr befristet wiederangestellt werden, wenn die dienstlichen Verhältnisse es erfordern. In begründeten Fällen kann die befristete Anstellung jeweils um ein Jahr verlängert werden.
+
+<sup>2</sup> Anstellung und Verlängerung bedürfen der Zustimmung der Direktion oder des zuständigen obersten kantonalen Gerichts.
+
 ###### § 161 Aushilfen
 
-<sup>1</sup> Aushilfen sind Angestellte, die ausserhalb des Stellenplans befristet für längstens zwölf Monate angestellt werden. Aushilfen als Ersatz für arbeitsunfähige Angestellte können bis längstens zwei Jahre angestellt werden.[^11]
+<sup>1</sup> Aushilfen sind Angestellte, die ausserhalb des Stellenplans befristet für längstens zwölf Monate angestellt werden. Aushilfen als Ersatz für arbeitsunfähige Angestellte können bis längstens zwei Jahre angestellt werden.[^25]
 
-<sup>2</sup> Die Direktionen, die obersten kantonalen Gerichte oder die von ihnen ermächtigten Amtsstellen können im Rahmen des Budgets Aushilfen anstellen.[^6]
+<sup>2</sup> Die Direktionen, die obersten kantonalen Gerichte oder die von ihnen ermächtigten Amtsstellen können im Rahmen des Budgets Aushilfen anstellen.[^8]
 
 <sup>3</sup> Für das Arbeitsverhältnis gilt diese Verordnung, soweit der Regierungsrat und die obersten kantonalen Gerichte keine besondern Vorschriften erlassen.
 
@@ -1505,21 +1535,21 @@ Betriebsangestellten der Ämter der Baudirektion und der Volkswirtschaftsdirekti
 
 <sup>3</sup> Die Anstellung und Entlöhnung von Auditorinnen und Auditoren der Rechtspflege wird durch übereinstimmende Vorschriften der obersten kantonalen Gerichte im Einvernehmen mit der Finanzdirektion geregelt.
 
-###### § 163 Lehrlinge
+###### § 163[^1] Lernende
 
-<sup>1</sup> Lehrstellen nach der Bundesgesetzgebung über die Berufsbildung[^2] sowie solche für die Berufe der Gesundheitspflege werden mit dem Stellenplan festgesetzt.
+<sup>1</sup> Lehrstellen nach der Bundesgesetzgebung über die Berufsbildung[^3] sowie solche für die Berufe der Gesundheitspflege werden mit dem Stellenplan festgesetzt.
 
-<sup>2</sup> Die Löhne für Lehrlinge nach der Bundesgesetzgebung über die Berufsbildung[^2] werden von der Finanzdirektion und von den obersten kantonalen Gerichten im Einvernehmen mit der Finanzdirektion im Rahmen ortsüblicher Ansätze festgesetzt. Die Löhne für die Lehrlinge der Berufe der Gesundheitspflege werden von der Gesundheitsdirektion im Einvernehmen mit der Finanzdirektion festgelegt.
+<sup>2</sup> Die Löhne der Lernenden nach der Bundesgesetzgebung über die Berufsbildung werden von der Finanzdirektion und von den obersten kantonalen Gerichten im Einvernehmen mit der Finanzdirektion im Rahmen ortsüblicher Ansätze festgesetzt. Die Löhne der Lernenden der Berufe der Gesundheitspflege werden von der Gesundheitsdirektion im Einvernehmen mit der Finanzdirektion festgesetzt.
 
-<sup>3</sup> Kaufmännische und Bürolehrlinge der Zentral- und Bezirksverwaltung werden vom Personalamt angestellt, andere Lehrlinge nach Abs. 2 Satz 1 vom zuständigen Amt. Die Anstellung von Lehrlingen der Rechtspflege erfolgt durch die obersten kantonalen Gerichte, die Gerichte und die Notariate.
+<sup>3</sup> Kaufmännische Lernende und Informatiklernende der Zentral- und Bezirksverwaltung werden vom Personalamt angestellt, andere Lernende nach Abs. 2 Satz 1 vom zuständigen Amt. Die Anstellung von Lernenden der Rechtspflege erfolgt durch die obersten kantonalen Gerichte, die Gerichte und die Notariate.
 
-<sup>4</sup> Der Lehrvertrag untersteht dem öffentlichen Recht, vorbehältlich der zwingenden Bestimmungen des Schweizerischen Obligationenrechts[^9].
+<sup>4</sup> Der Lehrvertrag untersteht dem öffentlichen Recht, vorbehältlich der zwingenden Bestimmungen des Schweizerischen Obligationenrechts[^10].
 
 # XI. Übergangs- und Schlussbestimmungen
 
 ###### § 164 Abgabe von Gesetz und Verordnungen
 
-<sup>1</sup> Die Ämter und Gerichte übergeben den Angestellten das Personalgesetz[^10] und die massgebenden Verordnungen oder eine gleichwertige Übersicht bei Beginn des Arbeitsverhältnisses und informieren über Änderungen.
+<sup>1</sup> Die Ämter und Gerichte übergeben den Angestellten das Personalgesetz[^11] und die massgebenden Verordnungen oder eine gleichwertige Übersicht bei Beginn des Arbeitsverhältnisses und informieren über Änderungen.
 
 <sup>2</sup> Die Angestellten haben Anspruch auf kostenlosen Bezug von neuen Ausgaben und Nachträgen der Verordnungen. Sie beziehen diese bei der für sie zuständigen Personaldienststelle.
 
@@ -1536,11 +1566,11 @@ Bei der Erteilung jeder Bewilligung wird deren Gültigkeitsdauer bestimmt.
 
 ###### § 167 Berechnung der Dienstjahre
 
-Arbeitsverhältnisse, die bei der staatlichen Zentral- und Bezirksverwaltung, einschliesslich Universität und Fachhochschulen, den Gerichten und Notariaten vor dem Inkrafttreten dieser Verordnung Bestand hatten, werden ungeachtet des Beschäftigungsgrades für die Berechnung der Dienstjahre mit berücksichtigt.
+Arbeitsverhältnisse, die bei der kantonalen[^1]
 
-###### § 168 Anpassung von Personaldossiers
+Zentral- und Bezirksverwaltung, einschliesslich Universität und Fachhochschulen, den Gerichten und Notariaten vor dem Inkrafttreten dieser Verordnung Bestand hatten, werden ungeachtet des Beschäftigungsgrades für die Berechnung der Dienstjahre mit berücksichtigt.
 
-Die Anpassung der bestehenden Personaldossiers an die Bestimmungen gemäss § 22 soll innert einer Legislaturperiode nach Inkrafttreten dieser Verordnung erfolgen.
+###### § 168[^26]
 
 ###### § 169 Inkrafttreten; Aufhebung bisherigen Rechts
 
@@ -1548,7 +1578,7 @@ Die Anpassung der bestehenden Personaldossiers an die Bestimmungen gemäss § 22
 
 <sup>2</sup> Die nachstehenden Verordnungen, Vollziehungsbestimmungen und Beschlüsse werden auf diesen Zeitpunkt aufgehoben: . . .[^29]
 
-<sup>3</sup> Frühere Weisungen und Richtlinien der Personalkommission gelten bis zum Erlass sie ersetzender Bestimmungen weiter, sofern sie dem Personalgesetz[^10], der Personalverordnung[^4] und dieser Verordnung nicht widersprechen.
+<sup>3</sup> Frühere Weisungen und Richtlinien der Personalkommission gelten bis zum Erlass sie ersetzender Bestimmungen weiter, sofern sie dem Personalgesetz[^11], der Personalverordnung[^5] und dieser Verordnung nicht widersprechen.
 
 # Anhang 1: Einreihungsplan
 
@@ -1656,7 +1686,7 @@ Waldarbeiter/in
 
 Weibel/in
 
-# Klasse 8[^30][^3]
+# Klasse 8[^30][^4]
 
 Betriebsangestellte/r
 
@@ -2078,7 +2108,7 @@ Verwaltungssekretär/in mbA
 
 Vorarbeiter/in
 
-# Klasse 15[^30][^3]
+# Klasse 15[^30][^4]
 
 Aktivierungsfachfrau/-mann HF
 
@@ -2294,7 +2324,7 @@ Werkstattchef/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 17[^30][^3][^32]
+# Klasse 17[^30][^4][^32]
 
 Adjunkt/in
 
@@ -2376,7 +2406,9 @@ Psychologe/-login
 
 Rechnungssekretär/in
 
-Revisor/in Sektorleiter/in
+Revisor/in
+
+Sektorleiter/in
 
 Sozialarbeiter/in
 
@@ -2400,7 +2432,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 18[^30][^3][^32]
+# Klasse 18[^30][^4][^32]
 
 Abteilungschef/in
 
@@ -2498,7 +2530,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 19[^30][^3][^32]
+# Klasse 19[^30][^4][^32]
 
 Abteilungschef/in
 
@@ -2586,7 +2618,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 20[^30][^3][^32]
+# Klasse 20[^30][^4][^32]
 
 Abteilungschef/in
 
@@ -2670,7 +2702,7 @@ Wissenschaftliche/r Bibliothekar/in
 
 Wissenschaftliche/r Mitarbeiter/in
 
-# Klasse 21[^30][^3]
+# Klasse 21[^30][^4]
 
 Abteilungschef/in
 
@@ -2742,7 +2774,7 @@ Wissenschaftliche/r Bibliothekar/in mbA
 
 Wissenschaftliche/r Mitarbeiter/in mbA
 
-# Klasse 22[^30][^3]
+# Klasse 22[^30][^4]
 
 Abteilungschef/in
 
@@ -2804,7 +2836,7 @@ Wissenschaftliche/r Bibliothekar/in mbA
 
 Wissenschaftliche/r Mitarbeiter/in mbA
 
-# Klasse 23[^30][^3][^32]
+# Klasse 23[^30][^4][^32]
 
 Abteilungschef/in
 
@@ -2852,7 +2884,7 @@ Wissenschaftliche/r Abteilungsleiter/in
 
 Wissenschaftliche/r Mitarbeiter/in mbA
 
-# Klasse 24[^30][^3]
+# Klasse 24[^30][^4]
 
 Amtschef/in
 
@@ -2890,7 +2922,7 @@ Statthalter/in
 
 Stellvertretende/r Kanzleichef/in des Baurekursgerichts
 
-# Klasse 25[^30][^3][^32]
+# Klasse 25[^30][^4][^32]
 
 Amtschef/in
 
@@ -2924,7 +2956,7 @@ Stellvertreter/in des/der Generalsekretärs/-sekretärin
 
 Verwaltungsdirektor/in
 
-# Klasse 26[^33][^3][^32]
+# Klasse 26[^33][^4][^32]
 
 Abteilungspräsident/in des Steuerrekursgerichts
 
@@ -2952,7 +2984,7 @@ Stellvertreter/in des/der Generalsekretärs/-sekretärin
 
 Verwaltungsdirektor/in
 
-# Klasse 27[^33][^3][^32]
+# Klasse 27[^33][^4][^32]
 
 Amtschef/in
 
@@ -3070,32 +3102,32 @@ Staatsschreiber/in
 | Anlaufstufe 1 | 77 802 | 82 760 | 88 185 | 94 109 | 99 758 | 106 749 | 113 517 | 121 678 | 130 467 | 139 911 | 150 040 | 160 880 | 172 461 | 184 814 |
 | Anlaufstufe 2 | 75 038 | 79 815 | 85 047 | 90 754 | 96 168 | 102 905 | 110 193 | 117 265 | 125 735 | 134 837 | 144 596 | 155 043 | 166 208 | 178 111 |
 
-[^1]: OS 55, 249.
-[^2]: SR 412.10.
-[^3]: Fassung gemäss RRB vom 14. September 2011 (OS 66, 814; ABl 2011, 2717). In Kraft seit 1. Dezember 2011.
-[^4]: LS 177.11.
-[^5]: Fassung gemäss RRB vom 6. Dezember 2005 (OS 60, 520; ABl 2005, 1550). In Kraft seit 1. Januar 2006.
-[^6]: Fassung gemäss RRB vom 17. Juni 2009 (OS 65, 103; ABl 2010, 106). In Kraft seit 1. Januar 2010.
-[^7]: LS 177.21.
-[^8]: Eingefügt durch RRB vom 4. Juni 2008 (OS 63, 341; ABl 2008, 905). In Kraft seit 1. Juli 2008.
-[^9]: SR 220.
-[^10]: LS 177.10.
-[^11]: Fassung gemäss RRB vom 24. Oktober 2007 (OS 62, 455; ABl 2007, 1984). In Kraft seit 1. April 2008.
+[^1]: Fassung gemäss RRB vom 23. November 2016 (OS 72, 32; ABl 2016-12-09). In Kraft seit 1. März 2017.
+[^2]: OS 55, 249.
+[^3]: SR 412.10.
+[^4]: Fassung gemäss RRB vom 14. September 2011 (OS 66, 814; ABl 2011, 2717). In Kraft seit 1. Dezember 2011.
+[^5]: LS 177.11.
+[^6]: Eingefügt durch RRB vom 23. November 2016 (OS 72, 32; ABl 2016-12-09). In Kraft seit 1. März 2017.
+[^7]: Fassung gemäss RRB vom 6. Dezember 2005 (OS 60, 520; ABl 2005, 1550). In Kraft seit 1. Januar 2006.
+[^8]: Fassung gemäss RRB vom 17. Juni 2009 (OS 65, 103; ABl 2010, 106). In Kraft seit 1. Januar 2010.
+[^9]: Eingefügt durch RRB vom 4. Juni 2008 (OS 63, 341; ABl 2008, 905). In Kraft seit 1. Juli 2008.
+[^10]: SR 220.
+[^11]: LS 177.10.
 [^12]: LS 432.11; heute: LS 170.6.
-[^13]: LS 432.111; heute: LS 170.61.
+[^13]: Fassung gemäss RRB vom 7. Juni 2016 (OS 71, 369; ABl 2016-06-24). In Kraft seit 1. Januar 2017.
 [^14]: Fassung gemäss RRB vom 11. Februar 2009 (OS 64, 109; ABl 2009, 347). In Kraft seit 1. Januar 2009.
-[^15]: Fassung gemäss RRB vom 7. Juni 2016 (OS 71, 369; ABl 2016-06-24). In Kraft seit 1. Januar 2017.
-[^16]: Fassung gemäss RRB vom 5. Mai 2004 (OS 59, 138). In Kraft seit 1. Januar 2005.
-[^17]: Aufgehoben durch RRB vom 5. Mai 2004 (OS 59, 138). In Kraft seit 1. Januar 2005.
-[^18]: Fassung gemäss RRB vom 3. Dezember 2003 (OS 58, 269). In Kraft seit 1. Januar 2004.
-[^19]: Aufgehoben durch RRB vom 3. Dezember 2003 (OS 58, 269). In Kraft seit 1. Januar 2004.
-[^20]: Aufgehoben durch RRB vom 11. Februar 2009 (OS 64, 109; ABl 2009, 347). In Kraft seit 1. Januar 2009.
-[^21]: Fassung gemäss RRB vom 26. November 2008 (OS 63, 618; ABl 2008, 2192). In Kraft seit 1. Januar 2009.
-[^22]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 483; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
-[^23]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 344; ABl 2008, 913). In Kraft seit 1. Juli 2008.
-[^24]: Aufgehoben durch RRB vom 6. Dezember 2005 (OS 60, 520; ABl 2005, 1550). In Kraft seit 1. Januar 2006.
-[^25]: SR 832.20.
-[^26]: Eingefügt durch RRB vom 24. Oktober 2007 (OS 62, 455; ABl 2007, 1984). In Kraft seit 1. April 2008.
+[^15]: Fassung gemäss RRB vom 5. Mai 2004 (OS 59, 138). In Kraft seit 1. Januar 2005.
+[^16]: Aufgehoben durch RRB vom 5. Mai 2004 (OS 59, 138). In Kraft seit 1. Januar 2005.
+[^17]: Fassung gemäss RRB vom 3. Dezember 2003 (OS 58, 269). In Kraft seit 1. Januar 2004.
+[^18]: Aufgehoben durch RRB vom 3. Dezember 2003 (OS 58, 269). In Kraft seit 1. Januar 2004.
+[^19]: Aufgehoben durch RRB vom 11. Februar 2009 (OS 64, 109; ABl 2009, 347). In Kraft seit 1. Januar 2009.
+[^20]: Fassung gemäss RRB vom 26. November 2008 (OS 63, 618; ABl 2008, 2192). In Kraft seit 1. Januar 2009.
+[^21]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 483; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
+[^22]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 344; ABl 2008, 913). In Kraft seit 1. Juli 2008.
+[^23]: Aufgehoben durch RRB vom 6. Dezember 2005 (OS 60, 520; ABl 2005, 1550). In Kraft seit 1. Januar 2006.
+[^24]: SR 832.20.
+[^25]: Fassung gemäss RRB vom 24. Oktober 2007 (OS 62, 455; ABl 2007, 1984). In Kraft seit 1. April 2008.
+[^26]: Aufgehoben durch RRB vom 23. November 2016 (OS 72, 32; ABl 2016-12-09). In Kraft seit 1. März 2017.
 [^27]: Fassung gemäss RRB vom 10. Dezember 2014 (OS 69, 618; ABl 2014-12-19). In Kraft seit 1. Januar 2015.
 [^28]: Fassung gemäss RRB vom 11. Dezember 2002 (OS 57, 352). In Kraft seit 1. Januar 2003.
 [^29]: Text siehe OS 55, 296.
@@ -3104,9 +3136,12 @@ Staatsschreiber/in
 [^32]: Fassung gemäss RRB vom 19. August 2015 (OS 70, 357; ABl 2015-08-28). In Kraft seit 1. Januar 2016.
 [^33]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 451). In Kraft seit 1. Januar 2005.
 [^34]: Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
-[^35]: Aufgehoben; OS 48, 389.
-[^36]: Fassung gemäss RRB vom 16. Mai 2001 (OS 56, 607). In Kraft seit 1. Juli 2001.
-[^37]: Fassung gemäss RRB vom 24. Juli 2002 (OS 57, 271). In Kraft seit 1. September 2002.
-[^38]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 341; ABl 2008, 905). In Kraft seit 1. Juli 2008.
-[^39]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
-[^40]: Fassung gemäss RRB vom 17. November 2010 (OS 65, 997; ABl 2010, 2610). In Kraft seit 1. Januar 2011.
+[^35]: Obsolet.
+[^36]: Aufgehoben; OS 48, 389.
+[^37]: LS 432.111; heute: LS 170.61.
+[^38]: Fassung gemäss RRB vom 16. Mai 2001 (OS 56, 607). In Kraft seit 1. Juli 2001.
+[^39]: Fassung gemäss RRB vom 24. Juli 2002 (OS 57, 271). In Kraft seit 1. September 2002.
+[^40]: Eingefügt durch RRB vom 24. Oktober 2007 (OS 62, 455; ABl 2007, 1984). In Kraft seit 1. April 2008.
+[^41]: Fassung gemäss RRB vom 4. Juni 2008 (OS 63, 341; ABl 2008, 905). In Kraft seit 1. Juli 2008.
+[^42]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
+[^43]: Fassung gemäss RRB vom 17. November 2010 (OS 65, 997; ABl 2010, 2610). In Kraft seit 1. Januar 2011.
