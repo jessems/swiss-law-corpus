@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.5"
 title: "Reglement für die Aufnahme in die kantonalen Handelsmittelschulen"
 lang: "de"
-version: "2014-08-18"
-source: "https://www.lexfind.ch/tolv/131223/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/131226/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23332"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ A. Allgemeine Bestimmungen
 (10. Schuljahr) der zürcherischen Sekundarstufe oder eine gleichwertige Ausbildung voraus.
 2 Es werden Schüler zu den Aufnahmeprüfungen zugelassen, die
 zum Zeitpunkt der Anmeldung die Abteilungen A oder B der Sekundarstufe besuchen.7
-§ 1a.
+§ 1 a.
 § 2. 1 In die 1. Klasse werden nur Bewerber zugelassen, die nicht Altersgrenze
 vor dem 1. Mai des Eintrittsjahres das 17. Altersjahr vollenden. Bei
 einem späteren Eintritt verschiebt sich diese Altersgrenze entsprechend.
@@ -40,7 +40,7 @@ des Wohnortes).
 len. Für ausserordentliche Prüfungen ist eine Gebühr zu entrichten.
 § 5. Die Prüfungen sind nicht öffentlich.
 
-1. 10. 14 - 86
+1. 4. 17 - 96
 
 Ausschluss der
 Öffentlichkeit
@@ -60,13 +60,20 @@ werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen 
 Prüfungsfächer
 
 § 7. Die Prüfungsfächer sind Deutsch, Französisch und Mathematik.
+§ 8.9 1 Die schriftliche Prüfung findet verteilt auf zwei Tage statt.
+2 Geprüft werden:
 
 Schriftliche
 Prüfung
 
-§ 8.7 1 Die schriftliche Prüfung findet verteilt auf zwei Tage statt.
-Sie umfasst folgende Teile:
+Fach
+
+Prüfungsteile
+
+Dauer
+
 Deutsch:
+
 Verfassen eines Textes
 90 Minuten
 Textverständnis und
@@ -80,9 +87,8 @@ Mathematik:
 Arithmetik/Algebra
 und Geometrie
 90 Minuten
-2 Die Prüfungsaufgaben und die Bewertungsrichtlinien werden
+3 Die Prüfungsaufgaben und die Bewertungsrichtlinien werden
 durch Fachkommissionen erstellt, die aus Mittelschul- und Sekundarlehrpersonen zusammengesetzt sind. Die Leistung wird von Mittelschullehrpersonen bewertet, Sekundarlehrpersonen wirken als Experten mit.
-
 Mündliche
 Prüfung
 
@@ -92,24 +98,24 @@ Sie dauert pro Fach und Schüler etwa 15 Minuten.
 
 Prüfungsnoten
 
-§ 10.7 1 Die Noten der einzelnen Prüfungsteile gemäss §§ 8 Abs. 1
-und 9 Abs. 1 werden in ganzen, halben oder Viertelnoten ausgedrückt.
-2 Die Note der schriftlichen Prüfung setzt sich aus den Noten der
-drei Prüfungsteile zusammen mit folgender Gewichtung: Mathematik
-40%, Deutsch 40%, Französisch 20%. Sie wird in zwei Dezimalstellen
-ausgedrückt. Zur Ermittlung der schriftlichen Note im Fach Deutsch
-haben die Noten für den verfassten Text sowie für Textverständnis und
-Sprachbetrachtung je hälftiges Gewicht. Die Note im Fach Deutsch
-wird in zwei Dezimalstellen ausgedrückt.
-3 Die Note der mündlichen Prüfung setzt sich aus den Noten in den
-einzelnen Fächern zusammen mit folgender Gewichtung: Mathematik
-40%, Deutsch 40%, Französisch 20%. Sie wird in zwei Dezimalstellen
-ausgedrückt.
+§ 10.9 1 Die Noten der schriftlichen Prüfungsteile und der mündlichen Prüfungsfächer werden in Viertelnoten ausgedrückt.
+2 Zur Ermittlung der Note der schriftlichen Prüfung im Fach Deutsch
+haben die Noten der Prüfungsteile je hälftiges Gewicht. Die Note im
+Fach Deutsch wird in zwei Dezimalstellen ausgedrückt.
+
 2
 
 Aufnahme in die kant. Handelsmittelschulen – Reglement
 
 413.250.5
+
+3 Die Noten der schriftlichen und der mündlichen Prüfungen setzen
+sich aus den Noten der Prüfungsfächer zusammen mit folgender Gewichtung:
+a. Deutsch
+40%,
+b. Französisch 20%,
+c. Mathematik 40%.
+4 Sie werden in zwei Dezimalstellen ausgedrückt.
 
 §§ 11 und 12.8
 § 13.7 1 Wer in der schriftlichen Prüfung eine Note von mindes- Aufnahmetens 3,87 erreicht, wird aufgenommen, wer eine solche von weniger als entscheid
@@ -133,20 +139,21 @@ eine Aufnahmeprüfung gemäss § 13 ablegen, wenn ein prüfungsfreier
 § 15. Die übrigen Mittelschüler haben sich den gleichen Bedingungen zu unterziehen wie die Kandidaten gemäss § 13.
 § 16. 1 Die Aufnahme in die 1. Klasse erfolgt für eine Probezeit Probezeit
 von einem Semester. Nach Ablauf der Probezeit entscheidet der Klassenkonvent gemäss Promotionsreglement über die endgültige Aufnahme.6
-2 Schüler, welche die Aufnahmeprüfung, nicht aber die Probezeit
-bestanden haben, werden im darauffolgenden Jahr prüfungsfrei wieder
-in die Probezeit aufgenommen, sofern sie die Altersgrenze gemäss § 2
-nicht überschritten haben.
-3 Die bestandene Aufnahmeprüfung berechtigt zum Eintritt in die
-Probezeit nur im unmittelbar folgenden Schuljahr.
 
-1. 10. 14 - 86
+1. 4. 17 - 96
 
 3
 
 413.250.5
 
 Aufnahme in die kant. Handelsmittelschulen – Reglement
+
+2 Schüler, welche die Aufnahmeprüfung, nicht aber die Probezeit
+bestanden haben, werden im darauffolgenden Jahr prüfungsfrei wieder
+in die Probezeit aufgenommen, sofern sie die Altersgrenze gemäss § 2
+nicht überschritten haben.
+3 Die bestandene Aufnahmeprüfung berechtigt zum Eintritt in die
+Probezeit nur im unmittelbar folgenden Schuljahr.
 
 C. Aufnahme in höhere Klassen oder in die 1. Klasse im Laufe
 des Schuljahres
@@ -183,20 +190,18 @@ grundsätzlich eine Aufnahmeprüfung nach Anordnung der Schulleitung
 zu bestehen. Eine allfällige Repetition und allfällige Provisorien werden
 angerechnet.
 
-D. Schulinterner Übertritt
-Prüfungsfreier
-Übertritt Gymnasium Wirtschaftlich-rechtliches Profil/
-Handelsmittelschule
-
-§ 21. Am Ende der Probezeit kann ein prüfungsfreier Übertritt
-vom Gymnasium mit wirtschaftlich-rechtlichem Profil in die Handelsmittelschule erfolgen. Voraussetzung ist die definitive Aufnahme gemäss
-§ 16.
-
 4
 
 Aufnahme in die kant. Handelsmittelschulen – Reglement
 
 413.250.5
+
+D. Schulinterner Übertritt
+§ 21. Am Ende der Probezeit kann ein prüfungsfreier Übertritt Prüfungsfreier
+vom Gymnasium mit wirtschaftlich-rechtlichem Profil in die Handels- Übertritt GymWirtmittelschule erfolgen. Voraussetzung ist die definitive Aufnahme gemäss nasium
+schaftlich-recht§ 16.
+liches Profil/
+Handelsmittelschule
 
 E. Besondere Bestimmungen
 § 22. Schulleitung oder zuständige Konvente können bei ihren Freie
@@ -222,7 +227,19 @@ Inkrafttreten: 1. März 2010.
 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates
 vom 10. Januar 1995.
 4 LS 413.21.
-5 Fassung gemäss RRB vom 6. Juli 2011 (OS 66, 573; ABl 2011, 1952). In Kraft
+2
+
+1. 4. 17 - 96
+
+5
+
+413.250.5
+
+5
+
+Aufnahme in die kant. Handelsmittelschulen – Reglement
+
+Fassung gemäss RRB vom 6. Juli 2011 (OS 66, 573; ABl 2011, 1952). In Kraft
 seit 22. August 2011.
 6 Fassung gemäss RRB vom 8. Februar 2012 (OS 67, 148; ABl 2012, 289). In
 Kraft seit 20. August 2012.
@@ -230,8 +247,7 @@ Kraft seit 20. August 2012.
 Kraft seit 18. August 2014.
 8 Aufgehoben durch RRB vom 8. Februar 2012 (OS 67, 148; ABl 2012, 289). In
 Kraft seit 18. August 2014.
-2
+9 Fassung gemäss RRB vom 15. November 2016 (OS 72, 25; ABl 2016-11-25).
+In Kraft seit 1. März 2017.
 
-1. 10. 14 - 86
-
-5
+6
