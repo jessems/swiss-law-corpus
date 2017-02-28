@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "897d"
 title: "Vollziehungsverordnung zum Dekret über Massnahmen zur Förderung des sozialen Wohnungsbaues"
 lang: "de"
-version: "2008-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/897d/versions/2782/show_as_json"
+version: "2017-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/897d/versions/2999/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10916"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollziehungsverordnung<br>zum Dekret über Massnahmen zur Förderung des sozialen Wohnungsbaues
 
-vom 03.10.1958 (Stand 01.01.2008)
+vom 03.10.1958 (Stand 01.03.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -294,11 +294,11 @@ beschliesst:
 
 # 5 Schlussbestimmungen
 
-###### § 36 Vollzug, Wohnbaukommission
+###### § 36 Vollzug \*
 
 <sup>1</sup> Mit dem Vollzug des Dekretes[^16] und dieser Verordnung werden das kantonale Finanzdepartement und die ihm unterstellte kantonale Dienststelle Immobilien beauftragt.
 
-<sup>2</sup> Zur Behandlung allgemeiner mit dem sozialen Wohnungsbau zusammenhängender Fragen bestellt der Regierungsrat auf Antrag des Finanzdepartementes eine beratende Kommission von 7 bis 9 Mitgliedern.
+<sup>2</sup> … \*
 
 ###### § 37 Inkrafttreten
 
@@ -321,6 +321,8 @@ V XV 736
 | § 27 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
 | § 28 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
 | § 29 Abs. 1 | 24.02.1989 | 01.04.1989 | aufgehoben | G 1989 66 |
+| § 36 | 14.02.2017 | 01.03.2017 | Titel geändert | G 2017-040 |
+| § 36 Abs. 2 | 14.02.2017 | 01.03.2017 | aufgehoben | G 2017-040 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -337,6 +339,8 @@ V XV 736
 | 11.12.2007 | 01.01.2008 | § 20 Abs. 1 | geändert | G 2007 445 |
 | 11.12.2007 | 01.01.2008 | § 27 Abs. 1 | geändert | G 2007 445 |
 | 11.12.2007 | 01.01.2008 | § 28 | geändert | G 2007 445 |
+| 14.02.2017 | 01.03.2017 | § 36 | Titel geändert | G 2017-040 |
+| 14.02.2017 | 01.03.2017 | § 36 Abs. 2 | aufgehoben | G 2017-040 |
 
 [^1]: G XV 427. Aufgehoben durch G über Wohnbau- und Eigentumsförderung vom 28. Juni 1983 (SRL Nr. 897).
 [^2]: AS 1958 419
