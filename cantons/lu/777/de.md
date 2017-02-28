@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "777"
 title: "Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes"
 lang: "de"
-version: "2017-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/777/versions/3067/show_as_json"
+version: "2017-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/777/versions/3068/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11230"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenös
 
 (Strassenverkehrsverordnung)
 
-vom 09.12.1986 (Stand 01.01.2017)
+vom 09.12.1986 (Stand 01.03.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -47,14 +47,14 @@ beschliesst:
 
 ###### § 4 \* Steueransätze für besondere Fahrzeugarten
 
-<sup>1</sup> Die jährlichen Verkehrssteuern betragen für:
+<sup>1</sup> Die jährlichen Verkehrssteuern betragen für \*
 
 - a. \* Leichtmotorfahrzeuge, Kleinmotorräder, landw. Motorfahrzeuge
-- b. Loipenfahrzeuge, sofern sie ausschliesslich zur Herstellung von Langlaufspuren verwendet werden
+- b. \* Loipenfahrzeuge, sofern sie ausschliesslich zur Herstellung von Langlaufspuren verwendet werden
 - c. \* Arbeitsanhänger, landwirtschaftliche Anhänger sowie Anhänger an Motorrädern, Kleinmotorrädern, Leicht-, Klein- und dreirädrigen Motorfahrzeugen
 - d. \* Motorfahrräder
 
-<sup>2</sup> Für dreirädrige Motorfahrzeuge und Kleinmotorfahrzeuge bis 1 PS beträgt die Steuer Fr. 120.–; jede weitere PS beträgt Fr. 24.–. \*
+<sup>2</sup> Für dreirädrige Motorfahrzeuge und Kleinmotorfahrzeuge bis 1 PS beträgt die Steuer Fr. 122.–; jede weitere PS beträgt Fr. 24.–. \*
 
 <sup>3</sup> Für Fahrräder wird keine Steuer erhoben. \*
 
@@ -68,10 +68,10 @@ beschliesst:
 
 <sup>1</sup> Die jährliche Verkehrssteuer für Wechselschilder beträgt für
 
-- a. schwere Motorwagen
-- b. leichte Motorwagen
-- c. Transportanhänger über 2500 kg Gesamtgewicht
-- d. Transportanhänger bis 2500 kg Gesamtgewicht, Motorräder, gewerblich verwendete Traktoren, Arbeitsmotorwagen, Motorkarren, Motoreinachser
+- a. \* schwere Motorwagen
+- b. \* leichte Motorwagen
+- c. \* Transportanhänger über 2500 kg Gesamtgewicht
+- d. \* Transportanhänger bis 2500 kg Gesamtgewicht, Motorräder, gewerblich verwendete Traktoren, Arbeitsmotorwagen, Motorkarren, Motoreinachser
 
 <sup>2</sup> Für die in § 15 des Gesetzes erwähnten Fahrzeugarten ist keine Verkehrssteuer für Wechselschilder zu entrichten.
 
@@ -95,8 +95,8 @@ beschliesst:
   -  bis 50 t Gesamtgewicht
   -  bis 60 t Gesamtgewicht
   -  über 60 t Gesamtgewicht
-- b. Ausnahmefahrzeuge und Ausnahmetransporte mit Massüberschreitung (Breite, Länge, Höhe)
-- c. Ausnahmen vom Sonntags- und Nachtfahrverbot
+- b. \* Ausnahmefahrzeuge und Ausnahmetransporte mit Massüberschreitung (Breite, Länge, Höhe)
+- c. \* Ausnahmen vom Sonntags- und Nachtfahrverbot
 
 <sup>2</sup> Keine Abgabe wird erhoben für landwirtschaftliche Fahrzeuge, Fahrzeuge im werkinternen Verkehr und Raupenfahrzeuge.
 
@@ -332,18 +332,34 @@ G 1986 262
 | § 1 Abs. 3 | 02.12.2003 | 01.01.2004 | geändert | G 2003 381 |
 | § 2 | 07.12.1999 | 01.01.2000 | geändert | G 1999 338 |
 | § 4 | 09.08.1994 | 01.10.1994 | geändert | G 1994 175 |
+| § 4 Abs. 1 | 24.01.2017 | 01.03.2017 | geändert | G 2017-011 |
 | § 4 Abs. 1, a. | 19.12.1995 | 01.01.1996 | geändert | G 1995 544 |
+| § 4 Abs. 1, a. | 24.01.2017 | 01.03.2017 | geändert | G 2017-011 |
+| § 4 Abs. 1, b. | 24.01.2017 | 01.03.2017 | geändert | G 2017-011 |
 | § 4 Abs. 1, c. | 19.12.1995 | 01.01.1996 | geändert | G 1995 544 |
+| § 4 Abs. 1, c. | 24.01.2017 | 01.03.2017 | geändert | G 2017-011 |
 | § 4 Abs. 1, d. | 10.12.1996 | 01.01.1997 | geändert | G 1996 355 |
+| § 4 Abs. 1, d. | 24.01.2017 | 01.03.2017 | geändert | G 2017-011 |
 | § 4 Abs. 2 | 19.12.1995 | 01.01.1996 | eingefügt | G 1995 544 |
+| § 4 Abs. 2 | 24.01.2017 | 01.03.2017 | geändert | G 2017-011 |
 | § 4 Abs. 3 | 21.06.2002 | 01.01.2003 | eingefügt | G 2002 177 |
 | § 4 Abs. 3 | 22.03.2016 | 01.01.2017 | geändert | G 2016-49 |
 | § 4a | 21.06.2002 | 01.01.2003 | geändert | G 2002 177 |
 | § 4a Abs. 1 | 22.03.2016 | 01.01.2017 | geändert | G 2016-49 |
 | § 4b | 09.08.1994 | 01.10.1994 | eingefügt | G 1994 175 |
+| § 4b Abs. 1, a. | 24.01.2017 | 01.03.2017 | geändert | G 2017-011 |
+| § 4b Abs. 1, b. | 24.01.2017 | 01.03.2017 | geändert | G 2017-011 |
+| § 4b Abs. 1, c. | 24.01.2017 | 01.03.2017 | geändert | G 2017-011 |
+| § 4b Abs. 1, d. | 24.01.2017 | 01.03.2017 | geändert | G 2017-011 |
 | § 4c | 09.08.1994 | 01.10.1994 | eingefügt | G 1994 175 |
 | § 4d | 21.02.2003 | 01.04.2003 | aufgehoben | G 2003 25 |
 | § 4e | 09.08.1994 | 01.10.1994 | eingefügt | G 1994 175 |
+| § 4e Abs. 1, a., 1. | 24.01.2017 | 01.03.2017 | geändert | G 2017-011 |
+| § 4e Abs. 1, a., 2. | 24.01.2017 | 01.03.2017 | geändert | G 2017-011 |
+| § 4e Abs. 1, a., 3. | 24.01.2017 | 01.03.2017 | geändert | G 2017-011 |
+| § 4e Abs. 1, a., 4. | 24.01.2017 | 01.03.2017 | geändert | G 2017-011 |
+| § 4e Abs. 1, b. | 24.01.2017 | 01.03.2017 | geändert | G 2017-011 |
+| § 4e Abs. 1, c. | 24.01.2017 | 01.03.2017 | geändert | G 2017-011 |
 | § 4f | 21.06.2002 | 01.01.2003 | eingefügt | G 2002 177 |
 | § 5 | 09.08.1994 | 01.10.1994 | geändert | G 1994 175 |
 | Titel 3 | 09.08.1994 | 01.10.1994 | geändert | G 1994 175 |
@@ -491,6 +507,22 @@ G 1986 262
 | 06.12.2016 | 01.01.2017 | § 14 | aufgehoben | G 2016-62 |
 | 06.12.2016 | 01.01.2017 | § 14a | aufgehoben | G 2016-62 |
 | 06.12.2016 | 01.01.2017 | § 14b | aufgehoben | G 2016-62 |
+| 24.01.2017 | 01.03.2017 | § 4 Abs. 1 | geändert | G 2017-011 |
+| 24.01.2017 | 01.03.2017 | § 4 Abs. 1, a. | geändert | G 2017-011 |
+| 24.01.2017 | 01.03.2017 | § 4 Abs. 1, b. | geändert | G 2017-011 |
+| 24.01.2017 | 01.03.2017 | § 4 Abs. 1, c. | geändert | G 2017-011 |
+| 24.01.2017 | 01.03.2017 | § 4 Abs. 1, d. | geändert | G 2017-011 |
+| 24.01.2017 | 01.03.2017 | § 4 Abs. 2 | geändert | G 2017-011 |
+| 24.01.2017 | 01.03.2017 | § 4b Abs. 1, a. | geändert | G 2017-011 |
+| 24.01.2017 | 01.03.2017 | § 4b Abs. 1, b. | geändert | G 2017-011 |
+| 24.01.2017 | 01.03.2017 | § 4b Abs. 1, c. | geändert | G 2017-011 |
+| 24.01.2017 | 01.03.2017 | § 4b Abs. 1, d. | geändert | G 2017-011 |
+| 24.01.2017 | 01.03.2017 | § 4e Abs. 1, a., 1. | geändert | G 2017-011 |
+| 24.01.2017 | 01.03.2017 | § 4e Abs. 1, a., 2. | geändert | G 2017-011 |
+| 24.01.2017 | 01.03.2017 | § 4e Abs. 1, a., 3. | geändert | G 2017-011 |
+| 24.01.2017 | 01.03.2017 | § 4e Abs. 1, a., 4. | geändert | G 2017-011 |
+| 24.01.2017 | 01.03.2017 | § 4e Abs. 1, b. | geändert | G 2017-011 |
+| 24.01.2017 | 01.03.2017 | § 4e Abs. 1, c. | geändert | G 2017-011 |
 | 23.05.2017 | 01.01.2017 | § 7 Abs. 3 | geändert | G 2017-059 |
 
 [^1]: SRL Nr. 776. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
