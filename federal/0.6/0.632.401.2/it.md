@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protocollo n. 2 del 22 luglio 1972 riguardante taluni prodotti agricoli trasformati"
 lang: "it"
-version: "2015-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20150401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20150401-it-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20170301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20170301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 3 ottobre 19722
 Ratificazione svizzera comunicata il 21 dicembre 1972
 Entrato in vigore per la Svizzera il 1° gennaio 1973
 
-(Stato 1° aprile 2015)
+(Stato 1° marzo 2017)
 
 Art. 1
 
@@ -49,8 +49,8 @@ in considerazione ai fini del calcolo degli importi di compensazione del prezzo.
 
 RU 1972 2997; FF 1972 II 437
 Nuovo testo giusta l’art. 1 n. 2 dell’Acc. del 26 ott. 2004 tra la Confederazione Svizzera e la
-Comunità europea che modifica l’accordo del 22 lug. 1972 tra la Confederazione Svizzera e
-la Comunità economica europea per quanto concerne le disposizioni che si applicano ai
+Comunità europea che mod. l’Acc. del 22 lug. 1972 tra la Confederazione Svizzera e la
+Comunità economica europea per quanto concerne le disposizioni che si applicano ai
 prodotti agricoli trasformati, approvato dall’AF l’8 dic. 2004, in vigore dal 30 mar. 2005
 (RU 2005 1533; FF 2004 5273).
 2
@@ -116,7 +116,7 @@ parte contraente. Essi devono corrispondere ai prezzi normalmente praticati alla
 
 2
 
-Taluni prodotti agricoli trasformati. Prot. n. 2
+Prodotti agricoli trasformati. Prot. n. 2
 
 0.632.401.2
 
@@ -166,17 +166,18 @@ dolcificanti o con aggiunta di aromatizzanti, di frutta o cacao:
 – – aromatizzati o addizionati di frutta o di cacao
 Burro ed altre materie grasse provenienti dal latte; paste da spalmare lattiere:
 – Paste da spalmare lattiere:
-– – aventi tenore, in peso, di materie grasse uguale o superiore a 39 % ed
-inferiore a 75 %
+– – aventi tenore, in peso, di materie grasse uguale o superiore a 39 % ed inferiore
+a 75 %
 Margarina; miscele o preparazioni alimentari di grassi o di oli animali o vegetali o
 di frazioni di differenti grassi o oli di questo capitolo, diversi dai grassi e dagli oli
 alimentari e le loro frazioni della voce 1516:
 – Margarina, esclusa la margarina liquida:
-– – avente tenore, in peso, di materie grasse provenienti dal latte, superiore a
+– – avente tenore, in peso, di materie grasse provenienti dal latte, superiore
+a
 10 % ma inferiore o uguale a 15 %
 – altra:
-– – avente tenore, in peso, di materie grasse provenienti dal latte, superiore a
-10 % ma inferiore o uguale a 15 %
+– – avente tenore, in peso, di materie grasse provenienti dal latte, superiore a 10 %
+ma inferiore o uguale a 15 %
 Prodotti a base di zuccheri non contenenti cacao (compreso il cioccolato bianco)
 Cioccolata e altre preparazioni alimentari contenenti cacao
 Estratti di malto; preparazioni alimentari di farine, semole, semolini, amidi, fecole
@@ -184,9 +185,8 @@ o estratti di malto, non contenenti cacao o contenenti meno di 40 %, in peso, di
 cacao calcolato su una base completamente sgrassata, non nominate né comprese
 altrove; preparazioni alimentari di prodotti delle voci da 0401 a 0404, non contenenti cacao o contenenti meno di 5 %, in peso, di cacao calcolato su una base
 completamente sgrassata, non nominate né comprese altrove
-Paste alimentari, anche cotte o farcite (di carne o di altre sostanze) oppure
-altrimenti preparate, quali spaghetti, maccheroni, tagliatelle, lasagne, gnocchi,
-ravioli, cannelloni;cuscus, anche preparato
+Paste alimentari, anche cotte o farcite (di carne o di altre sostanze) oppure altrimenti preparate, quali spaghetti, maccheroni, tagliatelle, lasagne, gnocchi, ravioli,
+cannelloni;cuscus, anche preparato
 Prodotti a base di cereali ottenuti per soffiatura o tostatura (per esempio: «corn
 flakes»); cereali (diversi dal granturco) in grani o in forma di fiocchi oppure di altri
 grani lavorati (escluse le farine, le semole e i semolini), precotti o altrimenti
@@ -198,8 +198,6 @@ Altri ortaggi e legumi, preparati o conservati ma non nell’aceto o acido aceti
 congelati, diversi dai prodotti della voce 2006:
 – Patate:
 – – sotto forma di farina, semolino o fiocchi
-Altri ortaggi e legumi preparati o conservati ma non nell’aceto o acido acetico, non
-congelati, diversi dai prodotti della voce 2006:
 
 .10
 ex .10
@@ -224,16 +222,15 @@ ex .90
 2004
 .10
 ex .10
-2005
 
 6
 
 4
 
-Aggiornata dall’art. 1 della Dec. n. 2/2006 del Comitato misto Svizzera–UE del
-31 gen. 2006 (RU 2006 1163).
+Aggiornata dall’art. 1 della Dec. n. 2/2006 del Comitato misto Svizzera–UE del 31 gen.
+2006, in vigore dal 1° feb. 2006 (RU 2006 1163).
 
-Taluni prodotti agricoli trasformati. Prot. n. 2
+Prodotti agricoli trasformati. Prot. n. 2
 
 0.632.401.2
 
@@ -241,10 +238,10 @@ Codice SA
 
 Denominazione dei prodotti
 
-.20
-ex .20
-2008
+2005
 
+Altri ortaggi e legumi preparati o conservati ma non nell’aceto o acido acetico, non
+congelati, diversi dai prodotti della voce 2006:
 – Patate:
 – – sotto forma di farina, semolino o fiocchi
 Frutta ed altre parti commestibili di piante, altrimenti preparate o conservate, con o
@@ -287,6 +284,10 @@ altri dolcificanti o aromatizzate, e altre bevande non alcoliche, esclusi i succ
 frutta o di ortaggi o legumi della voce 2009
 – altre:
 – – contenenti componenti del latte delle voci 0401 e 0402
+
+.20
+ex .20
+2008
 
 .11
 ex .11
@@ -383,11 +384,6 @@ Caffè, anche torrefatto o decaffeinizzato; bucce e pellicole di caffè; succeda
 caffè contenenti caffè in qualsiasi proporzione
 Tè, anche aromatizzato
 Mate
-Carrube, alghe, barbabietole da zucchero e canne da zucchero, fresche,
-refrigerate, congelate o secche, anche polverizzate; noccioli e mandorle di frutti e
-altri prodotti vegetali (comprese le radici di cicoria non torrefatte della varietà
-Cichorium intybus sativum) impiegati principalmente nell’alimentazione umana,
-non nominati né compresi altrove:
 
 0503
 0505
@@ -413,16 +409,16 @@ ex .90
 0901
 0902
 0903
-1212
 
 7
 
 6
 
 Aggiornata dall’art. 1 della Dec. n. 2/2006 del Comitato misto Svizzera–UE del
-31 gen. 2006 (RU 2006 1163).
+31 gen. 2006 (RU 2006 1163) e dall’art. 1 lett. a della Dec. n. 1/2017 del Comitato misto
+UE–Svizzera dell’8 feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 2149).
 
-Taluni prodotti agricoli trasformati. Prot. n. 2
+Prodotti agricoli trasformati. Prot. n. 2
 
 0.632.401.2
 
@@ -430,9 +426,13 @@ Codice SA
 
 Denominazione dei prodotti
 
-ex .20
-1302
+1212
 
+Carrube, alghe, barbabietole da zucchero e canne da zucchero, fresche, refrigerate,
+congelate o secche, anche polverizzate; noccioli e mandorle di frutti e altri prodotti
+vegetali (comprese le radici di cicoria non torrefatte della varietà Cichorium
+intybus sativum) impiegati principalmente nell’alimentazione umana, non
+nominati né compresi altrove:
 – Alghe (per usi diversi dall’alimentazione animale)
 Succhi ed estratti vegetali; sostanze pectiche, pectinati e pectati; agar-agar ed altre
 mucillagini ed ispessenti derivati da vegetali, anche modificati
@@ -450,9 +450,9 @@ Prodotti vegetali, non nominati né compresi altrove
 – Altre (per usi diversi dall’alimentazione animale)
 Grasso di lana e sostanze grasse derivate, compresa la lanolina:
 – Altri, non atti all’alimentazione animale
-Grassi e oli animali o vegetali e loro frazioni, parzialmente o totalmente
-idrogenati, interesterificati, riesterificati o elaidinizzati, anche raffinati, ma non
-altrimenti preparati:
+Grassi e oli animali o vegetali e loro frazioni, parzialmente o totalmente idrogenati,
+interesterificati, riesterificati o elaidinizzati, anche raffinati, ma non altrimenti
+preparati:
 – Grassi e oli vegetali e loro frazioni:
 – – Oli di ricino idrogenato, detti «opalwax»
 Margarina; miscele o preparazioni alimentari di grassi o di oli animali o vegetali o
@@ -479,10 +479,9 @@ naturale; zuccheri e melassi caramellati:
 – altri, compreso lo zucchero invertito e gli altri zuccheri e sciroppi di zucchero,
 contenenti, in peso, allo stato secco, 50 % di fruttosio:
 – – Maltosio chimicamente puro (diverso da quello per l’alimentazione animale)
-Pasta di cacao, anche sgrassata
-Burro, grasso e olio di cacao
-Cacao in polvere, senza aggiunta di zuccheri o di altri dolcificanti
 
+ex .20
+1302
 1401
 1402
 1403
@@ -510,9 +509,6 @@ ex .00
 .50
 .90
 ex .90
-1803
-1804
-1805
 
 7
 
@@ -524,8 +520,14 @@ Codice SA
 
 Denominazione dei prodotti
 
+1803
+1804
+1805
 1903
 
+Pasta di cacao, anche sgrassata
+Burro, grasso e olio di cacao
+Cacao in polvere, senza aggiunta di zuccheri o di altri dolcificanti
 Tapioca e suoi succedanei preparati a partire da fecole, in forma di fiocchi, grumi,
 granelli perlacei, scarti di setacciature o forme simili
 Ortaggi e legumi, frutta e altre parti commestibili di piante, preparati o conservati
@@ -543,8 +545,8 @@ congelati, diversi dai prodotti della voce 2006:
 Ortaggi e legumi, frutta, scorze di frutta e altre parti di piante, cotte negli zuccheri o
 candite (sgocciolate, diacciate o cristallizate):
 – Granturco dolce (Zea mays var. saccharata)
-Confetture, gelatine, marmellate, puree e paste di frutta, ottenute mediante
-cottura, anche con aggiunta di zuccheri o di altri dolcificanti
+Confetture, gelatine, marmellate, puree e paste di frutta, ottenute mediante cottura,
+anche con aggiunta di zuccheri o di altri dolcificanti
 Frutta ed altre parti commestibili di piante, altrimenti preparate o conservate, con o
 senza aggiunta di zuccheri o di altri dolcificanti o di alcole, non nominate né
 comprese altrove:
@@ -576,8 +578,6 @@ o di amido inferiore al 5 %
 e concentrati
 Lieviti (vivi o morti): altri microorganismi monocellulari morti (esclusi i vaccini
 della voce 3002); lieviti in polvere, preparati:
-– Lieviti vivi (diversi dai lieviti di panificazione e da quelli per l’alimentazione
-animale)
 
 2001
 .90
@@ -608,14 +608,14 @@ ex .20
 
 .30
 2102
-ex .10
 
 8
 
-Taluni prodotti agricoli trasformati. Prot. n. 2
+Prodotti agricoli trasformati. Prot. n. 2
 
 Codice SA
 
+ex .10
 ex .20
 .30
 2103
@@ -630,8 +630,10 @@ ex .10
 2201
 2202
 .10
-.90
-ex.90
+.91
+.99
+ex.99
+
 2203
 2205
 2207
@@ -648,6 +650,8 @@ ex.90
 
 Denominazione dei prodotti
 
+– Lieviti vivi (diversi dai lieviti di panificazione e da quelli per l’alimentazione
+animale)
 – Lieviti morti; altri microrganismi monocellulari morti, per uso diverso
 dall’alimentazione animale
 – Lieviti in polvere preparati
@@ -667,12 +671,15 @@ Acque, comprese le acque minerali naturali o artificiali e le acque gassate, sen
 aggiunta di zuccheri o di altri dolcificanti né di aromatizzanti; ghiaccio e neve
 Acque, comprese le acque minerali e le acque gassate, con aggiunta di zuccheri o di
 altri dolcificanti o aromatizzate, e altre bevande non alcoliche, esclusi i succhi di
-frutta o di ortaggi o legumi della voce 2009
-– Acque, comprese le acque minerali e le acque gassate, con aggiunta di
-zucchero o di altri dolcificanti o di aromatizzate
-– altre:
-– – diverse dai succhi di frutta o di ortaggi o legumi diluiti con acqua o gassati e
-diverse da quelle contenenti componenti del latte delle voci 0401 e 0402
+frutta o di ortaggi o legumi della voce 2009:
+– Acque, comprese le acque minerali e le acque gassate, con aggiunta di zuccheri o
+di altri dolcificanti o aromatizzate
+– Birra senz’alcool
+– Altri:
+– – Diversi dai succhi di frutta o di ortaggi o legumi delle voci 2002 e 2009 e
+loro miscele, gassati o diluiti con acqua o con estratti acquosi di tè, erbe, caffè
+o matè e diversi da quelli contenenti componenti del latte delle voci 0401 e
+0402
 Birra di malto
 Vermut ed altri vini di uve fresche preparati con piante o con sostanze aromatiche
 Alcole etilico non denaturato con titolo alcolometrico volumico uguale o superiore
@@ -694,12 +701,16 @@ Aceti commestibili e loro succedanei commestibili ottenuti dall’acido acetico
 Tariffe doganali
 
 Tabella III8
+
 Prezzi interni di riferimento dell’UE e della Svizzera
 Materia prima agricola
 
-Prezzo
-interno
-di riferimento svizzero
+Art. 4 par. 1
+Applicato in
+Svizzera
+Prezzo interno
+di riferimento
+svizzero
 
 Frumento tenero
 Frumento duro
@@ -719,25 +730,18 @@ Grasso vegetale
 
 10
 
-Prezzo interno
-di riferimento
-dell’UE
-
-Art. 4 par. 1
-applicato in
-Svizzera
-
 Art. 3 par. 3
-applicato
+Applicato
 nell’UE
 
-Differenza prezzo
+Differenza prezzo Differenza prezzo
+Prezzo interno
 di riferimento
-Svizzera/UE
-
-Differenza prezzo
 di riferimento
-Svizzera/UE
+di riferimento svizzero/prezzo di svizzero/prezzo di
+dell’UE
+riferimento UE
+riferimento UE
 
 CHF per
 100 kg netti
@@ -751,46 +755,46 @@ CHF per
 € per
 100 kg netti
 
-52.35
+52.10
 –
-44.30
-–
-–
-93.05
-648.75
-430.00
-1101.55
+42.75
 –
 –
-42.05
-–
-
-22.60
-–
-19.25
+90.40
+585.00
+396.20
+1010.90
 –
 –
-44.90
-393.20
-350.70
-435.85
-–
-–
-13.35
+43.25
 –
 
-29.75
+18.37
+–
+16.35
+–
+–
+40.20
+261.37
+195.08
+368.10
+–
+–
+17.66
+–
+
+33.75
 1.20
-25.05
+26.40
 –
 –
-48.15
-255.55
-79.30
-665.70
+50.20
+323.65
+201.10
+642.80
 –
 38.00
-28.70
+25.60
 170.00
 
 0.00
@@ -807,14 +811,15 @@ CHF per
 0.00
 0.00
 
-Nuovo testo giusta l’art. 1 lett. a della Dec. n. 1/2015 del Comitato misto UE–Svizzera del
-20 mar. 2015, in vigore dal 1° apr. 2015 (RU 2015 1173).
+Nuovo testo giusta l’art. 1 lett. b della Dec. n. 1/2017 del Comitato misto UE–Svizzera
+dell’8 feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 2149).
 
 0.632.401.2
 
-Taluni prodotti agricoli trasformati. Prot. n. 2
+Prodotti agricoli trasformati. Prot. n. 2
 
 Tabella IV9
+
 Regime d’importazione svizzero
 a)
 
@@ -824,13 +829,47 @@ netta. Le composizioni standard sono indicate nell’appendice.
 
 b)
 
-Importi di base per le materie prime agricole presi in considerazione ai fini del
+Importi di base di materie prime agricole presi in considerazione ai fini del
 calcolo delle componenti agricole:
 Materia prima agricola
 
 Importo di base applicato in
-Svizzera
-(art. 3 par. 2)
+Svizzera (art. 3 par. 2)
+
+Importo di base applicato
+nell’UE (art. 4 par. 2)
+
+CHF per 100 kg netti
+
+€ per 100 kg netti
+
+27.20
+1.00
+20.95
+–
+–
+40.90
+262.65
+163.90
+523.90
+–
+30.95
+19.90
+138.55
+
+0.00
+0.00
+0.00
+–
+–
+0.00
+0.00
+0.00
+0.00
+–
+0.00
+0.00
+0.00
 
 Frumento tenero
 Frumento duro
@@ -846,29 +885,16 @@ Uova
 Patate fresche
 Grasso vegetale
 
-25.00
-1.00
-20.90
-–
-–
-41.00
-215.95
-67.00
-560.60
-–
-32.00
-
-Importo di base applicato
-nell’UE
-(art. 4 par. 2)
-
-CHF per 100 kg netti
-
 c)
 
-ex
+Il dazio doganale per i prodotti elencati nella tabella che segue è pari a zero.
+Voce tariffaria svizzera10
 
 ex
+
+9
+
+10
 
 1901.9099
 1904.9020
@@ -882,55 +908,35 @@ ex
 2106.9030
 2106.9040
 2106.9099
-2202.9090
-2208.9010
-2208.9099
-
-10
-
-0.00
-0.00
-
-Il dazio doganale per i prodotti elencati nella tabella che segue è pari a zero.
-Voce tariffaria svizzera10
-
-9
-
-22.35
-145.00
-
-€ per 100 kg netti
-
-0.00
-0.00
-0.00
-–
-–
-0.00
-0.00
-0.00
-0.00
-–
-0.00
 
 Osservazioni
 
 Diverse dal «chutney» di mango liquido
 
-Contenenti componenti del latte delle voci 0401 e
-0402
-
 Aggiornata dall’art. 1 della Dec. n. 2/2006 del Comitato misto Svizzera–UE del 31 gen.
-2006 (RU 2006 1163), dagli art. 1 lett. b delle Dec. n. 1/2011 del Comitato misto Svizzera–UE del 14 gen. 2011 (RU 2011 1217) e n. 1/2015 del Comitato misto UE–Svizzera del
-20 mar. 2015, in vigore dal 1° apr. 2015 (RU 2015 1173).
+2006 (RU 2006 1163) e dall’art. 1 lett. c della Dec. n. 1/2017 del Comitato misto UE–Svizzera dell’8 feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 2149).
 RS 632.10, All.
 
 11
 
 0.632.401.2
-d)
 
 Tariffe doganali
+
+Voce tariffaria svizzera
+
+Osservazioni
+
+ex
+
+Contenenti componenti del latte delle voci 0401 e
+0402
+
+2202.9090
+2208.9010
+2208.9099
+
+d)
 
 Con l’applicazione del presente protocollo i dazi doganali per i prodotti
 elencati nella tabella qui di seguito sono ridotti a zero in tre fasi annue uguali.
@@ -948,8 +954,8 @@ e)
 Dazio applicato un anno
 dopo l’entrata in vigore
 
-Dazio applicato due anni
-dopo l’entrata in vigore
+Dazio applicato due anni dopo
+l’entrata in vigore
 
 CHF per 100 kg lordi
 
@@ -974,6 +980,7 @@ non modificano i termini della presente tabella.
 Taluni prodotti agricoli trasformati. Prot. n. 2
 
 Appendice della tabella IV
+
 Ricette standard svizzere
 Le ricette standard svizzere di cui alla tabella IV, parte a) (regime d’importazione svizzero) impiegate per il calcolo delle componenti agricole sono
 indicate nella tabella qui di seguito.
@@ -990,14 +997,10 @@ Granturco Farina di
 frumento
 tenero
 
-Latte
-intero in
-polvere
-
-Latte
+Latte intero Latte
 Burro
-scremato
-in polvere
+in polvere scremato in
+polvere
 
 Zucchero
 
@@ -1015,6 +1018,10 @@ Zucchero
 
 8
 
+15
+
+Kg di materia prima per 100 kg netti di prodotto finito
+
 0403.9031
 
 20
@@ -1031,11 +1038,8 @@ Zucchero
 
 8
 
-Kg di materia prima per 100 kg netti di prodotto finito
-
 0403.9061
 
-15
 18
 
 20
@@ -1047,10 +1051,11 @@ Kg di materia prima per 100 kg netti di prodotto finito
 ex
 0403.9071
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-all’ 1 % e uguale o
-inferiore al 3 %
+Avente tenore, in peso, di
+materie grasse
+provenienti dal latte
+superiore all’ 1 % e
+uguale o inferiore al 3 %
 
 8
 
@@ -1061,9 +1066,10 @@ inferiore al 3 %
 ex
 0403.9071
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-al 3 %
+Avente tenore, in peso, di
+materie grasse
+provenienti dal latte
+superiore al 3 %
 
 15
 
@@ -1098,14 +1104,10 @@ Granturco Farina di
 frumento
 tenero
 
-Latte
-intero in
-polvere
-
-Latte
+Latte intero Latte
 Burro
-scremato
-in polvere
+in polvere scremato in
+polvere
 
 Zucchero
 
@@ -1202,14 +1204,10 @@ Granturco Farina di
 frumento
 tenero
 
-Latte
-intero in
-polvere
-
-Latte
+Latte intero Latte
 Burro
-scremato
-in polvere
+in polvere scremato in
+polvere
 
 Zucchero
 
@@ -1249,8 +1247,8 @@ inferiore al 15 %
 ex
 1517.1081
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
 al 10 % e uguale o
 inferiore al 15 %
 
@@ -1261,8 +1259,8 @@ inferiore al 15 %
 ex
 1517.1089
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
 al 10 % e uguale o
 inferiore al 15 %
 
@@ -1301,14 +1299,10 @@ Granturco Farina di
 frumento
 tenero
 
-Latte
-intero in
-polvere
-
-Latte
+Latte intero Latte
 Burro
-scremato
-in polvere
+in polvere scremato in
+polvere
 
 Zucchero
 
@@ -1413,14 +1407,10 @@ Granturco Farina di
 frumento
 tenero
 
-Latte
-intero in
-polvere
-
-Latte
+Latte intero Latte
 Burro
-scremato
-in polvere
+in polvere scremato in
+polvere
 
 Zucchero
 
@@ -1547,16 +1537,16 @@ Granturco Farina di
 frumento
 tenero
 
-Latte
-intero in
+Latte intero Latte
+Burro
+in polvere scremato in
 polvere
 
-Latte
-Burro
-scremato
-in polvere
-
 Zucchero
+
+25
+
+55
 
 Uova
 
@@ -1569,12 +1559,8 @@ vegetale
 Kg di materia prima per 100 kg netti di prodotto finito
 
 1806.2015
-
-25
-
 1806.2019
 
-55
 70
 
 10
@@ -1687,14 +1673,10 @@ Granturco Farina di
 frumento
 tenero
 
-Latte
-intero in
-polvere
-
-Latte
+Latte intero Latte
 Burro
-scremato
-in polvere
+in polvere scremato in
+polvere
 
 Zucchero
 
@@ -1824,14 +1806,10 @@ Granturco Farina di
 frumento
 tenero
 
-Latte
-intero in
-polvere
-
-Latte
+Latte intero Latte
 Burro
-scremato
-in polvere
+in polvere scremato in
+polvere
 
 Zucchero
 
@@ -1859,9 +1837,8 @@ ex
 1806.9011
 
 Avente tenore, in peso,
-di materie grasse
-superiore al 2 % e uguale
-o inferiore all’8 %
+di materie grasse superiore al 2 % e uguale o
+inferiore all’8 %
 
 1806.9019
 
@@ -1915,9 +1892,10 @@ ex
 20
 
 Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-al 3 % e uguale o
-inferiore al 6 %
+di materie grasse
+provenienti dal latte
+superiore al 3 % e uguale
+o inferiore al 6 %
 
 30
 
@@ -1951,14 +1929,10 @@ Granturco Farina di
 frumento
 tenero
 
-Latte
-intero in
-polvere
-
-Latte
+Latte intero Latte
 Burro
-scremato
-in polvere
+in polvere scremato in
+polvere
 
 Zucchero
 
@@ -1976,9 +1950,10 @@ ex
 1901.1012
 
 Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-al 6 % e uguale o
-inferiore al 12 %
+di materie grasse
+provenienti dal latte
+superiore al 6 % e uguale
+o inferiore al 12 %
 
 40
 
@@ -1994,9 +1969,11 @@ ex
 1901.1013
 
 Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-all’ 1 % e uguale o
-inferiore all’ 1,5 %
+di materie grasse
+provenienti dal latte
+superiore all’ 1 % e
+uguale o inferiore all’
+1,5 %
 
 40
 
@@ -2012,9 +1989,10 @@ ex
 1901.1013
 
 Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-all’1,5 % e uguale o
-inferiore al 3 %
+di materie grasse
+provenienti dal latte
+superiore all’1,5 % e
+uguale o inferiore al 3 %
 
 40
 
@@ -2104,14 +2082,10 @@ Granturco Farina di
 frumento
 tenero
 
-Latte
-intero in
-polvere
-
-Latte
+Latte intero Latte
 Burro
-scremato
-in polvere
+in polvere scremato in
+polvere
 
 Zucchero
 
@@ -2158,8 +2132,8 @@ ex
 
 Avente tenore, in peso,
 di materie grasse provenienti dal latte superiore
-al 3% e uguale o
-inferiore al 6%
+al 3% e uguale o inferiore
+al 6%
 
 52
 
@@ -2177,9 +2151,10 @@ ex
 1901.2083
 
 Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-al 6 % e uguale o
-inferiore al 12 %
+di materie grasse
+provenienti dal latte
+superiore al 6 % e uguale
+o inferiore al 12 %
 
 52
 
@@ -2204,9 +2179,10 @@ ex
 22
 
 Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-all’1 % e uguale o
-inferiore al 3 %
+di materie grasse
+provenienti dal latte
+superiore all’1 % e
+uguale o inferiore al 3 %
 
 50
 
@@ -2241,14 +2217,10 @@ Granturco Farina di
 frumento
 tenero
 
-Latte
-intero in
-polvere
-
-Latte
+Latte intero Latte
 Burro
-scremato
-in polvere
+in polvere scremato in
+polvere
 
 Zucchero
 
@@ -2267,8 +2239,7 @@ ex
 
 Avente tenore, in peso,
 di materie grasse provenienti dal latte superiore
-al 3 % e uguale o
-inferiore al 6 %
+al 3 % e uguale o inferiore al 6 %
 
 55
 
@@ -2283,8 +2254,7 @@ ex
 
 Avente tenore, in peso,
 di materie grasse provenienti dal latte superiore
-al 6 % e uguale o
-inferiore al 12 %
+al 6 % e uguale o inferiore al 12 %
 
 55
 
@@ -2397,16 +2367,14 @@ Granturco Farina di
 frumento
 tenero
 
-Latte
-intero in
+Latte intero Latte
+Burro
+in polvere scremato in
 polvere
 
-Latte
-Burro
-scremato
-in polvere
-
 Zucchero
+
+55
 
 Uova
 
@@ -2423,8 +2391,6 @@ Kg di materia prima per 100 kg netti di prodotto finito
 5
 
 40
-
-55
 
 1901.9036
 
@@ -2568,14 +2534,10 @@ Granturco Farina di
 frumento
 tenero
 
-Latte
-intero in
-polvere
-
-Latte
+Latte intero Latte
 Burro
-scremato
-in polvere
+in polvere scremato in
+polvere
 
 Zucchero
 
@@ -2691,14 +2653,10 @@ Granturco Farina di
 frumento
 tenero
 
-Latte
-intero in
-polvere
-
-Latte
+Latte intero Latte
 Burro
-scremato
-in polvere
+in polvere scremato in
+polvere
 
 Zucchero
 
@@ -2830,14 +2788,10 @@ Granturco Farina di
 frumento
 tenero
 
-Latte
-intero in
-polvere
-
-Latte
+Latte intero Latte
 Burro
-scremato
-in polvere
+in polvere scremato in
+polvere
 
 Zucchero
 
@@ -2898,9 +2852,10 @@ ex
 1905.3110
 
 Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-al 3 % e uguale o
-inferiore al 6 %
+di materie grasse
+provenienti dal latte
+superiore al 3 % e uguale
+o inferiore al 6 %
 
 50
 
@@ -2914,9 +2869,10 @@ ex
 1905.3110
 
 Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-al 6 % e uguale o
-inferiore al 15 %
+di materie grasse
+provenienti dal latte
+superiore al 6 % e uguale
+o inferiore al 15 %
 
 50
 
@@ -2930,8 +2886,9 @@ ex
 1905.3110
 
 Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-al 15 %
+di materie grasse
+provenienti dal latte
+superiore al 15 %
 
 50
 
@@ -2958,14 +2915,10 @@ Granturco Farina di
 frumento
 tenero
 
-Latte
-intero in
-polvere
-
-Latte
+Latte intero Latte
 Burro
-scremato
-in polvere
+in polvere scremato in
+polvere
 
 Zucchero
 
@@ -3022,7 +2975,8 @@ ex
 1905.3190
 
 Aventi tenore, in peso,
-di materie grasse superiore al 15 %
+di materie grasse
+superiore al 15 %
 
 50
 
@@ -3090,14 +3044,10 @@ Granturco Farina di
 frumento
 tenero
 
-Latte
-intero in
-polvere
-
-Latte
+Latte intero Latte
 Burro
-scremato
-in polvere
+in polvere scremato in
+polvere
 
 Zucchero
 
@@ -3249,14 +3199,10 @@ Granturco Farina di
 frumento
 tenero
 
-Latte
-intero in
-polvere
-
-Latte
+Latte intero Latte
 Burro
-scremato
-in polvere
+in polvere scremato in
+polvere
 
 Zucchero
 
@@ -3363,14 +3309,10 @@ Granturco Farina di
 frumento
 tenero
 
-Latte
-intero in
-polvere
-
-Latte
+Latte intero Latte
 Burro
-scremato
-in polvere
+in polvere scremato in
+polvere
 
 Zucchero
 
@@ -3458,14 +3400,10 @@ Granturco Farina di
 frumento
 tenero
 
-Latte
-intero in
-polvere
-
-Latte
+Latte intero Latte
 Burro
-scremato
-in polvere
+in polvere scremato in
+polvere
 
 Zucchero
 
@@ -3490,8 +3428,8 @@ grasse provenienti da
 latte uguale o inferiore al
 3 %, non contenente altre
 materie grasse oppure
-avente tenore, in peso,
-di altre materie grasse
+avente tenore, in peso, di
+altre materie grasse
 uguale o inferiore al 3 %
 
 10
@@ -3537,18 +3475,12 @@ Granturco Farina di
 frumento
 tenero
 
-Latte
-intero in
+Latte intero Latte
+Burro
+in polvere scremato in
 polvere
 
-Latte
-Burro
-scremato
-in polvere
-
 Zucchero
-
-20
 
 Uova
 
@@ -3578,8 +3510,8 @@ grasse superiore al 10 %
 ex
 2105.0000
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
+Avente tenore, in peso, di
+materie grasse provenienti dal latte superiore
 al 3 % e uguale o
 inferiore al 7 %
 
@@ -3592,10 +3524,11 @@ inferiore al 7 %
 ex
 2105.0000
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-al 7 % e uguale o
-inferiore al 10 %
+Avente tenore, in peso, di
+materie grasse
+provenienti dal latte
+superiore al 7 % e uguale
+o inferiore al 10 %
 
 10
 
@@ -3606,10 +3539,11 @@ inferiore al 10 %
 ex
 2105.0000
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-al 10 % e uguale o
-inferiore al 13 %
+Avente tenore, in peso, di
+materie grasse
+provenienti dal latte
+superiore al 10 % e
+uguale o inferiore al 13 %
 
 10
 
@@ -3618,6 +3552,8 @@ inferiore al 13 %
 20
 
 33
+
+20
 
 13
 
@@ -3638,20 +3574,12 @@ Granturco Farina di
 frumento
 tenero
 
-Latte
-intero in
+Latte intero Latte
+Burro
+in polvere scremato in
 polvere
 
-Latte
-Burro
-scremato
-in polvere
-
 Zucchero
-
-10
-
-20
 
 Uova
 
@@ -3666,9 +3594,12 @@ Kg di materia prima per 100 kg netti di prodotto finito
 ex
 2105.0000
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-al 13 %
+10
+
+Avente tenore, in peso, di
+materie grasse
+provenienti dal latte
+superiore al 13 %
 
 2106.1011
 
@@ -3679,6 +3610,8 @@ al 13 %
 19
 
 10
+
+20
 
 10
 
@@ -3716,10 +3649,11 @@ al 13 %
 ex
 2106.9085
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-al 20 % e uguale o
-inferiore al 35 %
+Avente tenore, in peso, di
+materie grasse
+provenienti dal latte
+superiore al 20 % e
+uguale o inferiore al 35 %
 
 35
 
@@ -3728,10 +3662,11 @@ inferiore al 35 %
 ex
 2106.9085
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-al 35 % e uguale o
-inferiore al 50 %
+Avente tenore, in peso, di
+materie grasse
+provenienti dal latte
+superiore al 35 % e
+uguale o inferiore al 50 %
 
 50
 
@@ -3756,14 +3691,10 @@ Granturco Farina di
 frumento
 tenero
 
-Latte
-intero in
-polvere
-
-Latte
+Latte intero Latte
 Burro
-scremato
-in polvere
+in polvere scremato in
+polvere
 
 Zucchero
 
@@ -3780,30 +3711,33 @@ Kg di materia prima per 100 kg netti di prodotto finito
 ex
 2106.9086
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-al 20 % e uguale o
-inferiore al 35 %
+Avente tenore, in peso, di
+materie grasse
+provenienti dal latte
+superiore al 20 % e
+uguale o inferiore al 35 %
 
 35
 
 ex
 2106.9086
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-al 35 % e uguale o
-inferiore al 50 %
+Avente tenore, in peso, di
+materie grasse
+provenienti dal latte
+superiore al 35 % e
+uguale o inferiore al 50 %
 
 50
 
 ex
 2106.9087
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-al 3 % e uguale o
-inferiore al 6 %
+Avente tenore, in peso, di
+materie grasse
+provenienti dal latte
+superiore al 3 % e uguale
+o inferiore al 6 %
 
 10
 
@@ -3816,10 +3750,11 @@ inferiore al 6 %
 ex
 2106.9087
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-al 6 % e uguale o
-inferiore al 12 %
+Avente tenore, in peso, di
+materie grasse
+provenienti dal latte
+superiore al 6 % e uguale
+o inferiore al 12 %
 
 10
 
@@ -3832,10 +3767,11 @@ inferiore al 12 %
 ex
 2106.9087
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-al 12 % e uguale o
-inferiore al 20 %
+Avente tenore, in peso, di
+materie grasse
+provenienti dal latte
+superiore al 12 % e
+uguale o inferiore al 20 %
 
 10
 
@@ -3864,14 +3800,10 @@ Granturco Farina di
 frumento
 tenero
 
-Latte
-intero in
-polvere
-
-Latte
+Latte intero Latte
 Burro
-scremato
-in polvere
+in polvere scremato in
+polvere
 
 Zucchero
 
@@ -3888,10 +3820,12 @@ Kg di materia prima per 100 kg netti di prodotto finito
 ex
 2106.9088
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-all’1 % e uguale o
-inferiore al 1,5 %
+Avente tenore, in peso, di
+materie grasse
+provenienti dal latte
+superiore all’1 % e
+uguale o inferiore al
+1,5 %
 
 10
 
@@ -3904,10 +3838,11 @@ inferiore al 1,5 %
 ex
 2106.9088
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte superiore
-all’1,5 % e uguale o
-inferiore al 3 %
+Avente tenore, in peso, di
+materie grasse
+provenienti dal latte
+superiore all’1,5 % e
+uguale o inferiore al 3 %
 
 10
 
@@ -3920,8 +3855,9 @@ inferiore al 3 %
 ex
 2106.9091
 
-Avente tenore, in peso,
-di materie grasse superiore al 40 % e uguale o
+Avente tenore, in peso, di
+materie grasse superiore
+al 40 % e uguale o
 inferiore al 60 %
 
 20
@@ -3931,9 +3867,9 @@ inferiore al 60 %
 ex
 2106.9091
 
-Avente tenore, in peso,
-di materie grasse
-superiore al 60 %
+Avente tenore, in peso, di
+materie grasse superiore
+al 60 %
 
 20
 
@@ -3942,8 +3878,9 @@ superiore al 60 %
 ex
 2106.9092
 
-Avente tenore, in peso,
-di materie grasse superiore al 10 % e uguale o
+Avente tenore, in peso, di
+materie grasse superiore
+al 10 % e uguale o
 inferiore al 25 %
 
 15
@@ -3957,8 +3894,9 @@ inferiore al 25 %
 ex
 2106.9092
 
-Avente tenore, in peso,
-di materie grasse superiore al 25 % e uguale o
+Avente tenore, in peso, di
+materie grasse superiore
+al 25 % e uguale o
 inferiore al 40 %
 
 15
@@ -3988,14 +3926,10 @@ Granturco Farina di
 frumento
 tenero
 
-Latte
-intero in
-polvere
-
-Latte
+Latte intero Latte
 Burro
-scremato
-in polvere
+in polvere scremato in
+polvere
 
 Zucchero
 
@@ -4012,8 +3946,9 @@ Kg di materia prima per 100 kg netti di prodotto finito
 ex
 2106.9093
 
-Avente tenore, in peso,
-di materie grasse superiore all’1 % e uguale o
+Avente tenore, in peso, di
+materie grasse superiore
+all’1 % e uguale o
 inferiore al 5 %
 
 10
@@ -4025,8 +3960,9 @@ inferiore al 5 %
 ex
 2106.9093
 
-Avente tenore, in peso,
-di materie grasse superiore al 5 % e uguale o
+Avente tenore, in peso, di
+materie grasse superiore
+al 5 % e uguale o
 inferiore al 10 %
 
 10

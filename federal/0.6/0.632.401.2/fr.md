@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protocole n<sup>o</sup> 2 du 22 juillet 1972 concernant certains produits agricoles transformés (avec tableaux)"
 lang: "fr"
-version: "2015-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20150401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20150401-fr-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20170301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20170301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,14 +14,13 @@ format: "pdf"
 Texte original
 
 Protocole no 2
-concernant certains produits agricoles
-transformés1
+concernant certains produits agricoles transformés1
 Conclu à Bruxelles le 22 juillet 1972
 Approuvé par l’Assemblée fédérale le 3 octobre 19722
 Ratification suisse communiquée le 21 décembre 1972
 Entré en vigueur pour la Suisse le 1er janvier 1973
 
-(Etat le 1er avril 2015)
+(Etat le 1er mars 2017)
 
 Art. 1
 
@@ -50,9 +49,8 @@ en compte dans le calcul des montants des compensations de prix.
 RO 1972 3217; FF 1972 II 645
 1
 Nouvelle teneur selon l’art. 1 ch. 2 de l’Ac. du 26 oct. 2004 entre la Suisse et la CE
-modifiant l’Ac. entre la Suisse et la CE du 22 juil. 1972 pour ce qui concerne les
-disp. applicables aux produits agricoles transformés, approuvé par l’Ass. féd. le
-8 déc. 2004, en vigueur depuis le 30 mars 2005 (RO 2005 1533; FF 2004 5593).
+modifiant l’Ac. entre la Suisse et la CE du 22 juil. 1972 pour ce qui concerne les disp. applicables aux produits agricoles transformés, approuvé par l’Ass. féd. le 8 déc. 2004, en
+vigueur depuis le 30 mars 2005 (RO 2005 1533; FF 2004 5593).
 2
 Art. 1 al. 1 de l’AF du 3 oct. 1972 (RO 1972 3165)
 3
@@ -170,10 +168,9 @@ Beurre et autres matières grasses du lait; pâtes à tartiner laitières:
 – Pâtes à tartiner laitières
 – – d’une teneur en poids de matières grasses égale ou supérieure à 39 % mais
 n’excédant pas 75 %
-Margarine; mélanges ou préparations alimentaires de graisses ou d’huiles
-animales ou végétales ou de fractions de différentes graisses ou huiles du présent
-chapitre, autres que les graisses et huiles alimentaires et leurs fractions du
-no 1516:
+Margarine; mélanges ou préparations alimentaires de graisses ou d’huiles animales ou végétales ou de fractions de différentes graisses ou huiles du présent
+chapitre, autres que les graisses et huiles alimentaires et leurs fractions du no
+1516:
 – Margarine, à l’exclusion de la margarine liquide:
 – – d’une teneur en poids de matières grasses provenant du lait excédant 10 %
 mais n’excédant pas 15 %
@@ -184,9 +181,8 @@ Sucreries sans cacao (y compris le chocolat blanc)
 Chocolat et autres préparations alimentaires contenant du cacao
 Extraits de malt; préparations alimentaires de farines, semoules, amidons, fécules
 ou extraits de malt, ne contenant pas de poudre de cacao ou contenant moins de
-40 % en poids de cacao calculés sur une base entièrement dégraissée, non
-dénommées ni comprises ailleurs. Préparations alimentaires de produits no 0401
-à 0404, ne contenant pas de cacao ou contenant moins de 5 % en poids de cacao
+40 % en poids de cacao calculés sur une base entièrement dégraissée, non dénommées ni comprises ailleurs. Préparations alimentaires de produits no 0401 à
+0404, ne contenant pas de cacao ou contenant moins de 5 % en poids de cacao
 calculés sur une base entièrement dégraissée, non dénommées ni comprises
 ailleurs
 Pâtes alimentaires, même cuites ou farcies (de viande ou d’autres substances) ou
@@ -197,12 +193,9 @@ exemple); céréales (autres que le maïs), en grains ou sous forme de flocons o
 d’autres grains travaillés (à l’exception de la farine et de la semoule), précuites ou
 autrement préparées, non dénommées ni comprises ailleurs
 Produits de la boulangerie, de la pâtisserie ou de la biscuiterie, même additionnés
-de cacao; hosties, cachets vides des types utilisés pour médicaments, pains
-à cacheter, pâtes séchées de farine, d’amidon ou de fécule en feuilles et produits
+de cacao; hosties, cachets vides des types utilisés pour médicaments, pains à
+cacheter, pâtes séchées de farine, d’amidon ou de fécule en feuilles et produits
 similaires
-Autres légumes préparés ou conservés autrement qu’au vinaigre ou à l’acide
-acétique, congelés, autres que les produits du no 2006:
-– Pommes de terre:
 
 .10
 ex .10
@@ -226,14 +219,12 @@ ex .90
 
 1905
 
-2004
-.10
 6
 
 4
 
 Mis à jour selon l’art. 1 de la D no 2/2006 du Comité mixte Suisse-UE du 31 janv. 2006
-(RO 2006 1163).
+en vigueur depuis le 1er fév. 2006 (RO 2006 1163 2797).
 
 Produits agricoles transformés. Prot. n° 2
 
@@ -245,17 +236,18 @@ harmonisé
 
 Description des marchandises
 
-ex .10
-2005
+2004
 
+Autres légumes préparés ou conservés autrement qu’au vinaigre ou à l’acide
+acétique, congelés, autres que les produits du no 2006:
+– Pommes de terre:
 – – sous forme de farines, semoules ou flocons
 Autres légumes préparés ou conservés autrement qu’au vinaigre ou à l’acide
 acétique, non congelés, autres que les produits du no 2006:
 – Pommes de terre:
 – – sous forme de farines, semoules ou flocons
 Fruits et autres parties comestibles de plantes, autrement préparés ou conservés,
-avec ou sans addition de sucre ou d’autres édulcorants ou d’alcool, non
-dénommés ni compris ailleurs:
+avec ou sans addition de sucre ou d’autres édulcorants ou d’alcool, non dénommés ni compris ailleurs:
 – Fruits à coques, arachides et autres graines, même mélangés entre eux:
 – – Arachides:
 – – – Beurre d’arachide
@@ -270,9 +262,9 @@ essences ou concentrés ou à base de café:
 d’amidon
 – Extraits, essences et concentrés de thé ou de maté et préparations à base de ces
 extraits, essences ou concentrés à base de thé ou de maté:
-– – Contenant en poids 1,5 % ou plus de matières grasses provenant du lait,
-2,5 % ou plus de protéines laitières, 5 % ou plus de sucre ou 5 % ou plus
-d’amidon
+– – Contenant en poids 1,5 % ou plus de matières grasses provenant du lait, 2,5
+% ou plus de protéines laitières, 5 % ou plus de sucre ou 5 % ou
+plus d’amidon
 Préparations pour sauces et sauces préparées; condiments et assaisonnements,
 composés; farine de moutarde et moutarde préparée:
 – Tomato ketchup et autres sauces tomates
@@ -283,15 +275,22 @@ préparés; préparations alimentaires composites homogénéisées
 Glaces de consommation, même contenant du cacao
 Préparations alimentaires non dénommées ni comprises ailleurs:
 – Concentrats de protéines et substances protéiques texturées:
-– – Contenant plus de 1 % de matières grasses provenant du lait, 1 % d’autres
-matières grasses ou plus de 5 % de sucre
+– – Contenant plus de 1 % de matières grasses provenant du lait, 1 %
+d’autres matières grasses ou plus de 5 % de sucre
 – Autres
 Eaux, y compris les eaux minérales et les eaux gazéifiées, additionnées de sucre
-ou d’autres édulcorants ou aromatisées, et autres boissons non alcooliques,
-à l’exclusion des jus de fruits ou de légumes du no 2009
+ou d’autres édulcorants ou aromatisées, et autres boissons non alcooliques, à
+l’exclusion des jus de fruits ou de légumes du no 2009
 – Autres:
 – – Contenant des composants laitiers des nos 0401 et 0402
+Alcool éthylique non dénaturé d’un titre alcoométrique volumique de moins de 80
+% vol; eaux-de-vie, liqueurs et autres boissons spiritueuses:
+– Autres:
+– – Autres que jus de raisin concentré avec addition d’alcool
 
+.10
+ex .10
+2005
 .20
 ex .20
 2008
@@ -311,31 +310,15 @@ ex .90
 2104
 2105
 2106
-
 .10
 ex .10
 .90
-
 2202
 .90
 ex.90
 2208
 .90
-ex.90
-3501
-
-.10
-.90
 ex .90
-
-Alcool éthylique non dénaturé d’un titre alcoométrique volumique de moins de
-80 % vol; eaux-de-vie, liqueurs et autres boissons spiritueuses:
-– Autres:
-– – Autres que jus de raisin concentré avec addition d’alcool
-Caséines, caséinates et autres dérivés des caséines; colles de caséine:
-– Caséines
-– Autres:
-– – Autres que colles de caséine
 
 5
 
@@ -343,6 +326,27 @@ Caséines, caséinates et autres dérivés des caséines; colles de caséine:
 
 Tarifs douaniers
 
+Code du
+système
+harmonisé
+
+Description des marchandises
+
+3501
+.10
+.90
+ex .90
+
+Caséines, caséinates et autres dérivés des caséines; colles de caséine:
+– Caséines
+– Autres:
+– – Autres que colles de caséine
+
+6
+
+Produits agricoles transformés. Prot. n° 2
+
+0.632.401.2
 Tableau II7
 
 Produits en libre-échange
@@ -360,8 +364,7 @@ Soies de porc ou de sanglier; poils de blaireau et autres poils pour la brosseri
 déchets de ces soies ou poils
 Crins et déchets de crin, même en nappes avec ou sans support
 Peaux et autres parties d’oiseaux revêtues de leurs plumes ou de leur duvet,
-plumes et parties de plumes (même rognées), duvet, bruts ou simplement
-nettoyés, désinfectés ou traités en vue de leur conservation, poudres et déchets de
+plumes et parties de plumes (même rognées), duvet, bruts ou simplement nettoyés, désinfectés ou traités en vue de leur conservation, poudres et déchets de
 plumes ou de parties de plumes:
 – Plumes des espèces utilisées pour le rembourrage; duvet
 – Autres que les plumes destinées à l’alimentation
@@ -390,11 +393,6 @@ Café, même torréfié ou décaféiné; coques et pellicules de café; succéda
 café contenant du café, quelles que soient les proportions du mélange
 Thé, même aromatisé
 Maté
-Caroubes, algues, betteraves à sucre et cannes à sucre, fraîches ou sèches, même
-pulvérisées; noyaux et amandes de fruits et autres produits végétaux (y compris
-les racines de chicorée non torréfiées de la variété Cichorium intybus sativum),
-servant principalement à l’alimentation humaine, non dénommés ni compris
-ailleurs:
 
 0503
 0505
@@ -410,27 +408,25 @@ ex .00
 0510
 
 0710
-
 .40
-
 0711
 .90
 ex .90
 0901
 0902
 0903
-1212
 
 7
 
-6
+Mis à jour selon l’art. 1 de la D du Comité mixte Suisse-UE no 2/2006 du 31 janv. 2006
+(RO 2006 1163) et l’art. 1 let. a de la D du Comité mixte Suisse-UE no 1/2017 du
+8 fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 2149).
 
-Mis à jour selon l’art. 1 de la D no 2/2006 du Comité mixte Suisse-UE du 31 janv. 2006
-(RO 2006 1163 2797).
-
-Produits agricoles transformés. Prot. n° 2
+7
 
 0.632.401.2
+
+Tarifs douaniers
 
 Code du
 système
@@ -438,15 +434,18 @@ harmonisé
 
 Désignation des marchandises
 
-ex .20
-1302
+1212
 
+Caroubes, algues, betteraves à sucre et cannes à sucre, fraîches ou sèches, même
+pulvérisées; noyaux et amandes de fruits et autres produits végétaux (y compris
+les racines de chicorée non torréfiées de la variété Cichorium intybus sativum),
+servant principalement à l’alimentation humaine, non dénommés ni compris
+ailleurs:
 – Algues marines et autres algues (autres que destinées à l’alimentation)
 Sucs et extraits végétaux; matières pectiques, pectinates et pectates; agar-agar et
 autres mucilages et épaississants dérivés des végétaux, même modifiés
-Matières végétales des espèces principalement utilisées en vannerie ou en
-sparterie (bambous, rotins, roseaux, joncs, osiers, raphia, pailles de céréales
-nettoyées, blanchies ou teintes, écorces de tilleul, par exemple)
+Matières végétales des espèces principalement utilisées en vannerie ou en sparterie (bambous, rotins, roseaux, joncs, osiers, raphia, pailles de céréales nettoyées,
+blanchies ou teintes, écorces de tilleul, par exemple)
 Matières végétales des espèces principalement utilisées pour le rembourrage
 (kapok, crin végétal, crin marin, par exemple), même en nappes avec ou sans
 support en autres matières
@@ -454,8 +453,8 @@ Matières végétales des espèces principalement utilisées pour la fabrication
 balais ou des brosses (sorgho, piassava, chiendent, istle, par exemple) même en
 torsades ou en faisceaux
 Produits végétaux non dénommés ni compris ailleurs
-– Matières premières végétales des espèces principalement utilisées pour
-la teinture ou le tannage
+– Matières premières végétales des espèces principalement utilisées pour la
+teinture ou le tannage
 – Linters de coton
 – Autres (autres que destinés à l’alimentation)
 Graisses de suint et substances grasses dérivées, y compris la lanoline:
@@ -465,41 +464,29 @@ totalement hydrogénées, interestérifiées, réestérifiées ou élaïdinisée
 raffinées, mais non autrement préparées:
 – Graisses et huiles végétales et leurs fractions:
 – – Huiles de ricin hydrogénées, dites «opalwax»
-Margarine; mélanges ou préparations alimentaires de graisses ou d’huiles
-animales ou végétales ou de fractions de différentes graisses ou huiles du présent
+Margarine; mélanges ou préparations alimentaires de graisses ou d’huiles animales ou végétales ou de fractions de différentes graisses ou huiles du présent
 chapitre, autres que les graisses et huiles alimentaires et leurs fractions du
 n° 1516:
 – Autre:
 – – Mélanges ou préparations culinaires utilisées pour le démoulage
-Graisses et huiles animales ou végétales et leurs fractions, cuites, oxydées,
-déshydratées, sulfurées, soufflées, standolisées ou autrement modifiées
-chimiquement, à l’exclusion de celles du no 1516; mélanges ou préparations non
-alimentaires de graisses ou d’huiles animales ou végétales ou de fractions de
-différentes graisses ou huiles du présent chapitre, non dénommés ni compris
-ailleurs:
+Graisses et huiles animales ou végétales et leurs fractions, cuites, oxydées, déshydratées, sulfurées, soufflées, standolisées ou autrement modifiées chimiquement,
+à l’exclusion de celles du no 1516; mélanges ou préparations non alimentaires de
+graisses ou d’huiles animales ou végétales ou de fractions de différentes graisses
+ou huiles du présent chapitre, non dénommés ni compris ailleurs:
 – Linoxyne
 Glycérine, même pure; eaux et lessives glycérineuses
 Cires végétales (autres que les triglycérides), cires d’abeilles ou d’autres insectes
 et spermaceti, même raffinés ou colorés
 Dégras; résidus provenant du traitement des corps gras ou des cires animales ou
 végétales
-Autres sucres, y compris le lactose, le maltose, le glucose et le fructose (lévulose)
-chimiquement purs, à l’état solide; sirops de sucres sans addition d’aromatisants
-ou de colorants; succédanés du miel, même mélangés de miel naturel; sucres et
-mélasses caramélisés:
-– Fructose chimiquement pur
-– Autres, y compris le sucre inverti (ou interverti) et autres mélanges de sirops
-de sucres contenant en poids à l’état sec 50 % de fructose:
-– – Maltose chimiquement pur (autre que destiné à l’alimentation)
-Pâte de cacao, même dégraissée
 
+ex .20
+1302
 1401
 1402
 1403
 1404
-
 .10
-
 .20
 ex .90
 1505
@@ -517,18 +504,12 @@ ex .00
 1520
 1521
 1522
-1702
 
-.50
-.90
-ex .90
-1803
+8
 
-7
+Produits agricoles transformés. Prot. n° 2
 
 0.632.401.2
-
-Tarifs douaniers
 
 Code du
 système
@@ -536,10 +517,17 @@ harmonisé
 
 Désignation des marchandises
 
-1804
-1805
-1903
+1702
 
+Autres sucres, y compris le lactose, le maltose, le glucose et le fructose (lévulose)
+chimiquement purs, à l’état solide; sirops de sucres sans addition d’aromatisants
+ou de colorants; succédanés du miel, même mélangés de miel naturel; sucres et
+mélasses caramélisés:
+– Fructose chimiquement pur
+– Autres, y compris le sucre inverti (ou interverti) et autres mélanges de sirops de
+sucres contenant en poids à l’état sec 50 % de fructose:
+– – Maltose chimiquement pur (autre que destiné à l’alimentation)
+Pâte de cacao, même dégraissée
 Beurre, graisse et huile de cacao
 Poudre de cacao, sans addition de sucres ou d’autres édulcorants
 Tapioca et ses succédanés préparés à partir de fécules, sous forme de flocons,
@@ -562,8 +550,7 @@ glacés ou cristallisés):
 Confitures, gelées, marmelades, purées et pâtes de fruits, obtenues par cuisson,
 avec ou sans addition de sucre ou d’autres édulcorants
 Fruits et autres parties comestibles de plantes, autrement préparés ou conservés,
-avec ou sans addition de sucre ou d’autres édulcorants ou d’alcool, non
-dénommés ni compris ailleurs:
+avec ou sans addition de sucre ou d’autres édulcorants ou d’alcool, non dénommés ni compris ailleurs:
 – Fruits à coque, arachides et autres graines, même mélangés entre eux:
 – – Arachides:
 – – – Arachides grillées
@@ -571,28 +558,14 @@ dénommés ni compris ailleurs:
 – – Cœurs de palmier
 – – Autres:
 – – – Maïs autre que le maïs doux (Zea mays var. saccharata)
-Extraits, essences et concentrés de café, de thé ou de maté et préparations à base
-de ces produits ou à base de café, thé ou maté; chicorée torréfiée et autres
-succédanés torréfiés du café et leurs extraits, essences et concentrés:
-– Extraits, essences et concentrés de café et préparations à base de ces extraits,
-essences ou concentrés ou à base de café:
-– – Extraits, essences et concentrés
-– – Préparations à base de ces extraits, essences ou concentrés ou à base de café:
-– – – Ne contenant pas de matières grasses provenant du lait, de protéines
-du lait, de saccharose, d’isoglucose, de glucose, d’amidon ou de fécule ou
-contenant en poids moins de 1,5 % de matières grasses provenant du lait,
-moins de 2,5 % de protéines du lait, moins de 5 % de saccharose ou
-d’isoglucose, moins de 5 % de glucose ou d’amidon ou de fécule
-– Extraits, essences et concentrés de thé ou de maté et préparations à base de ces
-extraits, essences ou concentrés ou à base de thé ou de maté:
-– – Ne contenant pas de matières grasses provenant du lait, de protéines du lait,
-de saccharose, d’isoglucose, de glucose, d’amidon ou de fécule ou contenant
-en poids moins de 1,5 % de matières grasses provenant du lait, moins
-de 2,5 % de protéines du lait, moins de 5 % de saccharose ou d’isoglucose,
-moins de 5 % de glucose ou d’amidon ou de fécule
-– Chicorée torréfiée et autres succédanés torréfiés du café et leurs extraits,
-essences et concentrés
 
+.50
+.90
+ex .90
+1803
+1804
+1805
+1903
 2001
 .90
 ex .90
@@ -611,22 +584,12 @@ ex .11
 .91
 .99
 ex .99
-2101
 
-.11
-.12
-ex .12
-
-.20
-ex .20
-
-.30
-
-8
-
-Produits agricoles transformés. Prot. n° 2
+9
 
 0.632.401.2
+
+Tarifs douaniers
 
 Code du
 système
@@ -634,12 +597,31 @@ harmonisé
 
 Désignation des marchandises
 
-2102
+2101
 
-Levures (vivantes ou mortes); autres micro-organismes monocellulaires morts
-(à l’exception des vaccins du no 3002); poudres à lever préparées:
-– Levures vivantes (autres que la levure de panification et autres que destinées
-à l’alimentation des animaux)
+Extraits, essences et concentrés de café, de thé ou de maté et préparations à base
+de ces produits ou à base de café, thé ou maté; chicorée torréfiée et autres succédanés torréfiés du café et leurs extraits, essences et concentrés:
+– Extraits, essences et concentrés de café et préparations à base de ces extraits,
+essences ou concentrés ou à base de café:
+– – Extraits, essences et concentrés
+– – Préparations à base de ces extraits, essences ou concentrés ou à base de café:
+– – – Ne contenant pas de matières grasses provenant du lait, de protéines du
+lait, de saccharose, d’isoglucose, de glucose, d’amidon ou de fécule ou
+contenant en poids moins de 1,5 % de matières grasses provenant du lait,
+moins de 2,5 % de protéines du lait, moins de 5 % de saccharose ou
+d’isoglucose, moins de 5 % de glucose ou d’amidon ou de fécule
+– Extraits, essences et concentrés de thé ou de maté et préparations à base de ces
+extraits, essences ou concentrés ou à base de thé ou de maté:
+– – Ne contenant pas de matières grasses provenant du lait, de protéines du
+lait, de saccharose, d’isoglucose, de glucose, d’amidon ou de fécule ou contenant en poids moins de 1,5 % de matières grasses provenant du lait,
+moins de 2,5 % de protéines du lait, moins de 5 % de saccharose ou
+d’isoglucose, moins de 5 % de glucose ou d’amidon ou de fécule
+– Chicorée torréfiée et autres succédanés torréfiés du café et leurs extraits,
+essences et concentrés
+Levures (vivantes ou mortes); autres micro-organismes monocellulaires morts (à
+l’exception des vaccins du no 3002); poudres à lever préparées:
+– Levures vivantes (autres que la levure de panification et autres que destinées à
+l’alimentation des animaux)
 – Levures mortes; autres micro-organismes monocellulaires morts (autres que
 destinés à l’alimentation des animaux)
 – Poudres à lever préparées
@@ -652,22 +634,61 @@ composés; farine de moutarde et moutarde préparée:
 – – Chutney de mangue liquide
 Préparations alimentaires non dénommées ni comprises ailleurs:
 – Concentrats de protéines et substances protéiques texturées:
-– – Autres que les préparations contenant plus de 1 % de matières grasses
-provenant du lait, 1 % d’autres matières grasses ou plus de 5 % de sucre
-Eaux, y compris les eaux minérales naturelles ou artificielles et les eaux
-gazéifiées, non additionnées de sucre ou d’autres édulcorants ni aromatisées;
-glace et neige
+– – Autres que les préparations contenant plus de 1 % de matières
+grasses provenant du lait, 1 % d’autres matières grasses ou plus de 5 % de
+sucre
+Eaux, y compris les eaux minérales naturelles ou artificielles et les eaux gazéifiées, non additionnées de sucre ou d’autres édulcorants ni aromatisées; glace et
+neige
+
+.11
+.12
+ex .12
+
+.20
+ex .20
+
+.30
+2102
+ex .10
+ex .20
+.30
+2103
+.10
+.30
+ex .30
+.90
+ex .90
+2106
+.10
+ex .10
+2201
+
+10
+
+Produits agricoles transformés. Prot. n° 2
+
+0.632.401.2
+
+Code du
+système
+harmonisé
+
+Désignation des marchandises
+
+2202
+
 Eaux, y compris les eaux minérales et les eaux gazéifiées, additionnées de sucre
-ou d’autres édulcorants ou aromatisées, et autres boissons non alcooliques,
-à l’exclusion des jus de fruits ou de légumes du no 2009
-– Eaux, y compris les eaux minérales et les eaux gazéifiées, additionnées de
+ou d’autres édulcorants ou aromatisées, et autres boissons non alcooliques, à
+l’exclusion des jus de fruits ou de légumes du no 2009:
+– Eaux, y compris le§s eaux minérales et les eaux gazéifiées, additionnées de
 sucre ou d’autres édulcorants ou aromatisées
-– Autres:
-– – Autres que jus de fruits ou jus de légumes dilués avec de l’eau ou
-gazéifiés et autres que contenant des composants laitiers des no 0401 et 0402
+– Bières sans alcool
+– autres:
+– – autres que jus de fruits ou de légumes des nos 2002 et 2009 et leurs mélanges, gazéifiés ou dilués avec de l’eau ou des extraits aqueux de thé, d’herbes,
+de café ou de maté et autres que ceux contenant des composants laitiers des
+nos 0401 et 0402.
 Bières de malt
-Vermouths et autres vins de raisins frais préparés à l’aide de plantes ou de
-substances aromatiques
+Vermouths et autres vins de raisins frais préparés à l’aide de plantes ou de substances aromatiques
 Alcool éthylique non dénaturé d’un titre alcoométrique volumique de 80 % vol ou
 plus; alcool éthylique et eaux-de-vie dénaturés de tous titres
 Alcool éthylique non dénaturé d’un titre alcoométrique volumique de moins de
@@ -682,23 +703,11 @@ alcooliques composées des types utilisés pour la fabrication des boissons:
 Vinaigres comestibles et succédanés de vinaigre comestibles obtenus à partir
 d’acide acétique
 
-ex .10
-ex .20
-.30
-2103
 .10
-.30
-ex .30
-.90
-ex .90
-2106
-.10
-ex .10
-2201
-2202
-.10
-.90
-ex.90
+.91
+.99
+ex .99
+
 2203
 2205
 2207
@@ -711,7 +720,7 @@ ex.90
 .70
 2209
 
-9
+11
 
 0.632.401.2
 
@@ -720,11 +729,8 @@ Tarifs douaniers
 Tableau III8
 
 Prix de référence intérieurs UE et suisses
-Matière première agricole
-
-Prix de
-référence
-intérieur suisse
+Matière première
+agricole
 
 Blé tendre
 Blé dur
@@ -732,29 +738,31 @@ Seigle
 Orge
 Maïs
 Farine de blé tendre
-Lait entier en poudre
-Lait écrémé en poudre
+Lait entier en
+poudre
+Lait écrémé en
+poudre
 Beurre
 Sucre blanc
 Œufs
-Pommes de terre fraîches
+Pommes de terre
+fraîches
 Graisse végétale
 
 8
 
-10
+12
 
-Prix de
-référence
+Art. 4 par. 1
+Art. 3 par. 3
+Appliqué du côté Appliqué du côté
+suisse
+UE
+Prix de référence
+intérieur suisse
+
+Prix de référence
 intérieur UE
-
-Art. 4, par. 1
-Appliqué
-du côté suisse
-
-Art. 3, par. 3
-Appliqué
-du côté UE
 
 Différence prix
 de référence
@@ -776,64 +784,76 @@ CHF par
 € par
 100 kg net
 
-52.35
+52.10
 –
-44.30
-–
-–
-93.05
-648.75
-430.00
-1101.55
+42.75
 –
 –
-42.05
-–
+90.40
+585.00
 
-22.60
+18.37
 –
-19.25
-–
-–
-44.90
-393.20
-350.70
-435.85
+16.35
 –
 –
-13.35
-–
+40.20
+261.37
 
-29.75
+33.75
 1.20
-25.05
+26.40
 –
 –
-48.15
-255.55
-79.30
-665.70
+50.20
+323.65
+
+0.00
+0.00
+0.00
+–
+–
+0.00
+0.00
+
+396.20
+
+195.08
+
+201.10
+
+0.00
+
+1010.90
+–
+–
+43.25
+
+368.10
+–
+–
+17.66
+
+642.80
 –
 38.00
-28.70
+25.60
+
+0.00
+–
+0.00
+0.00
+
+–
+
+–
+
 170.00
 
 0.00
-0.00
-0.00
-–
-–
-0.00
-0.00
-0.00
-0.00
-–
-0.00
-0.00
-0.00
 
-Nouvelle teneur selon l’art. 1 let. a de la D no 1/2015 du Comité mixte Suisse-UE du
-20 mars 2015, en vigueur depuis le 1er avr. 2015 (RO 2015 1173).
+Nouvelle teneur selo l’art. 1 let. b de la D du Comité mixte Suisse-UE no 1/2017 du
+8 fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 2149).
 
 0.632.401.2
 
@@ -854,25 +874,28 @@ calcul des éléments agricoles:
 Matière première agricole
 
 Montant de base appliqué
-du côté suisse
-(art. 3, par. 2)
+du côté suisse (Art. 3, par. 2)
+
+Montant de base appliqué
+du côté UE (Art. 4, par. 2)
+
 CHF par 100 kg net
 
 € par 100 kg net
 
-25.00
+27.20
 1.00
-20.90
+20.95
 –
 –
-41.00
-215.95
-67.00
-560.60
+40.90
+262.65
+163.90
+523.90
 –
-32.00
-22.35
-145.00
+30.95
+19.90
+138.55
 
 0.00
 0.00
@@ -908,23 +931,11 @@ Le droit de douane pour les produits énumérés dans le tableau ci-dessous est
 égal à zéro.
 N° du tarif douanier suisse10
 
-ex
-
-ex
-
-9
-
-10
-
-Montant de base appliqué
-du côté UE
-(art. 4, par. 2)
-
 1901.9099
 1904.9020
 1905.9040
 2103.2000
-2103.9000
+ex 2103.9000
 2104.1000
 2106.9010
 2106.9024
@@ -932,7 +943,13 @@ du côté UE
 2106.9030
 2106.9040
 2106.9099
-2202.9090
+ex 2202.9090
+2208.9010
+2208.9099
+
+9
+
+10
 
 Observations
 
@@ -942,39 +959,26 @@ Contenant des composants laitiers des no 0401 et
 0402
 
 Mis à jour selon l’art. 1 de la D n° 2/2006 du 31 janv. 2006 du Comité mixte Suisse-UE
-(RO 2006 1163), les art. 1 let. b des D du Comité mixte Suisse-UE no 1/2011 du
-14 janv. 2011 (RO 2011 1217) et no 1/2015 du Comité mixte Suisse-UE du 20 mars 2015,
-en vigueur depuis le 1er avr. 2015 (RO 2015 1173).
+(RO 2006 1163) et l’art 1 let. c de la D du Comité mixte Suisse-UE no 1/2017 du
+8 fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 2149).
 RS 632.10 annexe
 
-11
+13
 
 0.632.401.2
+d)
+
+e)
+
+14
 
 Tarifs douaniers
-
-N° du tarif douanier suisse
-
-Observations
-
-2208.9010
-2208.9099
-
-d)
 
 A compter de l’application du présent Protocole, les droits de douane pour
 les produits énumérés dans le tableau ci-dessous sont réduits à zéro en trois
 étapes annuelles égales.
-N° du tarif
-douanier
+N° du tarif douanier
 suisse
-
-2208.9021
-2208.9022
-
-e)
-
-12
 
 Droit appliqué à compter Droit appliqué après une
 de l’entrée en vigueur
@@ -989,6 +993,9 @@ CHF pour 100 kg brut
 CHF pour 100 kg brut
 
 CHF pour 100 kg brut
+
+2208.9021
+2208.9022
 
 27.30
 46.70
@@ -1019,8 +1026,7 @@ douanier suisse
 Blé
 tendre
 
-Blé
-dur
+Blé dur
 
 Seigle
 
@@ -1092,8 +1098,8 @@ ex
 
 D’une teneur en poids de
 matières grasses provenant du lait excédant 1 %
-mais n’excédant pas 3
-%
+mais n’excédant pas
+3 %
 
 8
 
@@ -1113,7 +1119,7 @@ matières grasses provenant du lait excédant 3 %
 
 15
 
-13
+15
 
 œufs
 
@@ -1135,8 +1141,7 @@ douanier suisse
 Blé
 tendre
 
-Blé
-dur
+Blé dur
 
 Seigle
 
@@ -1203,8 +1208,7 @@ ex
 
 D’une teneur en poids
 de matières grasses
-provenant du lait
-excédant 10 % mais
+provenant du lait excédant 10 % mais
 n’excédant pas 15 %
 
 15
@@ -1216,8 +1220,7 @@ ex
 
 D’une teneur en poids
 de matières grasses
-provenant du lait
-excédant 10 % mais
+provenant du lait excédant 10 % mais
 n’excédant pas 15 %
 
 15
@@ -1229,8 +1232,7 @@ ex
 
 D’une teneur en poids
 de matières grasses
-provenant du lait
-excédant 10 % mais
+provenant du lait excédant 10 % mais
 n’excédant pas 15 %
 
 15
@@ -1242,15 +1244,14 @@ ex
 
 D’une teneur en poids
 de matières grasses
-provenant du lait
-excédant 10 % mais
+provenant du lait excédant 10 % mais
 n’excédant pas 15 %
 
 15
 
 40
 
-14
+16
 
 Produits agricoles transformés. Prot. n° 2
 
@@ -1262,8 +1263,7 @@ Blé
 tendre
 
 0.632.401.2
-Blé
-dur
+Blé dur
 
 Seigle
 
@@ -1302,8 +1302,7 @@ ex
 
 D’une teneur en poids
 de matières grasses
-provenant du lait
-excédant 10 % mais
+provenant du lait excédant 10 % mais
 n’excédant pas 15 %
 
 15
@@ -1315,8 +1314,7 @@ ex
 
 D’une teneur en poids
 de matières grasses
-provenant du lait
-excédant 10 % mais
+provenant du lait excédant 10 % mais
 n’excédant pas 15 %
 
 15
@@ -1328,8 +1326,7 @@ ex
 
 D’une teneur en poids
 de matières grasses
-provenant du lait
-excédant 10 % mais
+provenant du lait excédant 10 % mais
 n’excédant pas 15 %
 
 15
@@ -1341,8 +1338,7 @@ ex
 
 D’une teneur en poids
 de matières grasses
-provenant du lait
-excédant 10 % mais
+provenant du lait excédant 10 % mais
 n’excédant pas 15 %
 
 15
@@ -1354,15 +1350,13 @@ ex
 
 D’une teneur en poids
 de matières grasses
-provenant du lait
-excédant 10 % mais
-n’excédant pas 15 %
+provenant du lait excédant 10 % mais n’excédant pas 15 %
 
 15
 
 10
 
-15
+17
 
 0.632.401.2
 
@@ -1375,8 +1369,7 @@ douanier suisse
 Blé
 tendre
 
-Blé
-dur
+Blé dur
 
 Seigle
 
@@ -1415,8 +1408,7 @@ ex
 
 D’une teneur en poids
 de matières grasses
-provenant du lait
-excédant 10 % mais
+provenant du lait excédant 10 % mais
 n’excédant pas 15 %
 
 15
@@ -1428,8 +1420,7 @@ ex
 
 D’une teneur en poids
 de matières grasses
-provenant du lait
-excédant 10 % mais
+provenant du lait excédant 10 % mais
 n’excédant pas 15 %
 
 15
@@ -1441,8 +1432,7 @@ ex
 
 D’une teneur en poids
 de matières grasses
-provenant du lait
-excédant 10 % mais
+provenant du lait excédant 10 % mais
 n’excédant pas 15 %
 
 15
@@ -1496,7 +1486,7 @@ n’excédant pas 15 %
 
 80
 
-16
+18
 
 Produits agricoles transformés. Prot. n° 2
 
@@ -1508,8 +1498,7 @@ Blé
 tendre
 
 0.632.401.2
-Blé
-dur
+Blé dur
 
 Seigle
 
@@ -1634,7 +1623,7 @@ Kg de matières premières pour 100 kg net de produits finis
 
 50
 
-17
+19
 
 10
 
@@ -1649,8 +1638,7 @@ douanier suisse
 Blé
 tendre
 
-Blé
-dur
+Blé dur
 
 Seigle
 
@@ -1703,9 +1691,9 @@ graisses excédant 15 %
 ex
 1806.2094
 
-D’une teneur en poids
-de graisses n’excédant
-pas 15 %
+D’une teneur en poids de
+graisses n’excédant pas
+15 %
 
 55
 
@@ -1728,10 +1716,10 @@ graisses excédant 15 %
 ex
 1806.2095
 
-D’une teneur en poids
-de graisses excédant
-2 % mais n’excédant
-pas 15 %
+D’une teneur en poids de
+graisses excédant 2 %
+mais n’excédant pas
+15 %
 
 6
 
@@ -1762,10 +1750,10 @@ graisses excédant 20 %
 ex
 1806.2097
 
-D’une teneur en poids
-de graisses excédant
-2 % mais n’excédant
-pas 20 %
+D’une teneur en poids de
+graisses excédant 2 %
+mais n’excédant pas
+20 %
 
 45
 
@@ -1791,7 +1779,7 @@ pas 20 %
 
 45
 
-18
+20
 
 5
 
@@ -1805,8 +1793,7 @@ Blé
 tendre
 
 0.632.401.2
-Blé
-dur
+Blé dur
 
 Seigle
 
@@ -1889,10 +1876,10 @@ graisses excédant 15 %
 ex
 1806.9011
 
-D’une teneur en poids
-de graisses excédant
-8 % mais n’excédant
-pas 15 %
+D’une teneur en poids de
+graisses excédant 8 %
+mais n’excédant pas
+15 %
 
 6
 
@@ -1937,16 +1924,16 @@ graisses excédant 15 %
 ex
 1806.9021
 
-D’une teneur en poids
-de graisses excédant
-8 % mais n’excédant
-pas 15 %
+D’une teneur en poids de
+graisses excédant 8 %
+mais n’excédant pas
+15 %
 
 45
 
 12
 
-19
+21
 
 0.632.401.2
 
@@ -1959,8 +1946,7 @@ douanier suisse
 Blé
 tendre
 
-Blé
-dur
+Blé dur
 
 Seigle
 
@@ -2037,11 +2023,10 @@ mais n’excédant pas 6 %
 ex
 1901.1012
 
-D’une teneur en poids
-de matières grasses
-provenant du lait
-excédant 6 % mais
-n’excédant pas 12 %
+D’une teneur en poids de
+matières grasses provenant du lait excédant 6 %
+mais n’excédant pas
+12 %
 
 40
 
@@ -2056,11 +2041,10 @@ n’excédant pas 12 %
 ex
 1901.1013
 
-D’une teneur en poids
-de matières grasses
-provenant du lait
-excédant 1 % mais
-n’excédant pas 1,5 %
+D’une teneur en poids de
+matières grasses provenant du lait excédant 1 %
+mais n’excédant pas
+1,5 %
 
 40
 
@@ -2075,11 +2059,10 @@ n’excédant pas 1,5 %
 ex
 1901.1013
 
-D’une teneur en poids
-de matières grasses
-provenant du lait
-excédant 1,5 % mais
-n’excédant pas 3 %
+D’une teneur en poids de
+matières grasses provenant du lait excédant
+1,5 % mais n’excédant
+pas 3 %
 
 40
 
@@ -2093,7 +2076,7 @@ n’excédant pas 3 %
 
 1901.1021
 
-20
+22
 
 30
 
@@ -2111,8 +2094,7 @@ Blé
 tendre
 
 0.632.401.2
-Blé
-dur
+Blé dur
 
 Seigle
 
@@ -2249,11 +2231,10 @@ mais n’excédant pas 6 %
 ex
 1901.2083
 
-D’une teneur en poids
-de matières grasses
-provenant du lait
-excédant 6 % mais
-n’excédant pas 12 %
+D’une teneur en poids de
+matières grasses provenant du lait excédant 6 %
+mais n’excédant pas
+12 %
 
 52
 
@@ -2279,7 +2260,7 @@ n’excédant pas 12 %
 
 22
 
-21
+23
 
 25
 
@@ -2294,8 +2275,7 @@ douanier suisse
 Blé
 tendre
 
-Blé
-dur
+Blé dur
 
 Seigle
 
@@ -2362,11 +2342,10 @@ mais n’excédant pas 6 %
 ex
 1901.2093
 
-D’une teneur en poids
-de matières grasses
-provenant du lait
-excédant 6 % mais
-n’excédant pas 12 %
+D’une teneur en poids de
+matières grasses provenant du lait excédant 6 %
+mais n’excédant pas
+12 %
 
 55
 
@@ -2446,7 +2425,7 @@ n’excédant pas 12 %
 
 70
 
-22
+24
 
 Produits agricoles transformés. Prot. n° 2
 
@@ -2458,8 +2437,7 @@ Blé
 tendre
 
 0.632.401.2
-Blé
-dur
+Blé dur
 
 Seigle
 
@@ -2616,7 +2594,7 @@ Kg de matières premières pour 100 kg net de produits finis
 
 25
 
-23
+25
 
 8
 
@@ -2638,8 +2616,7 @@ douanier suisse
 Blé
 tendre
 
-Blé
-dur
+Blé dur
 
 Seigle
 
@@ -2765,7 +2742,7 @@ Autres
 
 10
 
-24
+26
 
 Produits agricoles transformés. Prot. n° 2
 
@@ -2777,8 +2754,7 @@ Blé
 tendre
 
 0.632.401.2
-Blé
-dur
+Blé dur
 
 Seigle
 
@@ -2914,7 +2890,7 @@ mais n’excédant pas 9 %
 
 25
 
-25
+27
 
 10
 
@@ -2929,8 +2905,7 @@ douanier suisse
 Blé
 tendre
 
-Blé
-dur
+Blé dur
 
 Seigle
 
@@ -3024,11 +2999,10 @@ mais n’excédant pas 6 %
 ex
 1905.3110
 
-D’une teneur en poids
-de matières grasses
-provenant du lait
-excédant 6 % mais
-n’excédant pas 15 %
+D’une teneur en poids de
+matières grasses provenant du lait excédant 6 %
+mais n’excédant pas
+15 %
 
 50
 
@@ -3041,10 +3015,9 @@ n’excédant pas 15 %
 ex
 1905.3110
 
-D’une teneur en poids
-de matières grasses
-provenant du lait
-excédant 15 %
+D’une teneur en poids de
+matières grasses provenant du lait excédant
+15 %
 
 50
 
@@ -3055,14 +3028,13 @@ excédant 15 %
 ex
 1905.3190
 
-D’une teneur en poids
-de matières grasses
-excédant 1 % mais
+D’une teneur en poids de
+matières grasses excédant 1 % mais
 n’excédant pas 3 %
 
 50
 
-26
+28
 
 20
 
@@ -3078,8 +3050,7 @@ Blé
 tendre
 
 0.632.401.2
-Blé
-dur
+Blé dur
 
 Seigle
 
@@ -3116,9 +3087,8 @@ Kg de matières premières pour 100 kg net de produits finis
 ex
 1905.3190
 
-D’une teneur en poids
-de matières grasses
-excédant 3 % mais
+D’une teneur en poids de
+matières grasses excédant 3 % mais
 n’excédant pas 6 %
 
 50
@@ -3130,9 +3100,8 @@ n’excédant pas 6 %
 ex
 1905.3190
 
-D’une teneur en poids
-de matières grasses
-excédant 6 % mais
+D’une teneur en poids de
+matières grasses excédant 6 % mais
 n’excédant pas 15 %
 
 50
@@ -3144,9 +3113,8 @@ n’excédant pas 15 %
 ex
 1905.3190
 
-D’une teneur en poids
-de matières grasses
-excédant 15 %
+D’une teneur en poids de
+matières grasses excédant 15 %
 
 50
 
@@ -3208,7 +3176,7 @@ excédant 15 %
 
 105
 
-27
+29
 
 5
 
@@ -3223,8 +3191,7 @@ douanier suisse
 Blé
 tendre
 
-Blé
-dur
+Blé dur
 
 Seigle
 
@@ -3377,7 +3344,7 @@ semoules ou flocons
 
 570
 
-28
+30
 
 35
 
@@ -3395,8 +3362,7 @@ Blé
 tendre
 
 0.632.401.2
-Blé
-dur
+Blé dur
 
 Seigle
 
@@ -3432,28 +3398,30 @@ Kg de matières premières pour 100 kg net de produits finis
 
 ex
 2004.1091
+
+Sous forme de farines,
+semoules ou flocons
+
+5
+
+570
+
 ex
 2004.1099
 
 Sous forme de farines,
 semoules ou flocons
-Sous forme de farines,
-semoules ou flocons
+
+5
+
+570
+
+5
+
+570
 
 2005.2011
 2005.2012
-
-5
-
-570
-
-5
-
-570
-
-5
-
-570
 
 2
 
@@ -3498,7 +3466,7 @@ plus d’amidon
 
 10
 
-29
+31
 
 0.632.401.2
 
@@ -3511,8 +3479,7 @@ douanier suisse
 Blé
 tendre
 
-Blé
-dur
+Blé dur
 
 Seigle
 
@@ -3582,7 +3549,7 @@ plus d’amidon
 ex
 2105.0000
 
-30
+32
 
 5
 Ne contenant pas de
@@ -3609,8 +3576,7 @@ Blé
 tendre
 
 0.632.401.2
-Blé
-dur
+Blé dur
 
 Seigle
 
@@ -3704,7 +3670,7 @@ poids de graisses provenant du lait
 
 20
 
-31
+33
 
 0.632.401.2
 
@@ -3717,8 +3683,7 @@ douanier suisse
 Blé
 tendre
 
-Blé
-dur
+Blé dur
 
 Seigle
 
@@ -3843,7 +3808,7 @@ provenant du lait
 
 40
 
-32
+34
 
 Produits agricoles transformés. Prot. n° 2
 
@@ -3855,8 +3820,7 @@ Blé
 tendre
 
 0.632.401.2
-Blé
-dur
+Blé dur
 
 Seigle
 
@@ -3967,7 +3931,7 @@ ex
 ex
 2106.9088
 
-33
+35
 
 10
 
@@ -3984,8 +3948,7 @@ douanier suisse
 Blé
 tendre
 
-Blé
-dur
+Blé dur
 
 Seigle
 
@@ -4045,7 +4008,7 @@ provenant du lait
 
 50
 
-ex
+sex
 2106.9091
 
 Contenant plus de 60 %
@@ -4115,7 +4078,7 @@ de 5 % mais pas plus de
 2106.9094
 2106.9095
 
-34
+36
 
 60
 5
@@ -4134,8 +4097,7 @@ Blé
 tendre
 
 0.632.401.2
-Blé
-dur
+Blé dur
 
 Seigle
 
@@ -4200,7 +4162,7 @@ caséine
 
 301
 
-35
+37
 
 Pommes
 de terre
@@ -4246,7 +4208,7 @@ marchandises dépassant le niveau habituel de la capacité de production et
 d’exportation de l’autre Partie contractante.
 4. L’application d’une suspension temporaire est soumise aux conditions suivantes:
 
-36
+38
 
 a)
 
@@ -4284,10 +4246,10 @@ importateurs dans son journal officiel. L’avis aux importateurs devrait indiqu
 pour le produit concerné, il a été constaté, sur la base d’informations objectives, un
 défaut de coopération administrative et/ou des irrégularités ou une fraude.
 
-37
+39
 
 0.632.401.2
 
-38
+40
 
 Tarifs douaniers
