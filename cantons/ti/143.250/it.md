@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "143.250"
 title: "Regolamento della Commissione cantonale per l’integrazione degli stranieri"
 lang: "it"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/118806/it"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/118811/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21540"
 format: "pdf"
 ---
 
-1.2.2.1.3
+143.250
+
 Regolamento
 della Commissione cantonale per l’integrazione degli stranieri
 (del 4 ottobre 2011)
@@ -19,14 +20,12 @@ richiamati gli art. 2 lett. d) e 4 della Legge di applicazione alla legislazione
 persone straniere dell’8 giugno 1998,
 decreta:
 Composizione della Commissione
-1La Commissione cantonale per l’integrazione degli stranieri (in seguito: Commissione),
-Art. 1
-organo consultivo del Consiglio di Stato, si compone di almeno 10 membri, ma al massimo di 15
+Art. 11
+La Commissione cantonale per l’integrazione degli stranieri (in seguito: Commissione),
+organo consultivo del Consiglio di Stato, si compone di almeno 5 membri, ma al massimo di 10
 membri.
-2Nella Commissione devono essere presenti almeno 7 rappresentanti delle principali comunità
-degli stranieri, di cui almeno 2 delle comunità religiose.
 Competenze
-Art. 2
+Art. 22
 La Commissione, segnatamente:
 –
 sostiene e promuove i Programmi federali e cantonali in materia di integrazione, di
@@ -41,10 +40,13 @@ indigeni e gli stranieri;
 –
 esprime la propria valutazione sulla possibile evoluzione della politica di integrazione;
 –
-appoggia l'Ufficio del Delegato nella realizzazione dei suoi obiettivi;
+appoggia il Servizio per l’integrazione degli stranieri nella realizzazione dei suoi obiettivi;
 –
-preavvisa, a titolo consultivo, le istanze di sussidio a favore di progetti di integrazione, di
-prevenzione della discriminazione e di lotta al razzismo.
+preavvisa, a titolo consultivo, il Programma cantonale di integrazione;
+–
+presenzia alle manifestazioni delle principali comunità degli stranieri, come pure alle
+manifestazioni concernenti l’integrazione, la prevenzione della discriminazione e la lotta al
+razzismo.
 Deliberazioni
 1La Commissione può deliberare validamente solo se alla seduta è presente la
 Art. 3
@@ -66,9 +68,18 @@ Ogni membro della Commissione ha il dovere di presenziare alle riunioni regolarm
 convocate. I membri che, per un periodo di un anno, mancano troppo frequentemente e in modo
 continuo alle sedute, senza valide giustificazioni, possono essere destituiti e sostituiti dal Consiglio
 di Stato.
+
+1
+2
+
+Art. modificato dal R 22.2.2017; in vigore dal 1.3.2017 - BU 2017, 29.
+Art. modificato dal R 22.2.2017; in vigore dal 1.3.2017 - BU 2017, 29.
+1
+
+143.250
 Segretariato
-Art. 7
-L’Ufficio del Delegato, in collaborazione con il Presidente:
+Art. 73
+Il Servizio per l’integrazione degli stranieri, in collaborazione con il Presidente:
 –
 prepara le riunioni, convocate su ordine del Presidente;
 –
@@ -77,13 +88,8 @@ redige il verbale e il rapporto annuale;
 cura la presentazione formale dei progetti cantonali;
 –
 predispone e segue la procedura di ottenimento dei sussidi;
-
-1
-
 –
-
 verifica l’attuazione dei progetti sostenuti dalla Confederazione e dal Cantone.
-
 Rapporto
 Art. 8
 La Commissione consegna entro fine febbraio al Consiglio di Stato il rapporto annuale
@@ -104,4 +110,8 @@ esecutivi ed entra in vigore il 1° gennaio 2012.
 
 Pubblicato nel BU 2011, 507.
 
+3
+
 2
+
+Art. modificato dal R 22.2.2017; in vigore dal 1.3.2017 - BU 2017, 29.
