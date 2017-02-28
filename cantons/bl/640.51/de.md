@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.51"
 title: "Verordnung über die spezielle Förderung von sportbegabten Jugendlichen"
 lang: "de"
-version: "2015-05-01"
-source: "https://www.lexfind.ch/tolv/7520/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/7522/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2064"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die spezielle Förderung von sportbegabten
 Jugendlichen
-Vom 31. August 2004 (Stand 1. Mai 2015)
+Vom 31. August 2004 (Stand 1. März 2017)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung vom 17. Mai 19841) des Kantons Basel-Landschaft, auf § 44 Absatz 3 und § 45 Absatz 5 des Bildungsgesetzes
 vom 6. Juni 20022) und § 36 Absatz 1 des Gesetzes vom 6. Juni 19833) über
@@ -42,7 +42,8 @@ und Schüler, welche Leistungssport betreiben.
 5
 Im Berufsbildungsbereich engagiert er sich im Rahmen der Trägerschaft
 «Spitzensport und Berufsbildung», welche zum Ziel hat, Lehrverträge für Leistungssportlerinnen und Leistungssportler abzuschliessen.
-
+6
+Der Kanton kann den Besuch ausserkantonaler Sportklassen unterstützen. *
 1) GS 29.276, SGS 100
 2) GS 34.637, SGS 640
 3) GS 28.436, SGS 140
@@ -63,31 +64,65 @@ Sportlerinnen und Sportler können, sofern sie die sportlichen Voraussetzungen e
 Die Kommission erlässt Richtlinien, nach welchen die Schülerinnen und
 Schüler in die spezielle Förderung aufgenommen werden können.
 3
-Die Schülerinnen und Schüler können jeweils auf Semesterbeginn in die
-Sportklassen eintreten, sofern sie die von der Kommission erlassenen Richtlinien erfüllen und ein Aufnahmegespräch mit einer Kommissionsvertretung stattgefunden hat.
+Die Schüler und Schülerinnen können jeweils auf Semesterbeginn in die
+Sportklassen aufgenommen werden, sofern sie die Voraussetzungen gemäss
+den Richtlinien erfüllen, ein Aufnahmegespräch mit der Leitung Fachbereich
+Leistungssport des Sportamtes stattgefunden hat und ein freier Schulplatz vorhanden ist. *
 § 3
 Schulorte
 1
-Die Sportklasse der Sekundarstufe I wird als eigene Schulart an einer bestehenden Sekundarschule geführt. *
-2
-Die Sportklasse der Fachmaturitäts- und Maturitätsabteilung wird am Gymnasium Liestal geführt.
-3
-Die Sportklasse der Wirtschaftsmittelschule wird am Schulstandort Reinach
+Die Sportklasse der Sekundarstufe I wird als eigene Schulart mit 1 Mehrjahrgangsklasse mit allen 3 Anforderungsniveaus an der Sekundarschule Muttenz
 geführt. *
+2
+Die Sportklassen der Fachmaturitäts- und Maturitätsabteilung werden am
+Gymnasium Liestal als Jahrgangsklassen mit jeweils 1 Klasse pro Jahrgang
+geführt. *
+3
+Der Standort der Sportklassen der Wirtschaftsmittelschule wird in der Leistungsvereinbarung zwischen dem kaufmännischen Verband Baselland und
+dem Kanton Basel-Landschaft vereinbart. *
+4
+Die Sportklassen der Wirtschaftsmittelschule werden als Jahrgangsklassen
+mit jeweils 1 Klasse pro Jahrgang geführt. *
+5
+Die Standorte der Sportklasse Kaufmännische Lehre EFZ mit den Anforderungsprofilen E und B und der Sportklasse Büroassistenten EBA werden in der
+Leistungsvereinbarung zwischen dem kaufmännischen Verband Baselland und
+dem Kanton Basel-Landschaft vereinbart. *
+6
+Die Sportklasse Kaufmännische Lehre EFZ mit den Anforderungsprofilen E
+und B und die Sportklasse Büroassistenten EBA werden jeweils als Mehrjahr gangsklasse geführt. *
 
 2 Schulbetrieb
 § 4
 Grösse der Sportklassen
 1
-Die Sportklasse der Sekundarstufe I umfasst maximal 25 Schülerinnen und
-Schüler. *
+Die Sportklasse der Sekundarstufe I umfasst mindestens 18 und maximal
+25 Schüler und Schülerinnen. *
 2
-Die Sportklasse der Sekundarstufe II umfasst 12 bis 16 Schülerinnen und
-Schüler.
+Die Sportklassen der Fachmaturitäts- und Maturitätsabteilung, der
+Wirtschaftsmittelschule sowie der Kaufmännischen Lehre EFZ umfassen zum
+Start mindestens 12 Schüler und Schülerinnen. *
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0233
+
+640.51
+
 3
-Die Sportklasse auf der Sekundarstufe I wird als Mehrjahrgangsklasse mit allen drei Anforderungsniveaus geführt.
+
+Sie werden aufgelöst, wenn die Klassengrösse unter 8 Schüler und Schülerinnen fällt. *
 4
-Über Ausnahmen entscheidet die Kommission.
+Im Falle einer Auflösung werden individuelle Lösungen getroffen. *
+5
+Die Sportklasse Büroassistenten EBA umfasst zum Start mindestens 6 Schüler und Schülerinnen. *
+6
+Sie wird aufgelöst, wenn die Klassengrösse unter 4 Schüler und Schülerinnen
+fällt. *
+7
+Im Fall einer Auflösung werden individuelle Lösungen getroffen. *
+8
+Über Ausnahmen entscheidet die Kommission. *
+3
+
 § 5
 Lehrerinnen und Lehrer der Sportklasse, Sekundarstufe I
 1
@@ -101,29 +136,22 @@ Schulleitung. *
 Sie werden gemäss Personalgesetzgebung auf der Basis von 42 Wochenstunden angestellt.
 3
 Anstellungsbehörde ist die Kommission.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0233
-
-3
-
-640.51
-
 § 6
 Klassenlehrerinnen und -lehrer
 1
 Die Kommission bestimmt die Klassenlehrerin oder den Klassenlehrer für die
 Sportklasse auf der Sekundarstufe I.
 2
-Für die Sportklasse der Sekundarstufe II bezeichnen die Schulleitungen der
-entsprechenden Schulen die Klassenlehrerinnen und -lehrer, welche je mit
-1 zusätzlichen Wochenstunde für die Koordinationstätigkeiten entlastet werden.
+Für die Sportklassen der Sekundarstufe II bezeichnen die Schulleitungen der
+entsprechenden Schulen die Klassenlehrer und -lehrerinnen, welche je mit
+1 zusätzlichen Jahreslektion für die Koordinationstätigkeiten entlastet werden. *
 3
 Die Klassenlehrerinnen und -lehrer pflegen einen regelmässigen und engen
 Kontakt mit der Kommission, den beteiligten Trainerinnen und Trainern, den
 Erziehungsberechtigten und den Schülerinnen und Schülern.
 4
-Die Klassenlehrerinnen und -lehrer koordinieren im Dreieck Schule - Eltern Sportpartner die Bedürfnisse der Schülerinnen und Schüler.
+Die Klassenlehrer und -lehrerinnen koordinieren im Netzwerk Schule - Lehrbetrieb - Erziehungsberechtigte - Sportpartner die Bedürfnisse der Schüler und
+Schülerinnen. *
 5
 Bei Bedarf ordnen die Klassenlehrerinnen und -lehrer unterstützende Massnahmen an.
 
@@ -132,15 +160,24 @@ Bei Bedarf ordnen die Klassenlehrerinnen und -lehrer unterstützende Massnahmen 
 Wahl und Geschäftsführung
 1
 Der Regierungsrat wählt die Kommission Leistungssportförderung.
-2
-Sie besteht aus mindestens 7 Mitgliedern und konstituiert sich selbst.
-3
-Die Mitglieder der Arbeitsgruppen werden durch die Bildungs-, Kultur- und
-Sportdirektion gewählt.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0233
+
 4
-Die Mitglieder der Kommission und der Arbeitsgruppen treffen sich in der Regel einmal pro Semester zu einer gemeinsamen Sitzung, dem Forum Leistungssportförderung.
+
+640.51
+
+Sie besteht aus mindestens 7 Mitgliedern und konstituiert sich selbst.
+Die Mitglieder von Arbeitsgruppen werden durch die Bildungs-, Kultur- und
+Sportdirektion gewählt. *
+4
+…*
 5
 Das Sportamt führt das Sekretariat.
+2
+3
+
 § 8
 Zusammensetzung
 1
@@ -158,19 +195,10 @@ f. * …
 g.
 weiterer interessierter Kreise.
 2
-Die Lehrerinnen- und Lehrervertretung der Sekundarstufe I der Standortschule nimmt an den Kommissionssitzungen mit beratender Stimme teil.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0233
-
-4
-
-640.51
-
-Die Klassenlehrerinnen und -lehrer sowie die Schülerinnen- und Schülervertretungen der Sportklassen der Sekundarstufe II nehmen an den Sitzungen des
-Forums mit beratender Stimme teil.
+Eine Vertretung aus dem Kreis der Lehrer und Lehrerinnen der Sportklasse
+der Sekundarstufe I nimmt an den Kommissionssitzungen mit beratender Stimme teil. *
 3
-
+…*
 § 9
 Aufgaben
 1
@@ -193,7 +221,17 @@ sie schliesst zusammen mit der Schülerin oder dem Schüler, der Trainerin
 oder dem Trainer, den Erziehungsberechtigten, dem Lehrbetrieb und den
 Sportpartnerinnen und -partnern Vereinbarungen ab und entscheidet über
 das weitere Vorgehen bei Nichterfüllen dieser Vereinbarungen;
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0233
+
+5
+
+640.51
+
 f.
+
 sie entscheidet über die dezentralen Individuallösungen gemäss § 1 Absatz 3 dieser Verordnung;
 g.
 sie leitet bei Austritt oder Ausschluss einer Schülerin oder eines Schülers
@@ -207,21 +245,37 @@ Lehrverhältnisses.
 2
 Die Kommission kann Aufgaben an Arbeitsgruppen delegieren.
 
+4 Interkantonale Förderung *
+§ 10
+Ausserkantonaler Schulbesuch *
+1
+Für den Besuch ausserkantonaler Sportklassen durch Schüler und Schülerinnen aus dem Kanton Basel-Landschaft steht ab dem Schuljahr 2019/2020 ein
+Kontingent von maximal 16 ausserkantonalen Sportklassenplätzen zur Verfügung. *
+2
+Bis zum Schuljahr 2019/2020 werden die bisherigen ausserkantonalen Plätze
+laufend auf die 16 Plätze gemäss Absatz 1 reduziert. *
+3
+Die Voraussetzungen für den Besuch ausserkantonaler Sportklassen legt die
+Kommission Leistungssportförderung fest. *
+4
+Über die Bewilligung eines ausserkantonalen Sportklassenplatzes entscheidet das Generalsekretariat der Bildungs-, Kultur- und Sportdirektion. *
+5
+Über eine ausnahmsweise Überschreitung der Maximalzahl gemäss Absatz 1
+entscheidet der Regierungsrat. *
+6
+Ausserkantonale Schüler und Schülerinnen können in die Sportklassen des
+Kantons Basel-Landschaft aufgenommen werden, sofern ihr Wohnsitzkanton
+oder die Erziehungsberechtigten die Kostengutsprache nach den Ansätzen der
+interkantonalen Schulabkommen leisten und die Schüler und Schülerinnen die
+Aufnahmekriterien in eine Sportklasse erfüllen. *
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0233
 
-5
+6
 
 640.51
-
-4 Kosten
-§ 10
-Schulgeld
-1
-Ausserkantonale Schülerinnen und Schüler können in die Sportklassen aufgenommen werden, sofern der Wohnsitzkanton oder die Erziehungsberechtigten
-die Kostengutsprache nach den Ansätzen der interkantonalen Schulabkommen
-leisten und die Schülerinnen und Schüler die Aufnahmekriterien in eine Sportklasse erfüllen.
 
 5 Disziplinarmassnahmen *
 § 10a *
@@ -259,21 +313,20 @@ Eingezogene Gegenstände sind spätestens nach dem Ende des Nachmit tagsunterric
 Behandlung gefährlicher Gegenstände besprechen die Lehrerinnen und Lehrer
 mit dem Koordinator resp. der Koordinatorin Sportklassen beziehungsweise
 der Schulleitung der entsprechenden Schulstufe.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0233
-
-6
-
-640.51
-
+3
 Für Tatbestände, die dem Strafgesetz unterliegen, gelten die Vorschriften der
 Strafprozessordnung. Strafbare Handlungen hat die Lehrerin oder der Lehrer
 dem Koordinator resp. der Koordinatorin Sportklassen beziehungsweise der
 Schulleitung zur Weiterleitung an die zuständige Untersuchungsbehörde zu
 melden.
-3
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0233
+
+7
+
+640.51
 
 § 10b *
 
@@ -308,6 +361,11 @@ Regelschulklasse zur Folge hat.
 1
 Die Disziplinarmassnahmen gegenüber Schülerinnen und Schülern sollen erzieherisch wirken und verhältnismässig sein. Art und Dauer der Massnahme
 werden nach dem Verschulden des Schülers oder der Schülerin, nach den Umständen des Falles und nach der Beeinträchtigung des Schulbetriebes festgesetzt.
+2
+Die Bestimmungen der Verordnung vom 11. Juni 2013 1) über die schulische
+Laufbahn (Laufbahnverordnung) über nicht abgelegte Prüfungen sind zu beachten. *
+
+1) GS 38.0147, SGS 640.21
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -315,10 +373,7 @@ GS 35.0233
 
 640.51
 
-7
-
-Die Bestimmungen der Verordnung vom 9. November 2004 1) über Beurteilung, Beförderung, Zeugnis und Übertritt (VO BBZ) über nicht abgelegte Prüfungen sind zu beachten.
-2
+8
 
 § 10e * Disziplinarordnung
 1
@@ -335,15 +390,15 @@ darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel mündlich
 2
 Vor der Verfügung von Disziplinarmassnahmen durch die Kommission Leistungssportförderung gemäss § 10c Buchstabe d sind auch die Erziehungsberechtigten und die Sportverantwortlichen anzuhören.
 
-6 Schlussbestimmungen 2)
+6 Schlussbestimmungen 1)
 § 11
 Aufhebung bestehenden Rechts
 1
-Die Verordnung vom 9. Juli 20023) über die Sportklassen wird aufgehoben.
+Die Verordnung vom 9. Juli 20022) über die Sportklassen wird aufgehoben.
 § 12
 Änderung bisherigen Rechts
 1
-Die Verordnung vom 13. Mai 2003 4) für die Sekundarschule wird wie folgt geändert: ...5)
+Die Verordnung vom 13. Mai 2003 3) für die Sekundarschule wird wie folgt geändert: ...4)
 § 13
 In-Kraft-Treten
 1
@@ -353,9 +408,7 @@ Diese Verordnung tritt rückwirkend auf den 1. August 2004 in Kraft.
 2)
 3)
 4)
-5)
 
-GS 35.273, SGS 640.21
 Fassung vom 14. Oktober 2008 (GS 36.786), in Kraft seit 1. November 2008.
 GS 34.562, SGS 640.51
 GS 34.968, SGS 642.11
@@ -367,7 +420,7 @@ GS 35.0233
 
 640.51
 
-8
+9
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -540,13 +593,340 @@ aufgehoben
 
 GS 2015.028
 
+21.03.2017
+
+01.03.2017
+
+§ 1 Abs. 6
+
+eingefügt
+
+GS 2017.020
+
+21.03.2017
+
+01.03.2017
+
+§ 2 Abs. 3
+
+geändert
+
+GS 2017.020
+
+21.03.2017
+
+01.03.2017
+
+§ 3 Abs. 1
+
+geändert
+
+GS 2017.020
+
+21.03.2017
+
+01.03.2017
+
+§ 3 Abs. 2
+
+geändert
+
+GS 2017.020
+
+21.03.2017
+
+01.03.2017
+
+§ 3 Abs. 3
+
+geändert
+
+GS 2017.020
+
+21.03.2017
+
+01.03.2017
+
+§ 3 Abs. 4
+
+eingefügt
+
+GS 2017.020
+
+21.03.2017
+
+01.03.2017
+
+§ 3 Abs. 5
+
+eingefügt
+
+GS 2017.020
+
+21.03.2017
+
+01.03.2017
+
+§ 3 Abs. 6
+
+eingefügt
+
+GS 2017.020
+
+21.03.2017
+
+01.03.2017
+
+§ 4 Abs. 1
+
+geändert
+
+GS 2017.020
+
+21.03.2017
+
+01.03.2017
+
+§ 4 Abs. 2
+
+geändert
+
+GS 2017.020
+
+21.03.2017
+
+01.03.2017
+
+§ 4 Abs. 3
+
+geändert
+
+GS 2017.020
+
+21.03.2017
+
+01.03.2017
+
+§ 4 Abs. 4
+
+geändert
+
+GS 2017.020
+
+21.03.2017
+
+01.03.2017
+
+§ 4 Abs. 5
+
+eingefügt
+
+GS 2017.020
+
+21.03.2017
+
+01.03.2017
+
+§ 4 Abs. 6
+
+eingefügt
+
+GS 2017.020
+
+21.03.2017
+
+01.03.2017
+
+§ 4 Abs. 7
+
+eingefügt
+
+GS 2017.020
+
+21.03.2017
+
+01.03.2017
+
+§ 4 Abs. 8
+
+eingefügt
+
+GS 2017.020
+
+21.03.2017
+
+01.03.2017
+
+§ 6 Abs. 2
+
+geändert
+
+GS 2017.020
+
+21.03.2017
+
+01.03.2017
+
+§ 6 Abs. 4
+
+geändert
+
+GS 2017.020
+
+21.03.2017
+
+01.03.2017
+
+§ 7 Abs. 3
+
+geändert
+
+GS 2017.020
+
+21.03.2017
+
+01.03.2017
+
+§ 7 Abs. 4
+
+aufgehoben
+
+GS 2017.020
+
+21.03.2017
+
+01.03.2017
+
+§ 8 Abs. 2
+
+geändert
+
+GS 2017.020
+
+21.03.2017
+
+01.03.2017
+
+§ 8 Abs. 3
+
+aufgehoben
+
+GS 2017.020
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0233
 
 640.51
 
-9
+10
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+21.03.2017
+
+01.03.2017
+
+Titel 4
+
+geändert
+
+GS 2017.020
+
+21.03.2017
+
+01.03.2017
+
+§ 10
+
+Titel geändert
+
+GS 2017.020
+
+21.03.2017
+
+01.03.2017
+
+§ 10 Abs. 1
+
+geändert
+
+GS 2017.020
+
+21.03.2017
+
+01.03.2017
+
+§ 10 Abs. 2
+
+eingefügt
+
+GS 2017.020
+
+21.03.2017
+
+01.03.2017
+
+§ 10 Abs. 3
+
+eingefügt
+
+GS 2017.020
+
+21.03.2017
+
+01.03.2017
+
+§ 10 Abs. 4
+
+eingefügt
+
+GS 2017.020
+
+21.03.2017
+
+01.03.2017
+
+§ 10 Abs. 5
+
+eingefügt
+
+GS 2017.020
+
+21.03.2017
+
+01.03.2017
+
+§ 10 Abs. 6
+
+eingefügt
+
+GS 2017.020
+
+21.03.2017
+
+01.03.2017
+
+§ 10d Abs. 2
+
+geändert
+
+GS 2017.020
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0233
+
+640.51
+
+11
 
 Änderungstabelle - Nach Artikel
 Element
@@ -569,6 +949,26 @@ Erstfassung
 
 GS 35.0233
 
+§ 1 Abs. 6
+
+21.03.2017
+
+01.03.2017
+
+eingefügt
+
+GS 2017.020
+
+§ 2 Abs. 3
+
+21.03.2017
+
+01.03.2017
+
+geändert
+
+GS 2017.020
+
 § 3 Abs. 1
 
 28.04.2015
@@ -578,6 +978,26 @@ GS 35.0233
 geändert
 
 GS 2015.028
+
+§ 3 Abs. 1
+
+21.03.2017
+
+01.03.2017
+
+geändert
+
+GS 2017.020
+
+§ 3 Abs. 2
+
+21.03.2017
+
+01.03.2017
+
+geändert
+
+GS 2017.020
 
 § 3 Abs. 3
 
@@ -589,6 +1009,46 @@ geändert
 
 GS 36.103
 
+§ 3 Abs. 3
+
+21.03.2017
+
+01.03.2017
+
+geändert
+
+GS 2017.020
+
+§ 3 Abs. 4
+
+21.03.2017
+
+01.03.2017
+
+eingefügt
+
+GS 2017.020
+
+§ 3 Abs. 5
+
+21.03.2017
+
+01.03.2017
+
+eingefügt
+
+GS 2017.020
+
+§ 3 Abs. 6
+
+21.03.2017
+
+01.03.2017
+
+eingefügt
+
+GS 2017.020
+
 § 4 Abs. 1
 
 24.04.2007
@@ -598,6 +1058,86 @@ GS 36.103
 geändert
 
 GS 36.103
+
+§ 4 Abs. 1
+
+21.03.2017
+
+01.03.2017
+
+geändert
+
+GS 2017.020
+
+§ 4 Abs. 2
+
+21.03.2017
+
+01.03.2017
+
+geändert
+
+GS 2017.020
+
+§ 4 Abs. 3
+
+21.03.2017
+
+01.03.2017
+
+geändert
+
+GS 2017.020
+
+§ 4 Abs. 4
+
+21.03.2017
+
+01.03.2017
+
+geändert
+
+GS 2017.020
+
+§ 4 Abs. 5
+
+21.03.2017
+
+01.03.2017
+
+eingefügt
+
+GS 2017.020
+
+§ 4 Abs. 6
+
+21.03.2017
+
+01.03.2017
+
+eingefügt
+
+GS 2017.020
+
+§ 4 Abs. 7
+
+21.03.2017
+
+01.03.2017
+
+eingefügt
+
+GS 2017.020
+
+§ 4 Abs. 8
+
+21.03.2017
+
+01.03.2017
+
+eingefügt
+
+GS 2017.020
 
 § 5 Abs. 1
 
@@ -629,6 +1169,46 @@ eingefügt
 
 GS 2015.028
 
+§ 6 Abs. 2
+
+21.03.2017
+
+01.03.2017
+
+geändert
+
+GS 2017.020
+
+§ 6 Abs. 4
+
+21.03.2017
+
+01.03.2017
+
+geändert
+
+GS 2017.020
+
+§ 7 Abs. 3
+
+21.03.2017
+
+01.03.2017
+
+geändert
+
+GS 2017.020
+
+§ 7 Abs. 4
+
+21.03.2017
+
+01.03.2017
+
+aufgehoben
+
+GS 2017.020
+
 § 8 Abs. 1, lit. a.
 
 28.04.2015
@@ -648,6 +1228,123 @@ GS 2015.028
 aufgehoben
 
 GS 2015.028
+
+§ 8 Abs. 2
+
+21.03.2017
+
+01.03.2017
+
+geändert
+
+GS 2017.020
+
+§ 8 Abs. 3
+
+21.03.2017
+
+01.03.2017
+
+aufgehoben
+
+GS 2017.020
+
+Titel 4
+
+21.03.2017
+
+01.03.2017
+
+geändert
+
+GS 2017.020
+
+§ 10
+
+21.03.2017
+
+01.03.2017
+
+Titel geändert
+
+GS 2017.020
+
+§ 10 Abs. 1
+
+21.03.2017
+
+01.03.2017
+
+geändert
+
+GS 2017.020
+
+§ 10 Abs. 2
+
+21.03.2017
+
+01.03.2017
+
+eingefügt
+
+GS 2017.020
+
+§ 10 Abs. 3
+
+21.03.2017
+
+01.03.2017
+
+eingefügt
+
+GS 2017.020
+
+§ 10 Abs. 4
+
+21.03.2017
+
+01.03.2017
+
+eingefügt
+
+GS 2017.020
+
+§ 10 Abs. 5
+
+21.03.2017
+
+01.03.2017
+
+eingefügt
+
+GS 2017.020
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0233
+
+640.51
+
+12
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 10 Abs. 6
+
+21.03.2017
+
+01.03.2017
+
+eingefügt
+
+GS 2017.020
 
 Titel 5
 
@@ -698,6 +1395,16 @@ GS 36.786
 eingefügt
 
 GS 36.786
+
+§ 10d Abs. 2
+
+21.03.2017
+
+01.03.2017
+
+geändert
+
+GS 2017.020
 
 § 10e
 
