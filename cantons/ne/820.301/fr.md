@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "820.301"
 title: "Règlement d'exécution de la loi d'introduction de la loi fédérale sur les prestations complémentaires à l'AVS et à l'AI"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/60986/fr"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/60990/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11539"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ prestations complémentaires à l'AVS et à l'AI (RLCPC)
 
 Etat au
 er
-1 janvier 2015
+1 mars 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les prestations complémentaires à l'AVS et à l'AI (LPC),
@@ -101,34 +101,23 @@ Pour les bénéficiaires de rentes d'invalidité qui séjournent durablement dan
 un EMS, un autre établissement spécialisé ou un hôpital, un dixième de la
 fortune nette, après déduction de la franchise prévue à l'article 11, alinéa 1,
 lettre c, LPC, est pris en compte pour le calcul des revenus déterminants.
-Assurance
-obligatoire des
-soins
-a) primes
+Art. 48)
+Frais médicaux
 
-Art. 4 Dans la mesure où, conformément à l'article 15 de la loi d'introduction
-de la loi fédérale sur l'assurance-maladie, du 4 octobre 1995, les primes pour
-l'assurance obligatoire des soins des personnes bénéficiaires de prestations
-complémentaires à l'assurance-vieillesse, survivants et invalidité sont
-intégralement subsidiées par le canton, sous réserve d'une limite maximale
-fixée par le Conseil d'Etat, le montant forfaitaire prévu à l'article 10, alinéa 3,
-lettre d, LPC n'est pas pris en compte dans le calcul des dépenses reconnues.
+Art. 59)
 
-b) frais médicaux
+1
 
-Art. 58) Les personnes dont la part des revenus déterminants excédant les
-dépenses reconnues est inférieure au montant forfaitaire annuel pour
-l'assurance obligatoire des soins, au sens de l'article 10, alinéa 3, lettre d,
-LPC, sont en droit de se faire rembourser les frais médicaux établis selon
-l’article 14 LPC.
+Abrogé.
+
 2
 
 Les personnes vivant en permanence pour une longue période dans un EMS
 autorisé au sens de la loi de santé (LS), du 6 février 1995, dont la part des
-revenus déterminants est inférieure aux dépenses reconnues mais sont au
-bénéfice d’une aide individuelle, au sens de l’article 23, de la loi sur le
+revenus déterminants est supérieure aux dépenses reconnues mais sont au
+bénéfice d’une aide individuelle, au sens de l’article 23 de la loi sur le
 financement des établissements médicaux-sociaux (LFinEMS), du 28
-septembre 20109), sont en droit de se faire rembourser les frais médicaux
+septembre 201010), sont en droit de se faire rembourser les frais médicaux
 établis selon l’article 14 LPC.
 Information
 
@@ -150,30 +139,11 @@ Exécution
 Art. 8 La Caisse cantonale neuchâteloise de compensation est chargée de
 l'exécution du présent règlement.
 
-7)
-
-8)
-9)
-
-2
-
-er
-
-Teneur selon A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013, A du
-er
-24 septembre 2014 (FO 2014 N° 39) avec effet au 1 janvier 2015 et A du 17 décembre
-er
-2014 (FO 2014 N° 51) avec effet au 1 janvier 2015
-er
-Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
-RSN 832.30
-
-820.301
 Abrogation
 
 Art. 9 Le règlement d'exécution de la loi d'introduction de la loi fédérale sur
 les prestations complémentaires à l'assurance-vieillesse, survivants et
-invalidité (RLCPC), du 13 décembre 200010), est abrogé.
+invalidité (RLCPC), du 13 décembre 200011), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -188,9 +158,28 @@ Le présent règlement entre en vigueur le 1er janvier 2008.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+7)
 
+er
+
+Teneur selon A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013, A du
+er
+24 septembre 2014 (FO 2014 N° 39) avec effet au 1 janvier 2015 et A du 17 décembre
+er
+2014 (FO 2014 N° 51) avec effet au 1 janvier 2015
+8)
+er
+Abrogé par A du 20 février 2017 (FO 2017 N° 8) avec effet au 1 mars 2017; approbation
+fédérale le 13 mars 2017
+9)
+er
+Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013 et
+er
+modifié par A du 20 février 2017 (FO 2017 N° 8) avec effet au 1 mars 2017; approbation
+fédérale le 13 mars 2017
 10)
-
+RSN 832.30
+11)
 FO 2000 N° 97
 
-3
+2
