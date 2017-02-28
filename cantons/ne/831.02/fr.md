@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.02"
 title: "Arrêté fixant les normes pour le calcul de l'aide matérielle"
 lang: "fr"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/56756/fr"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/56757/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10749"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ fixant les normes pour le calcul de l'aide matérielle
 
 Etat au
 er
-1 mars 2014
+1 mars 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 38 de la loi sur l'action sociale (LASoc), du 25 juin 19961);
@@ -109,30 +109,38 @@ FO 2011 N 49
 1)
 RSN 831.0
 2)
-Teneur selon A du 31 octobre 2005 (FO 2005 N° 85), A du 5 décembre 2011 (FO 2011 N°
 er
+Teneur selon A du 5 décembre 2011 (FO 2011 N° 49) avec effet au 1 janvier 2012, A du 7
 er
-49) avec effet au 1 janvier 2012 et A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1
-mars 2014
+janvier 2014 (FO 2014 N° 2) avec effet au 1 mars 2014 et A du 18 janvier 2017 (FO 2017
+er
+N° 3) avec effet au 1 mars 2017
 
 1
 
 831.02
 3
 
-Les personnes âgées de 18 ans ou plus mais de moins de 35 ans sans
-enfants à charge reçoivent le forfait déterminé selon l'alinéa 2, diminué de
-15%.
+Les personnes âgées de 18 ans ou plus mais de moins de 35 ans, sans
+enfants à charge mais exerçant une activité lucrative, suivant une formation ou
+fournissant une prestation d’intégration sociale et/ou professionnelle reçoivent
+le forfait déterminé selon l'alinéa 2 diminué de 15%.
+4
+
+Les personnes âgées de 18 ans ou plus mais de moins de 35 ans, sans
+enfants à charge mais n’exerçant pas d’activité lucrative, ne suivant pas une
+formation ou ne fournissant pas une prestation d’intégration sociale et/ou
+professionnelle reçoivent le forfait déterminé selon l'alinéa 2 diminué de 20%.
 Supplément
 d'intégration
 
-Art. 33) 1Un supplément mensuel de 100 à 200 francs est versé aux
-personnes majeures sans activité lucrative qui fournissent une prestation
-d'intégration sociale et/ou professionnelle.
+Art. 33) 1Un supplément mensuel de 20 à 200 francs est versé aux personnes
+majeures sans activité lucrative qui fournissent une prestation d'intégration
+sociale et/ou professionnelle.
 2
 
-Ce supplément est de 100 francs pour les personnes majeures qui suivent
-une formation et ne perçoivent aucun revenu.
+Ce supplément est de 50 francs pour les personnes majeures qui suivent une
+formation et ne perçoivent aucun revenu.
 Supplément
 ménage
 
@@ -152,6 +160,10 @@ plein temps durant un mois complet.
 En cas d'activité lucrative à temps partiel et/ou d'une durée inférieure à un
 mois, la franchise est réduite en proportion, mais se monte à 200 francs au
 minimum.
+3
+
+Pour les personnes en apprentissage, la franchise mensuelle sur le revenu
+s’élève à 200 francs.
 Supplément
 maximum
 
@@ -165,9 +177,50 @@ minimum
 1. Catégories et
 montants
 
-Art. 48) L'aide matérielle minimum prévue à l'article 39 LASoc correspond au
-forfait calculé selon l'article 2, alinéas 2 et 3, diminué de 15%.
+Art. 48) 1L'aide matérielle minimum prévue à l'article 39 LASoc correspond au
+forfait calculé selon l'article 2, alinéas 2 à 4, diminué en principe de 15%.
+2
 
+En cas de manquement grave et/ou répété, le forfait calculé selon l'article 2,
+alinéas 2 à 4, peut être diminuée de 30%.
+3)
+
+4)
+
+5)
+
+6)
+7)
+8)
+
+2
+
+Teneur selon A du 31 octobre 2005 (FO 2005 N° 85), A du 7 janvier 2014 (FO 2014 N° 2)
+er
+er
+avec effet au 1 mars 2014 et A du 18 janvier 2017 (FO 2017 N° 3) avec effet au 1 mars
+2017
+Introduit par A du 31 octobre 2005 (FO 2005 N° 85) et modifié par A du 7 janvier 2014 (FO
+er
+2014 N° 2) avec effet au 1 mars 2014
+Introduit par A du 31 octobre 2005 (FO 2005 N° 85) et modifié par A du 18 janvier 2017 (FO
+er
+2017 N° 3) avec effet au 1 mars 2017
+Introduit par A du 31 octobre 2005 (FO 2005 N° 85)
+er
+Introduit par A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1 mars 2014
+er
+Teneur selon A du 5 décembre 2011 (FO 2011 N° 49) avec effet au 1 janvier 2012, A du 7
+er
+janvier 2014 (FO 2014 N° 2) avec effet au 1 mars 2014 et A du 18 janvier 2017 (FO 2017
+er
+N° 3) avec effet au 1 mars 2017
+
+831.02
+3
+
+Dans les cas visés par l’alinéa précédent, le préavis favorable du service de
+l’action sociale est demandé avant la réduction.
 2. Conditions
 
 Art. 59)
@@ -182,40 +235,6 @@ ou;
 b) rend impossible, par son comportement fautif, la poursuite du contrat
 d'insertion ou de la mesure favorisant son insertion sociale et
 professionnelle, ou;
-
-3)
-
-4)
-
-5)
-6)
-7)
-8)
-
-9)
-
-2
-
-Teneur selon A du 31 octobre 2005 (FO 2005 N° 85) et A du 7 janvier 2014 (FO 2014 N° 2)
-er
-avec effet au 1 mars 2014
-Introduit par A du 31 octobre 2005 (FO 2005 N° 85) et modifié par A du 7 janvier 2014 (FO
-er
-2014 N° 2) avec effet au 1 mars 2014
-Introduit par A du 31 octobre 2005 (FO 2005 N° 85)
-Introduit par A du 31 octobre 2005 (FO 2005 N° 85)
-er
-Introduit par A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1 mars 2014
-Teneur selon A du 29 mai 2007 (FO 2007 N° 39), A du 5 décembre 2011 (FO 2011 N° 49)
-er
-er
-avec effet au 1 janvier 2012 et A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1 mars
-2014
-Teneur selon A du 31 octobre 2005 (FO 2005 N° 85), A du 29 mai 2007 (FO 2007 N° 39) et
-er
-A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1 mars 2014
-
-831.02
 c) n'entreprend pas les efforts qui peuvent raisonnablement être attendus
 d'elle pour réduire le besoin d'aide, notamment en négligeant les obligations
 qui lui sont imposées par l'autorité d'aide sociale;
@@ -261,6 +280,23 @@ La personne à laquelle l'aide a été refusée ou supprimée peut à tout momen
 demander une nouvelle décision si elle accepte la mesure ou s'engage à
 adopter un comportement qui en permet la poursuite.
 
+9)
+
+Teneur selon A du 31 octobre 2005 (FO 2005 N° 85), A du 29 mai 2007 (FO 2007 N° 39) et
+er
+A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1 mars 2014
+10)
+Introduit par A du 29 mai 2007 (FO 2007 N° 39), modifié par A du 5 décembre 2011 (FO
+er
+2011 N° 49) avec effet au 1 janvier 2012 et A du 7 janvier 2014 (FO 2014 N° 2) avec effet
+er
+au 1 mars 2014
+11)
+Introduit par A du 29 mai 2007 (FO 2007 N° 39)
+
+3
+
+831.02
 Sous-section 2: Aide d'urgence12)
 Décision de renvoi
 exécutoire
@@ -273,26 +309,6 @@ par l'autorité d'aide sociale, sous la forme d'un forfait d'aide d'urgence.
 
 Le forfait d'aide d'urgence est de 300 francs par mois.
 
-10)
-
-Introduit par A du 29 mai 2007 (FO 2007 N° 39), modifié par A du 5 décembre 2011 (FO
-er
-2011 N° 49) avec effet au 1 janvier 2012 et A du 7 janvier 2014 (FO 2014 N° 2) avec effet
-er
-au 1 mars 2014
-11)
-Introduit par A du 29 mai 2007 (FO 2007 N° 39)
-12)
-er
-Introduit par A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1 mars 2014
-13)
-Teneur selon A du 31 octobre 2005 (FO 2005 N° 85) et A du 7 janvier 2014 (FO 2014 N° 2)
-er
-avec effet au 1 mars 2014
-
-3
-
-831.02
 Section 3: Frais de logement
 Loyer
 a) principe
@@ -341,15 +357,41 @@ sociale ont droit au subside fixé par la loi d'introduction de la loi fédéral
 l'assurance-maladie (LILAMal), du 4 octobre 199517), et ses dispositions
 d'exécution.
 
+12)
+
+er
+
+Introduit par A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1 mars 2014
+Teneur selon A du 31 octobre 2005 (FO 2005 N° 85) et A du 7 janvier 2014 (FO 2014 N° 2)
+er
+avec effet au 1 mars 2014
+14)
+Teneur selon A du 18 décembre 2002 (FO 2002 N° 97)
+15)
+er
+Teneur selon A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1 mars 2014
+16)
+er
+Teneur selon A du 5 décembre 2011 (FO 2011 N° 49) avec effet au 1 janvier 2012
+17)
+RSN 821.10
+13)
+
+4
+
+831.02
 b) participations et Art. 1118) 1L'aide sociale prend en charge les participations et la franchise
 franchise
-
-facturées aux bénéficiaires, ainsi que les médicaments non remboursés par
-l'assurance-maladie et ordonnés par un médecin.
+facturées aux bénéficiaires par l'assurance obligatoire des soins.
 2
 
 Les autorités d'aide sociale peuvent exiger toute modification du contrat
 d'assurance qui tend à limiter les coûts à charge de l'aide sociale.
+3
+
+La prise en charge des médicaments ordonnés par un médecin et non
+remboursés par l’assurance obligatoire des soins est réglée par une directive
+émise par le service de l’action sociale.
 c) assurances
 complémentaires
 
@@ -362,24 +404,6 @@ dentaires
 
 Art. 13 1En principe, seuls sont pris en charge les frais dentaires résultant de
 soins d'urgence ou nécessaires à la conservation de la mastication.
-14)
-
-Teneur selon A du 18 décembre 2002 (FO 2002 N° 97)
-er
-Teneur selon A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1 mars 2014
-16)
-er
-Teneur selon A du 5 décembre 2011 (FO 2011 N° 49) avec effet au 1 janvier 2012
-17)
-RSN 821.10
-18)
-er
-Teneur selon A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1 mars 2014
-15)
-
-4
-
-831.02
 2
 
 A l'exception des cas d'urgence, les traitements dentaires doivent faire l'objet
@@ -423,6 +447,24 @@ Fortune
 
 Art. 18 1L'aide matérielle est en principe accordée après épuisement de la
 fortune.
+
+18)
+
+er
+
+Teneur selon A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1 mars 2014 et A du 18
+er
+janvier 2017 (FO 2017 N° 3) avec effet au 1 mars 2017
+19)
+Teneur selon A du 18 décembre 2002 (FO 2002 N° 97)
+20)
+Abrogé par A du 31 octobre 2005 (FO 2005 N° 85)
+21)
+Teneur selon A du 14 mars 2001 (FO 2001 N° 21) et A du 31 octobre 2005 (FO 2005 N° 85)
+
+5
+
+831.02
 2
 
 Il est toutefois laissé à disposition du bénéficiaire un montant de:
@@ -457,19 +499,6 @@ du bénéficiaire
 Art. 1922) 1Lorsqu'une personne vit dans le même ménage que le bénéficiaire,
 le montant du forfait mensuel pour l'entretien est réduit de la part qui la
 concerne.
-19)
-
-Teneur selon A du 18 décembre 2002 (FO 2002 N° 97)
-Abrogé par A du 31 octobre 2005 (FO 2005 N° 85)
-21)
-Teneur selon A du 14 mars 2001 (FO 2001 N° 21) et A du 31 octobre 2005 (FO 2005 N° 85)
-22)
-Teneur selon A du 31 octobre 2005 (FO 2005 N° 85)
-20)
-
-5
-
-831.02
 2
 
 L'autorité d'aide sociale prend en outre en considération sa participation au
@@ -515,6 +544,22 @@ Elle est déterminée par l'autorité d'aide sociale d'entente avec le débiteur
 
 En cas de désaccord, le litige est porté devant l'Autorité de protection de
 l'enfant et de l'adulte.
+
+22)
+
+Teneur selon A du 31 octobre 2005 (FO 2005 N° 85)
+Teneur selon A du 18 décembre 2002 (FO 2002 N° 97) et A du 7 janvier 2014 (FO 2014 N°
+er
+2) avec effet au 1 mars 2014
+24)
+Teneur selon A du 18 décembre 2002 (FO 2002 N° 97) et A du 7 janvier 2014 (FO 2014
+er
+N° 2) avec effet au 1 mars 2014
+23)
+
+6
+
+831.02
 Contribution
 volontaire
 
@@ -539,19 +584,6 @@ Art. 24 Les concepts et normes pour le calcul de l'aide sociale de la
 Conférence suisse des institutions d'action sociale font référence pour le
 surplus.
 
-23)
-
-Teneur selon A du 18 décembre 2002 (FO 2002 N° 97) et A du 7 janvier 2014 (FO 2014 N°
-er
-2) avec effet au 1 mars 2014
-24)
-Teneur selon A du 18 décembre 2002 (FO 2002 N° 97) et A du 7 janvier 2014 (FO 2014
-er
-N° 2) avec effet au 1 mars 2014
-
-6
-
-831.02
 Abrogation
 
 Art. 25 L'arrêté fixant les normes pour le calcul de l'aide matérielle, du
