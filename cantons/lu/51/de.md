@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "51"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
 lang: "de"
-version: "2016-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/51/versions/2877/show_as_json"
+version: "2017-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/51/versions/2974/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10011"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das öffentlich-rechtliche Arbeitsverhältnis
 
 (Personalgesetz, PG)
 
-vom 26.06.2001 (Stand 01.08.2016)
+vom 26.06.2001 (Stand 01.03.2017)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -424,6 +424,14 @@ beschliesst:
 
 <sup>1</sup> Die oberste Verwaltungsbehörde des Gemeinwesens kann das Streikrecht für bestimmte Gruppen von Angestellten beschränken oder aufheben, soweit höherrangige öffentliche Interessen das Interesse der Angestellten an der Durchsetzung von kollektiven Ansprüchen mit den Mitteln des Streiks überwiegen. Als höherrangige öffentliche Interessen gelten insbesondere die Aufrechterhaltung der öffentlichen Ruhe und Sicherheit und der Schutz der Gesundheit und des Eigentums der Bevölkerung.
 
+###### § 46a \* Meldungen und Anzeigen
+
+<sup>1</sup> Bezeichnet das Gemeinwesen eine besondere Stelle, haben die Angestellten das Recht, dieser bei hinreichendem Verdacht Missstände, wie Verstösse gegen Gesetze oder Verordnungen, oder andere Unregelmässigkeiten sowie Mängel und Risiken zu melden, die sie in Ausübung ihrer Tätigkeit festgestellt haben.
+
+<sup>2</sup> Die Angestellten haben das Recht zur Strafanzeige bei den Strafverfolgungsbehörden, wenn sie bei ihrer Tätigkeit von einem Vergehen oder Verbrechen Kenntnis erhalten haben, das sie aufgrund hinreichender Verdachtsgründe einem oder einer anderen Angestellten zuschreiben und das nach den Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^6] von Amtes wegen zu verfolgen ist.
+
+<sup>3</sup> Angestellte, die Meldung oder Anzeige gemäss den Absätzen 1 und 2 erstatten, dürfen im Arbeitsverhältnis weder direkt noch indirekt benachteiligt werden.
+
 ###### § 47 Ferien, Urlaub, Mutterschaft, öffentliche Dienstleistungen, Krankheit und Unfall
 
 <sup>1</sup> Der Regierungsrat regelt
@@ -476,6 +484,8 @@ beschliesst:
 
 <sup>3</sup> Die Entbindung von der Geheimhaltungspflicht durch die zuständige Behörde bleibt vorbehalten.
 
+<sup>4</sup> Für Meldungen und Anzeigen gemäss § 46a bedarf es keiner Entbindung von der Geheimhaltungspflicht. \*
+
 ###### § 53 Nebenbeschäftigung
 
 <sup>1</sup> Nebenbeschäftigungen, welche die Erfüllung der Dienstpflichten beeinträchtigen können, sind untersagt. Die zuständige Behörde kann aus wichtigen Gründen Ausnahmen bewilligen.
@@ -510,7 +520,7 @@ beschliesst:
 
 <sup>1</sup> Die oberste Verwaltungsbehörde des Gemeinwesens fördert die berufliche Entwicklung und die Weiterbildung der Angestellten.
 
-## 8.2 Dienststelle Personal[^6]
+## 8.2 Dienststelle Personal[^7]
 
 ###### § 59 Aufgaben
 
@@ -570,7 +580,7 @@ beschliesst:
 <sup>1</sup> Die Luzerner Pensionskasse ist
 
 - a. eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und mit Sitz in Luzern,
-- b. eine selbständige, registrierte Vorsorgeeinrichtung im Sinn des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)[^7].
+- b. eine selbständige, registrierte Vorsorgeeinrichtung im Sinn des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)[^8].
 
 <sup>2</sup> Die Luzerner Pensionskasse versichert die Angestellten des Kantons und seiner rechtsfähigen Anstalten und Körperschaften sowie die Lehrpersonen und Fachpersonen der schulischen Dienste der luzernischen Gemeinden im Sinn der beruflichen Vorsorge gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod.
 
@@ -605,7 +615,7 @@ Es gelten folgende Abweichungen:
 
 ###### § 64 Versicherung gegen Unfall und Berufskrankheiten
 
-<sup>1</sup> Die Angestellten sind nach den Vorschriften des Bundesgesetzes über die Unfallversicherung (UVG)[^8] gegen Berufs- und Nichtberufsunfälle sowie gegen Berufskrankheiten versichert.
+<sup>1</sup> Die Angestellten sind nach den Vorschriften des Bundesgesetzes über die Unfallversicherung (UVG)[^9] gegen Berufs- und Nichtberufsunfälle sowie gegen Berufskrankheiten versichert.
 
 <sup>2</sup> Die Prämien der Versicherung gegen Berufsunfälle und Berufskrankheiten gehen zulasten des Gemeinwesens.
 
@@ -617,7 +627,7 @@ Es gelten folgende Abweichungen:
 
 ###### § 65 Grundsatz
 
-<sup>1</sup> Auf Verfahren, die durch personalrechtliche Entscheide zu erledigen sind, ist das Gesetz über die Verwaltungsrechtspflege[^9] anzuwenden.
+<sup>1</sup> Auf Verfahren, die durch personalrechtliche Entscheide zu erledigen sind, ist das Gesetz über die Verwaltungsrechtspflege[^10] anzuwenden.
 
 <sup>2</sup> Die Angestellten sind vor Erlass eines sie belastenden Entscheids, insbesondere bei Kündigung und Umgestaltung des Arbeitsverhältnisses, nach entsprechender schriftlicher Orientierung mündlich oder schriftlich anzuhören.
 
@@ -696,29 +706,29 @@ Es gelten folgende Abweichungen:
 
 <sup>1</sup> Aufgehoben werden:
 
-- a. Gesetz über das öffentlich-rechtliche Dienstverhältnis (Personalgesetz) vom 13. September 1988[^10],
-- b. die §§ 67 Absatz 1, 67a–70, 72–77, 80–82, 84–94, 96–98, 126 Absatz 1 Ziffer 4 und 146 Absatz 1d des Erziehungsgesetzes vom 28. Oktober 1953[^11].
+- a. Gesetz über das öffentlich-rechtliche Dienstverhältnis (Personalgesetz) vom 13. September 1988[^11],
+- b. die §§ 67 Absatz 1, 67a–70, 72–77, 80–82, 84–94, 96–98, 126 Absatz 1 Ziffer 4 und 146 Absatz 1d des Erziehungsgesetzes vom 28. Oktober 1953[^12].
 
 ###### § 77 Änderung von Erlassen
 
-<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^12] geändert:
+<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^13] geändert:
 
-- a. Stimmrechtsgesetz vom 25. Oktober 1988[^13],
-- b. Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 1995[^14],
-- c. Haftungsgesetz vom 13. September 1988[^15],
-- d. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^16],
-- e. Gesetz über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden (Behördengesetz) vom 17. November 1970[^17],
-- f. Besoldungsordnung für das Staatspersonal vom 29. November 1988[^18],
-- g. Gemeindegesetz vom 9. Oktober 1962[^19],
-- h. Grundbuch-Gesetz vom 14. Juli 1930[^20],
-- i. Gesetz über die öffentlichen Beurkundungen (Beurkundungsgesetz) vom 18. September 1973[^21],
-- k. Gesetz über die Gerichtsorganisation vom 28. Januar 1913[^22],
-- l. Gesetz über die Schlichtungsstelle nach dem eidgenössischen Gleichstellungsgesetz vom 29. Juni 1998[^23],
-- m. Erziehungsgesetz vom 28. Oktober 1953[^24],
-- n. Gesetz über den Feuerschutz vom 5. November 1957[^25],
-- o. Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 7. September 1992[^26],
-- p. Gesetz über die Einführung des Bundesgesetzes über die Invalidenversicherung vom 7. September 1992[^27],
-- q. Sozialhilfegesetz vom 24. Oktober 1989[^28].
+- a. Stimmrechtsgesetz vom 25. Oktober 1988[^14],
+- b. Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 1995[^15],
+- c. Haftungsgesetz vom 13. September 1988[^16],
+- d. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^17],
+- e. Gesetz über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden (Behördengesetz) vom 17. November 1970[^18],
+- f. Besoldungsordnung für das Staatspersonal vom 29. November 1988[^19],
+- g. Gemeindegesetz vom 9. Oktober 1962[^20],
+- h. Grundbuch-Gesetz vom 14. Juli 1930[^21],
+- i. Gesetz über die öffentlichen Beurkundungen (Beurkundungsgesetz) vom 18. September 1973[^22],
+- k. Gesetz über die Gerichtsorganisation vom 28. Januar 1913[^23],
+- l. Gesetz über die Schlichtungsstelle nach dem eidgenössischen Gleichstellungsgesetz vom 29. Juni 1998[^24],
+- m. Erziehungsgesetz vom 28. Oktober 1953[^25],
+- n. Gesetz über den Feuerschutz vom 5. November 1957[^26],
+- o. Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 7. September 1992[^27],
+- p. Gesetz über die Einführung des Bundesgesetzes über die Invalidenversicherung vom 7. September 1992[^28],
+- q. Sozialhilfegesetz vom 24. Oktober 1989[^29].
 
 ###### § 78 Beamte und Beamtinnen
 
@@ -742,7 +752,7 @@ Es gelten folgende Abweichungen:
 
 ###### § 81a \* Übergangsbestimmung der Änderung vom 9. September 2013
 
-<sup>1</sup> Die §§ 65–67 und 70–72c der Verordnung über die Luzerner Pensionskasse vom 11. Mai 1999[^29] sind in den reglementarischen Kassenbestimmungen der Luzerner Pensionskasse solange unverändert weiterzuführen, wie Versicherte der Luzerner Pensionskasse noch Ansprüche daraus ableiten können.
+<sup>1</sup> Die §§ 65–67 und 70–72c der Verordnung über die Luzerner Pensionskasse vom 11. Mai 1999[^30] sind in den reglementarischen Kassenbestimmungen der Luzerner Pensionskasse solange unverändert weiterzuführen, wie Versicherte der Luzerner Pensionskasse noch Ansprüche daraus ableiten können.
 
 <sup>2</sup> Die bei Inkrafttreten der Änderung von § 63 Absatz 3c amtierenden Mitglieder des Vorstandes der Luzerner Pensionskasse sowie die bei Inkrafttreten der Änderung von § 63 Absatz 3d amtierende Präsidentin können ihre Funktionen bis zum Ablauf ihrer Amtsdauer am 30. Juni 2015 ausüben.
 
@@ -752,9 +762,9 @@ Es gelten folgende Abweichungen:
 
 ###### § 82 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^30]
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^31]
 
-<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum.[^31]
+<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum.[^32]
 
 K 2001 1707 | G 2002 305
 
@@ -777,6 +787,8 @@ K 2001 1707 | G 2002 305
 | § 35 | 01.12.2014 | 01.07.2015 | geändert | G 2015 52 |
 | § 36 | 12.09.2011 | 01.01.2012 | geändert | G 2011 281 |
 | § 42 | 11.03.2013 | 01.01.2014 | geändert | G 2013 223 |
+| § 46a | 07.11.2016 | 01.03.2017 | eingefügt | G 2017-001 |
+| § 52 Abs. 4 | 07.11.2016 | 01.03.2017 | eingefügt | G 2017-001 |
 | § 63 | 09.09.2013 | 01.01.2014 | geändert | G 2013 582 |
 | § 63a | 09.09.2013 | 01.01.2014 | eingefügt | G 2013 582 |
 | § 63b | 09.09.2013 | 01.01.2014 | eingefügt | G 2013 582 |
@@ -821,35 +833,38 @@ K 2001 1707 | G 2002 305
 | 16.03.2015 | 01.06.2015 | § 23 Abs. 2 | geändert | G 2015 161 |
 | 14.03.2016 | 01.08.2016 | § 66 Abs. 1, d. | geändert | G 2016 73 |
 | 02.05.2016 | 01.08.2016 | § 22 Abs. 3 | geändert | G 2016 117 |
+| 07.11.2016 | 01.03.2017 | § 46a | eingefügt | G 2017-001 |
+| 07.11.2016 | 01.03.2017 | § 52 Abs. 4 | eingefügt | G 2017-001 |
 
 [^1]: GR 2001 429
 [^2]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurden in den §§ 1, 67 und 75 die Bezeichnungen «Obergericht» und «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
 [^3]: SRL Nr. 260
 [^4]: SRL Nr. 730
 [^5]: SRL Nr. 885
-[^6]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt.
-[^7]: SR 831.40
-[^8]: SR 832.20
-[^9]: SRL Nr. 40. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
-[^10]: K 1988 1257 und G 1988 163 (SRL Nr. 51)
-[^11]: SRL Nr. 400
-[^12]: Die Erlassänderungen, die der Grosse Rat am 26. Juni 2001 zusammen mit dem Personalgesetz beschlossen hat, bilden gemäss § 77 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 2. November 2002 in der Gesetzessammlung veröffentlicht wurde (G 2002 329). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs verzichtet.
-[^13]: SRL Nr. 10
-[^14]: SRL Nr. 20
-[^15]: SRL Nr. 23
-[^16]: SRL Nr. 40
-[^17]: SRL Nr. 50
-[^18]: SRL Nr. 73
-[^19]: SRL Nr. 150
-[^20]: SRL Nr. 225
-[^21]: SRL Nr. 255
-[^22]: SRL Nr. 260
-[^23]: SRL Nr. 278
-[^24]: SRL Nr. 400
-[^25]: SRL Nr. 740
-[^26]: SRL Nr. 880
-[^27]: SRL Nr. 882
-[^28]: SRL Nr. 892
-[^29]: SRL Nr. 131
-[^30]: Der Regierungsrat setzte das Gesetz mit Beschluss vom 24. September 2002 in Kraft, und zwar für das Staatspersonal (inkl. Lehrpersonen der Schulen im Gesundheitswesen und im landwirtschaftlichen Bildungswesen) auf den 1. Januar 2003, für die Lehrpersonen der höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2003 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2003 (K 2002 2587).
-[^31]: Die Referendumsfrist lief am 29. August 2001 unbenützt ab (K 2001 2239).
+[^6]: SR 311.0
+[^7]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt.
+[^8]: SR 831.40
+[^9]: SR 832.20
+[^10]: SRL Nr. 40. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+[^11]: K 1988 1257 und G 1988 163 (SRL Nr. 51)
+[^12]: SRL Nr. 400
+[^13]: Die Erlassänderungen, die der Grosse Rat am 26. Juni 2001 zusammen mit dem Personalgesetz beschlossen hat, bilden gemäss § 77 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 2. November 2002 in der Gesetzessammlung veröffentlicht wurde (G 2002 329). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs verzichtet.
+[^14]: SRL Nr. 10
+[^15]: SRL Nr. 20
+[^16]: SRL Nr. 23
+[^17]: SRL Nr. 40
+[^18]: SRL Nr. 50
+[^19]: SRL Nr. 73
+[^20]: SRL Nr. 150
+[^21]: SRL Nr. 225
+[^22]: SRL Nr. 255
+[^23]: SRL Nr. 260
+[^24]: SRL Nr. 278
+[^25]: SRL Nr. 400
+[^26]: SRL Nr. 740
+[^27]: SRL Nr. 880
+[^28]: SRL Nr. 882
+[^29]: SRL Nr. 892
+[^30]: SRL Nr. 131
+[^31]: Der Regierungsrat setzte das Gesetz mit Beschluss vom 24. September 2002 in Kraft, und zwar für das Staatspersonal (inkl. Lehrpersonen der Schulen im Gesundheitswesen und im landwirtschaftlichen Bildungswesen) auf den 1. Januar 2003, für die Lehrpersonen der höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2003 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2003 (K 2002 2587).
+[^32]: Die Referendumsfrist lief am 29. August 2001 unbenützt ab (K 2001 2239).
