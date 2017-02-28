@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.32"
 title: "Reglement für die Aufnahme in die K+S Klassen am Mathematisch-Naturwissenschaftlichen Gymnasium Rämibühl Zürich mit Anschluss an die 2. Klasse der Sekundarstufe"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/131195/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/131198/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23328"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ nen oder Bewerber einzureichen. Anmeldetermin ist der 15. Januar. Anmeldetermin
 zugelassen, die nicht vor dem 1. Mai des Eintrittsjahres das 17. Altersjahr vollenden. Bei einem späteren Eintritt verschiebt sich diese Altersgrenze entsprechend.
 2 In Ausnahmefällen entscheidet die Schulleitung über die Zulassung.
 
-1. 7. 15 - 89
+1. 4. 17 - 96
 
 1
 
@@ -52,7 +52,7 @@ Prüfungstermine
 
 § 5. 1 Die ordentlichen Aufnahmeprüfungen finden im 2. Semester des Schuljahres statt.5
 2 Ausserordentliche Prüfungen können auf jedes Semesterende
-angesetzt werden, wenn besondere Gründe vorliegen (z.B. Wechsel
+angesetzt werden, wenn besondere Gründe vorliegen (z. B. Wechsel
 des Wohnorts).
 
 Durchführung
@@ -71,13 +71,20 @@ werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen 
 Prüfungsfächer
 
 § 9. Die Prüfungsfächer sind Deutsch, Französisch und Mathematik.
+§ 10.10 1 Die schriftliche Prüfung findet verteilt auf zwei Tage statt.
+2 Geprüft werden:
 
 Schriftliche
 Prüfung
 
-§ 10.6 1 Die schriftliche Prüfung findet verteilt auf zwei Tage statt.
-Sie umfasst folgende Teile:
+Fach
+
+Prüfungsteile
+
+Dauer
+
 Deutsch:
+
 Verfassen eines Textes
 90 Minuten
 Textverständnis und
@@ -91,33 +98,33 @@ Mathematik:
 Arithmetik/Algebra
 und Geometrie
 90 Minuten
-2 Die Prüfungsaufgaben und die Bewertungsrichtlinien werden
+3 Die Prüfungsaufgaben und die Bewertungsrichtlinien werden
 durch Fachkommissionen erstellt, die aus Mittelschul- und Sekundarlehrpersonen zusammengesetzt sind. Die Leistung wird von Mittelschullehrpersonen bewertet, Sekundarlehrpersonen wirken als Expertinnen und Experten mit.
-
 Mündliche
 Prüfung
 
 § 11. 1 Die mündliche Prüfung umfasst die Fächer Deutsch, Französisch und Mathematik. Sie dauert pro Fach und Schülerin bzw. Schüler etwa 15 Minuten.
-2 Die mündliche Prüfung wird in jedem Fach von einer Mittelschullehrperson und einer Sekundarlehrperson gemeinsam abgenommen.
+
 2
 
 Aufnahme in die K+S Klassen am Gymnasium Rämibühl
 
 413.250.32
 
-§ 12.6 1 Die Noten der einzelnen Prüfungsteile gemäss §§ 10 Abs. 1 Prüfungsnoten
-und 11 Abs. 1 werden in ganzen, halben oder Viertelnoten ausgedrückt.
-2 Die Note der schriftlichen Prüfung setzt sich aus den Noten der
-drei Prüfungsteile zusammen mit folgender Gewichtung: Mathematik
-40%, Deutsch 40%, Französisch 20%. Sie wird in zwei Dezimalstellen
-ausgedrückt. Zur Ermittlung der schriftlichen Note im Fach Deutsch
-haben die Noten für den verfassten Text sowie für Textverständnis und
-Sprachbetrachtung je hälftiges Gewicht. Die Note im Fach Deutsch
-wird in zwei Dezimalstellen ausgedrückt.
-3 Die Note der mündlichen Prüfung setzt sich aus den Noten in den
-einzelnen Fächern zusammen mit folgender Gewichtung: Mathematik
-40%, Deutsch 40%, Französisch 20%. Sie wird in zwei Dezimalstellen
-ausgedrückt.
+2 Die mündliche Prüfung wird in jedem Fach von einer Mittelschullehrperson und einer Sekundarlehrperson gemeinsam abgenommen.
+
+§ 12.10 1 Die Noten der schriftlichen Prüfungsteile und der münd- Prüfungsnoten
+lichen Prüfungsfächer werden in Viertelnoten ausgedrückt.
+2 Zur Ermittlung der Note der schriftlichen Prüfung im Fach Deutsch
+haben die Noten der Prüfungsteile je hälftiges Gewicht. Die Note im
+Fach Deutsch wird in zwei Dezimalstellen ausgedrückt.
+3 Die Noten der schriftlichen und der mündlichen Prüfungen setzen
+sich aus den Noten der Prüfungsfächer zusammen mit folgender Gewichtung:
+a. Deutsch
+40%,
+b. Französisch 20%,
+c. Mathematik 40%.
+4 Sie werden in zwei Dezimalstellen ausgedrückt.
 §§ 13 und 14.7
 § 15.6 1 Wer in der schriftlichen Prüfung eine Note von mindes- Voraussetzung
 tens 4 erreicht, kann aufgenommen werden. Wer eine solche von weni- zur Aufnahme
@@ -137,7 +144,7 @@ und Schüler kantonalzürcherischer Gymnasien ohne Aufnahmeprüfung und definiti
 ihrer angestammten Schulabteilung noch repetieren könnten. Ein solcher Übertritt gilt als Repetition. Eine Versetzung ins Provisorium am
 Ende des 1. Semesters des reglementarischen 9. Schuljahres wird angerechnet.
 
-1. 7. 15 - 89
+1. 4. 17 - 96
 
 3
 
@@ -210,7 +217,7 @@ des Schuljahres
 sich über eine entsprechende Vorbildung und Eignung im musikalischen, tänzerischen bzw. sportlichen Bereich ausweisen. Der Eintritt
 in eine K+S Klasse kann spätestens bis auf Beginn der 4. Klasse erfolgen.
 
-1. 7. 15 - 89
+1. 4. 17 - 96
 
 5
 
@@ -292,8 +299,10 @@ Kraft seit 18. August 2014.
 Kraft seit 1. Juli 2015.
 9 Fassung gemäss RRB vom 25. März 2015 (OS 70, 156; ABl 2015-04-02). In
 Kraft seit 1. Juli 2015.
+10 Fassung gemäss RRB vom 15. November 2016 (OS 72, 21; ABl 2016-11-25).
+In Kraft seit 1. März 2017.
 2
 
-1. 7. 15 - 89
+1. 4. 17 - 96
 
 7
