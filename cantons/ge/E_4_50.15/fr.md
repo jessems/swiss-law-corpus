@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 50.15"
 title: "Règlement sur le service de probation et d'insertion"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/177350/fr"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/177351/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31593"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Autres missions
 
 3 Le service a également pour mission de fournir :
 a) une assistance socioéducative, pendant la procédure pénale, notamment en cas de mise en liberté provisoire ou de relaxe, à la demande des autorités pénales;
-b) des possibilités de formation aux personnes détenues dans un établissement genevois;
+b) des possibilités de formation aux personnes détenues dans un établissement pénitentiaire genevois; (7)
 c) une assistance socioéducative après libération définitive à toute personne âgée de plus de 18 ans, admise sur le territoire genevois et ayant exécuté une peine ou une mesure
 depuis moins d’un an, à la demande des personnes concernées et pour autant que cette aide réponde au mieux aux intérêts de l'intéressé.
 Art. 3 Exercice de l'assistance de probation
@@ -96,10 +96,8 @@ Art. 10 Aides accordées et contrôle
 surveillance de l'Etat, du 13 mars 2014.(6)
 
 Chapitre IV Voies de droit
-Art. 11(2) Recours
-1 Les décisions du service sont susceptibles de recours, dans le délai de 30 jours à partir de leur notification, auprès de la chambre pénale d’appel et de révision de la Cour de justice.
-
-2 Les articles 379 à 397 du code de procédure pénale suisse, du 5 octobre 2007, sont applicables.
+Art. 11(7) Recours
+Les décisions du service sont susceptibles de recours, dans les 30 jours, auprès de la chambre administrative de la Cour de justice.
 
 Chapitre V Dispositions finales et transitoires
 Art. 12(4) Instructions complémentaires
@@ -131,6 +129,7 @@ Entrée en vigueur
 19.12.2012
 15.05.2014
 28.05.2014
+22.02.2017
 
 18.05.2010
 14.04.2011
@@ -138,6 +137,7 @@ Entrée en vigueur
 01.01.2013
 15.05.2014
 01.06.2014
+01.03.2017
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (6/2, 6/4)
@@ -146,3 +146,4 @@ Modifications :
 4. n.t. : 1/1, 12
 5. n.t. : rectification selon 7C/1, B 2 05 (6/2, 6/4, 10/2)
 6. n.t. : 10/2
+7. n.t. : 2/3b, 11
