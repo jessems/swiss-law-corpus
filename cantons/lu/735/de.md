@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "735"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/60185/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/60186/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11384"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 735
 Planungs- und Baugesetz
 (PBG)
-vom 7. März 1989 (Stand 1. Juni 2015)
+vom 7. März 1989 (Stand 1. März 2017)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 12. August 1986 1,
@@ -3699,11 +3699,10 @@ Wer als Einsprecher im Baubewilligungs- oder Gestaltungsplanverfahren unterliegt
 oder auf wessen Einsprache nicht eingetreten wird, trägt die dadurch verursachten amtlichen Kosten. Bei leichtfertigen oder trölerischen Einsprachen gilt dies auch für die weiteren Verfahrenskosten. Die Behörde kann vom Einsprecher einen angemessenen Vorschuss zur Sicherstellung der amtlichen Kosten verlangen. *
 3
 
-Der Regierungsrat regelt nach den Grundsätzen der Gebührenbemessung in den
-§§ 7-11 des Gebührengesetzes47 mit Verordnung unter anderem
-a.
-die Gebühren für Vorabklärungen, Stellungnahmen und Auskünfte in Bau- und
-Planungssachen,
+Der Regierungsrat regelt nach den Grundsätzen der Gebührenbemessung in den §§ 7–
+11 des Gebührengesetzes47 mit Verordnung unter anderem
+a. * die Gebühren für Vorprüfungen, Vorabklärungen, Stellungnahmen und Auskünfte
+in Bau- und Planungssachen,
 b.
 die Gebühren für weitere, nicht durch Entscheid abzuschliessende Aufgaben im
 Bereich der Verfahrenskoordination und des Projektmanagements,
@@ -5533,6 +5532,7 @@ Element
 § 211
 § 212
 § 212 Abs. 2
+§ 212 Abs. 3, a.
 § 213
 § 214
 § 214 Abs. 2
@@ -5547,7 +5547,6 @@ Titel 9.1
 § 222 Abs. 1, b.
 § 222 Abs. 1, c.
 § 222 Abs. 2
-§ 223 Abs. 1
 
 75
 Beschlussdatum
@@ -5601,6 +5600,7 @@ Beschlussdatum
 03.11.2014
 08.05.2001
 17.06.2013
+12.12.2016
 17.06.2013
 25.05.2009
 17.06.2013
@@ -5615,7 +5615,6 @@ Beschlussdatum
 17.06.2013
 17.06.2013
 17.06.2013
-20.03.1995
 
 Inkrafttreten
 01.01.2002
@@ -5668,6 +5667,7 @@ Inkrafttreten
 01.06.2015
 01.01.2002
 01.01.2014
+01.03.2017
 01.01.2014
 01.09.2009
 01.01.2014
@@ -5682,7 +5682,6 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
-26.11.1995
 
 Änderung
 aufgehoben
@@ -5737,19 +5736,19 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 Fundstelle G
 G 2001 201
@@ -5802,6 +5801,7 @@ G 2007 108
 G 2015 1
 G 2001 201
 G 2013 490
+G 2017-021
 G 2013 490
 G 2009 266
 G 2013 490
@@ -5816,27 +5816,31 @@ G 2013 490
 G 2013 490
 G 2013 490
 G 2013 490
-G 1995 449
 
 76
 Element
+§ 223 Abs. 1
 § 224
 § 225
 
 Nr. 735
 Beschlussdatum
+20.03.1995
 17.06.2013
 17.06.2013
 
 Inkrafttreten
+26.11.1995
 01.01.2014
 01.01.2014
 
 Änderung
 geändert
+geändert
 aufgehoben
 
 Fundstelle G
+G 1995 449
 G 2013 490
 G 2013 490
 
@@ -7507,20 +7511,25 @@ G 2013 490
 Beschlussdatum
 03.11.2014
 03.11.2014
+12.12.2016
 
 Nr. 735
 Inkrafttreten
 01.06.2015
 01.06.2015
+01.03.2017
 
 Element
 § 204 Abs. 2
 § 211
+§ 212 Abs. 3, a.
 
 Änderung
+geändert
 geändert
 geändert
 
 Fundstelle G
 G 2015 1
 G 2015 1
+G 2017-021
