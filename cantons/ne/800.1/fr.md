@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.1"
 title: "Loi de santé"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/55918/fr"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/55920/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10527"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de santé (LS)
 
 Etat au
 er
-1 janvier 2017
+1 mars 2017
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 21 août 1991, et d'une commission
@@ -2409,8 +2409,7 @@ En général
 
 Art. 105112) 1Le financement des institutions de santé au sens des articles 77
 et suivants est réglé par la présente loi, sous réserve de:
-a) la loi sur l'Etablissement hospitalier multisite cantonal (LEHM), du 30
-novembre 2004;
+a) la loi sur l'Hôpital neuchâtelois (LHNE), du 1er novembre 2016;
 b) la loi portant constitution d’un établissement de droit public pour le maintien
 à domicile (NOMAD – Neuchâtel organise le maintien à domicile), du 6
 septembre 2006;
@@ -2440,14 +2439,17 @@ l’entourage
 Art. 105b116) 1Dans des cas exceptionnels, les prestations fournies par
 l'entourage en vue de favoriser le maintien à domicile peuvent donner lieu au
 versement d'une aide financière.
+
 111)
 
 Teneur selon L du 24 février 2004 (FO 2004 N° 20)
-Teneur selon L du 24 février 2004 (FO 2004 N° 20), L du 28 septembre 2010 (RSN 832.30;
 er
-FO 2010 N° 41) avec effet au 1 janvier 2013 et L du 27 septembre 2011 (FO 2011 N° 41)
+Teneur selon L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 janvier
 er
-avec effet au 1 janvier 2012
+er
+2013, L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 janvier 2012 et L du 1
+er
+novembre 2016 (RSN 802.4; FO 2016 N° 46) avec effet au 1 mars 2017
 113)
 RSN 802.310
 114)
