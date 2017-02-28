@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 55.05"
 title: "Règlement sur l'exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/180245/fr"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/180246/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31951"
 format: "pdf"
 ---
@@ -64,14 +64,15 @@ Chapitre III Office cantonal de la détention
 Art. 6 Organisation
 L'organisation de l'office cantonal de la détention est définie par le règlement sur l'organisation de l'administration cantonale, du 11 décembre 2013.
 Art. 7 Missions
-1 L'office cantonal de la détention élabore, met en œuvre et réalise la politique pénitentiaire dans le cadre défini par le droit fédéral, le droit cantonal et le droit concordataire.
+1 L'office cantonal de la détention conduit et met en œuvre la politique pénitentiaire définie par le Conseil d'Etat, dans le cadre défini par le droit fédéral, le droit concordataire et le droit
+cantonal.(3)
 2 Il est chargé de la planification et de l’exploitation des établissements de détention, en tenant compte des engagements pris par la République et canton de Genève dans le concordat
 et dans les autres accords intercantonaux.
 Art. 8 Compétences
 1 L'office cantonal de la détention est le garant de l’exécution des décisions rendues par les autorités pénales.
 2 Il gère et supervise les services placés sous son autorité.
-3 Il émet les directives nécessaires à l’accomplissement de ses missions et approuve les directives émises par les services et par les établissements qui lui sont rattachés, dans la
-mesure où cette approbation n’incombe pas au département chargé de la sécurité.
+3 Il émet les directives nécessaires à l’accomplissement de ses missions et valide les directives émises par les services et par les établissements qui lui sont rattachés, dans la mesure
+où cette approbation n’incombe pas au département chargé de la sécurité.(3)
 4 Il exerce la surveillance sur les établissements publics et privés ayant leur siège dans le canton et servant à l’exécution des peines et des mesures, ainsi que sur les associations
 privées chargées de l’assistance de probation.
 5 Est réservée la surveillance médicale exercée sur Curabilis par le département chargé de la santé.
@@ -93,9 +94,9 @@ Art. 11 Compétences
 1 Le service de l’application des peines et mesures est compétent pour :
 a) fixer au condamné un délai pour l’accomplissement du travail d’intérêt général (art. 38 et 107, al. 2, CP);
 b) exprimer son point de vue en cas d’échec de la mise à l’épreuve consécutive à la libération conditionnelle de l’exécution d’une mesure thérapeutique institutionnelle (art. 62a,
+
 al. 1, CP);
 c) faire exécuter la peine privative de liberté de substitution (art. 36, al. 5, et 106, al. 5, CP);
-
 d) statuer sur la demande de la victime, de ses proches ou d'un tiers à être informés en matière d'exécution d'une peine ou d'une mesure (art. 92a CP); (2)
 e) prendre toutes les décisions relatives à l'exécution des peines privatives de liberté et des mesures entraînant une privation de liberté (art. 74 à 91 CP), à l'exclusion des
 décisions visées aux articles 75, alinéa 6, et 86 à 89 du code pénal suisse, l'alinéa 3 de la présente disposition étant réservé;(2)
@@ -156,9 +157,11 @@ e) contrôler l’exécution de l’interdiction d’exercer une activité, de l
 f) prononcer l'avertissement à l'encontre du condamné qui n'exécute pas le travail d'intérêt général. (2)
 
 Chapitre VI Etablissements d’exécution des peines et des mesures
-Art. 16 Organisation et missions
-L’organisation et les missions de la prison de Champ-Dollon et des autres établissements d’exécution des peines et des mesures sont définies par le concordat et par les règlements
-des établissements.
+Art. 16(3) Organisation et missions
+1 L’organisation et les missions des établissements pénitentiaires sont définies par le concordat, par la loi sur l'organisation des établissements et le statut du personnel pénitentiaires,
+du 3 novembre 2016, et par son règlement d'application, ainsi que par les règlements relatifs à ces établissements.
+2 L'organisation et les missions de l'établissement fermé de Favra sont régies par le concordat sur l'exécution de la détention administrative à l'égard des étrangers, du 4 juillet 1996,
+ainsi que par la loi sur l'organisation des établissements et le statut du personnel pénitentiaires, du 3 novembre 2016, et par son règlement d'application, applicables par analogie.
 Art. 17 Plan d’exécution de la sanction pénale
 1 Un plan d’exécution de la sanction pénale en force ou subie à titre anticipé est établi par la direction de l’établissement de détention, en collaboration avec le service de probation et
 d’insertion, après incarcération du condamné; un plan d’exécution de la sanction pénale simplifié est prévu pour les séjours de moins de 6 mois.
@@ -179,10 +182,10 @@ Art. 18(1) Compétences
 
 Chapitre VIII(1) Dispositions finales et transitoires
 Art. 19(1) Directives
+
 Le département chargé de la sécurité, ses offices et ses services édictent les directives nécessaires à l’application du présent règlement.
 Art. 20(1) Clause abrogatoire
 Le règlement désignant les autorités compétentes en matière d’application du code pénal, du 10 mars 1942, est abrogé.
-
 Art. 21(1) Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d’avis officielle.
 
@@ -209,8 +212,13 @@ Entrée en vigueur
 26.10.2016
 01.01.2017
 
+22.02.2017
+
+01.03.2017
+
 Modifications :
 1. n. : (d. : chap. VII >> chap. VIII) chap. VII, (d. : 18-20 >> 19-21) 18
 2. n. : (d. : 11/1d >> 11/1j) 11/1d, 11/1k, 11/1l, 11/3, ( d. : 15/b-c >> 15/c-d) 15/b, ( d. : 15/d >> 15/f) 15/e;
 n.t. : 11/1e;
 a. : 4
+3. n.t. : 7/1, 8/3, 16
