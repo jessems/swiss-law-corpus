@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "587.151"
 title: "Kantonaler Höchsttarif für Kaminfegerarbeiten"
 lang: "de"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/649/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/193714/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/147"
 format: "pdf"
 ---
@@ -12,57 +12,48 @@ format: "pdf"
 587.151
 
 Kantonaler Höchsttarif für Kaminfegerarbeiten
-Vom 25. Oktober 1995 (Stand 1. Mai 2009)
+Vom 25. Oktober 1995 (Stand 1. März 2017)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 23 Abs. 2 des Gesetzes über den vorbeugenden Brandschutz
-(Brandschutzgesetz) vom 21. Februar 1989 1),
+gestützt auf § 23 Abs. 2 des Gesetzes über den vorbeugenden Brandschutz (Brandschutzgesetz) vom 21. Februar 1989 1),
 beschliesst:
-§ 1 2)
-Der Richttarif für Kaminfegerarbeiten der Vereinigung kantonaler Feuerversicherungen vom 7. Juni 1995 wird als kantonaler Höchsttarif im Sinne von § 23
-Abs. 2 des Brandschutzgesetzes 3) bestimmt. Der Stundenansatz wird auf Fr. 79.80
-(zuzüglich MWSt.), die Grundtaxe auf 17 Minuten festgesetzt. Für die
-Durchführung der Kaminfegerarbeiten ist der von der VKF und dem
-Schweizerischen Kaminfegermeisterverband geschaffene Arbeitsrapport zu
-verwenden.
-
+§ 1*
 1
-
-§ 2 4)
+Der Richttarif für Kaminfegerarbeiten der Vereinigung kantonaler Feuerversicherungen vom 7. Juni 1995 wird als kantonaler Höchsttarif gemäss § 23 Abs. 2 des
+Brandschutzgesetzes 2) bestimmt. Der Stundenansatz für Personen in Meister- oder
+Gesellenfunktion wird auf Fr. 84.– (zuzüglich MWSt.), derjenige für Lehrlinge auf
+Fr. 24.30 (zuzüglich MWSt.) und die Grundtaxe auf 17 Minuten festgesetzt. Für die
+Durchführung der Kaminfegerarbeiten ist der von der VKF und dem Schweizerischen Kaminfegermeisterverband geschaffene Arbeitsrapport zu verwenden. *
+§ 2*
+1
 Die Aargauische Gebäudeversicherung stellt den Gemeinden den kantonalen
-Höchsttarif für Kaminfegerarbeiten zu. Er kann in den Gemeinden eingesehen
-werden.
-
+Höchsttarif für Kaminfegerarbeiten zu. Er kann in den Gemeinden eingesehen werden.
+§ 3
 1
+Der kantonale Höchsttarif für Kaminfegerarbeiten vom 7. Januar 1991 3) sowie der
+Regierungsratsbeschluss über die Gewährung eines Teuerungszuschlages zum
+kantonalen Höchsttarif für Kaminfegerarbeiten vom 19. Januar 1994 4) werden aufgehoben.
 
 1)
 2)
-
 3)
 4)
 
 SAR 585.100
-Fassung gemäss Änderung vom 11. März 2009, in Kraft seit 1. Mai 2009 (AGS 2009
-S. 93).
 SAR 585.100
-Fassung gemäss Änderung vom 2. Mai 2007, in Kraft seit 1. Januar 2008 (AGS 2007
-S. 217).
+AGS Bd. 13 S. 456
+AGS Bd. 14 S. 538, 556
 
-AGS 1995 S. 206
+* Änderungstabellen am Schluss des Erlasses
+1995 S. 206
 
 1
 
 587.151
-§ 3
-1
-Der kantonale Höchsttarif für Kaminfegerarbeiten vom 7. Januar 1991 1) sowie der
-Regierungsratsbeschluss über die Gewährung eines Teuerungszuschlages zum
-kantonalen Höchsttarif für Kaminfegerarbeiten vom 19. Januar 1994 2) werden
-aufgehoben.
 § 4
+1
 Dieser Beschluss ist in der Gesetzessammlung zu publizieren. Er tritt am 1. Januar
 1996 in Kraft.
-1
 
 Aarau, den 25. Oktober 1995
 
@@ -72,23 +63,85 @@ WERTLI
 Staatsschreiber
 GUT
 
-1)
-2)
-
 2
-
-AGS Bd. 13 S. 456
-AGS Bd. 14 S. 538, 556
-
-Anhang
 
 587.151
 
-Anhang
+Änderungstabelle - Nach Beschluss
+Beschluss
+02.05.2007
+11.03.2009
+14.12.2016
+14.12.2016
+
+Inkrafttreten
+01.01.2008
+01.05.2009
+01.03.2017
+01.03.2017
+
+Element
+§2
+§1
+§ 1 Abs. 1
+Anhang 1
+
+Änderung
+totalrevidiert
+totalrevidiert
+geändert
+Inhalt geändert
+
+AGS Fundstelle
+2007 S.217
+2009 S.93
+2017/1-09
+2017/1-09
+
+3
+
+587.151
+
+Änderungstabelle - Nach Paragraph
+Element
+§1
+§ 1 Abs. 1
+§2
+Anhang 1
+
+4
+
+Beschluss
+11.03.2009
+14.12.2016
+02.05.2007
+14.12.2016
+
+Inkrafttreten
+01.05.2009
+01.03.2017
+01.01.2008
+01.03.2017
+
+Änderung
+totalrevidiert
+geändert
+totalrevidiert
+Inhalt geändert
+
+AGS Fundstelle
+2009 S.93
+2017/1-09
+2007 S.217
+2017/1-09
+
+587.151
+
+Anhang 1 (Stand 1. März 2017)
 
 Richttarif
 der Vereinigung Kantonaler Feuerversicherungen für
-Kaminfegerarbeiten vom 7. Juni 1995 1)
+Kaminfegerarbeiten vom 7. Juni 1995 2)
 1. Allgemeine Bestimmungen
 Art. 1
 Zweck
@@ -110,41 +163,35 @@ Fällen kann die zuständige Behörde die Reinigungsmethode vorschreiben.
 2. Entschädigung
 Art. 4
 Bemessung der Entschädigung
-1
-Die Entschädigung für Kaminfegerarbeiten bemisst sich nach Vorgabezeiten und
+1 Die Entschädigung für Kaminfegerarbeiten bemisst sich nach Vorgabezeiten und
 Grundtaxe oder nach effektivem Zeitaufwand und Grundtaxe.
-2
-Der Stundenansatz wird von der kantonalen Behörde für Meister, Gesellen und
+2 Der Stundenansatz wird von der kantonalen Behörde für Meister, Gesellen und
 Lehrlinge festgelegt.
-3
-Bei der Rechnungsstellung nach Vorgabezeit ist es unerheblich, ob die Arbeit
+3 Bei der Rechnungsstellung nach Vorgabezeit ist es unerheblich, ob die Arbeit
 durch den Meister, den Gesellen oder den Lehrling ausgeführt wird.
-4
-Hinzu kommen allfällige Sonderkosten gemäss Art. 14.
-
+4 Hinzu kommen allfällige Sonderkosten gemäss Art. 14.
 1)
 
-Dieser Richttarif ist als kantonaler Höchsttarif im Sinne von § 23 Abs. 2 des
-Brandschutzgesetzes (SAR 585.100) bestimmt.
+2)
+
+Anhang zum Kantonalen Höchsttarif für Kaminfegerarbeiten vom 25. Oktober 1995
+(SAR 587.151)
+Dieser Richttarif ist als kantonaler Höchsttarif im Sinne von § 23 Abs. 2 des Brandschutzgesetzes (SAR 585.100§) bestimmt.
 
 1
 
 587.151
-
-Anhang
+Art. 5
 
 Tarif nach Vorgabezeit
 a) Grundsatz
-1
-Mit der Vorgabezeit werden die objektbezogenen Reinigungskosten einschliesslich
+1 Mit der Vorgabezeit werden die objektbezogenen Reinigungskosten einschliesslich
 der Benützung von Geräten, Werkzeugen und Maschinen abgegolten. Die
 Vorgabezeiten entsprechen einem durchschnittlichen Zeitaufwand bei einem
 normalen Verschmutzungsgrad.
 2
 Beratung, Inkasso sowie allfällige Feuerpolizeimeldungen gemäss Art. 2 sind darin
 eingeschlossen.
-Art. 5
-
 Art. 6
 b) Ausnahme
 Wird die Vorgabezeit aus Gründen, die in der Anlage liegen, um mehr als 20 %,
@@ -152,6 +199,7 @@ mindestens aber 10 Minuten über- oder unterschritten, so ist nach effektivem
 Zeitaufwand und Grundtaxe abzurechnen (Art. 7).
 Art. 7
 Tarif nach Aufwand
+1
 Mit dem Tarif nach effektivem Aufwand werden die Reinigungskosten nach
 Zeitaufwand pro Person im Objekt für die Arbeiten an der Feuerungsanlage,
 einschliesslich Beratung und Inkasso sowie allfälliger Feuerpolizeimeldungen
@@ -159,8 +207,6 @@ gemäss Art. 2, abgegolten.
 2
 Der Tarif nach Aufwand darf nur für Arbeiten angewendet werden, für die keine
 feste Vorgabezeit vorgesehen ist (Art. 5 und 6).
-1
-
 Art. 8
 Grundtaxe
 1
@@ -188,12 +234,9 @@ Vertretern ausgeführt werden. Zusatzarbeiten sind freiwillig.
 Fassung gemäss Änderung vom 27. Juni 2007, in Kraft seit 1. September 2007 (AGS 2007
 S. 141).
 
-Anhang
-
 587.151
-
-b) Alkalische Heizkesselreinigung
 Art. 10
+b) Alkalische Heizkesselreinigung
 Die alkalische Heizkesselreinigung, die aus Umweltschutz- und Energiespargründen
 empfohlen wird, erfolgt nur nach Absprache mit dem Anlagenbesitzer.
 Art. 11
@@ -201,8 +244,8 @@ Besondere Fälle
 1
 Für Arbeiten ausserhalb des ordentlichen Turnusses oder des zugeteilten Gebietes
 kann die Grundtaxe angemessen erhöht werden.
-2
-Bei Reinigungsarbeiten in Siedlungen abseits von mit Motorfahrzeugen
+2 Bei
+Reinigungsarbeiten in Siedlungen abseits von mit Motorfahrzeugen
 befahrbaren Strassen kann die entsprechende Fusswegzeit nach Aufwand berechnet
 werden. Die aufgewendete Zeit ist auf die gereinigten Objekte im Verhältnis
 aufzuteilen. Dasselbe gilt auch für allfällige Fahrbewilligungsgebühren und
@@ -223,14 +266,14 @@ Sonntagsarbeit
 + 100 %
 Art. 14
 Sonderkosten
-1
 Gesamtarbeitsvertraglich vereinbarte und von der zuständigen Behörde anerkannte
 Sonderentschädigungen für spezielle Arbeiten (wie Einsteigen in Kessel) dürfen
 zusätzlich verrechnet werden.
-2
-Das für die Reinigung benötigte Verbrauchsmaterial ist im Stundenansatz
+2 Das für die Reinigung benötigte Verbrauchsmaterial ist im Stundenansatz
 eingeschlossen. Davon ausgenommen sind die objektbezogenen Kosten für Gas,
 Schlämmmaterial, Konservierungsmittel und dergleichen.
+1
+
 Art. 15
 Rechnungsstellung
 Der Kaminfeger ist verpflichtet, dem Kunden einen detaillierten Arbeitsrapport
@@ -241,9 +284,6 @@ Arbeitsausführung sind beim zuständigen Kaminfegermeister anzubringen.
 3
 
 587.151
-
-Anhang
-
 3. Schlussbestimmungen
 Art. 16
 Vollzug
@@ -273,12 +313,10 @@ GUT
 
 Gemeinderat
 Fassung gemäss Ziff. 31. der Verordnung über die Anpassung der kantonalen
-Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in Kraft seit 1.
-Januar 2009 (AGS 2008 S. 466).
+Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in Kraft seit
+1. Januar 2009 (AGS 2008 S. 466).
 
 587.151
-
-Anhang
 
 Vorgabezeiten
 1. Zentralheizungen
@@ -371,9 +409,6 @@ nach Aufwand
 5
 
 587.151
-
-Anhang
-
 Vorgabezeit
 in Minuten
 
@@ -415,14 +450,17 @@ Zuschlag für Warmwasser- und Boilereinbauten
 
 5. Plattenherde
 bis 30 dm2 Herdoberfläche
-Zuschlag für weitere 10 dm2 je
-Zuschlag für Warmwasser- und Boilereinbauten
-Zuschlag für Bratöfen
 
 16
+
+Zuschlag für weitere 10 dm2 je
+
 4
 4
 4
+
+Zuschlag für Warmwasser- und Boilereinbauten
+Zuschlag für Bratöfen
 
 6. Ölöfen
 bis 10 kW (8'600 kcal/h), 1 Brenner
@@ -436,8 +474,6 @@ Verbrennungsluftventilator
 25
 5
 10
-
-Anhang
 
 587.151
 Vorgabezeit
@@ -496,9 +532,6 @@ nach Aufwand
 7
 
 587.151
-
-Anhang
-
 Vorgabezeit
 in Minuten
 
@@ -522,8 +555,7 @@ Grundtaxe betragen. In den Kosten sind der zeitliche Mehraufwand, das Material
 und die Entsorgungskosten eingeschlossen.
 
 14. Stundenansatz (ohne Mehrwertsteuer) 2)
-Personen in Meister-/Gesellenfunktion
-Lehrlinge
+Aufgehoben.
 
 1)
 
@@ -531,10 +563,7 @@ Lehrlinge
 
 8
 
-Fr. 79.80
-Fr. 24.30
-
 Fassung gemäss Änderung vom 27. Juni 2007, in Kraft seit 1. September 2007 (AGS 2007
 S. 141).
-Fassung gemäss Änderung vom 11. März 2009, in Kraft seit 1. Mai 2009 (AGS 2009 S.
-93).
+Fassung gemäss Änderung vom 11. März 2009, in Kraft seit 1. Mai 2009 (AGS 2009
+S. 93).
