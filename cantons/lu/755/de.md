@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "755"
 title: "Strassengesetz"
 lang: "de"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/59743/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/59744/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11304"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 755
 Strassengesetz
 (StrG)
-vom 21. März 1995 (Stand 1. Juni 2015)
+vom 21. März 1995 (Stand 1. März 2017)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 12. April 1994 1,
@@ -1602,16 +1602,14 @@ strassenbedingten Schutzmassnahmen, folgende Mittel:
 a.
 die Beiträge des Bundes an die Kosten der Hauptstrassen, seine weiteren werkgebundenen Beiträge sowie die dem Kanton zufallenden, nicht werkgebundenen
 Beiträge nach dem Bundesgesetz über die Verwendung der zweckgebundenen Mineralölsteuer,
-b.
-70 Prozent des dem Kanton zufallenden Anteils aus der leistungsabhängigen
+b. * 65 Prozent des dem Kanton zufallenden Anteils aus der leistungsabhängigen
 Schwerverkehrsabgabe nach dem Bundesgesetz über eine leistungsabhängige
-Schwerverkehrsabgabe,
+Schwerverkehrsabgabe 8,
 c.
 die Programmbeiträge des Bundes aus dem Infrastrukturfonds an die Kosten für
 Massnahmen zur Verbesserung der Verkehrsinfrastruktur in Städten und Agglomerationen nach dem Bundesgesetz über den Infrastrukturfonds für den Agglomerationsverkehr, das Nationalstrassennetz sowie Hauptstrassen in Berggebieten und
 Randregionen,
-d.
-70 Prozent der aus den Verkehrssteuern resultierenden Einnahmen nach dem Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes8,
+d. * 65 Prozent der aus den Verkehrssteuern resultierenden Einnahmen nach dem Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes9,
 e.
 die Leistungen von Gemeinden und Privaten gemäss diesem Gesetz,
 f.
@@ -1619,7 +1617,9 @@ weitere dafür bereitgestellte Beträge.
 1
 
 8
+9
 
+SR 641.81
 SRL Nr. 776
 
 28
@@ -1980,7 +1980,7 @@ Nr. 755
 Rechtsmittel
 Gegen Entscheide der Gemeinde über Grundeigentümerbeiträge (§§ 51 Abs. 2 und 3,
 57 Abs. 3 und 4 und 97) und über die Kostenverteilung bei Privatstrassen (§§ 61 und 82
-Abs. 2, 3 und 6) ist die Einsprache im Sinn des Verwaltungsrechtspflegegesetzes 9 und
+Abs. 2, 3 und 6) ist die Einsprache im Sinn des Verwaltungsrechtspflegegesetzes 10 und
 gegen die Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig. *
 1
 
@@ -2021,7 +2021,7 @@ wer durch den Entscheid oder Beschluss nachträglich in seinen schutzwürdigen
 Interessen betroffen ist.
 1
 
-9
+10
 
 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -2081,11 +2081,11 @@ früheren Recht, hat deren Eigentümer die Kosten zu übernehmen.
 Anmerkung öffentlich-rechtlicher Eigentumsbeschränkungen
 Zum Vollzug dieses Gesetzes und der gestützt darauf erlassenen Bestimmungen kann
 die zuständige Behörde Massnahmen, Auflagen und Bedingungen verfügen. Handelt es
-sich dabei um Eigentumsbeschränkungen gemäss Artikel 962 Absatz 1 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 190710, so müssen sie im Grundbuch auf
+sich dabei um Eigentumsbeschränkungen gemäss Artikel 962 Absatz 1 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 190711, so müssen sie im Grundbuch auf
 Kosten des Grundeigentümers angemerkt werden. *
 1
 
-10
+11
 
 SR 210
 
@@ -2149,22 +2149,27 @@ Plan provisorisch die Güterstrassen fest.
 
 Die Gemeinde reiht innerhalb von vier Jahren seit Inkrafttreten dieses Gesetzes die Güterstrassen ein. Die Einreihung bedarf der Genehmigung des Regierungsrates. *
 
+§ 108
+12
+
+Änderung von Erlassen12
+
+Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
+betreffend Fremdänderungen aus dem Erlass entfernt.
+
 Nr. 755
 
-§ 108
-
 37
-Änderung von Erlassen11
 
 § 109
 
 Aufhebung von Erlassen
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 a.
-das Strassengesetz vom 15. September 196412,
+das Strassengesetz vom 15. September 196413,
 b.
 das Dekret über die Festlegung des Netzes der Kantonsstrassen I. und II. Klasse
-vom 20. September 196613.
+vom 20. September 196614.
 1
 
 § 110
@@ -2199,17 +2204,13 @@ Rechtskraft des Beitragsentscheids mit dem Bau der Strasse begonnen wird. Der Re
 § 113
 
 Inkrafttreten
-Das Gesetz tritt am 1. Januar 1996 in Kraft. Es unterliegt dem fakultativen Referendum14.
+Das Gesetz tritt am 1. Januar 1996 in Kraft. Es unterliegt dem fakultativen Referendum15.
 1
 
-11
-
-12
 13
 14
+15
 
-Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
-betreffend Fremdänderungen aus dem Erlass entfernt.
 G XVI 537 (SRL Nr. 755)
 G XVII 96 (SRL Nr. 756)
 Die Referendumsfrist lief am 2. Juni 1995 unbenützt ab (K 1995 1691).
@@ -2557,6 +2558,8 @@ Titel 4.2.4
 § 77 Abs. 2
 § 82 Abs. 3
 § 83
+§ 83 Abs. 1, b.
+§ 83 Abs. 1, d.
 § 83a
 § 83b
 § 84 Abs. 3
@@ -2611,6 +2614,8 @@ Beschlussdatum
 10.09.2007
 19.03.2007
 10.09.2007
+12.12.2016
+12.12.2016
 10.09.2007
 10.09.2007
 17.06.2013
@@ -2664,6 +2669,8 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.03.2017
+01.03.2017
 01.01.2008
 01.01.2008
 01.01.2014
@@ -2714,6 +2721,8 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2770,6 +2779,8 @@ G 2004 107
 G 2007 342
 G 2007 108
 G 2007 342
+G 2017-027
+G 2017-027
 G 2007 342
 G 2007 342
 G 2013 490
@@ -3164,6 +3175,8 @@ Beschlussdatum
 17.06.2013
 17.06.2013
 03.11.2014
+12.12.2016
+12.12.2016
 
 41
 Inkrafttreten
@@ -3218,6 +3231,8 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.06.2015
+01.03.2017
+01.03.2017
 
 Element
 § 55 Abs. 4
@@ -3271,6 +3286,8 @@ Element
 § 84 Abs. 3
 § 93 Abs. 1
 § 103 Abs. 1
+§ 83 Abs. 1, b.
+§ 83 Abs. 1, d.
 
 Änderung
 geändert
@@ -3318,6 +3335,8 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -3377,3 +3396,5 @@ G 2013 490
 G 2013 490
 G 2013 490
 G 2015 1
+G 2017-027
+G 2017-027
