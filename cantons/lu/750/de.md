@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "750"
 title: "Gebäudeversicherungsgesetz"
 lang: "de"
-version: "2013-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/750/versions/2435/show_as_json"
+version: "2017-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/750/versions/2986/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11319"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gebäudeversicherungsgesetz
 
 (GVG)
 
-vom 29.06.1976 (Stand 01.06.2013)
+vom 29.06.1976 (Stand 01.03.2017)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -136,7 +136,7 @@ beschliesst:
 
 <sup>1</sup> Die Prämien, einschliesslich Prämienzuschläge für Gebäude mit erhöhter Schadengefahr, sind vom Regierungsrat nach anerkannten versicherungstechnischen Grundsätzen festzusetzen.
 
-<sup>2</sup> Die Prämien sind so anzusetzen, dass die Einnahmen ausreichen, um die Schäden zu vergüten, die Betriebsaufwendungen zu decken, einen genügenden Reservefonds zu unterhalten, die Rückversicherungsprämien zu bezahlen und durch Beiträge den Feuerschutz zu fördern.
+<sup>2</sup> Die Prämien sind so anzusetzen, dass die Einnahmen ausreichen, um die Schäden zu vergüten, die Betriebsaufwendungen zu decken, einen genügenden Reservefonds zu unterhalten, die Rückversicherungsprämien zu bezahlen und durch Präventionsbeiträge den Feuer- und Elementarschadenschutz zu fördern. \*
 
 <sup>3</sup> Die Mittel der Gebäudeversicherung dürfen ihrem Zwecke nicht entfremdet werden.
 
@@ -169,6 +169,12 @@ beschliesst:
 ###### § 22 Rückversicherung
 
 <sup>1</sup> Die Gebäudeversicherung kann Rückversicherungsverträge abschliessen und sich an Versicherungsgemeinschaften beteiligen.
+
+###### § 22a \* Überschussabgabe
+
+<sup>1</sup> Bleibt ein Jahresüberschuss, hat die Gebäudeversicherung die Hälfte davon, höchstens jedoch 1,5 Millionen Franken, an die Staatskasse abzuliefern.
+
+<sup>2</sup> Resultieren während mehrerer Jahre namhafte Überschüsse, sind die Prämien oder die Leistungen anzupassen.
 
 # 5 Versicherte Gefahren
 
@@ -325,13 +331,30 @@ beschliesst:
 - a. der Schaden schuldhaft verspätet oder erst nach seiner Behebung gemeldet wird;
 - b. der Eigentümer vor der Schadenschätzung ohne Zustimmung der Gebäudeversicherung am beschädigten Gebäude wesentliche Veränderungen vorgenommen hat.
 
-# 8 Schlussbestimmungen
+# 8 Prävention \*
 
-###### § 43 Feuerschutzbeiträge
+###### § 43 Beiträge \*
 
-<sup>1</sup> Der Regierungsrat bestimmt, wer jährlich Feuerschutzbeiträge zu entrichten hat, setzt deren Höhe fest, nennt den Empfänger der Beiträge und regelt deren Verwendung.
+<sup>1</sup> Der Regierungsrat bestimmt, wer jährlich Präventionsbeiträge zur Förderung des Feuer- und Elementarschadenschutzes zu entrichten hat, setzt deren Höhe fest und nennt den Empfänger der Beiträge. \*
 
-<sup>2</sup> Die Feuerschutzbeiträge dürfen ihrem Zwecke nicht entfremdet werden.
+<sup>2</sup> Die Präventionsbeiträge dürfen ihrem Zwecke nicht entfremdet werden. \*
+
+###### § 43a \* Feuer- und Elementarschadenschutz
+
+<sup>1</sup> Als Feuerschutz im Sinne dieses Gesetzes gelten
+
+- a. der Brandschutz in Gebäuden;
+- b. die Erstellung und der Ausbau angemessener Löschwassereinrichtungen;
+- c. eine gute Ausbildung und Ausrüstung der Feuerwehren;
+- d. eine wirksame Alarmierung der Feuerwehren;
+- e. andere Bestrebungen im Interesse der Schadenverhütung und -bekämpfung.
+
+<sup>2</sup> Als Elementarschadenschutz im Sinne dieses Gesetzes gelten
+
+- a. Massnahmen des Kantons und der Gemeinden zum Schutz vor Naturgefahren, die das Elementarschadenrisiko für Gebäude massgeblich reduzieren (erweiterte Objektschutzmassnahmen);
+- b. Objektschutzmassnahmen von privaten Grundeigentümerinnen und -eigentümern.
+
+# 9 Schlussbestimmungen \*
 
 ###### § 44 Massgebendes Recht
 
@@ -370,7 +393,15 @@ G 1976 156
 | § 4 Abs. 3, c. | 10.09.2012 | 01.01.2013 | geändert | G 2012 247 |
 | § 6 | 28.04.2008 | 01.08.2008 | geändert | G 2008 292 |
 | § 6 Abs. 2 | 10.09.2012 | 01.01.2013 | geändert | G 2012 247 |
+| § 16 Abs. 2 | 12.12.2016 | 01.03.2017 | geändert | G 2017-028 |
 | § 19 | 20.11.2000 | 01.01.2002 | geändert | G 2001 1 |
+| § 22a | 12.12.2016 | 01.03.2017 | eingefügt | G 2017-020 |
+| Titel 8 | 12.12.2016 | 01.03.2017 | geändert | G 2017-028 |
+| § 43 | 12.12.2016 | 01.03.2017 | Titel geändert | G 2017-028 |
+| § 43 Abs. 1 | 12.12.2016 | 01.03.2017 | geändert | G 2017-028 |
+| § 43 Abs. 2 | 12.12.2016 | 01.03.2017 | geändert | G 2017-028 |
+| § 43a | 12.12.2016 | 01.03.2017 | eingefügt | G 2017-028 |
+| Titel 9 | 12.12.2016 | 01.03.2017 | eingefügt | G 2017-028 |
 | § 45 | 10.09.2012 | 01.01.2013 | geändert | G 2012 247 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -388,6 +419,14 @@ G 1976 156
 | 10.09.2012 | 01.01.2013 | § 4 Abs. 3, c. | geändert | G 2012 247 |
 | 10.09.2012 | 01.01.2013 | § 6 Abs. 2 | geändert | G 2012 247 |
 | 10.09.2012 | 01.01.2013 | § 45 | geändert | G 2012 247 |
+| 12.12.2016 | 01.03.2017 | § 16 Abs. 2 | geändert | G 2017-028 |
+| 12.12.2016 | 01.03.2017 | § 22a | eingefügt | G 2017-020 |
+| 12.12.2016 | 01.03.2017 | Titel 8 | geändert | G 2017-028 |
+| 12.12.2016 | 01.03.2017 | § 43 | Titel geändert | G 2017-028 |
+| 12.12.2016 | 01.03.2017 | § 43 Abs. 1 | geändert | G 2017-028 |
+| 12.12.2016 | 01.03.2017 | § 43 Abs. 2 | geändert | G 2017-028 |
+| 12.12.2016 | 01.03.2017 | § 43a | eingefügt | G 2017-028 |
+| 12.12.2016 | 01.03.2017 | Titel 9 | eingefügt | G 2017-028 |
 
 [^1]: GR 1976 239
 [^2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
