@@ -1,241 +1,278 @@
 ---
 jurisdiction: "GE"
 number: "F 1 50"
-title: "Loi sur l’organisation et le personnel de la prison"
+title: "Loi sur l’organisation des établissements et le statut du personnel pénitentiaires"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/171074/fr"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/171075/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31004"
 format: "pdf"
 ---
 
-Loi sur l’organisation et le personnel de la prison
+Loi sur l’organisation des établissements et le
+statut du personnel pénitentiaires
 (LOPP)
 
 F 1 50
 
 Tableau historique
-du 21 juin 1984
-(Entrée en vigueur : 25 août 1984)
+du 3 novembre 2016
+(Entrée en vigueur : 1 er mars 2017)
 
 Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
 
 Chapitre I Dispositions générales
+Section 1 Champ d’application, but et définitions
 Art. 1 Champ d’application
-1 La présente loi détermine l’organisation de la prison, ainsi que les droits et obligations du personnel.
-2 Les articles 6 à 32 ne sont pas applicables aux personnes soumises notamment à la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des
-établissements publics médicaux(20), du 4 décembre 1997, et à son règlement d’application. (8)
-3 Le Conseil d’Etat fixe, par règlement, le régime intérieur de la prison et le statut des personnes incarcérées. (13)
-4 Sont réservées en particulier les dispositions du droit fédéral ainsi que celles des concordats conclus entre l’Etat de Genève et d’autres cantons. (17)
+1 La présente loi règle l’organisation des établissements pénitentiaires (ci‑après : établissements) ainsi que le statut du personnel pénitentiaire qui y est affecté.
+2 Ne sont concernés que les établissements sous l’autorité de la direction générale de l’office cantonal de la détention (ci-après : la direction générale).
+3 La présente loi s’applique par analogie à tout établissement de détention administrative sous l’autorité de la direction générale.
+Art. 2 But
+1 La présente loi vise à assurer un statut unifié pour le personnel pénitentiaire de tous les établissements afin de garantir la mobilité interne. Elle vise également à favoriser le bon
+fonctionnement des établissements et le respect par ces derniers des normes applicables en la matière.
+2 Les établissements peuvent également comporter du personnel administratif.
+3 Le statut du personnel administratif n’est pas visé par la présente loi.
+Art. 3 Définitions
+Etablissement pénitentiaire
 
-Chapitre II Organisation
-Art. 2 (11) Autorité supérieure
-La direction et le personnel de la prison sont placés sous l’autorité du directeur général de l’office cantonal de la détention (25).
-Art. 3 Etat du personnel
-1 Le personnel comprend :
-a) les fonctionnaires de la prison, soit au maximum :
-1° 1 directeur,
-2° 1 directeur adjoint, 1 gardien-chef et 2 gardiens-chefs adjoints,
-3° 7 gardiens sous-chefs,
-4° 1 surveillante-chef,
-5° 190 gardiens principaux, gardiens principaux adjoints et gardiens,
-6° 25 surveillantes principales, surveillantes principales adjointes et surveillantes;
-b) ainsi que le nombre nécessaire de fonctionnaires chargés de tâches administratives.
-2 Lorsque les circonstances le justifient, le Conseil d’Etat est habilité à augmenter l’effectif des fonctionnaires de la prison d’un dixième au plus.
-3 Le nombre des personnes gradées est fixé par le département de la sécurité et de l’économie (26) (ci-après : département), compte tenu des besoins. Il ne peut dépasser le tiers de
-l’effectif total des fonctionnaires de la prison.
-Art. 4 Attributions du directeur
-1 Le directeur est chargé de l’administration et de la direction de la prison, conformément à la présente loi et aux instructions du département (19).(11)
-2 Il décide de l’affectation du personnel selon les aptitudes et les besoins.
-Art. 5 Conseil de direction
-1 Le directeur est assisté d’un conseil de direction, composé du directeur adjoint et de 4 autres membres, dont le gardien-chef et les gardiens-chefs adjoints.
-2 Chaque membre du conseil de direction a une responsabilité déterminée. Ces responsabilités consistent en particulier dans :
-a) la formation des gardiens et des surveillantes;
-b) l’organisation de la marche du service et de la conduite des gardiens et des surveillantes;
-c) la direction des ateliers et des services techniques;
-d) l’organisation de l’enseignement et des loisirs.
-3 Chacun peut être appelé par le directeur à remplir d’autres tâches, notamment dans le domaine des rapports avec les détenus ou avec l’extérieur.
+1 Par établissement pénitentiaire, on entend :
+a) tout établissement de privation de liberté pour adultes, jeunes adultes ou mineurs, qu’il s’agisse d’un régime de détention avant jugement, d’exécution de peine à titre anticipé
+ou d’exécution de peine;
+b) tout établissement d’exécution de mesures pour adultes ou jeunes adultes, qu’il s’agisse d’un régime d’exécution de mesure à titre anticipé ou d’exécution de mesure.
+Personnel pénitentiaire
 
-Chapitre III Statut des fonctionnaires de la prison
-Art. 6 (7) Nomination
-1 Les conditions auxquelles les candidats doivent satisfaire sont fixées par le département.
-2 Des écoles de formation sont organisées pour les candidats gardiens et surveillantes de prison. A ses débuts, le candidat prend l’engagement écrit de servir à la prison durant 3 ans
-au moins dès sa nomination. S’il démissionne ou si, par sa faute, les rapports de service prennent fin d’une autre manière avant l’expiration de ce délai, il est tenu de rembourser, sauf
-circonstances particulières, une partie des frais que sa formation a occasionnés à l’Etat, proportionnée à la durée du temps de service.
-3 Après avoir subi un examen médical satisfaisant, les fonctionnaires de la prison (ci-après : fonctionnaires) sont nommés pour 2 ans à titre d’épreuve. Cette période peut être
-prolongée d’une année au plus.
-4 Lorsque la période d’épreuve est terminée et si l’intéressé est confirmé dans ses fonctions, sa nomination est faite pour une durée indéterminée.
-5 Le Conseil d'Etat est l'autorité de nomination. (14)
-6 Le Conseil d'Etat peut déléguer au chef du département la compétence de procéder d'entente avec l'office du personnel de l'Etat à la nomination des fonctionnaires de la prison et de
-fixer leur rétribution en application des articles 21 et 22 de la présente loi.(14)
-Art. 6A (14) Domicile
-1 Le Conseil d’Etat peut exiger des membres du personnel de la prison l’obligation de résidence dans le canton de Genève si l'intérêt public le commande, notamment quand
-l’éloignement de leur domicile porte préjudice à l’accomplissement de leurs devoirs de service.
-2 Le Conseil d’Etat peut déléguer cette compétence au département agissant d’entente avec l’office du personnel de l’Etat.
-Art. 6B (14) Protection de la personnalité
-1 Il est veillé à la protection de la personnalité des fonctionnaires de la prison et des stagiaires, notamment en matière de harcèlement psychologique et de harcèlement sexuel.
-2 Des mesures sont prises pour prévenir, constater et faire cesser toute atteinte à la personnalité.
-3 Les modalités sont fixées par règlement.
-Art. 7 Serment
-Les fonctionnaires prêtent serment par-devant le chef du département, conformément à l’article 4, alinéa 3, de la loi sur la prestation des serments, du 24 septembre 1965.
-Art. 8 Obligation de service
-1 Les fonctionnaires doivent tout leur temps à leurs fonctions et sont tenus de se soumettre aux horaires de service. (11)
-Activité hors service
+2 Par personnel pénitentiaire, on entend :
+a) le directeur de l’établissement (ci-après : directeur) et son suppléant;
+b) les agents de détention.
 
-2 Ils ne peuvent exercer aucune activité professionnelle étrangère à leur service, sauf exception dûment admise par le Conseil d’Etat.
-Art. 8A (11) Heures supplémentaires
-1 Les fonctionnaires de la prison interviennent au besoin, en conformité des instructions reçues, même s’ils ne sont pas de service.
-2 Les heures supplémentaires effectuées dans le cadre du service courant ainsi que celles effectuées à l’occasion de services exceptionnels sont compensées par des congés.
-3 A titre exceptionnel et à la demande des fonctionnaires de la prison, les heures supplémentaires existantes au 31 décembre 2000, effectuées dans le cadre du service courant et à
-l’occasion de services exceptionnels, peuvent être rétribuées en espèces sur décision du chef du département.
-4 Les dispositions prévues aux articles 24 et 25 demeurent applicables.
-Art. 8B (11) Horaire à temps partiel
+Section 2 Organisation
+Art. 4 Supérieur hiérarchique
+Le personnel des établissements dépend hiérarchiquement de la direction générale.
+Art. 5 Gouvernance
+1 Le directeur est chargé de la direction et de l’administration de l’établissement, conformément à la présente loi et aux instructions du département chargé de la sécurité (ci-après :
+département) et de la direction générale.
+2 Il prend toutes mesures nécessaires au bon fonctionnement de l’établissement et à l’organisation du travail, selon les aptitudes et les besoins du personnel pénitentiaire.
+3 Chaque établissement se dote d’un conseil de direction adapté à sa taille, lequel assiste le directeur dans l’accomplissement de ses tâches. Tout gardien-chef est membre de droit de
+ce conseil.
+4 L’organisation de l’établissement est définie par sa direction et validée par la direction générale.
 
-1 Les fonctionnaires qui ont été confirmés dans leurs fonctions peuvent être autorisés à exercer une activité à temps partiel.
-2 Ils doivent accomplir 50% au moins de l’horaire de travail en vigueur dans l’administration cantonale.
-3 Ils ne peuvent exercer une autre activité professionnelle, sauf cas exceptionnel soumis à l’autorisation du Conseil d’Etat.
-Art. 9 (10) Secret de fonction
-1 Le personnel de la prison est tenu au secret de fonction pour toutes les informations dont il a connaissance dans l’exercice de ses fonctions dans la mesure où la loi sur l’information
-du public, l’accès aux documents et la protection des données personnelles(20), du 5 octobre 2001, ou les instructions reçues ne lui permettent pas de les communiquer à autrui.
-2 L’obligation de garder le secret subsiste après la cessation des rapports de service.
-3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires.
-4 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le Conseil d’Etat, soit pour lui le conseiller d’Etat chargé du
-département.
+Chapitre II Statut du personnel pénitentiaire
+Section 1 Principes
+Art. 6 Droit applicable
+1 Le personnel pénitentiaire est soumis à la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4
+décembre 1997, et à ses dispositions d’application, sous réserve des dispositions particulières de la présente loi.
+2 Il est, de même, soumis à la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements
+hospitaliers, du 21 décembre 1973, et à ses dispositions d’application, sous réserve des dispositions de la présente loi.
+Art. 7 Missions
+1 Le personnel pénitentiaire est chargé des missions suivantes :
+a) assurer les tâches de surveillance interne et externe, de maintien de l’ordre, de conduite et de sécurité intérieure au sein des établissements;
+b) garantir les tâches d’accompagnement et d’encadrement nécessaires aux personnes détenues dans le respect des droits fondamentaux et des principes en matière de
+privation de liberté, en particulier l’accompagnement à la réinsertion.
+2 Toutes les autres tâches de la compétence du département en vertu de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, et qui
+sont exercées par l’office cantonal de la détention, sont réalisées par des membres du personnel de l’Etat subordonnés à la direction générale dudit office.
+Art. 8 Vidéosurveillance
+1 Les établissements sont équipés de caméras, à l’exception notamment des locaux utilisés exclusivement par le personnel pénitentiaire.
+2 Les images filmées peuvent être conservées jusqu’à 100 jours avant d’être détruites, sauf décision émanant d’une autorité compétente par laquelle ce délai est prolongé. Les
+modalités de visionnement des images filmées sont précisées par voie réglementaire.
+
+Section 2 Obligations particulières
+Art. 9 Devoir de réserve et secret de fonction
+1 Les membres du personnel pénitentiaire sont tenus à un strict devoir de réserve.
+2 Ils sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la mesure où la loi sur l’information du public,
+l’accès aux documents et la protection des données personnelles, du 5 octobre 2001, ne leur permet pas de les communiquer à autrui.
+3 L’obligation de garder le secret subsiste après la cessation des rapports de service.
+4 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal suisse, du 21 décembre 1937, sans préjudice du prononcé de sanctions disciplinaires.
+5 L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé.
+6 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal suisse, du 21 décembre 1937, est le Conseil d’Etat, soit pour lui le
+conseiller d’Etat chargé du département.
 Art. 10 Interdiction d’accepter des avantages personnels
-Il est interdit aux fonctionnaires de solliciter ou d’accepter pour eux-mêmes ou pour autrui, tout don, gratification ou avantage quelconque en rapport avec l’exercice de leurs fonctions.
-Art. 11 Jours de repos
-Tout fonctionnaire a droit à 60 jours de repos par année.
-Art. 12(7) Chevron d’appointé
-Les gardiens et les surveillantes ayant accompli 6 années après leur nomination et dont la carrière a donné satisfaction sont promus appointés.
-Art. 13 Promotions
-1 Les promotions se font par rang d’ancienneté pour les grades de gardien principal adjoint, surveillante principale adjointe, gardien principal et surveillante principale.
-2 Jusqu’au grade de gardien principal y compris, le tableau d’avancement est établi séparément pour les différents secteurs de la prison.
-3 Pour tous les grades supérieurs, le Conseil d’Etat décide en dernier ressort, compte tenu des compétences, qualités et états de service des candidats. Les gardiens sous-chefs, la
-surveillante-chef, les gardiens-chefs adjoints et le gardien-chef sont choisis parmi le personnel gradé de la prison.
-4 Lorsque le département veut déroger à la règle énoncée à l’alinéa 1, il soumet le cas à une commission chargée d’émettre un préavis. Cette commission est composée :
-a) du chef du département;
-b) du directeur et du gardien-chef;
-c) de 2 représentants désignés par les fonctionnaires.
-5 Le préavis de la commission est transmis immédiatement au Conseil d’Etat.
-Art. 14 Démission
-Tout fonctionnaire a le droit de résigner sa fonction moyennant un préavis donné par écrit au moins 3 mois à l’avance et pour la fin d’un mois.
-Art. 14A(14) Résiliation des rapports de service
-1 Après la période d'épreuve, le Conseil d'Etat peut résilier les rapports de service d'un fonctionnaire de la prison pour motif fondé, notamment en raison de l'inaptitude à remplir les
-exigences du poste, lorsque leur continuation n'est pas compatible avec le bon fonctionnement de la prison.
-2 Le Conseil d'Etat peut déléguer cette compétence au chef du département agissant d'entente avec l'office du personnel de l'Etat.
-3 Le délai de résiliation des rapports de service est de 3 mois pour la fin d'un mois.
-4 Les articles 12, alinéa 3, 18, 19 et 21, alinéa 3, de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux (20),
-du 4 décembre 1997, s'appliquent par analogie.
-5 L'article 15 de la présente loi demeure réservé.
-Art. 15(14) Mise à la retraite pour cause d’invalidité
-1 Le fonctionnaire de la prison qui est devenu incapable en permanence de remplir les devoirs de sa charge ou d’une charge dans l’administration cantonale pour laquelle il est qualifié
-peut être mis à la retraite par le Conseil d’Etat, après expertise médicale, s'il y a lieu, pour cause d’invalidité et a droit immédiatement aux prestations prévues à cet effet par les statuts
-de la caisse de prévoyance.
-2 Si l’intéressé, bien qu’inapte à remplir les devoirs de la charge de fonctionnaire de la prison, reste capable de remplir un autre emploi, pour lequel il est qualifié, le Conseil d’Etat peut
-ordonner son transfert dans une autre administration où il servira dans des conditions salariales égales. Dans cette éventualité, tout ce qui a trait à la prévoyance professionnelle est
-réglé conformément aux statuts de la caisse de prévoyance.
-3 Le Conseil d’Etat peut déléguer la compétence des alinéas 1 et 2 au chef du département agissant d’entente avec l’office du personnel de l’Etat.
-Art. 15A(14)Prestations spéciales
-1 Indépendamment des dispositions de l'article 15, le Conseil d'Etat peut accorder des prestations spéciales au fonctionnaire atteint d'une invalidité permanente, totale ou partielle,
-lorsque celle-ci est la conséquence de lésions subies dans l'accomplissement du service.
-2 Le Conseil d’Etat peut déléguer cette compétence au chef du département agissant d’entente avec l’office du personnel de l’Etat.
-Art. 16(21) Age de la retraite et limite d'âge
-1 Les fonctionnaires de la prison peuvent prendre leur retraite dès l'âge de 58 ans. (23)
-2 La limite d'âge pour les fonctionnaires de la prison est fixée à 65 ans.
-Art. 17 Peines disciplinaires
-1 Les peines disciplinaires qui peuvent être infligées au personnel de la prison sont, suivant la gravité du cas :
+Il est interdit aux membres du personnel pénitentiaire de solliciter ou d’accepter pour eux-mêmes, pour autrui ou pour l’établissement, tout don, gratification ou avantage quelconque en
+rapport avec l’exercice de leurs fonctions.
+Art. 11 Obligation de service
+Les membres du personnel pénitentiaire doivent tout leur temps à leurs fonctions et sont tenus de se soumettre aux horaires de service.
+Art. 12 Activité hors service
+1 Les membres du personnel pénitentiaire ne peuvent exercer une activité incompatible avec la dignité de leur fonction ou qui peut porter préjudice à l’accomplissement de leurs devoirs
+
+de service.
+2 Ils ne peuvent exercer aucune activité rémunérée sans l’autorisation du conseiller d’Etat chargé du département.
+Art. 13 Heures supplémentaires
+1 Les membres du personnel pénitentiaire interviennent au besoin, en conformité des instructions reçues, même s’ils ne sont pas de service.
+2 Les heures supplémentaires effectuées dans le cadre du service courant ainsi que celles effectuées à l’occasion de services exceptionnels sont compensées par des congés. Le
+Conseil d’Etat détermine par voie de règlement le barème de majoration.
+3 Le Conseil d’Etat peut autoriser à titre exceptionnel que les heures supplémentaires soient rétribuées en espèces. Le Conseil d’Etat détermine par voie de règlement le mode de
+rémunération.
+Art. 14 Taux d’occupation minimum
+Les membres du personnel pénitentiaire ne sont pas autorisés à exercer une activité à temps partiel correspondant à moins de 50% de l’horaire de travail en vigueur dans
+l’administration cantonale.
+
+Section 3 Droits particuliers
+Art. 15 Age de la retraite
+Les membres du personnel pénitentiaire peuvent prendre leur retraite dès l’âge de 58 ans, mais pas au-delà de ce qui est prévu par la loi fédérale sur l’assurance-vieillesse et
+survivants, du 20 décembre 1946.
+Art. 16 Obsèques
+L’Etat prend en charge les frais d’obsèques des membres du personnel pénitentiaire lorsqu’ils décèdent en service.
+
+Section 4 Conditions d’engagement, formation et avancement des agents de détention
+Art. 17 Conditions d’engagement
+Les candidats doivent être de nationalité suisse ou titulaires d’un permis d’établissement. Le département fixe les autres conditions d’engagement auxquelles les candidats doivent
+satisfaire.
+Art. 18 Formation et développement personnel
+Formation
+
+1 Une école de formation est organisée pour les candidats.
+2 La formation dure 3 ans :
+a) une première année dispensée au sein du canton, laquelle conduit à l’obtention d’un certificat (ci-après : certificat);
+b) puis 2 années successives auprès du Centre suisse de formation pour le personnel pénitentiaire (ci-après : centre de formation), lesquelles conduisent à l’obtention du brevet
+fédéral d’agent de détention (ci‑après : brevet fédéral).
+3 Chaque candidat peut se présenter à 2 reprises aux examens du certificat et à 2 reprises aux examens du brevet fédéral.
+4 L’inscription au brevet fédéral n’est possible que moyennant la réussite préalable du certificat.
+5 A ses débuts, le candidat prend l’engagement écrit de servir dans un établissement pénitentiaire genevois durant 3 ans au moins dès sa nomination en qualité de fonctionnaire pour
+une durée indéterminée. S’il démissionne ou si, par sa faute, les rapports de service prennent fin d’une autre manière avant l’expiration de ce délai, il peut être tenu de rembourser, dans
+les circonstances particulières précisées dans le règlement d’application, une partie des frais que sa formation a occasionnés à l’Etat, proportionnée à la durée du temps de service.
+Développement personnel
+
+6 La formation continue constitue une obligation pour les agents de détention. Elle est conçue de manière à favoriser la mobilité interne, notamment l’accès aux fonctions de cadre pour
+les personnes qui ont ou sont en mesure d’acquérir les compétences requises.
+7 Des formations spécialisées sont dispensées en fonction des besoins du service et des souhaits de développement personnel des personnes concernées.
+8 Les formations sont adaptées à l’accomplissement des diverses missions des agents de détention et tiennent compte de leur évolution et du contexte sécuritaire et pénitentiaire
+genevois.
+9 Les alinéas 6 à 8 s’appliquent par analogie s’agissant du développement personnel des directeurs et de leurs suppléants.
+Art. 19 Serment
+Les agents de détention prêtent le serment suivant avant d’entrer en fonction :
+« Je jure ou je promets solennellement :
+d’être fidèle à la République et canton de Genève;
+de remplir avec dévouement les devoirs de la fonction à laquelle je suis appelé;
+de suivre exactement les prescriptions relatives à mon office qui me seront transmises par mes supérieurs dans l’ordre hiérarchique;
+de garder le secret de fonction sur toutes les informations que la loi ou les instructions reçues ne me permettent pas de divulguer;
+de dire, dans les rapports de service, toute la vérité sans faveur ni animosité;
+et, en général, d’apporter à l’exécution des travaux qui me seront confiés, fidélité, discrétion, zèle et exactitude. »
+Art. 20 Nomination
+Statuts de stagiaire et d’employé
+
+1 Le candidat a le statut de stagiaire jusqu’à ce qu’il débute la formation au centre de formation.
+2 Après l’obtention du certificat et dès qu’il débute sa formation au centre de formation, le candidat est engagé en qualité d’employé, ce jusqu’à l’obtention de son brevet fédéral.
+Statut de fonctionnaire pour une durée indéterminée
+
+3 L’autorité compétente nomme l’intéressé en qualité de fonctionnaire pour une durée indéterminée lorsque les conditions suivantes sont réalisées :
+a) l’intéressé a obtenu son brevet fédéral;
+b) son aptitude au poste et ses prestations donnent satisfaction.
+Art. 21 Avancement
+1 Le Conseil d’Etat définit dans un règlement l’échelle des grades au sein du personnel pénitentiaire et les modalités pour accéder à ceux-ci.
+2 L’échelle des grades est conçue de façon à favoriser la mobilité entre les établissements, en fonction des compétences, qualités, états de service et expérience.
+3 Le Conseil d’Etat détermine par voie réglementaire l’effectif et le nombre de personnes gradées en fonction des besoins opérationnels de chaque établissement.
+
+Section 5 Fin des rapports de service des membres du personnel pénitentiaire
+Art. 22 Résiliation des rapports de service
+1 Sous réserve de l’article 18, alinéa 5, l’agent de détention peut donner sa démission en respectant le délai de résiliation. L’autorité compétente peut accepter un délai plus court.
+2 Pendant le temps d’essai et la période probatoire, l’autorité compétente peut résilier les rapports de service en respectant le délai de résiliation, notamment en raison de :
+a) l’insuffisance des prestations ou l’inaptitude à remplir les exigences du poste;
+b) l’abandon de la formation cantonale ou de la formation dispensée par le centre de formation;
+c) l’échec définitif au certificat ou au brevet fédéral.
+3 Après la période probatoire, l’autorité compétente peut résilier les rapports de service de l’agent de détention pour motif fondé, soit notamment en raison de :
+a) l’insuffisance des prestations;
+b) l’inaptitude à remplir les exigences du poste;
+c) la disparition durable d’un motif d’engagement.
+4 Le délai de résiliation des rapports de service est d’un mois pour les stagiaires, de 2 mois pour les employés et de 3 mois pour les fonctionnaires nommés pour une durée
+indéterminée.
+5 En cas de résiliation des rapports de service ou de démission, l’autorité compétente peut libérer l’agent de détention de son obligation de travailler.
+6 Les cas de résiliation des rapports de service avec effet immédiat sont réservés.
+7 L’article 23 demeure réservé.
+8 La résiliation des rapports de service du directeur et de son suppléant est soumise à la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des
+établissements publics médicaux, du 4 décembre 1997, et à ses dispositions d’application.
+Art. 23 Mise à la retraite d’un membre du personnel pénitentiaire pour cause d’invalidité
+1 Tout membre du personnel pénitentiaire qui est devenu incapable en permanence de subvenir aux devoirs de sa charge ou d’une charge dans l’administration cantonale pour laquelle
+il est qualifié peut être mis à la retraite par le Conseil d’Etat pour cause d’invalidité. L’article 26, alinéa 3, de la loi générale relative au personnel de l’administration cantonale, du pouvoir
+judiciaire et des établissements publics médicaux, du 4 décembre 1997, s’applique par analogie.
+2 Le membre du personnel pénitentiaire mis à la retraite pour cause d’invalidité a droit immédiatement aux prestations prévues à cet effet par le règlement de la caisse de prévoyance.
+
+Art. 24 Inaptitude au service pour un membre du personnel pénitentiaire
+1 Si un membre du personnel pénitentiaire, bien qu’inapte à son service, reste capable de remplir un autre emploi, pour lequel il est qualifié, le Conseil d’Etat peut ordonner son
+transfert, prioritairement au sein de l’administration pénitentiaire ou dans un autre service de l’Etat, où il servira dans des conditions salariales égales. Dans cette éventualité, tout ce qui
+a trait à la prévoyance professionnelle est réglé conformément au règlement général de la caisse de prévoyance.
+2 Le Conseil d’Etat peut déléguer la compétence de l’alinéa 1 au conseiller d’Etat chargé du département agissant d’entente avec l’office du personnel de l’Etat.
+
+Chapitre III Procédure disciplinaire
+Art. 25 Sanctions disciplinaires
+1 L’agent de détention qui enfreint ses devoirs de service, soit intentionnellement soit par négligence, peut faire l’objet, selon la gravité de la faute, des sanctions disciplinaires
+suivantes :
 a) le blâme;
-b) des services supplémentaires;
+b) les services supplémentaires;
 c) la réduction du traitement pour une durée déterminée;
-d) la dégradation;
-e) la révocation.(14)
-Autorités compétentes
+d) la dégradation pour une durée déterminée;
+e) la révocation.
+2 Le directeur ou son suppléant qui enfreint ses devoirs de service, soit intentionnellement soit par négligence, peut faire l’objet, selon la gravité de la faute, des sanctions disciplinaires
+suivantes :
+a) le blâme;
+b) la réduction du traitement pour une durée déterminée;
+c) le retour au statut d’employé en période probatoire pour une durée maximale de 3 ans;
+d) la révocation.
+3 La dégradation entraîne une diminution du traitement, la révocation entraîne la suppression de ce dernier et de toute prestation à la charge de l’Etat. Les dispositions en matière de
+prévoyance demeurent réservées.
+4 La responsabilité disciplinaire se prescrit par 1 an après la connaissance de la violation des devoirs de service et en tout cas par 5 ans après la dernière violation. La prescription est
+suspendue pendant la durée de l’enquête administrative, ou de l’éventuelle procédure pénale portant sur les mêmes faits.
+Art. 26 Compétences
+1 Le directeur est compétent pour prononcer, après validation par la direction générale, le blâme et les services supplémentaires.
+2 Le directeur général est compétent pour prononcer, après validation par le secrétaire général du département, le blâme à l’encontre des directeurs des établissements et leurs
+suppléants.
+3 Le conseiller d’Etat chargé du département est compétent pour prononcer la réduction du traitement pour une durée déterminée et la dégradation pour une durée déterminée.
+4 Le Conseil d’Etat est compétent pour prononcer le retour au statut d’employé pour une durée maximale de 3 ans et la révocation.
+Art. 27 Procédure
+1 Avant le prononcé du blâme, des services supplémentaires ou de la réduction du traitement pour une durée déterminée, le membre du personnel pénitentiaire concerné est entendu
+par l’autorité compétente au sens de l’article 26 et est invité à se déterminer sur les faits qui lui sont reprochés. Il peut se faire assister du conseil de son choix.
+2 Sauf les cas de crime ou de délit, la dégradation pour une durée déterminée ou la révocation ne peut être prononcée sans qu’une enquête administrative, dont le membre du
+personnel pénitentiaire concerné est immédiatement informé, ait été ordonnée par le conseiller d’Etat chargé du département et sans que l’intéressé ait été entendu par ce magistrat.
+3 Les résultats de l’enquête administrative et la sanction disciplinaire proposée sont communiqués à l’intéressé afin que ce dernier soit en mesure de présenter ses observations.
+4 Dans les cas visés à l’alinéa 2, l’intéressé est informé dès l’ouverture de l’enquête administrative qu’il a le droit de se faire assister du conseil de son choix.
+5 Le prononcé d’une sanction disciplinaire est notifié à l’intéressé par arrêté motivé, avec indication du délai et des voies de recours.
+6 Dans l’attente d’une enquête administrative ou pour répondre aux besoins du service, le Conseil d’Etat peut libérer immédiatement la personne mise en cause de son obligation de
+travailler.
+Art. 28 Suspension pour enquête
+1 Dans l’attente du résultat de l’enquête administrative ou d’une procédure pénale, le Conseil d’Etat peut, de son propre chef ou à la demande de l’intéressé, suspendre le membre du
+personnel pénitentiaire concerné auquel est reproché un manquement incompatible avec les devoirs de sa charge ou susceptible de nuire à son autorité.
+2 La suspension peut entraîner la suppression de toute prestation à la charge de l’Etat.
+3 A l’issue de l’enquête administrative, l’autorité veille à ce que le membre du personnel pénitentiaire concerné ne subisse aucun préjudice pécuniaire autre que celui qui découle de la
+sanction disciplinaire. Une décision de révocation avec effet immédiat peut cependant agir rétroactivement au jour de l’ouverture de l’enquête administrative.
+4 Le règlement général de la caisse de prévoyance est réservé.
 
-2 Le directeur est compétent pour prononcer le blâme et les services supplémentaires. (14)
-3 La réduction de traitement pour une durée déterminée est prononcée par le chef du département; la dégradation et la révocation par le Conseil d'Etat. (14)
-4 La dégradation entraîne une diminution de traitement, la révocation, la suppression de ce dernier et de toute prestation à la charge de l’Etat. Les dispositions des statuts de la caisse
-de prévoyance sont réservées.
-Art. 18 Procédure
-1 Avant le prononcé du blâme et des services supplémentaires, l'intéressé est entendu par l'autorité compétente au sens de l'article 17 et est invité à se déterminer sur les faits qui lui
-sont reprochés. Il peut se faire assister d'un représentant de son association professionnelle. La décision est prise par écrit.(14)
-2 Sauf les cas de crime ou de délit, aucune des autres peines ne peut être prononcée sans qu’une enquête préalable, dont le fonctionnaire est immédiatement informé, ait été
-ordonnée par le chef du département et sans que l’intéressé ait été entendu par ce magistrat.
-3 Les résultats de l’enquête et la peine proposée sont communiqués au fonctionnaire, afin que ce dernier soit en mesure de présenter ses observations.
-4 Si la révocation est envisagée, le fonctionnaire est entendu, à sa demande, par une délégation de 3 membres du Conseil d’Etat.
-5 Dans les cas visés aux alinéas 2 et 4, l’intéressé est informé dès l’ouverture de l’enquête qu’il a le droit de se faire assister d’un représentant de son association professionnelle ou
-d’un avocat.
-6 Le prononcé d'une peine disciplinaire autre que le blâme et les services supplémentaires est notifié à l'intéressé par arrêté motivé, avec indication du délai et de l'autorité de
-recours.(14)
-7 La responsabilité disciplinaire se prescrit par un an après la découverte de la violation des devoirs de service et en tout cas par 5 ans après la dernière violation. La prescription est
-suspendue, le cas échéant, pendant la durée de l'enquête administrative.(14)
-Art. 19 Suspension provisoire
-1 Dans l’attente du résultat de l’enquête préalable ou d’une information pénale, le Conseil d’Etat peut, de son propre chef ou à la demande de l’intéressé, suspendre provisoirement le
-fonctionnaire auquel est reproché un manquement incompatible avec les devoirs de sa charge ou susceptible de nuire à son autorité.
-2 Cette décision est notifiée par lettre motivée.
-
-3 La suspension provisoire entraîne, en règle générale, la suppression de tout ou partie des prestations à la charge de l’Etat.
-4 A l’issue de l’enquête préalable, l’autorité veille à ce que l’intéressé ne subisse aucun préjudice pécuniaire réel autre que celui qui découle de la peine disciplinaire.
-5 Les statuts de la caisse de prévoyance sont réservés.
-Art. 20(15) Recours hiérarchique
-Le Conseil d'Etat peut instaurer un recours préalable hiérarchique pour les décisions concernant les membres du personnel soumis à la présente loi.
-Art. 20A(27) Proposition de réintégration par la chambre administrative de la Cour de justice (22)
-1 Si la chambre administrative de la Cour de justice retient que la résiliation ou le non-renouvellement des rapports de service ne repose pas sur un motif fondé, elle ordonne à l’autorité
-compétente la réintégration.
-2 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ou le non-renouvellement est contraire au droit, elle peut proposer à l’autorité
-compétente la réintégration.
-3 En cas de décision négative de l’autorité compétente ou en cas de refus du recourant, la chambre administrative de la Cour de justice fixe une indemnité dont le montant ne peut être
-inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut, à l’exclusion de tout autre élément de rémunération. Lorsque l’intéressé est en période d’épreuve, l’indemnité ne peut
-être supérieure à 6 mois.
-
-Chapitre IV Traitements et autres prestations
-Art. 21(18) Traitements
-Les fonctionnaires de la prison sont soumis à la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des
-établissements hospitaliers(20), du 21 décembre 1973, et à ses dispositions d’exécution, sous réserve des dispositions particulières de la présente loi.
-[Art. 22, 23] (18)
-Art. 24(18) Indemnité pour risques inhérents à la fonction
-Les fonctionnaires de la prison reçoivent une indemnité pour les risques inhérents à la fonction.
-Art. 25 Indemnité pour service de nuit et travaux spéciaux
-1 Les fonctionnaires qui effectuent un service de nuit, dirigent des travaux manuels ou d’instruction dans les ateliers reçoivent une indemnité mensuelle dont le montant est fixé par le
-Conseil d’Etat, compte tenu des connaissances des intéressés et de leur responsabilité.
-2 Pour chaque journée d’absence, cette indemnité est diminuée de un trentième.
-Art. 26 Habillement
-L’Etat fournit aux fonctionnaires l’habillement nécessaire à l’accomplissement du service.
-Art. 26A(18) Indemnités
-Le Conseil d'Etat détermine par règlement le montant des indemnités auxquelles ont droit les fonctionnaires de la prison conformément à la présente loi.
-Art. 27 Interdiction des casuels
-Les fonctionnaires n’ont droit, en dehors du traitement et des indemnités prévus par la présente loi, à aucun casuel de quelque nature que ce soit.
-Art. 28(4) Visite médicale
-1 Les candidats à une fonction à la prison sont astreints à une visite médicale auprès du médecin-conseil de l’Etat.
-2 Les règles à suivre pour la visite médicale sont fixées par un règlement du Conseil d’Etat.
-Art. 29(4) Assurance-maladie
-1 Les fonctionnaires de la prison sont obligatoirement assurés pour les soins médicaux et pharmaceutiques auprès d’une caisse-maladie agréée.
-2 L’Etat paie les cotisations des fonctionnaires visés à l’alinéa 1. Il peut conclure à cet effet un contrat auprès d’une caisse-maladie agréée dans les limites prévues à l’article 62 de la loi
-sur l’assurance-maladie obligatoire, le subventionnement des caisses-maladie et l’octroi de subsides en faveur de certains assurés des caisses-maladie, du 18 septembre 1992, et
-prend dans ce cadre à sa charge la franchise ainsi que la participation de 10% sur les frais ambulatoires et pharmaceutiques.
-3 Les personnes mentionnées à l’alinéa 1 qui cessent d’exercer leur activité pour des raisons d’âge, de maladie ou d’invalidité ou qui sont transférées dans une autre administration en
-application de l’article 30, alinéa 2, de la présente loi, peuvent demeurer assurées dans le contrat mentionné à l’alinéa 2. Elles sont alors personnellement redevables des cotisations, la
-prise en charge de l’Etat se limitant au remboursement de la franchise et de la participation légale aux frais médicaux et pharmaceutiques pour les cas de maladie et d’accident
-survenus dans l’accomplissement de leur activité professionnelle à la prison. Pour ce dernier cas, l’Etat n’intervient qu’en complément à des prestations accordées par les dispositions
-légales en matière d’accident couvrant le personnel de l’Etat.
-4 Les fonctionnaires qui ont quitté leur emploi à la prison avant l’entrée en vigueur de la présente loi et qui sont au bénéfice de prestations de l’Etat en raison d’une maladie ou d’un
-accident survenu dans l’accomplissement de leur activité professionnelle à la prison bénéficient des mêmes conditions que les personnes mentionnées à l’alinéa 3, les cotisations
-relatives à l’assurance des soins médicaux et pharmaceutiques étant à leur charge.
-[Art. 30, 31] (14)
-Art. 32 Frais d’inhumation
-Les frais d’inhumation ou d’incinération de fonctionnaires décédés dans l’accomplissement de leur service sont à la charge de l’Etat.
+Chapitre IV Autres prestations
+Art. 29 Indemnités et compensations
+Le Conseil d’Etat détermine par règlement la nature et le montant des indemnités et compensations auxquelles ont droit les membres du personnel pénitentiaire.
+Art. 30 Prestations spéciales
+1 Indépendamment des dispositions des articles 23 et 24, le Conseil d’Etat peut accorder des prestations spéciales aux membres du personnel pénitentiaire atteints d’une invalidité
+permanente, totale ou partielle, lorsque cette invalidité est la conséquence de lésions subies dans l’accomplissement du service.
+2 Le Conseil d’Etat peut déléguer cette compétence au conseiller d’Etat chargé du département agissant d’entente avec l’office du personnel de l’Etat.
+Art. 31 Habillement
+1 Les agents de détention sont armés et équipés aux frais de l’Etat.
+2 Sauf dispositions contraires, les agents de détention portent l’uniforme.
+Art. 32 Caisse de prévoyance
+Le personnel pénitentiaire est affilié à la Caisse de prévoyance de l’Etat de Genève (CPEG).
 
 Chapitre V Dispositions finales et transitoires
 Art. 33 Règlements d’exécution
-Le Conseil d’Etat fixe, par règlements, les dispositions relatives à l’application de la présente loi et en particulier :
-a) au mode de nomination des membres titulaires et suppléants de la commission de recours;
-b) aux règles à suivre pour la visite médicale prévue à l’article 28 et aux conditions auxquelles les soins et les remèdes peuvent être accordés par le département;
-c) aux limites dans lesquelles les soins dentaires peuvent être pris en charge par l’Etat;
-d) à la durée des congés annuels;
-e) aux autres droits et devoirs des fonctionnaires;
-f) la délégation des articles 6, alinéa 6, 6A, alinéa 2, 14A, alinéa 2, 15, alinéa 3, 15A, alinéa 2. (14)
+Le Conseil d’Etat édicte les règlements nécessaires à l’application de la présente loi.
 Art. 34 Clause abrogatoire
-La loi concernant le personnel de la prison, du 5 juillet 1958, est abrogée.
+La loi sur l’organisation et le personnel de la prison, du 21 juin 1984, est abrogée.
+Art. 35 Entrée en vigueur
+Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
+Art. 36 Dispositions transitoires
+1 La présente loi est applicable dès son entrée en vigueur au personnel pénitentiaire jusqu’alors soumis à la loi générale relative au personnel de l’administration cantonale, du pouvoir
+judiciaire et des établissements publics médicaux, du 4 décembre 1997.
+2 Le personnel pénitentiaire affilié à la Caisse de prévoyance des fonctionnaires de police et des établissements pénitentiaires (CP) au moment de l’entrée en vigueur de la présente loi
+a le libre choix de rester affilié à cette caisse ou de s’affilier à la Caisse de prévoyance de l’Etat de Genève (CPEG), tout frais de rachat ou de rattrapage étant à la charge du membre
+du personnel concerné. Le Conseil d’Etat prévoit par voie réglementaire le délai dans lequel l’intéressé doit faire valoir son choix.
+3 S’agissant de l’âge de la retraite fixé à l’article 15 de la présente loi, demeurent réservées les dispositions transitoires prévues dans la loi concernant un pont-retraite en faveur du
+personnel assuré par la Caisse de prévoyance des fonctionnaires de police et des établissements pénitentiaires, du 3 décembre 2010, ainsi que les dispositions transitoires prévues
+dans la loi sur la rente-pont AVS, du 3 octobre 2013.
+4 Jusqu’à l’entrée en vigueur d’une nouvelle grille salariale ayant fait l’objet d’une négociation avec les organisations représentatives du personnel, les éléments suivants, tels que
+prévus en faveur des membres du personnel pénitentiaire par les articles 24 et 29 de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984, sont maintenus :
+a) indemnité pour risques inhérents à la fonction;
+b) assurance-maladie.
+5 En dérogation à l’article 7, alinéa 2, les contrats existants au moment de l’entrée en vigueur de la présente loi, conclus entre le département et les prestataires privés et portant sur
+les conduites de détenus, les conduites médicales et les surveillances hospitalières, ainsi que sur la surveillance externe et interne des établissements pénitentiaires, peuvent être
+
+exécutés jusqu’à leur terme prévu, mais ne peuvent être reconduits par le département. Au plus tard 5 ans après l’entrée en vigueur de la présente loi, ces tâches seront exercées par
+des agents publics.
 
 RSG
 
@@ -243,101 +280,12 @@ Intitulé
 
 F 1 50
 
-L sur l’organisation et le personnel de la prison
+L sur l’organisation des établissements et le statut du personnel pénitentiaires
+
+Modification : néant
 
 Date d'adoption
+03.11.2016
 
 Entrée en vigueur
-
-21.06.1984
-
-25.08.1984
-
-24.11.1988
-22.06.1989
-14.09.1989
-17.09.1993
-25.03.1994
-28.04.1994
-12.12.1996
-04.12.1997
-11.06.1999
-05.10.2001
-02.11.2001
-28.02.2006
-17.11.2006
-23.03.2007
-
-21.01.1989
-19.08.1989
-01.01.1989
-01.01.1994
-02.06.1994
-25.06.1994
-08.02.1997
-01.03.1998
-01.01.2000
-01.03.2002
-22.12.2001
-28.02.2006
-27.01.2007
-31.05.2007
-
-18.09.2008
-13.11.2008
-27.08.2009
-17.12.2009
-18.05.2010
-31.08.2010
-03.12.2010
-01.01.2011
-15.04.2011
-03.09.2012
-04.03.2013
-15.05.2014
-16.10.2015
-
-01.01.2009
-01.01.2009
-01.01.2011
-16.02.2010
-18.05.2010
-31.08.2010
-01.01.2011
-01.01.2011
-01.07.2011
-03.09.2012
-04.03.2013
-15.05.2014
-19.12.2015
-
-Modifications :
-1. n.t. : 1/2
-2. n.t. : 1/2
-3. n.t. : 12, 22/b, 24
-4. n.t. : 28-29
-5. n.t. : 20/2c
-6. n.t. : dénomination du département (2)
-7. n. : 8A; n.t. : 2, 6, 12
-8. n.t. : 1/2
-9. n. : (d. : 20/3-4 >> 20/4-5) 20/3; n.t. : 1/3
-10. n.t. : 9
-11. n. : (d. : 8A >> 8B) 8A; n.t. : 2, 4/1, 8/1
-12. n.t. : rectification selon 7C/1, B 2 05 (4)
-13. a. : 1/3 phr. 2
-14. n. : 6/5, 6/6, 6A, 6B, 14A, 15A, 18/7, 20A, 33/f;
-n.t. : 15, 17/1, 17/2, 17/3, 18/1, 18/6, 20/1, 20/2;
-a. : 30, 31
-15. n.t. : 20, 20A
-16. n.t. : 22/b, 24
-17. n.t. : 1/4
-18. n. : 26A; n.t. : 21, 24; a. : 22, 23
-19. n.t. : rectification selon 7C/1, B 2 05 (3/3, 4/1)
-20. n.t. : rectification selon 7C/1, B 2 05 (1/2, 9/1, 14A/4, 21)
-21. n.t. : 16
-22. n.t. : rectification selon 7C/1, B 2 05 (20A (note), 20A/1, 20A/2, 20A/3)
-23. n.t. : 16/1
-24. n.t. : rectification selon 7C/1, B 2 05 (3/3)
-25. n.t. : rectification selon 7C/1, B 2 05 (2)
-26. n.t. : rectification selon 7C/1, B 2 05 (3/3)
-27. n.t. : 20A
+01.03.2017
