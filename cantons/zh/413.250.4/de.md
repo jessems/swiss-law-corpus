@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.4"
 title: "Reglement für die Aufnahme in die Fachmittelschulen"
 lang: "de"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/131791/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/131793/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23449"
 format: "pdf"
 ---
@@ -34,7 +34,7 @@ einem späteren Eintritt verschiebt sich diese Altersgrenze entsprechend.
 § 3. 1 Die ordentlichen Aufnahmeprüfungen finden im 2. Semes- Prüfungstermine
 ter des Schuljahres statt.5
 2 Ausserordentliche Prüfungen können auf jedes Semesterende
-angesetzt werden, wenn besondere Gründe vorliegen (z.B. Wechsel
+angesetzt werden, wenn besondere Gründe vorliegen (z. B. Wechsel
 des Wohnortes).
 § 4. Die Schulen führen die Prüfungen gemeinsam durch. Für Durchführung
 ausserordentliche Prüfungen ist eine Gebühr zu entrichten.
@@ -44,7 +44,7 @@ Ausschluss der
 Öffentlichkeit
 
 * Der Stichtag im Jahr 2000 ist der 1. April.
-1. 7. 16 - 93
+1. 4. 17 - 96
 
 1
 
@@ -61,17 +61,24 @@ werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen 
 Prüfungsfächer
 
 § 7. Die Prüfungsfächer sind Deutsch, Französisch und Mathematik.
+§ 8.10 1 Die schriftliche Prüfung findet verteilt auf zwei Tage statt.
+2 Geprüft werden:
 
 Schriftliche
 Prüfung
 
-§ 8.7 1 Die schriftliche Prüfung findet verteilt auf zwei Tage statt.
-Sie umfasst folgende Teile:
+Fach
+
+Prüfungsteile
+
+Dauer
+
 Deutsch:
+
 Verfassen eines Textes
 90 Minuten
-Textverständnis
-und Sprachbetrachtung
+Textverständnis und
+Sprachbetrachtung
 45 Minuten
 Französisch:
 Textverständnis, Schreiben,
@@ -81,9 +88,8 @@ Mathematik:
 Arithmetik/Algebra
 und Geometrie
 90 Minuten
-2 Die Prüfungsaufgaben und die Bewertungsrichtlinien werden
+3 Die Prüfungsaufgaben und die Bewertungsrichtlinien werden
 durch Fachkommissionen erstellt, die aus Mittelschul- und Sekundarlehrpersonen zusammengesetzt sind. Die Leistung wird von Mittelschullehrpersonen bewertet, Sekundarlehrpersonen wirken als Experten mit.
-
 Mündliche
 Prüfung
 
@@ -93,20 +99,17 @@ Sie dauert pro Fach und Schüler etwa 15 Minuten.
 
 Prüfungsnoten
 
-§ 10.7 1 Die Noten der einzelnen Prüfungsteile gemäss §§ 8 Abs. 1
-und 9 Abs. 1 werden in ganzen, halben oder Viertelnoten ausgedrückt.
-2 Die Note der schriftlichen Prüfung setzt sich aus den Noten der
-drei Prüfungsteile zusammen mit folgender Gewichtung: Mathematik
-40%, Deutsch 40%, Französisch 20%. Sie wird in zwei Dezimalstellen
-ausgedrückt. Zur Ermittlung der schriftlichen Note im Fach Deutsch
-haben die Noten für den verfassten Text sowie für Textverständnis und
-Sprachbetrachtung je hälftiges Gewicht. Die Note im Fach Deutsch
-wird in zwei Dezimalstellen ausgedrückt.
-3 Die Note der mündlichen Prüfung setzt sich aus den Noten in den
-einzelnen Fächern zusammen mit folgender Gewichtung: Mathematik
-40%, Deutsch 40%, Französisch 20%. Sie wird in zwei Dezimalstellen
-ausgedrückt.
-
+§ 10.10 1 Die Noten der schriftlichen Prüfungsteile und der mündlichen Prüfungsfächer werden in Viertelnoten ausgedrückt.
+2 Zur Ermittlung der Note der schriftlichen Prüfung im Fach Deutsch
+haben die Noten der Prüfungsteile je hälftiges Gewicht. Die Note im
+Fach Deutsch wird in zwei Dezimalstellen ausgedrückt.
+3 Die Noten der schriftlichen und der mündlichen Prüfungen setzen
+sich aus den Noten der Prüfungsfächer zusammen mit folgender Gewichtung:
+a. Deutsch
+40%,
+b. Französisch 20%,
+c. Mathematik 40%.
+4 Sie werden in zwei Dezimalstellen ausgedrückt.
 2
 
 Reglement für die Aufnahme in die Fachmittelschulen
@@ -141,7 +144,7 @@ von einem Semester. Nach Ablauf der Probezeit entscheidet der Klassenkonvent gem
 bestanden haben, werden im darauffolgenden Jahr prüfungsfrei wieder
 in die Probezeit aufgenommen, sofern sie die Altersgrenze gemäss § 2
 nicht überschritten haben.
-1. 7. 16 - 93
+1. 4. 17 - 96
 
 3
 
@@ -223,7 +226,7 @@ G. Schlussbestimmungen
 § 25. Das vorliegende Reglement ersetzt das Reglement für die Gültigkeit
 Aufnahmeprüfungen der kantonalen Diplommittelschulen vom 19. Oktober 1976. Es tritt auf den 1. Januar 19873 in Kraft.
 
-1. 7. 16 - 93
+1. 4. 17 - 96
 
 5
 
@@ -253,6 +256,8 @@ Kraft seit 18. August 2014.
 Kraft seit 18. August 2014.
 9 Fassung gemäss RRB vom 2. Dezember 2015 (OS 71, 95; ABl 2015-12-11). In
 Kraft seit 1. Mai 2016.
+10 Fassung gemäss RRB vom 15. November 2016 (OS 72, 23; ABl 2016-11-25).
+In Kraft seit 1. März 2017.
 2
 
 6
