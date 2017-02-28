@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/78019/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/78022/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. Januar 2017)
+vom 25. Oktober 2004 (Stand 1. März 2017)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -128,9 +128,13 @@ Auf die Mitglieder des Regierungsrates ist der GAV sinngemäss anwendbar.
 3
 Der GAV gilt nicht für die Lernenden und für die privatrechtlich angestellten Arbeitnehmenden. Privatrechtlich dürfen nur Aushilfen für kürzere Zeit (max. 6 Monate) angestellt werden.
 4
-Für die Chefärzte, die Chefärztinnen, die Leitenden Ärzte und die Leitenden Ärztinnen der kantonalen Spitäler gelten zusätzlich vertragliche Regelungen.
+Der Regierungsrat beschliesst zusätzlich vertragliche Regelungen für den
+oder die CEO und für den ärztlichen Direktor oder die ärztliche Direktorin
+in Abweichung vom GAV auf Vorschlag der Solothurner Spitäler AG.3)
+4bis
+Die Solothurner Spitäler AG kann mit den Chefärzten oder den Chefärztinnen sowie den Leitenden Ärzten oder den Leitenden Ärztinnen zusätzlich vertragliche Regelungen treffen.4)
 5
-Der GAV gilt nicht für das Personal der Pensionskasse Kanton Solothurn.3)
+Der GAV gilt nicht für das Personal der Pensionskasse Kanton Solothurn.5)
 
 3. Begriffe
 § 6.
@@ -139,15 +143,9 @@ In diesem Gesamtarbeitsvertrag bedeuten:
 - «die Vertragsparteien»: der Kanton Solothurn und die Personalverbände, die den GAV unterzeichnen;
 - «die Personalverbände»: die Personalverbände, die den GAV unterzeichnen;
 - «die Arbeitgeber»: der Kanton Solothurn und seine Anstalten, die in § 5
-GAV genannten Spitäler, die Zentralbibliothek Solothurn sowie, bezüglich der Lehrpersonen der Volksschule, die Einwohnergemeinden und ihre Zusammenschlüsse;4)
+GAV genannten Spitäler, die Zentralbibliothek Solothurn sowie, bezüglich der Lehrpersonen der Volksschule, die Einwohnergemeinden und ihre Zusammenschlüsse;6)
 - «die Anstellungsbehörde»: die Behörde oder die Stelle, die vom Arbeitgeber ermächtigt ist, Anstellungsverträge abzuschliessen.
 
-4. Aufbau der Vereinbarung
-§ 7.
-Aufbau des GAV
-1
-Die Schuldrechtlichen Bestimmungen (SB) regeln das Verhältnis unter den
-Vertragsparteien.
 1
 
 )
@@ -156,18 +154,29 @@ Vertragsparteien.
 )
 4
 )
+5
+)
+6
+)
 2
 
 Sachüberschrift Fassung vom 7. Juni 2016.
 § 5 Absatz 1 Fassung vom 26. Juni 2012.
+§ 5 Absatz 4 Fassung vom 21. Februar 2017.
+§ 5 Absatz 4bis eingefügt am 21. Februar 2017.
 § 5 Absatz 5 angefügt am 7. Juni 2016.
 § 6 Lemma 3 Fassung vom 26. Juni 2012.
 
 3
 
 126.3
+4. Aufbau der Vereinbarung
+§ 7.
+Aufbau des GAV
+1
+Die Schuldrechtlichen Bestimmungen (SB) regeln das Verhältnis unter den
+Vertragsparteien.
 2
-
 Die Normativen Bestimmungen (NB) regeln die arbeitsrechtlichen Beziehungen zwischen den Arbeitgebern und den Arbeitnehmenden. Sie gelten
 zwingend und dürfen nicht zuungunsten der Arbeitnehmenden verändert
 werden.
@@ -211,13 +220,6 @@ und die Arbeitnehmenden rechtzeitig über Veränderungen und Neuerungen sowie ü
 Die Arbeitgeber stellen den vertragsschliessenden Personalverbänden
 angemessenen Raum für gut sichtbare Anschläge zur Verfügung.
 § 9.
-GAV-Kommission (GAVKO)
-Es wird eine GAV-Kommission (GAVKO) eingesetzt. Sie besteht aus je
-sieben Vertretern der Arbeitgeber- und der Arbeitnehmerseite. Sowohl die
-Arbeitgeber als auch die Arbeitnehmenden haben das Recht, für spezifische Fragen weitere Personen beizuziehen.
-
-1
-
 1
 
 )
@@ -227,10 +229,16 @@ Arbeitgeber als auch die Arbeitnehmenden haben das Recht, für spezifische Frage
 
 4
 
+GAV-Kommission (GAVKO)
 § 7 Absatz 4 Ziffer V aufgehoben am 8. Mai 2012.
 § 7 Absatz 4 Ziffer XI aufgehoben am 8. Mai 2012.
 
 126.3
+1
+
+Es wird eine GAV-Kommission (GAVKO) eingesetzt. Sie besteht aus je
+sieben Vertretern der Arbeitgeber- und der Arbeitnehmerseite. Sowohl die
+Arbeitgeber als auch die Arbeitnehmenden haben das Recht, für spezifische Fragen weitere Personen beizuziehen.
 2
 Die GAVKO wird auf Antrag der Vertragsparteien tätig. Sie überwacht
 die Anwendung des GAV und behandelt Streitigkeiten (Auslegung und
@@ -239,7 +247,6 @@ Anwendung des GAV) sowie die Weiterentwicklung des GAV.
 Die GAVKO kann für Vorabklärungen und Vorarbeiten Ad-hocAusschüsse bilden.
 4
 Einzelheiten werden in einer besonderen Regelung festgehalten.
-
 § 10. Aufgaben der GAVKO
 Die GAVKO nimmt insbesondere die folgenden Aufgaben wahr:
 a) Überwachung des Vollzuges und der Anwendung der Bestimmungen des
@@ -272,18 +279,16 @@ Die Betriebskommissionen konstituieren sich selber und können sich jederzeit au
 Die Annahme und Ausübung des Mandates darf vom Arbeitgeber nicht
 behindert werden. Aus der Mitgliedschaft in einer Betriebskommission
 dürfen keinem Arbeitnehmenden Nachteile erwachsen.
-§ 13. Aufgaben der Betriebskommissionen
-Die BEKO befassen sich auf der Stufe der jeweiligen Organisationseinheit
-mit Fragen betrieblicher Natur. Sie können direkt wie auch über einen
-oder mehrere der beteiligten Verbände Anträge an die GAVKO stellen.
-
-1
 
 5
 
 126.3
+§ 13. Aufgaben der Betriebskommissionen
+1
+Die BEKO befassen sich auf der Stufe der jeweiligen Organisationseinheit
+mit Fragen betrieblicher Natur. Sie können direkt wie auch über einen
+oder mehrere der beteiligten Verbände Anträge an die GAVKO stellen.
 2
-
 Die BEKO pflegen den Kontakt mit den durch sie vertretenen Arbeitnehmenden. Sie nehmen deren Anliegen, Wünsche und Kritik entgegen
 und vertreten diese gegenüber dem Arbeitgeber.
 3
@@ -6788,17 +6793,15 @@ Mittelschulen beträgt grundsätzlich 23.5 Lektionen zu 45 Minuten.
 Das wöchentliche Pflichtpensum (Vollpensum) der Lehrpersonen für Musik, Sport, Bildnerisches Gestalten und Werken, Instrumentalunterricht und
 Sologesang beträgt 24.5 Lektionen zu 45 Minuten.
 3
-Das wöchentliche Pflichtpensum (Vollpensum) der Lehrpersonen für
-Hauswirtschaftsunterricht beträgt bei Einsatz in den hauswirtschaftlichen
-Wochenkursen der Maturitätslehrgänge 25.5 Lektionen zu 45 Minuten.
+…3)
 4
-...3)
+...4)
 5
 Das wöchentliche Pflichtpensum (Vollpensum) der Lehrpersonen der progymnasialen Lehrgänge (Sekundarschule P) beträgt 29 Lektionen zu 45
 Minuten.
 1
 
-§ 413bis.4) Präsenzzeit
+§ 413bis.5) Präsenzzeit
 Die Lehrpersonen mit Vollpensum stehen der Schule während der ordentlichen Unterrichtszeit zur Verfügung.
 2
 Bei Teilzeitlehrpersonen wird in angemessener Weise auf die Ansprüche
@@ -6812,8 +6815,8 @@ Bedarfsfall auch ausserhalb der Unterrichtszeiten einschliesslich Samstag
 angesetzt werden.
 1
 
-1b. Weiterbildung5)
-§ 414.6) Reduktion des Unterrichtspensums
+1b. Weiterbildung6)
+§ 414.7) Reduktion des Unterrichtspensums
 Das Departement für Bildung und Kultur kann, wenn triftige Gründe vorliegen, das Unterrichtspensum ohne Lohnkürzung reduzieren.
 
 1
@@ -6824,17 +6827,19 @@ Das Departement für Bildung und Kultur kann, wenn triftige Gründe vorliegen, d
 
 )
 )
+)
 
 3
-
 4
 
+5
+
 )
 )
 )
 
-5
 6
+7
 
 126
 
@@ -6842,6 +6847,7 @@ Der Regierungsrat hat am 16. November 2010 die prozentuale Aufteilung der
 Arbeitszeit auch für den Mittelschulbereich festgelegt. Der Unterricht gemäss
 § 406bis Absatz 2 Buchstabe a umfasst mindestens 85 % der Jahresarbeitszeit einer Lehrperson (RRB Nr. 2010/2086).
 § 413 Fassung vom 17. Februar 2015.
+§ 413 Absatz 3 aufgehoben am 21. Februar 2017.
 Die Änderung von § 413 Absatz 4 eingefügt am 26. August 2013 (Inkrafttreten
 1. August 2014) wurde mit RRB Nr. 2014/570 vom 24. März 2014 für die Globalbudgetperiode 2016-2018 sistiert und tritt noch nicht in Kraft.
 § 313bis eingefügt am 9. Mai 2011.
@@ -8015,7 +8021,6 @@ Normative Bestimmungen, Besonderer Teil:
 XI. ...1)
 A. ...2)
 § 520. - 521. ...3)
-
 Inkrafttreten GAV am 1. Januar 2005 (§ 21).4)
 1
 
@@ -8068,6 +8073,7 @@ Bst. d);
 - 9. Mai 2016 am 1. Juni 2016;
 - 17. Mai 2016 am 1. Juli 2016;
 - 7. Juni 2016 am 1. Juli 2016;
-- 24. Oktober 2016 am 1. Januar 2017.
+- 24. Oktober 2016 am 1. Januar 2017;
+- 21. Februar 2017 am 1. März 2017.
 
 151
