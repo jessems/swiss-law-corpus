@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736"
 title: "Planungs- und Bauverordnung"
 lang: "de"
-version: "2016-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/736/versions/2879/show_as_json"
+version: "2017-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/736/versions/3092/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11374"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Planungs- und Bauverordnung
 
 (PBV)
 
-vom 29.10.2013 (Stand 01.08.2016)
+vom 29.10.2013 (Stand 01.03.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -69,7 +69,7 @@ beschliesst:
 
 ###### § 5 Landwirtschaftszone
 
-<sup>1</sup> Die Gemeinden haben bei der Festlegung der speziellen Landwirtschaftszonen nach § 4 Absatz 3 des Planungs- und Baugesetzes vom 7. März 1989[^4] (PBG) auf die in den Artikeln 1 und 3 des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^5] genannten Planungsziele und -grundsätze zu achten und den verschiedenen, in Artikel 16 dieses Gesetzes umschriebenen Funktionen der Landwirtschaftszone Rechnung zu tragen.
+<sup>1</sup> Die Gemeinden haben bei der Festlegung der speziellen Landwirtschaftszonen nach § 54 Absatz 3 des Planungs- und Baugesetzes vom 7. März 1989[^4] (PBG) auf die in den Artikeln 1 und 3 des Bundesgesetzes über die Raumplanung vom 22. Juni 1979[^5] genannten Planungsziele und -grundsätze zu achten und den verschiedenen, in Artikel 16 dieses Gesetzes umschriebenen Funktionen der Landwirtschaftszone Rechnung zu tragen.
 
 <sup>2</sup> Speziallandwirtschaftszonen sind ausgeschlossen
 
@@ -636,7 +636,9 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 
 <sup>1</sup> Die kantonalen Behörden erheben für Vorabklärungen, Stellungnahmen und Auskünfte in Bau- und Planungssachen Gebühren gemäss § 2 des Gebührentarifs und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^28].
 
-<sup>2</sup> Für die weiteren, nicht durch Entscheid abzuschliessenden Aufgaben im Bereich der Verfahrenskoordination und des Projektmanagements erheben die kantonalen Behörden Gebühren nach Zeitaufwand. Diese betragen pro Stunde 50 bis 250 Franken.
+<sup>1<sup>bis</sup></sup> Für Vorprüfungen von Richtplänen, Bau- und Zonenordnungen sowie Bebauungsplänen wird eine Gebühr von 1000 bis 5000 Franken erhoben. Innerhalb des Gebührenrahmens bemessen sich die Gebühren nach dem Zeitaufwand. Bei besonders aufwendigen Vorprüfungen kann die Gebühr bis zum Anderthalbfachen des Maximalansatzes erhöht werden. Bei besonders geringem Zeitaufwand wird die Gebühr reduziert. \*
+
+<sup>2</sup> Für Vorprüfungen von Änderungen der Bau- und Zonenordnungen sowie von Bebauungsplänen, die der Realisierung bestimmter, vorwiegend im privaten Interesse liegender Vorhaben dienen, und für weitere, nicht durch Entscheid abzuschliessende Aufgaben im Bereich der Verfahrenskoordination und des Projektmanagements erheben die kantonalen Behörden Gebühren nach Zeitaufwand. Diese betragen pro Stunde 55 bis 275 Franken. \*
 
 # 7 Schlussbestimmungen
 
@@ -824,6 +826,8 @@ G 2013 523
 | § 14a | 28.06.2016 | 01.08.2016 | eingefügt | G 2016 120 |
 | § 54 Abs. 2, l. | 24.11.2015 | 01.01.2016 | geändert | G 2015 346 |
 | § 54 Abs. 2, m. | 24.11.2015 | 01.01.2016 | geändert | G 2015 346 |
+| § 65 Abs. 1<sup>bis</sup> | 17.02.2017 | 01.03.2017 | eingefügt | G 2017-044 |
+| § 65 Abs. 2 | 17.02.2017 | 01.03.2017 | geändert | G 2017-044 |
 | § 68 Abs. 2 | 28.06.2016 | 01.08.2016 | eingefügt | G 2016 120 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -843,6 +847,8 @@ G 2013 523
 | 28.06.2016 | 01.08.2016 | § 13a | eingefügt | G 2016 120 |
 | 28.06.2016 | 01.08.2016 | § 14a | eingefügt | G 2016 120 |
 | 28.06.2016 | 01.08.2016 | § 68 Abs. 2 | eingefügt | G 2016 120 |
+| 17.02.2017 | 01.03.2017 | § 65 Abs. 1<sup>bis</sup> | eingefügt | G 2017-044 |
+| 17.02.2017 | 01.03.2017 | § 65 Abs. 2 | geändert | G 2017-044 |
 
 [^1]: SR 746.1
 [^2]: SR 746.11
