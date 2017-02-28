@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20170101-de-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20170301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20170301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Januar 2017)
+vom 4. April 2007 (Stand am 1. März 2017)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -759,10 +759,10 @@ brutto
 
 Fassung gemäss Ziff. I der V des EFD vom 16. März 2016 (AS 2016 1093). Bereinigt
 gemäss Ziff. I der V des EFD vom 12. Aug. 2016 (AS 2016 2947), der OZD vom
-20. Okt. 2016 (AS 2016 3569), vom 20. Okt. 2016 (AS 2016 3571), vom 23. Nov. 2016
-(AS 2016 4155), vom 20. Okt. 2016, des EFD vom 28. Okt. 2016 (AS 2016 4031), vom
-28. Okt. 2016 (AS 2016 4033), der OZD vom 11. Nov. 2016 (AS 2016 4035) und vom
-23. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 5127).
+20. Okt. 2016 (AS 2016 3569), vom 20. Okt. 2016 (AS 2016 3571), des EFD vom
+28. Okt. 2016 (AS 2016 4031), vom 28. Okt. 2016 (AS 2016 4033), der OZD vom
+11. Nov. 2016 (AS 2016 4035), vom 23. Nov. 2016 (AS 2016 4155), vom 23. Dez. 2016
+(AS 2016 5127) und vom 21. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 663).
 
 631.012
 
@@ -1397,7 +1397,7 @@ Futtermittelanfall
 40.—
 —.35
 10.—
-12.60
+11.40
 
 15
 
