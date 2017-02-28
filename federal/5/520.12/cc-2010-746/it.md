@@ -5,30 +5,38 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/746"
 title: "Ordinanza del 18 agosto 2010 sull'allerta, l'allarme e la rete radio nazionale di sicurezza (Ordinanza sull'allarme e sulla rete radio di sicurezza, OARS)"
 short: "OARS"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/746/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-746-20140101-it-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/746/20170301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-746-20170301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordinanza
-sull’allerta e l’allarme
+sull’allerta, l’allarme e la rete radio nazionale
+di sicurezza
 
 520.12
 
-(Ordinanza sull’allarme, OAll)
-del 18 agosto 2010 (Stato 1° gennaio 2014)
+(Ordinanza sull’allarme e sulla rete radio di sicurezza, OARS)1
+del 18 agosto 2010 (Stato 1° marzo 2017)
 
 Il Consiglio federale svizzero,
-visto l’articolo 75 capoverso 1 della legge federale del 4 ottobre 20021
+visto l’articolo 75 capoverso 1 della legge federale del 4 ottobre 20022
 sulla protezione della popolazione e sulla protezione civile,
 ordina:
 
 Sezione 1: Oggetto
-Art. 1
-La presente ordinanza disciplina le competenze e le procedure per l’allerta e l’allarme nonché per la diffusione di raccomandazioni di comportamento nell’ambito della
-protezione della popolazione.
+Art. 13
+La presente ordinanza disciplina le competenze e la procedura:
+a.
 
-Sezione 2: Disposizioni generali
+nell’ambito dell’allerta e dell’allarme nonché dell’impartizione e della diffusione di istruzioni di comportamento alla popolazione;
+
+b.
+
+nell’ambito dell’esercizio, della manutenzione e della salvaguardia del
+valore di una rete radio nazionale di sicurezza delle autorità e delle organizzazioni attive nel campo del salvataggio e della sicurezza ad uso della Confederazione, dei Cantoni e dei gestori di infrastrutture critiche.
+
+Sezione 2: Disposizioni generali concernenti l’allerta e l’allarme4
 Art. 2
 
 Preallerta, allerta e revoca dell’allerta
@@ -39,7 +47,28 @@ nali e comunali competenti. Essi provvedono affinché sia assicurata per tempo l
 prontezza operativa per la successiva diffusione dell’allarme.
 2 In caso di pericoli naturali, dopo le autorità viene allertata anche la popolazione, se
 l’organo competente secondo l’articolo 9 lo ritiene indispensabile nella situazione
-concreta. Nei casi di massima urgenza, la popolazione è allertata contemporaneamente. L’allerta può essere completata con raccomandazioni di comportamento non
+concreta. Nei casi di massima urgenza, la popolazione è allertata contemporanea-
+
+RU 2010 5179
+1
+Nuovo testo giusta il n. I dell’O del 15 feb. 2017, in vigore dal 1° mar. 2017
+(RU 2017 605).
+2
+RS 520.1
+3
+Nuovo testo giusta il n. I dell’O del 15 feb. 2017, in vigore dal 1° mar. 2017
+(RU 2017 605).
+4
+Nuovo testo giusta il n. I dell’O del 15 feb. 2017, in vigore dal 1° mar. 2017
+(RU 2017 605).
+
+1
+
+520.12
+
+Protezione della popolazione e protezione civile
+
+mente. L’allerta può essere completata con raccomandazioni di comportamento non
 vincolanti.
 3 Se sussiste grande incertezza che un pericolo naturale si verifichi, si trasmette una
 
@@ -50,17 +79,7 @@ di durata illimitata, occorre revocare la preallerta e l’allerta alla fine del
 5 Le disposizioni concernenti l’allerta in caso di pericoli naturali valgono per analo-
 
 gia anche per le notifiche di terremoto.
-
-RU 2010 5179
-1
-RS 520.1
-
-1
-
-520.12
 Art. 3
-
-Protezione della popolazione e protezione civile
 
 Prontezza d’allarme
 
@@ -116,7 +135,14 @@ gli organi designati dal Cantone, in caso di eventi per cui l’intervento compe
 3 Nei casi di massima urgenza, la CENAL ordina l’allarme sotto la propria respon-
 
 sabilità.
+
+2
+
+O sull’allarme e sulla rete radio di sicurezza
+
 Art. 5
+
+520.12
 
 Incarichi relativi all’allarme e alla diffusione delle istruzioni
 di comportamento
@@ -125,9 +151,6 @@ di comportamento
 
 cantonale competente o, in casi di massima urgenza, autonomamente, la CENAL
 incarica:
-
-2
-
 a.
 
 gli organi designati dal Cantone di attivare l’allarme generale;
@@ -136,10 +159,6 @@ b.
 
 la Società svizzera di radiotelevisione e le altre emittenti radiofoniche nazionali, regionali e locali di diffondere informazioni sull’allarme e istruzioni di
 comportamento via radio.
-
-520.12
-
-O sull’allarme
 
 2 In caso di pericoli circoscritti, gli incarichi relativi all’allarme e alla diffusione
 
@@ -185,6 +204,12 @@ Caratterizzazione
 L’allerta ufficiale e le istruzioni di comportamento ufficiali degli organi statali
 devono essere contraddistinte come tali.
 
+3
+
+520.12
+
+Protezione della popolazione e protezione civile
+
 Sezione 3:
 Disposizioni particolari per l’allerta in caso di pericoli naturali
 Art. 9
@@ -202,12 +227,6 @@ b.
 
 piene, movimenti di masse geologiche e incendi boschivi: Ufficio federale
 dell’ambiente (UFAM);
-
-3
-
-520.12
-
-Protezione della popolazione e protezione civile
 
 c.
 
@@ -270,7 +289,18 @@ pericolo forte
 
 Livello 5
 
-pericolo molto forte.2
+pericolo molto forte.5
+
+5
+
+4
+
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4475).
+
+O sull’allarme e sulla rete radio di sicurezza
+
+520.12
 
 2 Gli organi specializzati della Confederazione fissano, d’intesa con gli organi can-
 
@@ -280,17 +310,6 @@ essi si basano fondamentalmente sull’intensità degli eventi naturali.
 3 Il SSS applica alle notifiche di terremoto una scala analoga, basata sull’intensità
 
 del terremoto.
-
-2
-
-4
-
-Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4475).
-
-520.12
-
-O sull’allarme
 
 Sezione 4:
 Disposizioni particolari per i pericoli derivanti da impianti nucleari
@@ -333,17 +352,26 @@ a.
 
 organo competente del Cantone di ubicazione;
 
-b.3
-
-...
-
+b.6 ...
 c.
 
 Ufficio federale dell’energia.
 
 3 L’organo competente del Cantone di ubicazione e l’Ufficio federale dell’energia
 
-informano tempestivamente la CENAL.4
+informano tempestivamente la CENAL.7
+
+6
+7
+
+Abrogata dal n. I dell’O del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 4475).
+Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4475).
+
+5
+
+520.12
+
+Protezione della popolazione e protezione civile
 
 Sezione 5: Segnali d’allarme
 Art. 13
@@ -358,18 +386,6 @@ Si tratta di un suono continuo e modulato tra le frequenze seguenti:
 2 Le sirene fisse emettono il segnale d’allarme generale per la durata di un minuto e
 
 lo ripetono una seconda volta nei cinque minuti successivi.
-3
-4
-
-Abrogata dal n. I dell’O del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 4475).
-Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4475).
-
-5
-
-520.12
-
-Protezione della popolazione e protezione civile
-
 3 Il segnale d’allarme generale esorta la popolazione ad ascoltare la radio e a seguire
 
 le istruzioni di comportamento diramate.
@@ -408,8 +424,21 @@ Confederazione
 
 sport emana, d’intesa con il Dipartimento federale dell’ambiente, dei trasporti,
 dell’energia e delle comunicazioni, le prescrizioni sul comportamento che la popolazione deve adottare in caso d’allarme.
-2 L’Ufficio federale della protezione della popolazione svolge i compiti seguenti:
 
+6
+
+O sull’allarme e sulla rete radio di sicurezza
+
+520.12
+
+2 Emana
+
+disposizioni sullo svolgimento di prove delle sirene e dei sistemi
+d’allarme.8
+
+3 L’Ufficio federale della protezione della popolazione (UFPP) svolge i compiti
+
+seguenti:
 a.
 
 definisce i requisiti che devono soddisfare i sistemi tecnici per dare l’allarme
@@ -421,21 +450,8 @@ garantisce la manutenzione e la prontezza operativa permanente delle componenti 
 
 c.
 
-rilascia le omologazioni per le sirene e stabilisce i mezzi per la diffusione di
-comunicati d’allerta e istruzioni di comportamento.5
-
-3 Emana istruzioni sullo svolgimento di prove delle sirene e dei sistemi d’allarme.
-
-5
-
-6
-
-Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4475).
-
-520.12
-
-O sull’allarme
+rilascia l’omologazione per le sirene e stabilisce i mezzi per la diffusione di
+comunicati d’allerta e istruzioni di comportamento.9
 
 Art. 17
 
@@ -450,13 +466,13 @@ i sistemi tecnici per allertare le autorità;
 
 b.
 
-le sirene.6
+le sirene.10
 
 2bis Garantiscono la manutenzione e, grazie a controlli periodici, la prontezza operativa permanente dei sistemi tecnici per allertare le autorità, delle componenti
-decentralizzate dei sistemi tecnici per dare l’allarme alla popolazione e delle sirene.7
+decentralizzate dei sistemi tecnici per dare l’allarme alla popolazione e delle sirene.11
 2ter Mettono a disposizione i sistemi di corrente d’emergenza esterni necessari e
 
-provvedono alla loro manutenzione.8
+provvedono alla loro manutenzione.12
 3 Definiscono le misure da adottare per allertare le autorità e allarmare la popola-
 
 zione in tempo utile.
@@ -469,7 +485,31 @@ possano essere attivate, in blocco e nei singoli settori della zona 2, tramite i
 6 Informano la popolazione che risiede nella regione a rischio d’inondazione (zona
 
 contigua e zona discosta) presso gli impianti d’accumulazione sul comportamento da
-adottare in caso di pericolo tramite promemoria e bollettini.9
+adottare in caso di pericolo tramite promemoria e bollettini.13
+8
+9
+10
+11
+12
+13
+
+Nuovo testo giusta il n. I dell’O del 15 feb. 2017, in vigore dal 1° mar. 2017
+(RU 2017 605).
+Nuovo testo giusta il n. I dell’O del 15 feb. 2017, in vigore dal 1° mar. 2017
+(RU 2017 605).
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4475).
+Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4475).
+Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4475).
+Nuovo testo giusta l’art. 20 n. 2 dell’O del 20 ott. 2010 sulla protezione d’emergenza, in
+vigore dal 1° gen. 2011 (RU 2010 5191).
+
+7
+
+520.12
+
+Protezione della popolazione e protezione civile
+
 7 Disciplinano l’impiego di personale addetto all’allarme per assistere i gestori di
 
 impianti di accumulazione.
@@ -490,12 +530,6 @@ Gestori di impianti nucleari
 1 I gestori di impianti nucleari definiscono in un regolamento d’emergenza i seguenti
 
 punti:
-
-6
-7
-8
-9
-
 a.
 
 i criteri tecnici per dare l’allerta e l’allarme;
@@ -504,19 +538,7 @@ b.
 
 le competenze in seno alla propria organizzazione;
 
-Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4475).
-Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4475).
-Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4475).
-Nuovo testo giusta l’art. 20 n. 2 dell’O del 20 ott. 2010 sulla protezione d’emergenza, in
-vigore dal 1° gen. 2011 (RU 2010 5191).
-
-7
-
-520.12
 c.
-
-Protezione della popolazione e protezione civile
 
 i canali di comunicazione con l’esterno.
 
@@ -528,7 +550,7 @@ Gestori di impianti d’accumulazione
 
 1 I gestori di impianti d’accumulazione definiscono in un regolamento d’emergenza
 
-in particolare i punti seguenti:10
+in particolare i punti seguenti:14
 a.
 
 i criteri tecnici per dare l’allerta e l’allarme;
@@ -546,11 +568,139 @@ i canali di comunicazione con l’esterno.
 gia.
 3 I gestori di impianti d’accumulazione garantiscono la manutenzione e la prontezza
 
-operativa permanente delle componenti decentralizzate del loro dispositivo d’allarme acqua.11
-4 Mettono a disposizione i sistemi di corrente d’emergenza esterni necessari e provvedono alla loro manutenzione.12
+operativa permanente delle componenti decentralizzate del loro dispositivo d’allarme acqua.15
+4 Mettono a disposizione i sistemi di corrente d’emergenza esterni necessari e provvedono alla loro manutenzione.16
+
+14
+15
+16
+
+8
+
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4475).
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4475).
+Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4475).
+
+O sull’allarme e sulla rete radio di sicurezza
+
+520.12
+
+Sezione 6a:17 Rete radio nazionale di sicurezza
+Art. 20a
+1 La Confederazione e i Cantoni allestiscono e gestiscono una rete radio nazionale di
+
+sicurezza per la collaborazione intercantonale e interorganizzativa degli organi
+secondo l’articolo 1 lettera b.
+2 L’UFPP è responsabile, in collaborazione con le autorità e le organizzazioni fede-
+
+rali e cantonali attive nel campo del salvataggio e della sicurezza, per le componenti
+nazionali della rete radio di sicurezza. I compiti comprendono:
+a.
+
+l’elaborazione di direttive tecniche per l’utilizzo della rete radio nazionale di
+sicurezza;
+
+b.
+
+la pianificazione della copertura radio, delle ubicazioni e della rete radio;
+
+c.
+
+il coordinamento dell’interconnessione e del collegamento delle sottoreti dei
+Cantoni e del Corpo delle guardie di confine (Cgcf);
+
+d.
+
+la garanzia dell’esercizio tecnico, dell’esercizio in parallelo e della salvaguardia del valore dell’intera rete a livello nazionale;
+
+e.
+
+l’esercizio del Key Management Center;
+
+f.
+
+la gestione dei release, delle configurazioni, del ciclo di vita e delle modifiche;
+
+g.
+
+l’approntamento di elementi di interfaccia normalizzati;
+
+h.
+
+la garanzia di ampliamenti delle capacità;
+
+i.
+
+l’approntamento di gateway per l’esercizio in parallelo delle sottoreti esistenti e di quelle nuove dei Cantoni e del Cgcf;
+
+j.
+
+l’acquisizione e il rilascio di licenze a livello nazionale;
+
+k.
+
+la migrazione alla nuova tecnologia IP, compreso l’esercizio in parallelo;
+
+l.
+
+la formazione centralizzata degli utenti del sistema;
+
+m. la garanzia dell’alimentazione elettrica d’emergenza.
+3 I Cantoni sono responsabili per le componenti cantonali della rete radio nazionale
+
+di sicurezza. I compiti comprendono:
+
+17
+
+a.
+
+la pianificazione, l’acquisto, la realizzazione, l’esercizio e la manutenzione
+delle sottoreti conformemente alle condizioni e alle disposizioni relative alla
+rete radio nazionale di sicurezza;
+
+b.
+
+la migrazione delle sottoreti alla nuova tecnologia IP, compreso l’esercizio
+in parallelo;
+
+c.
+
+la garanzia di collegamenti intercantonali ridondanti;
+
+d.
+
+la garanzia dell’esercizio, della manutenzione e della salvaguardia del valore
+delle centrali operative e del Management Center;
+
+Introdotta dal n. I dell’O del 15 feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 605).
+
+9
+
+520.12
+
+Protezione della popolazione e protezione civile
+
+e.
+
+la garanzia degli allacciamenti delle centrali operative tramite interfacce
+standardizzate;
+
+f.
+
+la formazione decentralizzata degli utenti del sistema;
+
+g.
+
+la garanzia dell’alimentazione elettrica d’emergenza.
 
 Sezione 7: Assunzione dei costi
-Art. 2113
+Art. 2118
+
+Assunzione dei costi dei sistemi tecnici destinati a dare l’allarme
+alla popolazione19
+
 1 La Confederazione si assume i costi per:
 
 a.
@@ -571,50 +721,111 @@ degli impianti d’accumulazione.
 
 manutenzione delle componenti decentralizzate dei sistemi d’allarme acqua nonché
 per la realizzazione e il rimodernamento delle costruzioni.
-10
-11
-12
-13
-
-8
-
-Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4475).
-Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4475).
-Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4475).
-Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4475).
-
-520.12
-
-O sull’allarme
-
 4 L’UFPP compensa periodicamente i costi di esercizio e di manutenzione delle
 
 componenti decentralizzate dei sistemi tecnici per dare l’allarme alla popolazione di
 cui al capoverso 2 e del sistema di allarme acqua di cui al capoverso 3. Esso determina gli importi e li fattura ai Cantoni. Gli importi possono essere fissati a titolo
 forfettario. Essi vengono adeguati regolarmente, in particolare all’indice nazionale
 dei prezzi al consumo o a nuove esigenze di carattere tecnico.
+Art. 21a20
 
-Sezione 8: Oneri sulla proprietà e responsabilità
+Assunzione dei costi della rete radio nazionale di sicurezza
+
+1 La Confederazione si assume i costi per:
+
+18
+19
+20
+
+10
+
+a.
+
+l’approntamento, l’esercizio e la salvaguardia del valore delle componenti
+nazionali della rete radio di sicurezza;
+
+b.
+
+l’approntamento, l’esercizio e la salvaguardia del valore di ubicazioni della
+rete radio nazionale di sicurezza della Confederazione e delle loro infrastrutture;
+
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4475).
+Introdotto dal n. I dell’O del 15 feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 605).
+Introdotto dal n. I dell’O del 15 feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 605).
+
+O sull’allarme e sulla rete radio di sicurezza
+
+520.12
+
+c.
+
+l’approntamento dei terminali e l’allacciamento delle centrali operative delle
+autorità e delle organizzazioni attive nel campo del salvataggio e della sicurezza a livello nazionale;
+
+d.
+
+l’approntamento dei terminali della protezione civile.
+
+2 I Cantoni si assumono i costi per:
+
+a.
+
+l’approntamento, l’esercizio e la salvaguardia del valore delle componenti
+cantonali della rete radio di sicurezza e delle infrastrutture delle loro sottoreti;
+
+b.
+
+l’allacciamento delle infrastrutture delle loro sottoreti alle componenti
+nazionali;
+
+c.
+
+i collegamenti ridondanti tra le sottoreti;
+
+d.
+
+l’approntamento dei terminali e l’allacciamento delle centrali operative delle
+autorità e delle organizzazioni attive nel campo del salvataggio e della sicurezza a livello cantonale.
+
+3 Il Cgcf e i Cantoni stabiliscono, d’intesa con l’UFPP, le quote di partecipazione ai
+
+costi derivanti dalla coutenza degli impianti di trasmissione per i gestori di sottorete
+interessati.
+4 I gestori di infrastrutture critiche si assumono i costi dei propri terminali.
+
+Sezione 8:21 Restrizioni della proprietà e responsabilità
 Art. 22
-1 I proprietari e i locatari sono tenuti a tollerare sui loro fondi gli impianti tecnici
+1 I proprietari e i locatari sono tenuti a tollerare sui loro fondi le infrastrutture per
 
-necessari alla protezione civile. L’eventuale deprezzamento è equamente risarcito.
-2 Se un terzo subisce un danno causato da un dispositivo d’allarme installato su un
+l’allerta e l’allarme. L’eventuale deprezzamento è equamente risarcito.
+2 Se un terzo subisce un danno causato da un dispositivo di cui al capoverso 1 ubica-
 
-fondo privato, la responsabilità ricade su chi è incaricato della manutenzione del
-dispositivo in questione. Se il danno è imputabile a premeditazione o negligenza
-grave del proprietario, questi risponde del danno.
+to su un fondo privato, la responsabilità ricade su chi è incaricato della manutenzione del dispositivo in questione. Se il danno è imputabile a premeditazione o negligenza grave del proprietario, questi risponde del danno.
+3 Le restrizioni della proprietà e la responsabilità per infrastrutture della rete radio
+
+nazionale di sicurezza sono disciplinate dalla legge del 30 aprile 199722 sulle telecomunicazioni.
+
+21
+22
+
+Nuovo testo giusta il n. I dell’O del 15 feb. 2017, in vigore dal 1° mar. 2017
+(RU 2017 605).
+RS 784.10
+
+11
+
+520.12
+
+Protezione della popolazione e protezione civile
 
 Sezione 9: Disposizioni finali
 Art. 23
 
 Abrogazione e modifica del diritto vigente
 
-1 L’ordinanza del 5 dicembre 200314 sull’allarme è abrogata.
-2 ...15
+1 L’ordinanza del 5 dicembre 200323 sull’allarme è abrogata.
+2 ...24
 
 Art. 24
 
@@ -622,22 +833,32 @@ Disposizioni transitorie
 
 Finché la CENAL non può assumere i compiti previsti dall’articolo 9 capoverso 3
 seconda frase se ne occupa MeteoSvizzera, ma al più tardi fino al 31 dicembre 2011.
+Art. 24a25
+
+Disposizioni transitorie della modifica del 15 febbraio 2017
+
+1 La Confederazione si assume i suoi costi derivanti dall’esercizio in parallelo della
+
+rete radio nazionale di sicurezza al massimo fino al 2025.
+2 Può
+
+prefinanziare ai Cantoni l’ammodernamento tecnico dei loro impianti di
+trasmissione acquistati dopo il 2012 a condizione che in questo modo si possa
+abbreviare l’esercizio in parallelo e tale soluzione risulti complessivamente più
+economica. I Cantoni restituiscono il prefinanziamento al più tardi entro la fine del
+2027.
 Art. 25
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2011.
 
-14
-15
+23
+24
+25
+
+12
 
 [RU 2003 5165, 2008 5747 all. n. 10]
 La mod. può essere consultata alla RU 2010 5179.
-
-9
-
-520.12
-
-10
-
-Protezione della popolazione e protezione civile
+Introdotto dal n. I dell’O del 15 feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 605).
