@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.04"
 title: "Règlement sur le régime intérieur de la prison et le statut des personnes incarcérées"
 lang: "fr"
-version: "2014-07-30"
-source: "https://www.lexfind.ch/tolv/170196/fr"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/170197/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30920"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ du 30 septembre 1985
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 74 à 92, 320 et 321 du code pénal suisse, du 21 décembre 1937;
 vu les articles 18, alinéa 1, 212, alinéa 3, 214, alinéa 1, 220 à 236, 439 et 440 du code de procédure pénale suisse, du 5 octobre 2007;
-vu l’article 1, alinéas 3 et 4, de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984;
+vu les articles 5, alinéa 2, lettre i, 6 alinéa 1, lettre f, et 29 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009; (12)
 vu les articles 2 à 4 du règlement sur le service de probation et d’insertion, du 7 janvier 2009,
 arrête :
 
@@ -40,24 +40,22 @@ a) des adolescents à la demande du Tribunal des mineurs; (7)
 b) des condamnés autres que les personnes mentionnées à l’alinéa 2, lettre a;
 c) des détenus à la demande de l’autorité d’un autre canton et avec l’accord du directeur.
 4 Demeurent réservées les dispositions sur l’exécution des arrêts répressifs, sur l’exécution des peines d’arrêts et d’emprisonnement par journées séparées et sous forme de semidétention.
-Art. 2 Mandat et ordre d’écrou
-Nul ne peut être incarcéré, s’il ne fait l’objet d’un mandat ou d’un ordre d’écrou délivré par un magistrat ou un fonctionnaire cantonal ou fédéral compétent.
-Art. 3 Registre d’écrou
-1 Le directeur de l’établissement (ci-après : directeur) tient à jour un registre d’écrou.
-2 Avant de confier la garde de la personne arrêtée au greffe de l’établissement, l’exécuteur du mandat ou de l’ordre d’écrou fait inscrire sur le registre d’écrou le mandat ou l’ordre dont
-il est porteur et y appose sa signature. Le fonctionnaire de la prison qui reçoit la personne arrêtée signe également.
-3 L’original ou une copie du mandat ou de l’ordre d’écrou est remis au greffe de l’établissement.
-4 La validité du mandat ou de l’ordre d’écrou court, selon les cas, dès sa délivrance ou dès l’arrivée du détenu à la prison.
-Art. 4 Libération
-1 A l’expiration de la validité du mandat ou de l’ordre d’écrou, le directeur a l’obligation de libérer le détenu, à moins que ce dernier ne soit retenu pour une autre cause.
-2 En dehors des cas prévus à l’alinéa 1, la libération d’un détenu ne peut avoir lieu que sur l’ordre écrit et signé du magistrat ou du fonctionnaire compétent.
+Art. 2 (12) Titre de détention
+Nul ne peut être incarcéré s'il ne fait l'objet d'une décision exécutoire émanant d'une autorité judiciaire ou administrative compétente.
+Art. 3 (12) Liste des détenus
+1 L’établissement tient à jour la liste des détenus sous forme électronique et en assure la conservation.
+2 Lors de l'entrée d'un détenu dans l'établissement, ainsi qu'au cours de son incarcération, le titre de détention doit se trouver en possession de l'établissement.
+3 L’établissement enregistre le titre de détention dans le dossier informatique du détenu.
+Art. 4 (12) Libération
+1 A l'expiration de la validité du titre de détention au sens de l'article 2, le directeur a l'obligation de libérer le détenu, à moins que ce dernier ne soit retenu pour une autre cause.
+2 En dehors des cas prévus à l'alinéa 1, la libération ne peut avoir lieu que sur ordre écrit et signé d'une autorité judiciaire ou administrative compétente.
 Art. 5 Accès aux différents quartiers
 1 L’accès du quartier des femmes est interdit aux hommes et celui des hommes interdit aux femmes.
 2 Sont réservés les besoins de la sécurité et les nécessités du service.
 Art. 6 Personnes étrangères à l’établissement
 1 Sous réserve des visites officielles et des cas prévus par le présent règlement, l'accès de la prison est interdit aux personnes qui lui sont étrangères. Le directeur général de l'office
 cantonal de la détention ou le directeur de la prison peuvent autoriser une personne en mesure de justifier d'un intérêt légitime à visiter l'établissement.(8)
-2 Les visites ont lieu sous la conduite d’un fonctionnaire de la prison désigné par le directeur. Aucun contact avec les détenus n’est permis.
+2 Les visites ont lieu sous la conduite d’un membre du personnel pénitentiaire désigné par le directeur. (12) Aucun contact avec les détenus n’est permis.
 Art. 7 Respect des règles en vigueur dans l’établissement
 1 Les personnes admises à pénétrer dans l’établissement, notamment les visiteurs et les avocats, justifient de leur identité.
 2 Elles se conforment au présent règlement, aux prescriptions en vigueur dans l’établissement, en particulier quant au comportement à l’égard des détenus, et aux ordres de la
@@ -67,17 +65,20 @@ Art. 8 Secret de fonction et secret professionnel
 2 Ils sont tenus au secret.
 Art. 9 Horaires
 Les horaires, notamment les jours et heures des services religieux, des visites, des repas, des promenades et exercices physiques sont fixés par la direction.
-Art. 10 Publicité des règles applicables
-1 Un exemplaire du présent règlement est affiché dans chaque secteur de la prison. (1)
-2 Les ordres de service, horaires, normes et barèmes sont également portés à la connaissance des détenus et des personnes intéressées de façon appropriée.
+Art. 10(12) Publicité des règles applicables
+Un exemplaire du présent règlement est affiché dans chaque secteur de la prison et remis à chaque personne détenue lors de son arrivée, dans une langue qu'elle comprend.
+Art. 10A(12) Rapport quotidien
+Un rapport sur les entrées, sorties et transferts des détenus est adressé chaque jour au département chargé de la sécurité (ci-après : département), au directeur général de l'office
+cantonal de la détention, au directeur du service de l'application des peines et mesures, au commandant de la police, au directeur général de l'office cantonal de la population et des
+migrations et au Ministère public.
 
 Titre II Régime normal de la détention
 Chapitre I Conditions d’incarcération
-Art. 11 Fouille
-Lors de son incarcération, le détenu est soumis à une fouille complète et prend une douche.
+Art. 11(12) Fouille et interrogatoire
+Lors de son incarcération, le détenu est soumis à un interrogatoire d'identité, ainsi qu’à une fouille complète, et doit prendre une douche.
 Art. 12 Inventaire
-1 Les espèces, valeurs, papiers et autres objets qui ne peuvent être laissés au détenu sont déposés au greffe de l’établissement qui en assure la garde. L’inventaire dressé est signé
-par le détenu qui, à sa demande, en reçoit une copie. (1)
+1 Les espèces, valeurs, papiers et autres objets qui ne peuvent être laissés au détenu sont déposés au greffe de l’établissement qui en assure la garde. L’inventaire est dressé dans
+les 24 heures dès réception du mandat d’arrêt et est signé par le détenu qui, à sa demande, en reçoit une copie.(12)
 2 L’établissement est responsable uniquement des objets et espèces déposés au greffe.
 Art. 13 Répartition des détenus
 1 Les détenus sont séparés en raison de leur sexe.
@@ -86,10 +87,10 @@ a) les prévenus;
 b) les condamnés;
 c) les adolescents.
 Art. 14 Classement
+
 1 La direction donne au personnel les ordres relatifs au classement des détenus. Demeurent réservées les instructions spéciales émanant de la direction générale de l'office cantonal
 de la détention ou de l'autorité judiciaire.(8)
 2 En règle générale et indépendamment des dispositions de l’article 13, le classement s’effectue d’après l’âge des détenus, la gravité et la nature des actes qui leur sont imputés.
-
 Art. 15 Locaux de détention
 1 Chaque cellule est équipée de manière à permettre une vie décente et conforme aux exigences de la salubrité.
 2 Le détenu est responsable du bon entretien de la cellule et de l’équipement mis à sa disposition.
@@ -99,8 +100,7 @@ peut être prélevée à cette fin sur son dépôt. Est réservé le droit de d�
 Chapitre II Hygiène et exercices physiques
 Art. 16 Hygiène personnelle
 Les détenus doivent être propres. Ils peuvent se doucher régulièrement.
-Art. 17 Coiffure
-Ils disposent des services d’un coiffeur.
+Art. 17(12)
 Art. 18 Promenade et exercices physiques
 1 En règle générale, les détenus bénéficient d’une heure de promenade par jour dans les cours réservées à cet usage.
 2 Dans les limites déterminées, ils peuvent se livrer à des exercices physiques.
@@ -161,9 +161,9 @@ Art. 32 Bibliothèque
 Art. 33 Journaux
 Sauf ordre contraire de l’autorité dont ils dépendent, les détenus peuvent s’abonner aux journaux et périodiques de leur choix ou les commander par l’intermédiaire du service d’achat
 de la prison.
+
 Art. 34 Radio et autres moyens audiovisuels
 Les détenus peuvent disposer des moyens audiovisuels autorisés par la direction.
-
 Art. 35 Animation
 La direction est responsable de l’animation et des loisirs.
 
@@ -176,13 +176,13 @@ lesquels ils sont constitués.(7)
 Chapitre IX Contacts avec l’extérieur
 Art. 37 Visites
 1 Les détenus ont droit à un parloir une fois par semaine; le nombre des visiteurs est limité à 2.
-2 Les visites ont lieu en présence d’un fonctionnaire de la prison; leur durée est d’une heure au maximum. (3)
+2 Les visites ont lieu en présence d’un membre du personnel pénitentiaire. Leur durée est d’une heure au maximum. (12)
 3 Les visiteurs doivent être munis d’une autorisation délivrée par l’autorité dont ils dépendent, soit, selon les cas, le Ministère public, le Tribunal des mineurs, le service de l’application
 des peines et mesures, l’autorité fédérale ou le directeur.(7)
 4 Dans les cas urgents ou exceptionnels, la direction peut autoriser des visites en dehors des jours et heures fixés, ainsi que des visites supplémentaires.
 Art. 38 Parloirs
-Les visites ont lieu aux parloirs et sont interdites en tout autre endroit. Pendant leur durée, elles sont contrôlées par un fonctionnaire de la prison qui ne doit en aucun cas s’absenter.
-Les autorisations sont conservées aux archives.
+Les visites ont lieu aux parloirs et sont interdites en tout autre endroit. Pendant leur durée, elles sont contrôlées par un membre du personnel pénitentiaire qui ne doit en aucun cas
+s’absenter.(12) Les autorisations sont conservées aux archives.
 Art. 39 Visites interdites
 1 Les visites sont interdites pour tous les prévenus au secret.
 2 Est réservé l’article 56, alinéa 2.
@@ -200,12 +200,12 @@ Art. 41 Marchandises
 2 Les colis doivent être remis ou adressés à l’établissement avec l’indication de l’expéditeur, sous peine d’être refusés.
 
 Chapitre X Discipline et sanctions
-Art. 42(8) Devoir général
-Les détenus doivent observer les dispositions du présent règlement, les instructions du directeur général de l'office cantonal de la détention, les ordres du directeur et des
-fonctionnaires de la prison.
+Art. 42(12) Devoir général
+Les détenus doivent observer les dispositions du présent règlement, les instructions du directeur général de l'office cantonal de la détention, ainsi que les ordres du directeur et du
+personnel pénitentiaire.
 Art. 43(6)
-Art. 44 Attitude des détenus
-En toute circonstance, les détenus doivent observer une attitude correcte à l’égard du personnel de la prison, des autres personnes incarcérées et des tiers.
+Art. 44(12) Attitude des détenus
+En toute circonstance, les détenus doivent observer une attitude correcte à l’égard du personnel pénitentiaire, des autres personnes incarcérées et des tiers.
 Art. 45 Actes prohibés
 Il est interdit aux détenus notamment :
 a) de faire du bruit;
@@ -218,32 +218,36 @@ g) de sortir des locaux de travail des outils, des ustensiles, des matériaux ou
 h) d’une façon générale, de troubler l’ordre et la tranquillité de l’établissement.
 Art. 46 Fouilles et inspection
 En tout temps, la direction peut ordonner des fouilles corporelles et une inspection des locaux.
-Art. 47 Sanctions
+Art. 47(12) Sanctions
 1 Si un détenu enfreint le présent règlement, une sanction proportionnée à sa faute, ainsi qu’à la nature et à la gravité de l’infraction, lui est infligée.
 2 Avant le prononcé de la sanction, le détenu doit être informé des faits qui lui sont reprochés et être entendu.
-3 Le directeur est compétent pour prononcer les sanctions suivantes :
+3 Le directeur ou, en son absence, son suppléant sont compétents pour prononcer les sanctions suivantes :
 a) suppression de visite pour 15 jours au plus;
 b) suppression des promenades collectives;
-c) suppression d’achat pour 15 jours au plus;
-d) suppression de l’usage des moyens audiovisuels pour 15 jours au plus;
-e) privation de travail;
-f) placement en cellule forte pour 10 jours au plus. (11)
-4 Les sanctions prévues à l’alinéa 3, lettres a à f, peuvent être cumulées. (4)
-5 Le directeur peut déléguer la compétence de prononcer les sanctions prévues à l'alinéa 3 à d'autres fonctionnaires gradés de la prison jusqu'au grade de sous-chef. Les modalités de
-la délégation sont prévues dans un ordre de service.(11)
-6 Le placement d'un détenu en cellule forte pour une durée supérieure à 5 jours est impérativement prononcé par le directeur ou, en son absence, par le directeur adjoint. (11)
-7 L'article 15 de la loi sur la procédure administrative, du 12 septembre 1985, est réservé s'agissant des cas de récusation lors du prononcé de sanctions. Les modalités de récusation
-sont prévues dans un ordre de service. (11)
-8 Le détenu placé en cellule forte peut en tout temps faire appel au service médical. (11)
-9 La direction tient un registre des placements en cellule forte, lequel doit être consultable en tout temps par la direction générale de l'office cantonal de la détention. (11)
-10 Demeure réservée l'application des lois pénales en cas de crime, délit ou contravention. (11)
+c) suppression des activités sportives;
+d) suppression d’achat pour 15 jours au plus;
+e) suppression de l’usage des moyens audiovisuels pour 15 jours au plus;
+f) privation de travail;
+g) placement en cellule forte pour 10 jours au plus.
+4 Les sanctions prévues à l’alinéa 3, lettres a à g, peuvent être cumulées.
+5 L'exécution de la sanction peut être prononcée avec sursis ou un sursis partiel de 6 mois au maximum.
+6 Le sursis à l'exécution peut être révoqué lorsque la personne détenue fait l'objet d'une nouvelle sanction durant le délai d'épreuve.
+7 Le directeur peut déléguer la compétence de prononcer les sanctions prévues à l'alinéa 3 à d'autres membres du personnel gradé. Les modalités de la délégation sont prévues dans
+un ordre de service.
+8 Le placement d'une personne détenue en cellule forte pour une durée supérieure à 5 jours est impérativement prononcé par le directeur ou, en son absence, par son suppléant ou un
+membre du conseil de direction chargé de la permanence.
+9 Lorsqu'il existe un cas de récusation au sens de l'article 15 de la loi sur la procédure administrative, du 12 septembre 1985, la sanction est prononcée par l'autorité hiérarchique du
+collaborateur concerné.
+10 Le détenu placé en cellule forte peut en tout temps faire appel au service médical.
+11 La direction tient un registre des sanctions, lequel doit être consultable en tout temps par la direction générale de l'office cantonal de la détention.
+12 Demeure réservée l'application des lois pénales en cas de crime, délit ou contravention.
 
 Titre III Règles particulières
+
 Chapitre I Prévenus
 Art. 48(7) Isolement
 Tant que le prévenu n’a pas été entendu par le Ministère public, et sauf ordre contraire de ce dernier, il reste isolé en cellule.
 Art. 49(7) Régime normal
-
 Après avoir été entendu par le Ministère public, et sauf ordre contraire de ce dernier, le prévenu est soumis au régime normal de la détention.
 Art. 50(1) Sécurité renforcée
 1 Le procureur général, le directeur général de l'office cantonal de la détention et le directeur de la prison sont compétents pour interdire la détention en commun si elle présente des
@@ -252,8 +256,9 @@ inconvénients ou des risques, notamment pour ce qui concerne la sauvegarde de l
 Art. 51 Travail et rémunération
 1 Sauf ordre contraire de l’autorité compétente, le prévenu peut, sur demande, être affecté à un travail dans les ateliers ou les services généraux de l’établissement ou en cellule, sous
 réserve des possibilités existantes.
-2 Le produit de son travail est acquis à l’Etat. Toutefois, la direction de la prison verse au prévenu un pécule. Ce pécule est inscrit sur le compte du prévenu. Le montant du pécule et
-son utilisation sont régis par les directives adoptées par la Conférence des autorités cantonales compétentes en matière pénitentiaire, applicables par analogie.(2)
+2 Le produit de son travail est acquis à l’Etat. Toutefois, la direction de la prison verse au prévenu une rémunération, dont le montant et l’utilisation sont régis par les directives adoptées
+par la Conférence des autorités cantonales compétentes en matière pénitentiaire, applicables par analogie, à l'exception des dispositions relatives à la répartition de la rémunération en
+3 parts.(12)
 Art. 51A(5)
 De 18 heures à 7 heures, les violons du Palais de Justice sont une annexe de la prison de Champ-Dollon, sous le régime de la détention préventive.
 
@@ -283,20 +288,43 @@ Art. 56 Effet
 
 Titre IV Droit de plainte et recours
 Art. 57 Appel d’urgence
-1 En cas d’urgence, le détenu peut, de jour ou de nuit, appeler les fonctionnaires préposés à la surveillance, en utilisant l’appel électrique placé dans chaque cellule.
+1 En cas d’urgence, le détenu peut, de jour ou de nuit, appeler les membres du personnel pénitentiaire préposés à la surveillance, en utilisant l’appel électrique placé dans chaque
+cellule.(12)
 2 Tout abus est sanctionné.
 Art. 58 Requêtes
 1 Lorsqu’un détenu a une requête ou une remarque à formuler, il s’adresse au personnel.
 2 Si un différend subsiste, la direction en est saisie.
-Art. 59(8) Pétitions, plaintes et dénonciations
-En tout temps, le détenu peut adresser sous pli fermé une pétition, une plainte ou une dénonciation au directeur général de l'office cantonal de la détention, au directeur de la prison, au
-magistrat dont il dépend, au Ministère public, au chef du département ou à la commission des visiteurs officiels du Grand Conseil.
-Art. 60(8) Recours
-Un recours peut être formé auprès de la chambre administrative de la Cour de justice contre toute sanction prononcée par le directeur général de l'office cantonal de la détention ou le
-directeur de la prison.
+Art. 59(12) Dénonciation et pétition
+En général
+
+1 En tout temps, la personne détenue peut adresser, sous pli fermé, une dénonciation ou une pétition au directeur de la prison, à l'autorité de placement, au directeur général de l'office
+cantonal de la détention, ou encore au chef du département. L'autorité saisie est compétente pour connaître de la dénonciation ou de la plainte, sous réserve des alinéas 3 et 4 du
+présent article.
+2 Est réservée la possibilité de s'adresser à la commission des visiteurs officiels du Grand Conseil, aux instances de surveillance médicales, aux autorités judiciaires ou à toute autre
+autorité.
+Contre le personnel
+
+3 Le directeur de la prison est compétent pour connaître d'une dénonciation ou d'une pétition à l'encontre du personnel affecté à la prison.
+Contre le directeur de la prison
+
+4 Le directeur général de l'office cantonal de la détention est compétent pour connaître d'une dénonciation ou d'une pétition à l'encontre du directeur de la prison. A réception de la
+dénonciation ou de la pétition, le directeur de la prison a 20 jours pour formuler ses observations et produire toute pièce en rapport avec les faits dénoncés.
+Procédure de traitement
+
+5 L'autorité compétente établit les faits dans la mesure du nécessaire.
+6 L'autorité compétente peut refuser d'ouvrir une enquête si la dénonciation ou la pétition est manifestement mal fondée, notamment si elle se borne à critiquer des mesures
+d'organisation internes dictées par des impératifs organisationnels ou sécuritaires, ou si elle est abusive. L’autorité compétente informe le dénonciateur ou les pétitionnaires de son
+refus.
+7 Le dénonciateur et les pétitionnaires n'ont pas la qualité de partie à la procédure. Néanmoins, ils sont informés par écrit des suites données à la dénonciation ou à la pétition.
+Art. 60(12) Recours
+1 Un recours peut être formé auprès de la chambre administrative de la Cour de justice contre toute décision prise par le directeur général de l'office cantonal de la détention, le
+directeur de la prison ou leur suppléant délégué.
+2 Toutefois, le recours est formé auprès de la chambre pénale de recours de la Cour de justice dans les cas prévus par l'article 30 de la loi d'application du code pénal suisse et
+d'autres lois fédérales en matière pénale, du 27 août 2009.
 
 Titre V Grâce et libération conditionnelle
 Art. 61 Recours en grâce
+
 1 Si le condamné veut recourir en grâce, il en informe la direction ou le service de l’application des peines et mesures qui lui donne tous les renseignements utiles.
 2 Le directeur transmet sans retard le recours en grâce au président du Grand Conseil.
 Art. 62 Libération conditionnelle
@@ -306,9 +334,7 @@ s’entretient avec chaque condamné et prépare le dossier nécessaire à l’e
 3 Le directeur est tenu de signaler au chef du département tout cas qui n’aurait pas été examiné dans le délai prescrit par le code pénal suisse.
 
 Titre VI Dispositions finales et transitoires
-Art. 63(8) Instructions complémentaires
-Le directeur général de l'office cantonal de la détention et le directeur de la prison édictent, sur la base du présent règlement, les instructions complémentaires nécessaires. Les ordres
-de service du directeur de la prison sont transmis au directeur de l'office cantonal de la détention.
+Art. 63(12)
 Art. 64 Clause abrogatoire
 Le règlement sur le régime intérieur de la prison de Champ-Dollon, du 28 novembre 1977, est abrogé.
 Art. 65 Entrée en vigueur
@@ -356,6 +382,10 @@ Entrée en vigueur
 26.03.2014
 30.07.2014
 
+22.02.2017
+
+01.03.2017
+
 Modifications :
 1. n.t. : 8/1, 10/1, 12/1, 26/4, 28, 30/2, 50, 52;
 a. : 27/2
@@ -370,3 +400,6 @@ a. : 27/2
 10. n.t. : 30/2
 11. n. : 47/8, 47/9, 47/10;
 n.t. : 47/3f, 47/5, 47/6, 47/7
+12. n. : 10A
+n.t. : 3°cons., 2, 3, 4, 6/2 phr. 1, 10, 11, 12/1 phr. 2, 37/2, 38 phr. 2, 42, 44, 47, 51/2, 57/1, 59, 60;
+a. : 17, 63
