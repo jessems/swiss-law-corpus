@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/169805/fr"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/169806/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -201,7 +201,7 @@ c) l'office cantonal de la détention, auquel est rattaché le service des mesur
 5° l'établissement fermé de La Brenaz, (9)
 6° l'établissement fermé de Favra, (9)
 7° l'établissement fermé de Curabilis, (9)
-8° l'établissement de Villars, (2)
+8° l'établissement ouvert avec section fermée de Villars, (17)
 9° l'établissement ouvert Le Vallon, (2)
 10° l'établissement ouvert de Montfleury, (2)
 11° le centre éducatif de détention et d'observation de la Clairière, (2)
@@ -447,6 +447,10 @@ Entrée en vigueur
 
 01.01.2017
 
+22.02.2017
+
+01.03.2017
+
 Modifications :
 1. n.t. : 7/1e 1°;
 a. : 7/1e 5° (d. : 7/1e 6° >> 7/1e 5°)
@@ -475,3 +479,4 @@ a. : 4/1g (d. : 4/1h-l >> 4/1g-k)
 16. n. : 5/1c 12°, 5/1g;
 n.t. : 5/1c phr. 1, 5/1f 3°;
 a. : 5/1a 8°, 5/1f 4° ( d. : 5/1f 5° >> 5/1f 4°)
+17. n.t. : 5/1c 8°
