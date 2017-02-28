@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/52384/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/52387/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9855"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gebühren an kantonalen Schulen, privaten
 Berufsfachschulen und den Hochschulen des
 Kantons Luzern
 (Schulgeldverordnung)
-vom 3. März 2015 (Stand 1. August 2016)
+vom 3. März 2015 (Stand 1. März 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993 1, auf die
@@ -256,7 +256,7 @@ Den übrigen Studierenden wird nebst dem allgemeinen Schulgeld eine Gebühr aufe
 § 4
 
 Fachmittelschulen, Wirtschaftsmittelschulen, Gesundheitsmittelschule,
-Fachklasse Grafik
+Fachklasse Grafik, Informatikmittelschule *
 1
 Es werden folgende Aufnahmegebühren erhoben:
 a.
@@ -691,6 +691,7 @@ Element
 Erlass
 § 2 Abs. 3, a.bis
 § 2 Abs. 3, c.bis
+§4
 § 4 Abs. 2
 § 5 Abs. 1
 § 6 Abs. 1
@@ -721,6 +722,7 @@ Beschlussdatum
 03.03.2015
 12.05.2015
 31.05.2016
+14.02.2017
 31.05.2016
 31.05.2016
 31.05.2016
@@ -751,6 +753,7 @@ Inkrafttreten
 01.07.2015
 01.08.2015
 01.08.2016
+01.03.2017
 01.08.2016
 01.08.2016
 01.08.2016
@@ -781,6 +784,7 @@ Inkrafttreten
 Erstfassung
 eingefügt
 eingefügt
+Titel geändert
 geändert
 aufgehoben
 geändert
@@ -811,6 +815,7 @@ Fundstelle G
 G 2015 94
 G 2015 204
 G 2016 90
+G 2017-041
 G 2016 90
 G 2016 90
 G 2016 90
@@ -871,6 +876,7 @@ Beschlussdatum
 31.05.2016
 31.05.2016
 31.05.2016
+14.02.2017
 
 Inkrafttreten
 01.07.2015
@@ -901,6 +907,7 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+01.03.2017
 
 Element
 Erlass
@@ -931,6 +938,7 @@ Erlass
 § 6 Abs. 5
 § 6 Abs. 6
 § 16 Abs. 1
+§4
 
 Änderung
 Erstfassung
@@ -961,6 +969,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+Titel geändert
 
 Fundstelle G
 G 2015 94
@@ -991,3 +1000,4 @@ G 2016 90
 G 2016 90
 G 2016 90
 G 2016 90
+G 2017-041
