@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2014-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/432/versions/2518/show_as_json"
+version: "2017-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/432/versions/2976/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10095"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über die Berufsbildung und die Weiterbildung
 
-vom 06.06.2006 (Stand 01.09.2014)
+vom 06.06.2006 (Stand 01.03.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -275,9 +275,15 @@ beschliesst:
 
 <sup>2</sup> Die Ausbildung an der Fachklasse Grafik dauert vier Jahre. Die praktische Ausbildung wird in einer Lehrwerkstätte absolviert.
 
+###### § 26c<sup>bis</sup> \* Informatikmittelschule
+
+<sup>1</sup> Die Ausbildung an der Informatikmittelschule führt zum eidgenössischen Fähigkeitszeugnis Informatikerin / Informatiker, Fachrichtung Applikationsentwicklung, mit integrierter Berufsmaturität. Die Dienststelle Berufs- und Weiterbildung kann in Ausnahmefällen den Abschluss ohne Berufsmaturität bewilligen.
+
+<sup>2</sup> Die Ausbildung an der Informatikmittelschule dauert vier Jahre. Während des vierten Ausbildungsjahres wird als Voraussetzung für die Zulassung zum Qualifikationsverfahren ein zwölfmonatiges Praktikum absolviert.
+
 ###### § 26d \* Lehrpläne und Wochenstundentafeln
 
-<sup>1</sup> An Wirtschaftsmittelschulen, an der Gesundheitsmittelschule sowie in der Fachklasse Grafik richten sich die Lehrpläne und Wochenstundentafeln nach den Vorgaben des Bundes. Über zusätzliche Fächerangebote entscheidet auf Antrag der Schule die Dienststelle Berufs- und Weiterbildung.
+<sup>1</sup> An Wirtschaftsmittelschulen, an der Gesundheitsmittelschule, an der Informatikmittelschule sowie in der Fachklasse Grafik richten sich die Lehrpläne und Wochenstundentafeln nach den Vorgaben des Bundes. Über zusätzliche Fächerangebote entscheidet auf Antrag der Schule die Dienststelle Berufs- und Weiterbildung. \*
 
 ###### § 27 \* Fachmittelschulen
 
@@ -830,7 +836,9 @@ G 2006 116
 | § 26a | 13.11.2012 | 01.08.2010 | geändert | G 2012 272 |
 | § 26b | 13.11.2012 | 01.08.2010 | geändert | G 2012 272 |
 | § 26c | 13.11.2012 | 01.08.2010 | geändert | G 2012 272 |
+| § 26c<sup>bis</sup> | 14.02.2017 | 01.03.2017 | eingefügt | G 2017-041 |
 | § 26d | 13.11.2012 | 01.08.2010 | eingefügt | G 2012 272 |
+| § 26d Abs. 1 | 14.02.2017 | 01.03.2017 | geändert | G 2017-041 |
 | § 27 | 13.11.2012 | 01.08.2010 | geändert | G 2012 272 |
 | § 28 | 13.11.2012 | 01.08.2010 | geändert | G 2012 272 |
 | § 29 | 13.11.2012 | 01.08.2010 | geändert | G 2012 272 |
@@ -936,6 +944,8 @@ G 2006 116
 | 05.07.2013 | 01.08.2013 | § 38 Abs. 1 | geändert | G 2013 305 |
 | 05.07.2013 | 01.01.2014 | § 71 | geändert | G 2013 305 |
 | 02.09.2014 | 01.09.2014 | § 52 Abs. 2 | aufgehoben | G 2014 347 |
+| 14.02.2017 | 01.03.2017 | § 26c<sup>bis</sup> | eingefügt | G 2017-041 |
+| 14.02.2017 | 01.03.2017 | § 26d Abs. 1 | geändert | G 2017-041 |
 
 [^1]: SRL Nr. 430
 [^2]: SR 412.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
