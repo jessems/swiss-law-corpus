@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 2 20"
 title: "Loi générale relative à la garantie de l'Etat pour les institutions de prévoyance publiques cantonales"
 lang: "fr"
-version: "2013-03-23"
-source: "https://www.lexfind.ch/tolv/178549/fr"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/178550/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31716"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ décrète ce qui suit :
 Art. 1 (1) Champ d’application
 1 Sont des institutions de prévoyance publiques cantonales garanties au sens de la présente loi :
 a) la Caisse de prévoyance de l'Etat de Genève;
-b) la Caisse de prévoyance des fonctionnaires de police et de la prison (CP);
+b) la Caisse de prévoyance des fonctionnaires de police et des établissements pénitentiaires; (2)
 c) la Fondation de prévoyance en faveur du personnel des transports publics genevois (FTPG).
 Art. 2 (1) Garantie
 1 En application du droit fédéral, l'Etat de Genève garantit aux institutions de prévoyance publiques cantonales au bénéfice d'une dérogation de l'autorité de surveillance pour déroger
@@ -71,8 +71,11 @@ Entrée en vigueur
 01.01.2006
 
 14.09.2012
+03.11.2016
 
 23.03.2013
+01.03.2017
 
 Modifications :
 1. n. : (d. : 3 >> 5) 3, 4 ; n.t. : 1, 2
+2. n.t. : 1/1b
