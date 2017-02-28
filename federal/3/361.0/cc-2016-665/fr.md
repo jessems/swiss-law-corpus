@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/665"
 title: "Ordonnance du 26 octobre 2016 sur le système de recherches informatisées de police (Ordonnance RIPOL)"
 lang: "fr"
-version: "2016-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20161201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-665-20161201-fr-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20170301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-665-20170301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur le système de recherches informatisées de police
 361.0
 
 (Ordonnance RIPOL)
-du 26 octobre 2016 (Etat le 1er décembre 2016)
+du 26 octobre 2016 (Etat le 1er mars 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 15 et 19 de la loi fédérale du 13 juin 2008 sur les systèmes d’information
@@ -245,20 +245,18 @@ l.
 
 l’organe fédéral chargé de l’exécution du service civil, en ce qui concerne
 les signalements de personnes, aux fins énoncées à l’art. 15, al. 1, let. a,
-LSIP.
+LSIP;
 
+m.4 les autorités chargées de l’exécution des expulsions pénales aux fins énoncées à l’art. 15, al. 1, let. d, LSIP.
 2 Dans le cadre de leurs tâches légales, les autorités suivantes qui participent au
 
 RIPOL peuvent également introduire directement des signalements dans le système:
-a.
-
 3
+4
 
-fedpol, à des fins de lutte contre le crime organisé, dans le cadre des mesures
-d’éloignement concernant les étrangers qui menacent la sécurité intérieure
-ou extérieure de la Suisse et, sur demande d’une autorité étrangère, fédérale
-ou cantonale, aux fins énoncées à l’art. 15, al. 1, LSIP;
 RS 0.211.230.02
+Introduite par le ch. I 11 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion
+pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
 
 3
 
@@ -266,13 +264,24 @@ RS 0.211.230.02
 
 Coordination et prestation de service de la police
 
+a.
+
+fedpol, à des fins de lutte contre le crime organisé, dans le cadre des mesures
+d’éloignement concernant les étrangers qui menacent la sécurité intérieure
+ou extérieure de la Suisse et, sur demande d’une autorité étrangère, fédérale
+ou cantonale, aux fins énoncées à l’art. 15, al. 1, LSIP;
+
 b.
 
 les autorités cantonales de police conformément à l’art. 15, al. 1, LSIP;
 
 c.
 
-les offices de la circulation routière pour les plaques d’immatriculation.
+les offices de la circulation routière pour les plaques d’immatriculation;
+
+d.5
+
+les autorités chargées de l’exécution des expulsions pénales, aux fins énoncées à l’art. 15, al. 1, let. d, LSIP.
 
 Art. 5
 
@@ -292,9 +301,10 @@ Autorités bénéficiant de droits d’accès
 
 1 Dans l’accomplissement de leurs tâches légales, les autorités suivantes peuvent
 
-consulter des données directement:
+consulter des données directement en ligne:6
 
-4
+5
+6
 
 4
 
@@ -330,6 +340,15 @@ f.
 les offices de la circulation routière, en ce qui concerne les véhicules et les
 documents d’identité;
 
+Introduite par le ch. I 11 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion
+pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+Nouvelle teneur selon le ch. I 11 de l’O du 1er fév. 2017 sur la mise en oeuvre de
+l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+
+O RIPOL
+
+361.0
+
 g.
 
 le Secrétariat général d’Interpol et les bureaux nationaux d’Interpol, en ce
@@ -338,18 +357,12 @@ qui concerne les signalements de véhicules, d’objets et de documents d’iden
 h.
 
 les autorités fédérales qui effectuent les contrôles de sécurité relatifs aux
-personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure4, en ce qui concerne les signalements de personnes et de documents d’identité;
-
-RS 120
-
-361.0
-
-O RIPOL
+personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure7, en ce qui concerne les signalements de personnes et de documents d’identité;
 
 i.
 
 les autorités d’établissement selon la loi du 22 juin 2001 sur les documents
-d’identité5, en ce qui concerne les signalements de personnes et de documents d’identité afin de déterminer d’éventuels motifs de refus;
+d’identité8, en ce qui concerne les signalements de personnes et de documents d’identité afin de déterminer d’éventuels motifs de refus;
 
 j.
 
@@ -385,12 +398,32 @@ la Direction consulaire, en ce qui concerne les signalements de personnes;
 
 q.
 
-Swissmedic, Division pénale, en ce qui concerne les signalements de personnes et de documents d’identité.
+Swissmedic, Division pénale, en ce qui concerne les signalements de personnes et de documents d’identité;
+
+r.9
+
+les autorités chargées de l’exécution des expulsions pénales: en ce qui concerne les signalements de personnes.
 
 2 Si l’autorité procédant à une interrogation obtient un résultat positif, elle obtient
 
 toutes les informations qui sont en rapport avec la personne ou les infractions non
 élucidées.
+
+7
+8
+9
+
+RS 120
+RS 143.1
+Introduite par le ch. I 11 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion
+pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+
+5
+
+361.0
+
+Coordination et prestation de service de la police
+
 Art. 7
 
 Structure et accès aux données
@@ -404,8 +437,6 @@ Art. 8
 Mises en garde et indicateurs
 
 1 Les mises en garde suivantes sont applicables à tous les signalements:
-
-5
 
 a.
 
@@ -430,14 +461,6 @@ d.
 N
 
 pour substance dangereuse;
-
-RS 143.1
-
-5
-
-361.0
-
-Coordination et prestation de service de la police
 
 e.
 
@@ -482,6 +505,8 @@ k.
 pour prudence.
 
 2 Les indicateurs suivants sont applicables à tous les signalements:
+
+6
 
 a.
 
@@ -545,6 +570,10 @@ D
 
 pour téléphoner immédiatement au bureau SIRENE
 
+361.0
+
+O RIPOL
+
 Section 4
 
 Communication des données
@@ -558,8 +587,6 @@ Communication des données figurant dans le RIPOL
 suisse des signalements de personnes» ainsi que le «Bulletin des avis de recherches
 RIPOL».
 2 Ces données peuvent être remises aux autorités suivantes en vue de l’accomplissement de leurs tâches légales au sens de l’art. 15 LSIP, ou de l’exécution d’obligations internationales:
-
-6
 
 a.
 
@@ -582,10 +609,6 @@ e.
 
 les bureaux nationaux d’Interpol.
 
-361.0
-
-O RIPOL
-
 3 Fedpol, la Direction générale des douanes et les autorités cantonales de police
 
 peuvent, dans les cas d’espèce, communiquer par écrit ou oralement des données
@@ -595,11 +618,11 @@ celles-ci en ont besoin pour accomplir leurs tâches légales.
 
 rant dans le RIPOL à l’Office européen de police (Europol) dans le cadre de la
 coopération en matière de lutte contre la criminalité internationale dans les domaines
-de la criminalité visés à l’art. 3 de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police6.
+de la criminalité visés à l’art. 3 de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police10.
 5 La communication de données doit être assortie d’une remarque précisant que les
 
 renseignements doivent être traités de manière interne conformément à l’ordonnance
-du 4 juillet 2007 concernant la protection des informations de la Confédération7 et
+du 4 juillet 2007 concernant la protection des informations de la Confédération11 et
 qu’ils ne peuvent être transmis à d’autres intéressés.
 Art. 10
 
@@ -614,14 +637,24 @@ forme électronique ou papier.
 
 un extrait de la catégorie de véhicules à contrôler avec les plaques d’immatriculation
 dont le signalement figure dans le RIPOL.
+
+10
+11
+
+RS 0.362.2
+RS 510.411
+
+7
+
+361.0
+
+Coordination et prestation de service de la police
+
 Art. 11
 
 Interfaces entre le RIPOL et d’autres systèmes d’information
 
 1 Le RIPOL permet de consulter des données des systèmes d’information suivants:
-
-6
-7
 
 a.
 
@@ -659,15 +692,6 @@ le système électronique d’information HOOGAN (HOOGAN);
 i.
 
 le registre informatisé de l’état civil (Infostar).
-
-RS 0.362.2
-RS 510.411
-
-7
-
-361.0
-
-Coordination et prestation de service de la police
 
 2 Le RIPOL peut au surplus échanger électroniquement des données avec les sys-
 
@@ -721,6 +745,12 @@ Signalements
 Fedpol règle dans son règlement de traitement les sortes de signalements ainsi que
 leur vérification et leur mode de diffusion.
 
+8
+
+361.0
+
+O RIPOL
+
 Section 5
 
 Protection des données et sécurité informatique
@@ -732,7 +762,7 @@ Droits des personnes concernées
 1 Les droits des personnes concernées, notamment le droit à la consultation, à la
 
 rectification et à la suppression de données, sont régis par les dispositions de la loi
-fédérale du 19 juin 1992 sur la protection des données8.
+fédérale du 19 juin 1992 sur la protection des données12.
 2 Pour faire valoir ses droits, la personne concernée doit justifier de son identité et
 
 présenter une demande écrite à fedpol ou à une autorité cantonale de police. Si la
@@ -742,17 +772,6 @@ concernée.
 3 Les autorités de la Confédération et des cantons statuent après avoir consulté
 
 l’autorité qui a inscrit ou fait inscrire les données et notifient leur décision en indiquant les voies de recours. Elles informent fedpol de leur décision.
-
-8
-
-8
-
-RS 235.1
-
-361.0
-
-O RIPOL
-
 Art. 14
 
 Sécurité informatique
@@ -763,10 +782,10 @@ tâches consulaires ainsi qu’aux bureaux nationaux d’Interpol se fait sous f
 chiffrée.
 2 La sécurité des données est garantie par l’ordonnance du 14 juin 1993 relative à la
 
-loi fédérale sur la protection des données9, l’ordonnance du 9 décembre 2011 sur
-l’informatique et la télécommunication dans l’administration fédérale10 et par les
+loi fédérale sur la protection des données13, l’ordonnance du 9 décembre 2011 sur
+l’informatique et la télécommunication dans l’administration fédérale14 et par les
 Directives du Conseil fédéral du 1er juillet 2015 concernant la sécurité informatique
-dans l’administration fédérale11.
+dans l’administration fédérale15.
 3 Les autorités concernées adoptent, dans leur domaine, les mesures organisation-
 
 nelles et techniques qui s’imposent conformément aux dispositions légales sur la
@@ -785,7 +804,23 @@ permanence l’objet d’un procès-verbal. Celui-ci doit être conservé pendan
 2 Les consultations relatives aux personnes et aux lésés font en permanence l’objet
 
 d’un procès-verbal et sont conservées durant une année.
+
+12
+13
+14
+15
+
+RS 235.1
+RS 235.11
+RS 172.010.58
+FF 2015 5313
+
+9
+
+361.0
 Art. 16
+
+Coordination et prestation de service de la police
 
 Durée de conservation
 
@@ -793,10 +828,6 @@ Durée de conservation
 
 sont révoquées et automatiquement radiées du RIPOL après trois mois.
 2 Les dispositions suivantes s’appliquent aux signalements de personnes:
-
-9
-10
-11
 
 a.
 
@@ -814,16 +845,6 @@ c.
 
 les données relatives aux avis de disparition sont conservées jusqu’à l’expiration de leur validité, mais au plus tard jusqu’au 100e anniversaire de la
 personne disparue;
-
-RS 235.11
-RS 172.010.58
-FF 2015 5313
-
-9
-
-361.0
-
-Coordination et prestation de service de la police
 
 d.
 
@@ -858,6 +879,12 @@ encore un mois avant d’être automatiquement radiées du RIPOL.
 
 demeurent dans le système si elles ne sont pas révoquées au moment où la prescription est atteinte.
 
+10
+
+361.0
+
+O RIPOL
+
 Section 6
 
 Statistiques et planification
@@ -882,12 +909,6 @@ Communication de données pour l’établissement de statistiques
 Fedpol tient à la disposition de l’Office fédéral de la statistique, après les avoir
 rendues anonymes, les données du RIPOL dont cet office a besoin pour accomplir
 ses tâches.
-
-10
-
-361.0
-
-O RIPOL
 
 Section 7
 
@@ -925,7 +946,7 @@ La présente ordonnance entre en vigueur le 1er décembre 2016.
 
 Coordination et prestation de service de la police
 
-Annexe 1
+Annexe 116
 (art. 7)
 
 Autorisation de traiter ou visualiser les données enregistrées dans le RIPOL
@@ -941,16 +962,22 @@ Office fédéral de la justice
 SEM
 SR
 
-Secrétariat d’Etat aux migrations
+Secrétariat d’État aux migrations
 Service des recours du DFJP
 
 AFD Cgfr
 
-Administration fédérale des douanes: Office central antifraude douanière et Cgfr
+Administration fédérale des douanes: Office central antifraude
+douanière et Cgfr
 Administration fédérale des douanes à l’exception de l’Office central
 antifraude douanière et Cgfr
 Office central d’encaissement de l’Administration des finances
 Commission fédérale des maisons de jeu
+Autorités de la justice militaire
+Département fédéral de la défense, de la protection de la population
+et des sports, Service de renseignement de la Confédération
+Service contrôles de sécurité relatifs aux personnes
+Organe d’exécution du service civil
 
 AFD civ
 OCE
@@ -960,13 +987,9 @@ SRC
 SCSP
 OESC
 
-12
+16
 
-Autorités de la justice militaire
-Département fédéral de la défense, de la protection de la population et
-des sports, Service de renseignement de la Confédération
-Service contrôles de sécurité relatifs aux personnes
-Organe d’exécution du service civil
+12
 
 SM
 POCA
@@ -979,35 +1002,103 @@ matière d’étrangers et Autorités liechtensteinoises compétentes
 en matière d’étrangers
 OCR
 offices de la circulation routière
-SECO/OCT Secrétariat d’Etat aux migrations, offices cantonaux et communaux du travail
+SECO/OCT Secrétariat d’État aux migrations, offices cantonaux et
+communaux du travail
 PMCR
 polices communales, municipales et régionales
+
+AEE
+
+Autorités chargées de l’exécution des expulsions pénales
+
 EPM
-
-autorités chargées de l’exécution des peines et mesures
-
 DFAE
 IP
 SéMi
-AEDI
 
+autorités chargées de l’exécution des peines et mesures
 Département fédéral des affaires étrangères
 Service d’Interpol et Secrétariat général
 Sécurité militaire
+
+AEDI
+
 Autorités d’établissement des documents d’identités
 
-361.0
+Nouvelle teneur selon le ch. I 11 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
 
-SCSP
+AEDI
 
-OESC
-
-SM
-
-EPM
+IP
 
 DFAE
 
+EPM
+
+AEE
+
+PMCR
+
+SECO/OCT
+
+OCR
+
+MIGRA
+
+POCA
+
+SM
+
+OESC
+
+SCSP
+
+SRC
+
+JM
+
+CFMJ
+
+OCE
+
+AFD civ
+
+AFD Cgfr
+
+SR
+
+SEM
+
+OFJ
+
+MPC
+
+OFP
+
+SéMi
+
+361.0
+
+O RIPOL
+
+1. Banque de données concernant des personnes
+a. Schéma de données de personnes:
+Provenance des données, données de:
+
+M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 A
 
 A
@@ -1018,25 +1109,39 @@ A
 
 A M A
 
+A M M A
+
+A
+
+A
+
+Alarme:
+
+M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 A M A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A M A
-
-A M A
+A M M A
 
 A
 
@@ -1068,13 +1173,14 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
 A
 
-Date de naissance, pays de naissance, lieu de naissance:
+Date de naissance, pays de naissance, lieu de
+naissance:
 
 M A
 
@@ -1100,7 +1206,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1132,14 +1238,14 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
 A
 
-Nom du père, prénom du père, nom de la mère, prénom
-de la mère:
+Nom du père, prénom du père, nom de la mère,
+prénom de la mère:
 
 M A
 
@@ -1165,13 +1271,13 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
 A
 
-Etat civil:
+État civil:
 
 M A
 
@@ -1197,7 +1303,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1229,7 +1335,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1261,7 +1367,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1293,39 +1399,37 @@ A
 
 A M A
 
+A M M A
+
+A
+
+A
+
+Mutation (date, heure et responsable de la mutation): M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 A M A
 
-A
-
-A
-
-Mutation (date, heure et responsable de la mutation):
-
-M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A M A
-
-A M A
+A M M A
 
 A
 
@@ -1357,13 +1461,14 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
 A
 
-Document, no du document, pays émetteur, provenance:
+Document, no du document, pays émetteur,
+provenance:
 
 M A
 
@@ -1389,122 +1494,15 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
 A
-
-Indice d’identification, indice, provenance:
-
-M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A M A
-
-A M A
-
-A
-
-A
-
-AEDI
-
-SRC
-
-A
-
-A
-
-SéMi
-
-JM
-
-A
-
-A
-
-IP
-
-CFMJ
-
-A
-
-A
-
-PMCR
-
-OCE
-
-A
-
-A
-
-OCR
-
-AFD Cgfr
-
-A
-
-A
-
-MIGRA
-
-SR
-
-A
-
-M A
-
-POCA
-
-SEM
-
-M A
-
-Alarme:
-
-AFD civ
-
-OFJ
-
-Provenance des données, données de:
-
-OFP
-
-MPC
-
-SECO/OCT
-
-O RIPOL
-
-1. Banque de données concernant des personnes
-a. Schéma de données de personnes:
 
 13
 
 361.0
-
-SCSP
 
 OESC
 
@@ -1520,11 +1518,41 @@ A
 
 A
 
+A M A
+
+A M M A
+
+A
+
+A
+
+Dossier, numéro du dossier, provenance:
+
+M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1557,13 +1585,11 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
 A
-
-Genre de nom, statut:
 
 M A
 
@@ -1589,39 +1615,7 @@ A
 
 A M A
 
-A M A
-
-A
-
-A
-
-Provenance des données, données de:
-
-M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A M A
-
-A M A
+A M M A
 
 A
 
@@ -1629,17 +1623,23 @@ A
 
 AEDI
 
-SRC
+SCSP
 
 A
 
 SéMi
 
-JM
+SRC
 
 A
 
 IP
+
+JM
+
+A
+
+AEE
 
 CFMJ
 
@@ -1673,7 +1673,7 @@ AFD civ
 
 OFJ
 
-Dossier, numéro du dossier, provenance:
+Indice d’identification, indice, provenance:
 
 OFP
 
@@ -1684,6 +1684,38 @@ SECO/OCT
 Coordination et prestation de service de la police
 
 b. Identité complémentaire:
+Genre de nom, statut:
+Provenance des données, données de:
+
+M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A M A
+
+A M M A
+
+A
+
+A
 
 Détenteur original et détenteur actif des données:
 
@@ -1711,7 +1743,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1743,39 +1775,37 @@ A
 
 A M A
 
+A M M A
+
+A
+
+A
+
+Mutation (date, heure et responsable de la mutation): M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 A M A
 
-A
-
-A
-
-Mutation (date, heure et responsable de la mutation):
-
-M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A M A
-
-A M A
+A M M A
 
 A
 
@@ -1807,7 +1837,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1839,7 +1869,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1871,14 +1901,14 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
 A
 
-Nom du père, prénom du père, nom de la mère, prénom
-de la mère:
+Nom du père, prénom du père, nom de la mère,
+prénom de la mère:
 
 M A
 
@@ -1904,13 +1934,13 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
 A
 
-Etat civil:
+État civil:
 
 M A
 
@@ -1936,7 +1966,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -1968,29 +1998,23 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
 A
 
-Document, no du document, pays émetteur, provenance:
+14
 
-M A
+361.0
 
-A
+OESC
 
-A
+SM
 
-A
+EPM
 
-A
-
-A
-
-A
-
-A
+DFAE
 
 A
 
@@ -2000,7 +2024,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -2032,37 +2056,39 @@ A
 
 A M A
 
+A M M A
+
+A
+
+A
+
+Dossier, numéro du dossier, provenance:
+
+M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 A M A
 
-A
-
-A
-
-14
-
-361.0
-
-SCSP
-
-OESC
-
-SM
-
-EPM
-
-DFAE
-
-A
-
-A
-
-A
-
-A
-
-A M A
-
-A M A
+A M M A
 
 A
 
@@ -2094,7 +2120,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -2130,7 +2156,7 @@ A
 
 A
 
-A
+A M A
 
 A
 
@@ -2162,7 +2188,39 @@ A
 
 A M A
 
+A M M A
+
+A
+
+A
+
+Détenteur original et détenteur actif des données:
+
+M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 A M A
+
+A M M A
 
 A
 
@@ -2170,17 +2228,23 @@ A
 
 AEDI
 
-SRC
+SCSP
 
 A
 
 SéMi
 
-JM
+SRC
 
 A
 
 IP
+
+JM
+
+A
+
+AEE
 
 CFMJ
 
@@ -2214,7 +2278,8 @@ AFD civ
 
 OFJ
 
-Dossier, numéro du dossier, provenance:
+Document, no du document, pays émetteur,
+provenance:
 
 OFP
 
@@ -2229,11 +2294,7 @@ A
 
 A
 
-A
-
-Détenteur original et détenteur actif des données:
-
-M A
+Mutation (date, heure et responsable de la mutation): M A
 
 A
 
@@ -2257,39 +2318,7 @@ A
 
 A M A
 
-A M A
-
-A
-
-A
-
-Mutation (date, heure et responsable de la mutation):
-
-M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A M A
-
-A M A
+A M M A
 
 A
 
@@ -2321,7 +2350,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -2353,7 +2382,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -2385,7 +2414,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -2418,7 +2447,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -2450,7 +2479,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -2482,7 +2511,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -2514,29 +2543,23 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
 A
 
-Signe particulier, partie du corps, position et description:
+15
 
-M A
+361.0
 
-A
+OESC
 
-A
+SM
 
-A
+EPM
 
-A
-
-A
-
-A
-
-A
+DFAE
 
 A
 
@@ -2546,7 +2569,7 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
@@ -2578,19 +2601,14 @@ A
 
 A M A
 
-A M A
+A M M A
 
 A
 
 A
 
-15
-
-361.0
-
-A
-
-A
+No événement (no attribué automatiquement),
+version:
 
 A
 
@@ -2602,9 +2620,55 @@ A
 
 A
 
-A M A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Saisie (date, heure et auteur de la saisie):
 
 M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A M A
+
+M M A
 
 A
 
@@ -2612,6 +2676,78 @@ A
 
 Détenteur original et détenteur actif des données:
 
+AEDI
+
+SCSP
+
+A
+
+SéMi
+
+SRC
+
+A
+
+IP
+
+JM
+
+A
+
+AEE
+
+CFMJ
+
+A
+
+PMCR
+
+OCE
+
+A
+
+OCR
+
+AFD Cgfr
+
+A
+
+MIGRA
+
+SR
+
+A
+
+POCA
+
+SEM
+
+M A
+
+AFD civ
+
+OFJ
+
+Signe particulier, partie du corps, position
+et description:
+
+OFP
+
+MPC
+
+SECO/OCT
+
+Coordination et prestation de service de la police
+
+d. Recherche:
+A
+
+A
+
+A
+
+A
+
 M A
 
 A
@@ -2636,15 +2772,13 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
 A
 
-Mutation (date, heure et responsable de la mutation):
-
-M A
+Mutation (date, heure et responsable de la mutation): M A
 
 A
 
@@ -2668,7 +2802,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -2677,8 +2811,6 @@ A
 Type, statut, diffusion du message, international
 (oui/non):
 
-M A
-
 A
 
 A
@@ -2701,11 +2833,13 @@ A
 
 A M A
 
+M M A
+
+A
+
+A
+
 M A
-
-A
-
-A
 
 Service:
 
@@ -2733,7 +2867,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -2766,7 +2900,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -2798,7 +2932,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -2830,7 +2964,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -2862,7 +2996,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -2894,30 +3028,23 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
 A
 
-Indice de la mesure, indice de la recherche, indice de la
-publication:
+16
 
-M A
+361.0
 
-A
+OESC
 
-A
+SM
 
-A
+EPM
 
-A
-
-A
-
-A
-
-A
+DFAE
 
 A
 
@@ -2927,7 +3054,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -2959,117 +3086,30 @@ A
 
 A M A
 
+M M A
+
+A
+
+A
+
+Autorité requérante, téléphone, no CCP., référence,
+no du dossier:
+
 M A
 
 A
 
 A
 
-AEDI
-
 A
-A
-
-SéMi
-
-A
-A
-
-IP
-
-EPM
-
-A
-A
-
-DFAE
-
-PMCR
-
-SECO/OCT
-
-MIGRA
-
-A
-A
-
-OCR
-
-POCA
-
-A
-A
-
-OESC
-
-A
-A
-
-SCSP
-
-A
-A
-
-SRC
-
-A
-A
-
-JM
-
-A
-A
-
-CFMJ
-
-A
-A
-
-OCE
-
-SM
-
-AFD civ
 
 A
 
-M A
-
-SR
+A
 
 A
 
-Saisie (date, heure et auteur de la saisie):
-
-SEM
-
-MPC
-
-No événement (n° attribué automatiquement), version:
-
-OFJ
-
-OFP
-
-AFD Cgfr
-
-Coordination et prestation de service de la police
-
-d. Recherche:
-
-16
-
-361.0
-
-SCSP
-
-OESC
-
-SM
-
-EPM
-
-DFAE
+A
 
 A
 
@@ -3079,7 +3119,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -3087,6 +3127,8 @@ A
 
 Tribunal:
 
+M A
+
 A
 
 A
@@ -3109,70 +3151,11 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
 A
-
-M A
-
-AEDI
-
-SRC
-
-A
-
-SéMi
-
-JM
-
-A
-
-IP
-
-CFMJ
-
-A
-
-PMCR
-
-OCE
-
-A
-
-OCR
-
-AFD Cgfr
-
-A
-
-MIGRA
-
-SR
-
-A
-
-POCA
-
-SEM
-
-A
-
-AFD civ
-
-OFJ
-
-Autorité requérante, téléphone, no CCP., référence, n° du M A
-dossier:
-
-OFP
-
-MPC
-
-SECO/OCT
-
-O RIPOL
 
 Date du jugement, jugement par contumace:
 
@@ -3200,7 +3183,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -3232,7 +3215,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -3264,14 +3247,14 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
 A
 
-International (SIS, IP), date de la publication au plan
-international:
+International (SIS, IP), date de la publication
+au plan international:
 
 M A
 
@@ -3297,7 +3280,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -3329,14 +3312,14 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
 A
 
-Liaison d’événement, motif de liaison, genre recherche,
-provenance:
+Liaison d’événement, motif de liaison,
+genre recherche, provenance:
 
 M A
 
@@ -3362,7 +3345,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -3394,7 +3377,7 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
@@ -3426,85 +3409,15 @@ A
 
 A M A
 
-M A
+M M A
 
 A
 
 A
 
-Saisie de l’annexe (auteur, date et heure de la saisie),
-nom du fichier et description concernant le document:
-
-M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A M A
-
-M A
-
-A
-
-A
-
-A
-
-Message
-Validité du message:
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Texte du message de recherche:
-
-M A
+Saisie de l’annexe (auteur, date et heure de la saisie), M A
+nom du fichier et description concernant
+le document:
 
 A
 
@@ -3528,39 +3441,7 @@ A
 
 A M A
 
-M A
-
-A
-
-A
-
-Motif pour la levée du message:
-
-M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A M A
-
-M A
+M M A
 
 A
 
@@ -3568,23 +3449,82 @@ A
 
 17
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 AEDI
+
+SCSP
+
+A
+
+SéMi
+
+SRC
+
+A
+
+IP
+
+JM
+
+A
+
+AEE
+
+CFMJ
+
+A
+
+PMCR
+
+OCE
+
+A
+
+OCR
+
+AFD Cgfr
+
+A
+
+MIGRA
+
+SR
+
+A
+
+POCA
+
+SEM
+
+M A
+
+AFD civ
+
+OFJ
+
+Indice de la mesure, indice de la recherche,
+indice de la publication:
+
+OFP
+
+MPC
+
+SECO/OCT
+
+O RIPOL
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+SéMi
 
 A
 
@@ -3598,31 +3538,29 @@ A
 
 EPM
 
+MIGRA
+
+A
+
+AEE
+
+POCA
+
 A
 
 PMCR
+
+SM
 
 A
 
 SECO/OCT
 
-MIGRA
+OESC
 
 A
 
 OCR
-
-POCA
-
-M M M M M M
-
-SM
-
-Concerne, texte de la notification:
-
-OESC
-
-A
 
 SCSP
 
@@ -3658,23 +3596,135 @@ AFD civ
 
 OFP
 
-Destinataire, responsable de la saisie:
+A
 
-SéMi
+AEDI
 
 361.0
 
 Coordination et prestation de service de la police
 
+Message
+Validité du message:
+
+A
+
+Texte du message de recherche:
+
+M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A M A
+
+M M A
+
+A
+
+A
+
+Motif pour la levée du message:
+
+M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A M A
+
+M M A
+
+A
+
+A
+
+Destinataire, responsable de la saisie:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Concerne, texte de la notification:
+
+M M M M M M
+
+M M M M
+
+M
+
 Notification
+A
+
+A
+
+A
 
 M M M M M M M M A
 
 A
 
-M M M
-
-M
+A
 
 2. Infractions non élucidées
 a. Entité principale recherche d’objet:
@@ -3717,6 +3767,8 @@ A
 
 A
 
+A
+
 Saisie (date, heure et auteur de la saisie):
 
 M A
@@ -3741,7 +3793,9 @@ A
 
 A
 
-M A M A M A
+M A M A M
+
+A
 
 A
 
@@ -3775,19 +3829,7 @@ A
 
 A
 
-M A M A M A
-
-A
-
-A
-
-A
-
-A
-
-Mutation (date, heure et responsable de la mutation):
-
-M A
+M A M A M
 
 A
 
@@ -3805,11 +3847,31 @@ A
 
 A
 
+Mutation (date, heure et responsable de la mutation): M A
+
+A
+
 A
 
 A
 
-M A M A M A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A M A M
+
+A
 
 A
 
@@ -3845,7 +3907,9 @@ A
 
 M A
 
-A M A
+A M
+
+A
 
 A
 
@@ -3879,7 +3943,9 @@ A
 
 A
 
-M A M A M A
+M A M A M
+
+A
 
 A
 
@@ -3913,7 +3979,7 @@ A
 
 A
 
-M A M A M A
+M A M A M
 
 A
 
@@ -3923,7 +3989,54 @@ A
 
 A
 
-Service:
+A
+
+18
+
+A
+
+361.0
+
+JM
+
+SRC
+
+SCSP
+
+EPM
+
+DFAE
+
+IP
+
+SéMi
+
+AEDI
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A M A M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Genre de dossier, no du dossier, détenteur
+du dossier:
 
 M A
 
@@ -3947,41 +4060,9 @@ A
 
 A
 
-M A M A M A
+M A M A M
 
 A
-
-A
-
-A
-
-A
-
-Genre de dossier, n° du dossier, détenteur du dossier:
-
-M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M A M A M A
 
 A
 
@@ -4015,7 +4096,9 @@ A
 
 A
 
-M A M A M A
+M A M A M
+
+A
 
 A
 
@@ -4049,17 +4132,7 @@ A
 
 A
 
-M A M A M A
-
-A
-
-A
-
-A
-
-A
-
-18
+M A M A M
 
 A
 
@@ -4071,25 +4144,9 @@ A
 
 A
 
-361.0
+Alarme:
 
-CFMJ
-
-JM
-
-SRC
-
-SCSP
-
-EPM
-
-DFAE
-
-IP
-
-SéMi
-
-AEDI
+M A
 
 A
 
@@ -4103,7 +4160,17 @@ A
 
 A
 
-M A M A M A
+A
+
+A
+
+A
+
+A
+
+M A M A M
+
+A
 
 A
 
@@ -4138,7 +4205,7 @@ A
 
 A
 
-M A M A M A
+M A M A M
 
 A
 
@@ -4148,11 +4215,11 @@ A
 
 A
 
-Modus operandi, description des faits, moyen utilisé,
+A
+
+Modus operandi, description des faits, moyen utilisé, M A
 endroit, remarque:
 
-M A
-
 A
 
 A
@@ -4173,7 +4240,9 @@ A
 
 A
 
-M A M A M A
+M A M A M
+
+A
 
 A
 
@@ -4207,7 +4276,9 @@ A
 
 A
 
-M A M A M A
+M A M A M
+
+A
 
 A
 
@@ -4241,7 +4312,9 @@ A
 
 A
 
-M A M A M A
+M A M A M
+
+A
 
 A
 
@@ -4257,164 +4330,9 @@ M A
 
 A
 
-A
+AEE
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M A M A M A
-
-A
-
-A
-
-A
-
-A
-
-Saisie de l’annexe (auteur, date et heure de la saisie),
-nom du fichier et description concernant le document:
-
-M A M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M A M A M A
-
-A
-
-A
-
-A
-
-A
-
-Recherche et motif de liaison (liens avec d’autres événements), détail, détenteur:
-
-M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M A M A M A
-
-A
-
-A
-
-A
-
-A
-
-Date et motif de la révocation:
-
-M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M A M A M A
-
-A
-
-A
-
-A
-
-A
-
-Date, indice et remarque d’élucidation partielle:
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M A M A M A
-
-A
-
-A
-
-A
+CFMJ
 
 A
 
@@ -4452,7 +4370,7 @@ OESC
 
 OFJ
 
-Alarme:
+Service:
 
 OFP
 
@@ -4462,10 +4380,6 @@ SECO/OCT
 
 O RIPOL
 
-b. Entité principale lésé, témoins, représentant légal,
-détenteur, auteur de la découverte:
-Lésés (no attribué automatiquement):
-
 A
 
 A
@@ -4484,7 +4398,21 @@ A
 
 A
 
+M A M A M
+
 A
+
+A
+
+A
+
+A
+
+A
+
+Saisie de l’annexe (auteur, date et heure de la saisie), M A M A
+nom du fichier et description concernant
+le document:
 
 A
 
@@ -4502,11 +4430,20 @@ A
 
 A
 
+M A M A M
+
+A
+
 A
 
 A
 
-Clé technique pour le système externe:
+A
+
+A
+
+Recherche et motif de liaison (liens avec d’autres
+événements), détail, détenteur:
 
 M A
 
@@ -4530,11 +4467,193 @@ A
 
 A
 
+M A M A M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Date et motif de la révocation:
+
 M A
 
 A
 
-A M A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A M A M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Date, indice et remarque d’élucidation partielle:
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A M A M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+19
+
+361.0
+
+SR
+
+AFD Cgfr
+
+AFD civ
+
+OCE
+
+CFMJ
+
+JM
+
+SRC
+
+SCSP
+
+POCA
+
+MIGRA
+
+OCR
+
+SECO/OCT
+
+PMCR
+
+EPM
+
+DFAE
+
+SéMi
+
+AEDI
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+A
+
+A M
+
+A
 
 A
 
@@ -4570,43 +4689,7 @@ M A
 
 A
 
-A M A
-
-A
-
-A
-
-A
-
-19
-
-A
-
-361.0
-
-OCE
-
-CFMJ
-
-JM
-
-SRC
-
-SCSP
-
-MIGRA
-
-OCR
-
-SECO/OCT
-
-EPM
-
-DFAE
-
-SéMi
-
-AEDI
+A M
 
 A
 
@@ -4616,27 +4699,9 @@ A
 
 A
 
-A
-
-A
-
-A
+Détenteur:
 
 M A
-
-A
-
-A M A
-
-A
-
-A
-
-A
-
-Mutation (date, heure et responsable de la mutation):
-
-M
 
 A
 
@@ -4662,7 +4727,76 @@ M A
 
 A
 
-A M A
+A M
+
+A
+
+A
+
+A
+
+A
+
+IP
+
+SEM
+
+A
+
+M A
+
+AEE
+
+OFJ
+
+A
+
+Clé technique pour le système externe:
+
+SM
+
+MPC
+
+Lésés (no attribué automatiquement):
+
+OESC
+
+OFP
+
+Coordination et prestation de service de la police
+
+b. Entité principale lésé, témoins, représentant légal,
+détenteur, auteur de la découverte:
+
+Mutation (date, heure et responsable de la mutation): M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+A
+
+A M
+
+A
 
 A
 
@@ -4698,7 +4832,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -4734,7 +4870,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -4770,7 +4908,7 @@ M A
 
 A
 
-A M A
+A M
 
 A
 
@@ -4778,41 +4916,7 @@ A
 
 A
 
-IP
-
-AFD civ
-
 A
-
-PMCR
-
-AFD Cgfr
-
-A
-
-POCA
-
-SR
-
-A
-
-SM
-
-SEM
-
-M A
-
-OESC
-
-OFJ
-
-Détenteur:
-
-OFP
-
-MPC
-
-Coordination et prestation de service de la police
 
 Date de naissance, nationalité, lieu d’origine:
 
@@ -4842,7 +4946,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -4878,7 +4984,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -4914,7 +5022,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -4966,6 +5076,8 @@ A
 
 A
 
+A
+
 Saisie (date, heure et auteur de la saisie):
 
 M A
@@ -4994,7 +5106,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -5005,204 +5119,10 @@ A
 A
 
 c. Entité principale signalement (personne inconnue):
-A
-
-Mutation (date, heure et responsable de la mutation):
-
-M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M A
-
-A
-
-A M A
-
-A
-
-A
-
-A
-
-A
-
-Genre du signalement:
-
-M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M A
-
-A
-
-A M A
-
-A
-
-A
-
-A
-
-A
-
-Taille, corpulence, âge, sexe, type, couleur de peau:
-
-M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M A
-
-A
-
-A M A
-
-A
-
-A
-
-A
-
-A
-
-Visage, barbe:
-
-M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M A
-
-A
-
-A M A
-
-A
-
-A
-
-A
-
-A
-
-Couleur cheveux, longueur cheveux, teinte cheveux,
-coiffure, perruque:
-
-M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M A
-
-A
-
-A M A
-
-A
-
-A
-
-A
-
-A
 
 20
 
 361.0
-
-AFD civ
 
 OCE
 
@@ -5242,6 +5162,40 @@ A
 
 A
 
+M A
+
+A
+
+A M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Genre du signalement:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 A
 
 A
@@ -5250,7 +5204,208 @@ M A
 
 A
 
-A M A
+A M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+AEE
+
+AFD civ
+
+A
+
+PMCR
+
+AFD Cgfr
+
+A
+
+POCA
+
+SR
+
+A
+
+SM
+
+SEM
+
+A
+
+OESC
+
+OFJ
+
+Mutation (date, heure et responsable de la mutation): M A
+
+OFP
+
+MPC
+
+O RIPOL
+
+Taille, corpulence, âge, sexe, type, couleur de peau:
+
+M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+A
+
+A M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Visage, barbe:
+
+M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+A
+
+A M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Couleur cheveux, longueur cheveux, teinte cheveux,
+coiffure, perruque:
+
+M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+A
+
+A M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Couleur yeux, aide pour la vue (lunettes):
+
+M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+A
+
+A M
+
+A
 
 A
 
@@ -5288,7 +5443,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -5326,7 +5483,7 @@ M A
 
 A
 
-A M A
+A M
 
 A
 
@@ -5336,35 +5493,38 @@ A
 
 A
 
-Signe particulier, partie du corps, position et description:
+A
+
+Signe particulier, partie du corps, position et descrip- M A
+tion:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 M A
 
 A
 
-A
+A M
 
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M A
-
-A
-
-A M A
 
 A
 
@@ -5402,7 +5562,7 @@ M A
 
 A
 
-A M A
+A M
 
 A
 
@@ -5412,35 +5572,7 @@ A
 
 A
 
-PMCR
-
-AFD Cgfr
-
 A
-
-POCA
-
-SR
-
-A
-
-SM
-
-SEM
-
-M A
-
-OESC
-
-OFJ
-
-Couleur yeux, aide pour la vue (lunettes):
-
-OFP
-
-MPC
-
-O RIPOL
 
 Lieu et date de la découverte:
 
@@ -5470,19 +5602,7 @@ M A
 
 A
 
-A M A
-
-A
-
-A
-
-A
-
-A
-
-Photo et n° photo:
-
-M A
+A M
 
 A
 
@@ -5494,32 +5614,7 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-M A
-
-A
-
-A M A
-
-A
-
-A
-
-A
-
-A
-
-Saisie (date, heure et auteur de la saisie), nom du fichier,
-standard et description de la photo:
+Photo et no photo:
 
 M A
 
@@ -5547,17 +5642,7 @@ M A
 
 A
 
-A M A
-
-A
-
-A
-
-A
-
-A
-
-Objet (no attribué automatiquement):
+A M
 
 A
 
@@ -5569,39 +5654,8 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Saisie (date, heure et auteur de la saisie):
+Saisie (date, heure et auteur de la saisie), nom
+du fichier, standard et description de la photo:
 
 M A
 
@@ -5629,7 +5683,7 @@ M A
 
 A
 
-A M A
+A M
 
 A
 
@@ -5639,10 +5693,91 @@ A
 
 A
 
-d. Entité principale objet:
 A
 
-Mutation (date, heure et responsable de la mutation):
+21
+
+361.0
+
+SEM
+
+SR
+
+AFD Cgfr
+
+AFD civ
+
+OCE
+
+CFMJ
+
+JM
+
+SRC
+
+SCSP
+
+POCA
+
+MIGRA
+
+OCR
+
+SECO/OCT
+
+PMCR
+
+EPM
+
+DFAE
+
+IP
+
+SéMi
+
+AEDI
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 M A
 
@@ -5670,7 +5805,47 @@ M A
 
 A
 
-A M A
+A M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Mutation (date, heure et responsable de la mutation): M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+A
+
+A M
+
+A
 
 A
 
@@ -5708,7 +5883,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -5792,7 +5969,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -5830,7 +6009,7 @@ M A
 
 A
 
-A M A
+A M
 
 A
 
@@ -5840,11 +6019,352 @@ A
 
 A
 
-21
+A
+
+No d’identification, genre de no, série:
+
+M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+A
+
+A M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Marque, modèle/type:
+
+M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+A
+
+A M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Gravure/désignation, date (gravure):
+
+M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+A
+
+A M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Unité de mesure, calibre, matière, couleur de l’objet: M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+A
+
+A M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Espèces (monnaie et montant):
+
+M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+A
+
+A M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Description, œuvre de, valeur de l’objet:
+
+M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+A
+
+A M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Nombre de pierres, genre de pierre, couleur et
+grosseur de la pierre, description, unité de mesure:
+
+M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+A
+
+A M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Provenance des données:
+
+M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M A
+
+A
+
+A M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+AEE
+
+OFJ
+
+A
+
+Saisie (date, heure et auteur de la saisie):
+
+SM
+
+MPC
+
+Objet (no attribué automatiquement):
+
+OESC
+
+OFP
+
+Coordination et prestation de service de la police
+
+d. Entité principale objet:
+
+22
 
 361.0
-
-AFD civ
 
 OCE
 
@@ -5884,27 +6404,11 @@ A
 
 A
 
-A
-
-A
-
 M A
 
 A
 
-A M A
-
-A
-
-A
-
-A
-
-A
-
-Marque, modèle/type:
-
-M A
+A M
 
 A
 
@@ -5916,33 +6420,8 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-M A
-
-A
-
-A M A
-
-A
-
-A
-
-A
-
-A
-
-Gravure/désignation, date (gravure):
-
-M A
+Saisie de l’annexe (auteur, date et heure de la saisie), M A
+nom du fichier, standard et description de la photo:
 
 A
 
@@ -5968,19 +6447,7 @@ M A
 
 A
 
-A M A
-
-A
-
-A
-
-A
-
-A
-
-Unité de mesure, calibre, matière, couleur de l’objet:
-
-M A
+A M
 
 A
 
@@ -5992,65 +6459,9 @@ A
 
 A
 
-A
+AEE
 
-A
-
-A
-
-A
-
-A
-
-M A
-
-A
-
-A M A
-
-A
-
-A
-
-A
-
-A
-
-Espèces (monnaie et montant):
-
-M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M A
-
-A
-
-A M A
-
-A
-
-A
-
-A
+AFD civ
 
 A
 
@@ -6070,211 +6481,21 @@ SM
 
 SEM
 
-M A
+A
+
+Photo et no photo:
 
 OESC
 
 OFJ
 
-No d’identification, genre de no, série:
+M A
 
 OFP
 
 MPC
 
-Coordination et prestation de service de la police
-
-Description, œuvre de, valeur de l’objet:
-
-M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M A
-
-A
-
-A M A
-
-A
-
-A
-
-A
-
-A
-
-Nombre de pierres, genre de pierre, couleur et grosseur
-de la pierre, description, unité de mesure:
-
-M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M A
-
-A
-
-A M A
-
-A
-
-A
-
-A
-
-A
-
-Provenance des données:
-
-M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M A
-
-A
-
-A M A
-
-A
-
-A
-
-A
-
-A
-
-Photo et no photo:
-
-M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M A
-
-A
-
-A M A
-
-A
-
-A
-
-A
-
-A
-
-Saisie de l’annexe (auteur, date et heure de la saisie),
-nom du fichier, standard et description de la photo:
-
-M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M A
-
-A
-
-A M A
-
-A
-
-A
-
-A
-
-A
+O RIPOL
 
 Date et motif de la révocation:
 
@@ -6304,7 +6525,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -6342,7 +6565,7 @@ M A
 
 A
 
-A M A
+A M
 
 A
 
@@ -6352,8 +6575,8 @@ A
 
 A
 
-e. Entité principale véhicule:
-Données de véhicule:
+A
+
 Véhicule (no attribué automatiquement):
 
 A
@@ -6398,6 +6621,8 @@ A
 
 A
 
+A
+
 Saisie (date, heure et auteur de la saisie):
 
 M A
@@ -6426,7 +6651,7 @@ M A
 
 A
 
-A M A
+A M
 
 A
 
@@ -6436,39 +6661,16 @@ A
 
 A
 
-22
+A
+
+e. Entité principale véhicule:
+Données de véhicule:
+
+Mutation (date, heure et responsable de la mutation): M A
 
 A
 
-361.0
-
-AFD civ
-
-OCE
-
-CFMJ
-
-JM
-
-SRC
-
-SCSP
-
-MIGRA
-
-OCR
-
-SECO/OCT
-
-EPM
-
-DFAE
-
-IP
-
-SéMi
-
-AEDI
+A
 
 A
 
@@ -6490,7 +6692,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -6528,7 +6732,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -6567,7 +6773,7 @@ M A
 
 A
 
-A M A
+A M
 
 A
 
@@ -6577,7 +6783,9 @@ A
 
 A
 
-VIN, no de matricule, n° du moteur:
+A
+
+VIN, no de matricule, no du moteur:
 
 M A
 
@@ -6605,7 +6813,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -6643,7 +6853,7 @@ M A
 
 A
 
-A M A
+A M
 
 A
 
@@ -6653,35 +6863,7 @@ A
 
 A
 
-PMCR
-
-AFD Cgfr
-
 A
-
-POCA
-
-SR
-
-A
-
-SM
-
-SEM
-
-M A
-
-OESC
-
-OFJ
-
-Mutation (date, heure et responsable de la mutation):
-
-OFP
-
-MPC
-
-O RIPOL
 
 Provenance des données:
 
@@ -6711,7 +6893,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -6749,7 +6933,9 @@ M A
 
 A
 
-A M A
+A M
+
+A
 
 A
 
@@ -6787,7 +6973,7 @@ M A
 
 A
 
-A M A
+A M
 
 A
 
@@ -6797,38 +6983,43 @@ A
 
 A
 
-Saisie (auteur, date et heure de la saisie), nom du fichier,
-standard et description de la photo:
+A
+
+23
+
+361.0
+
+JM
+
+SRC
+
+SCSP
+
+MIGRA
+
+OCR
+
+SECO/OCT
+
+EPM
+
+DFAE
+
+A
+
+A
+
+A
+
+A
+
+A
 
 M A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M A
-
-A
-
-A M A
-
-A
+A M
 
 A
 
@@ -6862,11 +7053,7 @@ M A
 
 A
 
-A M A
-
-A
-
-A
+A M
 
 A
 
@@ -6900,13 +7087,7 @@ M A
 
 A
 
-A M A
-
-A
-
-A
-
-A
+A M
 
 A
 
@@ -6934,18 +7115,91 @@ A
 
 A
 
-M A M A M A
-
-A
-
-A
-
-A
-
-A
+M A M A M
 
 Saisie (date, heure et auteur de la saisie):
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+IP
+
+AEDI
+
+CFMJ
+
+A
+
+SéMi
+
+OCE
+
+A
+
+AEE
+
+AFD civ
+
+A
+
+PMCR
+
+AFD Cgfr
+
+A
+
+POCA
+
+SR
+
+A
+
+SM
+
+SEM
+
+M A
+
+OESC
+
+OFJ
+
+Saisie (auteur, date et heure de la saisie), nom
+du fichier, standard et description de la photo:
+
+OFP
+
+MPC
+
+Coordination et prestation de service de la police
+
+Données de plaque:
+
 M A
 
 A
@@ -6968,19 +7222,7 @@ A
 
 A
 
-M A M A M A
-
-A
-
-A
-
-A
-
-A
-
-Mutation (date, heure et responsable de la mutation):
-
-M A
+M A M A M
 
 A
 
@@ -6992,6 +7234,16 @@ A
 
 A
 
+Mutation (date, heure et responsable de la mutation): M A
+
+A
+
+A
+
+A
+
+A
+
 A
 
 A
@@ -7002,7 +7254,11 @@ A
 
 A
 
-M A M A M A
+A
+
+M A M A M
+
+A
 
 A
 
@@ -7036,7 +7292,7 @@ A
 
 A
 
-M A M A M A
+M A M A M
 
 A
 
@@ -7046,29 +7302,11 @@ A
 
 A
 
-Données de plaque:
+A
 
-23
+Plaque, genre de plaque et couleur de la plaque:
 
-361.0
-
-CFMJ
-
-JM
-
-SRC
-
-SCSP
-
-EPM
-
-DFAE
-
-IP
-
-SéMi
-
-AEDI
+M A
 
 A
 
@@ -7082,7 +7320,17 @@ A
 
 A
 
-M A M A M A
+A
+
+A
+
+A
+
+A
+
+M A M A M
+
+A
 
 A
 
@@ -7116,7 +7364,9 @@ A
 
 A
 
-M A M A M A
+M A M A M
+
+A
 
 A
 
@@ -7150,7 +7400,9 @@ A
 
 A
 
-M A M A M A
+M A M A M
+
+A
 
 A
 
@@ -7184,7 +7436,9 @@ A
 
 A
 
-M A M A M A
+M A M A M
+
+A
 
 A
 
@@ -7218,7 +7472,9 @@ A
 
 A
 
-M A M A M A
+M A M A M
+
+A
 
 A
 
@@ -7300,7 +7556,7 @@ M A
 
 A
 
-A M A
+A M M A
 
 A
 
@@ -7309,44 +7565,109 @@ A
 A
 
 A
+
+Message
+
+24
+
+A
+
+A
+
+361.0
+
+A
+
+A M M A
+
+A
+
+AEDI
+
+M A
+
+SéMi
+
+A
+
+IP
+
+A
+
+DFAE
+
+SCSP
+
+A
+
+EPM
+
+SRC
+
+A
+
+AEE
+
+JM
+
+A
+
+PMCR
+
+CFMJ
+
+A
+
+SECO/OCT
+
+OCE
+
+A
+
+OCR
+
+AFD civ
+
+A
+
+MIGRA
+
+AFD Cgfr
+
+A
+
+POCA
+
+SR
+
+A
+
+SM
+
+SEM
 
 Motif pour la levée du message:
 
-M A
+OESC
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+OFJ
 
 M A
 
-A
+OFP
 
-A M A
+MPC
 
-A
-
-A
+O RIPOL
 
 A
 
+A
+
+Notification
 Destinataire, responsable de la saisie:
+
+A
 
 A
 
@@ -7434,79 +7755,27 @@ A
 
 A
 
-PMCR
-
-OCE
-
 A
-
-OCR
-
-AFD civ
-
-A
-
-MIGRA
-
-AFD Cgfr
-
-A
-
-POCA
-
-SR
-
-A
-
-SM
-
-SEM
-
-M A
-
-OESC
-
-OFJ
-
-Plaque, genre de plaque et couleur de la plaque:
-
-OFP
-
-MPC
-
-SECO/OCT
-
-Coordination et prestation de service de la police
-
-Message
-A
-
-Notification
-
-24
-
-O RIPOL
-
-361.0
-Annexe 2
-(art. 20)
-
-Abrogation et modification d’autres actes
-I
-L’ordonnance RIPOL du 15 octobre 200812 est abrogée.
-II
-… 13
-
-12
-13
-
-[RO 2008 5013, 2009 6937 annexe 4 ch. II 15, 2014 3789 ch. I 4]
-La mod. peut être consultée au RO 2016 3931.
 
 25
 
 361.0
 
+Coordination et prestation de service de la police
+
+Annexe 2
+(art. 20)
+
+Abrogation et modification d’autres actes
+I
+L’ordonnance RIPOL du 15 octobre 200817 est abrogée.
+II
+… 18
+
+17
+18
+
 26
 
-Coordination et prestation de service de la police
+[RO 2008 5013, 2009 6937 annexe 4 ch. II 15, 2014 3789 ch. I 4]
+La mod. peut être consultée au RO 2016 3931.
