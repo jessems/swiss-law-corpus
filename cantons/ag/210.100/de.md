@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.100/versions/2308/show_as_json"
+version: "2017-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.100/versions/2360/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/316"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz 
 
 (EG ZGB)
 
-Vom 27.03.1911 (Stand 01.01.2017)
+Vom 27.03.1911 (Stand 01.03.2017)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -694,6 +694,14 @@ beschliesst:
 <sup>1</sup> In Wohn- oder Pflegeeinrichtungen sind Massnahmen zur Einschränkung der Bewegungsfreiheit bei urteilsunfähigen volljährigen Personen von Kaderpersonen primär aus dem ärztlichen oder pflegerischen Bereich anzuordnen (383–385).
 
 <sup>2</sup> Die Einrichtungen bezeichnen in einem Reglement die Funktionen der für die Anordnung zuständigen Kaderpersonen.
+
+###### § 67t<sup>bis</sup> \* Disziplinierung in stationären Einrichtungen
+
+<sup>1</sup> Schuldhafte Pflichtverletzungen von Jugendlichen, die zivilrechtlich zur Unterbringung in eine stationäre Einrichtung eingewiesen worden sind, können mit bis zu sieben Tagen Arrest oder anderen durch Verordnung festgelegten Disziplinarstrafen oder -massnahmen geahndet werden.
+
+<sup>2</sup> Als Sicherungsmassnahme, namentlich bei Verdunklungsgefahr, kann vor Erlass des Disziplinarentscheids die Unterbringung in einem Einschliessungszimmer bis höchstens 24 Stunden angeordnet werden.
+
+<sup>3</sup> Arrest und Sicherungsmassnahme dürfen nur von der Leitung der stationären Einrichtung beziehungsweise deren Stellvertretung angeordnet werden. Die Anordnung anderer Disziplinarstrafen oder -massnahmen kann an andere Mitarbeitende delegiert werden.
 
 ###### § 67u \* Regress
 
@@ -1679,6 +1687,7 @@ Bd. 1 S. 603
 | 02.06.2015 | 01.07.2015 | § 67m Abs. 4 | eingefügt | 2015/3-19 |
 | 20.09.2016 | 01.01.2017 | § 67c Abs. 1 | geändert | 2016/7-15 |
 | 20.09.2016 | 01.01.2017 | § 67c Abs. 3 | eingefügt | 2016/7-15 |
+| 13.12.2016 | 01.03.2017 | § 67t<sup>bis</sup> | eingefügt | 2017/1-06 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -2024,6 +2033,7 @@ Bd. 1 S. 603
 | § 67s Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 67s Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 67t | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 67t<sup>bis</sup> | 13.12.2016 | 01.03.2017 | eingefügt | 2017/1-06 |
 | § 67u | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
 | § 68 | 25.02.2003 | 01.09.2003 | aufgehoben | 2003 S. 165 |
 | § 69 | 23.06.1987 | 01.01.1988 | aufgehoben | Bd. 12 S. 499 |
