@@ -2,458 +2,260 @@
 jurisdiction: "CH"
 sr: "414.134.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/553"
-title: "Ordonnance de la direction de l'EPFL du 27 juin 2005 sur la formation continue et la formation approfondie à l'École polytechnique fédérale de Lausanne (Ordonnance sur la formation continue à l'EPFL)"
+title: "Ordonnance de la direction de l'EPFL du 27 juin 2005 sur la formation continue et la formation approfondie à l'Ecole polytechnique fédérale de Lausanne (Ordonnance sur la formation continue à l'EPFL)"
 lang: "fr"
-version: "2005-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/553/20050901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-553-20050901-fr-pdf-a.pdf"
-format: "pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/553/20170301/fr/xml/fedlex-data-admin-ch-eli-cc-2005-553-20170301-fr-xml-9.xml"
+format: "akn"
 ---
 
 414.134.2
-Ordonnance de la direction de l’EPFL
-sur la formation continue et la formation approfondie
-à l’Ecole polytechnique fédérale de Lausanne
+
+Ordonnance de la direction de l’EPFL sur la formation continue et la formation approfondie à l’Ecole polytechnique fédérale de Lausanne
+
 (Ordonnance sur la formation continue à l’EPFL)
-du 27 juin 2005 (Etat le 30 août 2005)
+
+du 27 juin 2005 (État le 1<sup>er</sup> mars 2017)
 
 La direction de l’Ecole polytechnique fédérale de Lausanne (EPFL),
-vu l’art. 3, al. 1, let. b, de l’ordonnance du 13 novembre 2003 sur l’EPFZ et
-l’EPFL1,
+
+vu l’art. 3, al. 1, let. b, de l’ordonnance du 13 novembre 2003 sur l’EPFZ et l’EPFL[^1],
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Objet
 
-Art. 1
+La présente ordonnance régit la formation continue et la formation approfondie à l’EPFL, ainsi que les compétences en la matière.
 
-Objet
+###### Art. 2[^2] But de la formation continue et de la formation approfondie
 
-La présente ordonnance régit la formation continue et la formation approfondie à
-l’EPFL, ainsi que les compétences en la matière.
-Art. 2
+La formation continue et la formation approfondie répondent aux besoins de forma­ tion universitaire complémentaire.
 
-But et destinataires de la formation continue et de la formation
-approfondie
+###### Art. 3 Formation continue
 
-1 La formation continue et la formation approfondie ont pour but de répondre aux
+<sup>1</sup>
 
-besoins de formation complémentaire.
-2 Elles s’adressent aux porteurs d’un titre universitaire, en particulier aux ingénieurs,
+La formation continue comprend:
 
-aux architectes, aux autres cadres scientifiques et techniques et aux managers des
-entreprises privées et publiques et des administrations.
-Art. 3
+- a. les programmes dans le domaine des sciences et des techniques conduisant au titre de Master of Advanced Studies (MAS);
+- b. les programmes dans le domaine du management des technologies conduisant au titre d’Executive Master (EM);
+- c.[^3] les programmes conduisant au Diploma of Advanced Studies (DAS) et au Certificate of Advanced Studies (CAS);
+- d.[^4] les programmes conduisant au Certificate of Open Studies (COS);
+- e.[^5] des sessions de formation continue courte.
 
-Formation continue
+<sup>2</sup> Elle s’adresse principalement aux personnes ayant déjà une expérience professionnelle.
 
-1 La formation continue comprend:
+###### Art. 4 Formation approfondie
 
-a.
+<sup>1</sup>
 
-les programmes dans le domaine des sciences et des techniques conduisant
-au titre de Master of Advanced Studies (MAS);
+La formation approfondie comprend:
 
-b.
+- a. les programmes dans le domaine des sciences et des techniques conduisant au titre de Master of Advanced Studies (MAS);
+- b. les programmes dans le domaine du management des technologies conduisant au titre d’Executive Master (EM);
+- c.[^6] les programmes conduisant au Diploma of Advanced Studies (DAS) et au Certificate of Advanced Studies (CAS).
 
-les programmes dans le domaine du management des technologies conduisant au titre d’Executive Master (EM);
+<sup>2</sup> Elle s’adresse principalement aux personnes qui viennent de terminer leurs études.
 
-RO 2005 4229
-1
-RS 414.110.37
+###### Art. 5 Compétences et organisation
 
-1
+<sup>1</sup> L’Ecole de la formation continue de l’EPFL (EFC) coordonne l’ensemble des activités de formation continue et de formation approfondie de l’EPFL visées aux art. 3 et 4.
 
-414.134.2
+<sup>2</sup> L’EFC est rattachée au vice-président pour l’éducation.[^7]
 
-Haute école
+<sup>3</sup> La première édition des programmes de MAS et d’EM est soumise à l’autorisation de la direction de l’EPFL.
 
-c.
+<sup>4</sup>
 
-les programmes conduisant au diplôme ou au certificat de formation continue longue;
+Le vice-président pour l’éducation:[^8]
 
-d.
+- a. approuve chaque année le budget et les comptes de l’EFC;
+- b.[^9] désigne les directeurs des programmes de MAS, d’EM, de DAS, de CAS et de COS;
+- c.[^10] délivre les autorisations pour la première édition des programmes de DAS, de CAS et de COS;
+- d.[^11] approuve les règlements d’études.
 
-des sessions de formation continue courte.
+Le délégué du vice-président pour l’éducation:[^12]
 
-2 Elle s’adresse principalement aux personnes ayant déjà une expérience profession-
+- a. dirige l’EFC;
+- b.[^13] délivre les autorisations pour les éditions de programmes et les sessions de formation qui ne sont pas de la compétence de la direction de l’EPFL ou du vice-président pour l’éducation;
+- c. statue sur la reconnaissance et l’équivalence des titres universitaires présentés par les candidats à l’admission aux programmes, ainsi que sur l’admissibilité des candidats;
+- d.[^14] notifie les décisions concernant l’admission aux programmes;
+- e. développe une stratégie dans le cadre des grandes lignes de la formation continue et de la formation approfondie déterminées par la direction de l’EPFL;
+- f. veille à l’évaluation et au contrôle de qualité des activités de formation continue et de formation approfondie;
+- g. veille à la promotion de la formation continue et de la formation approfondie de l’EPFL.
 
-nelle.
-Art. 4
+<sup>6</sup>
 
-Formation approfondie
+Les directeurs de programme:
 
-1 La formation approfondie comprend:
+- a. répondent du bon fonctionnement et de la gestion du programme dont ils sont responsables;
+- b.[^15] assurent la promotion du programme en concertation avec l’EFC;
+- c. statuent sur l’admission des candidats déclarés admissibles.
 
-a.
+# Section 2 Programmes de MAS et d’EM en formation continue et en formation approfondie
 
-les programmes dans le domaine des sciences et des techniques conduisant
-au titre de Master of Advanced Studies (MAS);
+###### Art. 6 Buts et étendue
 
-b.
+<sup>1</sup> Les programmes de MAS et d’EM sont destinés à élargir et à approfondir les connaissances, à permettre la maîtrise des problèmes et à favoriser la réorientation et l’évolution de carrière par rapport à l’émergence de métiers et de profils professionnels nouveaux.
 
-les programmes dans le domaine du management des technologies conduisant au titre d’Executive Master (EM);
+<sup>2</sup> Un programme de MAS ou d’EM correspond à un minimum de 60 crédits ECTS (European Credit Transfer and Accumulation System).
 
-c.
+<sup>3</sup> Il comprend un travail de fin d’études, effectué sous la responsabilité d’un enseignant désigné par le directeur du programme, et peut comporter un stage.
 
-les programmes conduisant au diplôme ou au certificat de formation approfondie longue.
+###### Art. 7 Organisation
 
-2 Elle s’adresse principalement aux personnes qui viennent de terminer leurs études.
+<sup>1</sup> L’autorisation pour la première édition d’un programme de MAS ou d’EM se fonde sur un business plan et un règlement d’études. Les autorisations pour chaque réédition se fondent sur le business plan et le règlement d’études actualisés.
 
-Art. 5
+<sup>2</sup>
 
-Compétences et organisation
+Le business plan comprend au minimum:
 
-1 L’Ecole de la formation continue de l’EPFL (EFC) coordonne l’ensemble des
+- a. un exposé des objectifs de formation;
+- b. une analyse du marché (demande et offres concurrentes);
+- c. un plan de financement et un budget prévisionnel pour l’édition concernée, ainsi que l’évolution prévue pour les éditions suivantes;
+- d. un plan d’études détaillé définissant les enseignements, leurs contenus et les modes pédagogiques.
 
-activités de formation continue et de formation approfondie de l’EPFL visées aux
-art. 3 et 4.
-2 L’EFC est rattachée au vice-président pour les affaires académiques et est dirigée
+<sup>3</sup> Le règlement d’études indique au minimum les conditions et la procédure d’admission, les modalités de la formation et de l’évaluation des connaissances, les conditions de réussite et les instances organisatrices.
 
-par le doyen de la formation continue.
-3 La première édition des programmes de MAS et d’EM est soumise à l’autorisation
+###### Art. 8 Admissibilité et admission
 
-de la direction de l’EPFL.
-4 Le vice-président pour les affaires académiques:
+<sup>1</sup> Sont admissibles, sur dossier, aux programmes de MAS ou d’EM les titulaires d’un master ou diplôme EPF ou d’un titre universitaire reconnu équivalent.
 
-a.
+<sup>2</sup> Les candidats ne satisfaisant pas à la condition visée à l’al. 1 mais témoignant d’un niveau de qualification adéquat, attesté par des acquis et une expérience professionnels, peuvent à titre exceptionnel être déclarés admissibles.
 
-approuve chaque année le budget et les comptes de l’EFC;
+<sup>3</sup> Lorsque l’orientation ou l’organisation du programme l’exige, l’admission peut être subordonnée à des conditions supplémentaires telles que l’acquisition préalable de connaissances et de qualifications particulières, la capacité logistique ou la composition de l’assistance en fonction des profils et des parcours professionnels des candidats.
 
-b.
+###### Art. 9 Titres
 
-désigne les directeurs des programmes de MAS, d’EM et de formation longue;
+<sup>1</sup> L’EPFL décerne le Master of Advanced Studies (MAS) au participant ayant été admis comme étudiant régulier à un programme de MAS et ayant satisfait à toutes les modalités fixées par son règlement d’études.
 
-c.
+<sup>2</sup> L’EPFL décerne le Executive Master (EM) au participant ayant été admis comme étudiant régulier à un programme d’EM et ayant satisfait à toutes les modalités fixées par son règlement d’études.
 
-délivre les autorisations pour la première édition des programmes de formation longue;
+<sup>3</sup> Le titre est accompagné du *Diploma supplement,* qui décrit le niveau, le contexte, le contenu et le statut des études accomplies avec succès.
 
-d.
+<sup>4</sup> Quiconque a été admis comme étudiant régulier et a suivi en totalité ou partielle­ ment un programme de MAS ou d’EM sans obtenir le titre correspondant peut recevoir du directeur du programme une attestation de participation mentionnant les enseignements suivis et, le cas échéant, les crédits obtenus.[^16]
 
-approuve les règlements d’études sur préavis du doyen de la formation continue.
+# Section 3 Programmes de DAS et de CAS en formation continue et en formation approfondie[^17]
 
-5 Le doyen de la formation continue:
+###### Art. 10[^18] Buts, étendue et certificats
 
-2
+<sup>1</sup> Les programmes de DAS et de CAS poursuivent les mêmes objectifs que les programmes de MAS et d’EM (art. 6, al. l) mais ils sont axés sur une problématique particulière.
 
-a.
+<sup>2</sup> Un programme de DAS correspond à un minimum de 30 crédits ECTS. Un pro­ gramme de CAS correspond à un minimum de 10 crédits ECTS.
 
-dirige l’EFC;
+<sup>3</sup> L’EPFL décerne le Diploma of Advanced Studies (DAS) au participant ayant été admis comme étudiant régulier à un programme de DAS et ayant satisfait à toutes les modalités fixées par le règlement d’études.
 
-b.
+<sup>4</sup> L’EPFL décerne le Certificate of Advanced Studies (CAS) au participant ayant été admis comme étudiant régulier à un programme de CAS et ayant satisfait à toutes les modalités fixées par le règlement d’études.
 
-délivre les autorisations pour les éditions de programmes et les sessions de
-formation qui ne sont pas de la compétence de la direction de l’EPFL ou du
-vice-président pour les affaires académiques;
+###### Art. 11 Organisation
 
-Formation continue à l'EPFL
+Les dispositions relatives au business plan et au règlement d’études des programmes de MAS et d’EM (art. 7) s’appliquent par analogie.
 
-414.134.2
+###### Art. 12 Admissibilité et admission
 
-c.
+<sup>1</sup> Sont admissibles, sur dossier, aux programmes de DAS et de CAS les titulaires d’un bachelor EPF ou les personnes d’un niveau universitaire reconnu équivalent.[^19]
 
-statue sur la reconnaissance et l’équivalence des titres universitaires présentés par les candidats à l’admission aux programmes, ainsi que sur l’admissibilité des candidats;
+<sup>2</sup> Les candidats ne satisfaisant pas à la condition visée à l’al. 1 mais témoignant d’un niveau de qualification adéquat, attesté par des acquis et une expérience professionnels, peuvent, à titre exceptionnel, être déclarés admissibles.
 
-d.
+<sup>3</sup> Lorsque l’orientation ou l’organisation du programme l’exige, l’admission peut être subordonnée à des conditions supplémentaires telles que l’acquisition préalable de connaissances et de qualifications particulières par les candidats, la capacité logistique ou la composition de l’assistance en fonction des profils et des parcours professionnels des candidats.
 
-notifie les décisions concernant l’admission aux programmes de MAS,
-d’EM et de formation longue;
+# Section 3a[^20] Programmes de COS en formation continue
 
-e.
+###### Art. 12a Buts, étendue et certificat
 
-développe une stratégie dans le cadre des grandes lignes de la formation
-continue et de la formation approfondie déterminées par la direction de
-l’EPFL;
+<sup>1</sup> Les programmes de formation continue ouverte poursuivent les mêmes objectifs que les programmes de MAS et d’EM (art. 6, al. 1) mais ils sont axés sur une pro­ blématique particulière.
 
-f.
+<sup>2</sup> Un programme de formation continue ouverte correspond à un minimum de 10 crédits ECTS.
 
-veille à l’évaluation et au contrôle de qualité des activités de formation continue et de formation approfondie;
+<sup>3</sup> L’EPFL décerne le Certificate of Open Studies (COS) au participant ayant été admis comme étudiant régulier à un programme de COS et ayant satisfait à toutes les modalités fixées par le règlement d’études.
 
-g.
+###### Art. 12b Organisation
 
-veille à la promotion de la formation continue et de la formation approfondie
-de l’EPFL.
+Les dispositions relatives au business plan et au règlement d’études des programmes de MAS et d’EM (art. 7) s’appliquent par analogie.
 
-6 Les directeurs de programme:
+###### Art. 12c Admissibilité et admission
 
-a.
+<sup>1</sup> Sont également admissibles aux programmes de formation continue ouverte les candidats n’ayant pas de titre universitaire.
 
-répondent du bon fonctionnement et de la gestion du programme dont ils
-sont responsables;
+<sup>2</sup> Lorsque l’orientation ou l’organisation du programme l’exige, l’admission peut être subordonnée à des conditions telles que l’acquisition préalable de connaissances et de qualifications particulières par les candidats, la capacité logistique ou la composition de l’assistance en fonction des profils et des parcours professionnels des candidats.
 
-b.
+# Section 4 Sessions de formation continue courte
 
-assurent la promotion du programme en concertation avec le doyen de la
-formation continue;
+###### Art. 13 Buts et étendue
 
-c.
+<sup>1</sup> Les sessions de formation continue courte (cours, séminaires, ateliers, journées de formation) ont pour buts l’actualisation des connaissances et le développement, l’approfondissement, le transfert ou le partage des savoir-faire dans les divers domaines de la pratique. Elles s’appuient sur les activités de recherche menées par les unités organisatrices.
 
-statuent sur l’admission des candidats déclarés admissibles.
+<sup>2</sup> Elles conduisent à la remise d’une attestation de participation.[^21]
 
-Section 2
-Programmes de MAS et d’EM en formation continue et en formation
-approfondie
-Art. 6
+###### Art. 14 Organisation
 
-Buts et étendue
+Les autorisations pour chaque session de formation continue courte se fondent sur un dossier comprenant un exposé succinct des objectifs, du contenu et du déroulement, le nom de l’organisateur responsable, ainsi qu’un budget prévisionnel.
 
-1 Les programmes de MAS et d’EM sont destinés à élargir et à approfondir les
+###### Art. 15 Admissibilité et admission
 
-connaissances, à permettre la maîtrise des problèmes et à favoriser la réorientation et
-l’évolution de carrière par rapport à l’émergence de métiers et de profils professionnels nouveaux.
-2 Un programme de MAS ou d’EM correspond à un minimum de 60 crédits ECTS
+<sup>1</sup> Sont admissibles aux sessions de formation continue courte les porteurs d’un titre universitaire, les spécialistes qualifiés et les professionnels témoignant d’un niveau de qualification adéquat.
 
-(European Credit Transfer and Accumulation System).
-3 Il comprend un travail de fin d’études, effectué sous la responsabilité d’un ensei-
+<sup>2</sup> L’organisateur de la session statue sur l’admission des candidats, dont il peut limiter le nombre. Il communique la liste des participants à l’EFC.
 
-gnant désigné par le directeur du programme, et peut comporter un stage.
-Art. 7
+# Section 5 Finances de cours, partenariats et formation du personnel
 
-Organisation
+###### Art. 16 Finances de cours
 
-1 L’autorisation pour la première édition d’un programme de MAS ou d’EM se
+Les finances de cours, les contributions aux frais et les éventuelles dispenses sont réglées par l’ordonnance du 31 mai 1995 sur les taxes du domaine des EPF[^22].
 
-fonde sur un business plan et un règlement d’études. Les autorisations pour chaque
-réédition se fondent sur le business plan et le règlement d’études actualisés.
+###### Art. 17[^23] Partenariats
 
-3
+<sup>1</sup> Les partenariats avec d’autres institutions universitaires, pour des programmes conduisant à un MAS, EM, DAS, CAS ou COS, doivent faire l’objet de conventions spécifiques approuvées par les directions des institutions partenaires.
 
-414.134.2
+Les titres ou certificats décernés conjointement par l’EPFL et une institution parte­ naire sont régis par ces conventions.
 
-Haute école
-
-2 Le business plan comprend au minimum:
-
-a.
-
-un exposé des objectifs de formation;
-
-b.
-
-une analyse du marché (demande et offres concurrentes);
-
-c.
-
-un plan de financement et un budget prévisionnel pour l’édition concernée,
-ainsi que l’évolution prévue pour les éditions suivantes;
-
-d.
-
-un plan d’études détaillé définissant les enseignements, leurs contenus et les
-modes pédagogiques.
-
-3 Le
-
-règlement d’études indique au minimum les conditions et la procédure
-d’admission, les modalités de la formation et de l’évaluation des connaissances, les
-conditions de réussite et les instances organisatrices.
-Art. 8
-
-Admissibilité et admission
-
-1 Sont admissibles, sur dossier, aux programmes de MAS ou d’EM les titulaires d’un
-
-master ou diplôme EPF ou d’un titre universitaire reconnu équivalent.
-2 Les candidats ne satisfaisant pas à la condition visée à l’al. 1 mais témoignant d’un
-
-niveau de qualification adéquat, attesté par des acquis et une expérience professionnels, peuvent à titre exceptionnel être déclarés admissibles.
-3 Lorsque l’orientation ou l’organisation du programme l’exige, l’admission peut
-
-être subordonnée à des conditions supplémentaires telles que l’acquisition préalable
-de connaissances et de qualifications particulières, la capacité logistique ou la composition de l’assistance en fonction des profils et des parcours professionnels des
-candidats.
-Art. 9
-
-Titres
-
-1 L’EPFL décerne le Master of Advanced Studies (MAS) au participant ayant été
-
-admis comme étudiant régulier à un programme de MAS et ayant satisfait à toutes
-les modalités fixées par son règlement d’études.
-2 L’EPFL décerne le Executive Master (EM) au participant ayant été admis comme
-
-étudiant régulier à un programme d’EM et ayant satisfait à toutes les modalités
-fixées par son règlement d’études.
-3 Le titre est accompagné du Diploma supplement, qui décrit le niveau, le contexte,
-
-le contenu et le statut des études accomplies avec succès.
-4 Quiconque a été admis comme étudiant régulier et a suivi en totalité ou partielle-
-
-ment un programme de MAS ou d’EM sans obtenir le titre correspondant peut
-recevoir du directeur du programme un certificat de participation mentionnant les
-enseignements suivis et, le cas échéant, les crédits obtenus.
-
-4
-
-Formation continue à l'EPFL
-
-414.134.2
-
-Section 3
-Programmes de formation continue longue et de formation approfondie
-longue
-Art. 10
-
-Buts et étendue
-
-1 Les programmes de formation longue poursuivent les mêmes objectifs que les
-
-programmes de MAS et d’EM (art. 6, al. 1) mais ils sont axés sur une problématique
-particulière.
-2 L’EPFL décerne un certificat de formation longue pour les programmes qui cor-
-
-respondent à un minimum de 10 crédits ECTS.
-3 L’EPFL décerne un diplôme de formation longue pour les programmes qui corres-
-
-pondent à un minimum de 30 crédits ECTS.
-Art. 11
-
-Organisation
-
-Les dispositions relatives au business plan et au règlement d’études des programmes
-de MAS et d’EM (art. 7) s’appliquent par analogie.
-Art. 12
-
-Admissibilité et admission
-
-1 Sont admissibles, sur dossier, aux programmes de formation longue les titulaires
-
-d’un bachelor EPF ou les personnes d’un niveau universitaire reconnu équivalent.
-2 Les candidats ne satisfaisant pas à la condition visée à l’al. 1 mais témoignant d’un
-
-niveau de qualification adéquat, attesté par des acquis et une expérience professionnels, peuvent, à titre exceptionnel, être déclarés admissibles.
-3 Lorsque l’orientation ou l’organisation du programme l’exige, l’admission peut
-
-être subordonnée à des conditions supplémentaires telles que l’acquisition préalable
-de connaissances et de qualifications particulières par les candidats, la capacité
-logistique ou la composition de l’assistance en fonction des profils et des parcours
-professionnels des candidats.
-
-Section 4
-
-Sessions de formation continue courte
-
-Art. 13
-
-Buts et étendue
-
-1 Les sessions de formation continue courte (cours, séminaires, ateliers, journées de
-
-formation) ont pour buts l’actualisation des connaissances et le développement,
-l’approfondissement, le transfert ou le partage des savoir-faire dans les divers domaines de la pratique. Elles s’appuient sur les activités de recherche menées par les
-unités organisatrices.
-2 Elles conduisent à la remise d’un certificat de participation.
-
-5
-
-414.134.2
-Art. 14
-
-Haute école
-
-Organisation
-
-Les autorisations pour chaque session de formation continue courte se fondent sur
-un dossier comprenant un exposé succinct des objectifs, du contenu et du déroulement, le nom de l’organisateur responsable, ainsi qu’un budget prévisionnel.
-Art. 15
-
-Admissibilité et admission
-
-1 Sont admissibles aux sessions de formation continue courte les porteurs d’un titre
-
-universitaire, les spécialistes qualifiés et les professionnels témoignant d’un niveau
-de qualification adéquat.
-2 L’organisateur de la session statue sur l’admission des candidats, dont il peut
-
-limiter le nombre. Il communique la liste des participants à l’EFC.
-
-Section 5
-
-Finances de cours, partenariats et formation du personnel
-
-Art. 16
-
-Finances de cours
-
-Les finances de cours, les contributions aux frais et les éventuelles dispenses sont
-réglées par l’ordonnance du 31 mai 1995 sur les taxes du domaine des EPF2.
-Art. 17
-
-Partenariats
-
-1 Les partenariats avec d’autres institutions universitaires, pour des programmes de
-
-type MAS, EM ou formation longue, doivent faire l’objet de conventions spécifiques
-approuvées par les directions des institutions partenaires.
-2 Les titres décernés conjointement par l’EPFL et une institution partenaire sont
-régis pas ces conventions.
-
-Art. 18
-
-Formation du personnel de l’EPFL
+###### Art. 18 Formation du personnel de l’EPFL
 
 L’EPFL encourage son personnel à suivre des programmes et des sessions de formation continue.
 
-Section 6
+# Section 6 Dispositions finales et transitoires
 
-Dispositions finales et transitoires
+###### Art. 19 Abrogation et modification du droit en vigueur
 
-Art. 19
+### L’ordonnance du 13 décembre 1999 sur la postformation à l’Ecole polytechnique fédérale de Lausanne[^24] est abrogée.
 
-Abrogation et modification du droit en vigueur
+### et 3.
 
-1. L’ordonnance du 13 décembre 1999 sur la postformation à l’Ecole polytechnique
-fédérale de Lausanne3 est abrogée.
+### …[^25]
 
-2
-3
+###### Art. 20 Disposition transitoire
 
-6
+Les anciens titres visés à l’art. 10 de l’ordonnance du 13 décembre 1999 sur la postformation à l’Ecole polytechnique fédérale de Lausanne[^26] peuvent encore être décernés dans le cadre des éditions de programmes de postformation en cours au moment de l’entrée en vigueur de la présente ordonnance.
 
-RS 414.131.7
-[RO 2001 1499, 2002 2764, 2004 4335 annexe II ch. 3]
+###### Art. 21 Entrée en vigueur
 
-Formation continue à l'EPFL
+La présente ordonnance entre en vigueur le 1<sup>er</sup> septembre 2005.
 
-414.134.2
-
-2. L’ordonnance du 14 juin 2004 sur le contrôle des études à l’EPFL4 est modifiée
-comme suit:
-Art. 2, al. 2, let e
-...
-3. L’ordonnance du 8 mai 1995 concernant l’admission à l’Ecole polytechnique
-fédérale de Lausanne5 est modifiée comme suit:
-Section 5
-...
-Art. 14
-...
-Art. 20
-
-Disposition transitoire
-
-Les anciens titres visés à l’art. 10 de l’ordonnance du 13 décembre 1999 sur la
-postformation à l’Ecole polytechnique fédérale de Lausanne6 peuvent encore être
-décernés dans le cadre des éditions de programmes de postformation en cours au
-moment de l’entrée en vigueur de la présente ordonnance.
-Art. 21
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er septembre 2005.
-
-4
-5
-6
-
-RS 414.132.2. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 414.110.422.3. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-[RO 2001 1499]
-
-7
-
-414.134.2
-
-8
-
-Haute école
+[^1]: RS 414.110.37
+[^2]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 14 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 483).
+[^3]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 14 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 483).
+[^4]: Introduite par le ch. I de l’O de la Direction de l’EPFL du 14 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 483).
+[^5]: Anciennement let. d.
+[^6]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 14 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 483).
+[^7]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 14 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 483).
+[^8]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 14 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 483).
+[^9]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 14 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 483).
+[^10]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 14 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 483).
+[^11]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 14 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 483).
+[^12]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 14 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 483).
+[^13]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 14 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 483).
+[^14]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 14 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 483).
+[^15]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 14 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 483).
+[^16]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 14 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 483).
+[^17]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 14 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 483).
+[^18]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 14 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 483).
+[^19]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 14 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 483).
+[^20]: Introduite par le ch. I de l’O de la Direction de l’EPFL du 14 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 483).
+[^21]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 14 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 483).
+[^22]: RS 414.131.7
+[^23]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 14 déc. 2016, en vigueur depuis le 1er mars 2017 (RO 2017 483).
+[^24]: [RO 2001 1499, 2002 2764, 2004 4335 annexe II ch. 3]
+[^25]: Les mod. peuvent être consultées au RO 2005 4229.
+[^26]: [RO 2001 1499]
