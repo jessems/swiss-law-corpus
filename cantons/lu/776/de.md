@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "776"
 title: "Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes"
 lang: "de"
-version: "2010-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/776/versions/2511/show_as_json"
+version: "2017-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/776/versions/2991/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11237"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes
 
-vom 15.03.1994 (Stand 01.01.2010)
+vom 15.03.1994 (Stand 01.03.2017)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -62,7 +62,7 @@ beschliesst:
 
 <sup>1</sup> Wer über eine Dauerbewilligung für Ausnahmefahrzeuge, Ausnahmetransporte sowie für Sonntags- und Nachtfahrten verfügt, hat zusätzlich zur Behandlungsgebühr eine Abgabe zu entrichten.
 
-<sup>2</sup> Die Abgabe beträgt höchstens 500 Franken. Der Regierungsrat legt die Höhe für die einzelnen Bewilligungsarten fest.
+<sup>2</sup> Die Abgabe beträgt höchstens 600 Franken. Der Regierungsrat legt die Höhe für die einzelnen Bewilligungsarten fest. \*
 
 ###### § 7a \* Kontrollschilder
 
@@ -76,7 +76,7 @@ beschliesst:
 
 ###### § 9 \* Verwendung des Steuerertrags
 
-<sup>1</sup> Die Einnahmen aus den Verkehrssteuern sind, nach Abzug eines Prozentes für die Aufwendungen des Steuereinzugs durch das Strassenverkehrsamt, zu 80 Prozent für die Strassenaufwendungen des Kantons und der Gemeinden gemäss den §§ 83 und 83a des Strassengesetzes[^2], zu 5 Prozent für die kantonalen Aufwendungen für den öffentlichen Personenverkehr und den Schienengüterverkehr gemäss § 26 des Gesetzes über den öffentlichen Verkehr[^3] sowie zu 15 Prozent für die Aufwendungen der Verkehrspolizei zu verwenden.
+<sup>1</sup> Die Einnahmen aus den Verkehrssteuern sind, nach Abzug eines Prozentes für die Aufwendungen des Steuereinzugs durch das Strassenverkehrsamt, zu 75 Prozent für die Strassenaufwendungen des Kantons und der Gemeinden gemäss den §§ 83 und 83a des Strassengesetzes[^2] und zu 25 Prozent für die kantonalen Aufwendungen für den öffentlichen Personenverkehr und den Schienengüterverkehr gemäss § 26 des Gesetzes über den öffentlichen Verkehr[^3] zu verwenden. \*
 
 ###### § 10 Meldung nichtbezahlter Abgaben
 
@@ -139,7 +139,7 @@ beschliesst:
   -  mit und ohne Sozius bis 1 PS
   -  für jede weitere PS beträgt die Verkehrssteuer
   -  Bruchteile bis 0,5 PS fallen ausser Betracht, Bruchteile über 0,5 PS werden als volle PS berechnet.
-  -  Für dreirädrige Motorräder und Motorräder mit Seitenwagen wird ein Zuschlag von Fr. 60.– erhoben.
+  -  Für dreirädrige Motorräder und Motorräder mit Seitenwagen wird ein Zuschlag von Fr. 61.– erhoben.
 - c. Gesellschaftswagen und Kleinbusse
   -  für jeden im Fahrzeugausweis eingetragenen Fahrgast-Sitzplatz
 - d. \* Lieferwagen, Lastwagen, Sattelschlepper (ohne Sattelanhänger), Sattelmotorfahrzeuge, Motorwagen mit aufgebautem Nutzraum
@@ -206,7 +206,7 @@ beschliesst:
 
 ###### § 14 Steuerzuschlag
 
-<sup>1</sup> Der Regierungsrat kann ab 1. Januar 1995 für Motorfahrzeuge, welche die Abgasvorschriften der Verordnungen über die Abgasemissionen leichter Motorwagen, schwerer Motorwagen und von Motorrädern (FAV 1–3) nicht erfüllen, die Verkehrssteuer bis höchstens 30 Prozent erhöhen.
+<sup>1</sup> Der Regierungsrat kann die Verkehrssteuer für Motorfahrzeuge, welche um drei oder mehr Euro-Emissionskategorien schlechter eingestuft sind als die aktuell geltende, bis höchstens 30 Prozent erhöhen. Anpassungen erfolgen auf die nächste Steuerperiode. \*
 
 <sup>2</sup> Der Steuerzuschlag darf nur bei einem Halterwechsel oder bei erster Inverkehrsetzung im Kanton Luzern erhoben werden.
 
@@ -216,7 +216,7 @@ beschliesst:
 
 ###### § 15 Andere Verkehrssteuern
 
-<sup>1</sup> Verkehrssteuern bis zum Höchstbetrag von 50 Franken werden vom Regierungsrat für folgende Fahrzeugarten festgelegt:
+<sup>1</sup> Verkehrssteuern bis zum Höchstbetrag von 60 Franken werden vom Regierungsrat für folgende Fahrzeugarten festgelegt: \*
 
 - a. landwirtschaftliche Motorfahrzeuge,
 - b. Arbeitsanhänger,
@@ -230,22 +230,22 @@ beschliesst:
 
 <sup>1</sup> Für Fahrzeuge, die mit Händlerschildern gefahren werden, sind Kollektivsteuern zu entrichten. Sie betragen für
 
-- a. Motorwagen
-- b. Motorräder
-- c. Kleinmotorräder
-- d. landwirtschaftliche Motorfahrzeuge, Arbeitsmotorfahrzeuge, Anhänger
+- a. \* Motorwagen
+- b. \* Motorräder
+- c. \* Kleinmotorräder
+- d. \* landwirtschaftliche Motorfahrzeuge, Arbeitsmotorfahrzeuge, Anhänger
 
 ###### § 17 Fahrzeuge mit Wechselschildern
 
 <sup>1</sup> Für Fahrzeuge mit Wechselschildern ist die Steuer für das Fahrzeug mit dem höchsten Steueransatz (ohne Berücksichtigung des Steuerzuschlags nach § 14) zu entrichten.
 
-<sup>2</sup> Für jedes Wechselkontrollschild wird zusätzlich eine jährliche Verkehrssteuer bis zum Höchstbetrag von 500 Franken erhoben.
+<sup>2</sup> Für jedes Wechselkontrollschild wird zusätzlich eine jährliche Verkehrssteuer bis zum Höchstbetrag von 600 Franken erhoben. \*
 
 <sup>3</sup> Der Regierungsrat legt die Höhe der Verkehrssteuer nach Absatz 2 für die einzelnen Fahrzeugarten fest.
 
 ###### § 18 Fahrzeuge mit Tagesschildern
 
-<sup>1</sup> Für Fahrzeuge mit Tagesschildern wird eine Pauschalsteuer von höchstens 100 Franken erhoben.
+<sup>1</sup> Für Fahrzeuge mit Tagesschildern wird eine Pauschalsteuer von höchstens 102 Franken erhoben. \*
 
 <sup>2</sup> Der Regierungsrat legt die Höhe der Pauschale für die einzelnen Fahrzeugarten fest.
 
@@ -272,13 +272,115 @@ K 1994 705 | G 1994 81
 | Erlass | 15.03.1994 | 01.10.1994 | Erstfassung | K 1994 705 \| G 1994 81 |
 | Ingress | 28.04.2008 | 01.08.2008 | geändert | G 2008 256 |
 | § 5 Abs. 1, a. | 28.04.2008 | 01.08.2008 | geändert | G 2008 294 |
+| § 7 Abs. 2 | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
 | § 7a | 28.01.2002 | 01.05.2002 | eingefügt | G 2002 96 |
 | § 9 | 22.06.2009 | 01.01.2010 | geändert | G 2009 295 |
+| § 9 Abs. 1 | 12.12.2016 | 01.03.2017 | geändert | G 2017-027 |
 | § 12 Abs. 1, c. | 28.01.2002 | 01.05.2002 | geändert | G 2002 96 |
+| § 13 Abs. 1, a., 1. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 2. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 3. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 4. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 5. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 6. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 7. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 8. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 9. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 10. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 11. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 12. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 13. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 14. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 15. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 16. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 17. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 18. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 19. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 20. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 21. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 22. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 23. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 24. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 25. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 26. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 27. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 28. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 29. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 30. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 31. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 32. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 33. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, b., 1. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, b., 4. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, c., 1. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
 | § 13 Abs. 1, d. | 28.01.2002 | 01.05.2002 | geändert | G 2002 96 |
+| § 13 Abs. 1, d., 1. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, d., 2. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, d., 3. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, d., 4. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, d., 5. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, d., 6. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, d., 7. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, d., 8. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, d., 9. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, d., 10. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, d., 11. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, d., 12. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, d., 13. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, d., 14. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, d., 15. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, d., 16. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, d., 17. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, d., 18. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, d., 19. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, d., 20. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, d., 21. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, d., 22. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, d., 23. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, d., 24. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, d., 25. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, d., 26. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, d., 27. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
 | § 13 Abs. 1, e. | 28.01.2002 | 01.05.2002 | aufgehoben | G 2002 96 |
 | § 13 Abs. 1, f. | 28.01.2002 | 01.05.2002 | aufgehoben | G 2002 96 |
 | § 13 Abs. 1, g. | 28.01.2002 | 01.05.2002 | geändert | G 2002 96 |
+| § 13 Abs. 1, g., 1. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, g., 2. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, g., 3. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, g., 4. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, g., 5. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, g., 6. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, g., 7. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, g., 8. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, g., 9. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, g., 10. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, g., 11. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, g., 12. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, g., 13. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, g., 14. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, g., 15. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, g., 16. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, g., 17. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, g., 18. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, g., 19. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, g., 20. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, g., 21. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, g., 22. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, h., 1. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, h., 2. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, h., 3. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, h., 4. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, h., 5. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, h., 6. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, h., 7. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 14 Abs. 1 | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 15 Abs. 1 | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 16 Abs. 1, a. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 16 Abs. 1, b. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 16 Abs. 1, c. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 16 Abs. 1, d. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 17 Abs. 2 | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 18 Abs. 1 | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -294,6 +396,108 @@ K 1994 705 | G 1994 81
 | 28.04.2008 | 01.08.2008 | Ingress | geändert | G 2008 256 |
 | 28.04.2008 | 01.08.2008 | § 5 Abs. 1, a. | geändert | G 2008 294 |
 | 22.06.2009 | 01.01.2010 | § 9 | geändert | G 2009 295 |
+| 12.12.2016 | 01.03.2017 | § 7 Abs. 2 | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 9 Abs. 1 | geändert | G 2017-027 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 1. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 2. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 3. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 4. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 5. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 6. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 7. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 8. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 9. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 10. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 11. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 12. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 13. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 14. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 15. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 16. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 17. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 18. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 19. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 20. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 21. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 22. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 23. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 24. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 25. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 26. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 27. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 28. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 29. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 30. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 31. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 32. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, a., 33. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, b., 1. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, b., 4. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, c., 1. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, d., 1. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, d., 2. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, d., 3. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, d., 4. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, d., 5. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, d., 6. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, d., 7. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, d., 8. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, d., 9. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, d., 10. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, d., 11. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, d., 12. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, d., 13. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, d., 14. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, d., 15. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, d., 16. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, d., 17. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, d., 18. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, d., 19. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, d., 20. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, d., 21. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, d., 22. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, d., 23. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, d., 24. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, d., 25. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, d., 26. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, d., 27. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, g., 1. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, g., 2. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, g., 3. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, g., 4. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, g., 5. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, g., 6. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, g., 7. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, g., 8. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, g., 9. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, g., 10. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, g., 11. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, g., 12. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, g., 13. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, g., 14. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, g., 15. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, g., 16. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, g., 17. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, g., 18. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, g., 19. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, g., 20. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, g., 21. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, g., 22. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, h., 1. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, h., 2. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, h., 3. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, h., 4. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, h., 5. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, h., 6. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1, h., 7. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 14 Abs. 1 | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 15 Abs. 1 | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 16 Abs. 1, a. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 16 Abs. 1, b. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 16 Abs. 1, c. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 16 Abs. 1, d. | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 17 Abs. 2 | geändert | G 2017-022 |
+| 12.12.2016 | 01.03.2017 | § 18 Abs. 1 | geändert | G 2017-022 |
 
 [^1]: GR 1993 1016
 [^2]: SRL Nr. 755
