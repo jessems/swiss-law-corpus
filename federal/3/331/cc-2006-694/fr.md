@@ -4,8 +4,8 @@ sr: "331"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/694"
 title: "Ordonnance du 29 septembre 2006 sur le casier judiciaire (Ordonnance VOSTRA)"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/694/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-694-20150101-fr-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/694/20170301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-694-20170301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,12 @@ sur le casier judiciaire
 331
 
 (Ordonnance VOSTRA)
-du 29 septembre 2006 (Etat le 1er janvier 2015)
+du 29 septembre 2006 (Etat le 1er mars 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 367, al. 3 et 6, du code pénal (CP)1,
-vu l’art. 46a de la loi du 21 mars 1997 sur l’organisation du gouvernement et
-de l’administration2,
+vu l’art. 46a de la loi du 21 mars 1997 sur l’organisation du gouvernement et de
+l’administration2,
 arrête:
 
 Section 1
@@ -111,8 +111,8 @@ procéder aux rectifications qui s’imposent.
 le règlement sur le traitement des données.
 
 Section 3
-Données à saisir, droit de traiter des données
-et date à laquelle elles doivent être enregistrées
+Données à saisir, droit de traiter des données et date à laquelle elles
+doivent être enregistrées
 Art. 3
 
 Jugements
@@ -184,14 +184,6 @@ Sanctions
 1 L’enregistrement des jugements dans VOSTRA comprend l’inscription des sanc-
 
 tions suivantes:
-
-5
-6
-7
-8
-9
-10
-
 a.
 
 les peines principales;
@@ -213,10 +205,15 @@ e.
 
 le cautionnement préventif (art. 66 CP);
 
-f.10
+ebis.10 les expulsions pénales ordonnées en Suisse (art. 66a et 66abis CP et 49a et
+49abis CPM);
 
-les interdictions d’exercer une activité (art. 67 CP et art. 50 CPM), les interdictions de contact et les interdictions géographiques (art. 67b CP et art. 50b
-CPM);
+5
+6
+7
+8
+9
+10
 
 Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 4461).
@@ -225,8 +222,8 @@ Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1e
 (RO 2014 4461).
 RS 311.1
 RS 321.0
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4461).
+Introduite par le ch. I 10 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion
+pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
 
 3
 
@@ -234,6 +231,8 @@ Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1e
 
 Casier judiciaire
 
+f.11 les interdictions d’exercer une activité (art. 67 CP et art. 50 CPM), les interdictions de contact et les interdictions géographiques (art. 67b CP et art. 50b
+CPM);
 g.
 
 l’interdiction de conduire (art. 67b CP et 50abis CPM);
@@ -248,7 +247,7 @@ l’exclusion de l’armée (art. 48 et 49 CPM).
 
 2 L’enregistrement des sanctions infligées aux mineurs est régi par l’art. 366, al. 3
 
-et 3bis, CP.11
+et 3bis, CP.12
 Art. 5
 
 Décisions ultérieures
@@ -261,7 +260,7 @@ la révocation ou la non-révocation du sursis ou du sursis partiel à l’exéc
 de la peine; doivent également être enregistrées les conséquences d’une
 révocation ou de la non-révocation: la peine d’ensemble, l’avertissement, la
 prolongation du délai d’épreuve, l’assistance de probation et les règles de
-conduite (art. 46 et 95 CP, 40 CPM12 et 35, al. 2, DPMin13 en relation avec
+conduite (art. 46 et 95 CP, 40 CPM13 et 35, al. 2, DPMin14 en relation avec
 l’art 31 DPMin);
 
 b.
@@ -269,7 +268,7 @@ b.
 le remplacement d’une sanction par une autre, ordonné par un tribunal au
 sens des art. 62c, al. 3, 4 et 6, 63b, al. 5, 65, al. 1 et 2, CP et 32, al. 4 DPMin;
 
-c.14 pour les interdictions d’exercer une activité, les interdictions de contact et
+c.15 pour les interdictions d’exercer une activité, les interdictions de contact et
 les interdictions géographiques:
 1. la levée de l’interdiction (art. 67c, al. 4 à 6, CP, art. 19 DPMin, art. 50c,
 al. 4 à 6, CPM),
@@ -283,14 +282,16 @@ DPMin, art. 50d, al. 1, CPM),
 DPMin, art. 50, al. 6, et 50b, al. 5, CPM),
 6. la décision d’ordonner ou de lever une assistance de probation (art. 67c,
 al. 7, CP, art. 50c, al. 7, CPM).
-
 11
 12
 13
 14
+15
 
 4
 
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4461).
 Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 4461).
 RS 321.0
@@ -304,7 +305,7 @@ O VOSTRA
 
 Art. 6
 
-Décisions d’exécution et données relatives à l’exécution15
+Décisions d’exécution et données relatives à l’exécution16
 
 1 Sont enregistrés dans VOSTRA les décisions suivantes qui concernent l’exécution
 
@@ -316,7 +317,7 @@ les décisions rendues par l’autorité compétente ou le tribunal selon les di
 63b, al. 2, 4 et 5, 64a, al. 1 à 3, 95, al. 4 et 5, 86 (y compris la libération
 conditionnelle d’une peine privative de liberté prononcée en lieu et
 place d’une autre sanction), 87 et 89, al. 2,
-2. du DPMin16: les art. 18, 19, 28, al. 1, 29, al. 1 à 3 et 31, al. 1 à 3;
+2. du DPMin17: les art. 18, 19, 28, al. 1, 29, al. 1 à 3 et 31, al. 1 à 3;
 
 b.
 
@@ -325,26 +326,66 @@ la grâce et l’amnistie.
 2 Lorsqu’une personne fait l’objet d’une interdiction d’exercer une activité, d’une
 
 interdiction de contact ou d’une interdiction géographique au sens du CP ou du
-CPM17 et d’une peine privative de liberté ou d’une mesure entraînant une privation
+CPM18 et d’une peine privative de liberté ou d’une mesure entraînant une privation
 de liberté, l’autorité compétente pour l’exécution de la peine ou de la mesure enregistre les dates de début et de fin de celle-ci si le jugement qui la fonde doit être lui
-aussi enregistré dans VOSTRA.18
+aussi enregistré dans VOSTRA.19
 3 Dans le cas visé à l’al. 2, si la peine ou la mesure est assortie d’un sursis et que ce
 
 sursis est révoqué, la libération définitive au terme de l’exécution complète de la
 peine privative de liberté, ou la libération définitive au sens de l’art. 62b, al. 2, CP,
-est enregistrée dans VOSTRA.19
+est enregistrée dans VOSTRA.20
+4 Lorsqu’une
+
+personne fait l’objet d’une expulsion pénale ordonnée en Suisse,
+l’autorité compétente enregistre dans VOSTRA ou communique les décisions
+d’exécution et les données relatives à l’exécution générées ultérieurement, à savoir:
+
+16
+17
+18
+19
+20
+21
+22
+
+a.
+
+la date de départ effective ou fixée par l’autorité d’exécution, au sens de
+l’art. 17a de l’ordonnance du 19 septembre 2006 relative au code pénal et au
+code pénal militaire21, ainsi que la raison du départ: renvoi, extradition,
+transfèrement en vue d’une exécution de sanction à l’étranger, départ volontaire;
+
+b.
+
+le report de l’exécution de l’expulsion;
+
+c.
+
+la levée du report de l’exécution de l’expulsion.22
+
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4461).
+RS 311.1
+RS 321.0
+Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4461).
+Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4461).
+RS 311.01
+Introduit par le ch. I 10 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion
+pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+
+5
+
+331
+
+Casier judiciaire
+
 Art. 7
 
 Procédures pénales en cours
 
 Sont enregistrés dans VOSTRA:
-
-15
-16
-17
-18
-19
-
 a.
 
 les personnes, contre lesquelles une procédure pénale pour crime ou délit
@@ -358,21 +399,6 @@ b.
 
 les modifications notables des éléments mentionnés à la let. a, en particulier
 le transfert d’une procédure ainsi que la modification de l’inculpation.
-
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4461).
-RS 311.1
-RS 321.0
-Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4461).
-Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4461).
-
-5
-
-331
-
-Casier judiciaire
 
 Art. 8
 
@@ -392,27 +418,25 @@ Art. 9
 Exclusion de l’enregistrement
 
 Ne sont pas enregistrés au casier judiciaire:
-
-20
-21
-22
-23
-
-6
-
 a.
 
 les jugements prononcés en raison d’infractions contre des normes pénales
 de droit cantonal;
 
-b.
+b.23 les condamnations pour lesquelles il y a exemption de la peine et qui ne
+comprennent pas de mesures devant être enregistrées;
+bbis.24 les jugements étrangers qui ne prévoient qu’une expulsion;
 
-les condamnations pour lesquelles il y a exemption de peine;
+23
+24
+25
+
+6
 
 c.
 
 les acquittements qui ne prévoient comme sanction que la publication du
-jugement, (art. 68 CP et 50b CPM20), la confiscation (art. 69 à 72 CP et 51 à
+jugement, (art. 68 CP et 50b CPM25), la confiscation (art. 69 à 72 CP et 51 à
 52 CPM) ou l’allocation en faveur du lésé (art. 73 CP et 53 CPM);
 
 d.
@@ -425,14 +449,25 @@ e.
 les décisions:
 1. convertissant une peine pécuniaire ou une amende en travail d’intérêt
 général ou en peine privative de liberté,
-2. convertissant un travail d’intérêt général en peine pécuniaire, en
-amende ou en peine privative de liberté;
-3.21 convertissant une prestation personnelle en amende ou en privation de
-liberté,
-4.22 convertissant une amende en prestation personnelle ou en privation de
-liberté,
-5.23 convertissant une privation de liberté en prestation personnelle;
+Nouvelle teneur selon le ch. I 10 de l’O du 1er fév. 2017 sur la mise en oeuvre de
+l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+Introduite par le ch. I 10 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion
+pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+RS 321.0
 
+331
+
+O VOSTRA
+
+2.
+
+convertissant un travail d’intérêt général en peine pécuniaire, en
+amende ou en peine privative de liberté;
+3.26 convertissant une prestation personnelle en amende ou en privation de
+liberté,
+4.27 convertissant une amende en prestation personnelle ou en privation de
+liberté,
+5.28 convertissant une privation de liberté en prestation personnelle;
 f.
 
 les peines d’ordre et les peines disciplinaires;
@@ -441,25 +476,13 @@ g.
 
 les frais résultant d’un jugement.
 
-RS 321.0
-Introduit par le ch. I 2 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2013
-(RO 2010 5971).
-Introduit par le ch. I 2 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2013
-(RO 2010 5971).
-Introduit par le ch. I 2 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2013
-(RO 2010 5971).
-
-331
-
-O VOSTRA
-
 Art. 10
 
 Types de données et droit de traiter des données
 
 1 Les types de données de VOSTRA et les champs de données qui s’y rapportent
 
-sont réglés dans l’annexe 1.24
+sont réglés dans l’annexe 1.29
 2 Les autorisations des autorités fédérales et cantonales de traiter ces données sont
 
 présentées sous forme de tableaux récapitulatifs aux annexes 2 et 3, respectivement.
@@ -480,7 +503,27 @@ VOSTRA comme faisant partie intégrante du jugement ayant force exécutoire qui 
 enregistrées dans VOSTRA dans un délai de deux semaines à compter de l’ouverture de la procédure pénale ou de la modification opérée dans VOSTRA.
 4 L’enregistrement d’une procédure pénale pendante peut être ajourné aussi longtemps qu’il remet en cause le but de la procédure pénale.
 
-Art. 11a25
+26
+27
+28
+29
+
+Introduit par le ch. I 2 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2013
+(RO 2010 5971).
+Introduit par le ch. I 2 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2013
+(RO 2010 5971).
+Introduit par le ch. I 2 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2013
+(RO 2010 5971).
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4461).
+
+7
+
+331
+
+Casier judiciaire
+
+Art. 11a30
 
 Données relatives aux demandes d’extraits destinés à des particuliers
 et d’extraits spéciaux
@@ -519,20 +562,6 @@ les données concernant la confirmation visée à l’art. 371a, al. 2, CP.
 3 Certaines données de la banque auxiliaire sont transférées dans VOSTRA par le
 
 biais d’une interface électronique en vue de l’élaboration de l’extrait.
-24
-25
-
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4461).
-Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4461).
-
-7
-
-331
-
-Casier judiciaire
-
 4 Les types de données et les champs de données qui s’y rapportent sont réglés dans
 
 l’annexe 1a.
@@ -544,7 +573,7 @@ Elimination de données
 Art. 12
 1 Doivent être immédiatement éliminés de VOSTRA:
 
-a.26 les enregistrements opérés dans les cas visés aux art. 369 et 369a CP;
+a.31 les enregistrements opérés dans les cas visés aux art. 369 et 369a CP;
 b.
 
 les inscriptions relatives à des personnes dont une autorité a annoncé le
@@ -567,42 +596,39 @@ satisfaites.
 
 sursis partiel obéit aux dispositions régissant l’élimination des inscriptions relatives
 aux peines prononcées avec sursis (art. 369, al. 3, CP).
-3 Les délais pour l’élimination visés à l’art. 369a CP s’appliquent aussi aux interdic-
-
-tions d’exercer une profession ordonnées sur la base d’anciennes dispositions du CP
-ou du CPM27 pour protéger des mineurs ou d’autres personnes particulièrement
-vulnérables.28
-4 En cas de jugement étranger, est considérée comme durée de l’interdiction d’exer-
-
-cer une activité, de l’interdiction de contact ou de l’interdiction géographique celle
-inscrite dans le jugement.29
-5 Les
-
-données relatives aux demandes d’extraits destinés à des particuliers et
-d’extraits spéciaux destinés à des particuliers (art. 11a) sont éliminées un an après la
-date de dépôt de la demande.30
-
-26
-27
-28
-29
 30
+31
 
 8
 
+Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4461).
 Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4461).
-RS 321.0
-Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4461).
-Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4461).
-Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 4461).
 
 331
 
 O VOSTRA
+
+3 Les délais pour l’élimination visés à l’art. 369a CP s’appliquent aussi aux interdic-
+
+tions d’exercer une profession ordonnées sur la base d’anciennes dispositions du CP
+ou du CPM32 pour protéger des mineurs ou d’autres personnes particulièrement
+vulnérables.33
+4 En cas de jugement étranger, est considérée comme durée de l’interdiction d’exer-
+
+cer une activité, de l’interdiction de contact ou de l’interdiction géographique celle
+inscrite dans le jugement.34
+5 Les
+
+données relatives aux demandes d’extraits destinés à des particuliers et
+d’extraits spéciaux destinés à des particuliers (art. 11a) sont éliminées un an après la
+date de dépôt de la demande.35
+
+6 La demande de calcul de délai pour l’élimination d’un jugement prévoyant une
+
+expulsion pénale au sens de l’art 369, al. 5bis, 3e phrase, CP doit être remise à l’OFJ
+avec le certificat de naturalisation.36
 
 Section 5
 Autorités participantes et leurs obligations en matière
@@ -621,10 +647,18 @@ b.
 
 les jugements prononcés à l’étranger au sens de l’art. 3, al. 1, let. e;
 
-c.31 les jugements qui contiennent une interdiction d’exercer une activité, une
+c.37 les jugements qui contiennent une interdiction d’exercer une activité, une
 interdiction de contact ou une interdiction géographique;
-d.32 les décisions ultérieures au sens de l’art. 5, let. c.
+d.38 les décisions ultérieures au sens de l’art. 5, let. c.
 2 Il traite les demandes d’extraits de VOSTRA énumérées ci-après:
+
+32
+33
+34
+35
+36
+37
+38
 
 a.
 
@@ -637,6 +671,25 @@ celles qui émanent d’autorités fédérales non raccordées;
 c.
 
 celles qui émanent d’autorités étrangères.
+RS 321.0
+Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4461).
+Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4461).
+Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4461).
+Introduit par le ch. I 10 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion
+pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+Introduite par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4461).
+Introduite par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4461).
+
+9
+
+331
+
+Casier judiciaire
 
 3 Il traite les demandes d’extraits de casiers judiciaires étrangers déposées par des
 
@@ -646,7 +699,7 @@ autorités suisses raccordées.
 communique les condamnations et les décisions ultérieures concernant des
 ressortissants étrangers à l’Etat dont la personne condamnée est ressortissante,
 conformément à la Convention européenne du 20 avril 1959 d’entraide judiciaire en
-matière pénale33 et aux traités internationaux, dans la mesure où cet Etat est connu.
+matière pénale39 et aux traités internationaux, dans la mesure où cet Etat est connu.
 Le Département fédéral de justice et police (DFJP) peut édicter des directives concernant la communication de données du casier judiciaire aux autorités étrangères.
 Art. 14
 
@@ -654,32 +707,13 @@ Services de coordination des cantons
 
 1 Les services de coordination des cantons ont les tâches suivantes:
 
-a.34 ils enregistrent dans VOSTRA les procédures pénales en cours, les jugements, les décisions ultérieures et les décisions d’exécution des autorités
+a.40 ils enregistrent dans VOSTRA les procédures pénales en cours, les jugements, les décisions ultérieures et les décisions d’exécution des autorités
 cantonales non raccordées à VOSTRA, à l’exception des cas visés à l’art. 13,
 al. 1, let. c et d;
 b.
 
-31
-32
-33
-34
-
 ils établissent les extraits de VOSTRA pour les autorités cantonales qui ne
 sont pas raccordées;
-
-Introduite par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4461).
-Introduite par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4461).
-RS 0.351.1
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4461).
-
-9
-
-331
-
-Casier judiciaire
 
 c.
 
@@ -700,13 +734,29 @@ Art. 15
 Service de coordination de la justice militaire
 
 Le service de coordination de la justice militaire a les tâches suivantes:
-a.35 il enregistre dans VOSTRA les procédures pénales en cours, les jugements,
+a.41 il enregistre dans VOSTRA les procédures pénales en cours, les jugements,
 les décisions ultérieures et les décisions d’exécution des autorités de la justice militaire non raccordées à VOSTRA, à l’exception des cas visés à
 l’art. 13, al. 1, let. c et d;
 b.
 
+39
+40
+41
+
+10
+
 il établit les extraits de VOSTRA pour les autorités de la justice militaire qui
 ne sont pas raccordées;
+
+RS 0.351.1
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4461).
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4461).
+
+331
+
+O VOSTRA
 
 c.
 
@@ -721,8 +771,8 @@ effectue.
 
 Art. 16
 
-Autres autorités raccordées, habilitées à procéder
-à des enregistrements en ligne
+Autres autorités raccordées, habilitées à procéder à des
+enregistrements en ligne
 
 1 Les autorités suivantes saisissent les données dans VOSTRA, dans la mesure où
 
@@ -739,44 +789,52 @@ les autorités de la justice militaire;
 
 c.
 
-les autorités d’exécution des peines.
+les autorités d’exécution des peines;
 
-2 Font exception les cas visés à l’art. 13, al. 1, let. c et d.36
-
-35
-36
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4461).
-Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4461).
-
-331
-
-O VOSTRA
+d.42 les autorités cantonales chargées des questions relatives aux étrangers si
+elles sont compétentes pour l’exécution des expulsions pénales.
+2 Font exception les cas visés à l’art. 13, al. 1, let. c et d.43
 
 Art. 17
 
-Autorités non raccordées qui communiquent des données en vue
-de leur enregistrement
+Autorités non raccordées qui communiquent des données en vue de
+leur enregistrement
 
-1 Les autorités cantonales de la justice pénale et d’exécution des peines qui ne sont
+1 Les autorités cantonales de la justice pénale et d’exécution des peines et les autori-
 
-pas raccordées à VOSTRA communiquent leurs données au service de coordination
-cantonal compétent pour qu’il procède à leur enregistrement dans VOSTRA.
+tés cantonales chargées des questions relatives aux étrangers et responsables de
+l’exécution des expulsions pénales qui ne sont pas raccordées à VOSTRA communiquent leurs données au service de coordination cantonal compétent pour qu’il
+procède à leur enregistrement dans VOSTRA.44
 2 Les autorités de la justice militaire qui ne sont pas raccordées à VOSTRA commu-
 
 niquent leurs données à leur service de coordination pour qu’il procède à leur enregistrement dans VOSTRA. L’Office de l’auditeur en chef règle les détails.
 2bis Les services de coordination des cantons et de la justice militaire communiquent
-à l’OFJ les jugements et les décisions ultérieures visées à l’art. 13, al. 1, let. c et d.37
-3 Les autorités de la justice pénale de la Confédération qui ne sont pas raccordées à
+à l’OFJ les jugements et les décisions ultérieures visées à l’art. 13, al. 1, let. c et d.45
+3 Les autorités fédérales de la justice pénale et de l’entraide judiciaire qui ne sont pas
 
-VOSTRA, de même que les autorités administratives de la Confédération et des
-cantons qui rendent des prononcés pénaux en vertu du droit fédéral et ne sont pas
-raccordées à VOSTRA communiquent leur données à l’OFJ pour qu’il procède à
-leur enregistrement dans VOSTRA.
+raccordées à VOSTRA, de même que les autorités administratives de la Confédération et des cantons qui rendent des prononcés pénaux en vertu du droit fédéral et ne
+42
+43
+44
+45
+
+Introduite par le ch. I 10 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion
+pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4461).
+Nouvelle teneur selon le ch. I 10 de l’O du 1er fév. 2017 sur la mise en oeuvre de
+l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4461).
+
+11
+
+331
+
+Casier judiciaire
+
+sont pas raccordées à VOSTRA communiquent leurs données à l’OFJ pour qu’il
+procède à leur enregistrement dans VOSTRA.46
 4 Les autorités de la Confédération compétentes en matière de grâce ou d’amnistie
 
 communiquent les décisions octroyant la grâce ou l’amnistie à l’OFJ pour qu’il
@@ -806,18 +864,6 @@ d’une personne aux fins de vérifier l’exactitude des données enregistrées
 
 mesure où elles ont besoin de ces données en vue de l’accomplissement de leurs
 tâches légales.
-
-37
-
-Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4461).
-
-11
-
-331
-
-Casier judiciaire
-
 5 Les données du casier judiciaire au sens de l’art. 366, al. 2 à 4, CP ne peuvent être
 
 enregistrées ou conservées de manière isolée dans un nouveau fichier, a moins que
@@ -829,12 +875,24 @@ base légale expresse au sens formel du terme le leur permet et si cette transmi
 poursuit les mêmes buts que ceux pour lesquels elles ont obtenu lesdites données.
 Art. 19
 
-Obligation de renseigner des offices de l’état civil et des services
-de contrôle des habitants
+Obligation de renseigner des offices de l’état civil et des services de
+contrôle des habitants
 
 Les offices de l’état civil et les services de contrôle des habitants sont tenus de
 fournir gratuitement aux autorités habilitées à enregistrer des données dans
 VOSTRA les renseignements nécessaires à l’établissement de l’identité des personnes dont les données doivent être traitées.
+
+46
+
+12
+
+Nouvelle teneur selon le ch. I 10 de l’O du 1er fév. 2017 sur la mise en oeuvre de
+l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+
+331
+
+O VOSTRA
+
 Art. 20
 
 Communications concernant l’échec de la mise à l’épreuve
@@ -842,7 +900,7 @@ Communications concernant l’échec de la mise à l’épreuve
 1 Si l’autorité habilitée à enregistrer les données constate, au vu du jugement, qu’une
 
 peine avec sursis a été révoquée sans qu’une peine d’ensemble au sens des art. 46,
-al. 1, CP, 40, al. 1, CPM38 ou 31, al. 2, DPMin39 ait été prononcée, elle communique
+al. 1, CP, 40, al. 1, CPM47 ou 31, al. 2, DPMin48 ait été prononcée, elle communique
 la révocation à l’autorité qui est compétente pour l’exécution du jugement révoqué.
 2 Si l’OFJ constate, lors de l’enregistrement d’un jugement étranger, que l’acte jugé
 
@@ -863,18 +921,6 @@ l’autorité compétente pour l’exécution du solde de la peine qui est deven
 pénale durant le délai d’épreuve, l’autorité habilitée à enregistrer les données le
 communique à l’autorité de grâce compétente.
 
-38
-39
-
-12
-
-RS 321.0
-RS 311.1
-
-331
-
-O VOSTRA
-
 Section 6
 
 Communication des données
@@ -883,22 +929,37 @@ Art. 21
 
 Consultation en ligne
 
-1 La consultation en ligne est régie par les art. 367, al. 2, 2bis et 4, CP.40
+1 La consultation en ligne est régie par les art. 367, al. 2 à 2ter et 4, CP.49
 2 Au surplus, l’Office fédéral de la police peut consulter en ligne les données rela-
 
 tives aux jugements selon l’art. 366, al. 1, 2, 3, let. a, b et d, et 3bis, CP ainsi qu’à des
-procédures pénales en cours pour autant que cela soit nécessaire à l’accomplissement des tâches suivantes (art. 367, al. 3, CP):41
-a.42 prévention d’infractions selon art. 2, al. 1 et 2, de la loi fédérale du 21 mars
+procédures pénales en cours pour autant que cela soit nécessaire à l’accomplissement des tâches suivantes (art. 367, al. 3, CP):50
+a.51 prévention d’infractions selon art. 2, al. 1 et 2, de la loi fédérale du 21 mars
 1997 instituant des mesures visant au maintien de la sûreté intérieure
-(LMSI)43, pour autant qu’elle relève de son domaine de compétence;
+(LMSI)52, pour autant qu’elle relève de son domaine de compétence;
 
-40
-41
-42
-43
-44
+47
+48
+49
+50
+51
+52
 
-45
+RS 321.0
+RS 311.1
+Nouvelle teneur selon le ch. I 10 de l’O du 1er fév. 2017 sur la mise en oeuvre de
+l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4461).
+Nouvelle teneur selon le ch. 13 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
+RS 120
+
+13
+
+331
+
+Casier judiciaire
 
 b.
 
@@ -929,23 +990,38 @@ gestion du Bureau de communication en matière de blanchiment d’argent;
 g.
 
 adoption et levée de mesures d’éloignement à l’encontre d’étrangers en vertu
-de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers44 et préparation des décisions d’expulsion en vertu de l’art. 121, al. 2,
-de la Constitution45;
+de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers53 et préparation des décisions d’expulsion en vertu de l’art. 121, al. 2,
+de la Constitution54;
 
 h.
 
 transmission d’informations à l’Office européen de police en vertu de
 l’art. 355a CP, dans la mesure où Europol doit pouvoir disposer de ces données à des fins prévues aux let. a et b;
 
-Nouvelle teneur selon le ch. I 2 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2013
-(RO 2010 5971).
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4461).
-Nouvelle teneur selon le ch. 13 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6305).
-RS 120
-[RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11 1034
+i.55 …
+j.56 transmission d’informations aux bureaux SIRENE étrangers, pour autant que
+ces données soient nécessaires à la coordination et à l’exécution de mesures
+d’éloignement prononcées contre des étrangers.
+3 Au surplus, les autorités cantonales chargées des naturalisations au niveau du
 
+canton peuvent consulter en ligne les données relatives aux jugements selon
+l’art. 366, al. 1, 2, 3, let. a, b et d, et 3bis, CP ainsi qu’à des procédures pénales en
+cours pour autant que cela soit nécessaire à l’accomplissement d’une procédure de
+naturalisation (art. 367, al. 3, CP).57
+4 En outre, le Service de renseignement de la Confédération peut consulter en ligne
+
+les données relatives aux jugements selon l’art. 366, al. 1, 2, 3, let. a, b et d, et 3bis,
+
+53
+
+54
+55
+56
+57
+
+14
+
+[RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11 1034
 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685 ch. I 1 701
 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655 ch. I 1, 2005 5685
 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3 3459 annexe ch. 1 4745
@@ -953,25 +1029,19 @@ annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe 2 ch. I]. Voir actuelle
 16 déc. 2005 sur les étrangers (RS 142.20).
 
 RS 101
-
-13
+Abrogée par le ch. 13 de l’annexe à l’O du 12 déc. 2008, avec effet au 1er janv. 2009
+(RO 2008 6305).
+Introduite par le ch. I 10 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion
+pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+Introduit par le ch. I de l’O du 14 déc. 2007 (RO 2008 51). Nouvelle teneur selon le ch. I
+de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4461).
 
 331
 
-Casier judiciaire
+O VOSTRA
 
-i.46 …
-3 Au surplus, les autorités cantonales chargées des naturalisations au niveau du
-
-canton peuvent consulter en ligne les données relatives aux jugements selon
-l’art. 366, al. 1, 2, 3, let. a, b et d, et 3bis, CP ainsi qu’à des procédures pénales en
-cours pour autant que cela soit nécessaire à l’accomplissement d’une procédure de
-naturalisation (art. 367, al. 3, CP).47
-4 En outre, le Service de renseignement de la Confédération peut consulter en ligne
-
-les données relatives aux jugements selon l’art. 366, al. 1, 2, 3, let. a, b et d, et 3bis,
 CP ainsi qu’à des procédures pénales en cours pour autant que cela soit nécessaire à
-l’accomplissement des tâches suivantes (art. 367, al. 3, CP):48
+l’accomplissement des tâches suivantes (art. 367, al. 3, CP):58
 a.
 
 prévention d’infractions selon l’art. 2, al. 1 et 2, LMSI, pour autant qu’elle
@@ -995,8 +1065,20 @@ transmission d’informations à des autorités étrangères responsables de la
 sécurité dans le cadre de demandes de conformité (demandes de clearing);
 les données dont la transmission ne répond pas à l’intérêt de la personne
 concernée ne peuvent être communiquées à d’autres destinataires qu’avec le
-consentement de cette personne.49
+consentement de cette personne.59
 
+5 Les autorités cantonales chargées des questions relatives aux étrangers peuvent
+
+consulter en ligne les données relatives aux jugements selon l’art. 366, al. 1, 2, 3,
+let. a, b et d, et 3bis, CP ainsi qu’à des procédures pénales en cours pour autant que
+cela soit nécessaire dans le cadre de décisions au sens de la loi fédérale du
+16 décembre 2005 sur les étrangers60 devant être rendues sur la base de données
+pénales.61
+6 Les autorités visées aux al. 2 à 5 peuvent consulter les jugements qui contiennent
+
+une expulsion de Suisse aussi longtemps que la personne concernée est sous le coup
+de cette dernière. Si les délais déterminants au sens de l’art. 369, al. 1 à 5, CP sont
+plus longs, ce sont eux qui s’appliquent à la consultation.62
 Art. 22
 
 Extraits établis à la demande écrite destinés aux autorités suisses
@@ -1004,17 +1086,15 @@ Extraits établis à la demande écrite destinés aux autorités suisses
 1 Les autorités suivantes non raccordées à VOSTRA peuvent obtenir de VOSTRA
 
 un extrait des données nécessaires à l’accomplissement des tâches ci-après, relatives
-aux jugements selon l’art. 366, al. 1, 2, 3, let. a, b et d, et 3bis, CP:50
-
-46
-47
-48
-49
-50
-
-14
-
+aux jugements selon l’art. 366, al. 1, 2, 3, let. a, b et d, et 3bis, CP:63
 a.
+
+58
+59
+60
+61
+62
+63
 
 les autorités visées à l’art. 367,
 al. 2, CP:
@@ -1022,35 +1102,38 @@ al. 2, CP:
 dans l’accomplissement de leurs tâches
 légales au sens de l’art. 365, al. 2 CP;
 
-b.
-
-les autorités administratives
-de la Confédération et des cantons
-qui rendent des décisions pénales
-en vertu du droit fédéral:
-
-en vue de la conduite de procédures
-pénales;
-
-Abrogée par le ch. 13 de l’annexe à l’O du 12 déc. 2008, avec effet au 1er janv. 2009
-(RO 2008 6305).
-Introduit par le ch. I de l’O du 14 déc. 2007 (RO 2008 51). Nouvelle teneur selon le ch. I
-de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4461).
 Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 4461).
 Introduit par le ch. 13 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6305).
+RS 142.20
+Introduit par le ch. I 10 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion
+pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+Introduit par le ch. I 10 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion
+pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
 Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 4461).
 
-O VOSTRA
+15
 
 331
 
+Casier judiciaire
+
+b.
+
+les autorités administratives de la
+Confédération et des cantons qui
+rendent des décisions pénales en
+vertu du droit fédéral:
+
+en vue de la conduite de procédures
+pénales;
+
 c.
 
-le service de l’OFJ, compétent
-en matière d’entraide judiciaire
+le service de l’OFJ, compétent en
+matière d’entraide judiciaire
 internationale:
 
 aux fins des procédures internationales
@@ -1059,59 +1142,74 @@ d’entraide judiciaire et d’extradition;
 d.
 
 les autorités tutélaires cantonales
-et communales51:
+et communales64:
 
 en vue de l’adoption et de la levée de
-mesures tutélaires52;
+mesures tutélaires65;
 
-e.53 les autorités cantonales compétentes en vue de l’adoption et de la levée de
-en matière de privation de
+e.66 les autorités cantonales
+compétentes en matière de
+privation de liberté à des fins
+d’assistance:
+
+en vue de l’adoption et de la levée de
 mesures de privation de liberté à des
-liberté à des fins d’assistance:
 fins d’assistance;
+
 f.
 
-les autorités cantonales compétentes aux fins des contrôles de sécurité civils
-pour effectuer les contrôles de
+les autorités cantonales
+compétentes pour effectuer les
+contrôles de sécurité relatifs à
+des personnes:
+
+aux fins des contrôles de sécurité civils
 et militaires au sens de l’art. 2, al. 4, let.
-sécurité relatifs à des personnes:
-c, LMSI54;
+c, LMSI67;
 
 g.
 
-les autorités fédérales ou cantonales en vue de la conduite de procédures de
-compétentes pour exercer le droit de grâce;
-grâce:
+les autorités fédérales ou
+cantonales compétentes pour
+exercer le droit de grâce:
 
-h.55 …
+en vue de la conduite de procédures de
+grâce;
+
+h.68 …
+i.
+
+64
+
+65
+
+66
+67
+68
+69
+
+16
+
 le service de la Confédération
 compétent pour la protection
-des personnes au sens de l’art. 22,
-al. 1 LMSI:
+des personnes au sens de
+l’art. 22, al. 1 LMSI:
 
 en vue de l’appréciation du risque
 émanant de personnes susceptibles de
 représenter un danger pour des
-personnes à protéger au sens de
-l’art. 22, al. 1, LMSI.
+personnes à protéger au sens de l’art.
+22, al. 1, LMSI.
 
-j.56 l’Autorité fédérale de surveillance
+j.69 l’Autorité fédérale de surveillance
 en matière de révision:
 
 aux fins d’octroi ou de retrait de l’agrément à des réviseurs, experts-réviseurs
-ainsi qu’aux fins de prononcé de mesures à l’encontre de personnes physiques qui travaillent pour des entreprises de révision soumises à la
+ainsi qu’aux fins de prononcé de
+mesures à l’encontre de personnes
+physiques qui travaillent pour des
+entreprises de révision soumises à la
 surveillance de l’Etat.
-
-i.
-
-51
-
-52
-
-53
-54
-55
-56
 
 Depuis l’entrée en vigueur de la LF du 19 déc. 2008 (Protection de l’adulte, droit des
 personnes et droit de la filiation; RO 2011 725) le 1er janv. 2013: autorité cantonale de
@@ -1126,24 +1224,45 @@ Abrogée par le ch. I de l’O du 14 déc. 2007, avec effet au 15 fév. 2008 (RO
 Introduite par le ch. II de l’O du 14 nov. 2012, en vigueur depuis le 1er déc. 2012
 (RO 2012 6071).
 
-15
-
 331
 
-Casier judiciaire
+O VOSTRA
 
-1bis L’autorité cantonale au sens de l’art. 316, al. 1bis, du code civil57 peut demander
+1bis L’autorité cantonale au sens de l’art. 316, al. 1bis, du code civil70 peut demander
 un extrait de données relatives à des jugements selon l’art. 366, al. 1, 2, 3, let. a, b et
 d, et 3bis, CP et des procédures pénales en cours à des fins de vérification de
 l’aptitude des requérants conformément à l’art. 5, al. 6, de l’ordonnance du 29 juin
-2011 sur l’adoption58.59
+2011 sur l’adoption71.72
 1ter Les autorités non raccordées à VOSTRA peuvent obtenir, pour l’accomplisse-
 
 ment des tâches figurant à l’art. 367, al. 2bis, CP, un extrait des jugements selon
-l’art. 366, al. 1, 2, 3 et 3bis, CP.60
+l’art. 366, al. 1, 2, 3 et 3bis, CP.73
+1quater Les autorités non raccordées à VOSTRA visées à l’art. 367, al. 2, let. c à l, et
+2septies, CP et aux al. 1, let. b à j, et 1bis du présent article peuvent consulter les jugements qui contiennent une expulsion de Suisse aussi longtemps que la personne
+concernée est sous le coup de cette dernière. Si les délais déterminants au sens de
+l’art. 369, al. 1 à 5, CP sont plus longs, ce sont eux qui s’appliquent à la consultation.74
 2 Les autorités adressent leur demande écrite à l’OFJ ou au service de coordination
 
-du canton.61
+du canton.75
+Art. 22a76
+
+Communication de données au Secrétariat d’État aux migrations
+
+Pour le transfert des données relatives aux expulsions pénales dans le système
+d’information central sur la migration (SYMIC), l’OFJ communique spontanément
+au Secrétariat d’État aux migrations les données suivantes:
+a.
+
+les jugements exécutoires dans lesquels est prononcée une expulsion;
+
+b.
+
+les décisions et données au sens de l’art. 6, al. 4;
+
+c.
+
+les modifications concernant les expulsions.
+
 Art. 23
 
 Extraits destinés aux autorités étrangères
@@ -1155,39 +1274,15 @@ loi formelle le prévoit ou que l’Etat requérant accorde la réciprocité.
 2 Le DFJP peut édicter des directives concernant la communication d’extraits aux
 
 autorités étrangères.
-Art. 24
+70
+71
+72
 
-Extraits destinés à des particuliers. Principes62
+73
 
-1 La délivrance d’extraits du casier judiciaire à des particuliers est du ressort exclusif
-
-de l’OFJ.
-2 Le particulier doit justifier de son identité.
-3 L’OFJ ne peut délivrer un extrait concernant une tierce personne qu’avec l’accord
-écrit de cette dernière.63
-
-Art. 25
-
-Extraits destinés à des particuliers. Contenu64
-
-1 L’extrait destiné à des particuliers contient en tout cas celles des données concer-
-
-nant les personnes (annexe 1, ch. 1), qui sont énumérées ci-après:
-1.
-57
-58
-59
-
-60
-
-61
-62
-63
-64
-
-16
-
-nom, nom de naissance, prénom (ch. 1.2);
+74
+75
+76
 
 RS 210
 RS 211.221.36
@@ -1197,16 +1292,40 @@ depuis le 1er janv. 2015 (RO 2014 4461).
 Introduit par le ch. I 2 de l’O du 3 déc. 2010 (RO 2010 5971, 2011 5195). Nouvelle
 teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 4461).
+Introduit par le ch. I 10 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion
+pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
 Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 29 juin 2011 (O sur l’adoption), en
 vigueur depuis le 1er janv. 2012 (RO 2011 3637).
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4461).
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4461).
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4461).
+Introduit par le ch. I 10 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion
+pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
 
-O VOSTRA
+17
+
+331
+
+Casier judiciaire
+
+Art. 24
+
+Extraits destinés à des particuliers. Principes77
+
+1 La délivrance d’extraits du casier judiciaire à des particuliers est du ressort exclusif
+
+de l’OFJ.
+2 Le particulier doit justifier de son identité.
+3 L’OFJ ne peut délivrer un extrait concernant une tierce personne qu’avec l’accord
+écrit de cette dernière.78
+
+Art. 25
+
+Extraits destinés à des particuliers. Contenu79
+
+1 L’extrait destiné à des particuliers contient en tout cas celles des données concer-
+
+nant les personnes (annexe 1, ch. 1), qui sont énumérées ci-après:
+1.
+
+nom, nom de naissance, prénom (ch. 1.2);
 
 2.
 
@@ -1220,14 +1339,20 @@ lieu d’origine, nationalité (ch. 1.6);
 
 adresse (ch. 1.10).
 
-331
-
 2 Si le casier judiciaire contient un jugement qui, conformément à l’art. 371 CP, est
 
 mentionné dans l’extrait destiné à un particulier, doivent figurer dans cet extrait
 celles des données concernant les jugements (annexe 1, ch. 4) ou celles des données
-concernant les décisions ultérieures et les décisions d’exécution (annexe 1, ch. 5) qui
-sont mentionnées ci-après:
+concernant les décisions ultérieures, les décisions d’exécution et les exécutions
+(annexe 1, ch. 5) qui sont mentionnées ci-après:80
+
+77
+78
+79
+80
+
+18
+
 1.
 
 date du jugement, date de la notification et de l’entrée en force, autorité qui a
@@ -1263,12 +1388,25 @@ durée de la partie de la peine avec sursis (ch. 4.13);
 montant de l’amende, monnaie, peine privative de liberté de substitution
 (ch. 4.14);
 
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4461).
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4461).
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4461).
+Nouvelle teneur selon le ch. I 10 de l’O du 1er fév. 2017 sur la mise en oeuvre de
+l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+
+O VOSTRA
+
 9.
+
+331
 
 durée du délai d’épreuve (ch. 4.15);
 
 10. sorte de mesure (ch. 4.16);
-11.65pour les interdictions d’exercer une activité, les interdictions de contact et
+11.81pour les interdictions d’exercer une activité, les interdictions de contact et
 les interdictions géographiques: contenu de l’interdiction selon le dispositif
 du jugement, sans le nom de la ou des personnes avec qui le contact est
 interdit, date de début de l’interdiction, durée selon le dispositif du jugement, dates d’une éventuelle interruption (début et fin de l’exécution d’une
@@ -1276,20 +1414,11 @@ peine ou d’une mesure), date à laquelle l’interdiction recommence éventuel
 12. mention d’une éventuelle règle de conduite, d’une assistance de probation
 (ch. 4.19);
 13. peines accessoires (ch. 4.20);
+13bis.82 pour les expulsions: durée de l’expulsion selon le dispositif du jugement
+(ch. 4.22);
 14. date de la décision (ch. 5.2);
 15. autorité qui a statué (ch. 5.3);
 16. type de la décision (ch. 5.4);
-65
-
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4461).
-
-17
-
-331
-
-Casier judiciaire
-
 17. date de libération (ch.5.5);
 18. peine exécutée, non exécutée (ch. 5.6);
 19. mesure (levée, changement ou nouvelle mesure) (ch. 5.7);
@@ -1302,54 +1431,57 @@ Casier judiciaire
 25. reste de la peine (ch. 5.13);
 26. sursis à l’exécution de la peine prononcé ultérieurement (ch. 5.14);
 27. grâce et amnistie (ch. 5.15);
-28.66pour les interdictions d’exercer une activité, les interdictions de contact et
+28.83pour les interdictions d’exercer une activité, les interdictions de contact et
 les interdictions géographiques: données citées au ch. 11, indication de
 l’interdiction à laquelle se réfère la décision ultérieure, nouveau contenu
 selon le dispositif de la décision, sans le nom de la ou des personnes avec
+81
+82
+83
+
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4461).
+Introduit par le ch. I 10 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion
+pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4461).
+
+19
+
+331
+
+Casier judiciaire
+
 qui le contact est interdit, nouvelle durée, date d’entrée en force de la modification, date de la levée de l’interdiction, mesures d’accompagnement
-(ch. 5.16).
+(ch. 5.16);
+29.84pour les expulsions, les données suivantes, générées ultérieurement, relatives
+à l’exécution: date de départ effective ou, si elle est inconnue, date de départ
+fixée par l’autorité d’exécution, ainsi que raison du départ: renvoi, extradition, transfèrement en vue d’une exécution de sanction à l’étranger, départ
+volontaire (ch. 5.17).
 3 Si le casier judiciaire ne contient aucun jugement ni de jugement qui devrait être
 
 mentionné dans l’extrait destiné à un particulier, conformément à l’art. 371 CP,
 l’extrait porte la mention: ne figure pas au casier judiciaire.
-Art. 25a67
+Art. 25a85
 
-Extraits destinés à des particuliers. Durée pendant laquelle
-les données figurent sur l’extrait au sens de l’art. 371, al. 4, CP
+Extraits destinés à des particuliers. Durée pendant laquelle les
+données figurent sur l’extrait au sens de l’art. 371, al. 4, CP
 
 1 Lorsque le jugement ne contient pas de sanction au sens de l’art. 369 CP mais
 
 contient une interdiction au sens de l’art. 67, al. 2, 3, ou 4, ou 67b CP, ou de
-l’art. 50, al. 2, 3 ou 4, ou 50b CPM68, la durée déterminante en vertu de l’art. 369 CP
+l’art. 50, al. 2, 3 ou 4, ou 50b CPM86, la durée déterminante en vertu de l’art. 369 CP
 est de dix ans après son entrée en force. En application de l’art. 371, al. 4, CP, le
 jugement cesse de figurer sur l’extrait destiné à des particuliers cinq ans après son
 entrée en force. L’art. 371, al. 5, CP est applicable.
 2 Lorsque le jugement ne contient pas de sanction au sens de l’art. 369 CP ni
 
 d’interdiction au sens de l’al. 1, mais contient une interdiction au sens de l’art. 16a
-DPMin69, la durée déterminante en vertu de l’art. 369 CP est de sept ans après son
+DPMin87, la durée déterminante en vertu de l’art. 369 CP est de sept ans après son
 entrée en force. En application de l’art. 371, al. 4, CP, le jugement figure sur l’extrait
-66
-67
-68
-69
-
-18
-
-Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4461).
-Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4461).
-RS 321.0
-RS 311.1
-
-331
-
-O VOSTRA
-
 destiné à des particuliers trois ans et demi après son entrée en force, si les conditions
 de l’art. 371, al. 2, CP sont remplies. L’art. 371, al. 5, CP est applicable.
-Art. 25b70
+Art. 25b88
 
 Extrait spécial. Principes
 
@@ -1362,7 +1494,29 @@ l’art. 371a, al. 2, CP.
 3 L’OFJ ne peut délivrer un extrait spécial concernant une tierce personne qu’avec
 
 l’accord écrit de cette dernière.
-Art. 25c71
+
+84
+85
+86
+87
+88
+
+20
+
+Introduit par le ch. I 10 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion
+pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4461).
+RS 321.0
+RS 311.1
+Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4461).
+
+331
+
+O VOSTRA
+
+Art. 25c89
 
 Extrait spécial. Confirmation de l’employeur ou de l’organisation
 
@@ -1398,18 +1552,13 @@ produire l’extrait spécial pour exercer ou poursuivre l’activité concerné
 3 La confirmation est valable trois mois à compter de son établissement.
 4 L’OFJ contrôle par sondage le contenu des confirmations.
 
-Art. 25d72
+Art. 25d90
 
 Extrait spécial. Contenu
 
 1 L’extrait spécial contient en tout cas celles des données concernant les personnes
 
 (annexe 1, ch. 1) qui sont énumérées ci-après:
-
-70
-71
-72
-
 a.
 
 nom, nom de naissance, prénom (ch. 1.2);
@@ -1417,19 +1566,6 @@ nom, nom de naissance, prénom (ch. 1.2);
 b.
 
 date de naissance (ch. 1.4);
-
-Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4461).
-Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4461).
-Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4461).
-
-19
-
-331
-
-Casier judiciaire
 
 c.
 
@@ -1451,26 +1587,33 @@ contact ni d’interdiction géographique ordonnée pour protéger des mineurs o
 personnes particulièrement vulnérables enregistrée».
 4 Les jugements qui contiennent une interdiction d’exercer une profession ordonnée
 
-sur la base d’anciennes dispositions du CP ou du CPM73 pour protéger des mineurs
+sur la base d’anciennes dispositions du CP ou du CPM91 pour protéger des mineurs
 ou d’autres personnes particulièrement vulnérables figurent sur l’extrait spécial.
-Art. 25e74
+89
+90
+
+Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4461).
+Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4461).
+
+21
+
+331
+
+Casier judiciaire
+
+Art. 25e92
 
 Extrait spécial. Définition des activités pour lesquelles un extrait
 spécial peut être exigé selon l’art. 371a CP
 
 1 Les termes «activité professionnelle» et «activité non professionnelle organisée»
 
-sont définis à l’art. 67a, al. 1, CP et à l’art. 50a, al. 1, CPM75.
+sont définis à l’art. 67a, al. 1, CP et à l’art. 50a, al. 1, CPM93.
 2 Sont des activités impliquant des contacts réguliers avec des mineurs ou d’autres
 
 personnes particulièrement vulnérables:
-
-73
-74
-75
-
-20
-
 a.
 
 les activités exercées spécifiquement en contact direct avec des mineurs ou
@@ -1491,17 +1634,8 @@ b.
 d’autres activités exercées surtout ou régulièrement dans des établissements
 qui offrent les prestations visées à la let. a, à l’exception de celles dont il est
 certain, du fait de leur emplacement ou de leur horaire, qu’elles ne peuvent
-
-RS 321.0
-Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4461).
-RS 321.0
-
-331
-
-O VOSTRA
-
 pas impliquer de contacts avec des mineurs ou d’autres personnes particulièrement vulnérables.
+
 3 On entend par personnes particulièrement vulnérables au sens de l’art. 67, al. 2, CP
 
 des personnes qui ne peuvent pas accomplir les actes ordinaires de la vie ou déterminer entièrement leur existence sans l’assistance d’autrui en raison de leur âge,
@@ -1512,8 +1646,25 @@ Section 7
 Droit d’accès des personnes concernées
 
 Art. 26
-1 Toute personne peut demander à l’OFJ si une inscription la concernant est enregistrée dans VOSTRA. Si tel est le cas elle peut consulter l’intégralité de cette inscription; les restrictions du droit d’accès au sens de l’art. 9 de la loi fédérale du 19 juin
-1992 sur la protection des données (LPD)76 sont réservées.
+1 Toute personne peut demander à l’OFJ si une inscription la concernant est enregistrée dans VOSTRA. Si tel est le cas elle peut consulter l’intégralité de cette inscrip-
+
+91
+92
+93
+
+22
+
+RS 321.0
+Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4461).
+RS 321.0
+
+331
+
+O VOSTRA
+
+tion; les restrictions du droit d’accès au sens de l’art. 9 de la loi fédérale du 19 juin
+1992 sur la protection des données (LPD)94 sont réservées.
 2 Toute personne qui entend faire valoir son droit d’accès doit justifier de son identi-
 
 té et présenter une demande écrite.
@@ -1541,12 +1692,12 @@ Sécurité des données
 a.
 
 l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration
-fédérale77;
+fédérale95;
 
 b.
 
 l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des
-données78.
+données96.
 
 2 Les autorités raccordées adoptent, chacune dans leur ressort, les mesures organisa-
 
@@ -1554,20 +1705,6 @@ tionnelles et techniques nécessaires qui découlent de ces textes.
 3 L’OFJ veille à ce que le respect des mesures de sécurité informatique soit contrôlé
 
 auprès des autorités raccordées.
-76
-77
-78
-
-RS 235.1
-RS 172.010.58
-RS 235.11
-
-21
-
-331
-
-Casier judiciaire
-
 Art. 28
 
 Journalisation
@@ -1582,18 +1719,32 @@ Spécifications techniques
 à la technique d’information et de communication de la Confédération.
 2 Le DFJP règle les modalités dans des directives.
 
+94
+95
+96
+
+RS 235.1
+RS 172.010.58
+RS 235.11
+
+23
+
+331
+
+Casier judiciaire
+
 Section 9
 
 Emoluments et répartition des charges financières
 
 Art. 30
 
-Emoluments pour les extraits destinés à des particuliers
-et les extraits spéciaux79
+Emoluments pour les extraits destinés à des particuliers et
+les extraits spéciaux97
 
 1 L’OFJ perçoit un émolument de 20 francs pour la délivrance d’un extrait ou d’un
 
-extrait spécial du casier judiciaire à un particulier.80
+extrait spécial du casier judiciaire à un particulier.98
 2 Lorsque plusieurs extraits concernant la même personne sont demandés, l’OFJ
 
 perçoit un émolument de 20 francs par extrait.
@@ -1602,7 +1753,7 @@ perçoit un émolument de 20 francs par extrait.
 
 aux prestations effectuées par des tiers, le coût des prestations fournies en matière de
 trafic des paiements et de recouvrement, ainsi que pour la transmission, la communication et l’exécution d’une commande.
-5 Au demeurant, l’ordonnance générale du 8 septembre 2004 sur les émoluments81
+5 Au demeurant, l’ordonnance générale du 8 septembre 2004 sur les émoluments99
 
 est applicable.
 Art. 31
@@ -1621,22 +1772,6 @@ tion sur leur territoire.
 
 appareils.
 
-79
-80
-81
-
-22
-
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4461).
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4461).
-RS 172.041.1
-
-331
-
-O VOSTRA
-
 Section 10
 
 Recherche, planification et statistique
@@ -1646,7 +1781,25 @@ Art. 32
 Droit applicable
 
 Le traitement à des fins de recherche, de planification et de statistique de données
-personnelles enregistrées dans VOSTRA est régi par l’art. 22 LPD 82.
+personnelles enregistrées dans VOSTRA est régi par l’art. 22 LPD 100.
+
+97
+
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4461).
+98
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4461).
+99
+RS 172.041.1
+100 RS 235.1
+
+24
+
+331
+
+O VOSTRA
+
 Art. 33
 
 Communication des données
@@ -1667,27 +1820,25 @@ Art. 34
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 1er décembre 1999 sur le casier judiciaire informatisé83 est abrogée.
+L’ordonnance du 1er décembre 1999 sur le casier judiciaire informatisé101 est abrogée.
 Art. 35
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2007.
 
-82
-83
+101
 
-RS 235.1
 [RO 1999 3509, 2000 2964, 2003 3669 annexe ch. 7 5267 annexe ch. 1, 2004 4813
 annexe ch. 9, 2006 939]
 
-23
+25
 
 331
 
 Casier judiciaire
 
-Annexe 184
+Annexe 1102
 (art. 10, al. 1)
 
 Types de données et champs de données
@@ -1785,6 +1936,16 @@ Numéro attribué aux données concernant les personnes selon ch. 1.1
 
 Date de l’ouverture de la procédure
 
+102
+
+26
+
+Mise à jour selon le ch. II al. 1 de l’O du 19 nov. 2014 (RO 2014 4461) et le ch. I 10 de
+l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le
+1er mars 2017 (RO 2017 563).
+
+O VOSTRA
+
 3.3
 
 Direction de la procédure compétente
@@ -1793,24 +1954,15 @@ Direction de la procédure compétente
 
 Numéro de référence utilisé par la direction de la procédure compétente
 
-84
-
-24
-
-Mise à jour selon le ch. II al. 1 de l’O du 19 nov. 2014, en vigueur depuis le
-1er janv. 2015 (RO 2014 4461).
-
-O VOSTRA
-
 3.5
 
 Infractions reprochées au prévenu
 
+331
+
 4.
 
 Données concernant les jugements
-
-331
 
 4.1
 
@@ -1905,16 +2057,20 @@ Peines accessoires
 4.21
 
 Règles de la fixation de la peine
-
-25
+27
 
 331
 
 Casier judiciaire
 
+4.22
+
+pour les expulsions: durée de l’expulsion selon le dispositif du jugement
+
 5.
 
-Données concernant les décisions ultérieures et les décisions d’exécution
+Données concernant les décisions ultérieures, les décisions
+d’exécution et les exécutions
 
 5.1
 
@@ -1984,10 +2140,17 @@ l’interdiction à laquelle se réfère la décision ultérieure, nouveau conte
 selon le dispositif de la décision, nouvelle durée, date d’entrée en force de la
 modification, date de la levée de l’interdiction, mesures d’accompagnement
 
+5.17
+
+pour les expulsions, les données suivantes, générées ultérieurement, relatives
+à l’exécution: date de départ effective ou, si elle est inconnue, date de départ
+fixée par l’autorité d’exécution, ainsi que raison du départ: renvoi, extradition, transfèrement en vue d’une exécution de sanction à l’étranger, départ
+volontaire
+
 6.
 
-Données concernant les demandes adressées à des casiers judiciaires à
-l’étranger
+Données concernant les demandes adressées à des casiers
+judiciaires à l’étranger
 
 6.1
 
@@ -2005,21 +2168,27 @@ Mention d’une éventuelle détention
 
 Autorité requérante, date de la demande
 
-6.5
-
-Autorité étrangère sollicitée
-
-26
-
-331
+28
 
 O VOSTRA
 
-Annexe 1a85
+6.5
+
+331
+
+Autorité étrangère sollicitée
+
+29
+
+331
+
+Casier judiciaire
+
+Annexe 1a103
 (art. 11a, al. 4)
 
-Types de données et champs de données concernant
-les demandes d’extraits destinés à des particuliers et d’extraits
+Types de données et champs de données concernant les
+demandes d’extraits destinés à des particuliers et d’extraits
 spéciaux destinés à des particuliers
 1.
 
@@ -2106,9 +2275,19 @@ Mode de commande
 
 Date et heure de l’envoi groupé des commandes faites au guichet postal
 
+103
+
+Introduite par le ch. II al. 2 de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4461).
+
+30
+
+O VOSTRA
+
 3.
 
-Données concernant le traitement des demandes après leur réception
+Données concernant le traitement des demandes après leur
+réception
 
 3.1
 
@@ -2118,20 +2297,11 @@ Statut du traitement de la demande
 
 Date et heure de la saisie électronique de la demande à l’OFJ
 
+331
+
 3.3
 
 Commentaire du soutien technique
-
-85
-
-Introduite par le ch. II al. 2 de l’O du 19 nov. 2014, en vigueur depuis le
-1er janv. 2015 (RO 2014 4461).
-
-27
-
-331
-
-Casier judiciaire
 
 3.4
 
@@ -2232,11 +2402,16 @@ En cas d’envoi en recommandé: numéro du recommandé
 5.7
 
 Envoi d’un extrait authentifié: date et heure
+31
+
+331
+
+Casier judiciaire
 
 6.
 
-Données concernant la confirmation de l’employeur ou de l’organisation en
-cas de commande d’un extrait spécial
+Données concernant la confirmation de l’employeur ou de
+l’organisation en cas de commande d’un extrait spécial
 
 6.1
 
@@ -2254,12 +2429,6 @@ Numéro de téléphone de l’employeur ou de l’organisation
 
 Adresse de messagerie électronique de l’employeur ou de l’organisation
 
-28
-
-O VOSTRA
-
-331
-
 6.5
 
 Nom de la personne ayant part à la procédure d’engagement
@@ -2272,19 +2441,33 @@ Date d’établissement de la confirmation
 
 Description de l’activité du particulier auprès de l’employeur ou de l’organisation
 
-29
+32
 
 331
 
-Casier judiciaire
+O VOSTRA
 
-Annexe 286
+Annexe 2104
 (art. 8, al. 3 et 10, al. 2)
 
 Autorisations de traitement des données dans le casier judiciaire accordées aux autorités fédérales
 C = Consultation
 E = Enregistrement (enregistrement initial ou mutation) y compris consultation
 N = Notification sans consultation
+
+104
+
+33
+
+Nouvelle teneur selon le ch. II 13 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération (RO 2009 6937). Mise à jour selon le
+II de l’O du 14 nov. 2012 (RO 2012 6071), le ch. I 2 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 5971), le ch. II al. 3 de l’O du
+19 nov. 2014 (RO 2014 4461) et le ch. I 10 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017
+(RO 2017 563).
+
+331
+
+Casier judiciaire
+
 Nom du champ
 de données
 
@@ -2299,18 +2482,19 @@ Service de Secréta- Secréta- Secréta- Organe
 fédéral de de justice fédéral de militaire de l’armée compétent renseigne- riat d’Etat riat
 riat d’Etat d’exécud’Etat
 la justice pénale
+aux
+tion du
 la police
 (DBC 1) du DDPS ment de la aux
 aux
-tion du
-aux
+migraservice
 pour les
-Confédé- migramigraservice
+Confédé- migra105
 Casier
 migra- tions
-contrôles ration
-tions87
 civil
+contrôles ration
+tions
 judiciaire
 tions
 de sécurité
@@ -2347,12 +2531,6 @@ compétentes en
 matière
 d’amnistie
 
-C
-
-C
-
-–
-
 1. Données concernant les personnes
 Numéro
 C
@@ -2364,11 +2542,34 @@ concernant les
 personnes
 (no de système
 successif)
-86
+E
+E
+C
+Nom, nom
+de naissance,
+prénom
+Anciens noms E
+C
+C
+Date, lieu, pays E
+E
+C
+de naissance
+Sexe
+E
+E
+C
+Lieu d’origine, E
+E
+C
+nationalité
+Parents
+E
+E
+C
+105
 
-87
-
-30
+34
 
 C
 
@@ -2390,11 +2591,144 @@ C
 
 C
 
-Nouvelle teneur selon le ch. II 13 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération (RO 2009 6937). Mise à jour selon le
-II de l’O du 14 nov. 2012 (RO 2012 6071) et le ch. I 2 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 5971) et le ch. II al. 3 de l’O du 19
-nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4461).
+C
+
+C
+
+–
+
+E
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+E
+
+C
+
+C
+
+C
+
+–
+
+C
+E
+
+C
+C
+
+C
+C
+
+C
+C
+
+C
+C
+
+C
+C
+
+C
+C
+
+C
+C
+
+C
+E
+
+C
+C
+
+C
+C
+
+C
+C
+
+–
+–
+
+E
+E
+
+C
+C
+
+C
+C
+
+C
+C
+
+C
+C
+
+C
+C
+
+C
+C
+
+C
+C
+
+E
+E
+
+C
+C
+
+C
+C
+
+C
+C
+
+–
+–
+
+E
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+E
+
+C
+
+C
+
+C
+
+–
+
 La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles
-(RS 170.512.1).
+(RO 2004 4937).
 
 331
 
@@ -2421,7 +2755,7 @@ tion du
 aux
 pour les
 Confédé- migramigraservice
-87
+105
 Casier
 migra- tions
 contrôles ration
@@ -2464,19 +2798,6 @@ matière
 d’amnistie
 
 E
-Nom, nom
-de naissance,
-prénom
-Anciens noms E
-Date, lieu, pays E
-de naissance
-Sexe
-E
-Lieu d’origine, E
-nationalité
-Parents
-E
-E
 Etat civil,
 conjoint ou
 conjointe
@@ -2485,8 +2806,50 @@ E
 domicile
 inconnu, sans
 domicile fixe
+Note à usage E
+interne (informations supplémentaires
+destinées à
+l’identification
+de personnes)
+Titre de séjour E
+(ressortissants
+étrangers)
+C
+Mention
+d’un éventuel
+jugement
 
-31
+35
+
+E
+
+C
+
+E
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+E
+
+C
+
+C
+
+C
+
+–
 
 E
 
@@ -2519,138 +2882,33 @@ C
 –
 
 C
-E
 
-C
-C
-
-C
-E
-
-C
 C
 
 C
+
 C
 
 C
+
 C
 
 C
+
 C
 
 C
+
 C
 
 C
+
 C
 
 C
-C
 
 C
-E
 
-C
-C
-
-C
-C
-
-C
-C
-
-–
-–
-
-E
-E
-
-C
-C
-
-E
-E
-
-C
-C
-
-C
-C
-
-C
-C
-
-C
-C
-
-C
-C
-
-C
-C
-
-C
-C
-
-E
-E
-
-C
-C
-
-C
-C
-
-C
-C
-
-–
-–
-
-E
-E
-
-C
-C
-
-E
-E
-
-C
-C
-
-C
-C
-
-C
-C
-
-C
-C
-
-C
-C
-
-C
-C
-
-C
-C
-
-E
-E
-
-C
-C
-
-C
-C
-
-C
-C
-
-–
 –
 
 E
@@ -2659,7 +2917,29 @@ C
 
 E
 
+–
+
 C
+
+C
+
+C
+
+C
+
+C
+
+–
+
+C
+
+C
+
+C
+
+C
+
+–
 
 C
 
@@ -2673,7 +2953,15 @@ C
 
 C
 
-E
+C
+
+C
+
+C
+
+C
+
+C
 
 C
 
@@ -2708,7 +2996,7 @@ la police
 aux
 migraservice
 pour les
-Confédé- migra87
+Confédé- migra105
 Casier
 migra- tions
 civil
@@ -2750,17 +3038,6 @@ compétentes en
 matière
 d’amnistie
 
-Note à usage E
-interne (informations supplémentaires
-destinées à
-l’identification
-de personnes)
-Titre de séjour E
-(ressortissants
-étrangers)
-Mention d’un C
-éventuel
-jugement
 Mention d’une C
 éventuelle
 procédure
@@ -2772,233 +3049,72 @@ suspens auprès
 d’un casier
 judiciaire à
 l’étranger
-
-32
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-–
-
-E
-
-C
-
-E
-
-–
-
-C
-
-C
-
-C
-
-C
-
-C
-
-–
-
-C
-
-C
-
-C
-
-C
-
-–
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-–
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-–
-
-C
-
-–
-
-C
-
-C
-
-–
-
-–
-
-–
-
-C
-
-C
-
-C
-
-–
-
-C
-
-C
-
-C
-
-C
-
-C
-
-–
-
-C
-
-C
-
-C
-
-C
-
-–
-
-331
-
-O VOSTRA
-
-Nom du champ
-de données
-
-avec accès direct (en ligne)
-
-par la voie écrite
-
-Office
-Service de Secréta- Secréta- Secréta- Organe
-Autorités Office
-Justice Personnel Service
-fédéral de de justice fédéral de militaire de l’armée compétent renseigne- riat d’Etat riat
-riat d’Etat d’exécula justice pénale
-d’Etat
-la police
-(DBC 1) du DDPS ment de la aux
-aux
-tion du
-aux
-pour les
-Confédé- migramigraservice
-87
-Casier
-migra- tions
-contrôles ration
-tions
-civil
-judiciaire
-tions
-de sécurité
-Asile
-Naturarelatifs aux
-Etrangers lisation
-personnes
-
-Autorités
-administratives de la
-Confédération, qui
-rendent des
-décisions
-pénales
-
-Office
-Service
-Autorités
-fédéral de fédéral de
-compéla justice sécurité
-tentes en
-(SFS) et
-matière
-Entraide Autorité
-de grâce
-judiciaire fédérale de
-surveillance
-en matière de
-révision
-(ASR)
-
-Autorités
-compétentes en
-matière
-d’amnistie
-
 Dates de la
+C
 première
 inscription et
 de la dernière
 mutation
 
 C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+–
+
+C
+
+–
+
+C
+
+C
+
+–
+
+–
+
+–
+
+C
+
+C
+
+C
+
+–
+
+C
+
+C
+
+C
+
+C
+
+C
+
+–
+
+C
+
+C
+
+C
+
+C
+
+–
 
 C
 
@@ -3078,49 +3194,74 @@ C
 –
 –
 
-C
+36
 
-C
+331
 
-C
+O VOSTRA
 
-–
+Nom du champ
+de données
 
-C
+avec accès direct (en ligne)
 
-–
+par la voie écrite
 
-C
+Office
+Service de Secréta- Secréta- Secréta- Organe
+Autorités Office
+Justice Personnel Service
+fédéral de de justice fédéral de militaire de l’armée compétent renseigne- riat d’Etat riat
+riat d’Etat d’exécula justice pénale
+d’Etat
+la police
+(DBC 1) du DDPS ment de la aux
+aux
+tion du
+aux
+pour les
+Confédé- migramigraservice
+105
+Casier
+migra- tions
+contrôles ration
+tions
+civil
+judiciaire
+tions
+de sécurité
+Asile
+Naturarelatifs aux
+Etrangers lisation
+personnes
 
-C
+Autorités
+administratives de la
+Confédération, qui
+rendent des
+décisions
+pénales
 
-–
+Office
+Service
+Autorités
+fédéral de fédéral de
+compéla justice sécurité
+tentes en
+(SFS) et
+matière
+Entraide Autorité
+de grâce
+judiciaire fédérale de
+surveillance
+en matière de
+révision
+(ASR)
 
-–
-
-–
-
-C
-
-C
-
-C
-
-–
-
-C
-
-–
-
-E
-
-C
-
-–
-
-–
-
-–
+Autorités
+compétentes en
+matière
+d’amnistie
 
 3. Données concernant les procédures pénales en cours
 Numéro
@@ -3134,16 +3275,153 @@ données
 concernant les
 personnes selon
 ch. 1.1
+E
+E
+C
+E
+C
 Date de
-E
-E
-C
-E
-C
 l’ouverture de
 la procédure
+E
+E
+C
+E
+C
+Direction de
+la procédure
+compétente
+Numéro de
+E
+E
+C
+E
+C
+référence
+utilisé par la
+direction de la
+procédure
+compétente
+E
+E
+C
+E
+C
+Infractions
+reprochées au
+prévenu
 
-33
+37
+
+C
+
+C
+
+C
+
+–
+
+C
+
+–
+
+C
+
+C
+
+–
+
+–
+
+–
+
+C
+
+C
+
+C
+
+–
+
+C
+
+–
+
+E
+
+C
+
+–
+
+–
+
+–
+
+C
+
+C
+
+C
+
+–
+
+C
+
+–
+
+E
+
+C
+
+–
+
+–
+
+–
+
+C
+
+C
+
+C
+
+–
+
+C
+
+–
+
+E
+
+C
+
+–
+
+–
+
+–
+
+C
+
+C
+
+C
+
+–
+
+C
+
+–
+
+E
+
+C
+
+–
+
+–
+
+–
 
 331
 
@@ -3170,7 +3448,7 @@ la police
 aux
 migraservice
 pour les
-Confédé- migra87
+Confédé- migra105
 Casier
 migra- tions
 civil
@@ -3211,138 +3489,6 @@ Autorités
 compétentes en
 matière
 d’amnistie
-
-E
-Direction de
-la procédure
-compétente
-Numéro de
-E
-référence
-utilisé par la
-direction de la
-procédure
-compétente
-E
-Infractions
-reprochées au
-prévenu
-
-E
-
-C
-
-E
-
-C
-
-C
-
-C
-
-C
-
-–
-
-C
-
-–
-
-E
-
-C
-
-–
-
-–
-
-–
-
-E
-
-C
-
-E
-
-C
-
-C
-
-C
-
-C
-
-–
-
-C
-
-–
-
-E
-
-C
-
-–
-
-–
-
-–
-
-E
-
-C
-
-E
-
-C
-
-C
-
-C
-
-C
-
-–
-
-C
-
-–
-
-E
-
-C
-
-–
-
-–
-
-–
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-–
 
 4. Données concernant les jugements
 C
@@ -3350,10 +3496,108 @@ C
 C
 Numéro du
 jugement
-(no de système
+o
+(n de système
 successif)
+Date du
+E
+E
+C
+jugement,
+date de la
+notification et
+de l’entrée en
+force, autorité
+qui a statué
+E
+E
+C
+Date du
+jugement de
+l’instance
+précédente,
+instance
+précédente
 
-34
+38
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+–
+
+E
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+E
+
+C
+
+C
+
+C
+
+–
+
+E
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+E
+
+C
+
+C
+
+C
+
+–
 
 331
 
@@ -3380,7 +3624,7 @@ tion du
 aux
 pour les
 Confédé- migramigraservice
-87
+105
 Casier
 migra- tions
 contrôles ration
@@ -3422,959 +3666,240 @@ compétentes en
 matière
 d’amnistie
 
-Date du juge- E
-ment, date de
-la notification
-et de l’entrée
-en force,
-autorité qui a
-statué
-Date du juge- E
-ment de l’instance précédente, instance
-précédente
 E
 Numéro de
 référence
 utilisé par
-l’autorité
-qui a rendu le
+l’autorité qui
+a rendu le
 jugement
-Canton d’exé- E
-cution (jugements militaires)
-
-35
-
 E
-
-C
-
-E
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-E
-
-C
-
-C
-
-C
-
-–
-
-E
-
-C
-
-E
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-E
-
-C
-
-C
-
-C
-
-–
-
-E
-
-C
-
-E
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-E
-
-C
-
-C
-
-C
-
-–
-
-C
-
-C
-
-E
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-–
-
-331
-
-Casier judiciaire
-
-Nom du champ
-de données
-
-avec accès direct (en ligne)
-
-par la voie écrite
-
-Office
-Autorités Office
-Justice Personnel Service
-Service de Secréta- Secréta- Secréta- Organe
-fédéral de de justice fédéral de militaire de l’armée compétent renseigne- riat d’Etat riat
-riat d’Etat d’exécud’Etat
-la justice pénale
-aux
-tion du
-la police
-(DBC 1) du DDPS ment de la aux
-aux
-migraservice
-pour les
-Confédé- migra87
-Casier
-migra- tions
-civil
-contrôles ration
-tions
-judiciaire
-tions
-de sécurité
-Asile
-Naturarelatifs aux
-Etrangers lisation
-personnes
-
-Autorités
-administratives de la
-Confédération, qui
-rendent des
-décisions
-pénales
-
-Office
-Service
-Autorités
-fédéral de fédéral de
-compéla justice sécurité
-tentes en
-(SFS) et
-matière
-Entraide Autorité
-de grâce
-judiciaire fédérale de
-surveillance
-en matière de
-révision
-(ASR)
-
-Autorités
-compétentes en
-matière
-d’amnistie
-
+Canton
+d’exécution
+(jugements
+militaires)
 Contradictoire, E
 par défaut,
 mandat pénal
 Jugement
 E
-initial, jugement complémentaire,
+initial,
+jugement complémentaire,
 jugement
 partiellement
 complémentaire, peine
 d’ensemble
+
+39
+
+E
+
+C
+
+E
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+E
+
+C
+
+C
+
+C
+
+–
+
+C
+
+C
+
+E
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+–
+
+E
+
+C
+
+E
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+E
+
+C
+
+C
+
+C
+
+–
+
+E
+
+C
+
+E
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+E
+
+C
+
+C
+
+C
+
+–
+
+331
+
+Casier judiciaire
+
+Nom du champ
+de données
+
+avec accès direct (en ligne)
+
+par la voie écrite
+
+Office
+Autorités Office
+Justice Personnel Service
+Service de Secréta- Secréta- Secréta- Organe
+fédéral de de justice fédéral de militaire de l’armée compétent renseigne- riat d’Etat riat
+riat d’Etat d’exécud’Etat
+la justice pénale
+aux
+tion du
+la police
+(DBC 1) du DDPS ment de la aux
+aux
+migraservice
+pour les
+Confédé- migra105
+Casier
+migra- tions
+civil
+contrôles ration
+tions
+judiciaire
+tions
+de sécurité
+Asile
+Naturarelatifs aux
+Etrangers lisation
+personnes
+
+Autorités
+administratives de la
+Confédération, qui
+rendent des
+décisions
+pénales
+
+Office
+Service
+Autorités
+fédéral de fédéral de
+compéla justice sécurité
+tentes en
+(SFS) et
+matière
+Entraide Autorité
+de grâce
+judiciaire fédérale de
+surveillance
+en matière de
+révision
+(ASR)
+
+Autorités
+compétentes en
+matière
+d’amnistie
+
 Infraction et
 E
 mode de
 commission
-Taux d’alcoo- E
-lémie
+Taux
 E
-Date de l’infraction (date
-ou période)
-
-36
-
+d’alcoolémie
 E
-
-C
-
-E
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-E
-
-C
-
-C
-
-C
-
-–
-
-E
-
-C
-
-E
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-E
-
-C
-
-C
-
-C
-
-–
-
-E
-
-C
-
-E
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-E
-
-C
-
-C
-
-C
-
-–
-
-E
-
-C
-
-E
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-E
-
-C
-
-C
-
-C
-
-–
-
-E
-
-C
-
-E
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-E
-
-C
-
-C
-
-C
-
-–
-
-331
-
-O VOSTRA
-
-Nom du champ
-de données
-
-avec accès direct (en ligne)
-
-par la voie écrite
-
-Office
-Service de Secréta- Secréta- Secréta- Organe
-Autorités Office
-Justice Personnel Service
-fédéral de de justice fédéral de militaire de l’armée compétent renseigne- riat d’Etat riat
-riat d’Etat d’exécula justice pénale
-d’Etat
-la police
-(DBC 1) du DDPS ment de la aux
-aux
-tion du
-aux
-pour les
-Confédé- migramigraservice
-87
-Casier
-migra- tions
-contrôles ration
-tions
-civil
-judiciaire
-tions
-de sécurité
-Asile
-Naturarelatifs aux
-Etrangers lisation
-personnes
-
-Autorités
-administratives de la
-Confédération, qui
-rendent des
-décisions
-pénales
-
-Office
-Service
-Autorités
-fédéral de fédéral de
-compéla justice sécurité
-tentes en
-(SFS) et
-matière
-Entraide Autorité
-de grâce
-judiciaire fédérale de
-surveillance
-en matière de
-révision
-(ASR)
-
-Autorités
-compétentes en
-matière
-d’amnistie
-
+Date de
+l’infraction
+(date ou
+période)
 Genre, durée E
-ou montant et
-forme de l’exécution (sans ou
-avec sursis ou
-sursis partiel)
-de la peine
-principale
-Pour les peines E
-pécuniaires,
-nombre de
-jours-amendes
-ainsi que
-montant et
-monnaie du
-jour-amende
-
-37
-
-E
-
-C
-
-E
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-E
-
-C
-
-C
-
-C
-
-–
-
-E
-
-C
-
-E
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-E
-
-C
-
-C
-
-C
-
-–
-
-331
-
-Casier judiciaire
-
-Nom du champ
-de données
-
-avec accès direct (en ligne)
-
-par la voie écrite
-
-Office
-Autorités Office
-Justice Personnel Service
-Service de Secréta- Secréta- Secréta- Organe
-fédéral de de justice fédéral de militaire de l’armée compétent renseigne- riat d’Etat riat
-riat d’Etat d’exécud’Etat
-la justice pénale
-aux
-tion du
-la police
-(DBC 1) du DDPS ment de la aux
-aux
-migraservice
-pour les
-Confédé- migra87
-Casier
-migra- tions
-civil
-contrôles ration
-tions
-judiciaire
-tions
-de sécurité
-Asile
-Naturarelatifs aux
-Etrangers lisation
-personnes
-
-Autorités
-administratives de la
-Confédération, qui
-rendent des
-décisions
-pénales
-
-Office
-Service
-Autorités
-fédéral de fédéral de
-compéla justice sécurité
-tentes en
-(SFS) et
-matière
-Entraide Autorité
-de grâce
-judiciaire fédérale de
-surveillance
-en matière de
-révision
-(ASR)
-
-Autorités
-compétentes en
-matière
-d’amnistie
-
-En cas de peine E
-avec sursis
-partiel, durée
-totale de la
-peine, ainsi
-que durée de
-la partie de la
-peine avec
-sursis
-Montant de
-E
-l’amende,
-monnaie, peine
-privative de
-liberté de
-substitution
-Durée du délai E
-d’épreuve
-Sorte de
-E
-mesure
-Pour les inter- E
-dictions d’exercer une activité,
-les interdictions
-de contact et
-
-38
-
-E
-
-C
-
-E
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-E
-
-C
-
-C
-
-C
-
-–
-
-E
-
-C
-
-E
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-E
-
-C
-
-C
-
-C
-
-–
-
-E
-
-C
-
-E
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-E
-
-C
-
-C
-
-C
-
-–
-
-E
-
-C
-
-E
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-E
-
-C
-
-C
-
-C
-
-–
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-–
-
-331
-
-O VOSTRA
-
-Nom du champ
-de données
-
-les interdictions
-géographiques:
-contenu de
-l’interdiction
-selon le dispositif du jugement, date de
-début de
-l’interdiction,
-durée selon le
-dispositif du
-jugement, dates
-d’une éventuelle interruption (début et
-fin de
+ou montant
+et forme de
 l’exécution
-d’une peine ou
-d’une mesure,
-autorité qui
-enregistre les
-données), date
-à laquelle
-l’interdiction
-recommence
-éventuellement
-
-39
-
-avec accès direct (en ligne)
-
-par la voie écrite
-
-Office
-Service de Secréta- Secréta- Secréta- Organe
-Autorités Office
-Justice Personnel Service
-fédéral de de justice fédéral de militaire de l’armée compétent renseigne- riat d’Etat riat
-riat d’Etat d’exécula justice pénale
-d’Etat
-la police
-(DBC 1) du DDPS ment de la aux
-aux
-tion du
-aux
-pour les
-Confédé- migramigraservice
-87
-Casier
-migra- tions
-contrôles ration
-tions
-civil
-judiciaire
-tions
-de sécurité
-Asile
-Naturarelatifs aux
-Etrangers lisation
-personnes
-
-Autorités
-administratives de la
-Confédération, qui
-rendent des
-décisions
-pénales
-
-Office
-Service
-Autorités
-fédéral de fédéral de
-compéla justice sécurité
-tentes en
-(SFS) et
-matière
-Entraide Autorité
-de grâce
-judiciaire fédérale de
-surveillance
-en matière de
-révision
-(ASR)
-
-Autorités
-compétentes en
-matière
-d’amnistie
-
-331
-
-Casier judiciaire
-
-Nom du champ
-de données
-
-avec accès direct (en ligne)
-
-par la voie écrite
-
-Office
-Autorités Office
-Justice Personnel Service
-Service de Secréta- Secréta- Secréta- Organe
-fédéral de de justice fédéral de militaire de l’armée compétent renseigne- riat d’Etat riat
-riat d’Etat d’exécud’Etat
-la justice pénale
-aux
-tion du
-la police
-(DBC 1) du DDPS ment de la aux
-aux
-migraservice
-pour les
-Confédé- migra87
-Casier
-migra- tions
-civil
-contrôles ration
-tions
-judiciaire
-tions
-de sécurité
-Asile
-Naturarelatifs aux
-Etrangers lisation
-personnes
-
-Autorités
-administratives de la
-Confédération, qui
-rendent des
-décisions
-pénales
-
-Office
-Service
-Autorités
-fédéral de fédéral de
-compéla justice sécurité
-tentes en
-(SFS) et
-matière
-Entraide Autorité
-de grâce
-judiciaire fédérale de
-surveillance
-en matière de
-révision
-(ASR)
-
-Autorités
-compétentes en
-matière
-d’amnistie
-
-à courir, date
-prévisible de
-fin de
-l’interdiction
-E
-Durée (en
-jours) de la
-détention
-préventive
-imputée sur la
-peine
-Mention d’une E
-éventuelle règle
-de conduite,
-d’une assistance de
-probation
-Peines
-E
-accessoires
-E
-Règles de la
-fixation de la
-peine
+(sans ou avec
+sursis ou sursis
+partiel) de
+la peine
+principale
 
 40
 
@@ -4523,7 +4048,7 @@ tion du
 aux
 pour les
 Confédé- migramigraservice
-87
+105
 Casier
 migra- tions
 contrôles ration
@@ -4565,84 +4090,45 @@ compétentes en
 matière
 d’amnistie
 
-5. Données concernant les décisions ultérieures et les décisions d’exécution
-C
-C
-C
-C
-C
-C
-C
-Numéro de la C
-décision
-o
-(n de système
-successif)
-Date de la déci- E
+Pour les peines E
+pécuniaires,
+nombre de
+jours-amendes
+ainsi que
+montant et
+monnaie du
+jour-amende
 E
-C
+En cas de
+peine avec
+sursis partiel,
+durée totale
+de la peine,
+ainsi que
+durée de la
+partie de la
+peine avec
+sursis
+Montant de
 E
-C
-C
-C
-C
-sion, date de la
-notification et
-de l’entrée en
-force
-Autorité qui
-E
-E
-C
-E
-C
-C
-C
-C
-a statué
-Type de la
-E
-E
-C
-E
-C
-C
-C
-C
-décision
-Date de la
-E
-E
-C
-E
-C
-C
-C
-C
-libération
-Peine exécutée, E
-E
-C
-E
-C
-C
-C
-C
-non exécutée
-E
-C
-E
-C
-C
-C
-C
-Mesure (levée, E
-changement
-ou nouvelle
-mesure)
+l’amende,
+monnaie,
+peine privative
+de liberté de
+substitution
 
 41
 
+E
+
+C
+
+E
+
+C
+
+C
+
 C
 
 C
@@ -4650,6 +4136,10 @@ C
 C
 
 C
+
+C
+
+E
 
 C
 
@@ -4659,9 +4149,7 @@ C
 
 –
 
-C
-
-C
+E
 
 C
 
@@ -4671,25 +4159,9 @@ C
 
 C
 
-E
-
-N
-
 C
 
 C
-
-C
-
-E
-
-C
-
-C
-
-E
-
-N
 
 C
 
@@ -4703,29 +4175,11 @@ C
 
 C
 
-E
-
-N
-
 C
 
-C
-
-C
+–
 
 E
-
-C
-
-C
-
-E
-
-N
-
-C
-
-C
 
 C
 
@@ -4735,9 +4189,9 @@ C
 
 C
 
-E
+C
 
-N
+C
 
 C
 
@@ -4751,9 +4205,9 @@ C
 
 C
 
-E
+C
 
-N
+–
 
 331
 
@@ -4780,7 +4234,7 @@ la police
 aux
 migraservice
 pour les
-Confédé- migra87
+Confédé- migra105
 Casier
 migra- tions
 civil
@@ -4824,25 +4278,30 @@ d’amnistie
 
 Durée du délai E
 d’épreuve
-prolongé
-Mention d’une E
-éventuelle règle
-de conduite
-ou d’une
-assistance de
-probation
-Avertissement
-Sursis révoqué,
-non révoqué
-Réintégration,
-pas de réintégration
+Sorte de
 E
-Reste de la
-peine
-Sursis à l’exé- E
-cution de la
-peine prononcé
-ultérieurement
+mesure
+Pour les
+E
+interdictions
+d’exercer une
+activité, les
+interdictions de
+contact et les
+interdictions
+géographiques:
+contenu de
+l’interdiction
+selon le
+dispositif du
+jugement, date
+de début de
+l’interdiction,
+durée selon le
+dispositif du
+jugement, dates
+d’une
+éventuelle
 
 42
 
@@ -4872,49 +4331,9 @@ C
 
 C
 
-E
-
-N
-
-E
-
 C
 
-E
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-E
-
-C
-
-C
-
-E
-
-N
-
-C
-C
-
-C
-C
-
-C
-
-C
+–
 
 E
 
@@ -4942,15 +4361,9 @@ C
 
 C
 
-E
-
-N
-
-E
-
 C
 
-E
+–
 
 C
 
@@ -4966,15 +4379,21 @@ C
 
 C
 
-E
+C
+
+C
 
 C
 
 C
 
-E
+C
 
-N
+C
+
+C
+
+–
 
 331
 
@@ -5001,7 +4420,7 @@ tion du
 aux
 pour les
 Confédé- migramigraservice
-87
+105
 Casier
 migra- tions
 contrôles ration
@@ -5043,31 +4462,35 @@ compétentes en
 matière
 d’amnistie
 
-Grâce et
 E
-amnistie
-Pour les inter- E
-dictions d’exercer une activité,
-les interdictions
-de contact et
-les interdictions
-géographiques:
-données citées
-à l’annexe 1,
-ch. 4.17,
-indication de
-l’interdiction à
-laquelle se
-réfère la
-décision
-ultérieure,
-nouveau
-contenu selon
-le dispositif de
-la décision,
-nouvelle durée,
-date d’entrée en
-force de la
+
+C
+
+–
+
+interruption
+(début et fin de
+l’exécution
+d’une peine ou
+d’une mesure,
+autorité qui
+enregistre les
+données), date
+à laquelle
+l’interdiction
+recommence
+éventuellement
+à courir, date
+prévisible de
+fin de
+l’interdiction
+Durée
+E
+(en jours) de
+la détention
+préventive
+imputée sur
+la peine
 
 43
 
@@ -5091,45 +4514,9 @@ C
 
 C
 
-E
-
 C
 
 C
-
-E
-
-N
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-–
 
 331
 
@@ -5156,7 +4543,7 @@ la police
 aux
 migraservice
 pour les
-Confédé- migra87
+Confédé- migra105
 Casier
 migra- tions
 civil
@@ -5198,11 +4585,932 @@ compétentes en
 matière
 d’amnistie
 
+Mention d’une E
+éventuelle
+règle de
+conduite, d’une
+assistance de
+probation
+Peines
+E
+accessoires
+E
+Règles de la
+fixation de la
+peine
+Pour les expul- E
+sions: durée de
+l’expulsion
+selon le dispositif du jugement
+
+E
+
+C
+
+E
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+E
+
+C
+
+C
+
+C
+
+–
+
+E
+
+C
+
+E
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+E
+
+C
+
+C
+
+C
+
+–
+
+E
+
+C
+
+E
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+E
+
+C
+
+C
+
+C
+
+–
+
+E
+
+C
+
+E
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+–
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+–
+
+5. Données concernant les décisions ultérieures, les décisions d’exécution et les exécutions
+C
+C
+C
+C
+C
+C
+C
+C
+Numéro de la C
+décision
+(no de système
+successif)
+
+44
+
+331
+
+O VOSTRA
+
+Nom du champ
+de données
+
+avec accès direct (en ligne)
+
+par la voie écrite
+
+Office
+Service de Secréta- Secréta- Secréta- Organe
+Autorités Office
+Justice Personnel Service
+fédéral de de justice fédéral de militaire de l’armée compétent renseigne- riat d’Etat riat
+riat d’Etat d’exécula justice pénale
+d’Etat
+la police
+(DBC 1) du DDPS ment de la aux
+aux
+tion du
+aux
+pour les
+Confédé- migramigraservice
+105
+Casier
+migra- tions
+contrôles ration
+tions
+civil
+judiciaire
+tions
+de sécurité
+Asile
+Naturarelatifs aux
+Etrangers lisation
+personnes
+
+Autorités
+administratives de la
+Confédération, qui
+rendent des
+décisions
+pénales
+
+Office
+Service
+Autorités
+fédéral de fédéral de
+compéla justice sécurité
+tentes en
+(SFS) et
+matière
+Entraide Autorité
+de grâce
+judiciaire fédérale de
+surveillance
+en matière de
+révision
+(ASR)
+
+Autorités
+compétentes en
+matière
+d’amnistie
+
+Date de la
+E
+décision,
+date de la
+notification et
+de l’entrée en
+force
+Autorité
+E
+qui a statué
+E
+Type de la
+décision
+Date de la
+E
+libération
+Peine exécutée, E
+non exécutée
+Mesure (levée, E
+changement
+ou nouvelle
+mesure)
+Durée du délai E
+d’épreuve
+prolongé
+
+45
+
+E
+
+C
+
+E
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+E
+
+C
+
+C
+
+E
+
+N
+
+E
+
+C
+
+E
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+E
+
+C
+
+C
+
+E
+
+N
+
+E
+
+C
+
+E
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+E
+
+C
+
+C
+
+E
+
+N
+
+E
+
+C
+
+E
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+E
+
+C
+
+C
+
+E
+
+N
+
+E
+
+C
+
+E
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+E
+
+C
+
+C
+
+E
+
+N
+
+E
+
+C
+
+E
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+E
+
+C
+
+C
+
+E
+
+N
+
+E
+
+C
+
+E
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+E
+
+C
+
+C
+
+E
+
+N
+
+331
+
+Casier judiciaire
+
+Nom du champ
+de données
+
+avec accès direct (en ligne)
+
+par la voie écrite
+
+Office
+Autorités Office
+Justice Personnel Service
+Service de Secréta- Secréta- Secréta- Organe
+fédéral de de justice fédéral de militaire de l’armée compétent renseigne- riat d’Etat riat
+riat d’Etat d’exécud’Etat
+la justice pénale
+aux
+tion du
+la police
+(DBC 1) du DDPS ment de la aux
+aux
+migraservice
+pour les
+Confédé- migra105
+Casier
+migra- tions
+civil
+contrôles ration
+tions
+judiciaire
+tions
+de sécurité
+Asile
+Naturarelatifs aux
+Etrangers lisation
+personnes
+
+Autorités
+administratives de la
+Confédération, qui
+rendent des
+décisions
+pénales
+
+Office
+Service
+Autorités
+fédéral de fédéral de
+compéla justice sécurité
+tentes en
+(SFS) et
+matière
+Entraide Autorité
+de grâce
+judiciaire fédérale de
+surveillance
+en matière de
+révision
+(ASR)
+
+Autorités
+compétentes en
+matière
+d’amnistie
+
+Mention d’une E
+éventuelle
+règle de
+conduite ou
+d’une
+assistance de
+probation
+Avertissement
+Sursis révoqué,
+non révoqué
+Réintégration,
+pas de
+réintégration
+Reste de la
+E
+peine
+Sursis à
+E
+l’exécution
+de la peine
+prononcé
+ultérieurement
+Grâce et
+E
+amnistie
+
+46
+
+E
+
+C
+
+E
+
+C
+
+C
+
+C
+
+C
+C
+
+C
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+E
+
+C
+
+C
+
+E
+
+N
+
+E
+
+C
+
+E
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+E
+
+C
+
+C
+
+E
+
+N
+
+E
+
+C
+
+E
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+E
+
+C
+
+C
+
+E
+
+N
+
+E
+
+C
+
+E
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+E
+
+C
+
+C
+
+E
+
+N
+
+331
+
+O VOSTRA
+
+Nom du champ
+de données
+
+avec accès direct (en ligne)
+
+par la voie écrite
+
+Office
+Service de Secréta- Secréta- Secréta- Organe
+Autorités Office
+Justice Personnel Service
+fédéral de de justice fédéral de militaire de l’armée compétent renseigne- riat d’Etat riat
+riat d’Etat d’exécula justice pénale
+d’Etat
+la police
+(DBC 1) du DDPS ment de la aux
+aux
+tion du
+aux
+pour les
+Confédé- migramigraservice
+105
+Casier
+migra- tions
+contrôles ration
+tions
+civil
+judiciaire
+tions
+de sécurité
+Asile
+Naturarelatifs aux
+Etrangers lisation
+personnes
+
+Autorités
+administratives de la
+Confédération, qui
+rendent des
+décisions
+pénales
+
+Office
+Service
+Autorités
+fédéral de fédéral de
+compéla justice sécurité
+tentes en
+(SFS) et
+matière
+Entraide Autorité
+de grâce
+judiciaire fédérale de
+surveillance
+en matière de
+révision
+(ASR)
+
+Autorités
+compétentes en
+matière
+d’amnistie
+
+C
+
+C
+
+–
+
+Pour les
+E
+interdictions
+d’exercer une
+activité, les
+interdictions de
+contact et les
+interdictions
+géographiques:
+données citées
+à l’annexe 1,
+ch. 4.17,
+indication de
+l’interdiction à
+laquelle se
+réfère la
+décision
+ultérieure,
+nouveau
+contenu selon
+le dispositif de
+la décision,
+nouvelle durée,
+date d’entrée
+en force de la
 modification,
-date de la levée
-de l’interdiction, mesures
-d’accompagne
-ment
+
+47
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+331
+
+Casier judiciaire
+
+Nom du champ
+de données
+
+avec accès direct (en ligne)
+
+par la voie écrite
+
+Office
+Autorités Office
+Justice Personnel Service
+Service de Secréta- Secréta- Secréta- Organe
+fédéral de de justice fédéral de militaire de l’armée compétent renseigne- riat d’Etat riat
+riat d’Etat d’exécud’Etat
+la justice pénale
+aux
+tion du
+la police
+(DBC 1) du DDPS ment de la aux
+aux
+migraservice
+pour les
+Confédé- migra105
+Casier
+migra- tions
+civil
+contrôles ration
+tions
+judiciaire
+tions
+de sécurité
+Asile
+Naturarelatifs aux
+Etrangers lisation
+personnes
+
+Autorités
+administratives de la
+Confédération, qui
+rendent des
+décisions
+pénales
+
+Office
+Service
+Autorités
+fédéral de fédéral de
+compéla justice sécurité
+tentes en
+(SFS) et
+matière
+Entraide Autorité
+de grâce
+judiciaire fédérale de
+surveillance
+en matière de
+révision
+(ASR)
+
+Autorités
+compétentes en
+matière
+d’amnistie
+
+date de la
+levée de
+l’interdiction,
+mesures
+d’accompagnement
+Pour les expul- E
+sions, données
+relatives à
+l’exécution
+générées
+ultérieurement:
+date de départ
+effective ou
+date de départ
+prévue dans la
+décision, ainsi
+que raison du
+départ
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+E
+
+C
+
 6. Données concernant les demandes adressées à des casiers judiciaires à l’étranger
 Données
 E
@@ -5216,79 +5524,20 @@ E
 concernant
 les personnes
 selon ch. 1
-Motif de la
+
+48
+
+C
+
+C
+
+C
+
 E
-E
-–
-E
-–
-–
-E
-E
-demande
-Mention d’une E
-E
-–
-E
-–
-–
-E
-E
-éventuelle
-détention
-Autorité
-E
-E
-–
-E
-–
-–
-E
-E
-requérante, date
-de la demande
 
-44
+C
 
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
+C
 
 –
 
@@ -5331,7 +5580,7 @@ tion du
 aux
 pour les
 Confédé- migramigraservice
-87
+105
 Casier
 migra- tions
 contrôles ration
@@ -5373,19 +5622,23 @@ compétentes en
 matière
 d’amnistie
 
+Motif de la
+E
+demande
+Mention d’une E
+éventuelle
+détention
 Autorité
+E
+requérante,
+date de la
+demande
+Autorité
+E
 étrangère
 sollicitée
 
-E
-
-–
-
-–
-
-–
-
-45
+49
 
 E
 
@@ -5400,6 +5653,96 @@ E
 E
 
 E
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+E
+
+–
+
+E
+
+–
+
+–
+
+E
+
+E
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+E
+
+–
+
+E
+
+–
+
+–
+
+E
+
+E
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+E
+
+–
+
+E
+
+–
+
+–
+
+E
+
+E
+
+–
+
+–
+
+–
 
 –
 
@@ -5413,7 +5756,7 @@ E
 
 Casier judiciaire
 
-Annexe 388
+Annexe 3106
 (art. 8, al. 3 et 10, al. 2)
 
 Autorisations de traitement des données dans le casier judiciaire accordées aux autorités cantonales
@@ -5423,8 +5766,8 @@ N = Notification sans consultation
 Nom du champ de données
 
 avec accès direct (en ligne)
-Service
-de coordination
+Service de
+coordination
 
 1. Données concernant les personnes
 C
@@ -5432,13 +5775,13 @@ Numéro attribué aux
 données concernant les
 personnes (no de système
 successif)
-88
-89
-90
-91
-92
+106
+107
+108
+109
+110
 
-46
+50
 
 Autorité
 cantonale
@@ -5473,21 +5816,20 @@ canton
 C
 
 Office
-cantonal
-de la
-circulation
+cantonal de
+la circulation
 routière
 
 C
 
 Autorités
 Autorités
-de tutelle89 et compétentes
-autorités
+de tutelle107 compétentes
+et autorités
 pour la
-d’adoption90 privation
-de liberté
-à des fins
+d’adoption108 privation
+de liberté à
+des fins
 d’assistance
 
 Autorités
@@ -5495,13 +5837,13 @@ compétentes
 en matière
 d’amnistie
 
-91
+109
 
 Autorités
 Autorités
 compétentes compétentes
 en vertu de la en matière
-LMSI92 pour de grâce
+LMSI110 pour de grâce
 les contrôles
 de sécurité
 relatifs aux
@@ -5517,8 +5859,8 @@ C
 
 C
 
-Nouvelle teneur selon le ch. II de l’O du 14 déc. 2007 (RO 2008 51). Mise à jour selon le ch. II al. 3 de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4461).
+Nouvelle teneur selon le ch. II de l’O du 14 déc. 2007 (RO 2008 51). Mise à jour selon le ch. II al. 3 de l’O du 19 nov. 2014 (RO 2014 4461) et le ch. I 10 de
+l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
 Depuis l’entrée en vigueur de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation; RO 2011 725) le 1er janv. 2013: autorité
 de protection de de l’adulte et de l’enfant.
 Nouvelle expression selon le ch. II de l’annexe à l’O du 29 juin 2011 (O sur l’adoption), en vigueur depuis le 1er janv. 2012 (RO 2011 3637). Il a été tenu
@@ -5533,44 +5875,36 @@ O VOSTRA
 
 Nom du champ de données
 
-avec accès direct (en ligne)
-Service
-de coordination
-
 Nom, nom de naissance,
-E
 prénom
 Anciens noms
-E
-Date, lieu, pays de
-E
-naissance
+Date, lieu, pays de naissance
 Sexe
-E
-Lieu d’origine, nationalité E
+Lieu d’origine, nationalité
 Parents
-E
 Etat civil, conjoint
-E
-Adresse, domicile inconnu, E
+Adresse, domicile inconnu,
 sans domicile fixe
 Note à usage interne
-C
 (informations
-supplémentaires destinées à
-l’identification de
+supplémentaires destinées
+à l’identification de
 personnes)
-Titre de séjour (ressortisE
-sants étrangers)
+Titre de séjour
+(ressortissants étrangers)
 Mention d’un éventuel
-C
 jugement
-Mention d’une éventuelle C
+Mention d’une éventuelle
 procédure pénale en cours
 
-47
+51
+
+avec accès direct (en ligne)
 
 par la voie écrite
+
+Service de
+coordination
 
 Autorité
 cantonale
@@ -5596,9 +5930,8 @@ niveau du
 canton
 
 Office
-cantonal
-de la
-circulation
+cantonal de
+la circulation
 routière
 
 Autorités
@@ -5610,8 +5943,8 @@ Autorités
 compétentes
 pour la
 privation
-de liberté
-à des fins
+de liberté à
+des fins
 d’assistance
 
 Autorités
@@ -5632,6 +5965,8 @@ d’amnistie
 
 E
 
+E
+
 C
 
 C
@@ -5649,6 +5984,9 @@ C
 C
 
 –
+
+E
+E
 
 C
 E
@@ -5686,11 +6024,11 @@ E
 E
 E
 
-C
-C
-C
-C
-C
+E
+E
+E
+E
+E
 
 C
 C
@@ -5734,31 +6072,41 @@ C
 C
 C
 
+C
+C
+C
+C
+C
+
+–
 –
 –
 –
 –
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
 –
 
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-–
+E
 
 E
 
@@ -5798,7 +6146,11 @@ C
 
 C
 
+C
+
 –
+
+C
 
 C
 
@@ -5838,8 +6190,8 @@ avec accès direct (en ligne)
 
 par la voie écrite
 
-Service
-de coordination
+Service de
+coordination
 
 Autorité
 cantonale
@@ -5865,9 +6217,8 @@ niveau du
 canton
 
 Office
-cantonal
-de la
-circulation
+cantonal de
+la circulation
 routière
 
 Autorités
@@ -5879,8 +6230,8 @@ Autorités
 compétentes
 pour la
 privation
-de liberté
-à des fins
+de liberté à
+des fins
 d’assistance
 
 Autorités
@@ -6049,22 +6400,23 @@ C
 Numéro attribué aux
 données concernant les
 personnes selon ch. 1.1
-Date de l’ouverture
+Date de l’ouverture de la
 E
 E
 C
-de la procédure
+procédure
 Direction de la procédure E
 E
 C
 compétente
 E
+E
 C
-Numéro de référence utilisé E
-par la direction de la
-procédure compétente
+Numéro de référence
+utilisé par la direction de
+la procédure compétente
 
-48
+52
 
 331
 
@@ -6072,8 +6424,8 @@ O VOSTRA
 
 Nom du champ de données
 
-Infractions reprochées
-au prévenu
+Infractions reprochées au
+prévenu
 
 avec accès direct (en ligne)
 Autorité
@@ -6100,9 +6452,8 @@ niveau du
 canton
 
 Office
-cantonal
-de la
-circulation
+cantonal de
+la circulation
 routière
 
 Autorités
@@ -6114,8 +6465,8 @@ Autorités
 compétentes
 pour la
 privation
-de liberté
-à des fins
+de liberté à
+des fins
 d’assistance
 
 Autorités
@@ -6300,34 +6651,34 @@ C
 C
 Numéro du jugement
 (no de système successif)
-E
-Date du jugement,
-date de la notification et
-l’entrée en force, autorité
-qui a statué
+Date du jugement, date de E
+la notification et l’entrée en
+force, autorité qui a statué
 E
 Date du jugement de
 l’instance précédente,
 instance précédente
 E
 Numéro de référence
-utilisé par l’autorité qui
-a rendu le jugement
-C
+utilisé par l’autorité qui a
+rendu le jugement
 Canton d’exécution
+C
 (jugements militaires)
 Contradictoire, par défaut, E
 mandat pénal
 Jugement initial, jugement E
 complémentaire, jugement
-partiellement complémentaire, peine d’ensemble
+partiellement
+complémentaire, peine
+d’ensemble
 
-49
+53
 
 par la voie écrite
 
-Service
-de coordination
+Service de
+coordination
 
 331
 
@@ -6335,44 +6686,38 @@ Casier judiciaire
 
 Nom du champ de données
 
-avec accès direct (en ligne)
-Service
-de coordination
-
-Infraction et mode
-E
-de commission
+Infraction et mode de
+commission
 Taux d’alcoolémie
-E
 Date de l’infraction
-E
 (date ou période)
 Genre, durée ou montant
-E
 et forme de l’exécution
 (sans ou avec sursis ou
 sursis partiel) de la peine
 principale
-Pour les peines pécuniaires, E
-le nombre des joursamendes ainsi que le
-montant du jour-amende
-et la monnaie
-E
+Pour les peines
+pécuniaires, le nombre
+des jours-amendes ainsi
+que le montant du jouramende et la monnaie
 En cas de peine avec
 sursis partiel, la durée
 totale de la peine, ainsi
-que la durée de la partie
-de la peine avec sursis
+que la durée de la partie de
+la peine avec sursis
 Montant de l’amende,
-E
 monnaie, peine privative
 de liberté de substitution
 Durée du délai d’épreuve
-E
 
-50
+54
+
+avec accès direct (en ligne)
 
 par la voie écrite
+
+Service de
+coordination
 
 Autorité
 cantonale
@@ -6398,9 +6743,8 @@ niveau du
 canton
 
 Office
-cantonal
-de la
-circulation
+cantonal de
+la circulation
 routière
 
 Autorités
@@ -6412,8 +6756,8 @@ Autorités
 compétentes
 pour la
 privation
-de liberté
-à des fins
+de liberté à
+des fins
 d’assistance
 
 Autorités
@@ -6434,6 +6778,8 @@ d’amnistie
 
 E
 
+E
+
 C
 
 C
@@ -6451,6 +6797,9 @@ C
 C
 
 –
+
+E
+E
 
 E
 E
@@ -6484,6 +6833,8 @@ C
 
 E
 
+E
+
 C
 
 C
@@ -6501,6 +6852,8 @@ C
 C
 
 –
+
+E
 
 E
 
@@ -6524,6 +6877,8 @@ C
 
 E
 
+E
+
 C
 
 C
@@ -6544,6 +6899,8 @@ C
 
 E
 
+E
+
 C
 
 C
@@ -6561,6 +6918,8 @@ C
 C
 
 –
+
+E
 
 E
 
@@ -6589,8 +6948,8 @@ O VOSTRA
 Nom du champ de données
 
 avec accès direct (en ligne)
-Service
-de coordination
+Service de
+coordination
 
 Sorte de mesure
 E
@@ -6598,26 +6957,29 @@ Pour les interdictions
 C
 d’exercer une activité, les
 interdictions de contact et
-les interdictions géographiques: contenu de l’interdiction selon le dispositif du
-jugement, date de début de
-l’interdiction, durée selon le
+les interdictions
+géographiques: contenu de
+l’interdiction selon le
 dispositif du jugement,
+date de début de
+l’interdiction, durée selon
+le dispositif du jugement,
 dates d’une éventuelle
-interruption (début et fin de
-l’exécution d’une peine ou
-d’une mesure, autorité qui
-enregistre les données), date
-à laquelle l’interdiction
-recommence éventuellement à courir, date prévisible de fin de l’interdiction
+interruption (début et fin
+de l’exécution d’une peine
+ou d’une mesure, autorité
+qui enregistre les données),
+date à laquelle
+l’interdiction recommence
+éventuellement à courir,
+date prévisible de fin de
+l’interdiction
 E
 Durée (en jours) de la
 détention préventive
 imputée à la peine
-Mention d’une éventuelle E
-règle de conduite, d’une
-assistance de probation
 
-51
+55
 
 par la voie écrite
 
@@ -6645,9 +7007,8 @@ niveau du
 canton
 
 Office
-cantonal
-de la
-circulation
+cantonal de
+la circulation
 routière
 
 Autorités
@@ -6659,8 +7020,8 @@ Autorités
 compétentes
 pour la
 privation
-de liberté
-à des fins
+de liberté à
+des fins
 d’assistance
 
 Autorités
@@ -6708,26 +7069,6 @@ C
 
 –
 C
-
-E
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-–
 
 E
 
@@ -6755,16 +7096,26 @@ Casier judiciaire
 
 Nom du champ de données
 
+Mention d’une éventuelle
+règle de conduite, d’une
+assistance de probation
 Peines accessoires
-Règles de la fixation
-de la peine
+Règles de la fixation de la
+peine
+Pour les expulsions: durée
+de l’expulsion selon dispositif du jugement, début de
+l’expulsion (date), fin
+prévue de l’expulsion
+(date), acceptation de la
+demande au sens de l’art.
+369, al. 5bis, 3e phrase, CP
 
 avec accès direct (en ligne)
 
 par la voie écrite
 
-Service
-de coordination
+Service de
+coordination
 
 Autorité
 cantonale
@@ -6790,9 +7141,8 @@ niveau du
 canton
 
 Office
-cantonal
-de la
-circulation
+cantonal de
+la circulation
 routière
 
 Autorités
@@ -6804,8 +7154,8 @@ Autorités
 compétentes
 pour la
 privation
-de liberté
-à des fins
+de liberté à
+des fins
 d’assistance
 
 Autorités
@@ -6825,6 +7175,28 @@ en matière
 d’amnistie
 
 E
+
+E
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+–
+
+E
 E
 
 E
@@ -6857,6 +7229,16 @@ C
 –
 –
 
+E
+
+E
+
+C
+
+C
+
+C
+
 C
 
 C
@@ -6877,41 +7259,7 @@ C
 
 C
 
-E
-
-N
-
-C
-C
-C
-C
-
-C
-C
-C
-C
-
-C
-C
-C
-C
-
-C
-C
-C
-C
-
-E
-E
-E
-E
-
-N
-N
-N
-N
-
-C
+–
 
 C
 
@@ -6924,46 +7272,39 @@ E
 N
 
 C
-
 C
 
 C
-
-C
-
-E
-
-N
-
 C
 
 C
-
-C
-
 C
 
 E
+E
 
 N
+N
 
-5. Données concernant les décisions ultérieures et les décisions d’exécution
-C
-C
-C
-C
-C
+5. Données concernant les décisions ultérieures, les décisions d’exécution et les exécutions
 Numéro de la décision
+C
+C
+C
+C
+C
+C
 (no de système successif)
-Date de la décision, date
+Date de la décision, date de E
 E
 E
 E
 C
 C
-de la notification
-et de l’entrée en force
+la notification et date de
+l’entrée en force
 Autorité qui a statué
+E
 E
 E
 E
@@ -6973,43 +7314,11 @@ Type de la décision
 E
 E
 E
-C
-C
-Date de la décision
-E
-E
 E
 C
 C
-Peine exécutée,
-E
-E
-E
-C
-C
-non exécutée
-Mesure (levée, changement E
-E
-E
-C
-C
-ou nouvelle mesure)
-E
-E
-E
-C
-C
-Durée du délai d’épreuve
-prolongé
-E
-E
-C
-C
-Mention d’une éventuelle E
-règle de conduite ou d’une
-assistance de probation
 
-52
+56
 
 331
 
@@ -7017,18 +7326,314 @@ O VOSTRA
 
 Nom du champ de données
 
+avec accès direct (en ligne)
+Service de
+coordination
+
+Date de la décision
+E
+Peine exécutée, non
+E
+exécutée
+Mesure (levée, changement E
+ou nouvelle mesure)
+Durée du délai d’épreuve
+E
+prolongé
+Mention d’une éventuelle E
+règle de conduite ou d’une
+assistance de probation
 Avertissement
-Sursis révoqué,
-non révoqué
-Réintégration,
-pas de réintégration
+E
+Sursis révoqué, non
+E
+révoqué
+E
+Réintégration, pas de
+réintégration
 Reste de la peine
-Sursis à l’exécution
-de la peine prononcé
+E
+E
+Sursis à l’exécution de
+la peine prononcé
 ultérieurement
 Grâce et amnistie
+E
 Pour les interdictions
+C
 d’exercer une activité, les
+
+57
+
+par la voie écrite
+
+Autorité
+cantonale
+de la justice
+pénale
+
+Autorité
+cantonale de
+l’exécution
+des peines
+
+Autorités
+cantonales
+chargées des
+questions
+relatives aux
+étrangers
+
+Autorités
+chargées des
+naturalisations au
+niveau du
+canton
+
+Office
+cantonal de
+la circulation
+routière
+
+Autorités
+de tutelle et
+autorités
+d’adoption
+
+Autorités
+compétentes
+pour la
+privation
+de liberté à
+des fins
+d’assistance
+
+Autorités
+Autorités
+compétentes compétentes
+en vertu de la en matière
+de grâce
+LMSI pour
+les contrôles
+de sécurité
+relatifs aux
+personnes
+
+Autorités
+compétentes
+en matière
+d’amnistie
+
+E
+E
+
+E
+E
+
+C
+C
+
+C
+C
+
+C
+C
+
+C
+C
+
+C
+C
+
+C
+C
+
+E
+E
+
+N
+N
+
+E
+
+E
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+E
+
+N
+
+E
+
+E
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+E
+
+N
+
+E
+
+E
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+E
+
+N
+
+E
+E
+
+E
+E
+
+C
+C
+
+C
+C
+
+C
+C
+
+C
+C
+
+C
+C
+
+C
+C
+
+E
+E
+
+N
+N
+
+E
+
+E
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+E
+
+N
+
+E
+E
+
+E
+C
+
+C
+C
+
+C
+C
+
+C
+C
+
+C
+C
+
+C
+C
+
+C
+C
+
+E
+E
+
+N
+N
+
+C
+C
+
+C
+C
+
+C
+C
+
+C
+C
+
+C
+C
+
+C
+C
+
+C
+C
+
+C
+C
+
+E
+C
+
+N
+–
+
+331
+
+Casier judiciaire
+
+Nom du champ de données
+
+avec accès direct (en ligne)
+Service de
+coordination
+
 interdictions de contact et
 les interdictions géographiques: données citées à
 l’annexe 1, ch. 4.17, indication de l’interdiction à
@@ -7038,326 +7643,125 @@ de la décision, nouvelle
 durée, date d’entrée en
 force de la modification,
 date de la levée de
-
-53
-
-avec accès direct (en ligne)
-
-par la voie écrite
-
-Service
-de coordination
-
-Autorité
-cantonale
-de la justice
-pénale
-
-Autorité
-cantonale de
-l’exécution
-des peines
-
-Autorités
-cantonales
-chargées des
-questions
-relatives aux
-étrangers
-
-Autorités
-chargées des
-naturalisations au
-niveau du
-canton
-
-Office
-cantonal
-de la
-circulation
-routière
-
-Autorités
-de tutelle et
-autorités
-d’adoption
-
-Autorités
-compétentes
-pour la
-privation
-de liberté
-à des fins
-d’assistance
-
-Autorités
-Autorités
-compétentes compétentes
-en vertu de la en matière
-de grâce
-LMSI pour
-les contrôles
-de sécurité
-relatifs aux
-personnes
-
-Autorités
-compétentes
-en matière
-d’amnistie
-
-E
-E
-
-E
-E
-
-E
-E
-
-C
-C
-
-C
-C
-
-C
-C
-
-C
-C
-
-C
-C
-
-C
-C
-
-E
-E
-
-N
-N
-
-E
-
-E
-
-E
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-E
-
-N
-
-E
-E
-
-E
-E
-
-E
-C
-
-C
-C
-
-C
-C
-
-C
-C
-
-C
-C
-
-C
-C
-
-C
-C
-
-E
-E
-
-N
-N
-
-E
-C
-
-C
-C
-
-C
-C
-
-C
-E
-
-C
-C
-
-C
-C
-
-C
-C
-
-C
-C
-
-C
-C
-
-E
-C
-
-N
-C
-
-331
-
-Casier judiciaire
-
-Nom du champ de données
-
-avec accès direct (en ligne)
-Service
-de coordination
-
-Autorité
-cantonale
-de la justice
-pénale
-
-par la voie écrite
-Autorité
-cantonale de
-l’exécution
-des peines
-
-Autorités
-cantonales
-chargées des
-questions
-relatives aux
-étrangers
-
-Autorités
-chargées des
-naturalisations au
-niveau du
-canton
-
-Office
-cantonal
-de la
-circulation
-routière
-
-Autorités
-de tutelle et
-autorités
-d’adoption
-
-Autorités
-compétentes
-pour la
-privation
-de liberté
-à des fins
-d’assistance
-
-Autorités
-Autorités
-compétentes compétentes
-en vertu de la en matière
-LMSI pour
-de grâce
-les contrôles
-de sécurité
-relatifs aux
-personnes
-
-Autorités
-compétentes
-en matière
-d’amnistie
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-–
-
-–
-–
-
-–
-–
-
-–
-–
-
-–
-–
-
-–
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
 l’interdiction, mesures
 d’accompagnement
+Pour les expulsions, donE
+nées relatives à l’exécution
+générées ultérieurement:
+date de départ effective ou
+date de départ prévue dans
+la décision, ainsi que raison
+du départ
+
+par la voie écrite
+
+Autorité
+cantonale
+de la justice
+pénale
+
+Autorité
+cantonale de
+l’exécution
+des peines
+
+Autorités
+cantonales
+chargées des
+questions
+relatives aux
+étrangers
+
+Autorités
+chargées des
+naturalisations au
+niveau du
+canton
+
+Office
+cantonal de
+la circulation
+routière
+
+Autorités
+de tutelle et
+autorités
+d’adoption
+
+Autorités
+compétentes
+pour la
+privation
+de liberté à
+des fins
+d’assistance
+
+Autorités
+Autorités
+compétentes compétentes
+en vertu de la en matière
+LMSI pour
+de grâce
+les contrôles
+de sécurité
+relatifs aux
+personnes
+
+Autorités
+compétentes
+en matière
+d’amnistie
+
+C
+
+E
+
+E
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
 6. Données concernant les demandes adressées à des casiers judiciaires à l’étranger
+E
+E
+E
+E
 Données concernant les
-E
-E
-E
-E
 –
 personnes selon ch. 1
 Motif de la demande
@@ -7366,25 +7770,149 @@ E
 E
 E
 –
+
+58
+
+331
+
+O VOSTRA
+
+Nom du champ de données
+
+avec accès direct (en ligne)
+Service de
+coordination
+
 Mention d’une éventuelle E
-E
-E
-E
-–
 détention
 Autorité requérante,
 E
-E
-E
-E
-–
 date de la demande
-Autorité étrangère
-E
-E
-E
-E
-–
-sollicitée
+Autorité étrangère sollicitée E
 
-54
+59
+
+par la voie écrite
+
+Autorité
+cantonale
+de la justice
+pénale
+
+Autorité
+cantonale de
+l’exécution
+des peines
+
+Autorités
+cantonales
+chargées des
+questions
+relatives aux
+étrangers
+
+Autorités
+chargées des
+naturalisations au
+niveau du
+canton
+
+Office
+cantonal de
+la circulation
+routière
+
+Autorités
+de tutelle et
+autorités
+d’adoption
+
+Autorités
+compétentes
+pour la
+privation
+de liberté à
+des fins
+d’assistance
+
+Autorités
+Autorités
+compétentes compétentes
+en vertu de la en matière
+de grâce
+LMSI pour
+les contrôles
+de sécurité
+relatifs aux
+personnes
+
+Autorités
+compétentes
+en matière
+d’amnistie
+
+E
+
+E
+
+E
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+E
+
+E
+
+E
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+E
+
+E
+
+E
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+Casier judiciaire
+
+60
+
+331
