@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "705"
 title: "Verordnung über die Gebühren im Bereich des Umweltschutzes und des Gewässerschutzes"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/61006/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/61007/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11541"
 format: "pdf"
 ---
@@ -13,15 +13,15 @@ Nr. 705
 Verordnung
 über die Gebühren im Bereich des Umweltschutzes
 und des Gewässerschutzes
-vom 6. Juli 1999 (Stand 1. Januar 2013)
+vom 6. Juli 1999 (Stand 1. März 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 48 des Bundesgesetzes über den Umweltschutz vom 7. Oktober
 19831, Artikel 45 des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar
-19912, § 44 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom
-30. März 1998 (EGUSG)3, § 2 Absatz 3 des Einführungsgesetzes zum Bundesgesetz
-über den Schutz der Gewässer vom 27. Januar 1997 (EGGSchG)4, § 13 Absatz 1 des Gebührengesetzes vom 14. September 19935, § 194 Absatz 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 19726,
-auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes, *
+19912, die §§ 44 und 44a des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 30. März 1998 (EGUSG)3, § 2 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997 (EGGSchG) 4, § 13 Absatz
+1 des Gebührengesetzes vom 14. September 19935, § 194 Absatz 1 des Gesetzes über
+die Verwaltungsrechtspflege vom 3. Juli 19726,
+auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes, *
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -249,8 +249,7 @@ Nr. 705
 
 2
 
-Ist aus technischen Gründen ein Mehraufwand notwendig, werden die Gebühren
-gemäss Absatz 1 angemessen erhöht.
+Ist aus technischen Gründen ein Mehraufwand notwendig, werden die Gebühren gemäss Absatz 1 angemessen erhöht.
 3
 
 Werden in der gleichen Heizzentrale mehrere Feuerungsanlagen gleichzeitig
@@ -269,8 +268,7 @@ In den Gebühren gemäss den Absätzen 1–3 sind die Auslagen gemäss § 6 des 
 
 Die Festlegung der Entschädigung der Kontrolleurinnen und Kontrolleure ist Sache der
 Gemeinden.
-Für die Anordnung von Massnahmen gemäss § 10 Absatz 2 EGUSG16 wird von der
-zuständigen Behörde eine Gebühr nach Zeitaufwand erhoben.
+Für die Anordnung von Massnahmen gemäss § 10 Absatz 2 EGUSG16 wird von der zuständigen Behörde eine Gebühr nach Zeitaufwand erhoben.
 6
 
 § 11 *
@@ -549,6 +547,29 @@ Auffüllen einer Materialentnahmestelle sowie die entsprechenden Kontrollen wird
 Aufwand erhoben.
 1
 
+§ 24a *
+
+Abgabe für Ablagerungen
+Die Abgabe für die Ablagerung von Abfällen sowie unverschmutztem Aushub- und
+Ausbruchmaterial gemäss der Verordnung über die Vermeidung und die Entsorgung von
+Abfällen (VVEA) vom 4. Dezember 201518 beträgt pro Tonne:
+a.
+70 Rappen für Abfälle gemäss Anhang 5.2 der VVEA auf Deponien und Kompartimenten des Typs B; der Umrechnungsfaktor von Kubikmeter lose zu Tonne beträgt 1,5,
+b.
+35 Rappen für Abfälle gemäss Anhang 5.1 der VVEA auf Deponien und Kompartimenten des Typs A; der Umrechnungsfaktor beträgt 1,6,
+c.
+35 Rappen für unverschmutztes Aushub- und Ausbruchmaterial gemäss Anhang
+3.1 der VVEA in Materialentnahmestellen; der Umrechnungsfaktor beträgt 1,6.
+1
+
+18
+
+SR 814.600
+
+10
+
+Nr. 705
+
 10 Gebühren im Zusammenhang mit dem
 Katastrophenschutz
 10.1 Schädigungen durch ausserordentliche Ereignisse
@@ -558,10 +579,6 @@ Kontrollen, Beurteilungen und Verfügungen
 Für Kontrollen, Beurteilungen und Verfügungen im Zusammenhang mit Vollzugsaufgaben bei Schädigungen durch ausserordentliche Ereignisse wird von der zuständigen
 Behörde eine Gebühr nach Aufwand erhoben.
 1
-
-10
-
-Nr. 705
 
 10.2 Öl-, Chemie- und Strahlenwehr
 § 26
@@ -609,8 +626,7 @@ die Dienststelle Umwelt und Energie angemessene Gebühren fest. *
 
 3
 
-Die Ortsfeuerwehren stellen nach dem effektiven Aufwand eines Ölwehreinsatzes
-gemäss ihrem eigenen Reglement Rechnung.
+Die Ortsfeuerwehren stellen nach dem effektiven Aufwand eines Ölwehreinsatzes gemäss ihrem eigenen Reglement Rechnung.
 
 § 27
 
@@ -619,11 +635,17 @@ Die Gebühren betragen für den Einsatz von
 a. * Chemie- und Strahlenwehrleuten,
 1.
 pro Person und Stunde:
+1
+
 Fr. 140.–
+
+Nr. 705
+
+11
+
 2.
 aufgebotenen, nicht eingesetzten Wehrleuten pro Person:
 Fr. 70.–
-b.
 Fahrzeugen und Ausrüstungsgegenständen (ohne Bedienungspersonal):
 1.
 Gefahrengutsfahrzeug, pro Stunde:
@@ -652,11 +674,7 @@ Fr. 50.–
 2
 Werden Fahrzeuge und Geräte eingesetzt, die in Absatz 1 nicht aufgeführt sind, setzt
 die Dienststelle Umwelt und Energie angemessene Gebühren fest. *
-1
-
-Nr. 705
-
-11
+b.
 
 3
 
@@ -698,6 +716,10 @@ Fachberaterinnen und -berater sowie zugezogene Dritte der Dienststelle Umwelt un
 Energie nach deren Weisungen Rechnung für die Kosten des Einsatzes.
 1
 
+12
+
+Nr. 705
+
 2
 
 Die Dienststelle Umwelt und Energie stellt den Verursacherinnen und den Verursachern
@@ -710,12 +732,9 @@ Sie vergütet den Stützpunkten der Öl-, Chemie- und Strahlenwehr, den Fachbera
 
 Kostenerlass
 In besondern Fällen kann die Dienststelle Umwelt und Energie auf Gesuch hin den
-Verursacherinnen und Verursachern die Kosten des Öl-, Chemie- und Strahlenwehreinsatzes ganz oder teilweise, höchstens jedoch bis zu einem Betrag von 5000 Franken, erlassen. Zuständig für weiter gehende Kostenerlasse ist das Bau-, Umwelt- und Wirtschaftsdepartement.
+Verursacherinnen und Verursachern die Kosten des Öl-, Chemie- und Strahlenwehreinsatzes ganz oder teilweise, höchstens jedoch bis zu einem Betrag von 5000 Franken, erlassen. Zuständig für weiter gehende Kostenerlasse ist das Bau-, Umwelt- und
+Wirtschaftsdepartement.
 1
-
-12
-
-Nr. 705
 
 11 Übergangs- und Schlussbestimmungen
 § 32
@@ -728,18 +747,18 @@ abgeschlossen sind, anwendbar.
 § 33
 
 Aufhebung bisherigen Rechts
-Die Verordnung über die Gebühren im Bereich des Umweltschutzes und des Gewässerschutzes vom 16. Juni 199818 wird aufgehoben.
+Die Verordnung über die Gebühren im Bereich des Umweltschutzes und des Gewässerschutzes vom 16. Juni 199819 wird aufgehoben.
 1
 
 § 34
 
-Änderung der Energieverordnung 19
+Änderung der Energieverordnung 20
 
 § 35
 1
 
-18
 19
+20
 
 Inkrafttreten
 Die Verordnung tritt am 1. August 1999 in Kraft. Sie ist zu veröffentlichen.
@@ -755,6 +774,7 @@ Nr. 705
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Ingress
 Ingress
 § 7 Abs. 3
 §8
@@ -772,6 +792,7 @@ Titel 7
 § 21
 § 23
 § 24
+§ 24a
 § 26 Abs. 2
 § 27 Abs. 1, a.
 § 27 Abs. 2
@@ -780,6 +801,7 @@ Titel 7
 Beschlussdatum
 06.07.1999
 10.06.2003
+17.02.2017
 11.12.2007
 23.03.2004
 08.09.2006
@@ -796,6 +818,7 @@ Beschlussdatum
 03.07.2012
 16.12.2003
 16.12.2003
+17.02.2017
 23.03.2004
 24.11.2009
 23.03.2004
@@ -804,6 +827,7 @@ Beschlussdatum
 Inkrafttreten
 01.08.1999
 01.07.2003
+01.03.2017
 01.01.2008
 01.04.2004
 01.01.2007
@@ -820,6 +844,7 @@ Inkrafttreten
 01.01.2013
 01.01.2004
 01.01.2004
+01.03.2017
 01.04.2004
 01.01.2010
 01.04.2004
@@ -832,6 +857,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -844,6 +870,7 @@ eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -852,6 +879,7 @@ geändert
 Fundstelle G
 G 1999 232
 G 2003 231
+G 2017-045
 G 2007 445
 G 2004 166
 G 2006 242
@@ -868,6 +896,7 @@ G 2012 182
 G 2012 182
 G 2003 437
 G 2003 437
+G 2017-045
 G 2004 166
 G 2009 414
 G 2004 166
@@ -901,6 +930,8 @@ Beschlussdatum
 24.11.2009
 03.07.2012
 03.07.2012
+17.02.2017
+17.02.2017
 
 Inkrafttreten
 01.08.1999
@@ -925,6 +956,8 @@ Inkrafttreten
 01.01.2010
 01.01.2013
 01.01.2013
+01.03.2017
+01.03.2017
 
 Element
 Erlass
@@ -949,6 +982,8 @@ Titel 5
 § 27 Abs. 1, a.
 Titel 7
 § 21
+Ingress
+§ 24a
 
 Änderung
 Erstfassung
@@ -972,6 +1007,8 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+geändert
 eingefügt
 
 Fundstelle G
@@ -997,3 +1034,5 @@ G 2009 414
 G 2009 414
 G 2012 182
 G 2012 182
+G 2017-045
+G 2017-045
