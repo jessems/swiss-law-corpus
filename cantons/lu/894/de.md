@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "894"
 title: "Gesetz über soziale Einrichtungen"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/181017/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/181018/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32116"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 894
 Gesetz
 über soziale Einrichtungen
 (SEG)
-vom 19. März 2007 (Stand 1. Juli 2015)
+vom 19. März 2007 (Stand 1. März 2017)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 29. August 2006 1,
@@ -59,19 +59,24 @@ c.
 stationären Therapie- und Rehabilitationsangebote im Suchtbereich,
 d.
 Sonderschulinternate.
+1bis
+Die Kommission kann auch soziale Einrichtungen anerkennen, die in den Bereichen
+gemäss Absatz 1a und b tätig sind und ihre Leistungen ambulant erbringen. *
+1
+
 2
+
 Einrichtungen und Bereiche von sozialen Einrichtungen des Straf- und Massnahmenvollzugs für Erwachsene und Jugendliche gemäss der schweizerischen Strafgesetzgebung, Einrichtungen für erwachsene Personen mit Behinderungen, die Leistungen zur
 beruflichen Eingliederung im Sinn der Artikel 16 und 17 des Bundesgesetzes über die
 Invalidenversicherung vom 19. Juni 19592 erbringen, und Einrichtungen für Betagte sowie Spitäler und andere medizinisch geleitete Einrichtungen sind nicht soziale Einrichtungen im Sinn dieses Gesetzes.
-1
 
 2 Organisation und Zuständigkeiten
 § 3
 
 Kantonsrat
 
-Der Kantonsrat3 nimmt den Planungsbericht über die sozialen Einrichtungen gemäss §
-8 zur Kenntnis.
+Der Kantonsrat3 nimmt den Planungsbericht über die sozialen Einrichtungen gemäss
+§ 8 zur Kenntnis.
 1
 
 § 4
@@ -219,9 +224,9 @@ Nr. 894
 § 11
 
 Leistungsvereinbarungen
-Das Gesundheits- und Sozialdepartement schliesst mit jeder anerkannten sozialen Einrichtung auf der Grundlage des Leistungsauftrages jährlich eine Leistungsvereinbarung
-ab. Darin werden insbesondere die zu erbringenden Leistungen und die Leistungspauschalen festgelegt. Bei kantonalen Dienststellen tritt das zuständige Departement als
-dritte Vertragspartei hinzu.
+Das Gesundheits- und Sozialdepartement schliesst mit jeder anerkannten sozialen Einrichtung auf der Grundlage des Leistungsauftrages eine Leistungsvereinbarung ab. Die
+Leistungsvereinbarung kann längstens für die Dauer von vier Jahren abgeschlossen werden. Darin werden insbesondere die zu erbringenden Leistungen und die Leistungspauschalen festgelegt. Bei kantonalen Dienststellen tritt das zuständige Departement als
+dritte Vertragspartei hinzu. *
 1
 
 2
@@ -262,6 +267,10 @@ Mit der Anerkennung erhält die soziale Einrichtung einen Anspruch auf Leistungs
 erfüllen. Sie kann insbesondere zur Zusammenarbeit und Koordination und zur Aufnahme bestimmter Personen sowie zur Bereitstellung von Notfall- und von Ausbildungsplätzen verpflichtet werden.
 1
 
+6
+
+Nr. 894
+
 § 15
 
 Voraussetzungen und Ausgestaltung
@@ -269,14 +278,7 @@ Die Anerkennung einer sozialen Einrichtung setzt voraus, dass
 a.
 die Aufsicht gemäss den Vorschriften des Bundes oder des Kantons sichergestellt
 ist,
-1
-
-6
-
-Nr. 894
-
 b.
-
 aufgrund des Planungsberichtes ein Bedarf für das Leistungsangebot der sozialen
 Einrichtung besteht,
 c.
@@ -295,6 +297,8 @@ wird.
 2
 Die Anerkennung ist zu befristen. Sie kann mit Auflagen und Bedingungen verbunden
 und nur für Teilbereiche erteilt werden.
+1
+
 3
 
 Gewährung, Verweigerung und Entzug der Anerkennung werden verfügt.
@@ -331,16 +335,16 @@ Die anerkannten sozialen Einrichtungen haben der zuständigen kantonalen Behörd
 Änderungen ihrer Organisation und ihres Leistungsangebotes rechtzeitig schriftlich mitzuteilen. Vorkommnisse von besonderer Tragweite sind umgehend zu melden.
 1
 
+Nr. 894
+
+7
+
 2
 
 Die zuständige kantonale Behörde prüft, ob eine Anpassung des Leistungsauftrags oder
 der Leistungsvereinbarung an die geänderten Verhältnisse erforderlich ist, und stellt der
 Kommission für soziale Einrichtungen oder dem Gesundheits- und Sozialdepartement
 Antrag.
-
-Nr. 894
-
-7
 
 § 19
 
@@ -381,6 +385,10 @@ Das Verfahren beim Eintritt richtet sich nach den Grundsätzen der Verhältnism�
 und der Wirtschaftlichkeit. Die Menschenwürde der betreuungsbedürftigen Personen ist
 zu achten. Insbesondere ist ihnen ein angemessenes Mitspracherecht zu gewähren.
 
+8
+
+Nr. 894
+
 5.2 Freiwilliger Eintritt
 § 22
 
@@ -388,10 +396,6 @@ Aufnahmeverfahren
 Die betreuungsbedürftige Person und die anerkannte soziale Einrichtung regeln ihre
 Rechte und Pflichten in einem Vertrag.
 1
-
-8
-
-Nr. 894
 
 2
 
@@ -438,6 +442,10 @@ Empfehlung der kantonalen Stelle
 Die für die Einweisung zuständigen Behörden holen bei der vom Regierungsrat bezeichneten zuständigen kantonalen Stelle eine Empfehlung ein.
 1
 
+Nr. 894
+
+9
+
 2
 
 Die zuständige kantonale Stelle überprüft die Eignung der vorgeschlagenen sozialen
@@ -445,10 +453,6 @@ Einrichtung und gibt eine Empfehlung ab. Die einweisende Behörde führt die Emp
 3
 
 Vorbehalten sind Einweisungen im Zusammenhang mit Sonderschulmassnahmen.
-
-Nr. 894
-
-9
 
 6 Kostenregelung
 6.1 Allgemeines
@@ -494,16 +498,16 @@ Die Abgeltung der Leistungen von ausserkantonalen sozialen Einrichtungen richtet
 sich nach interkantonalem Recht.
 1
 
+10
+
+Nr. 894
+
 § 30
 
 Streitigkeiten
 Bei Streitigkeiten über den Bestand von Beitragsforderungen sowie die Höhe, die Bevorschussung und die Zahlung von Beiträgen gemäss den §§ 28 und 31–33 erlässt die
 zuständige kantonale Behörde auf Gesuch hin eine Verfügung.
 1
-
-10
-
-Nr. 894
 
 6.2 Kinder, Jugendliche sowie erwachsene Personen ohne
 Behinderungen
@@ -551,7 +555,6 @@ und d trägt gegenüber der anerkannten sozialen Einrichtung einen Selbstbehalt.
 
 Der Regierungsrat legt die Höhe des Selbstbehaltes der Gemeinden nach Anhören der
 Kommission für soziale Einrichtungen durch Verordnung fest.
-
 4
 5
 
@@ -726,26 +729,34 @@ Nr. 894
 Element
 Erlass
 § 2 Abs. 1, a.
+§ 2 Abs. 1bis
 § 4 Abs. 2
+§ 11 Abs. 1
 § 25
 § 28 Abs. 1, d.
 
 Beschlussdatum
 19.03.2007
 01.12.2014
+12.12.2016
 13.12.2011
+12.12.2016
 13.12.2011
 01.12.2014
 
 Inkrafttreten
 01.10.2007
 01.07.2015
+01.03.2017
 01.01.2013
+01.03.2017
 01.01.2013
 01.07.2015
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -754,7 +765,9 @@ eingefügt
 Fundstelle G
 K 2007 728 | G 2007 297
 G 2015 74
+G 2017-025
 G 2012 45
+G 2017-026
 G 2012 45
 G 2015 66
 
@@ -769,6 +782,8 @@ Beschlussdatum
 13.12.2011
 01.12.2014
 01.12.2014
+12.12.2016
+12.12.2016
 
 Inkrafttreten
 01.10.2007
@@ -776,6 +791,8 @@ Inkrafttreten
 01.01.2013
 01.07.2015
 01.07.2015
+01.03.2017
+01.03.2017
 
 Element
 Erlass
@@ -783,6 +800,8 @@ Erlass
 § 25
 § 2 Abs. 1, a.
 § 28 Abs. 1, d.
+§ 2 Abs. 1bis
+§ 11 Abs. 1
 
 Änderung
 Erstfassung
@@ -790,6 +809,8 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+geändert
 
 Fundstelle G
 K 2007 728 | G 2007 297
@@ -797,3 +818,5 @@ G 2012 45
 G 2012 45
 G 2015 74
 G 2015 66
+G 2017-025
+G 2017-026
