@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "750a"
 title: "Gebäudeversicherungsverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/59776/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/59779/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11312"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 750a
 Gebäudeversicherungsverordnung
 (GVV)
-vom 10. September 1976 (Stand 1. Januar 2017)
+vom 10. September 1976 (Stand 1. März 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf das Gebäudeversicherungsgesetz (GVG) vom 29. Juni 1976 1,
@@ -386,45 +386,48 @@ Behebung des Schadens
 Ein Schaden gilt als behoben, wenn das Gebäude oder beschädigte Teile davon wiederhergestellt sind.
 1
 
-8 Schlussbestimmungen
+8 Prävention *
 § 31
 
-Feuerschutzbeiträge
-Feuerschutzbeiträge haben zu entrichten:
-a.
-die privaten Versicherungsgesellschaften, die im Kanton Luzern Fahrhabe gegen
-Feuerschaden versichern, und zwar 5 Rappen je 1000 Franken Versicherungssumme;
-b.
-die Gebäudeversicherung, und zwar 15 Rappen je 1000 Franken Versicherungswert der Gebäude.
+Beiträge *
+Die Gebäudeversicherung entrichtet Präventionsbeiträge zur Förderung des Feuer- und
+Elementarschadenschutzes in der Höhe von 15 Rappen je 1000 Franken Versicherungswert der Gebäude. *
+a. * …
+b. * …
 2
-Die Feuerschutzbeiträge der privaten Versicherungsgesellschaften sind der Gebäudeversicherung zu bezahlen. Sie hat über die Feuerschutzbeiträge gesondert Rechnung zu
-führen und über deren Einnahmen und Verwendung jährlich Bericht zu erstatten.
+Die privaten Versicherungsgesellschaften, die im Kanton Luzern Fahrhabe gegen
+Feuerschäden versichern, entrichten Präventionsbeiträge zur Förderung des Feuerschutzes in der Höhe von 5 Rappen je 1000 Franken Versicherungssumme. Diese Beiträge
+sind der Gebäudeversicherung zu bezahlen. *
 1
+
+3
+
+Die Gebäudeversicherung hat über die Präventionsbeiträge gesondert Rechnung zu
+führen und über deren Einnahmen und Verwendung jährlich Bericht zu erstatten. *
 
 § 32
 
-Verwendung der Feuerschutzbeiträge
-Die Feuerschutzbeiträge sind zu verwenden zur Förderung
-a.
-des Brandschutzes in Gebäuden;
-b.
-der Erstellung und des Ausbaus angemessener Löschwassereinrichtungen;
-c.
-einer guten Ausbildung und Ausrüstung der Feuerwehren;
-d.
-einer wirksamen Alarmierung der Feuerwehren;
-e.
-anderer Bestrebungen im Interesse der Schadenverhütung und -bekämpfung.
+Verwendung der Beiträge *
+Die Verwendung der Präventionsbeiträge richtet sich nach § 43a GVG. *
+a. * …
+b. * …
+c. * …
+d. * …
 1
 
 8
 
 Nr. 750a
 
+e. * …
 2
+Mindestens 30 Prozent der Präventionsbeiträge gemäss § 31 Absatz 1 sind für Massnahmen des Kantons und der Gemeinden zum Schutz vor Naturgefahren zu verwenden.
+Über die Mitfinanzierung einzelner Massnahmen entscheidet die Verwaltungskommission auf Gesuch des Bau-, Umwelt- und Wirtschaftsdepartementes. *
+3
 
-Die Gebäudeversicherung erlässt ein Reglement über die Verwendung der Feuerschutzbeiträge.
+Die Gebäudeversicherung erlässt ein Reglement über die Verwendung der Präventionsbeiträge. *
 
+9 Schlussbestimmungen *
 § 33
 
 Aufhebung bisherigen Rechts
@@ -477,6 +480,23 @@ Erlass
 § 17 Abs. 3
 § 17 Abs. 3
 § 17 Abs. 4
+Titel 8
+§ 31
+§ 31 Abs. 1
+§ 31 Abs. 1, a.
+§ 31 Abs. 1, b.
+§ 31 Abs. 2
+§ 31 Abs. 3
+§ 32
+§ 32 Abs. 1
+§ 32 Abs. 1, a.
+§ 32 Abs. 1, b.
+§ 32 Abs. 1, c.
+§ 32 Abs. 1, d.
+§ 32 Abs. 1, e.
+§ 32 Abs. 2
+§ 32 Abs. 3
+Titel 9
 
 Beschlussdatum
 10.09.1976
@@ -489,6 +509,23 @@ Beschlussdatum
 21.09.2010
 06.09.2016
 21.09.2010
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
 
 Inkrafttreten
 01.01.1977
@@ -501,6 +538,23 @@ Inkrafttreten
 01.01.2011
 01.01.2017
 01.01.2011
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
 
 Änderung
 Erstfassung
@@ -512,6 +566,23 @@ geändert
 Titel geändert
 geändert
 geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
 eingefügt
 
 Fundstelle G
@@ -525,6 +596,23 @@ G 2010 228
 G 2010 228
 G 2016-41
 G 2010 228
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
 
 10
 
@@ -542,6 +630,23 @@ Beschlussdatum
 14.12.2010
 19.05.2015
 06.09.2016
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
+17.02.2017
 
 Inkrafttreten
 01.01.1977
@@ -554,6 +659,23 @@ Inkrafttreten
 01.01.2011
 01.06.2015
 01.01.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
 
 Element
 Erlass
@@ -566,6 +688,23 @@ Erlass
 § 1 Abs. 4
 § 1 Abs. 2
 § 17 Abs. 3
+Titel 8
+§ 31
+§ 31 Abs. 1
+§ 31 Abs. 1, a.
+§ 31 Abs. 1, b.
+§ 31 Abs. 2
+§ 31 Abs. 3
+§ 32
+§ 32 Abs. 1
+§ 32 Abs. 1, a.
+§ 32 Abs. 1, b.
+§ 32 Abs. 1, c.
+§ 32 Abs. 1, d.
+§ 32 Abs. 1, e.
+§ 32 Abs. 2
+§ 32 Abs. 3
+Titel 9
 
 Änderung
 Erstfassung
@@ -578,6 +717,23 @@ geändert
 geändert
 geändert
 geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
 
 Fundstelle G
 G 1976 179
@@ -590,3 +746,20 @@ G 2010 358
 G 2010 358
 G 2015 189
 G 2016-41
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
+G 2017-042
