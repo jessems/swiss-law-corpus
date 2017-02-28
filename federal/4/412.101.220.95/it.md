@@ -4,334 +4,772 @@ sr: "412.101.220.95"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/823"
 title: "Ordinanza della SEFRI del 14 novembre 2008 sulla formazione professionale di base Addetta alle attività agricole/Addetto alle attività agricole con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/823/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2008-823-20130101-it-xml.xml"
-format: "akn"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/823/20170301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-823-20170301-it-pdf-a.pdf"
+format: "pdf"
 ---
 
 412.101.220.95
+Ordinanza della SEFRI1
+sulla formazione professionale di base
+Addetta alle attività agricole/Addetto alle attività agricole
+con certificato federale di formazione pratica (CFP)
+del 14 novembre 2008 (Stato 1° marzo 2017)
 
-Ordinanza della SEFRI**[^1]** <br>sulla formazione professionale di base <br>Addetta alle attività agricole/Addetto alle attività agricole <br>con certificato federale di formazione pratica (CFP)
+15008
 
-del 14 novembre 2008 (Stato 1° gennaio 2013) (Stato 1° gennaio 2013)
+Addetta alle attività agricole CFP/
+Addetto alle attività agricole CFP
+Agrarpraktikerin EBA/Agrarpraktiker EBA
+Agropraticienne AFP/Agropraticien AFP
 
-| 15008 | Addetta alle attività agricole CFP/ Addetto alle attività agricole CFP Agrarpraktikerin EBA/Agrarpraktiker EBA Agropraticienne AFP/Agropraticien AFP |
-|---|---|
-| 15009 | agricoltura |
-| 15010 | colture speciali |
-| 15011 | vinificazione |
+15009
+15010
+15011
+
+agricoltura
+colture speciali
+vinificazione
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
-
-visto l’articolo 19 della legge federale del 13 dicembre 2002[^2] sulla formazione professionale (LFPr); <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^3] sulla formazione <br>professionale (OFPr),
-
+visto l’articolo 19 della legge federale del 13 dicembre 20022 sulla formazione
+professionale (LFPr);
+visto l’articolo 12 dell’ordinanza del 19 novembre 20033 sulla formazione
+professionale (OFPr),
 ordina:
 
-# Sezione 1: Oggetto, indirizzi professionali e durata
+Sezione 1: Oggetto, indirizzi professionali e durata
+Art. 1
 
-###### Art. 1 Denominazione e profilo professionale
+Denominazione e profilo professionale
 
-<sup>1</sup> La denominazione professionale è addetta alle attività agricole CFP/addetto alle attività agricole CFP.
+1 La denominazione professionale è addetta alle attività agricole CFP/addetto alle
 
-<sup>2</sup>
+attività agricole CFP.
+2 Gli addetti alle attività agricole CFP svolgono, in particolare, le seguenti attività e
 
-Gli addetti alle attività agricole CFP svolgono, in particolare, le seguenti attività e si contraddistinguono per i seguenti comportamenti:
+si contraddistinguono per i seguenti comportamenti:
+a.
 
-- a. in qualità di personale qualificato lavorano nelle aziende agricole di produzione e di lavorazione. Sono in grado di svolgere lavori semplici in modo autonomo e professionale. Flessibili e versatili, lavorano rispettando le prescrizioni e applicano in modo responsabile le direttive dell’azienda dettate dai loro superiori. Conoscono i processi dalla produzione fino alla vendita;
-- b. sono in grado di individuare i collegamenti fra tecniche di produzione, economia ed ecologia. Svolgono meticolosamente le loro mansioni nel rispetto della natura e trattano con rispetto tutte le forme di vita con cui lavorano. Apprezzano il lavoro di gruppo e partecipano attivamente alla risoluzione pratica di problemi legati alle attività quotidiane.
+in qualità di personale qualificato lavorano nelle aziende agricole di produzione e di lavorazione. Sono in grado di svolgere lavori semplici in modo
+autonomo e professionale. Flessibili e versatili, lavorano rispettando le prescrizioni e applicano in modo responsabile le direttive dell’azienda dettate
+dai loro superiori. Conoscono i processi dalla produzione fino alla vendita;
 
-<sup>3</sup>
+RU 2008 5961
+1
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937),
+in vigore dal 1° gen. 2013.
+2
+RS 412.10
+3
+RS 412.101
 
-La professione di addetto alle attività agricole CFP comprende i seguenti indirizzi professionali:
+1
 
-- a. agricoltura (piano di formazione: A, B, D);
-- b. colture speciali (piano di formazione: A, D);
-- c. vinificazione (piano di formazione: A, C, D).
+412.101.220.95
+b.
 
-<sup>4</sup> L’indirizzo professionale viene stabilito nel contratto di tirocinio prima dell’inizio della formazione professionale di base.
+Istruzione professionale
 
-###### Art. 2 Durata e inizio
+sono in grado di individuare i collegamenti fra tecniche di produzione, economia ed ecologia. Svolgono meticolosamente le loro mansioni nel rispetto
+della natura e trattano con rispetto tutte le forme di vita con cui lavorano.
+Apprezzano il lavoro di gruppo e partecipano attivamente alla risoluzione
+pratica di problemi legati alle attività quotidiane.
 
-<sup>1</sup> La formazione professionale di base dura due anni.
+3 La professione di addetto alle attività agricole CFP comprende i seguenti indirizzi
 
-<sup>2</sup> L’inizio della formazione professionale di base segue il calendario scolastico della relativa scuola professionale.
+professionali:
+a.
 
-# Sezione 2: Obiettivi ed esigenze
+agricoltura (piano di formazione: A, B, D);
 
-###### Art. 3 Competenze
+b.
 
-<sup>1</sup> Gli obiettivi e le esigenze della formazione professionale di base sono espressi sotto forma di competenze operative secondo gli articoli da 4 a 6.
+colture speciali (piano di formazione: A, D);
 
-<sup>2</sup> Essi valgono per tutti i luoghi di formazione.
+c.
 
-###### Art. 4 Competenza professionale
+vinificazione (piano di formazione: A, C, D).
+
+4 L’indirizzo professionale viene stabilito nel contratto di tirocinio prima dell’inizio
+
+della formazione professionale di base.
+Art. 2
+
+Durata e inizio
+
+1 La formazione professionale di base dura due anni.
+2 L’inizio della formazione professionale di base segue il calendario scolastico della
+
+relativa scuola professionale.
+
+Sezione 2: Obiettivi ed esigenze
+Art. 3
+
+Competenze
+
+1 Gli obiettivi e le esigenze della formazione professionale di base sono espressi
+
+sotto forma di competenze operative secondo gli articoli da 4 a 6.
+2 Essi valgono per tutti i luoghi di formazione.
+
+Art. 4
+
+Competenza professionale
 
 La competenza professionale comprende conoscenze e capacità nei seguenti ambiti:
-
 Campo d’attività A: Produzione vegetale
-
-- A.1 lavorazione del suolo;
-- A.2 semina e piantagione di colture;
-- A.3 nutrizione e cura di colture;
-- A.4 raccolta e sfruttamento di colture;
-- A.5 stoccaggio, conservazione e condizionamento dei prodotti.
-
+A.1 lavorazione del suolo;
+A.2 semina e piantagione di colture;
+A.3 nutrizione e cura di colture;
+A.4 raccolta e sfruttamento di colture;
+A.5 stoccaggio, conservazione e condizionamento dei prodotti.
 Campo d’attività B: Allevamento di animali
+B.1 detenzione e cura di animali da reddito;
 
-- B.1 detenzione e cura di animali da reddito;
-- B.2 detenzione e cura di animali da reddito;
-- B.3 ottenimento di derrate alimentari e rispetto della qualità.
+2
 
+Formazione professionale di base Addetta/Addetto alle attività agricole
+con CFP. O della SEFRI
+
+412.101.220.95
+
+B.2 foraggiamento e allevamento di animali da reddito;4
+B.3 ottenimento di derrate alimentari e rispetto della qualità.
 Campo d’attività C: Vinificazione
-
-- C.1 torchiatura dell’uva;
-- C.2 cura del processo di maturazione dei vini.
-
+C.1 torchiatura dell’uva;
+C.2 cura del processo di maturazione dei vini.
 Campo d’attività D: Meccanizzazione e impianti tecnici
+D.1 impiego e manutenzione di macchine, apparecchi e impianti;
+D.2 rispetto delle norme di sicurezza.
+Art. 5
 
-- D.1 impiego e manutenzione di macchine, apparecchi e impianti;
-- D.2 rispetto delle norme di sicurezza.
-
-###### Art. 5 Competenza metodologica
+Competenza metodologica
 
 La competenza metodologica comprende conoscenze e capacità nei seguenti ambiti:
+a.
 
-- a. tecniche di lavoro e gestione del tempo;
-- b. approccio reticolare a livello teorico e operativo;
-- c. tecniche d’informazione e di comunicazione;
-- d. strategie d’apprendimento;
-- e. creatività;
-- f. capacità di risolvere i problemi.
+tecniche di lavoro e gestione del tempo;
 
-###### Art. 6 Competenza sociale e personale
+b.
 
-La competenza sociale e personale comprende conoscenze e capacità nei seguenti ambiti:
+approccio reticolare a livello teorico e operativo;
 
-- a. senso di responsabilità;
-- b. apprendimento continuo;
-- c. capacità di comunicazione;
-- d. capacità di gestire i conflitti;
-- e. capacità di lavorare in gruppo;
-- f. forme comportamentali;
-- g. capacità di lavorare sotto pressione;
-- h. autonomia.
+c.
 
-# Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
+tecniche d’informazione e di comunicazione;
 
-###### Art. 7
+d.
 
-<sup>1</sup> All’inizio della formazione, gli operatori forniscono e spiegano alle persone in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+strategie d’apprendimento;
 
-<sup>2</sup> Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazione e considerate ai fini delle procedure di qualificazione.
+e.
 
-# Sezione 4: Parti svolte dai luoghi di formazione e lingua d’insegnamento
+creatività;
 
-###### Art. 8 Parti svolte dai luoghi di formazione
+f.
 
-<sup>1</sup> La formazione professionale pratica si svolge in media su 4,5 giorni alla settimana per tutta la durata della formazione professionale di base.
+capacità di risolvere i problemi.
 
-<sup>2</sup> L’insegnamento scolastico obbligatorio comprende 720 lezioni. Esso include 80 lezioni per l’insegnamento dello sport.
+Art. 6
 
-<sup>3</sup> I corsi interaziendali hanno una durata complessiva minima di cinque e massima di otto giornate di otto ore. Nell’ultimo semestre della formazione professionale di base non si svolgono corsi interaziendali.
+Competenza sociale e personale
 
-<sup>4</sup> I Cantoni consentono il cambiamento del posto di tirocinio anche a livello intercantonale.
+La competenza sociale e personale comprende conoscenze e capacità nei seguenti
+ambiti:
 
-###### Art. 9 Lingua d’insegnamento
+4
 
-<sup>1</sup> La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale.
+a.
 
-<sup>2</sup> I Cantoni possono autorizzare altre lingue d’insegnamento.
+senso di responsabilità;
 
-# Sezione 5: Piano di formazione e cultura generale
+b.
 
-###### Art. 10 Piano di formazione
+apprendimento continuo;
 
-<sup>1</sup> Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano di formazione, redatto dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
+c.
 
-<sup>2</sup>
+capacità di comunicazione;
 
-Esso specifica le competenze operative di cui agli articoli da 4 a 6 come segue:
+d.
 
-- a. spiega la loro rilevanza per la formazione professionale di base;
-- b. definisce il tipo di comportamento atteso in determinate situazioni operative sul posto di lavoro;
-- c. precisa le competenze operative mediante obiettivi di valutazione concreti;
-- d. rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
+capacità di gestire i conflitti;
 
-<sup>3</sup>
+e.
 
-Il piano di formazione stabilisce inoltre:
+capacità di lavorare in gruppo;
 
-- a. la struttura curricolare della formazione professionale di base;
-- b. l’organizzazione dei corsi interaziendali e la loro ripartizione sulla durata della formazione di base;
-- c. i campi di qualificazione e la nota relativa all’insegnamento professionale menzionati nel certificato delle note secondo l’articolo 21 capoverso 3 e rilevanti per le ripetizioni di cui all’articolo 19;
-- d. le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente.
+f.
 
-<sup>4</sup> Al piano di formazione è allegato l’elenco della documentazione concernente la realizzazione della formazione professionale di base per addetti alle attività agricole CFP con indicazione di titolo, data e centro di distribuzione.
+forme comportamentali;
 
-###### Art. 11 Cultura generale
+g.
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+capacità di lavorare sotto pressione;
 
-# Sezione 6: Requisiti per gli operatori della formazione di base organizzata <br>dall’azienda
+h.
 
-###### Art. 12 Requisiti professionali minimi richiesti ai formatori
+autonomia.
 
-I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+Nuova denominazione giusta il n. I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1°
+mar. 2017 (RU 2017 9).
 
-- a. attestato professionale oppure diploma di esame professionale superiore o di scuola specializzata superiore in ambito pertinente;
-- b. diploma universitario o di scuola universitaria professionale in ambito pertinente e almeno due anni di pratica professionale nei relativi campi d’attività.
+3
 
-###### Art. 13 Numero massimo di persone in formazione
+412.101.220.95
 
-<sup>1</sup>
+Istruzione professionale
 
-In un’azienda può svolgere il tirocinio una persona in formazione se:
+Sezione 3: Sicurezza sul lavoro, protezione della salute e dell’ambiente
+Art. 75
+1 All’inizio e durante la formazione gli operatori forniscono e spiegano alle persone
 
-- a. è occupato al 100 per cento un formatore qualificato; oppure
-- b. sono occupati due formatori qualificati, ciascuno almeno al 60 per cento.
+in formazione le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro
+e alla protezione della salute e dell’ambiente, in particolare quelle relative alla
+comunicazione dei pericoli (simboli di pericolo e di obbligo, pittogrammi) in questi
+tre settori.
+2 Dette prescrizioni e raccomandazioni vengono fornite in tutti i luoghi di formazio-
 
-<sup>2</sup> Quando una persona arriva all’ultimo anno della formazione professionale di base, un’altra persona in formazione può iniziare il tirocinio.
+ne e considerate nelle procedure di qualificazione.
+3 Tutti i luoghi di formazione sensibilizzano le persone in formazione allo sviluppo
 
-<sup>3</sup> Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.
+sostenibile, con particolare attenzione all’equilibrio tra interessi sociali, ecologici ed
+economici.
+4 È ammesso l’impiego di persone in formazione, in conformità con il loro stato di
 
-<sup>4</sup> È considerato specialista il titolare di un attestato federale di capacità oppure di un certificato federale di formazione pratica nel campo della persona in formazione o chi dispone di una qualifica equivalente.
+formazione, per attività che presentano pericoli. L’impiego presuppone che dette
+persone vengano formate, istruite e sorvegliate in maniera adeguata al più elevato
+pericolo d’infortunio; tali precauzioni particolari sono fissate nel piano di formazione sotto forma di misure di accompagnamento riguardanti la sicurezza sul lavoro e la
+protezione della salute.
 
-<sup>5</sup> In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione per le aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
+Sezione 4:
+Parti svolte dai luoghi di formazione e lingua d’insegnamento
+Art. 8
 
-# Sezione 7: Documentazione dell’apprendimento e delle prestazioni
+Parti svolte dai luoghi di formazione
 
-###### Art. 14 Formazione in azienda
+1 La formazione professionale pratica si svolge in media su 4,5 giorni alla settimana
 
-<sup>1</sup> La persona in formazione tiene una documentazione dell’apprendimento, in cui annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze fatte in azienda.
+per tutta la durata della formazione professionale di base.
+2 L’insegnamento
 
-<sup>2</sup> Il formatore controlla e firma tale documentazione almeno una volta a trimestre. La discute con la persona in formazione almeno una volta a trimestre.
+scolastico obbligatorio comprende 720 lezioni. Esso include
+80 lezioni per l’insegnamento dello sport.
 
-<sup>3</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione.
+3 I corsi interaziendali hanno una durata complessiva minima di cinque e massima di
 
-###### Art. 15 Formazione scolastica e formazione di base organizzata dalla scuola
+otto giornate di otto ore. Nell’ultimo semestre della formazione professionale di base
+non si svolgono corsi interaziendali.
+4 I Cantoni consentono il cambiamento del posto di tirocinio anche a livello inter-
 
-Gli operatori della formazione scolastica e della formazione di base organizzata dalla scuola documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
+cantonale.
+Art. 9
 
-# Sezione 8: Procedura di qualificazione
+Lingua d’insegnamento
 
-###### Art. 16 Ammissione
+1 La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova
 
-<sup>1</sup>
+la scuola professionale.
+2 I Cantoni possono autorizzare altre lingue d’insegnamento.
 
-È ammesso alla procedura di qualificazione chi ha assolto la formazione professionale di base:
+5
 
-- a. secondo le disposizioni della presente ordinanza;
-- b. in un istituto di formazione autorizzato dal Cantone; o
-- c. al di fuori di un ciclo di formazione regolare e dimostra di soddisfare i requisiti per l’esame finale.
+4
 
-<sup>2</sup> Dell’esperienza professionale richiesta secondo l’articolo 32 OFPr per l’ammissione a una procedura di qualificazione devono essere stati svolti almeno due anni nel campo dell’addetto alle attività agricole CFP.
+Nuovo testo giusta il n. I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017
+(RU 2017 9).
 
-###### Art. 17 Oggetto, durata e svolgimento
+Formazione professionale di base Addetta/Addetto alle attività agricole
+con CFP. O della SEFRI
 
-<sup>1</sup> Nella procedura di qualificazione si deve dimostrare di aver acquisito le competenze operative di cui agli articoli da 4 a 6.
+412.101.220.95
 
-<sup>2</sup>
+Sezione 5: Piano di formazione e cultura generale
+Art. 10
 
-Nell’esame finale vengono esaminati i campi di qualificazione sotto elencati nel modo seguente:
+Piano di formazione
 
-- a. «lavoro pratico», della durata di quattro ore. La persona in formazione deve dimostrare di saper eseguire in modo professionalmente corretto e adeguato alle necessità e alla situazione le attività richieste nell’ambito di un lavoro prestabilito o in situazioni date. La documentazione dell’apprendimento e dei corsi interaziendali può essere consultata come ausilio;
-- b. «conoscenze professionali», della durata di due ore. L’esame è orale e scritto. La durata massima dell’esame orale è di un’ora;
-- c. «cultura generale». Per l’esame finale nel campo di qualificazione «cultura generale» fa stato l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+1 Al momento dell’entrata in vigore della presente ordinanza è disponibile un piano
 
-###### Art. 18 Superamento, calcolo e ponderazione delle note
+di formazione, emanato dalla competente organizzazione del mondo del lavoro e
+approvato dalla SEFRI.6
+2 Esso specifica le competenze operative di cui agli articoli da 4 a 6 come segue:
 
-<sup>1</sup>
+a.
 
-L’esame finale è superato se:
+spiega la loro rilevanza per la formazione professionale di base;
 
-- a. per il campo di qualificazione «lavoro pratico» viene attribuito il 4 o una nota superiore; e
-- b. la nota complessiva raggiunge o supera il 4.
+b.
 
-<sup>2</sup> La nota complessiva è data dalla media, arrotondata a un decimale, delle note ponderate dei singoli campi di qualificazione dell’esame finale nonché della nota ponderata relativa all’insegnamento professionale.
+definisce il tipo di comportamento atteso in determinate situazioni operative
+sul posto di lavoro;
 
-<sup>3</sup> La nota relativa all’insegnamento professionale è data dalla media, arrotondata alla mezza nota o alla nota intera, di tutte le note semestrali relative all’insegnamento professionale.
+c.
 
-<sup>4</sup>
+precisa le competenze operative mediante obiettivi di valutazione concreti;
 
-Per il calcolo della nota complessiva valgono le note sotto elencate con la seguente ponderazione:
+d.
 
-- a. lavoro pratico: 60 per cento;
-- b. conoscenze professionali: 10 per cento;
-- c. cultura generale: 20 per cento;
-- d. nota relativa all’insegnamento professionale: 10 per cento.
+rapporta coerentemente le competenze operative alle procedure di qualificazione, di cui precisa le modalità.
 
-###### Art. 19 Ripetizioni
+3 Il piano di formazione stabilisce inoltre:
 
-<sup>1</sup> La ripetizione della procedura di qualificazione è disciplinata dall’articolo 33 OFPr. Qualora debba essere ripetuto un campo di qualificazione, esso va ripetuto interamente.
+a.
 
-<sup>2</sup> Qualora si ripeta la procedura di qualificazione senza frequentare nuovamente la scuola professionale, rimane valida la nota relativa all’insegnamento professionale conseguita in precedenza. Se si ripetono almeno due semestri di insegnamento professionale, fa stato solo la nuova nota relativa all’insegnamento professionale.
+la struttura curricolare della formazione professionale di base;
 
-###### Art. 20 Caso particolare
+b.
 
-<sup>1</sup> Per le persone che hanno assolto la formazione al di fuori di un ciclo di formazione regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza, viene meno la nota relativa all’insegnamento professionale.
+l’organizzazione dei corsi interaziendali e la loro ripartizione sulla durata
+della formazione di base;
 
-<sup>2</sup>
+c.
 
-Per il calcolo della nota complessiva valgono le note sotto elencate con la seguente ponderazione:
+i campi di qualificazione e la nota relativa all’insegnamento professionale
+menzionati nel certificato delle note secondo l’articolo 21 capoverso 3 e
+rilevanti per le ripetizioni di cui all’articolo 19;
 
-- a. lavoro pratico: 60 per cento;
-- b. conoscenze professionali: 20 per cento;
-- c. cultura generale: 20 per cento.
+d.
 
-# Sezione 9: Attestazioni e titolo
+le prescrizioni e le raccomandazioni relative alla sicurezza sul lavoro e alla
+protezione della salute e dell’ambiente.
 
-###### Art. 21
+4 Al piano di formazione sono allegati:
 
-<sup>1</sup> Chi ha superato la procedura di qualificazione, riceve il certificato federale di formazione pratica (CFP).
+a.
 
-<sup>2</sup> Il certificato federale di formazione pratica conferisce al titolare il diritto di avvalersi della designazione legalmente protetta di «addetta alle attività agricole CFP»/«addetto alle attività agricole CFP».
+l’elenco degli strumenti per la promozione della qualità della formazione
+professionale di base con indicazione del centro di distribuzione;
 
-<sup>3</sup>
+b.
 
-Nel certificato delle note figurano:
+le misure di accompagnamento riguardanti la sicurezza sul lavoro e la protezione della salute.7
 
-- a. la nota complessiva;
-- b. le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 21 capoverso 1, la nota relativa all’insegnamento professionale;
-- c. l’indirizzo professionale.
+Art. 11
 
-# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità <br>del campo professionale agricoltura e professioni agricole
+Cultura generale
 
-###### Art. 22
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del
+27 aprile 20068 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
-<sup>1</sup>
+6
+7
+8
 
-La Commissione svizzera per lo sviluppo professionale e la qualità per il campo professionale dell’agricoltura e dei prodotti agricoli (AFC e CFP) ha la seguente composizione:
+Nuovo testo giusta il n. I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017
+(RU 2017 9).
+Nuovo testo giusta il n. I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017
+(RU 2017 9).
+RS 412.101.241
 
-- a. 9 rappresentanti dell’organizzazione del mondo del lavoro AgriAliForm;
-- b. 2 rappresentanti dei docenti di materie professionali;
-- c. almeno un rappresentante, rispettivamente, della Confederazione e dei Cantoni.
+5
 
-<sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
+412.101.220.95
 
-<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^6] sulle commissioni. Essa si autocostituisce.
+Istruzione professionale
 
-<sup>4</sup>
+Sezione 6:
+Requisiti per gli operatori della formazione di base organizzata
+dall’azienda
+Art. 12
 
-La Commissione ha i seguenti compiti:
+Requisiti professionali minimi richiesti ai formatori
 
-- a. adegua costantemente, ma almeno ogni cinque anni, il piano di formazione di cui all’articolo 10 agli sviluppi economici, tecnologici e didattici. A tal fine tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base. Le modifiche devono essere approvate dai rappresentanti della Confederazione e dei Cantoni;
-- b. richiede alla SEFRI modifiche della presente ordinanza, qualora gli sviluppi osservati interessino disposizioni della stessa, segnatamente le competenze di cui agli articoli da 4 a 6.
+I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b
+OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+a.
 
-# Sezione 11: Disposizioni finali
+attestato professionale oppure diploma di esame professionale superiore o di
+scuola specializzata superiore in ambito pertinente;
 
-###### Art. 23 Disposizioni transitorie
+b.
 
-L’autorità cantonale competente decide in merito all’equipollenza di formazioni pilota e dei relativi diplomi nonché in merito al riconoscimento di tali apprendimenti acquisiti ai fini della formazione di base di addetto alle attività agricole CFP.
+diploma universitario o di scuola universitaria professionale in ambito pertinente e almeno due anni di pratica professionale nei relativi campi d’attività.
 
-###### Art. 24 Entrata in vigore
+Art. 13
 
-<sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 2009.
+Numero massimo di persone in formazione
 
-<sup>2</sup> Le disposizioni concernenti la procedura di qualificazione, le attestazioni e il titolo (art. 16-21) entrano in vigore il 1° gennaio 2011.
+1 In un’azienda può svolgere il tirocinio una persona in formazione se:
 
-[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
-[^2]: RS 412.10
-[^3]: RS 412.101
-[^4]: RS 412.101.241
-[^5]: RS 412.101.241
-[^6]: RS 172.31
+a.
+
+è occupato al 100 per cento un formatore qualificato; oppure
+
+b.
+
+sono occupati due formatori qualificati, ciascuno almeno al 60 per cento.
+
+2 Nelle aziende che possono impiegare solo una persona in formazione una seconda
+
+persona può iniziare il tirocinio quando la prima arriva all’ultimo anno della formazione professionale di base.9
+3 Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti
+
+occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in
+formazione in più.
+4 È considerato specialista il titolare di un attestato federale di capacità oppure di un
+
+certificato federale di formazione pratica nel campo della persona in formazione o
+chi dispone di una qualifica equivalente.
+5 In casi particolari l’autorità cantonale può autorizzare il superamento del numero
+
+massimo di persone in formazione per le aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
+
+9
+
+6
+
+Nuovo testo giusta il n. I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017
+(RU 2017 9).
+
+Formazione professionale di base Addetta/Addetto alle attività agricole
+con CFP. O della SEFRI
+
+412.101.220.95
+
+Sezione 7:
+Documentazione dell’apprendimento, rapporto di formazione e
+documentazione delle prestazioni10
+Art. 1411
+
+Documentazione dell’apprendimento
+
+1 Nel corso della formazione professionale pratica la persona in formazione tiene
+
+una documentazione dell’apprendimento in cui annota regolarmente i principali
+lavori eseguiti in relazione alle competenze operative da acquisire.
+2 Il formatore controlla e firma la documentazione dell’apprendimento almeno una
+
+volta al semestre. La discute con la persona in formazione almeno una volta al
+semestre.
+Art. 14a12
+
+Rapporto di formazione
+
+1 Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto
+
+dalla persona in formazione. Per farlo si basa sulle prestazioni nella formazione
+professionale pratica e sui resoconti delle prestazioni nella scuola professionale e nei
+corsi interaziendali. Discute il rapporto con la persona in formazione.
+2 Se necessario, il formatore e la persona in formazione concordano misure per il
+
+raggiungimento degli obiettivi di formazione e fissano apposite scadenze. Le misure
+e le decisioni adottate vengono messe per iscritto.
+3 Dopo la scadenza prefissata il formatore verifica l’efficacia delle misure concorda-
+
+te e ne riporta l’esito nel successivo rapporto di formazione.
+4 Se nonostante le misure concordate gli obiettivi non sono stati raggiunti o se è a
+
+rischio il buon esito della formazione, il formatore lo comunica per iscritto alle parti
+contraenti e all’autorità cantonale.
+Art. 15
+
+Formazione scolastica e formazione di base organizzata dalla scuola
+
+Gli operatori della formazione scolastica e della formazione di base organizzata
+dalla scuola documentano le prestazioni delle persone in formazione nelle materie
+insegnate e consegnano loro una pagella alla fine di ogni semestre.
+
+10
+11
+12
+
+Nuovo testo giusta il n. I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017
+(RU 2017 9).
+Nuovo testo giusta il n. I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017
+(RU 2017 9).
+Introdotto dal n. I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017
+(RU 2017 9).
+
+7
+
+412.101.220.95
+
+Istruzione professionale
+
+Sezione 8: Procedura di qualificazione
+Art. 16
+
+Ammissione
+
+1 È ammesso alla procedura di qualificazione chi ha assolto la formazione professio-
+
+nale di base:
+a.
+
+secondo le disposizioni della presente ordinanza;
+
+b.
+
+in un istituto di formazione autorizzato dal Cantone; o
+
+c.
+
+al di fuori di un ciclo di formazione regolare e dimostra di soddisfare i requisiti per l’esame finale.
+
+2 Dell’esperienza professionale richiesta secondo l’articolo 32 OFPr per l’ammis-
+
+sione a una procedura di qualificazione devono essere stati svolti almeno tre anni nel
+campo dell’addetto alle attività agricole CFP.13
+Art. 17
+
+Oggetto, durata e svolgimento
+
+1 Nella procedura di qualificazione si deve dimostrare di aver acquisito le competen-
+
+ze operative di cui agli articoli da 4 a 6.
+2 Nell’esame finale vengono esaminati i campi di qualificazione sotto elencati nel
+
+modo seguente:
+a.14 «lavoro pratico» della durata di 3,5 ore. La persona in formazione deve dimostrare di saper eseguire in modo professionalmente corretto e adeguato alle necessità e alla situazione le attività richieste nell’ambito di un lavoro prestabilito o in situazioni date. È ammessa come ausilio la consultazione della
+documentazione dell’apprendimento e del materiale relativo ai corsi interaziendali;
+b.
+
+«conoscenze professionali», della durata di due ore. L’esame è orale e scritto. La durata massima dell’esame orale è di un’ora;
+
+c.
+
+«cultura generale». Per l’esame finale nel campo di qualificazione «cultura
+generale» fa stato l’ordinanza della SEFRI del 27 aprile 200615 sulle prescrizioni minime in materia di cultura generale nella formazione professionale
+di base.
+
+Art. 18
+
+Superamento, calcolo e ponderazione delle note
+
+1 L’esame finale è superato se:
+
+13
+14
+15
+
+8
+
+a.
+
+per il campo di qualificazione «lavoro pratico» viene attribuito il 4 o una
+nota superiore; e
+
+b.
+
+la nota complessiva raggiunge o supera il 4.
+
+Nuovo testo giusta il n. I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017
+(RU 2017 9).
+Nuovo testo giusta il n. I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017
+(RU 2017 9 649). Vedi anche l’art. 24a cpv. 2 qui avanti.
+RS 412.101.241
+
+Formazione professionale di base Addetta/Addetto alle attività agricole
+con CFP. O della SEFRI
+
+412.101.220.95
+
+2 La nota complessiva è data dalla media, arrotondata a un decimale, delle note
+
+ponderate dei singoli campi di qualificazione dell’esame finale nonché della nota
+ponderata relativa all’insegnamento professionale.
+3 Per nota relativa all’insegnamento professionale si intende la media arrotondata al
+
+punto o al mezzo punto della somma delle quattro note delle pagelle semestrali
+relative all’insegnamento professionale.16
+4 Per il calcolo della nota complessiva valgono le note sotto elencate con la seguente
+ponderazione:
+
+a.
+
+lavoro pratico: 60 per cento;
+
+b.
+
+conoscenze professionali: 10 per cento;
+
+c.
+
+cultura generale: 20 per cento;
+
+d.
+
+nota relativa all’insegnamento professionale: 10 per cento.
+
+Art. 19
+
+Ripetizioni
+
+1 La
+
+ripetizione della procedura di qualificazione è disciplinata dall’articolo 33
+OFPr. Qualora debba essere ripetuto un campo di qualificazione, esso va ripetuto
+interamente.
+
+2 Qualora si ripeta la procedura di qualificazione senza frequentare nuovamente la
+
+scuola professionale, rimane valida la nota relativa all’insegnamento professionale
+conseguita in precedenza. Se si ripetono almeno due semestri di insegnamento
+professionale, fa stato solo la nuova nota relativa all’insegnamento professionale.
+Art. 20
+
+Caso particolare
+
+1 Per le persone che hanno assolto la formazione al di fuori di un ciclo di formazione
+
+regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza,
+viene meno la nota relativa all’insegnamento professionale.
+2 Per il calcolo della nota complessiva valgono le note sotto elencate con la seguente
+ponderazione:
+
+16
+
+a.
+
+lavoro pratico: 60 per cento;
+
+b.
+
+conoscenze professionali: 20 per cento;
+
+c.
+
+cultura generale: 20 per cento.
+
+Nuovo testo giusta il n. I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017
+(RU 2017 9).
+
+9
+
+412.101.220.95
+
+Istruzione professionale
+
+Sezione 9: Attestazioni e titolo
+Art. 21
+1 Chi ha superato la procedura di qualificazione, riceve il certificato federale di
+
+formazione pratica (CFP).
+2 Il certificato federale di formazione pratica conferisce al titolare il diritto di avva-
+
+lersi della designazione legalmente protetta di «addetta alle attività agricole
+CFP»/«addetto alle attività agricole CFP».
+3 Nel certificato delle note figurano:
+
+a.
+
+la nota complessiva;
+
+b.
+
+le note di ogni campo di qualificazione dell’esame finale e, fatto salvo
+l’articolo 21 capoverso 1, la nota relativa all’insegnamento professionale;
+
+c.
+
+l’indirizzo professionale.
+
+Sezione 10: Sviluppo della qualità e organizzazione17
+Art. 22
+1 La Commissione svizzera per lo sviluppo professionale e la qualità per il campo
+
+professionale dell’agricoltura e dei prodotti agricoli (AFC e CFP) ha la seguente
+composizione:
+a.
+
+9 rappresentanti dell’organizzazione del mondo del lavoro AgriAliForm;
+
+b.
+
+2 rappresentanti dei docenti di materie professionali;
+
+c.
+
+almeno un rappresentante, rispettivamente, della Confederazione e dei
+Cantoni.
+
+2 Le regioni linguistiche devono essere adeguatamente rappresentate.
+3 La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno
+
+199618 sulle commissioni. Essa si autocostituisce.
+4 La Commissione ha i seguenti compiti:
+
+17
+18
+
+10
+
+a.
+
+verifica costantemente, ma almeno ogni cinque anni, l’ordinanza sulla formazione professionale di base e il piano di formazione in relazione agli sviluppi economici, tecnologici, ecologici e didattici; nella verifica tiene conto
+di eventuali nuovi aspetti organizzativi della formazione professionale di base;
+
+b.
+
+chiede alla competente organizzazione del mondo del lavoro di presentare
+alla SEFRI una domanda di modifica dell’ordinanza sulla formazione professionale di base, qualora gli sviluppi osservati lo rendano necessario;
+
+Nuovo testo giusta il n. I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017
+(RU 2017 9).
+RS 172.31
+
+Formazione professionale di base Addetta/Addetto alle attività agricole
+con CFP. O della SEFRI
+
+412.101.220.95
+
+c.
+
+chiede all’organizzazione del mondo del lavoro l’adeguamento del piano di
+formazione, qualora gli sviluppi osservati lo rendano necessario;
+
+d.
+
+esprime un parere riguardo agli strumenti per la validazione degli apprendimenti acquisiti;
+
+e.
+
+esprime un parere riguardo agli strumenti per la promozione della qualità
+della formazione professionale di base, in particolare sulle disposizioni esecutive concernenti le procedure di qualificazione.19
+
+Sezione 11: Disposizioni finali
+Art. 23
+Disposizioni transitorie
+L’autorità cantonale competente decide in merito all’equipollenza di formazioni
+pilota e dei relativi diplomi nonché in merito al riconoscimento di tali apprendimenti
+acquisiti ai fini della formazione di base di addetto alle attività agricole CFP.
+Art. 24
+
+Entrata in vigore
+
+1 La presente ordinanza entra in vigore il 1° gennaio 2009.
+2 Le disposizioni concernenti la procedura di qualificazione, le attestazioni e il titolo
+
+(art. 16-21) entrano in vigore il 1° gennaio 2011.
+Art. 24a20
+
+Disposizione transitoria della modifica del 6 dicembre 2016
+
+1 Le persone che hanno iniziato la formazione prima del 1° marzo 2017 e che
+
+ripetono l’esame finale di tirocinio entro il 31 dicembre 2020 vengono valutate, su
+richiesta, in base al diritto anteriore21.
+2 L’articolo 17 capoverso 2 lettera a si applica per la prima volta a partire dal
+
+1° gennaio 2019.
+
+19
+20
+21
+
+Nuovo testo giusta il n. I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017
+(RU 2017 9).
+Introdotto dal n. I dell’O della SEFRI del 6 dic. 2016, in vigore dal 1° mar. 2017
+(RU 2017 9 649).
+RU 2008 5961
+
+11
+
+412.101.220.95
+
+12
+
+Istruzione professionale
