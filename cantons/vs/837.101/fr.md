@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "837.101"
 title: "Reglement über die Organisation und die Führung der öffentlichen Arbeitslosenkasse"
 lang: "fr"
-version: "2011-07-08"
-source: "https://lex.vs.ch/api/fr/texts_of_law/837.101/versions/2300/show_as_json"
+version: "2017-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/837.101/versions/2301/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19138"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement<br>fixant l'organisation et la gestion de la Caisse publique cantonale valaisanne de chômage \*
 
-du 17.01.1996 (état 08.07.2011)
+du 17.01.1996 (état 01.03.2017)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -27,9 +27,19 @@ sur la proposition du Département de l'économie publique,
 
 arrête:
 
-###### Art. 1 Fondateur et nom de la caisse
+###### Art. 1 Fondateur, nom de la caisse et gouvernance \*
 
 <sup>1</sup> Le canton du Valais, en tant que fondateur, gère sous le nom de Caisse publique cantonale valaisanne de chômage une caisse conformément aux prescriptions de la loi fédérale sur l'assurance chômage.
+
+<sup>2</sup> La caisse est placée sous la surveillance de l'organe de compensation de l'assurance-chômage ainsi que du Conseil d'Etat, par son Département de l'économie publique, lequel constitue pour l'exécution de cette tâche un conseil ad hoc. \*
+
+###### Art. 1a \* Conseil
+
+<sup>1</sup> Les membres du conseil de la Caisse cantonale de chômage sont nommés par le Département de l'économie publique pour une durée de cinq ans, renouvelable.
+
+<sup>2</sup> Le conseil de la Caisse cantonale de chômage est composé d'un président, soit pour lui le Chef du Département de l'économie publique, et d'au moins deux membres désignés au sein du département en question. Le directeur de la caisse prend également part aux séances.
+
+<sup>3</sup> Le conseil de la Caisse cantonale de chômage se réunit en séance plénière aussi souvent que l'exige l'intérêt de la caisse, mais au moins une fois par année pour prendre connaissance des comptes annuels et du rapport d'activité.
 
 # 1 Dispositions générales
 
@@ -163,6 +173,9 @@ RCV RO/AGS 1996 f 402 | d 406
 | 18.05.2011 | 08.07.2011 | Art. 11 al. 1 | modifié | BO/Abl. 27/2011 |
 | 18.05.2011 | 08.07.2011 | Art. 11 al. 4 | modifié | BO/Abl. 27/2011 |
 | 18.05.2011 | 08.07.2011 | Art. 13 al. 1 | modifié | BO/Abl. 27/2011 |
+| 22.02.2017 | 01.03.2017 | Art. 1 | titre modifié | BO/Abl. 9/2017 |
+| 22.02.2017 | 01.03.2017 | Art. 1 al. 2 | introduit | BO/Abl. 9/2017 |
+| 22.02.2017 | 01.03.2017 | Art. 1a | introduit | BO/Abl. 9/2017 |
 
 # Tableau des modifications par disposition
 
@@ -170,6 +183,9 @@ RCV RO/AGS 1996 f 402 | d 406
 |---|---|---|---|---|
 | Acte législatif | 17.01.1996 | 03.05.1996 | première version | RO/AGS 1996 f 402 \| d 406 |
 | Titre de l'acte législatif | 18.05.2011 | 08.07.2011 | modifié | BO/Abl. 27/2011 |
+| Art. 1 | 22.02.2017 | 01.03.2017 | titre modifié | BO/Abl. 9/2017 |
+| Art. 1 al. 2 | 22.02.2017 | 01.03.2017 | introduit | BO/Abl. 9/2017 |
+| Art. 1a | 22.02.2017 | 01.03.2017 | introduit | BO/Abl. 9/2017 |
 | Art. 4 al. 1 | 18.05.2011 | 08.07.2011 | modifié | BO/Abl. 27/2011 |
 | Art. 4 al. 2 | 18.05.2011 | 08.07.2011 | modifié | BO/Abl. 27/2011 |
 | Art. 4 al. 3 | 18.05.2011 | 08.07.2011 | introduit | BO/Abl. 27/2011 |

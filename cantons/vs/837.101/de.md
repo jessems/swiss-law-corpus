@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "837.101"
 title: "Reglement über die Organisation und die Führung der öffentlichen Arbeitslosenkasse"
 lang: "de"
-version: "2011-07-08"
-source: "https://lex.vs.ch/api/fr/texts_of_law/837.101/versions/2300/show_as_json"
+version: "2017-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/837.101/versions/2301/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19138"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Organisation und die Führung der öffentlichen Arbeitslosenkasse \*
 
-vom 17.01.1996 (Stand 08.07.2011)
+vom 17.01.1996 (Stand 01.03.2017)
 
 Der Staatsrat des Kantons Wallis
 
@@ -27,9 +27,19 @@ auf Antrag des Volkswirtschaftsdepartementes,
 
 beschliesst:
 
-###### Art. 1 Träger und Name der Kasse
+###### Art. 1 Träger, Name der Kasse und Führungssystem \*
 
 <sup>1</sup> Der Kanton Wallis, als Träger, führt unter dem Namen Öffentliche Arbeitslosenkasse des Kantons Wallis eine Kasse gemäss den Vorschriften des Bundesgesetzes über die Arbeitslosenversicherung.
+
+<sup>2</sup> Die Kasse wird von der Ausgleichsstelle der Arbeitslosenversicherung sowie vom Staatsrat, durch das Volkswirtschaftsdepartement, überwacht. Dieses stellt zur Erfüllung dieser Aufgabe einen Rat zusammen. \*
+
+###### Art. 1a \* Rat
+
+<sup>1</sup> Die Ratsmitglieder der kantonalen Arbeitslosenkasse werden vom Volkswirtschaftsdepartement für fünf Jahre ernannt. Das Amt kann erneuert werden.
+
+<sup>2</sup> Der Rat der kantonalen Arbeitslosenkasse besteht aus einem Präsidenten, der zugleich Vorsteher des Volkswirtschaftsdepartements ist, sowie aus mindestens zwei Mitgliedern aus diesem Departement. Der Direktor der Kasse nimmt ebenfalls an den Sitzungen teil.
+
+<sup>3</sup> Der Rat der kantonalen Arbeitslosenkasse trifft sich sooft es das Interesse der Kasse verlangt, mindestens jedoch einmal im Jahr, um die Jahresrechnung und den Tätigkeitsbericht zur Kenntnis zu nehmen.
 
 # 1 Allgemeine Bestimmungen
 
@@ -163,6 +173,9 @@ CSW RO/AGS 1996 f 402 | d 406
 | 18.05.2011 | 08.07.2011 | Art. 11 Abs. 1 | geändert | BO/Abl. 27/2011 |
 | 18.05.2011 | 08.07.2011 | Art. 11 Abs. 4 | geändert | BO/Abl. 27/2011 |
 | 18.05.2011 | 08.07.2011 | Art. 13 Abs. 1 | geändert | BO/Abl. 27/2011 |
+| 22.02.2017 | 01.03.2017 | Art. 1 | Titel geändert | BO/Abl. 9/2017 |
+| 22.02.2017 | 01.03.2017 | Art. 1 Abs. 2 | eingefügt | BO/Abl. 9/2017 |
+| 22.02.2017 | 01.03.2017 | Art. 1a | eingefügt | BO/Abl. 9/2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -170,6 +183,9 @@ CSW RO/AGS 1996 f 402 | d 406
 |---|---|---|---|---|
 | Erlass | 17.01.1996 | 03.05.1996 | Erstfassung | RO/AGS 1996 f 402 \| d 406 |
 | Erlasstitel | 18.05.2011 | 08.07.2011 | geändert | BO/Abl. 27/2011 |
+| Art. 1 | 22.02.2017 | 01.03.2017 | Titel geändert | BO/Abl. 9/2017 |
+| Art. 1 Abs. 2 | 22.02.2017 | 01.03.2017 | eingefügt | BO/Abl. 9/2017 |
+| Art. 1a | 22.02.2017 | 01.03.2017 | eingefügt | BO/Abl. 9/2017 |
 | Art. 4 Abs. 1 | 18.05.2011 | 08.07.2011 | geändert | BO/Abl. 27/2011 |
 | Art. 4 Abs. 2 | 18.05.2011 | 08.07.2011 | geändert | BO/Abl. 27/2011 |
 | Art. 4 Abs. 3 | 18.05.2011 | 08.07.2011 | eingefügt | BO/Abl. 27/2011 |
