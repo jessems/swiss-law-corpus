@@ -1,415 +1,161 @@
 ---
 jurisdiction: "VS"
 number: "916.340"
-title: "Verordnung über die Haltung und die Schlachtung von Tieren"
+title: "Verordnung über den Vollzug der Bundesgesetzgebung über das Schlachten und die Fleischkontrolle"
 lang: "de"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/96926/de"
+version: "2017-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/916.340/versions/2290/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19079"
-format: "pdf"
+format: "lexwork"
 ---
 
 916.340
 
-Verordnung
-über die Haltung und die Schlachtung von
-Tieren
-vom 11.12.1996 (Stand 01.06.2005)
+Verordnung<br>über den Vollzug der Bundesgesetzgebung über das Schlachten und die Fleischkontrolle
+
+vom 18.01.2017 (Stand 01.03.2017)
 
 Der Staatsrat des Kantons Wallis
-eingesehen das Bundesgesetz über Lebensmittel und Gebrauchsgegenstände Lebensmittelgesetz vom 9. Oktober 1992 (LMG);
-eingesehen die eidgenössische Fleischhygieneverordnung vom 1. März
-1995 (FHyV);
-eingesehen die eidgenössische Verordnung über die Ausbildung der
-Kontrollorgane für die Fleischhygiene vom 1. März 1995 (VAFHy);
-eingesehen die eidgenössische Fleischuntersuchungsverordnung vom 3.
-März 1995 (FUV);
-eingesehen die eidgenössische Schlachtgewichtsverordnung vom 3. März
-1995 (SGV);
-eingesehen das kantonale Ausführungsgesetz zum Bundesgesetz über
-Lebensmittel und Gebrauchsgegenständen vom 15. Mai 1996;
-auf Antrag des Departements für Gesundheit, Umwelt und Sozialwesen,
-verordnet:
-Art. 1
 
-Kontrollorgane
+eingesehen das Bundesgesetz über Lebensmittel und Gebrauchsgegenstände vom 9. Oktober 1992 (LMG);
 
-Das zuständige Departement im Sinne von Artikel 2 des kantonalen Ausführungsgesetzes zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände ist das Departement für Gesundheit, Umwelt und Sozialwesen
-(nachstehend: Departement).
-1
+eingesehen die eidgenössische Verordnung über das Schlachten und die Fleischkontrolle vom 23. November 2005 (VSFK);
 
-Art. 2
+eingesehen die Verordnung des eidgenössischen Departements des Innern über die Hygiene beim Schlachten vom 23. November 2005 (VHyS);
 
-Kantonstierarzt
+eingesehen die Schlachtgewichtsverordnung des eidgenössischen Departements des Innern vom 3. März 1995 (SGV);
 
-Der leitende Tierarzt im Bereich der Haltung und der Schlachtung der Tiere ist der Kantonstierarzt.
-1
+eingesehen die Verordnung über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen vom 16. November 2011;
 
-* Änderungstabellen am Schluss des Erlasses
+eingesehen das Gesetz betreffend die Anwendung des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände vom 21. Mai 1996;
 
-1
+eingesehen das Reglement betreffend die Kosten und Entschädigungen im Bereich Veterinärwesen vom 10. Februar 2010;
 
-916.340
-Art. 3
+auf Antrag des Departements für Gesundheit, Soziales und Kultur,
 
-Fleischinspektor
+verordnet:[^1]
 
-Der Kantonstierarzt, welcher ebenfalls die Funktion als Fleischinspektor
-ausübt, ist zuständig für den Vollzug des Fleischhygienedienstes in den Bereichen Tierproduktion und Schlachtung.
-1
+###### Art. 1 Zweck
 
-2
+<sup>1</sup> Die vorliegende Verordnung regelt den Vollzug der eidgenössischen Verordnung über das Schlachten und die Fleischkontrolle vom 23. November 2005 (VSFK).
 
-Er überwacht die Fleischkontrolleure und sorgt für deren Ausbildung.
+# 1 Aufgaben der Behörden
 
-3
+###### Art. 2 Kantonstierarzt
 
-Er genehmigt die Pläne von kleinen Schlachtbetrieben.
+<sup>1</sup> Der Kantonstierarzt gewährleistet die Leitung in den Bereichen Schlachtung, Fleischkontrolle und Hygiene in den Schlachtanlagen.
 
-4
+<sup>2</sup> Er stellt die Betriebsbewilligungen für die Schlachtanlagen aus.
 
-Er ordnet die erforderlichen Untersuchungen in Herkunftsbeständen an.
+<sup>3</sup> Der Kantonstierarzt teilt den amtlichen Tierärzten und den amtlichen Fachassistenten Schlachttier- und Fleischuntersuchung nach Sektor die Schlachtanlagen zu, für die sie zuständig sind.
 
-In der Funktion als Fleischinspektor leitet er die Aufgaben, wie sie im Artikel 48 der eidgenössischen Fleischhygieneverordnung, nachstehend FHyV
-genannt, enthalten sind.
-5
+<sup>4</sup> Er erfüllt die in Artikel 54 VSFK genannten Aufgaben, insbesondere:
 
-Art. 4
+- a) Beratung des leitenden Tierarztes und der amtlichen Tierärzte sowie Überwachung deren Tätigkeit;
+- b) jährliche Inspektion jeder Schlachtanlage, entsprechend den Risiken häufigere Inspektionen.
 
-Fleischkontrolleure
+<sup>5</sup> Er kann einige dieser Aufgaben an einen leitenden Tierarzt delegieren.
 
-Die Fleischkontrolleure werden durch die Gemeinden, auf Vorschlag des
-Kantonstierarztes ernannt.
-1
+###### Art. 3 Leitender Tierarzt
 
-2
+<sup>1</sup> Der leitende Tierarzt führt die Aufgaben aus, die ihm vom Kantonstierarzt delegiert werden.
 
-Sie werden durch den zuständigen Regierungsstatthalter vereidigt.
+<sup>2</sup> Er überwacht die Tätigkeit der amtlichen Tierärzte und der amtlichen Fachassistenten, plant und koordiniert ihre Tätigkeit, um die amtlichen Kontrollen in allen aktiven Schlachtanlagen sicherzustellen.
 
-Wenn in einer Gemeinde die ernannten Kontrolleure und deren Stellvertreter gleichzeitig verhindert sind, ihre Funktionen auszuüben, bezeichnet
-der leitende Tierarzt einen aussergewöhnlichen Stellvertreter.
-3
+<sup>3</sup> Er stellt sicher, dass die amtlichen Tierärzte und die amtlichen Fachassistenten ihre Weiterbildungspflicht erfüllen.
 
-Die Fleischkontrolleure und deren Stellvertreter werden von Amtes wegen
-aus Altersgründen von ihren Funktionen befreit, wenn sie das 65. Altersjahr
-erreicht haben.
-4
+<sup>4</sup> Er plant und kontrolliert die Durchführung der jährlichen Inspektionen der Schlachtanlagen.
 
-Art. 5
-1
+###### Art. 4 Amtlicher Tierarzt
 
-Aufgaben der Fleischkontrolleure
+<sup>1</sup> Der amtliche Tierarzt führt die Aufgaben, die in den Artikeln 56, 58, 59 und 60 VSFK aufgeführt sind, aus oder überwacht deren Ausführung.
 
-Die Fleischkontrolleure werden mit folgenden Aufgaben beauftragt:
+<sup>2</sup> Er überwacht die amtlichen Fachassistenten Schlachttier- und Fleischuntersuchung, die seiner Verantwortung unterstellt sind. Er interveniert auf ihr Ersuchen hin.
 
-a)
+<sup>3</sup> Er führt die jährlichen Inspektionen der Schlachtanlagen gemäss den Angaben des leitenden Tierarztes durch.
 
-b)
-c)
-d)
+<sup>4</sup> Er ordnet die nötigen Kontrollen in den Herkunftsbetrieben der Tiere an.
 
-Kontrolle der Tiere vor und nach der Schlachtung mit der Auflage,
-dass die Vorschriften der Fleischhygiene, der Tierseuchenbekämpfung und des Tierschutzes eingehalten werden;
-Kontrolle der Ausschlachtung und der Schlachthygiene;
-Überwachung des Wägens der geschlachteten Tiere;
-Ausführung weiterer Aufgaben, im Auftrage des Kantonstierarztes,
-gemäss Artikel 54 Absatz 2 der FHyV.
+<sup>5</sup> Er handhabt die Verwaltungsverfahren, die sich aus den amtlichen Kontrollen in den ihm zugewiesenen Schlachtanlagen ergeben.
 
-Für diejenigen Kontrollen, die von einem Fleischkontrolleur ohne tierärztlichen Abschluss nicht durchgeführt werden können (Art. 51 Abs. 2 FHyV),
-wird ein Fleischkontrolleur mit tierärztlichem Abschluss oder nötigenfalls der
-Kantonstierarzt aufgeboten.
-2
+###### Art. 5 Amtlicher Fachassistent Schlachttier- und Fleischuntersuchung
 
-2
+<sup>1</sup> Der amtliche Fachassistent Schlachttier- und Fleischuntersuchung (nachstehend: amtlicher Fachassistent) erfüllt die Aufgaben nach Artikel 57 VSFK.
 
-916.340
-Art. 6
+<sup>2</sup> Er befolgt die Anweisungen des amtlichen Tierarztes, der für die Schlachtanlage, in der er tätig ist, zuständig ist.
 
-Technische Weisungen
+###### Art. 6 Entlohnung
 
-Der Veterinärdienst erlässt technische Weisungen betreffend die im Artikel
-5 erwähnten Aufgaben der Fleischkontrolleure.
-1
+<sup>1</sup> Die beauftragten Tierärzte und amtlichen Fachassistenten werden gemäss dem Reglement betreffend die Kosten und Entschädigungen im Bereich Veterinärwesen entlohnt.
 
-Art. 7
+# 2 Schlachtanlagen
 
-Meldung
+###### Art. 7 Bau - Umbau
 
-Der Fleischkontrolleur muss täglich die Ergebnisse der Schlachttier- und
-Fleischuntersuchung aufführen; am Ende jedes Monates übergibt er ein Exemplar seines Berichts der zuständigen Gemeindebehörde.
-1
+<sup>1</sup> Wer eine Schlachtanlage neu bauen oder umbauen will, muss beim kantonalen Veterinäramt ein Gesuch einreichen.
 
-Am Ende jedes Jahres erstellen die Fleischkontrolleure eine Zusammenfassung, in Form einer Übersichtstabelle, der Kontrollen und Feststellungen
-die sie gemacht haben.
-2
+<sup>2</sup> Der Kantonstierarzt muss die Pläne genehmigen, um sicherzustellen, dass sie den Anforderungen der eidgenössischen Verordnung über das Schlachten und die Fleischkontrolle vom 23. November 2005 entsprechen (VSFK). Er eröffnet dem Gesuchsteller seinen Entscheid inklusive Auflagen.
 
-Sie übermitteln diese Tabelle dem Kantonstierarzt vor dem 10. Januar.
-Eine Kopie dieser Dokumente wird der Gemeindebehörde zugesandt.
-3
+###### Art. 8 Bewilligung
 
-Art. 8
+<sup>1</sup> Die Betriebsbewilligung wird vom Kantonstierarzt ausgestellt.
 
-Ausbildung und Prüfung
+# 3 Schlachtungen
 
-Die Fleischkontrolleure mit sowie diejenigen ohne tierärztlichen Abschluss
-müssen eine Grundausbildung gemäss Artikel 8 und 9 der VAFHy absolvieren.
-1
+###### Art. 9 Planung der Schlachtungen
 
-Wer die Prüfung als Fleischkontrolleur ablegen will, muss sich beim Veterinärdienst anmelden, welcher über die Zulassung entscheidet.
-2
+<sup>1</sup> In jeder Schlachtanlage sind die Schlachttage und -zeiten genügend früh zu planen.
 
-Der Veterinärdienst kann gemeinsam mit Veterinärdiensten anderer
-Kantone die Prüfung von Fleischkontrolleuren abnehmen.
-3
+<sup>2</sup> Bevor die Schlachttage und -zeiten definitiv geplant werden, ist das Veterinäramt zu konsultieren. Die Verfügbarkeit der amtlichen Tierärzte und amtlichen Fachassistenten muss berücksichtigt werden.
 
-Die Diplome werden den Fleischkontrolleuren durch diejenige Behörde erteilt, die die Prüfung abgenommen hat.
-4
+<sup>3</sup> Die Planung der Schlachttage und -zeiten, sowie die Schlachtarbeit sind so zu organisieren, dass die Einsatz- und Anfahrtszeiten der amtlichen Tierärzte und amtlichen Fachassistenten so gering wie möglich gehalten werden können.
 
-Art. 9
+###### Art. 10 Krankes oder verunfalltes Schlachtvieh
 
-Weiterbildung
+<sup>1</sup> Das Veterinäramt bezeichnet die Schlachtanlagen, in denen krankes Schlachtvieh geschlachtet werden darf.
 
-Der Veterinärdienst organisiert, unter der Führung des leitenden Tierarztes, periodisch Weiterbildungskurse für Fleischkontrolleure und deren Stellvertreter.
-1
+<sup>2</sup> Krankes Schlachtvieh ist, ausser im Notfall, während den geplanten Öffnungstagen der Schlachtanlagen zu schlachten.
 
-Der Veterinärdienst kann Kurse gemeinsam mit anderen Kantonen oder
-Organisationen organisieren.
-2
+<sup>3</sup> Verunfalltes Schlachtvieh, dessen Schlachtung vom behandelnden Tierarzt angeordnet wurde, muss zwingend von einer hierzu ausgestellten tierärztlichen Bescheinigung begleitet sein.
 
-Der Veterinärdienst erlässt Weisungen betreffend die Organisation von
-Weiterbildungskursen der mit der Ausführung der Fleischkontrolle beauftragten Fleischkontrolleure.
-3
+###### Art. 11 Selbstkontrolle bei freilebendem Wild
 
-3
+<sup>1</sup> Die Weiterbildung in Bezug auf die Kontrolle von freilebendem Wild wird gemäss Artikel 21 VSFK dem kantonalen Dachverband der Jäger übertragen.
 
-916.340
-Art. 10
+# 4 Kapitel Ermittlung des Schlachtgewichts
 
-Schlachtbetriebe
+###### Art. 12 Ermittlung des Schlachtgewichts
 
-Wer eine Schlachtanlage neu bauen oder umbauen will, muss ein Gesuch
-beim kantonalen Veterinärdienst einreichen.
-1
+<sup>1</sup> Das Schlachtgewicht wird grundsätzlich vom Schlachtbetrieb unter der Aufsicht des amtlichen Tierarztes oder des amtlichen Fachassistenten ermittelt.
 
-Der Kantonstierarzt genehmigt die Pläne für die Kleinbetriebe und erteilt
-die Betriebsbewilligung.
-2
+<sup>2</sup> In besonderen Fällen kann das Schlachtgewicht gegen eine Gebühr vom amtlichen Tierarzt oder vom amtlichen Fachassistenten ermittelt werden.
 
-Er überweist die Gesuche für Grossbetriebe dem Bundesamt für Veterinärwesen. Dieses entscheidet über die Genehmigung.
-3
+# 5 Gebühren
 
-Art. 11
+###### Art. 13 Erhobene Gebühren
 
-Schlachtkontrolle
+<sup>1</sup> Die für die amtlichen Kontrollen der Tiere vor und nach der Schlachtung erhobenen Gebühren sind im Reglement betreffend die Kosten und Entschädigungen im Bereich Veterinärwesen festgelegt.
 
-Alle Tierkörper von Schlachttieren, sowie von Zucht- und Schalenwild unterstehen der Fleischkontrolle.
-1
+<sup>2</sup> Die für spezielle Leistungen des amtlichen Tierarztes oder des amtlichen Fachassistenten erhobenen Gebühren, namentlich jene im Zusammenhang mit den Schlachtungen ausserhalb der geplanten Schlachtzeiten (Weg- und Wartezeit) sowie für die nicht von Amtes wegen durchgeführten speziellen Kontrollen, werden nach Zeitaufwand und Reisespesen berechnet. Die Tarife sind im Reglement betreffend die Kosten und Entschädigungen im Bereich Veterinärwesen festgelegt.
 
-Das Hausgeflügel, die Hauskaninchen, das unter Absatz 1 nicht erwähnte
-Wild und die Fische werden stichprobenweise untersucht.
-2
+# 6 Verschiedenes
 
-Das Schlachtvieh, welches im Betrieb des Tierhalters geschlachtet wurde,
-das Hausgeflügel, die Hauskaninchen, das Wild und die Fische unterstehen
-keiner Fleischkontrolle, wenn sie zum Eigengebrauch vorgesehen sind.
-3
+###### Art. 14 Labor
 
-Falls die Situation dies bedingt, kann der leitende Tierarzt eine regelmässig Fleischkontrolle in den Betrieben, welche Schlachtungen gemäss Absatz 2 durchführen, anordnen.
-4
+<sup>1</sup> Der Kantonstierarzt bestimmt das Labor, das die im Rahmen der Fleischkontrolle entnommenen Proben analysiert.
 
-Art. 11a * Kontrolle vor der Schlachtung
-Rinder, die älter als sechs Monate sind, sowie Schafe und Ziegen, die älter als zwölf Monate sind, müssen vor dem Schlachten untersucht werden.
-Das übrige Schlachtvieh sowie das Hausgeflügel und die Hauskaninchen
-sind stichprobenweise zu untersuchen.
-1
+CSW BO/Abl. 4/2017
 
-Art. 12
+# Änderungstabelle - Nach Beschluss
 
-Kranke Tiere
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 18.01.2017 | 01.03.2017 | Erlass | Erstfassung | BO/Abl. 4/2017 |
 
-Das kranke Schlachtvieh kann in jedem bewilligten Schlachtbetrieb geschlachtet werden.
-1
+# Änderungstabelle - Nach Artikel
 
-Es ist jedoch verboten, krankes Schlachtvieh gleichzeitig mit gesundem
-Schlachtvieh zu schlachten.
-2
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 18.01.2017 | 01.03.2017 | Erstfassung | BO/Abl. 4/2017 |
 
-Die Arbeitsplätze und die Einrichtungen sind nach jeder Schlachtung von
-kranken Tieren zu reinigen und zu desinfizieren.
-3
-
-4
-
-916.340
-Art. 13
-
-Kontrollstempel
-
-Die Stempel der Fleischkontrolle werden, auf Kosten der Gemeinden,
-ausschliesslich vom Veterinärdienst abgegeben.
-1
-
-Art. 14
-
-Laboratorium
-
-Der Kantonstierarzt bestimmt das Laboratorium, in welches die im Rahmen der Fleischkontrolle vor und nach der Schlachtung erhobenen Proben
-zugesandt werden müssen.
-1
-
-Art. 15
-
-Wägen
-
-Das Wägen wird vom Betrieb oder einer von der Gemeinde bezeichneten
-Person, unter Aufsicht des Fleischkontrolleurs, oder von ihm selber durchgeführt.
-1
-
-Art. 16 *
-
-…
-
-Art. 17 *
-
-…
-
-Art. 18 *
-
-…
-
-Art. 19
-
-Übergangs- und Schlussbestimmungen
-
-Unter Vorbehalt von Artikel 4 Absatz 4 üben die nach aufgehobenem
-Recht ernannten "Fleischschauer", deren Amt beibehalten wird, die Funktion der Fleischkontrolleure aus.
-1
-
-Die kantonale Fleischschauverordnung vom 24. März 1961 wird aufgehoben.
-2
-
-Vorliegende Verordnung wird im Amtsblatt veröffentlicht und tritt sofort in
-Kraft.
-3
-
-5
-
-916.340
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-11.12.1996
-
-Inkrafttreten
-11.12.1996
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-27.01.1999
-
-01.03.1999
-
-Art. 11a
-
-eingefügt
-
-27.01.1999
-
-01.03.1999
-
-Art. 16 Abs. 1
-
-geändert
-
-13.04.2005
-13.04.2005
-13.04.2005
-
-01.06.2005
-01.06.2005
-01.06.2005
-
-Art. 16
-Art. 17
-Art. 18
-
-aufgehoben
-aufgehoben
-aufgehoben
-
-6
-
-Quelle Publikation
-RO/AGS 1996 f 361 | d
-372
-RO/AGS 1999 f 119 | d
-125
-RO/AGS 1999 f 119 | d
-125
-BO/Abl. 21/2005
-BO/Abl. 21/2005
-BO/Abl. 21/2005
-
-916.340
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-11.12.1996
-
-Inkrafttreten
-11.12.1996
-
-Änderung
-Erstfassung
-
-Art. 11a
-
-27.01.1999
-
-01.03.1999
-
-eingefügt
-
-Art. 16
-Art. 16 Abs. 1
-
-13.04.2005
-27.01.1999
-
-01.06.2005
-01.03.1999
-
-aufgehoben
-geändert
-
-Art. 17
-Art. 18
-
-13.04.2005
-13.04.2005
-
-01.06.2005
-01.06.2005
-
-aufgehoben
-aufgehoben
-
-Quelle Publikation
-RO/AGS 1996 f 361 | d
-372
-RO/AGS 1999 f 119 | d
-125
-BO/Abl. 21/2005
-RO/AGS 1999 f 119 | d
-125
-BO/Abl. 21/2005
-BO/Abl. 21/2005
-
-7
+[^1]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann und Frau.
