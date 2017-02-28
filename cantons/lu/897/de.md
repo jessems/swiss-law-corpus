@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "897"
 title: "Gesetz über Wohnbau- und Eigentumsförderung"
 lang: "de"
-version: "2008-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/897/versions/2790/show_as_json"
+version: "2017-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/897/versions/2997/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10929"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über Wohnbau- und Eigentumsförderung
 
-vom 28.06.1983 (Stand 01.08.2008)
+vom 28.06.1983 (Stand 01.03.2017)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -123,7 +123,7 @@ beschliesst:
 
 ###### § 13 Vollzug
 
-<sup>1</sup> Der Regierungsrat vollzieht das Gesetz. Er kann das zuständige Departement oder das zuständige Verwaltungsorgan mit dem Vollzug beauftragen. Er wählt als beratendes Organ eine Wohnbaukommission. \*
+<sup>1</sup> Der Regierungsrat vollzieht das Gesetz. Er kann das zuständige Departement oder das zuständige Verwaltungsorgan mit dem Vollzug beauftragen. \*
 
 <sup>2</sup> Die Gemeinden können zur Mitwirkung beim Vollzug herangezogen werden.
 
@@ -156,6 +156,7 @@ G 1983 160
 | § 7 Abs. 1 | 28.04.2008 | 01.08.2008 | geändert | G 2008 290 |
 | § 12 | 22.06.1987 | 01.01.1988 | geändert | G 1987 205 |
 | § 13 Abs. 1 | 05.06.2000 | 01.01.2001 | geändert | G 2000 273 |
+| § 13 Abs. 1 | 12.12.2016 | 01.03.2017 | geändert | G 2017-019 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -165,6 +166,7 @@ G 1983 160
 | 22.06.1987 | 01.01.1988 | § 12 | geändert | G 1987 205 |
 | 05.06.2000 | 01.01.2001 | § 13 Abs. 1 | geändert | G 2000 273 |
 | 28.04.2008 | 01.08.2008 | § 7 Abs. 1 | geändert | G 2008 290 |
+| 12.12.2016 | 01.03.2017 | § 13 Abs. 1 | geändert | G 2017-019 |
 
 [^1]: GR 1983 67
 [^2]: Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273), wurde die Bezeichnung «Baudepartement» durch «Finanzdepartement» ersetzt.
