@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "850.111"
 title: "Ordonnance sur l'action sociale"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/46799/fr"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/46800/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8795"
 format: "pdf"
 ---
@@ -353,16 +353,20 @@ ses devoirs ou commet un abus de droit.
 2 La réduction doit respecter le principe de la proportionnalité. Elle peut
 
 s'opérer de la manière suivante :
-a) refus, réduction ou suppression des prestations circonstancielles selon
-les concepts et les normes de calcul de l'aide sociale de la Conférence
-suisse des institutions d'action sociale (ci-après : "normes CSIAS");
-b) dans les cas de manquements graves aux devoirs du bénéficiaire, ou
-d'obtention illégale de prestations dans des cas particulièrement
-graves, ou encore de récidive, réduction du forfait pour l'entretien d'au
-maximum 15 % pour une durée maximale de douze mois; cette
-mesure peut être prorogée à titre exceptionnel jusqu'à douze mois
-supplémentaires, si les circonstances le justifient. Le cas échéant,
-l'autorité réexamine la situation au moins tous les six mois.3)
+a)
+
+b)9)
+
+refus, réduction ou suppression des prestations circonstancielles
+selon les concepts et les normes de calcul de l'aide sociale de la
+Conférence suisse des institutions d'action sociale (ci-après :
+"normes CSIAS");
+dans les cas de manquements graves aux devoirs du bénéficiaire,
+ou d'obtention illégale de prestations dans des cas particulièrement
+graves, ou encore de récidive, réduction du forfait pour l'entretien
+d'au maximum 30 % pour une durée maximale de douze mois;
+l'autorité réexamine la situation après six mois.3)
+
 3 Si cela paraît indiqué par les circonstances, l'autorité peut combiner les
 
 mesures de réduction mentionnées à l'alinéa précédent. Le droit au
@@ -786,18 +790,15 @@ Le chancelier : Sigismond Jacquod
 2)
 3)
 
-4)
-
 RS 851.1
 RSJU 850.1
 Nouvelle teneur selon le ch. l de l'ordonnance du 29 novembre 2005, en vigueur
 depuis le 1er février 2006
-Introduit par le ch. l de l'ordonnance du 29 novembre 2005, en vigueur depuis le 1 er
-février 2006
 
 14
 
 850.111
+4)
 
 5)
 
@@ -807,15 +808,21 @@ février 2006
 
 8)
 
+9)
+
+Introduit par le ch. l de l'ordonnance du 29 novembre 2005, en vigueur depuis le 1er
+février 2006
 Nouvelle teneur selon le ch. Xll de l'ordonnance du 6 mars 2007 modifiant les actes
 législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1 er janvier 2007
 Nouvelle teneur selon l'article 33 de l'ordonnance du 11 décembre 2012 concernant la
-protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013 (RSJU
+protection de l'enfant et de l'adulte, en vigueur depuis le 1 er janvier 2013 (RSJU
 213.11)
 Nouvelle teneur selon le ch. l de l'ordonnance du 28 janvier 2014, en vigueur depuis
 le 1er mars 2014
 Nouvelle teneur selon le ch. l de l'ordonnance du 8 novembre 2016, en vigueur depuis
 le 1er janvier 2017
+Nouvelle teneur selon le ch. l de l'ordonnance du 20 décembre 2016, en vigueur
+depuis le 1er mars 2017
 
 15
 
