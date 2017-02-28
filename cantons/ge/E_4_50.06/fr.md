@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 50.06"
 title: "Règlement sur l’exécution du travail d’intérêt général"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/172741/fr"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/172742/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31171"
 format: "pdf"
 ---
@@ -101,10 +101,9 @@ Si la personne condamnée a accompli correctement sa tâche, l'organisme bénéf
 sa satisfaction. La section des peines alternatives informe le service placeur.
 
 Chapitre V Voies de droit
-Art. 17(1) Recours
-1 Les décisions de la section des peines alternatives et du service placeur sont susceptibles de recours, dans le délai de 30 jours à partir de leur notification, auprès de la chambre
-pénale d’appel et de révision de la Cour de justice.(2)
-2 Les articles 379 à 397 du code de procédure pénale suisse, du 5 octobre 2007, sont applicables.
+Art. 17(3) Recours
+Les décisions de la section des peines alternatives et du service placeur sont susceptibles de recours, dans le délai de 30 jours à partir de leur notification, auprès de la chambre
+administrative de la Cour de justice.
 
 Chapitre VI Dispositions finales et transitoires
 Art. 18 Clause abrogatoire
@@ -136,7 +135,12 @@ Entrée en vigueur
 14.04.2011
 01.01.2013
 
+22.02.2017
+
+01.03.2017
+
 Modifications :
 1. n.t. : 5°cons., 15/4, 17; a. : 6°cons.
 2. n. : (d. : 2/2-3 >> 2/3-4) 2/2;
 n.t. : 2/1, 3, 4/1, 6/1, 6/2, 7, 9, 13, 14, 15/1, 15/2, 15/3a, 15/3b, 16, 17/1
+3. n.t. : 17
