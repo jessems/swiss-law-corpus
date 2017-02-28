@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "260"
 title: "Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/55644/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/55646/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10480"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetz
 in Zivil-, Straf- und verwaltungsgerichtlichen
 Verfahren *
 (Justizgesetz, JusG)
-vom 10. Mai 2010 (Stand 1. Juli 2015)
+vom 10. Mai 2010 (Stand 1. März 2017)
 
 Der Kantonsrat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 15. Dezember 2009 1,
@@ -395,8 +395,7 @@ Die Geschäftsordnung regelt das Nähere.
 
 Zuständigkeit des Einzelrichters oder der Einzelrichterin
 Der Einzelrichter oder die Einzelrichterin entscheidet in Zivil- und in Vollstreckungssachen über
-a.
-Rechtsmittel und Klagen, wenn der Streitwert weniger als 10 000 Franken beträgt,
+a. * Rechtsmittel und Klagen, wenn der Streitwert weniger als 20 000 Franken beträgt,
 b.
 Berufungen gegen Scheidungsurteile, vorsorgliche Massnahmen im Scheidungsverfahren und Eheschutzentscheide mit umfassender Einigung der Parteien über
 die Nebenfolgen vor zweiter Instanz,
@@ -405,8 +404,7 @@ Angelegenheiten des summarischen Verfahrens, soweit sie nicht Gegenstand eines
 Rechtsmittels bilden oder sie nicht in Zusammenhang mit internationalen Kindesentführungen stehen.
 2
 Der Einzelrichter oder die Einzelrichterin entscheidet in Verwaltungssachen über
-a.
-Rechtsmittel und Klagen, wenn der Streitwert weniger als 10 000 Franken beträgt;
+a. * Rechtsmittel und Klagen, wenn der Streitwert weniger als 20 000 Franken beträgt;
 die Berechnung des Streitwertes richtet sich sinngemäss nach den Bestimmungen
 des Bundesgesetzes vom 17. Juni 2005 über das Bundesgericht (Bundesgerichtsgesetz)9,
 b.
@@ -712,8 +710,7 @@ Die Bezirksgerichte sind Vollstreckungsgericht in Zivilsachen und untere Aufsich
 Arbeitsgericht
 Das Arbeitsgericht ist zuständig
 a.
-für Streitigkeiten aus dem privatrechtlichen Arbeitsverhältnis, insbesondere
-gemäss Artikel 319 ff. des Schweizerischen Obligationenrechts vom 30. März
+für Streitigkeiten aus dem privatrechtlichen Arbeitsverhältnis, insbesondere gemäss Artikel 319 ff. des Schweizerischen Obligationenrechts vom 30. März
 191110 (OR),
 b.
 als einzige Instanz in Schiedsgerichtssachen (Art. 356 Abs. 2 ZPO).
@@ -828,8 +825,7 @@ unentgeltliche Rechtspflege gestellt wird,
 m.
 für alle übrigen Verfahren, sofern nicht die Abteilung zuständig ist.
 2
-Der Einzelrichter oder die Einzelrichterin ist in Strafverfahren gegen Erwachsene
-zuständig
+Der Einzelrichter oder die Einzelrichterin ist in Strafverfahren gegen Erwachsene zuständig
 a.
 für das Gerichtsverfahren bei Übertretungen (Art. 19 Abs. 2a StPO),
 b.
@@ -1677,8 +1673,7 @@ Sie entscheiden über Einsprachen gegen Strafverfügungen.
 
 3
 
-In Verfahren vor Gericht überträgt der zuständige leitende Staatsanwalt oder die
-zuständige leitende Staatsanwältin den Fall einem Staatsanwalt oder einer Staatsanwältin.
+In Verfahren vor Gericht überträgt der zuständige leitende Staatsanwalt oder die zuständige leitende Staatsanwältin den Fall einem Staatsanwalt oder einer Staatsanwältin.
 
 § 93
 
@@ -2169,6 +2164,8 @@ Titel 2.2.2
 § 17
 § 18
 § 18a
+§ 18a Abs. 1, a.
+§ 18a Abs. 2, a.
 § 20 Abs. 1
 § 22 Abs. 1
 § 22 Abs. 3
@@ -2221,6 +2218,8 @@ Beschlussdatum
 14.05.2012
 14.05.2012
 14.05.2012
+12.12.2016
+12.12.2016
 14.05.2012
 14.05.2012
 14.05.2012
@@ -2273,6 +2272,8 @@ Inkrafttreten
 01.06.2013
 01.06.2013
 01.06.2013
+01.03.2017
+01.03.2017
 01.06.2013
 01.06.2013
 01.06.2013
@@ -2327,6 +2328,8 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -2377,6 +2380,8 @@ G 2012 45
 G 2012 189
 G 2012 189
 G 2012 189
+G 2017-023
+G 2017-023
 G 2012 189
 G 2012 189
 G 2012 189
@@ -2463,6 +2468,8 @@ Beschlussdatum
 14.05.2012
 27.01.2014
 01.12.2014
+12.12.2016
+12.12.2016
 
 Inkrafttreten
 01.01.2011
@@ -2515,6 +2522,8 @@ Inkrafttreten
 01.06.2013
 01.05.2014
 01.07.2015
+01.03.2017
+01.03.2017
 
 Element
 Erlass
@@ -2567,6 +2576,8 @@ Titel 4
 § 99 Abs. 1
 § 87 Abs. 2bis
 § 98 Abs. 1bis
+§ 18a Abs. 1, a.
+§ 18a Abs. 2, a.
 
 Änderung
 Erstfassung
@@ -2619,6 +2630,8 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 
 Fundstelle G
 K 2010 1415 | G 2010 129
@@ -2671,3 +2684,5 @@ G 2012 189
 G 2012 207
 G 2014 166
 G 2015 54
+G 2017-023
+G 2017-023
