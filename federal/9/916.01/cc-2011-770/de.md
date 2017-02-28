@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20170101-de-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20170301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20170301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. Januar 2017)
+vom 26. Oktober 2011 (Stand am 1. März 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -50,6 +50,11 @@ Angabe der GEB in der Zollanmeldung
 
 Die anmeldepflichtige Person muss in der Zollanmeldung die Nummer der GEB des
 Importeurs, des Empfängers oder des Zwischenhändlers angeben.
+Art. 3
+
+Eingaben von Gesuchen, Meldungen und Steigerungsgeboten
+
+1 Per Telefax oder Internet übermittelte Eingaben sind zulässig.
 
 AS 2011 5325
 1
@@ -64,13 +69,9 @@ SR 632.10
 1
 
 916.01
-Art. 3
 
 Landwirtschaftliche Produktion
 
-Eingaben von Gesuchen, Meldungen und Steigerungsgeboten
-
-1 Per Telefax oder Internet übermittelte Eingaben sind zulässig.
 2 Als Zeitpunkt des Eingangs der Telefax- oder der Internet-Eingabe gilt der Auf-
 
 druck der Übermittlungszeit auf dem Fax beziehungsweise die Eingangszeit der
@@ -8026,13 +8027,13 @@ brutto
 0.70
 3.70
 0.00
-1.10 *
-1.10 *
+1.10
+1.10
 1.20
-3.00 *
+2.55 *
 42.00
 0.00
-12.00 *
+11.00 *
 16.00
 16.00
 0.20
@@ -8041,13 +8042,13 @@ brutto
 0.35
 57.00
 16.00
-13.00 *
+13.00
 17.00
-16.00 *
+16.00
 18.00
-18.00 *
+18.00
 14.70
-24.30 *
+23.65 *
 8.00
 
 4.70
@@ -8073,7 +8074,7 @@ brutto
 16.00
 0.00
 43.00
-1.20 *
+1.10 *
 0.00
 0.00
 16.00
@@ -8081,18 +8082,18 @@ brutto
 0.10
 16.00
 16.00
-11.00 *
-24.30 *
+11.00
+23.95 *
 15.00
-16.00 *
+16.00
 11.70
-16.00 *
+16.00
 20.00
-22.00 *
-28.35 *
+22.00
+27.65 *
 
 0.00
-12.00 *
+11.00 *
 6.00
 5.00
 0.50
@@ -8110,30 +8111,30 @@ brutto
 16.00
 16.00
 16.00
-6.50 *
-13.00 *
+5.50 *
+11.00 *
 16.00
-3.00 *
+2.75 *
 16.00
 16.00
 16.00
 3.00
 0.00
 16.00
-11.00 *
+11.00
 16.00
 0.35
-14.00 *
+13.00 *
 1.70
-17.00 *
-20.00
-18.00
 16.00 *
 20.00
-15.00 *
+18.00
+16.00
+20.00
+15.00
 
 3.70
-12.00 *
+11.00 *
 6.00
 0.50
 5.00
@@ -8148,11 +8149,11 @@ brutto
 0.00
 0.00
 3.70
-11.00 *
-11.00 *
+11.00
+11.00
 12.00
-0.40
-1.95 *
+0.35 *
+1.65 *
 0.00
 16.00
 0.00
@@ -8160,21 +8161,21 @@ brutto
 7.00
 0.10
 16.00
-11.00 *
+11.00
 0.35
 1.60
-16.00 *
+16.00
 19.00
-16.00 *
-26.00 *
+16.00
+25.50 *
 0.00
-18.00 *
-21.00 *
+18.00
+19.00 *
 14.70
 0.70
 
-Fassung gemäss Ziff. I der V des BLW vom 15. Dez. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 5221).
+Fassung gemäss Ziff. I der V des BLW vom 20. Febr. 2017, in Kraft seit 1. März 2017
+(AS 2017 673).
 
 916.01
 
@@ -8424,14 +8425,14 @@ brutto
 1513.2991
 1514.9910
 
-24.30 *
+23.65 *
 2.70
 8.70
 2.70
 0.00
 3.70
 24.35
-0.10 *
+0.10
 43.75
 0.10
 0.10
@@ -8479,7 +8480,7 @@ brutto
 0.00
 0.00
 
-21.00 *
+19.00 *
 0.00
 0.00
 3.70
@@ -8534,12 +8535,12 @@ brutto
 0.00
 0.00
 
-21.00 *
+21.00
 8.70
 9.70
 4.70
 1.70
-1.00 *
+1.00
 0.10
 0.10
 0.10
@@ -8781,8 +8782,8 @@ brutto
 0.00
 0.00
 0.00
-6.00 *
-161.20 *
+6.00
+161.15 *
 11.70
 0.00
 
@@ -8801,7 +8802,7 @@ brutto
 0.00
 2.70
 3.00
-7.65 *
+6.90 *
 17.70
 
 0.00
@@ -8818,8 +8819,8 @@ brutto
 0.00
 7.00
 0.00
-7.65 *
-7.65 *
+6.90 *
+6.90 *
 0.00
 
 [1] Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind
@@ -8928,8 +8929,8 @@ Umfang des Zollkontingents (Tonnen)
 
 Bereinigt gemäss Ziff. I der V vom 23. Mai 2012 (AS 2012 3437), vom 20. Mai 2015
 (AS 2015 1759), Ziff. II der V vom 26. Okt. 2016 (AS 2016 4083), Ziff. I Abs. 1 der V
-vom 9. Dez. 2016 (AS 2016 4947) und Ziff. I der V des BLW vom 12. Dez. 2016, in
-Kraft seit 1. Jan. 2017 (AS 2016 4951).
+vom 9. Dez. 2016 (AS 2016 4947), Ziff. I der V des BLW vom 12. Dez. 2016
+(AS 2016 4951) und vom 13. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 639).
 Gültig ab 1. Juli 2012.
 
 61
@@ -9236,6 +9237,7 @@ Zollkontingents
 
 14
 14.1
+14.1.1
 14.2
 14.2.1
 14.3
@@ -9249,6 +9251,8 @@ Erzeugnis
 
 Kartoffeln und Kartoffelprodukte, davon:
 Saatkartoffeln
+Vorübergehende Erhöhung des Teilzollkontingents
+für 2017: ab 1. März bis zum 31. Dezember
 Veredelungskartoffeln
 Vorübergehende Erhöhung des Teilzollkontingents
 für 2017: ab 1. Januar bis zum 30. Juni
@@ -9262,6 +9266,7 @@ Umfang des Zollkontingents (Tonnen)
 
 23 750
 4000
+2500
 9250
 30 000
 6500
