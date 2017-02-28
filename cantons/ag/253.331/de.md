@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "253.331"
 title: "Verordnung über die Organisation der Justizvollzugsanstalt Lenzburg"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/566/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/567/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/124"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Organisation der Justizvollzugsanstalt Lenzburg *
-Vom 21. Januar 2004 (Stand 1. Januar 2011)
+Vom 21. Januar 2004 (Stand 1. März 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 16 Abs. 2 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung (EG StPO) vom 16. März 2010 1) und § 50 Abs. 2 des Gesetzes über die
@@ -38,12 +38,7 @@ e) * …
 f)
 andere freiheitsentziehende Sanktionen bis zum Übertritt in die geeignete
 Anstalt, höchstens aber für drei Monate.
-3
-Im Zentralgefängnis werden vollzogen: *
-a)
-Untersuchungs- und Sicherheitshaft;
-b)
-Kurzstrafen;
+
 1)
 2)
 
@@ -56,23 +51,28 @@ AGS 2004 S. 1
 1
 
 253.331
-c)
-d)
-e)
-f)
-g)
+3
 
+Im Zentralgefängnis werden vollzogen: *
+a)
+Untersuchungs- und Sicherheitshaft;
+b)
+Kurzstrafen;
+c)
 Halbgefangenschaft;
+d)
 Auslieferungshaft mit Zustimmung der gefangenen Person;
+e)
 andere freiheitsentziehende Sanktionen bis zum Übertritt in die geeignete
 Vollzugsanstalt;
+f)
 Freiheitsentzug gemäss Jugendstrafgesetz;
+g)
 Sanktionen, die insbesondere aus zeitlichen Gründen nicht in einer Vollzugsund Massnahmenanstalt vollzogen werden können.
 
 2. Vollzugsziele
 § 2
 1. Besserung
-1
 Der Vollzug soll durch Erziehung, durch Betreuung und Behandlung, durch Arbeit
 und Bildung sowie durch sinnvolle Freizeitgestaltung bessernd auf die Gefangenen
 wirken, um diesen nach der Entlassung ein deliktfreies Leben zu ermöglichen.
@@ -88,8 +88,11 @@ Bemühungen zu unterstützen;
 c)
 die Aufarbeitung der Tat, ihrer Ursachen und Folgen, insbesondere für das
 Opfer, zu fördern.
+1
+
 § 3
 2. Sicherheit
+1
 Beim Vollzug ist stets das Sicherheitsbedürfnis der Öffentlichkeit, des Personals
 und der Gefangenen zu berücksichtigen.
 2
@@ -97,7 +100,6 @@ Alle Ausweispapiere der Gefangenen werden beim Eintritt bis zum Austritt aus der
 Anstalt zu den Effekten genommen. Auf begründetes Gesuch des Gefangenen kann
 ein Ausweis bereits vor dem Austritt vorübergehend ausgehändigt werden. Der Einzug und die endgültige Rückgabe sowie die Nichtabgabe beziehungsweise der Verlust von Schweizer Ausweisen sind der zuständigen kantonalen Behörde umgehend
 gemäss Art. 13 des Bundesgesetzes über die Ausweise für Schweizer Staatsangehörige (Ausweisgesetz, AwG) vom 22. Juni 2001 1) zu melden. *
-1
 
 1)
 
@@ -106,7 +108,6 @@ gemäss Art. 13 des Bundesgesetzes über die Ausweise für Schweizer Staatsangeh
 SR 143.1
 
 253.331
-
 3. Organisation
 § 4
 1. Direktorin oder Direktor *
@@ -135,6 +136,7 @@ Jahrbücher zuhanden des Departements Volkswirtschaft und Inneres;
 l) * erstattet die Monatsberichte zuhanden des Amts für Justizvollzug.
 § 5
 2. Verwalterin oder Verwalter *
+1
 Die Verwalterin oder der Verwalter *
 a) * ist verantwortlich für die kommerziellen, finanziellen und baulichen Belange
 der Justizvollzugsanstalt;
@@ -142,7 +144,6 @@ b) * leitet insbesondere das Finanz-, Bau- und Unterhaltswesen, die Hauswirtscha
 sowie die Gewerbebetriebe und die Landwirtschaft;
 c) * wirkt beim Anstellungsverfahren beratend mit, soweit es Personal in ihrem
 oder seinem Zuständigkeitsbereich betrifft.
-1
 
 1)
 
@@ -153,7 +154,6 @@ Personal- und Lohnverordnung (PLV) vom 25. September 2000 (SAR 165.111)
 253.331
 § 6
 3. Leiterin oder Leiter Vollzug *
-1
 Die Leiterin oder der Leiter Vollzug *
 a)
 ist für die vollzugstechnischen Belange verantwortlich und sorgt in Zusammenarbeit mit dem Chef Sicherheitsdienst insbesondere für einen den gesetzlichen Vorschriften entsprechenden Vollzug der Sanktionen;
@@ -165,6 +165,8 @@ bei der Direktorin oder dem Direktor beziehungsweise entscheidet bei deren
 oder dessen Abwesenheit selber darüber;
 d) * wirkt beim Anstellungsverfahren beratend mit, soweit es Personal in ihrem
 oder seinem Zuständigkeitsbereich betrifft.
+1
+
 § 7
 4. Chefin oder Chef Sicherheitsdienst *
 1
@@ -195,15 +197,16 @@ d)
 ist zuständig für die Bearbeitung der Disziplinarfälle im Zentralgefängnis
 (Ausnahmen: Sicherheitsabteilung II und Abteilung 60plus) und legt diese der
 Direktorin oder dem Direktor zum Entscheid vor;
-e)
-entscheidet selbständig über erzieherische Massnahmen;
+
 4
 
 253.331
+e)
 f)
 
 g)
 
+entscheidet selbständig über erzieherische Massnahmen;
 koordiniert und überwacht die Aufgabenerfüllung der Mitarbeitenden im
 Zentralgefängnis und ist für die laufende Schulung des im Zentralgefängnis
 tätigen Personals verantwortlich;
@@ -212,7 +215,6 @@ oder seinem Zuständigkeitsbereich betrifft.
 
 § 8
 5. Leitungskonferenz
-1
 Die Leitungskonferenz setzt sich zusammen aus der Direktorin oder dem Direktor,
 der Verwalterin oder dem Verwalter, der Leiterin oder dem Leiter Vollzug, der Chefin oder dem Chef Sicherheitsdienst und der Leiterin oder dem Leiter Zentralgefängnis. Die Direktorin oder der Direktor führt den Vorsitz. *
 2
@@ -221,13 +223,12 @@ den Direktor in kommerziellen und finanziellen Belangen, in Fragen des richtigen
 Vollzugs der ausgesprochenen Sanktionen sowie in der Aufrechterhaltung von Ordnung und Sicherheit in der Justizvollzugsanstalt. *
 3
 Bei Bedarf können weitere von der Direktorin oder dem Direktor bestimmte Mitarbeitende mit beratender Stimme an den Sitzungen der Leitungskonferenz teilnehmen. *
-§ 9
-6. Übrige Angestellte
-Die übrigen Angestellten erfüllen die Aufgaben und Funktionen gemäss dem für
-ihre Stelle geltenden Pflichtenheft.
-
 1
 
+§ 9
+6. Übrige Angestellte
+1
+Die übrigen Angestellten erfüllen die Aufgaben und Funktionen gemäss ihrer Stellenbeschreibung, allenfalls ergänzt mit einem Pflichtenheft. *
 § 10
 7. Gemeinsame Bestimmungen
 Die Angestellten leisten ihre Arbeit gemäss den internen Vorschriften und dem
@@ -260,6 +261,7 @@ sich nach den Bestimmungen des Personalgesetzes 1).
 
 § 11
 8. Aufsichtsbehörde
+1
 Die Justizvollzugsanstalt Lenzburg ist eine unselbständige Anstalt. Sie ist dem
 Departement Volkswirtschaft und Inneres zugeteilt, welches die Aufsicht wahrnimmt. *
 2
@@ -274,7 +276,6 @@ Aufhebung bestehender oder die Einführung neuer Gewerbe;
 d) * die Prüfung der Budgets und der Jahresberichte;
 e)
 die Behandlung der Beschwerden von Gefangenen.
-1
 
 4. Disziplinarwesen
 § 12
@@ -308,7 +309,6 @@ Gesetz über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. M
 253.331
 § 13
 2. Verfahren und Rechtsmittel
-1
 Die Gefangenen können innert drei Tagen seit Eröffnung der Disziplinarverfügung
 schriftlich und begründet Beschwerde beim Departement Volkswirtschaft und Inneres erheben. Die Frist ist gewahrt, wenn die Beschwerde innert drei Tagen dem
 Vollzugspersonal übergeben wird. *
@@ -322,6 +322,7 @@ Bei Gutheissung der Beschwerde kann das Departement Volkswirtschaft und Inneres 
 Beschwerdeentscheide des Departements Volkswirtschaft und Inneres in Disziplinarsachen können innert 30 Tagen seit Eröffnung mit Verwaltungsgerichtsbeschwerde angefochten werden. *
 5
 Im Übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes 1).
+1
 
 5. Rechtsschutz
 § 14
@@ -343,8 +344,8 @@ Der Rechtsschutz der Angestellten richtet sich nach den Bestimmungen des Persona
 6. Schluss- und Übergangsbestimmungen
 § 16
 1. Inkrafttreten
-1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt mit Ausnahme von § 11 am 1. März 2004 in Kraft. § 11 tritt am 1. April 2005 in Kraft.
+1
 
 1)
 
@@ -355,13 +356,13 @@ SAR 271.200
 253.331
 § 17
 2. Aufhebung und Weitergeltung bisherigen Rechts
-1
 Mit Inkrafttreten dieser Verordnung werden die §§ 1, 2, 3 lit. b und c sowie 7–14
 des Dekrets über die Organisation der Strafanstalt Lenzburg vom 27. Oktober
 1959 1) aufgehoben.
 2
 Die §§ 1a, 3 lit. a, 4–6 und 16 des Dekrets über die Organisation der Strafanstalt
-Lenzburg vom 27. Oktober 1959 2) werden per 1. April 2005 aufgehoben.
+Lenzburg vom 27. Oktober 1959 1) werden per 1. April 2005 aufgehoben.
+1
 
 Aarau, 21. Januar 2004
 
@@ -372,11 +373,9 @@ Staatsschreiber
 PFIRTER
 
 1)
-2)
 
 8
 
-AGS Bd. 4 S. 771; 2001 S. 97 (SAR 253.330)
 AGS Bd. 4 S. 771; 2001 S. 97 (SAR 253.330)
 
 253.331
@@ -709,6 +708,7 @@ Beschluss
 23.06.2010
 23.06.2010
 23.06.2010
+21.12.2016
 
 10
 
@@ -716,13 +716,16 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.03.2017
 
 Element
 § 13 Abs. 3
 § 14 Abs. 1
 § 14 Abs. 2
+§ 9 Abs. 1
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -731,6 +734,7 @@ AGS Fundstelle
 AGS 2010/5-12
 AGS 2010/5-12
 AGS 2010/5-12
+AGS 2017/1-10
 
 253.331
 
@@ -778,6 +782,7 @@ Ingress
 § 8 Abs. 1
 § 8 Abs. 2
 § 8 Abs. 3
+§ 9 Abs. 1
 § 10 Abs. 4
 § 11 Abs. 1
 § 11 Abs. 1
@@ -797,7 +802,6 @@ Ingress
 § 13 Abs. 2
 § 13 Abs. 3
 § 13 Abs. 3
-§ 13 Abs. 4
 
 Beschluss
 23.06.2010
@@ -842,6 +846,7 @@ Beschluss
 23.06.2010
 23.06.2010
 23.06.2010
+21.12.2016
 23.06.2010
 10.08.2005
 23.06.2010
@@ -861,7 +866,6 @@ Beschluss
 23.06.2010
 10.08.2005
 23.06.2010
-21.05.2008
 
 Inkrafttreten
 01.01.2011
@@ -906,6 +910,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.03.2017
 01.01.2011
 01.09.2005
 01.01.2011
@@ -925,7 +930,6 @@ Inkrafttreten
 01.01.2011
 01.09.2005
 01.01.2011
-01.01.2009
 
 Änderung
 geändert
@@ -983,8 +987,8 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1034,6 +1038,7 @@ AGS 2010/5-12
 AGS 2010/5-12
 AGS 2010/5-12
 AGS 2010/5-12
+AGS 2017/1-10
 AGS 2010/5-12
 AGS 2005 S. 367
 AGS 2010/5-12
@@ -1053,12 +1058,12 @@ AGS 2005 S. 368
 AGS 2010/5-12
 AGS 2005 S. 368
 AGS 2010/5-12
-AGS 2008 S. 454
 
 11
 
 253.331
 Element
+§ 13 Abs. 4
 § 14 Abs. 1
 § 14 Abs. 2
 § 14 Abs. 2
@@ -1066,11 +1071,13 @@ Element
 12
 
 Beschluss
+21.05.2008
 23.06.2010
 21.05.2008
 23.06.2010
 
 Inkrafttreten
+01.01.2009
 01.01.2011
 01.01.2009
 01.01.2011
@@ -1079,8 +1086,10 @@ Inkrafttreten
 geändert
 geändert
 geändert
+geändert
 
 AGS Fundstelle
+AGS 2008 S. 454
 AGS 2010/5-12
 AGS 2008 S. 454
 AGS 2010/5-12
