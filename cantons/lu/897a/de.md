@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "897a"
 title: "Verordnung über die Förderung des preisgünstigen Wohnungsbaus, der Erneuerung bestehender Wohnungen und des Erwerbs von Wohnungs- und Hauseigentum"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/57729/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/237206/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10924"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 Wohnungsbaus, der Erneuerung bestehender
 Wohnungen und des Erwerbs von Wohnungsund Hauseigentum
 (Verordnung I zum Gesetz über Wohnbauund Eigentumsförderung)
-vom 15. Juni 1993 (Stand 1. Januar 2015)
+vom 15. Juni 1993 (Stand 1. März 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 7 Absatz 2 des Gesetzes über Wohnbau- und Eigentumsförderung vom
@@ -76,7 +76,8 @@ Eigentumswohnungen und Eigenheime gelten als Wohnungen im Sinn dieser Verordnung
 
 2
 
-Als Alterswohnungen gelten Kleinwohnungen mit höchstens drei Zimmern, die den besonderen Bedürfnissen der Betagten entsprechen. Vorbehalten bleibt § 20 Absatz 4.
+Als Alterswohnungen gelten Kleinwohnungen mit höchstens drei Zimmern, die den
+besonderen Bedürfnissen der Betagten entsprechen. Vorbehalten bleibt § 20 Absatz 4.
 3
 
 Als Invalidenwohnungen gelten Wohnungen aller Grössen, die den besonderen Anforderungen der Behinderten genügen.
@@ -161,7 +162,8 @@ c.
 für Wohnbauten, bei denen die Mietzinse oder Eigentümerlasten unter Berücksichtigung der vorgesehenen Beiträge in einem angemessenen Verhältnis zum anrechenbaren Einkommen der Bewohner stehen,
 d.
 für Wohnbauten, bei denen die Landkosten mit den Kosten für die Erschliessung
-der Bauparzelle in der Regel die massgebenden Ansätze der Erstellungskostengrenze des WEG nicht übersteigen; die Angemessenheit der Landkosten wird aufgrund der örtlichen und regionalen Verhältnisse beurteilt; massgebend sind die tatsächlich bezahlten Aufwendungen für den Landerwerb inklusive Passivzinsen,
+der Bauparzelle in der Regel die massgebenden Ansätze der Erstellungskostengrenze des WEG nicht übersteigen; die Angemessenheit der Landkosten wird aufgrund der örtlichen und regionalen Verhältnisse beurteilt; massgebend sind die
+tatsächlich bezahlten Aufwendungen für den Landerwerb inklusive Passivzinsen,
 Erschliessungskosten und Erschliessungsbeiträge,
 e.
 für Wohnbauten, bei denen die Erstellungskosten die Kostengrenzen des WEG für
@@ -236,8 +238,10 @@ durch erhöhte Zusatzverbilligungen ZV III/ZV IV als Ergänzungen der ZV I und
 ZV II während höchstens gleicher Dauer unter der Voraussetzung insgesamt
 gleich hoher Leistungen von Kanton und Gemeinde.
 3
-Der Sozialmietzins wird durch erhöhte Zusatzverbilligungen des Bundes und durch Sozialzuschüsse von Kanton und Gemeinde zusätzlich reduziert. Die Sozialzuschüsse des
-Kantons werden für Normal- und Grosswohnungen auf maximal 25 Jahre und für Alters- und Invalidenwohnungen auf maximal 16 Jahre ausgerichtet.
+Der Sozialmietzins wird durch erhöhte Zusatzverbilligungen des Bundes und durch
+Sozialzuschüsse von Kanton und Gemeinde zusätzlich reduziert. Die Sozialzuschüsse
+des Kantons werden für Normal- und Grosswohnungen auf maximal 25 Jahre und für
+Alters- und Invalidenwohnungen auf maximal 16 Jahre ausgerichtet.
 
 § 12
 
@@ -389,8 +393,8 @@ Die Zuschläge zu den Einkommens- und Vermögensgrenzen für jedes minderjährig
 oder in Ausbildung befindliche Kind, für dessen Unterhalt die Familie aufkommt, richten sich nach den Ansätzen des WEG.
 4
 
-Bei Betagten in Alters- und Invalidenwohnungen wird ein Zwanzigstel des Vermögens,
-welches die massgebenden Ansätze für die Mietzinsverbilligung überschreitet, als Einkommen angerechnet. Bei Ausrichtung erhöhter Zusatzverbilligungen mit Sozialzuschüssen wird ein Zehntel dieses Vermögens angerechnet.
+Bei Betagten in Alters- und Invalidenwohnungen wird ein Zwanzigstel des Vermögens, welches die massgebenden Ansätze für die Mietzinsverbilligung überschreitet, als
+Einkommen angerechnet. Bei Ausrichtung erhöhter Zusatzverbilligungen mit Sozialzuschüssen wird ein Zehntel dieses Vermögens angerechnet.
 
 § 18
 
@@ -445,7 +449,7 @@ Alterswohnungen, die mit Sozialzuschüssen und erhöhten Zusatzverbilligungen ve
 5
 
 Sind die Belegungsvorschriften dieser Bestimmung nicht eingehalten, werden die Sozialzuschüsse und die erhöhten Zusatzverbilligungen nicht ausgerichtet.
-Die Dienststelle Immobilien 8 kann in Härtefällen Ausnahmen von diesen Belegungsvorschriften bewilligen.
+Die Dienststelle Immobilien8 kann in Härtefällen Ausnahmen von diesen Belegungsvorschriften bewilligen.
 6
 
 2.2 Unterstützung der Erneuerung bestehender
@@ -630,10 +634,8 @@ Hypothek in Form von Annuitäten zurückbezahlt wird.
 4
 
 Die Übernahme der Grundverbilligung wird an die Bedingung geknüpft, dass der Beitragsempfänger für jene Wohnungen auf die Leistungen von Zusatzverbilligungen durch
-den Bund gemäss WEG verzichtet, soweit das Einkommen und das Vermögen von deren
-Bewohnern die Einkommens- und Vermögensgrenzen des WEG und gemäss § 36 Absatz
-3 dieses Abschnitts überschreiten oder in ihnen die Belegungsvorschriften gemäss § 38
-nicht eingehalten werden.
+den Bund gemäss WEG verzichtet, soweit das Einkommen und das Vermögen von deren Bewohnern die Einkommens- und Vermögensgrenzen des WEG und gemäss § 36
+Absatz 3 dieses Abschnitts überschreiten oder in ihnen die Belegungsvorschriften gemäss § 38 nicht eingehalten werden.
 
 § 33
 
@@ -667,45 +669,79 @@ Wohnungskategorien
 
 Anteil Kanton
 
+Normalwoh0,3 %
+nungen: 1.–10.
+Jahr
+Normalwoh0,8 %
+nungen: 11.–15.
+Jahr
+Normalwoh0,4 %
+nungen: 16.–22.
+Jahr
+Grosswohnun- 0,6 %
+gen: 1.–10. Jahr
+Grosswohnun- 1,0 %
+gen: 11.–15.
+Jahr
+
+9
+10
+
+9
+
+10
+
 Anteil Gemeinde
 
 (ZV Bund)
 
-9
+0,3 %
+
+(1,2 %)
+
+(1,8 %)
+
+0,8 %
+
+(–)
+
+(1,6 %)
+
+0,4 %
+
+(–)
+
+(0,8 %)
+
+0,6 %
+
+(1,2 %)
+
+(2,4 %)
+
+1,0 %
+
+(–)
+
+(2,0 %)
 
 (total)
 
-10
+Zusatzverbilligungen des Bundes gemäss WEG
+Sozialzuschüsse von Kanton und Gemeinde, plus Zusatzverbilligungen des Bundes gemäss WEG
 
-Normalwoh0,3 %
-0,3 %
-(1,2 %)
-(1,8 %)
-nungen: 1.–10.
-Jahr
-Normalwoh0,8 %
-0,8 %
-(–)
-(1,6 %)
-nungen: 11.–15.
-Jahr
-Normalwoh0,4 %
-0,4 %
-(–)
-(0,8 %)
-nungen: 16.–22.
-Jahr
-Grosswohnun- 0,6 %
-0,6 %
-(1,2 %)
-(2,4 %)
-gen: 1.–10. Jahr
-Grosswohnun- 1,0 %
-1,0 %
-(–)
-(2,0 %)
-gen: 11.–15.
-Jahr
+Nr. 897a
+Wohnungskategorien
+
+13
+Anteil Kanton
+
+Anteil Gemeinde
+
+(ZV Bund)
+
+(total)
+
 Grosswohnun- 0,5 %
 0,5 %
 (–)
@@ -745,16 +781,6 @@ Berechnungsgrundlagen der Einkommens- und Vermögensgrenzen
 Massgebend ist das steuerbare Einkommen gemäss Bundesgesetz über die direkte Bundessteuer. *
 1
 
-9
-10
-
-Zusatzverbilligungen des Bundes gemäss WEG
-Sozialzuschüsse von Kanton und Gemeinde, plus Zusatzverbilligungen des Bundes gemäss WEG
-
-Nr. 897a
-
-13
-
 2
 
 Bei Familien werden das steuerbare Einkommen der Ehegatten oder der eingetragenen
@@ -767,6 +793,10 @@ oder in Ausbildung befindliche Kind, für dessen Unterhalt die Familie aufkommt,
 
 Bei Betagten in Alters- und Invalidenwohnungen wird ein Zehntel des Vermögens,
 welches die massgebenden Ansätze für die Mietzinsverbilligung überschreitet, als Einkommen angerechnet.
+
+14
+
+Nr. 897a
 
 § 36
 
@@ -804,10 +834,6 @@ massgebende Einkommen darf den vierfachen Betrag des verbilligten Mietzinses ode
 den dreifachen Betrag der Eigentümerlasten nicht überschreiten.
 1
 
-14
-
-Nr. 897a
-
 § 38
 
 Belegungsvorschriften
@@ -823,6 +849,11 @@ Alleinstehende Alters- und IV-Rentner sowie verwitwete Personen dürfen Kleinwoh
 Der Sozialzuschuss für Normalwohnungen wird ausgerichtet, sofern die Zahl der im
 gemeinsamen Haushalt lebenden Personen mindestens der Zimmerzahl der Wohnung
 entspricht.
+
+Nr. 897a
+
+15
+
 4
 
 Der erhöhte Sozialzuschuss für Grosswohnungen wird ausgerichtet, sofern die Wohnung von einer kinderreichen Familie bewohnt wird.
@@ -865,9 +896,9 @@ erbracht.
 
 Die Voraussetzungen gemäss den §§ 33–38 müssen sinngemäss erfüllt sein.
 
-Nr. 897a
+16
 
-15
+Nr. 897a
 
 4 Rechtsverhältnisse, die zwischen dem 1. Januar
 1984 und dem 31. März 1991 begründet wurden
@@ -911,12 +942,10 @@ Höhe der Sozialzuschüsse
 Die Sozialzuschüsse werden in Prozenten der beitragsberechtigten Anlagekosten gemäss WEG festgelegt. Sie setzen sich wie folgt zusammen:
 1
 
-16
-
 Nr. 897a
-
 Wohnungskategorien
 
+17
 Anteil Kanton
 
 Anteil Gemeinde
@@ -997,9 +1026,9 @@ Jahre um höchstens 0,3 Prozent erhöht werden, sofern trotz der vorgesehenen Ve
 Zusatzverbilligungen des Bundes gemäss WEG
 Sozialzuschüsse von Kanton und Gemeinde, plus Zusatzverbilligungen des Bundes gemäss WEG
 
-Nr. 897a
+18
 
-17
+Nr. 897a
 
 § 46
 
@@ -1041,15 +1070,15 @@ Vor der Verwirklichung eines Bauvorhabens kann die Dienststelle Immobilien auf G
 Das Ergebnis der technischen Vorabklärung wird in der Regel in Form eines schriftlichen Berichts abgegeben. Diesem Bericht kommt kein Entscheidcharakter zu.
 3
 
-Die Dienststelle Immobilien kann für die Durchführung von technischen Vorabklärungen Gebühren erheben. Diese richten sich nach den kantonalen Gebührenerlassen 13.
+Die Dienststelle Immobilien kann für die Durchführung von technischen Vorabklärungen Gebühren erheben. Diese richten sich nach den kantonalen Gebührenerlassen13.
 
 13
 
 Vor allem SRL Nr. 681
 
-18
-
 Nr. 897a
+
+19
 
 § 50 *
 
@@ -1071,7 +1100,8 @@ nach Massgabe der Verordnung zum Gesetz über die Steuerung der Finanzen und Lei
 
 2
 
-Gesuche um kantonale Hilfe, die aufgrund der Prioritätenordnung nicht innert einer angemessenen Frist berücksichtigt werden können, weist die zuständige Behörde zurück.
+Gesuche um kantonale Hilfe, die aufgrund der Prioritätenordnung nicht innert einer
+angemessenen Frist berücksichtigt werden können, weist die zuständige Behörde zurück.
 3
 
 Der Gesuchsteller hat innerhalb von 30 Tagen seit Erhalt der Beitragszusicherung der
@@ -1107,18 +1137,18 @@ unterliegen während mindestens 25 Jahren der amtlichen Mietzinsfestlegung durch
 Dienststelle Immobilien des Kantons Luzern.
 1
 
-2
-
-Bei der Mietzinsfestlegung sind die Verzinsung des Fremd- und des Eigenkapitals und
-die Kosten für Unterhalt, Verwaltung, Abgaben und Amortisation angemessen zu berücksichtigen.
 14
 
 SRL Nr. 600 (G 2010 252)
 
+20
+
 Nr. 897a
 
-19
+2
 
+Bei der Mietzinsfestlegung sind die Verzinsung des Fremd- und des Eigenkapitals und
+die Kosten für Unterhalt, Verwaltung, Abgaben und Amortisation angemessen zu berücksichtigen.
 3
 
 Die Beitragsberechtigung aufgrund der finanziellen und persönlichen Verhältnisse der
@@ -1141,7 +1171,7 @@ gerechtfertigt ist. In die Subventionszusicherung ist ein entsprechender Vorbeha
 3
 
 Über die Herabsetzung der Beitragsleistungen beschliesst der Regierungsrat. Für die
-Anordnung der übrigen Massnahmen ist das Finanzdepartement 15 zuständig.
+Anordnung der übrigen Massnahmen ist das Finanzdepartement15 zuständig.
 
 § 55
 1
@@ -1149,20 +1179,9 @@ Anordnung der übrigen Massnahmen ist das Finanzdepartement 15 zuständig.
 Mitwirkung der Gemeinden beim Vollzug
 Die Gemeinden sind zur Mitwirkung beim Vollzug verpflichtet.
 
-§ 56
+§ 56 *
 
-Wohnbaukommission
-Der Wohnbaukommission gehören 5 bis 9 vom Regierungsrat gewählte Mitglieder aus
-Kreisen der Organisationen der Mieterschaft und der Vermieterschaft an. *
-1
-
-2
-
-Die Kommission überwacht die Auswirkungen der Wohnbauförderung, beobachtet die
-Entwicklung des Wohnungsmarktes und unterbreitet dem Regierungsrat und dem Finanzdepartement Vorschläge für rechtliche Änderungen.
-3
-
-Das Sekretariat der Kommission wird durch die Dienststelle Immobilien geführt.
+…
 
 6 Schlussbestimmungen
 § 57
@@ -1180,9 +1199,9 @@ Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 
 (G 2000 273), wurde in den §§ 54 und 56 die Bezeichnung «Baudepartement» durch «Finanzdepartement» ersetzt.
 G 1983 206 (SRL Nr. 897a)
 
-20
-
 Nr. 897a
+
+21
 
 § 58
 
@@ -1207,9 +1226,9 @@ bleiben, vorbehältlich § 54 dieser Verordnung, rechtswirksam.
 Inkrafttreten
 Die Verordnung tritt am 1. Januar 1994 in Kraft. Sie ist zu veröffentlichen.
 
-Nr. 897a
+22
 
-21
+Nr. 897a
 
 Änderungstabelle - nach Paragraf
 Element
@@ -1222,6 +1241,7 @@ Erlass
 § 35 Abs. 2
 § 50
 § 51 Abs. 1
+§ 56
 § 56 Abs. 1
 
 Beschlussdatum
@@ -1234,6 +1254,7 @@ Beschlussdatum
 01.12.2006
 11.12.2007
 17.12.2010
+14.02.2017
 19.01.1999
 
 Inkrafttreten
@@ -1246,6 +1267,7 @@ Inkrafttreten
 01.01.2007
 01.01.2008
 01.01.2011
+01.03.2017
 01.07.1999
 
 Änderung
@@ -1258,6 +1280,7 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 geändert
 
 Fundstelle G
@@ -1270,11 +1293,12 @@ G 2011 79
 G 2006 377
 G 2007 445
 G 2010 394
+G 2017-040
 G 1999 13
 
-22
-
 Nr. 897a
+
+23
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1288,6 +1312,7 @@ Beschlussdatum
 08.02.2011
 20.05.2014
 20.05.2014
+14.02.2017
 
 Inkrafttreten
 01.01.1994
@@ -1300,6 +1325,7 @@ Inkrafttreten
 01.04.2011
 01.01.2015
 01.01.2015
+01.03.2017
 
 Element
 Erlass
@@ -1312,6 +1338,7 @@ Erlass
 § 35 Abs. 1
 § 33 Abs. 2
 § 34 Abs. 1
+§ 56
 
 Änderung
 Erstfassung
@@ -1324,6 +1351,7 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 
 Fundstelle G
 G 1993 277
@@ -1336,3 +1364,4 @@ G 2011 79
 G 2011 79
 G 2014 257
 G 2014 257
+G 2017-040
