@@ -1,48 +1,35 @@
 ---
 jurisdiction: "ZH"
 number: "232.351"
-title: "Verordnung über die Entschädigung für Facharztentscheide betreffend die fürsorgerische Unterbringung freiwillig Eingetretener"
+title: "Verordnung über die Entschädigung der Fachärztinnen und Fachärzte bei der fürsorgerischen Unterbringung freiwillig Eingetretener"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/133983/de"
+version: "2017-03-01"
+source: "https://zh.odat.ch/cc/232.351-096.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23931"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Fürsorgerische Unterbringung – Entschädigung Facharztentscheide
+Verordnung über die Entschädigung der Fachärztinnen und Fachärzte bei der fürsorgerischen Unterbringung freiwillig Eingetretener
 
-232.351
+(vom 15. November 2016)[^1][^2]
 
-Verordnung
-über die Entschädigung für Facharztentscheide
-betreffend die fürsorgerische Unterbringung
-freiwillig Eingetretener
-(vom 16. Januar 2013)1, 2
-Der Regierungsrat beschliesst:
-§ 1. 1 Die Kindes- und Erwachsenenschutzbehörde (KESB) ent- Entschädigung
-schädigt die Fachärztin oder den Facharzt für die notwendigen Aufwendungen im Zusammenhang mit Entscheiden betreffend die fürsorgerische Unterbringung von freiwillig Eingetretenen gemäss § 31 lit. b
-des Einführungsgesetzes zum Kindes- und Erwachsenenschutzrecht
-vom 25. Juni 2012 (EG KESR)3. Entschädigungspflichtig ist die KESB
-am Wohnsitz der freiwillig Eingetretenen.
-2 Die Entschädigung für die einzelnen Aufwendungen bemisst sich
-sinngemäss nach dem Tarmed und dem kantonalen KVG-Taxpunktwert für frei praktizierende Ärztinnen und Ärzte.
-§ 2. Für die Mitteilung der Aufwendungen an die KESB ist die Entbindung
-vom AmtsFachärztin oder der Facharzt vom Amtsgeheimnis entbunden.
-geheimnis
+Der Regierungsrat,
 
-§ 3. Mit der Entschädigung der Fachärztin oder des Facharztes Forderungsdurch die KESB gehen die Forderungen gegenüber den freiwillig Ein- übergang
-getretenen auf die KESB über.
-§ 4. Die KESB kann für die von ihr erbrachten Entschädigungen Rückgriff
-auf die freiwillig Eingetretenen Rückgriff nehmen. § 60 Abs. 5 EG
-KESR3 gilt sinngemäss.
+gestützt auf § 35 a Abs. 2 des Einführungsgesetzes zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (EG KESR)[^3],
 
-1
+beschliesst:
 
-OS 68, 88; Begründung ABl 2013-01-25.
-Inkrafttreten: 1. Januar 2013.
-3 LS 232.3.
-2
+###### § 1 Stundenpauschale
 
-1. 4. 13 - 80
+Die Stundenpauschale gemäss § 35 Abs. 2 EG KESR beträgt Fr. 250.
 
-1
+###### § 2 Zuschläge
+
+<sup>1</sup> Für Einsätze zwischen 20.00 und 06.00 Uhr sowie an Samstagen, Sonntagen und Feiertagen erhöht sich die Stundenpauschale um 20%.
+
+<sup>2</sup> Feiertage sind: Neujahrstag, Berchtoldstag, Karfreitag, Ostermontag, 1. Mai, Auffahrtstag, Pfingstmontag, 1. August, Weihnachtstag und Stephanstag.
+
+[^1]: OS 72, 17; Begründung siehe ABl 2016-12-02.
+[^2]: Inkrafttreten: 1. März 2017.
+[^3]: LS 232.3.
