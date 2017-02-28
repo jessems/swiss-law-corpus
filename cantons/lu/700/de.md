@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "700"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/61175/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/61177/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11565"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 700
 Einführungsgesetz
 zum Bundesgesetz über den Umweltschutz
 (EGUSG)
-vom 30. März 1998 (Stand 1. Juni 2015)
+vom 30. März 1998 (Stand 1. März 2017)
 
 Der Grosse Rat des Kantons Luzern,
 gestützt auf die Artikel 36 und 65 Absatz 1 des Bundesgesetzes über den Umweltschutz
@@ -538,9 +538,7 @@ Stand der Technik entspricht und wenn
 a.
 die Verursacherinnen oder die Verursacher nach Bundesrecht keine Kosten der
 Untersuchung und Sanierung übernehmen müssen oder
-b.
-die Verursacherinnen oder die Verursacher nicht ermittelt werden können oder
-zahlungsunfähig sind oder
+b. * …
 1
 
 10
@@ -553,6 +551,22 @@ eine Deponie oder ein Standort zu sanieren ist, wo zu einem wesentlichen Teil
 Siedlungsabfälle abgelagert worden sind.
 2
 Der Regierungsrat regelt das Verfahren und die Höhe der Beiträge sowie die anrechenbaren Sanierungskosten.
+
+§ 32a *
+
+Ausfallkosten
+Können die Verursacherinnen und Verursacher nicht ermittelt werden oder sind sie zahlungsunfähig, tragen die Gemeinden deren Anteil an den anrechenbaren Sanierungskosten (Ausfallkosten).
+1
+
+2
+
+Für die Finanzierung der Ausfallkosten sowie der Kosten, welche die Gemeinden als
+Verursacherinnen zu tragen haben, erheben die Gemeinden eine Sonderabgabe pro steuerpflichtige Person (natürliche und juristische Personen). Die Höhe der Sonderabgabe
+richtet sich nach den Ausfallkosten im ganzen Kanton. Die Erhebung der Sonderabgabe
+wird auf fünf Jahre befristet.
+3
+
+Der Regierungsrat regelt das Nähere in der Verordnung.
 
 6 Bodenschutz
 § 33
@@ -582,6 +596,10 @@ Er kann den Vollzug einzelner Massnahmen den Gemeinden übertragen.
 
 Der Regierungsrat regelt den Vollzug im Bereich der umweltgefährdenden Stoffe.
 
+Nr. 700
+
+11
+
 2
 
 Er regelt die notwendige Organisation und den Vollzug im Bereich der umweltgefährdenden Organismen. Er kann eine beratende Kommission einsetzen.
@@ -593,10 +611,6 @@ Allgemeine Bestimmungen
 Der Regierungsrat regelt das Verfahren bei der Ergreifung von Massnahmen, die für
 den Schutz der Menschen und der Umwelt vor schweren Schädigungen durch ausserordentliche Ereignisse notwendig sind, soweit dieses nicht durch Bundesrecht geordnet ist.
 1
-
-Nr. 700
-
-11
 
 2
 
@@ -610,8 +624,7 @@ Er regelt in der Verordnung die notwendige Koordination und bezeichnet die Melde
 
 Aufgaben
 Die Ölwehr ergreift bei Gefährdung oder Schädigung der Umwelt durch Mineralöl
-oder Treibstoffe in Zusammenarbeit mit der Polizei und der zuständigen kantonalen
-Behörde die nötigen Massnahmen.
+oder Treibstoffe in Zusammenarbeit mit der Polizei und der zuständigen kantonalen Behörde die nötigen Massnahmen.
 1
 
 2
@@ -646,6 +659,10 @@ Die Verursacherin oder der Verursacher trägt die Kosten des Öl-, Chemie- oder 
 Aufwendungen festgelegt wird.
 1
 
+12
+
+Nr. 700
+
 2
 
 Kann die Verursacherin oder der Verursacher nicht ermittelt werden oder ist sie oder er
@@ -654,10 +671,6 @@ zahlungsunfähig, tragen die Gemeinden ihre Kosten und der Kanton seine Kosten, 
 
 Die Kosten von Öl-, Chemie- oder Strahlenwehreinsätzen auf National- und Kantonsstrassen werden, wenn die Verursacherin oder der Verursacher nicht ermittelt werden
 kann oder zahlungsunfähig ist, der Strassenrechnung des Kantons belastet.
-
-12
-
-Nr. 700
 
 9 Lenkungsabgaben
 § 40
@@ -698,6 +711,10 @@ Umweltverträglichkeitsprüfung
 Der Regierungsrat regelt das Verfahren der Umweltverträglichkeitsprüfung und bestimmt die zuständige Prüfbehörde, soweit dies das Bundesrecht zulässt.
 1
 
+Nr. 700
+
+13
+
 2
 
 Sofern nicht ausdrücklich etwas anderes geregelt ist, gilt die Einsprachebefugnis nach
@@ -712,24 +729,25 @@ Der Regierungsrat regelt die öffentliche Auflage und die Fristen des Verfahrens
 Im Rahmen des Verfahrens wird auch die Übereinstimmung mit dem kantonalen und
 dem kommunalen Umweltrecht überprüft.
 
-7
-8
-
-SRL Nr. 735
-Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
-2013 (G 2012 189), wurde in den §§ 43 und 48 die Bezeichnung «Verwaltungsgericht» durch
-«Kantonsgericht» ersetzt.
-
-Nr. 700
-
-13
-
 § 44
 
 Gebühren
 Der Kanton und die Gemeinden beziehen Gebühren für Bewilligungen, Kontrollen und
 besondere Dienstleistungen nach dem Umweltrecht. Die Ansätze sind in einer Gebührenordnung festzulegen.
 1
+
+§ 44a *
+
+Abgabe für Deponien und Materialentnahmestellen
+Für die Ablagerung von Abfällen auf Deponien entrichten die Inhaberinnen und Inhaber einer Deponie dem Kanton eine Abgabe von maximal 1 Franken pro Tonne Material.
+Für die Ablagerung von unverschmutztem Aushub- und Ausbruchmaterial entrichten die
+Inhaberinnen und Inhaber einer Deponie oder einer Materialentnahmestelle dem Kanton
+eine Abgabe von maximal 50 Rappen pro Tonne Material.
+1
+
+2
+
+Der Regierungsrat regelt das Nähere, insbesondere die Höhe der Abgaben, in der Verordnung und berücksichtigt dabei die Marktgegebenheiten für das Ablagern von Abfällen sowie von unverschmutztem Aushub- und Ausbruchmaterial.
 
 § 45 *
 
@@ -744,6 +762,21 @@ Sicherstellung
 Zur Sicherstellung der Erfüllung der an eine Bewilligung geknüpften Bedingungen und
 Auflagen kann die Bewilligungsbehörde eine angemessene Kaution (z.B. Abschluss einer Versicherung, Bankgarantie) verlangen.
 1
+
+7
+8
+
+9
+
+SRL Nr. 735
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
+2013 (G 2012 189), wurde in den §§ 43 und 48 die Bezeichnung «Verwaltungsgericht» durch
+«Kantonsgericht» ersetzt.
+SR 210
+
+14
+
+Nr. 700
 
 2
 
@@ -772,15 +805,7 @@ Versuch und Gehilfenschaft sind strafbar.
 Bei Widerhandlungen, die im Geschäftsbetrieb einer juristischen Person oder einer Personengesellschaft begangen werden, sind die handelnden Organe oder Gesellschafterinnen und Gesellschafter zu bestrafen.
 4
 
-9
-
 Vorbehalten bleiben die Strafbestimmungen des Bundes.
-
-SR 210
-
-14
-
-Nr. 700
 
 § 48
 
@@ -801,6 +826,16 @@ Anpassungen
 Die Gemeinden erlassen innert drei Jahren nach Inkrafttreten dieses Gesetzes ein Reglement über die Abfallentsorgung, das dem neuen Recht entspricht.
 1
 
+10
+11
+
+SRL Nr. 40
+SRL Nr. 40
+
+Nr. 700
+
+15
+
 § 50
 
 Aufhebung bisherigen Rechts
@@ -820,23 +855,19 @@ Der Regierungsrat bestimmt das Inkrafttreten 13.
 
 Das Gesetz unterliegt dem fakultativen Referendum 14.
 
-10
-11
 12
 13
 
 14
 
-SRL Nr. 40
-SRL Nr. 40
 G 1989 197 (SRL Nr. 700a)
 Der Regierungsrat setzte das Gesetz am 7. Dezember 1998 auf den 1. Januar 1999 in Kraft
 (K 1998 3064). Vom Bund genehmigt am 12. November 1998.
 Die Referendumsfrist lief am 3. Juni 1998 unbenützt ab (K 1998 1410).
 
-Nr. 700
+16
 
-15
+Nr. 700
 
 Änderungstabelle - nach Paragraf
 Element
@@ -846,6 +877,9 @@ Erlass
 § 19
 § 20 Abs. 1
 § 20 Abs. 3
+§ 32 Abs. 1, b.
+§ 32a
+§ 44a
 § 45
 § 46 Abs. 2
 § 47 Abs. 1
@@ -857,6 +891,9 @@ Beschlussdatum
 10.09.2007
 10.09.2007
 10.09.2007
+12.12.2016
+12.12.2016
+12.12.2016
 03.11.2014
 20.11.2000
 11.09.2006
@@ -868,6 +905,9 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.03.2017
+01.03.2017
+01.03.2017
 01.06.2015
 01.01.2002
 01.01.2007
@@ -878,6 +918,9 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+aufgehoben
+eingefügt
 eingefügt
 geändert
 geändert
@@ -890,13 +933,16 @@ G 2007 108
 G 2007 342
 G 2007 342
 G 2007 342
+G 2017-018
+G 2017-018
+G 2017-033
 G 2015 1
 G 2001 1
 G 2006 277
 
-16
-
 Nr. 700
+
+17
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -909,6 +955,9 @@ Beschlussdatum
 10.09.2007
 10.09.2007
 03.11.2014
+12.12.2016
+12.12.2016
+12.12.2016
 
 Inkrafttreten
 01.01.1999
@@ -920,6 +969,9 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.06.2015
+01.03.2017
+01.03.2017
+01.03.2017
 
 Element
 Erlass
@@ -931,6 +983,9 @@ Erlass
 § 20 Abs. 1
 § 20 Abs. 3
 § 45
+§ 32 Abs. 1, b.
+§ 32a
+§ 44a
 
 Änderung
 Erstfassung
@@ -942,6 +997,9 @@ geändert
 geändert
 eingefügt
 geändert
+aufgehoben
+eingefügt
+eingefügt
 
 Fundstelle G
 K 1998 894 | G 1998 521
@@ -953,3 +1011,6 @@ G 2007 342
 G 2007 342
 G 2007 342
 G 2015 1
+G 2017-018
+G 2017-018
+G 2017-033
