@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736"
 title: "Planungs- und Bauverordnung"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/60124/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/60128/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11374"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 736
 Planungs- und Bauverordnung
 (PBV)
-vom 29. Oktober 2013 (Stand 1. August 2016)
+vom 29. Oktober 2013 (Stand 1. März 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 52 Absatz 3 des Rohrleitungsgesetzes vom 4. Oktober 1963 1, Artikel
@@ -119,7 +119,7 @@ durch die Zuweisung von Hauptnutzflächen gemäss Schweizer Norm SN 504 421
 
 Landwirtschaftszone
 Die Gemeinden haben bei der Festlegung der speziellen Landwirtschaftszonen nach
-§ 4 Absatz 3 des Planungs- und Baugesetzes vom 7. März 19894 (PBG) auf die in den
+§ 54 Absatz 3 des Planungs- und Baugesetzes vom 7. März 19894 (PBG) auf die in den
 Artikeln 1 und 3 des Bundesgesetzes über die Raumplanung vom 22. Juni 1979 5 genannten Planungsziele und -grundsätze zu achten und den verschiedenen, in Artikel 16
 dieses Gesetzes umschriebenen Funktionen der Landwirtschaftszone Rechnung zu tragen.
 1
@@ -1332,9 +1332,9 @@ sind organisatorische Massnahmen vorzusehen.
 § 64
 
 Einsprachen
-Bei einer Kostenpflicht nach § 212 Absatz 2 PBG betragen die Spruchgebühren im erstinstanzlichen Baubewilligungs- und Gestaltungsplanverfahren in der Regel höchstens
-2000 Franken pro Einsprache. Sie können auf maximal 5000 Franken erhöht werden,
-wenn ausserordentliche Umstände, namentlich komplexe Bauvorhaben oder einen besonders hohen Aufwand verursachende Einsprachen, dies rechtfertigen.
+Bei einer Kostenpflicht nach § 212 Absatz 2 PBG betragen die Spruchgebühren im
+erstinstanzlichen Baubewilligungs- und Gestaltungsplanverfahren in der Regel höchstens 2000 Franken pro Einsprache. Sie können auf maximal 5000 Franken erhöht werden, wenn ausserordentliche Umstände, namentlich komplexe Bauvorhaben oder einen
+besonders hohen Aufwand verursachende Einsprachen, dies rechtfertigen.
 1
 
 2
@@ -1358,11 +1358,16 @@ Die kantonalen Behörden erheben für Vorabklärungen, Stellungnahmen und Auskü
 in Bau- und Planungssachen Gebühren gemäss § 2 des Gebührentarifs und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 198228.
 1
 
+1bis
+
+Für Vorprüfungen von Richtplänen, Bau- und Zonenordnungen sowie Bebauungsplänen wird eine Gebühr von 1000 bis 5000 Franken erhoben. Innerhalb des Gebührenrahmens bemessen sich die Gebühren nach dem Zeitaufwand. Bei besonders aufwendigen
+Vorprüfungen kann die Gebühr bis zum Anderthalbfachen des Maximalansatzes erhöht
+werden. Bei besonders geringem Zeitaufwand wird die Gebühr reduziert. *
 2
 
-Für die weiteren, nicht durch Entscheid abzuschliessenden Aufgaben im Bereich der
-Verfahrenskoordination und des Projektmanagements erheben die kantonalen Behörden
-Gebühren nach Zeitaufwand. Diese betragen pro Stunde 50 bis 250 Franken.
+Für Vorprüfungen von Änderungen der Bau- und Zonenordnungen sowie von Bebauungsplänen, die der Realisierung bestimmter, vorwiegend im privaten Interesse liegender Vorhaben dienen, und für weitere, nicht durch Entscheid abzuschliessende Aufgaben
+im Bereich der Verfahrenskoordination und des Projektmanagements erheben die kantonalen Behörden Gebühren nach Zeitaufwand. Diese betragen pro Stunde 55 bis 275
+Franken. *
 
 7 Schlussbestimmungen
 § 66
@@ -1381,14 +1386,6 @@ a.
 Umweltschutzverordnung vom 15. Dezember 199831,
 b.
 Verordnung zum Schutze des Mauensees und seiner Ufer vom 28. Mai 1962 32,
-c.
-Verordnung über Grundeigentümer-Beiträge an öffentliche Werke (Perimeterverordnung) vom 16. Oktober 196933,
-d.
-Strassenverordnung vom 19. Januar 199634,
-e.
-Reglement über die Wasserversorgung in St. Urban vom 15. Juni 201235,
-f.
-Energieverordnung vom 11. Dezember 199036,
 1
 
 27
@@ -1398,10 +1395,6 @@ Energieverordnung vom 11. Dezember 199036,
 
 31
 32
-33
-34
-35
-36
 
 SRL Nr. 40
 SRL Nr. 681
@@ -1412,18 +1405,23 @@ veröffentlicht wurde (G 2013 554). Bei der vorliegenden Ausgabe wird auf die Wi
 Anhangs mit den Erlassänderungen verzichtet.
 SRL Nr. 701
 SRL Nr. 711b
-SRL Nr. 732
-SRL Nr. 756
-SRL Nr. 771a
-SRL Nr. 774
 
 26
 
 Nr. 736
 
-g.
+c.
 
+Verordnung über Grundeigentümer-Beiträge an öffentliche Werke (Perimeterverordnung) vom 16. Oktober 196933,
+Strassenverordnung vom 19. Januar 199634,
+Reglement über die Wasserversorgung in St. Urban vom 15. Juni 201235,
+Energieverordnung vom 11. Dezember 199036,
 Verordnung zum Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht (Gastgewerbeverordnung) vom 30. Januar 1998 37.
+
+d.
+e.
+f.
+g.
 
 § 68
 
@@ -1449,6 +1447,26 @@ Die Verordnung tritt mit Ausnahme der in Absatz 2 angeführten Paragrafen am 1. 
 Die §§ 11–18 sowie 34–36 werden mit separatem Beschluss gemeindeweise in Kraft
 gesetzt.38
 
+33
+34
+35
+36
+37
+38
+
+SRL Nr. 732
+SRL Nr. 756
+SRL Nr. 771a
+SRL Nr. 774
+SRL Nr. 981
+Die Gemeinden, in denen diese Bestimmungen in Kraft sind, sind mit dem Zeitpunkt des jeweiligen
+Inkrafttretens im Beschluss SRL Nr. 736a aufgeführt. Der Regierungsrat erlässt den Beschluss mit der
+Bezeichnung der ersten Gemeinde, in der die neuen Bestimmungen gelten.
+
+Nr. 736
+
+27
+
 Anhang 1: Weiter geltende Bestimmungen der
 aufgehobenen Planungs- und Bauverordnung
 gemäss § 6839
@@ -1459,23 +1477,6 @@ Berechnung
 Die Ausnützungsziffer wird wie folgt berechnet:
 
 Ausnützungsziffer = anrechenbare Geschossflächen / anrechenbare Grundstücksfläche
-37
-38
-
-39
-
-SRL Nr. 981
-Die Gemeinden, in denen diese Bestimmungen in Kraft sind, sind mit dem Zeitpunkt des jeweiligen
-Inkrafttretens im Beschluss SRL Nr. 736a aufgeführt. Der Regierungsrat erlässt den Beschluss mit der
-Bezeichnung der ersten Gemeinde, in der die neuen Bestimmungen gelten.
-Der Kanton Luzern trat auf den 1. Januar 2014 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) vom 22. September 2005 [SRL Nr. 737 (G 2013 481)] bei und passte
-auf dieses Datum hin das Planungs- und Baugesetz (PBG) (K 2013 1885 und G 2013 490) und mittels Neuerlass die Planungs- und Bauverordnung (PBV) (G 2013 523) an diese Vereinbarung an. Gemäss § 68 PBV vom 29. Oktober 2013 gelten für die Gemeinden die folgenden älteren Bestimmungen der PBV, Stand 1. Oktober 2011, bis zu ihrer gemeindeweisen Aufhebung beziehungsweise der
-gemeindeweisen Inkraftsetzung von neuen Bestimmungen durch den Regierungsrat (vgl. SRL Nr.
-736a) weiter.
-
-Nr. 736
-
-27
 
 § A1-9
 
@@ -1505,7 +1506,21 @@ Untergeschosse der durch eine Staffelung versetzten, mindestens zweigeschossigen
 c.
 Brennstofflager- und Heizräume sowie Wärmespeicher in Untergeschossen, die
 gemäss § 138 Absatz 1 PBG nicht zu den Vollgeschossen zählen,
+1
+
+39
+
+Der Kanton Luzern trat auf den 1. Januar 2014 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) vom 22. September 2005 [SRL Nr. 737 (G 2013 481)] bei und passte
+auf dieses Datum hin das Planungs- und Baugesetz (PBG) (K 2013 1885 und G 2013 490) und mittels Neuerlass die Planungs- und Bauverordnung (PBV) (G 2013 523) an diese Vereinbarung an. Gemäss § 68 PBV vom 29. Oktober 2013 gelten für die Gemeinden die folgenden älteren Bestimmungen der PBV, Stand 1. Oktober 2011, bis zu ihrer gemeindeweisen Aufhebung beziehungsweise der
+gemeindeweisen Inkraftsetzung von neuen Bestimmungen durch den Regierungsrat (vgl. SRL
+Nr. 736a) weiter.
+
+28
+
+Nr. 736
+
 d.
+
 verglasten Balkone, Veranden und Wintergärten bis zu 15 Prozent der anrechenbaren Geschossflächen der zugehörigen Wohnung; sie dürfen keine heiztechnischen
 Einrichtungen haben und müssen gegenüber den anrechenbaren Räumen abgeschlossen sein,
 e.
@@ -1519,7 +1534,6 @@ Dachgeschosse, soweit ihre lichte Raumhöhe weniger als 1,5 m beträgt.
 2
 Ist ein Gebäude Minergie-zertifiziert oder werden mindestens 75 Prozent des Wärmebedarfs für Heizungen und Warmwasser mit erneuerbaren Energien gedeckt, werden 5
 Prozent der anrechenbaren Geschossflächen nicht angerechnet.
-1
 
 § A1-11
 
@@ -1534,17 +1548,11 @@ Umbauten,
 2.
 5 m² pro Geschoss für den Lift bei Erweiterungen und neubauähnlichen
 Umbauten,
-1
-
-28
-
-Nr. 736
-
 b.
-
 bei grösseren industriellen und gewerblichen Bauten und Anlagen
 1.
 1,5 m² für das WC bei Erweiterungen und neubauähnlichen Umbauten,
+c.
 bei Mehrfamilienhäusern
 1.
 5 m² pro Geschoss für den Lift bei Erweiterungen und neubauähnlichen
@@ -1554,8 +1562,7 @@ Umbauten und bei Neubauten, die bis zu drei Geschosse aufweisen,
 aufweisen,
 3.
 1 m² pro Wohnung für das Badezimmer oder das WC bei Neubauten, Erweiterungen und neubauähnlichen Umbauten.
-
-c.
+1
 
 § A1-12
 
@@ -1565,14 +1572,21 @@ a.
 bestehende oder in einem genehmigten Bebauungsplan, Gestaltungsplan,
 Landumlegungsplan, Strassenplan, Baulinienplan oder Strassenprojekt vorgesehene Fahrbahn- und Trottoirflächen,
 b.
-Flächen, die gestützt auf einen genehmigten Zonenplan, Bebauungsplan, Gestal-tungsplan, Landumlegungsplan, Strassenplan, Baulinienplan oder ein genehmigtes Strassen- oder Wasserbauprojekt zu öffentlichen Zwecken abgetreten werden müssen,
+Flächen, die gestützt auf einen genehmigten Zonenplan, Bebauungsplan, Gestaltungsplan, Landumlegungsplan, Strassenplan, Baulinienplan oder ein genehmigtes
+Strassen- oder Wasserbauprojekt zu öffentlichen Zwecken abgetreten werden
+müssen,
 c.
 Wälder und Gewässer.
-2
-Die für die Erschliessung notwendigen Zu- und Wegfahrten, die Wohnstrassen, die
-Fusswege und die offenen Pflichtabstellflächen für Fahrzeuge werden angerechnet.
 1
 
+Nr. 736
+
+29
+
+2
+
+Die für die Erschliessung notwendigen Zu- und Wegfahrten, die Wohnstrassen, die
+Fusswege und die offenen Pflichtabstellflächen für Fahrzeuge werden angerechnet.
 3
 
 Soweit die in Absatz 1a und b erwähnten Flächen 10 Prozent der vermessenen Grundstücksfläche (ohne Wälder und Gewässer und ohne die Flächen gemäss Absatz 2) nicht
@@ -1601,10 +1615,6 @@ anderes Baugrundstück übertragen werden, wenn die beiden Grundstücke benachba
 sind, in der gleichen Bauzone liegen und der Zonencharakter gewahrt bleibt.
 1
 
-Nr. 736
-
-29
-
 2
 
 Im Bereich der Grundstücksgrenze liegende Privatstrassen und Wege sowie kleinere
@@ -1631,6 +1641,10 @@ Ein- und Zweizimmerwohnungen und von insgesamt mindestens 7 m² für Mieterinnen
 und Mieter grösserer Wohnungen aufzuweisen.
 1
 
+30
+
+Nr. 736
+
 § A1-16
 
 Bestehende anrechenbare Geschossflächen
@@ -1655,14 +1669,6 @@ das gewachsene, tiefer gelegte oder aufgeschüttete Terrain nicht oder um wenige
 m überragen, sind bei der überbaubaren Grundfläche so weit mitzuberücksichtigen, wie
 sie natürlich belichtete Wohn- und Arbeitsräume enthalten.
 1
-
-40
-
-G 1995 540
-
-30
-
-Nr. 736
 
 2
 
@@ -1696,6 +1702,13 @@ Für das Verbot der mehrfachen Berücksichtigung der gleichen Grundstücksfläch
 
 Für die Übertragung des Rechts auf die nicht beanspruchte überbaubare Grundfläche
 eines Grundstücks auf ein anderes Baugrundstück gilt sinngemäss § 14.
+40
+
+G 1995 540
+
+Nr. 736
+
+31
 
 § A1-23
 1
@@ -1726,10 +1739,6 @@ Berechnung
 Der Versiegelungsanteil wird wie folgt berechnet:
 
 Versiegelungsanteil = versiegelte Flächen / ganze Grundstücksfläche
-
-Nr. 736
-
-31
 
 § A1-26
 
@@ -1767,6 +1776,8 @@ Erlass
 § 14a
 § 54 Abs. 2, l.
 § 54 Abs. 2, m.
+§ 65 Abs. 1bis
+§ 65 Abs. 2
 § 68 Abs. 2
 
 Beschlussdatum
@@ -1782,6 +1793,8 @@ Beschlussdatum
 28.06.2016
 24.11.2015
 24.11.2015
+17.02.2017
+17.02.2017
 28.06.2016
 
 Inkrafttreten
@@ -1797,6 +1810,8 @@ Inkrafttreten
 01.08.2016
 01.01.2016
 01.01.2016
+01.03.2017
+01.03.2017
 01.08.2016
 
 Änderung
@@ -1813,6 +1828,8 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
 
 Fundstelle G
 G 2013 523
@@ -1827,6 +1844,8 @@ G 2016 120
 G 2016 120
 G 2015 346
 G 2015 346
+G 2017-044
+G 2017-044
 G 2016 120
 
 Nr. 736
@@ -1848,6 +1867,8 @@ Beschlussdatum
 28.06.2016
 28.06.2016
 28.06.2016
+17.02.2017
+17.02.2017
 
 Inkrafttreten
 01.01.2014
@@ -1863,6 +1884,8 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+01.03.2017
+01.03.2017
 
 Element
 Erlass
@@ -1878,6 +1901,8 @@ Erlass
 § 13a
 § 14a
 § 68 Abs. 2
+§ 65 Abs. 1bis
+§ 65 Abs. 2
 
 Änderung
 Erstfassung
@@ -1893,6 +1918,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+geändert
 
 Fundstelle G
 G 2013 523
@@ -1908,3 +1935,5 @@ G 2016 120
 G 2016 120
 G 2016 120
 G 2016 120
+G 2017-044
+G 2017-044
