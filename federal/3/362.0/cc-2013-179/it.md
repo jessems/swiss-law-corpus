@@ -4,8 +4,8 @@ sr: "362.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/179"
 title: "Ordinanza dell' 8 marzo 2013 sulla parte nazionale del Sistema d'informazione di Schengen (N-SIS) e sull'ufficio SIRENE (Ordinanza N-SIS)"
 lang: "it"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/179/20160901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-179-20160901-it-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/179/20170301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-179-20170301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di Schengen (N-SIS) e sull’ufficio SIRENE
 362.0
 
 (Ordinanza N-SIS)
-dell’8 marzo 2013 (Stato 1° settembre 2016)
+dell’8 marzo 2013 (Stato 1° marzo 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 355e del Codice penale1;
@@ -207,21 +207,23 @@ in relazione con le segnalazioni e con lo scambio di informazioni supplementari.
 
 sistema racchiude le informazioni supplementari scambiate nonché le altre
 comunicazioni che sono in relazione con una segnalazione, in particolare le comunicazioni telefoniche, via e-mail, per posta o via fax in entrata e in uscita presso
-l’ufficio SIRENE.
-
-3 I dati trattati nel sistema possono essere resi accessibili in base alle segnalazioni,
-alle persone e agli oggetti. I dati possono essere collegati con N-SIS, RIPOL e
-SIMIC.
-4 Fedpol emana un regolamento sul trattamento dei dati nel sistema.
+l’ufficio SIRENE. Nel sistema possono essere memorizzati i dati consultabili nel
+casellario giudiziale informatizzato (VOSTRA) (art. 21 cpv. 5 dell’ordinanza
+VOSTRA del 29 settembre 20067).8
 
 4
 5
 6
+7
+8
 
 RS 142.51
 Introdotta dal n. 2 dell’all. all’O del 2 set. 2015, in vigore dal 1° ott. 2015
 (RU 2015 3035).
 RS 142.20
+RS 331
+Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione
+giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 
 3
 
@@ -229,11 +231,15 @@ RS 142.20
 
 Coordinamento e prestazioni di servizio della polizia
 
+3 I dati trattati nel sistema possono essere resi accessibili in base alle segnalazioni,
+alle persone e agli oggetti. I dati possono essere collegati con N-SIS, RIPOL e
+SIMIC.
+4 Fedpol emana un regolamento sul trattamento dei dati nel sistema.
 5 L’estensione
 
 dei diritti d’accesso e di trattamento dei collaboratori di fedpol,
 dell’Ufficio federale di giustizia (UFG) e della Segreteria di Stato della migrazione
-(SEM)7 per quanto riguarda i dati del sistema di gestione delle pratiche e degli atti
+(SEM)9 per quanto riguarda i dati del sistema di gestione delle pratiche e degli atti
 dell’ufficio SIRENE è disciplinata nell’allegato 2.
 
 Capitolo 3: Diritti delle autorità in N-SIS
@@ -250,8 +256,10 @@ le autorità di cui all’articolo 16 capoverso 4 lettere a–j LSIP;
 b.
 
 le autorità cantonali di giustizia, le autorità preposte alle successioni ereditarie e le autorità tutorie, per quanto svolgano compiti ai sensi dell’articolo 16
-capoverso 2 lettere c e d LSIP.
+capoverso 2 lettere c e d LSIP;
 
+c.10 le autorità competenti per l’esecuzione dell’espulsione nella misura in cui
+svolgono i compiti di cui all’articolo 16 capoverso 2 lettera b LSIP.
 Art. 7
 
 Autorità con diritto di accesso
@@ -262,29 +270,26 @@ seguenti sono autorizzate ad accedere ai dati SIS per mezzo di una procedura di
 richiamo:
 a.
 
-7
-
-8
 9
+
+10
+11
+12
 
 4
 
 presso fedpol:
-1.8 il Servizio giuridico: per pronunciare misure di allontanamento e di respingimento finalizzate alla salvaguardia della sicurezza interna ed
+1.11 il Servizio giuridico: per pronunciare misure di allontanamento e di respingimento finalizzate alla salvaguardia della sicurezza interna ed
 esterna della Svizzera conformemente agli articoli 67 capoverso 4 e 68
-capoverso 3 LStr9,
+capoverso 3 LStr12,
 2. i servizi responsabili del sistema di ricerca RIPOL: per controllare e
 diffondere le segnalazioni di persone e oggetti,
 3. i servizi responsabili della corrispondenza con Interpol, la Centrale operativa e l’ufficio SIRENE: per svolgere i loro compiti nel settore dello
-scambio intercantonale e internazionale delle informazioni di polizia e
-per controllare e diffondere le segnalazioni di persone,
-4. la Polizia giudiziaria federale,
-5. la sezione Documenti d’identità e ricerche di persone disperse: per individuare il luogo di dimora delle persone e per trattare le segnalazioni
-di documenti d’identità rubati, altrimenti sottratti o invalidati,
-6. il servizio responsabile della gestione del sistema automatico d’identificazione delle impronte digitali (AFIS): per trattare i dati segnaletici,
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1°
-gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto
+dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
+Introdotta dal n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in
+vigore dal 1° mar. 2017 (RU 2017 563).
 Nuovo testo giusta il n. 2 dell’all. all’O del 2 set. 2015, in vigore dal 1° ott. 2015
 (RU 2015 3035).
 RS 142.20
@@ -293,8 +298,17 @@ RS 142.20
 
 O N-SIS
 
+4.
+5.
+6.
 7.
 
+scambio intercantonale e internazionale delle informazioni di polizia e
+per controllare e diffondere le segnalazioni di persone,
+la Polizia giudiziaria federale,
+la sezione Documenti d’identità e ricerche di persone disperse: per individuare il luogo di dimora delle persone e per trattare le segnalazioni
+di documenti d’identità rubati, altrimenti sottratti o invalidati,
+il servizio responsabile della gestione del sistema automatico d’identificazione delle impronte digitali (AFIS): per trattare i dati segnaletici,
 l’Ufficio di comunicazione in materia di riciclaggio di denaro;
 
 b.
@@ -307,15 +321,13 @@ c.
 nell’UFG:
 1. la divisione Assistenza giudiziaria internazionale: in relazione con le
 procedure di assistenza giudiziaria internazionale ai sensi della legge
-del 20 marzo 198110 sull’assistenza in materia penale,
+del 20 marzo 198113 sull’assistenza in materia penale,
 2. l’Autorità centrale in materia di rapimento internazionale dei minori: in
 relazione ai suoi compiti ai sensi della Convenzione del 25 ottobre
-198011 sugli aspetti civili del rapimento internazionale dei minori;
+198014 sugli aspetti civili del rapimento internazionale dei minori;
 
-d.
-
-le autorità cantonali di polizia e di perseguimento penale;
-
+d.15 le autorità cantonali di giustizia e polizia, nonché le autorità competenti per
+l’esecuzione dell’espulsione giudiziaria;
 e.
 
 nell’Amministrazione federale delle dogane:
@@ -327,33 +339,22 @@ persone e delle merci,
 – tutti gli altri uffici doganali: per sorvegliare e controllare il traffico
 delle merci;
 
-f.12 l’ambito direzionale Immigrazione e integrazione della SEM:
-1. per controllare le domande di visto, per rilasciare titoli di soggiorno, per
-ordinare e verificare i divieti d’entrata nei confronti di cittadini di Stati
-terzi, per controllare e diffondere nel SIS le segnalazioni ai fini della
-non ammissione,
-2. per confrontare sistematicamente i dati del sistema API con quelli del
-SIS allo scopo di migliorare il controllo alla frontiera e di lottare efficacemente contro l’entrata illegale nello spazio Schengen e l’attraversamento illegale delle zone di transito internazionali degli aeroporti;
-
-10
-11
-12
-13
-
-g.
-
-le rappresentanze svizzere all’estero: per controllare le domande di visto;
-
-h.
-
-le unità del Servizio delle attività informative della Confederazione competenti per l’esecuzione della legge federale del 21 marzo 199713 sulle misure
-per la salvaguardia della sicurezza interna (LMSI): per individuare il luogo
+f.16 l’ambito direzionale Immigrazione e integrazione della SEM:
+1.17 per controllare le domande di visto, per rilasciare titoli di soggiorno, per
+ordinare e verificare le non ammissioni e i divieti di soggiorno nei con13
+14
+15
+16
+17
 
 RS 351.1
 RS 0.211.230.02
+Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione
+giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 Nuovo testo giusta il n. 2 dell’all. all’O del 2 set. 2015, in vigore dal 1° ott. 2015
 (RU 2015 3035).
-RS 120
+Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione
+giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 
 5
 
@@ -361,15 +362,27 @@ RS 120
 
 Coordinamento e prestazioni di servizio della polizia
 
+2.
+
+fronti di cittadini di Stati terzi nonché per controllare e diffondere nel
+SIS tali segnalazioni,
+per confrontare sistematicamente i dati del sistema API con quelli del
+SIS allo scopo di migliorare il controllo alla frontiera e di lottare efficacemente contro l’entrata illegale nello spazio Schengen e l’attraversamento illegale delle zone di transito internazionali degli aeroporti;
+
+g.
+
+le rappresentanze svizzere all’estero: per controllare le domande di visto;
+
+h.
+
+le unità del Servizio delle attività informative della Confederazione competenti per l’esecuzione della legge federale del 21 marzo 199718 sulle misure
+per la salvaguardia della sicurezza interna (LMSI): per individuare il luogo
 di dimora delle persone e localizzare i veicoli in virtù dei compiti conferitigli
 dalla LMSI;
-i.
 
-le autorità cantonali di migrazione: per controllare le domande di visto, per
-rilasciare titoli di soggiorno, per ordinare e verificare i divieti d’entrata nei
-confronti di cittadini di Stati terzi nonché per controllare e diffondere nel
-SIS le segnalazioni ai fini della non ammissione;
-
+i.19 le autorità cantonali della migrazione: per controllare le domande di visto,
+per rilasciare titoli di soggiorno nonché per verificare le non ammissioni e i
+divieti di soggiorno nei confronti di cittadini di Stati terzi nel SIS;
 j.
 
 gli uffici della circolazione stradale: per verificare se i veicoli loro presentati
@@ -388,7 +401,7 @@ Organizzazione
 
 1 Fedpol dirige l’ufficio SIRENE svizzero. È autorizzato a emanare istruzioni orga-
 
-nizzative e tecniche che precisano i compiti dell’ufficio SIRENE.14
+nizzative e tecniche che precisano i compiti dell’ufficio SIRENE.20
 2 L’ufficio SIRENE è l’interlocutore e il servizio di collegamento per:
 
 a.
@@ -402,16 +415,27 @@ cooperazione nell’ambito del SIS.
 
 3 L’ufficio SIRENE assicura un servizio permanente 24 ore su 24.
 
+18
+19
+20
+
+6
+
+RS 120
+Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione
+giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+Nuovo testo giusta il n. I dell’O del 17 ago. 2016, in vigore dal 1° set. 2016
+(RU 2016 2945).
+
+362.0
+
+O N-SIS
+
 Art. 9
 
 Compiti
 
 L’ufficio SIRENE esegue i compiti seguenti:
-
-14
-
-6
-
 a.
 
 nell’ambito di una segnalazione, si occupa della procedura di consultazione
@@ -430,15 +454,8 @@ d.
 
 verifica le segnalazioni in uscita compresi i dati complementari, nonché le
 informazioni supplementari controllandone l’ammissibilità formale, l’esattezza, la completezza e l’attualità; sono eccettuate le segnalazioni della SEM
-
-Nuovo testo giusta il n. I dell’O del 17 ago. 2016, in vigore dal 1° set. 2016
-(RU 2016 2945).
-
-362.0
-
-O N-SIS
-
 ai fini della non ammissione e del divieto di soggiorno nei confronti di cittadini di Stati terzi;
+
 e.
 
 ordina, su incarico dell’UFG, di aggiungere un indicatore di validità alle segnalazioni in entrata per l’arresto ai fini dell’estradizione;
@@ -489,6 +506,12 @@ Condizione per la diffusione dei dati
 
 Una segnalazione può essere diffusa soltanto se l’insieme di dati è già registrato in
 SIMIC o in RIPOL.
+7
+
+362.0
+
+Coordinamento e prestazioni di servizio della polizia
+
 Art. 11
 
 Dati
@@ -515,19 +538,16 @@ sesso;
 d.
 
 motivo della segnalazione;
-7
 
-362.0
 e.
 
-Coordinamento e prestazioni di servizio della polizia
+misura da adottare;
 
-misura da adottare.
-
+f.21 impronte digitali e fotografie della persona, sempreché disponibili.
 3 Nelle segnalazioni di cittadini di Stati terzi ai fini della non ammissione e del
 
-divieto di soggiorno occorre inoltre registrare un riferimento alla decisione che è alla
-base della segnalazione.
+divieto di soggiorno occorre inoltre registrare la decisione o la sentenza alla base
+della segnalazione e un riferimento alla decisione di iscrivere la segnalazione.22
 Art. 12
 
 Segnalazioni di persone tramite altri canali di ricerca
@@ -558,9 +578,25 @@ interessi nazionali essenziali.
 2 L’ufficio SIRENE chiede di aggiungere un indicatore di validità alla segnalazione
 
 di una persona per l’arresto ai fini dell’estradizione se, in virtù dei trattati internazionali applicabili, sussiste un motivo per rifiutare l’estradizione e se il diritto svizzero non consente l’estradizione.
-3 Con l’aggiunta dell’indicatore di validità la Svizzera non è tenuta a eseguire la
 
-misura richiesta nella segnalazione.
+21
+22
+
+8
+
+Introdotta dal n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in
+vigore dal 1° mar. 2017 (RU 2017 563).
+Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione
+giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+
+362.0
+
+O N-SIS
+
+3 Nelle segnalazioni di cittadini di Stati terzi ai fini della non ammissione e del
+
+divieto di soggiorno occorre inoltre registrare la decisione o la sentenza alla base
+della segnalazione e un riferimento alla decisione di iscrivere la segnalazione.23
 4 Se, in casi particolarmente gravi e urgenti, lo Stato Schengen autore della segnala-
 
 zione chiede di eseguire la misura, l’ufficio SIRENE trasmette senza indugio la
@@ -587,20 +623,18 @@ d’accesso alle segnalazioni interconnesse.
 patibile con il diritto svizzero o con gli obblighi internazionali della Svizzera,
 l’ufficio SIRENE è tenuto ad adottare le misure necessarie affinché le autorità
 svizzere non possano vedere tale connessione.
-8
-
-362.0
-
-O N-SIS
-
 Art. 15
 
 Scambio di informazioni supplementari
 
-1 Conformemente alle disposizioni del manuale SIRENE15, l’ufficio SIRENE scam-
+1 Conformemente alle disposizioni del manuale SIRENE24, l’ufficio SIRENE scam-
 
 bia con altri uffici SIRENE e con le autorità svizzere competenti le informazioni
 supplementari, necessarie nell’ambito della segnalazione:
+
+23
+24
+
 a.
 
 quando diffonde una segnalazione;
@@ -638,10 +672,19 @@ i.
 nel quadro di procedure di consultazione prima del rilascio di un titolo di
 soggiorno a cittadini di Stati terzi segnalati ai fini della non ammissione e
 del divieto di soggiorno o volte a verificare se sussistono motivi sufficienti
+Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione
+giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+Cfr. nota relativa all’art. 8 cpv. 1.
+
+9
+
+362.0
+
+Coordinamento e prestazioni di servizio della polizia
+
 per ritirare il titolo di soggiorno ai cittadini di Stati terzi che dispongono di
 un titolo di soggiorno valido per uno Stato dell’UE, ma che sono segnalati ai
 fini della non ammissione e del divieto di soggiorno.
-
 2 Le informazioni supplementari sono scambiate esclusivamente nei casi concreti. È
 
 fatto salvo l’articolo 26.
@@ -651,29 +694,16 @@ Art. 16
 
 Segnalazioni di persone
 
-1 Le autorità registrano le segnalazioni di persone in RIPOL e trasmettono all’ufficio
+1 Le autorità registrano le segnalazioni di persone in RIPOL o in SIMIC e trasmetto-
 
-SIRENE tutte le informazioni supplementari rilevanti.
-2 La SEM registra le segnalazioni ai fini della non ammissione e del divieto di
-
-soggiorno in SIMIC e trasmette all’ufficio SIRENE tutte le informazioni supplementari rilevanti.
+no all’ufficio SIRENE tutte le informazioni supplementari rilevanti.25
+2 ...26
 3 In casi urgenti le autorità di cui al capoverso 1 si rivolgono direttamente all’ufficio
 
 SIRENE.
 4 Sono fatte salve le procedure disciplinate in modo speciale per le segnalazioni per
 
 l’arresto ai fini dell’estradizione (art. 24 e 25).
-
-15
-
-Cfr. nota relativa all’art. 8 cpv. 1.
-
-9
-
-362.0
-
-Coordinamento e prestazioni di servizio della polizia
-
 Art. 17
 
 Segnalazioni di oggetti
@@ -690,18 +720,38 @@ senza indugio.
 3 RIPOL diffonde automaticamente nel SIS le segnalazioni di oggetti che sono state
 
 registrate tramite uno dei seguenti sistemi d’informazione:
+
+25
+26
+27
+28
+29
+
+10
+
 a.
 
 il registro informatizzato dei veicoli e dei detentori di veicoli (MOFIS) di cui
-all’articolo 104a della legge federale del 19 dicembre 195816 sulla circolazione stradale;
+all’articolo 104a della legge federale del 19 dicembre 195827 sulla circolazione stradale;
 
 b.
 
-il sistema d’informazione sui documenti d’identità (ISA) di cui all’articolo 11 della legge del 22 giugno 200117 sui documenti d’identità;
+il sistema d’informazione sui documenti d’identità (ISA) di cui all’articolo 11 della legge del 22 giugno 200128 sui documenti d’identità;
 
 c.
 
-il sistema d’informazione per documenti di viaggio (ISR) di cui all’articolo 111 LStr18.
+il sistema d’informazione per documenti di viaggio (ISR) di cui all’articolo 111 LStr29.
+Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione
+giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+Abrogato dal n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria,
+con effetto dal 1° mar. 2017 (RU 2017 563).
+RS 741.01
+RS 143.1
+RS 142.20
+
+362.0
+
+O N-SIS
 
 Art. 18
 
@@ -732,27 +782,13 @@ adottare.
 3 Esso informa senza indugio l’UFG quando viene fermata una persona segnalata per
 
 l’arresto ai fini dell’estradizione.
-4 Esso informa senza indugio il Servizio giuridico di fedpol in merito a un divieto
+4 Esso informa senza indugio il Servizio giuridico di fedpol quando viene fermata
 
-d’entrata pronunciato in virtù degli articoli 67 capoverso 4 e 68 capoverso 3 LStr19
-quando viene fermata una persona segnalata ai fini della non ammissione e del
-divieto di soggiorno.
-16
-17
-18
-19
+una persona segnalata ai fini della non ammissione e del divieto di soggiorno in virtù
+degli articoli 67 capoverso 4 o 68 capoverso 3 LStr30.31
+5 Esso informa senza indugio la competente autorità d’esecuzione quando viene
 
-10
-
-RS 741.01
-RS 143.1
-RS 142.20
-RS 142.20
-
-362.0
-
-O N-SIS
-
+fermata una persona segnalata ai fini dell’espulsione giudiziaria.32
 Art. 19
 
 Procedura in caso di riscontro positivo all’estero
@@ -767,32 +803,54 @@ avvenuto il riscontro positivo.
 3 In caso di segnalazione ai fini della non ammissione e del divieto di soggiorno è
 consentito rinunciare a prendere contatto ai sensi del capoverso 1, se la misura prevista dalla segnalazione è stata adottata.
 
+30
+31
+32
+
+RS 142.20
+Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione
+giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+Introdotto dal n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in
+vigore dal 1° mar. 2017 (RU 2017 563).
+
+11
+
+362.0
+
+Coordinamento e prestazioni di servizio della polizia
+
 Capitolo 6: Categorie di segnalazione
 Sezione 1:
 Segnalazioni di cittadini di Stati terzi ai fini della non ammissione e del
 divieto di soggiorno
-Art. 20
+Art. 2033
 
 Condizione
 
 I cittadini di Stati terzi possono essere segnalati ai fini della non ammissione e del
-divieto di soggiorno soltanto se esiste un divieto d’entrata pronunciato da un’autorità
-amministrativa o giudiziaria.
+divieto di soggiorno soltanto se esiste una corrispondente decisione pronunciata da
+un’autorità amministrativa o giudiziaria. La segnalazione dell’espulsione giudiziaria
+nel SIS è ordinata dal giudice che ha pronunciato la sentenza.
 Art. 21
 
 Procedura di segnalazione
 
-1 La SEM registra le segnalazioni sui cittadini di Stati terzi ai fini della non ammis-
+1 La SEM registra in SIMIC le segnalazioni dei cittadini di Stati terzi ai fini della
 
-sione e del divieto di soggiorno.
+non ammissione e del divieto di soggiorno.34
+1bis Le autorità competenti per l’esecuzione dell’espulsione giudiziaria garantiscono
+
+la segnalazione dell’interessato in RIPOL.35
 2 Ai divieti d’entrata pronunciati dal Servizio giuridico di fedpol secondo gli arti-
 
-coli 67 capoverso 4 e 68 capoverso 3 LStr20, si applica la procedura di segnalazione
+coli 67 capoverso 4 e 68 capoverso 3 LStr36, si applica la procedura di segnalazione
 di cui all’articolo 16 capoverso 1.
-3 La SEM e il Servizio giuridico di fedpol garantiscono che l’ufficio SIRENE, al
+3 La SEM, il Servizio giuridico di fedpol e le autorità competenti per l’esecuzione
 
-fine di scambiare le informazioni supplementari, riceva senza indugio le informazioni necessarie relative ai divieti d’entrata da loro pronunciati o al massimo entro le 12
-ore successive alla ricezione della domanda.
+dell’espulsione giudiziaria garantiscono che l’ufficio SIRENE, al fine di scambiare
+le informazioni supplementari, riceva senza indugio, al massimo entro le 12 ore
+successive alla ricezione della domanda, le informazioni necessarie relative alle loro
+decisioni.37
 Art. 22
 
 Misure
@@ -802,26 +860,73 @@ Misure
 applicata la procedura di cui al capoverso 3.
 2 In caso di riscontro positivo sul territorio nazionale, le autorità competenti per
 
-l’esecuzione della LStr21 stabiliscono la misura da adottare nel caso concreto conformemente alle basi giuridiche, sempre che non sia applicata la procedura di cui al
-capoverso 3.
-20
-21
+l’esecuzione della LStr38 o dell’espulsione giudiziaria stabiliscono la misura da
+adottare nel caso concreto conformemente alle basi giuridiche, sempre che non sia
+applicata la procedura di cui al capoverso 3.39
+33
+34
+35
+36
+37
+38
+39
 
-RS 142.20
-RS 142.20
+12
 
-11
+Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione
+giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione
+giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+Introdotto dal n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in
+vigore dal 1° mar. 2017 (RU 2017 563).
+RS 142.20
+Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione
+giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+RS 142.20
+Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione
+giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 
 362.0
 
-Coordinamento e prestazioni di servizio della polizia
+O N-SIS
 
 3 Se sono segnalati cittadini di Stati terzi autorizzati a circolare liberamente in virtù
-dell’Accordo del 21 giugno 199922 tra la Confederazione Svizzera, da una parte, e la
+dell’Accordo del 21 giugno 199940 tra la Confederazione Svizzera, da una parte, e la
 Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle
-persone oppure in virtù della Convenzione del 4 gennaio 196023 istitutiva dell’Associazione europea di libero scambio, l’ufficio SIRENE consulta lo Stato Schengen
+persone oppure in virtù della Convenzione del 4 gennaio 196041 istitutiva dell’Associazione europea di libero scambio, l’ufficio SIRENE consulta lo Stato Schengen
 autore della segnalazione al fine di comunicare senza indugio alle autorità svizzere i
 motivi alla base della segnalazione.
+
+Art. 22a42
+
+Compiti delle autorità competenti per l’esecuzione delle segnalazioni
+
+1 Le autorità competenti per l’esecuzione delle segnalazioni ai fini della non ammis-
+
+sione verificano se le condizioni di una segnalazione nel SIS sono adempite.
+2 Esse trasmettono all’ufficio SIRENE i documenti e le informazioni seguenti:
+
+a.
+
+la sentenza o la decisione su cui si basa il divieto d’entrata;
+
+b.
+
+la decisione che estende tale divieto allo spazio di Schengen;
+
+c.
+
+una sintesi dei motivi che giustificano tale misura; e
+
+d.
+
+informazioni segnaletiche sulla persona segnalata, se disponibili.
+
+3 Esse effettuano nel sistema le modifiche dei dati personali comunicate dall’ufficio
+SIRENE.
+4 Esse effettuano nel sistema le modifiche loro comunicate delle segnalazioni, delle
+decisioni e delle sentenze su cui si basano le segnalazioni.
+5 Garantiscono la propria raggiungibilità.
 
 Sezione 2: Segnalazioni di persone per l’arresto ai fini dell’estradizione
 Art. 23
@@ -848,6 +953,21 @@ guimento penale, di giustizia o di esecuzione penale.
 2 Esso trasmette all’ufficio SIRENE le informazioni necessarie per diffondere la
 
 segnalazione.
+40
+41
+42
+
+RS 0.142.112.681
+RS 0.632.31
+Introdotto dal n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in
+vigore dal 1° mar. 2017 (RU 2017 563).
+
+13
+
+362.0
+
+Coordinamento e prestazioni di servizio della polizia
+
 3 Se constata che i documenti della segnalazione sono incompleti o inesatti, l’ufficio
 
 SIRENE ne informa senza indugio l’UFG.
@@ -872,19 +992,6 @@ consulta l’UFG e, su incarico di quest’ultimo, diffonde la segnalazione.
 4 Se mancano documenti o dati oppure se sono incompleti, l’ufficio SIRENE consul-
 
 ta le autorità responsabili della Confederazione o dei Cantoni.
-
-22
-23
-
-12
-
-RS 0.142.112.681
-RS 0.632.31
-
-362.0
-
-O N-SIS
-
 5 La richiesta scritta e i relativi documenti devono essere inviati all’UFG in ogni
 
 caso al più tardi il giorno feriale successivo; in caso contrario la segnalazione è
@@ -934,6 +1041,13 @@ Art. 27
 Conversione di segnalazioni contrassegnate
 
 Se uno Stato Schengen chiede di aggiungere un indicatore di validità a una segnalazione in uscita, l’ufficio SIRENE, dopo aver consultato l’UFG, converte per conto di
+
+14
+
+362.0
+
+O N-SIS
+
 questo Stato la segnalazione in una segnalazione ai fini dell’accertamento del luogo
 di dimora.
 
@@ -960,15 +1074,13 @@ Condizioni
 a.
 
 devono essere assolutamente internate per decisione di un’autorità competente; o
-13
 
-362.0
 b.
-Art. 30
-
-Coordinamento e prestazioni di servizio della polizia
 
 sono minorenni.
+
+Art. 30
+
 Misure
 
 1 L’ufficio SIRENE comunica allo Stato Schengen autore della segnalazione il luogo
@@ -983,14 +1095,22 @@ trovata.
 
 del capoverso 1 o 2, la trasmette all’autorità segnalante e chiede la cancellazione
 della segnalazione corrispondente.
-4 È consentito porre sotto protezione le persone segnalate secondo l’articolo 28
+4È
 
+consentito porre sotto protezione le persone segnalate secondo l’articolo 28
 lettera a e impedire loro di proseguire il viaggio, se sono date le condizioni per un
 internamento forzato ai sensi della legislazione svizzera. L’adempimento delle condizioni è verificato concretamente nel singolo caso.
+
 5 Se non sono date le condizioni per un internamento forzato, è consentito porre
 
 sotto protezione i minorenni scomparsi e impedire loro di proseguire il viaggio se
 una persona investita dell’autorità parentale lo ha richiesto.
+
+15
+
+362.0
+
+Coordinamento e prestazioni di servizio della polizia
 
 Sezione 4:
 Segnalazioni di persone ricercate nell’ambito di un procedimento
@@ -1022,12 +1142,6 @@ Art. 32
 Misura
 
 L’ufficio SIRENE comunica allo Stato Schengen autore della segnalazione il domicilio o il luogo di dimora della persona.
-
-14
-
-362.0
-
-O N-SIS
 
 Sezione 5:
 Segnalazioni di persone e oggetti ai fini di una sorveglianza discreta o di
@@ -1062,6 +1176,12 @@ grave oppure sia all’origine di gravi minacce per la sicurezza interna o ester
 3 L’ufficio SIRENE informa gli altri Stati Schengen sulla diffusione di una segnala-
 
 zione ai sensi del capoverso 2 lettera c.
+16
+
+362.0
+
+O N-SIS
+
 4 La segnalazione di veicoli, natanti, aeromobili e container ai fini di una sorve-
 
 glianza discreta o di un controllo mirato è consentita soltanto se il diritto federale o
@@ -1069,7 +1189,7 @@ cantonale lo prevede e se sussistono indizi concreti di un collegamento con reat
 gravi o con gravi minacce di cui al capoverso 2.
 5 Per reati gravi ai sensi dei capoversi 2 e 4 s’intendono i reati di cui all’articolo 286
 
-capoverso 2 del Codice di procedura penale24.
+capoverso 2 del Codice di procedura penale43.
 Art. 34
 
 Misure
@@ -1077,9 +1197,6 @@ Misure
 1 Le autorità competenti possono far trasmettere allo Stato Schengen autore della
 
 segnalazione, tramite l’ufficio SIRENE, le informazioni elencate qui di seguito raccolte in occasione dei controlli di polizia:
-
-24
-
 a.
 
 il luogo, il momento e il motivo del controllo;
@@ -1100,13 +1217,6 @@ il veicolo, il natante, l’aeromobile o il container usati;
 e.
 
 gli oggetti trasportati;
-RS 312.0
-
-15
-
-362.0
-
-Coordinamento e prestazioni di servizio della polizia
 
 f.
 
@@ -1128,6 +1238,9 @@ Art. 35
 Condizioni
 
 È consentito segnalare gli oggetti seguenti ai fini di sequestro o di prova in un procedimento penale:
+
+43
+
 a.
 
 i veicoli a motore di cilindrata superiore a 50 cm3, i natanti e gli aeromobili;
@@ -1140,6 +1253,14 @@ industriali, i motori fuoribordo e i container;
 c.
 
 le armi da fuoco;
+
+RS 312.0
+
+17
+
+362.0
+
+Coordinamento e prestazioni di servizio della polizia
 
 d.
 
@@ -1169,12 +1290,6 @@ Misure
 In caso di riscontro positivo, l’ufficio SIRENE concorda le misure necessarie con
 l’ufficio SIRENE dello Stato Schengen autore della segnalazione. A questo scopo è
 consentito anche trasmettere dati personali.
-
-16
-
-362.0
-
-O N-SIS
 
 Capitolo 7: Trattamento dei dati, sicurezza dei dati e vigilanza
 Sezione 1: Trattamento e conservazione dei dati
@@ -1213,10 +1328,18 @@ c.
 
 per prevenire un reato grave.
 
-3 Per
+3 Per reati gravi ai sensi del capoverso 2 lettera c s’intendono i reati di cui all’arti-
 
-reati gravi ai sensi del capoverso 2 lettera c s’intendono i reati di cui
-all’articolo 286 capoverso 2 del Codice di procedura penale25.
+colo 286 capoverso 2 del Codice di procedura penale44.
+44
+
+18
+
+RS 312.0
+
+362.0
+
+O N-SIS
 
 Art. 39
 
@@ -1228,11 +1351,11 @@ della legittimità della registrazione nel SIS.
 2 Se esistono indizi su dati inesatti o trattati illecitamente, occorre informarne senza
 
 indugio l’ufficio SIRENE; i documenti pertinenti gli sono trasmessi per scritto.
-3 Per le segnalazioni in uscita l’ufficio SIRENE prende senza indugio le disposizioni
+3 Se apprende che i dati di una segnalazione in uscita sono inesatti o sono stati
 
-necessarie per eseguire la rettifica non appena è informato dell’esistenza di dati
-inesatti o di un trattamento illecito dei dati. Se si tratta di segnalazioni in entrata,
-trasmette entro dieci giorni l’informazione allo Stato Schengen autore della segnalazione.
+trattati in modo illecito, l’ufficio SIRENE informa senza indugio l’autorità competente per la segnalazione. Tale autorità effettua le modifiche necessarie in SIMIC o
+in RIPOL. Se si tratta di segnalazioni in entrata, l’ufficio SIRENE trasmette entro
+dieci giorni l’informazione allo Stato Schengen che ha effettuato la segnalazione.45
 Art. 40
 
 Distinzione tra persone con caratteristiche simili
@@ -1242,16 +1365,6 @@ Distinzione tra persone con caratteristiche simili
 segnalante se, quando registra o diffonde una nuova segnalazione, constata che è già
 segnalata una persona con i medesimi elementi di descrizione dell’identità. Verifica
 se si tratta della medesima persona.
-25
-
-RS 312.0
-
-17
-
-362.0
-
-Coordinamento e prestazioni di servizio della polizia
-
 2 Se dalla verifica risulta che la persona della nuova segnalazione corrisponde vera-
 
 mente alla persona già segnalata, l’ufficio SIRENE applica la procedura di cui
@@ -1268,7 +1381,7 @@ Segnalazioni multiple
 uscita.
 2 Se in occasione della segnalazione di una persona o di un oggetto risulta che è già
 
-oggetto di una segnalazione in uscita, l’ufficio SIRENE stabilisce, in base al manuale SIRENE26 e dopo aver consultato le autorità segnalanti, quale segnalazione ha la
+oggetto di una segnalazione in uscita, l’ufficio SIRENE stabilisce, in base al manuale SIRENE46 e dopo aver consultato le autorità segnalanti, quale segnalazione ha la
 priorità.
 3 Se in occasione della segnalazione di una persona risulta che essa è già oggetto di
 una segnalazione in entrata, l’ufficio SIRENE si accorda sull’inserimento della
@@ -1278,6 +1391,20 @@ primo la persona.
 
 segnalazione in uscita già diffusa, l’ufficio SIRENE esegue lo scambio di opinioni
 d’intesa con l’autorità segnalante.
+
+45
+46
+
+Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione
+giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+Cfr. nota relativa all’art. 8 cpv. 1.
+
+19
+
+362.0
+
+Coordinamento e prestazioni di servizio della polizia
+
 Art. 42
 
 Procedura nei casi di usurpazione di identità
@@ -1301,11 +1428,6 @@ permettere alla persona la cui identità è stata usurpata di comprovare la prop
 3 Nel caso di persone la cui identità è stata usurpata, possono essere registrati e trat-
 
 tati soltanto i seguenti dati personali:
-
-26
-
-18
-
 a.
 
 cognomi e nomi, cognomi alla nascita, cognomi precedenti e pseudonimi;
@@ -1317,11 +1439,6 @@ segni fisici particolari inalterabili;
 c.
 
 data e luogo di nascita;
-Cfr. nota relativa all’art. 8 cpv. 1.
-
-362.0
-
-O N-SIS
 
 d.
 
@@ -1359,10 +1476,22 @@ stato raggiunto.
 2 Esse sono cancellate automaticamente dopo tre anni. Le segnalazioni di persone ai
 
 fini di una sorveglianza discreta o di un controllo mirato sono cancellate automaticamente dopo un anno.
-3 L’ufficio SIRENE e, per le segnalazioni di cittadini di Stati terzi ai fini della non
+3 L’ufficio SIRENE, le autorità competenti per l’esecuzione dell’espulsione giudi-
 
-ammissione e del divieto di soggiorno, la SEM sono informati automaticamente, con
-quattro mesi di anticipo, sulla cancellazione programmata dal sistema.
+ziaria e, per le segnalazioni di cittadini di Stati terzi ai fini della non ammissione e
+del divieto di soggiorno, la SEM sono informati automaticamente, con quattro mesi
+di anticipo, sulla cancellazione programmata dal sistema.47
+47
+
+20
+
+Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione
+giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+
+362.0
+
+O N-SIS
+
 4 Prima della cancellazione automatica della segnalazione, l’ufficio SIRENE con-
 
 trolla, d’intesa con l’autorità segnalante in RIPOL, se è necessaria una proroga.
@@ -1390,12 +1519,6 @@ sono cancellate automaticamente al più tardi dopo dieci anni.
 condizione per la proroga consiste in una valutazione individuale; quest’ultima è
 verbalizzata.
 5 In caso di proroga i capoversi 1–3 si applicano per analogia.
-
-19
-
-362.0
-
-Coordinamento e prestazioni di servizio della polizia
 
 Art. 45
 
@@ -1434,8 +1557,14 @@ Scambio di dati con Europol ed Eurojust
 1 Nell’ambito dei suoi compiti, Europol può accedere per mezzo di una procedura di
 
 richiamo ai dati registrati nel SIS in virtù degli articoli 23, 32 e 34. Il trattamento
-delle informazioni ottenute tramite la consultazione del SIS è soggetto all’approvazione dell’autorità segnalante. Il trattamento deve rispettare le disposizioni
-dell’Accordo del 24 settembre 200427 tra la Confederazione Svizzera e l’Ufficio
+delle informazioni ottenute tramite la consultazione del SIS è soggetto all’appro21
+
+362.0
+
+Coordinamento e prestazioni di servizio della polizia
+
+vazione dell’autorità segnalante. Il trattamento deve rispettare le disposizioni
+dell’Accordo del 24 settembre 200448 tra la Confederazione Svizzera e l’Ufficio
 europeo di polizia. Europol può chiedere ulteriori informazioni alla Svizzera, purché
 sia essa ad aver effettuato la segnalazione.
 2 Nell’ambito dei loro compiti, i membri nazionali di Eurojust e i loro assistenti pos-
@@ -1457,16 +1586,8 @@ Archiviazione
 
 sono destinati alla cancellazione, assieme a tutti i documenti che vi si riferiscono:
 a.
-27
-
-20
 
 i dati sulle segnalazioni in uscita;
-RS 0.362.2
-
-362.0
-
-O N-SIS
 
 b.
 
@@ -1503,8 +1624,20 @@ delle segnalazioni la cui durata di conservazione è stata prorogata.
 i dati necessari per allestire le statistiche.
 3 Nell’ambito degli obblighi di comunicazione sanciti dagli Accordi di associazione
 
-alla normativa di Schengen28, è consentito comunicare le statistiche agli organi
+alla normativa di Schengen49, è consentito comunicare le statistiche agli organi
 dell’UE.
+
+48
+49
+
+22
+
+RS 0.362.2
+Tali Acc. sono elencati nell’all. 1.
+
+362.0
+
+O N-SIS
 
 Sezione 2: Diritti degli interessati
 Art. 50
@@ -1533,27 +1666,22 @@ informazione.
 
 informata sulle misure adottate al più tardi tre mesi dopo la ricezione della sua
 richiesta.
-28
-
-Tali Acc. sono elencati nell’all. 1.
-
-21
-
-362.0
-
-Coordinamento e prestazioni di servizio della polizia
-
 Art. 51
 
-Diritto di informazione in caso d’ingiunzione di divieto di entrata
+Diritto di informazione in caso d’ingiunzione di non ammissione o di
+divieto di soggiorno50
 
 1 I cittadini di Stati terzi oggetto di una segnalazione ai fini della non ammissione e
 
 del divieto di soggiorno ricevono d’ufficio le informazioni di cui all’articolo 8 della
-legge federale del 19 giugno 199229 sulla protezione dei dati (LPD).
+legge federale del 19 giugno 199251 sulla protezione dei dati (LPD).
 2 È consentito rinunciare a informare la persona interessata conformemente al capo-
 
 verso 1 se:
+
+50
+51
+
 a.
 
 i dati personali non sono stati raccolti presso il cittadino interessato dello
@@ -1568,12 +1696,20 @@ c.
 è prevista una limitazione del diritto di informazione ai sensi dell’articolo 9
 LPD.
 
+Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione
+giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+RS 235.1
+
+23
+
+362.0
 Art. 52
+
+Coordinamento e prestazioni di servizio della polizia
 
 Risarcimento dei danni
 
-La responsabilità per danni correlati alla gestione del SIS è retta dagli articoli 19a–
-19c della legge del 14 marzo 195830 sulla responsabilità.
+La responsabilità per danni correlati alla gestione del SIS è retta dagli articoli 19a-19c della legge del 14 marzo 195852 sulla responsabilità.
 
 Sezione 3:
 Sicurezza dei dati, consulenza in materia di protezione dei dati e
@@ -1586,39 +1722,21 @@ Sicurezza dei dati
 
 a.
 
-l’ordinanza del 14 giugno 199331 relativa alla legge federale sulla protezione
+l’ordinanza del 14 giugno 199353 relativa alla legge federale sulla protezione
 dei dati;
 
 b.
 
-l’ordinanza del 9 dicembre 201132 sull’informatica nell’Amministrazione
+l’ordinanza del 9 dicembre 201154 sull’informatica nell’Amministrazione
 federale;
 
 c.
 
 le istruzioni del Consiglio informatico della Confederazione del 27 settembre 2004 sulla sicurezza informatica nell’Amministrazione federale.
 
-2 Fedpol statuisce nel regolamento sul trattamento dei dati di cui all’articolo 3 capo-
-
-verso 2 le misure organizzative e tecniche da adottare per evitare il trattamento non
+2 Fedpol statuisce nel regolamento sul trattamento dei dati di cui all’articolo 3 capoverso 2 le misure organizzative e tecniche da adottare per evitare il trattamento non
 autorizzato dei dati e disciplina la verbalizzazione automatica del trattamento e della
 consultazione dei dati.
-
-29
-30
-31
-32
-
-22
-
-RS 235.1
-RS 170.32
-RS 235.11
-RS 172.010.58
-
-362.0
-
-O N-SIS
 
 Art. 54
 
@@ -1632,6 +1750,13 @@ uffici federali del DFGP coinvolti.
 2 I consulenti per la protezione dei dati degli uffici federali del DFGP si occupano
 
 di:
+
+52
+53
+54
+
+24
+
 a.
 
 informare le persone che trattano i dati;
@@ -1652,6 +1777,14 @@ e.
 
 comunicare al consulente per la protezione dei dati del DFGP le esigenze in
 materia di coordinamento.
+
+RS 170.32
+RS 235.11
+RS 172.010.58
+
+362.0
+
+O N-SIS
 
 Art. 55
 
@@ -1680,29 +1813,23 @@ Art. 57
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 maggio 200833 sulla parte nazionale del Sistema d’informazione
+L’ordinanza del 7 maggio 200855 sulla parte nazionale del Sistema d’informazione
 di Schengen (N-SIS) e sull’ufficio SIRENE è abrogata.
-
-33
-
-[RU 2008 2229 4943 n. I 21 6305 all. n. 17, 2009 6937 all. 4 n. II 18]
-
-23
-
-362.0
 Art. 58
-
-Coordinamento e prestazioni di servizio della polizia
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 9 aprile 2013.
 
-24
+55
+
+[RU 2008 2229 4943 n. I 21 6305 all. n. 17, 2009 6937 all. 4 n. II 18]
+
+25
 
 362.0
 
-O N-SIS
+Coordinamento e prestazioni di servizio della polizia
 
 Allegato 1
 (art. 1 cpv. 3)
@@ -1711,48 +1838,51 @@ Accordi di associazione della Svizzera alla normativa di
 Schengen
 Gli accordi di associazione della Svizzera alla normativa di Schengen sono:
 
-f.
+56
+57
+58
+59
+60
+61
 
-34
-35
-36
-37
-38
-39
+26
 
 a.
 
-l’Accordo del 26 ottobre 200434 tra la Confederazione Svizzera, l’Unione
+l’Accordo del 26 ottobre 200456 tra la Confederazione Svizzera, l’Unione
 europea e la Comunità europea riguardante l’associazione della Svizzera
 all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen
 (AAS);
 
 b.
 
-l’Accordo del 26 ottobre 200435 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+l’Accordo del 26 ottobre 200457 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
 
 c.
 
-la Convenzione del 22 settembre 201136 tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la
+la Convenzione del 22 settembre 201158 tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la
 Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo
 dell’acquis di Schengen;
 
 d.
 
-l’Accordo del 17 dicembre 200437 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+l’Accordo del 17 dicembre 200459 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 e.
 
-l’Accordo del 28 aprile 200538 tra la Confederazione Svizzera e il Regno di
+l’Accordo del 28 aprile 200560 tra la Confederazione Svizzera e il Regno di
 Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
-il Protocollo del 28 febbraio 200839 tra la Confederazione Svizzera,
-l’Unione europea, la Comunità europea e il Principato del
-Liechtenstein sull’adesione del Principato del Liechtenstein
-all’Accordo tra la Confederazione Svizzera, l’Unione europea e la
-Comunità europea, riguardante l’associazione della Confederazione
-Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis
-di Schengen.
+
+f.
+
+il Protocollo del 28 febbraio 200861 tra la Confederazione Svizzera, l’Unione
+europea, la Comunità europea e il Principato del Liechtenstein sull’adesione
+del Principato del Liechtenstein all’Accordo tra la Confederazione Svizzera,
+l’Unione europea e la Comunità europea, riguardante l’associazione della
+Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo
+dell’acquis di Schengen.
+
 RS 0.362.31
 RS 0.362.1
 RS 0.362.11
@@ -1760,11 +1890,10 @@ RS 0.362.32
 RS 0.362.33
 RS 0.362.311
 
-25
-
-Coordinamento e prestazioni di servizio della polizia
-
 362.0
+
+O N-SIS
+
 Allegato 2
 (art. 5 cpv. 5)
 
@@ -1804,9 +1933,9 @@ SEM
 
 Segreteria di Stato della migrazione: ambito direzionale Immigrazione e integrazione
 
-26
-
 27
+
+28
 
 fedpol II*
 
@@ -1842,14 +1971,15 @@ SEM
 
 362.0
 
-O N-SIS
+Coordinamento e prestazioni di servizio della polizia
 
 B
 
-Coordinamento e prestazioni di servizio della polizia
-
 362.0
-Allegato 340
+
+O N-SIS
+
+Allegato 362
 (art. 7 cpv. 2 e 11 cpv. 1)
 
 1.
@@ -1912,19 +2042,20 @@ MPC
 
 Ministero pubblico della Confederazione
 
-UFG I
+62
 
-Ufficio federale di giustizia: ambito direzionale Assistenza giudiziaria internazionale
+29
 
-40
+Aggiornato dal n. 2 dell’all. all’O del 2 set. 2015 (RU 2015 3035) e dal n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal
+1° mar. 2017 (RU 2017 563).
 
-28
-
-Aggiornato dal n. 2 dell’all. all’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3035).
+Coordinamento e prestazioni di servizio della polizia
 
 362.0
 
-O N-SIS
+UFG I
+
+Ufficio federale di giustizia: ambito direzionale Assistenza giudiziaria internazionale
 
 UFG II
 
@@ -1973,11 +2104,11 @@ RES
 
 Rappresentanze svizzere all’estero
 
-29
+30
 
 362.0
 
-Coordinamento e prestazioni di servizio della polizia
+O N-SIS
 
 A
 
@@ -2063,6 +2194,8 @@ A
 
 A
 
+B
+
 c. Aeromobile
 
 A
@@ -2070,6 +2203,8 @@ A
 A
 
 A
+
+B
 
 A
 
@@ -2269,8 +2404,6 @@ B
 
 A
 
-B
-
 A
 
 A
@@ -2288,8 +2421,6 @@ A
 B
 
 A
-
-B
 
 A
 
@@ -2311,7 +2442,7 @@ A
 
 2. Segnalazioni di oggetti
 
-30
+31
 
 d. Rimorchio di peso a vuoto > 750 kg
 
@@ -2399,9 +2530,9 @@ A
 
 362.0
 
-O N-SIS
+Coordinamento e prestazioni di servizio della polizia
 
-31
+32
 
 g. Motore fuoribordo
 
@@ -2731,9 +2862,9 @@ A
 
 A
 
-362.0
+O N-SIS
 
-Coordinamento e prestazioni di servizio della polizia
+362.0
 
 2.
 Dati memorizzati nel SIS
@@ -2782,11 +2913,11 @@ Numero del documento
 Data di rilascio
 Autorità di rilascio
 
-32
-
-O N-SIS
+33
 
 362.0
+
+Coordinamento e prestazioni di servizio della polizia
 
 2.1.3 Informazioni su dati binari
 Tipo di immagine
@@ -2799,9 +2930,10 @@ Immagine più importante
 Qualità per il processo di automazione
 Qualità per l’utente
 Caratteristica fisica visibile
+Impronte digitali
 Immagine della persona
 Mandato d’arresto europeo/documento d’identità
-Immagine/documento d’identità scansionato
+Immagine/documento d’identità scansionati
 Immagine di oggetto
 
 2.2
@@ -2818,7 +2950,7 @@ Categoria
 Marca
 Modello
 Calibro
-RFID set ID41
+RFID set ID63
 Numero del tag RFID
 
 2.2.3 Documento d’identità
@@ -2829,17 +2961,17 @@ Stato
 Rilasciato a
 Rilasciato il
 Cognomi
-Nomi
-41
+63
+
+34
 
 RFID: Radio frequency identification (tecnologia d’identificazione tramite radiofrequenza)
 
-33
+O N-SIS
 
 362.0
 
-Coordinamento e prestazioni di servizio della polizia
-
+Nomi
 Data di nascita
 Sesso
 Furto/Perdita
@@ -2883,11 +3015,11 @@ Numero del tag RFID
 VIN
 Avvertimento
 
-34
-
-O N-SIS
+35
 
 362.0
+
+Coordinamento e prestazioni di servizio della polizia
 
 2.2.7 Aeromobile
 Categoria
@@ -2935,11 +3067,11 @@ Marca e numero di serie
 Categoria
 Marca
 Tipo
-35
+36
+
+O N-SIS
 
 362.0
-
-Coordinamento e prestazioni di servizio della polizia
 
 Anno di produzione
 Colore
@@ -2985,12 +3117,9 @@ Serie
 Ufficio di pagamento
 Codice d’identificazione bancaria (BIC, Bank Identifier Code)
 Giurisprudenza
-36
-
-O N-SIS
+37
 
 362.0
-
 Importo originario
 Mercato valutario
 Unit
@@ -3014,11 +3143,13 @@ Targa
 VIN
 Furto/perdita
 
-37
+38
+
+Coordinamento e prestazioni di servizio della polizia
 
 362.0
 
-Coordinamento e prestazioni di servizio della polizia
+O N-SIS
 
 Allegato 4
 (art. 26 cpv. 2 e 3)
@@ -3071,11 +3202,11 @@ Denominazione dell’autorità/del tribunale che ha emesso il mandato o pronunci
 la sentenza
 Indirizzo
 Numero del fascicolo/numero di riferimento
-38
+39
 
 362.0
 
-O N-SIS
+Coordinamento e prestazioni di servizio della polizia
 
 Data della sentenza o del documento dal medesimo effetto giuridico
 Pena massima comminata
@@ -3131,10 +3262,4 @@ Altre informazioni
 
 Connessioni con altre segnalazioni
 Avvisi di pericolo (persona armata, violenta, in fuga)
-39
-
-362.0
-
 40
-
-Coordinamento e prestazioni di servizio della polizia
