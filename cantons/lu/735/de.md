@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "735"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2015-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/735/versions/2839/show_as_json"
+version: "2017-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/735/versions/3091/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11384"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Planungs- und Baugesetz
 
 (PBG)
 
-vom 07.03.1989 (Stand 01.06.2015)
+vom 07.03.1989 (Stand 01.03.2017)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -1795,9 +1795,9 @@ beschliesst:
 
 <sup>2</sup> Wer als Einsprecher im Baubewilligungs- oder Gestaltungsplanverfahren unterliegt oder auf wessen Einsprache nicht eingetreten wird, trägt die dadurch verursachten amtlichen Kosten. Bei leichtfertigen oder trölerischen Einsprachen gilt dies auch für die weiteren Verfahrenskosten. Die Behörde kann vom Einsprecher einen angemessenen Vorschuss zur Sicherstellung der amtlichen Kosten verlangen. \*
 
-<sup>3</sup> Der Regierungsrat regelt nach den Grundsätzen der Gebührenbemessung in den §§ 7‑11 des Gebührengesetzes[^47] mit Verordnung unter anderem
+<sup>3</sup> Der Regierungsrat regelt nach den Grundsätzen der Gebührenbemessung in den §§ 7–11 des Gebührengesetzes[^47] mit Verordnung unter anderem
 
-- a. die Gebühren für Vorabklärungen, Stellungnahmen und Auskünfte in Bau- und Planungssachen,
+- a. \* die Gebühren für Vorprüfungen, Vorabklärungen, Stellungnahmen und Auskünfte in Bau- und Planungssachen,
 - b. die Gebühren für weitere, nicht durch Entscheid abzuschliessende Aufgaben im Bereich der Verfahrenskoordination und des Projektmanagements,
 - c. die Begrenzung der Kosten gemäss Absatz 2 und weitere Fälle der Kostenfreiheit oder -reduktion.
 
@@ -2326,6 +2326,7 @@ K 1989 376 | G 1989 97
 | § 211 | 03.11.2014 | 01.06.2015 | geändert | G 2015 1 |
 | § 212 | 08.05.2001 | 01.01.2002 | geändert | G 2001 201 |
 | § 212 Abs. 2 | 17.06.2013 | 01.01.2014 | geändert | G 2013 490 |
+| § 212 Abs. 3, a. | 12.12.2016 | 01.03.2017 | geändert | G 2017-021 |
 | § 213 | 17.06.2013 | 01.01.2014 | geändert | G 2013 490 |
 | § 214 | 25.05.2009 | 01.09.2009 | geändert | G 2009 266 |
 | § 214 Abs. 2 | 17.06.2013 | 01.01.2014 | aufgehoben | G 2013 490 |
@@ -2670,6 +2671,7 @@ K 1989 376 | G 1989 97
 | 17.06.2013 | 01.01.2014 | § 225 | aufgehoben | G 2013 490 |
 | 03.11.2014 | 01.06.2015 | § 204 Abs. 2 | geändert | G 2015 1 |
 | 03.11.2014 | 01.06.2015 | § 211 | geändert | G 2015 1 |
+| 12.12.2016 | 01.03.2017 | § 212 Abs. 3, a. | geändert | G 2017-021 |
 
 [^1]: GR 1986 725
 [^2]: SRL Nr. 150
