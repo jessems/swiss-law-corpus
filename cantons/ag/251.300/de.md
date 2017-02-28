@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "251.300"
 title: "Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2015-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/251.300/versions/2125/show_as_json"
+version: "2017-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/251.300/versions/2361/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1525"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung
 
 (EG JStPO)
 
-Vom 16.03.2010 (Stand 01.07.2015)
+Vom 16.03.2010 (Stand 01.03.2017)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -170,9 +170,11 @@ beschliesst:
 
 ###### § 18 Disziplinierung in der Unterbringung, Untersuchungs- oder Sicherheitshaft und im Freiheitsentzug
 
-<sup>1</sup> Schuldhafte Pflichtverletzungen von Jugendlichen, die zum Vollzug der Unterbringung, der Untersuchungshaft oder der Sicherheitshaft oder des Freiheitsentzugs in eine Einrichtung oder Anstalt eingewiesen worden sind, werden mit bis zu sieben Tagen Arrest oder anderen durch Verordnung festgelegten Disziplinarstrafen oder Disziplinarmassnahmen geahndet.
+<sup>1</sup> Schuldhafte Pflichtverletzungen von Jugendlichen, die zum Vollzug der Unterbringung, der Untersuchungshaft oder der Sicherheitshaft oder des Freiheitsentzugs in eine Einrichtung oder eine Anstalt eingewiesen worden sind, können mit bis zu sieben Tagen Arrest oder anderen durch Verordnung festgelegten Disziplinarstrafen oder -massnahmen geahndet werden. \*
 
-<sup>2</sup> Arrest darf nur von der Leitung der Einrichtung oder Anstalt angeordnet werden. Die Anordnung anderer Disziplinarstrafen oder Disziplinarmassnahmen kann an andere Mitarbeitende der Einrichtung oder Anstalt delegiert werden.
+<sup>1<sup>bis</sup></sup> Als Sicherungsmassnahme, namentlich bei Verdunklungsgefahr, kann vor Erlass des Disziplinarentscheids die Unterbringung in einem Einschliessungszimmer bis höchstens 24 Stunden angeordnet werden. \*
+
+<sup>2</sup> Arrest und Sicherungsmassnahme dürfen nur von der Leitung der Einrichtung oder der Anstalt beziehungsweise deren Stellvertretung angeordnet werden. Die Anordnung anderer Disziplinarstrafen oder -massnahmen kann an andere Mitarbeitende der Einrichtung oder der Anstalt delegiert werden. \*
 
 # 5. Übergangs- und Schlussbestimmungen
 
@@ -208,6 +210,9 @@ Inkrafttreten: 1. Januar 2011[^4]
 | 06.12.2011 | 01.01.2013 | § 8 Abs. 3 | aufgehoben | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 9 Abs. 2 | aufgehoben | 2012/5-02 |
 | 02.06.2015 | 01.07.2015 | § 14 Abs. 1 | aufgehoben | 2015/3-19 |
+| 13.12.2016 | 01.03.2017 | § 18 Abs. 1 | geändert | 2017/1-06 |
+| 13.12.2016 | 01.03.2017 | § 18 Abs. 1<sup>bis</sup> | eingefügt | 2017/1-06 |
+| 13.12.2016 | 01.03.2017 | § 18 Abs. 2 | geändert | 2017/1-06 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -219,6 +224,9 @@ Inkrafttreten: 1. Januar 2011[^4]
 | § 8 Abs. 3 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
 | § 9 Abs. 2 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
 | § 14 Abs. 1 | 02.06.2015 | 01.07.2015 | aufgehoben | 2015/3-19 |
+| § 18 Abs. 1 | 13.12.2016 | 01.03.2017 | geändert | 2017/1-06 |
+| § 18 Abs. 1<sup>bis</sup> | 13.12.2016 | 01.03.2017 | eingefügt | 2017/1-06 |
+| § 18 Abs. 2 | 13.12.2016 | 01.03.2017 | geändert | 2017/1-06 |
 
 [^1]: SAR 251.200
 [^2]: SR 312.1
