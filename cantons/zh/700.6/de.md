@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.6"
 title: "Bauverfahrensverordnung"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/129036/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/129040/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22982"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ h. Werk- und Lagerplätze in Industriezonen, soweit sie nicht mehr
 als 1/5 der vermarkten Grundstücksfläche belegen,
 42
 
-1. 7. 16 - 93
+1. 4. 17 - 96
 
 1
 
@@ -130,16 +130,16 @@ massgeblichen Daten und den Darstellungsnormen der amtlichen
 Vermessung ist durch die Nachführungsstelle der amtlichen Vermessung bestätigen zu lassen. Eine Beglaubigung im Sinne von
 Art. 37 Abs. 1 der Verordnung über die amtliche Vermessung
 vom 18. November 19929 ist nicht erforderlich.
-b. Grundrisse aller Geschosse sowie die baurechtlich wesentlichen
-Schnitte im Massstab 1:100 mit auf die Meereshöhe bezogenen
+b.43 Grundrisse aller Geschosse sowie die baurechtlich wesentlichen
+Schnitte im Massstab 1: 100 mit auf die Meereshöhe bezogenen
 Höhenkoten, wobei eingetragen sein müssen:
 – die Mauern und Wände samt Öffnungen und Türen,
 – die Art der Baukonstruktion,
 – die Höhenverhältnisse, namentlich auch die Geschosshöhen,
 – die Dachaufbauten und Dacheinschnitte,
 – die Treppen- und Gangbreiten,
-
-1. 7. 16 - 93
+– die Boden- und Fensterflächen sowie die lichten Höhen,
+1. 4. 17 - 96
 
 3
 
@@ -149,16 +149,14 @@ Bauverfahrensverordnung (BVV)
 
 –
 –
-–
 
-die Boden- und Fensterflächen sowie die lichten Raumhöhen,
 die Nutzweise und die Zweckbestimmung der Räume,
 die Ausrüstungen, wie Heiz- und Feuereinrichtungen, sanitäre
 Einrichtungen, Beförderungsanlagen, Klima- und Ventilationsanlagen sowie Feuerschutzeinrichtungen, soweit sie baurechtlich von Bedeutung sind,
-c. Fassadenzeichnungen im Massstab 1:100 mit Angaben des gewachsenen und gestalteten Bodens, allfälliger Niveaulinien sowie der
-auf die Meereshöhe bezogenen Höhenkoten,
-d. Umgebungsplan im Massstab 1:200 oder 1:100 mit Angaben über
-die Höhen des gewachsenen und gestalteten Bodens sowie die
+c.43 Fassadenzeichnungen im Massstab 1: 100 mit Angaben des massgebenden und gestalteten Terrains, allfälliger Niveaulinien sowie
+der auf die Meereshöhe bezogenen Höhenkoten,
+d.43 Umgebungsplan im Massstab 1: 200 oder 1: 100 mit Angaben über
+die Höhen des massgebenden und gestalteten Terrains sowie die
 Gestaltung und Nutzweise des Umschwunges, soweit diese nicht
 aus einem anderen Plan genau ersichtlich sind.
 2 Die Pläne müssen auch die allfällig weiteren für die Prüfung des
@@ -232,7 +230,7 @@ formelle und materielle Koordination der Beurteilungen, für widerspruchsfreie E
 nicht erheblich sind. Solche Nebenbewilligungen können ergänzenden
 Verfahren vorbehalten werden.19
 
-1. 7. 16 - 93
+1. 4. 17 - 96
 
 5
 
@@ -308,24 +306,18 @@ dieser Frist eine andere Anordnung trifft.19
 3 Die Gesuchstellenden können anstelle des Anzeigeverfahrens die
 Durchführung des ordentlichen Verfahrens verlangen.
 § 14. Das Anzeigeverfahren findet namentlich Anwendung auf: Voraussetzungen
-Vordächer,
-1. UntergeordBalkone, Nischen, Rück- und Vorsprünge,
-nete Bedeutung
-Dachkamine und andere kleinere technisch bedingte Dachaufbauten,
+a. Vordächer,
+1. Untergeordb.43 Balkone, Nischen, rückspringende und vorspringende Gebäude- nete Bedeutung
+teile,
+c. Dachkamine und andere kleinere technisch bedingte Dachaufbauten,
 d. Dachflächenfenster, Dachaufbauten, wie Lukarnen, Gauben und
 dergleichen, sowie Dacheinschnitte, sofern sie zusammen mit den
 bereits bestehenden nicht mehr als 1/20 der betreffenden Dachfläche beanspruchen; ausgenommen sind Vorhaben in Kernzonen
 und Quartiererhaltungszonen,
 e. unwesentliche Verkleinerungen des Gebäudegrundrisses und des
 Baukubus,
-f.
-die Veränderung einzelner Fassadenöffnungen, insbesondere von
-Türen und Fenstern,
-a.
-b.
-c.
 
-1. 7. 16 - 93
+1. 4. 17 - 96
 
 7
 
@@ -333,11 +325,12 @@ c.
 
 Bauverfahrensverordnung (BVV)
 
-g.
-h.
+f.
 
-das Verschieben oder Einziehen innerer Trennwände,
-Änderungen der Zweckbestimmung einzelner Räume ohne Änderung der Nutzweise,
+die Veränderung einzelner Fassadenöffnungen, insbesondere von
+Türen und Fenstern,
+g. das Verschieben oder Einziehen innerer Trennwände,
+h. Änderungen der Zweckbestimmung einzelner Räume ohne Änderung der Nutzweise,
 i.
 Einrichtung und Umbau von Heizungen sowie Öltanks für das
 bediente Gebäude,
@@ -352,8 +345,9 @@ m.42 Gartenhäuser und Schöpfe gemäss § 18 Abs. 1 der Verordnung
 für besondere Bauten und Anlagen vom 26. August 19815, soweit
 bewilligungspflichtig (§ 1 lit. a),
 n. Reklameeinrichtungen, soweit bewilligungspflichtig (§ 1 lit. f), ausser in Kernzonen,
-o. Mauern und geschlossene Einfriedigungen von nicht mehr als 1,5 m
-Höhe ab gewachsenem Boden,
+43
+o. Mauern und geschlossene Einfriedigungen von nicht mehr als
+1,5 m Höhe ab massgebendem Terrain,
 p. die Unterteilung von Grundstücken gemäss § 309 lit. e PBG2.
 2. Interessen
 Dritter
@@ -412,7 +406,7 @@ die Behandlungsfrist endet.
 3 Bei Vorhaben, die einen besonderen Untersuchungsaufwand erfordern, kann die zum Entscheid zuständige Stelle innert der Behandlungsfrist von 30 Tagen anordnen, dass die kantonale Beurteilung
 innert der Fristen für das ordentliche Verfahren erfolgt. Die beantragende Stelle orientiert die kantonale Leitstelle und die örtliche Baubehörde bzw., falls diese nicht am Verfahren beteiligt ist, die Gesuchstellenden darüber.
 
-1. 7. 16 - 93
+1. 4. 17 - 96
 
 9
 
@@ -506,7 +500,7 @@ LS 700.1.
 25 Fassung gemäss RRB vom 14. Juni 2005 (OS 60, 232). In Kraft seit 1. Juli 2005.
 2
 
-1. 7. 16 - 93
+1. 4. 17 - 96
 
 11
 
@@ -549,6 +543,8 @@ Kraft seit 1. November 2015 (ABl 2015-09-25).
 41 Nummerierung gemäss RRB vom 29. April 2015 (OS 70, 310; ABl 2015-0515). In Kraft seit 1. November 2015 (ABl 2015-09-25).
 42 Fassung gemäss RRB vom 29. April 2015 (OS 70, 310; ABl 2015-05-15). In
 Kraft seit 1. Juli 2016 (OS 71, 177; ABl 2016-03-18).
+43 Fassung gemäss RRB vom 11. Mai 2016 (OS 72, 93; ABl 2016-05-27). In Kraft
+seit 1. März 2017.
 
 12
 
@@ -590,7 +586,7 @@ Spalte 5:
 30 Tagen gemäss § 19 BVV gilt, soweit nicht die Behandlung innert der für das ordentliche Verfahren geltenden Fristen angeordnet wird.
 b. Weitere Prüfungen und Bewilligungen aufgrund der Spezialgesetzgebung des Bundes und des Kantons bleiben vorbehalten.
 
-1. 7. 16 - 93
+1. 4. 17 - 96
 
 13
 
@@ -685,7 +681,7 @@ AFV30
 
 x
 
-1. 7. 16 - 93
+1. 4. 17 - 96
 
 §
 19
@@ -914,7 +910,7 @@ Bodenauftrag, Bodenabtrag oder Bodenverbrauch
 1.8.1 auf mehr als 500 m2 Fläche
 1.8.2
 
-1. 7. 16 - 93
+1. 4. 17 - 96
 
 2
 
@@ -1169,7 +1165,7 @@ bezüglich ihrer Übereinstimmung mit den Vorschriften über die Luftreinhaltung
 4.331 Landwirtschaftliche Tierhaltung (ausserhalb der
 Städte Zürich und Winterthur)
 
-1. 7. 16 - 93
+1. 4. 17 - 96
 
 §
 19
@@ -1374,7 +1370,7 @@ AFV (Stab)
 AFV/
 (BAZL)
 
-1. 7. 16 - 93
+1. 4. 17 - 96
 
 21
 
