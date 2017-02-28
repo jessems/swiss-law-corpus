@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.4"
 title: "Reglement für die Aufnahme in die Fachmittelschulen"
 lang: "de"
-version: "2016-05-01"
-source: "https://zh.odat.ch/cc/413.250.4-093.html"
+version: "2017-03-01"
+source: "https://zh.odat.ch/cc/413.250.4-096.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23449"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -64,16 +64,19 @@ Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind der Le
 
 Die Prüfungsfächer sind Deutsch, Französisch und Mathematik.
 
-###### § 8[^4] Schriftliche Prüfung
+###### § 8[^7] Schriftliche Prüfung
 
-<sup>1</sup> Die schriftliche Prüfung findet verteilt auf zwei Tage statt. Sie umfasst folgende Teile:
+<sup>1</sup> Die schriftliche Prüfung findet verteilt auf zwei Tage statt.
 
-| Deutsch: | Verfassen eines Textes Textverständnis und Sprachbetrachtung | 90 Minuten 45 Minuten |
+<sup>2</sup> Geprüft werden:
+
+| Fach | Prüfungsteile | Dauer |
 |---|---|---|
+| Deutsch: | Verfassen eines Textes Textverständnis und Sprachbetrachtung | 90 Minuten 45 Minuten |
 | Französisch: | Textverständnis, Schreiben, Sprachbetrachtung | 60 Minuten |
 | Mathematik: | Arithmetik/Algebra und Geometrie | 90 Minuten |
 
-<sup>2</sup> Die Prüfungsaufgaben und die Bewertungsrichtlinien werden durch Fachkommissionen erstellt, die aus Mittelschul- und Sekundarlehrpersonen zusammengesetzt sind. Die Leistung wird von Mittelschullehrpersonen bewertet, Sekundarlehrpersonen wirken als Experten mit.
+<sup>3</sup> Die Prüfungsaufgaben und die Bewertungsrichtlinien werden durch Fachkommissionen erstellt, die aus Mittelschul- und Sekundarlehrpersonen zusammengesetzt sind. Die Leistung wird von Mittelschullehrpersonen bewertet, Sekundarlehrpersonen wirken als Experten mit.
 
 ###### § 9 Mündliche Prüfung
 
@@ -81,15 +84,21 @@ Die Prüfungsfächer sind Deutsch, Französisch und Mathematik.
 
 <sup>2</sup> Die mündliche Prüfung wird in jedem Fach von einem Mittelschullehrer und einem Sekundarlehrer gemeinsam abgenommen.
 
-###### § 10[^4] Prüfungsnoten
+###### § 10[^7] Prüfungsnoten
 
-<sup>1</sup> Die Noten der einzelnen Prüfungsteile gemäss §§ 8 Abs. 1 und 9 Abs. 1 werden in ganzen, halben oder Viertelnoten ausgedrückt.
+<sup>1</sup> Die Noten der schriftlichen Prüfungsteile und der mündlichen Prüfungsfächer werden in Viertelnoten ausgedrückt.
 
-<sup>2</sup> Die Note der schriftlichen Prüfung setzt sich aus den Noten der drei Prüfungsteile zusammen mit folgender Gewichtung: Mathematik 40%, Deutsch 40%, Französisch 20%. Sie wird in zwei Dezimalstellen ausgedrückt. Zur Ermittlung der schriftlichen Note im Fach Deutsch haben die Noten für den verfassten Text sowie für Textverständnis und Sprachbetrachtung je hälftiges Gewicht. Die Note im Fach Deutsch wird in zwei Dezimalstellen ausgedrückt.
+<sup>2</sup> Zur Ermittlung der Note der schriftlichen Prüfung im Fach Deutsch haben die Noten der Prüfungsteile je hälftiges Gewicht. Die Note im Fach Deutsch wird in zwei Dezimalstellen ausgedrückt.
 
-<sup>3</sup> Die Note der mündlichen Prüfung setzt sich aus den Noten in den einzelnen Fächern zusammen mit folgender Gewichtung: Mathematik 40%, Deutsch 40%, Französisch 20%. Sie wird in zwei Dezimalstellen ausgedrückt.
+<sup>3</sup> Die Noten der schriftlichen und der mündlichen Prüfungen setzen sich aus den Noten der Prüfungsfächer zusammen mit folgender Gewichtung:
 
-§§ 11 und 12.[^7]
+- a. Deutsch 40%,
+- b. Französisch 20%,
+- c. Mathematik 40%.
+
+<sup>4</sup> Sie werden in zwei Dezimalstellen ausgedrückt.
+
+§§ 11 und 12.[^8]
 
 ###### § 13[^4] Aufnahmeentscheid
 
@@ -119,7 +128,7 @@ Schüler, die sich an eine Maturitätsschule und an eine Fachmittelschule anmeld
 
 ###### § 17 Probezeit
 
-<sup>1</sup> Die Aufnahme in die 1. Klasse erfolgt für eine Probezeit von einem Semester. Nach Ablauf der Probezeit entscheidet der Klassenkonvent gemäss Promotionsreglement über die endgültige Aufnahme.[^8]
+<sup>1</sup> Die Aufnahme in die 1. Klasse erfolgt für eine Probezeit von einem Semester. Nach Ablauf der Probezeit entscheidet der Klassenkonvent gemäss Promotionsreglement über die endgültige Aufnahme.[^9]
 
 <sup>2</sup> Schüler, welche die Aufnahmeprüfung, nicht aber die Probezeit bestanden haben, werden im darauffolgenden Jahr prüfungsfrei wieder in die Probezeit aufgenommen, sofern sie die Altersgrenze gemäss § 2 nicht überschritten haben.
 
@@ -184,7 +193,7 @@ Die Schulleitung ist berechtigt, Schüler in besonderen Fällen ohne Prüfung f�
 
 ###### § 25 Gültigkeit
 
-Das vorliegende Reglement ersetzt das Reglement für die Aufnahmeprüfungen der kantonalen Diplommittelschulen vom 19. Oktober 1976. Es tritt auf den 1. Januar 1987[^9] in Kraft.
+Das vorliegende Reglement ersetzt das Reglement für die Aufnahmeprüfungen der kantonalen Diplommittelschulen vom 19. Oktober 1976. Es tritt auf den 1. Januar 1987[^10] in Kraft.
 
 ###### § 26 Übergangsbestimmung
 
@@ -196,6 +205,7 @@ Bei Kandidaten, welche die Aufnahmeprüfung für den Eintritt in das Schuljahr 2
 [^4]: Fassung gemäss RRB vom 8. Februar 2012 (OS 67, 146; ABl 2012, 289). In Kraft seit 18. August 2014.
 [^5]: Fassung gemäss RRB vom 6. Juli 2011 (OS 66, 572; ABl 2011, 1952). In Kraft seit 22. August 2011.
 [^6]: Fassung gemäss RRB vom 2. Dezember 2015 (OS 71, 95; ABl 2015-12-11). In Kraft seit 1. Mai 2016.
-[^7]: Aufgehoben durch RRB vom 8. Februar 2012 (OS 67, 146; ABl 2012, 289). In Kraft seit 18. August 2014.
-[^8]: Fassung gemäss RRB vom 8. Februar 2012 (OS 67, 146; ABl 2012, 289). In Kraft seit 20. August 2012.
-[^9]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates vom 22. April 1986.
+[^7]: Fassung gemäss RRB vom 15. November 2016 (OS 72, 23; ABl 2016-11-25). In Kraft seit 1. März 2017.
+[^8]: Aufgehoben durch RRB vom 8. Februar 2012 (OS 67, 146; ABl 2012, 289). In Kraft seit 18. August 2014.
+[^9]: Fassung gemäss RRB vom 8. Februar 2012 (OS 67, 146; ABl 2012, 289). In Kraft seit 20. August 2012.
+[^10]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates vom 22. April 1986.
