@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.112"
 title: "Personalverordnung der Zürcher Fachhochschule"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/128533/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/128539/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22905"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ A. Allgemeines
 2 Die privatrechtliche Anstellung ist insbesondere zulässig für Per- des Arbeitsverhältnisses
 sonal, dessen Lohn durch Drittmittel finanziert wird.
 
-1. 7. 15 - 89
+1. 4. 17 - 96
 
 1
 
@@ -56,9 +56,9 @@ Anstellung
 a. sein Ende bei der Anstellung absehbar ist,
 b. es nach Massgabe der Bestimmungen von Abschnitt B zulässig ist.
 
-Versicherungskasse
+Vorsorgeeinrichtung
 
-§ 7. Das Personal der Hochschulen wird bei der Versicherungskasse für das Staatspersonal6 versichert.
+§ 7.6 Das Personal der Hochschulen wird bei der BVK Personalvorsorge des Kantons Zürich versichert.
 
 Sozialplan
 
@@ -93,6 +93,9 @@ der Lehre ergebenden Pflichten wie die Mitwirkung an Prüfungen.
 § 12. Für die Dozierenden gilt die Jahresarbeitszeit.
 
 Jahresarbeitszeit
+Lehrverpflichtung
+
+§ 13. 1 Die Lehrverpflichtung der Dozierenden beträgt mindestens 25% des individuellen Beschäftigungsgrades.
 
 2
 
@@ -100,9 +103,8 @@ Personalverordnung der Zürcher Fachhochschule (PVF)
 
 414.112
 
-§ 13. 1 Die Lehrverpflichtung der Dozierenden beträgt mindes- Lehrverpflichtung
-tens 25% des individuellen Beschäftigungsgrades.
 2 Die Mitglieder der Hochschulleitung unterstehen dieser Regelung nicht.
+
 § 14. 1 Die Hochschulleitung legt fest, wie viele Arbeitsstunden Umrechnungsfür eine Lektion im Rahmen der Aus- und Weiterbildung angerechnet faktor
 werden (Umrechnungsfaktor). Sie berücksichtigt dabei den Aufwand
 für Planung, Vor- und Nachbereitung des Unterrichts, Aktualisierung
@@ -130,24 +132,19 @@ zu. In Ausnahmefällen bewilligt der Fachhochschulrat die Vergütung
 von Überzeit und legt deren Höhe fest.
 § 18. Die Hochschulleitung sorgt für die Einhaltung der Bestim- Überzeitkontrolle
 mungen über die Überzeit und deren Abbau.
-
-1. 7. 15 - 89
+§ 19. 1 Unbefristet angestellte Dozierende können erstmals nach Weiterbildungszehn Jahren und danach jeweils nach frühestens acht Jahren für begrün- oder
+dete Vorhaben ein bezahltes Weiterbildungs- oder Forschungssemes- Forschungssemester
+ter beziehen, soweit der Hochschulbetrieb es gestattet.
+2 Es werden höchstens drei Weiterbildungs- oder Forschungssemester gewährt. Sie sind bis zur Vollendung des 58. Altersjahrs zu beziehen.
+1. 4. 17 - 96
 
 3
 
 414.112
-
-Personalverordnung der Zürcher Fachhochschule (PVF)
-
-Weiterbildungsoder
-Forschungssemester
-
-§ 19. 1 Unbefristet angestellte Dozierende können erstmals nach
-zehn Jahren und danach jeweils nach frühestens acht Jahren für begründete Vorhaben ein bezahltes Weiterbildungs- oder Forschungssemester beziehen, soweit der Hochschulbetrieb es gestattet.
-2 Es werden höchstens drei Weiterbildungs- oder Forschungssemester gewährt. Sie sind bis zur Vollendung des 58. Altersjahrs zu beziehen.
-
 Professorinnenund
 Professorentitel
+
+Personalverordnung der Zürcher Fachhochschule (PVF)
 
 § 20. Der Fachhochschulrat regelt die Voraussetzungen für die Verleihung und den Verlust des Titels einer Professorin oder eines Professors der Zürcher Fachhochschule.
 
@@ -192,16 +189,18 @@ Aufgaben
 
 § 27. Wissenschaftliche Mitarbeitende und Assistierende unterstützen den Lehrkörper in seinen Aufgaben.
 
+C. Lohn
+Hochschulleitung
+
+§ 28. Die Mitglieder der Hochschulleitung werden wie folgt eingereiht:
+a. die Rektorin oder der Rektor in die Lohnklassen 25 und 26,
+
 4
 
 Personalverordnung der Zürcher Fachhochschule (PVF)
 
 414.112
 
-C. Lohn
-§ 28. Die Mitglieder der Hochschulleitung werden wie folgt ein- Hochschulleitung
-gereiht:
-a. die Rektorin oder der Rektor in die Lohnklassen 25 und 26,
 b. die Departementsleiterinnen und Departementsleiter in die Lohnklassen 24 und 25,
 c. die Verwaltungsdirektorin oder der Verwaltungsdirektor in die
 Lohnklassen 24 und 25.
@@ -230,8 +229,10 @@ die Lohnklassen 8 bis 10 eingereiht.
 baus. Der Fachhochschulrat genehmigt die Regelungen.
 2 Er legt das Vorgehen für die Beurteilung der Mitglieder der
 Hochschulleitung fest.
+§ 33. 1 Der Fachhochschulrat legt für jede Hochschule auf Antrag Ständige Funktionszulagen
+der Hochschulleitung die ständigen Funktionszulagen fest.
 
-1. 7. 15 - 89
+1. 4. 17 - 96
 
 5
 
@@ -239,10 +240,6 @@ Hochschulleitung fest.
 
 Personalverordnung der Zürcher Fachhochschule (PVF)
 
-Ständige Funktionszulagen
-
-§ 33. 1 Der Fachhochschulrat legt für jede Hochschule auf Antrag
-der Hochschulleitung die ständigen Funktionszulagen fest.
 2 Die jährliche Funktionszulage beträgt, bezogen auf einen Jahresgrundlohn von Erfahrungsstufe 2 der Lohnklasse 26, höchstens:
 a. Rektorin/Rektor
 20%,
@@ -276,12 +273,13 @@ Zulässigkeit
 a. Im
 Allgemeinen
 
+b. Zusätzliche
+Bestimmungen
+
 a.
 b.
 c.
 d.
-
-6
 
 § 37. Nebentätigkeiten sind zulässig, wenn sie
 die schulische Aufgabenerfüllung nicht beeinträchtigen,
@@ -290,14 +288,19 @@ die Hochschule nicht direkt konkurrenzieren,
 die Interessen der Hochschule und ihre Rechte als Arbeitgeberin
 sowie die Interessen der Hochschulangehörigen nicht beeinträchtigen.
 
+§ 38. 1 Für Nebentätigkeiten von Dozierenden und Angehörigen
+des Mittelbaus mit vollem Beschäftigungsgrad gelten zusätzlich die
+Bestimmungen gemäss §§ 39–44.
+
+6
+
 Personalverordnung der Zürcher Fachhochschule (PVF)
 
 414.112
 
-§ 38. 1 Für Nebentätigkeiten von Dozierenden und Angehörigen b. Zusätzliche
-des Mittelbaus mit vollem Beschäftigungsgrad gelten zusätzlich die Bestimmungen
-Bestimmungen gemäss §§ 39–44.
-2 Für Teilzeitbeschäftigte gelten diese Bestimmungen, wenn
+2
+
+Für Teilzeitbeschäftigte gelten diese Bestimmungen, wenn
 a. Arbeitszeit oder Infrastruktur der Hochschule beansprucht wird,
 b. Personal gemäss § 43 in Anspruch genommen wird oder
 c. Verwaltungsratsmandate übernommen werden.
@@ -326,23 +329,19 @@ c. die voraussichtlichen Bruttoeinnahmen,
 d. den Umfang der Inanspruchnahme von Personal und Infrastruktur
 der Hochschule,
 e. die Entstehung weiterer Kosten für die Hochschule.
+§ 42. 1 Die Hochschulleitung kann die Bewilligung mit Auflagen Inhalt der
+zur Kompensation beanspruchter Arbeitszeit erteilen. In Ausnahme- Bewilligung
+fällen kann sie die Herabsetzung des Beschäftigungsgrades anordnen. a. Ausgleich
+2 Ist eine Kompensation nicht oder nur teilweise möglich, legt die
+Hochschulleitung einen angemessenen Betrag als Ausgleich fest.
 
-1. 7. 15 - 89
+1. 4. 17 - 96
 
 7
 
 414.112
 
 Personalverordnung der Zürcher Fachhochschule (PVF)
-
-Inhalt der
-Bewilligung
-a. Ausgleich
-
-§ 42. 1 Die Hochschulleitung kann die Bewilligung mit Auflagen
-zur Kompensation beanspruchter Arbeitszeit erteilen. In Ausnahmefällen kann sie die Herabsetzung des Beschäftigungsgrades anordnen.
-2 Ist eine Kompensation nicht oder nur teilweise möglich, legt die
-Hochschulleitung einen angemessenen Betrag als Ausgleich fest.
 
 b. Abgeltung
 
@@ -380,16 +379,19 @@ Werken fest.
 der Verwertung der Erfindung, des Designs oder des urheberrechtlich
 geschützten Werks.
 
+Rechtsübertragung
+
+§ 48. 1 Angestellte, denen die Hochschule das Nutzungsrecht an
+einer Erfindung, das Designrecht oder die Verwertungsrechte aus
+urheberrechtlich geschützten Werken überträgt, leisten auf den Einnahmen der Verwertung eine angemessene Abgabe.
+2 Sie melden die Einnahmen der Hochschulleitung jeweils auf
+Ende eines Jahres.
 8
 
 Personalverordnung der Zürcher Fachhochschule (PVF)
 
 414.112
 
-§ 48. 1 Angestellte, denen die Hochschule das Nutzungsrecht an Rechtseiner Erfindung, das Designrecht oder die Verwertungsrechte aus übertragung
-urheberrechtlich geschützten Werken überträgt, leisten auf den Einnahmen der Verwertung eine angemessene Abgabe.
-2 Sie melden die Einnahmen der Hochschulleitung jeweils auf
-Ende eines Jahres.
 3 Die Hochschulleitung legt die Abgabe fest. Sie berücksichtigt
 dabei die Beanspruchung von Personal und Infrastruktur der Hochschule sowie weitere Kosten im Zusammenhang mit der Entstehung
 des übertragenen Nutzungsrechts.
@@ -412,17 +414,7 @@ semester
 § 52. Assistierende, die am 31. Juli 2008 in Lohnklasse 17 einge- Assistierende
 reiht sind, verbleiben für die Dauer ihrer Anstellung als Assistierende
 in dieser Lohnklasse.
-
-1. 7. 15 - 89
-
-9
-
-414.112
-Inkrafttreten
-
-Personalverordnung der Zürcher Fachhochschule (PVF)
-
-§ 53. 1 Diese Verordnung, ausgenommen § 34, tritt am 1. August
+§ 53. 1 Diese Verordnung, ausgenommen § 34, tritt am 1. August Inkrafttreten
 2008 in Kraft.
 2 § 34 tritt am 1. August 2009 in Kraft.
 
@@ -431,10 +423,13 @@ Personalverordnung der Zürcher Fachhochschule (PVF)
 OS 63, 428; Begründung siehe ABl 2008, 1327. Inkrafttreten: 1. August 2008.
 LS 177.10.
 3 LS 414.10.
-4 Inkrafttreten von § 34: 1. August 2009.
+4 Inkrafttreten: 1. August 2009.
 5 Fassung gemäss RRB vom 29. April 2009 (OS 64, 241; ABl 2009, 665). In Kraft
 seit 1. Juli 2009.
-6 Heute: BVK Personalvorsorge des Kantons Zürich.
+6 Fassung gemäss RRB vom 23. November 2016 (OS 72, 43; ABl 2016-12-09).
+In Kraft seit 1. März 2017.
 2
 
-10
+1. 4. 17 - 96
+
+9
