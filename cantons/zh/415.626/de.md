@@ -1,224 +1,268 @@
 ---
 jurisdiction: "ZH"
 number: "415.626"
-title: "Verordnung über den Weiterbildungsstudiengang «Master of Advanced Studies in Real Estate» an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
+title: "Verordnung über den Weiterbildungsstudiengang MAS in Real Estate an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2015-07-01"
-source: "https://zh.odat.ch/cc/415.626-089.html"
+version: "2017-03-01"
+source: "https://zh.odat.ch/cc/415.626-097.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23754"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über den Weiterbildungsstudiengang «Master of Advanced Studies in Real Estate» an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich
+Verordnung über den Weiterbildungsstudiengang MAS in Real Estate an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich
 
-(vom 8. März 2010)[^1]
+(vom 30. Januar 2017)[^1][^2]
 
 Der Universitätsrat beschliesst:
 
 # I. Grundlagen
 
-###### § 1 Trägerschaft und verliehener Titel
+###### § 1 Anwendungsbereich
 
-Die Trägerschaft obliegt der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich. Den erfolgreichen Absolventinnen und Absolventen wird der Titel «Master of Advanced Studies UZH in Real Estate» (MAS UZH Real Estate) verliehen.
+Diese Verordnung regelt die Durchführung und die Organisation des Weiterbildungsstudiengangs MAS in Real Estate an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich. Der Leitende Ausschuss erlässt ausführende Bestimmungen.
 
-###### § 2 Zielsetzung
+###### § 2 Trägerschaft und verliehener Titel
 
-<sup>1</sup> Der Studiengang ist eine berufsbegleitende universitäre Weiterbildung mit dem Zweck, Kenntnisse und Fertigkeiten auf der Basis der gegenwärtig verfügbaren wissenschaftlichen Evidenz im Bereich der Immobilienökonomie zu vermitteln.
+Die Trägerschaft obliegt der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich. Sie verleiht den erfolgreichen Absolventinnen und Absolventen den Titel «Master of Advanced Studies UZH in Real Estate» (MAS UZH).
 
-<sup>2</sup> Der Studiengang verbindet akademische Lehre und Forschung mit unternehmerischer Praxis und fördert gleichzeitig fachliche, methodische sowie soziale Kompetenzen.
+###### § 3 Zielsetzung
 
-###### § 3 Teilnehmerinnen und Teilnehmer
+<sup>1</sup> Der Studiengang ist eine berufsbegleitende universitäre Weiterbildung mit dem Ziel, Kenntnisse und Fertigkeiten auf der Basis der gegenwärtig verfügbaren wissenschaftlichen Evidenz im Bereich der Immobilienökonomie zu vermitteln. Thematisiert werden die Bereiche Ökonomie, Recht, Bau und Finance sowie operatives und strategisches Management.
 
-<sup>1</sup> Die Teilnehmerinnen und Teilnehmer verfügen über einen Hochschulabschluss auf Masterstufe sowie Berufserfahrung. In Ausnahmefällen können Personen mit einem Hochschulbachelor sowie spezifischer Berufserfahrung oder mit einer gleichwertigen Qualifikation zugelassen werden. Über die Gleichwertigkeit entscheidet die Studienkommission «sur dossier» und abschliessend. Sie kann für Studienbewerberinnen und -bewerber, welche ausnahmsweise aufgrund vergleichbarer Qualifikationen zugelassen werden sollen, die Zulassung von einem erfolgreichen Aufnahmegespräch abhängig machen.
+<sup>2</sup> Der Studiengang verbindet akademische Lehre und Forschung mit der Praxis und fördert gleichzeitig fachliche, methodische sowie soziale Kompetenzen.
 
-<sup>2</sup> Einzelne Module oder Teile davon können einem weiteren Personenkreis der universitären und ausseruniversitären Öffentlichkeit zugänglich gemacht werden. Der Besuch einzelner Module kann nicht zum Erwerb von Kreditpunkten für einen späteren Abschluss genutzt werden.
+###### § 4 Zulassung zum Studiengang
 
-<sup>3</sup> Pro Studiengang werden maximal 45 Studierende zugelassen.
+<sup>1</sup> Die Teilnehmenden verfügen über einen Hochschulabschluss auf Masterstufe sowie Berufserfahrung. In Ausnahmefällen können Personen mit einem Hochschulbachelor sowie spezifischer Berufserfahrung im Immobilienbereich oder mit einer gleichwertigen Qualifikation zugelassen werden. Über die Gleichwertigkeit entscheidet die Studiengangkommission «sur dossier» und abschliessend. Sie kann für Studienbewerberinnen und Studienbewerber, welche ausnahmsweise zugelassen werden sollen, die Zulassung von einem erfolgreichen Aufnahmegespräch abhängig machen.
 
-<sup>4</sup> Die Studienkommission erlässt eine Richtlinie, welche das Aufnahmeverfahren regelt.
+<sup>2</sup> Einzelne Module oder Teile davon können einem weiteren Personenkreis der universitären oder ausseruniversitären Öffentlichkeit zugänglich gemacht werden. Der Besuch einzelner Module führt nicht zu einem Abschluss.
+
+<sup>3</sup> Zum Studiengang werden in der Regel insgesamt maximal 45 Weiterbildungsstudierende zugelassen. Diese werden an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich immatrikuliert.
+
+<sup>4</sup> Es besteht kein Anspruch auf Zulassung.
 
 # II. Organisation
 
-###### § 4 Fakultät
+###### § 5 Wirtschaftswissenschaftliche Fakultät
 
-<sup>1</sup> Die Wirtschaftswissenschaftliche Fakultät übt die Aufsicht über den Studiengang aus.
+<sup>1</sup> Die Wirtschaftswissenschaftliche Fakultät übt die Aufsicht über den Studiengang aus. Der Studiengang unterliegt den Qualitätsanforderungen der Universität Zürich.
 
-<sup>2</sup> Die Fakultät wählt die Präsidentin oder den Präsidenten des Leitenden Ausschusses aus ihren Reihen. Auf Vorschlag der Präsidentin oder des Präsidenten bestimmt sie die Mitglieder des Leitenden Ausschusses.
+<sup>2</sup> Die Fakultät wählt die Präsidentin oder den Präsidenten des Leitenden Ausschusses aus ihren Reihen und auf deren oder dessen Vorschlag die übrigen Mitglieder.
 
-<sup>3</sup> Sie verleiht den Titel «Master of Advanced Studies UZH in Real Estate» (MAS UZH Real Estate).
+<sup>3</sup> Die Wirtschaftswissenschaftliche Fakultät verleiht den Titel «Master of Advanced Studies UZH in Real Estate».
 
-###### § 5 Leitender Ausschuss
+###### § 6 Leitender Ausschuss
 
-<sup>1</sup> Der Leitende Ausschuss besteht aus vier bis acht Mitgliedern sowie einer Präsidentin oder einem Präsidenten. Er setzt sich aus mindestens zwei Professorinnen oder Professoren der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich sowie aus anerkannten Fachleuten zusammen, welche an Universitäten, im Immobilienmarkt oder ähnlichen Institutionen tätig sind. Die Präsidentin oder der Präsident hat bei Stimmengleichheit den Stichentscheid.
+<sup>1</sup> Der Leitende Ausschuss besteht aus vier bis acht Mitgliedern sowie zusätzlich einer Präsidentin oder einem Präsidenten. Die Studiengangleiterin oder der Studiengangleiter nimmt an den Sitzungen mit beratender Stimme teil.
 
-<sup>2</sup> Die Mitglieder werden auf vier Jahre gewählt. Wiederwahl ist zulässig.
+<sup>2</sup> Mindestens die Hälfte der Mitglieder sind wissenschaftlich an der Universität Zürich tätig, davon mindestens zwei als ordentliche oder ausserordentliche Professorinnen oder Professoren der Wirtschaftswissenschaftlichen Fakultät. Die übrigen sind anerkannte Fachleute aus der Immobilienökonomie, welche an universitären Hochschulen oder in der Praxis tätig sind.
 
-<sup>3</sup> Er hat insbesondere folgende Aufgaben:
+<sup>3</sup> Die Präsidentin oder der Präsident wird von der Wirtschaftswissenschaftlichen Fakultät gewählt. Sie oder er ist Mitglied der Wirtschaftswissenschaftlichen Fakultät und hat bei Stimmengleichheit den Stichentscheid. Sie oder er beruft die Sitzungen des Leitenden Ausschusses ein und leitet diese.
+
+<sup>4</sup> Die Mitglieder werden auf vier Jahre gewählt. Wiederwahl ist zulässig.
+
+<sup>5</sup> Der Leitende Ausschuss hat insbesondere folgende Aufgaben:
 
 - a. strategische Ausrichtung und Weiterentwicklung des Programms,
-- b. Erlass weiterer Richtlinien,
-- c. Wahl der Mitglieder der Studienkommission,
-- d. Ernennung der Studiengangleiterin oder des Studiengangleiters,
-- e. Regelung der Qualitätssicherung, insbesondere Bestimmung der Evaluationskriterien und der zu erreichenden Prüfungsleistungen bzw. Festlegung der Kreditpunkte für die einzelnen Module,
-- f. Genehmigung des Budgets, der Studien- und Kursgelder, der Dozierendenhonorare und der Jahresrechnung sowie Bewilligung von Ausgaben ausserhalb des Budgets,
-- g. Entscheid über die Annahme von Geldern aus der Wirtschaft, vorbehältlich § 14 des Finanzreglements der Universität Zürich[^2],
-- h. Vorschläge der Präsidentin oder des Präsidenten an die Trägerfakultät für die Bestellung der Mitglieder des Leitenden Ausschusses und dessen Präsidiums,
-- i. Genehmigung des jährlichen Rechenschaftsberichts,
-- k. Nomination des Beirats.
+- b. Genehmigung des Lehrplans und der Zuordnung von ECTS Credits,
+- c. Entscheid über die wissenschaftliche Kooperation mit anderen Institutionen,
+- d. Wahl der Mitglieder der Studiengangkommission auf Antrag der Präsidentin bzw. des Präsidenten,
+- e. Ernennung der Studiengangleiterin bzw. des Studiengangleiters auf Antrag der Präsidentin bzw. des Präsidenten,
+- f. Regelung der Qualitätssicherung gemäss den Standards der Wirtschaftswissenschaftlichen Fakultät, insbesondere durch die Festlegung der Zulassungsprinzipien und Bestimmung der Evaluationskriterien,
+- g. Genehmigung des Budgets, der Studien- und Kursgebühren, der Dozierendenhonorare und der Jahresrechnung sowie Bewilligung von Ausgaben ausserhalb des Budgets,
+- h. Entscheid über die Annahme von Geldern aus der Wirtschaft, vorbehältlich des Finanzreglements der Universität Zürich[^3],
+- i. Entscheid über die Annahme und die Vergabe von gestifteten Stipendien von privaten Institutionen unter Berücksichtigung der Leitlinien der Stipendiengeber,
+- j. Genehmigung des Rechenschaftsberichts,
+- k. Antrag an die Wirtschaftswissenschaftliche Fakultät auf Verleihung des Titels «Master of Advanced Studies UZH in Real Estate»,
+- l. Nomination des Beirats.
 
-<sup>4</sup> Der Leitende Ausschuss ist für alle Bereiche zuständig, soweit diese nicht in die Zuständigkeit anderer Organe fallen.
+<sup>6</sup> Der Leitende Ausschuss ist für alle Bereiche zuständig, soweit diese nicht in die Zuständigkeit anderer Organe fallen.
 
-<sup>5</sup> Der Leitende Ausschuss kann zur inhaltlichen Unterstützung einen Beirat aus Persönlichkeiten aus der immobilienwirtschaftlichen Forschung und Praxis wählen.
+<sup>7</sup> Der Leitende Ausschuss kann zur inhaltlichen Unterstützung einen Beirat aus Persönlichkeiten aus der Immobilienökonomie wählen.
 
-###### § 6 Beirat
+###### § 7 Beirat
 
-<sup>1</sup> Der Beirat besteht aus mindestens drei Expertinnen und Experten aus dem Bereich der Immobilienökonomie. Die Amtszeit der gewählten Mitglieder beträgt drei Jahre. Wiederwahl ist zulässig. Der Beirat konstituiert sich selbst.
+<sup>1</sup> Der Beirat besteht aus mindestens drei Expertinnen und Experten aus dem Bereich der Immobilienökonomie. Die Amtszeit der gewählten Mitglieder beträgt vier Jahre. Wiederwahl ist zulässig. Der Beirat konstituiert sich selbst.
 
-<sup>2</sup> Der Beirat hat beratende Funktion und unterstützt den Leitenden Ausschuss sowie die Studiengangleiterin oder den Studiengangleiter.
+<sup>2</sup> Der Beirat hat beratende Funktion und unterstützt den Leitenden Ausschuss sowie die Studiengangleitung.
 
-###### § 7 Studienkommission
+###### § 8 Studiengangkommission
 
-<sup>1</sup> Die Studienkommission besteht aus drei bis sieben Mitgliedern. Sie setzt sich zusammen aus mindestens zwei Professorinnen oder Professoren, von denen eine oder einer zwingend der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich angehören muss, sowie der Studiengangleiterin oder dem Studiengangleiter. Die Studiengangleiterin oder der Studiengangleiter leitet die Studienkommission. Sie oder er kann eine Expertin oder einen Experten einer Akkreditierungsagentur zulassen, die oder der aber kein Stimmrecht besitzt.
+<sup>1</sup> Die Studiengangkommission besteht aus zwei bis sechs Mitgliedern sowie zusätzlich einer Präsidentin oder einem Präsidenten.
 
-<sup>2</sup> Die Mitglieder werden auf vier Jahre gewählt. Wiederwahl ist zulässig.
+<sup>2</sup> Unter den Mitgliedern der Studiengangkommission befinden sich neben der Präsidentin oder dem Präsidenten mindestens ein weiteres Mitglied der Wirtschaftswissenschaftlichen Fakultät, die Studiengangleiterin oder der Studiengangleiter sowie weitere Fachpersonen aus dem Bereich der Immobilienökonomie.
 
-<sup>3</sup> Sie hat insbesondere folgende Aufgaben:
+<sup>3</sup> Die Präsidentin oder der Präsident wird vom Leitenden Ausschuss gewählt. Sie oder er ist Mitglied der Wirtschaftswissenschaftlichen Fakultät und hat bei Stimmengleichheit den Stichentscheid. Sie oder er beruft die Sitzungen der Studiengangkommission ein und leitet diese.
 
-- a. Entscheid über die Zulassung von Teilnehmerinnen und Teilnehmern zum Weiterbildungsprogramm,
-- b. Entscheid über abzulegendes Aufnahmegespräch,
-- c. Entscheid über die Annahme und die Vergabe von privaten Institutionen gestifteter Stipendien unter Berücksichtigung der Leitlinien der Stipendiengeber,
-- d. Entscheid über die Anrechnung von Kreditpunkten aus einem äquivalenten in- oder ausländischen Programm,
-- e. Entscheid über die Anerkennung von erbrachten Prüfungsleistungen,
-- f. Entscheid über das Lehrprogramm und die Zuordnung der ECTS-Punkte,
-- g. Antrag an die Fakultät zur Verleihung des Titels «Master of Advanced Studies UZH in Real Estate».
+<sup>4</sup> Die Studiengangkommission ist insbesondere verantwortlich für:
 
-###### § 8 Studiengangleitung
+- a. Erstellung des Lehrplans zuhanden des Leitenden Ausschusses,
+- b. Entscheid über die Zulassung von Studierenden auf Antrag der Studiengangleiterin oder des Studiengangleiters,
+- c. Entscheid über ein abzulegendes Aufnahmegespräch,
+- d. Entscheid über die Anrechnung von ECTS Credits aus äquivalenten Programmen von in- oder ausländischen universitären Hochschulen,
+- e. Entscheid über die Anerkennung von erbrachten Leistungsnachweisen,
+- f. Wahl der Dozierenden und Erteilung der erforderlichen Aufträge.
 
-<sup>1</sup> Die Studiengangleiterin oder der Studiengangleiter ist für die operative Führung des Studiengangs verantwortlich. Zusammen mit der Präsidentin oder dem Präsidenten des Leitenden Ausschusses vertritt sie oder er den Studiengang nach aussen.
+###### § 9 Studiengangleiterin oder Studiengangleiter
+
+<sup>1</sup> Die Studiengangleiterin oder der Studiengangleiter ist für die operative Führung des Weiterbildungsstudiengangs verantwortlich. Zusammen mit der Präsidentin oder dem Präsidenten des Leitenden Ausschusses vertritt sie oder er den Studiengang nach aussen.
 
 <sup>2</sup> Die Studiengangleiterin oder der Studiengangleiter ist insbesondere verantwortlich für:
 
-- a. Pflege des Kontaktes mit den Dozentinnen und Dozenten und Erteilung der erforderlichen Lehraufträge,
-- b. Entwicklung von Lehrkonzepten,
-- c. Förderung der Zusammenarbeit zwischen den Dozentinnen und Dozenten,
-- d. Anstellung und Führung der Mitarbeiterinnen und Mitarbeiter des Studiengangs,
-- e. Vorbereitung und Leitung der Sitzungen der Studienkommission,
-- f. Meldung der Studierenden an die Fachstelle für Weiterbildung der Universität Zürich zur Immatrikulation,
-- g. Ausarbeitung von Vorschlägen für Studienprogramme, Studiengelder und zur Qualitätssicherung, Konzeption und Führung der Homepage,
-- h. Organisation und Führung des Kreditpunktesystems,
-- i. Erstellung des Budgets und der Rechnungen pro Jahr und Studiengang,
-- k. Erstellung eines jährlichen Rechenschaftsberichtes,
-- l. Evaluation der Studientätigkeit,
-- m. Pflege des Kontaktes zu den Ehemaligen der Weiterbildung sowie mit der Wirtschaft und den Aufsichtsbehörden.
+- a. Organisation und Durchführung des Studiengangs,
+- b. Beratung der Studierenden in Bezug auf den Weiterbildungsstudiengang und den damit verbundenen Studienleistungen,
+- c. Antrag an die Studiengangkommission über die zuzulassenden Studierenden,
+- d. Abwicklung der Studierendenadministration,
+- e. Marktforschung und Ausarbeitung von Vorschlägen für Lehrkonzepte, Studienprogramme, Studiengelder und zur Qualitätssicherung,
+- f. Organisation und Führung des European Credit Transfer Systems (ECTS),
+- g. Pflege des Kontaktes mit den gegenwärtigen und künftigen Dozierenden und Förderung der Zusammenarbeit zwischen den Dozierenden,
+- h. Evaluation der einzelnen Module sowie des gesamten Studiengangs,
+- i. Erstellung des Budgets und der Rechnungen pro Jahr und Durchgang sowie des Rechenschaftsberichtes,
+- j. Überwachung des Budgets und der Jahresrechnung,
+- k. Anstellung und Führung der Mitarbeiterinnen und Mitarbeiter des Studiengangs,
+- l. Vorbereitung der Sitzungen des Leitenden Ausschusses und der Studiengangkommission,
+- m. Pflege des Kontaktes mit den Ehemaligen der Weiterbildung sowie mit den entsprechenden Verbänden.
 
-<sup>3</sup> Die Studiengangleiterin oder der Studiengangleiter kann Entscheidungskompetenzen an ein Mitglied der Studienkommission übertragen.
+###### § 10 Lehrkörper
 
-###### § 9 Lehrkörper
-
-<sup>1</sup> Der Lehrkörper besteht aus Dozentinnen und Dozenten der Universität Zürich sowie aus externen Referentinnen und Referenten, die als Dozentinnen und Dozenten an anderen Universitäten und Hochschulen oder in der Praxis tätig sind. Die Kernthemen werden vorwiegend von Dozentinnen und Dozenten der Universität Zürich übernommen. Die Auswahl des Lehrkörpers gewährleistet die inhaltliche Verbindung mit der Forschung an der Universität Zürich.
+<sup>1</sup> Der Lehrkörper besteht aus Dozierenden der Universität Zürich sowie aus beigezogenen Referentinnen und Referenten anderer Hochschulen und weiteren Fachpersonen aus dem Bereich Immobilienökonomie. Die Kernthemen werden vorwiegend von Dozierenden der Universität Zürich übernommen. Die Auswahl des Lehrkörpers gewährleistet die inhaltliche Verbindung mit der Forschung an der Universität Zürich.
 
 <sup>2</sup> Der Lehrkörper wird für seine Tätigkeit separat entschädigt.
 
-<sup>3</sup> Für Dozentinnen und Dozenten der Universität Zürich besteht kein Anspruch und keine Verpflichtung zur Mitwirkung an der Weiterbildung.
+<sup>3</sup> Für die Dozierenden der Universität Zürich besteht weder ein Anspruch noch eine Verpflichtung zur Mitwirkung am Weiterbildungsstudiengang.
 
-# III. Studiengang
+# III. Module, ECTS Credits und Leistungsnachweise
 
-###### § 10 Programm
+###### § 11 Module
 
-<sup>1</sup> Das Programm dauert ca. 18 Monate inklusive einer Abschlussarbeit.
+Der Stoff gliedert sich in inhaltlich und zeitlich kohärente Module, die in Deutsch oder Englisch angeboten werden. Die Ziele und die Inhalte der Module werden in der Ausschreibung des Studiengangs definiert. Der Leitende Ausschuss kann Teile des Weiterbildungsstudiengangs an in- oder ausländischen universitären Hochschulen durchführen lassen.
 
-<sup>2</sup> Der Studiengang vermittelt insbesondere Grundlagenwissen und angewandtes immobilienbezogenes Wissen in den Fächern Ökonomie, Recht, Architektur, Finance und Management.
+###### § 12 European Credit Transfer System
 
-<sup>3</sup> Der Studiengang ist hinsichtlich seiner inhaltlichen Ausrichtung, der internationalen Perspektive und der didaktisch-methodischen Umsetzung periodisch zu überprüfen. Er unterliegt den Qualitätsanforderungen der Universität Zürich.
+<sup>1</sup> Die Studienleistungen werden gemäss dem European Credit Transfer and Accumulation System (ECTS) bemessen.
 
-###### § 11 Kreditpunkte
+<sup>2</sup> ECTS Credits werden für bestandene Module sowie für die angenommene Abschlussarbeit vergeben.
 
-<sup>1</sup> Für den Titel «Master of Advanced Studies UZH in Real Estate» müssen mindestens 70 Kreditpunkte gemäss ECTS-Richtlinien erworben werden.
+<sup>3</sup> Ein ECTS Credit entspricht einer Arbeitsleistung von etwa 30 Stunden.
 
-<sup>2</sup> Der Stoff gliedert sich in Module. Die Ziele und die Inhalte der Module werden in der jeweiligen Kursausschreibung beschrieben.
+<sup>4</sup> Auf Antrag entscheidet die Studiengangkommission über die Anrechnung von maximal 10 ECTS Credits aus einem äquivalenten Programm einer in- oder ausländischen universitären Hochschule.
 
-<sup>3</sup> Kreditpunkte werden für bestandene Module sowie für die angenommene Abschlussarbeit vergeben. Ein Kreditpunkt entspricht dabei einer Arbeitsleistung von ca. 30 Stunden.
+<sup>5</sup> Angerechnet werden nur ECTS Credits, jedoch keine Noten.
 
-<sup>4</sup> Auf Antrag entscheidet der Leitende Ausschuss über die Anrechnung von maximal 10 Kreditpunkten aus einem äquivalenten in- oder ausländischen Programm.
+###### § 13 Leistungsnachweise
 
-###### § 12 Leistungsnachweise
-
-<sup>1</sup> Ein Modul gilt dann als bestanden, wenn der dazugehörige Leistungsnachweis mit Erfolg erbracht worden ist. Ein Leistungsnachweis besteht insbesondere aus:
+<sup>1</sup> Ein Modul gilt dann als bestanden, wenn der dazugehörige Leistungsnachweis mit Erfolg erbracht worden ist. Ein Leistungsnachweis kann insbesondere bestehen aus:
 
 - a. mündlichen oder schriftlichen Prüfungen über den Stoff eines Moduls,
 - b. Referaten im Rahmen eines Moduls,
 - c. schriftlichen Arbeiten im Rahmen eines Moduls,
-- d. dem Nachweis von im Selbststudium erbrachten Studienleistungen.
+- d. Falldokumentationen.
 
-<sup>2</sup> Die Bewertung der Leistungsnachweise erfolgt durch die Dozierenden, welche die Veranstaltungen durchgeführt haben.
+<sup>2</sup> Die jeweilige Form des Leistungsnachweises wird von der Studiengangleitung in Absprache mit den zuständigen Dozierenden festgelegt.
 
-<sup>3</sup> Ein ungenügender Leistungsnachweis kann einmal wiederholt werden. Die Wiederholung muss innert eines Monats ab Kenntnis des Nichtbestehens am nächstmöglichen Termin stattfinden. Ansonsten gilt er als definitiv nicht bestanden.
+<sup>3</sup> Schriftliche Arbeiten sind zusätzlich in elektronischer Form einzureichen. Die Arbeit kann mit entsprechender Software auf unredliche Handlungen überprüft werden.
 
-<sup>4</sup> Die Studierenden erhalten am Ende des Semesters eine Aufstellung über die bisher erworbenen Kreditpunkte. Diese Mitteilung unterliegt bezüglich der neuen Leistungsausweise der Einsprache an die Studienkommission. Die Einsprache ist innert 30 Tagen einzureichen. Der Einspracheentscheid der Studienkommission unterliegt dem Rekurs an die Rekurskommission der Zürcher Hochschulen.
+<sup>4</sup> Die Bewertung der Leistungsnachweise erfolgt durch die Dozierenden, welche die entsprechende Veranstaltung durchgeführt haben.
 
-###### § 13 Abschlussarbeit
+<sup>5</sup> Ein ungenügender Leistungsnachweis kann einmal am nächstmöglichen Termin, spätestens nach drei Monaten ab Kenntnis des Nichtbestehens, wiederholt werden. Andernfalls gilt er als definitiv nicht bestanden.
 
-<sup>1</sup> Die Studierenden verfassen eine Abschlussarbeit.
+###### § 14 Abmeldung
 
-<sup>2</sup> Die Abschlussarbeit gilt als obligatorischer Leistungsnachweis gemäss § 12.
+<sup>1</sup> Tritt vor Beginn eines Leistungsnachweises ein zwingender, unvorhersehbarer und unabwendbarer Verhinderungsgrund ein, ist der Studiengangleiterin oder dem Studiengangleiter unverzüglich ein schriftliches, begründetes und mit einer entsprechenden Bestätigung (insbesondere einem ärztlichen Zeugnis) versehenes Abmeldegesuch einzureichen.
 
-###### § 14 Abmeldung von Leistungsnachweisen
+<sup>2</sup> Tritt ein solcher Verhinderungsgrund unmittelbar vor oder während eines Leistungsnachweises ein, so ist dies der Examinatorin oder dem Examinator bzw. der Aufsicht mitzuteilen. Das Abmeldegesuch bzw. die schriftliche Mitteilung ist innerhalb von zwei Arbeitstagen zusammen mit den entsprechenden Bestätigungen (insbesondere einem ärztlichen Zeugnis) der Studiengangleiterin oder dem Studiengangleiter einzureichen.
 
-<sup>1</sup> Tritt vor oder während der Erbringung eines Leistungsnachweises ein zwingender, unvorhersehbarer oder unabwendbarer Verhinderungsgrund ein, ist der Studiengangleiterin oder dem Studiengangleiter unverzüglich ein schriftliches, begründetes und mit einer entsprechenden Bestätigung (z.B. einem ärztlichen Zeugnis) versehenes Abmeldegesuch einzureichen. Im Zweifelsfall kann eine vertrauensärztliche Abklärung verlangt werden.
+<sup>3</sup> Im Zweifelsfall kann eine vertrauensärztliche Abklärung verlangt werden.
 
-<sup>2</sup> Wird das Abmeldegesuch von der Studiengangleiterin oder dem Studiengangleiter abgelehnt, gilt der Leistungsnachweis als nicht bestanden.
+<sup>4</sup> Die Geltendmachung von Abmeldungsgründen, die sich auf einen bereits abgelegten Leistungsnachweis beziehen, ist ausgeschlossen.
 
-<sup>3</sup> Die verspätete Geltendmachung von Abmeldungsgründen, die sich auf einen bereits abgelegten Leistungsnachweis beziehen, ist ausgeschlossen.
+<sup>5</sup> Über die Genehmigung einer Abmeldung oder eines Abbruchs des Leistungsnachweises entscheidet die Studiengangleiterin oder der Studiengangleiter. Wird das Abmeldegesuch abgelehnt, gilt der Leistungsnachweis als nicht bestanden.
 
-<sup>4</sup> Bleibt eine Studierende oder ein Studierender der Erbringung eines Leistungsnachweises unabgemeldet fern, gilt der Leistungsnachweis als nicht bestanden.
+<sup>6</sup> Bleibt eine Studentin oder ein Student der Erbringung eines Leistungsnachweises unabgemeldet fern, gilt dieser als nicht bestanden.
 
-###### § 15[^3] Benotung
+###### § 15 Benotung
 
 <sup>1</sup> Die Leistungsnachweise sowie die Abschlussarbeit werden in der Regel mit den Noten 1 bis 6 bewertet. Halbe Noten sind zulässig. Noten unter 4 sind ungenügend. Nicht benotete Leistungsnachweise werden mit «bestanden» oder «nicht bestanden» bewertet.
 
-<sup>2</sup> Die Schlussnote errechnet sich aus dem gewichteten Mittel der Einzelnoten.
+<sup>2</sup> Es müssen mindestens 50% der ECTS Credits aus benoteten Modulen stammen.
+
+<sup>3</sup> Die Gesamtnote errechnet sich aus dem gewichteten Mittel aller Einzelnoten. Sie wird exakt berechnet und auf eine Kommastelle gerundet.
 
 ###### § 16 Betrugshandlungen
 
-<sup>1</sup> Bei Betrugshandlungen, insbesondere bei der Verwendung unerlaubter Hilfsmittel, bei Plagiaten oder bei unrichtigen oder unvollständigen Angaben zur Zulassung, erklärt die Studiengangleitung den Leistungsnachweis oder die entsprechende Arbeit als nicht bestanden oder einen ausgestellten Ausweis als ungültig.
+<sup>1</sup> Bei Betrugshandlungen, insbesondere wenn jemand unerlaubte Hilfsmittel mitbringt oder verwendet oder sich bei der Durchführung des Leistungsnachweises unerlaubterweise unterhält, ein Plagiat einreicht oder aufgrund von unrichtigen oder unvollständigen Angaben zugelassen wurde, erklärt die Studiengangkommission den Leistungsnachweis als nicht bestanden, die Zulassung als erschlichen oder einen ausgestellten Ausweis als ungültig.
 
-<sup>2</sup> Wurde aufgrund des ungültig erklärten Leistungsnachweises oder der Abschlussarbeit ein Titel gemäss § 1 verliehen, so wird dieser aufgrund eines Fakultätsbeschlusses aberkannt; allfällig bereits ausgestellte Urkunden werden eingezogen.
+<sup>2</sup> Wurde die Zulassung als erschlichen erklärt, erfolgt sofort ein Ausschluss aus dem Studiengang.
 
-# IV. Abschluss
+<sup>3</sup> Wurde aufgrund des als nicht bestanden erklärten Leistungsnachweises oder aufgrund der erschlichenen Zulassung ein Titel gemäss § 2 verliehen, so wird dieser aufgrund eines Fakultätsbeschlusses aberkannt; allfällig bereits ausgestellte Urkunden werden eingezogen.
 
-###### § 17 Titel «Master of Advanced Studies UZH in Real Estate»
+<sup>4</sup> Die Studiengangkommission beschliesst, ob ein Disziplinarverfahren beantragt werden soll.
 
-<sup>1</sup> Der Titel eines «Master of Advanced Studies UZH in Real Estate» wird verliehen, wenn mindestens 70 Kreditpunkte erzielt sind, die Abschlussarbeit angenommen worden ist sowie die Studienganggebühren vollumfänglich geleistet wurden.
+###### § 17 Rechtsmittel
 
-<sup>2</sup> Studierende, denen der Titel nicht verliehen wird, erhalten einen Nachweis oder gegebenenfalls ein Zertifikat über die erbrachten Leistungen.
+Die Studierenden erhalten nach jedem Leistungsnachweis eine Aufstellung über die bisher erworbenen ECTS Credits. Gegen die Aufstellung kann bezüglich der neu darin aufgeführten Leistungen innert einer Frist von 30 Tagen Einsprache bei der Studiengangkommission erhoben werden. Gegen den Entscheid der Studiengangkommission ist ein Rekurs an die Rekurskommission der Zürcher Hochschulen innert 30 Tagen möglich.
+
+# IV. Studienabschluss
+
+###### § 18 Master of Advanced Studies UZH in Real Estate (MAS UZH)
+
+<sup>1</sup> Der MAS-Studiengang umfasst 80 bis 110 Studientage und dauert in der Regel 3 Semester.
+
+<sup>2</sup> Der MAS-Titel wird verliehen, wenn mindestens 70 ECTS Credits erworben worden sind, die Abschlussarbeit mit Erfolg bestanden wurde sowie die Studiengebühren vollumfänglich geleistet wurden.
+
+<sup>3</sup> Studierende, denen der Titel nicht verliehen wird, erhalten einen Nachweis über die im MAS-Studiengang erbrachten Leistungen.
+
+###### § 19 Abschlussarbeit
+
+<sup>1</sup> Die Abschlussarbeit besteht in der Regel aus einer wissenschaftlichen Abhandlung eines Themas aus der Immobilienökonomie. Sie ergibt 13 ECTS Credits.
+
+<sup>2</sup> Eine ungenügende Abschlussarbeit kann einmal innerhalb von fünf Monaten ab Kenntnis des Nichtbestehens und mit einem neuen Thema wiederholt werden. Andernfalls gilt sie als definitiv nicht bestanden.
+
+<sup>3</sup> Die Abschlussarbeit ist zusätzlich in elektronischer Form einzureichen. Die Arbeit kann mit entsprechender Software auf unredliche Handlungen überprüft werden.
+
+<sup>4</sup> Die Abschlussarbeit wird von einer Dozentin oder einem Dozenten betreut und bewertet.
+
+###### § 20 Diploma Supplement
+
+Zu jedem Abschluss wird ein Diploma Supplement (Diplomzusatz) in deutscher und englischer Sprache ausgestellt.
 
 # V. Finanzen
 
-###### § 18 Studiengebühren
+###### § 21 Studiengebühren
 
-<sup>1</sup> Der Studiengang ist kostendeckend durchzuführen. Die Studiengangleiterin oder der Studiengangleiter setzt zur Erreichung der Kostendeckung die in jedem Semester minimal erforderliche Zahl von Neueintretenden fest. Wird diese Zahl nicht erreicht, wird im betreffenden Semester keine neue Durchführung angeboten.
+<sup>1</sup> Der Studiengang ist kostendeckend durchzuführen. Der Leitende Ausschuss setzt zur Erreichung der Kostendeckung die minimal erforderliche Zahl der Studierenden fest.
 
 <sup>2</sup> Die Kosten werden von den Studierenden und den Teilnehmenden einzelner Module oder Teilen davon sowie von allfälligen Sponsoren getragen.
 
-<sup>3</sup> Die Studiengebühren betragen für den MAS-Studiengang zwischen Fr. 20 000 und Fr. 50 000. Die Studiengebühren können auf Antrag an den Leitenden Ausschuss ganz oder teilweise erlassen werden. Der Leitende Ausschuss erlässt entsprechende Richtlinien. Für die Teilnahme an einzelnen Modulen oder Teilen davon legt die Studiengangleiterin oder der Studiengangleiter angemessene Kursgebühren fest.
+<sup>3</sup> Die Studiengebühren für den Studiengang betragen zwischen Fr. 30 000 und Fr. 50 000.
 
-<sup>4</sup> In den Studiengebühren sind mit Ausnahme der nicht während des Studiengangs abgegebenen Lehrmittel sämtliche Gebühren eingeschlossen. Spesen der Teilnehmenden für Übernachtungen, Reisen und Verpflegung sind nicht berücksichtigt.
+<sup>4</sup> Die Kursgebühren für Besuche einzelner Module oder Teilen davon werden vom Leitenden Ausschuss festgelegt.
 
-<sup>5</sup> Die Rechnungsführung richtet sich nach dem Finanzreglement der Universität Zürich[^2].
+<sup>5</sup> Die Studiengebühren können auf Antrag an den Leitenden Ausschuss ganz oder teilweise erlassen werden. Es besteht kein Anspruch auf Reduktion der Studiengebühren bei einer genehmigten Teildispensation aufgrund der Anrechnung von Studienleistungen aus einem äquivalenten Programm einer in- oder ausländischen universitären Hochschule oder bei einem freiwilligen Verzicht der Studentin bzw. des Studenten auf Leistungen des Studiengangs.
 
-###### § 19 Rücktritt
+<sup>6</sup> In den Studiengebühren sind mit Ausnahme der nicht während des Studiengangs abgegebenen Lehrmittel sowie der Reise- und Unterkunftskosten sämtliche Gebühren eingeschlossen.
+
+<sup>7</sup> Die Rechnungsführung richtet sich nach dem Finanzreglement der Universität Zürich[^3].
+
+###### § 22 Rücktritt
 
 <sup>1</sup> Nach Erhalt der Aufnahmebestätigung kann innerhalb von zehn Tagen ohne Kostenfolge vom Studiengang zurückgetreten werden. Danach gelten die gesamten Studiengebühren als geschuldet. Bei einem späteren Rücktritt werden die Studiengebühren nicht zurückerstattet. In Härtefällen entscheidet der Leitende Ausschuss.
 
 <sup>2</sup> Kursgebühren für den Besuch von einzelnen Modulen oder Teilen davon werden bei schriftlicher Abmeldung bis zum Ablauf der Bewerbungsfrist zurückerstattet. Bei Abmeldung nach diesem Datum verfällt der Anspruch auf Rückerstattung.
 
-# VI. Schlussbestimmung
+# VI. Schluss- und Übergangsbestimmungen
 
-###### § 20 Inkrafttreten
+###### § 23 Aufhebung bisherigen Rechts
 
-Die vorliegende Verordnung tritt am 1. April 2010 in Kraft.
+Die Verordnung über den Weiterbildungsstudiengang «Master of Advanced Studies in Real Estate» an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 8. März 2010 wird mit Inkrafttreten der vorliegenden Verordnung aufgehoben.
 
-[^1]: OS 65, 226.
-[^2]: LS 415.112.
-[^3]: Fassung gemäss URB vom 7. April 2015 (OS 70, 231; ABl 2015-04-24). In Kraft seit 1. Juli 2015.
+###### § 24 Übergangsbestimmungen
+
+<sup>1</sup> Die vorliegende Verordnung gilt für alle Studierenden, die den Studiengang ab dem 1. März 2017 aufnehmen.
+
+<sup>2</sup> Die Verordnung über den Weiterbildungsstudiengang «Master of Advanced Studies in Real Estate» an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 8. März 2010 gilt weiterhin für alle Studierenden, die ihr Studium vor dem 1. März 2017 aufgenommen haben.
+
+[^1]: OS 72, 157; Begründung siehe ABl 2017-02-10.
+[^2]: Inkrafttreten: 1. März 2017.
+[^3]: LS 415.112.
