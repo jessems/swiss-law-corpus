@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "700"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2015-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/700/versions/2357/show_as_json"
+version: "2017-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/700/versions/2980/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11565"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zum Bundesgesetz über den Umweltschutz
 
 (EGUSG)
 
-vom 30.03.1998 (Stand 01.06.2015)
+vom 30.03.1998 (Stand 01.03.2017)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -286,10 +286,18 @@ beschliesst:
 <sup>1</sup> Der Kanton leistet im Rahmen der verfügbaren Mittel Beiträge an die anrechenbaren Sanierungskosten, wenn die Sanierung umweltverträglich und wirtschaftlich ist, dem Stand der Technik entspricht und wenn
 
 - a. die Verursacherinnen oder die Verursacher nach Bundesrecht keine Kosten der Untersuchung und Sanierung übernehmen müssen oder
-- b. die Verursacherinnen oder die Verursacher nicht ermittelt werden können oder zahlungsunfähig sind oder
+- b. \* …
 - c. eine Deponie oder ein Standort zu sanieren ist, wo zu einem wesentlichen Teil Siedlungsabfälle abgelagert worden sind.
 
 <sup>2</sup> Der Regierungsrat regelt das Verfahren und die Höhe der Beiträge sowie die anrechenbaren Sanierungskosten.
+
+###### § 32a \* Ausfallkosten
+
+<sup>1</sup> Können die Verursacherinnen und Verursacher nicht ermittelt werden oder sind sie zahlungsunfähig, tragen die Gemeinden deren Anteil an den anrechenbaren Sanierungskosten (Ausfallkosten).
+
+<sup>2</sup> Für die Finanzierung der Ausfallkosten sowie der Kosten, welche die Gemeinden als Verursacherinnen zu tragen haben, erheben die Gemeinden eine Sonderabgabe pro steuerpflichtige Person (natürliche und juristische Personen). Die Höhe der Sonderabgabe richtet sich nach den Ausfallkosten im ganzen Kanton. Die Erhebung der Sonderabgabe wird auf fünf Jahre befristet.
+
+<sup>3</sup> Der Regierungsrat regelt das Nähere in der Verordnung.
 
 # 6 Bodenschutz
 
@@ -384,6 +392,12 @@ beschliesst:
 
 <sup>1</sup> Der Kanton und die Gemeinden beziehen Gebühren für Bewilligungen, Kontrollen und besondere Dienstleistungen nach dem Umweltrecht. Die Ansätze sind in einer Gebührenordnung festzulegen.
 
+###### § 44a \* Abgabe für Deponien und Materialentnahmestellen
+
+<sup>1</sup> Für die Ablagerung von Abfällen auf Deponien entrichten die Inhaberinnen und Inhaber einer Deponie dem Kanton eine Abgabe von maximal 1 Franken pro Tonne Material. Für die Ablagerung von unverschmutztem Aushub- und Ausbruchmaterial entrichten die Inhaberinnen und Inhaber einer Deponie oder einer Materialentnahmestelle dem Kanton eine Abgabe von maximal 50 Rappen pro Tonne Material.
+
+<sup>2</sup> Der Regierungsrat regelt das Nähere, insbesondere die Höhe der Abgaben, in der Verordnung und berücksichtigt dabei die Marktgegebenheiten für das Ablagern von Abfällen sowie von unverschmutztem Aushub- und Ausbruchmaterial.
+
 ###### § 45 \* Öffentlich-rechtliche Eigentumsbeschränkungen
 
 <sup>1</sup> Verfügen die zuständigen kantonalen Behörden öffentlich-rechtliche Eigentumsbeschränkungen gemäss Artikel 962 Absatz 1 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^9], so sind diese im Grundbuch anzumerken.
@@ -443,6 +457,9 @@ K 1998 894 | G 1998 521
 | § 19 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
 | § 20 Abs. 1 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
 | § 20 Abs. 3 | 10.09.2007 | 01.01.2008 | eingefügt | G 2007 342 |
+| § 32 Abs. 1, b. | 12.12.2016 | 01.03.2017 | aufgehoben | G 2017-018 |
+| § 32a | 12.12.2016 | 01.03.2017 | eingefügt | G 2017-018 |
+| § 44a | 12.12.2016 | 01.03.2017 | eingefügt | G 2017-033 |
 | § 45 | 03.11.2014 | 01.06.2015 | geändert | G 2015 1 |
 | § 46 Abs. 2 | 20.11.2000 | 01.01.2002 | geändert | G 2001 1 |
 | § 47 Abs. 1 | 11.09.2006 | 01.01.2007 | geändert | G 2006 277 |
@@ -460,6 +477,9 @@ K 1998 894 | G 1998 521
 | 10.09.2007 | 01.01.2008 | § 20 Abs. 1 | geändert | G 2007 342 |
 | 10.09.2007 | 01.01.2008 | § 20 Abs. 3 | eingefügt | G 2007 342 |
 | 03.11.2014 | 01.06.2015 | § 45 | geändert | G 2015 1 |
+| 12.12.2016 | 01.03.2017 | § 32 Abs. 1, b. | aufgehoben | G 2017-018 |
+| 12.12.2016 | 01.03.2017 | § 32a | eingefügt | G 2017-018 |
+| 12.12.2016 | 01.03.2017 | § 44a | eingefügt | G 2017-033 |
 
 [^1]: SR 814.01
 [^2]: GR 1997 912
