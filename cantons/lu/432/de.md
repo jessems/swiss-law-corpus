@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/53701/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/53702/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10095"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 432
 Verordnung
 zum Gesetz über die Berufsbildung
 und die Weiterbildung
-vom 6. Juni 2006 (Stand 1. September 2014)
+vom 6. Juni 2006 (Stand 1. März 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 20051,
@@ -229,8 +229,7 @@ sind.
 
 3
 
-Bei Streitigkeiten der Lehrvertragsparteien versucht die Dienststelle Berufs- und Weiterbildung zu vermitteln. Für Entscheide in solchen Streitsachen sind die Gerichte
-zuständig.
+Bei Streitigkeiten der Lehrvertragsparteien versucht die Dienststelle Berufs- und Weiterbildung zu vermitteln. Für Entscheide in solchen Streitsachen sind die Gerichte zuständig.
 
 § 13
 
@@ -290,7 +289,8 @@ und des Übertritts in das Erwerbsleben optimal koordiniert wird.
 
 2
 
-Alle an den Übergängen zwischen Volksschule und Berufsbildung sowie zwischen Berufsbildung und Arbeitsmarkt beteiligten Institutionen arbeiten eng zusammen.
+Alle an den Übergängen zwischen Volksschule und Berufsbildung sowie zwischen
+Berufsbildung und Arbeitsmarkt beteiligten Institutionen arbeiten eng zusammen.
 
 § 14c *
 
@@ -457,7 +457,8 @@ Der Lehrbetrieb erhält eine Zeugniskopie.
 § 23
 
 Interkantonale Fachkurse
-Der Kanton nimmt die Aufsicht über die interkantonalen Fachkurse wahr, die auf seinem Gebiet durchgeführt werden. Er tut dies in gleichem Masse wie bei den übrigen Berufsfachschulen.
+Der Kanton nimmt die Aufsicht über die interkantonalen Fachkurse wahr, die auf seinem Gebiet durchgeführt werden. Er tut dies in gleichem Masse wie bei den übrigen
+Berufsfachschulen.
 1
 
 § 24
@@ -521,12 +522,22 @@ Grafikerin / Grafiker mit integrierter Berufsmaturität. Die Dienststelle Berufs
 Die Ausbildung an der Fachklasse Grafik dauert vier Jahre. Die praktische Ausbildung
 wird in einer Lehrwerkstätte absolviert.
 
+§ 26cbis *
+
+Informatikmittelschule
+Die Ausbildung an der Informatikmittelschule führt zum eidgenössischen Fähigkeitszeugnis Informatikerin / Informatiker, Fachrichtung Applikationsentwicklung, mit integrierter Berufsmaturität. Die Dienststelle Berufs- und Weiterbildung kann in Ausnahmefällen den Abschluss ohne Berufsmaturität bewilligen.
+1
+
+2
+
+Die Ausbildung an der Informatikmittelschule dauert vier Jahre. Während des vierten
+Ausbildungsjahres wird als Voraussetzung für die Zulassung zum Qualifikationsverfahren ein zwölfmonatiges Praktikum absolviert.
+
 § 26d *
 
 Lehrpläne und Wochenstundentafeln
-An Wirtschaftsmittelschulen, an der Gesundheitsmittelschule sowie in der Fachklasse
-Grafik richten sich die Lehrpläne und Wochenstundentafeln nach den Vorgaben des Bundes. Über zusätzliche Fächerangebote entscheidet auf Antrag der Schule die Dienststelle
-Berufs- und Weiterbildung.
+An Wirtschaftsmittelschulen, an der Gesundheitsmittelschule, an der Informatikmittelschule sowie in der Fachklasse Grafik richten sich die Lehrpläne und Wochenstundentafeln nach den Vorgaben des Bundes. Über zusätzliche Fächerangebote entscheidet auf
+Antrag der Schule die Dienststelle Berufs- und Weiterbildung. *
 1
 
 § 27 *
@@ -535,6 +546,14 @@ Fachmittelschulen
 Für die Fachmittelschulen gilt das Reglement über die Aufnahme, die Promotion und
 die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern vom 14. Dezember 20047.
 1
+
+7
+
+SRL Nr. 438
+
+Nr. 432
+
+11
 
 § 28 *
 
@@ -549,15 +568,6 @@ Praktikumsvertrag ab. Die Gesamtverantwortung für die Ausbildung liegt bei der 
 3
 
 Der Praktikumsvertrag ist mit dem vom Kanton zur Verfügung gestellten Vertragsformular abzuschliessen.
-
-7
-
-SRL Nr. 438
-
-Nr. 432
-
-11
-
 4
 
 Der Praktikumsvertrag ist der Dienststelle Berufs- und Weiterbildung zur Genehmigung einzureichen, sofern das Praktikum länger als sechs Monate dauert. Die Dienststelle Berufs- und Weiterbildung genehmigt den Vertrag, wenn die gesetzlichen Voraussetzungen erfüllt sind.
@@ -590,6 +600,10 @@ Ausserkantonale Lernende
 Die Aufnahme von Lernenden mit ausserkantonalem Lehrbetriebsort an Berufsfachschulen des Kantons Luzern richtet sich nach den interkantonalen Abkommen.
 1
 
+12
+
+Nr. 432
+
 2
 
 Über die Aufnahme ausserkantonaler Lernender im Einzelfall entscheidet die Dienststelle Berufs- und Weiterbildung.
@@ -604,11 +618,6 @@ Die Dienststelle Berufs- und Weiterbildung meldet die Lernenden nach der Genehmi
 
 Die Lernenden haben den Unterricht von Lehrbeginn weg zu besuchen. Kann der Unterricht aus betrieblichen Gründen nicht von Anfang an besucht werden, ist vorher die
 Bewilligung der Dienststelle Berufs- und Weiterbildung einzuholen.
-
-12
-
-Nr. 432
-
 3
 
 Können sich die Lehrvertragsparteien über den Besuch von Förderangeboten oder des
@@ -619,8 +628,7 @@ Berufsmaturitätsangebotes nicht einigen, entscheidet die Dienststelle Berufs- u
 
 Lehrmittel und Schulmaterial
 In der beruflichen Grundbildung tragen die Lernenden die Kosten für persönliche
-Lehrmittel, wie Bücher und Kopien, und persönliches Schulmaterial, soweit dafür
-gemäss Lehrvertrag nicht der Anbieter der Bildung in beruflicher Praxis aufkommt. Das
+Lehrmittel, wie Bücher und Kopien, und persönliches Schulmaterial, soweit dafür gemäss Lehrvertrag nicht der Anbieter der Bildung in beruflicher Praxis aufkommt. Das
 Bildungs- und Kulturdepartement legt einen Höchstbetrag fest.
 1
 
@@ -650,6 +658,10 @@ Besuch einzelner Fächer dispensieren.
 
 Die Schulleitung erlässt dazu Richtlinien.
 
+Nr. 432
+
+13
+
 § 36
 
 Absenzen
@@ -668,7 +680,6 @@ Sicherheit
 Die Schulleitung ist während der Unterrichtszeit für die betriebliche Sicherheit innerhalb der Schulanlage verantwortlich.
 1
 
-Nr. 432
 2
 
 ... *
@@ -676,8 +687,6 @@ Nr. 432
 3
 
 ... *
-
-13
 
 2.7 Förderangebote
 § 38
@@ -713,6 +722,13 @@ c.
 mittels Verkürzung der Lehrzeit durch Vereinbarung unter den Lehrvertragsparteien, welche der Zustimmung der Dienststelle Berufs- und Weiterbildung bedarf.
 3
 ... *
+8
+
+SRL Nr. 544
+
+14
+
+Nr. 432
 
 § 40
 
@@ -732,13 +748,6 @@ c.
 mittels Verlängerung der Lehrzeit durch Vereinbarung unter den Lehrvertragsparteien, welche der Zustimmung der Dienststelle Berufs- und Weiterbildung bedarf.
 3
 ... *
-8
-
-SRL Nr. 544
-
-14
-
-Nr. 432
 
 § 41
 
@@ -769,6 +778,10 @@ Gegen Lernende können an den Schulen Disziplinarmassnahmen verfügt werden, wen
 sie den Schulbetrieb stören, mutwillig Sacheigentum der Schule zerstören oder beschädigen, gegen die Schul- oder Hausordnung und ähnliche Bestimmungen oder gegen Anordnungen der zuständigen Organe oder der Lehrpersonen verstossen.
 1
 
+Nr. 432
+
+15
+
 § 44 *
 
 Disziplinarmassnahmen
@@ -793,18 +806,12 @@ Androhung, bei der Dienststelle Berufs- und Weiterbildung eine Auflösung des
 Lehrverhältnisses zu beantragen (Ultimatum),
 i.
 Antrag bei der Dienststelle Berufs- und Weiterbildung auf Auflösung des Lehrverhältnisses.
-1
-
-Nr. 432
-
-15
-
 2
-
 Der oder dem betroffenen Lernenden ist vor Anordnung einer Disziplinarmassnahme
 das rechtliche Gehör zu gewähren. Bei Disziplinarmassnahmen gemäss Absatz 1e–i sind
 die Erziehungsberechtigten und gegebenenfalls der Anbieter der Bildung in beruflicher
 Praxis anzuhören.
+1
 
 § 45
 
@@ -841,6 +848,10 @@ Die Dienststelle Berufs- und Weiterbildung kann die Durchführung von Kursen Dri
 übertragen.
 1
 
+16
+
+Nr. 432
+
 2
 
 Die Kurse sind unter Aufsicht der Dienststelle Berufs- und Weiterbildung von ausgebildeten Fachpersonen durchzuführen. Der Kursinhalt richtet sich nach den Mindestvorschriften des Bundes.
@@ -855,10 +866,6 @@ Bewilligung von Kursen Dritter
 Kurse für Berufsbildnerinnen und Berufsbildner von Dritten können von der Dienststelle Berufs- und Weiterbildung bewilligt werden, wenn sie den Mindestvorschriften
 des Bundes genügen.
 1
-
-16
-
-Nr. 432
 
 2
 
@@ -895,6 +902,10 @@ zu bezahlen.
 
 Die Kursgebühren werden von der durchführenden Institution je nach Dauer und Umfang des Angebots festgelegt, wobei unter Berücksichtigung der Bundes- und Kantonsbeiträge weitgehende Kostendeckung zu erreichen ist.
 
+Nr. 432
+
+17
+
 4 Höhere Berufsbildung
 4.1 Höhere Fachschulen
 § 52 *
@@ -919,10 +930,6 @@ Berufs- und Weiterbildung einzureichen.
 
 Die Dienststelle Berufs- und Weiterbildung sorgt für die Einhaltung der Bundesvorschriften.
 
-Nr. 432
-
-17
-
 4.2 Eidgenössische Berufs- und höhere Fachprüfungen
 § 54
 
@@ -942,6 +949,11 @@ Beiträge im Rahmen der verfügbaren Mittel.
 
 Der Kanton fördert die berufsorientierte Weiterbildung durch Information und Beiträge
 im Rahmen der verfügbaren Mittel. Er kann gegen Entschädigung Räume und Einrichtungen zur Verfügung stellen.
+
+18
+
+Nr. 432
+
 2
 
 Die kantonalen Schulen können berufsorientierte Weiterbildung anbieten. Deren Angebote ergänzen die Angebote der Berufsverbände und privater Anbieterinnen und sind
@@ -967,10 +979,6 @@ Er arbeitet mit den Anbieterinnen und Anbietern und deren Dachorganisationen zus
 
 Er kann sich an Weiterbildungsprojekten beteiligen.
 
-18
-
-Nr. 432
-
 6 Qualifikationsverfahren
 6.1 Organisation und Aufgaben
 § 57
@@ -990,16 +998,20 @@ Antragstellung für die Ernennung von Chefexpertinnen und -experten sowie Expert
 e.
 Sicherstellung der Qualifikation der Expertinnen und Experten,
 f. * Vorbereitung der Geschäfte der kantonalen Kommission für Qualifikationsverfahren.
-2
-Der Regierungsrat kann die Führung des Kompetenzzentrums privaten Organisationen
-übertragen.
 1
 
+Nr. 432
+
+19
+
+2
+
+Der Regierungsrat kann die Führung des Kompetenzzentrums privaten Organisationen
+übertragen.
 3
 
 Das Kompetenzzentrum wird durch die Prüfungsleitung geführt. Diese ist zusammen
-mit dem Prüfungssekretariat für alle operativen Fragen der Qualifikationsverfahren
-zuständig. *
+mit dem Prüfungssekretariat für alle operativen Fragen der Qualifikationsverfahren zuständig. *
 
 § 58
 
@@ -1022,10 +1034,6 @@ Ergebnis der Qualifikationsverfahren,
 e. * genehmigt jährlich das Prüfungsprogramm.
 3
 Die Kommission für Qualifikationsverfahren wählt aus ihrer Mitte einen Vizepräsidenten oder eine Vizepräsidentin. Sie gibt sich eine Geschäftsordnung, die der Genehmigung der Dienststelle Berufs- und Weiterbildung bedarf.
-
-Nr. 432
-
-19
 
 § 59 *
 
@@ -1055,6 +1063,10 @@ den Kanton im Zusammenhang mit Qualifikationsverfahren gegenüber dem Bund und
 den anderen Kantonen.
 1
 
+20
+
+Nr. 432
+
 2
 
 Der Leiter oder die Leiterin der Dienststelle Berufs- und Weiterbildung unterzeichnet
@@ -1064,7 +1076,8 @@ die Fähigkeitszeugnisse und Berufsatteste.
 § 61
 
 Benutzung der Infrastruktur
-Bei Bedarf sind die Räume und Einrichtungen von überbetrieblichen Kursen und Berufsfachschulen gegen entsprechende Abgeltung auch für Qualifikationsverfahren zur
+Bei Bedarf sind die Räume und Einrichtungen von überbetrieblichen Kursen und
+Berufsfachschulen gegen entsprechende Abgeltung auch für Qualifikationsverfahren zur
 Verfügung zu stellen.
 1
 
@@ -1074,10 +1087,6 @@ Verfügung zu stellen.
 Die Qualifikationsverfahren an Schulen mit Berufsmaturitätsangebot und an Fachmittelschulen sowie an höheren Fachschulen richten sich nach den entsprechenden eidgenössischen und kantonalen Bestimmungen. Die Bestimmungen der §§ 57–69 kommen
 sinngemäss zur Anwendung, soweit sie dem übergeordneten Recht nicht widersprechen.
 1
-
-20
-
-Nr. 432
 
 6.2 Rechte und Pflichten der Lernenden
 § 63
@@ -1107,6 +1116,10 @@ Verwendung der Prüfungsstücke
 die Kandidatin kann die Prüfungsstücke in der Regel gegen Vergütung des Materialwertes beanspruchen.
 1
 
+Nr. 432
+
+21
+
 6.3 Zusammenarbeit
 § 66
 1
@@ -1127,10 +1140,6 @@ Die Dienststelle Berufs- und Weiterbildung nimmt in dem für die Qualifikationsv
 3
 
 Die Bestimmungen der §§ 57–65 gelten sinngemäss.
-
-Nr. 432
-
-21
 
 6.4 Anrechnung von Lernleistungen und Nachholbildung
 § 68
@@ -1164,6 +1173,10 @@ erbringenden Lernleistungen fest.
 
 Für Lernende auf der Sekundarstufe II ist die Nachholbildung kostenlos. *
 
+22
+
+Nr. 432
+
 7 Beratungsangebote *
 7.1 Berufs-, Studien- und Laufbahnberatung *
 § 70
@@ -1183,11 +1196,6 @@ und Kompetenznachweisen.
 4
 
 Sie arbeitet mit den Betrieben, den Organisationen der Arbeitswelt und mit den Bildungsinstitutionen aller Stufen zusammen.
-
-22
-
-Nr. 432
-
 5
 
 Sie stimmt das Leistungsangebot mit den Massnahmen der Arbeitsmarktbehörden sowie anderen Institutionen im Bereich der beruflichen Integration ab.
@@ -1221,6 +1229,15 @@ Die Information und Beratung für Lernende in der beruflichen Grundbildung, die 
 
 Erwachsene mit abgeschlossener beruflicher Grundbildung haben für Angebote die
 vom Regierungsrat festgelegten Gebühren10 zu entrichten.
+9
+10
+
+SRL Nr. 38
+Beschluss des Regierungsrates über die Gebühren für die Angebote der Berufs- und Studienberatung
+
+Nr. 432
+
+23
 
 7.2 Schulberatung (schulpsychologische Dienste) *
 § 73a *
@@ -1231,17 +1248,6 @@ und Erziehende, Lehrpersonen, Schulleitungen, Berufsbildnerinnen und Berufsbildn
 psychologischen und pädagogischen Fragen.
 1
 
-9
-10
-
-SRL Nr. 38
-Beschluss des Regierungsrates über die Gebühren für die Angebote der Berufs- und Studienberatung
-vom 22. März 2005, SRL Nr. 426.
-
-Nr. 432
-
-23
-
 8 Private Anbieterinnen
 § 74
 
@@ -1251,7 +1257,8 @@ Abschlüsse privater Anbieterinnen können anerkannt werden, wenn diese die gese
 
 2
 
-Anbieterinnen anerkannter Abschlüsse unterliegen der Aufsicht der Dienststelle Berufs- und Weiterbildung. Diese kann die Anerkennung entziehen, wenn der Leistungsauftrag ungenügend erfüllt wird.
+Anbieterinnen anerkannter Abschlüsse unterliegen der Aufsicht der Dienststelle
+Berufs- und Weiterbildung. Diese kann die Anerkennung entziehen, wenn der Leistungsauftrag ungenügend erfüllt wird.
 
 § 74a *
 
@@ -1285,19 +1292,22 @@ Die Dienststelle Berufs- und Weiterbildung kontrolliert, ob die Qualität der An
 von privaten Anbieterinnen, welche ausländische Studierende aufnehmen, die einer Aufenthaltsbewilligung bedürfen, den ausländerrechtlichen Anforderungen genügt. *
 1
 
+vom 22. März 2005, SRL Nr. 426.
+
+24
+
+Nr. 432
+
 2
 
 Verfügen die privaten Anbieterinnen für die einzelnen Angebote über ein Qualitätssicherungssystem, das von der Dienststelle Berufs- und Weiterbildung gestützt auf die
-Vorgaben oder Empfehlungen des Bundes als angemessen beurteilt wird, gelten die Anforderungen in der Regel als erfüllt. Bei neu tätig werdenden Anbieterinnen sowie in anderen begründeten Fällen kann der Nachweis genügender Qualität für höchstens zwei
+Vorgaben oder Empfehlungen des Bundes als angemessen beurteilt wird, gelten die Anforderungen in der Regel als erfüllt. Bei neu tätig werdenden Anbieterinnen sowie in
+anderen begründeten Fällen kann der Nachweis genügender Qualität für höchstens zwei
 Jahre auf andere Weise erbracht werden. *
 3
 
 Private Anbieterinnen, welche die Qualitätsanforderungen nicht mehr erfüllen, meldet
 die Dienststelle Berufs- und Weiterbildung der zuständigen Ausländerbehörde. *
-
-24
-
-Nr. 432
 
 § 77
 
@@ -1338,6 +1348,10 @@ b.
 bei Informations- und Beratungsangeboten als Kostenbeitrag an die erbrachten
 Leistungen.
 
+Nr. 432
+
+25
+
 § 79
 
 Investitionsbeiträge
@@ -1350,10 +1364,6 @@ Grundbildung und der höheren Berufsbildung erbringen, leistet der Kanton Invest
 
 Gesuche um Investitionsbeiträge sind bei der Dienststelle Berufs- und Weiterbildung
 nach dessen Richtlinien einzureichen.
-
-Nr. 432
-
-25
 
 § 80
 
@@ -1383,7 +1393,9 @@ entstehen.
 § 82
 
 Betriebsbeiträge an Kurse für Berufsbildnerinnen und Berufsbildner
-Der Kanton trägt höchstens 80 Prozent der Kosten der obligatorischen Kurse für Berufsbildnerinnen und Berufsbildner gemäss Artikel 45 des Bundesgesetzes über die Berufsbildung.
+Der Kanton trägt höchstens 80 Prozent der Kosten der obligatorischen Kurse für
+Berufsbildnerinnen und Berufsbildner gemäss Artikel 45 des Bundesgesetzes über die
+Berufsbildung.
 1
 
 § 83
@@ -1395,6 +1407,10 @@ höchstens 50 Prozent der Kosten eines Bildungsganges. Die Beiträge sind zuguns
 Absolventinnen und Absolventen mit stipendienrechtlichem Wohnsitz im Kanton Luzern
 einzusetzen. *
 1
+
+26
+
+Nr. 432
 
 2
 
@@ -1410,10 +1426,6 @@ Die Beiträge decken höchstens 50 Prozent der Kosten.
 
 Bei der allgemeinen Weiterbildung decken die Beiträge an Angebote gemäss § 47 des
 Gesetzes höchstens 50 Prozent der Kosten.
-
-26
-
-Nr. 432
 
 § 84 *
 
@@ -1458,18 +1470,14 @@ Für Bildungsangebote, die vom Bund gestützt auf Artikel 73 des Bundesgesetzes 
 die Berufsbildung und die dazugehörigen Vollzugsbestimmungen finanziert werden, gelten bis Ende 2007 die bisherigen kantonalen Finanzierungsregelungen.
 1
 
+Nr. 432
+
 9.2 Gebühren und Schulgelder
 § 87
 1
 
 Die vom Kanton zu erhebenden Schulgelder und Gebühren richten sich nach der
 Schulgeldverordnung des Kantons Luzern11.
-
-11
-
-SRL Nr. 544
-
-Nr. 432
 
 10 Schlussbestimmungen
 § 88
@@ -1491,6 +1499,7 @@ Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 199415.
 § 89
 1
 
+11
 12
 13
 14
@@ -1499,6 +1508,7 @@ Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 199415.
 Inkrafttreten
 Die Verordnung tritt am 1. August 2006 in Kraft. Sie ist zu veröffentlichen.
 
+SRL Nr. 544
 G 1982 125 (SRL Nr. 425)
 G 1983 175 (SRL Nr. 443)
 G 1998 62 (SRL Nr. 411)
@@ -1541,7 +1551,9 @@ Titel 2.5.2
 § 26a
 § 26b
 § 26c
+§ 26cbis
 § 26d
+§ 26d Abs. 1
 § 27
 § 28
 § 29
@@ -1570,8 +1582,6 @@ Titel 7
 Titel 7.1
 § 71
 Titel 7.2
-§ 73a
-§ 74a
 
 Beschlussdatum
 06.06.2006
@@ -1603,7 +1613,9 @@ Beschlussdatum
 13.11.2012
 13.11.2012
 13.11.2012
+14.02.2017
 13.11.2012
+14.02.2017
 13.11.2012
 13.11.2012
 13.11.2012
@@ -1632,8 +1644,6 @@ Beschlussdatum
 19.06.2009
 05.07.2013
 19.06.2009
-19.06.2009
-15.01.2008
 
 Inkrafttreten
 01.08.2006
@@ -1665,7 +1675,9 @@ Inkrafttreten
 01.08.2010
 01.08.2010
 01.08.2010
+01.03.2017
 01.08.2010
+01.03.2017
 01.08.2010
 01.08.2010
 01.08.2010
@@ -1694,8 +1706,6 @@ Inkrafttreten
 01.08.2009
 01.01.2014
 01.08.2009
-01.08.2009
-20.01.2008
 
 Änderung
 Erstfassung
@@ -1728,6 +1738,8 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1755,8 +1767,6 @@ geändert
 geändert
 eingefügt
 geändert
-eingefügt
-eingefügt
 eingefügt
 
 Fundstelle G
@@ -1789,7 +1799,9 @@ G 2013 296
 G 2012 272
 G 2012 272
 G 2012 272
+G 2017-041
 G 2012 272
+G 2017-041
 G 2012 272
 G 2012 272
 G 2012 272
@@ -1818,11 +1830,11 @@ G 2009 189
 G 2009 189
 G 2013 305
 G 2009 189
-G 2009 189
-G 2008 10
 
 Nr. 432
 Element
+§ 73a
+§ 74a
 § 76 Abs. 1
 § 76 Abs. 2
 § 76 Abs. 3
@@ -1831,6 +1843,8 @@ Element
 
 29
 Beschlussdatum
+19.06.2009
+15.01.2008
 27.11.2009
 15.01.2008
 27.11.2009
@@ -1838,6 +1852,8 @@ Beschlussdatum
 17.01.2012
 
 Inkrafttreten
+01.08.2009
+20.01.2008
 01.01.2010
 20.01.2008
 01.01.2010
@@ -1845,6 +1861,8 @@ Inkrafttreten
 01.02.2012
 
 Änderung
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -1852,6 +1870,8 @@ geändert
 geändert
 
 Fundstelle G
+G 2009 189
+G 2008 10
 G 2009 423
 G 2008 10
 G 2009 423
@@ -2180,6 +2200,8 @@ Beschlussdatum
 05.07.2013
 05.07.2013
 02.09.2014
+14.02.2017
+14.02.2017
 
 31
 Inkrafttreten
@@ -2188,6 +2210,8 @@ Inkrafttreten
 01.08.2013
 01.01.2014
 01.09.2014
+01.03.2017
+01.03.2017
 
 Element
 § 26
@@ -2195,6 +2219,8 @@ Element
 § 38 Abs. 1
 § 71
 § 52 Abs. 2
+§ 26cbis
+§ 26d Abs. 1
 
 Änderung
 geändert
@@ -2202,6 +2228,8 @@ geändert
 geändert
 geändert
 aufgehoben
+eingefügt
+geändert
 
 Fundstelle G
 G 2013 296
@@ -2209,3 +2237,5 @@ G 2013 305
 G 2013 305
 G 2013 305
 G 2014 347
+G 2017-041
+G 2017-041
