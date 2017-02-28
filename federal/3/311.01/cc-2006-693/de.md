@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/693"
 title: "Verordnung vom 19. September 2006 zum Strafgesetzbuch, zum Militärstrafgesetz und zum Jugendstrafgesetz (V-StGB-MStG-JStG)"
 short: "V-StGB-MStG-JStG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/693/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-693-20070101-de-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/693/20170301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-693-20170301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Strafgesetzbuch und zum Militärstrafgesetz
 311.01
 
 (V-StGB-MStG)
-vom 19. September 2006 (Stand am 21. November 2006)
+vom 19. September 2006 (Stand am 1. März 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 387 Absatz 1 Buchstaben a, b und e des Strafgesetzbuches
@@ -41,6 +41,7 @@ c.
 
 das Zusammentreffen von Sanktionen aus verschiedenen Kantonen im Vollzug;
 
+cbis.3 den Beginn der Dauer der Landesverweisung;
 d.
 
 Massnahmen bei Anordnung von Fahrverboten sowie Höhe und Verwendung des Arbeitsentgelts Gefangener;
@@ -55,6 +56,8 @@ AS 2006 4495
 SR 311.0
 2
 SR 321.0
+3
+Eingefügt durch Ziff. I 9 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 
 1
 
@@ -260,6 +263,24 @@ vollzieht die zuständige Behörde zuerst die dringlichste oder zweckmässigste 
 59–61 StGB allein oder mit solchen Massnahmen und Freiheitsstrafen im Vollzug
 zusammen, so geht der Vollzug der Massnahmen dem Vollzug der Strafen voraus.
 Artikel 9 Absatz 1 ist sinngemäss anwendbar.
+Art. 12a4
+
+Gleichzeitig vollziehbare Landesverweisungen
+
+1 Treffen Landesverweisungen zusammen, so gehen sie für die Dauer, in der sie
+
+gleichzeitig vollzogen werden, ineinander auf.
+2 Werden
+
+eine obligatorische und eine nicht obligatorische Landesverweisung
+gleichzeitig vollzogen, so gilt für den Aufschub des Vollzugs Artikel 66d StGB.
+Art. 12b5
+
+Gleichzeitig mit einer Landesverweisung vollziehbare Strafen und
+freiheitsentziehende Massnahmen
+
+Trifft eine Landesverweisung mit Strafen oder freiheitsentziehenden Massnahmen
+im Vollzug zusammen, so ist Artikel 66c Absätze 2 und 3 StGB anwendbar.
 
 4. Abschnitt:
 Zusammentreffen von Sanktionen aus verschiedenen Kantonen
@@ -283,6 +304,19 @@ Zuständigkeit
 
 Vereinbaren die beteiligten Kantone betreffend die Zuständigkeit für den Vollzug
 nichts anderes, so ist zuständig:
+
+4
+5
+
+Eingefügt durch Ziff. I 9 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+Eingefügt durch Ziff. I 9 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+
+5
+
+311.01
+
+Schweizerisches Strafgesetzbuch
+
 a.
 
 für den gemeinsamen Vollzug zusammentreffender Freiheitsstrafen (Art. 4):
@@ -314,12 +348,23 @@ e.
 in den übrigen Fällen (Art. 6 Abs. 2, Art. 7, 9, 10 Abs. 1 Bst. b): der Kanton,
 dessen Gericht die zum Vollzug gelangenden Sanktionen verhängt hat.
 
-5
+Art. 14a6
 
-311.01
+Landesverweisung
 
-Schweizerisches Strafgesetzbuch
+1 Trifft eine Landesverweisung mit Strafen oder freiheitsentziehenden Massnahmen
 
+aus einem anderen Kanton im Vollzug zusammen, so ist Artikel 66c Absätze 2 und 3
+StGB anwendbar.
+2 Zuständig für den Vollzug einer Landesverweisung, die mit einer Strafe oder einer
+
+freiheitsentziehenden Massnahme aus einem anderen Kanton zusammentrifft, ist der
+Kanton, der die Landesverweisung angeordnet hat.
+3 Zuständig
+
+für den Vollzug von zusammentreffenden Landesverweisungen aus
+verschiedenen Kantonen ist, sobald die Landesverweisungen gemeinsam zu vollziehen sind, der Kanton, der die später endende Landesverweisung angeordnet hat. Die
+Kantone können abweichende Vereinbarungen treffen.
 Art. 15
 
 Verfügungskompetenzen des zuständigen Kantons
@@ -331,9 +376,21 @@ Art. 16
 
 Kostentragung
 
-1 Die Kosten des Vollzuges von Massnahmen trägt der Kanton, der auf Grund dieser
+1 Die Kosten des Vollzugs von Massnahmen einschliesslich des Vollzugs der Lan-
 
-Verordnung oder einer Vereinbarung für den Vollzug zuständig ist.
+desverweisung trägt der Kanton, der aufgrund dieser Verordnung oder einer Vereinbarung für den Vollzug zuständig ist.7
+6
+7
+
+6
+
+Eingefügt durch Ziff. I 9 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+Fassung gemäss Ziff. I 9 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+
+Strafgesetzbuch und Militärstrafgesetz. V
+
+311.01
+
 2 Die Kosten des Vollzuges von Strafen werden anteilsmässig auf die beteiligten
 
 Kantone verteilt.
@@ -348,15 +405,21 @@ Kommt beim gemeinsamen Vollzug gemeinnütziger Arbeiten Artikel 11 Absatz 2
 zur Anwendung, so werden die Einnahmen aus den Geldstrafen oder Bussen
 anteilsmässig auf die beteiligten Kantone verteilt.
 
+4a. Abschnitt:8 Beginn der Dauer der Landesverweisung
+Art. 17a
+Das Ausreisedatum nach Artikel 66c Absatz 5 StGB ist das effektive Ausreisedatum. Ist dieses nicht bekannt, so gilt das von der Vollzugsbehörde festgelegte
+Datum, es sei denn, es stellt sich nachträglich heraus, dass die verurteilte Person die
+Schweiz nicht verlassen hat.
+
 5. Abschnitt: Fahrverbot und Arbeitsentgelt
 Art. 18
 
 Fahrverbot
 
-1 Das Gericht meldet das von ihm nach Artikel 67b StGB angeordnete Fahrverbot
+1 Das Gericht meldet das von ihm nach Artikel 67b StGB9 angeordnete Fahrverbot
 
 nach dem Eintritt der Rechtskraft des Urteils umgehend der nach Artikel 4 Absatz 1
-der Verordnung vom 23. August 20003 über das Fahrberechtigungsregister zuständigen Behörde.
+der Verordnung vom 23. August 200010 über das Fahrberechtigungsregister zuständigen Behörde.
 2 Die zuständige Behörde:
 
 a.
@@ -379,15 +442,19 @@ Arbeitsentgelt
 Die Höhe des Arbeitsentgelts nach Artikel 83 StGB und dessen Verwendung durch
 die gefangene Person werden von den Kantonen festgelegt.
 
-3
+8
+9
+10
 
-6
-
+Eingefügt durch Ziff. I 9 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+Siehe heute Art. 67e.
 SR 741.53
 
-Strafgesetzbuch und Militärstrafgesetz. V
+7
 
 311.01
+
+Schweizerisches Strafgesetzbuch
 
 6. Abschnitt:
 Vollzug von Urteilen der Militärgerichte und des Bundesstrafgerichts
@@ -407,8 +474,8 @@ des Bundesstrafgerichtes.
 
 die vom Militärgericht oder vom Bundesstrafgericht angeordneten Sanktionen als
 vom Gericht des Kantons angeordnet, der nach Artikel 212 des Militärstrafprozesses
-vom 23. März 19794 beziehungsweise nach Artikel 241 des Bundesgesetzes vom
-15. Juni 19345 über die Bundesstrafrechtspflege für ihren Vollzug zuständig ist. Die
+vom 23. März 197911 beziehungsweise nach Artikel 241 des Bundesgesetzes vom
+15. Juni 193412 über die Bundesstrafrechtspflege für ihren Vollzug zuständig ist. Die
 Militärgerichte beziehungsweise das Bundesstrafgericht bleiben jedoch zuständig für
 Entscheide nach den Artikeln 6 Absatz 4 zweiter Satz, 7 Absatz 2, 9 Absatz 1 letzter
 Satz, 10 Absatz 2 und 11 Absatz 2.
@@ -423,40 +490,52 @@ Art. 21
 Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
+
+11
+12
+
+13
+14
+15
+
+8
+
 1.
 
-Verordnung (1) vom 13. November 19736 zum Schweizerischen Strafgesetzbuch;
+Verordnung (1) vom 13. November 197313 zum Schweizerischen Strafgesetzbuch;
 
 2.
 
-Verordnung (2) vom 6. Dezember 19827 zum Schweizerischen Strafgesetzbuch;
+Verordnung (2) vom 6. Dezember 198214 zum Schweizerischen Strafgesetzbuch;
 
 3.
 
-Verordnung (3) vom 16. Dezember 19858 zum Schweizerischen Strafgesetzbuch.
+Verordnung (3) vom 16. Dezember 198515 zum Schweizerischen Strafgesetzbuch.
+
+SR 322.1
+[BS 3 303; AS 1971 777 Ziff. III 4, 1974 1857 Anhang Ziff. 2, 1978 688 Art. 88 Ziff. 4,
+1979 1170, 1992 288 Anhang Ziff. 15 2465 Anhang Ziff. 2, 1993 1993, 1997 2465 Anhang Ziff. 7, 2000 505 Ziff. I 3 2719 Ziff. II 3 2725 Ziff. II, 2001 118 Ziff. I 3 3071 Ziff.
+II 1 3096 Anhang Ziff. 2 3308, 2003 2133 Anhang Ziff. 9, 2004 1633 Ziff. I 4, 2005 5685
+Anhang Ziff. 19, 2006 1205 Anhang Ziff. 10, 2007 6087, 2008 1607 Anhang Ziff. 1 4989
+Anhang 1 Ziff. 6 5463 Anhang Ziff. 3, 2009 6605 Anhang Ziff. II 3. AS 2010 1881 Anhang 1 Ziff. I 1]. Siehe heute: die Strafprozessordnung vom 5. Okt. 2007 (SR 312.0).
+[AS 1973 1841, 1983 1616, 1990 518]
+[AS 1982 2237]
+[AS 1985 1941, 1990 519, 1995 5273, 1998 882, 2001 3307]
+
+Strafgesetzbuch und Militärstrafgesetz. V
 
 Art. 22
+
+311.01
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-4
-5
-6
-7
-8
-
-SR 322.1
-SR 312.0
-[AS 1973 1841, 1983 1616, 1990 518]
-[AS 1982 2237]
-[AS 1985 1941, 1990 519, 1995 5273, 1998 882, 2001 3307]
-
-7
+9
 
 311.01
 
-8
+10
 
 Schweizerisches Strafgesetzbuch
