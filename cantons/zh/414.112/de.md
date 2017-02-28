@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.112"
 title: "Personalverordnung der Zürcher Fachhochschule"
 lang: "de"
-version: "2009-07-01"
-source: "https://zh.odat.ch/cc/414.112-089.html"
+version: "2017-03-01"
+source: "https://zh.odat.ch/cc/414.112-096.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22905"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -59,9 +59,9 @@ Ein Arbeitsverhältnis kann befristet begründet werden, wenn
 - a. sein Ende bei der Anstellung absehbar ist,
 - b. es nach Massgabe der Bestimmungen von Abschnitt B zulässig ist.
 
-###### § 7 Versicherungskasse
+###### § 7[^3] Vorsorgeeinrichtung
 
-Das Personal der Hochschulen wird bei der Versicherungskasse für das Staatspersonal[^3] versichert.
+Das Personal der Hochschulen wird bei der BVK Personalvorsorge des Kantons Zürich versichert.
 
 ###### § 8 Sozialplan
 
@@ -224,10 +224,9 @@ Die Mitglieder der Hochschulleitung werden wie folgt eingereiht:
 
 <sup>2</sup> Die jährliche Funktionszulage beträgt, bezogen auf einen Jahresgrundlohn von Erfahrungsstufe 2 der Lohnklasse 26, höchstens:
 
-| a. Rektorin/Rektor | 20%, |
-|---|---|
-| b. Departementsleiterin/Departementsleiter | 15%, |
-| c. übrige Funktionen | 10%. |
+- a. Rektorin/Rektor 20%,
+- b. Departementsleiterin/Departementsleiter 15%,
+- c. übrige Funktionen 10%.
 
 <sup>3</sup> Die Verwaltungsdirektorin oder der Verwaltungsdirektor erhält keine Funktionszulage.
 
@@ -376,7 +375,7 @@ Assistierende, die am 31. Juli 2008 in Lohnklasse 17 eingereiht sind, verbleiben
 
 [^1]: OS 63, 428; Begründung siehe ABl 2008, 1327. Inkrafttreten: 1. August 2008.
 [^2]: LS 414.10.
-[^3]: Heute: BVK Personalvorsorge des Kantons Zürich.
+[^3]: Fassung gemäss RRB vom 23. November 2016 (OS 72, 43; ABl 2016-12-09). In Kraft seit 1. März 2017.
 [^4]: LS 177.10.
-[^5]: Inkrafttreten von § 34: 1. August 2009.
+[^5]: Inkrafttreten: 1. August 2009.
 [^6]: Fassung gemäss RRB vom 29. April 2009 (OS 64, 241; ABl 2009, 665). In Kraft seit 1. Juli 2009.
