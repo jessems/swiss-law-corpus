@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/371"
 title: "Ordonnance de l'OFT du 14 mai 2012 sur l'accès au réseau ferroviaire (OARF-OFT)"
 short: "OARF-OFT"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/371/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-371-20170101-fr-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/371/20170301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-371-20170301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,13 @@ sur l’accès au réseau ferroviaire1
 742.122.4
 
 (OARF-OFT)
-du 14 mai 2012 (Etat le 1er janvier 2017)
+du 14 mai 2012 (Etat le 1er mars 2017)
 
 L’Office fédéral des transports (OFT),
-vu les art. 10, al. 2, et 19 de l’ordonnance du 25 novembre 1998 sur l’accès au
-réseau ferroviaire (OARF)2,
+vu l’ordonnance du 25 novembre 1998 sur l’accès au réseau ferroviaire (OARF)2,3
 arrête:
 
-Art. 13
+Art. 14
 
 Prix de base
 (art. 19 OARF)
@@ -77,6 +76,9 @@ Nouvelle teneur selon le ch. I de l’O de l’OFT du 21 sept. 2016, en vigueur 
 2
 RS 742.122
 3
+Nouvelle teneur selon le ch. I de l’O de l’OFT du 7 fév. 2017, en vigueur depuis le
+1er mars 2017 (RO 2017 615).
+4
 Nouvelle teneur selon le ch. I de l’O de l’OFT du 21 sept. 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 3469).
 
@@ -121,7 +123,7 @@ supplément pour cet arrêt n’est perçu qu’une fois.
 
 supplément pour arrêt n’est perçu aux gares de triage énumérées à
 l’annexe 3.
-Art. 34
+Art. 35
 
 Prix de l’électricité
 (art. 20a OARF)
@@ -142,7 +144,7 @@ que leur répartition sur les heures à plein tarif et à tarif réduit.
 
 OARF sont multipliés:
 
-4
+5
 
 2
 
@@ -193,17 +195,33 @@ tronçons énumérés à l’al. 1.
 4 Sur la base de la demande approuvée par l’OFT, le gestionnaire d’infrastructure
 
 accorde le rabais ETCS à l’utilisateur du réseau.
-Art. 5
+Art. 56
 
-Triage
+Triage dans les gares de triage
 (art. 22, al. 1, let. g, OARF)
 
-1 Les prestations complémentaires de triage sont fournies de 12 h à 4 h dans les
+La prestation complémentaire de triage est offerte 24 heures sur 24 dans les gares de
+triage suivantes:
+a.
 
-gares de triage énumérées à l’annexe 3.
-2 Elles sont fournies 24 heures sur 24 dans les gares-frontière de triage énumérées à
+gare-frontière de triage Basel RB;
 
-l’annexe 3.
+b.
+
+gare-frontière de triage Buchs SG;
+
+c.
+
+gare-frontière de triage Chiasso SM;
+
+d.
+
+gare de triage Lausanne Triage;
+
+e.
+
+gare de triage RB Limmattal.
+
 Art. 6
 
 Mise à disposition d’un tronçon en dehors des heures
@@ -224,6 +242,16 @@ Publication
 (art. 10, al. 1, let. d, OARF)
 
 1 Il incombe au gestionnaire d’infrastructure:
+6
+
+Nouvelle teneur selon le ch. I de l’O de l’OFT du 7 fév. 2017, en vigueur depuis le
+1er mars 2017 (RO 2017 615).
+
+3
+
+742.122.4
+
+Chemins de fer
 
 a.
 
@@ -238,47 +266,189 @@ de les remettre à l’OFT.
 
 gestionnaire d’infrastructure communique les bases de calcul des prix des
 prestations complémentaires.
+Art. 87
 
-3
+Attribution des sillons en cas de conflit de commande
+(art. 12 et 12c, al. 1 et 2, let. a et b, OARF)
+
+1 En cas de conflit entre différentes demandes de sillons, le gestionnaire
+d’infrastructure cherche une solution consensuelle avec les requérants.
+2 Si aucune solution n’est trouvée, le gestionnaire d’infrastructure attribue les sillons
+
+conformément aux prescriptions du plan d’utilisation du réseau. Les demandes qui
+ne restreignent ni le nombre réservé ni la qualité des sillons du même ou d’un autre
+type de transport sont prioritaires.
+3 En cas de conflit de commande qui ne concerne que des sillons du trafic voyageurs
+
+et qui n’aboutit pas à une solution conformément à l’al. 1 ou 2, l’ordre de priorité est
+le suivant:
+a.
+
+demandes présentées en vertu d’une convention-cadre;
+
+b.
+
+demandes relatives au trafic voyageurs selon l’horaire cadencé;
+
+c.
+
+demandes relatives à des trains qui donnent lieu à la contribution de couverture la plus élevée.
+
+4 En cas de conflit de commande qui ne concerne pas que des sillons du trafic voya-
+
+geurs et qui n’aboutit pas à une solution conformément à l’al. 1 ou 2, l’ordre de
+priorité est le suivant:
+
+7
+
+4
+
+a.
+
+demandes présentées en vertu d’une convention-cadre;
+
+b.
+
+demandes relatives aux trains de marchandises pour lesquels il n’est pas possible de proposer de solution de rechange pour des raisons techniques,
+notamment du fait du profil d’espace libre requis; la charge de la preuve
+incombe au requérant;
+
+c.
+
+demandes présentées à l’année dans le cadre de chaînes coordonnées de
+transport de marchandises et pour lesquelles il n’est pas possible de proposer
+de solution de rechange;
+
+d.
+
+demandes pour des trains circulant de manière répétée au cours de l’année
+d’horaire selon l’ordre de priorité suivant, déterminé d’après la fréquence:
+1. trains circulant en moyenne annuelle au moins 5 jours de transport par
+semaine,
+2. trains circulant en moyenne annuelle au moins 3, mais moins de 5 jours
+de transport par semaine,
+
+Introduit par le ch. I de l’O de l’OFT du 7 fév. 2017, en vigueur depuis le 1er mars 2017
+(RO 2017 615).
+
+Accès au réseau ferroviaire. O de l’OFT
+
+3.
 
 742.122.4
-Art. 8
+
+trains circulant en moyenne annuelle au moins 1, mais moins de 3 jours
+de transport par semaine.
+
+5 Dans les cas visés à l’al. 4, let. d, le nombre de jours de transport indiqué dans la
+
+demande est déterminant. Les demandes sont de même rang au sein d’une même
+catégorie de fréquence. Si les trains circulent, en moyenne annuelle, moins d’un jour
+de transport par semaine, les jours de transport effectivement commandés par année
+d’horaire sont comparés.
+Art. 98
+
+Procédure d’appel d’offres
+(art. 12c, al. 3, OARF)
+
+1 Si la procédure conformément à l’art. 8 ne permet pas de régler un conflit de
+
+commande, le gestionnaire d’infrastructure lance une procédure d’appel d’offres.
+2 Il informe tous les requérants concernés qu’il lance une procédure d’appel d’offres.
+
+Il les invite à présenter une offre dans un délai précis. Celui-ci est d’au moins quatre
+jours ouvrables, à moins que le gestionnaire d’infrastructure et les requérants ne
+s’entendent sur un délai plus bref.
+3 Si une demande relative au trafic voyageurs est concernée par la procédure d’appel
+
+d’offres, l’offre en question doit correspondre au moins à la contribution de couverture visée à l’art. 20 OARF.
+4 L’offre la plus élevée remporte l’adjudication. Si la différence par rapport à l’offre
+
+suivante dépasse 1000 francs, le gestionnaire d’infrastructure fixe le montant à payer
+de sorte qu’il soit supérieur de 1000 francs à l’offre suivante.
+5 Si plusieurs offres égales sont présentées, la procédure d’appel d’offres est répétée
+
+jusqu’à ce qu’un requérant l’emporte.
+6 Le gestionnaire d’infrastructure dresse un procès-verbal de la procédure d’appel
+
+d’offres.
+7 Un requérant n’ayant pas remporté la procédure d’appel d’offres peut se rétracter
+
+gratuitement d’autres attributions de sillons s’il prouve qu’il ne pourrait pas les
+utiliser sans le sillon attribué dans le cadre de la procédure d’appel d’offres.
+8 Le montant proposé ou fixé conformément à l’al. 4 est dû par le requérant qui a
+
+remporté la procédure d’appel d’offres même s’il se rétracte de l’attribution du
+sillon. Dans ce cas, le sillon est attribué aux capacités résiduelles.
+Art. 109
+
+Attribution de sillons lors de travaux le long de tronçons
+(art. 11b OARF)
+
+1 Si les fermetures temporaires de tronçons en vue de travaux ne sont pas prises en
+
+compte de manière définitive dans le plan d’utilisation du réseau, le gestionnaire
+d’infrastructure cherche une solution consensuelle avec les requérants concernés.
+8
+9
+
+Introduit par le ch. I de l’O de l’OFT du 7 fév. 2017, en vigueur depuis le 1er mars 2017
+(RO 2017 615).
+Introduit par le ch. I de l’O de l’OFT du 7 fév. 2017, en vigueur depuis le 1er mars 2017
+(RO 2017 615).
+
+5
+
+742.122.4
 
 Chemins de fer
+
+2 Si aucune solution n’est trouvée, les sillons sont attribués aux types de transport
+dans la mesure du possible sur la base du plan d’utilisation du réseau.
+3 Si la capacité restreinte du fait des fermetures de tronçons n’est pas suffisante pour
+
+attribuer les sillons conformément au plan d’utilisation du réseau, le gestionnaire
+d’infrastructure peut, pour la durée de la restriction de la capacité, adapter le nombre
+de sillons prévus et leur qualité en fonction du type de transport sur le tronçon concerné et sur les tronçons de contournement envisagés..
+Art. 1110
 
 Abrogation du droit en vigueur
 
 Les dispositions d’exécution du 7 juin 1999 de l’ordonnance sur l’accès au réseau
-ferroviaire5 sont abrogées.
-Art. 8a6
+ferroviaire11 sont abrogées.
+Art. 1212
 
 Disposition transitoire de la modification du 21 septembre 2016
 
 Pour les trains du transport régional de voyageurs indemnisé conformément à
-l’art. 28 de la loi du 20 mars 2009 sur le transport de voyageurs7, le prix de base lié à
-l’usure se calcule conformément à l’art. 1, al. 3, jusqu’au 9 décembre 2017.
-Art. 9
+l’art. 28 de la loi du 20 mars 2009 sur le transport de voyageurs13, le prix de base lié
+à l’usure se calcule conformément à l’art. 1, al. 3, jusqu’au 9 décembre 2017.
+Art. 1314
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2013.
 
-5
+10
+11
+12
+13
+14
+
 6
-7
 
-4
-
+Anciennement art. 8.
 [RO 2000 1037, 2002 196, 2006 4801, 2007 4655, 2009 5815, 2011 1249]
-Introduit par le ch. I de l’O de l’OFT du 21 sept. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3469).
+Anciennement art. 8a. Introduit par le ch. I de l’O de l’OFT du 21 sept. 2016, en vigueur
+depuis le 1er janv. 2017 (RO 2016 3469).
 RS 745.1
+Anciennement art. 9.
 
 742.122.4
 
 Accès au réseau ferroviaire. O de l’OFT
 
-Annexe 18
+Annexe 115
 (art. 1, al. 1, let. a)
 
 Catégories de tronçons au sens de l’art. 19a, al. 1, OARF:
@@ -295,9 +465,10 @@ aucun
 (– Bellinzona)
 601 (Giubiasco –) CBT (– Lugano), à partir
 de la mise en service
-2. Catégorie de tronçon B; coefficient lié à 2. Catégorie de tronçon B; coefficient lié à
-la demande: 2
-la demande: 2
+2. Catégorie de tronçon B;
+2. Catégorie de tronçon B;
+coefficient lié à la demande: 2
+coefficient lié à la demande: 2
 aucun
 100.1 Lausanne – Montreux
 100.3 Sion – Brig
@@ -334,12 +505,12 @@ VD)
 653 (Lenzburg –) Hendschicken – Rotkreuz
 – Immensee
 660 (Luzern –) Fluhmühle – Zug – Thalwil
-8
+15
 
 Nouvelle teneur selon le ch. II al. 2 de l’O de l’OFT du 21 sept. 2016, en vigueur depuis
 le 1er janv. 2017 (RO 2016 3469).
 
-5
+7
 
 742.122.4
 
@@ -351,18 +522,16 @@ b. voie étroite:
 
 665 Zug – Arth-Goldau
 670.3 Pfäffikon SZ – Rapperswil
-672 Wädenswil – Samstagern – Biberbrugg
-– Einsiedeln
+672 Wädenswil – Samstagern – Biberbrugg –
+Einsiedeln
 700 Pratteln – Stein-Säckingen – Brugg AG
-703 Zürich Altstetten – Herdern – Zürich
-HB
+703 Zürich Altstetten – Herdern – Zürich HB
 704.2 Zürich Altstetten – Hard (– Zürich
 Oerlikon)
 710 Brugg AG – Zürich HB
 711.2 Zürich Altstetten – Zürich Hardbrücke –
 Zürich HB (Museumstrasse)
-715 Zürich Altstetten – Vorbhf. – Zürich
-HB
+715 Zürich Altstetten – Vorbhf. – Zürich HB
 719 Zürich Altstetten (– Zürich Wiedikon)
 720 (Zürich HB –) ZBT (– Thalwil)
 721.1 Zürich HB – Kilchberg – Thalwil –
@@ -373,26 +542,27 @@ Chriesbach (– Dübendorf)
 734 (Stettbach –) Neugut – Dietlikon
 735.1 Zürich HB (Museumstrasse) – Meilen
 740 Wallisellen – Uster – Rapperswil
-750 Zürich Hardbrücke – Zürich Flughafen
-– Hürlistein
+750 Zürich Hardbrücke – Zürich Flughafen –
+Hürlistein
 751 Zürich HB – Zürich Wipkingen –
 Dietlikon – Winterthur
 752 Zürich Altstetten – Zürich HB – Zürich
 Oerlikon (DML)
 755.2 Würenlos – Zürich Oerlikon
-755.3 Zürich Oerlikon – Opfikon Süd –
-Kloten – Dorfnest
+755.3 Zürich Oerlikon – Opfikon Süd – Kloten
+– Dorfnest
 755.4 Zürich Seebach – Opfikon Süd
 760.1 Zürich Oerlikon – Oberglatt
 760.3 Bülach – Eglisau – Schaffhausen
 762 Winterthur – Neuhausen
 850.2 Gossau SG – St. Gallen St. Fiden
 870.3 Herisau – St. Gallen
-3. Catégorie de tronçon B; coefficient lié à 3. Catégorie de tronçon B; coefficient lié à
-la demande: 1
-la demande: 1
-aucun
+3. Catégorie de tronçon B;
+3. Catégorie de tronçon B;
+coefficient lié à la demande: 1
+coefficient lié à la demande: 1
 026 (St-Louis –) frontière – Basel
+aucun
 St. Johann – Basel SBB
 070 Basel Bad Bf. – frontière (– Weil
 (Rhein))
@@ -407,8 +577,10 @@ St. Johann – Basel SBB
 Châtelaine (– Genève)
 152 La Praille – Furet (– Châtelaine)
 153 Genève-Stade (– Genève)
+190 Denges/Lonay – Lausanne-Triage –
+Bussigny/Renens VD
 
-6
+8
 
 742.122.4
 
@@ -418,10 +590,6 @@ a. voie normale:
 
 b. voie étroite:
 
-190
-
-Denges/Lonay – Lausanne-Triage –
-Bussigny/Renens VD
 200 frontière – Vallorbe – Daillens
 210.2 Yverdon-les-Bains – Neuchâtel
 211 Orbe – Chavornay
@@ -456,8 +624,8 @@ Süd (– Zofingen)
 Bf.
 509 (Basel SBB RB) – Birsfelden Hafen –
 Basel Auhafen
-512 (Olten Tunnel –) Olten Nord – Olten
-Ost (– Dulliken)
+512 (Olten Tunnel –) Olten Nord – Olten Ost
+(– Dulliken)
 514 Zofingen – Suhr – Lenzburg
 550 Rupperswil – Brugg AG
 601.2 Erstfeld – Göschenen – Biasca
@@ -466,8 +634,7 @@ Ost (– Dulliken)
 604 Rigi Staffel – Arth-Goldau
 633 Lugano-Vedeggio – Taverne-Torricella
 637 Mendrisio – Stabio – frontière
-(– Varese), à partir de la mise en
-service
+(– Varese), à partir de la mise en service
 638 Balerna bif. – Chiasso SM
 654 Brugg AG – Hendschiken (– Wohlen)
 670.1 Arth-Goldau – Biberbrugg
@@ -475,8 +642,11 @@ service
 699 (Schinznach Dorf –) Brugg Nord –
 Brugg Süd (– Lupfig)
 704.1 Würenlos – Killwangen-Spreitenbach
+705 Bülach – Winterthur
+711.1 (Zug Chollermüli) – Zürich Altstetten
+712 Zürich HB – Sihlbrugg
 
-7
+9
 
 742.122.4
 
@@ -486,14 +656,8 @@ Chemins de fer
 
 b. voie étroite:
 
-705
-711.1
-712
 713
 
-Bülach – Winterthur
-(Zug Chollermüli) – Zürich Altstetten
-Zürich HB – Sihlbrugg
 (Uetliberg –) Ringlikon – Zürich
 Giesshübel
 735.2 Meilen – Rapperswil
@@ -542,7 +706,7 @@ Romanshorn West (– Rorschach)
 125 Aigle – Leysin
 218.2 St-Sulpice – Fleurier
 126 Champéry – Monthey – Aigle
-221 (Pontarlier –) frontière – Les Verrières 127 Bex – Villars-sur-Ollon (– Col-de– Auvernier (– Neuchâtel)
+221 (Pontarlier –) frontière – Les Verrières – 127 Bex – Villars-sur-Ollon (– Col-deAuvernier (– Neuchâtel)
 Bretaye)
 132 Martigny – Le Châtelard-Frontière
 223 (Morteau –) frontière – Le Locle
@@ -553,17 +717,21 @@ Bretaye)
 155 La Cure – St-Cergue – Nyon
 157 Bière – Apples – Morges
 238 Porrentruy – Bonfol
-240 (Delle –) frontière – Porrentruy –
-158 L’Isle-Mont-la-Ville – Apples
-Delémont
+240 (Delle –) frontière – Porrentruy – Delé- 158 L’Isle-Mont-la-Ville – Apples
+mont
 251 Palézieux – Payerne – Murten/Morat – 212 Ste-Croix – Yverdon-les-Bains
 Lyss
 213 Boudry – Neuchâtel-Place Pury
 252 Yverdon-les-Bains – Payerne – Fribourg/Freiburg
 222 Les Ponts-de-Martel – La Chaux-de254 Romont – Bulle
 Fonds
+224 Les Brenets – Le Locle
+255.1 Ins – Muntelier (– Murten/Morat)
+255.2 Murten/Morat – Givisiez (– Fri236 La Chaux-de-Fonds – Le Noirmont –
+bourg/Freiburg)
+Saignelégier – Glovelier
 
-8
+10
 
 742.122.4
 
@@ -573,11 +741,6 @@ a. voie normale:
 
 b. voie étroite:
 
-255.1 Ins – Muntelier (– Murten/Morat)
-224 Les Brenets – Le Locle
-255.2 Murten/Morat – Givisiez (– Fri236 La Chaux-de-Fonds – Le Noirmont –
-bourg/Freiburg)
-Saignelégier – Glovelier
 411 Moutier – Solothurn West
 237 Le Noirmont – Tramelan – Tavannes
 415 Busswil – Büren an der Aare
@@ -588,7 +751,8 @@ Saignelégier – Glovelier
 Huttwil
 445 Langenthal – Huttwil – Wolhusen
 295.1 Bern Egghölzli – Worb Dorf
-460.3 Langnau i.E. – Fluhmühle (– Luzern) 295.2 Worblaufen – Worb
+295.2 Worblaufen – Worb
+460.3 Langnau i.E. – Fluhmühle (– Luzern)
 470 Luzern – Horw
 296 Worblaufen – Unterzollikofen
 503 Sissach – Läufelfingen – Olten Nord
@@ -612,7 +776,8 @@ brücke)
 701 (Waldshut –) frontière – Koblenz –
 480 Hergiswil – Engelberg
 Turgi
-706 Stein-Säckingen – Koblenz – Eglisau 502 Liestal – Waldenburg
+502 Liestal – Waldenburg
+706 Stein-Säckingen – Koblenz – Eglisau
 736.2 Uznach – Ziegelbrücke – Glarus –
 505 Basel Dreispitz– Aesch BL Dorf
 Linthal
@@ -657,28 +822,23 @@ Locarno
 940 Chur – Reichenau-Tamins – St. Moritz
 950 St. Moritz – Campocologno – Tirano
 955 Klosters – Sagliains
-
-9
-
-742.122.4
-
-a. voie normale:
-
-Chemins de fer
-
-b. voie étroite:
-
-959
-
-Sagliains Abzw. Sasslatschtunnel –
+959 Sagliains Abzw. Sasslatschtunnel –
 Sasslatsch Abzw.
 960.1 Samedan – Pontresina
 960.2 Bever – Scuol-Tarasp
 
+11
+
+742.122.4
+
+Chemins de fer
+
+a. voie normale:
+
+b. voie étroite:
+
 5. Catégorie de tronçon D
 aucun
-
-10
 
 5. Catégorie de tronçon D
 Réseaux de tramways Zürich, Basel, Bern,
@@ -688,14 +848,16 @@ Riffelalp – Hotel Riffelalp;
 Basel Bhf SBB – Münchensteinerstrasse et
 Basel Schänzli – Pratteln (BLT)
 
+12
+
 Accès au réseau ferroviaire. O de l’OFT
 
 742.122.4
-Annexe 1a9
+Annexe 1a16
 (art. 1, al. 4)
 
 Prix de base lié à l’usure: formule
-Le prix de base lié à l’usure correspond aux coûts calculés selon la formule suivante10:
+Le prix de base lié à l’usure correspond aux coûts calculés selon la formule suivante17:
 C(V,R)i = [k1xFRQxQf3+k2xQf1.2+ α(k3xTpv)+k4xFRWbxWbf+k5x√(f51xQW1852+f52xYW1852)]xS
 
 Les variables sont:
@@ -758,16 +920,16 @@ Wbf
 dégât dû à l’énergie de frottement spécifique, déterminé par simulation,
 de chaque essieu avant d’un châssis en fonction du rayon;
 
-9
-10
+16
+17
 
 Introduite par le ch. II al. 1 de l’O de l’OFT du 21 sept. 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 3469).
 Les instructions de calcul du prix de base lié à l’usure, y compris les valeurs des
-paramètres sont disponibles gratuitement sur www.bav.admin.ch > Droit > Autres bases
+paramètres sont disponibles gratuitement sur www.oft.admin.ch > Droit > Autres bases
 légales et prescriptions > Ordonnances du DETEC et de l’OFT.
 
-11
+13
 
 742.122.4
 
@@ -802,12 +964,12 @@ S
 
 facteur d’échelle pour atteindre le niveau de prix visé à l’art. 1, al. 3.
 
-12
+14
 
 Accès au réseau ferroviaire. O de l’OFT
 
 742.122.4
-Annexe 1b11
+Annexe 1b18
 (art. 1, al. 4, let. a)
 
 Prix de base lié à l’usure: catégories de vitesse et de rayon
@@ -838,7 +1000,7 @@ v200 = 161…200 km/h
 
 2. Catégories de rayon dans les courbes (rayons r ≤ 1200 m):
 
-11
+18
 
 a.
 
@@ -859,77 +1021,79 @@ r300 ≤ 300 m
 Introduite par le ch. II al. 1 de l’O de l’OFT du 21 sept. 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 3469).
 
-13
+15
 
 742.122.4
 
 Chemins de fer
 
-Annexe 1c12
+Annexe 1c19
 (art. 1, al. 4, let. b)
 
 Prix de base lié à l’usure: prix des types de véhicule par catégorie
-de vitesse et de rayon conformément à l’annexe 1b13
+de vitesse et de rayon conformément à l’annexe 1b20
 
-12
-13
+19
+20
 
-14
+16
 
 Introduite par le ch. II al. 1 de l’O de l’OFT du 21 sept. 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 3469).
 Le texte de cette annexe n’est pas publié au RO. Il est disponible gratuitement sur
-www.bav.admin.ch > Droit > Autres bases légales et prescriptions > Ordonnances du
+www.oft.admin.ch > Droit > Autres bases légales et prescriptions > Ordonnances du
 DETEC et de l’OFT.
 
 Accès au réseau ferroviaire. O de l’OFT
 
 742.122.4
-Annexe 1d14
+Annexe 1d21
 (art. 1, al. 4, let. c)
 
-Prix de base lié à l’usure: véhicules historiques15
+Prix de base lié à l’usure: véhicules historiques22
 
-14
-15
+21
+22
 
 Introduite par le ch. II al. 1 de l’O de l’OFT du 21 sept. 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 3469).
 Le texte de cette annexe n’est pas publié au RO. Il est disponible gratuitement sur
-www.bav.admin.ch > Droit > Autres bases légales et prescriptions > Ordonnances du
+www.oft.admin.ch > Droit > Autres bases légales et prescriptions > Ordonnances du
 DETEC et de l’OFT.
 
-15
+17
 
 742.122.4
 
 Chemins de fer
 
-Annexe 216
+Annexe 223
 (art. 2)
 
 Tronçons et gares avec supplément pour arrêt conformément à
-l’art. 19a, al. 4, OARF:
+l’art. 19a, al. 4, OARF
 1. Tronçons
 a. voie normale:
 
 b. voie étroite:
 
 026 (St-Louis –) frontière – Basel St. Johann – Basel SBB
+aucun
 070 Basel Bad Bf. – frontière (– Weil (Rhein))
 072 Basel Bad Bf. – frontière (– Lörrach)
 075 Basel Bad Bf. – frontière (– Waldshut)
 081 Buchs SG – frontière (– Schaan)
 083 St. Margrethen – frontière (– Lustenau)
-100.1 Lausanne – Montreux
+100.1 Lausanne – Montreux – Martigny – Sion
 100.2 Montreux – Martigny – Sion
 100.3 Sion – Brig
 145 Brig – frontière (– Iselle di Trasquera)
 150 Genève Aéroport – Lausanne
 151 (Bellegarde –) frontière – La Plaine – Genève
 152 La Praille – Furet (– Châtelaine)
-153 Genève-Stade (– Genève)
-154 Genève Eaux-Vives – frontière
+153 Genève-Stade (– Genève) jusqu’à la mise en service de la
+ligne CEVA
+153 (Genève –) Genève-Stade – Eaux-Vives – frontière (– Annemasse), à partir de la mise en service
 205 (Lausanne –) L.-Sébeillon (– Renens VD)
 210.1 Renens VD – Yverdon-les-Bains
 210.2 Yverdon-les-Bains – Neuchâtel
@@ -941,8 +1105,8 @@ b. voie étroite:
 250 Lausanne – Palézieux – Fribourg/Freiburg – Bern
 260 Biel/Bienne – Zollikofen
 290 (Bern –) Bern Wyler – Thun
-299 (Löchligut Abzw. –) Löchligut Süd Abzw. –Wankdorf
-Abzw. (– Ostermundigen)
+299 Löchligut Abzw. –) Löchligut Süd Abzw. – Wankdorf Abzw.
+(– Ostermundigen)
 300 Wengi-Ey – LBT – St. German
 301 Spiez – Kandersteg – Brig
 302 Frutigen – Frutigen Nordportal
@@ -956,17 +1120,12 @@ Abzw. (– Ostermundigen)
 451.3 Langenthal – Aarburg-Oftringen
 459 Äspli – Mattstetten Abzw. (– Hindelbank)
 490 (Rothrist –) Aarburg West – Aarburg Süd (– Zofingen)
-500.1 Basel SBB – Liestal – Olten
-501 (Muttenz–) Pratteln (– Liestal)
+23
 
-aucun
+18
 
-16
-
-16
-
-Nouvelle teneur selon le ch. II al. 2 de l’O de l’OFT du 21 sept. 2016, en vigueur depuis
-le 1er janv. 2017 (RO 2016 3469).
+Nouvelle teneur selon le ch. II de l’O de l’OFT du 7 fév. 2017, en vigueur depuis le
+1er mars 2017 (RO 2017 615).
 
 742.122.4
 
@@ -976,33 +1135,36 @@ a. voie normale:
 
 b. voie étroite:
 
+500.1 Basel SBB – Liestal – Olten
+501 (Muttenz–) Pratteln (– Liestal)
 504 (Basel SBB –) Basel SBB RB Nordkopf – Muttenz
 508.1 Gellert Nord – Basel SBB RB Nordkopf
 510 Olten – Sursee – Luzern
 512 (Olten Tunnel –) Olten Nord – Olten Ost (– Dulliken)
 520 (Basel SBB –) Basel Bad. Bf.
 550 Rupperswil – Brugg AG
-600.2 (Altdorf –) Rynächt – GBT – Giustizia (– Bellinzona),
-601.1 Immensee – Arth-Goldau – Erstfeld
+600.2 (Altdorf –) Rynächt – GBT – Giustizia (– Bellinzona)
+601.1 Biasca – Bellinzona – Lugano – Chiasso
 601.2 Erstfeld – Göschenen – Biasca
 601.3 Biasca – Bellinzona – Giubiasco
 601.4 Giubiasco – Lugano – Chiasso
 630 Locarno – Giubiasco
 631 Cadenazzo Ovest – frontière (– Luino)
-637 Mendrisio – Stabio – frontière (– Varese), à partir de la
-mise en service
+637 Mendrisio – Stabio – frontière (– Varese), à partir de la mise
+en service
 650 Olten – Aarau – Lenzburg – Killwangen-Spreitenbach
-653 (Lenzburg –) Hendschicken – Rotkreuz – Immensee
+653 (Lenzburg –) Hendschiken – Rotkreuz – Immensee
 654 Brugg AG – Hendschiken (– Wohlen)
 660 (Luzern –) Fluhmühle – Zug – Thalwil
-665 Zug – Arth-Goldau (ab Wiederinbetriebnahme 20xx)
+665 Zug – Arth-Goldau
 699 (Schinznach Dorf –) Brugg Nord – Brugg Süd (– Lupfig)
 700 Pratteln – Stein-Säckingen – Brugg AG
 703 Zürich Altstetten – Herdern – Zürich HB
 704.1 Würenlos – Killwangen-Spreitenbach
-704.2 Zürich Altstetten – Hard (– Zürich Oerlikon)
+704.3 Zürich Altstetten – Hard (– Zürich Oerlikon)
 710 Brugg AG – Zürich HB
-711.2 Zürich Altstetten – Zürich Hardbrücke – Zürich HB (Museumstrasse)
+711 Zürich Altstetten – Zürich Hardbrücke – Zürich HB
+(Museumstrasse)
 715 Zürich Altstetten – Vorbhf. – Zürich HB
 719 Zürich Altstetten (– Zürich Wiedikon)
 720 (Zürich HB –) ZBT (– Thalwil)
@@ -1011,8 +1173,7 @@ mise en service
 750 Zürich Hardbrücke – Zürich Flughafen – Hürlistein
 751 Zürich HB – Zürich Wipkingen – Dietlikon – Winterthur
 752 Zürich Altstetten – Zürich HB – Zürich Oerlikon (DML)
-755 Wettingen – Würenlos – Zürich Oerlikon – Kloten –
-Dorfnest
+755 Wettingen – Würenlos – Zürich Oerlikon – Kloten – Dorfnest
 760 Zürich Oerlikon – Bülach – Schaffhausen
 770 Schaffhausen – Thayngen – frontière (– Singen)
 820.3 Romanshorn – Rorschach
@@ -1025,7 +1186,7 @@ Dorfnest
 900 Ziegelbrücke – Sargans
 905 Sargans – Chur
 
-17
+19
 
 742.122.4
 
@@ -1073,7 +1234,6 @@ Renens VD
 Romanshorn
 Romont
 Rorschach
-Rüti ZH
 Schaffhausen
 Sihlbrugg
 Sissach
@@ -1094,7 +1254,7 @@ Wädenswil
 
 aucune
 
-18
+20
 
 742.122.4
 
@@ -1104,6 +1264,7 @@ a. voie normale:
 
 b. voie étroite:
 
+Wallisellen
 Weinfelden
 Wil SG
 Winterthur
@@ -1114,46 +1275,21 @@ Ziegelbrücke
 Zürich HB
 Zürich Altstetten
 Zürich Hardbrücke
-Zürich Wiedikon
 
-19
+21
 
 742.122.4
 
 Chemins de fer
 
-Annexe 317
-(art. 5)
+Annexe 324
 
-Gares de triage offrant des prestations complémentaires
-de triage
+24
 
-17
+22
 
-20
-
-1.
-
-Gare-frontière de triage Basel RB
-
-2.
-
-Gare-frontière de triage Buchs SG
-
-3.
-
-Gare-frontière de triage Chiasso SM
-
-4.
-
-Gare de triage Lausanne Triage
-
-5.
-
-Gare de triage RB Limmattal
-
-Nouvelle teneur selon le ch. II al. 2 de l’O de l’OFT du 21 sept. 2016, en vigueur depuis
-le 1er janv. 2017 (RO 2016 3469).
+Abrogée par le ch. II de l’O de l’OFT du 7 fév. 2017, avec effet au 1er mars 2017
+(RO 2017 615).
 
 Accès au réseau ferroviaire. O de l’OFT
 
@@ -1188,10 +1324,10 @@ Chiasso (frontière)
 
 Giubiasco – Pino-Tronzano (frontière)
 
-21
+23
 
 742.122.4
 
-22
+24
 
 Chemins de fer
