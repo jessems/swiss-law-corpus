@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "775"
 title: "Gesetz über den öffentlichen Verkehr"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/59441/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/59443/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11250"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 775
 Gesetz
 über den öffentlichen Verkehr
 (öVG)
-vom 22. Juni 2009 (Stand 1. Juli 2015)
+vom 22. Juni 2009 (Stand 1. März 2017)
 
 Der Kantonsrat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 3. Februar 2009 1,
@@ -171,8 +171,7 @@ Nr. 775
 
 2
 
-Sie können überdies bei Bauten und Anlagen für den öffentlichen Personenverkehr
-höhere Anforderungen an Gestaltung, Nutzung und Ausführung stellen, wenn diese die
+Sie können überdies bei Bauten und Anlagen für den öffentlichen Personenverkehr höhere Anforderungen an Gestaltung, Nutzung und Ausführung stellen, wenn diese die
 sach- und termingerechte Realisierung der Bauten und Anlagen nicht behindern.
 3
 
@@ -454,8 +453,7 @@ c.
 Freizeiteinrichtungen wie Vergnügungsparks, Multiplexkinos und Erlebnisbäder
 mit Kapazitäten für mehr als 4000 Besucherinnen und Besucher.
 3
-Der Verbundrat bestimmt die Abgabepflichtigen und legt ihre Beiträge fest. Dabei
-berücksichtigt er die durch die Abgabepflichtigen verursachte höhere Nachfrage nach öffentlichem Personenverkehr oder Schienengüterverkehr und das durch sie verursachte
+Der Verbundrat bestimmt die Abgabepflichtigen und legt ihre Beiträge fest. Dabei berücksichtigt er die durch die Abgabepflichtigen verursachte höhere Nachfrage nach öffentlichem Personenverkehr oder Schienengüterverkehr und das durch sie verursachte
 Mehrangebot.
 4
 
@@ -535,12 +533,10 @@ den kantonalen Anteil an die Verwaltungskosten des Verkehrsverbundes Luzern.
 Kantonale Finanzierung
 Der Kanton verwendet zur Finanzierung seiner Aufwendungen für den öffentlichen
 Personenverkehr und den Schienengüterverkehr folgende Mittel:
-a.
-20 Prozent des dem Kanton zufallenden Anteils aus der leistungsabhängigen
+a. * 25 Prozent des dem Kanton zufallenden Anteils aus der leistungsabhängigen
 Schwerverkehrsabgabe nach dem Bundesgesetz über eine leistungsabhängige
 Schwerverkehrsabgabe vom 19. Dezember 19976,
-b.
-5 Prozent der aus den Verkehrssteuern resultierenden Einnahmen nach dem Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 19947,
+b. * 25 Prozent der aus den Verkehrssteuern resultierenden Einnahmen nach dem Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 19947.
 c.
 weitere dafür bereitgestellte Beträge.
 2
@@ -715,6 +711,8 @@ Erlass
 § 10 Abs. 2
 § 13 Abs. 5
 § 22
+§ 26 Abs. 1, a.
+§ 26 Abs. 1, b.
 
 Beschlussdatum
 22.06.2009
@@ -722,6 +720,8 @@ Beschlussdatum
 10.09.2012
 01.12.2014
 01.12.2014
+12.12.2016
+12.12.2016
 
 Inkrafttreten
 01.01.2010
@@ -729,9 +729,13 @@ Inkrafttreten
 01.01.2013
 01.07.2015
 01.07.2015
+01.03.2017
+01.03.2017
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -743,6 +747,8 @@ G 2012 247
 G 2012 247
 G 2015 64
 G 2015 64
+G 2017-027
+G 2017-027
 
 Nr. 775
 
@@ -755,6 +761,8 @@ Beschlussdatum
 10.09.2012
 01.12.2014
 01.12.2014
+12.12.2016
+12.12.2016
 
 Inkrafttreten
 01.01.2010
@@ -762,6 +770,8 @@ Inkrafttreten
 01.01.2013
 01.07.2015
 01.07.2015
+01.03.2017
+01.03.2017
 
 Element
 Erlass
@@ -769,9 +779,13 @@ Erlass
 § 10 Abs. 2
 § 13 Abs. 5
 § 22
+§ 26 Abs. 1, a.
+§ 26 Abs. 1, b.
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -783,3 +797,5 @@ G 2012 247
 G 2012 247
 G 2015 64
 G 2015 64
+G 2017-027
+G 2017-027
