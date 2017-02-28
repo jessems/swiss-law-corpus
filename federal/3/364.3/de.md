@@ -5,719 +5,355 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/760"
 title: "Verordnung vom 12. November 2008 über die Anwendung polizeilichen Zwangs und polizeilicher Massnahmen im Zuständigkeitsbereich des Bundes (Zwangsanwendungsverordnung, ZAV)"
 short: "ZAV"
 lang: "de"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/760/20150901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-760-20150901-de-pdf-a.pdf"
-format: "pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/760/20170301/de/xml/fedlex-data-admin-ch-eli-cc-2008-760-20170301-de-xml-1.xml"
+format: "akn"
 ---
 
 364.3
-Verordnung
-über die Anwendung polizeilichen Zwangs
-und polizeilicher Massnahmen im Zuständigkeitsbereich
-des Bundes
+
+Verordnung <br>über die Anwendung polizeilichen Zwangs <br>und polizeilicher Massnahmen im Zuständigkeitsbereich des Bundes
+
 (Zwangsanwendungsverordnung, ZAV)
-vom 12. November 2008 (Stand am 1. September 2015)
+
+vom 12. November 2008 (Stand am 1. März 2017)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 14, 16, 17 Absatz 1, 26 und 29
-des Zwangsanwendungsgesetzes vom 20. März 20081,
+
+gestützt auf die Artikel 14, 16, 17 Absatz 1, 26 und 29 <br>des Zwangsanwendungsgesetzes vom 20. März 2008[^1],
+
 verordnet:
 
-1. Kapitel: Gegenstand und Geltungsbereich
-Art. 1
-1 Diese Verordnung regelt die Anwendung polizeilichen Zwangs und polizeilicher
+# 1. Kapitel: Gegenstand und Geltungsbereich
 
-Massnahmen nach dem Zwangsanwendungsgesetz vom 20. März 2008.
-2 Werden Personen an eine ausländische Strafverfolgungsbehörde oder von dieser an
+###### Art. 1
 
-die Schweiz ausgeliefert, so richtet sich der Transport auf dem Landweg im Zuständigkeitsbereich der Bundesbehörden nach dieser Verordnung. Werden ausgelieferte
-oder auszuliefernde Personen auf dem Luftweg von schweizerischen Polizeiorganen
-begleitet, so sind die Artikel 25–29 und 30 Absatz 1 sinngemäss anwendbar.
+<sup>1</sup> Diese Verordnung regelt die Anwendung polizeilichen Zwangs und polizeilicher Massnahmen nach dem Zwangsanwendungsgesetz vom 20. März 2008.
 
-2. Kapitel: Zwangsmittel
-1. Abschnitt: Aufgabenbezogener Einsatz von Zwangsmitteln
-Art. 2
+<sup>2</sup> Werden Personen an eine ausländische Strafverfolgungsbehörde oder von dieser an die Schweiz ausgeliefert, so richtet sich der Transport auf dem Landweg im Zuständigkeitsbereich der Bundesbehörden nach dieser Verordnung. Werden ausgelieferte oder auszuliefernde Personen auf dem Luftweg von schweizerischen Polizeiorganen begleitet, so sind die Artikel 25–29 und 30 Absatz 1 sinngemäss anwendbar.
 
-Grundsatz
+# 2. Kapitel: Zwangsmittel
 
-1 Behörden und Personen, die polizeiliche Aufgaben im Zuständigkeitsbereich des
+## 1. Abschnitt: Aufgabenbezogener Einsatz von Zwangsmitteln
 
-Bundes erfüllen (Polizeiorgane), dürfen bei der Anwendung polizeilichen Zwangs
-nur Zwangsmittel einsetzen, die von einer Fachinstitution (Art. 13) auf ihre Einsatztauglichkeit geprüft und für den Polizeieinsatz empfohlen worden sind.
-2 Zwangsmittel im Sinne von Absatz 1 sind Hilfsmittel, Waffen und Munition.
+###### Art. 2 Grundsatz
 
-AS 2008 5475
-1
-SR 364
+<sup>1</sup> Behörden und Personen, die polizeiliche Aufgaben im Zuständigkeitsbereich des Bundes erfüllen (Polizeiorgane), dürfen bei der Anwendung polizeilichen Zwangs nur Zwangsmittel einsetzen, die von einer Fachinstitution (Art. 13) auf ihre Einsatztauglichkeit geprüft und für den Polizeieinsatz empfohlen worden sind.
 
-1
+<sup>2</sup> Zwangsmittel im Sinne von Absatz 1 sind Hilfsmittel, Waffen und Munition.
 
-364.3
-Art. 3
+###### Art. 3 Allgemeine polizeiliche Aufgaben
 
-Polizeikoordination und Dienstleistungen
+Bei der Erfüllung allgemeiner polizeilicher Aufgaben, insbesondere bei Schutzaufgaben und Festnahmen, dürfen alle Zwangsmittel nach den Artikeln 6–10 eingesetzt werden.
 
-Allgemeine polizeiliche Aufgaben
+###### Art. 4 Schutz von Luftfahrzeugen
 
-Bei der Erfüllung allgemeiner polizeilicher Aufgaben, insbesondere bei Schutzaufgaben und Festnahmen, dürfen alle Zwangsmittel nach den Artikeln 6–10 eingesetzt
-werden.
-Art. 4
+Bei Schutzeinsätzen an Bord von Luftfahrzeugen dürfen folgende Zwangsmittel eingesetzt werden:
 
-Schutz von Luftfahrzeugen
+- a. Fesselungsmittel;
+- b. Schlag- und Abwehrstöcke;
+- c. Hand- und Faustfeuerwaffen mit Munition, die eine kontrollierte Expansionswirkung hat;
+- d. nicht tödlich wirkende Destabilisierungsgeräte (Destabilisierungsgeräte).
 
-Bei Schutzeinsätzen an Bord von Luftfahrzeugen dürfen folgende Zwangsmittel
-eingesetzt werden:
-a.
+###### Art. 5 Transporte auf dem Luftweg
 
-Fesselungsmittel;
+Werden Personen, die Freiheitsbeschränkungen unterstehen, auf dem Luftweg transportiert, so dürfen folgende Zwangsmittel eingesetzt werden:
 
-b.
+- a. Fesselungsmittel, mit Ausnahme metallischer Fesselungsmittel;
+- b. Schlag- und Abwehrstöcke.
 
-Schlag- und Abwehrstöcke;
+## 2. Abschnitt: Hilfsmittel
 
-c.
+###### Art. 6
 
-Hand- und Faustfeuerwaffen mit Munition, die eine kontrollierte Expansionswirkung hat;
+Bei der Anwendung polizeilichen Zwangs dürfen folgende Hilfsmittel unmittelbar gegen Personen eingesetzt werden:
 
-d.
+- a. Fesselungsmittel;
+- b. Wasserwerfer;
+- c. natürliche und synthetische Pfefferpräparate;
+- d. Diensthunde.
 
-nicht tödlich wirkende Destabilisierungsgeräte (Destabilisierungsgeräte).
+## 3. Abschnitt: Waffen und Munition
 
-Art. 5
+###### Art. 7 Schlag- und Abwehrstöcke
 
-Transporte auf dem Luftweg
+Bei der Anwendung polizeilichen Zwangs dürfen nur Schlag- und Abwehrstöcke eingesetzt werden, die bruchsicher sind und keine Kanten oder Spitzen aufweisen.
 
-Werden Personen, die Freiheitsbeschränkungen unterstehen, auf dem Luftweg
-transportiert, so dürfen folgende Zwangsmittel eingesetzt werden:
-a.
+###### Art. 8 Reizstoffe
 
-Fesselungsmittel, mit Ausnahme metallischer Fesselungsmittel;
+Gegen Ansammlungen von Personen und bei Spezialeinsätzen dürfen Reizstoffe nach Anhang 2 der Waffenverordnung vom 2. Juli 2008[^2] eingesetzt werden.
 
-b.
+###### Art. 9 Destabilisierungsgeräte
 
-Schlag- und Abwehrstöcke.
+Bei der Anwendung polizeilichen Zwangs dürfen Destabilisierungsgeräte unter den Voraussetzungen von Artikel 11 eingesetzt werden.
 
-2. Abschnitt: Hilfsmittel
-Art. 6
-Bei der Anwendung polizeilichen Zwangs dürfen folgende Hilfsmittel unmittelbar
-gegen Personen eingesetzt werden:
-a.
+###### Art. 10 Feuerwaffen
 
-Fesselungsmittel;
+Bei der Anwendung polizeilichen Zwangs dürfen folgende Feuerwaffen eingesetzt werden:
 
-b.
+- a. Hand- und Faustfeuerwaffen;
+- b. Seriefeuerwaffen;
+- c. Mehrzweckwerfer und Mehrzweckgewehre.
 
-Wasserwerfer;
+###### Art. 11 Einsatz von Destabilisierungsgeräten und Feuerwaffen
 
-c.
+<sup>1</sup> Destabilisierungsgeräte und Feuerwaffen dürfen gegen Personen eingesetzt werden, die eine schwere Straftat begangen haben oder ernsthaft im Verdacht stehen, eine schwere Straftat begangen zu haben.
 
-natürliche und synthetische Pfefferpräparate;
+<sup>2</sup> Destabilisierungsgeräte können auch eingesetzt werden, um eine schwere Straftat zu verhindern.
 
-d.
+<sup>3</sup> Als schwere Straftat gilt eine ernsthafte Beeinträchtigung gegen Leib und Leben, der Freiheit, der sexuellen Integrität oder der öffentlichen Sicherheit.
 
-Diensthunde.
+<sup>4</sup> Destabilisierungsgeräte und Feuerwaffen dürfen bei Rückführungen auf dem Luftweg nicht eingesetzt werden.
 
-3. Abschnitt: Waffen und Munition
-Art. 7
+###### Art. 12 Munition
 
-Schlag- und Abwehrstöcke
+<sup>1</sup>
 
-Bei der Anwendung polizeilichen Zwangs dürfen nur Schlag- und Abwehrstöcke
-eingesetzt werden, die bruchsicher sind und keine Kanten oder Spitzen aufweisen.
+Bei der Anwendung polizeilichen Zwangs darf folgende Munition eingesetzt werden:
 
-2
+- a. Vollmantelmunition;
+- b. Munition mit kontrollierter Expansionswirkung;
+- c. Hilfsmunition.
 
-Zwangsanwendungsverordnung
+<sup>2</sup> Es darf nur Munition eingesetzt werden, die sich beim Aufprall deformiert aber nicht zerlegt.
 
-Art. 8
+## 4. Abschnitt: Prüfung der Einsatztauglichkeit und Beschaffung von Zwangsmitteln
 
-364.3
+###### Art. 13 Fachinstitutionen für die Prüfung der Einsatztauglichkeit
 
-Reizstoffe
+<sup>1</sup>
 
-Gegen Ansammlungen von Personen und bei Spezialeinsätzen dürfen Reizstoffe
-nach Anhang 2 der Waffenverordnung vom 2. Juli 20082 eingesetzt werden.
-Art. 9
+Die folgenden Fachinstitutionen prüfen die Einsatztauglichkeit von Zwangsmitteln für den polizeilichen Einsatz und geben Empfehlungen ab:
 
-Destabilisierungsgeräte
+- a. eine interdepartementale Arbeitsgruppe, die vom Eidgenössischen Justiz- und Polizeidepartement (EJPD), vom Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS) und vom Eidgenössischen Finanzdepartement (EFD) eingesetzt wird und aus je einem Vertreter oder einer Vertreterin der betroffenen Departemente, zwei Vertretern oder Vertreterinnen der Kantone sowie höchstens drei weiteren Fachpersonen besteht;
+- b. für die Beurteilung der Einsatztauglichkeit von Diensthunden: die vom Schweizerischen Polizeihundeführer-Verband anerkannten Experten und Expertinnen sowie diejenigen des Grenzwachtkorps und der Armee.
 
-Bei der Anwendung polizeilichen Zwangs dürfen Destabilisierungsgeräte unter den
-Voraussetzungen von Artikel 11 eingesetzt werden.
-Art. 10
+<sup>2</sup> Die interdepartementale Arbeitsgruppe nach Absatz 1 Buchstabe a berücksichtigt die Empfehlungen der Schweizerischen Polizeitechnischen Kommission (SPTK) der kantonalen Polizeikommandanten der Schweiz. Sie kann ihre Aufgabe auch der SPTK übertragen oder auf deren Empfehlungen verweisen.
 
-Feuerwaffen
+###### Art. 14 Beschaffung
 
-Bei der Anwendung polizeilichen Zwangs dürfen folgende Feuerwaffen eingesetzt
-werden:
-a.
+<sup>1</sup> Die Departemente sind für die Beschaffung der Zwangsmittel der ihnen unterstellten Polizeiorgane zuständig; die Beschaffungsvorschriften des Bundes sind anwendbar.
 
-Hand- und Faustfeuerwaffen;
+<sup>2</sup> Sie koordinieren die Beschaffung untereinander und, soweit erforderlich, mit den Kantonen.
 
-b.
+# 3. Kapitel: Transport von Personen, die Freiheitsbeschränkungen unterstehen
 
-Seriefeuerwaffen;
+## 1. Abschnitt: Allgemeine Bestimmungen
 
-c.
+###### Art. 15 Transportauftrag
 
-Mehrzweckwerfer und Mehrzweckgewehre.
+<sup>1</sup> Die Behörde, die den Transport anordnet, erteilt dem Vollzugsorgan, das den Transport einer Person durchführt, einen Auftrag.
 
-Art. 11
+<sup>2</sup> Der Auftrag ist schriftlich mit einem Transportformular zu erteilen.
 
-Einsatz von Destabilisierungsgeräten und Feuerwaffen
+###### Art. 16 Transportformular
 
-1 Destabilisierungsgeräte und Feuerwaffen dürfen gegen Personen eingesetzt wer-
+Das EJPD erstellt ein Muster für das Transportformular. Dieses enthält folgende Rubriken:
 
-den, die eine schwere Straftat begangen haben oder ernsthaft im Verdacht stehen,
-eine schwere Straftat begangen zu haben.
-2 Destabilisierungsgeräte können auch eingesetzt werden, um eine schwere Straftat
+- a. Transportauftrag;
+- b. Hinweise und Transportauflagen;
+- c. Transportprotokoll;
+- d. Effektenverzeichnis der zu transportierenden Person.
 
-zu verhindern.
-3 Als schwere Straftat gilt eine ernsthafte Beeinträchtigung gegen Leib und Leben,
+###### Art. 17 Transportprotokoll
 
-der Freiheit, der sexuellen Integrität oder der öffentlichen Sicherheit.
-4 Destabilisierungsgeräte
+Dauert ein Transport länger als vier Stunden oder sind besondere Vorkommnisse zu verzeichnen, so hat das Vollzugsorgan dies entweder im Transportformular zu vermerken oder ein separates Protokoll zu erstellen.
 
-und Feuerwaffen dürfen bei Rückführungen auf dem
-Luftweg nicht eingesetzt werden.
-Art. 12
+###### Art. 18 Transportfähigkeit
 
-Munition
+<sup>1</sup> Die anordnende Behörde und das Vollzugsorgan überprüfen, ob die zu transportierende Person transportfähig ist. Im Zweifelsfall lassen sie die Transportfähigkeit medizinisch abklären.
 
-1 Bei
+<sup>2</sup> Die untersuchende Medizinalperson kann die Transportfähigkeit von der Einhaltung bestimmter Auflagen für den Transport abhängig machen. Die Auflagen sind im Transportformular zu vermerken.
 
-der Anwendung polizeilichen Zwangs darf folgende Munition eingesetzt
-werden:
-a.
+###### Art. 19 Information
 
-Vollmantelmunition;
+<sup>1</sup> Bei Transportbeginn ist die zu transportierende Person über die Destination, den Zweck und die voraussichtliche Dauer des Transports zu informieren.
 
-b.
+<sup>2</sup> Die Information hat in einer für die betroffene Person verständlichen Sprache zu erfolgen.
 
-Munition mit kontrollierter Expansionswirkung;
+###### Art. 20 Vorbereitung auf den Transport
 
-c.
+<sup>1</sup> Die anordnende Behörde und das Vollzugsorgan haben dafür zu sorgen, dass die zu transportierende Person Gelegenheit hat, sich entsprechend der Transportdauer, den Transportumständen und dem Transportziel zu kleiden.
 
-Hilfsmunition.
+<sup>2</sup> Soweit erforderlich, sind persönliche Ausweise und Effekten der zu transportierenden Person auf dem Transport mitzuführen. Die persönlichen Ausweise und die Effekten werden auf dem Transportformular oder in dessen Anhang aufgeführt.
 
-2 Es darf nur Munition eingesetzt werden, die sich beim Aufprall deformiert aber
+###### Art. 21 Sicherheitsmassnahmen
 
-nicht zerlegt.
+<sup>1</sup> Die anordnende Behörde und das Vollzugsorgan weisen im Transportformular auf allfällige besondere Risiken hin.
 
-2
+<sup>2</sup> Sie sorgen dafür, dass die zu transportierende Person weder Waffen noch andere für sie selbst oder Dritte gefährliche Gegenstände mit sich führt.
 
-SR 514.541
+###### Art. 22 Persönliche Bedürfnisse
 
-3
+<sup>1</sup> Erfordern es die Tageszeit oder die Dauer des Transportes oder andere Umstände, so stellt das Vollzugsorgan der zu transportierenden Person Getränke und Esswaren zur Verfügung.
 
-364.3
+<sup>2</sup> Der zu transportierenden Person ist vor Beginn des Transportes sowie in angemessenen Abständen während des Transports Gelegenheit zu geben, eine Toilette aufzusuchen.
 
-Polizeikoordination und Dienstleistungen
+###### Art. 23 Fesselung
 
-4. Abschnitt:
-Prüfung der Einsatztauglichkeit und Beschaffung von Zwangsmitteln
-Art. 13
+<sup>1</sup>
 
-Fachinstitutionen für die Prüfung der Einsatztauglichkeit
+Fesselungsmittel dürfen während des Transportes nur eingesetzt werden, um:
 
-1 Die folgenden Fachinstitutionen prüfen die Einsatztauglichkeit von Zwangsmitteln
+- a. die Flucht zu verhindern;
+- b. Angriffe zu verhindern;
+- c. Selbstverletzungen zu verhindern.
 
-für den polizeilichen Einsatz und geben Empfehlungen ab:
-a.
+<sup>2</sup> Der Einsatz der Fesselungsmittel und die Dauer der Fesselung richten sich nach den Umständen des Einzelfalles, insbesondere nach der konkreten Gefahr, die von der betroffenen Person ausgeht. Sofern erforderlich, darf die zu transportierende Person auf einen Rollstuhl oder eine Tragbahre gefesselt werden.
 
-eine interdepartementale Arbeitsgruppe, die vom Eidgenössischen Justizund Polizeidepartement (EJPD), vom Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS) und vom Eidgenössischen
-Finanzdepartement (EFD) eingesetzt wird und aus je einem Vertreter oder
-einer Vertreterin der betroffenen Departemente, zwei Vertretern oder Vertreterinnen der Kantone sowie höchstens drei weiteren Fachpersonen besteht;
+<sup>3</sup> Das Vollzugsorgan kontrolliert regelmässig, dass die gefesselte Person keine Verletzungen, Durchblutungsstörungen oder Beeinträchtigung der Atmung erleidet.
 
-b.
+<sup>4</sup> Muss eine Person gefesselt transportiert werden, so ist sie in der Regel vor dem Blick Dritter zu schützen.
 
-für die Beurteilung der Einsatztauglichkeit von Diensthunden: die vom
-Schweizerischen Polizeihundeführer-Verband anerkannten Experten und
-Expertinnen sowie diejenigen des Grenzwachtkorps und der Armee.
+###### Art. 24 Besondere Bestimmungen für den Transport von Kindern<br>und Frauen
 
-2 Die interdepartementale Arbeitsgruppe nach Absatz 1 Buchstabe a berücksichtigt
+<sup>1</sup> Kinder dürfen nur in einer Weise transportiert werden, die ihrem Alter, ihren Bedürfnissen und den gesamten Umständen angemessen ist.
 
-die Empfehlungen der Schweizerischen Polizeitechnischen Kommission (SPTK) der
-kantonalen Polizeikommandanten der Schweiz. Sie kann ihre Aufgabe auch der
-SPTK übertragen oder auf deren Empfehlungen verweisen.
-Art. 14
+<sup>2</sup> Frauen sind nach Möglichkeit von einer Frau zu begleiten. Werden Fahrzeuge mit Transportzellen verwendet, so dürfen Frauen nicht zusammen mit Männern in der gleichen Zelle transportiert werden. Vorbehalten bleibt der gemeinsame Transport von Familienmitgliedern.
 
-Beschaffung
+## 2. Abschnitt: Besondere Bestimmungen für Transporte im Inland
 
-1 Die Departemente sind für die Beschaffung der Zwangsmittel der ihnen unterstell-
+###### Art. 25 Transporte ohne formellen Auftrag
 
-ten Polizeiorgane zuständig; die Beschaffungsvorschriften des Bundes sind anwendbar.
-2 Sie koordinieren die Beschaffung untereinander und, soweit erforderlich, mit den
+Eine Person darf ohne formellen Auftrag, ohne Transportformular und falls nötig in Abweichung von den Artikeln 18 und 22 transportiert werden:
 
-Kantonen.
+- a. bei kurzfristigem Festhalten durch Polizeiorgane und unmittelbar anschliessendem Transport zum nächsten Standort der zuständigen Behörde;
+- b. bei kurzfristigen Transporten insbesondere für gerichtspolizeiliche Zwecke.
 
-3. Kapitel:
-Transport von Personen, die Freiheitsbeschränkungen unterstehen
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 15
+###### Art. 26 Transportfahrzeuge
 
-Transportauftrag
+<sup>1</sup> Die für den Transport von Personen verwendeten Fahrzeuge müssen über eine hinreichende Lüftung und hinreichenden Schutz gegen die Witterung verfügen.
 
-1 Die
+<sup>2</sup> Werden Fahrzeuge mit Transportzellen verwendet, so muss die transportierte Person die Möglichkeit haben, mit dem Vollzugsorgan Kontakt aufzunehmen.
 
-Behörde, die den Transport anordnet, erteilt dem Vollzugsorgan, das den
-Transport einer Person durchführt, einen Auftrag.
+## 3. Abschnitt: Besondere Bestimmungen für Rückführungen auf dem Luftweg
 
-2 Der Auftrag ist schriftlich mit einem Transportformular zu erteilen.
+###### Art. 27 Vorbereitung des Transportes
 
-Art. 16
+<sup>1</sup> Eine begleitete Rückführung auf dem Luftweg wird grundsätzlich von den Polizeiorganen des Kantons durchgeführt, der mit der Rückführung beauftragt wurde oder diese verfügt hat.
 
-Transportformular
+<sup>2</sup> Die Rückführung selbst wird unter der Leitung des Equipenleiters oder der Equipenleiterin und in Zusammenarbeit mit den Organen der Flughafenpolizei durchgeführt.
 
-Das EJPD erstellt ein Muster für das Transportformular. Dieses enthält folgende
-Rubriken:
+<sup>3</sup> Die Flughafenpolizei sorgt für die Vorbereitung des Transports auf dem Areal des Flughafens.
 
-4
+<sup>4</sup> Der Kanton informiert das Staatssekretariat für Migration (SEM)[^3] über die Anzahl der rückzuführenden Personen und über die Anzahl der Begleitpersonen, die er zur Verfügung stellen kann.
 
-Zwangsanwendungsverordnung
+<sup>5</sup> Die vom SEM zu leistende Vollzugsunterstützung, insbesondere die Organisation der Rückführung auf dem Luftweg, richtet sich nach der Verordnung vom 11. August 1999[^4] über den Vollzug der Weg- und Ausweisung sowie der Landesverweisung von ausländischen Personen.[^5]
 
-a.
+###### Art. 28 Vollzugsstufen für die Rückführungen
 
-Transportauftrag;
+<sup>1</sup>
 
-b.
+Die Behörde ordnet je nach den konkreten Umständen und dem Verhalten, das von der rückzuführenden Person zu erwarten ist, eine der folgenden Vollzugsstufen an:
 
-Hinweise und Transportauflagen;
+- a. *Vollzugsstufe 1:* Die rückzuführende Person hat einer selbstständigen Rückreise zugestimmt. Sie wird von der Polizei bis zum Flugzeug begleitet; die Rückreise erfolgt ohne Begleitung;
+- b. *Vollzugsstufe 2:* Die rückzuführende Person hat einer selbstständigen Rückreise nicht zugestimmt. Sie wird in der Regel durch zwei Polizistinnen oder Polizisten in Zivil begleitet. Sofern nötig, können Handfesseln eingesetzt werden;
+- c. *Vollzugsstufe 3:* Es ist zu erwarten, dass die rückzuführende Person körperlichen Widerstand leistet, der Transport mit einem Linienflug ist jedoch möglich. Die rückzuführende Person wird in der Regel von zwei Polizistinnen oder Polizisten in Zivil begleitet. Bei der Rückführung können Handfesseln und andere Fesselungsmittel sowie körperliche Gewalt eingesetzt werden;
+- d. *Vollzugsstufe 4:* Es ist zu erwarten, dass die rückzuführende Person starken körperlichen Widerstand leistet; für den Transport ist ein Sonderflug nötig. Jede rückzuführende Person wird von mindestens zwei Polizistinnen oder Polizisten begleitet. Es dürfen die gleichen Zwangsmittel eingesetzt werden wie bei der Vollzugsstufe 3.
 
-c.
+<sup>2</sup> Für jede Rückführung der Vollzugsstufe 4 bezeichnet das SEM auf Vorschlag der Kantone einen ausgebildeten Equipenleiter oder eine ausgebildete Equipenleiterin.
 
-Transportprotokoll;
+###### Art. 29 Vorbereitungsgespräch
 
-d.
+<sup>1</sup> Das Vollzugsorgan führt mit der rückzuführenden Person einige Tage vor der Rückführung ein Vorbereitungsgespräch. Handelt es sich um eine Rückführung der Vollzugsstufe 4, so nimmt die Equipenleiterin oder der Equipenleiter oder ein anderes Mitglied der Equipe am Gespräch teil.
 
-Effektenverzeichnis der zu transportierenden Person.
+<sup>2</sup> Bestehen Anzeichen dafür, dass die betroffene Person gegen die Rückführung körperlichen Widerstand leisten wird, so werden ihr die Folgen eines solchen Verhaltens, namentlich der Einsatz von Zwangsmitteln, erläutert.
 
-Art. 17
+<sup>3</sup> Ausnahmsweise kann auf das Vorbereitungsgespräch verzichtet werden, insbesondere wenn bereits ein solches Gespräch stattgefunden hat, der Rückführungsversuch aber abgebrochen werden musste.
 
-364.3
+<sup>4</sup> Über das Vorbereitungsgespräch wird ein kurzes Protokoll erstellt.
 
-Transportprotokoll
+###### Art. 30 Persönliche Bedürfnisse
 
-Dauert ein Transport länger als vier Stunden oder sind besondere Vorkommnisse zu
-verzeichnen, so hat das Vollzugsorgan dies entweder im Transportformular zu
-vermerken oder ein separates Protokoll zu erstellen.
-Art. 18
+<sup>1</sup> Ausnahmsweise kann der Gang zur Toilette durch andere Mittel ersetzt werden. Windeln dürfen nur mit dem Einverständnis der betroffenen Person verwendet werden.
 
-Transportfähigkeit
+<sup>2</sup> Das Vollzugsorgan sorgt dafür, dass für die rückzuführende Person wenn nötig Ersatzkleider zur Verfügung stehen.
 
-1 Die anordnende Behörde und das Vollzugsorgan überprüfen, ob die zu transportie-
+###### Art. 31 Persönliche Effekten
 
-rende Person transportfähig ist. Im Zweifelsfall lassen sie die Transportfähigkeit
-medizinisch abklären.
-2 Die untersuchende Medizinalperson kann die Transportfähigkeit von der Einhal-
+<sup>1</sup> Persönliche Effekten werden als Gepäck transportiert.
 
-tung bestimmter Auflagen für den Transport abhängig machen. Die Auflagen sind
-im Transportformular zu vermerken.
-Art. 19
+<sup>2</sup> Das Vollzugsorgan stellt sicher, dass die persönlichen Effekten keine Dokumente zum Asylverfahren oder zu allfälligen Strafverfolgungsverfahren enthalten.
 
-Information
+# 4. Kapitel: Ausbildung
 
-1 Bei Transportbeginn ist die zu transportierende Person über die Destination, den
+###### Art. 32 Zuständigkeit und Koordination
 
-Zweck und die voraussichtliche Dauer des Transports zu informieren.
-2 Die Information hat in einer für die betroffene Person verständlichen Sprache zu
+<sup>1</sup> Die Departemente sorgen dafür, dass die Polizeiorgane, die ihnen unterstehen, den gesetzlichen Vorgaben entsprechend ausgebildet werden. Bei der Erarbeitung der Ausbildungsprogramme berücksichtigen sie die vom Eidgenössischen Departement des Innern genehmigten Reglemente im Bereich der Polizeiberufe, die Ausbildungsgänge des Schweizerischen Polizei-Instituts (SPI) und die Empfehlungen kantonaler Koordinationsgremien.
 
-erfolgen.
-Art. 20
+<sup>2</sup> Für die Koordination der Ausbildung von Polizeiorganen des Bundes bilden das EJPD, das VBS und das EFD eine interdepartementale Arbeitsgruppe; diese setzt sich aus je zwei Vertreterinnen oder Vertretern der beteiligten Departemente, zwei Vertreterinnen oder Vertretern der Kantone sowie einer Vertreterin oder einem Vertreter des SPI zusammen.
 
-Vorbereitung auf den Transport
+<sup>3</sup> Die interdepartementale Arbeitsgruppe im Sinne von Absatz 2 regelt ihre Organisation selber. Sie gibt den Departementen Empfehlungen zum Inhalt und zur Organisation der Ausbildung ab.
 
-1 Die anordnende Behörde und das Vollzugsorgan haben dafür zu sorgen, dass die
+###### Art. 33 Besondere Ausbildung für Rückführungen auf dem Luftweg
 
-zu transportierende Person Gelegenheit hat, sich entsprechend der Transportdauer,
-den Transportumständen und dem Transportziel zu kleiden.
-2 Soweit erforderlich, sind persönliche Ausweise und Effekten der zu transportieren-
+<sup>1</sup> Das EJPD regelt die Ausbildung der Personen, die mit Rückführungen auf dem Luftweg beauftragt werden. Für die Ausbildung kann es das SPI beiziehen.
 
-den Person auf dem Transport mitzuführen. Die persönlichen Ausweise und die
-Effekten werden auf dem Transportformular oder in dessen Anhang aufgeführt.
-Art. 21
+<sup>2</sup>
 
-Sicherheitsmassnahmen
+Die Ausbildung umfasst insbesondere folgende Bereiche:
 
-1 Die anordnende Behörde und das Vollzugsorgan weisen im Transportformular auf
+- a. Flugvorbereitung und Vorgehen auf dem Flughafen;
+- b. Kommunikation und Konfliktbewältigung;
+- c. Datenschutz im Asylbereich;
+- d. kulturelle Unterschiede;
+- e. Berufsethik;
+- f. Einsatz von Zwangsmitteln;
+- g. Beziehungen zwischen der Flugzeugbesatzung und der Begleitequipe;
+- h. Erkennen von lebensbedrohlichen Situationen und erste Hilfe.
 
-allfällige besondere Risiken hin.
-2 Sie sorgen dafür, dass die zu transportierende Person weder Waffen noch andere
+<sup>3</sup> Das EJPD konsultiert die interdepartementale Arbeitsgruppe nach Artikel 32 Absatz 2 vor der Festlegung des Ausbildungsprogramms.
 
-für sie selbst oder Dritte gefährliche Gegenstände mit sich führt.
+###### Art. 34 Förderung der Ausbildung
 
-5
+Der Bund vergütet den Kantonen für die Ausbildung von Polizeibegleiterinnen und ‑begleitern sowie von Equipenleiterinnen und -leitern im Bereich der Rückführungen auf dem Luftweg einen Pauschalbetrag von 180 Franken pro Kursteilnehmerin oder Kursteilnehmer und Ausbildungstag.
 
-364.3
-Art. 22
+###### Art. 35 Anforderungen an die Ausbildung des Personals<br>privater Sicherheitsunternehmen[^6]
 
-Polizeikoordination und Dienstleistungen
+<sup>1</sup> Werden bei der Ausführung von Polizeiaufgaben im Rahmen der entsprechenden Spezialgesetzgebung private Sicherheitsunternehmen beigezogen, so muss die Ausbildung der eingesetzten Personen den Vorschriften der Verordnung vom 24. Juni 2015[^7] über den Einsatz von Sicherheitsunternehmen entsprechen.[^8]
 
-Persönliche Bedürfnisse
+<sup>2</sup> Die für das Sicherheitspersonal der Transportunternehmungen geltenden Bestimmungen bleiben vorbehalten.
 
-1 Erfordern es die Tageszeit oder die Dauer des Transportes oder andere Umstände,
+# 5. Kapitel: Schlussbestimmungen
 
-so stellt das Vollzugsorgan der zu transportierenden Person Getränke und Esswaren
-zur Verfügung.
-2 Der zu transportierenden Person ist vor Beginn des Transportes sowie in ange-
-
-messenen Abständen während des Transports Gelegenheit zu geben, eine Toilette
-aufzusuchen.
-Art. 23
-
-Fesselung
-
-1 Fesselungsmittel dürfen während des Transportes nur eingesetzt werden, um:
-
-a.
-
-die Flucht zu verhindern;
-
-b.
-
-Angriffe zu verhindern;
-
-c.
-
-Selbstverletzungen zu verhindern.
-
-2 Der Einsatz der Fesselungsmittel und die Dauer der Fesselung richten sich nach
-
-den Umständen des Einzelfalles, insbesondere nach der konkreten Gefahr, die von
-der betroffenen Person ausgeht. Sofern erforderlich, darf die zu transportierende
-Person auf einen Rollstuhl oder eine Tragbahre gefesselt werden.
-3 Das
-
-Vollzugsorgan kontrolliert regelmässig, dass die gefesselte Person keine
-Verletzungen, Durchblutungsstörungen oder Beeinträchtigung der Atmung erleidet.
-
-4 Muss eine Person gefesselt transportiert werden, so ist sie in der Regel vor dem
-
-Blick Dritter zu schützen.
-Art. 24
-
-Besondere Bestimmungen für den Transport von Kindern
-und Frauen
-
-1 Kinder dürfen nur in einer Weise transportiert werden, die ihrem Alter, ihren
-
-Bedürfnissen und den gesamten Umständen angemessen ist.
-2 Frauen sind nach Möglichkeit von einer Frau zu begleiten. Werden Fahrzeuge mit
-
-Transportzellen verwendet, so dürfen Frauen nicht zusammen mit Männern in der
-gleichen Zelle transportiert werden. Vorbehalten bleibt der gemeinsame Transport
-von Familienmitgliedern.
-
-2. Abschnitt: Besondere Bestimmungen für Transporte im Inland
-Art. 25
-
-Transporte ohne formellen Auftrag
-
-Eine Person darf ohne formellen Auftrag, ohne Transportformular und falls nötig in
-Abweichung von den Artikeln 18 und 22 transportiert werden:
-
-6
-
-a.
-
-bei kurzfristigem Festhalten durch Polizeiorgane und unmittelbar anschliessendem Transport zum nächsten Standort der zuständigen Behörde;
-
-b.
-
-bei kurzfristigen Transporten insbesondere für gerichtspolizeiliche Zwecke.
-
-Zwangsanwendungsverordnung
-
-Art. 26
-
-364.3
-
-Transportfahrzeuge
-
-1 Die für den Transport von Personen verwendeten Fahrzeuge müssen über eine
-
-hinreichende Lüftung und hinreichenden Schutz gegen die Witterung verfügen.
-2 Werden
-
-Fahrzeuge mit Transportzellen verwendet, so muss die transportierte
-Person die Möglichkeit haben, mit dem Vollzugsorgan Kontakt aufzunehmen.
-
-3. Abschnitt:
-Besondere Bestimmungen für Rückführungen auf dem Luftweg
-Art. 27
-
-Vorbereitung des Transportes
-
-1 Eine begleitete Rückführung auf dem Luftweg wird grundsätzlich von den Polizei-
-
-organen des Kantons durchgeführt, der mit der Rückführung beauftragt wurde oder
-diese verfügt hat.
-2 Die
-
-Rückführung selbst wird unter der Leitung des Equipenleiters oder der
-Equipenleiterin und in Zusammenarbeit mit den Organen der Flughafenpolizei
-durchgeführt.
-
-3 Die Flughafenpolizei sorgt für die Vorbereitung des Transports auf dem Areal des
-
-Flughafens.
-4 Der Kanton informiert das Staatssekretariat für Migration (SEM)3 über die Anzahl
-
-der rückzuführenden Personen und über die Anzahl der Begleitpersonen, die er zur
-Verfügung stellen kann.
-5 Die vom SEM zu leistende Vollzugsunterstützung, insbesondere die Organisation
-
-der Rückführung auf dem Luftweg, richtet sich nach der Verordnung vom
-11. August 19994 über den Vollzug der Weg- und Ausweisung von ausländischen
-Personen.
-Art. 28
-
-Vollzugsstufen für die Rückführungen
-
-1 Die Behörde ordnet je nach den konkreten Umständen und dem Verhalten, das von
-
-der rückzuführenden Person zu erwarten ist, eine der folgenden Vollzugsstufen an:
-
-3
-
-4
-
-a.
-
-Vollzugsstufe 1: Die rückzuführende Person hat einer selbstständigen Rückreise zugestimmt. Sie wird von der Polizei bis zum Flugzeug begleitet; die
-Rückreise erfolgt ohne Begleitung;
-
-b.
-
-Vollzugsstufe 2: Die rückzuführende Person hat einer selbstständigen Rückreise nicht zugestimmt. Sie wird in der Regel durch zwei Polizistinnen oder
-Polizisten in Zivil begleitet. Sofern nötig, können Handfesseln eingesetzt
-werden;
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015
-angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-SR 142.281
-
-7
-
-364.3
-
-Polizeikoordination und Dienstleistungen
-
-c.
-
-Vollzugsstufe 3: Es ist zu erwarten, dass die rückzuführende Person körperlichen Widerstand leistet, der Transport mit einem Linienflug ist jedoch
-möglich. Die rückzuführende Person wird in der Regel von zwei Polizistinnen oder Polizisten in Zivil begleitet. Bei der Rückführung können Handfesseln und andere Fesselungsmittel sowie körperliche Gewalt eingesetzt
-werden;
-
-d.
-
-Vollzugsstufe 4: Es ist zu erwarten, dass die rückzuführende Person starken
-körperlichen Widerstand leistet; für den Transport ist ein Sonderflug nötig.
-Jede rückzuführende Person wird von mindestens zwei Polizistinnen oder
-Polizisten begleitet. Es dürfen die gleichen Zwangsmittel eingesetzt werden
-wie bei der Vollzugsstufe 3.
-
-2 Für jede Rückführung der Vollzugsstufe 4 bezeichnet das SEM auf Vorschlag der
-
-Kantone einen ausgebildeten Equipenleiter oder eine ausgebildete Equipenleiterin.
-Art. 29
-
-Vorbereitungsgespräch
-
-1 Das Vollzugsorgan führt mit der rückzuführenden Person einige Tage vor der
-
-Rückführung ein Vorbereitungsgespräch. Handelt es sich um eine Rückführung der
-Vollzugsstufe 4, so nimmt die Equipenleiterin oder der Equipenleiter oder ein anderes Mitglied der Equipe am Gespräch teil.
-2 Bestehen Anzeichen dafür, dass die betroffene Person gegen die Rückführung
-
-körperlichen Widerstand leisten wird, so werden ihr die Folgen eines solchen Verhaltens, namentlich der Einsatz von Zwangsmitteln, erläutert.
-3 Ausnahmsweise kann auf das Vorbereitungsgespräch verzichtet werden, insbeson-
-
-dere wenn bereits ein solches Gespräch stattgefunden hat, der Rückführungsversuch
-aber abgebrochen werden musste.
-4 Über das Vorbereitungsgespräch wird ein kurzes Protokoll erstellt.
-
-Art. 30
-
-Persönliche Bedürfnisse
-
-1 Ausnahmsweise kann der Gang zur Toilette durch andere Mittel ersetzt werden.
-
-Windeln dürfen nur mit dem Einverständnis der betroffenen Person verwendet
-werden.
-2 Das Vollzugsorgan sorgt dafür, dass für die rückzuführende Person wenn nötig
-
-Ersatzkleider zur Verfügung stehen.
-Art. 31
-
-Persönliche Effekten
-
-1 Persönliche Effekten werden als Gepäck transportiert.
-2 Das Vollzugsorgan stellt sicher, dass die persönlichen Effekten keine Dokumente
-
-zum Asylverfahren oder zu allfälligen Strafverfolgungsverfahren enthalten.
-
-8
-
-Zwangsanwendungsverordnung
-
-364.3
-
-4. Kapitel: Ausbildung
-Art. 32
-
-Zuständigkeit und Koordination
-
-1 Die Departemente sorgen dafür, dass die Polizeiorgane, die ihnen unterstehen, den
-
-gesetzlichen Vorgaben entsprechend ausgebildet werden. Bei der Erarbeitung der
-Ausbildungsprogramme berücksichtigen sie die vom Eidgenössischen Departement
-des Innern genehmigten Reglemente im Bereich der Polizeiberufe, die Ausbildungsgänge des Schweizerischen Polizei-Instituts (SPI) und die Empfehlungen kantonaler
-Koordinationsgremien.
-2 Für die Koordination der Ausbildung von Polizeiorganen des Bundes bilden das
-
-EJPD, das VBS und das EFD eine interdepartementale Arbeitsgruppe; diese setzt
-sich aus je zwei Vertreterinnen oder Vertretern der beteiligten Departemente, zwei
-Vertreterinnen oder Vertretern der Kantone sowie einer Vertreterin oder einem
-Vertreter des SPI zusammen.
-3 Die interdepartementale Arbeitsgruppe im Sinne von Absatz 2 regelt ihre Organi-
-
-sation selber. Sie gibt den Departementen Empfehlungen zum Inhalt und zur Organisation der Ausbildung ab.
-Art. 33
-
-Besondere Ausbildung für Rückführungen auf dem Luftweg
-
-1 Das EJPD regelt die Ausbildung der Personen, die mit Rückführungen auf dem
-
-Luftweg beauftragt werden. Für die Ausbildung kann es das SPI beiziehen.
-2 Die Ausbildung umfasst insbesondere folgende Bereiche:
-
-a.
-
-Flugvorbereitung und Vorgehen auf dem Flughafen;
-
-b.
-
-Kommunikation und Konfliktbewältigung;
-
-c.
-
-Datenschutz im Asylbereich;
-
-d.
-
-kulturelle Unterschiede;
-
-e.
-
-Berufsethik;
-
-f.
-
-Einsatz von Zwangsmitteln;
-
-g.
-
-Beziehungen zwischen der Flugzeugbesatzung und der Begleitequipe;
-
-h.
-
-Erkennen von lebensbedrohlichen Situationen und erste Hilfe.
-
-3 Das
-
-EJPD konsultiert die interdepartementale Arbeitsgruppe nach Artikel 32
-Absatz 2 vor der Festlegung des Ausbildungsprogramms.
-Art. 34
-
-Förderung der Ausbildung
-
-Der Bund vergütet den Kantonen für die Ausbildung von Polizeibegleiterinnen und
--begleitern sowie von Equipenleiterinnen und -leitern im Bereich der Rückführungen auf dem Luftweg einen Pauschalbetrag von 180 Franken pro Kursteilnehmerin
-oder Kursteilnehmer und Ausbildungstag.
-
-9
-
-364.3
-Art. 35
-
-Polizeikoordination und Dienstleistungen
-
-Anforderungen an die Ausbildung des Personals
-privater Sicherheitsunternehmen5
-
-1 Werden bei der Ausführung von Polizeiaufgaben im Rahmen der entsprechenden
-
-Spezialgesetzgebung private Sicherheitsunternehmen beigezogen, so muss die Ausbildung der eingesetzten Personen den Vorschriften der Verordnung vom 24. Juni
-20156 über den Einsatz von Sicherheitsunternehmen entsprechen.7
-2 Die für das Sicherheitspersonal der Transportunternehmungen geltenden Bestim-
-
-mungen bleiben vorbehalten.
-
-5. Kapitel: Schlussbestimmungen
-Art. 36
-
-Änderung bisherigen Rechts
+###### Art. 36 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
-Art. 37
 
-Übergangsbestimmungen
+###### Art. 37 Übergangsbestimmungen
 
-1 Die interdepartementalen Arbeitsgruppen nach den Artikeln 13 Absatz 1 Buch-
+<sup>1</sup> Die interdepartementalen Arbeitsgruppen nach den Artikeln 13 Absatz 1 Buchstabe a und 32 Absatz 2 nehmen ihre Funktion spätestens drei Monate nach Inkrafttreten dieser Verordnung auf.
 
-stabe a und 32 Absatz 2 nehmen ihre Funktion spätestens drei Monate nach Inkrafttreten dieser Verordnung auf.
-2 Während der Dauer eines Jahres nach Inkrafttreten dieser Verordnung sind für die
+<sup>2</sup> Während der Dauer eines Jahres nach Inkrafttreten dieser Verordnung sind für die Beurteilung der Einsatztauglichkeit der Zwangsmittel die Empfehlungen der SPTK massgebend.
 
-Beurteilung der Einsatztauglichkeit der Zwangsmittel die Empfehlungen der SPTK
-massgebend.
-3 Die betroffenen Departemente passen ihre internen Regelungen und Dienstanwei-
+<sup>3</sup> Die betroffenen Departemente passen ihre internen Regelungen und Dienstanweisungen über die Ausbildung bis spätestens ein Jahr nach Inkrafttreten dieser Verordnung an das neue Recht an.
 
-sungen über die Ausbildung bis spätestens ein Jahr nach Inkrafttreten dieser Verordnung an das neue Recht an.
-Art. 38
+###### Art. 38 Evaluationsbericht über Destabilisierungsgeräte
 
-Evaluationsbericht über Destabilisierungsgeräte
+<sup>1</sup> Das EJPD unterbreitet dem Bundesrat zwei Jahre nach dem Inkrafttreten dieser Verordnung einen Bericht über den Einsatz von Destabilisierungsgeräten.
 
-1 Das EJPD unterbreitet dem Bundesrat zwei Jahre nach dem Inkrafttreten dieser
+<sup>2</sup> Der Bericht wird den zuständigen Kommissionen der Bundesversammlung zugestellt.
 
-Verordnung einen Bericht über den Einsatz von Destabilisierungsgeräten.
-2 Der Bericht wird den zuständigen Kommissionen der Bundesversammlung zuge-
-
-stellt.
-Art. 39
-
-Inkrafttreten
+###### Art. 39 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
-5
-6
-7
-
-10
-
-Fassung gemäss Art. 14 Abs. 2 der V vom 24. Juni 2015 über den Einsatz von Sicherheitsunternehmen, in Kraft seit 1. Sept. 2015 (AS 2015 2333).
-SR 124
-Fassung gemäss Art. 14 Abs. 2 der V vom 24. Juni 2015 über den Einsatz von Sicherheitsunternehmen, in Kraft seit 1. Sept. 2015 (AS 2015 2333).
-
-Zwangsanwendungsverordnung
-
-364.3
 Anhang
+
 (Art. 36)
 
-Änderung bisherigen Rechts
+# Änderung bisherigen Rechts
+
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…8
 
-8
+…[^9]
 
-Die Änd. können unter AS 2008 5475 konsultiert werden.
-
-11
-
-364.3
-
-12
-
-Polizeikoordination und Dienstleistungen
+[^1]: SR 364
+[^2]: SR 514.541
+[^3]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^4]: SR 142.281
+[^5]: Fassung gemäss Ziff. I 14 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^6]: Fassung gemäss Art. 14 Abs. 2 der V vom 24. Juni 2015 über den Einsatz von Sicherheitsunternehmen, in Kraft seit 1. Sept. 2015 (AS 2015 2333).
+[^7]: SR 124
+[^8]: Fassung gemäss Art. 14 Abs. 2 der V vom 24. Juni 2015 über den Einsatz von Sicherheitsunternehmen, in Kraft seit 1. Sept. 2015 (AS 2015 2333).
+[^9]: Die Änd. können unter AS 2008 5475 konsultiert werden.
