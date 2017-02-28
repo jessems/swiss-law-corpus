@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "539c"
 title: "Statut der Universität Luzern"
 lang: "de"
-version: "2014-11-30"
-source: "https://srl.lu.ch/api/de/texts_of_law/539c/versions/2317/show_as_json"
+version: "2017-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/539c/versions/3022/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9909"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Statut<br>der Universität Luzern
 
-vom 12.12.2001 (Stand 30.11.2014)
+vom 12.12.2001 (Stand 01.03.2017)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -133,9 +133,41 @@ beschliesst:
 - s. erstattet Bericht an den Universitätsrat, kann für bestimmte Aufgaben Delegierte bezeichnen und erledigt alle gesamtuniversitären Geschäfte, soweit die Universitätsgesetzgebung keine anderen Zuständigkeiten vorsieht,
 - t. \* kann nach Voranmeldung an Sitzungen der Fakultäten und ihrer Organisationseinheiten sowie von Kommissionen teilnehmen.
 
-<sup>3</sup> Die Rektorin oder der Rektor beantragt nach Anhören des Senats beim Universitätsrat zur Unterstützung bei den ihr oder ihm übertragenen Aufgaben die Wahl von zwei bis vier Prorektorinnen und Prorektoren. Sie oder er kann ihnen Aufgaben zur selbständigen Erledigung übertragen. Deren Amtsdauer beträgt zwei bis vier Jahre. Wiederwahl ist möglich. \*
+<sup>3</sup> Prorektorinnen und Prorektoren werden vom Universitätsrat auf Antrag der Rektorin oder des Rektors gewählt, nachdem sie oder er dazu den Senat angehört hat. \*
 
-<sup>4</sup> Die Rektorin oder der Rektor regelt ihre beziehungsweise seine Stellvertretung.
+<sup>4</sup> Prorektorinnen und Prorektoren sind Mitglieder der Universitätsleitung. \*
+
+<sup>5</sup> Sie sind verantwortlich für die ihnen zugewiesenen Einrichtungen, Kommissionen und Arbeitsgruppen.
+
+Es bestehen folgende Zuständigkeiten: \*
+
+- a. Prorektorat Forschung: Forschungskommissionen, Forschungsförderung, Graduiertenakademie, Forschungsschwerpunkte,
+- b. Prorektorat Lehre und Internationale Beziehungen: Lehrkommission, Zentrum Lehre, Studiendienste, International Relations Office,
+- c. Prorektorat Universitätsentwicklung: Gleichstellungskommission und Chancengleichheit, Fundraising, Universitätsverein, Alumni-Organisationen.
+
+<sup>6</sup> Die Rektorin oder der Rektor regelt ihre beziehungsweise seine Stellvertretung. \*
+
+###### § 12a \* Universitätsleitung
+
+<sup>1</sup> Die Universitätsleitung umfasst die Rektorin oder den Rektor und die Leitungspersonen der Stabs- und Diensteinrichtungen:
+
+- a. die Prorektorinnen und Prorektoren,
+- b. die Verwaltungsdirektorin oder den Verwaltungsdirektor,
+- c. die Generalsekretärin oder den Generalsekretär.
+
+<sup>2</sup> Die Mitglieder der Universitätsleitung
+
+- a. erarbeiten Entscheidungsgrundlagen zuhanden der Rektorin oder des Rektors,
+- b. unterstützen die Rektorin oder den Rektor in der Erfüllung ihrer oder seiner Aufgaben,
+- c. leiten die ihnen unterstellten Einrichtungen,
+- d. repräsentieren eine kohärente Auffassung über das Selbstverständnis und die Ausrichtung der Universität nach innen und aussen,
+- e. erfüllen weitere Aufgaben.
+
+###### § 12b \* Erweiterte Universitätsleitung
+
+<sup>1</sup> Die erweiterte Universitätsleitung umfasst die Universitätsleitung gemäss § 12a, die Dekaninnen und Dekane sowie Leitungspersonen der direkt unterstellten Departemente.
+
+<sup>2</sup> Die Rektorin oder der Rektor beruft die erweiterte Universitätsleitung ein, um Informationsflüsse in alle Richtungen sicherzustellen und jene Instanzen in Entscheidungsprozesse einzubeziehen, welche die Beschlüsse später umsetzen werden.
 
 ###### § 13 Senat
 
@@ -180,21 +212,20 @@ beschliesst:
 
 <sup>4</sup> Die Rektorin oder der Rektor kann der Verwaltungsdirektorin oder dem Verwaltungsdirektor weitere Aufgaben zur selbständigen Erledigung übertragen.
 
-###### § 14a \* Akademische Direktorin oder akademischer Direktor
+###### § 14a \* Generalsekretärin oder Generalsekretär \*
 
-<sup>1</sup> Der Universitätsrat wählt auf Antrag der Rektorin oder des Rektors eine akademische Direktorin oder einen akademischen Direktor.
+<sup>1</sup> Die Generalsekretärin oder der Generalsekretär wird vom Universitätsrat auf Antrag der Rektorin oder des Rektors gewählt und ist ihr oder ihm unterstellt. \*
 
-<sup>2</sup> Die akademische Direktorin oder der akademische Direktor ist der Rektorin oder dem Rektor unterstellt und unterstützt sie oder ihn in der akademischen Leitung der Universität Luzern.
+<sup>2</sup> Die Generalsekretärin oder der Generalsekretär \*
 
-<sup>3</sup> Sie oder er trägt die Verantwortung für die akademischen Angelegenheiten der Universität Luzern. Insbesondere
+- a. \* ist Mitglied der Universitätsleitung,
+- b. \* koordiniert die Stabsaufgaben in der Universitätsleitung und stellt die notwendigen Instrumente bereit,
+- c. \* ist zuständig für die Beziehungen zu Hochschulnetzwerken und Partnerinstitutionen,
+- d. \* ist verantwortlich für die ihr oder ihm unterstellten Einrichtungen, Kommissionen und Arbeitsgruppen: Qualitätssicherung, Rechtsdienst, Bibliothek, Universitätsarchiv und Campusorganisationen.
 
-- a. erbringt sie oder er im Auftrag der Rektorin oder des Rektors zentrale Dienstleistungen für die Gesamtuniversität sowie für die Fakultäten und weitere Organisationseinheiten der Universität Luzern,
-- b. stellt sie oder er den Führungsinstanzen der Universität Luzern Informationen, Instrumente und Dienstleistungen, die für die Führung und die Entwicklung der Universität erforderlich sind, stufengerecht zur Verfügung,
-- c. leitet sie oder er die akademischen Dienste,
-- d. nimmt sie oder er die Schnittstellenfunktion zu den Campusorganisationen, Bibliothekseinrichtungen und nationalen und internationalen Gremien zur Forschung und Lehre wahr,
-- e. ist sie oder er verantwortlich für die operative Durchführung von gesamtuniversitären Qualitätssicherungsmassnahmen.
+<sup>3</sup> … \*
 
-<sup>4</sup> Die Rektorin oder der Rektor kann der akademischen Direktorin oder dem akademischen Direktor weitere Aufgaben zur selbständigen Erledigung übertragen.
+<sup>4</sup> Die Rektorin oder der Rektor kann der Generalsekretärin oder dem Generalsekretär weitere Aufgaben übertragen. \*
 
 ## 2.2 Organisation und Aufgaben der Fakultäten und weiteren Organisationseinheiten \*
 
@@ -280,7 +311,7 @@ Das Nähere über die Zusammensetzung der Fakultätsversammlung wird im Fakultä
 
 <sup>2</sup> Die Seminarleitung sorgt für die Koordination der entsprechenden Studiengänge und ist verantwortlich für einen für die Studierenden und für die Forschungstätigkeit förderlichen Betrieb. Sie erstellt das Budget des Seminars zuhanden der Dekanin oder des Dekans.
 
-<sup>3</sup> Für das Theologische Seminar Dritter Bildungsweg bleiben besondere Bestimmungen vorbehalten.
+<sup>3</sup> … \*
 
 ### 2.2.3 Institute
 
@@ -313,9 +344,11 @@ Das Nähere über die Zusammensetzung der Fakultätsversammlung wird im Fakultä
 
 <sup>1</sup> Die Forschungskommission der Universität Luzern entscheidet über die Zuteilung der Mittel aus dem Forschungsfonds der Universität Luzern. Sie kann sich zu Gesuchen an den Schweizerischen Nationalfonds und an andere Institutionen der Forschungsförderung äussern.
 
-<sup>2</sup> Die Forschungskommission besteht aus mindestens neun Mitgliedern, wobei die Fakultäten mit je zwei Professorinnen oder Professoren, die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter, die Studierenden sowie die akademische Direktion mit je einer Person vertreten sind. Die Kommission wird von der zuständigen Prorektorin oder dem zuständigen Prorektor geleitet. \*
+<sup>2</sup> Die Forschungskommission besteht aus mindestens elf Mitgliedern, wobei die Generalsekretärin oder der Generalsekretär, die Fakultäten mit je zwei Professorinnen oder Professoren, die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter sowie die Studierenden mit je einer Person vertreten sind.
 
-<sup>3</sup> Der Senat wählt die Mitglieder der Forschungskommission auf Vorschlag der Fakultäten und der Rektorin oder des Rektors beziehungsweise der einzelnen Gruppierungen für eine Amtsdauer von zwei Jahren. Wiederwahl ist möglich. Die gesamte Amtszeit eines Mitgliedes sowie der Präsidentin oder des Präsidenten der Forschungskommission darf die Dauer von 12 Jahren nicht überschreiten.
+Die Kommission wird von der zuständigen Prorektorin oder dem zuständigen Prorektor geleitet. \*
+
+<sup>3</sup> Der Senat wählt die Mitglieder der Forschungskommission auf Vorschlag der Fakultäten und der Rektorin oder des Rektors beziehungsweise der einzelnen Gruppierungen für eine Amtsdauer von zwei Jahren. Wiederwahl ist möglich. Die gesamte Amtszeit eines Mitgliedes der Forschungskommission darf die Dauer von zwölf Jahren nicht überschreiten. \*
 
 ###### § 23a \* Forschungskommission SNF
 
@@ -323,9 +356,9 @@ Das Nähere über die Zusammensetzung der Fakultätsversammlung wird im Fakultä
 
 <sup>2</sup> Sie nimmt Stellung zu den aus der Universität Luzern beim Schweizerischen Nationalfonds eingereichten Gesuchen für Forschungsstipendien an fortgeschrittene Forscherinnen und Forscher.
 
-<sup>3</sup> Die Forschungskommission SNF besteht aus mindestens neun Mitgliedern, wobei die Fakultäten angemessen vertreten sind. Sie setzt sich ausschliesslich aus Vertreterinnen und Vertretern des professoralen Lehrkörpers zusammen. \*
+<sup>3</sup> Die Forschungskommission SNF besteht aus mindestens zwölf Mitgliedern, wobei die Fakultäten angemessen vertreten sind. Sie setzt sich ausschliesslich aus Vertreterinnen und Vertretern des professoralen Lehrkörpers zusammen. \*
 
-<sup>4</sup> Der Senat wählt die Mitglieder der Forschungskommission SNF auf Vorschlag der Fakultäten für eine Amtsdauer von zwei Jahren. Wiederwahl ist möglich. Die gesamte Amtszeit eines Mitgliedes sowie der Präsidentin oder des Präsidenten der Forschungskommission SNF darf die Dauer von 12 Jahren nicht überschreiten.
+<sup>4</sup> Der Senat wählt die Mitglieder der Forschungskommission SNF auf Vorschlag der Fakultäten für eine Amtsdauer von zwei Jahren. Wiederwahl ist möglich. Die gesamte Amtszeit eines Mitgliedes der Forschungskommission SNF darf die Dauer von acht Jahren nicht überschreiten. \*
 
 <sup>5</sup> Die zuständige Prorektorin oder der zuständige Prorektor leitet die Forschungskommission SNF. Vorbehalten bleibt die Bestätigung durch den Nationalen Forschungsrat des Schweizerischen Nationalfonds. \*
 
@@ -333,7 +366,7 @@ Das Nähere über die Zusammensetzung der Fakultätsversammlung wird im Fakultä
 
 <sup>1</sup> Die Lehrkommission befasst sich mit Fragen der Entwicklung der Lehre und der Hochschuldidaktik. Sie beurteilt und fördert neue Lehrformen und die Entwicklung neuer Technologien für die Lehre. Sie erarbeitet insbesondere Grundsätze für gute Lehre. \*
 
-<sup>2</sup> Die Lehrkommission besteht aus mindestens sechs Mitgliedern, wobei die Fakultäten mit je einer Professorin oder einem Professor, die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter, die Studierenden sowie die akademische Direktion mit je einer Person vertreten sind. Die Kommission wird von der zuständigen Prorektorin oder dem zuständigen Prorektor geleitet. \*
+<sup>2</sup> Die Lehrkommission besteht aus mindestens sieben Mitgliedern, wobei die Generalsekretärin oder der Generalsekretär, die Fakultäten mit je einer Professorin oder einem Professor, die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter sowie die Studierenden mit je einer Person vertreten sind. Die Kommission wird von der zuständigen Prorektorin oder dem zuständigen Prorektor geleitet. \*
 
 <sup>3</sup> Der Senat wählt die Mitglieder der Lehrkommission auf Vorschlag der Fakultäten beziehungsweise der einzelnen Gruppierungen für eine Amtsdauer von zwei Jahren. Wiederwahl ist möglich.
 
@@ -341,7 +374,7 @@ Das Nähere über die Zusammensetzung der Fakultätsversammlung wird im Fakultä
 
 <sup>1</sup> Die Gleichstellungskommission unterstützt die Universitätsorgane in ihren Bestrebungen zur Beseitigung von Diskriminierungen sowie zur Verwirklichung der Gleichstellung der Geschlechter und der Gleichstellung der Menschen mit Behinderung. Sie arbeitet zu diesem Zweck mit den zuständigen Instanzen der Universität Luzern und den Fakultäten, Seminaren, Instituten und weiteren Organisationseinheiten zusammen. Sie erhält dazu die notwendigen Informationen. \*
 
-<sup>2</sup> Die Gleichstellungskommission besteht aus fünf Mitgliedern, wobei die Fakultäten, das wissenschaftliche Personal, die Studierenden und das übrige Universitätspersonal mit je einer Person sowie die Gleichstellungsbeauftragte vertreten sind. Es ist auf eine ausgewogene Vertretung der Geschlechter zu achten.
+<sup>2</sup> Die Gleichstellungskommission besteht aus mindestens sechs Mitgliedern, wobei die Fakultäten, das wissenschaftliche Personal, die Studierenden und das übrige Universitätspersonal mit je einer Person vertreten sind sowie die oder der Gleichstellungsbeauftragte und die Generalsekretärin oder der Generalsekretär Einsitz nehmen. Es ist auf eine ausgewogene Vertretung der Geschlechter zu achten. Die Kommission wird von der zuständigen Prorektorin oder dem zuständigen Prorektor geleitet. \*
 
 <sup>3</sup> Der Senat wählt die Mitglieder der Gleichstellungskommission auf Vorschlag der Fakultäten und der einzelnen Gruppierungen auf eine Amtsdauer von zwei Jahren. Wiederwahl ist möglich.
 
@@ -355,13 +388,13 @@ Das Nähere über die Zusammensetzung der Fakultätsversammlung wird im Fakultä
 
 <sup>3</sup> Die Ombudsstelle berät die an sie gelangenden Mitarbeitenden und Studierenden und strebt eine einvernehmliche Regelung an.
 
-## 2.4 Bibliothekarische Versorgung
+## 2.4 Bibliothek \*
 
-###### § 26
+###### § 26 Universitätsbibliothek \*
 
-<sup>1</sup> Die Universität Luzern wird bibliothekarisch durch die Zentral- und Hochschulbibliothek Luzern versorgt.
+<sup>1</sup> Die Zentral- und Hochschulbibliothek Luzern ist zugleich Universitätsbibliothek. \*
 
-<sup>2</sup> Die Rektorin oder der Rektor der Universität Luzern ist verantwortlich für den Vollzug der Zusammenarbeit zwischen der Universität und der Zentral- und Hochschulbibliothek.
+<sup>2</sup> Die Generalsekretärin oder der Generalsekretär ist verantwortlich für die Zusammenarbeit, einschliesslich der Leistungserbringung, der Qualitätskontrolle und der Abgeltung. \*
 
 # 3 Angehörige der Universität
 
@@ -658,7 +691,7 @@ Das Nähere über die Zusammensetzung der Fakultätsversammlung wird im Fakultä
 
 ###### § 60 Inkrafttreten
 
-<sup>1</sup> Das Statut tritt rückwirkend auf den 1. Oktober 2001 in Kraft. Es ist zu veröffentlichen.
+<sup>1</sup> Das Statut tritt rückwirkend auf den 1. Oktober 2001 in Kraft.[^5] Es ist zu veröffentlichen.
 
 G 2002 65
 
@@ -674,6 +707,12 @@ G 2002 65
 | § 12 Abs. 2, b. | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
 | § 12 Abs. 2, t. | 22.02.2013 | 01.08.2013 | eingefügt | G 2013 196 |
 | § 12 Abs. 3 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
+| § 12 Abs. 3 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
+| § 12 Abs. 4 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
+| § 12 Abs. 5 | 18.01.2017 | 01.03.2017 | eingefügt | G 2017-015 |
+| § 12 Abs. 6 | 18.01.2017 | 01.03.2017 | eingefügt | G 2017-015 |
+| § 12a | 18.01.2017 | 01.03.2017 | eingefügt | G 2017-015 |
+| § 12b | 18.01.2017 | 01.03.2017 | eingefügt | G 2017-015 |
 | § 13 Abs. 1 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
 | § 13 Abs. 2, e. | 22.02.2013 | 01.08.2013 | aufgehoben | G 2013 196 |
 | § 13 Abs. 2, m. | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
@@ -682,21 +721,41 @@ G 2002 65
 | § 14 Abs. 3, a. | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
 | § 14 Abs. 3, c. | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
 | § 14a | 22.02.2013 | 30.11.2014 | eingefügt | G 2014 403 |
+| § 14a | 18.01.2017 | 01.03.2017 | Titel geändert | G 2017-015 |
+| § 14a Abs. 1 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
+| § 14a Abs. 2 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
+| § 14a Abs. 2, a. | 18.01.2017 | 01.03.2017 | eingefügt | G 2017-015 |
+| § 14a Abs. 2, b. | 18.01.2017 | 01.03.2017 | eingefügt | G 2017-015 |
+| § 14a Abs. 2, c. | 18.01.2017 | 01.03.2017 | eingefügt | G 2017-015 |
+| § 14a Abs. 2, d. | 18.01.2017 | 01.03.2017 | eingefügt | G 2017-015 |
+| § 14a Abs. 3 | 18.01.2017 | 01.03.2017 | aufgehoben | G 2017-015 |
+| § 14a Abs. 4 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
 | Titel 2.2 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
 | § 16 | 22.02.2013 | 30.11.2014 | geändert | G 2014 403 |
 | § 18 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
+| § 20 Abs. 3 | 18.01.2017 | 01.03.2017 | aufgehoben | G 2017-015 |
 | § 21 Abs. 1 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
 | § 21 Abs. 3 | 22.02.2013 | 01.08.2013 | aufgehoben | G 2013 196 |
 | § 23 | 21.09.2005 | 01.10.2005 | geändert | G 2005 319 |
 | § 23 Abs. 2 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
+| § 23 Abs. 2 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
+| § 23 Abs. 3 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
 | § 23a | 21.09.2005 | 01.10.2005 | eingefügt | G 2005 319 |
 | § 23a Abs. 3 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
+| § 23a Abs. 3 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
+| § 23a Abs. 4 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
 | § 23a Abs. 5 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
 | § 24 Abs. 1 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
 | § 24 Abs. 2 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
+| § 24 Abs. 2 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
 | § 25 Abs. 1 | 22.02.2013 | 30.11.2014 | geändert | G 2014 403 |
+| § 25 Abs. 2 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
 | Titel 2.3a | 22.02.2013 | 01.08.2013 | eingefügt | G 2013 196 |
 | § 25a | 22.02.2013 | 01.08.2013 | eingefügt | G 2013 196 |
+| Titel 2.4 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
+| § 26 | 18.01.2017 | 01.03.2017 | Titel geändert | G 2017-015 |
+| § 26 Abs. 1 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
+| § 26 Abs. 2 | 18.01.2017 | 01.03.2017 | geändert | G 2017-015 |
 | § 27 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
 | § 29 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
 | § 30 | 22.02.2013 | 01.08.2013 | geändert | G 2013 196 |
@@ -765,8 +824,35 @@ G 2002 65
 | 22.02.2013 | 01.08.2013 | § 43 Abs. 3 | geändert | G 2013 196 |
 | 22.02.2013 | 01.08.2013 | § 48 Abs. 1 | geändert | G 2013 196 |
 | 22.02.2013 | 01.08.2013 | § 50 Abs. 1 | geändert | G 2013 196 |
+| 18.01.2017 | 01.03.2017 | § 12 Abs. 3 | geändert | G 2017-015 |
+| 18.01.2017 | 01.03.2017 | § 12 Abs. 4 | geändert | G 2017-015 |
+| 18.01.2017 | 01.03.2017 | § 12 Abs. 5 | eingefügt | G 2017-015 |
+| 18.01.2017 | 01.03.2017 | § 12 Abs. 6 | eingefügt | G 2017-015 |
+| 18.01.2017 | 01.03.2017 | § 12a | eingefügt | G 2017-015 |
+| 18.01.2017 | 01.03.2017 | § 12b | eingefügt | G 2017-015 |
+| 18.01.2017 | 01.03.2017 | § 14a | Titel geändert | G 2017-015 |
+| 18.01.2017 | 01.03.2017 | § 14a Abs. 1 | geändert | G 2017-015 |
+| 18.01.2017 | 01.03.2017 | § 14a Abs. 2 | geändert | G 2017-015 |
+| 18.01.2017 | 01.03.2017 | § 14a Abs. 2, a. | eingefügt | G 2017-015 |
+| 18.01.2017 | 01.03.2017 | § 14a Abs. 2, b. | eingefügt | G 2017-015 |
+| 18.01.2017 | 01.03.2017 | § 14a Abs. 2, c. | eingefügt | G 2017-015 |
+| 18.01.2017 | 01.03.2017 | § 14a Abs. 2, d. | eingefügt | G 2017-015 |
+| 18.01.2017 | 01.03.2017 | § 14a Abs. 3 | aufgehoben | G 2017-015 |
+| 18.01.2017 | 01.03.2017 | § 14a Abs. 4 | geändert | G 2017-015 |
+| 18.01.2017 | 01.03.2017 | § 20 Abs. 3 | aufgehoben | G 2017-015 |
+| 18.01.2017 | 01.03.2017 | § 23 Abs. 2 | geändert | G 2017-015 |
+| 18.01.2017 | 01.03.2017 | § 23 Abs. 3 | geändert | G 2017-015 |
+| 18.01.2017 | 01.03.2017 | § 23a Abs. 3 | geändert | G 2017-015 |
+| 18.01.2017 | 01.03.2017 | § 23a Abs. 4 | geändert | G 2017-015 |
+| 18.01.2017 | 01.03.2017 | § 24 Abs. 2 | geändert | G 2017-015 |
+| 18.01.2017 | 01.03.2017 | § 25 Abs. 2 | geändert | G 2017-015 |
+| 18.01.2017 | 01.03.2017 | Titel 2.4 | geändert | G 2017-015 |
+| 18.01.2017 | 01.03.2017 | § 26 | Titel geändert | G 2017-015 |
+| 18.01.2017 | 01.03.2017 | § 26 Abs. 1 | geändert | G 2017-015 |
+| 18.01.2017 | 01.03.2017 | § 26 Abs. 2 | geändert | G 2017-015 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 539
 [^3]: SRL Nr. 539
 [^4]: G 1996 210 (SRL Nr. 540)
+[^5]: Vom Senat genehmigt am 28. Oktober 2002.
