@@ -4,215 +4,107 @@ sr: "142.281.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/522"
 title: "Verordnung des EJPD vom 22. September 2014 über die Baubeiträge des Bundes an Einrichtungen für den Vollzug der ausländerrechtlichen Zwangsmassnahmen"
 lang: "de"
-version: "2014-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/522/20141015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-522-20141015-de-pdf-a.pdf"
-format: "pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/522/20170301/de/xml/fedlex-data-admin-ch-eli-cc-2014-522-20170301-de-xml-2.xml"
+format: "akn"
 ---
 
 142.281.3
-Verordnung des EJPD
-über die Baubeiträge des Bundes an Einrichtungen für den
-Vollzug der ausländerrechtlichen Zwangsmassnahmen
-vom 22. September 2014 (Stand am 15. Oktober 2014)
 
-Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
-im Einvernehmen mit dem Eidgenössischen Finanzdepartement (EFD),
-gestützt auf Artikel 15l Absatz 2 der Verordnung vom 11. August 19991 über den
-Vollzug der Weg- und Ausweisung von ausländischen Personen (VVWA),
+Verordnung des EJPD<br>über die Baubeiträge des Bundes an Einrichtungen für den Vollzug der ausländerrechtlichen Zwangsmassnahmen
+
+vom 22. September 2014 (Stand am 1. März 2017)
+
+Das Eidgenössische Justiz- und Polizeidepartement (EJPD),<br>im Einvernehmen mit dem Eidgenössischen Finanzdepartement (EFD),
+
+gestützt auf Artikel 15*l* Absatz 2 der Verordnung vom 11. August 1999[^1] <br>über den Vollzug der Weg- und Ausweisung sowie der Landesverweisung <br>von ausländischen Personen (VVWAL),[^2]
+
 verordnet:
 
-Art. 1
+###### Art. 1 Bereiche, anrechenbare Flächen und Bereichspreise
 
-Bereiche, anrechenbare Flächen und Bereichspreise
+Die Bereiche, die anrechenbaren Flächen pro Haftplatz und die Bereichspreise pro Quadratmeter werden wie folgt festgelegt:
 
-Die Bereiche, die anrechenbaren Flächen pro Haftplatz und die Bereichspreise pro
-Quadratmeter werden wie folgt festgelegt:
-Bereich
+| Bereich | Anrechenbare <br>Fläche pro Haftplatz <br>(in m<sup>2</sup>) | Bereichspreis <br>pro m<sup>2</sup><br>(Indexstand <br>1. Oktober 2010)<sup>[^3]</sup> |
+|---|---|---|
+| 1 Sicherheit | [tab]1,7 | [tab]5300 |
+| 2 Verwaltung | [tab]1,9 | [tab]5300 |
+| 2a Migrationsbehörden | [tab]bis 1,6 | [tab]5300 |
+| 3 Personal | [tab]1,6 | [tab]5100 |
+| 4 Insassenwesen | [tab]7,4 | [tab]5100 |
+| 5 Aufnahme/Austritt | [tab]2,1 | [tab]5100 |
+| 5a Transport | [tab]bis 1,1 | [tab]5100 |
+| 6 Wohnen | [tab]16,4 | [tab]6700 |
+| 7 Beschäftigung | [tab]8,6 | [tab]3600 |
+| 8 Hauswirtschaft | [tab]5,7 | [tab]6700 |
+| [tab] Gesamtfläche pro Haftplatz | [tab]bis 48,1 | [tab] |
 
-Anrechenbare
-Fläche pro
-Haftplatz
-(in m2)
-
-Bereichspreis
-pro m2
-(Indexstand
-1. Oktober 2010)2
-
-1 Sicherheit
-2 Verwaltung
-2a Migrationsbehörden
-3 Personal
-4 Insassenwesen
-5 Aufnahme/Austritt
-5a Transport
-6 Wohnen
-7 Beschäftigung
-8 Hauswirtschaft
-
-1,7
-1,9
-bis 1,6
-1,6
-7,4
-2,1
-bis 1,1
-16,4
-8,6
-5,7
-
-5300
-5300
-5300
-5100
-5100
-5100
-5100
-6700
-3600
-6700
-
-Gesamtfläche pro Haftplatz
-
-bis 48,1
-
-Art. 2
-
-Sicherheitszuschlag
+###### Art. 2 Sicherheitszuschlag
 
 Der Sicherheitszuschlag beträgt 85 000 Franken pro Haftplatz.
 
-AS 2014 3111
-1
-SR 142.281
-2
-Schweizerischer Baupreisindex, Teilindex Hochbau, inkl. Mehrwertsteuer.
+###### Art. 3 Zuschlag für Sportbauten
 
-1
+Für Sportbauten wird bei Einrichtungen ab 100 Haftplätzen ein Flächenzuschlag bis maximal 2,9 m<sup>2</sup> pro Haftplatz gewährt. Der Zuschlag wird dem Bereich «Insassenwesen» angerechnet.
 
-142.281.3
-Art. 3
+###### Art. 4 Zuschlag für Umgebungsarbeiten bei Neubauten
 
-Migration
+Der Zuschlag für die Umgebungsarbeiten, einschliesslich der flächenrelevanten Zuschläge, beträgt 9,0 Prozent der anerkannten Kosten nach den Gruppen 1–3 und 5 des Baukostenplans Hochbau der Schweizerischen Zentralstelle für Baurationalisierung[^4].
 
-Zuschlag für Sportbauten
+###### Art. 5 Zuschlag für Ausstattungskosten bei Neubauten
 
-Für Sportbauten wird bei Einrichtungen ab 100 Haftplätzen ein Flächenzuschlag bis
-maximal 2,9 m2 pro Haftplatz gewährt. Der Zuschlag wird dem Bereich «Insassenwesen» angerechnet.
-Art. 4
+Der Zuschlag für die bewegliche Ausstattung, einschliesslich der flächenrelevanten Zuschläge, beträgt 5,7 Prozent der anerkannten Kosten nach den Gruppen 1–3 und 5 des Baukostenplans Hochbau der Schweizerischen Zentralstelle für Baurationalisierung[^5].
 
-Zuschlag für Umgebungsarbeiten bei Neubauten
-
-Der Zuschlag für die Umgebungsarbeiten, einschliesslich der flächenrelevanten
-Zuschläge, beträgt 9,0 Prozent der anerkannten Kosten nach den Gruppen 1–3 und 5
-des Baukostenplans Hochbau der Schweizerischen Zentralstelle für Baurationalisierung3.
-Art. 5
-
-Zuschlag für Ausstattungskosten bei Neubauten
-
-Der Zuschlag für die bewegliche Ausstattung, einschliesslich der flächenrelevanten
-Zuschläge, beträgt 5,7 Prozent der anerkannten Kosten nach den Gruppen 1–3 und 5
-des Baukostenplans Hochbau der Schweizerischen Zentralstelle für Baurationalisierung4.
-Art. 6
-
-Zuschlag für Umgebungsarbeiten und für bewegliche Ausstattung
-bei Umbauten
+###### Art. 6 Zuschlag für Umgebungsarbeiten und für bewegliche Ausstattung bei Umbauten
 
 Für Umbauten wird ein Zuschlag in der Höhe der anerkannten Kosten für Umgebungsarbeiten und für bewegliche Ausstattung gewährt.
-Art. 7
 
-Berechnungsformel für die Platzkostenpauschale bei Neubauten
+###### Art. 7 Berechnungsformel für die Platzkostenpauschale bei Neubauten
 
-1 Die
+<sup>1</sup>
 
-Platzkostenpauschale bei Neubauten wird nach den folgenden Schritten
-berechnet:
-1.
+Die Platzkostenpauschale bei Neubauten wird nach den folgenden Schritten berechnet:
 
-Für jeden Bereich werden die Bereichsquadratmeter mit dem dazugehörigen
-Bereichspreis multipliziert.
+- 1. Für jeden Bereich werden die Bereichsquadratmeter mit dem dazugehörigen Bereichspreis multipliziert.
+- 2. Die Produkte aus Schritt 1 werden addiert.
+- 3.
+  Die Summe aus Schritt 2 wird addiert mit:
+  - – ihrem prozentualen Anteil für Umgebungsarbeiten;
+  - – ihrem prozentualen Anteil für Ausstattungskosten;
+  - – dem Sicherheitszuschlag.
 
-2.
+<sup>2</sup> Die Höhe des Bundesbeitrags richtet sich nach Artikel 15*k* VVWAL.[^6]
 
-Die Produkte aus Schritt 1 werden addiert.
+###### Art. 8 Berechnungsformel für die Platzkostenpauschale bei Umbauten
 
-3.
+<sup>1</sup>
 
-Die Summe aus Schritt 2 wird addiert mit:
-– ihrem prozentualen Anteil für Umgebungsarbeiten;
-– ihrem prozentualen Anteil für Ausstattungskosten;
-– dem Sicherheitszuschlag.
+Die Platzkostenpauschale bei Umbauten wird nach den folgenden Schritten berechnet:
 
-2 Die Höhe des Bundesbeitrags richtet sich nach Artikel 15k VVWA.
+- 1. Für jeden Bereich werden die Bereichsquadratmetermit dem dazugehörigen Bereichspreis multipliziert.
+- 2. Die Produkte aus Schritt 1 werden addiert.
+- 3. Die Summe aus Schritt 2 wird multipliziert mit dem Eingriffs- und Veränderungsgrad.
+- 4.
+  Das Produkt aus Schritt 3 wird addiert mit:
+  - – dem Zuschlag für Umgebungsarbeiten und für bewegliche Ausstattung;
+  - – dem Sicherheitszuschlag multipliziert mit dem Eingriffs- und Veränderungsgrad.
 
-3
-4
+<sup>2</sup> Die Höhe des Bundesbeitrags richtet sich nach Artikel 15*k* VVWAL.[^7]
 
-2
+###### Art. 9 Korrektur der anerkannten Kosten bei Umbauten für den Fall eines Nichterreichens der Bereichsflächen
 
-Referenznummer: SN 506 511:2012 de; Bezugsquelle: CRB Schweizerische Zentralstelle
-für Baurationalisierung, www.crb.ch
-Referenznummer: SN 506 511:2012 de; Bezugsquelle: CRB Schweizerische Zentralstelle
-für Baurationalisierung, www.crb.ch
+<sup>1</sup> Erreicht eine bestehende Einrichtung bei einem Umbau die Bereichsflächen nicht, die in der für sie massgebenden Modellanstalt festgelegt sind, so werden die anerkannten Bereichskosten im Verhältnis der fehlenden Fläche zur anrechenbaren Fläche gekürzt.
 
-Baubeiträge des Bundes an Einrichtungen
-für den Vollzug der ausländerrechtlichen Zwangsmassnahmen. V des EJPD
+<sup>2</sup> Die im Bereich «Wohnen» fehlende Fläche kann durch ein Mehr an Fläche im Bereich «Insassenwesen» kompensiert werden. Die anrechenbaren Kosten im «Insassenwesen» können dabei maximal um den Korrekturfaktor 1,15 erhöht werden.
 
-Art. 8
-
-142.281.3
-
-Berechnungsformel für die Platzkostenpauschale bei Umbauten
-
-1 Die
-
-Platzkostenpauschale bei Umbauten wird nach den folgenden Schritten
-berechnet:
-1.
-
-Für jeden Bereich werden die Bereichsquadratmetermit dem dazugehörigen
-Bereichspreis multipliziert.
-
-2.
-
-Die Produkte aus Schritt 1 werden addiert.
-
-3.
-
-Die Summe aus Schritt 2 wird multipliziert mit dem Eingriffs- und Veränderungsgrad.
-
-4.
-
-Das Produkt aus Schritt 3 wird addiert mit:
-– dem Zuschlag für Umgebungsarbeiten und für bewegliche Ausstattung;
-– dem Sicherheitszuschlag multipliziert mit dem Eingriffs- und Veränderungsgrad.
-
-2 Die Höhe des Bundesbeitrags richtet sich nach Artikel 15k VVWA.
-
-Art. 9
-
-Korrektur der anerkannten Kosten bei Umbauten für den Fall eines
-Nichterreichens der Bereichsflächen
-
-1 Erreicht eine bestehende Einrichtung bei einem Umbau die Bereichsflächen nicht,
-
-die in der für sie massgebenden Modellanstalt festgelegt sind, so werden die anerkannten Bereichskosten im Verhältnis der fehlenden Fläche zur anrechenbaren
-Fläche gekürzt.
-2 Die im Bereich «Wohnen» fehlende Fläche kann durch ein Mehr an Fläche im
-
-Bereich «Insassenwesen» kompensiert werden. Die anrechenbaren Kosten im
-«Insassenwesen» können dabei maximal um den Korrekturfaktor 1,15 erhöht
-werden.
-Art. 10
-
-Inkrafttreten
+###### Art. 10 Inkrafttreten
 
 Diese Verordnung tritt am 15. Oktober 2014 in Kraft.
 
-3
-
-142.281.3
-
-4
-
-Migration
+[^1]: SR 142.281
+[^2]: Fassung gemäss Ziff. I der V des EJPD vom 25. Jan. 2017, in Kraft seit 1. März 2017 (AS 2017 601).
+[^3]: Schweizerischer Baupreisindex, Teilindex Hochbau, inkl. Mehrwertsteuer.
+[^4]: Referenznummer: SN 506 511:2012 de; Bezugsquelle: CRB Schweizerische Zentralstelle für Baurationalisierung, www.crb.ch
+[^5]: Referenznummer: SN 506 511:2012 de; Bezugsquelle: CRB Schweizerische Zentralstelle für Baurationalisierung, www.crb.ch
+[^6]: Fassung gemäss Ziff. I der V des EJPD vom 25. Jan. 2017, in Kraft seit 1. März 2017 (AS 2017 601).
+[^7]: Fassung gemäss Ziff. I der V des EJPD vom 25. Jan. 2017, in Kraft seit 1. März 2017 (AS 2017 601).
