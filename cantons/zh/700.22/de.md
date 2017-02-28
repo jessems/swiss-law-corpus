@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZH"
 number: "700.22"
-title: "Verordnung über die Verschärfung oder die Milderung von Bauvorschriften für besondere Bauten und Anlagen"
+title: "Besondere Bauverordnung II"
 lang: "de"
-version: "2009-11-01"
-source: "https://zh.odat.ch/cc/700.22-067.html"
+version: "2017-03-01"
+source: "https://zh.odat.ch/cc/700.22-096.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21933"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
