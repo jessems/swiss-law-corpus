@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "642.11"
 title: "Verordnung für die Sekundarschule"
 lang: "de"
-version: "2016-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/642.11/versions/1791/show_as_json"
+version: "2017-03-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/642.11/versions/1792/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2043"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>für die Sekundarschule
 
-Vom 13.05.2003 (Stand 01.08.2016)
+Vom 13.05.2003 (Stand 01.03.2017)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -158,11 +158,28 @@ beschliesst:
 
 <sup>1</sup> Die Schulleitungen der Sekundarschulkreise unterbreiten dem Amt für Volksschulen den Klassenbildungsplan des Sekundarschulkreises und die Klassenbildungspläne der einzelnen Schulstandorte zur Bewilligung und setzen ihre Schulräte darüber in Kenntnis.
 
-<sup>2</sup> Das Amt für Volksschulen bewilligt die Klassenbildung der Sekundarschulkreise sowie die Zuteilung der Schülerinnen und Schüler zu den Sekundarschulstandorten innerhalb der Sekundarschulkreise.
+<sup>2</sup> Das Amt für Volksschulen bewilligt die Klassenbildung der Sekundarschulkreise und entscheidet in diesem Zusammenhang über die Zuweisung der Schüler und Schülerinnen zu den Sekundarschulstandorten innerhalb und ausserhalb des Sekundarschulkreises ihres Wohnortes (Klassenbildungsprozess). \*
 
-<sup>3</sup> Es bewilligt die Zuteilungen von Schülerinnen und Schülern zu Sekundarschulstandorten ausserhalb des Schulkreises ihres Wohnortes.
+<sup>2<sup>bis</sup></sup> Mit der Bewilligung des Amts für Volksschulen ist die Klassenbildung abgeschlossen. \*
 
-<sup>4</sup> Die Schulleitung des Sekundarschulstandortes, dem eine Schülerin oder ein Schüler zugewiesen wurde, teilt den Entscheid des Amtes für Volksschulen den Erziehungsberechtigten schriftlich mit. Der Entscheid erfolgt auf Begehren der Erziehungsberechtigten mittels Verfügung des Amtes für Volksschulen.
+<sup>3</sup> … \*
+
+<sup>4</sup> Wird der Schüler oder die Schülerin dem üblichen Sekundarschulstandort zugewiesen, teilt die Schulleitung des Sekundarschulstandortes den Entscheid des Amtes für Volksschulen den Erziehungsberechtigten schriftlich und auf deren Begehren mittels Verfügung mit. \*
+
+<sup>5</sup> Bei Zuweisungen an einen anderen als den üblichen Sekundarschulstandort innerhalb oder ausserhalb des Schulkreises hört das Amt für Volksschulen die Erziehungsberechtigten vorgängig an und teilt ihnen seinen Entscheid mittels Verfügung mit. \*
+
+###### § 13a \* Zuweisungen ausserhalb des Klassenbildungsprozesses gemäss § 13
+
+<sup>1</sup> Ausserhalb des Klassenbildungsprozesses gemäss § 13 entscheidet die Schulleitung des bisher besuchten Sekundarschulstandortes oder bei einem Zuzug die Schulleitung des Sekundarschulstandortes, an welchen die Anmeldung gerichtet wurde, über die Zuweisung von Schülerinnen und Schülern in eine Klasse:
+
+- a. am eigenen Standort;
+- b. in Absprache mit der betroffenen Schulleitung an einen Schulstandort innerhalb des eigenen Sekundarschulkreises.
+
+<sup>2</sup> Sie kann dem Amt für Volksschulen in Rücksprache mit der betroffenen Schulleitung eine Zuweisung an einen Sekundarschulstandort ausserhalb ihres Sekundarschulkreises beantragen.
+
+<sup>3</sup> Zuweisungen gemäss Absatz 1 Buchstabe a werden den Erziehungsberechtigten schriftlich und auf deren Begehren mittels Verfügung mitgeteilt.
+
+<sup>4</sup> Bei Zuweisungen gemäss Absatz 1 Buchstabe b hört die zuweisende Schulleitung, bei Zuweisungen gemäss Absatz 2 das Amt für Volksschulen die Erziehungsberechtigten vorgängig an und teilt ihnen den Entscheid mittels Verfügung mit.
 
 # 3 Spezielle Förderung
 
@@ -725,6 +742,12 @@ GS 34.0968
 | 22.12.2015 | 01.01.2016 | § 28 Abs. 2, Bst. k. | geändert | GS 2015.097 |
 | 22.12.2015 | 01.01.2016 | § 28 Abs. 2, Bst. l. | eingefügt | GS 2015.097 |
 | 23.08.2016 | 01.08.2016 | § 44 Abs. 3 | aufgehoben | GS 2016.036 |
+| 21.03.2017 | 01.03.2017 | § 13 Abs. 2 | geändert | GS 2017.019 |
+| 21.03.2017 | 01.03.2017 | § 13 Abs. 2<sup>bis</sup> | eingefügt | GS 2017.019 |
+| 21.03.2017 | 01.03.2017 | § 13 Abs. 3 | aufgehoben | GS 2017.019 |
+| 21.03.2017 | 01.03.2017 | § 13 Abs. 4 | geändert | GS 2017.019 |
+| 21.03.2017 | 01.03.2017 | § 13 Abs. 5 | eingefügt | GS 2017.019 |
+| 21.03.2017 | 01.03.2017 | § 13a | eingefügt | GS 2017.019 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -759,6 +782,12 @@ GS 34.0968
 | § 11a Abs. 2, Bst. f. | 18.02.2014 | 01.08.2016 | aufgehoben | GS 2014.017 |
 | § 12a | 01.03.2011 | 01.01.2011 | eingefügt | GS 37.414 |
 | § 13 | 01.03.2011 | 01.01.2011 | Titel geändert | GS 37.414 |
+| § 13 Abs. 2 | 21.03.2017 | 01.03.2017 | geändert | GS 2017.019 |
+| § 13 Abs. 2<sup>bis</sup> | 21.03.2017 | 01.03.2017 | eingefügt | GS 2017.019 |
+| § 13 Abs. 3 | 21.03.2017 | 01.03.2017 | aufgehoben | GS 2017.019 |
+| § 13 Abs. 4 | 21.03.2017 | 01.03.2017 | geändert | GS 2017.019 |
+| § 13 Abs. 5 | 21.03.2017 | 01.03.2017 | eingefügt | GS 2017.019 |
+| § 13a | 21.03.2017 | 01.03.2017 | eingefügt | GS 2017.019 |
 | § 14 Abs. 1, Bst. d. | 10.01.2006 | 01.08.2006 | aufgehoben | GS 35.863 |
 | § 16 | 10.01.2006 | 01.08.2006 | totalrevidiert | GS 35.863 |
 | § 18 Abs. 1 | 10.01.2006 | 01.08.2006 | geändert | GS 35.863 |
