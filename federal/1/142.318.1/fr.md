@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/597"
 title: "Ordonnance du 4 septembre 2013 sur la réalisation de phases de test relatives aux mesures d'accélération dans le domaine de l'asile (Ordonnance sur les phases de test, OTest)"
 short: "OTest"
 lang: "fr"
-version: "2015-09-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/597/20150929/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-597-20150929-fr-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/597/20170301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-597-20170301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur la réalisation de phases de test relatives aux mesures
 d’accélération dans le domaine de l’asile
 (Ordonnance sur les phases de test, OTest)
-du 4 septembre 2013 (Etat le 29 septembre 2015)
+du 4 septembre 2013 (Etat le 1er mars 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 112b, al. 2, de la loi du 26 juin 1998 sur l’asile (LAsi)1,
@@ -100,10 +100,11 @@ Art. 7
 
 Application de la loi sur l’asile et de la loi sur les étrangers
 
-La LAsi et la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)4 s’appliquent
-aux procédures d’asile menées dans le cadre de phases de test, à moins que la présente ordonnance n’en dispose autrement pour ce qui a trait à l’aménagement de la
-procédure d’asile de première instance et de la procédure de renvoi, ainsi qu’aux
-questions financières y afférentes.
+La LAsi et la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration
+(LEI)4 s’appliquent aux procédures d’asile menées dans le cadre de phases de test, à
+moins que la présente ordonnance n’en dispose autrement pour ce qui a trait à
+l’aménagement de la procédure d’asile de première instance et de la procédure de
+renvoi, ainsi qu’aux questions financières y afférentes.
 Art. 8
 
 Evaluation des phases de test
@@ -117,6 +118,7 @@ de test à l’attention du Département fédéral de Justice et police (DFJP).
 
 3
 4
+
 5
 
 2
@@ -132,14 +134,15 @@ la réalisation des tâches des prestataires;
 c.
 
 l’efficacité et l’efficience économique des charges financières et en personnel.
-
 Nouvelle teneur selon le ch. I 5 de l’O du 12 juin 2015 portant adaptation d’actes en
 raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le
 1er juil. 2015 (RO 2015 1849).
 RS 142.311
-RS 142.20
+RS 142.20. Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la
+LF du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de
+cette mod. dans tout le texte.
 La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
-l’art 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 
 O sur les phases de test
@@ -855,10 +858,10 @@ Ordre de détention
 
 142.318.1
 
-(en dérogation aux art. 80, al. 1, 2e et 3e phrases, et 80a, al. 1, let. a, LEtr)21
+(en dérogation aux art. 80, al. 1, 2e et 3e phrases, et 80a, al. 1, let. a, LEI)21
 1 S’agissant de personnes séjournant dans un centre de la Confédération, la compé-
 
-tence d’ordonner une détention en phase préparatoire (art. 75 LEtr)22 ressortit au
+tence d’ordonner une détention en phase préparatoire (art. 75 LEI22) ressortit au
 canton abritant ce centre.
 2 Lorsque la décision de renvoi a été notifiée dans un centre de la Confédération et
 
@@ -867,18 +870,18 @@ personne concernée en détention en vue du renvoi ou de l’expulsion afin de g
 l’exécution du renvoi.
 3 S’agissant de personnes séjournant dans un centre de la Confédération, la compé-
 
-tence d’ordonner une détention dans le cadre de la procédure Dublin (art. 76a LEtr)
+tence d’ordonner une détention dans le cadre de la procédure Dublin (art. 76a LEI)
 ressortit au canton abritant ce centre.23
-Art. 40
+Art. 4024
 
 Participation aux frais de détention
 
 Le SEM conclut avec les autorités compétentes en matière de justice et de sécurité
 du canton abritant un centre de la Confédération un accord administratif sur
 l’exécution de la détention visée à l’art. 73 et de la détention visée aux art. 75 à 78
-LEtr24 concernant les personnes séjournant dans ce centre. Le montant de
-l’indemnité forfaitaire se fonde sur l’art. 15 de l’ordonnance du 11 août 1999 sur
-l’exécution du renvoi et de l’expulsion d’étrangers25.
+LEI25 concernant les personnes séjournant dans ce centre. Le montant de l’indemnité
+forfaitaire se fonde sur l’art. 15 de l’ordonnance du 11 août 1999 sur l’exécution du
+renvoi et de l’expulsion d’étrangers26.
 
 Chapitre 8
 
@@ -889,16 +892,17 @@ Art. 41
 28 septembre 2015.
 2 La modification du 13 décembre 2013 entre en vigueur le 1er février 2014 et a effet
 
-jusqu’au 28 septembre 2015.26
-
+jusqu’au 28 septembre 2015.27
 21
 
 22
 23
 
 24
+
 25
 26
+27
 
 Nouvelle teneur selon le ch. I 5 de l’O du 12 juin 2015 portant adaptation d’actes en
 raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le
@@ -907,6 +911,9 @@ RS 142.20
 Introduit par le ch. I 5 de l’O du 12 juin 2015 portant adaptation d’actes en raison de
 nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 1er juil. 2015
 (RO 2015 1849).
+La mod. selon le ch. I 7 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion
+pénale, en vigueur depuis le 1er mars 2017, ne concerne que le texte allemand
+(RO 2017 563).
 RS 142.20
 RS 142.281
 Introduit par le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
@@ -920,9 +927,9 @@ Migration
 
 3 La durée de validité de la présente ordonnance est prolongée jusqu’au 28 sep-
 
-tembre 2019.27
+tembre 2019.28
 
-27
+28
 
 14
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/597"
 title: "Ordinanza del 4 settembre 2013 sullo svolgimento di fasi di test relative alle misure di accelerazione nel settore dell'asilo (Ordinanza sulle fasi di test, OTest)"
 short: "OTest"
 lang: "it"
-version: "2015-09-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/597/20150929/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-597-20150929-it-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/597/20170301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-597-20170301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di accelerazione nel settore dell’asilo
 142.318.1
 
 (Ordinanza sulle fasi di test, OTest)
-del 4 settembre 2013 (Stato 29 settembre 2015)
+del 4 settembre 2013 (Stato 1° marzo 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 112b capoverso 2 della legge del 26 giugno 19981 sull’asilo (LAsi),
@@ -77,8 +77,8 @@ Migrazione
 domanda d’asilo in una fase di test o al di fuori di essa.
 Art. 53
 
-Persona di fiducia per il richiedente l’asilo minorenne
-non accompagnato
+Persona di fiducia per il richiedente l’asilo minorenne non
+accompagnato
 (in deroga all’art. 17 cpv. 3 lett. b LAsi)
 
 1 Fintanto che il richiedente l’asilo minorenne non accompagnato soggiorna in un
@@ -102,32 +102,48 @@ La partecipazione alle fasi di test non deve comportare per i richiedenti l’as
 vantaggio o pregiudizio quanto alla decisione sulla domanda d’asilo.
 Art. 7
 
-Validità della LAsi e della LStr
+Validità della LAsi e della LstrI
 
-La LAsi e la legge federale del 16 dicembre 20055 sugli stranieri (LStr) si applicano
-alle procedure d’asilo condotte nel quadro di fasi di test, a meno che la presente
-ordinanza non disponga altrimenti in merito alla procedura d’asilo di prima istanza,
-alla procedura di allontanamento, come pure alle questioni finanziarie connesse.
+La LAsi e la legge federale del 16 dicembre 20055 sugli stranieri e la loro integrazione (LStrI)6 si applicano alle procedure d’asilo condotte nel quadro di fasi di test,
+a meno che la presente ordinanza non disponga altrimenti in merito alla procedura
+d’asilo di prima istanza, alla procedura di allontanamento, come pure alle questioni
+finanziarie connesse.
 Art. 8
 
 Valutazione delle fasi di test
 
-1 La Segreteria di Stato della migrazione (SEM)6 svolge una valutazione delle fasi di
+1 La Segreteria di Stato della migrazione (SEM)7 svolge una valutazione delle fasi di
 
 test all’attenzione del Dipartimento federale di giustizia e polizia (DFGP).
 2 Sono valutati in particolare:
 
+a.
 3
 
 4
 5
 6
 
+7
+
 2
 
-a.
-
 i processi della procedura di prima istanza;
+Nuovo testo giusta il n. I 5 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
+seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
+(RU 2015 1849).
+RS 142.311
+RS 142.20
+Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle
+pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto
+conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal
+1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
+
+O sulle fasi di test
+
+142.318.1
 
 b.
 
@@ -136,18 +152,6 @@ l’adempimento dei compiti da parte del fornitore di servizi;
 c.
 
 l’efficacia e l’economicità degli investimenti finanziari e personali.
-Nuovo testo giusta il n. I 5 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
-seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
-(RU 2015 1849).
-RS 142.311
-RS 142.20
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
-1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
-
-O sulle fasi di test
-
-142.318.1
 
 3 La valutazione è svolta costantemente e i risultati possono confluire in rapporti
 
@@ -190,11 +194,23 @@ fino alla loro partenza.
 in un’infrastruttura.
 6 Il soggiorno nei centri della Confederazione dura al massimo 140 giorni. Esso può
 
-essere prolungato di un periodo appropriato se questo agevola una rapida conclusione della procedura d’asilo o una rapida esecuzione dell’allontanamento.7
+essere prolungato di un periodo appropriato se questo agevola una rapida conclusione della procedura d’asilo o una rapida esecuzione dell’allontanamento.8
 7 Se necessario, l’assegnazione a un Cantone può intervenire anche prima della
 
 scadenza della durata massima del soggiorno prevista dal capoverso 6. L’assegnazione è retta dagli articoli 21 e 22.
+
+8
+
+Nuovo testo giusta il n. I 5 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
+seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
+(RU 2015 1849).
+
+3
+
+142.318.1
 Art. 10
+
+Migrazione
 
 Esercizio
 
@@ -205,18 +221,7 @@ segreto che vincola il personale della Confederazione.
 2 Il DFGP emana disposizioni al fine di assicurare una procedura rapida e un eserci-
 
 zio ordinato.
-7
-
-Nuovo testo giusta il n. I 5 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
-seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
-(RU 2015 1849).
-
-3
-
-142.318.1
 Art. 11
-
-Migrazione
 
 Alloggiamento in centri cantonali o comunali
 
@@ -255,8 +260,8 @@ altre spese sostenute nell’adempimento dei compiti di cui al capoverso 2. Tale
 indennizzo può avvenire anche mediante somme forfettarie.
 6 Le rimanenti disposizioni della presente ordinanza quanto ai centri della Confede-
 
-razione, nonché l’articolo 16b OAsi 18 sono applicati per analogia anche ai centri
-cantonali o comunali.9
+razione, nonché l’articolo 16b OAsi 19 sono applicati per analogia anche ai centri
+cantonali o comunali.10
 Art. 12
 
 Comunicazione delle fasi procedurali ai centri gestiti da un Cantone
@@ -265,19 +270,8 @@ o da un Comune
 La SEM comunica ai centri gestiti da un Cantone o da un Comune la data e l’ora
 delle fasi procedurali previste per i richiedenti l’asilo.
 
-Capitolo 3: Richiedenti l’asilo
-Sezione 1: Disposizioni generali
-Art. 13
-
-Notificazione di decisioni e comunicazioni nei centri
-della Confederazione
-(in deroga all’art. 13 cpv. 5 LAsi)
-
-1 Nei centri della Confederazione le decisioni e comunicazioni sono notificate di
-
-persona.
-8
 9
+10
 
 4
 
@@ -290,20 +284,29 @@ O sulle fasi di test
 
 142.318.1
 
+Capitolo 3: Richiedenti l’asilo
+Sezione 1: Disposizioni generali
+Art. 13
+
+Notificazione di decisioni e comunicazioni nei centri della
+Confederazione
+(in deroga all’art. 13 cpv. 5 LAsi)
+
+1 Nei centri della Confederazione le decisioni e comunicazioni sono notificate di
+
+persona.
 2 Se al richiedente l’asilo è stato assegnato un rappresentante legale, la notificazione
 
 è indirizzata al fornitore di servizi incaricato della rappresentanza legale.
 Quest’ultimo, o il rappresentante legale designato, informa immediatamente il
 richiedente l’asilo della notificazione.
-Se non è stato assegnato un rappresentante legale, la notificazione è indirizzata al
+3 Se non è stato assegnato un rappresentante legale, la notificazione è indirizzata al
+
 richiedente l’asilo. Un procuratore designato dal richiedente l’asilo è informato
 immediatamente della notificazione. Se il richiedente l’asilo è entrato in clandestinità, la notificazione avviene secondo l’articolo 12 LAsi.
-
-3
-
 Art. 14
 
-Lingua della procedura10
+Lingua della procedura11
 (in deroga all’art. 16 cpv. 2 e 3 LAsi)
 
 1 Le istanze dei richiedenti l’asilo che si trovano presso il centro della Confedera-
@@ -322,13 +325,26 @@ b.
 
 in considerazione delle domande entrate o della situazione a livello di personale, ciò è provvisoriamente necessario per un disbrigo efficiente e tempestivo delle domande.
 
-Art. 1511
+Art. 1512
+
+11
+12
+
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014
+(RU 2013 5363).
+Abrogato dal n. I dell’O del 13 dic. 2013, con effetto dal 1° feb. 2014 (RU 2013 5363).
+
+5
+
+142.318.1
+
+Migrazione
 
 Sezione 2: Procedura di prima istanza
 Art. 16
 
 Fase preparatoria
-(in deroga agli art. 25a e 26 LAsi)12
+(in deroga agli art. 25a e 26 LAsi)13
 
 1 Dopo l’assegnazione al centro della Confederazione inizia la fase preparatoria.
 
@@ -338,25 +354,8 @@ massimo 21 giorni.
 
 norma li fotografa e ne allestisce schede dattiloscopiche. Può rilevare altri dati
 biometrici, disporre perizie volte ad accertarne l’effettiva età conformemente
-
-10
-11
-12
-
-Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014
-(RU 2013 5363).
-Abrogato dal n. I dell’O del 13 dic. 2013, con effetto dal 1° feb. 2014 (RU 2013 5363).
-Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014
-(RU 2013 5363).
-
-5
-
-142.318.1
-
-Migrazione
-
 all’articolo 17 capoverso 3bis LAsi, verificare mezzi di prova e documenti di viaggio
-e di identità ed effettuare accertamenti specifici sull’origine e l’identità.13
+e di identità ed effettuare accertamenti specifici sull’origine e l’identità.14
 3 La SEM può interrogare i richiedenti l’asilo sulla loro identità, sull’itinerario del
 
 viaggio e sommariamente sui motivi per cui hanno lasciato il loro Paese. Chiarifica
@@ -368,7 +367,7 @@ partenza.
 
 domanda di ammissione o riammissione indirizzata al competente Stato vincolato da
 un accordo di associazione alla normativa di Dublino (Stato Dublino) sono effettuati
-durante la fase preparatoria.14
+durante la fase preparatoria.15
 5 La SEM può incaricare terzi di svolgere compiti di cui al capoverso 2. I terzi
 
 incaricati sottostanno allo stesso obbligo del segreto che vincola il personale della
@@ -381,6 +380,12 @@ Procedura celere
 
 otto e i dieci giorni lavorativi.
 2 Sono espletate le seguenti fasi procedurali:
+
+13
+14
+15
+
+6
 
 a.
 
@@ -397,6 +402,18 @@ eventuale ulteriore parere del rappresentante legale;
 d.
 
 smistamento: proseguimento della procedura celere o passaggio alla procedura al di fuori delle fasi di test;
+
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014
+(RU 2013 5363).
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014
+(RU 2013 5363).
+Nuovo testo giusta il n. I 5 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
+seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
+(RU 2015 1849).
+
+O sulle fasi di test
+
+142.318.1
 
 e.
 
@@ -419,23 +436,7 @@ notificazione della decisione sull’asilo.
 
 sarà notificata nel centro della Confederazione, la durata della procedura di cui al
 capoverso 1 può essere prorogata di qualche giorno.
-
-13
-14
-
-6
-
-Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014
-(RU 2013 5363).
-Nuovo testo giusta il n. I 5 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
-seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
-(RU 2015 1849).
-
-O sulle fasi di test
-
 Art. 18
-
-142.318.1
 
 Procedura Dublino
 
@@ -450,7 +451,7 @@ tere d–h.
 
 vanno notificate entro tre giorni lavorativi dall’approvazione, da parte dello Stato
 Dublino interpellato, della domanda di trasferimento secondo gli articoli 22 e 25 del
-regolamento (UE) 604/201315.16
+regolamento (UE) 604/201316.17
 Art. 19
 
 Procedura al di fuori delle fasi di test
@@ -462,9 +463,31 @@ procedura celere, la domanda d’asilo viene trattata secondo una procedura al d
 delle fasi di test e il richiedente l’asilo è assegnato a un Cantone.
 2 Il passaggio a una procedura al di fuori delle fasi di test interviene in particolare
 qualora si rendano necessari ulteriori chiarimenti o se la SEM ha deciso di trattare le
-domande d’asilo conformemente all’articolo 37b LAsi.17
+domande d’asilo conformemente all’articolo 37b LAsi.18
 
+16
+
+17
+
+18
+
+Regolamento (UE) 604/2013 del Parlamento europeo e del Consiglio, del 26 giu. 2013,
+che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente
+per l’esame di una domanda di protezione internazionale presentata in uno degli Stati
+membri da un cittadino di un Paese terzo o da un apolide (rifusione), nella versione della
+GU L 180 del 29.6.2013, pag. 31.
+Nuovo testo giusta il n. I 5 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
+seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
+(RU 2015 1849).
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014
+(RU 2013 5363).
+
+7
+
+142.318.1
 Art. 20
+
+Migrazione
 
 Rappresentanti delle istituzioni di soccorso durante le fasi di test
 (in deroga agli art. 29 cpv. 3, 30 e 94 LAsi)
@@ -479,38 +502,12 @@ in base alla chiave di riparto
 
 1 Al Cantone d’ubicazione del centro della Confederazione sono computati i posti
 
-nella sua quota parte stabilita nella chiave di riparto di cui all’articolo 21 capoverso 1 OAsi 118. Per il resto vigono le convenzioni concluse con i Cantoni sul computo
+nella sua quota parte stabilita nella chiave di riparto di cui all’articolo 21 capoverso 1 OAsi 119. Per il resto vigono le convenzioni concluse con i Cantoni sul computo
 dei posti dei centri della Confederazione.
-
-15
-
-16
-
-17
-18
-
-Regolamento (UE) 604/2013 del Parlamento europeo e del Consiglio, del 26 giu. 2013,
-che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente
-per l’esame di una domanda di protezione internazionale presentata in uno degli Stati
-membri da un cittadino di un Paese terzo o da un apolide (rifusione), nella versione della
-GU L 180 del 29.6.2013, pag. 31.
-Nuovo testo giusta il n. I 5 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
-seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
-(RU 2015 1849).
-Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014
-(RU 2013 5363).
-RS 142.311
-
-7
-
-142.318.1
-
-Migrazione
-
 2 Le persone nei cui confronti è stata ordinata l’esecuzione dell’allontanamento nelle
 fasi di test sono assegnate al Cantone d’ubicazione del centro della Confederazione.
 Il numero di tali persone è computato nella quota parte del Cantone secondo la
-chiave di riparto di cui all’articolo 21 capoverso 1 OAsi 1.19
+chiave di riparto di cui all’articolo 21 capoverso 1 OAsi 1.20
 
 Art. 22
 
@@ -544,6 +541,20 @@ Rappresentanza legale
 
 d’asilo, a ciascun richiedente l’asilo è assegnato un rappresentante legale, a meno
 che non vi rinunci esplicitamente.
+19
+20
+
+8
+
+RS 142.311
+Nuovo testo giusta il n. I 5 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
+seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
+(RU 2015 1849).
+
+O sulle fasi di test
+
+142.318.1
+
 2 Il rappresentante legale informa quanto prima il richiedente l’asilo sulle probabilità
 
 di riuscita della procedura d’asilo.
@@ -558,19 +569,7 @@ non avrebbe nessuna probabilità di successo. La comunicazione deve intervenire
 quanto prima una volta notificata la decisione negativa sull’asilo.
 5 I compiti del rappresentante legale sono retti dall’articolo 28 capoversi 1 e 2.
 
-19
-
-8
-
-Nuovo testo giusta il n. I 5 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
-seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
-(RU 2015 1849).
-
-O sulle fasi di test
-
 Art. 26
-
-142.318.1
 
 Compiti del fornitore di servizi
 
@@ -617,8 +616,12 @@ dei seguenti compiti:
 a.
 
 informazione e consulenza ai richiedenti l’asilo;
+9
 
+142.318.1
 b.
+
+Migrazione
 
 partecipazione del rappresentante legale alla prima interrogazione nella fase
 preparatoria e all’audizione sui motivi d’asilo;
@@ -640,13 +643,6 @@ veste di persona di fiducia nei centri della Confederazione.
 2 In caso di passaggio a una procedura al di fuori delle fasi di test, sono indennizzate
 
 l’informazione e la consulenza prestate sino a quel momento ai richiedenti l’asilo,
-
-9
-
-142.318.1
-
-Migrazione
-
 come anche la partecipazione alla prima interrogazione nella fase preparatoria e
 all’audizione sui motivi d’asilo nel centro della Confederazione.
 3 La SEM versa al fornitore di servizi sussidi federali stabiliti contrattualmente e in
@@ -686,6 +682,12 @@ sette giorni.
 esigono, è impartito un termine di partenza più lungo o è prorogato il termine di
 partenza inizialmente impartito.
 
+10
+
+O sulle fasi di test
+
+142.318.1
+
 Capitolo 4:
 Aiuto sociale e soccorso d’emergenza nonché sussidi federali
 Art. 31
@@ -698,13 +700,6 @@ Competenza
 che le persone interessate si trovano in un centro della Confederazione. In collaborazione con il Cantone d’ubicazione assicura le prestazioni sanitarie nonché
 l’istruzione scolastica di base. Può delegare a terzi l’adempimento della totalità o di
 parte di questi compiti.
-
-10
-
-O sulle fasi di test
-
-142.318.1
-
 2 La SEM indennizza i terzi incaricati, sulla base di un contratto, per le spese ammi-
 
 nistrative e di personale e altre spese sostenute nell’adempimento dei compiti di cui
@@ -725,7 +720,7 @@ gendo il Cantone d’ubicazione, la Conferenza dei direttori cantonali delle ope
 sociali e la Conferenza delle direttrici e dei direttori cantonali di giustizia e polizia e
 applicando criteri definiti congiuntamente, lo sviluppo delle spese del soccorso
 d’emergenza per le persone la cui decisione di allontanamento è stata emanata nel
-quadro delle fasi di test. La procedura è retta per analogia dall’articolo 30 capoversi 3–5 dell’ordinanza 2 dell’11 agosto 199920 sull’asilo (OAsi 2).
+quadro delle fasi di test. La procedura è retta per analogia dall’articolo 30 capoversi 3–5 dell’ordinanza 2 dell’11 agosto 199921 sull’asilo (OAsi 2).
 2 Il DFGP adegua l’importo della somma forfettaria per il soccorso d’emergenza a
 
 favore del Cantone d’ubicazione in base ai risultati di cui al capoverso 1.
@@ -736,6 +731,16 @@ Altri sussidi
 I contributi forfettari alle spese per la sicurezza a favore dei Cantoni d’ubicazione
 dei centri della Confederazione e i sussidi per lo svolgimento di programmi
 d’occupazione destinati alle persone che soggiornano nei centri della Confederazione sono versati in base all’articolo 91 capoversi 2ter e 4bis LAsi.
+
+21
+
+RS 142.312
+
+11
+
+142.318.1
+
+Migrazione
 
 Capitolo 5: Aiuto al ritorno e reintegrazione
 Art. 34
@@ -750,17 +755,7 @@ allontanamento dalla Svizzera.
 3 La SEM può delegare i compiti di cui al capoverso 1 ai consultori cantonali per il
 
 ritorno o a terzi.
-
-20
-
-RS 142.312
-
-11
-
-142.318.1
 Art. 35
-
-Migrazione
 
 Indennità per la consulenza per il ritorno
 
@@ -771,7 +766,7 @@ Art. 36
 
 Aiuto finanziario supplementare
 
-1 Nel quadro dell’aiuto individuale al ritorno secondo l’articolo 74 OAsi 221, la SEM
+1 Nel quadro dell’aiuto individuale al ritorno secondo l’articolo 74 OAsi 222, la SEM
 
 può concedere un aiuto finanziario supplementare alle persone nelle fasi di test.
 2 L’aiuto finanziario supplementare è di al massimo:
@@ -795,6 +790,16 @@ soggiorno. L’importo può essere ridotto quanto più si protrae il soggiorno i
 
 de alcun aiuto finanziario supplementare. Per il resto si applica per analogia l’articolo 76a OAsi 2.
 
+22
+
+12
+
+RS 142.312
+
+O sulle fasi di test
+
+142.318.1
+
 Capitolo 6: Procedura di ricorso a livello federale
 Art. 37
 
@@ -815,28 +820,16 @@ Termini di ricorso
 Il ricorso contro le decisioni emanate nel quadro di una procedura celere conformemente all’articolo 17 deve essere interposto entro dieci giorni dalla notificazione
 della decisione.
 
-21
-
-12
-
-RS 142.312
-
-O sulle fasi di test
-
-142.318.1
-
 Capitolo 7: Misure coercitive
 Art. 39
 
 Ordine di carcerazione
-(in deroga agli art. 80 cpv. 1, secondo e terzo periodo e 80a cpv. 1 lett. a LStr)22
+(in deroga agli art. 80 cpv. 1, secondo e terzo periodo e 80a cpv. 1 lett. a LstrI)23
 
 1 Riguardo
 
 alle persone che soggiornano in un centro della Confederazione, la
-competenza di ordinare la carcerazione preliminare (art. 75 LStr23) spetta al Cantone
-d’ubicazione.
-
+competenza di ordinare la carcerazione preliminare (art. 75 LstrI24) spetta al Cantone d’ubicazione.
 2 Se la decisione di allontanamento è stata notificata in un centro della Confedera-
 
 zione e l’esecuzione dell’allontanamento è presumibilmente attuabile, il Cantone
@@ -846,16 +839,41 @@ l’esecuzione del rinvio.
 
 alle persone che soggiornano in un centro della Confederazione, la
 competenza di ordinare la carcerazione nel quadro della procedura Dublino (art. 76a
-LStr) spetta al Cantone in cui è ubicato il centro.24
+LstrI) spetta al Cantone in cui è ubicato il centro.25
 
-Art. 40
+Art. 4026
 
 Partecipazione alle spese di carcerazione
 
 La SEM stipula con le autorità preposte alla giustizia e alla sicurezza del Cantone
-d’ubicazione una convenzione amministrativa sull’esecuzione del fermo conformemente all’articolo 73 e della carcerazione conformemente agli articoli 75–78 LStr25
+d’ubicazione una convenzione amministrativa sull’esecuzione del fermo conforme-
+
+23
+
+24
+25
+
+26
+
+Nuovo testo giusta il n. I 5 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
+seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
+(RU 2015 1849).
+RS 142.20
+Introdotto dal n. I 5 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
+seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
+(RU 2015 1849).
+La mod. giusta il n. I 7 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria,
+in vigore dal 1° mar. 2017, concerne soltanto il testo tedesco (RU 2017 563).
+
+13
+
+142.318.1
+
+Migrazione
+
+mente all’articolo 73 e della carcerazione conformemente agli articoli 75–78 LstrI27
 per le persone che soggiornano in un centro della Confederazione. L’ammontare del
-contributo forfettario si fonda sull’articolo 15 dell’ordinanza dell’11 agosto 199926
+contributo forfettario si fonda sull’articolo 15 dell’ordinanza dell’11 agosto 199928
 concernente l’esecuzione dell’allontanamento e dell’espulsione di stranieri.
 
 Capitolo 8: Disposizione finale
@@ -865,36 +883,19 @@ Art. 41
 tembre 2015.
 2 La modifica del 13 dicembre 2013 entra in vigore il 1° febbraio 2014 e ha effetto
 
-fino al 28 settembre 2015.27
+fino al 28 settembre 2015.29
 3 La durata di validità della presente ordinanza è prorogata fino al 28 settembre
 
-2019.28
-22
+2019.30
 
-23
-24
-
-25
-26
 27
 28
+29
+30
 
-Nuovo testo giusta il n. I 5 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
-seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
-(RU 2015 1849).
-RS 142.20
-Introdotto dal n. I 5 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
-seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
-(RU 2015 1849).
+14
+
 RS 142.20
 RS 142.281
 Introdotto dal n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014 (RU 2013 5363).
 Introdotto dal n. I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015 (RU 2015 2055).
-
-13
-
-142.318.1
-
-14
-
-Migrazione
