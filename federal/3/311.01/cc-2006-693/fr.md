@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/693"
 title: "Ordonnance du 19 septembre 2006 relative au code pénal, au code pénal militaire et au droit pénal des mineurs (O-CP-CPM-DPMin)"
 short: "O-CP-CPM-DPMin"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/693/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-693-20070101-fr-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/693/20170301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-693-20170301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative au code pénal et au code pénal militaire
 311.01
 
 (O-CP-CPM)
-du 19 septembre 2006 (Etat le 21 novembre 2006)
+du 19 septembre 2006 (Etat le 1er mars 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 387, al. 1, let. a, b et e, du code pénal (CP)1,
@@ -43,6 +43,7 @@ c.
 le concours, lors de l’exécution, de sanctions prononcées par des autorités de
 différents cantons;
 
+cbis.3 le début de la durée de l’expulsion;
 d.
 
 les mesures à prendre en cas de prononcé d’une interdiction de conduire
@@ -58,6 +59,9 @@ RO 2006 4495
 RS 311.0
 2
 RS 321.0
+3
+Introduite par le ch. I 9 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion
+pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
 
 1
 
@@ -126,7 +130,7 @@ une ou plusieurs peines privatives de liberté d’une durée limitée, la date 
 proche de la libération conditionnelle au sens de l’art. 86, al. 5, CP se détermine en
 2
 
-Ordonnance relative au code pénal et au code pénal militaire
+Code pénal et code pénal militaire. O
 
 311.01
 
@@ -185,7 +189,8 @@ simultanément
 
 1 Lorsque, au cours de l’exécution, il y a concours de plusieurs internements au sens
 
-de l’art. 64, al. 1, CP, ceux-ci sont fusionnés et exécutés à titre d’internement unique.
+de l’art. 64, al. 1, CP, ceux-ci sont fusionnés et exécutés à titre d’internement
+unique.
 3
 
 311.01
@@ -203,8 +208,8 @@ libération conditionnelle au sens de l’art. 64, al. 3, CP se détermine d’a
 totale de l’ensemble des peines privatives de liberté.
 Art. 9
 
-Mesures thérapeutiques institutionnelles et peines privatives
-de liberté exécutables simultanément
+Mesures thérapeutiques institutionnelles et peines privatives de
+liberté exécutables simultanément
 
 1 Lorsque, au cours de l’exécution, il y a concours de mesures thérapeutiques institu-
 
@@ -256,14 +261,14 @@ selon l’art. 107, al. 3, CP.
 
 4
 
-Ordonnance relative au code pénal et au code pénal militaire
+Code pénal et code pénal militaire. O
 
 Art. 12
 
 311.01
 
-Travaux d’intérêt général et sanctions privatives
-de liberté exécutables simultanément
+Travaux d’intérêt général et sanctions privatives de liberté
+exécutables simultanément
 
 1 Lorsque, au cours de l’exécution, il y a concours de travaux d’intérêt général avec
 
@@ -274,10 +279,27 @@ de la sanction la plus urgente ou la plus appropriée.
 des mesures thérapeutiques institutionnelles au sens des art. 59 à 61 CP, seules, ou
 avec de telles mesures et des peines privatives de liberté, l’exécution des mesures
 précède celle des peines. L’art. 9, al. 1, est applicable par analogie.
+Art. 12a4
+
+Expulsions exécutables simultanément
+
+1 Lorsqu’il y a concours d’expulsions, celles-ci sont fusionnées pour la durée de leur
+
+exécution simultanée.
+2 Si une expulsion non obligatoire doit être exécutée en même temps qu’une expul-
+
+sion obligatoire, le report de l’exécution est régi par l’art. 66d CP.
+Art. 12b5
+
+Peines ou mesures entraînant une privation de liberté et expulsion
+exécutables simultanément
+
+Lorsque, au cours de l’exécution, il y a concours d’une expulsion avec des peines ou
+des mesures entraînant une privation de liberté, l’art. 66c, al. 2 et 3, CP s’applique.
 
 Section 4
-Concours, lors de l’exécution, de sanctions prononcées par des autorités
-de différents cantons
+Concours, lors de l’exécution, de sanctions prononcées par des
+autorités de différents cantons
 Art. 13
 
 Concertation entre les cantons concernés
@@ -299,6 +321,21 @@ Compétence
 
 Sauf convention contraire des cantons concernés quant à la compétence en matière
 d’exécution, est compétent:
+
+4
+5
+
+Introduit par le ch. I 9 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale,
+en vigueur depuis le 1er mars 2017 (RO 2017 563).
+Introduit par le ch. I 9 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale,
+en vigueur depuis le 1er mars 2017 (RO 2017 563).
+
+5
+
+311.01
+
+Code pénal suisse
+
 a.
 
 pour l’exécution conjointe de peines privatives de liberté concomitantes
@@ -329,12 +366,22 @@ e.
 dans les autres cas (art. 6, al. 2, art. 7, 9 et 10, al. 1, let. b): le canton dont le
 tribunal a prononcé les sanctions qui sont exécutoires.
 
-5
+Art. 14a6
 
-311.01
+Expulsion
 
-Code pénal suisse
+1 Lorsque, au cours de l’exécution, il y a concours d’une expulsion avec des peines
 
+ou des mesures entraînant une privation de liberté ordonnées par un autre canton,
+l’art. 66c, al. 2 et 3, CP s’applique.
+2 Le canton qui a ordonné une expulsion est compétent pour l’exécution de celle-ci
+
+lorsqu’elle est concomitante d’une peine ou d’une mesure entraînant une privation
+de liberté ordonnée par un autre canton.
+3 Le canton qui a ordonné l’expulsion qui expire en dernier, dès lors que des expul-
+
+sions doivent être exécutées simultanément, est compétent pour l’exécution d’expulsions concomitantes ordonnées par différents cantons. Les cantons peuvent conclure
+des conventions dérogatoires.
 Art. 15
 
 Compétences décisionnelles du canton compétent
@@ -346,14 +393,27 @@ Art. 16
 
 Prise en charge des frais
 
-1 Les frais d’exécution des mesures sont à la charge du canton qui assume la respon-
+1 Les frais d’exécution des mesures, y compris de l’expulsion, sont à la charge du
 
-sabilité de cette exécution en vertu de la présente ordonnance ou d’une convention.
-2 Les
+canton qui assume la responsabilité de cette exécution en vertu de la présente ordonnance ou d’une convention.7
 
-frais d’exécution des sanctions sont répartis au prorata entre les cantons
-concernés.
+6
+7
 
+6
+
+Introduit par le ch. I 9 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale,
+en vigueur depuis le 1er mars 2017 (RO 2017 563).
+Nouvelle teneur selon le ch. I 9 de l’O du 1er fév. 2017 sur la mise en oeuvre de
+l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+
+Code pénal et code pénal militaire. O
+
+311.01
+
+2 Les frais d’exécution des sanctions sont répartis au prorata entre les cantons con-
+
+cernés.
 3 Les frais d’exécution de l’internement sont répartis à parts égales entre les cantons
 
 qui l’ont prononcé.
@@ -364,6 +424,16 @@ Produit des peines pécuniaires et des amendes
 Lorsque, pour l’exécution conjointe de travaux d’intérêt général, il est fait application de l’art. 11, al. 2, le produit des peines pécuniaires ou des amendes est réparti au
 prorata entre les cantons concernés.
 
+Section 4a8 Début de la durée de l’expulsion
+Art. 17a
+
+Début de la durée de l’expulsion
+
+La date de sortie du territoire au sens de l’art. 66c, al. 5, CP, est la date de départ
+effective. Si cette date est inconnue, on considère comme date de départ celle fixée
+par l’autorité d’exécution, sauf s’il s’avère après coup que la personne condamnée
+n’a pas quitté la Suisse.
+
 Section 5
 
 Interdiction de conduire et rémunération
@@ -372,11 +442,10 @@ Art. 18
 
 Interdiction de conduire
 
-1 A l’entrée en force du jugement, le juge annonce sans délai l’interdiction de
+1 A l’entrée en force du jugement, le juge annonce sans délai l’interdiction de con-
 
-conduire qu’il a ordonnée en vertu de l’art. 67b CP à l’autorité compétente selon
-l’art. 4, al. 1, de l’ordonnance du 23 août 2000 sur le registre des autorisations de
-conduire3.
+duire qu’il a ordonnée en vertu de l’art. 67b CP9 à l’autorité compétente selon l’art.
+4, al. 1, de l’ordonnance du 23 août 2000 sur le registre des autorisations de conduire10.
 2 L’autorité compétente:
 
 a.
@@ -390,8 +459,7 @@ son permis d’élève conducteur ou son permis de conduire;
 
 c.
 
-inscrit l’interdiction de conduire dans le registre des autorisations de
-conduire.
+inscrit l’interdiction de conduire dans le registre des autorisations de conduire.
 
 Art. 19
 
@@ -399,16 +467,20 @@ Rémunération
 
 Les cantons fixent le montant de la rémunération visée à l’art. 83 CP et règlent
 l’utilisation de celle-ci par le détenu.
+8
+9
+10
 
-3
-
-6
-
+Introduite par le ch. I 9 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion
+pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+Voir actuellement l’art. 67e.
 RS 741.53
 
-Ordonnance relative au code pénal et au code pénal militaire
+7
 
 311.01
+
+Code pénal suisse
 
 Section 6
 Exécution des jugements des tribunaux militaires et
@@ -429,8 +501,8 @@ le Tribunal pénal fédéral.
 
 sanctions prononcées par les tribunaux militaires ou par le Tribunal pénal fédéral
 sont considérées comme ayant été infligées par le tribunal du canton compétent pour
-leur exécution selon l’art. 212 de la procédure pénale militaire du 23 mars 19794 ou
-selon l’art. 241 de la loi fédérale du 15 juin 1934 sur la procédure pénale5. Les
+leur exécution selon l’art. 212 de la procédure pénale militaire du 23 mars 197911 ou
+selon l’art. 241 de la loi fédérale du 15 juin 1934 sur la procédure pénale12. Les
 tribunaux militaires ou le Tribunal pénal fédéral demeurent toutefois compétents
 pour arrêter les décisions visées aux art. 6, al. 4, 2e phrase, 7, al. 2, 9, al. 1, dernière
 phrase, 10, al. 2, et 11, al. 2.
@@ -449,38 +521,38 @@ Abrogation du droit en vigueur
 Les ordonnances suivantes sont abrogées:
 1.
 
-l’ordonnance (1) du 13 novembre 1973 relative au code pénal suisse6;
+l’ordonnance (1) du 13 novembre 1973 relative au code pénal suisse13;
 
 2.
 
-l’ordonnance (2) du 6 décembre 1982 relative au code pénal7;
+l’ordonnance (2) du 6 décembre 1982 relative au code pénal14;
 
 3.
 
-l’ordonnance (3) du 16 décembre 1985 relative au code pénal8.
+l’ordonnance (3) du 16 décembre 1985 relative au code pénal15.
 
 Art. 22
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2007.
+11
+12
 
-4
-5
-6
-7
+13
+14
+15
+
 8
 
 RS 322.1
-RS 312.0
+[RS 3 295; RO 1971 777 III ch. 4, 1974 1857 annexe ch. 2, 1978 688 art. 88 ch. 4,
+1979 1170, 1992 288 annexe ch. 15 2465 annexe ch. 2, 1993 1993, 1997 2465 app. ch. 7,
+2000 505 ch. I 3 2719 ch. II 3 2725, 2001 118 ch. I 3 3071 ch. II 1 3096 annexe ch. 2
+3308, 2003 2133 annexe ch. 9, 2004 1633 ch. I 4, 2005 5685 annexe ch. 19, 2006 1205
+annexe ch. 10, 2007 6087, 2008 1607 annexe ch. I 4989 annexe 1 ch. 6 5463 annexe ch.
+3, 2009 6605 annexe ch. II 3. RO 2010 1881 annexe 1 ch. I 1]. Voir actuellement le code
+de procédure pénale suisse du 5 oct. 2007 (RS 312.0).
 [RO 1973 1841, 1983 1616, 1990 518]
 [RO 1982 2237]
 [RO 1985 1941, 1990 519, 1995 5273, 1998 882, 2001 3307]
-
-7
-
-311.01
-
-8
-
-Code pénal suisse

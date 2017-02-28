@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/693"
 title: "Ordinanza del 19 settembre 2006 sul Codice penale, sul Codice penale militare e sul diritto penale minorile (OCP-CPM-DPMin)"
 short: "OCP-CPM-DPMin"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/693/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-693-20070101-it-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/693/20170301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-693-20170301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul Codice penale e sul Codice penale militare
 311.01
 
 (OCP-CPM)
-del 19 settembre 2006 (Stato 21 novembre 2006)
+del 19 settembre 2006 (Stato 1° marzo 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 387 capoverso 1 lettere a, b ed e del Codice penale1 (CP);
@@ -41,6 +41,7 @@ c.
 il concorso, nell’ambito dell’esecuzione, di sanzioni pronunciate in diversi
 Cantoni;
 
+cbis.3 l’inizio della durata dell’espulsione;
 d.
 
 le misure da prendere in caso di divieti di condurre, nonché l’ammontare e
@@ -50,6 +51,21 @@ e.
 
 l’applicazione per analogia delle disposizioni della presente ordinanza
 all’esecuzione di sentenze dei tribunali militari o del Tribunale penale federale.
+
+RU 2006 4495
+1
+RS 311.0
+2
+RS 321.0
+3
+Introdotta dal n. I 9 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in
+vigore dal 1° mar. 2017 (RU 2017 563).
+
+1
+
+311.01
+
+Codice penale svizzero
 
 Sezione 2:
 Pene uniche, revoca di pene sospese condizionalmente e ripristino
@@ -61,22 +77,9 @@ Pene uniche
 1 La pena unica di cui agli articoli 46 capoverso 1, 62a capoverso 2 o 89 capoverso 6
 
 CP è eseguita dal Cantone il cui giudice l’ha ordinata.
-
-RU 2006 4495
-1
-RS 311.0
-2
-RS 321.0
-
-1
-
-311.01
-
-Codice penale svizzero
-
 2 Il Cantone cui compete l’esecuzione sostiene le spese d’esecuzione. Il ricavo delle
-pene pecuniarie gli appartiene.
 
+pene pecuniarie gli appartiene.
 Art. 3
 
 Revoca della sospensione condizionale e ripristino dell’esecuzione
@@ -116,6 +119,13 @@ minimo per la liberazione condizionale è calcolato in base alla loro durata tot
 durata limitata, il termine minimo per la liberazione condizionale ai sensi dell’articolo 86 capoverso 5 CP è calcolato aggiungendo rispettivamente 15 e 10 anni ai due
 terzi e alla metà della durata complessiva delle pene detentive di durata limitata da
 eseguirsi congiuntamente.
+
+2
+
+Codice penale e Codice penale militare. O
+
+311.01
+
 3 Nel calcolo di cui ai capoversi 1 e 2 si tiene conto anche delle pene residue conseguenti alla revoca della liberazione condizionale. Le parti da eseguire delle pene
 detentive con sospensione parziale non sono incluse nel calcolo.
 
@@ -126,12 +136,6 @@ Misure terapeutiche eseguibili simultaneamente
 1 Se nell’esecuzione vi è concorso di più misure terapeutiche identiche a tenore degli
 
 articoli 59–61 e 63 CP, tali misure s’integrano e sono eseguite come un’unica misura.
-2
-
-Ordinanza sul Codice penale e sul Codice penale militare
-
-311.01
-
 2 Se nell’esecuzione vi è concorso di più misure terapeutiche diverse a tenore degli
 
 articoli 59–61 e 63 CP, l’autorità competente fa eseguire la misura più urgente o più
@@ -174,6 +178,13 @@ capoverso 1 CP, tali internamenti s’integrano e sono eseguiti come un unico in
 2 L’esecuzione dell’internamento è differita fintanto che l’autore sconta una pena
 
 detentiva pronunciata simultaneamente.
+
+3
+
+311.01
+
+Codice penale svizzero
+
 3 L’articolo 64 capoversi 2 e 3 CP si applica per analogia. Il termine minimo per una
 
 liberazione condizionale giusta l’articolo 64 capoverso 3 CP è calcolato in base alla
@@ -187,12 +198,6 @@ Misure stazionarie e pene detentive eseguibili simultaneamente
 articoli 59–61 CP con pene detentive, le misure sono eseguite prima delle pene
 detentive. L’autorità competente differisce sia le pene detentive pronunciate unitamente alle misure, sia quelle in concorso con le misure. Gli articoli 62–62d CP si
 applicano per analogia alla conclusione delle misure e all’esecuzione delle pene
-3
-
-311.01
-
-Codice penale svizzero
-
 detentive differite. Nei casi di cui all’articolo 62c capoversi 3, 4 e 6 CP, la decisione
 spetta al giudice che ha ordinato la misura eseguita.
 2 Se nell’esecuzione vi è concorso di un internamento a tenore dell’articolo 64
@@ -240,16 +245,34 @@ simultaneamente
 1 Se nell’esecuzione vi è concorso di lavori di pubblica utilità con pene detentive,
 
 l’autorità competente esegue prima la pena più urgente o più appropriata.
+
+4
+
+Codice penale e Codice penale militare. O
+
+311.01
+
 2 Se nell’esecuzione vi è concorso di lavori di pubblica utilità con misure stazionarie
 
 a tenore degli articoli 59–61 CP o con tali misure e pene detentive, le misure sono
 eseguite prima delle pene. L’articolo 9 capoverso 1 si applica per analogia.
+Art. 12a4
 
-4
+Espulsioni eseguibili simultaneamente
 
-Ordinanza sul Codice penale e sul Codice penale militare
+1 Le espulsioni concorrenti decorrono insieme per la durata in cui sono eseguite
 
-311.01
+simultaneamente.
+2 Se un’espulsione obbligatoria e una non obbligatoria sono eseguite simultaneamen-
+
+te, la sospensione dell’esecuzione è retta dall’articolo 66d CP.
+Art. 12b5
+
+Pene o misure privative della libertà eseguibili simultaneamente
+all’espulsione
+
+All’esecuzione di un’espulsione in concorso con pene o misure privative della
+libertà si applica l’articolo 66c capoversi 2 e 3 CP.
 
 Sezione 4:
 Concorso, nell’ambito dell’esecuzione, di sanzioni pronunciate
@@ -274,6 +297,10 @@ Art. 14
 Competenza
 
 Se i Cantoni interessati non convengono altrimenti per quanto concerne la competenza per l’esecuzione, è competente:
+
+4
+5
+
 a.
 
 per l’esecuzione congiunta di pene detentive in concorso tra loro (art. 4): il
@@ -286,6 +313,17 @@ per l’esecuzione di misure identiche (art. 6 cpv. 1 e art. 8), l’esecuzione
 simultanea di misure terapeutiche diverse (art. 6 cpv. 2) o di misure ambulatoriali e pene detentive (art. 10 cpv. 1 lett. a) o l’esecuzione congiunta di
 lavori di pubblica utilità (art. 11): il Cantone in cui è stata pronunciata la
 sentenza passata in giudicato per prima;
+
+Introdotto dal n. I 9 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in
+vigore dal 1° mar. 2017 (RU 2017 563).
+Introdotto dal n. I 9 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in
+vigore dal 1° mar. 2017 (RU 2017 563).
+
+5
+
+311.01
+
+Codice penale svizzero
 
 c.
 
@@ -301,6 +339,21 @@ e.
 nei casi restanti (art. 6 cpv. 2, art. 7, 9 e 10 cpv. 1 lett. b): il Cantone il cui
 giudice ha inflitto le sanzioni che giungono ad esecuzione.
 
+Art. 14a6
+
+Espulsione
+
+1 All’esecuzione di un’espulsione in concorso con pene o misure privative della
+
+libertà pronunciate in un altro Cantone si applica l’articolo 66c capoversi 2 e 3 CP.
+2 Per l’esecuzione di un’espulsione in concorso con una pena o una misura privativa
+
+della libertà pronunciata in un altro Cantone è competente il Cantone in cui è stata
+pronunciata l’espulsione.
+3 Per l’esecuzione simultanea di espulsioni concorrenti pronunciate in diversi Canto-
+
+ni è competente il Cantone in cui è stata pronunciata l’espulsione che termina per
+ultima. I Cantoni possono convenire altrimenti.
 Art. 15
 
 Competenze decisionali del Cantone competente
@@ -311,21 +364,13 @@ Art. 16
 
 Assunzione delle spese
 
-1 Le
+1 Le spese d’esecuzione delle misure, compresa l’esecuzione dell’espulsione, sono
 
-spese d’esecuzione delle misure sono assunte dal Cantone cui compete
-l’esecuzione in virtù della presente ordinanza o di una convenzione.
-
+assunte dal Cantone cui compete l’esecuzione in virtù della presente ordinanza o di
+una convenzione.7
 2 Le spese d’esecuzione delle pene sono ripartite proporzionalmente tra i Cantoni
 
 interessati.
-
-5
-
-311.01
-
-Codice penale svizzero
-
 3 Le spese per l’esecuzione congiunta dell’internamento sono assunte in parti uguali
 
 dai Cantoni interessati.
@@ -337,6 +382,25 @@ Se nell’ambito dell’esecuzione congiunta di lavori di pubblica utilità è a
 l’articolo 11 capoverso 2, i proventi delle pene pecuniarie o delle multe sono ripartiti
 proporzionalmente tra i Cantoni interessati.
 
+6
+7
+
+6
+
+Introdotto dal n. I 9 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in
+vigore dal 1° mar. 2017 (RU 2017 563).
+Nuovo testo giusta il n. I 9 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+
+Codice penale e Codice penale militare. O
+
+311.01
+
+Sezione 4a:8 Inizio della durata dell’espulsione
+Art. 17a
+La data di partenza ai sensi dell’articolo 66c capoverso 5 CP è la data effettiva di
+partenza. Se questa non è nota, la data stabilita dall’autorità d’esecuzione è considerata data di partenza, salvo che si accerti in seguito che il condannato non ha lasciato
+la Svizzera.
+
 Sezione 5: Divieto di condurre e retribuzione
 Art. 18
 
@@ -344,8 +408,8 @@ Divieto di condurre
 
 1 Passata in giudicato la sentenza, il giudice comunica immediatamente il divieto di
 
-condurre disposto in virtù dell’articolo 67b CP all’autorità competente secondo
-l’articolo 4 capoverso 1 dell’ordinanza del 23 agosto 20003 concernente il registro
+condurre disposto in virtù dell’articolo 67b9 CP all’autorità competente secondo
+l’articolo 4 capoverso 1 dell’ordinanza del 23 agosto 200010 concernente il registro
 delle autorizzazioni a condurre.
 2 L’autorità competente:
 
@@ -376,6 +440,11 @@ Art. 20
 1 La presente ordinanza si applica per analogia all’esecuzione di sanzioni disposte da
 
 sentenze:
+
+8
+9
+10
+
 a.
 
 dei tribunali militari;
@@ -384,21 +453,22 @@ b.
 
 del Tribunale penale federale.
 
-2 Se si applicano disposizioni della sezione 2 o 4, le sanzioni disposte dal tribunale
-militare o dal Tribunale penale federale sono considerate ordinate dal tribunale del
-Cantone competente per l’esecuzione secondo l’articolo 212 della procedura penale
-3
-
-6
-
+Introdotta dal n. I 9 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in
+vigore dal 1° mar. 2017 (RU 2017 563).
+Vedo ora l’art. 67e.
 RS 741.53
 
-Ordinanza sul Codice penale e sul Codice penale militare
+7
 
 311.01
 
-militare del 23 marzo 19794 o secondo l’articolo 241 della legge federale del
-15 giugno 19345 sulla procedura penale. I tribunali militari e il Tribunale penale
+Codice penale svizzero
+
+2 Se si applicano disposizioni della sezione 2 o 4, le sanzioni disposte dal tribunale
+militare o dal Tribunale penale federale sono considerate ordinate dal tribunale del
+Cantone competente per l’esecuzione secondo l’articolo 212 della procedura penale
+militare del 23 marzo 197911 o secondo l’articolo 241 della legge federale del
+15 giugno 193412 sulla procedura penale. I tribunali militari e il Tribunale penale
 federale rimangono tuttavia competenti per le decisioni di cui agli articoli 6 capoverso 4 secondo periodo, 7 capoverso 2, 9 capoverso 1 ultimo periodo, 10 capoverso 2 e
 11 capoverso 2.
 3 Sono fatte salve normative speciali in altri atti federali concernenti l’indennizzo dei
@@ -412,15 +482,15 @@ Diritto previgente: abrogazione
 Le seguenti ordinanze sono abrogate:
 1.
 
-ordinanza (1) del 13 novembre 19736 sul Codice penale svizzero (OCP 1);
+ordinanza (1) del 13 novembre 197313 sul Codice penale svizzero (OCP 1);
 
 2.
 
-ordinanza (2) del 6 dicembre 19827 sul Codice penale svizzero (OCP 2);
+ordinanza (2) del 6 dicembre 198214 sul Codice penale svizzero (OCP 2);
 
 3.
 
-ordinanza (3) del 16 dicembre 19858 sul Codice penale svizzero (OCP 3).
+ordinanza (3) del 16 dicembre 198515 sul Codice penale svizzero (OCP 3).
 
 Art. 22
 
@@ -428,22 +498,22 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2007.
 
-4
-5
-6
-7
+11
+12
+
+13
+14
+15
+
 8
 
 RS 322.1
-RS 312.0
+[CS 3 286; RU 1971 777n. III 4, 1974 1857 all. n. 2, 1978 688 art. 88 n. 4, 1979 1170,
+1992 288 all. n. 15 2465 all. n. 2, 1993 1993, 1997 2465 all. n. 7, 2000 505 n. I 3 2719 n.
+II 3 2725n. II, 2001 118 n. I 3 3071 n. II 1 3096 all. n. 2 3308, 2003 2133 all. n. 9, 2004
+1633 n. I 4, 2005 5685 all. n. 19, 2006 1205 all. n. 10, 2007 6087, 2008 1607 all. n. 1
+4989 all. 1 n. 6 5463 all. n. 3, 2009 6605 all. n. II 3. RU 2010 1881 all. 1 n. I 1].
+Vedi ora il Codice di procedura penale del 5 ott.. 2007 (RS 312.0).
 [RU 1973 1841, 1983 1616, 1990 518]
 [RU 1982 2237]
 [RU 1985 1941, 1990 519, 1995 5273, 1998 882, 2001 3307]
-
-7
-
-311.01
-
-8
-
-Codice penale svizzero
