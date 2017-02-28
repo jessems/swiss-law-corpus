@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/597"
 title: "Verordnung vom 4. September 2013 über die Durchführung von Testphasen zu den Beschleunigungsmassnahmen im Asylbereich (Testphasenverordnung, TestV)"
 short: "TestV"
 lang: "de"
-version: "2015-09-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/597/20150929/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-597-20150929-de-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/597/20170301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-597-20170301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Durchführung von Testphasen
 zu den Beschleunigungsmassnahmen im Asylbereich
 (Testphasenverordnung, TestV)
-vom 4. September 2013 (Stand am 29. September 2015)
+vom 4. September 2013 (Stand am 1. März 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 112b Absatz 2 des Asylgesetzes vom 26. Juni 19981 (AsylG),
@@ -99,13 +99,16 @@ Art. 7
 
 Geltung des Asylgesetzes und des Ausländergesetzes
 
-Das AsylG und das Bundesgesetz vom 16. Dezember 20054 über die Ausländerinnen und Ausländer (AuG) finden auf das Asylverfahren im Rahmen von Testphasen
-Anwendung, sofern diese Verordnung in Bezug auf die Ausgestaltung des erstinstanzlichen Asylverfahrens und des Wegweisungsverfahrens und damit zusammenhängenden Finanzierungsfragen nichts Abweichendes vorsieht.
+Das AsylG und das Ausländer- und Integrationsgesetz vom 16. Dezember 20054
+(AIG)5 finden auf das Asylverfahren im Rahmen von Testphasen Anwendung,
+sofern diese Verordnung in Bezug auf die Ausgestaltung des erstinstanzlichen
+Asylverfahrens und des Wegweisungsverfahrens und damit zusammenhängenden
+Finanzierungsfragen nichts Abweichendes vorsieht.
 Art. 8
 
 Evaluation der Testphasen
 
-1 Das Staatssekretariat für Migration (SEM)5 führt zuhanden des Eidgenössischen
+1 Das Staatssekretariat für Migration (SEM)6 führt zuhanden des Eidgenössischen
 
 Justiz- und Polizeidepartements (EJPD) eine Evaluation der Testphasen durch.
 2 Evaluiert werden insbesondere:
@@ -115,6 +118,8 @@ Justiz- und Polizeidepartements (EJPD) eine Evaluation der Testphasen durch.
 3
 4
 5
+
+6
 
 2
 
@@ -130,14 +135,16 @@ c.
 
 die Wirksamkeit und die Wirtschaftlichkeit der finanziellen und personellen
 Aufwendungen.
-
 Fassung gemäss Ziff. I 5 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
 aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
 1. Juli 2015 (AS 2015 1849).
 SR 142.311
 SR 142.20
+Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im
+ganzen Text vorgenommen.
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015
 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 
 Testphasenverordnung
@@ -183,7 +190,7 @@ Ablauf der Beschwerdefrist bis zur Ausreise in Ausreisezentren untergebracht wer
 zusammengelegt werden.
 6 Die Höchstdauer des Aufenthaltes in den Zentren des Bundes beträgt 140 Tage. Sie
 
-kann angemessen verlängert werden, wenn dies den raschen Abschluss des Asylverfahrens oder den raschen Vollzug der Wegweisung befördert.6
+kann angemessen verlängert werden, wenn dies den raschen Abschluss des Asylverfahrens oder den raschen Vollzug der Wegweisung befördert.7
 7 Eine Zuweisung an die Kantone kann bei Bedarf auch vor Ablauf der maximalen
 
 Aufenthaltsdauer nach Absatz 6 erfolgen. Die Zuweisung richtet sich nach den
@@ -198,7 +205,7 @@ beauftragen. Diese unterstehen der gleichen Schweigepflicht wie das Bundesperson
 2 Das EJPD erlässt Bestimmungen, um ein rasches Verfahren und einen geordneten
 
 Betrieb sicherzustellen.
-6
+7
 
 Fassung gemäss Ziff. I 5 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
 aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
@@ -247,7 +254,7 @@ kann auch durch Pauschalen erfolgen.
 6 Die
 
 übrigen Bestimmungen dieser Verordnung für Zentren des Bundes sowie
-Artikel 16b AsylV 17 gelten sinngemäss auch für kantonale oder kommunale Zentren.8
+Artikel 16b AsylV 18 gelten sinngemäss auch für kantonale oder kommunale Zentren.9
 
 Art. 12
 
@@ -257,8 +264,8 @@ geführte Zentren
 Das SEM nennt den kantonal oder kommunal geführten Zentren Datum und Zeit der
 Verfahrensschritte, die für die asylsuchenden Personen vorgesehen sind.
 
-7
 8
+9
 
 4
 
@@ -295,7 +302,7 @@ untergetaucht, erfolgt die Zustellung nach Artikel 12 AsylG.
 Art. 14
 
 Verfahrenssprache
-(abweichend von Art. 16 Abs. 2 und 3 AsylG)9
+(abweichend von Art. 16 Abs. 2 und 3 AsylG)10
 
 1 Eingaben von Asylsuchenden im Zentrum des Bundes sind in der Amtssprache des
 
@@ -315,10 +322,10 @@ b.
 dies unter Berücksichtigung der Gesuchseingänge oder der Personalsituation
 vorübergehend für eine effiziente und fristgerechte Gesuchserledigung erforderlich ist.
 
-Art. 1510
+Art. 1511
 
-9
 10
+11
 
 Fassung gemäss Ziff. I der V vom 13. Dez. 2013, in Kraft seit 1. Febr. 2014
 (AS 2013 5363).
@@ -335,7 +342,7 @@ Migration
 Art. 16
 
 Vorbereitungsphase
-(abweichend von Art. 25a und 26 AsylG)11
+(abweichend von Art. 25a und 26 AsylG)12
 
 1 Nach der Zuweisung in das Zentrum des Bundes beginnt die Vorbereitungsphase.
 
@@ -345,7 +352,7 @@ höchstens 21 Tage.
 
 Regel Fingerabdruckbogen und Fotografien. Es kann weitere biometrische Daten
 erheben, Altersgutachten nach Artikel 17 Absatz 3bis AsylG erstellen, Beweismittel
-sowie Reise- und Identitätspapiere überprüfen und herkunfts- sowie identitätsspezifische Abklärungen treffen.12
+sowie Reise- und Identitätspapiere überprüfen und herkunfts- sowie identitätsspezifische Abklärungen treffen.13
 3 Das SEM kann die Asylsuchenden zu ihrer Identität, zum Reiseweg und summa-
 
 risch zu den Gründen befragen, warum sie ihr Land verlassen haben. Es klärt mit der
@@ -370,8 +377,8 @@ Beschleunigtes Verfahren
 dauert zwischen acht und zehn Arbeitstagen.
 2 Folgende Verfahrensschritte werden vorgenommen:
 
-11
 12
+13
 
 6
 
@@ -432,8 +439,8 @@ anlässlich der Befragung nach Artikel 16 Absatz 3 das rechtliche Gehör zur Rü
 Artikel 17 Absatz 2 Buchstaben d–h.
 3 Nichteintretensentscheide im Dublin-Verfahren sind innerhalb von höchstens drei
 
-Arbeitstagen zu eröffnen, nachdem der angefragte Dublin-Staat nach den Artikeln 22 und 25 der Verordnung (EU) Nr. 604/201313 dem Ersuchen um Überstellung
-zugestimmt hat.14
+Arbeitstagen zu eröffnen, nachdem der angefragte Dublin-Staat nach den Artikeln 22 und 25 der Verordnung (EU) Nr. 604/201314 dem Ersuchen um Überstellung
+zugestimmt hat.15
 Art. 19
 
 Verfahren ausserhalb der Testphasen
@@ -444,7 +451,7 @@ lichen Gehörs fest, dass ein erstinstanzlicher Asylentscheid nicht im beschleun
 Verfahren getroffen werden kann, so erfolgt der Wechsel in das Verfahren ausserhalb der Testphasen und die Verteilung auf die Kantone.
 2 Der Wechsel in das Verfahren ausserhalb der Testphasen erfolgt insbesondere
 
-dann, wenn weitere Abklärungen erforderlich sind oder wenn das SEM eine Gesuchsbehandlung nach Artikel 37b AsylG beschlossen hat.15
+dann, wenn weitere Abklärungen erforderlich sind oder wenn das SEM eine Gesuchsbehandlung nach Artikel 37b AsylG beschlossen hat.16
 Art. 20
 
 Vertretung der Hilfswerke während den Testphasen
@@ -453,11 +460,11 @@ Vertretung der Hilfswerke während den Testphasen
 In den Testphasen kommen die Bestimmungen über die Hilfswerksvertretung nach
 den Artikeln 29 und 30 AsylG nicht zur Anwendung.
 
-13
-
 14
 
 15
+
+16
 
 Verordnung (EU) Nr. 604/2013 des Europäischen Parlaments und des Rates vom 26. Juni
 2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der
@@ -483,12 +490,12 @@ gemäss Verteilschlüssel
 
 1 Dem Standortkanton des Zentrums des Bundes werden die Unterbringungsplätze
 
-an seinen Anteil gemäss dem Verteilschlüssel nach Artikel 21 Absatz 1 AsylV 116
+an seinen Anteil gemäss dem Verteilschlüssel nach Artikel 21 Absatz 1 AsylV 117
 angerechnet. Im Übrigen gelten die zwischen den Kantonen getroffenen Vereinbarungen über die Anrechnung der Unterbringungsplätze der Zentren des Bundes.
 2 Personen, bei denen in der Testphase der Vollzug der Wegweisung angeordnet
 
 wurde, werden dem Standortkanton des Zentrums des Bundes zugewiesen. Dem
-Standortkanton werden diese Personen an seinen Anteil gemäss dem Verteilschlüssel nach Artikel 21 Absatz 1 AsylV 1 angerechnet.17
+Standortkanton werden diese Personen an seinen Anteil gemäss dem Verteilschlüssel nach Artikel 21 Absatz 1 AsylV 1 angerechnet.18
 Art. 22
 
 Verteilung auf die Kantone
@@ -526,8 +533,8 @@ asylsuchende Person nicht ausdrücklich darauf verzichtet.
 
 miert die asylsuchende Person so rasch als möglich über ihre Chancen im Asylverfahren.
 
-16
 17
+18
 
 8
 
@@ -590,18 +597,15 @@ Entschädigung für die Beratung und Rechtsvertretung
 1 Das SEM richtet dem Leistungserbringer eine Entschädigung für die Erfüllung
 
 namentlich folgender Aufgaben aus:
-
-9
-
-142.318.1
-
-Migration
-
 a.
 
 Information und Beratung der Asylsuchenden;
+9
 
+142.318.1
 b.
+
+Migration
 
 Teilnahme der Rechtsvertretung an der Erstbefragung in der Vorbereitungsphase und an der Anhörung zu den Asylgründen;
 
@@ -694,7 +698,7 @@ Monitoring der Nothilfe im Standortkanton
 Einbezug des Standortkantons, der Konferenz der kantonalen Sozialdirektorinnen
 und Sozialdirektoren und der Konferenz der kantonalen Justiz- und Polizeidirektorinnen und -direktoren nach gemeinsam festgelegten Kriterien die Entwicklung der
 Nothilfekosten bei Personen, deren Wegweisungsentscheid im Rahmen der Testphasen ergangen ist. Das Verfahren richtet sich sinngemäss nach Artikel 30 Absätze 3–5
-der Asylverordnung 2 vom 11. August 199918 über Finanzierungsfragen (AsylV 2).
+der Asylverordnung 2 vom 11. August 199919 über Finanzierungsfragen (AsylV 2).
 2 Das EJPD passt die Höhe der Nothilfepauschale für den Standortkanton aufgrund
 
 der Ergebnisse nach Absatz 1 an.
@@ -705,7 +709,7 @@ Weitere Beiträge
 Die Ausrichtung von Pauschalbeiträgen an die Sicherheitskosten der Standortkantone von Zentren des Bundes sowie die Ausrichtung von Beiträgen für die Durchführung von Beschäftigungsprogrammen für Personen, welche sich in Zentren des
 Bundes befinden, richten sich nach Artikel 91 Absätze 2ter und 4bis AsylG.
 
-18
+19
 
 SR 142.312
 
@@ -742,7 +746,7 @@ Art. 36
 
 Zusätzliche finanzielle Hilfe
 
-1 Im Rahmen der individuellen Rückkehrhilfe gemäss Artikel 74 AsylV 219 kann das
+1 Im Rahmen der individuellen Rückkehrhilfe gemäss Artikel 74 AsylV 220 kann das
 
 SEM Personen in den Testphasen eine zusätzliche finanzielle Hilfe gewähren.
 2 Die zusätzliche finanzielle Hilfe beträgt:
@@ -775,7 +779,7 @@ Anfechtbare Zwischenverfügungen im Rahmen der Testphasen
 Beschwerde gegen die Endverfügung und nur mit der Begründung angefochten
 werden, die Zuweisung verletze den Grundsatz der Einheit der Familie.
 
-19
+20
 
 12
 
@@ -800,35 +804,36 @@ sind, ist die Beschwerde innerhalb von zehn Tagen seit der Eröffnung einzureich
 Art. 39
 
 Haftanordnung
-(abweichend von Art. 80 Abs. 1 zweiter und dritter Satz sowie Art. 80a Abs. 1 Bst. a AuG)20
+(abweichend von Art. 80 Abs. 1 zweiter und dritter Satz sowie Art. 80a Abs. 1 Bst. a AIG)21
 
 1 Für Personen, welche sich in Zentren des Bundes aufhalten, ist für die Anordnung
 
-der Vorbereitungshaft (Art. 75 AuG21) der Standortkanton zuständig.
+der Vorbereitungshaft (Art. 75 AIG22) der Standortkanton zuständig.
 2 Wurde der Wegweisungsentscheid in einem Zentrum des Bundes eröffnet und ist
 
 der Vollzug der Wegweisung absehbar, so kann der Standortkanton die betroffene
 Person zur Sicherstellung des Vollzugs in Ausschaffungshaft nehmen.
 3 Für Personen, die sich in Zentren des Bundes aufhalten, ist für die Anordnung der
 
-Haft im Dublin-Verfahren (Art. 76a AuG) der Standortkanton zuständig.22
-Art. 40
+Haft im Dublin-Verfahren (Art. 76a AIG) der Standortkanton zuständig.23
+Art. 4024
 
 Beteiligung an den Haftkosten
 
 Das SEM schliesst mit den Justiz- und Sicherheitsbehörden des Standortkantons
 eine Verwaltungsvereinbarung ab über den Vollzug der Festhaltung nach Artikel 73
-und der Haft nach den Artikeln 75–78 AuG23 für Personen, welche sich in einem
+und der Haft nach den Artikeln 75–78 AIG25 für Personen, welche sich in einem
 Zentrum des Bundes aufhalten. Die Höhe der Pauschale richtet sich nach Artikel 15
-der Verordnung vom 11. August 199924 über den Vollzug der Weg- und Ausweisung von ausländischen Personen.
-
-20
+der Verordnung vom 11. August 199926 über den Vollzug der Weg- und Ausweisung sowie der Landesverweisung von ausländischen Personen.
 
 21
-22
 
+22
 23
+
 24
+25
+26
 
 Fassung gemäss Ziff. I 5 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
 aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
@@ -837,6 +842,7 @@ SR 142.20
 Eingefügt durch Ziff. I 5 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
 aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
 1. Juli 2015 (AS 2015 1849).
+Fassung gemäss Ziff. I 7 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 SR 142.20
 SR 142.281
 
@@ -853,13 +859,13 @@ Art. 41
 ber 2015.
 2 Die Änderung vom 13. Dezember 2013 tritt am 1. Februar 2014 in Kraft und gilt
 
-bis zum 28. September 2015.25
+bis zum 28. September 2015.27
 3 Die Geltungsdauer dieser Verordnung wird bis zum 28. September 2019 verlän-
 
-gert.26
+gert.28
 
-25
-26
+27
+28
 
 14
 
