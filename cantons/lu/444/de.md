@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "444"
 title: "Reglement über die Berufsmaturität"
 lang: "de"
-version: "2016-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/444/versions/2606/show_as_json"
+version: "2017-03-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/444/versions/2978/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10089"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Berufsmaturität
 
-vom 02.07.2013 (Stand 01.01.2016)
+vom 02.07.2013 (Stand 01.03.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -125,6 +125,8 @@ beschliesst:
 <sup>3</sup> Berufsmaturitätsangebote mit der Ausrichtung Gestaltung und Kunst setzen zudem eine bestandene gestalterische Eignungsprüfung voraus. Das erste Semester nach Aufnahme in ein schulisch organisiertes Angebot gilt als Probezeit. \*
 
 <sup>4</sup> Für die Aufnahme in die Gesundheitsmittelschule ist ein Orientierungsjahr an einer Fachmittelschule oder eine gleichwertige Vorbildung zu absolvieren. Lernende von Fachmittelschulen müssen am Ende des Orientierungsjahres in der Regel promoviert sein. Über Ausnahmen entscheidet die Schulleitung. Sie kann die probeweise Aufnahme verfügen. Zusätzlich ist der Nachweis über einen Praktikumsplatz für das dritte Ausbildungsjahr erforderlich.
+
+<sup>4<sup>bis</sup></sup> Die Aufnahme in die Informatikmittelschule setzt ein bestandenes Aufnahmeverfahren sowie den Nachweis über praktische Erfahrung in einem Informatikbetrieb oder über eine gleichwertige Vorbildung voraus. Die ersten zwei Semester nach der Aufnahme gelten als Probezeit. Lernende werden definitiv aufgenommen, wenn am Ende des zweiten Semesters die Voraussetzungen von § 17a erfüllt sind. \*
 
 <sup>5</sup> Die ausserordentliche Aufnahme ist probeweise möglich. Die Schulleitung entscheidet über ausserordentliche Aufnahmen. Sie entscheidet auch über die erste Promotion nach einer probeweisen Aufnahme. Im Übrigen gelten die Voraussetzungen und das Verfahren für die ordentliche Aufnahme sinngemäss.
 
@@ -255,6 +257,7 @@ G 2013 296
 | Erlass | 02.07.2013 | 01.08.2013 | Erstfassung | G 2013 296 |
 | § 4 | 10.11.2015 | 01.01.2016 | aufgehoben | G 2015 315 |
 | § 12 Abs. 3 | 10.11.2015 | 01.01.2016 | geändert | G 2015 315 |
+| § 12 Abs. 4<sup>bis</sup> | 14.02.2017 | 01.03.2017 | eingefügt | G 2017-041 |
 | § 13a | 06.01.2015 | 01.02.2015 | eingefügt | G 2015 22 |
 | § 15 Abs. 2 | 10.11.2015 | 01.01.2016 | aufgehoben | G 2015 315 |
 | § 15 Abs. 3 | 10.11.2015 | 01.01.2016 | geändert | G 2015 315 |
@@ -271,6 +274,7 @@ G 2013 296
 | 10.11.2015 | 01.01.2016 | § 15 Abs. 2 | aufgehoben | G 2015 315 |
 | 10.11.2015 | 01.01.2016 | § 15 Abs. 3 | geändert | G 2015 315 |
 | 10.11.2015 | 01.01.2016 | § 15 Abs. 3<sup>bis</sup> | eingefügt | G 2015 315 |
+| 14.02.2017 | 01.03.2017 | § 12 Abs. 4<sup>bis</sup> | eingefügt | G 2017-041 |
 
 [^1]: SRL Nr. 430
 [^2]: SRL Nr. 430
