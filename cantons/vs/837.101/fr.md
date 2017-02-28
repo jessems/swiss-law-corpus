@@ -3,463 +3,198 @@ jurisdiction: "VS"
 number: "837.101"
 title: "Reglement über die Organisation und die Führung der öffentlichen Arbeitslosenkasse"
 lang: "fr"
-version: "2011-07-08"
-source: "https://www.lexfind.ch/tolv/97375/fr"
+version: "2017-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/837.101/versions/2301/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19138"
-format: "pdf"
+format: "lexwork"
 ---
 
 837.101
 
-Règlement
-fixant l'organisation et la gestion de la Caisse
-publique cantonale valaisanne de chômage *
-du 17.01.1996 (état 08.07.2011)
+Règlement<br>fixant l'organisation et la gestion de la Caisse publique cantonale valaisanne de chômage \*
+
+du 17.01.1996 (état 01.03.2017)
 
 Le Conseil d'Etat du canton du Valais
+
 vu les articles 77 et 79 de la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité du 25 juin 1982 (LACI);
-vu l'ordonnance fédérale sur l'assurance-chômage obligatoire et l'indemnité
-en cas d'insolvabilité du 31 août 1983 (OACI);
+
+vu l'ordonnance fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité du 31 août 1983 (OACI);
+
 vu la loi sur l'emploi et les mesures en faveur des chômeurs du 23 novembre 1995 (LEMC);
+
 sur la proposition du Département de l'économie publique,
+
 arrête:
-Art. 1
 
-Fondateur et nom de la caisse
+###### Art. 1 Fondateur, nom de la caisse et gouvernance \*
 
-Le canton du Valais, en tant que fondateur, gère sous le nom de Caisse
-publique cantonale valaisanne de chômage une caisse conformément aux
-prescriptions de la loi fédérale sur l'assurance chômage.
-1
+<sup>1</sup> Le canton du Valais, en tant que fondateur, gère sous le nom de Caisse publique cantonale valaisanne de chômage une caisse conformément aux prescriptions de la loi fédérale sur l'assurance chômage.
 
-1 Dispositions générales
-Art. 2
+<sup>2</sup> La caisse est placée sous la surveillance de l'organe de compensation de l'assurance-chômage ainsi que du Conseil d'Etat, par son Département de l'économie publique, lequel constitue pour l'exécution de cette tâche un conseil ad hoc. \*
 
-Statut
+###### Art. 1a \* Conseil
 
-La caisse est un établissement de droit public autonome rattaché au chef
-du Département de l'économie publique.
-1
+<sup>1</sup> Les membres du conseil de la Caisse cantonale de chômage sont nommés par le Département de l'économie publique pour une durée de cinq ans, renouvelable.
 
-2
+<sup>2</sup> Le conseil de la Caisse cantonale de chômage est composé d'un président, soit pour lui le Chef du Département de l'économie publique, et d'au moins deux membres désignés au sein du département en question. Le directeur de la caisse prend également part aux séances.
 
-Le siège de l'administration centrale est situé à Sion.
+<sup>3</sup> Le conseil de la Caisse cantonale de chômage se réunit en séance plénière aussi souvent que l'exige l'intérêt de la caisse, mais au moins une fois par année pour prendre connaissance des comptes annuels et du rapport d'activité.
 
-Art. 3
-1
+# 1 Dispositions générales
 
-Organisation
+###### Art. 2 Statut
 
-La caisse comprend:
+<sup>1</sup> La caisse est un établissement de droit public autonome rattaché au chef du Département de l'économie publique.
 
-a)
+<sup>2</sup> Le siège de l'administration centrale est situé à Sion.
 
-l'administration centrale;
+###### Art. 3 Organisation
 
-* Tableaux des modifications à la fin du document
+<sup>1</sup> La caisse comprend:
 
-1
+- a) l'administration centrale;
+- b) les succursales qui lui sont subordonnées.
 
-837.101
-b)
+###### Art. 4 Direction
 
-les succursales qui lui sont subordonnées.
+<sup>1</sup> Le directeur est nommé par le Conseil d'Etat; son salaire (classe de salaire) fait partie intégrante de la décision ainsi rendue. Les modalités du rapport contractuel sont régies par le droit privé au sens du code des obligations. \*
 
-Art. 4
+<sup>2</sup> Tout changement de classe salariale doit faire l’objet d’une décision de la part du Conseil d’Etat. Ce dernier délègue au Chef du Département de l’Economie le règlement de toutes autres modalités contractuelles. \*
 
-Direction
+<sup>3</sup> La désignation par le directeur de son ou ses remplaçants ainsi que des membres du groupe de direction est soumise à ratification par le chef du Département de l'économie publique. \*
 
-Le directeur est nommé par le Conseil d'Etat; son salaire (classe de salaire) fait partie intégrante de la décision ainsi rendue. Les modalités du
-rapport contractuel sont régies par le droit privé au sens du code des obligations. *
-1
+###### Art. 5 Personnel
 
-Tout changement de classe salariale doit faire l’objet d’une décision de la
-part du Conseil d’Etat. Ce dernier délègue au Chef du Département de
-l’Economie le règlement de toutes autres modalités contractuelles. *
-2
+<sup>1</sup> Le directeur engage le personnel de la caisse sur la base d'un contrat de droit privé au sens du code des obligations.
 
-La désignation par le directeur de son ou ses remplaçants ainsi que des
-membres du groupe de direction est soumise à ratification par le chef du
-Département de l'économie publique. *
-3
+<sup>2</sup> L'ordonnance fédérale concernant l'indemnisation des frais d'administration des caisses de chômage est applicable.
 
-Art. 5
+<sup>3</sup> L'effectif du personnel n'est pas inclus dans l'organigramme de l'Etat.
 
-Personnel
+###### Art. 6 Droit de signature
 
-Le directeur engage le personnel de la caisse sur la base d'un contrat de
-droit privé au sens du code des obligations.
-1
+<sup>1</sup> La caisse est engagée par la signature du directeur, ou, en son absence, de son ou ses remplaçants. \*
 
-L'ordonnance fédérale concernant l'indemnisation des frais d'administration des caisses de chômage est applicable.
-2
+<sup>2</sup> Le directeur peut conférer par délégation de compétence le droit de signature aux collaborateurs qu'il désigne.
 
-3
+###### Art. 7 Droit de signature en matière financière
 
-L'effectif du personnel n'est pas inclus dans l'organigramme de l'Etat.
+<sup>1</sup> La caisse est engagée jusqu'à concurrence de 3'000 francs par la signature individuelle du directeur ou des collaborateurs qu'il désigne.
 
-Art. 6
+<sup>2</sup> Pour le surplus, la caisse est engagée par la signature collective à deux du directeur ou des collaborateurs qu'il désigne.
 
-Droit de signature
+<sup>3</sup> Le directeur peut conférer le droit de signature collective à deux dans les succursales aux collaborateurs qu'il désigne pour la gestion des comptes relatifs aux avances de paiement des prestations de chômage.
 
-La caisse est engagée par la signature du directeur, ou, en son absence,
-de son ou ses remplaçants. *
-1
+###### Art. 8 Tâches
 
-Le directeur peut conférer par délégation de compétence le droit de signature aux collaborateurs qu'il désigne.
-2
+<sup>1</sup> Le directeur représente la caisse envers les tiers et ordonne toutes les mesures qu'exige l'accomplissement des tâches de cette dernière. En son absence, ces compétences sont dévolues à son ou ses remplaçants. \*
 
-Art. 7
+<sup>2</sup> Il défend les intérêts du fondateur.
 
-Droit de signature en matière financière
+<sup>3</sup> Il fixe sous forme de règlements internes l’organisation, le statut du personnel ainsi que l’échelle des traitements en fonction de l’évolution de la caisse et soumet ces derniers ou toutes modifications à approbation du Conseil d’Etat. \*
 
-La caisse est engagée jusqu'à concurrence de 3'000 francs par la signature individuelle du directeur ou des collaborateurs qu'il désigne.
-1
+<sup>4</sup> L'administration centrale et les succursales assument les tâches qui leur sont dévolues en application de: \*
 
-Pour le surplus, la caisse est engagée par la signature collective à deux
-du directeur ou des collaborateurs qu'il désigne.
-2
+- a) la loi fédérale sur l'assurance-chômage;
+- b) la loi sur l'emploi et les mesures en faveur des chômeurs.
 
-Le directeur peut conférer le droit de signature collective à deux dans les
-succursales aux collaborateurs qu'il désigne pour la gestion des comptes
-relatifs aux avances de paiement des prestations de chômage.
-3
+# 2 Droit fédéral
 
-2
+###### Art. 9 Droit fédéral
 
-837.101
-Art. 8
+<sup>1</sup> La caisse accomplit les tâches qui lui incombent en vertu de la loi fédérale sur l'assurance-chômage en respectant les instructions et directives qui lui sont adressées par le Secrétariat d’Etat à l’économie (SECO) en qualité d'autorité de surveillance. \*
 
-Tâches
+###### Art. 10 Contrôle
 
-Le directeur représente la caisse envers les tiers et ordonne toutes les
-mesures qu'exige l'accomplissement des tâches de cette dernière. En son
-absence, ces compétences sont dévolues à son ou ses remplaçants. *
-1
+<sup>1</sup> Le contrôle de la gestion, la révision des paiements et la surveillance sont effectués conformément aux dispositions contenues aux articles 83 alinéa 1 lettres c et d, 110 et 111 LACI.
 
-2
+<sup>2</sup> La caisse remet au Conseil d'Etat une copie du rapport de gestion établi à l'intention de l'organe de compensation.
 
-Il défend les intérêts du fondateur.
+<sup>3</sup> Elle remet au Conseil d'Etat pour information une copie du rapport sur la révision des comptes annuels établit par le réviseur mandaté par le SECO. \*
 
-Il fixe sous forme de règlements internes l’organisation, le statut du personnel ainsi que l’échelle des traitements en fonction de l’évolution de la
-caisse et soumet ces derniers ou toutes modifications à approbation du
-Conseil d’Etat. *
-3
+# 3 Droit cantonal
 
-L'administration centrale et les succursales assument les tâches qui leur
-sont dévolues en application de: *
-4
+###### Art. 11 Droit cantonal
 
-a)
-b)
+<sup>1</sup> La caisse gère le Fonds Cantonal de l’Emploi (FCE) en regard des diverses catégories de financement. \*
 
-la loi fédérale sur l'assurance-chômage;
-la loi sur l'emploi et les mesures en faveur des chômeurs.
+<sup>2</sup> Elle effectue le paiement des mesures complémentaires cantonales de réinsertion professionnelle.
 
-2 Droit fédéral
-Art. 9
+<sup>3</sup> Elle verse aux bénéficiaires désignés les participations sur la base des décisions qui lui sont notifiées par le Conseil d'Etat ou l'autorité compétente.
 
-Droit fédéral
+<sup>4</sup> Elle remet trimestriellement un état financier intermédiaire des comptes du Fonds à l'autorité selon les articles 40 et 41 du règlement sur l'emploi et les mesures en faveur des chômeurs (REMC). \*
 
-La caisse accomplit les tâches qui lui incombent en vertu de la loi fédérale
-sur l'assurance-chômage en respectant les instructions et directives qui lui
-sont adressées par le Secrétariat d’Etat à l’économie (SECO) en qualité
-d'autorité de surveillance. *
-1
+###### Art. 12 Contrôle
 
-Art. 10
+<sup>1</sup> La caisse remet à la fin de chaque année comptable les comptes du Fonds à l'inspectorat cantonal des finances en qualité d'organe de contrôle.
 
-Contrôle
+###### Art. 13 Frais de gestion et d'administration du Fonds
 
-Le contrôle de la gestion, la révision des paiements et la surveillance sont
-effectués conformément aux dispositions contenues aux articles 83 alinéa 1
-lettres c et d, 110 et 111 LACI.
-1
+<sup>1</sup> La caisse établit lors du bouclement annuel, à l'intention du Conseil d'Etat, le décompte des frais de gestion et d'administration qu'elle soumet préalablement pour approbation au Secrétariat d’Etat à l’économie (SECO) en qualité d'autorité de surveillance de la caisse. \*
 
-La caisse remet au Conseil d'Etat une copie du rapport de gestion établi à
-l'intention de l'organe de compensation.
-2
+# 4 Dispositions finales
 
-Elle remet au Conseil d'Etat pour information une copie du rapport sur la
-révision des comptes annuels établit par le réviseur mandaté par le
-SECO. *
-3
+###### Art. 14 Responsabilité
 
-3
+<sup>1</sup> La responsabilité du canton en tant que fondateur de la caisse est régie par l'article 82 LACI.
 
-837.101
-3 Droit cantonal
-Art. 11
+###### Art. 15 Autonomie
 
-Droit cantonal
+<sup>1</sup> Demeurent réservées les dispositions de la loi sur la gestion et le contrôle administratifs et financiers du canton du 24 juin 1980.
 
-La caisse gère le Fonds Cantonal de l’Emploi (FCE) en regard des diverses catégories de financement. *
-1
+<sup>2</sup> La caisse est autonome et n'est de ce fait pas soumise à d'autres dispositions cantonales.
 
-Elle effectue le paiement des mesures complémentaires cantonales de réinsertion professionnelle.
-2
+###### Art. 16 Abrogation
 
-Elle verse aux bénéficiaires désignés les participations sur la base des décisions qui lui sont notifiées par le Conseil d'Etat ou l'autorité compétente.
-3
+<sup>1</sup> Le présent règlement abroge le règlement fixant l'organisation de la Caisse publique cantonale valaisanne de chômage du 21 février 1990, dans sa teneur avec les modifications du 2 décembre 1992.
 
-Elle remet trimestriellement un état financier intermédiaire des comptes
-du Fonds à l'autorité selon les articles 40 et 41 du règlement sur l'emploi et
-les mesures en faveur des chômeurs (REMC). *
-4
+###### Art. 17 Entrée en vigueur
 
-Art. 12
+<sup>1</sup> Le présent règlement est soumis à l'approbation de l'Office fédéral de l'industrie, des arts et métiers et du travail (OFIAMT), et entre en vigueur dès sa publication au Bulletin officiel du canton du Valais.
 
-Contrôle
+RCV RO/AGS 1996 f 402 | d 406
 
-La caisse remet à la fin de chaque année comptable les comptes du
-Fonds à l'inspectorat cantonal des finances en qualité d'organe de contrôle.
-1
+# Tableau des modifications par date de décision
 
-Art. 13
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 17.01.1996 | 03.05.1996 | Acte législatif | première version | RO/AGS 1996 f 402 \| d 406 |
+| 18.05.2011 | 08.07.2011 | Titre de l'acte législatif | modifié | BO/Abl. 27/2011 |
+| 18.05.2011 | 08.07.2011 | Art. 4 al. 1 | modifié | BO/Abl. 27/2011 |
+| 18.05.2011 | 08.07.2011 | Art. 4 al. 2 | modifié | BO/Abl. 27/2011 |
+| 18.05.2011 | 08.07.2011 | Art. 4 al. 3 | introduit | BO/Abl. 27/2011 |
+| 18.05.2011 | 08.07.2011 | Art. 6 al. 1 | modifié | BO/Abl. 27/2011 |
+| 18.05.2011 | 08.07.2011 | Art. 8 al. 1 | modifié | BO/Abl. 27/2011 |
+| 18.05.2011 | 08.07.2011 | Art. 8 al. 3 | modifié | BO/Abl. 27/2011 |
+| 18.05.2011 | 08.07.2011 | Art. 8 al. 4 | introduit | BO/Abl. 27/2011 |
+| 18.05.2011 | 08.07.2011 | Art. 9 al. 1 | modifié | BO/Abl. 27/2011 |
+| 18.05.2011 | 08.07.2011 | Art. 10 al. 3 | introduit | BO/Abl. 27/2011 |
+| 18.05.2011 | 08.07.2011 | Art. 11 al. 1 | modifié | BO/Abl. 27/2011 |
+| 18.05.2011 | 08.07.2011 | Art. 11 al. 4 | modifié | BO/Abl. 27/2011 |
+| 18.05.2011 | 08.07.2011 | Art. 13 al. 1 | modifié | BO/Abl. 27/2011 |
+| 22.02.2017 | 01.03.2017 | Art. 1 | titre modifié | BO/Abl. 9/2017 |
+| 22.02.2017 | 01.03.2017 | Art. 1 al. 2 | introduit | BO/Abl. 9/2017 |
+| 22.02.2017 | 01.03.2017 | Art. 1a | introduit | BO/Abl. 9/2017 |
 
-Frais de gestion et d'administration du Fonds
+# Tableau des modifications par disposition
 
-La caisse établit lors du bouclement annuel, à l'intention du Conseil d'Etat,
-le décompte des frais de gestion et d'administration qu'elle soumet préalablement pour approbation au Secrétariat d’Etat à l’économie (SECO) en
-qualité d'autorité de surveillance de la caisse. *
-1
-
-4 Dispositions finales
-Art. 14
-
-Responsabilité
-
-La responsabilité du canton en tant que fondateur de la caisse est régie
-par l'article 82 LACI.
-1
-
-Art. 15
-
-Autonomie
-
-Demeurent réservées les dispositions de la loi sur la gestion et le contrôle
-administratifs et financiers du canton du 24 juin 1980.
-1
-
-La caisse est autonome et n'est de ce fait pas soumise à d'autres dispositions cantonales.
-2
-
-4
-
-837.101
-Art. 16
-
-Abrogation
-
-Le présent règlement abroge le règlement fixant l'organisation de la
-Caisse publique cantonale valaisanne de chômage du 21 février 1990,
-dans sa teneur avec les modifications du 2 décembre 1992.
-1
-
-Art. 17
-
-Entrée en vigueur
-
-Le présent règlement est soumis à l'approbation de l'Office fédéral de l'industrie, des arts et métiers et du travail (OFIAMT), et entre en vigueur dès
-sa publication au Bulletin officiel du canton du Valais.
-1
-
-5
-
-837.101
-
-Tableau des modifications par date de décision
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-17.01.1996
-
-Entrée en
-vigueur
-03.05.1996
-
-Acte législatif
-
-18.05.2011
-
-08.07.2011
-
-RO/AGS 1996 f 402 | d
-406
-BO/Abl. 27/2011
-
-18.05.2011
-18.05.2011
-18.05.2011
-18.05.2011
-18.05.2011
-18.05.2011
-18.05.2011
-18.05.2011
-18.05.2011
-18.05.2011
-18.05.2011
-18.05.2011
-
-08.07.2011
-08.07.2011
-08.07.2011
-08.07.2011
-08.07.2011
-08.07.2011
-08.07.2011
-08.07.2011
-08.07.2011
-08.07.2011
-08.07.2011
-08.07.2011
-
-Titre de l'acte
-législatif
-Art. 4 al. 1
-Art. 4 al. 2
-Art. 4 al. 3
-Art. 6 al. 1
-Art. 8 al. 1
-Art. 8 al. 3
-Art. 8 al. 4
-Art. 9 al. 1
-Art. 10 al. 3
-Art. 11 al. 1
-Art. 11 al. 4
-Art. 13 al. 1
-
-première
-version
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-
-BO/Abl. 27/2011
-BO/Abl. 27/2011
-BO/Abl. 27/2011
-BO/Abl. 27/2011
-BO/Abl. 27/2011
-BO/Abl. 27/2011
-BO/Abl. 27/2011
-BO/Abl. 27/2011
-BO/Abl. 27/2011
-BO/Abl. 27/2011
-BO/Abl. 27/2011
-BO/Abl. 27/2011
-
-6
-
-837.101
-
-Tableau des modifications par disposition
-Elément
-
-Décision
-
-Acte législatif
-
-17.01.1996
-
-Entrée en
-vigueur
-03.05.1996
-
-Modification
-
-Source publication
-
-08.07.2011
-
-première
-version
-modifié
-
-RO/AGS 1996 f 402 | d
-406
-BO/Abl. 27/2011
-
-Titre de l'acte
-législatif
-Art. 4 al. 1
-Art. 4 al. 2
-Art. 4 al. 3
-Art. 6 al. 1
-Art. 8 al. 1
-Art. 8 al. 3
-Art. 8 al. 4
-Art. 9 al. 1
-Art. 10 al. 3
-Art. 11 al. 1
-Art. 11 al. 4
-Art. 13 al. 1
-
-18.05.2011
-18.05.2011
-18.05.2011
-18.05.2011
-18.05.2011
-18.05.2011
-18.05.2011
-18.05.2011
-18.05.2011
-18.05.2011
-18.05.2011
-18.05.2011
-18.05.2011
-
-08.07.2011
-08.07.2011
-08.07.2011
-08.07.2011
-08.07.2011
-08.07.2011
-08.07.2011
-08.07.2011
-08.07.2011
-08.07.2011
-08.07.2011
-08.07.2011
-
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-
-BO/Abl. 27/2011
-BO/Abl. 27/2011
-BO/Abl. 27/2011
-BO/Abl. 27/2011
-BO/Abl. 27/2011
-BO/Abl. 27/2011
-BO/Abl. 27/2011
-BO/Abl. 27/2011
-BO/Abl. 27/2011
-BO/Abl. 27/2011
-BO/Abl. 27/2011
-BO/Abl. 27/2011
-
-7
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 17.01.1996 | 03.05.1996 | première version | RO/AGS 1996 f 402 \| d 406 |
+| Titre de l'acte législatif | 18.05.2011 | 08.07.2011 | modifié | BO/Abl. 27/2011 |
+| Art. 1 | 22.02.2017 | 01.03.2017 | titre modifié | BO/Abl. 9/2017 |
+| Art. 1 al. 2 | 22.02.2017 | 01.03.2017 | introduit | BO/Abl. 9/2017 |
+| Art. 1a | 22.02.2017 | 01.03.2017 | introduit | BO/Abl. 9/2017 |
+| Art. 4 al. 1 | 18.05.2011 | 08.07.2011 | modifié | BO/Abl. 27/2011 |
+| Art. 4 al. 2 | 18.05.2011 | 08.07.2011 | modifié | BO/Abl. 27/2011 |
+| Art. 4 al. 3 | 18.05.2011 | 08.07.2011 | introduit | BO/Abl. 27/2011 |
+| Art. 6 al. 1 | 18.05.2011 | 08.07.2011 | modifié | BO/Abl. 27/2011 |
+| Art. 8 al. 1 | 18.05.2011 | 08.07.2011 | modifié | BO/Abl. 27/2011 |
+| Art. 8 al. 3 | 18.05.2011 | 08.07.2011 | modifié | BO/Abl. 27/2011 |
+| Art. 8 al. 4 | 18.05.2011 | 08.07.2011 | introduit | BO/Abl. 27/2011 |
+| Art. 9 al. 1 | 18.05.2011 | 08.07.2011 | modifié | BO/Abl. 27/2011 |
+| Art. 10 al. 3 | 18.05.2011 | 08.07.2011 | introduit | BO/Abl. 27/2011 |
+| Art. 11 al. 1 | 18.05.2011 | 08.07.2011 | modifié | BO/Abl. 27/2011 |
+| Art. 11 al. 4 | 18.05.2011 | 08.07.2011 | modifié | BO/Abl. 27/2011 |
+| Art. 13 al. 1 | 18.05.2011 | 08.07.2011 | modifié | BO/Abl. 27/2011 |
