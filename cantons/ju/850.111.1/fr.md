@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "850.111.1"
 title: "Arrêté fixant les normes applicables en matière d'aide sociale"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/49274/fr"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/49275/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9297"
 format: "pdf"
 ---
@@ -25,8 +25,8 @@ SECTION 1 : Principes généraux
 Principes
 
 Article premier 1 Les présentes normes ont valeur de référence pour l'octroi
-de prestations d’aide sociale et pour l’admission des dépenses à la répartition
-des charges entre l’Etat et les communes.
+de prestations d’aide sociale et pour l’admission des dépenses à la
+répartition des charges entre l’Etat et les communes.
 2 Elles portent sur :
 
 a) la couverture des besoins de base, comprenant le forfait pour l’entretien,
@@ -47,9 +47,10 @@ Forfait pour
 l'entretien
 a) Principe
 
-Art. 3 1 Toute personne qui vit à domicile et ne peut subvenir, par ses propres
-moyens, d'une manière suffisante à son entretien ou à celui des personnes
-dont elle a la charge a droit à un montant forfaitaire pour son entretien.
+Art. 3 1 Toute personne qui vit à domicile et ne peut subvenir, par ses
+propres moyens, d'une manière suffisante à son entretien ou à celui des
+personnes dont elle a la charge a droit à un montant forfaitaire pour son
+entretien.
 
 1
 
@@ -61,9 +62,13 @@ b) Montants
 
 Art. 4 1 Le forfait mensuel pour l'entretien est déterminé en fonction du
 nombre de personnes faisant ménage commun.
-2 Les montants forfaitaires4) sont les suivants :
+2 Les montants forfaitaires4)10) sont les suivants :
 
 Nombre de personnes dans le ménage
+
+Forfait mensuel
+Francs
+
 1 personne
 
 986.-
@@ -84,57 +89,49 @@ Nombre de personnes dans le ménage
 
 2'386.-
 
-6 personnes
-
-2'662.-
-
-7 personnes
-
-2'938.-
-
 par personne supplémentaire
+
+200.-
+
+3 Pour les jeunes adultes qui ne participent pas à une formation initiale, qui
+
+ne sont pas au bénéfice d'une rente entière de l'assurance-invalidité, qui
+n'exercent pas une activité lucrative adéquate et qui n'ont pas d'enfants à
+charge, le forfait mensuel pour l'entretien est réduit de 20 %.11)
 c) Réduction et
 suppression des
 prestations
 
-Forfait mensuel
-Francs
-
-276.-
-
 Art. 5 1 Lorsque le comportement du bénéficiaire justifie une réduction des
-prestations, le forfait pour l'entretien peut être réduit de 15 % au maximum.
-2 La suppression des prestations destinées à
+prestations, le forfait pour l'entretien peut être réduit de 30 % au maximum.10)
+2 La suppression des prestations destinées à la couverture des besoins de
 
-la couverture des besoins de
 base (santé, logement, entretien) est exceptionnellement possible, si le
 bénéficiaire refuse de manière expresse et répétée de prendre un emploi
 raisonnablement acceptable qui lui est offert ou de faire valoir un droit à un
 revenu de substitution.
 d) Personnes
 séjournant dans
-un
-établissement
+un établissement
 
-Art. 6 1 Les personnes séjournant dans un établissement reçoivent, en sus du
-prix de pension, un montant forfaitaire destiné à couvrir leurs dépenses
+Art. 6 1 Les personnes séjournant dans un établissement reçoivent, en sus
+du prix de pension, un montant forfaitaire destiné à couvrir leurs dépenses
 personnelles non comprises dans le prix de pension tels que les vêtements,
 les chaussures, le coiffeur, l'argent de poche, etc., en lieu et place du forfait
-pour l'entretien. Ce montant est de 255 francs.
+pour l'entretien. Ce montant est de 240 francs.10)
 2
 
-Pour les requérants incarcérés dans une prison jurassienne, le montant
-forfaitaire est de 150 francs.
+Les personnes incarcérées dans une prison suisse bénéficient d'un
+montant forfaitaire de 150 francs.10)
 
 2
 
 850.111.1
 
-3
+3 En cas d'activité professionnelle ou occupationnelle, d'éventuels frais de
 
-En cas d'activité professionnelle ou occupationnelle, d'éventuels frais de
-déplacements et de repas à l'extérieur peuvent aussi être pris en considération
-selon les dispositions y relatives ci-après.
+déplacements et de repas à l'extérieur peuvent aussi être pris en
+considération selon les dispositions y relatives ci-après.
 Frais de
 logement
 
@@ -154,10 +151,10 @@ base
 Art. 87) 1 Pour l’assurance obligatoire des soins, les bénéficiaires de l’aide
 sociale ont droit à la réduction des primes conformément à l'ordonnance
 concernant la réduction des primes dans l’assurance-maladie2).
-2 La différence entre le montant touché conformément à l'alinéa précédent et la
+2 La différence entre le montant touché conformément à l'alinéa précédent et
 
-prime effectivement due est prise en charge par l'aide sociale jusqu'à ce que le
-contrat d'assurance puisse être résilié.
+la prime effectivement due est prise en charge par l'aide sociale jusqu'à ce
+que le contrat d'assurance puisse être résilié.
 b) Participations
 et franchise
 
@@ -174,8 +171,8 @@ complémentaires peuvent être prises en charge par l’aide sociale.
 2. Frais pour
 soins dentaires
 
-Art. 118) 1 Les frais de traitement dentaire sont remboursés dans la mesure où
-il s'agit d'un traitement simple, économique et adéquat.
+Art. 118) 1 Les frais de traitement dentaire sont remboursés dans la mesure
+où il s'agit d'un traitement simple, économique et adéquat.
 2 Les
 
 frais pour les soins dentaires sont pris en charge par l'aide sociale
@@ -187,9 +184,9 @@ positions tarifaires indiquées dans cette annexe.
 
 être accompagnée du formulaire pour médecine dentaire sociale, sur lequel
 figure le résultat de l'examen de l'état dentaire préexistant. Sauf traitement
-urgent, la demande et le formulaire sont transmis préalablement aux Services
-sociaux régionaux. L'autorité d'aide sociale peut consulter le médecin-dentiste
-conseil.
+urgent, la demande et le formulaire sont transmis préalablement aux
+Services sociaux régionaux. L'autorité d'aide sociale peut consulter le
+médecin-dentiste conseil.
 3
 
 850.111.1
@@ -199,17 +196,19 @@ Malgré un pronostic dentaire défavorable, l'autorité d'aide sociale peut
 accorder la prise en charge pour un assainissement ou une réhabilitation
 prothétique si des considérations liées à la réinsertion sociale ou
 professionnelle le justifient.
-5 Pour tout traitement ultérieur non urgent, si le coût (frais de laboratoire inclus)
+5
 
-risque, selon toute vraisemblance, de dépasser 1 000 francs, un devis doit être
-adressé pour approbation au médecin-dentiste conseil avant le début du
-traitement en vue de son remboursement.
+Pour tout traitement ultérieur non urgent, si le coût (frais de laboratoire
+inclus) risque, selon toute vraisemblance, de dépasser 1 000 francs, un devis
+doit être adressé pour approbation au médecin-dentiste conseil avant le
+début du traitement en vue de son remboursement.
 SECTION 3 : Prestations circonstancielles et suppléments d'intégration
 Prestations
 circonstancielles
 
 Art. 12 Les prestations circonstancielles sont versées en raison de besoins
-particuliers en rapport avec la situation économique et familiale du bénéficiaire.
+particuliers en rapport avec la situation économique et familiale du
+bénéficiaire.
 
 1. Montant pour
 les repas à
@@ -235,15 +234,13 @@ considération sont ceux des transports publics.
 b) extraordinaires
 
 Art. 15 1 Dans des situations particulières telles qu'en cas d'absence de
-transports publics ou d'horaire de travail inconciliable avec les horaires de ces
-derniers, d'impossibilité d'utiliser un vélo ou de nécessité de disposer de son
-véhicule privé dans le cadre de son activité professionnelle, l'usage d'un
+transports publics ou d'horaire de travail inconciliable avec les horaires de
+ces derniers, d'impossibilité d'utiliser un vélo ou de nécessité de disposer de
+son véhicule privé dans le cadre de son activité professionnelle, l'usage d'un
 véhicule à moteur personnel peut entrer en considération en tant que frais
 d'obtention du revenu, pour autant que cette dépense se situe dans une
 proportion raisonnable avec le revenu qu'elle permet d'obtenir.
-2 Les montants pris en compte correspondent aux frais
-
-kilométriques admis
+2 Les montants pris en compte correspondent aux frais kilométriques admis
 
 par les autorités fiscales, à savoir :
  utilisation d'un vélomoteur : 20 centimes par kilomètre parcouru, mais au
@@ -261,16 +258,16 @@ maximum 50 francs par mois;
 60 centimes par kilomètre;
 55 centimes par kilomètre.
 
-3 En cas de circonstances exceptionnelles dûment justifiées, il peut être pris en
+3 En cas de circonstances exceptionnelles dûment justifiées, il peut être pris
 
-compte les frais effectifs plus élevés, pour autant qu'ils demeurent dans une
-proportion raisonnable avec le revenu obtenu.
+en compte les frais effectifs plus élevés, pour autant qu'ils demeurent dans
+une proportion raisonnable avec le revenu obtenu.
 3. Départ de la
 commune
 
 Art. 16 1 Lorsqu’un bénéficiaire quitte la commune, voire le Canton, la
-collectivité tenue au versement de l’aide sociale jusque-là doit couvrir les frais
-suivants :
+collectivité tenue au versement de l’aide sociale jusque-là doit couvrir les
+frais suivants :
 a) l'entretien pour le mois suivant le départ conformément au montant versé
 jusque-là, sous déduction des frais de l'ancien logement;
 b) les frais de déménagement;
@@ -290,20 +287,19 @@ civile
 Art. 17 1 Les primes usuelles de l'assurance mobilière et de l'assurance
 responsabilité civile du bénéficiaire et des personnes dont il a la charge sont
 prises en considération.
-2 Elles
+2 Elles sont portées en compte comme supplément au budget mensuel les
 
-sont portées en compte comme supplément au budget mensuel les
 mois au cours desquels échoit la prime.
 5. Frais
 spécifiques liés
 à l'exercice d'un
 droit de visite
 
-Art. 18 1 Lorsque le bénéficiaire exerce un droit de visite qui lui a été reconnu,
-les frais de repas des enfants accueillis peuvent être admis au titre des
-prestations circonstancielles, à concurrence des montants pris en
-considération pour le calcul des cotisations à l'AVS sur les éléments de salaire
-en nature, à savoir :
+Art. 18 1 Lorsque le bénéficiaire exerce un droit de visite qui lui a été
+reconnu, les frais de repas des enfants accueillis peuvent être admis au titre
+des prestations circonstancielles, à concurrence des montants pris en
+considération pour le calcul des cotisations à l'AVS sur les éléments de
+salaire en nature, à savoir :
  4 francs par petit déjeuner et par personne;
  9 francs par dîner et par personne;
  7 francs par souper et par personne.
@@ -348,33 +344,18 @@ pour les
 personnes sans
 activité lucrative
 
-Art. 22 1 Un supplément d'intégration est accordé aux personnes sans activité
-lucrative, ayant 16 ans révolus, qui font des efforts particuliers d'intégration
-sociale et/ou professionnelle (contrats d'insertion, programmes d'emploi
-temporaire, programmes d'occupation cantonaux, apprentissages, stages de
-formation et études).
-2 Le supplément d'intégration s'élève à 250 francs par personne et par mois,
+Art. 22 1 Un supplément d'intégration est accordé aux personnes sans
+activité lucrative, ayant 16 ans révolus, qui font des efforts particuliers
+d'intégration sociale et/ou professionnelle (contrats d'insertion, programmes
+d'emploi temporaire, programmes d'occupation cantonaux, apprentissages,
+stages de formation et études).
+2 Le supplément d'intégration s'élève à 200 francs par personne et par mois.
 
-indépendamment du taux d'occupation. Il est porté à 300 francs par mois pour
-des parents qui vivent avec des enfants dont ils ont la charge.
-3 Les personnes seules qui ont un ou plusieurs enfants à charge de moins de
+Il est porté à 250 francs par mois pour des parents qui vivent avec des
+enfants dont ils ont la charge.10)
+3 …12)
 
-quatre ans et ne peuvent de ce fait exercer une activité lucrative ou une
-activité d'intégration, ont droit à un supplément d'intégration de 300 francs par
-mois.
-Supplément
-minimal
-d'intégration
-
-Art. 23 Les bénéficiaires de prestations d'aide sociale, âgés de seize ans
-révolus, qui n'exercent aucune activité lucrative et ne sont pas en mesure ou
-en condition de fournir une prestation d'intégration, ont droit au supplément
-minimal d'intégration de 100 francs par mois.
-
-6
-
-850.111.1
-
+Art. 2312)
 Plafond
 maximum du
 cumul des
@@ -383,30 +364,35 @@ d'intégration
 et/ou des
 franchises
 
-Art. 24 1 Plusieurs personnes vivant dans le même ménage peuvent obtenir
-un supplément d'intégration. Le plafond maximum en cas de cumul de
-suppléments d'intégration est fixé à 850 francs par mois et par ménage.
+Art. 2410) 1 Plusieurs personnes vivant dans le même ménage peuvent
+obtenir un supplément d'intégration. Le plafond maximum en cas de cumul
+de suppléments d'intégration est fixé à 700 francs par mois et par ménage.
 2 En
 
 cas de cumul de suppléments d'intégration et de franchises sur les
-revenus provenant d'activités lucratives, le plafond maximum s'élève à 1 200
+revenus provenant d'activités lucratives, le plafond maximum s'élève à 1 050
 francs par mois et par ménage.
-SECTION 4 : Mesures favorisant l'autonomie et l'intégration sociales et
-professionnelles
+6
 
+850.111.1
+
+SECTION 4 : Mesures favorisant l'autonomie et l'intégration sociales
+et professionnelles
 Montant
 d'incitation
 
-Art. 25 1 La personne qui participe à une mesure d'insertion touche, en sus du
-montant maximum de l'aide matérielle auquel elle a droit, le supplément
+Art. 25 1 La personne qui participe à une mesure d'insertion touche, en sus
+du montant maximum de l'aide matérielle auquel elle a droit, le supplément
 d'intégration prévu à l'article 22, alinéa 2.
-2 Lorsque le bénéficiaire cesse son activité en raison de maladie ou d'accident
+2
 
-ou d'autres causes indépendantes de sa volonté, le montant incitatif est
-supprimé après 15 jours consécutifs d'inactivité.
-3 Lorsque le bénéficiaire cesse volontairement son activité, le montant incitatif
+Lorsque le bénéficiaire cesse son activité en raison de maladie ou
+d'accident ou d'autres causes indépendantes de sa volonté, le montant
+incitatif est supprimé après 15 jours consécutifs d'inactivité.
+3
 
-est suspendu ou supprimé avec effet immédiat.
+Lorsque le bénéficiaire cesse volontairement son activité, le montant
+incitatif est suspendu ou supprimé avec effet immédiat.
 4
 
 Lorsque le montant forfaitaire incitatif est indûment perçu, il est sujet à
@@ -417,38 +403,40 @@ d'insertion Loi
 sur l'action
 sociale
 
-Art. 26 Le Service de l'action sociale garantit la prise en charge des frais liés
-à l'organisation de la mesure d'insertion.
+Art. 26 Le Service de l'action sociale garantit la prise en charge des frais
+liés à l'organisation de la mesure d'insertion.
 
 SECTION 5 : Revenus et fortune du bénéficiaire
 Principe
 
-Art. 27 Les parents et les enfants mineurs vivant en communauté domestique
-forment une unité d'assistance dont l'ensemble des revenus et la fortune sont
-pris en considération dans le calcul du budget de l'aide matérielle.
+Art. 27 Les parents et les enfants mineurs vivant en communauté
+domestique forment une unité d'assistance dont l'ensemble des revenus et la
+fortune sont pris en considération dans le calcul du budget de l'aide
+matérielle.
 
 Franchises sur
 les revenus
 provenant d'une
 activité lucrative
 
-Art. 28 1 Une franchise de 400 francs sur les revenus provenant d'une activité
-lucrative est accordée aux bénéficiaires de plus de seize ans exerçant un
-travail dans le marché ordinaire (primaire). Cette franchise est octroyée
-indépendamment du taux d'activité.
+Art. 28 1 Une franchise de 400 francs sur les revenus provenant d'une
+activité lucrative est accordée aux bénéficiaires de plus de seize ans
+exerçant un travail dans le marché ordinaire (primaire). Cette franchise est
+octroyée indépendamment du taux d'activité.
+2 Pour les apprentis, la franchise sur les revenus est fixée à 150 francs.
+3 Le plafond maximum en cas de cumul des franchises sur le revenu s'élève
+
+à 850 francs par mois et par ménage.
 
 7
 
 850.111.1
-2 Pour les apprentis, la franchise sur les revenus est fixée à 150 francs.
-3 Le plafond maximum en cas de cumul des franchises sur le revenu s'élève à
 
-850 francs par mois et par ménage.
 4
 
 En cas de cumul de franchises sur les revenus provenant d'activités
-lucratives et de suppléments d'intégration, le plafond maximum est celui fixé à
-l'article 24, alinéa 2.
+lucratives et de suppléments d'intégration, le plafond maximum est celui fixé
+à l'article 24, alinéa 2.
 Revenus des
 mineurs
 
@@ -456,58 +444,59 @@ Art. 29 1 Si l'unité d'assistance comprend un ou plusieurs mineurs, les
 revenus réalisés par eux ne sont pris en considération qu'à concurrence des
 frais qu'ils occasionnent personnellement et inscrits au budget de l'aide
 matérielle de l'unité.
-2 Les prestations périodiques destinées à l'entretien des enfants, telles que les
+2 Les prestations périodiques destinées à l'entretien des enfants, telles que
 
-contributions d'entretien, les allocations familiales et les rentes des assurances
-sociales doivent être utilisées pour l'entretien des enfants, de même que, dans
-les limites de l'article 320, alinéa 1, du Code civil suisse 3), les versements en
-capital, dommages-intérêts et autres prestations semblables appartenant aux
-enfants.
+les contributions d'entretien, les allocations familiales et les rentes des
+assurances sociales doivent être utilisées pour l'entretien des enfants, de
+même que, dans les limites de l'article 320, alinéa 1, du Code civil suisse 3),
+les versements en capital, dommages-intérêts et autres prestations
+semblables appartenant aux enfants.
 3 Si les apports périodiques des enfants sont supérieurs à leurs parts de frais
 
 inscrites au budget de l'unité d'assistance, l'excédent fait partie de la fortune
 des enfants.
 Fortune
 
-Art. 30 1 Sauf motifs dûment justifiés, l'aide matérielle n'est accordée qu'après
-que le bénéficiaire a épuisé sa fortune.
-2
+Art. 30 1 Sauf motifs dûment justifiés, l'aide matérielle n'est accordée
+qu'après que le bénéficiaire a épuisé sa fortune.
+2 Il
 
-Il est toutefois laissé à la libre disposition du bénéficiaire les montants
+est toutefois laissé à la libre disposition du bénéficiaire les montants
 suivants :
 a) pour une personne seule :
 b) pour un couple :
 c) pour chaque enfant à charge :
 mais au maximum 10 000 francs par unité d'assistance.
-Treizième
-salaire
 
 4 000 francs
 8 000 francs
 2 000 francs
 
+Treizième
+salaire
+
 Art. 31 Le treizième salaire, les gratifications, les primes uniques et autres
-revenus de nature similaire sont pris en considération dans le budget de l'aide
-matérielle le mois ou les mois durant lesquels ils sont versés. Un éventuel
-excédent est reporté sur les mois suivants.
-
-8
-
-850.111.1
+revenus de nature similaire sont pris en considération dans le budget de
+l'aide matérielle le mois ou les mois durant lesquels ils sont versés. Un
+éventuel excédent est reporté sur les mois suivants.
 
 Revenus
 irréguliers
 
 Art. 32 Lorsque le bénéficiaire réalise des revenus irréguliers, un éventuel
 excédent est reporté sur les mois suivants.
-SECTION 6 : Prétentions financières à l'égard de tiers
 
+8
+
+850.111.1
+
+SECTION 6 : Prétentions financières à l'égard de tiers
 Congruence
 temporelle
 
-Art. 33 Lorsque le bénéficiaire touche des prestations de tiers à titre rétroactif,
-l'autorité d'aide sociale fait valoir son droit au remboursement pour l'aide
-matérielle versée durant la période couverte par lesdites prestations
+Art. 33 Lorsque le bénéficiaire touche des prestations de tiers à titre
+rétroactif, l'autorité d'aide sociale fait valoir son droit au remboursement pour
+l'aide matérielle versée durant la période couverte par lesdites prestations
 (congruence temporelle).
 Art. 346)
 
@@ -518,12 +507,13 @@ vie
 Art. 35 1 Lorsque le bénéficiaire vit en communauté familiale avec une autre
 personne, les revenus de cette dernière ne sont pas pris en considération
 dans son budget d'aide matérielle.
-2
+2 La
 
-La personne qui vit en communauté familiale avec le bénéficiaire doit
+personne qui vit en communauté familiale avec le bénéficiaire doit
 cependant supporter la part des charges qui lui incombent (loyer, charges
 accessoires, assurances, taxes, etc.) et, le cas échéant, indemniser
-correctement le bénéficiaire pour la tenue du ménage et la garde des enfants.
+correctement le bénéficiaire pour la tenue du ménage et la garde des
+enfants.
 3 Si un ou plusieurs bénéficiaires de l'aide sociale vivent en union libre, l'aide
 
 sociale est allouée de la même manière qu'à un couple marié.
@@ -534,52 +524,50 @@ a) Placement
 familial ordinaire
 
 Art. 36 1 Pour un enfant ne présentant pas de difficultés particulières placé
-dans une famille d'accueil sans formation en éducation spécialisée, le montant
-admis à la répartition des dépenses de l'action sociale s'élève à 1 000 francs
-par mois.
-2
+dans une famille d'accueil sans formation en éducation spécialisée, le
+montant admis à la répartition des dépenses de l'action sociale s'élève à
+1 000 francs par mois.
+2 Un supplément éducatif de 300 francs par mois est octroyé pour chaque
 
-Un supplément éducatif de 300 francs par mois est octroyé pour chaque
 enfant.
 3 Si des motifs particuliers dûment établis justifient une prise en charge plus
 
 lourde, le supplément éducatif de 300 francs peut être doublé.
-
-9
-
-850.111.1
-
 b) Placement
 dans une famille
 spécialisée
 
-Art. 37 Lorsque le placement doit s'effectuer dans une famille possédant une
-formation en éducation spécialisée, le montant admis à la répartition des
+Art. 37 Lorsque le placement doit s'effectuer dans une famille possédant
+une formation en éducation spécialisée, le montant admis à la répartition des
 dépenses de l'action sociale s'élève au maximum à 105 francs par jour, pour
 autant que la personne chargée de l'accueil soit au bénéfice de la formation
 requise.
+9
+
+850.111.1
 
 c) Placement
 dans des
 institutions non
 subventionnées
 
-Art. 38 Pour le placement d'enfants dans des institutions non subventionnées,
-l'autorité d'aide sociale statue de cas en cas.
+Art. 38
+Pour le placement d'enfants dans des institutions non
+subventionnées, l'autorité d'aide sociale statue de cas en cas.
 
 d) Obligation
 des parents et
 allocations
 familiales
 
-Art. 39 1 L'Autorité de protection de l'enfant et de l'adulte arrête la contribution
-des parents au montant déterminé pour les placements à l'Institut St-Germain,
-selon l'arrêté annuel du Département fixant les prix de pension dans les
-institutions jurassiennes.5)
+Art. 39 1 L'Autorité de protection de l'enfant et de l'adulte arrête la
+contribution des parents au montant déterminé pour les placements à
+l'Institut St-Germain, selon l'arrêté annuel du Département fixant les prix de
+pension dans les institutions jurassiennes.5)
 2 Lorsque les parents ne disposent pas de revenus ou ne disposent que de
 
-revenus insuffisants, les allocations familiales sont utilisées en priorité pour les
-frais de placement de l'enfant.
+revenus insuffisants, les allocations familiales sont utilisées en priorité pour
+les frais de placement de l'enfant.
 Placements
 d'adultes
 
@@ -589,13 +577,21 @@ SECTION 8 : Dispositions finales
 
 Droit supplétif
 
-Art. 41 Les normes CSIAS font référence pour les situations non réglées dans
-le présent arrêté.
+Art. 41 Les normes CSIAS font référence pour les situations non réglées
+dans le présent arrêté.
 
 Directives
 
 Art. 42 Le Département de la Santé et des Affaires sociales édicte les
 directives d'application nécessaires.
+
+Disposition
+transitoire
+
+Art. 42a11) Les personnes seules qui ont un ou plusieurs enfants à charge
+de moins de quatre ans et qui bénéficient d'un supplément d'intégration de
+300 francs en février 2017 conservent celui-ci jusqu'en juillet 2017. Ce
+supplément est réduit à 150 francs d'août à décembre 2017.
 
 10
 
@@ -605,9 +601,9 @@ Entrée en
 vigueur et
 abrogation
 
-Art. 43 Le présent arrêté entre en vigueur le 1er février 2006. Il abroge l'arrêté
-du Gouvernement du 10 décembre 2002 fixant les normes applicables en
-matière d'aide sociale.
+Art. 43 Le présent arrêté entre en vigueur le 1er février 2006. Il abroge
+l'arrêté du Gouvernement du 10 décembre 2002 fixant les normes
+applicables en matière d'aide sociale.
 Delémont, le 8 novembre 2005
 
 AU NOM DU GOUVERNEMENT DE LA
@@ -616,33 +612,26 @@ Le président : Claude Hêche
 Le chancelier : Sigismond Jacquod
 
 1)
-2)
-3)
-4)
-
-5)
-
-6)
-7)
-
-8)
-
-9)
 
 RSJU 850.1
 RSJU 832.115
-RS 210
-Nouveaux montants selon le ch. I de l'arrêté du 7 décembre 2010, en vigueur depuis le 1er
-février 2011. Nouveaux montants selon le ch. I de l'arrêté du 18 décembre 2012, en vigueur
-depuis le 1er mars 2013.
-Nouvelle teneur selon l'article 34 de l'ordonnance du 11 décembre 2012 concernant la
+3) RS 210
+4) Nouveaux montants selon le ch. I de l'arrêté du 7 décembre 2010, en vigueur depuis le
+1er février 2011. Nouveaux montants selon le ch. I de l'arrêté du 18 décembre 2012, en
+vigueur depuis le 1er mars 2013.
+5) Nouvelle teneur selon l'article 34 de l'ordonnance du 11 décembre 2012 concernant la
 protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013 (RSJU 213.11)
-Abrogé par le ch. I de l'arrêté du 18 décembre 2012, en vigueur depuis le 1er mars 2013
-Nouvelle teneur selon le ch. I de l'ordonnance du 21 octobre 2014, en vigueur depuis le
+6) Abrogé par le ch. I de l'arrêté du 18 décembre 2012, en vigueur depuis le 1 er mars 2013
+7) Nouvelle teneur selon le ch. I de l'ordonnance du 21 octobre 2014, en vigueur depuis le
 1er janvier 2015
-Nouvelle teneur selon le ch. I de l'arrêté du 17 novembre 2015, en vigueur depuis le
+8) Nouvelle teneur selon le ch. I de l'arrêté du 17 novembre 2015, en vigueur depuis le
 1er janvier 2016
-RSJU 831.301
+9) RSJU 831.301
+10) Nouvelle teneur selon le ch. I de l'arrêté du 20 décembre 2016, en vigueur depuis le
+1er mars 2017
+11) Introduit par le ch. I de l'arrêté du 20 décembre 2016, en vigueur depuis le 1er mars 2017
+12) Abrogé par le ch. I de l'arrêté du 20 décembre 2016, en vigueur depuis le 1er mars 2017
+2)
 
 11
 
