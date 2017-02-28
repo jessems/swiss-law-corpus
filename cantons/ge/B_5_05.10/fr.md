@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.10"
 title: "Règlement relatif à la protection de la personnalité à l'Etat de Genève"
 lang: "fr"
-version: "2016-01-27"
-source: "https://www.lexfind.ch/tolv/179414/fr"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/179415/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31811"
 format: "pdf"
 ---
@@ -22,9 +22,7 @@ du 12 décembre 2012
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'article 2B de la loi générale relative au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997;
 vu l’article 125 de la loi sur l’instruction publique, du 17 septembre 2015; (2)
-vu l'article 21B de la loi cantonale sur les Hautes écoles spécialisées, du 19 mars 1998;
-vu l'article 26C de la loi sur la police, du 26 octobre 1957;
-vu l'article 6B de la loi sur l'organisation et le personnel de la prison, du 21 juin 1984,
+vu l'article 21B de la loi cantonale sur les Hautes écoles spécialisées, du 19 mars 1998,
 arrête :
 
 Chapitre I Dispositions générales
@@ -93,8 +91,8 @@ Peut s'adresser librement au groupe de confiance :
 a) tout collaborateur qui, dans sa relation de travail avec d'autres personnes, estime rencontrer d'importantes difficultés qui pourraient notamment constituer du harcèlement
 psychologique ou sexuel;
 b) l'autorité d'engagement ou les ressources humaines.
-
 Art. 13 Entretiens confidentiels et propositions de mesures
+
 1 Avant toute autre démarche, le groupe de confiance reçoit et entend la personne requérante, laquelle peut être accompagnée d'une personne de son choix, l'autorité d'engagement ou
 les ressources humaines qui ont fait appel à lui.
 2 A l'issue d'un ou de plusieurs entretiens avec la personne requérante, le groupe de confiance peut, outre la médiation, lui proposer :
@@ -176,8 +174,8 @@ Art. 26 Instruction
 4 En principe, la phase d'instruction doit se dérouler dans un délai n'excédant pas 60 jours.
 Art. 27 Renonciation à la demande
 1 Avant la fin de l'instruction au sens de l'article 28, alinéa 1, la personne plaignante peut déclarer par écrit au groupe de confiance qu'elle renonce à sa demande. Cette renonciation est
-
 inconditionnelle.
+
 2 Selon la gravité des faits établis au moment de la renonciation, le groupe de confiance met un terme ou non à l'investigation et en informe les parties et l'autorité d'engagement par
 écrit.
 Art. 28 Fin de l'instruction et consultation du dossier
@@ -235,10 +233,13 @@ Entrée en vigueur
 
 25.06.2014
 20.01.2016
+22.02.2017
 
 02.07.2014
 27.01.2016
+01.03.2017
 
 Modifications :
 1. n.t. : 7
 2. n.t. : 2°cons.
+3. a. : 4°cons., 5°cons.
