@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.101"
 title: "Règlement d'application de la loi d'introduction de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/54793/fr"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/54794/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10311"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ décembre
 Règlement
 d'application de la loi d'introduction de la loi fédérale sur
 l'assurance-maladie (RALILAMal)
+
+Etat au
+er
+1 mars 2017
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941);
@@ -173,10 +177,10 @@ invite, au besoin, à justifier de leur affiliation dans un délai de 20 jours.
 la preuve d’une affiliation, tout document émis par un assureur
 permettant de constater, sans ambiguïté, l’existence d’une couverture pour les
 frais de soins au nom de l’assuré.
-représentants légaux sont responsables de l’affiliation des personnes
-placées sous leur autorité.
 3Les
 
+représentants légaux sont responsables de l’affiliation des personnes
+placées sous leur autorité.
 b) soumission à
 l'assurance
 suisse sur
@@ -458,11 +462,37 @@ courant.
 les prestations complémentaires sont supprimées avec un effet
 rétroactif supérieur à l’exercice en cours, l'office réclame directement à l’assuré
 les primes des exercices précédents.
-c) personnes de
+c) bénéficiaires
+d'aides
+individuelles
+
+Art. 29a6) Ont droit au subside de leur prime jusqu'à concurrence du montant
+fixé chaque année par le Département fédéral de l'intérieur les personnes qui:
+- vivent en permanence pour une longue période dans un EMS autorisé au
+sens de la loi de santé (LS), du 6 février 19957), et
+- disposent d’un revenu déterminant supérieur aux dépenses reconnues
+selon la loi fédérale sur les prestations complémentaires (LPC)8) mais sont
+au bénéfice d'une aide individuelle annuelle, au sens de l'article 23 de la loi
+sur le financement des établissements médicaux-sociaux (LFinEMS), du 28
+
+6)
+7)
+8)
+
+6
+
+Introduit par A du 20 février 2017 (FO 2017 N° 8) avec effet au 1er mars 2017
+RSN 800.1
+RS 831.30
+
+821.101
+septembre 20109), qui est supérieure à la prime moyenne cantonale pour le
+groupe d'âge considéré de l'année en question.
+d) personnes de
 condition
 indépendante
 
-Art. 30 1Les assurés de condition indépendante au sens du recensement
+Art. 3010) 1Les assurés de condition indépendante au sens du recensement
 fiscal perçoivent un subside chaque année sur demande conformément à
 l'article 17, alinéa 1, 2e phrase, LILAMal.
 2L'office
@@ -478,9 +508,6 @@ communication prévue. La date de réception de la demande est déterminante.
 4Lorsque la taxation fiscale ordinaire de l'année de référence est établie dans
 
 l'année courante, la classification prend effet au 1er janvier.
-6
-
-821.101
 4bisLorsque
 
 la taxation fiscale ordinaire de l'année de référence n'est pas
@@ -529,6 +556,15 @@ LILAMal.
 courante dans le délai supplémentaire accordé par le service compétent pour
 la taxation, il est classifié d'office dans le groupe des personnes non
 bénéficiaires avec effet au 1er avril de l'année courante. L'assuré est
+9)
+10)
+
+832.30
+Teneur selon A du 20 février 2017 (FO 2017 N° 8) avec effet au 1er mars 2017
+
+7
+
+821.101
 reclassifié, à sa demande selon la procédure prévue pour la classification
 intermédiaire au sens de l'article 18 LILAMal.
 c) absence de
@@ -553,9 +589,6 @@ entraîne la classification dans le groupe des assurés non bénéficiaires.
 L'assuré est reclassifié, à sa demande selon la procédure prévue pour la
 classification intermédiaire au sens de l'article 18 LILAMal.
 
-7
-
-821.101
 Classification
 familiale
 
@@ -602,16 +635,19 @@ dès 26 ans
 du GSR. L'office peut procéder à une classification d'office lorsqu'il constate
 
 que les conditions sont réunies.
+3L'office
+
 apprécie la situation en tenant compte de l’ensemble des
 circonstances, notamment des revenus et fortunes de l’assuré majeur et de
 ses parents.
-3L'office
-
 4En
 
 principe, le droit au subside arrêté par le Conseil d'Etat est accordé
 lorsque le revenu déterminant de l'unité économique de référence, comparé
 aux normes de classification augmentées d'une unité supplémentaire
+8
+
+821.101
 (supplément pour enfant à charge) se situe dans l'une des classifications de
 bénéficiaires.
 5Lorsque l'unité économique de référence comprend des enfants mineurs, le
@@ -631,9 +667,6 @@ judiciaire correspondant manifestement aux capacités contributives actuelles
 des intéressés.
 8Les cas de rigueur sont réservés.
 
-8
-
-821.101
 b) Procédure
 d'octroi
 
@@ -683,6 +716,10 @@ intermédiaire.
 
 En principe, la fortune est prise en compte en son état au 31 décembre de
 l’année écoulée.
+
+9
+
+821.101
 Classification
 provisoire
 
@@ -704,13 +741,8 @@ Art. 44 L'office peut, en tout temps, procéder au réexamen de la classificatio
 lorsque les circonstances le justifient.
 
 Séjour temporaire Art. 45 Les assurés qui séjournent dans le canton à des fins d’études ou de
-à des fins d'études
-formation n’ont pas droit au subside jusqu’au terme de celles-ci.
+à des fins d'études formation n’ont pas droit au subside jusqu’au terme de celles-ci.
 ou de formation
-
-9
-
-821.101
 Perte du droit
 a) principes
 
@@ -759,6 +791,10 @@ bonne foi lorsqu'il les a perçus.
 2Est déterminant, pour apprécier s'il y a une situation difficile, le moment où la
 
 décision de restitution est exécutoire.
+
+10
+
+821.101
 3La demande de remise doit être adressée par écrit auprès de l'office. Elle doit
 
 être motivée, accompagnée des pièces nécessaires et déposée au plus tard
@@ -775,16 +811,9 @@ Art. 50 1Il y a situation difficile lorsque les dépenses reconnues selon l'alin
 a) comme montant destiné à la couverture des besoins vitaux: les montants
 maximaux indiqués à l'article 3b, alinéa 1, lettre a, de la loi fédérale sur les
 prestations complémentaires à l'assurance-vieillesse, survivants et invalidité
-(LPC), du 15 mars 19656);
+(LPC), du 15 mars 196511);
 b) comme loyer et accessoires: le montant réel, mais au plus, le montant
 maximal au sens de l'article 5, alinéa 1, lettre b, LPC;
-6)
-
-10
-
-RS 831.30
-
-821.101
 c) comme montant pour l'assurance obligatoire des soins: les primes réelles,
 mais au maximum le montant de la prime moyenne de l'Office fédéral des
 assurances sociales (OFAS) selon le groupe d'âge de tous les membres de
@@ -833,6 +862,14 @@ acomptes sur la base de prévisions budgétaires.
 2Il peut adapter les acomptes sur la base du contrôle mensuel des estimations
 
 budgétaires.
+
+11)
+
+RS 831.30
+
+11
+
+821.101
 Répercussion des
 subsides sur les
 primes de
@@ -862,10 +899,6 @@ verser le subside directement à l'assuré.
 
 s'assure préalablement que l'assuré n'est pas en demeure pour la
 période concernée.
-
-11
-
-821.101
 Tarifs des primes
 des assureurs
 
@@ -913,6 +946,9 @@ l’exécution forcée.
 
 la procédure d’exécution forcée.
 
+12
+
+821.101
 CHAPITRE IV
 Dispositions finales
 Dispositions
@@ -921,31 +957,20 @@ modifiées
 Art. 60 Sont modifiés dès l’entrée en vigueur du présent règlement:
 a) la directive relative à l'assurance-maladie des requérants d'asile, des
 personnes admises à titre provisoire et des personnes à protéger, du 23
-décembre 20057)
+décembre 200512)
 Préambule
 Vu le règlement d'application de la loi fédérale sur l'assurance-maladie
 (RALILAMal), du 18 décembre 2013
 b) l'Arrêté d'application de l'ordonnance fédérale relative au relèvement des
-limites de revenu introduit dans la LAMal, du 10 septembre 19968)
+limites de revenu introduit dans la LAMal, du 10 septembre 199613)
 Article 2 alinéa 2
 Sous réserve de l'article 29 RALILAMal
 
 Abrogation
 
 Art. 61 Le Règlement d'application de la loi d'introduction de la loi fédérale
-sur l'assurance-maladie (RALILAMal), du 31 décembre 19969), est abrogé.
+sur l'assurance-maladie (RALILAMal), du 31 janvier 199614), est abrogé.
 
-7)
-8)
-9)
-
-12
-
-RSN 132.092
-RSN 821.106
-FO 1996 N° 10
-
-821.101
 Entrée en vigueur
 
 Art. 62
@@ -956,5 +981,13 @@ Art. 62
 
 sera publié dans la Feuille officielle et sera inséré au Recueil de la
 législation neuchâteloise.
+
+12)
+
+RSN 132.092
+RSN 821.106
+14)
+FO 1996 N° 10
+13)
 
 13
