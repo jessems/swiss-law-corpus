@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/673"
 title: "Verordnung vom 24. September 2004 über Glücksspiele und Spielbanken (Spielbankenverordnung, VSBG)"
 short: "VSBG"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/673/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-673-20160101-de-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/673/20170301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-673-20170301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 935.521
 
 (Spielbankenverordnung, VSBG)
-vom 24. September 2004 (Stand am 1. Januar 2016)
+vom 24. September 2004 (Stand am 1. März 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 58 und 59 des Spielbankengesetzes vom
@@ -1625,7 +1625,7 @@ bankenöffnungszeiten geöffnet sein.
 1bis Die Kommission kann Spielbanken mit einer Konzession B, deren Standort-
 
 region wirtschaftlich von ausgeprägt saisonalem Tourismus abhängig ist und die
-trotz wirtschaftlicher Unternehmensführung keine angemessene Rentabilität erzielen, während 60 Tagen im Jahr Ausnahmen bewilligen.20
+trotz wirtschaftlicher Unternehmensführung keine angemessene Rentabilität erzielen, während 270 Tagen im Jahr Ausnahmen bewilligen.20
 2 Die Spielbank muss während der gesamten täglichen Öffnungszeit des Tischspiel-
 
 bereichs mindestens zwei Drittel der angebotenen Tischspielarten spielbereit halten.
@@ -1664,8 +1664,8 @@ Gewinnerin oder dem Gewinner eines Jackpots ausbezahlt oder überwiesen werden
 kann. Diese Bestimmung gilt auch, wenn Jackpotsysteme verschiedener Spielbanken
 20
 
-Eingefügt durch Ziff. I der V vom 5. Sept. 2007, in Kraft seit 1. Okt. 2007
-(AS 2007 4387).
+Eingefügt durch Ziff. I der V vom 5. Sept. 2007 (AS 2007 4387). Fassung gemäss Ziff. I
+der V vom 2. Dez. 2016, in Kraft seit 1. März 2017 (AS 2017 27).
 
 23
 
@@ -2236,26 +2236,29 @@ vollzieht ihre Entscheide.
 auch mit den Kantonen, mit Botschaften und Konsulaten, mit in- und ausländischen
 Behörden sowie mit internationalen Organisationen.
 Art. 100
-1 Für
 
 Rechnungswesen
+
+1 Für
 
 das Rechnungswesen der Spielbankenkommission und ihres Sekretariates
 gelten die Erlasse über den Finanzhaushalt des Bundes.
 
+2 Das Generalsekretariat des Departementes kann in seinem Budget einen Sammel-
+
+kredit nach Artikel 20 Absatz 3 der Finanzhaushaltverordnung vom 5. April 200632
 31
+32
 
 32
 
 SR 955.0
+SR 611.01
 
 Spielbankenverordnung
 
 935.521
 
-2 Das Generalsekretariat des Departementes kann in seinem Budget einen Sammel-
-
-kredit nach Artikel 20 Absatz 3 der Finanzhaushaltverordnung vom 5. April 200632
 einstellen. Es darf diesem Sach- und Personalausgaben der Spielbankenkommission
 und ihres Sekretariates belasten.33
 
@@ -2306,12 +2309,10 @@ keine Fabrikations- oder Geschäftsgeheimnisse offen gelegt werden.
 
 3 Die Bestimmungen über die Rechtshilfe in Strafsachen bleiben vorbehalten.
 
-32
 33
 
 34
 
-SR 611.01
 Fassung gemäss Anhang Ziff. 4 der V vom 14. Okt. 2015 (Optimierung Neues Rechnungsmodell und Neues Führungsmodell für die Bundesverwaltung, NFB), in Kraft seit
 1. Jan. 2016 (AS 2015 4019).
 SR 235.1
@@ -2724,8 +2725,8 @@ Meldepflicht der Sachverständigen
 Werden Verletzungen gesetzlicher Vorschriften oder sonstige Missstände festgestellt, so benachrichtigen die beigezogenen Sachverständigen oder die mit der Aufsicht über die Spielbanken betrauten kantonalen Behördenvertreter unverzüglich die
 Kommission.
 
-13. Kapitel:39 …
-Art. 124
+13. Kapitel: …
+Art. 12439
 
 14. Kapitel: Schlussbestimmungen
 Art. 125
