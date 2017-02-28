@@ -5,722 +5,352 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/760"
 title: "Ordonnance du 12 novembre 2008 relative à l'usage de la contrainte et de mesures policières dans les domaines relevant de la compétence de la Confédération (Ordonnance sur l'usage de la contrainte, OLUsC)"
 short: "OLUsC"
 lang: "fr"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/760/20150901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-760-20150901-fr-pdf-a.pdf"
-format: "pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/760/20170301/fr/xml/fedlex-data-admin-ch-eli-cc-2008-760-20170301-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance
-relative à l’usage de la contrainte et
-de mesures policières dans les domaines relevant
-de la compétence de la Confédération
-
 364.3
+
+Ordonnance<br>relative à l’usage de la contrainte et <br>de mesures policières dans les domaines relevant <br>de la compétence de la Confédération
 
 (Ordonnance sur l’usage de la contrainte, OLUsC)
-du 12 novembre 2008 (Etat le 1er septembre 2015)
+
+du 12 novembre 2008 (Etat le 1<sup>er</sup> mars 2017)
 
 Le Conseil fédéral suisse,
-vu les art. 14, 16, 17, al. 1, 26 et 29 de la loi du 20 mars 2008 sur l’usage
-de la contrainte1,
+
+vu les art. 14, 16, 17, al. 1, 26 et 29 de la loi du 20 mars 2008 sur l’usage <br>de la contrainte[^1],
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Objet et champ d’application
 
-Objet et champ d’application
+###### Art. 1
 
-Art. 1
-1 La présente ordonnance règle l’usage de la contrainte et des mesures policières
+<sup>1</sup> La présente ordonnance règle l’usage de la contrainte et des mesures policières selon la loi du 20 mars 2008 sur l’usage de la contrainte.
 
-selon la loi du 20 mars 2008 sur l’usage de la contrainte.
-2 Lorsqu’une personne est extradée ou remise par une autorité de poursuite pénale
+<sup>2</sup> Lorsqu’une personne est extradée ou remise par une autorité de poursuite pénale étrangère en vue d’être extradée, le transport par voie terrestre relevant de la compétence des organes de la Confédération est régi par la présente ordonnance. Les art. 25 à 29 et 30, al. 1, sont applicables par analogie lorsqu’une personne extradée ou à extrader est escortée par des organes de police suisses lors d’un transport par voie aérienne.
 
-étrangère en vue d’être extradée, le transport par voie terrestre relevant de la compétence des organes de la Confédération est régi par la présente ordonnance. Les
-art. 25 à 29 et 30, al. 1, sont applicables par analogie lorsqu’une personne extradée
-ou à extrader est escortée par des organes de police suisses lors d’un transport par
-voie aérienne.
+# Chapitre 2 Moyens de contrainte
 
-Chapitre 2
-Section 1
+## Section 1 Choix des moyens de contrainte en fonction des tâches
 
-Moyens de contrainte
-Choix des moyens de contrainte en fonction des tâches
+###### Art. 2 Principe
 
-Art. 2
+<sup>1</sup> En cas de contrainte policière, les autorités et les personnes qui exercent des tâches de police relevant de la compétence de la Confédération (organes de police) ne peuvent utiliser que des moyens de contrainte dont l’aptitude au service a été examinée et qui ont été recommandés par une institution spéciale visée à l’art. 13.
 
-Principe
+<sup>2</sup> Par moyens de contrainte au sens de l’al. 1, on entend les armes, les moyens auxiliaires et les munitions.
 
-1 En cas de contrainte policière, les autorités et les personnes qui exercent des tâches
+###### Art. 3 Tâches générales de police
 
-de police relevant de la compétence de la Confédération (organes de police) ne
-peuvent utiliser que des moyens de contrainte dont l’aptitude au service a été examinée et qui ont été recommandés par une institution spéciale visée à l’art. 13.
-2 Par moyens de contrainte au sens de l’al. 1, on entend les armes, les moyens auxi-
+Lors de l’accomplissement de tâches générales de police, notamment de missions de protection ou d’arrestations, tous les moyens de contrainte prévus aux art. 6 à 10 peuvent être utilisés.
 
-liaires et les munitions.
+###### Art. 4 Protection des aéronefs
 
-RO 2008 5475
-1
-RS 364
+Lors d’une mission de protection à bord d’un aéronef, les moyens de contrainte suivants peuvent être utilisés:
 
-1
+- a. les liens;
+- b. les matraques et les bâtons de défense;
+- c. les armes à épauler et les armes de poing chargées avec des projectiles à expansion contrôlée;
+- d. les dispositifs incapacitants n’ayant pas d’effet létal (dispositifs incapacitants).
 
-364.3
+###### Art. 5 Transport par voie aérienne
 
-Coordination et prestation de service de la police
+Lors du transport par voie aérienne de personnes soumises à une mesure restreignant leur liberté, les moyens de contrainte suivants peuvent être utilisés:
 
-Art. 3
+- a. les liens, à l’exception des liens métalliques;
+- b. les matraques et les bâtons de défense.
 
-Tâches générales de police
+## Section 2 Moyens auxiliaires
 
-Lors de l’accomplissement de tâches générales de police, notamment de missions de
-protection ou d’arrestations, tous les moyens de contrainte prévus aux art. 6 à 10
-peuvent être utilisés.
-Art. 4
+###### Art. 6
 
-Protection des aéronefs
+En cas de contrainte policière, les moyens auxiliaires suivants peuvent être utilisés directement à l’encontre de personnes:
 
-Lors d’une mission de protection à bord d’un aéronef, les moyens de contrainte
-suivants peuvent être utilisés:
-a.
+- a. les liens;
+- b. les canons à eau;
+- c. les préparations naturelles ou synthétiques au poivre;
+- d. les chiens de service.
 
-les liens;
+## Section 3 Armes et munition
 
-b.
+###### Art. 7 Matraques et bâtons de défense
 
-les matraques et les bâtons de défense;
+En cas de contrainte policière, seuls peuvent être utilisés des matraques et des bâtons de défense incassables et ne présentant pas d’arêtes ou de pointes.
 
-c.
+###### Art. 8 Substances irritantes
 
-les armes à épauler et les armes de poing chargées avec des projectiles à
-expansion contrôlée;
+Les substances irritantes mentionnées à l’annexe 2 de l’ordonnance du 2 juillet 2008 sur les armes[^2] peuvent être utilisées en cas d’émeute ou de missions spéciales.
 
-d.
+###### Art. 9 Dispositifs incapacitants
 
-les dispositifs incapacitants n’ayant pas d’effet létal (dispositifs incapacitants).
+En cas de contrainte policière, les dispositifs incapacitants peuvent être utilisés aux conditions prévues par l’art. 11.
 
-Art. 5
-
-Transport par voie aérienne
-
-Lors du transport par voie aérienne de personnes soumises à une mesure restreignant
-leur liberté, les moyens de contrainte suivants peuvent être utilisés:
-a.
-
-les liens, à l’exception des liens métalliques;
-
-b.
-
-les matraques et les bâtons de défense.
-
-Section 2
-
-Moyens auxiliaires
-
-Art. 6
-En cas de contrainte policière, les moyens auxiliaires suivants peuvent être utilisés
-directement à l’encontre de personnes:
-a.
-
-les liens;
-
-b.
-
-les canons à eau;
-
-c.
-
-les préparations naturelles ou synthétiques au poivre;
-
-d.
-
-les chiens de service.
-
-Section 3
-
-Armes et munition
-
-Art. 7
-
-Matraques et bâtons de défense
-
-En cas de contrainte policière, seuls peuvent être utilisés des matraques et des bâtons
-de défense incassables et ne présentant pas d’arêtes ou de pointes.
-
-2
-
-O sur l’usage de la contrainte
-
-Art. 8
-
-364.3
-
-Substances irritantes
-
-Les substances irritantes mentionnées à l’annexe 2 de l’ordonnance du 2 juillet 2008
-sur les armes2 peuvent être utilisées en cas d’émeute ou de missions spéciales.
-Art. 9
-
-Dispositifs incapacitants
-
-En cas de contrainte policière, les dispositifs incapacitants peuvent être utilisés aux
-conditions prévues par l’art. 11.
-Art. 10
-
-Armes à feu
+###### Art. 10 Armes à feu
 
 En cas de contrainte policière, les armes à feu suivantes peuvent être utilisées:
-a.
 
-les armes à épauler et les armes de poing;
+- a. les armes à épauler et les armes de poing;
+- b. les armes automatiques;
+- c. les armes et les fusils polyvalents.
 
-b.
+###### Art. 11 Usage de dispositifs incapacitants et d’armes à feu
 
-les armes automatiques;
+<sup>1</sup> Les dispositifs incapacitants et les armes à feu peuvent être utilisés à l’encontre de personnes qui ont commis ou qui sont sérieusement soupçonnées d’avoir commis une infraction grave.
 
-c.
+<sup>2</sup> Les dispositifs incapacitants peuvent également être utilisés pour prévenir une infraction grave.
 
-les armes et les fusils polyvalents.
+<sup>3</sup> Par infraction grave, on entend une sérieuse atteinte à la vie, à l’intégrité corporelle, à la liberté, à l’intégrité sexuelle ou à la sécurité publique.
 
-Art. 11
+<sup>4</sup> L’usage d’armes à feu et de dispositifs incapacitants est exclu lors de rapatriements par voie aérienne.
 
-Usage de dispositifs incapacitants et d’armes à feu
+###### Art. 12 Munition
 
-1 Les dispositifs incapacitants et les armes à feu peuvent être utilisés à l’encontre de
+<sup>1</sup>
 
-personnes qui ont commis ou qui sont sérieusement soupçonnées d’avoir commis
-une infraction grave.
-2 Les dispositifs incapacitants peuvent également être utilisés pour prévenir une
-infraction grave.
-3 Par infraction grave, on entend une sérieuse atteinte à la vie, à l’intégrité corpo-
+En cas de contrainte policière, les projectiles suivants peuvent être utilisés:
 
-relle, à la liberté, à l’intégrité sexuelle ou à la sécurité publique.
-4 L’usage d’armes à feu et de dispositifs incapacitants est exclu lors de rapatriements
+- a. les projectiles chemisés;
+- b. les projectiles à expansion contrôlée;
+- c. les projectiles d’appoint.
 
-par voie aérienne.
-Art. 12
+<sup>2</sup> Seuls sont autorisés les projectiles qui se déforment lors de l’impact, mais ne se fragmentent pas.
 
-Munition
+## Section 4 Examen de l’aptitude et achat de moyens de contrainte
 
-1 En cas de contrainte policière, les projectiles suivants peuvent être utilisés:
+###### Art. 13 Institutions spéciales chargées de l’examen de l’aptitude au service
 
-a.
+<sup>1</sup>
 
-les projectiles chemisés;
+Les institutions spéciales suivantes examinent l’aptitude au service des moyens de contrainte et délivrent une recommandation:
 
-b.
+- a. le groupe de travail interdépartemental institué par le Département fédéral de justice et police (DFJP), le Département fédéral de la défense, de la protection de la population et des sports (DDPS) et le Département fédéral des finances (DFF) et composé d’un représentant de chacun de ces départements, de deux représentants des cantons et, au plus, de trois autres spécialistes;
+- b. pour l’examen de l’aptitude des chiens de service: les experts reconnus de la fédération suisse des conducteurs de chiens de service ainsi que les experts en la matière du corps des garde-frontières ou de l’armée.
 
-les projectiles à expansion contrôlée;
+<sup>2</sup> Le groupe de travail interdépartemental visé par l’al. 1, let. a, tient compte des recommandations de la Commission technique de police suisse (CTPS); il peut également lui déléguer sa tâche ou renvoyer aux recommandations qu’elle a délivrées.
 
-c.
+###### Art. 14 Achat
 
-les projectiles d’appoint.
+<sup>1</sup> Les départements sont compétents pour l’achat des moyens de contrainte pour les organes de police qui leur sont rattachés*,* en application des dispositions fédérales sur les marchés publics.
 
-2 Seuls sont autorisés les projectiles qui se déforment lors de l’impact, mais ne se
+<sup>2</sup> Ils coordonnent les achats entre eux et, si nécessaire, entre eux et les cantons.
 
-fragmentent pas.
+# Chapitre 3 Transport de personnes soumises à une mesure restreignant leur liberté
 
-2
+## Section 1 Dispositions générales
 
-RS 514.541
+###### Art. 15 Mandat de transport
 
-3
+<sup>1</sup> L’autorité qui ordonne le transport décerne un mandat à l’organe chargé du transport.
 
-364.3
+<sup>2</sup> Le mandat est décerné par écrit, au moyen du formulaire de transport.
 
-Coordination et prestation de service de la police
-
-Section 4
-
-Examen de l’aptitude et achat de moyens de contrainte
-
-Art. 13
-
-Institutions spéciales chargées de l’examen de l’aptitude au service
-
-1 Les institutions spéciales suivantes examinent l’aptitude au service des moyens de
-
-contrainte et délivrent une recommandation:
-a.
-
-le groupe de travail interdépartemental institué par le Département fédéral de
-justice et police (DFJP), le Département fédéral de la défense, de la protection de la population et des sports (DDPS) et le Département fédéral des
-finances (DFF) et composé d’un représentant de chacun de ces départements, de deux représentants des cantons et, au plus, de trois autres spécialistes;
-
-b.
-
-pour l’examen de l’aptitude des chiens de service: les experts reconnus de la
-fédération suisse des conducteurs de chiens de service ainsi que les experts
-en la matière du corps des garde-frontières ou de l’armée.
-
-2 Le groupe de travail interdépartemental visé par l’al. 1, let. a, tient compte des
-recommandations de la Commission technique de police suisse (CTPS); il peut
-également lui déléguer sa tâche ou renvoyer aux recommandations qu’elle a délivrées.
-
-Art. 14
-
-Achat
-
-1 Les départements sont compétents pour l’achat des moyens de contrainte pour les
-
-organes de police qui leur sont rattachés, en application des dispositions fédérales
-sur les marchés publics.
-2 Ils coordonnent les achats entre eux et, si nécessaire, entre eux et les cantons.
-
-Chapitre 3
-Transport de personnes soumises à une mesure restreignant leur liberté
-Section 1
-Dispositions générales
-Art. 15
-
-Mandat de transport
-
-1 L’autorité qui ordonne le transport décerne un mandat à l’organe chargé du trans-
-
-port.
-2 Le mandat est décerné par écrit, au moyen du formulaire de transport.
-
-Art. 16
-
-Formulaire de transport
+###### Art. 16 Formulaire de transport
 
 Le DFJP édicte un formulaire modèle; ce dernier comporte les rubriques suivantes:
 
-4
+- a. mandat de transport;
+- b. indications et conditions relatives au transport;
+- c. procès-verbal de transport;
+- d. inventaire des effets personnels de la personne à transporter.
 
-a.
+###### Art. 17 Procès-verbal de transport
 
-mandat de transport;
+Lorsque la durée d’un transport excède quatre heures ou que des incidents se sont produits au cours du transport, l’organe d’exécution les mentionne dans le formulaire de transport ou rédige un procès-verbal distinct.
 
-b.
+###### Art. 18 Aptitude au transport
 
-indications et conditions relatives au transport;
+<sup>1</sup> L’autorité qui ordonne le transport et l’organe d’exécution déterminent l’aptitude de la personne concernée à être transportée. En cas de doute, ils ordonnent un examen médical.
 
-c.
+<sup>2</sup> Le médecin peut fixer des conditions au transport. Celles-ci sont mentionnées dans le formulaire de transport.
 
-procès-verbal de transport;
+###### Art. 19 Information
 
-O sur l’usage de la contrainte
+<sup>1</sup> La personne à transporter est informée de sa destination, ainsi que du motif et de la durée prévisible du transport avant le début de ce dernier.
 
-d.
+<sup>2</sup> L’information est donnée dans une langue que la personne concernée comprend.
 
-364.3
+###### Art. 20 Préparation au transport
 
-inventaire des effets personnels de la personne à transporter.
+<sup>1</sup> L’autorité qui ordonne le transport et l’organe d’exécution veillent à ce que la personne à transporter puisse se vêtir convenablement en fonction de la durée du transport, de sa destination et des circonstances.
 
-Art. 17
+<sup>2</sup> Si nécessaire, la personne à transporter doit pouvoir emporter des documents et des effets personnels. Les documents et les effets emportés sont mentionnés dans le formulaire de transport ou en annexe de ce dernier.
 
-Procès-verbal de transport
+###### Art. 21 Mesures de sécurité
 
-Lorsque la durée d’un transport excède quatre heures ou que des incidents se sont
-produits au cours du transport, l’organe d’exécution les mentionne dans le formulaire de transport ou rédige un procès-verbal distinct.
-Art. 18
+<sup>1</sup> L’autorité qui ordonne le transport et l’organe d’exécution indiquent, le cas échéant, les risques particuliers dans le formulaire de transport.
 
-Aptitude au transport
+<sup>2</sup> Ils veillent à ce que la personne à transporter ne porte sur elle ni armes ni objets dangereux pour elle ou pour des tiers.
 
-1 L’autorité qui ordonne le transport et l’organe d’exécution déterminent l’aptitude
+###### Art. 22 Besoins personnels
 
-de la personne concernée à être transportée. En cas de doute, ils ordonnent un examen médical.
-2 Le médecin peut fixer des conditions au transport. Celles-ci sont mentionnées dans
-le formulaire de transport.
+<sup>1</sup> Si la durée du transport, l’heure à laquelle il a lieu ou d’autres circonstances l’exigent, l’organe d’exécution fournit des boissons et de la nourriture à la personne à transporter.
 
-Art. 19
+<sup>2</sup> La personne à transporter doit pouvoir accéder aux toilettes avant le départ et à intervalles réguliers pendant le transport.
 
-Information
+###### Art. 23 Usage de liens
 
-1 La personne à transporter est informée de sa destination, ainsi que du motif et de la
+<sup>1</sup>
 
-durée prévisible du transport avant le début de ce dernier.
-2 L’information est donnée dans une langue que la personne concernée comprend.
+Pendant le transport, les liens peuvent être utilisés exclusivement pour:
 
-Art. 20
+- a. empêcher la fuite;
+- b. empêcher des actes de violence;
+- c. empêcher des actes d’automutilation.
 
-Préparation au transport
+<sup>2</sup> L’usage de liens et la durée de celui-ci sont fonction des circonstances du cas et, en particulier, du danger concret que présente la personne concernée. Si nécessaire, la personne à transporter peut être attachée sur une chaise roulante ou sur une civière*.*
 
-1 L’autorité qui ordonne le transport et l’organe d’exécution veillent à ce que la
+<sup>3</sup> L’organe d’exécution vérifie régulièrement que l’usage de liens n’occasionne pas de blessures, ne compromette pas l’irrigation sanguine ou n’entrave pas les voies respiratoires de la personne concernée.
 
-personne à transporter puisse se vêtir convenablement en fonction de la durée du
-transport, de sa destination et des circonstances.
-2 Si nécessaire, la personne à transporter doit pouvoir emporter des documents et des
+<sup>4</sup> En règle générale, les personnes à l’encontre desquelles il est fait usage de liens sont transportées à l’abri du regard de tiers.
 
-effets personnels. Les documents et les effets emportés sont mentionnés dans le
-formulaire de transport ou en annexe de ce dernier.
-Art. 21
+###### Art. 24 Dispositions particulières pour le transport des enfants<br>et des femmes
 
-Mesures de sécurité
+<sup>1</sup> Les enfants doivent être transportés de manière adaptée en fonction de leur âge, de leurs besoins et de l’ensemble des circonstances.
 
-1 L’autorité
+<sup>2</sup> Les femmes sont si possible escortées par une femme. En cas de transport dans des véhicules munis de cellules, elles ne peuvent pas être transportées dans la même cellule qu’un homme. Sont réservés les transports communs de membres d’une même famille.
 
-qui ordonne le transport et l’organe d’exécution indiquent, le cas
-échéant, les risques particuliers dans le formulaire de transport.
+## Section 2 Dispositions particulières pour les transports en Suisse
 
-2 Ils veillent à ce que la personne à transporter ne porte sur elle ni armes ni objets
+###### Art. 25 Transport sans mandat formel
 
-dangereux pour elle ou pour des tiers.
-Art. 22
+Le transport peut être effectué sans mandat formel et, si nécessaire, en dérogeant aux art. 18 et 22:
 
-Besoins personnels
+- a. si la personne à transporter fait l’objet d’une rétention de courte durée par des organes de police, immédiatement suivie par un transport vers l’autorité compétente;
+- b. en cas de transport de courte durée, notamment à des fins judiciaires.
 
-1 Si la durée du transport, l’heure à laquelle il a lieu ou d’autres circonstances
+###### Art. 26 Véhicules servant au transport
 
-l’exigent, l’organe d’exécution fournit des boissons et de la nourriture à la personne
-à transporter.
-2 La personne à transporter doit pouvoir accéder aux toilettes avant le départ et à
+<sup>1</sup> Les véhicules utilisés doivent être suffisamment aérés et offrir une protection suffisante contre les intempéries.
 
-intervalles réguliers pendant le transport.
+<sup>2</sup> En cas d’utilisation de véhicules munis de cellules, la personne transportée doit pouvoir communiquer avec l’organe d’exécution.
 
-5
+## Section 3 Dispositions particulières pour les rapatriements par voie aérienne
 
-364.3
+###### Art. 27 Préparation du transport
 
-Coordination et prestation de service de la police
+<sup>1</sup> Le rapatriement sous escorte est en principe effectué par les organes de police du canton chargé de l’exécution du renvoi ou ayant pris la décision de renvoi.
 
-Art. 23
+<sup>2</sup> Il est effectué sous la direction du chef d’équipe, qui collabore avec les organes de police de l’aéroport.
 
-Usage de liens
+<sup>3</sup> La police de l’aéroport exécute les préparatifs du transport sur l’aire de l’aéroport.
 
-1 Pendant le transport, les liens peuvent être utilisés exclusivement pour:
+<sup>4</sup> Le canton informe le Secrétariat d’Etat aux migrations (SEM)[^3] du nombre de personnes à rapatrier et d’agents d’escorte qu’il peut fournir.
 
-a.
+<sup>5</sup> L’assistance à l’exécution fournie par le SEM, en particulier l’organisation des rapatriements par voie aérienne, est régie par l’ordonnance du 11 août 1999 sur l’exécution du renvoi et de l’expulsion d’étrangers[^4].[^5]
 
-empêcher la fuite;
+###### Art. 28 Niveaux d’exécution des rapatriements
 
-b.
+<sup>1</sup>
 
-empêcher des actes de violence;
+L’autorité ordonne les modalités du rapatriement en fonction du comportement probable de la personne à transporter et des circonstances concrètes. Les niveaux d’exécution des rapatriements suivants sont prévus:
 
-c.
+- a. *niveau 1:* la personne à rapatrier a donné son accord à un retour autonome; elle est escortée par la police jusqu’à l’embarquement, mais poursuit son voyage seule;
+- b. *niveau 2:* la personne à rapatrier n’a pas donné son accord à un retour autonome; elle est en principe escortée par deux agents de police en civil. Au besoin, elle est menottée;
+- c. *niveau 3:* la personne à rapatrier est susceptible d’opposer une résistance physique, mais l’embarquement à bord d’un vol de ligne reste possible; elle est en principe escortée par deux agents de police en civil; au besoin, des menottes ou d’autres liens peuvent être utilisés et le recours à la force physique est envisageable;
+- d. *niveau 4:* la personne à rapatrier est susceptible d’opposer une forte résistance physique; elle ne peut être transportée qu’à bord d’un vol spécial; elle est escortée par deux agents de police au moins; les moyens de contrainte prévus pour le niveau 3 peuvent être utilisés.
 
-empêcher des actes d’automutilation.
+<sup>2</sup> Le SEM désigne, sur proposition des cantons, un chef d’équipe formé à cet effet pour chaque rapatriement de niveau 4.
 
-2 L’usage de liens et la durée de celui-ci sont fonction des circonstances du cas et, en
+###### Art. 29 Entretien préparatoire
 
-particulier, du danger concret que présente la personne concernée. Si nécessaire, la
-personne à transporter peut être attachée sur une chaise roulante ou sur une civière.
-3 L’organe d’exécution vérifie régulièrement que l’usage de liens n’occasionne pas
+<sup>1</sup> L’organe d’exécution organise un entretien préparatoire avec la personne à rapatrier quelques jours avant le départ. En cas de rapatriement de niveau 4, le chef d’équipe ou un autre membre de l’équipe d’escorte participe si possible à l’entretien.
 
-de blessures, ne compromette pas l’irrigation sanguine ou n’entrave pas les voies
-respiratoires de la personne concernée.
-4 En règle générale, les personnes à l’encontre desquelles il est fait usage de liens
+<sup>2</sup> Si des indices laissent supposer que la personne concernée opposera une résistance physique au rapatriement, les conséquences d’un tel comportement lui sont expliquées, notamment l’usage de moyens de contrainte à son encontre.
 
-sont transportées à l’abri du regard de tiers.
-Art. 24
+<sup>3</sup> A titre exceptionnel, l’organe d’exécution peut renoncer à l’entretien préparatoire, en particulier si un tel entretien a déjà eu lieu mais que le rapatriement a échoué.
 
-Dispositions particulières pour le transport des enfants
-et des femmes
+<sup>4</sup> L’entretien préparatoire fait l’objet d’un court procès-verbal.
 
-1 Les enfants doivent être transportés de manière adaptée en fonction de leur âge, de
+###### Art. 30 Besoins personnels
 
-leurs besoins et de l’ensemble des circonstances.
-2 Les femmes sont si possible escortées par une femme. En cas de transport dans des
+<sup>1</sup> A titre exceptionnel, l’accès aux toilettes peut être remplacé par d’autres moyens. L’utilisation de langes est subordonnée au consentement de la personne concernée.
 
-véhicules munis de cellules, elles ne peuvent pas être transportées dans la même
-cellule qu’un homme. Sont réservés les transports communs de membres d’une
-même famille.
+<sup>2</sup> Les organes d’exécution veillent à ce que la personne à transporter dispose de vêtements de rechange si nécessaire.
 
-Section 2
+###### Art. 31 Effets personnels
 
-Dispositions particulières pour les transports en Suisse
+<sup>1</sup> Les effets personnels doivent être transportés dans un bagage.
 
-Art. 25
+<sup>2</sup> L’ organe d’exécution veille à ce que les documents relatifs à la procédure d’asile ou à d’éventuelles procédures pénales ne soient pas inclus dans les effets personnels.
 
-Transport sans mandat formel
+# Chapitre 4 Formation
 
-Le transport peut être effectué sans mandat formel et, si nécessaire, en dérogeant aux
-art. 18 et 22:
-a.
+###### Art. 32 Compétence et coordination
 
-si la personne à transporter fait l’objet d’une rétention de courte durée par
-des organes de police, immédiatement suivie par un transport vers l’autorité
-compétente;
+<sup>1</sup> Les départements compétents veillent à ce que les organes de police qui leur sont rattachés suivent une formation correspondant aux exigences de la loi. Ils élaborent le programme de formation en tenant compte des règlements approuvés par le Département fédéral de l’intérieur dans le domaine des professions policières, du programme de l’Institut suisse de police (ISP) et des recommandations des commissions de coordination spécialisées.
 
-b.
+<sup>2</sup> Le DFJP, le DDPS et le DFF constituent un groupe de travail interdépartemental chargé de coordonner la formation des organes de police de la Confédération; le groupe de coordination est composé de deux représentants par département concerné, de deux représentants des cantons et d’un représentant de l’ISP.
 
-en cas de transport de courte durée, notamment à des fins judiciaires.
+<sup>3</sup> Le groupe de travail interdépartemental visé par l’al. 2 règle son organisation. Il édicte, à l’attention des départements, des recommandations sur le contenu et l’organisation de la formation.
 
-Art. 26
+###### Art. 33 Formation particulière pour les rapatriements par voie aérienne
 
-Véhicules servant au transport
+<sup>1</sup> Le DFJP règle la formation des personnes chargées de rapatriements par voie aérienne. Il peut recourir à l’ISP pour mettre en œuvre la formation.
 
-1 Les véhicules utilisés doivent être suffisamment aérés et offrir une protection
+<sup>2</sup>
 
-suffisante contre les intempéries.
-2 En cas d’utilisation de véhicules munis de cellules, la personne transportée doit
+La formation comprend en particulier les aspects suivants:
 
-pouvoir communiquer avec l’organe d’exécution.
+- a. préparation du vol et opérations à l’aéroport;
+- b. communication et gestion des conflits;
+- c. protection des données en matière d’asile;
+- d. différences culturelles;
+- e. éthique professionnelle;
+- f. usage des moyens de contrainte;
+- g. relations entre l’équipage et l’escorte;
+- h. identification des situations d’urgence et premiers secours.
 
-6
+<sup>3</sup> Avant d’adopter le programme de formation, le DFJP consulte le groupe de travail interdépartemental prévu par l’art. 32, al. 2.
 
-O sur l’usage de la contrainte
+###### Art. 34 Soutien à la formation
 
-364.3
+La Confédération verse aux cantons un forfait journalier de 180 francs par participant pour la formation des membres de l’escorte et des chefs d’équipe dans le domaine des rapatriements par voie aérienne.
 
-Section 3
-Dispositions particulières pour les rapatriements par voie aérienne
-Art. 27
+###### Art. 35 Formation du personnel des entreprises de sécurité privées
 
-Préparation du transport
+<sup>1</sup> Si la législation prévoit que des entreprises de sécurité privées peuvent être chargées de tâches en matière de protection, la formation de leur personnel doit respecter les dispositions de l’ordonnance du 24 juin 2015 sur l’engagement d’entreprises de sécurité[^6].[^7]
 
-1 Le rapatriement sous escorte est en principe effectué par les organes de police du
+<sup>2</sup> Les dispositions applicables au personnel de sécurité des entreprises de transport sont réservées.
 
-canton chargé de l’exécution du renvoi ou ayant pris la décision de renvoi.
-2 Il est effectué sous la direction du chef d’équipe, qui collabore avec les organes de
+# Chapitre 5 Dispositions finales
 
-police de l’aéroport.
-3 La police de l’aéroport exécute les préparatifs du transport sur l’aire de l’aéroport.
-4 Le canton informe le Secrétariat d’Etat aux migrations (SEM)3 du nombre de
-personnes à rapatrier et d’agents d’escorte qu’il peut fournir.
-5 L’assistance à l’exécution fournie par le SEM, en particulier l’organisation des
-
-rapatriements par voie aérienne, est régie par l’ordonnance du 11 août 1999 sur
-l’exécution du renvoi et de l’expulsion d’étrangers4.
-Art. 28
-
-Niveaux d’exécution des rapatriements
-
-1 L’autorité ordonne les modalités du rapatriement en fonction du comportement
-
-probable de la personne à transporter et des circonstances concrètes. Les niveaux
-d’exécution des rapatriements suivants sont prévus:
-a.
-
-niveau 1: la personne à rapatrier a donné son accord à un retour autonome;
-elle est escortée par la police jusqu’à l’embarquement, mais poursuit son
-voyage seule;
-
-b.
-
-niveau 2: la personne à rapatrier n’a pas donné son accord à un retour autonome; elle est en principe escortée par deux agents de police en civil. Au
-besoin, elle est menottée;
-
-c.
-
-niveau 3: la personne à rapatrier est susceptible d’opposer une résistance
-physique, mais l’embarquement à bord d’un vol de ligne reste possible; elle
-est en principe escortée par deux agents de police en civil; au besoin, des
-menottes ou d’autres liens peuvent être utilisés et le recours à la force physique est envisageable;
-
-d.
-
-niveau 4: la personne à rapatrier est susceptible d’opposer une forte résistance physique; elle ne peut être transportée qu’à bord d’un vol spécial; elle
-est escortée par deux agents de police au moins; les moyens de contrainte
-prévus pour le niveau 3 peuvent être utilisés.
-
-2 Le SEM désigne, sur proposition des cantons, un chef d’équipe formé à cet effet
-
-pour chaque rapatriement de niveau 4.
-
-3
-
-4
-
-La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
-été tenu compte de cette mod. dans tout le texte.
-RS 142.281
-
-7
-
-364.3
-Art. 29
-
-Coordination et prestation de service de la police
-
-Entretien préparatoire
-
-1 L’organe d’exécution organise un entretien préparatoire avec la personne à rapa-
-
-trier quelques jours avant le départ. En cas de rapatriement de niveau 4, le chef
-d’équipe ou un autre membre de l’équipe d’escorte participe si possible à l’entretien.
-2 Si des indices laissent supposer que la personne concernée opposera une résistance
-
-physique au rapatriement, les conséquences d’un tel comportement lui sont expliquées, notamment l’usage de moyens de contrainte à son encontre.
-3 A titre exceptionnel, l’organe d’exécution peut renoncer à l’entretien préparatoire,
-
-en particulier si un tel entretien a déjà eu lieu mais que le rapatriement a échoué.
-4 L’entretien préparatoire fait l’objet d’un court procès-verbal.
-
-Art. 30
-
-Besoins personnels
-
-1 A titre exceptionnel, l’accès aux toilettes peut être remplacé par d’autres moyens.
-
-L’utilisation de langes est subordonnée au consentement de la personne concernée.
-2 Les organes d’exécution veillent à ce que la personne à transporter dispose de
-
-vêtements de rechange si nécessaire.
-Art. 31
-
-Effets personnels
-
-1 Les effets personnels doivent être transportés dans un bagage.
-2 L’ organe d’exécution veille à ce que les documents relatifs à la procédure d’asile
-
-ou à d’éventuelles procédures pénales ne soient pas inclus dans les effets personnels.
-
-Chapitre 4
-
-Formation
-
-Art. 32
-
-Compétence et coordination
-
-1 Les départements compétents veillent à ce que les organes de police qui leur sont
-
-rattachés suivent une formation correspondant aux exigences de la loi. Ils élaborent
-le programme de formation en tenant compte des règlements approuvés par le
-Département fédéral de l’intérieur dans le domaine des professions policières, du
-programme de l’Institut suisse de police (ISP) et des recommandations des commissions de coordination spécialisées.
-2 Le DFJP, le DDPS et le DFF constituent un groupe de travail interdépartemental
-chargé de coordonner la formation des organes de police de la Confédération; le
-groupe de coordination est composé de deux représentants par département concerné, de deux représentants des cantons et d’un représentant de l’ISP.
-3 Le groupe de travail interdépartemental visé par l’al. 2 règle son organisation. Il
-
-édicte, à l’attention des départements, des recommandations sur le contenu et
-l’organisation de la formation.
-
-8
-
-O sur l’usage de la contrainte
-
-Art. 33
-
-364.3
-
-Formation particulière pour les rapatriements par voie aérienne
-
-1 Le DFJP règle la formation des personnes chargées de rapatriements par voie
-
-aérienne. Il peut recourir à l’ISP pour mettre en œuvre la formation.
-2 La formation comprend en particulier les aspects suivants:
-
-a.
-
-préparation du vol et opérations à l’aéroport;
-
-b.
-
-communication et gestion des conflits;
-
-c.
-
-protection des données en matière d’asile;
-
-d.
-
-différences culturelles;
-
-e.
-
-éthique professionnelle;
-
-f.
-
-usage des moyens de contrainte;
-
-g.
-
-relations entre l’équipage et l’escorte;
-
-h.
-
-identification des situations d’urgence et premiers secours.
-
-3 Avant d’adopter le programme de formation, le DFJP consulte le groupe de travail
-
-interdépartemental prévu par l’art. 32, al. 2.
-Art. 34
-
-Soutien à la formation
-
-La Confédération verse aux cantons un forfait journalier de 180 francs par participant pour la formation des membres de l’escorte et des chefs d’équipe dans le
-domaine des rapatriements par voie aérienne.
-Art. 35
-
-Formation du personnel des entreprises de sécurité privées
-
-1 Si la législation prévoit que des entreprises de sécurité privées peuvent être char-
-
-gées de tâches en matière de protection, la formation de leur personnel doit respecter
-les dispositions de l’ordonnance du 24 juin 2015 sur l’engagement d’entreprises de
-sécurité5.6
-2 Les dispositions applicables au personnel de sécurité des entreprises de transport
-
-sont réservées.
-
-Chapitre 5
-
-Dispositions finales
-
-Art. 36
-
-Modification du droit en vigueur
+###### Art. 36 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée en annexe.
 
-5
-6
+###### Art. 37 Dispositions transitoires
 
-RS 124
-Nouvelle teneur selon l’art. 14 al. 2 de l’O du 24 juin 2015 sur l’engagement d’entreprises
-de sécurité, en vigueur depuis le 1er sept. 2015 (RO 2015 2333).
+<sup>1</sup> Les groupes de travail interdépartementaux prévus par les art. 13, al. 1, let. a, et 32, al. 2, entrent en fonction trois mois au plus tard après l’entrée en vigueur de la présente ordonnance.
 
-9
+<sup>2</sup> Pendant un an à compter de l’entrée en vigueur de la présente ordonnance, l’aptitude au service des moyens de contrainte est déterminée par les recommandations de la CTPS.
 
-364.3
-Art. 37
+<sup>3</sup> Les départements concernés adaptent au nouveau droit leurs règlements et directives relatifs à la formation, un an au plus tard après l’entrée en vigueur de la présente ordonnance.
 
-Coordination et prestation de service de la police
+###### Art. 38 Rapport sur l’évaluation des dispositifs incapacitants
 
-Dispositions transitoires
+<sup>1</sup> Deux ans après l’entrée en vigueur de la présente loi, le DFJP soumet au Conseil fédéral un rapport sur l’utilisation des dispositifs incapacitants.
 
-1 Les groupes de travail interdépartementaux prévus par les art. 13, al. 1, let. a, et 32,
+<sup>2</sup> Le rapport est transmis aux commissions compétentes de l’Assemblée fédérale.
 
-al. 2, entrent en fonction trois mois au plus tard après l’entrée en vigueur de la
-présente ordonnance.
-2 Pendant
+###### Art. 39 Entrée en vigueur
 
-un an à compter de l’entrée en vigueur de la présente ordonnance,
-l’aptitude au service des moyens de contrainte est déterminée par les recommandations de la CTPS.
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2009.
 
-3 Les départements concernés adaptent au nouveau droit leurs règlements et direc-
-
-tives relatifs à la formation, un an au plus tard après l’entrée en vigueur de la présente ordonnance.
-Art. 38
-
-Rapport sur l’évaluation des dispositifs incapacitants
-
-1 Deux ans après l’entrée en vigueur de la présente loi, le DFJP soumet au Conseil
-
-fédéral un rapport sur l’utilisation des dispositifs incapacitants.
-2 Le rapport est transmis aux commissions compétentes de l’Assemblée fédérale.
-
-Art. 39
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2009.
-
-10
-
-O sur l’usage de la contrainte
-
-364.3
 Annexe
+
 (art. 36)
 
-Modifications du droit en vigueur
-…7
+# Modifications du droit en vigueur
 
-7
+…[^8]
 
-Les mod. peuvent être consultées au RO 2008 5475.
-
-11
-
-364.3
-
-12
-
-Coordination et prestation de service de la police
+[^1]: RS 364
+[^2]: RS 514.541
+[^3]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^4]: RS 142.281
+[^5]: La nouvelle teneur selon le ch. I 14 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017, ne concerne que le texte allemand (RO 2017 563).
+[^6]: RS 124
+[^7]: Nouvelle teneur selon l’art. 14 al. 2 de l’O du 24 juin 2015 sur l’engagement d’entreprises de sécurité, en vigueur depuis le 1er sept. 2015 (RO 2015 2333).
+[^8]: Les mod. peuvent être consultées au RO 2008 5475.
