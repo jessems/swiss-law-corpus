@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "894b"
 title: "Verordnung zum Gesetz über soziale Einrichtungen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/180983/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/180986/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32113"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 894b
 Verordnung
 zum Gesetz über soziale Einrichtungen
-vom 11. Dezember 2007 (Stand 1. Januar 2017)
+vom 11. Dezember 2007 (Stand 1. März 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 4 Absatz 1a, 5 Absatz 2c und d, 9 Absatz 2, 12 Absatz 2, 13 Absatz 3,
@@ -188,8 +188,7 @@ Nr. 894b
 
 Leistungsvereinbarungen
 Die Dienststelle Soziales und Gesellschaft handelt auf der Grundlage der Anerkennung
-und des Leistungsauftrages mit den anerkannten sozialen Einrichtungen jährlich eine
-Leistungsvereinbarung aus und stellt dem Gesundheits- und Sozialdepartement Antrag.
+und des Leistungsauftrages mit den anerkannten sozialen Einrichtungen eine Leistungsvereinbarung aus und stellt dem Gesundheits- und Sozialdepartement Antrag. *
 1
 
 3 Anerkennung
@@ -518,7 +517,7 @@ Sie sind auf die neue Rechnung vorzutragen.
 1
 
 Grundsätze
-Die Leistungspauschale wird jährlich in der Leistungsvereinbarung festgelegt.
+Die Leistungspauschale wird in der Leistungsvereinbarung festgelegt. *
 
 2
 
@@ -812,10 +811,12 @@ Nr. 894b
 Element
 Erlass
 Ingress
+§ 7 Abs. 1
 § 14 Abs. 1
 § 19 Abs. 1, a.
 § 19 Abs. 1, a., 1.
 § 19 Abs. 1, a., 2.
+§ 26 Abs. 1
 § 28
 § 29
 § 31 Abs. 2
@@ -825,10 +826,12 @@ Ingress
 Beschlussdatum
 11.12.2007
 15.12.2009
+17.02.2017
 15.12.2009
 09.12.2014
 20.12.2016
 20.12.2016
+17.02.2017
 15.12.2009
 15.12.2009
 15.12.2009
@@ -838,10 +841,12 @@ Beschlussdatum
 Inkrafttreten
 01.01.2008
 01.01.2010
+01.03.2017
 01.01.2010
 01.01.2015
 01.01.2017
 01.01.2017
+01.03.2017
 01.01.2010
 01.01.2010
 01.01.2010
@@ -856,6 +861,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 geändert
 eingefügt
@@ -864,10 +871,12 @@ geändert
 Fundstelle G
 G 2007 544
 G 2009 468
+G 2017-046
 G 2009 468
 G 2014 421
 G 2016-73
 G 2016-73
+G 2017-046
 G 2009 468
 G 2009 468
 G 2009 468
@@ -891,6 +900,8 @@ Beschlussdatum
 09.12.2014
 20.12.2016
 20.12.2016
+17.02.2017
+17.02.2017
 
 Inkrafttreten
 01.01.2008
@@ -904,6 +915,8 @@ Inkrafttreten
 01.01.2015
 01.01.2017
 01.01.2017
+01.03.2017
+01.03.2017
 
 Element
 Erlass
@@ -917,6 +930,8 @@ Ingress
 § 19 Abs. 1, a.
 § 19 Abs. 1, a., 1.
 § 19 Abs. 1, a., 2.
+§ 7 Abs. 1
+§ 26 Abs. 1
 
 Änderung
 Erstfassung
@@ -926,6 +941,8 @@ geändert
 aufgehoben
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -943,3 +960,5 @@ G 2010 358
 G 2014 421
 G 2016-73
 G 2016-73
+G 2017-046
+G 2017-046
