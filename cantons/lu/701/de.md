@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "701"
 title: "Umweltschutzverordnung"
 lang: "de"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/61131/de"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/61134/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11558"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 701
 Umweltschutzverordnung
 (USV)
-vom 15. Dezember 1998 (Stand 1. März 2016)
+vom 15. Dezember 1998 (Stand 1. März 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz
@@ -532,8 +532,43 @@ Die anrechenbaren Sanierungskosten werden nach Bundesrecht bestimmt.
 
 Deponien und Standorte müssen zur Ablagerung von Siedlungsabfällen geschaffen und
 betrieben worden sein, damit Kantonsbeiträge gemäss § 32 Absatz 1c EGUSG geleistet
-werden können. Diese betragen maximal 20 Prozent der anrechenbaren
-Sanierungskosten.
+werden können. Diese betragen maximal 20 Prozent der anrechenbaren Sanierungskosten.
+
+§ 32a *
+
+Ausfallkosten
+Die Sonderabgabe zur Finanzierung der Ausfallkosten sowie der Kosten, welche die
+Gemeinden als Verursacherinnen zu tragen haben, beträgt pro abgabepflichtige Person 12 Franken. Sie wird von den Gemeinden jährlich mit der Steuerrechnung (Schlussrechnung) erhoben. Die in Rechnung gestellten Sonderabgaben werden den Gemeinden in den Steuerabrechnungen gutgeschrieben. *
+1
+
+2
+
+Abgabepflichtig sind die unbeschränkt steuerpflichtigen natürlichen und juristischen
+Personen. Als abgabepflichtige natürliche Personen gelten Personen, die eine Personalsteuer nach § 230 des Steuergesetzes (StG) vom 22. November 199914 zu entrichten haben. Bei Ehegatten und eingetragenen Partnern ist die Sonderabgabe von beiden Partnern zu entrichten. Von der Abgabepflicht ausgenommen sind: *
+a. * quellensteuerpflichtige Personen nach den §§ 101 ff. StG,
+b. * Vereine, Stiftungen und die übrigen juristischen Personen nach § 63 Absatz 1b
+StG.
+3
+Die Dienststelle Finanzen stellt den Gemeinden jeweils zu Beginn eines Jahres 11
+Franken pro abgabepflichtige Person in ihrer Gemeinde gemäss dem von der Dienststelle Steuern gemeldeten Registerbestand per Ende des Vorjahres in Rechnung und leitet
+die Einnahmen auf ein dafür eingerichtetes Konto weiter, das vom Kanton treuhänderisch verwaltet wird. 1 Franken der Sonderabgabe gemäss Absatz 1 verbleibt den
+Gemeinden zur Deckung ihres Aufwandes für die Erhebung der Sonderabgabe und zur
+Deckung der Abschreibungen. *
+4
+
+Die Auszahlung an die Gemeinde zur Finanzierung der Ausfallkosten sowie der
+Kosten, welche sie als Verursacherin zu tragen hat, erfolgt im Rahmen der vorhandenen
+dafür reservierten Mittel gestützt auf einen Kostentragungsentscheid der zuständigen
+Stelle des Kantons. Sofern nicht genügend reservierte Mittel für die Rückerstattung an
+die Gemeinde vorhanden sind, erfolgt später eine Nachzahlung des noch offenen Betrags. *
+
+14
+
+SRL Nr. 620
+
+Nr. 701
+
+11
 
 6 Bodenschutz
 § 33
@@ -543,7 +578,7 @@ Die Dienststelle Umwelt und Energie vollzieht die Massnahmen gemäss Artikel 33 
 Umweltschutzgesetzes, soweit keine anderen Zuständigkeiten festgelegt sind.
 1
 
-Das Bau-, Umwelt- und Wirtschaftsdepartement 14 entscheidet über weiter gehende
+Das Bau-, Umwelt- und Wirtschaftsdepartement 15 entscheidet über weiter gehende
 Massnahmen, Nutzungseinschränkungen und Sanierungen nach Artikel 34 des Umweltschutzgesetzes.
 2
 
@@ -562,23 +597,13 @@ Gewachsener Boden kann auf geeigneten Standorten zwischengelagert werden.
 
 Die Dienststelle Umwelt und Energie berät Interessierte bei der Einrichtung von Bodenbörsen.
 
-14
-
-Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
-(G 2003 89), wurde in den §§ 33, 36 und 41 die Bezeichnung «Bau- und Verkehrsdepartement»
-durch «Bau-, Umwelt- und Wirtschaftsdepartement» ersetzt.
-
-Nr. 701
-
-11
-
 7 Umweltgefährdende Stoffe
 § 35
 
 Zuständigkeit der Dienststelle Lebensmittelkontrolle und Verbraucherschutz
 1
 Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz vollzieht die Bestimmungen nach der Verordnung zur Reduktion von Risiken beim Umgang mit bestimmten
-besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung) vom 18. Mai 200515. *
+besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung) vom 18. Mai 200516. *
 2
 
 …*
@@ -594,6 +619,19 @@ Besondere Zuständigkeiten
 Das Bau-, Umwelt- und Wirtschaftsdepartement nimmt die Aufgaben im Zusammenhang mit der Verwendung umweltgefährdender Stoffe (Pflanzenbehandlungsmittel)
 an National- und Kantonsstrassen wahr.
 1
+
+15
+
+16
+
+Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
+(G 2003 89), wurde in den §§ 33, 36 und 41 die Bezeichnung «Bau- und Verkehrsdepartement»
+durch «Bau-, Umwelt- und Wirtschaftsdepartement» ersetzt.
+SR 814.81. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+
+12
+
+Nr. 701
 
 2
 
@@ -615,14 +653,7 @@ Katastrophenschutz (Art. 10 USG) wahr, soweit sie nicht in die Zuständigkeit an
 Dienststellen fallen und in dieser Verordnung keine anderslautenden Bestimmungen enthalten sind.
 1
 
-15
-
-SR 814.81. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-
-12
 2
-
-Nr. 701
 
 Es unterhält einen Pikettdienst für Öl- und Chemieunfälle.
 
@@ -635,14 +666,24 @@ führt den Kataster für umweltgefährdende Stoffe (Risikokataster).
 
 2
 
-In der Arbeitsgruppe sind die Gebäudeversicherung, die Dienststelle Lebensmittelkontrolle und Verbraucherschutz, die Dienststelle Wirtschaft und Arbeit 16 sowie die Dienststelle Umwelt und Energie vertreten; die Leitung obliegt der Dienststelle Umwelt und
+In der Arbeitsgruppe sind die Gebäudeversicherung, die Dienststelle Lebensmittelkontrolle und Verbraucherschutz, die Dienststelle Wirtschaft und Arbeit 17 sowie die Dienststelle Umwelt und Energie vertreten; die Leitung obliegt der Dienststelle Umwelt und
 Energie.
 
 § 39
 1
 
+17
+
 Meldestelle
 Die Einsatzzentrale der Luzerner Polizei ist die Meldestelle gemäss Bundesrecht.
+
+Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und
+der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April
+2004 (G 2004 76), wurde die Bezeichnung «Amt für Industrie, Gewerbe und Handel» durch «Dienststelle Wirtschaft und Arbeit» ersetzt.
+
+Nr. 701
+
+13
 
 § 40
 
@@ -663,21 +704,8 @@ Gefahrengutbeauftragtenverordnung
 Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz vollzieht im Bereich der
 Strasse die Verordnung über Gefahrengutbeauftragte für die Beförderung gefährlicher
 Güter auf Strasse, Schiene und Gewässern (Gefahrengutbeauftragtenverordnung) vom
-15. Juni 200117.
+15. Juni 200118.
 1
-
-16
-
-17
-
-Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und
-der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April
-2004 (G 2004 76), wurde die Bezeichnung «Amt für Industrie, Gewerbe und Handel» durch «Dienststelle Wirtschaft und Arbeit» ersetzt.
-SR 741.622
-
-Nr. 701
-
-13
 
 8.2 Öl-, Chemie- und Strahlenwehr
 § 42
@@ -695,7 +723,7 @@ Emmen, Hochdorf, Sursee, Wolhusen, Willisau, Schüpfheim.
 
 Das kantonale Feuerwehrinspektorat teilt den Feuerwehren die Einsatzgebiete zu.
 
-Das Justiz- und Sicherheitsdepartement 18 kann mit ausserkantonalen Stützpunkten Absprachen über Gebietszuteilungen treffen. *
+Das Justiz- und Sicherheitsdepartement 19 kann mit ausserkantonalen Stützpunkten Absprachen über Gebietszuteilungen treffen. *
 4
 
 § 43
@@ -709,7 +737,18 @@ Der Regierungsrat ernennt Kantonsexpertinnen und -experten für die Öl-, die Ch
 Ihre Aufgaben werden in einem Pflichtenheft festgelegt, das vom Justiz- und Sicherheitsdepartement genehmigt werden muss. *
 3
 
+18
+19
+
 Der Regierungsrat legt die Entschädigung im Einzelfall fest.
+SR 741.622
+Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
+(G 2003 89), wurde in den §§ 42–44 die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und
+Sicherheitsdepartement» ersetzt.
+
+14
+
+Nr. 701
 
 § 44
 
@@ -738,16 +777,6 @@ auf Begehren der Orts- oder der Betriebsfeuerwehr oder der Polizei.
 Rechnungsführung
 Die Kosten für einen Einsatz der Orts- oder der Betriebsfeuerwehr stellen die Gemeinden direkt der Verursacherin oder dem Verursacher in Rechnung.
 1
-
-18
-
-Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
-(G 2003 89), wurde in den §§ 42–44 die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und
-Sicherheitsdepartement» ersetzt.
-
-14
-
-Nr. 701
 
 2
 
@@ -779,6 +808,11 @@ Projekte, die der Umweltverträglichkeitsprüfung unterliegen, müssen gemäss d
 
 Die Umweltschutzfachstelle nimmt zu Voruntersuchung und Pflichtenheft innert einem
 Monat Stellung. *
+
+Nr. 701
+
+15
+
 3
 
 Sie beurteilt den Umweltverträglichkeitsbericht nach dem Eingang der Auflageergebnisse in der Regel innert zwei Monaten und nach dem Eingang der Stellungnahmen des
@@ -792,7 +826,7 @@ Regel innert einem Monat. *
 Bei Anfragen und ähnlichen Eingaben sind 90 Prozent der Fälle im Jahr innert 10
 Arbeitstagen zu erledigen. Bei Gesuchen sind 90 Prozent der Fälle im Jahr innert 30
 Arbeitstagen mit Entscheid zu erledigen.
-Bei Baubewilligungsverfahren gelten die in § 68 der Planungs- und Bauverordnung 19
+Bei Baubewilligungsverfahren gelten die in § 68 der Planungs- und Bauverordnung 20
 genannten Fristen.
 2
 
@@ -800,14 +834,6 @@ genannten Fristen.
 
 Bei der Ermittlung der Behandlungsdauer der einzelnen Fälle sind die für die Behebung von gerügten Mängeln des Gesuchs benötigten Arbeitstage und solche während
 Sistierungen nicht mitzurechnen.
-19
-
-SRL Nr. 736
-
-Nr. 701
-
-15
-
 4
 
 Werden die in Absatz 1 vorgegebenen Erreichungsgrade unterschritten, sind organisatorische Massnahmen vorzusehen.
@@ -817,7 +843,7 @@ Werden die in Absatz 1 vorgegebenen Erreichungsgrade unterschritten, sind organi
 
 Übergangsbestimmung
 Die Rückstellungen gemäss § 60 der Umweltschutzverordnung vom 29. September
-198920 werden von der Dienststelle Umwelt und Energie verwaltet und zur Anschaffung
+198921 werden von der Dienststelle Umwelt und Energie verwaltet und zur Anschaffung
 von Ausrüstungen für die Ölwehr weiterverwendet.
 1
 
@@ -828,28 +854,36 @@ Ausrüstungsgegenstände der ehemaligen Ölwehrstützpunkte werden auf die verbl
 § 51
 1
 
-Die Umweltschutzverordnung vom 29. September 198921 wird aufgehoben.
-
-§ 52
-1
-
 20
 21
 22
 
 Aufhebung eines Erlasses
 
-Inkrafttreten
+Die Umweltschutzverordnung vom 29. September 198922 wird aufgehoben.
 
-Die Verordnung tritt am 1. Januar 1999 in Kraft 22. Sie ist zu veröffentlichen.
-
+SRL Nr. 736
 K 1989 1865 und G 1990 1 (SRL Nr. 701)
 K 1989 1865 und G 1990 1 (SRL Nr. 701)
-Vom Bund genehmigt am 24. Februar 1999.
 
 16
 
 Nr. 701
+
+§ 52
+1
+
+23
+
+Inkrafttreten
+
+Die Verordnung tritt am 1. Januar 1999 in Kraft 23. Sie ist zu veröffentlichen.
+
+Vom Bund genehmigt am 24. Februar 1999.
+
+Nr. 701
+
+17
 
 Änderungstabelle - nach Paragraf
 Element
@@ -868,6 +902,13 @@ Erlass
 § 29 Abs. 2
 § 31 Abs. 2
 § 31a
+§ 32a
+§ 32a Abs. 1
+§ 32a Abs. 2
+§ 32a Abs. 2, a.
+§ 32a Abs. 2, b.
+§ 32a Abs. 3
+§ 32a Abs. 4
 § 35 Abs. 1
 § 35 Abs. 2
 § 36 Abs. 3
@@ -899,6 +940,13 @@ Beschlussdatum
 16.09.2014
 23.03.2004
 16.09.2014
+17.02.2017
+27.06.2017
+27.06.2017
+27.06.2017
+27.06.2017
+27.06.2017
+27.06.2017
 29.01.2016
 29.01.2016
 29.01.2016
@@ -930,6 +978,13 @@ Inkrafttreten
 01.10.2014
 01.04.2004
 01.10.2014
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
 01.03.2016
 01.03.2016
 01.03.2016
@@ -958,6 +1013,13 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -992,6 +1054,13 @@ G 2016 3
 G 2014 352
 G 2004 166
 G 2014 352
+G 2017-043
+G 2017-073
+G 2017-073
+G 2017-073
+G 2017-073
+G 2017-073
+G 2017-073
 G 2016 3
 G 2016 3
 G 2016 3
@@ -1007,9 +1076,9 @@ G 2008 411
 G 2009 276
 G 2013 523
 
-Nr. 701
+18
 
-17
+Nr. 701
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1042,6 +1111,13 @@ Beschlussdatum
 29.01.2016
 29.01.2016
 29.01.2016
+17.02.2017
+27.06.2017
+27.06.2017
+27.06.2017
+27.06.2017
+27.06.2017
+27.06.2017
 
 Inkrafttreten
 01.01.1999
@@ -1073,6 +1149,13 @@ Inkrafttreten
 01.03.2016
 01.03.2016
 01.03.2016
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
+01.03.2017
 
 Element
 Erlass
@@ -1104,6 +1187,13 @@ Anhang 1
 § 35 Abs. 1
 § 35 Abs. 2
 § 36 Abs. 3
+§ 32a
+§ 32a Abs. 1
+§ 32a Abs. 2
+§ 32a Abs. 2, a.
+§ 32a Abs. 2, b.
+§ 32a Abs. 3
+§ 32a Abs. 4
 
 Änderung
 Erstfassung
@@ -1135,6 +1225,13 @@ geändert
 geändert
 aufgehoben
 geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
 
 Fundstelle G
 G 1998 553
@@ -1166,6 +1263,13 @@ G 2016 3
 G 2016 3
 G 2016 3
 G 2016 3
+G 2017-043
+G 2017-073
+G 2017-073
+G 2017-073
+G 2017-073
+G 2017-073
+G 2017-073
 
 Nr. 701-A1
 
