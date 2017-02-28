@@ -4,18 +4,15 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/23"
 title: "Ordonnance du 6 décembre 2013 sur le traitement des données signalétiques biométriques"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-23-20150101-fr-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20170301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-23-20170301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance
-sur le traitement des données signalétiques
-biométriques
-
 361.3
-
-du 6 décembre 2013 (Etat le 1er janvier 2015)
+Ordonnance
+sur le traitement des données signalétiques biométriques
+du 6 décembre 2013 (Etat le 1er mars 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 354, al. 4, du code pénal1,
@@ -65,6 +62,14 @@ d.
 
 les signalements.
 
+Art. 3
+
+Tâches de fedpol
+
+1 Les services compétents de fedpol traitent des données signalétiques lorsqu’ils
+
+accomplissent les tâches suivantes:
+
 RO 2014 163
 1
 RS 311.0
@@ -76,15 +81,9 @@ RS 631.01
 1
 
 361.3
-Art. 3
 
 Coordination et prestation de service de la police
 
-Tâches de fedpol
-
-1 Les services compétents de fedpol traitent des données signalétiques lorsqu’ils
-
-accomplissent les tâches suivantes:
 a.
 
 gestion du système automatique d’identification des empreintes digitales
@@ -153,25 +152,25 @@ c.
 
 le service de l’Office fédéral de la justice chargé de l’entraide judiciaire
 internationale;
-ISO/IEC 17025: 2005 Exigences générales concernant la compétence des laboratoires
-d’étalonnages et d’essais. Les normes peuvent être consultées gratuitement auprès de
-fedpol ou peuvent être obtenues auprès de l’Association suisse de normalisation (SNV),
-Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
-La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
-été tenu compte de cette mod. dans tout le texte.
-
-Traitement des données signalétiques biométriques. O
 
 d.
-
-361.3
 
 les services de l’Administration fédérale des douanes chargés de l’identification de personnes;
 
 e.
 
 les représentations suisses à l’étranger chargées de délivrer des visas;
+ISO/IEC 17025: 2005 Exigences générales concernant la compétence des laboratoires
+d’étalonnages et d’essais. Les normes peuvent être consultées gratuitement auprès de
+fedpol ou peuvent être obtenues auprès de l’Association suisse de normalisation (SNV),
+Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
+été tenu compte de cette mod. dans tout le texte.
+
+Traitement des données signalétiques biométriques. O
+
+361.3
 
 f.
 
@@ -230,11 +229,18 @@ enregistrées.
 4 Afin de documenter le processus d’analyse et d’assurer la qualité, les données
 
 relatives au processus et au cas peuvent être enregistrées en plus des données signalétiques biométriques.
+Art. 8
 
+Contenu d’AFIS
+
+1 Sont enregistrées dans AFIS après comparaison:
+
+a.
 6
 7
 8
 
+les données signalétiques biométriques saisies:
 RS 235.1
 RS 235.1
 RS 152.1
@@ -245,18 +251,13 @@ RS 152.1
 
 Coordination et prestation de service de la police
 
-Art. 8
+1.
+2.
+3.
 
-Contenu d’AFIS
-
-1 Sont enregistrées dans AFIS après comparaison:
-
-a.
-
-les données signalétiques biométriques saisies:
-1. aux fins de l’établissement de l’identité de personnes durant la procédure préliminaire conformément au code de procédure pénale9,
-2. dans le cadre d’investigations visant à élucider une infraction, ou
-3. par des autorités policières suisses ou étrangères dans le cadre de
+aux fins de l’établissement de l’identité de personnes durant la procédure préliminaire conformément au code de procédure pénale9,
+dans le cadre d’investigations visant à élucider une infraction, ou
+par des autorités policières suisses ou étrangères dans le cadre de
 l’assistance administrative internationale;
 
 b.
@@ -298,8 +299,8 @@ des empreintes de deux doigts.
 
 Art. 10
 
-Données dactyloscopiques des personnes autorisées à se rendre
-sur les lieux d’une infraction
+Données dactyloscopiques des personnes autorisées à se rendre sur
+les lieux d’une infraction
 
 1 Les autorités cantonales et fédérales peuvent prélever les données dactyloscopiques
 
@@ -307,6 +308,10 @@ des personnes qui accomplissent des tâches dans les domaines de la police techn
 et scientifique et de la collecte des éléments de preuve, dans la mesure où cela est
 nécessaire pour distinguer leurs traces des autres traces prélevées sur le lieu d’une
 infraction.
+2 Les autorités transmettent au service chargé de la gestion d’AFIS les données
+
+mentionnées à l’al. 1, accompagnées d’un numéro d’identification. Les données
+personnelles ne sont pas transmises.
 9
 
 4
@@ -317,10 +322,6 @@ Traitement des données signalétiques biométriques. O
 
 361.3
 
-2 Les autorités transmettent au service chargé de la gestion d’AFIS les données
-
-mentionnées à l’al. 1, accompagnées d’un numéro d’identification. Les données
-personnelles ne sont pas transmises.
 3 Le service chargé de la gestion d’AFIS enregistre les données dactyloscopiques
 
 dans un index indépendant du système d’information.
@@ -355,10 +356,6 @@ Art. 14
 Sécurité des données
 
 La sécurité des données est garantie par:
-
-10
-11
-
 a.
 
 l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des
@@ -367,6 +364,17 @@ données10;
 b.
 
 l’ordonnance du 9 décembre 2011 sur l’informatique et la télécommunication dans l’administration fédérale11.
+
+Section 3
+Traitement des données dans d’autres systèmes d’information
+Art. 15
+1 Le numéro de contrôle du processus, ainsi que les données personnelles correspon-
+
+dantes ou les données relatives au cas, sont traités dans IPAS ou dans le système
+d’information central sur la migration (SYMIC) du SEM.
+
+10
+11
 
 RS 235.11
 RS 172.010.58
@@ -377,13 +385,6 @@ RS 172.010.58
 
 Coordination et prestation de service de la police
 
-Section 3
-Traitement des données dans d’autres systèmes d’information
-Art. 15
-1 Le numéro de contrôle du processus, ainsi que les données personnelles correspon-
-
-dantes ou les données relatives au cas, sont traités dans IPAS ou dans le système
-d’information central sur la migration (SYMIC) du SEM.
 2 Le service chargé de la gestion d’AFIS relie le numéro de contrôle du processus
 
 aux autres données personnelles ou relatives à une trace contenues dans IPAS ou
@@ -431,11 +432,7 @@ issues d’IPAS:
 16. résultat de la comparaison de données dactyloscopiques ou de profils
 d’ADN, déjà effectuée dans le cadre de demandes d’identification antérieures, avec identification positive («hit»);
 
-Traitement des données signalétiques biométriques. O
-
 c.
-
-361.3
 
 issues du SYMIC:
 1. numéro personnel,
@@ -443,13 +440,22 @@ issues du SYMIC:
 3. prénoms,
 4. date de naissance,
 5. sexe,
-6. nationalité,
-7. nom d’emprunt,
-8. numéro de contrôle du processus,
-9. canton auquel le requérant a été attribué (procédure relevant du droit de
+
+Traitement des données signalétiques biométriques. O
+
+361.3
+
+6.
+7.
+8.
+9.
+
+nationalité,
+nom d’emprunt,
+numéro de contrôle du processus,
+canton auquel le requérant a été attribué (procédure relevant du droit de
 l’asile),
 10. autorité, lieu et date du relevé des empreintes digitales (procédure relevant du droit des étrangers).
-
 2 Lorsque des empreintes digitales relevées par des services de police étrangers
 
 concordent avec celles enregistrées par le SEM, ce dernier décide s’il est licite de
@@ -461,8 +467,8 @@ Effacement des données
 
 Art. 17
 
-Effacement des données signalétiques biométriques saisies
-dans le cadre d’une procédure pénale
+Effacement des données signalétiques biométriques saisies dans le
+cadre d’une procédure pénale
 
 1 Le service chargé de la gestion d’AFIS efface les données signalétiques biomé-
 
@@ -505,14 +511,6 @@ cinq ans après une réprimande, la fin d’une prestation personnelle ou le
 paiement d’une amende au sens des art. 22 à 24 du droit pénal des mineurs
 du 20 juin 2003 (DPMin)12;
 
-RS 311.1
-
-7
-
-361.3
-
-Coordination et prestation de service de la police
-
 h.
 
 cinq ans après l’expiration du délai d’épreuve en cas de sursis à l’exécution
@@ -528,17 +526,20 @@ j.
 
 dix ans après l’exécution d’une privation de liberté au sens de l’art. 25
 DPMin;
+RS 311.1
 
+7
+
+361.3
 k.
+
+Coordination et prestation de service de la police
 
 dix ans après la cessation d’un placement au sens de l’art. 15 DPMin;
 
-l.13
-
-dix ans après la fin d’une interdiction d’exercer une activité au sens de
+l.13 dix ans après la fin d’une interdiction d’exercer une activité au sens de
 l’art. 67 du code pénal, de l’art. 50 du code pénal militaire du 13 juin 1927
 (CPM)14 ou de l’art. 16a, al. 1, DPMin;
-
 m.15 dix ans après la fin d’une interdiction de contact ou d’une interdiction géographique au sens de l’art. 67b du code pénal, de l’art. 50b CPM ou de
 l’art. 16a, al. 2, DPMin.
 2 Dans les cas visés à l’al. 1, let. c et d, les données ne sont pas effacées lorsque
@@ -555,10 +556,13 @@ b.
 
 en cas de matériel signalétique étranger, 30 ans après sa saisie dans IPAS.
 
-4 Lorsque la personne purge une peine privative de liberté, est internée ou se voit
+4 Lorsque la personne purge une peine privative de liberté, est internée, se voit
 
-appliquer une mesure thérapeutique, fedpol efface ses données 20 ans après la libération de la peine privative de liberté ou de l’internement, ou encore après la fin de
-la mesure thérapeutique en question.
+appliquer une mesure thérapeutique ou a été expulsée au sens de l’art. 66a ou 66abis
+du code pénal16 ou 49a ou 49abis du code pénal militaire du 13 juin 192717, fedpol
+efface ses données 20 ans après la libération de la peine privative de liberté ou de
+l’internement, ou après la fin de la mesure thérapeutique en question ou de la durée
+d’expulsion.18
 Art. 18
 
 Détails de l’effacement
@@ -575,9 +579,13 @@ est consigné dans le procès-verbal de journalisation tandis que les données s
 triques d’une personne déterminée dans IPAS, sur la base des informations qui y
 sont enregistrées, que ces données ont permis d’établir une concordance avec une
 trace, l’effacement des données est communiqué au canton possédant cette trace.
+
 13
 14
 15
+16
+17
+18
 
 8
 
@@ -586,6 +594,10 @@ Introduite par le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv.
 RS 321.0
 Introduite par le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 4479).
+RS 311.0
+RS 321.0
+Nouvelle teneur selon le ch. I 12 de l’O du 1er fév. 2017 sur la mise en oeuvre de
+l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
 
 Traitement des données signalétiques biométriques. O
 
@@ -606,8 +618,8 @@ requérante demande au service chargé de la gestion d’AFIS d’effacer les do
 gère.
 Art. 20
 
-Effacement de traces et des données signalétiques biométriques
-de personnes décédées
+Effacement de traces et des données signalétiques biométriques de
+personnes décédées
 
 Fedpol efface une trace et les données signalétiques biométriques d’une personne
 décédée et les données relatives au cas:
@@ -676,7 +688,7 @@ Art. 23
 Traitement des communications d’effacement
 
 Le service chargé de la gestion d’AFIS efface conformément à la communication
-prévue à l’art. 22 les données dans le système IPAS en vertu de l’art. 9 de l’ordonnance IPAS du 15 octobre 200816. Parallèlement, il fait effacer les données signalétiques biométriques dans AFIS.
+prévue à l’art. 22 les données dans le système IPAS en vertu de l’art. 9 de l’ordonnance IPAS du 15 octobre 200819. Parallèlement, il fait effacer les données signalétiques biométriques dans AFIS.
 
 Section 6
 
@@ -687,7 +699,7 @@ Art. 24
 Abrogation d’un autre acte
 
 L’ordonnance du 21 novembre 2001 sur le traitement des données signalétiques
-biométriques17 est abrogée.
+biométriques20 est abrogée.
 Art. 25
 
 Modification d’autres actes
@@ -713,8 +725,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er septembre 2014.
 
-16
-17
+19
+20
 
 10
 
@@ -730,9 +742,9 @@ Annexe
 
 Modification d’autres actes
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…18
+…21
 
-18
+21
 
 Les mod. peuvent être consultées au RO 2014 163.
 

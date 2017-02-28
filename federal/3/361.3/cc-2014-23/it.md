@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/23"
 title: "Ordinanza del 6 dicembre 2013 sul trattamento dei dati segnaletici di natura biometrica"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-23-20150101-it-pdf-a.pdf"
+version: "2017-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20170301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-23-20170301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ di natura biometrica
 
 361.3
 
-del 6 dicembre 2013 (Stato 1° gennaio 2015)
+del 6 dicembre 2013 (Stato 1° marzo 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 354 capoverso 4 del Codice penale1,
@@ -162,7 +162,7 @@ taratura. Le norme possono essere consultate gratuitamente presso fedpol o richi
 all’Associazione svizzera di normalizzazione (SNV), Bürglistr. 29, 8400 Winterthur,
 www.snv.ch.
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal
 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
 
 Trattamento dei dati segnaletici di natura biometrica. O
@@ -537,10 +537,12 @@ b.
 in caso di materiale segnaletico estero, 30 anni dopo la registrazione in
 IPAS.
 
-4 In caso di esecuzione di una pena detentiva, di internamento o di misure terapeuti-
+4 In caso di esecuzione di una pena detentiva, di internamento, di misure terapeuti-
 
-che, fedpol cancella i dati 20 anni dopo la liberazione dalla pena detentiva o
-dall’internamento o dopo l’esecuzione della misura.
+che o di espulsione ai sensi dell’articolo 66a o 66abis del Codice penale16 oppure
+dell’articolo 49a o 49abis del Codice penale militare del 13 giugno 192717, fedpol
+cancella i dati 20 anni dopo la liberazione dalla pena detentiva o dall’internamento o
+dopo l’esecuzione della misura terapeutica o la fine dell’espulsione.18
 Art. 18
 
 Dettagli sulla cancellazione
@@ -562,23 +564,31 @@ Cancellazioni subordinate a consenso
 chiede il consenso dell’autorità giudiziaria competente. Quest’ultima può negare il
 consenso se sussiste il sospetto concreto di un crimine o di un delitto non caduto in
 prescrizione o se si teme una recidiva.
+
+15
+16
+17
+18
+
+8
+
+Introdotta dal n. I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4479).
+RS 311.0
+RS 321.0
+Nuovo testo giusta il n. I 12 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione
+giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+
+Trattamento dei dati segnaletici di natura biometrica. O
+
+361.3
+
 2 Non appena dispone del consenso dell’autorità giudiziaria competente, l’autorità
 
 committente chiede al servizio competente per la gestione di AFIS di cancellare i
 dati.
 3 Si può prescindere dal chiedere il consenso a un’autorità estera.
 
-15
-
-8
-
-Introdotta dal n. I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4479).
-
-Trattamento dei dati segnaletici di natura biometrica. O
-
 Art. 20
-
-361.3
 
 Cancellazione di tracce e dei dati segnaletici di natura biometrica
 di persone decedute
@@ -641,28 +651,24 @@ le autorità di perseguimento penale.
 cui si verifica o diviene nota la circostanza determinante per la cancellazione.
 3 I Cantoni stabiliscono un servizio centrale incaricato di eseguire la comunicazione.
 
-Art. 23
-
-Trattamento delle comunicazioni di cancellazione
-
-Il servizio competente per la gestione di AFIS cancella, sulla base della comunicazione di cui all’articolo 22, i dati in IPAS conformemente all’articolo 9 dell’ordinanza IPAS del 15 ottobre 200816. Al contempo fa cancellare i dati segnaletici di
-natura biometrica in AFIS.
-16
-
-RS 361.2
-
 9
 
 361.3
+Art. 23
 
 Coordinamento e prestazioni di servizio della polizia
+
+Trattamento delle comunicazioni di cancellazione
+
+Il servizio competente per la gestione di AFIS cancella, sulla base della comunicazione di cui all’articolo 22, i dati in IPAS conformemente all’articolo 9 dell’ordinanza IPAS del 15 ottobre 200819. Al contempo fa cancellare i dati segnaletici di
+natura biometrica in AFIS.
 
 Sezione 6: Disposizioni finali
 Art. 24
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 21 novembre 200117 sul trattamento dei dati segnaletici di natura
+L’ordinanza del 21 novembre 200120 sul trattamento dei dati segnaletici di natura
 biometrica è abrogata.
 Art. 25
 
@@ -688,10 +694,12 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° settembre 2014.
 
-17
+19
+20
 
 10
 
+RS 361.2
 [RU 2002 171, 2004 2577 4813 all. n. 11, 2006 957 1945 all. 3 n. 7, 2008 4943 n. I 13]
 
 Trattamento dei dati segnaletici di natura biometrica. O
@@ -701,11 +709,10 @@ Allegato
 (art. 25)
 
 Modifica di altri atti normativi
-Modifica di altri atti normativi
 Gli atti normativi qui appresso sono modificati come segue:
-…18
+…21
 
-18
+21
 
 Le mod. possono essere consultate alla RU 2014 163.
 
