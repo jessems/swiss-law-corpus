@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.111"
 title: "Décret d'organisation du Gouvernement et de l'administration cantonale"
 lang: "fr"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/48780/fr"
+version: "2017-03-01"
+source: "https://www.lexfind.ch/tolv/48781/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9197"
 format: "pdf"
 ---
@@ -537,27 +537,33 @@ création d'une institution commune interjurassienne;
 10
 
 172.111
-l) contribution aux échanges culturels;
-m) gestion du Musée jurassien des sciences naturelles;
-n) relations avec les musées jurassiens;
-o) collaboration avec tout autre service ou office concerné;
-p) toute autre attribution conférée par la législation.
+l)
+contribution aux échanges culturels;
+8)
+m) conservation, acquisition et mise en valeur des collections de
+sciences naturelles à des fins de formation, de recherche et
+d'animation;
+n)
+relations avec les musées jurassiens;
+o)
+collaboration avec tout autre service ou office concerné;
+p)
+toute autre attribution conférée par la législation.
 Siège
 
 Art. 41 L'Office de la culture a son siège à Porrentruy.
 
 Commissions
 
-Art. 42 A l'Office de la culture sont adjointes :
-a) la commission du patrimoine historique;
-b) la commission de la culture;
-c) la commission des beaux-arts;
-d) la commission pour l'encouragement des lettres jurassiennes;
-e) la commission de la Bibliothèque cantonale jurassienne;
-f) la commission du Musée jurassien des sciences naturelles;
-g) la commission des musées;
-h) la commission des archives;
-i) la commission du patrimoine archéologique et paléontologique.
+Art. 428) A l'Office de la culture sont adjointes :
+a) la commission des affaires culturelles;
+b) la commission des archives;
+c) la commission des arts visuels;
+d) la commission des bibliothèques;
+e) la commission de la culture;
+f) la commission des musées;
+g) la commission du patrimoine archéologique et paléontologique;
+h) la commission du patrimoine historique.
 SECTION 9 : Service du développement territorial
 
 Attributions
@@ -1577,6 +1583,7 @@ Le secrétaire : Jean-Baptiste Maître
 6)
 
 7)
+8)
 
 RSJU 172.11
 RSJU 175.1
@@ -1586,5 +1593,7 @@ RSJU 921.11
 Toutes les dispositions sauf l'article 75, lettre j : 1er août 2016
 Article 75, lettre j : 1er janvier 2017
 RS 210
+Nouvelle teneur selon le ch. I du décret du 23 novembre 2016, en vigueur depuis le
+1er mars 2017
 
 30
