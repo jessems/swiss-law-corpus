@@ -4,8 +4,8 @@ sr: "0.946.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/19"
 title: "Convenzione regionale del 15 giugno 2011 sulle norme di origine preferenziali paneuromediterranee (con all.)"
 lang: "it"
-version: "2014-06-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20140610/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-19-20140610-it-pdf-a.pdf"
+version: "2017-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20170306/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-19-20170306-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,49 +19,25 @@ Conclusa a Bruxelles il 15 giugno 2011
 Strumento di accettazione depositato dalla Svizzera il 28 novembre 2011
 Entrata in vigore per la Svizzera il 1° gennaio 2012
 
-(Stato 10 giugno 2014)
+(Stato 6 marzo 2017)
 
-L’Unione europea,
-l’Islanda,
-il Principato del Liechtenstein,
-il Regno di Norvegia,
+L’Unione europea, l’Islanda, il Principato del Liechtenstein, il Regno di Norvegia,
 la Confederazione Svizzera,
 in appresso denominati «gli Stati AELS»,
-la Repubblica algerina democratica e popolare,
-la Repubblica Araba d’Egitto,
-lo Stato di Israele,
-il Regno hashemita di Giordania,
-la Repubblica del Libano,
-il Regno del Marocco,
-l’Organizzazione per la liberazione della Palestina a beneficio dell’Autorità
-palestinese della Cisgiordania e della Striscia di Gaza,
-la Repubblica araba siriana,
-la Repubblica Tunisina,
-la Repubblica di Turchia,
+la Repubblica algerina democratica e popolare, la Repubblica Araba d’Egitto, lo
+Stato di Israele, il Regno hashemita di Giordania, la Repubblica del Libano, il
+Regno del Marocco, l’Organizzazione per la liberazione della Palestina a beneficio
+dell’Autorità palestinese della Cisgiordania e della Striscia di Gaza, la Repubblica
+araba siriana, la Repubblica Tunisina, la Repubblica di Turchia,
 in appresso denominati «i partecipanti al processo di Barcellona»,
-la Repubblica di Albania,
-la Bosnia ed Erzegovina,
-la Repubblica di Croazia,
-l’ex Repubblica iugoslava di Macedonia,
-il Montenegro,
-la Repubblica di Serbia,
+la Repubblica di Albania, la Bosnia ed Erzegovina, la Repubblica di Croazia,
+l’ex Repubblica iugoslava di Macedonia, il Montenegro, la Repubblica di Serbia,
 nonché il Kosovo (ai sensi della risoluzione 1244 (1999) del Consiglio di sicurezza
 delle Nazioni unite),
 in appresso denominati «i partecipanti al processo di stabilizzazione e di associazione dell’Unione europea»,
 il Regno di Danimarca per quanto riguarda le Isole Færøer,
 in appresso denominate «le Isole Færøer»,
 in appresso denominate insieme le «Parti contraenti»,
-
-RU 2012 117
-1
-Traduzione dal testo originale inglese.
-
-1
-
-0.946.31
-
-Commercio con l’estero
-
 considerando il sistema paneuromediterraneo di cumulo dell’origine, che è costituito
 da una rete di accordi di libero scambio e che stabilisce norme di origine identiche
 che consentono di applicare il cumulo diagonale,
@@ -73,6 +49,16 @@ accordi bilaterali pertinenti,
 considerando che qualsiasi modifica di un protocollo sulle norme di origine esistente
 tra due Paesi partner della zona paneuromediterranea comporta un’identica modifica
 di tutti i protocolli applicabili nella zona,
+RU 2012 117
+1
+Dal testo originale inglese.
+
+1
+
+0.946.31
+
+Commercio con l’estero
+
 considerando che le norme di origine dovranno essere modificate per meglio rispondere alla realtà economica,
 considerando l’idea di basare il cumulo dell’origine su uno strumento giuridico
 unico che assumerebbe la forma di una convenzione regionale relativa alle norme di
@@ -86,19 +72,11 @@ considerando che uno degli obiettivi principali alla base della stipula di una c
 ai fini del cumulo dell’origine per le merci scambiate fra tutte le Parti contraenti,
 hanno deciso di stipulare la seguente Convenzione:
 
-Parte I
-Disposizioni generali
+Parte I Disposizioni generali
 Art. 1
 1. La presente Convenzione stabilisce disposizioni sull’origine delle merci scambiate nell’ambito dei pertinenti accordi conclusi tra le Parti contraenti.
 2. La nozione di «prodotti originari» e i metodi di cooperazione amministrativa
 corrispondenti sono definiti nelle appendici della presente Convenzione.
-
-2
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-0.946.31
-
 L’appendice I stabilisce norme generali relative alla definizione della nozione di
 prodotti originari e ai metodi di cooperazione amministrativa.
 L’appendice II fissa disposizioni particolari applicabili tra determinate Parti contraenti e che derogano alle disposizioni di cui all’appendice I.
@@ -126,6 +104,13 @@ europea elencati nel preambolo.
 
 Per quanto riguarda l’Unione europea, la presente Convenzione si applica al territorio in cui si applica il trattato sull’Unione europea, come stabilito nell’articolo 52 del
 trattato e nell’articolo 355 del trattato sul funzionamento dell’Unione europea.
+
+2
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
+0.946.31
+
 Art. 2
 Ai fini della presente Convenzione:
 1)
@@ -141,8 +126,7 @@ per «terzi» si intende qualsiasi Paese o territorio limitrofo che non è una P
 per «accordo pertinente» si intende un accordo di libero scambio fra due o
 più Parti contraenti che fa riferimento alla presente Convenzione.
 
-Parte II
-Il comitato misto
+Parte II Il comitato misto
 Art. 3
 1. È istituito un comitato misto nel quale sono rappresentate le Parti contraenti.
 2. Il comitato misto decide all’unanimità, fatto salvo quanto disposto dall’articolo 5,
@@ -154,13 +138,6 @@ l’altro, disposizioni riguardanti l’organizzazione delle riunioni nonché la
 durata in carica del presidente.
 5. Il comitato misto può decidere di istituire qualsiasi sottocomitato o gruppo di
 lavoro che possa assisterlo nell’esercizio delle sue funzioni.
-
-3
-
-0.946.31
-
-Commercio con l’estero
-
 Art. 4
 1. Il comitato misto ha la responsabilità di gestire la presente Convenzione e di
 garantirne la corretta attuazione. A tal fine è periodicamente informato dalle Parti
@@ -189,6 +166,11 @@ inviti a terzi ad aderire alla presente Convenzione in conformità all’articol
 c)
 
 le misure transitorie necessarie in caso di adesione di nuove Parti contraenti.
+3
+
+0.946.31
+
+Commercio con l’estero
 
 Le decisioni di cui al presente paragrafo sono applicate dalle Parti contraenti in
 conformità delle rispettive legislazioni.
@@ -196,8 +178,7 @@ conformità delle rispettive legislazioni.
 entra in vigore, se essa non precisa una data, il primo giorno del secondo mese
 successivo alla notifica dello scioglimento della riserva.
 
-Parte III
-Adesione di terzi
+Parte III Adesione di terzi
 Art. 5
 1. I terzi possono diventare Parti contraenti della presente Convenzione purché tra il
 Paese o il territorio candidato e almeno una delle Parti contraenti sia in vigore un
@@ -212,12 +193,6 @@ presentato la domanda. Una sola Parte contraente non può opporsi a tale decisio
 deposita a tal fine uno strumento di adesione presso il depositario. Allo strumento è
 acclusa una traduzione della Convenzione nella o nelle lingue ufficiali della parte
 terza che aderisce.
-4
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-0.946.31
-
 6. L’adesione ha effetto a decorrere dal primo giorno del secondo mese successivo
 al deposito dello strumento di adesione.
 7. Il depositario notifica a tutte le Parti contraenti la data di deposito dello strumento
@@ -233,8 +208,13 @@ in uno strumento separato depositato presso il depositario entro sei mesi dalla 
 rappresentata da osservatori nel comitato misto, nei sottocomitati e nei gruppi di
 lavoro.
 
-Parte IV
-Disposizioni varie e disposizioni finali
+4
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
+0.946.31
+
+Parte IV Disposizioni varie e disposizioni finali
 Art. 6
 Ciascuna Parte contraente adotta misure appropriate per garantire un’efficace applicazione della presente Convenzione, tenendo conto della necessità di pervenire a
 soluzioni reciprocamente soddisfacenti dei problemi che potranno derivare dalla sua
@@ -248,13 +228,6 @@ Art. 9
 Ogni Parte contraente può recedere dalla presente Convenzione con un preavviso
 scritto di dodici mesi comunicato al depositario, che provvede a informarne tutte le
 altre Parti contraenti.
-
-5
-
-0.946.31
-
-Commercio con l’estero
-
 Art. 10
 1. La presente Convenzione entra in vigore il 1 gennaio 2011 per le Parti contraenti
 che, a tale data, hanno depositato il loro strumento di accettazione presso il depositario, a condizione che almeno due Parti contraenti abbiano depositato il loro strumento di accettazione presso il depositario entro il 31 dicembre 2010.
@@ -270,46 +243,56 @@ dell’Unione europea (serie C).
 Art. 11
 Il Segretariato generale del Consiglio dell’Unione europea è depositario della presente Convenzione.
 (Seguono le firme)
-
-6
+5
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
-Campo d’applicazione il 10 giugno 20142
+Campo d’applicazione il 6 marzo 20172
 Stati partecipanti
 
 Ratifica
+Adesione (A)
 
 Albania
+Algeria
+Bosnia ed Erzegovina
 Croazia
 Danimarca-Isole Faeröer
 Egitto
 Giordania
 Islanda
+Israele
 Liechtenstein
 Macedonia
+Moldova
 Montenegro
 Norvegia
 Serbia
 Svizzera
+Tunisia
 Turchia*
 Turchia*
 Unione europea
 
 5 marzo
+27 gennaio
+26 settembre
 20 gennaio
 9 settembre
 23 aprile
 16 agosto
 12 marzo
+28 agosto
 28 novembre
 14 giugno
+31 luglio
 2 luglio
 9 novembre
 1° luglio
 28 novembre
+21 novembre
 4 dicembre
 4 dicembre
 26 marzo
@@ -317,23 +300,31 @@ Unione europea
 Entrata in vigore
 
 2012
+2017
+2014
 2012
 2013
 2014
 2013
 2012
+2014
 2011
 2012
+2015 A
 2012
 2011
 2013
 2011
+2014
 2013
 2013
 2012
 
 1° maggio
 2012
+1° marzo
+2017
+1° novembre 2014
 1° marzo
 2012
 1° novembre 2013
@@ -343,43 +334,43 @@ Entrata in vigore
 2013
 1° maggio
 2012
+1° ottobre
+2014
 1° gennaio 2012
 1° agosto
 2012
+1° settembre 2015
 1° settembre 2012
 1° gennaio 2012
 1° settembre 2013
 1° gennaio 2012
+1° gennaio 2015
 1° febbraio 2014
 1° febbraio 2014
 1° maggio
 2012
 
-*
-
-Riserve e dichiarazioni.
-Le riserve e dichiarazione non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultato sul sito Internet del Consiglio dell’Unione europea:
+* Riserve e dichiarazioni.
+Le riserve e dichiarazione non sono pubblicate nella RU. Il testo, in francese e inglese, può
+essere consultato sul sito Internet del Consiglio dell’Unione europea:
 www.consilium.europa.eu/policies/agreements oppure ottenuto presso la Direzione del
 diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 2
 
-RU 2012 117 3927, 2014 401 e 2014 2165.
+6
+
+RU 2012 117 3927, 2014 401 2165 e 2017 741.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
-7
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
-
 Appendice I
 
-Definizione della nozione di «prodotti originari» e metodi
-di cooperazione amministrativa
-
+Definizione della nozione di «prodotti originari» e metodi di
+cooperazione amministrativa
 Indice
 Titolo I
 Art. 1
@@ -445,6 +436,10 @@ Condizioni per il rilascio di una dichiarazione di origine o di una
 dichiarazione di origine EUR-MED
 Esportatore autorizzato
 Validità della prova dell’origine
+Presentazione della prova dell’origine
+Importazioni con spedizioni scaglionate
+Esonero dalla prova dell’origine
+Documenti giustificativi
 
 Art. 17
 Art. 18
@@ -453,24 +448,21 @@ Art. 20
 Art. 21
 Art. 22
 Art. 23
-8
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-0.946.31
-
 Art. 24
 Art. 25
 Art. 26
 Art. 27
+
+7
+
+0.946.31
+
+Commercio con l’estero
+
 Art. 28
 Art. 29
 Art. 30
 
-Presentazione della prova dell’origine
-Importazioni con spedizioni scaglionate
-Esonero dalla prova dell’origine
-Documenti giustificativi
 Conservazione delle prove dell’origine e dei documenti giustificativi
 Discordanze ed errori formali
 Importi espressi in euro
@@ -491,29 +483,44 @@ Zone franche
 
 Elenco degli allegati
 Allegato I:
-Note introduttive all’elenco dell’allegato II
-Allegato II:
-Elenco delle lavorazioni o trasformazioni a cui devono essere sottoposti i materiali non originari affinché il prodotto trasformato possa
-avere il carattere di prodotto originario
-Allegato IIIa: Modello del certificato di circolazione delle merci EUR.1 e della
-domanda di certificato di circolazione delle merci EUR.1
-Allegato IIIb: Modello del certificato di circolazione delle merci EUR-MED e
-della domanda di certificato di circolazione delle merci EUR-MED
-Allegato IVa: Testo della dichiarazione di origine
-Allegato IVb: Testo della dichiarazione di origine EUR-MED
-Allegato V:
-Elenco delle Parti contraenti che non applicano disposizioni sulla
-restituzione parziale di cui all’articolo 14, paragrafo 7 della presente
-appendice
 
-9
+Note introduttive all’elenco dell’allegato II
+
+Allegato II:
+
+Elenco delle lavorazioni o trasformazioni a cui devono essere
+sottoposti i materiali non originari affinché il prodotto trasformato possa avere il carattere di prodotto originario
+
+Allegato IIIa:
+
+Modello del certificato di circolazione delle merci EUR.1 e della
+domanda di certificato di circolazione delle merci EUR.1
+
+Allegato IIIb:
+
+Modello del certificato di circolazione delle merci EUR-MED e
+della domanda di certificato di circolazione delle merci EURMED
+
+Allegato IVa:
+
+Testo della dichiarazione di origine
+
+Allegato IVb:
+
+Testo della dichiarazione di origine EUR-MED
+
+Allegato V:
+
+Elenco delle Parti contraenti che non applicano disposizioni sulla
+restituzione parziale di cui all’articolo 14, paragrafo 7 della presente appendice
+
+8
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
 
-Commercio con l’estero
-
-Titolo I
-Disposizioni generali
+Titolo I Disposizioni generali
 Art. 1
 
 Definizioni
@@ -522,8 +529,6 @@ Ai fini della presente Convenzione si intende per:
 
 3
 4
-
-10
 
 a)
 
@@ -571,8 +576,8 @@ mutandis, alla lettera g);
 i)
 
 «valore aggiunto», la differenza tra il prezzo franco fabbrica e il valore in
-dogana di ciascuno dei materiali utilizzati originario delle altre Parti contraenti con cui si applica il cumulo oppure, se il valore in dogana non è noto o
-non può essere stabilito, il primo prezzo verificabile corrisposto per i materiali nella Parte contraente esportatrice;
+dogana di ciascuno dei materiali utilizzati originario delle altre Parti contraenti con cui si applica il cumulo oppure, se il valore in dogana non è noto
+o non può essere stabilito, il primo prezzo verificabile corrisposto per i materiali nella Parte contraente esportatrice;
 
 j)
 
@@ -584,28 +589,28 @@ k)
 
 «classificato», il riferimento alla classificazione di un prodotto o di un materiale in una determinata voce;
 
-RS 0.632.231.3
-RS 0.632.11
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
 l)
-
-0.946.31
 
 «spedizione», i prodotti spediti contemporaneamente da un esportatore a un
 destinatario ovvero accompagnati da un unico titolo di trasporto che copra il
+RS 0.632.231.3
+RS 0.632.11
+
+9
+
+0.946.31
+
+Commercio con l’estero
+
 loro invio dall’esportatore al destinatario o, in mancanza di tale documento,
 da un’unica fattura;
-
 m) «territori», comprensivi delle acque territoriali;
 n)
 
 «autorità doganali della Parte contraente» per l’Unione europea, qualsiasi
 autorità doganale degli Stati membri dell’Unione europea.
 
-Titolo II
-Definizione della nozione di «prodotti originari»
+Titolo II Definizione della nozione di «prodotti originari»
 Art. 2
 
 Prescrizioni generali
@@ -635,14 +640,18 @@ Art. 3
 
 Cumulo dell’origine
 
-1. Fatto salvo l’articolo 2, paragrafo 1, sono considerati originari della Parte contraente esportatrice quando sono esportati in un’altra Parte contraente i prodotti fabbricati all’interno della prima utilizzando materiali originari della Svizzera (compreso il
-Liechtenstein7), dell’Islanda, della Norvegia, della Turchia o dell’Unione europea, a
-condizione che tali materiali siano stati sottoposti nella Parte contraente esportatrice
-a lavorazioni o trasformazioni più complesse rispetto alle operazioni di cui all’arti-
-
+1. Fatto salvo l’articolo 2, paragrafo 1, sono considerati originari della Parte contraente esportatrice quando sono esportati in un’altra Parte contraente i prodotti
+fabbricati all’interno della prima utilizzando materiali originari della Svizzera (compreso il Liechtenstein7), dell’Islanda, della Norvegia, della Turchia o dell’Unione
+europea, a condizione che tali materiali siano stati sottoposti nella Parte contraente
+esportatrice a lavorazioni o trasformazioni più complesse rispetto alle operazioni di
+cui all’articolo 6. Non è necessario a tal fine che tali materiali siano stati oggetto di
+lavorazioni o trasformazioni sufficienti.
+2. Fatto salvo l’articolo 2, paragrafo 1, sono considerati originari della Parte contraente esportatrice quando sono esportati in un’altra Parte contraente i prodotti
 5
 6
 7
+
+10
 
 FF 1992 IV 380
 In considerazione dell’Unione doganale tra Liechtenstein e Svizzera, i prodotti originari
@@ -650,20 +659,17 @@ del Liechtenstein sono considerati originari della Svizzera.
 Il Principato del Liechtenstein ha un’unione doganale con la Svizzera ed è una delle Parti
 contraenti dell’Accordo sullo Spazio economico europeo.
 
-11
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
 
-Commercio con l’estero
-
-colo 6. Non è necessario a tal fine che tali materiali siano stati oggetto di lavorazioni
-o trasformazioni sufficienti.
-2. Fatto salvo l’articolo 2, paragrafo 1, sono considerati originari della Parte contraente esportatrice quando sono esportati in un’altra Parte contraente i prodotti fabbricati all’interno della prima utilizzando materiali originari delle Isole Faerøer o di
-qualsiasi partecipante al processo di Barcellona, esclusa la Turchia, o qualsiasi altra
-Parte contraente diversa da quelle di cui al paragrafo 1 del presente articolo, a condizione che tali materiali siano stati sottoposti nella Parte contraente esportatrice a
-lavorazioni o trasformazioni più complesse rispetto alle operazioni di cui all’articolo
-6. Non è necessario a tal fine che tali materiali siano stati oggetto di lavorazioni o
-trasformazioni sufficienti.
+fabbricati all’interno della prima utilizzando materiali originari delle Isole Faerøer o
+di qualsiasi partecipante al processo di Barcellona, esclusa la Turchia, o qualsiasi
+altra Parte contraente diversa da quelle di cui al paragrafo 1 del presente articolo, a
+condizione che tali materiali siano stati sottoposti nella Parte contraente esportatrice
+a lavorazioni o trasformazioni più complesse rispetto alle operazioni di cui
+all’articolo 6. Non è necessario a tal fine che tali materiali siano stati oggetto di
+lavorazioni o trasformazioni sufficienti.
 3. Quando le lavorazioni o le trasformazioni effettuate all’interno della Parte contraente esportatrice non vanno oltre le operazioni di cui all’articolo 6, il prodotto
 ottenuto è considerato originario della Parte contraente esportatrice soltanto se il
 valore ivi aggiunto è superiore al valore dei materiali utilizzati originari di una delle
@@ -696,23 +702,22 @@ Le Parti contraenti forniscono alle altre Parti contraenti che sono parte degli 
 pertinenti, per il tramite della Commissione europea, informazioni dettagliate sugli
 accordi stipulati con le altre Parti contraenti di cui ai paragrafi 1 e 2, comprese le
 date di entrata in vigore.
-
-8
-
-12
-
-RS 0.632.21
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
 Art. 4
-
-0.946.31
 
 Prodotti interamente ottenuti
 
 1. I seguenti prodotti si considerano interamente ottenuti in una Parte contraente
 quando sono esportati in un’altra Parte contraente:
+8
+
+RS 0.632.21
+
+11
+
+0.946.31
+
+Commercio con l’estero
+
 a)
 
 i prodotti minerari estratti dal suolo o dal fondo marino della Parte contraente esportatrice;
@@ -791,12 +796,14 @@ Parte contraente esportatrice.
 
 3. Ai fini del paragrafo 2, lettere a) e b), quando la Parte contraente è l’Unione
 europea, si intende uno Stato membro dell’Unione europea.
-13
 
-0.946.31
+12
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
 Art. 5
 
-Commercio con l’estero
+0.946.31
 
 Prodotti sufficientemente lavorati o trasformati
 
@@ -830,9 +837,6 @@ Lavorazioni o trasformazioni insufficienti
 1. Fatto salvo il disposto del paragrafo 2, si considerano insufficienti a conferire il
 carattere originario, a prescindere dal rispetto dei requisiti dell’articolo 5, le seguenti
 lavorazioni o trasformazioni:
-
-14
-
 a)
 
 le operazioni di conservazione per assicurare che i prodotti restino in buone
@@ -868,9 +872,11 @@ h)
 
 la sbucciatura, la snocciolatura, la sgusciatura di frutta, frutta a guscio e verdura;
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+13
 
 0.946.31
+
+Commercio con l’estero
 
 i)9
 
@@ -889,7 +895,8 @@ semplice operazione di condizionamento;
 
 l)
 
-l’apposizione o la stampa di marchi, etichette, logo o altri segni distintivi analoghi sui prodotti o sui loro imballaggi;
+l’apposizione o la stampa di marchi, etichette, logo o altri segni distintivi
+analoghi sui prodotti o sui loro imballaggi;
 
 m) la semplice miscela di prodotti anche di specie diverse;
 n)
@@ -941,13 +948,13 @@ Gli accessori, i pezzi di ricambio e gli utensili che vengono consegnati con
 un’attrezzatura, una macchina, un apparecchio o un veicolo, che fanno parte del suo
 9
 
+14
+
 Correzione dell’11 mar. 2014 (RU 2014 599).
 
-15
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 normale equipaggiamento e sono inclusi nel suo prezzo o per i quali non viene
 emessa una fattura distinta, si considerano un tutto unico con l’attrezzatura, la macchina, l’apparecchio o il veicolo in questione.
@@ -983,8 +990,7 @@ d)
 merci che non entrano, né sono destinate a entrare, nella composizione finale
 dello stesso.
 
-Titolo III
-Requisiti territoriali
+Titolo III Requisiti territoriali
 Art. 11
 
 Principio di territorialità
@@ -1007,11 +1013,11 @@ questione o nel corso dell’esportazione.
 enunciate al titolo II non è condizionata da una lavorazione o trasformazione effettuata al di fuori della Parte contraente esportatrice sui materiali esportati da
 quest’ultima e successivamente reimportati, purché:
 
-16
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+15
 
 0.946.31
+
+Commercio con l’estero
 
 a)
 
@@ -1023,7 +1029,8 @@ b)
 si possa dimostrare alle autorità doganali che:
 i) le merci reimportate derivano dalla lavorazione o dalla trasformazione
 dei materiali esportati, e
-ii) il valore aggiunto totale acquisito al di fuori della Parte contraente esportatrice con l’applicazione del presente articolo non supera il 10 per
+ii) il valore aggiunto totale acquisito al di fuori della Parte contraente
+esportatrice con l’applicazione del presente articolo non supera il 10 per
 cento del prezzo franco fabbrica del prodotto finale per il quale si chiede il riconoscimento del carattere originario.
 
 4. Ai fini dell’applicazione del paragrafo 3, le condizioni necessarie per acquisire il
@@ -1055,11 +1062,11 @@ una sola spedizione non frazionata può effettuarsi con attraversamento di altri
 di transito o di deposito e non vi subiscano altre operazioni a parte lo scarico e il
 ricarico o le operazioni destinate a garantirne la conservazione in buono stato.
 
-17
+16
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 I prodotti originari possono essere trasportati mediante tubazioni attraverso territori
 diversi da quelli delle Parti contraenti che fungono da esportatore e importatore.
@@ -1119,14 +1126,13 @@ analoghe di natura commerciale, industriale, agricola o artigianale, diverse da 
 organizzate a fini privati in negozi o locali commerciali per la vendita di prodotti
 stranieri, durante le quali i prodotti rimangono sotto il controllo della dogana.
 
-18
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+17
 
 0.946.31
 
-Titolo IV
-Restituzione o esenzione
+Commercio con l’estero
+
+Titolo IV Restituzione o esenzione
 Art. 14
 
 Divieto di restituzione dei dazi doganali o di esenzione da tali dazi
@@ -1169,31 +1175,30 @@ materiali originari di una delle altre Parti contraenti di cui all’articolo 3.
 per i prodotti che rientrano nei capitoli 1–24 del sistema armonizzato, la restituzione
 o l’esenzione per i dazi doganali o per gli oneri di effetto equivalente applicabili ai
 materiali non originari utilizzati nella fabbricazione dei prodotti originari in conformità delle seguenti disposizioni:
-
-19
-
-0.946.31
-
-Commercio con l’estero
-
 a)
+
+18
 
 è prelevato un dazio doganale applicando un’aliquota del 4 per cento per i
 prodotti dei capitoli 25–49 e 64–97 del sistema armonizzato, oppure
-un’eventuale aliquota meno elevata in vigore nella Parte contraente esportatrice;
 
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
+0.946.31
+
+un’eventuale aliquota meno elevata in vigore nella Parte contraente esportatrice;
 b)
 
 è prelevato un dazio doganale applicando un’aliquota del 8 per cento per i
-prodotti dei capitoli 50–63 del sistema armonizzato, oppure un’eventuale aliquota meno elevata in vigore nella Parte contraente esportatrice.
+prodotti dei capitoli 50–63 del sistema armonizzato, oppure un’eventuale
+aliquota meno elevata in vigore nella Parte contraente esportatrice.
 
 Le disposizioni del presente paragrafo non sono applicate dalle Parti contraenti
 elencate nell’allegato V.
 8. Le disposizioni del paragrafo 7 si applicano fino al 31 dicembre 2012 e possono
 essere rivedute di comune accordo.
 
-Titolo V
-Prova dell’origine
+Titolo V Prova dell’origine
 Art. 15
 
 Prescrizioni generali
@@ -1223,23 +1228,22 @@ della presente Convenzione beneficiano delle disposizioni degli accordi pertinen
 senza che sia necessario presentare alcuna delle prove dell’origine di cui al paragrafo 1 del presente articolo.
 Art. 16
 
-Procedura di rilascio dei certificati di circolazione
-delle merci EUR.1 o EUR-MED
+Procedura di rilascio dei certificati di circolazione delle merci EUR.1
+o EUR-MED
 
 1. Il certificato di circolazione delle merci EUR.1 o EUR-MED è rilasciato dalle
 autorità doganali della Parte contraente esportatrice su richiesta scritta compilata
 dall’esportatore o, sotto la responsabilità di quest’ultimo, dal suo rappresentante
 autorizzato.
-
-20
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-0.946.31
-
 2. A tale scopo l’esportatore o il suo rappresentante autorizzato compila il certificato di circolazione delle merci EUR.1 o EUR-MED e il formulario di domanda, i
 cui facsimile figurano negli allegati IIIa e IIIb. Detti formulari sono compilati in una
 delle lingue in cui è redatto l’accordo pertinente e conformemente alle disposizioni
+19
+
+0.946.31
+
+Commercio con l’estero
+
 di diritto interno del Paese d’esportazione. Se i formulari vengono compilati a mano,
 sono scritti con inchiostro e in stampatello. La descrizione dei prodotti è redatta
 nell’apposita casella senza spaziature tra le righe. Se lo spazio della casella non è
@@ -1252,6 +1256,9 @@ carattere originario dei prodotti in questione e l’adempimento degli altri obb
 cui alla presente Convenzione.
 4. Fatto salvo il paragrafo 5, le autorità doganali della Parte contraente esportatrice
 rilasciano un certificato di circolazione EUR.1 nei seguenti casi:
+
+20
+
 a)
 
 se i prodotti sono esportati da una delle Parti contraenti di cui all’articolo 3,
@@ -1276,16 +1283,15 @@ i) i prodotti in questione possono essere considerati prodotti originari della P
 senza applicazione del cumulo con i materiali originari di una delle altre Parti contraenti, e soddisfano gli altri obblighi della presente Convenzione, oppure
 ii) i prodotti in questione possono essere considerati originari di una delle
 altre Parti contraenti di cui all’articolo 3 con cui si applica il cumulo,
-senza applicazione del cumulo con i materiali originari di una delle Par21
-
-0.946.31
-
-Commercio con l’estero
-
-ti contraenti di cui all’articolo 3, e soddisfano gli altri obblighi della
+senza applicazione del cumulo con i materiali originari di una delle Parti contraenti di cui all’articolo 3, e soddisfano gli altri obblighi della
 presente Convenzione, purché nel Paese di origine siano stati rilasciati
 un certificato EUR-MED o una dichiarazione di origine EUR-MED;
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
 c)
+
+0.946.31
 
 se i prodotti sono esportati da una delle Parti contraenti di cui all’articolo 3,
 paragrafo 2, in una delle Parti contraenti di cui all’articolo 3, paragrafo 2, e
@@ -1304,9 +1310,6 @@ doganali della Parte contraente esportatrice se i prodotti in questione possono 
 considerati originari della Parte contraente esportatrice, della Parte contraente importatrice o di una delle altre Parti contraenti di cui all’articolo 3 con le quali si
 applica il cumulo e soddisfano gli obblighi della presente Convenzione, nei seguenti
 casi:
-
-22
-
 a)
 
 se i prodotti sono esportati da una delle Parti contraenti di cui all’articolo 3,
@@ -1330,17 +1333,17 @@ Parti contraenti di cui all’articolo 3, paragrafo 1, e
 i) è stato applicato il cumulo con i materiali originari di almeno una delle
 altre Parti contraenti di cui all’articolo 3, a condizione che un certificato
 EUR-MED o una dichiarazione di origine EUR-MED siano stati rilasciati nel Paese di origine, oppure
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-0.946.31
-
-ii)
-
-i prodotti possono essere utilizzati nella Parte contraente importatrice
+ii) i prodotti possono essere utilizzati nella Parte contraente importatrice
 come materiali nell’ambito del cumulo per la fabbricazione di prodotti
 da esportare dalla Parte contraente importatrice in una delle altre Parti
 contraenti di cui all’articolo 3, oppure
+
+21
+
+0.946.31
+
+Commercio con l’estero
+
 iii) i prodotti possono essere riesportati dalla Parte contraente importatrice
 in una delle Parti contraenti di cui all’articolo 3;
 c)
@@ -1378,20 +1381,21 @@ nella casella 11 del certificato.
 9. Il certificato di circolazione delle merci EUR.1 o EUR-MED è rilasciato dalle
 autorità doganali e tenuto a disposizione dell’esportatore dal momento in cui
 l’esportazione ha effettivamente luogo o è assicurata.
-
-23
-
-0.946.31
 Art. 17
 
-Commercio con l’estero
-
-Rilascio a posteriori dei certificati di circolazione
-delle merci EUR.1 o EUR-MED
+Rilascio a posteriori dei certificati di circolazione delle merci EUR.1
+o EUR-MED
 
 1. In deroga all’articolo 16, paragrafo 9, il certificato di circolazione delle merci
 EUR.1 o EUR-MED può essere rilasciato, in via eccezionale, dopo l’esportazione
 dei prodotti cui si riferisce se:
+
+22
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
+0.946.31
+
 a)
 
 non è stato rilasciato al momento dell’esportazione a causa di errori, omissioni involontarie o circostanze particolari; oppure
@@ -1420,8 +1424,8 @@ paragrafo 2 recano la seguente dicitura in inglese:
 6. Le diciture di cui al paragrafo 5 figurano nella casella 7 del certificato di circolazione delle merci EUR.1 o EUR-MED.
 Art. 18
 
-Rilascio di un duplicato del certificato di circolazione
-delle merci EUR.1 o EUR-MED
+Rilascio di un duplicato del certificato di circolazione delle merci
+EUR.1 o EUR-MED
 
 1. In caso di furto, perdita o distruzione di un certificato di circolazione delle merci
 EUR.1 o EUR-MED, l’esportatore può richiedere alle autorità doganali che l’hanno
@@ -1429,22 +1433,20 @@ rilasciato un duplicato, compilato sulla base dei documenti d’esportazione in 
 possesso.
 2. I duplicati così rilasciati devono recare la seguente dicitura in inglese:
 «DUPLICATE».
-
-24
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-0.946.31
-
 3. La dicitura di cui al paragrafo 2 figura nella casella 7 del duplicato del certificato
 di circolazione delle merci EUR.1 o EUR-MED.
 4. Il duplicato, sul quale figura la data di rilascio del certificato di circolazione delle
 merci EUR.1 o EUR-MED originale, è valido a decorrere da tale data.
+
+23
+
+0.946.31
 Art. 19
 
-Rilascio dei certificati di circolazione delle merci EUR.1 o
-EUR-MED sulla base di una prova dell’origine rilasciata o
-compilata in precedenza
+Commercio con l’estero
+
+Rilascio dei certificati di circolazione delle merci EUR.1 o EURMED sulla base di una prova dell’origine rilasciata o compilata in
+precedenza
 
 Se i prodotti originari sono posti sotto il controllo di un ufficio doganale in una Parte
 contraente, si può sostituire l’originale della prova dell’origine con uno o più certificati di circolazione delle merci EUR.1 o EUR-MED al fine di inviare tutti i prodotti,
@@ -1484,19 +1486,18 @@ a)
 
 da un esportatore autorizzato ai sensi dell’articolo 22; oppure
 
-25
-
-0.946.31
 b)
-
-Commercio con l’estero
 
 da qualsiasi esportatore per qualsiasi spedizione consistente in uno o più colli contenenti prodotti originari il cui valore totale non superi 6000 EUR.
 
 2. Fatto salvo il paragrafo 3, una dichiarazione di origine può essere compilata nei
 seguenti casi:
 
-26
+24
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
+0.946.31
 
 a)
 
@@ -1537,19 +1538,23 @@ contraenti, e soddisfano gli altri obblighi della presente Convenzione,
 oppure
 ii) i prodotti in questione possono essere considerati originari di una delle
 altre Parti contraenti di cui all’articolo 3 con cui si applica il cumulo,
-senza applicazione del cumulo con i materiali originari di una delle Par-
+senza applicazione del cumulo con i materiali originari di una delle Parti contraenti di cui all’articolo 3, e soddisfano gli altri obblighi della
+presente Convenzione, purché nel Paese di origine siano stati rilasciati
+un certificato EUR-MED o una dichiarazione di origine EUR-MED.
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+25
 
 0.946.31
 
-ti contraenti di cui all’articolo 3, e soddisfano gli altri obblighi della
-presente Convenzione, purché nel Paese di origine siano stati rilasciati
-un certificato EUR-MED o una dichiarazione di origine EUR-MED.
+Commercio con l’estero
+
 3. La dichiarazione di origine EUR-MED può essere compilata se i prodotti in
 questione possono essere considerati originari della Parte contraente esportatrice,
 della Parte contraente importatrice o di una delle altre Parti contraenti di cui
 all’articolo 3 con le quali si applica il cumulo e soddisfano gli obblighi della presente Convenzione, nei seguenti casi:
+
+26
+
 a)
 
 se i prodotti sono esportati da una delle Parti contraenti di cui all’articolo 3,
@@ -1589,30 +1594,29 @@ altre Parti contraenti di cui all’articolo 3, a condizione che un certificato
 EUR-MED o una dichiarazione di origine EUR-MED siano stati rilasciati nel Paese di origine, oppure
 ii) i prodotti possono essere utilizzati nella Parte contraente importatrice
 come materiali nell’ambito del cumulo per la fabbricazione di prodotti
-
-27
-
-0.946.31
-
-Commercio con l’estero
-
 da esportare dalla Parte contraente importatrice in una delle altre Parti
 contraenti di cui all’articolo 3, oppure
 iii) i prodotti possono essere riesportati dalla Parte contraente importatrice
 in una delle Parti contraenti di cui all’articolo 3.
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
+0.946.31
+
 4. Le dichiarazioni di origine EUR-MED contengono una delle seguenti menzioni
 in inglese:
 a)
 
 se il carattere originario è stato ottenuto applicando il cumulo con i materiali
 originari di almeno una delle Parti contraenti:
-«CUMULATION APPLIED WITH … (nome del Paese/dei Paesi)»
 
 b)
 
 se il carattere originario è stato ottenuto senza applicare il cumulo con i materiali originari di almeno una delle Parti contraenti:
-«NO CUMULATION APPLIED».
 
+«CUMULATION APPLIED WITH … (nome del Paese/dei Paesi)»
+
+«NO CUMULATION APPLIED».
 5. L’esportatore che compila una dichiarazione di origine o una dichiarazione di
 origine EUR-MED è pronto a presentare in qualsiasi momento, su richiesta
 dell’autorità doganale della Parte contraente esportatrice, tutti i documenti atti a
@@ -1644,17 +1648,17 @@ qualsiasi esportatore (in appresso denominato «esportatore autorizzato»), che 
 frequenti spedizioni di prodotti in conformità della presente Convenzione a compilare dichiarazioni di origine o dichiarazioni di origine EUR-MED indipendentemente
 dal valore dei prodotti in questione. L’esportatore che richiede tale autorizzazione
 offre alle autorità doganali soddisfacenti garanzie per l’accertamento del carattere
-
-28
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-0.946.31
-
 originario dei prodotti e per quanto riguarda l’osservanza degli altri obblighi della
 presente Convenzione.
 2. Le autorità doganali possono conferire lo status di esportatore autorizzato alle
 condizioni che considerano appropriate.
+
+27
+
+0.946.31
+
+Commercio con l’estero
+
 3. Le autorità doganali attribuiscono all’esportatore autorizzato un numero di autorizzazione doganale da riportare sulla dichiarazione di origine o sulla dichiarazione
 di origine EUR-MED.
 4. Le autorità doganali controllano l’uso dell’autorizzazione da parte dell’esportatore autorizzato.
@@ -1694,19 +1698,19 @@ lettera a), del sistema armonizzato, di cui alle sezioni XVI e XVII o alle voci 
 7308 e 9406 del sistema armonizzato, per tali prodotti viene presentata alle autorità
 doganali un’unica prova dell’origine al momento dell’importazione della prima
 spedizione parziale.
-
-29
-
-0.946.31
 Art. 26
-
-Commercio con l’estero
 
 Esonero dalla prova dell’origine
 
 1. Sono ammessi come prodotti originari, senza che occorra presentare una prova
 dell’origine, i prodotti oggetto di piccole spedizioni da privati a privati o contenuti
-nei bagagli personali dei viaggiatori, purché si tratti di importazioni prive di qualsiasi carattere commerciale e i prodotti siano stati dichiarati rispondenti agli obblighi
+nei bagagli personali dei viaggiatori, purché si tratti di importazioni prive di qual28
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
+0.946.31
+
+siasi carattere commerciale e i prodotti siano stati dichiarati rispondenti agli obblighi
 della presente Convenzione e laddove non sussistano dubbi circa la veridicità di tale
 dichiarazione. Nel caso di prodotti spediti per posta, detta dichiarazione può essere
 effettuata sulla dichiarazione in dogana CN22/CN23 o su un foglio a essa allegato.
@@ -1724,9 +1728,6 @@ Documenti giustificativi
 I documenti di cui all’articolo 16, paragrafo 3, e all’articolo 21, paragrafo 5, utilizzati per provare che i prodotti coperti da un certificato di circolazione EUR.1 o EURMED o da una dichiarazione di origine o da una dichiarazione di origine EUR-MED
 possono essere considerati prodotti originari di una Parte contraente e soddisfano gli
 altri obblighi della presente Convenzione, possono consistere, tra l’altro, in:
-
-30
-
 1)
 
 una prova diretta delle operazioni effettuate dall’esportatore o dal fornitore
@@ -1755,11 +1756,7 @@ prove sufficienti relative alla lavorazione o alla trasformazione effettuata al
 di fuori della Parte contraente interessata in applicazione dell’articolo 11 da
 cui risulti che sono stati soddisfatti gli obblighi di tale articolo.
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
 Art. 28
-
-0.946.31
 
 Conservazione delle prove dell’origine e dei documenti giustificativi
 
@@ -1769,6 +1766,12 @@ paragrafo 3.
 2. L’esportatore che compila una dichiarazione di origine o una dichiarazione di
 origine EUR-MED conserva per almeno tre anni una copia di tale dichiarazione e i
 documenti di cui all’articolo 21, paragrafo 5.
+29
+
+0.946.31
+
+Commercio con l’estero
+
 3. Le autorità doganali della Parte contraente esportatrice che rilasciano un certificato di circolazione EUR.1 o EUR-MED conservano per almeno tre anni il formulario di domanda di cui all’articolo 16, paragrafo 2.
 4. Le autorità doganali della Parte contraente importatrice conservano per almeno
 tre anni i certificati di circolazione EUR.1 e EUR-MED, le dichiarazioni di origine e
@@ -1801,20 +1804,18 @@ conversione nella moneta nazionale di un importo espresso in euro. L’importo
 arrotondato non può differire di più del 5 per cento dal risultato della conversione.
 Un Paese può lasciare invariato il controvalore nella moneta nazionale di un importo
 espresso in euro purché, all’atto dell’adeguamento annuale di cui al paragrafo 3, la
-conversione dell’importo, prima di qualsiasi arrotondamento, si traduca in un au31
-
-0.946.31
-
-Commercio con l’estero
-
-mento inferiore al 15 per cento del controvalore in moneta nazionale. Il controvalore
+conversione dell’importo, prima di qualsiasi arrotondamento, si traduca in un aumento inferiore al 15 per cento del controvalore in moneta nazionale. Il controvalore
 in moneta nazionale può restare invariato se la conversione dà luogo a una diminuzione del controvalore stesso.
 5. Gli importi espressi in euro sono riveduti dal comitato misto su richiesta di una
 qualsiasi Parte contraente. Nel procedere a detta revisione il comitato misto tiene
 conto dell’opportunità di preservare in termini reali gli effetti dei valori limite stabiliti. A tal fine esso può decidere di modificare gli importi espressi in euro.
+30
 
-Titolo VI
-Metodi di cooperazione amministrativa
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
+0.946.31
+
+Titolo VI Metodi di cooperazione amministrativa
 Art. 31
 
 Cooperazione amministrativa
@@ -1846,13 +1847,6 @@ A tal fine esse hanno la facoltà di richiedere qualsiasi prova e di procedere a
 opportune.
 4. Se le autorità doganali della Parte contraente importatrice decidono di sospendere
 la concessione del trattamento preferenziale ai prodotti in questione in attesa dei
-
-32
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-0.946.31
-
 risultati del controllo, esse offrono all’importatore la possibilità di svincolare i
 prodotti, riservandosi di applicare le misure cautelari ritenute necessarie.
 5. I risultati del controllo sono comunicati al più presto alle autorità doganali che lo
@@ -1862,6 +1856,13 @@ Parti contraenti e se soddisfino gli altri obblighi della presente Convenzione.
 6. Qualora, in caso di ragionevole dubbio, non sia pervenuta alcuna risposta entro
 dieci mesi dalla data della richiesta di controllo o qualora la risposta non contenga
 informazioni sufficienti per determinare l’autenticità del documento in questione o
+
+31
+
+0.946.31
+
+Commercio con l’estero
+
 l’effettiva origine dei prodotti, le autorità doganali che hanno richiesto il controllo li
 escludono dal trattamento preferenziale, salvo circostanze eccezionali.
 Art. 33
@@ -1894,12 +1895,11 @@ lavorazioni o trasformazioni, le autorità competenti rilasciano, su richiesta
 dell’esportatore, un nuovo certificato di circolazione EUR.1 o EUR-MED se la
 lavorazione o la trasformazione subita è conforme alla presente Convenzione.
 
-33
+32
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
-
 Allegato I
 
 Note introduttive all’elenco dell’allegato II
@@ -1907,6 +1907,7 @@ Nota 1
 L’elenco stabilisce, per tutti i prodotti, le condizioni necessarie affinché si possa
 considerare che detti prodotti sono stati oggetto di lavorazioni o trasformazioni
 sufficienti ai sensi dell’articolo 5 della presente appendice.
+
 Nota 2
 2.1
 
@@ -1946,12 +1947,11 @@ Un motore della voce 8407, per il quale la norma impone che il valore dei
 materiali non originari incorporati non deve superare il 40 per cento del
 prezzo franco fabbrica, è ottenuto da «sbozzi di forgia di altri acciai legati»
 della voce ex 7224.
-
-34
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+33
 
 0.946.31
+
+Commercio con l’estero
 
 Se la forgiatura è stata effettuata nell’Unione europea a partire da un lingotto
 non originario, il pezzo forgiato ha già ottenuto il carattere di prodotto originario conformemente alla norma dell’elenco per la voce ex 7224. Pertanto
@@ -1962,7 +1962,8 @@ del lingotto non originario.
 La norma dell’elenco specifica la lavorazione o trasformazione minima
 richiesta; anche l’esecuzione di lavorazioni o trasformazioni più complesse
 conferisce il carattere di prodotto originario, mentre l’esecuzione di lavorazioni o trasformazioni inferiori al minimo richiesto non può conferire tale
-carattere. Pertanto, se una norma autorizza l’impiego di un materiale non originario a un certo stadio di lavorazione, l’impiego di tale materiale negli
+carattere. Pertanto, se una norma autorizza l’impiego di un materiale non
+originario a un certo stadio di lavorazione, l’impiego di tale materiale negli
 stadi di lavorazione precedenti è autorizzato, ma l’impiego del materiale in
 uno stadio successivo non lo è.
 
@@ -1995,11 +1996,12 @@ anche la nota 6.2 per quanto riguarda i tessili).
 Esempio
 La norma per le preparazioni alimentari della voce 1904, che esclude specificamente l’uso di cereali e loro derivati, non impedisce l’uso di sali minerali,
 sostanze chimiche e altri additivi che non sono prodotti a partire da cereali.
-35
+
+34
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 Tuttavia ciò non si applica ai prodotti che, pur non potendo essere ottenuti a
 partire dal particolare materiale specificato nell’elenco, possono essere prodotti a partire da un materiale della stessa natura ad uno stadio di lavorazione
@@ -2052,52 +2054,84 @@ base usati (cfr. anche le note 5.3 e 5.4).
 5.2
 
 Tuttavia, la tolleranza di cui alla nota 5.1 si applica esclusivamente ai prodotti misti nella cui composizione entrano due o più materiali tessili di base.
+Per materiali tessili di base si intendono i seguenti:
+35
+
+0.946.31
+
+Commercio con l’estero
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+seta,
+lana,
+peli grossolani di animali,
+peli fini di animali,
+crine di cavallo,
+cotone,
+materiali per la produzione della carta e carta,
+lino,
+canapa,
+iuta e altre fibre tessili liberiane,
+sisal e altre fibre tessili del genere Agave,
+cocco, abaca, ramiè e altre fibre tessili vegetali,
+filamenti sintetici,
+filamenti artificiali,
+filamenti conduttori elettrici,
+fibre sintetiche in fiocco di polipropilene,
+fibre sintetiche in fiocco di poliestere,
+fibre sintetiche in fiocco di poliammide,
+fibre sintetiche in fiocco di poliacrilonitrile,
+fibre sintetiche in fiocco di poliammide,
+fibre sintetiche in fiocco di politetrafluoroetilene,
+fibre sintetiche in fiocco di polisolfuro di fenilene,
+fibre sintetiche in fiocco di cloruro di polivinile,
+altre fibre sintetiche in fiocco,
+fibre artificiali in fiocco di viscosa,
+altre fibre artificiali in fiocco,
+filati di poliuretano segmentato con segmenti flessibili di polietere, anche rivestiti,
+filati di poliuretano segmentato con segmenti flessibili di poliestere, anche rivestiti,
+prodotti della voce 5605 (filati metallizzati) nella cui composizione entra un nastro consistente di un’anima di lamina di alluminio, oppure di
+un’anima di pellicola di materia plastica, anche ricoperta di polvere di
+alluminio, di larghezza non superiore a 5 mm, inserita mediante incollatura con adesivo trasparente o colorato tra due pellicole di plastica,
+altri prodotti della voce 5605.
+
+–
+–
+
+–
 
 36
 
 Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Per materiali tessili di base si intendono i seguenti:
-– seta,
-– lana,
-– peli grossolani di animali,
-– peli fini di animali,
-– crine di cavallo,
-– cotone,
-– materiali per la produzione della carta e carta,
-– lino,
-– canapa,
-– iuta e altre fibre tessili liberiane,
-– sisal e altre fibre tessili del genere Agave,
-– cocco, abaca, ramiè e altre fibre tessili vegetali,
-– filamenti sintetici,
-– filamenti artificiali,
-– filamenti conduttori elettrici,
-– fibre sintetiche in fiocco di polipropilene,
-– fibre sintetiche in fiocco di poliestere,
-– fibre sintetiche in fiocco di poliammide,
-– fibre sintetiche in fiocco di poliacrilonitrile,
-– fibre sintetiche in fiocco di poliammide,
-– fibre sintetiche in fiocco di politetrafluoroetilene,
-– fibre sintetiche in fiocco di polisolfuro di fenilene,
-– fibre sintetiche in fiocco di cloruro di polivinile,
-– altre fibre sintetiche in fiocco,
-– fibre artificiali in fiocco di viscosa,
-– altre fibre artificiali in fiocco,
-– filati di poliuretano segmentato con segmenti flessibili di polietere, anche rivestiti,
-– filati di poliuretano segmentato con segmenti flessibili di poliestere, anche rivestiti,
-– prodotti della voce 5605 (filati metallizzati) nella cui composizione entra un nastro consistente di un’anima di lamina di alluminio, oppure di
-un’anima di pellicola di materia plastica, anche ricoperta di polvere di
-alluminio, di larghezza non superiore a 5 mm, inserita mediante incollatura con adesivo trasparente o colorato tra due pellicole di plastica,
-– altri prodotti della voce 5605.
-
-37
-
-0.946.31
-
-Commercio con l’estero
 
 Esempio
 Un filato della voce 5205, ottenuto da fibre di cotone della voce 5203 e da
@@ -2137,18 +2171,17 @@ plastica, anche ricoperta di polvere di alluminio, di larghezza non superiore a
 Nota 6
 6.1
 
-38
-
 Quando nell’elenco viene fatto riferimento alla presente nota, si possono
 utilizzare materiali tessili, escluse le fodere e le controfodere, che non soddisfano la norma indicata nella colonna 3 per il prodotto finito in questione,
 purché siano classificati in una voce diversa da quella del prodotto e il loro
 valore non superi l’8 per cento del prezzo franco fabbrica del prodotto.
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-6.2
+37
 
 0.946.31
+6.2
+
+Commercio con l’estero
 
 Fatto salvo quanto disposto alla nota 6.3, i materiali non classificati nei
 capitoli 50–63, contenenti o meno materiali tessili, possono essere utilizzati
@@ -2194,11 +2227,12 @@ all’acido solforico concentrato, all’oleum o all’anidride solforica; neutr
 g) polimerizzazione;
 h) alchilazione;
 i) isomerizzazione;
-39
+
+38
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 j)
 
@@ -2220,34 +2254,35 @@ o) solo per i prodotti greggi (diversi dalla vaselina, dall’ozocerite, dalla c
 0,75 % di olio) della voce ex 2712, disoleatura mediante cristallizzazione frazionata.
 7.3.
 
-40
-
 Ai sensi delle voci ex 2707, 2713–2715, ex 2901, ex 2902 ed ex 3403, le
 operazioni semplici quali la pulitura, la decantazione, la desalificazione, la
 disidratazione, il filtraggio, la colorazione, la marcatura, l’ottenimento di un
 tenore di zolfo mescolando prodotti con tenori di zolfo diversi, qualsiasi
 combinazione di queste operazioni o di operazioni analoghe non conferiscono l’origine.
 
+39
+
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Allegato II
 
-Elenco delle lavorazioni o trasformazioni a cui devono essere sottoposti i materiali non originari affinché
-il prodotto trasformato possa avere il carattere di prodotto originario
+Elenco delle lavorazioni o trasformazioni a cui devono essere sottoposti i materiali non originari affinché il
+prodotto trasformato possa avere il carattere di prodotto originario
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 Capitolo 1
 
@@ -2274,54 +2309,56 @@ ex Capitolo 4
 
 Latte e derivati del latte; uova di volatili; miele
 naturale; prodotti commestibili di origine animale, non nominati né compresi altrove; esclusi:
-Latticello, latte e crema coagulati, yogurt, chefir
-e altri tipi di latte e creme fermentati o acidificati, anche concentrati o con aggiunta di zuccheri o
-di altri dolcificanti o con aggiunta di aromatizzanti, di frutta o cacao
 
 Fabbricazione in cui tutti i materiali del capitolo 4
 utilizzati sono interamente ottenuti
 
 0403
 
-41
-
-o
-
-Fabbricazione in cui:
-– tutti i materiali del capitolo 4 utilizzati sono
+Latticello, latte e crema coagulati, yogurt, chefir Fabbricazione in cui:
+e altri tipi di latte e creme fermentati o acidifi– tutti i materiali del capitolo 4 utilizzati sono
+cati, anche concentrati o con aggiunta di zuccheri
 interamente ottenuti,
-– tutti i succhi di frutta (esclusi i succhi di ananasso,
+o di altri dolcificanti o con aggiunta di aromatiz- – tutti i succhi di frutta (esclusi i succhi di ananasso,
+zanti, di frutta o cacao
 di limetta e di pompelmo) della voce 2009 utilizzati sono originari, e
 – il valore di tutti i materiali del capitolo 17 utilizzati non ecceda il 30 % del prezzo franco fabbrica
 del prodotto
-
-(4)
-
-0.946.31
-
-Commercio con l’estero
-
-Voce SA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
-
-(1)
-
-(2)
-
-(3)
 
 ex Capitolo 5
 
 Prodotti di origine animale, non nominati né
 compresi altrove; esclusi:
-Setole di maiale o di cinghiale, preparate
+
+40
 
 Fabbricazione in cui tutti i materiali del capitolo 5
 utilizzati sono interamente ottenuti
+
+(4)
+
+0.946.31
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
+
+(1)
+
+(2)
+
+(3) o
+
+ex 0502
+
+Setole di maiale o di cinghiale, preparate
+
 Pulitura, disinfezione, cernita e raddrizzamento di
 setole di maiale o di cinghiale
 
@@ -2357,15 +2394,10 @@ ex Capitolo 9
 
 Caffè, tè, mate e spezie; esclusi:
 
-ex 0502
-
 0901
 0902
 ex 0910
-
-42
-
-o
+Capitolo 10
 
 Fabbricazione in cui tutti i materiali del capitolo 9
 utilizzati sono interamente ottenuti
@@ -2376,48 +2408,46 @@ Tè, anche aromatizzato
 Produzione a partire da materiali di qualsiasi voce
 Miscugli di spezie
 Produzione a partire da materiali di qualsiasi voce
-
-(4)
-
-0.946.31
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-Voce SA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
-
-(1)
-
-(2)
-
-(3)
-
-Capitolo 10
-
 Cereali
-
 Fabbricazione in cui tutti i materiali del capitolo 10
 utilizzati sono interamente ottenuti
 
 ex Capitolo 11 Prodotti della macinazione; malto; amidi e
 fecole; inulina; glutine di frumento; esclusi:
 
-o
+41
 
 Fabbricazione in cui tutti i cereali, ortaggi, legumi,
 radici e tuberi della voce 0714 o la frutta utilizzati
 sono interamente ottenuti
-Essiccazione e macinazione di legumi della voce
-0708
+
+(4)
+
+0.946.31
+
+Commercio con l’estero
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
+
+(1)
+
+(2)
+
+(3) o
 
 ex 1106
 
 Farine, semolini e polveri dei legumi da granella
 secchi della voce 0713, sgranati
+
+Essiccazione e macinazione di legumi della voce
+0708
 
 Capitolo 12
 
@@ -2454,31 +2484,8 @@ Capitolo 14
 Materie da intreccio ed altri prodotti di origine
 vegetale, non nominati né compresi altrove
 
-43
-
 Fabbricazione in cui tutti i materiali del capitolo 14
 utilizzati sono interamente ottenuti
-
-(4)
-
-0.946.31
-
-Commercio con l’estero
-
-Voce SA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
-
-(1)
-
-(2)
-
-(3)
-
-o
 
 ex Capitolo 15 Grassi e oli animali o vegetali; prodotti della loro Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
@@ -2491,38 +2498,8 @@ volatili, diversi da quelli delle voci 0209 o 1503:
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli delle voci 0203, 0206 o 0207 o le ossa
 della voce 0506
-– Altri
-Fabbricazione a partire da carni o frattaglie commestibili di animali della specie suina delle voci 0203
-o 0206, oppure da carni e frattaglie commestibili di
-pollame della voce 0207
-1502
-Grassi di animali delle specie bovina, ovina o
-caprina, diversi da quelli della voce 1503:
-– Grassi di ossa o grassi di cascami
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli delle voci 0201, 0202, 0204 o 0206 o le
-ossa della voce 0506
-– Altri
-Fabbricazione in cui tutti i materiali del capitolo 2
-utilizzati sono interamente ottenuti
-1504
-Grassi ed oli e loro frazioni, di pesci o di mammiferi marini, anche raffinati, ma non modificati
-chimicamente:
-– Frazioni solide
-Fabbricazione a partire da materiali di qualsiasi voce,
-compresi gli altri materiali della voce 1504
-– Altri
-Fabbricazione in cui tutti i materiali dei capitoli 2 e 3
-utilizzati sono interamente ottenuti
-ex 1505
-Lanolina raffinata
-Fabbricazione a partire dal grasso di lana greggio
-(untume) della voce 1505
-1506
-Altri grassi e oli animali e loro frazioni, anche
-raffinati, ma non modificati chimicamente:
 
-44
+42
 
 (4)
 
@@ -2534,35 +2511,91 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
+– Altri
+
+Fabbricazione a partire da carni o frattaglie commestibili di animali della specie suina delle voci 0203
+o 0206, oppure da carni e frattaglie commestibili di
+pollame della voce 0207
+
+1502
+
+Grassi di animali delle specie bovina, ovina o
+caprina, diversi da quelli della voce 1503:
+– Grassi di ossa o grassi di cascami
+– Altri
+
+1504
+
+Grassi ed oli e loro frazioni, di pesci o di mammiferi marini, anche raffinati, ma non modificati
+chimicamente:
 – Frazioni solide
+– Altri
 
+ex 1505
+
+Lanolina raffinata
+
+1506
+
+Altri grassi e oli animali e loro frazioni, anche
+raffinati, ma non modificati chimicamente:
+– Frazioni solide
+– Altri
+
+da 1507 a
+1515
+
+43
+
+Oli vegetali e loro frazioni:
+
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli delle voci 0201, 0202, 0204 o 0206 o le
+ossa della voce 0506
+Fabbricazione in cui tutti i materiali del capitolo 2
+utilizzati sono interamente ottenuti
+
+Fabbricazione a partire da materiali di qualsiasi voce,
+compresi gli altri materiali della voce 1504
+Fabbricazione in cui tutti i materiali dei capitoli 2 e 3
+utilizzati sono interamente ottenuti
+Fabbricazione a partire dal grasso di lana greggio
+(untume) della voce 1505
 Fabbricazione a partire da materiali di qualsiasi voce,
 compresi gli altri materiali della voce 1506
 Fabbricazione in cui tutti i materiali del capitolo 2
 utilizzati sono interamente ottenuti
 
-– Altri
-da 1507 a
-1515
+(4)
 
-1516
+0.946.31
 
-1517
+Commercio con l’estero
 
-45
+Voce SA
 
-o
+Designazione delle merci
 
-Oli vegetali e loro frazioni:
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
+
+(1)
+
+(2)
+
+(3) o
+
 – Olio di soia, di arachide, di palma, di cocco
 (di copra), di palmisti o di babassù, di tung
 (di abrasin) e di oiticica, cera di mirica, cera
@@ -2576,6 +2609,27 @@ jojoba
 
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
+
+Preparazioni di carne, di pesci o di crostacei, di
+molluschi o di altri invertebrati acquatici
+
+Fabbricazione:
+- a partire da animali del capitolo 1, e/o
+- in cui tutti i materiali del capitolo 3 utilizzati sono
+interamente ottenuti
+
+ex Capitolo 17 Zuccheri e prodotti a base di zuccheri, esclusi:
+
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli della stessa voce del prodotto
+
+1516
+
+1517
+
+Capitolo 16
+
+44
 
 Fabbricazione a partire da altri materiali delle voci
 1507–1515
@@ -2600,54 +2654,44 @@ te ottenuti. Tuttavia, possono essere utilizzati materiali delle voci 1507, 1508
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
-Capitolo 16
-
-Preparazioni di carne, di pesci o di crostacei, di
-molluschi o di altri invertebrati acquatici
-
-Fabbricazione:
-- a partire da animali del capitolo 1, e/o
-- in cui tutti i materiali del capitolo 3 utilizzati sono
-interamente ottenuti
-
-ex Capitolo 17 Zuccheri e prodotti a base di zuccheri, esclusi:
 ex 1701
-1702
 
-ex 1703
-1704
-
-46
-
-o
-
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli della stessa voce del prodotto
-Zuccheri di canna o di barbabietola e saccarosio Fabbricazione in cui il valore di tutti i materiali del
-chimicamente puro, allo stato solido, con aggiun- capitolo 17 utilizzati non ecceda il 30 % del prezzo
-ta di aromatizzanti o di coloranti
-franco fabbrica del prodotto
+Zuccheri di canna o di barbabietola e saccarosio
+chimicamente puro, allo stato solido, con aggiunta di aromatizzanti o di coloranti
 Altri zuccheri, compresi il lattosio, il maltosio, il
 glucosio e il fruttosio (levulosio) chimicamente
 puri, allo stato solido; sciroppi di zuccheri senza
 aggiunta di aromatizzanti o di coloranti; succedanei del miele, anche mescolati con miele
 naturale; zuccheri e melassi caramellati:
 – Maltosio o fruttosio chimicamente puri
+
+Fabbricazione in cui il valore di tutti i materiali del
+capitolo 17 utilizzati non ecceda il 30 % del prezzo
+franco fabbrica del prodotto
+
+1702
+
+ex 1703
+1704
+
+45
+
 Fabbricazione a partire da materiali di qualsiasi voce,
 compresi gli altri materiali della voce 1702
 – Altri zuccheri, allo stato solido, con aggiunta Fabbricazione in cui il valore di tutti i materiali del
@@ -2657,9 +2701,9 @@ franco fabbrica del prodotto
 – Altri
 Fabbricazione in cui tutti i materiali utilizzati sono
 originari
-Melassi ottenuti dall’estrazione o dalla raffinaFabbricazione in cui il valore di tutti i materiali del
-zione dello zucchero, con aggiunta di aromatizcapitolo 17 utilizzati non ecceda il 30 % del prezzo
-zanti o di coloranti
+Melassi ottenuti dall’estrazione o dalla raffinazi- Fabbricazione in cui il valore di tutti i materiali del
+one dello zucchero, con aggiunta di aromatizzan- capitolo 17 utilizzati non ecceda il 30 % del prezzo
+ti o di coloranti
 franco fabbrica del prodotto
 Prodotti a base di zuccheri non contenenti cacao Fabbricazione:
 (compreso il cioccolato bianco)
@@ -2670,22 +2714,21 @@ quelli della stessa voce del prodotto, e
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
-
-o
+(3) o
 
 – in cui il valore di tutti i materiali del capitolo 17
 utilizzati non ecceda il 30 % del prezzo franco
@@ -2709,7 +2752,7 @@ sgrassata, non nominate né comprese altrove:
 – Estratti di malto
 – Altri
 
-47
+46
 
 Fabbricazione:
 – a partire da materiali di qualsiasi voce, esclusi
@@ -2730,20 +2773,21 @@ fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 1902
 
@@ -2764,8 +2808,8 @@ ottenuti, e
 interamente ottenuti
 Fabbricazione a partire da materiali di qualsiasi voce,
 Tapioca e suoi succedanei preparati a partire da
-esclusa la fecola di patate della voce 1108
 fecole, in forma di fiocchi, grumi, granelli
+esclusa la fecola di patate della voce 1108
 perlacei, scarti di setacciature o forme simili
 Prodotti a base di cereali ottenuti per soffiatura o Fabbricazione:
 tostatura (per esempio: «corn flakes»); cereali
@@ -2781,43 +2825,39 @@ altrove
 – in cui il valore di tutti i materiali del capitolo 17
 utilizzati non ecceda il 30 % del prezzo franco
 fabbrica del prodotto
+Prodotti della panetteria, della pasticceria o della Fabbricazione a partire da materiali di qualsiasi voce,
+biscotteria, anche con aggiunta di cacao; ostie,
+esclusi quelli del capitolo 11
+capsule vuote dei tipi utilizzati per medicamenti,
+ostie per sigilli, paste in sfoglie essiccate di
+farina, di amido o di fecola e prodotti simili
 
 1903
 1904
 
-48
+1905
 
-o
+47
 
 (4)
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
-
-1905
-
-Prodotti della panetteria, della pasticceria o della
-biscotteria, anche con aggiunta di cacao; ostie,
-capsule vuote dei tipi utilizzati per medicamenti,
-ostie per sigilli, paste in sfoglie essiccate di
-farina, di amido o di fecola e prodotti simili
-
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli del capitolo 11
+(3) o
 
 ex capitolo 20
 
@@ -2855,10 +2895,11 @@ ex 2008
 di alcole
 – Burro di arachidi; miscugli a base di cereali;
 cuori di palma; granturco
+– Altre, escluse le frutta (comprese le frutta a
+guscio) cotte ma non in acqua o al vapore,
+senza aggiunta di zuccheri, congelate
 
-49
-
-o
+48
 
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
@@ -2877,42 +2918,32 @@ guscio e semi oleosi originari delle voci 0801, 0802 e
 fabbrica del prodotto
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
+Fabbricazione:
+– a partire da materiali di qualsiasi voce, esclusi
+quelli della stessa voce del prodotto, e
+– in cui il valore di tutti i materiali del capitolo 17
+utilizzati non ecceda il 30 % del prezzo franco
+fabbrica del prodotto
 
 (4)
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
-
-– Altre, escluse le frutta (comprese le frutta a
-guscio) cotte ma non in acqua o al vapore,
-senza aggiunta di zuccheri, congelate
-
-Fabbricazione:
-– a partire da materiali di qualsiasi voce, esclusi
-quelli della stessa voce del prodotto, e
-– in cui il valore di tutti i materiali del capitolo 17
-utilizzati non ecceda il 30 % del prezzo franco
-fabbrica del prodotto
-Fabbricazione:
-– a partire da materiali di qualsiasi voce, esclusi
-quelli della stessa voce del prodotto, e
-– in cui il valore di tutti i materiali del capitolo 17
-utilizzati non ecceda il 30 % del prezzo franco
-fabbrica del prodotto
+(3) o
 
 2009
 
@@ -2920,6 +2951,13 @@ Succhi di frutta (compresi i mosti di uva) o di
 ortaggi e legumi, non fermentati, senza aggiunta
 di alcole, anche addizionati di zuccheri o di altri
 dolcificanti
+
+Fabbricazione:
+– a partire da materiali di qualsiasi voce, esclusi
+quelli della stessa voce del prodotto, e
+– in cui il valore di tutti i materiali del capitolo 17
+utilizzati non ecceda il 30 % del prezzo franco
+fabbrica del prodotto
 
 ex Capitolo 21 Preparazioni alimentari diverse, esclusi:
 2101
@@ -2936,9 +2974,7 @@ Preparazioni per salse e salse preparate; condimenti composti; farina di senapa 
 condimenti composti
 – Farina di senapa e senapa preparata:
 
-50
-
-o
+49
 
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
@@ -2958,20 +2994,21 @@ Produzione a partire da materiali di qualsiasi voce
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 ex 2104
 
@@ -2996,30 +3033,50 @@ ex Capitolo 22 Bevande, liquidi alcolici ed aceti, esclusi:
 
 2202
 
-2207
+50
 
-51
-
-o
+Acque, comprese le acque minerali e le acque
+gassate, con aggiunta di zucchero o di altri
+dolcificanti o di aromatizzanti, ed altre bevande
+non alcoliche, esclusi i succhi di frutta o di
+ortaggi della voce 2009
 
 Fabbricazione:
 – a partire da materiali di qualsiasi voce, esclusi
 quelli della stessa voce del prodotto, e
 – in cui tutta l’uva o i materiali derivati dall’uva
 utilizzati sono interamente ottenuti
-Acque, comprese le acque minerali e le acque
 Fabbricazione:
-gassate, con aggiunta di zucchero o di altri
 – a partire da materiali di qualsiasi voce, esclusi
-dolcificanti o di aromatizzanti, ed altre bevande
 quelli della stessa voce del prodotto,
-non alcoliche, esclusi i succhi di frutta o di
 – in cui il valore di tutti i materiali del capitolo 17
-ortaggi della voce 2009
 utilizzati non ecceda il 30 % del prezzo franco
 fabbrica del prodotto, e
 – in cui tutti i succhi di frutta utilizzati (esclusi i
 succhi di ananasso, di limetta e di pompelmo) sono originari
+
+(4)
+
+0.946.31
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
+
+(1)
+
+(2)
+
+(3) o
+
+2207
+
 Alcole etilico non denaturato con titolo alcoloFabbricazione:
 metrico volumico uguale o superiore a 80 % vol; – a partire da materiali di qualsiasi voce, esclusi
 alcole etilico ed acquaviti, denaturati, di qualsiasi
@@ -3028,28 +3085,6 @@ titolo
 – in cui tutta l’uva o i materiali derivati dall’uva
 utilizzati sono interamente ottenuti o in cui, se
 tutti gli altri materiali utilizzati sono già originari,
-
-(4)
-
-0.946.31
-
-Commercio con l’estero
-
-Voce SA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
-
-(1)
-
-(2)
-
-(3)
-
-2208
-
 l’arak può essere utilizzato in proporzione non
 superiore al 5 % in volume
 Alcole etilico non denaturato con titolo alcoloFabbricazione:
@@ -3062,6 +3097,8 @@ utilizzati sono interamente ottenuti o in cui, se
 tutti gli altri materiali utilizzati sono già originari,
 l’arak può essere utilizzato in proporzione non
 superiore al 5 % in volume
+
+2208
 
 ex Capitolo 23 Residui e cascami delle industrie alimentari;
 alimenti preparati per gli animali; esclusi:
@@ -3079,9 +3116,7 @@ Panelli e altri residui solidi dell’estrazione
 dell’olio di oliva, con tenore di olio d’oliva
 superiore a 3 %
 
-52
-
-o
+51
 
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
@@ -3096,20 +3131,21 @@ interamente ottenute
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 2309
 
@@ -3133,65 +3169,56 @@ utilizzati sono interamente ottenuti
 Fabbricazione in cui almeno il 70 % in peso dei
 tabacchi greggi o non lavorati o dei cascami di
 tabacco della voce 2401 utilizzati sono originari
+ex 2403
+Tabacco da fumo
 Fabbricazione in cui almeno il 70 % in peso dei
 tabacchi greggi o non lavorati o dei cascami di
 tabacco della voce 2401 utilizzati sono originari
-
-ex 2403
-
-Tabacco da fumo
-
-ex Capitolo 25 Sale; zolfo; terre e pietre; gessi, calce e cementi;
+ex Capitolo 25 Sale; zolfo; terre e pietre; gessi, calce e cementi; Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi
+esclusi quelli della stessa voce del prodotto
 ex 2504
-Grafite naturale cristallina, arricchita di carbonio,
-purificata e frantumata
+Grafite naturale cristallina, arricchita di carbonio, Arricchimento del contenuto di carbonio, purificaziopurificata e frantumata
+ne e frantumazione della grafite cristallina greggia
 ex 2515
-Marmi, semplicemente segati o altrimenti tagliati, in blocchi o in lastre di forma quadrata o
+Marmi, semplicemente segati o altrimenti taglia- Segamento, o altra operazione di taglio, di marmi
+ti, in blocchi o in lastre di forma quadrata o
+(anche precedentemente segati) di spessore superiore
 rettangolare, di spessore uguale o inferiore a
+a 25 cm
 25 cm
 ex 2516
-Granito, porfido, basalto, arenaria ed altre pietre
-da taglio o da costruzione, semplicemente segati
+Granito, porfido, basalto, arenaria ed altre pietre Segamento, o altra operazione di taglio, della pietra
+da taglio o da costruzione, semplicemente segati (anche precedentemente segata) di spessore superiore
+a 25 cm
 o altrimenti tagliati, in blocchi o in lastre di
 forma quadrata o rettangolare, di spessore uguale
 o inferiore a 25 cm
 ex 2518
 Dolomite calcinata
-
-53
-
-o
-
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli della stessa voce del prodotto
-Arricchimento del contenuto di carbonio, purificazione e frantumazione della grafite cristallina greggia
-Segamento, o altra operazione di taglio, di marmi
-(anche precedentemente segati) di spessore superiore
-a 25 cm
-Segamento, o altra operazione di taglio, della pietra
-(anche precedentemente segata) di spessore superiore
-a 25 cm
 Calcinazione della dolomite non calcinata
+
+52
 
 (4)
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 ex 2519
 
@@ -3236,11 +3263,9 @@ di benzolo), destinati ad essere utilizzati come
 carburanti o come combustibili
 ex 2709
 
-54
+53
 
 Oli greggi di minerali bituminosi
-
-o
 
 Fabbricazione in cui il valore di tutti i materiali
 utilizzati non ecceda il 50 % del prezzo franco
@@ -3266,20 +3291,21 @@ Distillazione pirogenica dei minerali bituminosi
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 2710
 
@@ -3301,10 +3327,6 @@ di torba, altre cere minerali e prodotti simili
 ottenuti per sintesi o con altri procedimenti,
 anche colorati
 
-2713
-
-Coke di petrolio, bitume di petrolio ed altri residui degli oli di petrolio o di minerali bituminosi
-
 Operazioni di raffinazione e/o uno o diversi trattamenti specifici(2)
 o
 Altre operazioni in cui tutti i materiali utilizzati
@@ -3326,38 +3348,41 @@ devono essere classificati in una voce diversa da
 quella del prodotto. Tuttavia, materiali della stessa
 voce del prodotto possono essere utilizzati a condizione che il loro valore totale non ecceda il 50 % del
 prezzo franco fabbrica del prodotto
-Operazioni di raffinazione e/o uno o diversi trattamenti specifici(1)
-o
 
-55
-
-o
+54
 
 (4)
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
+
+2713
+
+Coke di petrolio, bitume di petrolio ed altri residui degli oli di petrolio o di minerali bituminosi
 
 2714
 
 2715
 
-(4)
+55
 
+Operazioni di raffinazione e/o uno o diversi trattamenti specifici(1)
+o
 Altre operazioni in cui tutti i materiali utilizzati
 devono essere classificati in una voce diversa da
 quella del prodotto. Tuttavia, materiali della stessa
@@ -3381,69 +3406,78 @@ quella del prodotto. Tuttavia, materiali della stessa
 voce del prodotto possono essere utilizzati a condizione che il loro valore totale non ecceda il 50 % del
 prezzo franco fabbrica del prodotto
 
-ex Capitolo 28 Prodotti chimici inorganici; composti inorganici
-od organici di metalli preziosi, di elementi
-radioattivi, di metalli delle terre rare o di isotopi,
-esclusi:
-
-56
-
-o
-
-Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
-esclusi quelli della stessa voce del prodotto. Tuttavia, materiali utilizzati non ecceda il 40 %
-del prezzo franco fabbrica del prodotto
-materiali della stessa voce del prodotto possono
-essere utilizzati a condizione che il loro valore totale
-non ecceda il 20 % del prezzo franco fabbrica del
-prodotto
+(4)
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
+(4)
+
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli della stessa voce del prodotto. Tuttavia,
+materiali della stessa voce del prodotto possono
+essere utilizzati a condizione che il loro valore totale
+non ecceda il 20 % del prezzo franco fabbrica del
+prodotto
+Fabbricazione per trattamento termico o elettrolitico
+in cui il valore di tutti i materiali utilizzati non ecceda
+il 50 % del prezzo franco fabbrica del prodotto
+Fabbricazione a partire da diossido di zolfo
+
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 40 %
+del prezzo franco fabbrica del prodotto
+
+ex Capitolo 28 Prodotti chimici inorganici; composti inorganici
+od organici di metalli preziosi, di elementi
+radioattivi, di metalli delle terre rare o di isotopi,
+esclusi:
 ex 2805
 
 «Mischmetall»
 
 ex 2811
+
+Triossido di zolfo
+
 ex 2833
+
+Solfato di alluminio
+
 ex 2840
+
+Perborato di sodio
+
 ex 2852
 
-57
+56
 
-(4)
-
-Fabbricazione per trattamento termico o elettrolitico
-in cui il valore di tutti i materiali utilizzati non ecceda
-il 50 % del prezzo franco fabbrica del prodotto
-Triossido di zolfo
-Fabbricazione a partire da diossido di zolfo
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 40 %
-del prezzo franco fabbrica del prodotto
-Solfato di alluminio
 Fabbricazione in cui il valore di tutti i materiali
 utilizzati non ecceda il 50 % del prezzo franco
 fabbrica del prodotto
-Perborato di sodio
 Fabbricazione a partire da tetraborato di disodio
-Fabbricazione in cui il valore di tutti i
 pentaidrato
+
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 40 %
+del prezzo franco fabbrica del prodotto
+
+Fabbricazione in cui il valore di tutti i
 materiali utilizzati non ecceda il 40 %
 del prezzo franco fabbrica del prodotto
 – Composti del mercurio di eteri interni e loro Fabbricazione a partire da materiali di qualsiasi voce. Fabbricazione in cui il valore di tutti i
@@ -3459,53 +3493,43 @@ altri composti eterociclici
 del prezzo franco fabbrica del prodotto
 20 % del prezzo franco fabbrica del prodotto
 
-ex Capitolo 29 Prodotti chimici organici, esclusi:
-
-ex 2901
-
-o
-
-Idrocarburi aciclici utilizzati come carburanti o
-come combustibili
-
-Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
-esclusi quelli della stessa voce del prodotto. Tuttavia, materiali utilizzati non ecceda il 40 %
-del prezzo franco fabbrica del prodotto
-materiali della stessa voce del prodotto possono
-essere utilizzati a condizione che il loro valore totale
-non ecceda il 20 % del prezzo franco fabbrica del
-prodotto
-Operazioni di raffinazione e/o uno o diversi trattamenti specifici(1)
-
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
+
+ex Capitolo 29 Prodotti chimici organici, esclusi:
+
+ex 2901
 
 ex 2902
 
 ex 2905
 
-2915
+57
 
-ex 2932
-
-58
-
-o
-
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli della stessa voce del prodotto. Tuttavia,
+materiali della stessa voce del prodotto possono
+essere utilizzati a condizione che il loro valore totale
+non ecceda il 20 % del prezzo franco fabbrica del
+prodotto
+Idrocarburi aciclici utilizzati come carburanti o
+Operazioni di raffinazione e/o uno o diversi trattacome combustibili
+menti specifici(1)
 o
 Altre operazioni in cui tutti i materiali utilizzati
 devono essere classificati in una voce diversa da
@@ -3515,9 +3539,9 @@ prezzo franco fabbrica del prodotto
 Cicloparaffinici e cicloolefinici (diversi dagli
 Operazioni di raffinazione e/o uno o diversi trattaazuleni), benzene, toluene, xileni, destinati ad
 menti specifici(1)
-essere utilizzati come carburanti o come combu- o
-stibili
+essere utilizzati come carburanti o come combus- o
 Altre operazioni in cui tutti i materiali utilizzati
+tibili
 devono essere classificati in una voce diversa da
 quella del prodotto. Tuttavia, materiali della stessa
 voce del prodotto possono essere utilizzati a condizione che il loro valore totale non ecceda il 50 % del
@@ -3529,51 +3553,42 @@ inclusi altri materiali della voce 2905. Si possono
 tuttavia utilizzare gli alcolati metallici di questa voce
 purché il loro valore non ecceda il 20 % del prezzo
 franco fabbrica del prodotto.
-Acidi monocarbossilici aciclici saturi e loro
-Fabbricazione a partire da materiali di qualsiasi voce.
-anidridi, alogenuri, perossidi e perossiacidi; loro Tuttavia, il valore di tutti i materiali delle voci 2915
-derivati alogenati, solfonati, nitrati o nitrosi
-e 2916 utilizzati non deve eccedere il 20 % del prezzo
-franco fabbrica del prodotto
-– Eteri interni e loro derivati alogenati, solfona- Fabbricazione a partire da materiali di qualsiasi voce.
-ti, nitrati o nitrosi
-Tuttavia, il valore di tutti i materiali della voce 2909
-utilizzati non deve eccedere il 20 % del prezzo franco
-fabbrica del prodotto
 
 (4)
 
 Fabbricazione in cui il valore di tutti i
 materiali utilizzati non ecceda il 40 %
 del prezzo franco fabbrica del prodotto
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 40 %
-del prezzo franco fabbrica del prodotto
+
 Fabbricazione in cui il valore di tutti i
 materiali utilizzati non ecceda il 40 %
 del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
-– Acetali ciclici ed emiacetali interni; loro
+2915
+
+Acidi monocarbossilici aciclici saturi e loro
+anidridi, alogenuri, perossidi e perossiacidi; loro
 derivati alogenati, solfonati, nitrati o nitrosi
 
-Produzione a partire da materiali di qualsiasi voce
+ex 2932
 
 2933
 
@@ -3581,9 +3596,25 @@ Produzione a partire da materiali di qualsiasi voce
 
 ex 2939
 
-59
+Fabbricazione a partire da materiali di qualsiasi voce.
+Tuttavia, il valore di tutti i materiali delle voci 2915
+e 2916 utilizzati non deve eccedere il 20 % del prezzo
+franco fabbrica del prodotto
+– Eteri interni e loro derivati alogenati, solfona- Fabbricazione a partire da materiali di qualsiasi voce.
+ti, nitrati o nitrosi
+Tuttavia, il valore di tutti i materiali della voce 2909
+utilizzati non deve eccedere il 20 % del prezzo franco
+fabbrica del prodotto
+– Acetali ciclici ed emiacetali interni; loro
+Produzione a partire da materiali di qualsiasi voce
+derivati alogenati, solfonati, nitrati o nitrosi
 
-(4)
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 40 %
+del prezzo franco fabbrica del prodotto
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 40 %
+del prezzo franco fabbrica del prodotto
 
 Fabbricazione in cui il valore di tutti i
 materiali utilizzati non ecceda il 40 %
@@ -3608,14 +3639,9 @@ fabbrica del prodotto
 
 ex Capitolo 30 Prodotti farmaceutici, esclusi:
 
-3002
+58
 
-o
-
-Sangue umano; sangue animale preparato per usi
-terapeutici, profilattici o diagnostici; sieri specifici, altre frazioni del sangue, prodotti immunologici modificati, anche ottenuti mediante procedimenti biotecnologici; vaccini, tossine, colture
-di microorganismi (esclusi i lieviti) e prodotti
-simili:
+(4)
 
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto. Tuttavia,
@@ -3626,26 +3652,35 @@ prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
+3002
+
+Sangue umano; sangue animale preparato per usi
+terapeutici, profilattici o diagnostici; sieri specifici, altre frazioni del sangue, prodotti immunologici modificati, anche ottenuti mediante procedimenti biotecnologici; vaccini, tossine, colture
+di microorganismi (esclusi i lieviti) e prodotti
+simili:
 – Prodotti costituiti da due o più elementi
 mescolati per uso terapeutico o profilattico
 oppure da prodotti non mescolati per la stessa
 utilizzazione, presentati sotto forma di dosi o
 condizionati per la vendita al minuto
+– Altri
+– Sangue umano
 
 Fabbricazione a partire da materiali di qualsiasi voce,
 inclusi altri materiali della voce 3002. Possono
@@ -3653,11 +3688,6 @@ tuttavia essere utilizzati materiali corrispondenti alla
 stessa designazione del prodotto purché il loro valore
 totale non ecceda il 20 % del prezzo franco fabbrica
 del prodotto.
-
-– Altri
-– Sangue umano
-
-o
 
 Fabbricazione a partire da materiali di qualsiasi voce,
 inclusi altri materiali della voce 3002. Possono
@@ -3680,86 +3710,10 @@ tuttavia essere utilizzati materiali corrispondenti alla
 stessa designazione del prodotto purché il loro valore
 totale non ecceda il 20 % del prezzo franco fabbrica
 del prodotto.
-– Emoglobina, globuline del sangue e siero- Fabbricazione a partire da materiali di qualsiasi voce,
-globuline
-inclusi altri materiali della voce 3002. Possono
-tuttavia essere utilizzati materiali corrispondenti alla
-stessa designazione del prodotto purché il loro valore
-totale non ecceda il 20 % del prezzo franco fabbrica
-del prodotto.
 
-60
+59
 
 (4)
-
-0.946.31
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-Voce SA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
-
-(1)
-
-(2)
-
-(3)
-
-– Altri
-
-3003 e 3004
-
-Medicamenti (esclusi i prodotti delle voci 3002,
-3005 o 3006):
-– ottenuti a partire da amicacina della voce
-2941
-
-– Altri
-
-ex 3006
-
-61
-
-–
-
-o
-
-(4)
-
-Fabbricazione a partire da materiali di qualsiasi voce,
-inclusi altri materiali della voce 3002. Possono
-tuttavia essere utilizzati materiali corrispondenti alla
-stessa designazione del prodotto purché il loro valore
-totale non ecceda il 20 % del prezzo franco fabbrica
-del prodotto.
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli della stessa voce del prodotto. Tuttavia,
-materiali delle voci 3003 e 3004 possono essere
-utilizzati a condizione che il loro valore totale non
-ecceda il 20 % del prezzo franco fabbrica del prodotto
-Fabbricazione:
-- a partire da materiali di qualsiasi voce, esclusi
-quelli della stessa voce del prodotto. Tuttavia, materiali delle voci 3003 o 3004 possono essere utilizzati a condizione che il loro valore totale non
-ecceda il 20 % del prezzo franco fabbrica del prodotto, e
-- in cui il valore di tutti i materiali utilizzati non
-ecceda il 50 % del prezzo franco fabbrica del prodotto
-L’origine del prodotto nella sua classificazione
-originaria deve essere conservata
-
-Rifiuti farmaceutici di cui alla nota 4 k) di
-questo capitolo
-– Barriere antiaderenziali sterili per la chirurgia
-o l’odontoiatria, riassorbibili o non riassorbibili
-– di plastica
-Fabbricazione in cui il valore di tutti i materiali del
-capitolo 39 utilizzati non ecceda il 20 % del prezzo
-
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 25 %
 
 0.946.31
 
@@ -3769,45 +3723,102 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
-– in tessuto
+3003 e 3004
 
-– Dispositivi per stomia
+ex 3006
 
-ex capitolo 31
+60
 
-ex 3105
-
-62
-
-Concimi, esclusi:
-
-o
-
-franco fabbrica del prodotto(5)
-Fabbricazione a partire da (7):
+– Emoglobina, globuline del sangue e siero- Fabbricazione a partire da materiali di qualsiasi voce,
+globuline
+inclusi altri materiali della voce 3002. Possono
+tuttavia essere utilizzati materiali corrispondenti alla
+stessa designazione del prodotto purché il loro valore
+totale non ecceda il 20 % del prezzo franco fabbrica
+del prodotto.
+– Altri
+Fabbricazione a partire da materiali di qualsiasi voce,
+inclusi altri materiali della voce 3002. Possono
+tuttavia essere utilizzati materiali corrispondenti alla
+stessa designazione del prodotto purché il loro valore
+totale non ecceda il 20 % del prezzo franco fabbrica
+del prodotto.
+Medicamenti (esclusi i prodotti delle voci 3002,
+3005 o 3006):
+– ottenuti a partire da amicacina della voce
+Fabbricazione a partire da materiali di qualsiasi voce,
+2941
+esclusi quelli della stessa voce del prodotto. Tuttavia,
+materiali delle voci 3003 e 3004 possono essere
+utilizzati a condizione che il loro valore totale non
+ecceda il 20 % del prezzo franco fabbrica del prodotto
+– Altri
+Fabbricazione:
+- a partire da materiali di qualsiasi voce, esclusi
+quelli della stessa voce del prodotto. Tuttavia, materiali delle voci 3003 o 3004 possono essere utilizzati a condizione che il loro valore totale non
+ecceda il 20 % del prezzo franco fabbrica del prodotto, e
+- in cui il valore di tutti i materiali utilizzati non
+ecceda il 50 % del prezzo franco fabbrica del prodotto
+– Rifiuti farmaceutici di cui alla nota 4 k) di
+L’origine del prodotto nella sua classificazione
+questo capitolo
+originaria deve essere conservata
 
 (4)
 
-del prezzo franco fabbrica del prodotto
+0.946.31
 
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
+
+(1)
+
+(2)
+
+(3) o
+
+– Barriere antiaderenziali sterili per la chirurgia
+o l’odontoiatria, riassorbibili o non riassorbibili
+– di plastica
+Fabbricazione in cui il valore di tutti i materiali del
+capitolo 39 utilizzati non ecceda il 20 % del prezzo
+franco fabbrica del prodotto(5)
+– in tessuto
+Fabbricazione a partire da (7):
 – fibre naturali,
 – fibre sintetiche o artificiali, in fiocco,
 – non cardate né pettinate, né altrimenti preparate
 per la filatura
 o
 – materiali chimici o paste tessili
+– Dispositivi per stomia
 Fabbricazione in cui il valore di tutti i materiali
 utilizzati non ecceda il 50 % del prezzo franco
 fabbrica del prodotto
+ex capitolo 31
+
+ex 3105
+
+61
+
+Concimi, esclusi:
 
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto. Tuttavia,
@@ -3815,20 +3826,26 @@ materiali della stessa voce del prodotto possono essere
 utilizzati a condizione che il loro valore totale non
 ecceda il 20 % del prezzo franco fabbrica del prodotto
 Concimi minerali o chimici contenenti due o tre Fabbricazione:
-– a partire da materiali di qualsiasi voce, esclusi
 degli elementi fertilizzanti: azoto, fosforo e
-quelli della stessa voce del prodotto. Tuttavia, mapotassio; altri concimi; prodotti di questo capitoteriali della stessa voce del prodotto possono esselo presentati sia in tavolette o forme simili, sia in
+– a partire da materiali di qualsiasi voce, esclusi
+potassio; altri concimi; prodotti di questo capitoquelli della stessa voce del prodotto. Tuttavia, malo presentati sia in tavolette o forme simili, sia in
+teriali della stessa voce del prodotto possono esseimballaggi di un peso lordo inferiore o uguale a
 re utilizzati a condizione che il loro valore totale
-imballaggi di un peso lordo inferiore o uguale a
-non ecceda il 20 % del prezzo franco fabbrica del
 10 kg, esclusi i seguenti prodotti:
-prodotto, e
+non ecceda il 20 % del prezzo franco fabbrica del
 – nitrato di sodio
-– in cui il valore di tutti i materiali utilizzati non
+prodotto, e
 – calciocianamide
-ecceda il 50 % del prezzo franco fabbrica del pro– solfato di potassio
-– solfato di potassio e di magnesio
+– in cui il valore di tutti i materiali utilizzati non
+– solfato di potassio
+ecceda il 50 % del prezzo franco fabbrica del pro– solfato di potassio e di magnesio
 dotto
+
+(4)
+
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 25 %
+del prezzo franco fabbrica del prodotto
 
 Fabbricazione in cui il valore di tutti i
 materiali utilizzati non ecceda il 40 %
@@ -3839,22 +3856,21 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
-
-o
+(3) o
 
 (4)
 
@@ -3909,15 +3925,15 @@ Tannini e loro sali, eteri, esteri e altri derivati
 Lacche coloranti; preparazioni a base di lacche
 coloranti, previste nella nota 3 di questo capitolo(3)
 
-63
+62
 
 Fabbricazione in cui il valore di tutti i
 materiali utilizzati non ecceda il 40 %
 del prezzo franco fabbrica del prodotto
 Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
 esclusi quelli delle voci 3203, 3204 e 3205. Tuttavia, materiali utilizzati non ecceda il 40 %
-del prezzo franco fabbrica del prodotto
 materiali della voce 3205 possono essere utilizzati a
+del prezzo franco fabbrica del prodotto
 condizione che il loro valore totale non ecceda il
 20 % del prezzo franco fabbrica del prodotto.
 
@@ -3927,20 +3943,21 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 ex Capitolo 34 Saponi, agenti organici di superficie, preparazioni per liscivie, preparazioni lubrificanti, cere
 artificiali, cere preparate, prodotti per pulire e
@@ -3960,9 +3977,7 @@ minerali bituminosi, di residui paraffinici
 
 – altre
 
-64
-
-o
+63
 
 (4)
 
@@ -3997,22 +4012,21 @@ alcoli grassi industriali della voce 3823, e
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
-
-o
+(3) o
 
 (4)
 
@@ -4040,7 +4054,7 @@ Capitolo 36
 
 Polveri ed esplosivi; articoli pirotecnici; fiammiferi; leghe piroforiche; sostanze infiammabili
 
-65
+64
 
 Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
 esclusi quelli della stessa voce del prodotto. Tuttavia, materiali utilizzati non ecceda il 40 %
@@ -4063,28 +4077,29 @@ utilizzati non ecceda il 50 % del prezzo franco
 fabbrica del prodotto
 Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
 esclusi quelli della stessa voce del prodotto. Tuttavia, materiali utilizzati non ecceda il 40 %
-del prezzo franco fabbrica del prodotto
 materiali della stessa voce del prodotto possono
+del prezzo franco fabbrica del prodotto
 essere utilizzati a condizione che il loro valore totale
 non ecceda il 20 % del prezzo franco fabbrica del
 prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 ex capitolo 37
 
@@ -4096,7 +4111,9 @@ essere utilizzati a condizione che il loro valore totale
 non ecceda il 20 % del prezzo franco fabbrica del
 prodotto
 Lastre e pellicole fotografiche piane, sensibilizzate, non impressionate, di materie diverse dalla
-carta, dal cartone o dai tessili, pellicole fotografiche piane a sviluppo e stampa istantanei, sensibilizzate, non impressionate, anche in caricatori:
+carta, dal cartone o dai tessili, pellicole fotografiche piane a sviluppo e stampa istantanei,
+sensibilizzate, non impressionate, anche in
+caricatori:
 – Pellicole a sviluppo e stampa istantanei per la Fabbricazione a partire da materiali di qualsiasi voce,
 fotografia a colori (policromia), in caricatori esclusi quelli delle voci 3701 e 3702. Tuttavia,
 materiali della voce 3702 possono essere utilizzati a
@@ -4123,9 +4140,7 @@ esclusi quelli delle voci 3701–3704
 
 3704
 
-66
-
-o
+65
 
 (4)
 
@@ -4149,26 +4164,23 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
-ex Capitolo 38 Prodotti vari delle industrie chimiche, esclusi:
-
-ex 3801
-
-o
+(4)
 
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto. Tuttavia,
@@ -4183,6 +4195,14 @@ Fabbricazione in cui il valore di tutti i materiali della
 voce 3403 utilizzati non ecceda il 20 % del prezzo
 franco fabbrica del prodotto
 Raffinazione di tallol greggio
+
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 40 %
+del prezzo franco fabbrica del prodotto
+
+ex Capitolo 38 Prodotti vari delle industrie chimiche, esclusi:
+
+ex 3801
 
 ex 3803
 
@@ -4213,13 +4233,7 @@ Pece nera (pece di catrame di legno)
 
 Distillazione del catrame di legno
 
-67
-
-(4)
-
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 40 %
-del prezzo franco fabbrica del prodotto
+66
 
 Fabbricazione in cui il valore di tutti i
 materiali utilizzati non ecceda il 40 %
@@ -4239,27 +4253,29 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 3808
 
 Insetticidi, rodenticidi, fungicidi, erbicidi,
 inibitori di germinazione e regolatori di crescita
-per piante, disinfettanti e prodotti simili presentati in forme o in imballaggi per la vendita al
-minuto oppure allo stato di preparazioni o in
+per piante, disinfettanti e prodotti simili
+presentati in forme o in imballaggi per la vendita
+al minuto oppure allo stato di preparazioni o in
 forma di oggetti quali nastri, stoppini e candele
 solforati e carte moschicide
 Agenti d’apprettatura o di finitura, acceleranti di
@@ -4267,14 +4283,22 @@ tintura o di fissaggio di materie coloranti e altri
 prodotti e preparazioni (per esempio: bozzime
 preparate e preparazioni per la mordenzatura),
 dei tipi utilizzati nelle industrie tessili, della
-carta, del cuoio o in industrie simili, non nominati né compresi altrove
-Preparazioni per il decapaggio dei metalli; preparazioni disossidanti per saldare o brasare ed altre
-preparazioni ausiliarie per la saldatura o la brasatura dei metalli; paste e polveri per saldare o brasare,
-composte di metallo e di altri prodotti; preparazioni dei tipi utilizzati per il rivestimento o il riempimento di elettrodi o di bacchette per saldatura
-Preparazioni antidetonanti, inibitori di ossidazione, additivi peptizzanti, preparazioni per migliorare la viscosità, additivi contro la corrosione ed
-altri additivi preparati, per oli minerali (compresa
-la benzina) o per altri liquidi adoperati per gli
-stessi scopi degli oli minerali:
+carta, del cuoio o in industrie simili, non
+nominati né compresi altrove
+Preparazioni per il decapaggio dei metalli;
+preparazioni disossidanti per saldare o brasare ed
+altre preparazioni ausiliarie per la saldatura o la
+brasatura dei metalli; paste e polveri per saldare o
+brasare, composte di metallo e di altri prodotti;
+preparazioni dei tipi utilizzati per il rivestimento o
+il riempimento di elettrodi o di bacchette per
+saldatura
+Preparazioni antidetonanti, inibitori di
+ossidazione, additivi peptizzanti, preparazioni
+per migliorare la viscosità, additivi contro la
+corrosione ed altri additivi preparati, per oli
+minerali (compresa la benzina) o per altri liquidi
+adoperati per gli stessi scopi degli oli minerali:
 – Additivi preparati per oli lubrificanti, contenenti oli di petrolio o di minerali bituminosi
 
 Fabbricazione in cui il valore di tutti i materiali
@@ -4287,9 +4311,7 @@ fabbrica del prodotto
 
 3811
 
-68
-
-o
+67
 
 Fabbricazione in cui il valore di tutti i materiali
 utilizzati non ecceda il 50 % del prezzo franco
@@ -4307,20 +4329,21 @@ franco fabbrica del prodotto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 – altri
 
@@ -4342,7 +4365,7 @@ fabbrica del prodotto
 3820
 ex 3821
 
-69
+68
 
 Preparazioni dette «acceleranti di vulcanizzazione»; plastificanti composti per gomma o materie
 plastiche, non nominati né compresi altrove;
@@ -4357,17 +4380,16 @@ Elementi chimici drogati per essere utilizzati in
 elettronica, in forma di dischi, piastrine o forme
 analoghe; composti chimici drogati per essere
 utilizzati in elettronica
-Liquidi per freni idraulici ed altri liquidi preparati per trasmissioni idrauliche, non contenenti o
-contenenti meno di 70 %, in peso, di oli di
-petrolio o di minerali bituminosi
+Liquidi per freni idraulici ed altri liquidi
+preparati per trasmissioni idrauliche, non
+contenenti o contenenti meno di 70 %, in peso, di
+oli di petrolio o di minerali bituminosi
 Preparazioni antigelo e liquidi preparati per lo
 sbrinamento
 Mezzi di coltura preparati per lo sviluppo e la
 conservazione dei microrganismi (compresi i
 virus e gli organismi simili) o delle cellule
 vegetali, umane o animali
-
-o
 
 Fabbricazione in cui il valore di tutti i materiali
 utilizzati non ecceda il 50 % del prezzo franco
@@ -4392,20 +4414,21 @@ fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 3822
 
@@ -4427,7 +4450,7 @@ fabbrica del prodotto
 
 3824
 
-70
+69
 
 Leganti preparati per forme o per anime da
 fonderia; prodotti chimici e preparazioni delle
@@ -4448,8 +4471,6 @@ d’etanolammine; acidi solfonici di oli minerali bituminosi, tiofenici, e loro 
 – Composizioni assorbenti per completare il
 vuoto nei tubi o nelle valvole elettriche
 
-o
-
 (4)
 
 Fabbricazione a partire da materiali di qualsiasi voce,
@@ -4467,22 +4488,21 @@ prodotto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
-
-o
+(3) o
 
 (4)
 
@@ -4512,7 +4532,7 @@ oltre il 99 %, in peso, del tenore totale del
 polimero
 – altri
 
-71
+70
 
 Fabbricazione in cui:
 – il valore di tutti i materiali utilizzati non ecceda il
@@ -4534,20 +4554,21 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 ex 3907
 
@@ -4594,9 +4615,7 @@ franco fabbrica del prodotto(5)
 da 3916 a
 3921
 
-72
-
-o
+71
 
 (4)
 
@@ -4613,25 +4632,32 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
+
+(4)
 
 ex 3916 ed
 ex 3917
 
 Profilati e tubi
+
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 25 %
+del prezzo franco fabbrica del prodotto
 
 ex 3920
 
@@ -4675,9 +4701,7 @@ Pneumatici rigenerati o usati, di gomma; gomme
 piene o semipiene, battistrada per pneumatici e
 protettori («flaps»), di gomma:
 
-73
-
-o
+72
 
 Fabbricazione in cui il valore di tutti i materiali
 utilizzati non ecceda il 50 % del prezzo franco
@@ -4689,12 +4713,6 @@ Fabbricazione in cui il valore di tutti i materiali
 utilizzati, esclusa la gomma naturale, non ecceda il
 50 % del prezzo franco fabbrica del prodotto
 
-(4)
-
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 25 %
-del prezzo franco fabbrica del prodotto
-
 Fabbricazione in cui il valore di tutti i
 materiali utilizzati non ecceda il 25 %
 del prezzo franco fabbrica del prodotto
@@ -4705,20 +4723,21 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 – Pneumatici rigenerati, gomme piene o semipiene, di gomma
 – altri
@@ -4750,7 +4769,14 @@ l’essiccazione e cuoi e pelli pergamenati, depilati, anche spaccati, diversi d
 Cuoio e pelli, verniciati o laccati; cuoi e pelli
 metallizzati
 
-o
+Lavori di cuoio o di pelli; oggetti di selleria e
+finimenti; oggetti da viaggio; borse, borsette e
+contenitori simili; lavori di budella
+ex Capitolo 43 Pelli da pellicceria e loro lavori; pellicce artificiali; esclusi:
+ex 4302
+Pelli da pellicceria conciate o preparate, riunite:
+
+73
 
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli delle voci 4011 e 4012
@@ -4768,41 +4794,30 @@ Fabbricazione a partire da materiali delle voci 4104–
 4106, 4107, 4112 o 4113 a condizione che il loro
 valore totale non ecceda il 50 % del prezzo franco
 fabbrica del prodotto
-
-Lavori di cuoio o di pelli; oggetti di selleria e
-finimenti; oggetti da viaggio; borse, borsette e
-contenitori simili; lavori di budella
-
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
-
-ex Capitolo 43 Pelli da pellicceria e loro lavori; pellicce artificiali; esclusi:
-ex 4302
-Pelli da pellicceria conciate o preparate, riunite:
-
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
-
-74
 
 (4)
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 – Tavole, croci e manufatti simili
 
@@ -4829,7 +4844,7 @@ ex 4409
 da ex 4410 a
 ex 4413
 
-75
+74
 
 Legno segato o tagliato per il lungo, tranciato o
 sfogliato, piallato, levigato o incollato con
@@ -4845,10 +4860,8 @@ anche piallato, levigato o incollato con giunture
 di testa:
 – Levigato o incollato con giunture di testa
 – Liste e modanature
-Liste e modanature, per cornici, per la decorazione interna di costruzioni, per impianti elettrici,
-e simili
-
-o
+Liste e modanature, per cornici, per la decorazione interna di costruzioni, per impianti elettrici, e
+simili
 
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
@@ -4867,20 +4880,21 @@ Fabbricazione di liste e modanature
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 ex 4415
 
@@ -4914,8 +4928,6 @@ per calzature
 
 ex Capitolo 45 Sughero e lavori di sughero, esclusi:
 
-o
-
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
 Fabbricazione a partire da sughero naturale della
@@ -4940,7 +4952,7 @@ ex 4811
 Carta e cartoni semplicemente rigati, lineati o
 quadrettati
 
-76
+75
 
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
@@ -4953,20 +4965,21 @@ Fabbricazione a partire da materiali per la fabbricazione della carta del capito
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 4816
 
@@ -4990,8 +5003,6 @@ ex 4819
 ex 4820
 ex 4823
 
-o
-
 Fabbricazione:
 – a partire da materiali di qualsiasi voce, esclusi
 quelli della stessa voce del prodotto, e
@@ -5009,33 +5020,34 @@ Blocchi di carta da lettere
 Fabbricazione in cui il valore di tutti i materiali
 utilizzati non ecceda il 50 % del prezzo franco
 fabbrica del prodotto
-Altra carta, altro cartone, altra ovatta di cellulosa Fabbricazione a partire da materiali per la fabbricae altri strati di fibre di cellulosa, tagliati a misura zione della carta del capitolo 47
+Altra carta, altro cartone, altra ovatta di cellulosa Fabbricazione a partire da materiali per la fabbricazie altri strati di fibre di cellulosa, tagliati a misura one della carta del capitolo 47
 
 Fabbricazione a partire da materiali di qualsiasi voce,
 ex Capitolo 49 Prodotti dell’editoria, della stampa o delle altre
 industrie grafiche; testi manoscritti o dattiloscritti esclusi quelli della stessa voce del prodotto
 e piani, esclusi:
 
-77
+76
 
 (4)
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 4909
 
@@ -5061,7 +5073,7 @@ da 5004 a ex
 
 5007
 
-78
+77
 
 Cascami di seta (compresi i bozzoli non atti alla
 trattura, i cascami di filatura e gli sfilacciati),
@@ -5071,8 +5083,6 @@ Filati di seta e filati di cascami di seta
 Tessuti di seta o di cascami di seta:
 – contenenti fili di gomma
 – altri
-
-o
 
 Fabbricazione:
 – a partire da materiali di qualsiasi voce, esclusi
@@ -5098,22 +5108,21 @@ Fabbricazione a partire da(7):
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
-
-o
+(3) o
 
 – filati di cocco,
 – fibre naturali,
@@ -5130,54 +5139,57 @@ utilizzati non ecceda il 47,5 % del prezzo franco
 fabbrica del prodotto
 ex Capitolo 51 Lana, peli fini o grossolani, filati e tessuti di
 crine, esclusi:
-da 5106 a
-Filati di lana, di peli fini o grossolani o di crine
-5110
-
-da 5111 a
-5113
-
-79
-
-Tessuti di lana, di peli fini o di peli grossolani o
-di crine:
-– contenenti fili di gomma
-– altri
 
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
+
+da 5106 a
+5110
+
+Filati di lana, di peli fini o grossolani o di crine
+
 Fabbricazione a partire da(7):
 – seta greggia o cascami di seta, cardati o pettinati o
 altrimenti preparati per la filatura,
 – fibre naturali, non cardate né pettinate né altrimenti preparate per la filatura,
 – materiali chimici o paste tessili, oppure
 – materiali per la produzione della carta
+
+da 5111 a
+5113
+
+Tessuti di lana, di peli fini o di peli grossolani o
+di crine:
+– contenenti fili di gomma
+– altri
+
+78
+
 Fabbricazione a partire da filati semplici(7)
 Fabbricazione a partire da(7):
-– filati di cocco,
-– fibre naturali,
 
 (4)
 
 0.946.31
 
-Commercio con l’estero
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
-o
-
+– filati di cocco,
+– fibre naturali,
 – fibre sintetiche o artificiali in fiocco, non cardate
 né pettinate, né altrimenti preparate per la filatura,
 – materiali chimici o paste tessili, oppure
@@ -5203,7 +5215,7 @@ Tessuti di cotone:
 – contenenti fili di gomma
 – altri
 
-80
+79
 
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
@@ -5215,32 +5227,31 @@ altrimenti preparati per la filatura,
 – materiali per la produzione della carta
 Fabbricazione a partire da filati semplici(7)
 Fabbricazione a partire da(7):
-– filati di cocco,
-– fibre naturali,
-– fibre sintetiche o artificiali in fiocco, non cardate
-né pettinate, né altrimenti preparate per la filatura,
 
 (4)
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
-o
-
+– filati di cocco,
+– fibre naturali,
+– fibre sintetiche o artificiali in fiocco, non cardate
+né pettinate, né altrimenti preparate per la filatura,
 – materiali chimici o paste tessili, oppure
 – carta
 o
@@ -5260,12 +5271,11 @@ Filati di altre fibre tessili vegetali; filati di carta
 da 5309 a
 5311
 
-81
+80
 
 Tessuti di altre fibre tessili vegetali; tessuti di
 filati di carta:
 – contenenti fili di gomma
-– altri
 
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
@@ -5276,41 +5286,33 @@ altrimenti preparati per la filatura,
 – materiali chimici o paste tessili, oppure
 – materiali per la produzione della carta
 Fabbricazione a partire da filati semplici(7)
+
+(4)
+
+0.946.31
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
+
+(1)
+
+(2)
+
+(3) o
+
 Fabbricazione a partire da(7):
 – filati di cocco,
 – filati di iuta,
 – fibre naturali,
 – fibre sintetiche o artificiali in fiocco, non cardate
 né pettinate, né altrimenti preparate per la filatura,
-
-(4)
-
-0.946.31
-
-Commercio con l’estero
-
-Voce SA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
-
-(1)
-
-(2)
-
-(3)
-
-da 5401 a
-5406
-
-5407 e 5408
-
-82
-
-o
-
 – materiali chimici o paste tessili, oppure
 – carta
 o
@@ -5333,6 +5335,53 @@ Tessuti di filati di filamenti sintetici o artificiali:
 Fabbricazione a partire da filati semplici(7)
 – altri
 Fabbricazione a partire da(7):
+– altri
+
+da 5401 a
+5406
+
+5407 e 5408
+
+81
+
+(4)
+
+0.946.31
+
+Commercio con l’estero
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
+
+(1)
+
+(2)
+
+(3) o
+
+da 5501 a
+5507
+da 5508 a
+5511
+
+Filati e filati per cucire di fibre sintetiche o
+artificiali in fiocco
+
+da 5512 a
+5516
+
+Tessuti di fibre sintetiche o artificiali in fiocco:
+– contenenti fili di gomma
+
+82
+
+Fibre sintetiche o artificiali in fiocco
+
 – filati di cocco,
 – fibre naturali,
 – fibre sintetiche o artificiali in fiocco, non cardate
@@ -5341,46 +5390,6 @@ né pettinate, né altrimenti preparate per la filatura,
 – carta
 o
 Stampa accompagnata da almeno due delle operazioni preparatorie di finissaggio (quali purga, sbianca,
-
-(4)
-
-0.946.31
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-Voce SA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
-
-(1)
-
-(2)
-
-(3)
-
-da 5501 a
-5507
-da 5508 a
-5511
-
-da 5512 a
-5516
-
-83
-
-Fibre sintetiche o artificiali in fiocco
-Filati e filati per cucire di fibre sintetiche o
-artificiali in fiocco
-
-Tessuti di fibre sintetiche o artificiali in fiocco:
-– contenenti fili di gomma
-– altri
-
-o
-
 mercerizzo, termofissaggio, sollevamento del pelo,
 calandratura, trattamento per impartire stabilità
 dimensionale, finissaggio antipiega, decatissaggio,
@@ -5396,6 +5405,29 @@ altrimenti preparati per la filatura,
 – materiali chimici o paste tessili, oppure
 – materiali per la produzione della carta
 Fabbricazione a partire da filati semplici(7)
+
+(4)
+
+0.946.31
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
+
+(1)
+
+(2)
+
+(3) o
+
+– altri
+
 Fabbricazione a partire da(7):
 – filati di cocco,
 – fibre naturali,
@@ -5408,6 +5440,29 @@ Stampa accompagnata da almeno due delle operazioni preparatorie di finissaggio (
 mercerizzo, termofissaggio, sollevamento del pelo,
 calandratura, trattamento per impartire stabilità
 dimensionale, finissaggio antipiega, decatissaggio,
+impregnazione superficiale, rammendo e slappolatura), a condizione che il valore dei tessuti non stampati
+utilizzati non ecceda il 47,5 % del prezzo franco
+fabbrica del prodotto
+
+ex Capitolo 56 Ovatte, feltri e stoffe non tessute; filati speciali;
+spago, corde e funi; manufatti di corderia;
+esclusi:
+5602
+
+83
+
+Feltri, anche impregnati, spalmati, ricoperti o
+stratificati:
+– Feltri all’ago
+
+Fabbricazione a partire da(7):
+– filati di cocco,
+– fibre naturali,
+– materiali chimici o paste tessili, oppure
+– materiali per la produzione della carta
+Fabbricazione a partire da(7):
+– fibre naturali, o
+– materiali chimici o paste tessili
 
 (4)
 
@@ -5419,41 +5474,24 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
-
-o
-
-impregnazione superficiale, rammendo e slappolatura), a condizione che il valore dei tessuti non stampati
-utilizzati non ecceda il 47,5 % del prezzo franco
-fabbrica del prodotto
-ex Capitolo 56 Ovatte, feltri e stoffe non tessute; filati speciali;
-spago, corde e funi; manufatti di corderia;
-esclusi:
-5602
-
-Feltri, anche impregnati, spalmati, ricoperti o
-stratificati:
-– Feltri all’ago
+(3) o
 
 – altri
 
+5604
+
+5605
+
 84
 
-Fabbricazione a partire da(7):
-– filati di cocco,
-– fibre naturali,
-– materiali chimici o paste tessili, oppure
-– materiali per la produzione della carta
-Fabbricazione a partire da(7):
-– fibre naturali, o
-– materiali chimici o paste tessili
 Tuttavia:
 – i filati di polipropilene della voce 5402,
 – le fibre di polipropilene delle voci 5503 e 5506, o
@@ -5467,27 +5505,6 @@ Fabbricazione a partire da(7):
 – fibre naturali,
 – fiocco artificiale ottenuto a partire dalla caseina, o
 – materiali chimici o paste tessili
-
-(4)
-
-0.946.31
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-Voce SA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
-
-(1)
-
-(2)
-
-(3)
-
-5604
 
 Fili e corde di gomma, ricoperti di materie
 tessili; filati tessili, lamelle o forme simili delle
@@ -5510,100 +5527,6 @@ né pettinate, né altrimenti preparate per la filatura,
 polveri, oppure ricoperti di metallo
 – materiali chimici o paste tessili, oppure
 – materiali per la produzione della carta
-Filati spiralati (vergolinati), lamelle o forme
-Fabbricazione a partire da(7):
-simili delle voci 5404 o 5405 rivestite (spiralate), – fibre naturali,
-diversi da quelli della voce 5605 e dai filati di
-– fibre sintetiche o artificiali in fiocco, non cardate,
-crine rivestiti (spiralati); filati di ciniglia; filati
-né pettinate, né altrimenti preparate per la filatura,
-detti «a catenella»
-– materiali chimici o paste tessili, oppure
-– materiali per la produzione della carta
-
-5605
-
-5606
-
-Capitolo 57
-
-85
-
-Tappeti e altri rivestimenti del suolo di materie
-tessili:
-– di feltro ad ago
-
-o
-
-Fabbricazione a partire da(7):
-– fibre naturali, o
-– materiali chimici o paste tessili
-Tuttavia:
-– i filati di polipropilene della voce 5402,
-
-(4)
-
-0.946.31
-
-Commercio con l’estero
-
-Voce SA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
-
-(1)
-
-(2)
-
-(3)
-
-– di altri feltri
-
-– altri
-
-ex capitolo 58
-
-86
-
-Tessuti speciali; superfici tessili «tufted»; pizzi;
-arazzi; passamaneria; ricami; esclusi:
-– elastici, costituiti da fili tessili associati a fili
-di gomma
-– altri
-
-o
-
-– le fibre di polipropilene delle voci 5503 e 5506, o
-– i fasci di fibre di polipropilene della voce 5501,
-nei quali la denominazione di un singolo filamento o
-di una singola fibra è comunque inferiore a 9 decitex,
-possono essere utilizzati a condizione che il loro
-valore totale non ecceda il 40 % del prezzo franco
-fabbrica del prodotto
-Il tessuto di iuta può essere utilizzato come supporto
-Fabbricazione a partire da(7):
-– fibre naturali, non cardate, né pettinate, né altrimenti preparate per la filatura, o
-– materiali chimici o paste tessili
-Fabbricazione a partire da(7):
-– filati di cocco o di iuta,
-– filati di filamenti sintetici o artificiali
-– fibre naturali, o
-– fibre sintetiche o artificiali in fiocco non cardate,
-né pettinate, né altrimenti preparate per la filatura
-Il tessuto di iuta può essere utilizzato come supporto
-
-Fabbricazione a partire da filati semplici(7)
-Fabbricazione a partire da(7):
-– fibre naturali,
-– fibre sintetiche o artificiali in fiocco, non cardate,
-né pettinate, né altrimenti preparate per la filatura,
-o
-– materiali chimici o paste tessili
-o
-Stampa accompagnata da almeno due delle operazio-
 
 (4)
 
@@ -5615,30 +5538,154 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
+
+5606
+
+Filati spiralati (vergolinati), lamelle o forme
+simili delle voci 5404 o 5405 rivestite (spiralate),
+diversi da quelli della voce 5605 e dai filati di
+crine rivestiti (spiralati); filati di ciniglia; filati
+detti «a catenella»
+
+Fabbricazione a partire da(7):
+– fibre naturali,
+– fibre sintetiche o artificiali in fiocco, non cardate,
+né pettinate, né altrimenti preparate per la filatura,
+– materiali chimici o paste tessili, oppure
+– materiali per la produzione della carta
+
+Capitolo 57
+
+Tappeti e altri rivestimenti del suolo di materie
+tessili:
+– di feltro ad ago
+
+– di altri feltri
+
+85
+
+Fabbricazione a partire da(7):
+– fibre naturali, o
+– materiali chimici o paste tessili
+Tuttavia:
+– i filati di polipropilene della voce 5402,
+– le fibre di polipropilene delle voci 5503 e 5506, o
+– i fasci di fibre di polipropilene della voce 5501,
+nei quali la denominazione di un singolo filamento o
+di una singola fibra è comunque inferiore a 9 decitex,
+possono essere utilizzati a condizione che il loro
+valore totale non ecceda il 40 % del prezzo franco
+fabbrica del prodotto
+Il tessuto di iuta può essere utilizzato come supporto
+Fabbricazione a partire da(7):
+– fibre naturali, non cardate, né pettinate, né altrimenti preparate per la filatura, o
+– materiali chimici o paste tessili
+
+(4)
+
+0.946.31
+
+Commercio con l’estero
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
+
+(1)
+
+(2)
+
+(3) o
+
+– altri
+
+Fabbricazione a partire da(7):
+– filati di cocco o di iuta,
+– filati di filamenti sintetici o artificiali
+– fibre naturali, o
+– fibre sintetiche o artificiali in fiocco non cardate,
+né pettinate, né altrimenti preparate per la filatura
+Il tessuto di iuta può essere utilizzato come supporto
+
+ex capitolo 58
 
 5805
 
-5810
+86
 
-5901
-
-5902
-
-87
+Tessuti speciali; superfici tessili «tufted»; pizzi;
+arazzi; passamaneria; ricami; esclusi:
+– elastici, costituiti da fili tessili associati a fili
+di gomma
+– altri
 
 Arazzi tessuti a mano (tipo Gobelins, Fiandra,
 Aubusson, Beauvais e simili) ed arazzi fatti
 all’ago (per esempio a piccolo punto, a punto a
 croce), anche confezionati
+
+Fabbricazione a partire da filati semplici(7)
+Fabbricazione a partire da(7):
+– fibre naturali,
+– fibre sintetiche o artificiali in fiocco, non cardate,
+né pettinate, né altrimenti preparate per la filatura,
+o
+– materiali chimici o paste tessili
+o
+Stampa accompagnata da almeno due delle operazioni preparatorie di finissaggio (quali purga, sbianca,
+mercerizzo, termofissaggio, sollevamento del pelo,
+calandratura, trattamento per impartire stabilità
+dimensionale, finissaggio antipiega, decatissaggio,
+impregnazione superficiale, rammendo e slappolatura), a condizione che il valore dei tessuti non stampati
+utilizzati non ecceda il 47,5 % del prezzo franco
+fabbrica del prodotto
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli della stessa voce del prodotto
+
+(4)
+
+0.946.31
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
+
+(1)
+
+(2)
+
+(3) o
+
+5810
+
 Ricami in pezza, in strisce o in motivi
+
+Fabbricazione:
+– a partire da materiali di qualsiasi voce, esclusi
+quelli della stessa voce del prodotto, e
+– in cui il valore di tutti i materiali utilizzati non
+ecceda il 50 % del prezzo franco fabbrica del prodotto
+
+5901
 
 Tessuti spalmati di colla o di sostanze amidacee,
 dei tipi utilizzati in legatoria, per cartonaggi,
@@ -5651,26 +5698,31 @@ ad alta tenacità di nylon o di altre poliammidi, di
 poliesteri o di rayon viscosa:
 – Contenenti, in peso, non più di 90 % di
 materie tessili
+– altri
 
+Fabbricazione a partire da filati
+
+5902
+
+5903
+
+87
+
+Tessuti impregnati, spalmati o ricoperti di
+materia plastica o stratificati con materia plastica, diversi da quelli della voce 5902
+
+Fabbricazione a partire da filati
+Fabbricazione a partire da sostanze chimiche o da
+paste tessili
+Fabbricazione a partire da filati
 o
-
-ni preparatorie di finissaggio (quali purga, sbianca,
+Stampa accompagnata da almeno due delle operazioni preparatorie o di finissaggio (quali purga, sbianca,
 mercerizzo, termofissaggio, sollevamento del pelo,
 calandratura, trattamento per impartire stabilità
 dimensionale, finissaggio antipiega, decatissaggio,
 impregnazione superficiale, rammendo e slappolatura), a condizione che il valore dei tessuti non stampati
 utilizzati non ecceda il 47,5 % del prezzo franco
 fabbrica del prodotto
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli della stessa voce del prodotto
-Fabbricazione:
-– a partire da materiali di qualsiasi voce, esclusi
-quelli della stessa voce del prodotto, e
-– in cui il valore di tutti i materiali utilizzati non
-ecceda il 50 % del prezzo franco fabbrica del prodotto
-Fabbricazione a partire da filati
-
-Fabbricazione a partire da filati
 
 (4)
 
@@ -5682,24 +5734,15 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
-
-– altri
-
-Fabbricazione a partire da sostanze chimiche o da
-paste tessili
-
-5903
-
-Tessuti impregnati, spalmati o ricoperti di
-materia plastica o stratificati con materia plastica, diversi da quelli della voce 5902
+(3) o
 
 5904
 
@@ -5711,22 +5754,17 @@ Rivestimenti murali di materie tessili:
 con gomma, materie plastiche o altre materie
 – altri
 
-Fabbricazione a partire da filati
-o
-Stampa accompagnata da almeno due delle operazioni preparatorie o di finissaggio (quali purga, sbianca,
-mercerizzo, termofissaggio, sollevamento del pelo,
-calandratura, trattamento per impartire stabilità
-dimensionale, finissaggio antipiega, decatissaggio,
-impregnazione superficiale, rammendo e slappolatura), a condizione che il valore dei tessuti non stampati
-utilizzati non ecceda il 47,5 % del prezzo franco
-fabbrica del prodotto
 Fabbricazione a partire da(7):
 
 5905
 
+5906
+
 88
 
-o
+Tessuti gommati, diversi da quelli della voce
+5902:
+– Stoffe a maglia
 
 Fabbricazione a partire da filati
 Fabbricazione a partire da(7):
@@ -5739,6 +5777,17 @@ o
 o
 Stampa accompagnata da almeno due delle operazioni preparatorie di finissaggio (quali purga, sbianca,
 mercerizzo, termofissaggio, sollevamento del pelo,
+calandratura, trattamento per impartire stabilità
+dimensionale, finissaggio antipiega, decatissaggio,
+impregnazione superficiale, rammendo e slappolatura), a condizione che il valore dei tessuti non stampati
+utilizzati non ecceda il 47,5 % del prezzo franco
+fabbrica del prodotto
+Fabbricazione a partire da(7):
+– fibre naturali,
+– fibre sintetiche o artificiali in fiocco, non cardate,
+né pettinate, né altrimenti preparate per la filatura,
+o
+– materiali chimici o paste tessili
 
 (4)
 
@@ -5750,31 +5799,15 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
-
-o
-
-calandratura, trattamento per impartire stabilità
-dimensionale, finissaggio antipiega, decatissaggio,
-impregnazione superficiale, rammendo e slappolatura), a condizione che il valore dei tessuti non stampati
-utilizzati non ecceda il 47,5 % del prezzo franco
-fabbrica del prodotto
-5906
-
-5907
-
-89
-
-Tessuti gommati, diversi da quelli della voce
-5902:
-– Stoffe a maglia
+(3) o
 
 – Altri tessuti di filati sintetici contenenti, in
 peso, più del 90 % di materie tessili
@@ -5783,13 +5816,25 @@ Altri tessuti impregnati, spalmati o ricoperti; tele
 dipinte per scenari di teatri, per sfondi di studi o
 per usi simili
 
-Fabbricazione a partire da(7):
-– fibre naturali,
-– fibre sintetiche o artificiali in fiocco, non cardate,
-né pettinate, né altrimenti preparate per la filatura,
-o
-– materiali chimici o paste tessili
 Fabbricazione a partire da materiali chimici
+
+5907
+
+5908
+
+da 5909 a
+5911
+
+89
+
+Lucignoli tessuti, intrecciati o a maglia, di
+materie tessili, per lampade, fornelli, accendini,
+candele o simili; reticelle ad incandescenza e
+stoffe tubolari a maglia occorrenti per la loro
+fabbricazione, anche impregnate:
+– Reticelle ad incandescenza, impregnate
+– altri
+
 Fabbricazione a partire da filati
 Fabbricazione a partire da filati
 o
@@ -5801,6 +5846,15 @@ impregnazione superficiale, rammendo e slappolatura), a condizione che il valore
 utilizzati non ecceda il 47,5 % del prezzo franco
 fabbrica del prodotto
 
+Fabbricazione a partire da stoffe tubolari a maglia
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli della stessa voce del prodotto
+
+Manufatti tessili per usi industriali:
+– Dischi e corone per lucidare, diversi da quelli Fabbricazione a partire da filati o da cascami di
+di feltro della voce 5911
+tessuti o da stracci della voce 6310
+
 (4)
 
 0.946.31
@@ -5811,46 +5865,22 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
-5908
-
-Lucignoli tessuti, intrecciati o a maglia, di
-materie tessili, per lampade, fornelli, accendini,
-candele o simili; reticelle ad incandescenza e
-stoffe tubolari a maglia occorrenti per la loro
-fabbricazione, anche impregnate:
-– Reticelle ad incandescenza, impregnate
-– altri
-
-da 5909 a
-5911
-
-90
-
-Manufatti tessili per usi industriali:
-– Dischi e corone per lucidare, diversi da quelli
-di feltro della voce 5911
 – Tessuti feltrati o non, dei tipi comunemente
 utilizzati nelle macchine per cartiere o per
 altri usi tecnici, anche impregnati o spalmati,
 tubolari o senza fine, a catene e/o a trame
 semplici o multiple, o a tessitura piana, a catene e/o a trame multiple della voce 5911
 
-o
-
-Fabbricazione a partire da stoffe tubolari a maglia
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli della stessa voce del prodotto
-Fabbricazione a partire da filati o da cascami di
-tessuti o da stracci della voce 6310
 Fabbricazione a partire da(7):
 – filati di cocco,
 – i seguenti materiali:
@@ -5860,15 +5890,26 @@ Fabbricazione a partire da(7):
 aromatica, ottenuti per policondensazione di
 m-fenilendiammina e acido isoftalico,
 – monofilato di politetrafluoroetilene(8),
-– filati di fibre tessili sintetiche in
-poli(p-fenilentereftalammide),
-– filati di fibre di vetro, spalmati di resina fenolica e spiralati di filati acrilici(8),
+– filati di fibre tessili sintetiche in poli(pfenilentereftalammide),
+– filati di fibre di vetro, spalmati di resina
+fenolica e spiralati di filati acrilici(8),
 – monofilamenti di copoliestere di un poliestere,
 di una resina di acido tereftalico, di 1,4 cicloesandictanolo e di acido isoftalico,
 – fibre naturali,
 – fibre sintetiche o artificiali, discontinue, non
 cardate, né pettinate, né altrimenti preparate
 per la filatura, o
+– materiali chimici o paste tessili
+Fabbricazione a partire da(7):
+– filati di cocco,
+– fibre naturali,
+– fibre sintetiche o artificiali in fiocco, non cardate,
+né pettinate, né altrimenti preparate per la filatura, o
+– materiali chimici o paste tessili
+
+– altri
+
+90
 
 (4)
 
@@ -5880,20 +5921,26 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
-
-– altri
+(3) o
 
 Capitolo 60
 
 Stoffe a maglia
+
+Fabbricazione a partire da(7):
+– fibre naturali,
+– fibre sintetiche o artificiali in fiocco, non cardate,
+né pettinate, né altrimenti preparate per la filatura,
+o
+– materiali chimici o paste tessili
 
 Capitolo 61
 
@@ -5910,22 +5957,6 @@ ex capitolo 62
 Indumenti ed accessori di abbigliamento, diversi
 da quelli a maglia, esclusi:
 
-o
-
-– materiali chimici o paste tessili
-Fabbricazione a partire da(7):
-– filati di cocco,
-– fibre naturali,
-– fibre sintetiche o artificiali in fiocco, non cardate,
-né pettinate, né altrimenti preparate per la filatura, o
-– materiali chimici o paste tessili
-Fabbricazione a partire da(7):
-– fibre naturali,
-– fibre sintetiche o artificiali in fiocco, non cardate,
-né pettinate, né altrimenti preparate per la filatura,
-o
-– materiali chimici o paste tessili
-
 Fabbricazione a partire da filati(7) (9)
 
 Fabbricazione a partire da(7):
@@ -5946,14 +5977,15 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 ex 6202,
 ex 6204,
@@ -5965,13 +5997,12 @@ ex 6216
 
 Indumenti per donna, ragazza e bambini piccoli Fabbricazione a partire da filati(9)
 (bebè) ed accessori di abbigliamento confeziona- o
-Fabbricazione a partire da tessuti non ricamati, a
 ti per bambini piccoli, ricamati
+Fabbricazione a partire da tessuti non ricamati, a
 condizione che il loro valore non ecceda il 40 % del
 prezzo franco fabbrica del prodotto(9)
-Equipaggiamenti ignifughi in tessuto ricoperto
-Fabbricazione a partire da filati(9)
-di un foglio di poliestere alluminizzato
+Equipaggiamenti ignifughi in tessuto ricoperto di Fabbricazione a partire da filati(9)
+un foglio di poliestere alluminizzato
 o
 Fabbricazione a partire da tessuti non spalmati, a
 condizione che il loro valore non ecceda il 40 % del
@@ -6000,8 +6031,6 @@ prezzo franco fabbrica del prodotto
 
 92
 
-o
-
 (4)
 
 0.946.31
@@ -6012,14 +6041,15 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 6217
 
@@ -6028,16 +6058,14 @@ parti di indumenti ed accessori di abbigliamento,
 diversi da quelli della voce 6212:
 – ricamati
 
-o
-
 Fabbricazione a partire da filati(9)
 o
 Fabbricazione a partire da tessuti non ricamati, a
 condizione che il loro valore non ecceda il 40 % del
 prezzo franco fabbrica del prodotto(9)
 – Equipaggiamenti ignifughi in tessuto ricoper- Fabbricazione a partire da filati(9)
-o
 to di un foglio di poliestere alluminizzato
+o
 Fabbricazione a partire da tessuti non spalmati, a
 condizione che il loro valore non ecceda il 40 % del
 prezzo franco fabbrica del prodotto(9)
@@ -6055,23 +6083,19 @@ ex capitolo 63
 da 6301 a
 6304
 
+93
+
 Altri manufatti tessili confezionati; assortimenti;
 oggetti da rigattiere e stracci; esclusi:
 Coperte; biancheria da letto ecc.; tende, tendine,
 ecc.; altri manufatti per l’arredamento:
 – in feltro, non tessuti
-– altri:
-– ricamati
-
-93
 
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
 Fabbricazione a partire da(7):
 – fibre naturali, o
 – materiali chimici o paste tessili
-Fabbricazione a partire da filati semplici, greggi(7) (9)
-o
 
 (4)
 
@@ -6083,29 +6107,18 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
-– altri
-Sacchi e sacchetti da imballaggio
-
-Fabbricazione a partire da tessuti non ricamati (ad
-esclusione di quelli a maglia e ad uncinetto) a condizione che il valore del tessuto non ricamato utilizzato
-non ecceda il 40 % del prezzo franco fabbrica del
-prodotto
-Fabbricazione a partire da filati semplici, greggi(9)(10)
-Fabbricazione a partire da(7):
-– fibre naturali,
-– fibre sintetiche o artificiali in fiocco, non cardate,
-né pettinate, né altrimenti preparate per la filatura,
-o
-– materiali chimici o paste tessili
+– altri:
+– ricamati
 
 6305
 
@@ -6115,6 +6128,9 @@ o
 6308
 
 94
+
+– altri
+Sacchi e sacchetti da imballaggio
 
 Copertoni e tende per l’esterno; tende; vele per
 imbarcazioni, per tavole a vela o carri a vela;
@@ -6128,7 +6144,19 @@ filati, anche con accessori, per la confezione di
 tappeti, di arazzi, di tovaglie o di tovaglioli
 ricamati, o di manufatti tessili simili, in imballaggi per la vendita al minuto
 
+Fabbricazione a partire da filati semplici, greggi(7) (9)
 o
+Fabbricazione a partire da tessuti non ricamati (ad
+esclusione di quelli a maglia e ad uncinetto) a condizione che il valore del tessuto non ricamato utilizzato
+non ecceda il 40 % del prezzo franco fabbrica del
+prodotto
+Fabbricazione a partire da filati semplici, greggi(9)(10)
+Fabbricazione a partire da(7):
+– fibre naturali,
+– fibre sintetiche o artificiali in fiocco, non cardate,
+né pettinate, né altrimenti preparate per la filatura,
+o
+– materiali chimici o paste tessili
 
 Fabbricazione a partire da(7) (9):
 – fibre naturali, o
@@ -6154,14 +6182,15 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 ex Capitolo 64 Calzature, ghette ed oggetti simili; parti di questi
 oggetti, esclusi:
@@ -6171,8 +6200,6 @@ Parti di calzature (comprese le tomaie fissate a
 suole diverse dalle suole esterne); suole interne
 amovibili, tallonetti ed oggetti simili amovibili;
 ghette, gambali ed oggetti simili, e loro parti
-
-o
 
 Fabbricazione a partire da materiali di qualsiasi voce,
 escluse le calzature incomplete formate da tomaie
@@ -6209,21 +6236,21 @@ Capitolo 67
 
 Piume e calugine preparate e oggetti di piume o
 di calugine; fiori artificiali; lavori di capelli
+ex Capitolo 68 Lavori di pietre, gesso, cemento, amianto, mica o
+materie simili, esclusi:
+ex 6803
+Lavori di ardesia naturale o agglomerata
+
+95
 
 Fabbricazione in cui il valore di tutti i materiali
 utilizzati non ecceda il 50 % del prezzo franco
 fabbrica del prodotto
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
-
-ex Capitolo 68 Lavori di pietre, gesso, cemento, amianto, mica o Fabbricazione a partire da materiali di qualsiasi voce,
-materie simili, esclusi:
+Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
-ex 6803
-Lavori di ardesia naturale o agglomerata
 Fabbricazione a partire dall’ardesia lavorata
-
-95
 
 (4)
 
@@ -6235,14 +6262,15 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 ex 6812
 
@@ -6252,29 +6280,14 @@ magnesio
 Lavori di mica, compresa la mica agglomerata o
 ricostituita, su supporto di carta, di cartone o di
 altre materie
+Prodotti ceramici
 
 Fabbricazione a partire da materiali di qualsiasi voce
 
 ex 6814
-
 Capitolo 69
 
-o
-
-Fabbricazione a partire da mica lavorata (compresa la
-mica agglomerata o ricostituita)
-
-Prodotti ceramici
-
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli della stessa voce del prodotto
-
 ex Capitolo 70 Vetro e lavori di vetro, esclusi:
-
-Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli della stessa voce del prodotto
-Fabbricazione a partire da materiali della voce 7001
-
 ex 7003,
 ex 7004 ed
 ex 7005
@@ -6298,8 +6311,16 @@ secondo gli standard del SEMII(11)
 Vetro di sicurezza, costituito da vetri temperati o
 formati da fogli aderenti fra loro
 Vetri isolanti a pareti multiple
-Specchi di vetro, anche incorniciati, compresi
-gli specchi retrovisivi
+Specchi di vetro, anche incorniciati, compresi gli
+specchi retrovisivi
+
+Fabbricazione a partire da mica lavorata (compresa la
+mica agglomerata o ricostituita)
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli della stessa voce del prodotto
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli della stessa voce del prodotto
+Fabbricazione a partire da materiali della voce 7001
 
 Fabbricazione a partire da lastre di vetro (substrati)
 non ricoperte della voce 7006
@@ -6318,14 +6339,15 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 7010
 
@@ -6338,8 +6360,6 @@ dispositivi di chiusura, di vetro
 7013
 
 ex 7019
-
-o
 
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
@@ -6385,14 +6405,15 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 ex 7101
 
@@ -6431,8 +6452,6 @@ Lavori di perle fini o coltivate, di pietre preziose
 ricostituite)
 Minuterie di fantasia
 
-o
-
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli delle voci 7106, 7108 o 7110
 o
@@ -6465,14 +6484,15 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 ex capitolo 72
 
@@ -6530,24 +6550,15 @@ ex capitolo 73
 Lavori di ghisa, ferro o acciaio, esclusi:
 
 ex 7301
-7302
 
 Palancole
-Elementi per la costruzione di strade ferrate, di
-ghisa, di ferro o di acciaio: rotaie, controrotaie e
-rotaie a cremagliera, aghi, cuori, tiranti per aghi
-ed altri elementi per incroci o scambi, traverse,
-stecche (ganasce), cuscinetti, cunei, piastre di
 
 99
-
-o
 
 Fabbricazione a partire da semiprodotti della voce
 7224
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
-Fabbricazione a partire da materiali della voce 7206
 Fabbricazione a partire da materiali della voce 7206
 
 (4)
@@ -6560,14 +6571,30 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
+
+7302
+
+Elementi per la costruzione di strade ferrate, di
+ghisa, di ferro o di acciaio: rotaie, controrotaie e
+rotaie a cremagliera, aghi, cuori, tiranti per aghi
+ed altri elementi per incroci o scambi, traverse,
+stecche (ganasce), cuscinetti, cunei, piastre di
+appoggio, piastre di fissaggio, piastre e barre di
+scartamento ed altri pezzi specialmente costruiti
+per la posa, la congiunzione o il fissaggio delle
+rotaie
+Tubi e profilati cavi, di ferro o di acciaio
+
+Fabbricazione a partire da materiali della voce 7206
 
 7304, 7305 e
 7306
@@ -6577,19 +6604,10 @@ ex 7307
 
 ex 7315
 
-ex capitolo 74
-
 100
 
-appoggio, piastre di fissaggio, piastre e barre di
-scartamento ed altri pezzi specialmente costruiti
-per la posa, la congiunzione o il fissaggio delle
-rotaie
-Tubi e profilati cavi, di ferro o di acciaio
 Accessori per tubi di acciai inossidabili (ISO n.
 X5CrNiMo 1712), composti di più parti
-
-o
 
 Fabbricazione a partire da materiali delle voci 7206,
 7207, 7218 o 7224
@@ -6616,13 +6634,6 @@ Catene antisdrucciolevoli
 Fabbricazione in cui il valore di tutti i materiali della
 voce 7315 utilizzati non ecceda il 50 % del prezzo
 franco fabbrica del prodotto
-Rame e lavori di rame, esclusi:
-
-Fabbricazione:
-– a partire da materiali di qualsiasi voce, esclusi
-quelli della stessa voce del prodotto, e
-– in cui il valore di tutti i materiali utilizzati non
-ecceda il 50 % del prezzo franco fabbrica del prodotto
 
 (4)
 
@@ -6634,14 +6645,19 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
+
+ex capitolo 74
+
+Rame e lavori di rame, esclusi:
 
 7401
 
@@ -6651,6 +6667,11 @@ Rame non raffinato; anodi di rame per raffinazione elettrolitica
 Rame raffinato e leghe di rame, greggio:
 – rame raffinato
 
+Fabbricazione:
+– a partire da materiali di qualsiasi voce, esclusi
+quelli della stessa voce del prodotto, e
+– in cui il valore di tutti i materiali utilizzati non
+ecceda il 50 % del prezzo franco fabbrica del prodotto
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
 Fabbricazione a partire da materiali di qualsiasi voce,
@@ -6674,16 +6695,12 @@ ex Capitolo 75 Nichel e lavori di nichel, esclusi:
 da 7501 a
 7503
 
+101
+
 Metalline di nichel, «sinters» di ossidi di nichel
 ed altri prodotti intermedi della metallurgia del
 nichel; nichel greggio; cascami ed avanzi di
 nichel
-
-ex Capitolo 76 Alluminio e lavori di alluminio, esclusi:
-
-101
-
-o
 
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
@@ -6701,10 +6718,6 @@ ecceda il 50 % del prezzo franco fabbrica del prodotto
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
 
-Fabbricazione:
-– a partire da materiali di qualsiasi voce, esclusi
-quelli della stessa voce del prodotto, e
-
 (4)
 
 0.946.31
@@ -6715,14 +6728,17 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
+
+ex Capitolo 76 Alluminio e lavori di alluminio, esclusi:
 
 7601
 
@@ -6746,8 +6762,9 @@ armonizzato
 
 102
 
-o
-
+Fabbricazione:
+– a partire da materiali di qualsiasi voce, esclusi
+quelli della stessa voce del prodotto, e
 – in cui il valore di tutti i materiali utilizzati non
 ecceda il 50 % del prezzo franco fabbrica del prodotto
 Fabbricazione:
@@ -6778,14 +6795,15 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 ex Capitolo 78 Piombo e lavori di piombo, esclusi:
 
@@ -6810,8 +6828,6 @@ Zinco greggio
 Cascami ed avanzi di zinco
 
 103
-
-o
 
 Fabbricazione:
 – a partire da materiali di qualsiasi voce, esclusi
@@ -6847,18 +6863,17 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 ex Capitolo 80 Stagno e lavori di stagno, esclusi:
-
-o
 
 Fabbricazione:
 – a partire da materiali di qualsiasi voce, esclusi
@@ -6924,14 +6939,15 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 8207
 
@@ -6971,23 +6987,21 @@ chiudibili
 possono tuttavia utilizzare lame di coltello e manici
 di metalli comuni
 Altri oggetti di coltelleria (per esempio: tosatrici, Fabbricazione a partire da materiali di qualsiasi voce,
-fenditoi, coltellacci, scuri da macellaio o da
 esclusi quelli della stessa voce del prodotto. Si
-cucina e tagliacarte); utensili ed assortimenti di
+fenditoi, coltellacci, scuri da macellaio o da
 possono tuttavia utilizzare manici di metalli comuni
+cucina e tagliacarte); utensili ed assortimenti di
 utensili per manicure o pedicure (comprese le
 lime da unghie)
 Cucchiai, forchette, mestoli, schiumarole, palette Fabbricazione a partire da materiali di qualsiasi voce,
-esclusi quelli della stessa voce del prodotto. Si
 da torta, coltelli speciali da pesce o da burro,
+esclusi quelli della stessa voce del prodotto. Si
 pinze da zucchero e oggetti simili
 possono tuttavia utilizzare manici di metalli comuni
 
 ex Capitolo 83 Lavori diversi di metalli comuni, esclusi:
 
 105
-
-o
 
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
@@ -7002,14 +7016,15 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 ex 8302
 
@@ -7036,8 +7051,6 @@ ex 8401
 
 106
 
-o
-
 Reattori nucleari, caldaie, macchine, apparecchi Fabbricazione:
 e congegni meccanici; parti di queste macchine o – a partire da materiali di qualsiasi voce, esclusi
 apparecchi; esclusi:
@@ -7047,15 +7060,13 @@ ecceda il 40 % del prezzo franco fabbrica del prodotto
 Elementi combustibili per reattori nucleari
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
-Caldaie a vapore (generatori di vapore), diverse
-dalle caldaie per il riscaldamento centrale costruite per produrre contemporaneamente acqua
-calda e vapore a bassa pressione; caldaie dette
-«ad acqua surriscaldata»
-
-Fabbricazione:
-– a partire da materiali di qualsiasi voce, esclusi
+Caldaie a vapore (generatori di vapore), diverse Fabbricazione:
+dalle caldaie per il riscaldamento centrale costru- – a partire da materiali di qualsiasi voce, esclusi
+ite per produrre contemporaneamente acqua
 quelli della stessa voce del prodotto, e
+calda e vapore a bassa pressione; caldaie dette
 – in cui il valore di tutti i materiali utilizzati non
+«ad acqua surriscaldata»
 ecceda il 40 % del prezzo franco fabbrica del prodotto
 
 (4)
@@ -7079,14 +7090,15 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 8403 ed
 ex 8404
@@ -7107,8 +7119,6 @@ ex 8413
 
 107
 
-o
-
 (4)
 
 Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
@@ -7123,8 +7133,8 @@ Fabbricazione in cui il valore di tutti i materiali
 accensione a scintilla (motori a scoppio)
 utilizzati non ecceda il 40 % del prezzo franco
 fabbrica del prodotto
-Motori a pistone, con accensione per compresFabbricazione in cui il valore di tutti i materiali
-sione (motori diesel o semidiesel)
+Motori a pistone, con accensione per compressi- Fabbricazione in cui il valore di tutti i materiali
+one (motori diesel o semidiesel)
 utilizzati non ecceda il 40 % del prezzo franco
 fabbrica del prodotto
 Parti riconoscibili come destinate, esclusivamen- Fabbricazione in cui il valore di tutti i materiali
@@ -7146,11 +7156,11 @@ Altri motori e macchine motrici
 Fabbricazione in cui il valore di tutti i materiali
 utilizzati non ecceda il 40 % del prezzo franco
 fabbrica del prodotto
+Fabbricazione in cui il valore di tutti i
 Pompe volumetriche rotative
 Fabbricazione:
-Fabbricazione in cui il valore di tutti i
-– a partire da materiali di qualsiasi voce, esclusi
 materiali utilizzati non ecceda il 25 %
+– a partire da materiali di qualsiasi voce, esclusi
 quelli della stessa voce del prodotto, e
 del prezzo franco fabbrica del prodotto
 
@@ -7162,14 +7172,15 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 ex 8414
 
@@ -7180,8 +7191,6 @@ ex 8414
 ex 8419
 
 108
-
-o
 
 (4)
 
@@ -7201,30 +7210,30 @@ dell’aria, comprendenti un ventilatore a motore e utilizzati non ecceda il 40 
 dei dispositivi atti a modificare la temperatura e fabbrica del prodotto
 l’umidità, compresi quelli nei quali il grado
 igrometrico non è regolabile separatamente
-Fabbricazione in cui il valore di tutti i
 Frigoriferi, congelatori-conservatori ed altro
 Fabbricazione:
-materiali utilizzati non ecceda il 25 %
+Fabbricazione in cui il valore di tutti i
 materiale, altre macchine e apparecchi per la
 – a partire da materiali di qualsiasi voce, esclusi
-del prezzo franco fabbrica del prodotto
-produzione del freddo, con attrezzatura elettrica
+materiali utilizzati non ecceda il 25 %
 quelli della stessa voce del prodotto,
-o di altra specie; pompe di calore diverse dalle
+produzione del freddo, con attrezzatura elettrica
+del prezzo franco fabbrica del prodotto
 – in cui il valore di tutti i materiali utilizzati non
+o di altra specie; pompe di calore diverse dalle
 macchine ed apparecchi per il condizionamento
 ecceda il 40 % del prezzo franco fabbrica del prodell’aria della voce 8415
 dotto, e
 – in cui il valore di tutti i materiali non originari
 utilizzati non ecceda il valore di tutti i materiali
 originari utilizzati
+Fabbricazione in cui il valore di tutti i
 Macchine per l’industria del legno, della pasta
 Fabbricazione in cui:
-Fabbricazione in cui il valore di tutti i
 per carta, della carta e del cartone
 – il valore di tutti i materiali utilizzati non ecceda il materiali utilizzati non ecceda il 30 %
-40 % del prezzo franco fabbrica del prodotto, e
 del prezzo franco fabbrica del prodotto
+40 % del prezzo franco fabbrica del prodotto, e
 – entro il predetto limite, il valore di tutti i materiali
 della stessa voce del prodotto utilizzati non ecceda il 25 % del prezzo franco fabbrica del prodotto
 
@@ -7236,20 +7245,27 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
+
+(4)
 
 8420
 
 Calandre e laminatoi, diversi da quelli
 per i metalli o per il vetro, e cilindri per dette
 macchine
+
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 30 %
+del prezzo franco fabbrica del prodotto
 
 8423
 
@@ -7291,20 +7307,12 @@ rulli compressori, semoventi:
 
 109
 
-o
-
 Fabbricazione in cui il valore di tutti i materiali
 utilizzati non ecceda il 40 % del prezzo franco
 fabbrica del prodotto
 Fabbricazione in cui:
 – il valore di tutti i materiali utilizzati non ecceda il
 40 % del prezzo franco fabbrica del prodotto, e
-
-(4)
-
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 30 %
-del prezzo franco fabbrica del prodotto
 
 Fabbricazione in cui il valore di tutti i
 materiali utilizzati non ecceda il 25 %
@@ -7326,14 +7334,15 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 8430
 
@@ -7345,8 +7354,6 @@ ex 8431
 ex 8443
 
 110
-
-o
 
 – entro il predetto limite, il valore di tutti i materiali
 della voce 8431 utilizzati non ecceda il 10 % del
@@ -7412,14 +7419,15 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 da 8444 a
 8447
@@ -7435,8 +7443,6 @@ da 8469 a
 8472
 
 111
-
-o
 
 Fabbricazione in cui il valore di tutti i materiali
 utilizzati non ecceda il 40 % del prezzo franco
@@ -7485,14 +7491,15 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 8480
 
@@ -7515,16 +7522,14 @@ ex 8486
 
 112
 
-o
-
 (4)
 
 Fabbricazione:
 Fabbricazione in cui il valore di tutti i
 – a partire da materiali di qualsiasi voce, esclusi
 materiali utilizzati non ecceda il 25 %
-del prezzo franco fabbrica del prodotto
 quelli della stessa voce del prodotto, e
+del prezzo franco fabbrica del prodotto
 – in cui il valore di tutti i materiali utilizzati non
 ecceda il 40 % del prezzo franco fabbrica del prodotto
 Guarnizioni metalloplastiche; serie o assortimen- Fabbricazione in cui il valore di tutti i materiali
@@ -7552,16 +7557,27 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 8487
+
+ex Capitolo 85 Macchine, apparecchi e materiale elettrico e loro
+parti; apparecchi per la registrazione o la riproduzione del suono, apparecchi per la registrazione o la riproduzione delle immagini e del suono
+per la televisione, e parti ed accessori di questi
+apparecchi, esclusi:
+8501
+Motori e generatori elettrici, esclusi i gruppi
+elettrogeni
+
+113
 
 (4)
 
@@ -7589,19 +7605,6 @@ aventi congiunzioni elettriche, parti isolate
 fabbrica del prodotto
 elettricamente, avvolgimenti, contatti o altre
 caratteristiche elettriche
-
-ex Capitolo 85 Macchine, apparecchi e materiale elettrico e loro
-parti; apparecchi per la registrazione o la riproduzione del suono, apparecchi per la registrazione o la riproduzione delle immagini e del suono
-per la televisione, e parti ed accessori di questi
-apparecchi, esclusi:
-8501
-Motori e generatori elettrici, esclusi i gruppi
-elettrogeni
-
-113
-
-o
-
 Fabbricazione:
 – a partire da materiali di qualsiasi voce, esclusi
 quelli della stessa voce del prodotto, e
@@ -7630,14 +7633,15 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 8502
 
@@ -7651,8 +7655,6 @@ ex 8518
 8519
 
 114
-
-o
 
 Fabbricazione in cui:
 – il valore di tutti i materiali utilizzati non ecceda il
@@ -7716,26 +7718,24 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 8521
 
-Apparecchi per la videoregistrazione o la videoriproduzione, anche incorporanti un ricevitore di
-segnali videofonici
+Apparecchi per la videoregistrazione o la videoriproduzione, anche incorporanti un ricevitore di segnali videofonici
 
 8522
 8523
 
 115
-
-o
 
 Fabbricazione in cui:
 – il valore di tutti i materiali utilizzati non ecceda il
@@ -7756,7 +7756,8 @@ del capitolo 37
 – Dischi, nastri, dispositivi di memorizzazione Fabbricazione in cui il valore di tutti i materiali
 non volatile dei dati a base di semiconduttori utilizzati non ecceda il 40 % del prezzo franco
 ed altri supporti per la registrazione del suono fabbrica del prodotto
-o per simili registrazioni, non registrati, esclusi i prodotti del capitolo 37
+o per simili registrazioni, non registrati,
+esclusi i prodotti del capitolo 37
 – Dischi, nastri, dispositivi di memorizzazione Fabbricazione in cui:
 non volatile dei dati a base di semiconduttori – il valore di tutti i materiali utilizzati non ecceda il
 ed altri supporti per la registrazione del suono
@@ -7793,22 +7794,21 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 8525
 
 8526
 
 116
-
-o
 
 – entro il predetto limite, il valore di tutti i materiali
 della voce 8523 utilizzati non ecceda il 10 % del
@@ -7873,22 +7873,21 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 8527
 
 8528
 
 117
-
-o
 
 – il valore di tutti i materiali non originari utilizzati
 non ecceda il valore di tutti i materiali originari
@@ -7917,12 +7916,12 @@ l’elaborazione dell’informazione della voce
 8471
 – Altri monitor e proiettori, senza apparecchio Fabbricazione in cui:
 ricevente per la televisione incorporato; appa- – il valore di tutti i materiali utilizzati non ecceda il
-40 % del prezzo franco fabbrica del prodotto, e
-recchi riceventi per la televisione, anche in– il valore di tutti i materiali non originari utilizzati
+recchi riceventi per la televisione, anche in40 % del prezzo franco fabbrica del prodotto, e
 corporanti un apparecchio ricevente per la
-non ecceda il valore di tutti i materiali originari
-radiodiffusione o la registrazione o la riproutilizzati
+– il valore di tutti i materiali non originari utilizzati
+radiodiffusione o la registrazione o la ripronon ecceda il valore di tutti i materiali originari
 duzione del suono o di immagini;
+utilizzati
 
 (4)
 
@@ -7942,14 +7941,15 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 8529
 
@@ -7970,8 +7970,6 @@ dell’informazione della voce 8471
 8536
 
 118
-
-o
 
 Fabbricazione in cui il valore di tutti i materiali
 utilizzati non ecceda il 40 % del prezzo franco
@@ -8022,22 +8020,21 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 8537
 
 ex 8541
 
 119
-
-o
 
 – Apparecchi per l’interruzione, il sezionamen- Fabbricazione in cui:
 to, la protezione, la diramazione,
@@ -8068,16 +8065,15 @@ supporti provvisti di vari apparecchi delle voci
 – il valore di tutti i materiali utilizzati non ecceda il
 8535 o 8536 per il comando o la distribuzione
 40 % del prezzo franco fabbrica del prodotto, e
-elettrica, anche incorporanti strumenti o apparec- – entro il predetto limite, il valore di tutti i materiali
-chi del capitolo 90, e apparecchi di comando
-della voce 8538 utilizzati non ecceda il 10 % del
-numerico, diversi dagli apparecchi di commutaprezzo franco fabbrica del prodotto
-zione della voce 8517
-Fabbricazione:
-Diodi, transistor e simili dispositivi a semicon– a partire da materiali di qualsiasi voce, esclusi
-duttore, esclusi i dischi (wafers) non ancora
-quelli della stessa voce del prodotto, e
+elettrica, anche incorporanti strumenti o ap– entro il predetto limite, il valore di tutti i materiali
+parecchi del capitolo 90, e apparecchi di comandella voce 8538 utilizzati non ecceda il 10 % del
+do numerico, diversi dagli apparecchi di commuprezzo franco fabbrica del prodotto
+tazione della voce 8517
+Diodi, transistor e simili dispositivi a semiFabbricazione:
+conduttore, esclusi i dischi (wafers) non ancora
+– a partire da materiali di qualsiasi voce, esclusi
 tagliati in microplacchette
+quelli della stessa voce del prodotto, e
 
 (4)
 
@@ -8101,16 +8097,15 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
-
-o
+(3) o
 
 (4)
 
@@ -8174,14 +8169,15 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 8545
 
@@ -8219,8 +8215,6 @@ capitolo
 
 121
 
-o
-
 (4)
 
 Fabbricazione in cui il valore di tutti i materiali
@@ -8230,11 +8224,11 @@ Fabbricazione in cui il valore di tutti i materiali
 utilizzati non ecceda il 40 % del prezzo franco
 fabbrica del prodotto
 
-Fabbricazione in cui:
 Fabbricazione in cui il valore di tutti i
+Fabbricazione in cui:
 – il valore di tutti i materiali utilizzati non ecceda il materiali utilizzati non ecceda il 25 %
-40 % del prezzo franco fabbrica del prodotto, e
 del prezzo franco fabbrica del prodotto
+40 % del prezzo franco fabbrica del prodotto, e
 – entro il predetto limite, il valore di tutti i materiali
 delle voci 8541 e 8542 utilizzati non ecceda il
 10 % del prezzo franco fabbrica del prodotto
@@ -8250,16 +8244,15 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
-
-o
+(3) o
 
 ex Capitolo 86 Veicoli e materiale per strade ferrate o simili e
 loro parti; materiale fisso per strade ferrate o
@@ -8267,8 +8260,7 @@ simili; apparecchi meccanici (compresi quelli
 elettromeccanici) di segnalazione per vie di
 comunicazione, esclusi:
 8608
-Materiale fisso per strade ferrate o simili; apparecchi meccanici (compresi quelli elettromeccanici) di segnalazione, di sicurezza, di controllo o
-di comando per strade ferrate o simili, reti
+Materiale fisso per strade ferrate o simili; apparecchi meccanici (compresi quelli elettromeccanici) di segnalazione, di sicurezza, di controllo o di comando per strade ferrate o simili, reti
 stradali o fluviali, aree di parcheggio, installazioni portuali o aerodromi; loro parti
 
 Fabbricazione in cui il valore di tutti i materiali
@@ -8312,8 +8304,8 @@ laterali; carrozzini laterali («side-car»):
 
 (4)
 
-Fabbricazione:
 Fabbricazione in cui il valore di tutti i
+Fabbricazione:
 – a partire da materiali di qualsiasi voce, esclusi
 materiali utilizzati non ecceda il 30 %
 quelli della stessa voce del prodotto, e
@@ -8337,16 +8329,20 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
 ex 8712
+8715
+
+123
 
 – con motore a pistone alternativo di cilindrata:
 – inferiore o uguale a 50 cm3
@@ -8356,8 +8352,7 @@ Fabbricazione in cui:
 – il valore di tutti i materiali non originari utilizzati
 non ecceda il valore di tutti i materiali originari
 utilizzati
-3
-– superiore a 50 cm
+– superiore a 50 cm3
 Fabbricazione in cui:
 – il valore di tutti i materiali utilizzati non ecceda il
 40 % del prezzo franco fabbrica del prodotto, e
@@ -8374,20 +8369,14 @@ utilizzati
 Biciclette senza cuscinetti a sfere
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della voce 8714
-
-8715
-
 Carrozzine, passeggini e veicoli simili per il
 trasporto dei bambini e loro parti
 
-8716
-
-Rimorchi e semirimorchi per qualsiasi veicolo;
-altri veicoli non automobili; loro parti
-
-123
-
-o
+Fabbricazione:
+– a partire da materiali di qualsiasi voce, esclusi
+quelli della stessa voce del prodotto, e
+– in cui il valore di tutti i materiali utilizzati non
+ecceda il 40 % del prezzo franco fabbrica del prodotto
 
 (4)
 
@@ -8410,18 +8399,6 @@ Fabbricazione in cui il valore di tutti i
 materiali utilizzati non ecceda il 30 %
 del prezzo franco fabbrica del prodotto
 
-Fabbricazione:
-– a partire da materiali di qualsiasi voce, esclusi
-quelli della stessa voce del prodotto, e
-– in cui il valore di tutti i materiali utilizzati non
-ecceda il 40 % del prezzo franco fabbrica del prodotto
-Fabbricazione in cui il valore di tutti i
-Fabbricazione:
-materiali utilizzati non ecceda il 30 %
-– a partire da materiali di qualsiasi voce, esclusi
-quelli della stessa voce del prodotto, e
-del prezzo franco fabbrica del prodotto
-
 0.946.31
 
 Commercio con l’estero
@@ -8430,21 +8407,30 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
-o
+8716
 
-(4)
+Rimorchi e semirimorchi per qualsiasi veicolo;
+altri veicoli non automobili; loro parti
 
+Fabbricazione:
+Fabbricazione in cui il valore di tutti i
+– a partire da materiali di qualsiasi voce, esclusi
+materiali utilizzati non ecceda il 30 %
+quelli della stessa voce del prodotto, e
+del prezzo franco fabbrica del prodotto
 – in cui il valore di tutti i materiali utilizzati non
 ecceda il 40 % del prezzo franco fabbrica del prodotto
+
 ex Capitolo 88 Veicoli aerei, veicoli spaziali, e loro parti,
 esclusi:
 ex 8804
@@ -8462,6 +8448,8 @@ parti
 Capitolo 89
 
 Navigazione marittima o fluviale
+
+(4)
 
 Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
 esclusi quelli della stessa voce del prodotto
@@ -8489,11 +8477,6 @@ del prezzo franco fabbrica del prodotto
 chirurgici; parti ed accessori di questi strumenti o – in cui il valore di tutti i materiali utilizzati non
 apparecchi; esclusi:
 ecceda il 40 % del prezzo franco fabbrica del prodotto
-9001
-Fibre ottiche e fasci di fibre ottiche; cavi di fibre Fabbricazione in cui il valore di tutti i materiali
-ottiche diversi da quelli della voce 8544; materie utilizzati non ecceda il 40 % del prezzo franco
-polarizzanti in fogli o in lastre; lenti (comprese le fabbrica del prodotto
-lenti oftalmiche a contatto), prismi, specchi ed
 
 124
 
@@ -8505,15 +8488,22 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
+9001
+
+Fibre ottiche e fasci di fibre ottiche; cavi di fibre
+ottiche diversi da quelli della voce 8544; materie
+polarizzanti in fogli o in lastre; lenti (comprese le
+lenti oftalmiche a contatto), prismi, specchi ed
 altri elementi di ottica, di qualsiasi materia, non
 montati, diversi da quelli di vetro non lavorato
 otticamente
@@ -8532,44 +8522,29 @@ fabbrica del prodotto
 9004
 ex 9005
 
-ex 9006
-
 125
 
-o
+(4)
+
+Fabbricazione in cui il valore di tutti i materiali
+utilizzati non ecceda il 40 % del prezzo franco
+fabbrica del prodotto
 
 Fabbricazione in cui il valore di tutti i materiali
 utilizzati non ecceda il 40 % del prezzo franco
 fabbrica del prodotto
 Binocoli, cannocchiali, cannocchiali astronomici, Fabbricazione:
+Fabbricazione in cui il valore di tutti i
 telescopi ottici e loro sostegni, esclusi i telescopi – a partire da materiali di qualsiasi voce, esclusi
+materiali utilizzati non ecceda il 30 %
 astronomici a rifrazione e i loro sostegni
 quelli della stessa voce del prodotto,
+del prezzo franco fabbrica del prodotto
 – in cui il valore di tutti i materiali utilizzati non
 ecceda il 40 % del prezzo franco fabbrica del prodotto, e
 – in cui il valore di tutti i materiali non originari
 utilizzati non ecceda il valore di tutti i materiali
 originari utilizzati
-Apparecchi fotografici; apparecchi e dispositivi, Fabbricazione:
-comprese le lampade e tubi, per la produzione di – a partire da materiali di qualsiasi voce, esclusi
-lampi di luce in fotografia, diversi dalle lampade
-quelli della stessa voce del prodotto,
-per lampi di luce elettriche
-– in cui il valore di tutti i materiali utilizzati non
-ecceda il 40 % del prezzo franco fabbrica del prodotto, e
-– in cui il valore di tutti i materiali non originari
-utilizzati non ecceda il valore di tutti i materiali
-originari utilizzati
-
-(4)
-
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 30 %
-del prezzo franco fabbrica del prodotto
-
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 30 %
-del prezzo franco fabbrica del prodotto
 
 0.946.31
 
@@ -8579,14 +8554,28 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
+
+(4)
+
+ex 9006
+
+Apparecchi fotografici; apparecchi e dispositivi,
+comprese le lampade e tubi, per la produzione di
+lampi di luce in fotografia, diversi dalle lampade
+per lampi di luce elettriche
+
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 30 %
+del prezzo franco fabbrica del prodotto
 
 9007
 
@@ -8596,14 +8585,12 @@ riproduzione del suono
 
 9011
 
+Microscopi ottici, compresi quelli per la fotomicrografia, la cinefotomicrografia o la
+microproiezione
+
 ex 9014
-9015
 
-9016
-
-126
-
-o
+Altri strumenti e apparecchi di navigazione
 
 Fabbricazione:
 – a partire da materiali di qualsiasi voce, esclusi
@@ -8613,30 +8600,27 @@ ecceda il 40 % del prezzo franco fabbrica del prodotto, e
 – in cui il valore di tutti i materiali non originari
 utilizzati non ecceda il valore di tutti i materiali
 originari utilizzati
-Microscopi ottici, compresi quelli per la fotomi- Fabbricazione:
-crografia, la cinefotomicrografia o la microproie- – a partire da materiali di qualsiasi voce, esclusi
-zione
+Fabbricazione:
+– a partire da materiali di qualsiasi voce, esclusi
 quelli della stessa voce del prodotto,
 – in cui il valore di tutti i materiali utilizzati non
 ecceda il 40 % del prezzo franco fabbrica del prodotto, e
 – in cui il valore di tutti i materiali non originari
 utilizzati non ecceda il valore di tutti i materiali
 originari utilizzati
-Altri strumenti e apparecchi di navigazione
+Fabbricazione:
+– a partire da materiali di qualsiasi voce, esclusi
+quelli della stessa voce del prodotto,
+– in cui il valore di tutti i materiali utilizzati non
+ecceda il 40 % del prezzo franco fabbrica del prodotto, e
+– in cui il valore di tutti i materiali non originari
+utilizzati non ecceda il valore di tutti i materiali
+originari utilizzati
 Fabbricazione in cui il valore di tutti i materiali
 utilizzati non ecceda il 40 % del prezzo franco
 fabbrica del prodotto
-Strumenti ed apparecchi di geodesia, topografia, Fabbricazione in cui il valore di tutti i materiali
-utilizzati non ecceda il 40 % del prezzo franco
-agrimensura, livellazione, fotogrammetria,
-idrografia, oceanografia, idrologia, meteorologia fabbrica del prodotto
-o geofisica, escluse le bussole; telemetri
-Bilance sensibili ad un peso di 5 cg o meno, con Fabbricazione in cui il valore di tutti i materiali
-o senza pesi
-utilizzati non ecceda il 40 % del prezzo franco
-fabbrica del prodotto
 
-(4)
+126
 
 Fabbricazione in cui il valore di tutti i
 materiali utilizzati non ecceda il 30 %
@@ -8654,46 +8638,54 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
-9017
+9015
 
-Strumenti da disegno, da traccia o da calcolo (per
-esempio: macchine per disegnare, pantografi,
-rapportatori, scatole di compassi, regoli e cerchi
-calcolatori); strumenti di misura di lunghezze per
-l’impiego manuale (per esempio: metri, micrometri, noni e calibri) non nominati né compresi
-altrove in questo capitolo
-Strumenti ed apparecchi per la medicina, la
-chirurgia, l’odontoiatria e la veterinaria, compresi gli apparecchi di scintigrafia ed altri apparecchi elettromedicali, nonché gli apparecchi per
-controlli oftalmici:
-– Poltrone per gabinetti da dentista, munite di
-strumenti o di sputacchiera
+Strumenti ed apparecchi di geodesia, topografia,
+agrimensura, livellazione, fotogrammetria,
+idrografia, oceanografia, idrologia, meteorologia
+o geofisica, escluse le bussole; telemetri
+Bilance sensibili ad un peso di 5 cg o meno, con
+o senza pesi
 
 Fabbricazione in cui il valore di tutti i materiali
 utilizzati non ecceda il 40 % del prezzo franco
 fabbrica del prodotto
 
+9016
+9017
+
 9018
-
-9019
-
-9020
 
 127
 
-o
-
 (4)
 
+Fabbricazione in cui il valore di tutti i materiali
+utilizzati non ecceda il 40 % del prezzo franco
+fabbrica del prodotto
+Strumenti da disegno, da traccia o da calcolo (per Fabbricazione in cui il valore di tutti i materiali
+esempio: macchine per disegnare, pantografi,
+utilizzati non ecceda il 40 % del prezzo franco
+rapportatori, scatole di compassi, regoli e cerchi fabbrica del prodotto
+calcolatori); strumenti di misura di lunghezze per
+l’impiego manuale (per esempio: metri, micrometri, noni e calibri) non nominati né compresi
+altrove in questo capitolo
+Strumenti ed apparecchi per la medicina, la
+chirurgia, l’odontoiatria e la veterinaria, compresi gli apparecchi di scintigrafia ed altri apparecchi elettromedicali, nonché gli apparecchi
+per controlli oftalmici:
+– Poltrone per gabinetti da dentista, munite di
 Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
+strumenti o di sputacchiera
 compresi gli altri materiali della voce 9018
 materiali utilizzati non ecceda il 40 %
 del prezzo franco fabbrica del prodotto
@@ -8706,25 +8698,6 @@ quelli della stessa voce del prodotto, e
 del prezzo franco fabbrica del prodotto
 – in cui il valore di tutti i materiali utilizzati non
 ecceda il 40 % del prezzo franco fabbrica del prodotto
-Apparecchi di meccanoterapia; apparecchi per
-Fabbricazione:
-Fabbricazione in cui il valore di tutti i
-massaggio; apparecchi di psicotecnica; apparec- – a partire da materiali di qualsiasi voce, esclusi
-materiali utilizzati non ecceda il 25 %
-chi di ozonoterapia, di ossigenoterapia, di aeroquelli della stessa voce del prodotto, e
-del prezzo franco fabbrica del prodotto
-solterapia, apparecchi respiratori di rianimazione – in cui il valore di tutti i materiali utilizzati non
-ed altri apparecchi di terapia respiratoria
-ecceda il 40 % del prezzo franco fabbrica del prodotto
-Altri apparecchi respiratori e maschere antigas,
-Fabbricazione:
-Fabbricazione in cui il valore di tutti i
-escluse le maschere di protezione prive del
-– a partire da materiali di qualsiasi voce, esclusi
-materiali utilizzati non ecceda il 25 %
-meccanismo e dell’elemento filtrante amovibile
-quelli della stessa voce del prodotto, e
-del prezzo franco fabbrica del prodotto
 
 0.946.31
 
@@ -8734,14 +8707,23 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
+
+9019
+
+Apparecchi di meccanoterapia; apparecchi per
+massaggio; apparecchi di psicotecnica; apparecchi di ozonoterapia, di ossigenoterapia, di
+aerosolterapia, apparecchi respiratori di rianimazione ed altri apparecchi di terapia respiratoria
+
+9020
 
 9024
 
@@ -8749,14 +8731,19 @@ di prodotti originari
 
 9026
 
-9027
-
-9028
-
 128
 
-o
-
+Fabbricazione:
+– a partire da materiali di qualsiasi voce, esclusi
+quelli della stessa voce del prodotto, e
+– in cui il valore di tutti i materiali utilizzati non
+ecceda il 40 % del prezzo franco fabbrica del prodotto
+Altri apparecchi respiratori e maschere antigas,
+Fabbricazione:
+escluse le maschere di protezione prive del
+– a partire da materiali di qualsiasi voce, esclusi
+meccanismo e dell’elemento filtrante amovibile
+quelli della stessa voce del prodotto, e
 – in cui il valore di tutti i materiali utilizzati non
 ecceda il 40 % del prezzo franco fabbrica del prodotto
 Fabbricazione in cui il valore di tutti i materiali
@@ -8778,19 +8765,16 @@ esempio: misuratori di portata, indicatori di
 livello, manometri, contatori di calore), esclusi
 gli strumenti ed apparecchi delle voci 9014,
 9015, 9028 o 9032
-Fabbricazione in cui il valore di tutti i materiali
-Strumenti ed apparecchi per analisi fisiche o
-chimiche (per esempio: polarimetri, rifrattometri, utilizzati non ecceda il 40 % del prezzo franco
-fabbrica del prodotto
-spettrometri, analizzatori di gas o di fumi);
-strumenti e apparecchi per prove di viscosità, di
-porosità, di dilatazione, di tensione superficiale o
-simili, o per misure calorimetriche, acustiche o
-fotometriche (compresi gli indicatori dei tempi di
-posa); microtomi
-Contatori di gas, di liquidi o di elettricità, compresi i contatori per la loro taratura:
 
 (4)
+
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 25 %
+del prezzo franco fabbrica del prodotto
+
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 25 %
+del prezzo franco fabbrica del prodotto
 
 0.946.31
 
@@ -8800,26 +8784,38 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
-o
+9027
 
+Strumenti ed apparecchi per analisi fisiche o
+chimiche (per esempio: polarimetri, rifrattometri,
+spettrometri, analizzatori di gas o di fumi);
+strumenti e apparecchi per prove di viscosità, di
+porosità, di dilatazione, di tensione superficiale o
+simili, o per misure calorimetriche, acustiche o
+fotometriche (compresi gli indicatori dei tempi di
+posa); microtomi
+Contatori di gas, di liquidi o di elettricità, compresi i contatori per la loro taratura:
 – Parti e accessori
+
+Fabbricazione in cui il valore di tutti i materiali
+utilizzati non ecceda il 40 % del prezzo franco
+fabbrica del prodotto
+
+9028
 
 9029
 
 9030
-
-9031
-9032
-9033
 
 129
 
@@ -8834,8 +8830,8 @@ Fabbricazione in cui:
 non ecceda il valore di tutti i materiali originari
 utilizzati
 Altri contatori [per esempio: contagiri, contatori Fabbricazione in cui il valore di tutti i materiali
-utilizzati non ecceda il 40 % del prezzo franco
 di produzione, tassametri, totalizzatori del
+utilizzati non ecceda il 40 % del prezzo franco
 cammino percorso (contachilometri), pedometri]; fabbrica del prodotto
 indicatori di velocità e tachimetri, diversi da
 quelli delle voci 9014 o 9015; stroboscopi
@@ -8845,21 +8841,6 @@ grandezze elettriche, esclusi i contatori della voce fabbrica del prodotto
 9028; strumenti ed apparecchi per la misura o la
 rilevazione delle radiazioni alfa, beta, gamma, X,
 cosmiche o di altre radiazioni ionizzanti
-Strumenti, apparecchi e macchine di misura o di Fabbricazione in cui il valore di tutti i materiali
-utilizzati non ecceda il 40 % del prezzo franco
-controllo, non nominati né compresi altrove in
-questo capitolo; proiettori di profili
-fabbrica del prodotto
-Strumenti e apparecchi di regolazione o di
-Fabbricazione in cui il valore di tutti i materiali
-controllo automatici
-utilizzati non ecceda il 40 % del prezzo franco
-fabbrica del prodotto
-Fabbricazione in cui il valore di tutti i materiali
-Parti ed accessori non nominati né compresi
-altrove in questo capitolo, di macchine, apparec- utilizzati non ecceda il 40 % del prezzo franco
-fabbrica del prodotto
-chi, strumenti od oggetti del capitolo 90
 
 (4)
 
@@ -8875,50 +8856,100 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
-o
+9031
+
+Strumenti, apparecchi e macchine di misura o di
+controllo, non nominati né compresi altrove in
+questo capitolo; proiettori di profili
+Strumenti e apparecchi di regolazione o di
+controllo automatici
+
+Fabbricazione in cui il valore di tutti i materiali
+utilizzati non ecceda il 40 % del prezzo franco
+fabbrica del prodotto
+Fabbricazione in cui il valore di tutti i materiali
+utilizzati non ecceda il 40 % del prezzo franco
+fabbrica del prodotto
+Fabbricazione in cui il valore di tutti i materiali
+utilizzati non ecceda il 40 % del prezzo franco
+fabbrica del prodotto
+
+9032
+9033
+
+Parti ed accessori non nominati né compresi
+altrove in questo capitolo, di macchine, apparecchi, strumenti od oggetti del capitolo 90
 
 ex Capitolo 91 Orologeria, esclusi:
 9105
 
+Sveglie, pendole, orologi e simili apparecchi di
+orologeria, con movimento diverso da quello
+degli orologi tascabili
+
 9109
 
-9110
-
-9111
-
-9112
+Movimenti di orologeria, completi e montati,
+diversi da quelli di orologi tascabili
 
 130
 
 Fabbricazione in cui il valore di tutti i materiali
 utilizzati non ecceda il 40 % del prezzo franco
 fabbrica del prodotto
-Sveglie, pendole, orologi e simili apparecchi di
 Fabbricazione in cui:
-orologeria, con movimento diverso da quello
-– il valore di tutti i materiali utilizzati non ecceda il
-degli orologi tascabili
-40 % del prezzo franco fabbrica del prodotto, e
-– il valore di tutti i materiali non originari utilizzati
-non ecceda il valore di tutti i materiali originari
-utilizzati
-Movimenti di orologeria, completi e montati,
-Fabbricazione in cui:
-diversi da quelli di orologi tascabili
 – il valore di tutti i materiali utilizzati non ecceda il
 40 % del prezzo franco fabbrica del prodotto, e
 – il valore di tutti i materiali non originari utilizzati
 non ecceda il valore di tutti i materiali originari
 utilizzati
+Fabbricazione in cui:
+– il valore di tutti i materiali utilizzati non ecceda il
+40 % del prezzo franco fabbrica del prodotto, e
+– il valore di tutti i materiali non originari utilizzati
+non ecceda il valore di tutti i materiali originari
+utilizzati
+
+(4)
+
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 30 %
+del prezzo franco fabbrica del prodotto
+
+Fabbricazione in cui il valore di tutti i
+materiali utilizzati non ecceda il 30 %
+del prezzo franco fabbrica del prodotto
+
+0.946.31
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
+
+(1)
+
+(2)
+
+(3) o
+
+9110
+
 Movimenti di orologeria completi, non montati o Fabbricazione in cui:
 parzialmente montati «chablons»; movimenti di – il valore di tutti i materiali utilizzati non ecceda il
 orologeria incompleti, montati; sbozzi di movi40 % del prezzo franco fabbrica del prodotto, e
@@ -8937,16 +8968,34 @@ Casse e gabbie e simili, per apparecchi di orolo- Fabbricazione:
 geria e loro parti
 – a partire da materiali di qualsiasi voce, esclusi
 quelli della stessa voce del prodotto, e
+– in cui il valore di tutti i materiali utilizzati non
+ecceda il 40 % del prezzo franco fabbrica del prodotto
+Cinturini e braccialetti per orologi e loro parti:
+– Di metalli comuni, anche dorati o argentati, o Fabbricazione in cui il valore di tutti i materiali
+di metalli placcati o ricoperti di metalli preutilizzati non ecceda il 40 % del prezzo franco
+ziosi
+fabbrica del prodotto
+– altri
+Fabbricazione in cui il valore di tutti i materiali
+utilizzati non ecceda il 50 % del prezzo franco
+fabbrica del prodotto
+Strumenti musicali; parti e accessori di questi
+Fabbricazione in cui il valore di tutti i materiali
+strumenti
+utilizzati non ecceda il 40 % del prezzo franco
+fabbrica del prodotto
+
+9111
+
+9112
+
+9113
+
+Capitolo 92
+
+131
 
 (4)
-
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 30 %
-del prezzo franco fabbrica del prodotto
-
-Fabbricazione in cui il valore di tutti i
-materiali utilizzati non ecceda il 30 %
-del prezzo franco fabbrica del prodotto
 
 Fabbricazione in cui il valore di tutti i
 materiali utilizzati non ecceda il 30 %
@@ -8962,42 +9011,21 @@ del prezzo franco fabbrica del prodotto
 
 0.946.31
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+Commercio con l’estero
 
 Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
-
-o
-
-(4)
-
-– in cui il valore di tutti i materiali utilizzati non
-ecceda il 40 % del prezzo franco fabbrica del prodotto
-9113
-
-Cinturini e braccialetti per orologi e loro parti:
-– Di metalli comuni, anche dorati o argentati, o
-di metalli placcati o ricoperti di metalli preziosi
-– altri
-
-Capitolo 92
-
-Strumenti musicali; parti e accessori di questi
-strumenti
-
-Fabbricazione in cui il valore di tutti i materiali
-utilizzati non ecceda il 40 % del prezzo franco
-fabbrica del prodotto
+(3) o
 
 Capitolo 93
 
@@ -9016,14 +9044,13 @@ ex 9403
 tessuti non imbottiti di cotone di peso non
 superiore ai 300 g/m²
 
-131
+9405
 
-Fabbricazione in cui il valore di tutti i materiali
-utilizzati non ecceda il 40 % del prezzo franco
-fabbrica del prodotto
-Fabbricazione in cui il valore di tutti i materiali
-utilizzati non ecceda il 50 % del prezzo franco
-fabbrica del prodotto
+9406
+
+132
+
+(4)
 
 Fabbricazione a partire da materiali di qualsiasi voce, Fabbricazione in cui il valore di tutti i
 esclusi quelli della stessa voce del prodotto
@@ -9037,30 +9064,6 @@ o
 del prezzo franco fabbrica del prodotto
 fabbricazione a partire da tessuto in cotone, confezionato e pronto all’uso, con materiali della voce 9401 o
 9403, a condizione che:
-
-0.946.31
-
-Commercio con l’estero
-
-Voce SA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
-
-(1)
-
-(2)
-
-(3)
-
-9405
-
-9406
-
-ex capitolo 95
-
 – il valore del tessuto non ecceda il 25 % del prezzo
 franco fabbrica del prodotto, e
 – tutti gli altri materiali utilizzati siano originari e
@@ -9078,6 +9081,25 @@ Fabbricazione in cui il valore di tutti i materiali
 utilizzati non ecceda il 50 % del prezzo franco
 fabbrica del prodotto
 
+0.946.31
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
+
+(1)
+
+(2)
+
+(3) o
+
+ex capitolo 95
 ex 9503
 
 Giocattoli, giochi, oggetti per divertimenti o
@@ -9089,10 +9111,6 @@ specie
 ex 9506
 
 Bastoni per golf e loro parti e pezzi staccati
-
-132
-
-o
 
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
@@ -9106,25 +9124,6 @@ esclusi quelli della stessa voce del prodotto. Tuttavia,
 possono essere utilizzati sbozzi per la fabbricazione
 di teste di bastoni per golf
 
-(4)
-
-0.946.31
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-Voce SA
-
-Designazione delle merci
-
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
-
-(1)
-
-(2)
-
-(3)
-
 ex Capitolo 96 Lavori diversi, esclusi:
 ex 9601 ed
 ex 9602
@@ -9132,13 +9131,7 @@ ex 9603
 
 9605
 
-9606
-
-9608
-
 133
-
-o
 
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
@@ -9163,23 +9156,6 @@ fosse incluso nell’assortimento. Tuttavia, articoli non
 originari possono essere incorporati a condizione che
 il loro valore totale non ecceda il 15 % del prezzo
 franco fabbrica dell’assortimento
-Bottoni e bottoni a pressione; dischetti per
-Fabbricazione:
-bottoni e altre parti di bottoni o di bottoni a
-– a partire da materiali di qualsiasi voce, esclusi
-pressione; sbozzi di bottoni
-quelli della stessa voce del prodotto, e
-– in cui il valore di tutti i materiali utilizzati non
-ecceda il 50 % del prezzo franco fabbrica del prodotto
-Penne e matite a sfera; penne e stilografi con
-Fabbricazione a partire da materiali di qualsiasi voce,
-punta di feltro o con altre punte porose; penne
-esclusi quelli della stessa voce del prodotto. Tuttavia,
-stilografiche ed altre penne; stili per duplicatori; possono essere utilizzati pennini o punte di pennini
-portamine; portapenne, portamatite ed oggetti
-della stessa voce
-simili; parti (compresi i cappucci e i fermagli) di
-questi oggetti, esclusi quelli della voce 9609
 
 (4)
 
@@ -9191,21 +9167,46 @@ Voce SA
 
 Designazione delle merci
 
-Lavorazione o trasformazione alla quale devono essere sottoposti i materiali non originari per ottenere il carattere
-di prodotti originari
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
 
 (1)
 
 (2)
 
-(3)
+(3) o
 
-9612
+9606
 
+Bottoni e bottoni a pressione; dischetti per
+bottoni e altre parti di bottoni o di bottoni a
+pressione; sbozzi di bottoni
+
+9608
+
+Penne e matite a sfera; penne e stilografi con
+punta di feltro o con altre punte porose; penne
+stilografiche ed altre penne; stili per duplicatori;
+portamine; portapenne, portamatite ed oggetti
+simili; parti (compresi i cappucci e i fermagli) di
+questi oggetti, esclusi quelli della voce 9609
 Nastri inchiostratori per macchine da scrivere e
 nastri inchiostratori simili, inchiostrati o altrimenti preparati per lasciare impronte, anche
 montati su bobine o in cartucce; cuscinetti per
 timbri, anche impregnati, con o senza scatola
+
+Fabbricazione:
+– a partire da materiali di qualsiasi voce, esclusi
+quelli della stessa voce del prodotto, e
+– in cui il valore di tutti i materiali utilizzati non
+ecceda il 50 % del prezzo franco fabbrica del prodotto
+Fabbricazione a partire da materiali di qualsiasi voce,
+esclusi quelli della stessa voce del prodotto. Tuttavia,
+possono essere utilizzati pennini o punte di pennini
+della stessa voce
+
+9612
 
 ex 9613
 
@@ -9214,6 +9215,18 @@ Accendini piezoelettrici
 ex 9614
 
 Pipe, comprese le teste di pipe
+
+capitolo 97
+
+Oggetti d’arte, da collezione o di antichità
+
+(1)
+(2)
+(3)
+
+134
+
+(4)
 
 Fabbricazione:
 – a partire da materiali di qualsiasi voce, esclusi
@@ -9224,29 +9237,6 @@ Fabbricazione in cui il valore di tutti i materiali della
 voce 9613 utilizzati non ecceda il 30 % del prezzo
 franco fabbrica del prodotto
 Fabbricazione a partire da sbozzi
-
-capitolo 97
-
-Oggetti d’arte, da collezione o di antichità
-
-(1)
-(2)
-(3)
-(4)
-(5)
-(6)
-(7)
-(8)
-(9)
-(10)
-(11)
-
-134
-
-o
-
-(4)
-
 Fabbricazione a partire da materiali di qualsiasi voce,
 esclusi quelli della stessa voce del prodotto
 
@@ -9254,24 +9244,51 @@ Le condizioni particolari relative ai «trattamenti specifici» sono esposte nel
 Le condizioni particolari relative ai «trattamenti specifici» sono esposte nella nota introduttiva 7.2.
 La nota 3 del capitolo 32 precisa che si tratta di preparazioni dei tipi utilizzati per colorare qualsiasi materiale, o di preparazioni utilizzate quali ingredienti
 nella fabbricazione di preparazioni coloranti, purché non siano classificate in un’altra voce del capitolo 32.
-Per «gruppo» si intende una parte della designazione della voce separata dal resto da un punto e virgola.
-Nel caso di prodotti composti di materiali delle voci 3901–3906, da un lato, e 3907–3911, dall’altro, la restrizione riguarda solo il gruppo di materiali predominante, per peso, nel prodotto.
-Si considerano ad alta trasparenza i fogli il cui assorbimento ottico – misurato secondo l’ASTM-D 1003-16 dal trasmissometro di Gardner (fattore di opacità)
-– è inferiore al 2 %.
-Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli di materiali tessili, vedere la nota introduttiva 5.
-L’impiego di tale materiale è limitato alla produzione di tessuti del tipo utilizzato nei macchinari per la fabbricazione della carta.
-Cfr. la nota introduttiva 6.
-Per gli articoli a maglia, non elastici né gommati, ottenuti cucendo o assemblando pezze di tessuto a maglia (tagliate o lavorate a maglia direttamente nella
-forma voluta), cfr. la nota introduttiva 6.
-SEMII – Semiconductor Equipment and Materials Institute Incorporated.
+
+0.946.31
 
 Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
+Voce SA
+
+Designazione delle merci
+
+Lavorazione o trasformazione alla quale devono essere sottoposti
+i materiali non originari per ottenere il carattere di prodotti
+originari
+
+(1)
+
+(2)
+
+(3) o
+
+(4)
+(5)
+
+(4)
+
+Per «gruppo» si intende una parte della designazione della voce separata dal resto da un punto e virgola.
+Nel caso di prodotti composti di materiali delle voci 3901–3906, da un lato, e 3907–3911, dall’altro, la restrizione riguarda solo il gruppo di materiali predominante, per peso, nel prodotto.
+(6) Si considerano ad alta trasparenza i fogli il cui assorbimento ottico – misurato secondo l’ASTM-D 1003-16 dal trasmissometro di Gardner (fattore di opacità)
+– è inferiore al 2 %.
+(7) Per quanto riguarda le condizioni particolari concernenti prodotti fabbricati con miscugli di materiali tessili, vedere la nota introduttiva 5.
+(8) L’impiego di tale materiale è limitato alla produzione di tessuti del tipo utilizzato nei macchinari per la fabbricazione della carta.
+(9) Cfr. la nota introduttiva 6.
+(10) Per gli articoli a maglia, non elastici né gommati, ottenuti cucendo o assemblando pezze di tessuto a maglia (tagliate o lavorate a maglia direttamente nella
+forma voluta), cfr. la nota introduttiva 6.
+(11) SEMII – Semiconductor Equipment and Materials Institute Incorporated.
+
+135
+
 0.946.31
+
+Commercio con l’estero
+
 Allegato IIIa
 
-Modello di certificato di circolazione delle merci EUR.1
-e di domanda di certificato di circolazione delle merci EUR.1
+Modello di certificato di circolazione delle merci EUR.1 e di
+domanda di certificato di circolazione delle merci EUR.1
 Istruzioni per la stampa
 1. Il certificato deve avere un formato di 210 × 297 mm; è ammessa una tolleranza
 di 5 mm in meno o di 8 mm in più sulla lunghezza. La carta da usare è una carta
@@ -9286,13 +9303,7 @@ deve recare il nome e l’indirizzo della tipografia oppure un contrassegno che 
 permette l’identificazione. Il certificato deve recare inoltre un numero di serie,
 stampato o meno, destinato a contraddistinguerlo.
 
-135
-
-0.946.31
-
 136
-
-Commercio con l’estero
 
 Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
@@ -9310,6 +9321,12 @@ Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
 
+139
+
+0.946.31
+
+Commercio con l’estero
+
 Dichiarazione dell’esportatore
 Il sottoscritto, esportatore delle merci descritte a tergo,
 dichiara che queste merci rispondono alle condizioni richieste per ottenere il certificato allegato;
@@ -9333,21 +9350,18 @@ chiede il rilascio del certificato allegato per queste merci.
 .......................................................................................................................................
 (Firma)
 
-(1)
-
-Ad esempio: documenti d’importazione, certificati di circolazione, fatture, dichiarazioni
+(1) Ad esempio: documenti d’importazione, certificati di circolazione, fatture, dichiarazioni
 del fabbricante, ecc., relativi ai prodotti impiegati nella fabbricazione o alle merci riesportate nello stesso Stato.
 
-139
+140
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
-
 Allegato IIIb
 
-Modello del certificato di circolazione EUR-MED
-e di domanda di certificato di circolazione EUR-MED
+Modello del certificato di circolazione EUR-MED e di domanda
+di certificato di circolazione EUR-MED
 Istruzioni per la stampa
 1. Il certificato deve avere un formato di 210 × 297 mm; è ammessa una tolleranza
 di 5 mm in meno o di 8 mm in più sulla lunghezza. La carta da usare è una carta
@@ -9361,12 +9375,6 @@ caso su ciascun certificato dev’essere indicata tale autorizzazione. Ogni cert
 deve recare il nome e l’indirizzo della tipografia oppure un contrassegno che ne
 permette l’identificazione. Il certificato deve recare inoltre un numero di serie,
 stampato o meno, destinato a contraddistinguerlo.
-
-140
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-0.946.31
 
 141
 
@@ -9384,7 +9392,13 @@ Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
 
+144
+
 Commercio con l’estero
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
+0.946.31
 
 Dichiarazione dell’esportatore
 Il sottoscritto, esportatore delle merci descritte a tergo,
@@ -9409,16 +9423,15 @@ chiede il rilascio del certificato allegato per queste merci.
 .......................................................................................................................................
 (Firma)
 
-(1)
-
-144
-
-Ad esempio: documenti d’importazione, certificati di circolazione, fatture, dichiarazioni
+(1) Ad esempio: documenti d’importazione, certificati di circolazione, fatture, dichiarazioni
 del fabbricante, ecc., relativi ai prodotti impiegati nella fabbricazione o alle merci riesportate nello stesso Stato.
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+145
 
 0.946.31
+
+Commercio con l’estero
+
 Allegato IVa
 
 Testo della dichiarazione di origine
@@ -9443,7 +9456,9 @@ Izvoznik proizvoda obuhvaćenih ovom ispravom (carinsko ovlaštenje br. ……(1
 izjavljuje da su, osim ako je to drugačije izričito navedeno, ovi proizvodi ……(2)
 preferencijalnog podrijetla.
 Versione ceca
-Vývozce výrobků uvedených v tomto dokumentu (číslo povolení ……(1)) prohlašuje, že kromě zřetelně označených mají tyto výrobky preferenční původ v ……(2).
+Vývozce výrobků uvedených v tomto dokumentu (číslo povolení ……(1))
+prohlašuje, že kromě zřetelně označených mají tyto výrobky preferenční původ v
+……(2).
 Versione danese
 Eksportøren af varer, der er omfattet af nærværende dokument, (toldmyndighedernes
 tilladelse nr. ……(1)), erklærer, at varerne, medmindre andet tydeligt er angivet, har
@@ -9452,11 +9467,11 @@ Versione tedesca
 Der Ausführer (Ermächtigter Ausführer; Bewilligungs-Nr. ……(1)) der Waren, auf
 die sich dieses Handelspapier bezieht, erklärt, dass diese Waren, soweit nicht anderes angegeben, präferenzbegünstigte ……(2) Ursprungswaren sind.
 
-145
+146
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 Versione estone
 Käesoleva dokumendiga hõlmatud toodete eksportija (tolliameti kinnitus nr. ……(1))
@@ -9492,11 +9507,11 @@ Versione dell’ex Repubblica iugoslava di Macedonia
 одобрение бр. ……(1)) изjавува дека, освен ако тоа не е jасно поинаку
 назначено, овие производи се со ……(2) преференциjaлно потекло.
 
-146
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+147
 
 0.946.31
+
+Commercio con l’estero
 
 Versione maltese
 L-esportatur tal-prodotti koperti b’dan id-dokument (awtorizzazzjoni tad-dwana nru.
@@ -9531,13 +9546,15 @@ Izvoznik proizvoda obuhvaćenih ovom ispravom (carinsko ovlašćenje br ……(1
 izjavljuje da su, osim ako je to drugačije izričito navedeno, ovi proizvodi ……(2)
 preferencijalnog porekla.
 Versione slovacca
-Vývozca výrobkov uvedených v tomto dokumente (číslo povolenia ……(1)) vyhlasuje, že okrem zreteľne označených, majú tieto výrobky preferenčný pôvod v
+Vývozca výrobkov uvedených v tomto dokumente (číslo povolenia ……(1))
+vyhlasuje, že okrem zreteľne označených, majú tieto výrobky preferenčný pôvod v
 ……(2).
-147
+
+148
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 Versione slovena
 Izvoznik blaga, zajetega s tem dokumentom (pooblastilo carinskih organov št
@@ -9568,11 +9585,11 @@ Versione turca
 açıkça belirtilmedikçe, bu maddelerin …… tercihli menşeli(2) maddeler olduğunu
 beyan eder.
 
-148
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+149
 
 0.946.31
+
+Commercio con l’estero
 
 ................................................................................................................................... (3)
 (Luogo e data)
@@ -9581,29 +9598,19 @@ Norme di origine preferenziali paneuromediterranee. Conv. regionale
 (Firma dell’esportatore; deve inoltre essere scritto in modo leggibile il nome della persona che
 firma la dichiarazione)
 
-(1)
-
-(2)
-
-(3)
-(4)
-
-Se la dichiarazione di origine è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione di origine non è redatta da un esportatore autorizzato, si omettono le parole tra
-parentesi o si lascia in bianco lo spazio.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione di origine si
-riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è
-tenuto a indicarlo chiaramente mediante la sigla «CM».
-Queste indicazioni possono essere omesse se contenute nel documento stesso.
-Nei casi in cui l’esportatore non è tenuto a firmare, la dispensa dall’obbligo della firma
+(1) Se la dichiarazione di origine è compilata da un esportatore autorizzato, il numero
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione di origine non è redatta da un esportatore autorizzato, si omettono le parole tra parentesi o si lascia in bianco lo spazio.
+(2) Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione di origine si riferisce,
+integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a indicarlo chiaramente mediante la sigla «CM».
+(3) Queste indicazioni possono essere omesse se contenute nel documento stesso.
+(4) Nei casi in cui l’esportatore non è tenuto a firmare, la dispensa dall’obbligo della firma
 implica anche la dispensa dall’obbligo di indicare il nome del firmatario.
 
-149
+150
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
-
 Allegato IVb
 
 Testo della dichiarazione di origine EUR-MED
@@ -9640,14 +9647,16 @@ preferencijalnog podrijetla.
 – cumulation applied with …… (nome del Paese/dei Paesi)
 – no cumulation applied(3)
 
-150
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+151
 
 0.946.31
 
+Commercio con l’estero
+
 Versione ceca
-Vývozce výrobků uvedených v tomto dokumentu (číslo povolení ……(1)) prohlašuje, že kromě zřetelně označených mají tyto výrobky preferenční původ v …(2).
+Vývozce výrobků uvedených v tomto dokumentu (číslo povolení ……(1))
+prohlašuje, že kromě zřetelně označených mají tyto výrobky preferenční původ v
+…(2).
 – cumulation applied with …… (nome del Paese/dei Paesi)
 – no cumulation applied(3)
 Versione danese
@@ -9684,11 +9693,11 @@ L’exportateur des produits couverts par le présent document (autorisation dou
 n° ……(1)) déclare que, sauf indication claire du contraire, ces produits ont l’origine
 préférentielle ……(2)).
 – cumulation applied with …… (nome del Paese/dei Paesi)
-151
+152
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 – no cumulation applied(3)
 Versione italiana
@@ -9728,11 +9737,11 @@ Versione montenegrina
 Извозник производа обухваћених овом исправом (царинско овлашћење бр.
 ……(1)) изјављује да су, осим ако је то другачије изричито наведено, ови
 производи ……(2) преференцијалног пориjекла.
-152
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+153
 
 0.946.31
+
+Commercio con l’estero
 
 Izvoznik proizvoda obuhvaćenih ovom ispravom (carinsko ovlašćenje br ……(1))
 izjavljuje da su, osim ako je to drugačije izričito navedeno, ovi proizvodi ……(2)
@@ -9771,14 +9780,15 @@ preferencijalnog porekla.
 – cumulation applied with …… (nome del Paese/dei Paesi)
 – no cumulation applied(3)
 
-153
+154
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
 
-Commercio con l’estero
-
 Versione slovacca
-Vývozca výrobkov uvedených v tomto dokumente (číslo povolenia ……(1)) vyhlasuje, že okrem zreteľne označených, majú tieto výrobky preferenčný pôvod v
+Vývozca výrobkov uvedených v tomto dokumente (číslo povolenia ……(1))
+vyhlasuje, že okrem zreteľne označených, majú tieto výrobky preferenčný pôvod v
 ……(2).
 – cumulation applied with …… (nome del Paese/dei Paesi)
 – no cumulation applied(3)
@@ -9811,11 +9821,11 @@ Versione faroese
 váttar, at um ikki nakað annað er tilskilað, eru hesar vørur upprunavørur ……(2).
 – cumulation applied with …… (nome del Paese/dei Paesi)
 – no cumulation applied(3)
-154
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+155
 
 0.946.31
+
+Commercio con l’estero
 
 Versione islandese
 Útflytjandi framleiðsluvara sem skjal þetta tekur til (leyfi tollyfirvalda nr ……(1)),
@@ -9842,34 +9852,25 @@ firma la dichiarazione)
 
 (1)
 
-(2)
-
-(3)
-(4)
-(5)
-
 Se la dichiarazione di origine è compilata da un esportatore autorizzato, il numero
-dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione di origine non è redatta da un esportatore autorizzato, si omettono le parole tra
-parentesi o si lascia in bianco lo spazio.
-Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione di origine si
-riferisce, integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è
-tenuto a indicarlo chiaramente mediante la sigla «CM».
-Compilare o cancellare ove opportuno.
-Queste indicazioni possono essere omesse se contenute nel documento stesso.
-Nei casi in cui l’esportatore non è tenuto a firmare, la dispensa dall’obbligo della firma
+dell’autorizzazione dell’esportatore deve essere indicato in questo spazio. Se la dichiarazione di origine non è redatta da un esportatore autorizzato, si omettono le parole tra parentesi o si lascia in bianco lo spazio.
+(2) Indicazione obbligatoria dell’origine dei prodotti. Se la dichiarazione di origine si riferisce,
+integralmente o in parte, a prodotti originari di Ceuta e Melilla, l’esportatore è tenuto a indicarlo chiaramente mediante la sigla «CM».
+(3) Compilare o cancellare ove opportuno.
+(4) Queste indicazioni possono essere omesse se contenute nel documento stesso.
+(5 Nei casi in cui l’esportatore non è tenuto a firmare, la dispensa dall’obbligo della firma
 implica anche la dispensa dall’obbligo di indicare il nome del firmatario.
 
-155
+156
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
-
 Allegato V
 
-Elenco delle Parti contraenti che non applicano disposizioni
-sulla restituzione parziale di cui all’articolo 14, paragrafo 7
-della presente appendice
+Elenco delle Parti contraenti che non applicano disposizioni sulla
+restituzione parziale di cui all’articolo 14, paragrafo 7 della
+presente appendice
 1.
 
 L’Unione europea,
@@ -9895,16 +9896,16 @@ le Isole Færøer,
 i partecipanti al processo di stabilizzazione e di associazione dell’Unione
 europea.
 
-156
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+157
 
 0.946.31
+
+Commercio con l’estero
+
 Appendice II
 
-Disposizioni particolari che derogano alle disposizioni
-di cui all’Appendice I
-
+Disposizioni particolari che derogano alle disposizioni di cui
+all’Appendice I
 Indice
 Articolo 1
 Articolo 2
@@ -9912,68 +9913,98 @@ Allegato I
 
 Scambi commerciali tra l’Unione europea e i partecipanti al processo
 di stabilizzazione e di associazione dell’Unione europea
+
 Allegato II
+
 Scambi commerciali tra l’Unione europea e la Repubblica algerina
 democratica e popolare
+
 Allegato III
+
 Scambi commerciali tra l’Unione europea e il Regno del Marocco
+
 Allegato IV
+
 Scambi commerciali tra l’Unione europea e la Repubblica tunisina
+
 Allegato V
+
 Ceuta e Melilla
+
 Allegato VI
+
 Dichiarazione congiunta relativa al Principato di Andorra
-Allegato VII Dichiarazione congiunta relativa alla Repubblica di San Marino
+
+Allegato VII
+
+Dichiarazione congiunta relativa alla Repubblica di San Marino
+
 Allegato VIII Scambi commerciali tra la Repubblica di Turchia e i partecipanti al
 processo di stabilizzazione e di associazione dell’Unione europea
 Allegato IX
+
 Scambi commerciali tra la Repubblica di Turchia e il Regno del
 Marocco
+
 Allegato X
+
 Scambi commerciali tra la Repubblica di Turchia e la Repubblica
 tunisina
+
 Allegato XI
+
 Scambi commerciali tra gli Stati AELS e la Repubblica tunisina
-Allegato XII Scambi commerciali nell’ambito dell’Accordo di libero scambio tra i
+
+Allegato XII
+
+Scambi commerciali nell’ambito dell’Accordo di libero scambio tra i
 Paesi arabi del Mediterraneo (Accordo di Agadir)
+
 Allegato A
-
-Allegato B
-
-Allegato C
-Allegato D
-
-Allegato E
 
 Dichiarazione del fornitore relativa alle merci che hanno subito
 lavorazioni o trasformazioni nell’Unione europea, in Algeria, in
 Marocco o in Tunisia senza aver acquisito il carattere originario a
 titolo preferenziale
+
+Allegato B
+
 Dichiarazione a lungo termine del fornitore relativa alle merci che
 hanno subito lavorazioni o trasformazioni nell’Unione europea, in
 Algeria, in Marocco o in Tunisia senza aver acquisito il carattere
 originario a titolo preferenziale
+
+Allegato C
+
 Dichiarazione del fornitore relativa alle merci che hanno subito
 lavorazioni o trasformazioni in Algeria, Marocco, Tunisia o Turchia,
 senza aver acquisito il carattere originario a titolo preferenziale
+
+Allegato D
+
 Dichiarazione a lungo termine del fornitore relativa alle merci che
 hanno subito lavorazioni o trasformazioni in Algeria, Marocco,
-Tunisia o Turchia senza aver acquisito il carattere originario a titolo
-preferenziale
-Dichiarazione del fornitore relativa alle merci che hanno subito
-lavorazioni o trasformazioni in uno Stato AELS o in Tunisia senza
-aver acquisito il carattere originario a titolo preferenziale
-157
+
+158
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
 
-Allegato F
+Tunisia o Turchia senza aver acquisito il carattere originario a titolo
+preferenziale
+Allegato E
 
-Commercio con l’estero
+Dichiarazione del fornitore relativa alle merci che hanno subito
+lavorazioni o trasformazioni in uno Stato AELS o in Tunisia senza
+aver acquisito il carattere originario a titolo preferenziale
+
+Allegato F
 
 Dichiarazione a lungo termine del fornitore relativa alle merci che
 hanno subito lavorazioni o trasformazioni in uno Stato AELS o in
-Tunisia senza aver acquisito il carattere originario a titolo preferenziale
+Tunisia senza aver acquisito il carattere originario a titolo
+preferenziale
 
 Art. 1
 Le Parti contraenti possono applicare negli scambi bilaterali disposizioni particolari
@@ -9985,16 +10016,16 @@ prodotti originari nel commercio diagonale di cui all’articolo 3 dell’append
 condizione che un certificato EUR-MED o una dichiarazione di origine EUR-MED
 siano stati rilasciati nel Paese di origine.
 
-158
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+159
 
 0.946.31
+
+Commercio con l’estero
+
 Allegato I
 
-Scambi commerciali tra l’Unione europea
-e i partecipanti al processo di stabilizzazione e di associazione
-dell’Unione europea
+Scambi commerciali tra l’Unione europea e i partecipanti al
+processo di stabilizzazione e di associazione dell’Unione europea
 Art. 1
 I prodotti elencati di seguito sono esclusi dal cumulo di cui all’articolo 3 dell’appendice I se:
 a)
@@ -10031,9 +10062,6 @@ o superiore a 65 % e inferiore a 80 %
 – – avente tenore, in peso, di saccarosio (compreso lo zucchero invertito
 calcolato in saccarosio) o d’isoglucosio calcolato in saccarosio, uguale
 o superiore a 80 %
-
-1806 20 95
-
 – altre preparazioni alimentari contenenti cacao presentate in blocchi o in
 barre di peso superiore a 2 kg oppure allo stato liquido o pastoso o in
 polveri, granuli o forme simili, in recipienti o in imballaggi immediati di
@@ -10041,7 +10069,17 @@ contenuto superiore a 2 kg
 – – altre
 – – – altre
 
+1806 20 95
+
+160
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
 1901 90 99
+
+0.946.31
+
+2101 12 98
 
 Estratti di malto; preparazioni alimentari di farine, semole, semolini, amidi,
 fecole o estratti di malto, non contenenti cacao o contenenti meno di 40 %, in
@@ -10049,23 +10087,10 @@ peso, di cacao calcolato su una base completamente sgrassata, non nominate
 né comprese altrove; preparazioni alimentari di prodotti delle voci 0401–
 0404, non contenenti cacao o contenenti meno di 5 %, in peso, di cacao
 calcolato su una base completamente sgrassata, non nominate né comprese
-
-159
-
-0.946.31
-
-Codice NC
-
-Commercio con l’estero
-
-Designazione delle merci
-
 altrove
 – altri
 – – altri (esclusi gli estratti di malto)
 – – – altri
-2101 12 98
-
 Altre preparazioni a base di caffè
 
 2101 20 98
@@ -10077,16 +10102,10 @@ Altre preparazioni a base di tè o di mate
 Preparazioni alimentari non nominate né comprese altrove
 – altre
 – – altre
-
-2106 90 98
-
 Preparazioni alimentari non nominate né comprese altrove
 – altre, esclusi i concentrati di proteine e le sostanze proteiche testurizzate
 – – altre
 – – – altre
-
-3302 10 29
-
 Miscugli di sostanze odorifere e miscugli (comprese le soluzioni alcoliche) a
 base di una o più di tali sostanze, dei tipi utilizzati come materie prime per
 l’industria; altre preparazioni a base di sostanze odorifere dei tipi utilizzati
@@ -10104,15 +10123,20 @@ dal latte, meno di 5 % di saccarosio o di isoglucosio, meno di
 5 % di glucosio o di amido o fecola
 – – – – – altre
 
-160
+2106 90 98
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+3302 10 29
+
+161
 
 0.946.31
+
+Commercio con l’estero
+
 Allegato II
 
-Scambi commerciali tra l’Unione europea e
-la Repubblica algerina democratica e popolare
+Scambi commerciali tra l’Unione europea e la Repubblica
+algerina democratica e popolare
 Art. 1
 I prodotti che hanno acquisito il carattere originario in virtù delle disposizioni previste dal presente allegato sono esclusi dal cumulo di cui all’articolo 3 dell’appendice I.
 Art. 2
@@ -10147,12 +10171,13 @@ dell’Unione europea o dell’Algeria, con applicazione del cumulo di cui agli 
 dichiarazione di origine se i prodotti in questione possono essere considerati originari dell’Unione europea o dell’Algeria, con applicazione del cumulo di cui agli
 articoli 2 e 3 del presente allegato, e soddisfano gli altri obblighi di cui all’appendice I.
 
-161
+162
 
-0.946.31
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
 Art. 5
 
-Commercio con l’estero
+0.946.31
 
 Dichiarazioni del fornitore
 
@@ -10190,13 +10215,12 @@ momento, su richiesta delle autorità doganali del Paese in cui viene compilata 
 dichiarazione, tutti i documenti atti a comprovare l’esattezza delle informazioni
 fornite in detta dichiarazione.
 
-162
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-Art. 6
+163
 
 0.946.31
+Art. 6
+
+Commercio con l’estero
 
 Documenti giustificativi
 
@@ -10244,11 +10268,11 @@ termine del fornitore, le fatture, le bolle di consegna e gli altri documenti co
 Paese in cui la dichiarazione è stata compilata indicando, se del caso, i motivi di
 sostanza o di forma che giustificano una richiesta di controllo.
 
-163
+164
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 A corredo della richiesta di controllo a posteriori sono inviati tutti i documenti e le
 informazioni ottenute che facciano sospettare la presenza di inesattezze nella dichiarazione del fornitore o nella la dichiarazione a lungo termine del fornitore.
@@ -10282,15 +10306,16 @@ dell’origine e siano oggetto di lavorazioni o trasformazioni, le autorità com
 rilasciano, su richiesta dell’esportatore, un nuovo certificato di circolazione EUR.1
 se la lavorazione o la trasformazione subita è conforme alle disposizioni della presente Convenzione.
 
-164
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+165
 
 0.946.31
+
+Commercio con l’estero
+
 Allegato III
 
-Scambi commerciali tra l’Unione europea
-e il Regno del Marocco
+Scambi commerciali tra l’Unione europea e il Regno del
+Marocco
 Art. 1
 I prodotti che hanno acquisito il carattere originario in virtù delle disposizioni previste dal presente allegato sono esclusi dal cumulo di cui all’articolo 3 dell’appendice I.
 Art. 2
@@ -10325,12 +10350,13 @@ dell’Unione europea o del Marocco, con applicazione del cumulo di cui agli art
 dichiarazione di origine se i prodotti in questione possono essere considerati originari dell’Unione europea o del Marocco, con applicazione del cumulo di cui agli
 articoli 2 e 3 del presente allegato, e soddisfano gli altri obblighi di cui all’appendice I.
 
-165
+166
 
-0.946.31
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
 Art. 5
 
-Commercio con l’estero
+0.946.31
 
 Dichiarazioni del fornitore
 
@@ -10368,13 +10394,12 @@ momento, su richiesta delle autorità doganali del Paese in cui viene compilata 
 dichiarazione, tutti i documenti atti a comprovare l’esattezza delle informazioni
 fornite in detta dichiarazione.
 
-166
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-Art. 6
+167
 
 0.946.31
+Art. 6
+
+Commercio con l’estero
 
 Documenti giustificativi
 
@@ -10420,11 +10445,11 @@ termine del fornitore, le fatture, le bolle di consegna o gli altri documenti co
 Paese in cui è stata compilata la dichiarazione indicando, se del caso, i motivi di
 sostanza o di forma che giustificano una richiesta di controllo.
 
-167
+168
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 A corredo della richiesta di controllo a posteriori sono inviati tutti i documenti e le
 informazioni ottenute che facciano sospettare la presenza di inesattezze nella dichiarazione del fornitore o nella dichiarazione a lungo termine del fornitore.
@@ -10457,15 +10482,16 @@ Marocco siano importati in una zona franca sotto la scorta di una prova dell’o
 e siano oggetto di lavorazioni o trasformazioni, le autorità competenti rilasciano, su
 richiesta dell’esportatore, un nuovo certificato di circolazione EUR.1 se la lavorazione o la trasformazione subita è conforme alle disposizioni della presente Convenzione.
 
-168
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+169
 
 0.946.31
+
+Commercio con l’estero
+
 Allegato IV
 
-Scambi commerciali tra l’Unione europea
-e la Repubblica tunisina
+Scambi commerciali tra l’Unione europea e la Repubblica
+tunisina
 Art. 1
 I prodotti che hanno acquisito il carattere originario in virtù delle disposizioni previste dal presente allegato sono esclusi dal cumulo di cui all’articolo 3 dell’appendice I.
 Art. 2
@@ -10498,12 +10524,13 @@ articoli 2 e 3 del presente allegato, e soddisfano gli altri obblighi di cui all
 dichiarazione di origine se i prodotti in questione possono essere considerati originari dell’Unione europea o della Tunisia, con applicazione del cumulo di cui agli
 articoli 2 e 3 del presente allegato, e soddisfano gli altri obblighi di cui all’appendice I.
 
-169
+170
 
-0.946.31
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
 Art. 5
 
-Commercio con l’estero
+0.946.31
 
 Dichiarazioni del fornitore
 
@@ -10539,13 +10566,12 @@ momento, su richiesta delle autorità doganali del Paese in cui viene compilata 
 dichiarazione, tutti i documenti atti a comprovare l’esattezza delle informazioni
 fornite in detta dichiarazione.
 
-170
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-Art. 6
+171
 
 0.946.31
+Art. 6
+
+Commercio con l’estero
 
 Documenti giustificativi
 
@@ -10593,11 +10619,11 @@ termine del fornitore, le fatture, le bolla di consegna o gli altri documenti co
 Paese in cui è stata compilata la dichiarazione indicando, se del caso, i motivi di
 sostanza o di forma che giustificano una richiesta di controllo.
 
-171
+172
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 A corredo della richiesta di controllo a posteriori sono inviati tutti i documenti e le
 informazioni ottenute che facciano sospettare la presenza di inesattezze nella dichiarazione del fornitore o nella dichiarazione a lungo termine del fornitore.
@@ -10631,11 +10657,12 @@ dell’origine siano oggetto di lavorazioni o trasformazioni, le autorità compe
 rilasciano, su richiesta dell’esportatore, un nuovo certificato di circolazione EUR.1
 se la lavorazione o la trasformazione subita è conforme alle disposizioni della presente Convenzione.
 
-172
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+173
 
 0.946.31
+
+Commercio con l’estero
+
 Allegato V
 
 Ceuta e Melilla
@@ -10683,11 +10710,12 @@ sufficienti ai sensi dell’articolo 5 dell’appendice I, oppure
 ii) che tali prodotti siano originari di Ceuta e Melilla o dell’Unione
 europea, purché siano stati oggetto di lavorazioni o trasformazioni
 che vanno oltre le operazioni di cui all’articolo 6 dell’appendice I.
-173
+
+174
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 2. Ceuta e Melilla sono considerate un unico territorio.
 3. L’esportatore, o il suo rappresentante autorizzato, inserisce il nome della Parte
@@ -10699,33 +10727,18 @@ EUR-MED.
 4. Le autorità doganali spagnole sono responsabili dell’applicazione della presente
 Convenzione a Ceuta e Melilla.
 
-174
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-0.946.31
-Allegato VI
-
-Dichiarazione comune
-relativa al Principato di Andorra
-1. Le Parti contraenti diverse dall’Unione europea accettano come prodotti originari
-dell’Unione europea, ai sensi della presente Convenzione, i prodotti originari del
-Principato di Andorra di cui ai capitoli 25–97 del sistema armonizzato.
-2. La Convenzione si applica, mutatis mutandis, ai fini della definizione del carattere originario dei prodotti summenzionati.
-
 175
 
 0.946.31
 
 Commercio con l’estero
 
-Allegato VII
+Allegato VI
 
-Dichiarazione comune
-relativa alla Repubblica di San Marino
+Dichiarazione comune relativa al Principato di Andorra
 1. Le Parti contraenti diverse dall’Unione europea accettano come prodotti originari
-dell’Unione europea, ai sensi della presente Convenzione, i prodotti originari della
-Repubblica di San Marino.
+dell’Unione europea, ai sensi della presente Convenzione, i prodotti originari del
+Principato di Andorra di cui ai capitoli 25–97 del sistema armonizzato.
 2. La Convenzione si applica, mutatis mutandis, ai fini della definizione del carattere originario dei prodotti summenzionati.
 
 176
@@ -10733,10 +10746,24 @@ Repubblica di San Marino.
 Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
+Allegato VII
+
+Dichiarazione comune relativa alla Repubblica di San Marino
+1. Le Parti contraenti diverse dall’Unione europea accettano come prodotti originari
+dell’Unione europea, ai sensi della presente Convenzione, i prodotti originari della
+Repubblica di San Marino.
+2. La Convenzione si applica, mutatis mutandis, ai fini della definizione del carattere originario dei prodotti summenzionati.
+
+177
+
+0.946.31
+
+Commercio con l’estero
+
 Allegato VIII
 
-Scambi commerciali tra la Repubblica di Turchia
-e i partecipanti al processo di stabilizzazione e di associazione
+Scambi commerciali tra la Repubblica di Turchia e i
+partecipanti al processo di stabilizzazione e di associazione
 dell’Unione europea
 Art. 1
 I prodotti di seguito elencati sono esclusi dal cumulo di cui all’articolo 3 dell’appendice I se:
@@ -10775,9 +10802,6 @@ o superiore a 65 % e inferiore a 80 %
 – – avente tenore, in peso, di saccarosio (compreso lo zucchero invertito
 calcolato in saccarosio) o d’isoglucosio calcolato in saccarosio, uguale
 o superiore a 80 %
-
-1806 20 95
-
 – altre preparazioni alimentari contenenti cacao presentate in blocchi o in
 barre di peso superiore a 2 kg oppure allo stato liquido o pastoso o in
 polveri, granuli o forme simili, in recipienti o in imballaggi immediati
@@ -10785,7 +10809,17 @@ di contenuto superiore a 2 kg
 – – altre
 – – – altre
 
+1806 20 95
+
+178
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
+
 1901 90 99
+
+0.946.31
+
+2101 12 98
 
 Estratti di malto; preparazioni alimentari di farine, semole, semolini, amidi,
 fecole o estratti di malto, non contenenti cacao o contenenti meno di 40 %, in
@@ -10793,23 +10827,10 @@ peso, di cacao calcolato su una base completamente sgrassata, non nominate
 né comprese altrove; preparazioni alimentari di prodotti delle voci 0401–
 0404, non contenenti cacao o contenenti meno di 5 %, in peso, di cacao
 calcolato su una base completamente sgrassata, non nominate né comprese
-
-177
-
-0.946.31
-
-Codice NC
-
-Commercio con l’estero
-
-Designazione delle merci
-
 altrove
 – altri
 – – altri (esclusi gli estratti di malto)
 – – – altri
-2101 12 98
-
 Altre preparazioni a base di caffè
 
 2101 20 98
@@ -10821,16 +10842,10 @@ Altre preparazioni a base di tè o di mate
 Preparazioni alimentari non nominate né comprese altrove
 – altre
 – – altre
-
-2106 90 98
-
 Preparazioni alimentari non nominate né comprese altrove
 – altre, esclusi i concentrati di proteine e le sostanze proteiche testurizzate
 – – altre
 – – – altre
-
-3302 10 29
-
 Miscugli di sostanze odorifere e miscugli (comprese le soluzioni alcoliche) a
 base di una o più di tali sostanze, dei tipi utilizzati come materie prime per
 l’industria; altre preparazioni a base di sostanze odorifere dei tipi utilizzati
@@ -10848,20 +10863,26 @@ dal latte, meno di 5 % di saccarosio o di isoglucosio,
 meno di 5 % di glucosio o di amido o fecola
 – – – – – altre
 
+2106 90 98
+
+3302 10 29
+
 (1)
 
-178
-
 Questo prodotto non è escluso dal cumulo di cui all’articolo 1 del presente allegato negli
-scambi preferenziali tra la Repubblica di Turchia e l’ex Repubblica iugoslava di Macedonia.
+scambi preferenziali tra la Repubblica di Turchia e l’ex Repubblica iugoslava di
+Macedonia.
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+179
 
 0.946.31
+
+Commercio con l’estero
+
 Allegato IX
 
-Scambi commerciali tra la Repubblica di Turchia
-e il Regno del Marocco
+Scambi commerciali tra la Repubblica di Turchia e il Regno del
+Marocco
 Art. 1
 I prodotti che hanno acquisito il carattere originario in virtù delle disposizioni previste dal presente allegato sono esclusi dal cumulo di cui all’articolo 3 dell’appendice I.
 Art. 2
@@ -10898,11 +10919,11 @@ Dichiarazioni del fornitore
 
 1. Quando viene rilasciato un certificato di circolazione EUR.1 o viene compilata
 una dichiarazione di origine, in Turchia o in Marocco, per prodotti originari nella cui
-179
+180
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 fabbricazione sono state impiegate merci provenienti dall’Algeria, dal Marocco,
 dalla Tunisia o dalla Turchia, che sono state sottoposte a lavorazione o trasformazione in questi Paesi senza avere acquisito il carattere originario a titolo preferenziale, si prende in considerazione la dichiarazione del fornitore compilata per dette
@@ -10938,11 +10959,11 @@ Art. 6
 Documenti giustificativi
 
 Le dichiarazioni del fornitore comprovanti la lavorazione o la trasformazione di cui
-sono stati oggetto in Algeria, in Marocco, in Tunisia o in Turchia i materiali utiliz180
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+sono stati oggetto in Algeria, in Marocco, in Tunisia o in Turchia i materiali utiliz181
 
 0.946.31
+
+Commercio con l’estero
 
 zati, compilate in uno di questi Paesi, sono considerate come uno dei documenti di
 cui all’articolo 16, paragrafo 3, e all’articolo 21, paragrafo 5, dell’appendice I e
@@ -10988,11 +11009,11 @@ sostanza o di forma che giustificano una richiesta di controllo.
 A corredo della richiesta di controllo a posteriori sono inviati tutti i documenti e le
 informazioni ottenute che facciano sospettare la presenza di inesattezze nella dichiarazione del fornitore o nella dichiarazione a lungo termine del fornitore.
 
-181
+182
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 3. Il controllo viene effettuato dalle autorità doganali del Paese in cui è stata redatta
 la dichiarazione del fornitore o la dichiarazione a lungo termine del fornitore. A tale
@@ -11023,15 +11044,16 @@ dell’origine siano oggetto di lavorazioni o trasformazioni, le autorità compe
 rilasciano, su richiesta dell’esportatore, un nuovo certificato di circolazione EUR.1
 se la lavorazione o la trasformazione subita è conforme alle disposizioni della presente Convenzione.
 
-182
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+183
 
 0.946.31
+
+Commercio con l’estero
+
 Allegato X
 
-Scambi commerciali tra la Repubblica di Turchia
-e la Repubblica tunisina
+Scambi commerciali tra la Repubblica di Turchia e la
+Repubblica tunisina
 Art. 1
 I prodotti che hanno acquisito il carattere originario in virtù delle disposizioni previste dal presente allegato sono esclusi dal cumulo di cui all’articolo 3 dell’appendice I.
 Art. 2
@@ -11073,11 +11095,11 @@ Dichiarazioni del fornitore
 
 1. Quando viene rilasciato un certificato di circolazione EUR.1 o viene compilata
 una dichiarazione di origine, in Turchia o in Tunisia, per prodotti originari nella cui
-183
+184
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 fabbricazione sono state impiegate merci provenienti dall’Algeria, dal Marocco,
 dalla Tunisia o dalla Turchia, che sono state sottoposte a lavorazione o trasformazione in questi Paesi senza avere acquisito il carattere originario a titolo preferenziale, si prende in considerazione la dichiarazione del fornitore compilata per dette
@@ -11116,11 +11138,11 @@ Documenti giustificativi
 
 La dichiarazione del fornitore comprovante la lavorazione o la trasformazione di cui
 sono stati oggetto in Algeria, Marocco, Tunisia o Turchia i materiali utilizzati,
-184
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+185
 
 0.946.31
+
+Commercio con l’estero
 
 compilata in uno di questi Paesi, è considerata uno dei documenti di cui all’articolo 16, paragrafo 3, e all’articolo 21, paragrafo 5, dell’appendice I e all’articolo 5,
 paragrafo 6, del presente allegato, utilizzati per attestare che i prodotti contemplati
@@ -11166,11 +11188,11 @@ sostanza o di forma che giustificano una richiesta di controllo.
 A corredo della richiesta di controllo a posteriori sono inviati tutti i documenti e le
 informazioni ottenute che facciano sospettare la presenza di inesattezze nella dichiarazione del fornitore o nella dichiarazione a lungo termine del fornitore.
 
-185
+186
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 3. Il controllo viene effettuato dalle autorità doganali del Paese in cui è stata redatta
 la dichiarazione del fornitore o la dichiarazione a lungo termine del fornitore. A tale
@@ -11201,15 +11223,15 @@ dell’origine siano oggetto di lavorazioni o trasformazioni, le autorità compe
 rilasciano, su richiesta dell’esportatore, un nuovo certificato di circolazione EUR.1
 se la lavorazione o la trasformazione subita è conforme alle disposizioni della presente Convenzione.
 
-186
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+187
 
 0.946.31
+
+Commercio con l’estero
+
 Allegato XI
 
-Scambi commerciali tra gli Stati AELS
-e la Repubblica tunisina
+Scambi commerciali tra gli Stati AELS e la Repubblica tunisina
 Art. 1
 I prodotti che hanno acquisito il carattere originario in virtù delle disposizioni previste dal presente allegato sono esclusi dal cumulo di cui all’articolo 3 dell’appendice I.
 Art. 2
@@ -11250,13 +11272,13 @@ Dichiarazioni del fornitore
 
 1. Quando viene rilasciato un certificato di circolazione EUR.1 o viene compilata
 una dichiarazione di origine, in uno Stato AELS o in Tunisia, per prodotti originari
-187
+nella cui fabbricazione sono state impiegate merci provenienti dalla Tunisia o dagli
+188
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
 
-Commercio con l’estero
-
-nella cui fabbricazione sono state impiegate merci provenienti dalla Tunisia o dagli
 Stati AELS che sono state sottoposte a lavorazione o trasformazione in questi Paesi
 senza avere acquisito il carattere originario a titolo preferenziale, si prende in considerazione la dichiarazione del fornitore compilata per dette merci conformemente al
 presente articolo.
@@ -11294,13 +11316,13 @@ Documenti giustificativi
 
 Le dichiarazioni del fornitore comprovanti la lavorazione o la trasformazione di cui
 sono stati oggetto negli Stati AELS o in Tunisia i materiali utilizzati, compilate in
-188
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+uno di questi Paesi, sono considerate uno dei documenti di cui all’articolo 16, para189
 
 0.946.31
 
-uno di questi Paesi, sono considerate uno dei documenti di cui all’articolo 16, paragrafo 3, e all’articolo 21, paragrafo 5, dell’appendice I e all’articolo 5, paragrafo 6,
+Commercio con l’estero
+
+grafo 3, e all’articolo 21, paragrafo 5, dell’appendice I e all’articolo 5, paragrafo 6,
 del presente allegato, utilizzati per attestare che i prodotti contemplati da un certificato di circolazione EUR.1 o da una dichiarazione di origine possono essere considerati prodotti originari di uno Stato AELS o della Tunisia e soddisfano gli altri
 requisiti di cui all’appendice I.
 Art. 7
@@ -11341,11 +11363,11 @@ sostanza o di forma che giustificano una richiesta di controllo.
 A corredo della richiesta di controllo a posteriori sono inviati tutti i documenti e le
 informazioni ottenute che facciano sospettare la presenza di inesattezze nella dichiarazione del fornitore o nella dichiarazione a lungo termine del fornitore.
 
-189
+190
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
 
 3. Il controllo viene effettuato dalle autorità doganali del Paese in cui è stata redatta
 la dichiarazione del fornitore o la dichiarazione a lungo termine del fornitore. A tale
@@ -11376,16 +11398,16 @@ Tunisia siano importati in una zona franca sotto la scorta di una prova dell’o
 siano oggetto di lavorazioni o trasformazioni, le autorità competenti rilasciano, su
 richiesta dell’esportatore, un nuovo certificato di circolazione EUR.1 se la lavorazione o la trasformazione subita è conforme alle disposizioni della presente Convenzione.
 
-190
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+191
 
 0.946.31
+
+Commercio con l’estero
+
 Allegato XII
 
-Scambi commerciali nell’ambito dell’Accordo
-di libero scambio tra i Paesi arabi del Mediterraneo
-(Accordo di Agadir)
+Scambi commerciali nell’ambito dell’Accordo di libero scambio
+tra i Paesi arabi del Mediterraneo (Accordo di Agadir)
 I prodotti ottenuti nei Paesi aderenti all’Accordo di libero scambio tra i Paesi arabi
 del Mediterraneo (Accordo di Agadir) da materiali di cui ai capitoli 1–24 del sistema
 armonizzato sono esclusi dal cumulo diagonale con le altre parte contraenti se gli
@@ -11393,18 +11415,17 @@ scambi di tali materiali non sono liberalizzati nell’ambito degli accordi di l
 scambio conclusi tra il Paese di destinazione finale e il Paese di origine dei materiali
 utilizzati per la fabbricazione del prodotto.
 
-191
+192
+
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
-
 Allegato A
 
 Dichiarazione del fornitore relativa alle merci che hanno subito
-lavorazioni o trasformazioni nell’Unione europea, in Algeria,
-in Marocco o in Tunisia senza aver acquisito il carattere
-originario a titolo preferenziale
+lavorazioni o trasformazioni nell’Unione europea, in Algeria, in
+Marocco o in Tunisia senza aver acquisito il carattere originario
+a titolo preferenziale
 La dichiarazione del fornitore, il cui testo figura di seguito, deve essere redatta
 conformemente alle note a piè di pagina. Queste tuttavia non devono essere riprodotte.
 
@@ -11417,21 +11438,20 @@ che:
 
 per produrre queste merci sono stati impiegati nell’Unione europea, in Algeria, in Marocco o in Tunisia i seguenti materiali non originari dell’Unione
 europea, dell’Algeria, del Marocco o della Tunisia:
-
 Designazione delle
 merci fornite(1)
 
-Designazione dei materiali
-non originari utilizzati
+Designazione dei materiali non
+originari utilizzati
 
-Voce dei materiali non
-originari utilizzati(2)
+Voce dei materiali
+non originari
+utilizzati(2)
 
-Valore dei materiali non
-originari utilizzati(2) (3)
+Valore dei materiali
+non originari utilizzati(2) (3)
 
 Totale
-
 2.
 
 tutti gli altri materiali impiegati nell’Unione europea, in Algeria, in Marocco
@@ -11445,17 +11465,16 @@ fuori dell’Unione europea, dell’Algeria, del Marocco o della Tunisia in conf
 norme di origine preferenziali paneuromediterranee e hanno ivi acquisito il
 valore aggiunto totale seguente:
 
-192
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-Designazione delle merci fornite
+193
 
 0.946.31
 
-Valore aggiunto totale acquisito al di fuori
-dell’Unione europea, dell’Algeria, del Marocco
-o della Tunisia(4)
+Designazione delle merci fornite
+
+Commercio con l’estero
+
+Valore aggiunto totale acquisito al di fuori dell’Unione
+europea, dell’Algeria, del Marocco o della Tunisia(4)
 
 (Luogo e data)
 
@@ -11468,21 +11487,22 @@ dichiarazione)
 
 (2)
 
-(3)
-
 (4)
 
-Se la fattura, la bolla di consegna o altro documento commerciale a cui la dichiarazione è
-allegata si riferisce a merci diverse o a merci nelle quali sono incorporati materiali non
+194
+
+Se la fattura, la bolla di consegna o altro documento commerciale a cui la dichiarazione
+è allegata si riferisce a merci diverse o a merci nelle quali sono incorporati materiali non
 originari in misura differente, il fornitore deve chiaramente distinguerle.
 Esempio:
 Il documento si riferisce a vari modelli di motori elettrici della voce 8501 da utilizzare
 nella fabbricazione di macchine per lavare la biancheria della voce 8450. Il tipo e il
-valore dei materiali non originari impiegati nella fabbricazione di detti motori varia da un
-modello all’altro. Pertanto i modelli devono essere distinti nella colonna «Designazione
-delle merci fornite» e le indicazioni delle altre colonne devono essere fornite separatamente per ciascuno di essi onde consentire al produttore delle macchine per lavare la
-biancheria di valutare con esattezza il carattere originario dei suoi prodotti a seconda del
-modello di motore elettrico impiegato.
+valore dei materiali non originari impiegati nella fabbricazione di detti motori varia da
+un modello all’altro. Pertanto i modelli devono essere distinti nella colonna
+«Designazione delle merci fornite» e le indicazioni delle altre colonne devono essere
+fornite separatamente per ciascuno di essi onde consentire al produttore delle macchine
+per lavare la biancheria di valutare con esattezza il carattere originario dei suoi prodotti a
+seconda del modello di motore elettrico impiegato.
 Le indicazioni richieste in queste colonne devono essere fornite soltanto se necessarie.
 Esempi:
 La norma per gli indumenti dell’ex capitolo 62 stabilisce che possono essere usati filati
@@ -11496,24 +11516,21 @@ materiali non originari utilizzati». Se i fili devono essere impiegati nella fa
 una macchina per la quale la norma di origine limita ad una data percentuale
 l’utilizzazione di tutti i materiali non originari, occorre indicare nella colonna «Valore
 dei materiali non originari utilizzati» il valore delle barre non originarie.
-Per «valore dei materiali» s’intende il valore in dogana al momento dell’importazione
-dei materiali non originari impiegati o, qualora non sia noto né verificabile, il primo
-prezzo verificabile pagato per detti materiali nell’Unione europea, in Algeria, in Marocco
-o in Tunisia. Il valore esatto di ciascuno dei materiali non originari impiegati deve essere
-indicato per ciascuna unità delle merci specificate nella colonna «Designazione delle
-merci fornite».
+(3) Per «valore dei materiali» s’intende il valore in dogana al momento
+dell’importazione dei materiali non originari impiegati o, qualora non sia noto né
+verificabile, il primo prezzo verificabile pagato per detti materiali nell’Unione europea,
+in Algeria, in Marocco o in Tunisia. Il valore esatto di ciascuno dei materiali non
+originari impiegati deve essere indicato per ciascuna unità delle merci specificate nella
+colonna «Designazione delle merci fornite».
 Per «valore aggiunto totale» s’intendono tutti i costi accumulati al di fuori dell’Unione
 europea, dell’Algeria, del Marocco o della Tunisia, compreso il valore di tutti i materiali
 ivi aggiunti. L’esatto valore aggiunto totale acquisito al di fuori dell’Unione europea,
 dell’Algeria, del Marocco o della Tunisia deve essere indicato per ciascuna unità delle
 merci specificate nella colonna «Designazione delle merci fornite».
 
-193
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
-
 Allegato B
 
 Dichiarazione a lungo termine del fornitore relativa
@@ -11532,15 +11549,15 @@ Io sottoscritto, fornitore delle merci contemplate dal presente documento, che v
 
 per produrre queste merci sono stati impiegati nell’Unione europea, in Algeria, in Marocco o in Tunisia i seguenti materiali non originari dell’Unione
 europea, dell’Algeria, del Marocco o della Tunisia:
-
 Designazione delle
 merci fornite(2)
 
 Designazione dei materiali
 non originari utilizzati
 
-Voce dei materiali non
-originari utilizzati(3)
+Voce dei materiali
+non originari
+utilizzati(3)
 
 Valore dei materiali non
 originari utilizzati(3) (4)
@@ -11560,20 +11577,20 @@ fuori dell’Unione europea, dell’Algeria, del Marocco o della Tunisia in conf
 norme di origine preferenziali paneuromediterranee e hanno ivi acquisito il
 valore aggiunto totale seguente:
 
-194
+195
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+0.946.31
 
 Designazione delle merci fornite
 
-0.946.31
+Commercio con l’estero
 
 Valore aggiunto totale acquisito al di fuori dell’Unione
 europea, dell’Algeria, del Marocco o della Tunisia(5)
 
 La presente dichiarazione è valida per tutte le successive spedizioni di dette merci
-da ...................................................................................................................................
-a ................................................................................................................................. (6)
+da ....................................................................................................................................
+a .................................................................................................................................. (6)
 Mi impegno ad informare immediatamente ……(1) qualora la dichiarazione non sia
 più valida.
 .......................................................................................................................................
@@ -11590,18 +11607,21 @@ nome della persona che firma la dichiarazione)
 
 (3)
 
+196
+
 Nome e indirizzo del cliente.
-Se la fattura, la bolla di consegna o altro documento commerciale a cui la dichiarazione è
-allegata si riferisce a merci diverse o a merci nelle quali sono incorporati materiali non
+Se la fattura, la bolla di consegna o altro documento commerciale a cui la dichiarazione
+è allegata si riferisce a merci diverse o a merci nelle quali sono incorporati materiali non
 originari in misura differente, il fornitore deve chiaramente distinguerle.
 Esempio:
 Il documento si riferisce a vari modelli di motori elettrici della voce 8501 da utilizzare
 nella fabbricazione di macchine per lavare la biancheria della voce 8450. Il tipo e il
-valore dei materiali non originari impiegati nella fabbricazione di detti motori varia da un
-modello all’altro. Pertanto i modelli devono essere distinti nella colonna «Designazione
-delle merci fornite» e le indicazioni delle altre colonne devono essere fornite separatamente per ciascuno di essi onde consentire al produttore delle macchine per lavare la
-biancheria di valutare con esattezza il carattere originario dei suoi prodotti a seconda del
-modello di motore elettrico impiegato.
+valore dei materiali non originari impiegati nella fabbricazione di detti motori varia da
+un modello all’altro. Pertanto i modelli devono essere distinti nella colonna
+«Designazione delle merci fornite» e le indicazioni delle altre colonne devono essere
+fornite separatamente per ciascuno di essi onde consentire al produttore delle macchine
+per lavare la biancheria di valutare con esattezza il carattere originario dei suoi prodotti a
+seconda del modello di motore elettrico impiegato.
 Le indicazioni richieste in queste colonne devono essere fornite soltanto se necessarie.
 Esempi:
 La norma per gli indumenti dell’ex capitolo 62 stabilisce che possono essere usati filati
@@ -11616,25 +11636,22 @@ una macchina per la quale la norma di origine limita ad una data percentuale
 l’utilizzazione di tutti i materiali non originari, occorre indicare nella colonna «Valore
 dei materiali non originari utilizzati» il valore delle barre non originarie.
 
-195
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
-0.946.31
 (4)
 
 (5)
 
 (6)
 
-196
-
-Commercio con l’estero
+0.946.31
 
 Per «valore dei materiali» s’intende il valore in dogana al momento dell’importazione
 dei materiali non originari impiegati o, qualora non sia noto né verificabile, il primo
-prezzo verificabile pagato per detti materiali nell’Unione europea, in Algeria, in Marocco
-o in Tunisia. Il valore esatto di ciascuno dei materiali non originari impiegati deve essere
-indicato per ciascuna unità delle merci specificate nella colonna «Designazione delle
-merci fornite».
+prezzo verificabile pagato per detti materiali nell’Unione europea, in Algeria, in
+Marocco o in Tunisia. Il valore esatto di ciascuno dei materiali non originari impiegati
+deve essere indicato per ciascuna unità delle merci specificate nella colonna
+«Designazione delle merci fornite».
 Per «valore aggiunto totale» s’intendono tutti i costi accumulati al di fuori dell’Unione
 europea, dell’Algeria, del Marocco o della Tunisia, compreso il valore di tutti i materiali
 ivi aggiunti. L’esatto valore aggiunto totale acquisito al di fuori dell’Unione europea,
@@ -11644,9 +11661,12 @@ Indicare le date. Di regola, fatte salve le condizioni stabilite dalle autorità
 Paese in cui essa viene redatta, il periodo di validità della dichiarazione a lungo termine
 del fornitore non dovrebbe superare 12 mesi.
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+197
 
 0.946.31
+
+Commercio con l’estero
+
 Allegato C
 
 Dichiarazione del fornitore relativa alle merci che hanno subito
@@ -11663,15 +11683,15 @@ che
 1.
 
 per produrre queste merci sono stati impiegati in Turchia, in Algeria, in Marocco o in Tunisia i seguenti materiali non originari dell’Algeria, del Marocco, della Tunisia o della Turchia:
-
 Designazione delle
 merci fornite(1)
 
 Designazione dei materiali
 non originari utilizzati
 
-Voce dei materiali non
-originari utilizzati(2)
+Voce dei materiali
+non originari
+utilizzati(2)
 
 Valore dei materiali non
 originari utilizzati(2) (3)
@@ -11687,15 +11707,16 @@ produrre queste merci sono originari dell’Algeria, del Marocco, della Tunisia 
 
 le merci seguenti hanno subito a lavorazioni o trasformazioni al di fuori
 dell’Algeria, del Marocco, della Tunisia o della Turchia in conformità
-dell’appendice I, articolo 11, della Convenzione regionale sulle norme di origine preferenziali paneuromediterranee e hanno ivi acquisito il valore aggiunto totale seguente:
+dell’appendice I, articolo 11, della Convenzione regionale sulle norme di
+origine preferenziali paneuromediterranee e hanno ivi acquisito il valore aggiunto totale seguente:
 
-197
+198
 
-0.946.31
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Designazione delle merci fornite
 
-Commercio con l’estero
+0.946.31
 
 Valore aggiunto totale acquisito al di fuori dell’Unione
 europea, dell’Algeria, del Marocco, della Tunisia o della
@@ -11716,19 +11737,18 @@ dichiarazione)
 
 (4)
 
-198
-
-Se la fattura, la bolla di consegna o altro documento commerciale a cui la dichiarazione è
-allegata si riferisce a merci diverse o a merci nelle quali sono incorporati materiali non
+Se la fattura, la bolla di consegna o altro documento commerciale a cui la dichiarazione
+è allegata si riferisce a merci diverse o a merci nelle quali sono incorporati materiali non
 originari in misura differente, il fornitore deve chiaramente distinguerle.
 Esempio:
 Il documento si riferisce a vari modelli di motori elettrici della voce 8501 da utilizzare
 nella fabbricazione di macchine per lavare la biancheria della voce 8450. Il tipo e il
-valore dei materiali non originari impiegati nella fabbricazione di detti motori varia da un
-modello all’altro. Pertanto i modelli devono essere distinti nella colonna «Designazione
-delle merci fornite» e le indicazioni delle altre colonne devono essere fornite separatamente per ciascuno di essi onde consentire al produttore delle macchine per lavare la
-biancheria di valutare con esattezza il carattere originario dei suoi prodotti a seconda del
-modello di motore elettrico impiegato.
+valore dei materiali non originari impiegati nella fabbricazione di detti motori varia da
+un modello all’altro. Pertanto i modelli devono essere distinti nella colonna
+«Designazione delle merci fornite» e le indicazioni delle altre colonne devono essere
+fornite separatamente per ciascuno di essi onde consentire al produttore delle macchine
+per lavare la biancheria di valutare con esattezza il carattere originario dei suoi prodotti a
+seconda del modello di motore elettrico impiegato.
 Le indicazioni richieste in queste colonne devono essere fornite soltanto se necessarie.
 Esempi:
 La norma per gli indumenti dell’ex capitolo 62 stabilisce che possono essere usati filati
@@ -11751,11 +11771,15 @@ merci fornite».
 Per «valore aggiunto totale» s’intendono tutti i costi accumulati al di fuori dell’Algeria,
 del Marocco, della Tunisia o della Turchia, compreso il valore di tutti i materiali ivi
 aggiunti. L’esatto valore aggiunto totale acquisito al di fuori della Turchia, dell’Algeria,
-del Marocco o della Tunisia deve essere indicato per ciascuna unità delle merci specificate nella colonna «Designazione delle merci fornite».
+del Marocco o della Tunisia deve essere indicato per ciascuna unità delle merci
+specificate nella colonna «Designazione delle merci fornite».
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+199
 
 0.946.31
+
+Commercio con l’estero
+
 Allegato D
 
 Dichiarazione a lungo termine del fornitore relativa alle merci
@@ -11774,12 +11798,12 @@ Io sottoscritto, fornitore delle merci contemplate dal presente documento, che v
 per produrre queste merci sono stati impiegati in Algeria, Marocco,Tunisia o
 Turchia i seguenti materiali non originari dell’Algeria, del Marocco, della
 Tunisia o della Turchia:
-
 Designazione delle
 merci fornite(2)
 
-Designazione dei materiali
-non originari utilizzati
+Designazione dei
+materiali non originari
+utilizzati
 
 Voce dei materiali non
 originari utilizzati(3)
@@ -11798,22 +11822,23 @@ produrre queste merci sono originari dell’Algeria, del Marocco, della Tunisia 
 
 le merci seguenti sono state sottoposte a lavorazioni o trasformazioni al di
 fuori dell’Algeria, del Marocco, della Tunisia o della Turchia in conformità
-dell’appendice I, articolo 11, della Convenzione regionale sulle norme di origine preferenziali paneuromediterranee e hanno ivi acquisito il valore aggiunto totale seguente:
+dell’appendice I, articolo 11, della Convenzione regionale sulle norme di
+origine preferenziali paneuromediterranee e hanno ivi acquisito il valore aggiunto totale seguente:
 
-199
+200
 
-0.946.31
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 Designazione delle merci fornite
 
-Commercio con l’estero
+0.946.31
 
 Valore aggiunto totale acquisito al di fuori dell’Algeria,
 del Marocco, della Tunisia o della Turchia(5)
 
 La presente dichiarazione è valida per tutte le successive spedizioni di dette merci
-da ....................................................................................................................................
-a .................................................................................................................................. (6)
+da ...................................................................................................................................
+a ................................................................................................................................. (6)
 Mi impegno ad informare immediatamente ……(1) qualora la dichiarazione non sia
 più valida.
 .......................................................................................................................................
@@ -11830,20 +11855,19 @@ nome della persona che firma la dichiarazione)
 
 (3)
 
-200
-
 Nome e indirizzo del cliente.
-Se la fattura, la bolla di consegna o altro documento commerciale a cui la dichiarazione è
-allegata si riferisce a merci diverse o a merci nelle quali sono incorporati materiali non
+Se la fattura, la bolla di consegna o altro documento commerciale a cui la dichiarazione
+è allegata si riferisce a merci diverse o a merci nelle quali sono incorporati materiali non
 originari in misura differente, il fornitore deve chiaramente distinguerle.
 Esempio:
 Il documento si riferisce a vari modelli di motori elettrici della voce 8501 da utilizzare
 nella fabbricazione di macchine per lavare la biancheria della voce 8450. Il tipo e il
-valore dei materiali non originari impiegati nella fabbricazione di detti motori varia da un
-modello all’altro. Pertanto i modelli devono essere distinti nella colonna «Designazione
-delle merci fornite» e le indicazioni delle altre colonne devono essere fornite separatamente per ciascuno di essi onde consentire al produttore delle macchine per lavare la
-biancheria di valutare con esattezza il carattere originario dei suoi prodotti a seconda del
-modello di motore elettrico impiegato.
+valore dei materiali non originari impiegati nella fabbricazione di detti motori varia da
+un modello all’altro. Pertanto i modelli devono essere distinti nella colonna
+«Designazione delle merci fornite» e le indicazioni delle altre colonne devono essere
+fornite separatamente per ciascuno di essi onde consentire al produttore delle macchine
+per lavare la biancheria di valutare con esattezza il carattere originario dei suoi prodotti a
+seconda del modello di motore elettrico impiegato.
 Le indicazioni richieste in queste colonne devono essere fornite soltanto se necessarie.
 Esempi:
 La norma per gli indumenti dell’ex capitolo 62 stabilisce che possono essere usati filati
@@ -11858,15 +11882,18 @@ una macchina per la quale la norma di origine limita ad una data percentuale
 l’utilizzazione di tutti i materiali non originari, occorre indicare nella colonna «Valore
 dei materiali non originari utilizzati» il valore delle barre non originarie.
 
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+201
 
+0.946.31
 (4)
 
 (5)
 
 (6)
 
-0.946.31
+202
+
+Commercio con l’estero
 
 Per «valore dei materiali» s’intende il valore in dogana al momento dell’importazione
 dei materiali non originari impiegati o, qualora non sia noto né verificabile, il primo
@@ -11877,17 +11904,15 @@ merci fornite».
 Per «valore aggiunto totale» s’intendono tutti i costi accumulati al di fuori della Turchia,
 dell’Algeria, del Marocco o della Tunisia, compreso il valore di tutti i materiali ivi
 aggiunti. L’esatto valore aggiunto totale acquisito al di fuori dell’Algeria, del Marocco,
-della Tunisia o della Turchia deve essere indicato per ciascuna unità delle merci specificate nella colonna «Designazione delle merci fornite».
+della Tunisia o della Turchia deve essere indicato per ciascuna unità delle merci
+specificate nella colonna «Designazione delle merci fornite».
 Indicare le date. Di regola, fatte salve le condizioni stabilite dalle autorità doganali del
 Paese in cui essa viene redatta, il periodo di validità della dichiarazione a lungo termine
 del fornitore non dovrebbe superare 12 mesi.
 
-201
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
-
 Allegato E
 
 Dichiarazione del fornitore relativa alle merci che hanno subito
@@ -11904,12 +11929,12 @@ che:
 1.
 
 per produrre queste merci sono stati impiegati in uno Stato AELS o in Tunisia i seguenti materiali non originari di uno Stato AELS o della Tunisia:
-
 Designazione delle
 merci fornite(1)
 
-Designazione dei materiali
-non originari utilizzati
+Designazione dei
+materiali non
+originari utilizzati
 
 Voce dei materiali non
 originari utilizzati(2)
@@ -11930,16 +11955,16 @@ le merci seguenti hanno subito lavorazioni o trasformazioni al di fuori di uno
 Stato AELS o della Tunisia in conformità dell’appendice I, articolo 11, della
 Convenzione regionale sulle norme di origine preferenziali paneuromediterranee e hanno ivi acquisito il valore aggiunto totale seguente:
 
-202
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
-
-Designazione delle merci fornite
+203
 
 0.946.31
 
-Valore aggiunto totale acquisito al di fuori
-di uno Stato AELS o della Tunisia(4)
+Designazione delle merci fornite
+
+Commercio con l’estero
+
+Valore aggiunto totale acquisito al di fuori di uno Stato
+AELS o della Tunisia(4)
 
 (Luogo e data)
 
@@ -11956,13 +11981,14 @@ dichiarazione)
 
 (4)
 
-Se la fattura, la bolla di consegna o altro documento commerciale a cui la dichiarazione è
-allegata si riferisce a merci diverse o a merci nelle quali sono incorporati materiali non
+204
+
+Se la fattura, la bolla di consegna o altro documento commerciale a cui la dichiarazione
+è allegata si riferisce a merci diverse o a merci nelle quali sono incorporati materiali non
 originari in misura differente, il fornitore deve chiaramente distinguerle.
 Esempio:
 Il documento si riferisce a vari modelli di motori elettrici della voce 8501 da utilizzare
-nella fabbricazione di macchine per lavare la biancheria della voce 8450. Il tipo e il
-valore dei materiali non originari impiegati nella fabbricazione di detti motori varia da un
+nella fabbricazione di macchine per lavare la biancheria della voce 8450. Il tipo e il valore dei materiali non originari impiegati nella fabbricazione di detti motori varia da un
 modello all’altro. Pertanto i modelli devono essere distinti nella colonna «Designazione
 delle merci fornite» e le indicazioni delle altre colonne devono essere fornite separatamente per ciascuno di essi onde consentire al produttore delle macchine per lavare la
 biancheria di valutare con esattezza il carattere originario dei suoi prodotti a seconda del
@@ -11986,16 +12012,12 @@ valore esatto di ciascuno dei materiali non originari impiegati deve essere indi
 ciascuna unità delle merci specificate nella colonna «Designazione delle merci fornite».
 Per «valore aggiunto totale» s’intendono tutti i costi accumulati al di fuori di uno Stato
 AELS o della Tunisia, compreso il valore di tutti i materiali ivi aggiunti. L’esatto valore
-aggiunto totale acquisito al di fuori di uno Stato AELS o della Tunisia deve essere
-indicato per ciascuna unità delle merci specificate nella colonna «Designazione delle
-merci fornite».
+aggiunto totale acquisito al di fuori di uno Stato AELS o della Tunisia deve essere indicato per ciascuna unità delle merci specificate nella colonna «Designazione delle merci
+fornite».
 
-203
+Norme di origine preferenziali paneuromediterranee. Conv. regionale
 
 0.946.31
-
-Commercio con l’estero
-
 Allegato F
 
 Dichiarazione a lungo termine del fornitore relativa
@@ -12013,12 +12035,12 @@ Io sottoscritto, fornitore delle merci contemplate dal presente documento, che v
 1.
 
 per produrre queste merci sono stati impiegati in uno Stato AELS o in Tunisia i seguenti materiali non originari di uno Stato AELS o della Tunisia:
-
 Designazione delle
 merci fornite(2)
 
-Designazione dei materiali
-non originari utilizzati
+Designazione dei
+materiali non
+originari utilizzati
 
 Voce dei materiali non
 originari utilizzati(3)
@@ -12038,21 +12060,20 @@ queste merci sono originari di uno Stato AELS o della Tunisia;
 le merci seguenti hanno subito lavorazioni o trasformazioni al di fuori di uno
 Stato AELS o della Tunisia in conformità dell’appendice I, articolo 11, della
 Convenzione regionale sulle norme di origine preferenziali paneuromediterranee e hanno ivi acquisito il valore aggiunto totale seguente:
-
 Designazione delle merci fornite
 
-204
+Valore aggiunto totale acquisito al di fuori di uno Stato
+AELS o della Tunisia(5)
 
-Valore aggiunto totale acquisito al di fuori
-di uno Stato AELS o della Tunisia(5)
-
-Norme di origine preferenziali paneuromediterranee. Conv. regionale
+205
 
 0.946.31
 
+Commercio con l’estero
+
 La presente dichiarazione è valida per tutte le successive spedizioni di dette merci
-da ...................................................................................................................................
-a ................................................................................................................................. (6)
+da ....................................................................................................................................
+a .................................................................................................................................. (6)
 Mi impegno ad informare immediatamente ……(1) qualora la dichiarazione non sia
 più valida.
 .......................................................................................................................................
@@ -12074,14 +12095,15 @@ nome della persona che firma la dichiarazione)
 
 (6)
 
+206
+
 Nome e indirizzo del cliente.
-Se la fattura, la bolla di consegna o altro documento commerciale a cui la dichiarazione è
-allegata si riferisce a merci diverse o a merci nelle quali sono incorporati materiali non
+Se la fattura, la bolla di consegna o altro documento commerciale a cui la dichiarazione
+è allegata si riferisce a merci diverse o a merci nelle quali sono incorporati materiali non
 originari in misura differente, il fornitore deve chiaramente distinguerle.
 Esempio:
 Il documento si riferisce a vari modelli di motori elettrici della voce 8501 da utilizzare
-nella fabbricazione di macchine per lavare la biancheria della voce 8450. Il tipo e il
-valore dei materiali non originari impiegati nella fabbricazione di detti motori varia da un
+nella fabbricazione di macchine per lavare la biancheria della voce 8450. Il tipo e il valore dei materiali non originari impiegati nella fabbricazione di detti motori varia da un
 modello all’altro. Pertanto i modelli devono essere distinti nella colonna «Designazione
 delle merci fornite» e le indicazioni delle altre colonne devono essere fornite separatamente per ciascuno di essi onde consentire al produttore delle macchine per lavare la
 biancheria di valutare con esattezza il carattere originario dei suoi prodotti a seconda del
@@ -12091,8 +12113,7 @@ Esempi:
 La norma per gli indumenti dell’ex capitolo 62 stabilisce che possono essere usati filati
 non originari. Se un produttore di detti indumenti in Tunisia utilizza tessuti importati da
 uno Stato AELS ed ivi ottenuti a partire da filati non originari è sufficiente per il fornitore dello Stato AELS descrivere nella sua dichiarazione i materiali non originari utilizzati come «filati», senza che sia necessario indicare la voce e il valore di detti filati.
-Un produttore che abbia fabbricato fili di ferro della voce 7217 partendo da barre di
-acciaio non originarie deve apporre «barre di acciaio» nella colonna «Designazione dei
+Un produttore che abbia fabbricato fili di ferro della voce 7217 partendo da barre di acciaio non originarie deve apporre «barre di acciaio» nella colonna «Designazione dei
 materiali non originari utilizzati». Se i fili devono essere impiegati nella fabbricazione di
 una macchina per la quale la norma di origine limita ad una data percentuale
 l’utilizzazione di tutti i materiali non originari, occorre indicare nella colonna «Valore
@@ -12104,17 +12125,8 @@ valore esatto di ciascuno dei materiali non originari impiegati deve essere indi
 ciascuna unità delle merci specificate nella colonna «Designazione delle merci fornite».
 Per «valore aggiunto totale» s’intendono tutti i costi accumulati al di fuori di uno Stato
 AELS o della Tunisia, compreso il valore di tutti i materiali ivi aggiunti. L’esatto valore
-aggiunto totale acquisito al di fuori di uno Stato AELS o della Tunisia deve essere
-indicato per ciascuna unità delle merci specificate nella colonna «Designazione delle
-merci fornite».
+aggiunto totale acquisito al di fuori di uno Stato AELS o della Tunisia deve essere indicato per ciascuna unità delle merci specificate nella colonna «Designazione delle merci
+fornite».
 Indicare le date. Di regola, fatte salve le condizioni stabilite dalle autorità doganali del
 Paese in cui essa viene redatta, il periodo di validità della dichiarazione a lungo termine
 del fornitore non dovrebbe superare 12 mesi.
-
-205
-
-0.946.31
-
-206
-
-Commercio con l’estero
