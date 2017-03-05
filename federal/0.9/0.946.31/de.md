@@ -4,8 +4,8 @@ sr: "0.946.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/19"
 title: "Regionales Übereinkommen vom 15. Juni 2011 über Pan-Europa-Mittelmeer-Präferenzursprungsregeln (mit Anlagen)"
 lang: "de"
-version: "2014-06-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20140610/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-19-20140610-de-pdf-a.pdf"
+version: "2017-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/19/20170306/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-19-20170306-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,40 +19,37 @@ Abgeschlossen in Brüssel am 15. Juni 2011
 Schweizerische Annahmeurkunde hinterlegt am 28. November 2011
 In Kraft getreten für die Schweiz am 1. Januar 2012
 
-(Stand am 10. Juni 2014)
+(Stand am 6. März 2017)
 
-Die Europäische Union,
-Island,
-das Fürstentum Liechtenstein,
-das Königreich Norwegen,
-die Schweizerische Eidgenossenschaft,
+Die Europäische Union, Island, das Fürstentum Liechtenstein,
+das Königreich Norwegen, die Schweizerische Eidgenossenschaft,
 nachstehend «die EFTA-Staaten» genannt,
-die Demokratische Volksrepublik Algerien,
-die Arabische Republik Ägypten,
-der Staat Israel,
-das Haschemitische Königreich Jordanien,
-die Libanesische Republik,
-das Königreich Marokko,
-die Palästinensische Befreiungsorganisation (PLO) zugunsten der Palästinensischen
-Behörde für das Westjordanland und den Gaza-Streifen,
-die Arabische Republik Syrien,
-die Tunesische Republik,
-die Republik Türkei,
+die Demokratische Volksrepublik Algerien, die Arabische Republik Ägypten, der
+Staat Israel, das Haschemitische Königreich Jordanien, die Libanesische Republik,
+das Königreich Marokko, die Palästinensische Befreiungsorganisation (PLO)
+zugunsten der Palästinensischen Behörde für das Westjordanland und den
+Gaza-Streifen, die Arabische Republik Syrien, die Tunesische Republik, die
+Republik Türkei,
 nachstehend «die Teilnehmer des Barcelona-Prozesses» genannt,
-die Republik Albanien,
-Bosnien und Herzegowina,
-die Republik Kroatien,
-die ehemalige Jugoslawische Republik Mazedonien,
-Montenegro,
-die Republik Serbien
-sowie das Kosovo (im Sinne der Resolution 1244 (1999) des Sicherheitsrats der
-Vereinten Nationen),
+die Republik Albanien, Bosnien und Herzegowina, die Republik Kroatien,
+die ehemalige Jugoslawische Republik Mazedonien, Montenegro, die Republik
+Serbien sowie das Kosovo (im Sinne der Resolution 1244 (1999) des Sicherheitsrats
+der Vereinten Nationen),
 nachstehend «die Teilnehmer des Stabilisierungs- und Assoziierungsprozesses der
 Europäischen Union» genannt,
 das Königreich Dänemark für die Färöer Inseln,
 nachstehend «die Färöer-Inseln» genannt,
 nachstehend gemeinsam «Vertragsparteien» genannt,
 in der Erwägung,
+dass das Pan-Euro-Mittelmeer-System der Ursprungskumulierung, das auf einem
+Netzwerk von Freihandelsabkommen beruht und identische Ursprungsregeln für die
+diagonale Kumulierung vorsieht,
+dass der geographische Geltungsbereich der diagonalen Kumulierung künftig auf
+benachbarte Länder und Gebiete ausgedehnt werden kann,
+dass es aufgrund der Schwierigkeiten bei der Verwaltung des derzeitigen Netzwerks
+bilateraler Protokolle über Ursprungsregeln zwischen den Ländern bzw. Gebieten
+der Pan-Europa-Mittelmeer-Zone wünschenswert ist, die bestehenden bilateralen
+Systeme von Ursprungsregeln in einen multilateralen Rahmen umzuwandeln, unbeschadet der in den jeweiligen Abkommen oder in anderen damit zusammenhängenden, bilateralen Abkommen niedergelegten Grundsätze,
 AS 2012 117
 1
 Übersetzung des englischen Originaltextes.
@@ -63,15 +60,6 @@ AS 2012 117
 
 Aussenhandel
 
-dass das Pan-Euro-Mittelmeer-System der Ursprungskumulierung, das auf einem
-Netzwerk von Freihandelsabkommen beruht und identische Ursprungsregeln für die
-diagonale Kumulierung vorsieht,
-dass der geographische Geltungsbereich der diagonalen Kumulierung künftig auf
-benachbarte Länder und Gebiete ausgedehnt werden kann,
-dass es aufgrund der Schwierigkeiten bei der Verwaltung des derzeitigen Netzwerks
-bilateraler Protokolle über Ursprungsregeln zwischen den Ländern bzw. Gebieten
-der Pan-Europa-Mittelmeer-Zone wünschenswert ist, die bestehenden bilateralen
-Systeme von Ursprungsregeln in einen multilateralen Rahmen umzuwandeln, unbeschadet der in den jeweiligen Abkommen oder in anderen damit zusammenhängenden, bilateralen Abkommen niedergelegten Grundsätze,
 dass jede Änderung eines zwischen zwei Partnerländern der Pan-EuropaMittelmeer-Zone geltenden Protokolls über Ursprungsregeln identische Änderungen
 jedes einzelnen in dieser Zone geltenden Protokolls erfordert,
 dass die Ursprungsregeln geändert werden müssen, um den wirtschaftlichen Gegebenheiten besser zu entsprechen,
@@ -85,23 +73,18 @@ Anwendung identischer Ursprungsregeln zum Zweck der Ursprungskumulierung
 von Erzeugnissen zu erreichen, die zwischen allen Vertragsparteien gehandelt werden,
 sind wie folgt übereingekommen:
 
-Teil I
-Allgemeine Bestimmungen
+Teil I Allgemeine Bestimmungen
 Art. 1
 1. Dieses Übereinkommen legt Bestimmungen für den Ursprung von Erzeugnissen
 fest, die im Rahmen der jeweils zwischen den Vertragsparteien geschlossenen Abkommen gehandelt werden.
-
-2
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-0.946.31
-
 2. Die dabei relevanten Begriffe «Erzeugnisse mit Ursprung in» oder «Ursprungserzeugnisse» und die damit zusammenhängenden Methoden der Zusammenarbeit
 der Verwaltungen sind in den Anlagen dieses Übereinkommens niedergelegt.
 Anlage I enthält die allgemeinen Regeln für die Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder «Ursprungserzeugnisse» und die Methoden der Zusammenarbeit der Verwaltungen.
 Anlage II enthält besondere Bestimmungen, die zwischen einzelnen Vertragsparteien anwendbar sind und Ausnahmen zu den in Anlage I festgelegten Bestimmungen enthalten.
 3. Vertragsparteien dieses Übereinkommens sind:
+
+2
+
 –
 
 die Europäische Union;
@@ -113,6 +96,10 @@ die in der Präambel genannten EFTA-Staaten;
 –
 
 das Königreich Dänemark für die Färöer-Inseln;
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
+0.946.31
 
 –
 
@@ -141,19 +128,11 @@ Im Sinne dieses Übereinkommens bezeichnet der Ausdruck:
 «jeweiliges Abkommen» ein Freihandelsabkommen zwischen zwei oder
 mehreren Vertragsparteien, das auf dieses Übereinkommen verweist.
 
-Teil II
-Der Gemischte Ausschuss
+Teil II Der Gemischte Ausschuss
 Art. 3
 1. Es wird ein Gemischter Ausschuss eingesetzt, in dem jede Vertragspartei vertreten ist.
 2. Der Gemischte Ausschuss handelt unbeschadet des Artikels 5 Absatz 4 einvernehmlich.
 3. Der Gemischte Ausschuss tritt bei Bedarf, mindestens aber einmal jährlich zusammen. Jede Vertragspartei kann die Einberufung einer Tagung beantragen.
-
-3
-
-0.946.31
-
-Aussenhandel
-
 4. Der Gemischte Ausschuss gibt sich eine Geschäftsordnung, die unter anderem
 die Einberufung von Tagungen sowie die Ernennung des Vorsitzenden und die
 Dauer seiner Amtszeit regelt.
@@ -167,6 +146,13 @@ Anwendung dieses Übereinkommens. Der Gemischte Ausschuss legt Empfehlungen
 vor und trifft in den in Absatz 3 vorgesehenen Fällen Beschlüsse.
 2. Insbesondere legt der Gemischte Ausschuss den Vertragsparteien Empfehlungen
 vor für:
+
+3
+
+0.946.31
+
+Aussenhandel
+
 a)
 
 Erläuterungen und Leitlinien für die einheitliche Anwendung dieses Übereinkommens;
@@ -193,18 +179,11 @@ Diese Beschlüsse werden von den Vertragsparteien nach ihren eigenen Rechtsvorsc
 unter dem Vorbehalt der Erfüllung wesentlicher rechtlicher Bedingungen angenommen, so tritt der Beschluss, sofern darin kein Datum genannt ist, am ersten Tag des
 zweiten Monats nach Notifizierung der Aufhebung des Vorbehalts in Kraft.
 
-Teil III
-Beitritt von Drittländern
+Teil III Beitritt von Drittländern
 Art. 5
 1. Drittländer können Vertragspartei dieses Übereinkommens werden, sofern zwischen dem Bewerberland oder -gebiet und mindestens einer Vertragspartei ein
 Freihandelsabkommen mit Präferenzursprungsregeln geschlossen wurde.
 2. Ein Drittland oder Drittgebiet legt dem Verwahrer einen schriftlichen Beitrittsantrag vor.
-4
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-0.946.31
-
 3. Der Verwahrer legt dem Gemischten Ausschuss den Antrag zur Beurteilung vor.
 4. Der Beschluss des Gemischten Ausschusses, ein Drittland zum Beitritt zu diesem
 Übereinkommen einzuladen, wird dem Verwahrer übermittelt, der sie innerhalb von
@@ -216,6 +195,13 @@ Amtssprache(n) des beitretenden Drittlands beizufügen.
 6. Der Beitritt wird am ersten Tag des zweiten Monats nach Hinterlegung der Beitrittsurkunde wirksam.
 7. Der Verwahrer notifiziert den Vertragsparteien das Datum der Hinterlegung der
 Beitrittsurkunde sowie das Datum, an dem der Beitritt wirksam wird.
+
+4
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
+0.946.31
+
 8. Empfehlungen und Beschlüsse des Gemischten Ausschusses gemäss Artikel 4
 Absatz 2 und 3, die zwischen dem Zeitpunkt der Vorlage des in Absatz 2 dieses
 Artikels genannten Antrags und dem Datum, an dem der Beitritt wirksam wird,
@@ -227,21 +213,13 @@ sechs Monaten nach der Mitteilung vorzulegen ist, beigefügt. Wird die Bescheini
 Gemischten Ausschuss, in den Unterausschüssen und in den Arbeitsgruppen als
 Beobachter vertreten sein.
 
-Teil IV
-Verschiedenes und Schlussbestimmungen
+Teil IV Verschiedenes und Schlussbestimmungen
 Art. 6
 Jede Vertragspartei ergreift geeignete Massnahmen, um sicherzustellen, dass dieses
 Übereinkommen effektiv angewendet wird, wobei berücksichtigt wird, dass es
 notwendig ist, bei Problemen infolge seiner Anwendung eine für beide Seiten zufriedenstellende Lösung zu erzielen.
 Art. 7
 Die Vertragsparteien unterrichten einander über den Verwahrer über die Massnahmen, die sie zur Durchführung dieses Übereinkommens ergreifen.
-
-5
-
-0.946.31
-
-Aussenhandel
-
 Art. 8
 Die diesem Übereinkommen beigefügten Anlagen sind Bestandteil dieses Übereinkommens.
 Art. 9
@@ -253,6 +231,13 @@ Art. 10
 Zeitpunkt ihre Annahmeurkunde beim Verwahrer hinterlegt haben, am 1. Januar
 2011 in Kraft, sofern mindestens zwei Vertragsparteien ihre Annahmeurkunden bis
 zum 31. Dezember 2010 beim Verwahrer hinterlegt haben.
+
+5
+
+0.946.31
+
+Aussenhandel
+
 2. Tritt dieses Übereinkommen nicht am 1. Januar 2011 in Kraft, so tritt es am
 ersten Tag des zweiten Monats nach Hinterlegung der letzten Annahmeurkunde
 durch mindestens zwei Vertragsparteien in Kraft.
@@ -274,37 +259,46 @@ dieses Übereinkommens.
 
 Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
-Geltungsbereich am 10. Juni 20142
+Geltungsbereich am 6. März 20172
 Vertragsstaaten
-
-Ratifikation
-
-Inkrafttreten
 
 Ägypten
 Albanien
+Algerien
+Bosnien und Herzegowina
 Dänemark-Färöer
 Europäische Union
 Island
+Israel
 Jordanien
 Kroatien
 Liechtenstein
 Mazedonien
+Moldau
 Montenegro
 Norwegen
 Schweiz
 Serbien
+Tunesien
 Türkei*
+
+Ratifikation
+Beitritt (B)
 
 23. April
 2014
 5. März
 2012
+27. Januar
+2017
+26. September 2014
 9. September 2013
 26. März
 2012
 12. März
 2012
+28. August
+2014
 16. August
 2013
 20. Januar
@@ -312,23 +306,33 @@ Türkei*
 28. November 2011
 14. Juni
 2012
+31. Juli
+2015 B
 2. Juli
 2012
 9. November 2011
 28. November 2011
 1. Juli
 2013
+21. November 2014
 4. Dezember 2013
+
+Inkrafttreten
 
 1. Juni
 2014
 1. Mai
 2012
+1. März
+2017
+1. November 2014
 1. November 2013
 1. Mai
 2012
 1. Mai
 2012
+1. Oktober
+2014
 1. Oktober
 2013
 1. März
@@ -337,27 +341,26 @@ Türkei*
 2012
 1. August
 2012
+1. September 2015
 1. September 2012
 1. Januar
 2012
 1. Januar
 2012
 1. September 2013
+1. Januar
+2015
 1. Februar
 2014
 
-*
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
-und französischen Texte können auf der Internetseite des Rates der Europäischen Union:
-www.consilium.europa.eu/policies/agreements eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen und
+französischen Texte können auf der Internetseite des Rates der Europäischen Union:
+www.consilium.europa.eu/policies/agreements eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 2
 
-AS 2012 117 3927, 2014 401 und 2165. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2012 117 3927, 2014 401 2165 und 2017 741. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 7
 
@@ -370,15 +373,16 @@ Anlage I
 Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
 «Ursprungserzeugnisse» und Methoden der Zusammenarbeit
 der Verwaltungen
-
 Inhaltsverzeichnis
 Titel I
-Art. 1
 
 Allgemeine Bestimmungen
+
+Art. 1
+
 Begriffsbestimmungen
 
-Titel II
+Titel II Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder «Ursprungserzeugnisse»
 Art. 2
 Art. 3
 Art. 4
@@ -389,8 +393,6 @@ Art. 8
 Art. 9
 Art. 10
 
-Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
-«Ursprungserzeugnisse»
 Allgemeine Vorschriften
 Ursprungskumulierung
 Vollständig gewonnene oder hergestellte Erzeugnisse
@@ -401,51 +403,30 @@ Zubehör, Ersatzteile und Werkzeuge
 Warenzusammenstellungen
 Neutrale Elemente
 
-Titel III
-Art. 11
-Art. 12
-Art. 13
-
-Territoriale Auflagen
-Territorialitätsprinzip
-Unmittelbare Beförderung
-Ausstellungen
-
-Titel IV
-Art. 14
-
-Zollrückvergütung und Zollbefreiung
-Verbot der Zollrückvergütung und der Zollbefreiung
-
-Titel V
-Art. 15
-Art. 16
-
-Nachweis der Ursprungseigenschaft
-Allgemeine Vorschriften
-Verfahren für die Ausstellung der Warenverkehrsbescheinigung
-EUR.1 oder EUR-MED
-Nachträglich ausgestellte Warenverkehrsbescheinigung EUR.1 oder
+Titel III Territoriale Auflagen
+Art. 11 Territorialitätsprinzip
+Art. 12 Unmittelbare Beförderung
+Art. 13 Ausstellungen
+Titel IV Zollrückvergütung und Zollbefreiung
+Art. 14 Verbot der Zollrückvergütung und der Zollbefreiung
+Titel V Nachweis der Ursprungseigenschaft
+Art. 15 Allgemeine Vorschriften
+Art. 16 Verfahren für die Ausstellung der Warenverkehrsbescheinigung EUR.1
+oder EUR-MED
+Art. 17 Nachträglich ausgestellte Warenverkehrsbescheinigung EUR.1 oder
 EUR-MED
-Ausstellung eines Duplikats der Warenverkehrsbescheinigung
-EUR.1 oder EUR-MED
-Ausstellung der Warenverkehrsbescheinigung EUR.1 oder
-EUR-MED auf der Grundlage eines vorher ausgestellten oder ausgefertigten Ursprungsnachweises
-Buchmässige Trennung
-Voraussetzungen für die Ausfertigung der Ursprungserklärung oder
-der Ursprungserklärung EUR-MED
-
-Art. 17
-Art. 18
-Art. 19
-Art. 20
-Art. 21
-
+Art. 18 Ausstellung eines Duplikats der Warenverkehrsbescheinigung EUR.1 oder
+EUR-MED
+Art. 19 Ausstellung der Warenverkehrsbescheinigung EUR.1 oder EUR-MED auf
+der Grundlage eines vorher ausgestellten oder ausgefertigten Ursprungsnachweises
+Art. 20 Buchmässige Trennung
+Art. 21 Voraussetzungen für die Ausfertigung der Ursprungserklärung oder der
+Ursprungserklärung EUR-MED
+Art. 22 Ermächtigter Ausführer
 8
 
 Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
-Art. 22
 Art. 23
 Art. 24
 Art. 25
@@ -455,7 +436,8 @@ Art. 28
 Art. 29
 Art. 30
 
-Ermächtigter Ausführer
+0.946.31
+
 Geltungsdauer der Ursprungsnachweise
 Vorlage der Ursprungsnachweise
 Einfuhr in Teilsendungen
@@ -465,58 +447,50 @@ Aufbewahrung der Ursprungsnachweise und Belege
 Abweichungen und Formfehler
 In Euro ausgedrückte Beträge
 
-Titel VI
+Titel VI Methoden der Zusammenarbeit der Verwaltungen
 Art. 31
 Art. 32
 Art. 33
 Art. 34
 Art. 35
 
-Methoden der Zusammenarbeit der Verwaltungen
 Zusammenarbeit der Verwaltungen
 Prüfung der Ursprungsnachweise
 Streitbeilegung
 Sanktionen
 Freizonen
 
-0.946.31
-
 Liste der Anhänge
 Anhang I:
-Einleitende Bemerkungen zur Liste in Anhang II
 Anhang II:
-Liste der Be- oder Verarbeitungen, die an Vormaterialien ohne
-Ursprungseigenschaft vorgenommen werden müssen, um der Ware
-die Ursprungseigenschaft zu verleihen
-Anhang IIIa: Muster der Warenverkehrsbescheinigung EUR.1 und des Antrags
-auf Ausstellung einer Warenverkehrsbescheinigung EUR.1
-Anhang IIIb: Muster der Warenverkehrsbescheinigung EUR-MED und des Antrags auf Ausstellung einer Warenverkehrsbescheinigung EUR-MED
-Anhang IVa: Wortlaut der Ursprungserklärung
-Anhang IVb: Wortlaut der Ursprungserklärung EUR-MED
+Anhang IIIa:
+Anhang IIIb:
+Anhang IVa:
+Anhang IVb:
 Anhang V:
-Verzeichnis der Vertragsparteien, die keine Bestimmungen über die
-teilweise Rückvergütung nach Artikel 14 Absatz 7 dieser Anlage
-anwenden
 
-9
-
-0.946.31
-
-Aussenhandel
+Einleitende Bemerkungen zur Liste in Anhang II
+Liste der Be- oder Verarbeitungen, die an Vormaterialien ohne
+Ursprungseigenschaft vorgenommen werden müssen, um der
+Ware die Ursprungseigenschaft zu verleihen
+Muster der Warenverkehrsbescheinigung EUR.1 und des Antrags auf Ausstellung einer Warenverkehrsbescheinigung EUR.1
+Muster der Warenverkehrsbescheinigung EUR-MED und des
+Antrags auf Ausstellung einer Warenverkehrsbescheinigung
+EUR-MED
+Wortlaut der Ursprungserklärung
+Wortlaut der Ursprungserklärung EUR-MED
+Verzeichnis der Vertragsparteien, die keine Bestimmungen über
+die teilweise Rückvergütung nach Artikel 14 Absatz 7 dieser Anlage anwenden
 
 Titel I
+
 Allgemeine Bestimmungen
+
 Art. 1
 
 Begriffsbestimmungen
 
 Für die Zwecke dieses Übereinkommens bezeichnet der Ausdruck:
-
-3
-4
-
-10
-
 a)
 
 «Herstellen» jede Be- oder Verarbeitung einschliesslich Zusammenbau oder
@@ -534,6 +508,12 @@ c)
 d)
 
 «Waren» sowohl Vormaterialien als auch Erzeugnisse;
+
+9
+
+0.946.31
+
+Aussenhandel
 
 e)
 
@@ -568,13 +548,6 @@ Nomenklatur des Harmonisierten Systems zur Bezeichnung und Codierung
 der Waren (in diesem Übereinkommen «Harmonisiertes System»4 oder
 «HS» genannt);
 
-SR 0.632.231.3
-SR 0.632.11
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-0.946.31
-
 k)
 
 «Einreihen» das Einreihen von Erzeugnissen oder Vormaterialien in eine bestimmte Position;
@@ -588,7 +561,19 @@ Empfänger versandt werden;
 m) «Gebiete» die Gebiete einschliesslich der Küstenmeere;
 n)
 
+3
+4
+
+10
+
 «Zollbehörden der Vertragspartei» der Europäischen Union alle Zollbehörden der Mitgliedstaaten der Europäischen Union.
+
+SR 0.632.231.3
+SR 0.632.11
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
+0.946.31
 
 Titel II
 Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder
@@ -622,20 +607,7 @@ werden.
 
 2. Absatz 1 Buchstabe c gilt nur, wenn zwischen der einführenden Vertragspartei
 und den EWR-Staaten Freihandelsabkommen anwendbar sind.
-
-5
-6
-
-BBl 1992 IV 553
-Aufgrund der Zollunion zwischen Liechtenstein und der Schweiz gelten Produkte mit
-Ursprung in Liechtenstein als Produkte mit Ursprung in der Schweiz.
-
-11
-
-0.946.31
 Art. 3
-
-Aussenhandel
 
 Ursprungskumulierung
 
@@ -645,7 +617,22 @@ Schweiz (einschliesslich Liechtensteins)7, Island, Norwegen, der Türkei oder in
 Europäischen Union gewonnen oder hergestellt worden sind, sofern die in der ausführenden Vertragspartei vorgenommene Be- oder Verarbeitung über die in Artikel 6 genannte Behandlung hinausgeht. Diese Vormaterialien brauchen nicht in
 ausreichendem Masse be- oder verarbeitet worden zu sein.
 2. Unbeschadet des Artikels 2 Absatz 1 gelten als Ursprungserzeugnisse der ausführenden Vertragspartei Erzeugnisse, die in eine andere Vertragspartei ausgeführt
-werden und dort unter Verwendung von Vormaterialien mit Ursprung auf den Färöer-Inseln, in einem der Teilnehmer des Barcelona-Prozesses ausgenommen die
+werden und dort unter Verwendung von Vormaterialien mit Ursprung auf den Färö5
+6
+7
+
+BBl 1992 IV 553
+Aufgrund der Zollunion zwischen Liechtenstein und der Schweiz gelten Produkte mit
+Ursprung in Liechtenstein als Produkte mit Ursprung in der Schweiz.
+Das Fürstentum Liechtenstein bildet mit der Schweiz eine Zollunion und ist Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum.
+
+11
+
+0.946.31
+
+Aussenhandel
+
+er-Inseln, in einem der Teilnehmer des Barcelona-Prozesses ausgenommen die
 Türkei und allen anderen als den in Absatz 1 dieses Artikels genannten Vertragsparteien gewonnen oder hergestellt worden sind, sofern die in der ausführenden Vertragspartei vorgenommene Be- oder Verarbeitung über die in Artikel 6 genannte
 Behandlung hinausgeht. Diese Vormaterialien brauchen nicht in ausreichendem
 Masse be- oder verarbeitet worden zu sein.
@@ -661,12 +648,6 @@ worden sind, behalten ihre Ursprungseigenschaft, wenn sie in eine der anderen
 Vertragsparteien ausgeführt werden.
 5. Die Kumulierung nach diesem Artikel ist nur unter der Voraussetzung zulässig,
 dass:
-
-7
-8
-
-12
-
 a)
 
 zwischen den am Erwerb der Ursprungseigenschaft beteiligten Vertragsparteien und der Bestimmungsvertragspartei ein Präferenzhandelsabkommen im
@@ -678,14 +659,7 @@ b)
 die Vormaterialien und Erzeugnisse die Ursprungseigenschaft aufgrund von
 Ursprungsregeln erworben haben, die mit den Regeln dieses Übereinkommens identisch sind, und
 
-Das Fürstentum Liechtenstein bildet mit der Schweiz eine Zollunion und ist Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum.
-SR 0.632.21
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
 c)
-
-0.946.31
 
 Bekanntmachungen über die Erfüllung der Voraussetzungen, die für die
 Anwendung der Kumulierung erforderlich sind, im Amtsblatt der Europäischen Union (Reihe C) und im Gebiet der Vertragsparteien, mit denen die
@@ -696,7 +670,18 @@ Die Kumulierung nach diesem Artikel ist ab dem Tag zulässig, der in der Bekannt
 Die Vertragsparteien teilen den anderen Vertragsparteien, mit denen die jeweiligen
 Abkommen geschlossen wurden, über die Europäische Kommission die Einzelheiten
 der Abkommen mit, die mit den in den Absätzen 1 und 2 genannten anderen Vertragsparteien angewendet werden, einschliesslich des Tages ihres Inkrafttretens.
+
+8
+
+12
+
+SR 0.632.21
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
 Art. 4
+
+0.946.31
 
 Vollständig gewonnene oder hergestellte Erzeugnisse
 
@@ -757,11 +742,6 @@ a)
 
 die in der ausführenden Vertragspartei ins Schiffsregister eingetragen oder
 dort angemeldet sind;
-13
-
-0.946.31
-
-Aussenhandel
 
 b)
 
@@ -779,8 +759,12 @@ Hälfte der ausführenden Vertragspartei oder öffentlich-rechtlichen Körpersch
 d)
 
 deren Kapitän und Offiziere Staatsangehörige der ausführenden Vertragspartei sind, und
+13
 
+0.946.31
 e)
+
+Aussenhandel
 
 deren Besatzung zu mindestens 75 Prozent aus Staatsangehörigen der ausführenden Vertragspartei besteht.
 
@@ -813,18 +797,15 @@ dieses Absatzes nicht überschritten werden.
 Dieser Absatz gilt nicht für Erzeugnisse der Kapitel 50–63 des Harmonisierten
 Systems.
 3. Die Absätze 1 und 2 gelten vorbehaltlich des Artikels 6.
-14
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
 Art. 6
-
-0.946.31
 
 Nicht ausreichende Be- oder Verarbeitungen
 
 1. Unbeschadet des Absatzes 2 gelten folgende Be- oder Verarbeitungen ohne
 Rücksicht darauf, ob die Voraussetzungen des Artikels 5 erfüllt sind, als nicht ausreichend, um die Ursprungseigenschaft zu verleihen:
+
+14
+
 a)
 
 Behandlungen, die dazu bestimmt sind, die Erzeugnisse während des Transports oder der Lagerung in einem guten Zustand zu erhalten;
@@ -836,6 +817,10 @@ Teilen oder Zusammenstellen von Packstücken;
 c)
 
 Waschen, Reinigen, Entfernen von Staub, Oxid, Öl, Farbe oder anderen Beschichtungen;
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
+0.946.31
 
 d)
 
@@ -896,13 +881,7 @@ Schlachten von Tieren.
 
 2. Bei der Beurteilung, ob die an einem Erzeugnis vorgenommenen Be- oder Verarbeitungen als nicht ausreichend im Sinne des Absatzes 1 gelten, sind alle in der
 ausführenden Vertragspartei an diesem Erzeugnis vorgenommenen Be- oder Verarbeitungen in Betracht zu ziehen.
-
-15
-
-0.946.31
 Art. 7
-
-Aussenhandel
 
 Massgebende Einheit
 
@@ -918,6 +897,12 @@ b)
 bei einer Sendung, die aus mehreren gleichen Erzeugnissen, die in dieselbe
 Position des Harmonisierten Systems eingereiht werden, besteht, jedes Erzeugnis bei der Anwendung der Bestimmungen dieses Übereinkommens für
 sich betrachtet werden muss.
+
+15
+
+0.946.31
+
+Aussenhandel
 
 2. Werden Verpackungen nach der Allgemeinen Vorschrift 5 des Harmonisierten
 Systems gemeinsam mit dem darin enthaltenen Erzeugnis eingereiht, so werden sie
@@ -945,9 +930,6 @@ Neutrale Elemente
 
 Bei der Feststellung, ob ein Erzeugnis ein Ursprungserzeugnis ist, braucht der Ursprung folgender gegebenenfalls bei seiner Herstellung verwendeter Erzeugnisse
 nicht berücksichtigt zu werden:
-
-16
-
 a)
 
 Energie und Brennstoffe;
@@ -964,12 +946,10 @@ d)
 
 Waren, die weder in die endgültige Zusammensetzung des Erzeugnisses eingehen noch darin eingehen sollen.
 
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-0.946.31
-
 Titel III
+
 Territoriale Voraussetzungen
+
 Art. 11
 
 Territorialitätsprinzip
@@ -980,6 +960,13 @@ erfüllt werden.
 2. Ursprungswaren, die aus einer Vertragspartei in ein anderes Land ausgeführt und
 anschliessend wieder eingeführt werden, gelten, ausser nach den in Artikel 3 vorgesehenen Bestimmungen, als Erzeugnisse ohne Ursprungseigenschaft, es sei denn,
 den Zollbehörden kann glaubhaft dargelegt werden, dass:
+
+16
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
+0.946.31
+
 a)
 
 die wieder eingeführten Waren dieselben wie die ausgeführten Waren sind;
@@ -1013,12 +1000,6 @@ Anhang II für die Bestimmung der Ursprungseigenschaft des Enderzeugnisses eine
 Regel Anwendung, die einen höchsten zulässigen Wert für alle verwendeten Vormaterialien ohne Ursprungseigenschaft vorsieht, so dürfen der Gesamtwert der im
 Gebiet der ausführenden Vertragspartei verwendeten Vormaterialien ohne Ursprungseigenschaft und der nach diesem Artikel ausserhalb dieser Vertragspartei
 insgesamt erzielte Wertzuwachs zusammengenommen den angegebenen Vomhundertsatz nicht überschreiten.
-17
-
-0.946.31
-
-Aussenhandel
-
 5. Für die Zwecke der Anwendung der Bestimmungen der Absätze 3 und 4 bedeutet
 der Begriff «insgesamt erzielter Wertzuwachs» alle ausserhalb der ausführenden
 Vertragspartei entstandenen Kosten einschliesslich des Wertes der dort verwendeten
@@ -1029,6 +1010,13 @@ allgemeinen Toleranz nach Artikel 5 Absatz 2 als in ausreichendem Masse be- oder
 verarbeitet angesehen werden können.
 7. Die Bestimmungen der Absätze 3 und 4 gelten nicht für Erzeugnisse der Kapitel
 50–63 des Harmonisierten Systems.
+
+17
+
+0.946.31
+
+Aussenhandel
+
 8. Die unter dies Bestimmungen dieses Artikels fallende Be- oder Verarbeitung
 ausserhalb der ausführenden Vertragspartei wird im Rahmen der passiven Veredelung oder eines ähnlichen Verfahrens vorgenommen.
 Art. 12
@@ -1047,9 +1035,6 @@ ausführenden oder einführenden Vertragsparteien befördert werden.
 2. Der Nachweis, dass die in Absatz 1 genannten Voraussetzungen erfüllt sind, wird
 dadurch erbracht, dass den Zollbehörden der einführenden Vertragspartei eines der
 folgenden Papiere vorgelegt wird:
-
-18
-
 a)
 
 ein durchgehendes Frachtpapier, mit dem die Beförderung von der ausführenden Vertragspartei durch das Durchfuhrland erfolgt ist; oder
@@ -1059,19 +1044,14 @@ b)
 eine von den Zollbehörden des Durchfuhrlandes ausgestellte Bescheinigung
 mit den folgenden Angaben:
 i) genaue Beschreibung der Erzeugnisse,
-ii) Datum des Ent- und Wiederverladens der Erzeugnisse oder gegebenenfalls der Ein- und Ausschiffung unter Angabe der benutzten Schiffe
-oder sonstigen Beförderungsmittel, und
+ii) Datum des Ent- und Wiederverladens der Erzeugnisse oder gegebenenfalls der Ein- und Ausschiffung unter Angabe der benutzten Schiffe oder sonstigen Beförderungsmittel, und
 iii) Bestätigung der Bedingungen unter denen die Erzeugnisse im Durchfuhrland verblieben sind, oder
 
 c)
 
 falls diese Papiere nicht vorgelegt werden können, alle sonstigen beweiskräftigen Unterlagen.
 
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
 Art. 13
-
-0.946.31
 
 Ausstellungen
 
@@ -1083,7 +1063,13 @@ jeweiligen Abkommens, sofern den Zollbehörden des Einfuhrlandes glaubhaft
 dargelegt wird, dass:
 a)
 
+18
+
 ein Ausführer diese Erzeugnisse aus einer Vertragspartei in das Ausstellungsland versandt und dort ausgestellt hat;
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
+0.946.31
 
 b)
 
@@ -1110,7 +1096,9 @@ zu privaten Zwecken für den Verkauf ausländischer Erzeugnisse in Läden oder
 Geschäftslokalen.
 
 Titel IV
+
 Zollrückvergütung und Zollbefreiung
+
 Art. 14
 
 Verbot der Zollrückvergütung und der Zollbefreiung
@@ -1121,12 +1109,6 @@ der ausführenden Vertragspartei nicht Gegenstand einer wie auch immer gearteten
 Zollrückvergütung oder Zollbefreiung.
 2. Das Verbot nach Absatz 1 betrifft in der ausführenden Vertragspartei geltende
 Regelungen, nach denen Zölle oder Abgaben gleicher Wirkung auf bei der Herstellung von Ursprungserzeugnissen verwendete Vormaterialien vollständig oder teilweise erstattet, erlassen oder nicht erhoben werden, sofern die Erstattung, der Erlass
-19
-
-0.946.31
-
-Aussenhandel
-
 oder die Nichterhebung ausdrücklich oder faktisch gewährt wird, wenn die aus den
 betreffenden Vormaterialien hergestellten Erzeugnisse ausgeführt werden, nicht
 dagegen, wenn diese Erzeugnisse zum freien Verkehr im Inland verbleiben.
@@ -1136,6 +1118,12 @@ Vormaterialien ohne Ursprungseigenschaft keine Zollrückvergütung erhalten hat
 und dass sämtliche auf solche Vormaterialien anwendbaren Zölle und Abgaben
 gleicher Wirkung tatsächlich entrichtet worden sind.
 4. Die Bestimmungen der Absätze 1, 2 und 3 dieses Artikels gelten auch für Verpackungen im Sinne des Artikels 7 Absatz 2, für Zubehör, Ersatzteile und Werkzeuge
+19
+
+0.946.31
+
+Aussenhandel
+
 im Sinne des Artikels 8 sowie für Warenzusammenstellungen im Sinne des Artikels 9, wenn es sich dabei um Erzeugnisse ohne Ursprungseigenschaft handelt.
 5. Die Absätze 1–4 gelten nur für Vormaterialien, die unter das jeweilige Abkommen fallen.
 6. a)
@@ -1169,14 +1157,11 @@ Zoll zu einem Satz von 8 Prozent oder einem gegebenenfalls in der ausführenden 
 Die Bestimmungen dieses Absatzes gelten nicht für die in Anhang V genannten
 Vertragsparteien.
 8. Absatz 7 gilt bis zum 31. Dezember 2012 und kann im gegenseitigen Einvernehmen überprüft werden.
-20
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-0.946.31
 
 Titel V
+
 Nachweis der Ursprungseigenschaft
+
 Art. 15
 
 Allgemeine Voraussetzungen
@@ -1186,7 +1171,13 @@ andere Vertragspartei die Bestimmungen der jeweiligen Abkommen nutzen, sofern
 einer der folgenden Ursprungsnachweise erbracht wird:
 a)
 
+20
+
 eine Warenverkehrsbescheinigung EUR.1 nach dem Muster in Anhang IIIa;
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
+0.946.31
 
 b)
 
@@ -1224,25 +1215,26 @@ Vertragspartei, in der die Warenverkehrsbescheinigung EUR.1 oder EUR-MED
 ausgestellt wird, jederzeit alle zweckdienlichen Unterlagen zum Nachweis der
 Ursprungseigenschaft der betreffenden Erzeugnisse sowie der Erfüllung der übrigen
 Voraussetzungen dieses Übereinkommens vorzulegen.
-21
-
-0.946.31
-
-Aussenhandel
-
 4. Unbeschadet des Absatzes 5 wird von den Zollbehörden der ausführenden Vertragspartei in den folgenden Fällen eine Warenverkehrsbescheinigung EUR.1 ausgestellt:
-
-22
-
 a)
 
 wenn die Erzeugnisse aus einer der in Artikel 3 Absatz 1 genannten Vertragsparteien in eine der in Artikel 3 Absatz 1 genannten anderen Vertragsparteien ausgeführt werden, und:
 i) wenn die betreffenden Erzeugnisse ohne Anwendung der Kumulierung
 mit Vormaterialien mit Ursprung in einer der in Artikel 3 Absatz 2 genannten Vertragsparteien als Ursprungserzeugnisse der ausführenden
+21
+
+0.946.31
+
+ii)
+
+22
+
+Aussenhandel
+
 oder der einführenden Vertragspartei oder einer der anderen in Artikel 3
 Absatz 1 genannten Vertragsparteien, mit denen die Kumulierung zulässig ist, angesehen werden können und die übrigen Voraussetzungen
 dieses Übereinkommens erfüllen, oder
-ii) wenn die betreffenden Erzeugnisse ohne Anwendung der Kumulierung
+wenn die betreffenden Erzeugnisse ohne Anwendung der Kumulierung
 mit Vormaterialien mit Ursprung in einer der in Artikel 3 genannten
 Vertragsparteien als Ursprungserzeugnisse einer der in Artikel 3 Absatz 2 genannten Vertragsparteien, mit denen die Kumulierung zulässig
 ist, angesehen werden können und die übrigen Voraussetzungen dieses
@@ -1272,22 +1264,18 @@ wenn die Erzeugnisse aus einer der in Artikel 3 Absatz 2 genannten Vertragsparte
 ausgeführt werden und:
 i) die betreffenden Erzeugnisse ohne Anwendung der Kumulierung mit
 Vormaterialien mit Ursprung in einer der anderen Vertragsparteien als
-Ursprungserzeugnisse der ausführenden oder der einführenden Ver-
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-ii)
-
-0.946.31
-
-tragspartei angesehen werden können und die übrigen Voraussetzungen
+Ursprungserzeugnisse der ausführenden oder der einführenden Vertragspartei angesehen werden können und die übrigen Voraussetzungen
 dieses Übereinkommens erfüllen, oder
-die betreffenden Erzeugnisse ohne Anwendung der Kumulierung mit
+ii) die betreffenden Erzeugnisse ohne Anwendung der Kumulierung mit
 Vormaterialien mit Ursprung in einer der in Artikel 3 genannten Vertragsparteien als Ursprungserzeugnisse einer der anderen in Artikel 3
 genannten Vertragsparteien, mit denen die Kumulierung zulässig ist,
 angesehen werden können und die übrigen Voraussetzungen dieses
 Übereinkommens erfüllen, sofern im Ursprungsland eine Warenverkehrsbescheinigung EUR-MED oder eine Ursprungserklärung
 EUR-MED ausgestellt worden ist.
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
+0.946.31
 
 5. In den folgenden Fällen wird eine Warenverkehrsbescheinigung EUR-MED von
 den Zollbehörden der ausführenden Vertragspartei ausgestellt, wenn die betreffenden Erzeugnisse als Ursprungserzeugnisse der ausführenden oder der einführenden
@@ -1319,14 +1307,8 @@ ii) die Erzeugnisse in der einführenden Vertragspartei als Vormaterialien
 im Rahmen der Kumulierung bei der Herstellung von Erzeugnissen für
 die Ausfuhr aus der einführenden Vertragspartei in eine der anderen in
 Artikel 3 genannten Vertragsparteien verwendet werden können, oder
-
-23
-
-0.946.31
-
-Aussenhandel
-
 iii) die Erzeugnisse aus der einführenden Vertragspartei in eine der in Artikel 3 genannten Vertragsparteien wieder ausgeführt werden können;
+
 c)
 
 wenn die Erzeugnisse aus einer der in Artikel 3 Absatz 2 genannten Vertragsparteien in eine der in Artikel 3 Absatz 2 genannten Vertragsparteien
@@ -1334,12 +1316,20 @@ ausgeführt werden und:
 i) die Kumulierung mit Vormaterialien mit Ursprung in einer oder mehreren der anderen in Artikel 3 genannten Vertragsparteien angewandt
 wurde, sofern im Ursprungsland eine Warenverkehrsbescheinigung
 EUR-MED oder eine Ursprungserklärung EUR-MED ausgestellt worden ist, oder
-ii) die Erzeugnisse in der einführenden Vertragspartei als Vormaterialien
+
+23
+
+0.946.31
+
+Aussenhandel
+
+ii)
+
+die Erzeugnisse in der einführenden Vertragspartei als Vormaterialien
 im Rahmen der Kumulierung bei der Herstellung von Erzeugnissen für
 die Ausfuhr aus der einführenden Vertragspartei in eine der anderen in
 Artikel 3 genannten Vertragsparteien verwendet werden können oder
 iii) die Erzeugnisse aus der einführenden Vertragspartei in eine der in Artikel 3 genannten Vertragsparteien wieder ausgeführt werden können.
-
 6. In Feld 7 der Warenverkehrsbescheinigung EUR-MED ist einer der folgenden
 Vermerke in englischer Sprache einzutragen:
 a)
@@ -1365,21 +1355,17 @@ ausgefüllt ist, dass jede Möglichkeit eines missbräuchlichen Zusatzes ausgesc
 Ausstellungsdatum anzugeben.
 9. Die Warenverkehrsbescheinigung EUR.1 oder EUR-MED wird von den Zollbehörden ausgestellt und zur Verfügung des Ausführers gehalten, sobald die Ausfuhr
 tatsächlich erfolgt oder gewährleistet ist.
-
-24
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
 Art. 17
 
-0.946.31
-
-Nachträglich ausgestellte Warenverkehrsbescheinigung EUR.1
-oder EUR-MED
+Nachträglich ausgestellte Warenverkehrsbescheinigung EUR.1 oder
+EUR-MED
 
 1. Ungeachtet des Artikels 16 Absatz 9 kann die Warenverkehrsbescheinigung
 EUR.1 oder EUR-MED ausnahmsweise nach der Ausfuhr der Erzeugnisse, auf die
 sie sich bezieht, ausgestellt werden, wenn:
+
+24
+
 a)
 
 sie aufgrund eines Irrtums, eines unverschuldeten Versehens oder besonderer Umstände zum Zeitpunkt der Ausfuhr nicht ausgestellt worden ist; oder
@@ -1388,6 +1374,10 @@ b)
 
 den Zollbehörden glaubhaft dargelegt wird, dass eine Warenverkehrsbescheinigung EUR.1 oder EUR-MED ausgestellt, aber bei der Einfuhr aus
 formalen Gründen nicht angenommen worden ist.
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
+0.946.31
 
 2. Ungeachtet des Artikels 16 Absatz 9 kann die Warenverkehrsbescheinigung
 EUR-MED nach der Ausfuhr der Erzeugnisse, auf die sie sich bezieht und für die
@@ -1423,13 +1413,6 @@ EUR.1 oder EUR-MED kann der Ausführer bei den Zollbehörden, die die Bescheinig
 befindlichen Ausfuhrpapiere ausgefertigt wird.
 2. Dieses Duplikat wird mit folgendem Vermerk in englischer Sprache versehen:
 «DUPLICATE».
-
-25
-
-0.946.31
-
-Aussenhandel
-
 3. Der in Absatz 2 genannte Vermerk ist in Feld 7 des Duplikats der Warenverkehrsbescheinigung EUR.1 oder EUR-MED einzutragen.
 4. Das Duplikat trägt das Datum des Originals der Warenverkehrsbescheinigung
 EUR.1 oder EUR-MED und gilt mit Wirkung von jenem Tag.
@@ -1441,6 +1424,12 @@ ausgefertigten Ursprungsnachweises
 
 Werden Ursprungserzeugnisse in einer Vertragspartei der Überwachung einer Zollstelle unterstellt, so kann der ursprüngliche Ursprungsnachweis für die Zwecke des
 Versands sämtlicher oder eines Teils dieser Erzeugnisse zu anderen Zollstellen in
+25
+
+0.946.31
+
+Aussenhandel
+
 derselben Vertragspartei durch eine oder mehrere Warenverkehrsbescheinigungen
 EUR.1 oder EUR-MED ersetzt werden. Diese Warenverkehrsbescheinigungen
 EUR.1 oder EUR-MED werden von der Zollstelle ausgestellt, unter deren Überwachung sich die Erzeugnisse befinden.
@@ -1463,14 +1452,7 @@ gelten, in dem das Erzeugnis hergestellt wird.
 bzw. beantragen. Auf Verlangen der Zollbehörden hat der Begünstigte eine Erklärung über die Verwaltung dieser Mengen vorzulegen.
 6. Die Zollbehörden überwachen die Verwendung der Bewilligung und können
 diese jederzeit widerrufen, wenn der Begünstigte von der Bewilligung in unzulässiger Weise Gebrauch macht oder die übrigen Voraussetzungen dieses Übereinkommens nicht erfüllt.
-
-26
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
 Art. 21
-
-0.946.31
 
 Voraussetzungen für die Ausfertigung einer Ursprungserklärung
 oder einer Ursprungserklärung EUR-MED
@@ -1489,6 +1471,13 @@ die Ursprungserzeugnisse enthalten, deren Wert 6000 EUR je Sendung nicht
 
 2. Unbeschadet des Absatzes 3 kann eine Ursprungserklärung in den folgenden
 Fällen ausgefertigt werden:
+
+26
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
+0.946.31
+
 a)
 
 wenn die Erzeugnisse aus einer der in Artikel 3 Absatz 1 genannten Vertragsparteien in eine der anderen in Artikel 3 Absatz 1 genannten Vertragsparteien ausgeführt werden und:
@@ -1518,21 +1507,10 @@ ii) die betreffenden Erzeugnisse ohne Anwendung der Kumulierung mit
 Vormaterialien mit Ursprung in einer der in Artikel 3 genannten Vertragsparteien als Ursprungserzeugnisse einer der anderen in Artikel 3
 genannten Vertragsparteien, mit denen die Kumulierung zulässig ist,
 angesehen werden können und die übrigen Voraussetzungen dieses
-Übereinkommens erfüllen, sofern im Ursprungsland eine Warenver27
-
-0.946.31
-
-Aussenhandel
-
-kehrsbescheinigung EUR-MED
+Übereinkommens erfüllen, sofern im Ursprungsland eine Warenverkehrsbescheinigung EUR-MED oder eine Ursprungserklärung
 EUR-MED ausgestellt worden ist;
+
 c)
-
-oder
-
-eine
-
-Ursprungserklärung
 
 wenn die Erzeugnisse aus einer der in Artikel 3 Absatz 2 genannten Vertragsparteien in eine der in Artikel 3 Absatz 2 genannten Vertragsparteien
 ausgeführt werden und:
@@ -1540,7 +1518,16 @@ i) die betreffenden Erzeugnisse ohne Anwendung der Kumulierung mit
 Vormaterialien mit Ursprung in einer der anderen Vertragsparteien als
 Ursprungserzeugnisse der ausführenden oder der einführenden Vertragspartei angesehen werden können und die übrigen Voraussetzungen
 dieses Übereinkommens erfüllen, oder
-ii) die betreffenden Erzeugnisse ohne Anwendung der Kumulierung mit
+
+27
+
+0.946.31
+
+Aussenhandel
+
+ii)
+
+die betreffenden Erzeugnisse ohne Anwendung der Kumulierung mit
 Vormaterialien mit Ursprung in einer der in Artikel 3 genannten Vertragsparteien als Ursprungserzeugnisse einer der anderen in Artikel 3
 genannten Vertragsparteien, mit denen die Kumulierung zulässig ist,
 angesehen werden können und die übrigen Voraussetzungen dieses
@@ -1574,11 +1561,6 @@ oder aus einer der in Artikel 3 Absatz 2 genannten Vertragsparteien in eine
 der in Artikel 3 Absatz 1 genannten Vertragsparteien ausgeführt werden
 und:
 i) die Kumulierung mit Vormaterialien mit Ursprung in einer oder mehreren der anderen in Artikel 3 genannten Vertragsparteien angewendet
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-0.946.31
-
 wurde, sofern im Ursprungsland eine Warenverkehrsbescheinigung
 EUR-MED oder eine Ursprungserklärung EUR-MED ausgestellt worden ist, oder
 ii) die Erzeugnisse in der einführenden Vertragspartei als Vormaterialien
@@ -1586,7 +1568,12 @@ im Rahmen der Kumulierung bei der Herstellung von Erzeugnissen für
 die Ausfuhr aus der einführenden Vertragspartei in eine der anderen in
 Artikel 3 genannten Vertragsparteien verwendet werden können, oder
 iii) die Erzeugnisse aus der einführenden Vertragspartei in eine der in Artikel 3 genannten Vertragsparteien wieder ausgeführt werden können;
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
 c)
+
+0.946.31
 
 wenn die Erzeugnisse aus einer der in Artikel 3 Absatz 2 genannten Vertragsparteien in eine der in Artikel 3 Absatz 2 genannten Vertragsparteien
 ausgeführt werden und:
@@ -1605,26 +1592,19 @@ a)
 
 wenn die Ursprungseigenschaft durch Anwendung der Kumulierung mit
 Vormaterialien mit Ursprung in einer oder mehreren Vertragsparteien erworben wurde:
-«CUMULATION APPLIED WITH … (Name des Landes/der Länder)»;
 
 b)
 
 wenn die Ursprungseigenschaft ohne Anwendung der Kumulierung mit
 Vormaterialien mit Ursprung in einer oder mehreren Vertragsparteien erworben wurde:
-«NO CUMULATION APPLIED».
 
+«CUMULATION APPLIED WITH … (Name des Landes/der Länder)»;
+
+«NO CUMULATION APPLIED».
 5. Der Ausführer, der eine Ursprungserklärung oder eine Ursprungserklärung
 EUR-MED ausfertigt, hat auf Verlangen der Zollbehörden der ausführenden Vertragspartei jederzeit alle zweckdienlichen Unterlagen zum Nachweis der Ursprungseigenschaft der betreffenden Erzeugnisse sowie der Erfüllung der übrigen Voraussetzungen dieses Übereinkommens vorzulegen.
 6. Die Ursprungserklärung oder die Ursprungserklärung EUR-MED ist vom Ausführer maschinenschriftlich, durch Stempelung oder Aufdrucken der Erklärung auf
-der Rechnung, dem Lieferschein oder einem anderen Handelspapier mit dem Wortlaut und in einer der Sprachfassungen des Anhangs IVa bzw. IVb sowie nach Mass-
-
-29
-
-0.946.31
-
-Aussenhandel
-
-gabe der nationalen Rechtsvorschriften des Ausfuhrlandes auszufertigen. Wird die
+der Rechnung, dem Lieferschein oder einem anderen Handelspapier mit dem Wortlaut und in einer der Sprachfassungen des Anhangs IVa bzw. IVb sowie nach Massgabe der nationalen Rechtsvorschriften des Ausfuhrlandes auszufertigen. Wird die
 Erklärung handschriftlich erstellt, so muss dies mit Tinte in Druckschrift erfolgen.
 7. Die Ursprungserklärungen und die Ursprungserklärungen EUR-MED sind vom
 Ausführer eigenhändig zu unterzeichnen. Ein ermächtigter Ausführer im Sinne des
@@ -1634,6 +1614,12 @@ Verantwortung für jede Ursprungserklärung zu übernehmen, die ihn so identifiz
 als ob er sie handschriftlich unterzeichnet hätte.
 8. Die Ursprungserklärung oder die Ursprungserklärung EUR-MED kann vom
 Ausführer bei der Ausfuhr der betroffenen Erzeugnisse oder nach deren Ausfuhr
+29
+
+0.946.31
+
+Aussenhandel
+
 ausgefertigt werden, vorausgesetzt, dass sie im Einfuhrland spätestens zwei Jahre
 nach der Einfuhr der betroffenen Erzeugnisse vorgelegt wird.
 Art. 22
@@ -1665,13 +1651,6 @@ in der ausführenden Vertragspartei gültig und sind innerhalb dieser Frist den 
 2. Ursprungsnachweise, die den Zollbehörden des Einfuhrlandes nach Ablauf der in
 Absatz 1 genannten Vorlagefrist vorgelegt werden, können zur Gewährung der
 Präferenzbehandlung angenommen werden, wenn die Vorlagefrist aufgrund aussergewöhnlicher Umstände nicht eingehalten werden konnte.
-
-30
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-0.946.31
-
 3. In anderen Fällen verspäteter Vorlage können die Zollbehörden der einführenden
 Vertragspartei die Ursprungsnachweise annehmen, wenn ihnen die Erzeugnisse vor
 Ablauf der Vorlagefrist vorgelegt worden sind.
@@ -1684,7 +1663,13 @@ nach den dort geltenden Verfahrensvorschriften vorzulegen. Diese Behörden könn
 eine Übersetzung des Ursprungsnachweises verlangen; sie können ausserdem verlangen, dass die Einfuhrerklärung durch eine Erklärung des Einführers ergänzt wird,
 aus der hervorgeht, dass die Erzeugnisse die Voraussetzungen für die Anwendung
 des jeweiligen Abkommens erfüllen.
+30
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
 Art. 25
+
+0.946.31
 
 Einfuhr in Teilsendungen
 
@@ -1717,12 +1702,6 @@ Belege
 Die in Artikel 16 Absatz 3 und Artikel 21 Absatz 5 genannten Unterlagen zum
 Nachweis dafür, dass Erzeugnisse, für die eine Warenverkehrsbescheinigung EUR.1
 oder EUR-MED oder eine Ursprungserklärung oder eine Ursprungserklärung
-31
-
-0.946.31
-
-Aussenhandel
-
 EUR-MED vorliegt, tatsächlich als Ursprungserzeugnisse einer Vertragspartei
 angesehen werden können und die übrigen Voraussetzungen dieses Übereinkommens erfüllen, können unter anderem folgende Unterlagen sein:
 1)
@@ -1739,9 +1718,14 @@ Rechtsvorschriften verwendet werden;
 3)
 
 Belege über die in der jeweiligen Vertragspartei an den betreffenden Vormaterialien vorgenommenen Be- oder Verarbeitungen, sofern diese Belege in
+31
+
+0.946.31
+
+Aussenhandel
+
 der jeweiligen Vertragspartei ausgestellt oder ausgefertigt worden sind, wo
 sie nach Massgabe der nationalen Rechtsvorschriften verwendet werden;
-
 4)
 
 Warenverkehrsbescheinigungen EUR.1 oder EUR-MED oder Ursprungserklärungen oder Ursprungserklärungen EUR-MED zum Nachweis der Ursprungseigenschaft der verwendeten Vormaterialien, sofern diese Belege
@@ -1773,15 +1757,7 @@ Abweichungen und Formfehler
 
 1. Werden geringfügige Abweichungen zwischen den Angaben in dem Ursprungsnachweis und den Angaben in den Unterlagen, die der Zollstelle zur Erfüllung der
 Einfuhrförmlichkeiten für die Erzeugnisse vorgelegt werden festgestellt, ist der
-Ursprungsnachweis nicht allein dadurch null und nichtig, sofern einwandfrei nach-
-
-32
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-0.946.31
-
-gewiesen wird, dass sich das Papier tatsächlich auf die gestellten Erzeugnisse bezieht.
+Ursprungsnachweis nicht allein dadurch null und nichtig, sofern einwandfrei nachgewiesen wird, dass sich das Papier tatsächlich auf die gestellten Erzeugnisse bezieht.
 2. Eindeutige Formfehler wie Tippfehler in einem Ursprungsnachweis führen nicht
 zur Ablehnung dieses Nachweises, wenn diese Fehler keinen Zweifel an der Richtigkeit der Angaben in dem Papier entstehen lassen.
 Art. 30
@@ -1791,6 +1767,13 @@ In Euro ausgedrückte Beträge
 1. Für die Zwecke der Anwendung der Bestimmungen des Artikels 21 Absatz 1
 Buchstabe b und des Artikels 26 Absatz 3 werden in den Fällen, in denen die Erzeugnisse in einer anderen Währung als Euro in Rechnung gestellt werden, die
 Beträge in den Landeswährungen der Vertragsparteien, die den in Euro ausgedrückten Beträgen entsprechen, von den betreffenden Ländern jährlich festgelegt.
+
+32
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
+0.946.31
+
 2. Eine Sendung kann die Bestimmungen des Artikels 21 Absatz 1 Buchstabe b und
 des Artikels 26 Absatz 3 in Bezug auf die Währung nutzen, in der die Rechnung
 ausgestellt ist und in Höhe des von dem betreffenden Land festgelegte Betrags.
@@ -1813,19 +1796,15 @@ realen Werten zu erhalten. Zu diesem Zweck kann er beschliessen, die in Euro
 ausgedrückten Beträge zu ändern.
 
 Titel VI
+
 Methoden der Zusammenarbeit der Verwaltungen
+
 Art. 31
 
 Zusammenarbeit der Verwaltungen
 
 1. Die Zollbehörden der Vertragsparteien übermitteln einander über die Europäische
 Kommission die Musterabdrücke der Stempel, die ihre Zollstellen bei der Ausstellung der Warenverkehrsbescheinigungen EUR.1 und EUR-MED verwenden, und
-33
-
-0.946.31
-
-Aussenhandel
-
 teilen einander die Anschriften der Zollbehörden mit, die für die Prüfung dieser
 Bescheinigungen, der Ursprungserklärungen und der Ursprungserklärungen
 EUR-MED zuständig sind.
@@ -1838,6 +1817,12 @@ Prüfung der Ursprungsnachweise
 
 1. Eine nachträgliche Prüfung der Ursprungsnachweise erfolgt stichprobenweise
 oder immer dann, wenn die Zollbehörden der einführenden Vertragspartei begründete Zweifel an der Echtheit der Papiere, der Ursprungseigenschaft der betreffenden
+33
+
+0.946.31
+
+Aussenhandel
+
 Erzeugnisse oder der Erfüllung der übrigen Voraussetzungen dieses Übereinkommens haben.
 2. Für die Zwecke der Durchführung des Absatzes 1 senden die Zollbehörden der
 einführenden Vertragspartei die Warenverkehrsbescheinigung EUR.1 oder
@@ -1864,14 +1849,7 @@ keine ausreichenden Angaben, um über die Echtheit des betreffenden Papiers oder
 den tatsächlichen Ursprung der Erzeugnisse entscheiden zu können, so lehnen die
 ersuchenden Zollbehörden die Berechtigung zur Präferenzbehandlung ab, es sei
 denn, dass aussergewöhnliche Umstände vorliegen.
-
-34
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
 Art. 33
-
-0.946.31
 
 Streitbeilegung
 
@@ -1882,7 +1860,14 @@ eingerichteten bilateralen Stelle vorzulegen. Streitigkeiten, die nicht im Zusam
 Übereinkommens entstehen, sind dem Gemischten Ausschuss vorzulegen.
 Streitigkeiten zwischen dem Einführer und den Zollbehörden der einführenden
 Vertragspartei sind stets nach dem Recht des Einfuhrlandes beizulegen.
+
+34
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
 Art. 34
+
+0.946.31
 
 Sanktionen
 
@@ -1918,6 +1903,7 @@ Bemerkung 1
 In der Liste sind für alle Erzeugnisse die Bedingungen festgelegt, die zu erfüllen
 sind, damit diese Erzeugnisse als in ausreichendem Masse be- oder verarbeitet im
 Sinne des Artikels 5 dieser Anlage gelten.
+
 Bemerkung 2
 2.1
 
@@ -1951,18 +1937,18 @@ Regel in Spalte 3 und der Regel in Spalte 4 wählen. Ist in Spalte 4 keine Urspr
 Bemerkung 3
 3.1
 
+36
+
 Die Vorschriften des Artikels 5 dieser Anlage für Erzeugnisse, die die Ursprungseigenschaft erworben haben und zur Herstellung anderer Erzeugnisse
 verwendet werden, gelten ohne Rücksicht darauf, ob die Ursprungseigenschaft in dem Unternehmen erworben wurde, in dem diese Erzeugnisse verwendet werden, oder in einem anderen Unternehmen in einer der Vertragsparteien.
-Beispiel:
-Ein Motor der Position 8407, für den die Regel vorsieht, dass der Wert der
-verwendbaren Vormaterialien ohne Ursprungseigenschaft 40 Prozent des
-
-36
 
 Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 0.946.31
 
+Beispiel:
+Ein Motor der Position 8407, für den die Regel vorsieht, dass der Wert der
+verwendbaren Vormaterialien ohne Ursprungseigenschaft 40 Prozent des
 Ab-Werk-Preises nicht übersteigen darf, wird aus «vorgeschmiedetem, legiertem Stahl» der Position ex 7224 hergestellt.
 Wenn dieser vorgeschmiedete Stahl in der Europäischen Union aus einem
 Ingot ohne Ursprungseigenschaft geschmiedet wurde, hat er bereits die Ursprungseigenschaft durch die Regel der Position ex 7224 dieser Liste erworben. Bei der Berechnung der Wertanteile für den Motor kann der geschmiedete Stahl daher als Ursprungserzeugnis angerechnet werden, ohne
@@ -1997,19 +1983,15 @@ Die Regel für Gewebe der Positionen 5208 bis 5212 sieht vor, dass natürliche F
 neben anderen – ebenfalls verwendet werden können. Das bedeutet nicht,
 dass beide verwendet werden müssen; man kann sowohl die einen als auch
 die anderen oder beide verwenden.
-
-3.5
-
-Sieht eine Regel in der Liste vor, dass ein Erzeugnis aus einem bestimmten
-Vormaterial hergestellt werden muss, so schliesst diese Bedingung die Ver-
-
 37
 
 0.946.31
+3.5
 
 Aussenhandel
 
-wendung anderer Vormaterialien nicht aus, die ihrer Natur nach nicht unter
+Sieht eine Regel in der Liste vor, dass ein Erzeugnis aus einem bestimmten
+Vormaterial hergestellt werden muss, so schliesst diese Bedingung die Verwendung anderer Vormaterialien nicht aus, die ihrer Natur nach nicht unter
 diese Regel fallen können (bezüglich Textilien siehe auch Bemerkung 6.2).
 Beispiel:
 Die Regel für zubereitete Lebensmittel der Position 1904 schliesst die Verwendung von Getreide und seinen Folgeprodukten ausdrücklich aus, verhindert aber nicht die Verwendung von Salzen, Chemikalien und anderen Zusätzen, die nicht aus Getreide hergestellt werden.
@@ -2022,6 +2004,7 @@ nur die Verwendung von Garnen ohne Ursprungseigenschaft zulässig; obwohl Vliess
 darf man jedoch nicht von Vliesstoffen ausgehen. In solchen Fällen müsste
 das zulässige Vormaterial normalerweise eine Stufe vor dem Garn liegen,
 d.h. auf der Stufe der Fasern.
+
 3.6
 
 Sind in einer Regel in der Liste als Höchstwert für die zulässigen Vormaterialien ohne Ursprungseigenschaft zwei Vomhundertsätze vorgesehen, so dürfen diese nicht zusammengezählt werden. Der Gesamtwert aller Vormaterialien ohne Ursprungseigenschaft darf den höchsten der vorgesehenen
@@ -2046,16 +2029,16 @@ pflanzliche Spinnstoffe der Positionen 5301 bis 5305.
 Die Begriffe «Spinnmasse», «chemische Materialien» und «Materialien für
 die Papierherstellung» stehen in der Liste als Beispiel für alle nicht in die
 Kapitel 50 bis 63 einzureihenden Vormaterialien, die für die Herstellung
-künstlicher oder synthetischer Fasern oder Garne oder solcher aus Papier
-verwendet werden können.
 
 38
 
 Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
-4.4
-
 0.946.31
+
+künstlicher oder synthetischer Fasern oder Garne oder solcher aus Papier
+verwendet werden können.
+4.4
 
 Der in dieser Liste verwendete Begriff «synthetische oder künstliche Spinnfasern» bezieht sich auf synthetische oder künstliche Spinnfasern oder auf
 Abfälle der Positionen 5501 bis 5507.
@@ -2096,9 +2079,6 @@ Textile Grundmaterialien sind:
 – synthetische Spinnfasern aus Polytetrafluorethylen;
 – synthetische Spinnfasern aus Poly(phenylensulfid);
 – synthetische Spinnfasern aus Poly(vinylchlorid);
-– andere synthetische Spinnfasern;
-– künstliche Spinnfasern aus Viskose;
-– andere künstliche Spinnfasern;
 39
 
 0.946.31
@@ -2106,7 +2086,13 @@ Textile Grundmaterialien sind:
 Aussenhandel
 
 –
+–
+–
+–
 
+andere synthetische Spinnfasern;
+künstliche Spinnfasern aus Viskose;
+andere künstliche Spinnfasern;
 Polyurethangarne mit Zwischenstücken aus elastischen Polyethersegmenten, auch umsponnen;
 Polyurethangarne mit Zwischenstücken aus elastischen Polyestersegmenten, auch umsponnen;
 Erzeugnisse der Position 5605 (Metallgarne), bestehend aus einer Seele
@@ -2140,18 +2126,18 @@ Beispiel:
 Wenn das betreffende getuftete Spinnstofferzeugnis aus Baumwollgarn der
 Position 5205 und aus synthetischem Gewebe der Position 5407 hergestellt
 worden ist, sind die verwendeten Garne zwei verschiedene textile Grundmaterialien, und das getuftete Spinnstofferzeugnis ist folglich ein Mischerzeugnis.
-5.3
-
 40
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
+0.946.31
+
+5.3
 
 Diese Toleranz erhöht sich auf 20 Prozent für «Erzeugnisse aus Polyurethangarnen mit Zwischenstücken aus elastischen Polyethersegmenten,
 auch umsponnen».
 
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
 5.4
-
-0.946.31
 
 Diese Toleranz erhöht sich auf 30 Prozent für Erzeugnisse «bestehend aus
 einer Seele aus Aluminiumfolie oder aus Kunststofffolie, auch mit Aluminiumpulver überzogen, mit einer Dicke von nicht mehr als 5 mm, die durch
@@ -2193,22 +2179,29 @@ b) die Redestillation zur weitgehenden Zerlegung;
 c) das Kracken;
 d) das Reformieren;
 e) die Raffination mit Selektiv-Lösungsmitteln;
-f) ein Vorgang, der alle folgenden Behandlungen umfasst: Behandlung
-mit konzentrierter Schwefelsäure, Oleum oder Schwefelsäureanhydrid,
-anschliessende Neutralisation mit Alkalien sowie Bleichen und Reinigen mit von Natur aus aktiven Erden, Bleicherde oder Aktivkohle oder
-Bauxit;
-g) die Polymerisation;
-h) die Alkylierung;
+
 41
 
 0.946.31
-i)
 
 Aussenhandel
 
+f)
+
+ein Vorgang, der alle folgenden Behandlungen umfasst: Behandlung
+mit konzentrierter Schwefelsäure, Oleum oder Schwefelsäureanhydrid,
+anschliessende Neutralisation mit Alkalien sowie Bleichen und Reinigen mit von Natur aus aktiven Erden, Bleicherde oder Aktivkohle oder
+Bauxit;
+die Polymerisation;
+die Alkylierung;
 die Isomerisation.
 
+g)
+h)
+i)
 7.2
+
+42
 
 Als «begünstigte Verfahren» im Sinne der Positionen 2710, 2711 und 2712
 gelten:
@@ -2238,22 +2231,21 @@ D 86 bis 300 °C einschliesslich der Destillationsverluste weniger als
 30 RHT übergehen;
 n) nur für Schweröle, andere als Gasöl und Heizöl der Position ex 2710:
 die Bearbeitung durch elektrische Hochfrequenz-Entladung;
-o) nur für Erzeugnisse in Rohform der Position ex 2712 (andere als Vaselin, Ozokerit, Montanwachs, Torfwachs und Paraffin mit einem Gehalt
-an Öl von weniger als 0,75 GHT): das Entölen durch fraktionierte Kristallisation.
-
-7.3
-
-Im Sinne der Positionen ex 2707, 2713 bis 2715, ex 2901, ex 2902 und
-ex 3403 verleihen einfache Behandlungen wie Reinigen, Klären, Entsalzen,
-Abscheiden des Wassers, Filtern, Färben, Markieren, Erzielen eines bestimmten Schwefelgehaltes durch Mischen von Erzeugnissen mit unter-
-
-42
 
 Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
+o)
+
+7.3
+
 0.946.31
 
-schiedlichem Schwefelgehalt, alle Kombinationen dieser Behandlungen oder
+nur für Erzeugnisse in Rohform der Position ex 2712 (andere als Vaselin, Ozokerit, Montanwachs, Torfwachs und Paraffin mit einem Gehalt
+an Öl von weniger als 0,75 GHT): das Entölen durch fraktionierte Kristallisation.
+
+Im Sinne der Positionen ex 2707, 2713 bis 2715, ex 2901, ex 2902 und
+ex 3403 verleihen einfache Behandlungen wie Reinigen, Klären, Entsalzen,
+Abscheiden des Wassers, Filtern, Färben, Markieren, Erzielen eines bestimmten Schwefelgehaltes durch Mischen von Erzeugnissen mit unterschiedlichem Schwefelgehalt, alle Kombinationen dieser Behandlungen oder
 ähnliche Behandlungen, nicht die Ursprungseigenschaft.
 
 43
@@ -2269,8 +2261,6 @@ müssen, um den hergestellten Erzeugnissen die Ursprungseigenschaft zu verleihen
 HS-Position
 
 Beschreibung des Erzeugnisses
-
-Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
 
 (1)
 
@@ -2319,6 +2309,7 @@ sind
 
 44
 
+Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
 oder
 
 Herstellen, bei dem
@@ -2328,7 +2319,7 @@ vollständig gewonnen oder hergestellt sind und
 Ananas-, Limonen-, Limetten- und Pampelmusensäfte) der Position 2009 Ursprungswaren sind
 und
 – der Wert aller verwendeten Vormaterialien des
-Kapitels 17 30 % des Ab-Werk-Preises der herge-
+Kapitels 17 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet
 
 (4)
 
@@ -2348,9 +2339,6 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-oder
-
-stellten Ware nicht überschreitet
 ex Kapitel 5
 
 Andere Waren tierischen Ursprungs, anderweit
@@ -2360,36 +2348,25 @@ ex 0502
 
 Borsten von Hausschweinen oder Wildschweinen, zubereitet
 
+Herstellen, bei dem alle verwendeten Vormaterialien
+des Kapitels 5 vollständig gewonnen oder hergestellt
+sind
+Reinigen, Desinfizieren, Sortieren und Gleichrichten
+von Borsten
+
 Kapitel 6
 
 Lebende Pflanzen und Waren des Blumenhandels
-
-Herstellen, bei dem
-– alle verwendeten Vormaterialien des Kapitels 6
-vollständig gewonnen oder hergestellt sind und
-– der Wert aller verwendeten Vormaterialien
-50 v.H. des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
 
 Kapitel 7
 
 Geniessbare Gemüse, Pflanzen, bestimmte
 Wurzeln und Knollen
 
-Herstellen, bei dem alle verwendeten Vormaterialien
-des Kapitels 7 vollständig gewonnen oder hergestellt
-sind
-
 Kapitel 8
 
 Geniessbare Früchte und Nüsse; Schalen von
 Zitrusfrüchten oder von Melonen
-
-Herstellen, bei dem
-– alle verwendeten Früchte vollständig gewonnen
-oder hergestellt sind und
-– der Wert aller verwendeten Vormaterialien des
-Kapitels 17 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet
 
 ex Kapitel 9
 
@@ -2398,19 +2375,37 @@ Kaffee, Tee, Mate und Gewürze; ausgenommen:
 0901
 
 Kaffee, auch geröstet oder entkoffeiniert; Kaffeeschalen und Kaffeehäutchen; Kaffeemittel mit
+beliebigem Kaffeegehalt
+Tee, auch aromatisiert
+Herstellen aus Vormaterialien jeder Position
+Gewürzmischungen
+Herstellen aus Vormaterialien jeder Position
 
+0902
+ex 0910
+
+45
+
+oder
+
+Herstellen, bei dem
+– alle verwendeten Vormaterialien des Kapitels 6
+vollständig gewonnen oder hergestellt sind und
+– der Wert aller verwendeten Vormaterialien
+50 v.H. des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+Herstellen, bei dem alle verwendeten Vormaterialien
+des Kapitels 7 vollständig gewonnen oder hergestellt
+sind
+Herstellen, bei dem
+– alle verwendeten Früchte vollständig gewonnen
+oder hergestellt sind und
+– der Wert aller verwendeten Vormaterialien des
+Kapitels 17 30 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet
 Herstellen, bei dem alle verwendeten Vormaterialien
 des Kapitels 9 vollständig gewonnen oder hergestellt
 sind
 Herstellen aus Vormaterialien jeder Position
-
-45
-
-Herstellen, bei dem alle verwendeten Vormaterialien
-des Kapitels 5 vollständig gewonnen oder hergestellt
-sind
-Reinigen, Desinfizieren, Sortieren und Gleichrichten
-von Borsten
 
 (4)
 
@@ -2429,16 +2424,6 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 (2)
 
 (3)
-
-0902
-ex 0910
-
-beliebigem Kaffeegehalt
-Tee, auch aromatisiert
-Gewürzmischungen
-
-Herstellen aus Vormaterialien jeder Position
-Herstellen aus Vormaterialien jeder Position
 
 Kapitel 10
 
@@ -2468,15 +2453,15 @@ Kapitel 12
 
 Ölsamen und ölhaltige Früchte; verschiedene
 Samen und Früchte; Pflanzen zum Gewerbeoder Heilgebrauch; Stroh und Futter
-
-Herstellen, bei dem alle verwendeten Vormaterialien
-des Kapitels 12 vollständig gewonnen oder hergestellt sind
+Schellack; natürliche Gummen, Harze, Gummiharze und Oleoresine (z.B. Balsame)
 
 1301
 
-Schellack; natürliche Gummen, Harze, Gummiharze und Oleoresine (z.B. Balsame)
+oder
 
-Herstellen, bei dem der Wert aller verwendeten
+Herstellen, bei dem alle verwendeten Vormaterialien
+des Kapitels 12 vollständig gewonnen oder hergestellt sind
+Her§stellen, bei dem der Wert aller verwendeten
 Vormaterialien der Position 1301 50 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
 
 1302
@@ -2491,10 +2476,18 @@ Verdickungsstoffen
 – andere
 Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 50 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+
+Kapitel 14
+
+Flechtstoffe und andere Waren pflanzlichen
+Ursprungs, anderweit weder genannt noch
+inbegriffen
 
 46
 
-oder
+Herstellen, bei dem alle verwendeten Vormaterialien
+des Kapitels 14 vollständig gewonnen oder hergestellt sind
 
 (4)
 
@@ -2513,18 +2506,6 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 (2)
 
 (3)
-
-oder
-
-hergestellten Ware nicht überschreitet
-Kapitel 14
-
-Flechtstoffe und andere Waren pflanzlichen
-Ursprungs, anderweit weder genannt noch
-inbegriffen
-
-Herstellen, bei dem alle verwendeten Vormaterialien
-des Kapitels 14 vollständig gewonnen oder hergestellt sind
 
 ex Kapitel 15
 
@@ -2555,18 +2536,25 @@ Fett von Rindern, Schafen oder Ziegen, ausgenommen solches der Position 1503:
 
 Fette und Öle sowie deren Fraktionen, von
 Fischen oder Meeressäugetieren, auch raffiniert,
+jedoch nicht chemisch modifiziert:
+– feste Fraktionen
+
+oder
 
 Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Position 0203, 0206
 oder 0207 oder aus Knochen der Position 0506
-Herstellen aus Fleisch oder geniessbaren Schlachtnebenerzeugnissen von Schweinen der Position 0203
-oder 0206 oder aus Fleisch oder geniessbaren
-Schlachtnebenerzeugnissen von Hausgeflügel der
-Position 0207
+Herstellen aus Fleisch oder geniessbaren
+Schlachtnebenerzeugnissen von Schweinen der
+Position 0203 oder 0206 oder aus Fleisch oder
+geniessbaren Schlachtnebenerzeugnissen von Hausgeflügel der Position 0207
 Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Position 0201, 0202,
 0204 oder 0206 oder aus Knochen der Position 0506
 Herstellen, bei dem alle verwendeten Vormaterialien
 des Kapitels 2 vollständig gewonnen oder hergestellt
 sind
+
+Herstellen aus Vormaterialien jeder Position, einschliesslich aus anderen Vormaterialien der Position
+1504
 
 (4)
 
@@ -2586,11 +2574,13 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-oder
-
-jedoch nicht chemisch modifiziert:
-– feste Fraktionen
 – andere
+
+Herstellen, bei dem alle verwendeten Vormaterialien
+der Kapitel 2 und 3 vollständig gewonnen oder
+hergestellt sind
+Herstellen aus Wollfett der Position 1505
+
 ex 1505
 1506
 
@@ -2602,32 +2592,26 @@ Fraktionen, auch raffiniert, jedoch nicht chemisch modifiziert:
 
 1507 bis 1515
 
-Pflanzliche Öle und ihre Fraktionen:
-– Sojaöl, Erdnussöl, Palmöl, Kokosöl (Kopraöl), Palmkernöl und Babassuöl, Tungöl
-(Holzöl), Oiticicaöl, Myrtenwachs, Japanwachs, Fraktionen von Jojobaöl und Öle zu
-technischen oder industriellen Zwecken, ausgenommen zum Herstellen von Lebensmitteln
-– feste Fraktionen, ausgenommen von Jojobaöl
-– andere
-
 48
 
-Herstellen aus Vormaterialien jeder Position, einschliesslich aus anderen Vormaterialien der Position
-1504
-Herstellen, bei dem alle verwendeten Vormaterialien
-der Kapitel 2 und 3 vollständig gewonnen oder
-hergestellt sind
-Herstellen aus Wollfett der Position 1505
+oder
 
 Herstellen aus Vormaterialien jeder Position, einschliesslich aus anderen Vormaterialien der Position
 1506
 Herstellen, bei dem alle verwendeten Vormaterialien
 des Kapitels 2 vollständig gewonnen oder hergestellt
 sind
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware
 
-Herstellen aus anderen Vormaterialien der Positionen
+Pflanzliche Öle und ihre Fraktionen:
+– Sojaöl, Erdnussöl, Palmöl, Kokosöl
+Herstellen aus Vormaterialien jeder Position, ausge(Kopraöl), Palmkernöl und Babassuöl, Tunnommen aus Vormaterialien derselben Position wie
+göl (Holzöl), Oiticicaöl, Myrtenwachs, Jadie hergestellte Ware
+panwachs, Fraktionen von Jojobaöl und Öle
+zu technischen oder industriellen Zwecken,
+ausgenommen zum Herstellen von Lebensmitteln
+– feste Fraktionen, ausgenommen von Jojobaöl Herstellen aus anderen Vormaterialien der Positionen
 1507 bis 1515
+– andere
 Herstellen, bei dem alle verwendeten pflanzlichen
 Vormaterialien vollständig gewonnen oder hergestellt
 sind
@@ -2659,6 +2643,13 @@ auch raffiniert, jedoch nicht weiterverarbeitet
 
 1517
 
+Kapitel 16
+
+ex Kapitel 17
+ex 1701
+
+49
+
 oder
 
 Herstellen, bei dem
@@ -2669,42 +2660,29 @@ vollständig gewonnen oder hergestellt sind. Jedoch dürfen Vormaterialien der P
 1508, 1511 und 1513 verwendet werden.
 Margarine; geniessbare Mischungen und ZubeHerstellen, bei dem
 reitungen von tierischen oder pflanzlichen Fetten – alle verwendeten Vormaterialien der Kapitel 2
-und 4 vollständig gewonnen oder hergestellt sein
 und Ölen sowie von Fraktionen verschiedener
+und 4 vollständig gewonnen oder hergestellt sein
 Fette und Öle dieses Kapitels, ausgenommen
 müssen und
-– alle verwendeten pflanzlichen Vormaterialien
-geniessbare Fette und Öle sowie deren Fraktionen der Position 1516
+geniessbare Fette und Öle sowie deren Fraktio– alle verwendeten pflanzlichen Vormaterialien
+nen der Position 1516
 vollständig gewonnen oder hergestellt sind. Jedoch dürfen Vormaterialien der Positionen 1507,
 1508, 1511 und 1513 verwendet werden.
-
-Kapitel 16
-
 Zubereitungen von Fleisch, Fischen oder von
-Krebstieren, Weichtieren und anderen wirbellosen Wassertieren
-
 Herstellen
-– aus Tieren des Kapitels 1 und/oder
+Krebstieren, Weichtieren und anderen wirbello- – aus Tieren des Kapitels 1 und/oder
+sen Wassertieren
 – bei dem alle verwendeten Vormaterialien des
 Kapitels 3 vollständig gewonnen oder hergestellt
 sind
-
-ex Kapitel 17
-
 Zucker und Zuckerwaren, ausgenommen:
-
-ex 1701
-
-Rohr- und Rübenzucker und chemisch reine
-Saccharose, fest, mit Zusatz von Aroma- oder
-Farbstoffen
-
 Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
 die hergestellte Ware
+Rohr- und Rübenzucker und chemisch reine
 Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien des Kapitels 17 30 v.H. des AbWerk-Preises der hergestellten Ware nicht über-
-
-49
+Saccharose, fest, mit Zusatz von Aroma- oder
+Vormaterialien des Kapitels 17 30 v.H. des AbFarbstoffen
+Werk-Preises der hergestellten Ware nicht überschreitet
 
 (4)
 
@@ -2723,10 +2701,6 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 (2)
 
 (3)
-
-oder
-
-schreitet
 
 1702
 
@@ -2755,6 +2729,8 @@ Kakao und Zubereitungen aus Kakao
 
 50
 
+oder
+
 Herstellen aus Vormaterialien jeder Position, einschliesslich anderer Vormaterialien der Position 1702
 Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien des Kapitels 17 30 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
@@ -2770,6 +2746,8 @@ hergestellte Ware und
 der hergestellten Ware nicht überschreitet
 Herstellen
 – aus Vormaterialien jeder Position, ausgenommen
+aus Vormaterialien derselben Position wie die
+hergestellte Ware und
 
 (4)
 
@@ -2789,17 +2767,16 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-oder
-
-aus Vormaterialien derselben Position wie die
-hergestellte Ware und
-– bei dem der Wert aller verwendeten Vormaterialien des Kapitels 17 30 % des Ab-Werk-Preises
-der hergestellten Ware nicht überschreitet
 1901
 
 1902
 
 51
+
+oder
+
+– bei dem der Wert aller verwendeten Vormaterialien des Kapitels 17 30 % des Ab-Werk-Preises
+der hergestellten Ware nicht überschreitet
 
 Malzextrakt; Lebensmittelzubereitungen aus
 Mehl, Grütze, Griess, Stärke oder Malzextrakt,
@@ -2825,7 +2802,12 @@ Fleisch oder anderen Stoffen) oder in anderer
 Weise zubereitet, z.B. Spaghetti, Makkaroni,
 Nudeln, Lasagne, Gnocchi, Ravioli, Cannelloni;
 Couscous, auch zubereitet:
-– 20 GHT oder weniger Fleisch, SchlachtneHerstellen, bei dem alles verwendete Getreide und
+– 20 GHT oder weniger Fleisch,
+Herstellen, bei dem alles verwendete Getreide und
+Schlachtnebenerzeugnisse, Fische, Krebstiere seine Folgeprodukte (ausgenommen Hartweizen und
+oder Weichtiere enthaltend
+seine Folgeprodukte) vollständig gewonnen oder
+hergestellt sind
 
 (4)
 
@@ -2845,11 +2827,6 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-oder
-
-benerzeugnisse, Fische, Krebstiere oder
-Weichtiere enthaltend
-
 1903
 1904
 
@@ -2859,9 +2836,8 @@ ex Kapitel 20
 
 52
 
-seine Folgeprodukte (ausgenommen Hartweizen und
-seine Folgeprodukte) vollständig gewonnen oder
-hergestellt sind
+oder
+
 – mehr als 20 GHT Fleisch, SchlachtnebenerHerstellen, bei dem
 zeugnisse, Fische, Krebstiere oder Weichtiere – alles verwendete Getreide und seine Folgeprodukenthaltend
 te (ausgenommen Hartweizen und seine Folgeprodukte) vollständig gewonnen oder hergestellt
@@ -2919,8 +2895,7 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 ex 2001
 
 Yamswurzeln, Süsskartoffeln und ähnliche
-geniessbare Pflanzenteile, mit einem Stärkegehalt von 5 GHT oder mehr, mit Essig oder
-Essigsäure zubereitet oder haltbar gemacht
+geniessbare Pflanzenteile, mit einem Stärkegehalt von 5 GHT oder mehr, mit Essig oder Essigsäure zubereitet oder haltbar gemacht
 Kartoffeln, in Form von Mehl, Griess oder
 Flocken, anders als mit Essig oder Essigsäure
 zubereitet oder haltbar gemacht
@@ -2963,8 +2938,12 @@ Schalenfrüchte und Ölsamen mit Ursprungseigenschaft der Positionen 0801, 0802 
 – Erdnussbutter; Mischungen auf der Grundla- Herstellen aus Vormaterialien jeder Position, ausgege von Getreide; Palmherzen; Mais
 nommen aus Vormaterialien derselben Position wie
 die hergestellte Ware
-– andere, ausgenommen Früchte (einschliessHerstellen
-lich Schalenfrüchte), in anderer Weise als in – aus Vormaterialien jeder Position, ausgenommen
+Herstellen
+– andere, ausgenommen Früchte (einschliesslich Schalenfrüchte), in anderer Weise als in – aus Vormaterialien jeder Position, ausgenommen
+aus Vormaterialien derselben Position wie die
+Wasser oder Dampf gekocht, ohne Zusatz
+hergestellte Ware und
+von Zucker, gefroren
 
 (4)
 
@@ -2983,14 +2962,6 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 (2)
 
 (3)
-
-oder
-
-Wasser oder Dampf gekocht, ohne Zusatz
-von Zucker, gefroren
-
-aus Vormaterialien derselben Position wie die
-hergestellte Ware und
 
 2009
 
@@ -3028,7 +2999,11 @@ Senf:
 
 2103
 
+– Senfmehl, auch zubereitet, und Senf
+
 54
+
+oder
 
 Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
 die hergestellte Ware
@@ -3042,6 +3017,7 @@ gewonnen oder hergestellt sind
 Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
 die hergestellte Ware. Jedoch kann Senfmehl, auch
 zubereitet, oder Senf verwendet werden.
+Herstellen aus Vormaterialien jeder Position
 
 (4)
 
@@ -3060,10 +3036,6 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 (2)
 
 (3)
-
-– Senfmehl, auch zubereitet, und Senf
-
-Herstellen aus Vormaterialien jeder Position
 
 ex 2104
 
@@ -3174,6 +3146,9 @@ Mehl von Walen; Mehl und Pellets von Fischen
 oder von Krebstieren, von Weichtieren oder
 anderen wirbellosen Wassertieren, ungeniessbar
 Rückstände aus der Maisstärkegewinnung
+(ausgenommen eingedicktes Maisquellwasser)
+mit einem auf die Trockenmasse bezogenen
+Proteingehalt von mehr als 40 GHT
 
 ex 2303
 
@@ -3186,7 +3161,7 @@ die hergestellte Ware
 Herstellen, bei dem alle verwendeten Vormaterialien
 der Kapitel 2 und 3 vollständig gewonnen oder
 hergestellt sind
-Herstellen, bei dem aller verwendete Mais vollstän-
+Herstellen, bei dem aller verwendete Mais vollständig gewonnen oder hergestellt ist
 
 (4)
 
@@ -3206,18 +3181,14 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-(ausgenommen eingedicktes Maisquellwasser)
-mit einem auf die Trockenmasse bezogenen
-Proteingehalt von mehr als 40 GHT
+ex 2306
+
 Olivenölkuchen und andere feste Rückstände aus
 der Gewinnung von Olivenöl, mit einem Gehalt
 an Olivenöl von mehr als 3 GHT
 Zubereitungen von der zur Fütterung verwendeten Art
 
-dig gewonnen oder hergestellt ist
-
-ex 2306
-2309
+Herstellen, bei dem alle verwendeten Oliven vollständig gewonnen oder hergestellt sind
 
 ex Kapitel 24
 
@@ -3229,6 +3200,15 @@ ausgenommen:
 Zigarren (einschliesslich Stumpen), Zigarillos
 und Zigaretten, aus Tabak oder Tabakersatzstoffen
 Rauchtabak
+
+Herstellen, bei dem alle verwendeten Vormaterialien
+des Kapitels 24 vollständig gewonnen oder hergestellt sind
+Herstellen, bei dem mindestens 70 GHT des verwendeten unverarbeiteten Tabaks oder der verwendeten
+Tabakabfälle der Position 2401 Ursprungswaren sind
+Herstellen, bei dem mindestens 70 GHT des verwendeten unverarbeiteten Tabaks oder der verwendeten
+Tabakabfälle der Position 2401 Ursprungswaren sind
+
+2309
 
 ex 2403
 
@@ -3242,6 +3222,8 @@ ex 2504
 Natürlicher, kristalliner Grafit, mit Kohlenstoff
 angereichert, gereinigt und gemahlen
 Marmor, durch Sägen oder auf andere Weise
+lediglich zerteilt, in Blöcken oder in quadratischen oder rechteckigen Platten, mit einer Dicke
+von 25 cm oder weniger
 
 ex 2515
 
@@ -3249,23 +3231,19 @@ ex 2515
 
 oder
 
-Herstellen, bei dem alle verwendeten Oliven vollständig gewonnen oder hergestellt sind
 Herstellen, bei dem
 – alles verwendete Getreide, aller verwendete
 Zucker, alle verwendeten Melassen, alles verwendete Fleisch und alle verwendete Milch Ursprungswaren sind und
 – alle verwendeten Vormaterialien des Kapitels 3
 vollständig gewonnen oder hergestellt sind
-Herstellen, bei dem alle verwendeten Vormaterialien
-des Kapitels 24 vollständig gewonnen oder hergestellt sind
-Herstellen, bei dem mindestens 70 GHT des verwendeten unverarbeiteten Tabaks oder der verwendeten
-Tabakabfälle der Position 2401 Ursprungswaren sind
-Herstellen, bei dem mindestens 70 GHT des verwendeten unverarbeiteten Tabaks oder der verwendeten
-Tabakabfälle der Position 2401 Ursprungswaren sind
+
 Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
 die hergestellte Ware
 Anreicherung des Kohlenstoffgehalts, Reinigen und
 Mahlen von kristallinem Rohgrafit
 Zerteilen von Marmor, auch bereits zerteiltem, mit
+einer Dicke von mehr als 25 cm, durch Sägen oder
+auf andere Weise
 
 (4)
 
@@ -3285,8 +3263,8 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-lediglich zerteilt, in Blöcken oder in quadratischen oder rechteckigen Platten, mit einer Dicke
-von 25 cm oder weniger
+ex 2516
+
 Granit, Porphyr, Basalt, Sandstein und andere
 Werksteine, durch Sägen oder auf andere Weise
 lediglich zerteilt, in Blöcken oder in quadratischen oder rechteckigen Platten, mit einer Dicke
@@ -3299,10 +3277,9 @@ totgebrannte (gesinterte) Magnesia
 Gips, zu zahnärztlichen Zwecken besonders
 zubereitet
 
+Zerteilen von Steinen, auch bereits zerteilten, mit
 einer Dicke von mehr als 25 cm, durch Sägen oder
 auf andere Weise
-
-ex 2516
 
 ex 2518
 ex 2519
@@ -3311,9 +3288,6 @@ ex 2520
 
 oder
 
-Zerteilen von Steinen, auch bereits zerteilten, mit
-einer Dicke von mehr als 25 cm, durch Sägen oder
-auf andere Weise
 Brennen von nicht gebranntem Dolomit
 Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
 die hergestellte Ware. Jedoch darf natürliches Magnesiumcarbonat (Magnesit) verwendet werden.
@@ -3336,25 +3310,17 @@ Kapitel 26
 
 Erze sowie Schlacken und Aschen
 
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware
-
 ex Kapitel 27
 
-Mineralische Brennstoffe, Mineralöle und
-Erzeugnisse ihrer Destillation; bituminöse Stoffe;
+Herstellen aus Vormaterialien jeder Position, ausgeMineralische Brennstoffe, Mineralöle und
+Erzeugnisse ihrer Destillation; bituminöse Stoffe; nommen aus Vormaterialien derselben Position wie
+die hergestellte Ware
 Mineralwachse; ausgenommen:
-Öle, in denen die aromatischen Bestandteile in
-Bezug auf das Gewicht gegenüber den nicht
+
+58
 
 Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
 die hergestellte Ware
-Raffination und/oder ein oder mehrere begünstigte(s)
-Verfahren(1)
-
-ex 2707
-
-58
 
 (4)
 
@@ -3374,6 +3340,10 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
+ex 2707
+
+Öle, in denen die aromatischen Bestandteile in
+Bezug auf das Gewicht gegenüber den nicht
 aromatischen Bestandteilen überwiegen und die
 den Mineralölen und anderen Erzeugnissen der
 Destillation des HochtemperaturSteinkohlenteers, bei deren Destillation bis
@@ -3389,6 +3359,8 @@ diese Öle den Charakter der Waren bestimmen,
 anderweit weder genannt noch inbegriffen;
 Ölabfälle
 
+Raffination und/oder ein oder mehrere begünstigte(s)
+Verfahren(1)
 oder
 andere Verfahren, bei denen alle verwendeten Vormaterialien in eine andere Position als die hergestellte
 Ware einzureihen sind. Jedoch dürfen Vormaterialien
@@ -3406,22 +3378,15 @@ oder
 andere Verfahren, bei denen alle verwendeten Vormaterialien in eine andere Position als die hergestellte
 Ware einzureihen sind. Jedoch dürfen Vormaterialien
 derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 50 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
-Raffination und/oder ein oder mehrere begünstigte(s)
-Verfahren(2)
 
 ex 2709
 2710
 
 2711
 
-Erdgas und andere gasförmige Kohlenwasserstoffe
-
-2712
-
-Vaselin; Paraffin, mikrokristallines Erdölwachs,
-paraffinische Rückstände («slack wax»), Ozoke-
-
 59
+
+Erdgas und andere gasförmige Kohlenwasserstoffe
 
 oder
 
@@ -3443,43 +3408,44 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-2713
+2712
 
-2714
-
-2715
-
-60
-
+Raffination und/oder ein oder mehrere begünstigte(s)
+Verfahren(2)
 oder
-
-rit, Montanwachs, Torfwachs, andere Mineraloder
-wachse und ähnliche durch Synthese oder andere andere Verfahren, bei denen alle verwendeten VorVerfahren gewonnene Erzeugnisse, auch gefärbt materialien in eine andere Position als die hergestellte
+andere Verfahren, bei denen alle verwendeten Vormaterialien in eine andere Position als die hergestellte
 Ware einzureihen sind. Jedoch dürfen Vormaterialien
 derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 50 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
 Petrolkoks, Bitumen aus Erdöl und andere
 Raffination und/oder ein oder mehrere begünstigte(s)
 Rückstände aus Erdöl oder Öl aus bituminösen
 Verfahren(1)
-oder
 Mineralien
+oder
 andere Verfahren, bei denen alle verwendeten Vormaterialien in eine andere Position als die hergestellte
 Ware einzureihen sind. Jedoch dürfen Vormaterialien
 derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 50 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
 Naturbitumen und Naturasphalt; bituminöse oder Raffination und/oder ein oder mehrere begünstigte(s)
 ölhaltige Schiefer und Sande; Asphaltite und
 Verfahren(1)
-Asphaltgestein
 oder
+Asphaltgestein
 andere Verfahren, bei denen alle verwendeten Vormaterialien in eine andere Position als die hergestellte
 Ware einzureihen sind. Jedoch dürfen Vormaterialien
 derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 50 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
-Bituminöse Mischungen auf der Grundlage von Raffination und/oder ein oder mehrere begünstigte(s)
-Verfahren(1)
-Naturasphalt oder Naturbitumen, Bitumen aus
+
+2713
+
+2714
+
+60
+
+Vaselin; Paraffin, mikrokristallines Erdölwachs,
+paraffinische Rückstände («slack wax»), Ozokerit, Montanwachs, Torfwachs, andere Mineralwachse und ähnliche durch Synthese oder
+andere Verfahren gewonnene Erzeugnisse, auch
+gefärbt
+
 oder
-Erdöl, Mineralteer oder Mineralteerpech (z.B.
-andere Verfahren, bei denen alle verwendeten VorAsphaltmastix, Verschnittbitumen)
 
 (4)
 
@@ -3499,13 +3465,20 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
+2715
+
+Bituminöse Mischungen auf der Grundlage von
+Naturasphalt oder Naturbitumen, Bitumen aus
+Erdöl, Mineralteer oder Mineralteerpech (z.B.
+Asphaltmastix, Verschnittbitumen)
+
+Raffination und/oder ein oder mehrere begünstigte(s)
+Verfahren(1)
 oder
-
-(4)
-
-materialien in eine andere Position als die hergestellte
+andere Verfahren, bei denen alle verwendeten Vormaterialien in eine andere Position als die hergestellte
 Ware einzureihen sind. Jedoch dürfen Vormaterialien
 derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 50 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
+
 ex Kapitel 28
 
 Anorganische chemische Erzeugnisse; anorganische oder organische Verbindungen von Edelmetallen, von Seltenerdmetallen, von radioaktiven
@@ -3519,22 +3492,6 @@ ex 2811
 
 Schwefeltrioxid
 
-ex 2833
-
-Aluminiumsulfate
-
-ex 2840
-
-Natriumperborat
-
-ex 2852
-
-– Quecksilberverbindungen von inneren Ethern Herstellen aus Vormaterialien jeder Position. Jedoch
-und ihren Halogen-, Sulfo-, Nitro- oder
-darf der Wert aller verwendeten Vormaterialien der
-
-61
-
 Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
 die hergestellte Ware. Jedoch dürfen Vormaterialien
 derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
@@ -3544,10 +3501,19 @@ Vormaterialien 50 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
 Herstellen aus Schwefeldioxid
 
+ex 2833
+
+Aluminiumsulfate
+
+61
+
+oder
+
 Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 50 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
-Herstellen aus Dinatriumtetraboratpentahydrat
+
+(4)
 
 Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 40 % des
@@ -3558,13 +3524,6 @@ Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 40 % des
 Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 40 % des
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 40 % des
 
 0.946.31
 
@@ -3582,32 +3541,35 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-Nitrosoderivaten
+ex 2840
 
-ex 2901
+Natriumperborat
 
-ex 2902
+Herstellen aus Dinatriumtetraboratpentahydrat
 
-62
+ex 2852
 
-(4)
-
+– Quecksilberverbindungen von inneren Ethern Herstellen aus Vormaterialien jeder Position. Jedoch
+und ihren Halogen-, Sulfo-, Nitro- oder Nitdarf der Wert aller verwendeten Vormaterialien der
+rosoderivaten
 Position 2909 20 v.H. des Ab-Werk-Preises der
 hergestellten Ware nicht überschreiten
-
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-Herstellen aus Vormaterialien jeder Position. Jedoch
-darf der Wert aller verwendeten Vormaterialien der
-Positionen 2852, 2932, 2933 und 2934 20 v.H. des
+– Quecksilberverbindungen von Nucleinsäuren Herstellen aus Vormaterialien jeder Position. Jedoch
+und ihren Salzen, auch chemisch nicht eindarf der Wert aller verwendeten Vormaterialien der
+heitlich; andere heterocyclische VerbindunPositionen 2852, 2932, 2933 und 2934 20 v.H. des
+gen
 Ab-Werk-Preises der hergestellten Ware nicht
 überschreiten
 
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 40 % des
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
+ex Kapitel 29
+
+Organische chemische Erzeugnisse; ausgenommen:
+
+ex 2901
+
+62
+
+oder
 
 Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
 die hergestellte Ware. Jedoch dürfen Vormaterialien
@@ -3619,26 +3581,25 @@ oder
 andere Verfahren, bei denen alle verwendeten Vormaterialien in eine andere Position als die hergestellte
 Ware einzureihen sind. Jedoch dürfen Vormaterialien
 derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 50 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
-Cyclane und Cyclene (ausgenommen Azulene), Raffination und/oder ein oder mehrere begünstigte(s)
-Benzol, Toluol, Xylole, zur Verwendung als
-Verfahren(1)
-Kraft- oder Heizstoffe
-oder
-andere Verfahren, bei denen alle verwendeten Vormaterialien in eine andere Position als die hergestellte
-Ware einzureihen sind. Jedoch dürfen Vormaterialien
+
+(4)
 
 Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 40 % des
 Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
-
-– Quecksilberverbindungen von Nucleinsäuren
-und ihren Salzen, auch chemisch nicht einheitlich; andere heterocyclische Verbindungen
-ex Kapitel 29
-
-oder
-
-Organische chemische Erzeugnisse; ausgenommen:
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 40 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 40 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 40 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
 
 0.946.31
 
@@ -3655,6 +3616,12 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 (2)
 
 (3)
+
+ex 2902
+
+Cyclane und Cyclene (ausgenommen Azulene),
+Benzol, Toluol, Xylole, zur Verwendung als
+Kraft- oder Heizstoffe
 
 ex 2905
 
@@ -3670,27 +3637,11 @@ Nitrosoderivate
 – Innere Ether und ihre Halogen-, Sulfo-,
 Nitro- oder Nitrosoderivate
 
-ex 2932
-
-– Cyclische Acetale und innere Halbacetale
-und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate
-2933
-
-Heterocyclische Verbindungen, nur mit Stickstoff als Heteroatom(e)
-
-2934
-
-Nucleinsäuren und ihre Salze, auch chemisch
-nicht einheitlich; andere heterocyclische Verbindungen
-
-ex 2939
-
-Mohnstrohkonzentrate mit einem Gehalt an
-
-63
-
+Raffination und/oder ein oder mehrere begünstigte(s)
+Verfahren(1)
 oder
-
+andere Verfahren, bei denen alle verwendeten Vormaterialien in eine andere Position als die hergestellte
+Ware einzureihen sind. Jedoch dürfen Vormaterialien
 derselben Position wie die hergestellte Ware verwendet
 werden, wenn ihr Gesamtwert 50 v.H. des Ab-WerkPreises der hergestellten Ware nicht überschreitet
 Herstellen aus Vormaterialien jeder Position, einschliesslich aus anderen Vormaterialien der Position
@@ -3707,13 +3658,28 @@ Position 2909 20 v.H. des Ab-Werk-Preises der
 hergestellten Ware nicht überschreiten
 Herstellen aus Vormaterialien jeder Position
 
+ex 2932
+
+– Cyclische Acetale und innere Halbacetale
+und ihre Halogen-, Sulfo-, Nitro- oder Nitrosoderivate
+2933
+
+63
+
+Heterocyclische Verbindungen, nur mit Stickstoff als Heteroatom(e)
+
+oder
+
+Herstellen aus Vormaterialien jeder Position. Jedoch
+darf der Wert aller verwendeten Vormaterialien der
+Positionen 2932 und 2933 20 v.H. des Ab-WerkPreises der hergestellten Ware nicht überschreiten
+
 (4)
 
 Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 40 v.H.
 des Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
-
 Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 40 v.H.
 des Ab-Werk-Preises der hergestellten
@@ -3726,20 +3692,10 @@ Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 40 v.H.
 des Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
-Herstellen aus Vormaterialien jeder Position. Jedoch Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 40 v.H.
-darf der Wert aller verwendeten Vormaterialien der
-des Ab-Werk-Preises der hergestellten
-Positionen 2932 und 2933 20 v.H. des Ab-WerkWare nicht überschreitet
-Preises der hergestellten Ware nicht überschreiten
-Herstellen aus Vormaterialien jeder Position. Jedoch
 Herstellen, bei dem der Wert aller
-darf der Wert aller verwendeten Vormaterialien der
 verwendeten Vormaterialien 40 v.H.
-Positionen 2932, 2933 und 2934 20 v.H. des Ab-Werk- des Ab-Werk-Preises der hergestellten
-Preises der hergestellten Ware nicht überschreiten
+des Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
-Herstellen, bei dem der Wert aller verwendeten
 
 0.946.31
 
@@ -3757,18 +3713,26 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
+2934
+
+Nucleinsäuren und ihre Salze, auch chemisch
+nicht einheitlich; andere heterocyclische Verbindungen
+
+ex 2939
+
+Mohnstrohkonzentrate mit einem Gehalt an
 Alkaloiden von 50 GHT oder mehr
 
+Herstellen aus Vormaterialien jeder Position. Jedoch
+darf der Wert aller verwendeten Vormaterialien der
+Positionen 2932, 2933 und 2934 20 v.H. des Ab-WerkPreises der hergestellten Ware nicht überschreiten
+Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 50 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
 
 ex Kapitel 30
 
 Pharmazeutische Erzeugnisse, ausgenommen:
-
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware. Jedoch dürfen Vormaterialien
-derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
 
 3002
 
@@ -3782,26 +3746,26 @@ und ähnliche Erzeugnisse:
 sind, oder ungemischte Waren zu diesen
 Zwecken, dosiert oder in Aufmachungen für
 den Einzelverkauf
-– andere:
-– menschliches Blut
-
-– tierisches Blut, zu therapeutischen oder
 
 64
 
 oder
 
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware. Jedoch dürfen Vormaterialien
+derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
+
 Herstellen aus Vormaterialien jeder Position, einschliesslich aus anderen Vormaterialien der Position
 3002. Jedoch dürfen Vormaterialien dieser Beschreibung verwendet werden, wenn ihr Gesamtwert
 20 v.H. des Ab-Werk-Preises der hergestellten Ware
 nicht überschreitet
-Herstellen aus Vormaterialien jeder Position, einschliesslich aus anderen Vormaterialien der Position
-3002. Jedoch dürfen Vormaterialien dieser Beschreibung verwendet werden, wenn ihr Gesamtwert
-20 v.H. des Ab-Werk-Preises der hergestellten Ware
-nicht überschreitet
-Herstellen aus Vormaterialien jeder Position, ein-
 
 (4)
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 40 v.H.
+des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
 
 0.946.31
 
@@ -3819,6 +3783,10 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
+– andere:
+– menschliches Blut
+
+– tierisches Blut, zu therapeutischen oder
 prophylaktischen Zwecken zubereitet
 
 – Blutfraktionen, andere als Antisera, Hämoglobin Blutglobuline und Serumglobine
@@ -3827,20 +3795,10 @@ prophylaktischen Zwecken zubereitet
 
 – andere
 
-3003 und 3004 Arzneiwaren (ausgenommen Erzeugnisse der
-Position 3002, 3005 oder 3006):
-– hergestellt aus Amikacin der Position 2941
-
-– andere
-
 65
 
 oder
 
-schliesslich aus anderen Vormaterialien der Position
-3002. Jedoch dürfen Vormaterialien dieser Beschreibung verwendet werden, wenn ihr Gesamtwert
-20 v.H. des Ab-Werk-Preises der hergestellten Ware
-nicht überschreitet
 Herstellen aus Vormaterialien jeder Position, einschliesslich aus anderen Vormaterialien der Position
 3002. Jedoch dürfen Vormaterialien dieser Beschreibung verwendet werden, wenn ihr Gesamtwert
 20 v.H. des Ab-Werk-Preises der hergestellten Ware
@@ -3853,12 +3811,14 @@ Herstellen aus Vormaterialien jeder Position, einschliesslich aus anderen Vormat
 3002. Jedoch dürfen Vormaterialien dieser Beschreibung verwendet werden, wenn ihr Gesamtwert
 20 v.H. des Ab-Werk-Preises der hergestellten Ware
 nicht überschreitet
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware. Jedoch dürfen Vormaterialien
-der Position 3003 und 3004 verwendet werden, wenn
-ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-Herstellen:
+Herstellen aus Vormaterialien jeder Position, einschliesslich aus anderen Vormaterialien der Position
+3002. Jedoch dürfen Vormaterialien dieser Beschreibung verwendet werden, wenn ihr Gesamtwert
+20 v.H. des Ab-Werk-Preises der hergestellten Ware
+nicht überschreitet
+Herstellen aus Vormaterialien jeder Position, einschliesslich aus anderen Vormaterialien der Position
+3002. Jedoch dürfen Vormaterialien dieser Beschreibung verwendet werden, wenn ihr Gesamtwert
+20 v.H. des Ab-Werk-Preises der hergestellten Ware
+nicht überschreitet
 
 (4)
 
@@ -3878,7 +3838,15 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
+3003 und 3004 Arzneiwaren (ausgenommen Erzeugnisse der
+Position 3002, 3005 oder 3006):
+– hergestellt aus Amikacin der Position 2941
+
+– andere
+
 ex 3006
+
+66
 
 – Pharmazeutische Abfälle im Sinne der
 Anmerkung 4 k) zu Kapitel 30
@@ -3886,20 +3854,16 @@ Anmerkung 4 k) zu Kapitel 30
 oder zahnärztlichen Zwecken, auch resorbierbar:
 – Fertigerzeugnisse aus Kunststoffen
 
-– Fertigerzeugnisse aus Geweben
-
-– Vorrichtungen erkennbar zur Verwendung
-für Stomata
-ex Kapitel 31
-
-66
-
-Düngemittel; ausgenommen:
-
 oder
 
 (4)
 
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware. Jedoch dürfen Vormaterialien
+der Position 3003 und 3004 verwendet werden, wenn
+ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+Herstellen:
 – aus Vormaterialien jeder Position, ausgenommen
 aus Vormaterialien derselben Position wie die
 hergestellte Ware. Jedoch dürfen Vormaterialien
@@ -3912,28 +3876,10 @@ Es ist an dem in der anfänglichen Einreihung festgelegten Ursprung der hergeste
 
 Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien des Kapitels 39 20 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet(5)
-Herstellen aus(7)
-– natürlichen Fasern,
-– Spinnfasern: weder gekrempelt noch gekämmt
-noch anders für die Spinnerei bearbeitet
-oder
-– chemischen Vormaterialien oder Spinnmasse
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 50 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
 
 Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 25 v.H.
 des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware. Jedoch dürfen Vormaterialien
-derselben Position wie die hergestellte Ware verwen-
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 40 % des
-Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
 
 0.946.31
@@ -3951,6 +3897,14 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 (2)
 
 (3)
+
+– Fertigerzeugnisse aus Geweben
+
+– Vorrichtungen erkennbar zur Verwendung
+für Stomata
+ex Kapitel 31
+
+Düngemittel; ausgenommen:
 
 ex 3105
 
@@ -3964,7 +3918,24 @@ ausgenommen:
 – Kaliumsulfat
 – Kaliummagnesiumsulfat
 
-det werden, wenn ihr Gesamtwert 20 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
+67
+
+oder
+
+(4)
+
+Herstellen aus(7)
+– natürlichen Fasern,
+– Spinnfasern: weder gekrempelt noch gekämmt
+noch anders für die Spinnerei bearbeitet
+oder
+– chemischen Vormaterialien oder Spinnmasse
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 50 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware. Jedoch dürfen Vormaterialien
+derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
 Herstellen
 – aus Vormaterialien jeder Position, ausgenommen
 aus Vormaterialien derselben Position wie die
@@ -3975,52 +3946,11 @@ Ab-Werk-Preises der hergestellten Ware nicht
 – bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
 
-ex Kapitel 32
-
-Gerb- und Farbstoffauszüge; Tannine und ihre
-Derivate; Farbstoffe, Pigmente und andere
-Farbmittel; Anstrichfarben und Lacke; Kitte;
-Tinten; ausgenommen:
-
-ex 3201
-
-Tannine und ihre Salze, Ether, Ester und andere
-Derivate
-
-3205
-
-Farblacke; Zubereitungen im Sinne der Anmerkung 3 zu diesem Kapitel auf der Grundlage von
-Farblacken(3)
-
-67
-
-oder
-
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware. Jedoch dürfen Vormaterialien
-derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
-Herstellen aus Gerbstoffauszügen pflanzlichen
-Ursprungs
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Positionen 3203,
-3204 und 3205. Jedoch dürfen Vormaterialien der
-Position 3205 verwendet werden, wenn ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der hergestellten
-
-(4)
-
 Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 40 v.H.
-des Ab-Werk-Preises der hergestellten
+verwendeten Vormaterialien 40 % des
+Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
 
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 40 v.H.
-des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 40 v.H.
-des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
 Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 40 v.H.
 des Ab-Werk-Preises der hergestellten
@@ -4042,16 +3972,84 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-oder
+ex Kapitel 32
 
-(4)
+Gerb- und Farbstoffauszüge; Tannine und ihre
+Derivate; Farbstoffe, Pigmente und andere
+Farbmittel; Anstrichfarben und Lacke; Kitte;
+Tinten; ausgenommen:
 
+ex 3201
+
+Tannine und ihre Salze, Ether, Ester und andere
+Derivate
+
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware. Jedoch dürfen Vormaterialien
+derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
+Herstellen aus Gerbstoffauszügen pflanzlichen
+Ursprungs
+
+3205
+
+Farblacke; Zubereitungen im Sinne der Anmerkung 3 zu diesem Kapitel auf der Grundlage von
+Farblacken(3)
+
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Positionen 3203,
+3204 und 3205. Jedoch dürfen Vormaterialien der
+Position 3205 verwendet werden, wenn ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
+
 ex Kapitel 33
 
 Ätherische Öle und Resinoide; zubereitete
 Riech-, Körperpflege- oder Schönheitsmittel;
 ausgenommen:
+
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware. Jedoch dürfen Vormaterialien
+derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
+
+68
+
+oder
+
+(4)
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 40 v.H.
+des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 40 v.H.
+des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 40 v.H.
+des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 40 v.H.
+des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+
+0.946.31
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
+HS-Position
+
+Beschreibung des Erzeugnisses
+
+Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
+
+(1)
+
+(2)
+
+(3)
 
 3301
 
@@ -4061,9 +4059,6 @@ Resinoide; extrahierte Oleoresine; Konzentrate
 ätherischer Öle in Fetten, nichtflüchtigen Ölen,
 Wachsen oder ähnlichen Stoffen, durch Enfleurage oder Mazeration gewonnen; terpenhaltige
 Nebenerzeugnisse aus ätherischen Ölen; destillierte aromatische Wässer und wässrige Lösungen ätherischer Öle
-
-ex Kapitel 34
-
 Seifen, organische grenzflächenaktive Stoffe,
 zubereitete Waschmittel, zubereitete Schmiermittel, künstliche Wachse, zubereitete Wachse,
 Schuhcreme, Scheuerpulver und dergleichen,
@@ -4074,30 +4069,99 @@ Zubereitete Schmiermittel, weniger als 70 GHT
 an Erdöl oder Öl aus bituminösen Mineralien
 enthaltend
 
-ex 3403
-
-68
-
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware. Jedoch dürfen Vormaterialien
-derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
 Herstellen aus Materialien jeder Position, einschliesslich aus Vormaterialien einer anderen Warengruppe(4) dieser Position. Jedoch dürfen Vormaterialien
 derselben Warengruppe wie die hergestellte Ware
 verwendet werden, wenn ihr Gesamtwert 20 v.H. des
 Ab-Werk-Preises der hergestellten Ware nicht
 überschreitet
 
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 40 v.H.
+des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+
 Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
 die hergestellte Ware. Jedoch dürfen Vormaterialien
 derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
-Raffination und/oder ein oder mehrere begünstigte(s)
-Verfahren(1)
-oder
 
 Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 40 v.H.
 des Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
+
+ex Kapitel 34
+
+ex 3403
+
+69
+
+oder
+
+Raffination und/oder ein oder mehrere begünstigte(s)
+Verfahren(1)
+oder
+andere Verfahren, bei denen alle verwendeten Vormaterialien in eine andere Position als die hergestellte
+Ware einzureihen sind. Jedoch dürfen Vormaterialien
+derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 50 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
+
+(4)
+
+0.946.31
+
+Aussenhandel
+
+HS-Position
+
+Beschreibung des Erzeugnisses
+
+Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
+
+(1)
+
+(2)
+
+(3)
+
+3404
+
+Künstliche Wachse und zubereitete Wachse:
+– auf der Grundlage von Paraffin, von Erdölwachsen oder von Wachsen aus bituminösen
+Mineralien oder von paraffinischen Rückständen
+
+– andere
+
+ex Kapitel 35
+
+Eiweissstoffe; modifizierte Stärke; Klebstoffe;
+Enzyme; ausgenommen:
+
+3505
+
+Dextrine und andere modifizierte Stärken (z.B.
+Quellstärke oder veresterte Stärke); Leime auf
+der Grundlage von Stärken, Dextrinen oder
+anderen modifizierten Stärken:
+
+70
+
+oder
+
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware. Jedoch dürfen Vormaterialien
+derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 50 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus:
+– hydrierten Ölen, die den Charakter von Wachsen
+haben, der Position 1516,
+– Fettsäuren von chemisch nicht eindeutig bestimmter Konstitution und technischen Fettalkoholen,
+die den Charakter von Wachsen haben, der Position 3823 und
+– Vormaterialien der Position 3404.
+Jedoch dürfen diese Vormaterialien verwendet
+werden, wenn ihr Gesamtwert 20 % des Ab-WerkPreises der hergestellten Ware nicht überschreitet
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware. Jedoch dürfen Vormaterialien
+derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
+
+(4)
 
 Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 40 v.H.
@@ -4125,84 +4189,7 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-oder
-
-(4)
-
-andere Verfahren, bei denen alle verwendeten Vormaterialien in eine andere Position als die hergestellte
-Ware einzureihen sind. Jedoch dürfen Vormaterialien
-derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 50 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
-3404
-
-Künstliche Wachse und zubereitete Wachse:
-– auf der Grundlage von Paraffin, von Erdölwachsen oder von Wachsen aus bituminösen
-Mineralien oder von paraffinischen Rückständen
-
-– andere
-
-ex Kapitel 35
-
-69
-
-Eiweissstoffe; modifizierte Stärke; Klebstoffe;
-Enzyme; ausgenommen:
-
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware. Jedoch dürfen Vormaterialien
-derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 50 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus:
-– hydrierten Ölen, die den Charakter von Wachsen
-haben, der Position 1516,
-– Fettsäuren von chemisch nicht eindeutig bestimmter Konstitution und technischen Fettalkoholen,
-die den Charakter von Wachsen haben, der Position 3823 und
-– Vormaterialien der Position 3404.
-Jedoch dürfen diese Vormaterialien verwendet
-werden, wenn ihr Gesamtwert 20 % des Ab-WerkPreises der hergestellten Ware nicht überschreitet
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 40 v.H.
-des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware. Jedoch dürfen Vormaterialien
-derselben Position wie die hergestellte Ware verwen-
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 40 v.H.
-des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-0.946.31
-
-Aussenhandel
-
-HS-Position
-
-Beschreibung des Erzeugnisses
-
-Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
-
-(1)
-
-(2)
-
-(3)
-
-oder
-
-(4)
-
-det werden, wenn ihr Gesamtwert 20 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
-3505
-
-Dextrine und andere modifizierte Stärken (z.B.
-Quellstärke oder veresterte Stärke); Leime auf
-der Grundlage von Stärken, Dextrinen oder
-anderen modifizierten Stärken:
 – veretherte Stärken und Ester
-
-– andere
 
 Herstellen aus Vormaterialien jeder Position, einHerstellen, bei dem der Wert aller
 schliesslich anderer Vormaterialien der Position 3505 verwendeten Vormaterialien 40 v.H.
@@ -4216,6 +4203,12 @@ Ware nicht überschreitet
 Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 50 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
+
+– andere
+
+oder
+
+(4)
 
 ex 3507
 
@@ -4240,12 +4233,103 @@ ex Kapitel 37
 Erzeugnisse zu fotografischen oder kinematogra- Herstellen aus Vormaterialien jeder Position, ausgefischen Zwecken, ausgenommen:
 nommen aus Vormaterialien derselben Position wie
 die hergestellte Ware. Jedoch dürfen Vormaterialien
+derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
+fotografische Platten und Planfilme, sensibilisiert, nicht belichtet, aus Stoffen aller Art (ausgenommen Papier, Pappe oder Spinnstoffe);
+fotografische Sofortbild-Planfilme, sensibilisiert,
+nicht belichtet, auch in Kassetten:
 
 Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 40 v.H.
 des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
 
-70
+3701
+
+71
+
+0.946.31
+
+Aussenhandel
+
+HS-Position
+
+Beschreibung des Erzeugnisses
+
+Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
+
+(1)
+
+(2)
+
+(3)
+
+– Sofortbild-Planfilme für Farbaufnahmen, in
+Kassetten
+
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Position 3701 oder
+3702. Jedoch dürfen Vormaterialien der Position
+3702 verwendet werden, wenn ihr Gesamtwert
+30 v.H. des Ab-Werk-Preises der hergestellten Ware
+nicht überschreitet
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Position 3701 oder
+3702. Jedoch dürfen Vormaterialien der Position
+3701 und 3702 verwendet werden, wenn ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Position 3701 oder
+3702
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 40 v.H.
+des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Positionen 3701 bis
+3704
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 40 v.H.
+des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware. Jedoch dürfen Vormaterialien
+derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 40 v.H.
+des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+
+– andere
+
+3702
+
+3704
+
+ex Kapitel 38
+
+72
+
+Fotografische Filme in Rollen, sensibilisiert,
+nicht belichtet, aus Stoffen aller Art (ausgenommen Papier, Pappe oder Spinnstoffe); fotografische Sofortbild-Rollfilme, sensibilisiert, nicht
+belichtet
+Fotografische Platten, Filme, Papiere, Pappen
+und Spinnstoffwaren, belichtet, jedoch nicht
+entwickelt
+Verschiedene Erzeugnisse der chemischen
+Industrie; ausgenommen:
+
+oder
+
+(4)
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 40 v.H.
+des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 40 v.H.
+des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
 
 0.946.31
 
@@ -4263,45 +4347,63 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
+ex 3801
+
+– kolloider Grafit in öliger Suspension; halbkolloider Grafit; kohlenstoffhaltige Pasten für
+Elektroden
+– Grafit in Form von Pasten, aus einer Mischung von mehr als 30 GHT Grafit mit Mineralölen bestehend
+
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 50 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien der Position 3403 20 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
+Raffinieren von rohem Tallöl
+
 oder
+
+ex 3803
+
+Tallöl, raffiniert
+
+ex 3805
+
+Sulfatterpentinöl, gereinigt
+
+Reinigen durch Destillieren oder Raffinieren von
+rohem Sulfatterpentinöl
+
+ex 3806
+
+Harzester
+
+Raffinieren von Harzsäuren
+
+ex 3807
+
+Schwarzpech, auch lediglich Pech genannt
+
+Destillieren von Holzteer
+
+3808
+
+Insektizide, Rodentizide, Fungizide, Herbizide,
+Herstellen, bei dem der Wert aller verwendeten
+Keimhemmungsmittel und Pflanzenwuchsregula- Vormaterialien 50 % des Ab-Werk-Preises der
+toren, Desinfektionsmittel und ähnliche Erzeug- hergestellten Ware nicht überschreitet
+nisse, in Formen oder Aufmachungen für den
+Einzelverkauf oder als Zubereitungen oder
+Waren (z.B. Schwefelbänder, Schwefelfäden,
+Schwefelkerzen und Fliegenfänger)
+
+73
 
 (4)
 
-derselben Position wie die hergestellte Ware verwen- Ware nicht überschreitet
-det werden, wenn ihr Gesamtwert 20 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
-3701
-
-3702
-
-3704
-
-71
-
-fotografische Platten und Planfilme, sensibilisiert, nicht belichtet, aus Stoffen aller Art (ausgenommen Papier, Pappe oder Spinnstoffe);
-fotografische Sofortbild-Planfilme, sensibilisiert,
-nicht belichtet, auch in Kassetten:
-– Sofortbild-Planfilme für Farbaufnahmen, in
-Herstellen aus Vormaterialien jeder Position, ausgeKassetten
-nommen aus Vormaterialien der Position 3701 oder
-3702. Jedoch dürfen Vormaterialien der Position
-3702 verwendet werden, wenn ihr Gesamtwert
-30 v.H. des Ab-Werk-Preises der hergestellten Ware
-nicht überschreitet
-– andere
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Position 3701 oder
-3702. Jedoch dürfen Vormaterialien der Position
-3701 und 3702 verwendet werden, wenn ihr Gesamtwert 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet
-Fotografische Filme in Rollen, sensibilisiert,
-Herstellen aus Vormaterialien jeder Position, ausgenicht belichtet, aus Stoffen aller Art (ausgenom- nommen aus Vormaterialien der Position 3701 oder
-men Papier, Pappe oder Spinnstoffe); fotografi3702
-sche Sofortbild-Rollfilme, sensibilisiert, nicht
-belichtet
-Fotografische Platten, Filme, Papiere, Pappen
-Herstellen aus Vormaterialien jeder Position, ausgeund Spinnstoffwaren, belichtet, jedoch nicht
-nommen aus Vormaterialien der Positionen 3701 bis
-entwickelt
-3704
-
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 40 v.H.
+des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
 Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 40 v.H.
 des Ab-Werk-Preises der hergestellten
@@ -4335,102 +4437,8 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-ex Kapitel 38
+3809
 
-Verschiedene Erzeugnisse der chemischen
-Industrie; ausgenommen:
-
-oder
-
-ex 3803
-
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware. Jedoch dürfen Vormaterialien
-derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 20 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
-– kolloider Grafit in öliger Suspension; halbHerstellen, bei dem der Wert aller verwendeten
-kolloider Grafit; kohlenstoffhaltige Pasten für Vormaterialien 50 % des Ab-Werk-Preises der
-Elektroden
-hergestellten Ware nicht überschreitet
-– Grafit in Form von Pasten, aus einer MiHerstellen, bei dem der Wert aller verwendeten
-schung von mehr als 30 GHT Grafit mit Mi- Vormaterialien der Position 3403 20 v.H. des Abneralölen bestehend
-Werk-Preises der hergestellten Ware nicht überschreitet
-Tallöl, raffiniert
-Raffinieren von rohem Tallöl
-
-ex 3805
-
-Sulfatterpentinöl, gereinigt
-
-Reinigen durch Destillieren oder Raffinieren von
-rohem Sulfatterpentinöl
-
-ex 3806
-
-Harzester
-
-Raffinieren von Harzsäuren
-
-ex 3807
-
-Schwarzpech, auch lediglich Pech genannt
-
-Destillieren von Holzteer
-
-ex 3801
-
-72
-
-(4)
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 40 v.H.
-des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 40 v.H.
-des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 40 v.H.
-des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 40 v.H.
-des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 40 v.H.
-des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 40 v.H.
-des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-0.946.31
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-HS-Position
-
-Beschreibung des Erzeugnisses
-
-Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
-
-(1)
-
-(2)
-
-(3)
-
-3808
-
-Insektizide, Rodentizide, Fungizide, Herbizide,
-Keimhemmungsmittel und Pflanzenwuchsregulatoren, Desinfektionsmittel und ähnliche Erzeugnisse, in Formen oder Aufmachungen für den
-Einzelverkauf oder als Zubereitungen oder
-Waren (z.B. Schwefelbänder, Schwefelfäden,
-Schwefelkerzen und Fliegenfänger)
 Appretur- oder Endausrüstungsmittel, Beschleuniger zum Färben oder Fixieren von Farbstoffen
 und andere Erzeugnisse und Zubereitungen
 (z.B. zubereitete Schlichtemittel und Zubereitungen zum Beizen), von der in der Textilindustrie,
@@ -4454,100 +4462,23 @@ Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 50 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
 
-3809
-
 3810
 
 3811
 
-73
-
-oder
-
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 50 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 50 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien der Position 3811 50 v.H. des AbWerk-Preises der hergestellten Ware nicht über-
-
-(4)
-
-0.946.31
-
-Aussenhandel
-
-HS-Position
-
-Beschreibung des Erzeugnisses
-
-Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
-
-(1)
-
-(2)
-
-(3)
-
 – andere
-3812
-
-3813
-3814
-
-3818
-
-3819
-
-3820
 
 74
 
 oder
 
-schreitet
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 50 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
 Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 50 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
 
-Zubereitete Vulkanisationsbeschleuniger; zusammengesetzte Weichmacher für Kautschuk
-oder Kunststoffe, anderweit weder genannt noch
-inbegriffen; zubereitete Antioxidationsmittel und
-andere zusammengesetzte Stabilisatoren für
-Kautschuk oder Kunststoffe
-Gemische und Ladungen für Feuerlöschgeräte;
 Herstellen, bei dem der Wert aller verwendeten
-Feuerlöschgranaten und Feuerlöschbomben
-Vormaterialien 50 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-Zusammengesetzte organische Lösungs- und
+Vormaterialien der Position 3811 50 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
 Herstellen, bei dem der Wert aller verwendeten
-Verdünnungsmittel, anderweit weder genannt
-Vormaterialien 50 % des Ab-Werk-Preises der
-noch inbegriffen; Zubereitungen zum Entfernen hergestellten Ware nicht überschreitet
-von Farben oder Lacken
-Herstellen, bei dem der Wert aller verwendeten
-Chemische Elemente, zur Verwendung in der
-Vormaterialien 50 % des Ab-Werk-Preises der
-Elektronik dotiert, in Scheiben, Plättchen oder
-ähnlichen Formen; chemische Verbindungen, zur hergestellten Ware nicht überschreitet
-Verwendung in der Elektronik dotiert
-Flüssigkeiten für hydraulische Bremsen und
-Herstellen, bei dem der Wert aller verwendeten
-andere zubereitete Flüssigkeiten für hydraulische Vormaterialien 50 % des Ab-Werk-Preises der
-Kraftübertragung, kein Erdöl oder Öl aus bituhergestellten Ware nicht überschreitet
-minösen Mineralien enthaltend oder mit einem
-Gehalt an Erdöl oder Öl aus bituminösen Mineralien von weniger als 70 GHT
-Zubereitete Gefrierschutzmittel und zubereitete
-Herstellen, bei dem der Wert aller verwendeten
-Flüssigkeiten zum Enteisen
 Vormaterialien 50 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
 
@@ -4569,12 +4500,93 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
+3812
+
+Zubereitete Vulkanisationsbeschleuniger; zusammengesetzte Weichmacher für Kautschuk
+oder Kunststoffe, anderweit weder genannt noch
+inbegriffen; zubereitete Antioxidationsmittel und
+andere zusammengesetzte Stabilisatoren für
+Kautschuk oder Kunststoffe
+Gemische und Ladungen für Feuerlöschgeräte;
+Feuerlöschgranaten und Feuerlöschbomben
+
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 50 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+
+3813
+3814
+
+3818
+
+3819
+
+3820
 ex 3821
 
+75
+
+Zusammengesetzte organische Lösungs- und
+Verdünnungsmittel, anderweit weder genannt
+noch inbegriffen; Zubereitungen zum Entfernen
+von Farben oder Lacken
+Chemische Elemente, zur Verwendung in der
+Elektronik dotiert, in Scheiben, Plättchen oder
+ähnlichen Formen; chemische Verbindungen, zur
+Verwendung in der Elektronik dotiert
+Flüssigkeiten für hydraulische Bremsen und
+andere zubereitete Flüssigkeiten für hydraulische
+Kraftübertragung, kein Erdöl oder Öl aus bituminösen Mineralien enthaltend oder mit einem
+Gehalt an Erdöl oder Öl aus bituminösen Mineralien von weniger als 70 GHT
+Zubereitete Gefrierschutzmittel und zubereitete
+Flüssigkeiten zum Enteisen
 Zubereitete Nährsubstrate zum Züchten und
 Erhalten von Mikroorganismen (einschliesslich
 Viren und dergleichen) oder pflanzlichen,
 menschlichen oder tierischen Zellen
+
+oder
+
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 50 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 50 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 50 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 50 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 50 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 50 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+
+(4)
+
+0.946.31
+
+Aussenhandel
+
+HS-Position
+
+Beschreibung des Erzeugnisses
+
+Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
+
+(1)
+
+(2)
+
+(3)
+
+3822
+
 Diagnostik- oder Laborreagenzien auf einem
 Träger und zubereitete Diagnostik- oder Laborreagenzien, auch auf einem Träger, ausgenommen Waren der Position 3002 oder 3006; zertifizierte Referenzmaterialien
 Technische einbasische Fettsäuren; saure Öle aus
@@ -4586,14 +4598,12 @@ Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 50 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
 
-3822
-
 3823
 
 – Technische Fettalkohole
 3824
 
-75
+76
 
 Zubereitete Bindemittel für Giessereiformen oder
 -kerne; chemische Erzeugnisse und Zubereitungen der chemischen Industrie oder verwandter
@@ -4607,14 +4617,12 @@ Salze und ihre Ester
 – Sorbit, ausgenommen Sorbit der Position
 2905
 – Petroleumsulfonate, ausgenommen solche
+des Ammoniums, der Alkalimetalle oder
+der Ethanolamine; thiophenhaltige Sulfosäuren von Öl aus bituminösen Mineralien und ihre Salze
 
 oder
 
 (4)
-
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 50 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
 
 Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
 die hergestellte Ware
@@ -4631,6 +4639,65 @@ Ware nicht überschreitet
 
 0.946.31
 
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
+HS-Position
+
+Beschreibung des Erzeugnisses
+
+Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
+
+(1)
+
+(2)
+
+(3)
+
+– Ionenaustauscher
+– Absorbentien zum Vervollständigen des
+Vakuums in elektrischen Röhren (Getter)
+– alkalische Eisenoxide (Gasreinigungsmasse)
+– Ammoniakwasser und ausgebrauchte
+Gasreinigungsmassen
+– Sulfonaphthensäuren und ihre wasserunlöslichen Salze und ihre Ester
+– Fuselöle und Dippelöle
+– Mischungen von Salzen mit verschiedenen Anionen
+– Kopierpasten auf der Grundlage von Gelatine, auch auf Unterlagen aus Papier oder Textilien
+– andere
+3901 bis 3915
+
+77
+
+Kunststoffe in Primärformen; Abfälle, Schnitzel
+und Bruch; ausgenommen Waren der Positionen
+ex 3907 und 3912, für die die folgenden Regeln
+festgelegt sind:
+– Additionshomopolymerisationserzeugnisse
+mit einem Anteil eines Monomers am Gesamtgehalt des Polymers von mehr als
+99 GHT
+
+oder
+
+(4)
+
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 50 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+
+Herstellen, bei dem
+– der Wert aller verwendeten Vormaterialien 50 %
+des Ab-Werk-Preises der hergestellten Ware nicht
+überschreitet und
+– innerhalb der oben stehenden Begrenzung der
+Wert aller verwendeten Vormaterialien des Kapitels 39 20 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet(5)
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 25 v.H.
+des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+
+0.946.31
+
 Aussenhandel
 
 HS-Position
@@ -4645,46 +4712,53 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
+– andere
+
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien des Kapitels 39 20 % des Ab-WerkPreises der hergestellten Ware nicht überschreitet(5)
+
+– Copolymere, aus Polycarbonat- und Acrylnitril-Butadien-Styrol-Copolymeren (ABS)
+
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware. Jedoch dürfen Vormaterialien
+derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 50 % des AbWerk-Preises der hergestellten Ware nicht überschreitet(5)
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien des Kapitels 39 20 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet und/oder Herstellen aus Tetrabrompolycarbonat (Bisphenol A)
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien derselben Position wie die hergestellte Ware 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet
+
+ex 3907
+
+– Polyester
+
+3912
+
+Cellulose und ihre chemischen Derivate, anderweit weder genannt noch inbegriffen, in Primärformen
+
+3916 bis 3921
+
+Halb- und Fertigerzeugnisse aus Kunststoffen;
+ausgenommen Waren der Positionen ex 3916, ex
+3917, ex 3920 und ex 3921, für die die folgenden
+Regeln festgelegt sind:
+– Flacherzeugnisse, weiter bearbeitet als nur
+mit Oberflächenbearbeitung oder anders als
+nur quadratisch oder rechteckig zugeschnitten; andere Erzeugnisse, weiter bearbeitet als
+nur mit Oberflächenbearbeitung
+
+78
+
 oder
+
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien des Kapitels 39 50 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
 
 (4)
 
-des Ammoniums, der Alkalimetalle oder
-der Ethanolamine; thiophenhaltige Sulfosäuren von Öl aus bituminösen Mineralien und ihre Salze
-– Ionenaustauscher
-– Absorbentien zum Vervollständigen des
-Vakuums in elektrischen Röhren (Getter)
-– alkalische Eisenoxide (Gasreinigungsmasse)
-– Ammoniakwasser und ausgebrauchte
-Gasreinigungsmassen
-– Sulfonaphthensäuren und ihre wasserunlöslichen Salze und ihre Ester
-– Fuselöle und Dippelöle
-– Mischungen von Salzen mit verschiedenen Anionen
-– Kopierpasten auf der Grundlage von Gelatine, auch auf Unterlagen aus Papier
-oder Textilien
-– andere
-
-3901 bis 3915
-
-76
-
-Kunststoffe in Primärformen; Abfälle, Schnitzel
-und Bruch; ausgenommen Waren der Positionen
-ex 3907 und 3912, für die die folgenden Regeln
-festgelegt sind:
-– Additionshomopolymerisationserzeugnisse
-mit einem Anteil eines Monomers am Gesamtgehalt des Polymers von mehr als
-99 GHT
-
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 50 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-
-Herstellen, bei dem
-– der Wert aller verwendeten Vormaterialien 50 %
-des Ab-Werk-Preises der hergestellten Ware nicht
-überschreitet und
-– innerhalb der oben stehenden Begrenzung der
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 25 v.H.
+des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
 
 Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 25 v.H.
@@ -4708,78 +4782,6 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 (3)
 
 oder
-
-(4)
-
-Wert aller verwendeten Vormaterialien des Kapitels 39 20 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet(5)
-
-ex 3907
-
-– andere
-
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien des Kapitels 39 20 % des Ab-WerkPreises der hergestellten Ware nicht überschreitet(5)
-
-– Copolymere, aus Polycarbonat- und Acrylnitril-Butadien-Styrol-Copolymeren (ABS)
-
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware. Jedoch dürfen Vormaterialien
-derselben Position wie die hergestellte Ware verwendet werden, wenn ihr Gesamtwert 50 % des AbWerk-Preises der hergestellten Ware nicht überschreitet(5)
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien des Kapitels 39 20 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet und/oder Herstellen aus Tetrabrompolycarbonat (Bisphenol A)
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien derselben Position wie die hergestellte Ware 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet
-
-– Polyester
-
-3912
-
-Cellulose und ihre chemischen Derivate, anderweit weder genannt noch inbegriffen, in Primärformen
-
-3916 bis 3921
-
-Halb- und Fertigerzeugnisse aus Kunststoffen;
-ausgenommen Waren der Positionen ex 3916, ex
-3917, ex 3920 und ex 3921, für die die folgenden
-Regeln festgelegt sind:
-Herstellen, bei dem der Wert aller verwendeten
-– Flacherzeugnisse, weiter bearbeitet als nur
-Vormaterialien des Kapitels 39 50 v.H. des Abmit Oberflächenbearbeitung oder anders als
-Werk-Preises der hergestellten Ware nicht übernur quadratisch oder rechteckig zugeschnit-
-
-77
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 25 v.H.
-des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 25 v.H.
-des Ab-Werk-Preises der hergestellten
-
-0.946.31
-
-Aussenhandel
-
-HS-Position
-
-Beschreibung des Erzeugnisses
-
-Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
-
-(1)
-
-(2)
-
-(3)
-
-ten; andere Erzeugnisse, weiter bearbeitet als
-nur mit Oberflächenbearbeitung
-
-oder
-
-schreitet
 
 – andere
 – Additionshomopolymerisationserzeugnis- Herstellen, bei dem
@@ -4803,12 +4805,11 @@ ex 3920
 – Folien und Filme aus Ionomeren
 
 – Folien aus regenerierter Cellulose, aus
+Polyamid oder Polyethylen
 
-78
+79
 
 (4)
-
-Ware nicht überschreitet
 
 Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 25 v.H.
@@ -4836,10 +4837,11 @@ des Ab-Werk-Preises der hergestellten
 Metacrylsäure, teilweise neutralisiert durch metalliWare nicht überschreitet
 sche Ionen, hauptsächlich Zink und Natrium, ist
 Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien derselben Position wie die hergestellte Ware 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet
 
 0.946.31
 
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+Aussenhandel
 
 HS-Position
 
@@ -4852,12 +4854,6 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 (2)
 
 (3)
-
-oder
-
-Polyamid oder Polyethylen
-
-Vormaterialien derselben Position wie die hergestellte Ware 20 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet
 
 ex 3921
 
@@ -4893,13 +4889,9 @@ Vormaterialien, ausgenommen Naturkautschuk, 50 %
 des Ab-Werk-Preises der hergestellten Ware nicht
 überschreitet
 
-¨
-
 4005
 
 4012
-
-79
 
 Luftreifen aus Kautschuk, runderneuert oder
 gebraucht; Vollreifen oder Hohlkammerreifen,
@@ -4907,9 +4899,25 @@ gebraucht; Vollreifen oder Hohlkammerreifen,
 – Luftreifen, Vollreifen oder Hohlkammerreifen, runderneuert, aus Kautschuk
 – andere
 
+ex 4017
+
+Waren aus Hartkautschuk
+
+ex Kapitel 41
+
+Häute, Felle (andere als Pelzfelle) und Leder,
+ausgenommen:
+
+80
+
+oder
+
 Runderneuern von gebrauchten Reifen
 Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Position 4011 oder
 4012
+Herstellen aus Hartkautschuk
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware
 
 (4)
 
@@ -4920,30 +4928,17 @@ Ware nicht überschreitet
 
 0.946.31
 
-Aussenhandel
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 HS-Position
 
 Beschreibung des Erzeugnisses
-
-Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
 
 (1)
 
 (2)
 
 (3)
-
-ex 4017
-
-Waren aus Hartkautschuk
-
-Herstellen aus Hartkautschuk
-
-ex Kapitel 41
-
-Häute, Felle (andere als Pelzfelle) und Leder,
-ausgenommen:
 
 ex 4102
 4104 bis 4106
@@ -4961,8 +4956,6 @@ Leder der Position 4114
 Lackleder und folien-kaschierte Lackleder;
 metallisierte Leder
 
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware
 Enthaaren von Schaffellen oder Lammfellen
 Nachgerben von vorgegerbtem Leder
 oder
@@ -4973,6 +4966,7 @@ Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der
 
 ex 4114
 
+Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
 oder
 
 Herstellen aus Leder der Positionen 4104 bis 4106,
@@ -5000,15 +4994,19 @@ ex 4302
 
 Pelzfelle, gegerbt oder zugerichtet, zusammengesetzt:
 – in Platten, Kreuzen oder ähnlichen Formen
-Bleichen oder Färben mit Zuschneiden und Zusam-
+Bleichen oder Färben mit Zuschneiden und Zusammensetzen von nicht zusammengesetzten gegerbten
+oder zugerichteten Pelzfellen
+– andere
+Herstellen aus nicht zusammengesetzten gegerbten
+oder zugerichteten Pelzfellen
 
-80
+81
 
 (4)
 
 0.946.31
 
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+Aussenhandel
 
 HS-Position
 
@@ -5021,15 +5019,6 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 (2)
 
 (3)
-
-oder
-
-– andere
-
-mensetzen von nicht zusammengesetzten gegerbten
-oder zugerichteten Pelzfellen
-Herstellen aus nicht zusammengesetzten gegerbten
-oder zugerichteten Pelzfellen
 
 4303
 
@@ -5064,6 +5053,13 @@ oder Flächen profiliert, auch gehobelt, geschliffen oder an den Enden verbunden
 Schleifen oder an den Enden Verbinden
 – gefrieste oder profilierte Leisten und Friese
 Friesen oder Profilieren
+Gefrieste oder profilierte Holzleisten und HolzFriesen oder Profilieren
+friese für Möbel, Rahmen, Innenausstattungen,
+elektrische Leitungen oder für ähnliche Zwecke
+Kisten, Kistchen, Verschläge, Trommeln und
+Herstellen aus noch nicht auf die erforderlichen
+ähnliche Verpackungsmittel, aus Holz
+Masse zugeschnittenen Brettern
 
 ex 4403
 ex 4407
@@ -5072,93 +5068,13 @@ ex 4408
 
 ex 4409
 
-81
-
-(4)
-
-0.946.31
-
-Aussenhandel
-
-HS-Position
-
-Beschreibung des Erzeugnisses
-
-Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
-
-(1)
-
-(2)
-
-(3)
-
 ex 4410 bis
 ex 4413
-
-Gefrieste oder profilierte Holzleisten und Holzfriese für Möbel, Rahmen, Innenausstattungen,
-elektrische Leitungen oder für ähnliche Zwecke
-Kisten, Kistchen, Verschläge, Trommeln und
-ähnliche Verpackungsmittel, aus Holz
-Fässer, Tröge, Bottiche, Eimer und andere
-Böttcherwaren und Teile davon, aus Holz
-– Bautischler- und Zimmermannsarbeiten, aus
-Holz:
-
-Friesen oder Profilieren
-
-ex Kapitel 45
-
-Kork und Korkwaren, ausgenommen:
-
-4503
-
-Waren aus Naturkork
-
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware
-Herstellen aus Kork der Position 4501
-
-Kapitel 46
-
-Flechtwaren und Korbmacherwaren
-
-Kapitel 47
-
-Halbstoffe aus Holz oder anderen cellulosehalti- Herstellen aus Vormaterialien jeder Position, ausgegen Faserstoffen; Papier oder Pappe (Abfälle und nommen aus Vormaterialien derselben Position wie
-die hergestellte Ware
-Ausschuss) zur Wiedergewinnung
-
-ex Kapitel 48
-
-Papier und Pappe; Waren aus Papierhalbstoff,
-
 ex 4415
-ex 4416
-ex 4418
-
-ex 4421
 
 82
 
 oder
-
-Herstellen aus noch nicht auf die erforderlichen
-Masse zugeschnittenen Brettern
-Herstellen aus Fassstäben, auch auf beiden Hauptflächen gesägt, aber nicht weiter bearbeitet
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware. Jedoch dürfen Verbundplatten
-mit Hohlraum-Mittellagen und Schindeln («shingles»
-und «shakes») verwendet werden.
-– gefrieste oder profilierte Leisten und Friese
-Friesen oder Profilieren
-Holz für Zündhölzer, vorgerichtet; Holznägel für Herstellen aus Holz jeder Position, ausgenommen aus
-Schuhe
-Holzdraht der Position 4409
-
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware
-
-Herstellen aus Vormaterialien jeder Position, ausge-
 
 (4)
 
@@ -5178,17 +5094,89 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-Papier oder Pappe; ausgenommen:
+ex 4416
 
-nommen aus Vormaterialien derselben Position wie
+Fässer, Tröge, Bottiche, Eimer und andere
+Böttcherwaren und Teile davon, aus Holz
+– Bautischler- und Zimmermannsarbeiten, aus
+Holz:
+
+ex 4418
+
+ex 4421
+ex Kapitel 45
+
+Kork und Korkwaren, ausgenommen:
+
+4503
+
+Waren aus Naturkork
+
+Kapitel 46
+
+Flechtwaren und Korbmacherwaren
+
+Kapitel 47
+
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
 die hergestellte Ware
-Herstellen aus Vormaterialien für die Papierherstellung des Kapitels 47
+Herstellen aus Kork der Position 4501
+
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware
+Halbstoffe aus Holz oder anderen cellulosehalti- Herstellen aus Vormaterialien jeder Position, ausgegen Faserstoffen; Papier oder Pappe (Abfälle und nommen aus Vormaterialien derselben Position wie
+Ausschuss) zur Wiedergewinnung
+die hergestellte Ware
+
+ex Kapitel 48
+
+Papier und Pappe; Waren aus Papierhalbstoff,
+Papier oder Pappe; ausgenommen:
 
 ex 4811
 
 Papier und Pappe, nur liniert oder kariert
 
+83
+
+oder
+
+Herstellen aus Fassstäben, auch auf beiden Hauptflächen gesägt, aber nicht weiter bearbeitet
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware. Jedoch dürfen Verbundplatten
+mit Hohlraum-Mittellagen und Schindeln («shingles»
+und «shakes») verwendet werden.
+– gefrieste oder profilierte Leisten und Friese
+Friesen oder Profilieren
+Holz für Zündhölzer, vorgerichtet; Holznägel für Herstellen aus Holz jeder Position, ausgenommen aus
+Schuhe
+Holzdraht der Position 4409
+
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware
+Herstellen aus Vormaterialien für die Papierherstellung des Kapitels 47
+
+(4)
+
+0.946.31
+
+Aussenhandel
+
+HS-Position
+
+Beschreibung des Erzeugnisses
+
+Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
+
+(1)
+
+(2)
+
+(3)
+
 4816
+
+Herstellen aus Vormaterialien für die Papierherstellung des Kapitels 47
 
 4817
 
@@ -5220,12 +5208,11 @@ Briefpapierblöcke
 ex 4823
 
 Andere Papiere, Pappen, Zellstoffwatte und
+Vliese aus Zellstofffasern, zugeschnitten
 
-83
+84
 
 oder
-
-Herstellen aus Vormaterialien für die Papierherstellung des Kapitels 47
 
 Herstellen
 – aus Vormaterialien jeder Position, ausgenommen
@@ -5243,13 +5230,13 @@ Ware nicht überschreitet
 Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 50 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
-Herstellen aus Vormaterialien für die Papierherstel-
+Herstellen aus Vormaterialien für die Papierherstellung des Kapitels 47
 
 (4)
 
 0.946.31
 
-Aussenhandel
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 HS-Position
 
@@ -5263,9 +5250,7 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-Vliese aus Zellstofffasern, zugeschnitten
-
-lung des Kapitels 47
+ex Kapitel 49
 
 Bücher, Zeitungen, Bilddrucke und andere
 Erzeugnisse des grafischen Gewerbes; handoder maschinengeschriebene Schriftstücke und
@@ -5280,8 +5265,6 @@ besteht
 Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
 die hergestellte Ware
 
-ex Kapitel 49
-
 4909
 
 4910
@@ -5294,9 +5277,13 @@ Seide; ausgenommen:
 
 ex 5003
 
-Abfälle von Seide (einschliesslich nicht abhaspelbare Kokons, Garnabfälle und Reissspinn-
+Abfälle von Seide (einschliesslich nicht abhaspelbare Kokons, Garnabfälle und Reissspinnstoff), gekrempelt oder gekämmt
+Seidengarne, Schappeseidengarne oder Bouretteseidengarne
 
-84
+5004 bis
+ex 5006
+
+85
 
 oder
 
@@ -5314,63 +5301,9 @@ Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der
 Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
 die hergestellte Ware
 Krempeln oder Kämmen von Abfällen von Seide
-
-(4)
-
-0.946.31
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-HS-Position
-
-Beschreibung des Erzeugnisses
-
-Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
-
-(1)
-
-(2)
-
-(3)
-
-5004 bis
-ex 5006
-
-stoff), gekrempelt oder gekämmt
-Seidengarne, Schappeseidengarne oder Bourette- Herstellen aus(7)
-seidengarne
+Herstellen aus(7)
 – Grège oder Abfällen von Seide, gekrempelt oder
 gekämmt oder anders für die Spinnerei bearbeitet,
-
-oder
-
-– anderen natürlichen Spinnfasern, nicht gekrempelt
-oder gekämmt oder nicht anders für die Spinnerei
-bearbeitet,
-– chemischen Vormaterialien oder Spinnmasse oder
-– Vormaterialien für die Papierherstellung
-5007
-
-85
-
-Gewebe aus Seide, Schappeseide oder Bouretteseide:
-– in Verbindung mit Kautschukfäden
-– andere
-
-Herstellen aus einfachen Garnen(7)
-Herstellen aus(7)
-– Kokosgarnen,
-– natürlichen Fasern,
-– synthetischen oder künstlichen Spinnfasern, nicht
-gekrempelt oder gekämmt oder nicht anders für
-die Spinnerei bearbeitet,
-– chemischen Vormaterialien oder Spinnmasse oder
-– Papier
-oder
-Bedrucken mit mindestens zwei Vor- oder Nachbehandlungen (wie Reinigen, Bleichen, Merzerisieren,
-Thermofixieren, Aufhellen, Kalandrieren, krumpfecht
-Ausrüsten, Fixieren, Dekatieren, Imprägnieren,
-Ausbessern und Noppen), wenn der Wert des verwendeten unbedruckten Gewebes 47,5 % des AbWerk-Preises der hergestellten Ware nicht überschreitet
 
 (4)
 
@@ -5390,35 +5323,25 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-ex Kapitel 51
+oder
 
-Wolle, feine und grobe Tierhaare; Garne und
-Gewebe aus Rosshaar; ausgenommen:
-
-5106 bis 5110
-
-Garne aus Wolle, feinen oder groben Tierhaaren
-oder Rosshaar
-
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware
-Herstellen aus(7)
-– Grège oder Abfällen von Seide, gekrempelt oder
-gekämmt oder anders für die Spinnerei bearbeitet,
-– natürlichen Spinnfasern, nicht gekrempelt oder
-gekämmt oder nicht anders für die Spinnerei bearbeitet,
+– anderen natürlichen Spinnfasern, nicht gekrempelt
+oder gekämmt oder nicht anders für die Spinnerei
+bearbeitet,
 – chemischen Vormaterialien oder Spinnmasse oder
 – Vormaterialien für die Papierherstellung
+5007
 
-5111 bis 5113
-
-Gewebe aus Wolle, feinen oder groben Tierhaaren oder Rosshaar:
-– in Verbindung mit Kautschukfäden
-– andere
+ex Kapitel 51
 
 86
 
-oder
+Gewebe aus Seide, Schappeseide oder Bouretteseide:
+– in Verbindung mit Kautschukfäden
+– andere
+
+Wolle, feine und grobe Tierhaare; Garne und
+Gewebe aus Rosshaar; ausgenommen:
 
 Herstellen aus einfachen Garnen(7)
 Herstellen aus(7)
@@ -5434,6 +5357,8 @@ Bedrucken mit mindestens zwei Vor- oder Nachbehandlungen (wie Reinigen, Bleichen
 Thermofixieren, Aufhellen, Kalandrieren, krumpfecht
 Ausrüsten, Fixieren, Dekatieren, Imprägnieren,
 Ausbessern und Noppen), wenn der Wert des verwendeten unbedruckten Gewebes 47,5 % des AbWerk-Preises der hergestellten Ware nicht überschreitet
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware
 
 (4)
 
@@ -5453,16 +5378,72 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
+5106 bis 5110
+
+Garne aus Wolle, feinen oder groben Tierhaaren
+oder Rosshaar
+
+Herstellen aus(7)
+– Grège oder Abfällen von Seide, gekrempelt oder
+gekämmt oder anders für die Spinnerei bearbeitet,
+– natürlichen Spinnfasern, nicht gekrempelt oder
+gekämmt oder nicht anders für die Spinnerei bearbeitet,
+– chemischen Vormaterialien oder Spinnmasse oder
+– Vormaterialien für die Papierherstellung
+
+5111 bis 5113
+
+Gewebe aus Wolle, feinen oder groben Tierhaaren oder Rosshaar:
+– in Verbindung mit Kautschukfäden
+– andere
+
 ex Kapitel 52
 
+87
+
 Baumwolle; ausgenommen:
+
+oder
+
+Herstellen aus einfachen Garnen(7)
+Herstellen aus(7)
+– Kokosgarnen,
+– natürlichen Fasern,
+– synthetischen oder künstlichen Spinnfasern, nicht
+gekrempelt oder gekämmt oder nicht anders für
+die Spinnerei bearbeitet,
+– chemischen Vormaterialien oder Spinnmasse oder
+– Papier
+oder
+Bedrucken mit mindestens zwei Vor- oder Nachbehandlungen (wie Reinigen, Bleichen, Merzerisieren,
+Thermofixieren, Aufhellen, Kalandrieren, krumpfecht
+Ausrüsten, Fixieren, Dekatieren, Imprägnieren,
+Ausbessern und Noppen), wenn der Wert des verwendeten unbedruckten Gewebes 47,5 % des AbWerk-Preises der hergestellten Ware nicht überschreitet
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware
+
+(4)
+
+0.946.31
+
+Aussenhandel
+
+HS-Position
+
+Beschreibung des Erzeugnisses
+
+Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
+
+(1)
+
+(2)
+
+(3)
 
 5204 bis 5207
 
 Nähgarne und andere Garne aus Baumwolle
 
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware
 Herstellen aus(7)
 – Grège oder Abfällen von Seide, gekrempelt oder
 gekämmt oder anders für die Spinnerei bearbeitet,
@@ -5479,9 +5460,11 @@ Gewebe aus Baumwolle:
 
 ex Kapitel 53
 
-Andere pflanzliche Spinnstoffe; Papiergarne und
+Andere pflanzliche Spinnstoffe; Papiergarne und Herstellen aus Vormaterialien jeder Position, ausgeGewebe aus Papiergarnen; ausgenommen:
+nommen aus Vormaterialien derselben Position wie
+die hergestellte Ware
 
-87
+88
 
 oder
 
@@ -5499,13 +5482,12 @@ Bedrucken mit mindestens zwei Vor- oder Nachbehandlungen (wie Reinigen, Bleichen
 Thermofixieren, Aufhellen, Kalandrieren, krumpfecht
 Ausrüsten, Fixieren, Dekatieren, Imprägnieren,
 Ausbessern und Noppen), wenn der Wert des verwendeten unbedruckten Gewebes 47,5 % des AbWerk-Preises der hergestellten Ware nicht überschreitet
-Herstellen aus Vormaterialien jeder Position, ausge-
 
 (4)
 
 0.946.31
 
-Aussenhandel
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 HS-Position
 
@@ -5519,33 +5501,29 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-Gewebe aus Papiergarnen; ausgenommen:
-
-nommen aus Vormaterialien derselben Position wie
-die hergestellte Ware
-Herstellen aus(7)
-– Grège oder Abfällen von Seide, gekrempelt oder
-gekämmt oder anders für die Spinnerei bearbeitet,
-
 5306 bis 5308
 
 Garne aus anderen pflanzlichen Spinnstoffen;
 Papiergarne
 
-oder
-
+Herstellen aus(7)
+– Grège oder Abfällen von Seide, gekrempelt oder
+gekämmt oder anders für die Spinnerei bearbeitet,
 – natürlichen Spinnfasern, nicht gekrempelt oder
 gekämmt oder nicht anders für die Spinnerei bearbeitet,
 – chemischen Vormaterialien oder Spinnmasse oder
 – Vormaterialien für die Papierherstellung
-5309 bis 5311
 
-88
+5309 bis 5311
 
 Gewebe aus anderen pflanzlichen Spinnstoffen;
 Gewebe aus Papiergarnen:
 – in Verbindung mit Kautschukfäden
 – andere
+
+89
+
+oder
 
 Herstellen aus einfachen Garnen(7)
 Herstellen aus(7)
@@ -5567,7 +5545,7 @@ Ausbessern und Noppen), wenn der Wert des verwendeten unbedruckten Gewebes 47,5 
 
 0.946.31
 
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+Aussenhandel
 
 HS-Position
 
@@ -5609,22 +5587,18 @@ Bedrucken mit mindestens zwei Vor- oder Nachbehandlungen (wie Reinigen, Bleichen
 Thermofixieren, Aufhellen, Kalandrieren, krumpfecht
 Ausrüsten, Fixieren, Dekatieren, Imprägnieren,
 Ausbessern und Noppen), wenn der Wert des verwendeten unbedruckten Gewebes 47,5 % des AbWerk-Preises der hergestellten Ware nicht überschreitet
-5401 bis 5406
-
-5501 bis 5507
-
-89
-
-Synthetische oder künstliche Spinnfasern
-
+5501 bis 5507 Synthetische oder künstliche Spinnfasern
 Herstellen aus chemischen Vormaterialien oder aus
 Spinnmasse
+5401 bis 5406
+
+90
 
 (4)
 
 0.946.31
 
-Aussenhandel
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 HS-Position
 
@@ -5648,24 +5622,19 @@ Herstellen aus(7)
 gekämmt oder anders für die Spinnerei bearbeitet,
 – natürlichen Spinnfasern, nicht gekrempelt oder
 gekämmt oder nicht anders für die Spinnerei bearbeitet,
-
-oder
-
 – chemischen Vormaterialien oder Spinnmasse oder
 – Vormaterialien für die Papierherstellung
+
 5512 bis 5516
-
-ex Kapitel 56
-
-90
 
 Gewebe aus synthetischen oder künstlichen
 Spinnfasern:
 – in Verbindung mit Kautschukfäden
 – andere
 
-Watte, Filze und Vliesstoffe; Spezialgarne;
-Bindfäden, Seile und Taue; Seilerwaren; ausge-
+91
+
+oder
 
 Herstellen aus einfachen Garnen(7)
 Herstellen aus(7)
@@ -5681,14 +5650,12 @@ Bedrucken mit mindestens zwei Vor- oder Nachbehandlungen (wie Reinigen, Bleichen
 Thermofixieren, Aufhellen, Kalandrieren, krumpfecht
 Ausrüsten, Fixieren, Dekatieren, Imprägnieren,
 Ausbessern und Noppen), wenn der Wert des verwendeten unbedruckten Gewebes 47,5 % des AbWerk-Preises der hergestellten Ware nicht überschreitet
-Herstellen aus(7)
-– Kokosgarnen,
 
 (4)
 
 0.946.31
 
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+Aussenhandel
 
 HS-Position
 
@@ -5702,8 +5669,13 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-nommen:
+ex Kapitel 56
 
+Watte, Filze und Vliesstoffe; Spezialgarne;
+Bindfäden, Seile und Taue; Seilerwaren; ausgenommen:
+
+Herstellen aus(7)
+– Kokosgarnen,
 – natürlichen Fasern,
 – chemischen Vormaterialien oder Spinnmasse oder
 – Vormaterialien für die Papierherstellung
@@ -5718,9 +5690,7 @@ mit Lagen versehen:
 
 5604
 
-91
-
-oder
+92
 
 Fäden und Schnüre aus Kautschuk mit einem
 Überzug aus Spinnstoffen; Streifen und dergleichen der Position 5404 oder 5405, Garne aus
@@ -5728,7 +5698,8 @@ Spinnstoffen, mit Kautschuk oder Kunststoff
 getränkt, bestrichen, überzogen oder umhüllt:
 – Kautschukfäden und -kordeln, mit einem
 Überzug aus Spinnstoffen
-– andere
+
+oder
 
 Herstellen aus(7)
 – natürlichen Fasern oder
@@ -5749,74 +5720,6 @@ Herstellen aus(7)
 
 Herstellen aus Kautschukfäden und -kordeln, nicht
 mit einem Überzug aus Spinnstoffen
-Herstellen aus(7)
-
-(4)
-
-0.946.31
-
-Aussenhandel
-
-HS-Position
-
-Beschreibung des Erzeugnisses
-
-Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
-
-(1)
-
-(2)
-
-(3)
-
-oder
-
-– natürlichen Fasern, nicht gekrempelt oder gekämmt oder nicht anders für die Spinnerei bearbeitet,
-– chemischen Vormaterialien oder Spinnmasse oder
-– Vormaterialien für die Papierherstellung
-5605
-
-5606
-
-Kapitel 57
-
-92
-
-Herstellen aus(7)
-– natürlichen Fasern,
-– synthetischen oder künstlichen Spinnfasern, nicht
-gekrempelt oder gekämmt oder nicht anders für
-die Spinnerei bearbeitet,
-– chemischen Vormaterialien oder Spinnmasse oder
-– Vormaterialien für die Papierherstellung
-Gimpen, umsponnene Streifen und dergleichen
-Herstellen aus(7)
-der Position 5404 oder 5405 (ausgenommen
-– natürlichen Fasern,
-Waren der Position 5605 und umsponnene Garne – synthetischen oder künstlichen Spinnfasern, nicht
-aus Rosshaar); Chenillegarne; «Maschengarne»
-gekrempelt oder gekämmt oder nicht anders für
-die Spinnerei bearbeitet,
-– chemischen Vormaterialien oder Spinnmasse oder
-– Vormaterialien für die Papierherstellung
-Metallgarne und metallisierte Garne, auch
-umsponnen, bestehend aus Streifen und dergleichen der Position 5404 oder 5405 oder aus
-Garnen aus Spinnstoffen, in Verbindung mit
-Metall in Form von Fäden, Streifen oder Pulver
-oder mit Metall überzogen
-
-Teppiche und andere Fussbodenbeläge, aus
-Spinnstoffen:
-– aus Nadelfilz
-
-Herstellen aus(7)
-– natürlichen Fasern oder
-– chemischen Vormaterialien oder Spinnmasse
-Jedoch dürfen
-– Monofile aus Polypropylen der Position 5402,
-– Spinnfasern aus Polypropylen der Position 5503
-oder 5506 oder
-– Spinnkabel aus Filamenten aus Polypropylen der
 
 (4)
 
@@ -5836,13 +5739,83 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
+oder
+
+Herstellen aus(7)
+– natürlichen Fasern, nicht gekrempelt oder gekämmt oder nicht anders für die Spinnerei bearbeitet,
+– chemischen Vormaterialien oder Spinnmasse oder
+– Vormaterialien für die Papierherstellung
+Metallgarne und metallisierte Garne, auch
+Herstellen aus(7)
+umsponnen, bestehend aus Streifen und derglei- – natürlichen Fasern,
+chen der Position 5404 oder 5405 oder aus
+– synthetischen oder künstlichen Spinnfasern, nicht
+Garnen aus Spinnstoffen, in Verbindung mit
+gekrempelt oder gekämmt oder nicht anders für
+Metall in Form von Fäden, Streifen oder Pulver
+die Spinnerei bearbeitet,
+oder mit Metall überzogen
+– chemischen Vormaterialien oder Spinnmasse oder
+– Vormaterialien für die Papierherstellung
+Gimpen, umsponnene Streifen und dergleichen
+Herstellen aus(7)
+der Position 5404 oder 5405 (ausgenommen
+– natürlichen Fasern,
+Waren der Position 5605 und umsponnene Garne – synthetischen oder künstlichen Spinnfasern, nicht
+aus Rosshaar); Chenillegarne; «Maschengarne»
+gekrempelt oder gekämmt oder nicht anders für
+die Spinnerei bearbeitet,
+– chemischen Vormaterialien oder Spinnmasse oder
+– Vormaterialien für die Papierherstellung
+– andere
+
+5605
+
+5606
+
+Kapitel 57
+
+93
+
+Teppiche und andere Fussbodenbeläge, aus
+Spinnstoffen:
+– aus Nadelfilz
+
+Herstellen aus(7)
+– natürlichen Fasern oder
+– chemischen Vormaterialien oder Spinnmasse
+Jedoch dürfen
+– Monofile aus Polypropylen der Position 5402,
+– Spinnfasern aus Polypropylen der Position 5503
+oder 5506 oder
+– Spinnkabel aus Filamenten aus Polypropylen der
+Position 5501,
+
+(4)
+
+0.946.31
+
+Aussenhandel
+
+HS-Position
+
+Beschreibung des Erzeugnisses
+
+Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
+
+(1)
+
+(2)
+
+(3)
+
 – aus anderem Filz
 
 – andere
 
 ex Kapitel 58
 
-93
+94
 
 Spezialgewebe; getuftete Spinnstofferzeugnisse;
 Spitzen; Tapisserien; Posamentierwaren; Stickereien; ausgenommen:
@@ -5851,7 +5824,6 @@ Spitzen; Tapisserien; Posamentierwaren; Stickereien; ausgenommen:
 
 oder
 
-Position 5501,
 bei denen jeweils eine Faser oder ein Filament einen
 Titer von weniger als 9 dtex aufweist, verwendet
 werden, wenn ihr Gesamtwert 40 % des Ab-WerkPreises der hergestellten Ware nicht überschreitet
@@ -5883,7 +5855,7 @@ die Spinnerei bearbeitet, oder
 
 0.946.31
 
-Aussenhandel
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 HS-Position
 
@@ -5905,7 +5877,7 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 5902
 
-94
+95
 
 Tapisserien, handgewebt (Gobelins, Flandrische
 Gobelins, Aubusson, Beauvais und Ähnliche),
@@ -5929,9 +5901,9 @@ aus Vormaterialien derselben Position wie die
 hergestellte Ware und
 – bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
+Herstellen aus Garnen
 
 Gewebe, mit Leim oder stärkehaltigen Stoffen
-Herstellen aus Garnen
 bestrichen, von der zum Einbinden von Büchern,
 zum Herstellen von Futteralen, Kartonagen oder
 zu ähnlichen Zwecken verwendeten Art; Pausleinwand; präparierte Malleinwand; Bougram
@@ -5941,12 +5913,13 @@ Nylon oder anderen Polyamiden, Polyestern oder
 Viskose:
 – mit einem Anteil an textilen Vormaterialien
 Herstellen aus Garnen
+von nicht mehr als 90 GHT
 
 (4)
 
 0.946.31
 
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+Aussenhandel
 
 HS-Position
 
@@ -5960,10 +5933,7 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-von nicht mehr als 90 GHT
 – andere
-
-oder
 
 Herstellen aus chemischen Vormaterialien oder aus
 Spinnmasse
@@ -5974,6 +5944,8 @@ Thermofixieren, Aufhellen, Kalandrieren, krumpfecht
 Ausrüsten, Fixieren, Dekatieren, Imprägnieren,
 Ausbessern und Noppen), wenn der Wert des verwendeten unbedruckten Gewebes 47,5 % des AbWerk-Preises der hergestellten Ware nicht überschreitet
 Herstellen aus Garnen(7)
+
+oder
 
 5903
 
@@ -5996,19 +5968,16 @@ Herstellen aus(7)
 gekrempelt oder gekämmt oder nicht anders für
 die Spinnerei bearbeitet, oder
 – chemischen Vormaterialien oder Spinnmasse
-oder
-Bedrucken mit mindestens zwei Vor- oder Nachbehandlungen (wie Reinigen, Bleichen, Merzerisieren,
-Thermofixieren, Aufhellen, Kalandrieren, krumpfecht
 
 5905
 
-95
+96
 
 (4)
 
 0.946.31
 
-Aussenhandel
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 HS-Position
 
@@ -6024,15 +5993,16 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 oder
 
+oder
+Bedrucken mit mindestens zwei Vor- oder Nachbehandlungen (wie Reinigen, Bleichen, Merzerisieren,
+Thermofixieren, Aufhellen, Kalandrieren, krumpfecht
 Ausrüsten, Fixieren, Dekatieren, Imprägnieren,
 Ausbessern und Noppen), wenn der Wert des verwendeten unbedruckten Gewebes 47,5 % des AbWerk-Preises der hergestellten Ware nicht überschreitet
 5906
 
 5907
 
-5908
-
-96
+97
 
 Kautschutierte Gewebe, andere als solche der
 Position 5902:
@@ -6043,9 +6013,6 @@ von mehr als 90 GHT
 – andere
 Andere Gewebe, getränkt, bestrichen oder
 überzogen; bemalte Gewebe für Theaterdekorationen, Atelierhintergründe oder dergleichen
-
-Dochte, gewebt, geflochten, gewirkt oder gestrickt, aus Spinnstoffen, für Lampen, Kocher,
-Feuerzeuge, Kerzen oder dergleichen; Glüh-
 
 Herstellen aus(7)
 – natürlichen Fasern,
@@ -6066,7 +6033,7 @@ Ausbessern und Noppen), wenn der Wert des verwendeten unbedruckten Gewebes 47,5 
 
 0.946.31
 
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+Aussenhandel
 
 HS-Position
 
@@ -6080,13 +6047,17 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-strümpfe und schlauchförmige Gewirke oder
+5908
+
+Dochte, gewebt, geflochten, gewirkt oder gestrickt, aus Spinnstoffen, für Lampen, Kocher,
+Feuerzeuge, Kerzen oder dergleichen; Glühstrümpfe und schlauchförmige Gewirke oder
 Gestricke für Glühstrümpfe, auch getränkt:
 – Glühstrümpfe, getränkt
 – andere
+
 5909 bis 5911
 
-97
+98
 
 Waren des technischen Bedarfs aus Spinnstoffen:
 – Polierscheiben und -ringe, andere als aus Filz
@@ -6115,19 +6086,16 @@ getränkt oder überzogen mit Phenolharz,
 – Garne aus aromatischem Polyamid, hergestellt
 durch Polykondensation von Metaphenylendiamin und Isophthalsäure,
 – Monofile aus Polytetrafluorethylen(8),
-– Garne aus synthetischen Spinnfasern aus
-Poly(p-Phenylenterephthalamid),
+– Garne aus synthetischen Spinnfasern aus Poly(p-Phenylenterephthalamid),
 – Garne aus Glasfasern, bestrichen mit Phenoplast und umsponnen mit Acrylfasern(8),
 – Monofile aus Copolyester, aus einem Polyester, einem Terephthalsäureharz, 1,4Cyclohexandiethanol und Isophthalsäure bestehend,
 – natürlichen Fasern,
-– synthetischen oder künstlichen Spinnfasern,
-nicht gekrempelt oder gekämmt oder nicht anders für die Spinnerei bearbeitet, oder
 
 (4)
 
 0.946.31
 
-Aussenhandel
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 HS-Position
 
@@ -6155,14 +6123,12 @@ sonstiges Zusammenfügen von zwei oder
 mehr zugeschnittenen oder abgepassten gewirkten oder gestrickten Teilen
 – andere
 
-ex Kapitel 62
-
-98
-
-Bekleidung und Bekleidungszubehör, ausgenommen aus Gewirken oder Gestricken, ausgenommen:
+99
 
 oder
 
+– synthetischen oder künstlichen Spinnfasern,
+nicht gekrempelt oder gekämmt oder nicht anders für die Spinnerei bearbeitet, oder
 – chemischen Vormaterialien oder Spinnmasse
 Herstellen aus(7)
 – Kokosgarnen,
@@ -6186,80 +6152,6 @@ Herstellen aus(7)
 gekrempelt oder gekämmt oder nicht anders für
 die Spinnerei bearbeitet, oder
 – chemischen Vormaterialien oder Spinnmasse
-Herstellen aus Garnen(7) (9)
-
-(4)
-
-0.946.31
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-HS-Position
-
-Beschreibung des Erzeugnisses
-
-Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
-
-(1)
-
-(2)
-
-(3)
-
-ex 6202,
-ex 6204,
-ex 6206,
-ex 6209 und
-ex 6211
-
-Bekleidung für Frauen, Mädchen oder Kleinkinder, bestickt; anderes konfektioniertes Bekleidungszubehör für Kleinkinder, bestickt
-
-Herstellen aus Garnen(9)
-oder
-Herstellen aus nicht bestickten Geweben, wenn der
-Wert der verwendeten nicht bestickten Gewebe 40 %
-des Ab-Werk-Preises der hergestellten Ware nicht
-überschreitet(9)
-
-ex 6210 und
-ex 6216
-
-Feuerschutzausrüstung aus Geweben, mit einer
-Folie aus aluminisiertem Polyester überzogen
-
-Herstellen aus Garnen(9)
-oder
-Herstellen aus nicht überzogenen Geweben, wenn der
-Wert der verwendeten nicht überzogenen Gewebe
-40 % des Ab-Werk-Preises der hergestellten Ware
-nicht überschreitet(9)
-
-6213 und 6214 Taschentücher, Ziertaschentücher, Schals,
-Umschlagtücher, Halstücher, Kragenschoner,
-Kopftücher, Schleier und ähnliche Waren:
-– bestickt
-
-– andere
-
-99
-
-oder
-
-Herstellen aus rohen, einfachen Garnen(7) (9)
-oder
-Herstellen aus nicht bestickten Geweben, wenn der
-Wert der verwendeten nicht bestickten Gewebe 40 %
-des Ab-Werk-Preises der hergestellten Ware nicht
-überschreitet(9)
-Herstellen aus rohen, einfachen Garnen(7) (9)
-oder
-Bedrucken mit mindestens zwei Vor- oder Nachbehandlungen (wie Reinigen, Bleichen, Merzerisieren,
-Thermofixieren, Aufhellen, Kalandrieren, krumpfecht
-Ausrüsten, Fixieren, Dekatieren, Imprägnieren,
-Ausbessern und Noppen), wenn der Wert alles
-verwendeten unbedruckten Gewebes der Positionen
-6213 und 6214 47,5 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
 
 (4)
 
@@ -6279,6 +6171,83 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
+ex Kapitel 62
+
+Bekleidung und Bekleidungszubehör, ausgenommen aus Gewirken oder Gestricken, ausgenommen:
+Bekleidung für Frauen, Mädchen oder Kleinkinder, bestickt; anderes konfektioniertes Bekleidungszubehör für Kleinkinder, bestickt
+
+Herstellen aus Garnen(7) (9)
+
+ex 6202,
+ex 6204,
+ex 6206,
+ex 6209 und
+ex 6211
+ex 6210 und
+ex 6216
+
+Feuerschutzausrüstung aus Geweben, mit einer
+Folie aus aluminisiertem Polyester überzogen
+
+6213 und 6214 Taschentücher, Ziertaschentücher, Schals,
+Umschlagtücher, Halstücher, Kragenschoner,
+Kopftücher, Schleier und ähnliche Waren:
+– bestickt
+
+100
+
+oder
+
+Herstellen aus Garnen(9)
+oder
+Herstellen aus nicht bestickten Geweben, wenn der
+Wert der verwendeten nicht bestickten Gewebe 40 %
+des Ab-Werk-Preises der hergestellten Ware nicht
+überschreitet(9)
+Herstellen aus Garnen(9)
+oder
+Herstellen aus nicht überzogenen Geweben, wenn der
+Wert der verwendeten nicht überzogenen Gewebe
+40 % des Ab-Werk-Preises der hergestellten Ware
+nicht überschreitet(9)
+
+Herstellen aus rohen, einfachen Garnen(7) (9)
+oder
+Herstellen aus nicht bestickten Geweben, wenn der
+Wert der verwendeten nicht bestickten Gewebe 40 %
+des Ab-Werk-Preises der hergestellten Ware nicht
+überschreitet(9)
+
+(4)
+
+0.946.31
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
+HS-Position
+
+Beschreibung des Erzeugnisses
+
+Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
+
+(1)
+
+(2)
+
+(3)
+
+– andere
+
+Herstellen aus rohen, einfachen Garnen(7) (9)
+oder
+Bedrucken mit mindestens zwei Vor- oder Nachbehandlungen (wie Reinigen, Bleichen, Merzerisieren,
+Thermofixieren, Aufhellen, Kalandrieren, krumpfecht
+Ausrüsten, Fixieren, Dekatieren, Imprägnieren,
+Ausbessern und Noppen), wenn der Wert alles
+verwendeten unbedruckten Gewebes der Positionen
+6213 und 6214 47,5 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+
 6217
 
 Anderes konfektioniertes Bekleidungszubehör;
@@ -6292,17 +6261,7 @@ einer Folie aus aluminisiertem Polyester
 – Einlagen für Kragen und Manschetten,
 zugeschnitten
 
-– andere
-ex Kapitel 63
-6301 bis 6304
-
-100
-
-Andere konfektionierte Spinnstoffwaren; Warenzusammenstellungen; Altwaren und Lumpen;
-ausgenommen:
-Decken, Bettwäsche usw.; Gardinen usw.;
-andere Waren zur Innenausstattung:
-– aus Filz oder Vliesstoffen
+101
 
 oder
 
@@ -6324,85 +6283,6 @@ aus Vormaterialien derselben Position wie die
 hergestellte Ware und
 – bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
-Herstellen aus Garnen(9)
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware
-Herstellen aus(7)
-– natürlichen Fasern oder
-– chemischen Vormaterialien oder Spinnmasse
-
-(4)
-
-0.946.31
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-HS-Position
-
-Beschreibung des Erzeugnisses
-
-Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
-
-(1)
-
-(2)
-
-(3)
-
-– andere
-– bestickt
-
-6305
-
-6306
-
-6307
-6308
-
-101
-
-– andere
-Säcke und Beutel zu Verpackungszwecken
-
-Planen und Markisen; Zelte; Segel für Wasserfahrzeuge, für Surfbretter und für Landfahrzeuge; Campingausrüstungen:
-– aus Vliesstoffen
-– andere
-Andere konfektionierte Waren, einschliesslich
-Schnittmuster zum Herstellen von Bekleidung
-Warenzusammenstellungen, aus Geweben und
-Garn, auch mit Zubehör, für die Herstellung von
-Teppichen, Tapisserien, bestickten Tischdecken
-oder Servietten oder ähnlichen Spinnstoffwaren,
-in Aufmachungen für den Einzelverkauf
-
-oder
-
-Herstellen aus rohen, einfachen Garnen(9) (10)
-oder
-Herstellen aus nicht bestickten Geweben (andere als
-gewirkte oder gestrickte), wenn der Wert der verwendeten nicht bestickten Gewebe 40 % des Ab-WerkPreises der hergestellten Ware nicht überschreitet
-Herstellen aus rohen, einfachen Garnen(9) (10)
-Herstellen aus(7)
-– natürlichen Fasern,
-– synthetischen oder künstlichen Spinnfasern, nicht
-gekrempelt oder gekämmt oder nicht anders für
-die Spinnerei bearbeitet, oder
-– chemischen Vormaterialien oder Spinnmasse
-
-Herstellen aus(7) (9)
-– natürlichen Fasern oder
-– chemischen Vormaterialien oder Spinnmasse
-Herstellen aus rohen, einfachen Garnen(7) (9)
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 40 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-Jede Ware in der Warenzusammenstellung muss die
-Regel erfüllen, die anzuwenden wäre, wenn sie nicht
-in der Warenzusammenstellung enthalten wäre.
-Jedoch dürfen Waren ohne Ursprungseigenschaft
-verwendet werden, wenn ihr Gesamtwert 15 v.H. des
-Ab-Werk-Preises der Warenzusammenstellung nicht
-überschreitet
 
 (4)
 
@@ -6422,59 +6302,59 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-ex Kapitel 64
+– andere
 
-Schuhe, Gamaschen und ähnliche Waren;
-Teile davon, ausgenommen:
+Herstellen aus Garnen(9)
 
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Zusammensetzungen aus Schuhoberteilen, die mit einer Brandsohle oder anderen Bodenteilen verbunden sind, der Position 6406
+Andere konfektionierte Spinnstoffwaren; Warenzusammenstellungen; Altwaren und Lumpen;
+ausgenommen:
+Decken, Bettwäsche usw.; Gardinen usw.;
+andere Waren zur Innenausstattung:
+– aus Filz oder Vliesstoffen
 
-6406
-
-Schuhteile (einschliesslich Schuhoberteile, auch Herstellen aus Vormaterialien jeder Position, ausgean Sohlen befestigt, nicht jedoch an Laufsohlen); nommen aus Vormaterialien derselben Position wie
-Einlegesohlen, Fersenstücke und ähnliche
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
 die hergestellte Ware
-herausnehmbare Waren; Gamaschen und ähnliche Waren sowie Teile davon
 
-ex Kapitel 65
+ex Kapitel 63
+6301 bis 6304
 
-Kopfbedeckungen und Teile davon, ausgenommen:
+– andere
+– bestickt
 
-6505
+6305
 
-ex Kapitel 66
-6601
+6306
 
-Kapitel 67
+– andere
+Säcke und Beutel zu Verpackungszwecken
+
+Planen und Markisen; Zelte; Segel für Wasserfahrzeuge, für Surfbretter und für Landfahrzeuge; Campingausrüstungen:
+– aus Vliesstoffen
+– andere
 
 102
 
 oder
 
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware
-Hüte und andere Kopfbedeckungen, gewirkt oder Herstellen aus Garnen oder Spinnfasern(9)
-gestrickt oder aus einem oder mehreren Stücken
-(ausgenommen Streifen) von Spitzen, Filz oder
-anderen Spinnstofferzeugnissen hergestellt, auch
-ausgestattet; Haarnetze aus Stoffen aller Art,
-auch ausgestattet
-Regenschirme, Sonnenschirme, Gehstöcke,
-Sitzstöcke, Peitschen, Reitpeitschen und Teile
-davon, ausgenommen:
-Regenschirme und Sonnenschirme (einschliesslich Stockschirme, Gartenschirme und ähnliche
-Waren)
+Herstellen aus(7)
+– natürlichen Fasern oder
+– chemischen Vormaterialien oder Spinnmasse
+Herstellen aus rohen, einfachen Garnen(9) (10)
+oder
+Herstellen aus nicht bestickten Geweben (andere als
+gewirkte oder gestrickte), wenn der Wert der verwendeten nicht bestickten Gewebe 40 % des Ab-WerkPreises der hergestellten Ware nicht überschreitet
+Herstellen aus rohen, einfachen Garnen(9) (10)
+Herstellen aus(7)
+– natürlichen Fasern,
+– synthetischen oder künstlichen Spinnfasern, nicht
+gekrempelt oder gekämmt oder nicht anders für
+die Spinnerei bearbeitet, oder
+– chemischen Vormaterialien oder Spinnmasse
 
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 50 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-
-Zugerichtete Federn und Daunen und Waren aus
-Federn oder Daunen; künstliche Blumen; Waren
-
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+Herstellen aus(7) (9)
+– natürlichen Fasern oder
+– chemischen Vormaterialien oder Spinnmasse
+Herstellen aus rohen, einfachen Garnen(7) (9)
 
 (4)
 
@@ -6494,8 +6374,100 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
+6307
+
+Andere konfektionierte Waren, einschliesslich
+Schnittmuster zum Herstellen von Bekleidung
+
+6308
+
+Warenzusammenstellungen, aus Geweben und
+Garn, auch mit Zubehör, für die Herstellung von
+Teppichen, Tapisserien, bestickten Tischdecken
+oder Servietten oder ähnlichen Spinnstoffwaren,
+in Aufmachungen für den Einzelverkauf
+
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 40 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+Jede Ware in der Warenzusammenstellung muss die
+Regel erfüllen, die anzuwenden wäre, wenn sie nicht
+in der Warenzusammenstellung enthalten wäre.
+Jedoch dürfen Waren ohne Ursprungseigenschaft
+verwendet werden, wenn ihr Gesamtwert 15 v.H. des
+Ab-Werk-Preises der Warenzusammenstellung nicht
+überschreitet
+
+ex Kapitel 64
+
+Schuhe, Gamaschen und ähnliche Waren; Teile davon, ausgenommen:
+
+oder
+
+6406
+
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Zusammensetzungen aus Schuhoberteilen, die mit einer Brandsohle oder anderen Bodenteilen verbunden sind, der Position 6406
+Schuhteile (einschliesslich Schuhoberteile, auch Herstellen aus Vormaterialien jeder Position, ausgean Sohlen befestigt, nicht jedoch an Laufsohlen); nommen aus Vormaterialien derselben Position wie
+Einlegesohlen, Fersenstücke und ähnliche
+die hergestellte Ware
+herausnehmbare Waren; Gamaschen und ähnliche Waren sowie Teile davon
+
+ex Kapitel 65
+
+Kopfbedeckungen und Teile davon, ausgenommen:
+
+6505
+
+103
+
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware
+Hüte und andere Kopfbedeckungen, gewirkt oder Herstellen aus Garnen oder Spinnfasern(9)
+gestrickt oder aus einem oder mehreren Stücken
+(ausgenommen Streifen) von Spitzen, Filz oder
+anderen Spinnstofferzeugnissen hergestellt, auch
+ausgestattet; Haarnetze aus Stoffen aller Art,
+auch ausgestattet
+
+(4)
+
+0.946.31
+
+Aussenhandel
+
+HS-Position
+
+Beschreibung des Erzeugnisses
+
+Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
+
+(1)
+
+(2)
+
+(3)
+
+ex Kapitel 66
+
+Regenschirme, Sonnenschirme, Gehstöcke,
+Sitzstöcke, Peitschen, Reitpeitschen und Teile
+davon, ausgenommen:
+Regenschirme und Sonnenschirme (einschliesslich Stockschirme, Gartenschirme und ähnliche
+Waren)
+
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 50 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+
+Kapitel 67
+
+Zugerichtete Federn und Daunen und Waren aus
+Federn oder Daunen; künstliche Blumen; Waren
 aus Menschenhaaren
 
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
 die hergestellte Ware
 
 ex Kapitel 68
@@ -6515,9 +6487,11 @@ Waren aus Tonschiefer oder aus Pressschiefer
 Waren aus Asbest oder aus Mischungen auf der
 Grundlage von Asbest oder auf der Grundlage
 von Asbest und Magnesiumcarbonat
-Herstellen aus bearbeitetem Glimmer (einschliesslich
-Waren aus Glimmer, einschliesslich agglomerierter oder rekonstituierter Glimmer, auf Unter- agglomeriertem oder rekonstituiertem Glimmer)
+Waren aus Glimmer, einschliesslich agglomeHerstellen aus bearbeitetem Glimmer (einschliesslich
+rierter oder rekonstituierter Glimmer, auf Unter- agglomeriertem oder rekonstituiertem Glimmer)
 lagen aus Papier, Pappe oder aus anderen Stoffen
+
+6601
 
 ex 6814
 
@@ -6534,98 +6508,10 @@ ex Kapitel 70
 
 Glas und Glaswaren, ausgenommen:
 
-ex 7003,
-ex 7004 und
-ex 7005
-7006
-
-Glas mit absorbierender Schicht
-
 Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
 die hergestellte Ware
-Herstellen aus Vormaterialien der Position 7001
-
-103
-
-Glas der Position 7003, 7004 oder 7005, gebogen, mit bearbeiteten Kanten, graviert, gelocht,
-emailliert oder anders bearbeitet, jedoch weder
-gerahmt noch in Verbindung mit anderen Stoffen:
-– Glasplatten (Substrate) von einer dielektrischen Metallschicht überzogen, nach den
-Normen des SEMII Halbleiter(11)
-
-Herstellen aus Glasplatten (Substraten) der Position
-7006
-
-(4)
-
-0.946.31
-
-Aussenhandel
-
-HS-Position
-
-Beschreibung des Erzeugnisses
-
-Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
-
-(1)
-
-(2)
-
-(3)
-
-7007
-7008
-7009
-7010
-
-– andere
-Herstellen aus Vormaterialien der Position 7001
-Vorgespanntes Einschichten- Sicherheitsglas und Herstellen aus Vormaterialien der Position 7001
-Mehrschichten-Sicherheitsglas (Verbundglas)
-Mehrschichtige Isolierverglasungen
-Herstellen aus Vormaterialien der Position 7001
-Spiegel aus Glas, auch gerahmt, einschliesslich
-Rückspiegel
-Flaschen, Glasballons, Korbflaschen, Flakons,
-Krüge, Töpfe, Röhrchen, Ampullen und andere
-Behältnisse aus Glas, zu Transport- oder Verpackungszwecken; Konservengläser; Stopfen,
-Deckel und andere Verschlüsse, aus Glas
-
-7013
-
-Glaswaren zur Verwendung bei Tisch, in der
-Küche, bei der Toilette, im Büro, zur Innenausstattung oder zu ähnlichen Zwecken (ausgenommen Waren der Position 7010 oder 7018)
-
-ex 7019
-
-Waren aus Glasfasern (ausgenommen Garne)
 
 104
-
-oder
-
-Herstellen aus Vormaterialien der Position 7001
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware
-oder
-Schleifen von Glaswaren, wenn der Gesamtwert der
-verwendeten nicht geschliffenen Glaswaren 50 % des
-Ab-Werk-Preises der hergestellten Ware nicht
-überschreitet
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware
-oder
-Schleifen von Glaswaren, wenn der Gesamtwert der
-verwendeten nicht geschliffenen Glaswaren 50 % des
-Ab-Werk-Preises der hergestellten Ware nicht
-überschreitet
-oder
-mit der Hand ausgeführtes Verzieren (ausgenommen
-Siebdruck) von mundgeblasenen Glaswaren, wenn
-der Gesamtwert der verwendeten mundgeblasenen
-Glaswaren 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet
-Herstellen aus
 
 (4)
 
@@ -6645,59 +6531,53 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-oder
+ex 7003,
+ex 7004 und
+ex 7005
+7006
 
-– ungefärbten Glasstapelfasern, Glasseidensträngen
-(Rovings) oder Garnen, geschnittenem Textilglas
-oder
-– Glaswolle
-ex Kapitel 71
+Glas mit absorbierender Schicht
 
-ex 7101
-ex 7102,
-ex 7103 und
-ex 7104
-7106, 7108
-und 7110
+Herstellen aus Vormaterialien der Position 7001
 
-ex 7107,
-ex 7109 und
+7007
+7008
+7009
+7010
 
 105
 
-Echte Perlen oder Zuchtperlen, Edelsteine oder
-Schmucksteine, Edelmetalle, Edelmetallplattierungen und Waren daraus; Fantasieschmuck;
-Münzen; ausgenommen:
-Echte Perlen oder Zuchtperlen, einheitlich
-zusammengestellt, zur Erleichterung der Versendung vorübergehend aufgereiht
-Edelsteine und Schmucksteine (natürliche,
-synthetische oder rekonstituierte), bearbeitet
+Glas der Position 7003, 7004 oder 7005, gebogen, mit bearbeiteten Kanten, graviert, gelocht,
+emailliert oder anders bearbeitet, jedoch weder
+gerahmt noch in Verbindung mit anderen Stoffen:
+– Glasplatten (Substrate) von einer dielektrischen Metallschicht überzogen, nach den
+Normen des SEMII Halbleiter(11)
+– andere
+Vorgespanntes Einschichten- Sicherheitsglas und
+Mehrschichten-Sicherheitsglas (Verbundglas)
+Mehrschichtige Isolierverglasungen
+Spiegel aus Glas, auch gerahmt, einschliesslich
+Rückspiegel
+Flaschen, Glasballons, Korbflaschen, Flakons,
+Krüge, Töpfe, Röhrchen, Ampullen und andere
+Behältnisse aus Glas, zu Transport- oder Verpackungszwecken; Konservengläser; Stopfen,
+Deckel und andere Verschlüsse, aus Glas
 
+oder
+
+Herstellen aus Glasplatten (Substraten) der Position
+7006
+Herstellen aus Vormaterialien der Position 7001
+Herstellen aus Vormaterialien der Position 7001
+Herstellen aus Vormaterialien der Position 7001
+Herstellen aus Vormaterialien der Position 7001
 Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
 die hergestellte Ware
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 50 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-Herstellen aus nicht bearbeiteten Edelsteinen oder
-Schmucksteinen
-
-Edelmetalle:
-– in Rohform
-
-– als Halbzeug oder Pulver
-Metalle, mit Edelmetallen plattiert, als Halbzeug
-
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Position 7106, 7108
-oder 7110
 oder
-elektrolytisches, thermisches oder chemisches Trennen von Edelmetallen der Position 7106, 7108 oder
-7110
-oder
-Legieren von Edelmetallen der Position 7106, 7108
-oder 7110 untereinander oder mit unedlen Metallen
-Herstellen aus Edelmetallen in Rohform
-Herstellen aus mit Edelmetallen plattierten Metallen,
-in Rohform
+Schleifen von Glaswaren, wenn der Gesamtwert der
+verwendeten nicht geschliffenen Glaswaren 50 % des
+Ab-Werk-Preises der hergestellten Ware nicht
+überschreitet
 
 (4)
 
@@ -6717,18 +6597,116 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-Waren aus echten Perlen oder Zuchtperlen, aus
-Edelsteinen oder Schmucksteinen (natürlichen,
-synthetischen oder rekonstituierten)
+7013
 
+Glaswaren zur Verwendung bei Tisch, in der
+Küche, bei der Toilette, im Büro, zur Innenausstattung oder zu ähnlichen Zwecken (ausgenommen Waren der Position 7010 oder 7018)
+
+ex 7019
+
+Waren aus Glasfasern (ausgenommen Garne)
+
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware
+oder
+Schleifen von Glaswaren, wenn der Gesamtwert der
+verwendeten nicht geschliffenen Glaswaren 50 % des
+Ab-Werk-Preises der hergestellten Ware nicht
+überschreitet
+oder
+mit der Hand ausgeführtes Verzieren (ausgenommen
+Siebdruck) von mundgeblasenen Glaswaren, wenn
+der Gesamtwert der verwendeten mundgeblasenen
+Glaswaren 50 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet
+Herstellen aus
+– ungefärbten Glasstapelfasern, Glasseidensträngen
+(Rovings) oder Garnen, geschnittenem Textilglas
+oder
+– Glaswolle
+
+ex Kapitel 71
+
+Echte Perlen oder Zuchtperlen, Edelsteine oder
+Schmucksteine, Edelmetalle, Edelmetallplattierungen und Waren daraus; Fantasieschmuck;
+Münzen; ausgenommen:
+Echte Perlen oder Zuchtperlen, einheitlich
+zusammengestellt, zur Erleichterung der Versendung vorübergehend aufgereiht
+Edelsteine und Schmucksteine (natürliche,
+synthetische oder rekonstituierte), bearbeitet
+
+ex 7101
+ex 7102,
+ex 7103 und
+ex 7104
+
+106
+
+oder
+
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware
 Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 50 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
+Herstellen aus nicht bearbeiteten Edelsteinen oder
+Schmucksteinen
 
+(4)
+
+0.946.31
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
+HS-Position
+
+Beschreibung des Erzeugnisses
+
+Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
+
+(1)
+
+(2)
+
+(3)
+
+7106, 7108
+und 7110
+
+Edelmetalle:
+
+ex 7107,
+ex 7109 und
+ex 7111
+7116
 7117
 
+107
+
+– in Rohform
+
+– als Halbzeug oder Pulver
+Metalle, mit Edelmetallen plattiert, als Halbzeug
+Waren aus echten Perlen oder Zuchtperlen, aus
+Edelsteinen oder Schmucksteinen (natürlichen,
+synthetischen oder rekonstituierten)
 Fantasieschmuck
 
+oder
+
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Position 7106, 7108
+oder 7110
+oder
+elektrolytisches, thermisches oder chemisches Trennen von Edelmetallen der Position 7106, 7108 oder
+7110
+oder
+Legieren von Edelmetallen der Position 7106, 7108
+oder 7110 untereinander oder mit unedlen Metallen
+Herstellen aus Edelmetallen in Rohform
+Herstellen aus mit Edelmetallen plattierten Metallen,
+in Rohform
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 50 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
 Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
 die hergestellte Ware
 oder
@@ -6736,12 +6714,27 @@ Herstellen aus Teilen aus unedlen Metallen, nicht
 vergoldet, versilbert oder platiniert, wenn der Wert
 aller verwendeten Vormaterialien 50 % des AbWerk-Preises der hergestellten Ware nicht überschreitet
 
+(4)
+
+0.946.31
+
+Aussenhandel
+
+HS-Position
+
+Beschreibung des Erzeugnisses
+
+Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
+
+(1)
+
+(2)
+
+(3)
+
 ex Kapitel 72
 
 Eisen und Stahl; ausgenommen:
-
-ex 7111
-7116
 
 7207
 7208 bis 7216
@@ -6749,8 +6742,19 @@ ex 7111
 ex 7218, 7219
 bis 7222
 7223
+ex 7224, 7225
+bis 7228
 
-106
+7229
+ex Kapitel 73
+
+Waren aus Eisen oder Stahl, ausgenommen:
+
+ex 7301
+
+Spundwanderzeugnisse
+
+108
 
 oder
 
@@ -6769,6 +6773,19 @@ draht, Stabstahl und Profile aus nicht rostendem (Ingots) oder anderen Rohformen
 Stahl
 Draht aus nicht rostendem Stahl
 Herstellen aus Halbzeug aus nicht rostendem Stahl
+der Position 7218
+Halbzeug, flachgewalzte Erzeugnisse, Walzdraht Herstellen aus Stahl in Rohblöcken (Ingots) oder
+und Stabstahl, warmgewalzt, in Ringen regellos anderen Rohformen der Position 7206, 7218 oder
+7224
+aufgehaspelt; Profile, aus anderem legierten
+Stahl; Hohlbohrerstäbe aus legiertem oder nicht
+legiertem Stahl
+Draht aus anderem legierten Stahl
+Herstellen aus Halbzeug aus anderem legierten Stahl
+der Position 7224
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware
+Herstellen aus Vormaterialien der Position 7206
 
 (4)
 
@@ -6788,26 +6805,8 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-ex 7224, 7225
-bis 7228
-
-7229
-
-Halbzeug, flachgewalzte Erzeugnisse, Walzdraht
-und Stabstahl, warmgewalzt, in Ringen regellos
-aufgehaspelt; Profile, aus anderem legierten
-Stahl; Hohlbohrerstäbe aus legiertem oder nicht
-legiertem Stahl
-Draht aus anderem legierten Stahl
-
-ex Kapitel 73
-
-Waren aus Eisen oder Stahl, ausgenommen:
-
-ex 7301
 7302
 
-Spundwanderzeugnisse
 Oberbaumaterial für Bahnen, aus Eisen oder
 Stahl, wie Schienen, Leitschienen und Zahnstangen, Weichenzungen, Herzstücke, Zungenverbindungsstangen und anderes Material für
 Kreuzungen oder Weichen, Bahnschwellen,
@@ -6821,6 +6820,16 @@ Rohrverbindungsstücke aus nicht rostendem
 Stahl (ISO Nr. X5CrNiMo 1712), aus mehreren
 Teilen bestehend
 Konstruktionen und Konstruktionsteile (z.B.
+Brücken und Brückenelemente, Schleusentore,
+Türme, Gittermaste, Gerüste, Dächer, Dachstühle, Tore, Türen, Fenster und deren Rahmen und
+Verkleidungen, Tor- und Türschwellen, Tür- und
+Fensterläden, Geländer, Pfeiler, Säulen), aus
+Eisen oder Stahl, ausgenommen vorgefertigte
+Gebäude der Position 9406; zu Konstruktionszwecken vorgearbeitete Bleche, Stäbe, Profile,
+Rohre und dergleichen, aus Eisen oder Stahl
+Gleitschutzketten
+
+Herstellen aus Vormaterialien der Position 7206
 
 7304, 7305
 und 7306
@@ -6828,27 +6837,23 @@ ex 7307
 
 7308
 
-107
+ex 7315
+
+109
 
 oder
-
-der Position 7218
-Herstellen aus Stahl in Rohblöcken (Ingots) oder
-anderen Rohformen der Position 7206, 7218 oder
-7224
-Herstellen aus Halbzeug aus anderem legierten Stahl
-der Position 7224
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware
-Herstellen aus Vormaterialien der Position 7206
-Herstellen aus Vormaterialien der Position 7206
 
 Herstellen aus Vormaterialien der Position 7206,
 7207, 7218 oder 7224
 Drehen, Bohren, Aufreiben, Gewindeschneiden,
 Entgraten und Sandstrahlen von Schmiederohlingen,
 deren Wert 35 v.H. des Ab-Werk-Preises der hergestellten Ware nicht überschreitet
-Herstellen aus Vormaterialien jeder Position, ausge-
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware. Jedoch dürfen durch Schweissen hergestellte Profile der Position 7301 nicht
+verwendet werden
+
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien der Position 7315 50 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
 
 (4)
 
@@ -6867,21 +6872,6 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 (2)
 
 (3)
-
-nommen aus Vormaterialien derselben Position wie
-die hergestellte Ware. Jedoch dürfen durch Schweissen hergestellte Profile der Position 7301 nicht
-verwendet werden
-
-ex 7315
-
-Brücken und Brückenelemente, Schleusentore,
-Türme, Gittermaste, Gerüste, Dächer, Dachstühle, Tore, Türen, Fenster und deren Rahmen und
-Verkleidungen, Tor- und Türschwellen, Tür- und
-Fensterläden, Geländer, Pfeiler, Säulen), aus
-Eisen oder Stahl, ausgenommen vorgefertigte
-Gebäude der Position 9406; zu Konstruktionszwecken vorgearbeitete Bleche, Stäbe, Profile,
-Rohre und dergleichen, aus Eisen oder Stahl
-Gleitschutzketten
 
 ex Kapitel 74
 
@@ -6896,18 +6886,6 @@ Kupfermatten; Zementkupfer (gefälltes Kupfer)
 Nicht raffiniertes Kupfer; Kupferanoden zum
 elektrolytischen Raffinieren
 
-7403
-
-Raffiniertes Kupfer und Kupferlegierungen, in
-Rohform:
-– raffiniertes Kupfer
-
-108
-
-oder
-
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien der Position 7315 50 v.H. des AbWerk-Preises der hergestellten Ware nicht überschreitet
 Herstellen
 – aus Vormaterialien jeder Position, ausgenommen
 aus Vormaterialien derselben Position wie die
@@ -6918,7 +6896,35 @@ Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der
 die hergestellte Ware
 Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
 die hergestellte Ware
+
+7403
+
+Raffiniertes Kupfer und Kupferlegierungen, in
+Rohform:
+– raffiniertes Kupfer
+
+7404
+
+– Kupferlegierungen und raffiniertes Kupfer,
+das andere Elemente enthält
+Abfälle und Schrott, aus Kupfer
+
+7405
+
+Kupfervorlegierungen
+
+110
+
+oder
+
 Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware
+Herstellen aus raffiniertem Kupfer, in Rohform, oder
+aus Abfällen und Schrott, aus Kupfer
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware
 
 (4)
 
@@ -6938,16 +6944,6 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-7404
-
-– Kupferlegierungen und raffiniertes Kupfer,
-das andere Elemente enthält
-Abfälle und Schrott, aus Kupfer
-
-7405
-
-Kupfervorlegierungen
-
 ex Kapitel 75
 
 Nickel und Waren daraus, ausgenommen:
@@ -6957,6 +6953,15 @@ Nickel und Waren daraus, ausgenommen:
 Nickelmatte, Nickeloxidsinter und andere Zwischenerzeugnisse der Nickelmetallurgie; Nickel
 in Rohform; Abfälle und Schrott, aus Nickel
 
+Herstellen
+– aus Vormaterialien jeder Position, ausgenommen
+aus Vormaterialien derselben Position wie die
+hergestellte Ware und
+– bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware
+
 ex Kapitel 76
 
 Aluminium und Waren daraus, ausgenommen:
@@ -6965,25 +6970,10 @@ Aluminium und Waren daraus, ausgenommen:
 
 Aluminium in Rohform
 
-109
+111
 
 oder
 
-die hergestellte Ware
-Herstellen aus raffiniertem Kupfer, in Rohform, oder
-aus Abfällen und Schrott, aus Kupfer
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware
-Herstellen
-– aus Vormaterialien jeder Position, ausgenommen
-aus Vormaterialien derselben Position wie die
-hergestellte Ware und
-– bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware
 Herstellen
 – aus Vormaterialien jeder Position, ausgenommen
 aus Vormaterialien derselben Position wie die
@@ -6993,6 +6983,13 @@ Ware nicht überschreitet
 Herstellen
 – aus Vormaterialien jeder Position, ausgenommen
 aus Vormaterialien derselben Position wie die
+hergestellte Ware und
+– bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+oder
+Herstellen durch thermische oder elektrolytische
+Behandlung von nichtlegiertem Aluminium oder
+Abfällen und Schrott aus Aluminium
 
 (4)
 
@@ -7012,20 +7009,27 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-oder
-
-hergestellte Ware und
-– bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-oder
-
 7602
+
+Abfälle und Schrott, aus Aluminium
+
 ex 7616
 
-Herstellen durch thermische oder elektrolytische
-Behandlung von nichtlegiertem Aluminium oder
-Abfällen und Schrott aus Aluminium
-Abfälle und Schrott, aus Aluminium
+Kapitel 77
+ex Kapitel 78
+
+Blei und Waren daraus, ausgenommen:
+
+7801
+
+Blei in Rohform:
+– raffiniertes Blei
+– anderes
+
+112
+
+oder
+
 Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
 die hergestellte Ware
 Andere Waren aus Aluminium, ausgenommen
@@ -7040,21 +7044,17 @@ oder Streckbleche aus Aluminium verwendet
 werden und
 – bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
-
-Kapitel 77
-
 Reserviert für eine eventuelle künftige Verwendung im Harmonisierten System
-
-ex Kapitel 78
-
-Blei und Waren daraus, ausgenommen:
-
-110
-
 Herstellen
 – aus Vormaterialien jeder Position, ausgenommen
 aus Vormaterialien derselben Position wie die
 hergestellte Ware und
+– bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+Herstellen aus Barrenblei oder Werkblei
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware. Jedoch dürfen Abfälle und
+Schrott der Position 7802 nicht verwendet werden
 
 (4)
 
@@ -7073,16 +7073,6 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 (2)
 
 (3)
-
-oder
-
-– bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-7801
-
-Blei in Rohform:
-– raffiniertes Blei
-– anderes
 
 7802
 
@@ -7104,12 +7094,10 @@ ex Kapitel 80
 
 Zinn und Waren daraus, ausgenommen:
 
-111
+8001
 
-Herstellen aus Barrenblei oder Werkblei
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware. Jedoch dürfen Abfälle und
-Schrott der Position 7802 nicht verwendet werden
+Zinn in Rohform
+
 Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
 die hergestellte Ware
 Herstellen
@@ -7125,6 +7113,17 @@ Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der
 die hergestellte Ware
 Herstellen
 – aus Vormaterialien jeder Position, ausgenommen
+aus Vormaterialien derselben Position wie die
+hergestellte Ware und
+– bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware. Jedoch dürfen Abfälle und
+Schrott der Position 8002 nicht verwendet werden
+
+113
+
+oder
 
 (4)
 
@@ -7144,16 +7143,6 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-oder
-
-aus Vormaterialien derselben Position wie die
-hergestellte Ware und
-– bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-8001
-
-Zinn in Rohform
-
 8002 und 8007 Abfälle und Schrott, aus Zinn; andere Waren aus
 Zinn
 Kapitel 81
@@ -7166,7 +7155,7 @@ daraus
 ex Kapitel 82
 8206
 
-112
+114
 
 Werkzeuge, Schneidwaren und Essbestecke, aus
 unedlen Metallen; Teile davon, aus unedlen
@@ -7175,9 +7164,8 @@ Zusammenstellungen von Werkzeugen aus zwei
 oder mehr der Positionen 8202 bis 8205, in
 Aufmachungen für den Einzelverkauf
 
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware. Jedoch dürfen Abfälle und
-Schrott der Position 8002 nicht verwendet werden
+oder
+
 Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
 die hergestellte Ware
 Herstellen, bei dem der Wert aller verwendeten
@@ -7190,6 +7178,7 @@ Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der
 8205. Jedoch darf die Warenzusammenstellung auch
 Waren der Positionen 8202 bis 8205 enthalten, wenn
 ihr Gesamtwert 15 v.H. des Ab-Werk-Preises der
+Warenzusammenstellung nicht überschreitet
 
 (4)
 
@@ -7221,25 +7210,22 @@ Metallen, und Erd-, Gesteins- oder Tiefbohrwerkzeuge
 Messer und Schneidklingen, für Maschinen oder
 mechanische Geräte
 
-8208
-
-ex 8211
-
-8214
-
-8215
-
-113
-
-oder
-
-Warenzusammenstellung nicht überschreitet
 Herstellen
 – aus Vormaterialien jeder Position, ausgenommen
 aus Vormaterialien derselben Position wie die
 hergestellte Ware und
 – bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
+
+8208
+
+ex 8211
+
+8214
+
+115
+
+oder
 
 Herstellen
 – aus Vormaterialien jeder Position, ausgenommen
@@ -7258,9 +7244,6 @@ Wiegemesser für Metzger/Fleischhauer oder für die hergestellte Ware. Jedoch d�
 den Küchengebrauch, Papiermesser); Instrumen- unedlen Metallen verwendet werden.
 te und Zusammenstellungen, für die Hand- oder
 Fusspflege (einschliesslich Nagelfeilen)
-Löffel, Gabeln, Schöpflöffel, Schaumlöffel,
-Herstellen aus Vormaterialien jeder Position, ausgeTortenheber, Fischmesser, Buttermesser,
-nommen aus Vormaterialien derselben Position wie
 
 (4)
 
@@ -7280,8 +7263,12 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-Zuckerzangen und ähnliche Waren
+8215
 
+Löffel, Gabeln, Schöpflöffel, Schaumlöffel,
+Tortenheber, Fischmesser, Buttermesser, Zuckerzangen und ähnliche Waren
+
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
 die hergestellte Ware. Jedoch dürfen Griffe aus
 unedlen Metallen verwendet werden
 
@@ -7324,15 +7311,10 @@ Brennstoffelemente für Kernreaktoren
 Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 30 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
-Dampfkessel (Dampferzeuger), ausgenommen
-Herstellen
-Zentralheizungskessel, die sowohl heisses
-– aus Vormaterialien jeder Position, ausgenommen
 
 ex 8401
-8402
 
-114
+116
 
 oder
 
@@ -7342,9 +7324,6 @@ Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 30 % des
 Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 25 % des
 
 0.946.31
 
@@ -7362,17 +7341,13 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
+8402
+
+Dampfkessel (Dampferzeuger), ausgenommen
+Zentralheizungskessel, die sowohl heisses
 Wasser als auch Niederdruckdampf erzeugen
 können; Kessel zum Erzeugen von überhitztem
 Wasser
-
-aus Vormaterialien derselben Position wie die
-hergestellte Ware und
-– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
 
 8403 und
 ex 8404
@@ -7380,13 +7355,14 @@ ex 8404
 Zentralheizungskessel, ausgenommen solche der
 Position 8402; Hilfsapparate für Zentralheizungskessel
 
+Herstellen
+– aus Vormaterialien jeder Position, ausgenommen
+aus Vormaterialien derselben Position wie die
+hergestellte Ware und
+– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
 Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Position 8403 oder
 8404
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 40 % des
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
 
 8406
 
@@ -7408,6 +7384,12 @@ Teile, erkennbar ausschliesslich oder hauptsächlich für Motoren der Position 8
 bestimmt
 Turbo-Strahltriebwerke, TurboPropellertriebwerke und andere Gasturbinen
 
+8411
+
+117
+
+oder
+
 Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 40 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
@@ -7426,19 +7408,18 @@ aus Vormaterialien derselben Position wie die
 hergestellte Ware und
 – bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
-Herstellen, bei dem der Wert aller verwendeten
-
-8411
-
-8412
-
-115
-
-Andere Motoren und Kraftmaschinen
-
-oder
 
 (4)
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 25 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 40 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
 
 Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 25 % des
@@ -7461,18 +7442,21 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
+8412
+
+Andere Motoren und Kraftmaschinen
+
 ex 8413
 
 ex 8414
 
 8415
 
-8418
-
-116
+118
 
 oder
 
+Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 40 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
 Rotierende Verdrängerpumpen
@@ -7495,23 +7479,8 @@ der Temperatur und des Feuchtigkeitsgehalts der hergestellten Ware nicht übersc
 Luft, einschliesslich solcher, bei denen der
 Luftfeuchtigkeitsgrad nicht unabhängig von der
 Lufttemperatur reguliert wird
-Kühl- und Gefrierschränke, Gefrier- und TiefHerstellen
-kühltruhen und andere Einrichtungen, Maschi– aus Vormaterialien jeder Position, ausgenommen
-nen, Apparate und Geräte zur Kälteerzeugung,
-aus Vormaterialien derselben Position wie die
-mit elektrischer oder anderer Ausrüstung; Wärhergestellte Ware,
-mepumpen, ausgenommen Klimageräte der
-– bei dem der Wert aller verwendeten VormateriaPosition 8415
-lien 40 % des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet und
-– bei dem der Wert aller verwendeten Vormaterialien ohne Ursprungseigenschaft den Wert aller
 
 (4)
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 25 % des
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
 
 Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 25 % des
@@ -7539,6 +7508,12 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
+8418
+
+Kühl- und Gefrierschränke, Gefrier- und Tiefkühltruhen und andere Einrichtungen, Maschinen, Apparate und Geräte zur Kälteerzeugung,
+mit elektrischer oder anderer Ausrüstung; Wärmepumpen, ausgenommen Klimageräte der
+Position 8415
+
 ex 8419
 
 Maschinen für die Holz-, Papierhalbstoff-,
@@ -7549,20 +7524,13 @@ Papier- und Pappindustrie
 Kalander und Walzwerke (ausgenommen Metallwalzwerke und Glaswalzmaschinen) sowie
 Walzen für diese Maschinen
 
-8423
-
-Waagen (einschliesslich Zähl- und Kontrollwaagen), ausgenommen Waagen mit einer Empfindlichkeit von 50 mg oder feiner; Gewichte für
-Waagen aller Art
-
-8425 bis 8428
-
-Maschinen, Apparate und Geräte zum Heben,
-Beladen, Entladen oder Fördern
-
-117
-
-oder
-
+Herstellen
+– aus Vormaterialien jeder Position, ausgenommen
+aus Vormaterialien derselben Position wie die
+hergestellte Ware,
+– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet und
+– bei dem der Wert aller verwendeten Vormaterialien ohne Ursprungseigenschaft den Wert aller
 verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschreitet
 Herstellen, bei dem
 – der Wert aller verwendeten Vormaterialien 40 %
@@ -7578,31 +7546,20 @@ des Ab-Werk-Preises der hergestellten Ware nicht
 – innerhalb der oben stehenden Begrenzung der
 Wert aller verwendeten Vormaterialien derselben
 Position wie die hergestellte Ware 25 % des AbWerk-Preises der hergestellten Ware nicht überschreitet
-Herstellen
-– aus Vormaterialien jeder Position, ausgenommen
-aus Vormaterialien derselben Position wie die
-hergestellte Ware und
-– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-Herstellen, bei dem
-– der Wert aller verwendeten Vormaterialien 40 %
-des Ab-Werk-Preises der hergestellten Ware nicht
-überschreitet und
+
+119
+
+oder
 
 (4)
 
 Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 30 % des
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 30 % des
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 25 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 30 % des
 Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
 
@@ -7627,20 +7584,30 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-oder
+8423
 
-(4)
+Waagen (einschliesslich Zähl- und Kontrollwaagen), ausgenommen Waagen mit einer Empfindlichkeit von 50 mg oder feiner; Gewichte für
+Waagen aller Art
 
+8425 bis 8428
+
+Maschinen, Apparate und Geräte zum Heben,
+Beladen, Entladen oder Fördern
+
+Herstellen
+– aus Vormaterialien jeder Position, ausgenommen
+aus Vormaterialien derselben Position wie die
+hergestellte Ware und
+– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+Herstellen, bei dem
+– der Wert aller verwendeten Vormaterialien 40 %
+des Ab-Werk-Preises der hergestellten Ware nicht
+überschreitet und
 – innerhalb der oben stehenden Begrenzung, der
 Wert aller verwendeten Vormaterialien der Position 8431 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet
 
 8429
-
-8430
-
-ex 8431
-
-118
 
 Selbstfahrende Planiermaschinen (Bulldozer und
 Angledozer), Erd- oder Strassenhobel (Grader),
@@ -7657,16 +7624,17 @@ des Ab-Werk-Preises der hergestellten Ware nicht
 überschreitet und
 – innerhalb der oben stehenden Begrenzung, der
 Wert aller verwendeten Vormaterialien der Position 8431 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet
-Andere Maschinen, Apparate und Geräte zur
-Herstellen, bei dem
-Erdbewegung, zum Planieren, Einebnen, Aushe- – der Wert aller verwendeten Vormaterialien 40 %
-ben, Verdichten, Auslösen oder Bohren des
-des Ab-Werk-Preises der hergestellten Ware nicht
-Bodens, von Mineralien oder Erzen; Rammen
-überschreitet und
-und Pfahlzieher; Schneepflug und Schneefräsen – innerhalb der oben stehenden Begrenzung, der
-Wert aller verwendeten Vormaterialien der Position 8431 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet
-Teile, erkennbar ausschliesslich oder hauptsäch- Herstellen, bei dem der Wert aller verwendeten
+
+120
+
+oder
+
+(4)
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 25 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
 
 Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 30 % des
@@ -7694,21 +7662,30 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-oder
+8430
 
-lich für Strassenwalzen bestimmt
+Andere Maschinen, Apparate und Geräte zur
+Erdbewegung, zum Planieren, Einebnen, Ausheben, Verdichten, Auslösen oder Bohren des
+Bodens, von Mineralien oder Erzen; Rammen
+und Pfahlzieher; Schneepflug und Schneefräsen
 
+ex 8431
 8439
 
 8441
 
-ex 8443
-8444 bis 8447
-ex 8448
-8452
+121
 
-119
+oder
 
+Herstellen, bei dem
+– der Wert aller verwendeten Vormaterialien 40 %
+des Ab-Werk-Preises der hergestellten Ware nicht
+überschreitet und
+– innerhalb der oben stehenden Begrenzung, der
+Wert aller verwendeten Vormaterialien der Position 8431 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet
+Teile, erkennbar ausschliesslich oder hauptsäch- Herstellen, bei dem der Wert aller verwendeten
+lich für Strassenwalzen bestimmt
 Vormaterialien 40 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
 Maschinen und Apparate zum Herstellen von
@@ -7732,23 +7709,13 @@ Art
 – innerhalb der oben stehenden Begrenzung, der
 Wert aller verwendeten Vormaterialien derselben
 Position wie die hergestellte Ware 25 % des AbWerk-Preises der hergestellten Ware nicht überschreitet
-Herstellen, bei dem der Wert aller verwendeten
-Drucker, für Büromaschinen und -apparate
-Vormaterialien 40 % des Ab-Werk-Preises der
-(z.B. automatische Datenverarbeitungsmaschihergestellten Ware nicht überschreitet
-nen, Textverarbeitungsmaschinen usw.)
-Maschinen für die Textilindustrie aus diesen
-Herstellen, bei dem der Wert aller verwendeten
-Positionen
-Vormaterialien 40 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-Hilfsmaschinen und -apparate für Maschinen der Herstellen, bei dem der Wert aller verwendeten
-Position 8444 oder 8445
-Vormaterialien 40 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-Nähmaschinen, andere als Fadenheftmaschinen
 
 (4)
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 30 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
 
 Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 30 % des
@@ -7776,18 +7743,38 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-der Position 8440; Möbel, Sockel und Deckel,
-ihrer Beschaffenheit nach besonders für Nähmaschinen bestimmt; Nähmaschinennadeln:
-– Steppstichnähmaschinen, deren Kopf ohne
-Motor 16 kg oder weniger oder mit Motor 17
-kg oder weniger wiegt
+ex 8443
 
-– andere
+Drucker, für Büromaschinen und -apparate
+(z.B. automatische Datenverarbeitungsmaschinen, Textverarbeitungsmaschinen usw.)
+Maschinen für die Textilindustrie aus diesen
+Positionen
+
+8444 bis 8447
+ex 8448
+8452
+
+122
 
 oder
 
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 40 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 40 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+Hilfsmaschinen und -apparate für Maschinen der Herstellen, bei dem der Wert aller verwendeten
+Position 8444 oder 8445
+Vormaterialien 40 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+Nähmaschinen, andere als Fadenheftmaschinen
+der Position 8440; Möbel, Sockel und Deckel,
+ihrer Beschaffenheit nach besonders für Nähmaschinen bestimmt; Nähmaschinennadeln:
+– Steppstichnähmaschinen, deren Kopf ohne
 Herstellen, bei dem
-– der Wert aller verwendeten Vormaterialien
+Motor 16 kg oder weniger oder mit Motor 17 – der Wert aller verwendeten Vormaterialien
+kg oder weniger wiegt
 40 v.H. des Ab-Werk-Preises der Ware nicht
 überschreitet
 – der Wert aller verwendeten Vormaterialien ohne
@@ -7797,34 +7784,10 @@ Wert aller verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschrei
 – der Mechanismus für die Oberfadenführung, der
 Greifer mit Antriebsmechanismus und die Steuerorgane für den Zick-Zack-Stich Ursprungswaren
 sind
+– andere
 Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 40 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 40 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 40 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-
-8456 bis 8466
-
-Werkzeugmaschinen und Maschinen, Teile und
-Zubehör, der Positionen 8456 bis 8466
-
-8469 bis 8472
-
-Büromaschinen und -apparate (Schreibmaschinen, Rechenmaschinen, automatische Datenverarbeitungsmaschinen, Vervielfältigungsmaschinen, Büroheftmaschinen)
-Giesserei-Formkästen; Grundplatten für Formen; Herstellen, bei dem der Wert aller verwendeten
-Giessereimodelle; Formen für Metalle (andere
-Vormaterialien 50 % des Ab-Werk-Preises der
-als solche zum Giessen von Ingots, Masseln oder hergestellten Ware nicht überschreitet
-dergleichen), Metallcarbide, Glas, mineralische
-Stoffe, Kautschuk oder Kunststoffe
-
-8480
-
-120
 
 (4)
 
@@ -7844,32 +7807,47 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-8482
+8456 bis 8466
 
+Werkzeugmaschinen und Maschinen, Teile und
+Zubehör, der Positionen 8456 bis 8466
+
+8469 bis 8472
+
+Büromaschinen und -apparate (Schreibmaschinen, Rechenmaschinen, automatische Datenverarbeitungsmaschinen, Vervielfältigungsmaschinen, Büroheftmaschinen)
+Giesserei-Formkästen; Grundplatten für Formen;
+Giessereimodelle; Formen für Metalle (andere
+als solche zum Giessen von Ingots, Masseln oder
+dergleichen), Metallcarbide, Glas, mineralische
+Stoffe, Kautschuk oder Kunststoffe
 Wälzlager (Kugellager, Rollenlager und Nadellager)
 
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 40 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 40 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+
+8480
+
+8482
+
 8484
+
+123
 
 Metalloplastische Dichtungen; Sätze oder Zusammenstellungen von Dichtungen verschiedener stofflicher Beschaffenheit, in Beuteln,
 Kartons oder ähnlichen Umschliessungen;
 mechanische Dichtungen
-– Werkzeugmaschinen zum Abtragen von
-Stoffen aller Art durch Laser-, Licht- oder
-anderen Photonenstrahl, Ultraschall, Elektroerosion, elektrochemische Verfahren oder
-Elektronen-, Ionen- oder Plasmastrahl; Teile
-und Zubehör
-– Werkzeugmaschinen (einschliesslich Pressen) zum Biegen, Abkanten oder Richten von
-Metallen; Teile und Zubehör
-– Werkzeugmaschinen zum Bearbeiten von
-Steinen, keramischen Waren, Beton, Asbestzement oder ähnlichen mineralischen Stoffen
-oder zum Kaltbearbeiten von Glas; Teile und
-Zubehör
-– Anreissinstrumente als Pattern-Generatoren
-zum Herstellen von Masken und Reticles aus
-mit Fotolack beschichteten Substraten; Teile
-und Zubehör
-– Formen zum Spritzgiessen oder Formpressen
 
+oder
+
+(4)
+
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 50 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
 Herstellen
 – aus Vormaterialien jeder Position, ausgenommen
 aus Vormaterialien derselben Position wie die
@@ -7879,21 +7857,6 @@ Ware nicht überschreitet
 Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 40 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
-
-ex 8486
-
-121
-
-oder
-
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 40 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 50 % des Ab-Werk-Preises der
-
-(4)
 
 Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 25 % des
@@ -7916,67 +7879,47 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
+ex 8486
+
+– Werkzeugmaschinen zum Abtragen von
+Stoffen aller Art durch Laser-, Licht- oder
+anderen Photonenstrahl, Ultraschall, Elektroerosion, elektrochemische Verfahren oder
+Elektronen-, Ionen- oder Plasmastrahl; Teile
+und Zubehör
+– Werkzeugmaschinen (einschliesslich Pressen) zum Biegen, Abkanten oder Richten von
+Metallen; Teile und Zubehör
+– Werkzeugmaschinen zum Bearbeiten von
+Steinen, keramischen Waren, Beton, Asbestzement oder ähnlichen mineralischen Stoffen
+oder zum Kaltbearbeiten von Glas; Teile und
+Zubehör
+– Anreissinstrumente als Pattern-Generatoren
+zum Herstellen von Masken und Reticles aus
+mit Fotolack beschichteten Substraten; Teile
+und Zubehör
+– Formen zum Spritzgiessen oder Formpressen
+
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 40 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+
 – sonstige Maschinen zum Heben, Fördern,
 Laden und Entladen
 
-8487
-
-hergestellten Ware nicht überschreitet
-Herstellen, bei dem
-– der Wert aller verwendeten Vormaterialien 40 %
-des Ab-Werk-Preises der hergestellten Ware nicht
-überschreitet und
-
-(4)
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 30 % des
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-– innerhalb der oben stehenden Begrenzung, der
-Wert aller verwendeten Vormaterialien der Position 8431 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet
-Teile von Maschinen, Apparaten oder Geräten, in Herstellen, bei dem der Wert aller verwendeten
-Kapitel 84 anderweit weder genannt noch inbeVormaterialien 40 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-griffen, ausgenommen Teile mit elektrischer
-Isolierung, elektrischen Anschlussstücken,
-Wicklungen, Kontakten oder anderen charakteristischen Merkmalen elektrotechnischer Waren
-
-ex Kapitel 85
-
-Elektrische Maschinen, Apparate, Geräte und
-andere elektrotechnische Waren, Teile davon;
-Tonaufnahme- oder Tonwiedergabegeräte, Bildund Tonaufzeichnungs- oder -wiedergabegeräte,
-für das Fernsehen, Teile und Zubehör für diese
-Geräte; ausgenommen:
-
-8501
-
-Elektromotoren und elektrische Generatoren,
-ausgenommen Stromerzeugungsaggregate
-
-122
+124
 
 oder
 
-Herstellen
-– aus Vormaterialien jeder Position, ausgenommen
-aus Vormaterialien derselben Position wie die
-hergestellte Ware und
-– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 50 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
 Herstellen, bei dem
 – der Wert aller verwendeten Vormaterialien 40 %
 des Ab-Werk-Preises der hergestellten Ware nicht
 überschreitet und
 – innerhalb der oben stehenden Begrenzung, der
-Wert aller verwendeten Vormaterialien der Position 8503 10 % des Ab-Werk-Preises der herge-
+Wert aller verwendeten Vormaterialien der Position 8431 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet
 
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 30 % des
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
+(4)
 
 Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 30 % des
@@ -7999,16 +7942,90 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
+8487
+
+Teile von Maschinen, Apparaten oder Geräten, in
+Kapitel 84 anderweit weder genannt noch inbegriffen, ausgenommen Teile mit elektrischer
+Isolierung, elektrischen Anschlussstücken,
+Wicklungen, Kontakten oder anderen charakteristischen Merkmalen elektrotechnischer Waren
+Elektrische Maschinen, Apparate, Geräte und
+andere elektrotechnische Waren, Teile davon;
+Tonaufnahme- oder Tonwiedergabegeräte, Bildund Tonaufzeichnungs- oder -wiedergabegeräte,
+für das Fernsehen, Teile und Zubehör für diese
+Geräte; ausgenommen:
+
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 40 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+
+ex Kapitel 85
+
+8501
+
+Elektromotoren und elektrische Generatoren,
+ausgenommen Stromerzeugungsaggregate
+
 8502
 
 Stromerzeugungsaggregate und elektrische
 rotierende Umformer
 
-stellten Ware nicht überschreitet
+125
+
+oder
+
+Herstellen
+– aus Vormaterialien jeder Position, ausgenommen
+aus Vormaterialien derselben Position wie die
+hergestellte Ware und
+– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
 Herstellen, bei dem
 – der Wert aller verwendeten Vormaterialien 40 %
 des Ab-Werk-Preises der hergestellten Ware nicht
 überschreitet und
+– innerhalb der oben stehenden Begrenzung, der
+Wert aller verwendeten Vormaterialien der Position 8503 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet
+Herstellen, bei dem
+– der Wert aller verwendeten Vormaterialien 40 %
+des Ab-Werk-Preises der hergestellten Ware nicht
+überschreitet und
+– innerhalb der oben stehenden Begrenzung, der
+Wert aller verwendeten Vormaterialien der Position 8501 oder 8503 10 % des Ab-Werk-Preises
+der hergestellten Ware nicht überschreitet
+
+(4)
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 30 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 30 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 30 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+
+0.946.31
+
+Aussenhandel
+
+HS-Position
+
+Beschreibung des Erzeugnisses
+
+Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
+
+(1)
+
+(2)
+
+(3)
 
 ex 8504
 
@@ -8031,13 +8048,6 @@ Mikrofone und Haltevorrichtungen dafür; Lautsprecher, auch in Gehäusen; elektr
 
 Tonaufnahmegeräte und Tonwiedergabegeräte
 
-123
-
-oder
-
-– innerhalb der oben stehenden Begrenzung, der
-Wert aller verwendeten Vormaterialien der Position 8501 oder 8503 10 % des Ab-Werk-Preises
-der hergestellten Ware nicht überschreitet
 Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 40 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
@@ -8058,88 +8068,27 @@ Ursprungseigenschaft den Wert aller verwendeten
 Vormaterialien mit Ursprungseigenschaft nicht
 überschreitet
 Herstellen, bei dem
+– der Wert aller verwendeten Vormaterialien 40 %
+des Ab-Werk-Preises der hergestellten Ware nicht
+überschreitet und
+– der Wert aller verwendeten Vormaterialien ohne
+Ursprungseigenschaft den Wert aller verwendeten
+Vormaterialien mit Ursprungseigenschaft nicht
+überschreitet
 
-(4)
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 30 % des
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 25 % des
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 25 % des
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-Herstellen, bei dem der Wert aller
-
-0.946.31
-
-Aussenhandel
-
-HS-Position
-
-Beschreibung des Erzeugnisses
-
-Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
-
-(1)
-
-(2)
-
-(3)
-
-8521
-
-8522
-8523
-
-124
+126
 
 oder
 
-– der Wert aller verwendeten Vormaterialien 40 %
-des Ab-Werk-Preises der hergestellten Ware nicht
-überschreitet und
-– der Wert aller verwendeten Vormaterialien ohne
-Ursprungseigenschaft den Wert aller verwendeten
-Vormaterialien mit Ursprungseigenschaft nicht
-überschreitet
-Videogeräte zur Bild- und Tonaufzeichnung oder Herstellen, bei dem
--wiedergabe, auch mit eingebautem Videotuner
-– der Wert aller verwendeten Vormaterialien 40 %
-des Ab-Werk-Preises der hergestellten Ware nicht
-überschreitet und
-– der Wert aller verwendeten Vormaterialien ohne
-Ursprungseigenschaft den Wert aller verwendeten
-Vormaterialien mit Ursprungseigenschaft nicht
-überschreitet
-Herstellen, bei dem der Wert aller verwendeten
-Teile und Zubehör, erkennbar ausschliesslich
-Vormaterialien 40 % des Ab-Werk-Preises der
-oder hauptsächlich für Geräte der Positionen
-hergestellten Ware nicht überschreitet
-8519 bis 8521 bestimmt
-Platten, Bänder, nicht flüchtige Halbleiterspeichervorrichtungen, «intelligente Karten (smart
-cards)» und andere Tonträger oder ähnliche
-Aufzeichnungsträger, mit oder ohne Aufzeichnung, einschliesslich der zur Plattenherstellung
-dienenden Matrizen und Galvanos, ausgenommen Waren des Kapitels 37;
-– Platten, Bänder, nicht flüchtige HalbleiterHerstellen, bei dem der Wert aller verwendeten
-speichervorrichtungen, und andere Tonträger Vormaterialien 40 % des Ab-Werk-Preises der
-oder ähnliche Aufzeichnungsträger, ohne
-hergestellten Ware nicht überschreitet
-Aufzeichnung, ausgenommen Waren des Kapitels 37
-– Platten, Bänder, nicht flüchtige HalbleiterHerstellen, bei dem
-speichervorrichtungen, und andere Tonträger – der Wert aller verwendeten Vormaterialien 40 %
-
 (4)
 
-verwendeten Vormaterialien 30 % des
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 25 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 25 % des
 Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
 
@@ -8147,9 +8096,6 @@ Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 30 % des
 Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 30 % des
 
 0.946.31
 
@@ -8167,15 +8113,76 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-oder ähnliche Aufzeichnungsträger, mit Aufzeichnung, ausgenommen Waren des Kapitels 37
+8521
+
+Videogeräte zur Bild- und Tonaufzeichnung oder Herstellen, bei dem
+-wiedergabe, auch mit eingebautem Videotuner
+– der Wert aller verwendeten Vormaterialien 40 %
+des Ab-Werk-Preises der hergestellten Ware nicht
+überschreitet und
+– der Wert aller verwendeten Vormaterialien ohne
+Ursprungseigenschaft den Wert aller verwendeten
+Vormaterialien mit Ursprungseigenschaft nicht
+überschreitet
+Herstellen, bei dem der Wert aller verwendeten
+Teile und Zubehör, erkennbar ausschliesslich
+oder hauptsächlich für Geräte der Positionen
+Vormaterialien 40 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+8519 bis 8521 bestimmt
+Platten, Bänder, nicht flüchtige Halbleiterspeichervorrichtungen, «intelligente Karten (smart
+cards)» und andere Tonträger oder ähnliche
+Aufzeichnungsträger, mit oder ohne Aufzeichnung, einschliesslich der zur Plattenherstellung
+dienenden Matrizen und Galvanos, ausgenommen Waren des Kapitels 37;
+Herstellen, bei dem der Wert aller verwendeten
+– Platten, Bänder, nicht flüchtige Halbleiterspeichervorrichtungen, und andere Tonträger Vormaterialien 40 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+oder ähnliche Aufzeichnungsträger, ohne
+Aufzeichnung, ausgenommen Waren des Kapitels 37
+– Platten, Bänder, nicht flüchtige HalbleiterHerstellen, bei dem
+speichervorrichtungen, und andere Tonträger – der Wert aller verwendeten Vormaterialien 40 %
+oder ähnliche Aufzeichnungsträger, mit Aufdes Ab-Werk-Preises der hergestellten Ware nicht
+zeichnung, ausgenommen Waren des Kapiüberschreitet und
+tels 37
+– innerhalb der oben stehenden Begrenzung, der
+Wert aller verwendeten Vormaterialien der Position 8523 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet
+
+8522
+8523
+
+127
 
 oder
 
-des Ab-Werk-Preises der hergestellten Ware nicht Ab-Werk-Preises der hergestellten
-überschreitet und
+(4)
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 30 % des
+Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
-– innerhalb der oben stehenden Begrenzung, der
-Wert aller verwendeten Vormaterialien der Position 8523 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 30 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+
+0.946.31
+
+Aussenhandel
+
+HS-Position
+
+Beschreibung des Erzeugnisses
+
+Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
+
+(1)
+
+(2)
+
+(3)
+
+oder
 
 – Matrizen und Galvanos, für die SchallplatHerstellen, bei dem
 tenherstellung, ausgenommen Waren des Ka- – der Wert aller verwendeten Vormaterialien 40 %
@@ -8205,102 +8212,22 @@ der hergestellten Ware nicht überschreitet
 oder
 Verfahren der Diffusion, bei dem durch selektives
 Aufbringen eines geeigneten Dotierungsstoffes auf
-
-125
-
-(4)
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 30 % des
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 30 % des
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 25 % des
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-0.946.31
-
-Aussenhandel
-
-HS-Position
-
-Beschreibung des Erzeugnisses
-
-Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
-
-(1)
-
-(2)
-
-(3)
-
-oder
-
-(4)
-
 ein Halbleitersubstrat integrierte Schaltungen gebildet
 werden, auch wenn der Zusammenbau und/oder das
 Testen in einem in Artikel 3 nicht genannten Land
 stattfinden
 
-8525
+128
 
-Sendegeräte für den Rundfunk oder das Fernsehen, auch mit eingebautem Empfangsgerät oder
-Tonaufnahme- oder Tonwiedergabegerät; Fernsehkameras, digitale Fotoapparate und Videokameraaufnahmegeräte
-
-8526
-
-Funkmessgeräte (Radargeräte), Funknavigationsgeräte und Funkfernsteuergeräte
-
-8527
-
-Rundfunkempfangsgeräte, auch in einem gemeinsamen Gehäuse mit einem Tonaufnahmeoder Tonwiedergabegerät oder einer Uhr kombiniert
-
-8528
-
-Monitore und Projektoren, ohne eingebautes
-
-126
-
-Herstellen, bei dem
-– der Wert aller verwendeten Vormaterialien 40 %
-des Ab-Werk-Preises der hergestellten Ware nicht
-überschreitet und
-– der Wert aller verwendeten Vormaterialien ohne
-Ursprungseigenschaft den Wert aller verwendeten
-Vormaterialien mit Ursprungseigenschaft nicht
-überschreitet
-Herstellen, bei dem
-– der Wert aller verwendeten Vormaterialien 40 %
-des Ab-Werk-Preises der hergestellten Ware nicht
-überschreitet und
-– der Wert aller verwendeten Vormaterialien ohne
-Ursprungseigenschaft den Wert aller verwendeten
-Vormaterialien mit Ursprungseigenschaft nicht
-überschreitet
-Herstellen, bei dem
-– der Wert aller verwendeten Vormaterialien 40 %
-des Ab-Werk-Preises der hergestellten Ware nicht
-überschreitet und
-– der Wert aller verwendeten Vormaterialien ohne
-Ursprungseigenschaft den Wert aller verwendeten
-Vormaterialien mit Ursprungseigenschaft nicht
-überschreitet
+(4)
 
 Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 25 % des
+verwendeten Vormaterialien 30 % des
 Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
 
 Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 25 % des
+verwendeten Vormaterialien 30 % des
 Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
 
@@ -8325,23 +8252,100 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-oder
+8525
 
-(4)
+Sendegeräte für den Rundfunk oder das Fernsehen, auch mit eingebautem Empfangsgerät oder
+Tonaufnahme- oder Tonwiedergabegerät; Fernsehkameras, digitale Fotoapparate und Videokameraaufnahmegeräte
 
+8526
+
+Funkmessgeräte (Radargeräte), Funknavigationsgeräte und Funkfernsteuergeräte
+
+8527
+
+Rundfunkempfangsgeräte, auch in einem gemeinsamen Gehäuse mit einem Tonaufnahmeoder Tonwiedergabegerät oder einer Uhr kombiniert
+
+Herstellen, bei dem
+– der Wert aller verwendeten Vormaterialien 40 %
+des Ab-Werk-Preises der hergestellten Ware nicht
+überschreitet und
+– der Wert aller verwendeten Vormaterialien ohne
+Ursprungseigenschaft den Wert aller verwendeten
+Vormaterialien mit Ursprungseigenschaft nicht
+überschreitet
+Herstellen, bei dem
+– der Wert aller verwendeten Vormaterialien 40 %
+des Ab-Werk-Preises der hergestellten Ware nicht
+überschreitet und
+– der Wert aller verwendeten Vormaterialien ohne
+Ursprungseigenschaft den Wert aller verwendeten
+Vormaterialien mit Ursprungseigenschaft nicht
+überschreitet
+Herstellen, bei dem
+– der Wert aller verwendeten Vormaterialien 40 %
+des Ab-Werk-Preises der hergestellten Ware nicht
+überschreitet und
+– der Wert aller verwendeten Vormaterialien ohne
+Ursprungseigenschaft den Wert aller verwendeten
+Vormaterialien mit Ursprungseigenschaft nicht
+überschreitet
+
+8528
+
+Monitore und Projektoren, ohne eingebautes
 Fernsehempfangsgerät; Fernsehempfangsgeräte,
 auch mit eingebautem Rundfunkempfangsgerät
 oder Ton- oder Bildaufzeichnungs- oder –
 wiedergabegerät:
+
+129
+
+oder
+
+(4)
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 25 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 25 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 25 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+
+0.946.31
+
+Aussenhandel
+
+HS-Position
+
+Beschreibung des Erzeugnisses
+
+Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
+
+(1)
+
+(2)
+
+(3)
+
 – Monitore und Projektoren, ohne eingebautes
 Fernsehempfangsgerät; von der ausschliesslich oder hauptsächlich in einem automatischen Datenverarbeitungssystem der Position
 8471 verwendeten Art
 – sonstige Monitore und Projektoren, ohne
 eingebautes Fernsehempfangsgerät. Fernsehempfangsgeräte, auch mit eingebautem Rundfunkempfangsgerät oder Ton- oder Bildaufzeichnungs- oder -wiedergabegerät
 
-8529
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 40 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
 
-127
+8529
 
 Teile, erkennbar ausschliesslich oder hauptsächlich für Geräte der Positionen 8525 bis 8528
 bestimmt:
@@ -8353,10 +8357,12 @@ eingebautes Fernsehempfangsgerät; von der
 ausschliesslich oder hauptsächlich in einem
 automatischen Datenverarbeitungssystem der
 Position 8471 verwendeten Art
+– andere
 
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 40 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
+130
+
+oder
+
 Herstellen, bei dem
 – der Wert aller verwendeten Vormaterialien 40 %
 des Ab-Werk-Preises der hergestellten Ware nicht
@@ -8375,91 +8381,25 @@ aus Vormaterialien derselben Position wie die
 hergestellte Ware und
 – bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 25 % des
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 30 % des
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-0.946.31
-
-Aussenhandel
-
-HS-Position
-
-Beschreibung des Erzeugnisses
-
-Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
-
-(1)
-
-(2)
-
-(3)
-
-– andere
-
 Herstellen, bei dem
 – der Wert aller verwendeten Vormaterialien 40 %
 des Ab-Werk-Preises der hergestellten Ware nicht
 überschreitet und
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 25 % des
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-– der Wert aller verwendeten Vormaterialien ohne
-Ursprungseigenschaft den Wert aller verwendeten
-Vormaterialien mit Ursprungseigenschaft nicht
-überschreitet
-Herstellen, bei dem
-– der Wert aller verwendeten Vormaterialien 40 %
-des Ab-Werk-Preises der hergestellten Ware nicht
-überschreitet und
-– innerhalb der oben stehenden Begrenzung, der
-Wert aller verwendeten Vormaterialien der Position 8538 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 30 % des
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-oder
-
-8535
-
-Elektrische Geräte zum Schliessen, Unterbrechen, Schützen oder Verbinden von elektrischen
-Stromkreisen für eine Spannung von mehr als
-1 000 V
-
-8536
-
-Elektrische Geräte zum Schliessen, Unterbrechen, Schützen oder Verbinden von elektrischen
-Stromkreisen für eine Spannung von 1 000 V
-oder weniger; Verbinder für optische Fasern,
-Bündel aus optischen Fasern oder optische
-Kabel:
-– Elektrische Geräte zum Schliessen, Unterbre- Herstellen, bei dem
-chen, Schützen oder Verbinden von elektri– der Wert aller verwendeten Vormaterialien 40 %
-schen Stromkreisen für eine Spannung von
-des Ab-Werk-Preises der hergestellten Ware nicht
-1 000 V oder weniger
-überschreitet und
-– innerhalb der oben stehenden Begrenzung, der
-Wert aller verwendeten Vormaterialien der Position 8538 10 % des Ab-Werk-Preises der herge-
-
-128
 
 (4)
 
 Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 25 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+
+Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 30 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 25 % des
 Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
 
@@ -8479,58 +8419,50 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-– Verbinder für optische Fasern, Bündel aus
-optischen Fasern oder optische Kabel
-– aus Kunststoff
+8535
 
-– aus keramischen Stoffen
-– aus Kupfer
+Elektrische Geräte zum Schliessen, Unterbrechen, Schützen oder Verbinden von elektrischen
+Stromkreisen für eine Spannung von mehr als
+1 000 V
 
-8537
-
-ex 8541
-
-129
-
-Tafeln, Felder, Konsolen, Pulte, Schränke und
-andere Träger, mit zwei oder mehreren Geräten
-der Position 8535 oder 8536 ausgerüstet, zum
-elektrischen Schalten oder Steuern oder für die
-Stromverteilung, einschliesslich solcher mit
-eingebauten Instrumenten oder Geräten des
-Kapitels 90, sowie numerische Steuerungen,
-ausgenommen Vermittlungseinrichtungen der
-Position 8517
-Dioden, Transistoren und ähnliche Halbleiterbauelemente, ausgenommen noch nicht in
-Mikroplättchen zerschnittene Scheiben (Wafers)
-
-oder
-
-(4)
-
-stellten Ware nicht überschreitet
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 50 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware
-Herstellen:
-– aus Vormaterialien jeder Position, ausgenommen
-aus Vormaterialien derselben Position wie die
-hergestellte Ware und
-– bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
+– der Wert aller verwendeten Vormaterialien ohne
+Ursprungseigenschaft den Wert aller verwendeten
+Vormaterialien mit Ursprungseigenschaft nicht
+überschreitet
 Herstellen, bei dem
 – der Wert aller verwendeten Vormaterialien 40 %
 des Ab-Werk-Preises der hergestellten Ware nicht
 überschreitet und
 – innerhalb der oben stehenden Begrenzung, der
 Wert aller verwendeten Vormaterialien der Position 8538 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet
-Herstellen:
-– aus Vormaterialien jeder Position, ausgenommen
-aus Vormaterialien derselben Position wie die
-hergestellte Ware und
-– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
+
+8536
+
+Elektrische Geräte zum Schliessen, Unterbrechen, Schützen oder Verbinden von elektrischen
+Stromkreisen für eine Spannung von 1 000 V
+oder weniger; Verbinder für optische Fasern,
+Bündel aus optischen Fasern oder optische
+Kabel:
+– Elektrische Geräte zum Schliessen, Unterbre- Herstellen, bei dem
+chen, Schützen oder Verbinden von elektri– der Wert aller verwendeten Vormaterialien 40 %
+schen Stromkreisen für eine Spannung von
+des Ab-Werk-Preises der hergestellten Ware nicht
+1 000 V oder weniger
+überschreitet und
+– innerhalb der oben stehenden Begrenzung, der
+Wert aller verwendeten Vormaterialien der Position 8538 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet
+– Verbinder für optische Fasern, Bündel aus
+optischen Fasern oder optische Kabel
+– aus Kunststoff
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 50 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+
+131
+
+oder
+
+(4)
 
 Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 30 % des
@@ -8538,7 +8470,7 @@ Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
 
 Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 25 % des
+verwendeten Vormaterialien 30 % des
 Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
 
@@ -8558,25 +8490,101 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
+– aus keramischen Stoffen
+– aus Kupfer
+
+8537
+
+ex 8541
+
 ex 8542
+
+132
+
+Tafeln, Felder, Konsolen, Pulte, Schränke und
+andere Träger, mit zwei oder mehreren Geräten
+der Position 8535 oder 8536 ausgerüstet, zum
+elektrischen Schalten oder Steuern oder für die
+Stromverteilung, einschliesslich solcher mit
+eingebauten Instrumenten oder Geräten des
+Kapitels 90, sowie numerische Steuerungen,
+ausgenommen Vermittlungseinrichtungen der
+Position 8517
+Dioden, Transistoren und ähnliche Halbleiterbauelemente, ausgenommen noch nicht in
+Mikroplättchen zerschnittene Scheiben (Wafers)
 
 Elektronische integrierte Schaltungen
 – monolithische integrierte Schaltungen
 
 oder
 
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware
+Herstellen:
+– aus Vormaterialien jeder Position, ausgenommen
+aus Vormaterialien derselben Position wie die
+hergestellte Ware und
+– bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+Herstellen, bei dem
+– der Wert aller verwendeten Vormaterialien 40 %
+des Ab-Werk-Preises der hergestellten Ware nicht
+überschreitet und
+– innerhalb der oben stehenden Begrenzung, der
+Wert aller verwendeten Vormaterialien der Position 8538 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet
+
 (4)
 
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 30 % des
+Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
 
-8544
+Herstellen:
+– aus Vormaterialien jeder Position, ausgenommen
+aus Vormaterialien derselben Position wie die
+hergestellte Ware und
+– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
 
-130
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 25 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
 
 Herstellen, bei dem
 – der Wert aller verwendeten Vormaterialien 40 %
 des Ab-Werk-Preises der hergestellten Ware nicht
 überschreitet und
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 25 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+
+0.946.31
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
+HS-Position
+
+Beschreibung des Erzeugnisses
+
+Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
+
+(1)
+
+(2)
+
+(3)
+
+8544
+
+8545
+
+133
+
+oder
 
 – innerhalb der oben stehenden Begrenzung, der
 Wert aller verwendeten Vormaterialien der Positionen 8541 und 8542 10 % des Ab-Werk-Preises
@@ -8598,17 +8606,21 @@ des Ab-Werk-Preises der hergestellten Ware nicht
 – innerhalb der oben stehenden Begrenzung, der
 Wert aller verwendeten Vormaterialien der Position 8541 oder 8542 10 % des Ab-Werk-Preises
 der hergestellten Ware nicht überschreitet
-Herstellen, bei dem der Wert aller verwendeten
 Isolierte (auch lackisolierte oder eloxierte)
+Herstellen, bei dem der Wert aller verwendeten
 Drähte, Kabel (einschliesslich Koaxialkabel) und Vormaterialien 40 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
 andere isolierte elektrische Leiter, auch mit
+hergestellten Ware nicht überschreitet
 Anschlussstücken; Kabel aus optischen, einzeln
+umhüllten Fasern, auch elektrische Leiter enthaltend oder mit Anschlussstücken versehen
+Kohleelektroden, Kohlebürsten, Lampenkohlen, Herstellen, bei dem der Wert aller verwendeten
+Batterie- und Elementekohlen und andere Waren Vormaterialien 40 % des Ab-Werk-Preises der
+für elektrotechnische Zwecke aus Grafit oder
+hergestellten Ware nicht überschreitet
+anderem Kohlenstoff, auch in Verbindung mit
+Metall
 
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 25 % des
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
+(4)
 
 Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 25 % des
@@ -8617,7 +8629,7 @@ Ware nicht überschreitet
 
 0.946.31
 
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+Aussenhandel
 
 HS-Position
 
@@ -8631,30 +8643,12 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-8545
-
 8546
-8547
 
-8548
-
-131
-
-umhüllten Fasern, auch elektrische Leiter enthaltend oder mit Anschlussstücken versehen
-Kohleelektroden, Kohlebürsten, Lampenkohlen,
-Batterie- und Elementekohlen und andere Waren
-für elektrotechnische Zwecke aus Grafit oder
-anderem Kohlenstoff, auch in Verbindung mit
-Metall
 Elektrische Isolatoren aus Stoffen aller Art
 
-oder
+8547
 
-(4)
-
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 40 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
 Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 40 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
@@ -8680,95 +8674,23 @@ tungen (Mikrobausteine)
 des Ab-Werk-Preises der hergestellten Ware nicht
 überschreitet und
 – innerhalb der oben stehenden Begrenzung, der
-Wert aller verwendeten Vormaterialien der Posi-
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 25 % des
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-0.946.31
-
-Aussenhandel
-
-HS-Position
-
-Beschreibung des Erzeugnisses
-
-Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
-
-(1)
-
-(2)
-
-(3)
-
-– andere
-
-tionen 8541 und 8542 10 % des Ab-Werk-Preises
+Wert aller verwendeten Vormaterialien der Positionen 8541 und 8542 10 % des Ab-Werk-Preises
 der hergestellten Ware nicht überschreitet
+– andere
 Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 40 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
 
-ex Kapitel 86
+8548
 
-8608
-
-ex Kapitel 87
-
-8709
-
-132
+134
 
 oder
-
-Schienenfahrzeuge und ortsfestes Gleismaterial,
-Teile davon; Schienenfahrzeuge und ortsfestes
-Gleismaterial, Teile davon; mechanische (auch
-elektromechanische) Signalgeräte für Verkehrswege; ausgenommen:
-Ortsfestes Gleismaterial; mechanische (auch
-elektromechanische) Signal-, Sicherungs-,
-Überwachungs- oder Steuergeräte für Schienenwege oder dergleichen, Strassen, Binnenwasserstrassen, Parkplätze oder Parkhäuser, Hafenanlagen oder Flughäfen; Teile davon
-
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 40 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-
-Zugmaschinen, Kraftwagen, Krafträder, Fahrräder und andere nicht schienengebundene Landfahrzeuge, Teile davon und Zubehör; ausgenommen:
-Kraftkarren ohne Hebevorrichtung, von der in
-Fabriken, Lagerhäusern, Hafenanlagen oder auf
-Flugplätzen zum Kurzstreckentransport von
-Waren verwendeten Art; Zugkraftkarren, von der
-auf Bahnhöfen verwendeten Art; Teile davon
-
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 40 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-
-Herstellen:
-– aus Vormaterialien jeder Position, ausgenommen
-aus Vormaterialien derselben Position wie die
-hergestellte Ware und
-– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-Herstellen:
-– aus Vormaterialien jeder Position, ausgenommen
-aus Vormaterialien derselben Position wie die
-hergestellte Ware und
-– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
 
 (4)
 
 Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 30 % des
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 30 % des
+verwendeten Vormaterialien 25 % des
 Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
 
@@ -8788,11 +8710,31 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
+ex Kapitel 86
+
+Schienenfahrzeuge und ortsfestes Gleismaterial,
+Teile davon; Schienenfahrzeuge und ortsfestes
+Gleismaterial, Teile davon; mechanische (auch
+elektromechanische) Signalgeräte für Verkehrswege; ausgenommen:
+Ortsfestes Gleismaterial; mechanische (auch
+elektromechanische) Signal-, Sicherungs-,
+Überwachungs- oder Steuergeräte für Schienenwege oder dergleichen, Strassen, Binnenwasserstrassen, Parkplätze oder Parkhäuser, Hafenanlagen oder Flughäfen; Teile davon
+
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 40 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+
+8608
+
+ex Kapitel 87
+
+8709
+
 8710
 
-Panzerkampfwagen und andere selbstfahrende
-gepanzerte Kampffahrzeuge, auch mit Waffen;
-Teile davon
+135
+
+oder
 
 Herstellen:
 – aus Vormaterialien jeder Position, ausgenommen
@@ -8800,6 +8742,63 @@ aus Vormaterialien derselben Position wie die
 hergestellte Ware und
 – bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 40 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+
+Zugmaschinen, Kraftwagen, Krafträder, Fahrräder und andere nicht schienengebundene Landfahrzeuge, Teile davon und Zubehör; ausgenommen:
+Kraftkarren ohne Hebevorrichtung, von der in
+Herstellen:
+Fabriken, Lagerhäusern, Hafenanlagen oder auf – aus Vormaterialien jeder Position, ausgenommen
+Flugplätzen zum Kurzstreckentransport von
+aus Vormaterialien derselben Position wie die
+Waren verwendeten Art; Zugkraftkarren, von der
+hergestellte Ware und
+auf Bahnhöfen verwendeten Art; Teile davon
+– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+Panzerkampfwagen und andere selbstfahrende
+Herstellen:
+gepanzerte Kampffahrzeuge, auch mit Waffen;
+– aus Vormaterialien jeder Position, ausgenommen
+Teile davon
+aus Vormaterialien derselben Position wie die
+hergestellte Ware und
+– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+
+(4)
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 30 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 30 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 30 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+
+0.946.31
+
+Aussenhandel
+
+HS-Position
+
+Beschreibung des Erzeugnisses
+
+Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
+
+(1)
+
+(2)
+
+(3)
 
 8711
 
@@ -8816,8 +8815,7 @@ des Ab-Werk-Preises der hergestellten Ware nicht
 Ursprungseigenschaft den Wert aller verwendeten
 Vormaterialien mit Ursprungseigenschaft nicht
 überschreitet
-3
-– mehr als 50 cm
+– mehr als 50 cm3
 Herstellen, bei dem
 – der Wert aller verwendeten Vormaterialien 40 %
 des Ab-Werk-Preises der hergestellten Ware nicht
@@ -8832,17 +8830,19 @@ Herstellen, bei dem
 des Ab-Werk-Preises der hergestellten Ware nicht
 überschreitet und
 – der Wert aller verwendeten Vormaterialien ohne
+Ursprungseigenschaft den Wert aller verwendeten
+Vormaterialien mit Ursprungseigenschaft nicht
+überschreitet
+Fahrräder, ohne Kugellager
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien der Position 8714
 
-133
+ex 8712
+
+136
 
 oder
 
 (4)
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 30 % des
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
 
 Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 20 % des
@@ -8859,93 +8859,10 @@ verwendeten Vormaterialien 30 % des
 Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
 
-0.946.31
-
-Aussenhandel
-
-HS-Position
-
-Beschreibung des Erzeugnisses
-
-Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
-
-(1)
-
-(2)
-
-(3)
-
-ex 8712
-
-Fahrräder, ohne Kugellager
-
-8715
-
-Kinderwagen und Teile davon
-
-8716
-
-Anhänger, einschliesslich Sattelanhänger, für
-Fahrzeuge aller Art; andere nicht selbstfahrende
-Fahrzeuge; Teile davon
-
-ex Kapitel 88
-
-Luftfahrzeuge und Raumfahrzeuge, Teile davon,
-ausgenommen:
-
-ex 8804
-
-Rotierende Fallschirme
-
-8805
-
-Startvorrichtungen für Luftfahrzeuge; Abbrems-
-
-134
-
-oder
-
-(4)
-
-Ursprungseigenschaft den Wert aller verwendeten
-Vormaterialien mit Ursprungseigenschaft nicht
-überschreitet
-Herstellen aus Vormaterialien jeder Position, ausge- Herstellen, bei dem der Wert aller
-nommen aus Vormaterialien der Position 8714
+Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 30 % des
 Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
-Herstellen:
-Herstellen, bei dem der Wert aller
-– aus Vormaterialien jeder Position, ausgenommen verwendeten Vormaterialien 30 % des
-aus Vormaterialien derselben Position wie die
-Ab-Werk-Preises der hergestellten
-hergestellte Ware und
-Ware nicht überschreitet
-– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-Herstellen:
-Herstellen, bei dem der Wert aller
-– aus Vormaterialien jeder Position, ausgenommen verwendeten Vormaterialien 30 % des
-aus Vormaterialien derselben Position wie die
-Ab-Werk-Preises der hergestellten
-hergestellte Ware und
-Ware nicht überschreitet
-– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 40 % des
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-Herstellen aus Vormaterialien jeder Position, einHerstellen, bei dem der Wert aller
-schliesslich anderer Vormaterialien der Position 8804 verwendeten Vormaterialien 40 % des
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-Herstellen aus Vormaterialien jeder Position, ausge- Herstellen, bei dem der Wert aller
 
 0.946.31
 
@@ -8963,28 +8880,99 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-vorrichtungen für Schiffsdecks und ähnliche
-Landehilfen für Luftfahrzeuge; Bodengeräte zur
-Flugausbildung; Teile davon
+8715
 
-nommen aus Vormaterialien derselben Position wie
+Kinderwagen und Teile davon
+
+8716
+
+Anhänger, einschliesslich Sattelanhänger, für
+Fahrzeuge aller Art; andere nicht selbstfahrende
+Fahrzeuge; Teile davon
+
+ex Kapitel 88
+
+Luftfahrzeuge und Raumfahrzeuge, Teile davon,
+ausgenommen:
+
+Herstellen:
+– aus Vormaterialien jeder Position, ausgenommen
+aus Vormaterialien derselben Position wie die
+hergestellte Ware und
+– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+Herstellen:
+– aus Vormaterialien jeder Position, ausgenommen
+aus Vormaterialien derselben Position wie die
+hergestellte Ware und
+– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
 die hergestellte Ware
 
+ex 8804
+
+8805
+
+Kapitel 89
+
+137
+
+oder
+
+(4)
+
+Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 30 % des
 Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
 
-Kapitel 89
-
-Wasserfahrzeuge und schwimmende Vorrichtun- Herstellen aus Vormaterialien jeder Position, ausgegen
-nommen aus Vormaterialien derselben Position wie
-die hergestellte Ware. Jedoch dürfen Rümpfe der
-Position 8906 nicht verwendet werden
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 30 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
 
 Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 40 % des
 Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
+Rotierende Fallschirme
+Herstellen aus Vormaterialien jeder Position, einHerstellen, bei dem der Wert aller
+schliesslich anderer Vormaterialien der Position 8804 verwendeten Vormaterialien 40 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+Startvorrichtungen für Luftfahrzeuge; Abbrems- Herstellen aus Vormaterialien jeder Position, ausge- Herstellen, bei dem der Wert aller
+nommen aus Vormaterialien derselben Position wie
+verwendeten Vormaterialien 30 % des
+vorrichtungen für Schiffsdecks und ähnliche
+Ab-Werk-Preises der hergestellten
+Landehilfen für Luftfahrzeuge; Bodengeräte zur die hergestellte Ware
+Ware nicht überschreitet
+Flugausbildung; Teile davon
+Wasserfahrzeuge und schwimmende Vorrichtun- Herstellen aus Vormaterialien jeder Position, ausge- Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 40 % des
+gen
+nommen aus Vormaterialien derselben Position wie
+Ab-Werk-Preises der hergestellten
+die hergestellte Ware. Jedoch dürfen Rümpfe der
+Ware nicht überschreitet
+Position 8906 nicht verwendet werden
+
+0.946.31
+
+Aussenhandel
+
+HS-Position
+
+Beschreibung des Erzeugnisses
+
+Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
+
+(1)
+
+(2)
+
+(3)
 
 ex Kapitel 90
 
@@ -9004,19 +8992,8 @@ Linsen, Prismen, Spiegel und andere optische
 Elemente, aus Stoffen aller Art, für Instrumente,
 Apparate und Geräte, gefasst (ausgenommen
 solche aus optisch nicht bearbeitetem Glas)
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 30 % des
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-9001
-
-9002
-
-135
-
-oder
+Brillen (Korrektionsbrillen, Schutzbrillen und
+andere Brillen) und ähnliche Waren
 
 Herstellen:
 – aus Vormaterialien jeder Position, ausgenommen
@@ -9028,15 +9005,33 @@ Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 40 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
 
+9001
+
+9002
+
+9004
+
+138
+
+oder
+
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 40 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
 Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 40 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
 
 (4)
 
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 30 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+
 0.946.31
 
-Aussenhandel
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 HS-Position
 
@@ -9050,27 +9045,18 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-9004
-
-Brillen (Korrektionsbrillen, Schutzbrillen und
-andere Brillen) und ähnliche Waren
-
 ex 9005
+
+Ferngläser, Fernrohre, optische Teleskope und
+Montierungen dafür
 
 ex 9006
 
-9007
-
-136
+139
 
 oder
 
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 40 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-Ferngläser, Fernrohre, optische Teleskope und
 Herstellen:
-Montierungen dafür
 – aus Vormaterialien jeder Position, ausgenommen
 aus Vormaterialien derselben Position wie die
 hergestellte Ware,
@@ -9090,12 +9076,6 @@ hergestellte Ware,
 Ware nicht überschreitet und
 – bei dem der Wert aller verwendeten Vormaterialien ohne Ursprungseigenschaft den Wert aller
 verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschreitet
-Filmkameras und Filmvorführapparate, auch mit Herstellen
-eingebauten Tonaufnahme- oder Tonwiederga– aus Vormaterialien jeder Position, ausgenommen
-begeräten
-aus Vormaterialien derselben Position wie die
-hergestellte Ware,
-– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
 
 (4)
 
@@ -9103,6 +9083,73 @@ Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 30 % des
 Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 30 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+
+0.946.31
+
+Aussenhandel
+
+HS-Position
+
+Beschreibung des Erzeugnisses
+
+Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
+
+(1)
+
+(2)
+
+(3)
+
+9007
+
+Filmkameras und Filmvorführapparate, auch mit
+eingebauten Tonaufnahme- oder Tonwiedergabegeräten
+
+9011
+
+ex 9014
+9015
+
+140
+
+oder
+
+Herstellen
+– aus Vormaterialien jeder Position, ausgenommen
+aus Vormaterialien derselben Position wie die
+hergestellte Ware,
+– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet und
+– bei dem der Wert aller verwendeten Vormaterialien ohne Ursprungseigenschaft den Wert aller
+verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschreitet
+Optische Mikroskope, einschliesslich solcher für Herstellen
+Mikrofotografie, Mikrokinematografie oder
+– aus Vormaterialien jeder Position, ausgenommen
+Mikroprojektion
+aus Vormaterialien derselben Position wie die
+hergestellte Ware,
+– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet und
+– bei dem der Wert aller verwendeten Vormaterialien ohne Ursprungseigenschaft den Wert aller
+verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschreitet
+Andere Navigationsinstrumente, -apparate und
+Herstellen, bei dem der Wert aller verwendeten
+-geräte
+Vormaterialien 40 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+Instrumente, Apparate und Geräte für die Geodä- Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 40 % des Ab-Werk-Preises der
+sie, Topografie, Fotogrammetrie, Hydrografie,
+hergestellten Ware nicht überschreitet
+Ozeanografie, Hydrologie, Meteorologie oder
+Geophysik, ausgenommen Kompasse; Entfernungsmesser
+
+(4)
 
 Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 30 % des
@@ -9130,75 +9177,14 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-oder
-
-(4)
-
-Ware nicht überschreitet und
-– bei dem der Wert aller verwendeten Vormaterialien ohne Ursprungseigenschaft den Wert aller
-verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschreitet
-
-9011
-
-ex 9014
-9015
-
 9016
+
+Waagen mit einer Empfindlichkeit von 50 cg
+oder feiner, auch mit Gewichten
+
 9017
 
-137
-
-Optische Mikroskope, einschliesslich solcher für
-Mikrofotografie, Mikrokinematografie oder
-Mikroprojektion
-
-Herstellen
-– aus Vormaterialien jeder Position, ausgenommen
-aus Vormaterialien derselben Position wie die
-hergestellte Ware,
-– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet und
-– bei dem der Wert aller verwendeten Vormaterialien ohne Ursprungseigenschaft den Wert aller
-verwendeten Vormaterialien mit Ursprungseigenschaft nicht überschreitet
-Andere Navigationsinstrumente, -apparate und
-Herstellen, bei dem der Wert aller verwendeten
--geräte
-Vormaterialien 40 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-Instrumente, Apparate und Geräte für die Geodä- Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 40 % des Ab-Werk-Preises der
-sie, Topografie, Fotogrammetrie, Hydrografie,
-hergestellten Ware nicht überschreitet
-Ozeanografie, Hydrologie, Meteorologie oder
-Geophysik, ausgenommen Kompasse; Entfernungsmesser
-Waagen mit einer Empfindlichkeit von 50 cg
-Herstellen, bei dem der Wert aller verwendeten
-oder feiner, auch mit Gewichten
-Vormaterialien 40 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-Zeichen-, Anreiss- oder Recheninstrumente und Herstellen, bei dem der Wert aller verwendeten
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 30 % des
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-0.946.31
-
-Aussenhandel
-
-HS-Position
-
-Beschreibung des Erzeugnisses
-
-Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
-
-(1)
-
-(2)
-
-(3)
-
+Zeichen-, Anreiss- oder Recheninstrumente und
 -geräte (z.B. Zeichenmaschinen, Pantografen,
 Winkelmesser, Reisszeuge, Rechenschieber und
 Rechenscheiben); Längenmessinstrumente und
@@ -9211,6 +9197,10 @@ tierärztliche Instrumente, Apparate und Geräte,
 einschliesslich Szintigrafen und andere elektromedizinische Apparate und Geräte, sowie Apparate und Geräte zum Prüfen der Sehschärfe:
 – zahnärztliche Behandlungsstühle mit zahnärztlichen Vorrichtungen oder Speifontänen
 
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 40 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 40 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
 
@@ -9218,19 +9208,7 @@ hergestellten Ware nicht überschreitet
 
 – andere
 
-9019
-
-9020
-
-138
-
-Apparate und Geräte für Mechanotherapie;
-Massageapparate und -geräte; Apparate und
-Geräte für Psychotechnik; Apparate und Geräte
-für Ozontherapie, Sauerstofftherapie oder Aerosoltherapie, Beatmungsapparate zum Wiederbeleben und andere Apparate und Geräte für
-Atmungstherapie
-Andere Atmungsapparate und -geräte und
-Gasmasken, ausgenommen Schutzmasken ohne
+141
 
 oder
 
@@ -9249,18 +9227,81 @@ hergestellte Ware und
 Ware nicht überschreitet
 – bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
+
+0.946.31
+
+Aussenhandel
+
+HS-Position
+
+Beschreibung des Erzeugnisses
+
+Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
+
+(1)
+
+(2)
+
+(3)
+
+9019
+
+Apparate und Geräte für Mechanotherapie;
+Massageapparate und -geräte; Apparate und
+Geräte für Psychotechnik; Apparate und Geräte
+für Ozontherapie, Sauerstofftherapie oder Aerosoltherapie, Beatmungsapparate zum Wiederbeleben und andere Apparate und Geräte für
+Atmungstherapie
+Andere Atmungsapparate und -geräte und
+Gasmasken, ausgenommen Schutzmasken ohne
+mechanische Teile und ohne auswechselbares
+Filterelement
+
+9020
+
+9024
+
+9025
+
+142
+
+oder
+
 Herstellen
-Herstellen, bei dem der Wert aller
-– aus Vormaterialien jeder Position, ausgenommen verwendeten Vormaterialien 25 % des
+– aus Vormaterialien jeder Position, ausgenommen
 aus Vormaterialien derselben Position wie die
-Ab-Werk-Preises der hergestellten
 hergestellte Ware und
-Ware nicht überschreitet
 – bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
 Herstellen
+– aus Vormaterialien jeder Position, ausgenommen
+aus Vormaterialien derselben Position wie die
+hergestellte Ware und
+– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+Maschinen, Apparate und Geräte zum Prüfen der Herstellen, bei dem der Wert aller verwendeten
+Härte, Zugfestigkeit, Druckfestigkeit, Elastizität Vormaterialien 40 % des Ab-Werk-Preises der
+oder anderer mechanischer Eigenschaften von
+hergestellten Ware nicht überschreitet
+Materialien (z.B. von Metallen, Holz, Spinnstoffen, Papier oder Kunststoffen)
+Dichtemesser (Aräometer, Senkwaagen) und
+Herstellen, bei dem der Wert aller verwendeten
+ähnliche schwimmende Instrumente, Thermome- Vormaterialien 40 % des Ab-Werk-Preises der
+ter, Pyrometer, Barometer, Hygrometer und
+hergestellten Ware nicht überschreitet
+Psychrometer, auch mit Registriervorrichtung,
+auch miteinander kombiniert
+
+(4)
+
 Herstellen, bei dem der Wert aller
-– aus Vormaterialien jeder Position, ausgenommen verwendeten Vormaterialien 25 % des
+verwendeten Vormaterialien 25 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 25 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
 
 0.946.31
 
@@ -9278,22 +9319,8 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-mechanische Teile und ohne auswechselbares
-Filterelement
+9026
 
-aus Vormaterialien derselben Position wie die
-hergestellte Ware und
-– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-Maschinen, Apparate und Geräte zum Prüfen der
-Härte, Zugfestigkeit, Druckfestigkeit, Elastizität
-oder anderer mechanischer Eigenschaften von
-Materialien (z.B. von Metallen, Holz, Spinnstoffen, Papier oder Kunststoffen)
-Dichtemesser (Aräometer, Senkwaagen) und
-ähnliche schwimmende Instrumente, Thermometer, Pyrometer, Barometer, Hygrometer und
-Psychrometer, auch mit Registriervorrichtung,
-auch miteinander kombiniert
 Instrumente, Apparate und Geräte zum Messen
 oder Überwachen von Durchfluss, Füllhöhe,
 Druck oder anderen veränderlichen Grössen von
@@ -9304,36 +9331,46 @@ Instrumente, Apparate und Geräte für physikalische oder chemische Untersuchung
 Polarimeter, Refraktometer, Spektrometer und
 Untersuchungsgeräte für Gase oder Rauch);
 Instrumente, Apparate und Geräte zum Bestimmen der Viskosität, Porosität, Dilatation, Oberflächenspannung oder dergleichen oder für
+kalorimetrische, akustische oder fotometrische
+Messungen (einschliesslich Belichtungsmesser);
+Mikrotome
+Gaszähler, Flüssigkeitszähler oder Elektrizitätszähler, einschliesslich Eichzähler dafür:
+– Teile und Zubehör
 
 Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 40 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
-
-9024
-
-9025
-
-9026
 
 9027
 
-139
+9028
+
+– andere
+
+143
 
 oder
 
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 40 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 40 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 40 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-
 (4)
 
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 40 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 40 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+Herstellen, bei dem
+– der Wert aller verwendeten Vormaterialien 40 %
+des Ab-Werk-Preises der hergestellten Ware nicht
+überschreitet und
+– der Wert aller verwendeten Vormaterialien ohne
+Ursprungseigenschaft den Wert aller verwendeten
+Vormaterialien mit Ursprungseigenschaft nicht
+überschreitet
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 30 % des
 Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
 
@@ -9353,27 +9390,7 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-9028
-
-– andere
-
-9030
-
-9031
-
-140
-
-(4)
-
-kalorimetrische, akustische oder fotometrische
-Messungen (einschliesslich Belichtungsmesser);
-Mikrotome
-Gaszähler, Flüssigkeitszähler oder Elektrizitätszähler, einschliesslich Eichzähler dafür:
-– Teile und Zubehör
-
 9029
-
-oder
 
 Andere Zähler (z.B. Tourenzähler, Produktionszähler, Taxameter, Kilometerzähler oder Schrittzähler); Tachometer und andere Geschwindigkeitsmesser, ausgenommen solche der Position
 9014 oder 9015; Stroboskope
@@ -9385,19 +9402,42 @@ und Geräte zum Messen oder zum Nachweis von
 Alpha-, Beta-, Gamma-, Röntgenstrahlen,
 kosmischen oder anderen ionisierenden Strahlen
 Instrumente, Apparate, Geräte und Maschinen
-zum Messen oder Prüfen, in Kapitel 90 ander-
+zum Messen oder Prüfen, in Kapitel 90 anderweit weder genannt noch inbegriffen; Profilprojektoren
+Instrumente, Apparate und Geräte zum automatischen Regeln oder Kontrollieren
 
 Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 40 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
-Herstellen, bei dem
-– der Wert aller verwendeten Vormaterialien 40 %
-des Ab-Werk-Preises der hergestellten Ware nicht
-überschreitet und
-– der Wert aller verwendeten Vormaterialien ohne
-Ursprungseigenschaft den Wert aller verwendeten
-Vormaterialien mit Ursprungseigenschaft nicht
-überschreitet
+
+9030
+
+9031
+
+9032
+9033
+
+ex Kapitel 91
+
+144
+
+Teile und Zubehör (in Kapitel 90 anderweit
+weder genannt noch inbegriffen) für Maschinen,
+Apparate, Geräte, Instrumente oder andere
+Waren des Kapitels 90
+Uhrmacherwaren, ausgenommen:
+
+oder
+
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 40 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 40 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 40 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
 Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 40 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
@@ -9405,13 +9445,7 @@ Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 40 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
 
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 40 % des Ab-Werk-Preises der
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 30 % des
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
+(4)
 
 0.946.31
 
@@ -9428,32 +9462,6 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 (2)
 
 (3)
-
-9032
-
-weit weder genannt noch inbegriffen; Profilpro- hergestellten Ware nicht überschreitet
-jektoren
-Instrumente, Apparate und Geräte zum automati- Herstellen, bei dem der Wert aller verwendeten
-schen Regeln oder Kontrollieren
-Vormaterialien 40 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-
-oder
-
-9033
-
-Teile und Zubehör (in Kapitel 90 anderweit
-weder genannt noch inbegriffen) für Maschinen,
-Apparate, Geräte, Instrumente oder andere
-Waren des Kapitels 90
-
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 40 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-
-ex Kapitel 91
-
-Uhrmacherwaren, ausgenommen:
 
 9105
 
@@ -9466,10 +9474,13 @@ Andere Uhrwerke (ausgenommen KleinuhrWerke), vollständig und zusammengesetzt
 9110
 
 Nicht oder nur teilweise zusammengesetzte,
+vollständige Uhrwerke (Schablonen); unvollständige, zusammengesetzte Uhrwerke; Uhrrohwerke
 
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 40 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
+9111
+
+Gehäuse für Uhren der Position 9101 oder 9102,
+Teile davon
+
 Herstellen, bei dem
 – der Wert aller verwendeten Vormaterialien 40 %
 des Ab-Werk-Preises der hergestellten Ware nicht
@@ -9487,8 +9498,21 @@ Ursprungseigenschaft den Wert aller verwendeten
 Vormaterialien mit Ursprungseigenschaft nicht
 überschreitet
 Herstellen, bei dem
+– der Wert aller verwendeten Vormaterialien 40 %
+des Ab-Werk-Preises der hergestellten Ware nicht
+überschreitet und
+– innerhalb der oben stehenden Begrenzung, der
+Wert aller verwendeten Vormaterialien der Position 9114 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet
+Herstellen:
+– aus Vormaterialien jeder Position, ausgenommen
+aus Vormaterialien derselben Position wie die
+hergestellte Ware und
+– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
 
-141
+145
+
+oder
 
 (4)
 
@@ -9503,6 +9527,14 @@ Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
 
 Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 30 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 30 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
 
 0.946.31
 
@@ -9520,82 +9552,33 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-vollständige Uhrwerke (Schablonen); unvollständige, zusammengesetzte Uhrwerke; Uhrrohwerke
-
-– der Wert aller verwendeten Vormaterialien 40 % verwendeten Vormaterialien 30 % des
-des Ab-Werk-Preises der hergestellten Ware nicht Ab-Werk-Preises der hergestellten
-überschreitet und
-Ware nicht überschreitet
-
-9111
-
-Gehäuse für Uhren der Position 9101 oder 9102,
-Teile davon
-
 9112
 
-Gehäuse für andere Uhrmacherwaren,
-Teile davon
+Gehäuse für andere Uhrmacherwaren, Teile davon
+
+Herstellen:
+– aus Vormaterialien jeder Position, ausgenommen
+aus Vormaterialien derselben Position wie die
+hergestellte Ware und
+– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
 
 9113
 
 Uhrarmbänder und Teile davon:
 – aus unedlen Metallen, auch vergoldet oder
 versilbert oder aus Edelmetallplattierungen
-– andere
-
-142
 
 oder
 
-– innerhalb der oben stehenden Begrenzung, der
-Wert aller verwendeten Vormaterialien der Position 9114 10 % des Ab-Werk-Preises der hergestellten Ware nicht überschreitet
-Herstellen:
-– aus Vormaterialien jeder Position, ausgenommen
-aus Vormaterialien derselben Position wie die
-hergestellte Ware und
-– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-Herstellen:
-– aus Vormaterialien jeder Position, ausgenommen
-aus Vormaterialien derselben Position wie die
-hergestellte Ware und
-– bei dem der Wert aller verwendeten Vormaterialien 40 % des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
+– andere
+
 Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 40 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
 Herstellen, bei dem der Wert aller verwendeten
 Vormaterialien 50 % des Ab-Werk-Preises der
 hergestellten Ware nicht überschreitet
-
-(4)
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 30 % des
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-Herstellen, bei dem der Wert aller
-verwendeten Vormaterialien 30 % des
-Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
-
-0.946.31
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-HS-Position
-
-Beschreibung des Erzeugnisses
-
-Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
-
-(1)
-
-(2)
-
-(3)
 
 Kapitel 92
 
@@ -9621,17 +9604,45 @@ Kissen und ähnliche gepolsterte Möbelwaren;
 Lampen und Beleuchtungskörper, anderweit
 weder genannt noch inbegriffen; Reklameleuchten, Leuchtschilder, beleuchtete Namensschilder
 und dergleichen; vorgefertigte Gebäude; ausgenommen:
-Möbel aus unedlen Metallen, mit nicht gepolsterten Baumwollgeweben mit einem Quadratmetergewicht von 300 g oder weniger
 
 Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
 die hergestellte Ware
+
+146
+
+(4)
+
+Herstellen, bei dem der Wert aller
+verwendeten Vormaterialien 30 % des
+Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
 
 Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 40 % des
 Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
 
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+0.946.31
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
+HS-Position
+
+Beschreibung des Erzeugnisses
+
+Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung verleihen
+
+(1)
+
+(2)
+
+(3)
+
+ex 9401 und
+ex 9403
+
+Möbel aus unedlen Metallen, mit nicht gepolster- Herstellen aus Vormaterialien jeder Position, ausgeten Baumwollgeweben mit einem Quadratmeter- nommen aus Vormaterialien derselben Position wie
+gewicht von 300 g oder weniger
 die hergestellte Ware
 oder
 Herstellen aus gebrauchsfertig konfektionierten
@@ -9643,25 +9654,39 @@ der hergestellten Ware nicht überschreitet
 Ursprungswaren und in eine andere Position als
 die Position 9401 oder 9403 einzureihen sind
 Beleuchtungskörper (einschliesslich Scheinwer- Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 50 % des Ab-Werk-Preises der
 fer) und Teile davon, anderweit weder genannt
+Vormaterialien 50 % des Ab-Werk-Preises der
 noch inbegriffen; Reklameleuchten, Leuchtschil- hergestellten Ware nicht überschreitet
+der, beleuchtete Namensschilder und dergleichen, mit fest angebrachter Lichtquelle, und
+Teile davon, anderweit weder genannt noch
+inbegriffen
+Vorgefertigte Gebäude
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 50 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
+
+9405
+
+9406
+
+ex Kapitel 95
+
+147
+
+Spielzeug, Spiele, Unterhaltungsartikel und
+Sportgeräte; Teile davon und Zubehör; ausgenommen:
+
+oder
+
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware
+
+(4)
 
 Herstellen, bei dem der Wert aller
 verwendeten Vormaterialien 40 % des
 Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
-
-ex 9401 und
-ex 9403
-
-9405
-
-143
-
-oder
-
-(4)
 
 0.946.31
 
@@ -9679,44 +9704,23 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-oder
+ex 9503
 
-der, beleuchtete Namensschilder und dergleichen, mit fest angebrachter Lichtquelle, und
-Teile davon, anderweit weder genannt noch
-inbegriffen
-9406
-
-Vorgefertigte Gebäude
-
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien 50 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-
-ex Kapitel 95
-
-Spielzeug, Spiele, Unterhaltungsartikel und
-Sportgeräte; Teile davon und Zubehör; ausgenommen:
-Anderes Spielzeug; massstabgetreu verkleinerte
-Modelle und ähnliche Modelle zur Unterhaltung,
+Anderes Spielzeug; massstabgetreu verkleinerte Herstellen
+Modelle und ähnliche Modelle zur Unterhaltung, – aus Vormaterialien jeder Position, ausgenommen
 auch mit Antrieb; Puzzles aller Art
-
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware
-Herstellen
-– aus Vormaterialien jeder Position, ausgenommen
 aus Vormaterialien derselben Position wie die
 hergestellte Ware und
 – bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten
 Ware nicht überschreitet
+Golfschläger und Teile davon
 Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
 die hergestellte Ware. Jedoch dürfen Rohformen zum
 Herstellen von Golfschlägern verwendet werden
 
-ex 9503
-
 ex 9506
 
-Golfschläger und Teile davon
+oder
 
 ex Kapitel 96
 
@@ -9728,14 +9732,33 @@ ex 9603
 
 Waren aus tierischen, pflanzlichen und mineralischen Schnitzstoffen
 Besen, Bürsten und Pinsel (ausgenommen
+Reisigbesen und dergleichen sowie Bürsten und
+Pinsel aus Marder- oder Eichhörnchenhaar), von
+Hand zu führende mechanische Fussbodenkehrer
+ohne Motor; Pinselköpfe; Kissen und Roller zum
+Anstreichen; Mopps und Staubwedel
+Reisezusammenstellungen zur Körperpflege,
+Jede Ware in der Warenzusammenstellung muss die
+zum Nähen, zum Reinigen von Schuhen oder
+Regel erfüllen, die anzuwenden wäre, wenn sie nicht
+Bekleidung
+in der Warenzusammenstellung enthalten wäre.
+Jedoch dürfen Waren ohne Ursprungseigenschaft
+mitverwendet werden, wenn ihr Gesamtwert 15 v.H.
+des Ab-Werk-Preises der Warenzusammenstellung
+nicht überschreitet
 
-144
+9605
+
+148
 
 Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
 die hergestellte Ware
 Herstellen aus bearbeiteten Schnitzstoffen derselben
 Position wie die hergestellte Ware
 Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien 50 % des Ab-Werk-Preises der
+hergestellten Ware nicht überschreitet
 
 (4)
 
@@ -9755,39 +9778,25 @@ Be- oder Verarbeitungen von Materialien ohne Ursprungseigenschaft, die Ursprung 
 
 (3)
 
-Reisigbesen und dergleichen sowie Bürsten und
-Pinsel aus Marder- oder Eichhörnchenhaar), von
-Hand zu führende mechanische Fussbodenkehrer
-ohne Motor; Pinselköpfe; Kissen und Roller zum
-Anstreichen; Mopps und Staubwedel
-Reisezusammenstellungen zur Körperpflege,
-zum Nähen, zum Reinigen von Schuhen oder
-Bekleidung
-
-Vormaterialien 50 % des Ab-Werk-Preises der
-hergestellten Ware nicht überschreitet
-
-9605
-
 9606
+
+Knöpfe, Druckknöpfe und Schnappverschlüsse;
+Knopfformen und andere Teile; Knopfrohlinge
 
 9608
 
 9612
 
-145
+ex 9613
+
+ex 9614
+Kapitel 97
+
+149
 
 oder
 
-Jede Ware in der Warenzusammenstellung muss die
-Regel erfüllen, die anzuwenden wäre, wenn sie nicht
-in der Warenzusammenstellung enthalten wäre.
-Jedoch dürfen Waren ohne Ursprungseigenschaft
-mitverwendet werden, wenn ihr Gesamtwert 15 v.H.
-des Ab-Werk-Preises der Warenzusammenstellung
-nicht überschreitet
-Knöpfe, Druckknöpfe und Schnappverschlüsse; Herstellen:
-Knopfformen und andere Teile; Knopfrohlinge
+Herstellen:
 – aus Vormaterialien jeder Position, ausgenommen
 aus Vormaterialien derselben Position wie die
 hergestellte Ware und
@@ -9806,7 +9815,19 @@ Bänder, mit Tinte oder anders für Abdrucke
 präpariert, auch auf Spulen oder in Kassetten;
 aus Vormaterialien derselben Position wie die
 Stempelkissen, auch getränkt, auch mit Schachhergestellte Ware und
-– bei dem der Wert aller verwendeten Vormateriateln
+teln
+– bei dem der Wert aller verwendeten Vormaterialien 50 % des Ab-Werk-Preises der hergestellten
+Ware nicht überschreitet
+Feuerzeuge mit piezoelektrischer Zündung
+Herstellen, bei dem der Wert aller verwendeten
+Vormaterialien der Position 9613 30 % des AbWerk-Preises der hergestellten Ware nicht überschreitet
+Tabakpfeifen, einschliesslich Pfeifenköpfe
+Herstellen aus Pfeifenrohformen
+Kunstgegenstände, Sammlungsstücke und
+Antiquitäten
+
+Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
+die hergestellte Ware
 
 (4)
 
@@ -9830,73 +9851,40 @@ oder
 
 (4)
 
-lien 50 % des Ab-Werk-Preises der hergestellten
-Ware nicht überschreitet
+(1) Für die besonderen Voraussetzungen bezüglich der begünstigten Verfahren siehe die Bemerkungen 7.1 und 7.3.
+(2) Für die besonderen Voraussetzungen bezüglich der begünstigten Verfahren siehe die Bemerkung 7.2.
+(3) Anmerkung 3 zu Kapitel 32 besagt, dass es sich bei diesen Zubereitungen um solche handelt, wie sie zum Färben beliebiger Stoffe oder zum Herstellen von
 
-ex 9613
-
-Feuerzeuge mit piezoelektrischer Zündung
-
-ex 9614
-
-Tabakpfeifen, einschliesslich Pfeifenköpfe
-
-Kapitel 97
-
-Kunstgegenstände, Sammlungsstücke und
-Antiquitäten
-
-(1)
-(2)
-(3)
-(4)
-(5)
-(6)
-(7)
-(8)
-(9)
-(10)
-(11)
-
-146
-
-Herstellen, bei dem der Wert aller verwendeten
-Vormaterialien der Position 9613 30 % des AbWerk-Preises der hergestellten Ware nicht überschreitet
-Herstellen aus Pfeifenrohformen
-Herstellen aus Vormaterialien jeder Position, ausgenommen aus Vormaterialien derselben Position wie
-die hergestellte Ware
-
-Für die besonderen Voraussetzungen bezüglich der begünstigten Verfahren siehe die Bemerkungen 7.1 und 7.3.
-Für die besonderen Voraussetzungen bezüglich der begünstigten Verfahren siehe die Bemerkung 7.2.
-Anmerkung 3 zu Kapitel 32 besagt, dass es sich bei diesen Zubereitungen um solche handelt, wie sie zum Färben beliebiger Stoffe oder zum Herstellen von
 Farbzubereitungen verwendet werden, vorausgesetzt, sie sind nicht in eine andere Position des Kapitels 32 eingereiht.
-Als Warengruppe gilt jeder Teil der Position, der von den übrigen Waren durch einen Strichpunkt getrennt ist.
-Bei Waren, die einerseits sowohl aus Vormaterialien der Positionen 3901 bis 3906 als auch aus Vormaterialien der Positionen 3907 bis 3911 andererseits
-zusammengesetzt sind, gilt diese Beschränkung nur für jene Gruppe von Vormaterialien, die in der Ware gewichtsmässig überwiegt.
-Folgende Folien gelten als hochtransparent: Folien, deren optische Trübung – gemessen nach ASTM-D 1003-16 mit dem Gardner-Nephelometer
-(d.h. Haze-Faktor) – weniger als 2 % beträgt.
-Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
-Die Verwendung dieses Vormaterials ist auf die Herstellung von Geweben von der auf Papiermaschinen verwendeten Art beschränkt.
-Siehe Bemerkung 6.
-Für Waren aus Gewirken und Gestricken, weder gummielastisch noch kautschutiert, durch Zusammennähen oder sonstiges Zusammenfügen der gewirkten
+
+(4) Als Warengruppe gilt jeder Teil der Position, der von den übrigen Waren durch einen Strichpunkt getrennt ist.
+(5) Bei Waren, die einerseits sowohl aus Vormaterialien der Positionen 3901 bis 3906 als auch aus Vormaterialien der Positionen 3907 bis 3911 andererseits zu-
+
+sammengesetzt sind, gilt diese Beschränkung nur für jene Gruppe von Vormaterialien, die in der Ware gewichtsmässig überwiegt.
+
+(6) Folgende Folien gelten als hochtransparent: Folien, deren optische Trübung – gemessen nach ASTM-D 1003-16 mit dem Gardner-Nephelometer (d.h. Haze-
+
+Faktor) – weniger als 2 % beträgt.
+
+(7) Wegen der besonderen Vorschrift für Waren, die aus verschiedenen textilen Vormaterialien bestehen, siehe Bemerkung 5.
+(8) Die Verwendung dieses Vormaterials ist auf die Herstellung von Geweben von der auf Papiermaschinen verwendeten Art beschränkt.
+(9) Siehe Bemerkung 6.
+(10) Für Waren aus Gewirken und Gestricken, weder gummielastisch noch kautschutiert, durch Zusammennähen oder sonstiges Zusammenfügen der gewirkten
+
 (zugeschnittenen oder abgepassten) Teile hergestellt, siehe Bemerkung 6.
-SEMI – Semiconductor Equipment and Materials Institute Incorporated.
+
+(11) SEMI – Semiconductor Equipment and Materials Institute Incorporated.
+
+150
 
 Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
-147
-
 0.946.31
-
-0.946.31
-
-Aussenhandel
-
 Anhang IIIa
 
 Muster der Warenverkehrsbescheinigung EUR.1
-und des Antrags auf Ausstellung
-einer Warenverkehrsbescheinigung EUR.1
+und des Antrags auf Ausstellung einer
+Warenverkehrsbescheinigung EUR.1
 Druckanweisungen
 1. Das Formblatt hat das Format 210 × 297 mm, wobei die Länge höchstens 5 mm
 weniger und 8 mm mehr betragen darf. Es wird weisses, holzfreies, geleimtes
@@ -9908,29 +9896,29 @@ Formblätter vorbehalten oder ihn Druckereien überlassen, die sie hierzu ermäc
 haben. In diesem Fall wird auf jedem Formblatt auf diese Ermächtigung hingewiesen. Jedes Formblatt enthält den Namen und die Anschrift oder das Kennzeichen der
 Druckerei. Es trägt ferner zur Kennzeichnung eine Seriennummer, die auch eingedruckt sein kann.
 
-148
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-0.946.31
-
-149
-
-0.946.31
-
-150
-
-Aussenhandel
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-0.946.31
-
 151
 
 0.946.31
 
+152
+
 Aussenhandel
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
+0.946.31
+
+153
+
+0.946.31
+
+154
+
+Aussenhandel
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
+0.946.31
 
 Erklärung des Ausführers/Exporteurs
 Der Unterzeichner, Ausführer/Exporteur der auf der Vorderseite beschriebenen
@@ -9956,20 +9944,20 @@ beantragt die Ausstellung der beigefügten Bescheinigung für diese Waren.
 .......................................................................................................................................
 (Unterschrift)
 
-(1)
+(1) Dazu gehören beispielsweise: Einfuhrpapiere, Warenverkehrsbescheinigungen, Rechnun-
 
-152
+gen, Erklärungen des Herstellers usw. über die bei der Herstellung verwendeten Erzeugnisse oder die in unverändertem Zustand wieder ausgeführten Waren.
 
-Dazu gehören beispielsweise: Einfuhrpapiere, Warenverkehrsbescheinigungen, Rechnungen, Erklärungen des Herstellers usw. über die bei der Herstellung verwendeten
-Erzeugnisse oder die in unverändertem Zustand wieder ausgeführten Waren.
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+155
 
 0.946.31
+
+Aussenhandel
+
 Anhang IIIb
 
-Muster der Warenverkehrsbescheinigung EUR-MED und
-des Antrags auf Ausstellung einer Warenverkehrsbescheinigung
+Muster der Warenverkehrsbescheinigung EUR-MED und des
+Antrags auf Ausstellung einer Warenverkehrsbescheinigung
 EUR-MED
 Druckanweisungen
 1. Jede Bescheinigung hat das Format 210 × 297 mm, wobei die Länge höchstens
@@ -9982,29 +9970,29 @@ Formblätter vorbehalten oder ihn Druckereien überlassen, die sie hierzu ermäc
 haben. In diesem Fall wird auf jedem Formblatt auf diese Ermächtigung hingewiesen. Jedes Formblatt enthält den Namen und die Anschrift oder das Kennzeichen der
 Druckerei. Es trägt ferner zur Kennzeichnung eine Seriennummer, die auch eingedruckt sein kann.
 
-153
-
-0.946.31
-
-154
-
-Aussenhandel
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-0.946.31
-
-155
-
-0.946.31
-
 156
 
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
+0.946.31
+
+157
+
+0.946.31
+
+158
+
 Aussenhandel
 
 Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 0.946.31
+
+159
+
+0.946.31
+
+Aussenhandel
 
 Erklärung des Ausführers/Exporteurs
 Der Unterzeichner, Ausführer der auf der Vorderseite beschriebenen Waren,
@@ -10029,17 +10017,15 @@ beantragt die Ausstellung der beigefügten Bescheinigung für diese Waren.
 .......................................................................................................................................
 (Unterschrift)
 
-(1)
+(1) Dazu gehören beispielsweise: Einfuhrpapiere, Warenverkehrsbescheinigungen, Rechnun-
 
-Dazu gehören beispielsweise: Einfuhrpapiere, Warenverkehrsbescheinigungen, Rechnungen, Erklärungen des Herstellers usw. über die bei der Herstellung verwendeten
-Erzeugnisse oder die in unverändertem Zustand wieder ausgeführten Waren.
+gen, Erklärungen des Herstellers usw. über die bei der Herstellung verwendeten Erzeugnisse oder die in unverändertem Zustand wieder ausgeführten Waren.
 
-157
+160
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 0.946.31
-
-Aussenhandel
-
 Anhang IVa
 
 Wortlaut der Ursprungserklärung
@@ -10075,11 +10061,12 @@ Deutsche Fassung
 Der Ausführer (Ermächtigter Ausführer; Bewilligungs-Nr. ……(1)) der Waren, auf
 die sich dieses Handelspapier bezieht, erklärt, dass diese Waren, soweit nicht anders
 angegeben, präferenzbegünstigte ……(2) Ursprungswaren sind.
-158
 
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+161
 
 0.946.31
+
+Aussenhandel
 
 Estnische Fassung
 Käesoleva dokumendiga hõlmatud toodete eksportija (tolliameti kinnitus nr. ……(1))
@@ -10103,7 +10090,8 @@ doganale n. ……(1)) dichiara che, salvo indicazione contraria, le merci sono 
 origine preferenziale ……(2).
 Lettische Fassung
 Eksportētājs produktiem, kuri ietverti šajā dokumentā (muitas pilnvara Nr. ……(1)),
-deklarē, ka, izņemot tur, kur ir citādi skaidri noteikts, šiem produktiem ir priekšrocību izcelsme no ……(2).
+deklarē, ka, izņemot tur, kur ir citādi skaidri noteikts, šiem produktiem ir
+priekšrocību izcelsme no ……(2).
 Litauische Fassung
 Šiame dokumente išvardintų prekių eksportuotojas (muitinės liudijimo Nr. ……(1))
 deklaruoja, kad, jeigu kitaip nenurodyta, tai yra ……(2) preferencinės kilmės prekės.
@@ -10116,11 +10104,11 @@ Fassung der ehemaligen jugoslawischen Republik Mazedonien
 одобрение бр. ……(1)) изjавува дека, освен ако тоа не е jасно поинаку
 назначено, овие производи се со ……(2) преференциjaлно потекло.
 
-159
+162
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 0.946.31
-
-Aussenhandel
 
 Maltesische Fassung
 L-esportatur tal-prodotti koperti b’dan id-dokument (awtorizzazzjoni tad-dwana nru.
@@ -10154,17 +10142,17 @@ Serbische Fassung
 Izvoznik proizvoda obuhvaćenih ovom ispravom (carinsko ovlašćenje br ……(1))
 izjavljuje da su, osim ako je to drugačije izričito navedeno, ovi proizvodi ……(2)
 preferencijalnog porekla.
-
-160
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-0.946.31
-
 Slowenische Fassung
 Izvoznik blaga, zajetega s tem dokumentom (pooblastilo carinskih organov št
 ……(1)) izjavlja, da, razen če ni drugače jasno navedeno, ima to blago preferencialno
 ……(2) poreklo.
+
+163
+
+0.946.31
+
+Aussenhandel
+
 Slowakische Fassung
 Vývozca výrobkov uvedených v tomto dokumente (číslo povolenia ……(1)) vyhlasuje, že okrem zreteľne označených, majú tieto výrobky preferenčný pôvod v
 ……(2).
@@ -10188,47 +10176,41 @@ lýsir því yfir að vörurnar séu, ef annars er ekki greinilega getið, af �
 Norwegische Fassung
 Eksportøren av produktene omfattet av dette dokument (tollmyndighetenes autorisasjons nr ……(1)) erklærer at disse produktene, unntatt hvor annet er tydelig angitt,
 har …… preferanseopprinnelse(2).
-
-161
-
-0.946.31
-
-Aussenhandel
-
 TürkischeFassung
 İşbu belge (gümrük onay No: ……(1)) kapsamındaki maddelerin ihracatçısı aksi
 açıkça belirtilmedikçe, bu maddelerin …… tercihli menşeli(2) maddeler olduğunu
 beyan eder.
+
+164
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
+0.946.31
+
 ................................................................................................................................... (3)
 (Ort und Datum)
 
 ................................................................................................................................... (4)
 (Unterschrift des Ausführers und Name des Unterzeichners der Erklärung in Druckschrift)
 
-(1)
+(1) Wird die Ursprungserklärung durch einen ermächtigten Ausführer ausgefertigt, so ist die
 
-(2)
-
-(3)
-(4)
-
-162
-
-Wird die Ursprungserklärung durch einen ermächtigten Ausführer ausgefertigt, so ist die
 Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen. Wird die
-Ursprungserklärung nicht durch einen ermächtigten Ausführer ausgefertigt, so können
-die Wörter in Klammern weggelassen oder der Raum kann leer gelassen werden.
-Der Ursprung der Waren ist anzugeben. Betrifft die Ursprungserklärung ganz oder
-teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
-Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
-«CM» an.
-Diese Angaben können entfallen, wenn sie in dem Papier selbst enthalten sind.
-In Fällen, in denen der Ausführer nicht unterzeichnen muss, entfällt auch der Name des
+Ursprungserklärung nicht durch einen ermächtigten Ausführer ausgefertigt, so können die
+Wörter in Klammern weggelassen oder der Raum kann leer gelassen werden.
+(2) Der Ursprung der Waren ist anzugeben. Betrifft die Ursprungserklärung ganz oder teilweise
+Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem Papier, auf dem
+die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung «CM» an.
+(3) Diese Angaben können entfallen, wenn sie in dem Papier selbst enthalten sind.
+(4) In Fällen, in denen der Ausführer nicht unterzeichnen muss, entfällt auch der Name des
 Unterzeichners.
 
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+165
 
 0.946.31
+
+Aussenhandel
+
 Anhang IVb
 
 Wortlaut der Ursprungserklärung EUR-MED
@@ -10263,16 +10245,15 @@ izjavljuje da su, osim ako je to drugačije izričito navedeno, ovi proizvodi �
 preferencijalnog podrijetla.
 – cumulation applied with …… (Name des Landes/der Länder)
 – no cumulation applied(3)
-
-163
-
-0.946.31
-
-Aussenhandel
-
 Tschechische Fassung
 Vývozce výrobků uvedených v tomto dokumentu (číslo povolení ……(1)) prohlašuje, že kromě zřetelně označených mají tyto výrobky preferenční původ v ……(2).
 – cumulation applied with …… (Name des Landes/der Länder)
+166
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
+0.946.31
+
 – no cumulation applied(3)
 Dänische Fassung
 Eksportøren af varer, der er omfattet af nærværende dokument, (toldmyndighedernes
@@ -10310,11 +10291,12 @@ no ……(1)) déclare que, sauf indication claire du contraire, ces produits on
 préférentielle ……(2).
 – cumulation applied with …… (Name des Landes/der Länder)
 – no cumulation applied(3)
-164
 
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+167
 
 0.946.31
+
+Aussenhandel
 
 Italienische Fassung
 L’esportatore delle merci contemplate nel presente documento (autorizzazione
@@ -10324,7 +10306,8 @@ origine preferenziale ……(2).
 – no cumulation applied(3)
 Lettische Fassung
 Eksportētājs produktiem, kuri ietverti šajā dokumentā (muitas pilnvara Nr. ……(1)),
-deklarē, ka, izņemot tur, kur ir citādi skaidri noteikts, šiem produktiem ir priekšrocību izcelsme no ……(2).
+deklarē, ka, izņemot tur, kur ir citādi skaidri noteikts, šiem produktiem ir
+priekšrocību izcelsme no ……(2).
 – cumulation applied with …… (Name des Landes/der Länder)
 – no cumulation applied(3)
 Litauische Fassung
@@ -10355,11 +10338,11 @@ Montenegrinische Fassung
 ……(1)) изјављује да су, осим ако је тo другачије изричито наведено, ови
 производи ……(2) преференцијалног пориjекла.
 
-165
+168
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 0.946.31
-
-Aussenhandel
 
 Izvoznik proizvoda obuhvaćenih ovom ispravom (carinsko ovlašćenje br ……(1))
 izjavljuje da su, osim ako je to drugačije izričito navedeno, ovi proizvodi ……(2)
@@ -10398,11 +10381,11 @@ preferencijalnog porekla.
 – cumulation applied with …… (Name des Landes/der Länder)
 – no cumulation applied(3)
 
-166
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+169
 
 0.946.31
+
+Aussenhandel
 
 Slowenische Fassung
 Izvoznik blaga, zajetega s tem dokumentom (pooblastilo carinskih organov št
@@ -10438,11 +10421,11 @@ Färöische Fassung
 váttar, at um ikki nakað annað er tilskilað, eru hesar vørur upprunavørur ……(2).
 – cumulation applied with …… (Name des Landes/der Länder)
 – no cumulation applied(3)
-167
+170
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 0.946.31
-
-Aussenhandel
 
 Isländische Fassung
 Útflytjandi framleiðsluvara sem skjal þetta tekur til (leyfi tollyfirvalda nr ……(1)),
@@ -10466,37 +10449,30 @@ beyan eder.
 ................................................................................................................................... (5)
 (Unterschrift des Ausführers und Name des Unterzeichners der Erklärung in Druckschrift)
 
-(1)
+(1) Wird die Ursprungserklärung durch einen ermächtigten Ausführer ausgefertigt, so ist die
 
-(2)
-
-(3)
-(4)
-(5)
-
-168
-
-Wird die Ursprungserklärung durch einen ermächtigten Ausführer ausgefertigt, so ist die
 Bewilligungsnummer des ermächtigten Ausführers an dieser Stelle einzutragen. Wird die
-Ursprungserklärung nicht durch einen ermächtigten Ausführer ausgefertigt, so können
-die Wörter in Klammern weggelassen oder der Raum kann leer gelassen werden.
-Der Ursprung der Waren ist anzugeben. Betrifft die Ursprungserklärung ganz oder
-teilweise Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem
-Papier, auf dem die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung
-«CM» an.
-Ausfüllen und Nichtzutreffendes streichen.
-Diese Angaben können entfallen, wenn sie in dem Papier selbst enthalten sind.
-In Fällen, in denen der Ausführer nicht unterzeichnen muss, entfällt auch der Name des
+Ursprungserklärung nicht durch einen ermächtigten Ausführer ausgefertigt, so können die
+Wörter in Klammern weggelassen oder der Raum kann leer gelassen werden.
+(2) Der Ursprung der Waren ist anzugeben. Betrifft die Ursprungserklärung ganz oder teilweise
+Waren mit Ursprung in Ceuta und Melilla, so bringt der Ausführer auf dem Papier, auf dem
+die Erklärung ausgefertigt ist, deutlich sichtbar die Kurzbezeichnung «CM» an.
+(3) Ausfüllen und Nichtzutreffendes streichen.
+(4) Diese Angaben können entfallen, wenn sie in dem Papier selbst enthalten sind.
+(5) In Fällen, in denen der Ausführer nicht unterzeichnen muss, entfällt auch der Name des
 Unterzeichners.
 
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+171
 
 0.946.31
+
+Aussenhandel
+
 Anhang V
 
-Liste der Vertragsparteien, die keine Bestimmungen
-über eine teilweise Rückvergütung gemäss Artikel 14 Absatz 7
-dieser Anlage anwenden
+Liste der Vertragsparteien, die keine Bestimmungen über eine
+teilweise Rückvergütung gemäss Artikel 14 Absatz 7 dieser
+Anlage anwenden
 1.
 
 Die Europäische Union
@@ -10521,17 +10497,15 @@ Die Färöer-Inseln
 
 Die Teilnehmer des Stabilisierungs- und Assoziierungsprozesses der Europäischen Union
 
-169
+172
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 0.946.31
-
-Aussenhandel
-
 Anlage II
 
 Besondere Bestimmungen mit Ausnahmen zu den in Anlage I
 festgelegten Bestimmungen
-
 Inhaltsverzeichnis
 Artikel 1
 Artikel 2
@@ -10553,8 +10527,6 @@ Anhang B
 Anhang C
 Anhang D
 Anhang E
-
-170
 
 Handel zwischen der Europäischen Union und den Ländern, die am
 Stabilisierungs- und Assoziierungsprozess der Europäischen Union
@@ -10580,23 +10552,23 @@ Algerien, Marokko oder Tunesien be- oder verarbeitet worden sind,
 ohne die Präferenzursprungseigenschaft erlangt zu haben
 Langzeit-Lieferantenerklärung für Waren, die in der Europäischen
 Union, in Algerien, Marokko oder Tunesien be- oder verarbeitet
-worden sind, ohne die Präferenzursprungseigenschaft erlangt zu
-haben
+worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
 Lieferantenerklärung für Waren, die in Algerien, Marokko, Tunesien
 oder in der Türkei, be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
 Langzeit-Lieferantenerklärung für Waren, die in Algerien, Marokko,
 Tunesien oder in der Türkei be- oder verarbeitet worden sind, ohne
 die Präferenzursprungseigenschaft erlangt zu haben
 Lieferantenerklärung für Waren, die in einem EFTA-Staat oder
-Tunesien be- oder verarbeitet worden sind, ohne die Präferenzur-
+Tunesien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
 
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-Anhang F
+173
 
 0.946.31
 
-sprungseigenschaft erlangt zu haben
+Aussenhandel
+
+Anhang F
+
 Langzeit-Lieferantenerklärung für Waren, die in einem EFTA-Staat
 oder Tunesien be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
 
@@ -10609,17 +10581,16 @@ Waren mit Ursprung in Ceuta und Melilla, Andorra und San Marino gelten als
 Ursprungserzeugnisse im diagonalen Handel gemäss Artikel 3 der Anlage I, sofern
 im Ursprungsland eine Warenverkehrsbescheinigung EUR-MED oder eine Ursprungserklärung EUR-MED ausgestellt worden ist.
 
-171
+174
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 0.946.31
-
-Aussenhandel
-
 Anhang I
 
-Handel zwischen der Europäischen Union und
-den Teilnehmern des Stabilisierungs- und
-Assoziierungsprozesses der Europäischen Union
+Handel zwischen der Europäischen Union und den Teilnehmern
+des Stabilisierungs- und Assoziierungsprozesses der
+Europäischen Union
 Art. 1
 Die nachstehend aufgeführten Erzeugnisse sind von der Kumulierung gemäss Artikel 3 der Anlage I ausgeschlossen, wenn:
 a)
@@ -10650,21 +10621,29 @@ Andere Zuckerwaren ohne Kakaogehalt
 
 Schokolade und andere kakaohaltige Lebensmittelzubereitungen
 – Kakaopulver mit Zusatz von Zucker oder anderen Süssmitteln:
-– – mit einem Gehalt an Saccharose (einschliesslich Invertzucker als
-Saccharose berechnet) oder Isoglucose (als Saccharose berechnet)
+– – mit einem Gehalt an Saccharose (einschliesslich Invertzucker
+alss Saccharose berechnet) oder Isoglucose (als Saccharose berechnet)
 von 65 GHT oder mehr, jedoch weniger als 80 GHT
-– – mit einem Gehalt an Saccharose (einschliesslich Invertzucker als
-Saccharose berechnet) oder Isoglucose (als Saccharose berechnet)
-von 80 GHT oder mehr
+– – mit einem Gehalt an Saccharose (einschliesslich Invertzucker als Saccharose berechnet) oder Isoglucose (als Saccharose berechnet) von 80 GHT
+oder mehr
 
 1806 20 95
 
 – andere kakaohaltige Lebensmittelzubereitungen in Blöcken, Stangen oder
 Riegeln mit einem Gewicht von mehr als 2 kg oder flüssig, pastenförmig,
-als Pulver, Granulat oder in ähnlicher Form, in Behältnissen oder
-unmittelbaren Umschliessungen mit einem Inhalt von mehr als 2 kg:
+als Pulver, Granulat oder in ähnlicher Form, in Behältnissen oder unmittelbaren Umschliessungen mit einem Inhalt von mehr als 2 kg:
 – – andere
 – – – andere
+
+175
+
+0.946.31
+
+Aussenhandel
+
+KN-Code
+
+Beschreibung
 
 1901 90 99
 
@@ -10673,21 +10652,11 @@ oder Malzextrakt, ohne Gehalt an Kakao oder mit einem Gehalt an Kakao,
 berechnet als vollständig entfetteter Kakao, von weniger als 40 GHT, anderweitig weder genannt noch inbegriffen; Lebensmittelzubereitungen aus
 Waren der Positionen 0401 bis 0404, ohne Gehalt an Kakao oder mit einem
 Gehalt an Kakao, berechnet als vollständig entfetteter Kakao, von weniger als
-
-172
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-KN-Code
-
-0.946.31
-
-Beschreibung
-
 5 GHT, anderweit weder genannt noch inbegriffen:
 – andere
 – – andere (als Malzextrakt):
 – – – andere
+
 2101 12 98
 
 Andere Zubereitungen auf der Grundlage von Kaffee
@@ -10722,21 +10691,19 @@ enthalten:
 – – – – mit einem vorhandenen Alkoholgehalt von mehr als 0,5 % vol
 – – – – andere:
 – – – – – kein Milchfett und keine Saccharose, Isoglucose, Glucose oder
-Stärke enthaltend, oder weniger als 1,5 GHT Milchfett,
-5 GHT Saccharose oder Isoglucose, 5 GHT Glucose oder Stärke
-enthaltend
+Stärke enthaltend, oder weniger als 1,5 GHT Milchfett, 5 GHT
+Saccharose oder Isoglucose, 5 GHT Glucose oder Stärke enthaltend
 – – – – – andere
 
-173
+176
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 0.946.31
-
-Aussenhandel
-
 Anhang II
 
-Handel zwischen der Europäischen Union und
-der Demokratischen Volksrepublik Algerien
+Handel zwischen der Europäischen Union und der
+Demokratischen Volksrepublik Algerien
 Art. 1
 Erzeugnisse, die die Ursprungseigenschaft durch Anwendung der Vorschriften
 dieses Anhangs erworben haben, sind von der Kumulierung gemäss Artikel 3 der
@@ -10774,13 +10741,12 @@ erfüllen.
 der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse
 der Europäischen Union oder Algeriens angesehen werden können und die übrigen
 Voraussetzungen der Anlage I dieses Übereinkommens erfüllen.
-174
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-Art. 5
+177
 
 0.946.31
+Art. 5
+
+Aussenhandel
 
 Lieferantenerklärungen
 
@@ -10815,11 +10781,11 @@ nationalen Rechtsvorschriften des Landes, in dem die Erklärung ausgefertigt wir
 zu erstellen und vom Lieferanten eigenhändig zu unterzeichnen. Die Erklärung kann
 auch handschriftlich ausgefertigt werden; in diesem Fall ist sie mit Tinte in Druckschrift zu erstellen.
 
-175
+178
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 0.946.31
-
-Aussenhandel
 
 6. Der die Erklärung ausfertigende Lieferant hat auf Verlangen der Zollbehörden
 des Landes, in dem die Erklärung ausgefertigt wird, jederzeit alle zweckdienlichen
@@ -10864,11 +10830,11 @@ berücksichtigt worden ist, begründete Zweifel an der Echtheit des Papiers oder
 Richtigkeit der in dem Papier gemachten Angaben haben.
 2. Für die Zwecke der Durchführung der Bestimmungen des Absatzes 1 senden die
 Zollbehörden des in Absatz 1 genannten Landes die Lieferantenerklärung oder die
-176
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+179
 
 0.946.31
+
+Aussenhandel
 
 Langzeit-Lieferantenerklärung und die Rechnungen, Lieferscheine oder anderen
 Handelspapiere, die sich auf die im Rahmen einer solchen Erklärung gelieferten
@@ -10906,16 +10872,15 @@ Ursprungserzeugnisse der Europäischen Union oder Algeriens mit Ursprungsnachwei
 EUR.1 aus, wenn die Behandlung oder Bearbeitung den Bestimmungen dieses
 Übereinkommens entspricht.
 
-177
+180
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 0.946.31
-
-Aussenhandel
-
 Anhang III
 
-Handel zwischen der Europäischen Union und
-dem Königreich Marokko
+Handel zwischen der Europäischen Union und dem
+Königreich Marokko
 Art. 1
 Erzeugnisse, die die Ursprungseigenschaft durch Anwendung der Vorschriften
 dieses Anhangs erworben haben, sind von der Kumulierung gemäss Artikel 3 der
@@ -10953,13 +10918,12 @@ können und die übrigen Voraussetzungen der Anlage I erfüllen.
 der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse
 der Europäischen Union oder Marokkos angesehen werden können und die übrigen
 Voraussetzungen gemäss Anlage I erfüllen.
-178
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-Art. 5
+181
 
 0.946.31
+Art. 5
+
+Aussenhandel
 
 Lieferantenerklärungen
 
@@ -10996,11 +10960,11 @@ zu erstellen und vom Lieferanten eigenhändig zu unterzeichnen. Die Erklärung k
 auch handschriftlich ausgefertigt werden; in diesem Fall ist sie mit Tinte in Druckschrift zu erstellen.
 6. Der die Erklärung ausfertigende Lieferant hat auf Verlangen der Zollbehörden
 des Landes, in dem die Erklärung ausgefertigt wird, jederzeit alle zweckdienlichen
-179
+182
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 0.946.31
-
-Aussenhandel
 
 Unterlagen zum Nachweis der Richtigkeit der in der Erklärung gemachten Angaben
 vorzulegen.
@@ -11044,11 +11008,11 @@ der Richtigkeit der in dem Papier gemachten Angaben haben.
 2. Für die Zwecke der Durchführung der Bestimmungen des Absatzes 1 senden die
 Zollbehörden des in Absatz 1 genannten Landes die Lieferantenerklärung oder die
 Langzeit-Lieferantenerklärung und die Rechnungen, die Lieferscheine oder die
-180
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+183
 
 0.946.31
+
+Aussenhandel
 
 anderen Handelspapiere, die sich auf die im Rahmen einer solchen Erklärung gelieferten Waren beziehen, an die Zollbehörden des Landes zurück, in dem die Erklärung ausgefertigt wurde, gegebenenfalls unter Angabe der sachlichen oder formalen
 Gründe, die ein Ersuchen um Prüfung rechtfertigen.
@@ -11086,16 +11050,15 @@ Ursprungserzeugnisse der Europäischen Union oder Marokko mit Ursprungsnachweis 
 EUR.1 aus, wenn die Behandlung oder Bearbeitung den Bestimmungen dieses
 Übereinkommens entspricht.
 
-181
+184
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 0.946.31
-
-Aussenhandel
-
 Anhang IV
 
-Handel zwischen der Europäischen Union und
-der Tunesischen Republik
+Handel zwischen der Europäischen Union und der Tunesischen
+Republik
 Art. 1
 Erzeugnisse, die die Ursprungseigenschaft durch Anwendung der Vorschriften
 dieses Anhangs erworben haben, sind von der Kumulierung gemäss Artikel 3 der
@@ -11133,13 +11096,12 @@ der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse
 der Europäischen Union oder Tunesiens angesehen werden können und die übrigen
 Voraussetzungen gemäss Anlage I erfüllen.
 
-182
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-Art. 5
+185
 
 0.946.31
+Art. 5
+
+Aussenhandel
 
 Lieferantenerklärungen
 
@@ -11176,11 +11138,11 @@ zu erstellen und vom Lieferanten eigenhändig zu unterzeichnen. Die Erklärung k
 auch handschriftlich ausgefertigt werden; in diesem Fall ist sie mit Tinte in Druckschrift zu erstellen.
 6. Der die Erklärung ausfertigende Lieferant hat auf Verlangen der Zollbehörden
 des Landes, in dem die Erklärung ausgefertigt wird, jederzeit alle zweckdienlichen
-183
+186
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 0.946.31
-
-Aussenhandel
 
 Unterlagen zum Nachweis der Richtigkeit der in der Erklärung gemachten Angaben
 vorzulegen.
@@ -11224,11 +11186,11 @@ Richtigkeit der in dem Papier gemachten Angaben haben.
 2. Für die Zwecke der Durchführung der Bestimmungen des Absatzes 1 senden die
 Zollbehörden des in Absatz 1 genannten Landes die Lieferantenerklärung bzw. die
 Langzeit-Lieferantenerklärung und die Rechnungen, Lieferscheine oder anderen
-184
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+187
 
 0.946.31
+
+Aussenhandel
 
 Handelspapiere, die sich auf die im Rahmen einer solchen Erklärung gelieferten
 Waren beziehen, an die Zollbehörden des Landes zurück, in dem die Erklärung
@@ -11268,12 +11230,11 @@ Ursprungserzeugnisse der Europäischen Union oder Tunesiens mit Ursprungsnachwei
 EUR.1 aus, wenn die Behandlung oder Bearbeitung den Bestimmungen dieses
 Übereinkommens entspricht.
 
-185
+188
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 0.946.31
-
-Aussenhandel
-
 Anhang V
 
 Ceuta und Melilla
@@ -11316,15 +11277,14 @@ Europäischen Union:
 a) Erzeugnisse, die in der ausführenden Vertragspartei vollständig gewonnen oder hergestellt wurden;
 b) Erzeugnisse, die in der ausführenden Vertragspartei unter Verwendung
 von anderen als den unter Buchstabe a genannten Erzeugnissen gewonnen oder hergestellt worden sind, vorausgesetzt, dass:
+189
 
-186
+0.946.31
 
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+Aussenhandel
 
 i)
 ii)
-
-0.946.31
 
 diese Erzeugnisse im Sinne des Artikels 5 der Anlage I in ausreichendem Masse be- oder verarbeitet worden sind, oder
 diese Erzeugnisse Ursprungserzeugnisse Ceutas und Melillas oder
@@ -11340,45 +11300,42 @@ werden diese Angaben bei Ursprungserzeugnissen aus Ceuta und Melilla in Feld 4
 der Warenverkehrsbescheinigungen EUR.1 oder EUR-MED oder in die Ursprungserklärungen oder die Ursprungserklärungen EUR-MED eingesetzt.
 4. Die spanischen Zollbehörden gewährleisten die Anwendung dieses Übereinkommens in Ceuta und Melilla.
 
-187
+190
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 0.946.31
-
-Aussenhandel
-
 Anhang VI
 
-Gemeinsame Erklärung
-zu dem Fürstentum Andorra
+Gemeinsame Erklärung zu dem Fürstentum Andorra
 1. Erzeugnisse der Kapitel 25 bis 97 des Harmonisierten Systems mit Ursprung im
 Fürstentum Andorra werden von anderen Vertragsparteien als der Europäischen
 Union als Ursprungserzeugnisse der Europäischen Union im Sinne dieses Übereinkommens anerkannt.
 2. Das Übereinkommen gilt sinngemäss für die Bestimmung der Ursprungseigenschaft der vorgenannten Erzeugnisse.
 
-188
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-0.946.31
-Anhang VII
-
-Gemeinsame Erklärung
-zu der Republik San Marino
-1. Erzeugnisse mit Ursprung in der Republik San Marino werden von anderen
-Vertragsparteien als der Europäischen Union als Ursprungserzeugnisse der Europäischen Union im Sinne dieses Übereinkommens anerkannt.
-2. Das Übereinkommen gilt sinngemäss für die Bestimmung der Ursprungseigenschaft der vorgenannten Erzeugnisse.
-
-189
+191
 
 0.946.31
 
 Aussenhandel
 
+Anhang VII
+
+Gemeinsame Erklärung zu der Republik San Marino
+1. Erzeugnisse mit Ursprung in der Republik San Marino werden von anderen
+Vertragsparteien als der Europäischen Union als Ursprungserzeugnisse der Europäischen Union im Sinne dieses Übereinkommens anerkannt.
+2. Das Übereinkommen gilt sinngemäss für die Bestimmung der Ursprungseigenschaft der vorgenannten Erzeugnisse.
+
+192
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
+0.946.31
 Anhang VIII
 
-Handel zwischen der Republik Türkei
-und den Teilnehmern des Stabilisierungs- und
-Assoziierungsprozesses der Europäischen Union
+Handel zwischen der Republik Türkeiund den Teilnehmern des
+Stabilisierungs- und Assoziierungsprozesses der Europäischen
+Union
 Art. 1
 Die nachstehend aufgeführten Erzeugnisse sind von der Kumulierung gemäss Artikel 3 der Anlage I ausgeschlossen, wenn:
 a)
@@ -11412,21 +11369,28 @@ Andere Zuckerwaren ohne Kakaogehalt
 
 Schokolade und andere kakaohaltige Lebensmittelzubereitungen
 – Kakaopulver mit Zusatz von Zucker oder anderen Süssmitteln:
-– – mit einem Gehalt an Saccharose (einschliesslich Invertzucker als
-Saccharose berechnet) oder Isoglucose (als Saccharose berechnet)
-von 65 GHT oder mehr, jedoch weniger als 80 GHT
-– – mit einem Gehalt an Saccharose (einschliesslich Invertzucker als
-Saccharose berechnet) oder Isoglucose (als Saccharose berechnet)
-von 80 GHT oder mehr
+– – mit einem Gehalt an Saccharose (einschliesslich Invertzucker als Saccharose berechnet) oder Isoglucose (als Saccharose berechnet) von 65 GHT
+oder mehr, jedoch weniger als 80 GHT
+– – mit einem Gehalt an Saccharose (einschliesslich Invertzucker als Saccharose berechnet) oder Isoglucose (als Saccharose berechnet) von 80 GHT
+oder mehr
 
 1806 20 95
 
 – andere kakaohaltige Lebensmittelzubereitungen in Blöcken, Stangen oder
 Riegeln mit einem Gewicht von mehr als 2 kg oder flüssig, pastenförmig,
-als Pulver, Granulat oder in ähnlicher Form, in Behältnissen oder
-unmittelbaren Umschliessungen mit einem Inhalt von mehr als 2 kg:
+als Pulver, Granulat oder in ähnlicher Form, in Behältnissen oder unmittelbaren Umschliessungen mit einem Inhalt von mehr als 2 kg:
 – – andere
 – – – andere
+
+193
+
+0.946.31
+
+Aussenhandel
+
+KN-Code
+
+Beschreibung
 
 1901 90 99
 
@@ -11435,21 +11399,11 @@ oder Malzextrakt, ohne Gehalt an Kakao oder mit einem Gehalt an Kakao,
 berechnet als vollständig entfetteter Kakao, von weniger als 40 GHT, anderweitig weder genannt noch inbegriffen; Lebensmittelzubereitungen aus
 Waren der Positionen 0401 bis 0404, ohne Gehalt an Kakao oder mit einem
 Gehalt an Kakao, berechnet als vollständig entfetteter Kakao, von weniger als
-
-190
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-KN-Code
-
-0.946.31
-
-Beschreibung
-
 5 GHT, anderweitig weder genannt noch inbegriffen:
 – andere
 – – andere (als Malzextrakt):
 – – – andere
+
 2101 12 98
 
 Andere Zubereitungen auf der Grundlage von Kaffee
@@ -11479,32 +11433,28 @@ Rohstoffe für die Industrie verwendeten Art; andere Zubereitungen auf der
 Grundlage von Riechstoffen von der zum Herstellen von Getränken verwendeten Art:
 – von der in der Lebensmittel- oder Getränkeindustrie verwendeten Art:
 – – von der in der Getränkeindustrie verwendeten Art:
-– – – Zubereitungen, die alle charakteristischen Aromastoffe eines Getränks
-enthalten:
+– – – Zubereitungen, die alle charakteristischen Aromastoffe eines Getränks enthalten:
 – – – – mit einem vorhandenen Alkoholgehalt von mehr als 0,5 % vol
 – – – – andere:
 – – – – – kein Milchfett und keine Saccharose, Isoglucose, Stärke oder
-Glucose enthaltend, oder weniger als 1,5 GHT Milchfett,
-5 GHT Saccharose oder Isoglucose, 5 GHT Glucose oder Stärke
-enthaltend
+Glucose enthaltend, oder weniger als 1,5 GHT Milchfett, 5 GHT
+Saccharose oder Isoglucose, 5 GHT Glucose oder Stärke enthaltend
 – – – – – andere
 
-(1)
+(1) Dieses Erzeugnis ist nicht von der Kumulierung gemäss Artikel 1 im Präferenzverkehr
 
-Dieses Erzeugnis ist nicht von der Kumulierung gemäss Artikel 1 im Präferenzverkehr
 zwischen der Republik Türkei und der ehemaligen jugoslawischen Republik Mazedonien
 ausgenommen.
 
-191
+194
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 0.946.31
-
-Aussenhandel
-
 Anhang IX
 
-Handel zwischen der Republik Türkei und
-dem Königreich Marokko
+Handel zwischen der Republik Türkei und dem
+Königreich Marokko
 Art. 1
 Erzeugnisse, die die Ursprungseigenschaft durch Anwendung der Bestimmungen
 dieses Anhangs erworben haben, sind von der Kumulierung gemäss Artikel 3 der
@@ -11539,13 +11489,12 @@ angesehen werden können und die übrigen Voraussetzungen der Anlage I erfüllen
 der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse
 der Türkei oder Marokkos angesehen werden können und die übrigen Voraussetzungen der Anlage I erfüllen.
 
-192
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-Art. 5
+195
 
 0.946.31
+Art. 5
+
+Aussenhandel
 
 Lieferantenerklärungen
 
@@ -11584,12 +11533,13 @@ auch handschriftlich ausgefertigt werden; in diesem Fall ist sie mit Tinte in Dr
 des Landes, in dem die Erklärung ausgefertigt wird, jederzeit alle zweckdienlichen
 Unterlagen zum Nachweis der Richtigkeit der in der Erklärung gemachten Angaben
 vorzulegen.
-193
+196
 
-0.946.31
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
 Art. 6
 
-Aussenhandel
+0.946.31
 
 Belege
 
@@ -11634,11 +11584,11 @@ Handelspapiere, die sich auf die im Rahmen einer solchen Erklärung gelieferten
 Waren beziehen , an die Zollbehörden des Landes zurück, in dem die Erklärung
 ausgefertigt wurde, gegebenenfalls unter Angabe der sachlichen oder formalen
 Gründe, die ein Ersuchen um Prüfung rechtfertigen.
-194
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+197
 
 0.946.31
+
+Aussenhandel
 
 Zur Begründung des Ersuchens um nachträgliche Prüfung übermitteln sie alle Unterlagen und teilen alle ihnen bekannten Umstände mit, die auf die Unrichtigkeit der in
 der Lieferantenerklärung bzw. der Langzeit-Lieferantenerklärung gemachten Angaben schliessen lassen.
@@ -11672,16 +11622,15 @@ Freizone eingeführt und dort einer Behandlung oder Bearbeitung unterzogen werde
 wenn die Behandlung oder Bearbeitung den Bestimmungen dieses Übereinkommens
 entspricht.
 
-195
+198
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 0.946.31
-
-Aussenhandel
-
 Anhang X
 
-Handel zwischen der Republik Türkei und
-der Tunesischen Republik
+Handel zwischen der Republik Türkei und der
+Tunesischen Republik
 Art. 1
 Erzeugnisse, die die Ursprungseigenschaft durch Anwendung der Vorschriften
 dieses Anhangs erworben haben, sind von der Kumulierung gemäss Artikel 3 der
@@ -11699,11 +11648,10 @@ Art. 3
 
 Kumulierung in Tunesien
 
-Für die Zwecke des Artikels 2 Absatz 1 Buchstabe b der Anlage I gilt die in Algerien, Marokko oder in der Türkei, vorgenommene Be- oder Verarbeitung als in
-Tunesien vorgenommen, sofern die gewonnenen oder hergestellten Erzeugnisse
-anschliessend in Tunesien be- oder verarbeitet werden. Werden die Ursprungserzeugnisse nach dieser Bestimmung in zwei oder mehr der betreffenden Länder
-gewonnen oder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse Tunesiens, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte
-Behandlung hinausgeht.
+Für die Zwecke des Artikels 2 Absatz 1 Buchstabe b der Anlage I gilt die in Algerien, Marokko oder in der Türkei, vorgenommene Be- oder Verarbeitung als in Tunesien vorgenommen, sofern die gewonnenen oder hergestellten Erzeugnisse anschliessend in Tunesien be- oder verarbeitet werden. Werden die
+Ursprungserzeugnisse nach dieser Bestimmung in zwei oder mehr der betreffenden
+Länder gewonnen oder hergestellt, so gelten sie nur dann als Ursprungserzeugnisse
+Tunesiens, wenn die Be- oder Verarbeitung über die in Artikel 6 der Anlage I genannte Behandlung hinausgeht.
 Art. 4
 
 Nachweis der Ursprungseigenschaft
@@ -11715,13 +11663,12 @@ angesehen werden können und die übrigen Voraussetzungen der Anlage I erfüllen
 der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse
 der Türkei oder Tunesiens angesehen werden können und die übrigen Voraussetzungen der Anlage I erfüllen.
 
-196
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-Art. 5
+199
 
 0.946.31
+Art. 5
+
+Aussenhandel
 
 Lieferantenerklärungen
 
@@ -11760,12 +11707,13 @@ auch handschriftlich ausgefertigt werden; in diesem Fall ist sie mit Tinte in Dr
 des Landes, in dem die Erklärung ausgefertigt wird, jederzeit alle zweckdienlichen
 Unterlagen zum Nachweis der Richtigkeit der in der Erklärung gemachten Angaben
 vorzulegen.
-197
+200
 
-0.946.31
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
 Art. 6
 
-Aussenhandel
+0.946.31
 
 Belege
 
@@ -11809,11 +11757,11 @@ Langzeit-Lieferantenerklärung und die Rechnungen, Lieferscheine oder anderen
 Handelspapiere, die sich auf die im Rahmen der Erklärung gelieferten Waren beziehen, an die Zollbehörden des Landes zurück, in dem die Erklärung ausgefertigt
 wurde, gegebenenfalls unter Angabe der sachlichen oder formalen Gründe, die ein
 Ersuchen um Prüfung rechtfertigen.
-198
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+201
 
 0.946.31
+
+Aussenhandel
 
 Zur Begründung des Ersuchens um nachträgliche Prüfung übermitteln sie alle Unterlagen und teilen alle ihnen bekannten Umstände mit, die auf die Unrichtigkeit der in
 der Lieferantenerklärung bzw. Langzeit-Lieferantenerklärung gemachten Angaben
@@ -11849,16 +11797,15 @@ Freizone eingeführt und dort einer Behandlung oder Bearbeitung unterzogen werde
 wenn die Behandlung oder Bearbeitung den Bestimmungen dieses Übereinkommens
 entspricht.
 
-199
+202
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 0.946.31
-
-Aussenhandel
-
 Anhang XI
 
-Handel zwischen den EFTA-Staaten und
-der Tunesischen Republik
+Handel zwischen den EFTA-Staaten und der
+Tunesischen Republik
 Art. 1
 Erzeugnisse, die die Ursprungseigenschaft durch Anwendung der Vorschriften
 dieses Anhangs erworben haben, sind von der Kumulierung gemäss Artikel 3 der
@@ -11894,13 +11841,12 @@ der Kumulierung gemäss Artikel 2 und 3 dieses Anhangs als Ursprungserzeugnisse
 eines EFTA-Staates oder Tunesiens angesehen werden können und die übrigen
 Voraussetzungen der Anlage I erfüllen.
 
-200
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-Art. 5
+203
 
 0.946.31
+Art. 5
+
+Aussenhandel
 
 Lieferantenerklärungen
 
@@ -11908,8 +11854,7 @@ Lieferantenerklärungen
 EUR.1 oder eine Ursprungserklärung für Ursprungserzeugnisse ausgestellt bzw.
 ausgefertigt, bei deren Herstellung Waren aus Tunesien oder den EFTA-Staaten
 verwendet worden sind, die in diesen Ländern be- oder verarbeitet wurden, ohne die
-Präferenzursprungseigenschaft zu erwerben, so wird die für diese Waren nach
-Massgabe dieses Artikels abgegebene Lieferantenerklärung berücksichtigt.
+Präferenzursprungseigenschaft zu erwerben, so wird die für diese Waren nach Massgabe dieses Artikels abgegebene Lieferantenerklärung berücksichtigt.
 2. Die Lieferantenerklärung nach Absatz 1 dient als Nachweis für die in Tunesien
 oder den EFTA-Staaten an den betreffenden Waren vorgenommene Be- oder Verarbeitung im Hinblick auf die Entscheidung, ob die Erzeugnisse, bei deren Herstellung
 diese Waren verwendet worden sind, als Ursprungserzeugnisse der EFTA-Staaten
@@ -11940,12 +11885,13 @@ auch handschriftlich ausgefertigt werden; in diesem Fall ist sie mit Tinte in Dr
 des Landes, in dem die Erklärung ausgefertigt wird, jederzeit alle zweckdienlichen
 Unterlagen zum Nachweis der Richtigkeit der in der Erklärung gemachten Angaben
 vorzulegen.
-201
+204
 
-0.946.31
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
 Art. 6
 
-Aussenhandel
+0.946.31
 
 Belege
 
@@ -11988,11 +11934,11 @@ Absatz 1 genannten Landes die Lieferantenerklärung bzw. die Langzeit-Lieferante
 sich auf die im Rahmen einer solchen Erklärung gelieferten Waren beziehen, an die
 Zollbehörden des Landes zurück, in dem die Erklärung ausgefertigt wurde, gegebenenfalls unter Angabe der sachlichen oder formalen Gründe, die ein Ersuchen um
 Prüfung rechtfertigen.
-202
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+205
 
 0.946.31
+
+Aussenhandel
 
 Zur Begründung des Ersuchens um nachträgliche Prüfung übermitteln sie alle Unterlagen und teilen alle ihnen bekannten Umstände mit, die auf die Unrichtigkeit der in
 der Lieferantenerklärung bzw. Langzeit-Lieferantenerklärung gemachten Angaben
@@ -12026,37 +11972,36 @@ in eine Freizone eingeführt und dort einer Behandlung oder Bearbeitung unterzog
 werden, auf Antrag des Ausführers eine neue Warenverkehrsbescheinigung EUR.1
 aus, wenn die Behandlung oder Bearbeitung den Bestimmungen dieses Übereinkommens entspricht.
 
-203
+206
 
 0.946.31
 
-Aussenhandel
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 Anhang XII
 
-Handel im Rahmen des Freihandelsabkommens
-unter den Arabischen Mittelmeerländern
-(Agadir-Abkommen)
+Handel im Rahmen des Freihandelsabkommens unter den
+Arabischen Mittelmeerländern (Agadir-Abkommen)
 Erzeugnisse, die in den Partnerstaaten des Freihandelsabkommens unter den Arabischen Mittelmeerländern (Agadir-Abkommen) unter Verwendung von Vormaterialien der Kapitel 1 bis 24 des Harmonisierten Systems gewonnen oder hergestellt
 worden sind, werden aus der diagonalen Kumulierung mit den anderen Vertragsparteien ausgenommen, wenn der Handel mit diesen Vormaterialien nicht im Rahmen
 der Freihandelsabkommen zwischen dem Land der Endbestimmung und dem Ursprungsland der für die Herstellung dieser Erzeugnisse verwendeten Vormaterialien
 erleichtert wurde.
 
-204
-
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+207
 
 0.946.31
+
+Aussenhandel
+
 Anhang A
 
-Lieferantenerklärung für Waren,
-die in der Europäischen Union, in Algerien, Marokko oder
-Tunesien be- oder verarbeitet worden sind,
-ohne die Präferenzursprungseigenschaft erlangt zu haben
+Lieferantenerklärung für Waren, die in der
+Europäischen Union, in Algerien, Marokko oder Tunesien
+be- oder verarbeitet worden sind, ohne die
+Präferenzursprungseigenschaft erlangt zu haben
 Die Lieferantenerklärung, deren Wortlaut nachstehend wiedergegeben ist, ist gemäss
 den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht wiedergegeben
 zu werden.
-
 Lieferantenerklärung
 für Waren, die in der Europäischen Union, in Algerien, Marokko oder Tunesien beoder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu
 haben
@@ -12095,13 +12040,14 @@ sind;
 die folgenden Waren ausserhalb der Europäischen Union, Algeriens, Marokkos oder Tunesiens in Übereinstimmung mit Artikel 11 der Anlage I zu
 dem Regionalen Übereinkommen über Pan-Europa-Mittelmeer-Präferenzursprungsregeln be- oder verarbeitet worden sind und dort insgesamt den
 folgenden Wertzuwachs erzielt haben:
-205
 
-0.946.31
+208
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 Bezeichnung der gelieferten Waren
 
-Aussenhandel
+0.946.31
 
 Insgesamt ausserhalb der Europäischen Union,
 Algeriens, Marokkos oder Tunesiens erzielter
@@ -12112,61 +12058,47 @@ Wertzuwachs(4)
 (Anschrift und Unterschrift des Lieferanten
 und Name des Unterzeichners der Erklärung
 in Druckschrift)
-(1)
+(1) Betreffen die Rechnungen, Lieferscheine oder sonstigen Handelspapiere, denen die Erklä-
 
-(2)
-
-(3)
-
-(4)
-
-206
-
-Betreffen die Rechnungen, Lieferscheine oder sonstigen Handelspapiere, denen die
-Erklärung beigefügt ist, verschiedene Waren oder Waren, die nicht in gleichem Umfang
-Vormaterialien ohne Ursprungseigenschaft enthalten, so hat sie der Lieferant eindeutig
-voneinander zu unterscheiden.
+rung beigefügt ist, verschiedene Waren oder Waren, die nicht in gleichem Umfang Vormaterialien ohne Ursprungseigenschaft enthalten, so hat sie der Lieferant eindeutig voneinander zu unterscheiden.
 Beispiel:
-Das Papier betrifft verschiedene Modelle von Elektromotoren der Position 8501 zur
-Verwendung bei der Herstellung von Waschmaschinen der Position 8450. Art und Wert
-der bei der Herstellung dieser Motoren verwendeten Vormaterialien ohne Ursprungseigenschaft unterscheiden sich von einem Modell zum anderen. In Spalte 1 ist daher
-zwischen den Modellen zu unterscheiden, und die in den übrigen Spalten verlangten
-Angaben sind für jedes Modell getrennt aufzuführen, damit der Hersteller der Waschmaschine die Ursprungseigenschaft seiner Erzeugnisse je nach dem verwendeten Elektromotor richtig beurteilen kann.
-Die Angaben in diesen Spalten sind nur zu machen, soweit sie erforderlich sind.
+Das Papier betrifft verschiedene Modelle von Elektromotoren der Position 8501 zur Verwendung bei der Herstellung von Waschmaschinen der Position 8450. Art und Wert der bei
+der Herstellung dieser Motoren verwendeten Vormaterialien ohne Ursprungseigenschaft
+unterscheiden sich von einem Modell zum anderen. In Spalte 1 ist daher zwischen den Modellen zu unterscheiden, und die in den übrigen Spalten verlangten Angaben sind für jedes
+Modell getrennt aufzuführen, damit der Hersteller der Waschmaschine die Ursprungseigenschaft seiner Erzeugnisse je nach dem verwendeten Elektromotor richtig beurteilen kann.
+(2) Die Angaben in diesen Spalten sind nur zu machen, soweit sie erforderlich sind.
 Beispiele:
-Die Regel für Bekleidung des ex-Kapitels 62 sieht vor, dass Garne ohne Ursprungseigenschaft verwendet werden können. Verwendet ein Hersteller solcher Bekleidung in
-Algerien aus der Europäischen Union eingeführtes Gewebe, das dort durch Weben von
-Garn ohne Ursprungseigenschaft gewonnen oder hergestellt worden ist, so reicht es aus,
-wenn der Lieferant der Europäischen Union in seiner Erklärung das verwendete Vormaterial ohne Ursprungseigenschaft als Garn beschreibt; es ist nicht erforderlich, die HSPosition und den Wert dieses Garnes anzugeben.
+Die Regel für Bekleidung des ex-Kapitels 62 sieht vor, dass Garne ohne Ursprungseigenschaft verwendet werden können. Verwendet ein Hersteller solcher Bekleidung in Algerien
+aus der Europäischen Union eingeführtes Gewebe, das dort durch Weben von Garn ohne
+Ursprungseigenschaft gewonnen oder hergestellt worden ist, so reicht es aus, wenn der Lieferant der Europäischen Union in seiner Erklärung das verwendete Vormaterial ohne Ursprungseigenschaft als Garn beschreibt; es ist nicht erforderlich, die HS-Position und den
+Wert dieses Garnes anzugeben.
 Ein Hersteller von Draht aus Eisen der HS-Position 7217, der zur Herstellung Eisenstäbe
 ohne Ursprungseigenschaft verwendet hat, sollte in der zweiten Spalte «Stäbe aus Eisen>
-angeben. Wird dieser Draht zur Herstellung einer Maschine verwendet, bei der die
-Ursprungsregel die Verwendung von Vormaterialien ohne Ursprungseigenschaft auf
-einen bestimmten Vomhundertsatz begrenzt, so muss in der dritten Spalte der Wert der
-Stäbe ohne Ursprungseigenschaft angegeben werden.
-Der «Wert der Vormaterialien» ist der Zollwert zum Zeitpunkt der Einfuhr der verwendeten Vormaterialien ohne Ursprungseigenschaft oder, wenn dieser nicht bekannt oder
-nicht festgestellt werden kann, der erste feststellbare Preis, der in der Europäischen
-Union, in Algerien, Marokko oder Tunesien für diese Vormaterialien gezahlt worden ist.
-Der genaue Wert jedes verwendeten Vormaterials ohne Ursprungseigenschaft ist je
-Einheit der in der ersten Spalte aufgeführten Ware anzugeben.
-«Wertzuwachs insgesamt» bedeutet alle ausserhalb der Europäischen Union, Algeriens,
+angeben. Wird dieser Draht zur Herstellung einer Maschine verwendet, bei der die Ursprungsregel die Verwendung von Vormaterialien ohne Ursprungseigenschaft auf einen
+bestimmten Vomhundertsatz begrenzt, so muss in der dritten Spalte der Wert der Stäbe ohne Ursprungseigenschaft angegeben werden.
+(3) Der «Wert der Vormaterialien» ist der Zollwert zum Zeitpunkt der Einfuhr der verwendeten
+Vormaterialien ohne Ursprungseigenschaft oder, wenn dieser nicht bekannt oder nicht festgestellt werden kann, der erste feststellbare Preis, der in der Europäischen Union, in Algerien, Marokko oder Tunesien für diese Vormaterialien gezahlt worden ist. Der genaue Wert
+jedes verwendeten Vormaterials ohne Ursprungseigenschaft ist je Einheit der in der ersten
+Spalte aufgeführten Ware anzugeben.
+(4) «Wertzuwachs insgesamt» bedeutet alle ausserhalb der Europäischen Union, Algeriens,
 Marokkos oder Tunesiens angefallenen Kosten einschliesslich aller dort hinzugefügten
-Vormaterialien. Der genaue ausserhalb der Europäischen Union, Algeriens, Marokkos
-oder Tunesiens insgesamt erzielte Wertzuwachs ist je Einheit der in der ersten Spalte
-aufgeführten Waren anzugeben.
+Vormaterialien. Der genaue ausserhalb der Europäischen Union, Algeriens, Marokkos oder
+Tunesiens insgesamt erzielte Wertzuwachs ist je Einheit der in der ersten Spalte aufgeführten Waren anzugeben.
 
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+209
 
 0.946.31
+
+Aussenhandel
+
 Anhang B
 
-Langzeit-Lieferantenerklärung für Waren,
-die in der Europäischen Union, in Algerien, Marokko oder
-Tunesien be- oder verarbeitet worden sind,
-ohne die Präferenzursprungseigenschaft erlangt zu haben
+Langzeit-Lieferantenerklärung für Waren, die in der
+Europäischen Union, in Algerien, Marokko oder Tunesien
+be- oder verarbeitet worden sind, ohne die
+Präferenzursprungseigenschaft erlangt zu haben
 Die Langzeit-Lieferantenerklärung, deren Wortlaut nachstehend wiedergegeben ist,
 ist gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht wiedergegeben zu werden.
-
 Langzeit-Lieferantenerklärung
 für Waren, die in der Europäischen Union, in Algerien, Marokko oder Tunesien
 be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu
@@ -12206,13 +12138,14 @@ sind;
 die folgenden Waren ausserhalb der Europäischen Union, Algeriens, Marokkos oder Tunesiens in Übereinstimmung mit Artikel 11 der Anlage I zu
 dem Regionalen Übereinkommen über Pan-Europa-Mittelmeer-Präferenzursprungsregeln be- oder verarbeitet worden sind und dort insgesamt den
 folgenden Wertzuwachs erzielt haben:
-207
 
-0.946.31
+210
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 Bezeichnung der gelieferten Waren
 
-Aussenhandel
+0.946.31
 
 Insgesamt ausserhalb der Europäischen Union,
 Algeriens, Marokkos oder Tunesiens erzielter
@@ -12231,67 +12164,49 @@ nicht mehr gültig ist.
 (Anschrift und Unterschrift des Lieferanten und Name des Unterzeichners der Erklärung in
 Druckschrift)
 
-(1)
-(2)
+(1) Name und Anschrift des Empfängers der Waren.
+(2) Betreffen die Rechnungen, Lieferscheine oder sonstigen Handelspapiere, denen die Erklä-
 
-(3)
-
-208
-
-Name und Anschrift des Empfängers der Waren.
-Betreffen die Rechnungen, Lieferscheine oder sonstigen Handelspapiere, denen die
-Erklärung beigefügt ist, verschiedene Waren oder Waren, die nicht in gleichem Umfang
-Vormaterialien ohne Ursprungseigenschaft enthalten, so hat sie der Lieferant eindeutig
-voneinander zu unterscheiden.
+rung beigefügt ist, verschiedene Waren oder Waren, die nicht in gleichem Umfang Vormaterialien ohne Ursprungseigenschaft enthalten, so hat sie der Lieferant eindeutig voneinander zu unterscheiden.
 Beispiel:
-Das Papier betrifft verschiedene Modelle von Elektromotoren der Position 8501 zur
-Verwendung bei der Herstellung von Waschmaschinen der Position 8450. Art und Wert
-der bei der Herstellung dieser Motoren verwendeten Vormaterialien ohne Ursprungseigenschaft unterscheiden sich von einem Modell zum anderen. In Spalte 1 ist daher
-zwischen den Modellen zu unterscheiden, und die in den übrigen Spalten verlangten
-Angaben sind für jedes Modell getrennt aufzuführen, damit der Hersteller der Waschmaschine die Ursprungseigenschaft seiner Erzeugnisse je nach dem verwendeten Elektromotor richtig beurteilen kann.
-Die Angaben in diesen Spalten sind nur zu machen, soweit sie erforderlich sind.
+Das Papier betrifft verschiedene Modelle von Elektromotoren der Position 8501 zur Verwendung bei der Herstellung von Waschmaschinen der Position 8450. Art und Wert der bei
+der Herstellung dieser Motoren verwendeten Vormaterialien ohne Ursprungseigenschaft
+unterscheiden sich von einem Modell zum anderen. In Spalte 1 ist daher zwischen den Modellen zu unterscheiden, und die in den übrigen Spalten verlangten Angaben sind für jedes
+Modell getrennt aufzuführen, damit der Hersteller der Waschmaschine die Ursprungseigenschaft seiner Erzeugnisse je nach dem verwendeten Elektromotor richtig beurteilen kann.
+(3) Die Angaben in diesen Spalten sind nur zu machen, soweit sie erforderlich sind.
 Beispiele:
-Die Regel für Bekleidung des ex-Kapitels 62 sieht vor, dass Garne ohne Ursprungseigenschaft verwendet werden können. Verwendet ein Hersteller solcher Bekleidung in
-Algerien aus der Europäischen Union eingeführtes Gewebe, das dort durch Weben von
-Garn ohne Ursprungseigenschaft gewonnen oder hergestellt worden ist, so reicht es aus,
-wenn der Lieferant der Europäischen Union in seiner Erklärung das verwendete Vormaterial ohne Ursprungseigenschaft als Garn beschreibt; es ist nicht erforderlich, die HSPosition und den Wert dieses Garnes anzugeben.
+Die Regel für Bekleidung des ex-Kapitels 62 sieht vor, dass Garne ohne Ursprungseigenschaft verwendet werden können. Verwendet ein Hersteller solcher Bekleidung in Algerien
+aus der Europäischen Union eingeführtes Gewebe, das dort durch Weben von Garn ohne
+Ursprungseigenschaft gewonnen oder hergestellt worden ist, so reicht es aus, wenn der Lieferant der Europäischen Union in seiner Erklärung das verwendete Vormaterial ohne Ursprungseigenschaft als Garn beschreibt; es ist nicht erforderlich, die HS-Position und den
+Wert dieses Garnes anzugeben.
 Ein Hersteller von Draht aus Eisen der HS-Position 7217, der zur Herstellung Eisenstäbe
 ohne Ursprungseigenschaft verwendet hat, sollte in der zweiten Spalte «Stäbe aus Eisen»
-angeben. Wird dieser Draht zur Herstellung einer Maschine verwendet, bei der die
-Ursprungsregel die Verwendung von Vormaterialien ohne Ursprungseigenschaft auf
-einen bestimmten Vomhundertsatz begrenzt, so muss in der dritten Spalte der Wert der
-Stäbe ohne Ursprungseigenschaft angegeben werden.
+angeben. Wird dieser Draht zur Herstellung einer Maschine verwendet, bei der die Ursprungsregel die Verwendung von Vormaterialien ohne Ursprungseigenschaft auf einen
+bestimmten Vomhundertsatz begrenzt, so muss in der dritten Spalte der Wert der Stäbe ohne Ursprungseigenschaft angegeben werden.
 
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-(4)
-
-(5)
-
-(6)
-
-0.946.31
-
-Der «Wert der Vormaterialien» ist der Zollwert zum Zeitpunkt der Einfuhr der verwendeten Vormaterialien ohne Ursprungseigenschaft oder, wenn dieser nicht bekannt oder
-nicht festgestellt werden kann, der erste feststellbare Preis, der in der Europäischen
-Union, in Algerien, Marokko oder Tunesien für diese Vormaterialien gezahlt worden ist.
-Der genaue Wert jedes verwendeten Vormaterials ohne Ursprungseigenschaft ist je
-Einheit der in der ersten Spalte aufgeführten Ware anzugeben.
-«Wertzuwachs insgesamt» bedeutet alle ausserhalb der Europäischen Union, Algeriens,
-Marokkos oder Tunesiens angefallenen Kosten einschliesslich aller dort hinzugefügten
-Vormaterialien. Der genaue ausserhalb der Europäischen Union, Algeriens, Marokkos
-oder Tunesiens insgesamt erzielte Wertzuwachs ist je Einheit der in der ersten Spalte
-aufgeführten Waren anzugeben.
-Daten einsetzen. Die Geltungsdauer der Lieferantenerklärung sollte vorbehaltlich der
-Voraussetzungen, die von den Zollbehörden des Landes festgelegt werden, in dem die
-Erklärung ausgefertigt wird, normalerweise 12 Monate nicht überschreiten.
-
-209
+211
 
 0.946.31
 
 Aussenhandel
 
+(4) Der «Wert der Vormaterialien» ist der Zollwert zum Zeitpunkt der Einfuhr der verwendeten
+
+Vormaterialien ohne Ursprungseigenschaft oder, wenn dieser nicht bekannt oder nicht festgestellt werden kann, der erste feststellbare Preis, der in der Europäischen Union, in Algerien, Marokko oder Tunesien für diese Vormaterialien gezahlt worden ist. Der genaue Wert
+jedes verwendeten Vormaterials ohne Ursprungseigenschaft ist je Einheit der in der ersten
+Spalte aufgeführten Ware anzugeben.
+(5) «Wertzuwachs insgesamt» bedeutet alle ausserhalb der Europäischen Union, Algeriens,
+Marokkos oder Tunesiens angefallenen Kosten einschliesslich aller dort hinzugefügten
+Vormaterialien. Der genaue ausserhalb der Europäischen Union, Algeriens, Marokkos oder
+Tunesiens insgesamt erzielte Wertzuwachs ist je Einheit der in der ersten Spalte aufgeführten Waren anzugeben.
+(6) Daten einsetzen. Die Geltungsdauer der Lieferantenerklärung sollte vorbehaltlich der
+Voraussetzungen, die von den Zollbehörden des Landes festgelegt werden, in dem die Erklärung ausgefertigt wird, normalerweise 12 Monate nicht überschreiten.
+
+212
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+
+0.946.31
 Anhang C
 
 Lieferantenerklärung für Waren, die in Algerien, Marokko,
@@ -12300,7 +12215,6 @@ ohne die Präferenzursprungseigenschaft erlangt zu haben
 Die Lieferantenerklärung, deren Wortlaut nachstehend wiedergegeben ist, ist gemäss
 den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht wiedergegeben
 zu werden.
-
 Lieferantenerklärung
 für Waren, die in Algerien, Marokko, Tunesien oder in der Türkei be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
 Ich, der Unterzeichner, Lieferant der in dem beigefügten Papier erfassten Waren,
@@ -12337,13 +12251,13 @@ die folgenden Waren ausserhalb Algeriens, Marokkos, Tunesiens oder der
 Türkei in Übereinstimmung mit Artikel 11 der Anlage I zu dem Regionalen
 Übereinkommen über Pan-Europa-Mittelmeer-Präferenzursprungsregeln beoder verarbeitet worden sind und dort insgesamt den folgenden Wertzuwachs erzielt haben:
 
-210
+213
 
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+0.946.31
 
 Bezeichnung der gelieferten Waren
 
-0.946.31
+Aussenhandel
 
 Insgesamt ausserhalb Algeriens, Marokkos, Tunesiens
 oder der Türkei erzielter Wertzuwachs(4)
@@ -12354,53 +12268,37 @@ oder der Türkei erzielter Wertzuwachs(4)
 und Name des Unterzeichners der Erklärung
 in Druckschrift)
 
-(1)
+(1) Betreffen die Rechnungen, Lieferscheine oder sonstigen Handelspapiere, denen die Erklä-
 
-(2)
-
-(3)
-
-(4)
-
-Betreffen die Rechnungen, Lieferscheine oder sonstigen Handelspapiere, denen die
-Erklärung beigefügt ist, verschiedene Waren oder Waren, die nicht in gleichem Umfang
-Vormaterialien ohne Ursprungseigenschaft enthalten, so hat sie der Lieferant eindeutig
-voneinander zu unterscheiden.
+rung beigefügt ist, verschiedene Waren oder Waren, die nicht in gleichem Umfang Vormaterialien ohne Ursprungseigenschaft enthalten, so hat sie der Lieferant eindeutig voneinander zu unterscheiden.
 Beispiel:
-Das Papier betrifft verschiedene Modelle von Elektromotoren der Position 8501 zur
-Verwendung bei der Herstellung von Waschmaschinen der Position 8450. Art und Wert
-der bei der Herstellung dieser Motoren verwendeten Vormaterialien ohne Ursprungseigenschaft unterscheiden sich von einem Modell zum anderen. In Spalte 1 ist daher
-zwischen den Modellen zu unterscheiden, und die in den übrigen Spalten verlangten
-Angaben sind für jedes Modell getrennt aufzuführen, damit der Hersteller der Waschmaschine die Ursprungseigenschaft seiner Erzeugnisse je nach dem verwendeten Elektromotor richtig beurteilen kann.
-Die Angaben in diesen Spalten sind nur zu machen, soweit sie erforderlich sind.
+Das Papier betrifft verschiedene Modelle von Elektromotoren der Position 8501 zur Verwendung bei der Herstellung von Waschmaschinen der Position 8450. Art und Wert der bei
+der Herstellung dieser Motoren verwendeten Vormaterialien ohne Ursprungseigenschaft
+unterscheiden sich von einem Modell zum anderen. In Spalte 1 ist daher zwischen den Modellen zu unterscheiden, und die in den übrigen Spalten verlangten Angaben sind für jedes
+Modell getrennt aufzuführen, damit der Hersteller der Waschmaschine die Ursprungseigenschaft seiner Erzeugnisse je nach dem verwendeten Elektromotor richtig beurteilen kann.
+(2) Die Angaben in diesen Spalten sind nur zu machen, soweit sie erforderlich sind.
 Beispiele:
-Die Regel für Bekleidung des ex-Kapitels 62 sieht vor, dass Garne ohne Ursprungseigenschaft verwendet werden können. Verwendet ein Hersteller solcher Bekleidung in
-Tunesien aus der Türkeieingeführtes Gewebe , das dort durch Weben von Garn ohne
-Ursprungseigenschaft gewonnen oder hergestellt worden ist, so reicht es aus, wenn der
-Lieferant der Türkei in seiner Erklärung das verwendete Vormaterial ohne Ursprungseigenschaft als Garn beschreibt; es ist nicht erforderlich, die HS-Position und den Wert
-dieses Garnes anzugeben.
+Die Regel für Bekleidung des ex-Kapitels 62 sieht vor, dass Garne ohne Ursprungseigenschaft verwendet werden können. Verwendet ein Hersteller solcher Bekleidung in Tunesien
+aus der Türkeieingeführtes Gewebe , das dort durch Weben von Garn ohne Ursprungseigenschaft gewonnen oder hergestellt worden ist, so reicht es aus, wenn der Lieferant der
+Türkei in seiner Erklärung das verwendete Vormaterial ohne Ursprungseigenschaft als
+Garn beschreibt; es ist nicht erforderlich, die HS-Position und den Wert dieses Garnes anzugeben.
 Ein Hersteller von Draht aus Eisen der HS-Position 7217, der zur Herstellung Eisenstäbe
 ohne Ursprungseigenschaft verwendet hat, sollte in der zweiten Spalte «Stäbe aus Eisen»
-angeben. Wird dieser Draht zur Herstellung einer Maschine verwendet, bei der die
-Ursprungsregel die Verwendung von Vormaterialien ohne Ursprungseigenschaft auf
-einen bestimmten Vomhundertsatz begrenzt, so muss in der dritten Spalte der Wert der
-Stäbe ohne Ursprungseigenschaft angegeben werden.
-Der «Wert der Vormaterialien» ist der Zollwert zum Zeitpunkt der Einfuhr der verwendeten Vormaterialien ohne Ursprungseigenschaft oder, wenn dieser nicht bekannt oder
-nicht festgestellt werden kann, der erste feststellbare Preis, der in Algerien, Marokko,
-Tunesien oder in der Türkei für diese Vormaterialien gezahlt worden ist. Der genaue
-Wert jedes verwendeten Vormaterials ohne Ursprungseigenschaft ist je Einheit der in der
-ersten Spalte aufgeführten Ware anzugeben.
-«Wertzuwachs insgesamt» bedeutet alle ausserhalb Algeriens, Marokkos, Tunesiens oder
+angeben. Wird dieser Draht zur Herstellung einer Maschine verwendet, bei der die Ursprungsregel die Verwendung von Vormaterialien ohne Ursprungseigenschaft auf einen
+bestimmten Vomhundertsatz begrenzt, so muss in der dritten Spalte der Wert der Stäbe ohne Ursprungseigenschaft angegeben werden.
+(3) Der «Wert der Vormaterialien» ist der Zollwert zum Zeitpunkt der Einfuhr der verwendeten
+Vormaterialien ohne Ursprungseigenschaft oder, wenn dieser nicht bekannt oder nicht festgestellt werden kann, der erste feststellbare Preis, der in Algerien, Marokko, Tunesien oder
+in der Türkei für diese Vormaterialien gezahlt worden ist. Der genaue Wert jedes verwendeten Vormaterials ohne Ursprungseigenschaft ist je Einheit der in der ersten Spalte aufgeführten Ware anzugeben.
+(4) «Wertzuwachs insgesamt» bedeutet alle ausserhalb Algeriens, Marokkos, Tunesiens oder
 der Türkei angefallenen Kosten einschliesslich aller dort hinzugefügten Vormaterialien.
-Der genaue ausserhalb Algeriens, Marokkos, Tunesiens oder der Türkei insgesamt
-erzielte Wertzuwachs ist je Einheit der in der ersten Spalte aufgeführten Waren anzugeben.
+Der genaue ausserhalb Algeriens, Marokkos, Tunesiens oder der Türkei insgesamt erzielte
+Wertzuwachs ist je Einheit der in der ersten Spalte aufgeführten Waren anzugeben.
 
-211
+214
+
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 0.946.31
-
-Aussenhandel
-
 Anhang D
 
 Langzeit-Lieferantenerklärung für Waren, die in Algerien,
@@ -12409,7 +12307,6 @@ worden sind, ohne die Präferenzursprungseigenschaft erlangt
 zu haben
 Die Langzeit-Lieferantenerklärung, deren Wortlaut nachstehend wiedergegeben ist,
 ist gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht wiedergegeben zu werden.
-
 Langzeit-Lieferantenerklärung
 für Waren, die in Algerien, Marokko, Tunesien oder in der Türkei be- oder verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
 Ich, der Unterzeichner, Lieferant der in dem beigefügten Papier erfassten Waren, die
@@ -12444,13 +12341,13 @@ die folgenden Waren ausserhalb Algeriens, Marokkos, Tunesiens oder der
 Türkei in Übereinstimmung mit Artikel 11 der Anlage I zu dem Regionalen
 Übereinkommen über Pan-Europa-Mittelmeer-Präferenzursprungsregeln beoder verarbeitet worden sind und dort insgesamt den folgenden Wertzuwachs erzielt haben:
 
-212
+215
 
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+0.946.31
 
 Bezeichnung der gelieferten Waren
 
-0.946.31
+Aussenhandel
 
 Insgesamt ausserhalb Algeriens, Marokkos, Tunesiens
 oder der Türkei erzielter Wertzuwachs(5)
@@ -12468,74 +12365,56 @@ nicht mehr gültig ist.
 (Anschrift und Unterschrift des Lieferanten und Name des Unterzeichners der Erklärung in
 Druckschrift)
 
-(1)
-(2)
+(1) Name und Anschrift des Empfängers der Waren.
+(2) Betreffen die Rechnungen, Lieferscheine oder sonstigen Handelspapiere, denen die Erklä-
 
-(3)
-
-Name und Anschrift des Empfängers der Waren.
-Betreffen die Rechnungen, Lieferscheine oder sonstigen Handelspapiere, denen die
-Erklärung beigefügt ist, verschiedene Waren oder Waren, die nicht in gleichem Umfang
-Vormaterialien ohne Ursprungseigenschaft enthalten, so hat sie der Lieferant eindeutig
-voneinander zu unterscheiden.
+rung beigefügt ist, verschiedene Waren oder Waren, die nicht in gleichem Umfang Vormaterialien ohne Ursprungseigenschaft enthalten, so hat sie der Lieferant eindeutig voneinander zu unterscheiden.
 Beispiel:
-Das Papier betrifft verschiedene Modelle von Elektromotoren der Position 8501 zur
-Verwendung bei der Herstellung von Waschmaschinen der Position 8450. Art und Wert
-der bei der Herstellung dieser Motoren verwendeten Vormaterialien ohne Ursprungseigenschaft unterscheiden sich von einem Modell zum anderen. In Spalte 1 ist daher
-zwischen den Modellen zu unterscheiden, und die in den übrigen Spalten verlangten
-Angaben sind für jedes Modell getrennt aufzuführen, damit der Hersteller der Waschmaschine die Ursprungseigenschaft seiner Erzeugnisse je nach dem verwendeten Elektromotor richtig beurteilen kann.
-Die Angaben in diesen Spalten sind nur zu machen, soweit sie erforderlich sind.
+Das Papier betrifft verschiedene Modelle von Elektromotoren der Position 8501 zur Verwendung bei der Herstellung von Waschmaschinen der Position 8450. Art und Wert der bei
+der Herstellung dieser Motoren verwendeten Vormaterialien ohne Ursprungseigenschaft
+unterscheiden sich von einem Modell zum anderen. In Spalte 1 ist daher zwischen den Modellen zu unterscheiden, und die in den übrigen Spalten verlangten Angaben sind für jedes
+Modell getrennt aufzuführen, damit der Hersteller der Waschmaschine die Ursprungseigenschaft seiner Erzeugnisse je nach dem verwendeten Elektromotor richtig beurteilen kann.
+(3) Die Angaben in diesen Spalten sind nur zu machen, soweit sie erforderlich sind.
 Beispiele:
-Die Regel für Bekleidung des ex-Kapitels 62 sieht vor, dass Garne ohne Ursprungseigenschaft verwendet werden können. Verwendet ein Hersteller solcher Bekleidung in
-Tunesien aus der Türkei eingeführte Gewebe, das dort durch Weben von Garn ohne
-Ursprungseigenschaft gewonnen oder hergestellt worden ist, so reicht es aus, wenn der
-Lieferant der Türkei in seiner Erklärung das verwendete Vormaterial ohne Ursprungseigenschaft als Garn beschreibt; es ist nicht erforderlich, die HS-Position und den Wert
-dieses Garnes anzugeben.
+Die Regel für Bekleidung des ex-Kapitels 62 sieht vor, dass Garne ohne Ursprungseigenschaft verwendet werden können. Verwendet ein Hersteller solcher Bekleidung in Tunesien
+aus der Türkei eingeführte Gewebe, das dort durch Weben von Garn ohne Ursprungseigenschaft gewonnen oder hergestellt worden ist, so reicht es aus, wenn der Lieferant der Türkei
+in seiner Erklärung das verwendete Vormaterial ohne Ursprungseigenschaft als Garn beschreibt; es ist nicht erforderlich, die HS-Position und den Wert dieses Garnes anzugeben.
 Ein Hersteller von Draht aus Eisen der HS-Position 7217, der zur Herstellung Eisenstäbe
 ohne Ursprungseigenschaft verwendet hat, sollte in der zweiten Spalte «Stäbe aus Eisen»
-angeben. Wird dieser Draht zur Herstellung einer Maschine verwendet, bei der die
-Ursprungsregel die Verwendung von Vormaterialien ohne Ursprungseigenschaft auf
-einen bestimmten Vomhundertsatz begrenzt, so muss in der dritten Spalte der Wert der
-Stäbe ohne Ursprungseigenschaft angegeben werden.
+angeben. Wird dieser Draht zur Herstellung einer Maschine verwendet, bei der die Ursprungsregel die Verwendung von Vormaterialien ohne Ursprungseigenschaft auf einen
+bestimmten Vomhundertsatz begrenzt, so muss in der dritten Spalte der Wert der Stäbe ohne Ursprungseigenschaft angegeben werden.
+(4) Der «Wert der Vormaterialien» ist der Zollwert zum Zeitpunkt der Einfuhr der verwendeten
+Vormaterialien ohne Ursprungseigenschaft oder, wenn dieser nicht bekannt oder nicht fest-
 
-213
-
-0.946.31
-(4)
-
-(5)
-
-(6)
-
-214
-
-Aussenhandel
-
-Der «Wert der Vormaterialien» ist der Zollwert zum Zeitpunkt der Einfuhr der verwendeten Vormaterialien ohne Ursprungseigenschaft oder, wenn dieser nicht bekannt oder
-nicht festgestellt werden kann, der erste feststellbare Preis, der in Algerien, Marokko,
-Tunesien oder in der Türkei für diese Vormaterialien gezahlt worden ist. Der genaue
-Wert jedes verwendeten Vormaterials ohne Ursprungseigenschaft ist je Einheit der in der
-ersten Spalte aufgeführten Ware anzugeben.
-«Wertzuwachs insgesamt» bedeutet alle ausserhalb Algeriens, Marokkos, Tunesiens oder
-der Türkei angefallenen Kosten einschliesslich aller dort hinzugefügten Vormaterialien.
-Der genaue ausserhalb Algeriens, Marokkos, Tunesiens oder der Türkei insgesamt
-erzielte Wertzuwachs ist je Einheit der in der ersten Spalte aufgeführten Waren anzugeben.
-Daten einsetzen. Die Geltungsdauer der Lieferantenerklärung sollte vorbehaltlich der
-Voraussetzungen, die von den Zollbehörden des Landes festgelegt werden, in dem die
-Erklärung ausgefertigt wird, normalerweise 12 Monate nicht überschreiten.
+216
 
 Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 0.946.31
+
+gestellt werden kann, der erste feststellbare Preis, der in Algerien, Marokko, Tunesien oder
+in der Türkei für diese Vormaterialien gezahlt worden ist. Der genaue Wert jedes verwendeten Vormaterials ohne Ursprungseigenschaft ist je Einheit der in der ersten Spalte aufgeführten Ware anzugeben.
+(5) «Wertzuwachs insgesamt» bedeutet alle ausserhalb Algeriens, Marokkos, Tunesiens oder
+der Türkei angefallenen Kosten einschliesslich aller dort hinzugefügten Vormaterialien.
+Der genaue ausserhalb Algeriens, Marokkos, Tunesiens oder der Türkei insgesamt erzielte
+Wertzuwachs ist je Einheit der in der ersten Spalte aufgeführten Waren anzugeben.
+(6) Daten einsetzen. Die Geltungsdauer der Lieferantenerklärung sollte vorbehaltlich der
+Voraussetzungen, die von den Zollbehörden des Landes festgelegt werden, in dem die Erklärung ausgefertigt wird, normalerweise 12 Monate nicht überschreiten.
+
+217
+
+0.946.31
+
+Aussenhandel
+
 Anhang E
 
-Lieferantenerklärung für Waren, die in einem EFTA-Staat
-oder Tunesien be- oder verarbeitet worden sind,
-ohne die Präferenzursprungseigenschaft erlangt zu haben
+Lieferantenerklärung für Waren, die in einem EFTA-Staat oder
+Tunesien be- oder verarbeitet worden sind, ohne die
+Präferenzursprungseigenschaft erlangt zu haben
 Die Lieferantenerklärung, deren Wortlaut nachstehend wiedergegeben ist, ist gemäss
 den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht wiedergegeben
 zu werden.
-
 Lieferantenerklärung
 Lieferantenerklärung für Waren, die in einem EFTA-Staat oder Tunesien be- oder
 verarbeitet worden sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
@@ -12571,13 +12450,13 @@ oder Tunesiens sind;
 die folgenden Waren ausserhalb der EFTA-Staaten oder Tunesiens in Übereinstimmung mit Artikel 11 der Anlage I zu dem Regionalen Übereinkommen über Pan-Europa-Mittelmeer-Präferenzursprungsregeln be- oder verarbeitet worden sind und dort insgesamt den folgenden Wertzuwachs erzielt
 haben:
 
-215
+218
 
-0.946.31
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 Bezeichnung der gelieferten Waren
 
-Aussenhandel
+0.946.31
 
 Insgesamt ausserhalb Algeriens, Marokkos, Tunesiens
 oder der Türkei erzielter Wertzuwachs(4)
@@ -12587,62 +12466,45 @@ oder der Türkei erzielter Wertzuwachs(4)
 (Anschrift und Unterschrift des Lieferanten
 und Name des Unterzeichners der Erklärung
 in Druckschrift)
-(1)
+(1) Betreffen die Rechnungen, Lieferscheine oder sonstigen Handelspapiere, denen die Erklä-
 
-(2)
-
-(3)
-
-(4)
-
-216
-
-Betreffen die Rechnungen, Lieferscheine oder sonstigen Handelspapiere, denen die
-Erklärung beigefügt ist, verschiedene Waren oder Waren, die nicht in gleichem Umfang
-Vormaterialien ohne Ursprungseigenschaft enthalten, so hat sie der Lieferant eindeutig
-voneinander zu unterscheiden.
+rung beigefügt ist, verschiedene Waren oder Waren, die nicht in gleichem Umfang Vormaterialien ohne Ursprungseigenschaft enthalten, so hat sie der Lieferant eindeutig voneinander zu unterscheiden.
 Beispiel:
-Das Papier betrifft verschiedene Modelle von Elektromotoren der Position 8501 zur
-Verwendung bei der Herstellung von Waschmaschinen der Position 8450. Art und Wert
-der bei der Herstellung dieser Motoren verwendeten Vormaterialien ohne Ursprungseigenschaft unterscheiden sich von einem Modell zum anderen. In Spalte 1 ist daher
-zwischen den Modellen zu unterscheiden, und die in den übrigen Spalten verlangten
-Angaben sind für jedes Modell getrennt aufzuführen, damit der Hersteller der Waschmaschine die Ursprungseigenschaft seiner Erzeugnisse je nach dem verwendeten Elektromotor richtig beurteilen kann.
-Die Angaben in diesen Spalten sind nur zu machen, soweit sie erforderlich sind.
+Das Papier betrifft verschiedene Modelle von Elektromotoren der Position 8501 zur Verwendung bei der Herstellung von Waschmaschinen der Position 8450. Art und Wert der bei
+der Herstellung dieser Motoren verwendeten Vormaterialien ohne Ursprungseigenschaft
+unterscheiden sich von einem Modell zum anderen. In Spalte 1 ist daher zwischen den Modellen zu unterscheiden, und die in den übrigen Spalten verlangten Angaben sind für jedes
+Modell getrennt aufzuführen, damit der Hersteller der Waschmaschine die Ursprungseigenschaft seiner Erzeugnisse je nach dem verwendeten Elektromotor richtig beurteilen kann.
+(2) Die Angaben in diesen Spalten sind nur zu machen, soweit sie erforderlich sind.
 Beispiele:
-Die Regel für Bekleidung des ex-Kapitels 62 sieht vor, dass Garne ohne Ursprungseigenschaft verwendet werden können. Verwendet ein Hersteller solcher Bekleidung in
-Tunesien aus einem EFTA-Staat eingeführtes Gewebe, das dort durch Weben von Garn
-ohne Ursprungseigenschaft gewonnen oder hergestellt worden ist, so reicht es aus, wenn
-der Lieferant des EFTA-Staates in seiner Erklärung das verwendete Vormaterial ohne
-Ursprungseigenschaft als Garn beschreibt; es ist nicht erforderlich, die HS-Position und
-den Wert dieses Garnes anzugeben.
+Die Regel für Bekleidung des ex-Kapitels 62 sieht vor, dass Garne ohne Ursprungseigenschaft verwendet werden können. Verwendet ein Hersteller solcher Bekleidung in Tunesien
+aus einem EFTA-Staat eingeführtes Gewebe, das dort durch Weben von Garn ohne Ursprungseigenschaft gewonnen oder hergestellt worden ist, so reicht es aus, wenn der Lieferant des EFTA-Staates in seiner Erklärung das verwendete Vormaterial ohne Ursprungseigenschaft als Garn beschreibt; es ist nicht erforderlich, die HS-Position und den Wert dieses
+Garnes anzugeben.
 Ein Hersteller von Draht aus Eisen der HS-Position 7217, der zur Herstellung Eisenstäbe
 ohne Ursprungseigenschaft verwendet hat, sollte in der zweiten Spalte «Stäbe aus Eisen»
-angeben. Wird dieser Draht zur Herstellung einer Maschine verwendet, bei der die
-Ursprungsregel die Verwendung von Vormaterialien ohne Ursprungseigenschaft auf
-einen bestimmten Vomhundertsatz begrenzt, so muss in der dritten Spalte der Wert der
-Stäbe ohne Ursprungseigenschaft angegeben werden.
-Der «Wert der Vormaterialien» ist der Zollwert zum Zeitpunkt der Einfuhr der verwendeten Vormaterialien ohne Ursprungseigenschaft oder, wenn dieser nicht bekannt oder
-nicht festgestellt werden kann, der erste feststellbare Preis, der in einem EFTA-Staat
-oder Tunesien für diese Vormaterialien gezahlt worden ist. Der genaue Wert jedes
-verwendeten Vormaterials ohne Ursprungseigenschaft ist je Einheit der in der ersten
-Spalte aufgeführten Ware anzugeben.
-«Wertzuwachs insgesamt» bedeutet alle ausserhalb eines EFTA-Staats oder Tunesiens
+angeben. Wird dieser Draht zur Herstellung einer Maschine verwendet, bei der die Ursprungsregel die Verwendung von Vormaterialien ohne Ursprungseigenschaft auf einen
+bestimmten Vomhundertsatz begrenzt, so muss in der dritten Spalte der Wert der Stäbe ohne Ursprungseigenschaft angegeben werden.
+(3) Der «Wert der Vormaterialien» ist der Zollwert zum Zeitpunkt der Einfuhr der verwendeten
+Vormaterialien ohne Ursprungseigenschaft oder, wenn dieser nicht bekannt oder nicht festgestellt werden kann, der erste feststellbare Preis, der in einem EFTA-Staat oder Tunesien
+für diese Vormaterialien gezahlt worden ist. Der genaue Wert jedes verwendeten Vormaterials ohne Ursprungseigenschaft ist je Einheit der in der ersten Spalte aufgeführten Ware
+anzugeben.
+(4) «Wertzuwachs insgesamt» bedeutet alle ausserhalb eines EFTA-Staats oder Tunesiens
 angefallenen Kosten einschliesslich aller dort hinzugefügten Vormaterialien. Der genaue
-ausserhalb eines EFTA-Staats oder Tunesiens insgesamt erzielte Wertzuwachs ist je
-Einheit der in der ersten Spalte aufgeführten Waren anzugeben.
+ausserhalb eines EFTA-Staats oder Tunesiens insgesamt erzielte Wertzuwachs ist je Einheit
+der in der ersten Spalte aufgeführten Waren anzugeben.
 
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
+219
 
 0.946.31
+
+Aussenhandel
+
 Anhang F
 
-Langzeit-Lieferantenerklärung für Waren,
-die in einem EFTA-Staat oder Tunesien be- oder verarbeitet
-worden sind, ohne die Präferenzursprungseigenschaft
-erlangt zu haben
+Langzeit-Lieferantenerklärung für Waren, die in einem
+EFTA-Staat oder Tunesien be- oder verarbeitet worden sind,
+ohne die Präferenzursprungseigenschaft erlangt zu haben
 Die Langzeit-Lieferantenerklärung, deren Wortlaut nachstehend wiedergegeben ist,
 ist gemäss den Fussnoten auszufertigen. Die Fussnoten brauchen jedoch nicht wiedergegeben zu werden.
-
 Langzeit-Lieferantenerklärung
 für Waren, die in einem EFTA-Staat oder Tunesien be- oder verarbeitet worden
 sind, ohne die Präferenzursprungseigenschaft erlangt zu haben
@@ -12676,13 +12538,13 @@ oder Tunesiens sind;
 die folgenden Waren ausserhalb eines EFTA-Staats oder Tunesiens in Übereinstimmung mit Artikel 11 der Anlage I zu dem Regionalen Übereinkommen über Pan-Europa-Mittelmeer-Präferenzursprungsregeln be- oder verarbeitet worden sind und dort insgesamt den folgenden Wertzuwachs erzielt
 haben:
 
-217
+220
 
-0.946.31
+Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
 
 Bezeichnung der gelieferten Waren
 
-Aussenhandel
+0.946.31
 
 Ausserhalb eines EFTA-Staats oder Tunesiens
 erzielter Wertzuwachs insgesamt(5)
@@ -12701,65 +12563,42 @@ nicht mehr gültig ist.
 (Anschrift und Unterschrift des Lieferanten und Name des Unterzeichners der Erklärung in
 Druckschrift)
 
-(1)
-(2)
+(1) Name und Anschrift des Empfängers der Waren.
+(2) Betreffen die Rechnungen, Lieferscheine oder sonstigen Handelspapiere, denen die Erklä-
 
-(3)
-
-218
-
-Name und Anschrift des Empfängers der Waren.
-Betreffen die Rechnungen, Lieferscheine oder sonstigen Handelspapiere, denen die
-Erklärung beigefügt ist, verschiedene Waren oder Waren, die nicht in gleichem Umfang
-Vormaterialien ohne Ursprungseigenschaft enthalten, so hat sie der Lieferant eindeutig
-voneinander zu unterscheiden.
+rung beigefügt ist, verschiedene Waren oder Waren, die nicht in gleichem Umfang Vormaterialien ohne Ursprungseigenschaft enthalten, so hat sie der Lieferant eindeutig voneinander zu unterscheiden.
 Beispiel:
-Das Papier betrifft verschiedene Modelle von Elektromotoren der Position 8501 zur
-Verwendung bei der Herstellung von Waschmaschinen der Position 8450. Art und Wert
-der bei der Herstellung dieser Motoren verwendeten Vormaterialien ohne Ursprungseigenschaft unterscheiden sich von einem Modell zum anderen. In Spalte 1 ist daher
-zwischen den Modellen zu unterscheiden, und die in den übrigen Spalten verlangten
-Angaben sind für jedes Modell getrennt aufzuführen, damit der Hersteller der Waschmaschine die Ursprungseigenschaft seiner Erzeugnisse je nach dem verwendeten Elektromotor richtig beurteilen kann.
-Die Angaben in diesen Spalten sind nur zu machen, soweit sie erforderlich sind.
+Das Papier betrifft verschiedene Modelle von Elektromotoren der Position 8501 zur Verwendung bei der Herstellung von Waschmaschinen der Position 8450. Art und Wert der bei
+der Herstellung dieser Motoren verwendeten Vormaterialien ohne Ursprungseigenschaft
+unterscheiden sich von einem Modell zum anderen. In Spalte 1 ist daher zwischen den Modellen zu unterscheiden, und die in den übrigen Spalten verlangten Angaben sind für jedes
+Modell getrennt aufzuführen, damit der Hersteller der Waschmaschine die Ursprungseigenschaft seiner Erzeugnisse je nach dem verwendeten Elektromotor richtig beurteilen kann.
+(3) Die Angaben in diesen Spalten sind nur zu machen, soweit sie erforderlich sind.
 Beispiele:
-Die Regel für Bekleidung des ex-Kapitels 62 sieht vor, dass Garne ohne Ursprungseigenschaft verwendet werden können. Verwendet ein Hersteller solcher Bekleidung in
-Tunesien aus einem EFTA-Staat eingeführtes Gewebe, das dort durch Weben von Garn
-ohne Ursprungseigenschaft gewonnen oder hergestellt worden ist, so reicht es aus, wenn
-der Lieferant des EFTA-Staats in seiner Erklärung das verwendete Vormaterial ohne
-Ursprungseigenschaft als Garn beschreibt; es ist nicht erforderlich, die HS-Position und
-den Wert dieses Garnes anzugeben.
+Die Regel für Bekleidung des ex-Kapitels 62 sieht vor, dass Garne ohne Ursprungseigenschaft verwendet werden können. Verwendet ein Hersteller solcher Bekleidung in Tunesien
+aus einem EFTA-Staat eingeführtes Gewebe, das dort durch Weben von Garn ohne Ursprungseigenschaft gewonnen oder hergestellt worden ist, so reicht es aus, wenn der Lieferant des EFTA-Staats in seiner Erklärung das verwendete Vormaterial ohne Ursprungseigenschaft als Garn beschreibt; es ist nicht erforderlich, die HS-Position und den Wert dieses
+Garnes anzugeben.
 Ein Hersteller von Draht aus Eisen der HS-Position 7217, der zur Herstellung Eisenstäbe
 ohne Ursprungseigenschaft verwendet hat, sollte in der zweiten Spalte «Stäbe aus Eisen»
-angeben. Wird dieser Draht zur Herstellung einer Maschine verwendet, bei der die
-Ursprungsregel die Verwendung von Vormaterialien ohne Ursprungseigenschaft auf
-einen bestimmten Vomhundertsatz begrenzt, so muss in der dritten Spalte der Wert der
-Stäbe ohne Ursprungseigenschaft angegeben werden.
+angeben. Wird dieser Draht zur Herstellung einer Maschine verwendet, bei der die Ursprungsregel die Verwendung von Vormaterialien ohne Ursprungseigenschaft auf einen
+bestimmten Vomhundertsatz begrenzt, so muss in der dritten Spalte der Wert der Stäbe ohne Ursprungseigenschaft angegeben werden.
 
-Pan-Europa-Mittelmeer-Präferenzursprungsregeln. Regionales Übereink.
-
-(4)
-
-(5)
-
-(6)
+221
 
 0.946.31
-
-Der «Wert der Vormaterialien» ist der Zollwert zum Zeitpunkt der Einfuhr der verwendeten Vormaterialien ohne Ursprungseigenschaft oder, wenn dieser nicht bekannt oder
-nicht festgestellt werden kann, der erste feststellbare Preis, der in einem EFTA-Staat
-oder Tunesien für diese Vormaterialien gezahlt worden ist. Der genaue Wert jedes
-verwendeten Vormaterials ohne Ursprungseigenschaft ist je Einheit der in der ersten
-Spalte aufgeführten Ware anzugeben.
-«Wertzuwachs insgesamt» bedeutet alle ausserhalb eines EFTA-Staats oder Tunesiens
-angefallenen Kosten einschliesslich aller dort hinzugefügten Vormaterialien. Der genaue
-ausserhalb eines EFTA-Staats oder Tunesiens insgesamt erzielte Wertzuwachs ist je
-Einheit der in der ersten Spalte aufgeführten Waren anzugeben.
-Daten einsetzen. Die Geltungsdauer der Langzeit-Lieferantenerklärung sollte vorbehaltlich der Voraussetzungen, die von den Zollbehörden des Landes festgelegt werden, in
-dem die Erklärung ausgefertigt wird, normalerweise 12 Monate nicht überschreiten.
-
-219
-
-0.946.31
-
-220
 
 Aussenhandel
+
+(4) Der «Wert der Vormaterialien» ist der Zollwert zum Zeitpunkt der Einfuhr der verwendeten
+
+Vormaterialien ohne Ursprungseigenschaft oder, wenn dieser nicht bekannt oder nicht festgestellt werden kann, der erste feststellbare Preis, der in einem EFTA-Staat oder Tunesien
+für diese Vormaterialien gezahlt worden ist. Der genaue Wert jedes verwendeten Vormaterials ohne Ursprungseigenschaft ist je Einheit der in der ersten Spalte aufgeführten Ware
+anzugeben.
+(5) «Wertzuwachs insgesamt» bedeutet alle ausserhalb eines EFTA-Staats oder Tunesiens
+angefallenen Kosten einschliesslich aller dort hinzugefügten Vormaterialien. Der genaue
+ausserhalb eines EFTA-Staats oder Tunesiens insgesamt erzielte Wertzuwachs ist je Einheit
+der in der ersten Spalte aufgeführten Waren anzugeben.
+(6) Daten einsetzen. Die Geltungsdauer der Langzeit-Lieferantenerklärung sollte vorbehaltlich
+der Voraussetzungen, die von den Zollbehörden des Landes festgelegt werden, in dem die
+Erklärung ausgefertigt wird, normalerweise 12 Monate nicht überschreiten.
+
+222
