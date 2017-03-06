@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "177.100"
 title: "Legge sull’organizzazione giudiziaria"
 lang: "it"
-version: "2016-02-05"
-source: "https://www.lexfind.ch/tolv/182034/it"
+version: "2017-03-07"
+source: "https://www.lexfind.ch/tolv/182035/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32191"
 format: "pdf"
 ---
@@ -1212,7 +1212,7 @@ Capitolo VI
 Ufficio del giudice dei provvedimenti coercitivi
 Organizzazione
 99
-1Vi sono quattro giudici dei provvedimenti coercitivi, compreso il presidente, con
+1Vi sono tre giudici dei provvedimenti coercitivi, compreso il presidente, con
 Art. 70
 giurisdizione sull’intero territorio del Cantone, i quali costituiscono un Ufficio che ha sede a
 Lugano.
@@ -1232,8 +1232,6 @@ Nota marginale modificata dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 2
 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
 98
 Titolo modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
-99
-Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
 92
 
 2I componenti dell’Ufficio del giudice dei provvedimenti coercitivi si sostituiscono a vicenda in caso
@@ -1292,10 +1290,13 @@ Art. 76
 La carica di membro e di supplente è incompatibile con quella di Consigliere di Stato, di
 deputato alle Camere federali, di membro del Gran Consiglio e di funzionario delle amministrazioni
 comunali, cantonali e federali.
+99
 
+Art. modificato dalla L 20.9.2016; in vigore dal 7.3.2017 - BU 2017, 31; precedente modifica: BU 2010,
+245.
 100
-
 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
+101
 Cpv. modificato dalla L 15.3.2011; in vigore dal 1.1.2011 - BU 2011, 265.
 102
 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
@@ -1307,7 +1308,6 @@ Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245; preced
 105
 Capitolo abrogato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245; precedenti modifiche: BU
 2007, 5 e 21.
-101
 
 Elezione
 1Tre membri e due supplenti devono essere scelti tra i magistrati in carica che svolgono
@@ -1367,9 +1367,7 @@ il grado di colpa e il comportamento anteriore del magistrato.
 3Il magistrato destituito diventa ineleggibile a qualsiasi carica giudiziaria.
 4Al Magistrato destituito viene versata unicamente la prestazione di libero passaggio
 conformemente al regolamento di previdenza dell’Istituto di previdenza del Cantone Ticino: in caso
-di evento a partire dai 60 anni, il Magistrato ha diritto alle prestazioni per pensionamento per limiti
-111
-di età.
+
 106
 
 Lett. introdotta dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
@@ -1380,10 +1378,11 @@ Cpv. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 308.
 Cpv. abrogato dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
 110
 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 308.
-111
-Cpv. modificato dalla L 6.11.2012; in vigore dal 1.1.2013 - BU 2012, 635.
 107
 
+di evento a partire dai 60 anni, il Magistrato ha diritto alle prestazioni per pensionamento per limiti
+111
+di età.
 Avvio del procedimento
 1Il procedimento disciplinare è avviato dal Consiglio della magistratura d’ufficio o su
 Art. 81
@@ -1438,21 +1437,24 @@ ricorso è inappellabile e immediatamente esecutiva.
 Gran Consiglio che devono adempiere ai requisiti di eleggibilità ai sensi dell’art. 17 cpv. 1. Per il
 resto, sono applicabili per analogia le norme sul Consiglio della magistratura.
 3È applicabile l’art. 85 cpv. 4 e 5.
-Prescrizione
-116 1
-Art. 86
-Il diritto di punire disciplinarmente si prescrive in un anno dal giorno in cui l’autorità di
-sorveglianza è venuta a conoscenza dei fatti contestati.
-112
 
+111
+
+Cpv. modificato dalla L 6.11.2012; in vigore dal 1.1.2013 - BU 2012, 635.
 Cpv. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 364.
+113
 Cpv. abrogato dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
 114
 Art. introdotto dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603 e 608.
 115
 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 472.
-113
+112
 
+Prescrizione
+116 1
+Art. 86
+Il diritto di punire disciplinarmente si prescrive in un anno dal giorno in cui l’autorità di
+sorveglianza è venuta a conoscenza dei fatti contestati.
 2La prescrizione è interrotta da qualsiasi atto istruttorio dell’autorità di sorveglianza.
 3L’azione disciplinare decade definitivamente dieci anni dopo la commissione dei fatti contestati.
 4È riservata la maggior prescrizione per atti penalmente perseguibili.
@@ -1503,6 +1505,7 @@ Decorsi i termini per l’esercizio del diritto di referendum, la presente legge
 allegato è pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra
 121 122 123 124
 immediatamente in vigore.
+
 116
 
 Art. modificato dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
@@ -1521,15 +1524,16 @@ Norma transitoria: - BU 2006, 234.
 Con l’entrata in vigore della legge sull’organizzazione giudiziaria, i ricorsi pendenti davanti al Tribunale
 della pianificazione del territorio sono demandati al Tribunale cantonale amministrativo,
 indipendentemente dallo stadio della procedura.
-123
-Diritto transitorio della L sull’adeguamento della legislazione cantonale all’introduzione del Codice
-di diritto processuale penale svizzero del 5 ottobre 2007 (Codice di procedura penale, CPP), del 20 aprile
-2010 - BU 2010, 245.
-1Per le procedure concernenti le contravvenzioni rette dal diritto cantonale si applicano, per analogia, le
 117
 
 Pubblicata nel BU 2006, 216 e 279.
 
+123
+
+Diritto transitorio della L sull’adeguamento della legislazione cantonale all’introduzione del Codice
+di diritto processuale penale svizzero del 5 ottobre 2007 (Codice di procedura penale, CPP), del 20 aprile
+2010 - BU 2010, 245.
+1Per le procedure concernenti le contravvenzioni rette dal diritto cantonale si applicano, per analogia, le
 disposizioni transitorie del codice di procedura penale del 5 ottobre 2007.
 2I ricorsi per cassazione che, in virtù del diritto transitorio, sono demandati alla Corte di cassazione e di
 revisione penale, sono trattati dalla Corte di appello e di revisione penale.
