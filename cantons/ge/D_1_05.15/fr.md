@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.15"
 title: "Règlement sur l'établissement des états financiers"
 lang: "fr"
-version: "2017-01-18"
-source: "https://www.lexfind.ch/tolv/179889/fr"
+version: "2017-03-08"
+source: "https://www.lexfind.ch/tolv/179890/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31874"
 format: "pdf"
 ---
@@ -539,17 +539,17 @@ Loi sur la promotion de l'agriculture (LPromAgr), du 21 octobre 2004
 4 Fonds de rééquipement des centres de formation professionnelle
 
 C 1 11
-Loi sur la création de 2 fonds propres affectés pour chaque centre de formation professionnelle
-(LFPCFP), du 14 novembre 2014
+Loi sur la création de 2 fonds propres affectés pour chaque centre de formation
+professionnelle (LFPCFP), du 14 novembre 2014
 
 5 Fonds de course des centres de formation professionnelle
 
 C 1 11
-Loi sur la création de 2 fonds propres affectés pour chaque centre de formation professionnelle
-(LFPCFP), du 14 novembre 2014
+Loi sur la création de 2 fonds propres affectés pour chaque centre de formation
+professionnelle (LFPCFP), du 14 novembre 2014
 
-6 Fonds constitué aux fins d’améliorer les conditions sociales de la
-profession de chauffeur de taxi
+6 Fonds constitué aux fins d’améliorer les conditions sociales de la profession de
+chauffeur de taxi
 
 H 1 30
 Loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures
@@ -559,6 +559,20 @@ automobiles) (LTaxis), du 21 janvier 2005
 
 L 1 30
 Loi d'application de la loi fédérale sur l'aménagement du territoire (LaLAT), du 4 juin 1987
+
+8 Fonds énergie des collectivités publiques
+
+L 2 35
+Loi sur l’organisation des Services industriels de Genève (LSIG), du 5 octobre 1973
+L 2 40
+Loi instituant 2 fonds pour le développement des énergies renouvelables et les économies
+d’énergie (LFDER), du 20 novembre 1998(4)
+
+9 Fonds de compensation des prestations cantonales en cas d'incapacité
+passagère, totale ou partielle de travail – PCM
+
+J 2 20
+Loi en matière de chômage (LMC), du 11 novembre 1983 (4)
 
 RSG
 
@@ -588,6 +602,10 @@ Entrée en vigueur
 
 18.01.2017
 
+01.03.2017
+
+08.03.2017
+
 Modifications :
 1. n. : (d. : 7/1b-c >> 7/1c-d) 7/1b, 13A, annexe II (ch. 33, 34, 35, 36. 37, 38);
 n.t. : 2, 6/2, 7/3b, annexe II (intitulé, barre de titre)
@@ -597,3 +615,4 @@ a. : 2/1b (d. : 2/1c-d >> 2/1b-c), 7/3
 3. n. : section 3 du chap. III, 13C, 13D, annexe I (tableau A, ch. 18), annexe II (ch. 39), annexe IV;
 n.t. : 2/2, 6/1, 6/2, chap. V, 18/2, 20/2 phr. 1, 21, annexe I (tableau A, 5 e sous-titre), annexe II (intitulé, barre de titre);
 a. : 18/3
+4. n. : annexe IV (ch. 8, 9)
