@@ -4,8 +4,8 @@ sr: "0.311.541"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/863"
 title: "Zusatzprotokoll vom 15. November 2000 gegen die Schleusung von Migranten auf dem Land-, See- und Luftweg zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2014-09-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20140930/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20140930-de-pdf-a.pdf"
+version: "2017-03-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20170309/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20170309-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 23. Juni 20063
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Oktober 2006
 In Kraft getreten für die Schweiz am 26. November 2006
 
-(Stand am 30. September 2014)
+(Stand am 9. März 2017)
 
 Präambel
 Die Vertragsstaaten dieses Protokolls,
@@ -46,7 +46,6 @@ geleisteten Arbeit keine umfassende Übereinkunft gibt, die alle Aspekte der Sch
 besorgt über die erhebliche Zunahme der Tätigkeit organisierter krimineller Gruppen bei der Schleusung von Migranten und anderer damit zusammenhängender, in
 diesem Protokoll genannter krimineller Tätigkeiten, die den betroffenen Staaten
 grossen Schaden verursachen,
-
 AS 2006 5899; BBl 2005 6693
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
@@ -728,7 +727,7 @@ Schleusung von Migranten auf dem Land-, See- und Luftweg. Zusatzprotokoll
 
 0.311.541
 
-Geltungsbereich am 30. Semptember 201413
+Geltungsbereich am 9. März 201713
 Vertragsstaaten
 
 Ratifikation
@@ -737,6 +736,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Afghanistan*
 Ägypten
 Albanien
 Algerien*
@@ -749,6 +749,7 @@ Australien
 Äthiopien*
 Bahamas*
 Bahrain*
+Barbados
 Belarus
 Belgien*
 Belize
@@ -762,7 +763,7 @@ Burundi
 Chile
 Costa Rica
 Dänemarka
-Deutschland
+Deutschland**
 Dominica
 Dominikanische Republik
 Dschibuti
@@ -773,9 +774,9 @@ Europäische Union*
 Finnland
 Frankreich
 Gambia
-Georgien
-Ghana
 
+2. Februar
+2017 B
 1. März
 2005 B
 21. August
@@ -797,6 +798,7 @@ Ghana
 26. September 2008
 7. Juni
 2004 B
+11. November 2014
 25. Juni
 2003
 11. August
@@ -837,10 +839,9 @@ Ghana
 2002
 5. Mai
 2003
-5. September 2006
-21. August
-2012 B
 
+4. März
+2017
 31. März
 2005
 28. Januar
@@ -865,6 +866,7 @@ Ghana
 2008
 7. Juli
 2004
+11. Dezember 2014
 28. Januar
 2004
 10. September 2004
@@ -910,15 +912,11 @@ Ghana
 2004
 28. Januar
 2004
-5. Oktober
-2006
-20. September 2012
 
 13
 
-AS 2006 5914, 2008 619 4059, 2009 3867, 2011 3575, 2013 273 und 2014 3195.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2006 5899, 2008 619 4059, 2009 3867, 2011 3575, 2013 273, 2014 3195 und
+2017 2099. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 15
 
@@ -934,6 +932,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Georgien
+Ghana
 Grenada
 Griechenland*
 Guatemala
@@ -955,6 +955,7 @@ Kenia
 Kirgisistan
 Kiribati
 Kongo (Kinshasa)
+Korea (Süd-)
 Kroatien
 Kuba*
 Kuwait
@@ -974,10 +975,10 @@ Malta
 Mauretanien
 Mauritius
 Mazedonien
-Mexiko
-Moldau*
-Monaco
 
+5. September 2006
+21. August
+2012 B
 21. Mai
 2004 B
 11. Januar
@@ -1015,6 +1016,7 @@ Monaco
 15. September 2005 B
 28. Oktober
 2005 B
+5. November 2015
 24. Januar
 2003
 20. Juni
@@ -1045,12 +1047,10 @@ Monaco
 24. September 2003 B
 12. Januar
 2005
-4. März
-2003
-16. September 2005
-5. Juni
-2001
 
+5. Oktober
+2006
+20. September 2012
 20. Juni
 2004
 10. Februar
@@ -1090,6 +1090,7 @@ Monaco
 15. Oktober
 2005
 27. November 2005
+5. Dezember 2015
 28. Januar
 2004
 20. Juli
@@ -1127,12 +1128,6 @@ Monaco
 2004
 11. Februar
 2005
-28. Januar
-2004
-16. Oktober
-2005
-28. Januar
-2004
 
 16
 
@@ -1148,6 +1143,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Mexiko
+Moldau*
+Monaco
 Mongolei
 Montenegro
 Mosambik
@@ -1179,7 +1177,7 @@ San Marino
 São Tomé und Príncipe
 Saudi-Arabien*
 Schweden
-Schweiz*
+Schweiz
 Senegal
 Serbien
 Seychellen
@@ -1188,10 +1186,12 @@ Slowakei
 Slowenien
 Spanien
 St. Kitts und Nevis
-St. Vincent und die Grenadinen
-Südafrika*
-Suriname
 
+4. März
+2003
+16. September 2005
+5. Juni
+2001
 27. Juni
 2008 B
 23. Oktober
@@ -1212,6 +1212,9 @@ Suriname
 18. Januar
 2007
 
+28. Januar
+16. Oktober
+28. Januar
 27. Juli
 3. Juni
 20. Oktober
@@ -1272,12 +1275,6 @@ Suriname
 2002
 21. Mai
 2004 B
-29. Oktober
-2010
-20. Februar
-2004
-25. Mai
-2007 B
 
 10. Oktober
 2010
@@ -1332,12 +1329,10 @@ Suriname
 2004
 20. Juni
 2004
-28. November 2010
-21. März
-2004
-24. Juni
-2007
 
+2004
+2005
+2004
 2008
 2006
 2006
@@ -1363,6 +1358,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+St. Vincent und die Grenadinen
+Südafrika*
+Suriname
 Swasiland
 Syrien*
 Tadschikistan
@@ -1374,7 +1372,7 @@ Tschechische Republik
 Tunesien*
 Türkei
 Turkmenistan
-Ukraine
+Ukraine*
 Ungarn
 Uruguay
 Venezuela*
@@ -1383,6 +1381,12 @@ Vereinigtes Königreich
 Zentralafrikanische Republik
 Zypern
 
+29. Oktober
+2010
+20. Februar
+2004
+25. Mai
+2007 B
 24. September 2012
 8. April
 2009
@@ -1415,6 +1419,11 @@ Zypern
 6. August
 2003
 
+28. November 2010
+21. März
+2004
+24. Juni
+2007
 24. Oktober
 2012
 8. Mai
@@ -1450,20 +1459,17 @@ Zypern
 28. Januar
 2004
 
-*
-
-a
-b
-c
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-Das Protokoll findet keine Anwendung auf die Färöer und Grönland.
-Das Protokoll gilt nicht für Tokelau.
-Für das Königreich in Europa.
+* Vorbehalte und Erklärungen.
+** Einwendungen.
+Die von den Vertragsstaaten gemäss Artikel 8 Absatz 6 bestimmten Behörden sind im oben
+erwähnten Geltungsbereich nicht mit * aufgeführt.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
+mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
+Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Das Protokoll findet keine Anwendung auf die Färöer und Grönland.
+b Das Protokoll gilt nicht für Tokelau.
+c Für das Königreich in Europa.
 
 Erklärung
 Schweiz
@@ -1473,5 +1479,4 @@ Nauenstrasse 49
 4002 Basel
 Tel. +41 61 270 91 20
 gemäss Artikel 8 Absatz 6 als Behörde bestimmt.
-
 18
