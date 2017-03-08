@@ -4,8 +4,8 @@ sr: "0.311.541"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/863"
 title: "Protocole du 15 novembre 2000 contre le trafic illicite de migrants par terre, air et mer, additionnel à la Convention des Nations Unies contre la criminalité transnationale organisée"
 lang: "fr"
-version: "2014-09-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20140930/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20140930-fr-pdf-a.pdf"
+version: "2017-03-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/863/20170309/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-863-20170309-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,14 @@ Texte original
 
 Protocole
 contre le trafic illicite de migrants par terre, air et mer,
-additionnel à la Convention des Nations Unies
-contre la criminalité transnationale organisée
+additionnel à la Convention des Nations Unies contre la
+criminalité transnationale organisée
 Conclu à New York le 15 novembre 2000
 Approuvé par l’Assemblée fédérale le 23 juin 20061
 Instrument de ratification déposé par la Suisse le 27 octobre 2006
 Entré en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 30 septembre 2014)
+(Etat le 9 mars 2017)
 
 Préambule
 Les Etats parties au présent Protocole,
@@ -107,32 +107,34 @@ l’expression «entrée illégale» désigne le franchissement de frontières a
 que les conditions nécessaires à l’entrée légale dans l’Etat d’accueil ne sont
 pas satisfaites;
 
+c)
+
+l’expression «document de voyage ou d’identité frauduleux» désigne tout
+document de voyage ou d’identité:
+
 RS 0.311.54
 
 Trafic illicite de migrants par terre, air et mer. Prot add.
 
 0.311.541
 
-c)
+i)
 
-l’expression «document de voyage ou d’identité frauduleux» désigne tout
-document de voyage ou d’identité:
-i) qui a été contrefait ou modifié de manière substantielle par quiconque
+qui a été contrefait ou modifié de manière substantielle par quiconque
 autre qu’une personne ou une autorité légalement habilitée à établir ou
 à délivrer le document de voyage ou d’identité au nom d’un Etat, ou
 ii) qui a été délivré ou obtenu de manière irrégulière moyennant fausse déclaration, corruption ou contrainte, ou de toute autre manière illégale,
 ou
 iii) qui est utilisé par une personne autre que le titulaire légitime;
-
 d)
-
-le terme «navire» désigne tout type d’engin aquatique, y compris un engin
-sans tirant d’eau et un hydravion, utilisé ou capable d’être utilisé comme
-moyen de transport sur l’eau, à l’exception d’un navire de guerre, d’un navire de guerre auxiliaire ou autre navire appartenant à un gouvernement ou exploité par lui, tant qu’il est utilisé exclusivement pour un service public non
-commercial.
 
 Art. 4
 
+le terme «navire» désigne tout type d’engin aquatique, y compris un engin
+sans tirant d’eau et un hydravion, utilisé ou capable d’être utilisé comme
+moyen de transport sur l’eau, à l’exception d’un navire de guerre, d’un navire de guerre auxiliaire ou autre navire appartenant à un gouvernement ou
+exploité par lui, tant qu’il est utilisé exclusivement pour un service public
+non commercial.
 Champ d’application
 
 Le présent Protocole s’applique, sauf disposition contraire, à la prévention, aux
@@ -167,14 +169,15 @@ c)
 
 au fait de permettre à une personne, qui n’est ni un ressortissant ni un résident permanent, de demeurer dans l’Etat concerné, sans satisfaire aux conditions nécessaires au séjour légal dans ledit Etat, par les moyens mentionnés à l’al. b) du présent paragraphe ou par tous autres moyens illégaux.
 
+2. Chaque Etat partie adopte également les mesures législatives et autres nécessaires
+pour conférer le caractère d’infraction pénale:
+
 3
 
 0.311.541
 
 Répression de certains délits
 
-2. Chaque Etat partie adopte également les mesures législatives et autres nécessaires
-pour conférer le caractère d’infraction pénale:
 a)
 
 sous réserve des concepts fondamentaux de son système juridique, au fait de
@@ -229,16 +232,15 @@ ou possédant en réalité la nationalité de l’Etat partie en question bien q
 pavillon étranger ou refuse d’arborer son pavillon, se livre au trafic illicite de migrants par mer peut demander à d’autres Etats parties de l’aider à mettre fin à
 l’utilisation dudit navire dans ce but. Les Etats parties ainsi requis fournissent cette
 assistance dans la mesure du possible compte tenu des moyens dont ils disposent.
-
+2. Un Etat partie qui a des motifs raisonnables de soupçonner qu’un navire exerçant
+la liberté de navigation conformément au droit international et battant le pavillon ou
+portant les marques d’immatriculation d’un autre Etat partie se livre au trafic illicite
 4
 
 Trafic illicite de migrants par terre, air et mer. Prot add.
 
 0.311.541
 
-2. Un Etat partie qui a des motifs raisonnables de soupçonner qu’un navire exerçant
-la liberté de navigation conformément au droit international et battant le pavillon ou
-portant les marques d’immatriculation d’un autre Etat partie se livre au trafic illicite
 de migrants par mer peut le notifier à l’Etat du pavillon, demander confirmation de
 l’immatriculation et, si celle-ci est confirmée, demander l’autorisation à cet Etat de
 prendre les mesures appropriées à l’égard de ce navire. L’Etat du pavillon peut
@@ -278,8 +280,7 @@ cette désignation.
 7. Un Etat partie qui a des motifs raisonnables de soupçonner qu’un navire se livre
 au trafic illicite de migrants par mer et que ce navire est sans nationalité ou peut être
 assimilé à un navire sans nationalité peut l’arraisonner et le visiter. Si les soupçons
-sont confirmés par des preuves, cet Etat partie prend les mesures appropriées
-conformément au droit interne et au droit international pertinents.
+sont confirmés par des preuves, cet Etat partie prend les mesures appropriées conformément au droit interne et au droit international pertinents.
 Art. 9
 
 Clauses de protection
@@ -294,6 +295,7 @@ b)
 
 tient dûment compte de la nécessité de ne pas compromettre la sécurité du
 navire ou de sa cargaison;
+
 5
 
 0.311.541
@@ -361,16 +363,16 @@ l’authenticité et les caractéristiques des documents de voyage délivrés pa
 Etat partie, ainsi que le vol de documents de voyage ou d’identité vierges ou
 l’usage impropre qui en est fait;
 
-Trafic illicite de migrants par terre, air et mer. Prot add.
-
-0.311.541
-
 d)
 
 les moyens et méthodes de dissimulation et de transport des personnes, la
 modification, la reproduction ou l’acquisition illicites ou tout autre usage
-impropre de documents de voyage ou d’identité utilisés dans les actes énoncés à l’art. 6 du présent Protocole, et les moyens de les détecter;
 
+Trafic illicite de migrants par terre, air et mer. Prot add.
+
+0.311.541
+
+impropre de documents de voyage ou d’identité utilisés dans les actes énoncés à l’art. 6 du présent Protocole, et les moyens de les détecter;
 e)
 
 les données d’expérience d’ordre législatif ainsi que les pratiques et mesures
@@ -392,8 +394,7 @@ personnes, les Etats parties renforcent, dans la mesure du possible, les contrô
 frontières nécessaires pour prévenir et détecter le trafic illicite de migrants.
 2. Chaque Etat partie adopte les mesures législatives ou autres appropriées pour
 prévenir, dans la mesure du possible, l’utilisation des moyens de transport exploités
-par des transporteurs commerciaux pour la commission de l’infraction établie
-conformément à l’al. a) du par. 1 de l’art. 6 du présent Protocole.
+par des transporteurs commerciaux pour la commission de l’infraction établie conformément à l’al. a) du par. 1 de l’art. 6 du présent Protocole.
 3. Lorsqu’il y a lieu, et sans préjudice des conventions internationales applicables,
 ces mesures consistent notamment à prévoir l’obligation pour les transporteurs commerciaux, y compris toute compagnie de transport ou tout propriétaire ou exploitant
 d’un quelconque moyen de transport, de vérifier que tous les passagers sont en
@@ -405,13 +406,7 @@ leur visa.
 6. Sans préjudice de l’art. 27 de la Convention, les Etats parties envisagent de
 renforcer la coopération entre leurs services de contrôle aux frontières, notamment
 par l’établissement et le maintien de voies de communication directes.
-
-7
-
-0.311.541
 Art. 12
-
-Répression de certains délits
 
 Sécurité et contrôle des documents
 
@@ -421,13 +416,17 @@ a)
 pour faire en sorte que les documents de voyage ou d’identité qu’il délivre
 soient d’une qualité telle qu’on ne puisse facilement en faire un usage impropre et les falsifier ou les modifier, les reproduire ou les délivrer illicitement; et
 
-b)
+7
 
-pour assurer l’intégrité et la sécurité des documents de voyage ou d’identité
-délivrés par lui ou en son nom et pour empêcher qu’ils ne soient créés, délivrés et utilisés illicitement.
+0.311.541
+b)
 
 Art. 13
 
+Répression de certains délits
+
+pour assurer l’intégrité et la sécurité des documents de voyage ou d’identité
+délivrés par lui ou en son nom et pour empêcher qu’ils ne soient créés, délivrés et utilisés illicitement.
 Légitimité et validité des documents
 
 A la demande d’un autre Etat partie, un Etat partie vérifie, conformément à son droit
@@ -446,11 +445,8 @@ actes, ainsi qu’au respect des droits qui leur sont reconnus dans le présent 
 2. Les Etats parties coopèrent entre eux et avec les organisations internationales, les
 organisations non gouvernementales et les autres organisations compétentes ainsi
 qu’avec d’autres éléments de la société civile, selon qu’il convient, pour assurer une
-formation adéquate des personnels sur leur territoire, en vue de prévenir, de combattre et d’éradiquer les actes énoncés à l’art. 6 du présent Protocole et de protéger les
-droits des migrants objet de tels actes. Cette formation porte notamment sur:
-
-8
-
+formation adéquate des personnels sur leur territoire, en vue de prévenir, de combattre et d’éradiquer les actes énoncés à l’art. 6 du présent Protocole et de protéger
+les droits des migrants objet de tels actes. Cette formation porte notamment sur:
 a)
 
 l’amélioration de la sécurité et de la qualité des documents de voyage;
@@ -477,16 +473,19 @@ e)
 
 le traitement humain des migrants et la protection des droits qui leur sont reconnus dans le présent Protocole.
 
+3. Les Etats parties ayant l’expertise appropriée envisagent d’apporter une assistance technique aux Etats qui sont fréquemment des pays d’origine ou de transit
+pour les personnes ayant été l’objet des actes énoncés à l’art. 6 du présent Protocole.
+Les Etats parties font tout leur possible pour fournir les ressources nécessaires, telles
+que véhicules, systèmes informatiques et lecteurs de documents, afin de combattre
+les actes énoncés à l’art. 6.
+
+8
+
 Trafic illicite de migrants par terre, air et mer. Prot add.
 
-0.311.541
-
-3. Les Etats parties ayant l’expertise appropriée envisagent d’apporter une assistance technique aux Etats qui sont fréquemment des pays d’origine ou de transit pour
-les personnes ayant été l’objet des actes énoncés à l’art. 6 du présent Protocole. Les
-Etats parties font tout leur possible pour fournir les ressources nécessaires, telles que
-véhicules, systèmes informatiques et lecteurs de documents, afin de combattre les
-actes énoncés à l’art. 6.
 Art. 15
+
+0.311.541
 
 Autres mesures de prévention
 
@@ -524,17 +523,20 @@ l’art. 6 du présent Protocole.
 compte des besoins particuliers des femmes et des enfants.
 5. En cas de détention d’une personne qui a été l’objet des actes énoncés à l’art. 6
 du présent Protocole, chaque Etat partie respecte les obligations qu’il a contractées
+en vertu de la Convention de Vienne sur les relations consulaires3, dans les cas
+applicables, y compris l’obligation d’informer sans retard la personne concernée des
+dispositions relatives à la notification aux fonctionnaires consulaires et à la communication avec ces derniers.
+
+3
+
+RS 0.191.02
 
 9
 
 0.311.541
+Art. 17
 
 Répression de certains délits
-
-en vertu de la Convention de Vienne sur les relations consulaires3, dans les cas
-applicables, y compris l’obligation d’informer sans retard la personne concernée des
-dispositions relatives à la notification aux fonctionnaires consulaires et à la communication avec ces derniers.
-Art. 17
 
 Accords et arrangements
 
@@ -574,19 +576,15 @@ de la dignité de la personne.
 7. Le présent article s’entend sans préjudice de tout droit accordé par toute loi de
 l’Etat partie d’accueil aux personnes qui ont été l’objet d’un acte énoncé à l’art. 6 du
 présent Protocole.
-3
+8. Le présent article n’a pas d’incidences sur les obligations contractées en vertu de
+tout autre traité bilatéral ou multilatéral applicable ou de tout autre accord ou arrangement opérationnel applicable régissant, en totalité ou en partie, le retour des
+personnes qui ont été l’objet d’un acte énoncé à l’art. 6 du présent Protocole.
 
 10
-
-RS 0.191.02
 
 Trafic illicite de migrants par terre, air et mer. Prot add.
 
 0.311.541
-
-8. Le présent article n’a pas d’incidences sur les obligations contractées en vertu de
-tout autre traité bilatéral ou multilatéral applicable ou de tout autre accord ou arrangement opérationnel applicable régissant, en totalité ou en partie, le retour des
-personnes qui ont été l’objet d’un acte énoncé à l’art. 6 du présent Protocole.
 
 IV. Dispositions finales
 Art. 19
@@ -622,6 +620,13 @@ parties ne sont pas liés par le par. 2 du présent article envers tout Etat par
 4. Tout Etat partie qui a émis une réserve en vertu du par. 3 du présent article peut
 la retirer à tout moment en adressant une notification au Secrétaire général de
 l’Organisation des Nations Unies.
+Art. 21
+
+Signature, ratification, acceptation, approbation et adhésion
+
+1. Le présent Protocole sera ouvert à la signature de tous les Etats du 12 au
+15 décembre 2000 à Palerme (Italie) et, par la suite, au Siège de l’Organisation des
+Nations Unies, à New York, jusqu’au 12 décembre 2002.
 
 4
 5
@@ -634,15 +639,9 @@ RS 0.193.501
 11
 
 0.311.541
-Art. 21
 
 Répression de certains délits
 
-Signature, ratification, acceptation, approbation et adhésion
-
-1. Le présent Protocole sera ouvert à la signature de tous les Etats du 12 au
-15 décembre 2000 à Palerme (Italie) et, par la suite, au Siège de l’Organisation des
-Nations Unies, à New York, jusqu’au 12 décembre 2002.
 2. Le présent Protocole est également ouvert à la signature des organisations régionales d’intégration économique à la condition qu’au moins un Etat membre d’une
 telle organisation ait signé le présent Protocole conformément au par. 1 du présent
 article.
@@ -683,17 +682,17 @@ Amendement
 1. A l’expiration d’un délai de cinq ans à compter de l’entrée en vigueur du présent
 Protocole, un Etat partie au Protocole peut proposer un amendement et en déposer le
 texte auprès du Secrétaire général de l’Organisation des Nations Unies. Ce dernier
+communique alors la proposition d’amendement aux Etats parties et à la Conférence
+des parties à la Convention en vue de l’examen de la proposition et de l’adoption
+d’une décision. Les Etats parties au présent Protocole réunis en Conférence des
+Parties n’épargnent aucun effort pour parvenir à un consensus sur tout amendement.
+Si tous les efforts en ce sens ont été épuisés sans qu’un accord soit intervenu, il
 12
 
 Trafic illicite de migrants par terre, air et mer. Prot add.
 
 0.311.541
 
-communique alors la proposition d’amendement aux Etats parties et à la Conférence
-des parties à la Convention en vue de l’examen de la proposition et de l’adoption
-d’une décision. Les Etats parties au présent Protocole réunis en Conférence des
-Parties n’épargnent aucun effort pour parvenir à un consensus sur tout amendement.
-Si tous les efforts en ce sens ont été épuisés sans qu’un accord soit intervenu, il
 faudra, en dernier recours, pour que l’amendement soit adopté, un vote à la majorité
 des deux tiers des Etats parties au présent Protocole présents à la Conférence des
 parties et exprimant leur vote.
@@ -729,6 +728,9 @@ présent Protocole.
 2. L’original du présent Protocole, dont les textes anglais, arabe, chinois, espagnol,
 français et russe font également foi, sera déposé auprès du Secrétaire général de
 l’Organisation des Nations Unies.
+En foi de quoi, les plénipotentiaires soussignés, à ce dûment autorisés par leurs
+gouvernements respectifs, ont signé le présent Protocole.
+(Suivent les signatures)
 
 13
 
@@ -736,17 +738,7 @@ l’Organisation des Nations Unies.
 
 Répression de certains délits
 
-En foi de quoi, les plénipotentiaires soussignés, à ce dûment autorisés par leurs
-gouvernements respectifs, ont signé le présent Protocole.
-(Suivent les signatures)
-
-14
-
-0.311.541
-
-Trafic illicite de migrants par terre, air et mer. Prot add.
-
-Champ d’application le 30 septembre 20147
+Champ d’application le 9 mars 20177
 Etats parties
 
 Ratification
@@ -754,10 +746,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Afghanistan*
 Afrique du Sud*
 Albanie
 Algérie*
-Allemagne
+Allemagne**
 Angola
 Antigua-et-Barbuda
 Arabie Saoudite*
@@ -768,6 +761,7 @@ Autriche
 Azerbaïdjan*
 Bahamas*
 Bahreïn*
+Barbade
 Bélarus
 Belgique*
 Belize
@@ -785,14 +779,13 @@ Cap-Vert
 Chili
 Chypre
 Congo (Kinshasa)
+Corée (Sud)
 Costa Rica
 Croatie
 Cuba*
 Danemark a
-Djibouti
-Dominique
-Egypte
 
+2 février
 20 février
 21 août
 9 mars
@@ -807,6 +800,7 @@ Egypte
 30 octobre
 26 septembre
 7 juin
+11 novembre
 25 juin
 11 août
 14 septembre
@@ -824,18 +818,19 @@ Egypte
 29 novembre
 6 août
 28 octobre
+5 novembre
 7 août
 24 janvier
 20 juin
 8 décembre
-20 avril
-17 mai
-1er mars
 
 7
 
+14
+
 Entrée en vigueur
 
+2017 A
 2004
 2002
 2004
@@ -850,6 +845,7 @@ Entrée en vigueur
 2003
 2008
 2004 A
+2014
 2003
 2004
 2006 A
@@ -867,14 +863,13 @@ Entrée en vigueur
 2004
 2003
 2005 A
+2015
 2003
 2003
 2013 A
 2006
-2005 A
-2013 A
-2005 A
 
+4 mars
 21 mars
 28 janvier
 8 avril
@@ -889,6 +884,7 @@ Entrée en vigueur
 28 janvier
 26 octobre
 7 juillet
+11 décembre
 28 janvier
 10 septembre
 14 octobre
@@ -906,14 +902,13 @@ Entrée en vigueur
 29 décembre
 28 janvier
 27 novembre
+5 décembre
 28 janvier
 28 janvier
 20 juillet
 7 janvier
-20 mai
-16 juin
-31 mars
 
+2017
 2004
 2004
 2004
@@ -928,6 +923,7 @@ Entrée en vigueur
 2004
 2008
 2004
+2014
 2004
 2004
 2006
@@ -945,23 +941,19 @@ Entrée en vigueur
 2004
 2004
 2005
+2015
 2004
 2004
 2013
 2007
-2005
-2013
-2005
 
-RO 2006 5913, 2008 619 4059, 2009 3867, 2011 3575, 2013 273, 2014 3195.
+RO 2006 5913, 2008 619 4059, 2009 3867, 2011 3575, 2013 273, 2014 3195, 2017 2099.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-15
-
 0.311.541
 
-Répression de certains délits
+Trafic illicite de migrants par terre, air et mer. Prot add.
 
 Etats parties
 
@@ -970,6 +962,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Djibouti
+Dominique
+Egypte
 El Salvador*
 Equateur*
 Espagne
@@ -1010,10 +1005,10 @@ Lituanie*
 Luxembourg
 Macédoine
 Madagascar
-Malawi*
-Mali
-Malte
 
+20 avril
+17 mai
+1er mars
 18 mars
 17 septembre
 1er mars
@@ -1054,14 +1049,12 @@ Malte
 24 septembre
 12 janvier
 15 septembre
-17 mars
-12 avril
-24 septembre
-
-16
 
 Entrée en vigueur
 
+2005 A
+2013 A
+2005 A
 2004
 2002
 2002
@@ -1102,10 +1095,10 @@ Entrée en vigueur
 2012
 2005
 2005
-2005 A
-2002
-2003
 
+20 mai
+16 juin
+31 mars
 17 avril
 28 janvier
 28 janvier
@@ -1146,10 +1139,10 @@ Entrée en vigueur
 24 octobre
 11 février
 15 octobre
-16 avril
-28 janvier
-28 janvier
 
+2005
+2013
+2005
 2004
 2004
 2004
@@ -1190,13 +1183,12 @@ Entrée en vigueur
 2012
 2005
 2005
-2005
-2004
-2004
+
+15
 
 0.311.541
 
-Trafic illicite de migrants par terre, air et mer. Prot add.
+Répression de certains délits
 
 Etats parties
 
@@ -1205,8 +1197,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
+Malawi*
+Mali
+Malte
 Maurice
 Mauritanie
 Mexique
@@ -1247,10 +1240,10 @@ Saint-Vincent-et-les Grenadines
 Sao Tomé-et-Principe
 Sénégal
 Serbie
-Seychelles
-Sierra Leone
-Slovaquie
 
+17 mars
+12 avril
+24 septembre
 24 septembre
 22 juillet
 4 mars
@@ -1273,6 +1266,9 @@ Slovaquie
 27 juillet
 18 janvier
 
+2005 A
+2002
+2003
 2003 A
 2005 A
 2003
@@ -1295,6 +1291,9 @@ Slovaquie
 2005
 2007
 
+16 avril
+28 janvier
+28 janvier
 28 janvier
 21 août
 28 janvier
@@ -1317,6 +1316,9 @@ Slovaquie
 26 août
 18 janvier
 
+2005
+2004
+2004
 2004
 2005
 2004
@@ -1357,9 +1359,6 @@ Slovaquie
 12 avril
 27 octobre
 6 septembre
-22 juin
-12 août
-21 septembre
 
 2010
 2002
@@ -1379,9 +1378,6 @@ Slovaquie
 2006 A
 2003
 2001
-2004
-2014
-2004
 
 10 octobre
 28 janvier
@@ -1401,9 +1397,6 @@ Slovaquie
 12 mai
 28 janvier
 28 janvier
-22 juillet
-11 septembre
-21 octobre
 
 2010
 2004
@@ -1423,15 +1416,14 @@ Slovaquie
 2006
 2004
 2004
-2004
-2014
-2004
 
-17
+16
+
+Entrée en vigueur
 
 0.311.541
 
-Répression de certains délits
+Trafic illicite de migrants par terre, air et mer. Prot add.
 
 Etats parties
 
@@ -1440,9 +1432,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Seychelles
+Sierra Leone
+Slovaquie
 Slovénie
 Suède
-Suisse*
+Suisse
 Suriname
 Syrie*
 Tadjikistan
@@ -1453,13 +1448,16 @@ Trinité-et-Tobago
 Tunisie*
 Turkménistan
 Turquie
-Ukraine
+Ukraine*
 Union européenne*
 Uruguay
 Venezuela*
 Zambie
 Swaziland
 
+22 juin
+12 août
+21 septembre
 21 mai
 6 septembre
 27 octobre
@@ -1480,14 +1478,11 @@ Swaziland
 24 avril
 24 septembre
 
-*
-
-a
-b
-c
-
 Entrée en vigueur
 
+2004
+2014
+2004
 2004
 2006
 2006
@@ -1508,6 +1503,9 @@ Entrée en vigueur
 2005 A
 2012
 
+22 juillet
+11 septembre
+21 octobre
 20 juin
 6 octobre
 26 novembre
@@ -1528,26 +1526,9 @@ Entrée en vigueur
 24 mai
 24 octobre
 
-Réserves et déclarations.
-Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
-des Nations Unies : http://treaties.un.org/ ou obtenus à la Direction du droit international
-public (DDIP), Section des traités internationaux, 3003 Berne.
-Le protocole ne s’applique pas aux îles Féroé et au Groenland.
-Le protocole ne s’applique pas à Tokélaou.
-Pour le Royaume en Europe.
-
-Déclaration
-Suisse
-La Suisse a désigné:
-Office suisse de la navigation maritime, Bâle
-Nauenstrasse 49
-4002 Basel
-Tél. +41 61 270 91 20
-comme autorité aux fins du par. 6 de l’art. 8 du présent Protocole.
-
-18
-
+2004
+2014
+2004
 2004
 2006
 2006
@@ -1567,3 +1548,30 @@ comme autorité aux fins du par. 6 de l’art. 8 du présent Protocole.
 2005
 2005
 2012
+
+* Réserves et déclarations.
+** Objections
+(les * du champ d’application ci-dessus ne comprennent pas les notifications concernant les
+autorités désignées des Etats parties, en vertu de l’art. 8, par. 6). Les réserves, déclarations
+et objections ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en
+français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a Le protocole ne s’applique pas aux îles Féroé et au Groenland.
+b Le protocole ne s’applique pas à Tokélaou.
+c Pour le Royaume en Europe.
+
+Déclaration
+Suisse
+La Suisse a désigné:
+Office suisse de la navigation maritime, Bâle
+Nauenstrasse 49
+4002 Basel
+Tél. +41 61 270 91 20
+comme autorité aux fins du par. 6 de l’art. 8 du présent Protocole.
+17
+
+0.311.541
+
+18
+
+Répression de certains délits
