@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2016-12-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20161209/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20161209-de-pdf-a.pdf"
+version: "2017-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20170310/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20170310-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.172.7
 
-vom 8. Juni 2012 (Stand am 9. Dezember 2016)
+vom 8. Juni 2012 (Stand am 10. März 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -170,12 +170,40 @@ haben.
 
 indirekt Finanzmittel oder finanzielle Unterstützung, einschliesslich Finanzderivate,
 sowie Versicherungen und Rückversicherungen bereitzustellen.
-3 Die Verbote nach den Absätzen 1 und 2 gelten nicht für den Kauf von Erdöl und
+3 Die Verbote nach den Absätzen 1 und 2 gelten nicht für:
 
-Erdölprodukten, die vor dem 24. September 2011 aus Syrien ausgeführt wurden.
+a.
+
+den Kauf von Erdöl und Erdölprodukten, die vor dem 24. September 2011
+aus Syrien ausgeführt wurden;
+
+b.
+
+den Kauf und den Transport von Erdölprodukten zur:
+1. Erbringung humanitärer Hilfe und Unterstützung der Zivilbevölkerung
+in Syrien durch öffentliche Stellen sowie Unternehmen und Organisationen, die dafür Beiträge des Bundes erhalten,
+2. Ausübung der amtlichen Tätigkeiten von diplomatischen und konsularischen Vertretungen der Schweiz und zur Erfüllung offizieller Missionen des Bundes.6
+
 4 Es ist verboten, syrischen Personen oder Organisationen, die an der Exploration,
 
 Förderung oder Raffination von Erdöl beteiligt sind, Darlehen oder Kredite zu
+4
+5
+6
+
+Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012
+(AS 2013 55).
+Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
+(AS 2015 45).
+Fassung gemäss Ziff. I der V vom 10. März 2017, in Kraft seit 10. März 2017
+(AS 2017 705).
+
+3
+
+946.231.172.7
+
+Aussenhandel
+
 gewähren. Ausgenommen sind Verträge, die vor dem 1. Oktober 2011 abgeschlossen wurden.
 5 Es ist verboten, Beteiligungen an syrischen Personen oder Organisationen, die an
 
@@ -185,24 +213,8 @@ Verträge, die vor dem 1. Oktober 2011 abgeschlossen wurden.
 6 Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA zur
 
 Erfüllung humanitärer Zwecke Ausnahmen von den Verboten nach den Absätzen 1,
-2, 4 und 5 bewilligen.6
-4
-5
-6
-
-Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012
-(AS 2013 55).
-Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
-(AS 2015 45).
-Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
-(AS 2015 45).
-
-3
-
-946.231.172.7
+2, 4 und 5 bewilligen.7
 Art. 4
-
-Aussenhandel
 
 Verbote betreffend Ausrüstung und Technologie zur Erschliessung
 und Förderung von Erdöl und Erdgas, zur Raffination von Erdöl und
@@ -216,8 +228,8 @@ Verwendung in Syrien sind verboten.
 oder Vermittlungsdienste zu erbringen oder Finanzmittel bereitzustellen.
 3 Zur Erfüllung bestehender Verträge oder humanitärer Zwecke kann das SECO
 
-nach Rücksprache mit den zuständigen Stellen des EDA Ausnahmen von den Verboten nach den Absätzen 1 und 2 bewilligen.7
-Art. 4a8
+nach Rücksprache mit den zuständigen Stellen des EDA Ausnahmen von den Verboten nach den Absätzen 1 und 2 bewilligen.8
+Art. 4a9
 
 Verbote betreffend Flugturbinenkraftstoffe und Kraftstoffzusätze
 
@@ -231,6 +243,13 @@ Unterstützung, einschliesslich Finanzderivate, sowie Versicherungen und Rückve
 3 Die Verbote nach den Absätzen 1 und 2 gelten nicht für Erzeugnisse nach An-
 
 hang 10 Ziffern 1–8, die:
+
+7
+8
+9
+
+4
+
 a.
 
 von nicht syrischen, in Syrien befindlichen zivilen Flugzeugen zum Weiterflug verwendet werden;
@@ -238,6 +257,17 @@ von nicht syrischen, in Syrien befindlichen zivilen Flugzeugen zum Weiterflug ve
 b.
 
 von syrischen Fluggesellschaften für Evakuierungen verwendet werden.
+
+Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
+(AS 2015 45).
+Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
+(AS 2015 45).
+Eingefügt durch Ziff. I der v vom 11. Febr. 2015, in Kraft seit 11. Febr. 2015
+(AS 2015 639).
+
+Massnahmen gegenüber Syrien. V
+
+946.231.172.7
 
 4 Zur Erfüllung humanitärer Zwecke oder für Evakuierungen kann das SECO nach
 
@@ -254,21 +284,6 @@ technische Unterstützung und Finanzmittel für den Bau neuer Kraftwerke bereitz
 2 Es ist verboten, Beteiligungen an syrischen Personen oder Organisationen, die am
 
 Bau neuer Kraftwerke zur Stromerzeugung beteiligt sind, zu erwerben oder auszuweiten und mit ihnen Jointventures zu gründen.
-
-7
-8
-
-4
-
-Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
-(AS 2015 45).
-Eingefügt durch Ziff. I der v vom 11. Febr. 2015, in Kraft seit 11. Febr. 2015
-(AS 2015 639).
-
-Massnahmen gegenüber Syrien. V
-
-946.231.172.7
-
 3 Der Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Ausrüstung und
 
 Technologie nach Anhang 4 zur Verwendung für den Bau von neuen Kraftwerken
@@ -277,7 +292,7 @@ zur Stromerzeugung nach Syrien sind verboten.
 
 Versicherungen und Rückversicherungen im Zusammenhang mit dem Verkauf, der
 Lieferung, der Ausfuhr und der Durchfuhr von Ausrüstung und Technologie nach
-Anhang 4 ist verboten.9
+Anhang 4 ist verboten.10
 5 Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA Ausnah-
 
 men bewilligen:
@@ -287,7 +302,7 @@ von den Verboten nach den Absätzen 2–4 zur Erfüllung bestehender Verträge;
 
 b.
 
-von den Verboten nach den Absätzen 1–4 zur Erfüllung humanitärer Zwecke.10
+von den Verboten nach den Absätzen 1–4 zur Erfüllung humanitärer Zwecke.11
 
 Art. 6
 
@@ -305,6 +320,21 @@ Personen oder Organisationen sind verboten.
 währung von Finanzmitteln im Zusammenhang mit dem Verkauf, der Lieferung, der
 Ausfuhr, der Durchfuhr, der Bereitstellung, der Herstellung, der Wartung oder der
 Verwendung von Gütern nach Absatz 1 sind verboten.
+
+10
+11
+
+Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012
+(AS 2013 55).
+Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
+(AS 2015 45).
+
+5
+
+946.231.172.7
+
+Aussenhandel
+
 3 Es ist verboten, für syrische Personen oder Organisationen oder für solche, die auf
 
 deren Anweisung handeln, Dienstleistungen zur Überwachung oder zum Abhören
@@ -321,21 +351,7 @@ Verbote betreffend Banknoten und Münzen
 Es ist verboten, auf die syrische Landeswährung lautende neue Banknoten und
 Münzen, die in der Schweiz gedruckt beziehungsweise geprägt wurden, der syrischen Zentralbank zu liefern, zu verkaufen oder ihr sonst wie zukommen zu lassen
 und in diesem Zusammenhang finanzielle oder technische Hilfe bereitzustellen.
-
-9
-10
-
-Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012
-(AS 2013 55).
-Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
-(AS 2015 45).
-
-5
-
-946.231.172.7
 Art. 8
-
-Aussenhandel
 
 Verbote betreffend Edelmetalle und Diamanten
 
@@ -363,7 +379,7 @@ Verbote der Lieferung von Luxusgütern
 
 Der Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Luxusgütern nach
 Anhang 8 nach Syrien sind verboten.
-Art. 9a11
+Art. 9a12
 
 Verbote betreffend Kulturgüter
 
@@ -373,6 +389,18 @@ mittlung und der Erwerb von Kulturgütern, die zum kulturellen Eigentum Syriens
 gehören, sowie von sonstigen Gegenständen von archäologischer, historischer,
 kultureller, religiöser oder besonderer wissenschaftlicher Bedeutung, insbesondere
 der Güter nach Anhang 9, sofern Grund zur Annahme besteht, dass die Güter:
+
+12
+
+6
+
+Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
+(AS 2015 45).
+
+Massnahmen gegenüber Syrien. V
+
+946.231.172.7
+
 a.
 
 gestohlen wurden oder der rechtmässigen Eigentümerin oder dem rechtmässigen Eigentümer abhandengekommen sind;
@@ -387,25 +415,11 @@ besteht insbesondere, wenn die Güter in den Bestandesverzeichnissen von öffent
 religiösen Einrichtungen aufgeführt sind.
 3 Das Verbot nach Absatz 1 gilt nicht, wenn nachgewiesen werden kann, dass:
 
-a.12 die Kulturgüter vor dem 15. März 2011 aus Syrien ausgeführt wurden;
+a.13 die Kulturgüter vor dem 15. März 2011 aus Syrien ausgeführt wurden;
 b.
-
-11
-12
-
-6
 
 die Kulturgüter der rechtmässigen Eigentümerin oder dem rechtmässigen
 Eigentümer in Syrien auf sichere Weise zurückgegeben werden.
-
-Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
-(AS 2015 45).
-Fassung gemäss Ziff. I der V vom 22. April 2015, in Kraft seit 22. April 2015
-(AS 2015 1219).
-
-Massnahmen gegenüber Syrien. V
-
-946.231.172.7
 
 3. Abschnitt:
 Sperrung von Vermögenswerten und Bereitstellungsverbot
@@ -419,11 +433,18 @@ trolle der natürlichen Personen, Unternehmen oder Organisationen nach Anhang 7
 befinden, sind gesperrt.
 2 Es ist verboten, den von der Sperrung betroffenen natürlichen Personen, Unter-
 
-nehmen und Organisationen Gelder zu überweisen oder diesen Gelder und wirtschaftliche Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen.
+nehmen und Organisationen Gelder zu überweisen oder diesen Gelder und wirtschaftliche Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen. Das
+Verbot gilt nicht für den Kauf und den Transport von Erdölprodukten für Zwecke
+nach Artikel 3 Absatz 3 Buchstabe b.14
 3 Das
 
 SECO kann Zahlungen aus gesperrten Konten, Übertragungen gesperrter
 Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen ausnahmsweise bewilligen zur:
+
+13
+14
+15
+
 a.
 
 Vermeidung von Härtefällen;
@@ -441,16 +462,32 @@ d.
 
 Wahrung schweizerischer Interessen;
 
-e.13
+e.15
 
 finanziellen Unterstützung syrischer Staatsbürger, die nicht in Anhang 7
 aufgeführt sind und die in der Schweiz:
-1. eine allgemeine oder berufliche Ausbildung durchlaufen, oder
-2. in der akademischen Forschung tätig sind;
 
-f.14 Verwendung für humanitäre Zwecke;
-g.15 Vernichtung chemischer Waffen oder Zerstörung von Anlagen zur Herstellung chemischer Waffen;
-h.16 Erfüllung der amtlichen Tätigkeit syrischer diplomatischer oder konsularischer Vertretungen.
+Fassung gemäss Ziff. I der V vom 22. April 2015, in Kraft seit 22. April 2015
+(AS 2015 1219).
+Fassung gemäss Ziff. I der V vom 10. März 2017, in Kraft seit 10. März 2017
+(AS 2017 705).
+Eingefügt durch Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012
+(AS 2013 55).
+
+7
+
+946.231.172.7
+1.
+2.
+
+Aussenhandel
+
+eine allgemeine oder berufliche Ausbildung durchlaufen, oder
+in der akademischen Forschung tätig sind;
+
+f.16 Verwendung für humanitäre Zwecke;
+g.17 Vernichtung chemischer Waffen oder Zerstörung von Anlagen zur Herstellung chemischer Waffen;
+h.18 Erfüllung der amtlichen Tätigkeit syrischer diplomatischer oder konsularischer Vertretungen.
 4 Das SECO kann die Freigabe von gesperrten Geldern und wirtschaftlichen Res-
 
 sourcen der syrischen Zentralbank oder von gesperrten Geldern und wirtschaftlichen
@@ -458,26 +495,7 @@ Ressourcen, die von der syrischen Zentralbank gehalten werden, oder die Bereitst
 ausnahmsweise bewilligen für:
 a.
 
-13
-14
-15
-16
-
 die Versorgung von Kredit- und Finanzinstituten mit Liquidität für die Finanzierung von Handelsgeschäften;
-Eingefügt durch Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012
-(AS 2013 55).
-Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
-(AS 2015 45).
-Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
-(AS 2015 45).
-Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
-(AS 2015 45).
-
-7
-
-946.231.172.7
-
-Aussenhandel
 
 b.
 
@@ -507,6 +525,13 @@ Verbote betreffend staatliche oder staatlich garantierte Anleihen
 
 Inkrafttreten dieser Verordnung ausgegeben worden sind, unmittelbar oder mittelbar
 an die Folgenden zu verkaufen oder von ihnen zu kaufen:
+
+16
+17
+18
+
+8
+
 a.
 
 Syrien oder seine Regierung und seine öffentlichen Einrichtungen, Unternehmen und Agenturen;
@@ -514,6 +539,17 @@ Syrien oder seine Regierung und seine öffentlichen Einrichtungen, Unternehmen u
 b.
 
 syrische Banken;
+
+Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
+(AS 2015 45).
+Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
+(AS 2015 45).
+Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
+(AS 2015 45).
+
+Massnahmen gegenüber Syrien. V
+
+946.231.172.7
 
 c.
 
@@ -534,7 +570,7 @@ lungsdienste im Zusammenhang mit staatlich garantierten Anleihen, die nach Inkra
 gabe von staatlichen oder staatlich garantierten Anleihen durch Vermittlungsdienste,
 Werbung oder sonstige Dienstleistungen im Zusammenhang mit diesen Anleihen zu
 unterstützen.
-Art. 12a17
+Art. 12a19
 
 Beschränkung der finanziellen Unterstützung des Handels
 
@@ -544,18 +580,7 @@ Verpflichtungen zur Deckung von Geschäften mit Syrien ein.
 2 Sie übt Zurückhaltung, wenn sie kurzfristige Verpflichtungen zur Deckung von
 
 Geschäften mit Syrien eingeht.
-17
-
-8
-
-Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
-(AS 2015 45).
-
-Massnahmen gegenüber Syrien. V
-
 Art. 13
-
-946.231.172.7
 
 Verbotene Bankbeziehungen mit Syrien
 
@@ -580,6 +605,8 @@ ein Jointventure mit einer syrischen Bank zu gründen.
 
 2 Syrischen Banken ist es verboten:
 
+19
+
 a.
 
 eine Vertretung zu eröffnen oder eine Zweigniederlassung oder Tochtergesellschaft zu gründen;
@@ -588,7 +615,15 @@ b.
 
 eine Beteiligung oder ein sonstiges Eigentumsrecht an einer Bank zu erwerben.
 
-Art. 13a18
+Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
+(AS 2015 45).
+
+9
+
+946.231.172.7
+Art. 13a20
+
+Aussenhandel
 
 Ausnahmen zu humanitären Zwecken
 
@@ -623,25 +658,13 @@ entsprechenden Rückversicherungen.
 
 Eigentümer von Schiffen, Luft- oder Kraftfahrzeugen, die von einer in Absatz 1
 Buchstabe a genannten Person oder Organisation gechartert oder angemietet wurden.
-
-18
-
-Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
-(AS 2015 45).
-
-9
-
-946.231.172.7
-
-Aussenhandel
-
 5 Versicherungs-
 
 oder Rückversicherungsvereinbarungen, die vor Inkrafttreten
 dieser Verordnung geschlossen wurden, dürfen erfüllt werden.
 
 4. Abschnitt: Weitere Beschränkungen
-Art. 1519
+Art. 1521
 
 Verbote betreffend den Luftverkehr
 
@@ -653,7 +676,21 @@ Flüge gesperrt.
 Frachtflüge gesperrt, ausgenommen sind gemischte Passagier- und Frachtflüge.
 3 Flüge zu humanitären Zwecken sind gestattet.
 
-Art. 1620
+20
+21
+
+10
+
+Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
+(AS 2015 45).
+Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012
+(AS 2013 55).
+
+Massnahmen gegenüber Syrien. V
+
+Art. 1622
+
+946.231.172.7
 
 Verbot der Erfüllung bestimmter Forderungen
 
@@ -685,13 +722,7 @@ Ein- und Durchreiseverbot
 1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den in
 
 Anhang 7 aufgeführten natürlichen Personen verboten.
-2 Das Staatssekretariat für Migration (SEM)21 kann Ausnahmen gewähren:
-
-19
-20
-21
-
-10
+2 Das Staatssekretariat für Migration (SEM)23 kann Ausnahmen gewähren:
 
 a.
 
@@ -705,19 +736,8 @@ c.
 
 zur Wahrung schweizerischer Interessen.
 
-Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012
-(AS 2013 55).
-Fassung gemäss Ziff. I der v vom 11. Febr. 2015, in Kraft seit 11. Febr. 2015
-(AS 2015 639).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-
-Massnahmen gegenüber Syrien. V
-
-946.231.172.7
-
 5. Abschnitt: Vollzug und Strafbestimmungen
-Art. 1822
+Art. 1824
 
 Kontrolle und Vollzug
 
@@ -732,6 +752,25 @@ Artikel 15.
 
 Artikel 9a.
 5 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
+
+22
+23
+
+24
+
+Fassung gemäss Ziff. I der v vom 11. Febr. 2015, in Kraft seit 11. Febr. 2015
+(AS 2015 639).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
+(AS 2015 45).
+
+11
+
+946.231.172.7
+
+Aussenhandel
+
 6 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sper-
 
 rung wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die
@@ -757,19 +796,8 @@ Strafbestimmungen
 
 dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-22
-
-Fassung gemäss Ziff. I der V vom 17. Dez. 2014, in Kraft seit 17. Dez. 2014
-(AS 2015 45).
-
-11
-
-946.231.172.7
-
-Aussenhandel
-
-6. Abschnitt: Veröffentlichung und Schlussbestimmungen23
-Art. 20a24
+6. Abschnitt: Veröffentlichung und Schlussbestimmungen25
+Art. 20a26
 
 Veröffentlichung
 
@@ -779,7 +807,7 @@ Art. 21
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. Mai 201125 über Massnahmen gegenüber Syrien wird
+Die Verordnung vom 18. Mai 201127 über Massnahmen gegenüber Syrien wird
 aufgehoben.
 Art. 22
 
@@ -787,9 +815,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 9. Juni 2012 in Kraft.
 
-23
-24
 25
+26
+27
 
 12
 
@@ -807,26 +835,26 @@ Anhang 1
 
 Güter, die zur internen Repression verwendet werden können
 
-26
-27
+28
+29
+
+30
 
 1
 
-Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 199826 (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 25. Juni 199727 (GKV) erfasst werden.
+Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 199828 (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 3. Juni 201629 (GKV)30 erfasst werden.
 
 2
 
 Fahrzeuge, ausgenommen für die Brandbekämpfung besonders konstruierte
 Fahrzeuge, wie folgt:
-2.1 mit einem Wasserwerfer ausgerüstete Fahrzeuge, besonders
-konstruiert oder geändert für die Bekämpfung von Ausschreitungen und
-Unruhen;
+2.1 mit einem Wasserwerfer ausgerüstete Fahrzeuge, besonders konstruiert
+oder geändert für die Bekämpfung von Ausschreitungen und Unruhen;
 2.2 Fahrzeuge, besonders konstruiert oder geändert für die Abgabe von
 Stromstössen zur Abwehr von Angreifern;
 2.3 Fahrzeuge, besonders konstruiert oder geändert für die Beseitigung von
 Barrikaden;
-2.4 Fahrzeuge, besonders konstruiert für den Transport oder die
-Überstellung von Strafgefangenen und/oder inhaftierten Personen;
+2.4 Fahrzeuge, besonders konstruiert für den Transport oder die Überstellung von Strafgefangenen und/oder inhaftierten Personen;
 2.5 Fahrzeuge und Anhänger, besonders konstruiert für die Errichtung mobiler Absperrungen;
 2.6 Bestandteile der in den Ziffern 2.1–2.5 aufgeführten Fahrzeuge, besonders konstruiert für die Bekämpfung von Ausschreitungen und Unruhen.
 
@@ -840,27 +868,23 @@ Ausgenommen sind Geräte und Ausrüstung, die in industriellen Produkten zur Anw
 3.2 Andere Explosivstoffe und dazugehörige Stoffe, wie folgt:
 a. Amatol;
 b. Nitrocellulose (mit mehr als 12,5 % Stickstoff)
+c. Nitroglykol;
+d. Pentaerythrittetranitrat (PETN);
+e. Pikrylchlorid;
 SR 514.511
-[AS 1997 1704, 1999 2471, 2000 187 Art. 21 Ziff. 11, 2002 349 Ziff. II, 2005 601 Anhang 7 Ziff. 4 3537, 2007 1469 Anhang 4 Ziff. 63, 2008 5525 Anhang 4 Ziff. II 3,
-2009 6937 Anhang 4 Ziff. II 22, 2011 3981, 2012 1703 Anhang 6 Ziff. II 1 1773 6781
-Beilage 2 Ziff. 4, 2014 2507 4553, 2016 493. AS 2016 2195 Art. 30]. Siehe heute: die V
-vom 3. Juni 2016 (SR 946.202.1).
-Anhang 3 GKV ist abrufbar unter folgender Internetadresse:
-www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
+SR 946.202.1.
+Anhang 3 GKV ist abrufbar unter folgender Internetadresse: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen >
+Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
+Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) auf den 1. Juli 2016 angepasst.
 
 13
 
 946.231.172.7
-c.
-d.
-e.
 f.
 
 Aussenhandel
 
-Nitroglykol;
-Pentaerythrittetranitrat (PETN);
-Pikrylchlorid;
 2,4,6-Trinitrotoluol (TNT).
 
 4
@@ -912,18 +936,19 @@ Schmerzen oder Leiden zu verursachen.
 11.3 Daumenschellen und Daumenschrauben, einschliesslich gezackter
 Daumenschellen.
 12 Tragbare Elektroschockgeräte, einschliesslich Elektroschock-Schlagstöcken,
-Elektroschock-Schilden, Elektroschockern (Paralysern) und Elektroschock14
+Elektroschock-Schilden, Elektroschockern (Paralysern) und ElektroschockPfeilwaffen, die eine Leerlaufspannung von mehr als 10 000 Volt haben und
+die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
+
+14
 
 Massnahmen gegenüber Syrien. V
 
 946.231.172.7
 
-Pfeilwaffen, die eine Leerlaufspannung von mehr als 10 000 Volt haben und
-die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
 Nicht erfasst sind einzelne Elektroschockgeräte, wenn diese zum persönlichen Schutz mitgeführt werden.
 13 Substanzen zur Bekämpfung von Ausschreitungen und Unruhen oder zum
-Selbstschutz sowie dazugehörige tragbare Ausbringungsausrüstung,
-wie folgt:
+Selbstschutz sowie dazugehörige tragbare Ausbringungsausrüstung, wie
+folgt:
 13.1 tragbare Geräte zur Bekämpfung von Ausschreitungen und Unruhen
 oder zum Selbstschutz durch Verabreichung oder Verbreitung einer
 handlungsunfähig machenden chemischen Substanz, die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
@@ -1104,7 +1129,7 @@ Spezifikation 10A des American Petroleum Institute oder die ISO-Norm 10426 für
 Zemente und Materialien für die Zementation von Erdöl- und Erdgasbohrlöchern.
 3. Korrosionshemmer, Mittel zur Emulsionsbehandlung, Entschäumer und andere
 Chemikalien, besonders formuliert zur Verwendung bei Ölbohrungen und bei der
-Erstverarbeitung von aus einem Erdöl- und/oder Erdgasbohrloch gefördertem Rohöl.
+Erstverarbeitung von aus einem Erdöl- und/oder Erdgasbohrloch gefördertem Rohöl
 
 1. D. Software
 1. «Software», besonders entwickelt zur Erfassung und Auswertung von Daten aus
@@ -1301,14 +1326,14 @@ Leistung von mehr als 3 MW oder 5000 kVA
 Massnahmen gegenüber Syrien. V
 
 946.231.172.7
-Anhang 528
+Anhang 531
 (Art. 6 Abs. 1)
 
 Ausrüstung, Technologie und Software zu
 Überwachungszwecken
 1. Ausrüstungen
 
-28
+31
 
 –
 
@@ -1471,7 +1496,7 @@ zur Wiedergewinnung von Edelmetallen verwendet werden.
 
 Aussenhandel
 
-Anhang 729
+Anhang 732
 (Art. 10 Abs. 1 und 17 Abs. 1)
 
 Natürliche Personen, gegen die sich die Finanzsanktionen und
@@ -1479,7 +1504,7 @@ das Ein- und Durchreiseverbot richten, sowie
 Unternehmen und Organisationen, gegen die sich die
 Finanzsanktionen richten
 
-29
+32
 
 28
 
@@ -1491,7 +1516,7 @@ werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusamme
 Massnahmen gegenüber Syrien. V
 
 946.231.172.7
-Anhang 830
+Anhang 833
 (Art. 9)
 
 Luxusgüter
@@ -1547,7 +1572,7 @@ ex 9370
 6911 10 00,
 ex 6912 00 30,
 ex 6912 00 50
-30
+33
 
 Zigarren und Zigarillos mit einem Verkaufspreis von mehr als
 Fr. 15.–/Stück
@@ -1697,7 +1722,7 @@ betriebene Spiele mit einem Verkaufspreis von mehr als Fr. 600.–/Stück
 
 Aussenhandel
 
-Anhang 931
+Anhang 934
 (Art. 9a Abs. 1)
 
 Kulturgüter
@@ -1767,7 +1792,7 @@ gedruckte Landkarten, die älter als 200 Jahre sind;
 Archive aller Art, mit Archivalien, die älter als 50 Jahre sind, auf allen
 Trägern;
 
-31
+34
 
 32
 
@@ -1817,7 +1842,7 @@ b. mehr als 100 Jahre alte Antiquitäten.
 
 Aussenhandel
 
-Anhang 1032
+Anhang 1035
 (Art. 4a)
 
 Flugturbinenkraftstoffe und Kraftstoffzusätze
@@ -1863,7 +1888,7 @@ Mineralien von mindestens 70 GHT).
 3811 29 00
 3811 90 90
 
-32
+35
 
 34
 
