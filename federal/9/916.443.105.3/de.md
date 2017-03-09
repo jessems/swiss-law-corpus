@@ -4,8 +4,8 @@ sr: "916.443.105.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/40"
 title: "Verordnung des BLV vom 15. Januar 2015 über Massnahmen zur Verhinderung der Einschleppung des Kleinen Beutenkäfers aus Italien"
 lang: "de"
-version: "2015-01-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/40/20150116/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-40-20150116-de-pdf-a.pdf"
+version: "2017-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/40/20170310/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-40-20170310-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 des Kleinen Beutenkäfers aus Italien
-vom 15. Januar 2015 (Stand am 16. Januar 2015)
+vom 15. Januar 2015 (Stand am 10. März 2017)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -57,16 +57,13 @@ Art. 3
 
 Inkrafttreten
 
-Diese Verordnung tritt am 16. Januar 2015 in Kraft.3
+Diese Verordnung tritt am 16. Januar 2015 in Kraft.
 
 AS 2015 329
 1
 SR 916.40
 2
 SR 916.443.10
-3
-Diese Verordnung wurde am 15. Jan. 2015 vorerst im ausserordentlichen Verfahren
-veröffentlicht (Art. 7 Abs. 3 PublG; SR 170.512).
 
 1
 
@@ -74,14 +71,18 @@ veröffentlicht (Art. 7 Abs. 3 PublG; SR 170.512).
 
 Landwirtschaftliche Produktion
 
-Anhang
+Anhang3
 (Art. 2)
 
-Schutzzonen
-Folgende Gebiete in Italien sind als Schutzzonen definiert worden:
+Schutzzone
+Folgendes Gebiet in Italien ist als «Schutzzone» definiert worden:
 Gebiet
 
 Kalabrien: gesamte Region
-Sizilien: gesamte Region
+
+3
 
 2
+
+Fassung gemäss Ziff. I der V des BLV vom 8. März 2017, in Kraft seit 10. März 2017
+(AS 2017 701).
