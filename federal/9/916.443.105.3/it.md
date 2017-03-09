@@ -4,8 +4,8 @@ sr: "916.443.105.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/40"
 title: "Ordinanza dell'USAV del 15 gennaio 2015 che istituisce provvedimenti per evitare l'introduzione del piccolo coleottero dell'alveare dall'Italia"
 lang: "it"
-version: "2015-01-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/40/20150116/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-40-20150116-it-pdf-a.pdf"
+version: "2017-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/40/20170310/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-40-20170310-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza dell’USAV
 che istituisce provvedimenti per evitare l’introduzione
 del piccolo scarabeo dell’alveare dall’Italia
-del 15 gennaio 2015 (Stato 16 gennaio 2015)
+del 15 gennaio 2015 (Stato 10 marzo 2017)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -72,14 +72,18 @@ RS 916.443.10
 
 Produzione agricola
 
-Allegato
+Allegato3
 (art. 2)
 
-Zone di protezione
-Sono state definite zone di protezione le seguenti aree dell’Italia:
+Zona di protezione
+È stata definita «zona di protezione» la seguente area dell’Italia:
 Area comprendente
 
 Regione Calabria: l’intera regione
-Regione Sicilia: l’intera regione
+
+3
 
 2
+
+Nuovo testo giusta il n. I dell’O dell’USAV dell’8 mar. 2017, in vigore dal 10 mar. 2017
+(RU 2017 701).
