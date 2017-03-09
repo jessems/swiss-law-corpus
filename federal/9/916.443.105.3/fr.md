@@ -4,8 +4,8 @@ sr: "916.443.105.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/40"
 title: "Ordonnance de l'OSAV du 15 janvier 2015 instituant des mesures destinées à prévenir l'introduction en Suisse du petit coléoptère des ruches en provenance d'Italie"
 lang: "fr"
-version: "2015-01-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/40/20150116/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-40-20150116-fr-pdf-a.pdf"
+version: "2017-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/40/20170310/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-40-20170310-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir
 l’introduction en Suisse du petit coléoptère des ruches
 en provenance d’Italie
-du 15 janvier 2015 (Etat le 16 janvier 2015)
+du 15 janvier 2015 (Etat le 10 mars 2017)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -72,14 +72,18 @@ RS 916.443.10
 
 Production agricole
 
-Annexe
+Annexe3
 (art. 2)
 
-Zones de protection
-Sont classées «zone de protection» les zones d’Italie suivantes:
+Zone de protection
+Est classée «zone de protection» la zone d’Italie suivante:
 Zone concernée
 
 Région de la Calabre: toute la région
-Région de la Sicile: toute la région
+
+3
 
 2
+
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 8 mars 2017, en vigueur depuis le
+10 mars 2017 (RO 2017 701).
