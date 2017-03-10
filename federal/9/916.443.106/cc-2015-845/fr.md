@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2017-02-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170210/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170210-fr-pdf-a.pdf"
+version: "2017-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170311/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170311-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 916.443.106
 Ordonnance du DFI
-réglant les échanges d’importation, de transit et
-d’exportation d’animaux et de produits animaux
+réglant les échanges d’importation, de transit
+et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 10 février 2017)
+du 18 novembre 2015 (Etat le 11 mars 2017)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -261,8 +261,8 @@ du 14 janv. 2016 (RO 2016 55), du 30 mars 2016 (RO 2016 1045), (RO 2016 1047),
 du 27 mai 2016 (RO 2016 1661), du 11 juil. 2016 (RO 2016 2557), du 11 août 2016
 (RO 2016 2911), du 11 oct. 2016 (RO 2016 3437), du 13 oct. 2016 (RO 2016 3441),
 du 3 nov. 2016 (RO 2016 3701), du 31 oct. 2016 (RO 2016 3697), du 4 janv. 2017
-(RO 2017 107), du 30 janv. 2017 (RO 2017 471) et du 8 fév. 2017, en vigueur depuis le
-10 fév. 2017 (RO 2017 515).
+(RO 2017 107), du 30 janv. 2017 (RO 2017 471), du 8 fév. 2017 (RO 2017 515) et du
+9 mars 2017, en vigueur depuis le 11 mars 2017 (RO 2017 703).
 
 4
 
@@ -806,8 +806,7 @@ ou territoires en provenance desquels l’introduction dans l’Union
 européenne de certains animaux et viandes fraîches est autorisée, et
 définissant les exigences applicables en matière de certification
 vétérinaire, JO L 73 du 20.3.2010, p. 1; modifié en dernier lieu par
-le règlement d’exécution (UE) 2016/1832, JO L 204 du 18.10.2016,
-p. 13.
+le règlement d’exécution (UE) 2017/384, JO L 59 du 7.3.2017, p. 3.
 
 60. Règlement (CE)
 no 605/2010
@@ -1026,6 +1025,14 @@ matière de certification, modifiant le règlement (CE) no 2074/2005 et
 abrogeant la décision 2003/812/CE, JO L 126 du 14.5.2016, p. 13;
 modifié en dernier lieu par le règlement d’exécution (UE)
 no 2016/1793, JO L 274 du 11.10.2016, p 48.
+
+83. Règlement (UE)
+2017/185
+
+Règlement (UE) 2017/185 de la Commission du 2 février 2017 portant
+dispositions d'application transitoires pour certaines dispositions des
+règlements du Parlement européen et du Conseil (CE) no 853/2004 et
+(CE) no 854/2004, JO L 29 du 3.2.2017, p. 21.
 
 13
 

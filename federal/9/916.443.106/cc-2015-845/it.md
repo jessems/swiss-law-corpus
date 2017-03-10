@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2017-02-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170210/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170210-it-pdf-a.pdf"
+version: "2017-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170311/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170311-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 10 febbraio 2017)
+del 18 novembre 2015 (Stato 11 marzo 2017)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -248,6 +248,28 @@ di cui all’allegato A, sezione I, della direttiva 90/425/CEE, GU L 268
 del 14.9.1992, pag. 54; modificata da ultimo dal regolamento di
 esecuzione (UE) n. 846/2014, GU L 232 del 5.8.2014, pag. 5.
 
+4
+
+Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
+14 gen. 2016 (RU 2016 55), del 30 mar. 2016 (RU 2016 1045), del 27 mag. 2016 (RU
+2016 1661), dell’11 lug. 2016 (RU 2016 2557), dell’11 ago. 2016 (RU 2016 2911),
+dell’11 ott. 2016 (RU 2016 3437), del 13 ott. 2016 (RU 2016 3441), del 3 nov. 2016 (RU
+2016 3701), del 31 ott. 2016 (RU 2016 3697), del 4 gen. 2017 (RU 2017 107), del 30 gen.
+2017 (RU 2017 471), dell’8 feb. 2017 (RU 2017 515) e del 9 mar. 2017, in vigore dall’11
+mar. 2017 (RU 2017 703).
+
+4
+
+Importazione, transito ed esportazione di animali
+e prodotti animali nel traffico con Paesi terzi. O del DFI
+
+916.443.106
+
+Atto normativo di base UE
+
+Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
+date di pubblicazione
+
 6.
 
 Direttiva
@@ -261,27 +283,6 @@ all’allegato A, capitolo I, della direttiva 89/662/CEE e, per quanto
 riguarda i patogeni, alla direttiva 90/425/CEE, GU L 62 del 15.3.1993,
 pag. 49; modificata da ultimo dalla direttiva 2004/41/CE, versione
 della GU L 195 del 2.6.2004, pag. 12.
-
-4
-
-Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
-14 gen. 2016 (RU 2016 55), del 30 mar. 2016 (RU 2016 1045), del 27 mag. 2016 (RU
-2016 1661), dell’11 lug. 2016 (RU 2016 2557), dell’11 ago. 2016 (RU 2016 2911),
-dell’11 ott. 2016 (RU 2016 3437), del 13 ott. 2016 (RU 2016 3441), del 3 nov. 2016 (RU
-2016 3701), del 31 ott. 2016 (RU 2016 3697), del 4 gen. 2017 (RU 2017 107), del 30 gen.
-2017 (RU 2017 471) e dell’8 feb. 2017, in vigore dal 10 feb. 2017 (RU 2017 515).
-
-4
-
-Importazione, transito ed esportazione di animali
-e prodotti animali nel traffico con Paesi terzi. O del DFI
-
-916.443.106
-
-Atto normativo di base UE
-
-Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
-date di pubblicazione
 
 7.
 
@@ -347,24 +348,24 @@ del 23.9.2000, pag. 19; modificata da ultimo dalla decisione di esecuzione (UE) 
 siglio, del 22 maggio 2001, recante disposizioni per la prevenzione,
 il controllo e l’eradicazione di alcune encefalopatie spongiformi trasmissibili, GU L 147 del 31.5.2001, pag. 1; modificato da ultimo dal
 regolamento (UE) 2017/110, GU L 18 del 24.01.2017, pag. 42.
+
+5
+
+916.443.106
+
+Atto normativo di base UE
+
+Produzione agricola
+
+Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
+date di pubblicazione
+
 14. Regolamento (CE) Regolamento (CE) n. 178/2002 del Parlamento europeo e del Consin. 178/2002
 glio, del 28 gennaio 2002, che stabilisce i principi e i requisiti generali
 della legislazione alimentare, istituisce l’Autorità europea per la
 sicurezza alimentare e fissa procedure nel campo della sicurezza
 alimentare, GU L 31 del 1.2.2002, pag. 1; modificato da ultimo dal
 regolamento (UE) n. 652/2014, GU L 189 del 27.6.2014, pag. 1.
-
-5
-
-916.443.106
-
-Produzione agricola
-
-Atto normativo di base UE
-
-Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
-date di pubblicazione
-
 15. Decisione
 2002/805/CE
 
@@ -417,12 +418,24 @@ n. 517/2013, GU L 158 del. 10.6.2013, p. 1.
 23. Decisione
 2003/845/CE
 
+6
+
 Decisione 2003/845/CE della Commissione, del 5 dicembre 2003,
 recante misure di protezione contro la febbre catarrale degli ovini per
 le importazioni di alcuni animali, del loro sperma, dei loro ovuli e dei
 loro embrioni provenienti dall’Albania, dall’ex Repubblica iugoslava
 di Macedonia e dalla Serbia e Montenegro, versione di GU L 321 del
 6.12.2003, pag. 61.
+
+Importazione, transito ed esportazione di animali
+e prodotti animali nel traffico con Paesi terzi. O del DFI
+
+916.443.106
+
+Atto normativo di base UE
+
+Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
+date di pubblicazione
 
 24. Decisione
 2004/211/CE
@@ -433,18 +446,6 @@ terzi da cui gli Stati membri autorizzano le importazioni di equidi vivi
 nonché di sperma, ovuli ed embrioni della specie equina e che modifica le decisioni 93/195/CEE e 94/63/CE, GU L 73 dell’11.3.2004,
 pag. 1; modificata da ultimo dalla decisione di esecuzione (UE)
 2017/99, GU L 16 del 20.01.2017, pag. 44.
-
-6
-
-Importazione, transito ed esportazione di animali
-e prodotti animali nel traffico con Paesi terzi. O del DFI
-
-Atto normativo di base UE
-
-916.443.106
-
-Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
-date di pubblicazione
 
 25. Regolamento (CE) Regolamento (CE) n. 136/2004 della Commissione, del 22 gennaio
 n. 136/2004
@@ -492,6 +493,18 @@ correlate che modifica le direttive 64/432/CEE e 93/119/CE e il
 regolamento (CE) n. 1255/97, versione della GU L 3 del 5.1.2005,
 pag. 1.
 31. ...
+
+7
+
+916.443.106
+
+Produzione agricola
+
+Atto normativo di base UE
+
+Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
+date di pubblicazione
+
 32. Decisione
 2005/290/CE
 
@@ -506,18 +519,6 @@ GU L 247 del 24.9.2011, pag. 32.
 n. 2073/2005
 2005, sui criteri microbiologici applicabili ai prodotti alimentari,
 GU L 338 del 22.12.2005, pag. 1; modificato da ultimo dal regolamento (UE) 2015/2285, GU L 323 del 9.12.2015, pag. 2.
-
-7
-
-916.443.106
-
-Atto normativo di base UE
-
-Produzione agricola
-
-Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
-date di pubblicazione
-
 34. Regolamento (CE) Regolamento (CE) n. 2074/2005 della Commissione, del
 n. 2074/2005
 5 dicembre 2005, recante modalità di attuazione relative a taluni
@@ -572,6 +573,18 @@ malattie, GU L 328 del 24.11.2006, pag. 14; modificata da ultimo
 dalla direttiva di esecuzione 2014/22/UE, GU L 44 del 14.2.2014,
 pag. 45.
 
+8
+
+Importazione, transito ed esportazione di animali
+e prodotti animali nel traffico con Paesi terzi. O del DFI
+
+916.443.106
+
+Atto normativo di base UE
+
+Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
+date di pubblicazione
+
 40. Decisione
 2006/766/CE
 
@@ -589,18 +602,6 @@ Decisione 2007/25/CE della Commissione, del 22 dicembre 2006,
 relativa a talune misure di protezione contro l’influenza aviaria ad alta
 patogenicità e ai movimenti di volatili al seguito dei rispettivi proprietari all’interno della Comunità, GU L 8 del 13.1.2007, pag. 29; modificata da ultimo dalla decisione di esecuzione (UE) 2015/2225,
 GU L 316 del 2.12.2015, pag. 14.
-
-8
-
-Importazione, transito ed esportazione di animali
-e prodotti animali nel traffico con Paesi terzi. O del DFI
-
-916.443.106
-
-Atto normativo di base UE
-
-Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
-date di pubblicazione
 
 42. Decisione
 2007/82/CE
@@ -654,6 +655,17 @@ Decisione 2008/698/CE della Commissione, dell’8 agosto 2008,
 relativa all’ammissione temporanea e alle importazioni nella Comunità di cavalli registrati in provenienza dal Sudafrica, versione della GU
 L 235 del 2.9.2008, pag. 16.
 
+9
+
+916.443.106
+
+Atto normativo di base UE
+
+Produzione agricola
+
+Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
+date di pubblicazione
+
 49. Regolamento (CE) Regolamento (CE) n. 798/2008 della Commissione,
 n. 798/2008
 dell’8 agosto 2008, che istituisce un elenco di paesi terzi, loro territori,
@@ -679,17 +691,6 @@ recante modalità di applicazione della direttiva 2006/88/CE del
 Consiglio per quanto riguarda le prescrizioni in materia di quarantena
 degli animali d’acquacoltura, versione della GU L 337 del 16.12.2008,
 pag. 94.
-
-9
-
-916.443.106
-
-Atto normativo di base UE
-
-Produzione agricola
-
-Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
-date di pubblicazione
 
 52. Regolamento (CE) Regolamento (CE) n. 1251/2008 della Commissione, del
 n. 1251/2008
@@ -722,11 +723,23 @@ sui sottoprodotti di origine animale), GU L 300 del 14.11.2009, pag.
 56. Direttiva
 2009/156/CE
 
+10
+
 Direttiva 2009/156/CE del Consiglio, del 30 novembre 2009, relativa
 alle condizioni di polizia sanitaria che disciplinano i movimenti di
 equidi e le importazioni di equidi in provenienza dai paesi terzi,
 GU L 192 del 23.7.2010, pag. 1; modificata da ultimo dalla decisione
 di esecuzione (UE) 2016/1840, GU L 280 del 18.10.2016, pag. 33.
+
+Importazione, transito ed esportazione di animali
+e prodotti animali nel traffico con Paesi terzi. O del DFI
+
+916.443.106
+
+Atto normativo di base UE
+
+Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
+date di pubblicazione
 
 57. Direttiva
 2009/158/CE
@@ -750,22 +763,9 @@ n. 206/2010
 12 marzo 2010, che istituisce elenchi di paesi terzi, territori o loro
 parti autorizzati a introdurre nell’Unione europea determinati animali
 e carni fresche e che definisce le condizioni di certificazione
-veterinaria, GU L 73 del 20.3.2010, pag. 1; modificato da ultimo
-dal regolamento di esecuzione (UE) 2016/1832, GU L 280 del
-18.10.2016, pag. 13.
-
-10
-
-Importazione, transito ed esportazione di animali
-e prodotti animali nel traffico con Paesi terzi. O del DFI
-
-Atto normativo di base UE
-
-916.443.106
-
-Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
-date di pubblicazione
-
+veterinaria, GU L 73 del 20.3.2010, pag. 1; modificato da ultimo dal
+regolamento di esecuzione (UE) 2017/384, GU L 59 del 7.3.2017,
+pag. 3.
 60. Regolamento (UE) Regolamento (UE) n. 605/2010 della Commissione, del 2 luglio 2010,
 n. 605/2010
 che stabilisce le condizioni sanitarie e di polizia sanitaria e la certificazione veterinaria per l’introduzione nell’Unione europea di latte
@@ -810,6 +810,18 @@ del Consiglio per quanto riguarda taluni campioni e articoli non
 sottoposti a controlli veterinari alla frontiera, GU L 54 del 26.2.2011,
 pag. 1, modificato da ultimo dal regolamento (UE) 2015/9, GU L 3
 del 7.1.2015, pag. 10.
+
+11
+
+916.443.106
+
+Produzione agricola
+
+Atto normativo di base UE
+
+Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
+date di pubblicazione
+
 65. Decisione
 2011/163/UE
 
@@ -835,18 +847,6 @@ transito attraverso di essa di alcuni prodotti composti e che modifica la
 decisione 2007/275/CE nonché il regolamento (CE) n. 1162/2009,
 GU L 12 del 14.1.2012, pag. 1; modificato da ultimo dal regolamento
 di esecuzione (UE) n. 468/2012, GU L 144 del 5.6.2012, pag. 1.
-
-11
-
-916.443.106
-
-Produzione agricola
-
-Atto normativo di base UE
-
-Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
-date di pubblicazione
-
 68. Decisione di
 esecuzione
 2012/137/UE
@@ -899,6 +899,18 @@ importazioni a tutela della loro indennità da tale malattia, GU L 273
 del 15.10.2013, pag. 38; modificata da ultimo dalla decisione di
 esecuzione (UE) 2015/266, GU L 45 del 19.2.2015, pag. 16.
 
+12
+
+Importazione, transito ed esportazione di animali
+e prodotti animali nel traffico con Paesi terzi. O del DFI
+
+916.443.106
+
+Atto normativo di base UE
+
+Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
+date di pubblicazione
+
 73. Decisione di
 esecuzione
 2013/519/UE
@@ -931,18 +943,6 @@ certificato sanitario per l’importazione nell’Unione di partite di
 animali vivi e di prodotti di origine animale dalla Nuova Zelanda e
 che abroga la decisione 2003/56/CE, versione della GU L 277 del
 22.10.2015, pag. 32.
-
-12
-
-Importazione, transito ed esportazione di animali
-e prodotti animali nel traffico con Paesi terzi. O del DFI
-
-916.443.106
-
-Atto normativo di base UE
-
-Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
-date di pubblicazione
 
 80. Decisione di
 esecuzione (UE)
@@ -977,6 +977,12 @@ certificati, recante modifica del regolamento (CE) n. 2074/2005 e
 abrogazione della decisione 2003/812/CE, GU L 126 del 14.5.2016,
 pag. 13; modificato da ultimo dal regolamento di esecuzione (UE)
 2016/1793, GU L 274 del 11.10.2016, pag. 48.
+
+83. Regolamento (UE) Regolamento (UE) 2017/185 della Commissione, del 2 febbraio 2017,
+2017/185
+che stabilisce disposizioni transitorie per l'applicazione di determinate
+disposizioni dei regolamenti (CE) n. 853/2004 e (CE) n. 854/2004 del
+Parlamento europeo e del Consiglio, GU L 29 del 3.2.2017, pag. 21.
 
 13
 
