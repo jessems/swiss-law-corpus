@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "431.1.14"
 title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2017/18"
 lang: "fr"
-version: "2017-01-10"
-source: "https://www.lexfind.ch/tolv/32317/fr"
+version: "2017-03-14"
+source: "https://www.lexfind.ch/tolv/32321/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6626"
 format: "pdf"
 ---
@@ -21,8 +21,8 @@ Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 19 novembre 1997 sur l’Université ;
 Considérant :
 Le nombre de places disponibles dans les facultés de médecine suisses pour
-les études de médecine humaine et dentaire est limité depuis des années, en
-particulier en raison des exigences inhérentes à la formation clinique.
+les études de médecine humaine est limité depuis des années, en particulier
+en raison des exigences inhérentes à la formation clinique.
 Comme il s’agit d’une profession réglementée sur le plan fédéral et
 essentielle pour le fonctionnement du système de santé national, il est
 prioritaire que la formation couvre les besoins propres du pays. Pour cette
@@ -54,11 +54,11 @@ Art. 1
 
 Champ d’application et but
 
-1 La présente ordonnance s’applique aux études de médecine humaine et
+1 La présente ordonnance s’applique aux études de médecine humaine à
 
-dentaire à l’Université de Fribourg pour l’année académique 2017/18.
-2 Elle règle la limitation de l’admission aux études de médecine humaine et
-dentaire des candidats et candidates étrangers.
+l’Université de Fribourg pour l’année académique 2017/18.
+2 Elle règle la limitation de l’admission aux études de médecine humaine
+des candidats et candidates étrangers.
 Art. 2
 
 Admission aux études de médecine
