@@ -4,8 +4,8 @@ sr: "0.424.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1955/695_713_721"
 title: "Übereinkommen vom 1. Juli 1953 zur Errichtung einer Europäischen Organisation für Kernforschung"
 lang: "de"
-version: "2004-07-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/695_713_721/20040720/de/pdf-a/fedlex-data-admin-ch-eli-cc-1955-695_713_721-20040720-de-pdf-a.pdf"
+version: "2017-03-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/695_713_721/20170314/de/pdf-a/fedlex-data-admin-ch-eli-cc-1955-695_713_721-20170314-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ In Kraft getreten für die Schweiz am 29. September 1954
 Geändert mit Wirkung ab 17. Januar 1971
 Änderung von der Bundesversammlung genehmigt am 2. Oktober 19693
 
-(Stand am 28. September 2004)
+(Stand am 14. März 2017)
 
 Die Vertragsstaaten dieses Übereinkommens,
 eingedenk der am 15. Februar 19524 in Genf zur Unterzeichnung aufgelegten Vereinbarung über die Bildung eines Rates von Vertretern europäischer Staaten zur
@@ -35,6 +35,7 @@ in dem Wunsche, nach Artikel III Absatz 2 der genannten Vereinbarung vom
 15. Februar 1952 ein Übereinkommen zur Errichtung einer Europäischen Organisation für Kernforschung zu schliessen, das die Gründung eines internationalen Laboratoriums zur Durchführung eines abgestimmten Programms rein wissenschaftlicher
 und grundlegender Forschung über Teilchen hoher Energie umfasst,
 haben folgendes vereinbart:
+
 Art. I
 
 Errichtung der Organisation
@@ -46,8 +47,7 @@ mit Zweidrittelmehrheit aller Mitgliedstaaten beschliesst, ihn an einen Ort zu v
 
 AS 1971 759; BBl 1953 II 821, 1969 I 953
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
-Ausgabe dieser Sammlung.
+Übersetzung des französischen Originaltexts.
 2
 AS 1955 693
 3
@@ -77,8 +77,9 @@ hoher Energie einschliesslich der kosmischen Strahlen. Zu jedem Laboratorium geh
 (i) ein oder mehrere Teilchenbeschleuniger;
 (ii) die Hilfsgeräte, die zur Durchführung der Forschungsprogramme mit
 den unter der Ziffer (i) genannten Anlagen erforderlich sind;
-(iii) die Gebäude, die zur Unterbringung der unter Ziffern (i) und (ii) genannten Ausrüstung sowie für die Verwaltung der Organisation und die
-Wahrnehmung ihrer sonstigen Aufgaben erforderlich sind;
+(iii) die Gebäude, die zur Unterbringung der unter Ziffern (i) und (ii)
+genannten Ausrüstung sowie für die Verwaltung der Organisation und
+die Wahrnehmung ihrer sonstigen Aufgaben erforderlich sind;
 (b) die Organisation und Förderung der internationalen Zusammenarbeit auf
 dem Gebiet der Kernforschung, und zwar auch ausserhalb der Laboratorien.
 Diese Zusammenarbeit kann insbesondere folgende Bereiche umfassen:
@@ -101,22 +102,24 @@ Protonen-Synchrotron für Energien von etwa 300 Gigaelektronenvolt
 
 2
 
-Europäische Organisation für Kernforschung – Übereinkommen
+Errichtung einer Europäischen Organisation für Kernforschung. Übereink.
 
 0.424.091
 
-4. Die in Ziffer 3 Buchstaben (c) und (d) genannten Programme bedürfen der Zustimmung des Rates mit Zweidrittelmehrheit aller Mitgliedstaaten. Gleichzeitig mit
-seiner Zustimmung legt der Rat das Programm fest und erlässt die für die ordnungsgemässe Durchführung des Programmes notwendigen verwaltungstechnischen,
-finanziellen und sonstigen Vorschriften.
+4. Die in Ziffer 3 Buchstaben (c) und (d) genannten Programme bedürfen der
+Zustimmung des Rates mit Zweidrittelmehrheit aller Mitgliedstaaten. Gleichzeitig
+mit seiner Zustimmung legt der Rat das Programm fest und erlässt die für die ordnungsgemässe Durchführung des Programmes notwendigen verwaltungstechnischen, finanziellen und sonstigen Vorschriften.
 5. Alle Änderungen an einem festgelegten Programm bedürfen der Zustimmung des
 Rates mit Zweidrittelmehrheit aller Mitgliedstaaten.
 6. Bis zu dem vom Rat mit Zweidrittelmehrheit aller Mitgliedstaaten festgesetzten
 Zeitpunkt der Inbetriebnahme des in Ziffer 3 Buchstabe (c) genannten Beschleunigers ist das in Ziffer 3 Buchstabe (a) genannte Programm das Grundprogramm der
 Organisation. Von diesem Zeitpunkt an wird das in Ziffer 3 Buchstabe (c) genannte
-Programm ebenfalls Teil des Grundprogramms, und der Rat kann mit Zweidrittelmehrheit aller Mitgliedstaaten beschliessen, dass das in Ziffer 3 Buchstabe (a) genannte Programm nicht mehr Teil des Grundprogramms sein soll, vorausgesetzt,
+Programm ebenfalls Teil des Grundprogramms, und der Rat kann mit Zweidrittelmehrheit aller Mitgliedstaaten beschliessen, dass das in Ziffer 3 Buchstabe (a)
+genannte Programm nicht mehr Teil des Grundprogramms sein soll, vorausgesetzt,
 dass kein an diesem Programm beteiligter Mitgliedstaat dagegen stimmt.
-7. Die Laboratorien arbeiten im Rahmen ihrer Arbeitsprogramme im grösstmöglichen Umfang mit Laboratorien und Einrichtungen in den Hoheitsgebieten der Mitgliedstaaten zusammen. Soweit es sich mit den Zwecken der Organisation vereinbaren lässt, haben die Laboratorien bestrebt zu sein, Forschungsarbeiten zu vermeiden,
-die bereits in den genannten Laboratorien oder Einrichtungen durchgeführt werden.
+7. Die Laboratorien arbeiten im Rahmen ihrer Arbeitsprogramme im grösstmöglichen Umfang mit Laboratorien und Einrichtungen in den Hoheitsgebieten der
+Mitgliedstaaten zusammen. Soweit es sich mit den Zwecken der Organisation vereinbaren lässt, haben die Laboratorien bestrebt zu sein, Forschungsarbeiten zu vermeiden, die bereits in den genannten Laboratorien oder Einrichtungen durchgeführt
+werden.
 Art. III
 
 Bedingungen für die Mitgliedschaft
@@ -129,14 +132,13 @@ XV, XVI und XVII Vertragsparteien dieses Übereinkommens werden.
 Beschluss aller Mitgliedstaaten zur Organisation zulassen.
 (b) Wünscht ein Staat nach Massgabe des Buchstabens (a) Mitglied der Organisation zu werden, so setzt er den Präsidenten des Rates hiervon in Kenntnis.
 Der Präsident benachrichtigt alle Mitgliedstaaten von diesem Antrag, und
-zwar spätestens drei Monate bevor er im Rat erörtert wird. Die vom Rat zugelassenen Staaten können durch Beitritt zu diesem Übereinkommen nach
+zwar spätestens drei Monate bevor er im Rat erörtert wird. Die vom Rat
+zugelassenen Staaten können durch Beitritt zu diesem Übereinkommen nach
 Artikel XVII Mitglied der Organisation werden.
 3. Jeder Mitgliedstaat gibt dem Präsidenten des Rates schriftlich die Arbeitsprogramme bekannt, an denen er teilnehmen möchte. Ein Staat kann nicht Mitglied der
-Organisation werden oder bleiben, wenn er nicht mindestens an einem der
-Arbeitsprogramme teilnimmt die zum Grundprogramm gehören.
+Organisation werden oder bleiben, wenn er nicht mindestens an einem der Arbeitsprogramme teilnimmt die zum Grundprogramm gehören.
 4. Der Rat kann mit Zweidrittelmehrheit aller Mitgliedstaaten für die Beteiligung an
 einem Arbeitsprogramm eine anfängliche Mindestdauer festsetzen und zugleich die
-finanziellen Verpflichtungen begrenzen, die für dieses Programm während der
 5
 
 [AS 1955 751]
@@ -147,6 +149,7 @@ finanziellen Verpflichtungen begrenzen, die für dieses Programm während der
 
 Wissenschaft und Forschung
 
+finanziellen Verpflichtungen begrenzen, die für dieses Programm während der
 Mindestbeteiligungsdauer übernommen werden dürfen. Mit der gleichen Stimmenmehrheit kann der Rat eine Änderung der ursprünglich festgesetzten Mindestbeteiligungsdauer sowie der Ausgabenbegrenzung beschliessen, vorausgesetzt, dass kein
 an dem Programm teilnehmender Mitgliedstaat dagegen stimmt. Unter Beachtung
 der festgesetzten Mindestbeteiligungsdauer kann ein Mitgliedstaat jederzeit dem
@@ -179,10 +182,9 @@ bei Sitzungen des Rates von Beratern begleitet sein können.
 2. Vorbehaltlich dieses Übereinkommens hat der Rat
 (a) die Richtlinien für die Arbeit der Organisation auf wissenschaftlichem, technischem und verwaltungstechnischem Gebiet festzulegen;
 (b) die Arbeitsprogramme der Organisation zu genehmigen;
-
 4
 
-Europäische Organisation für Kernforschung – Übereinkommen
+Errichtung einer Europäischen Organisation für Kernforschung. Übereink.
 
 0.424.091
 
@@ -201,8 +203,9 @@ zusammen.
 Beschlüsse des Rates der einfachen Mehrheit der vertretenen und abstimmenden
 Mitgliedstaaten.
 6. Sieht dieses Übereinkommen oder das ihm beigefügte Finanzprotokoll vor, dass
-eine Angelegenheit der Zustimmung des Rates mit Zweidrittelmehrheit aller Mitgliedstaaten bedarf, und bezieht sich diese Angelegenheit unmittelbar auf ein Arbeitsprogramm, so muss die Mehrheit gleichzeitig eine Zweidrittelmehrheit aller an
-diesem Programm teilnehmenden Mitgliedstaaten sein.
+eine Angelegenheit der Zustimmung des Rates mit Zweidrittelmehrheit aller Mitgliedstaaten bedarf, und bezieht sich diese Angelegenheit unmittelbar auf ein
+Arbeitsprogramm, so muss die Mehrheit gleichzeitig eine Zweidrittelmehrheit aller
+an diesem Programm teilnehmenden Mitgliedstaaten sein.
 7. Soweit dieses Übereinkommen oder das ihm beigefügte Finanzprotokoll nicht
 vorsehen, dass die Zustimmung des Rates zu einer Angelegenheit der Einstimmigkeit oder der Zweidrittelmehrheit aller Mitgliedstaaten bedarf, ist ein Mitgliedstaat
 in Angelegenheiten, die in den vom Rat nach Artikel II festgelegten Rahmen eines
@@ -268,7 +271,7 @@ einer Zweidrittelmehrheit aller Mitgliedstaaten. Mit der gleichen Mehrheit kann 
 
 SR 0.424.091.1
 
-Europäische Organisation für Kernforschung – Übereinkommen
+Errichtung einer Europäischen Organisation für Kernforschung. Übereink.
 
 0.424.091
 
@@ -295,13 +298,14 @@ beigefügten Finanzprotokoll8 und in der Folge
 Mitgliedstaaten beschlossen werden, und zwar auf der Grundlage des durchschnittlichen Nettovolkseinkommens zu Faktorkosten eines jeden Mitgliedstaates während der letzten drei Jahre, für welche Statistiken vorliegen; hierbei gelten jedoch folgende Ausnahmen:
 (i) der Rat kann mit Zweidrittelmehrheit aller Mitgliedstaaten für jedes
 Arbeitsprogramm als Höchstgrenze einen Prozentsatz festsetzen, den
-ein Mitgliedstaat im Rahmen der Gesamtsumme der vom Rat festgesetzten Beiträge zur Deckung der jährlichen Kosten dieses Programms
-zu zahlen hat. Ein demgemäss festgesetzter Höchstsatz kann vom Rat
-mit der gleichen Mehrheit geändert werden, vorausgesetzt, dass kein an
-diesem Programm teilnehmender Mitgliedstaat dagegen stimmt;
+ein Mitgliedstaat im Rahmen der Gesamtsumme der vom Rat festgesetzten Beiträge zur Deckung der jährlichen Kosten dieses Programms zu zahlen hat. Ein demgemäss festgesetzter Höchstsatz kann
+vom Rat mit der gleichen Mehrheit geändert werden, vorausgesetzt,
+dass kein an diesem Programm teilnehmender Mitgliedstaat dagegen
+stimmt;
 (ii) der Rat kann mit Zweidrittelmehrheit aller Mitgliedstaaten beschliessen, die besonderen Verhältnisse eines Mitgliedstaates zu berücksichtigen und dessen Beitrag den Gegebenheiten anzupassen. Besondere
 Verhältnisse im Sinne dieser Bestimmung sind vor allem dann gegeben,
-wenn das Volkseinkommen je Kopf der Bevölkerung eines Mitgliedstaates niedriger ist als ein vom Rat mit der gleichen Mehrheit beschlossener Betrag.
+wenn das Volkseinkommen je Kopf der Bevölkerung eines Mitgliedstaates niedriger ist als ein vom Rat mit der gleichen Mehrheit
+beschlossener Betrag.
 2. Ist die Beteiligung der Organisation an einem nationalen oder multinationalen
 Vorhaben ein Arbeitsprogramm der Organisation, so gilt Ziffer 1, sofern nicht der
 Rat mit Zweidrittelmehrheit aller Mitgliedstaaten etwas anderes bestimmt.
@@ -352,7 +356,7 @@ diesen Mitgliedstaaten.
 
 8
 
-Europäische Organisation für Kernforschung – Übereinkommen
+Errichtung einer Europäischen Organisation für Kernforschung. Übereink.
 
 Art. X
 
@@ -368,11 +372,13 @@ dem Zeitpunkt in Kraft, an dem der Präsident des Rates von allen Mitgliedstaate
 eine Notifikation über die Annahme erhalten hat. Der Präsident setzt alle Mitgliedstaaten sowie den Generaldirektor der Organisation der Vereinten Nationen für
 Erziehung, Wissenschaft und Kultur von dem Zeitpunkt in Kenntnis, an dem die
 Änderung demnach in Kraft tritt.
-3. Der Rat kann das diesem Übereinkommen beigefügte Finanzprotokoll9 mit Zweidrittelmehrheit aller Mitgliedstaaten ändern, sofern diese Änderung nicht im Widerspruch zu dem Übereinkommen steht. Jede derartige Änderung tritt zu dem vom Rat
-mit der gleichen Mehrheit beschlossenen Zeitpunkt in Kraft. Der Präsident des Rates
-setzt alle Mitgliedstaaten und den Generaldirektor der Organisation der Vereinten
-Nationen für Erziehung, Wissenschaft und Kultur von jeder derartigen Änderung
-und von dem Zeitpunkt ihres Inkrafttretens in Kenntnis.
+3. Der Rat kann das diesem Übereinkommen beigefügte Finanzprotokoll9 mit
+Zweidrittelmehrheit aller Mitgliedstaaten ändern, sofern diese Änderung nicht im
+Widerspruch zu dem Übereinkommen steht. Jede derartige Änderung tritt zu dem
+vom Rat mit der gleichen Mehrheit beschlossenen Zeitpunkt in Kraft. Der Präsident
+des Rates setzt alle Mitgliedstaaten und den Generaldirektor der Organisation der
+Vereinten Nationen für Erziehung, Wissenschaft und Kultur von jeder derartigen
+Änderung und von dem Zeitpunkt ihres Inkrafttretens in Kenntnis.
 Art. XI
 
 Streitigkeiten
@@ -466,7 +472,7 @@ SR 0.424.091.1
 SR 0.424.091.1
 SR 0.424.091.1
 
-Europäische Organisation für Kernforschung – Übereinkommen
+Errichtung einer Europäischen Organisation für Kernforschung. Übereink.
 
 0.424.091
 
@@ -512,11 +518,13 @@ SR 0.120
 Wissenschaft und Forschung
 
 Geltungsbereich des Übereinkommens und des Finanzprotokolls
-am 20. Juli 2004
+am 14. März 201715
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+
+Inkrafttreten
 
 Belgien
 Bulgarien
@@ -525,12 +533,14 @@ Deutschland
 Finnland
 Frankreich
 Griechenland
+Israel
 Italien
 Niederlande
 Norwegen
 Österreich
 Polen
 Portugal
+Rumänien
 Schweden
 Schweiz
 Slowakei
@@ -540,89 +550,79 @@ Ungarn
 Vereinigtes Königreich
 
 19. Juli
+1954
 11. Juni
+1999 B
 5. April
-29. September
-28. Dezember
-29. September
+1954
+29. September 1954
+28. Dezember 1990 B
+29. September 1954
 7. Juli
+1954
+6. Januar
+2014 B
 24. Februar
+1955
 15. Juni
+1954
 4. Oktober
-10. November
+1954
+10. November 1959 B
 6. Juni
-21. November
+1991 B
+21. November 1985 B
+17. Juni
+2016 B
 15. Juli
+1954
 12. Februar
+1954
 2. August
-15. November
+1993 B
+15. November 1983 B
 30. Juli
+1993 B
 29. Juni
-30. Dezember
+1992 B
+30. Dezember 1953
+
+29. September 1954
+11. Juni
+1999
+29. September 1954
+29. September 1954
+28. Dezember 1990
+29. September 1954
+29. September 1954
+6. Januar
+2014
+24. Februar
+1955
+29. September 1954
+4. Oktober
+1954
+10. November 1959
+6. Juni
+1991
+21. November 1985
+17. Juni
+2016
+29. September 1954
+29. September 1954
+2. August
+1993
+15. November 1983
+30. Juli
+1993
+29. Juni
+1992
+29. September 1954
+
+15
 
 12
 
-In-Kraft-Treten
-
-1954
-1999 B
-1954
-1954
-1990 B
-1954
-1954
-1955
-1954
-1954
-1959 B
-1991 B
-1985 B
-1954
-1954
-1993 B
-1983 B
-1993 B
-1992 B
-1953
-
-29. September
-11. Juni
-29. September
-29. September
-28. Dezember
-29. September
-29. September
-24. Februar
-29. September
-4. Oktober
-10. November
-6. Juni
-21. November
-29. September
-29. September
-2. August
-15. November
-30. Juli
-29. Juni
-29. September
-
-1954
-1999
-1954
-1954
-1990
-1954
-1954
-1955
-1954
-1954
-1959
-1991
-1985
-1954
-1954
-1993
-1983
-1993
-1992
-1954
+AS 1971 759, 1984 226, 1986 513, 2004 4253, 2017 2101.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA www.eda.admin.ch/vertraege).

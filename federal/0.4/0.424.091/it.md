@@ -4,8 +4,8 @@ sr: "0.424.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1955/695_713_721"
 title: "Convenzione del 1<sup>o</sup> luglio 1953 per l'istituzione di un'Organizzazione europea per le Ricerche nucleari"
 lang: "it"
-version: "2004-07-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/695_713_721/20040720/it/pdf-a/fedlex-data-admin-ch-eli-cc-1955-695_713_721-20040720-it-pdf-a.pdf"
+version: "2017-03-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/695_713_721/20170314/it/pdf-a/fedlex-data-admin-ch-eli-cc-1955-695_713_721-20170314-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Entrata in vigore per la Svizzera il 29 settembre 1954
 Emendamento con effetto il 17 gennaio 1971
 Emendamento approvato dall’Assemblea federale il 2 ottobre 19693
 
-(Stato 28 settembre 2004)
+(Stato 14 marzo 2017)
 
 Gli Stati parti alla presente Convenzione,
 visto l’Accordo concernente l’istituzione di un Consiglio di rappresentanti di Stati
@@ -36,6 +36,7 @@ animati dal desiderio, conformemente al numero 2 dell’Articolo III dell’Acco
 15 febbraio 1952, di conchiudere una Convenzione per l’istituzione di un’Organizzazione europea per le Ricerche nucleari, la quale comprenda la creazione di un
 laboratorio internazionale allo scopo di eseguire un programma determinato di ricerche di natura puramente scientifica e fondamentale;
 hanno convenuto quanto segue:
+
 Art. I
 
 Istituzione dell’Organizzazione
@@ -47,22 +48,22 @@ dove è situato uno dei laboratori previsti nel paragrafo 2 lettera (a) dell’A
 quando il Consiglio menzionato nell’Articolo IV lo decida ulteriormente alla maggioranza di due terzi di tutti gli Stati Membri.
 
 RU 1971 758; FF 1953 II 821 ediz. ted. 849 ediz. franc., 1969 I 673
-1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
-2
+Dal testo originale francese.
 RU 1955 719
-3
 RU 1972 2608
-4
 [RU 1955 781]
+
+1
+2
+3
+4
 
 1
 
 0.424.091
 Art. II
 
-Scienza e cultura
+Scienza e ricerca
 
 Scopi
 
@@ -92,9 +93,9 @@ conoscenze e di completare la loro formazione professionale;
 essere fatte raccomandazioni;
 (iv) ricerche nel campo dei raggi cosmici.
 3. I programmi d’attività dell’Organizzazione sono:
-(a) il programma eseguito nel laboratorio di Ginevra, che comprende un sincrotrone a protoni per energie superiori a dieci miliardi d’elettroni-volt
-(1010 eV) e un sincrotrone-ciclotrone per energie di seicento milioni
-d’elettroni-volt (6×108 eV);
+(a) il programma eseguito nel laboratorio di Ginevra, che comprende un sincrotrone a protoni per energie superiori a dieci miliardi d’elettroni-volt (1010 eV)
+e un sincrotrone-ciclotrone per energie di seicento milioni d’elettroni-volt
+(6×108 eV);
 (b) il programma di costruzione e di funzionamento delle ciambelle intersecanti
 d’accumulazione collegate al sincrotrone a protoni previsto nel numero 3
 lettera a;
@@ -107,23 +108,21 @@ presente articolo.
 essere approvati dal Consiglio alla maggioranza di due terzi di tutti gli Stati Membri.
 2
 
-Organizzazione europea per le ricerche nucleari – Conv.
+Istituzione di un’Organizzazione europea per le Ricerche nucleari. Conv.
 
 0.424.091
 
 Il Consiglio, con la sua approvazione, definisce il programma ed emana le prescrizioni amministrative e finanziarie ed altre necessarie alla buona amministrazione del
 programma.
-5. Qualsiasi modificazione a un programma definito deve essere approvata dal
-Consiglio alla maggioranza di due terzi di tutti gli Stati Membri.
+5. Qualsiasi modificazione a un programma definito deve essere approvata dal Consiglio alla maggioranza di due terzi di tutti gli Stati Membri.
 6. L’acceleratore previsto nel paragrafo 3 lettera (c) del presente articolo verrà messo
 in azione il giorno stabilito dal Consiglio alla maggioranza di due terzi di tutti gli Stati
 Membri; nel frattempo il programma di base dell’Organizzazione è quello previsto al
 paragrafo 3 lettera (a). A contare dal giorno suddetto, il programma previsto nel
 paragrafo 3 lettera (c) diventa parte integrante del programma di base e il Consiglio
 può decidere, alla maggioranza di due terzi di tutti gli Stati Membri, che il programma
-previsto nel paragrafo 3 lettera (a), quando non venga fatta opposizione
-da uno Stato Membro partecipante al detto programma, sia tolto dal programma di
-base.
+previsto nel paragrafo 3 lettera (a), quando non venga fatta opposizione da uno Stato
+Membro partecipante al detto programma, sia tolto dal programma di base.
 7. Entro i limiti dei loro programmi d’attività, i laboratori collaborano nella misura
 del possibile con i laboratori e le istituzioni situati sul territorio degli Stati Membri.
 Per quanto gli scopi dell’Organizzazione lo permettano, i laboratori devono sforzarsi
@@ -136,25 +135,20 @@ Condizioni d’accessione
 presente Convenzione, come pure gli Stati che hanno contribuito in contanti o in
 natura al Consiglio istituito da detto Accordo e partecipato ai suoi lavori, possono
 diventare membri dell’Organizzazione, aderendo alla presente Convenzione conformemente alle disposizioni degli Articoli XV, XVI e XVII.
-2. (a)
-
-L’ammissione di altri Stati nell’Organizzazione è decisa all’unanimità di tutti
+2. (a) L’ammissione di altri Stati nell’Organizzazione è decisa all’unanimità di tutti
 gli Stati Membri del Consiglio indicato nell’Articolo IV.
-
 (b) Gli Stati che desiderano essere ammessi nell’Organizzazione in virtù della
 lettera (a) lo notificano al Presidente del Consiglio. Questi comunica la
 domanda agli Stati Membri almeno tre mesi prima del suo esame da parte del
-Consiglio. Gli Stati ammessi diventano membri dell’Organizzazione aderendo alla presente Convenzione conformemente alle disposizioni
-dell’Articolo XVII.
-3. Ogni Stato Membro indica per iscritto al Presidente del Consiglio a quali
-programmi d’attività intenda partecipare. Nessuno Stato è autorizzato a diventare o a
-rimanere membro dell’Organizzazione quando non partecipi almeno a uno dei
-programmi d’attività che compongono il programma di base.
+Consiglio. Gli Stati ammessi diventano membri dell’Organizzazione aderendo alla presente Convenzione conformemente alle disposizioni dell’Articolo XVII.
+3. Ogni Stato Membro indica per iscritto al Presidente del Consiglio a quali programmi d’attività intenda partecipare. Nessuno Stato è autorizzato a diventare o a
+rimanere membro dell’Organizzazione quando non partecipi almeno a uno dei programmi d’attività che compongono il programma di base.
 4. Il Consiglio può fissare, alla maggioranza di due terzi di tutti gli Stati Membri, un
 periodo minimo di partecipazione iniziale a un programma d’attività, come pure un
 limite alle spese cagionate dal programma nel corso di detto periodo. Il Consiglio, alla
 stessa maggioranza, può successivamente modificare il periodo e il limite così
 stabiliti, quando nessuno Stato Membro partecipante a tale programma si opponga
+alla modificazione. Alla scadenza di detto periodo, uno Stato Membro ha il diritto in
 5
 
 [RU 1955 781]
@@ -163,9 +157,8 @@ stabiliti, quando nessuno Stato Membro partecipante a tale programma si opponga
 
 0.424.091
 
-Scienza e cultura
+Scienza e ricerca
 
-alla modificazione. Alla scadenza di detto periodo, uno Stato Membro ha il diritto in
 ogni momento di notificare per iscritto al Presidente del Consiglio il suo ritiro dal
 programma; tale ritiro avrà effetto alla fine dell’esercizio finanziario successivo a
 quello nel corso del quale il ritiro è stato notificato, o in data successiva proposta dallo
@@ -175,8 +168,7 @@ Membri partecipanti a detto programma e riservate le disposizioni pertinenti di 
 programma è stato eseguito. L’attivo è ripartito tra gli Stati Membri partecipanti al
 programma al momento della sua conclusione, proporzionalmente all’importo dei
 contributi effettivamente versati da essi per detto programma. L’eccedenza passiva va
-a carico, se è il caso, degli stessi Stati, proporzionalmente ai loro contributi al
-programma fissati per l’esercizio finanziario corrente.
+a carico, se è il caso, degli stessi Stati, proporzionalmente ai loro contributi al programma fissati per l’esercizio finanziario corrente.
 6. Gli Stati Membri facilitano lo scambio di persone nonché delle informazioni
 scientifiche e tecniche utili alla continuazione delle attività dell’Organizzazione.
 Tuttavia, le disposizioni del presente paragrafo:
@@ -205,18 +197,17 @@ scientifico, tecnico e amministrativo;
 votanti, le parti del bilancio relative ai diversi programmi d’attività ed emana
 le prescrizioni finanziarie dell’Organizzazione conformemente al Protocollo
 finanziario allegato alla presente Convenzione6;
-
+(d) controlla le spese, approva e pubblica i conti annuali verificati dall’Organizzazione;
 6
 
 4
 
 RS 0.424.091.1
 
-Organizzazione europea per le ricerche nucleari – Conv.
+Istituzione di un’Organizzazione europea per le Ricerche nucleari. Conv.
 
 0.424.091
 
-(d) controlla le spese, approva e pubblica i conti annuali verificati dall’Organizzazione;
 (e) decide circa la composizione del personale;
 (f) pubblica uno o più rapporti annuali;
 (g) ha tutte le altre competenze e adempie tutti gli altri compiti necessari per
@@ -254,14 +245,15 @@ anno e non possono essere rieletti più di due volte consecutive.
 12. Il Consiglio istituisce un Comitato delle Direttive scientifiche e un Comitato delle
 finanze, come pure simili altri organi sussidiari necessari per il conseguimento degli
 scopi dell’Organizzazione e, segnatamente, per l’esecuzione e la coordinazione dei
+diversi programmi. L’istituzione e i compiti di tali organi sono decisi dal Consiglio
+alla maggioranza di due terzi di tutti gli Stati Membri. Gli organi sussidiari, riservate
+
 5
 
 0.424.091
 
-Scienza e cultura
+Scienza e ricerca
 
-diversi programmi. L’istituzione e i compiti di tali organi sono decisi dal Consiglio
-alla maggioranza di due terzi di tutti gli Stati Membri. Gli organi sussidiari, riservate
 le disposizioni della presente Convenzione e dell’annesso Protocollo finanziario,
 emanano un proprio regolamento interno.
 13. Prima del deposito dei loro strumenti di ratificazione o di accessione, gli Stati
@@ -278,8 +270,7 @@ Direttori generali e personale
 licenziare alla stessa maggioranza. Ogni Direttore generale è, riguardo al
 laboratorio da lui diretto, il funzionario esecutivo superiore dell’Organizzazione e la rappresenta nelle relazioni esterne. Per ciò che riguarda l’amministrazione finanziaria egli si conforma alle disposizioni del Protocollo
 finanziario allegato alla presente Convenzione7. Il Consiglio può, alla maggioranza di due terzi di tutti gli Stati Membri, delegare ai Direttori generali, la
-facoltà di agire in altri campi, separatamente o in comune, in nome
-dell’Organizzazione. Ogni Direttore generale sottopone un rapporto annuo al
+facoltà di agire in altri campi, separatamente o in comune, in nome dell’Organizzazione. Ogni Direttore generale sottopone un rapporto annuo al
 Consiglio e partecipa, senza diritto di voto, a tutte le sue riunioni.
 (b) Il Consiglio può differire la nomina di un Direttore generale fintanto che lo
 giudica opportuno, sia dopo l’entrata in vigore della presente Convenzione,
@@ -299,17 +290,17 @@ competente e sono soggette alle prescrizioni generali emanate dal Consiglio.
 4. Le responsabilità dei Direttori generali e del personale per quanto concerne
 l’Organizzazione sono di natura esclusivamente internazionale. Nell’adempimento
 dei loro compiti, essi non devono domandare né ricevere istruzioni da nessun Governo
+né da nessuna autorità estranea all’Organizzazione. Gli Stati Membri sono tenuti a
 7
 
 6
 
 RS 0.424.091.1
 
-Organizzazione europea per le ricerche nucleari – Conv.
+Istituzione di un’Organizzazione europea per le Ricerche nucleari. Conv.
 
 0.424.091
 
-né da nessuna autorità estranea all’Organizzazione. Gli Stati Membri sono tenuti a
 rispettare il carattere internazionale delle responsabilità dei Direttori generali e del
 personale e a non cercare di influire sull’esercizio delle loro funzioni.
 Art. VII
@@ -338,20 +329,12 @@ stessa maggioranza.
 2. Nel caso in cui la partecipazione dell’Organizzazione a un piano nazionale o plurinazionale costituisca un programma d’attività dell’Organizzazione, le disposizioni
 del paragrafo 1 del presente articolo sono applicabili, eccetto che il Consiglio decida
 altrimenti alla maggioranza di due terzi di tutti gli Stati Membri.
-3. I contributi che uno Stato Membro deve pagare in virtù del paragrafo 1 sono
-calcolati in funzione dei programmi ai quali esso partecipa e possono essere usati
-soltanto per questi programmi.
-4. (a)
+3. I contributi che uno Stato Membro deve pagare in virtù del paragrafo 1 sono calcolati in funzione dei programmi ai quali esso partecipa e possono essere usati soltanto per questi programmi.
+4. (a) Il Consiglio esigerà dagli Stati che diventeranno parti della presente Convenzione dopo il 31 dicembre 1954 che paghino, oltre ai loro contributi futuri
+per l’istituzione e a quelli per le spese correnti, un contributo speciale alle
+spese per l’istituzione, assunte in precedenza dall’Organizzazione per i programmi ai quali essi partecipano. Il Consiglio esige da qualsiasi Stato Membro un analogo contributo per qualsiasi programma al quale detto Stato cominci a partecipare successivamente. L’importo di questo contributo speciale
 
 8
-
-Il Consiglio esigerà dagli Stati che diventeranno parti della presente
-Convenzione dopo il 31 dicembre 1954 che paghino, oltre ai loro contributi
-futuri per l’istituzione e a quelli per le spese correnti, un contributo speciale
-alle spese per l’istituzione, assunte in precedenza dall’Organizzazione per i
-programmi ai quali essi partecipano. Il Consiglio esige da qualsiasi Stato
-Membro un analogo contributo per qualsiasi programma al quale detto Stato
-cominci a partecipare successivamente. L’importo di questo contributo
 
 RS 0.424.091.1
 
@@ -359,10 +342,10 @@ RS 0.424.091.1
 
 0.424.091
 
-Scienza e cultura
+Scienza e ricerca
 
-speciale sarà fissato dal Consiglio alla maggioranza di due terzi di tutti gli
-Stati Membri.
+sarà fissato dal Consiglio alla maggioranza di due terzi di tutti gli Stati
+Membri.
 (b) Tutti i contributi versati conformemente alle disposizioni della lettera (a)
 serviranno a ridurre i contributi degli altri Stati Membri per ognuno dei detti
 programmi.
@@ -384,12 +367,12 @@ Statuto giuridico
 
 L’Organizzazione gode, sul territorio metropolitano di ciascun Stato Membro, della
 capacità giuridica. L’Organizzazione, i rappresentanti degli Stati Membri al Consiglio, i membri degli organi sussidiari istituiti in virtù del paragrafo 12 dell’Articolo V,
-i Direttori generali e i membri del personale dell’Organizzazione godono, sul
-territorio metropolitano degli Stati Membri, ed entro i limiti degli accordi conchiusi
-dall’Organizzazione con ciascun Stato Membro interessato, dei privilegi e delle immunità considerati necessari per l’adempimento degli scopi dell’Organizzazione. Gli
-accordi conchiusi tra l’Organizzazione e gli Stati Membri sul territorio dei quali sono
-situati i laboratori devono contenere, oltre alle disposizioni relative ai privilegi e alle
-immunità, quelle necessarie per il disciplinamento dei rapporti particolari tra
+i Direttori generali e i membri del personale dell’Organizzazione godono, sul territorio metropolitano degli Stati Membri, ed entro i limiti degli accordi conchiusi
+dall’Organizzazione con ciascun Stato Membro interessato, dei privilegi e delle
+immunità considerati necessari per l’adempimento degli scopi dell’Organizzazione.
+Gli accordi conchiusi tra l’Organizzazione e gli Stati Membri sul territorio dei quali
+sono situati i laboratori devono contenere, oltre alle disposizioni relative ai privilegi e
+alle immunità, quelle necessarie per il disciplinamento dei rapporti particolari tra
 l’Organizzazione e questi Stati Membri.
 Art. X
 
@@ -408,7 +391,7 @@ della data alla quale gli emendamenti entrano in vigore.
 
 8
 
-Organizzazione europea per le ricerche nucleari – Conv.
+Istituzione di un’Organizzazione europea per le Ricerche nucleari. Conv.
 
 0.424.091
 
@@ -444,8 +427,7 @@ Art. XIV
 
 Scioglimento
 
-L’Organizzazione è sciolta, se il numero degli Stati Membri si riduce a meno di
-cinque. Essa può essere sciolta in ogni tempo mediante intesa tra gli Stati Membri.
+L’Organizzazione è sciolta, se il numero degli Stati Membri si riduce a meno di cinque. Essa può essere sciolta in ogni tempo mediante intesa tra gli Stati Membri.
 Riservato qualsiasi accordo che potesse essere conchiuso tra gli Stati Membri all’atto
 dello scioglimento, lo Stato sul cui territorio si troverà la sede dell’Organizzazione in
 quel momento sarà responsabile della liquidazione; l’attivo sarà ripartito tra gli Stati
@@ -469,7 +451,7 @@ RS 0.424.091.1
 0.424.091
 Art. XVI
 
-Scienza e cultura
+Scienza e ricerca
 
 Ratificazione
 
@@ -484,16 +466,14 @@ Accessione
 1. Qualsiasi Stato che non sia firmatario della presente Convenzione e del Protocollo
 finanziario allegato 12 alla stessa può aderirvi a contare dal 1° gennaio 1954, se
 adempie le condizioni previste nel paragrafo 1 o 2 dell’Articolo III.
-2. Gli strumenti di accessione saranno depositati presso il Direttore generale
-dell’Organizzazione delle Nazioni Unite per l’Educazione, le Scienze e la Cultura.
+2. Gli strumenti di accessione saranno depositati presso il Direttore generale dell’Organizzazione delle Nazioni Unite per l’Educazione, le Scienze e la Cultura.
 Art. XVIII
 
 Entrata in vigore
 
 1. La presente Convenzione e il Protocollo finanziario allegato13 alla stessa entreranno in vigore non appena sette Stati li avranno ratificati o vi avranno aderito, alla
 condizione:
-(a) che il totale dei loro contributi secondo il piano di ripartizione previsto
-nell’Allegato al Protocollo finanziario raggiunga almeno il 75%, e
+(a) che il totale dei loro contributi secondo il piano di ripartizione previsto nell’Allegato al Protocollo finanziario raggiunga almeno il 75 %, e
 (b) che la Svizzera, Stato sul cui territorio si troverà la sede dell’Organizzazione,
 sia compresa in questi sette Stati.
 2. Per tutti gli altri Stati firmatari o aderenti, la Convenzione e il Protocollo finanziario allegato alla stessa entreranno in vigore alla data del deposito dei rispettivi
@@ -502,8 +482,8 @@ Art. XIX
 
 Notificazioni
 
-1. Il deposito di ciascun strumento di ratificazione o di accessione e l’entrata in vigore della presente Convenzione saranno notificati dal Direttore generale
-dell’Organizzazione delle Nazioni Unite per l’Educazione, le Scienze e la Cultura agli
+1. Il deposito di ciascun strumento di ratificazione o di accessione e l’entrata in
+vigore della presente Convenzione saranno notificati dal Direttore generale dell’Organizzazione delle Nazioni Unite per l’Educazione, le Scienze e la Cultura agli
 Stati firmatari o aderenti come pure agli altri Stati che hanno partecipato alla Conferenza per l’organizzazione degli studi concernenti l’istituzione di un laboratorio
 europeo di ricerche nucleari, riunita a Parigi nel dicembre 1951 e a Ginevra nel
 febbraio 1952.
@@ -522,7 +502,7 @@ RS 0.424.091.1
 RS 0.424.091.1
 RS 0.424.091.1
 
-Organizzazione europea per le ricerche nucleari – Conv.
+Istituzione di un’Organizzazione europea per le Ricerche nucleari. Conv.
 
 Art. XX
 
@@ -530,9 +510,8 @@ Art. XX
 
 Registrazione
 
-Non appena la presente Convenzione sarà entrata in vigore, il Direttore generale
-dell’Organizzazione delle Nazioni Unite per l’Educazione, le Scienze e la Cultura la
-farà registrare presso il Segretario generale delle Nazioni Unite, conformemente
+Non appena la presente Convenzione sarà entrata in vigore, il Direttore generale dell’Organizzazione delle Nazioni Unite per l’Educazione, le Scienze e la Cultura la farà
+registrare presso il Segretario generale delle Nazioni Unite, conformemente
 all’Articolo 102 della Carta delle Nazioni Unite14.
 In fede di che i rappresentanti sottoscritti, a ciò debitamente autorizzati dai loro
 Governi, hanno firmato la presente Convenzione.
@@ -552,10 +531,10 @@ RS 0.120
 
 0.424.091
 
-Scienza e cultura
+Scienza e ricerca
 
-Campo d'applicazione della convenzione e del protocollo finanziario il
-20 luglio 2004
+Campo d’applicazione della Convenzione e del Protocollo finanziario
+il 14 marzo 201715
 Stati partecipanti
 
 Ratifica
@@ -564,18 +543,22 @@ Adesione (A)
 Austria
 Belgio
 Bulgaria
+Ceca, Repubblica
 Danimarca
 Finlandia
 Francia
 Germania
 Grecia
+Israele
+Israele
 Italia
 Norvegia
 Paesi Bassi
 Polonia
 Portogallo
 Regno Unito
-Repubblica Ceca
+Romania
+Romania
 Slovacchia
 Spagna
 Svezia
@@ -585,23 +568,29 @@ Ungheria
 10 novembre
 19 luglio
 11 giugno
+30 luglio
 5 aprile
 28 dicembre
 29 settembre
 29 settembre
 7 luglio
+6 gennaio
+6 gennaio
 24 febbraio
 4 ottobre
 15 giugno
 6 giugno
 21 novembre
 30 dicembre
-30 luglio
+17 giugno
+17 giugno
 2 agosto
 15 novembre
 15 luglio
 12 febbraio
 29 giugno
+
+15
 
 12
 
@@ -610,18 +599,22 @@ Entrata in vigore
 1959 A
 1954
 1999 A
+1993 A
 1954
 1990 A
 1954
 1954
 1954
+2014 A
+2014 A
 1955
 1954
 1954
 1991 A
 1985 A
 1953
-1993 A
+2016 A
+2016 A
 1993 A
 1983 A
 1954
@@ -631,18 +624,22 @@ Entrata in vigore
 10 novembre
 29 settembre
 11 giugno
+30 luglio
 29 settembre
 28 dicembre
 29 settembre
 29 settembre
 29 settembre
+6 gennaio
+6 gennaio
 24 febbraio
 4 ottobre
 29 settembre
 6 giugno
 21 novembre
 29 settembre
-30 luglio
+17 giugno
+17 giugno
 2 agosto
 15 novembre
 29 settembre
@@ -652,20 +649,28 @@ Entrata in vigore
 1959
 1954
 1999
+1993
 1954
 1990
 1954
 1954
 1954
+2014
+2014
 1955
 1954
 1954
 1991
 1985
 1954
-1993
+2016
+2016
 1993
 1983
 1954
 1954
 1992
+
+RU 1971 758, 1984 226, 1986 513, 2004 4253 e 2017 2101.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(www.dfae.admin.ch/trattati).
