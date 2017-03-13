@@ -1,50 +1,51 @@
 ---
 jurisdiction: "FR"
 number: "431.1.13"
-title: "Verordnung über die Aufnahmekapazität und den Eignungstest für die Studiengänge der Human- und Zahnmedizin an der Universität Freiburg im akademischen Jahr 2016/17"
+title: "Verordnung über die Aufnahmekapazität und den Eignungstest für den Studiengang der Humanmedizin an der Universität Freiburg im akademischen Jahr 2017/18"
 lang: "de"
-version: "2016-03-14"
-source: "https://www.lexfind.ch/tolv/32334/de"
+version: "2017-03-14"
+source: "https://www.lexfind.ch/tolv/32337/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6628"
 format: "pdf"
 ---
 
 431.1.13
 Verordnung
-vom 14. März 2016
+vom 14. März 2017
 
-über die Aufnahmekapazität und den Eignungstest für die
-Studiengänge der Human- und Zahnmedizin an der
-Universität Freiburg im akademischen Jahr 2016/17
+über die Aufnahmekapazität und den Eignungstest für den
+Studiengang der Humanmedizin an der Universität
+Freiburg im akademischen Jahr 2017/18
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 19. November 1997 über die Universität;
 in Erwägung:
-Am 25. Februar 2016 hat die Schweizerische Hochschulkonferenz aufgrund
+Am 23. Februar 2017 hat die Schweizerische Hochschulkonferenz aufgrund
 der Feststellung, dass die Aufnahmekapazitäten erneut bei Weitem
 überschritten wurden und Umleitungen an andere Universitäten nicht
-ausreichten, ihre Empfehlung an die Universitätskantone Zürich, Bern,
-Basel und Freiburg erneuert, einen Eignungstest für das Studium der
-Human- und Zahnmedizin durchzuführen.
+ausreichten, ihre Empfehlung an die Universitätskantone Basel-Stadt,
+Basel-Land, Bern, Freiburg, Tessin und Zürich und an den ETH-Rat
+erneuert, einen Eignungstest für das Studium der Human- und Zahnmedizin
+durchzuführen.
 Die Durchführung des Eignungstests in Freiburg gewährleistet den
 Studierenden, dass sie ihr Studium an einer anderen Universität fortsetzen
 können, weil bekannterweise ein Grossteil der Studierenden das Studium an
 einer der deutschsprachigen Universitäten fortsetzt, die den Eignungstest
 eingeführt haben.
-Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 15.
-Februar 2016 zur Durchführung eines Eignungstests unter diesen
+Das Rektorat der Universität Freiburg hat in seiner Sitzung vom
+13. Februar 2017 zur Durchführung eines Eignungstests unter diesen
 Umständen positiv Stellung genommen.
 Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
 Art. 1
 Geltungsbereich
-Diese Verordnung regelt die Zulassungsbeschränkungen zu den
-Studiengängen der Human- und Zahnmedizin mit einem Eignungstest.
+Diese Verordnung regelt die Zulassungsbeschränkungen zum Studiengang
+der Humanmedizin mit dem Verfahren eines Eignungstests.
 
 1
 
-Universität, Aufnahmekapazität der Human- und Zahnmedizin – V
+Universität, Aufnahmekapazität der Humanmedizin – V
 
 Art. 2
 
@@ -52,31 +53,39 @@ Art. 2
 
 Aufnahmekapazität
 
-Für das akademische Jahr 2016/17 wurde die Aufnahmekapazität für das
-erste Studienjahr der Humanmedizin auf 103 Plätze und für das erste
-Studienjahr der Zahnmedizin auf 14 Plätze festgesetzt.
+Für das akademische Jahr 2017/18 wurde die Aufnahmekapazität für das
+erste Studienjahr der Humanmedizin auf 120 Plätze festgesetzt.
 Art. 3
 
-Anmeldung zum Medizinstudium
+Anmeldung zum Humanmedizinstudium
 
-Die Anmeldung zum Human- oder Zahnmedizinstudium muss innerhalb
-der festgelegten Anmeldefrist beim Verein swissuniversities erfolgen.
+Die Anmeldung zum Humanmedizinstudium muss
+festgelegten Anmeldefrist bei swissuniversities erfolgen.
 Art. 4
+
+innerhalb
+
+der
 
 Eignungstest
 
-Wer sich zum Studium der Human- oder Zahnmedizin angemeldet hat,
-muss sich einem Test unterziehen, welcher der Abklärung der Eignung für
-ein solches Studium dient.
+Wer sich zum Studium der Humanmedizin angemeldet hat, muss sich
+einem Test unterziehen, welcher der Abklärung der Eignung für ein solches
+Studium dient.
 Art. 5
+
 Organisation und Durchführung
+
 swissuniversities wird mit der Organisation und Durchführung des
 Eignungstests und dem anschliessenden Zuteilungsverfahren beauftragt.
 Art. 6
+
 Kostenbeteiligung
+
 1 Studienanwärterinnen und -anwärter müssen sich mit 200 Franken an den
+
 Kosten der Durchführung des Eignungstests beteiligen.
-2 Wer diesen Betrag nicht bis spätestens 24. Mai 2016 bei swissuniversities
+2 Wer diesen Betrag nicht bis spätestens 23. Mai 2017 bei swissuniversities
 einbezahlt, wird nicht zum Eignungstest zugelassen. Die Anmeldung gilt
 als zurückgezogen.
 Art. 7
@@ -84,23 +93,28 @@ Art. 7
 Datum des Eignungstests
 
 Gemäss Entscheid der Schweizerischen Hochschulkonferenz wird der
-Eignungstest für das akademische Jahr 2016/17 am 8. Juli 2016
+Eignungstest für das akademische Jahr 2017/18 am 7. Juli 2017
 durchgeführt.
 Art. 8
+
 Unregelmässigkeiten während des Eignungstests
-1 Wer den ordnungsgemässen Testverlauf stört, kann von der
+
+1
+
+Wer den ordnungsgemässen Testverlauf stört, kann von der
 Aufsichtsperson von der weiteren Teilnahme am Test ausgeschlossen
 werden. Als Testergebnis zählt das bis zum Ausschluss erzielte Resultat.
 2 Wer das Testergebnis durch Unredlichkeit zu beeinflussen sucht, kann
 von der Aufsichtsperson von der weiteren Teilnahme am Test
 ausgeschlossen werden. Unredlichkeiten sind insbesondere das Verwenden
-unerlaubter Hilfsmittel sowie das Bearbeiten eines Testabschnitts
+unerlaubter Hilfsmittel sowie das Bearbeiten eines Testabschnittes
 ausserhalb der dafür zugestandenen Zeit.
 3 Wird eine Studienanwärterin oder ein Studienanwärter wegen
 Unredlichkeit von der weiteren Teilnahme am Test ausgeschlossen oder
+
 2
 
-Universität, Aufnahmekapazität der Human- und Zahnmedizin – V
+Universität, Aufnahmekapazität der Humanmedizin – V
 
 431.1.13
 
@@ -153,7 +167,7 @@ Studienplatz an der Universität Freiburg zugeteilt erhalten.
 
 3
 
-Universität, Aufnahmekapazität der Human- und Zahnmedizin – V
+Universität, Aufnahmekapazität der Humanmedizin – V
 
 Art. 12
 
@@ -172,30 +186,28 @@ Studienanwärterinnen und -anwärtern der gleichen Testserie zugeteilt, die
 noch keinen Studienplatz erhalten haben.
 Art. 13
 Universitätswechsel, Studiengangwechsel
-1 Studierende der Human- oder Zahnmedizin von anderen Universitäten,
-die aufgrund des Eignungstests zum Studium zugelassen wurden, können
-ab dem zweiten Studienjahr zum entsprechenden Studiengang zugelassen
+1 Studierende der Humanmedizin von anderen Universitäten, die aufgrund
+des Eignungstests zum Studium zugelassen wurden, können ab dem
+zweiten Studienjahr zum Studiengang der Humanmedizin zugelassen
 werden, sofern sie die übrigen Zulassungsbedingungen erfüllen und freie
 Studienplätze vorhanden sind.
-2 Studierende, die zwischen den Studiengängen Zahnmedizin und
-Humanmedizin wechseln möchten, können ab dem zweiten Studienjahr
-zugelassen werden, wenn die Leistung im Eignungstest dem
-Zulassungswert des entsprechenden Jahrgangs im angestrebten Studiengang
-entspricht. Zusätzlich müssen sie die übrigen Zulassungsvoraussetzungen
-erfüllen, und es müssen freie Studienplätze vorhanden sein.
+2 Studierende, die von Zahnmedizin zu Humanmedizin wechseln möchten,
+können ab dem zweiten Studienjahr zugelassen werden, wenn die Leistung
+im Eignungstest dem Zulassungswert des entsprechenden Jahrgangs in
+Humanmedizin entspricht. Zusätzlich müssen sie die übrigen
+Zulassungsvoraussetzungen erfüllen, und es müssen freie Studienplätze
+vorhanden sein.
 3 Studierende, die nach einem erfolgreich abgeschlossenen Masterstudium
 in Human-, Zahn-, Veterinärmedizin oder Chiropraktik (M Med) ein
-Studium in einem anderen von der Universität Freiburg angebotenen
-medizinischen Studiengang aufnehmen möchten, können zugelassen
+Studium in Humanmedizin absolvieren möchten, können zugelassen
 werden, sofern sie die übrigen Zulassungsbedingungen erfüllen und freie
 Studienplätze vorhanden sind.
-4 Studierende der Human- oder Zahnmedizin von anderen Universitäten,
-die ohne Absolvierung des Eignungstests zum Studium zugelassen wurden,
-sowie Studierende anderer Studienrichtungen können zum Studium der
-Human- oder Zahnmedizin zugelassen werden, sofern sie das Verfahren
-gemäss den Artikeln 4 und 5 dieser Verordnung durchlaufen haben, die
-übrigen Zulassungsbedingungen erfüllen und freie Studienplätze vorhanden
-sind.
+4 Studierende der Humanmedizin von anderen Universitäten, die ohne
+Absolvierung des Eignungstests zum Studium zugelassen wurden, sowie
+Studierende anderer Studienrichtungen können zum Studium der
+Humanmedizin zugelassen werden, sofern sie das Verfahren gemäss den
+Artikeln 4 und 5 dieser Verordnung durchlaufen haben, die übrigen
+Zulassungsbedingungen erfüllen und freie Studienplätze vorhanden sind.
 Art. 14
 
 Vorbehaltene Bestimmungen
@@ -204,9 +216,10 @@ Die allgemeinen Zulassungsbedingungen der Universität Freiburg und die
 Bestimmungen über die Zulassung ausländischer Kandidatinnen und
 Kandidaten zum Medizinstudium an der Universität Freiburg bleiben
 vorbehalten.
+
 4
 
-Universität, Aufnahmekapazität der Human- und Zahnmedizin – V
+Universität, Aufnahmekapazität der Humanmedizin – V
 
 Art. 15
 
@@ -223,10 +236,10 @@ Art. 16
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 16. März 2015 über die Aufnahmekapazität und den
+Die Verordnung vom 14. März 2016 über die Aufnahmekapazität und den
 Eignungstest für die Studiengänge der Human- und Zahnmedizin an der
-Universität Freiburg im akademischen Jahr 2015/16 (SGF 431.1.13, vorher
-431.62) wird aufgehoben.
+Universität Freiburg im akademischen Jahr 2016/17 (SGF 431.1.13) wird
+aufgehoben.
 Art. 17
 
 Inkrafttreten
