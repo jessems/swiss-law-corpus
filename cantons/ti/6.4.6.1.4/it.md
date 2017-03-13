@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "6.4.6.1.4"
 title: "Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi"
 lang: "it"
-version: "2017-02-14"
-source: "https://www.lexfind.ch/tolv/123963/it"
+version: "2017-03-14"
+source: "https://www.lexfind.ch/tolv/123968/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22271"
 format: "pdf"
 ---
@@ -702,3 +702,7 @@ secondo LAMal presso la clinica psichiatrica diurna (BU 2017, 63).
 DE conc. la convenzione e i relativi allegati riguardanti il valore del punto per prestazioni
 fisioterapiche sottoscritta tra l’Associazione svizzera dei fisioterapisti indipendenti (ASPI), e
 tarifsuisse (BU 2017, 64).
+DE conc. la convenzione e i relativi allegati stipulati tra la Clinica psichiatrica di giorno Arcobaleno,
+Orselina e la Cooperativa di acquisti Helsana, Sanitas, CPT (HSK), per quanto attiene alla
+remunerazione delle prestazioni ambulatoriali secondo LAMal presso la clinica psichiatrica diurna
+(BU 2017, 133).
