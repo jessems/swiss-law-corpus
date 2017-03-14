@@ -4,8 +4,8 @@ sr: "0.747.363.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/454"
 title: "Convenzione internazionale del 18 maggio 2007 di Nairobi del 2007 sulla rimozione dei relitti (con all.)"
 lang: "it"
-version: "2016-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20160816/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-454-20160816-it-pdf-a.pdf"
+version: "2017-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20170315/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-454-20170315-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Conclusa a Nairobi il 18 maggio 2007
 Strumento di adesione depositato dalla Svizzera il 16 maggio 2016
 Entrata in vigore per la Svizzera il 16 agosto 2016
 
-(Stato 16 agosto 2016)
+(Stato 15 marzo 2017)
 
 Gli Stati Parti contraenti della presente Convenzione,
 consapevoli del fatto che i relitti, se non rimossi, possono rappresentare un pericolo
@@ -822,12 +822,7 @@ Stati che l’hanno firmata o che vi hanno aderito.
 3. Non appena la presente Convenzione entra in vigore, una copia certificata conforme del testo è trasmessa dal Segretario generale al Segretario generale
 dell’Organizzazione delle Nazioni Unite per la registrazione e la pubblicazione in
 conformità all’articolo 102 dello Statuto delle Nazioni Unite9.
-Art. 21
 
-Lingue
-
-La presente Convenzione è redatta in un unico esemplare originale in lingua araba,
-cinese, francese, inglese, russa e spagnola, ciascun testo facente ugualmente fede.
 9
 
 14
@@ -836,8 +831,14 @@ RS 0.120
 
 Rimozione dei relitti. Conv. internazionale di Nairobi del 2007
 
+Art. 21
+
 0.747.363.5
 
+Lingue
+
+La presente Convenzione è redatta in un unico esemplare originale in lingua araba,
+cinese, francese, inglese, russa e spagnola, ciascun testo facente ugualmente fede.
 Fatto a Nairobi il diciotto maggio duemilasette.
 In fede di che, i sottoscritti, debitamente autorizzati a tale scopo dai rispettivi
 Governi, hanno firmato la presente Convenzione.
@@ -898,7 +899,7 @@ Il ..........................................................
 (luogo)
 (data)
 ........................................................................................................................................................
-(firma e qualifica del funzionario che rilascia o autentica il certificato)
+(Firma e qualifica del funzionario che rilascia o autentica il certificato)
 
 16
 
@@ -925,7 +926,7 @@ indicata la sede di attività presso la quale è stata stipulata l’assicurazio
 
 Navigazione
 
-Campo d’applicazione il 13 luglio 201610
+Campo d’applicazione il 15 marzo 201710
 Stati partecipanti
 
 Ratifica
@@ -934,12 +935,16 @@ Adesione (A)
 Albania*
 Antigua e Barbuda*
 Bahamas*
+Belgio
 Bulgaria*
+Cina* a
 Cipro*
 Congo (Kinshasa)
 Danimarca*
+Finlandia*
 Francia*
 Germania
+Giordania
 India
 Iran
 Isole Cook
@@ -951,27 +956,31 @@ Malta*
 Marocco
 Nigeria
 Niue*
-Paesi Bassi*
+Paesi Bassi* b
 Palau
 Panama*
 Regno Unito*
+Cayman, Isole
 Gibilterra
 Isola di Man
+Romania
 Saint Kitts e Nevis
 Sudafrica
 Svizzera
-Tonga
-Tuvalu
 
 27 aprile
 9 gennaio
 5 giugno
+9 gennaio
 8 febbraio
+11 novembre
 22 luglio
 19 maggio
 14 aprile
+27 ottobre
 4 febbraio
 20 giugno
+16 settembre
 23 marzo
 19 aprile
 22 dicembre
@@ -987,25 +996,33 @@ Tuvalu
 29 settembre
 18 agosto
 30 novembre
+7 febbraio
 16 aprile
 14 aprile
+20 settembre
 31 marzo
 4 settembre
 16 maggio
-20 marzo
-17 febbraio
+
+10
+
+18
 
 Entrata in vigore
 
 2015 A
 2015 A
 2015 A
+2017 A
 2012 A
+2016 A
 2015 A
 2014 A
 2014
+2016 A
 2016
 2013
+2016 A
 2011 A
 2011 A
 2014 A
@@ -1021,23 +1038,27 @@ Entrata in vigore
 2011 A
 2015 A
 2012 A
+2017
 2015
 2015
 2016 A
-2015 A
 2016 A
 2015 A
-2015 A
+2016 A
 
 27 luglio
 14 aprile
 5 settembre
+9 aprile
 14 aprile
+11 febbraio
 22 ottobre
 14 aprile
 14 aprile
+27 gennaio
 4 maggio
 14 aprile
+16 dicembre
 14 aprile
 14 aprile
 14 aprile
@@ -1053,55 +1074,92 @@ Entrata in vigore
 14 maggio
 18 novembre
 14 aprile
+7 luglio
 16 aprile
 14 aprile
+20 dicembre
 30 giugno
 4 dicembre
 16 agosto
+
+RU 2016 2777 e 2017 2287.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE: (www.dfae.admin.ch/trattati).
+
+2015
+2015
+2015
+2017
+2015
+2017
+2015
+2015
+2015
+2017
+2016
+2015
+2016
+2015
+2015
+2015
+2015
+2015
+2015
+2015
+2015
+2015
+2015
+2015
+2016
+2015
+2015
+2015
+2017
+2015
+2015
+2016
+2016
+2015
+2016
+
+Rimozione dei relitti. Conv. internazionale di Nairobi del 2007
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Tonga
+Tuvalu
+
+20 marzo
+17 febbraio
+
+0.747.363.5
+
+Entrata in vigore
+
+2015 A
+2015 A
+
 20 giugno
 17 maggio
 
 2015
 2015
-2015
-2015
-2015
-2015
-2015
-2016
-2015
-2015
-2015
-2015
-2015
-2015
-2015
-2015
-2015
-2015
-2015
-2015
-2016
-2015
-2015
-2015
-2015
-2015
-2016
-2015
-2016
-2015
-2015
 
 * Riserve e dichiarazioni.
-Le riserve e dichiarazione non sono pubblicate nella RU. I testi inglesi possono essere
-consultati sul sito Internet dell’Organizzazione internazionale per la navigazione marittima
-(IMO): http://www.imo.org/ od ottenuti alla Direzione del diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna.
+Le riserve e dichiarazione non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in inglese, può essere consultato sul sito Internet dell’Organizzazione internazionale per la navigazione marittima (IMO): www.imo.org oppure ottenuto presso
+la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
+3003 Berna.
+a Non si applica alle Regioni amministrative speciali (SAR) di Hong Kong e Macao.
+b Non si applica alla Parte europea dei Paesi Bassi.
 
-10
+19
 
-18
+0.747.363.5
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+20
+
+Navigazione
