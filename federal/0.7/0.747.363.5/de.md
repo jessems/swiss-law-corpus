@@ -4,8 +4,8 @@ sr: "0.747.363.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/454"
 title: "Internationales Übereinkommen vom 18. Mai 2007 von Nairobi von 2007 über die Beseitigung von Wracks (mit Anhang)"
 lang: "de"
-version: "2016-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20160816/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-454-20160816-de-pdf-a.pdf"
+version: "2017-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20170315/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-454-20170315-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Abgeschlossen in Nairobi am 18. Mai 2007
 Beitrittsurkunde von der Schweiz hinterlegt am 16. Mai 2016
 In Kraft getreten für die Schweiz am 16. August 2016
 
-(Stand am 16. August 2016)
+(Stand am 15. März 2017)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in dem Bewusstsein, dass Wracks, die nicht beseitigt werden, eine Gefahr für die
@@ -400,8 +400,7 @@ oder sonstigen finanziellen Sicherheit zu erbringen.
 4. Der eingetragene Eigentümer kann mit einem beliebigen Berger oder jeder anderen Person im Namen des Eigentümers einen Vertrag über die Beseitigung des
 Wracks abschliessen, von dem festgestellt wurde, dass es eine Gefahr darstellt. Vor
 Beginn der Beseitigung kann der betroffene Staat Bedingungen für eine Beseitigung
-nur in dem Umfang festlegen, der notwendig ist, um sicherzustellen, dass die Beseitigung in einer Art und Weise durchgeführt wird, die mit Gesichtspunkten der
-Sicherheit und des Schutzes der Meeresumwelt vereinbar ist.
+nur in dem Umfang festlegen, der notwendig ist, um sicherzustellen, dass die Beseitigung in einer Art und Weise durchgeführt wird, die mit Gesichtspunkten der Sicherheit und des Schutzes der Meeresumwelt vereinbar ist.
 5. Nach Beginn der in den Absätzen 2 und 4 genannten Beseitigung kann der betroffene Staat nur in dem Umfang in die Beseitigung eingreifen, der notwendig ist,
 um sicherzustellen, dass die Beseitigung wirksam in einer Art und Weise vonstattengeht, die mit Gesichtspunkten der Sicherheit und des Schutzes der Meeresumwelt
 vereinbar ist.
@@ -571,8 +570,7 @@ Art und Laufzeit der Sicherheit;
 
 f)
 
-Name und Hauptgeschäftssitz des Versicherers oder sonstigen Sicherheitsgebers und gegebenenfalls Geschäftssitz, an dem die Versicherung oder
-Sicherheit gewährt wird; und
+Name und Hauptgeschäftssitz des Versicherers oder sonstigen Sicherheitsgebers und gegebenenfalls Geschäftssitz, an dem die Versicherung oder Sicherheit gewährt wird; und
 
 g)
 
@@ -593,8 +591,7 @@ Ermächtigung, die er der von ihm anerkannten Einrichtung oder Organisation erte
 ii) den Widerruf dieser Ermächtigung; und
 iii) den Zeitpunkt, zu dem die Ermächtigung oder der Widerruf der Ermächtigung wirksam wird.
 Eine erteilte Ermächtigung wird frühestens drei Monate nach dem Zeitpunkt
-wirksam, zu dem die diesbezügliche Notifikation an den Generalsekretär
-erfolgte.
+wirksam, zu dem die diesbezügliche Notifikation an den Generalsekretär erfolgte.
 
 8
 
@@ -905,8 +902,7 @@ worden, so sollen alle Einzelbeträge angegeben werden.
 3. Wird die Sicherheit in verschiedener Form gestellt, so sollen diese Formen angegeben werden.
 4. Die Eintragung «Laufzeit der Sicherheit» hat das Datum zu enthalten, an dem die
 Sicherheit wirksam wird.
-5. Die Eintragung «Anschrift» des (der) Versicherers (Versicherer) und/oder
-Sicherheitsgebers (Sicherheitsgeber) hat die Anschrift des Hauptgeschäftssitzes des
+5. Die Eintragung «Anschrift» des (der) Versicherers (Versicherer) und/oder Sicherheitsgebers (Sicherheitsgeber) hat die Anschrift des Hauptgeschäftssitzes des
 (der) Versicherers (Versicherer) und/oder Sicherheitsgebers (Sicherheitsgeber) zu
 enthalten. Gegebenenfalls ist der Geschäftssitz anzugeben, an dem die Versicherung
 oder sonstige Sicherheit abgeschlossen wurde.
@@ -917,7 +913,7 @@ Beseitigung von Wracks. Internationales Übereink. von Nairobi von 2007
 
 0.747.363.5
 
-Geltungsbereich am 13. Juli 201610
+Geltungsbereich am 15. März 201710
 Vertragsstaaten
 
 Ratifikation
@@ -928,13 +924,17 @@ Inkrafttreten
 Albanien*
 Antigua und Barbuda*
 Bahamas*
+Belgien
 Bulgarien*
+China* a
 Cook-Inseln
 Deutschland
 Dänemark*
+Finnland*
 Frankreich*
 Indien
 Iran
+Jordanien
 Kenia*
 Kongo (Kinshasa)
 Liberia*
@@ -942,11 +942,12 @@ Malaysia
 Malta*
 Marokko
 Marshallinseln*
-Niederlande*
+Niederlande* b
 Nigeria
 Niue*
 Palau
 Panama*
+Rumänien
 Schweiz
 St. Kitts und Nevis
 Südafrika
@@ -955,7 +956,7 @@ Tuvalu
 Vereinigtes Königreich*
 Gibraltar
 Insel Man
-Zypern*
+Kaimaninseln
 
 27. April
 2015 B
@@ -963,19 +964,25 @@ Zypern*
 2015 B
 5. Juni
 2015 B
+9. Januar
+2017 B
 8. Februar
 2012 B
+11. November 2016 B
 22. Dezember 2014 B
 20. Juni
 2013
 14. April
 2014
+27. Oktober
+2016 B
 4. Februar
 2016
 23. März
 2011 B
 19. April
 2011 B
+16. September 2016 B
 14. April
 2015 B
 19. Mai
@@ -998,6 +1005,7 @@ Zypern*
 29. September 2011 B
 18. August
 2015 B
+20. September 2016 B
 16. Mai
 2016 B
 31. März
@@ -1012,28 +1020,35 @@ Zypern*
 2015
 14. April
 2015
-22. Juli
-2015 B
+7. Februar
+2017
 
 27. Juli
 2015
 14. April
 2015
 5. September 2015
+9. April
+2017
+14. April
+2015
+11. Februar
+2017
 14. April
 2015
 14. April
 2015
 14. April
 2015
-14. April
-2015
+27. Januar
+2017
 4. Mai
 2016
 14. April
 2015
 14. April
 2015
+16. Dezember 2016
 14. Juli
 2015
 14. April
@@ -1057,6 +1072,7 @@ Zypern*
 14. Mai
 2015
 18. November 2015
+20. Dezember 2016
 16. August
 2016
 30. Juni
@@ -1072,23 +1088,44 @@ Zypern*
 2015
 14. April
 2015
-22. Oktober
-2015
-
-* Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
-Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI):
-http://www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+7. Juli
+2017
 
 10
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(www.eda.admin.ch/vertraege).
+AS 2016 2777 und 2017 2287. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 19
 
 0.747.363.5
 
-20
-
 Schifffahrt
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Zypern*
+
+22. Juli
+
+Inkrafttreten
+
+2015 B
+
+22. Oktober
+
+2015
+
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen
+Seeschifffahrtsorganisation (OMI): www.imo.org eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Das Übereink. gilt nicht für die Besonderen Verwaltungsregionen (SAR) Hong Kong und
+Macao.
+b Das Übereink. gilt nur für den europäischen Teil der Niederlande.
+
+20

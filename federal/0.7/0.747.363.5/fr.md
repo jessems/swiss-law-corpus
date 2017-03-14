@@ -4,8 +4,8 @@ sr: "0.747.363.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/454"
 title: "Convention internationale du 18 mai 2007 de Nairobi sur l'enlèvement des épaves, 2007 (avec annexe)"
 lang: "fr"
-version: "2016-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20160816/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-454-20160816-fr-pdf-a.pdf"
+version: "2017-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/454/20170315/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-454-20170315-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Conclue à Nairobi le 18 mai 2007
 Instrument d’adhésion déposé par la Suisse le 16 mai 2016
 Entrée en vigueur pour la Suisse le 16 août 2016
 
-(Etat le 16 août 2016)
+(Etat le 15 mars 2017)
 
 Les Etats parties à la présente Convention,
 conscients du fait que les épaves, si elles ne sont pas enlevées, risquent de présenter
@@ -128,7 +128,7 @@ les personnes dont le navire est la propriété au moment de l’accident de mer
 dans cet Etat, est enregistrée comme étant l’exploitant du navire, l’expression «Propriétaire inscrit» désigne cette compagnie.
 2
 
-Enlèvement des épaves. Conv. internationale de Nairobi de 2007
+Enlèvement des épaves. Conv. int. de Nairobi 2007
 
 0.747.363.5
 
@@ -226,7 +226,7 @@ Sous réserve de la législation nationale de l’Etat affecté, le propriétair
 RS 0.814.289
 RS 0.814.289.1
 
-Enlèvement des épaves. Conv. internationale de Nairobi de 2007
+Enlèvement des épaves. Conv. int. de Nairobi 2007
 
 0.747.363.5
 
@@ -385,7 +385,7 @@ l’épave.
 un danger.
 6
 
-Enlèvement des épaves. Conv. internationale de Nairobi de 2007
+Enlèvement des épaves. Conv. int. de Nairobi 2007
 
 0.747.363.5
 
@@ -512,7 +512,7 @@ dommages dus à la pollution par les hydrocarbures de soute6, telle que modifié
 RS 0.747.331.53
 RS 0.814.291
 
-Enlèvement des épaves. Conv. internationale de Nairobi de 2007
+Enlèvement des épaves. Conv. int. de Nairobi 2007
 
 0.747.363.5
 
@@ -639,7 +639,7 @@ de tels renseignements n’est pas dégagé de sa responsabilité en tant qu’E
 délivre le certificat prescrit au par. 2.
 10
 
-Enlèvement des épaves. Conv. internationale de Nairobi de 2007
+Enlèvement des épaves. Conv. int. de Nairobi 2007
 
 0.747.363.5
 
@@ -740,7 +740,7 @@ présente Convention ou y adhère, ou à n’importe quel moment par la suite, e
 de choisir, par voie de déclaration écrite, un ou plusieurs des moyens énumérés au
 12
 
-Enlèvement des épaves. Conv. internationale de Nairobi de 2007
+Enlèvement des épaves. Conv. int. de Nairobi 2007
 
 0.747.363.5
 
@@ -846,7 +846,7 @@ La présente Convention est établie en un seul exemplaire original en langues a
 
 RS 0.120
 
-Enlèvement des épaves. Conv. internationale de Nairobi de 2007
+Enlèvement des épaves. Conv. int. de Nairobi 2007
 
 0.747.363.5
 
@@ -914,7 +914,7 @@ le: ........................................................
 
 16
 
-Enlèvement des épaves. Conv. internationale de Nairobi de 2007
+Enlèvement des épaves. Conv. int. de Nairobi 2007
 
 0.747.363.5
 
@@ -936,7 +936,7 @@ convient d’indiquer le lieu de l’établissement auprès duquel l’assurance
 
 Navigation
 
-Champ d’application le 13 juillet 20169
+Champ d’application le 15 mars 20179
 Etats parties
 
 Ratification
@@ -947,15 +947,19 @@ Albanie*
 Allemagne
 Antigua-et-Barbuda*
 Bahamas*
+Belgique
 Bulgarie*
+Chine* a
 Chypre*
 Congo (Kinshasa)
 Danemark*
+Finlande*
 France*
 Iles Cook
 Iles Marshall*
 Inde
 Iran
+Jordanie
 Kenya*
 Libéria*
 Malaisie
@@ -965,29 +969,33 @@ Nigéria
 Nioué*
 Palaos
 Panama*
-Pays-Bas*
+Pays-Bas* b
+Roumanie
 Royaume-Uni*
 Gibraltar
 Ile de Man
+Iles Cayman
 Saint-Kitts-et-Nevis
 Suisse
-Tonga
-Tuvalu
 
 4 septembre
 27 avril
 20 juin
 9 janvier
 5 juin
+9 janvier
 8 février
+11 novembre
 22 juillet
 19 mai
 14 avril
+27 octobre
 4 février
 22 décembre
 27 octobre
 23 mars
 19 avril
+16 septembre
 14 avril
 8 janvier
 28 novembre
@@ -998,13 +1006,17 @@ Tuvalu
 29 septembre
 18 août
 19 janvier
+20 septembre
 30 novembre
 16 avril
 14 avril
+7 février
 31 mars
 16 mai
-20 mars
-17 février
+
+9
+
+18
 
 Entrée en vigueur
 
@@ -1013,15 +1025,19 @@ Entrée en vigueur
 2013
 2015 A
 2015 A
+2017
 2012 A
+2016 A
 2015 A
 2014 A
 2014
+2016 A
 2016
 2014 A
 2014 A
 2011 A
 2011 A
+2016 A
 2015 A
 2015 A
 2013 A
@@ -1032,28 +1048,32 @@ Entrée en vigueur
 2011 A
 2015 A
 2016
+2016 A
 2012 A
 2015
 2015
+2017
 2016 A
 2016 A
-2015 A
-2015 A
 
 4 décembre
 27 juillet
 14 avril
 14 avril
 5 septembre
+9 avril
 14 avril
+11 février
 22 octobre
 14 avril
 14 avril
+27 janvier
 4 mai
 14 avril
 14 avril
 14 avril
 14 avril
+16 décembre
 14 juillet
 14 avril
 14 avril
@@ -1064,55 +1084,93 @@ Entrée en vigueur
 14 mai
 18 novembre
 19 avril
+20 décembre
 14 avril
 16 avril
 14 avril
+7 juillet
 30 juin
 16 août
+
+2015
+2015
+2015
+2015
+2015
+2017
+2015
+2017
+2015
+2015
+2015
+2017
+2016
+2015
+2015
+2015
+2015
+2016
+2015
+2015
+2015
+2015
+2015
+2015
+2015
+2015
+2015
+2016
+2016
+2015
+2015
+2015
+2017
+2016
+2016
+
+RO 2016 2777, 2017 2287.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
+0.747.363.5
+
+Enlèvement des épaves. Conv. int. de Nairobi 2007
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Tonga
+Tuvalu
+
+20 mars
+17 février
+
+Entrée en vigueur
+
+2015 A
+2015 A
+
 20 juin
 17 mai
 
 2015
 2015
-2015
-2015
-2015
-2015
-2015
-2015
-2015
-2016
-2015
-2015
-2015
-2015
-2015
-2015
-2015
-2015
-2015
-2015
-2015
-2015
-2015
-2016
-2015
-2015
-2015
-2016
-2016
-2015
-2015
 
 * Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
-consultés à l’adresse du site Internet de l’Organisation maritime internationale (OMI):
-http://www.imo.orgou obtenus à la Direction du droit international public (DDIP), Section
-des traités internationaux, 3003 Berne.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet de
+l’Organisation maritime internationale (OMI): www.imo.org ou obtenus à la Direction du
+droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a La Conv. ne s’applique pas aux régions administratives spéciales (SAR) de Hong Kong et
+Macao.
+b La Conv. ne s’applique qu’à la partie européenne des Pays-Bas
 
-9
+19
 
-18
+0.747.363.5
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(www.dfae.admin.ch/traites).
+20
+
+Navigation
