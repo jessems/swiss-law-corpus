@@ -1,48 +1,46 @@
 ---
 jurisdiction: "NE"
 number: "863.102"
-title: "Règlement d'exécution de la loi sur la préservation et l'assurance des bâtiments"
+title: "Règlement d’exécution de la loi sur la préservation et l’assurance des bâtiments"
 lang: "fr"
-version: "2014-03-24"
-source: "https://www.lexfind.ch/tolv/53294/fr"
+version: "2017-03-15"
+source: "https://www.lexfind.ch/tolv/53298/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10024"
 format: "pdf"
 ---
 
 863.102
-1er
-décembre
-2003
+15
+mars
+2017
 
-Règlement d'exécution
-de la loi sur la préservation et l'assurance
-des bâtiments (RLAB)
+Règlement
+d’exécution de la loi sur la préservation et l’assurance des
+bâtiments (RLAB)
 
-Etat au
-24 mars 2014
+État au
+15 mars 2017
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur la préservation et l'assurance des bâtiments (LAB), du 29 avril
-20031);
-vu le préavis de la Chambre d'assurance;
-sur la proposition du conseiller d'Etat, chef du Département de la gestion du
-territoire,
-arrête:
+Le Conseil d’État de la République et Canton de Neuchâtel,
+vu la loi sur la préservation et l'assurance des bâtiments (LAB), du 30 août
+20161) ;
+vu le préavis de la Chambre d'assurance ;
+sur la proposition du conseiller d'État, chef du Département de la justice, de la
+sécurité et de la culture,
+arrête :
 
-CHAPITRE PREMIER
+TITRE PREMIER
 Dispositions générales
-Dénomination
-
-Article premier L'établissement exerce ses missions sous le nom
-d’"Etablissement cantonal d'assurance et de prévention", abrégé "ECAP".
-
-Missions:
+CHAPITRE PREMIER
+But, institution et missions
+Missions :
 1. Assurance des
 bâtiments
 
-Art. 2 L'établissement assure tous les bâtiments situés sur le territoire
-cantonal qui sont soumis à l'obligation d'assurance et assume toutes les
-tâches qui en découlent.
+Article premier L'Établissement cantonal d'assurance et de prévention
+(ECAP), (ci-après : l'établissement) assure tous les bâtiments situés sur le
+territoire cantonal qui sont soumis à l'obligation d'assurance et assume toutes
+les tâches qui en découlent.
 
 2. Prévention des
 dommages
@@ -50,197 +48,376 @@ incendie et
 éléments
 naturels
 
-Art. 32) 1En matière de prévention, l'établissement est en charge de
-l'application des dispositions découlant de la loi sur la prévention et la défense
-contre les incendies et les éléments naturels ainsi que les secours (LPDIENS),
-du 27 juin 20123), et de ses dispositions d'exécution.
-2
+Art. 2 En matière de prévention et de lutte contre les dommages,
+l'établissement est en charge de l’exécution des tâches qui lui sont confiées
+par la loi sur la prévention et la défense contre les incendies et les éléments
+naturels ainsi que les secours (LPDIENS), du 27 juin 20122), et par ses
+dispositions d'exécution.
 
-Les mesures de prévention contre l'incendie et les éléments naturels, sujettes
-à subventions, ainsi que leur taux, sont définis dans le règlement de
-subvention spécifique de l'ECAP.
-3. Lutte contre les
-dommages
-
-Art. 44) 1En matière de lutte contre les dommages, l'établissement est en
-charge de l'application des dispositions découlant de la loi sur la prévention et
-la défense contre les incendies et les éléments naturels ainsi que les secours
-(LPDIENS), du 27 juin 2012, et de ses dispositions d'exécution.
-2
-
-Les objets et mesures subventionnés, ainsi que le taux et principes de
-subvention sont définis dans le règlement de subvention spécifique de l'ECAP.
-
-o
-
-FO 2003 N 93
-1)
-RSN 863.10
-2)
-Teneur selon R du 24 mars 2014 (RSN 861.100; FO 2014 N° 13) avec effet immédiat
-3)
-RSN 861.10
-4)
-Teneur selon R du 24 mars 2014 (RSN 861.100; FO 2014 N° 13) avec effet immédiat
-
-1
-
-863.102
-CHAPITRE II
+CHAPITRE 2
 Organisation
 Membres de la
 Chambre
 
-Art. 5 Les six membres de la Chambre, nommés par le Conseil d'Etat, sont
-choisis parmi les propriétaires de bâtiments sis dans le canton de manière à
-représenter, si possible, l'ensemble des districts, ainsi que les principales
-catégories d'assurés et les professions étroitement liées aux questions
-immobilières.
+Art. 3 1Les six membres de la Chambre d’assurance immobilière (ci-après : la
+Chambre), nommés par le Conseil d'État, sont choisis parmi les propriétaires
+de bâtiments sis dans le canton de manière à représenter, si possible :
+a) chaque région de défense et de secours ;
+b) les principales catégories d'assurés ;
+c) les professions susceptibles d'apporter à la Chambre les compétences
+nécessaires à ses missions.
+2
 
-Organe de
-contrôle
+Ils sont domiciliés dans le canton.
+o
 
-Art. 6
+FO 2017 N 11
+1)
+RSN 863.10
+2)
+RSN 861.10
 
 1
 
-La Chambre désigne l'organe de contrôle qui doit être une fiduciaire.
+863.102
+3
 
+Par analogie à sa compétence de nomination, le Conseil d'État peut destituer
+un membre de la Chambre.
+Règlements
+Art. 4 1En sus des dispositions d’exécution devant être sanctionnées par le
+relatifs à la gestion Conseil d’État, la Chambre est compétente pour édicter tout règlement
+opérationnelle
+
+nécessaire à la gestion opérationnelle de l’établissement.
 2
 
-Outre la révision habituelle des comptes, l'organe de contrôle doit s'assurer de
-la solvabilité de l'établissement et de l'existence de réserves suffisantes.
-Statut du
-personnel
+L'établissement soumet à l'approbation de la Chambre les règlements de
+subvention définissant en particulier :
+a) les mesures de prévention contre l'incendie et les éléments naturels,
+sujettes à subventions, ainsi que leur taux ;
+b) les objets et mesures subventionnés dans le cadre de la lutte contre les
+dommages, ainsi que les taux et principes de subvention.
+3
 
-Art. 7 Le Conseil d'Etat détermine, par arrêté, dans quelle mesure les
-dispositions de la loi sur le statut de la fonction publique, du 28 juin 19955), et
-de ses dispositions d'exécution, s'appliquent aux membres de la direction et du
-personnel de l'établissement.
+La Chambre peut émettre un règlement concernant les frais et émoluments
+perçus par l'établissement.
+Compétences
+financières et en
+matière de
+signature
 
-Signature
+Art. 5 La Chambre définit ses propres compétences notamment en matière
+financière et de signature, celles de son président ainsi que celles de la
+direction.
 
-Art. 8 La Chambre définit les compétences de la direction et du personnel en
-matière de signature.
+Organe de révision Art. 6
 
-CHAPITRE III
-Assurances
+La Chambre désigne l'organe de révision qui est une personne
+physique ou morale agréée en tant qu’expert-réviseur au sens de la législation
+fédérale sur la surveillance de la révision.
+
+Experts externes
+
+Art. 7 Le mode d'organisation et de fonctionnement des experts externes est
+de la compétence de l'établissement.
+
+TITRE II
+Assurance
+CHAPITRE PREMIER
+Étendue
 Assurance
 obligatoire
 
-Art. 9 1Les bâtiments d'une valeur d'assurance supérieure à 5000 francs
-doivent être assurés.
+Art. 8 1Est considéré comme bâtiment toute construction d'une certaine
+importance, servant à abriter des hommes, des animaux ou des choses, liée
+au sol de manière fixe et durable.
 2
 
-Est considérée comme bâtiment toute construction d'une certaine importance,
-servant à abriter des hommes, des animaux ou des choses, et liée au sol de
-manière fixe et durable; elle ne comprend pas les éléments extérieurs
-desservant le bâtiment, tels que conduites, canalisations et drainages.
+Les bâtiments d'une valeur d'assurance supérieure à 5'000 francs doivent être
+assurés.
 3
 
-Les objets et installations, généralement compris dans l'assurance du
-bâtiment, sont précisés dans les conditions générales d'assurance.
-Assurance
-facultative:
-1. Principe
+Sont exclus du champ de l'assurance les éléments extérieurs desservant le
+bâtiment, tels que conduites, canalisations et drainages.
+Conditions
+générales
 
-Art. 10 1La Chambre détermine les éléments et risques qui peuvent être
-assurés en plus de ceux compris dans l'assurance obligatoire.
+Art. 9 1Les conditions générales d'assurance émises par l'établissement
+stipulent en particulier les couvertures et conditions de l'assurance.
 2
 
-Les couvertures et conditions sont précisées dans les conditions générales
-d'assurance.
-2. Eléments
-assurables
+Elles précisent en outre les objets et installations généralement compris dans
+l'assurance du bâtiment.
+3
 
-Art. 11 Peuvent faire l'objet de l'assurance facultative:
-a) les éléments qui ne peuvent être assimilés à du mobilier, sans pour autant
-faire partie intégrante du bâtiment, et qui appartiennent, en principe, au
-propriétaire; par exemple: couvertures de piscines, clôtures, équipements
-de laboratoire etc.;
-b) les bâtiments d'une valeur d'assurance inférieure à 5000 francs, pour autant
-qu'ils puissent être assurés avec le bâtiment principal.
-
-5)
+La facturation annuelle mentionne la version des conditions générales
+applicables. Celles-ci peuvent être consultées auprès de l'établissement ou sur
+son site internet.
 
 2
-
-RSN 152.510
 
 863.102
-3. Risques
+Assurance au
+premier risque
 
-Art. 12 Les risques couverts sont limités à ceux relatifs à l'incendie et aux
-éléments naturels qui ne sont pas expressément exclus par la loi.
-
-4. Forme:
-a assurance
-comprise dans
-l'assurance du
-bâtiment
-
-Art. 13 1Lorsque l'assurance facultative est comprise dans l'assurance du
-bâtiment, les éléments assurés, ainsi que leur valeur d'assurance, sont
-précisés dans le procès-verbal d'estimation.
-
-b) assurance
-distincte du
-bâtiment
-
-Art. 14 1L'assurance facultative, distincte du bâtiment, fait l'objet de
-conditions spécifiques, notamment concernant le montant, la durée, etc.
-
+Art. 10 1Par la conclusion d'une couverture au premier risque, un dommage
+reconnu par l'établissement est indemnisé jusqu'à concurrence de la somme
+convenue, sans réduction proportionnelle pouvant résulter de la différence
+entre la valeur d'assurance arrêtée et la valeur à neuf théorique.
 2
 
-Pour le surplus, cette forme d'assurance est régie par les dispositions légales
-applicables à l'assurance du bâtiment.
+Une surprime est perçue selon règlement tarifaire.
 
-2
-
-Conformément à l'article 52 LAB, la prime est calculée et facturée
-séparément; elle n'est pas soumise à la contribution pour la prévention et la
-défense contre les dommages.
-3
-
-Elle peut être dénoncée par l'établissement ou le propriétaire à la suite d'un
-sinistre ou à son échéance.
-
-CHAPITRE IV
-Valeurs d'assurance
-Valeur à neuf:
+Assurance
+facultative :
 1. Principe
 
-Art. 15 1La valeur à neuf est calculée sur la base du volume réel et du coût
+Art. 11 Peuvent faire l'objet de l'assurance facultative :
+a) les éléments qui ne peuvent être assimilés à du mobilier, sans pour autant
+faire partie intégrante du bâtiment, et qui appartiennent, en principe, au
+propriétaire ;
+b) les bâtiments d'une valeur d'assurance inférieure à 5'000 francs, pour
+autant qu'ils puissent être assurés avec le bâtiment principal.
+
+2. Contrat
+
+Art. 12 1Les bâtiments et les éléments assurés à titre facultatif font l'objet
+d'une convention particulière intégrée à la police d'assurance.
+2
+
+Cette convention peut être résiliée pour la fin d'une année civile moyennant
+un préavis de 3 mois ou lors d'un sinistre.
+3
+
+Pour le surplus, cette forme d’assurance est régie par les dispositions légales
+applicables à l’assurance du bâtiment
+
+CHAPITRE 2
+Couverture
+Généralités
+
+Art. 13 1Conformément à l'article 26 de la loi sur la préservation et
+l’assurance des bâtiments (LAB), du 30 août 2016, les articles du présent
+chapitre précisent l'étendue de certains risques couverts, non couverts et
+exclus.
+2
+
+En principe, les dommages dus aux éléments naturels et à la foudre sont
+reconnus comme tels si plusieurs bâtiments ou objets de résistance
+comparable, situés au même endroit, ont été endommagés.
+Étendue de la
+couverture des
+risques :
+1. Incendie
+
+Art. 14 Sont couverts :
+a) les dommages causés par le feu et ses conséquences directes, la fumée et
+la chaleur, sous réserve de l'article 18 du présent règlement ;
+b) les dégâts manifestes causés par la fumée et la chaleur aux bâtiments
+situés aux alentours d’un bâtiment incendié ;
+c) les dommages consécutifs à des actes terroristes et des manifestations,
+ceux-ci n'étant pas considérés comme troubles intérieurs, dans la mesure
+où ces dommages sont causés par des risques assurés, selon l’article 21
+LAB.
+
+2. Fumées
+soudaines et
+accidentelles
+
+Art. 15 Les dommages causés par la fumée due à une combustion
+accidentelle en l’absence de flamme sont couverts.
+
+3. Explosions
+
+Art. 16 Les dommages causés par le souffle d’une explosion sont couverts,
+même en l’absence d’incendie.
+
+3
+
+863.102
+4. Chute
+d’aéronefs ou
+de leur fret
+
+Art. 17 Sont également couverts les dommages au sens de l'article 21, lettre
+e LAB, les dommages consécutifs :
+a) à l'atterrissage d'urgence d'aéronefs ;
+b) à la chute d'engins spatiaux.
+
+Risques incendie
+non couverts
+
+Art. 18 Ne sont pas couverts les dommages causés au bâtiment par :
+a) le dégagement de fumée ou de chaleur dû à l'usure des installations ;
+b) une utilisation normale du feu, de la fumée ou de la chaleur ;
+c) les fumées résultant de la manipulation accidentelle ou du stockage
+incompatible de produits chimiques ;
+d) les comportements inadéquats qui exposent les éléments assurés à l'effet
+de la chaleur et ont pour conséquence le roussissement, par exemple:
+casserole chaude déposée sur un plan de travail, brûlures causées par des
+cigarettes ou autres objets incandescents, etc. ;
+e) la foudre à des installations non conformes à la norme sur les installations à
+basse tension (NIBT).
+
+Étendue de la
+couverture des
+risques éléments
+naturels :
+1. Ouragan
+
+Art. 19 1Est considéré comme ouragan un mouvement de l’air d’une violence
+extrême provoqué par les conditions atmosphériques.
+2
+
+L’existence d’un ouragan est présumée lorsque, dans le voisinage de l’objet
+assuré, une majorité des bâtiments construits et entretenus de façon adéquate
+ont vu notamment leur toit arraché partiellement ou en totalité, ou que des
+arbres sains ont été considérablement endommagés.
+3
+
+En l’absence de faits au sens de l’alinéa 2, l’établissement indemnise les
+dommages si, en ce qui concerne l’objet assuré, la vitesse du vent a atteint au
+minimum 63 km/h (moyenne établie sur 10 minutes) ou que les rafales ont
+atteint des pointes à 100 km/h minimum.
+4
+
+Si les conditions dans le voisinage ne permettent pas de disposer d’un constat
+des dommages au sens de l’alinéa 2 et si les valeurs mesurées au sens de
+l’alinéa 3 ne peuvent pas être appliquées à l’objet assuré, l’établissement peut
+indemniser les dommages dans la mesure où l’on peut déduire du constat des
+dommages sur l’objet assuré que les conditions auraient été remplies au sens
+de l’alinéa 2.
+2. Crues et
+inondations
+dues à des
+précipitations
+soudaines et
+exceptionnelles
+
+Art. 20 Lors de crues et inondations dues à des précipitations soudaines et
+exceptionnelles, sont couverts les dommages dus aux eaux de surface, sous
+réserve de l'article 24 LAB et de l'article 25, du présent règlement.
+
+3. Poids et
+glissement de
+la neige
+
+Art. 21 Les dommages dus au poids et glissement de la neige sur les toits
+sont couverts à condition que des précipitations importantes et répétitives
+n'aient pas permis à l'assuré de dégager le toit de son bâtiment; l'article 25, du
+présent règlement est réservé.
+
+4. Glissements de
+terrains
+
+Art. 22 1Sont couverts les glissements de terrains constitués par un
+glissement de terre sur une surface inclinée, sous réserve de l'article 25, du
+présent règlement.
+
+4
+
+863.102
+2
+
+On parle de glissement de terrain lorsqu’une quantité importante de terre
+glisse naturellement et inexorablement. Un glissement de terrain est présumé
+tel lorsque, au moment de la survenance du dommage à l’objet assuré,
+d’autres bâtiments ont été endommagés dans les environs, lorsque des
+crevasses et des fractures sont apparues dans la terre ou lorsque des arbres,
+des mâts ou des clôtures se sont inclinés.
+5. Chutes de
+pierres et
+éboulements
+
+Art. 23 Les dommages causés par des chutes de pierres et des éboulements
+sont couverts lorsque ces phénomènes se produisent subitement,
+inéluctablement et spontanément, sous réserve de l'article 25, du présent
+règlement.
+
+6. Dolines
+
+Art. 24 Sont couverts les dégâts consécutifs à un effondrement de terrain
+provoqué par une doline lorsque ce phénomène se produit subitement,
+inéluctablement et spontanément, sous réserve de l'article 25, du présent
+règlement.
+
+Risques éléments
+naturels non
+couverts
+
+Art. 25 1Sont considérés, au sens de l'article 24, lettre a LAB comme
+dommages qui ne sont pas dus à une action d'une violence extraordinaire ou
+qui résultent d'une action continue, et ne sont pas couverts ceux causés par :
+a) la pression et le tassement du terrain ;
+b) les effets du gel ou de l'humidité ;
+c) les infiltrations et la pénétration d'eau de pluie, de neige ou de fonte à
+travers l'enveloppe du bâtiment.
+2
+
+Les dommages prévisibles qui auraient pu être évités par des mesures
+appropriées, au sens de l'article 24, lettre b, LAB ne sont pas couverts dans la
+mesure où le propriétaire pouvait en avoir connaissance.
+3
+
+Sont assimilées à des défauts de construction, au sens de l'article 24, lettre c
+LAB et ne sont pas couverts, les dommages causés par l'utilisation de
+matériaux inappropriés n'offrant pas une résistance suffisante aux éléments
+naturels, et la mauvaise conception des aménagements d'évacuation des eaux
+de surface.
+4
+
+Sont assimilés à des défauts d'entretien, au sens de l'article 24, lettre c LAB et
+ne sont pas couverts les dommages causés à des matériaux que l'usure a
+fragilisés.
+5
+
+Les dommages aux bâtiments qui ont été construits ou transformés dans des
+zones à risque, en dessous de la cote centennale des lacs, après
+l'établissement des cartes de dangers ne sont pas couverts.
+6
+
+Les dégâts causés par l'ouragan, du fait des portes, fenêtres, coupoles,
+lucarnes et fenêtres pour toit en pente laissées ouvertes, ainsi que les stores
+en toile laissés déployés, ne sont pas couverts.
+
+CHAPITRE 3
+Valeurs d’assurance
+Valeur à neuf :
+1. Principe
+
+Art. 26 1La valeur à neuf est calculée sur la base du volume réel et du coût
 unitaire du mètre cube spécifiques aux diverses parties du bâtiment.
 2
 
 Le coût unitaire du mètre cube est fonction de l'importance du volume et de la
 qualité de la construction.
+
+5
+
+863.102
 3
 
 Les experts tiendront compte également de la difficulté d'accès et d'autres
 obstacles à la construction.
-2. Bâtiments neufs Art. 16
-
-En principe, la valeur à neuf correspond au coût effectif des éléments
-assurables de la construction en mode contemporain.
-
-3. Bâtiments
+2. Bâtiments neufs Art. 27 1En principe, la valeur à neuf correspond au coût effectif des éléments
+et bâtiments
+assurés, reconstruits avec des matériaux contemporains.
 existants
-
-Art. 17 1L'évaluation de la valeur à neuf se base sur les coûts d'une
-reconstruction à l'identique, en exécution contemporaine, c'est-à-dire,
-respectivement de même niveau de confort, ainsi qu'avec des matériaux et
-une mise en œuvre actuels respectant les normes techniques en vigueur au
-moment de l’estimation, notamment celles relatives à l’isolation thermique.
 2
 
-La valeur à neuf peut être dépréciée lorsque le bâtiment est, globalement ou
-pour l'une ou l'autre de ses parties, vétuste ou mal entretenu; la dépréciation
-ne peut excéder 30% de la valeur à neuf de l'ensemble du bâtiment.
-Valeur actuelle
+La valeur à neuf doit permettre le rétablissement du bâtiment dans un niveau
+de confort et de qualité similaires.
+3
 
-Art. 18
+La valeur à neuf peut être réduite lorsque le bâtiment est, globalement ou
+pour l'une ou l'autre de ses parties, vétuste ou mal entretenu ; la dépréciation
+ne peut excéder 30% de la valeur à neuf de l'ensemble du bâtiment. On parle
+dès lors de valeur à neuf dépréciée.
+Valeur actuelle :
+1. Principe
+
+Art. 28
 
 1
 
@@ -252,115 +429,148 @@ Le taux de réduction par rapport à la valeur à neuf est fixé par l'établiss
 
 3
 
-La valeur actuelle est appliquée lorsque le bâtiment:
+La valeur actuelle est appliquée lorsque le bâtiment est, globalement ou pour
+quelques-unes de ses parties significatives, vétuste ou mal entretenu et qu'il a
+perdu dans son ensemble plus de 30% de sa valeur à neuf.
+2. Contenu
 
-a) est, globalement ou pour quelques-unes de ses parties significatives,
-vétuste ou mal entretenu et qu'il a perdu dans son ensemble plus de 30%
-de sa valeur à neuf;
-b) est particulièrement exposé aux risques dus aux éléments naturels, de par
-son état d'entretien ou son emplacement;
-3
+Art. 29 Le taux de dépréciation globale par rapport à la valeur à neuf et la
+valeur d'assurance ou la désignation des parties dépréciées et leur taux de
+dépréciation par rapport à la valeur à neuf, ainsi que la valeur globale
+d'assurance sont communiqués à l’assuré.
 
-863.102
-c) n'est pas construit dans les règles de l'art et que cet état contribue à
-accroître les risques incendie ou éléments naturels.
-Valeur convenue:
+Valeur convenue :
 1. Principe
 
-Art. 19 1Le choix de l'assurance en valeur convenue doit reposer sur des
-éléments objectifs; il ne peut en aucun cas découler de la volonté de l'assuré
+Art. 30 1Le choix de l'assurance en valeur convenue doit reposer sur des
+éléments objectifs ; il ne peut en aucun cas découler de la volonté de l'assuré
 de réduire le montant de la prime.
 2
 
 La valeur convenue est déterminée d'un commun accord entre l'établissement
 et l'assuré.
-2. Supérieure à la
-valeur à neuf
+2. Condition
 
-Art. 20 Une valeur convenue, supérieure à la valeur à neuf, peut être retenue
-pour permettre une reconstruction, partielle ou totale, selon des techniques et
-avec des matériaux sauvegardant l'aspect actuel du bâtiment.
+Art. 31 Une valeur convenue, différente de la valeur à neuf, peut être
+retenue :
+a) lorsque la nature du bâtiment rend la valeur à neuf difficile à estimer ;
+b) pour permettre une reconstruction, partielle ou totale sauvegardant l'aspect
+actuel du bâtiment ;
+c) s'il est manifeste, lors de l'estimation, que le bâtiment ne sera pas
+reconstruit.
 
-3. Inférieure à la
-valeur à neuf
-
-Art. 21 1Une valeur convenue, inférieure à la valeur à neuf, peut être retenue
-si l'assuré a de bonnes raisons de décider qu'en cas de sinistre, tout en
-conservant l'affectation du bâtiment, il ne le reconstruira pas tel qu'il était avant
-le sinistre.
-2
-
-En principe, cette valeur ne peut pas être inférieure à la moitié de la valeur à
-neuf de l’ensemble du bâtiment.
-3
-
-Elle peut être exceptionnellement assortie d'une assurance au premier risque.
-
+Assurance premier Art. 32 Si la valeur convenue est inférieure à la valeur à neuf, une assurance
+risque
+au premier risque est conclue et s'applique en cas de dommage partiel.
 Valeur de
-démolition
+démolition :
+1. Principe
 
-Art. 22 1Sont notamment assurés à la valeur de démolition les bâtiments
-désaffectés faisant l’objet d’une demande de démolition ou acquis en vue
-d’être démolis pour permettre la réalisation d’un projet de construction.
+Art. 33 1La valeur de démolition est réservée aux bâtiments désaffectés,
+faisant l'objet d'une demande de démolition ou acquis en vue d'être démolis.
 2
 
 Cette valeur d’assurance sera appliquée jusqu’à l’entrée en force de
-l’autorisation de démolir, respectivement jusqu’à la sanction du nouveau projet.
-3
+l’autorisation de démolir.
+2. Demande
+d’autorisation
 
-La valeur de démolition s'établit en principe sur la base du volume du
-bâtiment; le cas échéant, les valeurs vénales des matériaux récupérables
-seront mentionnées sur le procès-verbal d'estimation.
-4
+6
 
-Les valeurs vénales prennent en compte les frais de démolition et de transport
-des matériaux.
-Valeur provisoire:
-1. Principe
-
-Art. 23 Aucune valeur provisoire n'est calculée pour des travaux d'une valeur
-inférieure à 20.000 francs.
-
-2. Nouvelle
-construction
-
-Art. 24 1La valeur d'assurance provisoire correspond aux 60% de la valeur
-estimée de la construction.
-2
-
-Cette valeur vaut jusqu'à l'estimation définitive de la valeur d'assurance du
-bâtiment.
-3. Transformations
-importantes
-
-Art. 25 1Les transformations sont réputées importantes si leur valeur est
-supérieure aux 5% de la valeur à neuf du bâtiment et, dans tous les cas,
-supérieure à 100.000 francs, sans prise en compte des éventuels travaux
-d’entretien engagés parallèlement aux transformations.
-2
-
-La valeur de l’assurance provisoire est égale aux 60% de la valeur estimée
-des travaux apportant une plus-value au bâtiment; l'assurance de base du
-bâtiment est en principe maintenue durant les travaux, sous réserve de la
-désaffectation de celui-ci.
-4
+Art. 34 1À réception de la demande des propriétaires, l’établissement fixera,
+s’il y a lieu et d’entente avec eux, la date de visite d’estimation du bâtiment.
 
 863.102
+2
+
+En principe, le bâtiment sera estimé à la valeur de démolition; le cas échéant,
+l’établissement décidera, en accord avec le propriétaire, de convenir d'une
+assurance au premier risque permettant des réparations de moindre
+importance.
 3
 
-Si le bâtiment est désaffecté pour permettre la réalisation des transformations,
-la valeur de l'assurance provisoire correspondra aux 60% du cumul de la
-valeur du bâtiment désaffecté et des travaux à plus-value.
+Le propriétaire doit communiquer à l’établissement une copie de l'autorisation
+de démolir délivrée par la commune.
+Valeur provisoire :
+1. Principe
+
+Art. 35 1La valeur d'assurance provisoire s'applique dès la date de début des
+travaux communiquée par le propriétaire jusqu'à l'estimation définitive de la
+valeur d'assurance du bâtiment.
+2
+
+Le montant d'éventuels travaux d'entretien n'entre pas dans le calcul de la
+valeur d'assurance provisoire.
+3
+
+L'assurance de base du bâtiment est en principe maintenue durant les
+travaux.
 4
 
-La valeur d’assurance de l’ensemble du bâtiment est rectifiée lors de
-l’estimation définitive de la valeur d’assurance.
+En cours de travaux, l'établissement n'effectue généralement pas de visite de
+l'objet en construction ou en transformation.
+5
+
+Pour tous les bâtiments assurés à une valeur inférieure à la valeur à neuf, les
+travaux d'entretien sont à annoncer à la fin des travaux selon la procédure de
+l'article 38 du présent règlement.
+2. Transformations Art. 36 1Les transformations sont réputées importantes si la valeur des plusimportantes et values est supérieure aux 5% de la valeur à neuf du bâtiment ou, dans tous les
+peu
+cas, supérieure à 100'000 francs. Les transformations qui ne répondent pas à
+importantes
+
+ces critères sont qualifiées de peu importantes.
+2
+
+Aucune valeur provisoire n'est calculée pour des travaux d'une valeur
+inférieure à 20'000 francs.
+3. Annonce
+a) transformations
+importantes
+
+Art. 37 1Pour toute construction nouvelle ou transformations importantes, le
+propriétaire a l'obligation de faire une demande d'assurance avant le début des
+travaux au moyen d'un formulaire ad hoc.
+2
+
+La demande doit préciser notamment les dates présumées de début et de fin
+des travaux, la valeur estimée de ceux-ci, ainsi que le volume de la
+construction, des extensions, des destructions ou celui soumis à
+transformation.
+b) transformations Art. 38
+peu importantes
+
+1
+
+Si les transformations sont réputées peu importantes, le propriétaire
+a l’obligation de faire une demande d’assurance à la fin des travaux sur un
+document ad hoc qui mentionne notamment le coût effectif des travaux et leur
+date de terminaison.
+2
+
+Les transformations dont la valeur est inférieure à 20'000 francs, sont
+annoncées à la fin des travaux.
+4. Valeur
+d’assurance
+
+Art. 39 1L’établissement détermine la valeur provisoire d’assurance sur la
+base des informations fournies, conformément à l'article 37, alinéa 2 du
+présent règlement.
+2
+
+Si la valeur d’assurance provisoire a été notoirement sous-estimée du fait des
+indications fournies par le propriétaire, les articles 53, alinéa 2 et 83, alinéa 1
+lettre h LAB sont réservés.
+
+7
+
+863.102
 Indexation
 périodique des
 valeurs
-d'assurance
+d’assurance
 
-Art. 26 1La Chambre est compétente pour décider de l’indexation des valeurs
+Art. 40 1La Chambre est compétente pour décider de l’indexation des valeurs
 d’assurance.
 2
 
@@ -369,390 +579,171 @@ des prix de la construction de l’espace Mittelland, calculé par l’Office f�
 la statistique.
 3
 
-Ne sont pas indexées:
+Ne sont pas indexées :
 
-a) les valeurs d'assurance des bâtiments dépréciés de plus de 60% par
-rapport à la valeur à neuf;
-b) les valeurs provisoires, sous réserve de celles concernant des bâtiments
-dont la construction dure plus de 2 ans;
-c) les valeurs de démolition.
+a) les valeurs d'assurance des bâtiments inférieures de plus de 60% par
+rapport à la valeur à neuf ;
+b) les valeurs provisoires ;
+c) les valeurs de démolition et les valeurs convenues inférieures à la valeur à
+neuf.
 
-CHAPITRE V
-Procédure d'estimation des valeurs d'assurance
-Construction
-nouvelle et
-transformations
-importantes:
-1. Demande
+CHAPITRE 4
+Procédure d’estimation
+Valeur définitive
+d’assurance
 
-Art. 27 1Pour toute construction nouvelle ou transformations importantes, le
-propriétaire a l'obligation de faire une demande d'assurance avant le début des
-travaux au moyen d'un formulaire ad hoc.
-
-2. Valeur
-provisoire
-d'assurance
-
-Art. 28 1L’établissement détermine la valeur provisoire d’assurance sur la
-base des informations fournies, conformément à l'article 27, alinéa 2.
-
-2
-
-La demande doit préciser notamment les dates présumées de début et de fin
-des travaux, la valeur estimée de ceux-ci, ainsi que le volume de la
-construction, des extensions, des destructions ou celui soumis à
-transformation.
-
-2
-
-En principe, l'établissement n'effectue pas de visite de l'objet en construction
-ou en transformation.
-3. Valeur définitive Art. 29 A la fin des travaux, l’établissement fixera, d’entente avec le
-d'assurance
+Art. 41 1À la fin des travaux, l’établissement fixera, d’entente avec le
 propriétaire, la date de la visite d’estimation du bâtiment, puis déterminera la
-
-valeur d’assurance.
-4. Petits bâtiments Art. 30
-ou annexes
-
-Les transformations réputées importantes, effectuées sur de petits
-bâtiments ou annexes au bâtiment principal et dont la valeur est inférieure à
-20.000 francs, sont annoncées à la fin des travaux, selon la procédure décrite
-à l’article 32.
-
-5. Valeur
-Art. 31 Si la valeur d’assurance provisoire a été notoirement sous-estimée du
-provisoire sousfait des indications fournies par le propriétaire, les articles 57, alinéa 2, et 90,
-estimée
-
-lettre h, LAB sont réservés.
-
-5
-
-863.102
-Transformations
-de peu
-d'importance
-
-Art. 32 1Si les transformations sont réputées peu importantes, le propriétaire
-a l’obligation de faire une demande d’assurance à la fin des travaux.
+valeur d’assurance de l’ensemble du bâtiment.
 2
 
-La demande effectuée sur un document ad hoc doit mentionner notamment le
-coût effectif des travaux et la date de leur terminaison.
-3
+En cas de transformations peu importantes, la nouvelle estimation pourra se
+faire sans visite.
+Estimation
 
-La date de visite de l’estimation sera fixée, d’entente avec le propriétaire, dès
-la réception de la demande d’assurance; le cas échéant, la nouvelle estimation
-pourra se faire sans visite.
+Art. 42 1La vérification périodique des estimations a lieu en principe tous les
+10 ans.
+2
+
+Lorsqu'il présuppose un changement d'affectation, une surévaluation ou une
+sous-évaluation de la valeur d'assurance, l'établissement peut procéder à une
+nouvelle estimation.
 Changements
 apportés à la
 construction
 
-Art. 33 1Le propriétaire a l’obligation d’annoncer, au moyen d'un formulaire ad
-hoc et dans les 20 jours, les modifications apportées au bâtiment par la
-suppression d’éléments, ainsi que les événements susceptibles de modifier les
-risques ou la valeur d’assurance.
+Art. 43 1L’obligation d’annoncer doit être accomplie, au moyen d'un
+formulaire ad hoc. Cette obligation inclut également la désaffectation ou tout
+changement d'affectation, total ou partiel, du bâtiment.
 2
 
-A la réception de l’annonce, l’établissement fixera, d’entente avec le
-propriétaire, la date de la visite d’estimation du bâtiment, puis déterminera la
-nouvelle valeur d’assurance.
-3
-
-Il modifiera, le cas échéant, la classification du risque lié à la construction, le
-taux de majoration de la prime pour risques accrus ou le taux de réduction de
-la prime pour mesures de prévention.
-Changement
-d'affectation
-
-Art. 34 1Le propriétaire a l’obligation d’annoncer dans les 20 jours la
-désaffectation du bâtiment et, dès qu’il en a connaissance, les changements
-d’affectation, partielle ou totale, du bâtiment.
-2
-
-L’établissement modifiera, le cas échéant, la classification du risque lié à
-l’usage du bâtiment ou le taux de majoration de la prime pour risques accrus.
-3
-
-En principe, les modifications mentionnées à l'alinéa précédent s’effectuent
-sans visite préalable.
-Demande
-d'autorisation de
-démolir
-
-Art. 35 1Le propriétaire doit communiquer à l’établissement une copie de la
-demande d’autorisation de démolir faite à la commune.
-2
-
-A la réception du document, l’établissement fixera, s’il y a lieu et d’entente
-avec le propriétaire, la date de visite d’estimation du bâtiment.
-3
-
-En principe, le bâtiment sera estimé à la valeur de démolition; le cas échéant,
-l’établissement décidera, en accord avec le propriétaire, de convenir d'une
-assurance permettant les réparations de moindre importance jusqu'à la
-désaffectation du bâtiment.
-4
-
-La commune communique un double de sa décision à l’établissement.
-
-Non-respect de
-l'obligation
-d'annoncer
-
-Art. 36 1En cas de non-respect de l'obligation d'annoncer faite aux articles 27
-à 35 du présent règlement, les articles 57, alinéa 2, et 90, lettre h, LAB sont
-réservés.
-2
-
-En cas de changement de propriétaire, l'obligation d'annoncer revient au
-nouveau propriétaire; les articles 57, alinéa 2, et 90, lettre h, LAB sont
-réservés.
+À la réception de l’annonce, l’établissement modifiera, le cas échéant, la
+classification du risque et le taux de prime net.
 Notification de
-l'estimation
-définitive:
-1. Principe et
-valeur à neuf
+l’estimation
+définitive
 
-6
-
-Art. 37 1La notification est faite à l'assuré par l'envoi de la police d'assurance
+Art. 44 1La notification est faite à l'assuré par l'envoi de la police d'assurance
 et du récapitulatif du procès-verbal d'estimation.
 2
 
-Ces documents renseignent notamment sur:
+Ces documents renseignent notamment sur :
+
+a) la valeur d'assurance et le taux de réduction pour toute valeur inférieure à la
+valeur à neuf ;
+b) le volume et la valeur d'assurance à neuf du bâtiment ;
+c) les éléments et objets compris dans la somme d'assurance globale (plusvalue et/ou convention particulière) ;
+d) la mention des mesures préventives équipant le bâtiment ou des risques
+accrus, que ce soit incendie ou éléments naturels ;
+e) la classe de risque unique pour l'ensemble du bâtiment, liée à la
+construction (résistance au feu) et à son usage (affectation) ;
+8
 
 863.102
-a) le volume et la valeur d'assurance à neuf du bâtiment;
-b) les objets et installations particuliers compris et non compris dans
-l'assurance;
-c) les éléments et objets compris dans la somme d'assurance globale, mais
-dont la valeur est précisée pour faciliter le calcul de l'indemnité, notamment
-en cas de sinistre partiel;
-d) la classe de risque lié à la résistance au feu du bâtiment et la classe de
-risque lié à son affectation; en cas d’affectation du bâtiment à des usages
-multiples, l’établissement détermine, en principe, une classe de risque
-unique pour l’ensemble du bâtiment;
-e) la mention des mesures préventives équipant le bâtiment ou des risques
-accrus, que ce soit incendie ou éléments naturels;
-f) les motifs de modification des classes de risque, des risques accrus et des
-réductions de risques;
-g) la date de l'estimation et la date d'entrée en vigueur de l'assurance si cette
+l’établissement détermine, en principe, une classe de risque unique pour
+l’ensemble du bâtiment ;
+f) les objets et installations particuliers compris et non compris dans
+l'assurance ;
+g) les conditions de l'assurance au premier risque, le cas échéant ;
+h) la date de l'estimation et la date d'entrée en vigueur de l'assurance, si cette
 dernière est différente de la date d'estimation.
 3
 
 En fonction du type de valeur d'assurance, les informations, mentionnées à
-l'alinéa précédent, seront complétées par celles mentionnées aux articles 38 à
-40 ci-après.
-2. Valeur actuelle
+l'alinéa précédent, seront complétées par celles mentionnées aux articles 28 à
+34 du présent règlement.
+Non-respect de
+l’obligation
+d’annoncer
 
-Art. 38 La valeur actuelle indique:
-a) le taux de dépréciation globale par rapport à la valeur à neuf et la valeur
-d'assurance, ou
-b) la désignation des parties dépréciées et leur taux de dépréciation par
-rapport à la valeur à neuf, ainsi que la valeur globale d'assurance.
-
-3. Valeur
-convenue
-
-Art. 39 La valeur convenue indique:
-a) le taux de réduction de l’assurance par rapport à la valeur à neuf, la valeur
-convenue et les raisons d’une valeur d’assurance inférieure à la valeur à
-neuf, ou
-b) les installations ou parties de bâtiments assurées séparément, moyennant
-convention particulière, et leur valeur convenue.
-
-4. Valeur de
-démolition
-
-Art. 40 La valeur de démolition indique le taux de dépréciation par rapport à
-la valeur à neuf et, le cas échéant, la valeur vénale des principaux éléments
-récupérables.
-
-CHAPITRE VI
-Classification des risques
-Eléments
-déterminant le
-risque incendie de
-la construction:
-1. Principe
-
-Art. 41 1Les bâtiments sont classés en fonction de la résistance au feu des
-matériaux utilisés et de leur importance relative.
+Art. 45 1En cas de non-respect de l'obligation d'annoncer au sens des articles
+37 et 38 du présent règlement, les articles 53, alinéa 2 et 83, alinéa 1 lettre h
+LAB sont réservés.
 2
 
-La conformité de la résistance au feu des matériaux est stipulée dans le
-répertoire suisse de la protection incendie de l'Association des établissements
-d'assurance contre l'incendie (AEAI).
-3
+En cas de changement de propriétaire, l'obligation d'annoncer revient au
+nouveau propriétaire; les articles 53, alinéa 2 et 83 alinéa 1, lettre h LAB sont
+réservés.
 
-Un système porteur par piliers est considéré comme un mur en surface pleine.
+CHAPITRE 5
+Primes d’assurance
+Tarif
 
-7
+Art. 46 Le règlement tarifaire, édicté par la Chambre, détermine :
+a) les classes de construction et les catégories d’usage en précisant les
+critères de classification ;
+b) le taux de la prime de base ;
+c) les taux de prime de risque pour chaque classe de risques ;
+d) le taux de la contribution pour la prévention et la défense contre les
+dommages ;
+e) les taux de majoration de la prime de risque pour les risques accrus, ainsi
+que les taux de réduction de la prime de risque pour les mesures de
+prévention ;
+f) le taux de la prime pour les bâtiments, en construction ou en cours de
+transformations importantes, faisant l’objet d’une assurance provisoire ;
+g) le montant maximal de l’indemnité d’un sinistre bagatelle ;
+h) le montant minimum de la facturation annuelle ;
+i) la limite inférieure des restitutions et facturations complémentaires ;
+j) les conditions de l'assurance au premier risque ;
+k) les franchises pour les sinistres feu et les sinistres éléments naturels ;
+l) les éventuels frais et émoluments.
 
-863.102
-4
+Franchise
+volontaire
 
-N'influencent pas la classification:
-
-a) les revêtements extérieurs des façades sur les éléments résistant au feu;
-b) les lucarnes, fenêtres pour toits en pente, petits lanterneaux en toiture, ainsi
-que les portes et fenêtres en façades;
-c) la qualité des matériaux utilisés pour l'exécution de la charpente;
-d) les murs non porteurs et les cloisons intérieures.
-2. Bâtiments
-massifs
-
-Art. 42 Les bâtiments sont considérés comme "massifs" lorsqu'ils répondent
-cumulativement aux critères suivants:
-1. Couverture:
-couche supérieure de la toiture exécutée en matériaux 100%
-incombustibles: tuiles, plaques fibrociment (éternit ou similaire), ardoises,
-métal, dalles de béton, dallettes ciment, gravier, etc.
-2. Structures verticales et horizontales; escaliers et façades:
-a) structures porteuses verticales et horizontales, escaliers, ainsi que
-façades, construits en matériaux incombustibles de résistance au feu
-d'au moins 60 minutes: pierre, maçonnerie, béton armé, etc.;
-b) les bâtiments construits en métal dont la structure est protégée par des
-matériaux incombustibles de résistance au feu d'au moins 60 minutes ou
-équipés d'une installation d'extinction automatique de type "Sprinkler",
-quel que soit le nombre de niveaux.
-3. Tolérances admises:
-a) il est admis 1/5 de la surface périphérique apparente non protégée:
-façades, balcons, galeries, etc.;
-b) il est admis au maximum deux planchers en partie supérieure
-combustibles (solivage bois), y compris le dernier niveau dans les
-combles, même partiel (galerie, mezzanine, tour, etc.);
-c) il est admis que les escaliers desservant les deux derniers niveaux, y
-compris le comble, soient en exécution combustible ou sans résistance
-au feu.
-
-3. Bâtiments
-massifs avec
-solivage
-combustible ou
-structure
-métallique non
-protégée
-
-Art. 43 Appartiennent à la classe des bâtiments "massifs avec solivage
-combustible ou avec structure métallique non protégée" ceux qui remplissent
-les mêmes critères que les bâtiments massifs, et qui, de plus, remplissent les
-critères suivants:
-1. Structure horizontale:
-dès trois niveaux de planchers combustibles (solivage bois), même partiels,
-qu'ils soient ou non protégés anti-feu en dessus ou/et en dessous.
-2. Structure métallique horizontale et verticale:
-les bâtiments construits en métal, dont la structure n'est pas protégée par
-des matériaux incombustibles de résistance au feu d'au moins 60 minutes
-ou qui ne sont pas équipés d'une installation d'extinction automatique de
-type "Sprinkler".
-
-4. Bâtiments non
-massifs
-
-8
-
-Art. 44 Sont considérés comme "non massifs" les bâtiments qui répondent à
-l'un des critères suivants:
-
-863.102
-1. Couverture:
-exécutée en matériaux combustibles: bardeaux canadiens, tavillons,
-étanchéité monocouche ou multicouche non protégée par du gravier ou des
-dallettes ciment, etc. et qui ne sont pas posés sur un support incombustible
-de résistance au feu d'au moins 30 minutes.
-2. Façades:
-bâtiments dont la composition des façades est en matériaux combustibles
-sur plus de 50% de la surface apparente (y compris, balcons, galeries, etc.),
-non protégés par un revêtement intérieur et extérieur incombustible de
-résistance au feu d'au moins 30 minutes.
-3. Structures horizontales et verticales intérieures:
-structures construites en matériaux combustibles (sans revêtement
-incombustible de résistance au feu d'au moins 30 minutes) pour plus de 4/5
-de l'ensemble.
-5. Bâtiments
-mixtes
-
-Art. 45 Sont considérés comme bâtiments "mixtes" ceux qui n'entrent pas
-dans l'une des trois catégories prévues aux articles 42 à 44 ("massif", "massif
-avec solivage ou structure métallique non protégée" et "non massif").
-
-Influence du risque Art. 46 1En fonction de la résistance insuffisante des matériaux utilisés,
-éléments naturels établie sur la base des normes de la Société suisse des architectes et
-sur la classification
-ingénieurs (SIA), et pour autant que la présence de ceux-ci soit
-des bâtiments
-
-significativement importante, les bâtiments peuvent être déclassés en classe
-"non massif".
+Art. 47 1L'établissement peut, à titre exceptionnel et de cas en cas, convenir
+avec l'assuré d'une franchise volontaire, supérieure à la franchise obligatoire.
 2
 
-La suspension de l'assurance, telle que prévue à l'article 19, lettre b, LAB, est
-réservée.
-Eléments
-déterminant le
-risque d'usage:
-1. Principe
-
-Art. 47 1Les risques incendie liés à l’usage du bâtiment sont répartis en
-quatre classes (A, B, C, D), la classe A correspondant à un usage à risque
-faible et la classe D à un usage à risque élevé à très élevé.
-2
-
-L'appréciation du risque se fonde sur les prescriptions de l'AEAI et sur les
-normes SIA.
-3
-
-Lorsque le risque d'usage est sensiblement augmenté, du fait notamment de
-l'importance des surfaces et du nombre de niveaux ou de l'aménagement
-intérieur, le bâtiment peut être déclassé.
-2. Risque A
-
-Art. 48 Constitue un risque A le bâtiment dont l'affectation ne présente pas de
-risque particulier d'exploitation (sources d'ignition normale et charge thermique
-faible), ni de risque lié aux usagers, par exemple: habitation, administration,
-école, lieu de cultes, musée, garage individuel ou collectif pour véhicules
-privés, commerce (petites surfaces), pratique du sport, etc.
-
-3. Risque B
-
-Art. 49 Constitue un risque B le bâtiment dont l'affectation présente des
-risques accrus d'exploitation (sources d'ignition ou charge thermique
-moyenne), ou des risques liés aux usagers, par exemple: résidence
-secondaire, école professionnelle, laboratoire non industriel, internat, hôpital,
-home, colonie de vacances, théâtre, cinéma, salle polyvalente, commerce
-(grande surface), dépôt de produits peu combustibles, station d'épuration des
+Une convention particulière en définit les modalités.
 
 9
 
 863.102
-eaux, atelier de réparation de véhicules sans station d'essence, artisanat et
-industrie sans risque particulier, etc.
-4. Risque C
+Eléments
+déterminants le
+risque incendie :
+1. Construction
 
-Art. 50 Constitue un risque C le bâtiment dont l'affectation présente des
-risques accrus d'exploitation (sources d'ignition ou charge thermique moyenne
-à élevée ou présence de produits inflammables) ou des risques accrus liés aux
-usagers, par exemple: exploitation agricole, dépôt de produits combustibles,
-menuiserie, charpenterie-scierie fermée, laboratoire, dancing, discothèque,
-cabaret, artisanat et industrie avec risques particuliers, etc.
+Art. 48 1Les bâtiments sont classés en fonction de la résistance au feu des
+matériaux utilisés et de leur importance relative.
+2
 
-5. Risque D
+La conformité de la résistance au feu des matériaux est stipulée dans le
+répertoire suisse de la protection incendie de l'Association des Établissements
+d'assurance contre l'incendie (ci-après : AEAI).
+3
 
-Art. 51 Constitue un risque D le bâtiment dont l'affectation présente des
-risques importants d'exploitation (sources d'ignition ou charge thermique
-élevée à très élevée ou présence de produits inflammables ou explosifs), par
-exemple: séchoir à bois ou à herbe, silo à copeaux, réservoirs de carburant,
-charpenterie-scierie ouverte, fonderie, traitement des déchets, trempe,
-galvanoplastie, traitement de surfaces, stockage de munitions, d'explosifs ou
-d'engins pyrotechniques, etc.
+Un système porteur par piliers est considéré comme un mur en surface pleine.
 
+4
+
+N'influencent pas la classification :
+
+a) les revêtements extérieurs des façades sur les éléments résistant au feu°;
+b) les lucarnes, fenêtres pour toits en pente, petits lanterneaux en toiture, ainsi
+que les portes et fenêtres en façades ;
+c) la nature des matériaux utilisés pour l'exécution de la charpente ;
+d) les murs non porteurs et les cloisons intérieures.
+2. Usage
+
+Art. 49 1Les risques incendie liés à l’usage sont répartis en catégories, des
+bâtiments dont l’affectation ne présente pas de risque d’exploitation particulier
+à ceux dont l’affectation génère des risques très importants.
+2
+
+L’appréciation du risque se fonde sur les prescriptions et classification de
+l’AEAI ainsi que sur les normes de la Société suisse des architectes et
+ingénieurs (SIA).
+3
+
+Lorsque le risque d’usage est sensiblement accru, du fait notamment de
+l’importance des surfaces, du nombre de niveaux ou de l’aménagement
+intérieur, le bâtiment peut être déclassé.
 Bâtiments à
 usages multiples
 
-Art. 52 1Si le bâtiment a plusieurs risques d’usage, l’établissement établira,
+Art. 50 1Si le bâtiment a plusieurs risques d’usage, l’établissement établira,
 en principe, le risque moyen d’usage pour l’ensemble du bâtiment.
 2
 
@@ -765,277 +756,74 @@ mesures de prévention sont calculées sur la prime de risque moyen de
 l’ensemble du bâtiment.
 Risques accrus
 
-Art. 53
+Art. 51
 
 1
 
-Sont considérés comme risques accrus:
+Sont considérés comme risques accrus :
 
-a) la mitoyenneté non conforme;
-b) l'absence de compartimentage;
-c) l'absence d'eau d'extinction;
-d) les dangers incendie particuliers dus, notamment, aux aménagements du
-bâtiment, au stockage de produits inflammables, etc.;
-e) le non-respect des prescriptions de la police du feu;
-f) les dangers éléments naturels créés par les défauts ou lacunes de
+a) la mitoyenneté non conforme ;
+b) l'absence de compartimentage ;
+c) les dangers incendie particuliers dus, notamment, aux aménagements du
+bâtiment, au stockage de produits inflammables, etc. ;
+d) les dangers éléments naturels créés par les défauts ou lacunes de
 construction, la situation du bâtiment ainsi que son environnement (zones
 inondables, de chutes de pierres, de glissements de terrain, etc.).
 2
 
 Les majorations de primes, dues aux risques accrus, sont calculées sur la
 prime de risque en pour-cent, dont le taux est fixé dans le règlement tarifaire
-établi par la Chambre.
-3
-
-Les majorations relatives aux lettres e et f du premier alinéa sont appliquées
-durant le délai accordé pour la mise en conformité ou pour la mise en place
-des mesures visant à réduire les risques; l'article 19 LAB est réservé.
-Risques réduits
-
-Art. 546) 1Sont considérés comme facteurs de réduction de risque, les
-mesures suivantes:
-a) paratonnerres;
-6)
+établi par la Chambre. En cas d’octroi d’un délai de mise en conformité, ces
+majorations sont également appliquées, au besoin jusqu’à la suspension de
+l’assurance.
 
 10
 
-Teneur selon R du 24 mars 2014 (RSN 861.100; FO 2014 N° 13) avec effet immédiat
-
 863.102
+Risques réduits
+
+Art. 52 1Sont considérés comme facteurs de réduction de risque, les mesures
+suivantes :
+a) paratonnerres ;
 b) détections automatiques totales, le cas échéant partielles, reliées à une
-centrale d'alarme;
-c) systèmes d'extinction "Spinkler" automatique totale, le cas échéant partielle,
-reliés à une centrale d'alarme;
+centrale d'alarme ;
+c) extinction automatique totale, le cas échéant partielle, reconnus et reliés à
+une centrale d'alarme ;
 d) les services de défense contre les incendies et de secours d'entreprises
-pour autant que leur effectif et leur équipement respectent les normes
-minimales fixées par l’ECAP.
+ainsi que les groupes d'intervention d'entreprise pour autant que leur effectif
+et leur équipement respectent les normes minimales fixées par
+l’établissement.
 2
 
 Les réductions de primes, dues aux mesures de prévention, sont calculées
 sur la prime de risque en pour-cent, dont le taux est fixé dans le règlement
-tarifaire établi par la Chambre.
-
-CHAPITRE VII
-Primes et contribution pour la prévention et la défense contre les
-dommages
-Tarif
-
-Art. 55 Le règlement tarifaire, établi par la Chambre, détermine:
-a) le taux de la prime de base;
-b) les taux de prime de risque pour chaque classe de risques;
-c) le taux de la contribution pour la prévention et la défense contre les
-dommages;
-d) les taux de majoration de la prime de risque pour les risques accrus, ainsi
-que les taux de réduction de la prime de risque pour les mesures de
-prévention;
-e) le taux de la prime pour les bâtiments, en construction ou en cours de
-transformations importantes, faisant l’objet d’une assurance provisoire;
-f) les conditions et les taux de réduction de la prime de risque pour les
-franchises volontaires;
-g) le montant minimum de la facturation annuelle;
-h) la limite inférieure des restitutions et facturations complémentaires;
-i) l’éventuelle participation au résultat accordée aux assurés;
-j) les taux de prime et les conditions de l'assurance facultative.
-
-Garanties
-
-Art. 56 Les primes impayées peuvent être garanties par une hypothèque
-légale, conformément aux dispositions de l'article 56 LAB.
-
-Primes et
-contributions
-rétroactives
-
-Art. 57 1Lorsque l'obligation d'annoncer faite au propriétaire n'est pas
-respectée (art. 27 à 35 du présent règlement), les primes et contributions
-rétroactives sont perçues conformément à l'article 57, alinéa 2, LAB.
-
+tarifaire arrêté par la Chambre.
 Contribution pour
 la prévention et la
 défense contre les
 dommages
 
-Art. 58 En cas de variation du taux de la contribution pour la prévention et la
-défense contre les dommages, la police d'assurance n'est pas modifiée.
+Art. 53 En cas de variation du taux de la contribution pour la prévention et la
+défense contre les dommages ou du droit de timbre, la police d'assurance
+n'est pas modifiée.
 
-Franchise
-volontaire
+Primes et
+contributions
+rétroactives
 
-Art. 59 L'établissement peut, à titre exceptionnel et de cas en cas, convenir
-avec l'assuré d'une franchise volontaire, supérieure à la franchise obligatoire.
+Art. 54 Lorsque l'obligation d'annoncer au sens des articles 37 et 38 du
+présent règlement n'est pas respectée, les primes et contributions rétroactives
+sont perçues conformément à l'article 53, alinéa 2, LAB.
 
-11
-
-863.102
-CHAPITRE VIII
-Risques couverts et non couverts
-Généralités
-
-Art. 60 Conformément à l'article 27 LAB, les articles du présent chapitre
-précisent l'étendue de certains risques couverts, non couverts et exclus.
-
-Etendue de la
-couverture des
-risques:
-1. Incendie
-
-Art. 61 Sont couverts:
-a) les dommages causés par le feu et ses conséquences directes, la fumée et
-la chaleur, sous réserve de l'article 65 du présent règlement;
-b) les dégâts manifestes causés par la fumée et la chaleur aux bâtiments
-situés aux alentours d’un bâtiment incendié;
-c) les dommages causés aux installations électriques par des courts-circuits, à
-la condition qu’une flamme ou une chaleur suffisamment forte pour fondre
-des matériaux se soit dégagée.
-
-2. Fumées
-soudaines et
-accidentelles
-
-Art. 62 1Les dommages causés par la fumée due à une combustion
-accidentelle en l’absence de flamme sont couverts.
-2
-
-Les dommages dus aux fumées résultant de la manipulation accidentelle ou
-au stockage incompatible de produits chimiques ne sont pas couverts.
-3. Explosions
-
-Art. 63 Les dommages causés par le souffle d’une explosion sont couverts,
-même en l’absence d’incendie.
-
-4. Chute
-d'aéronefs ou
-de leur fret
-
-Art. 64 Sont couverts les dommages supérieurs aux obligations d'assurance
-imposées par la législation aux exploitants d'aéronefs lorsque:
-a) le responsable n'est pas tenu ou à même de les réparer;
-b) le responsable ne peut pas être identifié.
-
-Risques incendie
-non couverts
-
-Art. 65 Ne sont pas couverts les dommages causés au bâtiment par:
-a) le dégagement de fumée ou de chaleur dû à l'usure des installations;
-b) les activités d'exploitation qui exposent les éléments assurés à l'action
-normale ou graduelle de la fumée ou de la chaleur;
-c) les comportements inadéquats qui exposent les éléments assurés à l'effet
-de la chaleur et ont pour conséquence le roussissement, par exemple:
-casserole chaude déposée sur un plan de travail, brûlures causées par des
-cigarettes ou autres objets incandescents, etc.
-
-Etendue de la
-couverture des
-risques éléments
-naturels:
-1. Principe
-
-Art. 66 En principe, les dommages dus aux éléments naturels sont reconnus
-comme tels si plusieurs bâtiments ou objets de résistance comparable, situés
-au même endroit, ont été endommagés.
-
-2. Ouragan
-
-Art. 67 1Sont considérés comme ouragan les vents soufflant à plus de 75
-km/h et ayant commis des dégâts aux bâtiments ou aux arbres situés aux
-alentours.
-2
-
-Si la force du vent n’a pas pu être déterminée à l’endroit des dégâts
-annoncés, il appartient à l’assuré de démontrer que des dégâts sont survenus
-
-12
-
-863.102
-dans le voisinage, à des bâtiments en parfait état ou à d’autres objets
-présentant une résistance comparable.
-3
-
-Les dégâts causés par l'ouragan, du fait des portes, fenêtres, coupoles,
-lucarnes et fenêtres pour toit en pente laissées ouvertes, ne sont pas couverts.
-3. Crues et
-inondations
-dues à des
-précipitations
-soudaines et
-exceptionnelles
-
-Art. 68 Lors de crues et inondations dues à des précipitations soudaines et
-exceptionnelles, sont couverts les dommages dus aux eaux de surface, sous
-réserve de l'article 25, lettres b à e, LAB et de l'article 71, alinéa 3 du présent
-règlement.
-
-4. Poids et
-glissement de
-la neige sur les
-toits
-
-Art. 69 Les dommages dus au poids et glissement de la neige sur les toits
-sont couverts à condition que des précipitations importantes et répétitives
-n'aient pas permis à l'assuré de dégager le toit de son bâtiment; l'article 71,
-alinéa 3, du présent règlement est réservé.
-
-5. Eboulements et
-glissements de
-terrain
-
-Art. 70 Sont considérées comme éboulements et glissements de terrain les
-parties du sol qui s'écroulent ou se déplacent sous l'effet des forces naturelles,
-à l'exclusion des chutes de pierres qui se produisent périodiquement sur un
-terrain en pente ou une paroi de rocher.
-
-6. Risques
-éléments
-naturels non
-couverts
-
-Art. 71 1Sont considérés, au sens de l'article 25, lettre a, LAB comme
-dommages qui ne sont pas dus à une action d'une violence extraordinaire ou
-qui résultent d'une action continue, ceux causés par:
-a) la pression et le tassement du terrain;
-b) les effets du gel ou de l'humidité;
-c) les infiltrations d'eau de pluie ou de neige à travers les toitures et façades
-ou par les ouvertures (portes, fenêtres, lucarnes, fenêtres pour toit en
-pente, coupoles, etc.).
-2
-
-Les dommages prévisibles qui auraient pu être évités par des mesures
-appropriées et qui ne sont pas couverts, au sens de l'article 25, lettre b, LAB,
-sont explicitement mentionnés sur le procès-verbal d'estimation.
-3
-
-Sont assimilées à des défauts de construction, au sens de l'article 25, lettre b,
-LAB l'utilisation de matériaux inappropriés n'offrant pas une résistance
-suffisante aux éléments naturels, et la mauvaise conception des
-aménagements d'évacuation des eaux de surface.
-4
-
-Sont assimilés à des défauts d'entretien, au sens de l'article 25, lettre b, LAB
-les dommages causés à des matériaux que l'usure a fragilisés.
-5
-
-Les dommages aux bâtiments qui sont construits en dessous du niveau atteint
-par les crues des rivières, ou pour les lacs de Neuchâtel et Bienne, en dessous
-de la cote d'apparition des dommages fixée à 430,35 mètres.
-Risques exclus:
-les tremblements
-de terre
-
-Art. 72 Sur la base des conditions fixées par le pool sismique et des
-disponibilités financières de ce dernier, les dommages causés par les
-tremblements de terre peuvent être partiellement indemnisés, sans aucune
-obligation de l'établissement.
-
-13
-
-863.102
-CHAPITRE IX
-Procédure d'estimation des dommages
+TITRE III
+Dommage
+CHAPITRE PREMIER
+Annonce et estimation
 Annonce du
-dommage:
+dommage :
 1. Délai
 
-Art. 73 1En principe, l'annonce du dommage se fait immédiatement après sa
+Art. 55 1En principe, l'annonce du dommage se fait immédiatement après sa
 survenance.
 2
 
@@ -1049,412 +837,275 @@ connaissance du dommage dès qu’il est survenu et il devra fournir la preuve
 de la cause du sinistre.
 2. Forme
 
-Art. 74 L'annonce du dommage doit être effectuée ou confirmée au moyen
-d'un document ad hoc "déclaration de sinistre", signé par le propriétaire.
+Art. 56 L'annonce du dommage doit être effectuée ou confirmée au moyen du
+document "avis de sinistre" ad hoc.
+
+Contrôles
+préalables
+
+Art. 57 1Lors de l'analyse ou du constat du dommage, l'établissement
+vérifiera les conditions d'assurance, la cause du dommage et l'état de vétusté
+du bâtiment.
+2
+
+En cas de construction ou de transformation illicite, aucune indemnité n’est
+due, même si le bâtiment est assuré.
+3
+
+Lorsqu’il apparaît évident que la valeur d’assurance a été sur- ou sousévaluée par une erreur d’appréciation des experts, l’estimation définitive du
+11
+
+863.102
+dommage s’appuie sur la valeur d'assurance corrigée ainsi que sur les devis
+de reconstruction; l'article 53, alinéa 1, LAB est réservé.
+Évaluation du
+dommage
+
+Art. 58 1En fonction de la nature et de l'étendue du dommage, l'établissement
+déterminera le mode de calcul de l'indemnisation.
+2
+
+En cas de dommage réputé total, l’estimation s’établit sur la base de la valeur
+assurée, sous déduction de la valeur des restes réutilisables, indépendamment
+du fait que ceux-ci soient effectivement ou non réutilisés.
+3
+
+Les travaux indirects pouvant découler des dommages, en particulier les
+mises en conformité, ne sont pas indemnisés.
+Dommages à la fin Art. 59 1Aucune indemnité n'est due pour les dommages occasionnés à des
+des travaux
+constructions ou des transformations à plus-value importantes qui n'ont pas
+
+été annoncées à la fin des travaux et qui, dès lors, n'ont pas pu être assurées.
+L'établissement peut, selon les circonstances, déroger à ce principe. Dans ce
+cas, l'article 83 LAB s'applique.
+2
+
+Lorsque le dommage porte sur des transformations à plus-value de peu
+d'importance, qui n'ont pas été annoncées à la fin des travaux, l'indemnité sera
+calculée, conformément à l'article 71 du présent règlement ; elle ne pourra
+excéder 100'000 francs.
+Dommages à des
+appareils de plus
+de cinq ans
+
+Art. 60 Pour les dommages causés à des appareils et installations de plus de
+cinq ans (installation de chauffage, pompes de relevage, appareils ménagers
+assurés, etc.), qui ne peuvent être réparés qu’à des prix excessifs et qui
+doivent être remplacés, l'établissement calculera une indemnité à la valeur
+actuelle.
+
+Dommages
+esthétiques
+
+Art. 61 Les indemnités forfaitaires versées conformément à l'article 59, alinéa
+2, LAB seront prises en compte, en cas de sinistre ultérieur, sur une période
+de dix ans à compter de la date du sinistre.
 
 Sinistre bagatelle
 
-Art. 75 1En règle générale, les sinistres bagatelle sont ceux d'une valeur
-inférieure à 1500 francs.
+Art. 62 1Le montant maximal de l’indemnité d’un sinistre bagatelle est fixé
+dans le règlement tarifaire.
 2
 
 Sur la base de la déclaration de sinistre accompagnée, le cas échéant, de
 devis, l’établissement peut autoriser le propriétaire à faire procéder aux
 réparations, sans visite préalable.
-Dommage en
+3
+
+En cas d'événement majeur, provoquant de nombreux sinistres, la direction
+de l'établissement peut temporairement augmenter le montant défini à l'alinéa
+1.
+Dommages en
 cours de
 construction ou de
 transformation
 importante
 
-Art. 76 1L'estimation du dommage se base sur les factures ou devis des
-travaux exécutés au jour du sinistre, à l'exception de ceux portant sur des
-éléments récupérables.
+Art. 63 1L'estimation du dommage se base sur les devis des travaux
+exécutés au jour du sinistre, à l'exception de ceux portant sur des éléments
+récupérables.
+
+Communications
+au propriétaire
+
+Art. 64 1À réception de l'annonce de sinistre, l'établissement informe le
+propriétaire de son entrée en matière et de l'éventuelle marche à suivre.
+
+12
+
 2
 
 En cas de transformation importante, il s'agira, le cas échéant, d'évaluer, en
 plus, les dommages occasionnés aux parties du bâtiment qui n'étaient pas en
 transformation.
-3
-
-Dans ce dernier cas, l'estimation se fonde, suivant l'importance des dégâts,
-sur les devis de reconstruction ou à la fois sur les devis de reconstruction et
-sur la valeur d'assurance, sous déduction de la valeur des restes.
-Constat de l'état
-du bâtiment
-
-Art. 77 1Lors du constat du dommage, l’établissement vérifiera que le
-bâtiment n’était pas voué à la démolition ou désaffecté du fait de son
-délabrement ou encore que son état de délabrement n’était pas à l’origine du
-sinistre.
-2
-
-Le cas échéant, le dommage sera estimé sur la base de la valeur de
-démolition.
-3
-
-Aucune indemnité n'est due en cas de construction ou de transformation
-illicite.
-Estimation du
-Art. 78 1Le dommage est réputé total lorsque la destruction porte, en règle
-dommage:
-générale, sur plus des trois quarts de la valeur d’assurance du bâtiment.
-1. Dommage total:
-2
-a) En cas de
-L’estimation du dommage s’établit sur la base de la valeur assurée, sous
-reconstruction
-
-déduction de la valeur des restes réutilisables, indépendamment du fait que
-ceux-ci soient effectivement ou non réutilisés.
-3
-
-Toutefois, lorsqu’il apparaît évident que la valeur d’assurance a été sur- ou
-sous- évaluée par une erreur d’appréciation des experts, l’estimation définitive
-
-14
 
 863.102
-du dommage s’appuie sur la valeur d'assurance corrigée et, de plus, sur les
-devis de reconstruction; l'article 57, alinéa 1, LAB est réservé.
-b) En cas de nonreconstruction
-ou de
-reconstruction
-différente ou
-partielle
-
-Art. 79 1Lorsqu'il y a lieu de supposer que le bâtiment ne sera pas
-reconstruit, ou qu'il sera reconstruit partiellement ou différemment, les experts
-procèdent au calcul de la valeur vénale.
 2
 
-La valeur vénale correspond à la valeur du marché, sans tenir compte de la
-valeur du terrain et de ses équipements, des travaux de terrassement, des
-aménagements extérieurs, ni des droits et avantages liés au bâtiment qui
-subsistent après sinistre.
+Après expertise du sinistre, il lui communique par écrit :
+
+a) le montant des indemnités, le cas échéant le refus d'indemnisation ;
+b) les modalités du paiement ;
+c) les éventuelles réserves ;
+d) si nécessaire, le délai d'observation de l'évolution des dommages.
 3
 
-La valeur vénale peut s’établir sur la base de la valeur d’acquisition lors d’une
-vente aux enchères ou sur la base de la moyenne pondérée de la valeur
-intrinsèque et de la valeur de rendement.
-4
+Au terme des travaux et après réception des documents requis,
+l'établissement établit, et transmet au propriétaire, un récapitulatif de
+l'indemnité et des versements effectués.
 
-Lorsque le rendement s'écarte significativement du rendement usuel, la valeur
-de rendement s’établit sur le rendement usuel d’un bâtiment de même type,
-d’un même niveau d’entretien et de même dimension, indépendamment des
-avantages ou désavantages offerts par sa situation ou par d'autres avantages
-ou désavantages liés à l’objet.
-5
-
-L'estimation du dommage qui est établie sur la base de la valeur vénale
-prendra en compte la déduction de la valeur des restes; cette dernière est
-réduite dans la même proportion que celle établie entre la valeur d'assurance
-et la valeur vénale.
-2. Dommage
-partiel:
-a) de peu
-d'importance
-
-Art. 80 1Un dommage est réputé peu important lorsqu'il représente, en règle
-générale, moins de 10% de la valeur d'assurance.
-2
-
-L'estimation du dommage se fonde sur les devis de reconstruction ou de
-réparation.
-3
-
-Lorsque le dommage porte sur des transformations à plus-value peu
-importantes qui n'ont pas été annoncées à la fin des travaux, l'estimation se
-fera conformément au deuxième alinéa, en tenant compte du taux de sousassurance calculé par rapport à l'ensemble du bâtiment.
-b) relativement
-important
-
-Art. 81 1Ces dommages représentent, en règle générale, entre 10 et 75% de
-la valeur d'assurance.
-2
-
-En principe, l'estimation du dommage se fonde sur les devis de reconstruction
-et sur la valeur assurée de la partie sinistrée, sous déduction de la valeur des
-restes.
-3
-
-Toutefois, lorsque les experts constatent qu'il y a eu erreur manifeste de
-répartition de la somme assurée sur les diverses parties du bâtiment, ils
-doivent préalablement procéder à une nouvelle répartition de la valeur
-d'assurance, sans toutefois modifier la valeur totale de celle-ci.
-4
-
-En revanche, lorsqu’il apparaît évident que la valeur d’assurance a été sur- ou
-sous-évaluée par une erreur d’appréciation des experts, l’estimation de
-l'indemnité maximale est modifiée en conséquence.
-3. Dommages
-esthétiques
-
-Art. 82 Les indemnités forfaitaires versées conformément à l'article 63, alinéa
-3, LAB seront prises en compte, en cas de sinistre ultérieur, sur une période
-de 10 ans.
-
-15
-
-863.102
-Notification de
-l'expertise du
-sinistre
-
-Art. 83 Le procès-verbal de l'expertise, notifié par écrit à l'assuré, contient les
-principales informations suivantes:
-a) la cause du sinistre;
-b) l'estimation de la valeur des dommages;
-c) le cas échéant, le délai d'observation de l'évolution des dommages;
-d) l'estimation de la valeur des travaux de sauvegarde;
-e) l'estimation des frais de déblaiement des décombres;
-f) l'estimation de la valeur des restes;
-g) en cas de sinistre important, l'estimation de la valeur vénale;
-h) le cas échéant, les réductions de l'indemnité et leurs causes;
-i) la possibilité de faire opposition à l'expertise.
-
-CHAPITRE X
+CHAPITRE 2
 Indemnisation
 Bénéficiaire de
 l'indemnité
 
-Art. 84 L'indemnité est versée à l'assuré qui est propriétaire au moment du
-sinistre, selon les dispositions des articles 96 à 100 du présent règlement.
+Art. 65 L’indemnité est versée à l’assuré qui est propriétaire au moment du
+sinistre, selon les dispositions du présent chapitre.
 
-Dommage en
-cours de
-construction
-
-Art. 85 Au cas où la construction ou la transformation importante n'a pas été
-annoncée avant le début des travaux, l'indemnité peut être réduite,
-conformément à l'article 90, lettre h, LAB.
-
-Dommage total:
-1. Principe
-
-Art. 86 1L'indemnité correspond aux coûts de la reconstruction, mais au
-maximum à la valeur d'assurance, sous déduction de la valeur des restes.
-2
-
-Aucune indemnité n'est due pour les constructions ou les transformations à
-plus-value importantes qui n'ont pas été annoncées à la fin des travaux et qui,
-dès lors, n'ont pas pu être assurées.
-2. Nonreconstruction
-ou
-reconstruction
-hors délai
-
-Art. 87 En cas de non-reconstruction ou de reconstruction hors délai,
-l'indemnité correspondra à celle estimée sur la base de la valeur vénale, pour
-autant qu'elle ne soit pas supérieure à la valeur d'assurance, sous déduction
-de la valeur des restes.
-
-3. Reconstruction
-différente
-
-Art. 88 1Une reconstruction est réputée différente lorsque, pour des raisons
-de convenances personnelles, elle n'est pas érigée approximativement au
-même endroit, ni dans des dimensions à peu près identiques, ni destinée à la
-même affectation.
-2
-
-Dans ces cas, et pour autant que la valeur vénale soit inférieure à la valeur
-d'assurance, la réduction de l'indemnité représentera en règle générale 50%
-de la différence entre l'indemnité calculée sur la base de la valeur vénale et
-celle calculée sur la base de la valeur d'assurance.
-3
-
-Le taux pourra être réduit suivant les circonstances, mais il ne sera en
-principe pas inférieur à:
-a) 40% en cas de changement d'affectation;
-b) 30% en cas d'augmentation de plus de 25% du volume de la construction,
-accompagnée d'un changement d'emplacement, pour autant que le nouvel
-emplacement soit sur le même fonds; à défaut, l'indemnité est calculée sur
-la base de la valeur vénale;
-
-16
-
-863.102
-c) 20% en cas de changement d'emplacement, pour autant que le nouvel
-emplacement soit sur le même fonds; à défaut, l'indemnité est calculée sur
-la base de la valeur vénale.
-4
-
-En cas de cumul, on applique le taux de la réduction la plus importante.
-
-4. Reconstruction
-partielle
-
-Art. 89 1Une reconstruction est réputée partielle lorsque toutes les parties du
-bâtiment ne sont pas reconstruites ou lorsque le volume total de la
-reconstruction est inférieur aux 75% de l'ancien volume.
-En cas de reconstruction partielle, la partie reconstruite et celle qui n'est pas
-reconstruite seront réglées séparément, selon les dispositions y relatives.
-2
-
-L'indemnité, calculée sur la base de la valeur vénale de la partie non
-reconstruite et la somme des frais de reconstruction de l’autre partie, ne peut
-excéder la valeur d’assurance des deux parties, sous déduction de la valeur
-des restes.
-5. Reconstruction
-empêchée
-
-Art. 90 Par reconstruction empêchée, on entend notamment l’impossibilité
-de reconstruire dans une zone classée inconstructible ou sur une parcelle
-frappée d’alignement.
-
-6. Changement de Art. 91 1En cas de vente du bâtiment avant sa reconstruction, aucune
+Changement de
 propriétaire
-indemnité n'est due au nouveau propriétaire, sous réserve des successeurs
 
-légaux en vertu du droit de la famille ou du droit de succession, d'une part, des
-personnes qui possédaient un titre légal donnant droit à l'acquisition du
-bâtiment au moment du sinistre, d'autre part.
-2
+Art. 66 En cas de vente du bâtiment avant la liquidation du sinistre, une
+réduction d'indemnité est appliquée selon l’article 68 du présent règlement,
+sous réserve des successeurs légaux en vertu du droit de la famille ou du droit
+de succession, d'une part, des personnes qui possédaient un titre légal
+donnant droit à l'acquisition du bâtiment au moment du sinistre, d'autre part.
 
-La retenue financière, conformément à l'article 97 du présent règlement,
-effectuée pour permettre la démolition des restes et la remise en ordre de
-l'emplacement à satisfaction de l'autorité communale, sera remboursée à
-l'ancien propriétaire, dès que le nouveau aura terminé les travaux.
-3
+Retenue
 
-En cas de vente du bâtiment durant sa reconstruction, le solde des indemnités
-est versé au nouveau propriétaire, en principe dès que le bâtiment est hors
-d'eau et dès que le montant des factures payées excède le montant versé
-conformément à l'article 98, alinéa 2, du présent règlement.
-Dommage partiel
-
-Art. 92 1Aucune indemnité n'est due pour les dommages occasionnés à des
-constructions ou des transformations à plus-value importantes qui n'ont pas
-été annoncées à la fin des travaux et qui, dès lors, n'ont pas pu être assurées.
-2
-
-Lorsque le dommage porte sur des transformations à plus-value de peu
-d'importance qui n'ont pas été annoncées à la fin des travaux, l'indemnité sera
-calculée, conformément à l'article 80, alinéa 3, du présent règlement; elle ne
-pourra excéder 100.000 francs.
-3
-
-Pour les dommages causés à des appareils et installations de plus de 5 ans
-(installation de chauffage, capteurs solaires, pompes de relevage, appareils
-ménagers assurés, etc.) et dont la réparation n'est pas possible,
-l'établissement et le propriétaire conviendront d'une indemnité équitable.
-4
-
-Les travaux de mise en conformité aux normes, comme par exemple celles
-relatives aux installations électriques, entrepris au-delà des parties sinistrées,
-ne sont pas indemnisés.
-
-17
-
-863.102
-Indemnités
-supplémentaires:
-1. Paiement
-
-Art. 93 Les factures relatives aux mesures de préservation des restes et
-d'enlèvement des décombres sont payées directement aux entreprises.
-
-2. Frais
-d'enlèvement
-des décombres
-
-Art. 94 1Les frais d'enlèvement des décombres sont pris en charge par
-l'établissement, jusqu'à concurrence de 10% de la valeur de l'indemnité.
-2
-
-Aucuns frais ne seront pris en charge pour les bâtiments assurés à la valeur
-de démolition.
-3. Dommages
-causés lors du
-combat du
-sinistre
-
-Art. 95 1L'établissement participe à une part équitable du dommage causé
-aux arbres, aux cultures et aux clôtures par les mesures prises pour combattre
-le sinistre.
-2
-
-Cette indemnité supplémentaire ne peut excéder 5% de la valeur de
-l'indemnité du sinistre.
-Paiement de
-l'indemnité:
-1. Principe
-
-Art. 96 1Aucune indemnité n'est versée avant que l'enquête officielle ait établi
-la cause du sinistre ou fait constater qu'aucune faute n'est imputable à
-l'assuré.
-2
-
-Aucun versement n'est effectué avant l'exécution des travaux, sous réserve
-de l'article 98, alinéa 1, du présent règlement.
-3
-
-Une franchise de 300 francs est mise à charge des assurés, tant pour les
-sinistres feu qu'éléments naturels; les franchises contractuelles supérieures à
-ce montant sont réservées.
-2. Retenue
-
-Art. 97 1Les versements de l'indemnité font l'objet d'une retenue devant
-permettre l'enlèvement des restes qui auraient été conservés et la remise en
-ordre de l'emplacement.
+Art. 67 1Les versements de l'indemnité font l'objet d'une retenue devant
+permettre l'enlèvement des restes et la remise en ordre de l'emplacement.
 2
 
 La retenue est versée à l'assuré dès l'exécution des travaux à la satisfaction
 de l'autorité communale ou, en cas de reconstruction, à la fin de ceux-ci.
-3. Dommage total: Art. 98 1Si le bâtiment est hypothéqué, l'établissement verse aux créanciers
-a) Bâtiment
-hypothécaires, dans les trois mois qui suivent l'entrée en force de l'expertise, le
-hypothéqué
+Reconstruction
+différente
 
-montant dû en cas de non-reconstruction, sous déduction de la retenue
-mentionnée à l'article 97 du présent règlement, mais au maximum le montant
-du gage immobilier.
+Art. 68 1Une reconstruction est réputée différente lorsque, pour des raisons
+de convenances personnelles, elle n'est pas réalisée :
+a) en vue de la même affectation ;
+b) de même volume environ ;
+c) approximativement au même emplacement ;
+d) par le même propriétaire.
 2
 
-Des acomptes ultérieurs sont versés, en principe sur présentation des
-factures à payer, dès que le total des factures payées est supérieur au
-montant versé selon l'alinéa 1.
+Dans les cas ci-dessus, le taux de réduction de l'indemnité est limité à :
+
+- 30% en cas de changement d'affectation ;
+- 20% en cas de diminution du volume de la construction entière ou de l'une
+de ses affectations ;
+- 10% en cas de changement d'emplacement ;
+- 5% en cas de changement de propriétaire.
 3
 
-Si le montant versé conformément à l'alinéa 1 est inférieur au montant dû en
-cas de non-reconstruction, la différence portera intérêt à compter du
-nonantième jour après l'entrée en force de l'expertise et jusqu'au versement du
-premier acompte, mais au maximum durant neuf mois ou, en cas de vente du
-bâtiment durant sa reconstruction, jusqu'à la date de vente.
+En cas de cumul, on applique le taux de la réduction la plus importante.
+
 4
 
-Le taux d'intérêt correspond au taux interbancaire (LIBOR) à un an, qui a
-cours le premier jour de la période soumise à intérêt, majoré de 1,3%, mais au
-maximum 5%.
-b) Bâtiment non
-hypothéqué
+En cas de reconstruction hors du territoire cantonal, l’indemnité est calculée
+sur la base de la valeur vénale.
+5
 
-18
+L’article 68, alinéa 3 LAB est réservé.
 
-Art. 99 1En principe, le premier acompte est versé sur présentation des
-factures à payer.
+Reconstruction
+partielle
+
+Art. 69 Une reconstruction est réputée partielle lorsque toutes les parties du
+bâtiment ne sont pas reconstruites. Dans ce cas, la partie reconstruite et celle
+qui ne l'est pas seront réglées séparément, selon les dispositions y relatives.
+
+13
 
 863.102
+Non-reconstruction Art. 70 1Lorsqu'il y a lieu de supposer que le bâtiment ne sera pas
+ou reconstruction
+reconstruit, ou qu'il sera reconstruit partiellement ou différemment, les experts
+partielle ou
+procèdent au calcul de la valeur vénale.
+différente
 2
 
-Le calcul des intérêts, portant sur le montant dû en cas de non-reconstruction,
-s'effectue à partir du nonantième jour à compter de la date d'entrée en force de
-l'expertise et jusqu'au versement du premier acompte, mais au maximum
-durant neuf mois, ou, en cas de vente du bâtiment durant sa reconstruction,
-jusqu'à la date de vente.
-c) Nonreconstruction
+La valeur vénale, telle que calculée par l'établissement correspond au
+maximum au 75% de la valeur intrinsèque de la substance bâtie endommagée,
+immédiatement avant le sinistre.
+3
 
-Art. 100 Le versement de l'indemnité ou de son solde en cas de
-remboursement de la dette hypothécaire s'effectue dans les nonante jours dès
-la réception de la décision écrite de l'assuré.
+En cas de non-reconstruction ou de reconstruction hors délai, les propriétaires
+peuvent prétendre à un montant basé sur la valeur vénale, telle que définie à
+l'alinéa 2.
+4
 
-CHAPITRE XI
+L'estimation du dommage qui est établie sur la base de la valeur vénale
+prendra en compte la déduction de la valeur des restes.
+Dommage en
+cours de
+construction
+
+Art. 71 Lorsque le dommage porte sur des transformations à plus-value peu
+importantes, qui n'ont pas été annoncées à la fin des travaux, l'estimation se
+fondera sur les devis de reconstruction ou de réparation, en tenant compte du
+taux de sous-assurance calculé par rapport à l'ensemble du bâtiment.
+
+Indemnité
+supplémentaire :
+1. Condition
+
+Art. 72 1Les indemnités supplémentaires, au sens de l'article 74, alinéa 1,
+lettres b et c LAB, sont prises en charge jusqu'à concurrence de 15% du
+montant de l'indemnité.
+2
+
+Aucune indemnité supplémentaire, selon l’alinéa 1, ne sera octroyée pour les
+bâtiments assurés à la valeur de démolition.
+2. Dommage
+causé lors du
+combat du
+sinistre
+
+Art. 73 1L'établissement participe à une part équitable du dommage causé
+aux arbres, aux cultures et aux clôtures par les mesures prises pour combattre
+le sinistre.
+2
+
+Cette indemnité supplémentaire ne peut excéder 5% du montant de
+l'indemnité.
+3. Moment du
+versement
+
+Art. 74 Les indemnités supplémentaires dues au titre de l'article 74, alinéa 1
+LAB peuvent être versées avant que l’établissement ait connaissance des
+conclusions de l'enquête officielle.
+
+En cas de
+dommages
+importants
+
+Art. 75 1Si le bâtiment est hypothéqué, l’indemnité due en cas de nonreconstruction est versée selon les instructions des créanciers gagistes
+connus, sous déduction de la retenue mentionnée à l’article 67 du présent
+règlement.
+2
+
+Si le bâtiment est franc de gage immobilier, le premier acompte versé
+correspond à l’indemnité due en cas de non-reconstruction.
+3
+
+Dans tous les cas l’article 76, alinéa 1 LAB reste réservé.
+
+TITRE IV
+Gestion et dispositions finales
+
+14
+
+863.102
+CHAPITRE PREMIER
 Gestion financière
 Compétences
 décisionnelles
 
-Art. 101 L'établissement a un pouvoir décisionnel sur toutes les questions
+Art. 76 L'établissement a un pouvoir décisionnel sur toutes les questions
 financières, notamment celles qui ont trait au tarif des primes, à la
 réassurance, à la participation à des pools ou communautés de risques et aux
 placements.
@@ -1462,253 +1113,211 @@ placements.
 Réserves et
 placements
 
-Art. 102 1La Chambre prend toutes les dispositions pour adapter le niveau
-des réserves aux risques couverts.
+Art. 77 1La Chambre prend toutes les dispositions pour adapter le niveau du
+capital, des réserves et des provisions aux risques couverts et à leur évolution.
 2
 
-Elle définit le plan stratégique d'allocation des actifs en fonction de l'évolution
-des marchés financiers.
+Elle définit le plan stratégique d'allocation des placements en fonction de la
+situation actuelle et prévisible des marchés financiers.
 3
 
-La part des placements en liquidités et revenus fixes, ainsi que celle des
-placements en francs suisses, ne peuvent être inférieures aux deux tiers de
-l'ensemble des placements.
+La part des placements en liquidités, revenus fixes et immobilier direct, ainsi
+que celle des placements en francs suisses, ne peuvent être inférieures aux
+deux tiers de l'ensemble des placements.
 Contribution à la
 prévention et à la
 lutte contre les
 dommages
 
-Art. 103 1Les recettes de cette contribution sont utilisées, approximativement
-à parts égales, pour les missions de prévention et de lutte contre les
-dommages telles que mentionnées aux articles 3 et 4 du présent règlement.
+Art. 78 1Les recettes de cette contribution sont utilisées, approximativement à
+parts égales, pour les missions de prévention et de lutte contre les dommages
+telles que mentionnées à l’article 2 du présent règlement.
 2
 
 Le taux de cette contribution est modifié en fonction des besoins, mais il ne
 peut excéder le taux moyen de la prime de risque calculé sur 10 ans.
 Fonds spéciaux
 
-Art. 104
+Art. 79 1Les attributions provenant des fonds spéciaux sont réservées aux
 assurés.
-
-1
-
-Les attributions provenant des fonds spéciaux sont réservées aux
-
 2
 
 La Chambre est compétente pour décider de ces attributions.
 
 Participation au
-résultat
+résultat :
+1. Notion
 
-Art. 105 1La décision d'accorder une participation au résultat se prend après
-le bouclement des comptes.
+Art. 80 Le résultat technique au sens de l'article 89 LAB est constitué du
+résultat comptable, positif ou négatif, des activités d'assurance. Les résultats
+de la prévention, de l'intervention et du placement de capitaux en sont exclus.
+
+2. Rabais accordé
+aux assurés
+
+Art. 81 1La décision d'accorder une participation au résultat se prend lors de
+la séance du budget en fonction des comptes des douze derniers mois.
 2
 
 La participation au résultat se calcule sur la prime de base.
 
 3
 
-Elle est déduite de la prochaine facturation, soit lors de la seconde année qui
-suit celle du bouclement.
-Abrogation
+Elle est déduite de la prochaine facturation.
 
-Art. 106 Sont abrogés:
-a) le règlement concernant l'évaluation des bâtiments et l'estimation des
-sinistres, du 29 avril 19587);
-b) l'arrêté concernant la valeur d'assurance, du 20 décembre 19998);
-7)
-8)
+CHAPITRE 2
+Dispositions finales
+Disposition
+modifiée
 
-RLN II 702
-FO 1999 N° 100
+Art. 82 Est modifié dès l’entrée en vigueur du présent règlement :
+Le règlement concernant l’accès aux données de l’assurance immobilière
+par le guichet unique sécurisé unique, du 13 avril 20053)
+Préambule, 1ère incise
+vu la loi sur la préservation et l’assurance des bâtiments (LAB), du 30 août
+2016, et son règlement d’exécution (RLAB), du 15 mars 2017 ;
 
-19
+3)
+
+RSN 863.105
+
+15
 
 863.102
-c) l'arrêté introduisant l'indexation périodique des sommes d'assurance des
-bâtiments, du 24 novembre 19939);
-d) l'arrêté portant approbation de la décision de la Chambre d'assurance fixant
-à 75% de la somme assurée le taux maximum de l'assurance
-supplémentaire, du 21 décembre 194510);
-e) l'arrêté approuvant la décision de l'Etablissement cantonal d'assurance
-immobilière de relever le montant des indemnités versées aux membres
-des commissions d'expertises, du 24 janvier 200111);
-f) l'arrêté approuvant une décision de l'Etablissement cantonal d'assurance
-immobilière contre l'incendie de relever le montant de la finance de
-perception des primes d'assurance, du 26 novembre 198412);
-g) l'arrêté approuvant une décision de la Chambre d'assurance fixant le taux
-des indemnités versées aux membres de ladite Chambre, du 15 avril
-199213).
+Abrogation du droit Art. 83 Le règlement d’exécution de la loi sur la préservation et l’assurance
+en vigueur
+des bâtiments (RLAB), du 1er décembre 20034), est abrogé.
 Entrée en vigueur
 et publication
 
-Art. 107
+Art. 84
 
 1
 
-Le présent règlement entre en vigueur le 1er janvier 2004.
+Le présent règlement entre en vigueur avec effet immédiat.
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-9)
+4)
 
-FO 1993 N° 93
-RLN II 89
-11)
-FO 2001 N° 23
-12)
-RLN X 413
-13)
-RLN XVI 353
-10)
+16
 
-20
+FO 2003 N° 93
 
 863.102
-TABLE DES MATIERES
+TABLE DES MATIÈRES
 
 Règlement d'exécution de la loi sur la préservation et
 l'assurance des bâtiments (RLAB)
 Article
-CHAPITRE PREMIER
+TITRE PREMIER
 Dispositions générales
-Dénomination ...................................................................................
-Missions:
+CHAPITRE PREMIER
+But, institution et missions
+Missions ...........................................................................................
 1. Assurance des bâtiments ............................................................
 2. Prévention des dommages incendie et éléments naturels ...........
-3. Lutte contre les dommages .........................................................
-CHAPITRE II
-Organisation
-Membres de la Chambre ..................................................................
-Organe de contrôle ..........................................................................
-Statut du personnel ..........................................................................
-Signature .........................................................................................
-CHAPITRE III
-Assurances
-Assurance obligatoire .......................................................................
-Assurance facultative:
-1. Principe .......................................................................................
-2. Eléments assurables ...................................................................
-3. Risques .......................................................................................
-4. Forme:
-a) assurance comprise dans l'assurance du bâtiment ..................
-b) assurance distincte du bâtiment ..............................................
-CHAPITRE IV
-Valeurs d'assurance
-Valeur à neuf:
-1. Principe .......................................................................................
-2. Bâtiments neufs ...........................................................................
-3. Bâtiments existants .....................................................................
-Valeur actuelle .................................................................................
-Valeur convenue:
-1. Principe .......................................................................................
-2. Supérieure à la valeur à neuf .......................................................
-3. Inférieure à la valeur à neuf .........................................................
-Valeur de démolition ........................................................................
-Valeur provisoire:
-1. Principe .......................................................................................
-2. Nouvelle construction ..................................................................
-3. Transformations importantes .......................................................
-Indexation périodique des valeurs d'assurance ................................
-CHAPITRE V
-Procédure d'estimation des valeurs d'assurance
-Construction nouvelle et transformations importantes:
-1. Demande .....................................................................................
 
 1
 2
+
+CHAPITRE 2
+Organisation
+Membres de la Chambre ..................................................................
+Règlements relatifs à la gestion opérationnelle……..……………….
+Compétence financières et en matière de signature .........................
+Organe de révision ...........................................................................
+Experts externes ..............................................................................
+
 3
 4
-
 5
 6
 7
-8
 
+TITRE II
+Assurance
+CHAPITRE PREMIER
+Étendue
+Assurance obligatoire .......................................................................
+Conditions générales .......................................................................
+Assurance au premier risque ...........................................................
+1. Principe .......................................................................................
+2. Contrat ........................................................................................
+
+8
 9
 10
 11
 12
+
+CHAPITRE 2
+Couverture
+Généralités ......................................................................................
+Étendue de la couverture des risques : ............................................
+1. Incendie .......................................................................................
+2. Fumées soudaines et accidentelles .............................................
+3. Explosions ...................................................................................
+4. Chute d’aéronefs ou de leur fret ..................................................
+Risques incendie non couverts ........................................................
+Étendue de la couverture des risques éléments naturels : ...............
+1. Ouragan ......................................................................................
+
 13
 14
-
 15
 16
 17
 18
 19
+
+17
+
+863.102
+2. Crues et inondations dues à des précipitations soudaines et
+exceptionnelles ............................................................................
+3. Poids et glissement de la neige ...................................................
+4. Glissements de terrains ...............................................................
+5. Chutes de pierres et éboulements ...............................................
+6. Dolines ........................................................................................
+Risques éléments naturels non couverts ..........................................
+
 20
 21
 22
 23
 24
 25
-26
+
+CHAPITRE 3
+Valeur d'assurance
+Valeur à neuf : ..................................................................................
+1. Principe .......................................................................................
+2. Bâtiments neufs et bâtiments existants ........................................
+Valeur actuelle : ...............................................................................
+1. Principe .......................................................................................
+2. Contenu .......................................................................................
+Valeur convenue : ............................................................................
+1. Principe .......................................................................................
+2. Condition .....................................................................................
+Assurance premier risque ................................................................
+Valeur de démolition : ......................................................................
+1. Principe ……………………………………………………………….
+2. Demande d’autorisation…….……………………………………….
+Valeur provisoire ..............................................................................
+1. Principe ……………………………………………………………….
+2. Transformations importantes et peu importantes : .......................
+3. Annonce ……………………………………………………………….
+a) transformations importantes ……………………………………….
+b) transformations peu importantes …………………………………..
+4. Valeur d’assurance ………………………………………………….
+Indexation périodique des valeurs d’assurance ................................
 
 27
-
-21
-
-863.102
-2. Valeur provisoire d'assurance ......................................................
-3. Valeur définitive d'assurance .......................................................
-4. Petits bâtiments ou annexes ........................................................
-5. Valeur provisoire sous-estimée ....................................................
-Transformations de peu d'importance ..............................................
-Changements apportés à la construction .........................................
-Changement d'affectation ................................................................
-Demande d'autorisation de démolir ..................................................
-Non-respect de l'obligation d'annoncer ............................................
-Notification de l'estimation définitive:
-1. Principe et valeur à neuf ..............................................................
-2. Valeur actuelle .............................................................................
-3. Valeur convenue .........................................................................
-4. Valeur de démolition ....................................................................
-CHAPITRE VI
-Classification des risques
-Eléments déterminant le risque incendie de la construction:
-1. Principe .......................................................................................
-2. Bâtiments massifs .......................................................................
-3. Bâtiments massifs avec solivage combustible ou structure
-métallique non protégée ..............................................................
-4. Bâtiments non massifs ................................................................
-5. Bâtiments mixtes .........................................................................
-Influence du risque éléments naturels sur la classification des
-bâtiments ..........................................................................................
-Eléments déterminant le risque d'usage:
-1. Principe .......................................................................................
-2. Risque A ......................................................................................
-3. Risque B ......................................................................................
-4. Risque C .....................................................................................
-5. Risque D .....................................................................................
-Bâtiments à usages multiples ...........................................................
-Risques accrus ................................................................................
-Risques réduits ................................................................................
-CHAPITRE VII
-Primes et contribution pour la prévention et la défense contre les
-dommages
-Tarif .................................................................................................
-Garanties .........................................................................................
-Primes et contributions rétroactives .................................................
-Contribution pour la prévention et la défense contre les dommages
-Franchise volontaire .........................................................................
-.........................................................................................................
-CHAPITRE VIII
-Risques couverts et non couverts
-Généralités ......................................................................................
-Etendue de la couverture des risques:
-1. Incendie .......................................................................................
-2. Fumées soudaines et accidentelles .............................................
-.....................................................................................................
-3. Explosions ...................................................................................
-4. Chute d'aéronefs ou de leur fret ..................................................
-Risques incendie non couverts ........................................................
-22
-
+27
 28
 29
 30
@@ -1723,11 +1332,33 @@ Risques incendie non couverts ..................................................
 39
 40
 
+CHAPITRE 4
+Procédure d’estimation
+Valeur définitive d’assurance ...........................................................
+Estimation ........................................................................................
+Changements apportés à la construction .........................................
+Notification de l’estimation définitive .................................................
+Non-respect de l’obligation d’annoncer ............................................
+
 41
 42
 43
 44
 45
+
+CHAPITRE 5
+Primes d’assurance
+Tarif .................................................................................................
+Franchise volontaire .........................................................................
+Eléments déterminant le risque incendie : …………………………..
+1. Constructions ………………………………………………………….
+2. Usage ………………………………………………………………….
+Bâtiments à usages multiples............................................................
+Risques accrus ................................................................................
+Risques réduits ................................................................................
+Contribution pour la prévention et la défense contre les dommages
+18
+
 46
 47
 48
@@ -1736,76 +1367,56 @@ Risques incendie non couverts ..................................................
 51
 52
 53
+
+863.102
+Primes et contributions rétroactives .................................................
+
 54
+
+TITRE III
+Dommage
+CHAPITRE PREMIER
+Annonce et estimation
+Annonce du dommage : ...................................................................
+1. Délai ............................................................................................
+2. Forme ..........................................................................................
+Contrôles préalables .........................................................................
+Explosions .......................................................................................
+Évaluation du dommage ..................................................................
+Dommages à la fin des travaux ........................................................
+Dommages à des appareils de plus de cinq ans . .............................
+Dommages esthétiques ...................................................................
+Sinistre bagatelle . ............................................................................
+Dommages en cours de construction ou de transformation importante
+Communications au propriétaire ......................................................
 
 55
 56
 57
 58
 59
-
 60
 61
 62
 63
 64
-65
 
-863.102
-Etendue de la couverture des risques éléments naturels:
-1. Principe .......................................................................................
-2. Ouragan ......................................................................................
-3. Crues et inondations dues à des précipitations soudaines et
-exceptionnelles ............................................................................
-4. Poids et glissement de la neige sur les toits ................................
-5. Eboulements et glissements de terrain ........................................
-6. Risques éléments naturels non couverts .....................................
-Risque exclus:
-les tremblements de terre .................................................................
-CHAPITRE IX
-Procédure d'estimation des dommages
-Annonce du dommage:
-1. Délai .............................................................................................
-2. Forme ..........................................................................................
-Sinistre bagatelle .............................................................................
-Dommage en cours de construction ou de transformation importante
-.........................................................................................................
-Constat de l'état du bâtiment ............................................................
-Estimation du dommage:
-1. Dommage total:
-a) En cas de reconstruction .........................................................
-b) En cas de non-reconstruction ou de reconstruction différente ou
-partielle ...................................................................................
-2. Dommage partiel:
-a) de peu d'importance ................................................................
-b) relativement important .............................................................
-3. Dommages esthétiques ...............................................................
-Notification de l'expertise du sinistre ................................................
-CHAPITRE X
+CHAPITRE 2
 Indemnisation
-Bénéficiaire de l'indemnité ................................................................
-.........................................................................................................
+Bénéficiaire de l’indemnité ...............................................................
+Changement de propriétaire .............................................................
+Retenue ...........................................................................................
+Reconstruction différente .................................................................
+Reconstruction partielle ....................................................................
+Non-reconstruction ou reconstruction partielle ou différente .............
 Dommage en cours de construction .................................................
-Dommage total:
-1. Principe .......................................................................................
-2. Non-reconstruction ou reconstruction hors délai ..........................
-3. Reconstruction différente .............................................................
-4. Reconstruction partielle ...............................................................
-5. Reconstruction empêchée ...........................................................
-6. Changement de propriétaire ........................................................
-Dommage partiel ..............................................................................
-Indemnités supplémentaires:
-1. Paiement ......................................................................................
-2. Frais d'enlèvement des décombres .............................................
-3. Dommages causés lors du combat du sinistre .............................
-Paiement de l'indemnité:
-1. Principe .......................................................................................
-2. Retenue .......................................................................................
-3. Dommage total:
-a) Bâtiment hypothéqué ..............................................................
-b) Bâtiment non hypothéqué ........................................................
-c) Non-reconstruction ..................................................................
+Indemnité supplémentaire ................................................................
+1. Condition .....................................................................................
+2. Dommage causé lors du combat du sinistre .................................
+3. Moment du versement .................................................................
+En cas de dommages importants ......................................................
 
+65
 66
 67
 68
@@ -1813,56 +1424,40 @@ c) Non-reconstruction ..........................................................
 70
 71
 72
-
 73
 74
 75
-76
-77
 
-78
-79
-80
-81
-82
-83
-
-84
-85
-86
-87
-88
-89
-90
-91
-92
-93
-94
-95
-96
-97
-98
-99
-100
-23
-
-863.102
-CHAPITRE XI
+TITRE IV
+Gestion et disposition finales
+CHAPITRE PREMIER
 Gestion financière
 Compétences décisionnelles ............................................................
 Réserves et placements ...................................................................
 Contribution à la prévention et à la lutte contre les dommages ........
 Fonds spéciaux ................................................................................
-Participation au résultat ....................................................................
-Abrogation .......................................................................................
+Participation au résultat : ..................................................................
+1. Notion ..........................................................................................
+2. Rabais accordée aux assurés .....................................................
+
+76
+77
+78
+79
+80
+81
+
+19
+
+863.102
+CHAPITRE 2
+Dispositions finales
+Disposition modifiée .........................................................................
+Abrogation du droit en vigueur .........................................................
 Entrée en vigueur et publication .......................................................
 
-24
+20
 
-101
-102
-103
-104
-105
-106
-107
+82
+83
+84
