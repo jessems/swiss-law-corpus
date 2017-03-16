@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "400.110"
 title: "Regolamento della legge della scuola"
 lang: "it"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/114184/it"
+version: "2017-03-17"
+source: "https://www.lexfind.ch/tolv/114188/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21032"
 format: "pdf"
 ---
@@ -1011,10 +1011,7 @@ Art. 80
 Il passaggio di allievi dalle scuole dell’infanzia, elementari e medie non parificate alle
 scuole obbligatorie pubbliche o private parificate è subordinato al superamento di una prova di
 accertamento.
-2I criteri della prova sono definiti:
-a) dal collegio degli ispettori per le scuole comunali;
-b) dalla conferenza cantonale dei direttori di scuola media, in collaborazione con gli esperti di
-materia, per la scuola media.
+2…83
 3Le prove di accertamento sono organizzate dalle direzioni di istituto interessate in base alle modalità
 stabilite dai rispettivi regolamenti di applicazione delle leggi speciali.
 Passaggio di allievi dalle scuole medie non parificate e
@@ -1022,10 +1019,14 @@ dalle scuole medie superiori private alle scuole medie
 superiori pubbliche (art. 85 cpv. 3 Lsc)
 1Il passaggio di allievi dalle scuole medie non parificate e dalle scuole medie superiori
 Art. 81
-83
+84
 private alle scuole medie superiori pubbliche è subordinato al superamento di esami d’ammissione.
 2Gli esami d’ammissione sono organizzati entro la fine di agosto, di regola in ogni istituto di scuola
 media superiore, in base alle modalità stabilite dai rispettivi regolamenti degli studi.
+Insegnamento presso le famiglie
+85
+Art. 81a La concessione dell’autorizzazione di cui all’art. 90 della legge spetta alla Divisione della
+scuola; è data facoltà di reclamo alla stessa Divisione.
 
 74
 
@@ -1049,13 +1050,14 @@ Nota marginale modificata dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 286.
 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 286; precedenti modifiche: BU 2003,
 369; BU 2012, 282; BU 2014, 340.
 83
+Cpv. abrogato dal R 14.3.2017; in vigore dal 17.3.2017 - BU 2017, 54.
+84
 Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 369.
+85
+Art. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340;
+precedente modifica: BU 2003, 369.
 75
 
-Insegnamento presso le famiglie
-84
-Art. 81a La concessione dell’autorizzazione di cui all’art. 90 della legge spetta alla Divisione della
-scuola; è data facoltà di reclamo alla stessa Divisione.
 TITOLO IV
 Norme concernenti la procedura di ricorso in materia di valutazioni scolastiche
 CAPITOLO 1
@@ -1068,85 +1070,83 @@ applicano sia alle scuole pubbliche sia alle scuole parificate.
 2Il ricorso è proponibile solamente contro quelle finali o d’esame.
 b) autorità di ricorso (art. 11 e 27 Lsc)
 3Il ricorso è proponibile:
-85
-a) all’ispettorato per le valutazioni nelle scuole dell’infanzia ed elementare;
 86
-b) alla direzione di istituto, in tutti gli altri casi;
+a) all’ispettorato per le valutazioni nelle scuole dell’infanzia ed elementare;
 87
+b) alla direzione di istituto, in tutti gli altri casi;
+88
 c) al Consiglio di Stato contro le decisioni delle due precedenti istanze.
 CAPITOLO 2
 Ricorsi in prima istanza
 Ricorsi all’ispettorato e alla direzione di istituto
-88
+89
 (art. 96 cpv. 2 Lsc)
-1Hanno facoltà di ricorso gli allievi e le allieve personalmente interessate se hanno
+1
 Art. 83
+Hanno facoltà di ricorso gli allievi e le allieve personalmente interessate se hanno
 compiuto il diciottesimo anno d’età, altrimenti i loro genitori o tutori, o i loro rappresentanti legali.
-2…89
-3…90
+2…90
+3…91
 Ricevibilità e irricevibilità (art. 92 Lsc)
 1I ricorsi che non adempiono ai requisiti di cui all’art. 83 sono rinviati al ricorrente per
 Art. 84
 completazione sotto comminatoria di irricevibilità una volta trascorso il nuovo termine assegnato.
 2Ai ricorsi dichiarati irricevibili è applicabile quanto previsto dall’art. 92 Lsc.
 Evasione dei ricorsi
-91
+92
 1I ricorsi sono trasmessi d’ufficio per decisione all’autorità competente secondo la legge
 Art. 85
-92
+93
 (ispettorato o direzione di istituto).
 2L’ispettorato o la direzione di istituto decidono dopo avere accertato i fatti rilevanti e avere dato la
-93
+94
 possibilità al ricorrente e ai docenti di essere sentiti, per iscritto od oralmente.
 3Quando il ricorso concerne decisioni del consiglio di classe, ed esso non può riunirsi compatibilmente
 con l’urgenza di una decisione sul futuro scolastico dell’allievo, in sua vece può essere sentito il solo
 docente di classe.
-84
-
-Art. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340;
-precedente modifica: BU 2003, 369.
-85
-Lett. modificata dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 286; precedenti modifiche: BU 2009,
-309; BU 2012, 282; BU 2014, 340.
-86
-Lett. modificata dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-87
-Lett. modificata dal R 7.7.2009; in vigore dal 7.7.2009 - BU 2009, 309.
-88
-Nota marginale modificata dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014,
-340.
-89
-Cpv. abrogato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 118.
-90
-Cpv. abrogato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 118.
-91
-Art. modificato dal R 7.6.1995; in vigore dal 13.6.1995 - BU 1995, 303.
-92
-Cpv. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-93
-Cpv. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-
 4La decisione deve essere motivata, indicare il termine di ricorso al Consiglio di Stato ed essere
-
-comunicata al ricorrente per lettera raccomandata.
-
-94
-
 95
-
+comunicata al ricorrente per lettera raccomandata.
 Art. 86
-
-...
-
-Art. 87
-
-...
+86
 
 96
 
+...
+
+Lett. modificata dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 286; precedenti modifiche: BU 2009,
+309; BU 2012, 282; BU 2014, 340.
+87
+Lett. modificata dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
+88
+Lett. modificata dal R 7.7.2009; in vigore dal 7.7.2009 - BU 2009, 309.
+89
+Nota marginale modificata dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014,
+340.
+90
+Cpv. abrogato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 118.
+91
+Cpv. abrogato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 118.
+92
+Art. modificato dal R 7.6.1995; in vigore dal 13.6.1995 - BU 1995, 303.
+93
+Cpv. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
+94
+Cpv. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
+95
+Cpv. modificato dal R 7.7.2009; in vigore dal 7.7.2009 - BU 2009, 309.
+96
+Art. abrogato dal R 7.6.1995; in vigore dal 13.6.1995 - BU 1995, 303.
+
+Art. 87
+
+97
+
+...
+
 CAPITOLO 3
 Ricorsi in seconda istanza
-97
+98
 
 Art. 88
 
@@ -1156,13 +1156,13 @@ Art. 89
 
 …
 
-98
+99
 
 TITOLO V
 Disposizioni transitorie e finali
 Art. 90
 
-99
+100
 
 …
 
@@ -1189,16 +1189,12 @@ da fr. 3000.-- a fr. 7000.--
 
 BU 2009, 179.
 
-94
-
-Cpv. modificato dal R 7.7.2009; in vigore dal 7.7.2009 - BU 2009, 309.
-Art. abrogato dal R 7.6.1995; in vigore dal 13.6.1995 - BU 1995, 303.
-96
-Art. abrogato dal R 7.6.1995; in vigore dal 13.6.1995 - BU 1995, 303.
 97
+
+Art. abrogato dal R 7.6.1995; in vigore dal 13.6.1995 - BU 1995, 303.
 Art. abrogato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 118; precedente modifica: BU 2009, 309.
-98
-Art. abrogato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 118.
 99
+Art. abrogato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 118.
+100
 Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 369.
-95
+98
