@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "164.420"
 title: "Verordnung über die Ausrichtung von Spesen und Entschädigungen an die Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/164.420/versions/2099/show_as_json"
+version: "2017-03-19"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/164.420/versions/4774/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3462"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Ausrichtung von Spesen und Entschädigungen an die Mitarbei
 
 (Spesenverordnung)
 
-Vom 27. Juni 1995 (Stand 1. Januar 2012)
+Vom 27. Juni 1995 (Stand 19. März 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt
 
@@ -26,6 +26,8 @@ beschliesst:
 ###### § 1 Allgemeines
 
 <sup>1</sup> Mitarbeiterinnen und Mitarbeiter, die im Rahmen ihrer Tätigkeit funktionsbedingte Auslagen haben, erhalten diese im Sinne einer vollen oder teilweisen Spesen- bzw. Kostenvergütung nach Massgabe der nachstehenden Bestimmungen zurückerstattet.
+
+<sup>2</sup> Die Departemente können für einzelne Bereiche von dieser Verordnung abweichende oder ergänzende Regelungen erlassen. Diese unterliegen der Genehmigung durch den Regierungsrat. \*
 
 ###### § 2 Handhabung (Bewilligung, Kontrolle, Visumspflicht)
 
@@ -64,7 +66,7 @@ Fahrzeuge Kat. B: Solar- und Elektrofahrzeuge.
 
 ###### § 6 \*
 
-<sup>1</sup> Das Betriebsrisiko des Privatfahrzeuges (Kosten, Versicherungen usw.) trägt vollumfänglich der Halter oder die Halterin selbst und kann der Verwaltung nicht überbunden werden; vorbehalten bleiben die Bestimmungen der Richtlinien des Zentralen Personaldienstes betreffend Schäden an privaten Sachen von Mitarbeitenden des Kantons Basel-Stadt vom 14. Januar 2010.
+<sup>1</sup> Das Betriebsrisiko des Privatfahrzeuges (Kosten, Versicherungen usw.) trägt vollumfänglich der Halter oder die Halterin selbst und kann der Verwaltung nicht überbunden werden; vorbehalten bleiben die Bestimmungen der Richtlinien von HR BS[^2] betreffend Schäden an privaten Sachen von Mitarbeitenden des Kantons Basel-Stadt vom 14. Januar 2010.
 
 ###### § 7 \*
 
@@ -130,7 +132,7 @@ Fahrzeuge Kat. B: Solar- und Elektrofahrzeuge.
 
 ###### § 17 \* Kostenbeiträge
 
-<sup>1</sup> Mitarbeiterinnen und Mitarbeiter können aufgrund der massgebenden Regierungsratsbeschlüsse und im Rahmen der vom Zentralen Personaldienst erlassenen Richtlinien bei Sachschäden an ihrem Eigentum, die sie in Verrichtung ihrer Tätigkeit erleiden, Anträge auf Kostenbeiträge stellen.
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter können aufgrund der massgebenden Regierungsratsbeschlüsse und im Rahmen von HR BS[^3] erlassenen Richtlinien bei Sachschäden an ihrem Eigentum, die sie in Verrichtung ihrer Tätigkeit erleiden, Anträge auf Kostenbeiträge stellen.
 
 # II.
 
@@ -187,12 +189,14 @@ KB 01.07.1995
 | 06.03.2012 | 01.01.2012 | § 13 Abs. 2 | geändert | - |
 | 06.03.2012 | 01.01.2012 | § 15 | aufgehoben | - |
 | 06.03.2012 | 01.01.2012 | § 17 | totalrevidiert | - |
+| 14.03.2017 | 19.03.2017 | § 1 Abs. 2 | eingefügt | KB 18.03.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.06.1995 | 01.07.1995 | Erstfassung | KB 01.07.1995 |
+| § 1 Abs. 2 | 14.03.2017 | 19.03.2017 | eingefügt | KB 18.03.2017 |
 | § 5 | 06.03.2012 | 01.01.2012 | totalrevidiert | - |
 | § 6 | 06.03.2012 | 01.01.2012 | totalrevidiert | - |
 | § 7 | 06.03.2012 | 01.01.2012 | totalrevidiert | - |
@@ -205,3 +209,5 @@ KB 01.07.1995
 | § 17 | 06.03.2012 | 01.01.2012 | totalrevidiert | - |
 
 [^1]: Softwarebedingte, redaktionelle Einfügungen von Gliederungsbuchstaben oder -ziffern.
+[^2]: Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10. 2018.
+[^3]: Die Bezeichnung der Verwaltungseinheit wurde gemäss § 7 Abs. 3 des Publikationsgesetzes vom 19. Oktober 2016 angepasst; RRB vom 16. 10. 2018.
