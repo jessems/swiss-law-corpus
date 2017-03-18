@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.110"
 title: "Verordnung über die Durchführung des polizeilichen Ermittlungsverfahrens bei Vergehen und Übertretungen"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/12129/de"
+version: "2017-03-19"
+source: "https://www.lexfind.ch/tolv/12132/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3060"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ermittlungsverfahren: Verordnung
 
 Verordnung über die Durchführung des polizeilichen
 Ermittlungsverfahrens bei Vergehen und Übertretungen
-Vom 21. Dezember 2010 (Stand 1. Juli 2016)
+Vom 21. Dezember 2010 (Stand 19. März 2017)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 14 Abs. 4 und Art. 17 Abs. 1 der Schweizerischen
 Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober
@@ -121,7 +121,7 @@ die Auflistung der sichergestellten und beschlagnahmten Gegenstände und Vermög
 
 2
 
-Eingefügt am 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
+Eingefügt am 28. Juni 2016, in Kraft seit 1. Juli 2016 (KB 02.07.2016)
 
 Ermittlungsverfahren: Verordnung
 
@@ -151,7 +151,7 @@ Anhang 1
 
 257.110
 
-Anhang 1
+Anhang 11)
 
 Zuständigkeit der Kantonspolizei zur Durchführung des polizeilichen
 Ermittlungsverfahrens bei Vergehen
@@ -215,6 +215,10 @@ Sprengstoffgesetz (SR 941.41)
 
 37 Ziff. 1 (Vergehen)
 
+1)
+
+Geändert durch die Verordnung über die Zusammensetzung, Organisation und
+Befugnisse der Staatsanwaltschaft vom 28. 6. 2016 (wirksam seit 1. 7. 2016).
 1
 
 Ermittlungsverfahren: Verordnung
@@ -347,6 +351,9 @@ Betreibungs- und
 Konkursamt)
 
 Bundeserlasse
+
+1)
+
 AuG (SR 142.20)
 
 restliche Über- Stawa
@@ -367,13 +374,11 @@ TSchG (SR 455)
 
 Übertretungen JSD, GD
 
-WG (SR 514.54)
+1)
 
-34
-
-JSD
-
-34 Abs. 1 lit. f GWK, EZV
+Geändert durch die Verordnung über die Zusammensetzung, Organisation und
+Befugnisse der Staatsanwaltschaft vom 28. 6. 2016 (wirksam seit 1. 7. 2016) und
+geändert durch RRB vom 14. 3. 2017 (wirksam seit 19. 3. 2017).
 1
 
 257.110 Anhang 2
@@ -386,6 +391,13 @@ Artikel / §
 
 Zuständige Behörde
 
+WG (SR 514.54)
+
+34
+
+JSD
+
+34 Abs. 1 lit. f GWK, EZV
 BZG (SR 520.1)
 
 68 Abs. 3 und
@@ -440,10 +452,22 @@ FMedG (SR 810.11)
 
 GD
 
+GUMG (SR 810.12)
+
+37, 38 Abs. 1
+
+GD
+
 Transplantationsgesetz
 (SR 810.21)
 
 70
+
+GD
+
+HFG (SR 810.30)
+
+63, 64
 
 GD
 
@@ -488,6 +512,18 @@ k, l, m und o
 WSU, GD (§ 61 lit. d
 und e)
 
+2
+
+Ermittlungsverfahren: Verordnung
+
+Anhang 2
+
+Erlass
+
+Artikel / §
+
+Zuständige Behörde
+
 Gewässerschutzgesetz
 (SR 814.20)
 
@@ -509,22 +545,11 @@ Epidemiengesetz
 
 GD
 
-2
-
-Ermittlungsverfahren: Verordnung
-
-Erlass
-
-Anhang 2
-
-Artikel / §
-
 BG über die Produktesicherheit 17
 (PrSG, SR 930.11)
 
 257.110
 
-Zuständige Behörde
 WSU
 
 Arbeitsgesetz
@@ -577,11 +602,11 @@ BVG (SR 831.40)
 
 WSU
 
-KVG (SR 832.10)
+KVAG (SR 832.12)
 
-93
+54
 
-WSU, GD
+GD, WSU
 
 UVG (SR 832.20)
 
@@ -609,6 +634,12 @@ JSD
 BG betreffend die Lotterien
 Übertretungen JSD
 und die gewerbsmässigen Wetten (SR 935.51)
+PsyG (SR 935.81)
+
+45
+
+GD
+
 Sprengstoffgesetz
 (SR 941.41)
 
@@ -619,33 +650,29 @@ und Ziff. 2
 38 Ziff. 1
 JSD
 Übertretungen
-und Ziff. 2
+3
 
-Waldgesetz
-(SR 921.0)
+257.110 Anhang 2
+Erlass
+
+Strafprozess Rechtshilfe Opferhilfe
+
+Artikel / §
+
+Zuständige Behörde
+
+und Ziff. 2
+Waldgesetz (SR 921.0)
 
 43
 
 WSU
 
-Fischereigesetz
-(SR 923.0)
+Fischereigesetz (SR 923.0)
 
 17
 
 WSU
-
-3
-
-257.110 Anhang 2
-
-Strafprozess Rechtshilfe Opferhilfe
-
-Erlass
-
-Artikel / §
-
-Zuständige Behörde
 
 BG über das Messwesen
 (SR 941.20)
@@ -690,7 +717,9 @@ IDG (SG 153.260)
 
 JSD
 
-Kantonale Erlasse1)
+Kantonale Erlasse
+
+2)
 
 Übertretungsstrafgesetz 16 Diensterschwerung
 (SG 253.100) Gestützt
@@ -715,7 +744,7 @@ bezeichneten Übertre- auf privatem Grund
 tungen Bussen bis
 23 (*) Strassenverkehr
 CHF 300 direkt zu
-verhängen und einzu- 23a Anwerbung auf
+verhängen und einzu23a Anwerbung auf
 kassieren. Dasselbe gilt öffentlichem Raum
 für Mitarbeitende des
 Amts für Umwelt und 24 Unterhalt der ErEnergie, die durch ihre schliessungsanlagen
@@ -729,7 +758,7 @@ der Notdurft
 27 (*) Öffentliches
 Baden
 
-1)
+2)
 
 JSD
 JSD
@@ -752,7 +781,8 @@ Abschn. „Kantonale Erlasse“ geändert durch RRB vom 31. 1. 2012 (wirksam sei
 Zweckentfremdung von Wohnraum (VAZW) vom 17. 6. 2014 (wirksam seit 1. 7.
 2014, SG 730.400) sowie durch die Verordnung über die Wohnraumförderung
 (Wohnraumförderverordnung, WRFV) vom 17. 6. 2014 (wirksam seit 1. 7. 2014,
-SG 861.520).
+SG 861.520) und geändert durch die Verordnung über die Zusammensetzung, Organisation und Befugnisse der Staatsanwaltschaft vom 28. 6. 2016 (wirksam seit 1.
+7. 2016).
 5
 
 257.110 Anhang 2
@@ -1186,7 +1216,7 @@ Hundegesetz (SG 365.100)
 BVD, JSD, GD, Gemeinden Bettingen
 und Riehen
 
-Tierschutzverordnung2)
+Tierschutzverordnung3)
 (SG 365.500)
 
 Verweis auf
@@ -1240,7 +1270,7 @@ Taxigesetz (SG 563.200)
 
 JSD
 
-2)
+3)
 
 Diese Verordnung ist aufgehoben. Massgebend ist jetzt die Tierschutzverordnung
 vom 7. 2. 2012.
