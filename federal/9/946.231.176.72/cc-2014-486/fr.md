@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordonnance du 27 août 2014 instituant des mesures en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2016-11-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20161117/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20161117-fr-pdf-a.pdf"
+version: "2017-03-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20170324/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20170324-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 instituant des mesures visant à empêcher le
 contournement de sanctions internationales en lien
 avec la situation en Ukraine
-du 27 août 2014 (Etat le 17 novembre 2016)
+du 27 août 2014 (Etat le 24 mars 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution1,
@@ -33,8 +33,8 @@ spécifiques
 1 En lien avec la situation en Ukraine, le Secrétariat d’Etat à l’économie (SECO)
 
 peut refuser d’octroyer un permis pour l’exportation de biens visés à l’annexe 2,
-partie 2, ou à l’annexe 35 de l’ordonnance du 25 juin 1997 sur le contrôle des biens
-(OCB)6 lorsque:
+partie 2, ou à l’annexe 35 de l’ordonnance du 3 juin 20166 sur le contrôle des biens
+(OCB)7 lorsque:
 a.
 
 la totalité ou une partie des biens sont destinés à un usage militaire;
@@ -71,12 +71,15 @@ site du SECO: www.seco.admin.ch > Economie extérieure et Coopération économiq
 Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques
 > Bases légales et listes des biens.
 6
+Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L du
+18 juin 2004 sur les publications officielles (RS 170.512).
+7
 RS 946.202.1
 
 1
 
 946.231.176.72
-Art. 1a7
+Art. 1a8
 
 Commerce extérieur
 
@@ -89,21 +92,21 @@ Russie ou d’Ukraine
 a.
 
 des armes à feu au sens de l’art. 4, al. 1, let. a, de la loi du 20 juin 1997 sur
-les armes8, leurs composants et accessoires, ainsi que des munitions ou des
+les armes9, leurs composants et accessoires, ainsi que des munitions ou des
 éléments de munitions;
 
 b.
 
 des matières explosives, des engins pyrotechniques ou de la poudre de
 guerre à un usage militaire au sens des art. 5 à 7a de la loi du 25 mars 1977
-sur les explosifs9.
+sur les explosifs10.
 
 2 L’interdiction prévue à l’al. 1, let. a, ne s’applique pas aux armes de chasse et aux
 
 armes de sport visées à l’art. 10, al. 1, let. a et b, de la loi du 20 juin 1997 sur les
 armes qui sont incontestablement reconnaissables comme telles et qui, dans la même
 exécution, ne sont pas également des armes de combat.
-Art. 210
+Art. 211
 
 Déclaration obligatoire pour les biens de l’industrie pétrolière
 
@@ -138,10 +141,10 @@ la fourniture d’unités flottantes.
 
 ration, son objet et sa valeur.
 
-7
 8
 9
 10
+11
 
 2
 
@@ -168,7 +171,7 @@ quement s’ils sont assortis d’un certificat d’origine établi par les auto
 
 d’assurance ou de réassurance en lien avec l’importation de biens originaires de
 Crimée ou de Sébastopol en l’absence d’un certificat d’origine établi par les autorités ukrainiennes.
-Art. 411
+Art. 412
 
 Exportation de biens à destination de la Crimée ou de Sébastopol
 
@@ -207,7 +210,7 @@ financiers
 
 soumise à autorisation lorsque l’émetteur est:
 
-11
+12
 
 a.
 
@@ -230,19 +233,19 @@ c.
 Commerce extérieur
 
 une entreprise ou une entité agissant pour le compte ou selon les instructions
-d’une banque, d’une entreprise ou d’une entité visée aux let. a ou b.12
+d’une banque, d’une entreprise ou d’une entité visée aux let. a ou b.13
 
-1bis …13
+1bis …14
 2 L’autorisation est accordée lorsque la levée de fonds prévue ne causera pas de
 
 dépassement de la valeur nominale moyenne des instruments financiers détenus par
 le requérant au cours des trois années précédentes. Des dépassements temporaires
-liés à des refinancements sont permis.14
+liés à des refinancements sont permis.15
 3 Le SECO octroie l’autorisation après avoir consulté les offices compétents du
 
 Département fédéral des affaires étrangères (DFAE) et du Département fédéral des
 finances (DFF).
-Art. 5a15
+Art. 5a16
 
 Obligation d’obtenir une autorisation pour l’octroi de prêts
 
@@ -274,7 +277,7 @@ années précédentes.
 3 Le SECO accorde l’autorisation après avoir consulté les services compétents du
 
 DFAE et du Département fédéral des finances.
-Art. 616
+Art. 617
 
 Déclaration obligatoire
 
@@ -282,11 +285,11 @@ Déclaration obligatoire
 
 être déclaré au SECO lorsque ces instruments financiers ont été émis du 27 août
 2014 au 12 novembre 2014 par une banque, une entreprise ou une entité visée à
-12
 13
 14
 15
 16
+17
 
 4
 
@@ -315,8 +318,8 @@ n’est pas soumis à déclaration au SECO.
 3 Les déclarations sont effectuées à la fin de chaque mois.
 4 Les déclarations visées à l’al. 1 doivent contenir des indications détaillées sur les
 
-instruments financiers émis ou négociés, l’objet, le volume et la valeur des transactions ainsi que, le cas échéant, sur les membres du consortium.17
-Art. 718
+instruments financiers émis ou négociés, l’objet, le volume et la valeur des transactions ainsi que, le cas échéant, sur les membres du consortium.18
+Art. 719
 
 Interdiction de financements, de participations et de services en
 Crimée et à Sébastopol
@@ -345,8 +348,8 @@ Interdiction d’établir de nouvelles relations d’affaires
 
 Il est interdit aux intermédiaires financiers d’établir de nouvelles relations d’affaires:
 
-17
 18
+19
 
 a.
 
@@ -400,7 +403,7 @@ Dispositions pénales
 
 1 Quiconque enfreint les dispositions des art. 1, 1a, 3 à 5a, 7 ou 8 est puni confor-
 
-mément à l’art. 9 LEmb.19
+mément à l’art. 9 LEmb.20
 2 Quiconque enfreint les dispositions des art. 2, 6 ou 9 est puni conformément à
 
 l’art. 10 LEmb.
@@ -412,7 +415,7 @@ Section 4
 
 Publication et dispositions finales
 
-Art. 1220
+Art. 1221
 
 Publication
 
@@ -422,10 +425,10 @@ Art. 13
 
 Abrogation d’un autre acte
 
-L’ordonnance du 2 avril 2014 instituant des mesures visant à empêcher le contournement de sanctions internationales en lien avec la situation en Ukraine21 est abrogée.
-19
+L’ordonnance du 2 avril 2014 instituant des mesures visant à empêcher le contournement de sanctions internationales en lien avec la situation en Ukraine22 est abrogée.
 20
 21
+22
 
 6
 
@@ -438,7 +441,7 @@ Nouvelle teneur selon le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 12
 Mesures visant à empêcher le contournement de sanctions internationales
 en lien avec la situation en Ukraine. O
 
-Art. 1422
+Art. 1423
 
 946.231.176.72
 
@@ -446,17 +449,17 @@ Disposition transitoire
 
 Les art. 1, al. 1, de même que les art. 3, 4 et 7 ne s’appliquent pas aux opérations
 régies par un contrat antérieur au 27 août 2014.
-Art. 14a23
+Art. 14a24
 
 Disposition transitoire de la modification du 12 novembre 2014
 
 1 L’art. 1, al. 2, ne s’applique pas aux opérations régies par un contrat antérieur au
 
 12 novembre 2014, 18 heures.
-2 L’art. 5, al. 1 et 2 dans la version modifiée du 12 novembre 201424 ne s’applique
+2 L’art. 5, al. 1 et 2 dans la version modifiée du 12 novembre 201425 ne s’applique
 
-pas aux opérations régies par un contrat antérieur au 12 novembre 2014, 18 heures.25
-Art. 14b26
+pas aux opérations régies par un contrat antérieur au 12 novembre 2014, 18 heures.26
+Art. 14b27
 
 Disposition transitoire de la modification du 6 mars 2015
 
@@ -480,11 +483,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 27 août 2014 à 18 heures.
 
-22
 23
 24
 25
 26
+27
 
 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 12 nov. 2014
 (RO 2014 4059).
@@ -502,7 +505,7 @@ Introduit par le ch. I de l’O du 6 mars 2015, en vigueur depuis le 6 mars 2015
 
 Commerce extérieur
 
-Annexe 127
+Annexe 128
 (art. 2 et 4)
 
 Biens soumis à déclaration ou biens interdits
@@ -586,7 +589,7 @@ Fonte, fer et acier
 
 Ouvrages en fonte, fer ou acier
 
-27
+28
 
 8
 
@@ -1540,13 +1543,13 @@ en lien avec la situation en Ukraine. O
 
 946.231.176.72
 
-Annexe 228
+Annexe 229
 (art. 5)
 
 Banques et autres entreprises ou entités soumises à des
 restrictions sur les marchés monétaire et financier
 
-28
+29
 
 Non publiée au RO (RO 2014 4059). Le texte de l’annexe peut être commandé au SECO,
 secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch >
@@ -1559,33 +1562,33 @@ Economie extérieure et Coopération économique > Contrôles à l’exportation
 
 Commerce extérieur
 
-Annexe 329
+Annexe 330
 (art. 8)
 
 Personnes physiques, entreprises et organisations visées par les
 mesures financières
 
-29
+30
 
 22
 
 Cette annexe n’est pas publiée au RO (2014 4059 4701, 2015 809 1015 3821, 2016 995
-3435 3881). Le texte de l’annexe peut être commandé au SECO, secteur Sanctions,
-Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions /
-Embargos.
+3435 3881, 2017 1681). Le texte de l’annexe peut être commandé au SECO, secteur
+Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch> Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions >
+Sanctions / Embargos.
 
 Mesures visant à empêcher le contournement de sanctions internationales
 en lien avec la situation en Ukraine. O
 
 946.231.176.72
 
-Annexe 430
+Annexe 431
 (art. 1)
 
 Entreprises et entités soumises à des charges portant sur les
 biens à double usage et les biens militaires spécifiques
 
-30
+31
 
 Introduite par le ch. II al. 3 de l’O du 12 nov. 2014, en vigueur depuis le 1er nov. 2014.
 Non publiée au RO (RO 2014 4059). Le texte de l’annexe peut être commandé au SECO,
