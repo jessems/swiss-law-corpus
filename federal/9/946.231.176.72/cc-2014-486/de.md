@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Verordnung vom 27. August 2014 über Massnahmen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2016-11-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20161117/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20161117-de-pdf-a.pdf"
+version: "2017-03-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20170324/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20170324-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen zur Vermeidung der Umgehung
 internationaler Sanktionen im Zusammenhang
 mit der Situation in der Ukraine
-vom 27. August 2014 (Stand am 17. November 2016)
+vom 27. August 2014 (Stand am 24. März 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1
@@ -29,10 +29,8 @@ militärischer Güter
 
 1 Das Staatssekretariat für Wirtschaft (SECO) kann Bewilligungen für die Ausfuhr
 
-von Gütern nach Anhang 2 Teil 2 und Anhang 35 der Verordnung vom 25. Juni
-19976 über die Aus-, Ein- und Durchfuhr zivil und militärisch verwendbarer Güter
-sowie besonderer militärischer Güter (GKV) im Zusammenhang mit der Situation in
-der Ukraine verweigern, wenn die Güter:
+von Gütern nach Anhang 2 Teil 2 und Anhang 35 der Güterkontrollverordnung vom
+3. Juni 20166 (GKV)7 im Zusammenhang mit der Situation in der Ukraine verweigern, wenn die Güter:
 a.
 
 ganz oder teilweise für militärische Zwecke bestimmt sind;
@@ -52,7 +50,6 @@ stimmt sind.
 4 Die Meldungen müssen detaillierte Angaben zu den am Geschäft beteiligten Par-
 
 teien sowie zu dessen Gegenstand und Wert enthalten.
-
 AS 2014 2803
 1
 SR 101
@@ -68,11 +65,14 @@ Der Text der Anhänge 2 und 3 GKV wird in der AS nicht veröffentlicht. Der Inha
 Anhänge kann unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten eingesehen werden.
 6
 SR 946.202.1
+7
+Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) auf den 1. Juli 2016 angepasst.
 
 1
 
 946.231.176.72
-Art. 1a7
+Art. 1a8
 
 Aussenhandel
 
@@ -85,19 +85,19 @@ der Ukraine
 a.
 
 Feuerwaffen nach Artikel 4 Absatz 1 Buchstabe a des Waffengesetzes vom
-20. Juni 19978, Bestandteilen und Zubehör davon sowie Munition und Munitionsbestandteilen;
+20. Juni 19979, Bestandteilen und Zubehör davon sowie Munition und Munitionsbestandteilen;
 
 b.
 
 Sprengmitteln, pyrotechnischen Gegenständen und Schiesspulver zu militärischen Zwecken nach den Artikeln 5–7a des Sprengstoffgesetzes vom
-25. März 19779.
+25. März 197710.
 
 2 Ausgenommen vom Verbot nach Absatz 1 Buchstabe a sind Jagd- und Sportwaffen
 
 nach Artikel 10 Absatz 1 Buchstaben a und b des Waffengesetzes vom 20. Juni
 1997, die als solche eindeutig erkennbar und in derselben Ausführung nicht auch
 Kampfwaffen sind.
-Art. 210
+Art. 211
 
 Meldepflicht für Güter der Ölindustrie
 
@@ -131,10 +131,10 @@ Lieferung spezialisierter schwimmender Plattformen.
 
 teien sowie zu dessen Gegenstand und Wert enthalten.
 
-7
 8
 9
 10
+11
 
 2
 
@@ -164,7 +164,7 @@ vorliegt.
 
 der Krim oder in Sewastopol, für die kein von den ukrainischen Behörden ausgestelltes Herkunftszertifikat vorliegt, Finanzdienstleistungen zu erbringen sowie
 Versicherungen und Rückversicherungen abzuschliessen.
-Art. 411
+Art. 412
 
 Ausfuhr von Gütern nach der Krim und Sewastopol
 
@@ -195,7 +195,7 @@ Bewilligungspflicht für die Begebung von Finanzinstrumenten
 
 durch einen der folgenden Emittenten unterliegt der Bewilligungspflicht:
 
-11
+12
 
 a.
 
@@ -218,17 +218,17 @@ c.
 Aussenhandel
 
 Unternehmen und Organisationen, die im Namen oder auf Anweisung von
-Banken, Unternehmen oder Organisationen nach Buchstabe a oder b handeln.12
+Banken, Unternehmen oder Organisationen nach Buchstabe a oder b handeln.13
 
-1bis …13
+1bis …14
 2 Die Bewilligung wird erteilt, wenn durch die geplante Kapitalaufnahme der durch-
 
 schnittliche nominelle Wert der innerhalb der letzten drei Jahre ausstehenden Finanzinstrumente des jeweiligen Gesuchstellers nicht überschritten wird. Temporäre
-Überschreitungen im Zusammenhang mit Refinanzierungen sind gestattet.14
+Überschreitungen im Zusammenhang mit Refinanzierungen sind gestattet.15
 3 Das SECO erteilt die Bewilligung nach Rücksprache mit den zuständigen Stellen
 
 des Eidgenössischen Departementes für auswärtige Angelegenheiten und des Eidgenössischen Finanzdepartements.
-Art. 5a15
+Art. 5a16
 
 Bewilligungspflichten für die Gewährung von Darlehen
 
@@ -259,10 +259,10 @@ gewährten Darlehensbeträge des jeweiligen Darlehensgebers nicht überschreitet
 
 des Eidgenössischen Departementes für auswärtige Angelegenheiten und des Eidgenössischen Finanzdepartements.
 
-12
 13
 14
 15
+16
 
 4
 
@@ -278,7 +278,7 @@ Eingefügt durch Ziff. I der V vom 6. März 2015, in Kraft seit 6. März 2015
 Massnahmen zur Vermeidung der Umgehung internationaler
 Sanktionen im Zusammenhang mit der Situation in der Ukraine. V
 
-Art. 616
+Art. 617
 
 946.231.176.72
 
@@ -296,8 +296,8 @@ Union begeben wurden, muss dem SECO nicht gemeldet werden.
 3 Die Meldungen haben monatlich jeweils auf das Monatsende zu erfolgen.
 4 Die Meldungen nach Absatz 1 müssen detaillierte Angaben zu den begebenen oder
 
-gehandelten Finanzinstrumenten, den Zweck, den Umfang und den Wert der Transaktionen sowie gegebenenfalls die Mitglieder des Syndikats enthalten.17
-Art. 718
+gehandelten Finanzinstrumenten, den Zweck, den Umfang und den Wert der Transaktionen sowie gegebenenfalls die Mitglieder des Syndikats enthalten.18
+Art. 719
 
 Verbot von Finanzierungen, Beteiligungen und Dienstleistungen
 auf der Krim und in Sewastopol
@@ -326,9 +326,9 @@ Verbot der Eröffnung neuer Geschäftsbeziehungen
 
 Finanzintermediären ist es verboten, neue Geschäftsbeziehungen zu eröffnen:
 
-16
 17
 18
+19
 
 Fassung gemäss Ziff. I der V vom 12. Nov. 2014, in Kraft seit 12. Nov. 2014
 (AS 2014 4059).
@@ -383,21 +383,21 @@ Strafbestimmungen
 
 1 Wer gegen Artikel 1, 1a, 3–5a, 7 oder 8 verstösst, wird nach Artikel 9 EmbG
 
-bestraft.19
+bestraft.20
 2 Wer gegen die Artikel 2, 6 oder 9 verstösst, wird nach Artikel 10 EmbG bestraft.
 3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und
 
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
 4. Abschnitt: Veröffentlichung und Schlussbestimmungen
-Art. 1220
+Art. 1221
 
 Veröffentlichung
 
 Die Inhalte der Anhänge 2–4 werden weder in der Amtlichen Sammlung des Bundesrechts (AS) noch der Systematischen Sammlung des Bundesrechts (SR) veröffentlicht.
 
-19
 20
+21
 
 6
 
@@ -414,26 +414,26 @@ Art. 13
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 2. April 201421 über Massnahmen zur Vermeidung der Umgehung internationaler Sanktionen im Zusammenhang mit der Situation in der Ukraine
+Die Verordnung vom 2. April 201422 über Massnahmen zur Vermeidung der Umgehung internationaler Sanktionen im Zusammenhang mit der Situation in der Ukraine
 wird aufgehoben.
-Art. 1422
+Art. 1423
 
 Übergangsbestimmung
 
 Artikel 1 Absatz 1 sowie die Artikel 3, 4 und 7 sind nicht auf Geschäfte anwendbar,
 die vor dem 27. August 2014 vertraglich vereinbart wurden.
-Art. 14a23
+Art. 14a24
 
 Übergangsbestimmung zur Änderung vom 12. November 2014
 
 1 Artikel 1 Absatz 2 ist nicht auf Geschäfte anwendbar, die vor dem 12. November
 
 2014, 18:00 Uhr, vertraglich vereinbart wurden.
-2 Artikel 5 Absätze 1 und 2 in der Fassung der Änderung vom 12. November 201424
+2 Artikel 5 Absätze 1 und 2 in der Fassung der Änderung vom 12. November 201425
 
 ist nicht auf Geschäfte anwendbar, die vor dem 12. November 2014, 18.00 Uhr,
-vertraglich vereinbart wurden.25
-Art. 14b26
+vertraglich vereinbart wurden.26
+Art. 14b27
 
 Übergangsbestimmung zur Änderung vom 6. März 2015
 
@@ -458,12 +458,12 @@ Art. 15
 Inkrafttreten
 
 Diese Verordnung tritt am 27. August 2014 um 18:00 Uhr in Kraft.
-21
 22
 23
 24
 25
 26
+27
 
 [AS 2014 877 1003 1213 2479]
 Fassung gemäss Ziff. I der V vom 12. Nov. 2014, in Kraft seit 12. Nov. 2014
@@ -482,7 +482,7 @@ Eingefügt durch Ziff. I der V vom 6. März 2015, in Kraft seit 6. März 2015
 
 Aussenhandel
 
-Anhang 127
+Anhang 128
 (Art. 2 und 4)
 
 Meldepflichtige beziehungsweise verbotene Güter
@@ -541,7 +541,7 @@ Nickel und Waren daraus
 73
 74
 75
-27
+28
 
 8
 
@@ -1255,13 +1255,13 @@ Sanktionen im Zusammenhang mit der Situation in der Ukraine. V
 
 946.231.176.72
 
-Anhang 228
+Anhang 229
 (Art. 5)
 
 Banken und andere Unternehmen und Organisationen,
 die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen
 
-28
+29
 
 Der Anhang wird in der AS nicht veröffentlicht (AS 2014 4059). Der Text kann beim
 SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter
@@ -1273,33 +1273,34 @@ www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportko
 
 Aussenhandel
 
-Anhang 329
+Anhang 330
 (Art. 8)
 
 Natürliche Personen, Unternehmen und Organisationen,
 gegen die sich die Finanzmassnahmen richten
 
-29
+30
 
 22
 
 Der Anhang wird in der AS nicht veröffentlicht (AS 2014 4059 4701, 2015 809 1015
-3821, 2016 995 3435 3881). Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos
-eingesehen werden.
+3821, 2016 995 3435 3881, 2017 1681). Der Text kann beim SECO, Ressort Sanktionen,
+Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft
+& Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
 
 Massnahmen zur Vermeidung der Umgehung internationaler
 Sanktionen im Zusammenhang mit der Situation in der Ukraine. V
 
 946.231.176.72
 
-Anhang 430
+Anhang 431
 (Art. 1)
 
 Unternehmen und Organisationen, die Auflagen bezüglich
 doppelt verwendbarer und besonderer militärischer Güter
 unterliegen
 
-30
+31
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 12. Nov. 2014, in Kraft seit 12. Nov. 2014
 (AS 2014 4059). Der Anhang wird in der AS nicht veröffentlicht. Der Text kann beim

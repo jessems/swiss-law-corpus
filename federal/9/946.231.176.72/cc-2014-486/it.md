@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordinanza del 27 agosto 2014 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2016-11-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20161117/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20161117-it-pdf-a.pdf"
+version: "2017-03-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20170324/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20170324-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti per impedire
 l’aggiramento delle sanzioni internazionali in relazione
 alla situazione in Ucraina
-del 27 agosto 2014 (Stato 17 novembre 2016)
+del 27 agosto 2014 (Stato 24 marzo 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1;
@@ -30,8 +30,8 @@ Vincoli relativi a beni a duplice impiego e beni militari speciali
 
 relazione alla situazione in Ucraina, la Segreteria di Stato dell’economia
 (SECO) può negare autorizzazioni per l’esportazione di beni di cui all’allegato 2
-parte 2 e all’allegato 35 dell’ordinanza del 25 giugno 19976 sul controllo dei beni a
-duplice impiego (OBDI) se tali beni:
+parte 2 e all’allegato 35 dell’ordinanza del 3 giugno 20166 sul controllo dei beni a
+duplice impiego (OBDI)7 se tali beni:
 a.
 
 sono in parte o interamente destinati a fini militari;
@@ -70,11 +70,14 @@ all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > 
 dei beni.
 6
 RS 946.202.1
+7
+Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle
+pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
 
 1
 
 946.231.176.72
-Art. 1a7
+Art. 1a8
 
 Commercio con l’estero
 
@@ -87,18 +90,18 @@ a.
 
 armi da fuoco, relative parti e accessori, munizioni o elementi di munizioni
 secondo l’articolo 4 capoverso 1 lettera a della legge federale del 20 giugno
-19978 sulle armi;
+19979 sulle armi;
 
 b.
 
-esplosivi, pezzi pirotecnici o polvere da fuoco a fini militari secondo gli articoli 5–7a della legge federale del 25 marzo 19779 sugli esplosivi.
+esplosivi, pezzi pirotecnici o polvere da fuoco a fini militari secondo gli articoli 5–7a della legge federale del 25 marzo 197710 sugli esplosivi.
 
 2 Sono escluse dal divieto di cui al capoverso 1 lettera a le armi da caccia e le armi
 
 da sport secondo l’articolo 10 capoverso 1 lettere a e b della legge federale del
 20 giugno 1997 sulle armi che sono indubbiamente riconoscibili come tali e che
 nella stessa esecuzione non possono essere usate come armi da combattimento.
-Art. 210
+Art. 211
 
 Obbligo di notifica per i beni dell’industria petrolifera
 
@@ -135,10 +138,10 @@ fornitura di piattaforme galleggianti specializzate.
 
 l’affare, nonché sull’oggetto e sul valore dello stesso.
 
-7
 8
 9
 10
+11
 
 2
 
@@ -165,7 +168,7 @@ provvisti di un certificato d’origine rilasciato dalle autorità ucraine.
 
 relazione all’importazione di beni originari della Crimea o di Sebastopoli privi di un
 certificato d’origine rilasciato dalle autorità ucraine.
-Art. 411
+Art. 412
 
 Esportazione di beni verso la Crimea e Sebastopoli
 
@@ -198,8 +201,8 @@ Obbligo di autorizzazione per l’emissione di strumenti finanziari
 
 scadenza superiore a 30 giorni da parte di:
 
-11
 12
+13
 
 a.
 
@@ -213,7 +216,7 @@ all’allegato 2;
 
 c.
 
-imprese e organizzazioni che agiscono in nome o per conto di banche, imprese o organizzazioni di cui alle lettere a o b.12
+imprese e organizzazioni che agiscono in nome o per conto di banche, imprese o organizzazioni di cui alle lettere a o b.13
 Nuovo testo giusta il n. I dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015
 (RU 2015 809).
 Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014
@@ -225,14 +228,14 @@ Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014
 
 Commercio con l’estero
 
-1bis …13
+1bis …14
 2 L’autorizzazione è rilasciata se l’aumento di capitale previsto non supera il valore
 nominale medio degli strumenti finanziari detenuti dal richiedente negli ultimi tre
-anni. Sono ammessi superamenti temporanei di tale valore in relazione a rifinanziamenti.14
+anni. Sono ammessi superamenti temporanei di tale valore in relazione a rifinanziamenti.15
 3 La SECO rilascia l’autorizzazione dopo aver consultato i servizi responsabili del
 
 Dipartimento federale degli affari esteri e del Dipartimento federale delle finanze.
-Art. 5a15
+Art. 5a16
 
 Obbligo di autorizzazione per la concessione di mutui
 
@@ -262,7 +265,7 @@ anni.
 3 La SECO rilascia l’autorizzazione dopo aver consultato i servizi responsabili del
 
 Dipartimento federale degli affari esteri e del Dipartimento federale delle finanze.
-Art. 616
+Art. 617
 
 Obblighi di notifica
 
@@ -276,10 +279,10 @@ notificati alla SECO.
 
 deve essere notificato alla SECO.
 
-13
 14
 15
 16
+17
 
 4
 
@@ -300,8 +303,8 @@ sanzioni internazionali in relazione alla situazione in Ucraina. O
 4 Le notifiche di cui al capoverso 1 devono contenere indicazioni dettagliate sugli
 
 strumenti finanziari emessi o negoziati, sullo scopo, sul volume e sul valore delle
-transazioni ed eventualmente sui membri del consorzio creditizio.17
-Art. 718
+transazioni ed eventualmente sui membri del consorzio creditizio.18
+Art. 719
 
 Divieto di finanziamenti, partecipazioni e servizi in Crimea e a
 Sebastopoli
@@ -351,8 +354,8 @@ imprese o organizzazioni di cui all’articolo 8 lettere a–c devono notificarl
 indugio alla SECO.
 2 La notifica deve contenere i nomi dei beneficiari, l’oggetto e il valore delle relazioni d’affari.
 
-17
 18
+19
 
 Nuovo testo giusta il n. I dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015
 (RU 2015 809).
@@ -380,14 +383,14 @@ Disposizioni penali
 
 1 Chiunque viola gli articoli 1, 1a, 3–5a, 7 o 8 è punito conformemente all’articolo 9
 
-LEmb.19
+LEmb.20
 2 Chiunque viola l’articolo 2, 6 o 9 è punito conformemente all’articolo 10 LEmb.
 3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla
 
 SECO; essa può ordinare sequestri e confische.
 
 Sezione 4: Pubblicazione e disposizioni finali
-Art. 1220
+Art. 1221
 
 Pubblicazione
 
@@ -397,18 +400,18 @@ Art. 13
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 2 aprile 201421 che istituisce provvedimenti per impedire l’aggiramento delle sanzioni internazionali in relazione alla situazione in Ucraina è abrogata.
-Art. 1422
+L’ordinanza del 2 aprile 201422 che istituisce provvedimenti per impedire l’aggiramento delle sanzioni internazionali in relazione alla situazione in Ucraina è abrogata.
+Art. 1423
 
 Disposizione transitoria
 
 L’articolo 1 capoverso 1 così come gli articoli 3, 4 e 7 non si applicano agli affari
 concordati in via contrattuale prima del 27 agosto 2014.
 
-19
 20
 21
 22
+23
 
 6
 
@@ -423,7 +426,7 @@ Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014
 Istituzione di provvedimenti per impedire l’aggiramento delle
 sanzioni internazionali in relazione alla situazione in Ucraina. O
 
-Art. 14a23
+Art. 14a24
 
 946.231.176.72
 
@@ -432,11 +435,11 @@ Disposizione transitoria della modifica del 12 novembre 2014
 1 L’articolo 1 capoverso 2 non si applica agli affari concordati in via contrattuale
 
 prima delle ore 18.00 del 12 novembre 2014.
-2 L’articolo 5 capoversi 1 e 2 nella versione della modifica del 12 novembre 201424
+2 L’articolo 5 capoversi 1 e 2 nella versione della modifica del 12 novembre 201425
 
 non si applica agli affari concordati in via contrattuale prima delle ore 18.00 del
-12 novembre 2014.25
-Art. 14b26
+12 novembre 2014.26
+Art. 14b27
 
 Disposizione transitoria della modifica del 6 marzo 2015
 
@@ -458,10 +461,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 27 agosto 2014 alle ore 18.00.
 
-23
 24
 25
 26
+27
 
 Introdotto dal n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014 (RU 2014 4059).
 RU 2014 4059
@@ -474,7 +477,7 @@ Introdotto dal n. I dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015 (RU 2015
 
 Commercio con l’estero
 
-Allegato 127
+Allegato 128
 (art. 2 e 4)
 
 Beni vietati o soggetti all’obbligo di notifica
@@ -563,7 +566,7 @@ Lavori di ghisa, ferro o acciaio
 
 Rame e lavori di rame
 
-27
+28
 
 8
 
@@ -1516,13 +1519,13 @@ sanzioni internazionali in relazione alla situazione in Ucraina. O
 
 946.231.176.72
 
-Allegato 228
+Allegato 229
 (art. 5)
 
 Banche e altre imprese o organizzazioni soggette a restrizioni sui
 mercati monetari e finanziari
 
-28
+29
 
 L’all. non é pubblicato nella RU (RU 2014 4059). È possibile ordinare il contenuto
 dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure
@@ -1536,19 +1539,18 @@ Embarghi.
 
 Commercio con l’estero
 
-Allegato 329
+Allegato 330
 (art. 8)
 
 Persone fisiche, imprese e organizzazioni soggette alle misure
 finanziarie
 
-29
+30
 
 22
 
 L’all. non é pubblicato nella RU (RU 2014 4059 4701, 2015 809 1015 3821, 2016 995
-3435 e 3881). È possibile ordinare il contenuto dell’allegato presso il settore Sanzioni
-della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni
+3435 3881 e 2017 1681). È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni
 economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della
 Svizzera.
 
@@ -1557,13 +1559,13 @@ sanzioni internazionali in relazione alla situazione in Ucraina. O
 
 946.231.176.72
 
-Allegato 430
+Allegato 431
 (art. 1)
 
 Imprese e organizzazioni soggette a vincoli relativi a beni a
 duplice impiego e a beni militari speciali
 
-30
+31
 
 Introdotto dal n. II cpv. 3 dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014
 (RU 2014 4059). L’all. non è pubblicato nella RU. È possibile ordinare il contenuto
