@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.771"
 title: "Verfügung über die Zeichnungsberechtigung und die Delegation von Zuständigkeiten in der Finanzdirektion"
 lang: "de"
-version: "2012-03-01"
-source: "https://www.lexfind.ch/tolv/117126/de"
+version: "2017-03-25"
+source: "https://www.lexfind.ch/tolv/117133/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21320"
 format: "pdf"
 ---
@@ -15,23 +15,34 @@ Kanton Zug
 
 Verfügung über die Zeichnungsberechtigung und die
 Delegation von Zuständigkeiten in der Finanzdirektion
-Vom 17. Februar 2012 (Stand 1. März 2012)
+Vom 17. Februar 2012 (Stand 25. März 2017)
 
 Die Finanzdirektion des Kantons Zug,
 gestützt auf § 5 und § 6 Abs. 2 des Gesetzes über die Organisation der
 Staatsverwaltung vom 29. Oktober 1998 (Organisationsgesetz, OG)1),
-§ 1 Abs. 4 des Gesetzes über das Arbeitsverhältnis des Staatspersonals (Personalgesetz, PG) vom 1. September 19942), § 40 des Gesetzes über den Finanzhaushalt des Kantons und der Gemeinden vom 31. August 2006 (Finanzhaushaltgesetz, FHG)3) und auf § 2 der Delegationsverordnung vom
+§ 1 Abs. 4 des Gesetzes über das Arbeitsverhältnis des Staatspersonals (Per­
+sonalgesetz, PG) vom 1. September 19942), § 40 des Gesetzes über den Fi­
+nanzhaushalt des Kantons und der Gemeinden vom 31. August 2006 (Fi­
+nanzhaushaltgesetz, FHG)3) und auf § 2 der Delegationsverordnung vom
 23. November 1999 (DelV)4),
 verfügt:
 § 1
 Geltungsbereich
 1
-Diese Verfügung regelt die Berechtigung zur Unterzeichnung von Verfügungen, von Verträgen und von anderen verbindlichen Willenserklärungen
+Diese Verfügung regelt die Berechtigung zur Unterzeichnung von Verfü­
+gungen, von Verträgen und von anderen verbindlichen Willenserklärungen
 für den Kanton.
 2
-Sie bezweckt ausserdem, Entscheidbefugnisse in individuellen Personalgeschäften an die Amtsleiterinnen und Amtsleiter der Finanzdirektion zu delegieren. Eine Subdelegation der Entscheidkompetenzen ist ausgeschlossen.
+Sie bezweckt ausserdem, Entscheidbefugnisse an die Amtsleiterinnen und
+Amtsleiter der Finanzdirektion zu delegieren. Eine Subdelegation der Ent­
+scheidkompetenzen ist ausgeschlossen. *
 3
-Die Berechtigung zur Unterzeichnung von Verträgen mit unmittelbarer finanzieller Verpflichtung richtet sich nach der Verordnung über die Zeichnungs- und Anweisungsberechtigung5) sowie nach dem öffentlich zugänglichen und von der Direktionsvorsteherin oder dem Direktionsvorsteher visierten Verzeichnis über spezielle Unterschriftenregelungen für den Abschluss von Verträgen mit finanziellen Verpflichtungen für den Kanton.
+Die Berechtigung zur Unterzeichnung von Verträgen mit unmittelbarer fi­
+nanzieller Verpflichtung richtet sich nach der Verordnung über die Zeich­
+nungs­ und Anweisungsberechtigung 5) sowie nach dem öffentlich zugängli­
+chen und von der Direktionsvorsteherin oder dem Direktionsvorsteher vi­
+sierten Verzeichnis über spezielle Unterschriftenregelungen für den Ab­
+schluss von Verträgen mit finanziellen Verpflichtungen für den Kanton.
 
 1)
 2)
@@ -65,9 +76,11 @@ a) für den ganzen Aufgabenbereich der Finanzdirektion:
 1.
 die Direktionsvorsteherin oder der Direktionsvorsteher;
 2.
-die stellvertretende Direktionsvorsteherin oder der stellvertretende Direktionsvorsteher;
+die stellvertretende Direktionsvorsteherin oder der stellvertreten­
+de Direktionsvorsteher;
 3.
-die Generalsekretärin oder der Generalsekretär bis zu einem Betrag von 150’000 Franken;
+die Generalsekretärin oder der Generalsekretär bis zu einem Be­
+trag von 150’000 Franken;
 b) für den Aufgabenbereich eines Amtes:
 1.
 die Amtsleiterinnen oder Amtsleiter bis zu einem Betrag von
@@ -75,7 +88,8 @@ die Amtsleiterinnen oder Amtsleiter bis zu einem Betrag von
 § 4
 Amtsinterne Zeichnungsberechtigungen
 1
-Die Amtsleiterinnen und Amtsleiter regeln die Zeichnungsberechtigung innerhalb ihrer Ämter in Weisungen und in den Stellenbeschreibungen.
+Die Amtsleiterinnen und Amtsleiter regeln die Zeichnungsberechtigung
+innerhalb ihrer Ämter in Weisungen und in den Stellenbeschreibungen.
 2
 Die zeichnungsberechtigten Funktionen sind der Finanzdirektion bekannt
 zu geben.
@@ -83,10 +97,11 @@ zu geben.
 Personalgeschäfte
 1
 Die Amtsleiterinnen und Amtsleiter entscheiden unter Vorbehalt von
-§ 2 Abs. 2 und 3 der Delegationsverordnung 1) über individuelle Personalgeschäfte der ihnen unterstellten Mitarbeiterinnen und Mitarbeiter gestützt auf
+§ 2 Abs. 2 und 3 der Delegationsverordnung 1) über individuelle Personalge­
+schäfte der ihnen unterstellten Mitarbeiterinnen und Mitarbeiter gestützt auf
 das Personalgesetz, die Vollziehungsverordnung zum Gesetz über das
 Arbeitsverhältnis des Staatspersonals (Personalverordnung, PV) 2) sowie die
-Verordnung über die Arbeitszeit (Arbeitszeitverordnung)3). Ausgenommen
+Verordnung über die Arbeitszeit (Arbeitszeitverordnung) 3). Ausgenommen
 sind folgende Personalgeschäfte
 a) Beförderungen;
 b) Auflösung des Arbeitsverhältnisses mit Kostenfolgen;
@@ -106,67 +121,132 @@ BGS 154.214
 § 6
 Rücksprache mit dem Personalamt
 1
-Die Ämter treffen sämtliche Entscheide gemäss § 5 nach vorgängiger
-Rücksprache mit dem Personalamt (§ 3a PV). Sie sind dem Personalamt zur
-Kenntnisnahme zuzustellen. Das Aufsichtsrecht der Finanzdirektion gemäss
-§ 3 Abs. 3 OG bleibt vorbehalten.
+Die Amtsleiterinnen und Amtsleiter treffen sämtliche Entscheide gemäss
+§ 5 nach vorgängiger Rücksprache mit dem Personalamt (§ 3a PV). Sie sind
+dem Personalamt zur Kenntnisnahme zuzustellen. Das Aufsichtsrecht der
+Finanzdirektion gemäss § 3 Abs. 3 OG bleibt vorbehalten. *
+§ 6a *
+Entscheide gemäss Submissionsverordnung
+1
+Die Amtsleiterinnen und Amtsleiter entscheiden bei einem Lieferauftrag
+bis zu einem Auftragswert von 100 000 Franken und bei einem Dienstleis­
+tungsauftrag bis zu einem Auftragswert von 150 000 Franken über die an­
+wendbare Verfahrensart gemäss § 41 Abs. 1 Bst. c der Submissionsverord­
+nung (SubV) vom 20. September 20051).
+§ 6b *
+Entscheide gemäss Delegationsverordnung
+1
+Die Amtsleiterinnen und Amtsleiter entscheiden bis zu einem Betrag von
+150 000 Franken über die Einholung von verwaltungsexternen Gutachten
+gemäss § 20 des Kantonsratsbeschlusses über die Geschäftsordnung des Re­
+gierungsrats (GO RR) vom 26. September 20132) sowie § 3 Abs. 1 Bst. a
+der Delegationsverordnung vom 23. November 19993).
 § 7
 Vorbehalt weiterer Vorschriften
 1
-In allen Fällen bleiben die Zeichnungsvorschriften des Finanzhaushaltgesetzes, der Verordnung über die Zeichnungs- und Anweisungsberechtigung
-sowie der Weisung der Finanzdirektion zum Anweisungsverfahren im Zahlungsverkehr vom 7. September 2011 vorbehalten.
+In allen Fällen bleiben die Zeichnungsvorschriften des Finanzhaushaltge­
+setzes, der Verordnung über die Zeichnungs­ und Anweisungsberechtigung
+sowie der Weisung der Finanzdirektion zum Anweisungsverfahren im Zah­
+lungsverkehr vom 7. September 2011 vorbehalten.
 § 8
 Aufhebung bisherigen Rechts
 1
 Die Verfügung über die Zeichnungsberechtigung und die Delegation von
-Zuständigkeiten in der Finanzdirektion vom 1. Dezember 20114) wird aufgehoben.
+Zuständigkeiten in der Finanzdirektion vom 1. Dezember 20114) wird aufge­
+hoben.
 § 9
-In-Kraft-Treten
+In­Kraft­Treten
 1
 Diese Verfügung tritt am 1. März 2012 in Kraft.
 
+1)
+2)
+3)
 4)
 
+BGS 721.53
+BGS 151.1
+BGS 153.3
 GS 31, 315
 
 3
 
 153.771
 
-Änderungstabelle - Nach Beschluss
+Änderungstabelle ­ Nach Beschluss
 Beschluss
 17.02.2012
+17.03.2017
+17.03.2017
+17.03.2017
+17.03.2017
 
 4
 
 Inkrafttreten
 01.03.2012
+25.03.2017
+25.03.2017
+25.03.2017
+25.03.2017
 
 Element
 Erlass
+§ 1 Abs. 2
+§ 6 Abs. 1
+§ 6a
+§ 6b
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
+eingefügt
 
 GS Fundstelle
 GS 31, 413
+GS 2017/015
+GS 2017/015
+GS 2017/015
+GS 2017/015
 
 153.771
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle ­ Nach Artikel
 Element
 Erlass
+§ 1 Abs. 2
+§ 6 Abs. 1
+§ 6a
+§ 6b
 
 Beschluss
 17.02.2012
+17.03.2017
+17.03.2017
+17.03.2017
+17.03.2017
 
 Inkrafttreten
 01.03.2012
+25.03.2017
+25.03.2017
+25.03.2017
+25.03.2017
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
+eingefügt
 
 GS Fundstelle
 GS 31, 413
+GS 2017/015
+GS 2017/015
+GS 2017/015
+GS 2017/015
 
 5
