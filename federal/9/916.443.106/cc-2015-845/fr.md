@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2017-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170311/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170311-fr-pdf-a.pdf"
+version: "2017-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170325/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170325-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 11 mars 2017)
+du 18 novembre 2015 (Etat le 25 mars 2017)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -261,8 +261,9 @@ du 14 janv. 2016 (RO 2016 55), du 30 mars 2016 (RO 2016 1045), (RO 2016 1047),
 du 27 mai 2016 (RO 2016 1661), du 11 juil. 2016 (RO 2016 2557), du 11 août 2016
 (RO 2016 2911), du 11 oct. 2016 (RO 2016 3437), du 13 oct. 2016 (RO 2016 3441),
 du 3 nov. 2016 (RO 2016 3701), du 31 oct. 2016 (RO 2016 3697), du 4 janv. 2017
-(RO 2017 107), du 30 janv. 2017 (RO 2017 471), du 8 fév. 2017 (RO 2017 515) et du
-9 mars 2017, en vigueur depuis le 11 mars 2017 (RO 2017 703).
+(RO 2017 107), du 30 janv. 2017 (RO 2017 471), du 8 fév. 2017 (RO 2017 515), du
+9 mars 2017 (RO 2017 703) et du 24 mars 2017, en vigueur depuis le 25 mars 2017
+(RO 2017 1679).
 
 4
 
@@ -698,11 +699,10 @@ no 798/2008
 
 Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 établissant une liste des pays tiers, territoires, zones ou compartiments
-en provenance desquels les volailles et les produits de volailles
-peuvent être importés dans la Communauté et transiter par celle-ci
-ainsi que les règles en matière de certification vétérinaire, JO L 226 du
+en provenance desquels les volailles et les produits de volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi
+que les règles en matière de certification vétérinaire, JO L 226 du
 23.8.2008, p. 1; modifié en dernier lieu par le règlement d’exécution
-(UE) 2017/193, JO L 31 du 4.2.2017, p. 13.
+(UE) 2017/481, JO L 75 du 21.3.2017, p. 15.
 
 50. Décision
 2008/866/CE
@@ -992,15 +992,7 @@ vivants et de produits animaux en provenance de Nouvelle-Zélande et
 abrogeant la décision 2003/56/CE, version du JO L 277 du
 22.10.2015, p. 32.
 
-80. Décision
-d’exécution (UE)
-2015/2217
-
-Décision d’exécution (UE) 2015/2217 de la Commission du
-27 novembre 2015 relative à des mesures visant à prévenir
-l’introduction du virus de la fièvre aphteuse dans l’Union à partir de la
-Libye et du Maroc, version du JO L 314 du 1.12.2015, p. 60.
-
+80. …
 81. Règlement
 d’exécution
 (UE) 2016/6
