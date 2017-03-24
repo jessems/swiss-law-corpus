@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2017-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170311/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170311-it-pdf-a.pdf"
+version: "2017-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170325/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170325-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 11 marzo 2017)
+del 18 novembre 2015 (Stato 25 marzo 2017)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -255,8 +255,8 @@ Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
 2016 1661), dell’11 lug. 2016 (RU 2016 2557), dell’11 ago. 2016 (RU 2016 2911),
 dell’11 ott. 2016 (RU 2016 3437), del 13 ott. 2016 (RU 2016 3441), del 3 nov. 2016 (RU
 2016 3701), del 31 ott. 2016 (RU 2016 3697), del 4 gen. 2017 (RU 2017 107), del 30 gen.
-2017 (RU 2017 471), dell’8 feb. 2017 (RU 2017 515) e del 9 mar. 2017, in vigore dall’11
-mar. 2017 (RU 2017 703).
+2017 (RU 2017 471), dell’8 feb. 2017 (RU 2017 515), del 9 mar. 2017 (RU 2017 703) e
+del 24 mar. 2017, in vigore dal 25 mar. 2017 (RU 2017 1679).
 
 4
 
@@ -672,8 +672,7 @@ dell’8 agosto 2008, che istituisce un elenco di paesi terzi, loro territori,
 zone o compartimenti da cui sono consentiti le importazioni e il
 transito nella Comunità di pollame e prodotti a base di pollame e che
 definisce le condizioni di certificazione veterinaria, GU L 226 del
-23.8.2008, pag. 1; modificato da ultimo dal regolamento di esecuzione
-(UE) 2017/193, GU L 31 del 4.2.2017, pag. 13.
+23.8.2008, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2017/481, GU L 75 del 21.3.2017, pag. 15.
 50. Decisione
 2008/866/CE
 
@@ -944,15 +943,7 @@ animali vivi e di prodotti di origine animale dalla Nuova Zelanda e
 che abroga la decisione 2003/56/CE, versione della GU L 277 del
 22.10.2015, pag. 32.
 
-80. Decisione di
-esecuzione (UE)
-2015/2217
-
-Decisione di esecuzione (UE) 2015/2217 della Commissione, del
-27 novembre 2015, relativa a misure volte a impedire l’introduzione
-nell’Unione del virus dell’afta epizootica dalla Libia e dal Marocco,
-versione della GU L 314 del 1.12.2015, pag. 60.
-
+80. ...
 81. Regolamento di
 esecuzione
 (UE) 2016/6
