@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "590.110"
 title: "Verordnung zum Gesetz betreffend die Feuerwehr des Kantons Basel-Stadt"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/10094/de"
+version: "2017-03-26"
+source: "https://www.lexfind.ch/tolv/10095/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2770"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Feuerwehrverordnung
 
 Verordnung zum Gesetz betreffend die Feuerwehr des
 Kantons Basel-Stadt (Feuerwehrverordnung, FWV)
-Vom 27. November 2012 (Stand 1. Januar 2013)
+Vom 27. November 2012 (Stand 26. März 2017)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 12 des Gesetzes betreffend die Feuerwehr des
 Kantons Basel-Stadt (Feuerwehrgesetz, FWG) 1) vom 6. Juni 2012,
@@ -35,16 +35,14 @@ piketthabende Offiziersperson des Bereichs Rettung.
 Feuerwehr-Inspektorat
 
 Das Feuerwehr-Inspektorat als Stabsstelle der Rettung Basel-Stadt
-übt die fachliche Aufsicht über die Feuerwehren aus. Es ist die zuständige Koordinationsstelle für die Belange der Feuerwehr im
-Kanton Basel-Stadt und vertritt auf seiner Stufe den Kanton in den
-entsprechenden Fachgremien.
+übt die fachliche Aufsicht über die Feuerwehren aus. Es ist die zuständige Koordinationsstelle für die Belange der Feuerwehr im Kanton
+Basel-Stadt und vertritt auf seiner Stufe den Kanton in den entspre chenden Fachgremien.
 2
 Es gibt die Rahmenbedingungen für die Einsatzstruktur vor und legt
 den Leistungsauftrag der Betriebsfeuerwehren fest.
 3
 Es ist für die kantonale Feuerwehrausbildung zuständig und verfügt
-insbesondere, nach welchen Grundlagen die kantonale Ausbildung
-erfolgt und welche Ausbildungskurse für Beförderungen notwendig
+insbesondere, nach welchen Grundlagen die kantonale Ausbildung erfolgt und welche Ausbildungskurse für Beförderungen notwendig
 sind.
 4
 Das Feuerwehr-Inspektorat überprüft anlässlich von regelmässig
@@ -55,9 +53,9 @@ durchzuführenden Inspektionen die Einhaltung seiner Vorgaben sowie die Einsatzb
 
 Ausbildung
 
-Die Angehörigen der Feuerwehr sind verpflichtet, die vom Feuerwehr-Inspektorat vorgeschriebenen Ausbildungen zu absolvieren.
-Die Kurskosten für die kantonale Ausbildung gehen zu Lasten des
-Feuerwehr-Inspektorats. Allfällige Entschädigungen (Sold/Vergütungen) gehen zu Lasten der entsendenden Organisation.
+Die Angehörigen der Feuerwehr sind verpflichtet, die vom Feuerwehr-Inspektorat vorgeschriebenen Ausbildungen zu absolvieren. Die
+Kurskosten für die kantonale Ausbildung gehen zu Lasten des Feuerwehr-Inspektorats. Allfällige Entschädigungen (Sold/Vergütungen)
+gehen zu Lasten der entsendenden Organisation.
 2
 Für Angehörige von Berufsfeuerwehren gelten zudem die vom Bundesamt für Berufsbildung und Technologie BBT genehmigten
 einschlägigen Vorschriften.
@@ -115,8 +113,8 @@ Feuerwehr des Bereichs Rettung.
 Besoldung
 
 Die Angehörigen der Milizfeuerwehr werden für ihre Dienstleistungen gemäss nachstehenden Ansätzen besoldet:
-a)
-bei Übungen und bei geplanten Einsätzen, pro Stunde
+a) 2) bei Übungen, bei geplanten Einsätzen sowie bei Sitzungen,
+pro Stunde
 CHF 30
 b)
 bei Ernstfalleinsätzen, pro Stunde
@@ -129,8 +127,17 @@ CHF 240
 Im Ernstfall wird pro Einsatz mindestens ein Sold von einer Stundeausbezahlt; angebrochene Stunden sind auf eine ganze Stunde aufzurunden.
 1
 
+2)
+
+2
+
+Fassung vom 21. März 2017, wirksam seit 26. März 2017 (KB 25.03.2017)
+
+Feuerwehrverordnung
+
 § 9.
-1
+
+590.110
 
 Funktionsvergütungen
 
@@ -141,18 +148,10 @@ oder
 Kommandant
 Milizfeuerwehr
 CHF 3'000
-
-2
-
-Feuerwehrverordnung
-
-590.110
-
 b)
-c)
-
 Stabsoffizierinnen oder Stabsoffiziere
 CHF 2'500
+c)
 Kompaniekommandantin
 oder
 Kompaniekommandant
@@ -170,7 +169,10 @@ g)
 Gruppenführerin oder Gruppenführer
 CHF 400
 2
-Mit den Funktionsvergütungen werden sämtliche administrative Arbeiten inklusive Übungsvorbereitungen entschädigt.
+Mit den Funktionsvergütungen werden sämtliche administrative
+Arbeiten inklusive Übungsvorbereitungen entschädigt.
+1
+
 § 10.
 
 Beförderungen
@@ -209,10 +211,6 @@ Disziplinarmassnahmen
 
 Verweise werden von der Leiterin oder dem Leiter der Abteilung
 Feuerwehr des Bereichs Rettung erteilt.
-2
-Der Ausschluss von Milizangehörigen mit Ausnahme der Offizierinnen und Offiziere wird von der Leiterin oder dem Leiter der Abteilung Feuerwehr des Bereichs Rettung ausgesprochen.
-3
-Der Ausschluss von Offizierinnen und Offizieren wird von der Departementsvorsteherin oder dem Departementsvorsteher ausgesprochen.
 1
 
 3
@@ -221,9 +219,14 @@ Der Ausschluss von Offizierinnen und Offizieren wird von der Departementsvorsteh
 
 Feuerwehr / Feuerpolizei
 
-Vor Erlass einer Disziplinarmassnahme ist der oder dem Angehörigen der Milizfeuerwehr Gelegenheit zu geben, sich zu der ihr oder
-ihm zur Last gelegten Verfehlung mündlich oder schriftlich zu äussern. Im Falle einer mündlichen Äusserung ist ein Protokoll zu führen.
+Der Ausschluss von Milizangehörigen mit Ausnahme der Offizierinnen und Offiziere wird von der Leiterin oder dem Leiter der Abteilung Feuerwehr des Bereichs Rettung ausgesprochen.
+3
+Der Ausschluss von Offizierinnen und Offizieren wird von der Departementsvorsteherin oder dem Departementsvorsteher ausgesprochen.
 4
+Vor Erlass einer Disziplinarmassnahme ist der oder dem Angehörigen der Milizfeuerwehr Gelegenheit zu geben, sich zu der ihr oder
+ihm zur Last gelegten Verfehlung mündlich oder schriftlich zu äussern.
+Im Falle einer mündlichen Äusserung ist ein Protokoll zu führen.
+2
 
 IV. Betriebsfeuerwehren
 § 14.
@@ -232,8 +235,9 @@ Bildung und staatliche Anerkennung
 
 Das Justiz- und Sicherheitsdepartement ist das zuständige Departement gemäss § 9 des Gesetzes.
 2
-Die Rekrutierung, die Besoldung, die Versicherung der Angehörigen der Betriebsfeuerwehren sowie das Disziplinarwesen ist Sache
-der Betriebe.
+Die Rekrutierung, die Besoldung, die Versicherung der Angehörigen
+der Betriebsfeuerwehren sowie das Disziplinarwesen ist Sache der
+Betriebe.
 1
 
 § 15.
