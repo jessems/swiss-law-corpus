@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "590.110"
 title: "Verordnung zum Gesetz betreffend die Feuerwehr des Kantons Basel-Stadt"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/590.110/versions/2422/show_as_json"
+version: "2017-03-26"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/590.110/versions/4094/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2770"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Gesetz betreffend die Feuerwehr des Kantons Basel-Stadt
 
 (Feuerwehrverordnung, FWV)
 
-Vom 27. November 2012 (Stand 1. Januar 2013)
+Vom 27. November 2012 (Stand 26. März 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -73,7 +73,7 @@ beschliesst:
 
 <sup>1</sup> Die Angehörigen der Milizfeuerwehr werden für ihre Dienstleistungen gemäss nachstehenden Ansätzen besoldet:
 
-- a) bei Übungen und bei geplanten Einsätzen, pro Stunde
+- a) \* bei Übungen, bei geplanten Einsätzen sowie bei Sitzungen, pro Stunde
 - b) bei Ernstfalleinsätzen, pro Stunde
 - c) als Kursteilnehmerin oder Kursteilnehmer an kantonalen Kursen, pro Tag
 
@@ -158,11 +158,13 @@ KB 01.12.2012
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 27.11.2012 | 01.01.2013 | Erlass | Erstfassung | KB 01.12.2012 |
+| 21.03.2017 | 26.03.2017 | § 8 Abs. 1, lit. a) | geändert | KB 25.03.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.11.2012 | 01.01.2013 | Erstfassung | KB 01.12.2012 |
+| § 8 Abs. 1, lit. a) | 21.03.2017 | 26.03.2017 | geändert | KB 25.03.2017 |
 
 [^1]: SG 590.100.
