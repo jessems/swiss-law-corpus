@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "782.300"
 title: "Polizeiliche Vorschriften betreffend Lärmbekämpfung"
 lang: "de"
-version: "2002-08-22"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/782.300/versions/3573/show_as_json"
+version: "2017-03-26"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/782.300/versions/4147/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2734"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Polizeiliche Vorschriften betreffend Lärmbekämpfung[^1]
 
-Vom 9. November 1978 (Stand 22. August 2002)
+Vom 9. November 1978 (Stand 26. März 2017)
 
 ###### Ziff. I Störung der öffentlichen Ruhe
 
@@ -41,7 +41,7 @@ Vom 9. November 1978 (Stand 22. August 2002)
 
 <sup>1</sup>
 
-- a) Das Benützen von Lautsprecheranlagen auf der Allmend ist bewilligungspflichtig (§ 32 UeStG).
+- a) \* Das Benützen von Lautsprecheranlagen im öffentlichen Raum ist grundsätzlich bewilligungspflichtig (§ 32 UeStG), die Zuständigkeit liegt bei der Kantonspolizei. Keine Bewilligung der Kantonspolizei ist erforderlich bei Veranstaltungen, dort erfolgt die Prüfung der Lärmthematik durch die zuständige Fachinstanz im Rahmen des Verfahrens auf Nutzung des öffentlichen Raumes.
 - b) Wer trotz behördlicher Mahnung die Nachbarschaft durch Lautsprecher oder ähnliche Apparate übermässig belästigt, kann nach § 30 UeStG bestraft werden.
 
 ###### Ziff. VI \* Lärm durch Gartenarbeiten und landwirtschaftliche Arbeiten
@@ -77,6 +77,7 @@ KB 09.12.1978
 | 09.11.1978 | 09.11.1978 | Erlass | Erstfassung | KB 09.12.1978 |
 | 03.04.2001 | 20.04.2001 | Ziff. IV | totalrevidiert | - |
 | 12.08.2002 | 22.08.2002 | Ziff. VI | totalrevidiert | - |
+| 21.03.2017 | 26.03.2017 | Ziff. V Abs. 1, lit. a) | geändert | KB 25.03.2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -84,6 +85,7 @@ KB 09.12.1978
 |---|---|---|---|---|
 | Erlass | 09.11.1978 | 09.11.1978 | Erstfassung | KB 09.12.1978 |
 | Ziff. IV | 03.04.2001 | 20.04.2001 | totalrevidiert | - |
+| Ziff. V Abs. 1, lit. a) | 21.03.2017 | 26.03.2017 | geändert | KB 25.03.2017 |
 | Ziff. VI | 12.08.2002 | 22.08.2002 | totalrevidiert | - |
 
 [^1]: Die Vorschriften wurden als Verfügung durch das Polizeidepartement (heutige Bezeichnung: Justiz- und Sicherheitsdepartement) erlassen.
