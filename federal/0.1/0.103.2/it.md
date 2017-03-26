@@ -4,8 +4,8 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Patto internazionale del 16 dicembre 1966 relativo ai diritti civili e politici"
 lang: "it"
-version: "2016-08-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20160831/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20160831-it-pdf-a.pdf"
+version: "2017-03-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20170327/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20170327-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 13 dicembre 19912
 Istrumento d’adesione depositato dalla Svizzera il 18 giugno 1992
 Entrato in vigore per la Svizzera il 18 settembre 1992
 
-(Stato 31 agosto 2016)
+(Stato 27 marzo 2017)
 
 Gli Stati parti del presente Patto,
 considerato che, in conformità ai principi enunciati nello Statuto delle Nazioni
@@ -1930,24 +1930,21 @@ Entrata in vigore
 
 * Riserve e dichiarazioni.
 ** Obiezioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
-I testi francesi e inglesi si potevano consultare sul Sito Internet della Organizzazione delle
-Nazioni Unite: http://treaties.un.org/ od ottenere alla Direzione del diritto internazionale
-pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU, eccetto quelle della
+Svizzera. I testi francesi e inglesi si potevano consultare sul Sito Internet della Organizzazione delle Nazioni Unite: http://treaties.un.org/ od ottenere alla Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 
-Dichiarazioni in merito al riconoscimento della competenza del
-Comitato dei diritti dell’uomo in virtù dell’articolo 41
-Svizzera
-La Svizzera dichiara, in virtù dell’articolo 41, di riconoscere, per una durata di
-cinque anni (a decorrere dal 16 aprile 2010)7, la competenza del Comitato dei diritti
-dell’uomo di accogliere e esaminare comunicazioni nelle quali uno Stato parte
-afferma che un altro Stato parte non adempie i suoi obblighi derivantigli dal Patto.
+Rinnovo della dichiarazione della Svizzera in merito al riconoscimento
+della competenza del Comitato dei diritti dell’uomo in virtù
+dell’articolo 417
+Conformemente al paragrafo 1 dell’articolo 41 del Patto, il 27 marzo 2017 la Svizzera ha notificato al Segretario generale delle Nazioni Unite la propria decisione di
+riconoscere per un periodo di cinque anni (a decorrere dal 27 marzo 2017) la competenza del Comitato dei diritti dell’uomo di ricevere ed esaminare comunicazioni
+nelle quali uno Stato Parte pretende che un altro Stato parte non adempia agli obblighi derivanti dal Patto.
 
 7
 
 24
 
-RU 2010 2987
+RU 2017 2247
 
 Diritti civili e politici. Patto internazionale
 

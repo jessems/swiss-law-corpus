@@ -4,8 +4,8 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Pacte international du 16 décembre 1966 relatif aux droits civils et politiques"
 lang: "fr"
-version: "2016-08-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20160831/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20160831-fr-pdf-a.pdf"
+version: "2017-03-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20170327/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20170327-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,7 @@ Approuvé par l’Assemblée fédérale le 13 décembre 19911
 Instrument d’adhésion déposé par la Suisse le 18 juin 1992
 Entré en vigueur pour la Suisse le 18 septembre 1992
 
-(Etat le 31
-
-août 2016)
+(Etat le 27 mars 2017)
 
 Les Etats parties au présent Pacte,
 considérant que, conformément aux principes énoncés dans la Charte des Nations
@@ -1367,7 +1365,6 @@ Palestine
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
-Pays-Bas* **
 
 28 mai
 24 janvier
@@ -1412,7 +1409,6 @@ Pays-Bas* **
 8 mars
 21 juillet
 10 juin
-11 décembre
 
 22
 
@@ -1461,7 +1457,6 @@ Entrée en vigueur
 1977
 2008 A
 1992 A
-1978
 
 23 mars
 24 avril
@@ -1506,7 +1501,6 @@ Entrée en vigueur
 8 juin
 21 octobre
 10 septembre
-11 mars
 
 1976
 2006
@@ -1551,7 +1545,6 @@ Entrée en vigueur
 1977
 2008
 1992
-1979
 
 0.103.2
 
@@ -1566,6 +1559,7 @@ succession (S)
 
 Entrée en vigueur
 
+Pays-Bas* **
 Aruba
 Curaçao
 Partie caraïbe (Bonaire,
@@ -1609,17 +1603,20 @@ Slovénie*
 Somalie
 Soudan
 Sri Lanka*
-Suède* **
 
+11 décembre
 11 décembre
 11 décembre
 
 1978
 1978
+1978
 
 11 mars
 11 mars
+11 mars
 
+1979
 1979
 1979
 
@@ -1734,7 +1731,6 @@ Suède* **
 24 janvier
 18 mars
 11 juin
-6 décembre
 
 1976
 1973
@@ -1751,7 +1747,6 @@ Suède* **
 1990 A
 1986 A
 1980 A
-1971
 
 20 août
 23 mars
@@ -1768,7 +1763,6 @@ Suède* **
 24 avril
 18 juin
 11 septembre
-23 mars
 
 1976
 1976
@@ -1785,7 +1779,6 @@ Suède* **
 1990
 1986
 1980
-1976
 23
 
 0.103.2
@@ -1799,6 +1792,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Suède* **
 Suisse* **
 Suriname
 Swaziland
@@ -1822,6 +1816,7 @@ Yémen*
 Zambie
 Zimbabwe*
 
+6 décembre
 18 juin
 28 décembre
 26 mars
@@ -1847,6 +1842,7 @@ Zimbabwe*
 
 Entrée en vigueur
 
+1971
 1992 A
 1976 A
 2004 A
@@ -1870,6 +1866,7 @@ Entrée en vigueur
 1984 A
 1991 A
 
+23 mars
 18 septembre
 28 mars
 26 juin
@@ -1893,6 +1890,7 @@ Entrée en vigueur
 10 juillet
 13 août
 
+1976
 1992
 1977
 2004
@@ -1922,19 +1920,20 @@ Les réserves, déclarations et objections, à l’exception de celles de la Sui
 publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du
 site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 
-Déclaration reconnaissant la compétence du Comité des droits de
-l’homme en vertu de l’art. 41
-Suisse
-La Suisse déclare, en vertu de l’art. 41, qu’elle reconnaît, pour une durée de cinq ans
-(à partir du 16 avril 2010),6 la compétence du Comité des droits de l’homme pour
-recevoir et examiner des communications dans lesquelles un Etat partie prétend
-qu’un autre Etat partie ne s’acquitte pas de ses obligations au titre du Pacte.
+Renouvellement de la déclaration de la Suisse reconnaissant
+la compétence du Comité des droits de l’homme en vertu de l’art. 416
+Le 27 mars 2017, la Suisse a notifié au Secrétaire général des Nations Unies sa
+décision, conformément au par. 1 de l’art. 41 du Pacte de reconnaître pour une
+période de cinq ans (à partir du 27 mars 2017) la compétence du Comité des droits
+de l’homme pour recevoir et examiner des communications dans lesquelles un Etat
+partie prétend qu’un autre Etat partie ne s’acquitte pas de ses obligations découlant
+du Pacte.
 
 6
 
 24
 
-RO 2010 2987
+RO 2017 2247
 
 Droits civils et politiques. Pacte international
 
