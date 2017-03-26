@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.10"
 title: "Règlement d'exécution de la loi cantonale sur l'énergie"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/59648/fr"
+version: "2017-03-27"
+source: "https://www.lexfind.ch/tolv/59651/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11290"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement
 d'exécution de la loi cantonale sur l'énergie (RELCEn)
 
 Etat au
-er
-1 janvier 2017
+27 mars 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'énergie (LEn), du 26 juin 1998 1), et son ordonnance
@@ -164,12 +163,12 @@ place durablement et s’appuyant sur le sol, mais ne constituant pas un
 er
 
 Teneur selon A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010
-Teneur selon A du 21 novembre 2007 (FO 2007 N° 89), A du 16 mars 2009 (FO 2009 N° 11)
 er
 er
+Teneur selon A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010, A du 1
 er
-avec effet au 1 janvier 2010 et A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1
-janvier 2013
+octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013 et A du 27 mars 2017 (FO 2017
+N° 13) avec effet immédiat
 
 740.10
 bâtiment, comme par exemple: réverbères, rampes, places de parc, terrains
@@ -188,9 +187,9 @@ f) Changement d’affectation: un élément de construction est dit "touché par
 changement d’affectation" si ce changement entraîne une modification de
 température à laquelle l’élément est soumis, les conditions normales
 d’utilisation étant respectées.
-g) Norme SIA 380/1: il est fait référence à l'édition en vigueur de la norme
-“L'énergie thermique dans le bâtiment” de la Société suisse des ingénieurs
-et architectes.
+g) Norme SIA 380/1: il est fait référence à l'édition 2009 de la norme "L'énergie
+thermique dans le bâtiment" de la Société suisse des ingénieurs et
+architectes.
 h) Norme SIA 380/4: il est fait référence à l’édition en vigueur de la norme
 "L'énergie électrique dans le bâtiment" de la Société suisse des ingénieurs
 et architectes.
@@ -1285,7 +1284,7 @@ groupes de bâtiments:
 a) dont la puissance spécifique installée pour la production de chaleur (eau
 chaude sanitaire comprise) est inférieure à 20 W par m2 de surface de
 référence énergétique, ou
-b) qui remplissent les conditions du standard MINERGIE.
+b) qui remplissent les conditions du standard MINERGIE;
 c) Abrogée;
 d) Abrogée.
 
@@ -1329,7 +1328,7 @@ Display® doit être établi par un expert agréé par Display®.
 
 b) Établissement
 
-Art. 33b47) 1Les propriétaires doivent déterminer avant le 1er janvier 2018 les
+Art. 33b47) 1Les propriétaires doivent déterminer avant le 1er janvier 2020 les
 performances énergétiques des bâtiments suivants pour lesquels un permis de
 construire a été délivré avant le 1er janvier 1990:
 a) les bâtiments dont la surface de référence énergétique totale dépasse les
@@ -1392,7 +1391,9 @@ er
 
 er
 
-Introduit par A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
+Introduit par A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013 et modifié
+par A du 27 mars 2017 (FO 2017 N° 13) avec effet immédiat
+48)
 er
 er
 Introduit par A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
@@ -1404,7 +1405,6 @@ Introduit par A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
 er
 er
 Introduit par A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
-48)
 
 17
 
@@ -1817,7 +1817,6 @@ présent règlement.
 
 Si des manquements ou des défauts sont constatés, le service ordonne que
 des mesures correctrices soient mises en œuvre.
-Emoluments
 
 63)
 
@@ -1835,6 +1834,8 @@ Introduit par A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010
 er
 
 740.10
+Emoluments
+
 Art. 53 1Pour les justificatifs faisant parties intégrantes de dossiers de permis
 de construire, les émoluments et les frais sont régis par les dispositions de la
 législation sur les constructions.
