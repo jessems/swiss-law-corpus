@@ -4,8 +4,8 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Internationaler Pakt vom 16. Dezember 1966 über bürgerliche und politische Rechte"
 lang: "de"
-version: "2016-08-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20160831/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20160831-de-pdf-a.pdf"
+version: "2017-03-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20170327/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20170327-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 19912
 Schweizerische Beitrittsurkunde hinterlegt am 18. Juni 1992
 In Kraft getreten für die Schweiz am 18. September 1992
 
-(Stand am 31. August 2016)
+(Stand am 27. März 2017)
 
 Die Vertragsstaaten dieses Paktes,
 in der Erwägung, dass nach den in der Charta der Vereinten Nationen3 verkündeten
@@ -165,13 +165,9 @@ Art. 8
 (1) Niemand darf in Sklaverei gehalten werden; Sklaverei und Sklavenhandel in
 allen ihren Formen sind verboten.
 (2) Niemand darf in Leibeigenschaft gehalten werden.
-(3)
+(3) a) Niemand darf gezwungen werden, Zwangs- oder Pflichtarbeit zu verrichten;
 
 4
-
-a)
-
-Niemand darf gezwungen werden, Zwangs- oder Pflichtarbeit zu verrichten;
 
 b)
 
@@ -1788,22 +1784,25 @@ Zypern**
 
 * Vorbehalte und Erklärungen.
 ** Einwendungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
-Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
+Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen
+Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen
+werden.
 
-Erklärung betreffend Anerkennung der Zuständigkeit
-des Ausschusses für Menschenrechte auf Grund des Artikels 41
-Schweiz
-Die Schweiz erklärt auf Grund des Artikels 41, dass sie für einen Zeitraum von fünf
-Jahren (ab dem 16. April 2010)7 die Zuständigkeit des Ausschusses für Menschenrechte zur Entgegennahme und Prüfung von Mitteilungen anerkennt, in denen ein
-Vertragsstaat geltend macht, ein anderer Vertragsstaat komme seinen Verpflichtungen aus dem Pakt nicht nach.
-
+Erklärung der Schweiz betreffend Anerkennung der Zuständigkeit
+des Ausschusses für Menschenrechte auf Grund des Artikels 417
+Am 27. März 2017 hat die Schweiz dem Generalsekretär der Vereinten Nationen
+ihren Entscheid notifiziert, gemäss Artikel 41 Absatz 1 des Paktes die Anerkennung
+der Zuständigkeit des Ausschusses für Menschenrechte zur Entgegennahme und
+Prüfung von Mitteilungen, mit denen ein Vertragsstaat geltend macht, ein anderer
+Vertragsstaat komme seinen Verpflichtungen nicht nach, für eine Zeitdauer von fünf
+Jahren zu verlängern.
+Die Verlängerung ist am 27. März 2017 wirksam geworden.
 7
 
 24
 
-AS 2010 2987
+AS 2017 2247
 
 Bürgerliche und politische Rechte. Internationaler Pakt
 
