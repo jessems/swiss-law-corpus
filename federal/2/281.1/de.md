@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/11/529_488_529"
 title: "Bundesgesetz vom 11. April 1889 über Schuldbetreibung und Konkurs (SchKG)"
 short: "SchKG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-11-529_488_529-20170101-de-pdf-a.pdf"
+version: "2017-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20170328/de/pdf-a/fedlex-data-admin-ch-eli-cc-11-529_488_529-20170328-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 281.1
 
 (SchKG)1
-vom 11. April 1889 (Stand am 1. Januar 2017)
+vom 11. April 1889 (Stand am 28. März 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 64 der Bundesverfassung2,3
@@ -3956,7 +3956,7 @@ Schuldner erhält ein Doppel des Verlustscheins.288
 des Verlustes feststeht.289
 2 Der Verlustschein gilt als Schuldanerkennung im Sinne des Arti-
 
-kels 82 und gewährt dem Gläubiger die in den Artikel 271 Ziffer 5
+kels 82 und gewährt dem Gläubiger die in den Artikeln 271 Ziffer 5
 und 285 erwähnten Rechte.
 3 Der Gläubiger kann während sechs Monaten nach Zustellung des
 
@@ -6033,7 +6033,9 @@ Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227; BBl 1991 III 1).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227; BBl 1991 III 1).
+(AS 1995 1227; BBl 1991 III 1). Die Berichtigung der RedK der BVers vom
+14. März 2017, publiziert am 28. März 2017 betrifft nur den italienischen Text
+(AS 2017 2165).
 
 Schuldbetreibung und Konkurs. BG
 
@@ -8779,13 +8781,15 @@ Art. 349
 F. Verhältnis
 zur Nachlassstundung
 
-560
-
-130
-
 1 Will der Schuldner während der Notstundung einen Nachlassvertrag
 
 vorschlagen, so ist der Nachlassvertragsentwurf mit allen Aktenstücken und mit dem Gutachten des Sachwalters vor Ablauf der Stundung einzureichen.
+2 Nach Ablauf der Notstundung kann der Schuldner während eines
+
+halben Jahres weder eine Nachlassstundung noch eine weitere Notstundung verlangen.
+560
+
+130
 
 Fassung des zweiten Satzes gemäss Anhang 1 Ziff. II 17 der Zivilprozessordnung vom
 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
@@ -8794,9 +8798,6 @@ Schuldbetreibung und Konkurs. BG
 
 281.1
 
-2 Nach Ablauf der Notstundung kann der Schuldner während eines
-
-halben Jahres weder eine Nachlassstundung noch eine weitere Notstundung verlangen.
 3 Der Schuldner, der ein Gesuch um Notstundung zurückgezogen hat
 
 oder dessen Gesuch abgewiesen ist, kann vor Ablauf eines halben Jahres keine Notstundung mehr verlangen.
@@ -8821,27 +8822,15 @@ Der Bundesrat wird beauftragt, gemäss den Bestimmungen des Bundesgesetzes vom 1
 Bundesgesetze und Bundesbeschlüsse, die Bekanntmachung dieses
 Gesetzes zu veranstalten.
 
-Schlussbestimmungen der Änderung
-vom 16. Dezember 1994565
-Art. 1
-A. Ausführungsbestimmungen
-
 561
-562
-563
-564
-565
-
-Der Bundesrat, das Bundesgericht und die Kantone erlassen die Ausführungsbestimmungen.
 
 Aufgehoben durch Ziff. I des BG vom 21. Juni 2013, mit Wirkung seit 1. Jan. 2014
 (AS 2013 4111; BBl 2010 6455).
-Nummerierung gemäss Ziff. V des BG vom 3. April 1924, in Kraft seit 1. Jan. 1925
+562 Nummerierung gemäss Ziff. V des BG vom 3. April 1924, in Kraft seit 1. Jan. 1925
 (AS 40 391; BBl 1921 I 507).
-Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+563 Fassung gemäss Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227; BBl 1991 III 1).
-[BS 1 173; AS 1962 789 Art. 11 Abs. 3. AS 1978 688 Art. 89 Bst. b]
-AS 1995 1227; BBl 1991 III 1
+564 [BS 1 173; AS 1962 789 Art. 11 Abs. 3. AS 1978 688 Art. 89 Bst. b]
 
 131
 
@@ -8849,7 +8838,14 @@ AS 1995 1227; BBl 1991 III 1
 
 Ordentliches Verfahren bei Schuldbetreibung und Konkurs
 
+Schlussbestimmungen der Änderung
+vom 16. Dezember 1994565
+Art. 1
+A. Ausführungsbestimmungen
+
+Der Bundesrat, das Bundesgericht und die Kantone erlassen die Ausführungsbestimmungen.
 Art. 2
+
 B. Übergangsbestimmungen
 
 1 Die Verfahrensvorschriften dieses Gesetzes und seine Ausführungs-
@@ -8887,25 +8883,25 @@ Art. 4
 
 D. Inkrafttreten
 
+565
+566
+
+132
+
 Der Bundesrat bestimmt das Inkrafttreten.
+
+AS 1995 1227; BBl 1991 III 1
+SR 210
+
+Schuldbetreibung und Konkurs. BG
+
+281.1
 
 Schlussbestimmung zur Änderung vom 24. März 2000567
 Die im bisherigen Recht enthaltenen Privilegien (Art. 146 und 219)
 gelten weiter, wenn vor dem Inkrafttreten dieses Gesetzes der Konkurs
 eröffnet, die Pfändung vollzogen oder die Nachlassstundung bewilligt
 worden ist.
-
-566
-567
-
-132
-
-SR 210
-AS 2000 2531; BBl 1999 9126 9547
-
-Schuldbetreibung und Konkurs. BG
-
-281.1
 
 Schlussbestimmung der Änderung vom
 19. Dezember 2003568
@@ -8926,12 +8922,14 @@ vollzogen oder die Nachlassstundung bewilligt worden ist.
 Wurde das Gesuch um Nachlassstundung vor dem Inkrafttreten der
 Änderung vom 21. Juni 2013 eingereicht, so gilt für das Nachlassverfahren das bisherige Recht.
 
+567
 568
 569
 570
 571
 572
 
+AS 2000 2531; BBl 1999 9126 9547
 AS 2004 4031; BBl 2003 6369 6377
 Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
 AS 2006 1205; BBl 2001 4202
