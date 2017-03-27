@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordonnance du 8 juin 2012 instituant des mesures à l'encontre de la Syrie"
 lang: "fr"
-version: "2017-03-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20170310/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20170310-fr-pdf-a.pdf"
+version: "2017-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20170328/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20170328-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre de la Syrie
 
 946.231.172.7
 
-du 8 juin 2012 (Etat le 10 mars 2017)
+du 8 juin 2012 (Etat le 28 mars 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -913,10 +913,8 @@ RS 514.511
 Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L du
 18 juin 2004 sur les publications officielles (RS 170.512).
 RS 946.202.1. L’annexe 3 peut être consultée sur le site Internet suivant:
-www.seco.admin.ch > Economie extérieure et
-Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et
-biens militaires spécifiques > Bases
-légales et listes des biens.
+www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à
+l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
 
 30
 
@@ -1611,10 +1609,11 @@ par les sanctions financières
 32
 
 Cette annexe n’est pas publiée au RO (RO 2013 255 583 1369 3675, 2014 1891 2477
-2941 4699, 2015 807 987 1681 2081 2227, 2016 267 1779 3433 3811 4147 4493).
-L’annexe peut être commandée au SECO, secteur Sanctions, Holzikofenweg 36,
-3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération
-économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos.
+2941 4699, 2015 807 987 1681 2081 2227, 2016 267 1779 3433 3811 4147 4493,
+2017 2169). L’annexe peut être commandée au SECO, secteur Sanctions, Holzikofenweg
+36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et
+Coopération économique > Relations économiques > Contrôles à l’exportation et sanction
+> Sanctions/Embargos > Sanctions de la Suisse
 
 29
 
