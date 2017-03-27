@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Ordinanza del 22 ottobre 2008 concernente l'entrata e il rilascio del visto (OEV)"
 short: "OEV"
 lang: "it"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20170301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20170301-it-pdf-a.pdf"
+version: "2017-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20170328/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20170328-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’entrata e il rilascio del visto
 142.204
 
 (OEV)
-del 22 ottobre 2008 (Stato 1° marzo 2017)
+del 22 ottobre 2008 (Stato 28 marzo 2017)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20051 sugli stranieri (LStr),
@@ -201,13 +201,13 @@ membro dell’UE o dell’AELS conformemente all’Accordo del 15 ottobre
 conformemente alla Convenzione del 28 luglio 195116 sullo statuto dei rifugiati, purché soggiornino in detto Stato;
 Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012
 (RU 2012 4891).
-Regolamento (CE) n. 539/2001 del Consiglio, del 15 mar. 2001, che adotta l’elenco dei
+Regolamento (CE) n. 539/2001 del Consiglio, del 15 marzo 2001, che adotta l’elenco dei
 paesi terzi i cui cittadini devono essere in possesso del visto all’atto dell’attraversamento
 delle frontiere esterne e l’elenco dei paesi terzi i cui cittadini sono esenti da tale obbligo,
-GU L 81 del 21.3.2001, pag. 1; modificato da ultimo dal regolamento (UE) n. 509/2014,
-GU L 149 del 20.5.2014, pag. 67.
-Nuovo testo giusta il n. I dell’O del 6 giu. 2014, in vigore dal 1° mag. 2014
-(RU 2014 1393).
+GU L 81 del 21.3.2001, pag. 1; modificato da ultimo dal regolamento (UE) 2017/372,
+GU L 61 dell’8.3.2017, pag. 1.
+Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 28 mar. 2017
+(RU 2017 1683).
 Nuovo testo giusta il n. I dell’O del 4 mag. 2016, in vigore dal 16 mag. 2016
 (RU 2016 1283).
 Tali accordi sono elencati nell’all. 1.
@@ -603,10 +603,11 @@ Art. 11b54
 
 Ricevibilità della domanda di visto
 
-1 La
+1 La ricevibilità della domanda di visto è retta dagli articoli 19 e
 
-ricevibilità della domanda di visto è retta dagli
-20 del codice CE dei visti55. La domanda di visto è ricevibile se:
+20 del codice CE
+
+dei visti55. La domanda di visto è ricevibile se:
 a.
 
 sono stati rispettati i termini per la sua presentazione;
@@ -622,10 +623,6 @@ c.
 d.
 
 sono stati rilevati i dati biometrici del richiedente.
-
-articoli 19
-
-e
 
 2 In deroga al capoverso 1, una domanda di visto che non soddisfa le condizioni può
 
@@ -1337,7 +1334,7 @@ Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 201
 Introdotta dal n. II 6 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività informative
 della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
 Cfr. nota a piè di pagina relativa all’art. 5 cpv. 1 lett. a.
-Nuovo testo giusta il n dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010
+Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010
 (RU 2010 1205).
 Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010
 (RU 2010 1205).
@@ -1392,6 +1389,10 @@ carta per partecipanti sono confrontati con le caratteristiche biometriche
 dell’interessato al momento dell’entrata in Svizzera e della partenza dalla
 Svizzera;
 
+b.
+
+i dati personali dei partecipanti sono controllati mediante il sistema informatizzato di ricerca (RIPOL) di cui all’articolo 1 dell’ordinanza RIPOL del
+
 119
 120
 
@@ -1407,13 +1408,10 @@ Nuovo testo giusta il n. I dell’O del 12 mar. 2010, in vigore dal 5 apr. 2010
 19
 
 142.204
-b.
 
 Migrazione
 
-i dati personali dei partecipanti sono controllati mediante il sistema informatizzato di ricerca (RIPOL) di cui all’articolo 1 dell’ordinanza RIPOL del
 15 ottobre 2008124 e il Sistema d’informazione di Schengen (SIS) conformemente all’ordinanza N-SIS del 7 maggio 2008125.
-
 3 Se la persona interessata è iscritta nel RIPOL o nel SIS, l’entrata o la partenza nel
 
 punto di controllo automatizzato non è autorizzata. Le iscrizioni nel RIPOL o nel
@@ -1459,6 +1457,7 @@ carta per partecipanti al controllo di frontiera automatizzato.
 2 Ai fini del rilascio della carta per partecipanti, le autorità competenti per il con-
 
 trollo alla frontiera possono rilevare i dati biometrici seguenti:
+
 124
 125
 126
@@ -1468,6 +1467,14 @@ trollo alla frontiera possono rilevare i dati biometrici seguenti:
 130
 
 20
+
+a.
+
+impronte digitali;
+
+b.
+
+immagini facciali.
 
 RS 361.0
 [RU 2008 2229 4943 n. I 21 6305 all. n. 17, 2009 6937 all. 4 n. II 18. RU 2013 855
@@ -1480,14 +1487,6 @@ RS 311.0
 RS 321.0
 
 Entrata e rilascio del visto. O
-
-a.
-
-impronte digitali;
-
-b.
-
-immagini facciali.
 
 142.204
 
@@ -1570,19 +1569,19 @@ ha fatto la segnalazione.
 
 aeroportuale o un terzo da essa incaricato sulle persone registrate nel sistema
 d’informazione in virtù dell’articolo 39.
-
-21
-
-142.204
 Art. 41
-
-Migrazione
 
 Responsabilità e cancellazione dei dati
 
 1 Le autorità competenti per il controllo alla frontiera sono responsabili del sistema
 
 d’informazione e del trattamento dei dati personali.
+21
+
+142.204
+
+Migrazione
+
 2 I dati personali registrati nel sistema sono cancellati immediatamente se:
 
 a.
@@ -1628,23 +1627,7 @@ informatica della Confederazione.
 3 Le autorità competenti adottano, nei loro rispettivi ambiti, le misure organizzative
 
 e tecniche atte a salvaguardare la sicurezza dei dati personali.
-
-131
-132
-133
-
-22
-
-RS 235.1
-RS 235.11
-[RU 2003 3687, 2007 3401 art. 22 cpv. 2, 2010 635 all. n. 2, 2011 4491. RU 2011 6093
-art. 29 cpv. 1]. Vedi ora l’O del 9. dic. 2011 sull’informatica nell’Amministrazione federale (RS 172.010.58).
-
-Entrata e rilascio del visto. O
-
 Art. 44
-
-142.204
 
 Statistica e analisi dei dati
 
@@ -1653,6 +1636,22 @@ Statistica e analisi dei dati
 dati contenuti nel sistema d’informazione è retto dalla legge cantonale sulla protezione dei dati applicabile all’aeroporto.
 2 Se le disposizioni cantonali di protezione dei dati non garantiscono un livello di
 protezione adeguato, è applicabile la LPD134.
+131
+132
+133
+
+RS 235.1
+RS 235.11
+[RU 2003 3687, 2007 3401 art. 22 cpv. 2, 2010 635 all. n. 2, 2011 4491. RU 2011 6093
+art. 29 cpv. 1]. Vedi ora l’O del 9. dic. 2011 sull’informatica nell’Amministrazione federale (RS 172.010.58).
+134 RS 235.1
+
+22
+
+Entrata e rilascio del visto. O
+
+142.204
+
 3 I dati devono essere trattati in modo da impedire l’identificazione dell’interessato.
 
 Sezione 10: Sorveglianza dell’arrivo all’aeroporto
@@ -1715,16 +1714,7 @@ Condizioni per il rilevamento dei dati
 
 Il sistema di riconoscimento facciale può essere utilizzato quando una persona che
 giunge in Svizzera per via aerea è sospettata di immigrare illegalmente o di costituire una minaccia concreta per la sicurezza interna o esterna della Svizzera.
-134
-
-RS 235.1
-
-23
-
-142.204
 Art. 48
-
-Migrazione
 
 Condizioni per interrogare il sistema
 
@@ -1735,7 +1725,12 @@ a.
 nella zona di transito dell’aeroporto, viene controllata dalla polizia, presenta
 una domanda d’asilo o intende passare il controllo dei passaporti; e
 
+23
+
+142.204
 b.
+
+Migrazione
 
 non produce né documenti di viaggio validi o a lui intestati né documenti di
 volo.
@@ -1790,18 +1785,17 @@ Responsabilità
 
 Le autorità competenti per il controllo alla frontiera sono responsabili della sicurezza
 del sistema di riconoscimento facciale e della legalità del trattamento dei dati personali.
+Art. 53
+
+Diritti degli interessati, sicurezza dei dati, statistiche e analisi
+
+Gli articoli 41 capoverso 3 e 42–44 si applicano per analogia ai diritti degli interessati, alla sicurezza dei dati, alle statistiche e all’analisi dei dati.
 
 24
 
 Entrata e rilascio del visto. O
 
-Art. 53
-
 142.204
-
-Diritti degli interessati, sicurezza dei dati, statistiche e analisi
-
-Gli articoli 41 capoverso 3 e 42–44 si applicano per analogia ai diritti degli interessati, alla sicurezza dei dati, alle statistiche e all’analisi dei dati.
 
 Sezione 10a:135 Consulenti in materia di documenti
 Art. 53a
@@ -1850,6 +1844,17 @@ a.
 
 la definizione di obiettivi comuni;
 
+b.
+
+la disciplina dello scambio d’informazioni tra consulenti in materia di documenti;
+
+c.
+
+la disciplina della mutua formazione nel luogo d’impiego.
+
+3 L’attuazione operativa degli impieghi di consulenti in materia di documenti com-
+
+pete alle autorità di controllo alla frontiera che distaccano i consulenti.
 135
 136
 
@@ -1864,21 +1869,9 @@ Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 201
 25
 
 142.204
+Art. 53d139
 
 Migrazione
-
-b.
-
-la disciplina dello scambio d’informazioni tra consulenti in materia di documenti;
-
-c.
-
-la disciplina della mutua formazione nel luogo d’impiego.
-
-3 L’attuazione operativa degli impieghi di consulenti in materia di documenti com-
-
-pete alle autorità di controllo alla frontiera che distaccano i consulenti.
-Art. 53d139
 
 Impiego in Svizzera di consulenti stranieri in materia di documenti
 
@@ -1918,6 +1911,14 @@ controllo delle condizioni d’entrata, la SEM emana una decisione impugnabile
 secondo l’articolo 65 capoverso 2 LStr.
 3 Le decisioni pronunciate dalle autorità cantonali degli stranieri in virtù dell’articolo 13b possono essere impugnate mediante i rimedi giuridici cantonali.142
 
+Sezione 12: Disposizioni finali
+Art. 55
+
+Diritto previgente: abrogazione
+
+L’ordinanza del 24 ottobre 2007143 concernente l’entrata e la procedura di rilascio
+del visto è abrogata.
+
 139
 140
 141
@@ -1928,22 +1929,15 @@ Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 201
 (RU 2012 4891).
 142 Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012
 (RU 2012 4891).
+143 [RU 2007 5537 6657 all. n. 3]
 
 26
 
 Entrata e rilascio del visto. O
 
-142.204
-
-Sezione 12: Disposizioni finali
-Art. 55
-
-Diritto previgente: abrogazione
-
-L’ordinanza del 24 ottobre 2007143 concernente l’entrata e la procedura di rilascio
-del visto è abrogata.
-
 Art. 56
+
+142.204
 
 Modifica del diritto vigente
 
@@ -1960,10 +1954,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 12 dicembre 2008.
 
-143
 144
 
-[RU 2007 5537 6657 all. n. 3]
 La mod. può essere consultata alla RU 2008 5441.
 
 27
@@ -2041,12 +2033,13 @@ Entrata e rilascio del visto. O
 
 142.204
 Allegato 2152
-(art. 4 lett. a)
+(art. 4 cpv. 4 lett. a)
 
 Stati i cui cittadini sono soggetti all’obbligo del visto sin dal
-primo giorno di esercizio dell’attività
+primo giorno di esercizio di un’attività lucrativa
 Albania
 Bosnia ed Erzegovina
+Georgia
 Macedonia
 Moldova
 Montenegro
@@ -2055,7 +2048,8 @@ Taiwan (Taipei cinese)
 
 152
 
-Introdotto dal n. II dell’O del 12 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1867).
+Introdotto dal n. II dell’O del 12 giu. 2015 (RU 2015 1867). Nuovo testo giusta il n. II
+dell’O del 22 mar. 2017, in vigore dal 28 mar. 2017 (RU 2017 1683).
 
 29
 
