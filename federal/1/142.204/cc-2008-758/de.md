@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Verordnung vom 22. Oktober 2008 über die Einreise und die Visumerteilung (VEV)"
 short: "VEV"
 lang: "de"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20170301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20170301-de-pdf-a.pdf"
+version: "2017-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20170328/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20170328-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 142.204
 
 (VEV)
-vom 22. Oktober 2008 (Stand am 1. März 2017)
+vom 22. Oktober 2008 (Stand am 28. März 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 16. Dezember 20051 über die Ausländerinnen
@@ -200,9 +200,9 @@ Verordnung (EG) Nr. 539/2001 des Rates vom 15. März 2001 zur Aufstellung der Li
 der Drittländer, deren Staatsangehörige beim Überschreiten der Aussengrenzen im Besitz
 eines Visums sein müssen, sowie der Liste der Drittländer, deren Staatsangehörige von
 dieser Visumpflicht befreit sind, ABl. L 81 vom 21.3.2001, S. 1; zuletzt geändert durch
-Verordnung (EU) Nr. 509/2014, ABl. L 149 vom 20.5.2014, S. 67.
-Fassung gemäss Ziff. I der V vom 6. Juni 2014, in Kraft seit 9. Juni 2014
-(AS 2014 1393).
+Verordnung (EU) 2017/372, ABl. L 61 vom 8.3.2017, S. 1.
+Fassung gemäss Ziff. I der V vom 22. März 2017, in Kraft seit 28. März 2017
+(AS 2017 1683).
 Fassung gemäss Ziff. I der V vom 4. Mai 2016, in Kraft seit 16. Mai 2016
 (AS 2016 1283).
 Diese Abkommen sind in Anhang 1 aufgeführt.
@@ -2103,14 +2103,15 @@ ziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und 
 Migration
 
 Anhang 2153
-(Art. 4 Bst. a)
+(Art. 4 Abs. 4 Bst. a)
 
 Staaten, deren Staatsangehörige ab dem ersten Tag der
 Erwerbstätigkeit der Visumpflicht unterliegen
 Albanien
 Bosnien und Herzegowina
+Georgien
 Mazedonien
-Moldova
+Moldau
 Montenegro
 Serbien
 Taiwan (Chinesisches Taipei)
@@ -2119,8 +2120,8 @@ Taiwan (Chinesisches Taipei)
 
 32
 
-Eingefügt durch Ziff. II der V vom 12. Juni 2015, in Kraft seit 1. Juli 2015
-(AS 2015 1867).
+Eingefügt durch Ziff. II der V vom 12. Juni 2015 (AS 2015 1867). Fassung gemäss
+Ziff. II der V vom 22. März 2017, in Kraft seit 28. März 2017 (AS 2017 1683).
 
 142.204
 
