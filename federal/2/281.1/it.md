@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/11/529_488_529"
 title: "Legge federale dell'11 aprile 1889 sulla esecuzione e sul fallimento (LEF)"
 short: "LEF"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-11-529_488_529-20170101-it-pdf-a.pdf"
+version: "2017-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20170328/it/pdf-a/fedlex-data-admin-ch-eli-cc-11-529_488_529-20170328-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla esecuzione e sul fallimento
 281.1
 
 (LEF)1
-dell’11 aprile 1889 (Stato 1° gennaio 2017)
+dell’11 aprile 1889 (Stato 28 marzo 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 64 della Costituzione federale2 (Cost.),3
@@ -3787,9 +3787,8 @@ complementari
 Per il resto, alla realizzazione dei fondi si applicano gli articoli 123 e
 132a.
 
-7. Vendita
-a trattative
-private
+7. Vendita a
+trattative private
 
 1 In luogo dell’incanto, si può fare la vendita a trattative private, se
 
@@ -5961,7 +5960,7 @@ C. Casi speciali
 
 Se, prima della liquidazione di un’eredità alla quale tutti gli eredi
 abbiano rinunciato o nel corso di una procedura concordataria precedente il fallimento, ha già avuto luogo una grida ai creditori, l’ufficio
-dei fallimenti riduce il termine per le insinuazioni a dieci giorni, comunicando nella pubblicazione che i debitori già insinuatisi sono
+dei fallimenti riduce il termine per le insinuazioni a dieci giorni, comunicando nella pubblicazione che i creditori già insinuatisi sono
 dispensati dal farlo una seconda volta.
 
 427
@@ -5972,10 +5971,11 @@ Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 199
 (RU 1995 1227; FF 1991 III 1).
 429 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
-430 Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227; FF
-1991 III 1).
+430 Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227;
+FF 1991 III 1).
 431 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
+(RU 1995 1227; FF 1991 III 1). Correzione della CdR dell’AF, pubblicata il 14 mar. 2017
+(RU 2017 2165).
 
 85
 
@@ -8604,10 +8604,10 @@ moratoria
 1 La moratoria non si estende né ai crediti inferiori a cento franchi, né
 
 ai crediti della prima classe (art. 219 cpv. 4).
-2 Tuttavia, durante la moratoria, anche contro il creditore sottoposto
+2 Tuttavia, durante la moratoria, anche contro il debitore sottoposto
 
 alla procedura di fallimento è possibile, per questi crediti, soltanto
-l’esecuzione in via di pignoramento o di realizzazione del pegno.
+l’esecuzione in via di pignoramento o di realizzazione del pegno.568
 Art. 347
 D. Proroga
 
@@ -8639,33 +8639,36 @@ E. Revoca
 1 Su proposta di un creditore o del commissario, il giudice del concor-
 
 dato deve revocare la moratoria:
+1.569 se il debitore non paga puntualmente le rate che gli sono state
+imposte;
+
+568
+569
 
 124
 
-1.
+Correzione della CdR dell’AF, pubblicata il 14 mar. 2017 (RU 2017 2165).
+Correzione della CdR dell’AF, pubblicata il 14 mar. 2017 (RU 2017 2165).
 
-se il creditore non paga puntualmente le rate che gli sono state
-imposte;
+Esecuzione e fallimento. LF
+
+281.1
 
 2.
 
 se esso contravviene alle istruzioni del commissario, lede gli
 interessi legittimi dei creditori o favorisce alcuni creditori a detrimento d’altri;
 
-Esecuzione e fallimento. LF
-
 3.
 
-281.1
-
-se un creditore fornisce la prova che le indicazioni date dal debitore al giudice del concordato568 sono false o che egli è in
+se un creditore fornisce la prova che le indicazioni date dal debitore al giudice del concordato570 sono false o che egli è in
 grado di soddisfare tutti i suoi impegni.
 
 2 Il debitore deve poter esporre oralmente o in iscritto le sue ragioni
 
 circa la domanda di revoca. Il giudice del concordato, dopo aver fatto
 le indagini eventualmente ancora necessarie, decide in base agli atti;
-altrettanto fa l’autorità giudiziaria superiore in caso di reclamo.569 La
+altrettanto fa l’autorità giudiziaria superiore in caso di reclamo.571 La
 revoca vien pubblicata nello stesso modo della concessione della
 moratoria.
 3 Se la moratoria vien revocata giusta il numero 2 o 3, non può essere
@@ -8686,10 +8689,26 @@ moratoria.
 non può essere chiesta nè una moratoria ordinaria nè una nuova moratoria straordinaria.
 3 Il debitore, che abbia ritirato la domanda di moratoria straordinaria o
 
-la cui domanda sia stata respinta, non può presentare una nuova domanda prima che siano scorsi sei mesi.570
-Art. 350571
+la cui domanda sia stata respinta, non può presentare una nuova domanda prima che siano scorsi sei mesi.572
+Art. 350573
 
-Titolo tredicesimo:572 Disposizioni finali
+570
+
+Nuovo termine giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4111; FF 2010 5667).
+571 Nuovo testo del per. giusta il n. II 17 dell’all. 1 al Codice di procedura civile del
+19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+572 Introdotto dall’art. 28 della LF del 28 set. 1949, in vigore dal 1° feb. 1950 (RU 1950 57).
+573 Abrogato dal n. I della LF del 21 giu. 2013, con effetto dal 1° gen. 2014 (RU 2013 4111;
+FF 2010 5667).
+
+125
+
+281.1
+
+Procedura ordinaria nell’esecuzione e fallimento
+
+Titolo tredicesimo:574 Disposizioni finali
 Art. 351
 A. Entrata in
 vigore
@@ -8698,29 +8717,6 @@ vigore
 2 L’articolo 333 entra in vigore con l’inserzione della legge nella Rac-
 
 colta federale delle leggi.
-568
-569
-570
-571
-572
-
-Nuovo termine giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4111; FF 2010 5667).
-Nuovo testo del per. giusta il n. II 17 dell’all. 1 al Codice di procedura civile del
-19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-Introdotto dall’art. 28 della LF del 28 set. 1949, in vigore dal 1° feb. 1950 (RU 1950 57).
-Abrogato dal n. I della LF del 21 giu. 2013, con effetto dal 1° gen. 2014 (RU 2013 4111;
-FF 2010 5667).
-Nuovo numerazione giusta il n. V della LF del 3 apr. 1924 (RU 40 391). Nuovo testo
-giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227;
-FF 1991 III 1).
-
-125
-
-281.1
-
-Procedura ordinaria nell’esecuzione e fallimento
-
 3 Con l’attuazione della presente legge sono abrogate tutte le disposi-
 
 zioni contrarie delle legislazioni federale e cantonale, dei regolamenti
@@ -8729,9 +8725,9 @@ Art. 352
 B. Pubblicazione
 
 Il Consiglio federale è incaricato di pubblicare la presente legge, conformemente alle disposizioni della legge federale del 17 giugno
-1874573 concernente le votazioni popolari su leggi e risoluzioni federali.
+1874575 concernente le votazioni popolari su leggi e risoluzioni federali.
 
-Disposizioni finali della modifica del 16 dicembre 1994574
+Disposizioni finali della modifica del 16 dicembre 1994576
 Art. 1
 A. Disposizioni
 d’esecuzione
@@ -8757,38 +8753,35 @@ dell’entrata in vigore della presente legge.
 4 Il credito privilegiato della moglie è collocato in una classe speciale
 tra la seconda e la terza classe nei casi seguenti:
 
-a.
-
-quando i coniugi continuano a vivere sotto il regime dell’unione di beni o sotto il regime esterno della comunione di beni
-giusta gli articoli 211 e 224 CC575 nel tenore del 1907;
-
-b.
-
-quando i coniugi vivono sotto il regime della partecipazione
-agli acquisti giusta l’articolo 9c del titolo finale CC nel tenore
-del 1984576.
-
-5 La prescrizione dei crediti accertati mediante un attestato di carenza
-
-di beni rilasciato precedentemente all’entrata in vigore della presente
-legge comincia a decorrere dall’entrata in vigore di questa.
-
-573
 574
-575
-576
+
+Nuovo numerazione giusta il n. V della LF del 3 apr. 1924 (RU 40 391). Nuovo testo
+giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227;
+FF 1991 III 1).
+575 [CS 1 168; RU 1962 848 art. 11 cpv. 3. RU 1978 688 art. 89 lett. b]
+576 RU 1995 1227; FF 1991 III 1
 
 126
-
-[CS 1 168; RU 1962 848 art. 11 cpv. 3. RU 1978 688 art. 89 lett. b]
-RU 1995 1227; FF 1991 III 1
-CS 2 3
-RU 1984 778
 
 Esecuzione e fallimento. LF
 
 281.1
 
+a.
+
+quando i coniugi continuano a vivere sotto il regime dell’unione di beni o sotto il regime esterno della comunione di beni
+giusta gli articoli 211 e 224 CC577 nel tenore del 1907;
+
+b.
+
+quando i coniugi vivono sotto il regime della partecipazione
+agli acquisti giusta l’articolo 9c del titolo finale CC nel tenore
+del 1984578.
+
+5 La prescrizione dei crediti accertati mediante un attestato di carenza
+
+di beni rilasciato precedentemente all’entrata in vigore della presente
+legge comincia a decorrere dall’entrata in vigore di questa.
 Art. 3
 C. Referendum
 
@@ -8800,27 +8793,19 @@ vigore
 
 Il Consiglio federale ne determina l’entrata in vigore.
 
-Disposizione finale della modifica del 24 marzo 2000577
+Disposizione finale della modifica del 24 marzo 2000579
 I privilegi previsti dal diritto anteriore (art. 146 e 219) si applicano ai
 fallimenti dichiarati, ai pignoramenti eseguiti e alle moratorie concordatarie concesse prima dell’entrata in vigore della presente legge.
 
-Disposizione finale della modifica del 19 dicembre 2003578
+Disposizione finale della modifica del 19 dicembre 2003580
 I privilegi previsti nel diritto previgente si applicano ai fallimenti
 dichiarati, ai pignoramenti eseguiti e alle moratorie concesse prima
 dell’entrata in vigore della presente modifica.
 
-Disposizione finale della modifica del 17 giugno 2005579 580
+Disposizione finale della modifica del 17 giugno 2005581 582
 Le ordinanze di esecuzione del Tribunale federale che non derogano
 materialmente al nuovo diritto rimangono in vigore sino a quando il
 Consiglio federale non disponga altrimenti.
-
-Disposizione transitoria della modifica del 18 giugno 2010581
-I privilegi previsti dal diritto anteriore si applicano ai fallimenti dichiarati, ai pignoramenti eseguiti e alle moratorie concordatarie concesse
-prima dell’entrata in vigore della presente modifica.
-
-Disposizione transitoria della modifica del 21 giugno 2013582
-La procedura concordataria è retta dal diritto anteriore se la domanda
-di moratoria è stata presentata prima dell’entrata in vigore della modifica del 21 giugno 2013.
 
 577
 578
@@ -8829,18 +8814,38 @@ di moratoria è stata presentata prima dell’entrata in vigore della modifica d
 581
 582
 
+CS 2 3
+RU 1984 778
 RU 2000 2531; FF 1999 8077 8458
 RU 2004 4031; FF 2003 5537 5547
 Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 RU 2006 1205; FF 2001 3764
-RU 2010 4921; FF 2009 6941 6951
-RU 2013 4111; FF 2010 5667
 
 127
 
 281.1
 
 Procedura ordinaria nell’esecuzione e fallimento
+
+Disposizione transitoria della modifica del 18 giugno 2010583
+I privilegi previsti dal diritto anteriore si applicano ai fallimenti dichiarati, ai pignoramenti eseguiti e alle moratorie concordatarie concesse
+prima dell’entrata in vigore della presente modifica.
+
+Disposizione transitoria della modifica del 21 giugno 2013584
+La procedura concordataria è retta dal diritto anteriore se la domanda
+di moratoria è stata presentata prima dell’entrata in vigore della modifica del 21 giugno 2013.
+
+583
+584
+
+128
+
+RU 2010 4921; FF 2009 6941 6951
+RU 2013 4111; FF 2010 5667
+
+Esecuzione e fallimento. LF
+
+281.1
 
 Indice
 
@@ -8881,8 +8886,6 @@ O. Disposizioni cantonali d’esecuzione
 1. Autorità giudiziarie
 2. Stabilimenti di deposito
 
-128
-
 Art. 1
 Art. 2
 Art. 3
@@ -8912,7 +8915,11 @@ Art. 22
 Art. 23
 Art. 24
 
-Esecuzione e fallimento. LF
+129
+
+281.1
+
+Procedura ordinaria nell’esecuzione e fallimento
 
 3. …
 4. Effetti di diritto pubblico del pignoramento infruttuoso e
@@ -8923,7 +8930,6 @@ Q. …
 R. Procedimenti esecutivi speciali
 S. Trattati internazionali e diritto internazionale privato
 
-281.1
 Art. 25
 Art. 26
 Art. 27
@@ -8981,16 +8987,14 @@ A. Foro ordinario d’esecuzione
 B. Fori speciali d’esecuzione
 1. Foro del luogo di dimora
 2. Foro della successione
+130
 
 Art. 46
 Art. 47
 Art. 48
 Art. 49
-129
 
-281.1
-
-Procedura ordinaria nell’esecuzione e fallimento
+Esecuzione e fallimento. LF
 
 3. Foro del debitore domiciliato all’estero
 4. Foro del luogo in cui si trova la cosa
@@ -8999,6 +9003,7 @@ C. Foro in caso di cambiamento di domicilio
 D. Foro in caso di fallimento del debitore in fuga
 E. Principio dell’unità del fallimento
 
+281.1
 Art. 50
 Art. 51
 Art. 52
@@ -9062,14 +9067,14 @@ comunione di beni
 A. Notificazione degli atti esecutivi. Opposizione
 B. Disposizioni speciali
 
-130
-
 Art. 68a
 Art. 68b
 
-Esecuzione e fallimento. LF
+131
 
 281.1
+
+Procedura ordinaria nell’esecuzione e fallimento
 
 VII. Dell’esecuzione in caso di rappresentanza legale o
 curatela
@@ -9134,11 +9139,11 @@ Art. 87
 IX. Continuazione dell’esecuzione
 Art. 88
 
-131
+132
+
+Esecuzione e fallimento. LF
 
 281.1
-
-Procedura ordinaria nell’esecuzione e fallimento
 
 Titolo terzo: Della esecuzione in via di pignoramento
 I. Del pignoramento
@@ -9178,8 +9183,6 @@ G. Atto di pignoramento
 2. Aggiunte
 3. Notificazione ai creditori e al debitore
 
-132
-
 Art. 89
 Art. 90
 Art. 91
@@ -9208,12 +9211,14 @@ Art. 112
 Art. 113
 Art. 114
 
-Esecuzione e fallimento. LF
+133
+
+281.1
+
+Procedura ordinaria nell’esecuzione e fallimento
 
 4. Atto di pignoramento valido come attestato di carenza di
 beni
-
-281.1
 
 Art. 115
 
@@ -9275,6 +9280,7 @@ d. Termine per il pagamento
 3. Incanto
 a. Bando. Insinuazione dei diritti
 b. Avviso agli interessati
+134
 
 Art. 133
 Art. 134
@@ -9283,11 +9289,8 @@ Art. 136
 Art. 137
 Art. 138
 Art. 139
-133
 
-281.1
-
-Procedura ordinaria nell’esecuzione e fallimento
+Esecuzione e fallimento. LF
 
 c. Appuramento dell’elenco oneri. Stima
 d. Differimento dell’incanto
@@ -9298,6 +9301,7 @@ Rinuncia alla realizzazione
 6. Disposizioni complementari
 7. Vendita a trattative private
 
+281.1
 Art. 140
 Art. 141
 Art. 142
@@ -9343,8 +9347,6 @@ E. Procedura di realizzazione
 3. Ripartizione
 4. Attestato di insufficienza del pegno
 
-134
-
 Art. 151
 Art. 152
 Art. 153
@@ -9355,9 +9357,11 @@ Art. 156
 Art. 157
 Art. 158
 
-Esecuzione e fallimento. LF
+135
 
 281.1
+
+Procedura ordinaria nell’esecuzione e fallimento
 
 Titolo quinto: Della procedura di fallimento
 I. Della procedura ordinaria di fallimento
@@ -9418,6 +9422,7 @@ C. Opposizione
 2. Notificazione al creditore
 3. Trasmissione al giudice
 4. Ammissibilità
+136
 
 Art. 177
 Art. 178
@@ -9425,11 +9430,8 @@ Art. 179
 Art. 180
 Art. 181
 Art. 182
-135
 
-281.1
-
-Procedura ordinaria nell’esecuzione e fallimento
+Esecuzione e fallimento. LF
 
 5. Rigetto dell’opposizione. Provvedimenti conservativi
 6. Notificazione della decisione. Termine per agire in caso di
@@ -9440,6 +9442,7 @@ D. Azione di ripetizione
 E. Domanda di fallimento
 F. Decisione del giudice del fallimento
 
+281.1
 Art. 183
 Art. 184
 Art. 185
@@ -9499,12 +9502,14 @@ Art. 207
 II. Degli effetti del fallimento sui diritti dei creditori
 A. Esigibilità dei debiti
 B. Decorso degli interessi
-136
 
 Art. 208
 Art. 209
+137
 
-Esecuzione e fallimento. LF
+281.1
+
+Procedura ordinaria nell’esecuzione e fallimento
 
 C. Crediti sottoposti a condizione
 D. Conversione in crediti pecuniari
@@ -9522,7 +9527,6 @@ collettivo, della società in accomandita e dei loro soci
 H. Ordine dei creditori
 I. Rapporto tra le classi
 
-281.1
 Art. 210
 Art. 211
 Art. 211a
@@ -9574,14 +9578,14 @@ II. Della grida e della convocazione dei creditori
 A. Pubblicazione
 B. Avviso speciale ai creditori
 
+138
+
 Art. 232
 Art. 233
 
-137
+Esecuzione e fallimento. LF
 
 281.1
-
-Procedura ordinaria nell’esecuzione e fallimento
 
 C. Casi speciali
 
@@ -9645,7 +9649,6 @@ D. Modo di realizzazione
 E. Pubblici incanti
 1. Pubblicazione
 2. Aggiudicazione
-138
 
 Art. 252
 Art. 253
@@ -9655,13 +9658,15 @@ Art. 255a
 Art. 256
 Art. 257
 Art. 258
+139
 
-Esecuzione e fallimento. LF
+281.1
+
+Procedura ordinaria nell’esecuzione e fallimento
 
 3. Condizioni dell’incanto
 F. Cessione dei diritti
 
-281.1
 Art. 259
 Art. 260
 
@@ -9726,15 +9731,15 @@ affitti
 Inventario degli oggetti vincolati al diritto di ritenzione
 Reintegrazione di oggetti
 
+140
+
 Art. 282
 Art. 283
 Art. 284
 
-139
+Esecuzione e fallimento. LF
 
 281.1
-
-Procedura ordinaria nell’esecuzione e fallimento
 
 Titolo nonobis: Disposizioni speciali relative ai rapporti
 di trust
@@ -9788,8 +9793,6 @@ D. Effetti della moratoria
 1. Sui diritti dei creditori
 2. Sui contratti di durata del debitore
 
-140
-
 Art. 293
 Art. 293a
 Art. 293b
@@ -9806,9 +9809,11 @@ Art. 296b
 Art. 297
 Art. 297a
 
-Esecuzione e fallimento. LF
+141
 
 281.1
+
+Procedura ordinaria nell’esecuzione e fallimento
 
 3. Sulla capacità di disporre del debitore
 Art. 298
@@ -9874,6 +9879,8 @@ ripartizione
 F. Realizzazione
 1. In generale
 
+142
+
 Art. 317
 Art. 318
 Art. 319
@@ -9881,11 +9888,7 @@ Art. 320
 Art. 321
 Art. 322
 
-141
-
-281.1
-
-Procedura ordinaria nell’esecuzione e fallimento
+Esecuzione e fallimento. LF
 
 2. Fondi gravati da pegno
 3. Pegni mobiliari
@@ -9898,6 +9901,7 @@ G. Ripartizione
 H. Relazione sulla gestione
 I. Revoca di atti giuridici
 
+281.1
 Art. 323
 Art. 324
 Art. 325
@@ -9942,8 +9946,6 @@ E. Revoca
 F. Rapporto con la moratoria ordinaria
 ...
 
-142
-
 Art. 337
 Art. 338
 Art. 339
@@ -9959,9 +9961,11 @@ Art. 348
 Art. 349
 Art. 350
 
-Esecuzione e fallimento. LF
+143
 
 281.1
+
+Procedura ordinaria nell’esecuzione e fallimento
 
 Titolo tredicesimo: Disposizioni finali
 A. Entrata in vigore
@@ -9976,11 +9980,6 @@ B. Disposizioni transitorie
 C. Referendum
 D. Entrata in vigore
 
-Art. 1
-Art. 2
-Art. 3
-Art. 4
-
 Disposizione finale della modifica del 24 marzo 2000
 Disposizione finale della modifica del 19 dicembre 2003
 Disposizione finale della modifica del 17 giugno 2005
@@ -9989,10 +9988,9 @@ Disposizione transitoria della modifica del 18 giugno
 Disposizione transitoria della modifica del 21 giugno
 2013
 
-143
-
-281.1
-
 144
 
-Procedura ordinaria nell’esecuzione e fallimento
+Art. 1
+Art. 2
+Art. 3
+Art. 4
