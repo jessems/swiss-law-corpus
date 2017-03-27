@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Ordonnance du 22 octobre 2008 sur l'entrée et l'octroi de visas (OEV)"
 short: "OEV"
 lang: "fr"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20170301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20170301-fr-pdf-a.pdf"
+version: "2017-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20170328/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20170328-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’entrée et l’octroi de visas
 142.204
 
 (OEV)
-du 22 octobre 2008 (Etat le 1er mars 2017)
+du 22 octobre 2008 (Etat le 28 mars 2017)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -207,13 +207,12 @@ de l’UE ou de l’AELE conformément à l’accord du 15 octobre 1946 concerna
 
 Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1er oct. 2012
 (RO 2012 4891).
-R (CE) no 539/2001 du Conseil du 15 mars 2001 fixant la liste des pays tiers dont les
-ressortissants sont soumis à l’obligation de visa pour franchir les frontières extérieures
-des Etats membres et la liste de ceux dont les ressortissants sont exemptés de cette
-obligation, JO L 81 du 21.3.2001, p. 1; modifié en dernier lieu par le R (UE) no 509/2014,
-JO L 149 du 20.5.2014, p. 67.
-Nouvelle teneur selon le ch. I de l’O du 6 juin 2014, en vigueur depuis le 9 juin 2014
-(RO 2014 1393).
+Règlement (CE) no 539/2001 du Conseil du 15 mars 2001 fixant la liste des pays tiers
+dont les ressortissants sont soumis à l’obligation de visa pour franchir les frontières extérieures des Etats membres et la liste de ceux dont les ressortissants sont exemptés de cette
+obligation, JO L 81 du 21.3.2001, p. 1; modifié en dernier lieu par le règlement (UE)
+2017/372, JO L 61 du 8.3.2017, p. 1.
+Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 28 mars 2017
+(RO 2017 1683).
 Nouvelle teneur selon le ch. I de l’O du 4 mai 2016, en vigueur depuis le 16 mai 2016
 (RO 2016 1283).
 Ces accords sont mentionnés à l’annexe 1.
@@ -2154,12 +2153,13 @@ RS 0.362.311
 Migration
 
 Annexe 2153
-(art. 4, let. a)
+(art. 4, al. 4, let. a)
 
-Etats dont les ressortissants sont soumis à l’obligation de visa dès
-le premier jour où ils exercent une activité lucrative
+Etats dont les les ressortissants sont soumis à l’obligation de visa
+dès le premier jour où ils exercent une activité lucrative
 Albanie
 Bosnie et Herzégovine
+Géorgie
 Macédoine
 Moldova
 Monténégro
@@ -2170,8 +2170,8 @@ Taïwan (Taipei chinois)
 
 30
 
-Introduite par le ch. II de l’O du 12 juin 2015, en vigueur depuis le 1er juil. 2015
-(RO 2015 1867).
+Introduite par le ch. II de l’O du 12 juin 2015 (RO 2015 1867). Nouvelle teneur selon le
+ch. II de l’O du 22 mars 2017, en vigueur depuis le 28 mars 2017 (RO 2017 1683).
 
 142.204
 
