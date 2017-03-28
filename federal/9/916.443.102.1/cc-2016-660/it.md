@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Ordinanza dell'USAV del 21 novembre 2016 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria da taluni Stati membri dell'Unione europea"
 lang: "it"
-version: "2017-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20170315/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20170315-it-pdf-a.pdf"
+version: "2017-03-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20170329/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20170329-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti per evitare l’introduzione
 dell’influenza aviaria da taluni Stati membri dell’Unione
 europea
-del 21 novembre 2016 (Stato 15 marzo 2017)
+del 21 novembre 2016 (Stato 29 marzo 2017)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -114,26 +114,23 @@ aviaria da taluni Stati membri dell’UE. O dell’USAV
 916.443.102.1
 
 Allegato6
-(art. 2–4)
 
 Stati membri e aree colpiti
 1
 
-Stati membri dell’UE in cui sono istituite zone di protezione e
-zone di sorveglianza
+Stati membri dell’UE in cui sono istituite zone di protezione
+e zone di sorveglianza
 
 Austria
 Bulgaria
 Croazia
 Francia
 Germania
-Grecia
 Italia
 Polonia
 Regno Unito
 Repubblica Ceca
 Romania
-Slovacchia
 Spagna
 Ungheria
 
@@ -143,7 +140,8 @@ Zone di protezione e zone di sorveglianza negli Stati membri
 dell’UE colpiti
 
 Le zone di protezione e le zone di sorveglianza negli Stati membri dell’UE di cui al
-numero 1 secondo gli articoli 2‒4 sono istituite nella decisione di esecuzione seguente:
+numero 1 secondo gli articoli 2‒4 sono istituite nella decisione di esecuzione
+seguente:
 Atto normativo di base UE
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori
@@ -155,12 +153,12 @@ Decisione di esecuzione (UE) 2017/247 della Commissione, del
 9 febbraio 2017, relativa a misure di protezione contro i focolai di
 influenza aviaria ad alta patogenicità in alcuni Stati membri, GU L 36
 dell’11.2.2017, pag. 62; modificata da ultimo dalla decisione di
-esecuzione (UE) 2017/417, GU L 63 del 9.3.2017, pag. 177.
+esecuzione (UE) 2017/554, GU L 79 del 24.3.2017, pag. 15.
 
 6
 
-Nuovo testo giusta il n. I dell’O dell’USAV del 13 mar. 2017, in vigore dal 15 mar. 2017
-(RU 2017 745).
+Nuovo testo giusta il n. I dell’O dell’USAV del 27 mar. 2017, in vigore dal 29 mar. 2017
+(RU 2017 2167).
 
 3
 
