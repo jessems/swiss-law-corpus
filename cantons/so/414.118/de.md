@@ -1,25 +1,25 @@
 ---
 jurisdiction: "SO"
 number: "414.118"
-title: "Reglement über die Passerelle Berufsmaturität – universitäre Hochschulen"
+title: "Reglement über die Passerelle Berufsmaturität oder Fachmaturität – universitäre Hochschulen"
 lang: "de"
-version: "2016-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.118/versions/4545/show_as_json"
+version: "2017-03-31"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.118/versions/4583/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16474"
 format: "lexwork"
 ---
 
 414.118
 
-Reglement über die Passerelle Berufsmaturität – universitäre Hochschulen
+Reglement über die Passerelle Berufsmaturität oder Fachmaturität – universitäre Hochschulen\*
 
 (Passerellenreglement)
 
-Vom 20.10.2014 (Stand 01.07.2016)
+Vom 20.10.2014 (Stand 31.03.2017)
 
 Das Departement für Bildung und Kultur
 
-gestützt auf § 9 Absatz 3 des Mittelschulgesetzes vom 29. Juni 2005[^1], in Ausführung der Verordnung vom 2. Februar 2011 über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen[^2]
+gestützt auf § 9 Absatz 3 des Mittelschulgesetzes vom 29. Juni 2005[^1], in Ausführung der Verordnung vom 2. Februar 2011 über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen[^2]\*
 
 beschliesst:
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### § 1 Gegenstand
 
-<sup>1</sup> Dieses Reglement beinhaltet Ausführungsbestimmungen zum Vorbereitungskurs und zur Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen.
+<sup>1</sup> Dieses Reglement beinhaltet Ausführungsbestimmungen zum Vorbereitungskurs und zur Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen.\*
 
 ###### § 2 Geltungsbereich
 
@@ -49,7 +49,7 @@ beschliesst:
 
 ###### § 5 Unterrichtsinhalte
 
-<sup>1</sup> Die Unterrichtsinhalte in den einzelnen Fächern orientieren sich an den Bildungszielen, welche in den Richtlinien der Schweizerischen Maturitätskommission SMK gemäss Artikel 6 der Verordnung vom 2. Februar 2011 über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen[^3] festgelegt sind.
+<sup>1</sup> Die Unterrichtsinhalte in den einzelnen Fächern orientieren sich an den Bildungszielen, welche in den Richtlinien der Schweizerischen Maturitätskommission SMK gemäss Artikel 6 der Verordnung vom 2. Februar 2011 über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen[^3] festgelegt sind. \*
 
 # 2. Vorbereitungskurs
 
@@ -61,7 +61,7 @@ beschliesst:
 
 <sup>1</sup> In den Vorbereitungskurs wird aufgenommen, wer
 
-- a) im Besitz eines eidgenössischen Berufsmaturitätszeugnisses ist;
+- a)\* im Besitz eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses ist;
 - b) die Anmeldegebühr, das Kursgeld fürs erste Semester und das allfällige Schulgeld bezahlt hat.
 
 ###### § 8 Pflichten der Kursteilnehmenden
@@ -98,7 +98,7 @@ beschliesst:
 
 ###### § 12 Prüfungsinhalt und -verfahren
 
-<sup>1</sup> Bezüglich Prüfungsfächer, Ziele und Inhalte der Prüfungen, Art und Dauer der Prüfungen, erlaubte Hilfsmittel, Beurteilungskriterien, Notengebung, Punktzahl und Notengewichtung, Bestehensvoraussetzungen sowie Wiederholung der Prüfung gelten die Bestimmungen der Verordnung vom 2. Februar 2011 über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen[^5] und die Richtlinien der Schweizerischen Maturitätskommission.
+<sup>1</sup> Bezüglich Prüfungsfächer, Ziele und Inhalte der Prüfungen, Art und Dauer der Prüfungen, erlaubte Hilfsmittel, Beurteilungskriterien, Notengebung, Punktzahl und Notengewichtung, Bestehensvoraussetzungen sowie Wiederholung der Prüfung gelten die Bestimmungen der Verordnung vom 2. Februar 2011 über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen[^5] und die Richtlinien der Schweizerischen Maturitätskommission.\*
 
 <sup>2</sup> Bezüglich Sanktionen und Prüfungsentscheid gelten die Bestimmungen des Reglements über die gymnasialen Maturitätsprüfungen vom 1. Juli 2013[^6] sinngemäss.
 
@@ -114,7 +114,7 @@ beschliesst:
 
 <sup>1</sup> Die Kursteilnehmenden haben bei der Anmeldung eine Gebühr von 200 Franken zu entrichten. Dieser Betrag wird ans Kursgeld des ersten Semesters angerechnet.
 
-<sup>2</sup> Die Anmeldegebühr wird zurückerstattet, wenn eine Abmeldung vor dem Zahlungstermin erfolgt oder wenn die Berufsmaturitätsprüfung nicht bestanden wird.
+<sup>2</sup> Die Anmeldegebühr wird zurückerstattet, wenn eine Abmeldung vor dem Zahlungstermin erfolgt oder wenn die Berufsmaturitäts- oder die Fachmaturitätsprüfung nicht bestanden wird.\*
 
 ###### § 15 Kursgeld
 
@@ -154,13 +154,27 @@ GS 2014, 46
 |---|---|---|---|---|
 | 20.10.2014 | 01.01.2015 | Erlass | Erstfassung | GS 2014, 46 |
 | 01.07.2016 | 01.07.2016 | § 10 Abs. 2 | geändert | GS 2016, 22 |
+| 15.03.2017 | 31.03.2017 | Erlasstitel | geändert | GS 2017, 9 |
+| 15.03.2017 | 31.03.2017 | Ingress | geändert | GS 2017, 9 |
+| 15.03.2017 | 31.03.2017 | § 1 Abs. 1 | geändert | GS 2017, 9 |
+| 15.03.2017 | 31.03.2017 | § 5 Abs. 1 | geändert | GS 2017, 9 |
+| 15.03.2017 | 31.03.2017 | § 7 Abs. 1, a) | geändert | GS 2017, 9 |
+| 15.03.2017 | 31.03.2017 | § 12 Abs. 1 | geändert | GS 2017, 9 |
+| 15.03.2017 | 31.03.2017 | § 14 Abs. 2 | geändert | GS 2017, 9 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.10.2014 | 01.01.2015 | Erstfassung | GS 2014, 46 |
+| Erlasstitel | 15.03.2017 | 31.03.2017 | geändert | GS 2017, 9 |
+| Ingress | 15.03.2017 | 31.03.2017 | geändert | GS 2017, 9 |
+| § 1 Abs. 1 | 15.03.2017 | 31.03.2017 | geändert | GS 2017, 9 |
+| § 5 Abs. 1 | 15.03.2017 | 31.03.2017 | geändert | GS 2017, 9 |
+| § 7 Abs. 1, a) | 15.03.2017 | 31.03.2017 | geändert | GS 2017, 9 |
 | § 10 Abs. 2 | 01.07.2016 | 01.07.2016 | geändert | GS 2016, 22 |
+| § 12 Abs. 1 | 15.03.2017 | 31.03.2017 | geändert | GS 2017, 9 |
+| § 14 Abs. 2 | 15.03.2017 | 31.03.2017 | geändert | GS 2017, 9 |
 
 [^1]: BGS 414.11.
 [^2]: SR 413.14.
