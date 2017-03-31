@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Luftreinhalte-Verordnung vom 16. Dezember 1985 (LRV)"
 short: "LRV"
 lang: "de"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20160801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20160801-de-pdf-a.pdf"
+version: "2017-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20170401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20170401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Luftreinhalte-Verordnung
 814.318.142.1
 
 (LRV)
-vom 16. Dezember 1985 (Stand am 1. August 2016)
+vom 16. Dezember 1985 (Stand am 1. April 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 12, 13, 16 und 39 des Bundesgesetzes vom 7. Oktober 19831
@@ -37,7 +37,7 @@ a.
 
 die vorsorgliche Emissionsbegrenzung bei Anlagen nach Artikel 7 des Gesetzes, welche die Luft verunreinigen;
 
-a.bis 2 die Abfallverbrennung im Freien;
+abis.2 die Abfallverbrennung im Freien;
 b.
 
 die Anforderungen an Brenn- und Treibstoffe;
@@ -1526,18 +1526,17 @@ Grenzwerte
 
 Werte nicht übersteigen:
 a.
+b.
+c.
 
 Stoffe der Klasse 1
 bei einem Massenstrom von 1 g/h oder mehr
 
-b.
+0,2 mg/m3
 
 Stoffe der Klasse 2
 bei einem Massenstrom von 5 g/h oder mehr
 
-c.
-
-0,2 mg/m3
 1 mg/m3
 
 Stoffe der Klasse 3
@@ -1650,6 +1649,14 @@ Pd
 
 3
 
+Platin
+
+und seine Verbindungen
+
+Pt
+
+3
+
 24
 
 814.318.142.1
@@ -1658,25 +1665,17 @@ Luftreinhalte-Verordnung
 
 Stoff
 
-Platin
-
-und seine Verbindungen
-
 angegeben als
 
 Klasse
 
-Pt
+SiO2
 
 3
 
 Quarzstaub
 
 soweit kristalliner Feinstaub
-
-SiO2
-
-3
 
 Quecksilber
 
@@ -1771,9 +1770,7 @@ bei einem Massenstrom von 300 g/h oder mehr
 30 mg/m3
 
 bei einem Stoff der Klasse 4
-bei einem Massenstrom von 2500 g/h oder mehr
-
-250 mg/m3
+bei einem Massenstrom von 2500 g/h oder mehr 250 mg/m3
 
 Tabelle der anorganischen gas- oder
 dampfförmigen Stoffe
@@ -1802,6 +1799,8 @@ Chlor
 Chlorcyan
 
 1
+
+Chlorverbindungen, dampf- oder gasförmige anorganische
 25
 
 814.318.142.1
@@ -1812,7 +1811,6 @@ Stoff
 
 Klasse
 
-Chlorverbindungen, dampf- oder gasförmige anorganische
 Chlorverbindungen, ausgenommen Chlorcyan und Phosgen, angegeben
 als Chlorwasserstoff
 
@@ -2730,10 +2728,6 @@ Giessereien
 
 Kupolöfen
 
-43
-
-Aluminiumhütten
-
 69
 
 34
@@ -2743,10 +2737,15 @@ Bereinigt gemäss Ziff. II der V vom 20. Nov. 1991 (AS 1992 124), vom 15. Dez. 1
 (AS 1999 2045), Ziff. II der V vom 30. April 2003 (AS 2003 1345), Anhang 3 Ziff. II 5
 der V vom 22. Juni 2005 über den Verkehr mit Abfällen (AS 2005 4199), Ziff. II der V
 vom 4. Juli 2007 (AS 2007 3875), der V vom 18. Juni 2010 (AS 2010 2965), vom
-14. Okt. 2015 (AS 2015 4171) und Anhang 6 Ziff. 7 der Abfallverordnung vom
-4. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5699).
+14. Okt. 2015 (AS 2015 4171), Anhang 6 Ziff. 7 der Abfallverordnung vom 4. Dez. 2015
+(AS 2015 5699) und Ziff. I der V vom 3. März 2017, in Kraft seit 1. April 2017
+(AS 2017 715).
 
 Luftreinhalte-Verordnung
+
+43
+
+Aluminiumhütten
 
 44
 
@@ -2784,6 +2783,8 @@ Räucheranlagen
 
 Anlagen zur Tierkörper-Verwertung und Kot-Trocknung
 
+814.318.142.1
+
 54
 
 Anlagen zum Trocknen von Grünfutter
@@ -2795,8 +2796,6 @@ Anlagen zum Trocknen von Grünfutter
 56
 
 Kaffee- und Kakao-Röstereien
-
-814.318.142.1
 
 6
 
@@ -3742,9 +3741,9 @@ a.
 beim Heissräuchern
 bei einem Massenstrom von 50 g/h oder mehr
 
-b.
-
 50 mg/m3
+
+b.
 
 beim Kalträuchern
 bei einem Massenstrom von 50 g/h bis 300 g/h 120 mg/m3
@@ -3795,21 +3794,20 @@ geschlossenen Räumen unterzubringen.
 führen.
 3 Roh- und Zwischenprodukte sind in verschlossenen Behältern zu lagern.
 
-49
-
-814.318.142.1
-
 533
-
-Schutz des ökologischen Gleichgewichts
 
 Verhältnis zu Ziffer 81
 
 Für Anlagen, in denen Güter durch unmittelbare Berührung mit Feuerungsabgasen
 behandelt werden, gelten zusätzlich die Bestimmungen von Ziffer 81.
+49
+
+814.318.142.1
 
 54
 541
+
+Schutz des ökologischen Gleichgewichts
 
 Anlagen zum Trocknen von Grünfutter
 Geltungsbereich
@@ -3862,12 +3860,6 @@ Verhältnis zu Ziffer 81
 Für Anlagen, in denen Güter durch unmittelbare Berührung mit Feuerungsabgasen
 behandelt werden, gelten zusätzlich die Bestimmungen von Ziffer 81.
 
-50
-
-814.318.142.1
-
-Luftreinhalte-Verordnung
-
 6
 61
 611
@@ -3878,6 +3870,12 @@ organischen Stoffen
 Geltungsbereich
 
 1 Die Bestimmungen dieser Ziffer gelten für:
+
+50
+
+814.318.142.1
+
+Luftreinhalte-Verordnung
 
 a.
 
@@ -3950,21 +3948,21 @@ für alle übrigen Anlagen
 
 50 mg/m3
 
-51
-
-814.318.142.1
-
 615
-
-Schutz des ökologischen Gleichgewichts
 
 Verhältnis zu Ziffer 81
 
 Für Anlagen, in denen Güter durch unmittelbare Berührung mit Feuerungsabgasen
 behandelt werden, gelten zusätzlich die Bestimmungen von Ziffer 81.
 
+51
+
+814.318.142.1
+
 7
 71
+
+Schutz des ökologischen Gleichgewichts
 
 Abfälle
 Anlagen zum Verbrennen von Siedlungs- und
@@ -4014,7 +4012,7 @@ Abfallgase nach Anhang 5 Ziffer 41 Absatz 2;
 
 i.
 
-Abfälle nach Anhang 5 Ziffer 3 Absatz 2 Buchstabe b.
+Abfälle nach Anhang 5 Ziffer 31 Absatz 2 Buchstabe b.
 
 3 Sonderabfälle sind Abfälle, die im Abfallverzeichnis, das nach Artikel 2 der Ver-
 
@@ -4039,12 +4037,6 @@ Bezugsgrösse und Beurteilung der Emissionen
 
 52
 
-SR 814.610
-
-Luftreinhalte-Verordnung
-
-814.318.142.1
-
 a.
 
 bei Anlagen zum Verbrennen von flüssigen Abfällen
@@ -4062,6 +4054,11 @@ c.
 
 bei Anlagen zum Verbrennen von festen Abfällen allein
 oder zusammen mit flüssigen Abfällen oder Abfallgasen 11 Prozent (%vol)
+SR 814.610
+
+Luftreinhalte-Verordnung
+
+814.318.142.1
 
 2 Für die Beurteilung der Emissionen sind die ermittelten Werte über eine Betriebs-
 
@@ -4145,8 +4142,20 @@ g.
 h.
 i.
 
-2 Für Anlagen mit einem Gehalt an Stickoxiden (Stickstoffmonoxid und Stickstoffdioxid), angegeben als Stickstoffdioxid, von 1000 mg/m3 oder mehr im Rohgas,
+2 Für Anlagen mit einem Gehalt an Stickoxiden (Stickstoffmonoxid und Stickstoff-
+
+dioxid), angegeben als Stickstoffdioxid, von 1000 mg/m3 oder mehr im Rohgas,
 kann die Behörde abweichend von Absatz 1 Buchstabe h einen milderen Emissionsgrenzwert für Ammoniak und Ammoniumverbindungen festlegen.
+
+715
+
+…
+
+716
+
+Überwachung
+
+1 Es sind kontinuierlich zu messen und aufzuzeichnen:
 
 77
 
@@ -4157,17 +4166,7 @@ eingesehen oder gegen Entgelt bei der Schweizerischen Normen-Vereinigung, Bürgl
 
 814.318.142.1
 
-715
-
-…
-
-716
-
-Überwachung
-
 Schutz des ökologischen Gleichgewichts
-
-1 Es sind kontinuierlich zu messen und aufzuzeichnen:
 
 a.
 
@@ -4228,14 +4227,12 @@ Geltungsbereich
 
 den Arten von Stoffen allein oder zusammen mit Holzbrennstoffen nach Anhang 5
 verbrannt oder thermisch zersetzt werden:
-a.
+
 54
 
-Altholz nach Anhang 5 Ziffer 3 Absatz 2 Buchstabe a;
+a.
 
-Luftreinhalte-Verordnung
-
-814.318.142.1
+Altholz nach Anhang 5 Ziffer 31 Absatz 2 Buchstabe a;
 
 b.
 
@@ -4245,6 +4242,10 @@ c.
 
 andere Abfälle, bei deren Verbrennung ähnliche Emissionen auftreten wie
 bei Abfällen nach Buchstaben a und b.
+
+Luftreinhalte-Verordnung
+
+814.318.142.1
 
 2 Werden solche Abfälle zusammen mit Abfällen nach Ziffer 711 verbrannt, so gel-
 
@@ -4302,21 +4303,21 @@ Verbrennungsregelung
 
 Die Anlage muss mit einer automatischen Regelung für die Feuerungsführung betrieben werden.
 
-55
-
-814.318.142.1
-
 728
-
-Schutz des ökologischen Gleichgewichts
 
 Verbot der Abfallverbrennung in Kleinanlagen
 
 Abfälle nach Ziffer 721 dürfen nicht in Anlagen mit einer Feuerungswärmeleistung
 von weniger als 350 kW verbrannt werden.
 
+55
+
+814.318.142.1
+
 73
 731
+
+Schutz des ökologischen Gleichgewichts
 
 Anlagen zum Verbrennen von Sulfit-Ablauge
 aus der Zellstoffherstellung
@@ -4362,66 +4363,50 @@ Feuerungswärmeleistung
 bis 1 MW
 
 – Bezugsgrösse:
-Die Grenzwerte beziehen sich auf
-einen Sauerstoffgehalt im Abgas von
+Die Grenzwerte beziehen sich auf einen
+Sauerstoffgehalt im Abgas von
 – Feststoffe insgesamt:
+– Kohlenmonoxid (CO)
+– Stickoxide (NOx), angegeben als Stickstoffdioxid (NO2)1
+1 Bei einem Massenstrom von 2500 g/h oder mehr
 
 56
 
-%vol
-mg/m3
-
 über 1 MW
 bis 10 MW
+
+über
+10 MW
+
+%vol
+mg/m3
+mg/m3
 
 13
 20
-
-über
-10 MW
+500
 
 11
 20
+250
 
 11
 10
+150
 
-814.318.142.1
+mg/m3
+
+250
+
+250
+
+150
 
 Luftreinhalte-Verordnung
 
-Feuerungswärmeleistung
-bis 1 MW
-
-– Kohlenmonoxid (CO)
-– Stickoxide (NOx), angegeben
-als Stickstoffdioxid (NO2)1
-
-über 1 MW
-bis 10 MW
-
-über
-10 MW
-
-mg/m3
-
-500
-
-250
-
-150
-
-mg/m3
-
-250
-
-250
-
-150
-
-1 Bei einem Massenstrom von 2500 g/h oder mehr
-
 743
+
+814.318.142.1
 
 Verbot der Verbrennung in Kleinanlagen
 
@@ -4466,13 +4451,6 @@ Anhang 5 Ziffer 4 oder mit flüssigen Brenn- und Treibstoffen, welche die Anford
 Feststoffe
 
 1 Die staubförmigen Emissionen dürfen 10 mg/m3 nicht überschreiten.
-
-57
-
-814.318.142.1
-
-Schutz des ökologischen Gleichgewichts
-
 2 Für Verbrennungsmotoren von Notstromgruppen gilt Ziffer 827 Absatz 2.
 
 824
@@ -4482,28 +4460,14 @@ Stickoxide und Kohlenmonoxid
 1 Die Emissionen von stationären Verbrennungsmotoren dürfen folgende Grenzwerte
 
 nicht überschreiten:
+
+57
+
+814.318.142.1
+
+Schutz des ökologischen Gleichgewichts
+
 Feuerungswärmeleistung
-
-– Kohlenmonoxid (CO)
-mg/m3
-– beim Betrieb mit Gasbrenn- oder Gastreibstoffen nach Anhang 5 Ziffer 41
-Absatz 1
-– beim Betrieb mit Gasbrenn- oder Gastreibstoffen nach Anhang 5 Ziffer 41
-Absatz 1 Buchstaben d und e, wenn die
-Anlage jährlich mindestens zu 80 Prozent mit diesen Stoffen betrieben wird
-– beim Betrieb mit flüssigen Brenn- oder
-Treibstoffen
-– Stickoxide (NOx), angegeben
-mg/m3
-als Stickstoffdioxid (NO2)
-– beim Betrieb mit Gasbrenn- oder Gastreibstoffen nach Anhang 5 Ziffer 41
-Absatz 1
-– beim Betrieb mit Gasbrenn- oder Gastreibstoffen nach Anhang 5 Ziffer 41
-Absatz 1 Buchstaben d und e, wenn die
-Anlage jährlich mindestens zu 80 Prozent mit diesen Stoffen betrieben wird
-– beim Betrieb mit flüssigen Brenn- oder
-Treibstoffen
-
 bis 100 kW
 
 über 100 kW
@@ -4546,6 +4510,27 @@ bis 100 kW
 
 250
 
+mg/m3
+
+– Kohlenmonoxid (CO)
+– beim Betrieb mit Gasbrenn- oder Gastreibstoffen nach Anhang 5 Ziffer 41
+Absatz 1
+– beim Betrieb mit Gasbrenn- oder Gastreibstoffen nach Anhang 5 Ziffer 41
+Absatz 1 Buchstaben d und e, wenn die
+Anlage jährlich mindestens zu 80 Prozent mit diesen Stoffen betrieben wird
+– beim Betrieb mit flüssigen Brenn- oder
+Treibstoffen
+– Stickoxide (NOx), angegeben
+mg/m3
+als Stickstoffdioxid (NO2)
+– beim Betrieb mit Gasbrenn- oder Gastreibstoffen nach Anhang 5 Ziffer 41
+Absatz 1
+– beim Betrieb mit Gasbrenn- oder Gastreibstoffen nach Anhang 5 Ziffer 41
+Absatz 1 Buchstaben d und e, wenn die
+Anlage jährlich mindestens zu 80 Prozent mit diesen Stoffen betrieben wird
+– beim Betrieb mit flüssigen Brenn- oder
+Treibstoffen
+
 2 Wird ein stationärer Verbrennungsmotor mit einer Entstickungsanlage betrieben, so
 
 dürfen die Emissionen von Ammoniak und Ammoniumverbindungen, angegeben als
@@ -4567,12 +4552,6 @@ Messung und Kontrolle
 Jahre zu wiederholen.
 2 Für Verbrennungsmotoren von Notstromgruppen gilt Ziffer 827 Absatz 3.
 
-58
-
-814.318.142.1
-
-Luftreinhalte-Verordnung
-
 827
 
 Notstromgruppen
@@ -4581,6 +4560,12 @@ Notstromgruppen
 
 den pro Jahr betrieben werden, legt die Behörde die vorsorglichen Emissionsbegrenzungen nach Artikel 4 fest; Anhang 1 Ziffer 6, Anhang 2 Ziffer 824 sowie Anhang 6
 gelten nicht.
+58
+
+814.318.142.1
+
+Luftreinhalte-Verordnung
+
 2 Die staubförmigen Emissionen dürfen 50 mg/m3 nicht überschreiten.
 3 Die periodische Messung und Kontrolle nach Artikel 13 Absatz 3 ist alle sechs
 
@@ -4626,6 +4611,8 @@ nach Anhang 5 Ziffer 41 Absatz 1 Buchstaben d
 und e, wenn die Anlage jährlich mindestens zu
 80 Prozent mit diesen Stoffen betrieben wird
 
+835
+
 bis 40 MW
 
 über 40 MW
@@ -4640,20 +4627,18 @@ bis 40 MW
 
 mg/m3
 
-59
-
-814.318.142.1
-
-835
-
-Schutz des ökologischen Gleichgewichts
-
 Schwefeloxide
 
 Die Emissionen von Schwefeloxiden, angegeben als Schwefeldioxid, dürfen bei
 einem Massenstrom von 2,5 kg/h oder mehr 120 mg/m3 nicht überschreiten.
 
+59
+
+814.318.142.1
+
 836
+
+Schutz des ökologischen Gleichgewichts
 
 Stickoxide und Ammoniak
 
@@ -4708,9 +4693,6 @@ Die Bestimmungen dieser Ziffer gelten für Anlagen, in denen Spanplatten im Troc
 Staub
 
 Die staubförmigen Emissionen dürfen folgende Werte nicht überschreiten:
-
-60
-
 a.
 
 im Abgas von Spänetrocknern
@@ -4723,11 +4705,7 @@ in Abgasen von Schleifmaschinen
 
 10 mg/m3
 
-Luftreinhalte-Verordnung
-
 843
-
-814.318.142.1
 
 Organische Stoffe
 
@@ -4735,6 +4713,13 @@ Organische Stoffe
 2 Die Emissionen von gas- und dampfförmigen organischen Stoffen werden, gemes-
 
 sen bei einer Temperatur von 150 °C, als Gesamtkohlenstoff angegeben.
+
+60
+
+Luftreinhalte-Verordnung
+
+814.318.142.1
+
 3 Diese Emissionen sind so weit zu begrenzen, als dies technisch und betrieblich
 
 möglich und wirtschaftlich tragbar ist, mindestens aber auf 350 g pro Tonne Holzeinsatz (absolut trocken).
@@ -4788,19 +4773,20 @@ Kohlenmonoxid
 
 Die Emissionen von Kohlenmonoxid dürfen 50 mg/m3 nicht überschreiten.
 
-61
-
-814.318.142.1
-
 87
-
-Schutz des ökologischen Gleichgewichts
 
 Anlagen zur Oberflächenbehandlung
 
 1 Die Bestimmungen dieser Ziffer gelten für Anlagen, in denen die Oberfläche von
 
 Gegenständen und Erzeugnissen aus Metall, Glas, Keramik, Kunststoff, Gummi oder
+
+61
+
+814.318.142.1
+
+Schutz des ökologischen Gleichgewichts
+
 anderen Stoffen mit halogenierten organischen Stoffen behandelt werden, die bei
 einem Druck von 1013 mbar einen Siedepunkt von weniger als 150 ºC aufweisen.
 2 Anlagen zur Oberflächenbehandlung sind wie folgt auszurüsten und zu betreiben:
@@ -4926,13 +4912,13 @@ Kohlefeuerungen mit einer Feuerungswärmeleistung bis 70 kW;
 f.
 
 Holzfeuerungen mit einer Feuerungswärmeleistung bis 70 kW, sofern sie
-ausschliesslich mit reinem, naturbelassenem Holz nach Anhang 5 Ziffer 3
-Absatz 1 Buchstabe a oder b betrieben werden.
+ausschliesslich mit Holzbrennstoffen nach Anhang 5 Ziffer 31 Absatz 1
+Buchstabe a, b oder d Ziffer 1 betrieben werden.
 Fassung gemäss Ziff. II der V vom 20. Nov. 1991 (AS 1992 124). Bereinigt gemäss
 Ziff. II der V vom 15. Dez. 1997 (AS 1998 223), vom 23. Juni 2004 (AS 2004 3561),
 vom 4. Juli 2007 (AS 2007 3875), vom 22. Okt. 2008 (AS 2008 5163), der V vom
-18. Juni 2010 (AS 2010 2965) und vom 14. Okt. 2015, in Kraft seit 16. Nov. 2015
-(AS 2015 4171).
+18. Juni 2010 (AS 2010 2965), vom 14. Okt. 2015 (AS 2015 4171) und Ziff. I der V vom
+3. März 2017, in Kraft seit 1. April 2017 (AS 2017 715).
 
 63
 
@@ -5165,11 +5151,11 @@ mg/m3
 
 Heizöl «Mittel» und «Schwer»
 – Bezugsgrösse:
-Die Grenzwerte beziehen sich auf
-einen Sauerstoffgehalt im Abgas von
+Die Grenzwerte beziehen sich auf einen
+Sauerstoffgehalt im Abgas von
 – Feststoffe insgesamt:
-für Heizöle mit einem Schwefelgehalt
-von höchstens 1 % (Masse):
+für Heizöle mit einem Schwefelgehalt von
+höchstens 1 % (Masse):
 für übrige Heizöle
 – Kohlenmonoxid (CO)
 – Schwefeloxide (SOx), angegeben
@@ -5352,10 +5338,10 @@ mg/m3
 als Ammoniak1
 
 Hinweise:
-– Die Angabe eines Strichs in der Tabelle bedeutet, dass weder nach Anhang 3 noch nach
-Anhang 1 eine Begrenzung vorgeschrieben ist.
-1 Diese Emissionsbegrenzung ist nur für Feuerungsanlagen mit Entstickungseinrichtung von
-Bedeutung.
+– Die Angabe eines Strichs in der Tabelle bedeutet, dass weder
+nach Anhang 3 noch nach Anhang 1 eine Begrenzung vorgeschrieben ist.
+1 Diese Emissionsbegrenzung ist nur für Feuerungsanlagen mit
+Entstickungseinrichtung von Bedeutung.
 2 Die Behörde legt die vorsorglichen Emissionsbegrenzungen für anorganische, vor-
 
 wiegend staubförmige Stoffe sowie für Chlor- und Fluorverbindungen nach Artikel 4
@@ -5388,115 +5374,115 @@ Kohle, Kohlebriketts und Koks mit einem Schwefelgehalt von höchstens 1 Prozent
 Holzfeuerungen
 Anlage- und Brennstoffart
 
-1 In Holzfeuerungen dürfen nur Holzbrennstoffe nach Anhang 5 Ziffer 3 Absatz 1
+1 In Holzfeuerungen dürfen nur Holzbrennstoffe nach Anhang 5 Ziffer 31 Absatz 1
 
 verbrannt werden, die aufgrund ihrer Art, Qualität und Feuchtigkeit für das Verbrennen in diesen Anlagen geeignet sind.
 2 In
 
 handbeschickten Feuerungen mit einer Feuerungswärmeleistung bis 40 kW
-sowie in Cheminées darf nur naturbelassenes stückiges Holz nach Anhang 5 Ziffer 31 Absatz 1 Buchstabe a verbrannt werden.
+sowie in Cheminées darf nur stückiges Holz nach Anhang 5 Ziffer 31 Absatz 1
+Buchstabe a oder d Ziffer 1 verbrannt werden.
 
-3 In automatischen Feuerungen mit einer Feuerungswärmeleistung bis 40 kW darf
+3 In automatischen Feuerungen mit einer Feuerungswärmeleistung bis 40 kW dürfen
 
-nur naturbelassenes Holz nach Anhang 5 Ziffer 31 Absatz 1 Buchstaben a und b
-verbrannt werden.
+nur Holzbrennstoffe nach Anhang 5 Ziffer 31 Absatz 1 Buchstabe a, b oder d Ziffer 1 verbrannt werden.
 
 522
 
 Emissionsgrenzwerte
 
-1 Die Emissionen von Feuerungen, die mit Holzbrennstoffen nach Anhang 5 Ziffer 3
+1 Die Emissionen von Feuerungen, die mit Holzbrennstoffen nach Anhang 5 Zif-
 
-Absatz 1 betrieben werden, dürfen folgende Werte nicht überschreiten:
+fer 31 Absatz 1 betrieben werden, dürfen folgende Werte nicht überschreiten:
 Feuerungswärmeleistung
-bis
-70 kW
-
-über
-70 kW
-bis
-500 kW
-
-über
-500 kW
-bis
-1 MW
-
-über
-1 MW
-bis
-10 MW
-
-über
-10 MW
-
-%vol
-
-13
-
-13
-
-13
-
-11
-
-11
-
-mg/m3
-mg/m3
-mg/m3
-
-–
-–
-–
-
-150
-150
-501
-
-150
-20
-20
-
-20
-20
-20
-
-10
-10
-10
-
-mg/m3 40002
-mg/m3 40002
-
-1000
-500
-
-500
-500
-
-250
-250
-
-150
-150
 
 Holzbrennstoffe
 – Bezugsgrösse:
-Die Grenzwerte beziehen
-sich auf einen Sauerstoffgehalt
-im Abgas von
-– Feststoffe insgesamt:
-– ab 1. September 2007
-– ab 1. Januar 2008
-– ab 1. Januar 2012
+Die Grenzwerte beziehen sich
+auf einen Sauerstoffgehalt im Abgas
+von
+– Feststoffe insgesamt
 – Kohlenmonoxid (CO):
-– für Holzbrennstoffe nach Anh. 5
-Ziff. 3 Abs. 1 Bst. a und b
-– ab 1. September 2007
-– ab 1. Januar 2012
+– für Holzbrennstoffe nach
+Anh. 5 Ziff. 31 Abs. 1 Bst. a,
+b oder d Ziffer 1
+– für Holzbrennstoffe nach
+Anh. 5 Ziff. 31 Abs. 1 Bst. c oder d Ziffer 2
+– Stickoxide (NOx),angegeben als
+Stickstoffdioxid (NO2)
 
 68
+
+bis
+70 kW
+
+über
+70 kW
+bis
+500 kW
+
+über
+500 kW
+bis
+1 MW
+
+über
+1 MW
+bis
+10 MW
+
+über
+10 MW
+
+13
+–
+
+13
+50a
+
+13
+20
+
+11
+20
+
+11
+10
+
+mg/m3 4000b
+
+500
+
+500
+
+250
+
+150
+
+mg/m3 1000
+
+500
+
+500
+
+250
+
+150
+
+c
+
+c
+
+c
+
+150
+
+%vol
+mg/m3
+
+mg/m3
+
+c
 
 814.318.142.1
 
@@ -5506,6 +5492,9 @@ Feuerungswärmeleistung
 bis
 70 kW
 
+– gasförmige organische Stoffe, angegeben als Gesamtkohlenstoff (C)
+– Ammoniak und Ammoniumverbindungen, angegeben als Ammoniakd
+
 über
 70 kW
 bis
@@ -5524,54 +5513,41 @@ bis
 über
 10 MW
 
-– für Holzbrennstoffe nach Anh. 5
-Ziff. 3 Abs. 1 Bst. c
-– ab 1. September 2007
-mg/m3 1000
-1000
-500
-250
-150
-– ab 1. Januar 2012
-mg/m3 1000
-500
-500
-250
-150
-– Stickoxide (NOx),angegeben als
-3
-3
-3
-Stickstoffdioxid (NO2)
-mg/m3 3
-150
-– gasförmige organische Stoffe, ange3
-geben als Gesamtkohlenstoff (C)
-mg/m
+mg/m3
+
 –
+
 –
+
 –
+
 –
+
 50
-– Ammoniak und Ammoniumverbin4
-3
-dungen, angegeben als Ammoniak
-mg/m
+
+mg/m3
+
 –
+
 –
+
 –
+
 30
+
 30
+
 Hinweise:
-– Die Angabe eines Strichs in der Tabelle bedeutet, dass weder nach Anhang 3 noch nach
-Anhang 1 eine Begrenzung vorgeschrieben ist.
-1 Feststoff-Grenzwert für handbeschickte Stückholzkessel für Holzbrennstoffe nach
-Anhang 5 Ziffer 3 Absatz 1 Buchstabe a mit einer Feuerungswärmeleistung bis 120 kW:
-100 mg/m3.
-2 Gilt nicht für Zentralheizungsherde.
-3 Siehe Stickoxid-Grenzwert Anhang 1 Ziffer 6.
-4 Diese Emissionsbegrenzung ist nur für Feuerungsanlagen mit Entstickungseinrichtung von
-Bedeutung.
+– Die Angabe eines Strichs in der Tabelle bedeutet, dass
+weder nach Anhang 3 noch nach Anhang 1 eine Begrenzung
+vorgeschrieben ist.
+a Feststoff-Grenzwert für handbeschickte Stückholzkessel für
+Holzbrennstoffe nach Anhang 5 Ziffer 31 Absatz 1 Buchstabe a oder d Ziffer 1 mit einer Feuerungswärmeleistung
+bis 120 kW: 100 mg/m3.
+b Gilt nicht für Zentralheizungsherde.
+c Siehe Stickoxid-Grenzwert Anhang 1 Ziffer 6.
+d Diese Emissionsbegrenzung ist nur für Feuerungsanlagen
+mit Entstickungseinrichtung von Bedeutung.
 2 Vorbehalten bleiben die besonderen Anforderungen an neue handbeschickte Feue-
 
 rungen nach Ziffer 523.
@@ -5596,22 +5572,22 @@ Messung und Kontrolle
 1 Bei Feuerungen mit einer Feuerungswärmeleistung bis 70 kW gilt der Emissions-
 
 grenzwert für Kohlenmonoxid in der Regel als eingehalten, wenn feststeht, dass die
-Anlage fachgerecht betrieben und ausschliesslich naturbelassenes Holz nach Anhang 5 Ziffer 3 Absatz 1 Buchstaben a und b verbrannt wird. Steht fest oder ist zu
-erwarten, dass Rauchemissionen oder Geruchsimmissionen auftreten, kann die
+Anlage fachgerecht betrieben und ausschliesslich Holzbrennstoffe nach Anhang 5
+Ziffer 31 Absatz 1 Buchstabe a, b oder d Ziffer 1 verbrannt werden. Steht fest oder
+ist zu erwarten, dass Rauchemissionen oder Geruchsimmissionen auftreten, kann die
 Behörde Emissionsmessungen oder weitere Untersuchungen veranlassen.
+2 Für die Beurteilung massgebend sind die mittleren Emissionen über den Zeitraum
+
+einer halben Stunde. Das BAFU empfiehlt geeignete Mess- und Beurteilungsverfahren.
 
 69
 
 814.318.142.1
 
-Schutz des ökologischen Gleichgewichts
-
-2 Für die Beurteilung massgebend sind die mittleren Emissionen über den Zeitraum
-
-einer halben Stunde. Das BAFU empfiehlt geeignete Mess- und Beurteilungsverfahren.
-
 6
 61
+
+Schutz des ökologischen Gleichgewichts
 
 Gasfeuerungen
 Emissionsgrenzwerte
@@ -5633,6 +5609,7 @@ b. bei Feuerungen mit einer Feuerungswärmeleistung über 350 kW:
 – Heizmediumtemperatur bis 110° C
 – Heizmediumtemperatur über 110 °C
 – Ammoniak und Ammoniumverbindungen, angegeben als Ammoniak1
+1
 
 3 % vol
 100 mg/m3
@@ -5642,13 +5619,11 @@ b. bei Feuerungen mit einer Feuerungswärmeleistung über 350 kW:
 80 mg/m3
 80 mg/m3
 110 mg/m3
+
 30 mg/m3
-
-1
-
 Hinweis:
-Diese Emissionsbegrenzung ist nur für Feuerungsanlagen mit Entstickungseinrichtung von
-Bedeutung.
+Diese Emissionsbegrenzung ist nur für Feuerungsanlagen mit Entstickungseinrichtung
+von Bedeutung.
 
 62
 
@@ -5668,12 +5643,6 @@ ben b, d und e betrieben werden, gelten abweichend von Ziffer 61 die StickoxidGr
 begrenzungen für Stickoxide nach Anhang 1 Ziffer 6 und nach Anhang 3 Ziffer 61
 nicht; vorsorgliche Emissionsbegrenzungen nach Artikel 4 werden nicht angeordnet.
 
-70
-
-814.318.142.1
-
-Luftreinhalte-Verordnung
-
 63
 
 Energetische Anforderungen
@@ -5684,16 +5653,22 @@ Abgasverluste von Heiz- und Dampfkesseln dürfen folgende Werte nicht
 überschreiten:
 a.
 
+70
+
 bei Gebläsebrennern mit einstufigem Brennerbetrieb
 und bei atmosphärischen Brennern
-
 7 Prozent
 
-b. bei Gebläsebrennern mit zweistufigem Brennerbetrieb:
-1. beim Betrieb der ersten Brennerstufe
-2. beim Betrieb der zweiten Brennerstufe
+Luftreinhalte-Verordnung
 
+b.
+
+814.318.142.1
+
+bei Gebläsebrennern mit zweistufigem Brennerbetrieb:
+1. beim Betrieb der ersten Brennerstufe
 6 Prozent
+2. beim Betrieb der zweiten Brennerstufe
 8 Prozent
 
 2 Bei Heiz- und Dampfkesseln mit einer Absicherungstemperatur wärmeträgerseitig
@@ -5736,30 +5711,36 @@ GM = G1 
 E1
 E ( 21  B1 )
 E ( 21  B1 )
-+ .... + Gn  n
 + G2  2
++ .... + Gn  n
 Etot
 Etot ( 21  B2 )
 Etot ( 21  Bn )
 
-71
-
-814.318.142.1
-
-Schutz des ökologischen Gleichgewichts
-
 Dabei bedeuten:
-= Mischgrenzwert, bezogen auf einen Sauerstoffgehalt B1
-
 Gm
+
+= Mischgrenzwert, bezogen auf einen Sauerstoffgehalt B1
 
 G1, G2 ... Gn = Emissionsgrenzwert für die verschiedenen Brennstoffe79
 E1, E2 ... En
 wird
+79
 
 = Energie, die pro Stunde durch die einzelnen Brennstoffe zugeführt
 
+Hinweis: Als Emissionsgrenzwerte für Schwefeldioxide sind einzusetzen:
+a. für Heizöl «Extra leicht»:
+G = 330 mg/m3, bezogen auf einen Sauerstoffgehalt im Abgas von 3 Prozent (% vol);
+b. für Gas:
+G = 38 mg/m3, bezogen auf einen Sauerstoffgehalt im Abgas von 3 Prozent (% vol).
+
+71
+
+814.318.142.1
 Etot
+
+Schutz des ökologischen Gleichgewichts
 
 = E1 + E2 + .... En
 
@@ -5768,15 +5749,7 @@ B1, B2 ... Bn = Bezugsgrösse (Sauerstoffgehalt, auf den sich der Emissions-gren
 
 nach Absatz 2 vorzugehen.
 
-79
-
 72
-
-Hinweis: Als Emissionsgrenzwerte für Schwefeldioxide sind einzusetzen:
-a. für Heizöl «Extra leicht»:
-G = 330 mg/m3, bezogen auf einen Sauerstoffgehalt im Abgas von 3 Prozent (% vol);
-b. für Gas:
-G = 38 mg/m3, bezogen auf einen Sauerstoffgehalt im Abgas von 3 Prozent (% vol).
 
 814.318.142.1
 
@@ -5862,9 +5835,8 @@ Ziff. II der V vom 4. Juli 2007 (AS 2007 3875), vom 19. Sep. 2008 (AS 2008 4639)
 V vom 14. Okt. 2015 (AS 2015 4171) und Ziff. III 1 der V vom 22. Juni 2016, in Kraft
 seit 1. Aug. 2016 (AS 2016 2479). Siehe auch die SchlB und UeB Änd. 4.7.2007,
 19.9.2008 und 18.06.2010 hiervor.
-Diese Norm kann beim Bundesamt für Umwelt, Worblentalstr. 68, 3063 Ittigen,
-kostenlos eingesehen oder gegen Entgelt bei der Schweizerischen Normen-Vereinigung,
-Bürglistrasse 29, 8400 Winterthur, www.snv.ch bezogen werden.
+Diese Norm kann beim Bundesamt für Umwelt, Worblentalstr. 68, 3063 Ittigen kostenlos
+eingesehen oder gegen Entgelt bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur, www.snv.ch bezogen werden.
 
 73
 
@@ -5932,8 +5904,8 @@ Kamine für feste Brennstoffe
 Massgebende
 europäische Norm82
 
-Besondere Anforderungen (Emissionsgrenzwerte)a für Kohlenmonoxid (CO) und Feststoffe
-(Staub)
+Besondere Anforderungen (Emissionsgrenzwerte)a für Kohlenmonoxid (CO) und
+Feststoffe (Staub)
 ab 1. Januar 2008
 
 ab 1. Januar 2011
@@ -5999,9 +5971,8 @@ Bezugssauerstoffgehalt:
 
 74
 
-Diese Norm kann beim Bundesamt für Umwelt, Worblentalstr. 68, 3063 Ittigen,
-kostenlos eingesehen oder gegen Entgelt bei der Schweizerischen Normen-Vereinigung,
-Bürglistrasse 29, 8400 Winterthur, www.snv.ch bezogen werden.
+Diese Norm kann beim Bundesamt für Umwelt, Worblentalstr. 68, 3063 Ittigen, kostenlos
+eingesehen oder gegen Entgelt bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur, www.snv.ch bezogen werden.
 
 Luftreinhalte-Verordnung
 
@@ -6058,7 +6029,10 @@ einhalten.
 
 1/kWh für Feststoffpartikel mit einem Durchmesser ab 23 nm im Abgas nicht übersteigen, ermittelt nach dem anerkannten Stand der Technik, namentlich nach dem
 Programm der UNECE zur Partikelmessung84 und nach den Prüfzyklen der Richtlinie 97/68/EG.
+3 Die Anforderungen nach Absatz 2 gelten als eingehalten, wenn die Baumaschine
 
+mit einem Partikelfiltersystem betrieben wird, das die Anforderungen nach Ziffer 32
+erfüllt.
 83
 84
 
@@ -6072,14 +6046,9 @@ Reduktion von gasförmigen Schadstoffemissionen von Fremdzündungsmotoren zum An
 
 814.318.142.1
 
-Schutz des ökologischen Gleichgewichts
-
-3 Die Anforderungen nach Absatz 2 gelten als eingehalten, wenn die Baumaschine
-
-mit einem Partikelfiltersystem betrieben wird, das die Anforderungen nach Ziffer 32
-erfüllt.
-
 32
+
+Schutz des ökologischen Gleichgewichts
 
 Anforderungen an Partikelfiltersysteme
 
@@ -6136,24 +6105,16 @@ Kennzeichnung
 
 Partikelfiltersystem gut sichtbar, dauerhaft und deutlich lesbar ein Geräteschild
 anbringen, das folgende Angaben enthält:
-a.
+
 85
 
 86
 
 76
 
+a.
+
 Name des Herstellers oder des Importeurs;
-Diese Norm kann beim Bundesamt für Umwelt, Worblentalstr. 68, 3063 Ittigen, kostenlos
-eingesehen oder gegen Entgelt bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur, www.snv.ch bezogen werden.
-UNECE-Reglement Nr. 132 vom 17. Juni 2014 über einheitliche Vorschriften für die Genehmigung von Nachrüst-Abgasreinigungsanlagen (REC) für schwere Nutzfahrzeuge,
-land- und forstwirtschaftliche Traktoren und für mobile Maschinen und Geräte, ausgerüstet mit Kompressionszündungsmotoren; geändert durch Änderungsserie 01, in Kraft seit
-22. Januar 2015 (Add.131 Rev.1). Bezugsquelle: www. unece.org. Dieses Reglement kann
-beim Bundesamt für Umwelt, Worblentalstr. 68, 3063 Ittigen, kostenlos eingesehen werden.
-
-Luftreinhalte-Verordnung
-
-814.318.142.1
 
 b.
 
@@ -6162,8 +6123,18 @@ Seriennummer;
 c.
 
 Typenbezeichnung;
+Diese Norm kann beim Bundesamt für Umwelt, Worblentalstr. 68, 3063 Ittigen, kostenlos
+eingesehen oder gegen Entgelt bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur, www.snv.ch bezogen werden.
+UNECE-Reglement Nr. 132 vom 17. Juni 2014 über einheitliche Vorschriften für die Genehmigung von Nachrüst-Abgasreinigungsanlagen (REC) für schwere Nutzfahrzeuge,
+land- und forstwirtschaftliche Traktoren und für mobile Maschinen und Geräte, ausgerüstet mit Kompressionszündungsmotoren; geändert durch Änderungsserie 01, in Kraft seit
+22. Jan. 2015 (Add.131 Rev.1). Bezugsquelle: www. unece.org. Dieses Reglement kann
+beim Bundesamt für Umwelt, Worblentalstr. 68, 3063 Ittigen, kostenlos eingesehen werden.
+
+Luftreinhalte-Verordnung
 
 d.
+
+814.318.142.1
 
 Name der Konformitätsbewertungsstelle, soweit eine Bewertung vorgeschrieben ist.
 
@@ -6280,7 +6251,6 @@ Fall ist.
 
 Asche
 Chlor
-
 88
 
 78
@@ -6291,30 +6261,28 @@ Chlor
 Bereinigt gemäss Ziff. II der V vom 20. Nov. 1991 (AS 1992 124), I der V vom
 25. Aug. 1999 (AS 1999 2498), II der V vom 23. Juni 2004 (AS 2004 3561), vom
 4. Juli 2007 (AS 2007 3875), vom 19. Sept. 2008 (AS 2008 4639) der V vom
-18. Juni 2010 (AS 2010 2965) und vom 14. Okt. 2015, in Kraft seit 16. Nov. 2015
-(AS 2015 4171). Siehe auch UeB Änd. 19.9.2008 hiervor.
+18. Juni 2010 (AS 2010 2965), vom 14. Okt. 2015 (AS 2015 4171) und Ziff. I der V vom
+3. März 2017, in Kraft seit 1. April 2017 (AS 2017 715). Siehe auch UeB Änd. 19.9.2008
+hiervor.
 
 814.318.142.1
 
 Luftreinhalte-Verordnung
 
 Barium
+5 mg/kg
 Blei
+5 mg/kg
 Nickel
+5 mg/kg
 Vanadium
-Zink
-Phosphor
-Polychlorierte aromatische
-Kohlenwasserstoffe (z. B. PCB)
-
-5 mg/kg
-5 mg/kg
-5 mg/kg
 10 mg/kg
+Zink
 5 mg/kg
+Phosphor
 5 mg/kg
-1 mg/kg
-
+Polychlorierte aromatische Kohlenwasserstoffe 1 mg/kg
+(z. B. PCB)
 3 Für flüssige biogene Brennstoffe gelten für Asche und Phosphor abweichend von
 
 Absatz 2 folgende Werte:
@@ -6347,7 +6315,8 @@ Begriffe
 
 a.
 
-naturbelassenes stückiges Holz einschliesslich anhaftender Rinde, insbesondere Scheitholz, Holzbriketts, Reisig und Zapfen;
+naturbelassenes stückiges Holz einschliesslich anhaftender Rinde, insbesondere Scheitholz, Holzbriketts, Reisig und Zapfen sowie unbenutzte, durch
+ausschliesslich mechanische Bearbeitung entstandene Abschnitte aus Massivholz;
 
 b.
 
@@ -6356,35 +6325,42 @@ naturbelassenes nichtstückiges Holz, insbesondere Holzpellets, Hackschnitzel, S
 c.
 
 Restholz aus der holzverarbeitenden Industrie und dem holzverarbeitenden
-Gewerbe, soweit das Holz nicht druckimprägniert ist und keine Beschichtungen aus halogenorganischen Verbindungen enthält.
+Gewerbe, soweit das Holz bemalt, beschichtet, verleimt oder in ähnlicher
+Weise behandelt ist; davon ausgenommen ist Holz, das druckimprägniert ist
+oder Beschichtungen aus halogenorganischen Verbindungen enthält;
+
+d.
+
+unbehandeltes Altholz in Form von:
+1. Zaunpfählen, Bohnenstangen und weiteren Gegenständen aus Massivholz, die im Garten oder in der Landwirtschaft eingesetzt wurden,
+
+79
+
+814.318.142.1
+2.
+
+Schutz des ökologischen Gleichgewichts
+
+Einwegpaletten aus Massivholz.
 
 2 Nicht als Holzbrennstoffe gelten:
 
 a.
 
 Altholz aus Gebäudeabbrüchen, Umbauten oder Renovationen, Restholz von
-Baustellen, Altholz aus Verpackungen einschliesslich Paletten und alte
-Holzmöbel, sowie Gemische davon mit Holzbrennstoffen nach Absatz 1;
+Baustellen, alte Holzmöbel und Altholz aus Verpackungen, einschliesslich
+Paletten mit Ausnahme der Einwegpaletten nach Absatz 1 Buchstabe d Ziffer
+2, sowie Gemische davon mit Holzbrennstoffen nach Absatz 1;
 
 b.
 
 alle übrigen Stoffe aus Holz, wie:
-
-79
-
-814.318.142.1
-1.
-2.
-3.
+1. Altholz oder Holzabfälle, die mit Holzschutzmitteln nach einem Druckverfahren imprägniert wurden oder Beschichtungen aus halogenorganischen oder bleihaltigen Verbindungen aufweisen,
+2. mit Holzschutzmitteln wie Pentachlorphenol intensiv behandelte Holzabfälle oder Altholz,
+3. Gemische von solchen Abfällen mit Holzbrennstoffen nach Absatz 1
+oder Altholz nach Buchstabe a.
 
 32
-
-Schutz des ökologischen Gleichgewichts
-
-Altholz oder Holzabfälle, die mit Holzschutzmitteln nach einem Druckverfahren imprägniert wurden oder Beschichtungen aus halogenorganischen oder bleihaltigen Verbindungen aufweisen,
-mit Holzschutzmitteln wie Pentachlorphenol intensiv behandelte Holzabfälle oder Altholz,
-Gemische von solchen Abfällen mit Holzbrennstoffen nach Absatz 1
-oder Altholz nach Buchstabe a.
 
 Anforderungen an Holzpellets und -briketts
 
@@ -6427,6 +6403,15 @@ b.
 
 Flüssiggas, bestehend aus Propan und/oder Butan;
 
+Diese Norm kann beim Bundesamt für Umwelt, Worblentalstr. 68, 3063 Ittigen, kostenlos
+eingesehen oder gegen Entgelt bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur, www.snv.ch bezogen werden.
+Diese Norm kann beim Bundesamt für Umwelt, Worblentalstr. 68, 3063 Ittigen, kostenlos
+eingesehen oder gegen Entgelt bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur, www.snv.ch bezogen werden.
+
+814.318.142.1
+
+Luftreinhalte-Verordnung
+
 c.
 
 Wasserstoff;
@@ -6438,15 +6423,6 @@ dem Erdgas, Erdölgas oder Stadtgas ähnliche Gase wie Biogas aus der Landwirtsc
 e.
 
 Deponiegase, sofern deren Gehalt an anorganischen und organischen Chlorund Fluorverbindungen, angegeben als Chlor- und Fluorwasserstoff, zusammen 50 mg/m3 nicht überschreitet.
-
-Diese Norm kann beim Bundesamt für Umwelt, Worblentalstr. 68, 3063 Ittigen, kostenlos
-eingesehen oder gegen Entgelt bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur, www.snv.ch bezogen werden.
-Diese Norm kann beim Bundesamt für Umwelt, Worblentalstr. 68, 3063 Ittigen, kostenlos
-eingesehen oder gegen Entgelt bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur, www.snv.ch bezogen werden.
-
-814.318.142.1
-
-Luftreinhalte-Verordnung
 
 2 Alle übrigen Gase gelten als Abfallgase, bei deren Verbrennung die Anforderungen
 
@@ -6508,10 +6484,6 @@ C-Atome)
 – andere sauerstoffhaltie
 ge Verbindungen
 % (V/V)
-– Schwefelgehalt
-mg/kg
-– Bleigehalt
-mg/l
 
 Mindestwerta
 
@@ -6568,12 +6540,8 @@ EN 13016-1
 22,0
 
 –
-–
-–
 
 15,0
-10,0
-5,0
 
 EN ISO 3405
 
@@ -6586,25 +6554,13 @@ EN ISO 22854
 EN 1601, EN 13132,
 EN ISO 22854
 
-EN ISO 20846, EN ISO 20884
-EN 237
-
-Hinweise:
-a Die Prüfergebnisse sind nach der Norm EN ISO 4259 «Petroleum products – determination
-and application of precision data in relation to methods of test» zu beurteilen.
-b Für die Prüfung massgebende (gemeinsame) Normen:
-
 81
 
 814.318.142.1
 
-Merkmal
-
-c
-d
-e
-
 Schutz des ökologischen Gleichgewichts
+
+Merkmal
 
 Einheit
 
@@ -6614,16 +6570,34 @@ Höchstwerta
 
 Prüfverfahrenb
 
+– Schwefelgehalt
+– Bleigehalt
+
+mg/kg
+mg/l
+
+–
+–
+
+10,0
+5,0
+
+EN ISO 20846, EN ISO 20884
+EN 237
+
+Hinweise:
+a Die Prüfergebnisse sind nach der Norm EN ISO 4259 «Petroleum products – determination
+and application of precision data in relation to methods of test» zu beurteilen.
+b Für die Prüfung massgebende (gemeinsame) Normen:
 – EN: Norm des Europäischen Komitees für Normung CEN
 – ISO: Norm der Internationalen Normenorganisation ISO
 Diese Normen können beim Bundesamt für Umwelt, Worblentalstr. 68, 3063 Ittigen,
 kostenlos eingesehen oder gegen Entgelt bei der Schweizerischen Normen-Vereinigung,
 Bürglistrasse 29, 8400 Winterthur, www.snv.ch bezogen werden.
-Für Normalbenzin muss abweichend von dieser Tabelle die ROZ mindestens 91 und die
+c Für Normalbenzin muss abweichend von dieser Tabelle die ROZ mindestens 91 und die
 MOZ mindestens 81 betragen.
-Gilt für Benzine, welche vom 1. Mai bis 30. September verbraucht werden.
-Andere Monoalkohole und Ether mit einem Siedepunkt nicht höher als 210 °C.
-
+d Gilt für Benzine, welche vom 1. Mai bis 30. September verbraucht werden.
+e Andere Monoalkohole und Ether mit einem Siedepunkt nicht höher als 210 °C.
 1bis Wird dem Motorenbenzin Bioethanol beigemischt, so darf im Sommerhalbjahr
 bis am 30. September 2020 vom Dampfdruck-Höchstwert von 60,0 kPa nach Absatz 1 wie folgt abgewichen werden:
 
@@ -6663,8 +6637,9 @@ kPa
 7,8
 
 Hinweise:
-a Zwischenwerte werden durch lineare Interpolation zwischen dem unmittelbar über und dem
-unmittelbar unter dem Bioethanolgehalt liegenden Wert ermittelt.
+a Zwischenwerte werden durch lineare Interpolation zwischen dem
+unmittelbar über und dem unmittelbar unter dem Bioethanolgehalt
+liegenden Wert ermittelt.
 2 Flugbenzin darf gewerbsmässig nur eingeführt oder in Verkehr gebracht werden,
 
 wenn der Bleigehalt höchstens 0,56 g/l und der Benzolgehalt höchstens 1 Prozent
@@ -6685,13 +6660,10 @@ Dieselöl
 – Dichte bei 15 °C
 kg/m3
 – Siedeverlauf: 95 % (V/V)
-°C
 aufgefangen bei
-– Polyzyklische aromatische
-Kohlenwasserstoffe
-% (m/m)
-– Schwefelgehalt
-mg/kg
+°C
+
+82
 
 Mindestwerta
 
@@ -6717,6 +6689,26 @@ EN ISO 3675, EN ISO 12185
 
 EN ISO 3405, EN ISO 3924
 
+814.318.142.1
+
+Luftreinhalte-Verordnung
+
+Merkmal
+
+Einheit
+
+– Poly
+zyklische aromatische Kohlenwasserstoffe
+% (m/m)
+– Schwefelgehalt
+mg/kg
+
+Mindestwerta
+
+Höchstwerta
+
+Prüfverfahrenb
+
 –
 –
 
@@ -6730,16 +6722,7 @@ EN ISO 20846, EN ISO
 Hinweise:
 a Die Prüfergebnisse sind nach der Norm EN ISO 4259 «Petroleum products – determination
 and application of precision data in relation to methods of test» zu beurteilen.
-
-82
-
-Luftreinhalte-Verordnung
-
-814.318.142.1
-
-b
-
-Für die Prüfung massgebende (gemeinsame) Normen:
+b Für die Prüfung massgebende (gemeinsame) Normen:
 – EN: Norm des Europäischen Komitees für Normung CEN
 – ISO: Norm der Internationalen Normenorganisation ISO
 Diese Normen können beim Bundesamt für Umwelt, 3003 Bern, Worblentalstr. 68, 3063
@@ -7158,6 +7141,7 @@ Luftreinhalte-Verordnung
 814.318.142.1
 
 Inhaltsverzeichnis
+
 1. Kapitel: Allgemeine Bestimmungen
 Zweck und Geltungsbereich ...........................................................Art. 1
 Begriffe ...........................................................................................Art. 2
@@ -7196,13 +7180,12 @@ Verkehr ........................................................................
 4a. Abschnitt: Anforderungen an Baumaschinen und
 deren Partikelfiltersysteme
 Anforderungen ............................................................................Art. 19a
+Nachweis der Konformität .........................................................Art. 19b
 91
 
 814.318.142.1
 
 Schutz des ökologischen Gleichgewichts
-
-Nachweis der Konformität ......................................................... Art. 19b
 
 5. Abschnitt: Inverkehrbringen von Feuerungsanlagen
 Voraussetzungen für das Inverkehrbringen ................................. Art. 20
@@ -7243,13 +7226,14 @@ Anträge der Kantone ...........................................................
 4. Kapitel: Schlussbestimmungen
 1. Abschnitt: Vollzug
 Vollzug durch die Kantone .......................................................... Art. 35
+Vollzug durch den Bund .............................................................. Art. 36
+
 92
 
 Luftreinhalte-Verordnung
 
 814.318.142.1
 
-Vollzug durch den Bund ...............................................................Art. 36
 Marktüberwachung bei Baumaschinen, deren Partikelfiltersystemen, bei Feuerungsanlagen sowie bei Arbeitsgeräten ..........................................................................................Art. 37
 Brenn- und Treibstoffe .................................................................Art. 38
 Erhebungen über die Luftverunreinigung.....................................Art. 39
@@ -7285,6 +7269,8 @@ Schlussbestimmungen zur Änderung vom 4. Juli 2007
 
 Anhänge
 Allgemeine vorsorgliche Emissionsbegrenzungen.................. Anhang 1
+Ergänzende und abweichende Emissionsbegrenzungen
+für besondere Anlagen ............................................................. Anhang 2
 
 93
 
@@ -7292,8 +7278,6 @@ Allgemeine vorsorgliche Emissionsbegrenzungen.................. Anhang 1
 
 Schutz des ökologischen Gleichgewichts
 
-Ergänzende und abweichende Emissionsbegrenzungen
-für besondere Anlagen ............................................................. Anhang 2
 Ergänzende und abweichende Emissionsbegrenzungen
 für Feuerungsanlagen............................................................... Anhang 3
 Anforderungen an Feuerungsanlagen sowie an Baumaschinen und deren Partikelfiltersysteme sowie an
