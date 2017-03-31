@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "201"
 title: "Verordnung über das Zivilstandswesen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/56151/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/56152/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10572"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 201
 Verordnung
 über das Zivilstandswesen
-vom 25. September 2001 (Stand 1. Januar 2016)
+vom 25. September 2001 (Stand 1. April 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 98 Absatz 2a des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 20001,
@@ -92,10 +92,9 @@ Das Justiz- und Sicherheitsdepartement 3 ist die kantonale Aufsichtsbehörde im 
 § 4*
 
 Weitere Zuständigkeiten und Behörden
-
-Die Dienststelle Gemeinden, Handelsregister und Staatsarchiv 4 ist zuständig für das
-Erfassen ausländischer Entscheidungen und Urkunden über den Zivilstand auf Grund
-von Verfügungen der Aufsichtsbehörde (Art. 2 Abs. 2a ZStV 5).
+Der kantonale Zivilstandsbeamte oder die kantonale Zivilstandsbeamtin ist zuständig
+für das Erfassen ausländischer Entscheidungen und Urkunden über den Zivilstand auf
+Grund von Verfügungen der Aufsichtsbehörde (Art. 2 Abs. 2a ZStV 4). *
 1
 
 2
@@ -110,6 +109,8 @@ a.
 das Zivilstandsamt am luzernischen Wohnsitz einer der betroffenen Personen,
 b.
 das Zivilstandsamt am luzernischen Heimatort einer der betroffenen Personen,
+c.
+das Zivilstandsamt am Sitz der Behörde, die erstinstanzlich entschieden hat.
 1
 
 2
@@ -117,23 +118,17 @@ das Zivilstandsamt am luzernischen Heimatort einer der betroffenen Personen,
 
 4
 
-5
-
 SR 210
 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
 (G 2003 89), wurde in den §§ 3, 4 und 6–8 die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
-Gemäss Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286), wurde die
-Bezeichnung «Amt für Gemeinden» durch «Dienststelle Gemeinden, Handelsregister und
-Staatsarchiv» ersetzt.
-SR 211.112.2 (Zivilstandsverordnung vom 28. April 2004)
+SR 211.112.2
 
 Nr. 201
 
 3
 
-c.
-das Zivilstandsamt am Sitz der Behörde, die erstinstanzlich entschieden hat.
 2
+
 Verwaltungsverfügungen des Bundes werden vom Zivilstandsamt am Heimatort einer
 der betroffenen Personen beurkundet.
 3
@@ -173,18 +168,18 @@ Zivilstandsfälle werden nur auf Verlangen und mit dem Einverständnis aller Bet
 
 Aufhebung eines Erlasses
 
-Die Verordnung über das Zivilstandswesen vom 29. Oktober 19536 wird aufgehoben.
+Die Verordnung über das Zivilstandswesen vom 29. Oktober 19535 wird aufgehoben.
 
 § 11
 
 Inkrafttreten
 
-Die Verordnung tritt unter Vorbehalt der Genehmigung durch den Bund7 am 1. Januar
+Die Verordnung tritt unter Vorbehalt der Genehmigung durch den Bund6 am 1. Januar
 2002 in Kraft. Sie ist zu veröffentlichen.
 1
 
+5
 6
-7
 
 V XIV 910 (SRL Nr. 203)
 Vom Bund genehmigt am 4. Dezember 2001.
@@ -205,6 +200,7 @@ Erlass
 § 3 Abs. 3
 § 3 Abs. 4
 §4
+§ 4 Abs. 1
 § 4a
 §6
 §7
@@ -222,6 +218,7 @@ Beschlussdatum
 11.11.2003
 11.11.2003
 10.05.2005
+14.03.2017
 10.05.2005
 11.11.2003
 11.11.2003
@@ -239,6 +236,7 @@ Inkrafttreten
 01.01.2004
 01.01.2004
 01.07.2005
+01.04.2017
 01.07.2005
 01.07.2004
 01.01.2004
@@ -255,6 +253,7 @@ eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 geändert
 eingefügt
 aufgehoben
@@ -273,6 +272,7 @@ G 2003 383
 G 2003 383
 G 2003 383
 G 2005 186
+G 2017-049
 G 2005 186
 G 2003 383
 G 2003 383
@@ -300,6 +300,7 @@ Beschlussdatum
 10.05.2005
 04.12.2012
 22.09.2015
+14.03.2017
 
 Inkrafttreten
 01.01.2002
@@ -317,6 +318,7 @@ Inkrafttreten
 01.07.2005
 01.01.2013
 01.01.2016
+01.04.2017
 
 Element
 Erlass
@@ -334,6 +336,7 @@ Erlass
 § 4a
 Anhang 1
 § 1c
+§ 4 Abs. 1
 
 Änderung
 Erstfassung
@@ -351,6 +354,7 @@ geändert
 eingefügt
 Inhalt geändert
 eingefügt
+geändert
 
 Fundstelle G
 G 2001 437
@@ -368,6 +372,7 @@ G 2005 186
 G 2005 186
 G 2012 349
 G 2015 237
+G 2017-049
 
 Nr. 201-A1
 
