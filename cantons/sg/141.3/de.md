@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.3"
 title: "Geschäftsreglement der Regierung und der Staatskanzlei"
 lang: "de"
-version: "2016-10-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/141.3/versions/2154/show_as_json"
+version: "2017-04-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/141.3/versions/2226/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16155"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsreglement der Regierung und der Staatskanzlei\*
 
 (GeschR)
 
-vom 07.12.1951 (Stand 01.10.2016)
+vom 07.12.1951 (Stand 01.04.2017)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -101,7 +101,8 @@ verordnen:[^1]
 - i) …
 - k) Konsulate;
 - l) Statistik;
-- m) Konsumkredit.[^4]
+- m)\* Konsumkredit;[^4]
+- n)\* Lotterien.
 
 ###### Art. 22\* Departement des Innern
 
@@ -168,7 +169,7 @@ verordnen:[^1]
 - h) …
 - i) Kantonshilfskasse;
 - k) Aufsicht über die Kantonalbank;
-- l) Lotterien;
+- l)\* …
 - m) …
 
 ###### Art. 25\* Baudepartement
@@ -342,6 +343,8 @@ nGS GS 20, 74
 | Art. 19 | aufgehoben | 32–38 | 05.05.1997 | *keine Angabe* |
 | Art. 20 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 21 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 21, Abs. 1, m) | geändert | 2017-023 | 14.03.2017 | 01.04.2017 |
+| Art. 21, Abs. 1, n) | eingefügt | 2017-023 | 14.03.2017 | 01.04.2017 |
 | Art. 22 | geändert | 46–8 | 14.12.2010 | *keine Angabe* |
 | Art. 22 | geändert | 48–47 | 11.12.2012 | 01.01.2013 |
 | Art. 22 | geändert | 48–38 | 11.12.2012 | 01.01.2013 |
@@ -351,6 +354,7 @@ nGS GS 20, 74
 | Art. 23<sup>bis</sup> | aufgehoben | 33–1 | 16.12.1997 | *keine Angabe* |
 | Art. 24 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 24, Abs. 1, f) | geändert | 2016-055 | 17.05.2016 | 01.06.2016 |
+| Art. 24, Abs. 1, l) | aufgehoben | 2017-023 | 14.03.2017 | 01.04.2017 |
 | Art. 25 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 25, Abs. 1, e) | geändert | 2016-033 | 15.12.2015 | 01.02.2016 |
 | Art. 25, Abs. 1, o) | geändert | 2016-033 | 15.12.2015 | 01.02.2016 |
@@ -430,10 +434,13 @@ nGS GS 20, 74
 | 17.05.2016 | 01.06.2016 | Art. 24, Abs. 1, f) | geändert | 2016-055 |
 | 17.05.2016 | 01.06.2016 | Art. 26, Abs. 1, l) | eingefügt | 2016-055 |
 | 06.09.2016 | 01.10.2016 | Art. 26, Abs. 1, d) | geändert | 2016-084 |
+| 14.03.2017 | 01.04.2017 | Art. 21, Abs. 1, m) | geändert | 2017-023 |
+| 14.03.2017 | 01.04.2017 | Art. 21, Abs. 1, n) | eingefügt | 2017-023 |
+| 14.03.2017 | 01.04.2017 | Art. 24, Abs. 1, l) | aufgehoben | 2017-023 |
 
 [^1]: Abgekürzt GeschR. GS 20, 74; bGS 1, 118; nGS 7, 421; nGS 19–75; nGS 39–100. In Vollzug ab 1. Januar 1952.
 [^2]: SR 943.1.
-[^3]: SR 942.2.11.
+[^3]: SR 942.211.
 [^4]: SR 221.214.1; sGS 556.11.
 [^5]: Insbesondere Art. 7 Abs. 1 Bst. a sowie Art. 32 und 33 StVG, sGS 140.1.
 [^6]: GS 17, 367.
