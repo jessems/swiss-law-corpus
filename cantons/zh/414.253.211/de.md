@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.211"
 title: "Studienordnung für die Bachelorstudiengänge Ergotherapie, Physiotherapie, Hebammen, Pflege sowie Gesundheitsförderung und Prävention an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/132444/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/132447/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23593"
 format: "pdf"
 ---
@@ -33,9 +33,10 @@ nungsabklärung, zur Belegung von Zusatzmodulen vor Studienbeginn
 (Modul A), während des Studiums (Modul B) oder nach dem Studium
 (Modul C), zu den zu belegenden Modulen und den zu erreichenden
 Credits werden im Anhang geregelt.
-§ 3. 1 Die Bachelorstudiengänge Ergotherapie, Physiotherapie, Studienform
-Hebammen, Pflege sowie Gesundheitsförderung und Prävention werden als Vollzeitstudium geführt.5
-2 Diplomierte Pflegende können unter Anrechnung bereits erworbenen Wissens in den Studiengang Pflege eintreten.
+§ 3.7 1 Die Bachelorstudiengänge Ergotherapie, Physiotherapie, Studienform
+Hebammen, Pflege sowie Gesundheitsförderung und Prävention können als Voll- oder Teilzeitstudium geführt werden.
+2 Einzelheiten zu den Studienformen sowie zum Wechsel zwischen
+den Studienformen werden im Anhang geregelt.
 § 4. 1 An der ZHAW oder andernorts erworbene Credits werden Anrechnung
 von Credits
 während zehn Jahren ab dem Semester ihres Erwerbs angerechnet.
@@ -45,7 +46,7 @@ Gesundheits-, Sozial- und Bildungswesens durchgeführt.
 a. Allgemein
 2 Die Organisation der Module obliegt der ZHAW.
 
-1. 1. 16 - 91
+1. 7. 17 - 97
 
 1
 
@@ -74,11 +75,7 @@ Zusatzmodul A
 im Rahmen des Zusatzmoduls A Arbeitswelterfahrung vorweisen, in
 welcher sie berufspraktische und berufstheoretische Kenntnisse in
 einem der Studienrichtung verwandten Beruf erwerben.
-2 Davon ausgenommen sind Bewerberinnen und Bewerber, die
-über einen der folgenden Abschlüsse verfügen:
-a. Eidgenössisch anerkanntes Fähigkeitszeugnis (EFZ) als Fachfrau
-bzw. Fachmann Gesundheit (FAGE) mit Berufsmaturität Gesundheit und Soziales,
-b. Fachmaturität Gesundheit.
+2 Der Anhang regelt die Einzelheiten zum Zusatzmodul A.7
 
 Eignungsabklärung
 
@@ -102,15 +99,14 @@ Ergo, Physio, Hebammen, Pflege, Gesundheit und Prävention
 414.253.211
 
 C. Assessmentstufe
-§ 11. 1 Die ersten zwei Semester bilden die Assessmentstufe. Sie Umfang und
+§ 11.7 1 Die Assessmentstufe umfasst 60 Credits und ist bestanden, Umfang und
 Abschluss
-umfasst 60 Credits.
-2 Die Assessmentstufe ist bestanden, wenn
+wenn
 a. alle Modulgruppen der Assessmentstufe bestanden sind,
 b. alle Einzelmodule der Assessmentstufe bestanden sind.
-3 Für die Berechnung der Abschlussnote des Assessments werden
-die Modulnoten der Module von lit. a und b nach Credits gewichtet.
-4 In Wahlmodulen erworbene Credits werden nicht an die Studienleistung angerechnet und nicht im Assessmentzeugnis ausgewiesen.
+2 Für die Berechnung der Abschlussnote des Assessments werden
+die Modulnoten der Module von Abs. 1 lit. a und b nach Credits gewichtet.
+3 In Wahlmodulen erworbene Credits werden nicht an die Studienleistung angerechnet und nicht im Assessmentzeugnis ausgewiesen.
 Sie erscheinen auf der Datenabschrift.
 § 12. 1 Es müssen wiederholt werden:
 Wiederholung
@@ -136,7 +132,7 @@ noten verwendet.
 2 In Wahlmodulen erworbene Credits werden nicht an die Studienleistung angerechnet und nicht im Diplomzeugnis ausgewiesen. Sie
 erscheinen in der Datenabschrift.
 
-1. 1. 16 - 91
+1. 7. 17 - 97
 
 3
 
@@ -216,6 +212,27 @@ OS 67, 283; Begründung siehe ABl 2012-07-13. Vom Fachhochschulrat genehmigt am 
 seit 1. Februar 2016.
 5 Fassung gemäss B vom 24. September 2015 (OS 71, 3; ABl 2015-11-20). In Kraft
 seit 1. Februar 2016.
-1. 1. 16 - 91
+6 Eingefügt durch B vom 15. Dezember 2016 (OS 72, 150; ABl 2017-02-17). In
+Kraft seit 1. April 2017.
+7 Fassung gemäss B vom 15. Dezember 2016 (OS 72, 150; ABl 2017-02-17). In
+Kraft seit 1. April 2017.
+1. 7. 17 - 97
 
 5
+
+414.253.211 Ergo, Physio, Hebammen, Pflege, Gesundheit und Prävention
+Anhang6
+zur Studienordnung für die Bachelorstudiengänge
+Ergotherapie, Physiotherapie, Hebammen, Pflege sowie
+Gesundheitsförderung und Prävention an der Zürcher
+Hochschule für Angewandte Wissenschaften
+Der Anhang zur Studienordnung für die Bachelorstudiengänge Ergotherapie, Physiotherapie, Hebammen, Pflege sowie Gesundheitsförderung und Prävention an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch
+in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+Zürcher Hochschule für Angewandte Wissenschaften
+Ressort Lehre
+Gertrudstrasse 15
+Postfach
+8400 Winterthur
+bezogen oder unter (www.zhaw.ch) eingesehen werden.
+
+6
