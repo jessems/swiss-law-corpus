@@ -4,8 +4,8 @@ sr: "814.610.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/714"
 title: "Ordinanza del DATEC del 18 ottobre 2005 sulle liste per il traffico di rifiuti"
 lang: "it"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/714/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-714-20160701-it-pdf-a.pdf"
+version: "2017-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/714/20170401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-714-20170401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulle liste per il traffico di rifiuti
 
 814.610.1
 
-del 18 ottobre 2005 (Stato 1° luglio 2016)
+del 18 ottobre 2005 (Stato 1° aprile 2017)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni (DATEC),
@@ -118,8 +118,8 @@ se nel capitolo 16 non si trova un codice corrispondente, si deve scegliere fra
 i capitoli 01–12 e 17–20 il capitolo più consono alla provenienza del rifiuto e
 utilizzare il codice che termina con le cifre 99 («Rifiuti non specificati altrimenti»).
 
-Aggiornato dai n. I delle O del DATEC dell’11 nov. 2009 (RU 2009 6279) e del 23 mar.
-2016, in vigore dal 1° lug. 2016 (RU 2016 1125).
+Aggiornato dai n. I delle O del DATEC dell’11 nov. 2009 (RU 2009 6279), del 23 mar.
+2016 (RU 2016 1125) e del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 721).
 RS 0.814.05
 
 Liste per il traffico di rifiuti. O del DATEC
@@ -2117,6 +2117,7 @@ Codice
 
 Classificazione Descrizione dei rifiuti
 
+10 13 06
 10 13 07
 10 13 09
 
@@ -2134,10 +2135,12 @@ rs
 10 14
 10 14 01
 
-rs
-
 814.610.1
 
+rs
+
+Polveri e particolato (eccetto quelli di cui ai codici 10 13 12 e
+10 13 13)
 Fanghi e residui di filtrazione prodotti dal trattamento dei fumi
 Rifiuti della fabbricazione di amianto cemento, contenenti
 amianto
@@ -2203,7 +2206,6 @@ rs
 
 11 02 06
 11 02 07
-11 02 99
 
 rs
 
@@ -2238,31 +2240,31 @@ sostanze pericolose
 Rifiuti della lavorazione idrometallurgica del rame eccetto quelli
 di cui al codice 11 02 05
 Altri rifiuti contenenti sostanze pericolose
-Rifiuti non specificati altrimenti
 
 19
 
 814.610.1
 
-Protezione dell’equibrio ecologico
-
 Codice
+
+Protezione dell’equibrio ecologico
 
 Classificazione Descrizione dei rifiuti
 
+11 02 99
 11 03
 11 03 01
 11 03 02
-
-rs
-rs
-
 11 05
 11 05 01
 11 05 02
 11 05 03
 11 05 04
 11 05 99
+
+Rifiuti non specificati altrimenti
+rs
+rs
 
 rs
 rs
@@ -2590,6 +2592,7 @@ rs
 
 rs
 
+15 01 98
 15 02
 15 02 02
 
@@ -2601,7 +2604,7 @@ Imballaggi (compresi i rifiuti urbani di imballaggio oggetto di
 raccolta separata)
 Imballaggi in carta e cartone
 Imballaggi in plastica
-Imballaggi in legno (legno usato)
+Imballaggi in legno eccetto quelli di cui al codice 15 01 98
 Imballaggi metallici
 Imballaggi in materiali compositi
 Imballaggi misti
@@ -2612,6 +2615,7 @@ caratteristiche particolarmente pericolose o contaminati da tali
 sostanze o rifiuti speciali
 Imballaggi metallici contenenti matrici solide porose pericolose
 (ad es. amianto), compresi i contenitori a pressione vuoti
+Palette a perdere in legno massiccio
 Assorbenti, materiali filtranti, stracci e indumenti protettivi
 Assorbenti, materiali filtranti (inclusi filtri dell’olio non
 specificati altrimenti), stracci e indumenti protettivi contaminati
@@ -2640,7 +2644,6 @@ di veicoli (eccetto quelli di cui ai capitoli 13, 14, 16 06 o 16 08)
 Pneumatici fuori uso
 Veicoli fuori uso
 Veicoli fuori uso non contenenti liquidi né altre componenti
-pericolose
 
 Liste per il traffico di rifiuti. O del DATEC
 
@@ -2736,6 +2739,7 @@ rs
 
 814.610.1
 
+pericolose
 Filtri dell’olio
 Componenti contenenti mercurio
 Componenti contenenti PCB
@@ -3095,10 +3099,12 @@ rs
 17 05 94
 17 05 95
 17 05 96
+
+rc
+
 17 05 97
 17 05 98
 
-rc
 rc
 rc
 
@@ -3156,7 +3162,8 @@ Materiale asportato dallo strato superiore e da quello inferiore del
 suolo e lievemente inquinato
 Materiale di scavo e di sgombero lievemente inquinato
 Materiale di scavo dei binari lievemente inquinato
-...
+Materiale asportato dallo strato superiore e da quello inferiore
+del suolo poco inquinato
 Materiale di scavo e di sgombero poco inquinato
 Materiale di scavo dei binari poco inquinato
 Materiali isolanti e rifiuti edili contenenti amianto
