@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968"
 title: "Verordnung vom 19. Dezember 1983 über die Verhütung von Unfällen und Berufskrankheiten (Verordnung über die Unfallverhütung, VUV)"
 short: "VUV"
 lang: "de"
-version: "2017-02-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20170221/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20170221-de-pdf-a.pdf"
+version: "2017-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20170401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20170401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Berufskrankheiten
 832.30
 
 (Verordnung über die Unfallverhütung, VUV)
-vom 19. Dezember 1983 (Stand am 21. Februar 2017)
+vom 19. Dezember 1983 (Stand am 1. April 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001 über den
@@ -134,7 +134,7 @@ SR 746.1
 Aufgehoben durch Ziff. II der V vom 6. Nov. 2002, mit Wirkung seit 1. Jan. 2003
 (AS 2002 4228).
 
-Verordnung über die Unfallverhütung
+V über die Unfallverhütung
 
 832.30
 
@@ -257,7 +257,7 @@ Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
 Eingefügt durch Ziff. I der V vom 6. Okt. 1997 (AS 1997 2374). Fassung gemäss Ziff. I
 der V vom 1. April 2015, in Kraft seit 1. Okt. 2015 (AS 2015 1091).
 
-Verordnung über die Unfallverhütung
+V über die Unfallverhütung
 
 832.30
 
@@ -390,7 +390,7 @@ Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
 (AS 2015 1091).
 Eingefügt durch Ziff. I der V vom 1. Juni 1993, in Kraft seit 1. Juli 1993 (AS 1993 1895).
 
-Verordnung über die Unfallverhütung
+V über die Unfallverhütung
 
 Art. 11b24
 
@@ -439,20 +439,15 @@ wenn ihr Niveau mindestens die Anforderungen der in Absatz 1 erwähnten Verordnu
 4 Die Durchführungsorgane überprüfen die Eignung der Spezialisten der Arbeits-
 
 sicherheit.
+
 24
 25
-
 26
-
 27
 
 Siehe die SchlB Änd. vom 1. Juni 1993 am Ende der vorliegenden V.
-Fassung gemäss Anhang 5 der V vom 25. Nov. 1996 über die Eignung der
-Spezialistinnen und Spezialisten der Arbeitssicherheit, in Kraft seit 1. Jan. 1997 (AS 1996
-3121).
-Fassung gemäss Anhang 5 der V vom 25. Nov. 1996 über die Eignung der
-Spezialistinnen und Spezialisten der Arbeitssicherheit, in Kraft seit 1. Jan. 1997 (AS 1996
-3121).
+Fassung gemäss Anhang 5 der V vom 25. Nov. 1996 über die Eignung der Spezialistinnen und Spezialisten der Arbeitssicherheit, in Kraft seit 1. Jan. 1997 (AS 1996 3121).
+Fassung gemäss Anhang 5 der V vom 25. Nov. 1996 über die Eignung der Spezialistinnen und Spezialisten der Arbeitssicherheit, in Kraft seit 1. Jan. 1997 (AS 1996 3121).
 SR 822.116
 
 7
@@ -499,8 +494,8 @@ der Bergung und der Brandbekämpfung;
 c.35 sie stehen den Arbeitnehmern oder ihrer Vertretung im Betrieb für Fragen
 der Sicherheit und Gesundheit am Arbeitsplatz zur Verfügung und beraten
 sie.
-28
 
+28
 29
 
 30
@@ -512,9 +507,7 @@ sie.
 
 8
 
-Eingefügt durch Anhang 5 der V vom 25. Nov. 1996 über die Eignung der
-Spezialistinnen und Spezialisten der Arbeitssicherheit, in Kraft seit 1. Jan. 1997 (AS 1996
-3121).
+Eingefügt durch Anhang 5 der V vom 25. Nov. 1996 über die Eignung der Spezialistinnen und Spezialisten der Arbeitssicherheit, in Kraft seit 1. Jan. 1997 (AS 1996 3121).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Diese Änd. ist im
 ganzen Erlass berücksichtigt.
@@ -531,7 +524,7 @@ Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
 Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2374).
 
-Verordnung über die Unfallverhütung
+V über die Unfallverhütung
 
 832.30
 
@@ -654,7 +647,7 @@ gestalten, dass sie von den Arbeitnehmern sicher begangen werden können.
 sturz von Arbeitnehmern verhindern.
 10
 
-Verordnung über die Unfallverhütung
+V über die Unfallverhütung
 
 Art. 18
 
@@ -788,7 +781,7 @@ Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
 Fassung gemäss Anhang 4 Ziff. II 9 der V vom 19. Mai 2010 über die Produktesicherheit,
 in Kraft seit 1. Juli 2010 (AS 2010 2583).
 
-Verordnung über die Unfallverhütung
+V über die Unfallverhütung
 
 Art. 26
 
@@ -911,7 +904,7 @@ Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
 Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
 (AS 2001 1393).
 
-Verordnung über die Unfallverhütung
+V über die Unfallverhütung
 
 Art. 32
 
@@ -972,25 +965,74 @@ Eingefügt durch Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
 15
 
 832.30
+Art. 32c52
 
 Kranken- und Unfallversicherung
 
+Flüssiggasanlagen
+
+1 Anlagen und Einrichtungen zur Lagerung und zur Nutzung von Flüssiggas (Flüs-
+
+siggasanlagen) sind so zu erstellen, zu betreiben und in Stand zu halten, dass Brände, Explosionen, Flammenrückschläge und Vergiftungen vermieden werden und
+dass Schäden im Störungsfall begrenzt bleiben.
+2 Sie sind vor mechanischen Beschädigungen und vor Brandeinwirkung zu schützen.
+3 Der Aufstellungsbereich von Flüssiggasanlagen muss ausreichend belüftet sein.
+
+Abgase und Abluft sind gefahrlos abzuführen.
+4 Die Flüssiggasanlagen sind vor der Inbetriebnahme, nach Instandhaltungen und
+
+nach Änderungen sowie periodisch zu kontrollieren, insbesondere hinsichtlich der
+Dichtheit.
+5 Sie dürfen nur von Personen erstellt, geändert, in Stand gehalten und kontrolliert
+
+werden, die ausreichende Kenntnisse nachweisen können.
+6 Die Koordinationskommission erlässt Richtlinien zum Arbeitnehmerschutz beim
+
+Erstellen von Flüssiggasanlagen, beim Umgang damit, bei der Kontrolle und über
+die erforderliche fachliche Qualifikation. Überdies berücksichtigt sie Artikel 49a der
+Verordnung vom 19. Juni 199553 über die technischen Anforderungen an Strassenfahrzeuge und Artikel 129 der Binnenschifffahrtsverordnung vom 8. November
+197854. Sie überträgt die Erarbeitung der Richtlinien einer Fachkommission, in der
+die betroffenen Bundesämter und der Verein «Arbeitskreis LPG55» vertreten sind.
+
 3. Abschnitt: Arbeitsumgebung
-Art. 3352
+Art. 3356
 
 Lüftung
 
 Die Zusammensetzung der Luft am Arbeitsplatz darf die Gesundheit der Arbeitnehmer nicht gefährden. Andernfalls ist für ausreichende natürliche oder künstliche
 Lüftung am Arbeitsplatz zu sorgen; nötigenfalls müssen weitere technische Massnahmen ergriffen werden.
-Art. 3453
+Art. 3457
 
 Lärm und Vibrationen
 
 1 Gebäude und Gebäudeteile müssen so gestaltet sein, dass die Sicherheit und die
 
 Gesundheit der Arbeitnehmer nicht durch Lärm oder Vibrationen gefährdet werden.
-2 Arbeitsmittel müssen so gestaltet sein, dass die Sicherheit und die Gesundheit der
 
+52
+53
+54
+55
+56
+57
+
+16
+
+Eingefügt durch Ziff. I der V vom 22. Febr. 2017, in Kraft seit 1. April 2017
+(AS 2017 1657).
+SR 741.41
+SR 747.201.1
+Liquefied Petroleum Gas
+Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
+(AS 2015 1091).
+Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
+(AS 2015 1091).
+
+V über die Unfallverhütung
+
+832.30
+
+2 Arbeitsmittel müssen so gestaltet sein, dass die Sicherheit und die Gesundheit der
 Arbeitnehmer nicht durch Lärm oder Vibrationen gefährdet werden.
 3 Arbeitsabläufe und Produktionsverfahren müssen so gestaltet und durchgeführt
 
@@ -1003,7 +1045,7 @@ Beleuchtung
 1 Räume, Arbeitsplätze und Verkehrswege innerhalb und ausserhalb der Gebäude
 
 müssen so beleuchtet sein, dass die Sicherheit und die Gesundheit der Arbeitnehmer
-nicht gefährdet werden.54
+nicht gefährdet werden.58
 2 Erfordert es die Sicherheit, so muss eine netzunabhängige Notbeleuchtung vorhan-
 
 den sein.
@@ -1024,43 +1066,44 @@ vorübergehend nicht vermieden werden, so müssen alle Massnahmen getroffen werd
 
 reiche mit besonderer Brand- oder Explosionsgefahr geraten und sich dort auswirken
 können.
-52
-53
-54
-
-16
-
-Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
-(AS 2015 1091).
-Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
-(AS 2015 1091).
-Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
-(AS 2015 1091).
-
-Verordnung über die Unfallverhütung
-
 Art. 37
-
-832.30
 
 Instandhaltung und Abfallbeseitigung
 
 1 Arbeitsplätze, Verkehrswege und Nebenräume sind in einem sauberen und be-
 
 triebssicheren Zustand zu halten, sodass Leben und Gesundheit der Arbeitnehmer
-nicht gefährdet werden.55
+nicht gefährdet werden.59
 2 Bei Instandhaltungs- und Reinigungsarbeiten sind alle erforderlichen Schutzmass-
 
-nahmen zu treffen. Die für Instandhaltung und Reinigung erforderlichen Einrichtungen, Apparate, Geräte und Mittel müssen zur Verfügung stehen.56
+nahmen zu treffen. Die für Instandhaltung und Reinigung erforderlichen Einrichtungen, Apparate, Geräte und Mittel müssen zur Verfügung stehen.60
 3 Abfälle sind auf angemessene Weise zu entfernen und so zu lagern oder zu beseiti-
 
 gen, dass für die Arbeitnehmer keine Gefahren entstehen.
+
+58
+59
+60
+
+Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
+(AS 2015 1091).
+Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
+(AS 2015 1091).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
+
+17
+
+832.30
+
+Kranken- und Unfallversicherung
+
 4 Kanalisationen und ähnliche Anlagen dürfen nur begangen werden, wenn die nöti-
 
 gen Schutzmassnahmen getroffen sind.
 
 4. Abschnitt: Arbeitsorganisation
-Art. 3857
+Art. 3861
 
 Arbeitskleidung und persönliche Schutzausrüstungen
 
@@ -1084,24 +1127,7 @@ Zutrittsverbot
 
 Das Betreten einer Arbeitsstätte muss für Unbefugte verboten oder besonderen
 Bedingungen unterstellt werden, wenn dadurch eine Gefahr für die dort beschäftigten oder hinzutretenden Arbeitnehmer entsteht. Bei dauernder Gefahr sind die Zutrittsregeln bei den Zutrittsstellen anzuschlagen.
-
-55
-56
-57
-
-Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
-(AS 2015 1091).
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
-(AS 2001 1393).
-Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
-(AS 2015 1091).
-
-17
-
-832.30
 Art. 40
-
-Kranken- und Unfallversicherung
 
 Brandbekämpfung
 
@@ -1121,10 +1147,25 @@ nicht in gefahrbringender Weise umstürzen, herabstürzen oder abrutschen könne
 2 Zum Heben, Tragen und Bewegen schwerer oder unhandlicher Lasten sind geeig-
 
 nete Arbeitsmittel zur Verfügung zu stellen und zu benützen, um eine sichere und
-gesundheitsschonende Handhabung zu ermöglichen.58
+gesundheitsschonende Handhabung zu ermöglichen.62
+
+61
+62
+
+18
+
+Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
+(AS 2015 1091).
+Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
+(AS 2015 1091).
+
+V über die Unfallverhütung
+
+832.30
+
 2bis Der Arbeitgeber muss die Arbeitnehmer darüber informieren, welche Gefahren
 bei der Handhabung schwerer und unhandlicher Lasten bestehen, und sie anleiten,
-wie solche Lasten richtig gehoben, getragen und bewegt werden können.59
+wie solche Lasten richtig gehoben, getragen und bewegt werden können.63
 3 Beim Stapeln und Lagern von Stück- und Schüttgut sind die jeweils erforderlichen
 
 Massnahmen zur Gewährleistung der Sicherheit der Arbeitnehmer zu treffen.
@@ -1134,7 +1175,7 @@ Personentransport
 
 Arbeitsmittel, die ausschliesslich für den Warentransport bestimmt sind, dürfen nicht
 zum Transport von Arbeitnehmern benützt werden. Sie sind wenn nötig entsprechend zu kennzeichnen.
-Art. 4360
+Art. 4364
 
 Arbeiten an Arbeitsmitteln
 
@@ -1142,34 +1183,12 @@ Für Arbeiten im Sonderbetrieb wie rüsten/umrüsten, einrichten/einstellen, tea
 Fehler suchen/beheben und reinigen sowie bei der Instandhaltung müssen Arbeitsmittel vorher in einen nicht gefährdenden Zustand versetzt worden sein.
 Art. 44
 
-Gesundheitsgefährdende Stoffe61
+Gesundheitsgefährdende Stoffe65
 
 1 Werden gesundheitsgefährdende Stoffe hergestellt, verarbeitet, verwendet, konser-
 
-viert, gehandhabt oder gelagert oder können Arbeitnehmer sonst Stoffen in gesundheitsgefährdenden Konzentrationen ausgesetzt sein, so müssen die Schutzmassnah-
-
-58
-59
-60
-61
-
-18
-
-Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
-(AS 2015 1091).
-Eingefügt durch Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
-(AS 2015 1091).
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
-(AS 2001 1393).
-Fassung gemäss Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 3683).
-
-Verordnung über die Unfallverhütung
-
-832.30
-
-men getroffen werden, die aufgrund der Eigenschaften dieser Stoffe notwendig
-sind.62
+viert, gehandhabt oder gelagert oder können Arbeitnehmer sonst Stoffen in gesundheitsgefährdenden Konzentrationen ausgesetzt sein, so müssen die Schutzmassnahmen getroffen werden, die aufgrund der Eigenschaften dieser Stoffe notwendig
+sind.66
 2 Wenn es die Sicherheit erfordert, müssen die Arbeitnehmer sich waschen oder
 
 andere Reinigungsmassnahmen treffen, namentlich vor Arbeitspausen und nach
@@ -1177,13 +1196,36 @@ Beendigung der Arbeit. In solchen Fällen gilt die für Reinigungsmassnahmen ver
 3 Konsumgüter, wie Nahrungsmittel, Getränke und Raucherwaren, dürfen mit ge-
 
 sundheitsgefährdenden Stoffen nicht in Kontakt kommen.
-Art. 4563
+Art. 4567
 
 Schutz gegen gesundheitsgefährdende Strahlen
 
 Für den Umgang mit radioaktiven Stoffen oder Arbeitsmitteln, die ionisierende
 Strahlen aussenden, sowie beim Auftreten von gesundheitsgefährdenden nichtionisierenden Strahlen sind die erforderlichen Schutzmassnahmen zu treffen.
+
+63
+64
+65
+66
+67
+
+Eingefügt durch Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
+(AS 2015 1091).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
+Fassung gemäss Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3683).
+Fassung gemäss Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3683).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
+
+19
+
+832.30
 Art. 46
+
+Kranken- und Unfallversicherung
 
 Brandgefährliche Flüssigkeiten
 
@@ -1209,38 +1251,41 @@ Eidgenössische Durchführungsorgane des ArG
 1 Die eidgenössischen Durchführungsorgane des ArG wirken in Betrieben, die sie im
 
 Rahmen der Oberaufsicht über den Vollzug des ArG besuchen, bei der Aufsicht über
-die Anwendung der Vorschriften über die Verhütung von Berufsunfällen im Zuständigkeitsbereich der Suva64 nach Artikel 49 mit. Die Koordinationskommission
-62
-63
-64
-
-Fassung gemäss Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 3683).
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
-(AS 2001 1393).
-Bezeichnung gemäss Ziff. I der V vom 1. Juni 1993, in Kraft seit 1. Juli 1993
-(AS 1993 1895).
-
-19
-
-832.30
-
-Kranken- und Unfallversicherung
-
+die Anwendung der Vorschriften über die Verhütung von Berufsunfällen im Zuständigkeitsbereich der Suva68 nach Artikel 49 mit. Die Koordinationskommission
 entscheidet auf gemeinsamen Antrag der Suva und des SECO über die Einzelheiten
-dieser Mitwirkung, insbesondere über die Zuständigkeit zum Erlass von Verfügungen.65
+dieser Mitwirkung, insbesondere über die Zuständigkeit zum Erlass von Verfügungen.69
 2 Die eidgenössischen Durchführungsorgane des ArG sorgen dafür, dass die kanto-
 
 nalen Organe die Vorschriften über die Arbeitssicherheit einheitlich anwenden und
 ihre Tätigkeit mit dem Vollzug der Vorschriften des ArG über den Gesundheitsschutz und die Plangenehmigung koordinieren. Hält sich ein kantonales Organ nicht
 an die Vorschriften, so wird es vom SECO auf die Rechtslage aufmerksam gemacht
 und zu deren Beachtung angehalten. Dieses kann dem kantonalen Organ nötigenfalls
-Weisungen erteilen. Bei anhaltender oder wiederholter Nichtbeachtung von Vorschriften ist die Koordinationskommission in Kenntnis zu setzen.66
+Weisungen erteilen. Bei anhaltender oder wiederholter Nichtbeachtung von Vorschriften ist die Koordinationskommission in Kenntnis zu setzen.70
 3 Die eidgenössischen Durchführungsorgane des ArG beaufsichtigen die Anwen-
 
 dung der Vorschriften über die Verhütung von Berufsunfällen in den Verwaltungen,
 Betrieben und Anstalten des Bundes, soweit dafür die Suva nicht zuständig ist.
+
+68
+69
+
+70
+
+20
+
+Bezeichnung gemäss Ziff. I der V vom 1. Juni 1993, in Kraft seit 1. Juli 1993
+(AS 1993 1895).
+Fassung des Satzes gemäss Anhang 5 der V vom 25. Nov. 1996 über die Eignung der
+Spezialistinnen und Spezialisten der Arbeitssicherheit, in Kraft seit 1. Jan. 1997
+(AS 1996 3121).
+Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
+(AS 2015 1091).
+
+V über die Unfallverhütung
+
 Art. 49
+
+832.30
 
 Schweizerische Unfallversicherungsanstalt
 a. Verhütung von Berufsunfällen
@@ -1268,7 +1313,7 @@ Betriebe der chemischen Industrie;
 
 Betriebe, die Kunststoffprodukte herstellen;
 
-6.67 Betriebe der Maschinen-, Metall- und Uhrenindustrie, ohne Autogaragen
+6.71 Betriebe der Maschinen-, Metall- und Uhrenindustrie, ohne Autogaragen
 und ohne damit verbundene Carrosserie-Werkstätten und Autospenglereien
 sowie ohne mechanische Werkstätten und Betriebe der Fein- und Kleinmechanik;
 7.
@@ -1283,57 +1328,18 @@ Gerbereien, Lederwaren- und Schuhfabriken;
 
 Druckereien;
 
-10.68forstwirtschaftliche Betriebe und Betriebe der Baumpflege;
-
-65
-
-66
-67
-68
-
-20
-
-Fassung des Satzes gemäss Anhang 5 der V vom 25. Nov. 1996 über die Eignung der
-Spezialistinnen und Spezialisten der Arbeitssicherheit, in Kraft seit 1. Jan. 1997
-(AS 1996 3121).
-Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
-(AS 2015 1091).
-Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
-(AS 2015 1091).
-Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
-(AS 2015 1091).
-
-Verordnung über die Unfallverhütung
-
-832.30
-
-11.69Betriebe des Bauhauptgewerbes, des Ausbaus und der Gebäudehülle sowie
+10.72forstwirtschaftliche Betriebe und Betriebe der Baumpflege;
+11.73Betriebe des Bauhauptgewerbes, des Ausbaus und der Gebäudehülle sowie
 andere Betriebe, die auf deren Baustellen Arbeiten ausführen;
 12. Betriebe, die Gestein und andere Materialien über oder unter Tag gewinnen,
 be- oder verarbeiten;
 13. Ziegeleien und Betriebe der keramischen Industrie;
 14. Betriebe, die Glas herstellen;
 15. Betriebe, die Gips, Kalk, Kunststein oder Zement herstellen;
-16.70Betriebe, die Abfälle, Sonderabfälle und Industrieabfälle verwerten, unschädlich machen oder beseitigen;
-17.71militärische Regiebetriebe;
-18.72Transportunternehmungen;
+16.74Betriebe, die Abfälle, Sonderabfälle und Industrieabfälle verwerten, unschädlich machen oder beseitigen;
+17.75militärische Regiebetriebe;
+18.76Transportunternehmungen;
 19. Hilfs- und Nebenbetriebe. der Luftfahrtbetriebe (Art. 2 Abs. 3 Bst. c);
-20. Betriebe, die asbesthaltige Produkte herstellen;
-21. Kernanlagen und andere Betriebe, in denen radioaktive Stoffe gehandhabt
-oder ionisierende Strahlen erzeugt werden; vorbehalten bleibt Artikel 2 Absatz 2 Buchstabe c;
-22. Betriebe der Textilindustrie;
-23. Betriebe, die Elektrizität oder Gas erzeugen oder verteilen;
-24. Betriebe, die Wasser aufbereiten oder verteilen;
-25.73Betriebe der Holzindustrie und des holzverarbeitenden Gewerbes;
-26.74Betriebe, die nach dem Arbeitsvermittlungsgesetz vom 6. Oktober 198975
-bewilligungspflichtig Personal verleihen.
-2 Die Suva beaufsichtigt ferner die Anwendung der Vorschriften über die Verhütung
-
-von Berufsunfällen für folgende Arbeitsmittel:76
-1.
-
-69
-70
 71
 72
 73
@@ -1341,8 +1347,6 @@ von Berufsunfällen für folgende Arbeitsmittel:76
 75
 76
 
-automatische oder zentral gesteuerte Produktionseinrichtungen wie Fertigungsgsgruppen, Verpackungs- und Abfüllstrassen;
-
 Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
 (AS 2015 1091).
 Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
@@ -1353,17 +1357,30 @@ Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
 (AS 2015 1091).
 Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
 (AS 2015 1091).
-Eingefügt durch Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
+Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
 (AS 2015 1091).
-SR 823.11
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
-(AS 2001 1393).
 
 21
 
 832.30
 
 Kranken- und Unfallversicherung
+
+20. Betriebe, die asbesthaltige Produkte herstellen;
+21. Kernanlagen und andere Betriebe, in denen radioaktive Stoffe gehandhabt
+oder ionisierende Strahlen erzeugt werden; vorbehalten bleibt Artikel 2 Absatz 2 Buchstabe c;
+22. Betriebe der Textilindustrie;
+23. Betriebe, die Elektrizität oder Gas erzeugen oder verteilen;
+24. Betriebe, die Wasser aufbereiten oder verteilen;
+25.77Betriebe der Holzindustrie und des holzverarbeitenden Gewerbes;
+26.78Betriebe, die nach dem Arbeitsvermittlungsgesetz vom 6. Oktober 198979
+bewilligungspflichtig Personal verleihen.
+2 Die Suva beaufsichtigt ferner die Anwendung der Vorschriften über die Verhütung
+
+von Berufsunfällen für folgende Arbeitsmittel:80
+1.
+
+automatische oder zentral gesteuerte Produktionseinrichtungen wie Fertigungsgsgruppen, Verpackungs- und Abfüllstrassen;
 
 2.
 
@@ -1402,7 +1419,29 @@ technische Anlagen der Armee, die in Friedenszeiten von Arbeitnehmern der
 Regiebetriebe instandgehalten oder betrieben werden;
 
 10. Flugsicherungsanlagen (Art. 2 Abs. 3 Bst. d);
-11.77Druckgeräte.
+11.81Druckgeräte.
+77
+78
+79
+80
+81
+
+22
+
+Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
+(AS 2015 1091).
+Eingefügt durch Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
+(AS 2015 1091).
+SR 823.11
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
+Eingefügt durch Art. 17 Abs. 2 der Druckgeräteverwendungsverordnung vom
+15. Juni 2007, in Kraft seit 1. Juli 2007 (AS 2007 2943).
+
+V über die Unfallverhütung
+
+832.30
+
 3 Die Suva beaufsichtigt in allen Betrieben die Anwendung der Vorschriften über die
 
 Verhütung von besonderen in der Person des Arbeitnehmers liegenden Berufsunfallgefahren.
@@ -1423,23 +1462,8 @@ gesundheitsgefährdende Arbeiten einführen.
 3 Die Suva kann nach vorgängiger Anhörung der betroffenen Kreise Richtlinien über
 
 maximale Arbeitsplatz-Konzentrationen gesundheitsgefährdender Stoffe sowie über
-Grenzwerte für physikalische Einwirkungen erlassen.78
-
-77
-78
-
-22
-
-Eingefügt durch Art. 17 Abs. 2 der Druckgeräteverwendungsverordnung vom
-15. Juni 2007, in Kraft seit 1. Juli 2007 (AS 2007 2943).
-Fassung gemäss Anhang Ziff. 2 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 4393).
-
-Verordnung über die Unfallverhütung
-
+Grenzwerte für physikalische Einwirkungen erlassen.82
 Art. 51
-
-832.30
 
 Fachorganisationen
 
@@ -1454,6 +1478,9 @@ Koordination der Durchführungsbereiche
 
 Um die Zuständigkeitsbereiche der Durchführungsorgane aufeinander abzustimmen,
 kann die Koordinationskommission insbesondere:
+
+82
+
 a.
 
 die Aufgaben der Durchführungsorgane näher abgrenzen;
@@ -1466,7 +1493,16 @@ c.
 
 die eidgenössischen Durchführungsorgane des ArG oder die Suva mit Aufgaben betrauen, die ein kantonales Durchführungsorgan mangels personeller, fachlicher oder sachlicher Mittel nicht erfüllen kann, dies bis das kantonale Organ über die erforderlichen Mittel verfügt.
 
-Art. 52a79
+Fassung gemäss Anhang Ziff. 2 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4393).
+
+23
+
+832.30
+
+Kranken- und Unfallversicherung
+
+Art. 52a83
 
 Richtlinien der Koordinationskommission
 
@@ -1481,15 +1517,11 @@ Vorschriften über die Arbeitssicherheit erfüllt, welche durch die Richtlinien 
 
 erfüllen, als dies die Richtlinien vorsehen, wenn er nachweist, dass die Sicherheit
 der Arbeitnehmer gleichermassen gewährleistet ist.
-Art. 5380
+Art. 5384
 
 Zuständigkeiten der Koordinationskommission
 
 Die Koordinationskommission kann insbesondere:
-
-79
-80
-
 a.
 
 das Verfahren bestimmen, das die Durchführungsorgane bei den Kontrollen,
@@ -1500,20 +1532,12 @@ b.
 auf die Verhinderung bestimmter Berufsunfälle und Berufskrankheiten ausgerichtete gesamtschweizerische oder regionale Programme zur Förderung
 der Arbeitssicherheit in bestimmten Betriebs- oder Berufsgruppen (Sicherheitsprogramme) aufstellen;
 
-Eingefügt durch Ziff. I der V vom 5. Mai 1999, in Kraft seit 1. Juni 1999 (AS 1999 1752).
-Fassung gemäss Ziff. I der V vom 5. Mai 1999, in Kraft seit 1. Juni 1999 (AS 1999 1752).
-
-23
-
-832.30
 c.
-
-Kranken- und Unfallversicherung
 
 die Information und Instruktion der Arbeitgeber und Arbeitnehmer im Betrieb sowie die Information der Durchführungsorgane und die Aus- und
 Weiterbildung ihrer Mitarbeiter fördern;
 
-d.81 die Durchführungsorgane des ArG beauftragen, bestimmte in den Zuständigkeitsbereich der Suva fallende Betriebe, Einrichtungen, Arbeitsmittel und
+d.85 die Durchführungsorgane des ArG beauftragen, bestimmte in den Zuständigkeitsbereich der Suva fallende Betriebe, Einrichtungen, Arbeitsmittel und
 Bauarbeiten sowie bestimmte gesundheitsgefährdende Arbeiten zu melden;
 e.
 
@@ -1530,7 +1554,23 @@ Art. 54
 Vergütungsordnung
 
 Die Koordinationskommission stellt die Vergütungsordnung der Durchführungsorgane auf und unterbreitet sie dem Departement zur Genehmigung.
+
+83
+84
+85
+
+24
+
+Eingefügt durch Ziff. I der V vom 5. Mai 1999, in Kraft seit 1. Juni 1999 (AS 1999 1752).
+Fassung gemäss Ziff. I der V vom 5. Mai 1999, in Kraft seit 1. Juni 1999 (AS 1999 1752).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
+
+V über die Unfallverhütung
+
 Art. 55
+
+832.30
 
 Organisation
 
@@ -1556,21 +1596,7 @@ Anhören der interessierten Organisationen
 
 Vor wichtigen Beschlüssen muss die Koordinationskommission die interessierten
 Organisationen anhören. Als wichtige Beschlüsse gelten insbesondere:
-a.82 der Erlass von Richtlinien;
-
-81
-82
-
-24
-
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
-(AS 2001 1393).
-Fassung gemäss Ziff. I der V vom 5. Mai 1999, in Kraft seit 1. Juni 1999 (AS 1999 1752).
-
-Verordnung über die Unfallverhütung
-
-832.30
-
+a.86 der Erlass von Richtlinien;
 b.
 
 das Aufstellen von Sicherheitsprogrammen;
@@ -1598,7 +1624,21 @@ Berichterstattung
 über ihre Tätigkeit auf dem Gebiete der Arbeitssicherheit.
 2 Die Koordinationskommission legt dem Bundesrat jährlich bis spätestens Ende
 
-Juni einen Bericht über ihre Tätigkeit im Vorjahr zur Genehmigung vor. Der genehmigte Bericht wird der Öffentlichkeit zugänglich gemacht.83
+Juni einen Bericht über ihre Tätigkeit im Vorjahr zur Genehmigung vor. Der genehmigte Bericht wird der Öffentlichkeit zugänglich gemacht.87
+
+86
+87
+
+Fassung gemäss Ziff. I der V vom 5. Mai 1999, in Kraft seit 1. Juni 1999 (AS 1999 1752).
+Fassung gemäss Anhang Ziff. 2 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4393). Die Berichtigung vom 21. Febr. 2017 betrifft nur den französischen Text
+(AS 2017 651).
+
+25
+
+832.30
+
+Kranken- und Unfallversicherung
 
 2. Kapitel: Verhütung von Nichtberufsunfällen
 Art. 59
@@ -1623,18 +1663,6 @@ zung zusammen und koordiniert gleichartige Bestrebungen.
 
 über ihre zu Lasten des Prämienzuschlages für die Verhütung von Nichtberufsunfällen (Art. 88 Abs. 2 UVG) fallende Tätigkeit im Vorjahr. Der Bericht wird der Öffentlichkeit zugänglich gemacht.
 
-83
-
-Fassung gemäss Anhang Ziff. 2 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 4393). Die Berichtigung vom 21. Febr. 2017 betrifft nur den französischen Text
-(AS 2017 651).
-
-25
-
-832.30
-
-Kranken- und Unfallversicherung
-
 Dritter Titel: Vollzug der Vorschriften über die Arbeitssicherheit
 1. Kapitel: Kontrolle, Anordnungen und Vollstreckung
 1. Abschnitt: Kontrolle
@@ -1644,7 +1672,7 @@ Beratung
 
 1 Die Durchführungsorgane informieren die Arbeitgeber und die Arbeitnehmer oder
 
-deren Vertretung im Betrieb in zweckmässiger Weise über ihre Pflichten und Möglichkeiten zur Wahrung der Arbeitssicherheit.84
+deren Vertretung im Betrieb in zweckmässiger Weise über ihre Pflichten und Möglichkeiten zur Wahrung der Arbeitssicherheit.88
 2 Der Arbeitgeber ist berechtigt, hinsichtlich der von ihm zu treffenden Sicherheits-
 
 massnahmen den Rat des zuständigen Durchführungsorgans einzuholen.
@@ -1656,7 +1684,21 @@ Betriebsbesuche und Befragungen
 
 den. Zu diesem Zweck hat der Arbeitgeber den zuständigen Durchführungsorganen
 den Zutritt zu allen Arbeitsräumen und Arbeitsplätzen des Betriebes sowie die Vornahme von Feststellungen und die Entnahme von Proben während und, in dringenden Fällen, auch ausserhalb der Arbeitszeit zu gestatten.
-1bis …85
+1bis …89
+88
+89
+
+26
+
+Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2374).
+Eingefügt durch Ziff. I der V vom 6. Okt. 1997 (AS 1997 2374). Aufgehoben durch
+Anhang Ziff. 2 der V vom 9. Nov. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4393).
+
+V über die Unfallverhütung
+
+832.30
+
 2 Die Durchführungsorgane können den Arbeitgeber und, auch ohne Anwesenheit
 
 von Drittpersonen, die im Betrieb beschäftigten Arbeitnehmer über die Anwendung
@@ -1679,21 +1721,6 @@ Arbeitgeber darauf aufmerksam und setzt ihm eine angemessene Frist zur Einhaltun
 2 In dringenden Fällen verzichtet das Durchführungsorgan auf die Ermahnung und
 
 erlässt eine Verfügung nach Artikel 64. Sind vorsorgliche Massnahmen zu treffen,
-
-84
-85
-
-26
-
-Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2374).
-Eingefügt durch Ziff. I der V vom 6. Okt. 1997 (AS 1997 2374). Aufgehoben durch
-Anhang Ziff. 2 der V vom 9. Nov. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4393).
-
-Verordnung über die Unfallverhütung
-
-832.30
-
 so ist die für die Rechtshilfe zuständige kantonale Behörde (Art. 86 UVG) zu benachrichtigen.
 Art. 63
 
@@ -1703,7 +1730,7 @@ Das zuständige Durchführungsorgan ist verpflichtet, Anzeigen wegen Nichtbefolg
 sind, nach den Artikeln 62 sowie 64–69 zu verfahren.
 
 2. Abschnitt: Anordnungen
-Art. 6486
+Art. 6490
 
 Verfügung
 
@@ -1712,9 +1739,22 @@ Verfügung
 führungsorgan, nach Anhörung des Arbeitgebers und der unmittelbar betroffenen
 Arbeitnehmer, die erforderlichen Massnahmen durch Verfügung an und setzt dem
 Arbeitgeber eine angemessene Frist zum Vollzug der Massnahmen.
-2 …87
+2 …91
 
+90
+91
+
+Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2374).
+Aufgehoben durch Anhang Ziff. 2 der V vom 9. Nov. 2016, mit Wirkung seit 1. Jan. 2017
+(AS 2016 4393).
+
+27
+
+832.30
 Art. 65
+
+Kranken- und Unfallversicherung
 
 Vollzugsmeldung des Arbeitgebers
 
@@ -1739,24 +1779,8 @@ getroffen.
 2 Die
 
 Prämienerhöhung wird nach Artikel 113 Absatz 2 der Verordnung vom
-20. Dezember 198288 über die Unfallversicherung festgesetzt und, unter Angabe von
+20. Dezember 198292 über die Unfallversicherung festgesetzt und, unter Angabe von
 Beginn und Dauer, vom zuständigen Durchführungsorgan angeordnet. Sie muss vom
-86
-87
-88
-
-Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2374).
-Aufgehoben durch Anhang Ziff. 2 der V vom 9. Nov. 2016, mit Wirkung seit 1. Jan. 2017
-(AS 2016 4393).
-SR 832.202
-
-27
-
-832.30
-
-Kranken- und Unfallversicherung
-
 Versicherer unverzüglich verfügt werden. Der Versicherer übermittelt dem Durchführungsorgan eine Kopie seiner Verfügung.
 3 Findet während der Dauer der Prämienerhöhung ein Wechsel des Versicherers
 
@@ -1769,14 +1793,27 @@ Zwangsmassnahmen
 1 Leistet ein Arbeitgeber einer vollstreckbaren Verfügung keine Folge, so kann das
 
 zuständige Durchführungsorgan, wenn nötig unter Beizug der kantonalen Behörde
-(Art. 68), allenfalls neben einer Prämienerhöhung die zur Herbeiführung des rechtmässigen Zustandes erforderlichen Massnahmen nach Artikel 41 des Bundesgesetzes vom 20. Dezember 196889 über das Verwaltungsverfahren ergreifen.
+(Art. 68), allenfalls neben einer Prämienerhöhung die zur Herbeiführung des rechtmässigen Zustandes erforderlichen Massnahmen nach Artikel 41 des Bundesgesetzes vom 20. Dezember 196893 über das Verwaltungsverfahren ergreifen.
 2 Werden Leben oder Gesundheit von Arbeitnehmern unmittelbar schwer gefährdet,
 
 so ersucht das zuständige Durchführungsorgan die kantonale Behörde (Art. 68), die
 in Artikel 86 Absatz 2 des Gesetzes vorgesehenen vorsorglichen Massnahmen zu
 treffen. Die kantonale Behörde benachrichtigt das zuständige Durchführungsorgan
 über die getroffenen Massnahmen.
+
+92
+93
+
+28
+
+SR 832.202
+SR 172.021
+
+V über die Unfallverhütung
+
 Art. 68
+
+832.30
 
 Kantonale Behörde
 
@@ -1794,28 +1831,11 @@ der Arbeitgeber eine andere, ebenso wirksame Massnahme trifft; oder
 b.
 
 die Durchführung der Vorschrift zu einer unverhältnismässigen Härte führen
-würde und die Ausnahme mit dem Schutz der Arbeitnehmer vereinbar ist.90
+würde und die Ausnahme mit dem Schutz der Arbeitnehmer vereinbar ist.94
 
 2 Bevor der Arbeitgeber den Antrag stellt, muss er die betroffenen Arbeitnehmer
 
-oder deren Vertretung nach Artikel 6a anhören. Er muss das Ergebnis dieser Anhörung im Antrag festhalten.91
-
-89
-90
-91
-
-28
-
-SR 172.021
-Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
-(AS 2015 1091).
-Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
-(AS 2015 1091).
-
-Verordnung über die Unfallverhütung
-
-832.30
-
+oder deren Vertretung nach Artikel 6a anhören. Er muss das Ergebnis dieser Anhörung im Antrag festhalten.95
 3 Der Entscheid über den Antrag wird dem Arbeitgeber durch Verfügung eröffnet.
 
 Der Arbeitgeber hat eine erteilte Ausnahmebewilligung den betroffenen Arbeitnehmern in geeigneter Weise bekannt zu geben.
@@ -1824,7 +1844,7 @@ Der Arbeitgeber hat eine erteilte Ausnahmebewilligung den betroffenen Arbeitnehm
 es vorher den Bericht des eidgenössischen Durchführungsorgans und durch dessen
 Vermittlung den Mitbericht der Suva ein.
 
-3. Kapitel:92 Datenbank der Koordinationskommission
+3. Kapitel:96 Datenbank der Koordinationskommission
 Art. 69a
 
 Vollzugsdatenbank
@@ -1840,7 +1860,24 @@ die Arbeitssicherheit (Vollzugsdatenbank).
 Arbeitssicherheit entspricht.
 3 Das SECO betreibt den Teil der Vollzugsdatenbank, den es aufgrund von Arti-
 
-kel 85 Absatz 1 Buchstabe d der Verordnung 1 vom 10. Mai 200093 zum Arbeitsgesetz führt.
+kel 85 Absatz 1 Buchstabe d der Verordnung 1 vom 10. Mai 200097 zum Arbeitsgesetz führt.
+94
+95
+96
+
+Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
+(AS 2015 1091).
+Fassung gemäss Ziff. I der V vom 1. April 2015, in Kraft seit 1. Okt. 2015
+(AS 2015 1091).
+Eingefügt durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2917). Fassung gemäss Ziff. I
+der V vom 25. April 2012, in Kraft seit 15. Mai 2012 (AS 2012 2405).
+
+29
+
+832.30
+
+Kranken- und Unfallversicherung
+
 Art. 69b
 
 Zweck
@@ -1864,11 +1901,6 @@ Art. 69c
 Inhalt der Vollzugsdatenbank
 
 Die Vollzugsdatenbank enthält:
-
-92
-93
-94
-
 a.
 
 Daten über die Zuständigkeiten und Tätigkeiten der Durchführungsorgane;
@@ -1881,25 +1913,10 @@ c.
 
 folgende Betriebsdaten:
 1. Identifikationsnummer des Betriebs gemäss der Verordnung vom
-30. Juni 199394 über das Betriebs- und Unternehmensregister (BURV)
-
-Eingefügt durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2917). Fassung gemäss Ziff. I
-der V vom 25. April 2012, in Kraft seit 15. Mai 2012 (AS 2012 2405).
-SR 822.111
-SR 431.903
-
-29
-
-832.30
-
-Kranken- und Unfallversicherung
-
-2.
-3.
-
-oder gemäss Bundesgesetz vom 18. Juni 201095 über die Unternehmens-Identifikationsnummer (UIDG),
-Versicherer,
-Versicherungsnummer oder Policennummer.
+30. Juni 199398 über das Betriebs- und Unternehmensregister (BURV)
+oder gemäss Bundesgesetz vom 18. Juni 201099 über die Unternehmens-Identifikationsnummer (UIDG),
+2. Versicherer,
+3. Versicherungsnummer oder Policennummer.
 
 Art. 69d
 
@@ -1924,7 +1941,23 @@ zugriffsberechtigt.
 Koordinationskommission jedoch einzig die Durchführungsorgane des ArG zugreifen.
 3 Die Koordinationskommission bestimmt die Einzelheiten der Zugriffsberechtigun-
 
-gen. Diese sind insbesondere zum Schutz von persönlichen oder betriebsspezifischen Daten sowie im Hinblick auf mögliche Interessenkonflikte so weit wie nötig
+gen. Diese sind insbesondere zum Schutz von persönlichen oder betriebsspezifi-
+
+97
+98
+99
+
+30
+
+SR 822.111
+SR 431.903
+SR 431.03
+
+V über die Unfallverhütung
+
+832.30
+
+schen Daten sowie im Hinblick auf mögliche Interessenkonflikte so weit wie nötig
 zu beschränken.
 Art. 69f
 
@@ -1953,17 +1986,6 @@ sind.
 müssen
 dafür sorgen, dass beim Zugriff auf schaden- und betriebsrelevante Daten (Art. 69c
 Bst. b und c) automatisch protokolliert wird, welche Benutzerinnen oder welche
-
-95
-
-30
-
-SR 431.03
-
-Verordnung über die Unfallverhütung
-
-832.30
-
 Benutzer wann auf die Vollzugsdatenbank zugegriffen haben. Die Versicherer
 erhalten auf Anfrage bei der Suva oder dem SECO Auszüge dieser Protokolle.
 Art. 69h
@@ -1995,6 +2017,13 @@ Datenqualität und -berichtigung
 1 Für die Richtigkeit, Aktualität und Vollständigkeit der Daten ist diejenige Stelle
 
 verantwortlich, welche die Daten liefert oder in die Vollzugsdatenbank eingibt.
+
+31
+
+832.30
+
+Kranken- und Unfallversicherung
+
 2 Stellen die Auskunftsberechtigten oder Zugriffsberechtigten fehlerhafte oder nicht
 
 aktuelle Eintragungen fest, so veranlasst das Sekretariat der Koordinationskommission die Berichtigung der entsprechenden Daten.
@@ -2014,12 +2043,6 @@ höchstens vier Jahren verfügt werden.
 3 Das Departement kann nach Anhören der Koordinationskommission und der inter-
 
 essierten Organisationen Vorschriften über die Verhütung von Berufskrankheiten in
-31
-
-832.30
-
-Kranken- und Unfallversicherung
-
 bestimmten Betriebskategorien oder bei bestimmten Arbeitsarten sowie von besonderen in der Person des Arbeitnehmers liegenden Unfallgefahren erlassen.
 
 2. Kapitel: Vorsorgeuntersuchungen
@@ -2041,7 +2064,14 @@ durchführen oder durchführen lassen.
 Befund mit seinem Antrag zur Frage der Eignung des Arbeitnehmers (Art. 78) an
 die Suva. Bestehen Gründe dafür, dass der Arbeitnehmer die gefährdende Arbeit
 sofort aufgeben muss, teilt dies der Arzt der Suva unverzüglich mit.
+
+32
+
+V über die Unfallverhütung
+
 Art. 72
+
+832.30
 
 Eintrittsuntersuchungen
 
@@ -2057,25 +2087,13 @@ stehende Arbeitnehmer, über deren Eignung kein Entscheid vorliegt, müssen spä
 
 Taucherarbeiten vorgesehen sind, müssen sofort gemeldet werden. Die Eintrittsuntersuchung muss vor der Arbeitsaufnahme erfolgen. Der Arbeitnehmer darf nicht bei
 der gefährdenden Arbeit beschäftigt werden, bevor die Suva dazu Stellung bezogen
-hat.96
+hat.100
 4 Die Suva kann auch bei anderen Tätigkeiten und Expositionen die Eintrittsunter-
 
 suchungen vor der Arbeitsaufnahme durchführen lassen oder selbst durchführen,
 wenn bereits kurzdauernde Einsätze zu einer Gefährdung der Arbeitnehmer führen
-96
-
-32
-
-Fassung gemäss Art. 61 der V vom 15. April 2015 über die Sicherheit der
-Arbeitnehmerinnen und Arbeitnehmer bei Arbeiten im Überdruck, in Kraft seit
-1. Jan. 2016 (AS 2015 1187).
-
-Verordnung über die Unfallverhütung
-
-832.30
-
 können oder der Eignungsentscheid für die weitere Ausbildung der Arbeitnehmer
-bedeutsam ist.97
+bedeutsam ist.101
 Art. 73
 
 Kontrolluntersuchungen
@@ -2100,7 +2118,18 @@ Entschädigung
 
 Die Suva vergütet dem Arbeitnehmer die durch arbeitsmedizinische Vorsorgeuntersuchungen entstehenden notwendigen Reise-, Unterkunfts- und Verpflegungskosten sowie, im Rahmen des versicherten Höchstverdienstes (Art. 15 UVG), den
 Lohnausfall.
+100
+
+Fassung gemäss Art. 61 der V vom 15. April 2015 über die Sicherheit der Arbeitnehmerinnen und Arbeitnehmer bei Arbeiten im Überdruck, in Kraft seit
+1. Jan. 2016 (AS 2015 1187).
+101 Eingefügt durch Ziff. I der V vom 1. Juni 1993, in Kraft seit 1. Juli 1993 (AS 1993 1895).
+
+33
+
+832.30
 Art. 76
+
+Kranken- und Unfallversicherung
 
 Kontrollbüchlein
 
@@ -2122,22 +2151,11 @@ Nichterfüllung der Untersuchungspflicht
 1 Wird eine Eintrittsuntersuchung oder eine Kontrolluntersuchung nicht fristgerecht
 
 durchgeführt, so darf der Arbeitnehmer bei der gefährdenden Arbeit nicht beschäftigt oder weiterbeschäftigt werden, solange die Untersuchung nicht nachgeholt worden ist und die Suva zur Eignungsfrage (Art. 78) nicht Stellung genommen hat.
-
-97
-
-Eingefügt durch Ziff. I der V vom 1. Juni 1993, in Kraft seit 1. Juli 1993 (AS 1993 1895).
-
-33
-
-832.30
-
-Kranken- und Unfallversicherung
-
 2 Entzieht sich der Arbeitnehmer einer Vorsorgeuntersuchung und erwirbt er in der
 
 Folge eine damit zusammenhängende Berufskrankheit, verschlimmert sich diese
 oder erleidet er wegen der in seiner Person liegenden Gefährdung einen Berufsunfall, so werden ihm die Geldleistungen nach Artikel 21 Absatz 1 ATSG gekürzt
-oder verweigert.98
+oder verweigert.102
 
 3. Kapitel: Ausschluss gefährdeter Arbeitnehmer
 Art. 78
@@ -2151,9 +2169,22 @@ der Verfügung. Ist der Arbeitnehmer imstande, die Arbeit ohne Bedingungen zu ve
 2 Die Nichteignung kann nur dann verfügt werden, wenn der Arbeitnehmer bei der
 
 weiteren Ausübung seiner bisherigen Tätigkeit einer erheblichen Gefährdung ausgesetzt ist. Sie kann befristet oder dauernd sein. Die Verfügung muss auf die Beratungs- und Entschädigungsmöglichkeiten (Art. 82, 83 und 86) verweisen.
-3 …99
+3 …103
+
+102
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3921).
+103 Aufgehoben durch Art. 140 Abs. 2 der Strahlenschutzverordnung vom 22. Juni 1994, mit
+Wirkung seit 1. Okt. 1994 (AS 1994 1947).
+
+34
+
+V über die Unfallverhütung
 
 Art. 79
+
+832.30
 
 Meldepflicht
 
@@ -2177,26 +2208,11 @@ Schutz seiner Gesundheit auferlegten Verpflichtungen einzuhalten.
 3 Lautet eine Verfügung auf befristete oder dauernde Nichteignung, so darf der
 
 Arbeitnehmer die gefährdende Arbeit nicht oder nicht vor Ablauf der angesetzten
-
-98
-99
-
-34
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3921).
-Aufgehoben durch Art. 140 Abs. 2 der Strahlenschutzverordnung vom 22. Juni 1994, mit
-Wirkung seit 1. Okt. 1994 (AS 1994 1947).
-
-Verordnung über die Unfallverhütung
-
-832.30
-
 Frist aufnehmen. Ist er bereits mit einer solchen Arbeit beschäftigt, so muss er sie
 auf den von der Suva festgesetzten Zeitpunkt verlassen.
 4 Der Arbeitgeber ist für den Vollzug der Verfügung mitverantwortlich.
 
-Art. 81100
+Art. 81104
 
 Nichtbefolgung einer Verfügung
 
@@ -2213,11 +2229,23 @@ Der von einer Arbeit befristet oder dauernd ausgeschlossene Arbeitnehmer kann vo
 der Suva persönliche Beratung beanspruchen. Die Suva hat ihn über die praktische
 Tragweite des Ausschlusses umfassend zu informieren und ihm die Stellen bekannt
 zu geben, an die er sich bei der Suche eines geeigneten Arbeitsplatzes wenden kann.
-Art. 82a101
+
+104
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3921).
+
+35
+
+832.30
+
+Kranken- und Unfallversicherung
+
+Art. 82a105
 
 Gebühren
 
-Die Regelung gemäss Artikel 72a der Verordnung vom 20. Dezember 1982102 über
+Die Regelung gemäss Artikel 72a der Verordnung vom 20. Dezember 1982106 über
 die Unfallversicherung gilt sinngemäss.
 
 2. Abschnitt: Übergangstaggeld
@@ -2230,21 +2258,6 @@ vom Versicherer ein Übergangstaggeld, wenn er wegen des Ausschlusses für kurze
 Zeit in erhebliche erwerbliche Schwierigkeiten gerät, insbesondere wenn er seinen
 Arbeitsplatz unverzüglich verlassen muss und keinen Lohn mehr beanspruchen
 kann.
-
-100
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3921).
-101 Eingefügt durch Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3921).
-102 SR 832.202
-
-35
-
-832.30
-
-Kranken- und Unfallversicherung
-
 Art. 84
 
 Höhe und Dauer
@@ -2259,7 +2272,7 @@ Art. 85
 Auszahlung
 
 1 Das Übergangstaggeld wird monatlich im Nachhinein ausbezahlt.
-2 …103
+2 …107
 
 3. Abschnitt: Übergangsentschädigung
 Art. 86
@@ -2271,9 +2284,23 @@ Anspruch
 nur als bedingt geeignet erklärt worden ist, erhält vom Versicherer eine Übergangsentschädigung, wenn er:
 a.
 
+105
+
 durch die Verfügung trotz persönlicher Beratung, trotz Bezuges von Übergangstaggeld und trotz des ihm zumutbaren Einsatzes, den ökonomischen
 Nachteil auf dem Arbeitsmarkt wettzumachen, in seinem wirtschaftlichen
 Fortkommen erheblich beeinträchtigt bleibt;
+
+Eingefügt durch Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3921).
+106 SR 832.202
+107 Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003
+(AS 2002 3921).
+
+36
+
+V über die Unfallverhütung
+
+832.30
 
 b.
 
@@ -2296,19 +2323,7 @@ wird die Frist um die Dauer der Verhinderung verlängert.
 
 Absatz 1 Buchstabe b festgesetzten Dauer von 300 Tagen verrichtet, weil dies angesichts der Art dieser Arbeit praktisch ausgeschlossen war, so hat er trotzdem Anspruch auf die Übergangsentschädigung, wenn er die Arbeit regelmässig ausgeübt
 hat.
-
-103
-
-36
-
-Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003
-(AS 2002 3921).
-
-Verordnung über die Unfallverhütung
-
 Art. 87
-
-832.30
 
 Höhe und Dauer
 
@@ -2323,11 +2338,22 @@ Berufskrankheit, die mit der in der Verfügung bezeichneten Arbeit zusammenhäng
 so kann die Übergangsentschädigung an diese Leistungen ganz oder teilweise angerechnet werden.
 3 Die Übergangsentschädigung wird während höchstens vier Jahren ausgerichtet.
 
-Art. 88104
+Art. 88108
 
 Auszahlung
 
 Die Übergangsentschädigung wird monatlich im Voraus entrichtet.
+
+108
+
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
+
+37
+
+832.30
+
+Kranken- und Unfallversicherung
 
 4. Abschnitt:
 Kürzung des Übergangstaggeldes oder der Übergangsentschädigung
@@ -2335,10 +2361,10 @@ Art. 89
 1 Trifft das Übergangstaggeld oder die Übergangsentschädigung mit anderen Sozial-
 
 versicherungsleistungen zusammen, so wird es oder sie nach Artikel 69 ATSG
-gekürzt.105
+gekürzt.109
 2 Die Übergangsentschädigung wird nach Artikel 21 Absätze 1 und 4 ATSG gekürzt
 
-oder verweigert, wenn der Berechtigte seine Stellung auf dem Arbeitsmarkt verschlechtert hat, indem er:106
+oder verweigert, wenn der Berechtigte seine Stellung auf dem Arbeitsmarkt verschlechtert hat, indem er:110
 a.
 
 die Vorschriften über die arbeitsmedizinischen Vorsorgeuntersuchungen
@@ -2352,21 +2378,6 @@ c.
 
 die Auflagen einer bedingten Eignungsverfügung nicht eingehalten hat.
 
-104
-
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
-(AS 2001 1393).
-105 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3921).
-106 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3921).
-
-37
-
-832.30
-
-Kranken- und Unfallversicherung
-
 Fünfter Titel: Finanzierung
 1. Kapitel: Arbeitssicherheit
 Art. 90
@@ -2379,6 +2390,9 @@ Art. 91
 Durch den Prämienzuschlag gedeckte Kosten
 
 Folgende Kosten werden aus dem Prämienzuschlag für die Verhütung von Berufsunfällen und Berufskrankheiten (Art. 87 UVG) gedeckt:
+
+109
+
 a.
 
 die Kosten der Durchführungsorgane des ArG für ihre nach dieser Verordnung ausgeübte Aufsicht über die Anwendung der Vorschriften über die Arbeitssicherheit in den Betrieben, ausgenommen die Kosten des Plangenehmigungs- und Betriebsbewilligungsverfahrens (Art. 7 und 8 ArG);
@@ -2389,6 +2403,17 @@ die Kosten der Suva für:
 1. ihre nach dieser Verordnung und anderen bundesrechtlichen Vorschriften entfaltete Tätigkeit im Bereich der Arbeitssicherheit,
 2. das Sekretariat der Koordinationskommission,
 3. die Verwaltung des Prämienzuschlages für die Verhütung von Berufsunfällen und Berufskrankheiten;
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3921).
+110 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3921).
+
+38
+
+V über die Unfallverhütung
+
+832.30
 
 c.
 
@@ -2403,9 +2428,9 @@ e.
 
 die Kosten der Versicherer für die Erfüllung besonderer Aufträge der Koordinationskommission;
 
-f.107 die Kosten der Durchführungsorgane für die Vollzugsaufgaben des Bundesgesetzes vom 12. Juni 2009108 über die Produktesicherheit im Bereich der
+f.111 die Kosten der Durchführungsorgane für die Vollzugsaufgaben des Bundesgesetzes vom 12. Juni 2009112 über die Produktesicherheit im Bereich der
 Arbeitssicherheit.
-Art. 92109
+Art. 92113
 
 Verwendung der Prämienzuschläge
 
@@ -2415,22 +2440,6 @@ Koordinationskommission.
 2 Die Suva verwaltet die Prämienzuschläge im Auftrag der Koordinationskommis-
 
 sion und führt darüber eine gesonderte Rechnung. Diese ist dem Bundesrat mit
-
-107
-
-Eingefügt durch Ziff. II 1 der V vom 27. März 2002 (AS 2002 853). Fassung gemäss
-Anhang 4 Ziff. II 9 der V vom 19. Mai 2010 über die Produktesicherheit, in Kraft seit
-1. Juli 2010 (AS 2010 2583).
-108 SR 930.11
-109 Fassung gemäss Anhang Ziff. 2 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 4393).
-
-38
-
-Verordnung über die Unfallverhütung
-
-832.30
-
 einem Bericht alljährlich bis Ende Juni des folgenden Jahres zur Genehmigung zu
 unterbreiten.
 3 Die Einzelheiten der Verwaltung werden in einem Vertrag zwischen der Koordina-
@@ -2463,7 +2472,21 @@ Festsetzung des Prämienzuschlages
 
 Der Bundesrat setzt den Prämienzuschlag in einer besonderen Verordnung fest. Der
 Zuschlag wird in der Regel alle fünf Jahre den Verhältnissen angepasst.
+111
+
+Eingefügt durch Ziff. II 1 der V vom 27. März 2002 (AS 2002 853). Fassung gemäss
+Anhang 4 Ziff. II 9 der V vom 19. Mai 2010 über die Produktesicherheit, in Kraft seit
+1. Juli 2010 (AS 2010 2583).
+112 SR 930.11
+113 Fassung gemäss Anhang Ziff. 2 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 4393).
+
+39
+
+832.30
 Art. 95
+
+Kranken- und Unfallversicherung
 
 Überweisung des Prämienzuschlages
 
@@ -2488,13 +2511,6 @@ tungen nach der Vergütungsordnung (Art. 54) den betreffenden Durchführungsorga
 3 Die Koordinationskommission kann die Abrechnungen der Durchführungsorgane
 
 revidieren oder durch eine Revisionsstelle revidieren lassen.
-
-39
-
-832.30
-
-Kranken- und Unfallversicherung
-
 Art. 97
 
 Befreiung vom Prämienzuschlag
@@ -2521,7 +2537,14 @@ Festsetzung des Prämienzuschlages
 
 Der Bundesrat setzt den Prämienzuschlag in einer besonderen Verordnung fest. Der
 Zuschlag wird in der Regel alle fünf Jahre den Verhältnissen angepasst.
+
+40
+
+V über die Unfallverhütung
+
 Art. 100
+
+832.30
 
 Verwendung des Prämienzuschlages
 
@@ -2544,21 +2567,10 @@ Nichtberufsunfällen für die BfU.
 2 Die Versicherer rechnen über die Verwendung des Prämienzuschlages gesondert
 ab.
 
-Art. 101110
-
-110
-
-40
-
-Aufgehoben durch Ziff. I der V vom 22. Nov. 2000, mit Wirkung seit 1. Jan. 2001
-(AS 2000 2917).
-
-Verordnung über die Unfallverhütung
-
-832.30
+Art. 101114
 
 Sechster Titel: …
-Art. 102 und 103111
+Art. 102 und 103115
 
 Siebter Titel: Schlussbestimmungen
 Art. 104
@@ -2575,54 +2587,45 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Verordnung vom 23. Dezember 1960112 über die Verhütung von Berufskrankheiten;
+die Verordnung vom 23. Dezember 1960116 über die Verhütung von Berufskrankheiten;
 
 b.
 
-die Verordnung vom 8. Mai 1968113 über die Koordination der Durchführung des Kranken- und Unfallversicherungsgesetzes und des Arbeitsgesetzes
+die Verordnung vom 8. Mai 1968117 über die Koordination der Durchführung des Kranken- und Unfallversicherungsgesetzes und des Arbeitsgesetzes
 auf dem Gebiete der Verhütung von Unfällen und Berufskrankheiten;
+
+114
+
+Aufgehoben durch Ziff. I der V vom 22. Nov. 2000, mit Wirkung seit 1. Jan. 2001
+(AS 2000 2917).
+115 Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003
+(AS 2002 3921).
+116 [AS 1960 1660]
+117 [AS 1968 617]
+
+41
+
+832.30
+
+Kranken- und Unfallversicherung
 
 c.
 
-die Verfügung vom 9. Februar 1970114 des Eidgenössischen Departementes
+die Verfügung vom 9. Februar 1970118 des Eidgenössischen Departementes
 des Innern über die Durchführung der Unfallverhütung in der Landwirtschaft;
 
 d.
 
-die Verfügung des Eidgenössischen Departementes des Innern vom 14. Januar 1965115 betreffend Zusammensetzung und Entschädigung der gemäss
+die Verfügung des Eidgenössischen Departementes des Innern vom 14. Januar 1965119 betreffend Zusammensetzung und Entschädigung der gemäss
 Artikel 22 der Verordnung II vom 3. Dezember 1917 über die Unfallversicherung zu bestellenden technischen Kommission.
 
 Art. 106
 
 Änderung bisherigen Rechts
 
-…116
-Art. 107117
-
-111
-112
-113
-114
-115
-116
-117
-
-Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003
-(AS 2002 3921).
-[AS 1960 1660]
-[AS 1968 617]
-[AS 1970 283]
-[AS 1965 81]
-Die Änderungen können unter AS 1983 1968 konsultiert werden.
-Aufgehoben durch Ziff. I der V vom 1. April 2015, mit Wirkung seit 1. Okt. 2015
-(AS 2015 1091).
-
-41
-
-832.30
+…120
+Art. 107121
 Art. 108
-
-Kranken- und Unfallversicherung
 
 Übergangsbestimmungen
 
@@ -2630,7 +2633,7 @@ Kranken- und Unfallversicherung
 
 schen Weisungen sowie die rechtskräftigen Verfügungen über die Unterstellung von
 Betrieben unter die Vorschriften über die medizinischen Vorbeugungsmassnahmen
-der Verordnung vom 23. Dezember 1960118 über die Verhütung von Berufskrankheiten behalten ihre Gültigkeit. Das gleiche gilt für die Entscheide über Eignung
+der Verordnung vom 23. Dezember 1960122 über die Verhütung von Berufskrankheiten behalten ihre Gültigkeit. Das gleiche gilt für die Entscheide über Eignung
 oder Nichteignung.
 2 Bestehende Gebäude und andere Konstruktionen sowie bestehende technische Ein-
 
@@ -2649,14 +2652,36 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1984 in Kraft.
 
-Schlussbestimmung der Änderung vom 1. Juni 1993119
-Die Koordinationskommission berichtet innerhalb eines Jahres nach Inkrafttreten
-dieser Änderung dem Departement über die Erarbeitung der Richtlinien nach Artikel 11b.
-
 118
 119
+120
+121
+
+[AS 1970 283]
+[AS 1965 81]
+Die Änderungen können unter AS 1983 1968 konsultiert werden.
+Aufgehoben durch Ziff. I der V vom 1. April 2015, mit Wirkung seit 1. Okt. 2015
+(AS 2015 1091).
+122 [AS 1960 1660]
 
 42
 
-[AS 1960 1660]
+V über die Unfallverhütung
+
+832.30
+
+Schlussbestimmung der Änderung vom 1. Juni 1993123
+Die Koordinationskommission berichtet innerhalb eines Jahres nach Inkrafttreten
+dieser Änderung dem Departement über die Erarbeitung der Richtlinien nach Artikel 11b.
+
+123
+
 AS 1993 1895
+
+43
+
+832.30
+
+44
+
+Kranken- und Unfallversicherung
