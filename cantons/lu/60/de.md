@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "60"
 title: "Verordnung über die Erteilung des Fähigkeitszeugnisses als Gemeindeschreiber oder als Gemeindeschreiberin"
 lang: "de"
-version: "2014-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/60/versions/2258/show_as_json"
+version: "2017-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/60/versions/3036/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9823"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Erteilung des Fähigkeitszeugnisses als Gemeindeschreiber oder als Gemeindeschreiberin
 
-vom 05.06.2007 (Stand 01.01.2014)
+vom 05.06.2007 (Stand 01.04.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -65,7 +65,7 @@ beschliesst:
 
 <sup>2</sup> Die Kommission konstituiert sich mit Ausnahme des Präsidenten oder der Präsidentin selbst.
 
-<sup>3</sup> Das Sekretariat besorgt die Dienststelle Gemeinden, Handelsregister und Staatsarchiv des Kantons Luzern.
+<sup>3</sup> Das Sekretariat besorgt das Departementssekretariat des Justiz- und Sicherheitsdepartementes. \*
 
 ###### § 5 Aufgaben der Prüfungskommission
 
@@ -103,6 +103,7 @@ G 2007 184
 | § 2 Abs. 1 | 14.12.2010 | 01.07.2011 | geändert | G 2010 344 |
 | § 2 Abs. 1, b. | 14.12.2010 | 01.07.2011 | geändert | G 2010 344 |
 | § 3 | 14.12.2010 | 01.07.2011 | geändert | G 2010 344 |
+| § 4 Abs. 3 | 14.03.2017 | 01.04.2017 | geändert | G 2017-049 |
 | § 5 Abs. 1 | 14.12.2010 | 01.07.2011 | geändert | G 2010 344 |
 | § 7 | 14.12.2010 | 01.07.2011 | geändert | G 2010 344 |
 
@@ -118,6 +119,7 @@ G 2007 184
 | 14.12.2010 | 01.07.2011 | § 3 | geändert | G 2010 344 |
 | 14.12.2010 | 01.07.2011 | § 5 Abs. 1 | geändert | G 2010 344 |
 | 14.12.2010 | 01.07.2011 | § 7 | geändert | G 2010 344 |
+| 14.03.2017 | 01.04.2017 | § 4 Abs. 3 | geändert | G 2017-049 |
 
 [^1]: SRL Nr. 150
 [^2]: SRL Nr. 40
