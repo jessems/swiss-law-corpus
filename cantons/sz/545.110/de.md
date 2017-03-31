@@ -3,14 +3,17 @@ jurisdiction: "SZ"
 number: "545.110"
 title: "Ruhetagsgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/85098/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/85100/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17255"
 format: "pdf"
 ---
 
 545.110
-Ruhetagsgesetz 1
+Ruhetagsgesetz
+
+1
+
 (Vom 21. November 2001)
 
 Der Kantonsrat des Kantons Schwyz,
@@ -62,12 +65,12 @@ Der Gemeinderat kann aus wichtigen Gründen an Gemeindefeiertagen weitere
 Ausnahmen bewilligen.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2018
 
 1
 
 545.110
-§4
+§44
 
 Hohe Feiertage
 
@@ -75,7 +78,7 @@ An hohen Feiertagen sind überdies untersagt:
 1. Umzüge nicht religiöser Art;
 2. Märkte, Schaustellungen und Zirkusveranstaltungen;
 3. Konzert-, Tanz-, Theater- Film- und Messeveranstaltungen sowie Schiessübungen, die nicht in geschlossenen Räumen stattfinden;
-4. Betrieb von Spielbanken und Spielsalons;
+4. Betrieb von Spielsalons;
 5. Betrieb von Autowaschanlagen.
 §5
 
@@ -98,7 +101,7 @@ Vollzug
 
 Der Regierungsrat erlässt Ausführungsbestimmungen und übt die Aufsicht über
 den Vollzug dieses Gesetzes aus.
-§74
+§75
 
 Strafbestimmung
 
@@ -111,18 +114,18 @@ c) wer ein Verkaufsgeschäft an öffentlichen Ruhetagen unbefugterweise offen
 hält (§ 5).
 2
 Widerrechtliche Gewinne sind nach den Bestimmungen des Schweizerischen
-Strafgesetzbuches 5 einzuziehen.
+Strafgesetzbuches 6 einzuziehen.
 1
 
 §8
 
 Änderung bisherigen Rechts
 
-Die Verordnung über die öffentlichen Ruhetage vom 5. Februar 1981 6 wird
+1
+Die Verordnung über die öffentlichen Ruhetage vom 5. Februar 1981 7 wird
 aufgehoben.
 2
-Die Verordnung über die gewerbsmässige Verwendung von Spiel- und Unterhaltungsautomaten vom 18. September 1980 7 wird wie folgt geändert:
-1
+Die Verordnung über die gewerbsmässige Verwendung von Spiel- und Unterhaltungsautomaten vom 18. September 1980 8 wird wie folgt geändert:
 
 § 9 Abs. 2
 2
@@ -130,7 +133,7 @@ Am Karfreitag, Ostersonntag, Pfingstsonntag, Eidgenössischen Bettag, Allerheili
 2
 
 545.110
-§98
+§99
 
 Referendum, Publikation, Inkrafttreten
 
@@ -138,31 +141,33 @@ Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfa
 2
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens. 9
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens. 10
 1
 
 1
 
 Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: Abl
-2001 1904 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+2001 1904 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 14. Dezember 2016 (GS 24-92).
 2
 SR 822.11.
 3
 SR 822.112.
 4
-Abs. 1 Einleitungssatz in der Fassung vom 17. Dezember 2013.
+Ziff. 4 in der Fassung vom 14. Dezember 2016.
 5
-SR 311.0.
+Abs. 1 Einleitungssatz in der Fassung vom 17. Dezember 2013.
 6
-GS 17-301.
+SR 311.0.
 7
-SRSZ 542.110.
+GS 17-301.
 8
-Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+SRSZ 542.110.
 9
+Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+10
 1. Januar 2002 (Abl 2002 54); Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl
-2013 2974) in Kraft getreten.
+2013 2974) und vom 14. Dezember 2016 am 1. April 2017 (Abl 2017 530) in Kraft getreten.
 
-SRSZ 1.1.2015
+SRSZ 1.2.2018
 
 3
