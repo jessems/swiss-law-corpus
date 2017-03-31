@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "60"
 title: "Verordnung über die Erteilung des Fähigkeitszeugnisses als Gemeindeschreiber oder als Gemeindeschreiberin"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/52105/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/52106/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9823"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 60
 Verordnung
 über die Erteilung des Fähigkeitszeugnisses als
 Gemeindeschreiber oder als Gemeindeschreiberin
-vom 5. Juni 2007 (Stand 1. Januar 2014)
+vom 5. Juni 2007 (Stand 1. April 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 31 Absatz 3 des Gemeindegesetzes vom 4. Mai 2004 1,
@@ -114,7 +114,9 @@ Gemeindeschreiber oder Gemeindeschreiberin sein.
 
 Die Kommission konstituiert sich mit Ausnahme des Präsidenten oder der Präsidentin
 selbst.
+3
 
+Das Sekretariat besorgt das Departementssekretariat des Justiz- und Sicherheitsdepartementes. *
 2
 
 SRL Nr. 40
@@ -122,11 +124,6 @@ SRL Nr. 40
 Nr. 60
 
 3
-
-3
-
-Das Sekretariat besorgt die Dienststelle Gemeinden, Handelsregister und Staatsarchiv
-des Kantons Luzern.
 
 § 5
 
@@ -185,6 +182,7 @@ Erlass
 § 2 Abs. 1
 § 2 Abs. 1, b.
 §3
+§ 4 Abs. 3
 § 5 Abs. 1
 §7
 
@@ -195,6 +193,7 @@ Beschlussdatum
 14.12.2010
 14.12.2010
 14.12.2010
+14.03.2017
 14.12.2010
 14.12.2010
 
@@ -205,6 +204,7 @@ Inkrafttreten
 01.07.2011
 01.07.2011
 01.07.2011
+01.04.2017
 01.07.2011
 01.07.2011
 
@@ -212,6 +212,7 @@ Inkrafttreten
 Erstfassung
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -225,6 +226,7 @@ G 2010 344
 G 2010 344
 G 2010 344
 G 2010 344
+G 2017-049
 G 2010 344
 G 2010 344
 
@@ -242,6 +244,7 @@ Beschlussdatum
 14.12.2010
 14.12.2010
 14.12.2010
+14.03.2017
 
 Inkrafttreten
 01.07.2007
@@ -252,6 +255,7 @@ Inkrafttreten
 01.07.2011
 01.07.2011
 01.07.2011
+01.04.2017
 
 Element
 Erlass
@@ -262,11 +266,13 @@ Erlass
 §3
 § 5 Abs. 1
 §7
+§ 4 Abs. 3
 
 Änderung
 Erstfassung
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -282,3 +288,4 @@ G 2010 344
 G 2010 344
 G 2010 344
 G 2010 344
+G 2017-049
