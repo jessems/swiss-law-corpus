@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/79367/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/79369/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 1. Januar 2017)
+vom 4. Januar 2011 (Stand 1. April 2017)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -157,10 +157,12 @@ Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
+Anhang 2
 Anhang 3
 Anhang 3
 Anhang 3
 Anhang 4
+Anhang 5
 Anhang 5
 Anhang 5
 Anhang 7
@@ -182,6 +184,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 46–2
@@ -189,12 +193,14 @@ nGS-Fundstelle
 2015-042
 2015-041
 2016-001
+2017-023
 2013-001
 2016-025
 2016-056
 2015-020
 2015-019
 2016-055
+2017-023
 2013-016
 2016-055
 2017-008
@@ -205,12 +211,14 @@ Erlassdatum
 09.12.2014
 09.12.2014
 08.12.2015
+14.03.2017
 11.06.2013
 15.12.2015
 19.04.2016
 03.02.2015
 27.01.2015
 17.05.2016
+14.03.2017
 08.10.2013
 17.05.2016
 22.11.2016
@@ -221,12 +229,14 @@ Vollzugsbeginn
 01.01.2015
 01.01.2015
 01.01.2016
+01.04.2017
 01.07.2013
 01.01.2016
 01.05.2016
 01.01.2015
 01.01.2015
 01.06.2016
+01.04.2017
 01.11.2013
 01.06.2016
 01.01.2017
@@ -246,6 +256,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 46–2
@@ -262,6 +274,8 @@ nGS-Fundstelle
 2016-055
 2016-055
 2017-008
+2017-023
+2017-023
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -279,6 +293,8 @@ Erlassdatum
 17.05.2016
 17.05.2016
 22.11.2016
+14.03.2017
+14.03.2017
 
 4
 
@@ -297,6 +313,8 @@ Vollzugsbeginn
 01.06.2016
 01.06.2016
 01.01.2017
+01.04.2017
+01.04.2017
 
 Bestimmung
 Erlass
@@ -313,6 +331,8 @@ Anhang 3
 Anhang 5
 Anhang 7
 Anhang 7
+Anhang 2
+Anhang 5
 
 141.41
 Anhang
@@ -781,6 +801,31 @@ Abteilungsleiter des
 Amtes für Natur,
 Jagd und Fischerei
 
+VD.A.118
+
+Volkswirtschaftsdepartement
+
+Lotteriebewilligungen und Abtretung
+von Kontingenten,
+Zustimmung
+zu einer Tombola
+und zu einem
+Vorverkauf
+
+Art. 3 und 10
+Abs. 2, Art. 12bis
+Abs. 2 und Art. 13bis
+Abs. 2 der Vollzugsverordnung zur
+Gesetzgebung
+über die Lotterien
+und die gewerbsmässigen Wetten
+
+Leiterin oder Leiter
+sowie juristische
+Mitarbeiterinnen
+und Mitarbeiter
+des departementalen Rechtsdienstes
+
 Plan- und
 Betriebsbewilligung
 
@@ -805,11 +850,13 @@ Nr.
 Zuständige
 Dienststelle
 
-VD.B.01.01 8 Amt für
+VD.B.01.01 9 Amt für
 Wirtschaft
 und Arbeit
 
-8	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
+8	Eingefügt durch Abschnitt II Ziff. 1 des XI. Nachtrags zum Geschäftsreglement der Regierung
+und der Staatskanzlei vom 14. März 2017, nGS 2017-023 (sGS 141.3).
+9	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
 Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
 
 141.41
@@ -827,7 +874,7 @@ Umschreibung
 
 Grundlage
 
-VD.B.01.02 9 Amt für
+VD.B.01.02 10 Amt für
 Wirtschaft
 und Arbeit
 
@@ -851,7 +898,7 @@ Sachbearbeiter
 der Abteilung
 Arbeitsinspektorat
 
-VD.B.01.03 10 Amt für
+VD.B.01.03 11 Amt für
 Wirtschaft
 und Arbeit
 
@@ -874,7 +921,7 @@ Sachbearbeiter
 der Abteilung
 Arbeitsinspektorat
 
-VD.B.01.04 11 Amt für
+VD.B.01.04 12 Amt für
 Wirtschaft
 und Arbeit
 
@@ -896,7 +943,7 @@ Sachbearbeiter
 der Abteilung
 Arbeitsinspektorat
 
-VD.B.01.05 12 Amt für
+VD.B.01.05 13 Amt für
 Wirtschaft
 und Arbeit
 
@@ -916,13 +963,13 @@ Sachbearbeiterin
 oder Sachbearbeiter des Bereichs
 Support
 
-9	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
-Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
 10	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
 Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
 11	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
 Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
-12	Geändert durch Art. 3 der Verordnung zur Bundesgesetzgebung über Risikoaktivitäten vom
+12	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
+Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
+13	Geändert durch Art. 3 der Verordnung zur Bundesgesetzgebung über Risikoaktivitäten vom
 3. Dezember 2013, nGS 2014-020 (sGS 559.11).
 
 141.41
@@ -940,7 +987,7 @@ Umschreibung
 
 Grundlage
 
-VD.B.01.06 13 Amt für
+VD.B.01.06 14 Amt für
 Wirtschaft
 und Arbeit
 
@@ -963,7 +1010,7 @@ und Leiterin oder
 Leiter des Bereichs
 Support
 
-VD.B.01.07 14 Amt für
+VD.B.01.07 15 Amt für
 Wirtschaft
 und Arbeit
 
@@ -990,7 +1037,7 @@ vom Hauptabteilungsleiter bezeichnete Sachbearbei­
 terin oder bezeichneter Sachbearbeiter der Abteilung
 Arbeitsmarkt
 
-VD.B.01.08 15 Amt für
+VD.B.01.08 16 Amt für
 Wirtschaft
 und Arbeit
 (als kantonale
@@ -1019,7 +1066,7 @@ Sachbearbeiter
 der Abteilung
 Arbeitsmarkt
 
-VD.B.01.09 16 Amt für
+VD.B.01.09 17 Amt für
 Wirtschaft
 und Arbeit
 
@@ -1040,11 +1087,11 @@ Sachbearbeiterin
 oder Sachbearbeiter des Bereichs
 Support
 
-13	Geändert durch Art. 3 der Verordnung zur Bundesgesetzgebung über Risikoaktivitäten vom
+14	Geändert durch Art. 3 der Verordnung zur Bundesgesetzgebung über Risikoaktivitäten vom
 3. Dezember 2013, nGS 2014-020 (sGS 559.11).
-14	Geändert durch V. Nachtrag vom 8. Dezember 2015, nGS 2016-001.
-15	Geändert durch V. Nachtrag vom 8. Dezember 2015, nGS 2016-001.
-16	Eingefügt durch Art. 3 der Verordnung zur Bundesgesetzgebung über Risikoaktivitäten vom
+15	Geändert durch V. Nachtrag vom 8. Dezember 2015, nGS 2016-001.
+16	Geändert durch V. Nachtrag vom 8. Dezember 2015, nGS 2016-001.
+17	Eingefügt durch Art. 3 der Verordnung zur Bundesgesetzgebung über Risikoaktivitäten vom
 3. Dezember 2013, nGS 2014-020 (sGS 559.11).
 
 141.41
@@ -1062,7 +1109,7 @@ Umschreibung
 
 Grundlage
 
-VD.B.01.10 17 Amt für
+VD.B.01.10 18 Amt für
 Wirtschaft
 und Arbeit
 
@@ -1089,7 +1136,7 @@ Sachbearbeiter
 der Abteilung
 Arbeitsmarkt
 
-VD.B.02.01 18 Amt für
+VD.B.02.01 19 Amt für
 Wirtschaft
 und Arbeit
 (als kantonale
@@ -1122,8 +1169,8 @@ der Abteilung
 Logistik arbeitsmarktlicher
 Massnahmen
 
-17 Eingefügt durch V. Nachtrag vom 8. Dezember 2015, nGS 2016-001.
-18	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
+18 Eingefügt durch V. Nachtrag vom 8. Dezember 2015, nGS 2016-001.
+19	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
 Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
 
 141.41
@@ -1159,7 +1206,7 @@ Rechtsdienstes
 
 (Fortsetzung)
 
-VD.B.02.02 19 Amt für
+VD.B.02.02 20 Amt für
 Wirtschaft
 und Arbeit
 (als kantonale
@@ -1182,7 +1229,7 @@ Leiterin oder Leiter
 des Rechtsdienstes:
 kollektiv zu zweien
 
-VD.B.02.03 20 Amt für
+VD.B.02.03 21 Amt für
 Wirtschaft
 und Arbeit
 
@@ -1208,9 +1255,9 @@ private Vermittler
 der Abteilung
 RAV-Koordination
 
-19	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
-Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
 20	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
+Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
+21	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
 Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
 
 141.41
@@ -1261,7 +1308,7 @@ Regionalförsterin
 oder
 Regionalförster
 
-VD.B.04.01 21 Landwirtschaftsamt
+VD.B.04.01 22 Landwirtschaftsamt
 
 Vollzug der
 Direktzahlungsverordnung
@@ -1273,7 +1320,7 @@ Leiterin oder
 Leiter der Abteilung
 Direktzahlungen
 
-VD.B.04.02 22 Landwirtschaftsamt
+VD.B.04.02 23 Landwirtschaftsamt
 
 Vollzug der Einzelkulturbeitrags­
 verordnung
@@ -1285,7 +1332,7 @@ Leiterin oder
 Leiter der Abteilung
 Direktzahlungen
 
-VD.B.04.03 23 …
+VD.B.04.03 24 …
 
 …
 
@@ -1293,7 +1340,7 @@ VD.B.04.03 23 …
 
 …
 
-VD.B.04.04 24 Landwirtschaftsamt
+VD.B.04.04 25 Landwirtschaftsamt
 
 Vollzug der Landwirtschaftlichen
 Begriffsverordnung
@@ -1323,10 +1370,10 @@ Bodenrecht
 
 Landwirtschaftsamt
 
-21	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
 22	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
-23	Aufgehoben durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
-24	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+23	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+24	Aufgehoben durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+25	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
 
 141.41
 Angelegenheit
@@ -1404,7 +1451,7 @@ oder Sachbearbeiter des Bereichs
 landwirtschaftliche
 Pacht
 
-VD.B.04.09 25 Landwirtschaftsamt
+VD.B.04.09 26 Landwirtschaftsamt
 
 Grundbuchanmerkungen bei
 Strukturverbesserungen: Bodenverbesserungen
@@ -1418,7 +1465,7 @@ Leiterin oder Leiter
 der Abteilung
 Strukturverbesserungen und BGBB
 
-VD.B.04.10 26 Landwirtschaftsamt
+VD.B.04.10 27 Landwirtschaftsamt
 
 Grundbuchanmerkungen bei
 Strukturverbesserungen: Landwirtschaftliche Gebäude
@@ -1436,8 +1483,8 @@ oder Sachbearbeiter des Bereichs
 bäuerliches
 Bodenrecht
 
-25	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
 26	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+27	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
 
 141.41
 Angelegenheit
@@ -1454,7 +1501,7 @@ Umschreibung
 
 Grundlage
 
-VD.B.04.11 27 Landwirtschaftsamt
+VD.B.04.11 28 Landwirtschaftsamt
 
 Vollzug des
 Pflanzenschutzes
@@ -1475,7 +1522,7 @@ Leiter der
 Fachstelle für
 Pflanzenschutz
 
-VD.B.04.12 28 Landwirtschaftsamt
+VD.B.04.12 29 Landwirtschaftsamt
 
 Vollzug des Pflanzenschutzes im Bereich
 Landwirtschaft und
@@ -1557,8 +1604,8 @@ des Amtes für
 Natur, Jagd und
 Fischerei
 
-27	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
 28	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+29	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
 
 141.41
 Angelegenheit
@@ -1575,7 +1622,7 @@ Umschreibung
 
 Grundlage
 
-VD.B.05.02 29 Amt für Natur,
+VD.B.05.02 30 Amt für Natur,
 Jagd und
 Fischerei
 
@@ -1599,7 +1646,7 @@ für Natur, Jagd und
 Fischerei
 
 VD.B.05.02.01 Amt für Natur,
-30
+31
 Jagd und
 Fischerei
 
@@ -1616,7 +1663,7 @@ Fischerei des Amtes
 für Natur, Jagd und
 Fischerei
 
-VD.B.05.03 31 Amt für Natur,
+VD.B.05.03 32 Amt für Natur,
 Jagd und
 Fischerei
 
@@ -1645,7 +1692,7 @@ und Landschaft des
 Amtes für Natur,
 Jagd und Fischerei
 
-VD.B.05.04 32 Amt für Natur,
+VD.B.05.04 33 Amt für Natur,
 Jagd und
 Fischerei
 
@@ -1667,13 +1714,13 @@ und Landschaft des
 Amtes für Natur,
 Jagd und Fischerei
 
-29	Geändert durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
+30	Geändert durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
 vom 9. Dezember 2014, nGS 2015-042.
-30	Eingefügt durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
+31	Eingefügt durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
 vom 9. Dezember 2014, nGS 2015-042.
-31	Geändert durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
+32	Geändert durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
 vom 9. Dezember 2014, nGS 2015-042.
-32	Eingefügt durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
+33	Eingefügt durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
 vom 9. Dezember 2014, nGS 2015-042.
 
 141.41
@@ -3352,42 +3399,29 @@ Anhang
 Ermächtigte Mitarbeiterinnen und Mitarbeiter nach Art. 27
 des Staatsverwaltungsgesetzes vom 16. Juni 1994 1
 Finanzdepartement (FD)
-Angelegenheit
+Nr.
+
 Zuständige
 Dienststelle
 
-Nr.
+Angelegenheit
+Umschreibung
+
+Grundlage
 
 Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-Umschreibung
+FD.A.01 2
 
-Grundlage
+…
 
-FD.A.01
+…
 
-Finanzdepartement
+…
 
-Lotteriebewilligungen und Abtretung
-von Kontingenten,
-Zustimmung
-zu einer Tombola
-und zu einem
-Vorverkauf
-
-Art. 3 und 10
-Generalsekretärin
-Abs. 2, Art. 12bis
-oder
-Abs. 2 und
-Generalsekretär
-Art. 13bis Abs. 2 der
-Vollzugsverordnung zur
-Gesetzgebung
-über die Lotterien
-und die gewerbsmässigen Wetten
+…
 
 FD.A.02
 
@@ -3405,7 +3439,7 @@ gegen Urteile
 Leiterin oder
 Leiter des Rechtsdienstes
 
-FD.A.03 2
+FD.A.03 3
 
 …
 
@@ -3415,7 +3449,7 @@ FD.A.03 2
 
 …
 
-FD.A.04 3
+FD.A.04 4
 
 …
 
@@ -3425,7 +3459,7 @@ FD.A.04 3
 
 …
 
-FD.A.05 4
+FD.A.05 5
 
 …
 
@@ -3435,7 +3469,7 @@ FD.A.05 4
 
 …
 
-FD.A.06 5
+FD.A.06 6
 
 …
 
@@ -3445,7 +3479,7 @@ FD.A.06 5
 
 …
 
-FD.A.07 6
+FD.A.07 7
 
 …
 
@@ -3455,36 +3489,7 @@ FD.A.07 6
 
 …
 
-1
-2
-3
-4
-5
-6
-
-sGS 140.1.
-Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
-Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
-Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
-Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
-Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
-
-141.41
-Angelegenheit
-Zuständige
-Dienststelle
-
-Nr.
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-FD.A.08 7
+FD.A.08 8
 
 Finanzdepartement
 
@@ -3512,10 +3517,36 @@ rin oder Mitarbeiter des Amtes für
 Finanzdienstleistungen; jeweils
 kollektiv zu zweien
 
-FD.B.01.018
+1
+sGS 140.1.
+2	Aufgehoben durch Abschnitt II Ziff. 1 des XI. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 14. März 2017, nGS 2017-023 (sGS 141.3).
+3
+Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
+4
+Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
+5
+Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
+6
+Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
+7
+Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
+8
+Geändert durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
 
-Amt für
-Finanzdienstleistungen
+141.41
+Angelegenheit
+Zuständige
+Dienststelle
+
+Nr.
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
 
 Begründung,
 Änderung und
@@ -3536,7 +3567,20 @@ Leiterin oder des
 Leiters des Amtes
 für Finanzdienstleistungen
 
-FD.B.01.02 9
+FD.B.01.02 10 …
+
+…
+
+…
+
+…
+
+FD.B.01.03 11
+
+FD.B.01.019
+
+Amt für
+Finanzdienstleistungen
 
 …
 
@@ -3546,7 +3590,23 @@ FD.B.01.02 9
 
 …
 
-FD.B.01.03 10
+FD.B.01.04 12 …
+
+…
+
+…
+
+…
+
+FD.B.01.05 13 …
+
+…
+
+…
+
+…
+
+FD.B.01.06 14
 
 …
 
@@ -3555,62 +3615,6 @@ FD.B.01.03 10
 …
 
 …
-
-FD.B.01.04 11
-
-…
-
-…
-
-…
-
-…
-
-FD.B.01.05 12
-
-…
-
-…
-
-…
-
-…
-
-FD.B.01.06 13 …
-
-…
-
-…
-
-…
-
-7
-8
-9
-10
-11
-12
-13
-
-Geändert durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
-Geändert durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
-Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
-Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
-Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
-Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
-Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
-
-141.41
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Nr.
-
-Zuständige
-Dienststelle
 
 FD.B.02.01
 
@@ -3625,12 +3629,42 @@ des Bundesgesetzes
 über die direkte
 Bundessteuer
 
+9
+10
+11
+12
+13
+14
+
+Geändert durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
+Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
+Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
+Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
+Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
+Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
+
 Hauptabteilungsleiterin oder
 Hauptabteilungsleiter, Abteilungsleiterin oder
 Abteilungsleiter, Steuerkommissärin oder
 Steuerkommissär,
 Fachfrau oder
 Fachmann
+
+141.41
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Umschreibung
+
+Grundlage
 
 FD.B.02.02
 
@@ -3692,26 +3726,6 @@ Hauptabteilungsleiterin oder
 Hauptabteilungsleiter, Steuerkommissärin oder
 Steuerkommissär
 
-Umschreibung
-
-Grundlage
-
-141.41
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Umschreibung
-
-Grundlage
-
 FD.B.02.05
 
 Steueramt
@@ -3741,6 +3755,22 @@ oder Fachmann,
 Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
+
+141.41
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Angelegenheit
+Umschreibung
+
+Grundlage
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
 
 FD.B.02.06
 
@@ -3824,22 +3854,6 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-141.41
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Umschreibung
-
-Grundlage
-
 FD.B.02.11
 
 Steueramt
@@ -3861,6 +3875,22 @@ Steuerkommissärin
 oder Seuerkommissär, Mitarbeiterin
 oder Mitarbeiter
 der Rechtsabteilung
+
+141.41
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Umschreibung
+
+Grundlage
 
 FD.B.02.12
 
@@ -3929,22 +3959,6 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-141.41
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Umschreibung
-
-Grundlage
-
 FD.B.02.15
 
 Steueramt
@@ -3964,6 +3978,22 @@ Hauptabteilungsleiter, Steuerkommissärin oder
 Steuerkommissär im
 Fachbereich
 Nachsteuern
+
+141.41
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Umschreibung
+
+Grundlage
 
 FD.B.02.16
 
@@ -4037,22 +4067,6 @@ und Fachfrau oder
 Fachmann für
 Verfahrensbussen
 
-141.41
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Umschreibung
-
-Grundlage
-
 FD.B.02.19
 
 Steueramt
@@ -4075,6 +4089,22 @@ Abteilungsleiter
 und Fachfrau oder
 Fachmann für
 Quellensteuern
+
+141.41
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Umschreibung
+
+Grundlage
 
 FD.B.02.20
 
@@ -4141,22 +4171,6 @@ steuern, Fachfrau
 oder Fachmann für
 Inventarisationen
 
-141.41
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Umschreibung
-
-Grundlage
-
 FD.B.02.23
 
 Steueramt
@@ -4178,7 +4192,17 @@ Schenkungssteuern, Fachfrau
 oder Fachmann für
 Inventarisationen
 
-FD.B.03.01 14 …
+141.41
+Angelegenheit
+Umschreibung
+
+Grundlage
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+FD.B.03.01 15 …
 
 …
 
@@ -4186,7 +4210,7 @@ FD.B.03.01 14 …
 
 …
 
-FD.B.03.02 15
+FD.B.03.02 16
 
 …
 
@@ -4194,13 +4218,15 @@ FD.B.03.02 15
 
 …
 
-14
-15
+Nr.
+
+Zuständige
+Dienststelle
 
 …
 
-Aufgehoben durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
-Aufgehoben durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
+15	Aufgehoben durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
+16	Aufgehoben durch Abschnitt II Ziff. 1 des IX. Nachtrags zum Geschäftsreglement der Regierung und der Staatskanzlei vom 17. Mai 2016, nGS 2016-055 (sGS 141.3).
 
 141.41
 Anhang
