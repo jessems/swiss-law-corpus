@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.11"
 title: "Geschäftsreglement des Kantonsrates"
 lang: "de"
-version: "2013-05-06"
-source: "https://zh.odat.ch/cc/171.11-081.html"
+version: "2017-04-01"
+source: "https://zh.odat.ch/cc/171.11-096.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22463"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -395,9 +395,9 @@ Der Kantonsrat wählt die Stimmenzählerinnen und Stimmenzähler auf Antrag der 
 
 ###### § 47[^11]
 
-###### § 48 Behandlung – a. Motion, Postulat
+###### § 48[^12] Behandlung – a. Motion, Finanzmotion und Postulat
 
-Der Wortlaut der Motion oder des Postulats darf im Laufe der Beratungen nicht geändert werden. Hingegen ist das erstunterzeichnete Ratsmitglied berechtigt, die Motion in ein Postulat umzuwandeln.
+Der Wortlaut der Motion, der Finanzmotion oder des Postulats darf im Laufe der Beratungen nicht geändert werden. Hingegen ist das erstunterzeichnende Ratsmitglied berechtigt, die Motion in ein Postulat umzuwandeln.
 
 ###### § 49 b. Interpellation
 
@@ -411,7 +411,7 @@ Der Wortlaut der Motion oder des Postulats darf im Laufe der Beratungen nicht ge
 
 <sup>2</sup> Ein Mitglied des Rates kann eine Parlamentarische Initiative, eine Motion oder ein Postulat in den ersten vier Sitzungen, die auf das Ausscheiden der erstunterzeichneten Person folgen, aufnehmen.
 
-<sup>3</sup> ...[^12]
+<sup>3</sup> ...[^13]
 
 ###### § 50a[^1] Anhörungsrecht
 
@@ -427,7 +427,7 @@ Das erstunterzeichnete Ratsmitglied einer Motion, eines Postulates oder einer Pa
 
 <sup>3</sup> Der Wortlaut von Einzel- und Behördeninitiativen, Parlamentarischen Initiativen, ablehnenden Stellungnahmen des Regierungsrates zu Motionen und Postulaten, Antworten auf Interpellationen sowie KEF-Erklärungen wird in das Protokoll der Sitzung aufgenommen, an der das betreffende Geschäfte behandelt wird.
 
-<sup>4</sup> ...[^12]
+<sup>4</sup> ...[^13]
 
 ###### § 52 Einwendungen
 
@@ -475,9 +475,9 @@ Das Präsidium oder eines der Vizepräsidien unterzeichnet mit einer Ratssekret�
 
 ## 2. Kommissionen
 
-###### § 58[^1] Aufsichtskommissionen – a. Bestand
+###### § 58 Aufsichtskommissionen – a. Bestand
 
-<sup>1</sup> Die Aufsichtskommissionen nach § 49 Abs. 1 KRG zählen elf Mitglieder, einschliesslich Präsidium.
+<sup>1</sup> Die Aufsichtskommissionen zählen elf Mitglieder, einschliesslich Präsidium.[^12]
 
 <sup>2</sup> Es bestehen folgende Aufsichtskommissionen über selbstständige Anstalten:
 
@@ -493,7 +493,7 @@ Das Präsidium oder eines der Vizepräsidien unterzeichnet mit einer Ratssekret�
 
 ###### § 58a[^11]
 
-###### § 58b[^13]
+###### § 58b[^14]
 
 ###### § 59[^1] b. Aufgaben der Finanzkommission
 
@@ -511,7 +511,7 @@ Die Justizkommission hat, ergänzend zu § 49 c KRG, folgende Aufgaben:
 - a. Vorberatung der Vorlagen der Gerichte,
 - b. Beratung der Geschäfte gemäss § 61 Abs. 1 lit. b–d im Bereich der Gerichte.
 
-###### § 59b[^14][^13] d. Aufgaben der Justizkommission bei Richterwahlen
+###### § 59b[^15][^14] d. Aufgaben der Justizkommission bei Richterwahlen
 
 <sup>1</sup> Ist die Stelle eines Mitglieds oder Ersatzmitglieds eines für das ganze Kantonsgebiet zuständigen Gerichts neu zu besetzen, schreibt die Justizkommission diese unter Vorbehalt von Abs. 5 öffentlich aus. Dabei wird auf die Fraktion hingewiesen, welche den Sitz beansprucht.
 
@@ -537,7 +537,7 @@ Die Justizkommission hat, ergänzend zu § 49 c KRG, folgende Aufgaben:
 
 <sup>2</sup> Die Sachkommissionen zählen je 15 Mitglieder, einschliesslich Präsidium.
 
-###### § 61[^15] b. Aufgaben
+###### § 61[^16] b. Aufgaben
 
 Die Sachkommissionen haben folgende Aufgaben:
 
@@ -547,7 +547,17 @@ Die Sachkommissionen haben folgende Aufgaben:
 - d. Beratung der Abrechnung von Verpflichtungskrediten, die vom Kantonsrat genehmigt werden müssen,
 - e. Koordination mit andern Kommissionen, die gleiche oder ähnliche Fragen bearbeiten, insbesondere mit den Aufsichtskommissionen.
 
-###### § 62[^15] Zuweisung der Geschäfte
+###### § 61a[^17] Vorberatung des Budgets
+
+<sup>1</sup> Die Finanzkommission beschliesst spätestens drei Wochen nach Überweisung des Budgets durch den Regierungsrat über die Entwicklung der einzelnen Leistungsgruppen im Rahmen der gesetzlichen Grundlagen.
+
+<sup>2</sup> Die Sachkommissionen setzen die Vorgaben um und stellen der Finanzkommission Antrag bis spätestens am Montag der zehnten Woche nach Überweisung des Budgets.
+
+<sup>3</sup> Stimmen die Anträge der Sachkommissionen mit denjenigen der Finanzkommission nicht überein, lädt die Finanzkommission ein Mitglied der Sachkommission und das zuständige Regierungsratsmitglied zur mündlichen Stellungnahme und Bereinigung ein.
+
+<sup>4</sup> Folgt die Finanzkommission nicht dem Antrag der Sachkommission, wird der Antrag der Finanzkommission mit dem Antrag der Sachkommission ergänzt.
+
+###### § 62[^16] Zuweisung der Geschäfte
 
 <sup>1</sup> Der Rat weist die zu behandelnden Vorlagen und Geschäfte den Kommissionen auf Antrag der Geschäftsleitung zur Vorberatung zu.
 
@@ -601,7 +611,7 @@ Die Sachkommissionen haben folgende Aufgaben:
 
 <sup>1</sup> Die Kommissionsmitglieder sind zur Teilnahme an den Kommissionssitzungen verpflichtet.
 
-<sup>2</sup> Für einzelne Sitzungen können die Fraktionen für Kommissionsmitglieder eine Stellvertretung bestimmen. Das zuständige Kommissionspräsidium ist über die Stellvertretung frühzeitig zu benachrichtigen.[^16]
+<sup>2</sup> Für einzelne Sitzungen können die Fraktionen für Kommissionsmitglieder eine Stellvertretung bestimmen. Das zuständige Kommissionspräsidium ist über die Stellvertretung frühzeitig zu benachrichtigen.[^18]
 
 <sup>3</sup> In der Geschäftsleitung und in den Aufsichtskommissionen findet keine Stellvertretung statt. Bei längerdauernder Verhinderung eines Kommissionsmitglieds kann die Geschäftsleitung auf Antrag der Fraktion eine Stellvertretung genehmigen.
 
@@ -655,9 +665,9 @@ Die Fraktionen befassen sich neben den Kommissionen mit der Vorberatung der Gesc
 
 ###### § 75[^1] Interfraktionelle Konferenz
 
-<sup>1</sup> Vor der Besetzung von Richterstellen ermittelt sie jene Fraktion, die aufgrund ihrer Stärke im Kantonsrat rechnerischen Anspruch auf den Sitz erheben kann. Sie teilt dies der Justizkommission mit.[^14]
+<sup>1</sup> Vor der Besetzung von Richterstellen ermittelt sie jene Fraktion, die aufgrund ihrer Stärke im Kantonsrat rechnerischen Anspruch auf den Sitz erheben kann. Sie teilt dies der Justizkommission mit.[^15]
 
-<sup>2</sup> Die Grundsätze, die für die Ausrichtung von Sitzungsgeldern an die Mitglieder der Kommissionen gelten[^17], sind sinngemäss auf die Teilnahme an der Interfraktionellen Konferenz anwendbar.
+<sup>2</sup> Die Grundsätze, die für die Ausrichtung von Sitzungsgeldern an die Mitglieder der Kommissionen gelten[^19], sind sinngemäss auf die Teilnahme an der Interfraktionellen Konferenz anwendbar.
 
 ###### § 75a[^4] Fraktionssekretariate
 
@@ -677,7 +687,7 @@ Die Fraktionen befassen sich neben den Kommissionen mit der Vorberatung der Gesc
 
 <sup>1</sup> Dieses Geschäftsreglement ersetzt jenes vom 22. Dezember 1980.
 
-<sup>2</sup> Der Kantonsrat bestimmt den Zeitpunkt des Inkrafttretens[^18].
+<sup>2</sup> Der Kantonsrat bestimmt den Zeitpunkt des Inkrafttretens[^20].
 
 [^1]: Fassung gemäss KRB vom 17. Dezember 2012 (OS 68, 160; ABl 2012, 201). In Kraft seit 6. Mai 2013.
 [^2]: OS 55, 164.
@@ -690,14 +700,16 @@ Die Fraktionen befassen sich neben den Kommissionen mit der Vorberatung der Gesc
 [^9]: Eingefügt durch KRB vom 26. November 2007 (OS 62, 517). In Kraft seit 26. November 2007.
 [^10]: Eingefügt durch KRB vom 3. Juni 2002 (OS 57, 232). In Kraft seit 4. Juni 2002.
 [^11]: Aufgehoben durch KRB vom 17. Dezember 2012 (OS 68, 160; ABl 2012, 201). In Kraft seit 6. Mai 2013.
-[^12]: Aufgehoben durch KRB vom 23. August 2004 (OS 59, 259). In Kraft seit 1. August 2004.
-[^13]: Nummerierung gemäss KRB vom 17. Dezember 2012 (OS 68, 160; ABl 2012, 201). In Kraft seit 6. Mai 2013.
-[^14]: Eingefügt durch KRB vom 17. Januar 2011 (OS 66, 327; ABl 2010, 2348). In Kraft seit 1. Mai 2011.
-[^15]: Fassung gemäss KRB vom 16. April 2007 (OS 62, 117). In Kraft seit 20. Mai 2007.
-[^16]: Fassung gemäss KRB vom 23. August 2004 (OS 59, 259). In Kraft seit 1. August 2004.
-[^17]: Siehe LS 171.13.
-[^18]: In Kraft seit 31. Mai 1999 (OS 55, 179).
-[^19]: LS 161.
-[^20]: Eingefügt durch KRB vom 23. August 2004 (OS 59, 259). In Kraft seit 1. August 2004.
-[^21]: Formale Anpassung der Marginalien gemäss KRB vom 17. Januar 2011 (OS 66, 327; ABl 2010, 2348). In Kraft seit 1. Mai 2011.
-[^22]: Fassung gemäss KRB vom 17. Januar 2011 (OS 66, 327; ABl 2010, 2348). In Kraft seit 1. Mai 2011.
+[^12]: Fassung gemäss KRB vom 12. September 2016 (OS 72, 98; ABl 2016-01-22, ABl 2016-09-23). In Kraft seit 1. April 2017.
+[^13]: Aufgehoben durch KRB vom 23. August 2004 (OS 59, 259). In Kraft seit 1. August 2004.
+[^14]: Nummerierung gemäss KRB vom 17. Dezember 2012 (OS 68, 160; ABl 2012, 201). In Kraft seit 6. Mai 2013.
+[^15]: Eingefügt durch KRB vom 17. Januar 2011 (OS 66, 327; ABl 2010, 2348). In Kraft seit 1. Mai 2011.
+[^16]: Fassung gemäss KRB vom 16. April 2007 (OS 62, 117). In Kraft seit 20. Mai 2007.
+[^17]: Eingefügt durch KRB vom 12. September 2016 (OS 72, 98; ABl 2016-01-22, ABl 2016-09-23). In Kraft seit 1. April 2017.
+[^18]: Fassung gemäss KRB vom 23. August 2004 (OS 59, 259). In Kraft seit 1. August 2004.
+[^19]: Siehe LS 171.13.
+[^20]: In Kraft seit 31. Mai 1999 (OS 55, 179).
+[^21]: LS 161.
+[^22]: Eingefügt durch KRB vom 23. August 2004 (OS 59, 259). In Kraft seit 1. August 2004.
+[^23]: Formale Anpassung der Marginalien gemäss KRB vom 17. Januar 2011 (OS 66, 327; ABl 2010, 2348). In Kraft seit 1. Mai 2011.
+[^24]: Fassung gemäss KRB vom 17. Januar 2011 (OS 66, 327; ABl 2010, 2348). In Kraft seit 1. Mai 2011.
