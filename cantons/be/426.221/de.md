@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.221"
 title: "Verordnung über die Kommission zur Pflege der Orts- und Landschaftsbilder"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/117237/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/117240/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21338"
 format: "pdf"
 ---
@@ -15,43 +15,42 @@ format: "pdf"
 
 Verordnung
 über die Kommission zur Pflege der Orts- und Landschaftsbilder (OLKV)
-vom 27.10.2010 (Stand 01.01.2011)
+vom 27.10.2010 (Stand 01.04.2017)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 144 des Baugesetzes vom 9. Juni 1985 (BauG 1)), sowie Artikel 22 und 54 des Dekrets vom 22. März 1994 über das Baubewilligungsverfahren (Baubewilligungsdekret, BewD 2)),
-auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
+gestützt auf Artikel 144 Absatz 3 Buchstabe c des Baugesetzes vom 9. Juni
+1985 (BauG)1),
+auf Antrag der Justiz-, Gemeinde- und Kirchendirektion, *
 beschliesst:
 
 1 Aufgaben
 Art. 1
-Beratung
+Grundsatz *
 1
-Die Kommission zur Pflege der Orts- und Landschaftsbilder (OLK) berät den
-Regierungsrat, die Direktionen und ihre Ämter sowie die Baubewilligungs- und
-Justizbehörden in Fragen der Ästhetik.
-Art. 2
-Baugesuche
+Die Kommission zur Pflege der Orts- und Landschaftsbilder (OLK) nimmt auf
+Anfrage hin Stellung zu Fragen des Ortsbild- und Landschaftsschutzes bei Voranfragen sowie in Baubewilligungs-, Planungs-, Konzessions- und Rechtsmittelverfahren (Art. 10 BauG und Art. 22a des Dekrets vom 22.3.1994 über das
+Baubewilligungsverfahren [Baubewilligungsdekret, BewD] 2)). *
+Art. 1a *
+Voranfrage
 1
-Die OLK nimmt zu Baugesuchen Stellung, die ihr von den Baubewilligungsbehörden unterbreitet werden, wenn das Bauvorhaben
-a
-b
-c
-d
-e
-f
+Solange noch kein Baugesuch hängig ist, können die Bauherrschaft sowie
+Projektverfasserinnen und Projektverfasser bei der Gemeinde mit einer Voranfrage einzelne Aspekte des geplanten Vorhabens zur unverbindlichen Prüfung
+durch die OLK einreichen.
+2
+
+Mit der Voranfrage können der OLK Fragen zur Einordnung des geplanten
+Vorhabens in das Orts- und Landschaftsbild sowie zur äusseren Gestaltung
+(Standort, Einpassung ins Terrain, Volumengliederung, Farb- und Materialwahl,
+Umgebungsgestaltung usw.) unterbreitet werden.
+3
+
+Der Voranfrage sind alle für die Prüfung der unterbreiteten Fragen nötigen
+Unterlagen beizulegen. Die OLK kann unzureichend dokumentierte Voranfragen ohne weitere Prüfung zurückweisen.
+4
 
 1)
 
-in einem Gebiet des Bundesinventars der Landschaften und Naturdenkmäler von nationaler Bedeutung liegt,
-in einem vom Bundesinventar der schützenswerten Ortsbilder der
-Schweiz betroffenen Gebiet liegt,
-in einer Ortsbildschutzzone (wie Kernzone), einem Ortsbildschutzperimeter, einem Landschaftsschutzgebiet oder innerhalb einer Baugruppe des
-Bauinventars liegt,
-in der Landwirtschaftszone liegt und für das Landschaftsbild prägend ist,
-in einer Weilerzone liegt und wesentliche äussere Veränderungen eines
-Gebäudes beinhaltet oder den Aussenraum betrifft oder
-ästhetisch umstritten ist und wesentliche Auswirkungen auf das Orts- und
-Landschaftsbild haben kann.
+Voranfragen werden durch die zuständige OLK-Gruppe bearbeitet.
 
 BSG 721.0
 BSG 725.1
@@ -63,53 +62,79 @@ BSG 725.1
 
 2
 
-2
+5
 
-Wenn das Baugesuch bereits von der Eidgenössischen Natur- und Heimatschutzkommission (ENHK), der Kantonalen Denkmalpflege (KDP) oder einer
-leistungsfähigen örtlichen Fachstelle begutachtet worden ist, nimmt die OLK
-zur gleichen Frage nicht nochmals Stellung.
-Art. 3
-Planungsgeschäfte
+Die zuständige OLK-Gruppe nimmt zu den unterbreiteten Fragen Stellung
+und kann Empfehlungen abgeben sowie Möglichkeiten zur Realisierung des
+Bauvorhabens aufzeigen.
+Art. 2
+Baubewilligungsverfahren *
 1
-Planungsgeschäfte können der OLK unterbreitet werden, wenn
+Die OLK nimmt zu Baugesuchen Stellung, die ihr von den Baubewilligungsbehörden gestützt auf Artikel 22a BewD unterbreitet werden. *
+a* …
+b* …
+c* …
+d* …
+e* …
+f* …
+2
+…*
+Art. 3
+Planungs- und Konzessionsverfahren *
+1
+Planungs- und Konzessionsgeschäfte können der OLK von der zuständigen
+Genehmigungsbehörde zur Beurteilung von Fragen des Ortsbild- und Landschaftsschutzes unterbreitet werden, wenn *
 a
 b
 c
-d
+d*
+e*
 
 sie Auf- oder Einzonungen in kritischen Lagen oder in neuen Geländekammern enthalten,
 sie konkrete Vorgaben zu Baukuben enthalten,
 koordinierte Verfahren ausserordentliche Bauformen enthalten,
-in der Mitwirkung Einwände betreffend die Ästhetik erhoben wurden.
+sie Infrastrukturanlagen für konzessionierte Tätigkeiten (Strassen- und
+Wasserbau, Energiegewinnung, oberirdische Übertragungsleitungen,
+Bahnen usw.) betreffen,
+in der Mitwirkung oder in Einsprachen Bedenken oder Einwände zur Ästhetik erhoben wurden, die nicht offensichtlich unbegründet sind.
 
 Art. 4
-Weitere Geschäfte
+Rechtsmittelverfahren *
 1
-Die OLK behandelt zudem alle Bau- oder Planungsgeschäfte, die ihr von Justizbehörden zur Begutachtung unterbreitet werden. Sie hat sich bei ihrer Beurteilung mit allfälligen, durch die Vorinstanz eingeholten, Gutachten der ENHK,
-der KDP oder einer leistungsfähigen örtlichen Fachstelle auseinanderzusetzen.
+Die OLK behandelt zudem alle Bau- oder Planungsgeschäfte, die ihr von Verwaltungsjustiz- und übrige Justizbehörden zur Begutachtung von Fragen des
+Ortsbild- und Landschaftsschutzes unterbreitet werden. *
+1a
+
+Sie hat sich bei ihrer Beurteilung mit allfälligen, durch die Vorinstanz eingeholten, Gutachten der Eidgenössischen Natur- und Heimatschutzkommission
+(ENHK), der Kantonalen Denkmalpflege (KDP) oder einer leistungsfähigen örtlichen Fachstelle auseinanderzusetzen. *
 2
 
-Ebenso kann sie in Planungs- und Konzessionsverfahren für Infrastrukturanlagen (wie Strassen- oder Wasserbau, Energiegewinnung, oberirdische Übertragungsleitungen, Bahnen) zur Beurteilung der Ästhetik beigezogen werden.
-
-2 Organisation
-Art. 5
-Zusammensetzung
-1
-Die OLK ist in vier Gruppen gegliedert, welche je die in ihrer Verwaltungsregion anfallenden Geschäfte behandeln. Die Geschäfte der Verwaltungsregionen
-Jura bernois und Seeland werden von einer zweisprachigen Gruppe behandelt.
-2
-
-Die OLK besteht aus der Präsidentin oder dem Präsidenten, den Präsidentinnen oder Präsidenten der vier Gruppen sowie weiteren fünfzehn bis fünfundzwanzig Mitgliedern. Mindestens drei Mitglieder müssen aus dem Berner Jura
-stammen und französischer Muttersprache sein.
-3
-
-Die Disziplinen Architektur, Landschaftsarchitektur, Kunst- und Architekturhistorik sowie Raumplanung und Städtebau müssen in allen Gruppen vertreten
-sein.
+…*
 
 3
 
 426.221
 
+3
+
+Wurde das Geschäft im vorinstanzlichen Verfahren bereits durch die zuständige OLK-Gruppe beurteilt, ist für die erneute Beurteilung im Rahmen des
+Rechtsmittelverfahrens ein aus den Präsidien der OLK-Gruppen sowie der Präsidentin oder dem Präsidenten der OLK gebildeter Ausschuss zuständig. *
+
+2 Organisation
+Art. 5
+Zusammensetzung
+1
+Die OLK ist in vier Gruppen gegliedert. Jede Gruppe behandelt die in ihrer
+Verwaltungsregion anfallenden Geschäfte. Die Geschäfte der Verwaltungsregionen Berner Jura und Seeland werden von einer zweisprachigen Gruppe behandelt. *
+2
+
+Die OLK besteht aus ihrer Präsidentin oder ihrem Präsidenten, den Präsidentinnen und Präsidenten der vier Gruppen (Gruppenpräsidien) sowie weiteren
+fünfzehn bis fünfundzwanzig Mitgliedern. Mindestens drei Mitglieder müssen
+aus dem Berner Jura stammen und französischer Muttersprache sein. *
+3
+
+Die Disziplinen Architektur, Landschaftsarchitektur, Kunst- und Architekturhistorik sowie Raumplanung und Städtebau müssen in allen Gruppen vertreten
+sein.
 Art. 6
 Geschäftsleitung
 1
@@ -117,7 +142,8 @@ Zur Koordination der Arbeit der vier Gruppen wird eine Geschäftsleitung eingese
 2
 
 Diese setzt sich aus der Präsidentin oder dem Präsidenten der OLK, den vier
-Präsidentinnen oder Präsidenten der Gruppen, zwei Vertreterinnen oder Vertretern des Amtes für Gemeinden und Raumordnung (AGR) sowie dem Sekretariat der OLK zusammen.
+Gruppenpräsidien sowie zwei Vertreterinnen und Vertretern des Amtes für
+Gemeinden und Raumordnung (AGR) zusammen. *
 Art. 7
 Sekretariat, Rechnungsführung
 1
@@ -125,10 +151,20 @@ Die Sekretariats- und Rechnungsführung der OLK obliegt dem AGR.
 Art. 8
 Gebühren, Entschädigung
 1
-Das AGR erhebt für die Aufwendungen der OLK bei der ersuchenden Behörde Gebühren.
+Das AGR erhebt für die Dienstleistungen der OLK Gebühren gemäss Anhang
+4A Ziffer 2.21 der Verordnung vom 22. Februar 1995 über die Gebühren der
+Kantonsverwaltung (Gebührenverordnung, GebV)1). *
 2
 
-Die Entschädigungen der Kommissionsmitglieder richten sich nach besonderen regierungsrätlichen Vorschriften.
+Die Entschädigungen der Kommissionsmitglieder richten sich nach besonderen Vorschriften des Regierungsrates. *
+1)
+
+BSG 154.21
+
+426.221
+
+4
+
 Art. 9
 Wahl, Amtszeitbeschränkung
 1
@@ -146,27 +182,31 @@ abweichen.
 Art. 10
 Zuweisung der Geschäfte, Beschlussfassung
 1
-Das Sekretariat weist die durch die OLK zu behandelnden Geschäfte den einzelnen Gruppen zu.
+Das Sekretariat weist die durch die OLK zu behandelnden Geschäfte den einzelnen Gruppen zu. Die Zuweisung der Geschäfte an die Mitglieder innerhalb
+der Gruppe ist Sache der Präsidentin oder des Präsidenten der jeweiligen
+Gruppe. *
 2
 
-Zur Beschlussfassung in einem erstinstanzlichen Verfahren müssen mindestens zwei Gruppenmitglieder anwesend sein. Hat ein Geschäft auf das Ortsund Landschaftsbild nur geringe Auswirkungen, kann die Präsidentin oder der
-Präsident den Beschluss ohne Beizug von Gruppenmitgliedern fassen.
-
-426.221
-
-4
-
+Zur Beschlussfassung in einem erstinstanzlichen Verfahren müssen mindestens zwei Gruppenmitglieder sowie die Präsidentin oder der Präsident der
+Gruppe anwesend sein. Hat ein Geschäft auf das Orts- und Landschaftsbild
+nur geringe Auswirkungen, kann die Präsidentin oder der Präsident den Beschluss ohne Beizug von Gruppenmitgliedern fassen. *
 3
 
-Bilden Geschäfte, zu denen eine Gruppe im erstinstanzlichen Verfahren Stellung genommen hat, Gegenstand eines oberinstanzlichen Verfahrens, so wird
-für eine allfällige Überprüfung der ersten Stellungnahme ein aus allen Präsidentinnen und Präsidenten bestehender Ausschuss gebildet. Die Präsidentin
-oder der Präsident der erstinstanzlichen beteiligten Gruppe tritt dabei in den
-Ausstand.
+…*
+
 Art. 11
-Art der Berichterstattung
+Berichterstattung *
 1
-Die OLK erstellt zu allen ihr unterbreiteten Geschäften schriftliche Berichte
-über die ästhetischen Auswirkungen bezüglich Quartier-, Orts- und Landschaftsbild.
+Die OLK erstellt zu allen ihr unterbreiteten Geschäften schriftliche Berichte zu
+Fragen des Ortsbild- und Landschaftsschutzes. *
+2
+
+Die auftragserteilende Behörde kann mit der OLK eine Frist für die Erstellung
+der Berichte vereinbaren. *
+
+5
+
+426.221
 
 4 Schlussbestimmungen
 Art. 12
@@ -191,42 +231,372 @@ Im Namen des Regierungsrates
 Der Präsident: Perrenoud
 Der Staatsschreiber: Nuspliger
 
-5
-
-426.221
-
-Änderungstabelle - nach Beschluss
-Beschluss
-27.10.2010
-
-Inkrafttreten
-01.01.2011
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-10-94
-
 426.221
 
 6
 
-Änderungstabelle - nach Artikel
-Element
-Erlass
-
+Änderungstabelle - nach Beschluss
 Beschluss
 27.10.2010
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
 
 Inkrafttreten
 01.01.2011
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+
+Element
+Erlass
+Ingress
+Art. 1
+Art. 1 Abs. 1
+Art. 1a
+Art. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 1, a
+Art. 2 Abs. 1, b
+Art. 2 Abs. 1, c
+Art. 2 Abs. 1, d
+Art. 2 Abs. 1, e
+Art. 2 Abs. 1, f
+Art. 2 Abs. 2
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 1, d
+Art. 3 Abs. 1, e
+Art. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 1a
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 6 Abs. 2
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 2
 
 Änderung
 Erstfassung
+geändert
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 10-94
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+
+7
+
+426.221
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Ingress
+Art. 1
+Art. 1 Abs. 1
+Art. 1a
+Art. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 1, a
+Art. 2 Abs. 1, b
+Art. 2 Abs. 1, c
+Art. 2 Abs. 1, d
+Art. 2 Abs. 1, e
+Art. 2 Abs. 1, f
+Art. 2 Abs. 2
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 1, d
+Art. 3 Abs. 1, e
+Art. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 1a
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 6 Abs. 2
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+
+Beschluss
+27.10.2010
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+08.02.2017
+
+Inkrafttreten
+01.01.2011
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+
+Änderung
+Erstfassung
+geändert
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+
+BAG-Fundstelle
+10-94
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
+17-006
