@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "271.200"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/271.200/versions/1595/show_as_json"
+version: "2017-04-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/271.200/versions/2372/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1397"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Verwaltungsrechtspflege
 
 (Verwaltungsrechtspflegegesetz, VRPG)
 
-Vom 04.12.2007 (Stand 01.01.2013)
+Vom 04.12.2007 (Stand 01.04.2017)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -79,7 +79,7 @@ beschliesst:
 
 <sup>2</sup> Die Partei kann eine elektronische Zustelladresse angeben und ihr Einverständnis erklären, dass Zustellungen auf elektronischem Weg erfolgen dürfen.
 
-<sup>3</sup> Wenn eine Behörde über einen qualifizierten elektronischen Zugang verfügt, können Eingaben in elektronischer Form mit einer anerkannten elektronischen Signatur der absendenden Person übermittelt werden.
+<sup>3</sup> Wenn eine Behörde über einen qualifizierten elektronischen Zugang verfügt, können Eingaben in elektronischer Form mit einer anerkannten elektronischen Signatur der absendenden Person übermittelt werden. Der Regierungsrat regelt durch Verordnung die Zulässigkeit elektronischer Eingaben ohne anerkannte elektronische Signatur in erstinstanzlichen Verwaltungsverfahren. \*
 
 <sup>4</sup> Bei elektronischer Übermittlung kann die Behörde verlangen, dass die Eingabe in Papierform nachgereicht wird.
 
@@ -770,12 +770,14 @@ i.V. Ommerli
 | 06.12.2011 | 01.01.2013 | § 60 Abs. 1, lit. a) | geändert | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 60 Abs. 1, lit. c) | geändert | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 63 | Titel geändert | 2012/5-02 |
+| 25.10.2016 | 01.04.2017 | § 7 Abs. 3 | geändert | 2017/3-01 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.12.2007 | 01.01.2009 | Erstfassung | 2008 S. 329 |
+| § 7 Abs. 3 | 25.10.2016 | 01.04.2017 | geändert | 2017/3-01 |
 | § 8 | 23.03.2010 | 01.01.2011 | Titel geändert | 2010/5-07 |
 | § 13 Abs. 2, lit. b) | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 14 Abs. 3 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
