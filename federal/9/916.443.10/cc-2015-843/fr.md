@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/843"
 title: "Ordonnance du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT)"
 short: "OITE-PT"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-843-20160701-fr-pdf-a.pdf"
+version: "2017-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20170401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-843-20170401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,15 +18,15 @@ avec les pays tiers
 916.443.10
 
 (OITE-PT)
-du 18 novembre 2015 (Etat le 1er juillet 2016)
+du 18 novembre 2015 (Etat le 1er avril 2017)
 
 Le Conseil fédéral suisse,
-vu les art. 6, al. 3, 7, al. 1, 9, 14, al. 1, 15a, al. 2, et 32, al. 1, de la loi
-du 16 décembre 2005 sur la protection des animaux1,
+vu les art. 6, al. 3, 7, al. 1, 9, 14, al. 1, 15a, al. 2, et 32, al. 1, de la loi du
+16 décembre 2005 sur la protection des animaux1,
 vu les art. 32, al. 1, et 37 de la loi du 9 octobre 1992 sur les denrées alimentaires
 (LDAl)2,
-vu les art. 24, al. 1, 25, al. 1, 53a, al. 2, et 56, al. 1, de la loi du 1er juillet 1966
-sur les épizooties (LFE)3,
+vu les art. 24, al. 1, 25, al. 1, 53a, al. 2, et 56, al. 1, de la loi du 1er juillet 1966 sur les
+épizooties (LFE)3,
 en exécution de l’annexe 11 de l’Accord du 21 juin 1999 entre la Confédération
 suisse et la Communauté européenne relatif aux échanges de produits agricoles
 (Accord agricole)4,
@@ -48,18 +48,13 @@ a.
 des pays tiers et à l’exportation d’animaux et de produits animaux vers ces
 pays;
 
-b.
+b.5 à l’importation et au transit d’animaux, excepté les animaux de l’aquaculture, de semences, d’ovules et d’embryons animaux en provenance
+d’Islande, et à l’exportation vers l’Islande de ces animaux et produits animaux.
+2 Elle s’applique à l’importation, au transit et à l’exportation d’animaux de com-
 
-à l’importation et au transit de poissons vivants et de semences, d’ovules et
-d’embryons animaux en provenance d’Islande et à l’exportation vers
-l’Islande de ces animaux et produits animaux.
-
-2 Elle s’applique à l’importation, au transit et à l’exportation d’animaux de compagnie, pour autant que l’ordonnance du 28 novembre 2014 concernant l’importation,
-le transit et l’exportation d’animaux de compagnie5 ne soit pas applicable.
-3 Elle ne s’applique pas au transit des denrées alimentaires d’origine animale qui
-
-sont destinées au ravitaillement à bord d’un avion en trafic international et qui sont
-gardées à bord du même avion pour un autre vol.
+pagnie, pour autant que l’ordonnance du 28 novembre 2014 concernant
+l’importation, le transit et l’exportation d’animaux de compagnie6 ne soit pas
+applicable.
 RO 2015 5201
 1
 RS 455
@@ -70,14 +65,22 @@ RS 916.40
 4
 RS 0.916.026.81
 5
+Nouvelle teneur selon le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017
+(RO 2017 1661).
+6
 RS 916.443.14
 
 1
 
 916.443.10
-Art. 2
 
 Production agricole
+
+3 Elle ne s’applique pas au transit des denrées alimentaires d’origine animale qui
+
+sont destinées au ravitaillement à bord d’un avion en trafic international et qui sont
+gardées à bord du même avion pour un autre vol.
+Art. 2
 
 Application aux autres vecteurs potentiels d’épizooties
 
@@ -97,18 +100,18 @@ Droit applicable
 
 1 À moins que la présente ordonnance n’en dispose autrement, l’ordonnance du
 
-27 juin 1995 sur les épizooties (OFE)6 et l’ordonnance du 23 novembre 2005 sur les
-denrées alimentaires et les objets usuels (ODAlOUs)7 sont applicables.
+27 juin 1995 sur les épizooties (OFE)7 et l’ordonnance du 23 novembre 2005 sur les
+denrées alimentaires et les objets usuels (ODAlOUs)8 sont applicables.
 2 Sont réservés, notamment, les actes législatifs suivants:
 
 a.
 
-l’ordonnance du 23 avril 2008 sur la protection des animaux (OPAn)8;
+l’ordonnance du 23 avril 2008 sur la protection des animaux (OPAn)9;
 
 b.
 
 l’ordonnance du 4 septembre 2013 sur la circulation des espèces de faune et
-de flore protégées9.
+de flore protégées10.
 
 Art. 4
 
@@ -116,10 +119,10 @@ Définitions
 
 Dans la présente ordonnance, on entend par:
 
-6
 7
 8
 9
+10
 
 2
 
@@ -142,13 +145,6 @@ denrée alimentaire d’origine animale,
 3. les semences, les ovules et les embryons animaux qui ne sont pas des
 sous-produits animaux;
 
-d.
-
-sous-produits animaux: les cadavres et carcasses d’animaux, leurs parties,
-les produits d’origine animale, les restes d’aliments ainsi que les ovules, les
-embryons et les semences, qui ne peuvent être utilisés dans l’alimentation
-humaine ou qui ont été exclus de la chaîne alimentaire;
-
 RS 916.401
 RS 817.02
 RS 455.1
@@ -159,6 +155,13 @@ et de produits animaux avec les pays tiers. O
 
 916.443.10
 
+d.
+
+sous-produits animaux: les cadavres et carcasses d’animaux, leurs parties,
+les produits d’origine animale, les restes d’aliments ainsi que les ovules, les
+embryons et les semences, qui ne peuvent être utilisés dans l’alimentation
+humaine ou qui ont été exclus de la chaîne alimentaire;
+
 e.
 
 certificat sanitaire: le document qui atteste la provenance d’un lot et le respect des exigences de police des épizooties, de protection des animaux et
@@ -167,12 +170,28 @@ d’hygiène des denrées alimentaires;
 f.
 
 DVCE: le document vétérinaire commun d’entrée au sens du règlement (CE)
-no 282/200410 et du règlement CE no 136/200411;
+no 282/200411 et du règlement CE no 136/200412;
 
 g.
 
 TRACES: le système d’information vétérinaire au sens de la décision
-2004/292/CE12;
+2004/292/CE13;
+
+gbis.14 système «e-dec»: le système de traitement électronique des données mis à
+disposition par l’Administration fédérale des douanes (AFD) sur la base de
+l’art. 28, al. 2, de la loi du 18 mars 2005 sur les douanes (LD)15 pour les
+déclarations en douane;
+
+11
+
+12
+
+13
+
+14
+15
+16
+17
 
 h.
 
@@ -182,49 +201,18 @@ DVCE;
 
 i.
 
-Lettre ou colis: envoi postal au sens de l’art. 2, let. c ou d, de la loi du 17 décembre 2010 sur la poste13;
+Lettre ou colis: envoi postal au sens de l’art. 2, let. c ou d, de la loi du 17 décembre 2010 sur la poste16;
 
 j.
 
 importation: introduction durable ou temporaire d’animaux et de produits
 animaux dans le territoire d’importation, à l’exception du transport en transit
-au sens de l’art. 6, let. i, de la loi du 18 mars 2005 sur les douanes (LD)14;
+au sens de l’art. 6, let. i, de la loi du 18 mars 2005 sur les douanes (LD)17;
 
 k.
 
 importateur: la personne physique ou morale responsable de l’importation
 qui est désignée comme telle dans le DVCE s’il en existe un;
-
-l.
-
-personne assujettie à l’obligation de déclarer: la personne visée à l’art. 26
-LD;
-
-m. agent de manutention: l’entreprise de services chargée par l’exploitant de
-l’aéroport d’assurer le lien entre les compagnies aériennes et les transitaires;
-
-10
-
-11
-
-12
-
-13
-14
-
-n.
-
-établissement de destination: établissement du lieu vers lequel les animaux
-ou les produits animaux doivent être transportés et qui est désigné comme tel
-dans le DVCE, s’il en existe un;
-
-o.
-
-poste d’inspection frontalier: l’installation où est effectué le contrôle vétérinaire de frontière;
-
-p.
-
-exportateur: la personne physique ou morale responsable de l’exportation.
 
 Règlement (CE) no 282/2004 de la Commission du 18 février 2004 relatif à
 l’établissement d’un document pour la déclaration et le contrôle vétérinaire des animaux
@@ -239,14 +227,37 @@ modifié en dernier lieu par le règlement d’exécution (UE) no 494/2014, JO L
 Décision 2004/292/CE de la Commission du 30 mars 2004 relative à la mise en application du système TRACES et modifiant la décision 92/486/CEE, JO L 94 du 31.3.2004,
 p. 63; modifiée en dernier lieu par la décision 2005/515/CE, JO L 187 du 19.7.2005,
 p. 29.
+Introduite par le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017
+(RO 2017 1661).
+RS 631.0
 RS 783.0
 RS 631.0
 
 3
 
 916.443.10
+l.
 
 Production agricole
+
+personne assujettie à l’obligation de déclarer: la personne visée à l’art. 26
+LD;
+
+m. agent de manutention: l’entreprise de services chargée par l’exploitant de
+l’aéroport d’assurer le lien entre les compagnies aériennes et les transitaires;
+n.
+
+établissement de destination: établissement du lieu vers lequel les animaux
+ou les produits animaux doivent être transportés et qui est désigné comme tel
+dans le DVCE, s’il en existe un;
+
+o.
+
+poste d’inspection frontalier: l’installation où est effectué le contrôle vétérinaire de frontière;
+
+p.
+
+exportateur: la personne physique ou morale responsable de l’exportation.
 
 Chapitre 2
 Section 1
@@ -308,6 +319,13 @@ d’importation harmonisées de l’UE, l’OSAV peut fixer des conditions d’i
 relevant de la police des épizooties, de la protection des animaux et de l’hygiène des
 denrées alimentaires, ou émettre une décision au cas par cas. Il peut, pour ce faire,
 procéder à une analyse des risques dans l’État de provenance.
+4
+
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O
+
+916.443.10
+
 5 En cas de risque élevé sur le plan de la police des épizooties ou de l’hygiène des
 
 denrées alimentaires, il peut fixer des conditions supplémentaires ou interdire les
@@ -322,15 +340,7 @@ Condition d’importation en cas de quarantaine prescrite
 Les animaux pour lesquels une quarantaine est prescrite après l’importation peuvent
 être importés uniquement si le vétérinaire cantonal compétent a agréé au préalable la
 station de quarantaine.
-
-4
-
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O
-
 Art. 7
-
-916.443.10
 
 Animaux assortis de charges spéciales
 
@@ -380,6 +390,13 @@ comme stimulateurs de performances
 0201.3091 et 0202.3091 et provenant d’États n’interdisant pas l’utilisation de substances à action hormonale comme stimulateurs de performances peut être importée
 sur le territoire douanier suisse sans certificat sanitaire agréé par l’UE aux conditions
 suivantes:
+
+5
+
+916.443.10
+
+Production agricole
+
 a.
 
 elle provient d’un établissement en provenance duquel de la viande de bœuf
@@ -404,15 +421,8 @@ e.
 elle fait l’objet d’un engagement d’emploi de la part de l’importateur et de
 tous les acquéreurs visés à l’al. 2.
 
-5
-
-916.443.10
-
-Production agricole
-
 2 L’importateur de la viande de bœuf visée à l’al. 1 et tous les acquéreurs en aval
-doivent fournir à l’Administration fédérale des douanes (AFD) un engagement
-d’emploi de la viande garantissant:
+doivent fournir à l’AFD un engagement d’emploi de la viande garantissant:18
 
 a.
 
@@ -430,8 +440,8 @@ qu’ils respectent les exigences relatives à la déclaration et à la transfor
 
 3 La procédure visée à l’al. 2 et les contrôles sont régis par analogie aux dispositions
 
-édictées sur la base de la LD15 et de l’ordonnance du 1er novembre 2006 sur les
-douanes16.
+édictées sur la base de la LD19 et de l’ordonnance du 1er novembre 2006 sur les
+douanes20.
 4 Les conditions dérogatoires ne s’appliquent pas aux préparations et aux produits à
 
 base de viande de bœuf.
@@ -442,10 +452,62 @@ Déclaration de la viande de bœuf visée à l’art. 9
 1 L’utilisation éventuelle de substances à action hormonale comme stimulateurs de
 
 performance dans la production de la viande de bœuf visée à l’art. 9 doit être déclarée au moment de l’importation sur l’emballage extérieur conformément à l’art. 3,
-al. 1, de l’ordonnance agricole du 26 novembre 2003 sur la déclaration (OAgrD)17.
+al. 1, de l’ordonnance agricole du 26 novembre 2003 sur la déclaration (OAgrD)21.
 2 La déclaration doit figurer dans une langue officielle ou en anglais. La forme de la
 
 déclaration doit respecter l’art. 5 OAgrD.
+Art. 10a22
+
+Interdiction d’importer des produits dérivés de pinnipèdes
+
+1 L’importation de produits dérivés de pinnipèdes est interdite.
+2 Sont admis:
+
+18
+19
+20
+21
+22
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017
+(RO 2017 1661).
+RS 631.0
+RS 631.01
+RS 916.51
+Introduit par le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017
+(RO 2017 1661).
+
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O
+
+916.443.10
+
+a.
+
+l’importation de produits dérivés de pinnipèdes qui:
+1. proviennent des formes de chasse visées à l’art. 3, par. 1, du règlement
+(CE) no 1007/200923, et
+2. sont accompagnés d’une attestation, conforme à l’art. 4 du règlement
+d’exécution (UE) 2015/185024 et au modèle annexé à celui-ci, délivrée
+par un organisme reconnu par la Commission européenne;
+
+b.
+
+les produits dérivés de pinnipèdes emportés par un voyageur pour son usage
+personnel;
+
+c.
+
+l’importation de produits dérivés de pinnipèdes faisant partie des biens d’un
+déménagement;
+
+d.
+
+l’importation de produits dérivés de pinnipèdes destinés à des fins
+d’exposition ou de recherche.
+
 Art. 11
 
 Réimportation de lots refoulés
@@ -474,29 +536,18 @@ intact, la confirmation selon l’al. 1, let. c, n’est pas nécessaire.
 
 produits animaux réimportés peuvent être transportés uniquement vers
 l’établissement de provenance mentionné sur le certificat d’exportation.
-
-15
-16
-17
-
-6
-
-RS 631.0
-RS 631.01
-RS 916.51
-
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O
-
 Art. 12
-
-916.443.10
 
 Échantillons d’exposition et prélèvements
 
 1 L’OSAV peut autoriser l’importation de produits animaux qui ne remplissent pas
 
 les conditions d’importation harmonisées de l’UE s’il est prévu de les utiliser:
+
+23
+
+24
+
 a.
 
 à titre d’échantillons destinés à des expositions, ou
@@ -505,13 +556,44 @@ b.
 
 à titre de prélèvements destinés à des études spéciales ou à des analyses.
 
+Règlement (CE) no 1007/2009 du Parlement européen et du Conseil du 16 septembre
+2009 sur le commerce des produits dérivés du phoque, JO L 286 du 31.10.2009, p. 36;
+modifié en dernier par le règlement (UE) 2015/1775, JO L 262 du 7.10.2015, p. 1.
+Règlement d’exécution (UE) 2015/1850 de la Commission du 13 octobre 2015 portant
+modalités d’application du règlement (CE) no 1007/2009 du Parlement européen et du
+Conseil sur le commerce des produits dérivés du phoque, version du JO L 271 du
+16.10.2015, p. 1.
+
+7
+
+916.443.10
+
+Production agricole
+
+1bis L’autorisation spécifie:
+
+a.
+
+à quelle fin les produits animaux peuvent être utilisés;
+
+b.
+
+si le lot est soumis au contrôle vétérinaire de frontière, et
+
+c.
+
+par quels aéroports il peut être importé.25
+
+1ter Les lots ne peuvent être importés que par voie aérienne directe aux aéroports
+
+spécifiés dans l’autorisation.26
 2 Les produits animaux ne peuvent être utilisés à d’autres fins que celle mentionnée
 
 dans l’autorisation. Il est interdit de les utiliser pour l’alimentation humaine.
 3 Au terme de l’utilisation prévue, les produits animaux doivent être réexportés vers
 
 leur pays de provenance ou éliminés conformément aux dispositions de l’ordonnance du 25 mai 2011 concernant l’élimination des sous-produits animaux
-(OESPA)18.
+(OESPA)27.
 Art. 13
 
 Produits animaux emportés dans le trafic voyageurs
@@ -537,12 +619,31 @@ Art. 15
 
 Principe
 
-1 Le DFI détermine pour quelles rubriques du tarif des douanes un contrôle vétéri-
+1 Le DFI détermine pour quelles rubriques du tarif des douanes et pour quels pro-
 
-naire de frontière des lots est obligatoire à l’importation.
+duits composés un contrôle vétérinaire de frontière des lots est obligatoire à
+l’importation.28
 2 Ne sont pas soumis au contrôle vétérinaire de frontière:
 
-18
+25
+26
+27
+28
+
+8
+
+Introduit par le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017
+(RO 2017 1661).
+Introduit par le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017
+(RO 2017 1661).
+RS 916.441.22
+Nouvelle teneur selon le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017
+(RO 2017 1661).
+
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O
+
+916.443.10
 
 a.
 
@@ -555,14 +656,7 @@ b.
 les produits animaux visés à l’al. 1 importés selon les procédures visées aux
 art. 13 et 14.
 
-RS 916.441.22
-
-7
-
-916.443.10
 Art. 16
-
-Production agricole
 
 Points d’entrée des lots soumis au contrôle vétérinaire de frontière
 
@@ -619,6 +713,12 @@ de l’importation d’un lot soumis au contrôle vétérinaire de frontière,
 l’importateur, la personne assujettie à l’obligation de déclarer et l’établissement de
 destination doivent être enregistrés dans TRACES en leur qualité respective.
 
+9
+
+916.443.10
+
+Production agricole
+
 7 L’importateur et la personne assujettie à l’obligation de déclarer ont accès aux
 
 données concernant les lots qu’ils ont envoyés ou fait envoyer et peuvent traiter les
@@ -630,16 +730,10 @@ Notification préalable au Service vétérinaire de frontière
 1 Les lots soumis au contrôle vétérinaire de frontière doivent être notifiés préalable-
 
 ment au Service vétérinaire de frontière.
-8
+2 Pour ce faire, si les lots doivent être importés avec un DVCE, la partie 1 du DVCE
 
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O
-
-916.443.10
-
-2 Pour ce faire, la partie 1 du DVCE doit être remplie dans TRACES, signée et
-
-transmise au poste d’inspection frontalier concerné.
+doit être remplie dans TRACES, signée et transmise au poste d’inspection frontalier
+concerné.29
 3 La responsabilité de la notification préalable incombe à l’importateur. Ce dernier
 
 peut déléguer cette tâche à une personne assujettie à l’obligation de déclarer.
@@ -690,7 +784,19 @@ Art. 20
 les dispositions de l’UE.
 2 Le DFI désigne les actes législatifs déterminants de l’UE.
 
+29
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017
+(RO 2017 1661).
+
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O
+
 Art. 21
+
+916.443.10
 
 Certificats sanitaires
 
@@ -704,12 +810,6 @@ l’établir.
 3 Le DFI fixe les exigences formelles auxquelles doivent satisfaire les certificats
 
 sanitaires.
-
-9
-
-916.443.10
-
-Production agricole
 
 Section 5
 
@@ -747,9 +847,16 @@ interrompue.
 
 sanitaire peuvent également être entreposés ou transportés sous réfrigération.
 
+11
+
+916.443.10
+
+Production agricole
+
 Section 6
-Contrôles, garde de la douane, entrepôts douaniers et dépôts francs
-sous douane
+Présentation des lots au contrôle vétérinaire de frontière, déclaration
+en douane, garde de la douane, entrepôts douaniers et dépôts francs
+sous douane30
 Art. 24
 
 Présentation des lots au contrôle vétérinaire de frontière
@@ -775,19 +882,46 @@ contrôles vétérinaires de frontière ont lieu uniquement durant les heures
 d’ouverture du poste d’inspection frontalier. Si le contrôle ne peut être effectué le
 jour de l’atterrissage de l’avion, le lot reste à l’aéroport.
 
-10
-
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O
-
-916.443.10
-
 4 Pour les lettres et colis soumis au contrôle vétérinaire de frontière qui sont achemi-
 
 nés par la poste suisse ou liechtensteinoise, l’OSAV peut, si cela se justifie, autoriser
 une procédure dérogeant à l’al. 2, à condition qu’il soit possible de garantir que le
 risque d’introduire une épizootie n’en est pas accru.
+Art. 24a31
+
+Déclaration en douane
+
+1 Dans la déclaration en douane des lots soumis à un contrôle vétérinaire de frontière
+
+en vertu de l’art. 15, al. 1, la personne assujettie à l’obligation de déclarer doit
+indiquer le numéro du DVCE ou de l’autorisation de l’OSAV (art. 12) du lot, après
+la libération de celui-ci par le poste d’inspection frontalier agréé.
+2 Dans la déclaration en douane des lots dispensés du contrôle vétérinaire de fron-
+
+tière, la personne assujettie à l’obligation de déclarer doit indiquer le numéro de
+l’autorisation de l’OSAV.
+3 Dans la déclaration en douane des lots de produits animaux envoyés à des particu-
+
+liers par lettre ou colis au sens de l’art. 14, la personne assujettie à l’obligation de
+déclarer doit indiquer un numéro d’autorisation général. L’OSAV publie le numéro
+d’autorisation général sur Internet.
+
+30
+31
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017
+(RO 2017 1661).
+Introduit par le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017
+(RO 2017 1661).
+
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O
+
 Art. 25
+
+916.443.10
 
 Lots sous la garde du bureau de douane
 
@@ -844,13 +978,6 @@ transportés directement vers l’établissement de destination.
 
 directement et sans transbordement vers l’établissement de destination ou, si les
 conditions d’importation le prévoient, à la station de quarantaine.
-
-11
-
-916.443.10
-
-Production agricole
-
 3 Lors du transport d’animaux à onglons, de galliformes, d’ansériformes et de stru-
 
 thioniformes, il est interdit de charger d’autres animaux dans le moyen de transport.
@@ -861,18 +988,21 @@ Documents d’accompagnement
 1 Les documents ci-après doivent accompagner le lot jusqu’à l’établissement de
 
 destination:
+13
+
+916.443.10
 a.
+
+Production agricole
 
 le DVCE;
 
-b.
-
+b.32 si les lots ne sont introduits que temporairement dans le territoire d’importation ou ne font que transiter par des États de l’UE, l’Islande ou la Norvège:
 des copies certifiées conformes des certificats sanitaires.
-
 2 Les animaux reproducteurs des espèces bovine, porcine, ovine, caprine et équine
 
 doivent être accompagnés en outre d’un certificat d’ascendance conforme aux art. 27
-et 28 de l’ordonnance du 31 octobre 2012 sur l’élevage19.
+et 28 de l’ordonnance du 31 octobre 2012 sur l’élevage33.
 3 L’établissement de destination doit conserver les documents mentionnés à l’al. 1
 
 pendant au moins trois ans après l’arrivée du lot.
@@ -906,7 +1036,7 @@ Art. 30
 
 Viande de bœuf visée à l’art. 9
 
-1 Pour la viande de bœuf visée à l’art. 9, la déclaration selon les art. 3 et 5 OAgrD20
+1 Pour la viande de bœuf visée à l’art. 9, la déclaration selon les art. 3 et 5 OAgrD34
 
 doit être apposée dans une langue officielle sur chaque première enveloppe qui est
 au contact de la viande au plus tard lorsque les lots arrivent dans l’établissement de
@@ -916,12 +1046,20 @@ destination.
 l’art. 9, al. 2, let. b, doit être inscrite dans les documents de vente et les bulletins de
 livraison. Le DFI fixe les exigences formelles auxquelles doit satisfaire la réserve
 d’emploi.
+3 Les parties et chutes de découpe issues de la découpe ou du parage de ladite viande
 
-19
-20
+de bœuf ne peuvent être cédées directement au consommateur que par des établissements de vente au détail. Une déclaration conforme à l’al. 1 doit leur être apposée.
+4 Ladite viande de bœuf ne peut être transformée en préparations de viande ou
 
-12
+produits à base de viande que si ces préparations ou produits sont cédés directement
+32
+33
+34
 
+14
+
+Nouvelle teneur selon le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017
+(RO 2017 1661).
 RS 916.310
 RS 916.51
 
@@ -930,30 +1068,24 @@ et de produits animaux avec les pays tiers. O
 
 916.443.10
 
-3 Les parties et chutes de découpe issues de la découpe ou du parage de ladite viande
-
-de bœuf ne peuvent être cédées directement au consommateur que par des établissements de vente au détail. Une déclaration conforme à l’al. 1 doit leur être apposée.
-4 Ladite viande de bœuf ne peut être transformée en préparations de viande ou
-
-produits à base de viande que si ces préparations ou produits sont cédés directement
 au consommateur par des entreprises de vente au détail. Une déclaration conforme à
 l’al. 1 doit leur être apposée.
 5 Les parties et chutes de ladite viande de bœuf qui ne sont pas employées confor-
 
 mément aux al. 3 et 4 du présent article doivent être éliminées comme matières de
-catégorie 3 au sens de l’OESPA21.
+catégorie 3 au sens de l’OESPA35.
 Art. 31
 
 Bétail de boucherie
 
 Le bétail de boucherie ne peut être acheminé que vers un grand établissement au
 sens de l’art. 3, let. k, de l’ordonnance du 23 novembre 2005 concernant l’abattage
-d’animaux et le contrôle des viandes (OAbCV)22.
+d’animaux et le contrôle des viandes (OAbCV)36.
 Art. 32
 
 Gibier à poil et gibier à plumes
 
-Le gibier à poil non dépouillé et le gibier à plumes non plumé ne peuvent être transportés que dans un abattoir au sens de l’OAbCV23. Leur transformation ultérieure
+Le gibier à poil non dépouillé et le gibier à plumes non plumé ne peuvent être transportés que dans un abattoir au sens de l’OAbCV37. Leur transformation ultérieure
 doit être surveillée conformément aux dispositions de la législation sur les denrées
 alimentaires:
 a.
@@ -981,21 +1113,6 @@ et de l’exhaustivité des documents d’accompagnement.
 est importé via un Etat membre de l’UE, l’Islande ou la Norvège sans avoir subi un
 contrôle vétérinaire de frontière intégral, l’importateur doit informer la personne
 assujettie à l’obligation de déclarer que le lot doit être présenté au Service vétérinaire de frontière pour le contrôle.
-
-21
-22
-23
-
-RS 916.441.22
-RS 817.190
-RS 817.190
-
-13
-
-916.443.10
-
-Production agricole
-
 3 En cas d’importation de produits animaux, l’importateur doit indiquer à la per-
 
 sonne assujettie à l’obligation de déclarer les températures auxquelles les produits
@@ -1003,6 +1120,21 @@ doivent être entreposés (art. 23).
 4 Il doit mettre à la disposition de l’agent de manutention les informations et les
 
 documents requis dans le délai fixé. Il peut également charger un transitaire de
+
+35
+36
+37
+
+RS 916.441.22
+RS 817.190
+RS 817.190
+
+15
+
+916.443.10
+
+Production agricole
+
 mettre à la disposition de l’agent de manutention les informations et les documents
 requis dans le délai fixé.
 5 Lorsqu’un lot soumis au contrôle vétérinaire de frontière est acheminé par lettre ou
@@ -1020,11 +1152,8 @@ a.
 faciliter le travail du Service vétérinaire de frontière en lui présentant d’ellemême les lots à contrôler conformément aux instructions de ce dernier et en
 les reprenant lorsque le contrôle est terminé;
 
-b.
-
-transmettre les instructions du Service vétérinaire de frontière aux personnes
-responsables.
-
+b.38 transmettre les instructions du Service vétérinaire de frontière au transitaire
+ou à l’importateur.
 Art. 35
 
 Agent de manutention
@@ -1047,21 +1176,9 @@ les locaux du Service vétérinaire de frontière prévus à cet effet.
 l’aéroport.
 6 Les exigences de la législation sur la protection des animaux concernant les pen-
 
-sions ou refuges, en particulier les art. 101 à 102 OPAn24, s’appliquent par analogie
+sions ou refuges, en particulier les art. 101 à 102 OPAn39, s’appliquent par analogie
 à la prise en charge des animaux vivants par les agents de manutention.
-
-24
-
-14
-
-RS 455.1
-
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O
-
 Art. 36
-
-916.443.10
 
 Exploitant de l’aéroport
 
@@ -1069,6 +1186,20 @@ Exploitant de l’aéroport
 
 agents de manutention qu’il a mandatés. Tout changement doit être annoncé sans
 délai à l’OSAV.
+38
+39
+
+16
+
+Nouvelle teneur selon le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017
+(RO 2017 1661).
+RS 455.1
+
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O
+
+916.443.10
+
 2 Il informe les agents de manutention des obligations qui leur incombent en vertu de
 
 l’art. 35.
@@ -1130,11 +1261,6 @@ les art. 20 et 21 (étiquetage et certificats sanitaires);
 e.
 
 les art. 22, al. 1, et 23 (transport);
-15
-
-916.443.10
-
-Production agricole
 
 f.
 
@@ -1148,7 +1274,12 @@ h.
 
 les art. 33 à 37 (obligations des personnes concernées).
 
+17
+
+916.443.10
 Art. 40
+
+Production agricole
 
 Notification préalable au Service vétérinaire de frontière
 
@@ -1188,11 +1319,15 @@ des fins de ravitaillement
 1 Si les lots de produits animaux sont entreposés dans une zone franche, un dépôt
 
 franc sous douane ou un entrepôt douanier dans un Etat membre de l’UE, l’art. 12 de
-la directive 97/78/CE25 s’applique.
+la directive 97/78/CE40 s’applique.
+2 Si les lots de produits animaux sont destinés à un opérateur autorisé domicilié dans
 
-25
+l’UE au sens de l’art. 13, al. 1, let. a, de la directive 97/78/CE, les art. 12 et 13 de
+ladite directive s’appliquent.
 
-16
+40
+
+18
 
 Directive 97/78/CE du Conseil du 18 décembre 1997 fixant les principes relatifs à
 l’organisation des contrôles vétérinaires pour les produits en provenance des pays tiers
@@ -1202,13 +1337,9 @@ la directive 2013/20/UE, JO L 158 du 10.6.2013, p. 234
 Echanges d’importation, de transit et d’exportation d’animaux
 et de produits animaux avec les pays tiers. O
 
-916.443.10
-
-2 Si les lots de produits animaux sont destinés à un opérateur autorisé domicilié dans
-
-l’UE au sens de l’art. 13, al. 1, let. a, de la directive 97/78/CE, les art. 12 et 13 de
-ladite directive s’appliquent.
 Art. 43
+
+916.443.10
 
 Poursuite du transport par voie terrestre
 
@@ -1262,12 +1393,6 @@ Obligations des personnes concernées
 En cas de transit, les compagnies aériennes qui transportent les lots remettent les
 informations et les documents requis aux agents de manutention dans le délai fixé.
 
-17
-
-916.443.10
-
-Production agricole
-
 Chapitre 4
 
 Exportation
@@ -1278,7 +1403,13 @@ Principe
 
 Seuls peuvent être exportés du territoire d’importation les animaux et les produits
 animaux qui ne présentent pas de danger pour la santé humaine et animale.
+
+19
+
+916.443.10
 Art. 48
+
+Production agricole
 
 Obligations de l’exportateur
 
@@ -1334,9 +1465,6 @@ protection des animaux et les épizooties.
 
 dont les conditions ne sont pas prévues dans la législation sur les épizooties ou sur
 les denrées alimentaires, comme:
-
-18
-
 a.
 
 des modes de production, de contrôle ou d’étiquetage différents;
@@ -1344,11 +1472,6 @@ des modes de production, de contrôle ou d’étiquetage différents;
 b.
 
 des exigences différentes auxquelles doivent satisfaire les locaux et les équipements;
-
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O
-
-916.443.10
 
 c.
 
@@ -1362,19 +1485,26 @@ la réalisation d’analyses de laboratoire non agréées en Suisse pour diagnos
 
 a.
 
+20
+
 les produits animaux ne sont pas préjudiciables à la santé;
 
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O
+
 b.
+
+916.443.10
 
 les autorités compétentes du pays de destination ont expressément approuvé
 les conditions.
 
 4 L’OSAV peut en outre fixer des exigences formelles auxquelles doivent satisfaire
 
-les certificats étrangers. Il peut prescrire des mesures permettant d’assurer la traçabilité, notamment l’utilisation de papier de sécurité ainsi que l’annonce obligatoire et
+les certificats sanitaires. Il peut prescrire des mesures permettant d’assurer la traçabilité, notamment l’utilisation de papier de sécurité ainsi que l’annonce obligatoire et
 la tenue obligatoire d’un registre. Il inscrit les exigences formelles et les mesures
 permettant d’assurer la traçabilité dans des directives techniques destinées aux
-autorités cantonales.
+autorités cantonales.41
 5 Il peut conclure avec le pays de destination un accord qui fixe la teneur des certifi-
 
 cats sanitaires à utiliser et les conditions à respecter en vertu du présent article.
@@ -1396,7 +1526,7 @@ la protection des animaux et s’il satisfait, le cas échéant, aux exigences s
 être régulièrement contrôlés selon les directives du pays de destination.
 4 Les contrôles effectués selon les directives du pays de destination peuvent être
 
-exécutés en même temps que les contrôles effectués dans les établissements autorisés en vertu de l’art. 13 ODAlOUs26.
+exécutés en même temps que les contrôles effectués dans les établissements autorisés en vertu de l’art. 13 ODAlOUs42.
 5 L’autorité cantonale compétente communique à l’OSAV la liste des autorisations
 
 délivrées. L’OSAV tient une liste des établissements d’exportation autorisés.
@@ -1408,25 +1538,30 @@ animaux
 1 Les sous-produits animaux ci-après ne peuvent être exportés qu’avec une autorisa-
 
 tion de l’OSAV:
-
-26
-
-RS 817.02
-
-19
-
-916.443.10
-
-Production agricole
-
 a.
 
-sous-produits animaux des catégories 1 et 2 visés aux art. 5 et 6 OESPA27, à
+41
+42
+43
+44
+
+sous-produits animaux des catégories 1 et 2 visés aux art. 5 et 6 OESPA43, à
 l’exception des échantillons destinés à des fins de recherche et de diagnostic,
 des échantillons commerciaux et des pièces d’exposition au sens des art. 11
-et 12 du règlement (UE) no 142/201128;
+et 12 du règlement (UE) no 142/201144;
+Nouvelle teneur selon le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017
+(RO 2017 1661).
+RS 817.02
+RS 916.441.22
+Règlement (UE) no 142/2011 de la Commission du 25 février 2011 portant application du
+règlement (CE) no 1069/2009 du Parlement européen et du Conseil établissant des règles
 
+21
+
+916.443.10
 b.
+
+Production agricole
 
 sous-produits animaux de catégorie 3 visés à l’art. 7 OESPA, à l’exception
 des produits visés à l’art. 39, al. 3, OESPA.
@@ -1464,7 +1599,7 @@ Règles spéciales applicables aux dispositifs médicaux
 
 Si le pays de destination exige un contrôle vétérinaire officiel pour l’exportation de
 dispositifs médicaux au sens de l’art. 2, al. 2, de la loi du 15 décembre 2000 sur les
-produits thérapeutiques29, les art. 47 à 51 et 105 de la présente ordonnance
+produits thérapeutiques45, les art. 47 à 51 et 105 de la présente ordonnance
 s’appliquent.
 
 Chapitre 5
@@ -1473,53 +1608,7 @@ Section 1
 Contrôles
 Déroulement
 
-Art. 54
-
-Bureau de douane
-
-1 Le bureau de douane garantit que les lots soumis au contrôle vétérinaire de fron-
-
-tière ne quittent l’emplacement officiel:
-a.
-27
-28
-
-29
-
-20
-
-qu’après avoir été libérés par le Service vétérinaire de frontière, et
-
-RS 916.441.22
-Règlement (UE) no 142/2011 de la Commission du 25 février 2011 portant application du
-règlement (CE) no 1069/2009 du Parlement européen et du Conseil établissant des règles
-sanitaires applicables aux sous-produits animaux et produits dérivés non destinés à la
-consommation humaine et portant application de la directive 97/78/CE du Conseil en ce
-qui concerne certains échantillons et articles exemptés des contrôles vétérinaires effectués
-aux frontières en vertu de cette directive, JO L 54 du 26.2.2011, p. 1; modifié en dernier
-lieu par le règlement (UE) no 2015/9, JO L 3 du 7.1.2015, p. 10
-RS 812.21
-
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O
-
-b.
-
-916.443.10
-
-que si le paiement des émoluments visés à l’art. 103, al. 1, let. a, est garanti.
-
-2 Les lots de produits animaux importés assortis de charges spéciales selon l’art. 8,
-
-sont libérés par le bureau de douane à charge pour l’établissement de destination
-d’annoncer l’arrivée du lot, comme le prévoit l’art. 29, al. 1, dans les trois jours
-ouvrables suivant sa libération par le poste d’inspection frontalier.
-3 S’il s’agit d’un lot d’animaux à onglons, de galliformes, d’ansériformes ou de
-
-struthioniformes ayant fait l’objet d’un contrôle vétérinaire de frontière intégral à un
-poste d’inspection frontalier d’un Etat membre de l’UE, d’Islande ou de Norvège, le
-bureau de douane vérifie si un DVCE accompagne le lot. En l’absence de DVCE, il
-en informe l’autorité cantonale compétente.
+Art. 5446
 Art. 55
 
 Contrôle vétérinaire de frontière
@@ -1530,6 +1619,12 @@ d’inspection frontalier par le Service vétérinaire de frontière.
 2 Avant de contrôler un lot, le Service vétérinaire de frontière vérifie les données
 
 concernant:
+
+45
+46
+
+22
+
 a.
 
 la provenance, notamment l’établissement de provenance;
@@ -1538,7 +1633,20 @@ b.
 
 l’établissement de destination;
 
+sanitaires applicables aux sous-produits animaux et produits dérivés non destinés à la
+consommation humaine et portant application de la directive 97/78/CE du Conseil en ce
+qui concerne certains échantillons et articles exemptés des contrôles vétérinaires effectués
+aux frontières en vertu de cette directive, JO L 54 du 26.2.2011, p. 1; modifié en dernier
+lieu par le règlement (UE) no 2015/9, JO L 3 du 7.1.2015, p. 10
+RS 812.21
+Abrogé par le ch. I de l’O du 3 mars 2017, avec effet au 1er avr. 2017 (RO 2017 1661).
+
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O
+
 c.
+
+916.443.10
 
 les contestations existantes.
 
@@ -1579,13 +1687,6 @@ ou les produits animaux d’un lot.
 
 la température et le pH.
 3 Il peut prélever des échantillons et les faire analyser en laboratoire.
-
-21
-
-916.443.10
-
-Production agricole
-
 4 Si un échantillon est prélevé, la décision relative à la libération du lot peut être
 
 différée jusqu’à connaissance du résultat. En pareil cas, les échantillons doivent être
@@ -1608,7 +1709,46 @@ disponibles.
 à la personne assujettie à l’obligation de déclarer.
 4 Le Service vétérinaire de frontière conserve les certificats sanitaires. La personne
 
-assujettie à l’obligation de déclarer en reçoit une copie certifiée conforme.
+assujettie à l’obligation de déclarer en reçoit une copie certifiée conforme:
+a.
+
+si les lots ne sont introduits que temporairement dans le territoire d’importation ou ne font que transiter par des États membres de l’UE, l’Islande ou la
+Norvège;
+23
+
+916.443.10
+b.
+
+Production agricole
+
+sur demande, si les lots sont introduits durablement dans le territoire
+d’importation.47
+
+Art. 59a48
+
+Contrôles par le bureau de douane
+
+1 S’agissant
+
+de lots destinés à l’importation, les bureaux de douane des postes
+d’inspection frontaliers agréés vérifient si les contrôles vétérinaires de frontière
+prescrits ont été effectués dans tous les cas où:
+a.
+
+les lots ne sont pas annoncés par le système «e-dec»;
+
+b.
+
+les lots doivent être transportés vers une autre destination et déclarés à un
+autre bureau de douane.
+
+2 Les lots de produits animaux destinés à l’importation, assortis de charges spéciales
+selon l’art. 8, sont libérés par le bureau de douane, à charge pour l’établissement de
+destination d’annoncer l’arrivée du lot, comme le prévoit l’art. 29, al. 1, dans un
+délai de trois jours ouvrés après la libération par le poste d’inspection frontalier.
+3 Pour les lots en transit, la vérification de la réalisation du contrôle vétérinaire de
+frontière prescrit est effectuée par le bureau de douane des postes d’inspection
+frontaliers agréés.
 
 Section 2
 
@@ -1649,21 +1789,23 @@ l’aéroport par voie terrestre.
 
 contrôle d’identité et le contrôle physique des animaux et des produits animaux dont
 le transport se poursuit par voie aérienne seront effectués à un poste d’inspection
-frontalier agréé du pays de destination conformément à l’art. 8, ch. 1, let. b, de la
-directive 91/496/CEE30.
-30
+47
+48
 
-22
+24
 
-Directive 91/496/CEE du Conseil du 15 juillet 1991 fixant les principes relatifs à
-l’organisation des contrôles vétérinaires pour les animaux en provenance de pays tiers
-introduits dans la Communauté et modifiant les directives 89/662/CEE, 90/425/CEE et
+Nouvelle teneur selon le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017
+(RO 2017 1661).
+Introduit par le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017
+(RO 2017 1661).
 
 Echanges d’importation, de transit et d’exportation d’animaux
 et de produits animaux avec les pays tiers. O
 
 916.443.10
 
+frontalier agréé du pays de destination conformément à l’art. 8, ch. 1, let. b, de la
+directive 91/496/CEE49.
 3 Seul un contrôle documentaire est requis pour:
 
 a.
@@ -1689,18 +1831,15 @@ les produits animaux qui restent à bord de l’avion.
 
 justifient, le Service vétérinaire de frontière fait des contrôles supplémentaires des
 lots soumis au contrôle vétérinaire de frontière.
-Art. 62
+Art. 6250
 
 Transit vers un pays tiers
 
 1 Lorsque des lots soumis au contrôle vétérinaire de frontière sont en transit vers un
 
-pays tiers, le Service vétérinaire de frontière fait au moins un contrôle documentaire
-et un contrôle d’identité.
-2 Si les lots poursuivent leur route, depuis l’aéroport, par la voie terrestre, le Service
-
-vétérinaire de frontière fait en outre un contrôle physique.
-3 Le contrôle se limite à une vérification du manifeste de cargaison si:
+pays tiers, le Service vétérinaire de frontière fait des contrôles documentaires et des
+contrôles d’identité par sondage.
+2 Le contrôle se limite à une vérification du manifeste de cargaison si:
 
 a.
 
@@ -1709,11 +1848,12 @@ les produits animaux sont transbordés d’un avion dans un autre dans les
 
 b.
 
-les animaux et les produits animaux restent à bord de l’avion.
+les animaux et produits animaux restent à bord de l’avion.
 
-4 Le Service vétérinaire de frontière peut effectuer des contrôles par sondage sur les
+3 Si depuis l’aéroport les lots poursuivent leur route par la voie terrestre, le Service
 
-lots visés à l’al. 3.
+vétérinaire de frontière fait un contrôle documentaire, un contrôle d’identité et un
+contrôle physique.
 Art. 63
 
 Exportations
@@ -1723,6 +1863,22 @@ Exportations
 s’il soupçonne qu’ils ne sont pas conformes à la législation sur les épizooties, la
 protection des animaux, l’élevage ou les denrées alimentaires.
 2 Les cantons contrôlent le respect des conditions d’exportation.
+
+49
+
+Directive 91/496/CEE du Conseil du 15 juillet 1991 fixant les principes relatifs à
+l’organisation des contrôles vétérinaires pour les animaux en provenance de pays tiers
+introduits dans la Communauté et modifiant les directives 89/662/CEE, 90/425/CEE et
+90/675/CEE, JO L 268 du 24.9.1991, p. 56; modifiée en dernier lieu par la directive 2009/156/CE, JO L 192 du 23.7.2010, p. 1
+50
+Nouvelle teneur selon le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017
+(RO 2017 1661).
+
+25
+
+916.443.10
+
+Production agricole
 
 Section 3
 
@@ -1735,14 +1891,6 @@ Renforcement des contrôles
 1 Le Service vétérinaire de frontière renforce les contrôles en cas d’infraction à la
 
 législation sur les épizooties ou sur les denrées alimentaires ou s’il soupçonne de
-90/675/CEE, JO L 268 du 24.9.1991, p. 56; modifiée en dernier lieu par la directive 2009/156/CE, JO L 192 du 23.7.2010, p. 1
-
-23
-
-916.443.10
-
-Production agricole
-
 telles infractions. Dans ces cas, les lots peuvent être séquestrés, soumis à des analyses de laboratoire, et n’être libérés que si les résultats des analyses sont favorables.
 2 En
 
@@ -1766,7 +1914,7 @@ Réduction des contrôles
 
 L’OSAV peut réduire la fréquence des contrôles physiques lors de l’importation et
 du transit de produits animaux et d’animaux conformément, pour les premiers, aux
-dispositions de la décision 94/360/CE31 et, pour les seconds, à celles de la directive 91/496/CEE32.
+dispositions de la décision 94/360/CE51 et, pour les seconds, à celles de la directive 91/496/CEE52.
 
 Chapitre 6 Mesures
 Section 1
@@ -1781,21 +1929,14 @@ ou de transit et soumis au contrôle vétérinaire de frontière s’ils ne pré
 non-conformité.
 2 Il ordonne si nécessaire:
 
-31
-
-32
-
-24
-
 a.
+51
+
+52
+
+26
 
 la poursuite sécurisée du transport;
-
-b.
-
-le transport du lot dans une station de quarantaine autorisée par le vétérinaire
-cantonal compétent.
-
 Décision de la Commission du 20 mai 1994 relative à la fréquence réduite des contrôles
 physiques des lots de certains produits lors de l’importation en provenance de pays tiers
 au titre 90/675/CEE, JO L 158 du 25.6.1994, p. 41; modifiée en dernier lieu par la décision 2006/590/CE, JO L 240 du 2.9.2006, p. 11
@@ -1804,9 +1945,14 @@ Voir note de bas de page relative à l’art. 61, al. 2
 Echanges d’importation, de transit et d’exportation d’animaux
 et de produits animaux avec les pays tiers. O
 
-Art. 67
+b.
 
 916.443.10
+
+le transport du lot dans une station de quarantaine autorisée par le vétérinaire
+cantonal compétent.
+
+Art. 67
 
 Lots non conformes
 
@@ -1886,7 +2032,7 @@ chaque page du certificat, un cachet portant en rouge la mention «REFOULÉ» da
 un cadre, avec des lettres d’une hauteur de 15 mm.
 4 Si un lot destiné à l’exportation n’est pas conforme, il le séquestre.
 
-25
+27
 
 916.443.10
 Art. 69
@@ -1952,7 +2098,7 @@ sent, à condition que l’importateur prouve, en se fondant sur un document ét
 l’autorité compétente du pays de provenance, que celle-ci admet la réexpédition du
 lot dans le pays de provenance en raison de la différence de réglementation alimentaire entre les deux pays.
 
-26
+28
 
 Echanges d’importation, de transit et d’exportation d’animaux
 et de produits animaux avec les pays tiers. O
@@ -1994,7 +2140,7 @@ les animaux et les produits animaux abandonnés;
 c.
 
 les produits animaux manifestement altérés et les produits animaux chez lesquels un dépassement des valeurs limites fixées dans l’ordonnance du
-26 juin 1995 sur les substances étrangères et les composants33 a été constaté;
+26 juin 1995 sur les substances étrangères et les composants53 a été constaté;
 
 d.
 
@@ -2014,7 +2160,7 @@ dans un autre lieu approprié soit euthanasiés.
 3 Les animaux confisqués pour des raisons de police des épizooties sont euthanasiés.
 4 L’OSAV élimine les produits animaux confisqués et les animaux péris conformé-
 
-ment à l’OESPA34.
+ment à l’OESPA54.
 Art. 73
 
 Mesures immédiates
@@ -2023,13 +2169,13 @@ Mesures immédiates
 
 en cas de menace pour la santé animale, le bien-être animal ou l’intégrité d’autres
 lots.
-33
-34
+53
+54
 
 RS 817.021.23
 RS 916.441.22
 
-27
+29
 
 916.443.10
 
@@ -2043,7 +2189,7 @@ l’isolement des animaux à titre de mesure préventive;
 
 b.
 
-les mesures prévues par l’OFE35, et
+les mesures prévues par l’OFE55, et
 
 c.
 
@@ -2104,9 +2250,9 @@ spéciales
 
 Si des produits animaux assortis de charges spéciales ont fait l’objet d’un contrôle
 vétérinaire de frontière intégral dans le territoire d’importation et sont en transit vers
-35
+55
 
-28
+30
 
 RS 916.401
 
@@ -2159,6 +2305,57 @@ poste d’inspection frontalier en Suisse le confirme lorsque le lot a transité
 
 Section 3
 Mesures autres que les contrôles du Service vétérinaire de frontière
+Art. 79a56
+
+Vérification par recoupement des données lors de la déclaration
+en douane avec le système «e-dec» et mesures
+
+1 Lors de la déclaration en douane avec le système «e-dec» des lots destinés à
+
+l’importation, les données font l’objet d’une vérification électronique par recoupe56
+
+Introduit par le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017
+(RO 2017 1661).
+
+31
+
+916.443.10
+
+Production agricole
+
+ment avec les données figurant dans TRACES et dans le système d’information
+OITE (art. 102a). La vérification par recoupement des données permet de contrôler:
+a.
+
+s’agissant des lots déclarés avec un DVCE: s’ils ont été libérés par un poste
+d’inspection frontalier agréé;
+
+b.
+
+s’agissant des lots déclarés avec une autorisation de l’OSAV: si l’autorisation de l’OSAV existe.
+
+2 Si la vérification des données indique que la libération n’a pas été effectuée par un
+
+poste d’inspection frontalier agréé ou qu’il n’existe pas d’autorisation:
+a.
+
+la déclaration en douane est refusée par le système «e-dec» si le lot doit être
+importé par voie aérienne;
+
+b.
+
+un message est envoyé automatiquement à l’autorité cantonale compétente
+pour le lieu de situation de l’établissement de destination si le lot est importé
+par voie terrestre ou par bateau sur le Rhin.
+
+3 Lors de la déclaration en douane avec le système «e-dec» des lots de produits
+
+animaux envoyés par lettre ou colis à des particuliers, un recoupement électronique
+est effectué avec les données saisies dans le système d’information OITE. Le recoupement des données permet de contrôler si le lot répond aux exigences des importations à usage personnel.
+4 Si le recoupement des données indique que le lot ne répond pas aux exigences des
+
+importations à usage personnel, la déclaration en douane est refusée par le système
+«e-dec».
 Art. 80
 
 Élimination de denrées alimentaires utilisées à des fins
@@ -2167,14 +2364,7 @@ de ravitaillement à bord des avions
 1 Les denrées alimentaires d’origine animale qui étaient destinées au ravitaillement à
 
 bord d’un avion en trafic international et qui ne sont pas gardées dans le même avion
-
-29
-
-916.443.10
-
-Production agricole
-
-pour un autre vol doivent être éliminées par les entreprises de restauration conformément à l’art. 22 OESPA36.
+pour un autre vol doivent être éliminées par les entreprises de restauration conformément à l’art. 22 OESPA57.
 2 Les filières d’élimination choisies par les entreprises de restauration doivent être
 autorisées par le canton concerné.
 3 Les entreprises de restauration communiquent à l’OSAV les filières d’élimination
@@ -2190,28 +2380,41 @@ ou colis postal à des privés
 trafic voyageurs ne remplit pas les conditions d’importation ou de transit de l’art. 13,
 il fait détruire le lot par la personne assujettie à l’obligation de déclarer. Si celle-ci
 s’oppose à la destruction du lot, le bureau de douane informe l’autorité cantonale
-compétente ou, dans un poste d’inspection frontalier, le Service vétérinaire de frontière. Ceux-ci confisquent le lot et organisent son élimination conformément à
-l’OESPA37.
-2 Si les lots de produits animaux acheminés par lettre ou colis ne remplissent pas les
+compétente ou, dans un poste d’inspection frontalier, le Service vétérinaire de fron57
 
-conditions d’importation visées à l’art. 14, le transitaire les transmet au Service
-vétérinaire de frontière.
-Art. 82
+32
+
+RS 916.441.22
+
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O
+
+916.443.10
+
+tière. Ceux-ci confisquent le lot et organisent son élimination conformément à
+l’OESPA58.
+2 Si les lots de produits animaux acheminés par lettre ou colis à des particuliers ne
+
+remplissent pas les conditions d’importation visées à l’art. 14, le transitaire les
+transmet au Service vétérinaire de frontière. Celui-ci confisque le lot et organise son
+élimination conformément à l’OESPA.59
+Art. 8260
 
 Mesures applicables aux importations par bateau sur le Rhin et
 aux aéroports dépourvus d’un poste d’inspection frontalier agréé
 
-1 Le bureau de douane refoule les lots soumis au contrôle vétérinaire de frontière qui
+1 Si le bureau de douane constate que des lots soumis à la visite vétérinaire de fron-
 
-sont annoncés pour importation ou transit par bateau sur le Rhin ou à un aéroport
-dépourvu d’un poste d’inspection frontalier agréé.
-2 Si un lot refoulé ne peut être réexpédié sans délai, le bureau de douane en informe
+tière ont été transportés par bateau sur le Rhin ou se trouvent dans un aéroport
+dépourvu d’un poste d’inspection frontalier agréé, il les retient et en informe
+l’autorité compétente du canton où se situe le bureau de douane concerné.
+2 Les produits animaux sont refoulés via un aéroport suisse directement vers le pays
 
-l’autorité compétente du canton dans lequel se situe le bureau de douane concerné.
-3 Si des produits animaux sont concernés, l’autorité vétérinaire cantonale compé-
-
-tente ordonne leur élimination immédiate conformément à l’OESPA38.
-4 Si des animaux vivants sont concernés, l’autorité cantonale compétente organise
+de provenance. En cas d’impossibilité du refoulement, de dépassement du délai de
+réexpédition, ou de renonciation au refoulement, l’autorité cantonale compétente
+doit éliminer le lot conformément aux dispositions de l’OESPA61 ou en ordonner
+l’élimination.
+3 Si des animaux vivants sont concernés, l’autorité cantonale compétente organise
 
 sans délai leur transport sécurisé vers un poste d’inspection frontalier agréé.
 Art. 83
@@ -2224,24 +2427,10 @@ d’exportation illégaux
 des produits animaux ne remplissent pas les conditions d’importation, de transit ou
 d’exportation, elle le signale:
 a.
-36
-37
-38
-
-30
 
 en cas d’importation et de transit, au Service vétérinaire de frontière;
 
-RS 916.441.22
-RS 916.441.22
-RS 916.441.22
-
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O
-
 b.
-
-916.443.10
 
 en cas d’exportation, à l’autorité cantonale compétente du canton sur le territoire duquel le contrôle a été effectué.
 
@@ -2253,7 +2442,25 @@ territoire duquel le contrôle a été effectué.
 3 Elle informe l’autorité cantonale compétente, sur demande, de tous les faits essen-
 
 tiels et lui donne accès aux dossiers.
+
+58
+59
+60
+61
+
+RS 916.441.22
+Nouvelle teneur selon le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017
+(RO 2017 1661).
+Nouvelle teneur selon le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017
+(RO 2017 1661).
+RS 916.441.22
+
+33
+
+916.443.10
 Art. 84
+
+Production agricole
 
 Mesures à prendre par l’autorité cantonale
 
@@ -2274,7 +2481,7 @@ commis l’infraction.
 
 de provenance. En cas d’impossibilité du refoulement, de dépassement du délai de
 réexpédition, ou de renonciation au refoulement, l’autorité cantonale compétente
-doit éliminer le lot conformément aux dispositions de l’OESPA39 ou en ordonner
+doit éliminer le lot conformément aux dispositions de l’OESPA62 ou en ordonner
 l’élimination.
 
 Section 4
@@ -2294,24 +2501,12 @@ dans une station de quarantaine autorisée par le vétérinaire cantonal compét
 
 b.
 
-dans un troupeau remplissant les exigences de l’art. 68 OFE40.
+dans un troupeau remplissant les exigences de l’art. 68 OFE63.
 
 2 Pour les oiseaux sauvages et d’ornement, la quarantaine doit avoir lieu dans une
 
 installation qui satisfait aux exigences de l’annexe IV du règlement d’exécution
-(UE) no 139/201341.
-39
-40
-
-RS 916.441.22
-RS 916.401
-
-31
-
-916.443.10
-
-Production agricole
-
+(UE) no 139/201364.
 3 Le vétérinaire cantonal définit les modalités du transport des animaux du bureau de
 
 douane à la station de quarantaine et fixe le déroulement de la quarantaine. Il émet
@@ -2319,7 +2514,25 @@ une décision mettant fin à la quarantaine lorsque les délais prescrits sont a
 expiration et que les résultats des analyses sont favorables.
 4 L’OSAV édicte des directives techniques relatives à l’exécution des quarantaines.
 
+62
+63
+64
+
+34
+
+RS 916.441.22
+RS 916.401
+Règlement d’exécution (UE) no 139/2013 de la Commission du 7 janvier 2013 fixant les
+conditions de police sanitaire applicables aux importations de certains oiseaux dans
+l’Union et les conditions de quarantaine qui leur sont applicables, JO L 47 du 20.2.2013,
+p. 1
+
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O
+
 Art. 86
+
+916.443.10
 
 Surveillance vétérinaire officielle
 
@@ -2360,11 +2573,6 @@ Art. 89
 Composition du Service vétérinaire de frontière
 
 Le Service vétérinaire de frontière est composé:
-
-41
-
-32
-
 a.
 
 d’une centrale;
@@ -2381,17 +2589,7 @@ d.
 
 d’assistants du Service vétérinaire de frontière (assistants SVF).
 
-Règlement d’exécution (UE) no 139/2013 de la Commission du 7 janvier 2013 fixant les
-conditions de police sanitaire applicables aux importations de certains oiseaux dans
-l’Union et les conditions de quarantaine qui leur sont applicables, JO L 47 du 20.2.2013,
-p. 1
-
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O
-
 Art. 90
-
-916.443.10
 
 Responsables des postes d’inspection frontaliers
 
@@ -2409,7 +2607,12 @@ Vétérinaires de frontière
 1 Un vétérinaire de frontière doit être présent lors de l’exécution des contrôles.
 2 Il est responsable de la décision finale.
 
+35
+
+916.443.10
 Art. 92
+
+Production agricole
 
 Assistants SVF
 
@@ -2432,7 +2635,7 @@ vétérinaire de frontière
 
 responsables des postes d’inspection frontaliers doivent être titulaires du
 certificat de capacité de vétérinaire officiel dirigeant délivré en vertu de l’ordonnance du 16 novembre 2011 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le secteur vétérinaire
-public42.
+public65.
 
 2 Les vétérinaires de frontière doivent être titulaires du certificat de capacité de
 
@@ -2453,15 +2656,6 @@ Art. 94
 Obligation de renseigner de l’AFD
 
 Sur demande, l’AFD renseigne l’OSAV sur tous les faits importants pour l’exécution de la présente ordonnance et lui donne accès aux dossiers.
-42
-
-RS 916.402
-
-33
-
-916.443.10
-
-Production agricole
 
 Section 2
 
@@ -2474,12 +2668,26 @@ Situation et heures d’ouverture
 1 Les
 
 postes d’inspection frontaliers se situent sur l’emplacement officiel d’un
-bureau de douane au sens de l’art. 29, al. 1, let. c, LD43.
+bureau de douane au sens de l’art. 29, al. 1, let. c, LD66.
 
 2 L’exploitant de l’aéroport met à la disposition de l’OSAV les surfaces ou locaux
 
 nécessaires au service d’inspection frontalier sur le site de l’aéroport.
 3 L’OSAV paie à l’exploitant de l’aéroport un loyer conforme aux prix du marché.
+
+65
+66
+
+36
+
+RS 916.402
+RS 631.0
+
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O
+
+916.443.10
+
 4 Il fixe les heures d’ouverture des postes d’inspection frontaliers.
 
 Art. 96
@@ -2519,10 +2727,6 @@ Enregistrement
 
 1 Les autorités et les personnes ci-après doivent être enregistrées dans TRACES:
 
-43
-
-34
-
 a.
 
 l’OSAV;
@@ -2538,13 +2742,6 @@ les services officiels des vétérinaires cantonaux;
 d.
 
 les services officiels des chimistes cantonaux;
-
-RS 631.0
-
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O
-
-916.443.10
 
 e.
 
@@ -2563,7 +2760,13 @@ effectués par l’OSAV.
 3 Les autorités et les personnes enregistrées doivent annoncer sans délai à l’OSAV
 
 tout changement d’adresse.
+
+37
+
+916.443.10
 Art. 99
+
+Production agricole
 
 Accès
 
@@ -2600,6 +2803,12 @@ Obligations des autorités cantonales
 l’art. 17 et du traitement des données issues de ces enregistrements.
 2 Chaque service cantonal enregistré doit désigner un responsable TRACES.
 
+Art. 101a67
+
+Couplage avec le système «e-dec»
+
+TRACES peut être couplé avec le système «e-dec» en vue de la vérification électronique des données concernant les lots destinés à l’importation par recoupement avec
+les données saisies.
 Art. 102
 
 Coordination
@@ -2611,11 +2820,121 @@ cantonales et la collaboration des autorités cantonales entre elles.
 
 2 Il peut édicter des directives techniques relatives à TRACES.
 
-35
+67
+
+38
+
+Introduit par le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017
+(RO 2017 1661).
+
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O
+
+Section 468
+
+Système d’information OITE
+
+Art. 102a
+
+Exploitation et but
+
+916.443.10
+
+1 L’OSAV veille à l’exploitation du système d’information OITE.
+2 Le système d’information OITE permet à l’OSAV de traiter les données néces-
+
+saires à l’exécution de procédures d’autorisation prévues en cas d’importation et
+d’exportation d’animaux et de produits animaux, et à la gestion de ces autorisations.
+Art. 102b
+
+Contenu
+
+Le système d’information OITE contient les données suivantes concernant l’importation d’animaux et de produits animaux au sens de la présente ordonnance:
+a.
+
+les demandes d’autorisation en suspens avec:
+1. les coordonnées de l’importateur,
+2. les coordonnées des établissements de provenance et de destination,
+3. l’indication du moyen de transport et du trajet,
+4. les données concernant le lot,
+5. l’utilisation prévue, le type de conservation et d’élimination,
+6. les annexes aux demandes d’autorisations;
+
+b.
+
+les autorisations délivrées et les demandes d’autorisation rejetées.
+
+Art. 102c
+
+Traitement de données
+
+1 Les
+
+données contenues dans le système d’information OITE sont saisies par
+l’OSAV.
+
+2 Les collaborateurs de l’OSAV chargés de l’exécution des dispositions sur l’impor-
+
+tation, le transit et l’exportation d’animaux et de produits animaux ont accès aux
+données en ligne. Ils sont autorisés à saisir, à consulter et à traiter ces données.
+Art. 102d
+
+Protection des données
+
+L’OSAV veille à ce que les dispositions sur la protection des données soient respectées. Il édicte un règlement d’exploitation fixant les mesures organisationnelles et
+techniques nécessaires à cet effet.
+Art. 102e
+
+Droits des personnes concernées
+
+1 Les droits des personnes dont les données sont traitées dans le système d’informa-
+
+tion OITE, notamment les droits d’accès, de rectification et d’effacement, sont régis
+par la loi fédérale du 19 juin 1992 sur la protection des données69.
+68
+69
+
+Introduite par le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017
+(RO 2017 1661).
+RS 235.1
+
+39
 
 916.443.10
 
 Production agricole
+
+2 Pour faire valoir ses droits, la personne concernée doit justifier de son identité et
+
+adresser une demande écrite à l’OSAV.
+Art. 102f
+
+Rectification des données
+
+L’OSAV veille à la rectification des données erronées.
+Art. 102g
+
+Sécurité informatique
+
+Les mesures pour garantir la sécurité informatique sont régies par l’ordonnance du
+9 décembre 2011 sur l’informatique dans l’administration fédérale70.
+Art. 102h
+
+Archivage et effacement des données
+
+1 L’archivage des données est régi par les dispositions de la loi fédérale du 26 juin
+
+1998 sur l’archivage71.
+2 Les données relatives aux autorisations délivrées sont effacées 20 ans après le
+
+dernier traitement, celles relatives aux demandes rejetées 5 ans après le dernier
+traitement.
+Art. 102i
+
+Couplage avec le système «e-dec»
+
+Le système d’information OITE peut être couplé avec le système «e-dec» en vue du
+recoupement électronique des données concernant les lots destinés à l’importation.
 
 Chapitre 8
 
@@ -2627,10 +2946,16 @@ Art. 103
 
 1 Sont facturés à l’importateur les émoluments et coûts d’importation ci-après:
 
+70
+71
+72
+
+40
+
 a.
 
 les émoluments pour les prestations et décisions de l’OSAV fixés dans
-l’ordonnance du 30 octobre 1985 sur les émoluments de l’OSAV44;
+l’ordonnance du 30 octobre 1985 sur les émoluments de l’OSAV72;
 
 b.
 
@@ -2654,6 +2979,15 @@ f.
 
 les coûts occasionnés par une analyse des risques réalisée au cas par cas
 visée à l’art. 5, al. 4.
+
+RS 172.010.58
+RS 152.1
+RS 916.472
+
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O
+
+916.443.10
 
 2 Les coûts des analyses de laboratoire sont facturés directement par le laboratoire
 
@@ -2685,15 +3019,6 @@ Les cantons peuvent percevoir des émoluments sur la base du droit cantonal pour
 prestations fournies, les contrôles effectués et les mesures prises en application de la
 présente ordonnance.
 
-44
-
-36
-
-RS 916.472
-
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O
-
 Chapitre 9
 
 Procédure
@@ -2702,11 +3027,9 @@ Art. 107
 
 Décisions et voies de droit
 
-916.443.10
-
 1 Les autorisations et les autres décisions de l’OSAV sont régies par la loi du
 
-20 décembre 1968 sur la procédure administrative45. Pour les oppositions, l’art. 59b
+20 décembre 1968 sur la procédure administrative73. Pour les oppositions, l’art. 59b
 LFE est également applicable.
 2 Les recours et oppositions relevant du champ d’application de la législation sur les
 
@@ -2718,10 +3041,21 @@ Art. 108
 
 Annonce des infractions
 
-1 Le vétérinaire cantonal chargé de prendre des mesures annonce à l’autorité de
+1 Le vétérinaire cantonal ou le chimiste cantonal chargé de prendre des mesures
 
-poursuite pénale compétente les infractions graves aux législations sur les épizooties, sur la protection des animaux, sur les denrées alimentaires et sur l’élevage, en
-particulier celles portant sur:
+annonce à l’autorité de poursuite pénale compétente les infractions graves aux
+
+73
+
+RS 172.021
+
+41
+
+916.443.10
+
+Production agricole
+
+législations sur les épizooties, sur la protection des animaux, sur les denrées alimentaires et sur l’élevage, en particulier celles portant sur:74
 a.
 
 l’identité et la provenance des animaux ou des produits animaux;
@@ -2745,7 +3079,7 @@ Poursuite pénale
 1 En cas d’importation illégale ou de transit illégal, l’autorité de poursuite pénale
 
 cantonale ou l’OSAV ouvre une poursuite pénale. S’il y a simultanément infraction
-à la LD46 ou à la loi du 12 juin 2009 sur la TVA47, l’AFD ouvre une poursuite
+à la LD75 ou à la loi du 12 juin 2009 sur la TVA76, l’AFD ouvre une poursuite
 pénale.
 2 L’AFD notifie et exécute, à la demande des autorités de poursuite pénale canto-
 
@@ -2755,20 +3089,6 @@ lesquelles elle a elle-même enquêté.
 
 poursuite pénale.
 4 L’art. 31 LDAl est réservé.
-
-45
-46
-47
-
-RS 172.021
-RS 631.0
-RS 641.20
-
-37
-
-916.443.10
-
-Production agricole
 
 Chapitre 10 Dispositions finales
 Art. 110
@@ -2789,6 +3109,13 @@ Adaptation des règles techniques
 1 L’OSAV est habilité à apporter des modifications mineures d’ordre technique aux
 
 actes législatifs pertinents de l’UE concernant:
+
+74
+75
+76
+
+42
+
 a.
 
 les conditions d’importation (art. 5, al. 2);
@@ -2800,6 +3127,15 @@ l’étiquetage de l’emballage extérieur des lots (art. 20, al. 2);
 c.
 
 les conditions de transit (art. 38, al. 1 et 2).
+Nouvelle teneur selon le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017
+(RO 2017 1661).
+RS 631.0
+RS 641.20
+
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O
+
+916.443.10
 
 2 Le DFI peut en outre habiliter l’OSAV à procéder à des adaptations techniques
 
@@ -2833,12 +3169,11 @@ Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er janvier 2016, sous réserve de l’al. 2.
 2 L’art. 35, al. 6, entre en vigueur le 1er juillet 2016.
 
-38
-
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O
+43
 
 916.443.10
+
+Production agricole
 
 Annexe
 (art. 112)
@@ -2848,25 +3183,27 @@ I
 Sont abrogées:
 1.
 
-l’ordonnance du 18 avril 2007 concernant l’importation, le transit et l’exportation d’animaux et de produits animaux48;
+l’ordonnance du 18 avril 2007 concernant l’importation, le transit et l’exportation d’animaux et de produits animaux77;
 
 2.
 
-l’ordonnance du 18 avril 2007 concernant l’importation et le transit d’animaux par voie aérienne en provenance de pays tiers49;
+l’ordonnance du 18 avril 2007 concernant l’importation et le transit d’animaux par voie aérienne en provenance de pays tiers78;
 
 3.
 
-l’ordonnance du 27 août 2008 concernant l’importation et le transit de produits animaux par voie aérienne en provenance de pays tiers50.
+l’ordonnance du 27 août 2008 concernant l’importation et le transit de produits animaux par voie aérienne en provenance de pays tiers79.
 
 II
 Les actes mentionnés ci-après sont modifiés comme suit:
-…51
+…80
 
-48
+77
 
-49
-50
-51
+78
+79
+80
+
+44
 
 [RO 2007 1847, 2008 2985 annexe 6 ch. II 1 4157 5197, 2009 1567, 2011 2699 annexe 8
 ch. II 6 5803 annexe 2 ch. II 7, 2012 2855, 2013 949 3041 I 15, 2014 1691 annexe 3 ch. II
@@ -2875,11 +3212,3 @@ ch. II 6 5803 annexe 2 ch. II 7, 2012 2855, 2013 949 3041 I 15, 2014 1691 annexe
 ch. II 3]
 [RO 2008 4173 4869, 2009 1569, 2011 2699 annexe 8 ch. II 7, 2012 2863, 2015 1827 II]
 Les mod. peuvent être consultées au RO 2015 5201.
-
-39
-
-916.443.10
-
-40
-
-Production agricole
