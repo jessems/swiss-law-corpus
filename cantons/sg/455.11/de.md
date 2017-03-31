@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "455.11"
 title: "Vollzugsverordnung zur Gesetzgebung über die Lotterien und die gewerbsmässigen Wetten"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/455.11/versions/49/show_as_json"
+version: "2017-04-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/455.11/versions/2209/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16024"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung<br>zur Gesetzgebung über die Lotterien und die gewerbsmässigen Wetten
 
-vom 17.02.1951 (Stand 05.12.2000)
+vom 17.02.1951 (Stand 01.04.2017)
 
 Landammann und Regierungsrat des Kantons St.Gallen,
 
@@ -25,11 +25,11 @@ verordnen:[^4]
 
 ###### Art. 1 Zuständiges Departement
 
-<sup>1</sup> Der Vollzug der eidgenössischen und kantonalen Bestimmungen über die Lotterien und die gewerbsmässigen Wetten obliegt, sofern in dieser Verordnung nichts anderes bestimmt wird, dem Finanzdepartement.
+<sup>1</sup> Der Vollzug der eidgenössischen und kantonalen Bestimmungen über die Lotterien und die gewerbsmässigen Wetten obliegt, sofern in dieser Verordnung nichts anderes bestimmt wird, dem Volkswirtschaftsdepartement.\*
 
 ###### Art. 2\* Überwachung und Aufsicht
 
-<sup>1</sup> Die Überwachung der Lotterien und gewerbsmässigen Wetten ist, unter Aufsicht des Finanzdepartementes, Sache der politischen Gemeinde.
+<sup>1</sup> Die Überwachung der Lotterien und gewerbsmässigen Wetten ist, unter Aufsicht des Volkswirtschaftsdepartementes, Sache der politischen Gemeinde.\*
 
 <sup>2</sup> Die Überwachungs- und Aufsichtsbehörden sind befugt, in die Bücher und Kontrollen der Veranstalter Einsicht zu nehmen und von den verantwortlichen Personen die notwendigen Auskünfte zu verlangen.
 
@@ -37,9 +37,9 @@ verordnen:[^4]
 
 ###### Art. 3\* Bewilligungsbehörde (BG[^5] Art. 5, 56 Abs. 2, eidgVV[^6] Art. 43, LG[^7] Art. 1)
 
-<sup>1</sup> Lotterien und ihnen gleichgestellte lotterieähnliche Veranstaltungen, die einem gemeinnützigen oder wohltätigen Zwecke dienen, können vom Finanzdepartement bewilligt werden.
+<sup>1</sup> Lotterien und ihnen gleichgestellte lotterieähnliche Veranstaltungen, die einem gemeinnützigen oder wohltätigen Zwecke dienen, können vom Volkswirtschaftsdepartement bewilligt werden.\*
 
-<sup>2</sup> Das Bewilligungsgesuch ist schriftlich einzureichen. Das Finanzdepartement hört die politische Gemeinde an.
+<sup>2</sup> Das Bewilligungsgesuch ist schriftlich einzureichen. Das Volkswirtschaftsdepartement hört die politische Gemeinde an.\*
 
 ###### Art. 4 Inhalt des Gesuches
 
@@ -51,7 +51,7 @@ verordnen:[^4]
 - 4. Angaben darüber, wann, wo und wie die Lotterie, insbesondere die Ziehung, durchgeführt wird;
 - 5. die Publikationsorgane.
 
-<sup>2</sup> Das Finanzdepartement kann vom Gesuchsteller weitere Angaben verlangen.\*
+<sup>2</sup> Das Volkswirtschaftsdepartement kann vom Gesuchsteller weitere Angaben verlangen.\*
 
 ###### Art. 5 Voraussetzungen der Bewilligung (BG[^8] Art. 7 Abs. 1)
 
@@ -69,30 +69,30 @@ verordnen:[^4]
 - 2.\* Zahl, Art und Höhe der Gewinne sowie Bezugsort und Zeitpunkt des Verfalls;
 - 3. Ort und Zeit der Ziehung;
 - 4. die Publikationsorgane;
-- 5.\* das Datum der Bewilligung mit dem Vermerk: «Vom Finanzdepartement am ... bewilligte Lotterie».
+- 5.\* das Datum der Bewilligung mit dem Vermerk: «Vom Volkswirtschaftsdepartement am ... bewilligte Lotterie».
 
 ###### Art. 7\* Ziehung (BG[^9] Art. 11)
 
 <sup>1</sup> Die Ziehung ist öffentlich und unter Zuziehung einer Amts- oder öffentlichen Urkundsperson vorzunehmen.
 
-<sup>2</sup> Innert 14 Tagen seit der Ziehung ist der politischen Gemeinde zuhanden des Finanzdepartementes ein von der Amts- oder Urkundsperson verfasstes Protokoll über den Ziehungsvorgang mit der Ziehungsliste einzureichen. Das Protokoll muss insbesondere die Namen der mitwirkenden Personen sowie die Treffer enthalten, die auf noch nicht ausgegebene Lose entfallen.
+<sup>2</sup> Innert 14 Tagen seit der Ziehung ist der politischen Gemeinde zuhanden des Volkswirtschaftsdepartementes ein von der Amts- oder Urkundsperson verfasstes Protokoll über den Ziehungsvorgang mit der Ziehungsliste einzureichen. Das Protokoll muss insbesondere die Namen der mitwirkenden Personen sowie die Treffer enthalten, die auf noch nicht ausgegebene Lose entfallen.\*
 
 <sup>3</sup> Das Ergebnis der Ziehung ist auf Kosten des Lotterieveranstalters im Amtsblatt zu veröffentlichen. Dabei ist bekannt zu geben, wo die Ziehungslisten und die Gewinne innerhalb der Frist von wenigstens sechs Monaten seit Ablauf der Teilnahmefrist abgeholt werden können.
 
 ###### Art. 8\* Abrechnung
 
-<sup>1</sup> Innert 30 Tagen nach Ablauf der Frist für den Verfall nicht bezogener Gewinne hat der Lotterieveranstalter der politischen Gemeinde zuhanden des Finanzdepartementes eine Abrechnung einzureichen, aus der sich ergibt:
+<sup>1</sup> Innert 30 Tagen nach Ablauf der Frist für den Verfall nicht bezogener Gewinne hat der Lotterieveranstalter der politischen Gemeinde zuhanden des Volkswirtschaftsdepartementes eine Abrechnung einzureichen, aus der sich ergibt:\*
 
 - 1. die Zahl der abgesetzten Lose und der Gesamterlös;
 - 2. die Unkosten der Lotterie;
 - 3. die Zahl und der Gesamtbetrag der zugunsten der Lotterie verfallenen Gewinne;
 - 4. der Reinertrag und die Art der Verwendung.
 
-<sup>2</sup> Die politische Gemeinde reicht dem Finanzdepartement die Abrechnung spätestens im Dezember ein.
+<sup>2</sup> Die politische Gemeinde reicht dem Volkswirtschaftsdepartement die Abrechnung spätestens im Dezember ein.\*
 
 ###### Art. 9\* Gebühren
 
-<sup>1</sup> Für die Bewilligung und Beaufsichtigung der Lotterien hat der Gesuchsteller eine Gebühr zu entrichten, die vom Finanzdepartement festgesetzt wird. Sie fällt je zur Hälfte dem Staat und der politischen Gemeinde zu, die mit der Überwachung der Lotterie betraut ist.
+<sup>1</sup> Für die Bewilligung und Beaufsichtigung der Lotterien hat der Gesuchsteller eine Gebühr zu entrichten, die vom Volkswirtschaftsdepartement festgesetzt wird. Sie fällt je zur Hälfte dem Staat und der politischen Gemeinde zu, die mit der Überwachung der Lotterie betraut ist.\*
 
 <sup>2</sup> Die Gebühr für von der Interkantonalen Landeslotterie durchgeführte Lotterien fällt dem Staat zu.
 
@@ -102,7 +102,7 @@ verordnen:[^4]
 
 <sup>1</sup> Die von der Interkantonalen Landeslotterie durchgeführten Lotterien richten sich nach der Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Lotterien.[^10]
 
-<sup>2</sup> Das Finanzdepartement kann für solche Lotterien von den Vorschriften nach Art. 3 bis 8 dieser Verordnung abweichende Regelungen verfügen.
+<sup>2</sup> Das Volkswirtschaftsdepartement kann für solche Lotterien von den Vorschriften nach Art. 3 bis 8 dieser Verordnung abweichende Regelungen verfügen.\*
 
 # (3.) III. Tombola- und Lottoveranstaltungen\*
 
@@ -120,7 +120,7 @@ verordnen:[^4]
 
 <sup>1</sup> Die Bewilligung wird von der politischen Gemeinde erteilt.
 
-<sup>2</sup> Übersteigt die Verlosungssumme Fr. 30 000.–, so bedarf die Bewilligung der Zustimmung des Finanzdepartementes.
+<sup>2</sup> Übersteigt die Verlosungssumme Fr. 30 000.–, so bedarf die Bewilligung der Zustimmung des Volkswirtschaftsdepartementes.\*
 
 <sup>3</sup> Für den Verkauf von Tombolalosen in mehreren Gemeinden ist eine Bewilligung bei den zuständigen politischen Gemeinden einzuholen.
 
@@ -146,7 +146,7 @@ verordnen:[^4]
 
 <sup>2</sup> Bleibt der Wert der verkauften Lose oder der geleisteten Einsätze unter der bewilligten Verlosungs- oder Plansumme, so entsteht daraus kein Anspruch auf eine Herabsetzung der Gebühr.
 
-<sup>3</sup> Die politischen Gemeinden reichen im Dezember dem Finanzdepartement die jährlichen Abrechnungen über den staatlichen Gebührenanteil samt den Bewilligungskopien ein.
+<sup>3</sup> Die politischen Gemeinden reichen im Dezember dem Volkswirtschaftsdepartement die jährlichen Abrechnungen über den staatlichen Gebührenanteil samt den Bewilligungskopien ein.\*
 
 <sup>4</sup> Für den Verkauf von Losen einer Tombolaveranstaltung, die in einer anderen Gemeinde durchgeführt wird, kann die politische Gemeinde eine Gebühr erheben. Sie fällt der politischen Gemeinde zu.
 
@@ -154,7 +154,7 @@ verordnen:[^4]
 
 <sup>1</sup> Bei Lottoveranstaltungen dürfen der Verkauf von Einsatzkarten, die Ermittlung der Gewinner und die Ausrichtung der Gewinne nur während der Veranstaltung erfolgen.
 
-<sup>2</sup> Tombolalose dürfen mit Zustimmung der politischen Gemeinde in der Regel während höchstens eines Monats vor dem Unterhaltungsanlass verkauft werden. Die politische Gemeinde kann ausnahmsweise mit Zustimmung des Finanzdepartementes einen weitergehenden Vorverkauf für Veranstaltungen mit einer Verlosungssumme über Fr. 20 000.– bewilligen.
+<sup>2</sup> Tombolalose dürfen mit Zustimmung der politischen Gemeinde in der Regel während höchstens eines Monats vor dem Unterhaltungsanlass verkauft werden. Die politische Gemeinde kann ausnahmsweise mit Zustimmung des Volkswirtschaftsdepartementes einen weitergehenden Vorverkauf für Veranstaltungen mit einer Verlosungssumme über Fr. 20 000.– bewilligen.\*
 
 <sup>3</sup> Lose und Lottoeinsatzkarten dürfen nur bis zum Betrag der bewilligten Verlosungs- oder Plansumme vorbereitet und verkauft werden. Auf Losen und Lottoeinsatzkarten sind anzugeben:
 
@@ -187,7 +187,7 @@ verordnen:[^4]
 
 ###### Art. 14 Bewilligung und Gebühren (BG[^15] Art. 28, eidgVV[^16] Art. 38)
 
-<sup>1</sup> Die Bewilligungen für die Ausübung des gewerbsmässigen Handels mit Prämienlosen als Geschäftsinhaber, Gehilfen und Agenten werden durch das Finanzdepartement erteilt. Die Bewilligung kann an sichernde Bedingungen geknüpft werden.
+<sup>1</sup> Die Bewilligungen für die Ausübung des gewerbsmässigen Handels mit Prämienlosen als Geschäftsinhaber, Gehilfen und Agenten werden durch das Volkswirtschaftsdepartement erteilt. Die Bewilligung kann an sichernde Bedingungen geknüpft werden.\*
 
 <sup>2</sup> Der Inhaber einer solchen Bewilligung hat eine jährliche, nach dem Umsatz festgesetzte Gebühr zu entrichten.\*
 
@@ -201,11 +201,11 @@ verordnen:[^4]
 
 <sup>1</sup> Der Wetteinsatz darf Fr. 20.– nicht übersteigen. Vom Gesamtbetrag der Wetteinsätze sind mindestens 70 Prozent unter die Gewinner zu verteilen.\*
 
-<sup>2</sup> Innert 14 Tagen seit der Veranstaltung ist dem Finanzdepartement eine Abrechnung einzureichen.
+<sup>2</sup> Innert 14 Tagen seit der Veranstaltung ist dem Volkswirtschaftsdepartement eine Abrechnung einzureichen.\*
 
 ###### Art. 17 Überwachung und Gebühren
 
-<sup>1</sup> Das Finanzdepartement bestimmt bei der Erteilung der Bewilligung das Nähere über die Durchführung und Überwachung und setzt in sinngemässer Anwendung von Art. 9 die Gebühren[^19] fest.\*
+<sup>1</sup> Das Volkswirtschaftsdepartement bestimmt bei der Erteilung der Bewilligung das Nähere über die Durchführung und Überwachung und setzt in sinngemässer Anwendung von Art. 9 die Gebühren[^19] fest.\*
 
 # (6.) VI. Schlussbestimmungen
 
@@ -222,32 +222,49 @@ nGS 13-42
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 13-42 | 17.02.1951 | 17.02.1951 |
+| Art. 1, Abs. 1 | geändert | 2017-023 | 14.03.2017 | 01.04.2017 |
 | Art. 2 | geändert | 36-30 | 05.12.2000 | *keine Angabe* |
+| Art. 2, Abs. 1 | geändert | 2017-023 | 14.03.2017 | 01.04.2017 |
 | Art. 3 | geändert | 36-30 | 05.12.2000 | *keine Angabe* |
+| Art. 3, Abs. 1 | geändert | 2017-023 | 14.03.2017 | 01.04.2017 |
+| Art. 3, Abs. 2 | geändert | 2017-023 | 14.03.2017 | 01.04.2017 |
 | Art. 4, Abs. 1, 1. | geändert | 21-51 | 11.02.1986 | *keine Angabe* |
 | Art. 4, Abs. 1, 2. | geändert | 21-51 | 11.02.1986 | *keine Angabe* |
 | Art. 4, Abs. 2 | geändert | 21-51 | 11.02.1986 | *keine Angabe* |
+| Art. 4, Abs. 2 | geändert | 2017-023 | 14.03.2017 | 01.04.2017 |
 | Art. 6, Abs. 2, 2. | geändert | 21-51 | 11.02.1986 | *keine Angabe* |
 | Art. 6, Abs. 2, 5. | geändert | 31-31 | 15.01.1996 | *keine Angabe* |
+| Art. 6, Abs. 2, 5. | geändert | 2017-023 | 14.03.2017 | 01.04.2017 |
 | Art. 7 | geändert | 36-30 | 05.12.2000 | *keine Angabe* |
+| Art. 7, Abs. 2 | geändert | 2017-023 | 14.03.2017 | 01.04.2017 |
 | Art. 8 | geändert | 36-30 | 05.12.2000 | *keine Angabe* |
+| Art. 8, Abs. 1 | geändert | 2017-023 | 14.03.2017 | 01.04.2017 |
+| Art. 8, Abs. 2 | geändert | 2017-023 | 14.03.2017 | 01.04.2017 |
 | Art. 9 | geändert | 36-30 | 05.12.2000 | *keine Angabe* |
+| Art. 9, Abs. 1 | geändert | 2017-023 | 14.03.2017 | 01.04.2017 |
 | Art. 10 | aufgehoben | 21-51 | 11.02.1986 | *keine Angabe* |
 | Art. 10 | eingefügt | 31-31 | 15.01.1996 | *keine Angabe* |
+| Art. 10, Abs. 2 | geändert | 2017-023 | 14.03.2017 | 01.04.2017 |
 | Gliederungstitel 3. | geändert | 13-21 | 25.04.1978 | *keine Angabe* |
 | Art. 11 | geändert | 13-21 | 25.04.1978 | *keine Angabe* |
 | Art. 12 | geändert | 13-21 | 25.04.1978 | *keine Angabe* |
 | Art. 12<sup>bis</sup> | geändert | 36-30 | 05.12.2000 | *keine Angabe* |
+| Art. 12<sup>bis</sup>, Abs. 2 | geändert | 2017-023 | 14.03.2017 | 01.04.2017 |
 | Art. 12<sup>ter</sup> | geändert | 36-30 | 05.12.2000 | *keine Angabe* |
 | Art. 13 | geändert | 36-30 | 05.12.2000 | *keine Angabe* |
+| Art. 13, Abs. 3 | geändert | 2017-023 | 14.03.2017 | 01.04.2017 |
 | Art. 13<sup>bis</sup> | geändert | 36-30 | 05.12.2000 | *keine Angabe* |
+| Art. 13<sup>bis</sup>, Abs. 2 | geändert | 2017-023 | 14.03.2017 | 01.04.2017 |
 | Art. 13<sup>ter</sup> | geändert | 36-30 | 05.12.2000 | *keine Angabe* |
 | Art. 13<sup>quater</sup> | eingefügt | 21-51 | 11.02.1986 | *keine Angabe* |
+| Art. 14, Abs. 1 | geändert | 2017-023 | 14.03.2017 | 01.04.2017 |
 | Art. 14, Abs. 2 | geändert | 22-48 | 19.05.1987 | *keine Angabe* |
 | Art. 15 | geändert | 31-31 | 15.01.1996 | *keine Angabe* |
 | Art. 16, Abs. 1 | geändert | 21-51 | 11.02.1986 | *keine Angabe* |
 | Art. 16, Abs. 1 | geändert | 31-31 | 15.01.1996 | *keine Angabe* |
+| Art. 16, Abs. 2 | geändert | 2017-023 | 14.03.2017 | 01.04.2017 |
 | Art. 17, Abs. 1 | geändert | 31-31 | 15.01.1996 | *keine Angabe* |
+| Art. 17, Abs. 1 | geändert | 2017-023 | 14.03.2017 | 01.04.2017 |
 | Art. 18 | aufgehoben | GS 20, 1163 | 24.12.1955 | *keine Angabe* |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -282,6 +299,23 @@ nGS 13-42
 | 05.12.2000 | *keine Angabe* | Art. 13 | geändert | 36-30 |
 | 05.12.2000 | *keine Angabe* | Art. 13<sup>bis</sup> | geändert | 36-30 |
 | 05.12.2000 | *keine Angabe* | Art. 13<sup>ter</sup> | geändert | 36-30 |
+| 14.03.2017 | 01.04.2017 | Art. 1, Abs. 1 | geändert | 2017-023 |
+| 14.03.2017 | 01.04.2017 | Art. 2, Abs. 1 | geändert | 2017-023 |
+| 14.03.2017 | 01.04.2017 | Art. 3, Abs. 1 | geändert | 2017-023 |
+| 14.03.2017 | 01.04.2017 | Art. 3, Abs. 2 | geändert | 2017-023 |
+| 14.03.2017 | 01.04.2017 | Art. 4, Abs. 2 | geändert | 2017-023 |
+| 14.03.2017 | 01.04.2017 | Art. 6, Abs. 2, 5. | geändert | 2017-023 |
+| 14.03.2017 | 01.04.2017 | Art. 7, Abs. 2 | geändert | 2017-023 |
+| 14.03.2017 | 01.04.2017 | Art. 8, Abs. 1 | geändert | 2017-023 |
+| 14.03.2017 | 01.04.2017 | Art. 8, Abs. 2 | geändert | 2017-023 |
+| 14.03.2017 | 01.04.2017 | Art. 9, Abs. 1 | geändert | 2017-023 |
+| 14.03.2017 | 01.04.2017 | Art. 10, Abs. 2 | geändert | 2017-023 |
+| 14.03.2017 | 01.04.2017 | Art. 12<sup>bis</sup>, Abs. 2 | geändert | 2017-023 |
+| 14.03.2017 | 01.04.2017 | Art. 13, Abs. 3 | geändert | 2017-023 |
+| 14.03.2017 | 01.04.2017 | Art. 13<sup>bis</sup>, Abs. 2 | geändert | 2017-023 |
+| 14.03.2017 | 01.04.2017 | Art. 14, Abs. 1 | geändert | 2017-023 |
+| 14.03.2017 | 01.04.2017 | Art. 16, Abs. 2 | geändert | 2017-023 |
+| 14.03.2017 | 01.04.2017 | Art. 17, Abs. 1 | geändert | 2017-023 |
 
 [^1]: SR 935.51.
 [^2]: SR 935.511.
@@ -296,7 +330,7 @@ nGS 13-42
 [^11]: BG betreffend die Lotterien und die gewerbsmässigen Wetten vom 8. Juni 1923, SR 935.51.
 [^12]: G über die Lotterien und die gewerbsmässigen Wetten, sGS 455.1.
 [^13]: G über die Lotterien und die gewerbsmässigen Wetten, sGS 455.1.
-[^14]: Vgl. Nrn. 50.15-18GebT, sGS 821.5.
+[^14]: Vgl. Nrn. 50.15 bis 18 GebT, sGS 821.5.
 [^15]: BG betreffend die Lotterien und die gewerbsmässigen Wetten vom 8. Juni 1923, SR 935.51.
 [^16]: Eidg Vollziehungsverordnung betreffend die Lotterien und die gewerbsmässigen Wetten vom 27. Mai 1924, SR 935.511.
 [^17]: BG betreffend die Lotterien und die gewerbsmässigen Wetten vom 8. Juni 1923, SR 935.51.
