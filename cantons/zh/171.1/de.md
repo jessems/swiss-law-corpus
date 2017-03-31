@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2017-02-01"
-source: "https://www.lexfind.ch/tolv/122767/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/122770/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22118"
 format: "pdf"
 ---
@@ -16,9 +16,9 @@ Kantonsratsgesetz (KRG)
 Kantonsratsgesetz (KRG)29
 (vom 5. April 1981)1
 I. Allgemeine Bestimmungen
-§ 1.27 Der Kantonsrat wird nach den Bestimmungen des Gesetzes Wahl
+§ 1.28 Der Kantonsrat wird nach den Bestimmungen des Gesetzes Wahl
 über die politischen Rechte3 gewählt.
-§ 2.27 1 Der Regierungsrat beruft die Mitglieder des Kantonsrates Konstituierende
+§ 2.28 1 Der Regierungsrat beruft die Mitglieder des Kantonsrates Konstituierende
 auf den sechsten der Wahl folgenden Montag zur konstituierenden Sitzung
 a. Einberufung
 Sitzung ein.
@@ -46,10 +46,10 @@ Sekretariats folgende Formel verlesen hat:
 2 «Ich gelobe als Mitglied dieses Rates Verfassung und Gesetze des
 Bundes und des Kantons Zürich zu halten, die Rechte der Menschen
 und des Volkes zu schützen und die Einheit und Würde des Staates zu
-wahren. Die Pflichten meines Amtes will ich gewissenhaft erfüllen.»22
+wahren. Die Pflichten meines Amtes will ich gewissenhaft erfüllen.»23
 3 Das Amtsgelübde kann auch durch schriftliche Erklärung abgelegt werden.
 
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 1
 
@@ -59,12 +59,12 @@ Kantonsratsgesetz (KRG)
 
 4 Weigert sich ein Mitglied, das Amtsgelübde zu leisten, erklärt der
 Kantonsrat dessen Wahl als nichtig und ersucht den Regierungsrat, das
-nachfolgende Ersatzmitglied zu bezeichnen beziehungsweise eine Nachwahl anzuordnen.22
+nachfolgende Ersatzmitglied zu bezeichnen beziehungsweise eine Nachwahl anzuordnen.23
 
 Prüfung der
 Wahlakten
 
-§ 5.27 1 Nach der Leistung des Amtsgelübdes prüft die Geschäftsleitung die Wahlakten. Der Rat erwahrt die Ergebnisse der Wahlen
+§ 5.28 1 Nach der Leistung des Amtsgelübdes prüft die Geschäftsleitung die Wahlakten. Der Rat erwahrt die Ergebnisse der Wahlen
 aufgrund des Berichts und Antrages des Regierungsrates.
 2 Mitglieder, deren Wahl angefochten ist, treten bei der Behandlung des Rekurses in den Ausstand.
 3 Mitglieder, die während der Amtsdauer in den Rat eintreten, können erst nach der Leistung des Amtsgelübdes an den Verhandlungen
@@ -73,7 +73,7 @@ teilnehmen.
 Offenlegung
 von Interessenbindungen
 
-§ 5 a. 1 Beim Eintritt in den Kantonsrat unterrichtet jedes Mitglied die Geschäftsleitung schriftlich über:22
+§ 5 a. 1 Beim Eintritt in den Kantonsrat unterrichtet jedes Mitglied die Geschäftsleitung schriftlich über:23
 1. seine berufliche Tätigkeit,
 2. die Tätigkeit in Führungs- und Aufsichtsgremien kommunaler, kantonaler, schweizerischer und ausländischer Körperschaften, Anstalten und Stiftungen des privaten und öffentlichen Rechts,
 3. dauernde Leitungs- und Beratungsfunktionen für kommunale, kantonale, schweizerische und ausländische Interessengruppen,
@@ -81,7 +81,7 @@ von Interessenbindungen
 2 Änderungen sind zu Beginn jedes Kalenderjahres anzugeben.
 Das Berufsgeheimnis bleibt vorbehalten.
 3 Die Parlamentsdienste erstellen ein Register über die Angaben
-der Ratsmitglieder. Dieses ist öffentlich.22
+der Ratsmitglieder. Dieses ist öffentlich.23
 4 Die Geschäftsleitung des Kantonsrates wacht über die Einhaltung der Offenlegungspflichten. Sie fordert die Ratsmitglieder zu Beginn jedes Amtsjahres auf, sich im Register der Interessenbindungen
 einzutragen.53
 5 Ratsmitglieder, deren persönliche Interessen von einem Geschäft
@@ -91,7 +91,7 @@ wenn sie sich in einer Kommission oder im Rat äussern.
 Sitzungen
 
 § 6. 1 Das Präsidium beruft den Kantonsrat von sich aus ein, ferner dann, wenn die Geschäftsleitung, mindestens 30 Mitglieder oder
-der Regierungsrat es begehren.22
+der Regierungsrat es begehren.23
 2 Die Einladung zu den Sitzungen richtet sich auch an den Regierungsrat.
 
 2
@@ -100,7 +100,7 @@ Kantonsratsgesetz (KRG)
 
 171.1
 
-§ 7.20 1 Die Einladung wird den Mitgliedern unter Angabe der Einladung,
+§ 7.21 1 Die Einladung wird den Mitgliedern unter Angabe der Einladung,
 Verhandlungsgegenstände mindestens vier Tage vor der Sitzung zuge- Zustellungen
 stellt. Im Amtsblatt erscheinen die Geschäfte, deren Behandlung in
 Aussicht steht.
@@ -111,11 +111,11 @@ dessen Behandlung auf eine spätere Sitzung zu verschieben, wenn
 Stellungnahmen zu Motionen und Postulaten sowie Antworten auf
 Interpellationen und Anfragen werden den Mitgliedern zugestellt.
 Berichte und Anträge werden im Amtsblatt veröffentlicht.
-§ 8.22 1 Der Kantonsrat ist beschlussfähig, wenn mehr als die Beschlussfähigkeit
+§ 8.23 1 Der Kantonsrat ist beschlussfähig, wenn mehr als die Beschlussfähigkeit
 Hälfte seiner Mitglieder anwesend ist.
 2 Wird vor Beginn der Abstimmung die Beschlussfähigkeit bezweifelt, ordnet das Präsidium die Zählung der anwesenden Ratsmitglieder
 an. Es kann die Abstimmung für kurze Zeit aussetzen. Stellt das Präsidium fest, dass der Rat nicht beschlussfähig ist, hebt es die Sitzung
-auf.25
+auf.26
 § 8 a.53 1 Ratsmitglieder treten in den Ausstand, wenn sie vom Ausstand
 Geschäft als einzelne unmittelbar betroffen sind:
 a. in eigener Sache,
@@ -133,7 +133,7 @@ der Beratung. Ist die Ausstandspflicht strittig, entscheidet der Rat.
 Kantonsrat die Öffentlichkeit für die Behandlung eines einzelnen
 Geschäftes ausschliessen.
 
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 3
 
@@ -143,29 +143,29 @@ Kantonsratsgesetz (KRG)
 
 2 Die Zuhörenden haben sich störender Äusserungen des Beifalls
 oder der Missbilligung zu enthalten. Das Präsidium ist befugt, Personen, welche die Verhandlungen stören, wegweisen oder die Tribüne
-räumen zu lassen. Zu diesem Zweck verfügt es über die Kantonspolizei.22
+räumen zu lassen. Zu diesem Zweck verfügt es über die Kantonspolizei.23
 3 Ton- und Bildaufnahmen im Ratssaal und auf der Tribüne sind
 zulässig, soweit sie den Ratsbetrieb nicht behindern. Das Präsidium
-kann Einschränkungen anordnen.22
+kann Einschränkungen anordnen.23
 
 Immunität
 
-§ 10.22 Ein Mitglied des Kantonsrates oder des Regierungsrates
+§ 10.23 Ein Mitglied des Kantonsrates oder des Regierungsrates
 kann wegen Äusserungen in den Verhandlungen des Rates, der Geschäftsleitung oder einer Kommission strafrechtlich nicht verfolgt werden. Der Kantonsrat kann indessen die Immunität im Verfahren gemäss
 § 37 aufheben.
 
 Entschädigungen
 
-§ 11.22 1 Die Mitglieder des Kantonsrates, der Geschäftsleitung
+§ 11.23 1 Die Mitglieder des Kantonsrates, der Geschäftsleitung
 und der Kommissionen beziehen für jede Sitzung und jede amtliche
 Mission ein Sitzungsgeld sowie eine Spesenentschädigung.
-2 Der Rat setzt die Ansätze fest6. Es können Pauschalentschädigungen und Spesenpauschalen festgesetzt werden.
+2 Der Rat setzt die Ansätze fest7. Es können Pauschalentschädigungen und Spesenpauschalen festgesetzt werden.
 
 II. Verhandlungsordnung
 1. Verhandlungsgegenstände
 Verhandlungsgegenstände
 
-§ 12.22 1 Verhandlungsgegenstände des Kantonsrates sind:
+§ 12.23 1 Verhandlungsgegenstände des Kantonsrates sind:
 a. Wahlen, die ihm gemäss Verfassung und Gesetz zustehen,
 b.45 Berichte und Anträge,
 1. des Regierungsrates,
@@ -175,7 +175,7 @@ Körperschaften und der von der Verfassung anerkannten jüdischen Gemeinden,
 4.53 der Finanzkontrolle, der Ombudsperson und der oder des
 Beauftragten für den Datenschutz,
 5. der Organe der antragsberechtigten selbstständigen Anstalten,
-c.27 Erwahrung des Ergebnisses der Kantonsratswahl,
+c.28 Erwahrung des Ergebnisses der Kantonsratswahl,
 d.51 Volksinitiativen, Einzelinitiativen und Behördeninitiativen,
 
 4
@@ -212,18 +212,18 @@ vergeben sind.
 Fällen offen gewählt.
 
 2. Motion
-§ 14.22 1 Die Mitglieder des Kantonsrates sind berechtigt, in Be- Gegenstand
+§ 14.23 1 Die Mitglieder des Kantonsrates sind berechtigt, in Be- Gegenstand
 zug auf Gegenstände, die in die Zuständigkeit des Rates fallen, an den
 Ratssitzungen schriftlich begründete Motionen einzureichen.
 2 Durch das Mittel der Motion wird der Regierungsrat verpflichtet,
 eine Verfassungs- oder Gesetzesvorlage oder den Entwurf für einen
 Beschluss, insbesondere über einen Kredit, vorzulegen.
 3 Bezieht sich eine Motion auf den Erlass oder die Änderung des
-Geschäftsreglementes des Kantonsrates5 oder auf die Organisation der
+Geschäftsreglementes des Kantonsrates6 oder auf die Organisation der
 Ratsarbeit, wird die Geschäftsleitung verpflichtet, eine entsprechende
 Vorlage vorzulegen.
 
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 5
 
@@ -251,7 +251,7 @@ von höchstens sechs Monaten seit der Ablehnung zu.
 
 Erledigung
 
-§ 17.22 1 Der Kantonsrat berät die Vorlage des Regierungsrates
+§ 17.23 1 Der Kantonsrat berät die Vorlage des Regierungsrates
 oder der Kommission.
 2 Bei Nichteintreten oder Ablehnung in der Schlussabstimmung ist
 das Verfahren beendet.
@@ -261,28 +261,26 @@ im Geschäftsbericht
 
 § 18. 1 Der Regierungsrat kann im ersten und im zweiten Jahr
 nach der Überweisung einer Motion in seinem Geschäftsbericht dem
-Kantonsrat begründeten Antrag auf deren Abschreibung stellen.26
+Kantonsrat begründeten Antrag auf deren Abschreibung stellen.27
 2 Lehnt der Kantonsrat den Antrag ab, bleibt der Regierungsrat zur
 Unterbreitung der Vorlage verpflichtet. Nach der Ablehnung steht dem
-Regierungsrat jedenfalls eine Behandlungsfrist von sechs Monaten zu.22
+Regierungsrat jedenfalls eine Behandlungsfrist von sechs Monaten zu.23
 
 Verletzung
 gesetzlicher
 Behandlungsfristen bei
 Motionen
 
-§ 19.22 1 Verletzt der Regierungsrat die gesetzliche Frist zur Behandlung einer Motion, überweist der Kantonsrat die Motion einer
+§ 19.23 1 Verletzt der Regierungsrat die gesetzliche Frist zur Behandlung einer Motion, überweist der Kantonsrat die Motion einer
 Kommission zur Antragstellung.
 2 Die Kommission nimmt ersatzweise die notwendigen Abklärungen vor. Sie verfügt dabei über die Informationsrechte der Aufsichtskommissionen.
+§§ 20–21 a.62
 
-Leistungsmotion
-a. Gegenstand
+3. Postulat
+Gegenstand
 
-§ 20.38 1 Die ständigen Kommissionen sind berechtigt, in Bezug
-auf Leistungsgruppenbudgets Leistungsmotionen einzureichen.
-2 Leistungsmotionen, die bis spätestens Ende Januar im Kantonsrat
-eingereicht und danach überwiesen werden, verpflichten den Regierungsrat, mit dem nächstfolgenden Budget
-a. die finanziellen Folgen eines vorgegebenen alternativen Leistungsniveaus zu berechnen oder
+§ 22.23 1 Die Mitglieder des Kantonsrates sind berechtigt, an den
+Ratssitzungen schriftlich begründete Postulate einzureichen.
 
 6
 
@@ -290,27 +288,10 @@ Kantonsratsgesetz (KRG)
 
 171.1
 
-b. in bestimmten Leistungsgruppen ein vorgegebenes Leistungsziel
-aufzunehmen.
-§ 21.25 Der Regierungsrat nimmt zu einer eingereichten Leis- b. Überweisung
-tungsmotion innert acht Wochen schriftlich Stellung. Der Kantonsrat
-beschliesst in der übernächsten Sitzungswoche Überweisung oder
-Ablehnung der Leistungsmotion.
-§ 21 a.38 1 Der Regierungsrat unterbreitet dem Kantonsrat im c. Berichtnächsten Budget die mit der überwiesenen Leistungsmotion verlangte erstattung
-und Antrag
-Vorlage mit seinem Antrag.
-2 Gelangt der Regierungsrat zur Ansicht, eine verlangte Zielvorgabe
-lasse sich nicht innert der vorgesehenen Frist erreichen, so legt er dar,
-mit welchen Massnahmen und innert welcher Frist die Zielvorgabe
-erreicht werden kann.
-3 Der Kantonsrat kann im Fall von Abs. 2 das Geschäft einer ständigen Kommission zur weiteren Behandlung zuweisen.
-
-3. Postulat
-§ 22.22 1 Die Mitglieder des Kantonsrates sind berechtigt, an den Gegenstand
-Ratssitzungen schriftlich begründete Postulate einzureichen.
 2 Durch das Mittel des Postulats wird der Regierungsrat eingeladen, zu prüfen, ob eine Verfassungs- oder Gesetzesvorlage oder der
 Entwurf für einen Beschluss, insbesondere über einen Kredit, vorzulegen, eine Massnahme der mittelfristigen Planung oder irgendeine
 andere Massnahme zu treffen sei.
+
 § 23. 1 Innert drei Monaten nach Einreichung teilt der Regie- Überweisung
 rungsrat der Geschäftsleitung die Bereitschaft zur Entgegennahme des
 Postulates mit oder lehnt es mit schriftlichem Bericht an die Mitglieder
@@ -320,31 +301,27 @@ des Kantonsrates ab.53
 jeder einzelnen zum Gegenstand einer Abstimmung gemacht werden.
 § 24. 1 Der Regierungsrat erstattet zu einem überwiesenen Postu- Berichtlat innert zwei Jahren Bericht über das Ergebnis der Prüfung. Der Kan- erstattung
 tonsrat kann diese Frist anlässlich der Überweisung auf ein Jahr verkürzen.53
+2 Der Regierungsrat kann drei Monate vor Ablauf der Frist eine
+Fristverlängerung um höchstens ein Jahr beantragen. Lehnt der Kantonsrat den Antrag ab, steht dem Regierungsrat eine Behandlungsfrist
+von höchstens sechs Monaten seit der Ablehnung zu.53
+3 Liegt der Bericht vor, kann der Kantonsrat das Postulat abschreiben oder vom Regierungsrat einen innert angemessener Frist zu erstellenden Ergänzungsbericht verlangen. Der Kantonsrat kann eine vom
+Bericht abweichende Stellungnahme abgeben. Das Verfahren ist damit beendet.23
+4 Der Regierungsrat kann in seinem Geschäftsbericht dem Kantonsrat den begründeten Antrag auf Abschreibung eines überwiesenen Postulates stellen.27
+5 Lehnt der Kantonsrat den Antrag ab, bleibt der Regierungsrat zur
+Berichterstattung verpflichtet. Nach der Ablehnung steht dem Regierungsrat jedenfalls eine Behandlungsfrist von sechs Monaten zu.23
+§ 24 a. 1 Wird ein als dringlich bezeichnetes Postulat von 60 anwe- Dringlichsenden Ratsmitgliedern unterzeichnet, nimmt der Regierungsrat dazu erklärung
+innert fünf Wochen schriftlich begründet Stellung. Der Kantonsrat diskutiert und beschliesst in der übernächsten Sitzungswoche Überweisung oder Ablehnung des Postulates.53
+2 Der Regierungsrat erstattet zu einem überwiesenen, dringlich
+erklärten Postulat innert einem Jahr Bericht über das Ergebnis der
+Prüfung.
 
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 7
 
 171.1
 
 Kantonsratsgesetz (KRG)
-
-2 Der Regierungsrat kann drei Monate vor Ablauf der Frist eine
-Fristverlängerung um höchstens ein Jahr beantragen. Lehnt der Kantonsrat den Antrag ab, steht dem Regierungsrat eine Behandlungsfrist
-von höchstens sechs Monaten seit der Ablehnung zu.53
-3 Liegt der Bericht vor, kann der Kantonsrat das Postulat abschreiben oder vom Regierungsrat einen innert angemessener Frist zu erstellenden Ergänzungsbericht verlangen. Der Kantonsrat kann eine vom
-Bericht abweichende Stellungnahme abgeben. Das Verfahren ist damit beendet.22
-4 Der Regierungsrat kann in seinem Geschäftsbericht dem Kantonsrat den begründeten Antrag auf Abschreibung eines überwiesenen Postulates stellen.26
-5 Lehnt der Kantonsrat den Antrag ab, bleibt der Regierungsrat zur
-Berichterstattung verpflichtet. Nach der Ablehnung steht dem Regierungsrat jedenfalls eine Behandlungsfrist von sechs Monaten zu.22
-
-Dringlicherklärung
-
-§ 24 a. 1 Wird ein als dringlich bezeichnetes Postulat von 60 anwesenden Ratsmitgliedern unterzeichnet, nimmt der Regierungsrat dazu
-innert fünf Wochen schriftlich begründet Stellung. Der Kantonsrat diskutiert und beschliesst in der übernächsten Sitzungswoche Überweisung oder Ablehnung des Postulates.53
-2 Der Regierungsrat erstattet zu einem überwiesenen, dringlich
-erklärten Postulat innert einem Jahr Bericht über das Ergebnis der
-Prüfung.
 
 4. Parlamentarische Initiative
 Gegenstand
@@ -358,6 +335,41 @@ c. den Erlass, die Änderung oder die Aufhebung eines Kantonsratsbeschlusses,
 d. die Einreichung einer Standesinitiative.
 2 Eine Parlamentarische Initiative muss als ausgearbeiteter Entwurf
 eingereicht werden. Die Initiative auf Totalrevision der Kantonsverfassung ist nur in der Form einer allgemeinen Anregung zulässig.
+3 Das Präsidium verweigert an der folgenden Sitzung die Entgegennahme einer Parlamentarischen Initiative, sofern sich diese auf Gegenstände bezieht, die den Kantonsrat bereits aufgrund einer Vorlage des
+Regierungsrates beschäftigen. Wird der Entscheid des Präsidiums aus
+der Mitte des Rates angefochten, beschliesst der Kantonsrat über die
+Entgegennahme der Initiative.23
+
+Vorläufige
+Unterstützung
+
+§ 26.53 1 Das Präsidium stellt fest, ob mindestens 60 anwesende
+Mitglieder die Parlamentarische Initiative vorläufig unterstützen. Es
+findet dazu eine Reduzierte Debatte statt.
+2 Wird die Initiative vorläufig unterstützt, überweist der Rat sie
+einer Kommission zu Bericht und Antrag.
+
+Kommission
+
+§ 27.53 1 Die Kommission berät die Parlamentarische Initiative. Sie
+kann dem Rat Zustimmung, Ablehnung oder Änderungen beantragen.
+2 Mit Einverständnis des Regierungsrates kann sie sich durch Angestellte der Verwaltung unterstützen lassen.
+
+Stellungnahme
+des Regierungsrates
+
+§ 28. 1 Die Kommission überweist dem Regierungsrat das Ergebnis ihrer Beratungen mit einem erläuternden Bericht zur Stellungnahme innert sechs Monaten.
+2 Eine Erstreckung dieser Frist um höchstens sechs Monate ist auf
+Ersuchen des Regierungsrates möglich und durch den Kantonsrat ausdrücklich zu beschliessen.
+3 Hat der Regierungsrat seine Auffassung geäussert oder auf eine
+Stellungnahme verzichtet, beschliesst die Kommission endgültig über
+ihre Anträge an den Kantonsrat.
+
+Behandlung
+im Kantonsrat
+
+§ 29.42 1 Der Kantonsrat berät die Anträge der Kommission und
+beschliesst über sie.
 
 8
 
@@ -365,44 +377,42 @@ Kantonsratsgesetz (KRG)
 
 171.1
 
-3 Das Präsidium verweigert an der folgenden Sitzung die Entgegennahme einer Parlamentarischen Initiative, sofern sich diese auf Gegenstände bezieht, die den Kantonsrat bereits aufgrund einer Vorlage des
-Regierungsrates beschäftigen. Wird der Entscheid des Präsidiums aus
-der Mitte des Rates angefochten, beschliesst der Kantonsrat über die
-Entgegennahme der Initiative.22
-
-§ 26.53 1 Das Präsidium stellt fest, ob mindestens 60 anwesende Vorläufige
-Mitglieder die Parlamentarische Initiative vorläufig unterstützen. Es Unterstützung
-findet dazu eine Reduzierte Debatte statt.
-2 Wird die Initiative vorläufig unterstützt, überweist der Rat sie
-einer Kommission zu Bericht und Antrag.
-§ 27.53 1 Die Kommission berät die Parlamentarische Initiative. Sie Kommission
-kann dem Rat Zustimmung, Ablehnung oder Änderungen beantragen.
-2 Mit Einverständnis des Regierungsrates kann sie sich durch Angestellte der Verwaltung unterstützen lassen.
-§ 28. 1 Die Kommission überweist dem Regierungsrat das Ergeb- Stellungnahme
-nis ihrer Beratungen mit einem erläuternden Bericht zur Stellung- des Regierungsrates
-nahme innert sechs Monaten.
-2 Eine Erstreckung dieser Frist um höchstens sechs Monate ist auf
-Ersuchen des Regierungsrates möglich und durch den Kantonsrat ausdrücklich zu beschliessen.
-3 Hat der Regierungsrat seine Auffassung geäussert oder auf eine
-Stellungnahme verzichtet, beschliesst die Kommission endgültig über
-ihre Anträge an den Kantonsrat.
-§ 29.42 1 Der Kantonsrat berät die Anträge der Kommission und Behandlung
-im Kantonsrat
-beschliesst über sie.
 2 Bei Nichteintreten oder Ablehnung in der Schlussabstimmung ist
 das Verfahren beendet.
 3 Stimmt er der Vorlage zu, untersteht sie nach Massgabe der Kantonsverfassung dem Referendum.
+
 § 29 a.35 Die Mitglieder des Kantonsrates und der Regierungsrat Kantonssind berechtigt, ein Begehren auf Ergreifen des fakultativen Referen- referendum
 a. Berechtigung
-dums gegen einen Bundeserlass (Art. 141 BV12) zu stellen.
+dums gegen einen Bundeserlass (Art. 141 BV13) zu stellen.
 § 29 b.35 1 Das Begehren eines Mitgliedes des Kantonsrates muss b. Begehren
 spätestens am dritten Freitag nach der Publikation des Erlasses im eines Mitgliedes
 KantonsBundesblatt bei der Geschäftsleitung des Kantonsrates eingereicht des
 rates
 werden. Diese teilt dem Regierungsrat den Eingang eines Begehrens
 umgehend mit.
+2 In der zweiten Sitzung des Kantonsrates nach Einreichung des
+Begehrens stellt das Präsidium fest, ob mindestens 60 anwesende Mitglieder das Begehren vorläufig unterstützen.
+3 Kommt die vorläufige Unterstützung zustande, so überweist es
+der Rat einer Kommission zu Bericht und Antrag. Der Regierungsrat
+wird eingeladen, innert 30 Tagen nach dem Beschluss über die vorläufige Unterstützung zuhanden der zuständigen Kommission Stellung
+zu nehmen.
+§ 29 c.35 1 Das Begehren des Regierungsrates muss spätestens am c. Begehren des
+vierten Montag nach der Publikation des Erlasses im Bundesblatt bei Regierungsrates
+der Geschäftsleitung des Kantonsrates eingereicht werden.
+2 Die Geschäftsleitung überweist das Begehren einer Kommission
+zu Bericht und Antrag.
+§ 29 d.35 Die Kommission erstattet dem Rat Bericht und Antrag d. Kommission
+innert 50 Tagen nach dem Beschluss über die vorläufige Unterstützung
+durch den Kantonsrat oder nach Einreichung des Begehrens des
+Regierungsrates.
+§ 29 e.35 Der Kantonsrat berät den Antrag der Kommission und e. Behandlung
+beschliesst spätestens an der zweitletzten Sitzung vor Ablauf der Refe- im Kantonsrat
+rendumsfrist, ob er das Referendum ergreifen möchte.
+§ 29 f.35 In begründeten Fällen kann die Geschäftsleitung andere f. Fristen in AusFristen und Termine festlegen. Sie teilt diese den Mitgliedern des Kan- nahmefällen
+tonsrates, der zuständigen Kommission und dem Regierungsrat nach
+Einreichung des Begehrens mit.
 
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 9
 
@@ -410,54 +420,62 @@ umgehend mit.
 
 Kantonsratsgesetz (KRG)
 
-2 In der zweiten Sitzung des Kantonsrates nach Einreichung des
-Begehrens stellt das Präsidium fest, ob mindestens 60 anwesende Mitglieder das Begehren vorläufig unterstützen.
-3 Kommt die vorläufige Unterstützung zustande, so überweist es
-der Rat einer Kommission zu Bericht und Antrag. Der Regierungsrat
-wird eingeladen, innert 30 Tagen nach dem Beschluss über die vorläufige Unterstützung zuhanden der zuständigen Kommission Stellung
-zu nehmen.
-
-c. Begehren des
-Regierungsrates
-
-§ 29 c.35 1 Das Begehren des Regierungsrates muss spätestens am
-vierten Montag nach der Publikation des Erlasses im Bundesblatt bei
-der Geschäftsleitung des Kantonsrates eingereicht werden.
-2 Die Geschäftsleitung überweist das Begehren einer Kommission
-zu Bericht und Antrag.
-
-d. Kommission
-
-§ 29 d.35 Die Kommission erstattet dem Rat Bericht und Antrag
-innert 50 Tagen nach dem Beschluss über die vorläufige Unterstützung
-durch den Kantonsrat oder nach Einreichung des Begehrens des
-Regierungsrates.
-
-e. Behandlung
-im Kantonsrat
-
-§ 29 e.35 Der Kantonsrat berät den Antrag der Kommission und
-beschliesst spätestens an der zweitletzten Sitzung vor Ablauf der Referendumsfrist, ob er das Referendum ergreifen möchte.
-
-f. Fristen in Ausnahmefällen
-
-§ 29 f.35 In begründeten Fällen kann die Geschäftsleitung andere
-Fristen und Termine festlegen. Sie teilt diese den Mitgliedern des Kantonsrates, der zuständigen Kommission und dem Regierungsrat nach
-Einreichung des Begehrens mit.
-
 5. Interpellation und Anfrage
 Einreichung
 
-§ 30.22 1 Die Mitglieder des Kantonsrates können an den Ratssitzungen schriftlich mit Interpellationen und Anfragen Aufschluss
+§ 30.23 1 Die Mitglieder des Kantonsrates können an den Ratssitzungen schriftlich mit Interpellationen und Anfragen Aufschluss
 über Angelegenheiten der staatlichen Verwaltung verlangen.
 2 Interpellationen bedürfen zu ihrer Gültigkeit der Unterstützung
 von mindestens 20 Ratsmitgliedern.
 
 Beantwortung
 
-§ 31.22 1 Der Regierungsrat beantwortet die Interpellation schriftlich innert zwei Monaten nach ihrer Einreichung.
+§ 31.23 1 Der Regierungsrat beantwortet die Interpellation schriftlich innert zwei Monaten nach ihrer Einreichung.
 2 Anfragen werden vom Regierungsrat innert drei Monaten nach
 ihrer Einreichung schriftlich beantwortet. Eine Diskussion im Rat findet nicht statt.
+
+Dringlich
+erklärte
+Anfrage
+
+§ 32.26 Wird eine als dringlich bezeichnete Anfrage von 60 anwesenden Ratsmitgliedern unterzeichnet, beantwortet sie der Regierungsrat schriftlich innert fünf Wochen nach ihrer Einreichung.
+
+Verweigerung
+der Antwort
+
+§ 33. 1 Der Regierungsrat kann die Antwort auf eine Interpellation oder eine Anfrage unter Angabe der Gründe verweigern.
+2 Über die Stichhaltigkeit der Gründe entscheidet der Kantonsrat.
+Dieser kann den Regierungsrat beauftragen, die Interpellation oder
+die Anfrage dennoch zu beantworten.
+
+6. KEF-Erklärung und Finanzmotion61
+Erklärungen
+zum KEF
+
+§ 33 a.60 1 Die Mitglieder des Kantonsrates können Erklärungen
+zum KEF bis zum letzten Montag des Monats Oktober einreichen.
+2 Der Kantonsrat beschliesst über die Erklärungen im Rahmen der
+Budgetberatung.
+3 Mit dem Beschluss über eine Erklärung verlangt der Kantonsrat
+vom Regierungsrat die Änderung des KEF.
+
+Umsetzung der
+Erklärungen
+
+§ 33 b.60 1 Der Regierungsrat setzt vom Kantonsrat beschlossene
+Erklärungen im folgenden KEF um.
+2 Lehnt er die Umsetzung ab, erstattet er dem Kantonsrat innert
+vier Monaten seit dessen Beschlussfassung schriftlich Bericht.
+
+Finanzmotion
+a. Ausarbeitung
+und
+Überweisung
+
+§ 33 c.60 1 Die Finanzkommission prüft auf der Grundlage des Berichts gemäss § 33 b Abs. 2, ob sie eine Finanzmotion ausarbeiten und
+einreichen will.
+2 Der Kantonsrat beschliesst über die Finanzmotion im Rahmen
+der Budgetberatung.
 
 10
 
@@ -465,25 +483,12 @@ Kantonsratsgesetz (KRG)
 
 171.1
 
-§ 32.25 Wird eine als dringlich bezeichnete Anfrage von 60 anwe- Dringlich
-senden Ratsmitgliedern unterzeichnet, beantwortet sie der Regierungs- erklärte
-Anfrage
-rat schriftlich innert fünf Wochen nach ihrer Einreichung.
-§ 33. 1 Der Regierungsrat kann die Antwort auf eine Interpella- Verweigerung
-der Antwort
-tion oder eine Anfrage unter Angabe der Gründe verweigern.
-2 Über die Stichhaltigkeit der Gründe entscheidet der Kantonsrat.
-Dieser kann den Regierungsrat beauftragen, die Interpellation oder
-die Anfrage dennoch zu beantworten.
+§ 34.61 1 Überweist der Kantonsrat die Finanzmotion dem Regie- b. Umsetzung
+rungsrat, unterbreitet dieser dem Kantonsrat auf den folgenden Budgetentwurf eine Vorlage mit Bericht und Antwort zur Umsetzung der Erklärung.
+2 Der Regierungsrat kann eine einmalige Fristverlängerung um längstens ein halbes Jahr beantragen. Der Antrag ist bis zum letzten Montag
+des Monats Juni zu stellen. § 19 KRG ist sinngemäss anwendbar.
 
-6. Stellungnahme zu grundlegenden Plänen staatlicher Tätigkeit32
-§ 34.31 1 Die Mitglieder des Kantonsrates können bis Mitte Dezem- Erklärungen
-ber Anträge für Erklärungen zum Konsolidierten Entwicklungs- und zum KEF
-Finanzplan (KEF) einreichen.
-2 Der Kantonsrat beschliesst Erklärungen zum KEF bis Ende
-Januar des folgenden Jahres.
-
-6 a. Oberaufsicht über die Verwaltung und die Rechtspflege17
+6 a. Oberaufsicht über die Verwaltung und die Rechtspflege18
 § 34 a. 1 Der Kantonsrat und seine Organe üben insbesondere Oberaufsicht
 über folgende Behörden und Organisationen die Oberaufsicht nach
 Massgabe von Art. 57 KV2 und der kantonalen Gesetze aus:53
@@ -500,8 +505,15 @@ geändert werden.
 und rechtlicher Hinsicht sind der Kantonsrat und seine Organe nicht
 befugt.
 § 34 b.40
+§ 34 c.39 1 Die Ratsmitglieder können in Unterlagen, die den vor- Ratsmitglieder
+beratenden Kommissionen zu den traktandierten Verhandlungsgegenständen vorgelegt worden sind, Einsicht nehmen, soweit sie nicht dem
+Amtsgeheimnis unterstehen.
+2 Sie verfügen bei der Ausübung ihrer parlamentarischen Tätigkeit
+gegenüber der Verwaltung über Auskunfts- und Einsichtsrechte.
+3 Soweit Rats- und Kommissionsmitglieder sowie übrige Teilnehmende von Kommissionssitzungen Kenntnis von Äusserungen oder
+Akten erhalten, die dem Amtsgeheimnis unterstehen, sind sie ihrerseits an dieses gebunden.53
 
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 11
 
@@ -509,33 +521,24 @@ befugt.
 
 Kantonsratsgesetz (KRG)
 
-Ratsmitglieder
-
-§ 34 c.39 1 Die Ratsmitglieder können in Unterlagen, die den vorberatenden Kommissionen zu den traktandierten Verhandlungsgegenständen vorgelegt worden sind, Einsicht nehmen, soweit sie nicht dem
-Amtsgeheimnis unterstehen.
-2 Sie verfügen bei der Ausübung ihrer parlamentarischen Tätigkeit
-gegenüber der Verwaltung über Auskunfts- und Einsichtsrechte.
-3 Soweit Rats- und Kommissionsmitglieder sowie übrige Teilnehmende von Kommissionssitzungen Kenntnis von Äusserungen oder
-Akten erhalten, die dem Amtsgeheimnis unterstehen, sind sie ihrerseits an dieses gebunden.53
-
 Kommissionen
 a. Allgemein
 
-§ 34 d.19 1 Die Kommissionen oder von ihnen beauftragte Ausschüsse können im Rahmen ihres gesetzlichen Auftrags
-a.22 Mitglieder des Regierungsrates zu ihren Sitzungen einladen; diese
+§ 34 d.20 1 Die Kommissionen oder von ihnen beauftragte Ausschüsse können im Rahmen ihres gesetzlichen Auftrags
+a.23 Mitglieder des Regierungsrates zu ihren Sitzungen einladen; diese
 können sich im Einvernehmen mit dem Präsidium der Kommission durch Angestellte der Verwaltung vertreten lassen,
-b.22 vom Regierungsrat oder vom zuständigen Mitglied des Regierungsrates Informationen über Leistungsumschreibungen verlangen sowie Akten einsehen, auf welche die vom Regierungsrat
+b.23 vom Regierungsrat oder vom zuständigen Mitglied des Regierungsrates Informationen über Leistungsumschreibungen verlangen sowie Akten einsehen, auf welche die vom Regierungsrat
 vorgelegten Beratungsunterlagen Bezug nehmen,
-c.22 im Einvernehmen mit dem zuständigen Mitglied des Regierungsrates Angestellte der Verwaltung zu den vorgelegten Geschäften
+c.23 im Einvernehmen mit dem zuständigen Mitglied des Regierungsrates Angestellte der Verwaltung zu den vorgelegten Geschäften
 befragen,
 d. im Einvernehmen mit dem für die Dienstaufsicht zuständigen
 Organ in der Verwaltung Besichtigungen vornehmen,
-e.22 Sachverständige zu Befragungen beiziehen oder bei ihnen Gutachten in Auftrag geben sowie Augenscheine vornehmen,
-f.22 Vertretungen interessierter Kreise anhören,
+e.23 Sachverständige zu Befragungen beiziehen oder bei ihnen Gutachten in Auftrag geben sowie Augenscheine vornehmen,
+f.23 Vertretungen interessierter Kreise anhören,
 g. den Regierungsrat beauftragen, ein Vernehmlassungsverfahren
 durchzuführen.
 2 Bei Geschäften der Gerichtsbehörden kommen diesen die Rechte
-und Pflichten des Regierungsrates zu.21
+und Pflichten des Regierungsrates zu.22
 
 b. Aufsichtskommissionen
 
@@ -544,6 +547,10 @@ Bereiches der Oberaufsicht überdies53
 a.53 beim Regierungsrat beziehungsweise bei der zuständigen obersten Justizbehörde, beim zuständigen Anstaltsorgan oder bei der
 Finanzkontrolle die Herausgabe aller mit der Beurteilung des
 Finanzhaushaltes beziehungsweise der Geschäftsführung im Zusammenhang stehenden Akten verlangen,
+b. unter Wahrung der in Abs. 3 genannten besonderen schutzwürdigen Interessen ohne Einvernehmen mit dem zuständigen Organ
+und ohne dessen Teilnahme in der Verwaltung Besichtigungen vornehmen sowie jede Person in der Verwaltung anhören und befragen.
+2 Das Amtsgeheimnis zum Schutze überwiegender öffentlicher Interessen kann gegenüber den Aufsichtskommissionen nicht geltend
+gemacht werden.
 
 12
 
@@ -551,14 +558,11 @@ Kantonsratsgesetz (KRG)
 
 171.1
 
-b. unter Wahrung der in Abs. 3 genannten besonderen schutzwürdigen Interessen ohne Einvernehmen mit dem zuständigen Organ
-und ohne dessen Teilnahme in der Verwaltung Besichtigungen vornehmen sowie jede Person in der Verwaltung anhören und befragen.
-2 Das Amtsgeheimnis zum Schutze überwiegender öffentlicher Interessen kann gegenüber den Aufsichtskommissionen nicht geltend
-gemacht werden.
 3 Soweit es zur Wahrung schutzwürdiger privater Interessen, zum
 Schutz der Persönlichkeit oder aus Rücksicht auf ein hängiges justizförmiges Verfahren unerlässlich ist, kann der Regierungsrat, die zuständige oberste Justizbehörde oder das zuständige Anstaltsorgan an
 Stelle der Herausgabe von Amtsakten einen besonderen Bericht erstatten.
 4 Die Aufsichtskommission teilt ihre Feststellungen dem zuständigen Organ mit.
+
 § 34 f.56 1 Die Geschäftsleitung bildet aus ihrer Mitte den Infor- c. Informationsmationsausschuss. Dieser besteht aus der Präsidentin oder dem Präsi- ausschuss der
 Geschäftsdenten und vier Mitgliedern.
 leitung
@@ -573,8 +577,13 @@ eingesetzt werden.
 2 Die Einsetzung erfolgt nach Anhören des Regierungsrates durch
 einen Kantonsratsbeschluss, der den Auftrag an die Untersuchungskommission festlegt, die Mitglieder sowie das Kommissionspräsidium
 bezeichnet und das Sekretariat bestimmt.
-
-1. 1. 17 - 95
+3 Bevor ein Mitglied des Kantonsrates einen Antrag auf Einsetzung
+einer Untersuchungskommission stellen kann, muss in einer Interpellation Aufschluss über die besonderen Vorkommnisse verlangt worden
+sein. Die Finanzkommission, die Geschäftsprüfungskommission, die
+Justizkommission und die Aufsichtskommissionen über die selbstständigen Anstalten können einen solchen Antrag aufgrund ihrer Untersuchungen ohne vorangehende Interpellation zur Verhandlung bringen.
+4 Die Einsetzung einer Untersuchungskommission hindert die Durchführung anderer rechtlich geordneter Verfahren, namentlich von Disziplinarverfahren, nicht, soweit die Arbeit der Untersuchungskommission dadurch nicht erschwert oder verunmöglicht wird.
+5 Der Kantonsrat kann Mitglieder der Kommission und das Präsidium aus wichtigen Gründen absetzen.
+1. 4. 17 - 96
 
 13
 
@@ -582,61 +591,60 @@ bezeichnet und das Sekretariat bestimmt.
 
 Kantonsratsgesetz (KRG)
 
-3 Bevor ein Mitglied des Kantonsrates einen Antrag auf Einsetzung
-einer Untersuchungskommission stellen kann, muss in einer Interpellation Aufschluss über die besonderen Vorkommnisse verlangt worden
-sein. Die Finanzkommission, die Geschäftsprüfungskommission, die
-Justizkommission und die Aufsichtskommissionen über die selbstständigen Anstalten können einen solchen Antrag aufgrund ihrer Untersuchungen ohne vorangehende Interpellation zur Verhandlung bringen.
-4 Die Einsetzung einer Untersuchungskommission hindert die Durchführung anderer rechtlich geordneter Verfahren, namentlich von Disziplinarverfahren, nicht, soweit die Arbeit der Untersuchungskommission dadurch nicht erschwert oder verunmöglicht wird.
-5 Der Kantonsrat kann Mitglieder der Kommission und das Präsidium aus wichtigen Gründen absetzen.
-
 b. Verfahren
 
-§ 34 h.17, 58 1 Die Untersuchungskommission bestimmt die für ihre
+§ 34 h.18, 58 1 Die Untersuchungskommission bestimmt die für ihre
 Ermittlungen erforderlichen verfahrensmässigen und personellen Vorkehren.
 2 Für die Ermittlung des Sachverhaltes und die Beweiserhebung
-gelten sinngemäss die Bestimmungen des Verwaltungsrechtspflegegesetzes8, soweit das vorliegende Gesetz nichts anderes bestimmt. Art. 292
-des Strafgesetzbuches14 ist anwendbar.
+gelten sinngemäss die Bestimmungen des Verwaltungsrechtspflegegesetzes9, soweit das vorliegende Gesetz nichts anderes bestimmt. Art. 292
+des Strafgesetzbuches15 ist anwendbar.
 3 Richtet sich die Untersuchung ganz oder vorwiegend gegen eine
 bestimmte Person, darf diese nur als Auskunftsperson befragt werden.
 
 c. Informationsrechte
 1. Allgemein
 
-§ 34 i.17, 58 1 Die Untersuchungskommission kann
-a.22 Zeuginnen und Zeugen einvernehmen,
+§ 34 i.18, 58 1 Die Untersuchungskommission kann
+a. Zeuginnen und Zeugen einvernehmen,
 b. von Privatpersonen, soweit sie der Zeugenpflicht unterstehen, die
 Herausgabe von Akten verlangen,
 c. Auskunftspersonen befragen,
 d. von Amtsstellen, Behördenmitgliedern, Personen aus der Verwaltung und Privatpersonen, soweit sie der Zeugenpflicht unterstehen, mündliche oder schriftliche Auskünfte einholen,
 e. Sachverständige beiziehen,
-f.24 die Herausgabe sämtlicher Akten der Verwaltung, des Regierungsrates, der Justizverwaltung, der öffentlichen Anstalten und der
+f.25 die Herausgabe sämtlicher Akten der Verwaltung, des Regierungsrates, der Justizverwaltung, der öffentlichen Anstalten und der
 Finanzkontrolle verlangen,
 g. Augenscheine vornehmen.
-2 Zeuginnen und Zeugen sind zur Ablegung des Zeugnisses verpflichtet.22
+2 Zeuginnen und Zeugen sind zur Ablegung des Zeugnisses verpflichtet.23
 3 Das Recht zur Zeugnisverweigerung richtet sich unter Vorbehalt
-des § 34 j dieses Gesetzes nach den Bestimmungen der Zivilprozessordnung13.
+des § 34 j dieses Gesetzes nach den Bestimmungen der Zivilprozessordnung14.
+4 Vor jeder Befragung ist festzustellen, ob sich jemand als Auskunftsperson, als sachverständige Person, als Zeugin oder als Zeuge zu
+äussern hat.23
+
+2. Amtsgeheimnis
+
+§ 34 j.18, 58 1 Bei Begehren um Auskunft oder Aktenherausgabe
+sowie bei Einvernahmen durch die Untersuchungskommission ist es
+nicht erforderlich, dass die Mitglieder des Regierungsrates und die
+Personen aus der Verwaltung vom Amtsgeheimnis entbunden werden. Aktenherausgabe und Aussagen können nicht mit dem Hinweis
+auf das Amtsgeheimnis verweigert werden.
+2 Die Untersuchungskommission bestimmt nach Anhören des Regierungsrates, der betroffenen obersten Justizbehörde oder des betroffenen Anstaltsorgans, welche Aktenstücke oder Äusserungen dem Amtsgeheimnis nicht oder nicht mehr unterstehen.
+
+23
+
 14
 
 Kantonsratsgesetz (KRG)
 
 171.1
 
-4 Vor jeder Befragung ist festzustellen, ob sich jemand als Auskunftsperson, als sachverständige Person, als Zeugin oder als Zeuge zu
-äussern hat.22
-
-§ 34 j.17, 58 1 Bei Begehren um Auskunft oder Aktenherausgabe 2. Amtssowie bei Einvernahmen durch die Untersuchungskommission ist es geheimnis
-nicht erforderlich, dass die Mitglieder des Regierungsrates und die
-Personen aus der Verwaltung vom Amtsgeheimnis entbunden werden. Aktenherausgabe und Aussagen können nicht mit dem Hinweis
-auf das Amtsgeheimnis verweigert werden.
-2 Die Untersuchungskommission bestimmt nach Anhören des Regierungsrates, der betroffenen obersten Justizbehörde oder des betroffenen Anstaltsorgans, welche Aktenstücke oder Äusserungen dem Amtsgeheimnis nicht oder nicht mehr unterstehen.
-§ 34 k.17 Personen aus der Verwaltung sind verpflichtet, der Un- 3. Einvernahme
+§ 34 k.18 Personen aus der Verwaltung sind verpflichtet, der Un- 3. Einvernahme
 tersuchungskommission über Wahrnehmungen bezüglich des Unter- von Personen
 der
 suchungsgegenstandes, die sie in Ausübung ihres Dienstes gemacht aus
 Verwaltung
 haben und die ihre dienstlichen Obliegenheiten betreffen, wahrheitsgemäss Auskunft zu erteilen sowie allfällige Akten zu nennen, die den
 Gegenstand der Untersuchung betreffen.
-§ 34 l.17 1 Mitglieder des Regierungsrates, Personen aus der Ver- d. Betroffene
+§ 34 l.18 1 Mitglieder des Regierungsrates, Personen aus der Ver- d. Betroffene
 waltung und Dritte, die durch die Untersuchung in ihren Interessen
 unmittelbar betroffen sind, haben das Recht, den Befragungen von
 Personen gemäss § 34 i lit. a–d beizuwohnen und Ergänzungsfragen zu
@@ -648,30 +656,24 @@ Beweismittel kann nur dann abgestellt werden, wenn deren wesentlicher Inhalt den
 zu bezeichnen.
 3 Nach Abschluss der Ermittlungen und vor der Berichterstattung
 an den Kantonsrat ist den Personen, denen gegenüber Vorwürfe erhoben werden, Gelegenheit zu geben, sich dazu vor der Untersuchungskommission zu äussern.
+§ 34 m.18 1 Dem Regierungsrat kommen gegenüber der Unter- e. Stellung des
+suchungskommission die gleichen Rechte wie den Betroffenen zu. Er Regierungsrates
+kann sich vertreten lassen.
+2 Der Regierungsrat hat das Recht, sich vor der Untersuchungskommission und in einem Bericht zuhanden des Kantonsrates zu den
+Schlussergebnissen der Untersuchung zu äussern.
+3 Für die Auskunftserteilung von Mitgliedern des Regierungsrates
+vor der Untersuchungskommission gilt sinngemäss § 34 k.
+§ 34 n.18 Nach Abschluss der Untersuchung unterbreitet die Un- f. Abschluss der
+tersuchungskommission dem Kantonsrat einen schriftlichen Bericht. Untersuchung
+Die Einstellung der Untersuchung und die Auflösung der Untersuchungskommission erfolgen durch Beschluss des Kantonsrates.
 
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 15
 
 171.1
 
 Kantonsratsgesetz (KRG)
-
-e. Stellung des
-Regierungsrates
-
-§ 34 m.17 1 Dem Regierungsrat kommen gegenüber der Untersuchungskommission die gleichen Rechte wie den Betroffenen zu. Er
-kann sich vertreten lassen.
-2 Der Regierungsrat hat das Recht, sich vor der Untersuchungskommission und in einem Bericht zuhanden des Kantonsrates zu den
-Schlussergebnissen der Untersuchung zu äussern.
-3 Für die Auskunftserteilung von Mitgliedern des Regierungsrates
-vor der Untersuchungskommission gilt sinngemäss § 34 k.
-
-f. Abschluss der
-Untersuchung
-
-§ 34 n.17 Nach Abschluss der Untersuchung unterbreitet die Untersuchungskommission dem Kantonsrat einen schriftlichen Bericht.
-Die Einstellung der Untersuchung und die Auflösung der Untersuchungskommission erfolgen durch Beschluss des Kantonsrates.
 
 6 b. Interkantonale und internationale Zusammenarbeit49
 Mitwirkung des
@@ -703,15 +705,10 @@ und November einen Bericht, der die laufenden und geplanten Vorhaben auflistet.
 3 Die Kommission erhält vom Regierungsrat auf Anfrage weitere
 Auskünfte.
 
-16
+c. Konsultation
 
-Kantonsratsgesetz (KRG)
-
-171.1
-
-§ 34 r.49 1 Vor der Erteilung eines Verhandlungsmandats für Ver- c. Konsultation
-träge oder für die Mitwirkung in interkantonalen Gremien (§ 7 a Gesetz über die Organisation des Regierungsrates und der kantonalen
-Verwaltung vom 6. Juni 20057) konsultiert der Regierungsrat die zuständige Sachkommission des Kantonsrates, wenn
+§ 34 r.49 1 Vor der Erteilung eines Verhandlungsmandats für Verträge oder für die Mitwirkung in interkantonalen Gremien (§ 7 a Gesetz über die Organisation des Regierungsrates und der kantonalen
+Verwaltung vom 6. Juni 20058) konsultiert der Regierungsrat die zuständige Sachkommission des Kantonsrates, wenn
 a. der Vertrag der Genehmigung des Kantonsrates unterliegt,
 b. der Entscheid Verfassungs- oder Gesetzesrang oder den Rang einer
 gesetzesvertretenden Verordnung hat (Art. 32 lit. b und Art. 33
@@ -719,15 +716,23 @@ Abs. 1 lit. b KV2).
 2 Die Kommission kann eine Konsultation verlangen, wenn sie die
 Voraussetzungen von Abs. 1 als erfüllt betrachtet.
 3 Nach der Konsultation informiert der Regierungsrat die Kommission laufend über den Verlauf der Verhandlungen.
-§ 34 s.49 Die vom Regierungsrat erteilten Informationen, die Stel- d. Amtslungnahmen der Sachkommissionen im Rahmen von § 34 r sowie die geheimnis
+
+d. Amtsgeheimnis
+
+§ 34 s.49 Die vom Regierungsrat erteilten Informationen, die Stellungnahmen der Sachkommissionen im Rahmen von § 34 r sowie die
 Protokolle und Unterlagen der Sitzungen der Sachkommissionen unterstehen dem Amtsgeheimnis. Die Akteneinsicht ist auf die Sitzungsteilnehmenden beschränkt.
+16
+
+Kantonsratsgesetz (KRG)
+
+171.1
 
 7. Schadenersatzansprüche, Ermahnungen, Aufhebung der Immunität29
 § 35.44 1 Ein Mitglied des Kantonsrates hat seine Beanstandungen Schadenersatzvorerst in einer Interpellation vorzubringen, wenn es den Rat veran- ansprüche
 lassen will, Schadenersatz- oder Rückgriffsansprüche gestützt auf das
 Haftungsgesetz vom 14. September 19694, das Kantonalbankgesetz vom
-28. September 199711 oder das Gesetz betreffend die Elektrizitätswerke
-des Kantons Zürich vom 19. Juni 198310 geltend zu machen.
+28. September 199712 oder das Gesetz betreffend die Elektrizitätswerke
+des Kantons Zürich vom 19. Juni 198311 geltend zu machen.
 2 Die Finanzkommission, die Geschäftsprüfungskommission, die
 Justizkommission, die zuständige Aufsichtskommission sowie Parlamentarische Untersuchungskommissionen können solche Anträge aufgrund ihrer Untersuchungen ohne vorgängige Interpellation zur Verhandlung bringen.
 3 Der Kantonsrat beschliesst zunächst darüber, ob der Antrag der
@@ -737,41 +742,35 @@ sei.29
 4 Der Rat spricht die ihm notwendig erscheinenden Ermahnungen
 aus. Hält er die Haftungs- oder Rückgriffsansprüche für begründet,
 beschliesst er, gegen wen Klage zu erheben ist.29
-5 Für die Klageerhebung bestellt die Geschäftsleitung einen besondern Beauftragten.22
-1. 1. 17 - 95
-
-17
-
-171.1
-
-Kantonsratsgesetz (KRG)
-
-Ermahnung
-
-§ 36.53 1 Ein Mitglied des Rates kann eine Ermahnung beantragen, wenn es einer oder einem der nachfolgend genannten Amtsträgerinnen oder Amtsträger vorwirft, gegen das Recht verstossen oder eine
+5 Für die Klageerhebung bestellt die Geschäftsleitung einen besondern Beauftragten.23
+§ 36.53 1 Ein Mitglied des Rates kann eine Ermahnung beantra- Ermahnung
+gen, wenn es einer oder einem der nachfolgend genannten Amtsträgerinnen oder Amtsträger vorwirft, gegen das Recht verstossen oder eine
 Amtspflicht verletzt zu haben:
 a. Mitglieder des Regierungsrates,
 b. Mitglieder der obersten kantonalen Gerichte,
 c. die Leitung der Finanzkontrolle, die Ombudsperson und die oder
 der Beauftragte für den Datenschutz.
 2 Das Verfahren richtet sich sinngemäss nach § 35.
-
-Aufhebung
-der Immunität
-a. Wegen Äusserungen im
+§ 37. 1 Wegen Äusserungen in den Verhandlungen des Rates, der Aufhebung
+Geschäftsleitung oder einer Kommission kann eine Strafuntersuchung der Immunität
+gegen Mitglieder des Kantonsrates oder des Regierungsrates nur eröff- a. Wegen Äusseim
+net werden, wenn der Kantonsrat mit einer Mehrheit von zwei Dritteln rungen
 Kantonsrat27
-
-§ 37. 1 Wegen Äusserungen in den Verhandlungen des Rates, der
-Geschäftsleitung oder einer Kommission kann eine Strafuntersuchung
-gegen Mitglieder des Kantonsrates oder des Regierungsrates nur eröffnet werden, wenn der Kantonsrat mit einer Mehrheit von zwei Dritteln
-der anwesenden Mitglieder die Immunität aufgehoben hat.45
+45
+der anwesenden Mitglieder die Immunität aufgehoben hat.
 2 Einen solchen Antrag kann jedes Mitglied des Kantonsrates und
 des Regierungsrates stellen.
-3 Die geschädigte Person kann ein entsprechendes Begehren einreichen, das dem Rat mit einem Antrag der Geschäftsleitung unterbreitet wird.22
+3 Die geschädigte Person kann ein entsprechendes Begehren einreichen, das dem Rat mit einem Antrag der Geschäftsleitung unterbreitet wird.23
+1. 4. 17 - 96
 
+17
+
+171.1
 b. Wegen
 anderer
 Handlungen
+
+Kantonsratsgesetz (KRG)
 
 § 38. 1 Gegen ein Mitglied des Regierungsrates oder eines obersten kantonalen Gerichts kann eine Strafuntersuchung wegen eines in
 Ausübung seines Amtes begangenen Verbrechens oder Vergehens nur
@@ -788,27 +787,32 @@ stellen.
 4 Beschliesst der Kantonsrat die Eröffnung einer Strafuntersuchung, kann er zu deren Durchführung einen besonderen Staatsanwalt
 bestimmen.
 
+7 a. Petitionen des Jugendparlaments59
+Allgemeines
+
+§ 38 a.59 1 Das kantonale Jugendparlament wird vom Regierungsrat anerkannt, wenn es
+a. sich als privatrechtlicher Verein organisiert hat,
+b. sich für die Anliegen der Jugend einsetzt,
+c. für Jugendliche von 12 bis 21 Jahren zugänglich, nach demokratischen Grundsätzen zusammengesetzt und nach parlamentarischen
+Regeln organisiert ist.
+2 Der Regierungsrat regelt die genauen Anerkennungsvoraussetzungen, das Anerkennungsverfahren und den Umfang der Unterstützung in einer Verordnung.
+
+Beschlüsse
+des Jugendparlaments
+
+§ 38 b.59 1 Das Jugendparlament kann seine Beschlüsse in Form
+einer Petition gemäss Art. 16 KV2 beim Kantonsrat einreichen.
+2 Die Geschäftsleitung prüft die Petition summarisch vor und weist
+sie einer Kommission zur abschliessenden Behandlung zu.
+3 Die Kommission prüft, ob das Anliegen der Petition in einen parlamentarischen Vorstoss umgewandelt werden kann. Sie kann eine
+Vertretung des Jugendparlaments anhören.
+
 18
 
 Kantonsratsgesetz (KRG)
 
 171.1
 
-7 a. Petitionen des Jugendparlaments59
-§ 38 a.59 1 Das kantonale Jugendparlament wird vom Regierungs- Allgemeines
-rat anerkannt, wenn es
-a. sich als privatrechtlicher Verein organisiert hat,
-b. sich für die Anliegen der Jugend einsetzt,
-c. für Jugendliche von 12 bis 21 Jahren zugänglich, nach demokratischen Grundsätzen zusammengesetzt und nach parlamentarischen
-Regeln organisiert ist.
-2 Der Regierungsrat regelt die genauen Anerkennungsvoraussetzungen, das Anerkennungsverfahren und den Umfang der Unterstützung in einer Verordnung.
-§ 38 b.59 1 Das Jugendparlament kann seine Beschlüsse in Form Beschlüsse
-des Jugendeiner Petition gemäss Art. 16 KV2 beim Kantonsrat einreichen.
-parlaments
-2 Die Geschäftsleitung prüft die Petition summarisch vor und weist
-sie einer Kommission zur abschliessenden Behandlung zu.
-3 Die Kommission prüft, ob das Anliegen der Petition in einen parlamentarischen Vorstoss umgewandelt werden kann. Sie kann eine
-Vertretung des Jugendparlaments anhören.
 4 Sie reicht im Kantonsrat einen parlamentarischen Vorstoss ein
 oder teilt dem Jugendparlament und dem Kantonsrat schriftlich mit,
 aus welchen Gründen keine Umwandlung in einen Vorstoss erfolgt.
@@ -824,10 +828,26 @@ rungsrat abgefasst werden, beschliesst dies der Rat mit der Verabschiedung der V
 Aufsichtskommission können bei Erledigung von Aufsichtseingaben,
 Ermächtigungsgesuchen und Ausstandsbegehren eine Staatsgebühr
 von Fr. 100 bis Fr. 1000 und die Verfahrenskosten erheben.
-§ 40 a.22, 55 Über die Verhandlungen des Kantonsrates, der Ge- Protokolle
+§ 40 a.23, 55 Über die Verhandlungen des Kantonsrates, der Ge- Protokolle
 schäftsleitung und der Kommissionen werden Protokolle geführt. Das
-Geschäftsreglement5 regelt die Einzelheiten.
-1. 1. 17 - 95
+Geschäftsreglement6 regelt die Einzelheiten.
+§ 40 b.23, 55 Der Regierungsrat stellt an den Sitzungen des Rates Weibeldienst
+den Weibeldienst sicher.
+§ 40 c.52 Setzt der Kantonsrat seine Sitzungen um mehr als zwei Stillstand des
+Wochen aus, stehen höchstens halbjährige Fristen zur Behandlung par- Fristenlaufs
+lamentarischer Vorstösse zwischen dem Tag des ersten Sitzungsausfalls
+und der Wiederaufnahme der Sitzungen still.
+
+III. Organe des Rates
+1. Geschäftsleitung23
+§ 41.53 1 Die Geschäftsleitung besteht aus mindestens 15 Mitglie- Zusammensetzung
+dern. Sie setzt sich zusammen aus
+a. dem Präsidium sowie dem ersten und zweiten Vizepräsidium,
+b. dem Ratssekretariat,
+c. den Präsidentinnen und Präsidenten der Fraktionen,
+d. den weiteren Mitgliedern.
+
+1. 4. 17 - 96
 
 19
 
@@ -835,27 +855,6 @@ Geschäftsreglement5 regelt die Einzelheiten.
 
 Kantonsratsgesetz (KRG)
 
-Weibeldienst
-
-§ 40 b.22, 55 Der Regierungsrat stellt an den Sitzungen des Rates
-den Weibeldienst sicher.
-
-Stillstand des
-Fristenlaufs
-
-§ 40 c.52 Setzt der Kantonsrat seine Sitzungen um mehr als zwei
-Wochen aus, stehen höchstens halbjährige Fristen zur Behandlung parlamentarischer Vorstösse zwischen dem Tag des ersten Sitzungsausfalls
-und der Wiederaufnahme der Sitzungen still.
-
-III. Organe des Rates
-1. Geschäftsleitung22
-Zusammensetzung
-
-§ 41.53 1 Die Geschäftsleitung besteht aus mindestens 15 Mitgliedern. Sie setzt sich zusammen aus
-a. dem Präsidium sowie dem ersten und zweiten Vizepräsidium,
-b. dem Ratssekretariat,
-c. den Präsidentinnen und Präsidenten der Fraktionen,
-d. den weiteren Mitgliedern.
 2 Werden das Präsidium, das erste oder das zweite Vizepräsidium
 mit Mitgliedern von Fraktionen besetzt, welche aufgrund ihrer Grösse
 Anspruch auf höchstens einen Sitz in der Geschäftsleitung haben, wird
@@ -878,13 +877,6 @@ a. Allgemeines
 2 Die Geschäftsleitung prüft Bericht und Antrag des Regierungsrates über die gegen die Kantonsratswahlen erhobenen Rekurse und
 stellt Antrag.
 3 Sie übt die Oberaufsicht über die Finanzkontrolle, die Ombudsperson und die Beauftragte oder den Beauftragten für den Datenschutz aus.
-
-20
-
-Kantonsratsgesetz (KRG)
-
-171.1
-
 4 Sie kann die Aufsichtskommissionen mit Abklärungen beauftragen, die sie im Zusammenhang mit der Oberaufsicht des Kantonsrates als notwendig erachtet. Die beauftragte Kommission erstattet der
 Geschäftsleitung Bericht über das Ergebnis ihrer Untersuchung.
 5 Sie kann zur Behandlung aller dem Rat vorliegenden Geschäfte
@@ -893,22 +885,27 @@ Antrag stellen.
 7 Sie setzt eine Redaktionskommission ein, die für die redaktionelle
 Bereinigung der vom Kantonsrat zu beschliessenden Erlasse sorgt.
 
-§ 43 a.21 Der Geschäftsleitung obliegt die Planung der Rats- b. Geschäftsgeschäfte. Sie berücksichtigt dabei die politische Planung des Regie- planung
-rungsrates.
-§ 43 b.49 1 Die Geschäftsleitung weist die Vorhaben der interkan- c. Zuweisung
-tonalen und internationalen Zusammenarbeit anhand des Berichts der Vorhaben
-der interkantogemäss § 34 q den Sachkommissionen zu.
-nalen und
-2 Sie bestimmt die Vertretungen des Kantonsrates in interkantona- internationalen
-Zusammenlen und internationalen Gremien.
-arbeit
+b. Geschäftsplanung
 
-57
+§ 43 a.22 Der Geschäftsleitung obliegt die Planung der Ratsgeschäfte. Sie berücksichtigt dabei die politische Planung des Regierungsrates.
 
-1
+c. Zuweisung
+der Vorhaben
+der interkantonalen und
+internationalen
+Zusammenarbeit
 
-§ 43 c.
-Die Geschäftsleitung entscheidet über Gesuche auf d. Informationszugang
+§ 43 b.49 1 Die Geschäftsleitung weist die Vorhaben der interkantonalen und internationalen Zusammenarbeit anhand des Berichts
+gemäss § 34 q den Sachkommissionen zu.
+2 Sie bestimmt die Vertretungen des Kantonsrates in interkantonalen und internationalen Gremien.
+
+20
+
+Kantonsratsgesetz (KRG)
+
+171.1
+
+§ 43 c.57 1 Die Geschäftsleitung entscheidet über Gesuche auf d. Informationszugang
 Zugang zu den beim Kantonsrat vorhandenen Informationen.
 2 Ist der Kantonsrat für den Entscheid über das Gesuch nicht zuständig, überweist er es der zuständigen Behörde. Unzuständig ist er
 insbesondere, wenn er die verlangte Information nicht selbst erstellt
@@ -925,15 +922,6 @@ Aufsichtseingaa. an den Kantonsrat gerichtete Petitionen,
 ben, Ausstandsb. Aufsichtseingaben über den Regierungsrat und die Verwaltung begehren
 sowie die Justizverwaltung,
 c. Ausstandsbegehren, die gemäss Gesetz vom Kantonsrat zu behandeln sind.
-
-1. 1. 17 - 95
-
-21
-
-171.1
-
-Kantonsratsgesetz (KRG)
-
 2 Sie leitet Aufsichtseingaben an eine der Aufsichtskommissionen
 oder an die Ombudsperson weiter. Die Aufsichtskommissionen können mit der abschliessenden Erledigung oder mit der Antragstellung
 zuhanden der Geschäftsleitung beauftragt werden.
@@ -944,20 +932,26 @@ der Geschäftsleitung.
 4 Die Geschäftsleitung kann Petitionen an die zuständigen Kommissionen weiterleiten und diese mit der direkten Beantwortung beauftragen.
 5 Schuldet eine Person, die eine Eingabe an den Kantonsrat macht,
 aus früheren Verfahren Gebühren oder Kosten oder hat sie ihren Wohnsitz ausserhalb der Schweiz, so kann ihr der Rat oder die Geschäftsleitung einen Kostenvorschuss in Höhe der mutmasslichen Staatsgebühr und der Kosten auferlegen.
+§ 44 a.37 1 Die Geschäftsleitung ist dem Gesetz über Controlling f.53 Controlling
+und Rechnungslegung (CRG)10 und den Ausführungserlassen des Re- und Rechnungslegung
+gierungsrates zu diesem Gesetz unterstellt.
 
-f.53 Controlling
-und Rechnungslegung
+1. 4. 17 - 96
 
-§ 44 a.37 1 Die Geschäftsleitung ist dem Gesetz über Controlling
-und Rechnungslegung (CRG)9 und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
+21
+
+171.1
+
+Kantonsratsgesetz (KRG)
+
 2 Sie erarbeitet das Budget des Kantonsrates, eine Übersicht über
 die Entwicklung der Leistungen und Finanzen und erstellt eine Rechnung.
-3 Sie ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG9 gelten sinngemäss.
-§ 45.55
+3 Sie ist bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 des CRG10 gelten sinngemäss.
 
+§ 45.55
 Parlamentsdienste
 
-§ 46.22 1 Der Kantonsrat verfügt über verwaltungsunabhängige
+§ 46.23 1 Der Kantonsrat verfügt über verwaltungsunabhängige
 Parlamentsdienste.
 2 Die Geschäftsleitung regelt durch Verordnung die Organisation,
 Aufgaben und Entlöhnung des Personals der Parlamentsdienste.53
@@ -969,44 +963,64 @@ Rekurs bei der Verwaltungskommission der Geschäftsleitung angefochten werden.43
 Massgebliches
 Personalrecht
 
-§ 47.22 Das Personal der Parlamentsdienste untersteht dem Personalrecht der kantonalen Verwaltung.
+§ 47.23 Das Personal der Parlamentsdienste untersteht dem Personalrecht der kantonalen Verwaltung.
 § 48.55
-22
-
-Kantonsratsgesetz (KRG)
-
-171.1
 
 2. Kommissionen
-§ 48 a.52 1 Als ständige Kommissionen bestehen die im Geschäfts- Ständige
-reglement5 zu bezeichnenden Sachkommissionen sowie folgende Auf- Kommissionen
-sichtskommissionen:
+Ständige
+Kommissionen
+
+§ 48 a.52 1 Als ständige Kommissionen bestehen die im Geschäftsreglement6 zu bezeichnenden Sachkommissionen sowie folgende Aufsichtskommissionen:
 a. Finanzkommission (FIKO),
 b. Geschäftsprüfungskommission (GPK),
 c. Justizkommission (JUKO),
-d. im Geschäftsreglement5 bezeichnete Aufsichtskommissionen der
+d. im Geschäftsreglement6 bezeichnete Aufsichtskommissionen der
 selbstständigen Anstalten.
-2 Das Geschäftsreglement5 bestimmt die Zahl der Kommissionsmitglieder.
+2 Das Geschäftsreglement6 bestimmt die Zahl der Kommissionsmitglieder.
 3 Der Kantonsrat wählt zu Beginn der Amtsdauer das Präsidium
 und die weiteren Mitglieder. Aus wichtigen Gründen kann er im Laufe
 der Amtsdauer Mitglieder der Kommission und das Präsidium absetzen.
 4 Die Kommissionen konstituieren sich im Übrigen selbst.
 5 Die Kommissionen verfügen über Kommissionssekretariate. Diese
 sind den Parlamentsdiensten administrativ unterstellt.
+
+22
+
+Kantonsratsgesetz (KRG)
+
+171.1
+
 § 49.53 1 Die Sachkommissionen behandeln die ihnen zugewiese- Sachnen Vorlagen und Leistungsgruppenbudgets aus einem bestimmten kommissionen
 Sachbereich.
-2 Will der Regierungsrat einen Indikator eines Leistungsgruppenbudgets streichen, ändern oder neu schaffen, orientiert er die Sachkommission vorgängig über seine Absicht und die Gründe.
+2 Will der Regierungsrat einen Indikator eines Leistungsgruppenbudgets streichen, ändern oder neu schaffen, orientiert er die Finanzkommission und die Sachkommission vorgängig über seine Absicht
+und die Gründe.61
 3 In dringenden Fällen kann das Präsidium des Kantonsrates Geschäfte den Kommissionen zuweisen.
-§ 49 a.53 1 Die Finanzkommission überwacht die Führung des AufsichtsFinanzhaushalts des Regierungsrates und der Verwaltung, der Justiz- kommissionen
+§ 49 a.61 1 Die Finanzkommission überwacht die Führung des AufsichtsFinanzhaushalts des Regierungsrates und der Verwaltung, der Justiz- kommissionen
 verwaltung sowie weiterer Behörden und Anstalten nach Massgabe a. Finanzdes Gesetzes über Controlling und Rechnungslegung vom 9. Januar kommission
-20069.
+200610.
 2 Sie prüft:
 a. die Vorlage zur Festsetzung des Staatssteuerfusses,
 b. den Tätigkeitsbericht der Finanzkontrolle,
 c. die Geschäfte betreffend den Lotteriefonds,
 d. weitere, ihr zugewiesene Berichte und Geschäfte.
+3 Sie prüft das Budget und stellt dem Rat in Koordination mit den
+zuständigen Sachkommissionen, der Justizkommission und der Geschäftsleitung einen konsolidierten Antrag zum Budget.
+4 Sie prüft in Koordination mit den zuständigen Sachkommissionen, der Justizkommission sowie der Geschäftsleitung:
+a. die Auswirkungen der mittelfristigen Planung,
+b. die Nachtragskreditbegehren,
+c. die Jahresrechnung und die konsolidierte Rechnung.
+5 Die Finanzkommission erhält die Einladungen und Protokolle der
+Sachkommissionen. Sie kann eine Vertretung an deren Sitzungen delegieren, wenn die Leistungsgruppenbudgets, Nachtragskreditbegehren,
+die Rechnung oder Geschäfte mit erheblichen finanziellen Auswirkungen beraten werden.
+§ 49 b.53 1 Die Geschäftsprüfungskommission prüft:
+b. Geschäftsprüfungsa. die Geschäftsführung des Regierungsrates und der Verwaltung,
+kommission
+b. die vom Regierungsrat beschlossenen Geschäfte,
+c. die Geschäftsführung der Sozialversicherungsanstalt, der kantonalen Familienausgleichskasse und der BVG- und Stiftungsaufsicht
+des Kantons Zürich, soweit diese nicht der Aufsicht des Bundes
+unterstehen,
 
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 23
 
@@ -1014,63 +1028,48 @@ d. weitere, ihr zugewiesene Berichte und Geschäfte.
 
 Kantonsratsgesetz (KRG)
 
-3 Sie prüft in Koordination mit den zuständigen Sachkommissionen,
-der Justizkommission sowie der Geschäftsleitung:
-a. die Auswirkungen der mittelfristigen Planung,
-b. das Budget,
-c. die Nachtragskreditbegehren,
-d. die Jahresrechnung und konsolidierte Rechnung.
-4 Die Finanzkommission erhält die Einladungen und Protokolle der
-Sachkommissionen. Sie kann eine Vertretung an deren Sitzungen delegieren, wenn die Leistungsgruppenbudgets, Nachtragskreditbegehren,
-die Rechnung oder Geschäfte mit erheblichen finanziellen Auswirkungen beraten werden.
-
-b. Geschäftsprüfungskommission
-
-§ 49 b.53 1 Die Geschäftsprüfungskommission prüft:
-a. die Geschäftsführung des Regierungsrates und der Verwaltung,
-b. die vom Regierungsrat beschlossenen Geschäfte,
-c. die Geschäftsführung der Sozialversicherungsanstalt, der kantonalen Familienausgleichskasse und der BVG- und Stiftungsaufsicht
-des Kantons Zürich, soweit diese nicht der Aufsicht des Bundes
-unterstehen,
 d. die ihr zugewiesenen Eingaben betreffend parlamentarische Kontrolle über den Regierungsrat und die Verwaltung,
 e. weitere, ihr zugewiesene Berichte und Geschäfte.
 2 Sie übt die Oberaufsicht über die anerkannten kantonalen kirchlichen Körperschaften und die anerkannten weiteren Religionsgemeinschaften aus.
 3 Sie stellt Antrag zu Postulaten und Motionen, die mit dem
-Geschäftsbericht zur Abschreibung beantragt worden sind.22
+Geschäftsbericht zur Abschreibung beantragt worden sind.23
 4 Sie überwacht die Einhaltung der Fristen zur Behandlung der
 überwiesenen Motionen und Postulate sowie der vorläufig unterstützten Einzel- und Behördeninitiativen. Sie stellt dem Rat Antrag zu den
 Gesuchen des Regierungsrates um Fristerstreckung.
-
 c. Justizkommission
 
 § 49 c.53 1 Die Justizkommission prüft:
 a. den Geschäftsgang der Gerichte und die Geschäftsführung der Justizverwaltung der Gerichte samt den beigeordneten Amtsstellen,
 b. die Geschäftsführung der Strafverfolgungsbehörden, ausgenommen Polizei und Statthalterämter.
+2 Sie prüft ferner:
+a. Eingaben betreffend parlamentarische Kontrolle über die Justizverwaltung,
+b. vom Regierungsrat unterbreitete Begnadigungsgesuche,
+c. Ermächtigungsgesuche gemäss § 38,
+d. weitere, ihr zugewiesene Berichte und Geschäfte.
+3 Sie prüft die Richterkandidaturen der für das gesamte Kantonsgebiet zuständigen Gerichte gemäss Art. 75 Abs. 1 KV2.47
 
+d. Aufsichtskommissionen
+über die selbstständigen
+Anstalten
+
+§ 49 d.53 Die Aufsichtskommissionen über die selbstständigen Anstalten prüfen deren Geschäftsführung nach Massgabe der spezialgesetzlichen Bestimmungen.
+
+Vorstösse
+
+§ 49 e.53 Geschäftsleitung und ständige Kommissionen können zu
+Gegenständen ihres Aufgabenbereichs Motionen, Postulate, Parlamentarische Initiativen und Anträge für Stellungnahmen zu den dem Kantonsrat unterbreiteten Plänen staatlicher Tätigkeit einreichen. Ein solcher Beschluss bedarf der Mehrheit aller Kommissionsmitglieder.
+
+Kommissionsbudgets
+
+§ 49 f.53 Jede ständige Kommission verfügt über ein eigenes Budget. Dessen Höhe richtet sich nach den Aufgaben der Kommission und
+wird auf deren Antrag von der Geschäftsleitung festgelegt.
+§§ 49 g–i.24
 24
 
 Kantonsratsgesetz (KRG)
 
 171.1
 
-2
-
-Sie prüft ferner:
-a. Eingaben betreffend parlamentarische Kontrolle über die Justizverwaltung,
-b. vom Regierungsrat unterbreitete Begnadigungsgesuche,
-c. Ermächtigungsgesuche gemäss § 38,
-d. weitere, ihr zugewiesene Berichte und Geschäfte.
-3 Sie prüft die Richterkandidaturen der für das gesamte Kantonsgebiet zuständigen Gerichte gemäss Art. 75 Abs. 1 KV2.47
-§ 49 d.53 Die Aufsichtskommissionen über die selbstständigen An- d. Aufsichtsstalten prüfen deren Geschäftsführung nach Massgabe der spezial- kommissionen
-über die selbstgesetzlichen Bestimmungen.
-ständigen
-Anstalten
-
-§ 49 e.53 Geschäftsleitung und ständige Kommissionen können zu Vorstösse
-Gegenständen ihres Aufgabenbereichs Motionen, Postulate, Parlamentarische Initiativen und Anträge für Stellungnahmen zu den dem Kantonsrat unterbreiteten Plänen staatlicher Tätigkeit einreichen. Ein solcher Beschluss bedarf der Mehrheit aller Kommissionsmitglieder.
-§ 49 f.53 Jede ständige Kommission verfügt über ein eigenes Bud- Kommissionsget. Dessen Höhe richtet sich nach den Aufgaben der Kommission und budgets
-wird auf deren Antrag von der Geschäftsleitung festgelegt.
-§§ 49 g–i.23
 § 50.53 1 Der Kantonsrat kann Spezialkommissionen einsetzen Spezialkommissionen
 und ihnen Geschäfte zur Prüfung und Antragstellung zuweisen.
 2 Er bestimmt die Zahl der Mitglieder einer Spezialkommission.
@@ -1082,49 +1081,43 @@ einzelne Mitglieder absetzen.
 § 51. Gelangt eine Kommission zu wichtigen Bemerkungen oder Stellungnahme
 Anträgen, hat sie vor dem Abschluss ihrer Beratungen der zuständigen
 Behörde die Möglichkeit zur Stellungnahme zu bieten.
-§ 52.18 1 Der Regierungsrat hat das Recht, seine Vorlagen in den Vertretung des
+§ 52.19 1 Der Regierungsrat hat das Recht, seine Vorlagen in den Vertretung des
 Regierungsrates
 Kommissionen durch ein Mitglied vertreten zu lassen.
+2 Die Mitglieder des Regierungsrates können dafür auch Angestellte der Verwaltung und sachverständige Dritte zur Mitwirkung
+heranziehen.23
+§ 53. Kommissionssitzungen sind nicht öffentlich.
 
-1. 1. 17 - 95
+Öffentlichkeit
+
+52
+
+§ 53 a.
+Die Kommissionen behandeln die ihnen zugewiesenen Behandlung
+von Vorlagen
+Vorlagen des Regierungsrates ohne Verzug.
+
+3. Fraktionen
+§ 54. 1 Mindestens fünf Mitglieder des Kantonsrates können sich Fraktionsbildung
+zu einer Fraktion zusammenschliessen.
+2 Jedes Mitglied des Kantonsrates kann nur einer Fraktion angehören.
+3 Die Fraktionen können Sekretariate einrichten. Das Geschäftsreglement6 des Kantonsrates bestimmt die Kommissionsunterlagen,
+die den Fraktionssekretariaten zugestellt werden können. Die Zustellung an ein Sekretariat setzt voraus, dass sich dessen Mitarbeitende zur
+Wahrung der Vertraulichkeit verpflichtet haben.52
+§ 55. 1 Die Fraktionen erhalten einen Beitrag an die Auslagen Beitrag
+ihrer Tätigkeit. Dieser setzt sich zusammen aus einem Grundbetrag
+und einem Zuschlag für jedes Fraktionsmitglied.
+2 Der Rat setzt die Entschädigung fest7.
+
+1. 4. 17 - 96
 
 25
 
 171.1
-
-Kantonsratsgesetz (KRG)
-
-2 Die Mitglieder des Regierungsrates können dafür auch Angestellte der Verwaltung und sachverständige Dritte zur Mitwirkung
-heranziehen.22
-
-§ 53. Kommissionssitzungen sind nicht öffentlich.
-
-Öffentlichkeit
-Behandlung
-von Vorlagen
-
-§ 53 a.52 Die Kommissionen behandeln die ihnen zugewiesenen
-Vorlagen des Regierungsrates ohne Verzug.
-
-3. Fraktionen
-Fraktionsbildung
-
-§ 54. 1 Mindestens fünf Mitglieder des Kantonsrates können sich
-zu einer Fraktion zusammenschliessen.
-2 Jedes Mitglied des Kantonsrates kann nur einer Fraktion angehören.
-3 Die Fraktionen können Sekretariate einrichten. Das Geschäftsreglement5 des Kantonsrates bestimmt die Kommissionsunterlagen,
-die den Fraktionssekretariaten zugestellt werden können. Die Zustellung an ein Sekretariat setzt voraus, dass sich dessen Mitarbeitende zur
-Wahrung der Vertraulichkeit verpflichtet haben.52
-
-Beitrag
-
-§ 55. 1 Die Fraktionen erhalten einen Beitrag an die Auslagen
-ihrer Tätigkeit. Dieser setzt sich zusammen aus einem Grundbetrag
-und einem Zuschlag für jedes Fraktionsmitglied.
-2 Der Rat setzt die Entschädigung fest6.
-
 Interfraktionelle
 Konferenz
+
+Kantonsratsgesetz (KRG)
 
 § 56.53 1 Die Interfraktionelle Konferenz besteht aus zwei Mitgliedern jeder Fraktion.
 2 Sie konstituiert sich selbst.
@@ -1134,32 +1127,30 @@ Rat vorzunehmenden Wahlen.
 IV. Schlussbestimmungen
 Geschäftsreglement
 
-§ 57. 1 Der Kantonsrat erlässt ein Geschäftsreglement5.
+§ 57. 1 Der Kantonsrat erlässt ein Geschäftsreglement6.
 2 Er sorgt dabei für eine Verhandlungsordnung, welche die sachgerechte Behandlung der Geschäfte nach Massgabe ihrer Bedeutung
-und Dringlichkeit sowie die Rechte seiner Mitglieder gewährleistet.21
+und Dringlichkeit sowie die Rechte seiner Mitglieder gewährleistet.22
 
 Änderung
 bisherigen
 Rechts
 
-§ 58. Das Gesetz über die Haftung des Staates und der Gemeinden sowie ihrer Behörden und Beamten (Haftungsgesetz) vom 14. September 19694 wird wie folgt geändert: . . .15
-26
+§ 58. Das Gesetz über die Haftung des Staates und der Gemeinden sowie ihrer Behörden und Beamten (Haftungsgesetz) vom 14. September 19694 wird wie folgt geändert: . . .16
 
-Kantonsratsgesetz (KRG)
-
-171.1
-
-§ 59. Das Gesetz über die Organisation und die Geschäftsord- Aufhebung
+Aufhebung
 bisherigen
-nung des Kantonsrates vom 26. September 1971 wird aufgehoben.
 Rechts
 
-§ 60. Vor Inkrafttreten dieses Gesetzes eingereichte parlamenta- Übergangsbestimmung
-rische Vorstösse werden nach altem Recht behandelt.
-§ 61. 1 Dieses Gesetz untersteht der Volksabstimmung.
-2 Der Kantonsrat bestimmt den Zeitpunkt des Inkrafttretens16.
+§ 59. Das Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates vom 26. September 1971 wird aufgehoben.
+
+Übergangsbestimmung
+
+§ 60. Vor Inkrafttreten dieses Gesetzes eingereichte parlamentarische Vorstösse werden nach altem Recht behandelt.
 
 Inkrafttreten
+
+§ 61. 1 Dieses Gesetz untersteht der Volksabstimmung.
+2 Der Kantonsrat bestimmt den Zeitpunkt des Inkrafttretens17.
 
 Übergangsbestimmung zur Änderung vom 23. April 2012 (OS 68, 133)
 Hat der Kantonsrat vor Inkrafttreten dieser Gesetzesänderung eine
@@ -1171,50 +1162,48 @@ OS 48, 158.
 LS 101.
 3 LS 161.
 4 LS 170.1.
-5 LS 171.11.
-6 LS 171.13.
-7 LS 172.1.
-8 LS 175.2.
-9 LS 611.
-10 LS 732.1.
-11 LS 951.1.
-12 SR 101.
-13 SR 272.
-14 SR 311.0.
-15 Text siehe OS 48, 158.
-16 In Kraft seit 1. Oktober 1981 (OS 48, 181).
-17 Eingefügt durch G vom 8. Dezember 1991 (OS 52, 56). In Kraft seit 25. Juli
-1992 (OS 52, 159).
-18 Fassung gemäss G vom 8. Dezember 1991 (OS 52, 56). In Kraft seit 25. Juli
-1992 (OS 52, 159).
-19 Fassung gemäss G vom 24. September 1995 (OS 53, 290). In Kraft seit 1. Januar 1996 (OS 53, 293).
-20 Fassung gemäss G vom 27. September 1998 (OS 54, 793). In Kraft seit 1. Januar 1999 (OS 54, 904).
+5 LS 170.5.
 2
 
-1. 1. 17 - 95
-
-27
-
-171.1
-21
+26
 
 Kantonsratsgesetz (KRG)
 
-Eingefügt durch G vom 29. November 1998 (OS 55, 77). In Kraft seit 31. Mai
+171.1
+
+6
+
+LS 171.11.
+LS 171.13.
+8 LS 172.1.
+9 LS 175.2.
+10 LS 611.
+11 LS 732.1.
+12 LS 951.1.
+13 SR 101.
+14 SR 272.
+15 SR 311.0.
+16 Text siehe OS 48, 158.
+17 In Kraft seit 1. Oktober 1981 (OS 48, 181).
+18 Eingefügt durch G vom 8. Dezember 1991 (OS 52, 56). In Kraft seit 25. Juli
+1992 (OS 52, 159).
+19 Fassung gemäss G vom 8. Dezember 1991 (OS 52, 56). In Kraft seit 25. Juli
+1992 (OS 52, 159).
+20 Fassung gemäss G vom 24. September 1995 (OS 53, 290). In Kraft seit 1. Januar 1996 (OS 53, 293).
+21 Fassung gemäss G vom 27. September 1998 (OS 54, 793). In Kraft seit 1. Januar 1999 (OS 54, 904).
+22 Eingefügt durch G vom 29. November 1998 (OS 55, 77). In Kraft seit 31. Mai
 1999 (OS 55, 179).
-22 Fassung gemäss G vom 29. November 1998 (OS 55, 77). In Kraft seit 31. Mai
+23 Fassung gemäss G vom 29. November 1998 (OS 55, 77). In Kraft seit 31. Mai
 1999 (OS 55, 179).
-23 Aufgehoben durch G vom 29. November 1998 (OS 55, 77). In Kraft seit
+24 Aufgehoben durch G vom 29. November 1998 (OS 55, 77). In Kraft seit
 31. Mai 1999 (OS 55, 179).
-24 Fassung gemäss Finanzkontrollgesetz vom 30. Oktober 2000 (OS 56, 465). In
+25 Fassung gemäss Finanzkontrollgesetz vom 30. Oktober 2000 (OS 56, 465). In
 Kraft seit 1. Juli 2001 (OS 56, 500).
-25 Fassung gemäss G vom 29. Oktober 2001 (OS 57, 134). In Kraft seit 30. April
+26 Fassung gemäss G vom 29. Oktober 2001 (OS 57, 134). In Kraft seit 30. April
 2002 (OS 57, 186).
-26 Fassung gemäss G vom 19. Mai 2003 (OS 58, 195). In Kraft seit 1. August 2003.
-27 Fassung gemäss G über die politischen Rechte vom 1. September 2003 (OS 58,
+27 Fassung gemäss G vom 19. Mai 2003 (OS 58, 195). In Kraft seit 1. August 2003.
+28 Fassung gemäss G über die politischen Rechte vom 1. September 2003 (OS 58,
 289). In Kraft seit 1. Januar 2005 (OS 59, 194).
-28 Aufgehoben durch G über die politischen Rechte vom 1. September 2003
-(OS 58, 289). In Kraft seit 1. Januar 2005 (OS 59, 194).
 29 Fassung gemäss G vom 19. März 2007 (OS 62, 186). In Kraft seit 20. Mai 2007.
 30 Eingefügt durch G über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 6. Juni 2005 (OS 60, 334; ABl 2004, 41). In Kraft seit
 1. September 2007 (OS 62, 272).
@@ -1225,7 +1214,18 @@ Kraft seit 1. Juli 2001 (OS 56, 500).
 33 Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar
 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. November 2007 (OS 62, 420).
 34 Obsolet.
-35 Eingefügt durch G vom 26. November 2007 (OS 63, 71; ABl 2006, 749). In
+7
+
+1. 4. 17 - 96
+
+27
+
+171.1
+35
+
+Kantonsratsgesetz (KRG)
+
+Eingefügt durch G vom 26. November 2007 (OS 63, 71; ABl 2006, 749). In
 Kraft seit 1. April 2008.
 36 Fassung gemäss G vom 26. November 2007 (OS 63, 71; ABl 2006, 749). In Kraft
 seit 1. April 2008.
@@ -1241,16 +1241,7 @@ seit 1. April 2008.
 In Kraft seit 1. Januar 2010 (OS 63, 152).
 42 Fassung gemäss G über die politischen Rechte vom 14. September 2009 (OS
 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
-
-28
-
-Kantonsratsgesetz (KRG)
-
-171.1
-
-43
-
-Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
+43 Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
 44 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
@@ -1272,7 +1263,16 @@ der interkantonalen und internationalen Zusammenarbeit vom 10. September
 ABl 2011, 3157). In Kraft seit 1. Mai 2013.
 52 Eingefügt durch G vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In
 Kraft seit 6. Mai 2013.
-53 Fassung gemäss G vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In
+
+28
+
+Kantonsratsgesetz (KRG)
+
+171.1
+
+53
+
+Fassung gemäss G vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In
 Kraft seit 6. Mai 2013.
 54 Aufgehoben durch G vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In
 Kraft seit 6. Mai 2013.
@@ -1286,7 +1286,13 @@ Kraft seit 6. Mai 2013.
 seit 1. Januar 2015.
 59 Eingefügt durch G vom 16. November 2015 (OS 71, 437; ABl 2015-03-27). In
 Kraft seit 1. Februar 2017.
+60 Eingefügt durch G vom 12. September 2016 (OS 72, 95; ABl 2016-01-22). In
+Kraft seit 1. April 2017.
+61 Fassung gemäss G vom 12. September 2016 (OS 72, 95; ABl 2016-01-22). In
+Kraft seit 1. April 2017.
+62 Aufgehoben durch G vom 12. September 2016 (OS 72, 95; ABl 2016-01-22).
+In Kraft seit 1. April 2017.
 
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 29
