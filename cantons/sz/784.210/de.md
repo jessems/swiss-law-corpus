@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "784.210"
 title: "Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/83380/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/83382/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16879"
 format: "pdf-layout"
 ---
@@ -80,9 +80,9 @@ Gewerbsmässiger Segelunterricht darf nur von Personen erteilt werden, die das 2
 
 Auf Schiffe, aus denen die Schleppangelfischerei ausgeübt wird, findet Art. 53 Abs. 1 Buchstabe a der Binnenschifffahrtsverordnung keine Anwendung.
 
-###### § 9 Motorboote
+###### § 9[^8] Motorboote
 
-<sup>1</sup> Boote mit Motoren über 6 PS (= 4,5 kW) dürfen auf dem Sihl-, dem Wägitaler- und dem Lauerzersee nicht in Verkehr gebracht werden.
+<sup>1</sup> Boote mit Motoren über 6 Kilowatt Leistung dürfen auf dem Sihl-, dem Wägitaler- und dem Lauerzersee nicht in Verkehr gebracht werden.
 
 <sup>2</sup> Der Regierungsrat kann Ausnahmen gestatten.
 
@@ -96,24 +96,25 @@ Verfügungen und Entscheide, die auf Grund der Schifffahrtsgesetzgebung des Bund
 
 ###### § 11 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieses Erlasses werden die Verordnung über die Schifffahrt auf dem Lauerzer-, dem Sihl- und dem Wägitalersee vom 23. März 1972[^8] sowie die Verordnung über einschränkende Massnahmen für die Schifffahrt auf dem Vierwaldstättersee und dem Zugersee vom 29. Juni 1973[^9] aufgehoben.
+Mit dem Inkrafttreten dieses Erlasses werden die Verordnung über die Schifffahrt auf dem Lauerzer-, dem Sihl- und dem Wägitalersee vom 23. März 1972[^9] sowie die Verordnung über einschränkende Massnahmen für die Schifffahrt auf dem Vierwaldstättersee und dem Zugersee vom 29. Juni 1973[^10] aufgehoben.
 
-###### § 12[^10] Referendum, Publikation, Inkrafttreten
+###### § 12[^11] Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^11]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^12]
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 17-181 mit Änderungen vom 29. Juni 2006 (GS 21-82) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 17-181 mit Änderungen vom 29. Juni 2006 (GS 21-82), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 14. Dezember 2016 (GS 24-91).
 [^2]: SR 747.201.
 [^3]: SR 747.201.1.
 [^4]: Abs. 2 Bst. f in der Fassung vom 29. Juni 2006.
 [^5]: Abs. 2 aufgehoben am 29. Juni 2006.
 [^6]: Fassung vom 29. Juni 2006; bisheriger Abs. 2 aufgehoben.
 [^7]: Fassung vom 29. Juni 2006.
-[^8]: GS 16-128.
-[^9]: GS 16-293.
-[^10]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
-[^11]: Am 1. Januar 1980 in Kraft getreten (Abl 1979 1075); Änderung vom 29. Juni 2006 am 1. Oktober 2006 (Abl 2006 1570) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^8]: Abs. 1 in der Fassung vom 14. Dezember 2016.
+[^9]: GS 16-128.
+[^10]: GS 16-293.
+[^11]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^12]: Am 1. Januar 1980 in Kraft getreten (Abl 1979 1075); Änderung vom 29. Juni 2006 am 1. Oktober 2006 (Abl 2006 1570), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 14. Dezember 2016 am 1. April 2017 (Abl 2017 530) in Kraft getreten.
