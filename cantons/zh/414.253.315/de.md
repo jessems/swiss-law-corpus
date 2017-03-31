@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.315"
 title: "Studienordnung für den Masterstudiengang in Life Sciences des Departements Life Sciences und Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2014-08-01"
-source: "https://zh.odat.ch/cc/414.253.315-085.html"
+version: "2017-04-01"
+source: "https://zh.odat.ch/cc/414.253.315-096.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23678"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -95,12 +95,13 @@ Für den Zulassungsentscheid ist diejenige Hochschule verantwortlich, an der die
 
 ###### § 11 Vertiefungen
 
-Das Masterstudium kann in den folgenden Vertiefungen durchgeführt werden:
+Das Masterstudium kann in den folgenden Vertiefungen durchgeführt werden:[^4]
 
 - a. Food and Beverage Innovation,
 - b. Pharmaceutical Biotechnology,
-- c. Chemistry for the Life Sciences oder
-- d. Natural Resource Sciences.
+- c. Chemistry for the Life Sciences,
+- d. Natural Resource Sciences oder
+- e. Applied Computational Life Sciences.
 
 ###### § 12 Modulkategorien
 
@@ -180,14 +181,15 @@ Wer ein Modul nicht besteht, muss die Kompetenznachweise des Moduls wiederholen.
 
 # E. Studienabschluss und Masterdiplom
 
-###### § 22 Titel
+###### § 22[^4] Titel
 
 Das Masterstudium wird mit dem Titel «Master of Science ZFH in Life Sciences mit Vertiefung in
 
 - a. Food and Beverage Innovation,
 - b. Pharmaceutical Biotechnology,
-- c. Chemistry for the Life Sciences oder
-- d. Natural Resource Sciences» abgeschlossen.
+- c. Chemistry for the Life Sciences,
+- d. Natural Resource Sciences oder
+- e. Applied Computational Life Sciences» abgeschlossen.
 
 ###### § 23 Abschlussvoraussetzungen
 
@@ -216,6 +218,14 @@ Diese Studienordnung ersetzt die Studienordnung für den Masterstudiengang in Li
 
 Studierende, die ihr Studium unter der Studienordnung vom 14. Mai 2009 aufgenommen haben, werden für das weitere Studium der vorliegenden Studienordnung unterstellt.
 
+# G. Übergangsbestimmungen vom 16. November 2016[^5]
+
+###### § 27[^5]
+
+<sup>1</sup> In der Vertiefung «Natural Resource Sciences» kann das Masterstudium letztmals im Herbstsemester 2017/2018 begonnen werden.
+
+<sup>2</sup> Für Studierende der Vertiefung «Natural Resource Sciences» kommen die Übergangsbestimmungen der Studienordnung für den Masterstudiengang Environment and Natural Resources an der Zürcher Hochschule für Angewandte Wissenschaften vom 16. November 2016[^6] zur Anwendung.
+
 # Anhang zur Studienordnung für den Masterstudiengang in Life Sciences des Departements Life Sciences und Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften
 
 Der Anhang zur Studienordnung für den Masterstudiengang in Life Sciences an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
@@ -235,3 +245,6 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^1]: OS 69, 278; Begründung siehe ABl 2014-04-25. Vom Fachhochschulrat genehmigt am 15. April 2014.
 [^2]: Inkrafttreten: 1. August 2014.
 [^3]: LS 414.252.3.
+[^4]: Fassung gemäss B vom 26. Mai 2016 (OS 71, 373; ABl 2016-07-22). In Kraft seit 1. April 2017.
+[^5]: Eingefügt durch B vom 16. November 2016 (OS 72, 104; ABl 2017-01-27). In Kraft seit 1. April 2017.
+[^6]: LS 414.253.335.
