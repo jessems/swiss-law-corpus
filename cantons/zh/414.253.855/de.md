@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.855"
 title: "Studienordnung für den Masterstudiengang International Business an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/134211/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/134214/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24013"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ B. Zulassung zum Studium
 werden zum Studium zugelassen:
 a. Bachelorabschluss in Business Administration von 180 Credits,
 b. gleichwertiger Hochschulabschluss aus einem verwandten Studiengang von 180 Credits.
-1. 7. 16 - 93
+1. 4. 17 - 96
 
 1
 
@@ -69,6 +69,15 @@ c. Internationale Erfahrung
 werden.
 4 Einzelheiten zur Eignungsabklärung sind im Anhang geregelt.
 
+Endgültige
+Abweisung an
+einer anderen
+Hochschule
+
+§ 6 a.4 Personen, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden,
+wird die Zulassung zum Studium verweigert. Die Entscheidung liegt
+bei der Studienleitung.
+
 C. Module
 Modulsprache
 und
@@ -88,20 +97,16 @@ a. die Modulnote mindestens 4,00 beträgt und
 b. alle nicht benoteten Leistungsnachweise des Moduls bestanden
 sind, sofern die Modulbeschreibung hierzu keine abweichende Bestehensvoraussetzung festhält.
 
-Expertinnen
-und Experten
-
-§ 9. In der Modulbeschreibung kann vorgesehen werden, dass
-Expertinnen und Experten zur Beurteilung von Leistungsnachweisen,
-insbesondere von Masterarbeiten und Praxisprojekten, herangezogen
-werden.
-
 2
 
 International Business an der ZHAW
 
 414.253.855
 
+§ 9. In der Modulbeschreibung kann vorgesehen werden, dass Expertinnen
+Expertinnen und Experten zur Beurteilung von Leistungsnachweisen, und Experten
+insbesondere von Masterarbeiten und Praxisprojekten, herangezogen
+werden.
 § 10. 1 Eine Nachbesserung oder Nachprüfung einzelner Leistungs- Nachbesserung
 nachweise oder Module ist möglich, sofern dies in der Modulbeschrei- oder
 bung festgehalten ist und die Bewertung mit mindestens der Note 3,50 Nachprüfung
@@ -130,7 +135,9 @@ licher Modulnoten. Die Modulnoten werden nach Credits gewichtet.
 OS 71, 120; Begründung siehe ABl 2016-02-26. Vom Fachhochschulrat genehmigt am 9. Februar 2016.
 2 Inkrafttreten: 1. Mai 2016.
 3 LS 414.252.3.
-1. 7. 16 - 93
+4 Eingefügt durch B vom 3. November 2016 (OS 72, 121; ABl 2017-01-13). In
+Kraft seit 1. April 2017.
+1. 4. 17 - 96
 
 3
 
