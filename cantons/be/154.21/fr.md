@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/125112/fr"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/125118/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 fixant les émoluments de l'administration cantonale (Ordonnance sur les
 émoluments; OEmo)
-du 22.02.1995 (état au 01.01.2017)
+du 22.02.1995 (état au 01.04.2017)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 36 à 38 et 40 à 42c de la loi du 10 novembre 1987 sur les finances1),
@@ -1294,8 +1294,8 @@ Entrée en vigueur
 01.02.2001
 01.01.2002
 01.01.2002
-01.08.2001
 01.01.2002
+01.08.2001
 01.01.2001
 01.01.2002
 01.01.2002
@@ -2532,6 +2532,10 @@ Décision
 31.08.2016
 26.10.2016
 26.10.2016
+08.02.2017
+08.02.2017
+08.02.2017
+15.02.2017
 
 154.21
 Entrée en vigueur
@@ -2545,8 +2549,8 @@ Entrée en vigueur
 01.02.2015
 01.02.2015
 01.01.2016
-01.01.2016
 01.03.2016
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2561,6 +2565,10 @@ Entrée en vigueur
 01.11.2016
 01.01.2017
 01.01.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
 
 Elément
 
@@ -2594,7 +2602,15 @@ Annexe 02E
 Annexe 02E
 Annexe 02E
 Annexe 07
+Annexe 04A
+Annexe 07
+Annexe 09
+Annexe 10
 
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -2648,6 +2664,10 @@ Contenu modifié
 16-057
 16-069
 16-069
+17-006
+17-006
+17-006
+17-011
 
 154.21
 
@@ -3325,8 +3345,8 @@ Entrée en vigueur
 01.08.2000
 01.01.2001
 01.08.2001
-01.01.2002
 01.01.2001
+01.01.2002
 01.09.2002
 01.01.2003
 01.01.2004
@@ -3710,6 +3730,7 @@ Annexe 04A
 Annexe 04A
 Annexe 04A
 Annexe 04A
+Annexe 04A
 Annexe 04B
 Annexe 04B
 Annexe 04B
@@ -3748,13 +3769,13 @@ Annexe 05B
 Annexe 05B
 Annexe 05B
 Annexe 05B
-Annexe 05C
 
 24.06.2009
 21.10.2009
 25.08.2010
 26.10.2011
 09.11.2011
+08.02.2017
 29.08.2007
 14.10.2009
 09.11.2011
@@ -3793,7 +3814,6 @@ Annexe 05C
 19.02.2014
 03.12.2014
 10.02.2016
-26.02.1997
 
 Entrée en vigueur
 01.09.2009
@@ -3801,6 +3821,7 @@ Entrée en vigueur
 01.11.2010
 01.01.2012
 01.01.2012
+01.04.2017
 01.11.2007
 01.01.2010
 01.01.2012
@@ -3839,7 +3860,6 @@ Entrée en vigueur
 01.05.2014
 01.02.2015
 01.04.2016
-01.05.1997
 
 Modification
 
@@ -3888,13 +3908,14 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Titre modifié
+Contenu modifié
 
 09-71
 09-127
 10-68
 11-129
 11-134
+17-006
 07-93
 09-119
 11-134
@@ -3933,7 +3954,6 @@ Titre modifié
 14-29
 15-4
 16-016
-97-28
 
 154.21
 
@@ -3950,6 +3970,7 @@ Annexe 05C
 Annexe 05C
 Annexe 05C
 Annexe 05C
+Annexe 05C
 Annexe 06
 Annexe 06
 Annexe 06
@@ -3974,8 +3995,7 @@ Annexe 07
 Annexe 07
 Annexe 07
 Annexe 07
-Annexe 08
-Annexe 08
+Annexe 07
 Annexe 08
 Annexe 08
 Annexe 08
@@ -3988,6 +4008,7 @@ Annexe 08
 Annexe 08
 Annexe 08
 
+26.02.1997
 17.09.2003
 23.03.2005
 17.10.2007
@@ -4019,6 +4040,7 @@ Annexe 08
 09.11.2011
 21.05.2014
 26.10.2016
+08.02.2017
 17.09.1997
 21.01.1998
 24.06.1998
@@ -4030,10 +4052,9 @@ Annexe 08
 26.10.2005
 16.08.2006
 20.06.2007
-29.10.2008
-29.10.2008
 
 Entrée en vigueur
+01.05.1997
 01.01.2004
 01.06.2005
 01.01.2008
@@ -4065,6 +4086,7 @@ Entrée en vigueur
 01.01.2012
 01.08.2014
 01.01.2017
+01.04.2017
 01.01.1998
 01.04.1998
 01.10.1998
@@ -4076,14 +4098,12 @@ Entrée en vigueur
 01.01.2006
 01.11.2006
 01.09.2007
-01.01.2009
-01.01.2009
 
 Modification
 
 Référence ROB
 
-Contenu modifié
+Titre modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4128,6 +4148,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+97-28
 03-88
 05-25
 07-108
@@ -4159,6 +4180,7 @@ Contenu modifié
 11-134
 14-52
 16-069
+17-006
 97-75
 98-7
 98-45
@@ -4170,8 +4192,6 @@ Contenu modifié
 05-129
 06-91
 07-75
-08-124
-08-125
 
 33
 
@@ -4196,6 +4216,9 @@ Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
+Annexe 08
+Annexe 08
+Annexe 09
 Annexe 09
 Annexe 09
 Annexe 09
@@ -4207,7 +4230,10 @@ Annexe 09
 Annexe 09
 Annexe 09
 Annexe 10
+Annexe 10
 
+29.10.2008
+29.10.2008
 14.10.2009
 22.09.2010
 24.11.2010
@@ -4233,9 +4259,13 @@ Annexe 10
 24.10.2012
 05.12.2012
 05.12.2012
+08.02.2017
 24.10.2012
+15.02.2017
 
 Entrée en vigueur
+01.01.2009
+01.01.2009
 01.01.2010
 01.01.2011
 01.02.2011
@@ -4261,12 +4291,16 @@ Entrée en vigueur
 01.01.2013
 01.04.2013
 01.04.2013
+01.04.2017
 01.01.2013
+01.04.2017
 
 Modification
 
 Référence ROB
 
+Contenu modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4292,8 +4326,12 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 introduit
+Contenu modifié
 
+08-124
+08-125
 09-118
 10-76
 10-104
@@ -4319,7 +4357,9 @@ introduit
 12-97
 13-7
 13-7
+17-006
 12-97
+17-011
 
 1
 
@@ -6214,8 +6254,7 @@ selon le temps requis
 Annexe 4A: Emoluments de la Direction de la justice, des affaires
 communales et des affaires ecclésiastiques (à l'exception des bureaux du
 registre foncier)
-(état au 01.01.2012)
-
+(état au 01.04.2017)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs
 est obtenu en multipliant le nombre de points par la valeur du point indiquée à
 l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
@@ -6238,6 +6277,7 @@ Points
 2.10
 2.11
 2.12
+2.13
 
 1
 2
@@ -6249,17 +6289,17 @@ de plans communaux et régionaux qui doivent obligatoirement être approuvés.
 Emoluments de l'Office des affaires communales et de l'organisation
 du territoire
 Octroi d'une autorisation de déroger aux dispositions relatives aux finances
-Approbation du changement de l'affectation de libéralités fournies par des
-tiers (fondation dépendante)
+Autorisation du changement de l’affectation de libéralités de tiers (fondation
+dépendante)
 Octroi d'une dérogation au taux de dépréciation minimal
 Préparation de l'arrêté du Conseil-exécutif fixant un budget communal (art.
-76 LCo 1
+76 LCo1
 Examen préalable d'un acte législatif communal effectué à la demande de
 la commune (art. 55, al. 2 LCo)
 Prestations de service fournies à la demande de la commune, telles que
 collaboration aux opérations de remises de pouvoirs ou aux évaluations
 des postes de travail
-Traitement d'oppositions téméraires (art. 61, al. 4 2 LC 3) dans le cadre de
+Traitement d'oppositions téméraires (art. 61, al. 5 LC2) dans le cadre de
 procédures relatives aux plans d'affectation
 Lorsque le temps employé pour une décision rendue au sujet d'une zone
 communale ou régionale réservée est particulièrement élevé, notamment
@@ -6269,10 +6309,12 @@ réservée
 Autorisation de construire sur une zone cantonale réservée
 Exécution par substitution en matière de droit de l'aménagement
 Octroi anticipé du permis de construire (art. 37, lit. c LC)
+Autorisation de commencer à construire de façon anticipée (art. 39, al. 3
+DPC3)
 
 RSB 170.11
-Recte: art. 61, al. 5
 RSB 721.0
+RSB 725.1
 
 400
 100 à 2000
@@ -6288,13 +6330,13 @@ selon le temps requis
 400
 selon le temps requis
 300
+300
 
 2
 
 154.21-A4A
 Points
 
-2.13
 2.14
 2.15
 2.16
@@ -6305,30 +6347,28 @@ Points
 2.21
 2.22
 
-Autorisation de commencer à construire de façon anticipée (art. 39, al. 3
-DPC 1)
 Prise de position ou décision sur la conformité à l'affectation de la zone
 agricole et octroi d'une dérogation au sens des articles 24 ss et 37a de la
-2
+1
 loi fédérale sur l'aménagement du territoire
 Rapports techniques et prises de position en matière de police des constructions dans les procédures d'octroi du permis de construire
 Octroi de dérogation à l'une ou l'autre des prescriptions au sens de l'article
-3
+2
 6, alinéa 3 LRLR
 Autorisation de construire sur la zone de protection des rives au sens de
 l'article 5, alinéa 3 LRLR et sur la bande de terrain interdite à la construction au sens de l'article 8, alinéa 2 LRLR
 Décisions au sens de l'article 31, alinéa 2 de l'ordonnance fédérale sur la
-4
+3
 protection contre le bruit
 Attribution de degrés de sensibilité dans des cas particuliers pour des
 installations fixes
 Décisions d'assainissement au sens de la loi fédérale sur la protection de
-5
-l'environnement
-Expertise d'affaires par la Commission cantonale de protection des sites et
-du paysage
+l'environnement4
+Traitement de demandes préalables ainsi que d’affaires par la Commission
+cantonale de protection des sites et du paysage
 Traitement des demandes de permis de construire (dans la procédure
-coordonnée selon l'art. 88, al. 6 LC 6)
+5
+coordonnée selon l'art. 88, al. 6 LC )
 – demandes de permis de construire ordinaires
 – demandes de permis de construire générales
 – demandes de permis de construire ordinaires (projet d'exécution), consécutives à l'octroi d'un permis général
@@ -6361,16 +6401,13 @@ Décisions en matière d'adoption
 3
 4
 5
-6
 
-RSB 725.1
 RS 700
 RSB 704.01
 RS 814.41
 RS 814.01
 RSB 721.0
 
-300
 50 à 1000
 selon le temps requis
 400
@@ -6380,12 +6417,20 @@ selon le temps requis
 selon le temps requis
 250 à 2500
 
-selon le temps requis, au moins 1000
-selon le temps requis, au moins 700
-selon le temps requis, au moins 500
+selon le temps
+requis, au moins
+1000
+selon le temps
+requis, au moins 700
+selon le temps
+requis, au moins 500
 
-selon le temps requis, 100 au minimum
-selon le temps requis, 100 au minimum
+selon le temps
+requis, 100 au
+minimum
+selon le temps
+requis, 100 au
+minimum
 400
 
 100 à 600
@@ -6397,8 +6442,8 @@ selon le temps requis, 100 au minimum
 Points
 
 Décisions dispensant du consentement d'un des parents naturels pour
-procéder à une adoption (dans la mesure où ces frais ne sont pas versés
 3.3
+procéder à une adoption (dans la mesure où ces frais ne sont pas versés
 au fond)
 3.4
 Décisions en matière de placement d'enfants en vue d'adoptions
@@ -8323,7 +8368,7 @@ selon le temps requis
 154.21-A7
 
 Annexe 7: Emoluments de la Direction de l'instruction publique
-(état au 01.01.2017)
+(état au 01.04.2017)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs
 est obtenu en multipliant le nombre de points par la valeur du point indiquée à
 l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
@@ -8386,7 +8431,7 @@ besoins des adultes
 Ecoles moyennes, réprimande écrite
 Ecoles de maturité professionnelle pour les professionnels qualifiés
 Inscription
-…
+Examen final
 Duplicata de diplômes et de certificats
 Ecoles professionnelles, réprimande écrite
 Procédure d'admission à l'École d'Arts Visuels Berne et Bienne
@@ -8412,6 +8457,7 @@ de 600 à 2400
 150
 50 à 100
 150
+250
 50 à 100
 50 à 100
 150
@@ -8542,8 +8588,18 @@ Cession de droits de reproduction à des fins non scientifiques, par photo
 Consultation du service de documentation à des fins non scientifiques (tarif
 5.2
 horaire)
+e
 5.3
-Sommations et rappels à partir de la 2e fois
+Sommations et rappels à partir de la 2 fois
+Traitement des demandes préalables, rapports techniques, rapports officiels,
+5.4
+autorisations dans les domaines de l’archéologie et de la conservation des
+monuments historiques
+Traitement des demandes préalables, rapports techniques, rapports officiels,
+autorisations dans les domaines de l’archéologie et de la conservation des
+5.5
+monuments historiques lorsqu’ils nécessitent un investissement important
+(plus d’une demi-journée de travail)
 
 154.21-A7
 Points
@@ -8551,6 +8607,9 @@ selon contrat de location
 150
 80
 40
+100 à 500
+
+500 à 2000
 
 1
 
@@ -9080,8 +9139,7 @@ Décisions concernant l'utilisation de voies d'eau publiques
 154.21-A9
 
 Annexe 9: Emoluments des préfectures
-(état au 01.04.2013)
-
+(état au 01.04.2017)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs
 est obtenu en multipliant le nombre de points par la valeur du point indiquée à
 l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
@@ -9095,9 +9153,10 @@ Acquisition d'immeubles par des personnes domiciliées à l'étran2.
 ger
 L'émolument dû pour des décisions (admission ou rejet) rendues en
 application de la loi du 25 septembre 1988 portant introduction de la loi
-fédérale du 16 décembre 1983 sur l'acquisition d'immeubles par des
 2.1
-personnes à l'étranger 1 est fonction de la valeur de l'objet figurant sur le
+fédérale du 16 décembre 1983 sur l'acquisition d'immeubles par des
+1
+personnes à l'étranger est fonction de la valeur de l'objet figurant sur le
 contrat conformément au barème suivant:
 jusqu'à CHF 50’000.de plus de CHF 50’000 à 250’000
 de plus de CHF 250’000 à 500’000
@@ -9113,7 +9172,7 @@ Décision constatant l'obligation de requérir une autorisation
 Successions
 Opérations ayant trait à la répudiation d'une succession (art. 570, 574,
 4.1
-575 et 588 CCS 2), par personne
+575 et 588 CCS2), par personne
 4.2
 Déclarations de répudiation faites par des personnes mineures
 4.3
@@ -9128,12 +9187,17 @@ héréditaire (art. 602, 3e al. CCS), par personne
 Concours de l'autorité au partage de la succession (art. 609 CCS)
 Autorisation d'un appel aux créanciers indépendamment de tout inven4.7
 taire officiel
+Décision ordonnant un inventaire fiscal (ordonnance du 18 octobre 2000
+4.8
+sur l'établissement d'inventaires3) pour une fortune brute
 
 1
 2
+3
 
 RSB 215.126.1
 RS 210
+RSB 214.431.1
 
 50 à 100
 
@@ -9150,18 +9214,24 @@ gratuit
 50
 100 à 1000
 70
-100 à 1000
+400 à 2000
 50
 
 2
 
-154.21-A9
+4.9
 
+4.10
+
+4.11
+
+5.
+5.1
+
+5.2
 5.3
 
-Décision ordonnant un inventaire fiscal (ordonnance du 18 octobre 2000
-1
-sur l'établissement d'inventaires ) pour une fortune brute
+154.21-A9
 de plus de CHF 25’000 à 200’000
 de plus de CHF 200’000 à 500’000
 de plus de CHF 500’000 à 1’000’000
@@ -9193,10 +9263,13 @@ Constructions
 construction
 – Demande de permis de construire générale: 0,7 pour mille des frais
 de construction
-– Demande de permis de construire ordinaire (projet d'exécution), consécutive à l'octroi d'un permis général: 0,5 pour mille des frais de construction
+– Demande de permis de construire ordinaire (projet d'exécution),
+consécutive à l'octroi d'un permis général: 0,5 pour mille des frais de
+construction
 En présence d'oppositions non vidées, il convient de facturer un émolument calculé en fonction du temps employé, en plus de l'émolument dû
 en vertu du chiffre 5.1.
-Emolument perçu pour statuer sur les demandes de dérogation
+Emolument perçu pour statuer sur les demandes de dérogation, par
+demande
 
 5.4
 
@@ -9209,23 +9282,6 @@ Autorisation de commencer à construire de façon anticipée
 6.
 
 Hôtellerie et restauration
-
-4.8
-
-4.9
-
-4.10
-
-4.11
-
-5.
-5.1
-
-5.2
-
-1
-
-RSB 214.431.1
 
 100
 150
@@ -9253,7 +9309,8 @@ gratuit
 700 à 14’000
 500 à 10’000
 
-50 par demande
+selon le temps requis,
+100 au minimum
 selon le temps requis,
 300 au minimum
 selon le temps requis,
@@ -9380,8 +9437,7 @@ sociétés d'assurance
 
 Annexe 10: Emoluments des autorités de protection de l'enfant et de
 l'adulte
-(état au 01.01.2013)
-
+(état au 01.04.2017)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs
 est obtenu en multipliant le nombre de points par la valeur du point indiquée à
 l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
@@ -9392,27 +9448,25 @@ Points
 1.1.1
 1.1.2
 1.1.3
-1.1.4
 1.2
 1.2.1
 1.2.2
 1.2.3
 1.2.4
+1.2.5
+1.2.6
 2.
 2.1
 2.2
 2.3
-2.3.1
+2.4
+2.4.1
 
 Protection de l'enfant
 Interventions dans le cadre de procédures de protection de l'union conjugale et de procédures de divorce
 Rapports concernant l'attribution des enfants
 Réglementation des relations personnelles
 Modification de jugements relevant du droit du mariage (art. 134 CCS)
-bis
-Représentation en justice de l'enfant au sens des articles 314a CCS et 299 du code de
-1
-procédure civile du 19 décembre 2008 (CPC)
 Droit de l'adoption et de la filiation
 Mesures prises et ordonnances rendues en droit de l'adoption et de la filiation (art. 264 à
 327 CCS), pour autant qu'elles ne soient pas exemptes d'émolument (art. 63, al. 3, lit. d
@@ -9421,19 +9475,20 @@ Attribution de l'autorité parentale conjointe (art. 298a CCS), élaboration et 
 la convention incluses
 Etablissement de la paternité et détermination des contributions d'entretien
 Inventaire des biens de l'enfant et autorisation de prélèvements sur les biens de l'enfant
+Réception des déclarations concernant l’autorité parentale
+Réception des déclarations concernant l’autorité parentale accompagnées d’une convention d’entretien
 Protection de l'adulte
 Décisions en relation avec des mesures personnelles anticipées (mandat pour cause
 d'inaptitude, directives anticipées du patient)
 Mesures appliquées de plein droit aux personnes incapables de discernement
+Décisions au sens de l'article 392 CCS
 Curatelle
 Décisions en relation avec l'institution, la modification ou la levée d'une curatelle, pour
 autant qu'elles ne soient pas exemptes d'émolument (art. 63, al. 3, lit. c LPEA) ou réglées
 par l'un des points ci-après
 
-2.3.2 Prise d'inventaire au sens de l'article 405, alinéa 2 CCS
-2.3.3
-
-1
+2.4.2 Prise d'inventaire au sens de l'article 405, alinéa 2 CCS
+2.4.3
 
 Examen et approbation des comptes au sens de l'article 415, alinéa 1 CCS lorsque les
 biens ont une valeur
@@ -9441,20 +9496,20 @@ de CHF 15’000 au plus
 située entre CHF 15’000 et 50’000
 de plus de CHF 50’000 à 100’000
 de plus de CHF 100’000 à 250’000
-
-RS 272
+de plus de CHF 250’000 à 500’000
 
 250 à 1000
 100 à 1500
 50 à 750
-75 à 150 par
-heure
 
-50 à 500
+50 à 1500
 50 à 750
 50 à 750
 50 à 500
+100
+200
 
+50 à 1000
 50 à 1000
 50 à 1000
 
@@ -9466,21 +9521,23 @@ demi-journée
 100
 200
 300
+500
 
 2
 
-2.3.4
-2.3.5
+2.4.4
+2.4.5
 
-2.3.6
-2.3.7
+2.4.6
+2.4.7
+2.4.8
+2.5
 3.
 3.1
 
 3.2
 
 154.21-A10
-de plus de CHF 250’000 à 500’000
 de plus de CHF 500’000 à 750’000
 de plus de CHF 750’000 à 1'000’000
 Le nombre de points progresse de 300 par million de francs supplémentaire jusqu'à
@@ -9497,6 +9554,9 @@ Saisine de l'autorité de protection de l'enfant et de l'adulte dans les cas pr�
 Dispense de l'obligation de remettre un inventaire, d'établir des rapports et des comptes
 périodiques, et de requérir le consentement de l'autorité de protection de l'enfant et de
 l'adulte pour certains actes (art. 420 CCS)
+Blocage du registre foncier au sens de l’article 395, alinéa 4 CCS ou de l’article 962a,
+chiffre 1 CCS
+Etablissement d’attestations de capacité civile
 Exonération et réduction des émoluments
 Les émoluments figurant dans la présente annexe sont équitablement réduits lorsque les
 opérations sont de la compétence du président ou de la présidente ou du membre instructeur (art. 55 à 57 et 59 LPEA).
@@ -9504,7 +9564,6 @@ Une exonération totale ou partielle est possible en présence de circonstances 
 de proportionnalité.
 
 Points
-500
 750
 1000
 
@@ -9513,3 +9572,5 @@ Points
 
 50 à 500
 50 à 500
+50 à 500
+20 à 30
