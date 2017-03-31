@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "586"
 title: "Verordnung zum Archivgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/52219/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/184753/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9838"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ Nr. 586
 Verordnung
 zum Archivgesetz
 (Archivverordnung)
-vom 9. Dezember 2003 (Stand 1. Januar 2014)
+vom 9. Dezember 2003 (Stand 1. April 2017)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 20 Absätze 1 und 2 des Archivgesetzes vom 16. Juni 2003 1,
+gestützt auf § 20 Absätze 1 und 2 des Archivgesetzes vom 16. Juni 20031,
 auf Antrag des Justiz- und Sicherheitsdepartementes,
 beschliesst:
 
@@ -57,8 +57,7 @@ Nr. 586
 Zuständigkeiten
 
 Das Staatsarchiv nimmt die ihm durch das Archivgesetz vom 16. Juni 2003 3 und durch
-die vorliegende Archivverordnung übertragenen Aufgaben als Abteilung der Dienststelle
-Gemeinden, Handelsregister und Staatsarchiv wahr.
+die vorliegende Archivverordnung übertragenen Aufgaben als Abteilung der Dienststelle Handelsregister und Staatsarchiv wahr. *
 1
 
 2
@@ -266,30 +265,35 @@ Erlass
 Titel 1
 §1
 § 1a
+§ 1a Abs. 1
 
 Beschlussdatum
 09.12.2003
 25.06.2013
 25.06.2013
 25.06.2013
+14.03.2017
 
 Inkrafttreten
 01.01.2004
 01.01.2014
 01.01.2014
 01.01.2014
+01.04.2017
 
 Änderung
 Erstfassung
 geändert
 Titel geändert
 eingefügt
+geändert
 
 Fundstelle G
 G 2003 393
 G 2013 286
 G 2013 286
 G 2013 286
+G 2017-049
 
 6
 
@@ -301,27 +305,32 @@ Beschlussdatum
 25.06.2013
 25.06.2013
 25.06.2013
+14.03.2017
 
 Inkrafttreten
 01.01.2004
 01.01.2014
 01.01.2014
 01.01.2014
+01.04.2017
 
 Element
 Erlass
 Titel 1
 §1
 § 1a
+§ 1a Abs. 1
 
 Änderung
 Erstfassung
 geändert
 Titel geändert
 eingefügt
+geändert
 
 Fundstelle G
 G 2003 393
 G 2013 286
 G 2013 286
 G 2013 286
+G 2017-049
