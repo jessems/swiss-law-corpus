@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "725.1"
 title: "Dekret über das Baubewilligungsverfahren"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/107747/fr"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/107756/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20365"
 format: "pdf"
 ---
@@ -15,12 +15,11 @@ format: "pdf"
 
 Décret
 concernant la procédure d'octroi du permis de construire (DPC)
-du 22.03.1994 (état au 01.01.2012)
+du 22.03.1994 (état au 01.04.2017)
 
 Le Grand Conseil du canton de Berne,
 vu l’article 143, alinéa 1, lettre b de la loi du 9 juin 1985 sur les constructions
-(LC)1) et l’article 99 de l’ordonnance fédérale du 5 septembre 1979 sur la
-signalisation routière (OSR)2),
+(LC)1) et l’article 99 de l’ordonnance fédérale du 5 septembre 1979 sur la signalisation routière (OSR)2),
 sur proposition du Conseil-exécutif, *
 décrète:
 
@@ -28,25 +27,21 @@ décrète:
 Art. 1
 Champ d'application
 1
-Le présent décret règle la procédure d'octroi du permis de construire
-applicable aux constructions, installations et mesures projetées sur la surface
-du sol, au-dessous de celle-ci ou dans les eaux (appelées ci-après projets).
+Le présent décret règle la procédure d'octroi du permis de construire applicable aux constructions, installations et mesures projetées sur la surface du
+sol, au-dessous de celle-ci ou dans les eaux (appelées ci-après projets).
 2
 
-Sauf disposition contraire du présent décret, la loi sur la procédure et la
-juridiction administratives est applicable.
+Sauf disposition contraire du présent décret, la loi sur la procédure et la juridiction administratives est applicable.
 3
 
 Lorsqu'en plus du permis de construire, un projet requiert d'autres décisions
 rendues par des autorités, la loi de coordination est également applicable, à
-moins qu'une petite commune (art. 33, 2 e al. LC3)) ne dirige la procédure
-d'octroi du permis de construire.
+moins qu'une petite commune (art. 33, 2e al. LC3)) ne dirige la procédure d'octroi du permis de construire.
 Art. 2
 Début des travaux
 1
 Les projets exigeant un permis de construire ne peuvent être exécutés qu'une
-fois qu'ils ont été autorisés par décision entrée en force ou que le début
-anticipé des travaux a été autorisé.
+fois qu'ils ont été autorisés par décision entrée en force ou que le début antici pé des travaux a été autorisé.
 2
 
 a
@@ -84,8 +79,7 @@ Art. 4 *
 Projets exigeant un permis
 1
 Un permis de construire est nécessaire pour les constructions, installations et
-aménagements au sens de l’article 1a LC sous réserve des dispositions
-suivantes. *
+aménagements au sens de l’article 1a LC sous réserve des dispositions suivantes. *
 Art. 5 *
 
 Projets de construction non soumis à l’octroi d’un permis de
@@ -96,8 +90,7 @@ Ne sont pas soumis à l’octroi d’un permis de construire
 a
 b
 
-les projets de construction qui, en vertu de la législation fédérale, ne
-relèvent pas de la souveraineté du canton en matière de constructions;
+les projets de construction qui, en vertu de la législation fédérale, ne relèvent pas de la souveraineté du canton en matière de constructions;
 les projets de construction qui sont réglés de manière exhaustive par
 d’autres dispositions légales et font l’objet d’une procédure d’autorisation
 prévoyant le droit d’opposition conformément à la législation sur les
@@ -106,14 +99,13 @@ constructions.
 Art. 6 *
 2. Projets de construction spécifiques
 1
-Ne sont pas soumis à l’octroi d’un permis de construire, sous réserve de
-l’article 7,
-a
+Ne sont pas soumis à l’octroi d’un permis de construire, sous réserve de l’article 7,
+a*
 
-les petites constructions non chauffées qui ne sont ni habitables ni
-utilisées à des fins artisanales ou commerciales, qui présentent un lien
-fonctionnel avec une construction principale et dont la superficie n’excède
-pas dix mètres carrés et la hauteur 2,50 mètres;
+les constructions non chauffées qui ne sont ni habitables ni utilisées à des
+fins artisanales ou commerciales, qui présentent un lien fonctionnel avec
+une construction principale et dont la superficie n’excède pas dix mètres
+carrés et la hauteur 2,50 mètres;
 
 3
 
@@ -122,43 +114,34 @@ pas dix mètres carrés et la hauteur 2,50 mètres;
 b
 
 les petites installations annexes telles que clôtures mobiles, parois parevue d’une hauteur de deux mètres au plus, abribus des transports publics,
-foyers, terrasses de jardin non couvertes et ouvertes sur deux côtés;
-piscines non chauffées d’une surface de 15 mètres carrés au plus,
-piscines chauffées d’une contenance de huit mètres cubes au plus,
-pergolas, cheminées de jardin, fontaines, pièces d’eau, sculptures, bacs à
-sable pour enfants, enclos ou clapiers pour petits animaux;
+foyers, terrasses de jardin non couvertes et ouvertes sur deux côtés; piscines non chauffées d’une surface de 15 mètres carrés au plus, piscines
+chauffées d’une contenance de huit mètres cubes au plus, pergolas, cheminées de jardin, fontaines, pièces d’eau, sculptures, bacs à sable pour
+enfants, enclos ou clapiers pour petits animaux;
 l’entretien et la modification (y compris le changement d’affectation) de
 constructions et d’installations, lorsque ces mesures ne touchent à aucun
 élément déterminant du point de vue du droit des constructions ou de la
 protection de l’environnement;
 les modifications apportées à l’intérieur d’un bâtiment qui ne sont pas
 liées à un changement d’affectation soumis à l’octroi d’un permis de
-construire et qui n’ont pas d’incidence sur la sécurité en matière
-d’incendies;
+construire et qui n’ont pas d’incidence sur la sécurité en matière d’incendies;
 les antennes paraboliques d’une surface de 0,8 mètre carré au plus et de
 même couleur que la façade où elles sont installées;
-les installations destinées à capter des énergies renouvelables,
-lorsqu’elles sont aménagées sur des bâtiments ou qu’elles constituent de
-petites installations annexes à des constructions, et qu’elles respectent
-les directives cantonales;
+les installations destinées à capter des énergies renouvelables, lorsqu’elles sont aménagées sur des bâtiments ou qu’elles constituent de petites installations annexes à des constructions, et qu’elles respectent les
+directives cantonales;
 les fenêtres en pente d’une surface de 0,8 mètre carré au maximum, à
 raison de deux au plus par pan principal du toit;
 la démolition de constructions et d’installations non soumises à l’octroi
 d’un permis de construire;
-les clôtures, les murs de soutènement, les rampes obliques et les
-modifications de terrain à titre d’aménagement des abords d’un volume de
-100 mètres cubes au plus, à condition que ces installations ne dépassent
-pas une hauteur de 1,20 mètre;
-l’installation d’équipements mobiles destinés à la production agricole
-tributaire du sol (tunnels de plastique non chauffés, bâches de protection
-et autres installations similaires), pour une durée de neuf mois au plus par
+les clôtures, les murs de soutènement, les rampes obliques et les modifications de terrain à titre d’aménagement des abords d’un volume de 100
+mètres cubes au plus, à condition que ces installations ne dépassent pas
+une hauteur de 1,20 mètre;
+l’installation d’équipements mobiles destinés à la production agricole tributaire du sol (tunnels de plastique non chauffés, bâches de protection et
+autres installations similaires), pour une durée de neuf mois au plus par
 année civile;
 les distributeurs automatiques ainsi que les récipients tels que «robidogs
-», composteurs, armoires de distribution d’électricité, etc., d’une
-contenance de deux mètres cubes au plus;
-l’installation de constructions mobilières telles que halles de fêtes,
-chapiteaux de cirque ou tribunes, ainsi que l’entreposage de matériel pour
-une durée de trois mois au plus par année civile;
+», composteurs, armoires de distribution d’électricité, etc., d’une contenance de deux mètres cubes au plus;
+l’installation de constructions mobilières telles que halles de fêtes, chapiteaux de cirque ou tribunes, ainsi que l’entreposage de matériel pour une
+durée de trois mois au plus par année civile;
 
 c
 
@@ -185,97 +168,103 @@ n
 le dépôt, sur des lieux de stationnement, de mobile homes, de caravanes
 ou de bateaux isolés, pendant la morte-saison;
 o
-l’installation de petites constructions mobilières telles que points de
-ravitaillement et de vente, postes d’entretien du matériel de sport et de
-loisirs ou petits téléskis pour une durée de six mois au plus par année
-civile;
+l’installation de petites constructions mobilières telles que points de ravitaillement et de vente, postes d’entretien du matériel de sport et de loisirs
+ou petits téléskis pour une durée de six mois au plus par année civile;
 p
 le stationnement de véhicules de gens du voyage pour une durée de six
-mois au plus par année civile, aux endroits autorisés par l’autorité
-communale avec l’assentiment des propriétaires fonciers;
+mois au plus par année civile, aux endroits autorisés par l’autorité communale avec l’assentiment des propriétaires fonciers;
 q
 les conduites souterraines servant au raccordement des maisons;
 r
 les plantations;
-s * les installations mobiles de ventilation, de refroidissement et de
-climatisation;
+s * les installations mobiles de ventilation, de refroidissement et de climatisation;
 t * les chauffages mobiles à l’extérieur pour les terrasses, les rampes, les
 coins-jardins et autres choses semblables.
 2
 Ne sont pas non plus soumis à l’octroi d’un permis de construire les projets
-dont le degré d’importance est équivalent ou inférieur à celui des projets
-énumérés à l’alinéa 1.
+dont le degré d’importance est équivalent ou inférieur à celui des projets énumérés à l’alinéa 1.
 Art. 6a *
 3. Réclames routières
 1
-Ne sont pas soumis à l’octroi d’un permis de construire, sous réserve de
-l’article 7,
+Ne sont pas soumis à l’octroi d’un permis de construire, sous réserve de l’article 7,
 a
 b
 c
 d
 e
 f
+g
 
-les enseignes ou les emblèmes d’entreprises d’une surface totale ne
-dépassant pas 1,2 mètre carré par façade, s’ils sont fixés à plat sur la
-façade ou placés juste devant et parallèlement à cette dernière;
-dans les localités, un drapeau par exploitation portant l’enseigne ou
-l’emblème de l’entreprise;
-les drapeaux et les fanions, dans la mesure où il s’agit de signes de
-souveraineté;
-les réclames placées dans les vitrines des locaux commerciaux et les
-vitrines publicitaires;
+les enseignes ou les emblèmes d’entreprises d’une surface totale ne dépassant pas 1,2 mètre carré par façade, s’ils sont fixés à plat sur la façade ou placés juste devant et parallèlement à cette dernière;
+dans les localités, un drapeau par exploitation portant l’enseigne ou l’emblème de l’entreprise;
+les drapeaux et les fanions, dans la mesure où il s’agit de signes de souveraineté;
+les réclames placées dans les vitrines des locaux commerciaux et les vitrines publicitaires;
 les réclames pour compte propre d’une surface totale ne dépassant pas
-1,2 mètre carré par façade, si elles sont fixées à plat sur la façade ou
-placées juste devant et parallèlement à cette dernière;
+1,2 mètre carré par façade, si elles sont fixées à plat sur la façade ou placées juste devant et parallèlement à cette dernière;
 les panneaux indiquant les marchandises et prestations offertes placés à
-l’entrée des entreprises, dans la mesure où ils ne sont placés là que
-durant les heures d’ouverture;
+l’entrée des entreprises, dans la mesure où ils ne sont placés là que durant les heures d’ouverture;
+les installations publicitaires d’une surface ne dépassant pas 1,2 mètre
+carré au total par exploitation agricole et informant de la vente ou des
+prestations de service de cette exploitation;
 
 5
 
 725.1
 
-g
-
-les installations publicitaires d’une surface ne dépassant pas 1,2 mètre
-carré au total par exploitation agricole et informant de la vente ou des
-prestations de service de cette exploitation;
 h
+
 sur les terrains à bâtir dans les localités, les réclames d’entreprises et les
-réclames concernant la location ou la vente d’immeubles si elles ne
-dépassent pas douze mètres carrés, pour une période allant du début des
+réclames concernant la location ou la vente d’immeubles si elles ne dépassent pas douze mètres carrés, pour une période allant du début des
 travaux jusqu’à six mois au plus après la réception de l’ouvrage;
 i
-dans les localités, les réclames informant sur des manifestations, des
-votations ou des élections pendant au maximum six semaines avant et
-cinq jours après la manifestation.
+dans les localités, les réclames informant sur des manifestations, des votations ou des élections pendant au maximum six semaines avant et cinq
+jours après la manifestation.
 2
 Ne sont pas non plus soumis à l’octroi d’un permis de construire les projets
-dont le degré d’importance est équivalent ou inférieur à celui des projets
-énumérés à l’alinéa 1.
+dont le degré d’importance est équivalent ou inférieur à celui des projets énumérés à l’alinéa 1.
 Art. 7 *
 Restrictions posées à l’exemption du permis de construire
 1
 Si un projet de construction au sens des articles 6 ou 6a est sis hors de la
 zone à bâtir et qu’il est susceptible d’avoir une incidence sur l’affectation du sol,
-telle qu’une modification sensible de l’espace extérieur, une sollicitation
-importante des équipements techniques ou une atteinte à l’environnement, il
-est soumis à l’octroi d’un permis de construire.
+telle qu’une modification sensible de l’espace extérieur, une sollicitation importante des équipements techniques ou une atteinte à l’environnement, il est soumis à l’octroi d’un permis de construire.
 2
 
-Si un projet de construction au sens des articles 6 et 6a concerne une zone
-riveraine protégée, la forêt, une réserve naturelle, une zone de protection des
+Si un projet de construction au sens des articles 6 et 6a concerne l’espace réservé aux eaux, la forêt, une réserve naturelle, une zone de protection des
 sites, un objet naturel protégé, un monument historique ou l’environnement de
 ce dernier, et qu’il touche l’intérêt correspondant, il est soumis à l’octroi d’un
-permis de construire.
+permis de construire. *
 3
 
 Les installations destinées à capter des énergies renouvelables au sens de
 l’article 6, alinéa 1, lettre f et placées sur des monuments historiques dignes de
-protection ou dignes de conservation au sens de l’article 10c, alinéa 1 LC, sont
-soumises à l’octroi d’un permis de construire.
+protection ou dignes de conservation au sens de l’article 10c, première phrase
+LC, sont soumises à l’octroi d’un permis de construire. *
+Art. 7a *
+Obligation d’annoncer les installations solaires
+1
+Les maîtres d’ouvrage annoncent la construction d’installations solaires non
+soumises au régime du permis de construire à l’autorité de police des constructions au plus tard sept jours ouvrés avant le début des travaux.
+2
+
+Ils communiquent les informations suivantes:
+
+a
+b
+c
+
+l’emplacement de l’installation,
+le type de l’installation,
+la taille de l’installation.
+3
+Un plan indiquant l’échelle et la direction du nord doit être joint.
+4
+
+L’annonce est effectuée au moyen du formulaire officiel.
+
+725.1
+
+6
 
 3 Compétence
 Art. 8
@@ -284,21 +273,20 @@ Principe
 Sont compétents pour l'octroi du permis de construire le préfet ou la préfète
 de l’arrondissement administratif dans lequel est prévue la réalisation du projet,
 ou les communes selon l'article 33 de la loi sur les constructions 1). *
-
-1)
-
-RSB 721.0
-
-725.1
-
-6
-
 2
 
-Les projets portant sur l'hôtellerie et la restauration ou propres à la commune
-sont toujours du ressort du préfet ou de la préfète. *
-3
+Sont toujours du ressort du préfet ou de la préfète *
 
+a*
+b*
+c*
+
+les projets relatifs à l’hôtellerie et à la restauration,
+les projets relatifs à l’exercice de la prostitution,
+les projets prévoyant la réalisation de constructions sur les eaux qui ne
+sont soumises à la souveraineté d’aucune commune,
+d * les projets propres à la commune.
+3
 Le préfet ou la préfète est en outre compétent(e) lorsque sont réunies les
 conditions mentionnées à l'article 9, 2e alinéa.
 Art. 9
@@ -308,52 +296,58 @@ La compétence des petites communes au sens de l’article 33, alinéa 2 LC
 d’octroyer le permis de construire se limite aux projets qui, outre ce permis, ne
 nécessitent pas plus que *
 a
-
-le raccordement à la route, aux réseaux de distribution d'énergie et d'eau
-ainsi qu'aux canalisations,
-b * le raccordement aux installations de télécommunication, antennes
-collectives, etc.,
+b*
 c
-l'autorisation en matière de protection des eaux,
-d * la concession de prélèvement de chaleur dans des eaux publiques,
-e * les installations techniques intérieures,
-f * le certificat de conformité aux normes énergétiques,
-g * l'examen des questions techniques relatives à la police du feu et à la
-protection civile,
-h * la dérogation au sens des articles 24 à 24d de la loi fédérale sur
-l'aménagement du territoire1),
-i * la décision sur la conformité à l'affectation de la zone de constructions
-hors de la zone à bâtir,
-k * la dérogation au sens des articles 26 ou 28 de la loi sur les constructions
-ou de l’article 81 de la loi du 4 juin 2008 sur les routes (LR) 2).
-2
-La compétence d'octroyer le permis de construire passe de la petite
-commune au préfet ou à la préfète lorsqu'un projet requiert une étude d'impact
-sur l'environnement ou que sa réalisation revient à plus d'un million de francs.
-La Direction de la justice, des affaires communales et des affaires
-ecclésiastiques peut adapter ce montant à l'indice des coûts de la construction.
-3
+d*
+e*
+f*
+g*
+h*
+i*
 
-Si elle n'est pas manifestement compétente, la petite commune remet au
-préfet ou à la préfète une copie de la demande de permis de construire et du
-plan de situation dans les sept jours ouvrables qui suivent la réception de ces
-documents. Si l'affaire n'est pas du ressort de la commune, le préfet ou la
-préfète se déclare compétent dans un délai de sept jours ouvrables.
 1)
 2)
 
+le raccordement à la route, aux réseaux de distribution d'énergie et d'eau
+ainsi qu'aux canalisations,
+le raccordement aux installations de télécommunication, antennes collectives, etc.,
+l'autorisation en matière de protection des eaux,
+la concession de prélèvement de chaleur dans des eaux publiques,
+les installations techniques intérieures,
+le certificat de conformité aux normes énergétiques,
+l'examen des questions techniques relatives à la police du feu et à la protection civile,
+la dérogation pour la construction hors de la zone à bâtir au sens de la loi
+fédérale du 22 juin 1979 sur l’aménagement du territoire (loi sur l’aménagement du territoire, LAT)2),
+la décision sur la conformité à l'affectation de la zone de constructions
+hors de la zone à bâtir,
+
+RSB 721.0
 RS 700
-RSB 732.11
 
 7
 
 725.1
 
+k*
+
+la dérogation au sens des articles 26 ou 28 LC, de l’article 81 de la loi du
+4 juin 2008 sur les routes (LR)1) ou de l’article 62, alinéa 3 de la loi cantonale du 15 mai 2011 sur l’énergie (LCEn)2),
+l * l’approbation de l’Office fédéral des routes (OFROU) concernant les réclames situées sur le domaine des routes nationales au sens de l’article
+99, alinéa 1 OSR.
+2
+La compétence d'octroyer le permis de construire passe de la petite commune au préfet ou à la préfète lorsqu'un projet requiert une étude d'impact sur
+l'environnement ou que sa réalisation revient à plus d'un million de francs. La
+Direction de la justice, des affaires communales et des affaires ecclésiastiques
+peut adapter ce montant à l'indice des coûts de la construction.
+3
+
+Si elle n'est pas manifestement compétente, la petite commune remet au préfet ou à la préfète une copie de la demande de permis de construire et du plan
+de situation dans les sept jours ouvrables qui suivent la réception de ces docu ments. Si l'affaire n'est pas du ressort de la commune, le préfet ou la préfète se
+déclare compétent dans un délai de sept jours ouvrables.
 4
 
 Lorsqu'une petite commune est autorité d'octroi du permis de construire, elle
-sollicite le rapport officiel du préfet ou de la préfète en cas de demande de
-dérogation aux prescriptions cantonales.
+sollicite le rapport officiel du préfet ou de la préfète en cas de demande de dé rogation aux prescriptions cantonales.
 
 4 Présentation de la demande de permis de construire
 Art. 10
@@ -361,20 +355,31 @@ Art. 10
 Demande
 1. Forme
 1
-La demande de permis de construire est adressée à l'administration
-communale.
+La demande de permis de construire est adressée à l'administration communale.
 2
 
-Le requérant ou la requérante utilisera la formule officielle, qui portera la
-signature du maître de l'ouvrage, de l'auteur du projet et, en outre, du
-propriétaire foncier ou de la propriétaire foncière pour les constructions à
-établir sur sol d'autrui.
+Le requérant ou la requérante utilisera la formule officielle, qui portera la signature du maître de l'ouvrage, de l'auteur du projet et, en outre, du propriétaire foncier ou de la propriétaire foncière pour les constructions à établir sur
+sol d'autrui.
 3
 
 Le plan de situation (art. 12 et 13), les plans du projet (art. 14) et d'éventuels
 autres documents nécessaires (art. 15) seront joints à la demande. Tous les
 plans seront datés; ils porteront la signature du requérant ou de la requérante
 et de l'auteur du projet.
+
+1)
+2)
+
+RSB 732.11
+RSB 741.1
+
+725.1
+
+8
+
+3a
+
+Le formulaire relatif aux mesures parasismiques ainsi que les documents devant y être joints doivent être déposés pour tous les projets de construction. *
 4
 
 Si le projet nécessite l'octroi d'une dérogation, une requête correspondante
@@ -396,51 +401,44 @@ a*
 
 b
 c
+d
+e
+
+f
+g
+h
+i
 
 les noms et adresses du propriétaire foncier ou de la propriétaire foncière,
-du maître de l’ouvrage (le cas échéant de son représentant ou de sa
-représentante), de l’auteur du projet ainsi que de la personne responsable
+du maître de l’ouvrage (le cas échéant de son représentant ou de sa représentante), de l’auteur du projet ainsi que de la personne responsable
 de la déclaration spontanée en matière de police des constructions;
-la parcelle à bâtir et l'indication de son emplacement exact ou de ses
-coordonnées ainsi que la zone d'affectation;
+la parcelle à bâtir et l'indication de son emplacement exact ou de ses coordonnées ainsi que la zone d'affectation;
 le but du projet;
-
-725.1
-
-8
-
-d
-
 les dimensions principales des constructions et installations, le type de
 construction, l'indication des matériaux les plus importants, le genre et la
 couleur des façades et de la toiture;
-e
-les coûts de construction, y compris pour les travaux exécutés à titre
-personnel, mais sans les frais d'élaboration du projet, d'acquisition du
-terrain, d'équipement et les intérêts du crédit de construction (l'autorité
-peut demander la production des devis en cas de doute);
-f
+les coûts de construction, y compris pour les travaux exécutés à titre personnel, mais sans les frais d'élaboration du projet, d'acquisition du terrain,
+d'équipement et les intérêts du crédit de construction (l'autorité peut demander la production des devis en cas de doute);
 pour les terrains de camping, les lieux d'extraction de matériaux et lieux
-de dépôt, leur surface, la hauteur des remblais, la profondeur du
-creusage, le genre de matériaux à en tirer ou à y déposer;
-g
+de dépôt, leur surface, la hauteur des remblais, la profondeur du creusage, le genre de matériaux à en tirer ou à y déposer;
 pour les constructions artisanales et industrielles, le nombre probable des
 personnes qui y seront occupées;
-h
-pour les entreprises d'engraissement et d'élevage, le genre et
-l'importance de la détention d'animaux;
-i
+pour les entreprises d'engraissement et d'élevage, le genre et l'importance de la détention d'animaux;
 l'accès de la plus proche route publique à l'immeuble en question et la
 manière dont il est garanti juridiquement en cas de mise à contribution du
 terrain d'autrui;
+
+9
+
+725.1
+
 k
+
 la situation, l'aménagement des places de stationnement pour véhicules,
 et la manière dont ces places sont garanties juridiquement, les places de
 jeu et les aires de loisirs;
-l
-l'indice d'utilisation et le pourcentage de surface bâtie, si ces éléments
-sont limités par les prescriptions en matière de construction; le calcul sera
-présenté de manière à pouvoir être vérifié.
+l * le degré de l’affectation, si celui-ci est limité par les prescriptions en matière de construction; le calcul sera présenté de manière à pouvoir être
+vérifié.
 2
 La demande indiquera en outre si le projet concerne un monument historique,
 un objet archéologique ou un autre objet relevant de la protection particulière
@@ -451,28 +449,13 @@ Art. 12
 Plan de situation
 1. Forme
 1
-Le plan de situation sera, sur le territoire cantonal ayant fait l’objet de
-mensurations officielles, établi sur une copie du plan du registre foncier signée
-par le géomètre conservateur ou la géomètre conservatrice. Là où la
-mensuration officielle fait encore défaut, l’auteur du projet dessinera le plan de
-situation en y portant les éléments correspondant à ceux d’un plan du registre
-foncier. *
-
-1)
-
-RSB 721.0
-
-9
-
-725.1
-
+Le plan de situation sera, sur le territoire cantonal ayant fait l’objet de mensurations officielles, établi sur une copie du plan du registre foncier signée par le
+géomètre conservateur ou la géomètre conservatrice. Là où la mensuration officielle fait encore défaut, l’auteur du projet dessinera le plan de situation en y
+portant les éléments correspondant à ceux d’un plan du registre foncier. *
 2
 
 L’auteur du projet fera figurer dans le plan de situation les indications relatives
-à la police des constructions exigées à l’article 13; ces indications se
-distingueront nettement, par l’utilisation d’une couleur spéciale, des inscriptions
-certifiées conformes par le géomètre conservateur ou la géomètre
-conservatrice. *
+à la police des constructions exigées à l’article 13; ces indications se distingueront nettement, par l’utilisation d’une couleur spéciale, des inscriptions certifiées conformes par le géomètre conservateur ou la géomètre conservatrice. *
 3
 
 L'organe communal compétent atteste sur le plan l'exactitude et l'exhaustivité
@@ -486,13 +469,6 @@ Le plan de situation indiquera notamment
 a
 b*
 
-c
-d
-e*
-f
-g
-h
-
 1)
 2)
 
@@ -500,34 +476,38 @@ les limites et les numéros de la parcelle à bâtir et des parcelles voisines,
 les noms de leurs propriétaires, ainsi que les constructions et installations
 existantes ou déjà autorisées sur ces parcelles;
 la zone d’affectation dans laquelle se trouve le terrain concerné, les zones
-de danger, les zones à protéger, les zones riveraines protégées, les
+de danger, les zones à protéger, les espaces réservés aux eaux, les
 zones de nuisances ou les espaces de transition (art. 6, 86, 87 LC et art.
-4a LAE)1);
-l'échelle et l'indication du nord ainsi que les noms des routes et des lieuxdits;
-l'alignement de la forêt; à défaut, le tracé effectif des lisières de celle-ci,
-pour autant qu'elles soient éloignées de moins de 30 m des constructions
-et installations projetées;
-les monuments historiques, objets archéologiques ou autres objets
-relevant de la protection particulière du paysage qui se trouvent sur la
-parcelle à bâtir et sur les parcelles voisines;
-la situation et la superficie du projet, ses distances en chiffres par rapport
-aux routes et aux limites d'immeubles et de bâtiments voisins, ainsi que
-les mesures extérieures du bâtiment;
-l'accès, les places de stationnement pour véhicules et, où elle est
-prescrite (art. 22, 2e al., et 23 LC2)), la possibilité d'un accès en fauteuil
-roulant;
-les alignements des constructions et des routes, les cotes de niveau et les
-conduites publiques inscrites dans les plans de quartier ou dans les plans
-de route existants ou déposés publiquement;
+4a LAE)2);
 
-RSB 751.11
 RSB 721.0
+RSB 751.11
 
 725.1
+c
+d
+e*
+f*
+
+g
+h*
+
 i*
 
 10
 
+l'échelle et l'indication du nord ainsi que les noms des routes et des lieuxdits;
+l'alignement de la forêt; à défaut, le tracé effectif des lisières de celle-ci,
+pour autant qu'elles soient éloignées de moins de 30 m des constructions
+et installations projetées;
+les monuments historiques, objets archéologiques ou autres objets relevant de la protection particulière du paysage qui se trouvent sur la parcelle à bâtir et sur les parcelles voisines;
+la situation et la superficie du projet, ses distances en chiffres par rapport
+aux routes et aux limites d'immeubles et de bâtiments voisins, ainsi que
+les limites extérieures du bâtiment, la position du point fixe ainsi que celle
+du point de mesure si la hauteur totale est indiquée;
+l'accès, les places de stationnement pour véhicules et, où elle est prescrite (art. 22, 2e al., et 23 LC1)), la possibilité d'un accès en fauteuil roulant;
+les alignements des constructions et des routes, les périmètres d’évolution, les cotes de niveau et les conduites publiques inscrites dans les
+plans de quartier ou dans les plans de route existants ou déposés publiquement;
 les eaux, les alignements par rapport aux eaux et les zones inondables
 (art. 7, 2e al. LAE).
 
@@ -537,45 +517,20 @@ Plans
 A la demande seront joints les plans suivants, à l'échelle 1:100 ou 1:50:
 a
 
+b*
+
+1)
+
 les plans de tous les niveaux. Seront mentionnés l'affectation des locaux
 avec l'indication en chiffres de leur largeur et longueur, l'épaisseur des
 murs extérieurs et de leur isolation, ainsi que l'épaisseur approximative
 des autres murs, les foyers et canaux d'évacuation de la fumée ainsi que
 la surface des sols et celle des parties vitrées en mètres carrés;
-b
-les coupes nécessaires à la compréhension du projet, avec indication des
-dimensions principales, du vide d'étage, de l'épaisseur approximative des
-planchers, de la distance entre l'entrait et le dessus du chevron mesurée
-en nu de la façade. Seront en outre indiquées la cote du sol fini des rezde-chaussée au-dessus d'un point fixe porté sur le plan de situation et
-l'épaisseur de l'isolation du toit. La position des coupes sera indiquée sur
-le plan de situation ou sur le plan du rez-de-chaussée;
-c
-les plans de toutes les façades avec indication de la cote du sol fini au
-rez-de-chaussée, et de la hauteur de construction selon le mode de
-mesure prévu par le règlement de construction communal. En cas de
-construction en ordre contigu, les façades des bâtiments contigus seront
-esquissées si nécessaire;
-d * un plan d'aménagement des abords lorsqu'il existe des prescriptions
-particulières sur l'aménagement des abords (art. 14 LC 1)), lorsque le
-projet implique la création de places de jeux pour enfants, de grandes
-surfaces de jeux ou d'aires de loisirs (art. 15 LC) ou lorsqu'il concerne un
-monument historique, un objet archéologique ou un autre objet relevant
-de la protection particulière du paysage (art. 10 à 10b LC).
-2
-Sur les plans des coupes et des façades, on indiquera en pointillé le terrain
-existant et par une ligne continue le terrain définitivement aménagé. Des
-indications seront inscrites le long de ces lignes.
-3
-
-Les plans doivent en outre permettre de constater la structure prévue du
-terrain (raccordement des bâtiments, talus, murs de soutènement), ainsi que
-les clôtures fixes.
-4
-
-En cas de modification telle que transformation, construction d'annexes ou
-agrandissement, les plans feront ressortir quelles parties du bâtiment
-subsistent, lesquelles seront démolies et lesquelles seront reconstruites.
-1)
+les coupes nécessaires à la compréhension du projet, avec l’indication
+des dimensions principales, de la hauteur d’étage, de l’épaisseur approximative des planchers, de la hauteur du mur de combles. Seront en outre
+indiquées la cote du sol fini des rez-de-chaussée au-dessus d’un point
+fixe porté sur le plan de situation et l’épaisseur de l’isolation du toit. La position des coupes sera indiquée sur le plan de situation ou sur le plan du
+rez-de-chaussée;
 
 RSB 721.0
 
@@ -583,87 +538,102 @@ RSB 721.0
 
 725.1
 
+c*
+
+les plans de toutes les façades avec indication de la cote du sol fini au
+rez-de-chaussée, et de la hauteur de la façade ou de la hauteur totale. En
+cas de construction en ordre contigu, les façades des bâtiments contigus
+seront esquissées si nécessaire;
+d * un plan d'aménagement des abords lorsqu'il existe des prescriptions particulières sur l'aménagement des abords (art. 14 LC1)), lorsque le projet implique la création de places de jeux pour enfants, de grandes surfaces de
+jeux ou d'aires de loisirs (art. 15 LC) ou lorsqu'il concerne un monument
+historique, un objet archéologique ou un autre objet relevant de la protection particulière du paysage (art. 9a à 10b LC).
+2
+Sur les plans des coupes et des façades, on indiquera en pointillé le terrain
+de référence et par une ligne continue le terrain tel qu’il se présente après
+l’achèvement des travaux. Des indications seront inscrites le long de ces
+lignes. *
+3
+
+Les plans doivent en outre permettre de constater la structure prévue du ter rain (raccordement des bâtiments, talus, murs de soutènement), ainsi que les
+clôtures fixes.
+4
+
+En cas de modification telle que transformation, construction d'annexes ou
+agrandissement, les plans feront ressortir quelles parties du bâtiment subsistent, lesquelles seront démolies et lesquelles seront reconstruites.
 Art. 15
 Exigences particulières; facilités
 1
 L'autorité peut exiger d'autres pièces telles qu'indications sur la construction,
-le déroulement des travaux et les mesures de sécurité, montages
-photographiques, maquettes, indications détaillées concernant l'indice
-d'utilisation ou le pourcentage de surface bâtie, les calculs et les diagrammes
-d'ombre.
+le déroulement des travaux et les mesures de sécurité, montages photographiques, maquettes, indications détaillées concernant le degré d’affectation, les
+calculs et les diagrammes d'ombre. *
 2
+
+a
+b
+c
+
+1)
 
 L'autorité peut
-
-a
-
-admettre des plans à l'échelle 1:200 pour des projets de très grande
-envergure;
-b
+admettre des plans à l'échelle 1:200 pour des projets de très grande envergure;
 renoncer à exiger la production de plans ou d'autres pièces s'il s'agit de
 projets de peu d'importance;
-c
-prescrire le dépôt d'un plan d'aménagement des abords lorsque les
-prescriptions du règlement communal des constructions le prévoient de
-manière générale ou pour certains périmètres.
-3
-Dans des cas particuliers, notamment s’il s’agit de constructions et
-d’installations de durée limitée, une présentation du projet différente de celle
-qui est décrite aux articles 10 à 14 peut être autorisée, à condition qu’elle
-permette de juger si le projet est conforme aux prescriptions à examiner dans
-le cadre de la procédure d’octroi du permis de construire. Est compétente en la
-matière *
-a
-b
+prescrire le dépôt d'un plan d'aménagement des abords lorsque les prescriptions du règlement communal des constructions le prévoient de manière générale ou pour certains périmètres.
 
-l'autorité qui approuve un plan de quartier ayant valeur de permis de
-construire (art. 88, al. 6 LC), ou
-l'autorité d'octroi du permis de construire, avec le consentement de
-l'Office des affaires communales et de l'organisation du territoire.
-
-Art. 16
-Gabarit
-1
-Parallèlement au dépôt de la demande de permis, le requérant ou la
-requérante doit piqueter et marquer par un gabarit dans le terrain les limites
-extérieures des constructions et installations projetées. Le gabarit indiquera,
-notamment dans les angles des bâtiments, la hauteur des façades (jusqu'à
-l'arête supérieure du chevron) et l'inclinaison des lignes du toit; pour les toits
-plats, il indiquera la hauteur du garde-corps. La cote du sol fini des rez-dechaussée sera marquée au moyen d'une latte transversale.
-2
-3
-
-Le gabarit sera maintenu jusqu'à l'entrée en force de la décision sur le projet.
-
-L'autorité compétente pour l'octroi du permis de construire peut, pour de
-justes motifs, prévoir des mesures spéciales ou accorder des facilités quant au
-gabarit. Il convient d'assurer une information suffisante des voisins et du public.
+RSB 721.0
 
 725.1
 
 12
 
+3
+
+Dans des cas particuliers, notamment s’il s’agit de constructions et d’installations de durée limitée, une présentation du projet différente de celle qui est décrite aux articles 10 à 14 peut être autorisée, à condition qu’elle permette de juger si le projet est conforme aux prescriptions à examiner dans le cadre de la
+procédure d’octroi du permis de construire. Est compétente en la matière *
+a
+b
+
+l'autorité qui approuve un plan de quartier ayant valeur de permis de
+construire (art. 88, al. 6 LC), ou
+l'autorité d'octroi du permis de construire, avec le consentement de l'Office des affaires communales et de l'organisation du territoire.
+
+Art. 16
+Gabarit
+1
+Parallèlement au dépôt de la demande de permis, le requérant ou la requérante doit piqueter et marquer par un gabarit dans le terrain les limites extérieures des constructions et installations projetées. Le gabarit indiquera, notamment dans les angles des bâtiments, la hauteur des façades et l’inclinaison
+des lignes du toit; pour les toits plats, il indiquera la hauteur du garde-corps ou
+du bord du toit ainsi que, éventuellement, la hauteur totale au point de référence. La cote du sol fini des rez-de-chaussée sera marquée au moyen d’une
+latte transversale. *
+2
+
+Le gabarit sera maintenu jusqu'à l'entrée en force de la décision sur le projet.
+
+3
+
+L'autorité compétente pour l'octroi du permis de construire peut, pour de
+justes motifs, prévoir des mesures spéciales ou accorder des facilités quant au
+gabarit. Il convient d'assurer une information suffisante des voisins et du public.
 4
 
-Si une construction projetée n'est pas piquetée conformément aux
-prescriptions au moment de la publication, ou si le gabarit diffère
-considérablement des plans, la publication sera répétée une fois le vice
-corrigé, et le délai d'opposition prolongé d'autant.
+Si une construction projetée n'est pas piquetée conformément aux prescriptions au moment de la publication, ou si le gabarit diffère considérablement des
+plans, la publication sera répétée une fois le vice corrigé, et le délai d'opposition prolongé d'autant.
 
 5 Examen provisoire
 Art. 17
 Examen formel effectué par l'administration communale
 1
-Dans les sept jours ouvrables qui suivent la réception de la demande de
-permis de construire et dès l'établissement du gabarit, l'administration
-communale procède à l'examen formel provisoire des demandes de permis de
-construire et de dérogation et les transmet à l'autorité d'octroi du permis de
-construire en indiquant les vices non éliminés. Elle peut les faire supprimer
-préalablement s'ils sont peu importants.
+Dans les sept jours ouvrables qui suivent la réception de la demande de permis de construire et dès l'établissement du gabarit, l'administration communale
+procède à l'examen formel provisoire des demandes de permis de construire et
+de dérogation et les transmet à l'autorité d'octroi du permis de construire en in diquant les vices non éliminés. Elle peut les faire supprimer préalablement s'ils
+sont peu importants.
+
+13
+
+725.1
+
 2
 
-Si l'examen provisoire révèle que la décision est du ressort de la petite
-commune, il convient de procéder conformément à l'article 9, 3e et 4e alinéas.
+Si l'examen provisoire révèle que la décision est du ressort de la petite commune, il convient de procéder conformément à l'article 9, 3e et 4e alinéas.
 3
 
 Dans tous les cas, l'administration communale fait immédiatement rectifier
@@ -672,35 +642,22 @@ Art. 18
 Examen effectué par l'autorité d'octroi du permis de construire
 1
 Si, lors de l'examen provisoire, l'autorité d'octroi du permis de construire
-constate des vices formels, elle retourne la demande au requérant ou à la
-requérante pour correction. Elle précise que cette même demande sera
-considérée comme ayant été retirée si elle n'est pas renvoyée dans le délai
-imparti.
+constate des vices formels, elle retourne la demande au requérant ou à la requérante pour correction. Elle précise que cette même demande sera considérée comme ayant été retirée si elle n'est pas renvoyée dans le délai imparti.
 2
 
 S'il est visible d'emblée que, d'après les prescriptions de droit public, le projet
 ne peut être accepté ou ne peut l'être que par le biais de dérogations qui n'ont
-pas été demandées, l'autorité d'octroi du permis de construire informe le
-requérant ou la requérante des vices constatés et lui impartit un délai de trois
-mois pour les corriger. Elle lui indique que si la demande n'est pas soumise à
-nouveau avant l'expiration du délai, elle sera considérée comme ayant été
-retirée.
+pas été demandées, l'autorité d'octroi du permis de construire informe le requérant ou la requérante des vices constatés et lui impartit un délai de trois mois
+pour les corriger. Elle lui indique que si la demande n'est pas soumise à nou veau avant l'expiration du délai, elle sera considérée comme ayant été retirée.
 3
 
 Le renvoi de la demande pour correction conformément aux 1 er et 2e alinéas
-se fait dans un délai de dix jours ouvrables à compter de la réception par
-l'autorité d'octroi du permis de construire.
-
-13
-
-725.1
-
+se fait dans un délai de dix jours ouvrables à compter de la réception par l'autorité d'octroi du permis de construire.
 4
 
 L'autorité d'octroi du permis de construire n'entre pas en matière lorsqu'une
 demande présentée pour la seconde fois est entachée de vices formels. En
-cas de vices matériels manifestes qui sont de son ressort, elle rejette la
-demande dans un délai de 30 jours.
+cas de vices matériels manifestes qui sont de son ressort, elle rejette la demande dans un délai de 30 jours.
 
 6 Examen matériel
 Art. 19 *
@@ -718,12 +675,15 @@ Préparation de la décision
 En sa qualité d'autorité d'octroi du permis de construire, le préfet ou la préfète
 invite l'autorité communale à se prononcer. Celle-ci soumet une proposition en
 relevant notamment les faits qui s'opposent à l'octroi du permis de construire.
+
+725.1
+
+14
+
 Art. 21
 2. Consultation d'autres autorités
 1
-L'autorité d'octroi du permis de construire demande les rapports officiels
-accompagnés des propositions, les décisions ou les prises de position des
-autorités fédérales et cantonales compétentes.
+L'autorité d'octroi du permis de construire demande les rapports officiels accompagnés des propositions, les décisions ou les prises de position des autorités fédérales et cantonales compétentes.
 Art. 22
 3. Réserves ou objections de nature particulière
 1
@@ -736,47 +696,59 @@ a
 b
 c
 d
-e
 
 atteinte au site ou au paysage,
 mise en danger de la sécurité ou de la santé publique,
 aspects de la police du feu,
 inobservation des prescriptions relatives aux mesures à prendre en faveur
 des handicapés,
+e
 infraction aux prescriptions relatives à l'environnement,
-
-725.1
-
-14
-
-f*
-
-exposition à des dangers naturels pouvant se produire dans des zones de
+f * exposition à des dangers naturels pouvant se produire dans des zones de
 danger rouges ou bleues, dans des zones présentant un danger de degré
-encore indéterminé ou, s’agissant de constructions particulièrement
-sensibles, dans des zones de danger jaunes.
+encore indéterminé ou, s’agissant de constructions particulièrement sensibles, dans des zones de danger jaunes.
 2
 Les organes spécialisés locaux peuvent être consultés s'ils sont efficaces.
 3
 
-Si un projet concerne un objet ou les abords d'un objet figurant dans un
-inventaire ou une liste du canton ou de la Confédération, l'autorité d'octroi du
-permis de construire associe dans tous les cas les services spécialisés
-cantonaux concernés à la procédure. Les projets portant sur des monuments
-historiques dignes de conservation au sens de l'article 10c, 2 e alinéa LC1) sont
-réservés. *
-Art. 23
-4. Examens supplémentaires
+Si un projet concerne un objet ou les abords d'un objet figurant dans un inventaire ou une liste du canton ou de la Confédération, l'autorité d'octroi du
+permis de construire associe dans tous les cas les services spécialisés cantonaux concernés à la procédure. Les projets portant sur des monuments historiques dignes de conservation au sens de l'article 10c, deuxième phrase LC1)
+sont réservés. *
+
+1)
+
+RSB 721.0
+
+15
+
+725.1
+
+Art. 22a * 4. Commission de protection des sites et du paysage
 1
-L'autorité d'octroi du permis de construire peut faire appel au service
-d'experts et ordonner des études pédologiques, des essais de matériaux et de
+L’autorité d’octroi du permis de construire consulte la Commission de protection des sites et du paysage (CPS) lorsqu’un projet dont la réalisation est susceptible d’avoir un impact considérable sur le site ou le paysage suscite des réserves ou des objections de nature esthétique n’apparaissant pas manifestement injustifiées ou pourrait porter atteinte au site ou au paysage, en particulier
+lorsqu’il est prévu dans
+a
+
+un périmètre compris dans l’inventaire fédéral des paysages, sites et monuments naturels d’importance nationale (IFP),
+b
+un périmètre compris dans l’inventaire fédéral des sites construits à protéger en Suisse (ISOS) ou
+c
+une zone de protection des sites ou du paysage au sens de l’article 86
+LC.
+2
+La CPS n’est pas consultée lorsque le projet de construction a déjà été examiné par la Commission fédérale pour la protection de la nature et du paysage,
+le Service cantonal des monuments historiques ou un service spécialisé local
+compétent ou quand il est issu d’un concours de projets organisé conformément à des règles de procédure reconnues.
+Art. 23
+5. Examens supplémentaires *
+1
+L'autorité d'octroi du permis de construire peut faire appel au service d'experts et ordonner des études pédologiques, des essais de matériaux et de
 charge, des calculs de statique ou d'autres mesures semblables.
 Art. 24
 Refus sans publication
 1
 Si l'autorité d'octroi du permis de construire conclut que le projet ne peut pas
-être autorisé, elle le communique au requérant ou à la requérante en lui
-impartissant un délai pour prendre position.
+être autorisé, elle le communique au requérant ou à la requérante en lui impartissant un délai pour prendre position.
 2
 
 Si le requérant ou la requérante maintient sa demande, l'autorité d'octroi du
@@ -787,23 +759,17 @@ son appréciation.
 Art. 25
 Moment de la publication
 1
-L'autorité d'octroi du permis de construire peut attendre la fin de l'examen
-matériel de la demande avant de publier cette dernière, à moins que le maître
-de l'ouvrage n'exige qu'il y soit procédé plus tôt.
-Art. 26
-Publication
-1
-L'autorité d'octroi du permis de construire procède à la publication de la
-demande. L'article 27 est réservé.
-
-1)
-
-RSB 721.0
-
-15
+L'autorité d'octroi du permis de construire peut attendre la fin de l'examen matériel de la demande avant de publier cette dernière, à moins que le maître de
+l'ouvrage n'exige qu'il y soit procédé plus tôt.
 
 725.1
 
+16
+
+Art. 26
+Publication
+1
+L'autorité d'octroi du permis de construire procède à la publication de la demande. L'article 27 est réservé.
 2
 
 La publication a lieu dans deux numéros consécutifs de la feuille officielle
@@ -832,48 +798,41 @@ les zones ou périmètres protégés et les objets protégés désignés dans le
 plan d'affectation, dans des inventaires ou dans des listes,
 l'indication des dérogations demandées en faveur du projet,
 l'indication du lieu et de la date du dépôt du dossier, de la possibilité de
-faire opposition et de l'autorité auprès de laquelle celle-ci doit être
-déposée, du délai d'opposition ainsi que
+faire opposition et de l'autorité auprès de laquelle celle-ci doit être déposée, du délai d'opposition ainsi que
 la communication du délai de péremption des prétentions à compensation
 des charges qui ne seraient pas annoncées à l'autorité communale dans
 le délai d'opposition (art. 31, 4e al., lit. a LC1)),
-la communication, en cas d’oppositions collectives et d’oppositions
-multicopiées ou en grande partie identiques, de l’obligation d’indiquer le
-nom de la personne autorisée à représenter valablement le groupe
-d’opposants,
+la communication, en cas d’oppositions collectives et d’oppositions multicopiées ou en grande partie identiques, de l’obligation d’indiquer le nom
+de la personne autorisée à représenter valablement le groupe d’opposants,
 la communication selon laquelle l’autorité peut publier les décisions et les
 décisions sur recours dans la feuille officielle d’avis ou la feuille officielle
-cantonale si la notification par la poste implique des frais excessifs en
-raison du nombre élevé d’oppositions.
+cantonale si la notification par la poste implique des frais excessifs en raison du nombre élevé d’oppositions.
 
 Art. 27 *
 Petit permis de construire non publié
 1
 Si un projet de construction soumis à l’octroi d’un permis de construire touche
-uniquement les voisins et les voisines, une communication à ces personnes
-suffit. Sous réserve de l’alinéa 5, sont notamment considérés comme tels les
-projets suivants:
-a
+uniquement les voisins, une communication à ces derniers suffit. Sous réserve
+de l’alinéa 5, sont notamment considérés comme tels les projets suivants: *
+a*
 b
 c
-d
-
 1)
 
-les petites constructions, les constructions et installations annexes,
+les petites constructions,
 les travaux d’entretien et les modifications,
-les clôtures, les murs de soutènement, les rampes obliques et les
-modifications de terrain,
-les constructions mobilières,
+les clôtures, les murs de soutènement, les rampes obliques et les modifications de terrain,
 
 RSB 721.0
 
+17
+
 725.1
 
-16
-
+d
 e
 
+les constructions mobilières,
 les installations aménagées à la surface du sol qui servent à l’équipement
 technique des terrains à bâtir,
 f
@@ -888,19 +847,14 @@ organisations privées au sens de l’article 38, alinéa 1, lettre b de la loi 
 septembre 1999 sur la protection du patrimoine (LPat)1).
 3
 
-La communication aux voisins et aux voisines ainsi qu’aux organisations
-privées est notifiée par lettre recommandée et contient les indications
-énumérées à l’article 26, alinéa 3. La communication au service cantonal
-spécialisé s’effectue par courrier ordinaire et contient une copie des documents
-de la demande.
+La communication aux voisins et aux voisines ainsi qu’aux organisations privées est notifiée par lettre recommandée et contient les indications énumérées
+à l’article 26, alinéa 3. La communication au service cantonal spécialisé s’effectue par courrier ordinaire et contient une copie des documents de la demande.
 4
 
-La communication n’est pas nécessaire si les voisins et les voisines
-concernés, les organisations privées et le service cantonal spécialisé ont
-donné leur accord écrit au projet. Dans ce cas, l’autorité d’octroi du permis de
-construire statue dans les 30 jours dès réception des pièces nécessaires et
-une fois en possession des autres décisions, rapports officiels et rapports
-techniques. L’article 2a, alinéa 2, lettre b LC est réservé.
+La communication n’est pas nécessaire si les voisins et les voisines concernés, les organisations privées et le service cantonal spécialisé ont donné leur
+accord écrit au projet. Dans ce cas, l’autorité d’octroi du permis de construire
+statue dans les 30 jours dès réception des pièces nécessaires et une fois en
+possession des autres décisions, rapports officiels et rapports techniques. L’article 2a, alinéa 2, lettre b LC est réservé.
 5
 
 a
@@ -908,28 +862,24 @@ b
 c
 
 L’octroi d’un petit permis de construire n’est pas possible lorsque
-le cercle des voisins et des voisines concernés ou les organisations
-privées ne peuvent être déterminés avec certitude;
+le cercle des voisins et des voisines concernés ou les organisations privées ne peuvent être déterminés avec certitude;
 lorsque la législation prévoit une publication;
 d’autres intérêts publics prépondérants que ceux énumérés à l’alinéa 2
-sont touchés, notamment des intérêts relevant de la protection de la
-nature, des sites ou du paysage, de la sécurité routière, de l’accessibilité
-ou de l’aménagement local.
+sont touchés, notamment des intérêts relevant de la protection de la nature, des sites ou du paysage, de la sécurité routière, de l’accessibilité ou
+de l’aménagement local.
 
 Art. 28
 Dépôt public
 1
-La demande, les plans et les autres pièces du dossier sont déposés
-publiquement auprès de l'administration communale jusqu'à l'expiration du
-délai d'opposition selon l'article 31.
+La demande, les plans et les autres pièces du dossier sont déposés publiquement auprès de l'administration communale jusqu'à l'expiration du délai d'opposition selon l'article 31.
 
 1)
 
 RSB 426.41
 
-17
-
 725.1
+
+18
 
 8 Opposition, réserves de droit
 Art. 29 *
@@ -947,8 +897,7 @@ Le délai d'opposition est de 30 jours à compter de la première publication ou
 de la date d'envoi de la communication écrite.
 2
 
-Les oppositions, dûment motivées, doivent être envoyées en double
-exemplaire à l'autorité d'octroi du permis de construire.
+Les oppositions, dûment motivées, doivent être envoyées en double exemplaire à l'autorité d'octroi du permis de construire.
 3
 
 …*
@@ -974,26 +923,23 @@ Instruction
 1
 Dans les sept jours ouvrables qui suivent l'expiration du délai d'opposition,
 l'autorité d'octroi du permis de construire envoie une copie des oppositions et
-des réserves de droit au requérant ou à la requérante et aux autorités
-concernées.
+des réserves de droit au requérant ou à la requérante et aux autorités concer nées.
 2
 
 Ceux-ci peuvent prendre position par écrit dans les dix jours ou au plus tard
-jusqu'aux pourparlers de conciliation dans le cas où ces derniers sont
-organisés.
+jusqu'aux pourparlers de conciliation dans le cas où ces derniers sont organisés.
 3
 
 En cas d'oppositions manifestement irrecevables ou non motivées, l'autorité
-d'octroi du permis de construire peut renoncer à demander des prises de
-position.
+d'octroi du permis de construire peut renoncer à demander des prises de position.
 
 1)
 
 RSB 721.0
 
-725.1
+19
 
-18
+725.1
 
 Art. 34
 2. Pourparlers de conciliation
@@ -1012,27 +958,21 @@ Art. 35
 Décision
 1. Conditions, charges, objet
 1
-Le permis de construire est octroyé lorsque le projet est conforme aux
-dispositions de la législation sur les constructions et sur l'aménagement du
-territoire ainsi qu'aux prescriptions d'autres lois à examiner dans le cadre de la
-procédure d'octroi du permis de construire, qu'il ne compromet pas l'ordre
-public et que rien ne s'y oppose au titre de l'aménagement du territoire au sens
-des articles 36 et 62 de la loi sur les constructions 1). Dans le cas contraire, la
-demande de permis est rejetée.
+Le permis de construire est octroyé lorsque le projet est conforme aux dispositions de la législation sur les constructions et sur l'aménagement du territoire
+ainsi qu'aux prescriptions d'autres lois à examiner dans le cadre de la procédure d'octroi du permis de construire, qu'il ne compromet pas l'ordre public et
+que rien ne s'y oppose au titre de l'aménagement du territoire au sens des articles 36 et 62 de la loi sur les constructions 1). Dans le cas contraire, la demande de permis est rejetée.
 2
 
 L’autorité d’octroi du permis de construire apprécie librement le résultat de
 l’administration des preuves. Elle peut s’écarter des rapports officiels et des
-rapports techniques des services spécialisés. Elle doit toutefois motiver ces
-divergences dans la décision. *
+rapports techniques des services spécialisés. Elle doit toutefois motiver ces divergences dans la décision. *
 3
 
 Le permis de construire peut être assorti de conditions et de charges. 2)
 
 4
 
-L'autorité d'octroi du permis de construire désigne les plans auxquels se
-réfère la décision.3)
+L'autorité d'octroi du permis de construire désigne les plans auxquels se réfère la décision.3)
 Art. 36
 2. Contenu
 1
@@ -1048,18 +988,17 @@ c
 3)
 
 Les considérants comprennent
-les motifs des conditions et charges dont le permis de construire est
-assorti,
+les motifs des conditions et charges dont le permis de construire est assorti,
 les motifs du rejet de la demande et
 la prise de position relative aux oppositions.
 RSB 721.0
 Anciens alinéas 2 et 3
 Anciens alinéas 2 et 3
 
-19
+725.1
 3
 
-725.1
+20
 
 Le dispositif comprend
 
@@ -1083,8 +1022,7 @@ L'indication des voies de recours comprend
 a
 b
 
-l'indication du délai et de la forme du recours ainsi que de l'autorité à
-laquelle il peut être adressé;
+l'indication du délai et de la forme du recours ainsi que de l'autorité à laquelle il peut être adressé;
 l'indication selon laquelle il ne pourra être fait usage du permis de
 construire qu'au moment où
 1. le délai de recours sera expiré sans avoir été utilisé,
@@ -1096,8 +1034,7 @@ Art. 37
 3. Notification
 1
 L'autorité d'octroi du permis de construire notifie sa décision au requérant ou
-à la requérante, aux opposants dont l'opposition n'a pas été vidée et à la
-commune.
+à la requérante, aux opposants dont l'opposition n'a pas été vidée et à la commune.
 2
 
 Elle la porte également à la connaissance des services spécialisés consultés
@@ -1120,15 +1057,14 @@ et les autres autorisations requises ne peuvent plus être contestés.
 
 RSB 721.0
 
-725.1
+21
 
-20
+725.1
 
 2
 
-Il est valable pour le requérant ou la requérante et le ou la propriétaire de
-l'immeuble; il ne l'est pour leurs ayants cause que s'il n'avait pas été accordé
-eu égard à des conditions particulières prouvées.
+Il est valable pour le requérant ou la requérante et le ou la propriétaire de l'im meuble; il ne l'est pour leurs ayants cause que s'il n'avait pas été accordé eu
+égard à des conditions particulières prouvées.
 Art. 39
 Début anticipé des travaux
 1
@@ -1141,19 +1077,14 @@ Si le projet doit être examiné par plusieurs autorités, celles-ci doivent tou
 autoriser le début anticipé des travaux.
 3
 
-Si le projet est fondé sur des prescriptions de construction non encore
-approuvées, le début anticipé des travaux n'est autorisé qu'avec l'accord du
-service compétent de la Direction de la justice, des affaires communales et des
-affaires ecclésiastiques . *
+Si le projet est fondé sur des prescriptions de construction non encore approuvées, le début anticipé des travaux n'est autorisé qu'avec l'accord du service compétent de la Direction de la justice, des affaires communales et des affaires ecclésiastiques . *
 4
 
 Les travaux d'excavation du terrain à bâtir, la pose de conduites et d'autres
-travaux de ce genre peuvent être autorisés par l'autorité communale dès
-réception de la demande de permis de construire, s'il n'y a pas risque de
-préjudice pour les eaux et si le requérant ou la requérante s'engage, pour le
-cas où le permis serait refusé, à rétablir l'état antérieur des lieux. L'autorisation
-peut être assortie de la condition que le requérant ou la requérante fournisse
-des sûretés convenables en vue de l'exécution de cette obligation.
+travaux de ce genre peuvent être autorisés par l'autorité communale dès réception de la demande de permis de construire, s'il n'y a pas risque de préjudice pour les eaux et si le requérant ou la requérante s'engage, pour le cas où
+le permis serait refusé, à rétablir l'état antérieur des lieux. L'autorisation peut
+être assortie de la condition que le requérant ou la requérante fournisse des
+sûretés convenables en vue de l'exécution de cette obligation.
 Art. 40
 1
 
@@ -1165,35 +1096,28 @@ Délai
 2
 
 Le délai de validité du permis de construire ne commence pas à courir ou est
-suspendu lorsque, pour des raisons juridiques, le permis ne peut pas être
-utilisé et que le maître de l’ouvrage entreprend les démarches qu’il peut être
-attendu de lui pour écarter ce qui empêche l’exécution. *
+suspendu lorsque, pour des raisons juridiques, le permis ne peut pas être utilisé et que le maître de l’ouvrage entreprend les démarches qu’il peut être attendu de lui pour écarter ce qui empêche l’exécution. *
 3
 
-Le délai court encore au moins un an après la suppression de
-l'empêchement.
+Le délai court encore au moins un an après la suppression de l'empêchement.
 Art. 41
 1
 …*
 
 2. Prolongation de la durée de validité
 
-21
-
 725.1
+
+22
 
 2
 
 La requête en prolongation d'un permis de construire est publiée si elle est
-susceptible de toucher des intérêts publics importants. S'il n'est procédé à
-aucune publication, la requête est communiquée par écrit aux voisins et aux
-anciens opposants concernés par la prolongation.
+susceptible de toucher des intérêts publics importants. S'il n'est procédé à aucune publication, la requête est communiquée par écrit aux voisins et aux anciens opposants concernés par la prolongation.
 3
 
-Les oppositions ne peuvent être formulées que contre la prolongation.
-L'autorité d'octroi du permis de construire les étudie avant de rendre sa
-décision sur la requête en prolongation. Il n'y a pas de pourparlers de
-conciliation.
+Les oppositions ne peuvent être formulées que contre la prolongation. L'autorité d'octroi du permis de construire les étudie avant de rendre sa décision sur
+la requête en prolongation. Il n'y a pas de pourparlers de conciliation.
 4
 
 La décision concernant la prolongation est susceptible de recours au même
@@ -1212,21 +1136,17 @@ c
 d
 e
 
-La demande peut notamment avoir pour objet l'affectation prévue,
-l'équipement du terrain à bâtir, la situation et la forme extérieure de la
-construction, son intégration dans les environs immédiats ainsi que des
-éléments analogues.
+La demande peut notamment avoir pour objet l'affectation prévue, l'équipement du terrain à bâtir, la situation et la forme extérieure de la construction, son intégration dans les environs immédiats ainsi que des éléments
+analogues.
 Le permis de construire général n'est valable que pour les éléments du
-projet désignés expressément, dans la demande, comme objet de la
-procédure d'octroi.
+projet désignés expressément, dans la demande, comme objet de la procédure d'octroi.
 Le plan de situation et les plans requis dressés à l'échelle 1:100 ou 1:200
 seront joints à la demande.
 Le délai de remise de la demande d'exécution n'est pas suspendu par le
 fait d'empêchements de droit privé.
 Le projet d'exécution ne sera publié que s'il touche des intérêts publics
 dans une plus large mesure que la demande de permis général. S'il ne
-fait pas l'objet d'une publication, sa mise en dépôt public est
-communiquée par écrit aux personnes concernées.
+fait pas l'objet d'une publication, sa mise en dépôt public est communiquée par écrit aux personnes concernées.
 
 Art. 43
 Modification du projet pendant la procédure et durant l'exécution
@@ -1238,41 +1158,31 @@ dernier reste le même dans ses éléments fondamentaux.
 
 RSB 721.0
 
-725.1
+23
 
-22
+725.1
 
 2
 
-L'autorité d'octroi du permis de construire peut, après avoir entendu les
-participants et les tiers touchés par la modification d'un projet, poursuivre la
-procédure sans nouvelle publication ou autoriser ladite modification sans
-nouvelle procédure de demande de permis, pour autant que des intérêts
-publics ou des intérêts prépondérants des voisins n'en soient pas touchés.
+L'autorité d'octroi du permis de construire peut, après avoir entendu les participants et les tiers touchés par la modification d'un projet, poursuivre la procédure sans nouvelle publication ou autoriser ladite modification sans nouvelle
+procédure de demande de permis, pour autant que des intérêts publics ou des
+intérêts prépondérants des voisins n'en soient pas touchés.
 3
 
 Si le projet est modifié durant la procédure de recours, il convient d'entendre
-la commune, la partie opposée et les tiers touchés par la modification.
-L'autorité de recours peut renvoyer l'affaire à l'instance inférieure pour qu'elle
-en continue le traitement.
+la commune, la partie opposée et les tiers touchés par la modification. L'autori té de recours peut renvoyer l'affaire à l'instance inférieure pour qu'elle en continue le traitement.
 4
 
-Toute modification est exclue en cours de procédure de recours devant le
-Tribunal administratif. La compétence de ce dernier de renvoyer l'affaire à
-l'instance inférieure pour examen d'une modification de projet ou de liquider la
-procédure de recours par transaction est réservée.
+Toute modification est exclue en cours de procédure de recours devant le Tribunal administratif. La compétence de ce dernier de renvoyer l'affaire à l'instance inférieure pour examen d'une modification de projet ou de liquider la procédure de recours par transaction est réservée.
 5
 
 Si le projet est modifié pendant les travaux de réalisation, la compétence est
 déterminée en fonction de cette seule modification. Il convient d'appliquer le
-droit en vigueur au moment où la demande de modification du projet a été
-présentée.
+droit en vigueur au moment où la demande de modification du projet a été présentée.
 Art. 44
 Demande de dérogation a posteriori
 1
-Les demandes de dérogation déposées a posteriori dans le cadre d'une
-procédure ordinaire d'octroi du permis de construire font l'objet d'une
-publication. *
+Les demandes de dérogation déposées a posteriori dans le cadre d'une procédure ordinaire d'octroi du permis de construire font l'objet d'une publication. *
 2
 
 Si la demande de dérogation n'est présentée qu'au cours de la procédure de
@@ -1281,9 +1191,8 @@ recours, il est statué à son sujet dans la décision sur recours.
 
 En procédure de recours devant le Tribunal administratif, il n'est pas entré en
 matière sur les demandes de dérogation déposées a posteriori. La compétence
-du Tribunal administratif de renvoyer l'affaire à l'instance inférieure pour
-appréciation de la demande de dérogation ou de liquider la procédure de
-recours par transaction est réservée.
+du Tribunal administratif de renvoyer l'affaire à l'instance inférieure pour appréciation de la demande de dérogation ou de liquider la procédure de recours par
+transaction est réservée.
 Art. 45
 
 Plan de quartier
@@ -1297,9 +1206,9 @@ pour lesquels il tient lieu de permis général ou de permis ordinaire.
 La décision d'approbation désigne les objets pour lesquels le plan de quartier
 a valeur de permis de construire général ou de permis de construire ordinaire.
 
-23
-
 725.1
+
+24
 
 3
 
@@ -1314,8 +1223,7 @@ général ou ordinaire selon la décision d'approbation.
 
 Toutefois, si le maître de l'ouvrage n'a pas fait usage de son droit dans les
 cinq ans qui suivent l'entrée en vigueur du plan de quartier, il fait part, par écrit,
-à la commune de son intention de présenter une demande d'exécution du
-permis de construire ou d'entreprendre les travaux.
+à la commune de son intention de présenter une demande d'exécution du permis de construire ou d'entreprendre les travaux.
 3
 
 Si la commune ne crée pas de zone réservée dans un délai de trois mois, le
@@ -1326,14 +1234,12 @@ une demande d'exécution du permis de construire ou entreprendre les travaux.
 Art. 47 *
 Obligations de l'autorité communale de police des constructions
 1
-L’autorité communale de police des constructions veille à ce que les
-prescriptions légales ainsi que les dispositions, charges et conditions du permis
-de construire soient observées lors de l’exécution du projet.
+L’autorité communale de police des constructions veille à ce que les prescriptions légales ainsi que les dispositions, charges et conditions du permis de
+construire soient observées lors de l’exécution du projet.
 2
 
-Elle contrôle l’exécution du projet de construction en se basant sur la
-déclaration spontanée en matière de police des constructions établie par la
-personne responsable.
+Elle contrôle l’exécution du projet de construction en se basant sur la déclaration spontanée en matière de police des constructions établie par la personne
+responsable.
 3
 
 Elle peut s’adjoindre les services cantonaux spécialisés si leurs compétences
@@ -1351,16 +1257,15 @@ le raccordement des conduites d’eaux usées au réseau public,
 les installations d’infiltration.
 5
 Si elle n’a pas octroyé elle-même le permis de construire, elle remet un
-double du procès-verbal de réception des contrôles à l’autorité d’octroi du
-permis de construire.
+double du procès-verbal de réception des contrôles à l’autorité d’octroi du permis de construire.
 
 1)
 
 RSB 721.0
 
-725.1
+25
 
-24
+725.1
 
 6
 
@@ -1377,34 +1282,30 @@ ou contraires de toute autre façon à la réglementation (art. 45, 2 e al. lit.
 47 LC)3).4)
 8
 
-Elle communique le début des travaux, par acte judiciaire ou lettre
-recommandée, aux personnes qui ont annoncé une demande en
-compensation des charges (art. 31, 2e al. LC)5).6)
+Elle communique le début des travaux, par acte judiciaire ou lettre recommandée, aux personnes qui ont annoncé une demande en compensation des
+charges (art. 31, 2e al. LC)5).6)
 Art. 47a * Déclaration spontanée en matière de police des constructions
 1
 Avant le commencement des travaux et après leur achèvement, la personne
-responsable de la déclaration spontanée fournit à l’autorité communale de
-police des constructions des explications concernant le respect des
-dispositions, conditions et charges du permis de construire. Elle utilise à cet
-effet les formules officielles.
+responsable de la déclaration spontanée fournit à l’autorité communale de police des constructions des explications concernant le respect des dispositions,
+conditions et charges du permis de construire. Elle utilise à cet effet les formules officielles.
 2
 
 Elle informe l’autorité communale de police des constructions lorsque les
-contrôles obligatoires peuvent être effectués et elle veille à ce que
-l’avancement des travaux n’empêche ni n’entrave le bon déroulement de ces
-contrôles.
+contrôles obligatoires peuvent être effectués et elle veille à ce que l’avancement des travaux n’empêche ni n’entrave le bon déroulement de ces contrôles.
 3
 
 Elle est tenue d’avertir l’autorité communale de police des constructions dès
-qu’apparaissent, pendant les travaux, des modifications s’écartant des
-dispositions, conditions et charges du permis de construire et qui sont
-soumises à l’octroi d’un permis de construire.
+qu’apparaissent, pendant les travaux, des modifications s’écartant des dispositions, conditions et charges du permis de construire et qui sont soumises à
+l’octroi d’un permis de construire.
 4
 
-L’autorité communale de police des constructions peut en tout temps
-contrôler les chantiers ou, au besoin, les bâtiments et installations existants,
-ainsi qu’exiger les informations et documents nécessaires.
+L’autorité communale de police des constructions peut en tout temps contrôler les chantiers ou, au besoin, les bâtiments et installations existants, ainsi
+qu’exiger les informations et documents nécessaires.
+5
 
+La déclaration spontanée en matière de police des constructions ne mentionne pas les contrôles incombant au préfet ou à la préfète et aux services
+cantonaux spécialisés. Ces contrôles sont réservés.
 1)
 2)
 3)
@@ -1419,23 +1320,16 @@ Anciens alinéas 2 à 4
 RSB 721.0
 Anciens alinéas 2 à 4
 
-25
-
 725.1
 
-5
+26
 
-La déclaration spontanée en matière de police des constructions ne
-mentionne pas les contrôles incombant au préfet ou à la préfète et aux
-services cantonaux spécialisés. Ces contrôles sont réservés.
 Art. 48
 Compétences préfectorales *
 1
 Le préfet ou la préfète exerce la surveillance de la police communale des
 constructions et impartit des délais appropriés aux autorités communales de la
-police des constructions et aux autorités d'octroi du permis de construire
-lorsqu'elles tardent à remplir leurs obligations légales. Il ou elle ordonne, au
-besoin, les mesures nécessaires.
+police des constructions et aux autorités d'octroi du permis de construire lorsqu'elles tardent à remplir leurs obligations légales. Il ou elle ordonne, au besoin, les mesures nécessaires.
 2
 
 Le préfet ou la préfète a en particulier les attributions suivantes:
@@ -1457,9 +1351,7 @@ des affaires ecclésiastiques conseille les autorités des communes ainsi que le
 préfets et les préfètes dans les affaires relevant de l'octroi du permis de
 construire. Il prend notamment position sur les questions relatives au régime
 du permis de construire et au régime de la dérogation, à la procédure d'octroi
-du permis de construire, aux prescriptions en matière de police des
-constructions et au calcul de l'indice d'utilisation et du pourcentage de surface
-bâtie.
+du permis de construire, aux prescriptions en matière de police des constructions et au calcul des mesures d’utilisation du sol. *
 Art. 50
 Infractions
 1
@@ -1469,14 +1361,6 @@ peines prévues à l'article 50 de la loi sur les constructions 1) (amende de 40
 francs au plus; dans les cas graves, de 100'000 francs au plus; dans les cas de
 peu de gravité, amende de 1000 francs au plus). *
 
-1)
-
-RSB 721.0
-
-725.1
-
-26
-
 13 Frais
 Art. 51
 Principe
@@ -1485,13 +1369,22 @@ Les frais de procédure (frais officiels) se composent des émoluments et des
 dépenses que la commune peut facturer pour son activité en procédure d'octroi
 du permis de construire et pour les opérations qu'elle accomplit en matière de
 police des constructions.
+
+1)
+
+RSB 721.0
+
+27
+
+725.1
+
 2
 
 Les dépenses comprennent les indemnités de déplacement, les indemnités
 des témoins, les frais d'examens techniques, les honoraires d'experts, les
 taxes postales, téléphoniques et télégraphiques, les frais d'annonce, mais non
 pas les coûts résultant des actions entreprises selon l'article 33a, 2 e alinéa de
-la loi sur les constructions1).
+la loi sur les constructions2).
 3
 
 La commune édicte un tarif des émoluments.
@@ -1501,14 +1394,12 @@ Art. 52
 Frais à assumer dans le cadre de la procédure d'octroi du permis
 de construire
 1
-Le requérant ou la requérante supporte les frais officiels de la procédure
-d'octroi du permis de construire. Il n'est pas alloué de dépens.
+Le requérant ou la requérante supporte les frais officiels de la procédure d'octroi du permis de construire. Il n'est pas alloué de dépens.
 2
 
-Le montant des frais de la procédure tient équitablement compte de
-l'importance du projet; pour les petits projets ou si des frais d'expertise
-relativement élevés ont été engagés notamment, il est possible de renoncer à
-répercuter la totalité des frais sur le requérant ou la requérante.
+Le montant des frais de la procédure tient équitablement compte de l'importance du projet; pour les petits projets ou si des frais d'expertise relativement
+élevés ont été engagés notamment, il est possible de renoncer à répercuter la
+totalité des frais sur le requérant ou la requérante.
 3
 
 Les frais officiels occasionnés par une opposition manifestement injustifiée
@@ -1520,17 +1411,7 @@ L'autorité d'octroi du permis de construire peut exiger du requérant ou de la
 requérante qu'il ou elle fasse une avance de frais convenable.
 2
 
-Si le requérant ou la requérante ne verse pas l'avance de frais requise, la
-procédure est, après une suspension de trois mois, rayée du rôle comme étant
-devenue sans objet.
-
-1)
-
-RSB 721.0
-
-27
-
-725.1
+Si le requérant ou la requérante ne verse pas l'avance de frais requise, la procédure est, après une suspension de trois mois, rayée du rôle comme étant devenue sans objet.
 
 14 Dispositions d'exécution et disposition transitoire
 Art. 54
@@ -1542,9 +1423,16 @@ constructions et la compensation des charges.
 Art. 55
 Procédures pendantes
 1
-Les procédures d'octroi du permis de construire, de recours et de
-compensation des charges pendantes lors de l'entrée en vigueur du présent
-décret sont menées à terme en application des dispositions de l'ancien droit.
+Les procédures d'octroi du permis de construire, de recours et de compensation des charges pendantes lors de l'entrée en vigueur du présent décret sont
+menées à terme en application des dispositions de l'ancien droit.
+2)
+
+RSB 721.0
+
+725.1
+
+28
+
 Art. 56
 Abrogation d'un acte législatif
 1
@@ -1563,39 +1451,26 @@ où l'«initiative en faveur des capteurs solaires» ne serait pas retirée, les
 alinéas sont réservés.
 2
 
-Si l'«initiative en faveur des capteurs solaires» est acceptée en votation
-populaire, les dispositions des articles 6 et 57 seront caduques et l'article 6
-sera remplacé par la réglementation suivante:
+Si l'«initiative en faveur des capteurs solaires» est acceptée en votation populaire, les dispositions des articles 6 et 57 seront caduques et l'article 6 sera
+remplacé par la réglementation suivante:
 Art. 6
 Aucun permis de construire n'est nécessaire pour
 a
+b
 
 1)
 
 les capteurs et les cellules solaires jusqu'à 2 m² de surface au maximum
 (petites installations);
-
-Abrogé par L cantonale du 15. 5. 2011 sur l'énergie (LCEn); RSB 741.1
-
-725.1
-
-28
-
-b
-
 les capteurs et les cellules solaires d'une surface supérieure à 2 m² s'ils
-ne sont pas montés sur des bâtiments dignes de protection ou sur des
-bâtiments sis hors de la zone à bâtir et qu'ils remplissent les conditions
-suivantes:
+ne sont pas montés sur des bâtiments dignes de protection ou sur des bâtiments sis hors de la zone à bâtir et qu'ils remplissent les conditions suivantes:
 a
 ils recouvrent au maximum les deux tiers de la surface du toit ou de
 la façade, une surface de 30 m² au minimum étant admise pour les
-maisons individuelles et de 20 m² au minimum par logement
-supplémentaire;
+maisons individuelles et de 20 m² au minimum par logement supplémentaire;
 b
-s'ils sont montés sur un toit en pente: ils sont intégrés au toit et
-présentent une inclinaison maximale de 45° ou sont décollés de 20
-cm au maximum par rapport au toit;
+s'ils sont montés sur un toit en pente: ils sont intégrés au toit et pré sentent une inclinaison maximale de 45° ou sont décollés de 20 cm
+au maximum par rapport au toit;
 c
 s'ils sont montés sur une façade: ils présentent une inclinaison de 0
 à 45° et de 70 à 90° (capteurs verticaux) et sont décollés de 1,0 m
@@ -1603,11 +1478,17 @@ au maximum par rapport à la façade;
 d
 s'ils sont montés sur un toit plat: ils dépassent de 1,0 m au maximum
 par rapport à l'arête supérieure du toit.
+
+Abrogé par L cantonale du 15. 5. 2011 sur l'énergie (LCEn); RSB 741.1
+
+29
+
+725.1
+
 3
-Si l'«initiative en faveur des capteurs solaires» est rejetée en votation
-populaire et que le Conseil-exécutif ait alors déjà mis le décret en vigueur, les
-articles 6 et 57 entrent en force le lendemain du scrutin. Dans le cas contraire,
-le Conseil-exécutif les met en vigueur en même temps que le décret.
+
+Si l'«initiative en faveur des capteurs solaires» est rejetée en votation populaire et que le Conseil-exécutif ait alors déjà mis le décret en vigueur, les articles 6 et 57 entrent en force le lendemain du scrutin. Dans le cas contraire, le
+Conseil-exécutif les met en vigueur en même temps que le décret.
 
 Berne, le 22 mars 1994
 
@@ -1618,9 +1499,9 @@ le chancelier:Nuspliger
 ACE n° 2619 du 24 août 1994:
 entrée en vigueur le 1er janvier 1995
 
-29
-
 725.1
+
+30
 
 Tableau des modifications par date de décision
 Décision
@@ -1666,8 +1547,7 @@ Décision
 28.01.2009
 28.01.2009
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1995
 01.07.1996
 01.07.1996
@@ -1842,7 +1722,7 @@ modifié
 09-65
 09-65
 
-725.1
+31
 Décision
 28.01.2009
 28.01.2009
@@ -1865,10 +1745,32 @@ Décision
 26.01.2010
 17.03.2010
 17.03.2010
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
 
-30
-Entrée en
-vigueur
+725.1
+Entrée en vigueur
 01.09.2009
 01.09.2009
 01.09.2009
@@ -1890,6 +1792,29 @@ vigueur
 01.01.2011
 01.01.2012
 01.01.2012
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
 
 Elément
 
@@ -1918,6 +1843,29 @@ Art. 26 al. 2
 Art. 26 al. 3, i
 Art. 6 al. 1, s
 Art. 6 al. 1, t
+Préambule
+Art. 6 al. 1, a
+Art. 7 al. 2
+Art. 7 al. 3
+Art. 7a
+Art. 8 al. 2
+Art. 8 al. 2, a
+Art. 8 al. 2, b
+Art. 8 al. 2, c
+Art. 8 al. 2, d
+Art. 9 al. 1, h
+Art. 9 al. 1, i
+Art. 9 al. 1, k
+Art. 9 al. 1, l
+Art. 10 al. 3a
+Art. 11 al. 1, l
+Art. 13 al. 1, b
+Art. 13 al. 1, f
+Art. 13 al. 1, h
+Art. 14 al. 1, b
+Art. 14 al. 1, c
+Art. 14 al. 1, d
+Art. 14 al. 2
 
 modifié
 introduit
@@ -1940,6 +1888,29 @@ modifié
 modifié
 modifié
 introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 09-65
 09-65
@@ -1962,8 +1933,86 @@ introduit
 10-84
 11-90
 11-90
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
 
-31
+725.1
+Décision
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+
+32
+Entrée en vigueur
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 15 al. 1
+Art. 16 al. 1
+Art. 22 al. 3
+Art. 22a
+Art. 23
+Art. 27 al. 1
+Art. 27 al. 1, a
+Art. 49 al. 1
+
+modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+modifié
+modifié
+
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+
+33
 
 725.1
 
@@ -1974,17 +2023,27 @@ Décision
 
 Texte législatif
 Préambule
+Préambule
 Art. 4
 Art. 4 al. 1
 Art. 4 al. 1
 Art. 5
 Art. 6
+Art. 6 al. 1, a
 Art. 6 al. 1, s
 Art. 6 al. 1, t
 Art. 6a
 Art. 7
+Art. 7 al. 2
+Art. 7 al. 3
+Art. 7a
 Art. 8 al. 1
 Art. 8 al. 2
+Art. 8 al. 2
+Art. 8 al. 2, a
+Art. 8 al. 2, b
+Art. 8 al. 2, c
+Art. 8 al. 2, d
 Art. 9 al. 1
 Art. 9 al. 1, b
 Art. 9 al. 1, d
@@ -1992,41 +2051,41 @@ Art. 9 al. 1, e
 Art. 9 al. 1, f
 Art. 9 al. 1, g
 Art. 9 al. 1, h
+Art. 9 al. 1, h
+Art. 9 al. 1, i
 Art. 9 al. 1, i
 Art. 9 al. 1, k
+Art. 9 al. 1, k
+Art. 9 al. 1, l
+Art. 10 al. 3a
 Art. 11 al. 1, a
+Art. 11 al. 1, l
 Art. 11 al. 2
 Art. 12 al. 1
-Art. 12 al. 2
-Art. 13 al. 1, b
-Art. 13 al. 1, e
-Art. 13 al. 1, i
-Art. 14 al. 1, d
-Art. 15 al. 3
-Art. 15 al. 3
-Art. 19
-Art. 22 al. 1
-Art. 22 al. 1
-Art. 22 al. 1, f
-Art. 22 al. 3
-Art. 26 al. 2
-Art. 26 al. 3, d
-Art. 26 al. 3, h
-Art. 26 al. 3, i
 
 22.03.1994
 28.01.2009
+09.06.2016
 28.01.2009
 10.04.2000
 05.09.2000
 28.01.2009
 28.01.2009
+09.06.2016
 17.03.2010
 17.03.2010
 28.01.2009
 28.01.2009
+09.06.2016
+09.06.2016
+09.06.2016
 28.03.2006
 29.04.1996
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
 28.01.2009
 28.01.2009
 29.04.1996
@@ -2034,43 +2093,42 @@ Art. 26 al. 3, i
 29.04.1996
 29.04.1996
 25.11.2004
+09.06.2016
 25.11.2004
+09.06.2016
 04.06.2008
+09.06.2016
+09.06.2016
+09.06.2016
 28.01.2009
+09.06.2016
 06.09.2000
-28.01.2009
-28.01.2009
-28.01.2009
-06.09.2000
-28.01.2009
-06.09.2000
-18.06.1997
-28.01.2009
-25.11.2004
-29.10.1997
-28.01.2009
-28.01.2009
-06.09.2000
-26.01.2010
-06.09.2000
-28.01.2009
 28.01.2009
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1995
 01.09.2009
+01.04.2017
 01.09.2009
 01.12.2000
 01.04.2001
 01.09.2009
 01.09.2009
+01.04.2017
 01.01.2012
 01.01.2012
 01.09.2009
 01.09.2009
+01.04.2017
+01.04.2017
+01.04.2017
 01.01.2010
 01.07.1996
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
 01.09.2009
 01.09.2009
 01.07.1996
@@ -2078,26 +2136,16 @@ vigueur
 01.07.1996
 01.07.1996
 01.08.2005
+01.04.2017
 01.08.2005
+01.04.2017
 01.01.2009
+01.04.2017
+01.04.2017
+01.04.2017
 01.09.2009
+01.04.2017
 01.01.2001
-01.09.2009
-01.09.2009
-01.09.2009
-01.01.2001
-01.09.2009
-01.01.2001
-01.09.1997
-01.09.2009
-01.08.2005
-01.01.1998
-01.09.2009
-01.09.2009
-01.01.2001
-01.01.2011
-01.01.2001
-01.09.2009
 01.09.2009
 
 Modification
@@ -2112,13 +2160,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -2126,9 +2171,10 @@ introduit
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
+introduit
+introduit
+introduit
+introduit
 modifié
 modifié
 modifié
@@ -2139,26 +2185,38 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
 modifié
 modifié
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
 
 94-77
 09-65
+17-009
 09-65
 00-75
 01-21
 09-65
 09-65
+17-009
 11-90
 11-90
 09-65
 09-65
+17-009
+17-009
+17-009
 08-135
 96-40
+17-009
+17-009
+17-009
+17-009
+17-009
 09-65
 09-65
 96-40
@@ -2166,38 +2224,58 @@ introduit
 96-40
 96-40
 05-50
+17-009
 05-50
+17-009
 08-132
+17-009
+17-009
+17-009
 09-65
+17-009
 00-128
-09-65
-09-65
-09-65
-00-128
-09-65
-00-128
-97-65
-09-65
-05-50
-97-100
-09-65
-09-65
-00-128
-10-84
-00-128
-09-65
 09-65
 
 725.1
 
-32
+34
 
 Elément
 
 Décision
 
+Art. 12 al. 2
+Art. 13 al. 1, b
+Art. 13 al. 1, b
+Art. 13 al. 1, e
+Art. 13 al. 1, f
+Art. 13 al. 1, h
+Art. 13 al. 1, i
+Art. 14 al. 1, b
+Art. 14 al. 1, c
+Art. 14 al. 1, d
+Art. 14 al. 1, d
+Art. 14 al. 2
+Art. 15 al. 1
+Art. 15 al. 3
+Art. 15 al. 3
+Art. 16 al. 1
+Art. 19
+Art. 22 al. 1
+Art. 22 al. 1
+Art. 22 al. 1, f
+Art. 22 al. 3
+Art. 22 al. 3
+Art. 22a
+Art. 23
+Art. 26 al. 2
+Art. 26 al. 3, d
+Art. 26 al. 3, h
+Art. 26 al. 3, i
 Art. 26 al. 3, i
 Art. 27
+Art. 27 al. 1
+Art. 27 al. 1, a
 Art. 29
 Art. 30
 Art. 31 al. 3
@@ -2210,16 +2288,39 @@ Art. 40 al. 2
 Art. 41 al. 1
 Art. 42 al. 1
 Art. 44 al. 1
-Art. 47
-Art. 47a
-Art. 48
-Art. 48 al. 3
-Art. 49
-Art. 50 al. 1
-Art. 50 al. 1
 
+28.01.2009
+28.01.2009
+09.06.2016
+06.09.2000
+09.06.2016
+09.06.2016
+28.01.2009
+09.06.2016
+09.06.2016
+06.09.2000
+09.06.2016
+09.06.2016
+09.06.2016
+18.06.1997
+28.01.2009
+09.06.2016
+25.11.2004
+29.10.1997
+28.01.2009
+28.01.2009
+06.09.2000
+09.06.2016
+09.06.2016
+09.06.2016
+26.01.2010
+06.09.2000
+28.01.2009
+28.01.2009
 26.01.2010
 28.01.2009
+09.06.2016
+09.06.2016
 28.01.2009
 28.01.2009
 28.01.2009
@@ -2232,18 +2333,40 @@ Art. 50 al. 1
 28.01.2009
 28.01.2009
 29.04.1996
-28.01.2009
-28.01.2009
-25.11.2004
-25.11.2004
-25.11.2004
-25.11.2004
-14.12.2004
 
-Entrée en
-vigueur
+Entrée en vigueur
+01.09.2009
+01.09.2009
+01.04.2017
+01.01.2001
+01.04.2017
+01.04.2017
+01.09.2009
+01.04.2017
+01.04.2017
+01.01.2001
+01.04.2017
+01.04.2017
+01.04.2017
+01.09.1997
+01.09.2009
+01.04.2017
+01.08.2005
+01.01.1998
+01.09.2009
+01.09.2009
+01.01.2001
+01.04.2017
+01.04.2017
+01.04.2017
+01.01.2011
+01.01.2001
+01.09.2009
+01.09.2009
 01.01.2011
 01.09.2009
+01.04.2017
+01.04.2017
 01.09.2009
 01.09.2009
 01.09.2009
@@ -2256,13 +2379,6 @@ vigueur
 01.09.2009
 01.09.2009
 01.07.1996
-01.09.2009
-01.09.2009
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.01.2007
 
 Modification
 
@@ -2270,28 +2386,81 @@ Référence ROB
 
 modifié
 modifié
-abrogé
-abrogé
-abrogé
 modifié
 modifié
 modifié
-titre modifié
-abrogé
 modifié
-abrogé
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
 titre modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
 abrogé
 modifié
 modifié
 modifié
+titre modifié
+abrogé
+modifié
+abrogé
+modifié
+modifié
 
+09-65
+09-65
+17-009
+00-128
+17-009
+17-009
+09-65
+17-009
+17-009
+00-128
+17-009
+17-009
+17-009
+97-65
+09-65
+17-009
+05-50
+97-100
+09-65
+09-65
+00-128
+17-009
+17-009
+17-009
+10-84
+00-128
+09-65
+09-65
 10-84
 09-65
+17-009
+17-009
 09-65
 09-65
 09-65
@@ -2304,10 +2473,61 @@ modifié
 09-65
 09-65
 96-40
+
+35
+
+725.1
+
+Elément
+
+Décision
+
+Art. 47
+Art. 47a
+Art. 48
+Art. 48 al. 3
+Art. 49
+Art. 49 al. 1
+Art. 50 al. 1
+Art. 50 al. 1
+
+28.01.2009
+28.01.2009
+25.11.2004
+25.11.2004
+25.11.2004
+09.06.2016
+25.11.2004
+14.12.2004
+
+Entrée en vigueur
+01.09.2009
+01.09.2009
+01.08.2005
+01.08.2005
+01.08.2005
+01.04.2017
+01.08.2005
+01.01.2007
+
+Modification
+
+Référence ROB
+
+modifié
+introduit
+titre modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+
 09-65
 09-65
 05-50
 05-50
 05-50
+17-009
 05-50
 06-81 | 06-89
