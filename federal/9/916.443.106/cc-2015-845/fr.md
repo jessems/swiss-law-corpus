@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2017-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170325/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170325-fr-pdf-a.pdf"
+version: "2017-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 25 mars 2017)
+du 18 novembre 2015 (Etat le 1er avril 2017)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -108,36 +108,40 @@ Produits animaux emportés dans le trafic voyageurs
 Les conditions d’importation et de transit fixées par la législation sur les épizooties
 applicables aux produits d’origine animale emportés dans le trafic voyageurs pour
 l’usage personnel sont mentionnées à l’annexe 4.
-Art. 6
+Art. 62
 
 Obligation de présenter les lots au contrôle vétérinaire de frontière
 (art. 15 et 39, let. b, OITE-PT)
 
-Les animaux et les produits animaux devant faire l’objet d’un contrôle vétérinaire à
-la frontière sont mentionnés à l’annexe I de la décision 2007/275/CE2.
+Les rubriques du tarif des douanes et les produits composés devant faire l’objet d’un
+contrôle vétérinaire à la frontière lors de l’importation ou du transit sont définis aux
+art. 4 et 6 ainsi qu’aux annexes I et II de la décision 2007/275/CE3.
+
+2
+3
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 3 mars 2017, en vigueur depuis le
+1er avr. 2017 (RO 2017 1669).
+Décision 2007/275/CE de la Commission du 17 avril 2007 relative aux listes des animaux
+et des produits devant faire l’objet de contrôles aux postes d’inspection frontaliers conformément aux directives du Conseil 91/496/CEE et 97/78/CE, JO L 116 du 4.5.2007,
+p. 9; modifiée en dernier lieu par la décision d’exécution 2016/1196/UE, JO L 197 du
+22.7.2016, p. 10.
+
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O du DFI
+
 Art. 7
+
+916.443.106
 
 Etiquetage de l’emballage extérieur des produits animaux
 (art. 20 et 39, let. d, OITE-PT)
 
 Les actes législatifs de l’UE fixant les exigences relatives à l’étiquetage de
 l’emballage extérieur des produits animaux sont mentionnés à l’annexe 5.
-
-2
-
-2
-
-Décision 2007/275/CE de la Commission du 17 avril 2007 relative aux listes des animaux
-et des produits devant faire l’objet de contrôles aux postes d’inspection frontaliers conformément aux directives du Conseil 91/496/CEE et 97/78/CE; JO L 116 du 4.5.2007,
-p. 9; modifiée en dernier lieu par la décision d’exécution 2012/31/UE, JO L 21 du
-24.1.2012, p. 1.
-
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O du DFI
-
 Art. 8
-
-916.443.106
 
 Certificats sanitaires
 (art. 21 et 39, let. d, OITE-PT)
@@ -168,14 +172,14 @@ Art. 12
 Abrogation du droit en vigueur
 
 L’ordonnance du DFI du 16 mai 2007 sur le contrôle de l’importation et du transit
-d’animaux et de produits animaux3 est abrogée.
+d’animaux et de produits animaux4 est abrogée.
 Art. 13
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2016.
 
-3
+4
 
 [RO 2007 2717, 2008 4443 5273, 2009 1619, 2010 5097, 2012 461 807 1607 3469 6439
 6883, 2013 801 1061 1263 2129 2343 2697 3265 4089 4139 ch. I 2, 2014 391 705 1265
@@ -188,7 +192,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2016.
 
 Production agricole
 
-Annexe 14
+Annexe 15
 (art. 1)
 
 Actes législatifs de l’UE relatifs aux conditions d’importation et
@@ -254,14 +258,14 @@ l’annexe A section I de la directive 90/425/CEE, JO L 268 du
 14.9.1992, p. 54; modifiée en dernier lieu par le règlement d’exécution
 (UE) 846/2014, JO L 232 du 5.8.2014, p. 5
 
-4
+5
 
 Mise à jour selon le ch. I des O de l’OSAV du 21 déc. 2015 (RO 2015 5939),
 du 14 janv. 2016 (RO 2016 55), du 30 mars 2016 (RO 2016 1045), (RO 2016 1047),
 du 27 mai 2016 (RO 2016 1661), du 11 juil. 2016 (RO 2016 2557), du 11 août 2016
 (RO 2016 2911), du 11 oct. 2016 (RO 2016 3437), du 13 oct. 2016 (RO 2016 3441),
 du 3 nov. 2016 (RO 2016 3701), du 31 oct. 2016 (RO 2016 3697), du 4 janv. 2017
-(RO 2017 107), du 30 janv. 2017 (RO 2017 471), du 8 fév. 2017 (RO 2017 515), du
+(RO 2017 107), du 30 janv. 2017 (RO 2017 471), du 8 fév. 2017 (RO 2017 515 du
 9 mars 2017 (RO 2017 703) et du 24 mars 2017, en vigueur depuis le 25 mars 2017
 (RO 2017 1679).
 
@@ -1032,7 +1036,7 @@ règlements du Parlement européen et du Conseil (CE) no 853/2004 et
 
 Production agricole
 
-Annexe 25
+Annexe 26
 (art. 2, al. 2)
 
 Conditions d’acceptation des garanties sanitaires additionnelles
@@ -1041,7 +1045,7 @@ Conditions d’acceptation des garanties sanitaires additionnelles
 Garanties sanitaires additionnelles pour les animaux de l’espèce
 bovine
 
-Les garanties sanitaires additionnelles définies à l’art. 2, al. 1, let. a, ne sont acceptées que si les conditions fixées aux art. 2 et 3 de la décision 2004/558/CE6 sont
+Les garanties sanitaires additionnelles définies à l’art. 2, al. 1, let. a, ne sont acceptées que si les conditions fixées aux art. 2 et 3 de la décision 2004/558/CE7 sont
 remplies.
 
 2
@@ -1049,12 +1053,12 @@ remplies.
 Garanties sanitaires additionnelles pour les animaux de l’espèce
 porcine
 
-Les garanties sanitaires additionnelles définies à l’art. 2, al. 1, let. b, ne sont acceptées que si les conditions fixées à l’art. 1 de la décision 2008/185/CE7 sont remplies.
+Les garanties sanitaires additionnelles définies à l’art. 2, al. 1, let. b, ne sont acceptées que si les conditions fixées à l’art. 1 de la décision 2008/185/CE8 sont remplies.
 
-5
 6
-
 7
+
+8
 
 14
 
@@ -1087,13 +1091,13 @@ Les produits d’origine animale qui présentent un risque élevé sur le plan d
 des épizooties ou de l’hygiène des denrées alimentaires visés à l’art. 8, al. 1, let. a,
 OITE-PT sont des produits qui doivent être munis d’un des documents d’accompagnement suivants:
 
-8
+9
 
 1.
 
 Certificat sanitaire pour les aliments crus pour animaux familiers destinés à
 la vente directe ou pour les sous-produits animaux devant servir à l’alimentation des animaux à fourrure, destinés à être expédiés vers l’UE ou à transiter par celle-ci conformément à l’annexe XV, chap. 3, let. D, du règlement
-(UE) no 142/20118.
+(UE) no 142/20119.
 
 2.
 
@@ -1678,7 +1682,7 @@ i. de locaux de réfrigération et d’installations où sont conservés sépar�
 chaque catégorie de produits;
 j. d’équipements appropriés permettant des échanges d’informations rapides, par le biais de TRACES;
 k. des services d’une entreprise apte à procéder aux traitements prévus par
-l’ordonnance du 25 mai 2011 sur l’élimination des sous-produits animaux9;
+l’ordonnance du 25 mai 2011 sur l’élimination des sous-produits animaux10;
 l. d’un équipement et de produits de nettoyage et de désinfection rangés
 dans un lieu approprié et adaptés aux besoins du poste, ou d’un système
 éprouvé de nettoyage et de désinfection par une entreprise externe;
@@ -1687,7 +1691,7 @@ et documentée; et
 m. d’installations pour l’entreposage temporaire des échantillons sous contrôle de la température dans l’attente de leur envoi au laboratoire, ainsi
 que de conteneurs adaptés au transport de ces échantillons.
 
-9
+10
 
 RS 916.441.22
 
