@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "725.1"
 title: "Dekret über das Baubewilligungsverfahren"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/107747/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/107756/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20365"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ format: "pdf"
 
 Dekret
 über das Baubewilligungsverfahren (Baubewilligungsdekret, BewD)
-vom 22.03.1994 (Stand 01.01.2012)
+vom 22.03.1994 (Stand 01.04.2017)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 143 Absatz 1 Buchstabe b des Baugesetzes vom 9. Juni
-19851) und Artikel 99 der eidgenössischen Signalisationsverordnung vom 5.
-September 1979 (SSV2)),
+1985 (BauG)1) und Artikel 99 der eidgenössischen Signalisationsverordnung
+vom 5. September 1979 (SSV)2),
 auf Antrag des Regierungsrates, *
 beschliesst:
 
@@ -97,12 +97,12 @@ Art. 6 *
 2. Einzelne Bauvorhaben
 1
 Keiner Baubewilligung bedürfen unter Vorbehalt von Artikel 7
-a
+a*
 
 b
 
-unbeheizte Kleinbauten mit einer Grundfläche von höchstens zehn Quadratmetern und einer Höhe von höchstens 2,50 Metern, die weder bewohnt sind noch gewerblich genutzt werden und die funktionell zu einer
-Hauptbaute gehören;
+unbeheizte Bauten mit einer Grundfläche von höchstens zehn Quadratmetern und einer Höhe von höchstens 2,50 Metern, die weder bewohnt
+sind noch gewerblich genutzt werden und die funktionell zu einer Hauptbaute gehören;
 kleine Nebenanlagen wie mobile Einfriedungen, kurze Sichtschutzwände
 bis zu zwei Metern Höhe, Unterstände bei Haltestellen des öffentlichen
 Verkehrs, Feuerstellen, auf zwei Seiten offene, ungedeckte Gartensitzplätze, unbeheizte Schwimmbecken bis zu 15 Quadratmeter Fläche, beheizte
@@ -221,12 +221,32 @@ Raum äusserlich erheblich verändert, die Erschliessung belastet oder die Umwel
 
 2
 
-Betrifft ein Bauvorhaben nach Artikel 6 und 6a den geschützten Uferbereich,
-den Wald, ein Naturschutz- oder Ortsbildschutzgebiet, ein Naturschutzobjekt,
-ein Baudenkmal oder dessen Umgebung und ist das entsprechende Schutzinteresse betroffen, ist es baubewilligungspflichtig.
+Betrifft ein Bauvorhaben nach Artikel 6 und 6a den Gewässerraum, den Wald,
+ein Naturschutz- oder Ortsbildschutzgebiet, ein Naturschutzobjekt, ein Baudenkmal oder dessen Umgebung und ist das entsprechende Schutzinteresse
+betroffen, ist es baubewilligungspflichtig. *
 3
 
-Anlagen zur Gewinnung erneuerbarer Energie nach Artikel 6 Absatz 1 Buchstabe f an schützenswerten und an erhaltenswerten Baudenkmälern nach Artikel 10c Absatz 1 des Baugesetzes erfordern eine Baubewilligung.
+Anlagen zur Gewinnung erneuerbarer Energie nach Artikel 6 Absatz 1 Buchstabe f an schützenswerten und an erhaltenswerten Baudenkmälern nach Artikel 10c Satz 1 des Baugesetzes erfordern eine Baubewilligung. *
+Art. 7a *
+Meldepflicht für Solaranlagen
+1
+Die Bauherrschaft meldet der Baupolizeibehörde Bauvorhaben für baubewilligungsfreie Solaranlagen spätestens sieben Arbeitstage vor Baubeginn.
+2
+
+Die Meldung muss folgende Angaben enthalten:
+
+a
+b
+c
+
+Standort,
+Art der Anlage,
+Grösse der Anlage.
+3
+Es ist ein Plan mit Angabe des Massstabs und der Nordrichtung beizulegen.
+4
+
+Es ist das amtliche Formular zu verwenden.
 
 3 Zuständigkeit
 Art. 8
@@ -238,48 +258,45 @@ Bauvorhaben zur Ausführung kommen soll, oder die Gemeinden nach Artikel
 2
 
 Die Regierungsstatthalterin oder der Regierungsstatthalter ist in jedem Fall
-zuständig für Gastgewerbebetriebe und für Bauvorhaben, die für Zwecke der
-Gemeinde bestimmt sind. *
+zuständig für *
+a * Gastgewerbebetriebe,
+b * Prostitutionsbetriebe,
+c * Bauvorhaben in Gewässern, die keiner Gemeindehoheit unterliegen,
+d * Bauvorhaben, die für Zwecke der Gemeinde bestimmt sind.
 3
-
 Ausserdem ist die Regierungsstatthalterin oder der Regierungsstatthalter zuständig, wenn die Voraussetzungen von Artikel 9 Absatz 2 vorliegen.
-Art. 9
-Zuständigkeit der kleinen Gemeinden
-1
-Die Baubewilligungskompetenz der kleinen Gemeinden nach Artikel 33 Absatz 2 des Baugesetzes 2) ist beschränkt auf Bauvorhaben, die neben der Baubewilligung nicht mehr erfordern als *
-a
-b*
-c
-d*
-e*
-f*
-g*
+
 1)
-2)
 
-den Anschluss an das Strassen- und Energieleitungsnetz, an die Wasserversorgung und die Kanalisation,
-den Anschluss an Fernmeldeanlagen, Gemeinschaftsantennenanlagen
-und dergleichen,
-die Gewässerschutzbewilligung,
-die Konzession zum Entzug von Wärme aus einem öffentlichen Gewässer,
-die Haustechnik,
-den energietechnischen Massnahmennachweis,
-die Prüfung der technischen Belange der Feuerpolizei und des Zivilschutzes,
-
-BSG 721.0
 BSG 721.0
 
 725.1
 
 6
 
-h*
+Art. 9
+Zuständigkeit der kleinen Gemeinden
+1
+Die Baubewilligungskompetenz der kleinen Gemeinden nach Artikel 33 Absatz 2 des Baugesetzes 1) ist beschränkt auf Bauvorhaben, die neben der Baubewilligung nicht mehr erfordern als *
+a
 
-die Ausnahmebewilligung nach Artikel 24–24d des Bundesgesetzes über
-die Raumplanung1),
+den Anschluss an das Strassen- und Energieleitungsnetz, an die Wasserversorgung und die Kanalisation,
+b * den Anschluss an Fernmeldeanlagen, Gemeinschaftsantennenanlagen
+und dergleichen,
+c
+die Gewässerschutzbewilligung,
+d * die Konzession zum Entzug von Wärme aus einem öffentlichen Gewässer,
+e * die Haustechnik,
+f * den energietechnischen Massnahmennachweis,
+g * die Prüfung der technischen Belange der Feuerpolizei und des Zivilschutzes,
+h * die Ausnahmebewilligung für das Bauen ausserhalb der Bauzone nach
+dem Bundesgesetze vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)2),
 i * den Entscheid über die Zonenkonformität einer Baute ausserhalb der
-Bauzone oder
-k * die Ausnahme nach Artikel 26 oder 28 des Baugesetzes 2) oder nach Artikel 81 des Strassengesetzes vom 4. Juni 2008 (SG3)).
+Bauzone,
+k * die Ausnahme nach Artikel 26 oder 28 BauG, nach Artikel 81 des
+Strassengesetzes vom 4. Juni 2008 (SG) 3) oder nach Artikel 62 Absatz 3
+des Kantonalen Energiegesetzes vom 15. Mai 2011 (KEnG)4) oder
+l * die Genehmigung des Bundesamts für Strassen (ASTRA) zu Reklamestandorten im Nationalstrassenbereich nach Artikel 99 Absatz 1 SSV.
 2
 Die Baubewilligungskompetenz der kleinen Gemeinden entfällt und die Regierungsstatthalterin oder der Regierungsstatthalter ist zuständig, wenn das Vorhaben eine Umweltverträglichkeitsprüfung erfordert oder die Baukosten eine
 Million Franken übersteigen. Die Justiz-, Gemeinde- und Kirchendirektion kann
@@ -290,6 +307,20 @@ Ist sie nicht offensichtlich selbst zuständig, stellt die kleine Gemeinde der R
 nach Eingang eine Kopie des Baugesuchs und des Situationsplans zu. Ist die
 kleine Gemeinde nicht zuständig, erklärt sich die Regierungsstatthalterin oder
 der Regierungsstatthalter innert sieben Arbeitstagen für zuständig.
+1)
+2)
+3)
+4)
+
+BSG 721.0
+SR 700
+BSG 732.11
+BSG 741.1
+
+7
+
+725.1
+
 4
 
 Ist die kleine Gemeinde Baubewilligungsbehörde, holt sie zu Gesuchen um
@@ -312,22 +343,13 @@ der Grundeigentümerin oder vom Grundeigentümer zu unterzeichnen ist.
 Dem Baugesuch sind der Situationsplan (Art. 12 und 13), die Projektpläne
 (Art. 14) und die allenfalls erforderlichen weiteren Unterlagen (Art. 15) beizulegen. Alle Pläne sind zu datieren und von den Gesuchstellenden sowie von den
 Projektverfassenden zu unterzeichnen.
+3a
+
+Bei allen Bauvorhaben ist das Formular Erdbebensicherheit mit den darin geforderten Beilagen einzureichen. *
 4
 
 Setzt die Bewilligung des Bauvorhabens die Erteilung einer Ausnahme voraus, so ist in der Baueingabe darum nachzusuchen. Das Ausnahmebegehren
 ist zu begründen.
-1)
-2)
-3)
-
-SR 700
-BSG 721.0
-BSG 732.11
-
-7
-
-725.1
-
 5
 
 Bei Bauvorhaben, die der Energie- oder Umweltschutzgesetzgebung unterstehen, sind die dort verlangten Unterlagen beizulegen.
@@ -343,14 +365,6 @@ a*
 
 b
 c
-d
-e
-f
-g
-h
-i
-k
-l
 
 Name und Adresse der Grundeigentümerin oder des Grundeigentümers,
 der Bauherrschaft (allenfalls der Vertreterin oder des Vertreters), der
@@ -358,29 +372,36 @@ Projektverfassenden sowie der für die baupolizeiliche Selbstdeklaration
 verantwortlichen Person,
 die Bauparzelle mit der genauen Lage oder den Koordinaten und die Nutzungszone,
 der Zweck, für den das Bauvorhaben bestimmt ist,
-die Hauptdimensionen der Bauten und Anlagen, ihre Konstruktionsart, die
-wichtigsten Baumaterialien, Art und Farbe der Fassaden und der Bedachung,
-die Baukosten einschliesslich Eigenarbeiten, aber ohne Kosten für
-Projektierung, Landerwerb, Erschliessung und Bauzinsen (die Behörde
-kann in Zweifelsfällen die Vorlage der Kostenvoranschläge verlangen),
-bei Campingplätzen, Ablagerungs- und Materialentnahmestellen deren
-flächenmässige Ausdehnung, die Auffüllhöhen und Abbautiefen, die Art
-der zu lagernden oder abzubauenden Materialien,
-bei Gewerbe- und Industriebauten die voraussichtliche Zahl der darin beschäftigten Personen,
-bei Mast- und Zuchtbetrieben Art und Grösse der vorgesehenen Tierhaltung,
-die Zufahrt von der nächsten öffentlichen Strasse zum Baugrundstück und
-die Art ihrer rechtlichen Sicherung im Falle der Inanspruchnahme fremden
-Bodens,
-Lage, Gestaltung und rechtliche Sicherung der Abstellplätze für Fahrzeuge, der Spielplätze und der Aufenthaltsbereiche,
-die Ausnützungsziffer und die Überbauungsprozente, wenn diese in den
-baurechtlichen Vorschriften beschränkt sind; die Berechnung ist in nachprüfbarer Form beizulegen.
 
 725.1
 
 8
 
-2
+d
 
+die Hauptdimensionen der Bauten und Anlagen, ihre Konstruktionsart, die
+wichtigsten Baumaterialien, Art und Farbe der Fassaden und der Bedachung,
+e
+die Baukosten einschliesslich Eigenarbeiten, aber ohne Kosten für
+Projektierung, Landerwerb, Erschliessung und Bauzinsen (die Behörde
+kann in Zweifelsfällen die Vorlage der Kostenvoranschläge verlangen),
+f
+bei Campingplätzen, Ablagerungs- und Materialentnahmestellen deren
+flächenmässige Ausdehnung, die Auffüllhöhen und Abbautiefen, die Art
+der zu lagernden oder abzubauenden Materialien,
+g
+bei Gewerbe- und Industriebauten die voraussichtliche Zahl der darin beschäftigten Personen,
+h
+bei Mast- und Zuchtbetrieben Art und Grösse der vorgesehenen Tierhaltung,
+i
+die Zufahrt von der nächsten öffentlichen Strasse zum Baugrundstück und
+die Art ihrer rechtlichen Sicherung im Falle der Inanspruchnahme fremden
+Bodens,
+k
+Lage, Gestaltung und rechtliche Sicherung der Abstellplätze für Fahrzeuge, der Spielplätze und der Aufenthaltsbereiche,
+l * das Mass der Nutzung, wenn dieses in den baurechtlichen Vorschriften
+beschränkt ist; die Berechnung ist in nachprüfbarer Form beizulegen.
+2
 Im Baugesuch ist ausserdem anzugeben, ob das Bauvorhaben ein Baudenkmal, ein archäologisches Objekt oder ein anderes Objekt des besonderen
 Landschaftsschutzes nach einem Inventar (Art. 10d BauG 1)) oder nach der Nutzungsplanung (Art. 64a BauG) betrifft. *
 Art. 12
@@ -396,6 +417,14 @@ fehlt, zeichnen die Projektverfasserinnen und Projektverfasser den Situationspla
 Die Projektverfasserinnen und Projektverfasser haben im Situationsplan die
 nach Artikel 13 verlangten baupolizeilichen Angaben einzutragen. Diese sind
 durch die Verwendung einer besonderen Farbe deutlich von den von der Nachführungsgeometerin oder vom Nachführungsgeometer bescheinigten Eintragungen zu unterscheiden. *
+1)
+
+BSG 721.0
+
+9
+
+725.1
+
 3
 
 Das zuständige Gemeindeorgan bestätigt auf dem Plan die Richtigkeit und
@@ -409,6 +438,12 @@ a
 b*
 c
 d
+e*
+f*
+
+g
+h*
+i*
 
 1)
 2)
@@ -416,36 +451,29 @@ d
 Grenzen und Nummern der Bauparzelle und der Nachbarparzellen, die
 Namen ihrer Eigentümerinnen oder ihrer Eigentümer und die auf diesen
 Parzellen bereits vorhandenen oder bewilligten Bauten und Anlagen,
-die Nutzungszone, in welcher das Baugrundstück liegt, das Gefahrengebiet, das Schutzgebiet, den geschützten Uferbereich, das Immissionsgebiet oder den Übergangsbereich (Art. 6, 86, 87 BauG und Art. 4a WBG)2),
+die Nutzungszone, in welcher das Baugrundstück liegt, das Gefahrengebiet, das Schutzgebiet, den Gewässerraum, das Immissionsgebiet oder
+den Übergangsbereich (Art. 6, 86, 87 BauG und Art. 4a WBG)1),
 den Massstab und die Nordrichtung sowie die Strassen- und Lokalnamen,
 die Waldbaulinien, bei ihrem Fehlen die Waldränder nach effektivem Verlauf, sofern sie weniger als 30 m von den geplanten Bauten und Anlagen
 entfernt sind,
-
-BSG 721.0
-BSG 751.11
-
-9
-
-725.1
-
-e*
-
 die auf der Bauparzelle und den Nachbarparzellen vorhandenen Baudenkmäler, archäologischen Objekte oder anderen Objekte des besonderen Landschaftsschutzes,
 Lage und Grundfläche des Bauvorhabens und in Zahlen seine Abstände
 von den Strassen, den Grenzen benachbarter Grundstücke und Gebäude,
-die Aussenmasse des Gebäudegrundrisses,
+die Aussenmasse des Gebäudegrundrisses, die Lage des Fixpunkts sowie bei Anwendung der Gesamthöhe die Lage des Messpunkts,
 die Zufahrt, die Abstellplätze für Fahrzeuge und, wo vorgeschrieben (Art.
-22 Abs. 2 und 23 BauG1)), den rollstuhlgängigen Zugang,
+22 Abs. 2 und 23 BauG2)), den rollstuhlgängigen Zugang,
 die in den bestehenden oder öffentlich aufgelegten Überbauungs- oder
-Strassenplänen eingezeichneten Bau- und Strassenlinien, Höhenkoten
-und öffentlichen Leitungen,
+Strassenplänen eingezeichneten Bau- und Strassenlinien, Baubereiche,
+Höhenkoten und öffentlichen Leitungen,
 die Gewässer, die Abstandslinie und das Überflutungsgebiet (Art. 7 Abs. 2
 WBG).
 
-f
-g
-h
-i*
+BSG 751.11
+BSG 721.0
+
+725.1
+
+10
 
 Art. 14
 Projektpläne
@@ -454,39 +482,25 @@ Dem Baugesuch sind folgende Projektpläne im Massstab 1:100 oder 1:50
 beizulegen
 a
 
-b
-
-c
-
-1)
-
 die Grundrisse sämtlicher Geschosse. Einzutragen sind die Zweckbestimmung der Räume (unter zahlenmässiger Angabe ihrer Länge und Breite),
 die Stärke der Aussenwände und ihrer Isolation sowie die ungefähre Stärke der übrigen Mauern, die Feuerungs- und Rauchabzugsanlagen sowie
 die Boden- und Fensterflächen in Quadratmetern;
-die zum Verständnis des Bauvorhabens nötigen Schnitte mit Angabe der
-Hauptdimensionen, der lichten Geschosshöhen, der ungefähren Deckenmasse, der Kniewandhöhe (in der Fassadenflucht vom Dachgeschossboden bis oberkant Dachsparren gemessen). Anzugeben ist ferner die Stärke der Dachisolation und die Höhe von oberkant Erdgeschossboden
-(Höhe in bezug auf einen im Situationsplan einzutragenden Fixpunkt). Die
-Lage der Schnitte ist im Situationsplan oder im Erdgeschossgrundriss einzutragen;
-die Pläne sämtlicher Fassaden mit Markierung der Höhenlage von oberkant Erdgeschossboden und Eintragung der Gebäudehöhe nach der
-Messweise des Gemeindebaureglementes. Bei geschlossener Bauweise
-sind, soweit nötig, die Fassaden der anschliessenden Gebäude aufzuzeichnen;
-
-BSG 721.0
-
-725.1
-
-10
-
-d*
-
-ein Umgebungsgestaltungsplan, wenn besondere Vorschriften über die
+b * die zum Verständnis des Bauvorhabens nötigen Schnitte mit Angabe der
+Hauptdimensionen, der Geschosshöhen, der ungefähren Deckenmasse,
+der Kniestockhöhe. Anzugeben sind ferner die Stärke der Dachisolation
+und die Höhe von oberkant Erdgeschossboden (Höhe in Bezug auf einen
+im Situationsplan einzutragenden Fixpunkt). Die Lage der Schnitte ist im
+Situationsplan oder im Erdgeschossgrundriss einzutragen;
+c * die Pläne sämtlicher Fassaden mit Markierung der Höhenlage von oberkant Erdgeschossboden und Eintragung der Fassaden- bzw. Gesamthöhe. Bei geschlossener Bauweise sind, soweit nötig, die Fassaden der anschliessenden Gebäude aufzuzeichnen;
+d * ein Umgebungsgestaltungsplan, wenn besondere Vorschriften über die
 Umgebungsgestaltung bestehen (Art. 14 BauG) 1), wenn das Bauvorhaben
 die Anlage von Kinderspielplätzen, grösseren Spielflächen oder von Aufenthaltsbereichen erfordert (Art. 15 BauG) oder wenn das Bauvorhaben
 ein Baudenkmal, ein archäologisches Objekt oder ein anderes Objekt des
-besonderen Landschaftsschutzes betrifft (Art. 10 bis 10b BauG).
+besonderen Landschaftsschutzes betrifft (Art. 9a bis 10b BauG).
 2
-In den Schnitt- und Fassadenplänen sind das gewachsene Terrain mit einer
-gestrichelten und das fertige Terrain mit einer durchgezogenen Linie einzutragen. Diese Linien sind zu beschriften.
+In den Schnitt- und Fassadenplänen sind das massgebende Terrain mit einer
+gestrichelten und das Terrain nach Fertigstellung der Bauarbeiten mit einer
+durchgezogenen Linie einzutragen. Diese Linien sind zu beschriften. *
 3
 
 Aus den Plänen müssen ferner die vorgesehene Terraingestaltung (Gebäudeanschlüsse, Böschungen, Stützmauern) und die festen Einfriedungen ersichtlich sein.
@@ -495,12 +509,20 @@ Aus den Plänen müssen ferner die vorgesehene Terraingestaltung (Gebäudeanschl
 Bei Änderungen wie An-, Um- und Erweiterungsbauten muss aus den Plänen
 hervorgehen, welche Gebäudeteile bestehen bleiben, welche abgebrochen und
 welche neu erstellt werden sollen.
+
+1)
+
+BAG 721.0
+
+11
+
+725.1
+
 Art. 15
 Besondere Anforderungen; Erleichterungen
 1
 Die Behörde kann weitere Unterlagen, wie Angaben über die Konstruktion,
-den Bauvorgang und die Sicherheitsvorkehren, Fotomontagen, Modelle, detaillierte Aufstellungen über die Ausnützungsziffer bzw. die Überbauungsprozente,
-Berechnungen und Schattendiagramme verlangen.
+den Bauvorgang und die Sicherheitsvorkehren, Fotomontagen, Modelle, detaillierte Aufstellungen über das Mass der Nutzung, Berechnungen und Schattendiagramme verlangen. *
 2
 
 Die Behörde kann
@@ -520,29 +542,17 @@ Dauer, kann eine andere als in Artikel 10 bis 14 umschriebene Darstellung des
 Bauvorhabens gestattet werden, soweit diese zu beurteilen erlaubt, ob das
 Vorhaben den im Baubewilligungsverfahren zu prüfenden Vorschriften entspricht. Zuständig ist *
 a
-1)
-2)
-
-die Behörde, welche eine Überbauungsordnung genehmigt, die als Baubewilligung gilt (Art. 88 Abs. 6 BauG2)), oder
-BAG 721.0
-BSG 721.0
-
-11
-
-725.1
-
 b
 
+die Behörde, welche eine Überbauungsordnung genehmigt, die als Baubewilligung gilt (Art. 88 Abs. 6 BauG1)), oder
 die Baubewilligungsbehörde mit Zustimmung des Amtes für Gemeinden
 und Raumordnung.
 
 Art. 16
 Profile
 1
-Die Gesuchstellenden haben zugleich mit der Baueingabe die äusseren Umrisse des Bauvorhabens im Gelände abzustecken und durch Profile kenntlich
-zu machen. Die Profile haben namentlich in den Gebäudeecken die Höhen der
-Fassaden (Schnittpunkt mit oberkant Dachsparren) und die Neigung der Dachlinien, bei Flachdächern die Höhe der Dachbrüstung, anzugeben. Die Höhe
-von oberkant Erdgeschossboden ist mit einer Querlatte zu markieren.
+Die Gesuchstellerinnen und Gesuchsteller haben zugleich mit der Baueingabe die äusseren Umrisse des Bauvorhabens im Gelände abzustecken und
+durch Profile kenntlich zu machen. Die Profile haben namentlich in den Gebäudeecken die Höhen der Fassaden und die Neigung der Dachlinien, bei Flachdächern die Höhe der Dachbrüstung bzw. des Dachrands sowie gegebenenfalls die Gesamthöhe am massgebenden Ort, anzugeben. Die Höhe von oberkant Erdgeschossboden ist mit einer Querlatte zu markieren. *
 2
 
 Die Profile sind stehenzulassen, bis über das Bauvorhaben endgültig entschieden ist.
@@ -550,6 +560,14 @@ Die Profile sind stehenzulassen, bis über das Bauvorhaben endgültig entschiede
 
 Die Baubewilligungsbehörde kann für die Profilierung besondere Anordnungen treffen oder Erleichterungen gestatten, wenn wichtige Gründe dies erfordern. Die genügende Orientierung der Nachbarn und der Öffentlichkeit muss
 aber gewährleistet sein.
+1)
+
+BSG 721.0
+
+725.1
+
+12
+
 4
 
 Falls ein Bauvorhaben im Zeitpunkt seiner Bekanntmachung nicht vorschriftsgemäss profiliert ist oder die gestellten Profile wesentlich von den Projektplänen abweichen, ist die Bekanntmachung nach Behebung des Mangels zu wiederholen mit entsprechender Verlängerung der Einsprachefrist.
@@ -570,11 +588,6 @@ kleinen Gemeinde fällt, ist nach Artikel 9 Absatz 3 und 4 vorzugehen.
 
 In jedem Fall veranlasst die Gemeindeverwaltung die sofortige Berichtigung
 fehlerhafter oder ungenügender Profile.
-
-725.1
-
-12
-
 Art. 18
 Prüfung durch die Baubewilligungsbehörde
 1
@@ -590,6 +603,10 @@ zehn Arbeitstagen nach Eingang bei der Baubewilligungsbehörde.
 4
 
 Die Baubewilligungsbehörde tritt auf ein wieder eingereichtes, formell mangelhaftes Gesuch nicht ein. Hat es offenkundige materielle Mängel, für deren Beurteilung sie selber zuständig ist, weist sie es innert 30 Tagen ab.
+
+13
+
+725.1
 
 6 Materielle Prüfung
 Art. 19 *
@@ -610,11 +627,6 @@ Art. 21
 1
 Die Baubewilligungsbehörde holt die Amtsberichte mit Anträgen, Verfügungen
 oder Stellungnahmen der zuständigen Behörden von Bund und Kanton ein.
-
-13
-
-725.1
-
 Art. 22
 3. Bedenken oder Einwände besonderer Art
 1
@@ -636,15 +648,35 @@ in Gefahrengebieten mit noch nicht bestimmter Gefahrenstufe und bei besonders se
 2
 Wo leistungsfähige örtliche Fachstellen bestehen, können diese konsultiert
 werden.
+
+725.1
+
+14
+
 3
 
 Betrifft ein Bauvorhaben ein Objekt oder die Umgebung eines Objektes, das
 Gegenstand eines Inventars oder eines Verzeichnisses von Bund oder Kanton
 ist, bezieht die Baubewilligungsbehörde die kantonalen Fachstellen in jedem
 Fall ein. Vorbehalten bleiben Bauvorhaben, die erhaltenswerte Baudenkmäler
-im Sinne von Artikel 10c Absatz 2 des Baugesetzes 1) betreffen. *
+im Sinne von Artikel 10c Satz 2 des Baugesetzes1) betreffen. *
+Art. 22a * 4. Kommission zur Pflege der Orts- und Landschaftsbilder
+1
+Die Baubewilligungsbehörde konsultiert die Kommission zur Pflege der Ortsund Landschaftsbilder (OLK) bei prägenden Bauvorhaben, gegen die ästhetische Bedenken oder Einwände bestehen, die nicht offensichtlich unbegründet
+sind und die das Ortsbild oder die Landschaft beeinträchtigen können, insbesondere in folgenden Gebieten:
+a
+
+in einem Gebiet des Bundesinventars der Landschaften und Naturdenkmäler von nationaler Bedeutung (BLN),
+b
+in einem Gebiet des Bundesinventars der schützenswerten Ortsbilder der
+Schweiz (ISOS) oder
+c
+in einem Ortsbild- oder Landschaftsschutzgebiet im Sinn von Artikel 86
+des Baugesetzes.
+2
+Die OLK wird nicht beigezogen, wenn ein Bauvorhaben bereits von der Eidgenössischen Natur- und Heimatschutzkommission, der Kantonalen Denkmalpflege oder einer leistungsfähigen örtlichen Fachstelle begutachtet wurde sowie bei Bauvorhaben, die das Ergebnis eines nach anerkannten Verfahrensregeln durchgeführten Projektwettbewerbs sind.
 Art. 23
-4. Weitere Abklärungen
+5. Weitere Abklärungen *
 1
 Die Baubewilligungsbehörde kann Sachverständige beiziehen, Bodenuntersuchungen, Materialprüfungen, statische Berechnungen, Belastungsproben und
 dergleichen anordnen.
@@ -656,14 +688,13 @@ nicht bewilligt werden kann, teilt sie dies den Gesuchstellenden mit und gibt ih
 2
 
 Halten die Gesuchstellenden am eingereichten Gesuch fest, weist die Baubewilligungsbehörde das Gesuch ohne Bekanntmachung ab, sofern sie ihre Beurteilung nicht geändert hat.
-
 1)
 
 BSG 721.0
 
-725.1
+15
 
-14
+725.1
 
 7 Bekanntmachung, Auflage
 Art. 25
@@ -709,28 +740,26 @@ den Hinweis, dass Verfügungen und Entscheide im amtlichen Anzeiger
 oder im Amtsblatt veröffentlicht werden können, wenn die Postzustellung
 wegen der grossen Zahl der Einsprachen mit unverhältnismässigem Aufwand verbunden wäre.
 
-15
-
 725.1
+
+16
 
 Art. 27 *
 Kleine Baubewilligung ohne Veröffentlichung
 1
 Betrifft ein baubewilligungspflichtiges Bauvorhaben nur die Nachbarinnen und
 Nachbarn, genügt die Mitteilung an diese Personen. Als solche Bauvorhaben
-gelten unter Vorbehalt von Absatz 5 insbesondere
-a
+gelten unter Vorbehalt von Absatz 5 insbesondere *
+a * Kleinbauten,
 b
-c
-d
-e
-f
-
-Kleinbauten, Nebenbauten und Nebenanlagen,
 Unterhaltsarbeiten und Änderungen,
+c
 Einfriedungen, Stützmauern, Schrägrampen und Terrainveränderungen,
+d
 Fahrnisbauten,
+e
 oberirdische Anlagen zur Baulanderschliessung,
+f
 Strassenreklamen.
 2
 Betrifft ein baubewilligungspflichtiges Bauvorhaben nur innere Bauteile,
@@ -768,9 +797,9 @@ berührt werden, insbesondere solche des Natur-, Ortsbild- oder Landschaftsschut
 Ortsplanung.
 BSG 426.41
 
-725.1
+17
 
-16
+725.1
 
 Art. 28
 Auflage
@@ -826,9 +855,9 @@ wird.
 
 BSG 721.0
 
-17
-
 725.1
+
+18
 
 3
 
@@ -884,11 +913,11 @@ BSG 721.0
 Die Absätze 3 und 4 entsprechen den bisherigen Absätzen 2 und 3
 Die Absätze 3 und 4 entsprechen den bisherigen Absätzen 2 und 3
 
-725.1
+19
 c
 3
 
-18
+725.1
 
 die Stellungnahme zu den Einsprachen.
 Das Dispositiv enthält
@@ -939,9 +968,9 @@ Innern von bestehenden Bauten und Anlagen.
 
 BSG 721.0
 
-19
-
 725.1
+
+20
 
 10 Geltung und Befristung der Baubewilligung
 Art. 38
@@ -991,12 +1020,14 @@ die Bauherrschaft die zumutbaren Schritte zur Beseitigung der Hinderung unternim
 
 Nach Wegfall der Hinderung läuft die Frist noch mindestens ein Jahr.
 
+21
+
 725.1
+
 Art. 41
 1
 …*
 
-20
 2. Verlängerung der Geltungsdauer
 
 2
@@ -1044,9 +1075,9 @@ Eine Projektänderung im Sinne dieser Bestimmung liegt vor, wenn das Bauvorhaben
 
 BSG 721.0
 
-21
-
 725.1
+
+22
 
 2
 
@@ -1091,9 +1122,9 @@ darauf hinzuweisen, für welche Gegenstände die Überbauungsordnung als generel
 Der Genehmigungsbeschluss bezeichnet die Gegenstände, für welche die
 Überbauungsordnung als generelle oder ordentliche Baubewilligung gilt.
 
-725.1
+23
 
-22
+725.1
 
 3
 
@@ -1141,9 +1172,9 @@ Soweit sie die Baubewilligung nicht selber erteilt hat, stellt sie der Baubewill
 
 BSG 721.0
 
-23
-
 725.1
+
+24
 
 6
 
@@ -1186,9 +1217,9 @@ baupolizeilichen Selbstdeklaration nicht erfasst und bleiben vorbehalten.
 
 BSG 721.0
 
-725.1
+25
 
-24
+725.1
 
 Art. 48
 Befugnisse der Regierungsstatthalter *
@@ -1211,7 +1242,7 @@ Art. 49 *
 Beratung
 1
 Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion berät
-Gemeindebehörden sowie Regierungsstatthalterinnen und Regierungsstatthalter in Baubewilligungsangelegenheiten. Sie nimmt namentlich Stellung zu Fragen der Bau- und Ausnahmebewilligungspflicht, des Baubewilligungsverfahrens, der baupolizeilichen Vorschriften und der Ausnützungsberechnung.
+Gemeindebehörden sowie Regierungsstatthalterinnen und Regierungsstatthalter in Baubewilligungsangelegenheiten. Sie nimmt namentlich Stellung zu Fragen der Bau- und Ausnahmebewilligungspflicht, des Baubewilligungsverfahrens, der baupolizeilichen Vorschriften und der Berechnung der Nutzungsziffern. *
 Art. 50
 Widerhandlungen
 1
@@ -1235,9 +1266,9 @@ und für ihre baupolizeilichen Verrichtungen erheben kann.
 BSG 721.0
 BSG 721.0
 
-25
-
 725.1
+
+26
 
 2
 
@@ -1291,9 +1322,9 @@ Das Baubewilligungsdekret vom 10. Februar 1970 wird aufgehoben.
 
 BSG 721.0
 
-725.1
+27
 
-26
+725.1
 
 Art. 57
 Anpassung von Vorschriften
@@ -1340,10 +1371,10 @@ Andernfalls setzt der Regierungsrat sie mit dem Dekret in Kraft.
 
 Aufgehoben durch Kantonales Energiegesetz vom 15. 5. 2011, BSG 741.1
 
-27
+725.1
 Bern, 22. März 1994
 
-725.1
+28
 Im Namen des Grossen Rates
 Der Präsident: Bieri
 Der Staatsschreiber:Nuspliger
@@ -1351,9 +1382,9 @@ Der Staatsschreiber:Nuspliger
 RRB Nr. 2619 vom 24. August 1994:
 Inkraftsetzung auf den 1. Januar 1995
 
-725.1
+29
 
-28
+725.1
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1576,7 +1607,7 @@ BAG-Fundstelle
 09-65
 09-65
 
-29
+725.1
 Beschluss
 28.01.2009
 28.01.2009
@@ -1598,8 +1629,33 @@ Beschluss
 26.01.2010
 17.03.2010
 17.03.2010
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
 
-725.1
+30
 Inkrafttreten
 01.09.2009
 01.09.2009
@@ -1621,6 +1677,31 @@ Inkrafttreten
 01.01.2011
 01.01.2012
 01.01.2012
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
 
 Element
 Art. 22 Abs. 1, f
@@ -1643,6 +1724,31 @@ Art. 26 Abs. 2
 Art. 26 Abs. 3, i
 Art. 6 Abs. 1, s
 Art. 6 Abs. 1, t
+Ingress
+Art. 6 Abs. 1, a
+Art. 7 Abs. 2
+Art. 7 Abs. 3
+Art. 7a
+Art. 8 Abs. 2
+Art. 8 Abs. 2, a
+Art. 8 Abs. 2, b
+Art. 8 Abs. 2, c
+Art. 8 Abs. 2, d
+Art. 9 Abs. 1, h
+Art. 9 Abs. 1, i
+Art. 9 Abs. 1, k
+Art. 9 Abs. 1, l
+Art. 10 Abs. 3a
+Art. 11 Abs. 1, l
+Art. 13 Abs. 1, b
+Art. 13 Abs. 1, f
+Art. 13 Abs. 1, h
+Art. 14 Abs. 1, b
+Art. 14 Abs. 1, c
+Art. 14 Abs. 1, d
+Art. 14 Abs. 2
+Art. 15 Abs. 1
+Art. 16 Abs. 1
 
 Änderung
 eingefügt
@@ -1665,6 +1771,31 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 09-65
@@ -1687,26 +1818,103 @@ BAG-Fundstelle
 10-84
 11-90
 11-90
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+
+31
+Beschluss
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+
+725.1
+Inkrafttreten
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+
+Element
+Art. 22 Abs. 3
+Art. 22a
+Art. 23
+Art. 27 Abs. 1
+Art. 27 Abs. 1, a
+Art. 49 Abs. 1
+
+Änderung
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
 
 725.1
 
-30
+32
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Ingress
 Ingress
 Art. 4
 Art. 4 Abs. 1
 Art. 4 Abs. 1
 Art. 5
 Art. 6
+Art. 6 Abs. 1, a
 Art. 6 Abs. 1, s
 Art. 6 Abs. 1, t
 Art. 6a
 Art. 7
+Art. 7 Abs. 2
+Art. 7 Abs. 3
+Art. 7a
 Art. 8 Abs. 1
 Art. 8 Abs. 2
+Art. 8 Abs. 2
+Art. 8 Abs. 2, a
+Art. 8 Abs. 2, b
+Art. 8 Abs. 2, c
+Art. 8 Abs. 2, d
 Art. 9 Abs. 1
 Art. 9 Abs. 1, b
 Art. 9 Abs. 1, d
@@ -1714,43 +1922,43 @@ Art. 9 Abs. 1, e
 Art. 9 Abs. 1, f
 Art. 9 Abs. 1, g
 Art. 9 Abs. 1, h
+Art. 9 Abs. 1, h
+Art. 9 Abs. 1, i
 Art. 9 Abs. 1, i
 Art. 9 Abs. 1, k
+Art. 9 Abs. 1, k
+Art. 9 Abs. 1, l
+Art. 10 Abs. 3a
 Art. 11 Abs. 1, a
+Art. 11 Abs. 1, l
 Art. 11 Abs. 2
 Art. 12 Abs. 1
 Art. 12 Abs. 2
-Art. 13 Abs. 1, b
-Art. 13 Abs. 1, e
-Art. 13 Abs. 1, i
-Art. 14 Abs. 1, d
-Art. 15 Abs. 3
-Art. 15 Abs. 3
-Art. 19
-Art. 22 Abs. 1
-Art. 22 Abs. 1
-Art. 22 Abs. 1, f
-Art. 22 Abs. 3
-Art. 26 Abs. 2
-Art. 26 Abs. 3, d
-Art. 26 Abs. 3, h
-Art. 26 Abs. 3, i
-Art. 26 Abs. 3, i
 
 Beschluss
 22.03.1994
 28.01.2009
+09.06.2016
 28.01.2009
 10.04.2000
 05.09.2000
 28.01.2009
 28.01.2009
+09.06.2016
 17.03.2010
 17.03.2010
 28.01.2009
 28.01.2009
+09.06.2016
+09.06.2016
+09.06.2016
 28.03.2006
 29.04.1996
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
 28.01.2009
 28.01.2009
 29.04.1996
@@ -1758,43 +1966,43 @@ Beschluss
 29.04.1996
 29.04.1996
 25.11.2004
+09.06.2016
 25.11.2004
+09.06.2016
 04.06.2008
+09.06.2016
+09.06.2016
+09.06.2016
 28.01.2009
+09.06.2016
 06.09.2000
 28.01.2009
 28.01.2009
-28.01.2009
-06.09.2000
-28.01.2009
-06.09.2000
-18.06.1997
-28.01.2009
-25.11.2004
-29.10.1997
-28.01.2009
-28.01.2009
-06.09.2000
-26.01.2010
-06.09.2000
-28.01.2009
-28.01.2009
-26.01.2010
 
 Inkrafttreten
 01.01.1995
 01.09.2009
+01.04.2017
 01.09.2009
 01.12.2000
 01.04.2001
 01.09.2009
 01.09.2009
+01.04.2017
 01.01.2012
 01.01.2012
 01.09.2009
 01.09.2009
+01.04.2017
+01.04.2017
+01.04.2017
 01.01.2010
 01.07.1996
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
 01.09.2009
 01.09.2009
 01.07.1996
@@ -1802,28 +2010,18 @@ Inkrafttreten
 01.07.1996
 01.07.1996
 01.08.2005
+01.04.2017
 01.08.2005
+01.04.2017
 01.01.2009
+01.04.2017
+01.04.2017
+01.04.2017
 01.09.2009
+01.04.2017
 01.01.2001
 01.09.2009
 01.09.2009
-01.09.2009
-01.01.2001
-01.09.2009
-01.01.2001
-01.09.1997
-01.09.2009
-01.08.2005
-01.01.1998
-01.09.2009
-01.09.2009
-01.01.2001
-01.01.2011
-01.01.2001
-01.09.2009
-01.09.2009
-01.01.2011
 
 Änderung
 Erstfassung
@@ -1834,13 +2032,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -1848,9 +2043,10 @@ eingefügt
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -1861,28 +2057,40 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
 geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
 94-77
 09-65
+17-009
 09-65
 00-75
 01-21
 09-65
 09-65
+17-009
 11-90
 11-90
 09-65
 09-65
+17-009
+17-009
+17-009
 08-135
 96-40
+17-009
+17-009
+17-009
+17-009
+17-009
 09-65
 09-65
 96-40
@@ -1890,32 +2098,52 @@ BAG-Fundstelle
 96-40
 96-40
 05-50
+17-009
 05-50
+17-009
 08-132
+17-009
+17-009
+17-009
 09-65
+17-009
 00-128
 09-65
 09-65
-09-65
-00-128
-09-65
-00-128
-97-65
-09-65
-05-50
-97-100
-09-65
-09-65
-00-128
-10-84
-00-128
-09-65
-09-65
-10-84
 
-31
+33
 Element
+Art. 13 Abs. 1, b
+Art. 13 Abs. 1, b
+Art. 13 Abs. 1, e
+Art. 13 Abs. 1, f
+Art. 13 Abs. 1, h
+Art. 13 Abs. 1, i
+Art. 14 Abs. 1, b
+Art. 14 Abs. 1, c
+Art. 14 Abs. 1, d
+Art. 14 Abs. 1, d
+Art. 14 Abs. 2
+Art. 15 Abs. 1
+Art. 15 Abs. 3
+Art. 15 Abs. 3
+Art. 16 Abs. 1
+Art. 19
+Art. 22 Abs. 1
+Art. 22 Abs. 1
+Art. 22 Abs. 1, f
+Art. 22 Abs. 3
+Art. 22 Abs. 3
+Art. 22a
+Art. 23
+Art. 26 Abs. 2
+Art. 26 Abs. 3, d
+Art. 26 Abs. 3, h
+Art. 26 Abs. 3, i
+Art. 26 Abs. 3, i
 Art. 27
+Art. 27 Abs. 1
+Art. 27 Abs. 1, a
 Art. 29
 Art. 30
 Art. 31 Abs. 3
@@ -1930,15 +2158,40 @@ Art. 42 Abs. 1
 Art. 44 Abs. 1
 Art. 47
 Art. 47a
-Art. 48
-Art. 48 Abs. 3
-Art. 49
-Art. 50 Abs. 1
-Art. 50 Abs. 1
 
 725.1
 Beschluss
 28.01.2009
+09.06.2016
+06.09.2000
+09.06.2016
+09.06.2016
+28.01.2009
+09.06.2016
+09.06.2016
+06.09.2000
+09.06.2016
+09.06.2016
+09.06.2016
+18.06.1997
+28.01.2009
+09.06.2016
+25.11.2004
+29.10.1997
+28.01.2009
+28.01.2009
+06.09.2000
+09.06.2016
+09.06.2016
+09.06.2016
+26.01.2010
+06.09.2000
+28.01.2009
+28.01.2009
+26.01.2010
+28.01.2009
+09.06.2016
+09.06.2016
 28.01.2009
 28.01.2009
 28.01.2009
@@ -1953,14 +2206,39 @@ Beschluss
 29.04.1996
 28.01.2009
 28.01.2009
-25.11.2004
-25.11.2004
-25.11.2004
-25.11.2004
-14.12.2004
 
 Inkrafttreten
 01.09.2009
+01.04.2017
+01.01.2001
+01.04.2017
+01.04.2017
+01.09.2009
+01.04.2017
+01.04.2017
+01.01.2001
+01.04.2017
+01.04.2017
+01.04.2017
+01.09.1997
+01.09.2009
+01.04.2017
+01.08.2005
+01.01.1998
+01.09.2009
+01.09.2009
+01.01.2001
+01.04.2017
+01.04.2017
+01.04.2017
+01.01.2011
+01.01.2001
+01.09.2009
+01.09.2009
+01.01.2011
+01.09.2009
+01.04.2017
+01.04.2017
 01.09.2009
 01.09.2009
 01.09.2009
@@ -1975,13 +2253,38 @@ Inkrafttreten
 01.07.1996
 01.09.2009
 01.09.2009
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.01.2007
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
 geändert
 aufgehoben
 aufgehoben
@@ -1997,14 +2300,39 @@ geändert
 geändert
 geändert
 eingefügt
-Titel geändert
-aufgehoben
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
 09-65
+17-009
+00-128
+17-009
+17-009
+09-65
+17-009
+17-009
+00-128
+17-009
+17-009
+17-009
+97-65
+09-65
+17-009
+05-50
+97-100
+09-65
+09-65
+00-128
+17-009
+17-009
+17-009
+10-84
+00-128
+09-65
+09-65
+10-84
+09-65
+17-009
+17-009
 09-65
 09-65
 09-65
@@ -2019,8 +2347,45 @@ BAG-Fundstelle
 96-40
 09-65
 09-65
+
+725.1
+Element
+Art. 48
+Art. 48 Abs. 3
+Art. 49
+Art. 49 Abs. 1
+Art. 50 Abs. 1
+Art. 50 Abs. 1
+
+34
+Beschluss
+25.11.2004
+25.11.2004
+25.11.2004
+09.06.2016
+25.11.2004
+14.12.2004
+
+Inkrafttreten
+01.08.2005
+01.08.2005
+01.08.2005
+01.04.2017
+01.08.2005
+01.01.2007
+
+Änderung
+Titel geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
 05-50
 05-50
 05-50
+17-009
 05-50
 06-81 | 06-89
