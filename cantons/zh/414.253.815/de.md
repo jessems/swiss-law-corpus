@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.815"
 title: "Studienordnung für den Masterstudiengang Business Administration (Marketing, Public and Nonprofit Management und Health Economics and Healthcare Management) an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2015-11-01"
-source: "https://www.lexfind.ch/tolv/132472/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/132476/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23597"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ c.5 Health Economics and Healthcare Management.
 während sechs Jahren ab dem Semester ihres Erwerbs angerechnet. von Credits
 Die Studienleitung entscheidet über Ausnahmen.
 
-1. 1. 12 - 75
+1. 4. 17 - 96
 
 1
 
@@ -64,10 +64,14 @@ a. Bachelorabschluss einer staatlich anerkannten Universität oder
 Fachhochschule in Business Administration von 180 Credits mit
 mindestens guten Noten,
 b. gleichwertiger Hochschulabschluss aus einem verwandten Studiengang von 180 Credits.
-2 Die Studienleitung sorgt dafür, dass bei unzureichenden Vorkenntnissen für die Zulassung eine Nachqualifikation erfolgt. Sie entscheidet über die Gleichwertigkeit der Abschlüsse gemäss Abs. 1 lit. b.
-3 Für die Aufnahme in die Vertiefung Marketing müssen Marketingkenntnisse im Umfang von mindestens 8 Credits nachgewiesen werden.
-Für die Vertiefungen Public and Nonprofit Management und Health
-Economics and Healthcare Management kann die Aufnahme vom Nachweis weiterer 30 Credits abhängig gemacht werden.6
+2 Die Studienleitung entscheidet über die Gleichwertigkeit der
+Abschlüsse gemäss Abs. 1 lit. b.8
+3 Falls Studierende mit Vertiefung «Marketing» bei Studienbeginn
+noch keine vertieften Kenntnisse im Themenbereich «Marketing» besitzen, können Nachqualifikationen von bis zu 12 Credits verlangt werden. Für allgemeine betriebswirtschaftliche Grundlagenfächer kann
+eine Nachqualifikation von bis zu 30 Credits verlangt werden. Falls
+Studierende mit Vertiefungen «Public and Nonprofit Management»
+oder «Health Economics and Healthcare Management» bei Studienbeginn noch keine vertieften Kenntnisse in den betreffenden Themenbereichen besitzen, können Nachqualifikationen von bis zu 30 Credits
+verlangt werden.8
 4 Bewerberinnen und Bewerber müssen ausserdem
 a. nachweislich in der Lage sein, dem Unterricht in deutscher und
 englischer Sprache zu folgen,
@@ -84,15 +88,22 @@ a. Allgemeine Fachkompetenz,
 b. Vertiefungsrelevante Fachkompetenz,
 c. Hohe Motivation und Leistungsfähigkeit,
 d. Kommunikative Kompetenz in Englisch und Deutsch.
-3 Bewerberinnen und Bewerber haben die Eignungsabklärung bestanden, wenn zwei Kriterien gemäss Abs. 2 lit. a–d mit mindestens
-«gut» und ein weiteres Kriterium mit «sehr gut» bewertet werden.
-§ 9.4
 
 2
 
 Masterstudiengang Business Administration an der ZHAW
 
 414.253.815
+
+3 Bewerberinnen und Bewerber haben die Eignungsabklärung bestanden, wenn zwei Kriterien gemäss Abs. 2 lit. a–d mit mindestens
+«gut» und ein weiteres Kriterium mit «sehr gut» bewertet werden.
+
+§ 9.7 Personen, die an einer anderen Hochschule in einem inhalt- Endgültige
+lich entsprechenden Masterstudiengang endgültig abgewiesen wurden, Abweisung an
+anderen
+wird die Zulassung zum Studium in der entsprechenden Vertiefung einer
+Hochschule
+verweigert. Die Entscheidung liegt bei der Studienleitung.
 
 C. Module
 a.
@@ -128,19 +139,22 @@ Zeitpunkt der Nachbesserung.
 § 15. Von nicht bestandenen Modulen sind die nicht bestandenen Wiederholung
 von Modulen
 Leistungsnachweise zu wiederholen.
-§ 16. Mit der Masterarbeit kann begonnen werden, wenn 50 Cre- Masterarbeit
-dits erreicht sind.
-
-E. Studienabschluss und Masterdiplom
-§ 17. Das Masterstudium wird mit dem Titel «Master of Science Titel
-ZFH in Business Administration mit Vertiefung in [gewählte Vertiefung]» abgeschlossen.
-1. 1. 12 - 75
+1. 4. 17 - 96
 
 3
 
 414.253.815
+Masterarbeit
 
 Masterstudiengang Business Administration an der ZHAW
+
+§ 16. Mit der Masterarbeit kann begonnen werden, wenn 50 Credits erreicht sind.
+
+E. Studienabschluss und Masterdiplom
+Titel
+
+§ 17. Das Masterstudium wird mit dem Titel «Master of Science
+ZFH in Business Administration mit Vertiefung in [gewählte Vertiefung]» abgeschlossen.
 
 Abschluss des
 Studiums
@@ -179,6 +193,10 @@ Kraft seit 1. Januar 2012.
 seit 1. November 2015.
 6 Fassung gemäss B vom 30. April 2015 (OS 70, 426; ABl 2015-10-09). In Kraft
 seit 1. November 2015.
+7 Eingefügt durch B vom 3. November 2016 (OS 72, 115; ABl 2017-01-13). In
+Kraft seit 1. April 2017.
+8 Fassung gemäss B vom 3. November 2016 (OS 72, 115; ABl 2017-01-13). In
+Kraft seit 1. April 2017.
 2
 
 4
