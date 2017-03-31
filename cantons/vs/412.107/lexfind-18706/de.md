@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "412.107"
 title: "Beschluss betreffend die Kostenbeiträge, Gebühren und Ausgaben zulasten der Teilnehmer einer berufsorientierten Weiterbildung"
 lang: "de"
-version: "2016-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/412.107/versions/1254/show_as_json"
+version: "2017-04-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/412.107/versions/2309/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18706"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss<br>betreffend die Kostenbeiträge, Gebühren und Ausgaben zulasten der Teilnehmer einer berufsorientierten Weiterbildung
 
-vom 10.08.2016 (Stand 01.08.2016)
+vom 10.08.2016 (Stand 01.04.2017)
 
 Der Staatsrat des Kantons Wallis
 
@@ -53,7 +53,7 @@ beschliesst:
 
 ###### Art. 4 Beträge
 
-<sup>1</sup> Der Betrag für eine Lektion von 50 Minuten beläuft sich auf 20 Franken und beinhaltet die Anmeldegebühr respektive die Gebühr für Gasthörer, die Kostenbeiträge sowie die Materialausgaben.
+<sup>1</sup> Der Betrag für eine Lektion von 50 Minuten beläuft sich auf 30 Franken und beinhaltet die Anmeldegebühr respektive die Gebühr für Gasthörer, die Kostenbeiträge sowie die Materialausgaben. \*
 
 <sup>2</sup> Der Gesamtbetrag für die Weiterbildung ist auf dem Online-Anmeldeformular ersichtlich.
 
@@ -90,9 +90,11 @@ CSW BO/Abl. 34/2016
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 10.08.2016 | 01.08.2016 | Erlass | Erstfassung | BO/Abl. 34/2016 |
+| 05.04.2017 | 01.04.2017 | Art. 4 Abs. 1 | geändert | BO/Abl. 15/2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 10.08.2016 | 01.08.2016 | Erstfassung | BO/Abl. 34/2016 |
+| Art. 4 Abs. 1 | 05.04.2017 | 01.04.2017 | geändert | BO/Abl. 15/2017 |
