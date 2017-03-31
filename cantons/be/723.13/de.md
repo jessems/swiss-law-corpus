@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "723.13"
 title: "Dekret über das Normalbaureglement"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/107823/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/107827/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20376"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dekret
 über das Normalbaureglement * (NBRD)
-vom 10.02.1970 (Stand 01.09.2009)
+vom 10.02.1970 (Stand 01.04.2017)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 15, 16 und 111 Absatz 1 des Baugesetzes vom 7. Juni
@@ -187,7 +187,7 @@ BSG 704.1
 
 In den keiner Nutzungszone zugeordneten Gebieten (Hochgebirge, Fels, Geröllhalden) sind Bauvorhaben grundsätzlich nicht zugelassen. Vorbehalten bleiben Ausnahmebewilligungen gemäss Artikel 81 ff. des Baugesetzes.
 
-4 Bauweise und Ausnützung
+4 Bauweise und Mass der Nutzung *
 Art. 10 *
 Bauweise
 1
@@ -214,20 +214,21 @@ zulässigen Gebäudedimensionen und die Grenz- und Gebäudeabstände. *
 Art. 12 *
 Grenzabstand
 1
-Für Bauten, welche den gewachsenen Boden überragen, ist ein kleiner
-Grenzabstand von 3 Meter, auf der besonnten Längsseite ein grosser Grenzabstand von 6 Meter, einzuhalten. Kann die besonnte Längsseite nicht eindeutig ermittelt werden, wie bei annähernd quadratischen oder unregelmässigen
-Gebäuden und bei ost-west Orientierung der Wohn- und Arbeitsräume, so bestimmt die Baupolizeibehörde, für welche Seite der grosse Grenzabstand gilt.
+Für Bauten, die das massgebende Terrain überragen, ist ein kleiner Grenzabstand von 3 m, auf der besonnten Längsseite ein grosser Grenzabstand von
+6 m, einzuhalten. Kann die besonnte Längsseite nicht eindeutig ermittelt werden, wie bei annähernd quadratischen oder unregelmässigen Gebäuden und
+bei Ost-West-Orientierung der Wohn- und Arbeitsräume, so bestimmt die Baupolizeibehörde, für welche Seite, mit Ausnahme der Nordseite, der grosse
+Grenzabstand gilt. *
 2
 
-Der kleine Grenzabstand bezeichnet die zulässige kürzeste Entfernung der
-betreffenden Fassaden von der Grundstückgrenze. Der grosse Grenzabstand
-wird rechtwinklig zur massgebenden Längsfassade gemessen.
+Der grosse Grenzabstand wird rechtwinklig zur entsprechenden projizierten
+Fassadenlinie gemessen. *
 3
 
 Für eingeschossige Gebäude, die nicht für den Aufenthalt von Menschen oder
 Tieren bestimmt sind (unbewohnte Gebäude), genügt allseitig der kleine
-Grenzabstand. Für unbewohnte eingeschossige An- und Nebenbauten mit einer mittleren Gebäudehöhe bis zu 4 Meter und einer Grundfläche bis zu 60 m²
-gilt ein Grenzabstand von 2 Meter.
+Grenzabstand. Für unbewohnte eingeschossige An- und Kleinbauten mit einer
+mittleren Fassadenhöhe im Mittel aller Fassaden bis zu 4 Meter und einer
+Grundfläche bis zu 60 m² gilt ein Grenzabstand von 2 Meter. *
 
 4)
 
@@ -240,7 +241,12 @@ BSG 721.0
 4
 
 Vorspringende offene Bauteile wie Vordächer, Vortreppen, Balkone dürfen von
-der Umfassungsmauer aus gemessen höchstens 1,20 Meter in den Grenzabstand hineinragen.
+der Fassadenflucht aus gemessen höchstens 1,20 Meter in den Grenzabstand
+hineinragen. *
+5
+
+Gegenüber der Bauzonengrenze gelten die Grenzabstände gemäss Absatz 1.
+In Zonen für öffentliche Nutzungen gelten die Grenzabstände der angrenzenden Nutzungszonen. *
 Art. 13
 Gebäudeabstand
 1
@@ -248,15 +254,17 @@ Der Abstand zweier Gebäude muss wenigstens der Summe der beiden dazwischenliege
 Grundstück wird er berechnet, wie wenn eine Grenze zwischen ihnen läge.
 2
 
-Für An- und Nebenbauten im Sinne von Artikel 12 Absatz 3 gilt ein minimaler
-Gebäudeabstand von 2 Meter.
+Für An- und Kleinbauten im Sinne von Artikel 12 Absatz 3 gilt ein minimaler
+Gebäudeabstand von 2 Meter. *
 Art. 14
 Näherbau
 1
 Mit schriftlicher Zustimmung des Nachbars darf der Grenzabstand unterschritten werden, sofern der Gebäudeabstand gemäss Artikel 13 gewahrt bleibt.
 2
 
-An- und Nebenbauten im Sinne von Artikel 12 Absatz 3 können auf der Grenze zusammengebaut werden, wenn dadurch die höchstzulässige Gebäudelänge (Art. 10 Abs. 1) nicht überschritten wird. *
+An- und Kleinbauten im Sinne von Artikel 12 Absatz 3 können auf der Grenze
+zusammengebaut werden, wenn dadurch die höchstzulässige Gebäudelänge
+(Art. 10 Abs. 1) nicht überschritten wird. *
 Art. 15
 Abstände nach Ortsgebrauch
 1
@@ -268,7 +276,7 @@ Abstand von öffentlichen Strassen
 Für den Bauabstand zu öffentlichen Strassen und Plätzen und die innerhalb
 dieses Bauabstandes zulässigen Bauten und Bauteile gelten die Bestimmungen des Strassengesetzes vom 4. Juni 2008 (SG1)). *
 
-6 Gebäudehöhe, Dachausbau, Attikageschoss *
+6 Fassadenhöhe, Dachausbau, Attikageschoss *
 Art. 17 *
 
 1)
@@ -282,32 +290,29 @@ BSG 732.11
 6
 
 Art. 18 *
-Gebäudehöhe
+Fassadenhöhe *
 1
-Die Gebäudehöhe wird in der Fassadenmitte bestimmt. Sie wird gemessen
-vom gewachsenen Boden bis zur Schnittlinie zwischen der Fassadenflucht und
-der Oberkante des Dachsparrens, bei Flachdächern bis oberkant Brüstung.
-Giebelfelder und Abgrabungen für Garageneinfahrten sowie Attikageschosse
-nach den Vorschriften von Artikel 19 Absatz 2 werden nicht mitgerechnet.
+Es wird zwischen einer traufseitigen und einer giebelseitigen Fassadenhöhe
+unterschieden. Bei Flachdächern gilt einzig die traufseitige Fassadenhöhe; sie
+wird bei begehbaren Flachdächern bis oberkant Brüstung und bei nicht begehbaren Flachdächern bis oberkant Dachrand gemessen. *
 2
 
-Die Gebäudehöhe darf 7 Meter betragen und auf keiner Gebäudeseite überschritten sein. Vorbehalten bleibt Absatz 3.
+Die traufseitige Fassadenhöhe beträgt 7 m, die giebelseitige 10 m. Vorbehalten bleibt Absatz 3. *
 3
 
-Bei Bauten am Hang ist talseits eine Mehrhöhe von einem Meter gestattet.
-Als Hang gilt eine Neigung des gewachsenen Bodens, welche in der Falllinie
-gemessen innerhalb des Gebäudegrundrisses wenigstens zehn Prozent beträgt.
+Bei Bauten am Hang ist talseits eine Mehrhöhe von 1 m gestattet. Als Hang
+gilt eine Neigung des massgebenden Terrains, welche in der Falllinie gemessen innerhalb des Gebäudegrundrisses wenigstens zehn Prozent beträgt. *
 4
 
 Landwirtschaftliche und gewerbliche Silobauten und ähnliche Zweckbauten
-mit einer Grundfläche von nicht mehr als 60 m² dürfen bis zu 13 Meter hoch
-sein. Diese Höhe wird gemessen vom gewachsenen Boden bis zum höchsten
-Dachpunkt.
+mit einer Grundfläche von nicht mehr als 60 m² dürfen bis zu 13 m hoch sein.
+Diese Höhe wird gemessen vom massgebenden Terrain bis zum höchsten
+Dachpunkt. *
 Art. 19 *
 Dachausbau; Attikageschoss
 1
 Im Dachraum ist der Einbau von Wohn- und Arbeitsräumen gestattet. Dachaufbauten (Lukarnen und dgl.) und liegende Dachfenster dürfen insgesamt
-nicht mehr als einen Drittel der Fassadenbreite des obersten Geschosses ausmachen.
+nicht mehr als einen Drittel der Fassadenbreite des darunter liegenden Geschosses ausmachen. *
 2
 
 Wo das Flachdach zugelassen ist, kann ein Attikageschoss erstellt werden.
@@ -324,19 +329,18 @@ und das Orts- und Strassenbild einordnen.
 2
 
 An Orten mit traditioneller Bauweise sind ortsfremde Gebäude- und Dachformen untersagt. Dachneigung und Dachflächen sind den umliegenden Gebäuden anzupassen.
-
-7
-
-723.13
-
 3
 
 Zur äusseren Gestaltung der Gebäude dürfen nur Materialien und Farben verwendet werden, die im Orts- und im Strassenbild nicht störend auffallen. Die
 Wahl glänzender oder sonstwie auffälliger Bedachungsmaterialien ist verboten.
 4
 
-Für Reklamen und Anschriften gelten die Bestimmungen der Verordnung über
-die Aussen- und Strassenreklame.1)
+…*
+
+7
+
+723.13
+
 Art. 21
 Stellung der Gebäude
 1
@@ -353,7 +357,7 @@ sie den Bedürfnissen der Benützer entspricht. *
 2
 
 Für die Gestaltung der Aufenthaltsbereiche und von Spielplätzen gilt Artikel 15
-des Baugesetzes2). *
+des Baugesetzes1). *
 3
 
 Im Siedlungsgebiet sind Grundstückteile, die nicht für Bauzwecke beansprucht sind, in ortsüblicher Weise gärtnerisch zu gestalten, zu begrünen oder
@@ -362,23 +366,20 @@ zu bepflanzen. *
 
 Eine das herkömmliche Orts- oder Landschaftsbild verändernde Umgebungsgestaltung ist untersagt. *
 
-9 Abstellräume und Abstellplätze *
-Art. 23
-Grundsätze *
-1
-In Mehrfamilienhäusern sind den Bewohnern genügende Abstellräume (Reduits, abschliessbarer Estrich- oder Kellerteil) zur Verfügung zu stellen. Die Gesamtfläche soll für Ein- und Zweizimmerwohnungen wenigstens 5 m², für grössere Wohnungen wenigstens 7 m² betragen. In der Nähe des Hauseingangs
-sind ausserdem besondere witterungsgeschützte Abstellflächen für Kinderwagen, Fahrräder und dergleichen vorzusehen. *
-
 1)
-2)
 
-Aufgehoben per 31. 12. 2009; jetzt Dekret über das Baubewilligungsverfahren, BSG 725.1
 BSG 721.0
 
 723.13
 
 8
 
+9 Abstellräume und Abstellplätze *
+Art. 23
+Grundsätze *
+1
+In Mehrfamilienhäusern sind den Bewohnern genügende Abstellräume (Reduits, abschliessbarer Estrich- oder Kellerteil) zur Verfügung zu stellen. Die Gesamtfläche soll für Ein- und Zweizimmerwohnungen wenigstens 5 m², für grössere Wohnungen wenigstens 7 m² betragen. In der Nähe des Hauseingangs
+sind ausserdem besondere witterungsgeschützte Abstellflächen für Kinderwagen, Fahrräder und dergleichen vorzusehen. *
 2
 
 Die Pflicht zur Anlage von Abstellplätzen für Motorfahrzeuge und Zweiräder
@@ -387,7 +388,7 @@ richtet sich nach Artikel 16 und 17 des Baugesetzes 1). Die nachstehende Bestimm
 
 In verkehrsberuhigten oder verkehrsfreien Gebieten dürfen Parkplätze nur angelegt werden, soweit sie für Fahrzeuge benötigt werden, die nach der Verkehrsregelung und der strassenbaulichen Gestaltung zum Gebiet Zugang haben. *
 
-10 Zuständigkeit, Verfahren, Verantwortlichkeit
+10 Zuständigkeit und Verfahren *
 Art. 24
 Zuständigkeit
 1
@@ -400,16 +401,8 @@ Baugesuche und Gesuche um Ausnahmebewilligungen sind beim Gemeinderat einzureich
 
 Das Bewilligungsverfahren richtet sich nach den Bestimmungen des Baubewilligungsdekretes2).
 Art. 26 *
-Verantwortlichkeit; Strafen
-1
-Bauherr, Architekt, Ingenieur, Bauleiter und Bauunternehmer sind, jeder im
-Bereich seiner Tätigkeit, für die Befolgung der Bauvorschriften verantwortlich.
-2
 
-Widerhandlungen werden nach den Bestimmungen des Baugesetzes mit
-Busse von 1000 Franken bis 40'000 Franken bestraft. In schweren Fällen kann
-die Busse bis auf 100'000 Franken erhöht werden. In leichten Fällen beträgt die
-Busse 50 Franken bis 1000 Franken. *
+…
 
 11 Schlussbestimmung
 Art. 27
@@ -666,6 +659,24 @@ Beschluss
 28.01.2009
 28.01.2009
 28.01.2009
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
 
 723.13
 Inkrafttreten
@@ -675,6 +686,24 @@ Inkrafttreten
 01.09.2009
 01.09.2009
 01.09.2009
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
 
 Element
 Erlasstitel
@@ -683,6 +712,24 @@ Titel 6
 Art. 17
 Art. 18
 Art. 19
+Titel 4
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12 Abs. 3
+Art. 12 Abs. 4
+Art. 12 Abs. 5
+Art. 13 Abs. 2
+Art. 14 Abs. 2
+Titel 6
+Art. 18
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 18 Abs. 3
+Art. 18 Abs. 4
+Art. 19 Abs. 1
+Art. 20 Abs. 4
+Titel 10
+Art. 26
 
 Änderung
 geändert
@@ -691,6 +738,24 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
 
 BAG-Fundstelle
 09-66
@@ -699,6 +764,24 @@ BAG-Fundstelle
 09-66
 09-66
 09-66
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
 
 723.13
 
@@ -729,25 +812,25 @@ Art. 8 Abs. 2
 Art. 8 Abs. 3
 Art. 9
 Art. 9 Abs. 1
+Titel 4
 Art. 10
 Art. 11
 Art. 11 Abs. 1
 Art. 11 Abs. 2
 Art. 11 Abs. 3
 Art. 12
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12 Abs. 3
+Art. 12 Abs. 4
+Art. 12 Abs. 5
+Art. 13 Abs. 2
+Art. 14 Abs. 2
 Art. 14 Abs. 2
 Art. 16 Abs. 1
 Titel 6
+Titel 6
 Art. 17
-Art. 18
-Art. 19
-Art. 20
-Titel 8
-Art. 22 Abs. 1
-Art. 22 Abs. 2
-Art. 22 Abs. 3
-Art. 22 Abs. 4
-Titel 9
 
 Beschluss
 10.02.1970
@@ -773,25 +856,25 @@ Beschluss
 11.09.1984
 11.09.1984
 28.01.2009
+09.06.2016
 11.09.1984
 11.09.1984
 11.09.1984
 11.09.1984
 11.09.1984
 11.09.1984
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
 11.09.1984
+09.06.2016
 04.06.2008
 28.01.2009
+09.06.2016
 28.01.2009
-28.01.2009
-28.01.2009
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
-11.09.1984
 
 Inkrafttreten
 01.01.1971
@@ -817,25 +900,25 @@ Inkrafttreten
 01.01.1986
 01.01.1986
 01.09.2009
+01.04.2017
 01.01.1986
 01.01.1986
 01.01.1986
 01.01.1986
 01.01.1986
 01.01.1986
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
 01.01.1986
+01.04.2017
 01.01.2009
 01.09.2009
+01.04.2017
 01.09.2009
-01.09.2009
-01.09.2009
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
-01.01.1986
 
 Änderung
 Erstfassung
@@ -862,6 +945,7 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
 Titel geändert
 geändert
 aufgehoben
@@ -870,16 +954,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
 
 BAG-Fundstelle
 1970 d 11 | f 11
@@ -905,64 +988,154 @@ BAG-Fundstelle
 1984 d 129 | f 135
 1984 d 129 | f 135
 09-66
+17-009
 1984 d 129 | f 135
 1984 d 129 | f 135
 1984 d 129 | f 135
 1984 d 129 | f 135
 1984 d 129 | f 135
 1984 d 129 | f 135
+17-009
+17-009
+17-009
+17-009
+17-009
+17-009
 1984 d 129 | f 135
+17-009
 08-132
 09-66
+17-009
 09-66
-09-66
-09-66
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
-1984 d 129 | f 135
 
 13
 Element
+Art. 18
+Art. 18
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 18 Abs. 3
+Art. 18 Abs. 4
+Art. 19
+Art. 19 Abs. 1
+Art. 20
+Art. 20 Abs. 4
+Titel 8
+Art. 22 Abs. 1
+Art. 22 Abs. 2
+Art. 22 Abs. 3
+Art. 22 Abs. 4
+Titel 9
 Art. 23
 Art. 23 Abs. 1
 Art. 23 Abs. 2
 Art. 23 Abs. 3
+Titel 10
+Art. 26
 Art. 26
 Art. 26 Abs. 2
 
 723.13
 Beschluss
+28.01.2009
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+28.01.2009
+09.06.2016
+11.09.1984
+09.06.2016
 11.09.1984
 11.09.1984
 11.09.1984
 11.09.1984
 11.09.1984
+11.09.1984
+11.09.1984
+11.09.1984
+11.09.1984
+11.09.1984
+09.06.2016
+11.09.1984
+09.06.2016
 14.12.2004
 
 Inkrafttreten
+01.09.2009
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.09.2009
+01.04.2017
+01.01.1986
+01.04.2017
 01.01.1986
 01.01.1986
 01.01.1986
 01.01.1986
 01.01.1986
+01.01.1986
+01.01.1986
+01.01.1986
+01.01.1986
+01.01.1986
+01.04.2017
+01.01.1986
+01.04.2017
 01.01.2007
 
 Änderung
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
 Titel geändert
 geändert
 eingefügt
 eingefügt
 geändert
 geändert
+aufgehoben
+geändert
 
 BAG-Fundstelle
+09-66
+17-009
+17-009
+17-009
+17-009
+17-009
+09-66
+17-009
+1984 d 129 | f 135
+17-009
 1984 d 129 | f 135
 1984 d 129 | f 135
 1984 d 129 | f 135
 1984 d 129 | f 135
 1984 d 129 | f 135
+1984 d 129 | f 135
+1984 d 129 | f 135
+1984 d 129 | f 135
+1984 d 129 | f 135
+1984 d 129 | f 135
+17-009
+1984 d 129 | f 135
+17-009
 06-81 | 06-89
