@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.0"
 title: "Baugesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/108076/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/108134/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20386"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 721.0
 
 Baugesetz * (BauG)
-vom 09.06.1985 (Stand 01.01.2016)
+vom 09.06.1985 (Stand 01.04.2017)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -138,8 +138,8 @@ Ist die Nutzung der Bauzone nicht näher bezeichnet, so gilt sie als Zone gemisc
 gewerbliche und landwirtschaftliche Bauten und Anlagen zugelassen.
 3
 
-Vorbehalten bleiben die Nutzungsvorschriften des Bundes (Art. 15–17 RPG 1)
-und dieses Gesetzes (Art. 71–87).
+Vorbehalten bleiben die Nutzungsvorschriften des Bundes (Art. 15–17 des
+Bundesgesetzes vom 22. Juni 1979 über die Raumplanung [Raumplanungsgesetz, RPG]1)) und dieses Gesetzes (Art. 71–87). *
 Art. 5
 2 Gewässer, Wald, ungezontes Land *
 1
@@ -150,6 +150,15 @@ Die Umschreibung und die Nutzung des Waldes werden durch die Forstgesetzgebung b
 3
 
 In den keiner Nutzungszone zugeordneten Gebieten (Hochgebirge, Fels, Geröllhalden) sind Bauvorhaben grundsätzlich nicht zugelassen. Vorbehalten bleiben Ausnahmebewilligungen gemäss Artikel 81 ff.
+
+1)
+
+SR 700
+
+721.0
+
+4
+
 Art. 6 *
 Gefahrengebiete *
 1
@@ -159,14 +168,6 @@ keine Bauten und Anlagen errichtet oder erweitert werden, die dem Aufenthalt
 von Mensch und Tier dienen. Andere Bauten und Anlagen dürfen nur bewilligt
 werden, wenn sie auf eine Lage im Gefahrengebiet angewiesen und Menschen, Tiere und erhebliche Sachwerte nicht gefährdet sind. Umbauten und
 Zweckänderungen sind gestattet, wenn dadurch das Risiko vermindert wird.
-1)
-
-SR 700
-
-721.0
-
-4
-
 2
 
 In Gefahrengebieten mit mittlerer Gefährdung (blaue Gefahrengebiete) dürfen
@@ -201,12 +202,18 @@ wenn nötig bereits bei Baubeginn, genügend erschlossen sein wird.
 Die Erschliessung ist genügend, wenn
 
 a*
+b
 
 die Zufahrtsstrasse hinreichend nahe an Bauten und Anlagen heranführt
 und diese für Feuerwehr und Sanität gut erreichbar sind;
-b
 vorschriftsgemässe Einrichtungen zur Versorgung der Bauten und Anlagen mit Wasser und Energie und zur Beseitigung des Abwassers bestehen.
+
+5
+
+721.0
+
 3
+
 Die Erschliessungsanlagen müssen den Beanspruchungen gewachsen sein,
 die sich aus der Nutzung des Baugrundstücks und der weiteren Grundstücke
 ergeben können, denen sie nach der Planung zu dienen bestimmt sind.
@@ -215,11 +222,6 @@ ergeben können, denen sie nach der Planung zu dienen bestimmt sind.
 Benachbarte Grundeigentümer haben ihre Erschliessungsanlagen aufeinander abzustimmen und, soweit nötig, gemeinsam zu erstellen. Bei bahnnahen
 Industriegebieten sind genügend Anschlussmöglichkeiten an das Schienennetz
 offenzuhalten. Wo eine Überbauungsordnung (Art. 88 ff.) besteht oder vorgeschrieben ist, hat sich die Erschliessung nach ihr zu richten.
-
-5
-
-721.0
-
 Art. 8
 2 Nähere Vorschriften *
 1
@@ -239,6 +241,70 @@ die für besondere Fälle möglichen Erleichterungen oder geltenden strengeren A
 die Möglichkeit der etappenweisen Ausführung;
 die Verhältnisse bezüglich verkehrsberuhigter Strassen in Wohngebieten.
 
+1a Schutz des Kulturlands *
+Art. 8a *
+Landwirtschaftliche Nutzflächen
+1
+Die landwirtschaftlichen Nutzflächen sind zu schonen.
+2
+
+Sie dürfen nur eingezont oder für andere bodenverändernde Nutzungen beansprucht werden, sofern
+a
+b
+
+der damit verfolgte Zweck ohne die Beanspruchung von landwirtschaftlichen Nutzflächen nicht sinnvoll erreicht werden kann und
+durch eine kompakte Anordnung des Siedlungsgebiets, eine flächensparende Anordnung von Bauten und Anlagen in hoher Qualität, eine besonders hohe Nutzungsdichte sowie eine dem Raumtyp entsprechende, gute
+Erschliessung mit dem öffentlichen Verkehr sichergestellt ist, dass die beanspruchten Flächen nach dem Stand der Erkenntnisse optimal genutzt
+werden.
+
+721.0
+
+6
+
+Art. 8b *
+Fruchtfolgeflächen
+1
+Der Mindestumfang an Fruchtfolgeflächen nach den Vorgaben des Bundes ist
+dauernd zu erhalten.
+2
+
+Fruchtfolgeflächen dürfen unter den im Bundesrecht festgelegten Voraussetzungen eingezont werden.
+3
+
+Sie dürfen für andere bodenverändernde Nutzungen beansprucht werden, sofern
+a
+
+der damit verfolgte Zweck ohne die Beanspruchung von Fruchtfolgeflächen nicht sinnvoll erreicht werden kann und
+b
+durch eine kompakte Anordnung des Siedlungsgebiets, eine flächensparende Anordnung von Bauten und Anlagen in hoher Qualität, eine besonders hohe Nutzungsdichte sowie eine dem Raumtyp entsprechende, gute
+Erschliessung mit dem öffentlichen Verkehr sichergestellt ist, dass die beanspruchten Flächen nach dem Stand der Erkenntnisse optimal genutzt
+werden.
+4
+Eingezonte oder durch andere bodenverändernde Nutzungen beanspruchte
+Fruchtfolgeflächen sind zu kompensieren. Von der Kompensation wird abgesehen, sofern
+a
+
+die Beanspruchung in Erfüllung einer gesetzlich vorgeschriebenen Aufgabe erfolgt oder für die Umsetzung eines im kantonalen Richtplan bezeichneten Vorhabens erforderlich ist,
+b
+eine in der Landwirtschaftszone zonenkonforme Baute oder Anlage realisiert wird oder
+c
+die Beanspruchung für ein Materialabbau- oder Deponievorhaben für eine
+Dauer von höchstens 30 Jahren erfolgt.
+5
+Die Kompensation erfolgt durch Auszonung, Erhebung von nicht inventarisierten Fruchtfolgeflächen oder Bodenaufwertung gleichwertiger Flächen, wobei
+Biodiversitätsförderflächen durch Flächen gleicher ökologischer Qualität oder
+Funktion zu ersetzen sind.
+Art. 8c *
+Verwendung von unverschmutztem Bodenaushub
+1
+Unverschmutzter Bodenaushub ist für die Aufwertung und Rekultivierung des
+Kulturlands zu verwenden, wenn dies ökologisch sinnvoll, technisch möglich
+und wirtschaftlich zumutbar ist.
+
+7
+
+721.0
+
 1.2 Einordnung und Gestaltung
 Art. 9
 
@@ -256,34 +322,54 @@ Auflagen verfügt oder Projektänderungen verlangt werden.
 
 Die Gemeinden können nähere Vorschriften erlassen. *
 
-Art. 10 *
+Art. 9a *
 2 Besonderer Landschaftsschutz
 1
 In besonderem Masse ist Rücksicht zu nehmen auf
 a
 b
 
-Seen, Flüsse, natürliche Bachläufe und ihre Ufer;
+Seen, Flüsse, natürliche Bachläufe und ihre Ufer,
 besonders schöne oder kulturgeschichtlich wertvolle Landschaften sowie
-bedeutende öffentliche Aussichtspunkte;
+bedeutende öffentliche Aussichtspunkte,
 c
 für die Landschaft oder Siedlung charakteristische Baumbestände und
-Gehölze;
+Gehölze,
 d
-Naturschutzobjekte und für die Tier- und Pflanzenwelt wichtige Lebensräume, wie Waldränder, Feuchtgebiete und dergleichen;
+Naturschutzobjekte und für die Tier- und Pflanzenwelt wichtige Lebensräume, wie Waldränder, Feuchtgebiete und dergleichen,
 e
 geschichtliche und archäologische Stätten, Fundstellen und Ruinen.
 2
 Die Gemeinden können nähere Vorschriften erlassen.
+Art. 10 *
+3 Kommission zur Pflege der Orts- und Landschaftsbilder *
+1
+Der Regierungsrat setzt eine aus Fachleuten zusammengesetzte Kommission
+zur Pflege der Orts- und Landschaftsbilder (OLK) ein. *
+a* …
+b* …
+c* …
+d* …
+e* …
+2
+Die OLK beurteilt zuhanden der Baubewilligungsbehörde prägende Bauvorhaben aus Sicht des Ortsbilds- und Landschaftsschutzes. Die Interessenabwägung obliegt der Baubewilligungsbehörde. *
 
 721.0
 
-6
+8
 
+3
+
+Die OLK berät kantonale Organe und nimmt in Planungs-, Konzessions- und
+Rechtsmittelverfahren Stellung zu Fragen des Ortsbild- und Landschaftsschutzes. *
+4
+
+Sie berät Bauherrschaften und Projektverfasserinnen und -verfasser im Rahmen der Beurteilung von prägenden Bauvorhaben gemäss Absatz 2, wenn sie
+von diesen beigezogen wird. *
 Art. 10a *
 
-3 Baudenkmäler
-3.1 Begriffe
+4 Baudenkmäler
+4.1 Begriffe *
 1
 Baudenkmäler sind herausragende Objekte und Ensembles von kulturellem,
 historischem oder ästhetischem Wert. Dazu gehören namentlich Ortsbilder,
@@ -297,63 +383,79 @@ bewahrt werden sollen.
 
 Sie sind erhaltenswert, wenn sie wegen ihrer ansprechenden architektonischen Qualität oder ihrer charakteristischen Eigenschaften geschont werden
 sollen.
-Art. 10b * 3.2 Schutz und Erhaltung
+Art. 10b * 4.2 Schutz und Erhaltung *
 1
 Baudenkmäler können nach den Bedürfnissen des heutigen Lebens und
 Wohnens für bisherige oder passende neue Zwecke genutzt und unter Berücksichtigung ihres Wertes verändert werden. Sie dürfen durch Veränderungen in
 ihrer Umgebung nicht beeinträchtigt werden.
 2
 
-Schützenswerte Baudenkmäler dürfen nicht abgebrochen werden. Innere
-Bauteile, Raumstrukturen und feste Ausstattungen sind ihrer Bedeutung entsprechend zu erhalten.
+Schützenswerte Baudenkmäler dürfen grundsätzlich nicht abgebrochen werden. Innere Bauteile, Raumstrukturen und feste Ausstattungen sind ihrer Bedeutung entsprechend zu erhalten, sofern dies für den Schutzzweck erforderlich und für die Eigentümerin oder den Eigentümer zumutbar ist. *
 3
 
 Erhaltenswerte Baudenkmäler sind in ihrem äusseren Bestand und mit ihren
-Raumstrukturen zu bewahren. Ein Abbruch ist zulässig, wenn die Erhaltung unverhältnismässig ist; im Falle einer Neubaute ist das Baudenkmal durch ein gestalterisch ebenbürtiges Objekt zu ersetzen.
+bedeutenden Raumstrukturen zu bewahren. Ein Abbruch ist zulässig, wenn die
+Erhaltung unverhältnismässig ist; im Falle einer Neubaute ist das Baudenkmal
+durch ein gestalterisch ebenbürtiges Objekt zu ersetzen. *
 4
 
 Im Baubewilligungsverfahren sind die zur Abwehr von Gefährdungen erforderlichen Bedingungen und Auflagen festzusetzen; es können Projektänderungen
 verlangt, soweit nötig Baubeschränkungen verfügt oder der Bauabschlag verfügt werden.
+
+9
+
+721.0
+
 5
 
 Der Schutz von Baudenkmälern, die aufgrund besonderer Gesetzgebung in
 Inventaren des Bundes oder Verzeichnissen des Kantons aufgeführt sind, wird
 durch jene Gesetzgebung umschrieben.
+6
 
-7
-
-721.0
-
-Art. 10c * 4 Verfahren
+Baudenkmäler können mit einem ausreichenden winterlichen Wärmeschutz
+versehen werden, sofern sie dadurch nicht wesentlich beeinträchtigt werden. *
+Art. 10c * 5 Verfahren *
 1
-Betreffen Planungen und Bewilligungsverfahren archäologische Objekte gemäss Artikel 10 Buchstabe e, schützenswerte Baudenkmäler oder erhaltenswerte Baudenkmäler, die in einem Ortsbildschutzperimeter liegen oder Bestandteil einer im Bauinventar aufgenommenen Baugruppe sind, ist die zuständige kantonale Fachstelle in jedem Fall in das Verfahren einzubeziehen.
+Betreffen Planungen und Bewilligungsverfahren archäologische Objekte gemäss Artikel 9a Absatz 1 Buchstabe e, schützenswerte Baudenkmäler oder erhaltenswerte Baudenkmäler, die Bestandteil einer im Bauinventar aufgenommenen Baugruppe sind, ist die zuständige kantonale Fachstelle in jedem Fall in
+das Verfahren einzubeziehen. Sind keine solchen Objekte oder Baudenkmäler
+betroffen, genügt der Einbezug der Gemeinden. *
 2
 
-Sind erhaltenswerte Baudenkmäler betroffen, die nicht in einem Ortsbildschutzperimeter liegen oder nicht Bestandteil einer im Bauinventar aufgenommenen Baugruppe sind, genügt der Einbezug der Gemeinden.
+…*
+
 Art. 10d *
 
-5 Inventare
-5.1 Gegenstand, Verfahren
+6 Inventare
+6.1 Gegenstand, Verfahren *
 1
 Inventare sind zu erstellen über
 a
 
 die schützenswerten und die erhaltenswerten Baudenkmäler gemäss Artikel 10a und 10b (Bauinventar),
-b
-geschichtliche und archäologische Stätten, Fundstellen und Ruinen gemäss Artikel 10 Absatz 1 Buchstabe e (archäologisches Inventar),
-c
-alle übrigen Objekte des besonderen Landschaftsschutzes gemäss Artikel
-10.
+b * geschichtliche und archäologische Stätten, Fundstellen und Ruinen gemäss Artikel 9a Absatz 1 Buchstabe e (archäologisches Inventar),
+c * die übrigen Objekte des besonderen Landschaftsschutzes gemäss Artikel
+9a, mit Ausnahme der besonders schönen Landschaften.
 2
 Der Grundeigentümer kann im Nutzungsplanverfahren (Art. 64a) oder, wenn
 seit Errichtung des Inventars kein solches durchgeführt worden ist, im Baubewilligungsverfahren den Nachweis verlangen, dass ein Inventar richtig ist.
+2a
+
+Der Bestand der schützenswerten und der erhaltenswerten Baudenkmäler im
+Bauinventar darf sieben Prozent des Gesamtgebäudebestandes des Kantons
+nicht überschreiten. *
 3
 
 Der Regierungsrat regelt durch Verordnung das Verfahren der Inventarisierung.
-Art. 10e * 5.2 Bauinventar
+Art. 10e * 6.2 Bauinventar *
 1
 Die Aufnahme der schützenswerten und der erhaltenswerten Baudenkmäler
 in das Bauinventar ist Voraussetzung für den Schutz nach Artikel 10b.
+
+721.0
+
+10
+
 2
 
 Ergänzungen eines bestehenden Bauinventars, die ausserhalb einer Gesamtrevision und weniger als sechs Monate vor dem Einreichen eines Baugesuchs
@@ -361,12 +463,7 @@ vorgenommen worden sind, berühren das betreffende Bauvorhaben nicht.
 3
 
 Vorbehalten bleibt die Ergänzung eines Bauinventars im Falle von Entdeckungen nach Artikel 10f.
-
-721.0
-
-8
-
-Art. 10f * 6 Entdeckungen
+Art. 10f * 7 Entdeckungen *
 1
 Treten, namentlich im Zuge von Arbeiten an Bauten oder im Erdreich, bisher
 unbekannte Bauteile oder Ausstattungen (Malereien, Täfer, Decken, skulptierte
@@ -399,6 +496,15 @@ Landeanlagen, Bootsanbindestellen, Trockenplätze für Boote, Schiffsbojen sowie
 
 Das Gesetz über See- und Flussufer 1) sowie die Vorschriften der besonderen
 Gesetzgebung und der Gemeinden bleiben vorbehalten.
+
+1)
+
+BSG 704.1
+
+11
+
+721.0
+
 Art. 12
 Bauabstände
 1
@@ -408,25 +514,15 @@ hinausgehen.
 
 Für die gegenüber Nachbargrundstücken und gegenüber anderen Bauten
 und Anlagen einzuhaltenden Grenz- und Gebäudeabstände sind die Vorschriften der Gemeinden massgebend.
-
-1)
-
-BSG 704.1
-
-9
-
-721.0
-
 3
 
 Die Abstände gegenüber Strassen richten sich nach dem Strassengesetz
-vom 4. Juni 20081) und den gestützt darauf erlassenen Gemeindevorschriften,
-jene gegenüber Gewässern nach dem Wasserbaugesetz2) und jene gegenüber
-Wald nach der Forstgesetzgebung. *
+vom 4. Juni 2008 (SG)1) und den gestützt darauf erlassenen Gemeindevorschriften, jene gegenüber Gewässern nach dem Wasserbaugesetz 2) und jene
+gegenüber Wald nach der Forstgesetzgebung. *
 4
 
 Vorbehalten bleiben besondere Abstandsvorschriften eidgenössischer und
-anderer kantonaler Gesetze sowie die Baulinien (Art. 90 und 91).
+anderer kantonaler Gesetze, die Baulinien (Art. 96a und 96b) und der Baubereich (Art. 96c). *
 Art. 13
 Bauweise und Baugestaltung
 1
@@ -452,10 +548,21 @@ Die Gemeinden können nähere Vorschriften über die Umgebungsgestaltung
 aufstellen. Sie können insbesondere
 a
 b
-c
+
+1)
+2)
 
 einen angemessenen Anteil begrünter Flächen verlangen;
 die Anpflanzung, Erhaltung und Pflege von Bäumen und Hecken vorschreiben oder im Interesse der zonengemässen Nutzung einschränken;
+
+BSG 732.11
+BSG 751.11
+
+721.0
+c
+
+12
+
 eine das herkömmliche Orts- oder Landschaftsbild verändernde Landschafts- und Umgebungsgestaltung untersagen.
 
 Art. 15
@@ -463,18 +570,7 @@ Aufenthaltsbereiche und Spielplätze; Abstellräume
 1
 Beim Bau von Mehrfamilienhäusern hat der Bauherr Abstellräume und im
 Freien Aufenthaltsbereiche für die Bewohner, insbesondere Kinderspielplätze,
-zu schaffen.
-
-1)
-2)
-
-BSG 732.11
-BSG 751.11
-
-721.0
-
-10
-
+zu schaffen. *
 2
 
 In Wohnsiedlungen, die aufgrund eines einheitlichen Projektes oder einer
@@ -482,10 +578,13 @@ In Wohnsiedlungen, die aufgrund eines einheitlichen Projektes oder einer
 Spielfläche vorzusehen; ihr Bestand und Unterhalt müssen gesichert sein.
 3
 
-Solange bei Mehrfamilienhäusern und Wohnsiedlungen genügende Aufenthaltsbereiche und Spielplätze fehlen, dürfen auf den betreffenden Grundstücken als solche dienende Flächen dieser Verwendung nicht durch Umgestaltung oder Überbauung entzogen werden.
+Solange bei Mehrfamilienhäusern und Wohnsiedlungen genügende Aufenthaltsbereiche und Spielplätze fehlen, dürfen auf den betreffenden Grundstücken als solche dienende Flächen dieser Verwendung nicht durch Umgestaltung oder Überbauung entzogen werden. *
 4
 
-Die Gemeinden können vorschreiben, dass beim Bau von Mehrfamilienhaussiedlungen ein angemessener Teil der Spiel- und Aufenthaltsbereiche wetterunabhängig zu gestalten ist.
+Die Gemeinden können vorschreiben, dass beim Bau von Mehrfamilienhaussiedlungen ein angemessener Teil der Spiel- und Aufenthaltsbereiche wetterunabhängig zu gestalten ist. *
+5
+
+Die Bauherrschaft kann von der Erstellung von Kinderspielplätzen und grösseren Spielflächen befreit werden, wenn in der Nähe des Baugrundstücks genügende und gut erreichbare Kinderspielplätze und grössere Spielflächen gesichert sind. *
 Art. 16
 
 Abstellplätze für Motorfahrzeuge und Fahrräder
@@ -502,6 +601,11 @@ die Verhältnisse erfordern und erlauben und die Kosten zumutbar sind.
 
 Wohnhygienisch oder für das Orts- oder Landschaftsbild wertvolle Bäume,
 Vorgärten, Innenhöfe und dergleichen dürfen nicht zur Anlage von Abstellplätzen beseitigt beziehungsweise beansprucht werden.
+
+13
+
+721.0
+
 Art. 17
 2 Ausreichende Parkfläche
 1
@@ -517,10 +621,6 @@ Für die Bemessung der Parkfläche sind namentlich zu berücksichtigen
 die Möglichkeit der Benützung öffentlicher Verkehrsmittel und deren Anteil
 am örtlichen Gesamtverkehr;
 die Möglichkeit der Verwendung derselben Parkfläche für zeitlich auseinanderliegende Parkbedürfnisse verschiedener Betriebe oder Betriebszweige.
-
-11
-
-721.0
 
 Art. 18
 3 Gemeindevorschriften
@@ -554,59 +654,80 @@ Anlagen»), dürfen nur aufgrund einer Überbauungsordnung (Art. 88 ff.) bewilli
 werden.
 2
 
-Als besondere Bauten und Anlagen gelten im Rahmen der näheren Bestimmungen von Artikel 20 Hochhäuser, höhere Häuser, Einkaufszentren, Lagerund Abstellplätze, ferner die weiteren vom Regierungsrat aufgrund von Absatz
-1 bezeichneten Bauvorhaben.
+Als besondere Bauten und Anlagen gelten im Rahmen der näheren Bestimmungen von Artikel 20 Hochhäuser und Detailhandelseinrichtungen, ferner die
+weiteren vom Regierungsrat aufgrund von Absatz 1 bezeichneten Bauvorhaben. *
+
+721.0
+
+14
+
 3
 
 Der Grundeigentümer, der ein Bauvorhaben der vorgenannten Art ausführen
 will, kann verlangen, dass die für sein Vorhaben erforderliche Überbauungsordnung den Stimmberechtigten zum Entscheid vorgelegt wird; in Gemeinden mit
 Grossem Gemeinderat oder Stadtrat entscheidet dieser über die Vorlage an die
 Stimmberechtigten.
+3a
+
+Für Hochhausprojekte müssen die städtebauliche und verkehrstechnische
+Verträglichkeit innerhalb eines regionalen Betrachtungsperimeters sowie ihr
+Bezug zum öffentlichen Raum nachgewiesen werden. *
+3b
+
+Hochhäuser sind architektonisch besonders sorgfältig zu gestalten. *
+
+4
+
+Besondere Bauten und Anlagen sind mehrgeschossig auszuführen. *
+
+5
+
+Parkplätze sind ins Gebäudeinnere zu integrieren. *
+
+6
+
+Wenn besondere Verhältnisse es rechtfertigen und keine öffentlichen Interessen beeinträchtigt werden, kann von den Bestimmungen in den Absätzen 4 und
+5 abgewichen werden. *
 Art. 20
 2 Nähere Bestimmungen
 1
-Hochhäuser sind
-a
-b
+Hochhäuser sind Gebäude mit einer Gesamthöhe von mehr als 30 m. *
+a* …
+b* …
+2
+…*
+3
 
-Gebäude mit mehr als acht über der mittleren Höhe des fertigen Terrains
-liegenden Geschossen sowie
-Gebäude, die höher sind als 30 m.
+Detailhandelseinrichtungen gelten als besondere Bauten und Anlagen, wenn
+ihre Geschossfläche ausserhalb von Geschäftsgebieten grösser als 1000 m²
+ist. Nicht angerechnet werden die unterirdischen Flächen für das Parkieren von
+Fahrzeugen. Unter «Geschäftsgebiet» werden die in den Nutzungsplänen (Art.
+57 Abs. 2) ausgeschiedenen Geschäftszonen und Kernzonen verstanden sowie bestehende Orts- und Quartierzentren, soweit diese bereits überwiegend
+mit Dienstleistungsbetrieben belegt sind. *
+4
+
+Keiner Überbauungsordnung bedürfen
+
+a*
+b*
+c
+d*
+e*
+
+Bauvorhaben im Sinne von Artikel 19 Absatz 2, wenn sie gemäss Grundordnung zulässig sind,
+…
+Turmbauten wie Kirchtürme, Wassertürme, öffentliche Aussichtstürme sowie Hochkamine, Masten und dergleichen;
+…
+…
+
+15
 
 721.0
 
-12
-
-2
-
-Höhere Häuser sind Gebäude, welche die Maximalhöhe der nächsthöheren
-Zone überschreiten oder die höher sind, als die Grundordnung für die Zone
-höchster Nutzung zulässt (Industriezonen und Zonen mit Planungspflicht ausgenommen).
-3
-
-Einkaufszentren bedürfen einer Überbauungsordnung, wenn sie in Geschäftsgebieten die für das Baugrundstück vorgeschriebenen baupolizeilichen Masse
-(Gebäudedimensionen, Ausnützung, Gewerbeanteil) überschreiten oder ausserhalb von Geschäftsgebieten eine Verkaufsfläche von über 500 m² aufweisen. Unter «Geschäftsgebiet» sind die in den Nutzungsplänen (Art. 57 Abs. 2)
-ausgeschiedenen Geschäftszonen und Kernzonen verstanden sowie bestehende Orts- und Quartierzentren, soweit diese bereits überwiegend mit Dienstleistungsbetrieben belegt sind. Das Nähere bestimmt die Verordnung des Regierungsrates.
-4
-
-a
-b
-c
-d
-e
-
-Keiner Überbauungsordnung bedürfen
-Bauvorhaben im Sinne von Artikel 19 Absatz 2, wenn sie in der Grundordnung vorgesehen sind;
-Einkaufszentren, die nicht unter Absatz 3 fallen;
-Turmbauten wie Kirchtürme, Wassertürme, öffentliche Aussichtstürme sowie Hochkamine, Masten und dergleichen;
-Industriebauten in Industriezonen, gewerbliche Zweckbauten in reinen
-Gewerbezonen sowie landwirtschaftliche Zweckbauten, sofern diese Bauten nicht höher sind als 30 m;
-Lager- und Abstellplätze in Industriezonen (unbeschränkt), ausserhalb
-von Industriezonen bis zu 5000 m² Grundfläche.
-
 1.3 Konstruktion, Betrieb und Unterhalt
+1.3.1 Sicherheit und Gesundheit *
 Art. 21
-Sicherheit und Gesundheit
+Allgemeines *
 1
 Bauten und Anlagen sind so zu erstellen, zu betreiben und zu unterhalten,
 dass weder Personen noch Sachen gefährdet werden.
@@ -618,61 +739,44 @@ den gesundheitlichen Anforderungen genügen.
 
 Für die Arbeitnehmerunterkünfte, die Verpflegung am Arbeitsplatz, die Bauplatzeinrichtungen und alle Bauvorgänge sind die Anforderungen der Hygiene
 und der Unfallverhütung zu beachten.
-
-13
-
-721.0
-
-Art. 22
-
-Vorkehren für Behinderte
-1 Im allgemeinen
+Art. 21a * Erdbebensicherheit bei neuen Bauten und Anlagen
 1
-Bauten und Anlagen sind nach Möglichkeit so zu gestalten, dass ihre Benützung auch den Behinderten offensteht. Die Justiz-, Gemeinde- und Kirchendirektion gibt darüber Empfehlungen heraus. *
+Bauten und Anlagen sind nach den Anforderungen an die Erdbebensicherheit
+der anerkannten Regeln der Technik zu erstellen und zu unterhalten. Das Nähere bestimmt das Baubewilligungsdekret (BewD).
+
+1.3.2 Hindernisfreies Bauen *
+Art. 22
+*
+1
+Öffentlich zugängliche Bauten und Anlagen, Gebäude mit mehr als 50
+Arbeitsplätzen und Gebäude mit mehr als vier Wohnungen müssen für Menschen mit Behinderung zugänglich und benutzbar sein. *
 2
 
-Zu industriellen und grösseren gewerblichen Bauten und Anlagen ist ein rollstuhlgängiger Zugang zu erstellen. Zu Mehrfamilienhäusern ist ein rollstuhlgängiger Zugang vorzusehen, sofern dadurch nicht unverhältnismässige Kosten
-entstehen.
+Das Innere von Gebäuden mit mehr als vier Wohnungen ist so zu gestalten,
+dass es mit geringem baulichen Aufwand an die Bedürfnisse von Menschen mit
+Behinderung angepasst werden kann. *
 3
 
-In Gebäuden mit vier oder mehr Stockwerken ist ein Lift einzubauen. Als
-Stockwerk zählen das Geschoss mit dem Hauseingang und die darüberliegenden Vollgeschosse.
+Die Absätze 1 und 2 gelten, soweit keine überwiegenden Interessen, insbesondere solche des Ortsbild- und des Denkmalschutzes, entgegenstehen und
+bei Erneuerungen zudem keine unverhältnismässigen Kosten entstehen. *
 4
 
-Eine Kabine von Personenliften muss für Rollstuhlbenützer geeignet und auf
-der Höhe des Hauseingangs und auf allen Vollgeschossebenen zugänglich
-sein.
-Art. 23
-2 Bauten und Anlagen mit Publikumsverkehr
+…*
+
+Art. 23 *
+
+…
+
+1.3.3 Immissionen, Umweltschutz und Materialabbau *
+Art. 24
+Immissionen, Umweltschutz *
 1
-Für Gebäude mit erheblichem Publikumsverkehr (Verwaltungsgebäude, grössere Geschäftshäuser, Gastgewerbebetriebe, Kinos, Theater, Museen, Schulen, Spitäler, Heime, Kirchen und dgl.) gelten folgende Vorschriften:
-a
-
-Der Zugang von der Strasse zu den Publikumsräumen (Verhandlungsund Veranstaltungslokale, Verkaufs- und Bedienungsräume, Aufenthaltsräume, Autoeinstellhallen und dgl.) ist rollstuhlgängig zu gestalten.
-b
-Es sind Abstellplätze für die Motorfahrzeuge der Behinderten vorzusehen
-und als solche zu bezeichnen.
-c
-Bei der baulichen Gestaltung der für das Publikum bestimmten Gebäudeteile ist auf die Bedürfnisse behinderter Gebäudebenützer Rücksicht zu
-nehmen.
-2
-Der Allgemeinheit zur Verfügung stehende Bauten und Anlagen für Sport,
-Spiel und Erholung sind so zu gestalten, dass sie für Behinderte zugänglich
-und benützbar sind.
-3
-
-Bestehende Bauten und Anlagen sind bei ihrer Erneuerung oder bei wesentlichen Umbauten entsprechend anzupassen, sofern nicht unverhältnismässige
-Kosten entstehen und keine überwiegenden Interessen, insbesondere solche
-des Ortsbildschutzes und der Denkmalpflege, entgegenstehen.
+Bauten und Anlagen dürfen nicht zu Einwirkungen auf die Nachbarschaft führen, die der Zonenordnung widersprechen.
 
 721.0
 
-14
+16
 
-Art. 24
-Immissionen, Umweltschutz
-1
-Bauten und Anlagen dürfen nicht zu Einwirkungen auf die Nachbarschaft führen, die der Zonenordnung widersprechen.
 2
 
 Im Grenzbereich gegenüber Wohnzonen ist auf diese Rücksicht zu nehmen.
@@ -684,14 +788,25 @@ In Immissionsgebieten (Art. 87) dürfen Wohnungen und immissionsempfindliche Bau
 
 Weitergehende Bestimmungen der Umweltschutzgesetzgebung bleiben vorbehalten.
 Art. 25
-Energierechtliche Bauvorschriften
+Materialabbau *
 1
-Bauten und Anlagen sind nach den Vorschriften der Energiegesetzgebung zu
-gestalten, zu betreiben und zu unterhalten.
+Materialabbaustellen sind so zu erstellen und zu betreiben, dass sie Raum
+und Umwelt möglichst wenig beeinträchtigen. *
 2
 
-Der Regierungsrat berücksichtigt beim Erlass von Konstruktions- und
-Betriebsvorschriften der Baugesetzgebung die Anliegen der Energiegesetzgebung.
+Sie sind möglichst fortlaufend der natürlichen Umgebung anzugleichen und
+spätestens ein Jahr nach Beendigung der Auffüllung zu rekultivieren. Kleine
+ökologisch wertvolle Flächen können von dieser Rekultivierungspflicht befreit
+werden. *
+3
+
+Die Betreiberinnen und Betreiber von Materialabbaustellen sind verpflichtet,
+Abgeberinnen und Abgeber von Auffüllmaterial aus der Region gleich zu behandeln und ihnen Zugang zum betreffenden Gelände und die Möglichkeit zur
+Ablagerung zu gewähren, soweit dazu Kapazitäten verfügbar sind. *
+4
+
+Sie informieren die zuständige kantonale Stelle regelmässig über den Stand
+des Abbaus und der Wiederauffüllung. *
 
 1.4 Ausnahmen
 Art. 26
@@ -708,9 +823,9 @@ verletzen, es sei denn, die Beeinträchtigung könne durch Entschädigung vollwe
 3
 
 Für Ausnahmen von den Nutzungsvorschriften, die ausserhalb der Bauzone
-gelten, sind die Artikel 81–83 massgebend.
+gelten, sind die Artikel 81–84a massgebend. *
 
-15
+17
 
 721.0
 
@@ -746,7 +861,7 @@ Die Bewilligung kann jederzeit entschädigungslos widerrufen werden.
 3
 
 Für die ausnahmsweise Bewilligung von Kleinbauten ausserhalb der Bauzone
-gelten die Artikel 81–84. Die Forstgesetzgebung bleibt vorbehalten.
+gelten die Artikel 81–84a. Die Forstgesetzgebung bleibt vorbehalten. *
 Art. 29
 Nebenbestimmungen und Anmerkungen im Grundbuch
 1
@@ -764,7 +879,7 @@ im Enteignungsfall keine Entschädigung geleistet wird;
 
 721.0
 
-16
+18
 
 b
 
@@ -772,8 +887,12 @@ Bauten und Anlagen, die nur im Hinblick auf einen bestimmten Zweck bewilligt wer
 c
 Sicherheit zu leisten ist für die Einhaltung von Pflichten, die mit der Baubewilligung verbunden sind.
 3
-Die Befristung, der Vorbehalt des Widerrufs, die Wegbedingung der Entschädigung (Beseitigungs- und Mehrwertrevers), die Zweckentfremdungs-, Abparzellierungs- und Aufteilungsverbote sowie die Pflicht zur Sicherheitsleistung
-sind vor Baubeginn im Grundbuch anzumerken.
+Die Befristung, der Vorbehalt des Widerrufs, die Wegbedingung der Entschädigung (Entfernungsauflage und Mehrwertrevers), die Zweckentfremdungs-,
+Abparzellierungs- und Aufteilungsverbote sowie die Pflicht zur Sicherheitsleistung sind vor Baubeginn im Grundbuch anzumerken. *
+4
+
+Die Baubewilligungsbehörde weist das Grundbuchamt an, die Anmerkungen
+nach Absatz 3 auf dem Grundbuchblatt des betroffenen Grundstücks anzubringen. Sie kontrolliert, ob die mit der Bewilligung verfügten Bedingungen und Auflagen im Grundbuch angemerkt worden sind. *
 
 1.5 Lastenausgleich
 Art. 30
@@ -793,19 +912,19 @@ Verfahren
 1
 Beansprucht ein Bauherr einen Sondervorteil im Sinne von Artikel 30, so ist
 darauf in der Baupublikation oder in einer besonderen Mitteilung an die betroffenen Nachbarn hinzuweisen mit der Aufforderung, allfällige Lastenausgleichsbegehren innert der Einsprachefrist oder einer in der Mitteilung genannten besonderen Frist bei der bezeichneten Behörde anzumelden.
+1)
+
+BSG 211.1
+
+19
+
+721.0
+
 2
 
 Die zuständige Gemeindebehörde zeigt denjenigen, die eine Lastenausgleichsforderung angemeldet haben, den Baubeginn unmittelbar nach der
 Schnurgerüstabnahme an, bei Bauvorhaben, die keine Schnurgerüstabnahme
 erfordern, sofort nach Erhalt der Mitteilung des Bauherrn über den Baubeginn.
-1)
-
-BSG 211.1
-
-17
-
-721.0
-
 3
 
 Der Anzeige ist der Hinweis beizufügen, dass innert drei Monaten bei der örtlich zuständigen Enteignungsschätzungskommission Klage auf Lastenausgleich erhoben werden kann; gegen deren Entscheid kann beim Verwaltungsgericht appelliert werden. *
@@ -847,10 +966,6 @@ Die kleine Baubewilligung wird in einem vereinfachten Verfahren ohne Veröffentl
 2
 
 Das Baubewilligungsdekret bestimmt die Bauvorhaben, die wegen ihrer beschränkten Auswirkungen im vereinfachten Verfahren beurteilt werden.
-Art. 32c * 4 Teilbaubewilligung
-1
-Die Teilbaubewilligung muss alle Gegenstände umfassen, für die ein Koordinationsbedarf besteht. Gestützt auf die Teilbaubewilligung kann mit dem Bau
-der bereits bewilligten Gegenstände begonnen werden.
 
 1)
 
@@ -858,8 +973,12 @@ SR 741.21
 
 721.0
 
-18
+20
 
+Art. 32c * 4 Teilbaubewilligung
+1
+Die Teilbaubewilligung muss alle Gegenstände umfassen, für die ein Koordinationsbedarf besteht. Gestützt auf die Teilbaubewilligung kann mit dem Bau
+der bereits bewilligten Gegenstände begonnen werden.
 2
 
 Diejenigen Gegenstände, die nicht Bestandteil der ersten Teilbaubewilligung
@@ -897,6 +1016,11 @@ Art. 33a * Fachwissen
 1
 Die Gemeinden sorgen dafür, dass ihnen das nötige Fachwissen zugänglich
 ist.
+
+21
+
+721.0
+
 2
 
 Verfügen sie nicht über eigene Fachleute, lassen sie die Baugesuche durch
@@ -905,18 +1029,27 @@ oder durch private Fachleute prüfen.
 3
 
 Der Kanton fördert die Aus- und Weiterbildung der mit der Prüfung von Baugesuchen und mit Baupolizeiaufgaben betrauten Personen.
-
-19
-
-721.0
-
 Art. 34 *
-Einleitung des Verfahrens
+
+Einleitung und Form des Verfahrens
+1 Einleitung *
 1
 Das Baugesuch ist der Gemeindeverwaltung auf dem amtlichen Formular einzureichen.
 2
 
 Erfordert das Bauvorhaben Ausnahmen, so ist dem Baugesuch das begründete Ausnahmegesuch beizufügen.
+Art. 34a * 2 Verfahren in elektronischer Form
+1
+Der Regierungsrat ermöglicht das elektronische Baubewilligungsverfahren.
+2
+
+Die Baubewilligungsbehörde kann den einbezogenen Behörden von Fall zu
+Fall Zugriff auf die elektronischen Baugesuchsunterlagen gewähren, soweit
+dies für deren Aufgabenerfüllung notwendig ist.
+3
+
+Die in das elektronische Baubewilligungsverfahren einbezogenen Behörden
+sind zur Bearbeitung von besonders schützenswerten Personendaten ermächtigt.
 Art. 35
 
 Bekanntmachung; Einsprachen
@@ -924,15 +1057,30 @@ Bekanntmachung; Einsprachen
 1
 Bau- und Ausnahmegesuche sind nach den Bestimmungen des Baubewilligungsdekrets1) zu veröffentlichen oder den Anstössern sowie weiteren Personen, die davon betroffen sein könnten, mitzuteilen. Der Bekanntmachung ist
 der Hinweis auf das Recht zur Einsprache beizufügen.
+1a
+
+Im elektronischen Verfahren erfolgen die notwendigen Veröffentlichungen zusätzlich im Internet. *
 2
 
 Zur Einsprache sind befugt:
 
 a*
+b*
+
+1)
 
 Personen, welche durch das Bauvorhaben unmittelbar in eigenen schutzwürdigen Interessen betroffen sind,
-b* …
-c * die Behörden der Gemeinden und die Organe von Gemeindeverbindungen, des Kantons und des Bundes.
+…
+
+BSG 725.1
+
+721.0
+
+22
+
+c*
+
+die Behörden der Gemeinden und die Organe von Gemeindeverbindungen, des Kantons und des Bundes.
 3
 Einsprachen sind schriftlich mit Begründung bei der Baubewilligungsbehörde
 einzureichen. *
@@ -955,15 +1103,6 @@ Organisation. *
 4
 
 Die privaten Organisationen können ihre rechtlich selbstständigen Unterorganisationen für deren örtliches Tätigkeitsgebiet generell zur Erhebung von Einsprachen ermächtigen. *
-
-1)
-
-BSG 725.1
-
-721.0
-
-20
-
 Art. 35b *
 
 3 Kollektiveinsprachen und vervielfältigte oder weitgehend identische Einsprachen
@@ -975,14 +1114,20 @@ Fehlt diese Angabe bei Kollektiveinsprachen, gilt die erstunterzeichnete Person 
 3
 
 Fehlt diese Angabe bei vervielfältigten oder weitgehend identischen Einsprachen, räumt die Behörde den Einsprecherinnen und Einsprechern eine Nachfrist zur Verbesserung ein und bezeichnet eine Vertretung für den Fall, dass innert der Nachfrist keine Vertretung angegeben wird.
-Art. 35c * 4 Einsprachegründe
+Art. 35c *
 1
-Die Personen nach Artikel 35 Absatz 2 Buchstabe a müssen an jeder Rüge
-ein eigenes schutzwürdiges Interesse haben.
+…*
 2
+
+4 Einsprachegründe
 
 Die Behörden und Organe nach Artikel 35 Absatz 2 Buchstabe c können nur
 Rügen zur Wahrung der ihnen anvertrauten öffentlichen Interessen erheben.
+
+23
+
+721.0
+
 3
 
 Die privaten Organisationen nach Artikel 35a können nur Rügen erheben in
@@ -1003,11 +1148,6 @@ Bauentscheid
 1
 Soweit das Bundesrecht nichts anderes bestimmt, sind Bauvorhaben nach
 dem zur Zeit der Einreichung des Baugesuchs geltenden Recht zu beurteilen.
-
-21
-
-721.0
-
 2
 
 Der Entscheid ist jedoch zurückzustellen und es ist nach Artikel 62a Absatz 3
@@ -1034,6 +1174,10 @@ das zuständige Gemeindeorgan die Bauvorschriften beschlossen hat,
 die das Bauvorhaben betreffenden Bauvorschriften unbestritten sind und
 die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion zustimmt.
 
+721.0
+
+24
+
 Art. 38
 3 Prüfung; Gegenstände *
 1
@@ -1057,10 +1201,6 @@ Buchstabe b noch beizubringen hat,
 welche Gesuchsgegenstände im Fall der Teilbaubewilligung (Art. 32c)
 noch beurteilt werden müssen.
 
-721.0
-
-22
-
 Art. 38a *
 
 4 Vereinbarungen zwischen Gesuchstellern und privaten
@@ -1078,55 +1218,49 @@ a
 b
 c
 
+1)
+
 die Durchsetzung von Verpflichtungen des öffentlichen Rechts, insbesondere behördlicher Auflagen,
 Massnahmen, die das öffentliche Recht nicht vorsieht oder die in keinem
 Zusammenhang mit dem Vorhaben stehen,
 die Abgeltung eines Rechtsmittelverzichts oder eines anderen prozessualen Verhaltens.
 
+BSG 155.21
+
+25
+
+721.0
+
 Art. 39 *
 5 Weiterer Inhalt und Eröffnung *
 1
 Für die Begründung des Bauentscheides und für die Rechtsmittelbelehrung
-gilt das Gesetz über die Verwaltungsrechtspflege2).
+gilt das Gesetz über die Verwaltungsrechtspflege1).
 2
 
 Der Bauentscheid wird mit den weiteren Bewilligungen eröffnet
 
-a
-b
+a * der Baugesuchstellerin oder dem Baugesuchsteller;
+b * den verbliebenen Einsprecherinnen und Einsprechern;
 c
-d
-
-dem Baugesuchsteller;
-den verbliebenen Einsprechern;
 den beteiligten kantonalen Amtsstellen;
-der Gemeindebehörde.
+d * der zuständigen Gemeindebehörde.
 3
 Die Baubewilligungsbehörde kann nach vorgängiger Ankündigung das Dispositiv des Bauentscheids zusammen mit der Rechtsmittelbelehrung im amtlichen
 Anzeiger oder im Amtsblatt veröffentlichen, wenn die Postzustellung wegen der
 grossen Zahl der Einsprachen mit unverhältnismässigem Aufwand verbunden
 wäre. *
-
-1)
-2)
-
-BSG 155.21
-BSG 155.21
-
-23
-
-721.0
-
 Art. 40 *
 
 Baubeschwerden
 1 Allgemeines *
 1
-Bauentscheide können innert 30 Tagen seit Eröffnung mit Baubeschwerde angefochten werden. Diese ist schriftlich bei der kantonalen Bau-, Verkehrs- und
-Energiedirektion einzureichen. Sie hat das Rechtsbegehren und die Begründung zu enthalten. *
+Bauentscheide können innert 30 Tagen seit Eröffnung mit Baubeschwerde
+angefochten werden. Diese ist schriftlich bei der kantonalen Bau-, Verkehrsund Energiedirektion einzureichen. Sie hat das Rechtsbegehren und die Begründung zu enthalten. *
 2
 
-Zur Beschwerde befugt sind der Baugesuchsteller, die Einsprecher im Rahmen ihrer Einsprachegründe und die zuständige Gemeindebehörde.
+Zur Beschwerde befugt sind die Baugesuchstellerinnen, die Baugesuchsteller,
+die Einsprecherinnen, die Einsprecher und die zuständige Gemeindebehörde. *
 3
 
 Die Baubeschwerden werden von der Bau-, Verkehrs- und Energiedirektion
@@ -1138,10 +1272,21 @@ Verfügungen und Entscheide können nach Artikel 35d und 39 Absatz 3 veröffentl
 5
 
 Im Übrigen gelten die Bestimmungen des Gesetzes vom 23. Mai 1989 über
-die Verwaltungsrechtspflege (VRPG1)). Die Beschwerdeantwort ist innert 30 Tagen einzureichen. Für die Beschwerdebefugnis im Verfahren vor dem Verwaltungsgericht gilt Absatz 2 sinngemäss. *
+die Verwaltungsrechtspflege (VRPG2)). Die Beschwerdeantwort ist innert 30 Tagen einzureichen. Für die Beschwerdebefugnis im Verfahren vor dem Verwaltungsgericht gilt Absatz 2 sinngemäss. *
+
+1)
+2)
+
+BSG 155.21
+BSG 155.21
+
+721.0
+
+26
+
 Art. 40a * 2 Beschwerderecht der privaten Organisationen
 1
-Die privaten Organisationen sind im Rahmen ihrer Einsprachegründe zur Beschwerde befugt.
+Das Beschwerderecht privater Organisationen wird durch das oberste Exekutivorgan der Organisation wahrgenommen. *
 2
 
 Rechtlich selbstständige Unterorganisationen bedürfen zur Beschwerdeerhebung einer Ermächtigung der Organisation im Einzelfall.
@@ -1158,15 +1303,6 @@ Beschwerden ist ein gemeinsames Zustelldomizil anzugeben.
 2
 
 Fehlt diese Angabe bei Kollektivbeschwerden, ist die Adresse der erstunterzeichneten Person das Zustelldomizil.
-
-1)
-
-BSG 155.21
-
-721.0
-
-24
-
 3
 
 Fehlt diese Angabe bei vervielfältigten oder weitgehend identischen Beschwerden, räumt die Behörde den Beschwerdeführerinnen und Beschwerdeführern eine Nachfrist zur Verbesserung ein und bezeichnet ein Zustelldomizil
@@ -1186,6 +1322,15 @@ kann. *
 Die Baubewilligungsbehörde kann die Geltungsdauer nach Anhörung der
 betroffenen Behörden um höchstens zwei Jahre verlängern. Die Verlängerung
 ist ausgeschlossen, wenn sich die massgebenden tatsächlichen oder rechtlichen Verhältnisse seit dem Bauentscheid wesentlich verändert haben. *
+
+1)
+
+BSG 725.1
+
+27
+
+721.0
+
 Art. 43
 Widerruf der Baubewilligung *
 1
@@ -1203,15 +1348,6 @@ b
 wenn der Gesuchsteller die Bewilligung durch Irreführung erwirkt hat.
 3
 Die Widerrufsverfügung ist sofort vollstreckbar. Sie kann wie ein Bauentscheid angefochten werden.
-
-1)
-
-BSG 725.1
-
-25
-
-721.0
-
 Art. 44
 Genehmigung für Gegenstände von untergeordneter Bedeutung *
 1
@@ -1237,6 +1373,10 @@ geführt werden. *
 
 Abweichende Bestimmungen der besonderen Gesetzgebung bleiben vorbehalten.
 
+721.0
+
+28
+
 1.7 Baupolizei
 Art. 45
 Zuständigkeit; Aufgaben
@@ -1247,23 +1387,17 @@ der Aufsicht des Regierungsstatthalters. *
 
 Die Organe der Baupolizei treffen im Rahmen ihrer Zuständigkeit alle Massnahmen, die zur Durchführung dieses Gesetzes und der gestützt darauf erlassenen Vorschriften und Verfügungen erforderlich sind. Insbesondere obliegt ihnen
 a
-b
-c
 
 die Aufsicht über die Einhaltung der Bauvorschriften und der Bedingungen
 und Auflagen der Baubewilligung sowie der Bestimmungen über die
 Arbeitssicherheit und -hygiene bei der Ausführung von Bauvorhaben;
+b
 die Wiederherstellung des rechtmässigen Zustandes bei widerrechtlicher
 Bauausführung oder bei nachträglicher Missachtung von Bauvorschriften,
 Bedingungen und Auflagen;
+c
 die Beseitigung von Störungen der öffentlichen Ordnung, die von unvollendeten, mangelhaft unterhaltenen oder sonstwie ordnungswidrigen Bauten und Anlagen ausgehen.
-
-721.0
-
-26
-
 3
-
 Die Baupolizeibehörden können vom Regierungsstatthalter zum Betreten bewohnter Gebäude und Räume ermächtigt werden, wenn wichtige rechtserhebliche Sachverhalte nur so feststellbar sind. Wenn nötig stehen ihnen die Polizeiorgane der Gemeinde und des Kantons zur Verfügung. *
 Art. 46
 Verfahren zur Wiederherstellung des rechtmässigen Zustandes
@@ -1280,7 +1414,13 @@ a*
 
 Dem Anzeiger, der als Nachbar betroffen ist, sowie den anzeigenden privatrechtlichen Organisationen im Sinne von Artikel 35a ist Gelegenheit zur
 Teilnahme als Partei einzuräumen.
+
+29
+
+721.0
+
 b
+
 Die Wiederherstellungsverfügung wird aufgeschoben, wenn der Pflichtige
 innert 30 Tagen seit ihrer Eröffnung ein Gesuch um nachträgliche Baubewilligung einreicht. Die Behörde kann die Frist aus wichtigen Gründen verlängern. Ein nachträgliches Baugesuch ist ausgeschlossen, wenn bereits
 rechtskräftig über das Bauvorhaben entschieden worden ist.
@@ -1295,12 +1435,7 @@ Im Falle des Bauabschlags entscheidet die Baubewilligungsbehörde zugleich darü
 3
 Nach Ablauf von fünf Jahren, seitdem die Rechtswidrigkeit erkennbar war,
 kann die Wiederherstellung des rechtmässigen Zustandes nur verlangt werden,
-wenn zwingende öffentliche Interessen es erfordern.
-
-27
-
-721.0
-
+wenn zwingende öffentliche Interessen es erfordern. *
 Art. 47
 Ersatzvornahme
 1
@@ -1322,6 +1457,11 @@ kantonalen Bau-, Verkehrs- und Energiedirektion angefochten werden. *
 2
 
 Die Beschwerdeentscheide der Bau-, Verkehrs- und Energiedirektion unterliegen der Beschwerde an das Verwaltungsgericht. *
+
+721.0
+
+30
+
 3
 
 Rechtskräftige Kostenverfügungen sind einem vollstreckbaren gerichtlichen
@@ -1334,32 +1474,20 @@ Straftatbestände
 1
 Wer als Verantwortlicher, insbesondere als Bauherr, Architekt, Ingenieur, Bauleiter oder Bauunternehmer, ein Bauvorhaben ohne Baubewilligung oder in
 Missachtung von Bedingungen, Auflagen oder Vorschriften ausführt oder ausführen lässt, oder wer vollstreckbaren baupolizeilichen Anordnungen, die ihm
-gegenüber ergangen sind, nicht nachkommt, wird mit Busse von 1000 Franken
-bis 40'000 Franken bestraft.
+gegenüber ergangen sind, nicht nachkommt, wird mit Busse bis 40'000 Franken bestraft. *
 2
 
 Wer für die baupolizeiliche Selbstdeklaration notwendige amtliche Formulare
-nicht oder falsch ausfüllt, wird mit Busse von 1000 Franken bis 40'000 Franken
-bestraft. *
-
-1)
-
-SR 281.1
-
-721.0
-
-28
-
+nicht oder falsch ausfüllt, wird mit Busse bis 40'000 Franken bestraft. *
 3
 
-In schweren Fällen, insbesondere bei Ausführung von Bauvorhaben trotz
-rechtskräftigem Bauabschlag, bei Verletzung von Vorschriften aus Gewinnstreben und im Wiederholungsfall kann die Busse bis auf 100'000 Franken erhöht
-werden. Ausserdem sind widerrechtliche Gewinne gemäss Artikel 70 und 71
-des Schweizerischen Strafgesetzbuches2) einzuziehen. *
+Wird die Tat vorsätzlich begangen, beträgt die Busse mindestens 2000 Franken. *
 4
 
-In leichten Fällen beträgt die Busse 50 Franken bis 1000 Franken.
-
+In schweren Fällen, insbesondere bei Ausführung von Bauvorhaben trotz
+rechtskräftigem Bauabschlag, bei Verletzung von Vorschriften aus Gewinnstreben und im Wiederholungsfall beträgt die Busse 10'000 Franken bis
+100'000 Franken. Ausserdem sind widerrechtliche Gewinne gemäss Artikel 70
+und 71 des Schweizerischen Strafgesetzbuchs2) einzuziehen. *
 Art. 51 *
 Verjährung
 1
@@ -1379,6 +1507,16 @@ Im Strafverfahren stehen ihr die Rechte einer Partei zu.
 Kanton und Gemeinden können im Strafverfahren Parteirechte ausüben. Sie
 sind befugt, auch hinsichtlich des Strafmasses zu appellieren. *
 
+1)
+2)
+
+SR 281.1
+SR 311.0
+
+31
+
+721.0
+
 2 Planungsrecht
 2.1 Allgemeines
 2.1.1 Aufgaben und Organisation der Raumplanung
@@ -1395,15 +1533,6 @@ ab. *
 3
 
 Sie berücksichtigen die Anliegen der Raumplanung in ihren übrigen Tätigkeiten.
-
-2)
-
-SR 311.0
-
-29
-
-721.0
-
 Art. 54
 Grundsätze
 1
@@ -1413,35 +1542,42 @@ auf die natürlichen Gegebenheiten und auf die Bedürfnisse von Bevölkerung
 und Wirtschaft. *
 2
 
-Sie sollen dabei insbesondere
-
 a
+b
+c
+d
+e
+f
+g
 
+Sie sollen dabei insbesondere
 die natürlichen Lebensgrundlagen (Boden, Luft, Wasser, Wald, Klima) und
 die Lebensräume der Tier- und Pflanzenwelt schützen;
-b
 das Kulturland, zusammenhängende landwirtschaftliche Flächen und die
 Bauernbetriebe erhalten;
-c
 See- und Flussufer freihalten und öffentlichen Zugang und Begehung erleichtern;
-d
 naturnahe Landschaften schützen und Erholungsräume für die bestimmungsgemässe Nutzung freihalten;
-e
 wohnliche Siedlungen mit vielen Grünflächen und Bäumen schaffen und
 erhalten;
-f
 die besonderen Werte der Landschaft, von Siedlungen, Siedlungsteilen
 und anderen schützenswerten Objekten bewahren, pflegen, nötigenfalls
 wiederherstellen;
-g
 günstige räumliche Voraussetzungen für die wirtschaftliche Entwicklung
 und die Landwirtschaft schaffen;
+
+721.0
+
+32
+
 h
-die Durchführung der öffentlichen Bauaufgaben sicherstellen;
 i
+k*
+
+die Durchführung der öffentlichen Bauaufgaben sicherstellen;
 auf die sparsame Verwendung von Energie achten;
-k * eine Überlastung der Gewässer mit Oberflächenwasser vermeiden und
+eine Überlastung der Gewässer mit Oberflächenwasser vermeiden und
 dafür sorgen, dass sauberes Wasser versickern kann.
+l * geeignete Massnahmen zur Förderung der Siedlungsentwicklung nach innen unter Wahrung einer möglichst hohen Siedlungsqualität ergreifen.
 3
 Der Ermessensspielraum nachgeordneter Behörden, die Autonomie der
 Gemeinden und die Baufreiheit der Privaten dürfen durch Massnahmen der
@@ -1454,11 +1590,6 @@ Die Ortsplanung befasst sich mit der räumlichen Ordnung des Gemeindegebiets. Si
 
 Die Planungsregion bzw. Regionalkonferenz (Art. 97 ff.) bearbeitet die Aufgaben der Raumplanung in einem grösseren, mehrere Gemeinden umfassenden,
 wirtschaftlich und geographisch zusammenhängenden Gebiet. *
-
-721.0
-
-30
-
 3
 
 Der Kanton befasst sich mit den überregionalen und kantonalen Aufgaben der
@@ -1481,7 +1612,12 @@ Vorhaben.
 
 Öffentliche und gemischtwirtschaftliche Unternehmungen wie auch Private
 haben von grösseren Bauvorhaben frühzeitig den Planungsorganen und den
-öffentlichen Diensten (PTT, Unternehmungen des öffentlichen Verkehrs, Versorgungs- und Entsorgungsbetriebe) Kenntnis zu geben.
+öffentlichen Diensten (Die Schweizerische Post, Unternehmungen des öffentlichen Verkehrs und der Telekommunikation, Versorgungs- und Entsorgungsbetriebe) Kenntnis zu geben. *
+
+33
+
+721.0
+
 Art. 57
 Pläne
 1
@@ -1498,19 +1634,11 @@ Information und Mitwirkung der Bevölkerung
 1
 Die Behörden sorgen dafür, dass die Bevölkerung bei Planungen frühzeitig in
 geeigneter Weise mitwirken kann.
-
-1)
-
-SR 700
-
-31
-
-721.0
-
 2
 
-Für den Erlass und die nicht geringfügige Änderung von Richtplänen, der
-baurechtlichen Grundordnung und von Überbauungsordnungen ist die Mitwirkung zu gewähren. Im Überbauungsordnungsverfahren, das aufgrund der Vorgaben einer bestehenden Zone mit Planungspflicht durchgeführt wird, wird keine weitere Mitwirkung durchgeführt. *
+Für den Erlass, die nicht geringfügige Änderung und die Aufhebung von
+Richtplänen, der baurechtlichen Grundordnung und von Überbauungsordnungen ist die Mitwirkung zu gewähren. Im Überbauungsordnungsverfahren, das
+aufgrund der Vorgaben einer bestehenden Zone mit Planungspflicht durchgeführt wird, wird keine weitere Mitwirkung durchgeführt. *
 3
 
 Die Mitwirkung kann eingeräumt werden, *
@@ -1528,6 +1656,15 @@ des Einspracheverfahrens nach Artikel 60.
 Im Rahmen der Mitwirkung können Einwendungen erhoben und Anregungen
 unterbreitet werden. Sie sind den für Beschluss und für Genehmigung zuständigen Behörden in Form des Versammlungsprotokolls oder eines zusammenfassenden Mitwirkungsberichtes zur Kenntnis zu bringen. Protokoll und Bericht
 sind öffentlich.
+
+1)
+
+SR 700
+
+721.0
+
+34
+
 5
 
 Die Gemeinden und die Planungsregionen bzw. Regionalkonferenzen können
@@ -1555,11 +1692,6 @@ Art. 60
 Einspracheverfahren
 1
 Vorlagen, welche die baurechtliche Grundordnung oder eine Überbauungsordnung betreffen, sind während wenigstens 30 Tagen öffentlich aufzulegen.
-
-721.0
-
-32
-
 2
 
 Während der Auflagefrist kann schriftlich Einsprache erhoben werden; diese
@@ -1578,6 +1710,11 @@ sinngemäss.
 Art. 60a * Information
 1
 Beim Erlass der Grundordnung orientiert der Gemeinderat das beschlussfassende Organ wenigstens über das Planungsziel und die Ergebnisse des Mitwirkungs-, Vorprüfungs- und Einspracheverfahrens.
+
+35
+
+721.0
+
 2
 
 Hat die Planung die Erstellung von Anlagen der Detailerschliessung zur Folge
@@ -1595,6 +1732,10 @@ Regionalkonferenzen bedürfen der Genehmigung der zuständigen Stelle der
 Justiz-, Gemeinde und Kirchendirektion. Diese prüft, ob sie rechtmässig und
 mit den übergeordneten Planungen vereinbar sind. Sie entscheidet über die
 Einsprachen mit voller Überprüfungsbefugnis. *
+1a
+
+Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion beurteilt
+anstelle der Regierungsstatthalterin oder des Regierungsstatthalters Stimmrechtsbeschwerden im Genehmigungsverfahren. *
 2
 
 Für Vereinbarungen zwischen Gesuchstellerinnen, Gesuchstellern und privaten Organisationen gilt Artikel 38a. *
@@ -1604,11 +1745,6 @@ Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion kann nach
 Anhörung des Gemeinderates, der Planungsregion bzw. Regionalkonferenz
 und der Betroffenen nicht genehmigungsfähige Pläne und Vorschriften in der
 Genehmigungsverfügung ändern. Artikel 65 Absatz 1 bleibt vorbehalten. *
-
-33
-
-721.0
-
 4
 
 Benötigt die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion für
@@ -1626,14 +1762,18 @@ Art. 61a * Rechtsmittel
 1
 Gegen den Genehmigungsbeschluss kann bei der Justiz-, Gemeinde- und
 Kirchendirektion Beschwerde geführt werden. *
+
+721.0
 2
+
+36
 
 Beschwerdebefugt sind *
 
-a
+a*
 b*
 
-Einsprecher im Rahmen ihrer Einspracherügen,
+Einsprecherinnen und Einsprecher,
 Gemeinden und Planungsregionen bzw. Regionalkonferenzen bezüglich
 ihrer Vorschriften und Pläne,
 c
@@ -1666,16 +1806,21 @@ der Genehmigungsbeschluss in Rechtskraft erwachsen ist (Rechtskraftbescheinigung
 Für das Verfahren vor dem Verwaltungsgericht gelten die Absätze 1 bis 3
 sinngemäss.
 
-721.0
-
-34
-
 2.1.3 Planungszone
 Art. 62 *
 Voraussetzungen, Zuständigkeit, Dauer *
 1
 Als Planungszone im Sinne des Bundesgesetzes über die Raumplanung 1)
 können Gebiete bestimmt werden, für die Nutzungspläne (Art. 57 Abs. 2) erlassen oder angepasst werden müssen.
+
+1)
+
+SR 700
+
+37
+
+721.0
+
 2
 
 Haben die Bauwilligen ein Baugesuch eingereicht oder in Form eines Vorprojektes ihre Bauabsicht mitgeteilt, ist die Planungszone innert drei Monaten aufzulegen. Andernfalls ist eine Planungszone gegenüber dem gleichen Vorhaben
@@ -1703,18 +1848,10 @@ Für die Verlängerung ist zuständig
 a*
 b*
 
-1)
-
 bei der kommunalen und regionalen Planungszone die zuständige Stelle
 der Justiz-, Gemeinde- und Kirchendirektion,
 bei der kantonalen Planungszone die Direktion, die der zuständigen Stelle
 vorsteht, die die Planungszone erlassen hat.
-
-SR 700
-
-35
-
-721.0
 
 Art. 62a * Wirkung
 1
@@ -1724,6 +1861,11 @@ rechtswirksam. Die Erteilung einer Baubewilligung bedarf der Zustimmung jener Be
 
 Legt die Gemeinde oder die Regionalkonferenz neue oder geänderte Vorschriften oder Pläne auf, so hat sie darüber ohne Verzug zu beschliessen und
 die Genehmigung der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion einzuholen. Auf Verlangen des Gesuchstellers hat ihr der Regierungsstatthalter dafür eine angemessene Frist anzusetzen. *
+
+721.0
+
+38
+
 3
 
 Baubewilligungsverfahren werden während der Dauer der Planungszone und
@@ -1741,7 +1883,10 @@ das betroffene Gebiet und die mit der Planungszone verbundene Planungsabsicht.
 
 Mit schriftlicher Einsprache kann innert 30 Tagen seit Bekanntmachung geltend gemacht werden, die verfügte Planungszone oder ihre Dauer seien nicht
 notwendig oder die bekanntgegebene Planungsabsicht sei nicht zweckmässig.
-Die Einsprache ist zu begründen. Für die Einsprachebefugnis gilt Artikel 35 Absatz 2.
+Die Einsprache ist zu begründen. Artikel 35 Absätze 2 und 3 sowie die Artikel 35a bis 35d gelten sinngemäss. Es sind Einspracheverhandlungen durchzuführen. *
+2a
+
+Über unerledigte Einsprachen gegen kommunale und regionale Planungszonen entscheidet die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion. Über unerledigte Einsprachen gegen kantonale Planungszonen entscheidet die Stelle, welche die Planungszone erlassen hat. *
 3
 
 Gegen die Festlegung kantonaler Planungszonen kann Beschwerde bei der
@@ -1750,10 +1895,6 @@ Direktion geführt werden, die der zuständigen Stelle vorsteht, die die Planung
 
 Für die Anfechtung kommunaler und regionaler Planungszonen sowie für den
 weiteren Rechtsmittelweg finden die Artikel 61a und 61b sinngemäss Anwendung. *
-
-721.0
-
-36
 
 2.2 Ortsplanung
 2.2.1 Aufgaben und Organisation
@@ -1764,9 +1905,15 @@ Aufgaben
 1
 Die Ortsplanung besteht darin, dass die Gemeinden entsprechend ihren Verhältnissen und Bedürfnissen
 a
-b
 
 Grundlagen erarbeiten und Richtpläne aufstellen;
+
+39
+
+721.0
+
+b
+
 die aus Baureglement und Zonenplan bestehende baurechtliche Grundordnung für das ganze Gemeindegebiet festlegen;
 c
 in Überbauungsordnungen nähere Bestimmungen für einzelne Teile des
@@ -1778,6 +1925,7 @@ b
 c
 d
 e
+f*
 
 die Baulanderschliessung;
 die Erschliessung und Ausstattung von Erholungsgebieten;
@@ -1786,6 +1934,7 @@ Dienstbarkeiten;
 die Bereitstellung von Wohnbauland und die Erhaltung von Wohnraum
 nach den Bestimmungen der besonderen Gesetzgebung;
 die Unterstützung von Erschliessungs- und weiteren Massnahmen aufgrund der Landwirtschaftsplanung.
+die Bezeichnung derjenigen Teile der Bauzone, die sich für die Siedlungsentwicklung nach innen unter Wahrung einer möglichst hohen Siedlungsqualität eignen.
 
 Art. 64a * 2 Besonderer Landschaftsschutz, Schutz der Baudenkmäler
 1
@@ -1803,23 +1952,25 @@ Gemeindeautonomie
 1
 Die Gemeinden sind in ihrer Ortsplanung im Rahmen der Gesetzgebung und
 der übergeordneten Planung frei. *
-
-37
-
-721.0
-
 2
 
 Müssen die von der Gemeinde erlassenen Vorschriften oder Pläne angepasst
 werden, so kann der Regierungsrat
 a
 b*
+c*
 
 den Vorschriften oder Plänen der Gemeinde die Genehmigung entziehen;
 die Gemeinde auffordern, innert angemessener Frist genehmigungsfähige
 Vorschriften und Pläne zu erlassen;
-c * nötigenfalls die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion zur Ersatzvornahme ermächtigen.
+nötigenfalls die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion zur Ersatzvornahme ermächtigen.
+
+721.0
+
+40
+
 3
+
 Für die Anfechtung von Verfügungen betreffend die Ersatzvornahme gemäss
 Absatz 2 Buchstabe c findet Artikel 61a sinngemäss Anwendung. *
 Art. 66 *
@@ -1838,9 +1989,9 @@ baurechtlichen Grundordnung sowie für den Erlass, die Änderung und die Aufhebu
 lediglich Detailerschliessungsanlagen festlegen, werden vom Gemeinderat beschlossen.
 4
 
-a
-
 Gemeinden mit einem Gemeindeparlament können
+
+a
 
 dessen abschliessende Zuständigkeit vorsehen für den Erlass, die Änderung und Aufhebung von Überbauungsordnungen, sofern diese in Art und
 Mass der zulässigen Nutzung nicht von der Grundordnung abweichen;
@@ -1854,16 +2005,16 @@ vorsehen für den Erlass, die Änderung und die Aufhebung der übrigen
 5
 Der Gemeinderat beschliesst abschliessend Anpassungen der Nutzungspläne, die wegen einer Ersterhebung oder Erneuerung der amtlichen Vermessung
 nötig werden. *
-
-721.0
-
-38
-
 6
 
 Nutzungspläne der Gemeinde, die bei der Gemeinde, beim zuständigen Regierungsstatthalteramt und beim Amt für Gemeinden und Raumordnung nicht
 vorhanden sind und trotz öffentlichem Aufruf im amtlichen Anzeiger und im
 Amtsblatt mit Frist von 30 Tagen nicht mehr auffindbar sind, können durch Beschluss des Gemeinderates aufgehoben werden. Der Beschluss des Gemeinderates ist im amtlichen Anzeiger zu publizieren und dem zuständigen Regierungsstatthalteramt und dem Amt für Gemeinden und Raumordnung zur Kenntnisnahme zuzustellen. *
+
+41
+
+721.0
+
 Art. 67
 Dispens von der Ortsplanungspflicht
 1
@@ -1889,31 +2040,19 @@ Artikel 6 des Bundesgesetzes über die Raumplanung 2) ist sinngemäss anwendbar.
 Die Richtpläne stimmen die Nutzungszonen, die Erschliessung und den Verkehr aufeinander ab. Sie können sich namentlich beziehen auf
 a
 b
-c
-d
-e
-f
-
-1)
-2)
 
 den Schutz der Landschaft, von Ortsbildern, Natur- und Kulturobjekten;
 die Gestaltung der Siedlung, von Ortszentren und Quartieren sowie von
 Erholungsräumen;
+c
 die öffentlichen Bauten, Anlagen und Einrichtungen;
+d
 die Erschliessung und den Verkehr;
+e
 die wirtschaftliche Entwicklung und die Landwirtschaft;
+f
 die in einem späteren Zeitpunkt zu treffenden planerischen Massnahmen.
-
-BSG 723.13
-SR 700
-
-39
-
-721.0
-
 3
-
 Die Richtpläne binden die Gemeindebehörden. Die Genehmigungsbehörde
 kann auf Antrag der Gemeinde die Verbindlichkeit auf zustimmende regionale
 Organe und kantonale Behörden sowie auf besondere Erschliessungsträger
@@ -1925,13 +2064,22 @@ Baureglement
 1
 Das Baureglement enthält die allgemeinen Bauvorschriften der Gemeinde,
 die Vorschriften zum Zonenplan sowie allenfalls abgaberechtliche Bestimmungen.
+1)
+2)
+
+BSG 723.13
+SR 700
+
+721.0
 2
+
+42
 
 Die Gemeinden können im gesetzlichen Rahmen namentlich näher ordnen:
 
 a
 b
-c
+c*
 d
 e
 f
@@ -1939,7 +2087,7 @@ g
 
 Art und Mass der baulichen Nutzung (Art. 4);
 die Erschliessung (Art. 7 und 8);
-den Ortsbild- und Landschaftsschutz (Art. 9 und 10);
+den Ortsbild- und Landschaftsschutz (Art. 9 und 9a);
 Bauvorhaben in und an den Gewässern (Art. 11);
 die Grenz- und Gebäudeabstände (Art. 12);
 Bauweise und Baugestaltung (Art. 13);
@@ -1961,29 +2109,30 @@ Sie können im Baureglement oder in besonderen Reglementen die nachgenannten Abg
 a
 b
 c
+d
+e
 
 Gebühren für Leistungen der Gemeindeorgane im Baubewilligungsverfahren und bei baupolizeilichen Verrichtungen;
 Gebühren für die Mitwirkung der Gemeindeorgane bei der Verteilung oder
 beim Bezug von Erschliessungskosten im Interesse der Grundeigentümer;
 Grundeigentümerabgaben an Erschliessungsanlagen gemäss Artikel 111
 sowie an öffentliche Werke und Massnahmen gemäss Artikel 141;
-
-721.0
-d
-
-40
-
 Ersatzabgaben bei Nichterfüllung der Parkplatzpflicht gemäss Artikel 18
 Buchstabe c;
 Anschluss- und Benützungsgebühren für Gemeinschaftsantennenanlagen.
-
-e
 
 Art. 70
 Normalbaureglement
 1
 Für Gemeinden ohne Baureglement ordnet das Dekret über das Normalbaureglement1) die in Artikel 69 bezeichneten Gegenstände entsprechend den Bedürfnissen von Gemeinden mit einfachen Verhältnissen.
+1)
+
+BSG 723.13
+
+43
 2
+
+721.0
 
 Insbesondere legt das Normalbaureglement fest
 
@@ -2018,25 +2167,44 @@ b
 die Grundwasserschutzzonen und -areale;
 der Wald und die kantonalen Naturschutzgebiete.
 
+Art. 71a * Steuerung des Zweitwohnungsbestands
+1
+Die im kantonalen Richtplan bezeichneten Gemeinden ergreifen bei Bedarf
+geeignete Massnahmen zur Steuerung des Zweitwohnungsbestands, zur Sicherung eines genügenden Angebots an erschwinglichen Wohnungen für die
+ortsansässige Bevölkerung, zur Sicherstellung eines ausgewogenen Verhältnisses von Erst- und Zweitwohnungen, zur möglichst hohen Auslastung von
+Zweitwohnungen und zur Förderung der Hotellerie.
+2
+
+a
+b
+c
+
+Sie erlassen die nötigen Vorschriften und können dabei insbesondere
+Erstwohnungsanteile festlegen,
+die Erhebung von einmaligen oder wiederkehrenden Lenkungsabgaben
+vorsehen,
+die Erstellung neuer Zweitwohnungen oder die Umnutzung bestehender
+Wohnungen zu Zweitwohnzwecken beschränken.
+
+721.0
+
+44
+
+3
+
+Den übrigen Gemeinden ist es freigestellt, ob sie Massnahmen nach den Absätzen 1 und 2 ergreifen und die hierzu nötigen Vorschriften erlassen.
+4
+
+Die zuständige Regierungsstatthalterin oder der zuständige Regierungsstatthalter ist Aufsichtsbehörde im Sinn der Bundesgesetzgebung über Zweitwohnungen.
 Art. 72
 
 Bauzone
 1 Festlegung und Einteilung
 1
-Die Bauzone umfasst Land, das weitgehend überbaut ist oder voraussichtlich
-innert 15 Jahren für die Überbauung benötigt und erschlossen wird.
-1)
-
-BSG 723.13
-
-41
-
-721.0
-
+Die Festlegung der Bauzonen richtet sich nach den Vorgaben des Bundesrechts. *
 2
 
-Bauzonen dürfen die gemäss Ernährungsplanung notwendigen Flächen nicht
-beanspruchen.
+Bei der Festlegung der Bauzonen ist dafür zu sorgen, dass für die Landwirtschaft genügend als Kulturland geeignete Flächen erhalten bleiben. *
 3
 
 …*
@@ -2051,17 +2219,17 @@ einteilen.
 Zur Bauzone gehören weitere Nutzungszonen, soweit sie für Bauzwecke ausgeschieden sind, wie Ferienhauszonen, Zonen für öffentliche Nutzungen und
 Zonen für Sport- und Freizeitanlagen.
 Art. 73
-2 Besondere Fälle
 1
-Die Gemeinden können Wohnzonen bezeichnen, in denen im Interesse eines
-genügenden Wohnungsangebotes für die ansässige Bevölkerung ein Mindestanteil an Erstwohnungen, oder eine gleichwertige Regelung, vorgeschrieben
-ist. Sie erlassen die näheren Bestimmungen.
+…*
+
+2 Besondere Fälle
+
 2
 
 Teile der Bauzone, deren Überbauung der Landschaft oder Siedlung besonders angepasst werden soll oder für die Ortsentwicklung besonders bedeutsam
-ist (z. B. Hanglagen, Kuppen, Altstadt- und Dorfkernzonen, Neubaugebiete),
-können als Zone mit Planungspflicht bezeichnet werden, wenn es nicht möglich
-ist, die nötigen Vorschriften in der Grundordnung zu erlassen. *
+ist (z. B. Baugebiete mit Verdichtungs- oder Umnutzungspotenzial, Hanglagen,
+Kuppen, Altstadt- und Dorfkernzonen, Neubaugebiete), können als Zone mit
+Planungspflicht bezeichnet werden, wenn es nicht möglich ist, die nötigen Vorschriften in der Grundordnung zu erlassen. *
 Art. 74
 3 Öffentlicher Verkehr
 1
@@ -2069,6 +2237,10 @@ Gebiete, die für eine grössere Zahl von Bewohnern oder Arbeitsplätzen bestimm
 2
 
 Industriezonen sind möglichst mit Geleiseanschluss zu versehen.
+
+45
+
+721.0
 
 Art. 75
 4 Gestaltungsfreiheit bei gemeinsamer Projektierung
@@ -2079,22 +2251,17 @@ die Gebäudelängen unter den nachgenannten Voraussetzungen frei bestimmt
 werden.
 2
 
+Die freie Gestaltung setzt voraus, dass
+
 a
 b
 
-Die freie Gestaltung setzt voraus, dass
 Art und Mass der Nutzung der Zone eingehalten werden;
 in der Regel gemeinsame Spielflächen und Abstellplätze für Fahrzeuge
 geschaffen werden;
-
-721.0
-
-42
-
 c
-d
-
 keine überwiegenden Interessen beeinträchtigt werden;
+d
 die Durchführung der Überbauung, soweit nötig, durch privatrechtliche
 Vereinbarungen sichergestellt ist.
 3
@@ -2123,6 +2290,15 @@ Für jede Ferienhauszone ist eine Überbauungsordnung zu erlassen. Artikel
 In den Überbauungsvorschriften kann die Versorgung der Zone durch die öffentlichen Dienste, insbesondere die Kehrichtabfuhr, Schneeräumung und
 Glatteisbekämpfung, ausgeschlossen oder von besonderen Leistungen der
 Grundeigentümer abhängig gemacht werden. Diese haben, soweit nötig, eigene Dienste zu organisieren, namentlich die einwandfreie Kehrichtentsorgung sicherzustellen.
+
+1)
+
+SR 700
+
+721.0
+
+46
+
 4
 
 Für die Erschliessung der Ferienhauszone gilt Artikel 108 Absatz 1. Die
@@ -2132,15 +2308,6 @@ Zone zu erstellen; die Überbauung hat etappenweise geordnet zu erfolgen.
 
 Gemeinde, Kanton, Land- und Forstwirtschaft dürfen durch den Bau, Betrieb
 und Unterhalt der Erschliessungsanlagen nicht belastet werden. *
-
-1)
-
-SR 700
-
-43
-
-721.0
-
 Art. 77
 Zonen für öffentliche Nutzungen (Freiflächen)
 1
@@ -2179,15 +2346,15 @@ vor schlechter Witterung und dergleichen, erstellt werden.
 
 Die Gemeinden können in ihrer Grundordnung den Bau von Gebäuden, wie
 von Heimen von Jugendorganisationen, Sporthallen und dergleichen, vorsehen. Für diesen Fall haben sie nähere baupolizeiliche Vorschriften zu erlassen.
+
+47
+
+721.0
+
 Art. 79
 Grünzonen
 1
 Grünzonen (Grünflächen) gliedern die Siedlung, halten im Ortsinnern Grünräume frei, dienen dem Umgebungsschutz von Baudenkmälern sowie der Freihaltung wichtiger Ortsansichten und Aussichtslagen.
-
-721.0
-
-44
-
 2
 
 Auf dem als Grünzone ausgeschiedenen Land sind nur unterirdische Bauten
@@ -2198,18 +2365,16 @@ Art. 80 *
 Landwirtschaftszone
 1 Grundsatz *
 1
-Die Landwirtschaftszone umfasst Land, das sich für die landwirtschaftliche
-Bewirtschaftung oder den produzierenden Gartenbau eignet und zur Erfüllung
-der verschiedenen Aufgaben der Landwirtschaft benötigt wird oder im Gesamtinteressse landwirtschaftlich bewirtschaftet werden soll.
+Die Festlegung der Landwirtschaftszone richtet sich nach den Vorgaben des
+Bundesrechts. *
 2
 
-In der Landwirtschaftszone sind sämtliche zonenkonformen Bauten, Anlagen
-und Vorkehren gestattet, die das Bundesrecht und das kantonale Recht zulassen.
+…*
+
 3
 
-Bei der Wahl des Standortes von Bauten und Anlagen in der Landwirtschaftszone ist auf die Bedürfnisse einer rationellen Bewirtschaftung des Bodens, auf
-das Orts- und Landschaftsbild und auf die Vernetzung von Biotopen besonders
-Rücksicht zu nehmen.
+…*
+
 Art. 80a * 2 Zonenkonformität nach Art. 16a Abs. 3 RPG
 1
 Als Basis für die Beurteilung der Eignung der entsprechenden Gebiete ist für
@@ -2230,92 +2395,94 @@ Hofgruppen anzuschliessen.
 3
 
 a
-
-Eine Gebietsausscheidung ist insbesondere ausgeschlossen
-in kantonalen und kommunalen Schutzgebieten, sofern sie deren Zielsetzungen widerspricht,
-
-45
 b
 c
 d
 
-721.0
+Eine Gebietsausscheidung ist insbesondere ausgeschlossen
+in kantonalen und kommunalen Schutzgebieten, sofern sie deren Zielsetzungen widerspricht,
 in Gefahrengebieten,
 wenn das Grundwasser gefährdet wird,
 wenn Inventare des Bundes und des Kantons verletzt werden.
+
+721.0
+
+48
 
 Art. 80c * 4 Kosten der Infrastruktur
 1
 Die Gemeinde ist nicht verpflichtet, die Kosten für Bau, Betrieb und Unterhalt
 von zusätzlichen Erschliessungsanlagen für Bauten und Anlagen gemäss Artikel 80a zu tragen.
 Art. 81
-Ausnahmen nach Art. 24 RPG *
+Bauten und Anlagen ausserhalb der Bauzone *
 1
-Ausserhalb der Bauzone können Ausnahmen von den Nutzungsvorschriften
-für Bauten und Anlagen oder für die Änderung ihres Zweckes bewilligt werden,
-wenn
-a
-
-der Zweck der Bauten und Anlagen einen Standort ausserhalb der Bauzone erfordert und
-b
-keine überwiegenden Interessen entgegenstehen.
+Die Errichtung, Änderung, Erweiterung und der Wiederaufbau von Bauten
+und Anlagen ausserhalb der Bauzone richten sich nach den Vorgaben des
+Bundesrechts. *
+a* …
+b* …
 2
 …*
 3
 
-Überwiegende Interessen gelten in der Regel als verletzt, wenn das Bauvorhaben
-a
-b
-c
+…*
 
-die Landschaft beeinträchtigt oder sich baulich nicht gut einordnet;
-landwirtschaftlichen Interessen zuwiderläuft;
-einen wesentlichen öffentlichen Erschliessungsaufwand verursacht.
 4
-Für die Nebenbestimmungen der Ausnahmebewilligung gilt Artikel 29.
+
+…*
+
 Art. 82 *
-Bestehende zonenwidrige Bauten und Anlagen
-1
-Die Erneuerung, die teilweise Änderung, die massvolle Erweiterung oder der
-Wiederaufbau von bestimmungsgemäss nutzbaren Bauten und Anlagen ausserhalb der Bauzone, die nicht mehr zonenkonform sind, richtet sich nach Artikel 24c RPG1).
+
+…
+
 Art. 83 *
-Landwirtschaftsfremde Nutzung *
-1
-In landwirtschaftlichen Wohnbauten, die in ihrer Substanz erhalten sind, ist
-landwirtschaftsfremde Wohnnutzung nach Artikel 24d Absatz 1 des Raumplanungsgesetzes2) zugelassen. *
 
-1)
-2)
+…*
 
-SR 700
-SR 700
-
-721.0
-
-46
-
-2
-
-Die vollständige Zweckänderung von Bauten und Anlagen ist nach Artikel 24d
-Absatz 2 RPG zulässig. Sie bedarf der Zustimmung der zuständigen Behörde
-der Erziehungsdirektion.
 Art. 84 *
 Zuständigkeit und Verfahren ausserhalb der Bauzone *
 1
 Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion entscheidet über die Zonenkonformität bei Bauvorhaben ausserhalb der Bauzone und
-über Ausnahmegesuche nach den Artikeln 24 bis 24d und 37a des Raumplanungsgesetzes1). Sie holt Amts- und Fachberichte von den betroffenen kantonalen Amtsstellen ein. *
+über Ausnahmegesuche nach den Artikeln 24 bis 24e und 37a RPG. Sie holt
+Amts- und Fachberichte von den betroffenen kantonalen Amtsstellen ein. *
 2
 
 …*
 
+2a
+
+Die vollständige Zweckänderung von Bauten und Anlagen nach Artikel 24d
+Absatz 2 RPG bedarf der Zustimmung der zuständigen Stelle der Erziehungsdirektion. *
 3
 
 …*
 
+3a
+
+Bau- und Wiederherstellungsentscheide für Bauvorhaben ausserhalb der
+Bauzone sind der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion zur Kenntnis zu bringen. *
 4
 
 Die Ausnahmeentscheide können zusammen mit dem Bauentscheid mit Baubeschwerde bei der Bau-, Verkehrs- und Energiedirektion angefochten werden;
 Artikel 40 ist anwendbar.
+
+49
+
+721.0
+
+Art. 84a * Entfernungsauflage
+1
+Bau- und Ausnahmebewilligungen für Bauten und Anlagen ausserhalb der
+Bauzone oder in einer ausserhalb der Bauzone gelegenen Spezialzone können
+mit der Nebenbestimmung versehen werden, dass diese Bauten und Anlagen
+nach Ablauf einer bestimmten Frist oder nach Wegfall der ursprünglichen
+Zweckbestimmung zu entfernen sind, wenn bis zu diesem Zeitpunkt keine
+rechtskräftige Baubewilligung für eine neue Nutzung vorliegt.
+2
+
+Läuft die Frist ab oder fällt die Zweckbestimmung dahin, sind die betreffenden
+Bauten und Anlagen von der Eigentümerin oder vom Eigentümer unverzüglich
+und entschädigungslos zu entfernen, und das natürliche Terrain ist wiederherzustellen.
 Art. 85
 Bauernhofzonen
 1
@@ -2339,13 +2506,10 @@ erfordern.
 Im Falle der vorzeitigen Aufhebung besteht die Nachzahlungspflicht für Abgaben an die Erschliessung und an öffentliche Werke, die mit Rücksicht auf die
 landwirtschaftliche Nutzung festgesetzt worden sind. Der Betrag der Nachzahlung wird aufgrund der neuen Nutzungsmöglichkeiten berechnet; es wird nicht
 rückwirkend Zins erhoben.
-1)
-
-SR 700
-
-47
 
 721.0
+
+50
 
 Art. 86
 Schutzgebiete
@@ -2393,9 +2557,9 @@ die öffentlichen Einrichtungen, Verkehrsanlagen, Industriegeleise und dergleich
 Orts- und Quartierzentren;
 Art, Zahl, Lage und Gestaltung von Bauten und Baugruppen;
 
-721.0
+51
 
-48
+721.0
 
 e
 
@@ -2414,9 +2578,10 @@ Die Überbauungsordnung kann mit Zustimmung der zuständigen Stelle der
 Bau-, Verkehrs- und Energiedirektion Angaben über die vorgesehene Verkehrsführung und Strassensignalisation enthalten. Deren rechtsverbindliche Festsetzung richtet sich nach dem Strassenverkehrsrecht. *
 3
 
-Sofern die Ausgaben für Landerwerb und Erschliessung nicht höher sind als
-die gemäss Artikel 60a Absatz 2 erwarteten Kosten, beschliesst das für die
-Überbauungsordnung zuständige Organ gleichzeitig über die Überbauungsordnung und über die Ausgaben. Andernfalls gilt die normale Zuständigkeitsordnung der Gemeinde für die Ausgaben. *
+Sofern die Planungskosten für die Überbauungsordnung und die Ausgaben
+für Landerwerb und Erschliessung nicht höher sind als die gemäss Artikel 60a
+Absatz 2 erwarteten Kosten, beschliesst das für die Überbauungsordnung zuständige Organ gleichzeitig über die Überbauungsordnung und über die Ausgaben. Andernfalls gilt für die Ausgaben die normale Zuständigkeitsordnung der
+Gemeinde. *
 4
 
 Für die Festlegung der Kostenanteile der Grundeigentümer gilt Artikel 113. *
@@ -2439,63 +2604,24 @@ Plan ordnen.
 3
 
 Sofern eine Überbauungsordnung von den Vorschriften der Grundordnung
-über Art und Mass der Nutzung abweicht, ist in der Vorlage darauf hinzuweisen. Diese Änderungen sind vom Gemeinderat nach Eintritt der Rechtskraft in
-der Grundordnung nachzutragen.
-
-49
+über Art und Mass der Nutzung abweicht, ist in der Vorlage darauf hinzuweisen. *
 
 721.0
+
+52
 
 4
 
 Die Überbauungsordnung kann namentlich für besondere Bauten und Anlagen (Art. 19 f.), Zonen mit Planungspflicht (Art. 92 ff.) und für den Fall der Erstellung von Erschliessungsanlagen durch die Grundeigentümer (Art. 109 ff.)
 besondere Vereinbarungen zwischen der Gemeinde und den Grundeigentümern vorbehalten oder diese als Bestandteil der Überbauungsordnung erklären.
-Art. 90
+Art. 90 *
 
-Baulinien
-1 Im allgemeinen
-1
-Mit Baulinien kann in Überbauungsplänen der gegenüber Strassen, Geleisen,
-Leitungen, Gewässern und dergleichen einzuhaltende Bauabstand bestimmt
-werden. Sie gehen den allgemeinen Abstandsvorschriften vor.
-2
+…
 
-Die Gemeinden bestimmen, ob und wie weit einzelne Bauteile, an Gebäuden
-befestigte bewegliche Einrichtungen und unterirdische Anlagen über die Baulinie vorspringen dürfen. Fehlen solche Bestimmungen, so gelten gegenüber öffentlichen Strassen die Vorschriften des Strassengesetzes über die Benützung
-der Bauverbotszone und gegenüber nachbarlichem Grund jene des Einführungsgesetzes1) zum schweizerischen Zivilgesetzbuch2). *
-3
+Art. 91 *
 
-Erweist es sich bei der Neuanlage oder beim Ausbau einer Verkehrsanlage
-als notwendig, den öffentlichen Verkehrsraum zu verschieben oder zu erweitern, so kann dies innerhalb der beidseitigen Baulinien ohne Änderung der
-Überbauungsordnung geschehen. Die Interessen der Anstösser sind möglichst
-zu berücksichtigen.
-4
+…
 
-Baulinien, die zugleich auch den Waldabstand bestimmen (Waldabstandslinien), dürfen nur mit Zustimmung der kantonalen Volkswirtschaftsdirektion in einem geringeren als dem gesetzlichen Waldabstand festgelegt oder mit vorspringenden Bauteilen (Abs. 2) überschritten werden. *
-Art. 91
-2 Besondere Baulinien
-1
-Mit Gestaltungsbaulinien können das Bauen an die Baulinie vorgeschrieben,
-Lage und Umriss von Gebäuden allseitig bestimmt oder der Verlauf einer
-Fassadenflucht festgelegt werden.
-2
-
-Die rückwärtigen und die Innenbaulinien legen die zulässige horizontale Bautiefe und die Grösse der Innenhöfe fest.
-
-1)
-2)
-
-BSG 211.1
-SR 210
-
-721.0
-
-50
-
-3
-
-Hilfsbaulinien geben die Linie an, bis zu der gebaut werden darf, sofern nicht
-weitergehende allgemeine Abstandsvorschriften bestehen.
 Art. 91a * Baulandumlegung
 1
 Bedingt die neue Regelung der Nutzungsordnung eine Neuordnung der
@@ -2505,38 +2631,41 @@ Eigentumsverhältnisse, ist gleichzeitig mit dem Erlass der Überbauungsordnung 
 Art. 92 *
 Festlegungen der Grundordnung
 1
-Die Grundordnung hat für jede Zone mit Planungspflicht (Art. 73 Abs. 2) den
-Planungszweck, die Art der Nutzung, deren Mass als Planungswert und die
-Gestaltungsgrundsätze für Bauten, Anlagen und Aussenräume festzulegen.
+Die Grundordnung hat für jede Zone mit Planungspflicht (Art. 73) den Planungszweck, die Art der Nutzung, deren Mass als Planungswert und die Gestaltungsgrundsätze für Bauten, Anlagen und Aussenräume festzulegen. Der
+Gemeinderat kann in der Überbauungsordnung baurechtliche Vorschriften, die
+nicht diese Festlegungen betreffen, abweichend zur Grundordnung festlegen. *
 2
 
-Die Grundordnung kann als weitere Vorgabe für die Überbauungsordnung
-den Erlass von Richtlinien vorsehen.
+Die Grundordnung kann als weitere Vorgabe für die Überbauungsordnung die
+Durchführung eines Wettbewerbs oder eines nach anerkannten Regeln durchzuführenden wettbewerbsähnlichen Verfahrens verlangen. *
 Art. 93 *
 Grundsatz des Bauens nach Überbauungsordnung
 1
-Das Bauen in einer Zone mit Planungspflicht setzt eine rechtskräftige Überbauungsordnung (Art. 88) voraus. Wenn aber die Festlegungen der Grundordnung und gegebenenfalls die Richtlinien eingehalten werden, kann die
-Gemeindebehörde
+Das Bauen in einer Zone mit Planungspflicht setzt eine rechtskräftige Überbauungsordnung (Art. 88) voraus. Wenn aber die Festlegungen der Grundordnung eingehalten werden, kann die Gemeindebehörde *
 a
+b*
 
 vor dem Erlass der Überbauungsordnung der Bewilligung eines einzelnen
 Vorhabens zustimmen;
-b * auf den Erlass der Überbauungsordnung verzichten, wenn ein Vorhaben
+auf den Erlass der Überbauungsordnung verzichten, wenn ein Vorhaben
 das Ergebnis eines Projektwettbewerbs ist, der nach anerkannten Verfahrensregeln durchgeführt wurde;
-c * mit Zustimmung der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion auf den Erlass der Überbauungsordnung verzichten, wenn
+
+53
+
+721.0
+
+c*
+
+mit Zustimmung der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion auf den Erlass der Überbauungsordnung verzichten, wenn
 ein Gesamtvorhaben das Planungsziel in der ganzen Zone mit Planungspflicht erfüllt.
 2
 Wurden Bauten unter Verzicht auf den Erlass der Überbauungsordnung erstellt, sind andere Vorhaben nur noch gestattet, wenn sie den Festlegungen
-der Grundordnung und allfälligen Richtlinien entsprechen und sich in die bestehenden Bauten einordnen; andernfalls lebt die Planungspflicht wieder auf.
+der Grundordnung entsprechen und sich in die bestehenden Bauten einordnen;
+andernfalls lebt die Planungspflicht wieder auf. *
 3
 
 Die Grundeigentümer haben Anspruch, dass ihnen das Bauen nach einer
 Überbauungsordnung innert angemessener Frist ermöglicht wird.
-
-51
-
-721.0
-
 4
 
 Die Gemeinde und die Grundeigentümer arbeiten beim Entwerfen der Überbauungsordnung zusammen.
@@ -2547,23 +2676,31 @@ dargetan sein, dass sich die geplante Überbauung zweckmässig in die Gesamtplan
 Art. 94 *
 Verfahren *
 1
-Das Verfahren der Überbauungsordnung wird vom Gemeinderat auf schriftliches Begehren von Grundeigentümern der Zone oder nach ihrer Anhörung von
-Amtes wegen eingeleitet.
+Das Verfahren auf Erlass der Überbauungsordnung richtet sich unter Vorbehalt der nachfolgenden Bestimmungen nach den Artikeln 58 ff. *
+1a
+
+Es wird vom Gemeinderat auf schriftliches Begehren von Grundeigentümerinnen und Grundeigentümern der Zone oder nach ihrer Anhörung von Amtes
+wegen eingeleitet. *
 2
 
-Der Gemeinderat hat innert 18 Monaten wenigstens für das Gebiet der bauwilligen Grundeigentümer die Überbauungsordnung zur Vorprüfung (Art. 59)
-einzureichen und innert zwei Monaten nach Vorprüfung öffentlich aufzulegen.
+Der Gemeinderat hat innert 18 Monaten wenigstens für das Gebiet der bauwilligen Grundeigentümerinnen und Grundeigentümer die Überbauungsordnung zur Vorprüfung (Art. 59) einzureichen und innert zwei Monaten nach Vorprüfung öffentlich aufzulegen. *
 3
 
 Er beschliesst in der Regel innert drei Monaten nach Ablauf der Einsprachefrist über die Überbauungsordnung. Für die Genehmigung gilt Artikel 61.
 4
 
 Wird eine der Fristen der Absätze 2 und 3 nicht eingehalten, können die
-Grundeigentümer den auf ihre eigenen Kosten erarbeiteten Entwurf einer Überbauungsordnung einreichen; sie haben Anspruch darauf, dass darüber unverzüglich das Vorprüfungs-, Auflage- und Genehmigungsverfahren durchgeführt
-wird.
+Grundeigentümerinnen und Grundeigentümer den auf ihre eigenen Kosten erarbeiteten Entwurf einer Überbauungsordnung einreichen; sie haben Anspruch
+darauf, dass darüber unverzüglich das Vorprüfungs-, Auflage- und Genehmigungsverfahren durchgeführt wird. Änderungen am Entwurf durch den Gemeinderat bleiben vorbehalten; Planungsbehörde bleibt der Gemeinderat. *
+
+721.0
+
+54
+
 5
 
-Auf ihr Begehren kann der Gemeinderat die Erarbeitung der Überbauungsordnung von Anfang an den Grundeigentümern übertragen.
+Auf ihr Begehren kann der Gemeinderat die Erarbeitung der Überbauungsordnung von Anfang an den Grundeigentümerinnen und Grundeigentümern
+übertragen. *
 Art. 95 *
 Rechtspflege *
 1
@@ -2578,13 +2715,9 @@ Gemeinde (Art. 92 Abs. 1). Die Grundeigentümer können als Grundlage ein
 Bauprojekt vorlegen. *
 3
 
-In den Fällen von Artikel 94 Absatz 4 und 5 kann das Amt für Gemeinden und
-Raumordnung die von den Grundeigentümern entworfene Überbauungsordnung genehmigen.
+…*
 
-721.0
 4
-
-52
 
 Im übrigen findet Artikel 61a sinngemäss Anwendung.
 
@@ -2594,13 +2727,84 @@ Sofern die nach Artikel 60a Absatz 2 festgelegte Kostengrenze für das Planverfa
 Kosten des Verfahrens auf Erlass der Überbauungsordnung.
 2
 
-Gilt die Überbauungsordnung auch als Baubewilligung, erhebt die Gemeinde
-die Baubewilligungsgebühr.
+Gilt die Überbauungsordnung auch als Baubewilligung, wird eine Baubewilligungsgebühr erhoben. *
 Art. 96
 Durchführung *
 1
 Können Grundstücke nur bei Mitwirkung weiterer Grundeigentümer des Plangebietes überbaut werden (Erschliessung, Gemeinschaftsanlagen, Anpassungen und dgl.), so sind diese Grundeigentümer verpflichtet, ihre Mitwirkung
 rechtzeitig zu leisten.
+
+2.2.6 Baulinien und Baubereich *
+Art. 96a *
+
+Baulinien
+1 Im Allgemeinen
+1
+Baulinien werden in einem Nutzungsplanverfahren festgelegt.
+2
+
+Sie gehen den allgemeinen Abstandsvorschriften vor.
+
+55
+
+721.0
+
+3
+
+Die Gemeinden bestimmen, ob und wie weit einzelne Bauteile, an Gebäuden
+befestigte bewegliche Einrichtungen und unterirdische Anlagen über die Baulinie vorspringen dürfen. Fehlen solche Bestimmungen, so gelten gegenüber öffentlichen Strassen die Vorschriften der Strassengesetzgebung über die Benützung der Bauverbotszone und gegenüber nachbarlichem Grund jene des
+EG ZGB.
+4
+
+Erweist es sich bei der Neuanlage oder beim Ausbau einer Verkehrsanlage
+als notwendig, den öffentlichen Verkehrsraum zu verschieben oder zu erweitern, so kann dies innerhalb der beidseitigen Baulinien ohne Änderung des
+Nutzungsplans oder der Überbauungsordnung geschehen. Die Interessen der
+Anstösserinnen und Anstösser sind möglichst zu berücksichtigen.
+5
+
+Baulinien, die zugleich auch den Waldabstand bestimmen (Wald- Baulinien),
+dürfen nur mit Zustimmung der zuständigen Stelle der Volkswirtschaftsdirektion
+in einem geringeren als dem gesetzlichen Waldabstand festgelegt oder mit vorspringenden Bauteilen (Abs. 3) überschritten werden.
+Art. 96b * 2 Besondere Baulinien
+1
+Mit Gestaltungsbaulinien können das Bauen an die Baulinie vorgeschrieben,
+Lage und Umriss von Gebäuden allseitig bestimmt oder der Verlauf einer
+Fassadenflucht festgelegt werden.
+2
+
+Die rückwärtigen und die Innenbaulinien legen die zulässige horizontale Bautiefe und die Grösse der Innenhöfe fest.
+3
+
+Hilfsbaulinien geben die Linie an, bis zu der gebaut werden darf, sofern nicht
+weitergehende allgemeine Abstandsvorschriften bestehen.
+Art. 96c * Baubereich
+1
+Der Baubereich wird in einem Nutzungsplanverfahren festgelegt.
+2
+
+Er geht den allgemeinen Abstandsvorschriften und den Baulinien vor.
+
+3
+
+Die Gemeinden bestimmen, ob und wie weit einzelne Bauteile, an Gebäuden
+befestigte bewegliche Einrichtungen und unterirdische Anlagen über den Baubereich vorspringen dürfen. Fehlen solche Bestimmungen, so gelten gegenüber öffentlichen Strassen die Vorschriften der Strassengesetzgebung über die
+Benützung der Bauverbotszone und gegenüber nachbarlichem Grund jene des
+EG ZGB.
+4
+
+Die Festlegung des Baubereichs, der zugleich den Waldabstand in einem geringeren als dem gesetzlichen Waldabstand festlegt, bedarf der Zustimmung
+der zuständigen Stelle der Volkswirtschaftsdirektion.
+
+721.0
+
+56
+
+Art. 96d * Kantonsstrassen
+1
+Die Gemeinden können gegenüber Kantonsstrassen nur Baulinien und Baubereiche festlegen, die der baulichen Gestaltung dienen.
+2
+
+Die Strassenabstände des SG sind einzuhalten.
 
 2.3 Regionalplanung
 Art. 97
@@ -2621,15 +2825,6 @@ kommenden Planungsregionen sind vorgängig anzuhören. *
 4
 
 Die zugewiesene Gemeinde ist für ihren Kostenanteil an der regionalen Richtplanung ersatzpflichtig. *
-
-1)
-
-BSG 170.11
-
-53
-
-721.0
-
 Art. 97a * Regionalkonferenz
 1
 Wo eine Regionalkonferenz nach den Bestimmungen des Gemeindegesetzes
@@ -2637,13 +2832,22 @@ besteht, tritt diese für die Abstimmung von Siedlungsentwicklung und Gesamtverk
 Absatz 1.
 2
 
-Der Regionalkonferenz obliegt zudem die regionale Richtplanung. Soweit die
-regionale Richtplanung nur Teilgebiete betrifft, kann die Regionalkonferenz diese Aufgabe in ihrem Geschäftsreglement an eine Teilkonferenz übertragen.
+Die Regionalkonferenz ist zudem für die regionale Richtplanung zuständig.
+Soweit die regionale Richtplanung nur Teilgebiete betrifft, obliegt der Beschluss
+über die teilregionalen Richtplanungen den betreffenden Gemeindevertretungen in der Regionalversammlung. *
 3
 
 Der Kanton kann bestehende Planungsregionen während längstens drei
 Jahren nach der Einführung einer Regionalkonferenz im bisherigen Umfang mit
 Beiträgen nach Artikel 139 Absatz 1 Buchstabe a weiter unterstützen.
+1)
+
+BSG 170.11
+
+57
+
+721.0
+
 Art. 98 *
 Aufgaben *
 1
@@ -2669,24 +2873,23 @@ Die Mitgliedergemeinden können den Planungsregionen bzw. Regionalkonferenzen im
 5
 
 Wird eine Gemeinde durch eine im regionalen Interesse beschlossene Massnahme besonders schwer belastet, kann ein regionaler Lastenausgleich stattfinden.
-
-721.0
-
-54
-
 Art. 98a * Regionales Gesamtverkehrs- und Siedlungskonzept
 1
 Das regionale Gesamtverkehrs- und Siedlungskonzept (RGSK) umfasst die
 Planung und gegenseitige Abstimmung von Gesamtverkehr und Siedlung.
 2
+3
 
 Das RGSK beinhaltet das Agglomerationsprogramm gemäss Bundesrecht.
-
-3
 
 Der Regierungsrat legt nach Anhörung der Regionalkonferenzen zeitliche und
 inhaltliche Vorgaben für die Erarbeitung der RGSK fest. Er stützt sich dabei insbesondere auf die kantonale Richtplanung. Die Vorgaben umfassen namentlich
 die Grundsätze und Schwerpunkte für die Bevölkerungs-, Siedlungs- und Verkehrsentwicklung, die verkehrsintensiven Vorhaben und die Erschliessungsqualität mit dem öffentlichen Verkehr.
+
+721.0
+
+58
+
 4
 
 Der Regierungsrat stimmt die von den Regionen eingereichten RGSK mit den
@@ -2713,14 +2916,6 @@ kommunale Überbauungsordnung.
 Für das Verfahren gelten die Artikel 58 ff. sinngemäss. Vorbehalten bleibt die
 fakultative Volksabstimmung (Art. 150 und 152 GG1)).
 
-1)
-
-BSG 170.11
-
-55
-
-721.0
-
 2.4. Kantonsplanung
 Art. 99
 Aufgaben und Organisation
@@ -2731,6 +2926,15 @@ der raumwirksamen Tätigkeiten im Kanton und entscheidet im Konfliktsfall.
 
 Die Direktionen und Fachstellen des Kantons erarbeiten die Grundlagen und
 erlassen die Pläne, die für ihre raumwirksamen Aufgaben erforderlich sind.
+
+1)
+
+BSG 170.11
+
+59
+
+721.0
+
 3
 
 Die Justiz-, Gemeinde- und Kirchendirektion bereitet die raumplanerischen
@@ -2769,15 +2973,7 @@ Der Regierungsrat kann mit dem Raumplanungsbericht dem Grossen Rat
 Grundsatzfragen der kantonalen Raumplanung zur Stellungnahme vorlegen.
 4
 
-1)
-
 Der Raumplanungsbericht wird in geeigneter Weise veröffentlicht.
-
-SR 700
-
-721.0
-
-56
 
 Art. 101 *
 
@@ -2788,6 +2984,16 @@ Mineralölsteuer (MinVG2)).
 2
 
 Der Regierungsrat schliesst die entsprechenden Vereinbarungen über die Mitfinanzierung mit dem Bund ab.
+1)
+2)
+
+SR 700
+SR 725.116.2
+
+721.0
+
+60
+
 3
 
 Vor dem Abschluss von solchen Vereinbarungen hört der Regierungsrat die
@@ -2818,34 +3024,28 @@ Industriezonen, Ablagerungs- und Materialabbaustellen;
 Massnahmen der Ortsbild-, Landschafts- und Ufergestaltung (Art. 9–11);
 Massnahmen zur Erschliessung und Ausstattung von Erholungsgebieten
 (Art. 116 ff.);
-e
-Zonen für öffentliche Nutzungen, Zonen für Sport- und Freizeitanlagen,
-Grünzonen und Schutzgebiete;
-f * Massnahmen zur Realisierung von im kantonalen Richtplan bezeichneten
-Entwicklungsschwerpunkten (ESP).
+e * Zonen für öffentliche Nutzungen, insbesondere für Halteplätze für Fahrende, sowie Zonen für Sport- und Freizeitanlagen, Grünzonen und Schutzgebiete;
+f * Massnahmen zur Realisierung von Entwicklungsschwerpunkten (ESP)
+und anderen im kantonalen Richtplan bezeichneten Vorhaben mit gewichtigen Auswirkungen auf Raum und Umwelt.
 2
 Eine kantonale Überbauungsordnung hat dieselben Rechtswirkungen wie
 kommunale Überbauungsordnungen. *
-
-2)
-
-SR 725.116.2
-
-57
-
-721.0
-
 3
 
 Gegen die Verfügung der Justiz-, Gemeinde- und Kirchendirektion kann beim
 Regierungsrat Beschwerde geführt werden. *
 4
 
-Beschwerdebefugt sind die Einsprecher im Rahmen ihrer Einspracherügen
-sowie die betroffenen Gemeinden und Planungsregionen bzw. Regionalkonferenzen (Art. 97 Abs. 1). *
+Beschwerdebefugt sind die Einsprecherinnen und Einspracher sowie die
+betroffenen Gemeinden und Planungsregionen bzw. Regionalkonferenzen
+(Art. 97 Abs. 1). *
 5
 
 Artikel 61b ist sinngemäss anwendbar. *
+
+61
+
+721.0
 
 2.5 Richtplan nach Raumplanungsgesetz
 Art. 103
@@ -2878,10 +3078,6 @@ Art. 105 *
 
 …
 
-721.0
-
-58
-
 3 Massnahmen und Finanzierung
 3.1 Erschliessung der Bauzone
 Art. 106
@@ -2889,6 +3085,11 @@ Zweck; Begriffe
 1
 Die Erschliessung soll die zonengemässe Nutzung der Grundstücke ermöglichen, indem diese zugänglich gemacht, mit Wasser und Energie versorgt und
 indem die Abwasser beseitigt werden. Die Erschliessungsanlagen sind auf diesen Zweck auszurichten.
+
+721.0
+
+62
+
 2
 
 Für die Strassenerschliessung und, soweit die besondere Gesetzgebung oder
@@ -2926,11 +3127,6 @@ Strassen.
 3
 Die Vorschriften über die Detailerschliessung sind nicht anwendbar auf Hauszufahrt und Hausanschlüsse sowie auf Spiel- und Freizeitanlagen, die mit der
 Detailerschliessung kombiniert sind.
-
-59
-
-721.0
-
 Art. 108 * Zuständigkeit; Erschliessungsprogramm
 1
 Die Gemeinde projektiert und baut die Erschliessungsanlagen, soweit dafür
@@ -2944,6 +3140,11 @@ erschliessen. *
 
 Der Gemeinderat beschliesst das Erschliessungsprogramm. Darin wird aufgezeigt, wie, wann und mit welchen Gesamtkosten die Erschliessung, ihr Ausbau
 oder Ersatz in den einzelnen Etappen erfolgen. *
+
+63
+
+721.0
+
 4
 
 Die Gemeinde passt das Erschliessungsprogramm veränderten Verhältnissen
@@ -2961,27 +3162,20 @@ Art. 108a * Erschliessungsanspruch
 Liegt eine Überbauungsordnung vor oder ist keine nötig, so gilt:
 a
 
-b
-c
-d
-
 Die Eigentümer, deren Grundstückflächen gesamthaft mindestens 50 Prozent der Fläche des Perimeters umfassen oder deren Grundstücke an
 erschlossenes Gebiet angrenzen beziehungsweise in einer Überbauungsordnung für eine vorgezogene Erschliessung vorgesehen sind, haben
 einen Anspruch auf Erschliessung.
+b
 Der Erschliessungsanspruch besteht erst nach Ablauf der im Erschliessungsprogramm festgelegten Frist, spätestens aber 15 Jahre nach der
 rechtskräftigen Einzonung.
+c
 Der Anspruch ist mit Gesuch um Fristansetzung an die Gemeinde und um
 Ermächtigung der Eigentümer, nach Ablauf der Frist die Erschliessung
 selber zu erstellen, beim Regierungsstatthalter geltend zu machen.
+d
 Die Gesuchstellenden können verlangen, dass das Gemeinwesen ein ihm
 zustehendes Enteignungsrecht auf sie überträgt.
-
-721.0
-
-60
-
 2
-
 Haben die Gesuchstellenden die Anlagen erstellt, erstattet ihnen die Gemeinde die Kosten abzüglich eigene Grundeigentümerbeiträge und Anschlussgebühren zurück, sobald die Anlagen nach Massgabe von Artikel 109 Absatz 2 zu
 Eigentum und Unterhalt an sie übergegangen sind.
 Art. 109
@@ -2994,7 +3188,13 @@ Planung und Erstellung von Erschliessungsanlagen überbinden. Es gelten dafür f
 a
 
 Die Anlagen sind gemäss einer allenfalls bestehenden oder vorgeschriebenen Überbauungsordnung zu erstellen.
+
+721.0
+
+64
+
 b
+
 Zeit und Höhe der Leistungen der Gemeinde an die betreffenden Anlagen
 und der Grundeigentümeranteil (Art. 112 Abs. 1) müssen rechtskräftig
 festgelegt sein.
@@ -3023,11 +3223,6 @@ der Kostenanteile der Gemeinde und der übrigen Grundeigentümer zinslos vorzusc
 2
 
 Der Gemeindeanteil wird ein Jahr nach der amtlichen Abnahme der fertig gestellten Anlagen fällig. *
-
-61
-
-721.0
-
 3
 
 Die Beiträge der übrigen Grundeigentümer werden mit der Nutzung ihrer
@@ -3044,7 +3239,13 @@ die einmaligen Gebühren an Versorgungs- und Entsorgungsanlagen nach
 den Bestimmungen der besonderen Gesetzgebung. Zur Vorfinanzierung
 von Anlagen können die Gemeinden in ihren Reglementen den Bezug von
 Grundeigentümerbeiträgen vorsehen, die an die einmaligen Gebühren anzurechnen sind.
+
+65
+
+721.0
+
 2
+
 In Überbauungsordnungen können die Grundeigentümerabgaben an die
 Erschliessung pauschal festgesetzt werden. Die Vorschriften müssen sicherstellen, dass die Leistungspflichtigen nicht unverhältnismässig belastet werden
 und dass die Interessen der besonderen Erschliessungsträger gewahrt bleiben.
@@ -3075,11 +3276,6 @@ Grundeigentümer, die einen aussergewöhnlichen Erschliessungsaufwand verursache
 Die Gemeinde trägt die Strassenbaukosten, die nach den vorstehenden
 Grundsätzen nicht auf die Grundeigentümer überwälzt werden können oder die
 nicht einbringlich sind.
-
-721.0
-
-62
-
 Art. 113
 
 2 Verfahren
@@ -3099,6 +3295,11 @@ Verwaltungsgericht geführt werden. *
 
 Der rechtskräftige Beschluss über den Kostenanteil der Grundeigentümer
 kann im Verfahren nach Artikel 114 nicht mehr angefochten werden. *
+
+721.0
+
+66
+
 Art. 114
 2.2 Festsetzung der Beiträge *
 1
@@ -3125,14 +3326,6 @@ Art. 115
 Die Gemeinde verwirkt ihren Beitragsanspruch, wenn sie den Beitragsplan
 oder die Kostenverfügung nicht innert zwei Jahren seit Vollendung des
 Strassenbaus den beteiligten Grundeigentümern eröffnet. Falls die Strassenbaukosten nicht innert nützlicher Frist bekannt sind, kann sie die Beitragsverfügung mit einem Berichtigungsvorbehalt versehen.
-1)
-
-SR 281.1
-
-63
-
-721.0
-
 2
 
 Zur Sicherung der Beiträge besteht zu Gunsten der Gemeinde ein gesetzliches Grundpfandrecht im Sinne von Artikel 109a Buchstabe d EG ZGB. *
@@ -3146,12 +3339,21 @@ ff.) bezeichnet sind, sind namentlich im Bereiche städtischer Agglomerationen
 entsprechend den Bedürfnissen der Bevölkerung zu erschliessen und auszustatten.
 2
 
-Insbesondere sollen
-
 a
 
+1)
+
+Insbesondere sollen
 das Wanderwegnetz gemäss den Grundsätzen des Bundes seiner Zweckbestimmung erhalten, nötigenfalls wiederhergestellt oder ergänzt werden;
+
+SR 281.1
+
+67
+
+721.0
+
 b
+
 geeignete Wegverbindungen als Radwanderwege bezeichnet und gestaltet, allenfalls ergänzt werden;
 c
 Rast- und Spielplätze angelegt und Aussichtspunkte erschlossen werden.
@@ -3178,11 +3380,6 @@ Ausführung und Unterhalt
 Die Gemeinden sorgen für die plangemässe Ausführung der vorgesehenen
 Anlagen und Massnahmen einschliesslich der Markierung, soweit diese nicht
 Aufgabe des Kantons ist. Sie arbeiten dabei mit den in Artikel 117 Absatz 2 genannten Organisationen und bei Anlagen im Wald mit den Forstorganen zusammen. *
-
-721.0
-
-64
-
 2
 
 Sie unterhalten die Wege und Anlagen, soweit diese Aufgabe nicht gemäss
@@ -3192,6 +3389,10 @@ besonderer Vorschrift oder Vereinbarung den Eigentümern oder Dritten obliegt.
 Ist die plangemässe Erstellung der Wege und Anlagen oder ihr gehöriger Unterhalt in Frage gestellt und werden dadurch öffentliche Interessen erheblich
 beeinträchtigt, so kann die Justiz-, Gemeinde- und Kirchendirektion nach
 fruchtloser Mahnung der Pflichtigen auf deren Kosten die Ersatzvornahme anordnen. Bei Rad-, Fuss- und Wanderwegen ist die Bau-, Verkehrs- und Energiedirektion zuständig. *
+
+721.0
+
+68
 
 3.3 Baulandumlegung, Grenzregulierung, Ablösung von Dienstbarkeiten
 Art. 119
@@ -3221,22 +3422,12 @@ a
 b
 c*
 
-1)
-
 durch Mehrheitsbeschluss der beteiligten Grundeigentümer oder
 durch Beschluss des Gemeinderates oder
 durch Anordnung der Bau-, Verkehrs- und Energiedirektion auf Antrag der
 zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion oder im
 Einvernehmen mit dieser.
-
-BSG 732.11
-
-65
-
-721.0
-
 2
-
 Der Einleitungsbeschluss wird im Grundbuch angemerkt. Das Grundbuchamt
 gibt den beteiligten Grundeigentümern davon Kenntnis. Während des Umlegungsverfahrens sind rechtliche oder tatsächliche Änderungen, welche die Umlegung beeinträchtigen könnten, untersagt. *
 3
@@ -3249,6 +3440,14 @@ Art. 121
 Sind alle Beteiligten mit der geplanten Umlegung einverstanden, so können
 sie ohne Gründung einer Umlegungsgenossenschaft nach den Bestimmungen
 des Dekrets eine Umlegung nach Vereinbarung durchführen.
+1)
+
+BSG 732.11
+
+69
+
+721.0
+
 Art. 122
 4 Umlegungsgenossenschaft
 1
@@ -3272,11 +3471,6 @@ bisherigen Besitzstandes, die Neuzuteilung und allfällige Ausgleichsentschädig
 von der Umlegungsgenossenschaft bestellte Umlegungsausschuss prüft die
 Einsprachen, versucht eine Verständigung herbeizuführen, und entscheidet
 über unerledigte Einsprachen. Gegen seinen Einspracheentscheid kann Beschwerde bei der örtlich zuständigen Enteignungsschätzungskommission geführt werden. Der Beschwerdeentscheid der Enteignungsschätzungskommission kann beim Verwaltungsgericht angefochten werden. *
-
-721.0
-
-66
-
 Art. 123
 5 Durchführung von Amtes wegen
 1
@@ -3289,6 +3483,11 @@ Der Gemeinderat beziehungsweise die zuständige Stelle der Bau-, Verkehrsund Ene
 des Umlegungsausschusses und bestimmt den technischen Leiter und einen
 im Notariatsregister des Kantons Bern eingetragenen Notar. Die beteiligten
 Grundeigentümer sind dazu anzuhören. *
+
+721.0
+
+70
+
 3
 
 Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion ist befugt, alle
@@ -3321,17 +3520,9 @@ Ablösung von Dienstbarkeiten
 In sinngemässer Anwendung des Enteignungsgesetzes 1) können abgelöst
 oder verlegt werden
 a
-1)
-
-Dienstbarkeiten, die zwingenden Bauvorschriften widersprechen;
-BSG 711.0
-
-67
-
-721.0
-
 b
 
+Dienstbarkeiten, die zwingenden Bauvorschriften widersprechen;
 Dienstbarkeiten, die eine im öffentlichen Interesse notwendige rationelle
 Nutzung des Bodens verunmöglichen, ohne dass ein genügendes Interesse des Dienstbarkeitsberechtigten diese Folge rechtfertigen würde.
 2
@@ -3342,17 +3533,112 @@ Verwaltungsgericht angefochten werden. *
 
 Der Dienstbarkeitsberechtigte ist nach enteignungsrechtlichen Grundsätzen
 zu entschädigen. Der Eigentümer des dienenden Grundstücks hat einen seinem Vorteil entsprechenden Beitrag an die Entschädigung zu leisten. Im Streitfall entscheidet der Enteignungsrichter. *
+1)
+
+BSG 711.0
+
+71
+
+721.0
+
 4
 
 Die Ablösung oder Verlegung wird mit der Bezahlung der Entschädigung von
 Gesetzes wegen rechtswirksam. Die Rechtsänderung ist im Grundbuch nachzutragen.
+
+3.3a Förderung und Sicherung der Verfügbarkeit von Bauland *
+Art. 126a * Grundsatz
+1
+Die Gemeinden treffen die notwendigen Massnahmen, damit das Land in
+Bauzonen überbaut oder zonenkonform genutzt wird.
+2
+
+a
+b
+c
+d
+e
+
+Als Massnahmen nach Absatz 1 gelten insbesondere:
+die Baulandumlegung (Art. 119 ff.),
+die vertragliche Bauverpflichtung (Art. 126b),
+die bedingte Einzonung (Art. 126c),
+die Anordnung der Bauverpflichtung und die zur Durchsetzung nötigen
+Massnahmen (Art. 126d),
+der Ausgleich von Planungsvorteilen (Art. 142 ff.).
+
+Art. 126b * Vertragliche Bauverpflichtung
+1
+Die Gemeinde kann mit Grundeigentümerinnen und Grundeigentümer vertraglich vereinbaren, das der Bauzone zugewiesene Land innert einer bestimmten Frist zu überbauen oder zonenkonform zu nutzen und der Gemeinde
+für den Fall der Nichtbeachtung ein übertragbares Kaufrecht zum Verkehrswert
+einzuräumen. Das Kaufrecht ist im Grundbuch anzumerken.
+2
+
+Die Gemeinde sorgt dafür, dass in Ausübung des Kaufrechts erworbenes
+Land so bald als möglich überbaut oder zonenkonform genutzt wird.
+3
+
+Der Kanton kann das Kaufrecht anstelle der Gemeinde ausüben, wenn das
+Land für die Realisierung von wichtigen, im kantonalen Richtplan bezeichneten
+Vorhaben benötigt wird und die Gemeinde auf die Ausübung des Kaufrechts
+verzichtet hat.
+Art. 126c * Bedingte Einzonung
+1
+Die Zuweisung von Land zu einer Bauzone kann an die Bedingung geknüpft
+werden, dass das Land innert einer bestimmten Frist überbaut wird.
+2
+
+Wird mit der Überbauung nicht innerhalb der Frist begonnen, fällt das bedingt
+eingezonte Land von Gesetzes wegen entschädigungslos der Landwirtschaftszone zu.
+
+721.0
+
+72
+
+3
+
+Der Gemeinderat erlässt eine Feststellungsverfügung über das Dahinfallen
+der Einzonung, publiziert diese und stellt sie der zuständigen Stelle der Justiz-,
+Gemeinde- und Kirchendirektion zu.
+Art. 126d * Anordnung der Bauverpflichtung
+1
+Wenn ein überwiegendes öffentliches Interesse es rechtfertigt und andere
+Massnahmen nicht ausreichen, damit das Land in Bauzonen seiner Bestimmung zugeführt wird, kann eine Frist von fünf bis 15 Jahren angeordnet werden, innert welcher eingezontes Land überbaut oder zonenkonform genutzt
+werden muss. Bauliche Erweiterungsmöglichkeiten von bestehenden Industrieund Gewerbebetrieben sind wenn immer möglich zu gewährleisten.
+2
+
+Das für den Planerlass zuständige Organ kann die Bauverpflichtung im Nutzungsplanverfahren anordnen und lässt sie im Grundbuch anmerken.
+3
+
+Der Gemeinderat kann die Bauverpflichtung nachträglich anordnen, wenn bereits rechtskräftig eingezontes Land nicht überbaut oder nicht zonenkonform
+genutzt wird. Er lässt die Bauverpflichtung im Grundbuch anmerken.
+4
+
+Erfolgt die Überbauung oder die zonenkonforme Nutzung aus Gründen, für
+welche die Grundeigentümerin oder der Grundeigentümer verantwortlich ist,
+nicht innerhalb der angeordneten Frist, schuldet er oder sie eine jährlich wiederkehrende Lenkungsabgabe, die auf dem Verkehrswert des betroffenen
+Landes berechnet wird. Die Lenkungsabgabe wird ab dem ersten Jahr nach
+Ablauf der angeordneten Frist erhoben und beträgt im ersten Jahr ein Prozent
+des Verkehrswerts, im zweiten Jahr zwei Prozent des Verkehrswerts, im dritten
+Jahr drei Prozent des Verkehrswerts, im vierten Jahr vier Prozent des Verkehrswerts und ab dem fünften Jahr fünf Prozent des Verkehrswerts.
+5
+
+Der Ertrag aus der Lenkungsabgabe nach Absatz 4 kommt vollumfänglich der
+Gemeinde zu. Er ist in eine Spezialfinanzierung nach Artikel 142f Absatz 3 einzulegen und zweckgebunden zur Finanzierung von Massnahmen nach Artikel 142f Absatz 2 zu verwenden.
 
 3.4 Enteignung und Eigentumsbeschränkungen
 Art. 127
 Verhältnis zu den Enteignungsgesetzen
 1
 Soweit dieses Gesetz nicht ergänzende oder abweichende Vorschriften aufstellt, gilt für die formelle und die materielle Enteignung das kantonale Enteignungsgesetz1).
+1)
+
+BSG 711.0
+
+73
 2
+
+721.0
 
 Vorbehalten bleibt die Enteignungsgesetzgebung des Bundes.
 
@@ -3368,23 +3654,13 @@ b
 c
 d
 
-1)
-
 Zonen für öffentliche Nutzungen;
 Grünzonen, deren Erwerb durch die Gemeinde im Plan vorgesehen ist;
 Erschliessungs- und Verkehrsanlagen sowie Anlagen des Wasserbaus;
 Massnahmen des Schutzes oder der Gestaltung des Ortsbildes und der
 Landschaft oder der Altstadt- oder Quartiersanierung gemäss Artikel 88
 Absatz 1 Buchstaben f oder g.
-
-BSG 711.0
-
-721.0
-
-68
-
 2
-
 Das Enteignungsrecht erstreckt sich auf dingliche und obligatorische Rechte
 sowie Nachbarrechte, die zur Ausführung der geplanten Bauten, Anlagen oder
 Massnahmen benötigt werden oder ihr entgegenstehen.
@@ -3409,27 +3685,30 @@ ihrer Wirkung einer Enteignung gleichkommen.
 Entschädigungsansprüche sind zu richten
 
 a
+b*
+c*
+d
 
 bei Eigentumsbeschränkungen, die im Interesse öffentlicher Bauten oder
 Anlagen verfügt sind, an den Träger der betreffenden öffentlichen Aufgabe;
-b * bei Eigentumsbeschränkungen aus kantonalen Überbauungsordnungen
+bei Eigentumsbeschränkungen aus kantonalen Überbauungsordnungen
 an den Kanton;
-c * bei Eigentumsbeschränkungen aus regionalen Überbauungsordnungen
+bei Eigentumsbeschränkungen aus regionalen Überbauungsordnungen
 (Art. 98b) an die Regionalkonferenzen;
-d
 in den übrigen Fällen an die Gemeinde.
+
+721.0
+
+74
+
 3
+
 Der Entschädigungspflichtige kann auf den Rückgriff nehmen, in dessen Interesse oder an dessen Stelle der Eingriff vorgenommen worden ist. Wer in Anspruch genommen werden soll, ist zum Verfahren vor dem Enteignungsrichter
 beizuladen.
 Art. 131
 2 Erschliessungsanlagen
 1
 Die Festlegung einer Erschliessungsanlage in einem Überbauungsplan begründet in der Regel keinen Anspruch aus materieller Enteignung.
-
-69
-
-721.0
-
 2
 
 Nach Ablauf von zehn Jahren seit der Planauflage kann der Grundeigentü mer, der durch die Weiterdauer des Plans nachweisbar geschädigt wäre, vom
@@ -3460,29 +3739,28 @@ Für diesen Fall gilt:
 a
 b*
 
-c
-d
-
 Das Gemeinwesen bestimmt das betroffene Gebiet innert drei Monaten
 seit Planungsanzeige als Planungszone (Art. 62 f.).
 Die Vollstreckung des Urteils über die Entschädigungspflicht bleibt, der
 Kostenentscheid ausgenommen, für so lange aufgeschoben, als die
 Rechtswirkungen der Planungszone gemäss Artikel 62a Absätze 2 und 3
 andauern.
+
+75
+
+721.0
+
+c
+
 Der aufgeschobene Urteilsinhalt ist nicht mehr vollstreckbar, wenn die dafür massgebenden Vorschriften aufgrund der Planungszone aufgehoben
 oder geändert werden.
+d
 Das Gemeinwesen hat dem Entschädigungsberechtigten die Aufhebung
 oder Änderung nach Eintritt der Rechtskraft schriftlich mitzuteilen unter
 Hinweis darauf, dass er innert drei Monaten seit Empfang der Mitteilung
 den Enteignungsrichter um Neubestimmung der Entschädigung ersuchen
 kann.
-
-721.0
-
-70
-
 3
-
 Unterlässt das Gemeinwesen die rechtzeitige Planungsanzeige oder werden
 die massgebenden Vorschriften oder Pläne nicht fristgemäss aufgehoben oder
 geändert, so gilt die vom Enteignungsrichter festgelegte Entschädigung als gebundene Ausgabe des pflichtigen Gemeinwesens. Dasselbe gilt für eine vom
@@ -3520,23 +3798,21 @@ Beschränkungen von untergeordneter Bedeutung
 Als Eigentumsbeschränkungen von untergeordneter Bedeutung sind namentlich die nachgenannten Massnahmen des zuständigen Gemeinwesens oder
 der von ihm ermächtigten Unternehmung zu dulden:
 a
-b
-
 1)
 
 die Planung vorbereitende Handlungen, wie Begehungen, Planaufnahmen, Vermessungen, Bodenuntersuchungen;
-das Anbringen von Vorrichtungen und Weisungszeichen auf Privatboden,
-wie von Verkehrssignalen, Wegweisern und Markierungen für Wanderwege, Kennzeichen und Hinweisschilder für öffentliche Anlagen jeder Art, ferner von Hydranten, Beleuchtungsvorrichtungen, öffentlichen Uhren und
-von Anhängevorrichtungen für die Oberleitungen öffentlicher Verkehrsmittel;
-
 SR 220
-
-71
 
 721.0
 
-c
+76
 
+b
+
+das Anbringen von Vorrichtungen und Weisungszeichen auf Privatboden,
+wie von Verkehrssignalen, Wegweisern und Markierungen für Wanderwege, Kennzeichen und Hinweisschilder für öffentliche Anlagen jeder Art, ferner von Hydranten, Beleuchtungsvorrichtungen, öffentlichen Uhren und
+von Anhängevorrichtungen für die Oberleitungen öffentlicher Verkehrsmittel;
+c
 das Einlegen von Kanälen und Leitungen in das für den Bau von Strassen
 ausgeschiedene Land vor dem Erwerb, ferner die Durchleitung durch Privatland von Leitungen für Gemeinschaftsantennenanlagen.
 2
@@ -3571,6 +3847,10 @@ der Planungsregionen bzw. Regionalkonferenzen für ihre Mitarbeit am Richtplan g
 
 Das Nähere bestimmt die Verordnung. *
 
+77
+
+721.0
+
 Art. 139 *
 
 Staatsbeiträge
@@ -3578,15 +3858,9 @@ Staatsbeiträge
 1
 Der Kanton kann mit Beiträgen unterstützen
 a*
-
-Planungsregionen bzw. Regionalkonferenzen und deren Planungen;
-
-721.0
-
-72
-
 b*
 
+Planungsregionen bzw. Regionalkonferenzen und deren Planungen;
 Projekte (Grundlagen, Planungen oder Massnahmen) der Raumplanung
 von Gemeinden, Planungsregionen bzw. Regionalkonferenzen und Privaten mit ökologischer oder wirtschaftlicher Bedeutung, sofern sie von besonderem kantonalem Interesse sind;
 c
@@ -3625,6 +3899,11 @@ die Aufsicht.
 2
 Vor Erlass, Änderung oder Aufhebung der Verordnung hört der Regierungsrat
 die Planungsregionen bzw. Regionalkonferenzen und die betroffenen Organisationen an. *
+
+721.0
+
+78
+
 Art. 141
 Grundeigentümerbeiträge
 1
@@ -3635,21 +3914,124 @@ Die Grundeigentümer bezahlen die Erschliessungsabgaben gemäss Artikel
 Sie können ausserdem durch Gemeindereglement beziehungsweise durch
 das Organisationsreglement eines Gemeindeverbandes verpflichtet werden, an
 öffentliche Werke und Massnahmen, die ihnen einen besonderen Vorteil bringen, nach Massgabe dieses Sondervorteils Beiträge zu leisten.
+3
 
-73
+Reglemente gemäss Absatz 2 bedürfen obligatorisch der Zustimmung der
+Stimmberechtigten.
+
+3.6 Ausgleich von Planungsvorteilen *
+Art. 142
+Grundsatz *
+1
+Grundeigentümerinnen und Grundeigentümer, die als Folge einer Planung in
+den Genuss eines Mehrwerts gelangen, entrichten nach Massgabe dieses Gesetzes und der von den Gemeinden erlassenen Bestimmungen eine Mehrwertabgabe. *
+2
+
+Der Bund, der Kanton und die Gemeinden im Sinn von Artikel 2 GG sowie
+Dritte in Erfüllung von ihnen übertragenen öffentlich-rechtlichen Aufgaben sind
+nur abgabepflichtig für planungsbedingte Mehrwerte auf Grundstücken, die
+nicht unmittelbar öffentlichen Zwecken dienen. *
+3
+
+Alle Rechtsnachfolgerinnen und Rechtsnachfolger haften solidarisch für die
+zum Zeitpunkt des Liegenschaftserwerbs ausstehenden Mehrwertabgaben, die
+ihnen von der Gemeinde mit Verfügung eröffnet werden. *
+4
+
+Die Gemeinden regeln den Ausgleich von Planungsvorteilen in einem Reglement. Soweit sie keine eigenen Bestimmungen erlassen, richtet sich die Erhebung von Mehrwertabgaben bei Einzonungen nach den Bestimmungen dieses
+Gesetzes, wobei die Mehrwertabgabe 20 Prozent des Mehrwerts beträgt. *
+Art. 142a * Gegenstand
+1
+Sofern ein Mehrwert anfällt, wird bei der neuen und dauerhaften Zuweisung
+von Land zu einer Bauzone (Einzonung) eine Mehrwertabgabe erhoben.
+2
+
+Die Gemeinden können darüber hinaus bei der Zuweisung von Land in einer
+Bauzone zu einer anderen Bauzonenart mit besseren Nutzungsmöglichkeiten
+(Umzonung) oder bei der Anpassung von Nutzungsvorschriften im Hinblick auf
+die Verbesserung der Nutzungsmöglichkeiten (Aufzonung) eine Mehrwertabgabe erheben.
+
+79
 
 721.0
 
 3
 
-Reglemente gemäss Absatz 2 bedürfen obligatorisch der Zustimmung der
-Stimmberechtigten.
-Art. 142
-Ausgleich von Planungsvorteilen
+Sie können bei der Zuweisung von Land in Materialabbau- und Deponiezonen
+mit den Grundeigentümerinnen und Grundeigentümern vertraglich angemessene Geld- oder Sachleistungen vereinbaren. Erfolgt die Zuweisung durch Erlass
+einer kantonalen Überbauungsordnung (Art. 102), wird der betroffenen
+Gemeinde eine angemessene Frist für den Abschluss einer solchen Vereinbarung eingeräumt.
+4
+
+Beträgt der Mehrwert weniger als 20'000 Franken, wird keine Abgabe erhoben.
+Art. 142b * Bemessung der Mehrwertabgabe
 1
-Die Planungsvorteile werden durch die Steuergesetzgebung erfasst. Ausserdem können sich die Grundeigentümer, denen durch Planungsmassnahmen
-zusätzliche Vorteile verschafft werden, insbesondere bei der Bewilligung besonderer Bauten und Anlagen oder von grösseren Überbauungen, vertraglich
-verpflichten, einen angemessenen Anteil des Planungsmehrwertes für bestimmte öffentliche Zwecke zur Verfügung zu stellen.
+Der Mehrwert entspricht der Differenz zwischen dem Verkehrswert des
+Landes mit und ohne Planänderung. Er ist mit anerkannten Methoden zu bestimmen.
+2
+
+Der bei einer Einzonung errechnete Mehrwert ist um den Betrag zu kürzen,
+der innert zwei Jahren zur Beschaffung einer landwirtschaftlichen Ersatzbaute
+zur Selbstbewirtschaftung verwendet wird.
+3
+
+Die Mehrwertabgabe beträgt bei Einzonungen mindestens 20 Prozent und
+höchstens 50 Prozent des Mehrwerts.
+4
+
+Bei Um- und Aufzonungen beträgt die Mehrwertabgabe mindestens 20 Prozent und höchstens 40 Prozent des Mehrwerts.
+Art. 142c * Fälligkeit
+1
+Die Mehrwertabgabe wird fällig, wenn der planungsbedingte Mehrwert durch
+Überbauung (Art. 2 Abs. 2 BewD) oder durch Veräusserung realisiert wird. Als
+Veräusserung gelten sinngemäss die in Artikel 130 des Steuergesetzes vom
+21. Mai 2000 (StG)1) genannten Vorgänge.
+2
+
+Bei teilweiser Überbauung oder Veräusserung des Landes wird die Abgabe
+anteilsmässig fällig.
+3
+
+Die Grundbuchämter erstellen für jeden ihnen bekannten Tatbestand, der die
+Fälligkeit der Mehrwertabschöpfung auslöst, eine Meldung und stellen diese
+den Gemeinden in geeigneter Form zur Verfügung.
+Art. 142d * Verfahren
+1
+Die Mehrwertabgabe wird von der Gemeinde verfügt.
+
+1)
+
+BSG 661.11
+
+721.0
+
+80
+
+2
+
+Die Gemeinde legt spätestens zum Zeitpunkt der öffentlichen Auflage der Planung, die den Mehrwert begründet, den Entwurf der Abgabeverfügung vor.
+3
+
+Sobald die Planung rechtskräftig wird, erlässt die Gemeinde die Abgabeverfügung, die unter Vorbehalt der aufgelaufenen Teuerung in den Grundzügen dem
+Entwurf der Abgabeverfügung entsprechen muss.
+4
+
+Vorbehalten bleiben vertragliche Vereinbarungen über Geld- oder Sachleistungen bei der Zuweisung von Land in Materialabbau- und Deponiezonen
+(Art. 142a Abs. 3).
+Art. 142e * Gesetzliches Grundpfandrecht
+1
+Zur Sicherung der Forderungen und Verzugszinsen aus der Erhebung der
+Mehrwertabgabe besteht zu Gunsten der Gemeinden ein gesetzliches Grundpfandrecht im Sinn von Artikel 109a Buchstabe e EG ZGB.
+Art. 142f * Verteilung und Verwendung der Erträge
+1
+Die Erträge der Mehrwertabgabe fallen zu 90 Prozent der für die Planung verantwortlichen Gemeinde und zu 10 Prozent dem Kanton zu.
+2
+
+Die Erträge sind nach Massgabe des Bundesrechts (Art. 5 Abs. 1ter RPG) zu
+verwenden.
+3
+
+Kanton und Gemeinden schaffen entsprechende Spezialfinanzierungen.
 
 4 Schluss- und Übergangsbestimmungen
 4.1 Vollzug
@@ -3657,46 +4039,47 @@ Art. 143
 Dekrete
 1
 Der Grosse Rat ordnet durch Dekret
-das Normalbaureglement (Normalbaudekret1));
-das Baubewilligungs- und Beschwerdeverfahren sowie die Baupolizei
-(Baubewilligungsdekret2));
-c
-die Beiträge der Grundeigentümer (Grundeigentümerbeitragsdekret 3));
-d
-die Baulandumlegung, die Grenzregulierung und die Ablösung von Dienstbarkeiten (Baulandumlegungsdekret4));
-e* …
-2
-Die Dekrete können den Erlass von Ausführungsbestimmungen dem Regierungsrat übertragen.
 a
 b
-
-Art. 144
-Verordnungen
-1
-Soweit nicht Dekrete des Grossen Rates vorbehalten sind, erlässt der Regierungsrat die zum Vollzug des Gesetzes nötigen Vorschriften.
-2
-
-a
-
+c
+d
+e*
 1)
 2)
 3)
 4)
 
-Gegenstand der Bauverordnung sind insbesondere
-die Erschliessungsanforderungen;
+das Normalbaureglement (Normalbaudekret1));
+das Baubewilligungs- und Beschwerdeverfahren sowie die Baupolizei
+(Baubewilligungsdekret2));
+die Beiträge der Grundeigentümer (Grundeigentümerbeitragsdekret 3));
+die Baulandumlegung, die Grenzregulierung und die Ablösung von Dienstbarkeiten (Baulandumlegungsdekret4));
+…
 
 BSG 723.13
 BSG 725.1
 BSG 732.123.44
 BSG 728.1
 
+81
+
 721.0
 
-74
+2
 
+Die Dekrete können den Erlass von Ausführungsbestimmungen dem Regierungsrat übertragen.
+Art. 144
+Verordnungen
+1
+Soweit nicht Dekrete des Grossen Rates vorbehalten sind, erlässt der Regierungsrat die zum Vollzug des Gesetzes nötigen Vorschriften.
+2
+
+Gegenstand der Bauverordnung sind insbesondere
+
+a
 b
 
+die Erschliessungsanforderungen;
 die Ortsbild- und Landschaftsgestaltung einschliesslich der Bestimmungen über Aussenantennen und Gemeinschaftsantennen und über die vorübergehende Lagerung, Wegschaffung und Verschrottung ausgedienter
 Fahrzeuge, Maschinen und Geräte;
 c
@@ -3719,16 +4102,26 @@ und Pläne, insbesondere hinsichtlich ihrer geringfügigen Änderung und
 der Anpassung des Richtplans nach Raumplanungsgesetz,
 k * die Zonenkonformität von Vorhaben in der Landwirtschaftszone und die
 möglichen Ausnahmen nach den Artikeln 24 bis 24d RPG,
-l * die Festlegung qualitätssichernder Verfahrensregeln für Projektwettbewerbe nach Artikel 93 Absatz 1 Buchstabe b.
+l * die Festlegung qualitätssichernder Verfahrensregeln für Projektwettbewerbe nach Artikel 93 Absatz 1 Buchstabe b,
+m * die Einzelheiten zum Baubewilligungsverfahren in elektronischer Form.
 3
 Gegenstand besonderer Verordnungen können insbesondere sein
 a
 b
-c*
-d*
+
+1)
 
 die Aussen- und Strassenreklame;
 die feuerpolizeilichen Anforderungen an Bauvorhaben;
+
+SR 700
+
+721.0
+c*
+d*
+
+82
+
 die Kommission zur Pflege der Orts- und Landschaftsbilder (OLK) und die
 Kommission zur Wahrung der Interessen der Behinderten im Bauwesen
 (BBK);
@@ -3738,23 +4131,15 @@ die Leistungen des Kantons gemäss Artikel 139.
 Art. 145
 Inkrafttreten; Aufhebung von Vorschriften
 1
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens 2) dieses Gesetzes.
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens 1) dieses Gesetzes.
 2
-1)
-2)
 
 Mit dem Inkrafttreten ist das Baugesetz vom 7. Juni 1970 aufgehoben.
-SR 700
-1.1.1986
-
-75
-
-721.0
 
 Art. 146
 Anpassung kommunaler und regionaler Vorschriften und Pläne *
 1
-Die Vorschriften und Pläne der Gemeinden und Planungsregionen bzw. Regionalkonferenzen sind, soweit nötig, bei nächster Gelegenheit den Bestimmungen des Raumplanungsgesetzes3) und dieses Gesetzes anzupassen. *
+Die Vorschriften und Pläne der Gemeinden und Planungsregionen bzw. Regionalkonferenzen sind, soweit nötig, bei nächster Gelegenheit den Bestimmungen des Raumplanungsgesetzes2) und dieses Gesetzes anzupassen. *
 2
 
 Ihre redaktionelle Anpassung kann in einem vereinfachten Verfahren beschlossen werden. Dafür gilt:
@@ -3779,8 +4164,17 @@ die Artikel 60 ff. Einsprache und Beschwerde können sich aber nur gegen
 Umfang und Art der vorgesehenen Anpassung richten.
 
 Art. 147 *
+1)
+2)
+
+1.1.1986
+SR 700
 
 …
+
+83
+
+721.0
 
 4.3 Übergangsbestimmungen
 Art. 148
@@ -3795,14 +4189,6 @@ haben, werden nach bisherigem Recht zu Ende geführt.
 
 Beim Inkrafttreten des Gesetzes laufende gesetzliche Fristen richten sich
 nach neuem Recht, wenn dessen Frist später abläuft, andernfalls nach bisherigem Recht.
-3)
-
-SR 700
-
-721.0
-
-76
-
 Art. 149
 
 Vorschriften und Pläne
@@ -3828,6 +4214,11 @@ Art. 150 * 2 Zonen für Sonderbauvorschriften und ähnliche
 Wo die Überbauung den Erlass eines Überbauungsplanes nach dem Baugesetz vom 7. Juni 1970 voraussetzt, legt die Gemeinde innert drei Jahren nach
 Inkrafttreten dieser Bestimmung eine Überbauungsordnung oder die Festlegungen nach Artikel 92 Absatz 1 auf. Gleiches gilt für Ferienhauszonen nach
 Artikel 25 des Baugesetzes vom 7. Juni 1970. *
+
+721.0
+
+84
+
 2
 
 Nach unbenütztem Ablauf dieser Frist können die Grundeigentümer verlangen,
@@ -3841,11 +4232,6 @@ Art. 150a 3 Stimmbürgerzonen
 1
 Sofern die Voraussetzungen von Artikel 73 Absatz 2 erfüllt sind, legt die
 Gemeinde innert drei Jahren nach Inkrafttreten dieser Bestimmung bei bisherigen Zonen mit ersatzweisem Bauen nach Grundordnung entweder eine Überbauungsordnung oder die Umwandlung in eine neurechtliche Zone mit Planungspflicht auf. *
-
-77
-
-721.0
-
 2
 
 Nach unbenütztem Ablauf dieser Frist fällt die Planungspflicht dahin und es
@@ -3877,6 +4263,11 @@ Die kantonale Fachstelle bezeichnet in Zusammenarbeit mit der Gemeinde
 bis zum 31. Dezember 2004 wenigstens für die Bauzone die Baudenkmäler
 durch Errichtung eines Bauinventars nach Artikel 10d. Mit Zustimmung der
 Fachstelle kann das Bauinventar durch die Gemeinde erstellt werden.
+
+85
+
+721.0
+
 2
 
 Solange die Baudenkmäler weder durch ein Bauinventar (Art. 10d) noch
@@ -3891,11 +4282,6 @@ sowie bestehender Pläne und Vorschriften der Gemeinden hinsichtlich der Bestimm
 Art. 153 * Erschliessungspflicht; Erschliessungsprogramm
 1
 Bestehende Bauzonen sind innert 15 Jahren seit Inkrafttreten dieser Bestimmung zu erschliessen.
-
-721.0
-
-78
-
 2
 
 Die Gemeinde erlässt innert drei Jahren das Erschliessungsprogramm (Art.
@@ -3919,6 +4305,24 @@ Private Organisationen, die nach bisherigem Recht zur Einsprache befugt waren, k
 Bestehende Vorschriften der Gemeinden im Sinne von Artikel 69 Absatz 3
 BauG sind mit dem Inkrafttreten dieser Änderung auf baubewilligungsfreie Bauvorhaben nicht mehr anwendbar.
 
+721.0
+
+86
+
+T3 Übergangsbestimmungen der Änderung vom 09.06.2016 *
+Art. T3-1 *
+1
+Innert fünf Jahren nach Inkrafttreten dieser Änderung passt die zuständige
+Stelle der Erziehungsdirektion das Bauinventar gemäss Artikel 10d Absatz 2a
+BauG an.
+2
+
+Die Artikel 142 bis 142f BauG über den Ausgleich von Planungsvorteilen bei
+Einzonungen und bei Auf- und Umzonungen sind anwendbar, wenn die öffentliche Auflage der Planung, die zu einem Mehrwert führt, nach dem Inkrafttreten
+dieser Änderung beginnt. In diesem Fall sind allfällige Verträge über Mehrwertabgaben bei Einzonungen, Auf- und Umzonungen nichtig. In allen anderen Fällen behalten solche Verträge ihre Gültigkeit und für die geleisteten Zahlungen
+gilt Artikel 148 StG weiterhin. Vertragliche Vereinbarungen über Geld- oder
+Sachleistungen bei der Zuweisung von Land in Materialabbau- und Deponiezonen behalten ihre Gültigkeit.
+
 Bern, 12. September 1984
 
 Im Namen des Grossen Rates
@@ -3929,7 +4333,7 @@ Beschluss des Bundesrates vom 24. September 1985:
 Die Artikel 29 Absatz 3, 47 Absatz 2, 115 Absatz 2 und 120 Absatz 2 werden
 genehmigt
 
-79
+87
 
 721.0
 
@@ -4202,7 +4606,7 @@ Beschluss
 22.03.1994
 22.03.1994
 
-80
+88
 Inkrafttreten
 01.01.1994
 01.01.1994
@@ -4337,8 +4741,8 @@ geändert
 eingefügt
 Titel geändert
 geändert
-geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -4391,7 +4795,7 @@ BAG-Fundstelle
 94-76
 94-76
 
-81
+89
 Beschluss
 22.03.1994
 22.03.1994
@@ -4535,8 +4939,8 @@ Art. 98
 Art. 108 Abs. 2
 
 Änderung
-Titel geändert
 geändert
+Titel geändert
 Titel geändert
 geändert
 aufgehoben
@@ -4572,10 +4976,10 @@ eingefügt
 eingefügt
 geändert
 geändert
-geändert
-Titel geändert
 Titel geändert
 geändert
+geändert
+Titel geändert
 eingefügt
 Titel geändert
 geändert
@@ -4676,7 +5080,7 @@ Beschluss
 29.10.1997
 29.10.1997
 
-82
+90
 Inkrafttreten
 01.01.1995
 01.01.1995
@@ -4711,8 +5115,8 @@ Inkrafttreten
 01.01.1998
 01.01.1998
 01.01.1998
-01.01.1998
 01.09.1997
+01.01.1998
 01.01.1998
 01.01.1998
 01.01.1998
@@ -4805,8 +5209,8 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 aufgehoben
 eingefügt
 geändert
@@ -4865,7 +5269,7 @@ BAG-Fundstelle
 97-100
 97-100
 
-83
+91
 Beschluss
 29.10.1997
 29.10.1997
@@ -5150,7 +5554,7 @@ Beschluss
 25.11.2004
 25.11.2004
 
-84
+92
 Inkrafttreten
 01.08.2005
 01.08.2005
@@ -5339,7 +5743,7 @@ BAG-Fundstelle
 05-49
 05-49
 
-85
+93
 Beschluss
 25.11.2004
 25.11.2004
@@ -5624,7 +6028,7 @@ Beschluss
 28.01.2009
 28.01.2009
 
-86
+94
 Inkrafttreten
 01.01.2008
 01.01.2008
@@ -5813,7 +6217,7 @@ BAG-Fundstelle
 09-64
 09-64
 
-87
+95
 Beschluss
 28.01.2009
 28.01.2009
@@ -5959,8 +6363,8 @@ Art. 61 Abs. 2
 Änderung
 geändert
 geändert
-geändert
 Titel geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -6095,8 +6499,10 @@ Beschluss
 08.06.2015
 08.06.2015
 08.06.2015
+16.03.2016
+16.03.2016
 
-88
+96
 Inkrafttreten
 01.09.2009
 01.09.2009
@@ -6141,6 +6547,8 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.04.2017
+01.04.2017
 
 Element
 Art. 61 Abs. 6
@@ -6186,6 +6594,8 @@ Art. 57 Abs. 2
 Art. 61 Abs. 6
 Art. 66 Abs. 5
 Art. 66 Abs. 6
+Titel 1a
+Art. 8a
 
 Änderung
 eingefügt
@@ -6229,6 +6639,8 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 
@@ -6276,8 +6688,848 @@ BAG-Fundstelle
 15-86
 15-86
 15-86
+17-007
+17-007
 
-89
+97
+Beschluss
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+
+721.0
+Inkrafttreten
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+
+Element
+Art. 8b
+Art. 8c
+Art. 19 Abs. 4
+Art. 19 Abs. 5
+Art. 19 Abs. 6
+Art. 54 Abs. 2, l
+Art. 64 Abs. 2, f
+Art. 72 Abs. 1
+Art. 72 Abs. 2
+Art. 4 Abs. 3
+Art. 9a
+Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 1, a
+Art. 10 Abs. 1, b
+Art. 10 Abs. 1, c
+Art. 10 Abs. 1, d
+Art. 10 Abs. 1, e
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 10 Abs. 4
+Art. 10a
+Art. 10b
+Art. 10b Abs. 2
+Art. 10b Abs. 3
+Art. 10b Abs. 6
+Art. 10c
+Art. 10c Abs. 1
+Art. 10c Abs. 2
+Art. 10d
+Art. 10d Abs. 1, b
+Art. 10d Abs. 1, c
+Art. 10d Abs. 2a
+Art. 10e
+Art. 10f
+Art. 12 Abs. 3
+Art. 12 Abs. 4
+Art. 15 Abs. 1
+Art. 15 Abs. 3
+Art. 15 Abs. 4
+Art. 15 Abs. 5
+Art. 19 Abs. 2
+Art. 19 Abs. 3a
+Art. 19 Abs. 3b
+Art. 20 Abs. 1
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+Titel geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+
+BAG-Fundstelle
+17-007
+17-007
+17-007
+17-007
+17-007
+17-007
+17-007
+17-007
+17-007
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+
+721.0
+Beschluss
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+
+98
+Inkrafttreten
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+
+Element
+Art. 20 Abs. 1, a
+Art. 20 Abs. 1, b
+Art. 20 Abs. 2
+Art. 20 Abs. 3
+Art. 20 Abs. 4, a
+Art. 20 Abs. 4, b
+Art. 20 Abs. 4, d
+Art. 20 Abs. 4, e
+Titel 1.3.1
+Art. 21
+Art. 21a
+Titel 1.3.2
+Art. 22
+Art. 22 Abs. 1
+Art. 22 Abs. 2
+Art. 22 Abs. 3
+Art. 22 Abs. 4
+Art. 23
+Titel 1.3.3
+Art. 24
+Art. 25
+Art. 25 Abs. 1
+Art. 25 Abs. 2
+Art. 25 Abs. 3
+Art. 25 Abs. 4
+Art. 26 Abs. 3
+Art. 28 Abs. 3
+Art. 29 Abs. 3
+Art. 29 Abs. 4
+Art. 34
+Art. 34a
+Art. 35 Abs. 1a
+Art. 35c Abs. 1
+Art. 39 Abs. 2, a
+Art. 39 Abs. 2, b
+Art. 39 Abs. 2, d
+Art. 40 Abs. 2
+Art. 40a Abs. 1
+Art. 46 Abs. 3
+Art. 50 Abs. 1
+Art. 50 Abs. 2
+Art. 50 Abs. 3
+Art. 50 Abs. 4
+Art. 56 Abs. 3
+Art. 58 Abs. 2
+
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+Titel geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+Titel geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+
+99
+Beschluss
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+
+721.0
+Inkrafttreten
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+
+Element
+Art. 61 Abs. 1a
+Art. 61a Abs. 2, a
+Art. 63 Abs. 2
+Art. 63 Abs. 2a
+Art. 69 Abs. 2, c
+Art. 71a
+Art. 73 Abs. 1
+Art. 73 Abs. 2
+Art. 80 Abs. 1
+Art. 80 Abs. 2
+Art. 80 Abs. 3
+Art. 81
+Art. 81 Abs. 1
+Art. 81 Abs. 1, a
+Art. 81 Abs. 1, b
+Art. 81 Abs. 3
+Art. 81 Abs. 4
+Art. 82
+Art. 83
+Art. 84 Abs. 1
+Art. 84 Abs. 2a
+Art. 84 Abs. 3a
+Art. 84a
+Art. 88 Abs. 3
+Art. 89 Abs. 3
+Art. 90
+Art. 91
+Art. 92 Abs. 1
+Art. 92 Abs. 2
+Art. 93 Abs. 1
+Art. 93 Abs. 2
+Art. 94 Abs. 1
+Art. 94 Abs. 1a
+Art. 94 Abs. 2
+Art. 94 Abs. 4
+Art. 94 Abs. 5
+Art. 95 Abs. 3
+Art. 95a Abs. 2
+Titel 2.2.6
+Art. 96a
+Art. 96b
+Art. 96c
+Art. 96d
+Art. 97a Abs. 2
+Art. 102 Abs. 1, e
+
+Änderung
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+
+BAG-Fundstelle
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+
+721.0
+Beschluss
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+
+100
+Inkrafttreten
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+
+Element
+Art. 102 Abs. 1, f
+Art. 102 Abs. 4
+Titel 3.3a
+Art. 126a
+Art. 126b
+Art. 126c
+Art. 126d
+Titel 3.6
+Art. 142
+Art. 142 Abs. 1
+Art. 142 Abs. 2
+Art. 142 Abs. 3
+Art. 142 Abs. 4
+Art. 142a
+Art. 142b
+Art. 142c
+Art. 142d
+Art. 142e
+Art. 142f
+Art. 144 Abs. 2, l
+Art. 144 Abs. 2, m
+Titel T3
+Art. T3-1
+
+Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+
+101
 
 721.0
 
@@ -6296,35 +7548,35 @@ Art. 2 Abs. 3
 Art. 2a
 Art. 3
 Art. 4
+Art. 4 Abs. 3
 Art. 5
 Art. 6
 Art. 6
 Art. 7
 Art. 7 Abs. 2, a
 Art. 8
+Titel 1a
+Art. 8a
+Art. 8b
+Art. 8c
 Art. 9
 Art. 9 Abs. 2
 Art. 9 Abs. 3
+Art. 9a
 Art. 10
 Art. 10
+Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 1, a
+Art. 10 Abs. 1, b
+Art. 10 Abs. 1, c
+Art. 10 Abs. 1, d
+Art. 10 Abs. 1, e
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 10 Abs. 4
 Art. 10a
-Art. 10b
-Art. 10c
-Art. 10d
-Art. 10e
-Art. 10f
-Art. 11
-Art. 11
-Art. 11
-Art. 11 Abs. 1
-Art. 11 Abs. 2
-Art. 11 Abs. 3
-Art. 11 Abs. 4
-Art. 12 Abs. 3
-Art. 12 Abs. 3
-Art. 22 Abs. 1
-Art. 26 Abs. 1
-Art. 26a
+Art. 10a
 
 Beschluss
 09.06.1985
@@ -6340,35 +7592,35 @@ Beschluss
 22.03.1994
 22.03.1994
 22.03.1994
+09.06.2016
 22.03.1994
 22.03.1994
 28.01.2009
 22.03.1994
 25.03.2002
 22.03.1994
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
 08.09.1999
 08.09.1999
 28.01.2009
+09.06.2016
 22.03.1994
 08.09.1999
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
 08.09.1999
-08.09.1999
-08.09.1999
-08.09.1999
-08.09.1999
-08.09.1999
-18.06.1997
-04.04.2001
-28.01.2009
-17.03.2014
-17.03.2014
-17.03.2014
-17.03.2014
-14.02.1989
-04.06.2008
-10.11.1993
-22.03.1994
-15.05.2011
+09.06.2016
 
 Inkrafttreten
 01.01.1986
@@ -6384,35 +7636,35 @@ Inkrafttreten
 01.01.1995
 01.01.1995
 01.01.1995
+01.04.2017
 01.01.1995
 01.01.1995
 01.09.2009
 01.01.1995
 01.01.2003
 01.01.1995
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
 01.01.2001
 01.01.2001
 01.09.2009
+01.04.2017
 01.01.1995
 01.01.2001
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
 01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.1998
-01.11.2001
-01.09.2009
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.1990
-01.01.2009
-01.01.1994
-01.01.1995
-01.01.2012
+01.04.2017
 
 Änderung
 Erstfassung
@@ -6428,35 +7680,35 @@ aufgehoben
 eingefügt
 Titel geändert
 Titel geändert
+geändert
 Titel geändert
 Titel geändert
 geändert
 Titel geändert
 geändert
 Titel geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 Titel geändert
 aufgehoben
 geändert
+eingefügt
 geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
+Titel geändert
 
 BAG-Fundstelle
 1985 d 186 | f 195
@@ -6472,23 +7724,245 @@ BAG-Fundstelle
 94-76
 94-76
 94-76
+17-008
 94-76
 94-76
 09-64
 94-76
 02-67
 94-76
+17-007
+17-007
+17-007
+17-007
 00-123
 00-123
 09-64
+17-008
 94-76
 00-123
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
 00-123
+17-008
+
+721.0
+Element
+Art. 10b
+Art. 10b
+Art. 10b Abs. 2
+Art. 10b Abs. 3
+Art. 10b Abs. 6
+Art. 10c
+Art. 10c
+Art. 10c Abs. 1
+Art. 10c Abs. 2
+Art. 10d
+Art. 10d
+Art. 10d Abs. 1, b
+Art. 10d Abs. 1, c
+Art. 10d Abs. 2a
+Art. 10e
+Art. 10e
+Art. 10f
+Art. 10f
+Art. 11
+Art. 11
+Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 11 Abs. 3
+Art. 11 Abs. 4
+Art. 12 Abs. 3
+Art. 12 Abs. 3
+Art. 12 Abs. 3
+Art. 12 Abs. 4
+Art. 15 Abs. 1
+Art. 15 Abs. 3
+Art. 15 Abs. 4
+Art. 15 Abs. 5
+Art. 19 Abs. 2
+Art. 19 Abs. 3a
+Art. 19 Abs. 3b
+Art. 19 Abs. 4
+Art. 19 Abs. 5
+Art. 19 Abs. 6
+Art. 20 Abs. 1
+Art. 20 Abs. 1, a
+Art. 20 Abs. 1, b
+Art. 20 Abs. 2
+Art. 20 Abs. 3
+Art. 20 Abs. 4, a
+
+102
+Beschluss
+08.09.1999
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+08.09.1999
+09.06.2016
+09.06.2016
+09.06.2016
+08.09.1999
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+08.09.1999
+09.06.2016
+08.09.1999
+09.06.2016
+18.06.1997
+04.04.2001
+28.01.2009
+17.03.2014
+17.03.2014
+17.03.2014
+17.03.2014
+14.02.1989
+04.06.2008
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+16.03.2016
+16.03.2016
+16.03.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+
+Inkrafttreten
+01.01.2001
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.01.2001
+01.04.2017
+01.04.2017
+01.04.2017
+01.01.2001
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.01.2001
+01.04.2017
+01.01.2001
+01.04.2017
+01.01.1998
+01.11.2001
+01.09.2009
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.1990
+01.01.2009
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+
+Änderung
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+
+BAG-Fundstelle
 00-123
+17-008
+17-008
+17-008
+17-008
 00-123
+17-008
+17-008
+17-008
 00-123
+17-008
+17-008
+17-008
+17-008
 00-123
+17-008
 00-123
+17-008
 97-130
 01-65
 09-64
@@ -6498,16 +7972,58 @@ BAG-Fundstelle
 14-89
 1989 d 106 | f 106
 08-131
-1993 d 696 | f 714
-94-76
-11-91
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-007
+17-007
+17-007
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
 
-721.0
+103
 Element
+Art. 20 Abs. 4, b
+Art. 20 Abs. 4, d
+Art. 20 Abs. 4, e
+Titel 1.3.1
+Art. 21
+Art. 21a
+Titel 1.3.2
+Art. 22
+Art. 22 Abs. 1
+Art. 22 Abs. 1
+Art. 22 Abs. 2
+Art. 22 Abs. 3
+Art. 22 Abs. 4
+Art. 23
+Titel 1.3.3
+Art. 24
+Art. 25
+Art. 25 Abs. 1
+Art. 25 Abs. 2
+Art. 25 Abs. 3
+Art. 25 Abs. 4
+Art. 26 Abs. 1
+Art. 26 Abs. 3
+Art. 26a
 Art. 27
 Art. 27 Abs. 1
 Art. 27 Abs. 2
 Art. 28 Abs. 1, c
+Art. 28 Abs. 3
+Art. 29 Abs. 3
+Art. 29 Abs. 4
 Art. 30 Abs. 3
 Art. 31 Abs. 3
 Art. 31 Abs. 3
@@ -6522,10 +8038,205 @@ Art. 33
 Art. 33 Abs. 2
 Art. 33 Abs. 3
 Art. 33 Abs. 3
+
+721.0
+Beschluss
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+10.11.1993
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+22.03.1994
+09.06.2016
+15.05.2011
+15.05.2011
+22.03.1994
+22.03.1994
+04.06.2008
+09.06.2016
+09.06.2016
+09.06.2016
+16.06.2011
+17.09.1992
+28.03.2006
+22.03.1994
+28.01.2009
+28.01.2009
+28.01.2009
+28.01.2009
+28.01.2009
+28.01.2009
+22.03.1994
+23.06.1993
+23.06.1993
+29.10.1997
+
+Inkrafttreten
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.01.1994
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.01.1995
+01.04.2017
+01.01.2012
+01.01.2012
+01.01.1995
+01.01.1995
+01.01.2009
+01.04.2017
+01.04.2017
+01.04.2017
+01.01.2012
+15.12.1992
+01.01.2010
+01.01.1995
+01.09.2009
+01.09.2009
+01.09.2009
+01.09.2009
+01.09.2009
+01.09.2009
+01.01.1995
+01.01.1994
+01.01.1994
+01.01.1998
+
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+Titel geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+Titel geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+
+BAG-Fundstelle
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+1993 d 696 | f 714
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+94-76
+17-008
+11-91
+11-91
+94-76
+94-76
+08-131
+17-008
+17-008
+17-008
+11-116
+1992 d 332 | f 346
+08-134, 09-90
+94-76
+09-64
+09-64
+09-64
+09-64
+09-64
+09-64
+94-76
+1993 d 425 | f 445
+1993 d 425 | f 445
+97-100
+
+721.0
+Element
 Art. 33 Abs. 3
 Art. 33a
 Art. 34
+Art. 34
+Art. 34a
 Art. 35
+Art. 35 Abs. 1a
 Art. 35 Abs. 2, a
 Art. 35 Abs. 2, b
 Art. 35 Abs. 2, b
@@ -6543,37 +8254,37 @@ Art. 35a Abs. 3
 Art. 35a Abs. 4
 Art. 35b
 Art. 35c
+Art. 35c Abs. 1
 Art. 35d
 Art. 35d Abs. 1
 Art. 35e
 Art. 36
 Art. 36
 Art. 36
+Art. 37
+Art. 37
+Art. 37
+Art. 37
+Art. 37 Abs. 1
+Art. 37 Abs. 1, c
+Art. 38
+Art. 38 Abs. 1
+Art. 38 Abs. 2
+Art. 38 Abs. 3
+Art. 38 Abs. 4, a
+Art. 38 Abs. 4, b
+Art. 38 Abs. 4, b
+Art. 38a
 
-90
+104
 Beschluss
-15.05.2011
-22.03.1994
-22.03.1994
-04.06.2008
-16.06.2011
-17.09.1992
-28.03.2006
-22.03.1994
-28.01.2009
-28.01.2009
-28.01.2009
-28.01.2009
-28.01.2009
-28.01.2009
-22.03.1994
-23.06.1993
-23.06.1993
-29.10.1997
 10.04.2008
 22.03.1994
 22.03.1994
+09.06.2016
+09.06.2016
 22.03.1994
+09.06.2016
 22.03.1994
 22.03.1994
 28.01.2009
@@ -6591,36 +8302,36 @@ Beschluss
 28.01.2009
 28.01.2009
 28.01.2009
+09.06.2016
 28.01.2009
 24.03.2010
 28.01.2009
 22.03.1994
 22.03.1994
 28.01.2009
+23.06.1993
+22.03.1994
+22.03.1994
+28.01.2009
+29.10.1997
+29.10.1997
+28.01.2009
+22.03.1994
+17.09.1992
+22.03.1994
+22.03.1994
+22.03.1994
+28.01.2009
+28.01.2009
 
 Inkrafttreten
-01.01.2012
-01.01.1995
-01.01.1995
-01.01.2009
-01.01.2012
-15.12.1992
-01.01.2010
-01.01.1995
-01.09.2009
-01.09.2009
-01.09.2009
-01.09.2009
-01.09.2009
-01.09.2009
-01.01.1995
-01.01.1994
-01.01.1994
-01.01.1998
 01.01.2009
 01.01.1995
 01.01.1995
+01.04.2017
+01.04.2017
 01.01.1995
+01.04.2017
 01.01.1995
 01.01.1995
 01.01.2009
@@ -6638,36 +8349,36 @@ Inkrafttreten
 01.09.2009
 01.01.2009
 01.09.2009
+01.04.2017
 01.09.2009
 01.11.2010
 01.09.2009
 01.01.1995
 01.01.1995
 01.09.2009
+01.01.1994
+01.01.1995
+01.01.1995
+01.09.2009
+01.01.1998
+01.01.1998
+01.09.2009
+01.01.1995
+15.02.1992
+01.01.1995
+01.01.1995
+01.01.1995
+01.09.2009
+01.09.2009
 
 Änderung
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
 geändert
 eingefügt
 geändert
 Titel geändert
+eingefügt
+Titel geändert
+eingefügt
 geändert
 geändert
 aufgehoben
@@ -6685,36 +8396,36 @@ geändert
 geändert
 eingefügt
 eingefügt
+aufgehoben
 eingefügt
 geändert
 eingefügt
 Titel geändert
 geändert
 Titel geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
-11-91
-94-76
-94-76
-08-131
-11-116
-1992 d 332 | f 346
-08-134, 09-90
-94-76
-09-64
-09-64
-09-64
-09-64
-09-64
-09-64
-94-76
-1993 d 425 | f 445
-1993 d 425 | f 445
-97-100
 08-109
 94-76
 94-76
+17-008
+17-008
 94-76
+17-008
 94-76
 94-76
 09-64
@@ -6732,32 +8443,36 @@ BAG-Fundstelle
 09-64
 09-64
 09-64
+17-008
 09-64
 10-75
 09-64
 94-76
 94-76
 09-64
+1993 d 425 | f 445
+94-76
+94-76
+09-64
+97-100
+97-100
+09-64
+94-76
+1992 d 332 | f 346
+94-76
+94-76
+94-76
+09-64
+09-64
 
-91
+105
 Element
-Art. 37
-Art. 37
-Art. 37
-Art. 37
-Art. 37 Abs. 1
-Art. 37 Abs. 1, c
-Art. 38
-Art. 38 Abs. 1
-Art. 38 Abs. 2
-Art. 38 Abs. 3
-Art. 38 Abs. 4, a
-Art. 38 Abs. 4, b
-Art. 38 Abs. 4, b
-Art. 38a
 Art. 39
 Art. 39
 Art. 39
+Art. 39 Abs. 2, a
+Art. 39 Abs. 2, b
+Art. 39 Abs. 2, d
 Art. 39 Abs. 3
 Art. 39 Abs. 3
 Art. 40
@@ -6765,9 +8480,11 @@ Art. 40
 Art. 40
 Art. 40
 Art. 40 Abs. 1
+Art. 40 Abs. 2
 Art. 40 Abs. 4
 Art. 40 Abs. 5
 Art. 40a
+Art. 40a Abs. 1
 Art. 41
 Art. 41
 Art. 41
@@ -6785,27 +8502,25 @@ Art. 45 Abs. 1
 Art. 45 Abs. 1
 Art. 45 Abs. 3
 Art. 46 Abs. 2, a
+Art. 46 Abs. 3
 Art. 47 Abs. 2
+Art. 48
+Art. 48
+Art. 49 Abs. 1
+Art. 49 Abs. 1
+Art. 49 Abs. 2
+Art. 49 Abs. 2
+Art. 50 Abs. 1
+Art. 50 Abs. 2
 
 721.0
 Beschluss
-23.06.1993
 22.03.1994
 22.03.1994
 28.01.2009
-29.10.1997
-29.10.1997
-28.01.2009
-22.03.1994
-17.09.1992
-22.03.1994
-22.03.1994
-22.03.1994
-28.01.2009
-28.01.2009
-22.03.1994
-22.03.1994
-28.01.2009
+09.06.2016
+09.06.2016
+09.06.2016
 28.01.2009
 24.03.2010
 24.03.1993
@@ -6813,9 +8528,11 @@ Beschluss
 22.03.1994
 28.01.2009
 10.04.2008
+09.06.2016
 28.01.2009
 10.04.2008
 28.01.2009
+09.06.2016
 22.03.1994
 28.01.2009
 28.01.2009
@@ -6833,26 +8550,24 @@ Beschluss
 25.11.2004
 25.11.2004
 28.01.2009
+09.06.2016
 16.06.2011
+25.11.2004
+25.11.2004
+24.03.1993
+10.04.2008
+24.03.1993
+10.04.2008
+09.06.2016
+28.01.2009
 
 Inkrafttreten
-01.01.1994
 01.01.1995
 01.01.1995
 01.09.2009
-01.01.1998
-01.01.1998
-01.09.2009
-01.01.1995
-15.02.1992
-01.01.1995
-01.01.1995
-01.01.1995
-01.09.2009
-01.09.2009
-01.01.1995
-01.01.1995
-01.09.2009
+01.04.2017
+01.04.2017
+01.04.2017
 01.09.2009
 01.11.2010
 01.01.1993
@@ -6860,9 +8575,11 @@ Inkrafttreten
 01.01.1995
 01.09.2009
 01.01.2009
+01.04.2017
 01.09.2009
 01.01.2009
 01.09.2009
+01.04.2017
 01.01.1995
 01.09.2009
 01.09.2009
@@ -6880,36 +8597,36 @@ Inkrafttreten
 01.08.2005
 01.08.2005
 01.09.2009
+01.04.2017
 01.01.2012
+01.08.2005
+01.08.2005
+01.01.1993
+01.01.2009
+01.01.1993
+01.01.2009
+01.04.2017
+01.09.2009
 
 Änderung
 geändert
-geändert
 Titel geändert
 Titel geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 Titel geändert
-geändert
-geändert
+Titel geändert
 geändert
 geändert
 geändert
 geändert
 eingefügt
 geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
 aufgehoben
 geändert
 Titel geändert
@@ -6928,25 +8645,23 @@ geändert
 geändert
 geändert
 geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
-1993 d 425 | f 445
 94-76
 94-76
 09-64
-97-100
-97-100
-09-64
-94-76
-1992 d 332 | f 346
-94-76
-94-76
-94-76
-09-64
-09-64
-94-76
-94-76
-09-64
+17-008
+17-008
+17-008
 09-64
 10-75
 1993 d 247 | f 260
@@ -6954,9 +8669,11 @@ BAG-Fundstelle
 94-76
 09-64
 08-109
+17-008
 09-64
 08-109
 09-64
+17-008
 94-76
 09-64
 09-64
@@ -6974,18 +8691,23 @@ BAG-Fundstelle
 05-49
 05-49
 09-64
+17-008
 11-116
+05-49
+05-49
+1993 d 247 | f 260
+08-109
+1993 d 247 | f 260
+08-109
+17-008
+09-64
 
 721.0
 Element
-Art. 48
-Art. 48
-Art. 49 Abs. 1
-Art. 49 Abs. 1
-Art. 49 Abs. 2
-Art. 49 Abs. 2
 Art. 50 Abs. 2
 Art. 50 Abs. 3
+Art. 50 Abs. 3
+Art. 50 Abs. 4
 Art. 51
 Art. 52 Abs. 3
 Art. 53 Abs. 2
@@ -6993,14 +8715,17 @@ Art. 53 Abs. 2
 Art. 54 Abs. 1
 Art. 54 Abs. 1
 Art. 54 Abs. 2, k
+Art. 54 Abs. 2, l
 Art. 55 Abs. 2
 Art. 55 Abs. 2
 Art. 55 Abs. 4
+Art. 56 Abs. 3
 Art. 57 Abs. 1
 Art. 57 Abs. 1
 Art. 57 Abs. 2
 Art. 57 Abs. 2
 Art. 57 Abs. 2
+Art. 58 Abs. 2
 Art. 58 Abs. 2
 Art. 58 Abs. 3
 Art. 58 Abs. 5
@@ -7023,17 +8748,14 @@ Art. 60a
 Art. 60a Abs. 3
 Art. 61
 Art. 61
+Art. 61
 
-92
+106
 Beschluss
-25.11.2004
-25.11.2004
-24.03.1993
-10.04.2008
-24.03.1993
-10.04.2008
-28.01.2009
+09.06.2016
 14.12.2004
+09.06.2016
+09.06.2016
 28.01.2009
 25.11.2004
 25.11.2004
@@ -7041,15 +8763,18 @@ Beschluss
 25.11.2004
 17.06.2007
 14.02.1989
+16.03.2016
 25.11.2004
 17.06.2007
 10.11.1993
+09.06.2016
 25.11.2004
 17.06.2007
 25.11.2004
 17.06.2007
 08.06.2015
 22.03.1994
+09.06.2016
 22.03.1994
 25.11.2004
 17.06.2007
@@ -7071,16 +8796,13 @@ Beschluss
 28.01.2009
 17.09.1992
 23.06.1993
+22.03.1994
 
 Inkrafttreten
-01.08.2005
-01.08.2005
-01.01.1993
-01.01.2009
-01.01.1993
-01.01.2009
-01.09.2009
+01.04.2017
 01.01.2007
+01.04.2017
+01.04.2017
 01.09.2009
 01.08.2005
 01.08.2005
@@ -7088,15 +8810,18 @@ Inkrafttreten
 01.08.2005
 01.01.2008
 01.01.1990
+01.04.2017
 01.08.2005
 01.01.2008
 01.01.1994
+01.04.2017
 01.08.2005
 01.01.2008
 01.08.2005
 01.01.2008
 01.01.2016
 01.01.1995
+01.04.2017
 01.01.1995
 01.08.2005
 01.01.2008
@@ -7118,23 +8843,11 @@ Inkrafttreten
 01.09.2009
 15.12.1992
 01.01.1994
+01.01.1995
 
 Änderung
 geändert
-Titel geändert
 geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 geändert
 geändert
 geändert
@@ -7144,6 +8857,18 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -7165,16 +8890,13 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
 
 BAG-Fundstelle
-05-49
-05-49
-1993 d 247 | f 260
-08-109
-1993 d 247 | f 260
-08-109
-09-64
+17-008
 06-129
+17-008
+17-008
 09-64
 05-49
 05-49
@@ -7182,15 +8904,18 @@ BAG-Fundstelle
 05-49
 07-103
 1989 d 106 | f 106
+17-007
 05-49
 07-103
 1993 d 696 | f 714
+17-008
 05-49
 07-103
 05-49
 07-103
 15-86
 94-76
+17-008
 94-76
 05-49
 07-103
@@ -7212,14 +8937,15 @@ BAG-Fundstelle
 09-64
 1992 d 332 | f 346
 1993 d 425 | f 445
+94-76
 
-93
+107
 Element
-Art. 61
 Art. 61 Abs. 1
 Art. 61 Abs. 1
 Art. 61 Abs. 1
 Art. 61 Abs. 1
+Art. 61 Abs. 1a
 Art. 61 Abs. 2
 Art. 61 Abs. 3
 Art. 61 Abs. 3
@@ -7232,6 +8958,7 @@ Art. 61a
 Art. 61a Abs. 1
 Art. 61a Abs. 2
 Art. 61a Abs. 2
+Art. 61a Abs. 2, a
 Art. 61a Abs. 2, b
 Art. 61a Abs. 3
 Art. 61a Abs. 4
@@ -7247,27 +8974,26 @@ Art. 62a
 Art. 62a Abs. 2
 Art. 62a Abs. 2
 Art. 63
+Art. 63 Abs. 2
+Art. 63 Abs. 2a
 Art. 63 Abs. 3
 Art. 63 Abs. 3
 Art. 63 Abs. 4
 Art. 63 Abs. 4
 Art. 64
+Art. 64 Abs. 2, f
 Art. 64a
 Art. 64a
 Art. 65 Abs. 1
 Art. 65 Abs. 2, b
-Art. 65 Abs. 2, c
-Art. 65 Abs. 2, c
-Art. 65 Abs. 3
-Art. 66
 
 721.0
 Beschluss
-22.03.1994
 18.06.1997
 29.10.1997
 25.11.2004
 17.06.2007
+09.06.2016
 28.01.2009
 29.10.1997
 17.06.2007
@@ -7280,6 +9006,7 @@ Beschluss
 10.04.2008
 18.06.1997
 25.11.2004
+09.06.2016
 17.06.2007
 10.04.2008
 28.01.2009
@@ -7295,26 +9022,25 @@ Beschluss
 29.10.1997
 24.03.2010
 22.03.1994
+09.06.2016
+09.06.2016
 23.06.1993
 10.04.2008
 23.06.1993
 24.03.2010
 22.03.1994
+16.03.2016
 22.03.1994
 08.09.1999
 18.06.1997
 18.06.1997
-23.06.1993
-29.10.1997
-23.06.1993
-22.03.1994
 
 Inkrafttreten
-01.01.1995
 01.01.1998
 01.01.1998
 01.08.2005
 01.01.2008
+01.04.2017
 01.09.2009
 01.01.1998
 01.01.2008
@@ -7327,6 +9053,7 @@ Inkrafttreten
 01.01.2009
 01.01.1998
 01.08.2005
+01.04.2017
 01.01.2008
 01.01.2009
 01.09.2009
@@ -7342,26 +9069,25 @@ Inkrafttreten
 01.01.1998
 01.11.2010
 01.01.1995
+01.04.2017
+01.04.2017
 01.01.1994
 01.01.2009
 01.01.1994
 01.11.2010
 01.01.1995
+01.04.2017
 01.01.1995
 01.01.2001
 01.01.1998
 01.01.1998
-01.01.1994
-01.01.1998
-01.01.1994
-01.01.1995
 
 Änderung
 geändert
 geändert
 geändert
 geändert
-geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -7370,6 +9096,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -7390,25 +9117,24 @@ geändert
 geändert
 Titel geändert
 geändert
+eingefügt
+geändert
 geändert
 eingefügt
 geändert
 Titel geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 eingefügt
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
-94-76
 97-130
 97-96
 05-49
 07-103
+17-008
 09-64
 97-96
 07-103
@@ -7421,6 +9147,7 @@ BAG-Fundstelle
 08-109
 97-130
 05-49
+17-008
 07-103
 08-109
 09-64
@@ -7436,46 +9163,258 @@ BAG-Fundstelle
 97-96
 10-75
 94-76
+17-008
+17-008
 1993 d 425 | f 445
 08-109
 1993 d 425 | f 445
 10-75
 94-76
+17-007
 94-76
 00-123
 97-130
 97-130
-1993 d 425 | f 445
-97-96
-1993 d 425 | f 445
-94-76
 
 721.0
 Element
+Art. 65 Abs. 2, c
+Art. 65 Abs. 2, c
+Art. 65 Abs. 3
+Art. 66
 Art. 66
 Art. 66 Abs. 5
 Art. 66 Abs. 6
 Art. 67 Abs. 1
 Art. 67 Abs. 3
+Art. 69 Abs. 2, c
 Art. 69 Abs. 3
 Art. 70 Abs. 2, b
 Art. 71 Abs. 1
+Art. 71a
+Art. 72 Abs. 1
+Art. 72 Abs. 2
 Art. 72 Abs. 3
 Art. 72 Abs. 3
+Art. 73 Abs. 1
+Art. 73 Abs. 2
 Art. 73 Abs. 2
 Art. 76 Abs. 2
 Art. 76 Abs. 5
 Art. 80
 Art. 80
 Art. 80
+Art. 80 Abs. 1
+Art. 80 Abs. 2
+Art. 80 Abs. 3
 Art. 80a
 Art. 80b
 Art. 80c
 Art. 81
+Art. 81
+Art. 81 Abs. 1
+Art. 81 Abs. 1, a
+Art. 81 Abs. 1, b
 Art. 81 Abs. 2
+Art. 81 Abs. 3
+Art. 81 Abs. 4
+Art. 82
 Art. 82
 Art. 82
 Art. 83
+Art. 83
+
+108
+Beschluss
+23.06.1993
+29.10.1997
+23.06.1993
+22.03.1994
+18.06.1997
+08.06.2015
+08.06.2015
+10.11.1993
+25.11.2004
+09.06.2016
+28.01.2009
+28.01.2009
+04.04.2001
+09.06.2016
+16.03.2016
+16.03.2016
+24.03.1993
+22.03.1994
+09.06.2016
+22.03.1994
+09.06.2016
+22.03.1994
+25.11.2004
+22.03.1994
+04.04.2001
+04.04.2001
+09.06.2016
+09.06.2016
+09.06.2016
+04.04.2001
+04.04.2001
+04.04.2001
+04.04.2001
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+22.03.1994
+09.06.2016
+09.06.2016
+22.03.1994
+04.04.2001
+09.06.2016
+22.03.1994
+04.04.2001
+
+Inkrafttreten
+01.01.1994
+01.01.1998
+01.01.1994
+01.01.1995
+01.01.1998
+01.01.2016
+01.01.2016
+01.01.1994
+01.08.2005
+01.04.2017
+01.09.2009
+01.09.2009
+01.11.2001
+01.04.2017
+01.04.2017
+01.04.2017
+01.01.1993
+01.01.1995
+01.04.2017
+01.01.1995
+01.04.2017
+01.01.1995
+01.08.2005
+01.01.1995
+01.11.2001
+01.11.2001
+01.04.2017
+01.04.2017
+01.04.2017
+01.11.2001
+01.11.2001
+01.11.2001
+01.11.2001
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.01.1995
+01.04.2017
+01.04.2017
+01.01.1995
+01.11.2001
+01.04.2017
+01.01.1995
+01.11.2001
+
+Änderung
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+
+BAG-Fundstelle
+1993 d 425 | f 445
+97-96
+1993 d 425 | f 445
+94-76
+97-130
+15-86
+15-86
+1993 d 696 | f 714
+05-49
+17-008
+09-64
+09-64
+01-65
+17-008
+17-007
+17-007
+1993 d 247 | f 260
+94-76
+17-008
+94-76
+17-008
+94-76
+05-49
+94-76
+01-65
+01-65
+17-008
+17-008
+17-008
+01-65
+01-65
+01-65
+01-65
+17-008
+17-008
+17-008
+17-008
+94-76
+17-008
+17-008
+94-76
+01-65
+17-008
+94-76
+01-65
+
+109
+Element
 Art. 83
 Art. 83
 Art. 83 Abs. 1
@@ -7486,46 +9425,46 @@ Art. 84 Abs. 1
 Art. 84 Abs. 1
 Art. 84 Abs. 1
 Art. 84 Abs. 1
+Art. 84 Abs. 1
 Art. 84 Abs. 2
 Art. 84 Abs. 2
+Art. 84 Abs. 2a
 Art. 84 Abs. 3
 Art. 84 Abs. 3
 Art. 84 Abs. 3
+Art. 84 Abs. 3a
+Art. 84a
 Art. 88 Abs. 2
+Art. 88 Abs. 3
 Art. 88 Abs. 3
 Art. 88 Abs. 4
 Art. 88 Abs. 5
 Art. 88 Abs. 6
+Art. 89 Abs. 3
+Art. 90
 Art. 90 Abs. 2
+Art. 90 Abs. 4
+Art. 91
+Art. 91a
+Art. 92
+Art. 92 Abs. 1
+Art. 92 Abs. 2
+Art. 93
+Art. 93 Abs. 1
+Art. 93 Abs. 1, b
+Art. 93 Abs. 1, c
+Art. 93 Abs. 2
+Art. 94
+Art. 94
+Art. 94
+Art. 94 Abs. 1
+Art. 94 Abs. 1a
+Art. 94 Abs. 2
 
-94
+721.0
 Beschluss
-18.06.1997
-08.06.2015
-08.06.2015
-10.11.1993
-25.11.2004
-28.01.2009
-28.01.2009
 04.04.2001
-24.03.1993
-22.03.1994
-22.03.1994
-22.03.1994
-25.11.2004
-22.03.1994
-04.04.2001
-04.04.2001
-04.04.2001
-04.04.2001
-04.04.2001
-04.04.2001
-22.03.1994
-22.03.1994
-04.04.2001
-22.03.1994
-04.04.2001
-04.04.2001
+09.06.2016
 25.11.2004
 22.03.1994
 25.11.2004
@@ -7534,45 +9473,45 @@ Beschluss
 29.10.1997
 04.04.2001
 25.11.2004
+09.06.2016
 04.04.2001
 25.11.2004
+09.06.2016
 24.03.1993
 04.04.2001
 25.11.2004
+09.06.2016
+09.06.2016
 28.01.2009
 22.03.1994
+09.06.2016
 22.03.1994
 22.03.1994
 28.01.2009
+09.06.2016
+09.06.2016
 04.06.2008
+24.03.1993
+09.06.2016
+22.03.1994
+22.03.1994
+09.06.2016
+09.06.2016
+22.03.1994
+09.06.2016
+28.01.2009
+29.10.1997
+09.06.2016
+23.06.1993
+22.03.1994
+22.03.1994
+09.06.2016
+09.06.2016
+09.06.2016
 
 Inkrafttreten
-01.01.1998
-01.01.2016
-01.01.2016
-01.01.1994
-01.08.2005
-01.09.2009
-01.09.2009
 01.11.2001
-01.01.1993
-01.01.1995
-01.01.1995
-01.01.1995
-01.08.2005
-01.01.1995
-01.11.2001
-01.11.2001
-01.11.2001
-01.11.2001
-01.11.2001
-01.11.2001
-01.01.1995
-01.01.1995
-01.11.2001
-01.01.1995
-01.11.2001
-01.11.2001
+01.04.2017
 01.08.2005
 01.01.1995
 01.08.2005
@@ -7581,45 +9520,45 @@ Inkrafttreten
 01.01.1998
 01.11.2001
 01.08.2005
+01.04.2017
 01.11.2001
 01.08.2005
+01.04.2017
 01.01.1993
 01.11.2001
 01.08.2005
+01.04.2017
+01.04.2017
 01.09.2009
 01.01.1995
+01.04.2017
 01.01.1995
 01.01.1995
 01.09.2009
+01.04.2017
+01.04.2017
 01.01.2009
+01.01.1993
+01.04.2017
+01.01.1995
+01.01.1995
+01.04.2017
+01.04.2017
+01.01.1995
+01.04.2017
+01.09.2009
+01.01.1998
+01.04.2017
+01.01.1994
+01.01.1995
+01.01.1995
+01.04.2017
+01.04.2017
+01.04.2017
 
 Änderung
-geändert
-eingefügt
-eingefügt
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
 Titel geändert
 aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-Titel geändert
 geändert
 geändert
 Titel geändert
@@ -7629,44 +9568,44 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
+eingefügt
 geändert
 geändert
 aufgehoben
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
 eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
 eingefügt
 geändert
 
 BAG-Fundstelle
-97-130
-15-86
-15-86
-1993 d 696 | f 714
-05-49
-09-64
-09-64
 01-65
-1993 d 247 | f 260
-94-76
-94-76
-94-76
-05-49
-94-76
-01-65
-01-65
-01-65
-01-65
-01-65
-01-65
-94-76
-94-76
-01-65
-94-76
-01-65
-01-65
+17-008
 05-49
 94-76
 05-49
@@ -7675,40 +9614,65 @@ BAG-Fundstelle
 97-96
 01-65
 05-49
+17-008
 01-65
 05-49
+17-008
 1993 d 247 | f 260
 01-65
 05-49
+17-008
+17-008
 09-64
 94-76
+17-008
 94-76
 94-76
 09-64
+17-008
+17-008
 08-131
+1993 d 247 | f 260
+17-008
+94-76
+94-76
+17-008
+17-008
+94-76
+17-008
+09-64
+97-96
+17-008
+1993 d 425 | f 445
+94-76
+94-76
+17-008
+17-008
+17-008
 
-95
+721.0
 Element
-Art. 90 Abs. 4
-Art. 91a
-Art. 92
-Art. 93
-Art. 93 Abs. 1, b
-Art. 93 Abs. 1, c
-Art. 94
-Art. 94
-Art. 94
+Art. 94 Abs. 4
+Art. 94 Abs. 5
 Art. 95
 Art. 95
 Art. 95 Abs. 2
+Art. 95 Abs. 3
 Art. 95a
+Art. 95a Abs. 2
 Art. 96
+Titel 2.2.6
+Art. 96a
+Art. 96b
+Art. 96c
+Art. 96d
 Art. 97
 Art. 97 Abs. 1
 Art. 97 Abs. 2
 Art. 97 Abs. 3
 Art. 97 Abs. 4
 Art. 97a
+Art. 97a Abs. 2
 Art. 98
 Art. 98
 Art. 98 Abs. 1
@@ -7732,31 +9696,31 @@ Art. 101
 Art. 101 Abs. 3
 Art. 102 Abs. 1
 Art. 102 Abs. 1, a
-Art. 102 Abs. 1, f
-Art. 102 Abs. 2
+Art. 102 Abs. 1, e
 
-721.0
+110
 Beschluss
-24.03.1993
-22.03.1994
-22.03.1994
-22.03.1994
-28.01.2009
-29.10.1997
-23.06.1993
-22.03.1994
-22.03.1994
+09.06.2016
+09.06.2016
 22.03.1994
 22.03.1994
 29.10.1997
+09.06.2016
 22.03.1994
+09.06.2016
 22.03.1994
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
 17.06.2007
 25.11.2004
 25.11.2004
 25.11.2004
 25.11.2004
 17.06.2007
+09.06.2016
 22.03.1994
 17.06.2007
 25.11.2004
@@ -7780,30 +9744,30 @@ Beschluss
 17.06.2007
 25.11.2004
 14.02.1989
-25.11.2004
-25.11.2004
+09.06.2016
 
 Inkrafttreten
-01.01.1993
-01.01.1995
-01.01.1995
-01.01.1995
-01.09.2009
-01.01.1998
-01.01.1994
-01.01.1995
-01.01.1995
+01.04.2017
+01.04.2017
 01.01.1995
 01.01.1995
 01.01.1998
+01.04.2017
 01.01.1995
+01.04.2017
 01.01.1995
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
 01.01.2008
 01.08.2005
 01.08.2005
 01.08.2005
 01.08.2005
 01.01.2008
+01.04.2017
 01.01.1995
 01.01.2008
 01.08.2005
@@ -7827,30 +9791,30 @@ Inkrafttreten
 01.01.2008
 01.08.2005
 01.01.1990
-01.08.2005
-01.08.2005
+01.04.2017
 
 Änderung
 geändert
-eingefügt
-geändert
-geändert
-geändert
 geändert
 geändert
 Titel geändert
 geändert
+aufgehoben
+eingefügt
 geändert
 Titel geändert
-geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 Titel geändert
-Titel geändert
 geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 Titel geändert
 geändert
@@ -7874,30 +9838,30 @@ eingefügt
 geändert
 geändert
 geändert
-eingefügt
 geändert
 
 BAG-Fundstelle
-1993 d 247 | f 260
-94-76
-94-76
-94-76
-09-64
-97-96
-1993 d 425 | f 445
-94-76
-94-76
+17-008
+17-008
 94-76
 94-76
 97-96
+17-008
 94-76
+17-008
 94-76
+17-008
+17-008
+17-008
+17-008
+17-008
 07-103
 05-49
 05-49
 05-49
 05-49
 07-103
+17-008
 94-76
 07-103
 05-49
@@ -7921,13 +9885,16 @@ BAG-Fundstelle
 07-103
 05-49
 1989 d 106 | f 106
-05-49
-05-49
+17-008
 
-721.0
+111
 Element
+Art. 102 Abs. 1, f
+Art. 102 Abs. 1, f
+Art. 102 Abs. 2
 Art. 102 Abs. 3
 Art. 102 Abs. 3
+Art. 102 Abs. 4
 Art. 102 Abs. 4
 Art. 102 Abs. 4
 Art. 102 Abs. 5
@@ -7967,17 +9934,17 @@ Art. 114
 Art. 114 Abs. 1
 Art. 115
 Art. 115 Abs. 2
-Art. 117 Abs. 1
-Art. 117 Abs. 1
-Art. 117 Abs. 1
-Art. 117 Abs. 3
 
-96
+721.0
 Beschluss
+25.11.2004
+09.06.2016
+25.11.2004
 25.11.2004
 10.04.2008
 25.11.2004
 17.06.2007
+09.06.2016
 24.03.2010
 25.11.2004
 25.11.2004
@@ -8015,16 +9982,16 @@ Beschluss
 29.10.2008
 22.03.1994
 16.06.2011
-10.11.1993
-25.11.2004
-17.06.2007
-17.06.2007
 
 Inkrafttreten
+01.08.2005
+01.04.2017
+01.08.2005
 01.08.2005
 01.01.2009
 01.08.2005
 01.01.2008
+01.04.2017
 01.11.2010
 01.08.2005
 01.08.2005
@@ -8062,12 +10029,12 @@ Inkrafttreten
 01.01.2009
 01.01.1995
 01.01.2012
-01.01.1994
-01.08.2005
-01.01.2008
-01.01.2008
 
 Änderung
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -8109,16 +10076,16 @@ Titel geändert
 geändert
 Titel geändert
 geändert
-geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
+05-49
+17-008
+05-49
 05-49
 08-109
 05-49
 07-103
+17-008
 10-75
 05-49
 05-49
@@ -8156,13 +10123,13 @@ BAG-Fundstelle
 08-123
 94-76
 11-116
-1993 d 696 | f 714
-05-49
-07-103
-07-103
 
-97
+721.0
 Element
+Art. 117 Abs. 1
+Art. 117 Abs. 1
+Art. 117 Abs. 1
+Art. 117 Abs. 3
 Art. 118 Abs. 1
 Art. 118 Abs. 3
 Art. 118 Abs. 3
@@ -8197,20 +10164,20 @@ Art. 125 Abs. 4
 Art. 126 Abs. 2
 Art. 126 Abs. 2
 Art. 126 Abs. 3
+Titel 3.3a
+Art. 126a
+Art. 126b
+Art. 126c
+Art. 126d
 Art. 130 Abs. 2, b
 Art. 130 Abs. 2, c
-Art. 133 Abs. 2, b
-Art. 135
-Art. 137 Abs. 1
-Art. 137 Abs. 2
-Art. 138 Abs. 2
-Art. 138 Abs. 2
-Art. 138 Abs. 3
-Art. 138 Abs. 3
-Art. 138 Abs. 4
 
-721.0
+112
 Beschluss
+10.11.1993
+25.11.2004
+17.06.2007
+17.06.2007
 04.06.2008
 10.11.1993
 10.04.2008
@@ -8245,19 +10212,19 @@ Beschluss
 17.09.1992
 29.10.2008
 28.03.2006
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
 25.11.2004
 28.01.2009
-18.06.1997
-22.03.1994
-10.04.2008
-17.09.1992
-25.11.2004
-17.06.2007
-25.11.2004
-17.06.2007
-18.06.1997
 
 Inkrafttreten
+01.01.1994
+01.08.2005
+01.01.2008
+01.01.2008
 01.01.2009
 01.01.1994
 01.01.2009
@@ -8292,17 +10259,13 @@ Inkrafttreten
 15.12.1992
 01.01.2009
 01.01.2010
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
 01.08.2005
 01.09.2009
-01.01.1998
-01.01.1995
-01.01.2009
-15.12.1992
-01.08.2005
-01.01.2008
-01.08.2005
-01.01.2008
-01.01.1998
 
 Änderung
 geändert
@@ -8319,30 +10282,12 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
 geändert
 eingefügt
 geändert
-aufgehoben
 geändert
 geändert
 geändert
@@ -8350,8 +10295,30 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
 
 BAG-Fundstelle
+1993 d 696 | f 714
+05-49
+07-103
+07-103
 08-131
 1993 d 696 | f 714
 08-109
@@ -8386,20 +10353,25 @@ BAG-Fundstelle
 1992 d 332 | f 346
 08-123
 08-134, 09-90
+17-008
+17-008
+17-008
+17-008
+17-008
 05-49
 09-64
-97-130
-94-76
-08-109
-1992 d 332 | f 346
-05-49
-07-103
-05-49
-07-103
-97-130
 
-721.0
+113
 Element
+Art. 133 Abs. 2, b
+Art. 135
+Art. 137 Abs. 1
+Art. 137 Abs. 2
+Art. 138 Abs. 2
+Art. 138 Abs. 2
+Art. 138 Abs. 3
+Art. 138 Abs. 3
+Art. 138 Abs. 4
 Art. 139
 Art. 139 Abs. 1, a
 Art. 139 Abs. 1, a
@@ -8413,15 +10385,221 @@ Art. 140 Abs. 1, c
 Art. 140 Abs. 1, c
 Art. 140 Abs. 2
 Art. 140 Abs. 2
+Titel 3.6
+Art. 142
+Art. 142 Abs. 1
+Art. 142 Abs. 2
+Art. 142 Abs. 3
+Art. 142 Abs. 4
+Art. 142a
+Art. 142b
+Art. 142c
+Art. 142d
+Art. 142e
+Art. 142f
 Art. 143 Abs. 1, e
 Art. 144 Abs. 2, k
 Art. 144 Abs. 2, l
+Art. 144 Abs. 2, l
+Art. 144 Abs. 2, m
 Art. 144 Abs. 3, c
 Art. 144 Abs. 3, d
 Art. 144 Abs. 3, d
 Art. 146
 Art. 146
 Art. 146 Abs. 1
+
+721.0
+Beschluss
+18.06.1997
+22.03.1994
+10.04.2008
+17.09.1992
+25.11.2004
+17.06.2007
+25.11.2004
+17.06.2007
+18.06.1997
+18.06.1997
+25.11.2004
+17.06.2007
+25.11.2004
+17.06.2007
+28.01.2009
+18.06.1997
+18.06.1997
+25.11.2004
+17.06.2007
+28.01.2009
+25.11.2004
+17.06.2007
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+09.06.2016
+18.06.1997
+04.04.2001
+28.01.2009
+09.06.2016
+09.06.2016
+28.01.2009
+18.06.1997
+25.11.2004
+25.11.2004
+17.06.2007
+25.11.2004
+
+Inkrafttreten
+01.01.1998
+01.01.1995
+01.01.2009
+15.12.1992
+01.08.2005
+01.01.2008
+01.08.2005
+01.01.2008
+01.01.1998
+01.01.1998
+01.08.2005
+01.01.2008
+01.08.2005
+01.01.2008
+01.09.2009
+01.09.1997
+01.01.1998
+01.08.2005
+01.01.2008
+01.09.2012
+01.08.2005
+01.01.2008
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.01.1998
+01.11.2001
+01.09.2009
+01.04.2017
+01.04.2017
+01.09.2009
+01.01.1998
+01.08.2005
+01.08.2005
+01.01.2008
+01.08.2005
+
+Änderung
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+Titel geändert
+Titel geändert
+geändert
+
+BAG-Fundstelle
+97-130
+94-76
+08-109
+1992 d 332 | f 346
+05-49
+07-103
+05-49
+07-103
+97-130
+97-130
+05-49
+07-103
+05-49
+07-103
+09-64
+97-130
+97-130
+05-49
+07-103
+09-64
+05-49
+07-103
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+17-008
+97-130
+01-65
+09-64
+17-008
+17-008
+09-64
+97-130
+05-49
+05-49
+07-103
+05-49
+
+721.0
+Element
 Art. 146 Abs. 1
 Art. 146 Abs. 2, b
 Art. 146 Abs. 2, b
@@ -8443,31 +10621,11 @@ Titel T1
 Art. T1-1
 Titel T2
 Art. T2-1
+Titel T3
+Art. T3-1
 
-98
+114
 Beschluss
-18.06.1997
-25.11.2004
-17.06.2007
-25.11.2004
-17.06.2007
-28.01.2009
-18.06.1997
-18.06.1997
-25.11.2004
-17.06.2007
-28.01.2009
-25.11.2004
-17.06.2007
-18.06.1997
-04.04.2001
-28.01.2009
-28.01.2009
-18.06.1997
-25.11.2004
-25.11.2004
-17.06.2007
-25.11.2004
 17.06.2007
 25.11.2004
 17.06.2007
@@ -8489,30 +10647,10 @@ Beschluss
 18.06.1997
 28.01.2009
 28.01.2009
+09.06.2016
+09.06.2016
 
 Inkrafttreten
-01.01.1998
-01.08.2005
-01.01.2008
-01.08.2005
-01.01.2008
-01.09.2009
-01.01.1998
-01.09.1997
-01.08.2005
-01.01.2008
-01.09.2012
-01.08.2005
-01.01.2008
-01.01.1998
-01.11.2001
-01.09.2009
-01.09.2009
-01.01.1998
-01.08.2005
-01.08.2005
-01.01.2008
-01.08.2005
 01.01.2008
 01.08.2005
 01.01.2008
@@ -8534,6 +10672,8 @@ Inkrafttreten
 01.01.1998
 01.09.2009
 01.09.2009
+01.04.2017
+01.04.2017
 
 Änderung
 geändert
@@ -8541,28 +10681,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 aufgehoben
 geändert
@@ -8574,6 +10692,8 @@ eingefügt
 geändert
 eingefügt
 geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -8581,28 +10701,6 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
-97-130
-05-49
-07-103
-05-49
-07-103
-09-64
-97-130
-97-130
-05-49
-07-103
-09-64
-05-49
-07-103
-97-130
-01-65
-09-64
-09-64
-97-130
-05-49
-05-49
-07-103
-05-49
 07-103
 05-49
 07-103
@@ -8624,3 +10722,5 @@ BAG-Fundstelle
 97-130
 09-64
 09-64
+17-008
+17-008
