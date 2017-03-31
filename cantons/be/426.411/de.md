@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.411"
 title: "Verordnung über die Denkmalpflege"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/117161/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/117163/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21323"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Denkmalpflege (Denkmalpflegeverordnung, DPV)
-vom 25.10.2000 (Stand 01.01.2017)
+vom 25.10.2000 (Stand 01.04.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 37 des Gesetzes vom 8. September 1999 über die Denkmalpflege1) (Denkmalpflegegesetz, DPG),
@@ -40,10 +40,11 @@ im Bereich der Denkmalpflege unterstützen.
 
 Dazu können namentlich gehören:
 
-a
+a*
 
-die Betreuung erhaltenswerter Baudenkmäler, die nicht in einem Ortsbildschutzperimeter liegen oder nicht Bestandteil einer im Bauinventar aufgenommenen Baugruppe sind (Art. 10c Abs. 2 des Baugesetzes vom 9. Juni
-1985 [BauG]2) ),
+die Betreuung erhaltenswerter Baudenkmäler, die nicht Bestandteil einer
+im Bauinventar aufgenommenen Baugruppe sind (Art. 10c Abs. 1 Satz 1
+des Baugesetzes vom 9. Juni 1985 [BauG]2)),
 b
 die Beratung bei Neu- und Umbauten in denkmalpflegerisch und landschaftlich exponierten Gebieten.
 3
@@ -690,6 +691,7 @@ Beschluss
 21.12.2016
 21.12.2016
 21.12.2016
+08.02.2017
 
 Inkrafttreten
 01.01.2001
@@ -699,6 +701,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.04.2017
 
 Element
 Erlass
@@ -708,6 +711,7 @@ Art. 5 Abs. 3
 Titel 6a
 Art. 40a
 Art. 40b
+Art. 2 Abs. 2, a
 
 Änderung
 Erstfassung
@@ -717,6 +721,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 BAG-Fundstelle
 00-113
@@ -726,6 +731,7 @@ BAG-Fundstelle
 17-002
 17-002
 17-002
+17-006
 
 426.411
 
@@ -734,6 +740,7 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 2 Abs. 2, a
 Art. 5 Abs. 3
 Art. 8 Abs. 3
 Art. 9 Abs. 3
@@ -743,6 +750,7 @@ Art. 40b
 
 Beschluss
 25.10.2000
+08.02.2017
 21.12.2016
 29.10.2008
 29.10.2008
@@ -752,6 +760,7 @@ Beschluss
 
 Inkrafttreten
 01.01.2001
+01.04.2017
 01.01.2017
 01.01.2009
 01.01.2009
@@ -764,12 +773,14 @@ Erstfassung
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
 
 BAG-Fundstelle
 00-113
+17-006
 17-002
 08-122
 08-122
