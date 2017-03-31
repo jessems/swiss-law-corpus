@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "700"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/700/versions/1110/show_as_json"
+version: "2017-04-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/700/versions/1379/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17563"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Planungs- und Baugesetz
 
-vom 21.12.2011 (Stand 01.01.2015)
+vom 21.12.2011 (Stand 01.04.2017)
 
 # 1. Teil: Allgemeine Bestimmungen
 
@@ -146,6 +146,7 @@ vom 21.12.2011 (Stand 01.01.2015)
 <sup>1</sup> Das Baureglement ordnet das Bauwesen in der Gemeinde. Nebst dem Zonenzweck sind, abgestimmt auf die einzelnen Nutzungszonen und soweit erforderlich, insbesondere zu regeln:
 
 - 1. Nutzungsziffern;
+- 1a. \* Bestimmungen über eine Mindestausnützung;
 - 2. minimale Bebauungsvorschriften;
 - 3. Nutzungsanteile;
 - 4. Lärmempfindlichkeitsstufen;
@@ -986,6 +987,10 @@ vom 21.12.2011 (Stand 01.01.2015)
 
 <sup>4</sup> Soweit die Gemeinden zu den Bestimmungen der IVHB innert der Frist gemäss den Absätzen 1 und 2 keine Regelungen erlassen, gelten unter Berücksichtigung der Messweisen gemäss IVHB die vom Regierungsrat für die Nutzungsziffern und die Höhenmasse festgelegten Umrechnungswerte.
 
+###### § 122a \* Gesamtfläche des Siedlungsgebietes
+
+<sup>1</sup> Nach der Anpassung des kantonalen Richtplans an Artikel 38a Absatz 1 und Artikel 8a Absatz 1 des Bundesgesetzes über die Raumplanung[^21] darf die im Richtplan festgesetzte Gesamtfläche des Siedlungsgebietes bis zum 31. Dezember 2040 nicht vergrössert werden.
+
 ###### § 123 Aufhebung kommunaler Regelungen
 
 <sup>1</sup> Regelungen der Gemeinden, die den unmittelbar anwendbaren Vorschriften dieses Gesetzes widersprechen, sind mit dem Inkrafttreten dieses Gesetzes aufgehoben.
@@ -996,7 +1001,7 @@ vom 21.12.2011 (Stand 01.01.2015)
 
 ## 8.2. Änderung und Aufhebung bisherigen Rechtes
 
-###### § 125 ...[^21]
+###### § 125 ...[^22]
 
 ###### § 126 Aufhebung bisherigen Rechtes
 
@@ -1006,7 +1011,7 @@ vom 21.12.2011 (Stand 01.01.2015)
 
 ###### § 127 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^22].
+<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^23].
 
 ABl. 1/2012
 
@@ -1015,7 +1020,9 @@ ABl. 1/2012
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 21.12.2011 | 01.01.2013 | Erstfassung | ABl. 1/2012 |
+| § 18 Abs. 1, 1a. | 17.08.2016 | 01.04.2017 | eingefügt | 38/2016 |
 | § 27a | 28.05.2014 | 01.01.2015 | eingefügt | 23/2014 |
+| § 122a | 17.08.2016 | 01.04.2017 | eingefügt | 38/2016 |
 
 [^1]: SR 700
 [^2]: 131.1
@@ -1037,5 +1044,6 @@ ABl. 1/2012
 [^18]: SR 210
 [^19]: 170.1
 [^20]: 700.2
-[^21]: Änderung bisherigen Rechtes, ABl. 2012, Seite 30 ff.
-[^22]: In Kraft gesetzt auf den 1. Januar 2013.
+[^21]: SR 700
+[^22]: Änderung bisherigen Rechtes, ABl. 2012, Seite 30 ff.
+[^23]: In Kraft gesetzt auf den 1. Januar 2013.
