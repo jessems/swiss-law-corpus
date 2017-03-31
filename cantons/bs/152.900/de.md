@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.900"
 title: "Gesetz betreffend die Beauftragte/den Beauftragten für das Beschwerdewesen (Ombudsfrau / Ombudsmann) des Kantons Basel-Stadt"
 lang: "de"
-version: "2013-04-28"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.900/versions/2547/show_as_json"
+version: "2017-04-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.900/versions/4780/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32087"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz betreffend die Beauftragte/den Beauftragten für das Beschwerdewesen (Ombudsfrau / Ombudsmann) des Kantons Basel-Stadt \*
 
-Vom 13. März 1986 (Stand 28. April 2013)
+Vom 13. März 1986 (Stand 1. April 2017)
 
 Aufgrund des Initiativbegehrens betreffend Verbesserung des Schutzes der verfassungsmässigen Rechte der Bürger und zur Verstärkung der parlamentarischen Kontrolle beschliesst der Grosse Rat des Kantons Basel-Stadt folgendes Gesetz:
 
@@ -29,15 +29,15 @@ Aufgrund des Initiativbegehrens betreffend Verbesserung des Schutzes der verfass
 - b) die Verwaltung zu bürgerfreundlichem Verhalten veranlasst, aber auch vor ungerechtfertigten Vorwürfen schützt;
 - c) dem Grossen Rat über ihre/seine Tätigkeit Bericht erstattet.
 
-###### § 2 \*
+###### § 2
 
-<sup>1</sup> Die Beauftragte/der Beauftragte für das Beschwerdewesen (Ombudsman) wird vom Grossen Rat aus den in kantonalen Angelegenheiten Stimmberechtigten mit dem absoluten Mehr seiner Mitglieder auf eine Amtsdauer von sechs Jahren gewählt. Die Wahlvorbereitungskommission bereitet die Wahl vor, berichtet darüber dem Grossen Rat und stellt ihm Antrag. Innert 4 Wochen nach Bekanntgabe des Kommissionsberichtes können 5 Ratsmitglieder dem Grossen Rat schriftlich einen eigenen Wahlvorschlag einreichen. Die Wahlvorbereitungskommission unterzieht die weiteren Wahlvorschläge dem Wahlvorbereitungsverfahren und erstattet darüber dem Grossen Rat einen Zusatzbericht. Erreicht kein Wahlvorschlag das erforderliche absolute Mehr der Mitglieder des Grossen Rates, so nimmt die Kommission ihre Wahlvorbereitungen wieder auf.
+<sup>1</sup> Die Beauftragte/der Beauftragte für das Beschwerdewesen (Ombudsman) wird vom Grossen Rat aus den in kantonalen Angelegenheiten Stimmberechtigten mit dem absoluten Mehr seiner Mitglieder auf eine Amtsdauer von sechs Jahren gewählt. Die Wahlvorbereitungskommission bereitet die Wahl vor, berichtet darüber dem Grossen Rat und stellt ihm Antrag. Innert 4 Wochen nach Bekanntgabe des Kommissionsberichtes können 5 Ratsmitglieder dem Grossen Rat schriftlich einen eigenen Wahlvorschlag einreichen. Die Wahlvorbereitungskommission unterzieht die weiteren Wahlvorschläge dem Wahlvorbereitungsverfahren und erstattet darüber dem Grossen Rat einen Zusatzbericht. Erreicht kein Wahlvorschlag das erforderliche absolute Mehr der Mitglieder des Grossen Rates, so nimmt die Kommission ihre Wahlvorbereitungen wieder auf. \*
 
-<sup>2</sup> Der Grosse Rat kann zwei Personen wählen, die sich in das 100 Stellenprozente umfassende Amt teilen. Die beiden Personen einigen sich nach der Wahl über die Verteilung des Gesamtpensums. Kein Pensum soll weniger als 40 Prozente umfassen. Kommt keine Einigung zustande, erfolgt die Verteilung zu gleichen Teilen. Scheidet eine der beiden Personen während der Amtsdauer aus, so sorgt der Grosse Rat für den Rest der Amtsdauer für die Wiederbesetzung.
+<sup>2</sup> Der Grosse Rat wählt in der Regel eine Frau und einen Mann, die sich in das 100 Stellenprozente umfassende Amt teilen. Bei einer Doppelbesetzung im Jobsharing einigen sich die beiden Personen nach der Wahl über die Verteilung des Gesamtpensums. Kein Pensum soll weniger als 40 Prozente umfassen. Kommt keine Einigung zustande, erfolgt die Verteilung zu gleichen Teilen. Scheidet eine der beiden Personen während der Amtsdauer aus, so sorgt der Grosse Rat für den Rest der Amtsdauer für die Wiederbesetzung. \*
 
-<sup>3</sup> Ihr/sein Dienstverhältnis entspricht dem eines Präsidenten des Zivilgerichts, und ihr/sein Wohnsitz ist im Kanton Basel-Stadt.
+<sup>3</sup> Ihr/sein Dienstverhältnis entspricht dem eines Präsidenten des Zivilgerichts, und ihr/sein Wohnsitz ist im Kanton Basel-Stadt. \*
 
-<sup>4</sup> Sie/er darf kein anderes öffentliches Amt, kein Verwaltungsratsmandat, keine leitende Funktion in einer politischen Partei und keine andere Erwerbstätigkeit ausüben. Der Grosse Rat kann Ausnahmen bewilligen. Versieht sie oder er ein Teilpensum der Ombudsstelle, so darf sie oder er mit Zustimmung der Wahlvorbereitungskommission eine andere Erwerbstätigkeit ausüben oder eine solche aufnehmen. Die Wahlvorbereitungskommission erteilt ihre Zustimmung nicht, wenn wichtige Gründe entgegenstehen.
+<sup>4</sup> Sie/er darf kein anderes öffentliches Amt, kein Verwaltungsratsmandat, keine leitende Funktion in einer politischen Partei und keine andere Erwerbstätigkeit ausüben. Der Grosse Rat kann Ausnahmen bewilligen. Versieht sie oder er ein Teilpensum der Ombudsstelle, so darf sie oder er mit Zustimmung der Wahlvorbereitungskommission eine andere Erwerbstätigkeit ausüben oder eine solche aufnehmen. Die Wahlvorbereitungskommission erteilt ihre Zustimmung nicht, wenn wichtige Gründe entgegenstehen. \*
 
 ###### § 2<sup>bis</sup> \*
 
@@ -53,7 +53,7 @@ Aufgrund des Initiativbegehrens betreffend Verbesserung des Schutzes der verfass
 
 <sup>3</sup> Das Personal der Ombudsstelle folgt ausschliesslich den Weisungen der oder des Beauftragten für das Beschwerdewesen (Ombudsfrau / Ombudsmann).
 
-<sup>4</sup> Das Büro des Grossen Rates entscheidet über die Einreihung des Personals nach Anhörung des Zentralen Personaldienstes. Die Einreihung erfolgt nach den im Lohngesetz vom 18. Januar 1995 vorgesehenen Grundsätzen der Arbeitsbewertung.
+<sup>4</sup> Das Büro des Grossen Rates entscheidet über die Einreihung des Personals nach Anhörung des Zentralen Personaldienstes[^1]. Die Einreihung erfolgt nach den im Lohngesetz vom 18. Januar 1995 vorgesehenen Grundsätzen der Arbeitsbewertung.
 
 <sup>5</sup> Verfügungen, welche Einreihungen betreffen, sowie die Ablehnung, ein Verfahren betreffend Einreihung durchzuführen, können innert 30 Tagen von der Stelleninhaberin oder dem Stelleninhaber mit Einsprache beim Büro des Grossen Rates angefochten werden. Dieses entscheidet nach Anhörung der Begutachtungskommission.
 
@@ -145,9 +145,9 @@ Aufgrund des Initiativbegehrens betreffend Verbesserung des Schutzes der verfass
 
 ###### § 12
 
-<sup>1</sup> Mit dem Erlass dieses Gesetzes werden die nachstehenden kantonalen Gesetze geändert:[^1]
+<sup>1</sup> Mit dem Erlass dieses Gesetzes werden die nachstehenden kantonalen Gesetze geändert:[^2]
 
-Dieses Gesetz ist zu publizieren; es unterliegt dem obligatorischen Referendum und wird mit Eintritt der Rechtskraft sofort wirksam.[^2]
+Dieses Gesetz ist zu publizieren; es unterliegt dem obligatorischen Referendum und wird mit Eintritt der Rechtskraft sofort wirksam.[^3]
 
 KB 15.03.1986
 
@@ -156,12 +156,15 @@ KB 15.03.1986
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 13.03.1986 | 29.09.1986 | Erlass | Erstfassung | KB 15.03.1986 |
-| 14.05.2003 | 29.06.2003 | § 2 | totalrevidiert | - |
+| 14.05.2003 | 29.06.2003 | § 2 Abs. 1 | geändert | - |
+| 14.05.2003 | 29.06.2003 | § 2 Abs. 3 | geändert | - |
+| 14.05.2003 | 29.06.2003 | § 2 Abs. 4 | geändert | - |
 | 18.10.2006 | 01.01.2007 | § 10 Abs. 3, lit. a) | geändert | - |
 | 13.03.2013 | 28.04.2013 | Erlasstitel | geändert | - |
 | 13.03.2013 | 28.04.2013 | § 1 Abs. 1 | geändert | - |
 | 13.03.2013 | 28.04.2013 | § 2<sup>bis</sup> | eingefügt | - |
 | 13.03.2013 | 28.04.2013 | § 3 | totalrevidiert | - |
+| 21.09.2016 | 01.04.2017 | § 2 Abs. 2 | geändert | KB 24.09.2016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -170,10 +173,14 @@ KB 15.03.1986
 | Erlass | 13.03.1986 | 29.09.1986 | Erstfassung | KB 15.03.1986 |
 | Erlasstitel | 13.03.2013 | 28.04.2013 | geändert | - |
 | § 1 Abs. 1 | 13.03.2013 | 28.04.2013 | geändert | - |
-| § 2 | 14.05.2003 | 29.06.2003 | totalrevidiert | - |
+| § 2 Abs. 1 | 14.05.2003 | 29.06.2003 | geändert | - |
+| § 2 Abs. 2 | 21.09.2016 | 01.04.2017 | geändert | KB 24.09.2016 |
+| § 2 Abs. 3 | 14.05.2003 | 29.06.2003 | geändert | - |
+| § 2 Abs. 4 | 14.05.2003 | 29.06.2003 | geändert | - |
 | § 2<sup>bis</sup> | 13.03.2013 | 28.04.2013 | eingefügt | - |
 | § 3 | 13.03.2013 | 28.04.2013 | totalrevidiert | - |
 | § 10 Abs. 3, lit. a) | 18.10.2006 | 01.01.2007 | geändert | - |
 
-[^1]: § 12: Diese Änderungen werden hier nicht abgedruckt.
-[^2]: Wirksam seit 29. 9. 1986.
+[^1]: § 3 Abs. 4: Umbenennung des Zentralen Personaldienstes gemäss RRB vom 16. 10. 2018 in «HR Basel-Stadt».
+[^2]: § 12: Diese Änderungen werden hier nicht abgedruckt.
+[^3]: Wirksam seit 29. 9. 1986.
