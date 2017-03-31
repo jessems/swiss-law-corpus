@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/122228/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/122234/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22036"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 betreffend die Einführung des Schweizerischen Zivilgesetzbuches * (EG
 ZGB)
-vom 28.05.1911 (Stand 01.01.2015)
+vom 28.05.1911 (Stand 01.04.2017)
 
 Der Grosse Rat des Kantons Bern,
 in Vollziehung des Artikels 52 des Schlusstitels des schweizerischen Zivilgesetzbuches1),
@@ -1362,20 +1362,21 @@ BSG 910.1
 BSG 854.1
 
 211.1
-d
-
-e
-f
 
 26
+
+d
 
 der Beiträge der Grundeigentümerinnen und Grundeigentümer an die
 Kosten von Erschliessungsanlagen nach Artikel 115 des Baugesetzes
 vom 9. Juni 1985 (BauG)1) und nach dem vom Grossen Rat gestützt auf
 Artikel 143 Absatz 1 Buchstabe c BauG erlassenen Dekret am betreffenden Grundstück,
+d1 * der Forderung und Verzugszinsen aus der Erhebung der Mehrwertabgabe
+nach den Artikeln 142 ff. BauG,
+e
 der Rückforderung von Kosten der Ersatzvornahme nach Artikel 47 Absatz 2 BauG am betreffenden Grundstück,
+f
 der Rückforderung von Strukturverbesserungsbeiträgen nach dem KLwG.
-
 Art. 109b * 3.3 Zu Gunsten anderer Träger öffentlicher Aufgaben
 1
 Ein gesetzliches Grundpfandrecht besteht ohne Eintragung in das Grundbuch
@@ -1387,6 +1388,10 @@ b
 c
 
 d
+
+1)
+2)
+3)
 
 der Gebäudeversicherung Bern zur Sicherung der Prämienforderungen,
 die für das versicherte Gebäude für das Jahr geschuldet sind, in dem der
@@ -1404,15 +1409,6 @@ der Umlegungsgenossenschaft zur Sicherung ihrer Forderungen gegen
 beteiligte Grundeigentümerinnen und Grundeigentümer nach dem vom
 Grossen Rat gestützt auf Artikel 143 Absatz 1 Buchstabe d BauG erlassenen Dekret.
 
-Art. 109c * 3.4 Zu Gunsten einer Privatperson
-1
-Zur Sicherung der Lastenausgleichsforderung nach Artikel 30 Absatz 3 BauG
-besteht ohne Eintragung in das Grundbuch ein gesetzliches Grundpfandrecht
-am betreffenden Grundstück.
-1)
-2)
-3)
-
 BSG 721.0
 BSG 860.1
 BSG 913.1
@@ -1421,6 +1417,11 @@ BSG 913.1
 
 211.1
 
+Art. 109c * 3.4 Zu Gunsten einer Privatperson
+1
+Zur Sicherung der Lastenausgleichsforderung nach Artikel 30 Absatz 3 BauG
+besteht ohne Eintragung in das Grundbuch ein gesetzliches Grundpfandrecht
+am betreffenden Grundstück.
 Art. 109d * 3.5 Wirksamkeit
 1
 Mit Ausnahme des Grundpfandrechts nach Artikel 109b Buchstabe a erlöschen die gesetzlichen Grundpfandrechte, wenn sie nicht innerhalb von sechs
@@ -1456,6 +1457,11 @@ Art. 110
 4.1 Mitunterzeichnung *
 1
 Beim Grundpfandvertrag ist die Mitwirkung des Gläubigers bei der Beurkundung des Pfandrechtes nicht erforderlich. *
+
+211.1
+
+28
+
 Art. 111 *
 
 …
@@ -1463,10 +1469,6 @@ Art. 111 *
 Art. 112 *
 
 …
-
-211.1
-
-28
 
 Art. 113 * 4.4 Amtliche Schätzung *
 1
@@ -1516,14 +1518,14 @@ Grundbuch
 1 Anlage *
 1
 Die Anlage des Grundbuches erfolgt nach Einwohnergemeinden.
-Art. 121a * 1a Elektronische Datenverarbeitung *
-1
-Die Justiz-, Gemeinde- und Kirchendirektion kann im Rahmen der Vorschriften des Bundes die Führung des Grundbuches mit Hilfe der elektronischen Datenverarbeitung verfügen. *
 
 29
 
 211.1
 
+Art. 121a * 1a Elektronische Datenverarbeitung *
+1
+Die Justiz-, Gemeinde- und Kirchendirektion kann im Rahmen der Vorschriften des Bundes die Führung des Grundbuches mit Hilfe der elektronischen Datenverarbeitung verfügen. *
 Art. 121b * 1b Elektronischer Geschäftsverkehr
 1
 Der Regierungsrat kann durch Verordnung den elektronischen Geschäftsverkehr mit den Grundbuchämtern einführen. Er erlässt die erforderlichen Ausführungsbestimmungen.
@@ -1560,15 +1562,14 @@ binnen 30 Tagen an das Obergericht weitergezogen werden. *
 
 Der Regierungsrat regelt die Aufsicht und Steuerung durch Verordnung. *
 
-Art. 125
-3 Haftung *
-1
-Die Haftung der kantonalen Mitarbeiterinnen und Mitarbeiter der Grundbuchämter richtet sich nach den Bestimmungen des Personalgesetzes. *
-
 211.1
 
 30
 
+Art. 125
+3 Haftung *
+1
+Die Haftung der kantonalen Mitarbeiterinnen und Mitarbeiter der Grundbuchämter richtet sich nach den Bestimmungen des Personalgesetzes. *
 Art. 126
 
 4 Eintragung ins Grundbuch
@@ -1616,15 +1617,15 @@ Das Grundbuchamt überprüft im Bereinigungsperimeter die Dienstbarkeiten,
 Vor- und Anmerkungen auf ihre aktuelle rechtliche und tatsächliche Bedeutung.
 Es erstellt für jedes Grundstück ein Verzeichnis mit den bleibenden und zu
 löschenden Dienstbarkeiten, Vor- und Anmerkungen.
-3
-
-Es kann, insbesondere bei Dienstbarkeiten, zusätzlich einen Plan über die
-örtliche Lage der bleibenden Lasten und Rechte erstellen, der Bestandteil dieser Lasten bzw. Rechte wird.
 
 31
 
 211.1
 
+3
+
+Es kann, insbesondere bei Dienstbarkeiten, zusätzlich einen Plan über die
+örtliche Lage der bleibenden Lasten und Rechte erstellen, der Bestandteil dieser Lasten bzw. Rechte wird.
 Art. 131 * 5.3 Bekanntgabe und Einspracheverfahren *
 1
 Das Grundbuchamt eröffnet die Verzeichnisse mit den bleibenden und zu
@@ -3216,8 +3217,8 @@ eingefügt
 geändert
 geändert
 geändert
-geändert
 Titel geändert
+geändert
 
 BAG-Fundstelle
 95-64
@@ -3688,8 +3689,8 @@ eingefügt
 eingefügt
 Titel geändert
 eingefügt
-geändert
 Titel geändert
+geändert
 geändert
 eingefügt
 
@@ -4134,8 +4135,8 @@ aufgehoben
 aufgehoben
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 aufgehoben
 aufgehoben
 geändert
@@ -4365,10 +4366,10 @@ aufgehoben
 aufgehoben
 Titel geändert
 geändert
-Titel geändert
 geändert
 Titel geändert
 geändert
+Titel geändert
 aufgehoben
 Titel geändert
 geändert
@@ -4459,6 +4460,7 @@ Beschluss
 17.03.2014
 17.03.2014
 17.03.2014
+09.06.2016
 
 50
 Inkrafttreten
@@ -4468,6 +4470,7 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.04.2017
 
 Element
 Art. 53
@@ -4476,6 +4479,8 @@ Art. 53b
 Art. 6 Abs. 2
 Art. 9 Abs. 1
 Art. 20a Abs. 2, a
+Art. 109a Abs. 1,
+d1
 
 Änderung
 aufgehoben
@@ -4484,6 +4489,7 @@ aufgehoben
 eingefügt
 geändert
 geändert
+eingefügt
 
 BAG-Fundstelle
 12-47
@@ -4492,6 +4498,7 @@ BAG-Fundstelle
 14-70
 14-70
 14-70
+17-008
 
 51
 
@@ -5945,11 +5952,11 @@ Art. 109
 Art. 109
 Art. 109
 Art. 109a
+Art. 109a Abs. 1,
+d1
 Art. 109b
 Art. 109c
 Art. 109d
-Art. 109e
-Art. 110
 
 211.1
 Beschluss
@@ -5993,11 +6000,7 @@ Beschluss
 16.06.2011
 16.06.2011
 16.06.2011
-16.06.2011
-16.06.2011
-16.06.2011
-16.06.2011
-16.06.2011
+09.06.2016
 
 Inkrafttreten
 01.01.1971
@@ -6040,11 +6043,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
+01.04.2017
 
 Änderung
 eingefügt
@@ -6088,10 +6087,6 @@ geändert
 Titel geändert
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
 
 BAG-Fundstelle
 1970 d 163 | f 168
@@ -6134,14 +6129,28 @@ BAG-Fundstelle
 11-116
 11-116
 11-116
-11-116
-11-116
+17-008
+
+16.06.2011
+16.06.2011
+16.06.2011
+
+01.01.2012
+01.01.2012
+01.01.2012
+
+eingefügt
+eingefügt
+eingefügt
+
 11-116
 11-116
 11-116
 
 211.1
 Element
+Art. 109e
+Art. 110
 Art. 110 Abs. 1
 Art. 111
 Art. 111
@@ -6185,11 +6194,11 @@ Art. 124 Abs. 1
 Art. 124 Abs. 1
 Art. 124 Abs. 2
 Art. 124 Abs. 2
-Art. 124 Abs. 2
-Art. 124 Abs. 3
 
 58
 Beschluss
+16.06.2011
+16.06.2011
 21.06.1995
 28.03.2006
 16.06.2011
@@ -6233,10 +6242,10 @@ Beschluss
 11.06.2009
 14.03.1995
 10.04.2008
-11.06.2009
-07.06.1970
 
 Inkrafttreten
+01.01.2012
+01.01.2012
 01.01.1996
 01.01.2010
 01.01.2012
@@ -6280,10 +6289,10 @@ Inkrafttreten
 01.01.2010
 01.01.1997
 01.01.2009
-01.01.2010
-01.01.1971
 
 Änderung
+eingefügt
+Titel geändert
 geändert
 geändert
 aufgehoben
@@ -6326,11 +6335,11 @@ geändert
 geändert
 geändert
 aufgehoben
-eingefügt
-geändert
 eingefügt
 
 BAG-Fundstelle
+11-116
+11-116
 95-109
 08-134 | 09-90
 11-116
@@ -6374,11 +6383,11 @@ BAG-Fundstelle
 09-148 | 10-5
 95-64
 08-109
-09-148 | 10-5
-1970 d 207 | f 218
 
 59
 Element
+Art. 124 Abs. 2
+Art. 124 Abs. 3
 Art. 124 Abs. 3
 Art. 124 Abs. 3
 Art. 125
@@ -6422,11 +6431,11 @@ Art. 139
 Art. 139 Abs. 1
 Art. 139 Abs. 1
 Art. 139 Abs. 1
-Art. 139 Abs. 2
-Art. 139 Abs. 2
 
 211.1
 Beschluss
+11.06.2009
+07.06.1970
 14.03.1995
 11.06.2009
 14.03.1995
@@ -6470,10 +6479,10 @@ Beschluss
 14.03.1995
 28.03.2006
 21.09.2007
-14.03.1995
-28.03.2006
 
 Inkrafttreten
+01.01.2010
+01.01.1971
 01.01.1997
 01.01.2010
 01.01.1997
@@ -6517,10 +6526,10 @@ Inkrafttreten
 01.01.1997
 01.09.2007
 01.12.2007
-01.01.1997
-01.09.2007
 
 Änderung
+geändert
+eingefügt
 aufgehoben
 eingefügt
 Titel geändert
@@ -6561,13 +6570,13 @@ aufgehoben
 geändert
 Titel geändert
 Titel geändert
-geändert
-geändert
 geändert
 geändert
 geändert
 
 BAG-Fundstelle
+09-148 | 10-5
+1970 d 207 | f 218
 95-64
 09-148 | 10-5
 95-64
@@ -6611,11 +6620,11 @@ BAG-Fundstelle
 95-64
 08-134 | 07-73
 07-101
-95-64
-08-134 | 07-73
 
 211.1
 Element
+Art. 139 Abs. 2
+Art. 139 Abs. 2
 Art. 139 Abs. 2
 Art. 139 Abs. 2
 Art. 139 Abs. 3
@@ -6659,11 +6668,11 @@ Art. 158
 Art. 159
 Art. 162 Abs. 3
 Art. 167 Abs. 3
-Art. 167 Abs. 3
-Art. 170
 
 60
 Beschluss
+14.03.1995
+28.03.2006
 21.09.2007
 11.06.2009
 10.11.1993
@@ -6707,10 +6716,10 @@ Beschluss
 14.03.1995
 28.03.2006
 07.06.1970
-10.11.1993
-14.03.1995
 
 Inkrafttreten
+01.01.1997
+01.09.2007
 01.12.2007
 01.01.2010
 01.01.1994
@@ -6754,8 +6763,6 @@ Inkrafttreten
 01.01.1997
 01.01.2010
 01.01.1971
-01.01.1994
-01.01.1997
 
 Änderung
 geändert
@@ -6770,6 +6777,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 eingefügt
@@ -6799,12 +6808,12 @@ aufgehoben
 geändert
 aufgehoben
 aufgehoben
-geändert
-geändert
 geändert
 geändert
 
 BAG-Fundstelle
+95-64
+08-134 | 07-73
 07-101
 09-148 | 10-5
 1993 d 696 | f 714
@@ -6848,11 +6857,11 @@ BAG-Fundstelle
 95-64
 08-134 | 09-90
 1970 d 207 | f 218
-1993 d 696 | f 714
-95-64
 
 61
 Element
+Art. 167 Abs. 3
+Art. 170
 Art. 170
 Art. 170
 Art. 171
@@ -6862,6 +6871,8 @@ Art. 177 Abs. 2
 
 211.1
 Beschluss
+10.11.1993
+14.03.1995
 28.03.2006
 16.06.2011
 16.06.2011
@@ -6870,6 +6881,8 @@ Beschluss
 21.06.1978
 
 Inkrafttreten
+01.01.1994
+01.01.1997
 01.01.2010
 01.01.2012
 01.01.2012
@@ -6879,6 +6892,8 @@ Inkrafttreten
 
 Änderung
 geändert
+geändert
+geändert
 aufgehoben
 Titel geändert
 geändert
@@ -6886,6 +6901,8 @@ aufgehoben
 geändert
 
 BAG-Fundstelle
+1993 d 696 | f 714
+95-64
 08-134 | 09-90
 11-116
 11-116
