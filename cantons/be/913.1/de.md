@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "913.1"
 title: "Gesetz über das Verfahren bei Boden- und Waldverbesserungen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/101070/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/101072/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19710"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über das Verfahren bei Boden- und Waldverbesserungen (VBWG)
-vom 16.06.1997 (Stand 01.01.2016)
+vom 16.06.1997 (Stand 01.04.2017)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 703 des Zivilgesetzbuches vom 10. Dezember 1907 1), Artikel 77 Absatz 4 und Artikel 118 des Bundesgesetzes vom 3. Oktober 1951 über
@@ -33,8 +33,8 @@ Die Bestimmungen dieses Gesetzes gelten bei Boden- und Waldverbesserungen, die u
 2
 
 Vorhaben, die nach den Vorschriften dieses Gesetzes durchgeführt werden,
-gelten als baubewilligungsfrei im Sinne von Artikel 1 Absatz 3 Buchstabe b aa
-des Baugesetzes vom 9. Juni 19856).
+gelten als baubewilligungsfrei im Sinne von Artikel 5 Buchstabe b des Dekrets
+vom 22. März 1994 über das Baubewilligungsverfahren (Baubewilligungsdekret, BewD). *
 3
 
 Unter Vorbehalt der Vorschriften des Baulandumlegungsdekretes sind die folgenden Bestimmungen sinngemäss anwendbar, wenn das für Strassen und
@@ -49,17 +49,15 @@ massgebliche Recht.
 
 SR 210
 SR 910.1
+3)
 SR 725.11
 4)
 SR 921.0
 5)
 BSG 101.1
-6)
-BSG 721.0
 * Änderungstabellen am Schluss des Erlasses
 97-128
 2)
-3)
 
 913.1
 
@@ -584,6 +582,7 @@ Beschluss
 16.06.2011
 16.06.2011
 08.06.2015
+09.06.2016
 
 Inkrafttreten
 01.01.1998
@@ -593,6 +592,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2016
+01.04.2017
 
 Element
 Erlass
@@ -602,6 +602,7 @@ Art. 3
 Art. 21 Abs. 2
 Art. 21 Abs. 3
 Art. 17a
+Art. 1 Abs. 2
 
 Änderung
 Erstfassung
@@ -611,6 +612,7 @@ geändert
 geändert
 aufgehoben
 eingefügt
+geändert
 
 BAG-Fundstelle
 97-128
@@ -620,6 +622,7 @@ BAG-Fundstelle
 11-116
 11-116
 15-86
+17-008
 
 13
 
@@ -628,6 +631,7 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 1 Abs. 2
 Art. 3
 Art. 17a
 Art. 21 Abs. 2
@@ -637,6 +641,7 @@ Art. 33 Abs. 1
 
 Beschluss
 16.06.1997
+09.06.2016
 11.06.2009
 08.06.2015
 16.06.2011
@@ -646,6 +651,7 @@ Beschluss
 
 Inkrafttreten
 01.01.1998
+01.04.2017
 01.01.2011
 01.01.2016
 01.01.2012
@@ -656,6 +662,7 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+geändert
 eingefügt
 geändert
 aufgehoben
@@ -664,6 +671,7 @@ geändert
 
 BAG-Fundstelle
 97-128
+17-008
 09-147
 15-86
 11-116
