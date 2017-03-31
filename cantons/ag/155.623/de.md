@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.623"
 title: "Reglement der Justizleitung über die Archivierung der Akten der Gerichte und der Schlichtungsbehörden des Kantons Aargau"
 lang: "de"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/6142/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/6144/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1619"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Reglement
 der Justizleitung über die Archivierung der Akten der
 Gerichte und der Schlichtungsbehörden des Kantons
 Aargau
-Vom 21. Dezember 2012 (Stand 1. Mai 2016)
+Vom 21. Dezember 2012 (Stand 1. April 2017)
 
 Die Justizleitung des Kantons Aargau,
 gestützt auf § 29 Abs. 2 des Gerichtsorganisationsgesetzes (GOG) vom 6. Dezember
@@ -197,8 +197,7 @@ Obergericht
 1
 Im Archiv des Obergerichts werden aufbewahrt:
 a)
-die vor Einführung der Informatik geführten Geschäftskontrollen,
-Kassabücher und Gebührenkontrollen,
+die vor Einführung der Informatik geführten Geschäftskontrollen, Kassabücher und Gebührenkontrollen,
 b)
 die nach Einführung der Informatik vorhandenen geschäfts- und verwaltungsrelevanten Belege.
 § 17
@@ -218,8 +217,7 @@ Bezirksgerichte
 1
 In den Archiven der Bezirksgerichte werden aufbewahrt:
 a)
-die vor Einführung der Informatik geführten Geschäftskontrollen,
-Kassabücher und Gebührenkontrollen,
+die vor Einführung der Informatik geführten Geschäftskontrollen, Kassabücher und Gebührenkontrollen,
 b)
 die nach Einführung der Informatik vorhandenen geschäfts- und verwaltungsrelevanten Belege,
 c) * die Personalakten (separat verschlossen),
@@ -246,6 +244,11 @@ wurde, und die Friedensrichterin beziehungsweise der Friedensrichter und der Pr�
 Im Kindes- und Erwachsenenschutzrecht werden Gesuche um Akteneinsicht ausschliesslich durch die zuständige Familiengerichtspräsidentin beziehungsweise den
 zuständigen Familiengerichtspräsidenten bewilligt, auch für die Einsicht in Akten,
 die bei den früheren Vormundschaftsbehörden (den Gemeinden) lagern. *
+4
+Die zuständigen Organe der Gemeinden werden zur vereinfachten Akteneinsicht in
+die bei den Gemeinden lagernden Akten der früheren Vormundschaftsbehörden im
+Rahmen der Anwendung des Bundesgesetzes über die Aufarbeitung der fürsorgerischen Zwangsmassnahmen und Fremdplatzierungen vor 1981 (AFZFG, insbesondere Art. 11) ermächtigt. Sie können in Zweifelsfällen die Bewilligung der zuständigen
+Familiengerichtspräsidentin oder des zuständigen Familiengerichtspräsidenten vorbehalten. *
 
 6. Archivbereinigung, Ablieferung an das Staatsarchiv und
 Vernichtung
@@ -276,19 +279,20 @@ h)
 die Akten aus Aufsichtsverfahren, mit Ausnahme der Disziplinarverfahren,
 i)
 die übrigen Akten der Aufsichtskommission,
-k)
-die Akten der Justizleitung,
-l)
-die Präsidialakten der Beschwerdekammer in Strafsachen des Obergerichts,
-m) die vor der Einführung der elektronischen Datenverarbeitung (EDV) geführten
-Geschäftskontrollen, mit Ausnahme der Testaments- und Erbvertragskontrollen,
-n)
-die vor Einführung der Informatik geführten Kassabücher, Gebührenkontrollen und Rechnungen,
 6
 
 155.623
-o)
+k)
+l)
+m)
 
+die Akten der Justizleitung,
+die Präsidialakten der Beschwerdekammer in Strafsachen des Obergerichts,
+die vor der Einführung der elektronischen Datenverarbeitung (EDV) geführten
+Geschäftskontrollen, mit Ausnahme der Testaments- und Erbvertragskontrollen,
+n)
+die vor Einführung der Informatik geführten Kassabücher, Gebührenkontrollen und Rechnungen,
+o)
 die nach Einführung der Informatik vorhandenen geschäfts- und verwaltungsrelevanten Belege,
 p)
 die Anwaltsprüfungsarbeiten sowie die übrigen Akten der Anwaltskommission; nach Ablauf der Aufbewahrungsdauer werden die Prüfungsarbeiten vernichtet (es erfolgt keine Aushändigung an die Absolventinnen und Absolventen),
@@ -305,8 +309,7 @@ v) * Rechnungsbelege im Kindes- und Erwachsenenschutzrecht nach Genehmigung der 
 Ausgeschieden werden frühestens nach 25 Jahren:
 a) * die Prozessakten der ordentlichen oder vereinfachten Zivilverfahren mit Auswirkungen auf den Personenstand wie Ehescheidungen und -trennungen, Vaterschaftsklagen und -anfechtungen,
 b)
-die Prozessakten von Strafverfahren, sofern eine Geldstrafe, eine Freiheitsstrafe oder eine sichernde Massnahme (seit 1. Januar 2007: eine Massnahmen
-gemäss den Art. 59–61 StGB) ausgefällt worden ist mit Ausnahme der Verfahren, bei denen eine lebenslängliche Zuchthausstrafe (seit 1. Januar 2007: Freiheitsstrafe) oder eine Sicherungsverwahrung (seit 1. Januar 2007: Verwahrung) ausgesprochen worden ist,
+die Prozessakten von Strafverfahren, sofern eine Geldstrafe, eine Freiheitsstrafe oder eine sichernde Massnahme (seit 1. Januar 2007: eine Massnahmen gemäss den Art. 59–61 StGB) ausgefällt worden ist mit Ausnahme der Verfahren, bei denen eine lebenslängliche Zuchthausstrafe (seit 1. Januar 2007: Freiheitsstrafe) oder eine Sicherungsverwahrung (seit 1. Januar 2007: Verwahrung) ausgesprochen worden ist,
 c)
 die Prozessakten der verwaltungsgerichtlichen Verfahren einschliesslich der
 versicherungsgerichtlichen Verfahren,
@@ -319,16 +322,18 @@ Ausgeschieden werden frühestens nach 50 Jahren:
 a)
 die Prozessakten von Strafverfahren, sofern eine lebenslängliche Zuchthausstrafe (seit 1. Januar 2007: Freiheitsstrafe) oder eine Sicherungsverwahrung
 (seit 1. Januar 2007: Verwahrung) ausgesprochen worden ist,
+
+7
+
+155.623
 b)
+
 die Testaments- und Erbvertragskontrollen sowie die Sammlung der eröffneten Verfügungen von Todes wegen,
 c)
 die Akten der Anwaltskommission in Verfahren, in denen ein dauerndes Berufsausübungsverbot ausgesprochen wurde.
 5
 Protokollbände und Akten von Verfahren, in denen eine Freiheitsstrafe wegen unverjährbarer Verbrechen gemäss Art. 101 StGB ausgesprochen worden ist, werden
 nie vernichtet.
-7
-
-155.623
 § 23
 Ablieferung an das Staatsarchiv
 1
@@ -360,6 +365,9 @@ Inkrafttreten
 1
 Dieses Reglement tritt am 1. Januar 2013 in Kraft und ersetzt das Archivierungsreglement (LKS.2005.4) vom 1. November 2005.
 
+8
+
+155.623
 Aarau, 21. Dezember 2012
 
 Obergerichtspräsident
@@ -367,7 +375,7 @@ GUIDO MARBET
 Generalsekretär Justiz
 URS HODEL
 
-8
+9
 
 155.623
 
@@ -396,6 +404,9 @@ Beschluss
 25.11.2013
 25.11.2013
 19.02.2016
+16.01.2017
+
+10
 
 Inkrafttreten
 25.11.2013
@@ -421,6 +432,7 @@ Inkrafttreten
 25.11.2013
 25.11.2013
 01.05.2016
+01.04.2017
 
 Element
 § 1 Abs. 1
@@ -446,6 +458,7 @@ Element
 § 22 Abs. 3, lit. a)
 § 22 Abs. 3, lit. e)
 § 21 Abs. 2
+§ 21 Abs. 4
 
 Änderung
 geändert
@@ -471,6 +484,7 @@ eingefügt
 geändert
 eingefügt
 geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2013/7-34
@@ -496,8 +510,7 @@ AGS 2013/7-34
 AGS 2013/7-34
 AGS 2013/7-34
 AGS 2016/2-14
-
-9
+AGS 2017/1-11
 
 155.623
 
@@ -519,6 +532,7 @@ Element
 § 21 Abs. 2
 § 21 Abs. 2
 § 21 Abs. 3
+§ 21 Abs. 4
 § 22 Abs. 1
 § 22 Abs. 2, lit. b)
 § 22 Abs. 2, lit. t)
@@ -526,8 +540,6 @@ Element
 § 22 Abs. 2, lit. v)
 § 22 Abs. 3, lit. a)
 § 22 Abs. 3, lit. e)
-
-10
 
 Beschluss
 25.11.2013
@@ -546,6 +558,7 @@ Beschluss
 25.11.2013
 19.02.2016
 25.11.2013
+16.01.2017
 25.11.2013
 25.11.2013
 25.11.2013
@@ -571,6 +584,7 @@ Inkrafttreten
 25.11.2013
 01.05.2016
 25.11.2013
+01.04.2017
 25.11.2013
 25.11.2013
 25.11.2013
@@ -595,6 +609,7 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -621,6 +636,7 @@ AGS 2013/7-34
 AGS 2013/7-34
 AGS 2016/2-14
 AGS 2013/7-34
+AGS 2017/1-11
 AGS 2013/7-34
 AGS 2013/7-34
 AGS 2013/7-34
@@ -628,3 +644,5 @@ AGS 2013/7-34
 AGS 2013/7-34
 AGS 2013/7-34
 AGS 2013/7-34
+
+11
