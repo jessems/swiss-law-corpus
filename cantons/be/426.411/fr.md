@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.411"
 title: "Verordnung über die Denkmalpflege"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/117161/fr"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/117163/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21323"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la protection du patrimoine (OPat)
-du 25.10.2000 (état au 01.01.2017)
+du 25.10.2000 (état au 01.04.2017)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 37 de la loi du 8 septembre 1999 sur la protection du patrimoine
@@ -41,16 +41,17 @@ leurs possibilités, aider notamment les communes à accomplir les tâches qui
 leur incombent dans ce domaine.
 2
 
-a
+Elles peuvent notamment:
+
+a*
 
 b
 
 1)
 
-Elles peuvent notamment:
 s'occuper des monuments historiques dignes de conservation qui ne font
-pas partie du périmètre de protection d'un site ou d'un ensemble bâti inventorié dans le recensement architectural (art. 10c, al. 2 de la loi du 9
-juin 1985 sur les constructions [LC]2));
+pas partie d'un ensemble bâti inventorié dans le recensement architectural (art. 10c, al. 1, 1re phrase de la loi du 9 juin 1985 sur les constructions
+[LC]2));
 donner un avis en matière de constructions et de transformations interve nant sur un site sensible du point de vue de la protection du patrimoine.
 
 RSB 426.41
@@ -744,6 +745,7 @@ Décision
 21.12.2016
 21.12.2016
 21.12.2016
+08.02.2017
 
 Entrée en vigueur
 01.01.2001
@@ -753,6 +755,7 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.04.2017
 
 Elément
 
@@ -767,6 +770,7 @@ Art. 5 al. 3
 Titre 6a
 Art. 40a
 Art. 40b
+Art. 2 al. 2, a
 
 première version
 modifié
@@ -775,6 +779,7 @@ modifié
 introduit
 introduit
 introduit
+modifié
 
 00-113
 08-122
@@ -783,6 +788,7 @@ introduit
 17-002
 17-002
 17-002
+17-006
 
 426.411
 
@@ -794,6 +800,7 @@ Elément
 Décision
 
 Texte législatif
+Art. 2 al. 2, a
 Art. 5 al. 3
 Art. 8 al. 3
 Art. 9 al. 3
@@ -802,6 +809,7 @@ Art. 40a
 Art. 40b
 
 25.10.2000
+08.02.2017
 21.12.2016
 29.10.2008
 29.10.2008
@@ -811,6 +819,7 @@ Art. 40b
 
 Entrée en vigueur
 01.01.2001
+01.04.2017
 01.01.2017
 01.01.2009
 01.01.2009
@@ -826,11 +835,13 @@ première version
 modifié
 modifié
 modifié
+modifié
 introduit
 introduit
 introduit
 
 00-113
+17-006
 17-002
 08-122
 08-122
