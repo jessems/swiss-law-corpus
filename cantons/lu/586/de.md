@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "586"
 title: "Verordnung zum Archivgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/586/versions/2533/show_as_json"
+version: "2017-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/586/versions/3038/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9838"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Archivgesetz
 
 (Archivverordnung)
 
-vom 09.12.2003 (Stand 01.01.2014)
+vom 09.12.2003 (Stand 01.04.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -38,7 +38,7 @@ beschliesst:
 
 ###### § 1a \* Zuständigkeiten
 
-<sup>1</sup> Das Staatsarchiv nimmt die ihm durch das Archivgesetz vom 16. Juni 2003[^3] und durch die vorliegende Archivverordnung übertragenen Aufgaben als Abteilung der Dienststelle Gemeinden, Handelsregister und Staatsarchiv wahr.
+<sup>1</sup> Das Staatsarchiv nimmt die ihm durch das Archivgesetz vom 16. Juni 2003[^3] und durch die vorliegende Archivverordnung übertragenen Aufgaben als Abteilung der Dienststelle Handelsregister und Staatsarchiv wahr. \*
 
 <sup>2</sup> Es erhebt die im Gebührentarif und in der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^4] festgelegten Gebühren.
 
@@ -149,6 +149,7 @@ G 2003 393
 | Titel 1 | 25.06.2013 | 01.01.2014 | geändert | G 2013 286 |
 | § 1 | 25.06.2013 | 01.01.2014 | Titel geändert | G 2013 286 |
 | § 1a | 25.06.2013 | 01.01.2014 | eingefügt | G 2013 286 |
+| § 1a Abs. 1 | 14.03.2017 | 01.04.2017 | geändert | G 2017-049 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -158,6 +159,7 @@ G 2003 393
 | 25.06.2013 | 01.01.2014 | Titel 1 | geändert | G 2013 286 |
 | 25.06.2013 | 01.01.2014 | § 1 | Titel geändert | G 2013 286 |
 | 25.06.2013 | 01.01.2014 | § 1a | eingefügt | G 2013 286 |
+| 14.03.2017 | 01.04.2017 | § 1a Abs. 1 | geändert | G 2017-049 |
 
 [^1]: G 2003 275 (SRL Nr. 585)
 [^2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
