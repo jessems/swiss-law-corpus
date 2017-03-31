@@ -4,8 +4,8 @@ sr: "952.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/648"
 title: "Verordnung der Eidgenössischen Finanzmarktaufsicht vom 30. August 2012 über die Insolvenz von Banken und Wertpapierhäusern (Bankeninsolvenzverordnung-FINMA, BIV-FINMA)"
 lang: "en"
-version: "2016-09-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20160906/en/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20160906-en-pdf-a.pdf"
+version: "2017-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20170401/en/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20170401-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Ordinance
 of the Swiss Financial Market Supervisory Authority on the
 Insolvency of Banks and Securities Dealers
 (FINMA Banking Insolvency Ordinance, BIO-FINMA)
-of 30 August 2012 (Status as of 6 September 2016)
+of 30 August 2012 (Status as of 1 April 2017)
 
 The Swiss Financial Market Supervisory Authority (FINMA),
 based on Article 28 paragraph 2 and Article 34 paragraph 3 of the Banking Act of
@@ -55,7 +55,7 @@ c.
 
 central mortgage bond institutions under the MBA.
 
-2 The provisions on bank restructuring (Arts. 40-57) do not apply to individuals and
+2 The provisions on bank restructuring (Arts. 40–57) do not apply to individuals and
 
 legal entities operating without the requisite licence. FINMA may declare them
 applicable where there is sufficient public interest.
@@ -728,7 +728,7 @@ Art. 32
 
 Public auction
 
-1 Public auctions are held in accordance with Articles 257-259 DEBA17 unless this
+1 Public auctions are held in accordance with Articles 257–259 DEBA17 unless this
 
 Ordinance specifies otherwise.
 2 The bankruptcy liquidator shall conduct the auction. He or she may set a reserve
@@ -1184,7 +1184,7 @@ Art. 50
 Reduction in claims
 
 In addition to or instead of converting debt capital into equity capital, FINMA may
-order a partial or full reduction in claims. Article 48 letters a-c and Article 49 apply
+order a partial or full reduction in claims. Article 48 letters a–c and Article 49 apply
 equally.
 
 Section 4
@@ -1299,11 +1299,11 @@ within the meaning of Article 89 paragraph 2 of the Financial Market Infrastruct
 Act of 19 June 201526 (FinMIA):
 a.
 
-the opening of bankruptcy proceedings under Articles 33-37g BankA; and
+the opening of bankruptcy proceedings under Articles 33–37g BankA; and
 
 b.
 
-protective measures under Article 26 paragraph 1 letters f-h BankA.
+protective measures under Article 26 paragraph 1 letters f–h BankA.
 
 2 In its ruling, FINMA shall expressly order the time from when the measures under
 
@@ -1326,9 +1326,113 @@ counterparties, central custodians or payment systems under Article 89 paragraph
 
 Chapter 5
 
-…
+Stay on Early Termination Rights28
 
-Art. 56 and 5728
+Art. 5629
+
+Contracts
+
+1 The requirement set out in Article 12 para. 2bis of the Banking Ordinance of
+
+30 April 201430 (BO) applies to:
+
+26
+27
+28
+29
+30
+
+a.
+
+contracts for the purchase, sale, lending or repurchase agreements relating to
+certificated securities, uncertificated securities or intermediated securities
+and corresponding transactions involving indices containing these underlying assets, as well as options in relation to such underlying assets;
+
+b.
+
+contracts for the purchase and sale with future delivery, lending or repurchase agreements relating to commodities and corresponding transactions
+involving indices containing these underlying assets, as well as options in relation to such underlying assets;
+
+c.
+
+contracts for the purchase, sale or transfer of commodities, services, rights or
+interest at a future date and at a predetermined price (futures contracts);
+
+SR 958.1
+SR 958.1
+Amended by No I of the FINMA Ordinance of 9 March 2017, in force since 1 April 2017
+(AS 2017 1675).
+Amended by No I of the FINMA Ordinance of 9 March 2017, in force since 1 April 2017
+(AS 2017 1675).
+SR 952.02
+
+19
+
+952.05
+
+Banks and Savings Banks
+
+d.
+
+contracts for swap transactions relating to interest, foreign exchange, currencies and commodities as well as to certificated securities, uncertificated securities, intermediated securities, the weather, emissions or inflation, and
+corresponding transactions involving indices containing these underlyings,
+including credit derivatives and interest rate options;
+
+e.
+
+interbank borrowing agreements;
+
+f.
+
+other contracts with the same effect as those listed under letters a–e;
+
+g.
+
+contracts in accordance with letters a-f in the form of master agreements;
+
+h.
+
+contracts in accordance with letters a-g entered into by foreign group entities
+guaranteed or otherwise secured by a bank or securities dealer domiciled in
+Switzerland.
+
+2 The requirement set out in Article 12 para. 2bis BO does not apply to:
+
+a.
+
+contracts which provide for the termination or exercise of rights pursuant to
+Article 30a para. 1 BA which are neither directly nor indirectly triggered by
+actions taken by FINMA in accordance with the eleventh section of the
+Banking Act;
+
+b.
+
+contracts which are concluded or settled directly or indirectly through a financial market infrastructure or organised trading facility;
+
+c.
+
+contracts with central banks;
+
+d.
+
+contracts of group entities which are not active in the financial services sector;
+
+e.
+
+contracts with counterparties that are not companies within the meaning of
+Article 77 of the Financial Markt Infrastructure Ordinance of
+25 November 201531;
+
+f.
+
+contracts relating to the placement of financial instruments in the market;
+
+g.
+
+amendments to existing contracts which become effective pursuant to their
+terms and conditions and without further action by the parties.
+
+Art. 5732
 
 Chapter 6
 
@@ -1341,15 +1445,22 @@ Concluding report
 1 The bankruptcy liquidator or the restructuring agent shall report to FINMA, sum-
 
 marising the progress of the bankruptcy proceedings or the restructuring proceedings.
+31
+32
+
+20
+
+SR 958.11
+Repealed by Annex 2 No II 1 of the FINMA Financial Market Infrastructure Ordinance of
+3 Dec. 2015, with effect from 1 Jan. 2016 (AS 2015 5509).
+
+FINMA Banking Insolvency Ordinance
+
+952.05
+
 2 The bankruptcy liquidator’s concluding report shall also contain the following
 
 information:
-
-26
-27
-28
-29
-
 a.
 
 details of the completion of all processes relating to the calculation of the
@@ -1358,20 +1469,9 @@ assets and liabilities;
 b.
 
 details of the status of the legal claims assigned to creditors under Article
-260 DEBA29; and
+260 DEBA33; and
 
-SR 958.1
-SR 958.1
-Repealed by Annex 2 No II 1 of the FINMA Financial Market Infrastructure Ordinance of
-3 Dec. 2015, with effect from 1 Jan. 2016 (AS 2015 5509).
-SR 281.1
-
-19
-
-952.05
 c.
-
-Banks and Savings Banks
 
 a list of the shares not yet paid out as well as the segregated custody assets
 not yet surrendered, complete with an explanation as to why no payout or
@@ -1404,8 +1504,8 @@ Art. 60
 
 Repeal and amendment of prior legislation
 
-1 The FINMA Bankruptcy Ordinance of 30 June 200530 is repealed.
-2 …31
+1 The FINMA Bankruptcy Ordinance of 30 June 200534 is repealed.
+2 …35
 
 Art. 61
 
@@ -1413,16 +1513,51 @@ Transitional provisions
 
 The provisions of this Ordinance apply to proceedings pending in court when this
 Ordinance comes into force.
+Art. 61a36
+
+Transitional provisions to the amendment of 9 March 2017
+
+1 The requirements set out in Article 12 para. 2bis BO37 in conjunction with Article
+
+56 must be met:
+33
+34
+35
+36
+
+SR 281.1
+[AS 2005 3539, 2008 5613, 2009 1769]
+The amendment may be consulted under AS 2012 5573.
+Inserted by No I of the FINMA Ordinance of 9 March 2017, in force since 1 April 2017
+(AS 2017 1675).
+
+21
+
+952.05
+
+Banks and Savings Banks
+
+a.
+
+within twelve months of this amendment coming into effect for the conclusion or amendment of contracts with banks and securities dealers or with
+counterparties who would qualify as such if they were domiciled in Switzerland;
+
+b.
+
+within 18 months of this amendment coming into effect for the conclusion or
+amendment of contracts with other counterparties.
+
+2 FINMA may extend the implementation deadline for individual institutions where
+
+this is justified.
 Art. 62
 
 Commencement
 
 This Ordinance comes into force on 1 November 2012.
 
-30
-31
+37
 
-20
+22
 
-[AS 2005 3539, 2008 5613, 2009 1769]
-The amendment may be consulted under AS 2012 5573.
+SR 952.02

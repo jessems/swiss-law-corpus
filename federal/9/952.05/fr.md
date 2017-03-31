@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/648"
 title: "Ordonnance de l'Autorité fédérale de surveillance des marchés financiers du 30 août 2012 sur l'insolvabilité des banques et des maisons de titres (Ordonnance de la FINMA sur l'insolvabilité bancaire, OIB-FINMA)"
 short: "OIB-FINMA"
 lang: "fr"
-version: "2016-09-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20160906/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20160906-fr-pdf-a.pdf"
+version: "2017-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20170401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20170401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de l’Autorité fédérale de surveillance des marchés
 financiers sur l’insolvabilité des banques et des négociants
 en valeurs mobilières
 (Ordonnance de la FINMA sur l’insolvabilité bancaire, OIB-FINMA)
-du 30 août 2012 (Etat le 6 septembre 2016)
+du 30 août 2012 (Etat le 1er avril 2017)
 
 L’Autorité fédérale de surveillance des marchés financiers (FINMA),
 vu les art. 28, al. 2, et 34, al. 3, de la loi du 8 novembre 1934 sur les banques (LB)1,
@@ -1349,9 +1349,115 @@ Banques et caisses d’épargne
 
 Chapitre 5
 
-…
+Ajournement de la résiliation de contrats30
 
-Art. 56 et 5730
+Art. 5631
+
+Contrats
+
+1 L’obligation prévue à l’art. 12, al. 2bis, de l’ordonnance du 30 avril 2014 sur les
+
+banques (OB)32 s’applique:
+a.
+
+aux contrats concernant l’achat, la vente, l’emprunt ou les opérations de
+prise en pension en lien avec des papiers-valeurs, des droits-valeurs ou des
+titres intermédiés et affaires correspondantes relatives à des indices qui en
+contiennent ainsi qu’à des options ayant de tels sous-jacents;
+
+b.
+
+aux contrats concernant l’achat et la vente avec livraison future, l’emprunt
+ou les opérations de prise en pension en lien avec des marchandises et
+affaires correspondantes relatives à des indices qui en contiennent ainsi qu’à
+des options ayant de tels sous-jacents;
+
+c.
+
+aux contrats concernant l’achat, la vente ou le transfert de marchandises, de
+prestations de service, de droits ou de taux d’intérêt pour une date future et à
+un prix déterminé d’avance (contrats à terme);
+
+d.
+
+aux contrats de swap portant sur les taux d’intérêt, le change, les monnaies,
+les marchandises ainsi que les papiers-valeurs, les droits-valeurs, les titres
+intermédiés, la météorologie, l’émission monétaire ou l’inflation et affaires
+correspondantes relatives à des indices qui en contiennent, y compris les
+dérivés de crédit et les options sur taux;
+
+e.
+
+aux conventions de crédit dans la relation interbancaire;
+
+f
+
+à tous les autres contrats ayant les mêmes effets que ceux mentionnés aux
+let. a à e;
+
+g.
+
+aux contrats selon les let. a à f, sous forme de conventions cadres (master
+agreements);
+
+h.
+
+aux contrats des sociétés étrangères du groupe selon les let. a à g, dans la
+mesure où une banque ou un négociant en valeurs mobilières ayant son siège
+en Suisse en garantit l’exécution.
+
+2 L’obligation prévue à l’art. 12, al. 2bis, OB ne s’applique pas:
+
+30
+31
+32
+
+20
+
+a.
+
+aux contrats qui ne justifient pas la résiliation ou l’exercice des droits selon
+l’art. 30a, al. 1, LB directement ou indirectement par une mesure de la
+FINMA selon le chap. XI LB;
+
+b.
+
+aux contrats conclus ou compensés de manière directe ou indirecte au moyen
+d’une infrastructure des marchés financiers ou d’un système organisé de
+négociation;
+
+c.
+
+aux contrats dans lesquels une banque centrale est contrepartie;
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 9 mars 2017, en vigueur depuis le
+1er avr. 2017 (RO 2017 1675).
+Nouvelle teneur selon le ch. I de l’O de la FINMA du 9 mars 2017, en vigueur depuis le
+1er avr. 2017 (RO 2017 1675).
+RS 952.02
+
+O de la FINMA sur l’insolvabilité bancaire
+
+952.05
+
+d.
+
+aux contrats de sociétés du groupe qui ne sont pas actives dans le domaine
+financier;
+
+e.
+
+aux contrats avec des contreparties qui ne sont pas des entreprises au sens de
+l’art. 77 de l’ordonnance du 25 novembre 2015 sur l'infrastructure des marchés financiers33;
+
+f.
+
+aux contrats concernant le placement d’instruments financiers sur le marché;
+
+g.
+
+aux modifications apportées aux contrats existants qui découlent des conditions contractuelles, sans autre intervention des parties.
+
+Art. 5734
 
 Chapitre 6
 
@@ -1373,7 +1479,7 @@ de la masse;
 
 b.
 
-des données sur l’état des droits cédés aux créanciers selon l’art. 260 LP31;
+des données sur l’état des droits cédés aux créanciers selon l’art. 260 LP35;
 et
 
 c.
@@ -1399,6 +1505,21 @@ suivant la clôture ou la suspension de la procédure de faillite ou d’assaini
 3 Les dispositions légales spécifiques contraires qui régissent la conservation de
 certaines pièces sont réservées.
 
+33
+34
+35
+
+RS 958.11
+Abrogé par le ch. II 1 de l’annexe 2 à l’O de la FINMA du 3 déc. 2015 sur l’infrastructure
+des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5509).
+RS 281.1
+
+21
+
+952.05
+
+Banques et caisses d’épargne
+
 Chapitre 7
 
 Dispositions finales
@@ -1407,41 +1528,52 @@ Art. 60
 
 Abrogation et modification du droit en vigueur
 
-1 L’ordonnance de la FINMA du 30 juin 2005 sur la faillite bancaire32 est abrogée.
-2 …33
-30
-31
-32
-33
-
-20
-
-Abrogés par le ch. II 1 de l’annexe 2 à l’O de la FINMA du 3 déc. 2015 sur
-l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5509).
-RS 281.1
-[RO 2005 3539, 2008 5613 ch. I 3, 2009 1769]
-La mod. peut être consultée au RO 2012 5573.
-
-O de la FINMA sur l’insolvabilité bancaire
+1 L’ordonnance de la FINMA du 30 juin 2005 sur la faillite bancaire36 est abrogée.
+2 …37
 
 Art. 61
-
-952.05
 
 Disposition transitoire
 
 Les dispositions de la présente ordonnance s’appliquent aux procédures en cours au
 moment de l’entrée en vigueur de cette dernière.
+Art. 61a38
+
+Dispositions transitoires relatives à la modification du 9 mars 2017
+
+1 Les obligations découlant de l’art. 12, al. 2bis, OB39 en relation avec l’art. 56 doi-
+
+vent être respectées:
+a.
+
+pour les contrats avec des banques et négociants en valeurs mobilières ou
+des contreparties qui seraient qualifiées comme telles si elles avaient leur
+siège en Suisse, si ces contrats sont conclus ou modifiés plus de douze mois
+après l’entrée en vigueur de cette modification;
+
+b.
+
+pour les contrats avec d’autres contreparties, s’ils sont conclus ou modifiés
+plus de 18 mois après l’entrée en vigueur de cette modification.
+
+2 Si les circonstances le justifient, la FINMA peut accorder à certains établissements
+
+des délais de mise en œuvre plus étendus.
 Art. 62
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er novembre 2012.
 
-21
-
-952.05
+36
+37
+38
+39
 
 22
 
-Banques et caisses d’épargne
+[RO 2005 3539, 2008 5613 ch. I 3, 2009 1769]
+La mod. peut être consultée au RO 2012 5573.
+Introduit par le ch. I de l’O de la FINMA du 9 mars 2017, en vigueur depuis le
+1er avr. 2017 (RO 2017 1675).
+RS 952.02
