@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "178.11"
 title: "Verordnung über die Gebühren zum Anwaltsgesetz"
 lang: "de"
-version: "2009-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/178.11/versions/1754/show_as_json"
+version: "2017-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/178.11/versions/1775/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2967"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Gebühren zum Anwaltsgesetz
 
-Vom 28.10.2002 (Stand 01.08.2009)
+Vom 28.10.2002 (Stand 01.04.2017)
 
 Die Geschäftsleitung des Kantonsgerichts des Kantons Basel-Landschaft,
 
@@ -23,9 +23,9 @@ beschliesst:
 
 ###### § 1 Anwaltsprüfung und Erteilung des Anwaltspatentes
 
-<sup>1</sup> Die Gebühr für die Anwaltsprüfung und die Erteilung des Anwaltspatentes (inkl. Publikation im Amtsblatt) beträgt CHF 2'000 einschliesslich der Kosten für die Möglichkeit der Benutzung der Bibliothek des Institutes für Rechtswissenschaft während der Hausarbeit.
+<sup>1</sup> Die Gebühr für die Anwaltsprüfung und die Erteilung des Anwaltspatentes (inkl. Publikation im Amtsblatt) beträgt CHF 2'500 einschliesslich der Kosten für die Möglichkeit der Benutzung der Bibliothek des Institutes für Rechtswissenschaft während der Hausarbeit. \*
 
-<sup>2</sup> Die Gebühr ist vor Beginn der schriftlichen Prüfung an das Kantonsgericht, Abt. Zivil- und Strafrecht, zu zahlen.
+<sup>2</sup> Die Gebühr ist vor Beginn der schriftlichen Prüfung an das Kantonsgericht zu entrichten. \*
 
 <sup>3</sup> Kandidatinnen und Kandidaten, welche gemäss § 5 Absatz 5 des Reglements über die Anwaltsprüfung und die Erteilung des Anwaltspatentes nicht zur mündlichen Prüfung zugelassen werden, erhalten den nicht in Anspruch genommenen Teil der Gebühr zurückerstattet.
 
@@ -74,12 +74,16 @@ GS 34.0671
 | 28.10.2002 | 07.11.2002 | Erlass | Erstfassung | GS 34.0671 |
 | 22.12.2008 | 01.01.2009 | § 2a | eingefügt | GS 36.880 |
 | 22.06.2009 | 01.08.2009 | § 4 | totalrevidiert | GS 36.1155 |
+| 24.02.2017 | 01.04.2017 | § 1 Abs. 1 | geändert | GS 2017.014 |
+| 24.02.2017 | 01.04.2017 | § 1 Abs. 2 | geändert | GS 2017.014 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 28.10.2002 | 07.11.2002 | Erstfassung | GS 34.0671 |
+| § 1 Abs. 1 | 24.02.2017 | 01.04.2017 | geändert | GS 2017.014 |
+| § 1 Abs. 2 | 24.02.2017 | 01.04.2017 | geändert | GS 2017.014 |
 | § 2a | 22.12.2008 | 01.01.2009 | eingefügt | GS 36.880 |
 | § 4 | 22.06.2009 | 01.08.2009 | totalrevidiert | GS 36.1155 |
 
