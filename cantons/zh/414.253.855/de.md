@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.855"
 title: "Studienordnung für den Masterstudiengang International Business an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2016-05-01"
-source: "https://zh.odat.ch/cc/414.253.855-093.html"
+version: "2017-04-01"
+source: "https://zh.odat.ch/cc/414.253.855-096.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24013"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -71,6 +71,10 @@ An der ZHAW oder andernorts auf konsekutiver Masterebene erworbene Credits werde
 <sup>3</sup> Bewerberinnen und Bewerber haben die Eignungsabklärung bestanden, wenn die Kriterien gemäss Abs. 2 lit. a–c als erfüllt beurteilt werden.
 
 <sup>4</sup> Einzelheiten zur Eignungsabklärung sind im Anhang geregelt.
+
+###### § 6a[^4] Endgültige Abweisung an einer anderen Hochschule
+
+Personen, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden, wird die Zulassung zum Studium verweigert. Die Entscheidung liegt bei der Studienleitung.
 
 # C. Module
 
@@ -141,3 +145,4 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^1]: OS 71, 120; Begründung siehe ABl 2016-02-26. Vom Fachhochschulrat genehmigt am 9. Februar 2016.
 [^2]: Inkrafttreten: 1. Mai 2016.
 [^3]: LS 414.252.3.
+[^4]: Eingefügt durch B vom 3. November 2016 (OS 72, 121; ABl 2017-01-13). In Kraft seit 1. April 2017.
