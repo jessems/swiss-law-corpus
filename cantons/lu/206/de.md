@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "206"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "de"
-version: "2014-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/206/versions/2295/show_as_json"
+version: "2017-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/206/versions/3040/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10561"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Kindes- und Erwachsenenschutz
 
-vom 04.12.2012 (Stand 01.07.2014)
+vom 04.12.2012 (Stand 01.04.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -35,7 +35,7 @@ beschliesst:
 
 ###### § 2 \* Aufsichtsbehörde
 
-<sup>1</sup> Aufsichtsbehörde im Kindes- und Erwachsenenschutz ist die Dienststelle Gemeinden, Handelsregister und Staatsarchiv.
+<sup>1</sup> Aufsichtsbehörde im Kindes- und Erwachsenenschutz ist das Departementssekretariat des Justiz- und Sicherheitsdepartementes. \*
 
 ###### § 3 Aufgaben und Massnahmen
 
@@ -217,6 +217,7 @@ G 2012 353
 |---|---|---|---|---|
 | Erlass | 04.12.2012 | 01.01.2013 | Erstfassung | G 2012 353 |
 | § 2 | 07.04.2014 | 01.07.2014 | geändert | G 2014 181 |
+| § 2 Abs. 1 | 14.03.2017 | 01.04.2017 | geändert | G 2017-049 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -224,6 +225,7 @@ G 2012 353
 |---|---|---|---|---|
 | 04.12.2012 | 01.01.2013 | Erlass | Erstfassung | G 2012 353 |
 | 07.04.2014 | 01.07.2014 | § 2 | geändert | G 2014 181 |
+| 14.03.2017 | 01.04.2017 | § 2 Abs. 1 | geändert | G 2017-049 |
 
 [^1]: SRL Nr. 200
 [^2]: SRL Nr. 40
