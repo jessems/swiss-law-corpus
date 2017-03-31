@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20170101-de-pdf-a.pdf"
+version: "2017-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20170401/de/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20170401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Schweizerischen Zivilgesetzbuches
 
 220
 
-vom 30. März 1911 (Stand am 1. Januar 2017)
+vom 30. März 1911 (Stand am 1. April 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 nach Einsicht in die Botschaften des Bundesrates vom 3. März 1905 und
@@ -1159,14 +1159,15 @@ F. Haftung für
 kryptografische
 Schlüssel
 
-1 Der Inhaber eines Signaturschlüssels haftet Drittpersonen für Schä-
+1 Der Inhaber eines kryptografischen Schlüssels, der zur Erzeugung
 
-den, die diese erleiden, weil sie sich auf das qualifizierte gültige Zertifikat einer anerkannten Anbieterin von Zertifizierungsdiensten im
-Sinne des Bundesgesetzes vom 19. Dezember 200329 über die elektronische Signatur verlassen haben.
-2 Die Haftung entfällt, wenn der Inhaber des Signaturschlüssels glaub-
+elektronischer Signaturen oder Siegel eingesetzt wird, haftet Drittpersonen für Schäden, die diese erleiden, weil sie sich auf ein gültiges
+geregeltes Zertifikat einer anerkannten Anbieterin von Zertifizierungsdiensten im Sinne des Bundesgesetzes vom 18. März 201629 über
+die elektronische Signatur verlassen haben.
+2 Die Haftung entfällt, wenn der Inhaber glaubhaft darlegen kann, dass
 
-haft darlegen kann, dass er die nach den Umständen notwendigen und
-zumutbaren Sicherheitsvorkehrungen getroffen hat, um den Missbrauch des Signaturschlüssels zu verhindern.
+er die nach den Umständen notwendigen und zumutbaren Sicherheitsvorkehrungen getroffen hat, um den Missbrauch des kryptografischen
+Schlüssels zu verhindern.
 3 Der Bundesrat umschreibt die Sicherheitsvorkehrungen im Sinne von
 
 Absatz 2.
@@ -2681,7 +2682,6 @@ I. Recht des
 Gläubigers
 Gläubiger mangels anderer Abrede nur berechtigt, entweder die Erfül1. Verhältnis der lung oder die Strafe zu fordern.
 Strafe zur Vertragserfüllung
-
 2 Wurde die Strafe für Nichteinhaltung der Erfüllungszeit oder des
 
 Erfüllungsortes versprochen, so kann sie nebst der Erfüllung des
@@ -2792,16 +2792,15 @@ Schuldner die Zahlung verweigern und sich durch gerichtliche Hinterlegung befrei
 2 Zahlt der Schuldner, obschon er von dem Streite Kenntnis hat, so tut
 
 er es auf seine Gefahr.
+3 Ist der Streit vor Gericht anhängig und die Schuld fällig, so kann jede
+
+Partei den Schuldner zur Hinterlegung anhalten.
 
 41
 
 220
 
 Obligationenrecht
-
-3 Ist der Streit vor Gericht anhängig und die Schuld fällig, so kann jede
-
-Partei den Schuldner zur Hinterlegung anhalten.
 
 Art. 169
 c. Einreden
@@ -2850,28 +2849,28 @@ Art. 172
 b. Bei Abtretung
 zahlungshalber
 
-42
-
 Hat ein Gläubiger seine Forderung zum Zwecke der Zahlung abgetreten ohne Bestimmung des Betrages, zu dem sie angerechnet werden
 soll, so muss der Erwerber sich nur diejenige Summe anrechnen lassen, die er vom Schuldner erhält oder bei gehöriger Sorgfalt hätte
 erhalten können.
 
-Ergänzung des Schweizerischen Zivilgesetzbuches. BG
-
-220
-
-Art. 173
 c. Umfang der
 Haftung
 
 1 Der Abtretende haftet vermöge der Gewährleistung nur für den emp-
 
+Art. 173
 fangenen Gegenwert nebst Zinsen und überdies für die Kosten der
 Abtretung und des erfolglosen Vorgehens gegen den Schuldner.
 2 Geht eine Forderung von Gesetzes wegen auf einen andern über, so
 
 haftet der bisherige Gläubiger weder für den Bestand der Forderung
 noch für die Zahlungsfähigkeit des Schuldners.
+42
+
+Ergänzung des Schweizerischen Zivilgesetzbuches. BG
+
+220
+
 Art. 174
 III. Besondere
 Bestimmungen
@@ -2923,12 +2922,6 @@ des Antrags
 Annahme durch den Gläubiger kann jederzeit erfolgen, der
 Übernehmer wie der bisherige Schuldner können jedoch dem Gläubiger für die Annahme eine Frist setzen, nach deren Ablauf die Annahme bei Stillschweigen des Gläubigers als verweigert gilt.
 
-43
-
-220
-
-Obligationenrecht
-
 2 Wird vor der Annahme durch den Gläubiger eine neue Schuldüber-
 
 nahme verabredet und auch von dem neuen Übernehmer dem Gläubiger der Antrag gestellt, so wird der vorhergehende Übernehmer befreit.
@@ -2941,6 +2934,13 @@ des Schuldnerwechsels
 
 der Person des bisherigen Schuldners untrennbar verknüpft sind, nicht
 berührt.
+
+43
+
+220
+
+Obligationenrecht
+
 2 Von Dritten bestellte Pfänder sowie die Bürgen haften jedoch dem
 
 Gläubiger nur dann weiter, wenn der Verpfänder oder der Bürge der
@@ -2987,16 +2987,22 @@ ohne weiteres verpflichtet, sobald von dem Übernehmer die Über-
 nahme den Gläubigern mitgeteilt oder in öffentlichen Blättern ausgekündigt worden ist.
 2 Der bisherige Schuldner haftet jedoch solidarisch mit dem neuen
 
-noch während dreier Jahre, die für fällige Forderungen mit der Mittei44
+noch während dreier Jahre, die für fällige Forderungen mit der Mitteilung oder der Auskündigung und bei später fällig werdenden Forderungen mit Eintritt der Fälligkeit zu laufen beginnen.49
+3 Im übrigen hat diese Schuldübernahme die gleiche Wirkung wie die
+
+Übernahme einer einzelnen Schuld.
+
+49
+
+44
+
+Fassung gemäss Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
+1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
 
 Ergänzung des Schweizerischen Zivilgesetzbuches. BG
 
 220
 
-lung oder der Auskündigung und bei später fällig werdenden Forderungen mit Eintritt der Fälligkeit zu laufen beginnen.49
-3 Im übrigen hat diese Schuldübernahme die gleiche Wirkung wie die
-
-Übernahme einer einzelnen Schuld.
 4 Die Übernahme des Vermögens oder des Geschäfts von Handels-
 
 gesellschaften, Genossenschaften, Vereinen, Stiftungen und Einzelunternehmen, die im Handelsregister eingetragen sind, richtet sich
@@ -3031,15 +3037,20 @@ erfüllen.
 
 Preis ist genügend bestimmt, wenn er nach den Umständen
 bestimmbar ist.
+Art. 185
 
-49
+B. Nutzen
+und Gefahr
+
 50
 51
 
 52
 
-Fassung gemäss Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
-1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
+1 Sofern nicht besondere Verhältnisse oder Verabredungen eine Aus-
+
+nahme begründen, gehen Nutzen und Gefahr der Sache mit dem Abschlusse des Vertrages auf den Erwerber über.
+
 SR 221.301
 Eingefügt durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003 (AS 2004 2617;
 BBl 2000 4337). Fassung gemäss Ziff. I 3 des BG vom 16. Dez. 2005 (GmbH-Recht
@@ -3054,13 +3065,6 @@ seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
 
 Obligationenrecht
 
-Art. 185
-B. Nutzen
-und Gefahr
-
-1 Sofern nicht besondere Verhältnisse oder Verabredungen eine Aus-
-
-nahme begründen, gehen Nutzen und Gefahr der Sache mit dem Abschlusse des Vertrages auf den Erwerber über.
 2 Ist die veräusserte Sache nur der Gattung nach bestimmt, so muss sie
 
 überdies ausgeschieden und, wenn sie versendet werden soll, zur Versendung abgegeben sein.
@@ -3111,17 +3115,18 @@ etwas anderes vereinbart oder üblich ist.
 2 Ist Frankolieferung verabredet, so wird vermutet, der Verkäufer habe
 
 die Transportkosten übernommen.
+3 Ist Franko- und zollfreie Lieferung verabredet, so gelten die Aus-
+
+gangs-, Durchgangs- und Eingangszölle, die während des Transportes,
+nicht aber die Verbrauchssteuern, die bei Empfang der Sache erhoben
+werden, als mitübernommen.
+
 46
 
 Ergänzung des Schweizerischen Zivilgesetzbuches. BG
 
 220
 
-3 Ist Franko- und zollfreie Lieferung verabredet, so gelten die Aus-
-
-gangs-, Durchgangs- und Eingangszölle, die während des Transportes,
-nicht aber die Verbrauchssteuern, die bei Empfang der Sache erhoben
-werden, als mitübernommen.
 Art. 190
 3. Verzug
 in der Übergabe
@@ -3178,12 +3183,15 @@ Art. 19353
 2. Verfahren
 a. Streitverkündung
 
-53
-54
-
 1 Die Voraussetzungen und Wirkungen der Streitverkündung richten
 
 sich nach der ZPO54.
+2 Ist die Streitverkündung ohne Veranlassung des Verkäufers unter-
+
+blieben, so wird dieser von der Verpflichtung zur Gewährleistung
+insoweit befreit, als er zu beweisen vermag, dass bei rechtzeitig erfolgter Streitverkündung ein günstigeres Ergebnis des Prozesses zu erlangen gewesen wäre.
+53
+54
 
 Fassung gemäss Anhang 1 Ziff. II 5 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft
 seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
@@ -3195,10 +3203,6 @@ SR 272
 
 Obligationenrecht
 
-2 Ist die Streitverkündung ohne Veranlassung des Verkäufers unter-
-
-blieben, so wird dieser von der Verpflichtung zur Gewährleistung
-insoweit befreit, als er zu beweisen vermag, dass bei rechtzeitig erfolgter Streitverkündung ein günstigeres Ergebnis des Prozesses zu erlangen gewesen wäre.
 Art. 194
 b. Herausgabe
 ohne richterliche
@@ -3257,6 +3261,9 @@ der ihm durch die Entwehrung verursacht wird.
 fer den Vertrag nicht geschlossen haben würde, wenn er die teilweise
 Entwehrung vorausgesehen hätte, so ist er befugt, die Aufhebung des
 Vertrages zu verlangen.
+3 In diesem Falle muss er den Kaufgegenstand, soweit er nicht ent-
+
+wehrt worden ist, nebst dem inzwischen bezogenen Nutzen dem Verkäufer zurückgeben.
 
 48
 
@@ -3264,9 +3271,6 @@ Ergänzung des Schweizerischen Zivilgesetzbuches. BG
 
 220
 
-3 In diesem Falle muss er den Kaufgegenstand, soweit er nicht ent-
-
-wehrt worden ist, nebst dem inzwischen bezogenen Nutzen dem Verkäufer zurückgeben.
 Art. 196a55
 c. Bei Kulturgütern
 
@@ -3313,9 +3317,19 @@ Kaufes gekannt hat.
 
 samkeit hätte kennen sollen, haftet der Verkäufer nur dann, wenn er
 deren Nichtvorhandensein zugesichert hat.
+Art. 201
+4. Mängelrüge
+a. Im
+Allgemeinen
 
 55
 56
+
+1 Der Käufer soll, sobald es nach dem üblichen Geschäftsgange tunlich
+
+ist, die Beschaffenheit der empfangenen Sache prüfen und, falls sich
+Mängel ergeben, für die der Verkäufer Gewähr zu leisten hat, diesem
+sofort Anzeige machen.
 
 Eingefügt durch Art. 32 Ziff. 2 des Kulturgütertransfergesetzes vom 20. Juni 2003,
 in Kraft seit 1. Juni 2005 (AS 2005 1869; BBl 2002 535).
@@ -3327,16 +3341,6 @@ SR 444.1
 
 Obligationenrecht
 
-Art. 201
-4. Mängelrüge
-a. Im
-Allgemeinen
-
-1 Der Käufer soll, sobald es nach dem üblichen Geschäftsgange tunlich
-
-ist, die Beschaffenheit der empfangenen Sache prüfen und, falls sich
-Mängel ergeben, für die der Verkäufer Gewähr zu leisten hat, diesem
-sofort Anzeige machen.
 2 Versäumt dieses der Käufer, so gilt die gekaufte Sache als geneh-
 
 migt, soweit es sich nicht um Mängel handelt, die bei der übungsgemässen Untersuchung nicht erkennbar waren.
@@ -3382,15 +3386,16 @@ genfalls ihm der Beweis obliegt, dass die behaupteten Mängel schon
 zur Zeit der Empfangnahme vorhanden gewesen seien.
 3 Zeigt sich Gefahr, dass die übersandte Sache schnell in Verderbnis
 
-gerate, so ist der Käufer berechtigt und, soweit die Interessen des Verkäufers es erfordern, verpflichtet, sie unter Mitwirkung der zuständi50
+gerate, so ist der Käufer berechtigt und, soweit die Interessen des Verkäufers es erfordern, verpflichtet, sie unter Mitwirkung der zuständigen Amtsstelle des Ortes, wo sich die Sache befindet, verkaufen zu
+lassen, hat aber bei Vermeidung von Schadenersatz den Verkäufer so
+zeitig als tunlich hievon zu benachrichtigen.
+
+50
 
 Ergänzung des Schweizerischen Zivilgesetzbuches. BG
 
 220
 
-gen Amtsstelle des Ortes, wo sich die Sache befindet, verkaufen zu
-lassen, hat aber bei Vermeidung von Schadenersatz den Verkäufer so
-zeitig als tunlich hievon zu benachrichtigen.
 Art. 205
 7. Inhalt
 der Klage
@@ -3449,18 +3454,18 @@ nebst dem inzwischen bezogenen Nutzen dem Verkäufer zurückgeben.
 zuerstatten und überdies, entsprechend den Vorschriften über die vollständige Entwehrung, die Prozesskosten, die Verwendungen und den
 Schaden zu ersetzen, der dem Käufer durch die Lieferung fehlerhafter
 Ware unmittelbar verursacht worden ist.
+3 Der
+
+Verkäufer ist verpflichtet, den weitern Schaden zu ersetzen,
+sofern er nicht beweist, dass ihm keinerlei Verschulden zur Last falle.
+
 51
 
 220
 
 Obligationenrecht
 
-3 Der
-
-Verkäufer ist verpflichtet, den weitern Schaden zu ersetzen,
-sofern er nicht beweist, dass ihm keinerlei Verschulden zur Last falle.
 Art. 209
-
 b. Bei einer
 Mehrheit von
 Kaufsachen
@@ -3577,16 +3582,18 @@ des Kaufpreises
 bestimmten Verfalltages wird der Kaufpreis ohne Mahnung verzinslich, wenn die Übung es mit sich bringt, oder wenn der Käufer Früchte
 oder sonstige Erträgnisse des Kaufgegenstandes beziehen kann.
 Art. 214
+1 Ist die verkaufte Sache gegen Vorausbezahlung des Preises oder Zug
 IV. Verzug
 des Käufers
+um Zug zu übergeben und befindet sich der Käufer mit der Zahlung
 1. Rücktrittsrecht
 des Verkäufers
-
-1 Ist die verkaufte Sache gegen Vorausbezahlung des Preises oder Zug
-
-um Zug zu übergeben und befindet sich der Käufer mit der Zahlung
 des Kaufpreises im Verzuge, so hat der Verkäufer das Recht, ohne
+
 weiteres vom Vertrage zurückzutreten.
+2 Er hat jedoch dem Käufer, wenn er von seinem Rücktrittsrecht Ge-
+
+brauch machen will, sofort Anzeige zu machen.
 
 53
 
@@ -3594,9 +3601,6 @@ weiteres vom Vertrage zurückzutreten.
 
 Obligationenrecht
 
-2 Er hat jedoch dem Käufer, wenn er von seinem Rücktrittsrecht Ge-
-
-brauch machen will, sofort Anzeige zu machen.
 3 Ist der Kaufgegenstand vor der Zahlung in den Besitz des Käufers
 
 übergegangen, so kann der Verkäufer nur dann wegen Verzuges des
@@ -7076,7 +7080,7 @@ Jugendarbeit
 tersjahr für unentgeltliche leitende, betreuende oder beratende Tätigkeit im Rahmen ausserschulischer Jugendarbeit in einer kulturellen
 oder sozialen Organisation sowie für die dazu notwendige Aus- und
 Weiterbildung jedes Dienstjahr Jugendurlaub bis zu insgesamt einer
-Arbeitswoche zu gewähren.118
+Arbeitswoche zu gewähren.
 2 Der
 
 Arbeitnehmer hat während des Jugendurlaubs keinen Lohnanspruch. Durch Abrede, Normalarbeitsvertrag oder Gesamtarbeitsvertrag kann zugunsten des Arbeitnehmers eine andere Regelung getroffen werden.
@@ -7090,7 +7094,7 @@ des Kalenderjahres.
 4 Der Arbeitnehmer hat auf Verlangen des Arbeitgebers seine Tätig-
 
 keiten und Funktionen in der Jugendarbeit nachzuweisen.
-Art. 329f 119
+Art. 329f 118
 4. Mutterschaftsurlaub
 
 Nach der Niederkunft hat die Arbeitnehmerin Anspruch auf einen
@@ -7104,14 +7108,14 @@ Pflichten
 1 Übergibt der Arbeitnehmer zur Sicherung seiner Verpflichtungen aus
 
 dem Arbeitsverhältnis dem Arbeitgeber eine Kaution, so hat sie dieser
+von seinem Vermögen getrennt zu halten und ihm dafür Sicherheit zu
+leisten.
 
 117
 
 Eingefügt durch Art. 13 des JFG vom 6. Okt. 1989, in Kraft seit 1. Jan. 1991
 (AS 1990 2007; BBl 1988 I 825).
-118 Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017,
-betrifft nur den französischen und den italienischen Text (AS 2016 689; BBl 2013 3729).
-119 Eingefügt durch Anhang Ziff. 1 des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
+118 Eingefügt durch Anhang Ziff. 1 des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
 
 105
@@ -7120,8 +7124,6 @@ betrifft nur den französischen und den italienischen Text (AS 2016 689; BBl 201
 
 Obligationenrecht
 
-von seinem Vermögen getrennt zu halten und ihm dafür Sicherheit zu
-leisten.
 2 Der
 
 Arbeitgeber hat die Kaution spätestens bei Beendigung des
@@ -7148,7 +7150,7 @@ langen, das sich über die Art und Dauer des Arbeitsverhältnisses sowie
 
 auf Angaben über die Art und Dauer des Arbeitsverhältnisses zu
 beschränken.
-Art. 330b120
+Art. 330b119
 3. Informationspflicht
 
 1 Wurde das Arbeitsverhältnis auf unbestimmte Zeit oder für mehr als
@@ -7181,7 +7183,7 @@ Vertragselemente, die nach Absatz 1 mitteilungspflichtig
 sind, während des Arbeitsverhältnisses geändert, so sind die Änderungen dem Arbeitnehmer spätestens einen Monat nachdem sie wirksam
 geworden sind, schriftlich mitzuteilen.
 
-120
+119
 
 106
 
@@ -7199,11 +7201,11 @@ Ergänzung des Schweizerischen Zivilgesetzbuches. BG
 Art. 331
 D. Personalvorsorge
 I. Pflichten des
-Arbeitgebers121
+Arbeitgebers120
 
 1 Macht
 
-der Arbeitgeber Zuwendungen für die Personalvorsorge122
+der Arbeitgeber Zuwendungen für die Personalvorsorge121
 oder leisten die Arbeitnehmer Beiträge daran, so hat der Arbeitgeber
 diese Zuwendungen und Beiträge auf eine Stiftung, eine Genossenschaft oder eine Einrichtung des öffentlichen Rechtes zu übertragen.
 2 Werden die Zuwendungen des Arbeitgebers und allfällige Beiträge
@@ -7220,20 +7222,20 @@ leisten, so ist der Arbeitgeber verpflichtet, zur gleichen Zeit mindestens gleic
 aus Beitragsreserven der Vorsorgeeinrichtung, die von ihm vorgängig
 hierfür geäufnet worden und gesondert ausgewiesen sind. Der Arbeitgeber muss den vom Lohn des Arbeitnehmers abgezogenen Beitragsanteil zusammen mit seinem Beitragsanteil spätestens am Ende des
 ersten Monats nach dem Kalender- oder Versicherungsjahr, für das die
-Beiträge geschuldet sind, an die Vorsorgeeinrichtung überweisen.123
+Beiträge geschuldet sind, an die Vorsorgeeinrichtung überweisen.122
 
 4 Der Arbeitgeber hat dem Arbeitnehmer über die ihm gegen eine Vor-
 
-sorgeeinrichtung124 oder einen Versicherungsträger zustehenden Forderungsrechte den erforderlichen Aufschluss zu erteilen.
+sorgeeinrichtung123 oder einen Versicherungsträger zustehenden Forderungsrechte den erforderlichen Aufschluss zu erteilen.
 5 Auf Verlangen der Zentralstelle 2. Säule ist der Arbeitgeber ver-
 
-pflichtet, ihr die Angaben zu liefern, die ihm vorliegen und die geeignet sind, die Berechtigten vergessener Guthaben oder die Einrichtungen, welche solche Guthaben führen, zu finden.125
+pflichtet, ihr die Angaben zu liefern, die ihm vorliegen und die geeignet sind, die Berechtigten vergessener Guthaben oder die Einrichtungen, welche solche Guthaben führen, zu finden.124
 
+120
 121
 122
 123
 124
-125
 
 Fassung gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft
 seit 1. Jan. 1995 (AS 1994 2386; BBl 1992 III 533).
@@ -7252,7 +7254,7 @@ Eingefügt durch Ziff. II 2 des BG vom 18. Dez. 1998, in Kraft seit 1. Mai 1999
 
 Obligationenrecht
 
-Art. 331a126
+Art. 331a125
 II. Beginn und
 Ende des Vorsorgeschutzes
 
@@ -7267,20 +7269,20 @@ längstens aber während eines Monats.
 3 Für den nach Beendigung des Vorsorgeverhältnisses gewährten Vor-
 
 sorgeschutz kann die Vorsorgeeinrichtung vom Arbeitnehmer Risikobeiträge verlangen.
-Art. 331b127
+Art. 331b126
 III. Abtretung
 und Verpfändung
 
 Die Forderung auf künftige Vorsorgeleistungen kann vor der Fälligkeit
 gültig weder abgetreten noch verpfändet werden.
-Art. 331c128
+Art. 331c127
 
 IV. Gesundheitliche Vorbehalte
 
 Vorsorgeeinrichtungen dürfen für die Risiken Tod und Invalidität
 einen Vorbehalt aus gesundheitlichen Gründen machen. Dieser darf
 höchstens fünf Jahre betragen.
-Art. 331d129
+Art. 331d128
 
 V. Wohneigentumsförderung
 1. Verpfändung
@@ -7303,15 +7305,15 @@ höchstens die Freizügigkeitsleistung, auf die sie im 50. Altersjahr
 Anspruch gehabt hätten, oder die Hälfte der Freizügigkeitsleistung im
 Zeitpunkt der Verpfändung als Pfand einsetzen.
 
-126
+125
 
 Fassung gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft
 seit 1. Jan. 1995 (AS 1994 2386; BBl 1992 III 533).
+126 Fassung gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft
+seit 1. Jan. 1995 (AS 1994 2386; BBl 1992 III 533).
 127 Fassung gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft
 seit 1. Jan. 1995 (AS 1994 2386; BBl 1992 III 533).
-128 Fassung gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft
-seit 1. Jan. 1995 (AS 1994 2386; BBl 1992 III 533).
-129 Eingefügt durch Ziff. II des BG vom 17. Dez. 1993 über die Wohneigentumsförderung
+128 Eingefügt durch Ziff. II des BG vom 17. Dez. 1993 über die Wohneigentumsförderung
 mit Mitteln der beruflichen Vorsorge, in Kraft seit 1. Jan. 1995 (AS 1994 2372;
 BBl 1992 VI 237).
 
@@ -7325,10 +7327,10 @@ Ergänzung des Schweizerischen Zivilgesetzbuches. BG
 
 wenn sein Ehegatte schriftlich zustimmt. Kann der Arbeitnehmer die
 Zustimmung nicht einholen oder wird sie ihm verweigert, so kann er
-das Zivilgericht anrufen.130 Die gleiche Regelung gilt bei eingetragenen Partnerschaften.131
+das Zivilgericht anrufen.129 Die gleiche Regelung gilt bei eingetragenen Partnerschaften.130
 6 Wird das Pfand vor dem Vorsorgefall oder vor der Barauszahlung
 
-verwertet, so finden die Artikel 30d, 30e, 30g und 83a des Bundesgesetzes vom 25. Juni 1982132 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge Anwendung.133
+verwertet, so finden die Artikel 30d, 30e, 30g und 83a des Bundesgesetzes vom 25. Juni 1982131 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge Anwendung.132
 7 Der Bundesrat bestimmt:
 
 a.
@@ -7339,7 +7341,7 @@ b.
 
 welche Voraussetzungen bei der Verpfändung von Anteilscheinen einer Wohnbaugenossenschaft oder ähnlicher Beteiligungen zu erfüllen sind.
 
-Art. 331e134
+Art. 331e133
 2. Vorbezug
 
 1 Der Arbeitnehmer kann bis drei Jahre vor Entstehung des Anspruchs
@@ -7363,11 +7365,11 @@ selbst benutzt.
 4 Mit dem Bezug wird gleichzeitig der Anspruch auf Vorsorgeleistun-
 
 gen entsprechend den jeweiligen Vorsorgereglementen und den technischen Grundlagen der Vorsorgeeinrichtung gekürzt. Um eine Einbusse des Vorsorgeschutzes durch eine Leistungskürzung bei Tod oder
+129
 130
 131
 132
 133
-134
 
 Fassung des zweiten Satzes gemäss Anhang Ziff. 1 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
 Fassung gemäss Anhang Ziff. 11 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
@@ -7391,22 +7393,22 @@ Invalidität zu vermeiden, bietet die Vorsorgeeinrichtung eine Zusatzversicherun
 folgende Begründung eines Grundpfandrechts nur zulässig, wenn sein
 Ehegatte schriftlich zustimmt. Kann der Arbeitnehmer die Zustimmung nicht einholen oder wird sie ihm verweigert, so kann er das
 Zivilgericht anrufen. Die gleiche Regelung gilt bei eingetragenen
-Partnerschaften.135
+Partnerschaften.134
 6 Werden Ehegatten vor Eintritt eines Vorsorgefalles geschieden, so
 
 gilt der Vorbezug als Freizügigkeitsleistung und wird nach Artikel 123
-des Zivilgesetzbuches136, den Artikeln 280 und 281 ZPO137 und den
+des Zivilgesetzbuches135, den Artikeln 280 und 281 ZPO136 und den
 Artikeln 22–22b des Freizügigkeitsgesetzes vom 17. Dezember
-1993138 geteilt. Die gleiche Regelung gilt bei gerichtlicher Auflösung
-einer eingetragenen Partnerschaft.139
+1993137 geteilt. Die gleiche Regelung gilt bei gerichtlicher Auflösung
+einer eingetragenen Partnerschaft.138
 7 Wird durch den Vorbezug oder die Verpfändung die Liquidität der
 
 Vorsorgeeinrichtung in Frage gestellt, so kann diese die Erledigung der
 entsprechenden Gesuche aufschieben. Sie legt in ihrem Reglement eine
 Prioritätenordnung für das Aufschieben dieser Vorbezüge beziehungsweise Verpfändungen fest. Der Bundesrat regelt die Einzelheiten.
-8 Im Übrigen gelten die Artikel 30d, 30e, 30g und 83a des Bundesgesetzes vom 25. Juni 1982140 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge.141
+8 Im Übrigen gelten die Artikel 30d, 30e, 30g und 83a des Bundesgesetzes vom 25. Juni 1982139 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge.140
 
-Art. 331f 142
+Art. 331f 141
 3. Einschränkungen
 während einer
 Unterdeckung
@@ -7420,6 +7422,7 @@ oder ganz verweigert werden können.
 
 schränkungen nach Absatz 1 zulässig sind, und bestimmt deren Umfang.
 
+134
 135
 136
 137
@@ -7427,7 +7430,6 @@ schränkungen nach Absatz 1 zulässig sind, und bestimmt deren Umfang.
 139
 140
 141
-142
 
 110
 
@@ -7448,7 +7450,7 @@ Ergänzung des Schweizerischen Zivilgesetzbuches. BG
 
 220
 
-Art. 332143
+Art. 332142
 E. Rechte an
 Erfindungen und
 Designs
@@ -7477,27 +7479,27 @@ berücksichtigen, wie namentlich der wirtschaftliche Wert der Erfindung beziehun
 die Inanspruchnahme seiner Hilfspersonen und Betriebseinrichtungen,
 sowie die Aufwendungen des Arbeitnehmers und seine Stellung im
 Betrieb.
-Art. 332a144
+Art. 332a143
 Art. 333
 F. Übergang
 des Arbeitsverhältnisses
-1. Wirkungen145
+1. Wirkungen144
 
 1 Überträgt der Arbeitgeber den Betrieb oder einen Betriebsteil auf
 
 einen Dritten, so geht das Arbeitsverhältnis mit allen Rechten und
 Pflichten mit dem Tage der Betriebsnachfolge auf den Erwerber über,
-sofern der Arbeitnehmer den Übergang nicht ablehnt.146
+sofern der Arbeitnehmer den Übergang nicht ablehnt.145
 1bis Ist auf das übertragene Arbeitsverhältnis ein Gesamtarbeitsvertrag
-anwendbar, so muss der Erwerber diesen während eines Jahres einhalten, sofern er nicht vorher abläuft oder infolge Kündigung endet.147
+anwendbar, so muss der Erwerber diesen während eines Jahres einhalten, sofern er nicht vorher abläuft oder infolge Kündigung endet.146
 2 Bei Ablehnung des Überganges wird das Arbeitsverhältnis auf den
 
 Ablauf der gesetzlichen Kündigungsfrist aufgelöst; der Erwerber des
+142
 143
 144
 145
 146
-147
 
 Fassung gemäss Anhang Ziff. II 1 des Designgesetzes vom 5. Okt. 2001, in Kraft seit
 1. Juli 2002 (AS 2002 1456; BBl 2000 2729).
@@ -7524,7 +7526,7 @@ werden, auf den das Arbeitsverhältnis ordentlicherweise beendigt werden könnte
 4 Im übrigen ist der Arbeitgeber nicht berechtigt, die Rechte aus dem
 
 Arbeitsverhältnis auf einen Dritten zu übertragen, sofern nichts anderes verabredet ist oder sich aus den Umständen ergibt.
-Art. 333a148
+Art. 333a147
 2. Konsultation
 der Arbeitnehmervertretung
 
@@ -7544,11 +7546,11 @@ die rechtlichen, wirtschaftlichen und sozialen Folgen des Übergangs für die Ar
 
 Arbeitnehmer betreffen, so ist die Arbeitnehmervertretung oder, falls
 es keine solche gibt, sind die Arbeitnehmer rechtzeitig vor dem Entscheid über diese Massnahmen zu konsultieren.
-Art. 333b149
+Art. 333b148
 3. Betriebsübergang bei
 Insolvenz
 
-148
+147
 
 Wird der Betrieb oder der Betriebsteil während einer Nachlassstundung, im Rahmen eines Konkurses oder eines Nachlassvertrages mit
 Vermögensabtretung übertragen, so geht das Arbeitsverhältnis mit
@@ -7558,7 +7560,7 @@ nicht ablehnt. Im Übrigen gelten die Artikel 333, ausgenommen dessen Absatz 3, 
 
 Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
 (AS 1994 804; BBl 1993 I 805).
-149 Eingefügt durch Anhang des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014
+148 Eingefügt durch Anhang des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 4111; BBl 2010 6455).
 
 112
@@ -7567,7 +7569,7 @@ Ergänzung des Schweizerischen Zivilgesetzbuches. BG
 
 220
 
-Art. 334150
+Art. 334149
 1 Ein befristetes Arbeitsverhältnis endigt ohne Kündigung.
 G. Beendigung
 des Arbeitsverhältnisses
@@ -7582,7 +7584,7 @@ verhältnis.
 ere Dauer abgeschlossenes befristetes Arbeitsverhältnis jederzeit mit
 einer Kündigungsfrist von sechs Monaten auf das Ende eines Monats
 kündigen.
-Art. 335151
+Art. 335150
 II. Unbefristetes 1 Ein unbefristetes Arbeitsverhältnis kann von jeder Vertragspartei
 Arbeitsverhältnis
 gekündigt werden.
@@ -7591,7 +7593,7 @@ Allgemeinen
 2 Der Kündigende muss die Kündigung schriftlich begründen, wenn
 
 die andere Partei dies verlangt.
-Art. 335a152
+Art. 335a151
 2. Kündigungsfristen
 a. im
 Allgemeinen
@@ -7605,7 +7607,7 @@ für beide die längere Frist.
 den gekündigt oder eine entsprechende Absicht kundgetan, so dürfen
 jedoch durch Abrede, Normalarbeitsvertrag oder Gesamtarbeitsvertrag
 für den Arbeitnehmer kürzere Kündigungsfristen vereinbart werden.
-Art. 335b153
+Art. 335b152
 b. während
 der Probezeit
 
@@ -7622,15 +7624,15 @@ Probezeit darf jedoch auf höchstens drei Monate verlängert werden.
 einer effektiven Verkürzung der Probezeit infolge Krankheit,
 Unfall oder Erfüllung einer nicht freiwillig übernommenen gesetzlichen Pflicht erfolgt eine entsprechende Verlängerung der Probezeit.
 
-150
+149
 
 Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
 (AS 1988 1472; BBl 1984 II 551).
-151 Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
+150 Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
+(AS 1988 1472; BBl 1984 II 551).
+151 Eingefügt durch Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
 (AS 1988 1472; BBl 1984 II 551).
 152 Eingefügt durch Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
-(AS 1988 1472; BBl 1984 II 551).
-153 Eingefügt durch Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
 (AS 1988 1472; BBl 1984 II 551).
 
 113
@@ -7639,7 +7641,7 @@ Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
 
 Obligationenrecht
 
-Art. 335c154
+Art. 335c153
 c. nach Ablauf
 der Probezeit
 
@@ -7652,7 +7654,7 @@ Frist von drei Monaten je auf das Ende eines Monats gekündigt werden.
 
 oder Gesamtarbeitsvertrag abgeändert werden; unter einen Monat dürfen sie jedoch nur durch Gesamtarbeitsvertrag und nur für das erste
 Dienstjahr herabgesetzt werden.
-Art. 335d155
+Art. 335d154
 IIbis. Massenentlassung
 1. Begriff
 
@@ -7676,7 +7678,7 @@ beschäftigen;
 mindestens 30 Arbeitnehmer in Betrieben, die in der Regel
 mindestens 300 Arbeitnehmer beschäftigen.
 
-Art. 335e156
+Art. 335e155
 2. Geltungsbereich
 
 1 Die Bestimmungen über die Massenentlassung gelten auch für befris-
@@ -7686,17 +7688,17 @@ enden.
 2 Sie gelten nicht für Betriebseinstellungen infolge gerichtlicher Ent-
 
 scheide sowie bei Massenentlassung im Konkurs oder bei einem
-Nachlassvertrag mit Vermögensabtretung.157
+Nachlassvertrag mit Vermögensabtretung.156
 
-154
+153
 
 Eingefügt durch Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
 (AS 1988 1472; BBl 1984 II 551).
+154 Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
+(AS 1994 804; BBl 1993 I 805).
 155 Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
 (AS 1994 804; BBl 1993 I 805).
-156 Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
-(AS 1994 804; BBl 1993 I 805).
-157 Fassung gemäss Anhang des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014
+156 Fassung gemäss Anhang des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 4111; BBl 2010 6455).
 
 114
@@ -7705,7 +7707,7 @@ Ergänzung des Schweizerischen Zivilgesetzbuches. BG
 
 220
 
-Art. 335f 158
+Art. 335f 157
 3. Konsultation
 der Arbeitnehmervertretung
 
@@ -7741,7 +7743,7 @@ sollen.
 4 Er stellt dem kantonalen Arbeitsamt eine Kopie der Mitteilung nach
 
 Absatz 3 zu.
-Art. 335g159
+Art. 335g158
 4. Verfahren
 
 1 Der Arbeitgeber hat dem kantonalen Arbeitsamt jede beabsichtigte
@@ -7761,11 +7763,11 @@ digt worden, so endet es 30 Tage nach der Anzeige der beabsichtigten
 Massenentlassung an das kantonale Arbeitsamt, ausser wenn die Kündigung nach den vertraglichen oder gesetzlichen Bestimmungen auf
 einen späteren Termin wirksam wird.
 
-158
+157
 
 Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
 (AS 1994 804; BBl 1993 I 805).
-159 Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
+158 Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
 (AS 1994 804; BBl 1993 I 805).
 
 115
@@ -7774,7 +7776,7 @@ Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
 
 Obligationenrecht
 
-Art. 335h160
+Art. 335h159
 5. Sozialplan
 a. Begriff und
 Grundsätze
@@ -7786,7 +7788,7 @@ vermieden, deren Zahl beschränkt sowie deren Folgen gemildert
 werden.
 2 Er darf den Fortbestand des Betriebs nicht gefährden.
 
-Art. 335i161
+Art. 335i160
 b.Verhandlungspflicht
 
 1 Der Arbeitgeber muss mit den Arbeitnehmern Verhandlungen mit
@@ -7823,7 +7825,7 @@ direkt mit den Arbeitnehmern, wenn es keine Arbeitnehmervertretung gibt.
 
 Arbeitnehmerverbände, die Arbeitnehmervertretung oder die
 Arbeitnehmer können zu den Verhandlungen Sachverständige heranziehen. Diese sind gegenüber betriebsfremden Personen zur Verschwiegenheit verpflichtet.
-Art. 335j162
+Art. 335j161
 
 c. Aufstellung
 durch ein
@@ -7837,13 +7839,13 @@ ein Schiedsgericht bestellt werden.
 Schiedsgericht stellt einen Sozialplan durch verbindlichen
 Schiedsspruch auf.
 
-160
+159
 
 Eingefügt durch Anhang des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 4111; BBl 2010 6455).
-161 Eingefügt durch Anhang des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014
+160 Eingefügt durch Anhang des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 4111; BBl 2010 6455).
-162 Eingefügt durch Anhang des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014
+161 Eingefügt durch Anhang des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 4111; BBl 2010 6455).
 
 116
@@ -7852,7 +7854,7 @@ Ergänzung des Schweizerischen Zivilgesetzbuches. BG
 
 220
 
-Art. 335k163
+Art. 335k162
 d. Während eines
 Konkurs- oder
 eines Nachlassverfahrens
@@ -7860,7 +7862,7 @@ eines Nachlassverfahrens
 Die Bestimmungen über den Sozialplan (Art. 335h–335j) gelten nicht
 bei Massenentlassungen, die während eines Konkurs- oder Nachlassverfahrens erfolgen, das mit einem Nachlassvertrag abgeschlossen
 wird.
-Art. 336164
+Art. 336163
 
 III. Kündigungsschutz
 1. Missbräuchliche Kündigung
@@ -7888,7 +7890,7 @@ d.
 weil die andere Partei nach Treu und Glauben Ansprüche aus
 dem Arbeitsverhältnis geltend macht;
 
-e.165 weil die andere Partei schweizerischen obligatorischen Militäroder Schutzdienst oder schweizerischen Zivildienst leistet oder
+e.164 weil die andere Partei schweizerischen obligatorischen Militäroder Schutzdienst oder schweizerischen Zivildienst leistet oder
 eine nicht freiwillig übernommene gesetzliche Pflicht erfüllt.
 2 Die Kündigung des Arbeitsverhältnisses durch den Arbeitgeber ist im
 
@@ -7904,13 +7906,13 @@ während der Arbeitnehmer gewählter Arbeitnehmervertreter in
 einer betrieblichen oder in einer dem Unternehmen angeschlossenen Einrichtung ist, und der Arbeitgeber nicht beweisen kann, dass er einen begründeten Anlass zur Kündigung
 hatte;
 
-163
+162
 
 Eingefügt durch Anhang des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 4111; BBl 2010 6455).
-164 Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
+163 Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
 (AS 1988 1472; BBl 1984 II 551).
-165 Fassung gemäss Anhang Ziff. 3 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
+164 Fassung gemäss Anhang Ziff. 3 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
 1. Okt. 1996 (AS 1996 1445; BBl 1994 III 1609).
 
 117
@@ -7919,13 +7921,13 @@ Eingefügt durch Anhang des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014
 
 Obligationenrecht
 
-c.166 im Rahmen einer Massenentlassung, ohne dass die Arbeitnehmervertretung oder, falls es keine solche gibt, die Arbeitnehmer, konsultiert worden sind (Art. 335f).
+c.165 im Rahmen einer Massenentlassung, ohne dass die Arbeitnehmervertretung oder, falls es keine solche gibt, die Arbeitnehmer, konsultiert worden sind (Art. 335f).
 3 Der Schutz eines Arbeitnehmervertreters nach Absatz 2 Buchstabe b,
 
 dessen Mandat infolge Übergangs des Arbeitsverhältnisses endet
 (Art. 333), besteht so lange weiter, als das Mandat gedauert hätte, falls
-das Arbeitsverhältnis nicht übertragen worden wäre.167
-Art. 336a168
+das Arbeitsverhältnis nicht übertragen worden wäre.166
+Art. 336a167
 b. Sanktionen
 
 1 Die Partei, die das Arbeitsverhältnis missbräuchlich kündigt, hat der
@@ -7937,9 +7939,9 @@ Lohn des Arbeitnehmers für sechs Monate entspricht. Schadenersatzansprüche aus
 3 Ist
 
 die Kündigung nach Artikel 336 Absatz 2 Buchstabe c missbräuchlich, so darf die Entschädigung nicht mehr als den Lohn des
-Arbeitnehmers für zwei Monate betragen.169
+Arbeitnehmers für zwei Monate betragen.168
 
-Art. 336b170
+Art. 336b169
 c. Verfahren
 
 1 Wer gestützt auf Artikel 336 und 336a eine Entschädigung geltend
@@ -7950,17 +7952,17 @@ Kündigungsfrist beim Kündigenden schriftlich Einsprache erheben.
 über die Fortsetzung des Arbeitsverhältnisses, so kann die Partei, der
 gekündigt worden ist, ihren Anspruch auf Entschädigung geltend
 machen. Wird nicht innert 180 Tagen nach Beendigung des Arbeitsverhältnisses eine Klage anhängig gemacht, ist der Anspruch verwirkt.
-Art. 336c171
+Art. 336c170
 2. Kündigung
 zur Unzeit
 a. durch den
 Arbeitgeber
+165
 166
 167
 168
 169
 170
-171
 
 118
 
@@ -7985,9 +7987,9 @@ Ergänzung des Schweizerischen Zivilgesetzbuches. BG
 
 220
 
-a.172 während die andere Partei schweizerischen obligatorischen
+a.171 während die andere Partei schweizerischen obligatorischen
 Militär- oder Schutzdienst oder schweizerischen Zivildienst
-leistet, sowie, sofern die Dienstleistung mehr als elf173 Tage
+leistet, sowie, sofern die Dienstleistung mehr als elf172 Tage
 dauert, während vier Wochen vorher und nachher;
 b.
 
@@ -8019,7 +8021,7 @@ nach Beendigung der Sperrfrist fortgesetzt.
 
 das Ende eines Monats oder einer Arbeitswoche, und fällt dieser nicht
 mit dem Ende der fortgesetzten Kündigungsfrist zusammen, so verlängert sich diese bis zum nächstfolgenden Endtermin.
-Art. 336d174
+Art. 336d173
 b. durch den
 Arbeitnehmer
 
@@ -8031,12 +8033,12 @@ der Tätigkeit verhindert ist und der Arbeitnehmer dessen Tätigkeit
 während der Verhinderung zu übernehmen hat.
 2 Artikel 336c Absätze 2 und 3 sind entsprechend anwendbar.
 
-172
+171
 
 Fassung gemäss Anhang Ziff. 3 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
 1. Okt. 1996 (AS 1996 1445; BBl 1994 III 1609).
-173 Berichtigt von der Redaktionskommission der BVers (Art. 33 GVG – AS 1974 1051).
-174 Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
+172 Berichtigt von der Redaktionskommission der BVers (Art. 33 GVG – AS 1974 1051).
+173 Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
 (AS 1988 1472; BBl 1984 II 551).
 
 119
@@ -8056,7 +8058,7 @@ Gründen
 
 jederzeit das Arbeitsverhältnis fristlos auflösen; er muss die fristlose
 Vertragsauflösung schriftlich begründen, wenn die andere Partei dies
-verlangt.175
+verlangt.174
 2 Als wichtiger Grund gilt namentlich jeder Umstand, bei dessen Vor-
 
 handensein dem Kündigenden nach Treu und Glauben die Fortsetzung
@@ -8088,7 +8090,7 @@ dem Arbeitsverhältnis entstehenden Forderungen.
 
 Folgen der fristlosen Auflösung unter Würdigung aller Umstände nach
 seinem Ermessen.
-Art. 337c176
+Art. 337c175
 b. bei ungerechtfertigter
 Entlassung
 
@@ -8103,11 +8105,11 @@ der Beendigung des Arbeitsverhältnisses erspart hat und was er durch
 anderweitige Arbeit verdient oder zu verdienen absichtlich unterlassen
 hat.
 
-175
+174
 
 Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
 (AS 1988 1472; BBl 1984 II 551).
-176 Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
+175 Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
 (AS 1988 1472; BBl 1984 II 551).
 
 120
@@ -8140,8 +8142,8 @@ entspricht, so kann sie der Richter nach seinem Ermessen herabsetzen.
 3 Erlischt der Anspruch auf Entschädigung nicht durch Verrechnung,
 
 so ist er durch Klage oder Betreibung innert 30 Tagen seit dem Nichtantritt oder Verlassen der Arbeitsstelle geltend zu machen; andernfalls
-ist der Anspruch verwirkt.177
-4 …178
+ist der Anspruch verwirkt.176
+4 …177
 
 Art. 338
 V. Tod des
@@ -8162,7 +8164,7 @@ Arbeitgebers
 nach fünfjähriger Dienstdauer für zwei weitere Monate, gerechnet vom
 Todestag an, zu entrichten, sofern der Arbeitnehmer den Ehegatten,
 die eingetragene Partnerin, den eingetragenen Partner oder minderjährige Kinder oder bei Fehlen dieser Erben andere Personen hinterlässt,
-denen gegenüber er eine Unterstützungspflicht erfüllt hat.179
+denen gegenüber er eine Unterstützungspflicht erfüllt hat.178
 Art. 338a
 Erben über; die Vorschriften betreffend den Übergang des Arbeitsverhältnisses bei Betriebsnachfolge sind sinngemäss anwendbar.
 2 Ist das Arbeitsverhältnis wesentlich mit Rücksicht auf die Person des
@@ -8170,14 +8172,14 @@ Erben über; die Vorschriften betreffend den Übergang des Arbeitsverhältnisses
 Arbeitgebers eingegangen worden, so erlischt es mit dessen Tod;
 jedoch kann der Arbeitnehmer angemessenen Ersatz für den Schaden
 
-177
+176
 
 Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
 (AS 1988 1472; BBl 1984 II 551). Im Gegensatz zum Entwurf des BR wurde von der
 BVers ein mit der ursprünglichen Fassung völlig identischer Text angenommen.
-178 Aufgehoben durch Ziff. I des BG vom 18. März 1988, mit Wirkung seit 1. Jan. 1989
+177 Aufgehoben durch Ziff. I des BG vom 18. März 1988, mit Wirkung seit 1. Jan. 1989
 (AS 1988 1472; BBl 1984 II 551).
-179 Fassung gemäss Anhang Ziff. 11 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+178 Fassung gemäss Anhang Ziff. 11 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
 seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 
 121
@@ -8233,12 +8235,12 @@ eine Abgangsentschädigung auszurichten.
 
 Entschädigung dem überlebenden Ehegatten, der eingetragenen Partnerin, dem eingetragenen Partner oder den minderjährigen Kindern
 oder bei Fehlen dieser Erben anderen Personen auszurichten, denen
-gegenüber er eine Unterstützungspflicht erfüllt hat.180
+gegenüber er eine Unterstützungspflicht erfüllt hat.179
 Art. 339c
 b. Höhe und
 Fälligkeit
 
-180
+179
 
 122
 
@@ -8276,7 +8278,7 @@ c. Ersatzleistungen
 richtung, so können sie von der Abgangsentschädigung abgezogen
 werden, soweit diese Leistungen vom Arbeitgeber oder aufgrund
 seiner Zuwendungen von der Personalfürsorgeeinrichtung finanziert
-worden sind.181
+worden sind.180
 2 Der Arbeitgeber hat auch insoweit keine Entschädigung zu leisten,
 als er dem Arbeitnehmer künftige Vorsorgeleistungen verbindlich
 zusichert oder durch einen Dritten zusichern lässt.
@@ -8296,7 +8298,7 @@ tätig zu sein oder sich daran zu beteiligen.
 nis dem Arbeitnehmer Einblick in den Kundenkreis oder in Fabrikations- und Geschäftsgeheimnisse gewährt und die Verwendung dieser
 Kenntnisse den Arbeitgeber erheblich schädigen könnte.
 
-181
+180
 
 Fassung gemäss Ziff. 2 des Anhangs zum BG vom 25. Juni 1982 über die berufliche
 Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 1985
@@ -8374,7 +8376,7 @@ Rechts
 
 1 Vorbehalten bleiben:
 
-a.182 Vorschriften des Bundes, der Kantone und Gemeinden über
+a.181 Vorschriften des Bundes, der Kantone und Gemeinden über
 das öffentlich-rechtliche Dienstverhältnis, soweit sie nicht die
 Artikel 331 Absatz 5 und 331a–331e betreffen;
 b.
@@ -8388,10 +8390,10 @@ durch Vorschriften des Bundes oder der Kantone über die
 Arbeit und die Berufsbildung dem Arbeitgeber oder dem Arbeitnehmer eine öffentlich-rechtliche Verpflichtung auferlegt, so steht der
 andern Vertragspartei ein zivilrechtlicher Anspruch auf Erfüllung zu,
 wenn die Verpflichtung Inhalt des Einzelarbeitsvertrages sein könnte.
-Art. 343183
+Art. 343182
 
 Zweiter Abschnitt: Besondere Einzelarbeitsverträge
-A.184 Der Lehrvertrag
+A.183 Der Lehrvertrag
 Art. 344
 I. Begriff und
 Entstehung
@@ -8418,13 +8420,13 @@ keine Probezeit festgelegt, so gilt eine Probezeit von drei Monaten.
 unter Zustimmung der kantonalen Behörde ausnahmsweise bis auf
 sechs Monate verlängert werden.
 
-182
+181
 
 Fassung gemäss Ziff. II 2 des BG vom 18. Dez. 1998, in Kraft seit 1. Mai 1999
 (AS 1999 1384; BBl 1998 5569).
-183 Aufgehoben durch Anhang 1 Ziff. II 5 der Zivilprozessordnung vom 19. Dez. 2008, mit
+182 Aufgehoben durch Anhang 1 Ziff. II 5 der Zivilprozessordnung vom 19. Dez. 2008, mit
 Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-184 Fassung gemäss Anhang Ziff. II 3 des Berufsbildungsgesetzes vom 13. Dez. 2002, in Kraft
+183 Fassung gemäss Anhang Ziff. II 3 des Berufsbildungsgesetzes vom 13. Dez. 2002, in Kraft
 seit 1. Jan. 2004 (AS 2003 4557; BBl 2000 5686).
 
 125
@@ -8632,7 +8634,7 @@ Ergänzung des Schweizerischen Zivilgesetzbuches. BG
 
 220
 
-3 Artikel 34 des Bundesgesetzes vom 2. April 1908185 über den Versi-
+3 Artikel 34 des Bundesgesetzes vom 2. April 1908184 über den Versi-
 
 cherungsvertrag bleibt vorbehalten.
 Art. 349
@@ -8681,7 +8683,7 @@ Provision nur auf den von ihm vermittelten oder abgeschlossenen Geschäften ausz
 tes noch nicht genau bestimmbar, so ist die Provision zunächst auf
 dem vom Arbeitgeber geschätzten Mindestwert und der Rest spätestens bei Ausführung des Geschäftes auszurichten.
 
-185
+184
 
 SR 221.229.1
 
@@ -8776,7 +8778,7 @@ I. Begriff und
 Entstehung
 1. Begriff
 
-Durch den Heimarbeitsvertrag verpflichtet sich der Heimarbeitnehmer186, in seiner Wohnung oder in einem andern, von ihm bestimmten
+Durch den Heimarbeitsvertrag verpflichtet sich der Heimarbeitnehmer185, in seiner Wohnung oder in einem andern, von ihm bestimmten
 Arbeitsraum allein oder mit Familienangehörigen Arbeiten im Lohn
 für den Arbeitgeber auszuführen.
 
@@ -8809,7 +8811,7 @@ Arbeitserzeugnis dem Arbeitgeber zu übergeben.
 2 Wird aus Verschulden des Heimarbeitnehmers die Arbeit mangelhaft
 
 ausgeführt, so ist er zur unentgeltlichen Verbesserung des Arbeitserzeugnisses verpflichtet, soweit dadurch dessen Mängel behoben werden können.
-186
+185
 
 Ausdruck gemäss Art. 21 Ziff. 1 des Heimarbeitsgesetzes vom 20. März 1981, in Kraft seit
 1. April 1983 (AS 1983 108; BBl 1980 II 282). Diese Änd. ist in den Art. 351–354 und
@@ -9136,7 +9138,7 @@ verabredet wird.
 
 zelnen seiner Bestimmungen abweichen, zu ihrer Gültigkeit der
 schriftlichen Form bedürfen.
-Art. 360a187
+Art. 360a186
 IV. Mindestlöhne
 1. Voraussetzungen
 
@@ -9151,6 +9153,11 @@ Regionen und gegebenenfalls Orten differenzierte Mindestlöhne vorsieht.
 2 Die Mindestlöhne dürfen weder dem Gesamtinteresse zuwiderlaufen
 
 noch die berechtigten Interessen anderer Branchen oder Bevölkerungskreise beeinträchtigen. Sie müssen den auf regionalen oder betrieblichen Verschiedenheiten beruhenden Minderheitsinteressen der betroffenen Branchen oder Berufe angemessen Rechnung tragen.
+3 Wird wiederholt gegen die Bestimmungen über den Mindestlohn in
+
+einem Normalarbeitsvertrag nach Absatz 1 verstossen oder liegen
+Hinweise vor, dass der Wegfall des Normalarbeitsvertrages zu erneuten Missbräuchen nach Absatz 1 führen kann, so kann die zuständige
+Behörde den Normalarbeitsvertrag auf Antrag der tripartiten Kommission befristet verlängern.187
 Art. 360b188
 2. Tripartite
 Kommissionen
@@ -9161,18 +9168,13 @@ die sich aus einer gleichen Zahl von Arbeitgeber- und Arbeitnehmervertretern sow
 2 Bezüglich der Wahl ihrer Vertreter nach Absatz 1 steht den Arbeit-
 
 geber- und Arbeitnehmerverbänden ein Vorschlagsrecht zu.
-3 Die Kommissionen beobachten den Arbeitsmarkt. Stellen sie Miss-
-
-bräuche im Sinne von Artikel 360a Absatz 1 fest, so suchen sie in der
-Regel eine direkte Verständigung mit den betroffenen Arbeitgebern.
-Gelingt dies innert zwei Monaten nicht, so beantragen sie der zuständigen Behörde den Erlass eines Normalarbeitsvertrages, der für die
-betroffenen Branchen oder Berufe Mindestlöhne vorsieht.
-
-187
+186
 
 Eingefügt durch Anhang Ziff. 2 des BG vom 8. Okt. 1999 über die in die Schweiz
 entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004
 (AS 2003 1370; BBl 1999 6128).
+187 Eingefügt durch Ziff. II des BG vom 30. Sept. 2016, in Kraft seit 1. April 2017
+(AS 2017 2077; BBl 2015 7679).
 188 Eingefügt durch Anhang Ziff. 2 des BG vom 8. Okt. 1999 über die in die Schweiz
 entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2003
 (AS 2003 1370; BBl 1999 6128).
@@ -9183,6 +9185,12 @@ entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2003
 
 Obligationenrecht
 
+3 Die Kommissionen beobachten den Arbeitsmarkt. Stellen sie Miss-
+
+bräuche im Sinne von Artikel 360a Absatz 1 fest, so suchen sie in der
+Regel eine direkte Verständigung mit den betroffenen Arbeitgebern.
+Gelingt dies innert zwei Monaten nicht, so beantragen sie der zuständigen Behörde den Erlass eines Normalarbeitsvertrages, der für die
+betroffenen Branchen oder Berufe Mindestlöhne vorsieht.
 4 Ändert sich die Arbeitsmarktsituation in den betroffenen Branchen,
 
 so beantragt die tripartite Kommission der zuständigen Behörde die
@@ -20439,7 +20447,7 @@ Reglement, falls die Statuten auf ein Reglement verweisen;
 13. die Zustimmung zu Tätigkeiten der Geschäftsführer und der
 Gesellschafter, die gegen die Treuepflicht oder das Konkurrenzverbot verstossen, sofern die Statuten auf das Erfordernis
 der Zustimmung aller Gesellschafter verzichten;
-14. die Beschlussfassung darüber, ob dem Gericht beantragt werden soll, ein Gesellschafter aus wichtigem Grund auszuschliessen;
+14. die Beschlussfassung darüber, ob dem Gericht beantragt werden soll, einen Gesellschafter aus wichtigem Grund auszuschliessen;
 15. der Ausschluss eines Gesellschafters aus in den Statuten vorgesehenen Gründen;
 16. die Auflösung der Gesellschaft;
 17. die Genehmigung von Geschäften der Geschäftsführer, für die

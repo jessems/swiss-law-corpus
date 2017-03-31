@@ -4,19 +4,20 @@ sr: "220"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 lang: "rm"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20170101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20170101-rm-pdf-a.pdf"
+version: "2017-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20170401/rm/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20170401-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
 220
-Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha.
+Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confe
+deraziun, numnadamain en la correspundenza cun persunas da lingua rumantscha.
 La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
 Lescha federala
 davart la cumplettaziun dal Cudesch civil svizzer
 (Tschintgavla part: Dretg d’obligaziuns)
-dals 30 da mars 1911 (versiun dal 1. da schaner 2017)
+dals 30 da mars 1911 (versiun dal 1. d’avrigl 2017)
 
 L’Assamblea federala da la Confederaziun svizra,
 suenter avair gì invista da las missivas dal Cussegl federal dals 3 da mars 1905 e
@@ -257,11 +258,11 @@ Sch’ina persuna na po betg suttascriver, èsi permess – cun resalva da
 las disposiziuns davart la cambiala – da remplazzar la suttascripziun
 cun in segn da maun legalisà u cun ina documentaziun publica.
 
-Abolì per il 1. da schan. 2005 tras la cifra 2 da l’agiunta tar la LF dals 19 da dec. 2003
-davart la signatura electronica (AS 2004 5085; BBl 2001 5679).
+Abolì tras la cifra 2 da l’agiunta da la LF dals 19 da dec. 2003 davart la signatura
+electronica, cun effect dapi il 1. da schan. 2005 (AS 2004 5085; BBl 2001 5679).
 SR 943.03
-Integrà tras la cifra 2 da l’agiunta tar la LF dals 19 da dec. 2003 davart la signatura
-electronica (AS 2004 5085; BBl 2001 5679). Versiun tenor la cifra II 4 da l’agiunta tar la
+Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da dec. 2003 davart la signatura
+electronica (AS 2004 5085; BBl 2001 5679). Versiun tenor la cifra II 4 da l’agiunta da la
 LF dals 18 da mars 2016 davart la signatura electronica, en vigur dapi il 1. da schan. 2017
 (AS 2016 4651; BBl 2014 1001).
 
@@ -594,10 +595,10 @@ resultads a terzas persunas da buna fai.
 
 7
 
-Versiun tenor la cifra II art. 1 cifra 1 da la LF dals 25 da zercl. 1971, en vigur dapi
-il 1. da schan. 1972 (A la fin dal DO, disposiziuns finalas e transitoricas dal titel X;
+Versiun tenor la cifra II art. 1 cifra 1 da la LF dals 25 da zer. 1971, en vigur dapi
+il 1. da schan. 1972 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X;
 AS 1971 1465; BBl 1967 II 241).
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 19 da dec. 2008 (Protecziun
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 19 da dec. 2008 (protecziun
 da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013
 (AS 2011 725; BBl 2006 7001).
 
@@ -733,16 +734,16 @@ b.
 
 ha dà sia decleraziun sin in stan da fiera u d’exposiziun.
 
-Integrà tras la cifra I da la LF dals 5 d’oct.1990, en vigur dapi il 1. da fan. 1991
+Integrà tras la cifra I da la LF dals 5 d’oct. 1990, en vigur dapi il 1. da fan. 1991
 (AS 1991 846; BBl 1986 II 354).
-Integrà tras la cifra I da la LF dals 5 d’oct.1990, en vigur dapi il 1. da fan. 1991
+Integrà tras la cifra I da la LF dals 5 d’oct. 1990, en vigur dapi il 1. da fan. 1991
 (AS 1991 846; BBl 1986 II 354).
-Versiun tenor la cifra I da la LF dals 18 da zercl. 1993, en vigur dapi il 1. da schan. 1994
+Versiun tenor la cifra I da la LF dals 18 da zer. 1993, en vigur dapi il 1. da schan. 1994
 (AS 1993 3120; BBl 1993 I 805).
-Integrà tras la cifra I da la LF dals 19 da zercl. 2015 (Revisiun dal dretg da revocaziun),
-en vigur dapi il 1. da schan. 2016 (AS 2015 4107; BBl 2014 921 2993).
-Integrà tras la cifra I da la LF dals 5 d’oct.1990 (AS 1991 846; BBl 1986 II 354). Versiun
-tenor la cifra I da la LF dals 18 da zercl. 1993, en vigur dapi il 1. da schan. 1994 (AS 1993
+Integrà tras la cifra I da la LF dals 19 da zer. 2015 (revisiun dal dretg da revocaziun), en
+vigur dapi il 1. da schan. 2016 (AS 2015 4107; BBl 2014 921 2993).
+Integrà tras la cifra I da la LF dals 5 d’oct. 1990 (AS 1991 846; BBl 1986 II 354). Versiun
+tenor la cifra I da la LF dals 18 da zer. 1993, en vigur dapi il 1. da schan. 1994 (AS 1993
 3120; BBl 1993 I 805).
 
 11
@@ -808,22 +809,22 @@ dal termin da revocaziun.19
 
 12
 
-Integrà tras la cifra I da la LF dals 5 d’oct.1990 (AS 1991 846; BBl 1986 II 354). Versiun
-tenor la cifra I da la LF dals 18 da zercl. 1993, en vigur dapi il 1. da schan. 1994 (AS 1993
+Integrà tras la cifra I da la LF dals 5 d’oct. 1990 (AS 1991 846; BBl 1986 II 354). Versiun
+tenor la cifra I da la LF dals 18 da zer. 1993, en vigur dapi il 1. da schan. 1994 (AS 1993
 3120; BBl 1993 I 805).
-Versiun tenor la cifra I da la LF dals 19 da zercl. 2015 (Revisiun dal dretg da revocaziun),
-en vigur dapi il 1. da schan. 2016 (AS 2015 4107; BBl 2014 921 2993).
-Versiun tenor la cifra I da la LF dals 19 da zercl. 2015 (Revisiun dal dretg da revocaziun),
-en vigur dapi il 1. da schan. 2016 (AS 2015 4107; BBl 2014 921 2993).
-Integrà tras la cifra I da la LF dals 5 d’oct.1990 (AS 1991 846; BBl 1986 II 354). Versiun
-tenor la cifra I da la LF dals 18 da zercl. 1993, en vigur dapi il 1. da schan. 1994 (AS 1993
+Versiun tenor la cifra I da la LF dals 19 da zer. 2015 (revisiun dal dretg da revocaziun), en
+vigur dapi il 1. da schan. 2016 (AS 2015 4107; BBl 2014 921 2993).
+Versiun tenor la cifra I da la LF dals 19 da zer. 2015 (revisiun dal dretg da revocaziun), en
+vigur dapi il 1. da schan. 2016 (AS 2015 4107; BBl 2014 921 2993).
+Integrà tras la cifra I da la LF dals 5 d’oct. 1990 (AS 1991 846; BBl 1986 II 354). Versiun
+tenor la cifra I da la LF dals 18 da zer. 1993, en vigur dapi il 1. da schan. 1994 (AS 1993
 3120; BBl 1993 I 805).
-Versiun tenor la cifra I da la LF dals 19 da zercl. 2015 (Revisiun dal dretg da revocaziun),
-en vigur dapi il 1. da schan. 2016 (AS 2015 4107; BBl 2014 921 2993).
-Versiun tenor la cifra I da la LF dals 19 da zercl. 2015 (Revisiun dal dretg da revocaziun),
-en vigur dapi il 1. da schan. 2016 (AS 2015 4107; BBl 2014 921 2993).
-Versiun tenor la cifra I da la LF dals 19 da zercl. 2015 (Revisiun dal dretg da revocaziun),
-en vigur dapi il 1. da schan. 2016 (AS 2015 4107; BBl 2014 921 2993).
+Versiun tenor la cifra I da la LF dals 19 da zer. 2015 (revisiun dal dretg da revocaziun), en
+vigur dapi il 1. da schan. 2016 (AS 2015 4107; BBl 2014 921 2993).
+Versiun tenor la cifra I da la LF dals 19 da zer. 2015 (revisiun dal dretg da revocaziun), en
+vigur dapi il 1. da schan. 2016 (AS 2015 4107; BBl 2014 921 2993).
+Versiun tenor la cifra I da la LF dals 19 da zer. 2015 (revisiun dal dretg da revocaziun), en
+vigur dapi il 1. da schan. 2016 (AS 2015 4107; BBl 2014 921 2993).
 
 Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
@@ -853,14 +854,16 @@ A. Responsabladad en general
 I. Premissas da
 la responsabladad
 
-1 Tgi che fa donn ad in’autra persuna, saja quai cun intenziun u per
+1 Tgi
+
+che fa donn ad in’autra persuna illegalmain, saja quai cun
+intenziun u per negligientscha, è obligà d’indemnisar quest donn.
 
 II. Fixaziun
 dal donn
 
 1 Tgi che pretenda l’indemnisaziun d’in donn, sto cumprovar quel.
 
-negligientscha, è obligà d’indemnisar quest donn.
 2 Er tgi che chaschuna intenziunadamain donn ad in’autra persuna en
 
 ina moda che cuntrafa a la buna morala, è obligà d’indemnisar quest
@@ -881,12 +884,12 @@ er sch’els surpassan la valur da l’animal.22
 
 22
 
-Integrà tras la cifra I da la LF dals 5 d’oct.1990, en vigur dapi il 1. da fan. 1991
+Integrà tras la cifra I da la LF dals 5 d’oct. 1990, en vigur dapi il 1. da fan. 1991
 (AS 1991 846; BBl 1986 II 354).
-Integrà tras la cifra I da la LF dals 5 d’oct.1990 (AS 1991 846; BBl 1986 II 354). Abolì
-per il 1. da schan. 2001 tras la cifra 5 da l’agiunta tar la LF dals 24 da mars 2000 davart la
-cumpetenza en chaussas civilas (AS 2000 2355, BBl 1999 2829).
-Integrà tras la cifra II da la LF dals 4 d’oct.2002 (Artitgel da princip concernent animals),
+Integrà tras la cifra I da la LF dals 5 d’oct. 1990 (AS 1991 846; BBl 1986 II 354). Abolì
+tras la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en
+chaussas civilas, cun effect dapi il 1. da schan. 2001 (AS 2000 2355, BBl 1999 2829).
+Integrà tras la cifra II da la LF dals 4 d’oct. 2002 (artitgel da princip concernent animals),
 en vigur dapi il 1. d’avrigl 2003 (AS 2003 463; BBl 2002 4164 5806).
 
 13
@@ -953,7 +956,7 @@ sura corporala
 
 14
 
-Integrà tras la cifra II da la LF dals 4 d’oct.2002 (Artitgel da princip concernent animals),
+Integrà tras la cifra II da la LF dals 4 d’oct. 2002 (artitgel da princip concernent animals),
 en vigur dapi il 1. d’avrigl 2003 (AS 2003 463; BBl 2002 4164 5806).
 
 Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
@@ -1009,7 +1012,6 @@ Art. 51
 2. En cas
 da differents
 motivs giuridics
-
 24
 25
 
@@ -1017,8 +1019,8 @@ motivs giuridics
 
 persuna donnegiada per differents motivs giuridics, saja quai pervia
 
-Abolì per il 1. da mars 1945 tras l’art. 21 al. 1 da la LF dals 30 da sett. 1943 davart la
-concurrenza illoiala [BS 2 951].
+Abolì tras l’art. 21 al. 1 da la LF dals 30 da sett. 1943 davart la concurrenza illoiala, cun
+effect dapi il1. da mars 1945 [BS 2 951].
 Versiun tenor la cifra II 1 da la LF dals 16 da dec. 1983, en vigur dapi il 1. da fan. 1985
 (AS 1984 778; BBl 1982 II 636).
 
@@ -1145,11 +1147,11 @@ chaussa resta resalvà.
 
 27
 
-Versiun tenor la cifra II art. 1 cifra 2 da la LF dals 25 da zercl. 1971, en vigur dapi
-il 1. da schan. 1972 (A la fin dal DO, disposiziuns finalas e transitoricas dal titel X;
+Versiun tenor la cifra II art. 1 cifra 2 da la LF dals 25 da zer. 1971, en vigur dapi
+il 1. da schan. 1972 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X;
 AS 1971 1465; BBl 1967 II 241).
-Abolì tras l’art. 27 cifra 3 da la L da chatscha dals 20 da zercl. 1986
-(AS 1988 506, BBl 1983 II 1197).
+Abolì tras l’art. 27 cifra 3 da la L da chatscha dals 20 da zer. 1986 (AS 1988 506, BBl
+1983 II 1197).
 
 17
 
@@ -1212,12 +1214,12 @@ act illegal è surannà.
 
 18
 
-Integrà tras la cifra 2 da l’agiunta tar la LF dals 19 da dec. 2003 davart la signatura
-electronica (AS 2004 5085; BBl 2001 5679). Versiun tenor la cifra II 4 da l’agiunta tar la
+Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da dec. 2003 davart la signatura
+electronica (AS 2004 5085; BBl 2001 5679). Versiun tenor la cifra II 4 da l’agiunta da la
 LF dals 18 da mars 2016 davart la signatura electronica, en vigur dapi il 1. da schan. 2017
 (AS 2016 4651; BBl 2014 1001).
 SR 943.03
-Versiun tenor la cifra 2 da l’agiunta tar la LF dals 19 da dec. 2003 davart la signatura
+Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da dec. 2003 davart la signatura
 electronica, en vigur dapi il 1. da schan. 2005 (AS 2004 5085, BBl 2001 5679).
 
 Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
@@ -1278,7 +1280,7 @@ survegnì il pajament n’è cumprovadamain betg pli enritgida il mument
 che la restituziun vegn pretendida, nun ch’ella haja dà davent l’enritgiment en mala fai u haja tuttina stuì quintar da stuair restituir il
 pajament.
 
-Versiun tenor la cifra 2 da l’agiunta tar la LF dals 19 da dec. 2003 davart la signatura
+Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da dec. 2003 davart la signatura
 electronica, en vigur dapi il 1. da schan. 2005 (AS 2004 5085; BBl 2001 5679).
 
 19
@@ -1556,7 +1558,7 @@ prestaziun uschè ditg, fin che la cuntraprestaziun è garantida en sia
 favur.
 
 Concernent il termin legal dal dretg federal e concernent ils termins che vegnan fixads
-da las autoritads confurm al dretg federal ha la sonda oz il medem status sco in firà renconuschì (Art. 1 da la LF dals 21 da zercl. 1963 davart il curs dals termins las sondas;
+da las autoritads confurm al dretg federal ha la sonda oz il medem status sco in firà renconuschì (art. 1 da la LF dals 21 da zer. 1963 davart il curs dals termins las sondas;
 SR 173.110.3).
 
 23
@@ -1629,7 +1631,7 @@ che porscha la garanzia la pli pitschna al creditur.
 
 24
 
-Versiun tenor la cifra 2 da l’agiunta tar la LF dals 22 da dec. 1999 davart l’unitad
+Versiun tenor la cifra 2 da l’agiunta da la LF dals 22 da dec. 1999 davart l’unitad
 monetara ed ils meds da pajament, en vigur dapi il 1. da matg 2000 (AS 2000 1144;
 BBl 1999 7258).
 
@@ -1709,7 +1711,7 @@ da sia obligaziun.
 2 Il lieu dal deposit sto vegnir fixà dal derschader. Rauba po dentant er
 vegnir depositada en in magasin senza ina disposiziun giudiziala.34
 
-Versiun tenor la cifra 5 da l’agiunta tar la LF dals 24 da mars 2000 davart la cumpetenza
+Versiun tenor la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza
 en chaussas civilas, en vigur dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
 
 25
@@ -1844,7 +1846,7 @@ d’assicuranza.
 
 SR 281.1
 SR 272
-Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 da dec. 2008,
+Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008,
 en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
 
 27
@@ -1914,8 +1916,8 @@ il temp da retard.
 
 28
 
-Versiun tenor la cifra II art. 1 cifra 3 da la LF dals 25 da zercl. 1971, en vigur dapi
-il 1. da schan. 1972 (A la fin dal DO, disposiziuns finalas e transitoricas dal titel X;
+Versiun tenor la cifra II art. 1 cifra 3 da la LF dals 25 da zer. 1971, en vigur dapi
+il 1. da schan. 1972 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X;
 AS 1971 1465; BBl 1967 II 241).
 
 Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
@@ -2320,8 +2322,8 @@ accessorics
 Cun la pretensiun principala suranneschan er ils tschains che resultan
 tras questa pretensiun ed ils auters dretgs accessorics.
 
-Versiun tenor la cifra II art. 1 cifra 4 da la LF dals 25 da zercl. 1971, en vigur dapi
-il 1. da schan. 1972 (A la fin dal DO, disposiziuns finalas e transitoricas dal titel X;
+Versiun tenor la cifra II art. 1 cifra 4 da la LF dals 25 da zer. 1971, en vigur dapi
+il 1. da schan. 1972 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X;
 AS 1971 1465; BBl 1967 II 241).
 
 Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
@@ -2388,17 +2390,17 @@ intervenziun en cas da concurs u tras ina citaziun ad in’emprova da mediaziun 
 
 44
 
-Versiun tenor la cifra 1 da l’agiunta tar la LF dals 20 da mars 2015 (Mantegniment dals
+Versiun tenor la cifra 1 da l’agiunta da la LF dals 20 da mars 2015 (mantegniment dals
 uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 19 da dec. 2008 (Protecziun
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 19 da dec. 2008 (protecziun
 da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013
 (AS 2011 725; BBl 2006 7001).
-Integrà tras la cifra 11 da l’agiunta tar la L da partenadi dals 18 da zercl. 2004, en vigur
-dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
-Versiun tenor la cifra II art. 1 cifra 5 da la LF dals 25 da zercl. 1971, en vigur dapi
-il 1. da schan. 1972 (A la fin dal DO, disposiziuns finalas e transitoricas dal titel X;
+Integrà tras la cifra 11 da l’agiunta da la L da partenadi dals 18 da zer. 2004, en vigur dapi
+il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
+Versiun tenor la cifra II art. 1 cifra 5 da la LF dals 25 da zer. 1971, en vigur dapi
+il 1. da schan. 1972 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X;
 AS 1971 1465; BBl 1967 II 241).
-Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 da dec. 2008,
+Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008,
 en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
 
 35
@@ -2456,30 +2458,29 @@ VI. Surannaziun
 en cas da dretg
 da pegn movibel
 
-Tras l’existenza d’in dretg da pegn movibel na vegn la surannaziun
-d’ina pretensiun betg exclusa. Sch’ella cumenza, n’impedescha quai
-betg il creditur da far valair il dretg da pegn.
-Art. 141
-
-VII. Renunzia a
-la surannaziun
-
 45
 46
 
 36
 
-1 I na po betg vegnir renunzià ordavant a la surannaziun.
+Tras l’existenza d’in dretg da pegn movibel na vegn la surannaziun
+d’ina pretensiun betg exclusa. Sch’ella cumenza, n’impedescha quai
+betg il creditur da far valair il dretg da pegn.
 
-Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 da dec. 2008,
+Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008,
 en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-Abolì tras la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 da dec. 2008, en vigur
-dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+Abolì tras la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun
+effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
 
 Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
 
+Art. 141
+VII. Renunzia a
+la surannaziun
+
+1 I na po betg vegnir renunzià ordavant a la surannaziun.
 2 La renunzia d’in debitur solidaric na po betg vegnir opponida cunter
 
 ils ulteriurs debiturs solidarics.
@@ -2536,19 +2537,19 @@ d’in debitur
 
 In debitur solidaric na po, uschenavant che quai n’è betg fixà autramain, betg engrevgiar la situaziun dals auters cun ses act persunal.
 
-2. Extincziun dal
-debit solidaric
-
-1 Uschenavant ch’in debitur solidaric ha cuntentà il creditur tras paja-
-
-Art. 147
-ment u tras scuntrada, èn deliberads er ils auters.
 37
 
 220
 
 Dretg d’obligaziuns
 
+Art. 147
+2. Extincziun dal
+debit solidaric
+
+1 Uschenavant ch’in debitur solidaric ha cuntentà il creditur tras paja-
+
+ment u tras scuntrada, èn deliberads er ils auters.
 2 Sch’in debitur solidaric vegn deliberà senza ch’il creditur saja vegnì
 
 cuntentà, ha la deliberaziun ses effect vers ils auters mo uschenavant
@@ -2603,20 +2604,20 @@ A. Cundiziun
 suspensiva
 I. En general
 
+38
+
 1 In contract sto vegnir resguardà sco cundiziunà, sche sia obligaziun
 
 vegn fatga dependenta dal fatg ch’in eveniment intschert entria.
-2 Per il cumenzament da l’effect è decisiv il mument che la cundiziun
-
-vegn ademplida, premess ch’i na stoppia betg vegnir concludì che las
-partidas hajan in’autra intenziun.
-
-38
 
 Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
 
+2 Per il cumenzament da l’effect è decisiv il mument che la cundiziun
+
+vegn ademplida, premess ch’i na stoppia betg vegnir concludì che las
+partidas hajan in’autra intenziun.
 Art. 152
 II. Durant che
 las cundiziuns
@@ -2675,7 +2676,6 @@ III. Cundiziuns
 scumandadas
 
 Sch’ina cundiziun vegn fixada cun l’intenziun da promover in act illegal u immoral u ina omissiun illegala u immorala, è il dretg cundiziunà nunvalaivel.
-
 39
 
 220
@@ -2743,9 +2743,9 @@ da vart dal debitur.
 
 40
 
-Abolì per il 1. da schan. 1972 tras la cifra II art. 6 cifra 1 da la LF dals 25 da zercl. 1971
-(A la fin dal DO, disposiziuns finalas e transitoricas dal titel X; AS 1971 1465;
-BBl 1967 II 241).
+Abolì tras la cifra II art. 6 cifra 1 da la LF dals 25 da zer. 1971, cun effect dapi il
+1. da schan. 1972 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X; AS 1971
+1465; BBl 1967 II 241).
 
 Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
@@ -2815,8 +2815,8 @@ Sche la lescha u sch’ina sentenzia giudiziala fixescha ch’ina pretensiun veg
 vers terzas persunas, senza che quai basegnia ina furma speziala u er
 mo ina decleraziun da voluntad dal creditur vertent.
 
-Abolì per il 1. da schan. 2003 tras la cifra II 1 da l’agiunta 2 tar la LF dals
-23 da mars 2001 davart credits da consum (AS 2002 3846; BBl 1999 3155).
+Abolì tras la cifra II 1 da l’agiunta 2 da la LF dals 23 da mars 2001 davart credits da
+consum, cun effect dapi il 1. da schan. 2003 (AS 2002 3846; BBl 1999 3155).
 
 41
 
@@ -3076,16 +3076,16 @@ Las disposiziuns spezialas che concernan la surpigliada dal debit tar la
 partiziun d’ierta e tar l’alienaziun da bains immobigliars impegnads
 restan resalvadas.
 
-Versiun tenor la cifra 2 da l’agiunta tar la L dals 3 d’oct.2003 davart la fusiun, en vigur
+Versiun tenor la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun, en vigur
 dapi il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
 SR 221.301
-Versiun tenor la cifra 2 da l’agiunta tar la L dals 3 d’oct.2003 davart la fusiun
+Versiun tenor la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun
 (AS 2004 2617; BBl 2000 4337). Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005
-(Dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il
-dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008
+(dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg
+dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-Abolì tras la cifra 2 da l’agiunta tar la L dals 3 d’oct.2003 davart la fusiun, en vigur dapi il
-1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
+Abolì tras la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun, cun effect dapi
+il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
 
 45
 
@@ -3297,7 +3297,7 @@ la restituziun dal pretsch pajà inclusiv tschains, dal qual èn
 vegnids deducids ils fritgs ch’el ha racoltà u ha negligì da
 racoltar e las ulteriuras utilisaziuns;
 
-Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 da dec. 2008,
+Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008,
 en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
 SR 272
 
@@ -3367,8 +3367,8 @@ garantidas sco er che la chaussa n’haja betg mancanzas materialas u
 giuridicas che aboleschan sia valur u sia abilitad per il diever previs
 ubain che reduceschan quellas considerablamain.
 
-Integrà tras l’art. 32 cifra 2 da la LF dals 20 da zercl. 2003 davart il transferiment da bains
-culturals, en vigur dapi il 1. da zercl. 2005 (AS 2005 1869; BBl 2002 535).
+Integrà tras l’art. 32 cifra 2 da la LF dals 20 da zer. 2003 davart il transferiment da bains
+culturals, en vigur dapi il 1. da zer. 2005 (AS 2005 1869; BBl 2002 535).
 SR 444.1
 
 49
@@ -3646,7 +3646,7 @@ ina cunvegna u ina isanza cuntraria.
 
 58
 
-Versiun tenor la cifra I da la LF dals 16 da mars 2012 (Termins da surannaziun dals
+Versiun tenor la cifra I da la LF dals 16 da mars 2012 (termins da surannaziun dals
 dretgs da garanzia; prolungaziun e coordinaziun), en vigur dapi il 1. da schan. 2013
 (AS 2012 5415; BBl 2011 2889 3903).
 SR 444.1
@@ -3785,20 +3785,20 @@ precumpra
 
 vegn vendì, sco er tar mintga auter act giuridic che correspunda economicamain ad ina vendita (cas da precumpra).
 
-Versiun tenor la cifra II da la LF dals 4 d’oct.1991 davart la revisiun parziala dal Cudesch
-civil svizzer (Dretgs reals immobigliars) e dal Dretg d’obligaziuns (Cumpra da bains
+Versiun tenor la cifra II da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch
+civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains
 immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
-Versiun tenor la cifra II da la LF dals 4 d’oct.1991 davart la revisiun parziala dal Cudesch
-civil svizzer (Dretgs reals immobigliars) e dal Dretg d’obligaziuns (Cumpra da bains
+Versiun tenor la cifra II da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch
+civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains
 immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
-Integrà tras la cifra II da la LF dals 4 d’oct.1991 davart la revisiun parziala dal Cudesch
-civil svizzer (Dretgs reals immobigliars) e dal Dretg d’obligaziuns (Cumpra da bains
+Integrà tras la cifra II da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch
+civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains
 immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
-Integrà tras la cifra II da la LF dals 4 d’oct.1991 davart la revisiun parziala dal Cudesch
-civil svizzer (Dretgs reals immobigliars) e dal Dretg d’obligaziuns (Cumpra da bains
+Integrà tras la cifra II da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch
+civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains
 immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
-Integrà tras la cifra II da la LF dals 4 d’oct.1991 davart la revisiun parziala dal Cudesch
-civil svizzer (Dretgs reals immobigliars) e dal Dretg d’obligaziuns (Cumpra da bains
+Integrà tras la cifra II da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch
+civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains
 immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
 
 55
@@ -3866,13 +3866,13 @@ agriculs
 Per l’alienaziun da bains immobigliars agriculs vala ultra da quai la
 Lescha federala dals 4 d’october 199167 davart il dretg funsil puril.
 
-Integrà tras la cifra II da la LF dals 4 d’oct.1991 davart la revisiun parziala dal Cudesch
-civil svizzer (Dretgs reals immobigliars) e dal Dretg d’obligaziuns (Cumpra da bains
+Integrà tras la cifra II da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch
+civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains
 immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
-Integrà tras la cifra II da la LF dals 4 d’oct.1991 davart la revisiun parziala dal Cudesch
-civil svizzer (Dretgs reals immobigliars) e dal Dretg d’obligaziuns (Cumpra da bains
+Integrà tras la cifra II da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch
+civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains
 immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
-Versiun tenor l’art. 92 cifra 2 da la LF dals 4 d’oct.1991 davart il dretg funsil puril,
+Versiun tenor l’art. 92 cifra 2 da la LF dals 4 d’oct. 1991 davart il dretg funsil puril,
 en vigur dapi il 1. da schan. 1994 (AS 1993 1410; BBl 1988 III 953).
 SR 211.412.11
 
@@ -3989,17 +3989,17 @@ Art. 226f –226k71
 
 58
 
-Abolì per il 1. da schan. 1963 tras la cifra I da la LF dals 23 da mars 1962
+Abolì tras la cifra I da la LF dals 23 da mars 1962, cun effect dapi il 1. da schan. 1963
 (AS 1962 1047; BBl 1960 I 523).
 Integrà tras la cifra I da la LF dals 23 da mars 1962 (AS 1962 1047; BBl 1960 I 523).
-Abolì per il 1. da schan. 2003 tras la cifra II 1 da l’agiunta 2 tar la LF dals
-23 da mars 2001 davart credits da consum (AS 2002 3846; BBl 1999 3155).
+Abolì tras la cifra II 1 da l’agiunta 2 da la LF dals 23 da mars 2001 davart credits da
+consum, cun effect dapi il 1. da schan. 2003 (AS 2002 3846; BBl 1999 3155).
 Integrà tras la cifra I da la LF dals 23 da mars 1962 (AS 1962 1047; BBl 1960 I 523).
-Abolì per il 1. da fanader 1991 tras la cifra I da la LF dals 14 da dec. 1990 (AS 1991 974;
-BBl 1989 III 1233, 1990 I 120).
+Abolì tras la cifra I da la LF dals 14 da dec. 1990, cun effect dapi il 1. da fan. 1991
+(AS 1991 974; BBl 1989 III 1233, 1990 I 120).
 Integrà tras la cifra I da la LF dals 23 da mars 1962 (AS 1962 1047; BBl 1960 I 523).
-Abolì per il 1. da schan. 2003 tras la cifra II 1 da l’agiunta 2 tar la LF dals
-23 da mars 2001 davart credits da consum (AS 2002 3846; BBl 1999 3155).
+Abolì tras la cifra II 1 da l’agiunta 2 da la LF dals 23 da mars 2001 davart credits da
+consum, cun effect dapi il 1. da schan. 2003 (AS 2002 3846; BBl 1999 3155).
 
 Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
@@ -4046,19 +4046,19 @@ l’autoritad da surveglianza, en ils auters cas tar il derschader.
 76
 
 Integrà tras la cifra I da la LF dals 23 da mars 1962 (AS 1962 1047; BBl 1960 I 523).
-Abolì per il 1. da schan. 2003 tras la cifra 5 da l’agiunta tar la LF dals 24 da mars 2000
-davart la cumpetenza en chaussas civilas (AS 2000 2355; BBl 1999 2829).
+Abolì tras la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en
+chaussas civilas, cun effect dapi il 1. da schan. 2003 (AS 2000 2355; BBl 1999 2829).
 Integrà tras la cifra I da la LF dals 23 da mars 1962 (AS 1962 1047; BBl 1960 I 523).
-Abolì per il 1. da schan. 2003 tras la cifra II 1 da l’agiunta 2 tar la LF dals
-23 da mars 2001 davart credits da consum (AS 2002 3846; BBl 1999 3155).
-Abolì per il 1. da schan. 1963 tras la cifra I da la LF dals 23 da mars 1962 (AS 1962 1047;
-BBl 1960 I 523).
+Abolì tras la cifra II 1 da l’agiunta 2 da la LF dals 23 da mars 2001 davart credits da
+consum, cun effect dapi il 1. da schan. 2003 (AS 2002 3846; BBl 1999 3155).
+Abolì tras la cifra I da la LF dals 23 da mars 1962, cun effect dapi il 1. da schan. 1963
+(AS 1962 1047; BBl 1960 I 523).
 Integrà tras la cifra I da la LF dals 23 da mars 1962 (AS 1962 1047; BBl 1960 I 523).
-Abolì tras la cifra I da la LF dals 13 da dec. 2013 (Aboliziun da las disposiziuns davart il
-contract da pajament anticipà), en vigur dapi il 1. da fan. 2014 (AS 2014 869; BBl 2013
+Abolì tras la cifra I da la LF dals 13 da dec. 2013 (aboliziun da las disposiziuns davart il
+contract da pajament anticipà), cun effect dapi il 1. da fan. 2014 (AS 2014 869; BBl 2013
 4631 5793).
-Abolì tras la cifra I da la LF dals 13 da dec. 2013 (Aboliziun da las disposiziuns davart il
-contract da pajament anticipà), en vigur dapi il 1. da fan. 2014 (AS 2014 869;
+Abolì tras la cifra I da la LF dals 13 da dec. 2013 (aboliziun da las disposiziuns davart il
+contract da pajament anticipà), cun effect dapi il 1. da fan. 2014 (AS 2014 869;
 BBl 2013 4631 5793).
 
 59
@@ -4248,11 +4248,11 @@ l’acceptaziun
 Tgi che surdat insatge ad in’autra persuna cun l’intent da far ina donaziun po da tut temp revocar sia decisiun, uschè ditg che la donaziun
 n’è anc betg vegnida acceptada dal donatari, e quai er sch’el ha effectivamain separà la donaziun da sia facultad.
 
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 19 da dec. 2008 (Protecziun
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 19 da dec. 2008 (protecziun
 da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013
 (AS 2011 725; BBl 2006 7001).
-Abolì tras la cifra 10 da l’agiunta tar la LF dals 19 da dec. 2008 (Protecziun da creschids,
-dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725;
+Abolì tras la cifra 10 da l’agiunta da la LF dals 19 da dec. 2008 (protecziun da creschids,
+dretg da persunas e dretg dals uffants), cun effect dapi il 1. da schan. 2013 (AS 2011 725;
 BBl 2006 7001).
 
 Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
@@ -4318,7 +4318,7 @@ enritgì:
 
 79
 
-Versiun tenor la cifra 2 da l’agiunta tar la LF dals 26 da zercl. 1998, en vigur dapi il
+Versiun tenor la cifra 2 da l’agiunta da la LF dals 26 da zer. 1998, en vigur dapi il
 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
 
 63
@@ -4451,7 +4451,7 @@ connex in’obligaziun vers il locatur ubain vers ina terza persuna che
 na stat betg en ina relaziun directa cun il diever da la chaussa da locaziun.
 
 Versiun tenor la cifra I da la LF dals 15 da dec. 1989, en vigur dapi il 1. da fan. 1990
-(AS 1990 802; BBl 1985 I 1389). Vesair er l’art. 5 da las disposiziuns finalas tar ils titels
+(AS 1990 802; BBl 1985 I 1389). Guardar er l’art. 5 da las disposiziuns finalas dals titels
 VIII ed VIIIbis a la fin dal DO.
 
 65
@@ -4893,7 +4893,7 @@ en cas d’ina autra chaussa: desdir la relaziun da locaziun
 observond il termin legal per la proxima data legala, sch’il
 contract na permetta betg d’al schliar pli baud.
 
-Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 da dec. 2008,
+Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008,
 en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
 SR 272
 
@@ -5186,9 +5186,9 @@ nunvalaivla
 La desditga è nunvalaivla, sch’ella na correspunda betg als artitgels
 266l–266n.
 
-Integrà tras la cifra 11 da l’agiunta tar la L da partenadi dals 18 da zercl. 2004, en vigur
-dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
-Versiun tenor la cifra 11 da l’agiunta tar la L da partenadi dals 18 da zercl. 2004, en vigur
+Integrà tras la cifra 11 da l’agiunta da la L da partenadi dals 18 da zer. 2004, en vigur dapi
+il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
+Versiun tenor la cifra 11 da l’agiunta da la L da partenadi dals 18 da zer. 2004, en vigur
 dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
 
 75
@@ -5260,20 +5260,20 @@ il dretg da retenziun dal locatur.
 en possess dal locatari na tutgan betg a quel, extingua ses dretg da
 retenziun vi da questas chaussas, sch’el na desdi betg il contract da
 locaziun sin il proxim termin ch’è pussaivel.
-Art. 268b
-III. Far valair
-il dretg
 
 76
-
-1 Sch’il locatari vul ir davent u manar davent las chaussas che sa
-
-chattan en las localitads prendidas en locaziun, po il locatur retegnair
 
 Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
 
+Art. 268b
+III. Far valair
+il dretg
+
+1 Sch’il locatari vul ir davent u manar davent las chaussas che sa
+
+chattan en las localitads prendidas en locaziun, po il locatur retegnair
 cun agid da l’uffizi cumpetent uschè blers objects sco quai ch’igl è
 necessari per cuvrir sia pretensiun.
 2 Objects ch’èn vegnids manads davent zuppadamain u cun forza pon
@@ -5329,6 +5329,12 @@ na surpassan betg la dimensiun che vegn recumandada en ils
 contracts generals da las federaziuns da locaturs sco er da
 locataris u d’organisaziuns che fan valair interess sumegliants.
 
+77
+
+220
+
+Dretg d’obligaziuns
+
 Art. 269b
 B. Tschains
 da locaziun
@@ -5336,14 +5342,8 @@ indexads
 
 La cunvegna ch’il tschains da locaziun stoppia vegnir adattà ad in index è mo valaivla, sch’il contract da locaziun è vegnì fatg per almain 5
 onns e sche l’index naziunal dals pretschs da consum è previs sco index.
-
-77
-
-220
-
-Dretg d’obligaziuns
-
 Art. 269c
+
 C. Tschains
 da locaziun
 graduads
@@ -5405,6 +5405,8 @@ reducziun
 1. Tschains da
 locaziun inizial
 
+78
+
 1 Il locatari po contestar il tschains da locaziun inizial sco abusiv tar
 
 l’autoritad da mediaziun e quai entaifer 30 dis dapi la surpigliada da la
@@ -5415,7 +5417,11 @@ a.
 el è stà sfurzà da far il contract da locaziun pervia d’ina situaziun d’urgenza persunala u famigliara ubain pervia da las relaziuns sin il martgà local da localitads d’abitar e da fatschenta;
 u
 
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
 b.
+
+220
 
 il locatur ha – cumpareglià cun l’anteriur tschains da locaziun
 – augmentà considerablamain il tschains da locaziun inizial
@@ -5425,13 +5431,6 @@ per la medema chaussa.
 
 da duvrar per lur territori u per ina part da quel il formular tenor
 l’artitgel 269d per far in nov contract da locaziun.
-
-78
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 270a
 2. Durant la
 locaziun
@@ -5473,8 +5472,14 @@ Cun resalva da la contestaziun dal tschains da locaziun inizial po ina
 partida mo far valair davant l’autoritad da mediaziun che l’augment u
 che la reducziun dal tschains da locaziun che vegn pretendì da l’autra
 partida na saja betg giustifitgà tras ina midada correspundenta da l’index.
-Art. 270d
 
+79
+
+220
+
+Dretg d’obligaziuns
+
+Art. 270d
 IV. Contestaziun
 da tschains da
 locaziun
@@ -5499,12 +5504,6 @@ b.
 
 durant la procedura giudiziala, cun resalva da mesiras preventivas dal derschader.
 
-79
-
-220
-
-Dretg d’obligaziuns
-
 Terz chapitel: Protecziun cunter la desditga abusiva en cas
 d’ina locaziun da localitads d’abitar e da fatschenta
 Art. 271
@@ -5523,6 +5522,9 @@ il locatur
 
 partida.
 Art. 271a
+
+80
+
 nunziada:
 a.
 
@@ -5553,10 +5555,16 @@ connex cun la relaziun da locaziun, ed en la quala il locatur:
 2. ha retratg u reducì considerablamain sia pretensiun u ses
 plant;
 3. ha renunzià d’appellar al derschader;
-4. ha concludì in’enclegientscha u è sa cunvegnì autramain
-cun il locatari;
 
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+4.
 f.
+
+220
+
+ha concludì in’enclegientscha u è sa cunvegnì autramain
+cun il locatari;
 
 pervia da midadas da la situaziun famigliara dal locatari che
 na chaschunan betg dischavantatgs essenzials per il locatur.
@@ -5568,8 +5576,6 @@ pretensiun da la relaziun da locaziun, e quai ordaifer ina procedura da
 mediaziun ubain ordaifer ina procedura giudiziala.
 3 L’alinea 1 literas d ed e n’èn betg applitgablas en cas da desditgas:
 
-80
-
 a.
 
 pervia d’in basegn urgent dal locatur per sasez, per proxims
@@ -5578,10 +5584,6 @@ parents u per quinads;
 b.
 
 pervia da retard dal pajament dal locatari (art. 257d);
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 c.
 
@@ -5643,6 +5645,13 @@ las relaziuns sin il martgà local da localitads d’abitar e da fatschenta.
 
 ritad cumpetenta er, sch’el ha fatg tut il pussaivel ch’ins po pretender
 dad el per impedir la direzza.
+
+81
+
+220
+
+Dretg d’obligaziuns
+
 Art. 272a
 II. Exclusiun da
 la prolungaziun
@@ -5670,12 +5679,6 @@ construcziun u fin che la permissiun necessaria è vegnida concedida.
 2 La prolungaziun è per regla exclusa, sch’il locatur offra al locatari
 
 ina cumpensaziun equivalenta per las localitads d’abitar e da fatschenta.
-81
-
-220
-
-Dretg d’obligaziuns
-
 Art. 272b
 III. Durada da
 la prolungaziun
@@ -5703,6 +5706,8 @@ V. Desditga
 durant la
 prolungaziun
 
+82
+
 Sche la decisiun da prolungaziun u sche la cunvegna da prolungaziun
 na fixescha betg insatge auter, po il locatari desdir la relaziun da
 locaziun sco suonda:
@@ -5716,6 +5721,10 @@ b.
 en cas d’ina prolungaziun per dapli che 1 onn cun in termin da
 3 mais sin in termin legal.
 
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 273
 C. Termins e
 proceduras85
@@ -5727,11 +5736,6 @@ la desditga.
 2 Sch’il locatari vul pretender che la relaziun da locaziun vegnia pro-
 
 lungada, sto el inoltrar la dumonda a l’autoritad da mediaziun:
-
-85
-
-82
-
 a.
 
 en cas d’ina relaziun da locaziun illimitada entaifer 30 dis
@@ -5741,13 +5745,6 @@ b.
 
 en cas d’ina relaziun da locaziun limitada il pli tard 60 dis
 avant la scadenza dal contract.
-
-Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 da dec. 2008,
-en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 3 La dumonda per ina segunda prolungaziun sto il locatari inoltrar a
 
@@ -5778,6 +5775,28 @@ vegnidas concludidas cun tuts dus conjugals.
 partenadis registrads vala la medema regulaziun confurm al
 senn.89
 
+85
+86
+87
+88
+89
+
+Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008,
+en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+SR 272
+Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008,
+en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008,
+en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+Integrà tras la cifra 11 da l’agiunta da la L da partenadi dals 18 da zer. 2004, en vigur dapi
+il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
+
+83
+
+220
+
+Dretg d’obligaziuns
+
 Art. 273b
 E. Sutlocaziun
 
@@ -5801,25 +5820,6 @@ stringentas
 sche quai è previs expressivamain.
 2 Cunvegnas divergentas n’èn betg valaivlas.
 
-86
-87
-88
-89
-
-SR 272
-Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 da dec. 2008,
-en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 da dec. 2008,
-en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-Integrà tras la cifra 11 da l’agiunta tar la L da partenadi dals 18 da zercl. 2004, en vigur
-dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
-
-83
-
-220
-
-Dretg d’obligaziuns
-
 Quart chapitel: …
 Art. 274 –274g 90
 
@@ -5842,10 +5842,25 @@ d’applicaziun
 d’abitar e da
 fatschenta
 
+90
+91
+
+84
+
 Las disposiziuns davart la fittanza da localitads d’abitar e da fatschenta valan er per chaussas che l’affittader surlascha al fittadin per
 l’utilisaziun ensemen cun questas localitads.
-Art. 276a
 
+Abolì tras la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun
+effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+Integrà tras la cifra I da la LF dals 15 da dec. 1989, en vigur dapi il 1. da fan. 1990
+(AS 1990 802; BBl 1985 I 1389). Guardar er l’art. 5 da las disposiziuns finalas dals titels
+VIII ed VIIIbis a la fin dal DO.
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
+Art. 276a
 2. Fittanza
 agricula
 
@@ -5860,32 +5875,11 @@ ziuns davart la fittanza da locals d’abitar e da fatschenta.93
 Art. 277
 B. Inventarisaziun
 
-90
-91
-
-92
-93
-
-84
-
 Sche la fittanza cumpiglia er utensils da lavur, muvel u provisiuns, sto
 mintga partida surdar a l’autra in inventari exact e suttascrit e sa
 participar ad ina stimaziun cuminaivla.
-
-Abolì tras la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 da dec. 2008, en vigur
-dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-Integrà tras la cifra I da la LF dals 15 da dec. 1989, en vigur dapi il 1. da fan. 1990
-(AS 1990 802; BBl 1985 I 1389). Vesair er l’art. 5 da las disposiziuns finalas tar ils titels
-VIII ed VIIIbis a la fin dal DO.
-SR 221.213.2
-Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 da dec. 2008,
-en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 278
+
 C. Obligaziuns
 da l’affittader
 I. Surdada da
@@ -5914,8 +5908,22 @@ Art. 280
 III. Taxas
 e grevezzas
 
+92
+93
+
 L’affittader porta las grevezzas e paja las taxas publicas ch’èn colliadas cun la chaussa.
 
+SR 221.213.2
+Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008,
+en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+
+85
+
+220
+
+Dretg d’obligaziuns
+
+Art. 281
 D. Obligaziuns
 dal fittadin
 I. Pajar il
@@ -5926,7 +5934,6 @@ custs accessorics
 
 1 Il fittadin sto pajar il tschains da fittanza ed eventualmain ils custs
 
-Art. 281
 accessorics per la fin d’in onn da fittanza, il pli tard dentant per la fin
 dal temp da fittanza, sch’i n’è betg vegnì concludì in auter termin u
 sch’in auter termin n’è betg usità al lieu.
@@ -5948,13 +5955,6 @@ ch’i vegnia pajà.
 desdir immediatamain il contract da fittanza, en cas da localitads
 d’abitar e da fatschenta cun in termin d’almain 30 dis per la fin d’in
 mais.
-
-85
-
-220
-
-Dretg d’obligaziuns
-
 Art. 283
 II. Quità,
 resguard
@@ -5995,6 +5995,12 @@ termin d’almain 30 dis per la fin dal mais.
 2 L’affittader da localitads d’abitar u da fatschenta po dentant desdir
 immediatamain il contract da fittanza, sch’il fittadin chaschuna intenziunadamain grond donn a la chaussa.
 
+86
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 286
 III. Obligaziun
 d’annunzia
@@ -6021,12 +6027,6 @@ relocaziun.
 
 prender resguard dals interess dal fittadin tar l’execuziun da talas
 lavurs ed inspecziuns; per eventuals dretgs dal fittadin sin reducziun
-86
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 dal tschains da fittanza u sin indemnisaziun da donns vala il dretg da
 locaziun (art. 259d e 259e) confurm al senn.
 Art. 288
@@ -6080,6 +6080,13 @@ n’è betg desditga.
 cuziun da talas lavurs ed inspecziuns; per eventuals dretgs dal fittadin
 sin reducziun dal tschains da fittanza u sin indemnisaziun da donns
 vala il dretg da locaziun (art. 259d e 259e) confurm al senn.
+
+87
+
+220
+
+Dretg d’obligaziuns
+
 Art. 289a
 II. Tras il fittadin 1 Il fittadin dovra il consentiment en scrit da l’affittader per:
 
@@ -6099,13 +6106,6 @@ riur stadi vegnia restabilì mo, sche quai è vegnì concludì en scrit.
 
 dada tenor l’alinea 1 litera a e sch’il fittadin na restabilescha questa
 midada betg entaifer in termin adequat, po l’affittader desdir immediatamain il contract da fittanza, en cas da localitads d’abitar e da fatschenta cun in termin d’almain 30 dis per la fin d’in mais.
-
-87
-
-220
-
-Dretg d’obligaziuns
-
 Art. 290
 G. Midada
 dal proprietari
@@ -6155,15 +6155,21 @@ J. Transferiment
 da la fittanza sin
 ina terza persuna
 
+88
+
 Per transferir la fittanza da localitads da fatschenta sin ina terza persuna vala l’artitgel 263 confurm al senn.
 
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
+Art. 293
 K. Restituziun
 anticipada da
 la chaussa
 
 1 Sch’il fittadin restituescha la chaussa senza observar il termin da
 
-Art. 293
 desditga, è el deliberà da sias obligaziuns vers l’affittader mo, sch’el
 propona in nov fittadin ch’è acceptabel per l’affittader; il nov fittadin
 sto esser solvent e pront da surpigliar il contract da fittanza per las
@@ -6174,8 +6180,6 @@ relaziun da fittanza finescha u po vegnir terminada tenor contract u
 tenor lescha.
 3 L’affittader sto sa laschar metter a quint quai ch’el:
 
-88
-
 a.
 
 spargna vi d’expensas; e
@@ -6184,10 +6188,6 @@ b.
 
 gudogna u tralascha intenziunadamain da gudagnar duvrond la
 chaussa en autra moda.
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 Art. 294
 L. Scuntrada
@@ -6229,6 +6229,13 @@ ina isanza locala, per la fin d’ina durada da fittanza da 3 mais. Ellas
 pon concluder in termin pli lung ed in’autra data.
 3 Sche las partidas n’observan betg il termin u la data, vala la desditga
 per il proxim termin ch’è pussaivel.
+
+89
+
+220
+
+Dretg d’obligaziuns
+
 Art. 297
 III. Terminaziun
 extraordinaria
@@ -6253,19 +6260,12 @@ scha la relaziun da fittanza cun la decleraziun da concurs.
 l’affittader survegn dentant garanzias suffizientas per il
 tschains da fittanza current e per l’inventari, sto el cuntinuar cun la
 fittanza fin la fin da l’onn da fittanza.
-
-89
-
-220
-
-Dretg d’obligaziuns
-
 Art. 297b
+
 3. Mort
 dal fittadin
 
 Sch’il fittadin mora, pon tant ses ertavels sco er l’affittader – observond il termin legal – desdir il contract sin il proxim termin legal.
-Art. 298
 
 IV. Furma da
 la desditga en
@@ -6275,6 +6275,7 @@ fatschenta
 
 1 L’affittader ed il fittadin da localitads d’abitar e da fatschenta ston
 
+Art. 298
 desdir il contract en scrit.
 2 L’affittader sto desdir cun in formular ch’è approvà dal chantun e
 
@@ -6311,6 +6312,12 @@ pudì evitar cun ina gestiun duida da la chaussa.
 
 – a la fin da la relaziun da fittanza – ina indemnisaziun che cumpiglia
 autras chaussas che la cuvrida d’in eventual donn, èn nunvalaivlas.
+90
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 299a
 II. Examinaziun
 da la chaussa
@@ -6332,17 +6339,9 @@ Art. 299b
 III. Remplazzament d’objects
 inventarisads
 
-90
-
 1 Sche l’inventari è vegnì stimà a chaschun da la surdada da la chaus-
 
-sa, sto il fittadin restituir – a la fin da la relaziun da fittanza – in inven-
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
-tari dal medem gener e da la medema valur da stimaziun u indemnisar
+sa, sto il fittadin restituir – a la fin da la relaziun da fittanza – in inventari dal medem gener e da la medema valur da stimaziun u indemnisar
 la differenza da la valur.
 2 Il fittadin na sto betg indemnisar objects che mancan, sch’el cumpro-
 
@@ -6377,36 +6376,12 @@ betg applitgablas.
 Art. 30194
 Q. Procedura
 
-La procedura sa drizza tenor la Procedura civila95.
-
-R. Fittanza
-ed affittaziun
-da muvel
-I. Dretgs ed
-obligaziuns
-dal fittadin
-
-1 En cas d’ina fittanza e d’ina affittaziun da muvel che n’è betg collia-
-
-Art. 302
-da cun ina fittanza agricula, appartegna il gudogn che resulta tras il
-muvel affittà al fittadin, nun ch’in contract u che l’isanza locala disponia autramain.
-2 Il fittadin sto pavlar e tgirar il muvel sco er pajar a l’affittader in
-
-tschains en daners u al dar ina part dal gudogn.
-Art. 303
-II. Responsabladad
-
 94
 95
 
-1 Sch’il contract u sche l’isanza locala na dispona betg autramain, è il
+La procedura sa drizza tenor la Procedura civila95.
 
-fittadin responsabel per il muvel affittà, nun ch’el possia cumprovar
-ch’el n’haja betg pudì impedir ils donns malgrà in bun quità e malgrà
-ina tgira premurusa.
-
-Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 da dec. 2008,
+Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008,
 en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
 SR 272
 
@@ -6416,6 +6391,29 @@ SR 272
 
 Dretg d’obligaziuns
 
+Art. 302
+R. Fittanza
+ed affittaziun
+da muvel
+I. Dretgs ed
+obligaziuns
+dal fittadin
+
+1 En cas d’ina fittanza e d’ina affittaziun da muvel che n’è betg collia-
+
+da cun ina fittanza agricula, appartegna il gudogn che resulta tras il
+muvel affittà al fittadin, nun ch’in contract u che l’isanza locala disponia autramain.
+2 Il fittadin sto pavlar e tgirar il muvel sco er pajar a l’affittader in
+
+tschains en daners u al dar ina part dal gudogn.
+Art. 303
+II. Responsabladad
+
+1 Sch’il contract u sche l’isanza locala na dispona betg autramain, è il
+
+fittadin responsabel per il muvel affittà, nun ch’el possia cumprovar
+ch’el n’haja betg pudì impedir ils donns malgrà in bun quità e malgrà
+ina tgira premurusa.
 2 Per custs da tgira extraordinaris po il fittadin pretender ina indemni-
 
 saziun da l’affittader, nun ch’el haja chaschunà quests custs per atgna
@@ -6449,9 +6447,16 @@ I. Dretg
 dal diever da
 l’emprestant
 
+92
+
 1 L’emprestant dastga mo far quel diever da la chaussa emprestada che
 resulta tras il contract u, sch’i n’exista nagina cunvegna, quel diever
 che resulta tras la natira da la chaussa u tras sia destinaziun.
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 2 El na dastga betg surlaschar la chaussa ad in’autra persuna per il
 
 diever.
@@ -6470,20 +6475,12 @@ pavlar.
 2 Per anticipaziuns extraordinarias ch’el ha stuì far en l’interess da
 
 l’emprestader, po el pretender ina indemnisaziun.
-
-92
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 308
 III. Responsabladad da plirs
 emprestants
 
 Sche pliras persunas han emprestà cuminaivlamain ina chaussa, èn
 ellas responsablas en moda solidara.
-Art. 309
 
 C. Terminaziun
 I. En cas d’in
@@ -6491,6 +6488,7 @@ diever determinà
 
 1 Sch’i n’è betg vegnida fixada ina durada, terminescha l’emprest per
 
+Art. 309
 il diever, uschespert che l’emprestant ha duvrà la chaussa tenor contract u sche quel temp è scadì, entaifer il qual quest diever avess pudì
 vegnir fatg.
 2 L’emprestader po pretender enavos la chaussa pli baud, sche l’em-
@@ -6511,6 +6509,12 @@ III. Mort da
 l’emprestant
 
 L’emprest per il diever finescha cun la mort da l’emprestant.
+
+93
+
+220
+
+Dretg d’obligaziuns
 
 Segund chapitel: L’emprest da daners
 Art. 312
@@ -6537,13 +6541,7 @@ tschains
 
 1 Sch’il contract na fixescha betg l’autezza dal tschains, sto vegnir
 
-supponì quel tschains ch’è usità il mument ed al lieu, nua che l’em93
-
-220
-
-Dretg d’obligaziuns
-
-prest da daners è vegnì retschavì per la spezia correspundenta d’emprests da daners.
+supponì quel tschains ch’è usità il mument ed al lieu, nua che l’emprest da daners è vegnì retschavì per la spezia correspundenta d’emprests da daners.
 2 Sch’i mancan autras cunvegnas, ston ils tschains fixads vegnir pajads
 
 annualmain.
@@ -6573,6 +6571,13 @@ l’emprestant è daventà insolvent dapi ch’il contract è vegnì fatg.
 
 gia avant ch’il contract è vegnì fatg e sche questa insolvenza è vegnida
 enconuschenta ad el pir pli tard.
+
+94
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 317
 C. Consegna
 da vaglias e da
@@ -6590,16 +6595,10 @@ Art. 318
 D. Temp dal
 rembursament
 
-94
-
 Sch’il contract na fixescha ni ina tscherta data ni in termin da desditga
 e sch’el n’oblighescha betg l’emprestant da rembursar l’emprest da
 daners sin cumond da l’emprestader, sto l’emprestant rembursar
 l’emprest da daners entaifer 6 emnas a partir da l’emprim cumond.
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 Dieschavel titel:96 Il contract da lavur
 Emprim chapitel: Il contract individual da lavur
@@ -6631,30 +6630,10 @@ d’in contract da lavur che sa mussa posteriuramain sco nunvalaivel,
 ston tuttas duas partidas ademplir las obligaziuns che resultan tras la
 relaziun da lavur da medema maniera sco sin basa d’in contract valaivel, fin ch’ina u l’autra partida metta fin a la relaziun da lavur, perquai
 ch’il contract è nunvalaivel.
-Art. 321
-B. Obligaziuns
-dal lavurant
-I. Lavur
-persunala
-
-Il lavurant sto prestar persunalmain la lavur ch’el ha surpiglià tras il
-contract, nun ch’i saja vegnì concludì insatge auter u ch’i resultia insatge auter tras las circumstanzas.
-
-II. Quità e
-fidaivladad
-
-1 Il lavurant sto exequir conscienziusamain la lavur ch’è vegnida sur-
-
-Art. 321a
-dada ad el e sto mantegnair en buna fai ils interess giustifitgads dal patrun.
-2 El sto utilisar en moda cumpetenta las maschinas, ils utensils da la-
-
-vur, ils indrizs ed ils stabiliments tecnics sco er ils vehichels dal patrun
-
 96
 
-Versiun tenor la cifra I da la LF dals 25 da zercl. 1971, en vigur dapi il 1. da schan. 1972
-(AS 1971 1465; BBl 1967 II 241). Vesair er l’art. 7 da las disposiziuns finalas e
+Versiun tenor la cifra I da la LF dals 25 da zer. 1971, en vigur dapi il 1. da schan. 1972
+(AS 1971 1465; BBl 1967 II 241). Guardar er l’art. 7 da las disposiziuns finalas e
 transitoricas dal titel X a la fin dal DO.
 
 95
@@ -6663,6 +6642,25 @@ transitoricas dal titel X a la fin dal DO.
 
 Dretg d’obligaziuns
 
+Art. 321
+B. Obligaziuns
+dal lavurant
+I. Lavur
+persunala
+
+Il lavurant sto prestar persunalmain la lavur ch’el ha surpiglià tras il
+contract, nun ch’i saja vegnì concludì insatge auter u ch’i resultia insatge auter tras las circumstanzas.
+Art. 321a
+
+II. Quità e
+fidaivladad
+
+1 Il lavurant sto exequir conscienziusamain la lavur ch’è vegnida sur-
+
+dada ad el e sto mantegnair en buna fai ils interess giustifitgads dal patrun.
+2 El sto utilisar en moda cumpetenta las maschinas, ils utensils da la-
+
+vur, ils indrizs ed ils stabiliments tecnics sco er ils vehichels dal patrun
 e tractar tut quai cun quità; quai vala er per il material che vegn mess a
 disposiziun ad el per exequir la lavur.
 3 Durant la relaziun da lavur na dastga il lavurant betg lavurar a quint
@@ -6696,6 +6694,13 @@ vegnir pretendida dad el en buna fai.
 
 plementara entaifer ina perioda adequata cun temp liber d’almain la
 medema durada.
+
+96
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 3 Sche la lavur supplementara na vegn betg cumpensada cun temp
 
 liber e sch’i n’è vegnì concludì nagut auter en scrit ubain tras in contract normal u tras in contract collectiv da lavur, sto il patrun pajar il
@@ -6713,13 +6718,6 @@ generalas e dar directivas spezialas als lavurants.
 2 Il lavurant sto observar en buna fai las ordinaziuns generalas e las di-
 
 rectivas spezialas dal patrun.
-
-96
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 321e
 VI. Responsabla- 1 Il lavurant è responsabel per il donn ch’el fa intenziunadamain u per
 dad dal lavurant
@@ -6764,6 +6762,13 @@ renconuschids en general.
 communablamain u da la dretgira sto il patrun dar las infurmaziuns
 necessarias e dar invista dals cudeschs da fatschenta, sche quai è
 necessari per la controlla.
+
+97
+
+220
+
+Dretg d’obligaziuns
+
 3 Sch’igl è vegnì concludì ina participaziun vi dal gudogn da l’inter-
 
 presa, sto ultra da quai vegnir consegnada al lavurant – sch’el pretenda
@@ -6780,17 +6785,6 @@ provisiun per tschertas fatschentas, cumenza quest dretg, cur che la fatschenta 
 
 contracts d’assicuranza poi vegnir concludì en scrit ch’il dretg da survegnir ina provisiun cumenzia cun la scadenza u cun la prestaziun da
 mintga rata.
-97
-
-Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (Dretg da rendaquint), en
-vigur dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-
-97
-
-220
-
-Dretg d’obligaziuns
-
 3 Il dretg da survegnir ina provisiun s’extingua posteriuramain, sch’il
 
 patrun n’exequescha betg la fatschenta senza sia culpa u sche la terza
@@ -6818,6 +6812,18 @@ tschertas chaschuns, sco a Nadal u a la fin da l’onn da gestiun, ha il lavuran
 
 l’indemnisaziun speziala haja lieu, ha il lavurant il dretg da survegnir
 ina part proporziunala da quella, sche quai è vegnì concludì.
+
+97
+
+98
+
+Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en
+vigur dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 323
 II. Pajament
 dal salari
@@ -6839,13 +6845,6 @@ fin da l’onn da gestiun.
 4 A norma da la lavur prestada sto il patrun conceder al lavurant in pa-
 
 jament anticipà, sch’il lavurant dovra in tal pervia d’ina situaziun d’urgenza e sch’il patrun po far quai raschunaivlamain.
-
-98
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 323a
 2. Retenziun
 dal salari
@@ -6877,6 +6876,13 @@ salari, sche quella è impegnabla; dentant dastgan pretensiuns d’indemnisaziun
 3 Cunvegnas davart l’utilisaziun dal salari en l’interess dal patrun èn
 
 nunvalaivlas.
+
+99
+
+220
+
+Dretg d’obligaziuns
+
 Art. 324
 III. Salari en cas
 d’impediment
@@ -6906,13 +6912,6 @@ il patrun pajar ad el il salari respectiv per in temp limità inclusiv ina
 indemnisaziun adequata per il salari en natiralias pers, sche la relaziun
 da lavur ha durà dapli che 3 mais u è vegnida concludida per dapli che
 3 mais.
-
-99
-
-220
-
-Dretg d’obligaziuns
-
 2 Sch’i n’èn betg determinads temps pli lungs tras ina cunvegna, tras
 
 in contract normal u tras in contract collectiv da lavur, sto il patrun
@@ -6938,6 +6937,18 @@ limità cuvran almain quatter tschintgavels dal salari pers.
 2 Sche las prestaziuns d’assicuranza èn pli pitschnas, sto il patrun pajar
 
 la differenza tranter quellas ed ils quatter tschintgavels dal salari.
+
+98
+
+100
+
+Versiun tenor la cifra 1 da l’agiunta da la LF dals 3 d’oct. 2003, en vigur dapi il
+1. da fan. 2005 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 3 Sche las prestaziuns d’assicuranza vegnan concedidas pir suenter in
 
 temp da spetga, sto il patrun pajar per quest temp almain quatter
@@ -6957,24 +6968,6 @@ Lescha federala dals 11 d’avrigl 1889101 davart scussiun e concurs.
 2 La cessiun e l’impegnaziun da pretensiuns da salari futuras per segi-
 
 rar autras obligaziuns èn nunvalaivlas.
-
-98
-
-Versiun tenor la cifra 1 da l’agiunta tar la LF dals 3 d’oct.2003, en vigur dapi il
-1. da fan. 2005 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
-Integrà tras la cifra 12 da l’agiunta tar la LF davart l’assicuranza d’accidents, en vigur
-dapi il 1. da schan. 1984 (AS 1982 1676 art. 1 al. 1; BBl 1976 III 141).
-100 Versiun tenor la cifra I da la LF dals 14 da dec. 1990, en vigur dapi il 1. da fan. 1991 (AS
-1991 974; BBl 1989 III 1233, 1990 I 120).
-101 SR 281.1
-99
-
-100
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 326
 V. Lavur
 en accord
@@ -7007,6 +7000,21 @@ patrun communitgar al lavurant la tariffa dal salari, avant che quel cumenza cun
 2 Sch’il patrun tralascha da far questa communicaziun, sto el pajar il
 
 salari tenor la tariffa ch’è fixada per lavurs equivalentas u sumegliantas.
+99
+
+Integrà tras la cifra 12 da l’agiunta da la LF davart l’assicuranza d’accidents, en vigur dapi
+il 1. da schan. 1984 (AS 1982 1676 art. 1 al. 1; BBl 1976 III 141).
+Versiun tenor la cifra I da la LF dals 14 da dec. 1990, en vigur dapi il 1. da fan. 1991
+(AS 1991 974; BBl 1989 III 1233, 1990 I 120).
+101 SR 281.1
+100
+
+101
+
+220
+
+Dretg d’obligaziuns
+
 Art. 327
 VI. Utensils da
 lavur, material
@@ -7015,7 +7023,6 @@ ed expensas
 lavur e material
 
 1 Sch’i n’è vegnì concludì u sch’i n’è usità nagut auter, sto il patrun
-
 equipar il lavurant cun ils utensils e cun il material ch’el basegna per
 lavurar.
 2 Sch’il lavurant metta – cun il consentiment dal patrun – a disposiziun
@@ -7035,13 +7042,6 @@ lieu da lavur – er las expensas ch’el dovra per ses mantegniment.
 collectiv da lavur poi vegnir fixada – empè da las expensas – ina
 indemnisaziun fixa, en spezial ina diaria u ina indemnisaziun emnila u
 mensila fixa, che sto dentant cuvrir tut las expensas necessarias.
-
-101
-
-220
-
-Dretg d’obligaziuns
-
 3 Cunvegnas ch’il lavurant stoppia surpigliar cumplettamain u parzial-
 
 main sez las expensas necessarias, èn nunvalaivlas.
@@ -7066,10 +7066,22 @@ en la dimensiun che quel vegn duvrà per la lavur.
 Art. 327c
 c. Pajament
 
+102
+
+102
+
 1 Sin
 
 basa dal rendaquint dal lavurant sto l’indemnisaziun da las
 expensas vegnir pajada ensemen cun il salari, nun ch’i saja vegnì concludì u ch’i saja usità in termin pli curt.
+
+Abolì tras la cifra 12 da l’agiunta da la LF dals 20 da mars 1981 davart l’assicuranza
+d’accidents, cun effect dapi il 1. da schan. 1984 (AS 1982 1676 art. 1 al. 1; BBl 1976 III
+141).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
 
 2 Sch’il lavurant sto far regularmain expensas per ademplir las obliga-
 
@@ -7090,21 +7102,6 @@ sexualas.103
 sto el prender las mesiras ch’èn necessarias tenor l’experientscha, applitgablas tenor il stadi da la tecnica ed adattadas a las relaziuns en il
 manaschi u en la chasada, sche quai po vegnir pretendì raschunaivlamain dad el, resguardond la singula relaziun da lavur e la natira da la
 prestaziun pretendida104.105
-102
-
-Abolì per il 1. da schan. 1984 tras la cifra 12 da l’agiunta tar la LF dals 20 da mars 1981
-davart l’assicuranza d’accidents (AS 1982 1676 art. 1 al. 1; BBl 1976 III 141).
-Integrà la segunda frasa tras la cifra 3 da l’agiunta tar la LF d’egualitad dals
-24 da mars 1995, en vigur dapi il 1. da fan. 1996 (AS 1996 498; BBl 1993 I 1248).
-104 Correctura da la Cumissiun da redacziun da l’Assamblea federala (AS 1974 1051).
-103
-
-102
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 328a
 2. En la chasada
 dal patrun
@@ -7130,8 +7127,27 @@ Il patrun dastga mo elavurar datas davart il lavurant, sche questas
 datas concernan sia qualificaziun per la relaziun da lavur u èn necessarias per realisar il contract da lavur. Dal rest valan las disposiziuns da
 la Lescha federala dals 19 da zercladur 1992107 davart la protecziun da
 datas.
-Art. 329
 
+103
+
+Integrà la segunda frasa tras la cifra 3 da l’agiunta da la LF d’egualitad dals
+24 da mars 1995, en vigur dapi il 1. da fan. 1996 (AS 1996 498; BBl 1993 I 1248).
+Correctura da la Cumissiun da redacziun da l’Assamblea federala (AS 1974 1051).
+Versiun tenor la cifra 3 da l’agiunta da la LF d’egualitad dals 24 da mars 1995, en vigur
+dapi il 1. da fan. 1996 (AS 1996 498; BBl 1993 I 1248).
+106 Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da zer. 1992 davart la protecziun da
+datas, en vigur dapi il 1. da fan. 1993 (AS 1993 1945; BBl 1988 II 413).
+107 SR 235.1
+104
+105
+
+103
+
+220
+
+Dretg d’obligaziuns
+
+Art. 329
 VIII. Temp liber, 1 Il patrun sto conceder al lavurant mintga emna 1 di liber, per regla la
 vacanzas, congedi per lavur
 dumengia u – nua che las circumstanzas na permettan betg quai – in
@@ -7151,24 +7167,6 @@ dovra per tschertgar in’autra plazza.
 4 Fixond il temp liber stoi vegnir tegnì quint adequatamain dals inte-
 
 ress dal patrun sco er dal lavurant.
-
-105
-
-Versiun tenor la cifra 3 da l’agiunta tar la LF d’egualitad dals 24 da mars 1995, en vigur
-dapi il 1. da fan. 1996 (AS 1996 498; BBl 1993 I 1248).
-Integrà tras la cifra 2 da l’agiunta tar la LF dals 19 da zercl. 1992 davart la protecziun da
-datas, en vigur dapi il 1. da fan. 1993 (AS 1993 1945; BBl 1988 II 413).
-107 SR 235.1
-108 Versiun tenor la cifra 1 da l’agiunta tar la LF dals 3 d’oct.2003, en vigur dapi il
-1. da fan. 2005 (AS 2005 1429; BBl 2002 7522, 2003 2923, 2004 6641).
-106
-
-103
-
-220
-
-Dretg d’obligaziuns
-
 Art. 329a
 2. Vacanzas
 a. Durada
@@ -7192,6 +7190,27 @@ las vacanzas per in 12avel per mintga mais entir d’absenza.111
 
 onn da servetsch e sch’el è vegnì chaschunà senza la culpa dal lavurant tras motivs che sa chattan tar la persuna dal lavurant, sco malsogna, accident, adempliment d’obligaziuns legalas, execuziun d’in uffizi public u congedi per giuvenils, na dastga il patrun betg reducir las
 vacanzas.112
+
+108
+
+Versiun tenor la cifra 1 da l’agiunta da la LF dals 3 d’oct. 2003, en vigur dapi il
+1. da fan. 2005 (AS 2005 1429; BBl 2002 7522, 2003 2923, 2004 6641).
+Versiun tenor la cifra I da la LF dals 16 da dec. 1983, en vigur dapi il 1. da fan. 1984
+(AS 1984 580; BBl 1982 III 201).
+110 Abolì tras la cifra I da la LF dals 16 da dec. 1983, cun effect dapi il 1. da fan. 1984
+(AS 1984 580; BBl 1982 III 201).
+111 Versiun tenor l’art. 117 da la LF davart l’assicuranza cunter la dischoccupaziun, en vigur
+dapi il 1. da schan. 1984 (AS 1982 2184; BBl 1980 III 489).
+112 Versiun tenor l’art. 13 da la LF dals 6 d’oct. 1989 davart la lavur cun giuvenils, en vigur
+dapi il 1. da schan. 1991 (AS 1990 2007; BBl 1988 I 825).
+109
+
+104
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 3 Il patrun na dastga er betg reducir las vacanzas, sch’ina lavuranta è
 
 impedida da lavurar fin 2 mais pervia da gravidanza u perquai ch’ella
@@ -7202,34 +7221,6 @@ gudogn per persunas che prestan servetsch ed en cas d’ina maternitad
 
 gnir concludida ina regulaziun che divergescha dals alineas 2 e 3, sche
 quella è tut en tut almain equivalenta per il lavurant.115
-
-109
-110
-111
-112
-113
-114
-115
-
-104
-
-Versiun tenor la cifra I da la LF dals 16 da dec. 1983, en vigur dapi il 1. da fan. 1984
-(AS 1984 580; BBl 1982 III 201).
-Abolì per il 1. da fan. 1984 tras la cifra I da la LF dals 16 da dec. 1983 (AS 1984 580;
-BBl 1982 III 201).
-Versiun tenor l’art. 117 da la LF davart l’assicuranza cunter la dischoccupaziun, en vigur
-dapi il 1. da schan. 1984 (AS 1982 2184; BBl 1980 III 489).
-Versiun tenor l’art. 13 da la LF dals 6 d’oct.1989 davart la lavur cun giuvenils, en vigur
-dapi il 1. da schan. 1991 (AS 1990 2007; BBl 1988 I 825).
-SR 834.1
-Versiun tenor la cifra 1 da l’agiunta tar la LF dals 3 d’oct.2003, en vigur dapi il
-1. da fan. 2005 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
-Integrà tras la cifra I da la LF dals 16 da dec. 1983, en vigur dapi il 1. da fan. 1984
-(AS 1984 580; BBl 1982 III 201).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 Art. 329c
 c. Coerenza
@@ -7267,8 +7258,28 @@ ordaifer la scola
 
 patrun conceder ad el durant mintga onn da servetsch in congedi per
 giuvenils da tut en tut fin 1 emna da lavur, e quai tant per l’activitad
+
+113
+114
+
+SR 834.1
+Versiun tenor la cifra 1 da l’agiunta da la LF dals 3 d’oct. 2003, en vigur dapi il
+1. da fan. 2005 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
+115 Integrà tras la cifra I da la LF dals 16 da dec. 1983, en vigur dapi il 1. da fan. 1984
+(AS 1984 580; BBl 1982 III 201).
+116 Versiun tenor la cifra I da la LF dals 16 da dec. 1983, en vigur dapi il 1. da fan. 1984
+(AS 1984 580; BBl 1982 III 201).
+117 Integrà tras l’art. 13 da la LF dals 6 d’oct. 1989 davart la lavur cun giuvenils, en vigur
+dapi il 1. da schan. 1991 (AS 1990 2007; BBl 1988 I 825).
+
+105
+
+220
+
+Dretg d’obligaziuns
+
 gratuita en ina funcziun da direcziun, da tgira u da cussegliaziun en il
-rom da la lavur cun giuvenils ordaifer la scola en in’organisaziun culturala u sociala sco er per la scolaziun e per la furmaziun supplementara necessaria.118
+rom da la lavur cun giuvenils ordaifer la scola en in’organisaziun culturala u sociala sco er per la scolaziun e per la furmaziun supplementara necessaria.
 2 Il lavurant n’ha betg il dretg da survegnir il salari durant il congedi
 
 per giuvenils. Tras ina cunvegna, tras in contract normal u tras in contract collectiv da lavur poi vegnir concludida in’autra regulaziun a favur dal lavurant.
@@ -7277,28 +7288,11 @@ per giuvenils. Tras ina cunvegna, tras in contract normal u tras in contract col
 dal congedi per giuvenils, resguardond ils interess da tuttas duas partidas. En cas ch’els na vegnan betg da sa cunvegnir, sto il congedi per
 giuvenils vegnir concedì, sch’il lavurant ha annunzià al patrun gia 2
 mais ordavant l’intenziun da far valair ses dretg. Ils dis da congedi per
-
-116
-
-Versiun tenor la cifra I da la LF dals 16 da dec. 1983, en vigur dapi il 1. da fan. 1984
-(AS 1984 580; BBl 1982 III 201).
-Integrà tras l’art. 13 da la LF dals 6 d’oct.1989 davart la lavur cun giuvenils, en vigur dapi
-il 1. da schan. 1991 (AS 1990 2007; BBl 1988 I 825).
-118 Questa midada tenor la LF dals 20 da zercl. 2014 davart il perfecziunament, en vigur dapi
-il 1. da schan. 2017, concerna mo il text franzos e talian (AS 2016 689; BBl 2013 3729).
-117
-
-105
-
-220
-
-Dretg d’obligaziuns
-
 giuvenils che na vegnan betg retratgs scrodan a la fin da l’onn chalendar.
 4 Sin dumonda dal patrun sto il lavurant cumprovar sias activitads e
 
 sias funcziuns en il rom da la lavur cun giuvenils ordaifer la scola.
-Art. 329f 119
+Art. 329f 118
 4. Congedi
 da maternitad
 
@@ -7329,6 +7323,18 @@ dretgira.
 che vegn tegnida separada da la facultad dal patrun, vegnia restituida,
 cun resalva da las pretensiuns dal patrun che resultan tras la relaziun
 da lavur.
+
+118
+
+106
+
+Integrà tras la cifra 1 da l’agiunta da la LF dals 3 d’oct. 2003, en vigur dapi il
+1. da fan. 2005 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 330a
 2. Attestat
 
@@ -7339,19 +7345,7 @@ gener e davart la durada da la relaziun da lavur sco er davart sias prestaziuns 
 
 scher a las indicaziuns davart il gener e davart la durada da la relaziun
 da lavur.
-
-119
-
-106
-
-Integrà tras la cifra 1 da l’agiunta tar la LF dals 3 d’oct.2003, en vigur dapi il
-1. da fan. 2005 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
-Art. 330b120
+Art. 330b119
 3. Obligaziun da
 dar infurmaziuns
 
@@ -7388,9 +7382,9 @@ Art. 331
 D. Prevenziun
 dal persunal
 I. Obligaziuns
-dal patrun121
+dal patrun120
 
-1 Sch’il patrun furnescha prestaziuns a la prevenziun dal persunal122 u
+1 Sch’il patrun furnescha prestaziuns a la prevenziun dal persunal121 u
 
 sch’ils lavurants pajan contribuziuns per quest intent, sto il patrun
 transferir questas prestaziuns u contribuziuns ad ina fundaziun, ad
@@ -7399,6 +7393,27 @@ in’associaziun u ad ina instituziun dal dretg public.
 lavurant vegnan applitgadas per assicurar il lavurant cunter malsogna,
 cunter accidents, sur la vita, cunter invaliditad u en cas da mort tar ina
 interpresa ch’è suttamessa a la surveglianza da las assicuranzas u tar
+
+119
+
+Integrà tras l’art. 2 cifra 2 dal COF dals 17 da dec. 2004 pertutgant l’approvaziun e la
+realisaziun dal protocol concernent l’extensiun da la cunvegna davart la libra circulaziun
+da persunas sin ils novs stadis commembers da la CE tranter la Confederaziun svizra d’ina
+vart e la Communitad europeica e ses stadis commembers da l’autra vart sco er pertutgant
+l’approvaziun da la revisiun da las mesiras accumpagnantas concernent la libra
+circulaziun da persunas, en vigur dapi il 1. d’avrigl 2006 (AS 2006 979; BBl 2004 5891
+6565).
+120 Versiun tenor la cifra 2 da l’agiunta da la LF dals 17 da dec. 1993 davart la libra
+circulaziun, en vigur dapi il 1. da schan. 1995 (AS 1994 2386; BBl 1992 III 533).
+121 Expressiun tenor la cifra 2 da l’agiunta da la LF dals 17 da dec. 1993 davart la libra
+circulaziun, en vigur dapi il 1. da schan. 1995 (AS 1994 2386; BBl 1992 III 533).
+
+107
+
+220
+
+Dretg d’obligaziuns
+
 in’autra cassa da malsauns renconuschida, na sto il patrun betg transferir las prestaziuns u las contribuziuns tenor l’alinea precedent, sch’il
 lavurant ha ina pretensiun directa cunter l’instituziun d’assicuranza il
 mument ch’il cas assicurà capita.
@@ -7408,39 +7423,19 @@ ziun, è il patrun obligà da pajar a medem temp contribuziuns ch’èn
 almain uschè grondas sco tut las contribuziuns da tut ils lavurants; las
 contribuziuns dal patrun ston vegnir finanziadas tras agens meds u tras
 reservas da contribuziuns da l’instituziun da prevenziun; las reservas
-120
-
-Integrà tras l’art. 2 cifra 2 dal COF dals 17 da dec. 2004 pertutgant l’approvaziun e la
-realisaziun dal protocol concernent l’extensiun da la cunvegna davart la libra circulaziun
-da persunas sin ils novs stadis commembers da la CE tranter la Confederaziun svizra d’ina
-vart e la Communitad europeica e ses stadis commembers da l’autra vart sco er pertutgant
-l’approvaziun da la revisiun da las mesiras accumpagnantas concernent la libra
-circulaziun da persunas, en vigur dapi il 1. d’avrigl 2006 (AS 2006 979; BBl 2004 5891
-6565).
-121 Versiun tenor la cifra 2 da l’agiunta tar la LF dals 17 da dec. 1993 davart la libra
-circulaziun, en vigur dapi il 1. da schan. 1995 (AS 1994 2386; BBl 1992 III 533).
-122 Expressiun tenor la cifra 2 da l’agiunta tar la LF dals 17 da dec. 1993 davart la libra
-circulaziun, en vigur dapi il 1. da schan. 1995 (AS 1994 2386; BBl 1992 III 533).
-
-107
-
-220
-
-Dretg d’obligaziuns
-
 ston vegnir accumuladas ordavant per quest intent e ston esser cudeschadas separadamain. Il pli tard la fin da l’emprim mais suenter l’onn
 chalendar u suenter l’onn d’assicuranza, per il qual las contribuziuns
 ston vegnir pajadas, sto il patrun transferir a l’instituziun da prevenziun la part da la contribuziun ch’è vegnida deducida dal salari dal
-lavurant, ensemen cun sia part da la contribuziun.123
+lavurant, ensemen cun sia part da la contribuziun.122
 4 Il patrun sto dar il scleriment necessari al lavurant davart ils dretgs
 
-ch’el po far valair cunter ina instituziun da prevenziun124 u cunter ina
+ch’el po far valair cunter ina instituziun da prevenziun123 u cunter ina
 instituziun d’assicuranza.
 5 Sin dumonda dal post central da la 2. pitga al furnescha il patrun las
 
 indicaziuns disponiblas ch’èn adattadas da chattar las persunas che
-han il dretg sin dabuns emblidads u las instituziuns che administreschan tals dabuns.125
-Art. 331a126
+han il dretg sin dabuns emblidads u las instituziuns che administreschan tals dabuns.124
+Art. 331a125
 II. Cumenzament 1 La prevenziun cumenza il di che la relaziun da lavur cumenza; ella
 e fin da la
 prevenziun
@@ -7452,26 +7447,18 @@ las ristgas da mort e d’invaliditad fin a la conclusiun d’ina nova relaziun 
 
 prevenziun po l’instituziun da prevenziun pretender contribuziuns da
 ristga dal lavurant.
-Art. 331b127
-III. Cessiun
-ed impegnaziun
 
-123
+122
 
-Avant la scadenza na po la pretensiun da prestaziuns da prevenziun
-futuras ni vegnir cedida ni vegnir impegnada valaivlamain.
-
-Versiun tenor la cifra 2 da l’agiunta tar la LF dals 3 d’oct.2003 (1. revisiun da la LPP), en
+Versiun tenor la cifra 2 da l’agiunta da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), en
 vigur dapi il 1. da schan. 2005 (AS 2004 1677; BBl 2000 2637).
-Expressiun tenor la cifra 2 da l’agiunta tar la LF dals 17 da dec. 1993 davart la libra
+Expressiun tenor la cifra 2 da l’agiunta da la LF dals 17 da dec. 1993 davart la libra
 circulaziun, en vigur dapi il 1. da schan. 1995 (AS 1994 2386; BBl 1992 III 533).
-125 Integrà tras la cifra II 2 da la LF dals 18 da dec. 1998, en vigur dapi il 1. da matg 1999
+124 Integrà tras la cifra II 2 da la LF dals 18 da dec. 1998, en vigur dapi il 1. da matg 1999
 (AS 1999 1384; BBl 1998 5569).
-126 Versiun tenor la cifra 2 da l’agiunta tar la LF dals 17 da dec. 1993 davart la libra
+125 Versiun tenor la cifra 2 da l’agiunta da la LF dals 17 da dec. 1993 davart la libra
 circulaziun, en vigur dapi il 1. da schan. 1995 (AS 1994 2386; BBl 1992 III 533).
-127 Versiun tenor la cifra 2 da l’agiunta tar la LF dals 17 da dec. 1993 davart la libra
-circulaziun, en vigur dapi il 1. da schan. 1995 (AS 1994 2386; BBl 1992 III 533).
-124
+123
 
 108
 
@@ -7479,7 +7466,14 @@ Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
 
-Art. 331c128
+Art. 331b126
+III. Cessiun
+ed impegnaziun
+
+Avant la scadenza na po la pretensiun da prestaziuns da prevenziun
+futuras ni vegnir cedida ni vegnir impegnada valaivlamain.
+Art. 331c127
+
 IV. Resalvas
 per motivs
 da sanadad
@@ -7495,7 +7489,7 @@ d’abitaziuns
 
 1 Fin 3 onns avant ch’il dretg da survegnir prestaziuns da vegliadetgna
 
-Art. 331d129
+Art. 331d128
 cumenza, po il lavurant impegnar ses dretg da survegnir prestaziuns da
 prevenziun u in import fin a l’autezza da sias prestaziuns da libra
 circulaziun per la proprietad d’ina abitaziun per l’agen basegn.
@@ -7515,43 +7509,36 @@ libra circulaziun ch’è s’accumulada il mument da l’impegnaziun.
 
 conjugal dat ses consentiment en scrit. Sch’i n’è betg pussaivel da
 survegnir il consentiment u sch’il consentiment vegn refusà, po il
-lavurant appellar a la dretgira civila.130 La medema regulaziun vala
-per partenadis registrads.131
-6 Sch’il pegn vegn realisà avant il cas da prevenziun u avant il paja-
+lavurant appellar a la dretgira civila.129 La medema regulaziun vala
+per partenadis registrads.130
 
-ment en daner blut, vegnan applitgads ils artitgels 30d, 30e, 30g ed
-83a da la Lescha federala dals 25 da zercladur 1982132 davart la prevenziun professiunala per vegls, survivents ed invaliditad.133
-7 Il Cussegl federal fixescha:
+126
 
-128
-129
-
-130
-
-131
-132
-133
-
-Versiun tenor la cifra 2 da l’agiunta tar la LF dals 17 da dec. 1993 davart la libra
+Versiun tenor la cifra 2 da l’agiunta da la LF dals 17 da dec. 1993 davart la libra
 circulaziun, en vigur dapi il 1. da schan. 1995 (AS 1994 2386; BBl 1992 III 533).
-Integrà tras la cifra II da la LF dals 17 da dec. 1993 davart la promoziun da la proprietad
+Versiun tenor la cifra 2 da l’agiunta da la LF dals 17 da dec. 1993 davart la libra
+circulaziun, en vigur dapi il 1. da schan. 1995 (AS 1994 2386; BBl 1992 III 533).
+128 Integrà tras la cifra II da la LF dals 17 da dec. 1993 davart la promoziun da la proprietad
 d’abitaziuns cun meds da la prevenziun professiunala, en vigur dapi il 1. da schan. 1995
 (AS 1994 2372; BBl 1992 VI 237).
-Versiun da la segunda frasa tenor la cifra 1 da l’agiunta tar la LF dals 19 da zercl. 2015
-(Cumpensaziun da la prevenziun professiunala en cas da divorzi), en vigur dapi il
+129 Versiun da la segunda frasa tenor la cifra 1 da l’agiunta da la LF dals 19 da zer. 2015
+(cumpensaziun da la prevenziun professiunala en cas da divorzi), en vigur dapi il
 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
-Versiun tenor la cifra 11 da l’agiunta tar la L da partenadi dals 18 da zercl. 2004, en vigur
+130 Versiun tenor la cifra 11 da l’agiunta da la L da partenadi dals 18 da zer. 2004, en vigur
 dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
-SR 831.40
-Versiun tenor la cifra 1 da l’agiunta tar la LF dals 19 da zercl. 2015 (Cumpensaziun da la
-prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
-(AS 2016 2313; BBl 2013 4887).
+127
 
 109
 
 220
 
 Dretg d’obligaziuns
+
+6 Sch’il pegn vegn realisà avant il cas da prevenziun u avant il paja-
+
+ment en daner blut, vegnan applitgads ils artitgels 30d, 30e, 30g ed
+83a da la Lescha federala dals 25 da zercladur 1982131 davart la prevenziun professiunala per vegls, survivents ed invaliditad.132
+7 Il Cussegl federal fixescha:
 
 a.
 
@@ -7562,7 +7549,7 @@ b.
 
 las premissas che ston esser ademplidas per impegnar certificats da participaziun d’ina societad per la construcziun d’abitaziuns u participaziuns sumegliantas.
 
-Art. 331e134
+Art. 331e133
 2. Retratga
 anticipada
 
@@ -7585,25 +7572,17 @@ cipaziun d’ina societad per la construcziun d’abitaziuns u participaziuns su
 staziuns da prevenziun confurm als reglaments da prevenziun e confurm a las basas tecnicas da l’instituziun da prevenziun respectiva. Per
 evitar che la protecziun da prevenziun giaja a perder en cas da mort u
 d’invaliditad pervia d’ina reducziun da las prestaziuns, offrescha l’instituziun da prevenziun in’assicuranza supplementara u intermediescha ina tala.
-5 Sch’il lavurant è maridà, èn la retratga e mintga ulteriura constitu-
 
-ziun d’in dretg da pegn immobigliar mo permessas, sche ses conjugal
-dat il consentiment en scrit. Sch’i n’è betg pussaivel da survegnir il
-consentiment u sch’il consentiment vegn refusà, po il lavurant appellar
-a la dretgira civila. La medema regulaziun vala per partenadis
-registrads.135
-6 Sch’ils conjugals vegnan divorziads avant l’entrada d’in cas da pre-
+131
+132
 
-venziun, vala la retratga anticipada sco prestaziun da libra circulaziun
-
-134
-
-Integrà tras la cifra II da la LF dals 17 da dec. 1993 davart la promoziun da la proprietad
-d’abitaziuns cun meds da la prevenziun professiunala, en vigur dapi il 1. da schan. 1995
-(AS 1994 2372; BBl 1992 VI 237).
-135 Versiun tenor la cifra 1 da l’agiunta tar la LF dals 19 da zercl. 2015 (Cumpensaziun da la
+SR 831.40
+Versiun tenor la cifra 1 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun da la
 prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
 (AS 2016 2313; BBl 2013 4887).
+133 Integrà tras la cifra II da la LF dals 17 da dec. 1993 davart la promoziun da la proprietad
+d’abitaziuns cun meds da la prevenziun professiunala, en vigur dapi il 1. da schan. 1995
+(AS 1994 2372; BBl 1992 VI 237).
 
 110
 
@@ -7611,10 +7590,20 @@ Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
 
-e vegn partida tenor l’artitgel 123 dal Cudesch civil svizzer136, tenor
-ils artitgels 280 e 281 CPC137 e tenor ils artitgels 22–22b da la Lescha
-dals 17 da december 1993138 davart la libra circulaziun. La medema
-regulaziun vala per la schliaziun giudiziala d’in partenadi registrà.139
+5 Sch’il lavurant è maridà, èn la retratga e mintga ulteriura constitu-
+
+ziun d’in dretg da pegn immobigliar mo permessas, sche ses conjugal
+dat il consentiment en scrit. Sch’i n’è betg pussaivel da survegnir il
+consentiment u sch’il consentiment vegn refusà, po il lavurant appellar
+a la dretgira civila. La medema regulaziun vala per partenadis
+registrads.134
+6 Sch’ils conjugals vegnan divorziads avant l’entrada d’in cas da pre-
+
+venziun, vala la retratga anticipada sco prestaziun da libra circulaziun
+e vegn partida tenor l’artitgel 123 dal Cudesch civil svizzer135, tenor
+ils artitgels 280 e 281 CPC136 e tenor ils artitgels 22–22b da la Lescha
+dals 17 da december 1993137 davart la libra circulaziun. La medema
+regulaziun vala per la schliaziun giudiziala d’in partenadi registrà.138
 7 Sche la retratga anticipada u sche l’impegnaziun mettan en dumonda
 
 sia liquiditad, po l’instituziun da prevenziun suspender la liquidaziun
@@ -7623,10 +7612,10 @@ urden da prioritads per la suspensiun da questas retratgas anticipadas
 respectivamain da questas impegnaziuns. Il Cussegl federal regla ils
 detagls.
 8 Dal rest valan ils artitgels 30d, 30e, 30g ed 83a da la Lescha federala
-dals 25 da zercladur 1982140 davart la prevenziun professiunala per
-vegls, survivents ed invaliditad.141
+dals 25 da zercladur 1982139 davart la prevenziun professiunala per
+vegls, survivents ed invaliditad.140
 
-Art. 331f 142
+Art. 331f 141
 3. Restricziuns
 durant che
 l’instituziun
@@ -7642,7 +7631,42 @@ dal tuttafatg durant ina perioda da sutgaranzia.
 2 Il Cussegl federal fixescha las premissas, sut las qualas las restric-
 
 ziuns tenor l’alinea 1 èn admissiblas, e determinescha lur dimensiun.
-Art. 332143
+
+134
+
+135
+136
+137
+138
+
+139
+140
+
+141
+
+Versiun tenor la cifra 1 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun da la
+prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
+(AS 2016 2313; BBl 2013 4887).
+SR 210
+SR 272
+SR 831.42
+Versiun tenor la cifra 1 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun da la
+prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
+(AS 2016 2313; BBl 2013 4887).
+SR 831.40
+Versiun tenor la cifra 1 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun da la
+prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
+(AS 2016 2313; BBl 2013 4887).
+Integrà tras la cifra 2 da l’agiunta da la LF dals 18 da zer. 2004, en vigur dapi il
+1. da schan. 2005 (AS 2004 4635; BBl 2003 6399).
+
+111
+
+220
+
+Dretg d’obligaziuns
+
+Art. 332142
 E. Dretgs sin
 invenziuns e
 sin designs
@@ -7654,38 +7678,6 @@ ubain a la producziun da las qualas u dals quals el cooperescha exequind sias ac
 
 ziuns e da designs ch’il lavurant fa u creescha exequind sias activitads
 da servetsch, betg dentant ademplind sias obligaziuns contractualas.
-136
-137
-138
-139
-
-140
-141
-
-142
-143
-
-SR 210
-SR 272
-SR 831.42
-Versiun tenor la cifra 1 da l’agiunta tar la LF dals 19 da zercl. 2015 (Cumpensaziun da la
-prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
-(AS 2016 2313; BBl 2013 4887).
-SR 831.40
-Versiun tenor la cifra 1 da l’agiunta tar la LF dals 19 da zercl. 2015 (Cumpensaziun da la
-prevenziun professiunala en cas da divorzi), en vigur dapi il 1. da schan. 2017
-(AS 2016 2313; BBl 2013 4887).
-Integrà tras la cifra 2 da l’agiunta tar la LF dals 18 da zercl. 2004, en vigur dapi il
-1. da schan. 2005 (AS 2004 4635; BBl 2003 6399).
-Versiun tenor la cifra II 1 da l’agiunta tar la LF dals 5 d’oct.2001 davart il design,
-en vigur dapi il 1. da fan. 2002 (AS 2002 1456; BBl 2000 2729).
-
-111
-
-220
-
-Dretg d’obligaziuns
-
 3 Il lavurant che fa u che creescha ina invenziun u in design tenor l’ali-
 
 nea 2 sto communitgar quai en scrit al patrun; entaifer 6 mais sto il patrun communitgar en scrit al lavurant, sch’el vul acquistar l’invenziun
@@ -7696,22 +7688,42 @@ sto il patrun pajar ina indemnisaziun adequata ad el; fixond questa indemnisaziu
 la valur economica da l’invenziun u dal design, la cooperaziun dal
 patrun e da sias persunas auxiliaras, il diever dals indrizs da manaschi,
 ils custs dal lavurant sco er sia posiziun en il manaschi.
-Art. 332a144
+Art. 332a143
 Art. 333
 F. Transferiment
 da la relaziun
 da lavur
-1. Effects145
+1. Effects144
 
 1 Sch’il patrun transferescha il manaschi u ina part dal manaschi ad ina
 
 terza persuna, passa – il di dal transferiment – la relaziun da lavur cun
-tut ils dretgs e cun tut las obligaziuns a l’acquistader, nun ch’il lavurant refusia il transferiment.146
+tut ils dretgs e cun tut las obligaziuns a l’acquistader, nun ch’il lavurant refusia il transferiment.145
 1bis Sche la relaziun da lavur transferida è reglada tras in contract collectiv da lavur, sto l’acquistader observar quest contract durant 1 onn,
-nun ch’el fineschia avant pervia da scadenza u pervia da desditga.147
+nun ch’el fineschia avant pervia da scadenza u pervia da desditga.146
 2 Sch’il transferiment vegn refusà, vegn la relaziun da lavur schliada
 
 cun la fin dal termin legal da desditga; fin a quest termin èn l’acquistader dal manaschi ed il lavurant obligads d’ademplir il contract.
+142
+
+Versiun tenor la cifra II 1 da l’agiunta da la LF dals 5 d’oct. 2001 davart il design,
+en vigur dapi il 1. da fan. 2002 (AS 2002 1456; BBl 2000 2729).
+Abolì tras la cifra II 1 da l’agiunta da la LF dals 5 d’oct. 2001 davart il design, cun effect
+dapi il 1. da fan. 2002 (AS 2002 1456; BBl 2000 2729).
+144 Versiun tenor la cifra I da la LF dals 17 da dec. 1993, en vigur dapi il 1. da matg 1994
+(AS 1994 804; BBl 1993 I 805).
+145 Versiun tenor la cifra I da la LF dals 17 da dec. 1993, en vigur dapi il 1. da matg 1994
+(AS 1994 804; BBl 1993 I 805).
+146 Integrà tras la cifra I da la LF dals 17 da dec. 1993, en vigur dapi il 1. da matg 1994
+(AS 1994 804; BBl 1993 I 805).
+143
+
+112
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 3 Il patrun vertent e l’acquistader dal manaschi stattan buns solidarica-
 
 main per las pretensiuns dal lavurant ch’èn scadidas avant il transferiment e che scadan pli tard fin al mument che la relaziun da lavur avess
@@ -7721,26 +7733,7 @@ lavurant refusa il transferiment.
 
 che resultan tras la relaziun da lavur, nun ch’i saja vegnì concludì
 insatge auter u ch’i resultia insatge auter tras las circumstanzas.
-
-144
-
-Abolì per il 1. de fanadur 2002 tras la cifra II 1 da l’agiunta tar la LF dals 5 d’oct.2001
-davart il design (AS 2002 1456; BBl 2000 2729).
-Versiun tenor la cifra I da la LF dals 17 da dec. 1993, en vigur dapi il 1. da matg 1994
-(AS 1994 804; BBl 1993 I 805).
-146 Versiun tenor la cifra I da la LF dals 17 da dec. 1993, en vigur dapi il 1. da matg 1994
-(AS 1994 804; BBl 1993 I 805).
-147 Integrà tras la cifra I da la LF dals 17 da dec. 1993, en vigur dapi il 1. da matg 1994
-(AS 1994 804; BBl 1993 I 805).
-145
-
-112
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
-Art. 333a148
+Art. 333a147
 2. Consultaziun
 da la represchentanza
 dals lavurants
@@ -7761,7 +7754,7 @@ las consequenzas giuridicas, economicas e socialas dal transferiment per ils lav
 
 nan ils lavurants, ston la represchentanza dals lavurants u – per mancanza d’ina tala – ils lavurants sezs vegnir consultads a temp, avant la
 realisaziun dal transferiment.
-Art. 333b149
+Art. 333b148
 Sch’il manaschi u ina part dal manaschi vegn transferì ad ina terza
 persuna durant in moratori, en il rom d’in concurs u d’in contract
 d’accumodament cun cessiun da facultad, passa la relaziun da lavur
@@ -7774,7 +7767,7 @@ ses alinea 3, e l’artitgel 333a tenor il senn.
 dal manaschi en
 cas d’insolvenza
 
-Art. 334150
+Art. 334149
 G. Fin da
 la relaziun
 da lavur
@@ -7785,20 +7778,16 @@ lavur limitada
 2 Sch’ina relaziun da lavur limitada vegn cuntinuada taciturnamain
 
 suenter la fin da la durada fixada, vala ella sco relaziun da lavur illimitada.
-3 Suenter la scadenza da 10 onns po ina relaziun da lavur limitada,
 
-ch’è vegnida concludida per pli che 10 onns, vegnir desditga da mintga partida contrahenta da tut temp per la fin d’in mais, observond in
-termin da desditga da 6 mais.
-
-148
+147
 
 Integrà tras la cifra I da la LF dals 17 da dec. 1993, en vigur dapi il 1. da matg 1994
 (AS 1994 804; BBl 1993 I 805).
-Integrà tras l’agiunta tar la LF dals 21 da zercl. 2013, en vigur dapi il 1. da schan. 2014
+Integrà tras l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014
 (AS 2013 4111; BBl 2010 6455).
-150 Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989
+149 Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989
 (AS 1988 1472; BBl 1984 II 551).
-149
+148
 
 113
 
@@ -7806,7 +7795,11 @@ Integrà tras l’agiunta tar la LF dals 21 da zercl. 2013, en vigur dapi il 1. 
 
 Dretg d’obligaziuns
 
-Art. 335151
+3 Suenter la scadenza da 10 onns po ina relaziun da lavur limitada,
+
+ch’è vegnida concludida per pli che 10 onns, vegnir desditga da mintga partida contrahenta da tut temp per la fin d’in mais, observond in
+termin da desditga da 6 mais.
+Art. 335150
 II. Relaziun da
 lavur illimitada
 1. Desditga
@@ -7818,7 +7811,7 @@ contrahenta da tut temp.
 2 La partida che desdi sto motivar en scrit la desditga, sche l’autra par-
 
 tida pretenda quai.
-Art. 335a152
+Art. 335a151
 2. Termins
 da desditga
 a. En general
@@ -7830,7 +7823,7 @@ tuttas duas partidas.
 2 Sch’il patrun ha desditg la relaziun da lavur per motivs economics u
 
 sch’el ha communitgà ina tala intenziun, dastgan dentant vegnir concludids termins da desditga pli curts a favur dal lavurant tras ina cunvegna, tras in contract normal u tras in contract collectiv da lavur.
-Art. 335b153
+Art. 335b152
 b. Durant il
 temp d’emprova
 
@@ -7846,28 +7839,16 @@ mais.
 
 malsogna, pervia d’accident u pervia da l’adempliment d’ina obligaziun legala che n’è betg vegnida surpigliada voluntarmain, vegn il
 temp d’emprova prolungà correspundentamain.
-Art. 335c154
-c. Suenter il
-temp d’emprova
 
-151
-
-1 La relaziun da lavur po vegnir desditga durant l’emprim onn da ser-
-
-vetsch observond in termin da desditga dad 1 mais, durant il segund
-fin e cun il 9avel onn da servetsch observond in termin da desditga da
-2 mais, e suenter observond in termin da desditga da 3 mais, e quai
-mintgamai per la fin d’in mais.
+150
 
 Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989
 (AS 1988 1472; BBl 1984 II 551).
 Integrà tras la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989
 (AS 1988 1472; BBl 1984 II 551).
-153 Integrà tras la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989
+152 Integrà tras la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989
 (AS 1988 1472; BBl 1984 II 551).
-154 Integrà tras la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989
-(AS 1988 1472; BBl 1984 II 551).
-152
+151
 
 114
 
@@ -7875,11 +7856,21 @@ Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
 
+Art. 335c153
+c. Suenter il
+temp d’emprova
+
+1 La relaziun da lavur po vegnir desditga durant l’emprim onn da ser-
+
+vetsch observond in termin da desditga dad 1 mais, durant il segund
+fin e cun il 9avel onn da servetsch observond in termin da desditga da
+2 mais, e suenter observond in termin da desditga da 3 mais, e quai
+mintgamai per la fin d’in mais.
 2 Quests termins dastgan vegnir midads tras ina cunvegna en scrit, tras
 
 in contract normal u tras in contract collectiv da lavur; sut 1 mais dastgan els dentant vegnir reducids mo tras in contract collectiv da lavur
 e mo per l’emprim onn da servetsch.
-Art. 335d155
+Art. 335d154
 IIbis. Relaschada
 en massa
 1. Noziun
@@ -7901,7 +7892,7 @@ occupan per regla almain 100 e main che 300 lavurants;
 almain 30 lavurants en manaschis che occupan per regla
 almain 300 lavurants.
 
-Art. 335e156
+Art. 335e155
 2. Champ
 d’applicaziun
 
@@ -7912,8 +7903,27 @@ fixada.
 2 Ellas na valan betg per manaschis che vegnan serrads sin basa da
 
 decisiuns giudizialas, per relaschadas en massa en consequenza d’in
-concurs u per contracts d’accumodament cun cessiun da facultad.157
-Art. 335f 158
+concurs u per contracts d’accumodament cun cessiun da facultad.156
+
+153
+
+Integrà tras la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989
+(AS 1988 1472; BBl 1984 II 551).
+Integrà tras la cifra I da la LF dals 17 da dec. 1993, en vigur dapi il 1. da matg 1994
+(AS 1994 804; BBl 1993 I 805).
+155 Integrà tras la cifra I da la LF dals 17 da dec. 1993, en vigur dapi il 1. da matg 1994
+(AS 1994 804; BBl 1993 I 805).
+156 Versiun tenor l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014
+(AS 2013 4111; BBl 2010 6455).
+154
+
+115
+
+220
+
+Dretg d’obligaziuns
+
+Art. 335f 157
 3. Consultaziun
 da la represchentanza
 dals lavurants
@@ -7930,24 +7940,6 @@ consequenzas.
 
 lavurants sezs sto el dar tut las infurmaziuns utilas e communitgar en
 scrit en mintga cas:
-155
-
-Integrà tras la cifra I da la LF dals 17 da dec. 1993, en vigur dapi il 1. da matg 1994
-(AS 1994 804; BBl 1993 I 805).
-Integrà tras la cifra I da la LF dals 17 da dec. 1993, en vigur dapi il 1. da matg 1994
-(AS 1994 804; BBl 1993 I 805).
-157 Versiun tenor l’agiunta tar la LF dals 21 da zercl. 2013, en vigur dapi il 1. da schan. 2014
-(AS 2013 4111; BBl 2010 6455).
-158 Integrà tras la cifra I da la LF dals 17 da dec. 1993, en vigur dapi il 1. da matg 1994
-(AS 1994 804; BBl 1993 I 805).
-156
-
-115
-
-220
-
-Dretg d’obligaziuns
-
 a.
 
 ils motivs da la relaschada en massa;
@@ -7967,7 +7959,7 @@ la perioda, entaifer la quala las desditgas duain vegnir pronunziadas.
 4 A l’uffizi chantunal da lavur trametta el ina copia da la communica-
 
 ziun tenor l’alinea 3.
-Art. 335g159
+Art. 335g158
 4. Procedura
 
 1 Il patrun sto communitgar en scrit a l’uffizi chantunal da lavur min-
@@ -7988,7 +7980,22 @@ da en massa, finescha ella 30 dis suenter che la relaschada en massa
 previsa è vegnida communitgada a l’uffizi chantunal da lavur, nun che
 la desditga entria en vigur ad in termin posteriur tenor las disposiziuns
 contractualas u legalas.
-Art. 335h160
+
+157
+158
+
+116
+
+Integrà tras la cifra I da la LF dals 17 da dec. 1993, en vigur dapi il 1. da matg 1994
+(AS 1994 804; BBl 1993 I 805).
+Integrà tras la cifra I da la LF dals 17 da dec. 1993, en vigur dapi il 1. da matg 1994
+(AS 1994 804; BBl 1993 I 805).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
+Art. 335h159
 5. Plan social
 a. Noziun e
 princips
@@ -7999,28 +8006,11 @@ fixeschan las mesiras per evitar desditgas, per limitar il dumber da
 desditgas e per mitigiar lur consequenzas.
 2 El na dastga betg periclitar la cuntinuitad dal manaschi.
 
-Art. 335i161
+Art. 335i160
 b. Obligaziun da 1 Il patrun sto manar tractativas cun ils lavurants cun la finamira da
 manar tractativas
 
 fixar in plan social, sch’el:
-
-159
-
-Integrà tras la cifra I da la LF dals 17 da dec. 1993, en vigur dapi il 1. da matg 1994
-(AS 1994 804; BBl 1993 I 805).
-Integrà tras l’agiunta tar la LF dals 21 da zercl. 2013, en vigur dapi il 1. da schan. 2014
-(AS 2013 4111; BBl 2010 6455).
-161 Integrà tras l’agiunta tar la LF dals 21 da zercl. 2013, en vigur dapi il 1. da schan. 2014
-(AS 2013 4111; BBl 2010 6455).
-160
-
-116
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 a.
 
 occupa normalmain almain 250 lavurants; e
@@ -8054,7 +8044,7 @@ represchentanza.
 lavurants pon clamar experts a las tractativas. Quels èn suttamess a
 l’obligaziun da discreziun envers persunas che n’appartegnan betg al
 manaschi.
-Art. 335j162
+Art. 335j161
 c. Fixaziun tras
 ina dretgira da
 cumpromiss
@@ -8065,7 +8055,24 @@ sto vegnir nominada ina dretgira da cumpromiss.
 2 La dretgira da cumpromiss fixescha in plan social tras ina sentenzia
 
 da cumpromiss lianta.
-Art. 335k163
+
+159
+
+Integrà tras l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014
+(AS 2013 4111; BBl 2010 6455).
+Integrà tras l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014
+(AS 2013 4111; BBl 2010 6455).
+161 Integrà tras l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014
+(AS 2013 4111; BBl 2010 6455).
+160
+
+117
+
+220
+
+Dretg d’obligaziuns
+
+Art. 335k162
 d. Durant ina
 procedura da
 concurs u
@@ -8074,6 +8081,7 @@ d’accumodament
 Las disposiziuns davart il plan social (art. 335h–335j) na valan betg
 per relaschadas en massa che han lieu durant ina procedura da concurs
 u d’accumodament che vegn concludida cun in contract d’accumodament.
+Art. 336163
 
 III. Protecziun
 cunter la
@@ -8084,30 +8092,12 @@ a. Princip
 
 1 La desditga d’ina relaziun da lavur è abusiva, sch’ella vegn pronun-
 
-Art. 336164
 ziada d’ina partida:
 a.
 
-per ina raschun che sa chatta tar la persunalitad da l’autra partida, nun che questa raschun stettia en in connex cun la rela-
-
-162
-
-Integrà tras l’agiunta tar la LF dals 21 da zercl. 2013, en vigur dapi il 1. da schan. 2014
-(AS 2013 4111; BBl 2010 6455).
-Integrà tras l’agiunta tar la LF dals 21 da zercl. 2013, en vigur dapi il 1. da schan. 2014
-(AS 2013 4111; BBl 2010 6455).
-164 Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989
-(AS 1988 1472; BBl 1984 II 551).
-163
-
-117
-
-220
-
-Dretg d’obligaziuns
-
-ziun da lavur u disturbia considerablamain la collavuraziun en
+per ina raschun che sa chatta tar la persunalitad da l’autra partida, nun che questa raschun stettia en in connex cun la relaziun da lavur u disturbia considerablamain la collavuraziun en
 il manaschi;
+
 b.
 
 perquai che l’autra partida exequescha in dretg constituziunal,
@@ -8124,13 +8114,16 @@ d.
 perquai che l’autra partida fa valair en buna fai pretensiuns
 che resultan tras la relaziun da lavur;
 
-e.165 perquai che l’autra partida presta obligatoricamain servetsch
+e.164 perquai che l’autra partida presta obligatoricamain servetsch
 militar u servetsch da protecziun civila svizzer u servetsch
 civil svizzer ubain ademplescha in’obligaziun legala che n’è
 betg vegnida surpigliada voluntarmain.
 2 La desditga da la relaziun da lavur tras il patrun è ultra da quai abusi-
 
 va, sch’ella vegn pronunziada:
+
+162
+
 a.
 
 perquai ch’il lavurant appartegna u n’appartegna betg ad ina
@@ -8144,22 +8137,13 @@ ch’è colliada cun l’interpresa, entant ch’il patrun na po betg
 cumprovar d’avair gì in motiv giustifitgà per pronunziar la
 desditga;
 
-c.166 en il rom d’ina relaschada en massa, senza avair consultà la represchentanza dals lavurants u – per mancanza d’ina tala – ils
-lavurants sezs (art. 335f).
-3 Sch’il mandat d’in represchentant dals lavurants va a fin pervia dal
-
-transferiment da la relaziun da lavur (art. 333), cuntinuescha sia protecziun tenor l’alinea 2 litera b uschè ditg, sco quai ch’il mandat avess
-durà en cas che la relaziun da lavur na fiss betg vegnida transferida.167
-
-165
-
-Versiun tenor la cifra 3 da l’agiunta tar la LF dals 6 d’oct.1995 davart il servetsch civil, en
-vigur dapi il 1. d’oct.1996 (AS 1996 1445; BBl 1994 III 1609).
-Integrà tras la cifra I da la LF dals 17 da dec. 1993, en vigur dapi il 1. da matg 1994
-(AS 1994 804; BBl 1993 I 805).
-167 Integrà tras la cifra I da la LF dals 17 da dec. 1993, en vigur dapi il 1. da matg 1994
-(AS 1994 804; BBl 1993 I 805).
-166
+Integrà tras l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014
+(AS 2013 4111; BBl 2010 6455).
+Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989
+(AS 1988 1472; BBl 1984 II 551).
+164 Versiun tenor la cifra 3 da l’agiunta da la LF dals 6 d’oct. 1995 davart il servetsch civil,
+en vigur dapi il 1. d’oct. 1996 (AS 1996 1445; BBl 1994 III 1609).
+163
 
 118
 
@@ -8167,7 +8151,13 @@ Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
 
-Art. 336a168
+c.165 en il rom d’ina relaschada en massa, senza avair consultà la represchentanza dals lavurants u – per mancanza d’ina tala – ils
+lavurants sezs (art. 335f).
+3 Sch’il mandat d’in represchentant dals lavurants va a fin pervia dal
+
+transferiment da la relaziun da lavur (art. 333), cuntinuescha sia protecziun tenor l’alinea 2 litera b uschè ditg, sco quai ch’il mandat avess
+durà en cas che la relaziun da lavur na fiss betg vegnida transferida.166
+Art. 336a167
 b. Sancziuns
 
 1 La partida che desdi la relaziun da lavur en moda abusiva, ha da
@@ -8179,8 +8169,8 @@ circumstanzas; ella na dastga dentant betg surpassar l’import che correspunda 
 3 Sche la desditga è abusiva tenor l’artitgel 336 alinea 2 litera c, na
 
 dastga l’indemnisaziun betg importar dapli ch’il salari dal lavurant per
-2 mais.169
-Art. 336b170
+2 mais.168
+Art. 336b169
 c. Procedura
 
 1 Tgi che vul far valair ina indemnisaziun sin basa dals artitgels 336 e
@@ -8190,41 +8180,20 @@ c. Procedura
 
 na sa cunvegnan betg da cuntinuar cun la relaziun da lavur, po la partida che ha survegnì la desditga far valair ses dretg da survegnir ina indemnisaziun. Sch’i na vegn betg purtà plant entaifer 180 dis suenter la
 finiziun da la relaziun da lavur, scada il dretg.
-Art. 336c171
-2. Desditga da
-temp maladattà
-a. Tras il patrun
 
-1 Suenter la fin dal temp d’emprova na dastga il patrun betg desdir la
+165
 
-relaziun da lavur:
-a.172 durant che l’autra partida presta obligatoricamain servetsch
-militar u servetsch da protecziun civila svizzer u servetsch
-civil svizzer e – sch’il servetsch dura passa 11173 dis – durant
-las 4 emnas avant e suenter;
-b.
-
-168
-169
-170
-171
-172
-173
-
-durant ch’il lavurant è – senza sia culpa – impedì cumplettamain u parzialmain da lavurar pervia da malsogna u d’accident, e quai l’emprim onn da servetsch durant 30 dis, a partir
-
-Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989
-(AS 1988 1472; BBl 1984 II 551).
 Integrà tras la cifra I da la LF dals 17 da dec. 1993, en vigur dapi il 1. da matg 1994
 (AS 1994 804; BBl 1993 I 805).
-Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989
+Integrà tras la cifra I da la LF dals 17 da dec. 1993, en vigur dapi il 1. da matg 1994
+(AS 1994 804; BBl 1993 I 805).
+167 Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989
 (AS 1988 1472; BBl 1984 II 551).
-Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989
+168 Integrà tras la cifra I da la LF dals 17 da dec. 1993, en vigur dapi il 1. da matg 1994
+(AS 1994 804; BBl 1993 I 805).
+169 Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989
 (AS 1988 1472; BBl 1984 II 551).
-Versiun tenor la cifra 3 da l’agiunta tar la LF dals 6 d’oct.1995 davart il servetsch civil, en
-vigur dapi il 1. d’oct.1996 (AS 1996 1455; BBl 1994 III 1609).
-Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala [art. 33 LRC;
-AS 1974 1051].
+166
 
 119
 
@@ -8232,8 +8201,24 @@ AS 1974 1051].
 
 Dretg d’obligaziuns
 
+Art. 336c170
+2. Desditga da
+temp maladattà
+a. Tras il patrun
+
+1 Suenter la fin dal temp d’emprova na dastga il patrun betg desdir la
+
+relaziun da lavur:
+a.171 durant che l’autra partida presta obligatoricamain servetsch
+militar u servetsch da protecziun civila svizzer u servetsch
+civil svizzer e – sch’il servetsch dura passa 11172 dis – durant
+las 4 emnas avant e suenter;
+b.
+
+durant ch’il lavurant è – senza sia culpa – impedì cumplettamain u parzialmain da lavurar pervia da malsogna u d’accident, e quai l’emprim onn da servetsch durant 30 dis, a partir
 dal segund fin e cun il 5avel onn da servetsch durant 90 dis ed
 a partir dal 6avel onn da servetsch durant 180 dis;
+
 c.
 
 durant la gravidanza e durant las 16 emnas suenter la pagliola;
@@ -8254,7 +8239,7 @@ fin d’in mais u la fin d’ina emna da lavur, e sche quest termin final n’è
 betg identic cun la fin dal termin da desditga ch’è vegnì cuntinuà, sa
 prolunghescha il termin da desditga fin al proxim termin final.
 
-Art. 336d174
+Art. 336d173
 b. Tras il
 lavurant
 
@@ -8266,6 +8251,24 @@ las premissas da l’artitgel 336c alinea 1 litera a e sch’il lavurant ha da
 surpigliar questa activitad durant l’impediment.
 2 L’artitgel 336c alineas 2 e 3 è applitgabel analogamain.
 
+170
+
+Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989
+(AS 1988 1472; BBl 1984 II 551).
+Versiun tenor la cifra 3 da l’agiunta da la LF dals 6 d’oct. 1995 davart il servetsch civil,
+en vigur dapi il 1. d’oct. 1996 (AS 1996 1455; BBl 1994 III 1609).
+172 Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala [art. 33 LRC;
+AS 1974 1051].
+173 Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989
+(AS 1988 1472; BBl 1984 II 551).
+171
+
+120
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 337
 IV. Schliaziun
 immediata
@@ -8276,28 +8279,13 @@ impurtants
 1 Per motivs impurtants po tant il patrun sco er il lavurant schliar da
 
 tut temp immediatamain la relaziun da lavur; la schliaziun immediata
-sto vegnir motivada en scrit, sche l’autra partida pretenda quai.175
+sto vegnir motivada en scrit, sche l’autra partida pretenda quai.174
 2 Sco motiv impurtant vala en spezial mintga circumstanza che na per-
 
 metta – tenor las reglas da buna fai – betg pli a la persuna che ha pronunzià la desditga da cuntinuar cun la relaziun da lavur.
 3 Davart l’existenza da talas circumstanzas decida il derschader tenor
 
 ses appreziar; el na dastga dentant renconuscher en nagin cas sco motiv impurtant il fatg ch’il lavurant è stà impedì senza sia culpa da lavurar.
-
-174
-175
-
-120
-
-Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989
-(AS 1988 1472; BBl 1984 II 551).
-Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989
-(AS 1988 1472; BBl 1984 II 551).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 337a
 b. Pervia
 d’insolvenza
@@ -8307,7 +8295,6 @@ Sch’il patrun daventa insolvent, po il lavurant schliar immediatamain
 la relaziun da lavur, nun ch’ina garanzia vegnia prestada ad el entaifer
 in termin adequat per sias pretensiuns che resultan tras la relaziun da
 lavur.
-Art. 337b
 
 2. Consequenzas
 a. En cas
@@ -8316,6 +8303,7 @@ giustifitgada
 
 1 Sch’il
 
+Art. 337b
 motiv impurtant per schliar immediatamain la relaziun da
 lavur è quel ch’ina partida contrahenta ha violà il contract, sto questa
 partida contrahenta indemnisar l’entir donn, e quai resguardond tut las
@@ -8325,7 +8313,7 @@ pretensiuns che resultan tras la relaziun da lavur.
 
 quenzas pecuniaras da la schliaziun immediata, tegnend quint da tut
 las circumstanzas.
-Art. 337c176
+Art. 337c175
 b. En cas
 da relaschada
 nungiustifitgada
@@ -8340,7 +8328,21 @@ fin da la relaziun da lavur sco er quai ch’el ha gudagnà tras in’autra
 lavur u ha tralaschà intenziunadamain da gudagnar.
 3 Il derschader po obligar il patrun da pajar al lavurant ina indemnisa-
 
-ziun ch’el fixescha tenor liber appreziar, tegnend quint da tut las circumstanzas; questa indemnisaziun na dastga dentant betg surpassar il
+ziun ch’el fixescha tenor liber appreziar, tegnend quint da tut las cir174
+175
+
+Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989
+(AS 1988 1472; BBl 1984 II 551).
+Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989
+(AS 1988 1472; BBl 1984 II 551).
+
+121
+
+220
+
+Dretg d’obligaziuns
+
+cumstanzas; questa indemnisaziun na dastga dentant betg surpassar il
 salari dal lavurant per 6 mais.
 Art. 337d
 c. Betg cumparair a la lavur
@@ -8361,20 +8363,9 @@ derschader reducir l’indemnisaziun tenor ses appreziar.
 
 dretg da survegnir ina indemnisaziun n’extingua betg tras
 scuntrada, sto el vegnir fatg valair tras plant u tras scussiun entaifer 30
+dis, dapi ch’il lavurant n’è betg cumparì a la lavur u ha bandunà la lavur; cas cuntrari scada il dretg.176
 
-176
-
-Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989
-(AS 1988 1472; BBl 1984 II 551).
-
-121
-
-220
-
-Dretg d’obligaziuns
-
-dis, dapi ch’il lavurant n’è betg cumparì a la lavur u ha bandunà la lavur; cas cuntrari scada il dretg.177
-4 …178
+4 …177
 
 Art. 338
 V. Mort
@@ -8388,7 +8379,7 @@ dal lavurant
 
 onns da servetsch per 2 ulteriurs mais, quintà dal di da la mort davent,
 sch’il lavurant lascha enavos in conjugal, in partenari registrà ubain
-uffants minorens u – per mancanza da quests ertavels – autras persunas, vers las qualas el ha ademplì in’obligaziun da sustegn.179
+uffants minorens u – per mancanza da quests ertavels – autras persunas, vers las qualas el ha ademplì in’obligaziun da sustegn.178
 Art. 338a
 
 2. Mort
@@ -8402,6 +8393,23 @@ cas d’in transferiment dal manaschi èn applitgablas confurm al senn.
 
 sguard da la persuna dal patrun, extingua ella cun sia mort; il lavurant
 po dentant pretender ina indemnisaziun adequata per il donn che resulta per el, perquai che la relaziun da lavur è ida a fin anticipadamain.
+
+176
+
+Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989
+(AS 1988 1472; BBl 1984 II 551). Cuntrari al sboz dal Cussegl federal ha l’Assamblea
+federala acceptà in text ch’è dal tuttafatg identic cun la versiun oriunda.
+177 Abolì tras la cifra I da la LF dals 18 da mars 1988, cun effect dapi il 1. da schan. 1989
+(AS 1988 1472; BBl 1984 II 551).
+178 Versiun tenor la cifra 11 da l’agiunta da la L da partenadi dals 18 da zer. 2004, en vigur
+dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
+
+122
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 339
 VI. Consequenzas da la fin
 da la relaziun
@@ -8420,23 +8428,6 @@ per vegnir liquidadas, betg per dapli che 2 onns.
 3 La pretensiun d’ina participaziun al resultat da la fatschenta sto ve-
 
 gnir pajada a norma da l’artitgel 323 alinea 3.
-
-177
-
-Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989
-(AS 1988 1472; BBl 1984 II 551). Cuntrari al sboz dal Cussegl federal ha l’Assamblea
-federala acceptà in text ch’è dal tuttafatg identic cun la versiun oriunda.
-178 Abolì per il 1. da schan. 1989 tras la cifra I da la LF dals 18 da mars 1988 (AS 1988 1472;
-BBl 1984 II 551).
-179 Versiun tenor la cifra 11 da l’agiunta tar la L da partenadi dals 18 da zercl. 2004, en vigur
-dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
-
-122
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 339a
 2. Restituziun
 
@@ -8459,16 +8450,28 @@ saziun da partenza.
 
 2 Sch’il lavurant mora durant la relaziun da lavur, sto l’indemnisaziun
 
-vegnir pajada al conjugal survivent, al partenari registrà ubain als uffants minorens u – per mancanza da quests ertavels – ad autras persunas, vers las qualas il lavurant ha ademplì in’obligaziun da sustegn.180
+vegnir pajada al conjugal survivent, al partenari registrà ubain als uffants minorens u – per mancanza da quests ertavels – ad autras persunas, vers las qualas il lavurant ha ademplì in’obligaziun da sustegn.179
 Art. 339c
 b. Autezza
 e pajament
+
+179
 
 1 L’autezza da l’indemnisaziun po vegnir fixada tras ina cunvegna en
 
 scrit, tras in contract normal u tras in contract collectiv da lavur; ella
 na dastga dentant betg sutpassar l’import che correspunda al salari dal
 lavurant per 2 mais.
+
+Versiun tenor la cifra 11 da l’agiunta da la L da partenadi dals 18 da zer. 2004, en vigur
+dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
+
+123
+
+220
+
+Dretg d’obligaziuns
+
 2 Sche l’autezza da l’indemnisaziun n’è betg determinada, sto ella ve-
 
 gnir fixada dal derschader tenor ses appreziar, tegnend quint da tut las
@@ -8483,18 +8486,6 @@ vegniss en ina situaziun d’urgenza, pajond questa indemnisaziun.
 termin da pajament po dentant vegnir suspendì tras ina cunvegna en
 scrit, tras in contract normal u tras in contract collectiv da lavur ubain
 tras il derschader.
-
-180
-
-Versiun tenor la cifra 11 da l’agiunta tar la L da partenadi dals 18 da zercl. 2004, en vigur
-dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
-
-123
-
-220
-
-Dretg d’obligaziuns
-
 Art. 339d
 c. Prestaziuns da
 cumpensaziun
@@ -8503,7 +8494,7 @@ cumpensaziun
 
 per il persunal, pon questas prestaziuns vegnir deducidas da l’indemnisaziun da partenza, uschenavant ch’ellas èn vegnidas finanziadas
 ubain dal patrun ubain da l’instituziun da prevenziun per il persunal
-sin basa da contribuziuns dal patrun.181
+sin basa da contribuziuns dal patrun.180
 2 Il patrun n’ha er betg da pajar ina indemnisaziun, sch’el s’oblighe-
 
 scha da pajar al lavurant prestaziuns da prevenziun futuras u lascha
@@ -8530,6 +8521,18 @@ Art. 340a
 il temp ed areguard l’object per excluder in engrevgiament malgist da
 l’avegnir economic dal lavurant; il scumond dastga surpassar 3 onns
 mo sut circumstanzas spezialas.
+180
+
+124
+
+Versiun tenor la cifra 2 da l’agiunta da la LF dals 25 da zer. 1982 davart la prevenziun
+professiunala per vegliadetgna, survivents ed invaliditad, en vigur dapi il
+1. da schan. 1985 (AS 1983 797 art. 1 al. 1; BBl 1976 I 149).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 2 Il derschader po restrenscher tenor ses appreziar in scumond exces-
 
 siv da concurrenza, e quai tegnend quint da tut las circumstanzas e
@@ -8543,19 +8546,6 @@ sar il donn che resulta tras quai per il patrun.
 
 ziunal e sch’i n’è vegnì concludì nagut auter, po il lavurant sa deliberar dal scumond, pajond il chasti convenziunal; per mintga ulteriur
 donn sto el dentant star bun.
-
-181
-
-124
-
-Versiun tenor la cifra 2 da l’agiunta tar la LF dals 25 da zercl. 1982 davart la prevenziun
-professiunala per vegliadetgna, survivents ed invaliditad, en vigur dapi il
-1. da schan. 1985 (AS 1983 797 art. 1 al. 1; BBl 1976 I 149).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 3 Sin basa d’ina cunvegna speziala en scrit po il patrun pretender – ul-
 
 tra dal chasti convenziunal e da l’indemnisaziun d’ulteriurs donns –
@@ -8587,6 +8577,13 @@ collectiv da lavur.
 2 Las prescripziuns generalas davart la surannaziun èn applitgablas per
 
 las pretensiuns che resultan tras la relaziun da lavur.
+
+125
+
+220
+
+Dretg d’obligaziuns
+
 Art. 342
 I. Resalva
 dal dretg public
@@ -8595,7 +8592,7 @@ il dretg civil
 
 1 Resalvadas restan:
 
-a.182 las prescripziuns da la Confederaziun, dals chantuns e da las
+a.181 las prescripziuns da la Confederaziun, dals chantuns e da las
 vischnancas davart la relaziun da servetsch da dretg public,
 nun ch’ellas concernian l’artitgel 331 alinea 5 ed ils artitgels
 331a–331e;
@@ -8609,22 +8606,10 @@ chantuns davart la lavur e davart la furmaziun professiunala.
 lavur e davart la furmaziun professiunala imponan al patrun u al lavurant in’obligaziun da dretg public, ha l’autra partida contrahenta il
 dretg da pretender l’adempliment sin via civila, sche l’obligaziun
 pudess esser ina part d’in contract individual da lavur.
-
-182
-
-Versiun tenor la cifra II 2 da la LF dals 18 da dec. 1998, en vigur dapi il 1. da matg 1999
-(AS 1999 1384; BBl 1998 5569).
-
-125
-
-220
-
-Dretg d’obligaziuns
-
-Art. 343183
+Art. 343182
 
 Segund chapitel: Ils contracts individuals spezials da lavur
-A.184 Il contract d’emprendissadi
+A.183 Il contract d’emprendissadi
 Art. 344
 I. Noziun
 e furmaziun
@@ -8648,6 +8633,22 @@ nala, il salari, il temp d’emprova, il temp da lavur e las vacanzas.
 
 dapli che 3 mais. Sche las partidas contrahentas n’han betg fixà in
 temp d’emprova en il contract d’emprendissadi, vala in temp d’emprova da 3 mais.
+181
+
+Versiun tenor la cifra II 2 da la LF dals 18 da dec. 1998, en vigur dapi il 1. da matg 1999
+(AS 1999 1384; BBl 1998 5569).
+Abolì tras la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun
+effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+183 Versiun tenor la cifra II 3 da l’agiunta da la LF dals 13 da dec. 2002 davart la furmaziun
+professiunala, en vigur dapi il 1. da schan. 2004 (AS 2003 4557; BBl 2000 56868).
+182
+
+126
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 4 Avant sia fin po il temp d’emprova vegnir prolungà excepziunalmain
 
 fin a 6 mais, e quai tras ina cunvegna da las partidas e cun il consentiment da l’autoritad chantunala.
@@ -8667,34 +8668,19 @@ l’emprendist
 e da sia represchentanza
 legala
 
-183
-184
-
-126
-
 1 L’emprendist ha da far tut il pussaivel per cuntanscher la finamira da
 
-l’emprendissadi.
-
-Abolì tras la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 da dec. 2008, en vigur
-dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-Versiun tenor la cifra II 3 da l’agiunta tar la LF dals 13 da dec. 2002 davart la furmaziun
-professiunala, en vigur dapi il 1. da schan. 2004 (AS 2003 4557; BBl 2000 56868).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
-2 La represchentanza legala da l’emprendist ha da sustegnair il patrun
-
-il meglier pussaivel en l’adempliment da sia incumbensa ed ha da promover la buna enclegientscha tranter il patrun e l’emprendist.
-Art. 345a
 2. Obligaziuns
 spezialas dal
 patrun
 
 1 Il patrun ha da procurar che l’emprendissadi stettia sut la responsa-
 
+l’emprendissadi.
+2 La represchentanza legala da l’emprendist ha da sustegnair il patrun
+
+il meglier pussaivel en l’adempliment da sia incumbensa ed ha da promover la buna enclegientscha tranter il patrun e l’emprendist.
+Art. 345a
 bladad d’ina persuna dal fatg che posseda las abilitads professiunalas e
 las qualitads persunalas necessarias per quest intent.
 2 Il patrun ha da conceder a l’emprendist – senza reducir il salari – il
@@ -8730,8 +8716,13 @@ b.
 
 l’emprendist n’ha betg las disposiziuns corporalas u spiertalas
 ch’èn indispensablas per sia furmaziun ubain sia sanadad u sia
-morala è periclitada; l’emprendist ed eventualmain sia represchentanza legala ston l’emprim vegnir tadlads;
+127
 
+220
+
+Dretg d’obligaziuns
+
+morala è periclitada; l’emprendist ed eventualmain sia represchentanza legala ston l’emprim vegnir tadlads;
 c.
 
 la furmaziun na po betg vegnir terminada u po vegnir terminada mo sut cundiziuns considerablamain differentas da las cundiziuns previsas.
@@ -8747,12 +8738,6 @@ in attestat che cuntegna las infurmaziuns necessarias davart la professiun empre
 
 l’attestat er infurmar davart las abilitads, davart las prestaziuns e
 davart il cumportament da l’emprendist.
-
-127
-
-220
-
-Dretg d’obligaziuns
 
 B. Il contract d’engaschament dal viagiatur da commerzi
 Art. 347
@@ -8800,6 +8785,13 @@ contrahenta è domiciliada a l’exteriur.
 
 vegn il cuntegn, ch’è circumscrit en l’alinea precedent, determinà tras
 las prescripziuns legalas e tras las cundiziuns da lavur usitadas.
+
+128
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 3 La cunvegna a bucca vala mo per fixar il cumenzament da la lavur, il
 
 gener ed il territori da l’activitad da viagiatur sco per determinar ulteriuras disposiziuns che na stattan betg en cuntradicziun cun las prescripziuns legalas e cun il contract en scrit.
@@ -8821,13 +8813,6 @@ d’ina terza persuna.
 
 el observar ils pretschs ed autras cundiziuns da fatschenta ch’èn vegnids prescrits ad el, e per far midadas sto el resalvar il consentiment
 dal patrun.
-
-128
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 3 Il viagiatur da commerzi sto rapportar regularmain davart sia activi-
 
 tad da viagiatur, sto transmetter immediatamain las empustaziuns al
@@ -8860,9 +8845,17 @@ Art. 348b
 merzi mo autorisà d’intermediar fatschentas.
 2 Sch’il viagiatur da commerzi è autorisà da concluder fatschentas,
 
-s’extenda ses plainpudair sin tut ils acts giuridics che resultan per ordinari tras l’execuziun da questas fatschentas; senza in’autorisaziun speziala na dastga el dentant acceptar nagins pajaments da la clientella e
+s’extenda ses plainpudair sin tut ils acts giuridics che resultan per ordinari tras l’execuziun da questas fatschentas; senza in’autorisaziun spe-
+
+129
+
+220
+
+Dretg d’obligaziuns
+
+ziala na dastga el dentant acceptar nagins pajaments da la clientella e
 permetter nagins termins da pajament.
-3 L’artitgel 34 da la Lescha federala dals 2 d’avrigl 1908185 davart il
+3 L’artitgel 34 da la Lescha federala dals 2 d’avrigl 1908184 davart il
 contract d’assicuranza resta resalvà.
 
 Art. 349
@@ -8879,17 +8872,7 @@ dentant il dretg da concluder persunalmain fatschentas cun la clientella
 da l’intschess u dal circul dal viagiatur da commerzi.
 2 Il patrun po midar unilateralmain la disposiziun contractuala concer-
 
-nent l’intschess u concernent il circul da clientella, sch’in motiv giusti185
-
-SR 221.229.1
-
-129
-
-220
-
-Dretg d’obligaziuns
-
-fitgà al sforza da far ina midada avant la fin dal termin da desditga; en
+nent l’intschess u concernent il circul da clientella, sch’in motiv giustifitgà al sforza da far ina midada avant la fin dal termin da desditga; en
 quest cas resta dentant resalvà il dretg dal viagiatur da commerzi da
 pretender ina indemnisaziun e da schliar la relaziun da lavur per motivs impurtants.
 Art. 349a
@@ -8919,6 +8902,17 @@ circul.
 
 vegnì attribuì exclusivamain al viagiatur da commerzi, sto vegnir pajada ad el la provisiun mo per las fatschentas ch’el intermediescha u
 concluda.
+
+184
+
+130
+
+SR 221.229.1
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 3 Sche la valur d’ina fatschenta na po betg anc vegnir determinada
 
 exactamain il mument che la provisiun sto vegnir pajada, sto la provisiun l’emprim vegnir pajada sin basa d’ina valur minimala che vegn
@@ -8942,12 +8936,6 @@ impedì senza sia culpa d’exequir sia activitad da viagiatur.
 
 ch’el è impedì senza sia culpa d’exequir sia activitad da viagiatur, sto
 el – sin dumonda dal patrun – lavurar en ses manaschi, premess ch’el
-130
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 saja abel da prestar questa lavur e premess che questa lavur possia vegnir pretendida dad el.
 Art. 349d
 3. Expensas
@@ -8971,6 +8959,13 @@ chaussas moviblas e vaglias sco er pajaments ch’el ha prendì en consegna da l
 
 schar, sin tariffas da pretschs, sin glistas da la clientella e sin auters
 documents.
+
+131
+
+220
+
+Dretg d’obligaziuns
+
 Art. 350
 IV. Fin
 dal contract
@@ -8978,7 +8973,6 @@ dal contract
 speziala
 
 1 Sche la provisiun importa almain in 5avel dal salari e sch’ella è
-
 suttamessa a fluctuaziuns stagiunalas considerablas, dastga il patrun
 desdir la relaziun da lavur al viagiatur da commerzi, che ha lavurà per
 el dapi la fin da la stagiun precedenta, durant la nova stagiun mo per la
@@ -8999,19 +8993,13 @@ da la relaziun da lavur, e quai senza resguardar il mument da lur acceptaziun e 
 2 A la fin da la relaziun da lavur ha il viagiatur da commerzi da restituir ils musters ed ils models, las tariffas da pretschs e las glistas da la
 clientella sco er auters documents ch’èn vegnids mess a sia disposiziun per sia activitad da viagiatur; il dretg da retenziun restà resalvà.
 
-131
-
-220
-
-Dretg d’obligaziuns
-
 C. Il contract da lavur a chasa
 Art. 351
 I. Noziun
 e furmaziun
 1. Noziun
 
-Tras il contract da lavur a chasa s’oblighescha il lavurant a chasa186
+Tras il contract da lavur a chasa s’oblighescha il lavurant a chasa185
 d’exequir sulet u cun agid da ses confamigliars lavurs pajadas per il
 patrun, e quai en sia atgna abitaziun u en in’autra localitad da sia
 tscherna.
@@ -9021,6 +9009,10 @@ Art. 351a
 cundiziuns
 da lavur
 
+185
+
+132
+
 1 Avant che confidar la lavur ha il patrun da communitgar al lavurant a
 
 chasa las cundiziuns ch’èn relevantas per sia execuziun, en spezial ils
@@ -9028,6 +9020,15 @@ detagls che n’èn betg reglads en las cundiziuns generalas da lavur; el
 sto inditgar il material ch’il lavurant a chasa ha da procurar sez e sto
 communitgar en scrit tant l’indemnisaziun per quest material sco er il
 salari.
+
+Expressiun tenor l’art. 21 cifra 1 da la LF dals 20 da mars 1981 davart la lavur a chasa, en
+vigur dapi il 1. d’avrigl 1983 (AS 1983 108; BBl 1980 II 282). Questa midada è
+resguardada en ils art. 351–354 ed en l’art. 362 al. 1
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 2 Sch’il salari e sche l’indemnisaziun per il material ch’il lavurant a
 
 chasa ha da procurar sez na vegnan betg communitgads en scrit avant
@@ -9059,19 +9060,6 @@ utensils da lavur.
 rial u ch’ils utensils da lavur mess a disposiziun han mancanzas, sto el
 infurmar immediatamain il patrun e spetgar sias instrucziuns, avant
 che cuntinuar cun la lavur.
-
-186
-
-132
-
-Expressiun tenor l’art. 21 cifra 1 da la LF dals 20 da mars 1981 davart la lavur a chasa, en
-vigur dapi il 1. d’avrigl 1983 (AS 1983 108; BBl 1980 II 282). Questa midada è
-resguardada en ils art. 351–354 ed en l’art. 362 al. 1
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 3 Sch’il lavurant a chasa ha donnegià per sia culpa il material u ils
 
 utensils da lavur ch’èn vegnids mess a sia disposiziun, sto el star bun
@@ -9102,6 +9090,13 @@ auters cas mintgamai, cur ch’il product vegn furnì.
 2 Cun mintga pajament dal salari sto vegnir surdà al lavurant a chasa
 
 in rendaquint en scrit che inditgescha il motiv per eventualas deducziuns dal salari.
+
+133
+
+220
+
+Dretg d’obligaziuns
+
 Art. 353b
 b. En cas
 d’impediment
@@ -9129,12 +9124,6 @@ relaziun da lavur – cun resalva d’ina autra cunvegna – sco concludida
 per in temp illimità; en ils auters cas vala ella sco concludida per in
 temp limità.
 
-133
-
-220
-
-Dretg d’obligaziuns
-
 D. Applitgabladad da las prescripziuns generalas
 Art. 355
 Per il contract d’emprendissadi, per il contract d’engaschament dal
@@ -9159,6 +9148,13 @@ la fin da las singulas relaziuns da lavur tranter ils patruns ed ils lavurants p
 
 sche quellas concernan la relaziun tranter ils patruns ed ils lavurants, u
 po sa restrenscher a la fixaziun da talas disposiziuns.
+
+134
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 3 Il contract collectiv da lavur po plinavant reglar ils dretgs e las obli-
 
 gaziuns da las partidas contrahentas tranter ellas sco er la controlla e
@@ -9186,13 +9182,6 @@ participar ad ina federaziun contrahenta, èn nunvalaivlas.
 partidas contrahentas che duain excluder ils lavurants d’ina tscherta
 professiun u d’ina tscherta activitad ubain da la scolaziun ch’è necessaria per quest intent u che duain restrenscher els en quest reguard, èn
 nunvalaivlas.
-
-134
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 3 Disposiziuns e cunvegnas en il senn da l’alinea precedent èn excep-
 
 ziunalmain valaivlas, sch’ellas èn giustifitgadas sin basa d’interess
@@ -9214,6 +9203,13 @@ quellas sco nunvalaivlas u reducir quellas a la mesira admissibla; disposiziuns 
 
 partidas contrahentas che duain sfurzar ils commembers da federaziuns da sa participar al contract collectiv, èn nunvalaivlas, sche questas federaziuns na pon betg sa participar al contract collectiv da lavur
 u concluder in contract analog.
+
+135
+
+220
+
+Dretg d’obligaziuns
+
 Art. 356c
 4. Furma
 e durada
@@ -9241,12 +9237,6 @@ participads
 
 davart il cuntegn e davart la fin da las singulas relaziuns da lavur valan
 – per la durada dal contract – directamain e stringentamain per ils patruns e per ils lavurants participads, nun ch’il contract collectiv da lavur disponia insatge auter.
-135
-
-220
-
-Dretg d’obligaziuns
-
 2 Cunvegnas tranter ils patruns ed ils lavurants participads che cuntra-
 
 fan a las disposiziuns stringentas, èn nunvalaivlas e vegnan remplazzadas tras las disposiziuns dal contract collectiv da lavur; cunvegnas
@@ -9270,10 +9260,17 @@ Art. 357b
 3. Execuziun
 communabla
 
+136
+
 1 En in contract collectiv da lavur ch’è vegnì concludì tranter federa-
 
 ziuns pon las partidas contrahentas concluder ch’ellas hajan communablamain il dretg da pretender dals patruns e dals lavurants participads ch’il contract vegnia observà, sch’i sa tracta da las suandantas
 chaussas:
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 a.
 
 conclusiun, cuntegn e fin da la relaziun da lavur; il dretg sa referescha dentant mo a la constataziun;
@@ -9301,14 +9298,8 @@ III. Relaziun
 cun il dretg
 stringent
 
-136
-
 Il dretg stringent da la Confederaziun e dals chantuns ha la precedenza
 vers las disposiziuns dal contract collectiv da lavur; a favur dals lavurants pon dentant vegnir fixadas disposiziuns divergentas, nun ch’i resultia insatge auter tras il dretg stringent.
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 B. Il contract normal da lavur
 Art. 359
@@ -9339,6 +9330,12 @@ relaschar il contract; en ils auters cas ha il chantun questa cumpetenza.
 
 tgà adequatamain, fixond in termin, entaifer il qual mintgin che po far
 valair vardaivlamain in interess, po prender posiziun en scrit en chaussa;
+137
+
+220
+
+Dretg d’obligaziuns
+
 ultra da quai ston vegnir tadladas las federaziuns professiunalas e las
 uniuns d’utilitad publica interessadas.
 3 Il contract normal da lavur entra en vigur, suenter ch’el è vegnì pu-
@@ -9357,14 +9354,7 @@ las relaziuns da lavur ch’èn suttamessas ad el, nun ch’i vegnia concludì i
 
 schan da singulas da sias disposiziuns, stoppian vegnir fixadas en scrit
 per esser valaivlas.
-
-137
-
-220
-
-Dretg d’obligaziuns
-
-Art. 360a187
+Art. 360a186
 IV. Salaris
 minimals
 1. Premissas
@@ -9385,6 +9375,26 @@ da la populaziun. Els ston tegnair quint adequatamain dals interess da
 las minoritads en las branschas u en las professiuns pertutgadas, sche
 quests interess èn il resultat da differenzas regiunalas u da differenzas
 en ils manaschis.
+3 Sche las disposiziuns davart il salari minimal en in contract normal
+
+da lavur tenor l’alinea 1 vegnan violadas repetidamain u sch’i èn avant
+maun indizis ch’i pudessan resultar novs abus tenor l’alinea 1 suenter
+la scrudada dal contract normal da lavur, po l’autoritad cumpetenta
+prolungar il contract normal da lavur per ina durada limitada sin proposta da la cumissiun tripartita.187
+186
+187
+
+138
+
+Integrà tras la cifra 2 da l’agiunta da la LF dals 8 d’oct. 1999 davart ils lavurants tramess
+en Svizra, en vigur dapi il 1. da zer. 2004 (AS 2003 1370; BBl 1999 6128).
+Integrà tras la cifra II da la LF dals 30 da sett. 2016, en vigur dapi il 1. d’avrigl 2017
+(AS 2017 2077; BBl 2015 5845).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 360b188
 2. Cumissiuns
 tripartitas
@@ -9411,20 +9421,6 @@ midar u d’abolir il contract normal da lavur.
 
 las cumissiuns tripartitas il dretg da survegnir infurmaziuns en ils manaschis e da prender invista da tut ils documents ch’èn necessaris per
 far la retschertga. En cas da dispita decida in’autoritad che vegn designada per quest intent da la Confederaziun respectivamain dal chantun.
-187
-188
-
-138
-
-Integrà tras la cifra 2 da l’agiunta tar la LF dals 8 d’oct.1999 davart ils lavurants tramess
-en Svizra, en vigur dapi il 1. da zercl. 2004 (AS 2003 1370; BBl 1999 6128).
-Integrà tras la cifra 2 da l’agiunta tar la LF dals 8 d’oct.1999 davart ils lavurants tramess
-en Svizra, en vigur dapi il 1. da zercl. 2003 (AS 2003 1370; BBl 1999 6128).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 6 Sche quai è necessari per far lur scleriments, pon las cumissiuns tripar-
 
 titas retrair da l’Uffizi federal da statistica – sin dumonda – las datas da
@@ -9440,6 +9436,28 @@ en questa funcziun.
 2 Questa obligaziun vala er suenter l’extrada or da la cumissiun tripar-
 
 tita.
+
+188
+
+Integrà tras la cifra 2 da l’agiunta da la LF dals 8 d’oct. 1999 davart ils lavurants tramess
+en Svizra, en vigur dapi il 1. da zer. 2003 (AS 2003 1370; BBl 1999 6128).
+Integrà tras l’art. 2 cifra 2 dal COF dals 17 da dec. 2004 pertutgant l’approvaziun e la
+realisaziun dal protocol concernent l’extensiun da la cunvegna davart la libra circulaziun
+da persunas sin ils novs stadis commembers da la CE tranter la Confederaziun svizra d’ina
+vart e la Communitad europeica e ses stadis commembers da l’autra vart sco er pertutgant
+l’approvaziun da la revisiun da las mesiras accumpagnantas concernent la libra
+circulaziun da persunas, en vigur dapi il 1. d’avrigl 2006 (AS 2006 979; BBl 2004 5891
+6565).
+190 Integrà tras la cifra 2 da l’agiunta da la LF dals 8 d’oct. 1999 davart ils lavurants tramess
+en Svizra, en vigur dapi il 1. da zer. 2003 (AS 2003 1370; BBl 1999 6128).
+189
+
+139
+
+220
+
+Dretg d’obligaziuns
+
 Art. 360d191
 4. Effects
 
@@ -9459,39 +9477,8 @@ Art. 360f 193
 
 6. Communicaziun
 
-189
-
-190
-191
-192
-193
-194
-
 Sch’in chantun relascha in contract normal da lavur en applicaziun da
 l’artitgel 360a, trametta el in exemplar a l’uffizi federal cumpetent194.
-
-Integrà tras l’art. 2 cifra 2 dal COF dals 17 da dec. 2004 pertutgant l’approvaziun e la
-realisaziun dal protocol concernent l’extensiun da la cunvegna davart la libra circulaziun
-da persunas sin ils novs stadis commembers da la CE tranter la Confederaziun svizra d’ina
-vart e la Communitad europeica e ses stadis commembers da l’autra vart sco er pertutgant
-l’approvaziun da la revisiun da las mesiras accumpagnantas concernent la libra
-circulaziun da persunas, en vigur dapi il 1. d’avrigl 2006 (AS 2006 979; BBl 2004 5891
-6565).
-Integrà tras la cifra 2 da l’agiunta tar la LF dals 8 d’oct.1999 davart ils lavurants tramess
-en Svizra, en vigur dapi il 1. da zercl. 2003 (AS 2003 1370; BBl 1999 6128).
-Integrà tras la cifra 2 da l’agiunta tar la LF dals 8 d’oct.1999 davart ils lavurants tramess
-en Svizra, en vigur dapi il 1. da zercl. 2004 (AS 2003 1370; BBl 1999 6128).
-Integrà tras la cifra 2 da l’agiunta tar la LF dals 8 d’oct.1999 davart ils lavurants tramess
-en Svizra, en vigur dapi il 1. da zercl. 2004 (AS 2003 1370; BBl 1999 6128).
-Integrà tras la cifra 2 da l’agiunta tar la LF dals 8 d’oct.1999 davart ils lavurants tramess
-en Svizra, en vigur dapi il 1. da zercl. 2004 (AS 2003 1370; BBl 1999 6128).
-Actualmain il Secretariat da stadi per l’economia (SECO).
-
-139
-
-220
-
-Dretg d’obligaziuns
 
 Quart chapitel: Prescripziuns stringentas
 Art. 361
@@ -9500,6 +9487,8 @@ las disposiziuns
 a disfavur
 dal lavurant
 e dal patrun
+
+191
 
 1 Tras ina cunvegna, tras in contract normal u tras in contract collectiv
 
@@ -9534,14 +9523,27 @@ artitgel 331:
 
 alineas 1 e 2 (prestaziuns a la prevenziun dal persunal)
 
+Integrà tras la cifra 2 da l’agiunta da la LF dals 8 d’oct. 1999 davart ils lavurants tramess
+en Svizra, en vigur dapi il 1. da zer. 2004 (AS 2003 1370; BBl 1999 6128).
+Integrà tras la cifra 2 da l’agiunta da la LF dals 8 d’oct. 1999 davart ils lavurants tramess
+en Svizra, en vigur dapi il 1. da zer. 2004 (AS 2003 1370; BBl 1999 6128).
+193 Integrà tras la cifra 2 da l’agiunta da la LF dals 8 d’oct. 1999 davart ils lavurants tramess
+en Svizra, en vigur dapi il 1. da zer. 2004 (AS 2003 1370; BBl 1999 6128).
+194 Actualmain il Secretariat da stadi per l’economia (SECO).
+192
+
+140
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
 artitgel 331b:
+
+220
 
 (cessiun ed impegnaziun da pretensiuns da prestaziuns da prevenziun)195
 
 …196
 artitgel 334:
-
-195
 
 alinea 3 (desditga d’ina relaziun da lavur da
 blers onns)
@@ -9582,21 +9584,7 @@ artitgel 337b:
 alinea 1 (consequenzas en cas da schliaziun
 giustifitgada)
 
-Integrà tras la cifra 2 da l’agiunta tar la LF dals 17 da dec. 1993 davart la libra circulaziun,
-en vigur dapi il 1. da schan. 1995 (AS 1994 2386; BBl 1992 III 533).
-Abolì per il 1. da schan. 1995 tras la cifra 2 da l’agiunta tar la LF dals 17 da dec. 1993
-davart la libra circulaziun (AS 1994 2386; BBl 1992 III 533).
-197 Integrà tras l’agiunta tar la LF dals 21 da zercl. 2013, en vigur dapi il 1. da schan. 2014
-(AS 2013 4111; BBl 2010 6455).
-196
-
-140
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
 artitgel 337d:
-
-220
 
 (consequenzas, sch’il lavurant na cumpara betg a la
 lavur u banduna la lavur senza motivs giustifitgads)
@@ -9635,6 +9623,26 @@ artitgel 350a:
 
 alinea 2 (restituziun).199
 
+195
+
+Integrà tras la cifra 2 da l’agiunta da la LF dals 17 da dec. 1993 davart la libra circulaziun,
+en vigur dapi il 1. da schan. 1995 (AS 1994 2386; BBl 1992 III 533).
+Abolì tras la cifra 2 da l’agiunta da la LF dals 17 da dec. 1993 davart la libra circulaziun,
+cun effect dapi il 1. da schan. 1995 (AS 1994 2386; BBl 1992 III 533).
+197 Integrà tras l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014
+(AS 2013 4111; BBl 2010 6455).
+198 Abolì tras la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en
+chaussas civilas, cun effect dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
+199 Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989
+(AS 1988 1472; BBl 1984 II 551).
+196
+
+141
+
+220
+
+Dretg d’obligaziuns
+
 2 Cunvegnas e disposiziuns da contracts collectivs e da contracts nor-
 
 mals da lavur che divergeschan da las prescripziuns numnadas qua
@@ -9644,6 +9652,11 @@ B. Nunpussaivladad da midar
 las disposiziuns
 a disfavur dal
 lavurant
+
+200
+201
+
+142
 
 1 Tras ina cunvegna, tras in contract normal u tras in contract collectiv
 
@@ -9688,22 +9701,6 @@ artitgel 326:
 
 alineas 1, 3 e 4 (lavur en accord)
 
-198
-
-Abolì per il 1. da schan. 2001 tras la cifra 5 da l’agiunta tar la LF dals 24 da mars 2000
-davart la cumpetenza en chaussas civilas (AS 2000 2355; BBl 1999 2829).
-Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989
-(AS 1988 1472; BBl 1984 II 551).
-200 Versiun tenor la cifra 1 da l’agiunta tar la LF dals 3 d’oct.2003, en vigur dapi il
-1. da fan. 2005 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
-199
-
-141
-
-220
-
-Dretg d’obligaziuns
-
 artitgel 326a:
 
 (salari per la lavur en accord)
@@ -9743,6 +9740,13 @@ artitgel 329a:
 
 alineas 1 e 3 (durada da las vacanzas)
 
+Versiun tenor la cifra 1 da l’agiunta da la LF dals 3 d’oct. 2003, en vigur dapi il
+1. da fan. 2005 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
+Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da zer. 1992 davart la protecziun da
+datas, en vigur dapi il 1. da fan. 1993 (AS 1993 1954; BBl 1988 II 413).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
 artitgel 329b:
 
 alineas 2 e 3 (reducziun da las vacanzas)
@@ -9750,6 +9754,8 @@ alineas 2 e 3 (reducziun da las vacanzas)
 artitgel 329c:
 
 (coerenza e data da las vacanzas)
+
+220
 
 artitgel 329d:
 
@@ -9782,7 +9788,12 @@ artitgel 331a:
 
 …205
 
-201
+202
+203
+204
+205
+206
+207
 
 artitgel 332:
 
@@ -9793,22 +9804,6 @@ artitgel 333:
 alinea 3 (responsabladad en cas d’in transferiment da
 la relaziun da lavur)
 
-Integrà tras la cifra 2 da l’agiunta tar la LF dals 19 da zercl. 1992 davart la protecziun da
-datas, en vigur dapi il 1. da fan. 1993 (AS 1993 1954; BBl 1988 II 413).
-Integrà tras l’art. 13 da la LF dals 6 d’oct.1989 davart la lavur cun giuvenils, en vigur dapi
-il 1. da schan. 1991 (AS 1990 2007; BBl 1988 I 825).
-203 Integrà tras la cifra 1 da l’agiunta tar la LF dals 3 d’oct.2003, en vigur dapi il
-1. da fan. 2005 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
-204 Versiun tenor la cifra 2 da l’agiunta tar la LF dals 17 da dec. 1993 davart la libra
-circulaziun, en vigur dapi il 1. da schan. 1995 (AS 1994 2386; BBl 1992 III 533).
-205 Abolì per il 1. da schan. 1995 tras la cifra 2 da l’agiunta tar la LF dals 17 da dec. 1993
-davart la libra circulaziun (AS 1994 2386; BBl 1992 III 533).
-202
-
-142
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
 artitgel 335i:
 
 (obligaziun da manar tractativas per concluder in
@@ -9818,8 +9813,6 @@ artitgel 335j:
 
 (fixaziun dal plan social tras ina dretgira da
 cumpromiss)207
-
-220
 
 artitgel 336:
 
@@ -9845,6 +9838,25 @@ artitgel 338:
 artitgel 338a:
 
 (mort dal patrun)
+
+Integrà tras l’art. 13 da la LF dals 6 d’oct. 1989 davart la lavur cun giuvenils, en vigur
+dapi il 1. da schan. 1991 (AS 1990 2007; BBl 1988 I 825).
+Integrà tras la cifra 1 da l’agiunta da la LF dals 3 d’oct. 2003, en vigur dapi il
+1. da fan. 2005 (AS 2005 1429; BBl 2002 7522, 2003 1112 2923).
+Versiun tenor la cifra 2 da l’agiunta da la LF dals 17 da dec. 1993 davart la libra
+circulaziun, en vigur dapi il 1. da schan. 1995 (AS 1994 2386; BBl 1992 III 533).
+Abolì tras la cifra 2 da l’agiunta da la LF dals 17 da dec. 1993 davart la libra circulaziun,
+cun effect dapi il 1. da schan. 1995 (AS 1994 2386; BBl 1992 III 533).
+Integrà tras l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014
+(AS 2013 4111; BBl 2010 6455).
+Integrà tras l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014
+(AS 2013 4111; BBl 2010 6455).
+
+143
+
+220
+
+Dretg d’obligaziuns
 
 artitgel 339b:
 
@@ -9916,21 +9928,6 @@ artitgel 353b:
 
 alinea 1 (salari en cas d’impediment da lavurar).209
 
-206
-
-Integrà tras l’agiunta tar la LF dals 21 da zercl. 2013, en vigur dapi il 1. da schan. 2014
-(AS 2013 4111; BBl 2010 6455).
-Integrà tras l’agiunta tar la LF dals 21 da zercl. 2013, en vigur dapi il 1. da schan. 2014
-(AS 2013 4111; BBl 2010 6455).
-208 Ussa: dal patrun.
-207
-
-143
-
-220
-
-Dretg d’obligaziuns
-
 2 Cunvegnas e disposiziuns da contracts collectivs e da contracts nor-
 
 mals da lavur che divergeschan da las prescripziuns numnadas qua
@@ -9940,9 +9937,22 @@ Indeschavel titel: Il contract d’execuziun da lavurs
 Art. 363
 A. Noziun
 
-Il contract d’execuziun da lavurs oblighescha l’interprendider d’exequir ina lavur, e l’empustader da prestar ina bunificaziun per quai.
-Art. 364
+208
+209
 
+144
+
+Il contract d’execuziun da lavurs oblighescha l’interprendider d’exequir ina lavur, e l’empustader da prestar ina bunificaziun per quai.
+
+Ussa: dal patrun.
+Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989
+(AS 1988 1472; BBl 1984 II 551).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
+Art. 364
 B. Effects
 1 L’interprendider è en general suttamess a las medemas normas da
 I. Obligaziuns da
@@ -9976,21 +9986,6 @@ la construcziun, u sch’i resultan uschiglio relaziuns che pericliteschan
 l’execuziun correcta u punctuala da la lavur, ha l’interprendider d’annunziar quai immediatamain a l’empustader; en cas ch’el tralascha
 quai, ha el sez da purtar las consequenzas negativas che naschan tras
 quai.
-
-209
-
-Versiun tenor la cifra I da la LF dals 18 da mars 1988, en vigur dapi il 1. da schan. 1989
-(AS 1988 1472; BBl 1984 II 551).
-210 Versiun tenor la cifra II art. 1 cifra 6 da la LF dals 25 da zercl. 1971, en vigur dapi il
-1. da schan. 1972 (A la fin dal DO, disposiziuns finalas e transitoricas dal titel X;
-AS 1971 1465; BBl 1967 II 241).
-
-144
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 366
 3. Cumenzament a temp
 ed execuziun
@@ -10007,6 +10002,19 @@ l’empustader sa retrair dal contract senza spetgar il termin da furniziun.
 che quella vegn fatga en moda manglusa u cuntraria al contract, e quai
 per culpa da l’interprendider, po l’empustader fixar u laschar fixar in
 termin adequat per far remedi, e quai cun la smanatscha che la reparaziun u che la cuntinuaziun da la lavur vegnia surdada ad ina terza
+
+210
+
+Versiun tenor la cifra II art. 1 cifra 6 da la LF dals 25 da zer. 1971, en vigur dapi il
+1. da schan. 1972 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X;
+AS 1971 1465; BBl 1967 II 241).
+
+145
+
+220
+
+Dretg d’obligaziuns
+
 persuna sin donn e cust da l’interprendider, sch’el tralaschia da far
 remedi.
 Art. 367
@@ -10047,19 +10055,14 @@ Art. 369
 c. Responsabladad da
 l’empustader
 
-Ils dretgs che l’empustader ha en cas che l’ovra ha mancanzas scrodan, sch’el ha chaschunà questas mancanzas per atgna culpa tras ordi145
+Ils dretgs che l’empustader ha en cas che l’ovra ha mancanzas scrodan, sch’el ha chaschunà questas mancanzas per atgna culpa tras ordinaziuns concernent l’execuziun da la lavur ch’el ha dà cunter l’avertiment da l’interprendider ubain en autra moda.
 
-220
-
-Dretg d’obligaziuns
-
-naziuns concernent l’execuziun da la lavur ch’el ha dà cunter l’avertiment da l’interprendider ubain en autra moda.
-Art. 370
 d. Approvaziun
 da l’ovra
 
 1 Sche l’ovra furnida vegn approvada expressivamain u taciturnamain
 
+Art. 370
 da l’empustader, è l’interprendider deliberà da sia responsabladad,
 uschenavant ch’i na sa tracta betg da mancanzas che n’eran betg da
 vesair a chaschun da la collaudaziun u d’ina examinaziun regulara
@@ -10068,6 +10071,12 @@ l’interprendider.
 2 In’approvaziun taciturna vegn supponida, sche l’empustader trala-
 
 scha l’examinaziun e l’annunzia ch’è previsa da la lescha.
+146
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 3 Sche las mancanzas sa mussan pli tard, sto l’annunzia vegnir fatga
 
 immediatamain suenter la scuverta, cas cuntrari vala l’ovra sco
@@ -10102,19 +10111,6 @@ quella vegn furnida.
 
 ficaziuns parzialas, ston quellas vegnir pajadas mintgamai il mument
 ch’ina part vegn furnida.
-
-211
-
-146
-
-Versiun tenor la cifra I da la LF dals 16 da mars 2012 (Termins da surannaziun dals dretgs
-da garanzia; prolungaziun e coordinaziun), en vigur dapi il 1. da schan. 2013
-(AS 2012 5415; BBl 2011 2889 3903).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 373
 2. Autezza da
 la bunificaziun
@@ -10134,6 +10130,19 @@ ses appreziar in augment dal pretsch u la schliaziun dal contract.
 3 L’empustader ha da pajar il pretsch cumplain er, sche la finiziun da
 
 l’ovra ha chaschunà main lavur che quai ch’igl è stà previs.
+
+211
+
+Versiun tenor la cifra I da la LF dals 16 da mars 2012 (termins da surannaziun dals dretgs
+da garanzia; prolungaziun e coordinaziun), en vigur dapi il 1. da schan. 2013
+(AS 2012 5415; BBl 2011 2889 3903).
+
+147
+
+220
+
+Dretg d’obligaziuns
+
 Art. 374
 b. Fixaziun
 tenor la valur
@@ -10142,6 +10151,7 @@ da la lavur
 Sch’il pretsch n’è insumma betg vegnì determinà ordavant u sch’el è
 vegnì determinà mo approximativamain, vegn el fixà a norma da la
 valur da la lavur e da las expensas da l’interprendider.
+Art. 375
 
 C. Fin
 dal contract
@@ -10152,7 +10162,6 @@ vegnì surpassà
 
 1 Sch’ina calculaziun approximativa ch’è vegnida fatga en enclegien-
 
-Art. 375
 tscha cun l’interprendider vegn surpassada en moda sproporziunada, e
 quai senza cooperaziun da l’empustader, ha quel il dretg da sa retrair
 dal contract, e quai tant durant sco er suenter l’execuziun da l’ovra.
@@ -10180,15 +10189,7 @@ vegnida furnida da l’empustader ubain pervia d’ina mancanza dal
 sulom da construcziun ch’è vegnì mess a disposiziun ubain pervia da
 la moda d’exequir la lavur ch’è vegnida prescritta a l’interprendider,
 po quel pretender – sch’el ha rendì attent l’empustader a temp a quests
-privels – l’indemnisaziun da la lavur ch’el ha gia prestà e da las ex-
-
-147
-
-220
-
-Dretg d’obligaziuns
-
-pensas che n’èn betg cumpigliadas en quest pajament e pretender ultra
+privels – l’indemnisaziun da la lavur ch’el ha gia prestà e da las expensas che n’èn betg cumpigliadas en quest pajament e pretender ultra
 da quai ina indemnisaziun dal donn, sche l’empustader è la culpa.
 Art. 377
 III. Retratga
@@ -10206,6 +10207,12 @@ la lavur pervia da ch’è capitada tar l’empustader, ha l’interprendider il
 l’empustader
 
 lavur ch’è vegnida prestada sco er che las expensas che n’èn betg cuntegnidas en il pretsch vegnian indemnisadas.
+
+148
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
 
 2 Sche l’empustader è la culpa ch’i n’è betg pussaivel d’exequir la
 
@@ -10247,13 +10254,6 @@ ditg che quai è necessari per exequir il contract d’ediziun.
 
 dretg da disponer da l’ovra il mument ch’il contract vegn fatg, e –
 sche l’ovra è protegida – ch’el haja ils dretgs d’autur vi da quella.
-
-148
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 3 Sche l’ovra è gia stada surdada cumplainamain u parzialmain ad ina
 
 terza persuna per l’edir ubain sch’ella è stada publitgada cun savida da
@@ -10274,6 +10274,13 @@ periodicas dastga l’autur publitgar vinavant da tut temp.
 3 Contribuziuns che fan part d’ovras collectivas u da contribuziuns pli
 
 grondas per revistas u per periodicas na dastga l’autur betg publitgar
+
+149
+
+220
+
+Dretg d’obligaziuns
+
 vinavant avant ch’igl èn scadids 3 mais dapi la cumparida cumpletta
 da la contribuziun.
 Art. 383
@@ -10310,14 +10317,8 @@ V. Meglieraziuns 1 L’autur resalva il dretg da far rectificaziuns e meglierazi
 e rectificaziuns
 
 quellas na violeschan betg ils interess da l’ediziun u n’augmentan betg
-
-149
-
-220
-
-Dretg d’obligaziuns
-
 la responsabladad da l’editur; el ha però d’indemnisar ils custs nunprevis che vegnan chaschunads da quai.
+
 2 L’editur na dastga betg far ina nova ediziun u ina restampa senza dar
 
 ordavant la pussaivladad a l’autur da meglierar sia ovra.
@@ -10332,11 +10333,19 @@ l’editur da far in’ediziun cumpletta da questas ovras.
 
 cumpletta u in’entira spezia d’ovras dal medem autur betg il dretg da
 publitgar ediziuns spezialas da las singulas ovras.
+
+150
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 387
 VII. Dretg
 da translatar
 
 Il dretg da laschar far ina translaziun d’ina ovra è resalvà exclusivamain a l’autur, nun ch’igl existia in’autra cunvegna cun l’editur.
+Art. 388
 
 VIII. Onurari
 da l’autur
@@ -10345,7 +10354,6 @@ da l’onurari
 
 1 L’autur ha il dretg da survegnir in onurari, sch’igl era – tenor las
 
-Art. 388
 circumstanzas – da far quint che l’ovra vegnia cedida mo cunter in
 onurari.
 2 L’autezza da l’onurari vegn fixada dal derschader sin basa d’in giu-
@@ -10379,16 +10387,9 @@ contract
 I. Perdita
 da l’ovra
 
-150
-
 1 Sche l’ovra va per casualitad a perder suenter ch’ella è vegnida fur-
 
 nida a l’editur, è quel obligà da pajar l’onurari malgrà quai.
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 2 Sche l’autur ha anc in segund exemplar da l’ovra ch’è ida a perder,
 
 sto el surlaschar quel a l’editur; cas cuntrari è el obligà da refar l’ovra,
@@ -10406,6 +10407,13 @@ cumplainamain u parzialmain a perder avant ch’ella è vegnida
 vendida, ha l’editur il dretg da reproducir sin ses custs ils exemplars
 ch’èn ids a perder, senza che l’autur possia pretender in nov onurari
 per quai.
+
+151
+
+220
+
+Dretg d’obligaziuns
+
 2 L’editur è obligà da reproducir ils exemplars ch’èn ids a perder, sche
 
 quai po vegnir fatg senza custs sproporziunads.
@@ -10445,13 +10453,6 @@ A. Noziun
 1 Cun acceptar in mandat s’oblighescha il mandatari d’exequir tenor
 
 contract las fatschentas u ils servetschs ch’èn vegnids surdads ad el.
-
-151
-
-220
-
-Dretg d’obligaziuns
-
 2 Contracts davart prestaziuns da lavur che n’èn betg suttamess ad ina
 
 spezia da contract particulara tenor questa lescha, suttastattan a las
@@ -10463,17 +10464,23 @@ Art. 395
 B. Furmaziun
 dal contract
 
+152
+
 Sco acceptà vala in mandat che n’è betg vegnì refusà immediatamain,
 sch’el sa referescha a l’adempliment da fatschentas ch’il mandatari
 exequescha grazia a sia nominaziun uffiziala u en il rom da sia professiun ubain per l’execuziun da las qualas el è sa recumandà publicamain.
 
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
+Art. 396
 C. Effects
 I. Dimensiun
 dal mandat
 
 1 Sche la dimensiun dal mandat n’è betg vegnida designada expres-
 
-Art. 396
 sivamain, vegn ella determinada tras la natira da la fatschenta che sto
 vegnir exequida.
 2 Il mandat cuntegna en spezial er l’autorisaziun per ils acts giuridics
@@ -10501,18 +10508,6 @@ dals fatgs.
 dischavantatg da tal senza che questas premissas eran avant maun,
 vala il mandat mo alura sco ademplì, sch’il mandatari surpiglia il
 dischavantatg che resulta tras quai.
-
-212
-
-152
-
-Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 da dec. 2008,
-en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 397a213
 1bis. Obligaziun
 d’annunzia
@@ -10534,6 +10529,23 @@ responsabladad sco il lavurant en la relaziun da lavur.214
 2 El è responsabel vers il mandant per exequir bain ed en moda fidai-
 
 vla la fatschenta ch’è vegnida surdada ad el.
+Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008,
+en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+Integrà tras la cifra 10 da l’agiunta da la LF dals 19 da dec. 2008 (protecziun da creschids,
+dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725;
+BBl 2006 7001).
+214 Versiun tenor la cifra II art. 1 cifra 7 da la LF dals 25 da zer. 1971, en vigur dapi
+il 1. da schan. 1972 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X;
+AS 1971 1465; BBl 1967 II 241).
+212
+213
+
+153
+
+220
+
+Dretg d’obligaziuns
+
 3 El sto ademplir persunalmain la fatschenta, nun ch’el haja l’autori-
 
 saziun u nun ch’el saja sfurzà tras las circumstanzas da la surdar ad ina
@@ -10576,22 +10588,6 @@ acquistads
 1 Sch’il mandatari ha acquistà en ses agen num dretgs da pretensiun
 
 vers terzas persunas al quint dal mandant, vegnan quels transferids al
-
-213
-
-Integrà tras la cifra 10 da l’agiunta tar la LF dals 19 da dec. 2008 (Protecziun da creschids,
-dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725;
-BBl 2006 7001).
-214 Versiun tenor la cifra II art. 1 cifra 7 da la LF dals 25 da zercl. 1971, en vigur dapi
-il 1. da schan. 1972 (A la fin dal DO, disposiziuns finalas e transitoricas dal titel X;
-AS 1971 1465; BBl 1967 II 241).
-
-153
-
-220
-
-Dretg d’obligaziuns
-
 mandant, uschespert che quel ha ademplì tut sias obligaziuns ch’èn
 naschidas tras il mandat.
 2 Quai vala er vers la massa, sch’il mandatari ha fatg concurs.
@@ -10612,6 +10608,13 @@ surpiglià.
 
 naschì tras il mandat, nun ch’el possia cumprovar ch’il donn saja
 vegnì chaschunà senza sia culpa.
+
+154
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 403
 IV. Responsabladad da
 pliras persunas
@@ -10646,18 +10649,6 @@ spariziun dal mandant u dal mandatari.215
 2 Sche l’extincziun dal mandat periclitescha dentant ils interess dal
 
 mandant, èn il mandatari, ses ertavels u ses represchentant obligads da
-215
-
-154
-
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 19 da dec. 2008 (Protecziun
-da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013
-(AS 2011 725; BBl 2006 7001).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 procurar ch’i vegnia cuntinuà cun la fatschenta fin ch’il mandant, ses
 ertavels u ses represchentant èn en cas da far quai sez.
 Art. 406
@@ -10678,6 +10669,21 @@ dretg applitgabel
 
 partenadis, s’oblighescha d’intermediar – cunter ina indemnisaziun –
 persunas al mandant per ina lètg u per in partenadi fix.
+
+215
+
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 19 da dec. 2008 (protecziun
+da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013
+(AS 2011 725; BBl 2006 7001).
+216 Integrà tras la cifra 2 da l’agiunta da la LF dals 26 da zer. 1998, en vigur dapi il
+1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
+
+155
+
+220
+
+Dretg d’obligaziuns
+
 2 Per l’intermediaziun da maridaglias u da partenadis èn applitgablas
 
 cumplementarmain las prescripziuns davart il mandat simpel.
@@ -10714,18 +10720,8 @@ d’in post che vegn designà dal dretg chantunal e suttastat a la surveglianza 
 
 spezial:
 a.
-216
 
 las premissas e la durada da la permissiun;
-
-Integrà tras la cifra 2 da l’agiunta tar la LF dals 26 da zercl. 1998, en vigur dapi il
-1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
-
-155
-
-220
-
-Dretg d’obligaziuns
 
 b.
 
@@ -10740,6 +10736,8 @@ return da las persunas che duain vegnir intermediadas.
 Art. 406d
 C. Furma
 e cuntegn
+
+156
 
 Il contract è mo valaivel, sch’el vegn fixà en scrit e sch’el cuntegna las
 suandantas indicaziuns:
@@ -10765,6 +10763,10 @@ da l’exteriur (art. 406b);
 
 las cundiziuns da pajament;
 
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 5.217 il dretg dal mandant da revocar entaifer 14 dis – en scrit e
 senza stuair pajar ina indemnisaziun – sia proposta da far in
 contract u sia decleraziun d’acceptaziun;
@@ -10789,23 +10791,7 @@ partidas. Avant la scadenza da quest termin na dastga il mandatari
 acceptar nagin pajament dal mandant.
 2 Entaifer il termin tenor l’alinea 1 po il mandant revocar en scrit sia
 
-proposta da far in contract u sia decleraziun d’acceptaziun. Ina re217
-
-Versiun tenor la cifra I da la LF dals 19 da zercl. 2015 (Revisiun dal dretg da revocaziun),
-en vigur dapi il 1. da schan. 2016 (AS 2015 4107; BBl 2014 921 2993).
-Versiun tenor la cifra I da la LF dals 19 da zercl. 2015 (Revisiun dal dretg da revocaziun),
-en vigur dapi il 1. da schan. 2016 (AS 2015 4107; BBl 2014 921 2993).
-219 Versiun tenor la cifra I da la LF dals 19 da zercl. 2015 (Revisiun dal dretg da revocaziun),
-en vigur dapi il 1. da schan. 2016 (AS 2015 4107; BBl 2014 921 2993).
-218
-
-156
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
-nunzia anticipada a quest dretg è nunlianta. Dal rest èn applitgablas
+proposta da far in contract u sia decleraziun d’acceptaziun. Ina renunzia anticipada a quest dretg è nunlianta. Dal rest èn applitgablas
 tenor il senn las disposiziuns davart las consequenzas da la revocaziun
 (art. 40f).
 3 La desditga sto vegnir fatga en scrit.
@@ -10828,6 +10814,25 @@ l’adempliment dal mandat.
 suttamess a l’obligaziun da la secretezza; las disposiziuns da la Lescha
 federala dals 19 da zercladur 1992221 davart la protecziun da datas
 restan resalvadas.
+217
+
+Versiun tenor la cifra I da la LF dals 19 da zer. 2015 (revisiun dal dretg da revocaziun), en
+vigur dapi il 1. da schan. 2016 (AS 2015 4107; BBl 2014 921 2993).
+Versiun tenor la cifra I da la LF dals 19 da zer. 2015 (revisiun dal dretg da revocaziun), en
+vigur dapi il 1. da schan. 2016 (AS 2015 4107; BBl 2014 921 2993).
+219 Versiun tenor la cifra I da la LF dals 19 da zer. 2015 (revisiun dal dretg da revocaziun), en
+vigur dapi il 1. da schan. 2016 (AS 2015 4107; BBl 2014 921 2993).
+220 Abolì tras la cifra I da la LF dals 19 da zer. 2015 (revisiun dal dretg da revocaziun), cun
+effect dapi il 1. da schan. 2016 (AS 2015 4107; BBl 2014 921 2993).
+221 SR 235.1
+218
+
+157
+
+220
+
+Dretg d’obligaziuns
+
 Art. 406h
 G. Reducziun
 
@@ -10852,19 +10857,6 @@ refusar il pajament, fin ch’el ha retschavì ina directiva da quel.
 3 Il mandat ch’è cuntegnì en la brev da credit vala mo alura sco ac-
 
 ceptà, sch’i vegn inditgà expressivamain in tschert import en l’acceptaziun.
-220
-221
-
-Abolì tras la cifra I da la LF dals 19 da zercl. 2015 (Revisiun dal dretg da revocaziun), en
-vigur dapi il 1. da schan. 2016 (AS 2015 4107; BBl 2014 921 2993).
-SR 235.1
-
-157
-
-220
-
-Dretg d’obligaziuns
-
 Art. 408
 B. Il mandat
 da credit
@@ -10896,6 +10888,8 @@ tranter il
 mandant e la
 terza persuna
 
+158
+
 La responsabladad dal mandant extingua, sch’il mandatari ha concedì
 arbitrariamain ina prorogaziun a la terza persuna u sch’el ha tralaschà
 da proceder cunter quella tenor las directivas dal mandant.
@@ -10903,6 +10897,10 @@ Art. 411
 La relaziun giuridica tranter il mandant e la terza persuna, a la quala è
 vegnì concedì in credit, vegn giuditgada tenor las disposiziuns davart
 la relaziun giuridica tranter il garant ed il debitur principal.
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
 
 Terz chapitel: Il contract d’intermediaziun
 Art. 412
@@ -10933,12 +10931,6 @@ ademplida.
 
 expensas vegnian indemnisadas, po el pretender questa indemnisaziun
 er, sche la fatschenta n’è betg reussida.
-158
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 414
 II. Fixaziun
 
@@ -10959,6 +10951,17 @@ il salari ni l’indemnisaziun da las expensas.
 Art. 416222
 
 IV. …
+
+222
+
+Abolì tras la cifra 2 da l’agiunta da la LF dals 26 da zer. 1998, cun effect dapi il
+1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
+
+159
+
+220
+
+Dretg d’obligaziuns
 
 Art. 417223
 V. Reducziun
@@ -10984,25 +10987,6 @@ I. Noziun
 1 Agent è, tgi che surpiglia l’obligaziun d’intermediar permanenta-
 
 main fatschentas ad in mandant u a plirs mandants ubain da concluder
-
-222
-
-Abolì per il 1. da schan. 2000 tras la cifra 2 da l’agiunta tar la LF dals 26 da zercl. 1998
-(AS 1999 1118; BBl 1996 I 1).
-Versiun tenor la cifra II art. 1 cifra 8 resp. 9 da la LF dals 25 da zercl. 1971, en vigur dapi
-il 1. da schan. 1972 (A la fin dal DO, disposiziuns finalas e transitoricas dal titel X;
-AS 1971 1465; BBl 1967 II 241).
-224 Integrà tras la cifra I da la LF dals 4 da favr. 1949, en vigur dapi il 1. da schan. 1950
-(AS 1949 I 802 808; BBl 1947 III 661). Vesair las disposiziuns finalas tar quest chapitel
-(quart chapitel dal titel XIII) a la fin dal DO.
-223
-
-159
-
-220
-
-Dretg d’obligaziuns
-
 fatschentas en lur num e sin lur quint, senza ch’el stettia en ina relaziun da lavur cun ils mandants.225
 2 Per agents che exequeschan in’activitad d’agent mo sco professiun
 
@@ -11019,6 +11003,26 @@ applitgabel
 per l’agent che intermediescha fatschentas, quellas davart la cumissiun
 per l’agent che concluda fatschentas.
 2 …226
+
+223
+
+Versiun tenor la cifra II art. 1 cifra 8 resp. 9 da la LF dals 25 da zer. 1971, en vigur dapi il
+1. da schan. 1972 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X;
+AS 1971 1465; BBl 1967 II 241).
+224 Integrà tras la cifra I da la LF dals 4 da favr. 1949, en vigur dapi il 1. da schan. 1950
+(AS 1949 I 802 808; BBl 1947 III 661). Guardar las disposiziuns finalas da quest chapitel
+(quart chapitel dal titel XIII) a la fin dal DO.
+225 Versiun tenor la cifra II art. 1 cifra 8 resp. 9 da la LF dals 25 da zer. 1971, en vigur dapi il
+1. da schan. 1972 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X;
+AS 1971 1465; BBl 1967 II 241).
+226 Abolì tras la cifra I litera b da l’agiunta da la LF dals 18 da dec. 1987 davart il dretg
+internaziunal privat, cun effect dapi il 1. da schan. 1989 (AS 1988 1776; BBl 1983 I 263).
+
+160
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
 
 Art. 418c
 B. Obligaziuns
@@ -11056,22 +11060,8 @@ basa da la relaziun d’agentura.
 disposiziuns davart il contract da servetsch èn applitgablas
 correspundentamain per contracts che cuntegnan scumonds da far
 concurrenza. Sche las partidas han concludì in scumond da far concurrenza, ha l’agent – a la fin dal contract – in dretg da survegnir ina indemnisaziun speziala adequata, e quest dretg na po betg vegnir exclus.
-
-225
-
-Versiun tenor la cifra II art. 1 cifra 8 resp. 9 da la LF dals 25 da zercl. 1971, en vigur dapi
-il 1. da schan. 1972 (A la fin dal DO, disposiziuns finalas e transitoricas dal titel X;
-AS 1971 1465; BBl 1967 II 241).
-226 Abolì per il 1. da schan. 1989 tras la cifra I litera b da l’agiunta tar la LF dals
-18 da dec. 1987 davart il dretg internaziunal privat (AS 1988 1776; BBl 1983 I 263).
-
-160
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 418e
+
 C. Autorisaziun
 da represchentanza
 
@@ -11093,9 +11083,20 @@ D. Obligaziuns
 dal mandant
 I. En general
 
+227
+
 1 Il mandant ha da far tut per pussibilitar a l’agent d’exequir sia activi-
 
 tad cun success. En spezial ha el d’al metter a disposiziun ils documents necessaris.
+
+SR 221.229.1
+
+161
+
+220
+
+Dretg d’obligaziuns
+
 2 El ha da communitgar immediatamain als agents, sch’el prevesa che
 
 fatschentas pon u duain vegnir fatgas mo en ina dimensiun ch’è considerablamain pli pitschna che quai ch’è stà concludì u che po vegnir
@@ -11127,17 +11128,6 @@ cun persunas da quest territori u cun questa clientella.
 
 è vegnida concludida valaivlamain cun il client, nun ch’i saja vegnì
 concludì insatge auter en scrit.
-
-227
-
-SR 221.229.1
-
-161
-
-220
-
-Dretg d’obligaziuns
-
 Art. 418h
 b. Perdita
 dal dretg da
@@ -11156,16 +11146,22 @@ Art. 418i
 c. Termin
 da pajament
 
+162
+
 Uschenavant ch’i n’exista betg ina cunvegna u ina isanza cuntraria,
 vegn la provisiun pajada a la fin da quel mez onn da l’onn chalendar,
 en il qual la fatschenta è vegnida fatga; pertutgant fatschentas d’assicuranza vegn la provisiun dentant pajada a norma dal pajament da
 l’emprima premia annuala.
 
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
+Art. 418k
 d. Rendaquint
 
 1 Sche l’agent n’è betg obligà tras ina cunvegna en scrit da preschentar
 
-Art. 418k
 in rendaquint da sias provisiuns, sto il mandant consegnar a l’agent
 per mintga termin da pajament in rendaquint en scrit, inditgond las
 fatschentas che dattan il dretg da survegnir ina provisiun.
@@ -11199,12 +11195,6 @@ Ina cunvegna cuntraria è nunvalaivla.
 2 Sch’in agent, che na dastga betg esser activ per in auter mandant il
 
 medem mument, vegn impedì senza sia culpa tras ina malsogna, tras
-162
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 servetsch militar svizzer obligatoric u tras motivs sumegliants d’exequir sia activitad, ha el – per in temp relativamain curt – il dretg da
 survegnir ina indemnisaziun adequata a norma da la perdita da gudogn
 ch’è resultada, sche la relaziun d’agentura ha durà almain 1 onn.
@@ -11222,6 +11212,13 @@ senza mandat, sco expensas da vitgiras e dazis.
 2 L’obligaziun da prestar indemnisaziuns na dependa betg dal fatg,
 
 sche l’act giuridic reussescha u betg.
+
+163
+
+220
+
+Dretg d’obligaziuns
+
 Art. 418o
 V. Dretg
 da retenziun
@@ -11262,13 +11259,6 @@ II. Desditga
 
 sch’in tal na resulta er betg tras l’intent dal contract, po el vegnir
 desditg en l’emprim onn da sia durada da tuttas duas partidas per la fin
-
-163
-
-220
-
-Dretg d’obligaziuns
-
 dal mais chalendar che suonda il mais da la desditga. In termin da
 desditga pli curt sto vegnir fixà en scrit.
 2 Sche la relaziun da contract ha durà almain 1 onn, po ella vegnir
@@ -11289,6 +11279,13 @@ temp immediatamain il contract.
 2 Las disposiziuns davart il contract da servetsch èn applitgablas corre-
 
 spundentamain.
+
+164
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 418s
 III. Mort,
 inabilitad d’agir,
@@ -11329,12 +11326,6 @@ clientella gudagnada er suenter la terminaziun da la relaziun d’agentura, han 
 dretg da survegnir ina indemnisaziun adequata, e quest dretg na po
 betg vegnir exclus.
 
-164
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 2 Quest dretg importa maximalmain in gudogn annual net da questa
 
 relaziun da contract, calculà tenor la media dals ultims 5 onns u, sche
@@ -11354,6 +11345,12 @@ Il mument che la relaziun d’agentura vegn terminada ha mintga partida contrahe
 ha survegnì dad ella u da terzas persunas – per la durada da la relaziun
 d’agentura – a quint da l’autra partida contrahenta. Resalvads restan
 ils dretgs da retenziun da las partidas contrahentas.
+
+165
+
+220
+
+Dretg d’obligaziuns
 
 Quattordeschavel titel: La gestiun senza mandat
 Art. 419
@@ -11389,13 +11386,6 @@ far in contract
 2 Resalvada resta ina responsabladad pli extendida che deriva dad acts
 
 illegals.
-
-165
-
-220
-
-Dretg d’obligaziuns
-
 Art. 422
 B. Posiziun
 dal patrun
@@ -11419,6 +11409,12 @@ Art. 423
 II. Gestiun
 en l’interess da
 l’administratur
+
+166
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
 
 1 Sche la gestiun n’è betg vegnida exequida resguardond ils interess da
 
@@ -11457,16 +11453,9 @@ dal cumissiunari
 d’annunzia,
 assicuranza
 
-166
-
 1 Il cumissiunari ha da dar las infurmaziuns necessarias al committent
 
 ed en spezial d’annunziar a quel immediatamain l’execuziun dal mandat.
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 2 El è mo obligà d’assicurar la rauba ch’el ha surpiglià en cumissiun,
 
 sch’el ha survegnì l’incumbensa dal committent da far quai.
@@ -11488,6 +11477,13 @@ per il donn che resulta tras sia tralaschada.
 
 consegnada per la vendita, giaja svelt en malura, ha il cumissiunari il
 dretg ed – uschenavant ch’ils interess dal committent pretendan quai –
+
+167
+
+220
+
+Dretg d’obligaziuns
+
 er l’obligaziun da laschar vender la rauba cun la cooperaziun da l’uffizi ch’è cumpetent al lieu, nua che la rauba sa chatta.
 Art. 428
 3. Tariffa
@@ -11529,12 +11525,6 @@ Art. 430
 1 Abstrahà dal cas, nua ch’il cumissiunari ha concedì in credit senza
 
 avair il dretg da far quai, ha el mo da star bun per pajar u per ademplir
-167
-
-220
-
-Dretg d’obligaziuns
-
 en autra moda las obligaziuns dal debitur, sch’el è s’obligà da far quai
 u sche quai è l’isanza commerziala al lieu da ses domicil.
 2 Il cumissiunari che stat bun per il debitur ha il dretg da survegnir ina
@@ -11553,6 +11543,13 @@ quests imports.
 2 El po er metter a quint il pajament per ils magasins e per ils meds da
 
 transport ch’èn vegnids duvrads, dentant betg il salari da ses emploiads.
+
+168
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 432
 2. Provisiun
 a. Dretg
@@ -11595,17 +11592,9 @@ en cumissiun
 1 Sche la rauba en cumissiun n’è betg vendibla u sch’il mandat vegn
 
 Art. 435
-
-168
-
 revocà, ha il cumissiunari il dretg da pretender in ingiant tar l’uffizi
 ch’è cumpetent al lieu, nua che la rauba sa chatta, en cas ch’il committent s’entarda en moda smesirada cun prender enavos la rauba u cun
 disponer da la rauba.
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 2 L’ingiant po vegnir ordinà senza tadlar la cuntrapartida, sche ni il
 
 committent ni in substitut è preschent al lieu, nua che la rauba sa
@@ -11628,6 +11617,13 @@ autras vaglias che han in pretsch da bursa u in pretsch da martgà, ha il
 cumissiunari – sch’il committent n’ha betg disponì insatge auter – il
 dretg da furnir sez sco vendider la rauba ch’el duai cumprar u da tegnair per sasez sco cumprader la rauba ch’el ha survegnì en cumissiun
 per la vender.
+
+169
+
+220
+
+Dretg d’obligaziuns
+
 2 En quests cas è il cumissiunari obligà da metter a quint il pretsch da
 
 bursa u da martgà che vala il mument ch’il mandat vegn exequì, ed el
@@ -11663,12 +11659,6 @@ rauba a quint dal committent, dentant en ses agen num, sto vegnir
 resguardà sco cumissiunari; concernent il transport da rauba è el
 dentant suttamess a las disposiziuns davart il contract da transport.
 
-169
-
-220
-
-Dretg d’obligaziuns
-
 Sedeschavel titel: Il contract da transport
 Art. 440
 A. Noziun
@@ -11697,6 +11687,12 @@ furniziun sco er – en cas d’objects prezius – lur valur.
 2 Ils donns che resultan tras la tralaschada u tras l’inexactadad d’ina
 
 tala indicaziun van a quint dal speditur.
+170
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 442
 2. Emballadi
 
@@ -11713,8 +11709,6 @@ Art. 443
 da disponer
 da la rauba
 transportada
-
-170
 
 1 Uschè ditg che la martganzia sa chatta anc en ils mauns dal transpor-
 
@@ -11741,10 +11735,6 @@ vegnir retratga;
 
 sch’il retschavider ha pretendì la consegna da la rauba, suenter
 che quella è arrivada al lieu da destinaziun.
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 2 En quests cas ha il transportader da rauba d’observar unicamain las
 
@@ -11774,6 +11764,12 @@ po il transportader da rauba laschar vender la martganzia – sco in
 cumissiunari – a favur da quella persuna che ha il dretg dal retgav e
 cun l’agid da l’uffizi ch’è cumpetent al lieu, nua che la martganzia sa
 chatta.
+171
+
+220
+
+Dretg d’obligaziuns
+
 Art. 445
 b. Vendita
 
@@ -11811,12 +11807,6 @@ chaussa ubain pervia d’ina culpa u pervia d’ina ordinaziun dal speditur
 u dal retschavider ubain possia vegnir attribuida a circumstanzas che
 n’hajan betg pudì vegnir evitadas d’in transportader che fa sia chaussa
 cun premura e cun quità.
-171
-
-220
-
-Dretg d’obligaziuns
-
 2 Sco culpa dal speditur stoi vegnir considerà, sch’el n’ha betg infurmà
 
 il transportader da rauba davart la valur spezialmain gronda da la
@@ -11841,6 +11831,13 @@ malura.
 2 Senza ina cunvegna speziala na poi betg vegnir pretendì ina indem-
 
 nisaziun pli gronda che quella per ina perdita cumpletta.
+
+172
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 449
 c. Responsabladad per il
 transportader
@@ -11857,13 +11854,13 @@ Art. 450
 d’annunzia
 
 Il transportader da rauba ha d’annunziar al retschavider immediatamain che la martganzia saja arrivada.
+Art. 451
 
 4. Dretg
 da retenziun
 
 1 Sch’il retschavider contesta la pretensiun ch’è colliada cun la mar-
 
-Art. 451
 tganzia, po el pretender la consegna mo, sch’el ha deposità uffizialmain l’import dispitaivel.
 2 Areguard il dretg da retenziun dal transportader da rauba remplazza
 
@@ -11881,12 +11878,6 @@ negligientscha.
 
 che n’èn betg vesaivels exteriuramain, sch’il retschavider chatta tals
 entaifer il temp, durant il qual el ha – tenor las circumstanzas – pudì
-172
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 far l’examinaziun u durant il qual i po vegnir pretendì dad el da far
 l’examinaziun, e sch’el communitgescha ils donns al transportader da
 rauba immediatamain suenter ch’els èn vegnids chattads.
@@ -11906,6 +11897,13 @@ u – suenter avair constatà ses stadi – ch’ella vegnia vendida.
 2 La vendita po vegnir evitada, sche l’import da tut las pretensiuns
 
 ch’èn colliadas apparentamain cun la martganzia vegn pajà u deposità.
+
+173
+
+220
+
+Dretg d’obligaziuns
+
 Art. 454
 7. Surannaziun
 dals plants
@@ -11944,18 +11942,6 @@ ch’èn decleradas per admissiblas en quest titel.
 3 Las prescripziuns spezialas per contracts da transport da furnituras
 
 postalas, da las viafiers e dals bastiments a vapur restan resalvadas.228
-
-228
-
-Versiun tenor la cifra II 2 da l’agiunta a la L da posta dals 17 da dec. 2010, en vigur dapi
-il 1. d’oct.2012 (AS 2012 4993; BBl 2009 I 5181).
-
-173
-
-220
-
-Dretg d’obligaziuns
-
 Art. 456
 D. Cooperaziun
 d’ina instituziun
@@ -11974,6 +11960,18 @@ ed il mandant restan dentant resalvadas.
 3 Quest artitgel n’è betg applitgabel per transports al domicil (per ca-
 
 miunists).
+
+228
+
+174
+
+Versiun tenor la cifra II 2 da l’agiunta a la L da posta dals 17 da dec. 2010, en vigur dapi
+il 1. d’oct. 2012 (AS 2012 4993; BBl 2009 I 5181).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 457
 E. Responsabladad dal
 speditur
@@ -12015,14 +12013,7 @@ gliars, sch’el ha survegnì expressivamain questa cumpetenza.
 Art. 460
 III. Limitaziun
 
-174
-
 1 La procura po vegnir limitada al champ d’activitads d’ina filiala.
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 2 Ella po vegnir dada a pliras persunas per la suttascripziun cuminaivla
 
 (procura collectiva) cun l’effect che la suttascripziun d’ina singula
@@ -12039,6 +12030,12 @@ da la procura
 
 merzi, er sche l’inscripziun n’è betg vegnida fatga, cur che la procura
 è vegnida concedida.
+175
+
+220
+
+Dretg d’obligaziuns
+
 2 Uschè ditg che l’extincziun n’è betg vegnida fatga e n’è betg vegnida
 
 communitgada, resta la procura en vigur vers terzas persunas da buna
@@ -12070,21 +12067,6 @@ da concurrenza
 schi u che stat en ina relaziun da lavur cun il possessur dal manaschi,
 na dastga – senza il consentiment dal patrun dal manaschi – far ni sin
 l’agen quint ni a quint d’ina terza persuna, fatschentas che appartegnan als secturs da fatschenta dal patrun.230
-
-Abolì per il 1. da schan. 1972 tras la cifra II art. 6 cifra 1 da la LF dals 25 da zercl. 1971
-(A la fin dal DO, disposiziuns finalas e transitoricas dal titel X; AS 1971 1465;
-BBl 1967 II 241).
-230 Versiun tenor la cifra II art. 1 cifra 10 da la LF dals 25 da zercl. 1971, en vigur dapi
-il 1. da schan. 1972 (A la fin dal DO, disposiziuns finalas e transitoricas dal titel X;
-AS 1971 1465; BBl 1967 II 241).
-229
-
-175
-
-220
-
-Dretg d’obligaziuns
-
 2 En cas che questa prescripziun vegn surpassada, po il patrun dal ma-
 
 naschi pretender ch’il donn chaschunà vegnia indemnisà e surpigliar
@@ -12100,6 +12082,24 @@ commerzials
 
 da tut temp, senza pregiuditgar ils dretgs che pon resultar tras in contract individual da lavur, tras in contract social, tras ina incumbensa u
 tras chaussas sumegliantas tranter las partidas participadas.231
+
+Abolì tras la cifra II art. 6 cifra 1 da la LF dals 25 da zer. 1971, cun effect dapi il
+1. da schan. 1972 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X; AS 1971
+1465; BBl 1967 II 241).
+230 Versiun tenor la cifra II art. 1 cifra 10 da la LF dals 25 da zer. 1971, en vigur dapi
+il 1. da schan. 1972 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X;
+AS 1971 1465; BBl 1967 II 241).
+231 Versiun tenor la cifra II art. 1 cifra 11 da la LF dals 25 da zer. 1971, en vigur dapi
+il 1. da schan. 1972 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X;
+AS 1971 1465; BBl 1967 II 241).
+229
+
+176
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 2 La mort dal patrun dal manaschi u la perdita da sia abilitad d’agir
 
 n’ha chaschuna betg l’extincziun da la procura u dals auters mandats
@@ -12131,23 +12131,10 @@ Art. 468
 II. Obligaziun
 da l’assegnà
 
-231
-
-176
-
 1 L’assegnà che declera al retschavider da l’assegnaziun d’acceptar
 
 quella senza resalva, è obligà da far il pajament, e cunter quel po el far
 mo talas objecziuns che resultan tras lur relaziuns persunalas u tras il
-
-Versiun tenor la cifra II art. 1 cifra 11 da la LF dals 25 da zercl. 1971, en vigur dapi
-il 1. da schan. 1972 (A la fin dal DO, disposiziuns finalas e transitoricas dal titel X;
-AS 1971 1465; BBl 1967 II 241).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 cuntegn da l’assegnaziun sezza, dentant betg talas che resultan tras sia
 relaziun cun l’assegnader.
 2 Uschenavant che l’assegnà è debitur da l’assegnader ed uschenavant
@@ -12159,6 +12146,13 @@ pajament a quel.
 
 n’è l’assegnà obligà gnanc en quest cas, nun ch’el haja concludì il
 cuntrari cun l’assegnader.
+
+177
+
+220
+
+Dretg d’obligaziuns
+
 Art. 469
 III. Obligaziun
 d’annunzia,
@@ -12169,12 +12163,12 @@ vegnì refusà
 Sche l’assegnà refusa da far il pajament che vegn pretendì dal retschavider da l’assegnaziun ubain sch’el declera gia ordavant da betg vulair
 far il pajament al retschavider, è quest obligà da communitgar quai
 immediatamain a l’assegnader per evitar da stuair indemnisar eventuals donns.
+Art. 470
 
 C. Revocaziun
 
 1 L’assegnader po revocar l’assegnaziun vers il retschavider da l’asse-
 
-Art. 470
 gnaziun, sch’el n’ha betg dà quella per pajar ses debit u uschiglio per
 avantatg dal retschavider.
 2 Vers l’assegnà po l’assegnader revocar da tut temp l’assegnaziun,
@@ -12199,17 +12193,6 @@ percunter fundads mo tras mintga singula cessiun.
 
 las assegnaziuns che sumeglian cambialas.
 
-232
-
-Integrà tras la cifra 3 da l’agiunta a la LF davart las vaglias contabilisadas dals
-3 d’oct.2008, en vigur dapi il 1. d’oct.2009 (AS 2009 3577; BBl 2006 9315).
-
-177
-
-220
-
-Dretg d’obligaziuns
-
 Deschnovavel titel: Il contract da deposit
 Art. 472
 A. Il deposit
@@ -12223,6 +12206,18 @@ ad el dal depositur.
 2 Ina indemnisaziun po el pretender mo, sch’ina tala è vegnida fixada
 
 explicitamain u ha pudì vegnir spetgada tenor las circumstanzas.
+
+232
+
+178
+
+Integrà tras la cifra 3 da l’agiunta a la LF davart las vaglias contabilisadas dals
+3 d’oct. 2008, en vigur dapi il 1. d’oct. 2009 (AS 2009 3577; BBl 2006 9315).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 473
 II. Obligaziuns
 dal depositur
@@ -12241,7 +12236,9 @@ dal conservader
 dal depositur.
 1. Scumond da
 duvrar la chaussa
-2 Cas cuntrari debitescha el al depositur ina indemnisaziun correspundepositada
+2
+depositada
+Cas cuntrari debitescha el al depositur ina indemnisaziun correspun-
 
 denta ed è er responsabel per la casualitad, nun ch’el possia cumprovar che la casualitad avess tutgà la chaussa er sch’el avess observà il
 scumond.
@@ -12268,13 +12265,6 @@ da conservar pli ditg la chaussa en moda segira u senza in agen dischavantatg.
 2 Sch’i n’è betg vegnì fixà in temp da conservaziun, po il conservader
 
 restituir la chaussa da tut temp.
-
-178
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 477
 c. Lieu da
 la restituziun
@@ -12287,8 +12277,14 @@ conservaturs
 
 Sche pliras persunas han survegnì cuminaivlamain la chaussa per la
 conservar, èn ellas responsablas en moda solidarica.
-Art. 479
 
+179
+
+220
+
+Dretg d’obligaziuns
+
+Art. 479
 4. Pretensiuns
 da proprietad da
 terzas persunas
@@ -12341,12 +12337,6 @@ attests da rauba per la rauba depositada.
 depositada.
 3 Els pon vegnir emess sin il num, sin il cumond ubain sin il purtader.
 
-179
-
-220
-
-Dretg d’obligaziuns
-
 Art. 483
 II. Obligaziun
 da conservaziun
@@ -12359,6 +12349,13 @@ cumissiunari.
 2 El ha, sche pussaivel, da communitgar al depositur, sch’i dat mida-
 
 das vi da la rauba che pretendan da prender ulteriuras mesiras.
+
+180
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 3 El ha da permetter al depositur da prender invista da la rauba e da far
 
 emprovas durant las uras da fatschenta sco er da permetter da tut temp
@@ -12407,11 +12404,7 @@ fixà.
 
 rauba mo a quella persuna che ha il dretg da la retrair tenor quest
 attest.
-
-180
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
+Art. 487
 D. Ustiers e
 possessurs da
 stallas publicas
@@ -12419,12 +12412,18 @@ I. Responsabladad dals ustiers
 1. Premissa
 ed extensiun
 
-220
+1 Ustiers ed hoteliers che dattan alloschi a persunas estras èn responsa-
 
-Art. 487
-1 Ustiers ed hoteliers che dattan alloschi a persunas estras èn responsabels per tut ils donns, per tut las destrucziuns u per tut ils enguladitschs da las chaussas appurtadas da lur giasts, nun ch’els cumprovian ch’il donn saja vegnì chaschunà dal giast sez, da ses visitaders, da
+bels per tut ils donns, per tut las destrucziuns u per tut ils enguladitschs da las chaussas appurtadas da lur giasts, nun ch’els cumprovian ch’il donn saja vegnì chaschunà dal giast sez, da ses visitaders, da
 ses accumpagnaders u da ses servients u tras forza superiura ubain
 pervia da la natira da la chaussa sezza.
+
+181
+
+220
+
+Dretg d’obligaziuns
+
 2 Questa responsabladad exista dentant per las chaussas da mintga
 
 singul giast mo fin a l’import da 1000 francs, sche l’ustier ubain sche
@@ -12474,20 +12473,21 @@ ubain pervia da la natira da la chaussa sezza.
 hichels e per las chaussas accessoricas ch’èn vegnids surpigliads da
 mintga singul confidader mo fin a l’import da 1000 francs, sch’il possessur d’ina stalla publica ubain sche ses persunal na porta nagina
 culpa.
-181
-
-220
-
-Dretg d’obligaziuns
-
 Art. 491
 III. Dretg
 da retenziun
+
+182
 
 1 Ustiers sco er possessurs da stallas publicas han in dretg da retenziun
 
 vi da las chaussas appurtadas, e quai per las pretensiuns che derivan da
 l’alloschament e da la stallaziun.
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 2 Las
 
 disposiziuns davart il dretg da retenziun dal locatur vegnan
@@ -12531,23 +12531,23 @@ l’import da garanzia na surpassa dentant betg la summa da 2000
 francs, basti d’inditgar cun l’agen maun en il document da garanzia
 sez las cifras da l’import da responsabladad e, sche quai è il cas,
 quellas da la responsabladad solidarica.
-
-233
-
-182
-
-Versiun tenor la cifra I da la LF dals 10 da dec. 1941, en vigur dapi il 1. da fan. 1942
-(AS 58 279 290 644; BBl 1939 II 841). Vesair las disposiziuns transitoricas da quest titel
-a la fin dal DO.
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 3 Garanzias che vegnan surpigliadas vers la Confederaziun u vers sias
 
 instituziuns da dretg public u vers in chantun per obligaziuns da dretg
 public, sco dazis, taglias e chaussas sumegliantas, u per taxas da vitgira dovran en tuts cas unicamain la decleraziun en scrit dal garant e
+
+233
+
+Versiun tenor la cifra I da la LF dals 10 da dec. 1941, en vigur dapi il 1. da fan. 1942
+(AS 58 279 290 644; BBl 1939 II 841). Guardar las disposiziuns transitoricas da quest
+titel a la fin dal DO.
+
+183
+
+220
+
+Dretg d’obligaziuns
+
 l’indicaziun en cifras da l’import maximal da la summa garantida en il
 document da garanzia sez.
 4 Sche l’import garantì è vegnì dividì en imports pli pitschens per
@@ -12593,16 +12593,16 @@ senn.235
 234
 235
 
-Abolì per il 1. da dec. 2005 tras la cifra I da la LF dals 17 da zercl. 2005 (garanzias;
-consentiment dal conjugal; AS 2005 5097; BBl 2004 4955 4965).
-Versiun tenor la cifra 11 da l’agiunta tar la L da partenadi dals 18 da zercl. 2004, en vigur
+184
+
+Abolì tras la cifra I da la LF dals 17 da zer. 2005, cun effect dapi il 1. da dec. 2005
+(garanzias; consentiment dal conjugal; AS 2005 5097; BBl 2004 4955 4965).
+Versiun tenor la cifra 11 da l’agiunta da la L da partenadi dals 18 da zer. 2004, en vigur
 dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
 
-183
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
-
-Dretg d’obligaziuns
 
 Art. 495
 B. Cuntegn
@@ -12660,11 +12660,11 @@ simpels e per las parts dals auters sco garants dal garant.
 
 ubain tranter els, stat mintgin bun per l’entir debit. Il garant po dentant
 refusar da pajar l’import che surpassa sia part, uschè ditg ch’i n’è betg
-184
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+185
 
 220
+
+Dretg d’obligaziuns
 
 vegnida introducida la scussiun cunter tut ils congarants che ston star
 buns solidaricamain, perquai ch’els han surpiglià la garanzia avant el
@@ -12714,6 +12714,8 @@ vers il creditur
 a. Extensiun
 da la responsabladad
 
+186
+
 1 Il garant stat bun en tut ils cas mo fin a l’import maximal ch’è
 
 inditgà en il document da garanzia.
@@ -12727,17 +12729,16 @@ per il donn che resulta tras l’annullaziun dal contract e per in
 chasti convenziunal vala quai mo, sche quai è vegnì concludì
 expressivamain;
 
-2.
-
-per ils custs da la scussiun e da plants cunter il debitur principal, uschenavant ch’il garant ha survegnì ad uras la chaschun
-185
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
 
-Dretg d’obligaziuns
+2.
 
+per ils custs da la scussiun e da plants cunter il debitur principal, uschenavant ch’il garant ha survegnì ad uras la chaschun
 d’evitar quests custs cun cuntentar il creditur, sco er eventualmain per ils custs per consegnar pegns e per transferir dretgs
 da pegn;
+
 3.
 
 per tschains ch’èn fixads en in contract fin a l’import dal
@@ -12782,16 +12783,17 @@ vegnì fatg.
 
 tur u tras il debitur principal, cumenza il termin a currer per il garant
 pir quel di ch’el survegn la communicaziun da questa desditga.
+
+187
+
+220
+
+Dretg d’obligaziuns
+
 4 Sche la legislaziun estra, per exempel las prescripziuns davart il traf-
 
 fic da cumpensaziun u ils scumonds da far transferiments, aboleschan
 u limiteschan las obligaziuns da prestaziun d’in debitur che ha ses
-186
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 domicil a l’exteriur, po il garant che viva en Svizra medemamain far
 valair quai, nun ch’el haja renunzià da far questas objecziuns.
 Art. 502
@@ -12833,23 +12835,24 @@ ch’el ha negligì la surveglianza dal lavurant, la quala el era obligà
 d’exequir u perquai ch’el ha tralaschà il quità che pudeva vegnir
 pretendì dad el u sche quest debit è s’augmentà en ina proporziun
 ch’el n’avess betg cuntanschì il cas cuntrari.236
+
+236
+
+188
+
+Versiun tenor la cifra II art. 1 cifra 12 da la LF dals 25 da zer. 1971, en vigur dapi
+il 1. da schan. 1972 (a la fin dal DO, disposiziuns finalas e transitoricas dal titel X;
+AS 1971 1465; BBl 1967 II 241).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 3 Il creditur ha da consegnar ils documents ch’èn utils e da dar las
 
 infurmaziuns ch’èn necessarias al garant, che l’ha cuntentà, per che
 quel possia far valair ses dretgs. El ha ultra da quai er da consegnar ils
 pegns e las autras garanzias ch’eran avant maun il mument, che la
-236
-
-Versiun tenor la cifra II art. 1 cifra 12 da la LF dals 25 da zercl. 1971, en vigur dapi
-il 1. da schan. 1972 (A la fin dal DO, disposiziuns finalas e transitoricas dal titel X;
-AS 1971 1465; BBl 1967 II 241).
-
-187
-
-220
-
-Dretg d’obligaziuns
-
 garanzia vegn surpigliada, u ch’èn vegnids stabilids posteriuramain
 dal debitur principal en spezial per la pretensiun garantida, u da far ils
 pass ch’èn necessaris per lur transferiment. Ils dretgs da pegn e da
@@ -12901,11 +12904,11 @@ garants il concurs ed il moratori, uschespert ch’el ha enconuschientscha da qu
 
 vers il garant, uschenavant che quel ha patì in donn pervia da la tralaschada.
 
-188
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+189
 
 220
+
+Dretg d’obligaziuns
 
 Art. 506
 2. Relaziun
@@ -12976,11 +12979,11 @@ pajament d’in debit ch’è nunliant per il debitur principal pervia d’ina
 errur u pervia da l’inabilitad da far in contract n’ha il garant nagin
 dretg da prender regress sin il debitur principal. Sch’el ha dentant
 
-189
+190
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
-
-Dretg d’obligaziuns
 
 surpiglià la responsabladad per in debit surannà per incumbensa dal
 debitur principal, sto el star bun tenor ils princips davart il mandat.
@@ -13036,21 +13039,21 @@ senza ch’il debitur principal u senza che ses pegns vegnian obligads
 precedentamain a prestaziuns. Il garant ha dentant il dretg da prender
 regress sin il debitur principal, e quai gia avant ch’il debit principal sto
 vegnir pajà.
+
+191
+
+220
+
+Dretg d’obligaziuns
+
 Art. 510
 II. Garanzia per
 in temp limità;
 revocaziun
 
-190
-
 1 Sch’ina pretensiun futura è garantida, po il garant revocar da tut
 
 temp la garanzia cun ina decleraziun en scrit al creditur, uschè ditg che
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 la pretensiun n’è anc betg naschida e sche las relaziuns da facultad dal
 debitur principal èn sa pegiuradas considerablamain dapi che la
 garanzia è vegnida suttascritta u sch’i sa mussa pir pli tard che la
@@ -13095,6 +13098,12 @@ dretg – suenter che la scadenza ha cumenzà – en il senn da la disposiziun q
 3 Sch’il creditur n’ademplescha betg questa pretensiun, è il garant
 deliberà da sia garanzia.
 
+192
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 512
 IV. Garanzia
 per uffizis
@@ -13106,13 +13115,6 @@ publics
 
 illimità po vegnir desditga per la fin d’ina perioda d’uffizi, observond
 in termin da desditga dad 1 onn.
-
-191
-
-220
-
-Dretg d’obligaziuns
-
 2 Sch’i n’exista betg ina perioda d’uffizi limitada, po il garant uffizial
 
 desdir la garanzia mintgamai per la fin dal 4. onn suenter l’entrada en
@@ -13167,11 +13169,11 @@ tenor las disposiziuns davart ils debits da gieu.
 
 dan ina protecziun legala en Svizra mo, sche l’autoritad svizra cumpetenta ha permess la vendita dals numers da lottaria e da las bistgettas.
 
-192
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+193
 
 220
+
+Dretg d’obligaziuns
 
 Art. 515a237
 D. Gieu en
@@ -13226,20 +13228,20 @@ Art. 519
 237
 238
 
+194
+
 1 Il creditur da la renta vitalizia po ceder l’execuziun da ses dretgs,
 
 nun ch’i saja vegnì concludì insatge auter.
 
-Integrà tras la cifra 5 da l’agiunta tar la LF da bancas da gieu dals 18 da dec. 1998, en
+Integrà tras la cifra 5 da l’agiunta da la LF da bancas da gieu dals 18 da dec. 1998, en
 vigur dapi il 1. d’avrigl 2000 (AS 2000 677; BBl 1997 III 145).
-Versiun tenor la cifra 6 da l’agiunta tar la LF dals 16 da dec. 1994, en vigur dapi il
+Versiun tenor la cifra 6 da l’agiunta da la LF dals 16 da dec. 1994, en vigur dapi il
 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 
-193
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
-
-Dretg d’obligaziuns
 
 2 …239
 
@@ -13299,15 +13301,15 @@ tractament medicinal.
 239
 240
 
-194
-
-Abolì per il 1. da schan. 1997 tras la cifra 6 da l’agiunta tar la LF dals 16 da dec. 1994
-(AS 1995 1227; BBl 1991 III 1).
+Abolì tras la cifra 6 da l’agiunta da la LF dals 16 da dec. 1994, cun effect dapi il
+1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 SR 221.229.1
 
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+195
 
 220
+
+Dretg d’obligaziuns
 
 3 Instituts da vitalizi pon fixar questas prestaziuns en lur reglaments da
 
@@ -13363,11 +13365,11 @@ indemnisaziun adequata a la partida senza culpa.
 sin giavisch d’ina partida u d’uffizi – la cuminanza en la chasada e
 conceder al vitalizià ina renta vitalizia sco cumpensaziun.
 
-195
+196
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
-
-Dretg d’obligaziuns
 
 Art. 528
 3. Mort dal
@@ -13427,11 +13429,11 @@ ranzia vegnan applitgads ils princips dal contract da locaziun, uschenavant ch�
 ils princips dal contract da cumpra, uschenavant ch’el ha da transferir
 la proprietad.
 
-196
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+197
 
 220
+
+Dretg d’obligaziuns
 
 Art. 532
 II. Gudogn
@@ -13491,8 +13493,15 @@ V. Responsabladad tranter sai
 1. Scumond
 da concurrenza
 
+198
+
 Nagins dals associads na dastgan far fatschentas per lur avantatg persunal che impedeschan u che pregiuditgeschan l’intent da la societad.
 
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
+Art. 537
 2. Expensas,
 obligaziuns
 e prestaziuns
@@ -13500,14 +13509,7 @@ dals associads
 
 1 Sch’in dals associads ha fatg expensas u sch’el ha surpiglià obliga-
 
-Art. 537
 ziuns per fatschentas da la societad e sch’el ha chaschunà perditas che
-197
-
-220
-
-Dretg d’obligaziuns
-
 stattan en in connex direct cun sia gestiun u sch’el ha chaschunà
 ristgas che n’èn betg separablas da la gestiun, ston ils auters associads
 star buns per el.
@@ -13531,7 +13533,6 @@ procurà a la societad cun autras chaschuns.
 3 L’associà che ademplescha la gestiun e che survegn ina bunificaziun
 
 per sia lavur stat bun tenor las disposiziuns davart il mandat.
-
 Art. 539
 VI. Retratga
 e restricziun
@@ -13568,11 +13569,11 @@ ed ils auters associads.
 fatschentas da la societad u sch’in associà che ha il dretg d’ademplir la
 gestiun surpassa sias cumpetenzas, vegnan applitgadas las disposiziuns davart la gestiun senza mandat.
 
-198
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+199
 
 220
+
+Dretg d’obligaziuns
 
 Art. 541
 2. Invista da
@@ -13630,11 +13631,11 @@ mo per la part da liquidaziun da lur debitur, nun ch’il contract da societad d
 za obligaziuns vers ina terza persuna, stattan els buns solidaricamain
 vers quella, cun la resalva d’ina cunvegna cuntraria.
 
-199
+200
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
-
-Dretg d’obligaziuns
 
 Art. 545
 D. Finiziun
@@ -13654,9 +13655,7 @@ sche la finamira, per la quala ella è vegnida fundada, è cuntanschida u sch’
 sch’in associà mora e sch’i n’è betg vegnì concludì gia ordavant per quest cas, che la societad duaja vegnir cuntinuada cun
 ils ertavels;
 
-3.241 sche la part da liquidaziun d’in associà è l’object d’ina
-utilisaziun sfurzada u sch’in associà fa concurs e vegn mess
-sut curatella cumplessiva;
+3.241 sche la part da liquidaziun d’in associà è l’object d’ina utilisaziun sfurzada u sch’in associà fa concurs e vegn mess sut curatella cumplessiva;
 4.
 
 tras ina cunvegna reciproca;
@@ -13697,27 +13696,27 @@ ch’igl èn previs rendaquints annuals.
 
 tinuada taciturnamain, suenter che quest temp è scadì, vala ella sco
 renovada per in temp illimità.
+
+241
+
+Versiun tenor la cifra 10 da l’agiunta da la LF dals 19 da dec. 2008 (protecziun
+da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013
+(AS 2011 725; BBl 2006 7001).
+
+201
+
+220
+
+Dretg d’obligaziuns
+
 Art. 547
 II. Effect da
 la dissoluziun
 per la gestiun
 
-241
-
-200
-
 1 Sche la societad vegn dissolvida en autra moda che tras desditga,
 
 exista vinavant la cumpetenza d’in associà d’ademplir la gestiun en sia
-
-Versiun tenor la cifra 10 da l’agiunta tar la LF dals 19 da dec. 2008 (Protecziun
-da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013
-(AS 2011 725; BBl 2006 7001).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 favur, fin ch’el vegn a savair da la dissoluziun u ch’el stuess vegnir a
 savair da tala cun far l’attenziun duaivla.
 2 Sche la societad vegn dissolvida tras la mort d’in associà, ha l’erta-
@@ -13772,17 +13771,19 @@ fatschentas ch’in dals associads ha gì da procurar en ses agen num sin
 quint da la societad, ha quel da liquidar sulet questas fatschentas er
 suenter che la societad è vegnida dissolvida, ed ha da render quint als
 ulteriurs associads.
+
+202
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 551
 IV. Responsabladad vers
 terzas persunas
 
 La dissoluziun da la societad na mida nagut vi da las obligaziuns
 ch’èn vegnidas surpigliadas vers terzas persunas.
-201
-
-220
-
-Dretg d’obligaziuns
 
 Terza partiziun:242
 Las societads commerzialas e l’associaziun
@@ -13822,28 +13823,27 @@ II. Represchentanza
 
 En il register da commerzi pon vegnir inscrittas mo talas disposiziuns
 davart la represchentanza da la societad, las qualas restrenschan la represchentanza ad in u a singuls associads ubain ad in associà en cuminanza cun auters associads u en cuminanza cun procurists.
-Art. 556
 
+Versiun tenor la LF dals 18 da dec. 1936, en vigur dapi il 1. da fan. 1937 (AS 53 185; BBl
+1928 I 205, 1932 I 217). Guardar las disposiziuns finalas e transitoricas dals titels XXIV–
+XXXIII a la fin dal DO.
+243 Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur
+dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+242
+
+203
+
+220
+
+Dretg d’obligaziuns
+
+Art. 556
 III. Pretensiuns
 formalas
 
 1 L’annunzia dals fatgs che ston vegnir inscrits u l’annunzia da lur
 
 midada sto vegnir suttascritta persunalmain da tut ils associads tar
-
-Versiun tenor la LF dals 18 da dec. 1936, en vigur dapi il 1. da fan. 1937 (AS 53 185; BBl
-1928 I 205, 1932 I 217). Vesair las disposiziuns finalas e transitoricas dals titels XXIV–
-XXXIII a la fin dal DO.
-243 Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (Dretg da rendaquint), en vigur
-dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-242
-
-202
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 l’uffizi dal register da commerzi u vegnir inoltrada en scrit cun suttascripziuns legalisadas.
 2 Ils associads che duain represchentar la societad han da dar persunal-
 
@@ -13885,30 +13885,29 @@ gudogn, sin ils
 tschains e sin
 ils onuraris
 
+244
+245
+
+204
+
 1 Mintga associà ha il dretg da prender or da la cassa da la societad il
 
 gudogn, ils tschains ed ils onuraris da l’onn da gestiun scadì.
+
+Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur
+dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur
+dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 2 Sch’il
 
 contract prevesa quai, dastgan ils tschains ed ils onuraris
 vegnir retratgs gia durant l’onn da gestiun, ils gudogns percunter pir
 suenter l’approvaziun dal rapport da gestiun.246
-
-244
-
-Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (Dretg da rendaquint), en vigur
-dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (Dretg da rendaquint), en vigur
-dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-246 Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (Dretg da rendaquint), en vigur
-dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-245
-
-203
-
-220
-
-Dretg d’obligaziuns
 
 3 Ils gudogns, ils tschains ed ils onuraris ch’in associà na retira betg,
 
@@ -13927,7 +13926,6 @@ resultada tras la perdita, è gulivada.
 
 ch’il contract prevesa, ubain da cumplettar lur apports, sche quels èn
 sa reducids tras la perdita.
-
 Art. 561
 E. Scumond
 da concurrenza
@@ -13948,22 +13946,25 @@ Art. 563
 B. Represchentanza
 I. Princip
 
-Sch’il register da commerzi na cuntegna naginas inscripziuns cuntrarias, han terzas persunas da buna fai il dretg da supponer che mintga
-singul associà saja autorisà da represchentar la societad.
-Art. 564
-
-II. Extensiun
-
+246
 247
 
-204
+Sch’il register da commerzi na cuntegna naginas inscripziuns cuntrarias, han terzas persunas da buna fai il dretg da supponer che mintga
+singul associà saja autorisà da represchentar la societad.
 
-Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (Dretg da rendaquint), en vigur
+Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur
+dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur
 dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
 
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+205
 
 220
+
+Dretg d’obligaziuns
+
+Art. 564
+II. Extensiun
 
 1 Ils associads ch’èn autorisads da represchentar la societad han il
 
@@ -14021,14 +14022,15 @@ terzas persunas.
 
 gnir accusà persunalmain per debits da la societad pir, sch’el sez ha
 fatg concurs, sche la societad è vegnida dissolvida u sche la societad è
-vegnida stumada senza success. La responsabladad da l’associà sin basa d’ina garanzia solidarica ch’è vegnida surpigliada a favur da la societad resta resalvada.
+vegnida stumada senza success. La responsabladad da l’associà sin ba-
 
-205
+206
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
 
-Dretg d’obligaziuns
-
+sa d’ina garanzia solidarica ch’è vegnida surpigliada a favur da la societad resta resalvada.
 Art. 569
 II. Responsabladad da novs
 associads
@@ -14078,6 +14080,17 @@ facultad da la societad per survegnir pajaments u garanzias.
 2 En l’execuziun sfurzada han els mo il dretg sin ils tschains, sin ils
 
 onuraris, sin il gudogn e sin las quotas da liquidaziun che tutgan al debitur sin basa dal contract da societad.
+
+248
+
+SR 281.1
+
+207
+
+220
+
+Dretg d’obligaziuns
+
 Art. 573
 E. Cumpensaziun
 
@@ -14087,16 +14100,6 @@ societad cun ina pretensiun ch’el ha cunter in singul associà.
 2 Medemamain na po in associà betg cumpensar ina pretensiun da ses
 
 creditur cun ina pretensiun che ses creditur debitescha a la societad.
-248
-
-206
-
-SR 281.1
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 3 Sch’in creditur da la societad è percunter a medem temp debitur pri-
 
 vat d’in associà, è admessa la cumpensaziun tant a favur dal creditur
@@ -14118,7 +14121,6 @@ commerzi, cun excepziun dal cas da concurs.
 3 Sch’igl è vegnì fatg in plant sin dissoluziun da la societad, po il der-
 
 schader ordinar mesiras preventivas sin dumonda d’ina partida.
-
 Art. 575
 B. Desditga
 tras ils crediturs
@@ -14140,12 +14142,18 @@ C. Extrada
 d’associads
 I. Cunvegna
 
+208
+
 Sch’ils associads èn sa cunvegnids avant la dissoluziun da cuntinuar
 cun la societad malgrà l’extrada d’in u da plirs associads, finescha la
 societad mo per ils extrants; dal rest exista ella vinavant cun tut ils
 dretgs e cun tut las obligaziuns da fin ussa.
-Art. 577
 
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
+Art. 577
 II. Exclusiun tras
 il derschader
 
@@ -14153,15 +14161,10 @@ Sche la dissoluziun da la societad pudess vegnir pretendida per motivs
 impurtants e sche quests motivs sa chattan en emprima lingia en la
 persuna d’in u da plirs associads, po il derschader pronunziar lur
 exclusiun, ordinond che lur quotas vi da la facultad da la societad
-207
-
-220
-
-Dretg d’obligaziuns
-
 vegnian pajadas or, premess che tut ils ulteriurs associads pretendian
 quai.
 Art. 578
+
 III. Exclusiun
 tras ils ulteriurs
 associads
@@ -14204,20 +14207,18 @@ A. Princip
 
 Suenter la dissoluziun da la societad ha lieu sia liquidaziun tenor las
 suandantas prescripziuns, nun ch’ils associads hajan fixà in’autra regulaziun per far la repartiziun u nun che la societad haja fatg concurs.
-Art. 583
+209
 
+220
+
+Dretg d’obligaziuns
+
+Art. 583
 B. Liquidaturs
 
 1 La liquidaziun vegn fatga dals associads ch’èn autorisads da repre-
 
 schentar la societad, uschenavant ch’i n’existan nagins impediments
-
-208
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 en lur persuna ed uschenavant ch’ils associads na sa cunvegnan betg
 da designar auters liquidaturs.
 2 Sin dumonda d’in associà e per motivs impurtants po il derschader
@@ -14262,6 +14263,13 @@ da liquidaziun definitiva.
 2 Per cuvrir obligaziuns dispitaivlas u obligaziuns che n’èn betg anc da
 
 pajar, ston vegnir retegnids ils meds necessaris.
+
+210
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 587
 F. Regulaziun
 dals quints
@@ -14273,13 +14281,6 @@ tscha.
 2 En cas ch’ina liquidaziun dura pli ditg, sto vegnir fatga mintga onn
 
 ina bilantscha intermediara.
-
-209
-
-220
-
-Dretg d’obligaziuns
-
 Art. 588
 II. Restituziun
 dal chapital
@@ -14287,6 +14288,7 @@ e repartiziun
 dal surpli
 
 1 La facultad che resta suenter l’amortisaziun dals debits vegn duvrada
+
 l’emprim per restituir il chapital als associads ed alura per pajar ils
 tschains per la durada da la liquidaziun.
 2 In surpli sto vegnir repartì tranter ils associads tenor las prescrip-
@@ -14330,6 +14332,13 @@ cumenza la surannaziun il mument che la pretensiun sto vegnir pajada.
 3 Questa surannaziun na vegn betg applitgada per pretensiuns dals as-
 
 sociads tranter sai.
+
+211
+
+220
+
+Dretg d’obligaziuns
+
 Art. 592
 B. Cas spezials
 
@@ -14339,12 +14348,6 @@ ditur che vul vegnir cuntentà sulettamain or da la facultad da la societad che 
 2 Sch’in associà surpiglia la fatschenta cun las activas e cun las passi-
 
 vas, na po el betg far valair la surannaziun da 5 onns cunter ils crediturs. Per ils associads extrads vegn il termin da 5 onns percunter remplazzà tras il termin da 2 onns tenor ils princips da la surpigliada da
-210
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 debits; il medem vala, sch’ina terza persuna surpiglia la fatschenta cun
 las activas e cun las passivas.
 Art. 593
@@ -14377,15 +14380,15 @@ Art. 595
 B. Societad betg
 commerziala
 
+212
+
 Sch’ina tala societad maina ina interpresa en furma betg commerziala,
 exista ella sco societad commanditara pir a partir dal mument ch’ella
 sa lascha inscriver en il register da commerzi.
 
-211
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
-
-Dretg d’obligaziuns
 
 Art. 596
 C. Inscripziun
@@ -14435,24 +14438,24 @@ B. Gestiun
 
 249
 
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
 en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
 dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
 2004 3969).
-250 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
+250 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
 en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
 dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
 2004 3969).
-251 Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns en
-il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+251 Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il
+dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg
+da firmas), cun effect dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
 2004 3969).
 
-212
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+213
 
 220
+
+Dretg d’obligaziuns
 
 La gestiun da la societad vegn procurada da l’associà u dals associads
 cun responsabladad illimitada.
@@ -14502,17 +14505,17 @@ B. Represchentanza
 
 252
 
+214
+
 La societad vegn represchentada tras l’associà u tras ils associads cun
 responsabladad illimitada tenor las prescripziuns che valan per la societad collectiva.
 
-Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (Dretg da rendaquint), en vigur
+Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur
 dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
 
-213
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
-
-Dretg d’obligaziuns
 
 Art. 604
 C. Responsabladad da l’associà
@@ -14573,14 +14576,14 @@ inscritta en il register da commerzi ed è vegnida publitgada.
 sta il commanditari responsabel cun l’entira summa commanditara.
 253
 
-214
-
-Abolì tras la cifra I da la LF dals 25 da sett. 2015 (Dretg da firmas), en vigur dapi il
+Abolì tras la cifra I da la LF dals 25 da sett. 2015 (dretg da firmas), cun effect dapi il
 1. da fan. 2016 (AS 2016 1507; BBl 2014 9305).
 
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+215
 
 220
+
+Dretg d’obligaziuns
 
 Art. 610
 VI. Dretg
@@ -14640,14 +14643,14 @@ societad collectiva.
 
 254
 
-Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (Dretg da rendaquint), en vigur
+216
+
+Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur
 dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
 
-215
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
-
-Dretg d’obligaziuns
 
 Art. 615
 G. Concurs
@@ -14701,15 +14704,15 @@ sch’il commanditari mora u sch’el vegn mess sut curatella cumplessiva.255
 
 255
 
-216
-
-Versiun da la segunda frasa tenor la cifra 10 da l’agiunta tar la LF dals 19 da dec. 2008
-(Protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il
+Versiun da la segunda frasa tenor la cifra 10 da l’agiunta da la LF dals 19 da dec. 2008
+(protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il
 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
 
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+217
 
 220
+
+Dretg d’obligaziuns
 
 Ventgasisavel titel:256 La societad anonima
 Emprim chapitel: Disposiziuns generalas
@@ -14749,9 +14752,6 @@ porziun che vegn determinada dals statuts.
 
 convertidas pli tard en aczias al possessur u che aczias al possessur dastgan vegnir convertidas pli tard en aczias al num.
 4 La valur nominala da l’aczia sto importar almain 1 rap.261
-5 Ils titels da las aczias ston vegnir suttascrits d’almain in commember
-
-dal cussegl d’administraziun262. La societad po decider che er aczias
 
 256
 257
@@ -14759,27 +14759,27 @@ dal cussegl d’administraziun262. La societad po decider che er aczias
 259
 260
 261
-262
 
-Vesair er las disposiziuns finalas tar quest titel a la fin dal DO.
-Expressiun tenor la cifra II 1 da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+218
+
+Guardar er las disposiziuns finalas da quest titel a la fin dal DO.
+Expressiun tenor la cifra II 1 da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745). Questa midada è resguardada en l’entir decret.
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
 SR 957.1
 Versiun tenor la cifra 3 da l’agiunta a la LF davart las vaglias contabilisadas dals
-3 d’oct.2008, en vigur dapi il 1. da schan. 2010 (AS 2009 3577; BBl 2006 9315).
+3 d’oct. 2008, en vigur dapi il 1. da schan. 2010 (AS 2009 3577; BBl 2006 9315).
 Versiun tenor la cifra I da la LF dals 15 da dec. 2000, en vigur dapi il 1. da matg 2001
 (AS 2001 1047; BBl 2000 4337 cifra 2.2.1 5501).
-Expressiun tenor la cifra II 3 da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745). Questa midada è resguardada en l’entir decret.
 
-217
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
 
-Dretg d’obligaziuns
+5 Ils titels da las aczias ston vegnir suttascrits d’almain in commember
 
+dal cussegl d’administraziun262. La societad po decider che er aczias
 che vegnan emessas en grond dumber stoppian purtar almain ina suttascripziun ch’è scritta cun agen maun.
 Art. 623
 II. Divisiun
@@ -14812,8 +14812,6 @@ I. Disposiziuns
 prescrittas da la
 lescha
 
-263
-
 Ils statuts ston cuntegnair disposiziuns davart:
 1.
 
@@ -14840,26 +14838,30 @@ dals acziunaris;
 
 ils organs per l’administraziun e per la revisiun;
 
+262
+
+Expressiun tenor la cifra II 3 da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745). Questa midada è resguardada en l’entir decret.
+Abolì tras la cifra I da la LF dals 4 d’oct. 1991, cun effect dapi il 1. da fan. 1992 (AS 1992
+733; BBl 1983 II 745).
+264 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+265 Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+263
+
+219
+
+220
+
+Dretg d’obligaziuns
+
 7.
 
 la furma, tenor la quala las communicaziuns da la societad
 ston vegnir fatgas.
-
-Abolì per il 1. da fan. 1992 tras la cifra I da la LF dals 4 d’oct.1991 (AS 1992 733;
-BBl 1983 II 745).
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-265 Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-264
-
-218
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 Art. 627266
 II. Ulteriuras
@@ -14914,21 +14916,21 @@ en in’autra furma e la repartiziun dals custs che quai chaschuna, tant enavant
 
 266
 
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
 Abolì tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las
-recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il
+recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, cun effect dapi il
 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
-268 Integrà tras la cifra 3 da la LF davart las vaglias contabilisadas dals 3 d’oct.2008, en vigur
+268 Integrà tras la cifra 3 da la LF davart las vaglias contabilisadas dals 3 d’oct. 2008, en vigur
 dapi il 1. da schan. 2010 (AS 2009 3577; BBl 2006 9315).
 269 SR 957.1
 267
 
-219
-
 220
 
-Dretg d’obligaziuns
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
 
 Art. 628
 2. En spezial:
@@ -14976,8 +14978,6 @@ constateschan:
 274
 275
 
-220
-
 1.
 
 che tut las aczias èn vegnidas suttascrittas en moda valaivla;
@@ -14992,26 +14992,28 @@ d’emissiun;
 ch’ils apports èn vegnids fatgs tenor las pretensiuns legalas e
 statutaras.
 
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
 en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
 dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
 2004 3969).
-Integrà la segunda frasa tras la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco
+Integrà la segunda frasa tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco
 er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da
 commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791;
 BBl 2002 3148, 2004 3969).
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
 
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+221
 
 220
+
+Dretg d’obligaziuns
 
 Art. 630276
 2. Suttascripziun
@@ -15074,31 +15076,29 @@ stà almain 20 pertschient da la valur nominala da mintga aczia.
 
 mintga cas ston ils apports prestads importar almain 50 000
 francs.
-Art. 633279
-
-2. Prestaziun
-dals apports
-a. Pajaments
 
 276
 
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
 en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
 dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
 2004 3969).
-278 Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-279 Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+278 Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
 277
 
-221
+222
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
 
-Dretg d’obligaziuns
+Art. 633279
+2. Prestaziun
+dals apports
+a. Pajaments
 
 1 Apport en daners ston vegnir deponids tar in institut ch’è suttamess a
 
@@ -15141,9 +15141,6 @@ dals apports
 a. Rapport
 da fundaziun
 
-280
-281
-
 En in rapport en scrit rendan ils fundaturs quint davart:
 1.
 
@@ -15158,19 +15155,25 @@ l’existenza e la cumpensabladad dal debit;
 
 ils motivs e l’adequatezza d’avantatgs spezials a favur da fundaturs u d’autras persunas.
 
+279
+
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
 SR 952.0
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
-282 Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+282 Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
-283 Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+283 Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
+280
+281
 
-222
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+223
 
 220
+
+Dretg d’obligaziuns
 
 Art. 635a284
 b. Conferma
@@ -15202,17 +15205,6 @@ surpigliadas da
 bains, avantatgs
 spezials
 
-L’object dals apports en natiralias e las aczias che vegnan emessas per
-quests apports, l’object da las surpigliadas da bains e la cuntraprestaziun da la societad sco er il cuntegn e la valur dals avantatgs spezials
-ston vegnir inscrits en il register da commerzi.
-Art. 643
-
-H. Acquist da
-la persunalitad
-I. Termin;
-mancanza da
-premissas289
-
 284
 
 285
@@ -15222,39 +15214,45 @@ premissas289
 
 288
 
-289
+224
+
+L’object dals apports en natiralias e las aczias che vegnan emessas per
+quests apports, l’object da las surpigliadas da bains e la cuntraprestaziun da la societad sco er il cuntegn e la valur dals avantatgs spezials
+ston vegnir inscrits en il register da commerzi.
+
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991 (AS 1992 733; BBl 1983 II 745). Versiun
+tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il
+dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg
+da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+Abolì tras la cifra I da la LF dals 4 d’oct. 1991, cun effect dapi il 1. da fan. 1992 (AS 1992
+733; BBl 1983 II 745).
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
+Art. 643
+H. Acquist da
+la persunalitad
+I. Termin;
+mancanza da
+premissas289
 
 1 La societad survegn la persunalitad giuridica pir cun l’inscripziun en
 
 il register da commerzi.
-
-Integrà tras la cifra I da la LF dals 4 d’oct.1991 (AS 1992 733; BBl 1983 II 745). Versiun
-tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns en il
-dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg
-da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-Abolì per il 1. da fan. 1992 tras la cifra I da la LF dals 4 d’oct.1991 (AS 1992 733;
-BBl 1983 II 745).
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-
-223
-
-220
-
-Dretg d’obligaziuns
-
 2 Tras l’inscripziun vegn la persunalitad giuridica acquistada er, sche
 
 las premissas per l’inscripziun n’eran effectivamain betg ademplidas.
@@ -15294,33 +15292,34 @@ obligaziuns entaifer in termin da 3 mais suenter l’inscripziun en il
 register da commerzi, vegnan deliberadas las persunas che han agì, e
 mo la societad è responsabla.
 Art. 646291
+
+289
+
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Abolì la segunda frasa tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er
+adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da
+commerzi ed en il dretg da firmas), cun effect dapi il 1. da schan. 2008 (AS 2007 4791;
+BBl 2002 3148, 2004 3969).
+291 Abolì tras la cifra I da la LF dals 4 d’oct. 1991, cun effect dapi il 1. da fan. 1992 (AS 1992
+733; BBl 1983 II 745).
+290
+
+225
+
+220
+
+Dretg d’obligaziuns
+
 Art. 647292
 J. Midada
 dals statuts
-
-290
-
-Abolì la segunda frasa tras la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco
-er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da
-commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791;
-BBl 2002 3148, 2004 3969).
-291 Abolì per il 1. da fan. 1992 tras la cifra I da la LF dals 4 d’oct.1991 (AS 1992 733;
-BBl 1983 II 745).
-292 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-
-224
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 Mintga conclus da la radunanza generala u dal cussegl d’administraziun davart ina midada dals statuts sto vegnir documentà publicamain
 e vegnir inscrit en il register da commerzi.
 Art. 648–649293
 Art. 650294
+
 K. Augment dal
 chapital d’aczias
 I. Augment dal
@@ -15328,6 +15327,8 @@ chapital ordinari
 ed approvà
 1. Augment dal
 chapital ordinari
+
+292
 
 1 L’augment dal chapital d’aczias vegn concludì da la radunanza gene-
 
@@ -15378,24 +15379,24 @@ exequids u ch’èn vegnids retratgs;
 
 las premissas per exequir ils dretgs da suttascripziun ch’èn vegnids acquistads tras contract.
 
-3 Sche l’augment dal chapital na vegn betg inscrit entaifer 3 mais en il
-
-register da commerzi, scada il conclus da la radunanza generala.
-
-293
-294
-
-Abolì per il 1. da fan. 1992 tras la cifra I da la LF dals 4 d’oct.1991 (AS 1992 733;
-BBl 1983 II 745).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+293 Abolì per il 1. da fan. 1992 tras la cifra I da la LF dals 4 d’oct. 1991, cun effect dapi il
+1. da fan. 1992 (AS 1992 733; BBl 1983 II 745).
+294 Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
 
-225
+226
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
 
-Dretg d’obligaziuns
+3 Sche l’augment dal chapital na vegn betg inscrit entaifer 3 mais en il
 
+register da commerzi, scada il conclus da la radunanza generala.
 Art. 651295
 2. Augment dal
 chapital approvà
@@ -15417,7 +15418,6 @@ il chapital d’aczias. El relascha las disposiziuns necessarias, uschenavant ch
 5 Resalvadas restan las prescripziuns da la Lescha da banca dals 8 da
 
 november 1934296 davart il chapital da reserva.297
-
 Art. 651a298
 b. Adattaziun
 dals statuts
@@ -15430,6 +15430,26 @@ che figurescha en ils statuts.
 
 pital concluda il cussegl d’administraziun da stritgar or dals statuts la
 disposiziun statutara correspundenta.
+
+295
+
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+SR 952.0
+Integrà tras la cifra 1 da l’annexa da la LF dals 30 da sett. 2011 (rinforzament da la
+stabilitad dal sectur da finanzas), en vigur dapi il 1. da mars 2012 (AS 2012 811;
+BBl 2011 4717).
+298 Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+296
+297
+
+227
+
+220
+
+Dretg d’obligaziuns
+
 Art. 652299
 3. Prescripziuns
 cuminaivlas
@@ -15442,27 +15462,6 @@ scripziun) tenor las reglas che valevan per la fundaziun.
 2 Il scrit da suttascripziun sto sa referir al conclus da la radunanza ge-
 
 nerala davart l’augment u davart l’autorisaziun d’augmentar il chapital
-295
-
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-SR 952.0
-Integrà tras la cifra 1 da l’annexa da la LF dals 30 da sett. 2011 (Rinforzament da la
-stabilitad dal sectur da finanzas), en vigur dapi il 1. da mars 2012 (AS 2012 811;
-BBl 2011 4717).
-298 Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-299 Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-296
-297
-
-226
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 d’aczias sco er al conclus dal cussegl d’administraziun davart quest
 augment. Sche la lescha pretenda in prospect d’emissiun, sa referescha
 il scrit da suttascripziun er a quel.
@@ -15514,29 +15513,27 @@ il conclus davart l’emissiun da novas aczias.
 2 Public è mintga invit da suttascripziun che na sa drizza betg ad in
 
 circul da persunas limità.
+
+299
+300
+
+228
+
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 3 Sche la societad n’ha betg in post da revisiun, sto il cussegl d’admi-
 
 nistraziun laschar far in revisur admess in rapport da revisiun ed infurmar en il prospect d’emissiun davart il resultat da la revisiun.301
 Art. 652b302
 c. Dretg da
 suttascripziun
-300
-
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns en
-il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-302 Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-301
-
-227
-
-220
-
-Dretg d’obligaziuns
 
 1 Mintga acziunari ha il dretg da suttascriver quella part da las aczias
 
@@ -15555,25 +15552,51 @@ d. Prestaziun
 dals apports
 
 Sche la lescha na prescriva nagut auter, ston ils apports vegnir prestads tenor las disposiziuns davart la fundaziun.
+Art. 652d304
 
 e. Augment tras
 agen chapital
 
 1 Il chapital d’aczias po vegnir augmentà er cun converter agen chapi-
 
-Art. 652d304
 tal che stat a libra disposiziun.
 2 La cumprova che l’import d’augment saja garantì vegn furnida cun il
 
 quint annual, en la versiun approvada dals acziunaris, e cun il rapport
 da revisiun d’in revisur admess. Sche la bilantscha da quests quints è
 vegnida fatga avant passa 6 mais, è necessaria ina bilantscha intermediara controllada.305
+301
+
+302
+303
+304
+305
+
+Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en
+il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+
+229
+
+220
+
+Dretg d’obligaziuns
+
 Art. 652e306
 f. Rapport
 davart l’augment
 dal chapital
-
-303
 
 En in rapport en scrit renda il cussegl d’administraziun quint davart:
 1.
@@ -15588,24 +15611,6 @@ l’existenza e la cumpensabladad dal debit;
 3.
 
 la libra disponibladad d’agen chapital convertì;
-
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-305 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-306 Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-304
-
-228
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 4.
 
@@ -15634,6 +15639,8 @@ h. Midada
 dals statuts e
 constataziuns
 
+306
+
 1 Cur ch’il rapport davart l’augment dal chapital e – sche necessari –
 
 la conferma da controlla èn avant maun, mida il cussegl d’administraziun ils statuts e constatescha:
@@ -15651,6 +15658,24 @@ d’emissiun;
 ch’ils apports èn vegnids prestadas confurm a las pretensiuns
 da la lescha, dals statuts u dal conclus da la radunanza generala.
 
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+308 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+309 Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+307
+
+230
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 2 Il conclus e las constataziuns ston vegnir documentads publicamain.
 
 Il funcziunari da documentaziun ha da numnar tut ils singuls mussaments ch’eran la basa per l’augment dal chapital ed ha da confermar
@@ -15660,25 +15685,6 @@ che quels sajan stads avant maun al cussegl d’administraziun.
 port davart l’augment dal chapital, la conferma da controlla sco er ils
 contracts d’apports en natiralias ed ils contracts davart la surpigliada
 da bains ch’èn gia avant maun.
-
-307
-
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-309 Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-308
-
-229
-
-220
-
-Dretg d’obligaziuns
-
 Art. 652h310
 i. Inscripziun
 en il register
@@ -15716,8 +15722,26 @@ ziunà, concedind en ils statuts als crediturs da novas obligaziuns d’emprest 
 
 dimensiun che quests dretgs da conversiun u d’opziun vegnan exequids e che las obligaziuns d’apport vegnan ademplidas tras ina cumpensaziun u tras in pajament.
 3 Resalvadas restan las prescripziuns da la Lescha da bancas dals 8 da
-
 november 1934312 davart il chapital convertibel.313
+
+310
+
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+312 SR 952.0
+313 Integrà tras la cifra 1 da l’annexa da la LF dals 30 da sett. 2011 (rinforzament da la
+stabilitad dal sectur da finanzas), en vigur dapi il 1. da mars 2012 (AS 2012 811;
+BBl 2011 4717).
+311
+
+231
+
+220
+
+Dretg d’obligaziuns
+
 Art. 653a314
 2. Limits
 
@@ -15725,26 +15749,6 @@ Art. 653a314
 
 mentà, na dastga betg surpassar la mesadad dal chapital d’aczias existent.
 2 L’apport prestà sto correspunder almain a la valur nominala.
-
-310
-
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-312 SR 952.0
-313 Integrà tras la cifra 1 da l’annexa da la LF dals 30 da sett. 2011 (Rinforzament da
-la stabilitad dal sectur da finanzas), en vigur dapi il 1. da mars 2012 (AS 2012 811;
-BBl 2011 4717).
-314 Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-311
-
-230
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 Art. 653b315
 3. Basa statutara
@@ -15801,26 +15805,27 @@ da lur participaziun anteriura.
 2 Quest dretg da suttascripziun preferenzial po vegnir restrenschì u
 
 abolì, sch’igl è avant maun in motiv impurtant.
+314
+
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+316 Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+315
+
+232
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 3 Tras l’aboliziun dal dretg da suttascripziun, ch’è necessaria per in
 
 augment dal chapital cundiziunà, sco er tras ina restricziun u tras
 in’aboliziun dal dretg da suttascripziun preferenzial na dastga nagin
 vegnir favurisà u dischavantagià en moda nungiustifitgada.
-
-315
-316
-
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-
-231
-
-220
-
-Dretg d’obligaziuns
-
 Art. 653d317
 5. Protecziun
 dals possessurs
@@ -15867,30 +15872,27 @@ da la controlla
 
 ministraziun gia avant, controllescha in expert da revisiun admess,
 sche las novas aczias sajan vegnidas emessas confurm a la lescha,
-confurm als statuts e – sch’in tal è necessari – confurm al prospect
-d’emissiun.321
-2 El conferma quai en scrit.
 
 317
 
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
 319 SR 952.0
-320 Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+320 Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
-321 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
 318
 
-232
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+233
 
 220
+
+Dretg d’obligaziuns
+
+confurm als statuts e – sch’in tal è necessari – confurm al prospect
+d’emissiun.321
+2 El conferma quai en scrit.
 
 Art. 653g322
 c. Adattaziun
@@ -15913,16 +15915,37 @@ da commerzi
 Il pli tard 3 mais suenter la fin da l’onn da gestiun annunzia il cussegl
 d’administraziun la midada dals statuts al register da commerzi, ed
 inoltrescha il document public e la conferma da controlla.
-Art. 653i324
 
 7. Stritgada
 
 1 Sch’ils dretgs da conversiun u d’opziun èn extinguids e sche quai
 
+Art. 653i324
 vegn confermà en il rapport da controlla d’in expert da revisiun admess, abolescha il cussegl d’administraziun las disposiziuns statutaras
 davart l’augment dal chapital cundiziunà.
 2 En il document public constatescha il funcziunari da documentaziun
 ch’il rapport da controlla cuntegnia las indicaziuns pretendidas.
+
+321
+
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+322 Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+323 Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+324 Integrà tras la cifra I da la LF dals 4 d’oct. 1991 (AS 1992 733; BBl 1983 II 745). Versiun
+tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il
+dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg
+da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+
+234
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
 
 Art. 654
 III. Aczias
@@ -15940,26 +15963,6 @@ aczias privilegiadas existentas, vegnir emessas mo cun il consentiment
 d’ina radunanza speziala dals acziunaris privilegiads ch’èn tutgads da
 la restricziun e cun il consentiment d’ina radunanza generala da tut ils
 acziunaris. Resalvadas restan disposiziuns divergentas en ils statuts.
-322
-
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-324 Integrà tras la cifra I da la LF dals 4 d’oct.1991 (AS 1992 733; BBl 1983 II 745). Versiun
-tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns en il
-dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg
-da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-325 Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-323
-
-233
-
-220
-
-Dretg d’obligaziuns
-
 3 Il medem vala, sch’i duain vegnir midads u abolids privilegis statu-
 
 tars ch’èn colliads cun aczias privilegiadas.
@@ -15994,6 +15997,25 @@ na dattan betg il dretg da votar.
 ziuns davart il chapital d’aczias, davart l’aczia e davart l’acziunari er
 per il chapital da participaziun, per il certificat da participaziun e per il
 participant.
+
+325
+
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Abolì tras la cifra I da la LF dals 4 d’oct. 1991, cun effect dapi il 1. da fan. 1992 (AS 1992
+733; BBl 1983 II 745).
+327 Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+328 Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+326
+
+235
+
+220
+
+Dretg d’obligaziuns
+
 3 Ils certificats da participaziun ston vegnir designads sco tals.
 
 Art. 656b329
@@ -16010,25 +16032,7 @@ nimal n’èn betg applitgablas.
 3 En las disposiziuns davart las restricziuns da l’acquist d’atgnas ac-
 
 zias, davart la reserva generala, davart l’introducziun d’ina controlla
-speziala cunter la voluntad da la radunanza generala e davart l’obliga326
-
-Abolì per il 1. da fan. 1992 tras la cifra I da la LF dals 4 d’oct.1991 (AS 1992 733;
-BBl 1983 II 745).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-328 Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-329 Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-327
-
-234
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
-ziun d’annunzia en cas da perdita da chapital sto il chapital da participaziun vegnir agiuntà al chapital d’aczias.
+speziala cunter la voluntad da la radunanza generala e davart l’obligaziun d’annunzia en cas da perdita da chapital sto il chapital da participaziun vegnir agiuntà al chapital d’aczias.
 4 In augment approvà u in augment cundiziunà dal chapital d’aczias e
 
 dal chapital da participaziun na dastga tut en tut betg surpassar la mesadad da la summa dal chapital d’aczias e dal chapital da participaziun
@@ -16054,8 +16058,22 @@ da convocar ina radunanza generala, il dretg da sa participar ad ina radunanza g
 statuts na concedan betg ad el il dretg da survegnir infurmaziuns, da prender invista da documents u da far propostas (art.
 697a ss.), po il participant far ina dumonda en scrit per mauns da la radunanza generala cun l’intent da survegnir infurmaziuns, da prender
 invista da documents u d’introducir ina controlla speziala.
-Art. 656d331
 
+329
+330
+
+236
+
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
+Art. 656d331
 2. Communicaziun da la convocaziun e dals
 conclus da la
 radunanza
@@ -16075,29 +16093,13 @@ Art. 656e332
 
 Ils statuts pon conceder als participants il dretg d’avair in represchentant en il cussegl d’administraziun.
 
-330
-
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-332 Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-331
-
-235
-
-220
-
-Dretg d’obligaziuns
-
-Art. 656f 333
 4. Dretgs
 da facultad
 a. En general
 
 1 Tar la repartiziun dal gudogn che resulta tras la bilantscha, tar la re-
 
+Art. 656f 333
 partiziun dal retgav da la liquidaziun e tar la suttascripziun da novas
 aczias na dastgan ils statuts betg dischavantagiar ils participants en
 cumparegliaziun cun ils acziunaris.
@@ -16124,6 +16126,25 @@ suttascripziun
 1 Sch’i vegn creà in chapital da participaziun, han ils acziunaris in
 
 dretg da suttascripziun sco tar l’emissiun da novas aczias.
+
+331
+
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+333 Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+334 Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+332
+
+237
+
+220
+
+Dretg d’obligaziuns
+
 2 Ils statuts pon prevair ch’ils acziunaris possian suttascriver mo aczias
 
 ed ils participants mo certificats da participaziun, sch’il chapital d’aczias e sch’il chapital da participaziun vegnan augmentads a medem
@@ -16138,26 +16159,9 @@ Art. 657335
 M. Certificats
 da giudida
 
-333
-
 1 Ils statuts pon prevair la creaziun da certificats da giudida a favur da
 
 persunas ch’èn colliadas cun la societad tras ina participaziun anteriura al chapital ubain sco acziunaris, sco crediturs, sco lavurants u en
-
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-335 Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-334
-
-236
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 moda sumeglianta. Els ston inditgar il dumber dals certificats da giudida emess ed il cuntegn dals dretgs ch’èn colliads cun quels.
 2 Ils certificats da giudida concedan als possessurs mo il dretg sin ina
 
@@ -16177,6 +16181,21 @@ maioritad da tut ils certificats da giudida ch’èn en circulaziun.
 
 turs da la societad mo, sch’ils statuts oriunds prevesan quai.
 Art. 658336
+
+335
+336
+
+238
+
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Abolì tras la cifra I da la LF dals 4 d’oct. 1991, cun effect dapi il 1. da fan. 1992 (AS 1992
+733; BBl 1983 II 745).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 659337
 N. Atgnas aczias
 I. Restricziun
@@ -16199,22 +16218,6 @@ quellas èn suspendids.
 2 Per las atgnas aczias ha la societad da constituir ina reserva separada
 
 d’in import che correspunda a la valur d’acquisiziun da questas aczias.
-336
-
-Abolì per il 1. da fan. 1992 tras la cifra I da la LF dals 4 d’oct.1991 (AS 1992 733;
-BBl 1983 II 745).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-338 Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-337
-
-237
-
-220
-
-Dretg d’obligaziuns
-
 Art. 659b339
 III. Acquist
 tras filialas
@@ -16239,6 +16242,25 @@ quota dal gudogn
 e da liquidaziun gudogn che resulta tras la bilantscha, uschenavant che la lescha u
 I. En general
 ch’ils statuts prevesan da reparter quest gudogn tranter ils acziunaris.
+
+337
+
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+339 Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+340 Versiun tenor la cifra I 1 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur
+dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+338
+
+239
+
+220
+
+Dretg d’obligaziuns
+
 2 A chaschun da la dissoluziun da la societad ha l’acziunari il dretg da
 
 survegnir ina quota proporziunala dal retgav da la liquidaziun, nun
@@ -16254,29 +16276,10 @@ Las quotas dal gudogn e dal retgav da la liquidaziun ston vegnir calculadas en l
 d’aczias, nun ch’ils statuts prevesian insatge auter.
 Art. 662341
 Art. 662a342
-
-339
-
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I 1 da la LF dals 23 da dec. 2011 (Dretg da rendaquint), en vigur
-dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-341 Abolì tras la cifra I 1 da la LF dals 23 da dec. 2011 (Dretg da rendaquint), en vigur dapi il
-1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-342 Integrà tras la cifra I da la LF dals 4 d’oct.1991 (AS 1992 733; BBl 1983 II 745). Abolì
-tras la cifra I 1 da la LF dals 23 da dec. 2011 (Dretg da rendaquint), en vigur dapi il
-1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-340
-
-238
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 663343
 Art. 663a e 663b 344
 Art. 663bbis 345
+
 B.346 Rapport
 
 da gestiun
@@ -16285,6 +16288,18 @@ supplementaras
 per las societads
 cun aczias quotadas a la bursa
 1. Indemnisaziuns
+
+341
+342
+
+343
+344
+
+345
+
+346
+
+240
 
 1 Las societads cun aczias ch’èn quotadas ad ina bursa han d’inditgar
 
@@ -16297,6 +16312,26 @@ tut las indemnisaziuns ch’ellas han pajà directamain u indirectamain a commem
 
 tut las indemnisaziuns ch’ellas han pajà directamain u indirectamain a persunas, a las qualas il cussegl d’administraziun ha
 delegà dal tuttafatg u per part la gestiun da la societad (direcziun);
+
+Abolì tras la cifra I 1 da la LF dals 23 da dec. 2011 (dretg da rendaquint), cun effect dapi
+il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991 (AS 1992 733; BBl 1983 II 745). Abolì
+tras la cifra I 1 da la LF dals 23 da dec. 2011 (dretg da rendaquint), cun effect dapi il
+1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+Abolì tras la cifra I 1 da la LF dals 23 da dec. 2011 (dretg da rendaquint), cun effect dapi
+il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991 (AS 1992 733; BBl 1983 II 745). Abolì
+tras la cifra I 1 da la LF dals 23 da dec. 2011 (dretg da rendaquint), cun effect dapi il
+1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+Integrà tras la cifra I da la LF dals 7 d’oct. 2005 (transparenza concernent las
+indemnisaziuns che vegnan pajadas als commembers dal cussegl d’administraziun e da la
+direcziun), en vigur dapi il 1. da schan. 2007 (AS 2006 2629; BBl 2004 4471).
+Versiun tenor la cifra I 1 da la LF dals 23 da dec. 2011 (dretg da rendaquint),
+en vigur dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
 
 3.
 
@@ -16333,26 +16368,6 @@ prestaziuns materialas;
 4.
 
 l’attribuziun da participaziuns, da dretgs da conversiun e d’opziun;
-
-343
-
-Abolì tras la cifra I 1 da la LF dals 23 da dec. 2011 (Dretg da rendaquint), en vigur dapi il
-1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-Integrà tras la cifra I da la LF dals 4 d’oct.1991 (AS 1992 733; BBl 1983 II 745). Abolì
-tras la cifra I 1 da la LF dals 23 da dec. 2011 (Dretg da rendaquint), en vigur dapi il
-1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-345 Integrà tras la cifra I da la LF dals 7 d’oct.2005 (Transparenza concernent las
-indemnisaziuns che vegnan pajadas als commembers dal cussegl d’administraziun e da la
-direcziun), en vigur dapi il 1. da schan. 2007 (AS 2006 2629; BBl 2004 4471).
-346 Versiun tenor la cifra I 1 da la LF dals 23 da dec. 2011 (Dretg da rendaquint),
-en vigur dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-344
-
-239
-
-220
-
-Dretg d’obligaziuns
 
 5.
 
@@ -16398,6 +16413,13 @@ numnadas en las cifras 1 e 2.
 4 Las indicaziuns davart las indemnisaziuns e davart ils credits ston
 
 cumpigliar:
+
+241
+
+220
+
+Dretg d’obligaziuns
+
 1.
 
 l’import total che vegn pajà al cussegl d’administraziun e l’import che vegn pajà a mintga commember, inditgond il num e la
@@ -16420,13 +16442,6 @@ funcziun dal commember respectiv.
 ina stretga relaziun cun ils commembers dal cussegl d’administraziun
 u da la direcziun ston vegnir declerads separadamain. Ils nums da questas persunas na ston betg vegnir inditgads. Dal rest vegnan applitgadas analogamain las prescripziuns concernent las indicaziuns davart
 las indemnisaziuns e davart ils credits che vegnan pajads a commembers dal cussegl d’administraziun, da la direcziun e dal cussegl consultativ.
-
-240
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 663c347
 2. Participaziuns348
 
@@ -16441,50 +16456,31 @@ ina limitaziun procentuala pli bassa per las aczias al num (art. 685d al.
 
 dretgs da conversiun e d’opziun da mintga commember actual dal cussegl d’administraziun, da la direcziun e dal cussegl consultativ, inclusiv las participaziuns da las persunas che stattan en ina stretga relaziun
 cun quests commembers, inditgond il num e la funcziun dals commembers respectivs.350
+
+347
+
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Versiun tenor la cifra I 1 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur
+dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+349 Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala [art. 33 LRC;
+AS 1974 1051].
+350 Integrà tras la cifra I da la LF dals 7 d’oct. 2005 (transparenza concernent las
+indemnisaziuns che vegnan pajadas als commembers dal cussegl d’administraziun e da la
+direcziun), en vigur dapi il 1. da schan. 2007 (AS 2006 2629; BBl 2004 4471).
+348
+
+242
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 663d–663h351
 Art. 664 e 665352
 Art. 665a353
 Art. 666 e 667354
 Art. 668355
-
-347
-348
-349
-350
-
-351
-
-352
-353
-
-354
-
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I 1 da la LF dals 23 da dec. 2011 (Dretg da rendaquint), en vigur
-dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala [art. 33 LRC;
-AS 1974 1051].
-Integrà tras la cifra I da la LF dals 7 d’oct.2005 (Transparenza concernent las
-indemnisaziuns che vegnan pajadas als commembers dal cussegl d’administraziun e da la
-direcziun), en vigur dapi il 1. da schan. 2007 (AS 2006 2629; BBl 2004 4471).
-Integrà tras la cifra I da la LF dals 4 d’oct.1991 (AS 1992 733; BBl 1983 II 745). Abolì
-tras la cifra I 1 da la LF dals 23 da dec. 2011 (Dretg da rendaquint), en vigur dapi il
-1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-Abolì tras la cifra I 1 da la LF dals 23 da dec. 2011 (Dretg da rendaquint), en vigur dapi il
-1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-Integrà tras la cifra I da la LF dals 4 d’oct.1991 (AS 1992 733; BBl 1983 II 745). Abolì
-tras la cifra I 1 da la LF dals 23 da dec. 2011 (Dretg da rendaquint), en vigur dapi il
-1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-Abolì tras la cifra I 1 da la LF dals 23 da dec. 2011 (Dretg da rendaquint), en vigur dapi il
-1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-
-241
-
-220
-
-Dretg d’obligaziuns
-
 Art. 669356
 Art. 670357
 II. Valitaziun.
@@ -16501,6 +16497,47 @@ da la valur.
 
 ferma en scrit per mauns da la radunanza generala che las disposiziuns
 legalas sajan vegnidas observadas.359
+351
+
+352
+353
+
+354
+355
+356
+357
+358
+359
+
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991 (AS 1992 733; BBl 1983 II 745). Abolì
+tras la cifra I 1 da la LF dals 23 da dec. 2011 (dretg da rendaquint), cun effect dapi il
+1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+Abolì tras la cifra I 1 da la LF dals 23 da dec. 2011 (dretg da rendaquint), cun effect dapi
+il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991 (AS 1992 733; BBl 1983 II 745). Abolì
+tras la cifra I 1 da la LF dals 23 da dec. 2011 (dretg da rendaquint), cun effect dapi il
+1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+Abolì tras la cifra I 1 da la LF dals 23 da dec. 2011 (dretg da rendaquint), cun effect dapi
+il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+Abolì tras la cifra I da la LF dals 4 d’oct. 1991, cun effect dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Abolì tras la cifra I 1 da la LF dals 23 da dec. 2011 (dretg da rendaquint), cun effect dapi
+il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Versiun tenor la cifra I 1 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur
+dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+
+243
+
+220
+
+Dretg d’obligaziuns
+
 Art. 671360
 C. Reservas
 I. Reservas
@@ -16515,17 +16552,6 @@ liberà.
 2 Er suenter che questa reserva ha cuntanschì l’autezza legala, la ston
 
 vegnir attribuids:
-
-355
-356
-357
-358
-359
-
-360
-
-242
-
 1.
 
 in retgav supplementar che deriva da l’emissiun d’aczias, che
@@ -16543,25 +16569,6 @@ aczias ch’èn vegnidas emessas per quest intent, è vegnì cuvert;
 10 pertschient dals imports che vegnan pajads sco quota dal
 gudogn suenter il pajament d’ina dividenda da 5 pertschient.
 
-Abolì tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Abolì tras la cifra I 1 da la LF dals 23 da dec. 2011 (Dretg da rendaquint), en vigur dapi il
-1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I 1 da la LF dals 23 da dec. 2011 (Dretg da rendaquint), en vigur
-dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 3 Uschenavant che la reserva generala na surpassa betg la mesadad dal
 
 chapital d’aczias, dastga ella vegnir duvrada mo per cuvrir perditas u
@@ -16577,10 +16584,29 @@ Art. 671a363
 2. Reserva per
 atgnas aczias
 
+360
+
 La reserva per atgnas aczias po vegnir abolida en la dimensiun da las
 valurs d’acquisiziun, sche las aczias vegnan alienadas u annulladas.
-Art. 671b364
 
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Abolì tras la cifra II 2 da la LF dals 20 da mars 2009 davart la refurma da viafier 2, cun
+effect dapi il 1. da schan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
+362 Abolì tras la cifra II 1 da l’agiunta da la LF dals 17 da dec. 2004 davart la surveglianza da
+las interpresas d’assicuranza, cun effect dapi il 1. da schan. 2006
+(AS 2005 5269; BBl 2003 3789).
+363 Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+361
+
+244
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
+Art. 671b364
 3. Reserva
 per l’augment
 da la valur
@@ -16599,28 +16625,6 @@ tschient dal gudogn annual a la reserva e che la reserva stoppia importar dapli 
 2 Els pon prevair la constituziun d’ulteriuras reservas e fixar lur intent
 
 e lur applicaziun.
-
-361
-
-Abolì tras la cifra II 2 da la LF dals 20 da mars 2009 davart la refurma da viafier 2,
-en vigur dapi il 1. da schan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-Abolì tras la cifra II 1 da l’agiunta tar la LF dals 17 da dec. 2004 davart la surveglianza da
-las interpresas d’assicuranza, en vigur dapi il 1. da schan. 2006
-(AS 2005 5269; BBl 2003 3789).
-363 Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-364 Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-365 Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-362
-
-243
-
-220
-
-Dretg d’obligaziuns
-
 Art. 673366
 2. Per intents
 da prevenziun
@@ -16656,6 +16660,25 @@ tut ils acziunaris.
 
 vurants da l’interpresa sco er per auters intents da prevenziun po la radunanza generala medemamain constituir reservas cun il gudogn che
 resulta tras la bilantscha, er sche talas n’èn betg previsas en ils statuts.
+
+364
+
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+366 Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+367 Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+365
+
+245
+
+220
+
+Dretg d’obligaziuns
+
 Art. 675
 D. Dividendas,
 tschains da
@@ -16681,22 +16704,6 @@ quest tschains na vegn betg pli pajà.
 2 Sche l’interpresa vegn engrondida tras l’emissiun da novas aczias,
 
 po il conclus davart l’augment dal chapital attribuir a las novas aczias
-366
-
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-368 Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-367
-
-244
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 in tschert tschains a quint dal conto d’investiziun, e quai fin ad ina
 data che sto vegnir inditgada exactamain, maximalmain dentant fin
 che las novas installaziuns vegnan messas en funcziun.
@@ -16723,6 +16730,22 @@ cun la situaziun economica da la societad.
 3 Il dretg sin restituziun han la societad e l’acziunari; l’acziunari porta
 
 plant sin ina prestaziun a la societad.
+368
+
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+370 Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+369
+
+246
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 4 L’obligaziun da restituziun surannescha 5 onns suenter avair surve-
 
 gnì la prestaziun.
@@ -16738,24 +16761,6 @@ premissas per pajar las tantiemas eran ademplidas tenor lescha e tenor
 statuts; en spezial stoi vegnir cumprovà ch’il pajament haja gì lieu sin
 basa d’ina bilantschaziun precauta.
 2 …372
-
-369
-
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-371 Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-372 Abolì tras l’agiunta tar la LF dals 21 da zercl. 2013, en vigur dapi il 1. da schan. 2014
-(AS 2013 4111; BBl 2010 6455).
-370
-
-245
-
-220
-
-Dretg d’obligaziuns
 
 Art. 680
 F. Prestaziuns
@@ -16786,11 +16791,26 @@ Art. 682
 2. Appel
 al pajament
 
+371
+372
+
 1 Sch’il cussegl d’administraziun ha l’intenziun da declerar a l’acziu-
 
 nari tardivant ch’el perdia ses dretgs che resultan tras la suttascripziun
 u da pretender dad el il chasti convenziunal ch’è previs en ils statuts,
 sto el publitgar almain trais giadas in appel al pajament en il Fegl uffizial svizzer da commerzi sco er en la furma ch’è previsa en ils statuts,
+
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Abolì tras l’agiunta da la LF dals 21 da zer. 2013, cun effect dapi il 1. da schan. 2014
+(AS 2013 4111; BBl 2010 6455).
+
+247
+
+220
+
+Dretg d’obligaziuns
+
 e quai fixond in termin supplementar d’almain 1 mais quintà a partir
 da l’ultima publicaziun. Pir sche l’acziunari na presta er betg il pajament entaifer il termin supplementar, dastgi vegnir declerà ch’el haja
 pers ses dretgs che resultan tras la suttascripziun u dastga vegnir applitgà
@@ -16811,16 +16831,9 @@ da las aczias
 I. Aczias
 al possessur
 
-246
-
 1 Las aczias al possessur dastgan vegnir emessas pir suenter che l’enti-
 
 ra valur nominala è vegnida pajada.
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 2 Las aczias ch’èn vegnidas emessas avant l’entir pajament èn nunva-
 
 laivlas. Pretensiuns d’indemnisaziun restan resalvadas.
@@ -16843,6 +16856,21 @@ matrimonials u tras in’execuziun sfurzada.
 2 La societad po refusar l’approvaziun mo, sche la solvenza da l’acqui-
 
 stader è dubitaivla e sche la garanzia che vegn pretendida da la societad na vegn betg prestada.
+
+373
+374
+
+248
+
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 685a375
 II. Restricziun
 statutara
@@ -16868,25 +16896,6 @@ sar sin in motiv impurtant ch’è previs en ils statuts u sch’ella offrescha
 a l’alienader da las aczias da surpigliar las aczias sin agen quint, sin
 quint d’auters acziunaris u sin quint da terzas persunas per la valur
 reala il mument da la dumonda.
-
-373
-
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-375 Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-376 Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-374
-
-247
-
-220
-
-Dretg d’obligaziuns
-
 2 Sco motivs impurtants valan disposiziuns davart la cumposiziun dal
 
 circul dals acziunaris, las qualas giustifitgeschan ina refusa en vista a
@@ -16908,6 +16917,21 @@ la societad.
 7 Ils statuts na dastgan betg engrevgiar las cundiziuns da la transferibi-
 
 litad.
+
+375
+376
+
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+
+249
+
+220
+
+Dretg d’obligaziuns
+
 Art. 685c377
 b. Effect
 
@@ -16928,25 +16952,10 @@ bursa
 a. Motivs
 per ina refusa
 
-377
-378
-
-248
-
 1 En cas d’aczias al num ch’èn quotadas a la bursa po la societad refu-
 
 sar in acquistader sco acziunari mo, sch’ils statuts prevesan ina limitaziun procentuala da las aczias al num, fin a la quala in acquistader sto
 vegnir renconuschì sco acziunari, e sche questa limitaziun vegn surpassada.
-
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 2 Ultra da quai po la societad refusar l’inscripziun en il register da las
 
 aczias, sche l’acquistader na declera – sin dumonda da la societad –
@@ -16959,16 +16968,34 @@ Art. 685e380
 b. Obligaziun
 d’annunzia
 
+377
+
 Sche aczias al num ch’èn quotadas a la bursa vegnan vendidas a la
 bursa, annunzia la banca da l’alienader immediatamain a la societad il
 num da l’alienader ed il dumber da las aczias vendidas.
 
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+379 Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala [art. 33 LRC;
+AS 1974 1051].
+380 Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+378
+
+250
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
+Art. 685f 381
 c. Transferiment
 dals dretgs
 
 1 Sche aczias al num ch’èn quotadas a la bursa vegnan acquistadas a la
 
-Art. 685f 381
 bursa, passan ils dretgs a l’acquistader cun il transferiment. Sche aczias al num ch’èn quotadas a la bursa vegnan acquistadas ordaifer la
 bursa, passan ils dretgs a l’acquistader, uschespert che quel ha inoltrà
 a la societad la dumonda da vegnir renconuschì sco acziunari.
@@ -16988,23 +17015,6 @@ represchentadas a la radunanza generala.
 
 votar ed ils dretgs che stattan en connex cun il dretg da votar a partir
 dal mument che la sentenzia giudiziala è vegnida pronunziada; plinavant ha la societad da prestar ina indemnisaziun, nun ch’ella cumprovia ch’ella n’haja nagina culpa.
-
-379
-
-Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala [art. 33 LRC;
-AS 1974 1051].
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-381 Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-380
-
-249
-
-220
-
-Dretg d’obligaziuns
-
 Art. 685g382
 d. Termin
 da refusa
@@ -17026,6 +17036,25 @@ temp a tal en Svizra.384
 
 provà che l’aczia saja vegnida acquistada sco proprietad u ch’i saja vegnida constituida ina giudida.
 3 La societad sto confermar l’inscripziun sin il titel da l’aczia.
+381
+
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+383 Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+384 Integrà la segunda frasa tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun
+da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur
+dapi il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
+382
+
+251
+
+220
+
+Dretg d’obligaziuns
+
 4 Sco acziunari u sco giudider visavi la societad vala, tgi ch’è inscrit
 
 en il register da las aczias.
@@ -17048,40 +17077,8 @@ entiramain387
 1 L’acquistader d’ina aczia al num betg pajada entiramain è obligà vi-
 
 Art. 687
-
-382
-383
-384
-
-385
-
-386
-387
-
-250
-
 savi la societad da pajar il rest, uschespert ch’el è inscrit en il register
 da las aczias.
-
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Integrà la segunda frasa tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun
-da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur
-dapi il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
-Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las
-recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi
-il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 2 Sch’il sutsegnader alienescha sia aczia, po el vegnir persequità per
 
 l’import betg pajà, en cas che la societad fa concurs entaifer 2 onns
@@ -17097,11 +17094,28 @@ Art. 688
 III. Certificat
 provisoric
 
+385
+
 1 Ils certificats provisorics al possessur dastgan vegnir emess mo per
 
 aczias al possessur, da las qualas l’entira valur nominala è vegnida pajada. Ils certificats provisorics al possessur ch’èn vegnids emess avant
 l’entir pajament èn nunvalaivels. Pretensiuns d’indemnisaziun restan
 resalvadas.
+
+Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las
+recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi
+il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
+386 Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+387 Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+
+252
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 2 Sche certificats provisorics al num vegnan emess per aczias al pos-
 
 sessur, pon els vegnir transferids mo tenor las disposiziuns che valan
@@ -17132,20 +17146,6 @@ Art. 689a389
 2. Legitimaziun
 vers la societad
 
-388
-389
-
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-
-251
-
-220
-
-Dretg d’obligaziuns
-
 1 Exequir ils dretgs da commembranza che resultan tras aczias al num
 
 po, tgi ch’è inscrit en il register da las aczias u tgi che ha in’autorisaziun en scrit da l’acziunari.
@@ -17164,6 +17164,23 @@ servar las directivas dal represchentà.
 2 Tgi che posseda in’aczia al possessur sin basa d’ina impegnaziun,
 
 d’in deposit u d’in emprest, dastga exequir ils dretgs da commembranza mo, sch’el ha survegnì l’autorisaziun da l’acziunari tras in document spezial.
+
+388
+
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+390 Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+389
+
+253
+
+220
+
+Dretg d’obligaziuns
+
 Art. 689c391
 b. Tras in
 commember
@@ -17189,24 +17206,6 @@ exequescha el il dretg da votar tenor ina directiva generala dal depositur; sch�
 
 rala dals 8 da november 1934393 davart las bancas e cassas da spargn
 sco er ils administraturs da facultad professiunals.
-
-390
-
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-392 Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-393 SR 952.0
-391
-
-252
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 689e394
 d. Communicaziun
 
@@ -17220,6 +17219,24 @@ rala, e quai globalmain per mintga moda da represchentaziun. Sch’el
 na fa betg quai, cumbain ch’in acziunari ha pretendì quai, po mintga
 acziunari contestar ils conclus da la radunanza generala cun in plant
 cunter la societad.
+
+391
+
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+393 SR 952.0
+394 Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+392
+
+254
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 690
 4. Plirs
 proprietaris,
@@ -17257,24 +17274,10 @@ Art. 692
 III. Dretg da
 votar a la radunanza generala
 1. Princip
-394
-395
 
 1 Ils acziunaris exequeschan lur dretg da votar a la radunanza generala
 
 en proporziun da l’entira valur nominala da las aczias ch’els possedan.
-
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-
-253
-
-220
-
-Dretg d’obligaziuns
-
 2 Mintga acziunari ha almain ina vusch, e quai er sch’el posseda mo
 
 in’unica aczia. Ils statuts pon dentant limitar il dumber da las vuschs
@@ -17292,7 +17295,20 @@ dretg da votar
 nominala tenor il dumber da las aczias che appartegnan a mintga acziunari, uschia che mintga aczia ha ina vusch.
 2 En quest cas pon aczias che han ina valur nominala pli pitschna che
 autras aczias da la societad vegnir emessas mo sco aczias al num, ed
-ellas ston esser liberadas cumplainamain. La valur nominala da las ulteriuras aczias na dastga betg surpassar dapli che diesch giadas la
+ellas ston esser liberadas cumplainamain. La valur nominala da las ul-
+
+395
+
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+
+255
+
+220
+
+Dretg d’obligaziuns
+
+teriuras aczias na dastga betg surpassar dapli che diesch giadas la
 valur nominala da las aczias cun dretg da votar.396
 3 La fixaziun dal dretg da votar tenor il dumber da las aczias na po
 
@@ -17331,24 +17347,6 @@ Art. 695
 n’han las persunas ch’èn sa participadas en ina moda u l’autra a la gestiun nagin dretg da votar.
 2 …398
 
-396
-
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-398 Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns en
-il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-397
-
-254
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 696399
 IV. Dretgs da
 controlla dals
@@ -17363,6 +17361,27 @@ da gestiun ed il rapport da revisiun vegnir exponids a la sedia da la societad, 
 
 ina communicaziun en scrit, ils possessurs d’aczias al possessur tras
 ina publicaziun en il Fegl uffizial svizzer da commerzi sco er en la furma che vegn prescritta dals statuts.
+
+396
+
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+398 Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il
+dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg
+da firmas), cun effect dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+399 Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+397
+
+256
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 3 Anc durant 1 onn suenter la radunanza generala po mintga acziunari
 
 pretender da la societad il rapport da gestiun en la furma ch’è vegnida
@@ -17387,23 +17406,6 @@ sin fundament d’in conclus dal cussegl d’administraziun, sut la cundiziun ch
 4 Sche l’infurmaziun u sche l’invista vegn refusada nungiustifitgada-
 
 main, vegn ella ordinada dal derschader sin dumonda.401
-
-399
-
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-401 Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 da dec. 2008,
-en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-400
-
-255
-
-220
-
-Dretg d’obligaziuns
-
 Art. 697a402
 V. Dretg sin
 l’introducziun
@@ -17433,6 +17435,25 @@ generala
 represchentan ensemen almain 10 pertschient dal chapital d’aczias u
 aczias d’ina valur nominala da 2 milliuns francs – dumandar entaifer 3
 mais il derschader da designar in controllader spezial.
+
+400
+
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008,
+en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+402 Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+403 Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+401
+
+257
+
+220
+
+Dretg d’obligaziuns
+
 2 Ils petents han il dretg sin la designaziun d’in controllader spezial,
 
 sch’els pon far valair vardaivlamain che fundaturs u che organs hajan
@@ -17460,24 +17481,6 @@ inutilamain l’andament da las fatschentas.
 2 Ils fundaturs, ils organs, ils incumbensads, ils lavurants, ils curaturs
 
 ed ils liquidaturs ston infurmar il controllader spezial davart fatgs relevants. En cas da dispita decida il derschader.
-402
-
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-404 Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-405 Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-403
-
-256
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 3 Il controllader spezial taidla la societad concernent ils resultats da la
 
 controlla speziala.
@@ -17497,6 +17500,22 @@ fatschenta u auters interess da la societad ch’èn degns da vegnir protegids e
 3 A la societad ed als petents dat el la chaschun da prender posiziun
 
 davart il rapport rectifitgà e da far dumondas supplementaras.
+404
+
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+406 Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+405
+
+258
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 697f 407
 6. Deliberaziun e 1 Il cussegl d’administraziun suttametta il rapport e las posiziuns recommunicaziun
 
@@ -17516,23 +17535,6 @@ tuttafatg u per part als petents.
 2 Sche la radunanza generala ha acceptà la controlla speziala, surpiglia
 
 la societad ils custs.
-
-406
-
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-408 Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-407
-
-257
-
-220
-
-Dretg d’obligaziuns
-
 Art. 697h409
 Art. 697i410
 1 Tgi ch’acquista aczias al possessur d’ina societad, da la quala las acK. Obligaziun
@@ -17564,6 +17566,26 @@ equivalent.
 3 L’acziunari sto annunziar a la societad mintga midada da ses prenum
 
 u da ses num u da sia firma sco er da sia adressa.
+407
+
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+409 Integrà tras la cifra I da la LF dals 4 d’oct. 1991 (AS 1992 733; BBl 1983 II 745). Abolì
+tras la cifra I 1 da la LF dals 23 da dec. 2011 (dretg da rendaquint), cun effect dapi il
+1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+410 Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las
+recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi
+il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
+408
+
+259
+
+220
+
+Dretg d’obligaziuns
+
 4 Betg suttamessas a l’obligaziun d’annunzia n’èn las aczias al pos-
 
 sessur ch’èn concepidas sco titels contabels tenor la Lescha federala
@@ -17578,30 +17600,10 @@ che ha il dretg
 economic da las
 aczias
 
-409
-
 1 Tgi che acquista – sulet u en enclegientscha cuminaivla cun terzas
 
 persunas – aczias d’ina societad, da la quala las aczias n’èn betg quotadas a la bursa, e cuntanscha u surpassa uschia la limita da 25 pertschient dal chapital d’aczias u da las vuschs, sto annunziar a la societad entaifer 1 mais il prenum ed il num e l’adressa da la persuna
 natirala, per la quala el agescha la finala (persuna che ha il dretg economic).
-
-Integrà tras la cifra I da la LF dals 4 d’oct.1991 (AS 1992 733; BBl 1983 II 745). Abolì
-tras la cifra I 1 da la LF dals 23 da dec. 2011 (Dretg da rendaquint), en vigur dapi il
-1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-410 Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las
-recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi
-il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
-411 SR 957.1
-412 Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las
-recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi
-il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
-
-258
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 2 L’acziunari sto annunziar a la societad mintga midada dal prenum u
 
 dal num u da l’adressa da la persuna che ha il dretg economic.
@@ -17633,6 +17635,26 @@ communitgescha als acziunaris l’identitad da tal.
 
 aczias al possessur che las annunzias prescrittas èn vegnidas fatgas e
 ch’il possess è vegnì cumprovà.
+
+411
+412
+
+SR 957.1
+Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las
+recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi
+il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
+413 SR 957.1
+414 Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las
+recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi
+il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605)
+415 SR 955.0
+
+260
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 697l416
 IV. Glista
 
@@ -17652,25 +17674,6 @@ vegnida stritgada da la glista.
 4 Sche la societad ha designà in intermediari finanzial tenor l’artitgel
 
 697k, ha quel l’incumbensa da manar la glista e da conservar ils mussaments.
-
-413
-414
-
-SR 957.1
-Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las
-recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi
-il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605)
-415 SR 955.0
-416 Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las
-recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi
-il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605)
-
-259
-
-220
-
-Dretg d’obligaziuns
-
 5 La glista sto vegnir manada uschia, ch’igl è pussaivel d’acceder da
 
 tut temp a tala en Svizra.
@@ -17690,6 +17693,21 @@ taifer 1 mais suenter l’acquist da las aczias, van ils dretgs da facultad a
 perder. Sch’el ademplescha pli tard questas obligaziuns, po el far valair ils dretgs da facultad che resultan a partir da quest mument.
 4 Il cussegl d’administraziun procura che nagins acziunaris na fetschian
 diever da lur dretgs violond las obligaziuns d’annunzia.
+
+416
+
+Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las
+recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi
+il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605)
+417 Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las
+recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi
+il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
+
+261
+
+220
+
+Dretg d’obligaziuns
 
 Terz chapitel: Organisaziun da la societad anonima
 A. La radunanza generala
@@ -17711,9 +17729,6 @@ eleger ils commembers dal cussegl d’administraziun e dal post
 da revisiun;
 
 3.418 approvar il rapport da situaziun ed il quint dal concern;
-
-417
-
 4.
 
 approvar il quint annual sco er decider davart l’utilisaziun dal
@@ -17727,18 +17742,6 @@ distgargiar ils commembers dal cussegl d’administraziun;
 
 decider davart fatschentas ch’èn resalvadas a la radunanza
 generala tras la lescha u tras ils statuts.419
-
-Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las
-recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi
-il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
-418 Versiun tenor la cifra I 1 da la LF dals 23 da dec. 2011 (Dretg da rendaquint), en vigur
-dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-
-260
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 Art. 699
 II. Convocaziun
@@ -17761,6 +17764,25 @@ tut tenor basegn.
 d’in u da plirs acziunaris che represchentan ensemen almain 10 pertschient dal chapital d’aczias. Acziunaris che represchentan aczias
 d’ina valur nominala dad 1 milliun francs pon pretender ch’in object
 vegnia inscrit en la glista da tractandas. La convocaziun e l’inscripziun
+
+418
+
+Versiun tenor la cifra I 1 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur
+dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+420 Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+421 Expressiun tenor la cifra II 2 da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745). Questa midada è resguardada en l’entir decret.
+419
+
+262
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 en la glista da tractandas ston vegnir dumandadas en scrit, inditgond
 l’object da tractanda e las propostas.422
 4 Sch’il cussegl d’administraziun n’accepta betg questa dumonda en-
@@ -17782,35 +17804,6 @@ la glista da tractandas.
 
 da tractandas na pon vegnir prendidas naginas decisiuns; exceptadas
 da quai èn propostas da convocar ina radunanza generala extraordinaria, da far ina controlla speziala e d’eleger in post da revisiun en consequenza d’ina dumonda d’in acziunari.424
-
-419
-420
-421
-422
-423
-424
-
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Expressiun tenor la cifra II 2 da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745). Questa midada è resguardada en l’entir decret.
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-
-261
-
-220
-
-Dretg d’obligaziuns
-
 4 Per far propostas en il rom dals objects da tractanda e per tractar
 
 fatschentas, per las qualas i na sto betg vegnir prendida ina decisiun,
@@ -17826,6 +17819,25 @@ las formalitads ch’èn prescrittas per la convocaziun.
 2 Questa radunanza po tractar valaivlamain tut ils objects che apparte-
 
 gnan a la cumpetenza da la radunanza generala e prender conclus davart quests objects, uschè ditg ch’ils proprietaris u ch’ils represchentants da tut las aczias èn preschents.
+
+422
+
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+424 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+423
+
+263
+
+220
+
+Dretg d’obligaziuns
+
 Art. 702425
 III. Mesiras
 preparatoricas;
@@ -17863,25 +17875,9 @@ IV. Participaziun
 dals commembers dal cussegl
 d’administraziun
 
-425
-426
-
-262
-
 Ils commembers dal cussegl d’administraziun han il dretg da sa participar a la radunanza generala. Els pon far propostas.
-
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns en
-il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 703
+
 V. Conclus
 ed elecziuns
 1. En general427
@@ -17894,10 +17890,31 @@ Art. 704428
 2. Conclus
 impurtants
 
+425
+
 1 In conclus da la radunanza generala che vegn approvà d’almain dus
 
 terzs da las vuschs represchentadas sco er da la maioritad absoluta da
 las valurs nominalas represchentadas, è necessari per:
+
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en
+il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+427 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+428 Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+426
+
+264
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
 1.
 
 midar l’intent da la societad;
@@ -17909,6 +17926,8 @@ introducir aczias cun dretg da votar;
 3.
 
 restrenscher la transferibilitad d’aczias al num;
+
+220
 
 4.429 per effectuar in augment da chapital approvà u cundiziunà
 ubain per stgaffir chapital da reserva tenor l’artitgel 12 da la
@@ -17937,36 +17956,6 @@ vegnir introducidas mo cun la maioritad previsa.
 
 vart la midada da l’intent da la societad u davart l’introducziun d’aczias cun dretg da votar n’èn betg liads vi da las restricziuns statutaras
 da la transferibilitad da las aczias, e quai durant 6 mais suenter la publicaziun dal conclus en il Fegl uffizial svizzer da commerzi.
-
-427
-
-428
-429
-
-430
-431
-
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Integrà tras la cifra 1 da l’annexa da la LF dals 30 da sett. 2011 (Rinforzament da la
-stabilitad dal sectur da finanzas), en vigur dapi il 1. da mars 2012 (AS 2012 811;
-BBl 2011 4717).
-SR 952.0
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-
-263
-
-220
-
-Dretg d’obligaziuns
-
 Art. 704a432
 3. Conversiun
 d’aczias al num
@@ -17976,6 +17965,27 @@ possessur
 Davart la conversiun d’aczias al num en aczias al possessur po la
 radunanza generala concluder cun la maioritad da las vuschs consegnadas. Ils statuts na dastgan betg engrevgiar la conversiun.
 
+429
+
+Integrà tras la cifra 1 da l’annexa da la LF dals 30 da sett. 2011 (rinforzament da la
+stabilitad dal sectur da finanzas), en vigur dapi il 1. da mars 2012 (AS 2012 811;
+BBl 2011 4717).
+430 SR 952.0
+431 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+432 Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las
+recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi
+il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
+
+265
+
+220
+
+Dretg d’obligaziuns
+
+Art. 705
 VI. Revocaziun
 dal cussegl
 d’administraziun
@@ -17984,7 +17994,6 @@ revisiun433
 
 1 La radunanza generala ha il dretg da revocar ils commembers dal
 
-Art. 705
 cussegl d’administraziun e dal post da revisiun sco er eventuals auters
 mandataris ed incumbensads ch’ella ha elegì.
 2 Pretensiuns d’indemnisaziun dals revocads restan resalvadas.
@@ -18022,38 +18031,6 @@ consentiment da tut ils acziunaris.435
 5 La sentenzia che abolescha in conclus da la radunanza generala ha in
 
 effect per e cunter tut ils acziunaris.
-
-432
-
-433
-
-434
-
-435
-436
-
-264
-
-Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las
-recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi
-il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Abolì per il 1. da fan. 1992 tras la cifra I da la LF dals 4 d’oct.1991 (AS 1992 733;
-BBl 1983 II 745).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 706a437
 2. Procedura
 
@@ -18063,6 +18040,35 @@ purtà il pli tard 2 mais suenter la radunanza generala.
 2 Sch’il cussegl d’administraziun porta plant, nominescha il derscha-
 
 der in represchentant per la societad.
+433
+
+434
+
+435
+436
+437
+
+266
+
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Abolì tras la cifra I da la LF dals 4 d’oct. 1991, cun effect dapi il 1. da fan. 1992 (AS 1992
+733; BBl 1983 II 745).
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 3 …438
 
 Art. 706b439
@@ -18094,8 +18100,11 @@ I. En general
 commembers.
 
 2 …444
+3 Sch’ina persuna giuridica u sch’ina societad commerziala è partici-
 
-437
+pada a la societad, n’è ella sco tala betg elegibla sco commembra dal
+cussegl d’administraziun; percunter pon ses represchentants vegnir
+elegids empè dad ella.
 438
 439
 440
@@ -18104,36 +18113,35 @@ commembers.
 442
 443
 
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+444
+
+Abolì tras la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun
+effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
-Abolì tras la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 da dec. 2008, en vigur
-dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
 en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
 dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
 2004 3969).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
 en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
 dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il
+dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg
+da firmas), cun effect dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
 2004 3969).
 
-265
+267
 
 220
 
 Dretg d’obligaziuns
 
-3 Sch’ina persuna giuridica u sch’ina societad commerziala è partici-
-
-pada a la societad, n’è ella sco tala betg elegibla sco commembra dal
-cussegl d’administraziun; percunter pon ses represchentants vegnir
-elegids empè dad ella.
 Art. 708445
 Art. 709446
 2. Represchentanza da categorias e da gruppas
@@ -18157,50 +18165,6 @@ na dastga dentant betg surpassar 6 onns.
 2 Ina reelecziun è pussaivla.
 
 Art. 711450
-
-444
-
-445
-
-446
-447
-
-448
-449
-
-450
-
-266
-
-Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns en
-il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns en
-il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns en
-il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 712451
 II. Organisaziun
 1. President
@@ -18212,6 +18176,47 @@ Il secretari na sto betg appartegnair al cussegl d’administraziun.
 2 Ils statuts pon fixar ch’il president vegnia elegì da la radunanza
 
 generala.
+445
+
+446
+447
+
+448
+449
+
+450
+
+451
+
+268
+
+Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il
+dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg
+da firmas), cun effect dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il
+dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg
+da firmas), cun effect dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 713452
 2. Conclus
 
@@ -18254,33 +18259,31 @@ furmaziuns davart tut las fatschentas da la societad.
 
 sco er las persunas ch’èn incumbensadas cun la gestiun obligads da
 dar infurmaziuns.
-
-451
-
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-453 Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-454 Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-455 Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-452
-
-267
-
-220
-
-Dretg d’obligaziuns
-
 3 Ordaifer las sesidas po mintga commember dumandar da las persu-
 
 nas ch’èn incumbensadas cun la gestiun infurmaziuns davart l’andament da las fatschentas e – cun l’autorisaziun dal president – er davart
 singulas fatschentas.
 4 Uschenavant che quai è necessari per ademplir ina incumbensa, po
 mintga commember pretender dal president ch’el al preschentia ils cudeschs e las actas.
+
+452
+
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+454 Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+455 Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+453
+
+269
+
+220
+
+Dretg d’obligaziuns
+
 5 Sch’il president refusa ina dumonda da survegnir infurmaziuns, da
 
 vegnir tadlà u da survegnir invista da documents, decida il cussegl
@@ -18301,11 +18304,6 @@ ch’el haja delegà la gestiun.
 Art. 716a457
 2. Incumbensas
 intransferiblas
-
-456
-457
-
-268
 
 1 Il cussegl d’administraziun ha las suandantas incumbensas intransfe-
 
@@ -18334,15 +18332,6 @@ gestiun e cun la represchentanza;
 exequir la surveglianza suprema da las persunas ch’èn incumbensadas cun la gestiun, en spezial en vista a l’observaziun da
 las leschas, dals statuts, dals reglaments e da las directivas;
 
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 6.
 
 far il rapport da gestiun458 sco er preparar la radunanza generala ed exequir ses conclus;
@@ -18355,6 +18344,22 @@ infurmar il derschader en cas d’ina surdebitaziun.
 
 ses conclus u la surveglianza da fatschentas a giuntas u a singuls commembers. El ha da procurar che ses commembers vegnian infurmads
 adequatamain.
+456
+
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+458 Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala [art. 33 LRC;
+AS 1974 1051].
+457
+
+270
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 716b459
 3. Delegaziun
 da la gestiun
@@ -18393,25 +18398,6 @@ tga commember è autorisà da represchentar la societad, nun ch’ils statuts u 
 2 Il cussegl d’administraziun po surdar la represchentanza ad in u a
 
 plirs commembers (delegads) u a terzas persunas (directurs).
-
-458
-
-Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala [art. 33 LRC;
-AS 1974 1051].
-Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-460 Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-461 Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-459
-
-269
-
-220
-
-Dretg d’obligaziuns
-
 3 Almain in commember dal cussegl d’administraziun sto esser autori-
 
 sà da represchentar la societad.
@@ -18419,6 +18405,23 @@ sà da represchentar la societad.
 
 domiciliada en Svizra. Questa persuna sto appartegnair al cussegl
 d’administraziun u esser directura. Ella sto avair access al register da
+
+459
+
+Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+461 Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+460
+
+271
+
+220
+
+Dretg d’obligaziuns
+
 las aczias sco er a la glista tenor l’artitgel 697l, nun che questa glista
 vegnia manada d’in intermediari finanzial.462
 Art. 718a463
@@ -18454,24 +18457,24 @@ Las persunas ch’èn autorisadas da represchentar la societad han da
 suttascriver uschia ch’ellas agiunteschan lur suttascripziun a la firma
 da la societad.
 
-Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns en
+Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en
 il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
 dretg da firmas; AS 2007 4791; BBl 2002 3148, 2004 3969). Versiun tenor la cifra I 2 da
 la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe
 d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015
 (AS 2015 1389; BBl 2014 605).
-463 Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+463 Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
-464 Integrà tras la cifra I da la LF dals 4 d’oct.1991 (AS 1992 733; BBl 1983 II 745). Integrà
-tras la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns en il dretg
+464 Integrà tras la cifra I da la LF dals 4 d’oct. 1991 (AS 1992 733; BBl 1983 II 745). Integrà
+tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg
 d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da
 firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-465 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
+465 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
 en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
 dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
 2004 3969).
 
-270
+272
 
 Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
@@ -18507,14 +18510,7 @@ surdebitaziun
 1. Obligaziuns
 d’annunzia
 
-1 Sche l’ultima bilantscha annuala mussa che la mesadad dal chapital
-
-d’aczias e da las reservas legalas n’è betg pli cuvrida, convochescha il
-cussegl d’administraziun immediatamain ina radunanza generala e la
-propona mesiras da sanaziun.
-2 Sch’igl exista ina tema fundada d’ina surdebitaziun, sto vegnir fatga
-
-ina bilantscha intermediara che sto vegnir suttamessa ad in revisur ad466
+466
 
 467
 468
@@ -18525,34 +18521,42 @@ ina bilantscha intermediara che sto vegnir suttamessa ad in revisur ad466
 471
 472
 
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
+1 Sche l’ultima bilantscha annuala mussa che la mesadad dal chapital
+
+d’aczias e da las reservas legalas n’è betg pli cuvrida, convochescha il
+cussegl d’administraziun immediatamain ina radunanza generala e la
+propona mesiras da sanaziun.
+
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
 en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
 dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
 2004 3969).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
 en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
 dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
 2004 3969).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
 en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
 dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
 2004 3969).
-Abolì per il 1. da fan. 1992 tras la cifra I da la LF dals 4 d’oct.1991 (AS 1992 733;
-BBl 1983 II 745).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+Abolì tras la cifra I da la LF dals 4 d’oct. 1991, cun effect dapi il 1. da fan. 1992 (AS 1992
+733; BBl 1983 II 745).
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
 
-271
+273
 
 220
 
 Dretg d’obligaziuns
 
-mess per la laschar controllar.473 Sche la bilantscha intermediara mussa che las pretensiuns dals crediturs da la societad n’èn cuvridas ni
+2 Sch’igl exista ina tema fundada d’ina surdebitaziun, sto vegnir fatga
+
+ina bilantscha intermediara che sto vegnir suttamessa ad in revisur admess per la laschar controllar.473 Sche la bilantscha intermediara mussa che las pretensiuns dals crediturs da la societad n’èn cuvridas ni
 areguard las valurs d’explotaziun ni areguard las valurs d’alienaziun,
 sto il cussegl d’administraziun infurmar il derschader, nun ch’ils
 crediturs da la societad acceptian che lur pretensiun vegnia plazzada
@@ -18583,33 +18587,32 @@ VIII. Revocaziun 1 Il cussegl d’administraziun po revocar da tut temp las giun
 legads, ils directurs ed auters mandataris ed incumbensads ch’ella ha
 nominà.
 
-2 Ils mandataris ed ils autorisads ch’èn vegnids nominads da la radu-
-
-nanza generala pon vegnir suspendids da tut temp da lur funcziuns tras
-il cussegl d’administraziun; quel sto dentant convocar immediatamain
-ina radunanza generala.
-
 473
 
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
 en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
 dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
 2004 3969).
-474 Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns en
+474 Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en
 il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
 dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
 2004 3969).
-475 Integrà tras la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+475 Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
-476 Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+476 Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
 
-272
+274
 
 Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
 
+2 Ils mandataris ed ils autorisads ch’èn vegnids nominads da la radu-
+
+nanza generala pon vegnir suspendids da tut temp da lur funcziuns tras
+il cussegl d’administraziun; quel sto dentant convocar immediatamain
+ina radunanza generala.
 3 Las
 
 pretensiuns d’indemnisaziun da las persunas ch’èn vegnidas
@@ -18652,18 +18655,17 @@ schentan ensemen almain 10 pertschient dal chapital d’aczias, pretendan quai.
 
 nual, pon ils statuts prevair u po la radunanza generala concluder ch’il
 quint annual vegnia suttamess ad ina controlla ordinaria.
-
 477
 
-Versiun tenor la cifra I 1 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
+Versiun tenor la cifra I 1 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
 en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
 dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
 2004 3969).
-478 Versiun tenor la cifra 1 da la LF dals 17 da zercl. 2011 (Dretg da revisiun), en vigur dapi
-il 1. da schan. 2012 (AS 2011 5863; BBl 2008 159). Vesair er las disposiziuns
-transitoricas tar questa midada.
+478 Versiun tenor la cifra 1 da la LF dals 17 da zer. 2011 (dretg da revisiun), en vigur dapi il
+1. da schan. 2012 (AS 2011 5863; BBl 2008 159). Guardar er las disposiziuns
+transitoricas da questa midada.
 
-273
+275
 
 220
 
@@ -18716,15 +18718,10 @@ tenor las prescripziuns da la Lescha federala dals 16 da december
 2005 davart la surveglianza da la revisiun. Las controllas che ston –
 tenor las prescripziuns legalas – vegnir fatgas d’in revisur admess,
 ston ellas medemamain laschar far d’in expert da revisiun admess.
-Art. 727c
-2. En cas d’ina
-revisiun limitada
 
 479
 
-274
-
-Las societads che han l’obligaziun da far ina revisiun limitada ston designar sco post da revisiun in revisur admess tenor las prescripziuns da
+276
 
 SR 221.302
 
@@ -18732,9 +18729,14 @@ Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
 
+Art. 727c
+2. En cas d’ina
+revisiun limitada
+
+Las societads che han l’obligaziun da far ina revisiun limitada ston designar sco post da revisiun in revisur admess tenor las prescripziuns da
 la Lescha federala dals 16 da december 2005480 davart la surveglianza
 da la revisiun.
-Art. 728
+
 III. Revisiun
 ordinaria
 1. Independenza
@@ -18743,6 +18745,7 @@ revisiun
 
 1 Il post da revisiun sto esser independent e sto far ses giudicament da
 
+Art. 728
 controlla en moda objectiva. L’independenza na dastga esser restrenschida ni effectivamain ni apparentamain.
 2 Betg cumpatibel cun l’independenza è en spezial:
 
@@ -18793,21 +18796,20 @@ suprem e per autras persunas cun funcziuns da decisiun.
 siun na dastgan betg esser commembers dal cussegl d’administraziun
 da la societad che duai vegnir controllada ed er betg exequir in’autra
 funcziun da decisiun en questa societad.
-5 L’independenza n’è er betg dada, sche persunas che stattan en in
-
-stretga relaziun cun il post da revisiun, cun las persunas ch’èn participadas a la revisiun, cun ils commembers da l’organ directiv u ad-
 
 480
 
 SR 221.302
 
-275
+277
 
 220
 
 Dretg d’obligaziuns
 
-ministrativ suprem u cun autras persunas cun funcziuns da decisiun
+5 L’independenza n’è er betg dada, sche persunas che stattan en in
+
+stretga relaziun cun il post da revisiun, cun las persunas ch’èn participadas a la revisiun, cun ils commembers da l’organ directiv u administrativ suprem u cun autras persunas cun funcziuns da decisiun
 n’adempleschan betg las premissas d’independenza.
 6 Las disposiziuns davart l’independenza valan er per societads che
 
@@ -18875,7 +18877,7 @@ sch’els stoppian vegnir refusads.
 
 revisiun.
 
-276
+278
 
 Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
@@ -18953,7 +18955,7 @@ scrit che resumescha il resultat da la revisiun. Quest rapport cuntegna:
 1.
 
 ina infurmaziun davart la natira limitada da la revisiun;
-277
+279
 
 220
 
@@ -19024,7 +19026,7 @@ Art. 730b
 3. Infurmaziuns
 e secretezza
 
-278
+280
 
 1 Il cussegl d’administraziun surdat al post da revisiun tut ils docu-
 
@@ -19083,7 +19085,7 @@ cussegl d’administraziun ni incumbensas che restrenschan sia independenza.
 
 gestiun u singulas parts da la gestiun.
 
-279
+281
 
 220
 
@@ -19133,16 +19135,16 @@ d’aczias. L’expert da revisiun sto esser preschent a la radunanza generala.4
 
 481
 
-Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns en
+Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en
 il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
 dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
 2004 3969).
-482 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
+482 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
 en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
 dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
 2004 3969).
 
-280
+282
 
 Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
@@ -19185,24 +19187,24 @@ svizzer da commerzi.
 
 483
 
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
 en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
 dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
 2004 3969).
-484 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
+484 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
 en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
 dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
 2004 3969).
-485 Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns en
+485 Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en
 il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
 dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
 2004 3969).
-486 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
+486 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
 en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
 dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
 2004 3969).
 
-281
+283
 
 220
 
@@ -19257,22 +19259,22 @@ ch’è supportabla per las persunas participadas;
 
 en ils ulteriurs cas ch’èn previs da la lescha.
 
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
 en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
 dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
 2004 3969).
-488 Versiun da la segunda frasa tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da
-ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal
-register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008
+488 Versiun da la segunda frasa tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL
+sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da
+commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008
 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-489 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
+489 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
 en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
 dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
 2004 3969).
-490 Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+490 Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
 
-282
+284
 
 Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
@@ -19330,21 +19332,21 @@ nescha il derschader ils liquidaturs.495
 
 491
 
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra 2 da l’agiunta tar la L dals 3 d’oct.2003 davart la fusiun, en vigur
+Versiun tenor la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun, en vigur
 dapi il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
-493 Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+493 Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
-494 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
+494 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
 en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
 dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
 2004 3969).
-495 Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+495 Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
 492
 
-283
+285
 
 220
 
@@ -19403,9 +19405,9 @@ lantscha intermediara.
 ch’in liquidatur commetta, exequind sias fatschentas.
 496
 
-284
+286
 
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
 
 Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
@@ -19464,9 +19466,9 @@ vegnan betg da sa cunvegnir – da l’uffizi dal register da commerzi.
 
 497
 
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
 en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
 dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
 2004 3969).
@@ -19475,7 +19477,7 @@ recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en
 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
 498
 
-285
+287
 
 220
 
@@ -19531,15 +19533,15 @@ Ils fundaturs, ils commembers dal cussegl d’administraziun e tut las
 persunas che coopereschan a la fundaziun, daventan responsabels tant
 vers la societad sco er vers ils singuls acziunaris e crediturs da la societad per il donn, sch’els:
 
-Abolì tras la cifra 2 da l’agiunta tar la L dals 3 d’oct.2003 davart la fusiun, en vigur dapi il
-1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+Abolì tras la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun, cun effect dapi
+il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
-502 Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+502 Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
 501
 
-286
+288
 
 Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
@@ -19583,28 +19585,28 @@ Art. 755504
 IV. Per la
 revisiun
 
+503
+504
+
 1 Tut las persunas ch’èn occupadas cun la controlla dal quint annual e
 
 dal quint dal concern, cun la fundaziun, cun l’augment u cun la reducziun dal chapital èn responsablas tant vers la societad sco er vers ils
 singuls acziunaris e crediturs da la societad per il donn ch’ellas chaschunan, violond intenziunadamain u per negligientscha lur obligaziuns.
-2 Sche la controlla è vegnida fatga d’ina controlla da finanzas dal
 
-maun public u d’in da ses collavuraturs, è responsabla l’instituziun
-
-503
-504
-
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
 
-287
+289
 
 220
 
 Dretg d’obligaziuns
 
+2 Sche la controlla è vegnida fatga d’ina controlla da finanzas dal
+
+maun public u d’in da ses collavuraturs, è responsabla l’instituziun
 publica respectiva. Il regress a las persunas ch’èn stadas participadas a
 la controlla sa drizza tenor il dretg public.505
 Art. 756506
@@ -19638,10 +19640,6 @@ la massa da concurs.
 
 tgel 260 da la Lescha federala dals 11 d’avrigl 1889 davart scussiun e
 concurs.
-Art. 758510
-III. Effect
-dal conclus
-da distgargia
 
 505
 
@@ -19649,33 +19647,34 @@ da distgargia
 507
 508
 509
-510
 
-288
+290
 
-1 Il conclus da distgargia da la radunanza generala vala mo per fatgs
-
-enconuschents ed ha mo in effect vers la societad sco er vers ils acziunaris che han approvà quest conclus u che han acquistà dapi lura las
-aczias, enconuschend il conclus.
-
-Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns en
+Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en
 il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
 dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
 2004 3969).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
-Abolì tras la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 da dec. 2008, en vigur
-dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+Abolì tras la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun
+effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
 SR 281.1
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
 
 Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
 
+Art. 758510
+III. Effect
+dal conclus
+da distgargia
+
+1 Il conclus da distgargia da la radunanza generala vala mo per fatgs
+
+enconuschents ed ha mo in effect vers la societad sco er vers ils acziunaris che han approvà quest conclus u che han acquistà dapi lura las
+aczias, enconuschend il conclus.
 2 Il dretg dals ulteriurs acziunaris da purtar plant extingua 6 mais suen-
 
 ter che la distgargia è vegnida concludida.
@@ -19709,6 +19708,22 @@ prescriva ina surannaziun pli lunga, vala questa surannaziun er per la
 pretensiun civila.
 Art. 761512
 
+510
+
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+512 Abolì tras la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en
+chaussas civilas, cun effect dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
+511
+
+291
+
+220
+
+Dretg d’obligaziuns
+
 Settavel chapitel:
 Participaziun da corporaziuns da dretg public
 Art. 762
@@ -19718,22 +19733,6 @@ tun, in district u ina vischnanca ha in interess public vi d’ina societad
 anonima, pon ils statuts da la societad conceder a la corporaziun il
 dretg da delegar represchentants en il cussegl d’administraziun u en il
 post da revisiun, er sche la corporaziun n’è betg acziunaria.513
-511
-
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-Abolì per il 1. da schan. 2001 tras la cifra 5 da l’agiunta tar la LF dals 24 da mars 2000
-davart la cumpetenza en chaussas civilas (AS 2000 2355; BBl 1999 2829).
-513 Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-512
-
-289
-
-220
-
-Dretg d’obligaziuns
-
 2 En cas da talas societads sco er en cas dad interpresas semiprivatas, a
 
 las qualas ina corporaziun da dretg public è participada sco acziunaria,
@@ -19757,6 +19756,20 @@ en aczias e sch’el vegn furnì cun la participaziun da persunas privatas.
 2 Per societads e per instituziuns ch’èn vegnidas fundadas tras leschas
 
 chantunalas spezialas avant il 1. da schaner 1883 e che vegnan administradas en cooperaziun cun autoritads publicas, na vegnan las disposiziuns davart la societad anonima er alura betg applitgadas, sch’il
+513
+514
+
+292
+
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
+(AS 1992 733; BBl 1983 II 745).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 chantun na surpiglia betg la responsabladad subsidiara per las obligaziuns.
 
 Ventgasettavel titel: La societad acziunara commanditara
@@ -19768,17 +19781,6 @@ A. Noziun
 chapital è dividì en aczias e tar la quala in u plirs commembers èn
 responsabels illimitadamain e solidaricamain vers ils crediturs da la
 societad, sumegliantamain als associads d’ina societad collectiva.
-514
-
-290
-
-Versiun tenor la cifra I da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
-(AS 1992 733; BBl 1983 II 745).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 2 Per
 
 la societad acziunara commanditara vegnan applitgadas las
@@ -19808,17 +19810,30 @@ als conclus da
 la radunanza
 generala
 
+515
+
 Conclus da la radunanza generala davart la midada da l’intent da la
 societad, davart l’extensiun u davart la reducziun dal sectur da fatschenta e davart la cuntinuaziun da la societad sur il temp ch’è fixà en
 ils statuts or dovran il consentiment dals commembers da l’administraziun.
 
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+
+293
+
+220
+
+Dretg d’obligaziuns
+
+Art. 767
 III. Retratga da
 la gestiun e da la
 represchentanza
 
 1 La gestiun e la represchentanza pon vegnir retratgas dals commem-
 
-Art. 767
 bers da l’administraziun sut las cundiziuns che valan per la societad
 collectiva.
 2 Cun la retratga finescha er la responsabladad illimitada dal com-
@@ -19830,24 +19845,10 @@ surveglianza
 I. Nominaziun
 e cumpetenzas
 
-515
-
 1 La controlla, en cumbinaziun cun la surveglianza permanenta da la
 
 gestiun, sto vegnir surdada ad in post da surveglianza, al qual i pon
 vegnir attribuidas ulteriuras incumbensas tras ils statuts.
-
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-
-291
-
-220
-
-Dretg d’obligaziuns
-
 2 Ils commembers da l’administraziun n’han nagin dretg da votar tar la
 
 nominaziun dal post da surveglianza.
@@ -19878,6 +19879,17 @@ radunanza generala na po dentant betg decider ina dissoluziun avant il
 termin ch’è fixà en ils statuts senza il consentiment da l’administraziun.
 3 …516
 
+516
+
+294
+
+Abolì tras la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun, cun effect dapi
+il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 771
 E. Desditga
 
@@ -19888,17 +19900,6 @@ sco l’associà collectiv.
 
 ses dretg da desditga, vegn la societad cuntinuada dals auters, nun
 ch’ils statuts disponian autramain.
-
-516
-
-292
-
-Abolì tras la cifra 2 da l’agiunta tar la L dals 3 d’oct.2003 davart la fusiun, en vigur dapi il
-1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 Ventgotgavel titel:517
 La societad cun responsabladad limitada
@@ -19938,10 +19939,23 @@ Art. 774a
 D. Certificats
 da giudida
 
+517
+
 Ils statuts pon preveder l’emissiun da certificats da giudida; las
 prescripziuns dal dretg d’aczias èn applitgablas correspundentamain.
-Art. 775
 
+Versiun tenor la cifra I 2 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+
+295
+
+220
+
+Dretg d’obligaziuns
+
+Art. 775
 E. Associads
 
 Ina societad cun responsabladad limitada po vegnir fundada dad ina u
@@ -19954,23 +19968,10 @@ I. Disposiziuns
 prescrittas da
 la lescha
 
-517
-
 Ils statuts ston cuntegnair disposiziuns davart:
 1.
 
 la firma e la sedia da la societad;
-
-Versiun tenor la cifra I 2 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-
-293
-
-220
-
-Dretg d’obligaziuns
 
 2.
 
@@ -20036,6 +20037,13 @@ las reservas statutaras;
 attribuidas ad ella e che surpassan las cumpetenzas legalas;
 11. l’approvaziun da tschertas decisiuns dals mainagestiun tras la
 radunanza dals associads;
+
+296
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 12. la necessitad da laschar approvar la radunanza dals associads
 la designaziun da las persunas natiralas che exequeschan il
 dretg da la gestiun per ils associads, ils quals èn persunas giuridicas u societads commerzialas;
@@ -20044,12 +20052,6 @@ dretg da la gestiun per ils associads, ils quals èn persunas giuridicas u socie
 15. la garanzia da tschains da construcziun;
 16. l’organisaziun e las incumbensas dal post da revisiun, sche
 questas disposiziuns surpassan en quest connex las prescripziuns legalas;
-294
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 17. l’introducziun d’in dretg statutar da sortir da la societad, las
 cundiziuns per l’execuziun da quest dretg e l’indemnisaziun
 correspundenta;
@@ -20115,6 +20117,11 @@ ch’ils apports correspundan a l’entir import d’emissiun;
 
 che las pretensiuns da la lescha e dals statuts per pajar apports
 èn ademplidas;
+297
+
+220
+
+Dretg d’obligaziuns
 
 4.
 
@@ -20133,12 +20140,6 @@ siziuns statutaras davart:
 1.
 
 las obligaziuns da far pajaments supplementars;
-
-295
-
-220
-
-Dretg d’obligaziuns
 
 2.
 
@@ -20201,6 +20202,9 @@ basa in apport che correspunda cumplettamain a l’import d’emissiun.
 2 Dal rest vegnan applitgadas correspundentamain las prescripziuns
 
 dal dretg da la societad anonima per:
+
+298
+
 1.
 
 l’indicaziun dals apports en natiralias, da las surpigliadas da
@@ -20211,7 +20215,11 @@ bains e dals avantatgs spezials en ils statuts;
 l’inscripziun dals apports en natiralias, da las surpigliadas da
 bains e dals avantatgs spezials en il register da commerzi;
 
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
 3.
+
+220
 
 la prestaziun e la verificaziun dals apports.
 
@@ -20227,16 +20235,10 @@ Art. 778a
 
 II. Filialas
 
-296
-
 Las filialas ston vegnir inscrittas en il register da commerzi dal lieu,
 nua ch’ellas sa chattan.
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 779
+
 J. Acquist da
 la persunalitad
 I. Termin;
@@ -20284,6 +20286,13 @@ chapital da basa
 Art. 781
 basa.
 2 L’augment sto vegnir realisà dals mainagestiun.
+
+299
+
+220
+
+Dretg d’obligaziuns
+
 3 La suttascripziun da las quotas da basa ed ils apports sa drizzan tenor
 
 las prescripziuns davart la fundaziun. Las prescripziuns davart l’augment dal chapital d’aczias vegnan ultra da quai applitgadas correspundentamain per il scrit da suttascripziun. In’offerta publica per suttascriver las quotas da basa è exclusa.
@@ -20295,12 +20304,6 @@ radunanza dals associads; cas cuntrari scada il conclus.
 
 dal dretg da la societad anonima davart l’augment dal chapital ordinari
 per:
-297
-
-220
-
-Dretg d’obligaziuns
-
 1.
 
 la furma ed il cuntegn dal conclus da la radunanza dals associads;
@@ -20359,6 +20362,12 @@ quotas da basa na surpassa betg 10 pertschient dal chapital da basa.
 
 transferibilitad, cun ina sortida u cun in’exclusiun, importa la limita
 maximala 35 pertschient. Entaifer dus onns sto la societad alienar u
+300
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 eliminar tras ina reducziun dal chapital sias quotas da basa proprias
 che surpassan 10 pertschient dal chapital da basa.
 3 Sche las quotas da basa, che duain vegnir acquistadas, èn colliadas
@@ -20370,12 +20379,6 @@ avant l’acquist.
 
 davart aczias proprias per l’acquist da quotas da basa proprias tras la
 societad.
-
-298
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 Segund chapitel: Dretgs ed obligaziuns dals associads
 Art. 784
@@ -20430,9 +20433,14 @@ excludend la cessiun;
 5.
 
 prevesend che l’approvaziun po vegnir refusada, sch’i vegn
-dubità che las obligaziuns statutaras da far pajaments supplementars u da furnir prestaziuns accessoricas vegnian ademplidas e sch’i na vegn betg prestada ina segirezza che la societad
-pretenda.
+dubità che las obligaziuns statutaras da far pajaments supple301
 
+220
+
+Dretg d’obligaziuns
+
+mentars u da furnir prestaziuns accessoricas vegnian ademplidas e sch’i na vegn betg prestada ina segirezza che la societad
+pretenda.
 3 Sch’ils statuts excludan la cessiun u sche la radunanza dals associads
 
 refusa dad approvar la cessiun, resta resalvà il dretg da sortida per
@@ -20444,13 +20452,6 @@ dals dretgs
 1 Sche la cessiun da las quotas da basa suttastat a l’approvaziun da la
 
 radunanza dals associads, va ella pir en vigur cun questa approvaziun.
-
-299
-
-220
-
-Dretg d’obligaziuns
-
 2 L’approvaziun vala sco concedida, sche la radunanza dals associads
 
 na refusa betg la dumonda dad approvar la cessiun entaifer 6 mais
@@ -20495,6 +20496,13 @@ fixada da la dretgira.
 2 La dretgira reparta ils custs da la procedura e da la fixaziun tenor ses
 
 appreziar.
+
+302
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 789a
 4. Giudida
 
@@ -20511,13 +20519,6 @@ Art. 789b
 1 Ils statuts pon prevair la necessitad d’approvaziun da la radunanza
 
 dals associads per stabilir in dretg da pegn sin las quotas da basa. La
-
-300
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 radunanza dals associads dastga refusar l’approvaziun mo, sch’igl è
 avant maun in motiv impurtant.
 2 Sch’ils statuts excludan la cessiun da las quotas da basa, èsi er exclus
@@ -20561,6 +20562,22 @@ ziun.
 
 durant 10 onns suenter che la persuna inscritta è vegnida stritgada or
 dal register da participaziun.519
+
+518
+
+Integrà la segunda frasa tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun
+da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur
+dapi il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
+519 Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las
+recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi
+il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
+
+303
+
+220
+
+Dretg d’obligaziuns
+
 Art. 790a520
 IIIbis. Annunzia
 da la persuna
@@ -20574,25 +20591,6 @@ persunas – quotas da basa e cuntanscha u surpassa uschia la limita da
 25 pertschient dal chapital da basa u da las vuschs, sto annunziar a la
 societad entaifer 1 mais il prenum ed il num e l’adressa da la persuna
 natirala, per la quala el agescha la finala (persuna che ha il dretg economic).
-
-518
-
-Integrà la segunda frasa tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun
-da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur
-dapi il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
-519 Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las
-recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi
-il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
-520 Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las
-recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi
-il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
-
-301
-
-220
-
-Dretg d’obligaziuns
-
 2 L’associà sto annunziar a la societad mintga midada dal prenum u
 
 dal num u da l’adressa da la persuna che ha il dretg economic.
@@ -20636,12 +20634,25 @@ dals apports
 port d’emissiun da lur quotas da basa.
 2 Ils apports na dastgan betg vegnir restituids.
 
+520
+
+304
+
+Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las
+recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi
+il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 794
 C. Responsabladad dals
 associads
 
 Per las obligaziuns da la societad stat buna unicamain la facultad da la
 societad.
+Art. 795
 
 D. Pajaments
 supplementars
@@ -20653,8 +20664,6 @@ supplementars
 ed import
 
 1 Ils statuts pon obligar ils associads da far pajaments supplementars.
-
-Art. 795
 2 Sch’ils statuts prevesan in’obligaziun da far pajaments supplemen-
 
 tars, ston quels fixar l’import dals pajaments supplementars ch’èn colliads cun ina quota da basa. Quest import na dastga betg surpassar il
@@ -20662,13 +20671,6 @@ dubel da la valur nominala da la quota da basa.
 3 Ils associads ston mo star buns per ils pajaments ch’èn colliads cun
 
 las atgnas quotas da basa.
-
-302
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 795a
 2. Incassament
 
@@ -20710,6 +20712,13 @@ legalas èn cuvridas dal tuttafatg.
 2 Las prescripziuns davart la reducziun dal chapital da basa èn appli-
 
 tgablas correspundentamain.
+
+305
+
+220
+
+Dretg d’obligaziuns
+
 Art. 795d
 5. Durada
 
@@ -20733,12 +20742,6 @@ accessoricas
 1 Ils statuts pon obligar ils associads da furnir prestaziuns accessori-
 
 cas.
-303
-
-220
-
-Dretg d’obligaziuns
-
 2 Quels pon mo prevair obligaziuns da furnir prestaziuns accessoricas,
 
 che servan a l’intent da la societad, a mantegnair l’independenza da la
@@ -20775,6 +20778,13 @@ intent.
 
 las reservas legalas ed a las reservas statutaras èn vegnidas deducidas
 confurm a la lescha ed als statuts.
+
+306
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 3 Las dividendas ston vegnir fixadas en proporziun da la valur nomi-
 
 nala da las quotas da basa; sch’igl èn vegnids fatgs pajaments supplementars, sto l’import da quests pajaments vegnir quintà vitiers a la
@@ -20791,13 +20801,6 @@ dastgan vegnir pajads nagins tschains.
 2 Igl è admess da pajar tschains da construcziun. La prescripziun dal
 
 dretg d’aczias davart tschains da construcziun è applitgabla correspundentamain.
-
-304
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 798b
 III. Tantiemas
 
@@ -20836,6 +20839,17 @@ associads.
 2 Ils associads pon pretender che la versiun dal rapport da gestiun,
 
 ch’è vegnida approvada dad els, als vegnia tramess suenter la radunanza dals associads.
+521
+
+Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur
+dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+
+307
+
+220
+
+Dretg d’obligaziuns
+
 Art. 802
 K. Dretg
 da survegnir
@@ -20856,17 +20870,6 @@ uschenavant ch’i po vegnir fatg valair in interess giustifitgà.
 ch’el ha acquistà per intents esters che fan donn a la societad, pon ils
 mainagestiun refusar en la dimensiun necessaria da dar infurmaziuns e
 da laschar prender invista; la radunanza dals associads decida sin dumonda da l’associà.
-521
-
-Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (Dretg da rendaquint), en vigur
-dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-
-305
-
-220
-
-Dretg d’obligaziuns
-
 4 Sche la radunanza dals associads refusa nungiustifitgadamain da dar
 
 infurmaziuns u da laschar prender invista, ordinescha la dretgira
@@ -20901,6 +20904,9 @@ I. Incumbensas
 2 La radunanza dals associads ha las suandantas cumpetenzas intrans-
 
 feriblas:
+
+308
+
 1.
 
 modifitgar ils statuts;
@@ -20909,17 +20915,16 @@ modifitgar ils statuts;
 
 nominar e revocar ils mainagestiun;
 
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
 3.
+
+220
 
 nominar e revocar ils commembers dal post da revisiun ed il
 revisur da quints dal concern;
 
 4.522 approvar il rapport da situaziun ed il quint dal concern;
-
-522
-
-306
-
 5.
 
 approvar il quint annual sco er decider davart il diever dal gudogn che resulta da la bilantscha, en spezial fixar la dividenda
@@ -20932,13 +20937,6 @@ fixar l’indemnisaziun dals mainagestiun;
 7.
 
 distgargiar ils mainagestiun;
-
-Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (Dretg da rendaquint), en vigur
-dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 8.
 
@@ -20972,6 +20970,18 @@ per la radunanza dals associads u ch’ils mainagestiun suttamettan ad ella.
 
 sco er ils mandataris. Ils statuts pon conceder questa cumpetenza er als
 mainagestiun.
+
+522
+
+Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur
+dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+
+309
+
+220
+
+Dretg d’obligaziuns
+
 Art. 805
 II. Convocaziun
 e realisaziun
@@ -20989,13 +20999,6 @@ convocadas a norma dals statuts ed en cas da basegn.
 avant il di da la radunanza. Ils statuts pon prolungar quest termin u al
 reducir fin a 10 dis. La pussaivladad per ina radunanza universala
 resta resalvada.
-
-307
-
-220
-
-Dretg d’obligaziuns
-
 Conclus pon er vegnir prendids en scrit, premess ch’in commember
 na pretendia betg la tractativa a bucca.
 4
@@ -21057,6 +21060,13 @@ almain in 10avel da la valur nominala da las ulteriuras quotas da basa.
 3 La fixaziun dal dretg da votar tenor il dumber da las quotas da basa
 
 na po betg vegnir applitgada per:
+
+310
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 1.
 
 eleger il post da revisiun;
@@ -21082,13 +21092,6 @@ nagin dretg da votar.
 
 la societad n’ha l’associà che ceda questas quotas da basa nagin dretg
 da votar.
-
-308
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 3 En connex cun conclus davart il consentiment d’activitads dals asso-
 
 ciads che cuntrafan a l’obligaziun da fidaivladad u al scumond da concurrenza n’ha la persuna pertutgada nagin dretg da votar.
@@ -21129,12 +21132,18 @@ da tagl
 Il president da la radunanza dals associads prenda la decisiun da tagl.
 Ils statuts pon prevair ina regulaziun divergenta.
 
+311
+
+220
+
+Dretg d’obligaziuns
+
+Art. 808b
 3. Conclus
 impurtants
 
 1 In conclus da la radunanza dals associads che survegn almain dus
 
-Art. 808b
 terzs da las vuschs represchentadas sco er la maioritad absoluta da
 l’entir chapital da basa, cun il qual è colliada l’execuziun dal dretg da
 votar, è necessari per:
@@ -21158,11 +21167,6 @@ approvar la cessiun da las quotas da basa respectivamain renconuscher ils associ
 5.
 
 augmentar il chapital da basa;
-309
-
-220
-
-Dretg d’obligaziuns
 
 6.
 
@@ -21205,6 +21209,9 @@ organisaziun
 1 Tut
 
 Art. 809
+
+312
+
 ils associads exequeschan communablamain la gestiun. Ils
 statuts pon reglar la gestiun en moda divergenta.
 
@@ -21213,6 +21220,10 @@ statuts pon reglar la gestiun en moda divergenta.
 persunas natiralas pon vegnir nominadas sco mainagestiun.
 Sch’ina persuna giuridica u sch’ina societad commerziala sa participescha a la societad, designescha quella eventualmain ina persuna natirala che pratitgescha questa funcziun per ella. Ils statuts pon pretender
 per quest cas il consentiment da la radunanza dals associads.
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
 
 3 Sche la societad ha plirs mainagestiun, sto la radunanza dals asso-
 
@@ -21234,13 +21245,7 @@ associads.
 nagestiun las suandantas incumbensas intransferiblas e nunprivablas:
 1.
 
-310
-
 exequir la direcziun superiura da la societad e dar las directivas ch’èn necessarias;
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 2.
 
@@ -21301,6 +21306,11 @@ radunanza dals associads;
 
 possian suttametter singulas dumondas per l’approvaziun da la
 radunanza dals associads.
+313
+
+220
+
+Dretg d’obligaziuns
 
 2 L’approvaziun da la radunanza dals associads na limitescha betg la
 
@@ -21322,24 +21332,18 @@ ciads.
 
 statuts prevesian insatge auter u che tut ils ulteriurs associads approvian questa activitad en scrit. Ils statuts pon prevair, ch’i saja necessari
 – empè da quai – l’approvaziun da la radunanza dals associads.
-
-311
-
-220
-
-Dretg d’obligaziuns
-
 Art. 813
 V. Tractament
 egual
 
 Ils mainagestiun sco er terzas persunas che sa fatschentan cun la gestiun ston tractar ils associads en moda eguala, sche las premissas èn
 las medemas.
-Art. 814
 
 VI. Represchentanza
 
 1 Mintga mainagestiun ha il dretg da represchentar la societad.
+
+Art. 814
 2 Ils statuts pon reglar la represchentanza en moda divergenta. Almain
 
 in mainagestiun sto dentant avair il dretg da represchentar la societad.
@@ -21359,6 +21363,18 @@ scriver agiuntond lur suttascripziun a la firma da la societad.
 6 Ellas ston vegnir inscrittas en il register da commerzi. Ellas ston dar
 
 lur suttascripziun tar l’uffizi dal register da commerzi u inoltrar la suttascripziun en furma legalisada.
+523
+
+314
+
+Versiun tenor la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las
+recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il
+1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 815
 VII. Revocaziun dals
 mainagestiun;
@@ -21380,18 +21396,6 @@ mandataris da lur funcziun.
 4 Sche questas persunas èn vegnidas elegidas da la radunanza dals
 
 associads, sto vegnir convocada immediatamain ina radunanza dals associads.
-523
-
-312
-
-Versiun tenor la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las
-recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il
-1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 5 Las pretensiuns d’indemnisaziun da las persunas ch’èn vegnidas re-
 
 vocadas u da las persunas ch’èn vegnidas suspendidas da lur funcziuns
@@ -21429,13 +21433,19 @@ da la societad
 En cas da mancanzas en l’organisaziun da la societad èn applitgablas
 correspundentamain las prescripziuns dal dretg d’aczias.
 
+315
+
+220
+
+Dretg d’obligaziuns
+
+Art. 820
 E. Perdita
 da chapital e
 surdebitaziun
 
 1 Per l’obligaziun d’annunziar ina perdita da chapital ed ina surdebita-
 
-Art. 820
 ziun da la societad sco er per la decleraziun e per la suspensiun dal
 concurs èn applitgablas correspundentamain las prescripziuns dal
 dretg d’aczias.
@@ -21458,11 +21468,6 @@ sch’i dat motivs da dissoluziun ch’èn previs en ils statuts;
 2.
 
 sche la radunanza dals associads concluda la dissoluziun;
-313
-
-220
-
-Dretg d’obligaziuns
 
 3.
 
@@ -21499,6 +21504,13 @@ societad per motivs impurtants.
 2 Ils statuts pon conceder als associads in dretg da sortir e far depen-
 
 dent quel da tschertas cundiziuns.
+
+316
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 822a
 II. Sortida
 adesiva
@@ -21523,13 +21535,6 @@ d’excluder in associà.
 2 Ils statuts pon prevair che la radunanza dals associads po excluder
 
 associads da la societad, sch’igl èn avant maun tscherts motivs.
-
-314
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 3 Las prescripziuns davart la sortida adesiva èn applitgablas corre-
 
 spundentamain.
@@ -21569,10 +21574,17 @@ po alienar las quotas da basa da la persuna ch’extrescha;
 
 dastga reducir ses chapital da basa resguardond las prescripziuns correspundentas.
 
-2 In expert da revisiun admess sto constatar l’autezza da l’agen chapi-
+2 In expert da revisiun admess sto constatar l’autezza da l’agen cha-
 
-tal che po vegnir utilisà. Sche quel na basta betg per pajar l’indemnisaziun, sto l’expert da revisiun ultra da quai prender posiziun davart la
-dumonda, en tge dimensiun ch’il chapital da basa pudess vegnir reducì.
+pital che po vegnir utilisà. Sche quel na basta betg per pajar l’indemnisaziun, sto l’expert da revisiun ultra da quai prender posiziun davart
+317
+
+220
+
+Dretg d’obligaziuns
+
+la dumonda, en tge dimensiun ch’il chapital da basa pudess vegnir
+reducì.
 3 L’associà ch’è extrà ha ina pretensiun subordinada senza tschains per
 
 la part da l’indemnisaziun che n’è anc betg vegnida pajada. Questa
@@ -21590,12 +21602,6 @@ C. Liquidaziun
 liquidaziun che correspunda a la proporziun tranter la valur nominala
 da sias quotas da basa ed il chapital da basa. Sch’igl èn vegnids fatgs
 pajaments supplementars e sche quels n’èn betg vegnids restituids, sto
-315
-
-220
-
-Dretg d’obligaziuns
-
 lur import vegnir quintà vitiers a las quotas da basa dals associads
 respectivs ed al chapital da basa. Ils statuts pon prevair ina regulaziun
 divergenta.
@@ -21622,6 +21628,13 @@ che ha l’intent principal da promover e da segirar tscherts interess economics
 2 Associaziuns cun in chapital da basa ch’è gia fixà ordavant n’èn betg
 
 permessas.
+
+318
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 829
 B. Associaziuns
 da dretg public
@@ -21637,22 +21650,14 @@ I. Premissas
 L’associaziun exista suenter che la radunanza constitutiva ha deliberà
 ed approvà ils statuts e suenter ch’ella è vegnida inscritta en il register
 da commerzi.
+Art. 831
 
 2. Dumber da
 commembers
 
 1 Almain set commembers ston sa participar a la fundaziun d’ina asso-
 
-Art. 831
-
-316
-
 ciaziun.
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 2 Sch’il dumber dals associads sa sminuescha pli tard sut quest dum-
 
 ber minimal, ston vegnir applitgadas correspundentamain las prescripziuns dal dretg d’aczias davart mancanzas en l’organisaziun da la
@@ -21685,6 +21690,23 @@ maniera da represchentar l’associaziun;
 la furma, tenor la quala las communicaziuns da l’associaziun
 ston vegnir fatgas.
 
+524
+
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+525 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+
+319
+
+220
+
+Dretg d’obligaziuns
+
 Art. 833
 2. Ulteriuras
 disposiziuns
@@ -21712,23 +21734,6 @@ da questas valurs da facultad;
 prescripziuns che divergeschan da las disposiziuns legalas
 davart la participaziun a l’associaziun e davart la perdita da la
 commembranza;
-
-524
-
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-525 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-
-317
-
-220
-
-Dretg d’obligaziuns
 
 5.
 
@@ -21766,6 +21771,13 @@ la radunanza;
 4 Fin che l’associaziun n’è betg inscritta en il register da commerzi, po
 
 la commembranza mo vegnir declerada cun suttascriver ils statuts.
+
+320
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 835526
 IV. Inscripziun
 en il register
@@ -21778,27 +21790,10 @@ Art. 836527
 
 2. Filialas
 
-526
-
 Las filialas ston vegnir inscrittas en il register da commerzi dal lieu,
 nua ch’ellas sa chattan.
-
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-527 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-
-318
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 837528
+
 3. Glista dals
 associads
 
@@ -21827,6 +21822,26 @@ questas obligaziuns entaifer in termin da 3 mais suenter l’inscripziun
 en il register da commerzi, vegnan deliberadas las persunas che han
 agì, e l’associaziun è responsabla.
 
+526
+
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+527 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+528 Versiun tenor la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las
+recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il
+1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
+
+321
+
+220
+
+Dretg d’obligaziuns
+
 Segund chapitel: Acquist da la commembranza
 Art. 839
 A. Princip
@@ -21847,19 +21862,6 @@ da participaziun
 facultad da l’associaziun – per ils singuls associads ina responsabladad
 persunala u in’obligaziun da far pajaments supplementars, sto la
 decleraziun da participaziun cuntegnair expressivamain questas obligaziuns.
-
-528
-
-Versiun tenor la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las
-recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il
-1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
-
-319
-
-220
-
-Dretg d’obligaziuns
-
 3 Davart l’admissiun da novs commembers decida l’administraziun,
 
 nun che la decleraziun da participaziun saja suffizienta tenor ils statuts
@@ -21884,9 +21886,20 @@ A. Extrada
 I. Libertad
 d’extrada
 
+529
+
+322
+
 1 Uschè ditg che la dissoluziun da l’associaziun n’è betg concludida, è
 
 mintga associà liber d’extrar da l’associaziun.
+
+SR 221.229.1
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 2 Ils statuts prescrivan che l’extrant è obligà da pajar ina summa da de-
 
 liberaziun adequata, sch’i resulta – tenor las circumstanzas – in donn
@@ -21917,16 +21930,6 @@ vond in termin da desditga dad 1 onn.
 2 I resta resalvà als statuts da prescriver in termin da desditga pli curt e
 
 da permetter l’extrada er durant l’onn da gestiun.
-529
-
-320
-
-SR 221.229.1
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 845
 IV. Dretg
 d’extrada en
@@ -21937,12 +21940,12 @@ Sch’ils statuts concedan al commember extrant ina part da la facultad
 da l’associaziun, po in dretg d’extrada che tutga a l’associà vegnir fatg
 valair tras l’administraziun da concurs en cas da concurs da l’associà,
 u tras l’uffizi da scussiun, sche questa part vegn impegnada.
-Art. 846
 
 B. Exclusiun
 
 1 Ils statuts pon fixar, per tge motivs ch’in associà dastga vegnir ex-
 
+Art. 846
 clus.
 2 Ultra da quai po el vegnir exclus da tut temp per motivs impurtants.
 3 Davart l’exclusiun decida la radunanza generala. Ils statuts pon sur-
@@ -21961,6 +21964,12 @@ da l’associà
 2 Ils statuts pon dentant fixar ch’ils ertavels èn senza auter commem-
 
 bers da l’associaziun.
+323
+
+220
+
+Dretg d’obligaziuns
+
 3 Ils statuts pon plinavant fixar ch’ils ertavels u ch’in da plirs ertavels
 
 stoppian vegnir renconuschids sin dumonda en scrit sco commembers
@@ -21990,13 +21999,6 @@ Art. 849
 emess in document davart la commembranza u davart ils certificats da
 participaziun, tras il transferiment da quest document na daventa l’acquistader betg senza auter associà. L’acquistader daventa associà pir
 tras in conclus d’admissiun che correspunda a la lescha ed als statuts.
-
-321
-
-220
-
-Dretg d’obligaziuns
-
 2 Uschè ditg che l’acquistader n’è betg admess sco associà, è l’aliena-
 
 der autorisà d’exequir ils dretgs persunals ch’èn colliads cun la commembranza.
@@ -22026,9 +22028,15 @@ Art. 851
 F. Extrada dal
 successur legal
 
+324
+
 En cas dal transferiment e da l’ierta da la commembranza valan per il
 successur legal las medemas cundiziuns d’extrada sco per l’anteriur
 commember.
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
 
 Quart chapitel: Dretgs ed obligaziuns dals associads
 Art. 852
@@ -22058,13 +22066,6 @@ participaziun, e quai fin ad in dumber maximal determinà.
 
 ber. Els na valan dentant betg sco vaglias, mabain mo sco documents
 da cumprova.
-
-322
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 854
 C. Egualitad
 giuridica
@@ -22080,7 +22081,6 @@ Ils dretgs ch’ils associads han en fatgs da l’associaziun, en spezial aregua
 intents da l’associaziun, vegnan exequids cun la participaziun a la
 radunanza generala u cun la votaziun per correspundenza en quels cas
 che vegnan previs da la lescha.
-Art. 856
 
 II. Dretg da
 controlla dals
@@ -22090,12 +22090,24 @@ bilantscha
 
 1 Il pli tard 10 dis avant la radunanza generala u avant la votaziun per
 
+Art. 856
 correspundenza, che decida davart l’approvaziun dal rapport da situaziun, dal quint dal concern e dal quint annual, ston quests documents
 vegnir deponids a la sedia da l’associaziun, per ch’ils associads possian prender invista da tals.530
 2 Ils statuts pon fixar che mintga associà ha il dretg da pretender ina
 
 copia dal quint da gestiun e da la bilantscha, e quai sin donn e cust da
 l’associaziun.
+530
+
+Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur
+dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+
+325
+
+220
+
+Dretg d’obligaziuns
+
 Art. 857
 2. Dar
 infurmaziuns
@@ -22116,23 +22128,6 @@ dastgan betg vegnir periclitads tras questa disposiziun.
 4 Il dretg da controlla dals associads na dastga vegnir abolì u restren-
 
 schì ni dals statuts ni dal conclus d’in organ da l’associaziun.
-
-530
-531
-
-Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (Dretg da rendaquint), en vigur
-dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-
-323
-
-220
-
-Dretg d’obligaziuns
-
 Art. 858532
 III. Eventuals
 dretgs dal
@@ -22162,10 +22157,26 @@ da furmar e
 d’augmentar in
 fond da reservas
 
+531
+
 1 Uschenavant ch’il retgav net vegn duvrà en autra maniera che per
 
 augmentar la facultad da l’associaziun, sto vegnir assegnà mintga onn
 in 20avel da quel ad in fond da reservas. Questa assegnaziun sto
+
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+532 Abolì tras la cifra I 3 da la LF dals 23 da dec. 2011 (dretg da rendaquint), cun effect dapi
+il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+
+326
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 vegnir fatga almain durant 20 onns; sch’igl existan certificats da participaziun, ha l’assegnaziun da vegnir fatga en mintga cas uschè ditg,
 fin ch’il fond da reservas cuntanscha in 5avel dal chapital da l’associaziun.
 2 Ils statuts pon prescriver ch’il fond da reservas vegnia augmentà anc
@@ -22179,21 +22190,6 @@ vegnir duvrà mo per cuvrir las perditas u per mesiras ch’èn adattadas
 da garantir che la finamira da l’associaziun vegnia cuntanschida en
 temps che las fatschentas van mal.
 4 …533
-
-532
-533
-
-324
-
-Abolì tras la cifra I 3 da la LF dals 23 da dec. 2011 (Dretg da rendaquint), en vigur dapi il
-1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-Abolì tras la cifra II 1 da l’agiunta tar la LF dals 17 da dec. 2004 davart la surveglianza da
-las interpresas d’assicuranza, en vigur dapi il 1. da schan. 2006 (AS 2005 5269;
-BBl 2003 3789).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 Art. 861
 4. Retgav net
@@ -22226,6 +22222,20 @@ instituziuns da prevenziun per ils emploiads e per ils lavurants da
 l’interpresa sco er per ils associads.
 2–4 …534
 
+533
+
+Abolì tras la cifra II 1 da l’agiunta da la LF dals 17 da dec. 2004 davart la surveglianza da
+las interpresas d’assicuranza, cun effect dapi il 1. da schan. 2006 (AS 2005 5269;
+BBl 2003 3789).
+534 Abolì tras la cifra I litera b da la LF dals 21 da mars 1958, cun effect dapi il
+1. da fan. 1958 (AS 1958 379; BBl 1956 II 825).
+
+327
+
+220
+
+Dretg d’obligaziuns
+
 Art. 863
 6. Autras
 reservas
@@ -22250,21 +22260,10 @@ da la facultad
 da l’associaziun
 1. A norma
 dals statuts
-534
 
 1 Ils statuts fixeschan tge dretgs vi da la facultad da l’associaziun
 
 ch’ils associads extrants u lur ertavels han. Quests dretgs ston vegnir
-
-Abolì per il 1. da fan. 1958 tras la cifra I litera b da la LF dals 21 da mars 1958
-(AS 1958 379; BBl 1956 II 825).
-
-325
-
-220
-
-Dretg d’obligaziuns
-
 calculads sin basa da la facultad netta tenor la bilantscha il mument da
 l’extrada, e quai excludend las reservas.
 2 Ils statuts pon conceder a l’extrant u a ses ertavels in dretg sin la
@@ -22292,19 +22291,26 @@ betg far valair in tal dretg.
 suenter la mort d’in associà e sche la facultad vegn repartida, han
 l’extrant u ses ertavels ils medems dretgs sco ils commembers da
 l’associaziun il mument che quella vegn dissolvida.
+
+328
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 866
 E. Obligaziuns
 I. Buna fai
 
 Ils associads èn obligads da defender e da mantegnair en buna fai ils
 interess da l’associaziun.
+Art. 867
 
 II. Contribuziuns
 e prestaziuns
 
 1 Ils statuts reglan l’obligaziun da pajar contribuziuns e da furnir pre-
 
-Art. 867
 staziuns.
 2 Sch’ils associads èn obligads da pajar en certificats da participaziun
 
@@ -22319,13 +22325,6 @@ ina brev recumandada.
 
 deliberà da sias obligaziuns che resultan tras la perdita da ses dretgs
 d’associà u tras l’exclusiun da l’associaziun.
-
-326
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 868
 III. Responsabladad
 1. Da l’associaziun
@@ -22352,6 +22351,13 @@ siunadas – disponer ch’ils associads hajan da star buns persunalmain
 en moda subsidiara suenter la facultad da l’associaziun per las obligaziuns da l’associaziun, sur las contribuziuns da commembranza e
 sur ils certificats da participaziun or, dentant mo fin ad ina tscherta
 summa.
+
+329
+
+220
+
+Dretg d’obligaziuns
+
 2 Sch’igl existan certificats da participaziun, vegn questa summa cal-
 
 culada per il singul associà tenor la proporziun da l’import da quests
@@ -22378,13 +22384,6 @@ da participaziun.
 ziun dals pajaments supplementars sin ils singuls associads, vegn
 questa repartiziun fatga tenor l’import dals certificats da participaziun
 u, sche tals n’existan er betg, tenor chaus.
-
-327
-
-220
-
-Dretg d’obligaziuns
-
 4 Ils pajaments supplementars pon vegnir incassads da tut temp. En
 
 cas da concurs da l’associaziun ha l’administraziun da concurs il dretg
@@ -22412,6 +22411,13 @@ quai ch’ella fa il plan da collocaziun.
 
 ciads en la medema relaziun, surplis ston vegnir restituids suenter che
 la glista da repartiziun è fixada definitivamain. Il regress dals associads tranter els resta resalvà.
+
+330
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 3 La constataziun provisorica da las obligaziuns dals associads e la
 
 glista da repartiziun pon vegnir contestadas cun recurs tenor las prescripziuns da la Lescha federala dals 11 d’avrigl 1889535 davart scussiun e concurs.
@@ -22430,20 +22436,6 @@ fatgas tras ina revisiun dals statuts.
 
 quai applitgadas las disposiziuns davart la reducziun dal chapital da
 basa tar la societad anonima.
-
-535
-536
-
-328
-
-SR 281.1
-Versiun tenor la cifra II 10 da la LF dals 20 da mars 2008 davart la rectificaziun formala
-dal dretg federal, en vigur dapi il 1. d'avust. 2008 (AS 2008 3437; BBl 2007 6121).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 3 Las obligaziuns ch’èn naschidas avant la publicaziun da la revisiun
 
 dals statuts na vegnan betg pertutgadas d’ina reducziun da la responsabladad u da l’obligaziun da far in pajament supplementar.
@@ -22477,6 +22469,19 @@ lung fixà en ils statuts.
 2 L’obligaziun da far in pajament supplementar exista sut las medemas
 
 premissas e per ils medems termins.
+535
+536
+
+SR 281.1
+Versiun tenor la cifra II 10 da la LF dals 20 da mars 2008 davart la rectificaziun formala
+dal dretg federal, en vigur dapi il 1. d'avust. 2008 (AS 2008 3437; BBl 2007 6121).
+
+331
+
+220
+
+Dretg d’obligaziuns
+
 3 Sch’ina associaziun vegn dissolvida, restan ils commembers respon-
 
 sabels u obligads da far in pajament supplementar en la medema
@@ -22505,13 +22510,8 @@ l’associaziun.
 associaziuns d’assicuranza concessiunadas èn deliberadas da
 l’obligaziun d’annunziar lur commembers a l’uffizi dal register da
 commerzi.
-329
-
-220
-
-Dretg d’obligaziuns
-
 Art. 878
+
 k. Surannaziun
 da la responsabladad
 
@@ -22537,7 +22537,13 @@ I. Cumpetenzas
 ciads.
 2 Ella ha las suandantas cumpetenzas intransmissiblas:
 
+332
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
 1.
+
+220
 
 fixar e midar ils statuts;
 
@@ -22565,26 +22571,9 @@ III. Convocaziun
 1. Dretgs ed
 obligaziuns
 
-537
-
 1 La radunanza generala vegn convocada da l’administraziun u d’in
 
-auter organ che ha, tenor ils statuts, il dretg da far quai u – sche neces-
-
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-538 Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (Dretg da rendaquint), en
-vigur dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-
-330
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
-sari – dal post da revisiun.539 Il dretg da la convocar han er ils liquidaturs ed ils represchentants dals crediturs d’emprests da daners.
+auter organ che ha, tenor ils statuts, il dretg da far quai u – sche necessari – dal post da revisiun.539 Il dretg da la convocar han er ils liquidaturs ed ils represchentants dals crediturs d’emprests da daners.
 2 La radunanza generala sto vegnir convocada, sche quai vegn preten-
 
 dì d’almain in 10avel dals associads u – en cas d’associaziuns che han
@@ -22604,6 +22593,26 @@ en ils statuts, dentant il pli tard 5 dis avant il di da la radunanza.
 2 Per las associaziuns che han pli che 30 commembers è la convoca-
 
 ziun valaivla, uschespert ch’ella è publitgada uffizialmain.
+
+537
+
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+538 Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en
+vigur dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+539 Versiun da l’emprima frasa tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL
+sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da
+commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008
+(AS 2007 4791; BBl 2002 3148, 2004 3969).
+
+333
+
+220
+
+Dretg d’obligaziuns
+
 Art. 883
 3. Objects
 da tractativa
@@ -22631,27 +22640,14 @@ Art. 885
 IV. Dretg
 da votar
 
-539
-
 Mintga associà ha ina vusch en la radunanza generala u tar la votaziun
 per correspundenza.
 
-Versiun da l’emprima frasa tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg
-da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal
-register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008
-(AS 2007 4791; BBl 2002 3148, 2004 3969).
-
-331
-
-220
-
-Dretg d’obligaziuns
-
-Art. 886
 V. Represchentanza
 
 1 Il dretg da votar en la radunanza generala po in associà surdar ad in
 
+Art. 886
 auter associà; in mandatari na po dentant betg represchentar dapli
 ch’in associà.
 2 Associaziuns che han dapli che 1000 commembers pon prevair en ils
@@ -22671,6 +22667,19 @@ votar
 persunas ch’èn sa participadas en ina moda u l’autra a la gestiun nagin
 dretg da votar.
 2 …540
+
+540
+
+334
+
+Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il
+dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg
+da firmas), cun effect dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
 
 Art. 888
 VII. Deliberaziun
@@ -22698,22 +22707,6 @@ dovran il consentiment da trais quarts da tut ils associads.
 2 Tals conclus n’èn betg liants per associads che n’han betg dà lur con-
 
 sentiment, sch’els decleran lur extrada entaifer 3 mais dapi la publicaziun dal conclus. Questa extrada vala a partir dal mument ch’il conclus entra en vigur.
-
-540
-
-Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns en
-il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-541 Versiun tenor la cifra 2 da l’agiunta tar la L dals 3 d’oct.2003 davart la fusiun, en vigur
-dapi il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
-
-332
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 3 L’extrada na dastga en quest cas betg vegnir fatga dependenta dal
 
 pajament d’ina summa da deliberaziun.
@@ -22733,6 +22726,26 @@ delegadas ad els u sch’els n’èn betg stads en cas da las ademplir. En in
 tal cas ha el – sche necessari – da disponer ina nova elecziun tras ils
 organs cumpetents da l’associaziun e da prender las mesiras necessarias per questa fasa intermediara.
 3 Pretensiuns d’indemnisaziun dals revocads restan resalvadas.
+
+541
+
+Versiun tenor la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun, en vigur
+dapi il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+543 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+542
+
+335
+
+220
+
+Dretg d’obligaziuns
 
 Art. 891
 IX. Contestaziun
@@ -22763,23 +22776,6 @@ dal tuttafatg ad ina radunanza da delegads.
 2 La cumposiziun, la moda d’elecziun e la convocaziun da la radunan-
 
 za da delegads vegnan regladas tras ils statuts.
-542
-
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-543 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-
-333
-
-220
-
-Dretg d’obligaziuns
-
 3 Mintga delegà ha ina vusch en la radunanza da delegads, nun ch’ils
 
 statuts reglian autramain il dretg da votar.
@@ -22805,16 +22801,27 @@ B. Administraziun
 I. Elegibladad
 1. Commembranza
 
+544
+
+336
+
 1 L’administraziun da l’associaziun consista d’almain trais persunas;
 
 la maioritad sto esser associads.
 2 Sch’ina persuna giuridica u sch’ina societad commerziala è sa par-
 
 ticipada a l’associaziun, n’è ella betg elegibla sco tala sco commembra
+
+Versiun tenor la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun, en vigur
+dapi il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 da l’administraziun; percunter pon lur represchentants vegnir elegids
 empè dad ella.
 Art. 895545
-
 2. …
 
 Art. 896
@@ -22832,26 +22839,11 @@ Art. 897
 III. Giunta
 d’administraziun
 
-544
-545
-
-334
-
-Versiun tenor la cifra 2 da l’agiunta tar la L dals 3 d’oct.2003 davart la fusiun, en vigur
-dapi il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
-Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns en
-il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Ils statuts pon surdar ina part da las obligaziuns e da las cumpetenzas
 da l’administraziun ad ina u a pliras giuntas d’administraziun che
 vegnan elegidas da tala.
 Art. 898546
+
 IV. Gestiun e
 represchentanza
 1. En general
@@ -22865,6 +22857,27 @@ betg esser commembers da l’associaziun.
 
 ses domicil en Svizra. Questa persuna sto appartegnair a l’administraziun ubain esser gestiunaria u directura. Questa persuna sto avair
 access a la glista tenor l’artitgel 837.547
+
+545
+
+Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il
+dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg
+da firmas), cun effect dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+546 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+547 Versiun tenor la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las
+recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il
+1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
+
+337
+
+220
+
+Dretg d’obligaziuns
+
 Art. 899
 2. Dimensiun
 e restricziun
@@ -22889,28 +22902,8 @@ questa fatschenta da quella persuna, cun la quala ella fa il contract, sto
 il contract vegnir fatg en scrit. Questa necessitad na vala betg per
 contracts da las fatschentas currentas, tar las qualas la prestaziun da
 l’associaziun na surpassa betg la valur da 1000 francs.
-
-546
-
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-547 Versiun tenor la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las
-recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il
-1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
-548 Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns en
-il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-
-335
-
-220
-
-Dretg d’obligaziuns
-
 Art. 900
+
 4. Suttascripziun549
 
 Las persunas che han il dretg da represchentar l’associaziun ston suttascriver uschia ch’ellas agiunteschan lur suttascripziun a la firma da
@@ -22919,13 +22912,34 @@ Art. 901
 
 5. Inscripziun550
 
+548
+
 Las persunas ch’èn autorisadas da represchentar l’associaziun ston
 vegnir annunziadas da l’administraziun per l’inscripziun en il register
 da commerzi, preschentond ina copia legalisada dal conclus. Ellas ston
 dar lur suttascripziun tar l’uffizi dal register da commerzi u inoltrar lur
 suttascripziun en furma legalisada.
-Art. 902
 
+Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en
+il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+549 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+550 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+
+338
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
+Art. 902
 V. Obligaziuns
 1. En general
 
@@ -22950,28 +22964,6 @@ glistas dals associads vegnian manads regularmain; ella procura ch’il
 quint annual e che la bilantscha annuala sajan fatgs tenor las prescripziuns legalas e ch’els vegnian suttamess a l’examinaziun dal post da
 revisiun; plinavant è ella responsabla che las entradas e che las extradas dad associads vegnian annunziadas confurm a las prescripziuns a
 l’uffizi dal register da commerzi.551
-
-549
-
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-550 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-551 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-
-336
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 903
 2. Obligaziun
 d’annunzia en
@@ -22996,6 +22988,20 @@ la mesadad dal chapital da l’associaziun na saja betg pli cuvrida.
 
 sto il derschader vegnir infurmà pir, sche la perdita che vegn constatada en la bilantscha na po betg vegnir cuvrida entaifer 3 mais cun
 pajaments supplementars dals associads.
+
+551
+
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+
+339
+
+220
+
+Dretg d’obligaziuns
+
 5 Sin proposta da l’administraziun u d’in creditur po il derschader
 
 suspender la decleraziun da concurs, sch’ina sanaziun è en vista. En
@@ -23029,12 +23035,6 @@ e revocaziun
 1 L’administraziun po revocar da tut temp las giuntas, ils manaders da
 
 fatschenta, ils directurs ed auters autorisads e mandataris ch’èn vegnids nominads dad ella sezza.
-337
-
-220
-
-Dretg d’obligaziuns
-
 2 Ils autorisads ed ils mandataris ch’èn vegnids designads da la radu-
 
 nanza generala pon vegnir suspendids da lur funcziun da tut temp tras
@@ -23055,6 +23055,19 @@ scripziuns dal dretg d’aczias.
 2 Ina revisiun ordinaria dal quint annual tras in post da revisiun pon
 
 pretender:
+552
+
+340
+
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 1.
 
 10 pertschient dals associads;
@@ -23083,7 +23096,13 @@ Art. 908556
 D. Mancanzas
 en l’organisaziun
 
-552
+En cas da mancanzas en l’organisaziun da l’associaziun èn applitgablas correspundentamain las prescripziuns dal dretg d’aczias.
+Art. 909 e 910557
+
+Sisavel chapitel: Dissoluziun da l’associaziun
+Art. 911
+A. Motivs
+da dissoluziun
 
 553
 
@@ -23091,37 +23110,7 @@ en l’organisaziun
 555
 556
 
-338
-
-En cas da mancanzas en l’organisaziun da l’associaziun èn applitgablas correspundentamain las prescripziuns dal dretg d’aczias.
-
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala (Art. 58 al. 1 LParl;
-SR 171.10).
-Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala (Art. 58 al. 1 LParl;
-SR 171.10).
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
-Art. 909 e 910557
-
-Sisavel chapitel: Dissoluziun da l’associaziun
-Art. 911
-A. Motivs
-da dissoluziun
+557
 
 L’associaziun vegn dissolvida:
 1.
@@ -23135,6 +23124,29 @@ tras in conclus da la radunanza generala;
 3.
 
 tras la decleraziun dal concurs;
+
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala (art. 58 al. 1 LParl;
+SR 171.10).
+Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala (art. 58 al. 1 LParl;
+SR 171.10).
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il
+dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg
+da firmas), cun effect dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+
+341
+
+220
+
+Dretg d’obligaziuns
 
 4.
 
@@ -23175,19 +23187,6 @@ per intents da l’associaziun u per promover finamiras d’utilitad publica.
 5 La decisiun en questa chaussa cumpeta a la radunanza generala, nun
 
 ch’ils statuts disponian insatge auter.
-557
-
-Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns en
-il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-
-339
-
-220
-
-Dretg d’obligaziuns
-
 Art. 914558
 D. …
 
@@ -23206,6 +23205,17 @@ consentiment da la radunanza generala.
 conclus da la radunanza generala sto vegnir prendì tenor las
 prescripziuns davart la dissoluziun e sto vegnir annunzià a l’uffizi dal
 register da commerzi.
+
+558
+
+342
+
+Abolì tras la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun, cun effect dapi
+il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
 
 3 Cun l’inscripziun da quest conclus è ademplì il transferiment da la
 
@@ -23237,23 +23247,6 @@ associads ed als crediturs.
 
 crediturs mo indirectamain cun donnegiar l’associaziun sto vegnir
 fatga valair tenor las prescripziuns ch’èn vegnidas fixadas per la societad anonima.
-
-558
-559
-
-340
-
-Abolì tras la cifra 2 da l’agiunta tar la L dals 3 d’oct.2003 davart la fusiun, en vigur dapi il
-1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 918
 C. Solidaritad
 e regress
@@ -23267,12 +23260,25 @@ grad da la culpa da mintgin da quels.
 Art. 919
 D. Surannaziun
 
+559
+
 Il dretg sin indemnisaziun cunter las persunas responsablas tenor las
 disposiziuns qua survart surannescha suenter 5 onns a partir dal di che
 la persuna donnegiada è vegnida a savair dal donn e da la persuna che
 sto pajar l’indemnisaziun, en mintga cas dentant suenter la scadenza
 da 10 onns dapi il di che l’act donnegiant ha gì lieu.
 1
+
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+
+343
+
+220
+
+Dretg d’obligaziuns
 
 2 Sch’il plant vegn deducì d’in act chastiabel, per il qual il dretg penal
 
@@ -23314,14 +23320,8 @@ II. Administraziun
 
 L’administraziun sa cumpona da commembers da las associaziuns
 participadas, nun ch’ils statuts fixeschian insatge auter.
-
-341
-
-220
-
-Dretg d’obligaziuns
-
 Art. 924
+
 III. Surveglianza. 1 Ils statuts pon conceder a l’administraziun da la federaziun il dretg
 Contestaziun
 
@@ -23336,9 +23336,15 @@ IV. Exclusiun
 da novas
 obligaziuns
 
+344
+
 Per ils commembers da l’associaziun participanta na dastga la participaziun ad ina federaziun d’associaziuns betg avair la consequenza
 ch’els stoppian surpigliar autras obligaziuns che quellas che vegnan
 gia prescrittas da la lescha u dals statuts da lur atgna associaziun.
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
 
 Novavel chapitel:
 Participaziun da corporaziuns da dretg public
@@ -23359,23 +23365,6 @@ mo la corporaziun sezza.561 Quella stat buna per quests commembers
 vers l’associaziun, vers ils associads e vers ils crediturs, cun resalva
 dal regress tenor il dretg da la Confederaziun e dals chantuns.
 
-560
-
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-561 Versiun da l’emprima frasa tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg
-da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal
-register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008
-(AS 2007 4791; BBl 2002 3148, 2004 3969).
-
-342
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Quarta partiziun:562 Il register da commerzi, las firmas
 commerzialas e la contabilitad commerziala
 Trentavel titel: Il register da commerzi
@@ -23391,6 +23380,27 @@ district.
 3 Ils chantuns han da designar ils uffizis ch’èn incumbensads da manar
 
 il register da commerzi sco er in’autoritad chantunala da surveglianza.
+
+560
+
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+561 Versiun da l’emprima frasa tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL
+sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da
+commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008
+(AS 2007 4791; BBl 2002 3148, 2004 3969).
+562 Versiun tenor la LF dals 18 da dec. 1936, en vigur dapi il 1. da fan. 1937 (AS 53 185;
+BBl 1928 I 205, 1932 I 217). Guardar las disposiziuns finalas e transitoricas dals titels
+XXIV–XXXIII a la fin dal DO.
+
+345
+
+220
+
+Dretg d’obligaziuns
+
 Art. 928
 II. Responsabladad
 
@@ -23416,28 +23426,6 @@ pertutgant lur controlla, pertutgant il cuntegn da l’inscripziun, pertutgant l
 2 Las taxas duain esser adattadas a l’impurtanza economica da l’inter-
 
 presa.
-
-562
-
-Versiun tenor la LF dals 18 da dec. 1936, en vigur dapi il 1. da fan. 1937 (AS 53 185;
-BBl 1928 I 205, 1932 I 217). Vesair las disposiziuns finalas e transitoricas dals titels
-XXIV–XXXIII a la fin dal DO.
-563 Abolì tras la cifra 10 da l’agiunta tar la LF dals 19 da dec. 2008 (Protecziun da creschids,
-dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725;
-BBl 2006 7001).
-564 Versiun tenor la cifra 2 da l’agiunta tar la LF dals 19 da dec. 2003 davart la signatura
-electronica, en vigur dapi il 1. da schan. 2005 (AS 2004 5085; BBl 2001 7001).
-565 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-
-343
-
-220
-
-Dretg d’obligaziuns
-
 Art. 929a566
 2. En cas
 da la gestiun
@@ -23454,18 +23442,38 @@ commerzi cun agid da l’informatica, da prender en consegna ils mussaments inol
 
 admissibel d’inoltrar electronicamain annunzias e mussaments a l’uffizi dal register da commerzi. El po relaschar las prescripziuns per tegnair en salv electronicamain ils mussaments e prescriver als chantuns
 d’emetter extracts dal register da commerzi legalisads en furma electronica.
+563
+
+Abolì tras la cifra 10 da l’agiunta da la LF dals 19 da dec. 2008 (protecziun da creschids,
+dretg da persunas e dretg dals uffants), cun effect dapi il 1. da schan. 2013 (AS 2011 725;
+BBl 2006 7001).
+564 Versiun tenor la cifra 2 da l’agiunta da la LF dals 19 da dec. 2003 davart la signatura
+electronica, en vigur dapi il 1. da schan. 2005 (AS 2004 5085; BBl 2001 7001).
+565 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+566 Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da dec. 2003 davart la signatura
+electronica, en vigur dapi il 1. da schan. 2005 (AS 2004 5085; BBl 2001 5679).
+
+346
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 930
 IV. Publicitad
 
 Il register da commerzi è public; il medem vala er per las annunzias e
 per ils mussaments.
+Art. 931
 
 V. Fegl uffizial
 da commerzi
 
 1 Las inscripziuns en il register da commerzi vegnan fatgas enconu-
 
-Art. 931
 schentas entiramain e senza retard tras il Fegl uffizial svizzer da commerzi, uschenavant che la lescha u ch’ina ordinaziun na prescriva betg
 mo ina publicaziun parziala u en extracts.
 2 Medemamain han tut las publicaziuns che vegnan prescrittas da la
@@ -23478,21 +23486,6 @@ in’autra moda e maniera.567
 3 Il Cussegl federal relascha las prescripziuns davart l’organisaziun dal
 
 Fegl uffizial svizzer da commerzi.
-
-566
-567
-
-344
-
-Integrà tras la cifra 2 da l’agiunta tar la LF dals 19 da dec. 2003 davart la signatura
-electronica, en vigur dapi il 1. da schan. 2005 (AS 2004 5085; BBl 2001 5679).
-Integrà tras la cifra 2 da l’agiunta tar la LF dals 19 da dec. 2003 davart la signatura
-electronica, en vigur dapi il 1. da schan. 2005 (AS 2004 5085; BBl 2001 5679).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 931a568
 B. Inscripziuns
 I. Annunzia
@@ -23513,8 +23506,27 @@ da l’effect569
 
 commerzi è la data da la menziun da l’annunzia en il schurnal.
 
-2 Vers terzas persunas ha ina inscripziun en il register da commerzi in
+567
 
+Integrà tras la cifra 2 da l’agiunta da la LF dals 19 da dec. 2003 davart la signatura
+electronica, en vigur dapi il 1. da schan. 2005 (AS 2004 5085; BBl 2001 5679).
+Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en
+il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+569 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+568
+
+347
+
+220
+
+Dretg d’obligaziuns
+
+2 Vers terzas persunas ha ina inscripziun en il register da commerzi in
 effect pir cun il proxim lavurdi che suonda quel da la data che figurescha sin il numer dal Fegl uffizial svizzer da commerzi, en il qual l’inscripziun è publitgada. Quest lavurdi è er decisiv per il curs d’in termin che cumenza cun la publicaziun da l’inscripziun.
 3 Resalvadas restan las prescripziuns legalas spezialas, vi da las qualas
 
@@ -23530,28 +23542,6 @@ ina inscripziun che ha in effect vers terzas persunas.
 
 scrit, na po el betg vegnir opponì ad ina terza persuna, nun ch’i vegnia
 cumprovà che quella aveva enconuschientscha dal fatg.
-
-568
-
-Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns en
-il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-569 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-570 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-
-345
-
-220
-
-Dretg d’obligaziuns
-
 Art. 934571
 IV. Inscripziun
 en il register
@@ -23580,18 +23570,36 @@ l’exteriur, ston vegnir inscrittas en la medema maniera sco quellas da
 firmas svizras, uschenavant ch’il dretg ester na pretenda betg insatge
 auter. Per talas filialas sto vegnir nominà in mandatari che ha ses
 domicil en Svizra e che ha il dretg da las represchentar.
+
+570
+
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+571 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+
+348
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 936
 3. Disposiziuns
 executivas
 
 Il Cussegl federal relascha las prescripziuns detagliadas davart l’obligaziun da far l’inscripziun en il register da commerzi.
+Art. 936a572
 
 4. Numer
 d’identificaziun
 
 1 Las interpresas singulas, las societads collectivas e commanditaras,
 
-Art. 936a572
 las societads da chapital, las cooperativas, las uniuns, las fundaziuns e
 las instituziuns dal dretg public ch’èn inscrittas en il register da commerzi survegnan in numer d’identificaziun tenor la Lescha federala
 davart il numer d’identificaziun da fatschentas dals 18 zercladur
@@ -23600,25 +23608,6 @@ davart il numer d’identificaziun da fatschentas dals 18 zercladur
 
 numer d’identificaziun, uschia en spezial er betg, sche la sedia vegn
 spustada ubain sche la firma u sch’il num vegn transfurmà e midà.
-
-571
-
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-572 Integrà tras la cifra 2 da l’agiunta tar la L da fusiun dals 3 october 2003 (AS 2004 2617;
-BBl 2000 4337). Versiun tenor la cifra 1 da la LF dals 18 fanadur 2010 davart il numer
-d’identificaziun da las fatschentas, en vigur dapi il 1. da schan. 2011 (AS 2010 4989;
-BBl 2009 7855).
-573 SR 431.03
-
-346
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 3 Il Cussegl federal relascha las prescripziuns executivas. El po prevair
 
 ch’il numer d’identificaziun sto vegnir inditgà – ultra da la firma – sin
@@ -23637,8 +23626,30 @@ far l’extincziun
 Sch’in manaschi ch’è inscrit en il register da commerzi finescha
 d’exister u sch’el vegn transferì ad in’autra persuna, èn ils anteriurs
 possessurs u lur ertavels obligads da laschar extinguer l’inscripziun.
-Art. 938a576
 
+572
+
+Integrà tras la cifra 2 da l’agiunta da la L da fusiun dals 3 d’oct. 2003 (AS 2004 2617;
+BBl 2000 4337). Versiun tenor la cifra 1 da la LF dals 18 da fan. 2010 davart il numer
+d’identificaziun da las fatschentas, en vigur dapi il 1. da schan. 2011 (AS 2010 4989;
+BBl 2009 7855).
+573 SR 431.03
+574 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+575 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+
+349
+
+220
+
+Dretg d’obligaziuns
+
+Art. 938a576
 2. Extincziun
 d’uffizi
 
@@ -23660,32 +23671,6 @@ represchentanza
 1 Sche persunas ch’èn inscrittas sco organ en il register da commerzi
 
 sortan da lur uffizi, sto la persuna giuridica pertutgada pretender immediatamain che quellas persunas vegnian extinguidas.
-
-574
-
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-575 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-576 Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns en
-il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-577 Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns en
-il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-
-347
-
-220
-
-Dretg d’obligaziuns
-
 2 Las persunas extradas pon er annunziar sezzas lur extincziun. L’ad-
 
 ministratur dal register communitgescha l’extincziun immediatamain a
@@ -23711,6 +23696,27 @@ extinguida sin basa da la communicaziun uffiziala da la revocaziun.
 3 Suenter la fin da la procedura da concurs sto la societad u l’associa-
 
 ziun vegnir extinguida en il register da commerzi sin basa da la communicaziun uffiziala che la procedura saja finida.
+576
+
+Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en
+il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+577 Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en
+il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+578 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+
+350
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 940
 VIII. Obligaziuns da
 l’administratur
@@ -23731,28 +23737,11 @@ Art. 941
 Inscripziun
 d’uffizi
 
-578
-
 L’administratur dal register da commerzi ha d’intimar ils participants
 d’ademplir l’obligaziun d’annunzia e – sche quai è necessari – da far
 d’uffizi las inscripziuns prescrittas.
-
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-579 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-
-348
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 941a580
+
 3. Assegnaziun
 al derschader u
 a l’autoritad da
@@ -23781,12 +23770,34 @@ Tgi ch’è obligà d’annunziar ina inscripziun en il register da commerzi
 e tralascha quai intenziunadamain u per negligientscha, ha da star bun
 per il donn che vegn chaschunà tras quai.
 
+579
+
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+580 Integrà tras la cifra 1 da l’agiunta da la LF dals 8 d’oct. 2004 (dretg da fundaziun), en
+vigur dapi il 1. da schan. 2006 (AS 2005 4545; BBl 2003 8153 8191). Versiun tenor la
+cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg
+d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da
+firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+581 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+
+351
+
+220
+
+Dretg d’obligaziuns
+
+Art. 943
 2. Multas
 disciplinaras
 
 1 Sche la lescha oblighescha ils participads d’annunziar ina inscrip-
 
-Art. 943
 ziun, ha – en cas da cuntravenziuns – l’autoritad dal register da commerzi d’ordinar d’uffizi ina multa disciplinara da 10 fin 500 francs
 cunter ils culpabels.
 2 La medema multa sto vegnir pronunziada cunter ils commembers da
@@ -23794,24 +23805,6 @@ cunter ils culpabels.
 l’administraziun d’ina societad anonima che n’ademplescha betg il
 cumond da deponer il quint da gudogn e da perdita e la bilantscha tar
 l’uffizi dal register da commerzi.
-
-580
-
-Integrà tras la cifra 1 da l’agiunta tar la LF dals 8 d’oct.2004 (Dretg da fundaziun), en
-vigur dapi il 1. da schan. 2006 (AS 2005 4545; BBl 2003 8153 8191). Versiun tenor la
-cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns en il dretg
-d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da
-firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-581 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-
-349
-
-220
-
-Dretg d’obligaziuns
 
 Trentinavel titel: Las firmas commerzialas
 Art. 944
@@ -23848,13 +23841,28 @@ nin ch’è il num da famiglia dal possessur.583
 3 I n’è betg permess d’agiuntar a la firma insatge che fa presumar
 
 l’existenza d’ina societad.
+
+582
+
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+583 Versiun tenor la cifra I da la LF dals 25 da sett. 2015 (dretg da firmas), en vigur dapi il
+1. da fan. 2016 (AS 2016 1507; BBl 2014 9305)
+
+352
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 946
 2. Exclusivitad
 da la firma
 inscritta
 
 1 Ina firma singula584 ch’è inscritta en il register da commerzi na
-
 dastga betg vegnir duvrada en il medem lieu d’in auter possessur da
 fatschenta, e quai er betg, sche quel ha il medem prenum e num da
 famiglia, sut il qual la firma pli veglia è vegnida inscritta.
@@ -23865,24 +23873,6 @@ pli veglia.
 3 Vers ina firma singula585 ch’è inscritta en in auter lieu restan resal-
 
 vads ils dretgs davart la concurrenza illoiala.
-
-582
-
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-583 Versiun tenor la cifra I da la LF dals 25 da sett. 2015 (Dretg da firmas), en vigur dapi il
-1. da fan. 2016 (AS 2016 1507; BBl 2014 9305)
-584 Ussa: firma
-585 Ussa: firma
-
-350
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 947 e 948586
 Art. 949587
 Art. 950588
@@ -23905,8 +23895,33 @@ da la firma
 inscritta
 
 La firma d’ina societad commerziala u d’ina associaziun sto sa distinguer cleramain da tut las firmas da societads commerzialas u d’associaziuns ch’èn gia inscrittas en Svizra.
-Art. 952
 
+584
+585
+586
+
+Ussa: firma
+Ussa: firma
+Abolì tras la cifra I da la LF dals 25 da sett. 2015 (dretg da firmas), cun effect dapi il
+1. da fan. 2016 (AS 2016 1507; BBl 2014 9305). Guardar dentant la disposiziun
+transitorica da questa midada a la fin dal text.
+587 Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il
+dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg
+da firmas), cun effect dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+588 Versiun tenor la cifra I da la LF dals 25 da sett. 2015 (dretg da firmas), en vigur dapi il
+1. da fan. 2016 (AS 2016 1507; BBl 2014 9305).
+589 Versiun tenor la cifra I da la LF dals 25 da sett. 2015 (dretg da firmas), en vigur dapi il
+1. da fan. 2016 (AS 2016 1507; BBl 2014 9305). Guardar dentant la disposiziun
+transitorica da questa midada a la fin dal text.
+
+353
+
+220
+
+Dretg d’obligaziuns
+
+Art. 952
 IV. Filialas
 
 1 Filialas ston purtar la medema firma sco la sedia principala; ellas
@@ -23919,36 +23934,6 @@ da quai cuntegnair il lieu da la sedia principala, il lieu da la sedia da la
 filiala e la designaziun expressiva sco filiala.
 Art. 953590
 V. …
-
-586
-
-587
-
-588
-589
-
-590
-
-Abolì tras la cifra I da la LF dals 25 da sett. 2015 (Dretg da firmas), en vigur dapi il
-1. da fan. 2016 (AS 2016 1507; BBl 2014 9305). Vesair dentant la disposiziun transitorica
-da questa midada a la fin dal text.
-Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns en
-il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-Versiun tenor la cifra I da la LF dals 25 da sett. 2015 (Dretg da firmas), en vigur dapi il
-1. da fan. 2016 (AS 2016 1507; BBl 2014 9305).
-Versiun tenor la cifra I da la LF dals 25 da sett. 2015 (Dretg da firmas), en vigur dapi il
-1. da fan. 2016 (AS 2016 1507; BBl 2014 9305). Vesair dentant la disposiziun transitorica
-da questa midada a la fin dal text.
-Abolì tras la cifra I da la LF dals 25 da sett. 2015 (Dretg da firmas), en vigur dapi il
-1. da fan. 2016 (AS 2016 1507; BBl 2014 9305).
-
-351
-
-220
-
-Dretg d’obligaziuns
 
 Art. 954
 VI. Midada
@@ -23974,11 +23959,31 @@ designaziuns da fatschenta, ensainas ed indicaziuns sumegliantas.
 Art. 955
 C. Surveglianza592
 
+590
+
 L’administratur dal register da commerzi è obligà d’uffizi d’intimar ils
 participads d’observar las disposiziuns davart la furmaziun d’ina
 firma.
-Art. 955a593
 
+Abolì tras la cifra I da la LF dals 25 da sett. 2015 (dretg da firmas), cun effect dapi il
+1. da fan. 2016 (AS 2016 1507; BBl 2014 9305).
+Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en
+il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+592 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
+en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
+dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
+2004 3969).
+591
+
+354
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
+Art. 955a593
 D. Resalva
 d’autras
 prescripziuns
@@ -23986,40 +23991,19 @@ federalas
 
 Tras l’inscripziun d’ina firma na vegn la persuna autorisada betg deliberada d’observar autras prescripziuns federalas, particularmain talas
 davart la protecziun cunter engions en las relaziuns commerzialas.
+Art. 956
 
 E. Protecziun
 da la firma594
 
 1 Il dretg da duvrar la firma d’in singul possessur da fatschenta u d’ina
 
-Art. 956
 societad commerziala u d’ina associaziun ch’è inscritta en il register
 da commerzi e publitgada en il Fegl uffizial svizzer da commerzi ha
 sulettamain il possessur da quella.
 2 Tgi che vegn pregiuditgà tras l’utilisaziun nunautorisada d’ina firma,
 po dumandar dal derschader da metter ina fin a quest abus; en cas da
 culpa po el purtar plant per pretender ina indemnisaziun.
-
-591
-
-Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns en
-il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-592 Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
-en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
-dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
-2004 3969).
-593 Integrà tras la cifra 2 da l’agiunta tar la LF dals 21 da zercl. 2013, en vigur dapi il
-1. da schan. 2017 (AS 2015 3631; BBl 2009 8533).
-594 Versiun tenor la cifra 2 da l’agiunta tar la LF dals 21 da zercl. 2013, en vigur dapi il
-1. da schan. 2017 (AS 2015 3631; BBl 2009 8533).
-
-352
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 Trentadusavel titel:595
 Contabilitad commerziala e rendaquint
@@ -24053,6 +24037,23 @@ svieuta da main che 500 000 francs durant l’ultim onn da gestiun;
 
 uniuns e fundaziuns che n’èn betg obligadas da laschar s’inscriver en il register da commerzi;
 
+593
+
+Integrà tras la cifra 2 da l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il
+1. da schan. 2017 (AS 2015 3631; BBl 2009 8533).
+Versiun tenor la cifra 2 da l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il
+1. da schan. 2017 (AS 2015 3631; BBl 2009 8533).
+595 Versiun tenor la cifra I 2 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur
+dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589). Guardar er las disposiziuns
+transitoricas da questa midada a la fin dal text.
+594
+
+355
+
+220
+
+Dretg d’obligaziuns
+
 3.
 
 fundaziuns ch’èn deliberadas da l’obligaziun da designar in
@@ -24084,19 +24085,6 @@ cumprova da las singulas cudeschaziuns a maun da mussaments;
 
 clerezza;
 
-595
-
-Versiun tenor la cifra I 2 da la LF dals 23 da dec. 2011 (Dretg da rendaquint), en vigur
-dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589). Vesair er las disposiziuns
-transitoricas da questa midada a la fin dal text.
-596 SR 210
-
-353
-
-220
-
-Dretg d’obligaziuns
-
 4.
 
 adequatezza en vista al gener ed a la grondezza da l’interpresa;
@@ -24126,6 +24114,17 @@ uschia, che terzas persunas sa pon far in’opiniun fidada da tala.
 2 Il rendaquint vegn preschentà en il rapport da gestiun. Quel cuntegna
 
 il quint annual (bilantscha individuala) che sa cumpona da la bilantscha, dal quint economic e da l’agiunta. Las prescripziuns per interpresas pli grondas e per concerns restan resalvadas.
+
+596
+
+356
+
+SR 210
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 3 Entaifer 6 mais suenter la fin da l’onn da gestiun sto vegnir redigì il
 
 rapport da gestiun e preschentà a l’organ cumpetent u a las persunas
@@ -24154,16 +24153,9 @@ Art. 958b
 temporala e
 materiala
 
-354
-
 1 Ils custs ed ils retgavs ston vegnir cunfinads in da l’auter en reguard
 
 temporal e material.
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 2 Sch’ils retgavs nets da las furniziuns e da las prestaziuns u sch’ils
 
 retgavs finanzials na surpassan betg 100 000 francs, pon ins desister
@@ -24208,6 +24200,13 @@ cun il retgav.
 2 L’existenza da las singulas posiziuns en la bilantscha ed en l’agiunta
 
 sto vegnir cumprovada tras in inventari u en autra moda.
+
+357
+
+220
+
+Dretg d’obligaziuns
+
 3 Il rendaquint sto vegni adattà a las particularitads da l’interpresa e da
 
 la branscha, resguardond il cuntegn minimal prescrit da la lescha.
@@ -24242,11 +24241,6 @@ entaifer 1 onn suenter l’approvaziun, sche:
 1.
 
 l’interpresa debitescha obligaziuns d’emprest; u
-355
-
-220
-
-Dretg d’obligaziuns
 
 2.
 
@@ -24274,6 +24268,13 @@ sin palpiri ed esser suttascrits.
 gnir conservads sin palpiri, en furma electronica u en ina furma cumparegliabla, uschenavant che la colliaziun cun las fatschentas ed ils
 fatgs ch’èn la basa da las cudeschaziuns è garantida ed uschenavant
 che lur legibladad è pussaivla da tut temp.
+
+358
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 4 Il Cussegl federal decretescha las prescripziuns davart ils cudeschs
 
 da fatschenta ch’èn da manar, davart ils princips per manar e conservar tals sco er davart ils purtaders d’infurmaziuns che dastgan vegnir
@@ -24305,13 +24306,6 @@ facultad d’investiziun ston vegnir bilantschadas tut las autras activas.
 4 Sco passivas ston vegnir bilantschads il chapital ester e l’agen cha-
 
 pital.
-
-356
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 5 Ils debits ston vegnir bilantschads sco chapital ester, sch’els èn ve-
 
 gnids effectuads tras eveniments passads, sch’ina deflussiun da meds è
@@ -24338,11 +24332,20 @@ facultad en circulaziun:
 a. meds liquids sco er activas quotadas a la bursa e tegnidas
 a curta vista,
 b. pretensiuns da furniziuns e da prestaziuns,
-c. autras pretensiuns a curta vista,
-d. provisiuns e servetschs betg facturads,
-e. cudeschaziuns transitoricas activas;
+359
 
+220
+
+Dretg d’obligaziuns
+
+c.
+d.
+e.
 2.
+
+autras pretensiuns a curta vista,
+provisiuns e servetschs betg facturads,
+cudeschaziuns transitoricas activas;
 
 facultad d’investiziun:
 a. investiziuns finanzialas,
@@ -24369,18 +24372,10 @@ d. cudeschaziuns transitoricas passivas;
 chapital ester a lunga vista:
 a. debits tschainsibels a lunga vista,
 b. auters debits a lunga vista,
-
-357
-
-220
-
-Dretg d’obligaziuns
-
-c.
-3.
-
-retenziuns sco er posiziuns sumegliantas previsas da la
+c. retenziuns sco er posiziuns sumegliantas previsas da la
 lescha;
+
+3.
 
 agen chapital:
 a. chapital da basa, chapital da la societad u chapital da la
@@ -24399,6 +24394,13 @@ sche quai è usità en il sectur d’activitad da l’interpresa.
 
 rectamain, envers organs ed envers interpresas, vi da las qualas l’interpresa è participada directamain u indirectamain, ston mintgamai
 vegnir preschentads separadamain en la bilantscha u en l’agiunta.
+
+360
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 959b
 B. Quint
 economic;
@@ -24453,12 +24455,6 @@ custs e retgavs extraordinaris, unics u d’autras periodas;
 
 10. taglias directas;
 11. gudogn annual u perdita annuala.
-358
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 3 En il quint economic da vendita (procedura dals custs da la svieuta)
 
 ston vegnir preschentadas mintgamai separadamain almain las suandantas posiziuns, e quai en la suandanta successiun:
@@ -24499,6 +24495,13 @@ gudogn annual u perdita annuala.
 
 preschentads ils custs da persunal sco er – en ina posiziun – las amortisaziuns e las rectificaziuns da valurs sin posiziuns da la facultad
 d’investiziun.
+
+361
+
+220
+
+Dretg d’obligaziuns
+
 5 Ulteriuras posiziuns ston vegnir preschentadas separadamain en il
 
 quint economic, sche quai è impurtant per che terzas persunas possian
@@ -24533,6 +24536,9 @@ ulteriuras indicaziuns pretendidas da la lescha.
 2 L’agiunta sto plinavant cuntegnair las suandantas indicaziuns, sche
 
 quellas na resortan betg gia da la bilantscha u dal quint economic:
+
+362
+
 1.
 
 la firma u il num sco er la furma giuridica e la sedia da l’interpresa;
@@ -24541,11 +24547,6 @@ la firma u il num sco er la furma giuridica e la sedia da l’interpresa;
 
 ina decleraziun ch’il dumber da plazzas a temp cumplain na
 surpassia betg 10, 50 respectivamain 250 en la media annuala;
-359
-
-220
-
-Dretg d’obligaziuns
 
 3.
 
@@ -24580,7 +24581,11 @@ ils debits envers instituziuns da prevenziun;
 l’import total da las segirezzas constituidas per ils debits da
 terzas persunas;
 
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
 9.
+
+220
 
 mintgamai l’import total da las activas duvradas per segirar
 agens debits sco er da las activas sut resalva da la proprietad;
@@ -24603,13 +24608,6 @@ rediger l’agiunta, sch’ellas n’èn betg obligadas da far il rendaquint
 tenor las prescripziuns per interpresas pli grondas. Sche las prescripziuns davart la structura minimala da la bilantscha e dal quint economic pretendan indicaziuns supplementaras, ma sch’i vegn desistì da
 rediger in’agiunta, ston questas indicaziuns vegnir fatgas directamain
 en la bilantscha u en il quint economic.
-
-360
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 4 Las interpresas che debiteschan obligaziuns d’emprest ston inditgar
 
 ils imports, las tariffas da tschains, la scadenza sco er autras cundiziuns da talas.
@@ -24635,6 +24633,13 @@ II. Activas
 1 Tar lur emprima registraziun dastgan las activas vegnir valitadas ma-
 
 ximalmain per ils custs d’acquisiziun u da producziun.
+
+363
+
+220
+
+Dretg d’obligaziuns
+
 2 La valitaziun sequenta da las activas na dastga betg esser pli auta
 
 ch’ils custs d’acquisiziun u da producziun. Resalvadas restan disposiziuns per singuls geners d’activas.
@@ -24664,12 +24669,6 @@ che la valur d’acquisiziun. Tgi che fa diever da quest dretg, sto valitar
 tut las activas da las posiziuns correspundentas da la bilantscha, che
 han in pretsch da martgà observabel, per il curs u per il pretsch da
 martgà dal di da referenza da la bilantscha. En l’agiunta stoi vegnir
-361
-
-220
-
-Dretg d’obligaziuns
-
 rendì attent a questa valitaziun. Per las vaglias e per las ulteriuras activas, che han in pretsch da martgà observabel, sto la valur totala da las
 activas correspundentas mintgamai vegnir inditgada separadamain.
 2 Sche las activas vegnan valitadas per il curs da la bursa u per il
@@ -24687,11 +24686,18 @@ Art. 960c
 e servetschs
 betg facturads
 
+364
+
 1 Sche la valitaziun sequenta da las provisiuns e dals servetschs betg
 
 facturads mussa che la valur d’alienaziun è – resguardond ils custs che
 resultan anc – pli bassa ch’ils custs d’acquisiziun u da producziun per
 il di da referenza da la bilantscha, sto vegnir cudeschada questa valur.
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 2 Provisiuns èn las materias primas, ils products en elavuraziun, ils
 
 products finids e la martganzia.
@@ -24719,8 +24725,6 @@ probablamain necessarias vegnir fatgas sin donn e cust dal quint economic.
 
 1.
 
-362
-
 custs regulars che resultan d’obligaziuns da garanzia;
 
 2.
@@ -24734,10 +24738,6 @@ restructuraziuns;
 4.
 
 segirar la prosperitad duraivla da l’interpresa.
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 4 Las restituziuns che n’èn betg pli giustifitgadas na ston betg vegnir
 
@@ -24763,6 +24763,12 @@ integrar in quint da la circulaziun dals daners en il quint annual;
 3.
 
 rediger in rapport da situaziun.
+
+365
+
+220
+
+Dretg d’obligaziuns
 
 Art. 961a
 B. Indicaziuns
@@ -24821,11 +24827,6 @@ eveniments extraordinaris;
 6.
 
 las perspectivas per l’avegnir.
-363
-
-220
-
-Dretg d’obligaziuns
 
 3 Il rapport da situaziun na dastga betg star en cuntradicziun cun la
 
@@ -24845,8 +24846,14 @@ l’interpresa desister, sch’ella sezza u ina persuna giuridica, che controlle
 tendì:
 1.
 
+366
+
 dals associads che represchentan almain 10 pertschient dal
 chapital da basa;
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
 
 2.
 
@@ -24882,9 +24889,6 @@ revisiun ordinaria.
 2 Ina clusiun tenor in standard renconuschì po plinavant vegnir preten-
 
 dida:
-
-364
-
 1.
 
 dals associads che represchentan almain 20 pertschient dal
@@ -24900,10 +24904,6 @@ pertschient dals commembers da l’uniun;
 dals associads u da commembers ch’èn suttamess ad ina
 responsabladad persunala u ad in’obligaziun da far pajaments
 supplementars.
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 3 L’obligaziun da far ina clusiun tenor in standard renconuschì croda
 
@@ -24922,6 +24922,13 @@ schì, sto quest standard vegnir inditgà en la clusiun.
 2 Il standard renconuschì tschernì sto vegnir applitgà en moda inte-
 
 grala e per l’entira clusiun.
+
+367
+
+220
+
+Dretg d’obligaziuns
+
 3 In expert da revisiun admess sto controllar ch’il standard renconu-
 
 schì vegnia observà. La clusiun sto vegnir suttamessa ad ina revisiun
@@ -24962,12 +24969,6 @@ po avair ina influenza dominanta sin basa dals statuts, dal document da fundaziu
 3 In standard renconuschì tenor l’artitgel 963b po definir il circul da
 
 las interpresas ch’èn da consolidar.
-365
-
-220
-
-Dretg d’obligaziuns
-
 4 Las uniuns, las fundaziuns e las associaziuns pon delegar ad ina
 
 interpresa controllada l’obligaziun da far in quint dal concern, sche
@@ -24984,11 +24985,20 @@ da far il quint
 concern, sch’ella:
 1.
 
+368
+
 na surpassa betg – ensemen cun las interpresas controlladas –
 duas da las suandantas grondezzas entaifer 2 onns consecutivs:
 a. summa da bilantscha da 20 milliuns francs,
 b. retgav da la svieuta da 40 milliuns francs,
-c. 250 plazzas a temp cumplain en la media annuala;
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+c.
+
+220
+
+250 plazzas a temp cumplain en la media annuala;
 
 2.
 
@@ -25026,8 +25036,6 @@ C. Standards
 da rendaquint
 renconuschids
 
-366
-
 1 Il quint dal concern da las suandantas interpresas sto vegnir fatg
 
 tenor in standard da rendaquint renconuschì:
@@ -25040,11 +25048,7 @@ bursa e sche la bursa pretenda quai;
 
 associaziuns cun almain 2000 commembers;
 
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
 3.
-
-220
 
 fundaziuns ch’èn obligadas tras lescha da laschar far ina revisiun ordinaria.
 
@@ -25058,6 +25062,13 @@ da la facultad, da la finanziaziun e dal retgav dal concern.
 4 In quint dal concern sto tuttina vegnir fatg tenor in standard da
 
 rendaquint renconuschì, sche:
+
+369
+
+220
+
+Dretg d’obligaziuns
+
 1.
 
 quai vegn pretendì dad associads che represchentan almain 20
@@ -25085,22 +25096,8 @@ da la vaglia
 Ina vaglia è mintga document, cun il qual è collià in dretg uschia,
 ch’el na po ni vegnir fatg valair ni vegnir transferì sin insatgi auter
 senza il document.
-
-597
-
-Abolì tras la cifra I da la LF dals 22 da dec. 1999, en vigur dapi il 1. da zercl. 2002
-(AS 2002 949; BBl 1999 5149).
-598 Versiun tenor la LF dals 18 da dec. 1936, en vigur dapi il 1. da fan. 1937 (AS 53 185;
-BBl 1928 I 205, 1932 I 217). Vesair las disposiziuns finalas e transitoricas dals titels
-XXIV–XXXIII a la fin dal DO.
-
-367
-
-220
-
-Dretg d’obligaziuns
-
 Art. 966
+
 B. Obligaziun
 sin basa d’ina
 vaglia
@@ -25118,10 +25115,25 @@ da la vaglia
 I. Furma
 generala
 
+597
+
 1 Per transferir la proprietad da la vaglia u per l’engrevgiar cun in
 
 dretg real limità dovri en mintga cas il transferiment dal possess dal
 document.
+
+Abolì tras la cifra I da la LF dals 22 da dec. 1999, cun effect dapi il 1. da zer. 2002
+(AS 2002 949; BBl 1999 5149).
+598 Versiun tenor la LF dals 18 da dec. 1936, en vigur dapi il 1. da fan. 1937 (AS 53 185;
+BBl 1928 I 205, 1932 I 217). Guardar las disposiziuns finalas e transitoricas dals titels
+XXIV–XXXIII a la fin dal DO.
+
+370
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 2 En cas da titels a l’ordra dovri ultra da quai l’indossament, en cas da
 
 titels nominals dovri ina decleraziun en scrit che na sto betg vegnir
@@ -25159,13 +25171,6 @@ vegnir declerà sin il document sez.
 
 titels nominals u en titels a l’ordra. Sch’i manca en quest cas il consentiment d’ina da las persunas, a la quala il titel conceda dretgs u impona obligaziuns, è la conversiun valaivla, dentant mo per il creditur
 ch’è l’autur da la conversiun e per ses successur legal direct.
-
-368
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 971
 E. Annullaziun
 I. Cundiziuns
@@ -25185,6 +25190,13 @@ senza il document u pretender l’emissiun d’in nov document.
 
 tgadas las disposiziuns ch’èn vegnidas fixadas per las singulas spezias
 da vaglias.
+
+371
+
+220
+
+Dretg d’obligaziuns
+
 Art. 973
 F. Prescripziuns
 spezialas
@@ -25219,25 +25231,10 @@ Art. 973b600
 II. Certificat
 global
 
-599
-600
-
 1 Il debitur po distribuir certificats globals u substituir pliras vaglias
 
 remplazzablas, che sa chattan tar in unic conservader, tras in certificat
 global, sche las cundiziuns da distribuziun u sch’ils statuts da la societad prevesan quai u sch’ils depositurs han dà lur lubientscha.
-
-Integrà tras la cifra 3 da l’agiunta tar la L da vaglias contabilisadas dals 3 d’oct.2008, en
-vigur dapi il 1. da schan. 2010 (AS 2009 3577; BBl 2006 9315).
-Integrà tras la cifra 3 da l’agiunta tar la L da vaglias contabilisadas dals 3 d’oct.2008, en
-vigur dapi il 1. da schan. 2010 (AS 2009 3577; BBl 2006 9315).
-
-369
-
-220
-
-Dretg d’obligaziuns
-
 2 Il certificat global è ina vaglia dal medem tip ch’ils singuls dretgs
 
 ch’el represchenta. Ils depositurs ch’èn participads al certificat global
@@ -25247,10 +25244,27 @@ Art. 973c601
 III. Dretgs
 da vaglias
 
+599
+
 1 Il debitur po distribuir dretgs che han la medema funcziun che las
 
 vaglias (dretgs da vaglias) u substituir vaglias remplazzablas u certificats globals, che sa chattan tar in unic conservader, tras dretgs da
 vaglia, sche las cundiziuns da distribuziun u sch’ils statuts da la societad prevesan quai u sch’ils depositurs han dà lur lubientscha.
+
+Integrà tras la cifra 3 da l’agiunta da la L da vaglias contabilisadas dals 3 d’oct. 2008, en
+vigur dapi il 1. da schan. 2010 (AS 2009 3577; BBl 2006 9315).
+Integrà tras la cifra 3 da l’agiunta da la L da vaglias contabilisadas dals 3 d’oct. 2008, en
+vigur dapi il 1. da schan. 2010 (AS 2009 3577; BBl 2006 9315).
+601 Integrà tras la cifra 3 da l’agiunta da la L da vaglias contabilisadas dals 3 d’oct. 2008, en
+vigur dapi il 1. da schan. 2010 (AS 2009 3577; BBl 2006 9315).
+600
+
+372
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 2 Il debitur fa ina contabilitad davart ils dretgs da vaglias ch’el distri-
 
 buescha en la quala el notescha il dumber e la scumpartiziun dals
@@ -25286,18 +25300,6 @@ il successur legal da quella.
 
 betg deliberà da sia obligaziun vers ina terza persuna che cumprova
 ses dretg da creditur.
-
-601
-
-370
-
-Integrà tras la cifra 3 da l’agiunta tar la L da vaglias contabilisadas dals 3 d’oct.2008, en
-vigur dapi il 1. da schan. 2010 (AS 2009 3577; BBl 2006 9315).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 976
 II. Mussament
 sulettamain
@@ -25309,12 +25311,12 @@ mintga possessur dal document, vegn el deliberà tras il pajament da
 buna fai al possessur, er sch’el na pretenda betg da quel il mussament
 dal dretg da creditur; il debitur n’è dentant betg obligà da pajar al
 possessur.
-Art. 977
 
 C. Annullaziun
 
 1 Ils titels nominals vegnan, sch’i n’èn vegnidas relaschadas naginas
 
+Art. 977
 prescripziuns spezialas, annullads tenor las disposiziuns vertentas per
 ils titels al possessur.
 2 Il debitur po prevair en il document ina procedura d’annullaziun
@@ -25322,6 +25324,13 @@ ils titels al possessur.
 simplifitgada cun reducir il dumber dals appels publics u cun scursanir
 ils termins, u po resalvar per sasez il dretg da pajar en moda valaivla
 er senza preschentar il document e senza l’annullaziun, sch’il creditur
+
+373
+
+220
+
+Dretg d’obligaziuns
+
 conferma cun in document public u legalisà ch’il certificat da debit
 saja annullà e ch’il debit saja pajà.
 
@@ -25360,18 +25369,19 @@ al possessur
 1 Il debitur na po betg opponer a la pretensiun sin basa da cupons da
 
 tschains al possessur l’objecziun ch’il debit da chapital saja pajà.
-371
-
-220
-
-Dretg d’obligaziuns
-
 2 Pajond il debit da chapital ha il debitur dentant il dretg da retegnair
 
 l’import dals cupons da tschains al possessur che n’èn anc betg
 scadids, sche quels cupons n’èn betg vegnids preschentads ad el cun il
 titel principal, fin ch’il termin da prescripziun da quests cupons è scadì, nun ch’ils cupons na preschentads sajan vegnids annullads u ch’ina
 garanzia vegnia dada per l’import da quests cupons.
+
+374
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 981
 C. Annullaziun
 I. En general
@@ -25407,35 +25417,36 @@ Art. 983
 public, termin
 d’annunzia
 
-602
-603
-
-372
-
 Sch’il derschader è da l’avis che la preschentaziun dal petent concernent ses anteriur possess e concernent la perdita dal document saja
 credibla, pretenda el dal possessur nunenconuschent cun ina communicaziun publica da preschentar la vaglia entaifer in termin determinà,
 cas cuntrari vegn annullà il document. Il termin vegn fixà ad almain 6
 mais; el vala a partir dal di da l’emprima publicaziun.
 
-Versiun tenor la cifra 5 da l’agiunta tar la LF dals 24 da mars 2000 davart la cumpetenza
-en chaussas civilas, en vigur dapi il 1. da schan. 2001 (AS 2009 3577; BBl 2006 9315).
-Abolì per il 1. da schan. 2001 tras la cifra 5 da l’agiunta tar la LF dals 24 da mars 2000
-davart la cumpetenza en chaussas civilas (AS 2009 3577; BBl 2006 9315).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
-Art. 984
 4. Moda da
 la publicaziun
 
 1 L’appel da preschentar il document sto vegnir publitgà trais giadas
 
+Art. 984
 en il Fegl uffizial svizzer da commerzi.
 2 En cas spezials po il derschader procurar anc en in’autra moda per
 
 ina publicaziun adequata.
+
+602
+603
+
+Versiun tenor la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza
+en chaussas civilas, en vigur dapi il 1. da schan. 2001 (AS 2009 3577; BBl 2006 9315).
+Abolì tras la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en
+chaussas civilas, cun effect dapi il 1. da schan. 2001 (AS 2009 3577; BBl 2006 9315).
+
+375
+
+220
+
+Dretg d’obligaziuns
+
 Art. 985
 5. Effects
 a. En cas da la
@@ -25487,20 +25498,26 @@ sumegliants
 Sch’i sa tracta da bancnotas e d’auters titels al possessur che vegnan
 emess en grond dumber per ina summa fixa, ch’èn pajabels a vista e
 ch’èn destinads per remplazzar ils daners, na vegn betg fatga in’annullaziun.
-
-373
-
-220
-
-Dretg d’obligaziuns
-
 Art. 989604
+
 D. Brev
 ipotecara e
 brev da rendita
 
+604
+
+376
+
 Resalvadas restan las disposiziuns spezialas davart la brev ipotecara e
 davart che pertutga il possessur.
+
+Versiun tenor la cifra II 2 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed
+ulteriuras midadas dal dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637;
+BBl 2007 5283).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
 
 Quart chapitel: La cambiala
 A. Abilitad da s’obligar cun ina cambiala
@@ -25561,18 +25578,6 @@ cun resalva dals cas designads en ils suandants alineas.
 cambiala senza indicaziun da la scadenza vala sco cambiala
 pajabla a vista.
 
-604
-
-374
-
-Versiun tenor la cifra II 2 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed
-ulteriuras midadas dal dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637;
-BBl 2007 5283).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 3 Sch’i manca ina indicaziun speziala, vala il lieu inditgà tar il num dal
 
 trassà sco lieu da pajament ed a medem temp sco domicil dal trassà.
@@ -25585,6 +25590,13 @@ da cambialas
 
 1 La cambiala po esser a l’ordra da l’emittent sez.
 2 Ella po esser tratga sin l’emittent sez.
+
+377
+
+220
+
+Dretg d’obligaziuns
+
 3 Ella po esser tratga per quint d’ina terza persuna.
 
 Art. 994
@@ -25632,16 +25644,12 @@ Sch’ina cambiala porta la suttascripziun da persunas che na pon betg
 s’obligar cun ina cambiala, suttascripziuns falsifitgadas, suttascripziuns da persunas inventadas u suttascripziuns che na pon per auters
 motivs betg obligar las persunas che han suttascrit u cun il num da las
 qualas igl è vegnì suttascrit, n’ha quai nagina influenza sin la valaivladad da las ulteriuras suttascripziuns.
-
-375
-
-220
-
-Dretg d’obligaziuns
-
 Art. 998
+
 8. Suttascripziun senza
 autorisaziun
+
+378
 
 Tgi che metta sia suttascripziun sin ina cambiala sco represchentant
 d’in auter senza avair l’autorisaziun da pudair far quai, stat sez bun
@@ -25649,8 +25657,12 @@ tenor la cambiala sco sch’el avess suttascrit sez, ed el ha, sch’el ha
 pajà, ils medems dretgs sco ch’igl avess gì quel, ch’el ha pretendì da
 represchentar. Il medem vala per in represchentant che ha surpassà
 sias cumpetenzas.
-Art. 999
 
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
+Art. 999
 9. Responsabladad da l’emittent
 
 1 L’emittent stat bun per l’acceptaziun e per il pajament da la cam-
@@ -25697,12 +25709,6 @@ cundiziuns, a las qualas el è suttamess, valan sco betg scrittas.
 2 In indossament parzial è nunvalaivel.
 3 In indossament al possessur vala sco indossament en blanco.
 
-376
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 1003
 3. Furma
 
@@ -25714,6 +25720,12 @@ cun quella (agiunta). El sto esser suttascrit da l’indossant.
 main da la suttascripziun da l’indossant (indossament en blanco). Per
 esser valaivel sto l’indossament esser scrit en quest ultim cas sin la
 vart davos da la cambiala u sin l’agiunta.
+379
+
+220
+
+Dretg d’obligaziuns
+
 Art. 1004
 4. Effects
 a. Funcziun da
@@ -25765,21 +25777,21 @@ cambiala tras l’indossament en blanco.
 anteriur possessur ha pers la cambiala en ina maniera u
 l’autra, è il nov possessur che cumprova ses dretg tenor las prescripziuns da l’alinea precedent mo obligà da restituir la cambiala, sch’el
 ha acquistà quella da mala fai u sch’el ha commess ina gronda negligientscha a chaschun da l’acquist da tala.
-
-377
-
-220
-
-Dretg d’obligaziuns
-
 Art. 1007
+
 5. Objecziuns
+
+380
 
 Persunas, cunter las qualas igl è vegnì purtà plant pervia da la cambiala, na pon betg opponer al possessur objecziuns che sa basan sin sias
 relaziuns directas cun l’emittent u cun in anteriur possessur, nun ch’il
 possessur haja – il mument da l’acquist da la cambiala – agì sapientivamain per dischavantatg dal debitur.
-Art. 1008
 
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
+Art. 1008
 6. Indossament
 per procura
 
@@ -25825,12 +25837,6 @@ l’indossament mo ils effects d’ina cessiun ordinaria.
 ment betg datà saja vegnì fatg sin la cambiala avant la scadenza dal
 termin ch’è vegnì fixà per far la protesta.
 
-378
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 III. Acceptaziun
 Art. 1011
 1. Dretg da
@@ -25839,8 +25845,14 @@ preschentaziun
 Dal possessur da la cambiala u da mintgin che l’ha en ses mauns po
 quella vegnir preschentada al trassà per l’acceptaziun, e quai en ses
 lieu da domicil fin al di da scadenza.
-Art. 1012
 
+381
+
+220
+
+Dretg d’obligaziuns
+
+Art. 1012
 2. Cumond
 e scumond da
 preschentaziun
@@ -25893,13 +25905,6 @@ l’acceptaziun
 exprimida cun il pled «acceptà» u cun in auter pled equivalent; ella sto
 vegnir suttascritta dal trassà. La simpla suttascripziun dal trassà sin la
 vart davant da la cambiala vala sco acceptaziun.
-
-379
-
-220
-
-Dretg d’obligaziuns
-
 2 Sche la cambiala è pajabla a vista per in tschert temp u sch’ella sto
 vegnir preschentada per l’acceptaziun entaifer in tschert termin en
 consequenza d’ina retratga speziala, sto la decleraziun d’acceptaziun
@@ -25907,6 +25912,12 @@ inditgar la data dal di cur ch’ella è vegnida fatga, nun ch’il possessur
 pretendia l’indicaziun dal di da la preschentaziun. Sche quest di n’è
 betg inditgà, sto il possessur laschar constatar questa mancanza ad ura
 cun ina protesta, per uschia salvar ses dretg da regress cunter ils indossaments e cunter l’emittent.
+
+382
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
 
 Art. 1016
 6. Restricziuns
@@ -25947,17 +25958,10 @@ Art. 1019
 b. En cas
 da stritgada
 
-380
-
 1 Sch’il trassà ha stritgà la decleraziun d’acceptaziun ch’è scritta sin la
 
 cambiala avant la restituziun da quella, vala l’acceptaziun sco refusada. Fin ch’i vegn cumprovà il cuntrari vegni supponì che la stritgada
 saja vegnida fatga avant la restituziun da la cambiala.
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 2 Sch’il trassà ha dentant communitgà en scrit al possessur u ad ina
 
 persuna che ha mess sia suttascripziun sin la cambiala, stat el bun vers
@@ -25970,6 +25974,12 @@ Art. 1020
 1 Il pajament da la summa da la cambiala po vegnir garantida per part
 
 u dal tuttafatg tras ina garanzia d’aval.
+383
+
+220
+
+Dretg d’obligaziuns
+
 2 Questa garanzia po vegnir prestada d’ina terza persuna u er d’ina
 
 persuna che ha gia mess sia suttascripziun sin la cambiala.
@@ -26011,12 +26021,6 @@ Art. 1023
 a vista;
 a vista per in tschert temp;
 per in tschert temp suenter l’emissiun;
-381
-
-220
-
-Dretg d’obligaziuns
-
 per in tschert di.
 2 Cambialas cun auters temps da scadenza u cun plirs temps da sca-
 
@@ -26025,10 +26029,17 @@ Art. 1024
 2. Cambialas
 a vista
 
+384
+
 1 La cambiala a vista scada cun la preschentaziun. Ella sto vegnir pre-
 
 schentada per il pajament entaifer 1 onn dapi l’emissiun. L’emittent po
 fixar in termin pli curt u pli lung. Ils indossants pon scursanir ils termins da preschentaziun.
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 2 L’emittent po prescriver che la cambiala a vista na dastgia betg
 
 vegnir preschentada per il pajament avant in tschert termin inditgà. En
@@ -26079,13 +26090,6 @@ dal lieu da pajament decisiv per il di da scadenza.
 2 Sch’ina cambiala, ch’è tratga tranter dus lieus che han differents cha-
 
 lenders, è pajabla in tschert temp suenter il di d’emissiun, vegn il di
-
-382
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 d’emissiun convertì en il di che correspunda al di dal chalender dal
 lieu da pajament e sin questa basa vegn alura calculà il di da scadenza.
 3 Las prescripziuns da l’alinea precedent vegnan applitgadas corre-
@@ -26095,6 +26099,12 @@ spundentamain per calcular ils termins per la preschentaziun da cambialas.
 
 resulta tras ina remartga en la cambiala u autramain tras il cuntegn da
 quella ch’insatge auter era intenziunà.
+
+385
+
+220
+
+Dretg d’obligaziuns
 
 VI. Pajament
 Art. 1028
@@ -26134,18 +26144,6 @@ avant sia scadenza.
 
 ziun, nun ch’ins al possia rinfatschar mala fai u gronda negligientscha.
 El è obligà da controllar la regularitad da la cuntinuitad dals indossaments, dentant betg las suttascripziuns dals indossants.
-
-605
-
-Versiun tenor la cifra II 2 da l’agiunta tar la L dals 3 d’oct.2003 davart la banca naziunala
-svizra, en vigur dapi il 1. da matg 2004 (AS 2004 1985; BBl 2002 6097).
-
-383
-
-220
-
-Dretg d’obligaziuns
-
 Art. 1031
 4. Pajament
 en valuta estra
@@ -26160,6 +26158,18 @@ da scadenza u tenor quel dal di da pajament.
 dal lieu da pajament. L’emittent po dentant fixar en la cambiala che la
 summa che sto vegnir pajada vegnia calculada tenor il curs inditgà en
 la cambiala.
+
+605
+
+386
+
+Versiun tenor la cifra II 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la banca naziunala
+svizra, en vigur dapi il 1. da matg 2004 (AS 2004 1985; BBl 2002 6097).
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 3 Las prescripziuns dals emprims dus alineas na vegnan betg applitga-
 
 das, sche l’emittent ha fixà il pajament en ina tscherta valuta inditgada
@@ -26189,10 +26199,6 @@ auters obligads a la cambiala il mument da la scadenza da la cambiala,
 sche quella n’è betg vegnida pajada.
 2 Il medem dretg ha il possessur gia avant la scadenza:
 
-606
-
-384
-
 1.
 
 sche l’acceptaziun è vegnida refusada per part u dal tuttafatg;
@@ -26204,13 +26210,7 @@ ch’el haja acceptà u refusà la cambiala, u sch’il trassà ha er mo
 suspendì ses pajaments u sch’ina execuziun sfurzada cunter
 sia facultad è vegnida fatga senza success;
 
-En il text franzos e talian consista quest artitgel d’in unic alinea.
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
 3.
-
-220
 
 sch’igl è vegnì declerà il concurs sin la facultad da l’emittent
 d’ina cambiala che n’è betg acceptabla.
@@ -26227,6 +26227,17 @@ in document public (protesta pervia da mancanza d’acceptaziun u pervia da manc
 
 fer il termin che vala per preschentar l’acceptaziun. Sche la cambiala è
 – en il cas previs en l’artitgel 1014 alinea 1 – vegnida preschentada
+
+606
+
+En il text franzos e talian consista quest artitgel d’in unic alinea.
+
+387
+
+220
+
+Dretg d’obligaziuns
+
 per l’emprima giada l’ultim di dal termin, po la protesta vegnir fatga
 anc il di suenter.
 3 En cas d’ina cambiala ch’è pajabla in tschert di u in tschert temp
@@ -26268,12 +26279,6 @@ La protesta cuntegna:
 il num da la persuna u da la firma, per la quala u cunter la
 quala i vegn fatg la protesta;
 
-385
-
-220
-
-Dretg d’obligaziuns
-
 2.
 
 l’indicaziun che la persuna u che la firma, cunter la quala i
@@ -26294,6 +26299,13 @@ la suttascripziun da la persuna u da l’uffizi che fa la protesta.
 2 Sch’i vegn prestà in pajament parzial, sto quai vegnir menziunà en la
 
 protesta.
+
+388
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 3 Sch’il trassà, al qual la cambiala è vegnida preschentada per l’accep-
 
 taziun, pretenda che la cambiala vegnia preschentada ina segunda
@@ -26338,8 +26350,6 @@ Art. 1040
 ina copia dal document da la protesta.
 2 Sin questa copia ston vegnir inditgads:
 
-386
-
 1.
 
 l’import da la cambiala;
@@ -26347,10 +26357,6 @@ l’import da la cambiala;
 2.
 
 la scadenza;
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 3.
 
@@ -26370,6 +26376,12 @@ sch’ella n’è betg identica cun il trassà;
 6.
 
 ils pajaders en cas d’urgenza ed ils acceptaders per intervenziun.
+
+389
+
+220
+
+Dretg d’obligaziuns
 
 3 Ils funcziunaris da documentaziun u ils uffizis che fan la protesta han
 
@@ -26411,13 +26423,6 @@ main turnentar la cambiala.
 quai entaifer il termin prescrit. Il termin vala sco observà, sch’ina brev
 che cuntegna l’infurmaziun è vegnida surdada a la posta entaifer quest
 termin.
-
-387
-
-220
-
-Dretg d’obligaziuns
-
 6 Tgi che tralascha d’infurmar a temp, na perda betg il regress; el stat
 
 bun per il donn che resulta tras sia negligientscha, dentant mo fin a
@@ -26426,11 +26431,18 @@ Art. 1043
 4. Dispensa
 da la protesta
 
+390
+
 1 L’emittent sco er mintga indossant u mintga avallant po, cun la
 
 remartga «senza spesas», «senza protesta» u cun ina remartga equivalenta che vegn scritta sin la cambiala e che vegn suttascritta deliberar il possessur da l’obligaziun da far – per exequir il regress –
 protesta pervia da mancanza d’acceptaziun u pervia da mancanza da
 pajament.
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 2 La remartga na deliberescha betg il possessur da l’obligaziun da pre-
 
 schentar la cambiala a temp e da dar las infurmaziuns ch’èn necessarias. La cumprova ch’il termin na saja betg vegnì observà sto prestar
@@ -26468,8 +26480,6 @@ Art. 1045
 dal regress
 a. Dal possessur
 
-388
-
 1 Il possessur po pretender sin via dal regress:
 
 1.
@@ -26480,10 +26490,6 @@ la summa da la cambiala betg acceptada u betg pajada, inclusiv ils tschains ch�
 
 ils tschains per ina tariffa da 6 pertschient dapi il di da
 scadenza;
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 3.
 
@@ -26499,6 +26505,13 @@ ina provisiun da maximalmain 1/3 pertschient.
 ducids da la summa da la cambiala. Quests tschains vegnan calculads
 sin basa da la tariffa da discont publitgada uffizialmain (tariffa da la
 banca naziunala svizra) che vala il di dal regress al domicil dal possessur.
+
+391
+
+220
+
+Dretg d’obligaziuns
+
 Art. 1046
 b. Dal pajader
 
@@ -26557,12 +26570,6 @@ al domicil da quest precedent.
 
 en ils artitgels 1045 e 1046 – la taxa d’intermediaziun e la taxas da bul
 per la cambiala retratga.
-389
-
-220
-
-Dretg d’obligaziuns
-
 3 Sche la cambiala retratga vegn tratga dal possessur, sa drizza l’autez-
 
 za da la summa da la cambiala tenor il curs ch’ina cambiala a vista ha,
@@ -26571,6 +26578,13 @@ sin il lieu da domicil dal garant. Sche la cambiala retratga vegn tratga
 d’in indossant, sa drizza l’autezza da la summa da la cambiala tenor il
 curs ch’ina cambiala a vista ha, ch’è vegnida tratga dal lieu da domicil
 da l’emittent da la cambiala retratga sin il lieu da domicil dal garant.
+
+392
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 1050
 7. Pregiudicaziun
 a. En general
@@ -26612,12 +26626,6 @@ cambiala immediatamain per l’acceptaziun u per il pajament ed eventualmain las
 4 Sche la forza superiura dura pli che 30 dis suenter la scadenza, poi
 
 vegnir prendì regress senza ch’i dovria la preschentaziun u la protesta.
-390
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 5 En cas da cambialas ch’èn vegnidas emessas a vista u a vista per in
 
 tschert temp curra il termin da 30 dis a partir dal di ch’il possessur ha
@@ -26625,6 +26633,13 @@ infurmà ses indossant precedent davart il cas da forza superiura;
 questa infurmaziun po vegnir fatga gia avant ch’il termin da preschentaziun scadia. En cas da cambialas ch’èn vegnidas emessas a vista per
 in tschert temp vegn il termin da 30 dis prolungà per il termin da vista
 ch’è inditgà en la cambiala.
+
+393
+
+220
+
+Dretg d’obligaziuns
+
 6 Fatgs dal tuttafatg persunals che pertutgan il possessur u quel ch’è
 
 incumbensà da preschentar la cambiala u da far protesta, na valan betg
@@ -26662,12 +26677,6 @@ derivan da la garanzia, tutgan quels al possessur respectiv da la cambiala.
 gnida annunziada al trassà, dastga quel far il pajament mo al possessur
 ch’è legitimà duaivlamain, e quai cunter la restituziun da la cambiala.
 
-391
-
-220
-
-Dretg d’obligaziuns
-
 IX. Intervenziun
 Art. 1054
 1. Prescripziuns
@@ -26679,6 +26688,13 @@ ch’è pronta dad acceptar u da pajar en cas d’urgenza.
 2 Cun las premissas che vegnan inditgadas qua sutvart po la cambiala
 
 vegnir acceptada u pajada d’ina persuna ch’intervegn a favur da mintga obligà a la cambiala, cunter il qual i po vegnir prendì regress.
+
+394
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 3 La persuna che accepta u che paja po esser mintga terza persuna, er
 
 il trassà, sco er mintga persuna ch’è gia obligada a la cambiala, cun
@@ -26716,18 +26732,11 @@ dada e sin ils sutsegnaders successurs.
 Art. 1056
 b. Furma
 
-392
-
 L’acceptaziun per intervenziun vegn inditgada sin la cambiala; ella sto
 vegnir suttascritta da l’intervegnider. En la decleraziun d’acceptaziun
 stoi vegnir inditgà, per tgi che l’acceptaziun per intervenziun vegn fatga; sch’ina tala indicaziun manca, vala l’acceptaziun per intervenziun
 per l’emittent.
 
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
-Art. 1057
 c. Responsabladad da
 l’acceptader
 per intervenziun,
@@ -26737,6 +26746,7 @@ prender regress
 
 1 L’acceptader per intervenziun stat bun vers il possessur e vers ils
 
+Art. 1057
 indossants posteriurs da quel, a favur dal qual el è intervegnì, e quai en
 la medema moda e maniera sco quel sez.
 2 Malgrà l’acceptaziun per intervenziun pon l’obligà a la cambiala, a
@@ -26744,6 +26754,13 @@ la medema moda e maniera sco quel sez.
 favur dal qual l’intervenziun è vegnida fatga, e ses garants pretender
 dal possessur che la cambiala e che eventualmain la protesta sco er
 ch’in quint quittà vegnian consegnads, e quai restituind l’import inditgà en l’artitgel 1045.
+
+395
+
+220
+
+Dretg d’obligaziuns
+
 Art. 1058
 3. Pajament per
 intervenziun
@@ -26795,12 +26812,6 @@ da l’emittent.
 2 La cambiala ed ina eventuala protesta ston vegnir consegnadas al
 
 pajader per intervenziun.
-393
-
-220
-
-Dretg d’obligaziuns
-
 Art. 1062
 e. Transferiment
 dals dretgs dal
@@ -26816,6 +26827,13 @@ po dentant betg indossar vinavant la cambiala.
 2 Ils indossants posteriurs da l’obligà a la cambiala, per il qual igl è
 
 vegnì pajà, vegnan libers da lur obligaziuns.
+
+396
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 3 Sche pliras persunas offran il pajament per intervenziun, vegn quella
 
 preferida che liberescha cun ses pajament il dumber il pli grond
@@ -26859,17 +26877,9 @@ Art. 1065
 c. Remartga
 d’acceptaziun
 
-394
-
 1 Tgi che trametta in duplicat per l’acceptaziun, ha d’inditgar sin ils
 
-auters duplicats il num da la persuna che ha survegnì il duplicat tra-
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
-mess. Quella è obligada d’al consegnar al possessur legitim d’in auter
+auters duplicats il num da la persuna che ha survegnì il duplicat tramess. Quella è obligada d’al consegnar al possessur legitim d’in auter
 duplicat.
 2 Sche la consegna vegn refusada, po il possessur prender regress mo,
 
@@ -26883,6 +26893,11 @@ betg vegnì consegnà sin sia dumonda;
 
 che l’acceptaziun u ch’il pajament na saja er betg stà da
 survegnir sin in auter duplicat.
+397
+
+220
+
+Dretg d’obligaziuns
 
 Art. 1066
 2. Copias
@@ -26924,12 +26939,6 @@ text midà che han mess lur suttascripziun sin la cambiala suenter ch’il
 text è vegnì midà. Tgi che ha suttascrit avant la midada, stat bun tenor
 il text oriund.
 
-395
-
-220
-
-Dretg d’obligaziuns
-
 XII. Surannaziun
 Art. 1069
 1. Termins
@@ -26942,6 +26951,12 @@ Art. 1069
 dretgs dal possessur cunter ils indossants e cunter l’emittent
 suranneschan suenter 1 onn a partir dal di ch’igl è vegnì fatg protesta a
 temp u – en cas da la remartga «senza spesas» – a partir dal di da scadenza.
+
+398
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
 
 3 Ils dretgs d’in indossant cunter auters indossants e cunter l’emittent
 
@@ -26979,22 +26994,10 @@ Art. 1073
 2. Possessur
 enconuschent
 
-607
-
-396
-
 1 Sch’il possessur da la cambiala è enconuschent, fixescha il derscha-
 
 der in termin adequat per il petent per purtar plant sin restituziun da la
 cambiala.
-
-Versiun tenor la cifra 5 da l’agiunta tar la LF dals 24 da mars 2000 davart la cumpetenza
-en chaussas civilas, en vigur dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 2 Sch’il petent na porta betg plant entaifer quest termin, abolescha il
 
 derschader il scumond da pajar ch’è vegnì relaschà per il trassà.
@@ -27004,6 +27007,18 @@ Art. 1074
 tender che la cambiala vegnia annullada.
 a. Obligaziuns
 dal petent
+
+607
+
+Versiun tenor la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza
+en chaussas civilas, en vigur dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
+
+399
+
+220
+
+Dretg d’obligaziuns
+
 2 Tgi che pretenda l’annullaziun, sto far valair crediblamain d’esser il
 
 possessur da la cambiala e dad avair pers quella; el sto u preschentar
@@ -27054,12 +27069,6 @@ cambiala.
 
 derschader la cambiala ed abolescha il scumond da pajar ch’è vegnì dà
 al trassà.
-397
-
-220
-
-Dretg d’obligaziuns
-
 Art. 1079
 b. En cas che
 la cambiala
@@ -27072,6 +27081,12 @@ fer il termin fixà, l’ha il derschader dad annullar.
 2 Suenter l’annullaziun da la cambiala po il petent anc far valair ses
 
 dretgs or da la cambiala cunter l’acceptader.
+400
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 1080
 5. Disposiziuns
 giudizialas
@@ -27112,22 +27127,10 @@ Art. 1083
 c. Exclusiun da
 dis da respect
 
-608
-
-398
-
 Renconuschids na vegnan ni dis da respect legals ni dis da respect
 giudizials.
-
-Concernent ils termins legals dal dretg federal e concernent ils termins che vegnan fixads
-da las autoritads confurm al dretg federal ha la sonda oz il medem status sco in firà renconuschì (Art. 1 da la LF dals 21 da zercl. 1963 davart il curs dals termins las sondas;
-SR 173.110.3).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 1084
+
 2. Lieu, nua
 che acts che
 concernan la
@@ -27141,6 +27144,19 @@ ulteriurs acts ch’èn d’exequir tar ina tscherta persuna ston vegnir fatgs
 en il local da fatschenta da questa persuna u, per mancanza d’in tal
 local, en sia abitaziun.
 2 Il local da fatschenta u l’abitaziun sto vegnir eruì minuziusamain.
+
+608
+
+Concernent ils termins legals dal dretg federal e concernent ils termins che vegnan fixads
+da las autoritads confurm al dretg federal ha la sonda oz il medem status sco in firà renconuschì (art. 1 da la LF dals 21 da zer. 1963 davart il curs dals termins las sondas;
+SR 173.110.3).
+
+401
+
+220
+
+Dretg d’obligaziuns
+
 3 Sch’ina retschertga tar l’autoritad da polizia u tar l’uffizi postal dal
 
 lieu n’ha dentant gì nagin success, na dovri betg ulteriuras retschertgas.
@@ -27189,13 +27205,6 @@ scripziuns da l’alinea precedent, correspunda al dretg dal pajais, en il
 territori dal qual ina decleraziun da cambiala posteriura è vegnida
 suttascritta, na vegn la valaivladad da la decleraziun posteriura betg
 messa en dumonda pervia da mancanzas formalas da l’emprima decleraziun da cambiala.
-
-399
-
-220
-
-Dretg d’obligaziuns
-
 3 Medemamain è ina decleraziun da cambiala ch’in Svizzer ha fatg a
 
 l’exteriur, valaivla en Svizra vers in auter Svizzer, sch’ella satisfa a las
@@ -27206,18 +27215,25 @@ exequir e per
 mantegnair ils
 dretgs concernent la cambiala
 
+402
+
 La furma da la protesta ed ils termins per far protesta sco er la furma
 dals ulteriurs acts ch’èn necessaris per exequir e per mantegnair ils
 dretgs concernent la cambiala, sa drizzan tenor il dretg dal pajais, en il
 territori dal qual la protesta sto vegnir fatga u l’act sto esser exequì.
-Art. 1089
 
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
+Art. 1089
 c. Execuziun
 dal regress
 
 Ils termins per exequir ils dretgs da regress vegnan determinads per tut
 ils obligads a la cambiala tras il dretg dal lieu, al qual la cambiala è
 vegnida emessa.
+Art. 1090
 
 3. Effects da
 las decleraziuns
@@ -27226,7 +27242,6 @@ a. En general
 
 1 Ils
 
-Art. 1090
 effects da las decleraziuns d’obligaziun da l’acceptader d’ina
 cambiala tratga e da l’emittent d’ina atgna cambiala sa drizzan tenor il
 dretg dal lieu da pajament.
@@ -27254,18 +27269,12 @@ d. Plant pervia
 d’enritgiment
 nungiustifitgà
 
-400
-
 Il plant pervia d’enritgiment nungiustifitgà cunter il trassà, cunter il
 domiciliatari e cunter la persuna u cunter la firma, a quint da la quala
 l’emittent ha tratg la cambiala, sa drizza tenor il dretg dal pajais, en il
 territori dal qual questas persunas han lur domicil.
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 1094
+
 e. Transferiment
 da la garanzia
 
@@ -27277,6 +27286,12 @@ f. Annullaziun
 
 Il dretg dal lieu da pajament determinescha las mesiras che ston vegnir
 prendidas en cas ch’ina cambiala è ida a perder u è vegnida engulada.
+
+403
+
+220
+
+Dretg d’obligaziuns
 
 C. Atgna cambiala
 Art. 1096
@@ -27338,15 +27353,11 @@ Art. 1098
 a la cambiala
 tratga
 
+404
+
 1 Sch’ellas na stattan betg en cuntradicziun cun sia natira, valan per
 
 l’atgna cambiala las prescripziuns correspundentas da la cambiala tratga concernent:
-401
-
-220
-
-Dretg d’obligaziuns
-
 l’indossament (art. 1001–1010);
 la scadenza (art. 1023–1027);
 il pajament (art. 1028–1032);
@@ -27357,6 +27368,11 @@ las midadas (art. 1068);
 la surannaziun (art. 1069–1071);
 l’annullaziun (art. 1072–1080);
 ils firads, la calculaziun dals termins, il scumond dals dis da respect, il
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 lieu, nua che acts che concernan la cambiala vegnan exequids e la
 suttascripziun (art. 1081–1085).
 2 Plinavant valan per l’atgna cambiala las prescripziuns concernent
@@ -27377,8 +27393,6 @@ da l’emittent,
 preschentaziun
 a vista
 
-402
-
 1 L’emittent
 
 d’ina atgna cambiala stat bun en la medema moda e
@@ -27391,10 +27405,6 @@ inditgads en l’artitgel 1013. La vista sto vegnir confermada da l’emittent s
 termin a vista curra a partir dal di ch’è inditgà sin la cambiala. Sche
 l’emittent refusa da confermar la data da la vista, sto quai vegnir constatà cun ina protesta (art. 1015); il termin da vista curra alura a partir
 dal di da la protesta.
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 Tschintgavel chapitel: Il schec
 I. Emissiun e furma dal schec
@@ -27427,6 +27437,11 @@ l’indicaziun dal di e dal lieu da l’emissiun;
 6.
 
 la suttascripziun da l’emittent.
+405
+
+220
+
+Dretg d’obligaziuns
 
 Art. 1101
 2. Mancanza da
@@ -27469,12 +27484,6 @@ sche questas prescripziuns na vegnan betg resguardadas.
 2 Sche l’emittent po disponer mo d’in import parzial tar il trassà, è il
 
 trassà obligà da pajar quest import.
-403
-
-220
-
-Dretg d’obligaziuns
-
 3 Tgi che emetta in schec senza esser autorisà da disponer da l’import
 
 inditgà tar il trassà, sto pajar al possessur dal schec – ultra dal donn
@@ -27493,9 +27502,17 @@ dal remittent
 1 Il schec po esser pajabel:
 
 Art. 1105
+
+406
+
 ad ina persuna determinada, cun u senza la remartga explicita
 «a l’ordra»;
 ad ina persuna determinada, cun la remartga «betg a l’ordra» u cun ina
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 remartga equivalenta;
 al possessur.
 2 Il schec a favur d’ina persuna determinada vala sco schec al posses-
@@ -27531,13 +27548,6 @@ la furma e cun ils effects d’ina cessiun ordinaria.
 3 L’indossament po er ir a favur da l’emittent u a favur da mintga autra
 
 persuna obligada. Questas persunas pon indossar il schec vinavant.
-
-404
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 1109
 2. Cuntegn
 dal schec
@@ -27557,13 +27567,18 @@ Art. 1110
 3. Legitimaziun
 dal possessur
 
+407
+
+220
+
+Dretg d’obligaziuns
+
 Tgi che ha en maun in schec che po vegnir transferì tras in indossament, vala sco possessur legal, uschenavant ch’el cumprova ses dretg
 cun ina retscha nuninterrutta d’indossaments, e quai er alura, sche
 l’ultim indossament è in indossament en blanco. Indossaments stritgads ora valan en quest cas sco betg scrits. Sch’in ulteriur indossament suonda in indossament en blanco, vegni supponì che quel che ha
 sutsegnà quest indossament haja acquistà il schec tras l’indossament
 en blanco.
 Art. 1111
-
 4. Schec
 al possessur
 
@@ -27580,6 +27595,7 @@ quel – sch’i saja in schec al possessur u sch’i saja in schec ch’è tran
 l’artitgel 1110 – obligà da consegnar il schec mo, sch’el ha acquistà
 quel da mala fai u sch’ins po al rinfatschar ina gronda negligientscha a
 chaschun da l’acquist dal schec.
+Art. 1113
 
 6. Dretgs che
 derivan da
@@ -27589,20 +27605,12 @@ la protesta
 
 1 In indossament, che vegn mess sin il schec suenter ch’igl è vegnì
 
-Art. 1113
 fatg protesta u suenter ch’ins ha fatg ina constataziun equivalenta u
 suenter ch’il termin da preschentaziun è scadì, ha mo ils effects d’ina
 cessiun ordinaria.
 2 Fin ch’igl è vegnì cumprovà il cuntrari, vegni supponì ch’in indossa-
 
 ment betg datà saja vegnì fatg sin il schec avant che far protesta u
-
-405
-
-220
-
-Dretg d’obligaziuns
-
 avant che avair fatg la constataziun equivalenta u avant la scadenza
 dal termin da preschentaziun.
 
@@ -27615,6 +27623,12 @@ tuttafatg tras ina garanzia per schecs.
 
 ziun dal trassà, u er d’ina persuna che ha gia mess sia suttascripziun
 sin il schec.
+
+408
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
 
 IV. Preschentaziun e pajament
 Art. 1115
@@ -27651,16 +27665,10 @@ Art. 1117
 dal temp tenor
 il stil vegl
 
-406
-
 Sch’in schec è tratg tranter dus lieus che han differents chalenders,
 vegn il di d’emissiun convertì en il di che correspunda al di dal chalender dal lieu da pajament.
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 1118
+
 4. Preschentaziun ad in post
 da rendaquint
 
@@ -27674,7 +27682,20 @@ a. En general
 1 Ina revocaziun dal schec ha in effect pir suenter la scadenza dal
 
 Art. 1119
+
+609
+
 termin da preschentaziun.
+
+Versiun tenor la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la banca naziunala
+svizra, en vigur dapi il 1. da matg 2004 (AS 2004 1985; BBl 2002 6097).
+
+409
+
+220
+
+Dretg d’obligaziuns
+
 2 Sch’il schec n’è betg vegnì revocà, po il trassà pajar er suenter la
 
 scadenza dal termin da preschentaziun.
@@ -27720,17 +27741,6 @@ en il schec.
 
 das, sche l’emittent ha fixà ch’il pajament vegnia fatg en ina tscherta
 valuta (remartga da pajament effectiv en ina valuta estra).
-609
-
-Versiun tenor la cifra 2 da l’agiunta tar la L dals 3 d’oct.2003 davart la banca naziunala
-svizra, en vigur dapi il 1. da matg 2004 (AS 2004 1985; BBl 2002 6097).
-
-407
-
-220
-
-Dretg d’obligaziuns
-
 4 Sche la summa dal schec è inditgada en ina spezia da daners che ha
 
 en il pajais d’emissiun la medema denominaziun, però in’autra valur
@@ -27741,9 +27751,16 @@ Art. 1123
 1. Schec cruschà
 a. Noziun
 
+410
+
 1 L’emittent sco er mintga possessur dal schec pon cruschar quel cun
 
 ils effects previs en l’artitgel 1124.
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 2 Cruschà vegn tras dus stritgs parallels sin la vart davant dal schec. La
 
 cruschada po esser generala u speziala.
@@ -27781,13 +27798,6 @@ rendaquint.
 
 dentas stat bun per il donn chaschunà, dentant mo fin a la summa dal
 schec.
-
-408
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Art. 1125
 2. Schec
 da scuntrada
@@ -27807,6 +27817,13 @@ betg fatg.
 4 Il trassà che n’observa betg las prescripziuns precedentas stat bun
 
 per il donn chaschunà, dentant mo fin a la summa dal schec.
+
+411
+
+220
+
+Dretg d’obligaziuns
+
 Art. 1126
 b. Dretgs dal
 possessur en
@@ -27851,17 +27868,7 @@ preschentà a temp n’è betg vegnì pajà e sche la refusa dal pajament è
 vegnida constatada:
 1.
 
-610
-
 cun in document public (protesta); u
-
-SR 952.0
-
-409
-
-220
-
-Dretg d’obligaziuns
 
 2.
 
@@ -27883,6 +27890,17 @@ scadenza dal termin da preschentaziun.
 2 Sch’il schec vegn preschentà l’ultim di dal termin, po la protesta u la
 
 constataziun equivalenta er anc vegnir fatga il proxim lavurdi.
+
+610
+
+412
+
+SR 952.0
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 1130
 3. Cuntegn
 da la pretensiun
@@ -27933,18 +27951,18 @@ far ina protesta u da far ina constataziun equivalenta.
 
 incumbensà da preschentar il schec u da far protesta u da far ina constataziun equivalenta, na valan betg sco cas da forza superiura.
 
-410
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 VII. Il schec falsifitgà
 Art. 1132
 Il donn che resulta tras il pajament d’in schec fauss u falsifitgà tutga il
 trassà, nun ch’ins possia rinfatschar a l’emittent ch’è numnà en il titel
 d’esser la culpa, en spezial cun tegnair en salv ils formulars da schec
 en moda negligenta.
+
+413
+
+220
+
+Dretg d’obligaziuns
 
 VIII. Emissiun da plirs exemplars
 Art. 1133
@@ -27970,12 +27988,6 @@ suna ch’è obligada al schec suranneschan entaifer 6 mais a partir dal
 di, il qual la persuna ch’è obligada ha pajà il schec u dal di, il qual il
 plant da regress è vegnì inoltrà cunter ella.
 
-411
-
-220
-
-Dretg d’obligaziuns
-
 X. Prescripziuns generalas
 Art. 1135
 1. Noziun
@@ -27993,7 +28005,19 @@ a. Firads
 1 La preschentaziun e la protesta d’in schec pon mo vegnir fatgas in
 
 Art. 1136
+
+611
+
+414
+
+SR 952.0
+
 lavurdi.
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 2 Sche l’ultim di d’in termin, entaifer il qual in dals acts en connex cun
 
 il schec sto vegnir exequì – en spezial la preschentaziun, la protesta u
@@ -28025,24 +28049,9 @@ termins per
 decleraziuns
 da schec
 
-611
-612
-
-412
-
 1 La furma d’ina decleraziun da schec sa drizza tenor il dretg dal pa-
 
 jais, en il territori dal qual la decleraziun è vegnida suttascritta. I basta
-
-SR 952.0
-Concernent ils termins legals dal dretg federal e concernent ils termins che vegnan fixads
-da las autoritads confurm al dretg federal ha la sonda oz il medem status sco in firà renconuschì (Art. 1 da la LF dals 21 da zercl. 1963 davart il curs dals termins las sondas; SR
-173.110.3).
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 dentant d’observar la furma che vegn prescritta dal dretg dal lieu da
 pajament.
 2 Sch’ina decleraziun da schec ch’è nunvalaivla tenor las prescripziuns
@@ -28055,6 +28064,19 @@ pervia da mancanzas formalas da l’emprima decleraziun da schec.
 
 l’exteriur valaivla en Svizra vers in auter Svizzer, sch’ella satisfa a las
 pretensiuns formalas dal dretg svizzer.
+
+612
+
+Concernent ils termins legals dal dretg federal e concernent ils termins che vegnan fixads
+da las autoritads confurm al dretg federal ha la sonda oz il medem status sco in firà renconuschì (art. 1 da la LF dals 21 da zer. 1963 davart il curs dals termins las sondas; SR
+173.110.3).
+
+415
+
+220
+
+Dretg d’obligaziuns
+
 Art. 1140
 3. Effect da la
 decleraziun da
@@ -28064,8 +28086,8 @@ d’emissiun
 
 Ils effects da las decleraziuns da schec sa drizzan tenor il dretg dal
 pajais, en il territori dal qual la decleraziun è vegnida suttascritta.
-Art. 1141
 
+Art. 1141
 b. Dretg dal lieu
 da pajament
 
@@ -28117,19 +28139,20 @@ d’enguladitsch dal schec;
 
 sch’igl è necessari da far ina protesta u ina constataziun equivalenta per mantegnair il dretg da regress cunter ils indossants,
 cunter ils emittents e cunter las autras persunas ch’èn obligadas al schec.
-413
-
-220
-
-Dretg d’obligaziuns
 
 Art. 1142
 c. Dretg
 dal domicil
 
+416
+
 Il plant pervia d’enritgiment nungiustifitgà cunter il trassà u cunter il
 domiciliatari sa drizza tenor il dretg dal pajais, en il territori dal qual
 questas persunas han lur domicil.
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
 
 XII. Applitgabladad dal dretg da cambiala
 Art. 1143
@@ -28189,19 +28212,18 @@ cambiala, la protesta e la quittanza;
 14. artitgel 1052 davart il plant pervia d’enritgiment nungiustifitgà;
 15. artitgel 1053 davart il transferiment da la garanzia;
 16. artitgel 1064 davart la relaziun tranter plirs duplicats;
-
-414
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 17. artitgel 1068 davart midadas;
 18. artitgels 1070 e 1071 davart l’interrupziun da la surannaziun;
 19. artitgels 1072–1078 e 1079 alinea 1 davart l’annullaziun;
 20. artitgels 1083–1085 davart l’exclusiun da dis da respect,
 davart il lieu, nua che acts che concernan la cambiala vegnan
 exequids e davart la suttascripziun cun agen maun;
+417
+
+220
+
+Dretg d’obligaziuns
+
 21. artitgels 1086, 1088 e 1089 davart il champ d’applicaziun da
 las leschas areguard l’abilitad da s’obligar cun ina cambiala,
 areguard ils acts per exequir e per mantegnair ils dretgs
@@ -28241,13 +28263,6 @@ resultan dal document sez sco er las objecziuns ch’el po far persunalmain cunt
 l’emittent u cun in anteriur possessur èn admissiblas, sch’il possessur
 ha agì sapientivamain a disfavur dal debitur a chaschun da l’acquist
 dal titel a l’ordra.
-
-415
-
-220
-
-Dretg d’obligaziuns
-
 Art. 1147
 B. Titels che
 sumeglian
@@ -28256,12 +28271,18 @@ I. Assegnaziuns
 a l’ordra
 1. En general
 
+418
+
 Assegnaziuns che n’èn betg designadas en il titel sco cambialas, ma
 ch’èn emessas expressivamain a l’ordra e che correspundan dal rest a
 las pretensiuns da la cambiala tratga, èn equivalentas a la cambiala
 tratga.
-Art. 1148
 
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
+Art. 1148
 2. Nagina
 preschentaziun
 obligatorica
@@ -28312,26 +28333,28 @@ davart il pajament per intervenziun dentant betg.
 3 Las disposiziuns da la Lescha federala dals 11 d’avrigl 1889614
 davart scussiun e concurs che concernan la scussiun da cambialas na
 vegnan betg applitgadas per l’empermischun da pajar a l’ordra.
-613
-614
-
-416
-
-SR 281.1
-SR 281.1
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 Art. 1152
 C. Auters titels
 indossabels
 
+613
+614
+
 1 Documents, en ils quals il sutsegnader s’oblighescha da pajar en in
 
 lieu determinà e d’in temp determinà ina summa determinada u da
 furnir quantitads determinadas d’ina chaussa remplazzabla pon vegnir
+
+SR 281.1
+SR 281.1
+
+419
+
+220
+
+Dretg d’obligaziuns
+
 transferids tras indossament, sch’els èn empermess expressivamain a
 l’ordra.
 2 Per quests documents sco er per auters titels indossabels sco certifi-
@@ -28396,17 +28419,17 @@ da pegn
 
 esser designà sco tal (warrant) e sto dal rest correspunder a la furma
 d’in titel da martganzia.
-
-417
-
-220
-
-Dretg d’obligaziuns
-
 2 L’emissiun sco warrant sto esser menziunada sin ils auters titels,
 
 medemamain er mintga impegnaziun cun l’indicaziun da la summa
 che sto vegnir pajada e cun il di da scadenza.
+
+420
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 Art. 1155
 C. Impurtanza da 1 Certificats che vegnan emess per rauba magasinada u per rauba furlas prescripziuns
 nida senza ch’els correspundian a las prescripziuns formalas per titels
@@ -28444,11 +28467,11 @@ confurm a las prescripziuns precedentas u sche quest prospect cuntegna indicaziu
 a las pretensiuns legalas, ston las persunas che han agì sapientivamain
 u per greva negligientscha star bunas solidaricamain per il donn.
 
-418
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+421
 
 220
+
+Dretg d’obligaziuns
 
 Segund chapitel:615 La cuminanza dals crediturs en cas
 d’obligaziuns d’emprest
@@ -28503,15 +28526,15 @@ lur dretgs.
 
 615
 
+422
+
 Versiun tenor la cifra I da la LF dal 1. d’avrigl 1949, en vigur dapi il 1. da schan. 1950
-(AS 1949 I 791 801; BBl 1947 III 869). Vesair las disposiziuns finalas tar quest chapitel
+(AS 1949 I 791 801; BBl 1947 III 869). Guardar las disposiziuns finalas da quest chapitel
 (segund chapitel dal titel XXXIV) a la fin dal DO.
 
-419
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
-
-Dretg d’obligaziuns
 
 Art. 1160
 2. Controlla
@@ -28571,16 +28594,16 @@ IV. Custs
 1 Ils custs d’ina represchentanza ch’è previsa en las cundiziuns d’em-
 
 prest sto surpigliar il debitur d’emprest.
-2 Ils custs d’ina represchentanza ch’è tschernida da la cuminanza da
 
-crediturs vegnan cuvrids da las prestaziuns dal debitur d’emprest e
-
-420
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+423
 
 220
 
+Dretg d’obligaziuns
+
+2 Ils custs d’ina represchentanza ch’è tschernida da la cuminanza da
+
+crediturs vegnan cuvrids da las prestaziuns dal debitur d’emprest e
 deducids a tut ils crediturs d’emprest a norma da la valur nominala da
 las obligaziuns ch’els possedan.
 Art. 1164
@@ -28627,23 +28650,24 @@ Art. 1166
 1 Las pretensiuns dals crediturs d’emprest che ston vegnir pajadas ve-
 
 gnan suttamessas ad ina prorogaziun a partir dal mument che l’invit a
-la radunanza dals crediturs è vegnì publitgà correctamain fin al mument che la procedura davant l’autoritad da relasch è terminada cun
-vigur legala.
+la radunanza dals crediturs è vegnì publitgà correctamain fin al mu-
 
 616
 617
 
-Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 da dec. 2008,
+424
+
+Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008,
 en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-Versiun tenor la cifra II 5 da l’agiunta 1 tar la Procedura civila dals 19 da dec. 2008,
+Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008,
 en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
 
-421
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
 
-Dretg d’obligaziuns
-
+ment che la procedura davant l’autoritad da relasch è terminada cun
+vigur legala.
 2 Questa prorogaziun na vala betg sco sistida dals pajaments en il senn
 
 da la Lescha federala dals 11 d’avrigl 1889618 davart scussiun e concurs; ina decleraziun dal concurs na po betg vegnir pretendida senza
@@ -28687,19 +28711,19 @@ da procedura
 
 618
 
-422
-
-SR 281.1
-
 Il Cussegl federal relascha las prescripziuns davart la convocaziun da
 la radunanza dals crediturs, davart la communicaziun da l’urden dal
 di, davart la legitimaziun da sa participar a la radunanza dals crediturs,
 davart il presidi da la radunanza, davart la furma da la documentaziun
 e davart la communicaziun dals conclus da la radunanza.
 
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+SR 281.1
+
+425
 
 220
+
+Dretg d’obligaziuns
 
 Art. 1170
 D. Conclus da
@@ -28772,6 +28796,8 @@ b. En cas
 da pliras
 cuminanzas
 
+426
+
 1 En cas ch’igl existan pliras cuminanzas da crediturs po il debitur pro-
 
 poner a quellas a medem temp ina u pliras da las mesiras previsas en
@@ -28780,11 +28806,9 @@ esser valaivla mo, sch’ella vegn acceptada da tut las cuminanzas, en il
 segund cas cun l’ulteriura resalva che la valaivladad da mintga mesira
 dependia da l’acceptaziun da las autras.
 
-423
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
-
-Dretg d’obligaziuns
 
 2 Las propostas valan sco acceptadas, sch’ellas han survegnì il con-
 
@@ -28834,11 +28858,11 @@ senza lur consentiment. Resalvà resta l’artitgel 1170 cifra 7.
 u attribuziuns a favur da singuls crediturs da la
 cuminanza ed a disfavur dals auters èn nunvalaivlas.
 
-424
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+427
 
 220
+
+Dretg d’obligaziuns
 
 Art. 1175619
 c. Status e
@@ -28850,13 +28874,13 @@ fatg per il di da la radunanza dals crediturs u sin basa d’ina bilantscha
 ch’è vegnida fatga confurm a l’urden e ch’è datada enavos per betg pli
 ditg che 6 mais e ch’è eventualmain vegnida confermada sco correcta
 dal post da revisiun.
-Art. 1176
 
 3. Approvaziun
 a. En general
 
 1 Ils conclus che cuntegnan ina intervenziun en ils dretgs dals crediturs
 
+Art. 1176
 han mo in effect ed èn mo liants per ils crediturs d’emprest che na dattan betg lur consentiment, sch’els èn vegnids approvads da l’autoritad
 chantunala superiura da relasch.
 2 Il debitur ha da suttametter quests conclus a questa autoritad per
@@ -28873,6 +28897,8 @@ Art. 1177
 b. Premissas
 
 619
+
+428
 
 L’approvaziun dastga vegnir refusada mo:
 1.
@@ -28895,16 +28921,14 @@ mantegnids e defendids en moda suffizienta;
 sch’il conclus è vegnì prendì en moda incorrecta u en moda
 betg permessa.
 
-Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns
+Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns
 en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
 dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
 2004 3969).
 
-425
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
-
-Dretg d’obligaziuns
 
 Art. 1178
 c. Recurs
@@ -28962,11 +28986,11 @@ che las cundiziuns d’emprest cuntegnian disposiziuns pli rigurusas.
 
 nala dal chapital cun dretg da votar ch’è represchentà a la radunanza.
 
-426
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+429
 
 220
+
+Dretg d’obligaziuns
 
 Art. 1182
 3. Contestaziun
@@ -29024,13 +29048,13 @@ arrivada, po il Tribunal federal ordinar ina prorogaziun cun ils effects
 ch’èn previs en l’artitgel 1166.
 620
 
+430
+
 SR 281.1
 
-427
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
-
-Dretg d’obligaziuns
 
 Art. 1186
 F. Dretg
@@ -29073,14 +29097,14 @@ Art. 3
 C. Dretg
 transitoric
 
+1 Ils artitgels 226f, 226g, 226h, 226i e 226k627 vegnan er applitgads
+per contracts da pajament en ratas ch’èn vegnids fatgs avant che
+questa lescha è entrada en vigur.
+
 621
 622
 623
 624
-
-1 Ils artitgels 226f, 226g, 226h, 226i e 226k627 vegnan er applitgads
-per contracts da pajament en ratas ch’èn vegnids fatgs avant che
-questa lescha è entrada en vigur.
 
 SR 210
 Las modificaziuns pon vegnir consultadas en la AS 27 317.
@@ -29091,11 +29115,11 @@ Integrà tras la cifra II da la LF dals 23 da mars 1962, en vigur dapi il 1. da 
 626 Las modificaziuns pon vegnir consultadas en la AS 1962 1047.
 627 Quests artitgels èn ussa abolids.
 
-428
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+431
 
 220
+
+Dretg d’obligaziuns
 
 2 Per contracts cun pajaments en ratas anticipadas ch’èn vegnids fatgs
 
@@ -29145,16 +29169,16 @@ firma na correspunda betg a las novas prescripziuns legalas, ston adattar lur fi
 
 628
 
-Integrà tras la cifra III da la LF dals 16 da dec. 2005 (Dretg da ScRL sco er adattaziuns en
+432
+
+Integrà tras la cifra III da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en
 il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il
 dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148,
 2004 3969).
 
-429
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
-
-Dretg d’obligaziuns
 
 Art. 3
 C. Prestaziun
@@ -29197,19 +29221,19 @@ quotas da basa
 
 629
 
-430
-
-AS 53 185
-
 Sche societads cun responsabladad limitada han acquistà atgnas
 quotas da basa avant che questa lescha è entrada en vigur, ston ellas
 alienar quellas u annullar quellas tras ina reducziun dal chapital,
 uschenavant che las atgnas quotas da basa surpassan 10 pertschient dal
 chapital da basa.
 
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+AS 53 185
+
+433
 
 220
+
+Dretg d’obligaziuns
 
 Art. 6
 F. Obligaziun
@@ -29267,24 +29291,23 @@ quotas da basa
 a chaschun
 d’ina sanaziun
 
+434
+
 Sch’il chapital d’aczias u sch’il chapital da basa è vegnì reducì a nulla
 ed alura puspè augmentà per intents da sanaziun, e quai avant l’entrada en vigur da questa lescha, van ils dretgs da commembranza dals
 acziunaris u dals associads anteriurs a perder tras l’entrada en vigur.
-Art. 11
 
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
+Art. 11
 L. Exclusivitad
 da firmas
 inscrittas
 
 L’exclusivitad da firmas ch’èn vegnidas inscrittas en il register da
 commerzi avant che questa lescha è entrada en vigur sa giuditgescha
-
-431
-
-220
-
-Dretg d’obligaziuns
-
 tenor l’artitgel 951 da la versiun dals 18 da december 1936630 dal
 Dretg d’obligaziuns.
 
@@ -29325,26 +29348,27 @@ onns da gestiun che precedan l’entrada en vigur da questa midada.
 l’emprima giada per l’onn da gestiun che cumenza 3 onns suenter
 l’entrada en vigur da questa midada. Per la liberaziun da l’obligaziun
 da far in quint dal concern èn decisivs ils 2 onns da gestiun precedents.
-4 Tar l’emprima applicaziun da las prescripziuns davart il rendaquint
 
-poi vegnir desistì da numnar las cifras dals onns precedents. Tar la
-segunda applicaziun ston vegnir inditgadas mo las cifras da l’onn precedent. Sch’i vegnan numnadas las cifras dals onns da gestiun prece630
+630
 631
 632
 633
-
-432
 
 AS 53 185
 AS 2011 5863; BBl 2008 1589.
 AS 2012 6679; BBl 2008 1589.
 SR 210
 
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+435
 
 220
 
-dents, poi vegnir renunzià a la cuntinuitad da la preschentaziun ed a la
+Dretg d’obligaziuns
+
+4 Tar l’emprima applicaziun da las prescripziuns davart il rendaquint
+
+poi vegnir desistì da numnar las cifras dals onns precedents. Tar la
+segunda applicaziun ston vegnir inditgadas mo las cifras da l’onn precedent. Sch’i vegnan numnadas las cifras dals onns da gestiun precedents, poi vegnir renunzià a la cuntinuitad da la preschentaziun ed a la
 structura. En l’agiunta stoi vegnir rendì attent quest fatg.
 
 Disposiziuns transitoricas da la midada dals
@@ -29389,14 +29413,14 @@ december 2014.
 634
 635
 
+436
+
 AS 2015 1389; BBl 2014 605.
 SR 210
 
-433
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
-
-Dretg d’obligaziuns
 
 Disposiziuns transitoricas da la midada
 dals 25 da settember 2015636
@@ -29451,11 +29475,11 @@ Integrà tras la cifra II da la LF dals 15 da dec. 1989, en vigur dapi il 1. da 
 639 [AS 1972 1502, 1977 1269, 1982 1234, 1987 1189]
 640 Las modificaziuns pon vegnir consultadas en la AS 1990 802.
 
-434
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+437
 
 220
+
+Dretg d’obligaziuns
 
 Art. 5
 1 Las prescripziuns davart la protecziun cunter la desditga abusiva en
@@ -29501,20 +29525,20 @@ l’agricultura
 644
 645
 
+438
+
 …645
 
-Integrà tras la cifra II da la LF dals 25 da zercl. 1971, en vigur dapi il 1. da schan. 1972
+Integrà tras la cifra II da la LF dals 25 da zer. 1971, en vigur dapi il 1. da schan. 1972
 (AS 1971 1465; BBl 1967 II 241).
 Las modificaziuns pon vegnir consultadas en la AS 1971 1465.
 Las modificaziuns pon vegnir consultadas en la AS 1971 1465.
 Las modificaziuns pon vegnir consultadas en la AS 1971 1465.
 Las modificaziuns pon vegnir consultadas en la AS 1971 1465.
 
-435
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
-
-Dretg d’obligaziuns
 
 Art. 5
 Midada da la
@@ -29537,8 +29561,6 @@ federalas
 652
 
 653
-
-436
 
 Cun l’entrada en vigur da questa lescha vegnan abolids:
 1.
@@ -29601,11 +29623,13 @@ SR 834.1. Ussa: LF davart l’urden da cumpensaziun dal gudogn per persunas che 
 servetsch ed en cas d’ina maternitad (L davart l’urden da cumpensaziun dal gudogn,
 LCG).
 
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-9.
+439
 
 220
+
+Dretg d’obligaziuns
+
+9.
 
 l’artitgel 19 da la Lescha federala dals 28 da settember 1956654
 davart la decleranza impegnativa da contracts collectivs da
@@ -29651,6 +29675,8 @@ da la lescha
 659
 660
 
+440
+
 Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 
 SR 221.215.311
@@ -29662,14 +29688,12 @@ AS 1979 1687 art. 75]
 Quest artitgel è ussa abolì.
 SR 822.11
 Il 1. da schan. 1972
-Versiun tenor la cifra I da la LF dals 25 da zercl. 1976, en vigur dapi il 1. da schan. 1977
+Versiun tenor la cifra I da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1977
 (AS 1976 1972; BBl 1976 I 1269).
 
-437
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
-
-Dretg d’obligaziuns
 
 Disposiziuns finalas dal quart chapitel dal tredeschavel
 titel661
@@ -29718,8 +29742,6 @@ restricziuns:
 662
 663
 
-438
-
 betg applitgabels en ils novs artitgels 492 alinea 3, 496 alinea
 2, 497 alineas 3 e 4, 499, 500, 501 alinea 4, 507 alineas 4 e 6,
 511 alinea 1;
@@ -29730,9 +29752,11 @@ Las modificaziuns pon vegnir consultadas en la AS 1949 I 802.
 Integrà tras la cifra II da la LF dals 10 da dec. 1941, en vigur dapi il 1. da fan. 1942
 (AS 58 279 290 644; BBl 1939 II 841).
 
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+441
 
 220
+
+Dretg d’obligaziuns
 
 2.
 
@@ -29779,23 +29803,23 @@ fin al trentatraisavel titel666
 Art. 1
 A. Applitgabladad dal titel final
 
-Las prescripziuns dal titel final dal Cudesch civil svizzer667 vegnan er
-applitgadas per questa lescha.
-
 664
 665
 
+Las prescripziuns dal titel final dal Cudesch civil svizzer667 vegnan er
+applitgadas per questa lescha.
+
 SR 631.0
-Versiun tenor la cifra 2 da l’agiunta tar la L da dazi dals 18 da mars 2005, en vigur dapi il
+Versiun tenor la cifra 2 da l’agiunta da la L da dazi dals 18 da mars 2005, en vigur dapi il
 1. da matg 2007 (AS 2007 1411; BBl 2004 567).
 666 Integrà tras la LF dals 18 da dec. 1936 (AS 53 185; BBl 1928 I 205, 1932 I 217).
 667 SR 210
 
-439
+442
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
-
-Dretg d’obligaziuns
 
 Art. 2
 B. Adattaziun da
@@ -29847,23 +29871,24 @@ publitgà.
 2 Sch’in tal conclus dal Cussegl federal è vegnì applitgà per far la
 
 bilantscha, sto quai vegnir remartgà en la bilantscha.
-Art. 6671
-II. …
+
 668
 669
 670
 
 Quest artitgel ha ussa ina nova versiun.
 Quest artitgel ha ussa ina nova versiun.
-Abolì tras la cifra 2 da l’agiunta tar la L dals 3 d’oct.2003 davart la fusiun, en vigur dapi il
-1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
-671 Senza impurtanza.
+Abolì tras la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun, cun effect dapi
+il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
 
-440
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+443
 
 220
+
+Dretg d’obligaziuns
+
+Art. 6671
+II. …
 
 Art. 7
 D. Relaziuns da
@@ -29917,10 +29942,21 @@ II. Aczias
 1. Valur
 nominala
 
+671
 672
+
+444
 
 Aczias ch’èn vegnidas emessas avant l’entrada en vigur da questa
 lescha pon:
+
+Senza impurtanza.
+AS 27 317
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 1.
 
 mantegnair ina valur nominala da main che 100 francs;
@@ -29930,14 +29966,6 @@ mantegnair ina valur nominala da main che 100 francs;
 entaifer 3 onns dapi che la lescha è entrada en vigur vegnir
 reducidas ad ina valur nominala da main che 100 francs en cas
 ch’il chapital da basa vegnia er reducì.
-
-AS 27 317
-
-441
-
-220
-
-Dretg d’obligaziuns
 
 Art. 11
 2. Aczias
@@ -29988,33 +30016,32 @@ generala
 
 Las prescripziuns da la Lescha federala dals 8 da november 1934677
 davart las bancas e cassas da spargn restan resalvadas.
-Art. 17
-
-II. Midadas
-da singulas
-prescripziuns
 
 673
 674
 675
 
-…678
-
 [AS 34 231, 35 297, 36 623 893]
 [AS 51 673, 53 454, 57 1514, 58 934, 62 1088, 63 1342]
-Abolì per il 1. da schan. 1989 tras la cifra I litera c da l’agiunta tar la LF dals
-18 da dec. 1987 davart il dretg internaziunal privat (AS 1988 1776; BBl 1983 I 263).
+Abolì tras la cifra I litera c da l’agiunta da la LF dals 18 da dec. 1987 davart il dretg
+internaziunal privat, cun effect dapi il 1. da schan. 1989 (AS 1988 1776; BBl 1983 I 263).
 676 Las modificaziuns pon vegnir consultadas en la AS 53 185.
 677 SR 952.0
-678 Las modificaziuns pon vegnir consultadas en la AS 53 185.
 
-442
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+445
 
 220
 
+Dretg d’obligaziuns
+
+Art. 17
+II. Midadas
+da singulas
+prescripziuns
+
+…678
 Art. 18
+
 L. Aboliziun
 dal dretg civil
 federal
@@ -30063,24 +30090,26 @@ legalas, ston adattar lur statuts a las novas disposiziuns entaifer 5 onns.
 
 ziuns davart il chapital minimal, davart l’apport minimal e davart ils
 certificats da participaziun e da giudida, e quai malgrà in appel public
-ch’è vegnì publitgà pliras giadas en il Fegl uffizial svizzer da commerzi ed en ils fegls uffizials dals chantuns, vegnan schliadas dal derschader sin dumonda da l’administratur dal register. Il derschader po fixar
-in termin supplementar da maximalmain 6 mais. Societads ch’èn vegnidas fundadas avant il 1. da schaner 1985, èn exceptadas da l’adattaziun da lur disposiziuns statutaras davart il chapital minimal. Socie679
+678
+679
 680
 
+Las modificaziuns pon vegnir consultadas en la AS 53 185.
 [AS 5 635, 11 490; BS 2 784 art. 103 al. 1; BS 2 3 titel final art. 60 al. 2]
 Questa part è vegnida messa en vigur en la versiun da la LF dal 1. d’avrigl 1949.
 Pertutgant il text da la versiun oriunda vesair AS 53 185.
-681 Integrà tras la cifra III da la LF dals 4 d’oct.1991, en vigur dapi il 1. da fan. 1992
+681 Integrà tras la cifra III da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992
 (AS 1992 733; BBl 1983 II 745).
 682 SR 210
 
-443
+446
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 220
 
-Dretg d’obligaziuns
-
-tads, da las qualas il chapital da participaziun ha surpassà il dubel dal
+ch’è vegnì publitgà pliras giadas en il Fegl uffizial svizzer da commerzi ed en ils fegls uffizials dals chantuns, vegnan schliadas dal derschader sin dumonda da l’administratur dal register. Il derschader po fixar
+in termin supplementar da maximalmain 6 mais. Societads ch’èn vegnidas fundadas avant il 1. da schaner 1985, èn exceptadas da l’adattaziun da lur disposiziuns statutaras davart il chapital minimal. Societads, da las qualas il chapital da participaziun ha surpassà il dubel dal
 chapital d’aczias il 1. da schaner 1985, èn exceptadas da l’adattar a la
 limitaziun legala.
 3 Autras disposiziuns statutaras che n’èn betg cumpatiblas cun il nov
@@ -30120,14 +30149,16 @@ da disposiziuns statutaras – refusar persunas sco acquistadras d’aczias
 al num ch’èn quotadas a la bursa, uschenavant ed uschè ditg che lur
 renconuschientscha pudess impedir la societad da preschentar la cumprova da la cumposiziun dal circul dals acziunaris che vegn pretendida
 da leschas federalas.
-Art. 5
 
+447
+
+220
+
+Dretg d’obligaziuns
+
+Art. 5
 3. Aczias cun
 dretg da votar
-
-683
-
-444
 
 Societads che han – applitgond l’artitgel 10 da las disposiziuns finalas
 e transitoricas da la Lescha federala dals 18 da december 1936 davart
@@ -30135,19 +30166,13 @@ la revisiun dals titels 24–33 dal Dretg d’obligaziuns683 – mantegnì
 aczias cun dretg da votar che han ina valur nominala sut 10 francs, sco
 er societads, tar las qualas la valur nominala da las aczias pli grondas
 importa dapli che diesch giadas la valur nominala da las aczias pli
-
-Vesair l’annotaziun numnada survart.
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 pitschnas, na ston betg adattar lur statuts a l’artitgel 693 alinea 2
 segunda frasa. Ellas na dastgan dentant emetter naginas aczias novas
 pli, da las qualas la valur nominala importa dapli che diesch giadas la
 valur nominala da las aczias pli pitschnas u main che 10 pertschient da
 la valur nominala da las aczias pli grondas.
 Art. 6
+
 4. Maioritads
 qualifitgadas
 
@@ -30177,6 +30202,11 @@ Il Cussegl federal fixescha l’entrada en vigur.
 
 Disposiziuns finalas dal segund chapitel
 dal trentaquatteravel titel685
+
+683
+684
+685
+
 1.
 
 …686
@@ -30185,7 +30215,20 @@ dal trentaquatteravel titel685
 
 …687
 
+Guardar l’annotaziun numnada survart.
+Las modificaziuns pon vegnir consultadas en la AS 1992 733.
+Integrà tras la cifra II da la LF dal 1. d’avrigl 1949, en vigur dapi il 1. da schan. 1950
+(AS 1949 I 791 801; BBl 1947 III 869).
+686 Las modificaziuns pon vegnir consultadas en la AS 1949 I 791.
+687 Las modificaziuns pon vegnir consultadas en la AS 1949 I 791.
+
+448
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
 3.
+
+220
 
 Ils conclus da la cuminanza ch’èn vegnids prendids sin basa
 dal dretg vertent restan valaivels sut il dretg nov.
@@ -30193,31 +30236,11 @@ Per conclus che vegnan prendids suenter l’entrada en vigur da
 questa lescha èn decisivas las prescripziuns dal dretg nov.
 Sch’in debitur ha dentant survegnì gia sin basa dal dretg vertent e tras conclus da la cuminanza dals debiturs facilitaziuns
 ch’èn egualas u che correspundan a quellas ch’èn previsas en
-
-684
-685
-
-Las modificaziuns pon vegnir consultadas en la AS 1992 733.
-Integrà tras la cifra II da la LF dal 1. d’avrigl 1949, en vigur dapi il 1. da schan. 1950
-(AS 1949 I 791 801; BBl 1947 III 869).
-686 Las modificaziuns pon vegnir consultadas en la AS 1949 I 791.
-687 Las modificaziuns pon vegnir consultadas en la AS 1949 I 791.
-
-445
-
-220
-
-Dretg d’obligaziuns
-
 l’artitgel 1170, ston ellas vegnir resguardadas adequatamain
 tar l’applicaziun da questa prescripziun.
 Dal rest èn applitgablas las disposiziuns finalas e transitoricas
 da la Lescha federala dals 18 da december 1936 davart la revisiun dal ventgaquatteravel fin al trentatraisavel titel dal Dretg
 d’obligaziuns.
-
-688
-
-446
 
 4.
 
@@ -30229,12 +30252,6 @@ cuminanza da crediturs en cas d’obligaziuns d’emprest.
 
 Il Cussegl federal fixescha il termin che questa lescha entra en
 vigur.
-
-[AS 34 231, 35 297, 36 623 893]
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 Cuntegn
 Emprima partiziun: Disposiziuns generalas
@@ -30251,11 +30268,8 @@ a. Tranter persunas preschentas
 b. Tranter persunas absentas
 3. Acceptaziun taciturna
 3a. Furniziun da chaussas betg empustadas
-4. Offerta betg lianta, offerta publica, exposiziun
-5. Offerta publica e concurrenzas
-6. Revocaziun da l’offerta e da l’acceptaziun
-III. Cumenzament da l’effect d’in contract fatg tranter
-persunas absentas
+
+688
 
 Art. 1
 Art. 2
@@ -30264,6 +30278,21 @@ Art. 4
 Art. 5
 Art. 6
 Art. 6a
+
+[AS 34 231, 35 297, 36 623 893]
+
+449
+
+220
+
+Dretg d’obligaziuns
+
+4. Offerta betg lianta, offerta publica, exposiziun
+5. Offerta publica e concurrenzas
+6. Revocaziun da l’offerta e da l’acceptaziun
+III. Cumenzament da l’effect d’in contract fatg tranter
+persunas absentas
+
 Art. 7
 Art. 8
 Art. 9
@@ -30302,12 +30331,6 @@ Art. 20
 Art. 21
 Art. 22
 
-447
-
-220
-
-Dretg d’obligaziuns
-
 F. Mancanzas dal contract
 I. Errur
 1. Effect
@@ -30336,6 +30359,13 @@ I. Cun autorisaziun
 1. En general
 a. Effect da la represchentanza
 b. Dimensiun da l’autorisaziun
+450
+
+Art. 32
+Art. 33
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
 2. Sin basa d’in act giuridic
 a. Limitaziun e revocaziun
 b. Influenza da la mort, da l’inabilitad d’agir e.u.v.
@@ -30347,8 +30377,8 @@ II. Senza autorisaziun
 2. Refusa da l’approvaziun
 III. Resalva da prescripziuns spezialas
 
-Art. 32
-Art. 33
+220
+
 Art. 34
 Art. 35
 Art. 36
@@ -30367,8 +30397,6 @@ V. Revocaziun
 1. Furma e termin
 2. Consequenzas
 
-448
-
 Art. 40a
 Art. 40b
 Art. 40c
@@ -30376,10 +30404,6 @@ Art. 40d
 Art. 40e
 Art. 40f
 Art. 40g
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 Segund chapitel:
 Obligaziuns che resultan tras acts illegals
@@ -30398,15 +30422,6 @@ c. Satisfacziun
 VI. Responsabladad da pliras persunas
 1. En cas d’acts illegals
 2. En cas da differents motivs giuridics
-VII. Responsabladad en cas da defensiun legitima, en cas d’urgenza ed en cas d’agid a sasez
-VIII. Relaziun cun il dretg penal
-
-B. Responsabladad da persunas che n’èn betg ablas da
-giuditgar
-C. Responsabladad dal patrun d’in manaschi
-D. Responsabladad per animals
-I. Obligaziun da prestar indemnisaziuns
-II. Pendrada da l’animal
 
 Art. 41
 Art. 42
@@ -30420,6 +30435,23 @@ Art. 48
 Art. 49
 Art. 50
 Art. 51
+
+451
+
+220
+
+Dretg d’obligaziuns
+
+VII. Responsabladad en cas da defensiun legitima, en cas d’urgenza ed en cas d’agid a sasez
+VIII. Relaziun cun il dretg penal
+
+B. Responsabladad da persunas che n’èn betg ablas da
+giuditgar
+C. Responsabladad dal patrun d’in manaschi
+D. Responsabladad per animals
+I. Obligaziun da prestar indemnisaziuns
+II. Pendrada da l’animal
+
 Art. 52
 Art. 53
 
@@ -30432,16 +30464,14 @@ E. Responsabladad dal proprietari d’ina ovra
 I. Obligaziun da prestar indemnisaziuns
 II. Mesiras da segirezza
 
-Art. 58
-Art. 59
-
 F. Responsabladad per clavs criptograficas
-
-Art. 59a
-
 G. Surannaziun
 H. Responsabladad da funcziunaris e d’emploiads publics
 
+Art. 58
+Art. 59
+
+Art. 59a
 Art. 60
 Art. 61
 
@@ -30453,11 +30483,6 @@ II. Pajament d’in nundebit
 
 Art. 62
 Art. 63
-449
-
-220
-
-Dretg d’obligaziuns
 
 B. Dimensiun da la restituziun
 I. Obligaziun da la persuna enritgida
@@ -30483,6 +30508,17 @@ II. Object da l’adempliment
 4. Obligaziun alternativa
 5. Tschains
 
+452
+
+Art. 68
+Art. 69
+Art. 70
+Art. 71
+Art. 72
+Art. 73
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
 B. Lieu da l’adempliment
 C. Temp da l’adempliment
 I. Obligaziun senza termin
@@ -30497,12 +30533,7 @@ VI. En cas da contracts bilaterals
 1. Moda da l’adempliment
 2. Insolvenza d’ina partida
 
-Art. 68
-Art. 69
-Art. 70
-Art. 71
-Art. 72
-Art. 73
+220
 
 Art. 74
 Art. 75
@@ -30522,23 +30553,15 @@ II. Imputaziun
 2. En cas da plirs debits
 a. Tenor la decleraziun dal debitur u dal creditur
 b. Tenor la lescha
-
-450
-
-Art. 84
-Art. 85
-Art. 86
-Art. 87
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 III. Quittanza e restituziun dal certificat da debit
 1. Dretg dal debitur
 2. Effect
 3. Nunpussaivladad da la restituziun
 
+Art. 84
+Art. 85
+Art. 86
+Art. 87
 Art. 88
 Art. 89
 Art. 90
@@ -30562,6 +30585,12 @@ Art. 94
 Art. 95
 
 Art. 96
+
+453
+
+220
+
+Dretg d’obligaziuns
 
 Segund chapitel: Las consequenzas, sche las obligaziuns
 na vegnan betg ademplidas
@@ -30593,6 +30622,14 @@ a. Cun fixar in termin
 b. Senza fixar in termin
 c. Effect da la retratga
 
+Terz chapitel:
+Effects da las obligaziuns vers terzas persunas
+A. Cuntentada d’ina terza persuna
+B. Contract sin donn e cust d’ina terza persuna
+C. Contract a favur d’ina terza persuna
+I. En general
+II. En cas d’ina assicuranza da responsabladad
+
 Art. 102
 Art. 103
 Art. 104
@@ -30601,20 +30638,6 @@ Art. 106
 Art. 107
 Art. 108
 Art. 109
-
-451
-
-220
-
-Dretg d’obligaziuns
-
-Terz chapitel:
-Effects da las obligaziuns vers terzas persunas
-A. Cuntentada d’ina terza persuna
-B. Contract sin donn e cust d’ina terza persuna
-C. Contract a favur d’ina terza persuna
-I. En general
-II. En cas d’ina assicuranza da responsabladad
 
 Art. 110
 Art. 111
@@ -30629,8 +30652,24 @@ I. En general
 II. Conto current
 
 D. Reuniun
+454
+
+Art. 114
+Art. 115
+Art. 116
+Art. 117
+
+Art. 118
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 E. Nunpussaivladad d’ademplir ina prestaziun
 F. Scuntrada
+
+Art. 119
+
 I. Premissa
 1. En general
 2. En cas da garanzia
@@ -30639,14 +30678,6 @@ I. Premissa
 II. Effect da la scuntrada
 III. Cas d’exclusiun
 IV. Renunzia
-
-Art. 114
-Art. 115
-Art. 116
-Art. 117
-
-Art. 118
-Art. 119
 
 Art. 120
 Art. 121
@@ -30667,20 +30698,6 @@ b. En cas da prestaziuns periodicas
 5. Calculaziun dals termins
 II. Effect per ils dretgs accessorics
 III. Impediment e suspensiun da la surannaziun
-
-452
-
-Art. 127
-Art. 128
-Art. 129
-Art. 130
-Art. 131
-Art. 132
-Art. 133
-Art. 134
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
 IV. Interrupziun da la surannaziun
 1. Motivs da l’interrupziun
 2. Effect d’interrupziun tranter cunobligads
@@ -30692,8 +30709,14 @@ VI. Surannaziun en cas da dretg da pegn movibel
 VII. Renunzia a la surannaziun
 VIII. Far valair la surannaziun
 
-220
-
+Art. 127
+Art. 128
+Art. 129
+Art. 130
+Art. 131
+Art. 132
+Art. 133
+Art. 134
 Art. 135
 Art. 136
 Art. 137
@@ -30707,6 +30730,15 @@ Quart titel: Relaziuns spezialas tar obligaziuns
 Emprim chapitel: La solidaritad
 A. Debit solidaric
 I. Origin
+
+Art. 143
+
+455
+
+220
+
+Dretg d’obligaziuns
+
 II. Relaziun tranter debitur e creditur
 1. Effect
 a. Responsabladad dals debiturs
@@ -30718,8 +30750,6 @@ III. Relaziun tranter ils debiturs solidarics
 2. Transiziun dals dretgs dals crediturs
 
 B. Pretensiun solidarica
-
-Art. 143
 
 Art. 144
 Art. 145
@@ -30753,12 +30783,6 @@ Art. 155
 Art. 156
 Art. 157
 
-453
-
-220
-
-Dretg d’obligaziuns
-
 Terz chapitel: Cauziun e chaparra penala. Deducziuns
 dal salari. Chasti convenziunal
 A. Cauziun e chaparra penala
@@ -30784,6 +30808,12 @@ A. Cessiun da pretensiuns
 I. Premissas
 1. Cessiun voluntara
 a. Admissibladad
+456
+
+Art. 164
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
 b. Furma dal contract
 2. Transferiment pervia d’ina lescha e pervia d’ina sentenzia
 giudiziala
@@ -30800,7 +30830,7 @@ b. En cas d’ina cessiun per dar en pajament la pretensiun
 c. Dimensiun da la responsabladad
 III. Disposiziuns spezialas
 
-Art. 164
+220
 Art. 165
 Art. 166
 
@@ -30818,15 +30848,6 @@ I. Debitur e surpigliader dal debit
 II. Contract cun il creditur
 1. Offerta ed acceptaziun
 2. Scadenza da l’offerta
-
-454
-
-Art. 175
-Art. 176
-Art. 177
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
 III. Effect da la midada dal debitur
 1. Dretgs accessorics
 2. Objecziuns
@@ -30835,8 +30856,9 @@ V. Surpigliada d’ina facultad u d’ina fatschenta
 VI. …
 VII. Partiziun d’ierta ed alienaziun da bains immobigliars
 
-220
-
+Art. 175
+Art. 176
+Art. 177
 Art. 178
 Art. 179
 Art. 180
@@ -30851,8 +30873,21 @@ Emprim chapitel: Disposiziuns generalas
 A. Dretgs ed obligaziuns en general
 B. Profit e privel
 C. Resalva da la legislaziun chantunala
+
+Art. 184
+Art. 185
+Art. 186
+
 Segund chapitel: La cumpra da bains movibels
 A. Object
+
+Art. 187
+457
+
+220
+
+Dretg d’obligaziuns
+
 B. Obligaziuns dal vendider
 I. Surdada
 1. Custs da la surdada
@@ -30871,29 +30906,6 @@ decisiun giudiziala
 a. En cas d’ina privaziun totala
 b. En cas d’ina privaziun parziala
 c. En cas da bains culturals
-
-Art. 184
-Art. 185
-Art. 186
-Art. 187
-
-Art. 188
-Art. 189
-Art. 190
-Art. 191
-Art. 192
-Art. 193
-Art. 194
-Art. 195
-Art. 196
-Art. 196a
-
-455
-
-220
-
-Dretg d’obligaziuns
-
 III. Garanzia pervia da mancanzas da la chaussa
 1. Object da la garanzia
 a. En general
@@ -30915,6 +30927,19 @@ a. En general
 b. En cas d’ina vendita da pliras chaussas
 9. Surannaziun
 
+458
+
+Art. 188
+Art. 189
+Art. 190
+Art. 191
+Art. 192
+Art. 193
+Art. 194
+Art. 195
+Art. 196
+Art. 196a
+
 Art. 197
 Art. 198
 Art. 199
@@ -30930,6 +30955,10 @@ Art. 208
 Art. 209
 Art. 210
 
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 C. Obligaziuns dal cumprader
 I. Pajar il pretsch e surpigliar la chaussa
 II. Fixar il pretsch da cumpra
@@ -30938,6 +30967,9 @@ IV. Retard dal cumprader
 1. Dretg dal vendider da sa retrair
 2. Indemnisaziun e calculaziun dal donn
 
+Art. 211
+Art. 212
+Art. 213
 Art. 214
 Art. 215
 
@@ -30961,33 +30993,12 @@ Art. 216e
 
 B. Cumpra cun cundiziuns e resalva da la proprietad
 C. Bains immobigliars agriculs
-456
-
-Art. 211
-Art. 212
-Art. 213
-
-Art. 217
-Art. 218
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 D. Garanzia
 E. Profit e privel
 F. Renviament a la cumpra da bains movibels
-
-Art. 219
-Art. 220
-Art. 221
-
 Quart chapitel: Geners spezials da la cumpra
 A. Cumpra tenor muster
 B. Cumpra sin emprova u sin examinaziun
-
-Art. 222
-
 I. Noziun
 II. Examinaziun tar il vendider
 III. Examinaziun tar il cumprader
@@ -31001,14 +31012,13 @@ III. Co che l’offerent è lià
 1. En general
 2. Tar bains immobigliars
 IV. Pajament en daner blut
-V. Garanzia
-VI. Transiziun da la proprietad
-VII. Prescripziuns chantunalas
 
-Tschintgavel chapitel: Il contract da barat
-A. Renviament a la cumpra
-B. Garanzia
-
+Art. 217
+Art. 218
+Art. 219
+Art. 220
+Art. 221
+Art. 222
 Art. 223
 Art. 224
 Art. 225
@@ -31020,6 +31030,21 @@ Art. 230
 Art. 231
 Art. 232
 Art. 233
+
+459
+
+220
+
+Dretg d’obligaziuns
+
+V. Garanzia
+VI. Transiziun da la proprietad
+VII. Prescripziuns chantunalas
+
+Tschintgavel chapitel: Il contract da barat
+A. Renviament a la cumpra
+B. Garanzia
+
 Art. 234
 Art. 235
 Art. 236
@@ -31048,17 +31073,10 @@ Art. 244
 
 D. Cundiziuns e pretensiuns
 I. En general
-
-Art. 245
-457
-
-220
-
-Dretg d’obligaziuns
-
 II. Execuziun da las cundiziuns
 III. Cunvegna concernent il return
 
+Art. 245
 Art. 246
 Art. 247
 
@@ -31085,17 +31103,22 @@ II. Champ d’applicaziun
 1. Localitads d’abitar e da fatschenta
 2. Disposiziuns davart la protecziun cunter tschains da locaziun abusivs
 
+B. Fatschentas cumbinadas
+C. Durada da la relaziun da locaziun
+460
+
 Art. 253
 Art. 253a
 Art. 253b
 
-B. Fatschentas cumbinadas
-C. Durada da la relaziun da locaziun
-D. Obligaziuns dal locatur
-
 Art. 254
 Art. 255
 
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
+D. Obligaziuns dal locatur
 I. En general
 II. Obligaziun da dar infurmaziuns
 III. Taxas e grevezzas
@@ -31119,24 +31142,6 @@ V. Obligaziun da tolerar
 
 F. Nunadempliment u adempliment manglus dal contract
 tar la surdada da la chaussa
-458
-
-Art. 257
-Art. 257a
-Art. 257b
-Art. 257c
-Art. 257d
-Art. 257e
-Art. 257f
-Art. 257g
-Art. 257h
-
-Art. 258
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 G. Mancanzas durant la locaziun
 I. Obligaziuns dal locatari da far pitschnas lavurs da nettegiament e da reparatura
 II. Dretgs dal locatari
@@ -31151,6 +31156,18 @@ b. Excepziun
 a. Princip
 b. Restituziun dals tschains da locaziun depositads
 c. Procedura
+
+Art. 257
+Art. 257a
+Art. 257b
+Art. 257c
+Art. 257d
+Art. 257e
+Art. 257f
+Art. 257g
+Art. 257h
+
+Art. 258
 
 Art. 259
 Art. 259a
@@ -31172,24 +31189,22 @@ Art. 260a
 
 J. Midada dal proprietari
 I. Alienaziun da la chaussa
-II. Concessiun da dretgs reals limitads
-III. Prenotaziun en il register funsil
 
 Art. 261
-Art. 261a
-Art. 261b
+461
+
+220
+
+Dretg d’obligaziuns
+
+II. Concessiun da dretgs reals limitads
+III. Prenotaziun en il register funsil
 
 K. Sutlocaziun
 L. Transferiment da la locaziun ad ina terza persuna
 M. Restituziun anticipada da la chaussa
 N. Scuntrada
 O. Terminaziun da la relaziun da locaziun
-
-Art. 262
-Art. 263
-Art. 264
-Art. 265
-
 I. Scadenza da la durada fixada
 II. Termins da desditga
 1. En general
@@ -31200,22 +31215,6 @@ II. Termins da desditga
 6. Chaussas moviblas
 III. Desditga extraordinaria
 1. Per motivs impurtants
-
-Art. 266
-Art. 266a
-Art. 266b
-Art. 266c
-Art. 266d
-Art. 266e
-Art. 266f
-Art. 266g
-
-459
-
-220
-
-Dretg d’obligaziuns
-
 2. Concurs dal locatari
 3. Mort dal locatari
 4. Chaussas moviblas
@@ -31227,6 +31226,21 @@ a. Desditga tras il locatari
 b. Desditga tras il locatur
 3. Desditga nunvalaivla
 
+Art. 261a
+Art. 261b
+
+Art. 262
+Art. 263
+Art. 264
+Art. 265
+Art. 266
+Art. 266a
+Art. 266b
+Art. 266c
+Art. 266d
+Art. 266e
+Art. 266f
+Art. 266g
 Art. 266h
 Art. 266i
 Art. 266k
@@ -31248,9 +31262,15 @@ I. Dimensiun
 II. Chaussas da terzas persunas
 III. Far valair il dretg
 
+462
+
 Art. 268
 Art. 268a
 Art. 268b
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
 
 Segund chapitel: Protecziun cunter tschains da locaziun
 abusivs e cunter autras pretensiuns abusivas dal locatur
@@ -31273,7 +31293,8 @@ d’autras midadas unilateralas dal contract
 III. Contestaziun da tschains da locaziun indexads
 IV. Contestaziun da tschains da locaziun graduads
 
-460
+F. Valaivladad dal contract da locaziun durant la
+procedura da contestaziun
 
 Art. 269
 Art. 269a
@@ -31287,13 +31308,6 @@ Art. 270a
 Art. 270b
 Art. 270c
 Art. 270d
-
-220
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-F. Valaivladad dal contract da locaziun durant la
-procedura da contestaziun
 
 Art. 270e
 
@@ -31317,7 +31331,6 @@ C. Termins e proceduras
 D. Abitaziun da la famiglia
 E. Sutlocaziun
 F. Disposiziuns stringentas
-Quart chapitel: ...
 
 Art. 272
 Art. 272a
@@ -31329,6 +31342,15 @@ Art. 273
 Art. 273a
 Art. 273b
 Art. 273c
+
+463
+
+220
+
+Dretg d’obligaziuns
+
+Quart chapitel: ...
+
 Art. 274‒274g
 
 Otgavel titelbis: La fittanza
@@ -31362,17 +31384,6 @@ I. Pajar il tschains da fittanza ed ils custs accessorics
 II. Quità, resguard vers vischins e mantegniment
 1. Quità e resguard vers vischins
 2. Mantegniment ordinari
-
-Art. 281
-Art. 282
-Art. 283
-Art. 284
-461
-
-220
-
-Dretg d’obligaziuns
-
 3. Violaziun da las obligaziuns
 III. Obligaziun d’annunzia
 IV. Obligaziun da tolerar
@@ -31391,13 +31402,13 @@ L. Scuntrada
 M. Terminaziun da la relaziun da fittanza
 I. Scadenza da la durada fixada
 II. Termins da desditga
-III. Terminaziun extraordinaria
-1. Per motivs impurtants
-2. Concurs dal fittadin
-3. Mort dal fittadin
-IV. Furma da la desditga en cas da localitads d’abitar e da
-fatschenta
 
+464
+
+Art. 281
+Art. 282
+Art. 283
+Art. 284
 Art. 285
 Art. 286
 Art. 287
@@ -31413,6 +31424,18 @@ Art. 293
 Art. 294
 Art. 295
 Art. 296
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+III. Terminaziun extraordinaria
+1. Per motivs impurtants
+2. Concurs dal fittadin
+3. Mort dal fittadin
+IV. Furma da la desditga en cas da localitads d’abitar e da
+fatschenta
+
+220
+
 Art. 297
 Art. 297a
 Art. 297b
@@ -31439,17 +31462,11 @@ I. Dretgs ed obligaziuns dal fittadin
 II. Responsabladad
 III. Desditga
 
-462
-
 Art. 300
 Art. 301
 Art. 302
 Art. 303
 Art. 304
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 Novavel titel: L’emprest
 Emprim chapitel: L’emprest per il diever
@@ -31485,14 +31502,21 @@ I. Tschains
 1. Tschainsaziun
 2. Prescripziuns concernent ils tschains
 II. Surannaziun dal dretg da la consegna e da l’acceptaziun
+
+Art. 313
+Art. 314
+Art. 315
+465
+
+220
+
+Dretg d’obligaziuns
+
 III. Insolvenza da l’emprestant
 
 C. Consegna da vaglias e da rauba empè da daners
 D. Temp dal rembursament
 
-Art. 313
-Art. 314
-Art. 315
 Art. 316
 
 Art. 317
@@ -31522,12 +31546,6 @@ Art. 321c
 Art. 321d
 Art. 321e
 
-463
-
-220
-
-Dretg d’obligaziuns
-
 C. Obligaziuns dal patrun
 I. Salari
 1. Gener ed autezza en general
@@ -31549,6 +31567,26 @@ IV. Cessiun ed impegnaziun da pretensiuns da salari
 V. Lavur en accord
 1. Assegnaziun da lavur
 2. Salari
+
+466
+
+Art. 322
+Art. 322a
+Art. 322b
+Art. 322c
+Art. 322d
+Art. 323
+Art. 323a
+Art. 323b
+Art. 324
+Art. 324a
+Art. 324b
+Art. 325
+Art. 326
+Art. 326a
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
 VI. Utensils da lavur, material ed expensas
 1. Utensils da lavur e material
 2. Expensas
@@ -31567,22 +31605,15 @@ a. Durada
 b. Reducziun
 c. Coerenza e data
 d. Salari
-464
+3. Congedi per la lavur cun giuvenils ordaifer la scola
+4. Congedi da maternitad
+IX. Ulteriuras obligaziuns
+1. Cauziun
+2. Attestat
+3. Obligaziun da dar infurmaziuns
 
-Art. 322
-Art. 322a
-Art. 322b
-Art. 322c
-Art. 322d
-Art. 323
-Art. 323a
-Art. 323b
-Art. 324
-Art. 324a
-Art. 324b
-Art. 325
-Art. 326
-Art. 326a
+220
+
 Art. 327
 Art. 327a
 Art. 327b
@@ -31596,17 +31627,6 @@ Art. 329a
 Art. 329b
 Art. 329c
 Art. 329d
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-3. Congedi per la lavur cun giuvenils ordaifer la scola
-4. Congedi da maternitad
-IX. Ulteriuras obligaziuns
-1. Cauziun
-2. Attestat
-3. Obligaziun da dar infurmaziuns
-
-220
 Art. 329e
 Art. 329f
 Art. 330
@@ -31640,10 +31660,18 @@ Art. 332a
 
 F. Transferiment da la relaziun da lavur
 1. Effects
+
+Art. 333
+
+467
+
+220
+
+Dretg d’obligaziuns
+
 2. Consultaziun da la represchentanza dals lavurants
 3. Transferiment dal manaschi en cas d’insolvenza
 
-Art. 333
 Art. 333a
 Art. 333b
 
@@ -31663,24 +31691,6 @@ IIbis. Relaschada en massa
 5. Plan social
 a. Noziun e princips
 b. Obligaziun da manar tractativas
-
-Art. 334
-Art. 335
-Art. 335a
-Art. 335b
-Art. 335c
-Art. 335d
-Art. 335e
-Art. 335f
-Art. 335g
-Art. 335h
-Art. 335i
-465
-
-220
-
-Dretg d’obligaziuns
-
 c. Fixaziun tras ina dretgira da cumpromiss
 d. Durant ina procedura da concurs u d’accumodament
 III. Protecziun cunter la desditga
@@ -31700,6 +31710,37 @@ a. En cas da schliaziun giustifitgada
 b. En cas da relaschada nungiustifitgada
 c. Betg cumparair a la lavur u bandunar la lavur senza
 motivs giustifitgads
+
+468
+
+Art. 334
+Art. 335
+Art. 335a
+Art. 335b
+Art. 335c
+Art. 335d
+Art. 335e
+Art. 335f
+Art. 335g
+Art. 335h
+Art. 335i
+Art. 335j
+Art. 335k
+
+Art. 336
+Art. 336a
+Art. 336b
+Art. 336c
+Art. 336d
+
+Art. 337
+Art. 337a
+Art. 337b
+Art. 337c
+Art. 337d
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
 V. Mort dal lavurant u dal patrun
 1. Mort dal lavurant
 2. Mort dal patrun
@@ -31720,22 +31761,8 @@ H. Nunpussaivladad da renunziar a la surannaziun
 I. Resalva dal dretg public e ses effects sin il dretg civil
 Abolì
 
-466
+220
 
-Art. 335j
-Art. 335k
-
-Art. 336
-Art. 336a
-Art. 336b
-Art. 336c
-Art. 336d
-
-Art. 337
-Art. 337a
-Art. 337b
-Art. 337c
-Art. 337d
 Art. 338
 Art. 338a
 Art. 339
@@ -31751,10 +31778,6 @@ Art. 340c
 Art. 341
 Art. 342
 Art. 343
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 Segund chapitel: Ils contracts individuals spezials da
 lavur
@@ -31782,6 +31805,16 @@ commerzi
 I. Noziun e furmaziun
 1. Noziun
 2. Furmaziun e cuntegn
+
+Art. 347
+Art. 347a
+
+469
+
+220
+
+Dretg d’obligaziuns
+
 II. Obligaziuns e plainpudairs dal viagiatur da commerzi
 1. Obligaziuns spezialas
 2. Delcredere
@@ -31798,8 +31831,6 @@ IV. Fin dal contract
 1. Desditga speziala
 2. Consequenzas spezialas
 
-Art. 347
-Art. 347a
 Art. 348
 Art. 348a
 Art. 348b
@@ -31816,16 +31847,6 @@ C. Il contract da lavur a chasa
 I. Noziun e furmaziun
 1. Noziun
 2. Communicaziun da las cundiziuns da lavur
-
-Art. 351
-Art. 351a
-
-467
-
-220
-
-Dretg d’obligaziuns
-
 II. Obligaziuns spezialas dal lavurant
 1. Execuziun da la lavur
 2. Material ed utensils da lavur
@@ -31836,6 +31857,8 @@ a. Pajament dal salari
 b. En cas d’impediment da lavurar
 IV. Fin dal contract
 
+Art. 351
+Art. 351a
 Art. 352
 Art. 352a
 Art. 353
@@ -31854,6 +31877,16 @@ I. Noziun, cuntegn, furma e durada
 2. Libertad da s’unir ad in’organisaziun e da pratitgar
 la professiun
 3. Participaziun
+470
+
+Art. 356
+Art. 356a
+Art. 356b
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 4. Furma e durada
 II. Effects
 1. Per ils patruns e per ils lavurants participads
@@ -31861,9 +31894,6 @@ II. Effects
 3. Execuziun communabla
 III. Relaziun cun il dretg stringent
 
-Art. 356
-Art. 356a
-Art. 356b
 Art. 356c
 Art. 357
 Art. 357a
@@ -31882,7 +31912,11 @@ IV. Salaris minimals
 5. Dretg da las federaziuns da purtar plant
 6. Communicaziun
 
-468
+Quart chapitel: Prescripziuns stringentas
+A. Nunpussaivladad da midar las disposiziuns a disfavur
+dal lavurant e dal patrun
+B. Nunpussaivladad da midar las disposiziuns a disfavur
+dal lavurant
 
 Art. 359
 Art. 359a
@@ -31893,16 +31927,6 @@ Art. 360c
 Art. 360d
 Art. 360e
 Art. 360f
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-Quart chapitel: Prescripziuns stringentas
-A. Nunpussaivladad da midar las disposiziuns a disfavur
-dal lavurant e dal patrun
-B. Nunpussaivladad da midar las disposiziuns a disfavur
-dal lavurant
-
-220
 
 Art. 361
 Art. 362
@@ -31921,11 +31945,6 @@ b. Dretgs da l’empustader en cas da mancanzas
 c. Responsabladad da l’empustader
 d. Approvaziun da l’ovra
 e. Surannaziun
-II. Obligaziuns da l’empustader
-1. Scadenza da la bunificaziun
-2. Autezza da la bunificaziun
-a. Surpigliada pauschala
-b. Fixaziun tenor la valur da la lavur
 
 Art. 363
 
@@ -31937,6 +31956,19 @@ Art. 368
 Art. 369
 Art. 370
 Art. 371
+
+471
+
+220
+
+Dretg d’obligaziuns
+
+II. Obligaziuns da l’empustader
+1. Scadenza da la bunificaziun
+2. Autezza da la bunificaziun
+a. Surpigliada pauschala
+b. Fixaziun tenor la valur da la lavur
+
 Art. 372
 Art. 373
 Art. 374
@@ -31961,17 +31993,6 @@ B. Effects
 I. Transferiment e garanzia dal dretg d’autur
 II. Dretg da disponer da l’autur
 III. Disposiziuns davart las ediziuns
-
-Art. 380
-Art. 381
-Art. 382
-Art. 383
-469
-
-220
-
-Dretg d’obligaziuns
-
 IV. Reproducziun e vendita
 V. Meglieraziuns e rectificaziuns
 VI. Ediziuns cumplettas ed ediziuns singulas
@@ -31980,6 +32001,10 @@ VIII. Onurari da l’autur
 1. Autezza da l’onurari
 2. Scadenza, rendaquint ed exemplars gratuits
 
+Art. 380
+Art. 381
+Art. 382
+Art. 383
 Art. 384
 Art. 385
 Art. 386
@@ -32006,6 +32031,14 @@ A. Noziun
 B. Furmaziun dal contract
 C. Effects
 I. Dimensiun dal mandat
+472
+
+Art. 394
+Art. 395
+Art. 396
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
 II. Obligaziun dal mandatari
 1. Execuziun tenor las prescripziuns
 1bis. Obligaziun d’annunzia
@@ -32017,9 +32050,8 @@ b. En cas da transferiment ad ina terza persuna
 III. Obligaziuns dal mandant
 IV. Responsabladad da pliras persunas
 
-Art. 394
-Art. 395
-Art. 396
+220
+
 Art. 397
 Art. 397a
 Art. 398
@@ -32038,7 +32070,8 @@ II. Effect da l’extincziun
 Emprim chapitelbis: Mandat per l’intermediaziun da
 maridaglias u da partenadis
 A. Noziun e dretg applitgabel
-470
+B. Intermediaziun da persunas da l’exteriur u a persunas
+da l’exteriur
 
 Art. 404
 Art. 405
@@ -32046,12 +32079,6 @@ Art. 406
 
 Art. 406a
 
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
-B. Intermediaziun da persunas da l’exteriur u a persunas
-da l’exteriur
 I. Custs dal viadi da return
 II. Obligaziun da dumandar ina permissiun
 
@@ -32078,31 +32105,36 @@ II. Inabilitad da la terza persuna da far in contract
 III. Prorogaziun arbitrara
 IV. Relaziun tranter il mandant e la terza persuna
 
+Terz chapitel: Il contract d’intermediaziun
+A. Noziun e furma
+
 Art. 407
 Art. 408
 Art. 409
 Art. 410
 Art. 411
 
-Terz chapitel: Il contract d’intermediaziun
-A. Noziun e furma
-B. Salari da l’intermediatur
-
 Art. 412
+473
 
+220
+
+Dretg d’obligaziuns
+
+B. Salari da l’intermediatur
 I. Furmaziun
 II. Fixaziun
 III. Perdita dal dretg da survegnir in salari
 IV. …
 V. Reducziun
 
+C. Resalva dal dretg chantunal
+
 Art. 413
 Art. 414
 Art. 415
 Art. 416
 Art. 417
-
-C. Resalva dal dretg chantunal
 
 Art. 418
 
@@ -32121,18 +32153,6 @@ II. Obligaziun da discreziun e scumond da far concurrenza
 C. Autorisaziun da represchentanza
 D. Obligaziuns dal mandant
 I. En general
-
-Art. 418c
-Art. 418d
-
-Art. 418e
-Art. 418f
-471
-
-220
-
-Dretg d’obligaziuns
-
 II. Provisiun
 1. Provisiun per l’intermediaziun e per la conclusiun
 A. Dimensiun e furmaziun
@@ -32143,6 +32163,12 @@ d. Rendaquint
 III. Impediment da lavurar
 IV. Custs ed expensas
 V. Dretg da retenziun
+
+Art. 418c
+Art. 418d
+
+Art. 418e
+Art. 418f
 
 Art. 418g
 Art. 418h
@@ -32163,6 +32189,7 @@ IV. Dretgs da l’agent
 1. Provisiun
 2. Indemnisaziun per la clientella
 V. Obligaziuns da restituziun
+474
 
 Art. 418p
 Art. 418q
@@ -32171,6 +32198,10 @@ Art. 418s
 Art. 418t
 Art. 418u
 Art. 418v
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
 
 Quattordeschavel titel: La gestiun senza mandat
 A. Posiziun da l’administratur
@@ -32199,15 +32230,6 @@ II. Obligaziuns dal cumissiunari
 1. Obligaziun d’annunzia, assicuranza
 2. Tractament da la rauba en cumissiun
 3. Tariffa da pretsch dal committent
-472
-
-Art. 425
-Art. 426
-Art. 427
-Art. 428
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
 4. Concessiun da pajaments anticipads e da credits a terzas
 persunas
 5. Delcredere
@@ -32226,8 +32248,10 @@ c. Scrudada da la surpigliada
 
 B. Contract da spediziun
 
-220
-
+Art. 425
+Art. 426
+Art. 427
+Art. 428
 Art. 429
 Art. 430
 Art. 431
@@ -32244,6 +32268,15 @@ Art. 439
 
 Sedeschavel titel: Il contract da transport
 A. Noziun
+
+Art. 440
+
+475
+
+220
+
+Dretg d’obligaziuns
+
 B. Effects
 I. Posiziun dal speditur
 1. Indicaziuns necessarias
@@ -32265,7 +32298,9 @@ c. Responsabladad per il transportader intermediar da rauba
 6. Procedura
 7. Surannaziun dals plants d’indemnisaziun
 
-Art. 440
+C. Instituziuns da transport concessiunadas e statalas
+D. Cooperaziun d’ina instituziun da transport publica
+E. Responsabladad dal speditur
 
 Art. 441
 Art. 442
@@ -32282,15 +32317,6 @@ Art. 451
 Art. 452
 Art. 453
 Art. 454
-473
-
-220
-
-Dretg d’obligaziuns
-
-C. Instituziuns da transport concessiunadas e statalas
-D. Cooperaziun d’ina instituziun da transport publica
-E. Responsabladad dal speditur
 
 Art. 455
 Art. 456
@@ -32310,6 +32336,8 @@ D. Scumond da concurrenza
 E. Extincziun da la procura e dals auters mandats
 commerzials
 
+476
+
 Art. 458
 Art. 459
 Art. 460
@@ -32319,6 +32347,10 @@ Art. 462
 Art. 463
 Art. 464
 Art. 465
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
 
 Deschdotgavel titel: L’assegnaziun
 A. Noziun
@@ -32351,26 +32383,9 @@ III. Obligaziuns dal conservader
 a. Dretg dal depositur
 b. Dretgs dal conservader
 c. Lieu da la restituziun
-474
-
-Art. 472
-Art. 473
-Art. 474
-Art. 475
-Art. 476
-Art. 477
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 3. Responsabladad da plirs conservaturs
 4. Pretensiuns da proprietad da terzas persunas
 IV. Sequester
-
-Art. 478
-Art. 479
-Art. 480
 
 B. Il deposit da chaussas remplazzablas
 C. Magasin da deposit
@@ -32379,6 +32394,16 @@ II. Obligaziun da conservaziun dal possessur d’in magasin
 III. Maschaida da la rauba
 IV. Dretg dal possessur d’in magasin
 V. Restituziun da la rauba
+
+Art. 472
+Art. 473
+Art. 474
+Art. 475
+Art. 476
+Art. 477
+Art. 478
+Art. 479
+Art. 480
 
 Art. 481
 Art. 482
@@ -32400,6 +32425,11 @@ Art. 488
 Art. 489
 Art. 490
 Art. 491
+477
+
+220
+
+Dretg d’obligaziuns
 
 Ventgavel titel: La garanzia
 A. Premissas
@@ -32426,6 +32456,13 @@ d. Objecziuns
 e. Obligaziun dal creditur d’avair quità e da consegnar
 ils documents
 f. Obligaziun dal creditur d’acceptar il pajament
+g. Obligaziun dal creditur da communitgar e d’annunziar
+al garant, sch’il debitur ha fatg concurs e sch’i dat ina procedura da relasch cunter el
+2. Relaziun tranter il garant ed il debitur principal
+a. Dretg da pretender segirezza e deliberaziun
+b. Dretg dal garant da prender regress
+aa. En general
+bb. Obligaziun d’annunzia dal garant
 
 Art. 495
 Art. 496
@@ -32438,19 +32475,6 @@ Art. 501
 Art. 502
 Art. 503
 Art. 504
-475
-
-220
-
-Dretg d’obligaziuns
-
-g. Obligaziun dal creditur da communitgar e d’annunziar
-al garant, sch’il debitur ha fatg concurs e sch’i dat ina procedura da relasch cunter el
-2. Relaziun tranter il garant ed il debitur principal
-a. Dretg da pretender segirezza e deliberaziun
-b. Dretg dal garant da prender regress
-aa. En general
-bb. Obligaziun d’annunzia dal garant
 
 Art. 505
 Art. 506
@@ -32472,12 +32496,19 @@ Ventginavel titel: Gieu e scumessa
 A. Pretensiuns senza dretg da purtar plant
 B. Renconuschientscha da debits e pajament voluntar
 C. Lottarias u trair la sort
-D. Gieu en bancas da gieu, emprests da daners da bancas
-da gieu
+478
 
 Art. 513
 Art. 514
 Art. 515
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+D. Gieu en bancas da gieu, emprests da daners da bancas
+da gieu
+
+220
+
 Art. 515a
 
 Ventgadusavel titel:
@@ -32504,17 +32535,6 @@ II. Furmaziun
 2. Garanzia
 III. Cuntegn
 IV. Contestaziun e reducziun
-
-476
-
-Art. 521
-Art. 522
-Art. 523
-Art. 524
-Art. 525
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
 V. Aboliziun
 1. Desditga
 2. Aboliziun unilaterala
@@ -32522,8 +32542,11 @@ V. Aboliziun
 VI. Intransferibilitad, validaziun da pretensiuns en cas da
 concurs e da sequestraziun
 
-220
-
+Art. 521
+Art. 522
+Art. 523
+Art. 524
+Art. 525
 Art. 526
 Art. 527
 Art. 528
@@ -32541,14 +32564,6 @@ IV. Gestiun
 V. Responsabladad tranter sai
 1. Scumond da concurrenza
 2. Expensas, obligaziuns e prestaziuns dals associads
-3. Mesira dal quità duaivel
-VI. Retratga e restricziun da la gestiun
-VII. Associads ch’èn autorisads e che n’èn betg autorisads
-d’ademplir la gestiun
-1. En general
-2. Invista da las fatschentas da la societad
-VIII. Admissiun da novs associads e participaziun da terzas
-persunas
 
 Art. 530
 Art. 531
@@ -32558,6 +32573,21 @@ Art. 534
 Art. 535
 Art. 536
 Art. 537
+479
+
+220
+
+Dretg d’obligaziuns
+
+3. Mesira dal quità duaivel
+VI. Retratga e restricziun da la gestiun
+VII. Associads ch’èn autorisads e che n’èn betg autorisads
+d’ademplir la gestiun
+1. En general
+2. Invista da las fatschentas da la societad
+VIII. Admissiun da novs associads e participaziun da terzas
+persunas
+
 Art. 538
 Art. 539
 
@@ -32581,6 +32611,7 @@ III. Liquidaziun
 1. Tractament dals apports
 2. Repartiziun dal surpli e dal deficit
 3. Proceder tar la liquidaziun
+IV. Responsabladad vers terzas persunas
 
 Art. 545
 Art. 546
@@ -32588,14 +32619,6 @@ Art. 547
 Art. 548
 Art. 549
 Art. 550
-477
-
-220
-
-Dretg d’obligaziuns
-
-IV. Responsabladad vers terzas persunas
-
 Art. 551
 
 Terza partiziun:
@@ -32613,6 +32636,21 @@ Segund chapitel: Relaziun dals associads tranter sai
 A. Libertad contractuala, renviament a la societad simpla
 B. Rendaquint
 C. Dretg sin il gudogn, sin ils tschains e sin ils onuraris
+
+480
+
+Art. 552
+Art. 553
+Art. 554
+Art. 555
+Art. 556
+
+Art. 557
+Art. 558
+Art. 559
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
 D. Perditas
 E. Scumond da concurrenza
 Terz chapitel:
@@ -32625,15 +32663,8 @@ III. Retratga
 IV. Procura e mandat commerzial
 V. Acts giuridics e responsabladad per acts illegals
 
-Art. 552
-Art. 553
-Art. 554
-Art. 555
-Art. 556
+220
 
-Art. 557
-Art. 558
-Art. 559
 Art. 560
 Art. 561
 
@@ -32645,9 +32676,6 @@ Art. 566
 Art. 567
 
 C. Posiziun dals crediturs da la societad
-
-478
-
 I. Responsabladad dals associads
 II. Responsabladad da novs associads
 III. Concurs da la societad
@@ -32664,15 +32692,11 @@ E. Cumpensaziun
 Art. 572
 Art. 573
 
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
 Quart chapitel:
 Dissoluziun da la societad ed extrada dals associads
 A. En general
 B. Desditga tras ils crediturs d’in associà
 C. Extrada d’associads
-
-220
 
 Art. 574
 Art. 575
@@ -32697,14 +32721,19 @@ B. Liquidaturs
 C. Represchentanza d’ertavels
 D. Dretgs ed obligaziuns dals liquidaturs
 E. Repartiziun provisorica
-F. Regulaziun dals quints
 
 Art. 582
 Art. 583
 Art. 584
 Art. 585
 Art. 586
+481
 
+220
+
+Dretg d’obligaziuns
+
+F. Regulaziun dals quints
 I. Bilantscha
 II. Restituziun dal chapital e repartiziun dal surpli
 
@@ -32734,17 +32763,6 @@ C. Inscripziun en il register da commerzi
 I. Lieu ed apport en natiralias
 II. Pretensiuns formalas
 
-Art. 594
-Art. 595
-Art. 596
-Art. 597
-
-479
-
-220
-
-Dretg d’obligaziuns
-
 Segund chapitel: Relaziun dals associads tranter sai
 A. Libertad contractuala. Renviament a la societad
 collectiva
@@ -32763,17 +32781,12 @@ II. Mancanza da l’inscripziun
 III. …
 IV. Extensiun da la responsabladad
 V. Reducziun da la summa commanditara
-VI. Dretg dals crediturs da purtar plant
-VII. Retratga da tschains e da gudogns
-VIII. Participaziun ad ina societad
+482
 
-E. Posiziun dals crediturs privats
-F. Cumpensaziun
-G. Concurs
-I. En general
-II. Concurs da la societad
-III. Proceder cunter l’associà cun responsabladad illimitada
-IV. Concurs dal commanditari
+Art. 594
+Art. 595
+Art. 596
+Art. 597
 
 Art. 598
 Art. 599
@@ -32788,6 +32801,22 @@ Art. 606
 Art. 607
 Art. 608
 Art. 609
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+VI. Dretg dals crediturs da purtar plant
+VII. Retratga da tschains e da gudogns
+VIII. Participaziun ad ina societad
+
+E. Posiziun dals crediturs privats
+F. Cumpensaziun
+G. Concurs
+I. En general
+II. Concurs da la societad
+III. Proceder cunter l’associà cun responsabladad illimitada
+IV. Concurs dal commanditari
+
+220
 Art. 610
 Art. 611
 Art. 612
@@ -32806,36 +32835,26 @@ Ventgasisavel titel: La societad anonima
 Emprim chapitel: Disposiziuns generalas
 A. Noziun
 B. Chapital minimal
-
-480
-
-Art. 620
-Art. 621
-
-220
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
 C. Aczias
 I. Spezias
 II. Divisiun e reuniun
 III. Import d’emissiun
 
-Art. 622
-Art. 623
-Art. 624
-
 D. Acziunaris
 E. Statuts
-
-Art. 625
-
 I. Disposiziuns prescrittas da la lescha
 II. Ulteriuras disposiziuns
 1. En general
 2. En spezial: apports en natiralias, surpigliadas da bains,
 avantatgs spezials
 
+Art. 620
+Art. 621
+Art. 622
+Art. 623
+Art. 624
+
+Art. 625
 Art. 626
 Art. 627
 Art. 628
@@ -32849,6 +32868,18 @@ III. Apports
 1. Apport minimal
 2. Prestaziun dals apports
 a. Pajaments
+
+Art. 629
+Art. 630
+Art. 631
+Art. 632
+Art. 633
+483
+
+220
+
+Dretg d’obligaziuns
+
 b. Apports en natiralias
 c. Prestaziun posteriura
 3. Controlla dals apports
@@ -32856,11 +32887,6 @@ a. Rapport da fundaziun
 b. Conferma da la controlla
 Abolì
 
-Art. 629
-Art. 630
-Art. 631
-Art. 632
-Art. 633
 Art. 634
 Art. 634a
 Art. 635
@@ -32892,11 +32918,6 @@ Art. 646
 
 Art. 647
 Art. 648–649
-481
-
-220
-
-Dretg d’obligaziuns
 
 K. Augment dal chapital d’aczias
 I. Augment dal chapital ordinari ed approvà
@@ -32918,20 +32939,7 @@ d’aczias emessas avant l’inscripziun
 II. Augment dal chapital cundiziunà
 1. Princip
 2. Limits
-3. Basa statutara
-4. Protecziun dals acziunaris
-5. Protecziun dals possessurs d’in dretg da conversiun
-u d’opziun
-6. Execuziun da l’augment dal chapital
-a. Execuziun dals dretgs; apport
-b. Conferma da la controlla
-c. Adattaziun dals statuts
-d. Inscripziun en il register da commerzi
-7. Stritgada
-III. Aczias privilegiadas
-1. Premissas
-Abolì
-2. Posiziun da las aczias privilegiadas
+484
 
 Art. 650
 Art. 651
@@ -32947,6 +32955,25 @@ Art. 652g
 Art. 652h
 Art. 653
 Art. 653a
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+3. Basa statutara
+4. Protecziun dals acziunaris
+5. Protecziun dals possessurs d’in dretg da conversiun
+u d’opziun
+6. Execuziun da l’augment dal chapital
+a. Execuziun dals dretgs; apport
+b. Conferma da la controlla
+c. Adattaziun dals statuts
+d. Inscripziun en il register da commerzi
+7. Stritgada
+III. Aczias privilegiadas
+1. Premissas
+Abolì
+2. Posiziun da las aczias privilegiadas
+
+220
 Art. 653b
 Art. 653c
 Art. 653d
@@ -32964,14 +32991,6 @@ I. Noziun; prescripziuns applitgablas
 II. Chapital da participaziun e chapital d’aczias
 III. Posiziun giuridica dal participant
 1. En general
-482
-
-Art. 656a
-Art. 656b
-Art. 656c
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
 2. Communicaziun da la convocaziun e dals conclus da la
 radunanza generala
 3. Represchentanza en il cussegl d’administraziun
@@ -32982,8 +33001,9 @@ b. Dretgs da suttascripziun
 M. Certificats da giudida
 Abolì
 
-220
-
+Art. 656a
+Art. 656b
+Art. 656c
 Art. 656d
 Art. 656e
 Art. 656f
@@ -33010,6 +33030,12 @@ Abolì
 Art. 660
 Art. 661
 Art. 662–663b
+
+485
+
+220
+
+Dretg d’obligaziuns
 
 B. Rapport da gestiun
 I. Indicaziuns supplementaras per las societads cun aczias
@@ -33050,12 +33076,6 @@ Art. 675
 Art. 676
 Art. 677
 
-483
-
-220
-
-Dretg d’obligaziuns
-
 E. Restituziun da prestaziuns
 I. En general
 II. Tantiemas en cas da concurs
@@ -33086,6 +33106,15 @@ II. Restricziun statutara
 1. Princips
 2. Aczias al num betg quotadas a la bursa
 a. Motivs per ina refusa
+
+486
+
+Art. 685
+Art. 685a
+Art. 685b
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
 b. Effect
 3. Aczias al num quotadas a la bursa
 a. Motivs per ina refusa
@@ -33098,9 +33127,7 @@ b. Stritgada
 5. Aczias al num betg pajadas entiramain
 III. Certificat provisoric
 
-Art. 685
-Art. 685a
-Art. 685b
+220
 Art. 685c
 Art. 685d
 Art. 685e
@@ -33121,18 +33148,6 @@ b. Tras in commember d’in organ da la societad
 c. Tras in depositari
 d. Communicaziun
 4. Plirs proprietaris, giudida
-484
-
-Art. 689
-Art. 689a
-Art. 689b
-Art. 689c
-Art. 689d
-Art. 689e
-Art. 690
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
 II. Participaziun nunautorisada
 III. Dretg da votar a la radunanza generala
 1. Princip
@@ -33150,9 +33165,14 @@ V. Dretg sin l’introducziun d’ina controlla speziala
 5. Rapport
 6. Deliberaziun e communicaziun
 7. Adossament dals custs
-Abolì
 
-220
+Art. 689
+Art. 689a
+Art. 689b
+Art. 689c
+Art. 689d
+Art. 689e
+Art. 690
 Art. 691
 Art. 692
 Art. 693
@@ -33167,6 +33187,15 @@ Art. 697d
 Art. 697e
 Art. 697f
 Art. 697g
+
+487
+
+220
+
+Dretg d’obligaziuns
+
+Abolì
+
 Art. 697h
 
 K. Obligaziun d’annunzia da l’acziunari
@@ -33196,20 +33225,6 @@ IV. Participaziun dals commembers dal cussegl
 d’administraziun
 V. Conclus ed elecziuns
 1. En general
-
-Art. 698
-Art. 699
-Art. 700
-Art. 701
-Art. 702
-Art. 702a
-Art. 703
-485
-
-220
-
-Dretg d’obligaziuns
-
 2. Conclus impurtants
 3. Conversiun d’aczias al num en aczias al possessur
 VI. Revocaziun dal cussegl d’administraziun e dal post da
@@ -33219,6 +33234,13 @@ VII. Contestaziun da conclus da la radunanza generala
 2. Procedura
 VIII. Nunvalaivladad
 
+Art. 698
+Art. 699
+Art. 700
+Art. 701
+Art. 702
+Art. 702a
+Art. 703
 Art. 704
 Art. 704a
 Art. 705
@@ -33229,18 +33251,25 @@ Art. 706b
 B. Il cussegl d’administraziun
 I. En general
 1. Elegibladad
-Art. 707
 Abolì
-Art. 708
 2. Represchentanza da categorias e da gruppas d’acziunaris
-Art. 709
 3. Perioda d’uffizi
-Art. 710
 Abolì
-Art. 711
 II. Organisaziun
 1. President e secretari
+488
+
+Art. 707
+Art. 708
+Art. 709
+Art. 710
+Art. 711
 Art. 712
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 2. Conclus
 Art. 713
 3. Conclus nunvalaivels
@@ -33281,13 +33310,7 @@ VII. Perdita da chapital e surdebitaziun
 Art. 725
 2. Decleraziun u suspensiun dal concurs
 Art. 725a
-486
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
 VIII. Revocaziun e suspensiun
-
-220
 Art. 726
 
 C. Il post da revisiun
@@ -33305,6 +33328,23 @@ b. Rapport da revisiun
 c. Obligaziuns d’annunzia
 IV. Revisiun limitada (review)
 1. Independenza dal post da revisiun
+
+Art. 727
+Art. 727a
+Art. 727b
+Art. 727c
+Art. 728
+Art. 728a
+Art. 728b
+Art. 728c
+Art. 729
+
+489
+
+220
+
+Dretg d’obligaziuns
+
 2. Incumbensas dal post da revisiun
 a. Object e dimensiun da la controlla
 b. Rapport da revisiun
@@ -33317,15 +33357,6 @@ V. Disposiziuns cuminaivlas
 5. Approvaziun dal quint ed utilisaziun dal gudogn
 6. Disposiziuns spezialas
 
-Art. 727
-Art. 727a
-Art. 727b
-Art. 727c
-Art. 728
-Art. 728a
-Art. 728b
-Art. 728c
-Art. 729
 Art. 729a
 Art. 729b
 Art. 729c
@@ -33352,12 +33383,6 @@ Art. 733
 Art. 734
 Art. 735
 
-487
-
-220
-
-Dretg d’obligaziuns
-
 Tschintgavel chapitel: Dissoluziun da la societad anonima
 A. Dissoluziun en general
 I. Motivs
@@ -33379,8 +33404,8 @@ III. Activitad dals liquidaturs
 3. Protecziun dals crediturs
 4. Repartiziun da la facultad
 IV. Extincziun en il register da commerzi
-V. Conservaziun dal register da las aczias, dals cudeschs da
-fatschenta e da la glista
+
+490
 
 Art. 739
 Art. 740
@@ -33390,6 +33415,14 @@ Art. 743
 Art. 744
 Art. 745
 Art. 746
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+V. Conservaziun dal register da las aczias, dals cudeschs da
+fatschenta e da la glista
+
+220
+
 Art. 747
 
 C. Dissoluziun senza liquidaziun
@@ -33430,11 +33463,6 @@ Art. 761
 Settavel chapitel:
 Participaziun da corporaziuns da dretg public
 Art. 762
-488
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 Otgavel chapitel: Instituziuns da dretg public che n’èn
 betg suttamessas a questa lescha
@@ -33458,12 +33486,20 @@ I. Nominaziun e cumpetenzas
 II. Plant da responsabladad
 
 D. Dissoluziun
-E. Desditga
 
 Art. 768
 Art. 769
 
 Art. 770
+
+491
+
+220
+
+Dretg d’obligaziuns
+
+E. Desditga
+
 Art. 771
 
 Ventgotgavel titel:
@@ -33506,12 +33542,6 @@ II. Filialas
 Art. 778
 Art. 778a
 
-489
-
-220
-
-Dretg d’obligaziuns
-
 J. Acquist da la persunalitad
 I. Termin; mancanza da premissas
 II. Obligaziuns surpigliadas avant l’inscripziun
@@ -33537,6 +33567,16 @@ II. Transferiment
 a. Furma
 b. Necessitads da consentiment
 c. Transferiment dals dretgs
+492
+
+Art. 784
+
+Art. 785
+Art. 786
+Art. 787
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
 2. Modas spezialas d’acquisiziun
 3. Fixaziun da la valur reala
 4. Giudida
@@ -33559,11 +33599,7 @@ I. Pajaments supplementars
 II. Prestaziuns accessoricas
 III. Introducziun posteriura
 
-Art. 784
-
-Art. 785
-Art. 786
-Art. 787
+220
 Art. 788
 Art. 789
 Art. 789a
@@ -33586,12 +33622,6 @@ Art. 797
 
 E. Dividendas, tschains, tantiemas
 I. Dividendas
-490
-
-Art. 798
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
 II. Tschains
 III. Tantiemas
 
@@ -33602,7 +33632,7 @@ J. Consegna dal rapport da gestiun
 K. Dretg da survegnir infurmaziuns e da prender invista
 L. Obligaziun da fidaivladad e scumond da concurrenza
 
-220
+Art. 798
 Art. 798a
 Art. 798b
 
@@ -33619,6 +33649,17 @@ I. Incumbensas
 II. Convocaziun e realisaziun
 III. Dretg da votar
 1. Fixaziun
+
+Art. 804
+Art. 805
+Art. 806
+
+493
+
+220
+
+Dretg d’obligaziuns
+
 2. Exclusiun dal dretg da votar
 3. Giudida
 IV. Dretg da veto
@@ -33628,9 +33669,6 @@ V. Deliberaziun
 3. Conclus impurtants
 VI. Contestaziun dals conclus da la radunanza dals associads
 
-Art. 804
-Art. 805
-Art. 806
 Art. 806a
 Art. 806b
 Art. 807
@@ -33668,11 +33706,6 @@ Art. 817
 Art. 818
 Art. 819
 Art. 820
-491
-
-220
-
-Dretg d’obligaziuns
 
 Quart chapitel: Dissoluziun ed extrada
 A. Dissoluziun
@@ -33704,6 +33737,11 @@ Art. 826
 
 Tschintgavel chapitel: Responsabladad
 Art. 827
+494
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
 
 Ventganovavel titel: L’associaziun
 Emprim chapitel: Noziun e constituziun
@@ -33726,7 +33764,7 @@ V. Acquist da la persunalitad giuridica
 Segund chapitel: Acquist da la commembranza
 A. Princip
 B. Decleraziun da participaziun
-492
+C. Colliaziun cun in contract d’assicuranza
 
 Art. 828
 Art. 829
@@ -33743,13 +33781,6 @@ Art. 838
 
 Art. 839
 Art. 840
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-C. Colliaziun cun in contract d’assicuranza
-
-220
-
 Art. 841
 
 Terz chapitel: Perdita da la commembranza
@@ -33779,6 +33810,16 @@ economics
 
 Art. 849
 
+Art. 848
+
+Art. 850
+
+495
+
+220
+
+Dretg d’obligaziuns
+
 F. Extrada dal successur legal
 Quart chapitel: Dretgs ed obligaziuns dals associads
 A. Cumprova da la commembranza
@@ -33800,10 +33841,6 @@ IV. Dretg vi da la facultad da l’associaziun
 1. A norma dals statuts
 2. Tenor lescha
 
-Art. 848
-
-Art. 850
-
 Art. 851
 Art. 852
 Art. 853
@@ -33819,12 +33856,6 @@ Art. 862
 Art. 863
 Art. 864
 Art. 865
-
-493
-
-220
-
-Dretg d’obligaziuns
 
 E. Obligaziuns
 I. Buna fai
@@ -33844,6 +33875,8 @@ i. Annunzia d’entradas e d’extradas a l’uffizi dal register da
 commerzi
 k. Surannaziun da la responsabladad
 
+496
+
 Art. 866
 Art. 867
 Art. 868
@@ -33857,6 +33890,10 @@ Art. 875
 Art. 876
 Art. 877
 Art. 878
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
 
 Tschintgavel chapitel: Organisaziun da l’associaziun
 A. Radunanza generala
@@ -33878,8 +33915,6 @@ IX. Contestaziun dals conclus da la radunanza generala
 X. Radunanza da delegads
 XI. Disposiziuns excepziunalas per associaziuns d’assicuranza
 
-494
-
 Art. 879
 Art. 880
 Art. 881
@@ -33895,10 +33930,6 @@ Art. 890
 Art. 891
 Art. 892
 Art. 893
-
-220
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
 
 B. Administraziun
 I. Elegibladad
@@ -33933,6 +33964,12 @@ Art. 903
 Art. 904
 Art. 905
 
+497
+
+220
+
+Dretg d’obligaziuns
+
 C. Post da revisiun
 I. En general
 II. Controlla dal register d’associads
@@ -33959,6 +33996,13 @@ vers ils crediturs
 C. Solidaritad e regress
 D. Surannaziun
 E. En cas d’associaziuns da credit e d’assicuranza
+Otgavel chapitel: Federaziuns d’associaziuns
+A. Premissas
+B. Organisaziun
+I. Radunanza da delegads
+II. Administraziun
+III. Surveglianza. Contestaziun
+IV. Exclusiun da novas obligaziuns
 
 Art. 911
 Art. 912
@@ -33970,20 +34014,6 @@ Art. 917
 Art. 918
 Art. 919
 Art. 920
-495
-
-220
-
-Dretg d’obligaziuns
-
-Otgavel chapitel: Federaziuns d’associaziuns
-A. Premissas
-B. Organisaziun
-I. Radunanza da delegads
-II. Administraziun
-III. Surveglianza. Contestaziun
-IV. Exclusiun da novas obligaziuns
-
 Art. 921
 Art. 922
 Art. 923
@@ -34000,6 +34030,13 @@ Trentavel titel: Il register da commerzi
 A. Intent ed organisaziun
 I. En general
 II. Responsabladad
+498
+
+Art. 927
+Art. 928
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
 III. Ordinaziun
 1. En general
 2. En cas da la gestiun dal register da commerzi cun agid da
@@ -34007,8 +34044,8 @@ l’informatica
 IV. Publicitad
 V. Fegl uffizial da commerzi
 
-Art. 927
-Art. 928
+220
+
 Art. 929
 Art. 929a
 Art. 930
@@ -34028,8 +34065,14 @@ VI. Extincziun
 1. Obligaziun da far l’extincziun
 2. Extincziun d’uffizi
 3. Organs ed autorisaziuns da represchentanza
-
-496
+VII. Concurs da societads commerzialas e d’associaziuns
+VIII. Obligaziuns da l’administratur dal register da commerzi
+1. Obligaziun d’examinar
+2. Admoniziun. Inscripziun d’uffizi
+3. Assegnaziun al derschader u a l’autoritad da surveglianza
+IX. Negligientscha da las prescripziuns
+1. Responsabladad per donns
+2. Multas disciplinaras
 
 Art. 931a
 Art. 932
@@ -34042,19 +34085,6 @@ Art. 937
 Art. 938
 Art. 938a
 Art. 938b
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-VII. Concurs da societads commerzialas e d’associaziuns
-VIII. Obligaziuns da l’administratur dal register da commerzi
-1. Obligaziun d’examinar
-2. Admoniziun. Inscripziun d’uffizi
-3. Assegnaziun al derschader u a l’autoritad da surveglianza
-IX. Negligientscha da las prescripziuns
-1. Responsabladad per donns
-2. Multas disciplinaras
-
-220
 Art. 939
 Art. 940
 Art. 941
@@ -34072,9 +34102,6 @@ Abolì
 III. Firmas societaras
 1. Furmaziun da la firma
 2. Exclusivitad da la firma inscritta
-IV. Filialas
-V. …
-VI. Midada dal num
 
 Art. 944
 Art. 945
@@ -34082,22 +34109,28 @@ Art. 946
 Art. 947–949
 Art. 950
 Art. 951
+499
+
+220
+
+Dretg d’obligaziuns
+
+IV. Filialas
+V. …
+VI. Midada dal num
+
+B. Obligaziun da duvrar la firma ed il num
+C. Surveglianza
+D. Resalva d’autras prescripziuns federalas
+E. Protecziun da la firma
+
 Art. 952
 Art. 953
 Art. 954
 
-B. Obligaziun da duvrar la firma ed il num
-C. Surveglianza
-
 Art. 954a
 Art. 955
-
-D. Resalva d’autras prescripziuns federalas
-
 Art. 955a
-
-E. Protecziun da la firma
-
 Art. 956
 
 Trentadusavel titel:
@@ -34106,30 +34139,25 @@ Emprim chapitel: Disposiziuns generalas
 A. Obligaziun da far ina contabilitad e da render quint
 B. Contabilitad
 C. Rendaquint
+
+Art. 957
+Art. 957a
+
 I. Intent e cuntegn
 II. Basas dal rendaquint
 1. Supposiziun da la cuntinuaziun da l’interpresa
 2. Cunfinaziun temporala e materiala
 III. Princips dal rendaquint regular
+IV. Preschentaziun, valuta e lingua
 
-Art. 957
-Art. 957a
 Art. 958
 Art. 958a
 Art. 958b
 Art. 958c
-497
-
-220
-
-Dretg d’obligaziuns
-
-IV. Preschentaziun, valuta e lingua
+Art. 958d
 
 D. Publicaziun ed invista
 E. Manar e conservar ils cudeschs da fatschenta
-
-Art. 958d
 
 Art. 958e
 Art. 958f
@@ -34149,9 +34177,7 @@ II. Activas
 2. Activas cun pretschs da martgà observabels
 3. Provisiuns e servetschs betg facturads
 4. Facultad d’investiziun
-III. Debits
-
-498
+500
 
 Art. 959
 Art. 959a
@@ -34163,6 +34189,12 @@ Art. 960a
 Art. 960b
 Art. 960c
 Art. 960d
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+III. Debits
+
+220
 Art. 960e
 
 Terz chapitel: Rendaquint en interpresas grondas
@@ -34200,10 +34232,6 @@ Art. 964
 
 Art. 961
 
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
 Tschintgavla partiziun: Las vaglias
 Trentatraisavel titel: Ils titels nominals, ils titels al
 possessur ed ils titels a l’ordra
@@ -34221,9 +34249,6 @@ E. Annullaziun
 I. Cundiziuns
 II. Procedura, effect
 
-F. Prescripziuns spezialas
-G. Deposit collectiv, certificat global e dretgs da vaglias
-
 Art. 965
 Art. 966
 Art. 967
@@ -34233,6 +34258,15 @@ Art. 969
 Art. 970
 Art. 971
 Art. 972
+
+501
+
+220
+
+Dretg d’obligaziuns
+
+F. Prescripziuns spezialas
+G. Deposit collectiv, certificat global e dretgs da vaglias
 
 Art. 973
 
@@ -34271,15 +34305,6 @@ Art. 980
 C. Annullaziun
 I. En general
 1. Dumonda
-
-Art. 981
-
-499
-
-220
-
-Dretg d’obligaziuns
-
 2. Scumond da pajar
 3. Clom public, termin d’annunzia
 4. Moda da la publicaziun
@@ -34291,6 +34316,7 @@ III. En cas da bancnotas e da titels sumegliants
 
 D. Brev ipotecara e brev da rendita
 
+Art. 981
 Art. 982
 Art. 983
 Art. 984
@@ -34309,6 +34335,13 @@ B. Cambiala tratga
 I. Emissiun e furma da la cambiala tratga
 1. Cuntegn da la cambiala
 2. Mancanza da parts dal cuntegn
+502
+
+Art. 991
+Art. 992
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
 3. Spezias da cambialas
 4. Lieus da pajament. Midada dal domicil
 5. Empermischun da tschains
@@ -34322,39 +34355,12 @@ II. Indossament
 2. Pretensiuns
 3. Furma
 4. Effects
-
-500
-
-Art. 991
-Art. 992
-Art. 993
-Art. 994
-Art. 995
-Art. 996
-Art. 997
-Art. 998
-Art. 999
-Art. 1000
-Art. 1001
-Art. 1002
-Art. 1003
-
 a. Funcziun da transferiment
 b. Funcziun da garanzia
 c. Legitimaziun dal possessur
 
-Art. 1004
-Art. 1005
-Art. 1006
-
 5. Objecziuns
 6. Indossament per procura
-
-Art. 1007
-Art. 1008
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
 7. Indossament d’impegnaziun
 8. Indossament suenter la scadenza u suenter la protesta
 III. Acceptaziun
@@ -34370,6 +34376,23 @@ vista per in tschert temp
 
 220
 
+Art. 993
+Art. 994
+Art. 995
+Art. 996
+Art. 997
+Art. 998
+Art. 999
+Art. 1000
+Art. 1001
+Art. 1002
+Art. 1003
+Art. 1004
+Art. 1005
+Art. 1006
+
+Art. 1007
+Art. 1008
 Art. 1009
 Art. 1010
 Art. 1011
@@ -34388,13 +34411,16 @@ Art. 1019
 
 IV. Garanzia d’aval
 1. Avallants
-2. Furma
-3. Effects
 
 Art. 1020
-Art. 1021
-Art. 1022
+503
 
+220
+
+Dretg d’obligaziuns
+
+2. Furma
+3. Effects
 V. Scadenza
 1. En general
 2. Cambialas a vista
@@ -34424,14 +34450,6 @@ Art. 1032
 VII. Regress per mancanza d’acceptaziun e per
 mancanza da pajament
 1. Regress dal possessur
-
-Art. 1033
-501
-
-220
-
-Dretg d’obligaziuns
-
 2. Protesta
 a. Termins e pretensiuns
 b. Cumpetenza
@@ -34442,6 +34460,12 @@ f. Cunter pliras persunas
 g. Copia dal document da protesta
 h. Protesta manglusa
 
+504
+
+Art. 1021
+Art. 1022
+
+Art. 1033
 Art. 1034
 Art. 1035
 Art. 1036
@@ -34471,6 +34495,10 @@ Art. 1046
 Art. 1047
 Art. 1048
 Art. 1049
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
 
 7. Pregiudicaziun
 a. En general
@@ -34502,21 +34530,13 @@ a. Premissas
 b. Obligaziun dal possessur
 c. Consequenzas da la refusa
 d. Dretg da consegnar la cambiala, la protesta e la quittanza
-
-502
+e. Transferiment dals dretgs dal possessur, plirs pajaments per
+intervenziun
 
 Art. 1058
 Art. 1059
 Art. 1060
 Art. 1061
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-e. Transferiment dals dretgs dal possessur, plirs pajaments per
-intervenziun
-
-220
-
 Art. 1062
 
 X. Duplicats e copias da cambialas
@@ -34550,6 +34570,12 @@ b. Effects
 
 Art. 1070
 Art. 1071
+
+505
+
+220
+
+Dretg d’obligaziuns
 
 XIII. Annullaziun
 1. Mesiras preventivas
@@ -34588,18 +34614,6 @@ c. Exclusiun da dis da respect
 
 2. Lieu, nua che acts che concernan la cambiala vegnan
 exequids
-
-Art. 1081
-Art. 1082
-Art. 1083
-
-Art. 1084
-503
-
-220
-
-Dretg d’obligaziuns
-
 3. Suttascripziun cun agen maun, suttascripziun da
 tschorvs
 XV. Champ d’applicaziun da las leschas
@@ -34610,6 +34624,11 @@ b. Acts per exequir e per mantegnair ils dretgs concernent la
 cambiala
 c. Execuziun dal regress
 
+Art. 1081
+Art. 1082
+Art. 1083
+
+Art. 1084
 Art. 1085
 Art. 1086
 Art. 1087
@@ -34624,11 +34643,7 @@ d. Plant pervia d’enritgiment nungiustifitgà
 e. Transferiment da la garanzia
 f. Annullaziun
 
-C. Atgna cambiala
-1. Cuntegn da l’atgna cambiala
-2. Mancanza da parts dal cuntegn
-3. Renviament a la cambiala tratga
-4. Responsabladad da l’emittent, preschentaziun a vista
+506
 
 Art. 1090
 Art. 1091
@@ -34637,15 +34652,22 @@ Art. 1093
 Art. 1094
 Art. 1095
 
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+C. Atgna cambiala
+1. Cuntegn da l’atgna cambiala
+2. Mancanza da parts dal cuntegn
+3. Renviament a la cambiala tratga
+4. Responsabladad da l’emittent, preschentaziun a vista
+
+220
+
 Art. 1096
 Art. 1097
 Art. 1098
 Art. 1099
 
 Tschintgavel chapitel: Il schec
-
-504
-
 I. Emissiun e furma dal schec
 1. Cuntegn dal schec
 2. Mancanza da parts dal cuntegn
@@ -34655,6 +34677,13 @@ I. Emissiun e furma dal schec
 6. Designaziun dal remittent
 7. Remartga da tschains
 8. Lieus da pajament. Schec domicilià
+II. Transferiment
+1. Transferibilitad
+2. Cuntegn dal schec
+3. Legitimaziun dal possessur
+4. Schec al possessur
+5. Schec ch’è ì a perder
+6. Dretgs che derivan da l’indossament suenter la scadenza u suenter la protesta
 
 Art. 1100
 Art. 1101
@@ -34664,23 +34693,8 @@ Art. 1104
 Art. 1105
 Art. 1106
 Art. 1107
-
-II. Transferiment
-1. Transferibilitad
-2. Cuntegn dal schec
-
 Art. 1108
 Art. 1109
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-3. Legitimaziun dal possessur
-4. Schec al possessur
-5. Schec ch’è ì a perder
-6. Dretgs che derivan da l’indossament suenter la scadenza u suenter la protesta
-
-220
-
 Art. 1110
 Art. 1111
 Art. 1112
@@ -34698,15 +34712,20 @@ IV. Preschentaziun e pajament
 a. En general
 b. En cas da mort, d’inabilitad d’agir, da concurs
 
-6. Examinaziun dals indossaments
-7. Pajament en valuta estra
-
 Art. 1115
 Art. 1116
 Art. 1117
 Art. 1118
 Art. 1119
 Art. 1120
+507
+
+220
+
+Dretg d’obligaziuns
+
+6. Examinaziun dals indossaments
+7. Pajament en valuta estra
 
 Art. 1121
 Art. 1122
@@ -34744,12 +34763,6 @@ Art. 1131
 VII. Il schec falsifitgà
 Art. 1132
 
-505
-
-220
-
-Dretg d’obligaziuns
-
 VIII. Emissiun da plirs exemplars
 Art. 1133
 
@@ -34769,6 +34782,7 @@ XI. Champ d’applicaziun da las leschas
 a. Dretg dal lieu d’emissiun
 b. Dretg dal lieu da pajament
 c. Dretg dal domicil
+508
 
 Art. 1135
 Art. 1136
@@ -34779,6 +34793,10 @@ Art. 1139
 Art. 1140
 Art. 1141
 Art. 1142
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
 
 XII. Applitgabladad dal dretg da cambiala
 Art. 1143
@@ -34806,7 +34824,8 @@ II. Empermischun da pajar a l’ordra
 C. Auters titels indossabels
 Settavel chapitel: Ils titels da martganzia
 A. Cuntegna dal titel
-506
+B. Il certificat da pegn
+C. Impurtanza da las prescripziuns formalas
 
 Art. 1147
 Art. 1148
@@ -34816,14 +34835,6 @@ Art. 1151
 
 Art. 1152
 Art. 1153
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
-
-B. Il certificat da pegn
-C. Impurtanza da las prescripziuns formalas
-
 Art. 1154
 Art. 1155
 
@@ -34850,6 +34861,11 @@ Art. 1160
 Art. 1161
 Art. 1162
 Art. 1163
+509
+
+220
+
+Dretg d’obligaziuns
 
 C. Radunanza dals crediturs
 I. En general
@@ -34878,20 +34894,6 @@ c. Constataziun da la maioritad
 a. En general
 b. Tractament egual
 c. Status e bilantscha
-
-Art. 1170
-Art. 1171
-Art. 1172
-Art. 1173
-Art. 1174
-Art. 1175
-
-507
-
-220
-
-Dretg d’obligaziuns
-
 3. Approvaziun
 a. En general
 b. Premissas
@@ -34902,6 +34904,12 @@ II. Auters conclus
 2. Auters cas
 3. Contestaziun
 
+Art. 1170
+Art. 1171
+Art. 1172
+Art. 1173
+Art. 1174
+Art. 1175
 Art. 1176
 Art. 1177
 Art. 1178
@@ -34917,11 +34925,17 @@ III. Emprests d’interpresas da viafier u da navigaziun
 
 F. Dretg stringent
 
+510
+
 Art. 1183
 Art. 1184
 Art. 1185
 
 Art. 1186
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
 
 Disposiziuns transitoricas da la Lescha federala dals
 30 da mars 1911
@@ -34949,7 +34963,7 @@ H. Dretg da votar
 J. Adattaziun da las relaziuns da maioritad statutaras
 K. Annullaziun d’aczias e da quotas da basa a chaschun
 d’ina sanaziun
-508
+L. Exclusivitad da firmas inscrittas
 
 Art. 1
 Art. 2
@@ -34961,13 +34975,6 @@ Art. 7
 Art. 8
 Art. 9
 Art. 10
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-L. Exclusivitad da firmas inscrittas
-
-220
-
 Art. 11
 
 Disposiziun transitorica da la midada
@@ -34984,10 +34991,18 @@ Disposiziuns transitoricas da la midada
 dals 12 da december 2014
 A. Regla generala
 B. Adattaziun dals statuts e dals reglaments
-C. Obligaziuns d’annunzia
 
 Art. 1
 Art. 2
+
+511
+
+220
+
+Dretg d’obligaziuns
+
+C. Obligaziuns d’annunzia
+
 Art. 3
 
 Disposiziuns transitoricas da la midada
@@ -35016,6 +35031,7 @@ Midada da la Lescha da lavur
 Aboliziun da prescripziuns federalas
 Adattaziun da relaziuns giuridicas ch’èn naschidas sut il
 dretg vegl
+Entrada en vigur da la lescha
 
 Art. 1
 Art. 2
@@ -35024,14 +35040,6 @@ Art. 4
 Art. 5
 Art. 6
 Art. 7
-509
-
-220
-
-Dretg d’obligaziuns
-
-Entrada en vigur da la lescha
-
 Art. 8
 
 Disposiziuns finalas dal quart chapitel
@@ -35048,12 +35056,20 @@ Disposiziuns transitoricas dal ventgavel titel
 Disposiziuns finalas e transitoricas dal
 ventgaquatteravel fin al trentatraisavel titel
 A. Applitgabladad dal titel final
+
+512
+
+Art. 1
+
+Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
+
+220
+
 B. Adattaziun da veglias societads al dretg nov
 I. En general
 II. Fonds da prevenziun
 Abolì
 
-Art. 1
 Art. 2
 Art. 3
 Art. 4
@@ -35061,6 +35077,9 @@ Art. 4
 C. Prescripziuns concernent la bilantscha
 I. Resalva da relaziuns extraordinarias
 II. …
+
+Art. 5
+Art. 6
 
 D. Relaziuns da responsabladad dals associads
 E. Firmas commerzialas
@@ -35082,11 +35101,6 @@ H. …
 J. Midada da la Lescha federala davart scussiun e concurs
 K. Relaziun tar la Lescha da bancas
 
-510
-
-Art. 5
-Art. 6
-
 Art. 10
 Art. 11
 Art. 12
@@ -35106,10 +35120,6 @@ M. Entrada en vigur da questa lescha
 
 Art. 18
 Art. 19
-
-Lescha federala davart la cumplettaziun dal Cudesch civil svizzer
-
-220
 
 Disposiziuns finalas dal ventgasisavel titel
 A. Titel final dal Cudesch civil svizzer
@@ -35135,14 +35145,13 @@ Art. 6
 Art. 7
 Art. 8
 Art. 9
+513
+
+220
 
 Disposiziuns finalas dal segund chapitel
 dal trentaquatteravel titel
 
-511
-
-220
-
-512
+514
 
 Dretg d’obligaziuns
