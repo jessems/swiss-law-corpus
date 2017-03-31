@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/128419/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/128423/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22892"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ ursachen, tragen in der Regel die zumutbaren Kosten.
 2 Bei der Kostenüberwälzung wird insbesondere auf die sozialen
 und wirtschaftlichen Verhältnisse Rücksicht genommen.
 
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 1
 
@@ -146,7 +146,7 @@ die Leistungen vergleichbarer Leistungserbringer, soweit dies zweckmässig und m
 die Entwicklungsschwerpunkte,
 die benötigten finanziellen Mittel.
 
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 3
 
@@ -161,10 +161,7 @@ Verfahren
 
 § 13. 1 Der Regierungsrat beschliesst den KEF und leitet ihn dem
 Kantonsrat zur Kenntnisnahme zu.12
-2 Der Kantonsrat kann zum KEF Erklärungen beschliessen. Der
-Regierungsrat setzt sie im nächsten KEF um. Kann oder will er eine
-Erklärung nicht umsetzen, so begründet er dies schriftlich zuhanden
-des Kantonsrates innert dreier Monate nach dessen Beschluss.3
+2 . . .24
 
 III. Budget
 1. Allgemeines
@@ -205,8 +202,8 @@ Gesetz über Controlling und Rechnungslegung (CRG)
 611
 
 2. Verfahren
-§ 17.12 Der Regierungsrat erstellt den Budgetentwurf und legt ihn Budgetentwurf
-dem Kantonsrat vor.
+§ 17.23 Der Regierungsrat erstellt den Budgetentwurf und stellt Budgetentwurf
+ihn dem Kantonsrat spätestens am ersten Mittwoch des Monats September zu.
 § 18.12 1 Der Regierungsrat kann dem Kantonsrat bis 15. Novem- Nachträge zum
 Budgetentwurf
 ber Nachträge zum Budgetentwurf einreichen.
@@ -224,6 +221,7 @@ sieben Kalenderwochen zu unterbreiten.16
 4 Lehnt der Kantonsrat das Budget in der Schlussabstimmung ab,
 so hat der Regierungsrat dem Kantonsrat einen neuen Budgetentwurf
 innert sieben Kalenderwochen zu unterbreiten.16
+
 3. Nachtragskredite und Kreditüberschreitungen
 § 20.12
 werden.
@@ -241,7 +239,7 @@ nachteilige Folgen hätte,
 b. wenn das Bundesrecht eine Ausgabe zwingend vorschreibt,
 c. gestützt auf einen rechtskräftigen Entscheid eines Gerichts,
 
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 5
 
@@ -322,7 +320,7 @@ gen zwischen Leistungsgruppen für intern erbrachte Leistungen.
 2 Sie werden vorgenommen, wenn sie für die Aufwand- und Ertragsbestimmung oder die wirtschaftliche Leistungserbringung wesentlich
 sind.
 
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 7
 
@@ -411,7 +409,7 @@ wenn er unter dem Vorbehalt bestimmter finanzieller Beiträge bewilligt wird.
 4 Verpflichtungskredite können eine Bestimmung enthalten, wonach
 sich die bewilligte Ausgabe der Teuerung anpasst (Preisstandsklausel).
 
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 9
 
@@ -507,7 +505,7 @@ veräussert werden können. Das Verwaltungsvermögen umfasst jene
 Vermögenswerte, die unmittelbar der öffentlichen Aufgabenerfüllung
 dienen.
 3 Fonds werden dem Eigen- oder Fremdkapital zugerechnet.
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 11
 
@@ -587,7 +585,7 @@ Nutzungsdauer berücksichtigt.
 3 Ist auf einer Position des Verwaltungsvermögens eine dauernde
 Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
 
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 13
 
@@ -676,7 +674,7 @@ Das bisherige Finanzhaushaltsrecht des Kantons gilt für den Haushaltsvollzug 20
 für die Rechnungslegung 2008 bis zur Genehmigung der Rechnung
 2008 durch den Kantonsrat weiter.
 
-1. 1. 17 - 95
+1. 4. 17 - 96
 
 15
 
@@ -741,6 +739,10 @@ seit 1. Januar 2016.
 1. Januar 2017.
 22 Fassung gemäss G vom 6. Juli 2015 (OS 71, 406; ABl 2014-06-20). In Kraft seit
 1. Januar 2017.
-1. 1. 17 - 95
+23 Fassung gemäss Kantonsratsgesetz vom 12. September 2016 (OS 72, 95; ABl
+2016-01-22). In Kraft seit 1. April 2017.
+24 Aufgehoben durch Kantonsratsgesetz vom 12. September 2016 (OS 72, 95;
+ABl 2016-01-22). In Kraft seit 1. April 2017.
+1. 4. 17 - 96
 
 17
