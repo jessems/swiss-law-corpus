@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.865"
 title: "Studienordnung für den Masterstudiengang Accounting and Controlling an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/134221/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/134223/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24015"
 format: "pdf"
 ---
@@ -39,10 +39,11 @@ Die Studiengangleitung entscheidet über Ausnahmen.
 B. Zulassung zum Studium
 § 5. 1 Bewerberinnen und Bewerber mit folgenden Abschlüssen Voraussetzungen
 werden zum Studium zugelassen:
-a. Bachelor of Science in Business Administration im Umfang von
+5
+a. Bachelorabschluss in Business Administration im Umfang von
 180 Credits, wovon mindestens 12 Credits aus den Themenbereichen Accounting and Controlling stammen müssen,
 
-1. 7. 16 - 93
+1. 4. 17 - 96
 
 1
 
@@ -50,8 +51,11 @@ a. Bachelor of Science in Business Administration im Umfang von
 
 Accounting and Controlling an der ZHAW
 
-b. gleichwertiger Hochschulabschluss aus einem verwandten Studiengang im Umfang von 180 Credits, wovon mindestens 12 Credits aus
-den Themenbereichen Accounting and Controlling stammen müssen.
+b.
+
+gleichwertiger Hochschulabschluss aus einem verwandten Studiengang im Umfang von 180 Credits, wovon mindestens 12 Credits
+aus den Themenbereichen Accounting and Controlling stammen
+müssen.
 2 Die Studiengangleitung entscheidet über die Gleichwertigkeit der
 Abschlüsse gemäss Abs. 1 lit. b.
 3 Die Bewerberinnen und Bewerber müssen ausserdem
@@ -73,6 +77,15 @@ c. Motivation
 3 Bewerberinnen und Bewerber haben die Eignungsabklärung bestanden, wenn die Kriterien gemäss Abs. 2 lit. a–c als erfüllt beurteilt
 werden.
 4 Einzelheiten zur Eignungsabklärung sind im Anhang geregelt.
+
+Endgültige
+Abweisung an
+einer anderen
+Hochschule
+
+§ 6 a.4 Personen, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden,
+wird die Zulassung zum Studium verweigert. Die Entscheidung liegt
+bei der Studienleitung.
 
 C. Module
 Modulsprachen
@@ -122,7 +135,7 @@ ZFH in Accounting and Controlling» abgeschlossen.
 a. sämtliche Pflichtmodule bestanden und
 b. 90 Credits erreicht sind.
 
-1. 7. 16 - 93
+1. 4. 17 - 96
 
 Abschluss des
 Studiums
@@ -141,6 +154,10 @@ Accounting and Controlling an der ZHAW
 OS 71, 125; Begründung siehe ABl 2016-02-26. Vom Fachhochschulrat genehmigt am 9. Februar 2016.
 2 Inkrafttreten: 1. Mai 2016.
 3 LS 414.252.3.
+4 Eingefügt durch B vom 3. November 2016 (OS 72, 122; ABl 2017-01-13). In
+Kraft seit 1. April 2017.
+5 Fassung gemäss B vom 3. November 2016 (OS 72, 122; ABl 2017-01-13). In
+Kraft seit 1. April 2017.
 
 4
 
@@ -161,6 +178,6 @@ Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 7. 16 - 93
+1. 4. 17 - 96
 
 5
