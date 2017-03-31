@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2017-02-01"
-source: "https://zh.odat.ch/cc/171.1-095.html"
+version: "2017-04-01"
+source: "https://zh.odat.ch/cc/171.1-096.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22118"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -211,26 +211,7 @@ Ein Mitglied des Kantonsrates oder des Regierungsrates kann wegen Äusserungen i
 
 <sup>2</sup> Die Kommission nimmt ersatzweise die notwendigen Abklärungen vor. Sie verfügt dabei über die Informationsrechte der Aufsichtskommissionen.
 
-###### § 20[^17] Leistungsmotion – a. Gegenstand
-
-<sup>1</sup> Die ständigen Kommissionen sind berechtigt, in Bezug auf Leistungsgruppenbudgets Leistungsmotionen einzureichen.
-
-<sup>2</sup> Leistungsmotionen, die bis spätestens Ende Januar im Kantonsrat eingereicht und danach überwiesen werden, verpflichten den Regierungsrat, mit dem nächstfolgenden Budget
-
-- a. die finanziellen Folgen eines vorgegebenen alternativen Leistungsniveaus zu berechnen oder
-- b. in bestimmten Leistungsgruppen ein vorgegebenes Leistungsziel aufzunehmen.
-
-###### § 21[^8] b. Überweisung
-
-Der Regierungsrat nimmt zu einer eingereichten Leistungsmotion innert acht Wochen schriftlich Stellung. Der Kantonsrat beschliesst in der übernächsten Sitzungswoche Überweisung oder Ablehnung der Leistungsmotion.
-
-###### § 21a[^17] c. Berichterstattung und Antrag
-
-<sup>1</sup> Der Regierungsrat unterbreitet dem Kantonsrat im nächsten Budget die mit der überwiesenen Leistungsmotion verlangte Vorlage mit seinem Antrag.
-
-<sup>2</sup> Gelangt der Regierungsrat zur Ansicht, eine verlangte Zielvorgabe lasse sich nicht innert der vorgesehenen Frist erreichen, so legt er dar, mit welchen Massnahmen und innert welcher Frist die Zielvorgabe erreicht werden kann.
-
-<sup>3</sup> Der Kantonsrat kann im Fall von Abs. 2 das Geschäft einer ständigen Kommission zur weiteren Behandlung zuweisen.
+§§ 20–21a.[^17]
 
 ## 3. Postulat
 
@@ -363,13 +344,33 @@ Wird eine als dringlich bezeichnete Anfrage von 60 anwesenden Ratsmitgliedern un
 
 <sup>2</sup> Über die Stichhaltigkeit der Gründe entscheidet der Kantonsrat. Dieser kann den Regierungsrat beauftragen, die Interpellation oder die Anfrage dennoch zu beantworten.
 
-## 6. Stellungnahme zu grundlegenden Plänen staatlicher Tätigkeit[^21]
+## 6. KEF-Erklärung und Finanzmotion[^21]
 
-###### § 34[^22] Erklärungen zum KEF
+###### § 33a[^22] Erklärungen zum KEF
 
-<sup>1</sup> Die Mitglieder des Kantonsrates können bis Mitte Dezember Anträge für Erklärungen zum Konsolidierten Entwicklungs- und Finanzplan (KEF) einreichen.
+<sup>1</sup> Die Mitglieder des Kantonsrates können Erklärungen zum KEF bis zum letzten Montag des Monats Oktober einreichen.
 
-<sup>2</sup> Der Kantonsrat beschliesst Erklärungen zum KEF bis Ende Januar des folgenden Jahres.
+<sup>2</sup> Der Kantonsrat beschliesst über die Erklärungen im Rahmen der Budgetberatung.
+
+<sup>3</sup> Mit dem Beschluss über eine Erklärung verlangt der Kantonsrat vom Regierungsrat die Änderung des KEF.
+
+###### § 33b[^22] Umsetzung der Erklärungen
+
+<sup>1</sup> Der Regierungsrat setzt vom Kantonsrat beschlossene Erklärungen im folgenden KEF um.
+
+<sup>2</sup> Lehnt er die Umsetzung ab, erstattet er dem Kantonsrat innert vier Monaten seit dessen Beschlussfassung schriftlich Bericht.
+
+###### § 33c[^22] Finanzmotion – a. Ausarbeitung und Überweisung
+
+<sup>1</sup> Die Finanzkommission prüft auf der Grundlage des Berichts gemäss § 33 b Abs. 2, ob sie eine Finanzmotion ausarbeiten und einreichen will.
+
+<sup>2</sup> Der Kantonsrat beschliesst über die Finanzmotion im Rahmen der Budgetberatung.
+
+###### § 34[^21] b. Umsetzung
+
+<sup>1</sup> Überweist der Kantonsrat die Finanzmotion dem Regierungsrat, unterbreitet dieser dem Kantonsrat auf den folgenden Budgetentwurf eine Vorlage mit Bericht und Antwort zur Umsetzung der Erklärung.
+
+<sup>2</sup> Der Regierungsrat kann eine einmalige Fristverlängerung um längstens ein halbes Jahr beantragen. Der Antrag ist bis zum letzten Montag des Monats Juni zu stellen. § 19 KRG ist sinngemäss anwendbar.
 
 ## <sup>6</sup> a. Oberaufsicht über die Verwaltung und die Rechtspflege[^23]
 
@@ -454,9 +455,9 @@ Wird eine als dringlich bezeichnete Anfrage von 60 anwesenden Ratsmitgliedern un
 
 <sup>3</sup> Richtet sich die Untersuchung ganz oder vorwiegend gegen eine bestimmte Person, darf diese nur als Auskunftsperson befragt werden.
 
-###### § 34i[^23][^31] c. Informationsrechte – 1. Allgemein
+*c. Informationsrechte 1. Allgemein*
 
-<sup>1</sup> Die Untersuchungskommission kann
+§ 34 i.18, 58 1 Die Untersuchungskommission kann
 
 - a. [^6] Zeuginnen und Zeugen einvernehmen,
 - b. von Privatpersonen, soweit sie der Zeugenpflicht unterstehen, die Herausgabe von Akten verlangen,
@@ -755,11 +756,11 @@ Das Personal der Parlamentsdienste untersteht dem Personalrecht der kantonalen V
 
 <sup>1</sup> Die Sachkommissionen behandeln die ihnen zugewiesenen Vorlagen und Leistungsgruppenbudgets aus einem bestimmten Sachbereich.
 
-<sup>2</sup> Will der Regierungsrat einen Indikator eines Leistungsgruppenbudgets streichen, ändern oder neu schaffen, orientiert er die Sachkommission vorgängig über seine Absicht und die Gründe.
+<sup>2</sup> Will der Regierungsrat einen Indikator eines Leistungsgruppenbudgets streichen, ändern oder neu schaffen, orientiert er die Finanzkommission und die Sachkommission vorgängig über seine Absicht und die Gründe.[^21]
 
 <sup>3</sup> In dringenden Fällen kann das Präsidium des Kantonsrates Geschäfte den Kommissionen zuweisen.
 
-###### § 49a[^5] Aufsichtskommissionen – a. Finanzkommission
+###### § 49a[^21] Aufsichtskommissionen – a. Finanzkommission
 
 <sup>1</sup> Die Finanzkommission überwacht die Führung des Finanzhaushalts des Regierungsrates und der Verwaltung, der Justizverwaltung sowie weiterer Behörden und Anstalten nach Massgabe des Gesetzes über Controlling und Rechnungslegung vom 9. Januar 2006[^46].
 
@@ -770,14 +771,15 @@ Das Personal der Parlamentsdienste untersteht dem Personalrecht der kantonalen V
 - c. die Geschäfte betreffend den Lotteriefonds,
 - d. weitere, ihr zugewiesene Berichte und Geschäfte.
 
-<sup>3</sup> Sie prüft in Koordination mit den zuständigen Sachkommissionen, der Justizkommission sowie der Geschäftsleitung:
+<sup>3</sup> Sie prüft das Budget und stellt dem Rat in Koordination mit den zuständigen Sachkommissionen, der Justizkommission und der Geschäftsleitung einen konsolidierten Antrag zum Budget.
+
+<sup>4</sup> Sie prüft in Koordination mit den zuständigen Sachkommissionen, der Justizkommission sowie der Geschäftsleitung:
 
 - a. die Auswirkungen der mittelfristigen Planung,
-- b. das Budget,
-- c. die Nachtragskreditbegehren,
-- d. die Jahresrechnung und konsolidierte Rechnung.
+- b. die Nachtragskreditbegehren,
+- c. die Jahresrechnung und die konsolidierte Rechnung.
 
-<sup>4</sup> Die Finanzkommission erhält die Einladungen und Protokolle der Sachkommissionen. Sie kann eine Vertretung an deren Sitzungen delegieren, wenn die Leistungsgruppenbudgets, Nachtragskreditbegehren, die Rechnung oder Geschäfte mit erheblichen finanziellen Auswirkungen beraten werden.
+<sup>5</sup> Die Finanzkommission erhält die Einladungen und Protokolle der Sachkommissionen. Sie kann eine Vertretung an deren Sitzungen delegieren, wenn die Leistungsgruppenbudgets, Nachtragskreditbegehren, die Rechnung oder Geschäfte mit erheblichen finanziellen Auswirkungen beraten werden.
 
 ###### § 49b[^5] b. Geschäftsprüfungskommission
 
@@ -843,7 +845,7 @@ Gelangt eine Kommission zu wichtigen Bemerkungen oder Anträgen, hat sie vor dem
 
 <sup>1</sup> Der Regierungsrat hat das Recht, seine Vorlagen in den Kommissionen durch ein Mitglied vertreten zu lassen.
 
-<sup>2</sup> Die Mitglieder des Regierungsrates können dafür auch Angestellte der Verwaltung und sachverständige Dritte zur Mitwirkung heranziehen.[^6]
+<sup>2</sup> Die Mitglieder des Regierungsrates können dafür auch Angestellte der Verwaltung und sachverständige Dritte zur Mitwirkung heranziehen.23
 
 ###### § 53 Öffentlichkeit
 
@@ -925,12 +927,12 @@ Hat der Kantonsrat vor Inkrafttreten dieser Gesetzesänderung eine Vorlage besch
 [^14]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
 [^15]: LS 171.11.
 [^16]: Fassung gemäss G vom 19. Mai 2003 (OS 58, 195). In Kraft seit 1. August 2003.
-[^17]: Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+[^17]: Aufgehoben durch G vom 12. September 2016 (OS 72, 95; ABl 2016-01-22). In Kraft seit 1. April 2017.
 [^18]: Fassung gemäss G über die politischen Rechte vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
 [^19]: Eingefügt durch G vom 26. November 2007 (OS 63, 71; ABl 2006, 749). In Kraft seit 1. April 2008.
 [^20]: SR 101.
-[^21]: Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. Oktober 2007.
-[^22]: Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. Oktober 2007.
+[^21]: Fassung gemäss G vom 12. September 2016 (OS 72, 95; ABl 2016-01-22). In Kraft seit 1. April 2017.
+[^22]: Eingefügt durch G vom 12. September 2016 (OS 72, 95; ABl 2016-01-22). In Kraft seit 1. April 2017.
 [^23]: Eingefügt durch G vom 8. Dezember 1991 (OS 52, 56). In Kraft seit 25. Juli 1992 (OS 52, 159).
 [^24]: LS 101.
 [^25]: Aufgehoben durch G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
@@ -960,11 +962,14 @@ Hat der Kantonsrat vor Inkrafttreten dieser Gesetzesänderung eine Vorlage besch
 [^49]: Fassung gemäss G vom 8. Dezember 1991 (OS 52, 56). In Kraft seit 25. Juli 1992 (OS 52, 159).
 [^50]: Text siehe OS 48, 158.
 [^51]: In Kraft seit 1. Oktober 1981 (OS 48, 181).
-[^52]: Aufgehoben durch G über die politischen Rechte vom 1. September 2003 (OS 58, 289). In Kraft seit 1. Januar 2005 (OS 59, 194).
-[^53]: Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. November 2007 (OS 62, 420).
-[^54]: Obsolet.
-[^55]: Fassung gemäss G vom 26. November 2007 (OS 63, 71; ABl 2006, 749). In Kraft seit 1. April 2008.
-[^56]: Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573). In Kraft seit 1. Januar 2010 (OS 63, 152).
-[^57]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Januar 2012.
-[^58]: Fassung gemäss G über den verstärkten Einbezug des Kantonsrates im Bereich der interkantonalen und internationalen Zusammenarbeit vom 10. September 2012 (OS 68, 103; ABl 2011, 1270). In Kraft seit 1. April 2013.
-[^59]: Aufgehoben durch G vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In Kraft seit 6. Mai 2013.
+[^52]: LS 170.5.
+[^53]: Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. Oktober 2007.
+[^54]: Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. Oktober 2007.
+[^55]: Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. November 2007 (OS 62, 420).
+[^56]: Obsolet.
+[^57]: Fassung gemäss G vom 26. November 2007 (OS 63, 71; ABl 2006, 749). In Kraft seit 1. April 2008.
+[^58]: Fassung gemäss G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
+[^59]: Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573). In Kraft seit 1. Januar 2010 (OS 63, 152).
+[^60]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Januar 2012.
+[^61]: Fassung gemäss G über den verstärkten Einbezug des Kantonsrates im Bereich der interkantonalen und internationalen Zusammenarbeit vom 10. September 2012 (OS 68, 103; ABl 2011, 1270). In Kraft seit 1. April 2013.
+[^62]: Aufgehoben durch G vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In Kraft seit 6. Mai 2013.
