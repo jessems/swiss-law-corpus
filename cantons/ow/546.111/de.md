@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "546.111"
 title: "Ausführungsbestimmungen zum Feuerwehrgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/546.111/versions/232/show_as_json"
+version: "2017-04-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/546.111/versions/1188/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13425"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>zum Feuerwehrgesetz
 
-vom 02.12.2008 (Stand 01.01.2013)
+vom 02.12.2008 (Stand 01.04.2017)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -127,12 +127,12 @@ beschliesst:
 <sup>1</sup> Das Sicherheits- und Justizdepartement:
 
 - a. ist Aufsichtsbehörde über die Feuerwehr;
-- b. bezeichnet die Feuerwehrinspektorin oder den Feuerwehrinspektor und die Stellvertretung;
+- b. \* …
 - c. entscheidet über Schadenersatzansprüche (Art. 23 Abs. 5 FWG) und Rückgriff im Zuständigkeitsbereich des Kantons (Art. 33 FWG).
 
 ###### Art. 14 c. Feuerwehrinspektorat (Art. 15 Bst. a FWG)
 
-<sup>1</sup> Die Feuerwehrinspektorin oder der Feuerwehrinspektor:
+<sup>1</sup> Die Aufgaben des Feuerwehrinspektorates werden durch die Nidwaldner Sachversicherung gemäss Verwaltungsvereinbarung wahrgenommen. Die Feuerwehrinspektorin oder der Feuerwehrinspektor: \*
 
 - a. ist die fachlich vorgesetzte Stelle der Gemeindefeuerwehr;
 - b. beantragt die Verpflichtung zum Aufstellen einer Betriebsfeuerwehr und regelt deren Zusammenarbeit mit der Gemeindefeuerwehr (Art. 19 Abs. 1 Bst. b und Abs. 3 FWG);
@@ -271,7 +271,8 @@ Ursprüngliche Fundstelle: OGS 2008, 103
 
 geändert durch
 
-- Nachtrag vom 13. November 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 59)
+- Nachtrag vom 13. November 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 59),
+- Nachtrag vom 14. Februar 2017, in Kraft seit 1. April 2017 (OGS 2017, 11)
 
 OGS 2008, 103
 
@@ -281,12 +282,16 @@ OGS 2008, 103
 |---|---|---|---|---|
 | 02.12.2008 | 01.01.2009 | Erlass | Erstfassung | OGS 2008, 103 |
 | 13.11.2012 | 01.01.2013 | Art. 18 Abs. 2 | geändert | OGS 2012, 59 |
+| 14.02.2017 | 01.04.2017 | Art. 13 Abs. 1, b. | aufgehoben | OGS 2017, 11 |
+| 14.02.2017 | 01.04.2017 | Art. 14 Abs. 1 | geändert | OGS 2017, 11 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.12.2008 | 01.01.2009 | Erstfassung | OGS 2008, 103 |
+| Art. 13 Abs. 1, b. | 14.02.2017 | 01.04.2017 | aufgehoben | OGS 2017, 11 |
+| Art. 14 Abs. 1 | 14.02.2017 | 01.04.2017 | geändert | OGS 2017, 11 |
 | Art. 18 Abs. 2 | 13.11.2012 | 01.01.2013 | geändert | OGS 2012, 59 |
 
 [^1]: GDB 546.1
