@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.110"
 title: "Verordnung betreffend die Zuständigkeiten"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.110/versions/3867/show_as_json"
+version: "2017-04-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.110/versions/4020/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4681"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend die Zuständigkeiten
 
-Vom 9. Dezember 2008 (Stand 1. Juli 2016)
+Vom 9. Dezember 2008 (Stand 1. April 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -56,6 +56,12 @@ beschliesst:
 - 9. \* Gesetz über Freizeitgärten (SG 911.900):
   -  Das zuständige Departement ist das Bau- und Verkehrsdepartement.
   -  Das zuständige Amt ist die Stadtgärtnerei.
+- 10. \* Gesetz über Publikationen im Kantonsblatt und über die Gesetzessammlung des Kantons Basel-Stadt (Publikationsgesetz) vom 19. Oktober 2016 (SG 151.200):
+  -  Für die Herausgabe des Kantonsblatts ist das Präsidialdepartement zuständig (§ 2 Abs. 1).
+  -  Für die Führung der Gesetzessammlung ist das Justiz- und Sicherheitsdepartement zuständig (§ 3).
+  -  Für die rechtliche sowie redaktionelle und gesetzestechnische Prüfung rechtsetzender Erlasse, die für die Publikation bestimmt sind, ist das Justiz- und Sicherheitsdepartement zuständig (§ 4 Abs. 1). Rechtliche Erlassprüfungen führt das Justiz- und Sicherheitsdepartement nur bei komplexeren und departementsübergreifenden Gesetzgebungsprojekten durch.
+  -  Für die Aufhebung hinfällig oder gegenstandslos gewordener rechtssetzender Erlasse, die nicht dem Referendum unterliegen, ist das Justiz- und Sicherheitsdepartement zuständig (§ 8 Abs. 2).
+  -  Für die Gewährung der Einsichtnahme in das Kantonsblatt, in die Gesetzessammlung des Kantons und des Bundes sowie in die im ausserordentlichen Verfahren veröffentlichten Erlasse des Bundes ist das Präsidialdepartement zuständig (§ 9).
 
 ###### § 3
 
@@ -228,6 +234,7 @@ KB 18.03.2009
 | 28.06.2016 | 01.07.2016 | § 2 Abs. 1, lit. 1., d) | eingefügt | KB 02.07.2016 |
 | 28.06.2016 | 01.07.2016 | § 2 Abs. 1, lit. 1., e) | eingefügt | KB 02.07.2016 |
 | 28.06.2016 | 01.07.2016 | § 2 Abs. 1, lit. 4. | aufgehoben | KB 02.07.2016 |
+| 24.01.2017 | 01.04.2017 | § 2 Abs. 1, lit. 10. | eingefügt | KB 28.01.2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -244,6 +251,7 @@ KB 18.03.2009
 | § 2 Abs. 1, lit. 2. | 16.04.2013 | 01.01.2013 | geändert | - |
 | § 2 Abs. 1, lit. 4. | 28.06.2016 | 01.07.2016 | aufgehoben | KB 02.07.2016 |
 | § 2 Abs. 1, lit. 9. | 21.05.2013 | 01.06.2013 | geändert | - |
+| § 2 Abs. 1, lit. 10. | 24.01.2017 | 01.04.2017 | eingefügt | KB 28.01.2017 |
 
 [^1]: SG 153.100.
 [^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
