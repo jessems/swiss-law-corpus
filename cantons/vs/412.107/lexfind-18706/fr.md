@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "412.107"
 title: "Beschluss betreffend die Kostenbeiträge, Gebühren und Ausgaben zulasten der Teilnehmer einer berufsorientierten Weiterbildung"
 lang: "fr"
-version: "2016-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/412.107/versions/1254/show_as_json"
+version: "2017-04-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/412.107/versions/2309/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18706"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté<br>concernant les émoluments et les taxes et contributions à charge des participants à une formation continue
 
-du 10.08.2016 (état 01.08.2016)
+du 10.08.2016 (état 01.04.2017)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -53,7 +53,7 @@ arrête:
 
 ###### Art. 4 Montants
 
-<sup>1</sup> Le montant de la période de cours de 50 minutes se monte à 20 francs et comprend les taxes d'inscription, respectivement les taxes d'auditeur, les émoluments ainsi que les frais de matériel.
+<sup>1</sup> Le montant de la période de cours de 50 minutes se monte à 30 francs et comprend les taxes d'inscription, respectivement les taxes d'auditeur, les émoluments ainsi que les frais de matériel. \*
 
 <sup>2</sup> Le montant global du cours de formation continue figure dans le formulaire d'inscription en ligne.
 
@@ -90,9 +90,11 @@ RCV BO/Abl. 34/2016
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 10.08.2016 | 01.08.2016 | Acte législatif | première version | BO/Abl. 34/2016 |
+| 05.04.2017 | 01.04.2017 | Art. 4 al. 1 | modifié | BO/Abl. 15/2017 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 10.08.2016 | 01.08.2016 | première version | BO/Abl. 34/2016 |
+| Art. 4 al. 1 | 05.04.2017 | 01.04.2017 | modifié | BO/Abl. 15/2017 |
