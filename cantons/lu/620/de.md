@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "620"
 title: "Steuergesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/620/versions/2608/show_as_json"
+version: "2017-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/620/versions/3042/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9796"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuergesetz
 
 (StG)
 
-vom 22.11.1999 (Stand 01.01.2016)
+vom 22.11.1999 (Stand 01.04.2017)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -2018,7 +2018,7 @@ Bei Einkommen über 1 348 900 Franken beträgt die Steuer je Einheit 5,6 Prozent
 
 ###### § 205 Löschung im Handelsregister
 
-<sup>1</sup> Eine juristische Person darf im Handelsregister erst dann gelöscht werden, wenn die Dienststelle Steuern des Kantons der Dienststelle Gemeinden, Handelsregister und Staatsarchiv[^22] angezeigt hat, dass die geschuldeten Steuern bezahlt oder sichergestellt sind.
+<sup>1</sup> Eine juristische Person darf im Handelsregister erst dann gelöscht werden, wenn die Dienststelle Steuern des Kantons der Dienststelle Handelsregister und Staatsarchiv[^22] angezeigt hat, dass die geschuldeten Steuern bezahlt oder sichergestellt sind. \*
 
 ###### § 206 Gesetzliches Grundpfandrecht
 
@@ -2610,6 +2610,7 @@ K 1999 3078 | G 2000 1
 | § 191 Abs. 1 | 11.09.2006 | 01.01.2007 | geändert | G 2007 9 |
 | § 196 Abs. 3 | 11.09.2006 | 01.01.2007 | geändert | G 2007 9 |
 | § 201 Abs. 5 | 11.09.2006 | 01.01.2009 | geändert | G 2007 9 |
+| § 205 Abs. 1 | 14.03.2017 | 01.04.2017 | geändert | G 2017-049 |
 | § 209 Abs. 4 | 11.09.2006 | 01.01.2007 | geändert | G 2007 9 |
 | § 211 Abs. 3 | 09.03.2009 | 01.01.2010 | geändert | G 2009 321 |
 | § 211 Abs. 4 | 09.03.2009 | 01.01.2010 | geändert | G 2009 321 |
@@ -2821,6 +2822,7 @@ K 1999 3078 | G 2000 1
 | 01.12.2014 | 01.01.2016 | § 60 Abs. 3 | aufgehoben | G 2015 60 |
 | 01.12.2014 | 01.01.2016 | § 61 | geändert | G 2015 61 |
 | 01.12.2014 | 01.01.2016 | § 150 Abs. 5 | geändert | G 2015 63 |
+| 14.03.2017 | 01.04.2017 | § 205 Abs. 1 | geändert | G 2017-049 |
 
 [^1]: GR 1999 405
 [^2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 2, 40 und 70 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
@@ -2843,7 +2845,7 @@ K 1999 3078 | G 2000 1
 [^19]: SRL Nr. 40
 [^20]: SR 281.1
 [^21]: SR 281.1
-[^22]: Gemäss Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286), wurde die Bezeichnung «Handelsregisteramt» durch «Dienststelle Gemeinden, Handelsregister und Staatsarchiv» ersetzt.
+[^22]: Gestützt auf § 23 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde die Bezeichnung «Dienststelle Gemeinden, Handelsregister und Staatsarchiv» durch «Dienststelle Handelsregister und Staatsarchiv» ersetzt. Die Änderung trat am 1. April 2017 in Kraft.
 [^23]: SR 221.301
 [^24]: SR 312.0
 [^25]: G XIII 243 (SRL Nr. 620)
