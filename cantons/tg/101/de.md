@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "101"
 title: "Verfassung des Kantons Thurgau"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/101/versions/368/show_as_json"
+version: "2017-04-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/101/versions/1377/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17412"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung des Kantons Thurgau
 
-vom 16.03.1987 (Stand 01.01.2012)
+vom 16.03.1987 (Stand 01.04.2017)
 
 # 1. Stellung des Kantons
 
@@ -588,9 +588,13 @@ vom 16.03.1987 (Stand 01.01.2012)
 
 ###### § 77 Raumplanung, Bauwesen
 
-<sup>1</sup> Kanton und Gemeinden ordnen Nutzung und Überbauung des Bodens.
+<sup>1</sup> Kanton und Gemeinden ordnen die zweckmässige und haushälterische Nutzung und Überbauung des Bodens. \*
 
-<sup>2</sup> Sie können Massnahmen zur Förderung des Wohnungsbaus treffen.
+<sup>2</sup> Sie sorgen für die Erhaltung des Nichtsiedlungsgebietes. \*
+
+<sup>3</sup> Sie treffen Massnahmen für eine qualitativ hochwertige Siedlungsentwicklung nach innen und zur Stärkung der Siedlungserneuerung. \*
+
+<sup>4</sup> Sie können Massnahmen zur Förderung des Wohnungsbaus treffen. \*
 
 ###### § 78 Öffentliche Sachen, Wasserbau, Strassen
 
@@ -616,7 +620,7 @@ vom 16.03.1987 (Stand 01.01.2012)
 
 <sup>2</sup> Er kann eigene Betriebe führen.
 
-###### § 82 Wasser, Energie, Förderung Energieeffizienz
+###### § 82 Wasser, Energie, Förderung Energieeffizienz \*
 
 <sup>1</sup> Kanton und Gemeinden sorgen für die Bereitstellung von Wasser und Energie. Sie fördern Massnahmen zur sparsamen Verwendung.
 
@@ -773,6 +777,11 @@ ABl. 50/1989
 | § 56 | 17.06.2009 | 01.01.2011 | geändert | ABl. 26/2009 |
 | § 59 Abs. 3 | 20.12.2000 | 01.06.2004 | geändert | ABl. 1/2001 |
 | § 72 | 10.02.1999 | 01.10.2001 | Titel geändert | ABl. 7/1999 |
+| § 77 Abs. 1 | 17.08.2016 | 01.04.2017 | geändert | ABl. 34/2016 |
+| § 77 Abs. 2 | 17.08.2016 | 01.04.2017 | geändert | ABl. 34/2016 |
+| § 77 Abs. 3 | 17.08.2016 | 01.04.2017 | eingefügt | ABl. 34/2016 |
+| § 77 Abs. 4 | 17.08.2016 | 01.04.2017 | eingefügt | ABl. 34/2016 |
+| § 82 | 08.12.2010 | 01.01.2012 | Titel geändert | ABl. 10/2011 |
 | § 82 Abs. 3 | 08.12.2010 | 01.01.2012 | geändert | ABl. 10/2011 |
 | § 99 | 20.12.2000 | 01.06.2004 | aufgehoben | ABl. 1/2001 |
 | § 99 | 17.06.2009 | 01.01.2011 | geändert | ABl. 26/2009 |
