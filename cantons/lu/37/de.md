@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 lang: "de"
-version: "2017-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/37/versions/2912/show_as_json"
+version: "2017-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/37/versions/3034/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10210"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen
 
-vom 06.05.2003 (Stand 01.01.2017)
+vom 06.05.2003 (Stand 01.04.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -189,7 +189,7 @@ beschliesst:
   -  Dienststelle Wirtschaft und Arbeit
 - e. Justiz- und Sicherheitsdepartement
   -  Departementssekretariat
-  -  Dienststelle Gemeinden, Handelsregister und Staatsarchiv
+  -  Dienststelle Handelsregister und Staatsarchiv
   -  …
   -  …
   -  Luzerner Polizei; Leitung: Polizeikommandant oder -kommandantin
@@ -256,6 +256,7 @@ G 2003 127
 | § 8 Abs. 1, d., 5. | 18.01.2011 | 01.02.2011 | geändert | G 2011 34 |
 | § 8 Abs. 1, e., 1. | 13.11.2007 | 01.01.2008 | geändert | G 2007 324 |
 | § 8 Abs. 1, e., 2. | 25.06.2013 | 01.01.2014 | geändert | G 2013 286 |
+| § 8 Abs. 1, e., 2. | 14.03.2017 | 01.04.2017 | geändert | G 2017-049 |
 | § 8 Abs. 1, e., 3. | 13.11.2007 | 01.01.2008 | aufgehoben | G 2007 324 |
 | § 8 Abs. 1, e., 4. | 25.06.2013 | 01.01.2014 | aufgehoben | G 2013 286 |
 | § 8 Abs. 1, e., 5. | 10.11.2009 | 01.01.2010 | geändert | G 2009 369 |
@@ -319,6 +320,7 @@ G 2003 127
 | 24.11.2015 | 01.01.2016 | § 4 Abs. 1, c<sup>bis</sup>. | eingefügt | G 2015 341 |
 | 24.11.2015 | 01.01.2016 | § 6 Abs. 1, e. | aufgehoben | G 2015 341 |
 | 30.08.2016 | 01.01.2017 | § 8 Abs. 1, d., 4<sup>bis</sup>. | eingefügt | G 2016-38 |
+| 14.03.2017 | 01.04.2017 | § 8 Abs. 1, e., 2. | geändert | G 2017-049 |
 
 [^1]: SRL Nr. 20
 [^2]: SRL Nr. 20
