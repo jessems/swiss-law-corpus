@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.835"
 title: "Studienordnung für den Masterstudiengang Wirtschaftsinformatik an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2014-08-01"
-source: "https://zh.odat.ch/cc/414.253.835-085.html"
+version: "2017-04-01"
+source: "https://zh.odat.ch/cc/414.253.835-096.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23891"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -75,6 +75,10 @@ An der ZHAW oder andernorts auf konsekutiver Masterebene erworbene Credits sind 
 
 Bewerberinnen und Bewerber, die von den Partnerhochschulen nicht für den Studiengang zugelassen wurden, können im gleichen Studienjahrgang nicht von der ZHAW zugelassen werden.
 
+###### § 8a[^4] Endgültige Abweisung an einer anderen Hochschule
+
+Personen, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden, wird die Zulassung zum Studium verweigert. Die Entscheidung liegt bei der Studienleitung.
+
 # C. Module
 
 ###### § 9 Modulsprachen und Modultypen
@@ -101,7 +105,7 @@ Bewerberinnen und Bewerber, die von den Partnerhochschulen nicht für den Studie
 
 ###### § 11 Noten
 
-<sup>1</sup> Leistungsnachweise werden auf einer Notenskala von 6 bis 1 bewertet. Der Anhang zur Studienordnung regelt die Abstufung der Notenskala. 4 und höhere Noten bezeichnen bestandene Leistungsnachweise; Noten unter 4 bezeichnen nicht bestandene Leistungsnachweise. Sämtliche Module sind zu benoten.[^4]
+<sup>1</sup> Leistungsnachweise werden auf einer Notenskala von 6 bis 1 bewertet. Der Anhang zur Studienordnung regelt die Abstufung der Notenskala. 4 und höhere Noten bezeichnen bestandene Leistungsnachweise; Noten unter 4 bezeichnen nicht bestandene Leistungsnachweise. Sämtliche Module sind zu benoten.[^5]
 
 <sup>2</sup> Für einzelne Leistungsnachweise kann auch die Bewertung «bestanden» und «nicht bestanden» vergeben werden. Werden mehrere Leistungsnachweise im Modul eingefordert, so werden die Modalitäten der Notenermittlung auf Modulebene im Modulbeschrieb festgehalten.
 
@@ -117,7 +121,7 @@ Bewerberinnen und Bewerber, die von den Partnerhochschulen nicht für den Studie
 
 <sup>1</sup> Ein Modul ist bestanden, wenn
 
-- a. [^4] bei benoteten Leistungsnachweisen die Modulnote mindestens 4,0 ist und
+- a. [^5] bei benoteten Leistungsnachweisen die Modulnote mindestens 4,0 ist und
 - b. bei nicht benoteten Leistungsnachweisen alle Leistungsnachweise mit «bestanden» bewertet sind.
 
 <sup>2</sup> Ist ein Modul nicht bestanden, dürfen alle nicht bestandenen Leistungsnachweise wiederholt werden.
@@ -146,15 +150,15 @@ Das Studium ist bestanden, wenn
 
 <sup>4</sup> Unter Voraussetzung einer repräsentativen Anzahl Studierender des Studiengangs enthält das Diplomzeugnis eine gesamthafte ECTS-Bewertung, die auf der Grundlage der Gesamtnoten bestimmt wird. Die prozentuale Verteilung der vergebenen Noten wird im Diploma Supplement festgehalten.
 
-# F. Übergangsbestimmungen zur Änderung vom 23. Januar 2014[^5]
+# F. Übergangsbestimmungen zur Änderung vom 23. Januar 2014[^6]
 
-###### § 16[^5] Übergangsbestimmungen
+###### § 16[^6] Übergangsbestimmungen
 
 <sup>1</sup> Studierende mit Studienstart im Herbstsemester 2012/13 schliessen ihr Studium nach der Notenskala gemäss Fassung vom 14. Juni 2012 ab.
 
 <sup>2</sup> Für Studierende mit Studienstart ab Herbstsemester 2013/14 behalten die bereits erbrachten Leistungsnachweise ihre Gültigkeit und werden entsprechend der damals geltenden Notenskala ausgewiesen. Die Bewertung der Leistungsnachweise gemäss § 11 und dem Anhang zur Studienordnung erfolgt erst für Module, die ab Herbstsemester 2014/15 besucht werden.
 
-# Anhang[^5] zur Studienordnung für den Masterstudiengang Wirtschaftsinformatik an der Zürcher Hochschule für Angewandte Wissenschaften
+# Anhang[^6] zur Studienordnung für den Masterstudiengang Wirtschaftsinformatik an der Zürcher Hochschule für Angewandte Wissenschaften
 
 Der Anhang zur Studienordnung für den Masterstudiengang Wirtschaftsinformatik an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 
@@ -173,5 +177,6 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^1]: OS 67, 289; Begründung siehe ABl 2012-07-13. Vom Fachhochschulrat genehmigt am 3. Juli 2012.
 [^2]: Inkrafttreten: 1. September 2012.
 [^3]: LS 414.252.3.
-[^4]: Fassung gemäss B vom 23. Januar 2014 (OS 69, 206; ABl 2014-02-14). In Kraft seit 1. August 2014.
-[^5]: Eingefügt durch B vom 23. Januar 2014 (OS 69, 206; ABl 2014-02-14). In Kraft seit 1. August 2014.
+[^4]: Eingefügt durch B vom 3. November 2016 (OS 72, 119; ABl 2017-01-13). In Kraft seit 1. April 2017.
+[^5]: Fassung gemäss B vom 23. Januar 2014 (OS 69, 206; ABl 2014-02-14). In Kraft seit 1. August 2014.
+[^6]: Eingefügt durch B vom 23. Januar 2014 (OS 69, 206; ABl 2014-02-14). In Kraft seit 1. August 2014.
