@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.100"
 title: "Verordnung über die Gebühren im Gesundheitsbereich"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/45773/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/45774/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8541"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 500.100
 
 Verordnung über die Gebühren im Gesundheitsbereich
-Vom 12. April 2011 (Stand 1. Januar 2017)
+Vom 12. April 2011 (Stand 1. April 2017)
 
-Gestützt auf Art. 45 der Kantonsverfassung1) und Art. 75 Abs. 3 des Verwaltungsrechtspflegegesetzes 2)
+Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) und Art. 75 Abs. 3 des Verwaltungsrechtspflegegesetzes 2) *
 von der Regierung erlassen am 12. April 2011
 Art. 1
 Geltungsbereich
@@ -92,21 +92,15 @@ Art. 4
 Heilmittelgesetzgebung
 1
 Für das Prüfen eines Gesuchs um Erteilung beziehungsweise Erneuerung von Bewilligungen gemäss Heilmittelgesetzgebung werden folgende Gebühren erhoben:
-a)
-Betrieb einer öffentlichen Apotheke: Fr. 500.–
-b)
-Betrieb einer Privatapotheke in Arzt- und Zahnarztpraxen, Spitälern, Kliniken,
-Pflegeheimen: Fr. 500.–
-c)
-Betrieb einer Drogerie: Fr. 500.–
+a) * Betrieb einer öffentlichen Apotheke: Fr. 200.– bis Fr. 600.–
+b) * Betrieb einer Privatapotheke in Arzt- und Zahnarztpraxen, Spitälern, Kliniken,
+Pflegeheimen: Fr. 100.– bis Fr. 500.–
+c) * Betrieb einer Drogerie: Fr. 200.– bis Fr. 600.–
 d) * Bestätigung für das Inverkehrbringen von nach eigener Formel hergestellten
-Arzneimitteln: Fr. 100.–
-e)
-Lagerung von Blut und Blutprodukten: Fr. 500.–
-f)
-Versandhandel mit Arzneimitteln: Fr. 500.–
-g)
-Abgabe von Arzneimitteln in Ausstellungen: Fr. 300.–
+Arzneimitteln: Fr. 50.– bis Fr. 200.–
+e) * Lagerung von Blut und Blutprodukten: Fr. 200.– bis Fr. 600.–
+f) * Versandhandel mit Arzneimitteln: Fr. 300.– bis Fr. 1000.–
+g) * Abgabe von Arzneimitteln in Ausstellungen: Fr. 100.– bis Fr. 300.–
 
 2
 
@@ -152,14 +146,28 @@ der Begutachtung.
 2
 Für Studien, die im Interesse der Patientinnen und Patienten liegen und von keinem
 Sponsor unterstützt werden, können die Gebühren herabgesetzt oder erlassen werden.
-Art. 8
-Mutationen von Bewilligungen
-1
-Für die Vornahme von Mutationen bei bestehenden Bewilligungen wird eine Gebühr von 80 bis 200 Franken erhoben.
+3
+Die für die ethisch-medizinische Begutachtung zu entrichtende Gebühr bestimmt
+sich nach dem Reglement der Kantonalen Ethikkommission Zürich 1). *
+
+1)
+
+www.kek.zh.ch/Internet/gesundheitsdirektion/kek/de/rechtliche_grundlagen.html
 
 3
 
 500.100
+Art. 8
+Anpassung von Bewilligungen *
+1
+Für die Anpassung bestehender Bewilligungen wird in folgenden Fällen eine Gebühr von 80 bis 300 Franken erhoben: *
+a) * Übernahme durch eine neue Trägerschaft oder Institution;
+b) * Namensänderung der Trägerschaft oder Institution;
+c) * Änderung der Trägerschaft oder Institution;
+d) * neue Inhaberin beziehungsweise neuer Inhaber;
+e) * Namensänderung der Bewilligungsinhaberin beziehungsweise des Bewilligungsinhabers;
+f) * Wechsel der verantwortlichen oder leitenden Person oder der Konsiliarapothekerin beziehungsweise des Konsiliarapothekers;
+g) * neuer Standort oder Adressänderung.
 Art. 9
 Beglaubigungen
 1
@@ -216,6 +224,24 @@ Beschluss
 01.07.2014
 01.07.2014
 13.06.2016
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
 
 Inkrafttreten
 01.05.2011
@@ -238,6 +264,24 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.01.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
 
 Element
 Erlass
@@ -260,6 +304,24 @@ Art. 5 Abs. 1
 Art. 5 Abs. 2
 Art. 5 Abs. 3
 Art. 3a
+Ingress
+Art. 4 Abs. 1, a)
+Art. 4 Abs. 1, b)
+Art. 4 Abs. 1, c)
+Art. 4 Abs. 1, d)
+Art. 4 Abs. 1, e)
+Art. 4 Abs. 1, f)
+Art. 4 Abs. 1, g)
+Art. 7 Abs. 3
+Art. 8
+Art. 8 Abs. 1
+Art. 8 Abs. 1, a)
+Art. 8 Abs. 1, b)
+Art. 8 Abs. 1, c)
+Art. 8 Abs. 1, d)
+Art. 8 Abs. 1, e)
+Art. 8 Abs. 1, f)
+Art. 8 Abs. 1, g)
 
 Änderung
 Erstfassung
@@ -282,9 +344,45 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2016-012
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
 
 5
 
@@ -293,6 +391,7 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
 Art. 2 Abs. 1
 Art. 2 Abs. 2
 Art. 2 Abs. 3
@@ -305,18 +404,36 @@ Art. 3 Abs. 1, g)
 Art. 3 Abs. 1, h)
 Art. 3 Abs. 2
 Art. 3a
+Art. 4 Abs. 1, a)
+Art. 4 Abs. 1, b)
+Art. 4 Abs. 1, c)
 Art. 4 Abs. 1, d)
+Art. 4 Abs. 1, d)
+Art. 4 Abs. 1, e)
+Art. 4 Abs. 1, f)
+Art. 4 Abs. 1, g)
 Art. 4 Abs. 2
 Art. 4 Abs. 3
 Art. 5 Abs. 1
 Art. 5 Abs. 2
 Art. 5 Abs. 3
+Art. 7 Abs. 3
+Art. 8
+Art. 8 Abs. 1
+Art. 8 Abs. 1, a)
+Art. 8 Abs. 1, b)
+Art. 8 Abs. 1, c)
+Art. 8 Abs. 1, d)
+Art. 8 Abs. 1, e)
+Art. 8 Abs. 1, f)
+Art. 8 Abs. 1, g)
 Art. 11
 
 6
 
 Beschluss
 12.04.2011
+21.03.2017
 01.07.2014
 01.07.2014
 01.07.2014
@@ -329,16 +446,34 @@ Beschluss
 01.07.2014
 01.07.2014
 13.06.2016
+21.03.2017
+21.03.2017
+21.03.2017
+01.07.2014
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
 01.07.2014
 01.07.2014
 01.07.2014
 01.07.2014
 01.07.2014
-01.07.2014
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
 21.05.2013
 
 Inkrafttreten
 01.05.2011
+01.04.2017
 01.08.2014
 01.08.2014
 01.08.2014
@@ -351,12 +486,29 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.01.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.08.2014
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
 01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
-01.08.2014
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
 01.06.2013
 
 Änderung
@@ -365,22 +517,58 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
 geändert
 eingefügt
-geändert
+eingefügt
 eingefügt
 geändert
 geändert
 eingefügt
 geändert
+eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 totalrevidiert
 
 AGS Fundstelle
+2017-013
 2016-012
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
 -
