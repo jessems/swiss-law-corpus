@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "222.153.231"
 title: "Contrat-type de travail prévoyant des salaires minimaux pour le personnel au service de la vente dans le commerce de détail"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/51108/fr"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/51110/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9678"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Contrat-type de travail
 prévoyant des salaires minimaux pour le personnel au service
 de la vente dans le commerce de détail
-du 26 novembre 2013
+du 7 mars 2017
 
 Le Gouvernement de la République et Canton du Jura,
 vu l'article 360a du Code des obligations (CO)1),
@@ -40,29 +40,28 @@ fédérale du 13 mars 1964 sur le travail dans l'industrie, l'artisanat et le
 commerce3) (personnel familial).
 Terminologie
 
-Art. 2 Les termes du présent contrat-type de travail utilisés pour désigner des
-personnes s’appliquent indifféremment aux femmes et aux hommes.
+Art. 2 Les termes utilisés dans le présent contrat-type de travail pour
+désigner des personnes s'appliquent indifféremment aux femmes et aux
+hommes.
 
 Salaires
 
 Art. 3 1 Le salaire est payé mensuellement, douze fois par année, au plus
 tard le dernier jour du mois.
-2 Les salaires minima de base, respectivement mensuels et à l’heure, sont les
+2 Les salaires minima de base, sans la part du 13 e salaire, respectivement
 
-suivants :
+mensuels et à l’heure, tenant compte de la formation et de l’expérience dans
+la branche de la vente, sont les suivants :
 
 1
 
 222.153.231
 
-moins de 18 ans
 Non qualifié
 
-plus de 18 ans
+Formation 2 ans
 
-CFC de vente
-
-Gestionnaire de vente
+Formation 3 ans
 
 Expérience
 
@@ -70,13 +69,9 @@ Mensuel
 
 Horaire
 
-sans
+moins de 5 ans
 
-CHF 3'020
-
-CHF 16.60
-
-moins de 5 ans CHF 3'120
+CHF 3'120
 
 CHF 17.15
 
@@ -86,7 +81,9 @@ CHF 3'280
 
 CHF 18.05
 
-moins de 3 ans CHF 3'280
+moins de 3 ans
+
+CHF 3'280
 
 CHF 18.05
 
@@ -96,27 +93,36 @@ CHF 3'380
 
 CHF 18.60
 
-moins de 3 ans CHF 3'430
+moins de 3 ans
+
+CHF 3'430
 
 CHF 18.85
 
 plus de 3 ans
 
-CHF 20.00
-
 CHF 3'640
 
-3 L’employeur verse un treizième salaire dès le quatrième mois de service.
-4 Les salaires mentionnés à l’alinéa 2 sont basés sur l’indice suisse des prix à
+CHF 20.00
 
-la consommation moyen de l’année 2012 (108.8 points).
+3 En ce qui concerne les salaires mensuels, le salaire minimum est calculé en
+
+fonction d’une durée hebdomadaire de travail de 42 heures.
+4
+
+L’employeur verse un treizième salaire dès le premier mois de service.
+
+5 Les salaires mentionnés à l’alinéa 2 sont basés sur l’indice suisse des prix à
+
+la consommation moyen de l’année 2015 (97.9 points; indice de référence :
+décembre 2010 = 100 points).
 Effets
 
 Art. 4 1 Il ne peut être dérogé au contenu du présent contrat-type de travail
 en défaveur du travailleur.
-2 Les dispositions du contrat-type de travail pour le personnel au service de la
+2 Les dispositions du contrat-type de travail du 20 juin 2006 pour le personnel
 
-vente dans le commerce de détail du 20 juin 2006 4) s’appliquent pour le
+au service de la vente dans le commerce de détail4) s’appliquent pour le
 surplus.
 3 Le droit fédéral impératif est réservé.
 
@@ -130,19 +136,21 @@ existants dès son entrée en vigueur.
 Entrée en
 vigueur
 
-Art. 6 1 Le présent contrat-type de travail entre en vigueur le 1er janvier 2014.
-2 La durée de la validité du présent contrat-type de travail est limitée à trois
+Art. 6 1 Le présent contrat-type de travail entre en vigueur le 1er avril 2017.
 
-ans à compter de son entrée en vigueur.
-Delémont, le 26 novembre 2013
-
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Michel Probst
-Le chancelier : Jean-Christophe Kübler
 2
 
 222.153.231
+
+2 La durée de la validité du présent contrat-type de travail est limitée à trois
+
+ans à compter de son entrée en vigueur.
+Delémont, le 7 mars 2017
+
+AU NOM DU GOUVERNEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+La présidente : Nathalie Barthoulot
+Le chancelier : Jean-Christophe Kübler
 
 1)
 2)
