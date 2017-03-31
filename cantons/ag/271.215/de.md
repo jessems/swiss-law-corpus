@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "271.215"
 title: "Verordnung über die elektronische Übermittlung in Verfahren vor Verwaltungs- und Verwaltungsjustizbehörden"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/5986/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/5988/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1573"
 format: "pdf"
 ---
@@ -15,27 +15,31 @@ Verordnung
 über die elektronische Übermittlung in Verfahren vor
 Verwaltungs- und Verwaltungsjustizbehörden
 (ÜbermittlungsV)
-Vom 9. Mai 2012 (Stand 1. Juli 2012)
+Vom 9. Mai 2012 (Stand 1. April 2017)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 7 Abs. 5 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1),
+gestützt auf § 7 Abs. 5 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungs rechtspflegegesetz, VRPG) vom 4. Dezember 2007 1),
 beschliesst:
 
 1. Allgemeine Bestimmungen
 § 1
 Gegenstand und Geltungsbereich
 1
-Diese Verordnung regelt die Modalitäten des elektronischen Verkehrs zwischen
-den Verfahrensbeteiligten und den Verwaltungs- und Verwaltungsjustizbehörden.
+Diese Verordnung regelt die Modalitäten des elektronischen Verkehrs zwischen den
+Verfahrensbeteiligten und den Verwaltungs- und Verwaltungsjustizbehörden.
 2
 Für Verfahren vor Gemeindebehörden gilt diese Verordnung, wenn die Gemeinde
-über einen qualifizierten elektronischen Zugang verfügt.
+über einen qualifizierten elektronischen Zugang oder über eine Schnittstelle zum
+Kanton für Eingaben gemäss § 4a verfügt. *
 § 2
-Qualifizierter elektronischer Zugang
+Qualifizierte elektronische Zugänge *
 1
 Als qualifizierte elektronische Zugänge gelten die vom Bund gestützt auf die Verordnung über die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren vom 18. Juni 2010 2)
 anerkannten Plattformen.
-
+2
+Für erstinstanzliche, nicht fristgebundene Eingaben gilt auch der den Qualitäts- und
+Sicherheitsstandards der Bundes-E-Government-Plattform (eCH) entsprechende
+kantonale Online-Schalter als qualifizierter elektronischer Zugang. *
 1)
 2)
 
@@ -52,33 +56,47 @@ AGS 2012/3-13
 Elektronische Signatur
 1
 Als anerkannte elektronische Signatur gilt eine qualifizierte Signatur, die auf einem
-qualifizierten Zertifikat einer anerkannten Anbieterin von Zertifizierungsdiensten
-gemäss dem Bundesgesetz über Zertifizierungsdienste im Bereich der elektronischer
-Signatur (Bundesgesetz über die elektronische Signatur, ZertES) vom 19. Dezember
-2003 1) beruht.
+qualifizierten Zertifikat einer anerkannten Anbieterin von Zertifizierungsdiensten gemäss dem Bundesgesetz über Zertifizierungsdienste im Bereich der elektronischen
+Signatur und anderer Anwendungen digitaler Zertifikate (Bundesgesetz über die
+elektronische Signatur, ZertES) vom 18. März 2016 1) beruht. *
 
 2. Eingaben an Behörden
 § 4
 Eingaben
 1
-Eingaben an eine Behörde sind an die Adresse auf der von ihr verwendeten anerkannten Zustellplattform zu übermitteln.
+Eingaben an eine Behörde sind an die Adresse auf der von ihr verwendeten aner kannten Zustellplattform zu übermitteln.
 2
 Unterschriftsbedürftige Dokumente müssen mit einer anerkannten elektronischen
 Signatur versehen sein.
+§ 4a * Eingaben ohne elektronische Signatur
+1
+Eingaben, ausgenommen Einwendungen, Einsprachen und Aufsichtsanzeigen, sind
+ohne anerkannte elektronische Signatur in erstinstanzlichen Verwaltungsverfahren
+zulässig, wenn sie
+a)
+auf dem für das entsprechende Verfahren zur Verfügung gestellten elektronischen Zugang erfolgen und
+b)
+eine handschriftlich unterzeichnete, eingescannte Liste der eingereichten Unterlagen enthalten.
+2
+Im Baugesuchsverfahren sind die Pläne vermasst einzureichen.
 § 5
 Verzeichnis
+1
 Das Departement Finanzen und Ressourcen veröffentlicht auf der Internetseite des
 Kantons ein Verzeichnis, in welchem die für elektronische Eingaben zugelassenen
 Adressen der kantonalen und kommunalen Behörden aufgeführt sind.
-
-1
-
 § 6
 Format
-Die Parteien haben ihre Eingaben einschliesslich Beilagen im Format PDF zu
-übermitteln.
 1
+Die Parteien haben ihre Eingaben einschliesslich Beilagen im Format PDF zu übermitteln.
 
+1)
+
+2
+
+SR 943.03
+
+271.215
 3. Elektronische Eröffnung von Entscheiden
 § 7
 Voraussetzungen
@@ -94,32 +112,24 @@ Die Zustimmung kann jederzeit widerrufen werden.
 Zustimmung und Widerruf müssen schriftlich oder in einer anderen Form, die den
 Nachweis durch Text ermöglicht, erfolgen; sie können auch mündlich zu Protokoll
 gegeben werden.
-1)
-
-2
-
-SR 943.03
-
-271.215
 § 8
 Zustellung
 1
 Die Zustellung erfolgt über eine anerkannte Zustellplattform.
 § 9
 Format und Unterzeichnung
+1
 Entscheide der Behörden sind im Format PDF/A, Beilagen im Format PDF zu
 übermitteln.
 2
 Entscheide müssen mit einer anerkannten elektronischen Signatur versehen sein.
-1
-
 § 10
 Zustellungszeitpunkt
+1
 Als Zeitpunkt der Zustellung gilt das Herunterladen aus dem elektronischen Postfach, das für die jeweiligen Adressaten auf der anerkannten Zustellplattform eingerichtet worden ist.
 2
 Am siebten Tag nach erfolgter Bereitstellung im elektronischen Postfach gilt die
 Zustellung als erfolgt.
-1
 
 4. Schlussbestimmung
 § 11
@@ -127,6 +137,9 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Juli 2012 in Kraft.
 
+3
+
+271.215
 Aarau, 9. Mai 2012
 
 Regierungsrat Aargau
@@ -135,4 +148,84 @@ HOCHULI
 Staatsschreiber
 GRÜNENFELDER
 
-3
+4
+
+271.215
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+11.01.2017
+11.01.2017
+11.01.2017
+11.01.2017
+11.01.2017
+
+Inkrafttreten
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+
+Element
+§ 1 Abs. 2
+§2
+§ 2 Abs. 2
+§ 3 Abs. 1
+§ 4a
+
+Änderung
+geändert
+Titel geändert
+eingefügt
+geändert
+eingefügt
+
+AGS Fundstelle
+AGS 2017/3-2
+AGS 2017/3-2
+AGS 2017/3-2
+AGS 2017/3-2
+AGS 2017/3-2
+
+5
+
+271.215
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 1 Abs. 2
+§2
+§ 2 Abs. 2
+§ 3 Abs. 1
+§ 4a
+
+6
+
+Beschluss
+11.01.2017
+11.01.2017
+11.01.2017
+11.01.2017
+11.01.2017
+
+Inkrafttreten
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+
+Änderung
+geändert
+Titel geändert
+eingefügt
+geändert
+eingefügt
+
+AGS Fundstelle
+AGS 2017/3-2
+AGS 2017/3-2
+AGS 2017/3-2
+AGS 2017/3-2
+AGS 2017/3-2
