@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.100"
 title: "Verordnung über die Gebühren im Gesundheitsbereich"
 lang: "it"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/45773/it"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/45774/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8541"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 500.100
 
 Ordinanza sulle tasse in campo sanitario
-del 12 aprile 2011 (stato 1 gennaio 2017)
+del 12 aprile 2011 (stato 1 aprile 2017)
 
 emanata dal Governo il 12 aprile 2011
-visti l'art. 45 della Costituzione cantonale1) e l'art. 75 cpv. 3 della legge sulla giustizia
-amministrativa2)
+visti l'art. 45 cpv. 1 della Costituzione cantonale1) e l'art. 75 cpv. 3 della legge sulla
+giustizia amministrativa 2) *
 Art. 1
 Campo d'applicazione
 1
@@ -91,20 +91,15 @@ Art. 4
 Legislazione sugli agenti terapeutici
 1
 Per l'esame di una domanda di rilascio o di rinnovo di autorizzazioni conforme mente alla legislazione sugli agenti terapeutici vengono riscosse le tasse seguenti:
-a)
-esercizio di una farmacia pubblica: fr. 500.–
-b)
-esercizio di una farmacia privata in studi di medici o dentisti, ospedali, clini che, case di cura: fr. 500.–
-c)
-esercizio di una drogheria: fr. 500.–
+a) * esercizio di una farmacia pubblica: da fr. 200.– a fr. 600.–
+b) * esercizio di una farmacia privata in studi di medici o dentisti, ospedali, clini che, case di cura: da fr. 100.– a fr. 500.–
+c) * esercizio di una drogheria: da fr. 200.– a fr. 600.–
 d) * conferma per l'immissione in commercio di medicamenti fabbricati secondo
-formula propria: fr. 100.–
-e)
-immagazzinamento di sangue e di suoi derivati: fr. 500.–
-f)
-vendita per corrispondenza di medicamenti: fr. 500.–
-g)
-dispensazione di medicamenti durante delle esposizioni: fr. 300.–
+formula propria: da fr. 50.– a fr. 200.–
+e) * immagazzinamento di sangue e di suoi derivati: da fr. 200.– a fr. 600.–
+f) * vendita per corrispondenza di medicamenti: da fr. 300.– a fr. 1000.–
+g) * dispensazione di medicamenti durante delle esposizioni: da fr. 100.– a
+fr. 300.–
 
 2
 
@@ -151,38 +146,56 @@ La Commissione etica cantonale riscuote per la sua attività una tassa da 500 a
 2
 Per studi che rientrano nell'interesse dei pazienti e che non godono del sostegno di
 alcuno sponsor, le tasse possono essere ridotte o condonate.
+3
+La tassa da versare per la perizia etico-medica viene determinata in base al regolamento della Commissione etica cantonale di Zurigo 1). *
 Art. 8
-Modifiche di autorizzazioni
+Adeguamento di autorizzazioni *
 1
-Per le modifiche ad autorizzazioni esistenti viene riscossa una tassa da 80 a
-200 franchi.
-Art. 9
-Autenticazioni
-1
-Per l'autenticazione di documenti viene riscossa una tassa di 50 franchi.
+Per l'adeguamento di autorizzazioni esistenti, nei seguenti casi viene riscossa una
+tassa da 80 a 300 franchi: *
+a) * rilevamento da parte di un nuovo ente responsabile o di una nuova istituzione;
+b) * cambiamento del nome dell'ente responsabile o dell'istituzione;
+1)
+
+www.kek.zh.ch/Internet/gesundheitsdirektion/kek/de/rechtliche_grundlagen.html
 
 3
 
 500.100
+c) *
+d) *
+e) *
+f) *
+
+cambiamento dell'ente responsabile o dell'istituzione;
+nuovo proprietario;
+cambiamento del nome del titolare dell'autorizzazione;
+cambiamento della persona responsabile o del direttore oppure del farmacista
+consulente;
+g) * nuova sede o cambiamento di indirizzo.
+Art. 9
+Autenticazioni
+1
+Per l'autenticazione di documenti viene riscossa una tassa di 50 franchi.
 Art. 10
 Clausola generale
 1
 Per le autorizzazioni non elencate nominalmente negli articoli da 1 a 9 della presente ordinanza, per decisioni, controlli, come pure per altre attività e accertamenti,
-le spese procedurali si conformano alla legge sulla giustizia amministrativa 1).
+le spese procedurali si conformano alla legge sulla giustizia amministrativa 2).
 Art. 11 *
 
-Modifica di atti normativi2)
+Modifica di atti normativi3)
 
 Art. 12
 Entrata in vigore, abrogazione del diritto previgente
 1
 La presente ordinanza entra in vigore il 1° maggio 2011.
 2
-L'ordinanza sulle tasse in campo sanitario del 1° dicembre 1998 3) è abrogata.
+L'ordinanza sulle tasse in campo sanitario del 1° dicembre 1998 4) è abrogata.
 
-1)
 2)
 3)
+4)
 
 4
 
@@ -214,6 +227,24 @@ Decisione
 01.07.2014
 01.07.2014
 13.06.2016
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
 
 Entrata in vigore
 01.05.2011
@@ -236,6 +267,24 @@ Entrata in vigore
 01.08.2014
 01.08.2014
 01.01.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
 
 Elemento
 atto normativo
@@ -258,6 +307,24 @@ Art. 5 cpv. 1
 Art. 5 cpv. 2
 Art. 5 cpv. 3
 Art. 3a
+ingresso
+Art. 4 cpv. 1, a)
+Art. 4 cpv. 1, b)
+Art. 4 cpv. 1, c)
+Art. 4 cpv. 1, d)
+Art. 4 cpv. 1, e)
+Art. 4 cpv. 1, f)
+Art. 4 cpv. 1, g)
+Art. 7 cpv. 3
+Art. 8
+Art. 8 cpv. 1
+Art. 8 cpv. 1, a)
+Art. 8 cpv. 1, b)
+Art. 8 cpv. 1, c)
+Art. 8 cpv. 1, d)
+Art. 8 cpv. 1, e)
+Art. 8 cpv. 1, f)
+Art. 8 cpv. 1, g)
 
 Cambiamento
 prima versione
@@ -280,9 +347,45 @@ modifica
 modifica
 introduzione
 introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+modifica titolo
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
 2016-012
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
 
 5
 
@@ -291,6 +394,7 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+ingresso
 Art. 2 cpv. 1
 Art. 2 cpv. 2
 Art. 2 cpv. 3
@@ -303,18 +407,36 @@ Art. 3 cpv. 1, g)
 Art. 3 cpv. 1, h)
 Art. 3 cpv. 2
 Art. 3a
+Art. 4 cpv. 1, a)
+Art. 4 cpv. 1, b)
+Art. 4 cpv. 1, c)
 Art. 4 cpv. 1, d)
+Art. 4 cpv. 1, d)
+Art. 4 cpv. 1, e)
+Art. 4 cpv. 1, f)
+Art. 4 cpv. 1, g)
 Art. 4 cpv. 2
 Art. 4 cpv. 3
 Art. 5 cpv. 1
 Art. 5 cpv. 2
 Art. 5 cpv. 3
+Art. 7 cpv. 3
+Art. 8
+Art. 8 cpv. 1
+Art. 8 cpv. 1, a)
+Art. 8 cpv. 1, b)
+Art. 8 cpv. 1, c)
+Art. 8 cpv. 1, d)
+Art. 8 cpv. 1, e)
+Art. 8 cpv. 1, f)
+Art. 8 cpv. 1, g)
 Art. 11
 
 6
 
 Decisione
 12.04.2011
+21.03.2017
 01.07.2014
 01.07.2014
 01.07.2014
@@ -327,16 +449,34 @@ Decisione
 01.07.2014
 01.07.2014
 13.06.2016
+21.03.2017
+21.03.2017
+21.03.2017
+01.07.2014
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
 01.07.2014
 01.07.2014
 01.07.2014
 01.07.2014
 01.07.2014
-01.07.2014
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
 21.05.2013
 
 Entrata in vigore
 01.05.2011
+01.04.2017
 01.08.2014
 01.08.2014
 01.08.2014
@@ -349,12 +489,29 @@ Entrata in vigore
 01.08.2014
 01.08.2014
 01.01.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.08.2014
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
 01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
-01.08.2014
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
 01.06.2013
 
 Cambiamento
@@ -363,22 +520,58 @@ modifica
 modifica
 modifica
 modifica
-introduzione
-introduzione
-introduzione
-modifica
 modifica
 introduzione
-modifica
+introduzione
 introduzione
 modifica
 modifica
 introduzione
 modifica
+introduzione
 modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+modifica
+modifica
+introduzione
+introduzione
+modifica titolo
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
 introduzione
 revisione totale
 
 Rimando AGS
+2017-013
 2016-012
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
+2017-013
 -
