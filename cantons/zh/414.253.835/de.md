@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.835"
 title: "Studienordnung für den Masterstudiengang Wirtschaftsinformatik an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/133832/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/133835/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23891"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ und Umfang
 2 Die Regelstudiendauer beträgt vier Semester.
 3 Der Studiengang umfasst Studienleistungen im Umfang von 90 Credits.
 
-1. 7. 14 - 85
+1. 4. 17 - 96
 
 1
 
@@ -86,6 +86,13 @@ Masterstudiengang Wirtschaftsinformatik – ZHAW
 
 414.253.835
 
+§ 8 a.6 Personen, die an einer anderen Hochschule in einem inhalt- Endgültige
+lich entsprechenden Masterstudiengang endgültig abgewiesen wurden, Abweisung an
+anderen
+wird die Zulassung zum Studium verweigert. Die Entscheidung liegt einer
+Hochschule
+bei der Studienleitung.
+
 C. Module
 § 9. 1 Die Module werden in deutscher oder englischer Sprache Modulsprachen
 und
@@ -110,17 +117,18 @@ D. Prüfungen und andere Leistungsnachweise
 Notenskala. 4 und höhere Noten bezeichnen bestandene Leistungsnachweise; Noten unter 4 bezeichnen nicht bestandene Leistungsnachweise. Sämtliche Module sind zu benoten.5
 2 Für einzelne Leistungsnachweise kann auch die Bewertung «bestanden» und «nicht bestanden» vergeben werden. Werden mehrere Leistungsnachweise im Modul eingefordert, so werden die Modalitäten der
 Notenermittlung auf Modulebene im Modulbeschrieb festgehalten.
-3 Eine allfällige Nachbesserungsmöglichkeit ist nur für Projektarbeiten und die Masterarbeit möglich (Note 3,5 mit Prädikat «Nachbesserung möglich») und muss im Modulbeschrieb festgehalten werden.
-Nach erfolgter Nachbesserung kann höchstens die Note 4,0 vergeben
-werden.
 
-1. 7. 14 - 85
+1. 4. 17 - 96
 
 3
 
 414.253.835
 
 Masterstudiengang Wirtschaftsinformatik – ZHAW
+
+3 Eine allfällige Nachbesserungsmöglichkeit ist nur für Projektarbeiten und die Masterarbeit möglich (Note 3,5 mit Prädikat «Nachbesserung möglich») und muss im Modulbeschrieb festgehalten werden.
+Nach erfolgter Nachbesserung kann höchstens die Note 4,0 vergeben
+werden.
 
 Expertinnen
 und Experten
@@ -134,7 +142,7 @@ Wiederholung
 von Modulen
 
 § 13. 1 Ein Modul ist bestanden, wenn
-a.5 bei benoteten Leistungsnachweisen die Modulnote mindestens 4,0
+a. bei benoteten Leistungsnachweisen die Modulnote mindestens 4,0
 ist und
 b. bei nicht benoteten Leistungsnachweisen alle Leistungsnachweise
 mit «bestanden» bewertet sind.
@@ -143,6 +151,7 @@ mit «bestanden» bewertet sind.
 Termin zu wiederholen.
 4 Nicht bestandene Module können höchstens einmal wiederholt
 werden.
+5
 
 E. Studienabschluss und Masterdiplom
 Abschluss des
@@ -164,16 +173,16 @@ die Absolventin oder der Absolvent zur Zeit des Studienabschlusses
 immatrikuliert war. Es wird der Titel «Master of Science ZFH in Wirtschaftsinformatik» vergeben.
 3 Die Gesamtnote des Masterstudiums errechnet sich aus dem nach
 Credits gewichteten Durchschnitt aller Modulnoten.
-4 Unter Voraussetzung einer repräsentativen Anzahl Studierender
-des Studiengangs enthält das Diplomzeugnis eine gesamthafte ECTSBewertung, die auf der Grundlage der Gesamtnoten bestimmt wird.
-Die prozentuale Verteilung der vergebenen Noten wird im Diploma
-Supplement festgehalten.
-
 4
 
 Masterstudiengang Wirtschaftsinformatik – ZHAW
 
 414.253.835
+
+4 Unter Voraussetzung einer repräsentativen Anzahl Studierender
+des Studiengangs enthält das Diplomzeugnis eine gesamthafte ECTSBewertung, die auf der Grundlage der Gesamtnoten bestimmt wird.
+Die prozentuale Verteilung der vergebenen Noten wird im Diploma
+Supplement festgehalten.
 
 F. Übergangsbestimmungen zur Änderung vom 23. Januar 20144
 § 16.4 1 Studierende mit Studienstart im Herbstsemester 2012/13 Übergangsschliessen ihr Studium nach der Notenskala gemäss Fassung vom 14. Juni bestimmungen
@@ -192,7 +201,9 @@ OS 67, 289; Begründung siehe ABl 2012-07-13. Vom Fachhochschulrat genehmigt am 
 seit 1. August 2014.
 5 Fassung gemäss B vom 23. Januar 2014 (OS 69, 206; ABl 2014-02-14). In Kraft
 seit 1. August 2014.
-1. 7. 14 - 85
+6 Eingefügt durch B vom 3. November 2016 (OS 72, 119; ABl 2017-01-13). In
+Kraft seit 1. April 2017.
+1. 4. 17 - 96
 
 5
 
