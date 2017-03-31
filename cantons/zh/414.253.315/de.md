@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.315"
 title: "Studienordnung für den Masterstudiengang in Life Sciences des Departements Life Sciences und Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/132906/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/132907/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23678"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ durch die Studiengangleitung bewilligt wird.
 Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte
 Wissenschaften vom 29. Januar 2008 entspricht inhaltlich der Rahmenstudienordnung für den Master of Science in Life Sciences vom 15. Mai 2008, der von den
 Kooperationspartnern des Masterstudiengangs erarbeitet wurde.
-1. 7. 14 - 85
+1. 4. 17 - 96
 
 1
 
@@ -117,11 +117,12 @@ können Kandidatinnen und Kandidaten zurückgestellt werden.
 
 C. Studium
 § 11. Das Masterstudium kann in den folgenden Vertiefungen Vertiefungen
-durchgeführt werden:
+durchgeführt werden:5
 a. Food and Beverage Innovation,
 b. Pharmaceutical Biotechnology,
-c. Chemistry for the Life Sciences oder
-d. Natural Resource Sciences.
+c. Chemistry for the Life Sciences,
+d. Natural Resource Sciences oder
+e. Applied Computational Life Sciences.
 § 12. Das Masterstudium ist modular aufgebaut. Es bestehen fol- Modulkategorien
 gende Modulkategorien:
 a. Entrepreneurial Skills,
@@ -135,8 +136,7 @@ c. Wahlmodule.
 2 Pflichtmodule sind Module, die für den Abschluss einer bestimmten Vertiefung zwingend besucht werden müssen.
 3 Wahlpflichtmodule sind Module, die in Absprache mit den Betreuenden der Master Thesis aus einer Gruppe von Modulen ausgewählt werden müssen.
 4 Wahlmodule können in den Vertiefungsrichtungen freiwillig belegt werden.
-
-1. 7. 14 - 85
+1. 4. 17 - 96
 
 3
 
@@ -210,12 +210,13 @@ prüfenden Dozentin oder dem prüfenden Dozenten zu.
 des Moduls wiederholen.
 
 E. Studienabschluss und Masterdiplom
-§ 22. Das Masterstudium wird mit dem Titel «Master of Science Titel
+§ 22.5 Das Masterstudium wird mit dem Titel «Master of Science Titel
 ZFH in Life Sciences mit Vertiefung in
 a. Food and Beverage Innovation,
 b. Pharmaceutical Biotechnology,
-c. Chemistry for the Life Sciences oder
-d. Natural Resource Sciences»
+c. Chemistry for the Life Sciences,
+d. Natural Resource Sciences oder
+e. Applied Computational Life Sciences»
 abgeschlossen.
 § 23. Das Masterstudium ist erfolgreich abgeschlossen, wenn
 Abschlussa. in den in der Studienvereinbarung geforderten Modulen 90 Credits voraussetzungen
@@ -230,7 +231,7 @@ c. 40% Master Thesis.
 2 Wird auf der Basis der Abschlussbewertung ein ECTS-Grade
 ausgewiesen, ist im Anhang dessen Bedeutung festzulegen.
 
-1. 7. 14 - 85
+1. 4. 17 - 96
 
 5
 
@@ -252,11 +253,23 @@ Wissenschaften vom 14. Mai 2009.
 14. Mai 2009 aufgenommen haben, werden für das weitere Studium
 der vorliegenden Studienordnung unterstellt.
 
+G. Übergangsbestimmungen vom 16. November 20166
+§ 27.6 1 In der Vertiefung «Natural Resource Sciences» kann das
+Masterstudium letztmals im Herbstsemester 2017/2018 begonnen werden.
+2 Für Studierende der Vertiefung «Natural Resource Sciences» kommen die Übergangsbestimmungen der Studienordnung für den Masterstudiengang Environment and Natural Resources an der Zürcher
+Hochschule für Angewandte Wissenschaften vom 16. November 20164
+zur Anwendung.
+
 1
 
 OS 69, 278; Begründung siehe ABl 2014-04-25. Vom Fachhochschulrat genehmigt am 15. April 2014.
 2 Inkrafttreten: 1. August 2014.
 3 LS 414.252.3.
+4 LS 414.253.335.
+5 Fassung gemäss B vom 26. Mai 2016 (OS 71, 373; ABl 2016-07-22). In Kraft
+seit 1. April 2017.
+6 Eingefügt durch B vom 16. November 2016 (OS 72, 104; ABl 2017-01-27). In
+Kraft seit 1. April 2017.
 
 6
 
@@ -279,6 +292,6 @@ Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 7. 14 - 85
+1. 4. 17 - 96
 
 7
