@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 lang: "de"
-version: "2017-01-01"
-source: "https://zh.odat.ch/cc/611-095.html"
+version: "2017-04-01"
+source: "https://zh.odat.ch/cc/611-096.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22892"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -42,7 +42,7 @@ beschliesst:
 - b. Festlegung der zu erbringenden Leistungen,
 - c. Verbindung von Leistungen und finanziellen Mitteln,
 - d. Globalbudgetierung,
-- e. Übereinstimmung von Aufgaben, Kompetenzenund Verantwortung.
+- e. Übereinstimmung von Aufgaben, Kompetenzen und Verantwortung.
 
 ###### § 3[^3] b. Verursacherprinzip
 
@@ -130,7 +130,7 @@ Direktionen, Staatskanzlei und nachgeordnete Verwaltungseinheiten führen ein st
 
 <sup>1</sup> Der Regierungsrat beschliesst den KEF und leitet ihn dem Kantonsrat zur Kenntnisnahme zu.[^3]
 
-<sup>2</sup> Der Kantonsrat kann zum KEF Erklärungen beschliessen. Der Regierungsrat setzt sie im nächsten KEF um. Kann oder will er eine Erklärung nicht umsetzen, so begründet er dies schriftlich zuhanden des Kantonsrates innert dreier Monate nach dessen Beschluss.[^5]
+<sup>2</sup> ...[^5]
 
 ## III. Budget
 
@@ -160,9 +160,9 @@ Direktionen, Staatskanzlei und nachgeordnete Verwaltungseinheiten führen ein st
 
 ### 2. Verfahren
 
-###### § 17[^3] Budgetentwurf
+###### § 17[^6] Budgetentwurf
 
-Der Regierungsrat erstellt den Budgetentwurf und legt ihn dem Kantonsrat vor.
+Der Regierungsrat erstellt den Budgetentwurf und stellt ihn dem Kantonsrat spätestens am ersten Mittwoch des Monats September zu.
 
 ###### § 18[^3] Nachträge zum Budgetentwurf
 
@@ -179,9 +179,9 @@ Der Regierungsrat erstellt den Budgetentwurf und legt ihn dem Kantonsrat vor.
 
 <sup>2</sup> Liegt am 1. Januar kein Budget vor, ist der Regierungsrat ermächtigt, die für die ordentliche und wirtschaftliche Verwaltungstätigkeit unerlässlichen Ausgaben zu tätigen.
 
-<sup>3</sup> Weist der Kantonsrat den Budgetentwurf zurück, so hat der Regierungsrat dem Kantonsrat einen überarbeiteten Budgetentwurf innert sieben Kalenderwochen zu unterbreiten.[^6]
+<sup>3</sup> Weist der Kantonsrat den Budgetentwurf zurück, so hat der Regierungsrat dem Kantonsrat einen überarbeiteten Budgetentwurf innert sieben Kalenderwochen zu unterbreiten.[^7]
 
-<sup>4</sup> Lehnt der Kantonsrat das Budget in der Schlussabstimmung ab, so hat der Regierungsrat dem Kantonsrat einen neuen Budgetentwurf innert sieben Kalenderwochen zu unterbreiten.[^6]
+<sup>4</sup> Lehnt der Kantonsrat das Budget in der Schlussabstimmung ab, so hat der Regierungsrat dem Kantonsrat einen neuen Budgetentwurf innert sieben Kalenderwochen zu unterbreiten.[^7]
 
 ### 3. Nachtragskredite und Kreditüberschreitungen
 
@@ -203,7 +203,7 @@ Budgetkredite dürfen grundsätzlich nicht überschritten werden.
 - b. wenn das Bundesrecht eine Ausgabe zwingend vorschreibt,
 - c. gestützt auf einen rechtskräftigen Entscheid eines Gerichts,
 - d. für durchlaufende Beiträge,
-- e. [^7] für Abschreibungen, Wertberichtigungen und Rückstellungen.
+- e. [^8] für Abschreibungen, Wertberichtigungen und Rückstellungen.
 
 <sup>2</sup> Kreditüberschreitungen sind nur zulässig, falls die Kompensation innerhalb des bewilligten Budgetkredits unverhältnismässige Folgen hätte.
 
@@ -342,7 +342,7 @@ Die Ausgabenbewilligung erfolgt
 
 - a. sie zur Erfüllung von gesetzlich vorgeschriebenen Verwaltungsaufgaben zwingend erforderlich ist und namentlich der Beschaffung und Erneuerung der für die Verwaltungstätigkeit erforderlichen personellen und sachlichen Mittel dient,
 - b. sie zur Erhaltung und zeitgemässen Ausstattung der vorhandenen Bausubstanz nötig ist,
-- c. [^8] sie für Mietverträge erforderlich ist, die zwecks Erfüllung staatlicher Aufgaben abgeschlossen werden; vorbehalten bleiben Finanzierungsleasinggeschäfte,
+- c. [^9] sie für Mietverträge erforderlich ist, die zwecks Erfüllung staatlicher Aufgaben abgeschlossen werden; vorbehalten bleiben Finanzierungsleasinggeschäfte,
 - d. sie die Planungs- und Projektierungskosten zur Vorbereitung eines Vorhabens betrifft.
 
 ###### § 38[^3] Verpflichtungskredit – a. Zweck
@@ -355,7 +355,7 @@ Die Ausgabenbewilligung erfolgt
 
 <sup>4</sup> Verpflichtungskredite können eine Bestimmung enthalten, wonach sich die bewilligte Ausgabe der Teuerung anpasst (Preisstandsklausel).
 
-###### § 39[^7] b. Formen
+###### § 39[^8] b. Formen
 
 <sup>1</sup> Der Verpflichtungskredit wird beschlossen:
 
@@ -381,7 +381,7 @@ Wird ein vom Kantonsrat oder von den Stimmberechtigten bewilligter Verpflichtung
 - a. der Kantonsrat auf Antrag des Regierungsrates, sofern die Herabsetzung die Grenze des fakultativen Finanzreferendums übersteigt,
 - b. der Regierungsrat in den übrigen Fällen.
 
-###### § 43[^7] f. Kontrolle und Abrechnung
+###### § 43[^8] f. Kontrolle und Abrechnung
 
 <sup>1</sup> Die zuständige Verwaltungseinheit führt eine Kreditkontrolle.
 
@@ -389,7 +389,7 @@ Wird ein vom Kantonsrat oder von den Stimmberechtigten bewilligter Verpflichtung
 
 <sup>3</sup> Der Kantonsrat genehmigt die Abrechnung.
 
-###### § 43a[^9] Zahlungsfristen
+###### § 43a[^10] Zahlungsfristen
 
 <sup>1</sup> Rechnungen für Leistungen werden innerhalb von 30 Tagen nach Eingang bezahlt, sofern keine kürzere Zahlungsfrist vereinbart wird. Erfordert die Rechnung für eine Bauleistung eine externe Vorprüfung, beträgt die Zahlungsfrist längstens 45 Tage.
 
@@ -472,11 +472,11 @@ Der Eigenkapitalnachweis zeigt die Ursachen der Veränderung des Eigenkapitals a
 - c. bezeichnet die von der Jahresrechnung erfassten Organisationseinheiten,
 - d. enthält zusätzliche Angaben, die für die Beurteilung der Vermögens-, Finanz- und Ertragslage von Bedeutung sind.
 
-<sup>2</sup> Auf einen Anhang kann verzichtet werden, soweit die Angaben im Anhang zur konsolidierten Rechnung enthalten sind.[^10]
+<sup>2</sup> Auf einen Anhang kann verzichtet werden, soweit die Angaben im Anhang zur konsolidierten Rechnung enthalten sind.[^11]
 
 ## III. Konsolidierte Rechnung
 
-###### § 54[^7]
+###### § 54[^8]
 
 <sup>1</sup> Die konsolidierte Rechnung umfasst:
 
@@ -546,11 +546,11 @@ Die Direktionen und die Staatskanzlei sind insbesondere verantwortlich für:
 - c. die sichere und zinsgünstige Anlage sowie die Verwaltung des Finanzvermögens,
 - d. die Erstellung der Staatsfinanzstatistik.
 
-<sup>2</sup> Die Grundstücke des Strassenfonds werden von der für diesen verantwortlichen Direktion verwaltet, die übrigen Grundstücke des Finanzvermögens durch die für die Grundstücke des Verwaltungsvermögens zuständige Direktion.[^11]
+<sup>2</sup> Die Grundstücke des Strassenfonds werden von der für diesen verantwortlichen Direktion verwaltet, die übrigen Grundstücke des Finanzvermögens durch die für die Grundstücke des Verwaltungsvermögens zuständige Direktion.[^12]
 
-# F. Lotteriefonds und Sportfonds[^12]
+# F. Lotteriefonds und Sportfonds[^13]
 
-###### § 61[^12] Lotteriefonds
+###### § 61[^13] Lotteriefonds
 
 <sup>1</sup> Der Kanton führt einen Lotteriefonds.
 
@@ -564,11 +564,11 @@ Die Direktionen und die Staatskanzlei sind insbesondere verantwortlich für:
 
 <sup>1</sup> Der Kanton führt einen Sportfonds.
 
-<sup>2</sup> Der Fonds wird aus Gewinnanteilen der Sport-Toto-Gesellschaft sowie 30 Prozent des Ertragsanteils der Genossenschaft Interkantonale Landeslotterie gespiesen.[^13]
+<sup>2</sup> Der Fonds wird aus Gewinnanteilen der Sport-Toto-Gesellschaft sowie 30 Prozent des Ertragsanteils der Genossenschaft Interkantonale Landeslotterie gespiesen.[^14]
 
 <sup>3</sup> Die Mittel werden vom Regierungsrat für die Förderung des Jugend-, Breiten- und Amateursports verwendet.
 
-# G. Schlussbestimmungen[^14]
+# G. Schlussbestimmungen[^15]
 
 ###### § 63[^3] Aufhebung bisherigen Rechts
 
@@ -582,12 +582,12 @@ Das bisherige Recht wird gemäss Anhang geändert.
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. [^3] Das Gemeindegesetz von 6. Juni 1926[^15]: . . .[^16]
-- b. [^3] Das Staatsbeitragsgesetz vom 1. April 1990[^17]: . . .[^16]
-- c. [^18] Das Kantonsratsgesetz vom 5. April 1981[^19]: . . .[^16]
-- d. [^3] Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^20]: . . .[^16]
-- e. [^3] Das Gerichtsverfassungsgesetz vom 13. Juni 1976[^21]: . . .[^16]
-- f. [^3] Das Finanzkontrollgesetz vom 30. Oktober 2000[^22]: . . .[^16]
+- a. [^3] Das Gemeindegesetz von 6. Juni 1926[^16]: . . .[^17]
+- b. [^3] Das Staatsbeitragsgesetz vom 1. April 1990[^18]: . . .[^17]
+- c. [^19] Das Kantonsratsgesetz vom 5. April 1981[^20]: . . .[^17]
+- d. [^3] Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^21]: . . .[^17]
+- e. [^3] Das Gerichtsverfassungsgesetz vom 13. Juni 1976[^22]: . . .[^17]
+- f. [^3] Das Finanzkontrollgesetz vom 30. Oktober 2000[^23]: . . .[^17]
 
 # Übergangsbestimmungen zum Inkraftsetzungsbeschluss vom 12. März 2008
 
@@ -613,21 +613,23 @@ Entscheidet der Kantonsrat über ein Gesuch vor dem Inkrafttreten der Änderung 
 [^2]: ABl 2004, 89.
 [^3]: Inkrafttreten: 1. April 2008 (OS 63, 134).
 [^4]: Fassung gemäss G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In Kraft seit 1. April 2009.
-[^5]: In Kraft seit 1. Oktober 2007 (OS 62, 376).
-[^6]: Eingefügt durch Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In Kraft seit 6. Mai 2013.
-[^7]: Fassung gemäss G vom 6. Juli 2015 (OS 71, 406; ABl 2014-06-20). In Kraft seit 1. Januar 2017.
-[^8]: Fassung gemäss G vom 31. Oktober 2011 (OS 67, 136; ABl 2010, 2079). In Kraft seit 1. Mai 2012.
-[^9]: Eingefügt durch G vom 6. Juli 2015 (OS 70, 418; ABl 2014-02-07). In Kraft seit 1. Januar 2016.
-[^10]: Eingefügt durch G vom 6. Juli 2015 (OS 71, 406; ABl 2014-06-20). In Kraft seit 1. Januar 2017.
-[^11]: Eingefügt durch G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In Kraft seit 1. April 2009.
-[^12]: Fassung gemäss G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit 1. November 2014.
-[^13]: Fassung gemäss G vom 9. März 2015 (OS 70, 271; ABl 2014-07-18). In Kraft seit 1. Januar 2016.
-[^14]: Eingefügt durch G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit 1. November 2014.
-[^15]: LS 131.1.
-[^16]: Text siehe OS 62, 354.
-[^17]: LS 132.2.
-[^18]: § 34 und vorstehender Gliederungstitel in Kraft seit 1. Oktober 2007 (OS 62, 376). § 49 e in Kraft seit 1. November 2007 (OS 62, 420). Vollständig in Kraft gesetzt auf 1. April 2008 (OS 63, 134).
-[^19]: LS 171.1.
-[^20]: LS 175.2.
-[^21]: LS 211.1.
-[^22]: LS 614.
+[^5]: Aufgehoben durch Kantonsratsgesetz vom 12. September 2016 (OS 72, 95; ABl 2016-01-22). In Kraft seit 1. April 2017.
+[^6]: Fassung gemäss Kantonsratsgesetz vom 12. September 2016 (OS 72, 95; ABl 2016-01-22). In Kraft seit 1. April 2017.
+[^7]: Eingefügt durch Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149; ABl 2012, 189). In Kraft seit 6. Mai 2013.
+[^8]: Fassung gemäss G vom 6. Juli 2015 (OS 71, 406; ABl 2014-06-20). In Kraft seit 1. Januar 2017.
+[^9]: Fassung gemäss G vom 31. Oktober 2011 (OS 67, 136; ABl 2010, 2079). In Kraft seit 1. Mai 2012.
+[^10]: Eingefügt durch G vom 6. Juli 2015 (OS 70, 418; ABl 2014-02-07). In Kraft seit 1. Januar 2016.
+[^11]: Eingefügt durch G vom 6. Juli 2015 (OS 71, 406; ABl 2014-06-20). In Kraft seit 1. Januar 2017.
+[^12]: Eingefügt durch G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In Kraft seit 1. April 2009.
+[^13]: Fassung gemäss G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit 1. November 2014.
+[^14]: Fassung gemäss G vom 9. März 2015 (OS 70, 271; ABl 2014-07-18). In Kraft seit 1. Januar 2016.
+[^15]: Eingefügt durch G vom 5. Mai 2014 (OS 69, 372; ABl 2013-09-20). In Kraft seit 1. November 2014.
+[^16]: LS 131.1.
+[^17]: Text siehe OS 62, 354.
+[^18]: LS 132.2.
+[^19]: § 34 und vorstehender Gliederungstitel in Kraft seit 1. Oktober 2007 (OS 62, 376). § 49 e in Kraft seit 1. November 2007 (OS 62, 420). Vollständig in Kraft gesetzt auf 1. April 2008 (OS 63, 134).
+[^20]: LS 171.1.
+[^21]: LS 175.2.
+[^22]: LS 211.1.
+[^23]: LS 614.
+[^24]: In Kraft seit 1. Oktober 2007 (OS 62, 376).
