@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/846"
 title: "Verordnung vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen sowie Nordirland (EDAV-EU)"
 short: "EDAV-EU"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/846/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-846-20160701-de-pdf-a.pdf"
+version: "2017-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/846/20170401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-846-20170401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 Tierprodukten im Verkehr mit den EU-Mitgliedstaaten,
 Island und Norwegen
 (EDAV-EU)
-vom 18. November 2015 (Stand am 1. Juli 2016)
+vom 18. November 2015 (Stand am 1. April 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 6 Absatz 3, 7 Absatz 1, 9, 14 Absatz 1, 15a Absatz 2 und
@@ -35,18 +35,21 @@ Art. 1
 
 Geltungsbereich
 
-1 Diese Verordnung gilt für die Einfuhr und die Durchfuhr von Tieren und Tierpro-
+1 Diese Verordnung gilt für:
 
-dukten aus Mitgliedstaaten der Europäischen Union (EU), Island und Norwegen und
-für die Ausfuhr von Tieren und Tierprodukten nach diesen Staaten.
-2 Sie gilt nicht für die Einfuhr und die Durchfuhr von lebenden Fischen und tieri-
+a.
 
-schen Samen, Eizellen und Embryonen aus Island und für die Ausfuhr dieser Tiere
-und Tierprodukte nach Island; die Ein-, Durch- und Ausfuhr dieser Tiere und Tierprodukte sind in der Verordnung vom 18. November 20155 über die Ein-, Durchund Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten geregelt.
-3 Für die Ein-, Durch- und Ausfuhr von Heimtieren gilt sie, soweit nicht die Verord-
+die Einfuhr und die Durchfuhr von Tieren und Tierprodukten aus Mitgliedstaaten der Europäischen Union (EU) und Norwegen und für die Ausfuhr
+von Tieren und Tierprodukten nach diesen Staaten;
 
-nung vom 28. November 20146 über die Ein-, Durch- und Ausfuhr von Heimtieren
-anwendbar ist.
+b.
+
+die Einfuhr und die Durchfuhr von Tieren der Aquakultur sowie von Tierprodukten, ausgenommen tierische Samen, Eizellen und Embryonen, aus Island und die Ausfuhr dieser Tiere und Tierprodukte nach Island.5
+
+2 Die Einfuhr und die Durchfuhr von Tieren, ausgenommen Tiere der Aquakultur,
+
+sowie von tierischen Samen, Eizellen und Embryonen aus Island und die Ausfuhr
+dieser Tiere und Tierprodukte nach Island sind in der Verordnung vom 18. Novem-
 
 AS 2015 5277
 1
@@ -58,16 +61,22 @@ SR 916.40
 4
 SR 0.916.026.81
 5
-SR 916.443.10
-6
-SR 916.443.14
+Fassung gemäss Ziff. I der V vom 3. März 2017, in Kraft seit 1. April 2017
+(AS 2017 1671).
 
 1
 
 916.443.11
-Art. 2
 
 Landwirtschaftliche Produktion
+
+ber 20156 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im
+Verkehr mit Drittstaaten (EDAV-DS) geregelt.7
+3 Für die Ein-, Durch- und Ausfuhr von Heimtieren gilt sie, soweit nicht die Verord-
+
+nung vom 28. November 20148 über die Ein-, Durch- und Ausfuhr von Heimtieren
+anwendbar ist.
+Art. 2
 
 Anwendbarkeit auf weitere mögliche Träger von Seuchenerregern
 
@@ -85,16 +94,16 @@ Anwendbares Recht
 
 1 Soweit diese Verordnung keine besondere Regelung enthält, sind die Tierseuchen-
 
-verordnung vom 27. Juni 19957 sowie die Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 20058 anwendbar.
+verordnung vom 27. Juni 19959 sowie die Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 200510 anwendbar.
 2 Vorbehalten bleiben insbesondere die folgenden Erlasse:
 
 a.
 
-Tierschutzverordnung vom 23. April 20089 (TSchV);
+Tierschutzverordnung vom 23. April 200811 (TSchV);
 
 b.
 
-Verordnung vom 4. September 201310 über den Verkehr mit Tieren und
+Verordnung vom 4. September 201312 über den Verkehr mit Tieren und
 Pflanzen geschützter Arten.
 
 Art. 4
@@ -103,10 +112,13 @@ Begriffe
 
 In dieser Verordnung bedeuten:
 
+6
 7
 8
 9
 10
+11
+12
 
 2
 
@@ -118,6 +130,20 @@ Einfuhrgebiet: das schweizerische Staatsgebiet einschliesslich der Zollausschlus
 b.
 
 Drittstaaten: alle Staaten ausser den EU-Mitgliedstaaten, Island und Norwegen;
+
+SR 916.443.10
+Fassung gemäss Ziff. I der V vom 3. März 2017, in Kraft seit 1. April 2017
+(AS 2017 1671).
+SR 916.443.14
+SR 916.401
+SR 817.02
+SR 455.1
+SR 453.0
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen. V
+
+916.443.11
 
 c.
 
@@ -133,16 +159,6 @@ beiden, Erzeugnisse tierischen Ursprungs, Speisereste, Eizellen, Embryonen
 und Samen, die nicht verzehrt werden dürfen oder aus der Lebensmittelkette
 ausgeschlossen worden sind;
 
-SR 916.401
-SR 817.02
-SR 455.1
-SR 453.0
-
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
-im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen. V
-
-916.443.11
-
 e.
 
 Gesundheitsbescheinigung: Dokument, das die Herkunft einer Sendung und
@@ -151,7 +167,17 @@ die Einhaltung der tierseuchenpolizeilichen, tierschutzrechtlichen und lebensmit
 f.
 
 TRACES: tierärztliches Informationssystem nach der Entscheidung 2004/
-292/EG11;
+292/EG13;
+
+fbis.14 System «e-dec»: elektronisches Datenverarbeitungssystem, das von der
+Eidgenössischen Zollverwaltung (EZV) gestützt auf Artikel 28 Absatz 2 des
+Zollgesetzes vom 18. März 200515 für die Zollanmeldung zur Verfügung gestellt wird;
+
+13
+
+14
+15
+16
 
 g.
 
@@ -166,7 +192,7 @@ h.
 Einfuhr: dauerhaftes oder vorübergehendes Verbringen von Tieren und
 Tierprodukten in das Einfuhrgebiet, ausgenommen der Transport zum
 Zweck der Durchfuhr nach Artikel 6 Buchstabe i des Zollgesetzes vom
-18. März 200512 (ZG);
+18. März 200516 (ZG);
 
 i.
 
@@ -182,7 +208,21 @@ k.
 Abfertigungsunternehmen: vom Flughafenhalter beauftragter Dienstleistungsbetrieb, der den Verkehr zwischen den Fluggesellschaften und den
 Speditionsunternehmen sicherstellt (Handling Agent);
 
+Entscheidung 2004/292/EG der Kommission vom 30. März 2004 zur Einführung des
+TRACES-Systems und zur Änderung der Entscheidung 92/486/EWG, ABl. L 94
+vom 31.3.2004, S. 63; zuletzt geändert durch Entscheidung 2005/515/EG, ABl. L 187
+vom 19.7.2005, S. 29.
+Eingefügt durch Ziff. I der V vom 3. März 2017, in Kraft seit 1. April 2017
+(AS 2017 1671).
+SR 631.0
+SR 631.0
+
+3
+
+916.443.11
 l.
+
+Landwirtschaftliche Produktion
 
 Bestimmungsbetrieb: Betrieb am Standort, an den die Tiere oder Tierprodukte verbracht werden sollen, und der in der Gesundheitsbescheinigung oder im Handelspapier als solcher bezeichnet ist;
 
@@ -197,23 +237,6 @@ Einfuhrbedingungen
 1 Für die Einfuhr von Tieren und Tierprodukten gelten die harmonisierten Bedin-
 
 gungen der EU zum innergemeinschaftlichen Verkehr, namentlich in Bezug auf:
-
-11
-
-12
-
-Entscheidung 2004/292/EG der Kommission vom 30. März 2004 zur Einführung des
-TRACES-Systems und zur Änderung der Entscheidung 92/486/EWG, ABl. L 94
-vom 31.3.2004, S. 63; zuletzt geändert durch Entscheidung 2005/515/EG, ABl. L 187
-vom 19.7.2005, S. 29.
-SR 631.0
-
-3
-
-916.443.11
-
-Landwirtschaftliche Produktion
-
 a.
 
 Betriebe, aus denen Tiere und Tierprodukte eingeführt werden dürfen;
@@ -240,6 +263,53 @@ das BLV zusätzliche Bedingungen festlegen oder die Einfuhr verbieten.
 5 Massnahmen, die das BLV gestützt auf Artikel 24 Absatz 3 Buchstabe a TSG zur
 
 Verhinderung einer Seuchenverschleppung erlässt, bleiben vorbehalten.
+Art. 5a17
+
+Einfuhrverbot für Robbenprodukte
+
+1 Die Einfuhr von Robbenprodukten ist verboten.
+2 Zulässig ist:
+
+a.
+
+17
+18
+
+4
+
+die Einfuhr von Robbenprodukten, die:
+1. aus einer Jagd im Sinne von Artikel 3 Absatz 1 der Verordnung (EG)
+Nr. 1007/200918 stammen, und
+Eingefügt durch Ziff. I der V vom 3. März 2017, in Kraft seit 1. April 2017
+(AS 2017 1671).
+Verordnung (EG) Nr. 1007/2009 des Europäischen Parlaments und des Rates vom
+16. September 2009 über den Handel mit Robbenerzeugnissen, ABl. L 286 vom
+31.10.2009, S. 36; zuletzt geändert durch Verordnung (EU) 2015/1775, ABl. L 262 vom
+7.10.2015, S. 1.
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen. V
+
+2.
+
+b.
+
+916.443.11
+
+begleitet sind von einer Bescheinigung nach Artikel 4 und dem Anhang
+der Durchführungsverordnung (EU) 2015/185019, die von einer von der
+EU-Kommission anerkannten Stelle ausgestellt worden ist;
+
+das Mitführen von Robbenprodukten zum Eigengebrauch;
+
+c.
+
+die Einfuhr von Robbenprodukten als Übersiedlungsgut;
+
+d.
+
+die Einfuhr von Robbenprodukten zu Ausstellungs- oder Forschungszwecken.
+
 Art. 6
 
 Begleitdokumente
@@ -275,24 +345,33 @@ Bewilligungen
 
 1 Eine Bewilligung des BLV ist erforderlich für die Einfuhr von:
 
-a.
+19
 
-4
+20
+
+a.
 
 Tieren oder Tierprodukten, die nicht die harmonisierten Bedingungen der
 EU zum innergemeinschaftlichen Verkehr erfüllen, namentlich für die Wiedereinfuhr von Klauentieren nach Kurzaufenthalten im Rahmen von Ausstellungen oder ähnlichen Veranstaltungen;
 
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
-im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen. V
-
-916.443.11
-
 b.
 
 tierischen Nebenprodukten der Kategorien 1 und 2 nach den Artikeln 5
-und 6 der Verordnung vom 25. Mai 201113 über die Entsorgung von tierischen Nebenprodukten (VTNP), mit Ausnahme von Proben für Forschungsund Diagnosezwecke sowie von Handelsmustern und Ausstellungsstücken
-nach den Artikeln 11 und 12 der Verordnung (EU) Nr. 142/201114;
+und 6 der Verordnung vom 25. Mai 201120 über die Entsorgung von tierischen Nebenprodukten (VTNP), mit Ausnahme von Proben für Forschungs-
 
+Durchführungsverordnung (EU) 2015/1850 der Kommission vom 13. Oktober 2015 mit
+Durchführungsvorschriften zur Verordnung (EG) Nr. 1007/2009 des Europäischen Parlaments und des Rates über den Handel mit Robbenerzeugnissen, Fassung gemäss
+ABl. L 271 vom 16.10.2015, S. 1.
+SR 916.441.22
+
+5
+
+916.443.11
+
+Landwirtschaftliche Produktion
+
+und Diagnosezwecke sowie von Handelsmustern und Ausstellungsstücken
+nach den Artikeln 11 und 12 der Verordnung (EU) Nr. 142/201121;
 c.
 
 Tieren oder Tierprodukten, für die es keine harmonisierten Bedingungen der
@@ -344,26 +423,25 @@ Adressänderungen sind unverzüglich der entsprechenden Behörde mitzuteilen.
 4 Für den Zugang zu TRACES ist der Nachweis einer Schulung durch die zuständige
 
 kantonale Behörde zu erbringen.
-13
-14
-
-SR 916.441.22
-Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar 2011 zur Durchführung
-der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter
-gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben
-und Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU) Nr.
-2015/9, ABl. L 3 vom 7.1.2015, S. 10.
-
-5
-
-916.443.11
-
-Landwirtschaftliche Produktion
-
 5 Bei der Einfuhr einer Sendung, für die die Gesundheitsbescheinigungen nach den
 
 harmonisierten Bedingungen der EU zum innergemeinschaftlichen Verkehr via
 TRACES auszustellen sind, müssen der Importeur, der Bestimmungsbetrieb und das
+
+21
+
+6
+
+Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar 2011 zur Durchführung
+der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates mit
+Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch
+Verordnung (EU) Nr. 2015/9, ABl. L 3 vom 7.1.2015, S. 10.
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen. V
+
+916.443.11
+
 Speditionsunternehmen mit der entsprechenden Eigenschaft in TRACES registriert
 sein.
 6 Die registrierten Personen haben Zugang zu den Daten der von ihnen oder in ihrem
@@ -411,9 +489,6 @@ Handelspapiere
 
 Sehen die harmonisierten Bedingungen der EU zum innergemeinschaftlichen Verkehr keine Anforderungen an die Handelspapiere vor, so müssen diese mindestens
 folgende Angaben enthalten:
-
-6
-
 a.
 
 die Menge und die Art der Tiere oder Tierprodukte;
@@ -430,12 +505,12 @@ d.
 
 besondere Transportanforderungen.
 
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
-im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen. V
-
-Art. 12
+7
 
 916.443.11
+Art. 12
+
+Landwirtschaftliche Produktion
 
 Vorlagen
 
@@ -448,10 +523,10 @@ Anmeldung von Sendungen und Vorlegen der Begleitdokumente
 1 Die anmeldepflichtige Person stellt sicher, dass der Zollstelle bei der stichproben-
 
 weise Kontrolle einer Sendung die Begleitdokumente auf Aufforderung hin vorgelegt werden.
-2 Sendungen von Klauentieren, Hühnervögeln, Gänsevögeln und Laufvögeln sind
+2 Bei Sendungen von Klauentieren, Hühnervögeln, Gänsevögeln und Laufvögeln
 
-der Zollstelle anzumelden. Die anmeldepflichtige Person stellt sicher, dass der
-Zollstelle die Gesundheitsbescheinigungen unaufgefordert vorgelegt werden.
+muss die anmeldepflichtige Person in der Zollanmeldung die Nummer der Gesundheitsbescheinigung gemäss TRACES beziehungsweise die Nummer der Bewilligung
+des BLV angeben.22
 Art. 14
 
 Mitführen von Lebensmitteln im Reiseverkehr
@@ -492,12 +567,19 @@ wird.
 
 für die die Gesundheitsbescheinigung einen Transport bei Umgebungstemperatur vorsieht, dürfen auch gekühlt gelagert oder transportiert werden.
 
-7
+22
 
-916.443.11
+8
+
+Fassung gemäss Ziff. I der V vom 3. März 2017, in Kraft seit 1. April 2017
+(AS 2017 1671).
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen. V
+
 Art. 17
 
-Landwirtschaftliche Produktion
+916.443.11
 
 Transportbedingungen
 
@@ -514,7 +596,7 @@ Art. 18
 
 Schlachtvieh
 
-Schlachtvieh darf nur in einen Grossbetrieb nach Artikel 3 Buchstabe k der Verordnung vom 23. November 200515 über das Schlachten und die Fleischkontrolle verbracht werden.
+Schlachtvieh darf nur in einen Grossbetrieb nach Artikel 3 Buchstabe k der Verordnung vom 23. November 200523 über das Schlachten und die Fleischkontrolle verbracht werden.
 Art. 19
 
 Meldepflicht des Bestimmungsbetriebs
@@ -556,18 +638,16 @@ unter welchen Temperaturbedingungen die Tierprodukte zu lagern sind (Art. 16).
 muss dem Abfertigungsunternehmen die erforderlichen Informationen und
 Dokumente fristgerecht zur Verfügung stellen. Er kann auch ein Speditionsunternehmen damit beauftragen, dem Abfertigungsunternehmen die erforderlichen Informationen und Dokumente fristgerecht zur Verfügung zu stellen.
 
-15
-
-8
+23
 
 SR 817.190
 
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
-im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen. V
-
-Art. 22
+9
 
 916.443.11
+Art. 22
+
+Landwirtschaftliche Produktion
 
 Pflichten des Abfertigungsunternehmens
 
@@ -579,7 +659,8 @@ werden.
 
 Abfertigungsunternehmen, die lebende Tiere abfertigen, gelten die in der
 Tierschutzgesetzgebung festgelegten Anforderungen an Tierheime, insbesondere die
-Artikel 101–102 TSchV16, sinngemäss.
+Artikel 101–102 TSchV24, sinngemäss.
+
 Art. 23
 
 Pflichten des Flughafenhalters
@@ -611,7 +692,9 @@ werden.
 
 3 Es sind dabei die folgenden Bestimmungen sinngemäss anwendbar:
 
-16
+24
+
+10
 
 a.
 
@@ -643,11 +726,10 @@ die Artikel 21–23 (Pflichten der beteiligten Personen).
 
 SR 455.1
 
-9
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen. V
 
 916.443.11
-
-Landwirtschaftliche Produktion
 
 4. Abschnitt: Ausfuhr
 Art. 25
@@ -701,9 +783,9 @@ werden:
 a.
 
 tierische Nebenprodukte der Kategorien 1 und 2 nach den Artikeln 5 und 6
-VTNP17, mit Ausnahme von Proben für Forschungs- und Diagnosezwecke
+VTNP25, mit Ausnahme von Proben für Forschungs- und Diagnosezwecke
 sowie von Handelsmustern und Ausstellungsstücken nach den Artikeln 11
-und 12 der Verordnung (EU) Nr. 142/201118;
+und 12 der Verordnung (EU) Nr. 142/201126;
 
 b.
 
@@ -711,10 +793,8 @@ tierische Nebenprodukte der Kategorie 3 nach Artikel 7 VTNP, mit Ausnahme von Er
 
 2 Das BLV erteilt die Bewilligung, wenn:
 
-17
-18
-
-10
+25
+26
 
 a.
 
@@ -727,10 +807,11 @@ der Ausfuhrbetrieb gewährleistet, dass die Einfuhrbedingungen des Bestimmungsst
 SR 916.441.22
 Siehe Fussnote zu Art. 7 Abs. 1 Bst. b.
 
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
-im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen. V
+11
 
 916.443.11
+
+Landwirtschaftliche Produktion
 
 c.
 
@@ -757,7 +838,7 @@ tierische Nebenprodukte nach Artikel 27 Absatz 1 Buchstabe a;
 b.
 
 verarbeitetes tierisches Protein nach Anhang I Ziffer 5 der Verordnung (EU)
-Nr. 142/201119.
+Nr. 142/201127.
 
 Art. 29
 
@@ -766,7 +847,7 @@ Nebenprodukte
 
 Für tierische Nebenprodukte nach den Artikeln 27 und 28, die zur Entsorgung im
 Ausland bestimmt sind, gelten in Bezug auf die Sammlung, die Kennzeichnung und
-die Begleitdokumente ergänzend zu den Artikeln 19 und 20 VTNP20 die Bestimmungen nach Anhang VIII Kapitel I–III der Verordnung (EU) Nr. 142/201121.
+die Begleitdokumente ergänzend zu den Artikeln 19 und 20 VTNP28 die Bestimmungen nach Anhang VIII Kapitel I–III der Verordnung (EU) Nr. 142/201129.
 Art. 30
 
 Rindfleisch aus Staaten ohne Verbot von hormonellen Stoffen
@@ -784,24 +865,22 @@ Registrierung in TRACES
 gungen nach den harmonisierten Bedingungen der EU zum innergemeinschaftlichen
 Verkehr via TRACES auszustellen sind, müssen sich die folgenden natürlichen oder
 juristischen Personen vorgängig in TRACES registrieren lassen:
+a.
 
-19
-20
-21
+27
+28
+29
+
+12
+
+Herkunftsbetriebe der Tiere und Tierprodukte;
 
 Siehe Fussnote zu Art. 7 Abs. 1 Bst. b.
 SR 916.441.22
 Siehe Fussnote zu Art. 7 Abs. 1 Bst. b.
 
-11
-
-916.443.11
-
-Landwirtschaftliche Produktion
-
-a.
-
-Herkunftsbetriebe der Tiere und Tierprodukte;
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen. V
 
 b.
 
@@ -810,6 +889,8 @@ Exporteure; und
 c.
 
 Speditionsunternehmen.
+
+916.443.11
 
 2 Wer sich als Herkunftsbetrieb registrieren lassen will, erhält in TRACES sowohl
 
@@ -830,23 +911,39 @@ Für den Grenzweidegang zur Sömmerung, zur Winterung und auf die Tagesweide
 gelten die Bestimmungen nach Anhang 11 Anlage 5 des Agrarabkommens.
 
 6. Abschnitt: Kontrollen und Massnahmen
-Art. 34
+Art. 3430
 
 Kontrolle der Einfuhr und der Durchfuhr
 
-1 Bei Ein- und Durchfuhrsendungen kann die Eidgenössische Zollverwaltung (EZV)
+1 Bei Einfuhrsendungen von Klauentieren, Hühnervögeln, Gänsevögeln und Lauf-
 
-stichprobenweise kontrollieren, ob die erforderlichen Begleitdokumente beiliegen.
-2 Bei Ein- und Durchfuhrsendungen von Klauentieren, Hühnervögeln, Gänsevögeln
+vögeln, die bei der Zollanmeldung über das System «e-dec» angemeldet werden,
+wird ein elektronischer Abgleich mit den in TRACES beziehungsweise im Informationssystem EDAV (Art. 42a) enthaltenen Daten durchgeführt. Beim Datenabgleich
+wird geprüft, ob die erforderliche Gesundheitsbescheinigung oder Bewilligung
+vorliegt.
+2 Bei Sendungen von Klauentieren, Hühnervögeln, Gänsevögeln und Laufvögeln,
 
-und Laufvögeln kontrolliert die EZV, ob die Gesundheitsbescheinigungen beiliegen.
+die nicht über das System «e-dec» angemeldet werden, kontrolliert die EZV risikobasiert, ob die erforderlichen Gesundheitsbescheinigungen oder Bewilligungen
+beiliegen.
+3 Bei den übrigen Ein- und Durchfuhrsendungen kann die EZV stichprobenweise
+
+kontrollieren, ob die erforderlichen Begleitdokumente beiliegen.
+
+30
+
+Fassung gemäss Ziff. I der V vom 3. März 2017, in Kraft seit 1. April 2017
+(AS 2017 1671).
+
+13
+
+916.443.11
 Art. 35
+
+Landwirtschaftliche Produktion
 
 Amtstierärztliche Überwachung
 
 1 Risikobasiert wird eine amtstierärztliche Überwachung durchgeführt bei:
-
-12
 
 a.
 
@@ -863,11 +960,6 @@ eingeführten Europäischen Honigbienen und Hummeln;
 d.
 
 Schweinen, bei denen Samen, Eizellen oder Embryonen ausländischer Herkunft eingesetzt worden sind.
-
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
-im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen. V
-
-916.443.11
 
 2 Das BLV erlässt Weisungen technischer Art zur Festlegung der Fälle, in denen
 
@@ -888,6 +980,12 @@ Kantons, auf dessen Gebiet die Kontrolle erfolgte.
 2 Die EZV erteilt der zuständigen kantonalen Behörde auf Verlangen Auskunft über
 
 alle wesentlichen Tatsachen und gewährt ihr Einsicht in die Akten.
+Art. 36a31
+
+Massnahmen bei der Zollanmeldung über das System «e-dec»
+
+Ergibt die Prüfung nach Artikel 34 Absatz 1, dass die erforderliche Gesundheitsbescheinigung oder Bewilligung nicht vorliegt, so erfolgt automatisch eine Meldung an
+die zuständige kantonale Behörde am Ort des Bestimmungsbetriebs.
 Art. 37
 
 Massnahmen der kantonalen Behörde
@@ -903,6 +1001,19 @@ kantonale Behörde die EZV.
 
 Tiere oder Tierprodukte oder die Tötung der Tiere verfügen. Die Behörde, die eine
 Beschlagnahme von Tieren verfügt hat, bringt die beschlagnahmten Tiere an einem
+
+31
+
+14
+
+Eingefügt durch Ziff. I der V vom 3. März 2017, in Kraft seit 1. April 2017
+(AS 2017 1671).
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen. V
+
+916.443.11
+
 von ihr bestimmten Ort auf Kosten und Gefahr der oder des widerrechtlich Handelnden unter.
 
 7. Abschnitt: Informationssystem TRACES
@@ -932,12 +1043,7 @@ e.
 
 die von den Kantonstierärztinnen und Kantonstierärzten bezeichneten amtlichen Tierärztinnen und Tierärzte;
 
-13
-
-916.443.11
 f.
-
-Landwirtschaftliche Produktion
 
 die von den Kantonschemikerinnen und Kantonschemikern bezeichneten
 kantonalen Lebensmittelinspektorinnen und Lebensmittelinspektoren.
@@ -978,7 +1084,12 @@ Grundschulung und die Wiederholungsschulungen durch.
 5 Sie führen zudem die Schulungen der Personen nach den Artikeln 8 Absatz 1 und
 
 31 Absatz 1 durch.
+15
+
+916.443.11
 Art. 41
+
+Landwirtschaftliche Produktion
 
 Pflichten der kantonalen Behörden
 
@@ -989,6 +1100,11 @@ diesen Registrierungen.
 2 Jede registrierte kantonale Amtsstelle muss eine TRACES-Verantwortliche oder
 
 einen TRACES-Verantwortlichen bezeichnen.
+Art. 41a32
+
+Verknüpfung
+
+Die Verknüpfung von TRACES mit dem System «e-dec» richtet sich nach Artikel 101a EDAV-DS33.
 Art. 42
 
 Koordination
@@ -1000,12 +1116,13 @@ kantonalen Behörden in Bezug auf TRACES.
 
 2 Es kann Weisungen technischer Art zu TRACES erlassen.
 
-14
+7a. Abschnitt:34 Informationssystem EDAV
+Art. 42a
+1 Das Informationssystem EDAV enthält für die Ein- und Ausfuhr von Tieren und
 
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
-im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen. V
-
-916.443.11
+Tierprodukten nach dieser Verordnung die Daten nach Artikel 102b EDAV-DS35
+sowie die Daten zum Exporteur.
+2 Im Übrigen gelten die Artikel 102a und 102c–102i EDAV-DS.
 
 8. Abschnitt: Gebühren und Kosten
 Art. 43
@@ -1018,8 +1135,29 @@ Art. 44
 Gebühren des BLV
 
 Die Höhe der Gebühren für Dienstleistungen und Verfügungen des BLV richtet sich
-nach der Gebührenverordnung BLV vom 30. Oktober 198522.
+nach der Gebührenverordnung BLV vom 30. Oktober 198536.
+32
+33
+34
+35
+36
+
+16
+
+Eingefügt durch Ziff. I der V vom 3. März 2017, in Kraft seit 1. April 2017
+(AS 2017 1671).
+SR 916.443.10
+Eingefügt durch Ziff. I der V vom 3. März 2017, in Kraft seit 1. April 2017
+(AS 2017 1671).
+SR 916.443.10
+SR 916.472
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten
+im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen. V
+
 Art. 45
+
+916.443.11
 
 Gebührenerhebung durch die Kantone
 
@@ -1032,7 +1170,7 @@ Verfügungen und Rechtsmittel
 
 1 Für Bewilligungen und andere Verfügungen des BLV gilt das Verwaltungsver-
 
-fahrensgesetz vom 20. Dezember 196823. Für Einsprachen gilt zudem Artikel 59b
+fahrensgesetz vom 20. Dezember 196837. Für Einsprachen gilt zudem Artikel 59b
 TSG.
 2 Beschwerden und Einsprachen im Geltungsbereich der Lebensmittelgesetzgebung
 
@@ -1044,7 +1182,8 @@ Art. 47
 
 Meldung von Widerhandlungen
 
-Die Kantonstierärztin oder der Kantonstierarzt meldet der zuständigen Strafverfolgungsbehörde festgestellte Widerhandlungen gegen die Tierseuchen-, Tierschutzund Lebensmittelgesetzgebung, insbesondere betreffend:
+Die Kantonstierärztin, der Kantonstierarzt, die Kantonschemikerin oder der Kantonschemiker meldet der zuständigen Strafverfolgungsbehörde festgestellte Widerhandlungen gegen die Tierseuchen-, Tierschutz- und Lebensmittelgesetzgebung,
+insbesondere betreffend:38
 a.
 
 die Identität und die Herkunft von Tieren oder Tierprodukten;
@@ -1063,24 +1202,30 @@ Strafverfolgung
 
 1 Bei der widerrechtlichen Einfuhr oder Durchfuhr leitet die zuständige kantonale
 
-Strafverfolgungsbehörde eine Strafverfolgung ein. Liegt gleichzeitig eine Wider22
-23
-
-SR 916.472
-SR 172.021
-
-15
-
-916.443.11
-
-Landwirtschaftliche Produktion
-
-handlung gegen das ZG24 oder gegen das Mehrwertsteuergesetz vom 12. Juni 200925
+Strafverfolgungsbehörde eine Strafverfolgung ein. Liegt gleichzeitig eine Widerhandlung gegen das ZG39 oder gegen das Mehrwertsteuergesetz vom 12. Juni 200940
 vor, so leitet die EZV eine Strafverfolgung ein.
 2 Die EZV eröffnet und vollstreckt auf Ersuchen der zuständigen kantonalen Straf-
 
 verfolgungsbehörden die Strafbescheide und -verfügungen wegen Widerhandlungen,
 die von der EZV untersucht wurden.
+
+37
+38
+39
+40
+
+SR 172.021
+Fassung gemäss Ziff. I der V vom 3. März 2017, in Kraft seit 1. April 2017
+(AS 2017 1671).
+SR 631.0
+SR 641.20
+
+17
+
+916.443.11
+
+Landwirtschaftliche Produktion
+
 3 Bei der widerrechtlichen Ausfuhr leitet die zuständige kantonale Strafverfolgungs-
 
 behörde eine Strafverfolgung ein.
@@ -1116,10 +1261,4 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2016 in Kraft.
 2 Artikel 22 Absatz 3 tritt am 1. Juli 2016 in Kraft.
 
-24
-25
-
-16
-
-SR 631.0
-SR 641.20
+18

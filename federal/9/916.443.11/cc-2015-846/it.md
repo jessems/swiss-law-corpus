@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/846"
 title: "Ordinanza del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Stati membri dell'UE, Islanda e Norvegia nonché Irlanda del Nord (OITE-UE)"
 short: "OITE-UE"
 lang: "it"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/846/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-846-20160701-it-pdf-a.pdf"
+version: "2017-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/846/20170401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-846-20170401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Stati membri
 dell’UE, Islanda e Norvegia
 (OITE-UE)
-del 18 novembre 2015 (Stato 1° luglio 2016)
+del 18 novembre 2015 (Stato 1° aprile 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 6 capoverso 3, 7 capoverso 1, 9, 14 capoverso 1, 15a capoverso 2
@@ -35,20 +35,21 @@ Art. 1
 
 Campo di applicazione
 
-1 La presente ordinanza si applica all’importazione e al transito di animali e prodotti
+1 La presente ordinanza si applica:
 
-animali dagli Stati membri dell’Unione europea (UE), dall’Islanda e dalla Norvegia,
-nonché all’esportazione di animali e prodotti animali verso tali Stati.
-2 Essa non si applica all’importazione e al transito di pesci vivi, sperma, ovuli ed
+a.
 
-embrioni animali provenienti dall’Islanda e all’esportazione di tali animali e prodotti
-animali verso l’Islanda; l’importazione, il transito e l’esportazione di tali animali e
-prodotti animali sono disciplinati nell’ordinanza del 18 novembre 20155 concernente
-l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico
-con Paesi terzi.
-3 Si applica all’importazione, al transito e all’esportazione di animali da compagnia
-per quanto non sia applicabile l’ordinanza del 28 novembre 20146 concernente
-l’importazione, il transito e l’esportazione di animali da compagnia.
+all’importazione e al transito di animali e prodotti animali dagli Stati membri
+dell’Unione europea (UE) e dalla Norvegia nonché all’esportazione di animali e prodotti animali verso tali Stati;
+
+b.
+
+all’importazione e al transito di animali d’acquacoltura nonché di prodotti
+animali, esclusi sperma, ovuli ed embrioni animali dall’Islanda e all’esportazione di questi animali e prodotti animali verso l’Islanda.5
+
+2 L’importazione e il transito di animali, esclusi quelli d’acquacoltura, nonché di
+sperma, ovuli ed embrioni animali dall’Islanda e l’esportazione di questi animali e
+prodotti animali verso l’Islanda sono disciplinati nell’ordinanza del 18 novembre
 
 RU 2015 5277
 1
@@ -60,16 +61,22 @@ RS 916.40
 4
 RS 0.916.026.81
 5
-RS 916.443.10
-6
-RS 916.443.14
+Nuovo testo giusta il n. I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017
+(RU 2017 1671).
 
 1
 
 916.443.11
-Art. 2
 
 Produzione agricola
+
+20156 concernente l’importazione, il transito e l’esportazione di animali e prodotti
+animali nel traffico con Paesi terzi (OITE-PT).7
+3 Si applica all’importazione, al transito e all’esportazione di animali da compagnia
+per quanto non sia applicabile l’ordinanza del 28 novembre 20148 concernente
+l’importazione, il transito e l’esportazione di animali da compagnia.
+
+Art. 2
 
 Applicabilità ad altri possibili vettori di agenti epizootici
 
@@ -88,17 +95,17 @@ Diritto applicabile
 
 1 Salvo diversa disposizione della presente ordinanza, si applicano l’ordinanza del
 
-27 giugno 19957 sulle epizoozie e l’ordinanza del 23 novembre 20058 sulle derrate
+27 giugno 19959 sulle epizoozie e l’ordinanza del 23 novembre 200510 sulle derrate
 alimentari e gli oggetti d’uso.
 2 Sono fatti salvi in particolare i seguenti atti normativi:
 
 a.
 
-ordinanza del 23 aprile 20089 sulla protezione degli animali (OPAn);
+ordinanza del 23 aprile 200811 sulla protezione degli animali (OPAn);
 
 b.
 
-ordinanza del 4 settembre 201310 sulla circolazione delle specie di fauna e di
+ordinanza del 4 settembre 201312 sulla circolazione delle specie di fauna e di
 flora protette.
 
 Art. 4
@@ -107,10 +114,13 @@ Definizioni
 
 Nella presente ordinanza si intende per:
 
+6
 7
 8
 9
 10
+11
+12
 
 2
 
@@ -129,17 +139,10 @@ c.
 prodotti animali:
 1. derrate alimentari di origine animale o contenenti una parte di derrate
 alimentari di origine animale,
-2. sottoprodotti di origine animale,
-3. sperma, ovuli ed embrioni animali che non sono sottoprodotti di origine
-animale;
-
-d.
-
-sottoprodotti di origine animale: corpi di animali e carcasse nonché le loro
-parti, prodotti di origine animale, resti alimentari, ovuli, embrioni e sperma,
-di cui non sia consentito il consumo o che siano stati esclusi dalla catena
-alimentare;
-
+RS 916.443.10
+Nuovo testo giusta il n. I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017
+(RU 2017 1671).
+RS 916.443.14
 RS 916.401
 RS 817.02
 RS 455.1
@@ -148,7 +151,21 @@ RS 453.0
 Importazione, transito ed esportazione di animali e prodotti animali
 nel traffico con Stati membri dell’UE, Islanda e Norvegia. O
 
+2.
+3.
+
 916.443.11
+
+sottoprodotti di origine animale,
+sperma, ovuli ed embrioni animali che non sono sottoprodotti di origine
+animale;
+
+d.
+
+sottoprodotti di origine animale: corpi di animali e carcasse nonché le loro
+parti, prodotti di origine animale, resti alimentari, ovuli, embrioni e sperma,
+di cui non sia consentito il consumo o che siano stati esclusi dalla catena
+alimentare;
 
 e.
 
@@ -159,7 +176,16 @@ di igiene delle derrate alimentari;
 f.
 
 TRACES: sistema informatico veterinario conforme alla decisione
-2004/292/CE11;
+2004/292/CE13;
+
+fbis.14 sistema «e-dec»: sistema elettronico di elaborazione dei dati fornito dall’Amministrazione federale delle dogane (AFD) per la dichiarazione doganale in virtù dell’articolo 28 capoverso 2 della legge del 18 marzo 200515
+sulle dogane (LD);
+
+13
+
+14
+15
+16
 
 g.
 
@@ -172,7 +198,7 @@ h.
 
 importazione: trasferimento permanente o temporaneo di animali e prodotti
 animali nel territorio di importazione, eccetto il trasporto destinato al transito
-di cui all’articolo 6 lettera i della legge del 18 marzo 200512 sulle dogane
+di cui all’articolo 6 lettera i della legge del 18 marzo 200516 sulle dogane
 (LD);
 
 i.
@@ -195,6 +221,19 @@ l.
 azienda di destinazione: azienda nella cui sede devono essere portati gli
 animali o i prodotti animali e designata come tale nel certificato sanitario o
 nel documento commerciale;
+Decisione 2004/292/CE della Commissione, del 30 marzo 2004, sullʼintroduzione del
+sistema TRACES e sulla modifica della decisione 92/486/CEE, GU L 94 del 31.3.2004,
+pag. 63; modificata da ultimo dalla decisione 2005/515/CE, GU L 187 del 19.7.2005,
+pag. 29.
+Introdotta dal n. I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1671).
+RS 631.0
+RS 631.0
+
+3
+
+916.443.11
+
+Produzione agricola
 
 m. esportatore: persona fisica o giuridica responsabile dell’esportazione e designata come tale nel certificato sanitario o nel documento commerciale.
 
@@ -208,23 +247,7 @@ Condizioni di importazione
 nizzate dell’UE relative al traffico intracomunitario, segnatamente per quanto concerne:
 a.
 
-11
-
-12
-
 le aziende dalle quali si possono importare animali e prodotti animali;
-
-Decisione 2004/292/CE della Commissione, del 30 marzo 2004, sullʼintroduzione del
-sistema TRACES e sulla modifica della decisione 92/486/CEE, GU L 94 del 31.3.2004,
-pag. 63; modificata da ultimo dalla decisione 2005/515/CE, GU L 187 del 19.7.2005,
-pag. 29.
-RS 631.0
-
-3
-
-916.443.11
-
-Produzione agricola
 
 b.
 
@@ -248,6 +271,52 @@ può stabilire condizioni supplementari o vietare l’importazione.
 5 Sono fatte salve le misure emanate dall’USAV in virtù dell’articolo 24 capoverso 3
 
 lettera a LFE volte a impedire la propagazione di un’epizoozia.
+Art. 5a17
+
+Divieto di importazione di prodotti derivati dai pinnipedi
+
+1 L’importazione di prodotti derivati dai pinnipedi è vietata.
+2 È consentita:
+
+a.
+
+17
+18
+
+19
+
+4
+
+l’importazione di prodotti derivati dai pinnipedi che:
+1. provengono dalla caccia ai sensi dell’articolo 3 paragrafo 1 del regolamento (CE) n. 1007/200918, e
+2. sono accompagnati da un certificato secondo l’articolo 4 e l’allegato del
+regolamento di esecuzione (UE) 2015/185019 emesso da un organismo
+riconosciuto dalla Commissione europea;
+Introdotto dal n. I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1671).
+Regolamento (CE) n. 1007/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, sul commercio dei prodotti derivati dalla foca, GU L 286 del 31.10.2009,
+pag. 36; modificato da ultimo dal regolamento (UE) 2015/1775, GU L 262 del 7.10.2015,
+pag. 1.
+Regolamento di esecuzione (UE) 2015/1850 della Commissione, del 13 ottobre 2015,
+recante modalità di applicazione del regolamento (CE) n. 1007/2009 del Parlamento
+
+Importazione, transito ed esportazione di animali e prodotti animali
+nel traffico con Stati membri dell’UE, Islanda e Norvegia. O
+
+b.
+
+916.443.11
+
+l’importazione di prodotti derivati dai pinnipedi destinati al consumo privato;
+
+c.
+
+l’importazione di prodotti derivati dai pinnipedi come masserizie di trasloco;
+
+d.
+
+l’importazione di prodotti derivati dai pinnipedi per scopi espositivi o di
+ricerca.
+
 Art. 6
 
 Documenti di accompagnamento
@@ -282,9 +351,8 @@ Autorizzazioni
 
 1 È necessaria un’autorizzazione dell’USAV per l’importazione di:
 
-13
-
-4
+20
+21
 
 a.
 
@@ -295,18 +363,24 @@ nell’ambito di esposizioni o manifestazioni analoghe;
 b.
 
 sottoprodotti di origine animale delle categorie 1 e 2 di cui agli articoli 5 e 6
-dell’ordinanza del 25 maggio 201113 concernente l’eliminazione dei sottoprodotti di origine animale (OESA), eccettuati i campioni destinati alla
+dell’ordinanza del 25 maggio 201120 concernente l’eliminazione dei sottoprodotti di origine animale (OESA), eccettuati i campioni destinati alla
+ricerca e i campioni diagnostici nonché i campioni commerciali e gli articoli da esposizioni ai sensi degli articoli 11 e 12 del regolamento (UE)
+n. 142/201121;
 
+europeo e del Consiglio sul commercio dei prodotti derivati dalla foca, nuovo testo giusta
+la GU L 271 del 16.10.2015, pag. 1.
 RS 916.441.22
+Regolamento (UE) n. 142/2011 della Commissione, del 25 febbraio 2011, recante disposizioni di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e del
+Consiglio recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti
+derivati non destinati al consumo umano, e della direttiva 97/78/CE del Consiglio per
+quanto riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla fron-
 
-Importazione, transito ed esportazione di animali e prodotti animali
-nel traffico con Stati membri dell’UE, Islanda e Norvegia. O
+5
 
 916.443.11
-
-ricerca e i campioni diagnostici nonché i campioni commerciali e gli articoli da esposizioni ai sensi degli articoli 11 e 12 del regolamento (UE)
-n. 142/201114;
 c.
+
+Produzione agricola
 
 animali e prodotti animali per i quali non vi sono condizioni armonizzate
 dell’UE relative al traffico intracomunitario.
@@ -359,21 +433,6 @@ della competente autorità cantonale.
 mediante TRACES in base alle condizioni armonizzate dell’UE relative al traffico
 intracomunitario, l’importatore, l’azienda di destinazione o l’impresa di spedizione
 deve farsi registrare in TRACES con la relativa proprietà.
-
-14
-
-Regolamento (UE) n. 142/2011 della Commissione, del 25 febbraio 2011, recante disposizioni di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e del
-Consiglio recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti
-derivati non destinati al consumo umano, e della direttiva 97/78/CE del Consiglio per
-quanto riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla frontiera; GU L 54 del 26.2.2011, pag. 1; modificato da ultimo dal regolamento (UE)
-n. 2015/9, GU L 3 del 7.1.2015, pag. 10.
-
-5
-
-916.443.11
-
-Produzione agricola
-
 6 Le persone registrate hanno accesso ai dati relativi alle partite inviate da loro o su
 loro incarico e possono trattare i dati relativi alla partita prima di firmare il certificato sanitario.
 
@@ -387,6 +446,13 @@ animali:
 a.
 
 sperma, ovuli ed embrioni di animali della specie suina;
+tiera; GU L 54 del 26.2.2011, pag. 1; modificato da ultimo dal regolamento (UE)
+n. 2015/9, GU L 3 del 7.1.2015, pag. 10.
+
+6
+
+Importazione, transito ed esportazione di animali e prodotti animali
+nel traffico con Stati membri dell’UE, Islanda e Norvegia. O
 
 b.
 
@@ -397,6 +463,8 @@ c.
 api mellifere europee (Apis mellifera) e bombi (Bombus spp.).
 
 Art. 10
+
+916.443.11
 
 Certificati sanitari
 
@@ -442,15 +510,7 @@ Art. 12
 Modelli
 
 L’USAV mette a disposizione in Internet i modelli per i certificati sanitari e i documenti commerciali richiesti.
-
-6
-
-Importazione, transito ed esportazione di animali e prodotti animali
-nel traffico con Stati membri dell’UE, Islanda e Norvegia. O
-
 Art. 13
-
-916.443.11
 
 Dichiarazione di partite e presentazione dei documenti
 di accompagnamento
@@ -459,11 +519,21 @@ di accompagnamento
 
 nale siano presentati i documenti di accompagnamento, in caso di richiesta, durante
 un controllo a campione delle partite.
-2 Le partite di animali ad unghia fessa, gallinacei, palmipedi e struzioniformi devono
+2 In caso di partite di animali a unghia fessa, gallinacei, palmipedi e struzioniformi la
+persona soggetta all’obbligo di dichiarazione deve indicare nella dichiarazione
+doganale il numero del certificato sanitario secondo TRACES oppure dell’autorizzazione dell’USAV.22
 
-essere dichiarate all’ufficio doganale. La persona soggetta all’obbligo di dichiarazione garantisce che il certificato sanitario venga presentato di propria iniziativa
-all’ufficio doganale.
+22
+
+Nuovo testo giusta il n. I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017
+(RU 2017 1671).
+
+7
+
+916.443.11
 Art. 14
+
+Produzione agricola
 
 Importazione di derrate alimentari nel traffico turistico
 
@@ -507,13 +577,6 @@ direttamente nell’azienda di destinazione.
 2 Dopo l’immissione in libera pratica, gli animali devono essere trasportati diretta-
 
 mente e senza trasbordo nell’azienda di destinazione.
-
-7
-
-916.443.11
-
-Produzione agricola
-
 3 Se vengono trasportati animali ad unghia fessa, gallinacei, palmipedi e struzioni-
 
 formi, non possono essere caricati altri animali.
@@ -522,9 +585,21 @@ Art. 18
 Bestiame da macello
 
 Il bestiame da macello può unicamente essere trasferito in una grande azienda ai
-sensi dell’articolo 3 lettera k dell’ordinanza del 23 novembre 200515 concernente la
+sensi dell’articolo 3 lettera k dell’ordinanza del 23 novembre 200523 concernente la
 macellazione e il controllo delle carni.
+
+23
+
+8
+
+RS 817.190
+
+Importazione, transito ed esportazione di animali e prodotti animali
+nel traffico con Stati membri dell’UE, Islanda e Norvegia. O
+
 Art. 19
+
+916.443.11
 
 Obbligo di notifica dell’azienda di destinazione
 
@@ -574,22 +649,10 @@ te all’obbligo di dichiarazione.
 2 Devono provvedere affinché gli animali siano curati durante la loro permanenza
 
 all’aeroporto.
-
-15
-
-8
-
-RS 817.190
-
-Importazione, transito ed esportazione di animali e prodotti animali
-nel traffico con Stati membri dell’UE, Islanda e Norvegia. O
-
-916.443.11
-
 3 Per le imprese che prestano servizi di sdoganamento di animali vivi valgono per
 
 analogia i requisiti applicabili alle pensioni per animali fissati nella legislazione sulla
-protezione degli animali, in particolare gli articoli 101–102 OPAn16.
+protezione degli animali, in particolare gli articoli 101–102 OPAn24.
 Art. 23
 
 Obblighi degli esercenti di aeroporti
@@ -601,6 +664,15 @@ comunicate immediatamente all’USAV.
 2 Essi devono richiamare l’attenzione delle imprese che prestano servizi di sdoga-
 
 namento sugli obblighi ai sensi dell’articolo 22.
+24
+
+RS 455.1
+
+9
+
+916.443.11
+
+Produzione agricola
 
 Sezione 3: Transito
 Art. 24
@@ -621,8 +693,6 @@ b.
 partite trasportate per via terrestre attraverso il territorio d’importazione.
 
 3 Si applicano per analogia le seguenti disposizioni:
-
-16
 
 a.
 
@@ -651,14 +721,6 @@ articolo 16 (temperature durante il trasporto);
 g.
 
 articoli 21–23 (obblighi delle persone interessate).
-
-RS 455.1
-
-9
-
-916.443.11
-
-Produzione agricola
 
 Sezione 4: Esportazione
 Art. 25
@@ -695,6 +757,13 @@ zione.
 3 Se previsto dalle condizioni armonizzate dell’UE relative al traffico intracomunita-
 
 rio, per le partite destinate all’esportazione l’autorità cantonale competente rilascia
+10
+
+Importazione, transito ed esportazione di animali e prodotti animali
+nel traffico con Stati membri dell’UE, Islanda e Norvegia. O
+
+916.443.11
+
 un certificato sanitario mediante TRACES oppure l’azienda di provenienza emette
 un documento commerciale.
 Art. 26
@@ -712,10 +781,10 @@ Autorizzazione per sottoprodotti di origine animale
 un’autorizzazione dell’USAV:
 a.
 
-i sottoprodotti delle categorie 1 e 2 ai sensi degli articoli 5 e 6 OESA17,
+i sottoprodotti delle categorie 1 e 2 ai sensi degli articoli 5 e 6 OESA25,
 eccettuati i campioni destinati alla ricerca e i campioni diagnostici nonché i
 campioni commerciali e gli articoli da esposizioni ai sensi degli articoli 11 e
-12 del regolamento (UE) n. 142/201118;
+12 del regolamento (UE) n. 142/201126;
 
 b.
 
@@ -723,11 +792,6 @@ i sottoprodotti di origine animale della categoria 3 ai sensi dell’articolo 7
 OESA, eccettuati i prodotti di cui all’articolo 39 capoverso 3 OESA.
 
 2 L’USAV rilascia l’autorizzazione se:
-
-17
-18
-
-10
 
 a.
 
@@ -737,14 +801,6 @@ b.
 
 l’azienda esportatrice garantisce il rispetto delle condizioni dʼimportazione
 del Paese di destinazione;
-
-RS 916.441.22
-Cfr. nota a piè di pagina relativa all’art. 7 cpv. 1 lett. b.
-
-Importazione, transito ed esportazione di animali e prodotti animali
-nel traffico con Stati membri dell’UE, Islanda e Norvegia. O
-
-916.443.11
 
 c.
 
@@ -766,11 +822,23 @@ I seguenti sottoprodotti di origine animale possono essere esportati soltanto se
 partita è accompagnata da un certificato sanitario emesso mediante TRACES:
 a.
 
+25
+26
+
 sottoprodotti di origine animale ai sensi dell’articolo 27 capoverso 1 lettera a;
+
+RS 916.441.22
+Cfr. nota a piè di pagina relativa all’art. 7 cpv. 1 lett. b.
+
+11
+
+916.443.11
+
+Produzione agricola
 
 b.
 
-proteine animali trasformate ai sensi dell’allegato I numero 5 del regolamento (UE) n. 142/201119.
+proteine animali trasformate ai sensi dell’allegato I numero 5 del regolamento (UE) n. 142/201127.
 
 Art. 29
 
@@ -779,8 +847,8 @@ di origine animale
 
 Per i sottoprodotti di origine animale ai sensi degli articoli 27 e 28 destinati a essere
 eliminati all’estero si applicano, per quanto attiene alla loro raccolta, alla loro identificazione e ai documenti di accompagnamento, ad integrazione degli articoli 19 e 20
-OESA20, le disposizioni di cui all’allegato VIII capi I–III del regolamento (UE)
-n. 142/201121.
+OESA28, le disposizioni di cui all’allegato VIII capi I–III del regolamento (UE)
+n. 142/201129.
 Art. 30
 
 Carne bovina proveniente da Paesi che non vietano l’uso di sostanze
@@ -799,21 +867,6 @@ Registrazione in TRACES
 certificati sanitari mediante TRACES in base alle condizioni armonizzate dell’UE
 relative al traffico intracomunitario, le seguenti persone fisiche o giuridiche devono
 farsi preventivamente registrare in TRACES:
-
-19
-20
-21
-
-Cfr. nota a piè di pagina relativa all’art. 7 cpv. 1 lett. b.
-RS 916.441.22
-Cfr. nota a piè di pagina relativa all’art. 7 cpv. 1 lett. b.
-
-11
-
-916.443.11
-
-Produzione agricola
-
 a.
 
 le aziende di provenienza degli animali e dei prodotti animali destinati
@@ -843,6 +896,20 @@ Responsabilità per le partite e i documenti
 L’esportatore è responsabile del rispetto dei requisiti di polizia sanitaria, di diritto
 sulla protezione degli animali e di igiene delle derrate alimentari, della conformità
 delle partite alle norme vigenti e della completezza dei documenti di accompagnamento.
+27
+28
+29
+
+12
+
+Cfr. nota a piè di pagina relativa all’art. 7 cpv. 1 lett. b.
+RS 916.441.22
+Cfr. nota a piè di pagina relativa all’art. 7 cpv. 1 lett. b.
+
+Importazione, transito ed esportazione di animali e prodotti animali
+nel traffico con Stati membri dell’UE, Islanda e Norvegia. O
+
+916.443.11
 
 Sezione 5: Pascolo transfrontaliero
 Art. 33
@@ -850,26 +917,28 @@ Il pascolo transfrontaliero per l’estivazione, lo svernamento e il pascolo gio
 sono disciplinati dalle disposizioni dell’allegato 11 appendice 5 dell’Accordo agricolo.
 
 Sezione 6: Controlli e misure
-Art. 34
+Art. 3430
 
 Controllo dell’importazione e del transito
 
-1 Per
+1 In caso di partite importate di animali a unghia fessa, gallinacei, palmipedi e stru-
 
-le partite importate e in transito l’Amministrazione federale delle dogane
-(AFD) può controllare a campione se sono accompagnate dai necessari documenti di
-accompagnamento.
+zioniformi notificate al momento della dichiarazione doganale tramite il sistema
+«e-dec» viene effettuato un confronto elettronico con i dati contenuti in TRACES e
+nel sistema informatico OITE (art. 42a). Con il confronto dei dati si verifica se
+esistono il certificato sanitario oppure l’autorizzazione richiesti.
+2 In caso di partite di animali a unghia fessa, gallinacei, palmipedi e struzioniformi
 
-2 Per le partite importate e in transito di animali ad unghia fessa, gallinacei, palmi-
+non notificate tramite il sistema «e-dec», l’AFD controlla in funzione dei rischi se
+sono accompagnate dai certificati sanitari o dalle autorizzazioni richiesti.
+3 Nelle restanti partite importate e in transito l’AFD può controllare a campione se
+sono provviste dei documenti di accompagnamento necessari.
 
-pedi e struzioniformi l’AFD controlla se sono accompagnate dai certificati sanitari.
 Art. 35
 
 Sorveglianza veterinaria ufficiale
 
 1 Si effettua una sorveglianza veterinaria ufficiale basata sui rischi per:
-
-12
 
 a.
 
@@ -883,12 +952,7 @@ c.
 
 api mellifere europee e bombi importati;
 
-Importazione, transito ed esportazione di animali e prodotti animali
-nel traffico con Stati membri dell’UE, Islanda e Norvegia. O
-
 d.
-
-916.443.11
 
 i suini per cui sono stati impiegati sperma, ovuli ed embrioni provenienti
 dall’estero.
@@ -899,7 +963,18 @@ ria la sorveglianza veterinaria ufficiale e sullo svolgimento della sorveglianza
 3 Il veterinario cantonale ordina la sorveglianza. Egli è responsabile dello svolgi-
 
 mento dei controlli nel quadro della sorveglianza.
+
+30
+
+Nuovo testo giusta il n. I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017
+(RU 2017 1671).
+
+13
+
+916.443.11
 Art. 36
+
+Produzione agricola
 
 Misure dell’AFD in caso di importazione, transito ed esportazione
 illegali
@@ -911,6 +986,13 @@ condizioni di importazione, transito o esportazione, lo comunica all’autorità
 
 fornisce, su richiesta, all’autorità cantonale competente informazioni
 riguardo a tutti i fatti importanti e le consente di esaminare gli atti.
+Art. 36a31
+
+Misure al momento della dichiarazione doganale tramite il sistema
+«e-dec»
+
+Se dall’esame secondo l’articolo 34 capoverso 1 emerge che non esistono il certificato sanitario oppure l’autorizzazione richiesti, è inviata automaticamente una
+notifica all’autorità cantonale competente nel luogo dell’azienda di destinazione.
 Art. 37
 
 Misure dell’autorità cantonale
@@ -933,6 +1015,10 @@ Art. 38
 Registrazione
 
 1 Devono essere registrate in TRACES le seguenti autorità e persone:
+
+31
+
+14
 
 a.
 
@@ -958,11 +1044,12 @@ f.
 
 gli ispettori cantonali delle derrate alimentari designati dai chimici cantonali.
 
-13
+Introdotto dal n. I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1671).
+
+Importazione, transito ed esportazione di animali e prodotti animali
+nel traffico con Stati membri dell’UE, Islanda e Norvegia. O
 
 916.443.11
-
-Produzione agricola
 
 2 La registrazione e il trattamento dei dati in relazione alla registrazione sono effet-
 
@@ -1006,6 +1093,12 @@ Obblighi delle autorità cantonali
 articoli 8 e 31 nonché del trattamento dei dati in relazione a queste registrazioni.
 2 Ogni ufficio cantonale registrato deve designare un responsabile TRACES.
 
+Art. 41a32
+
+Collegamento
+
+Il collegamento di TRACES con il sistema «e-dec» è disciplinato dall’articolo 101a
+OITE-PT33.
 Art. 42
 
 Coordinamento
@@ -1015,26 +1108,38 @@ Coordinamento
 quanto concerne TRACES.
 2 Può emanare direttive tecniche relative a TRACES.
 
+32
+33
+
+Introdotto dal n. I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1671).
+RS 916.443.10
+
+15
+
+916.443.11
+
+Produzione agricola
+
+Sezione 7a:34 Sistema informatico OITE
+Art. 42a
+1 Per l’importazione e l’esportazione di animali e prodotti animali di cui alla pre-
+
+sente ordinanza il sistema informatico OITE contiene i dati di cui all’articolo 102b
+OITE-PT35 nonché i dati sull’esportatore.
+2 Per il rimanente sono applicabili gli articoli 102° e 102c–102i OITE-PT.
+
 Sezione 8: Tasse e costi
 Art. 43
 
 Tasse e costi
 
 La totalità delle le tasse e dci costi legati all’importazione, al transito e all’esportazione è a carico del richiedente.
-
-14
-
-Importazione, transito ed esportazione di animali e prodotti animali
-nel traffico con Stati membri dell’UE, Islanda e Norvegia. O
-
 Art. 44
-
-916.443.11
 
 Tasse dell’USAV
 
 L’ammontare delle tasse per i servizi e le decisioni dellʼUSAV è disciplinato
-dallʼordinanza del 30 ottobre 198522 sulle tasse dellʼUSAV.
+dallʼordinanza del 30 ottobre 198536 sulle tasse dellʼUSAV.
 Art. 45
 
 Riscossione delle tasse da parte dei Cantoni
@@ -1049,7 +1154,7 @@ Decisioni e rimedi giuridici
 
 1 Per le autorizzazioni e le altre decisioni dell’USAV si applica la legge federale del
 
-20 dicembre 196823 sulla procedura amministrativa. Per le opposizioni si applica
+20 dicembre 196837 sulla procedura amministrativa. Per le opposizioni si applica
 inoltre l’articolo 59b LFE.
 2 I ricorsi e le opposizioni rientranti nel campo d’applicazione della legislazione
 
@@ -1057,13 +1162,31 @@ sulle derrate alimentari sono retti dagli articoli 52 e 55 LDerr.
 3 La procedura delle autorità cantonali d’esecuzione è retta dal diritto procedurale
 
 del rispettivo Cantone.
+
+34
+35
+36
+37
+
+16
+
+Introdotta dal n. I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1671).
+RS 916.443.10
+RS 916.472
+RS 172.021
+
+Importazione, transito ed esportazione di animali e prodotti animali
+nel traffico con Stati membri dell’UE, Islanda e Norvegia. O
+
 Art. 47
+
+916.443.11
 
 Notifica di infrazioni
 
-Il veterinario cantonale notifica all’autorità incaricata del perseguimento penale
-competente le infrazioni alla legislazione sulle epizoozie, sulla protezione degli
-animali e sulle derrate alimentari, in particolare quelle concernenti:
+Il veterinario cantonale o il chimico cantonale notifica all’autorità competente per il
+perseguimento penale le infrazioni riscontrate alla legislazione sulle epizoozie, sulla
+protezione degli animali e sulle derrate alimentari, in particolare quelle concernenti:38
 a.
 
 l’identità e la provenienza degli animali o dei prodotti animali;
@@ -1083,28 +1206,12 @@ Perseguimento penale
 1 In caso di importazione o transito illegali l’autorità cantonale competente per il
 
 perseguimento penale promuove un’azione penale. Se simultaneamente è commessa
-un’infrazione alla LD24 o alla legge del 12 giugno 200925 sull’IVA, è l’AFD a
+un’infrazione alla LD39 o alla legge del 12 giugno 200940 sull’IVA, è l’AFD a
 promuovere un’azione penale.
 2 Su richiesta dell’autorità cantonale competente per il perseguimento penale, l’AFD
 
 notifica ed esegue i decreti penali e le decisioni penali per infrazioni che sono state
 oggetto di un’inchiesta da parte di quest’ultima.
-22
-23
-24
-25
-
-RS 916.472
-RS 172.021
-RS 631.0
-RS 641.20
-
-15
-
-916.443.11
-
-Produzione agricola
-
 3 In caso di esportazione illegale l’autorità cantonale competente per il perseguimen-
 
 to penale promuove un’azione penale.
@@ -1132,6 +1239,21 @@ Adeguamento delle prescrizioni tecniche
 
 determinanti dell’UE che riguardano dettagli tecnici d’importanza secondaria, relativamente alle condizioni di importazione, transito ed esportazione (art. 5 cpv. 2, 24
 cpv. 3 lett. a e 25 cpv. 1 lett. a).
+38
+39
+40
+
+Nuovo testo giusta il n. I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017
+(RU 2017 1671).
+RS 631.0
+RS 641.20
+
+17
+
+916.443.11
+
+Produzione agricola
+
 2 Il DFI può autorizzare l’USAV a effettuare adeguamenti tecnici per quanto riguar-
 
 da le garanzie sanitarie supplementari da presentare (art. 6 cpv. 2).
@@ -1142,4 +1264,4 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2016.
 2 L’articolo 22 capoverso 3 entra in vigore il 1° luglio 2016.
 
-16
+18
