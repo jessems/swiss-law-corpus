@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.316.1"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "fr"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/133390/fr"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/133393/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23768"
 format: "pdf"
 ---
@@ -15,14 +15,13 @@ format: "pdf"
 
 Ordonnance
 sur la protection de l’enfant et de l’adulte (OPEA)
-du 24.10.2012 (état au 01.03.2014)
+du 24.10.2012 (état au 01.04.2017)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 3, alinéa 4, 4, alinéa 2, 12, alinéa 3, 21, alinéa 3, 23, alinéa 3,
 42, alinéa 3, 63, alinéa 4 et 75 de la loi du 1er février 2012 sur la protection de
 l’enfant et de l’adulte (LPEA)1),
-sur proposition de la Direction de la justice, des affaires communales et des
-affaires ecclésiastiques,
+sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
 arrête:
 
 1 Siège des autorités de protection de l’enfant et de l’adulte
@@ -54,8 +53,7 @@ l
 à Frutigen pour l’APEA de l’Oberland occidental,
 à Interlaken pour l’APEA de l’Oberland oriental.
 2
-L’APEA de l’Oberland occidental dont le siège est à Frutigen dispose à
-Gessenay d’une agence non occupée en permanence.
+L’APEA de l’Oberland occidental dont le siège est à Frutigen dispose à Gessenay d’une agence non occupée en permanence.
 3
 
 1)
@@ -78,8 +76,7 @@ concernée
 a
 b
 
-avait le centre de son existence et de ses intérêts au moment de
-l’institution de la tutelle ou de la curatelle de portée générale;
+avait le centre de son existence et de ses intérêts au moment de l’institution de la tutelle ou de la curatelle de portée générale;
 a transféré le centre de son existence et de ses intérêts avec l’accord de
 l’APEA.
 
@@ -96,13 +93,11 @@ Elle porte la solution retenue à la connaissance du comité du directoire des
 APEA.
 3
 
-Si elle ne trouve aucune solution, le comité prend les dispositions
-nécessaires.
+Si elle ne trouve aucune solution, le comité prend les dispositions nécessaires.
 Art. 3
 Rémunération des membres extraordinaires
 1
-Les membres extraordinaires qui n’entretiennent pas déjà des rapports de
-travail avec le canton perçoivent une rémunération à convenir par contrat.
+Les membres extraordinaires qui n’entretiennent pas déjà des rapports de travail avec le canton perçoivent une rémunération à convenir par contrat.
 2
 
 La rémunération consiste en une contribution aux frais d’infrastructure et en
@@ -114,12 +109,8 @@ francs pour les personnes exerçant une activité lucrative indépendante et de
 Art. 4
 Autorité compétente
 1
-La Direction de la justice, des affaires communales et des affaires
-ecclésiastiques (JCE) pilote et surveille la conduite des APEA dans les
-domaines administratif et organisationnel en application des principes énoncés
-par l’ordonnance du 9 septembre 2009 sur l’organisation et le pilotage de
-l’administration décentralisée de la Direction de la justice, des affaires
-communales et des affaires ecclésiastiques (OOPAD)1).
+La Direction de la justice, des affaires communales et des affaires ecclésiastiques (JCE) pilote et surveille la conduite des APEA dans les domaines administratif et organisationnel en application des principes énoncés par l’ordonnance du 9 septembre 2009 sur l’organisation et le pilotage de l’administration
+décentralisée de la Direction de la justice, des affaires communales et des affaires ecclésiastiques (OOPAD)1).
 
 1)
 
@@ -132,16 +123,14 @@ RSB 152.322.1
 2
 
 Au sein de la JCE, l’Office des mineurs (OM) est compétent pour instruire les
-procédures de surveillance et préparer les mesures relevant du droit de la
-surveillance.
+procédures de surveillance et préparer les mesures relevant du droit de la surveillance.
 3
 
 L’OM accomplit les tâches suivantes sous sa propre responsabilité:
 
 a
 
-conseils spécialisés et soutien en faveur des APEA, du directoire et du
-comité,
+conseils spécialisés et soutien en faveur des APEA, du directoire et du comité,
 b
 garantie du perfectionnement approprié des membres des APEA,
 c
@@ -158,9 +147,8 @@ g
 conduite des entretiens d’évaluation avec les présidents et présidentes
 des APEA.
 4
-L’OM traite de manière autonome les dénonciations à l’autorité de
-surveillance qui n’entraînent aucune mesure. L’intervention de la Direction
-dans le cas d’affaires ayant une portée particulière est réservée.
+L’OM traite de manière autonome les dénonciations à l’autorité de surveillance qui n’entraînent aucune mesure. L’intervention de la Direction dans le
+cas d’affaires ayant une portée particulière est réservée.
 Art. 5
 Communication de décisions
 1
@@ -174,8 +162,7 @@ b
 c
 
 Sont exclues de l’obligation de communiquer prévue à l’alinéa 1
-les décisions incidentes, y compris celles qui concernent l’assistance
-judiciaire,
+les décisions incidentes, y compris celles qui concernent l’assistance judiciaire,
 les décisions d’irrecevabilité,
 les décisions ordonnant la radiation du rôle.
 
@@ -206,16 +193,12 @@ Lorsque l’attribution des locaux et les autres circonstances le permettent, le
 préfectures soutiennent les APEA dans l’accomplissement de leurs tâches.
 2
 
-Une exécution commune des tâches au sens de l’alinéa 1 doit notamment
-être recherchée lors de la préparation de certains dossiers, pour assurer le
-service de permanence, en matière d’administration du personnel et dans le
-domaine des finances et de la comptabilité.
+…*
+
 3
 
 Le président ou la présidente de l’APEA et le préfet ou la préfète fixent les
-modalités de l’exécution commune de tâches dans une convention qui est
-portée à la connaissance des comités des deux directoires et des services
-compétents de la JCE.
+modalités de l’exécution commune de tâches dans une convention qui est portée à la connaissance des comités des deux directoires et des services compétents de la JCE.
 
 5 Obligations d’informer *
 Art. 8 *
@@ -231,11 +214,17 @@ confient à l’adoption.
 Art. 8a *
 1
 Les APEA réceptionnent les annonces de cas de personnes souffrant de
-troubles liés à l’addiction ou présentant des risques de troubles au sens de
-l’article 3c de la loi fédérale du 3 octobre 1951 sur les stupéfiants et les
-substances psychotropes (loi sur les stupéfiants, LStup)1) et s’assurent du suivi
+troubles liés à l’addiction ou présentant des risques de troubles au sens de l’article 3c de la loi fédérale du 3 octobre 1951 sur les stupéfiants et les substances psychotropes (loi sur les stupéfiants, LStup) 1) et s’assurent du suivi
 professionnel requis.
 
+6 Coûts de l’exécution des mesures
+Art. 9
+Garantie de prise en charge des coûts
+1
+Lorsqu’elle ordonne un traitement ou un placement dans une institution, ou
+encore une autre mesure entraînant des coûts, l’APEA fournit, à la demande
+de l’institution ou du service dont relève l’exécution de la mesure, une garantie
+de prise en charge des coûts. *
 1)
 
 RS 812.121
@@ -244,14 +233,6 @@ RS 812.121
 
 213.316.1
 
-6 Coûts de l’exécution des mesures
-Art. 9
-Garantie de prise en charge des coûts
-1
-Lorsqu’elle ordonne un traitement ou un placement dans une institution, ou
-encore une autre mesure entraînant des coûts, l’APEA peut, à la demande de
-l’institution ou du service dont relève l’exécution de la mesure, fournir une
-garantie de prise en charge des coûts.
 Art. 10
 Prise en charge des coûts par la personne concernée
 1
@@ -266,9 +247,12 @@ applicables, selon la législation sur l’aide sociale, au calcul des contribut
 des personnes concernées ou des parents aux coûts de telles mesures.
 3
 
-Si la mesure consiste en un traitement ou placement dans une institution
-financée par des subventions d’exploitation du canton, l’APEA statue sur la
-participation aux coûts en se fondant sur un calcul des coûts complets.
+Elle est tenue de mettre à disposition tous les documents qui peuvent servir à
+déterminer son revenu et sa fortune (décomptes de salaire, décisions de rente,
+justificatifs bancaires, contrats de bail, contrats hypothécaires, polices d'assurance, taxation fiscale, etc.). *
+4
+
+Si la mesure consiste en un traitement ou placement dans une institution financée par des subventions d’exploitation du canton, l’APEA statue sur la participation aux coûts en se fondant sur un calcul des coûts complets. *
 Art. 11
 Remboursement
 1
@@ -286,9 +270,17 @@ l’obligation de rembourser s’appliquent par analogie.
 Art. 12
 1
 La personne concernée doit participer aux coûts des enquêtes particulières et
-des expertises à concurrence de la part de son revenu et de sa fortune qui
-dépasse les limites déterminant l’obligation de fournir des aliments à ses
-parents au sens de l’article 328, alinéa 1 CCS.
+des expertises à concurrence de la part de son revenu et de sa fortune qui dépasse les limites déterminant l’obligation de fournir des aliments à ses parents
+au sens de l’article 328, alinéa 1 du Code civil suisse (CCS) 1) (art. 63, al. 4
+LPEA). *
+2
+
+Le revenu et la fortune sont déterminés en application de l’article 10, alinéa
+3. *
+
+1)
+
+RS 210
 
 213.316.1
 
@@ -314,9 +306,8 @@ c
 contrats passés avec des institutions ou des personnes privées au sujet
 du traitement ou du placement de personnes concernées;
 d
-contrats passés avec des personnes concernées ou les parents de
-personnes concernées, et portant sur leur participation au financement
-des coûts des mesures.
+contrats passés avec des personnes concernées ou les parents de personnes concernées, et portant sur leur participation au financement des
+coûts des mesures.
 2
 Les contrats au sens de l’alinéa 1, lettres a et b doivent être réexaminés et
 adaptés ou confirmés dans un délai d’une année, faute de quoi ils deviennent
@@ -333,15 +324,13 @@ Art. 14
 Levée et suppression de mesures ordonnées
 sous l’ancien droit
 1
-Lorsqu’elle transforme une mesure ordonnée sous l’ancien droit en une
-mesure relevant du nouveau droit, l’APEA informe la commune compétente de
-la levée de la mesure ordonnée sous l’ancien droit.
+Lorsqu’elle transforme une mesure ordonnée sous l’ancien droit en une mesure relevant du nouveau droit, l’APEA informe la commune compétente de la
+levée de la mesure ordonnée sous l’ancien droit.
 2
 
-La commune radie la mesure ordonnée sous l’ancien droit du registre des
-habitants et y inscrit la mesure relevant du nouveau droit conformément à
-l’article 2, lettre d de l’ordonnance du 18 juin 1986 sur l’établissement et le
-séjour des Suisses (OES)1).
+La commune radie la mesure ordonnée sous l’ancien droit du registre des habitants et y inscrit la mesure relevant du nouveau droit conformément à l’article
+2, lettre d de l’ordonnance du 18 juin 1986 sur l’établissement et le séjour des
+Suisses (OES)1).
 
 1)
 
@@ -355,14 +344,11 @@ RSB 122.161
 
 A l’exception des interdictions transformées en curatelles de portée générale,
 toutes les inscriptions concernant des mesures ordonnées sous l’ancien droit
-doivent être radiées dans les trois ans suivant l’entrée en vigueur de la
-présente ordonnance.
+doivent être radiées dans les trois ans suivant l’entrée en vigueur de la pré sente ordonnance.
 4
 
 La commune inscrit dans le registre des habitants les transformations, de par
-la loi, d’interdictions ordonnées sous l’ancien droit en curatelles de portée
-générale dans les trois ans suivant l’entrée en vigueur de la présente
-ordonnance.
+la loi, d’interdictions ordonnées sous l’ancien droit en curatelles de portée générale dans les trois ans suivant l’entrée en vigueur de la présente ordonnance.
 Art. 15
 Modification d’actes législatifs
 1
@@ -386,8 +372,7 @@ Les actes législatifs suivants sont modifiés:
 8)
 9)
 
-Ordonnance du 1er mars 2006 sur la procédure de naturalisation et
-d’admission au droit de cité (Ordonnance sur la naturalisation, ONat) 1):
+Ordonnance du 1er mars 2006 sur la procédure de naturalisation et d’admission au droit de cité (Ordonnance sur la naturalisation, ONat) 1):
 Ordonnance du 18 juin 1986 sur l’établissement et le séjour des Suisses
 (OES)2):
 Ordonnance du 10 décembre 1980 concernant le registre des électeurs
@@ -395,9 +380,7 @@ Ordonnance du 10 décembre 1980 concernant le registre des électeurs
 Ordonnance du 29 novembre 2000 sur l’organisation et les tâches de la
 Direction de la santé publique et de la prévoyance sociale (Ordonnance
 d’organisation SAP, OO SAP)4):
-Ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la
-Direction de la justice, des affaires communales et des affaires
-ecclésiastiques (Ordonnance d’organisation JCE, OO JCE)5):
+Ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la Direction de la justice, des affaires communales et des affaires ecclésiastiques (Ordonnance d’organisation JCE, OO JCE)5):
 Ordonnance du 22 février 1995 fixant les émoluments de l’administration
 cantonale (ordonnance sur les émoluments, OEmo)6):
 Ordonnance du 25 février 1942 concernant la perception et la mise en
@@ -414,7 +397,7 @@ RSB 152.221.131
 RSB 154.21
 RSB 154.61
 RSB 212.121
-Abrogée par O du 29. 10. 2014 sur l'aide au recouvrement et les avances de contributions
+Abrogée par O du 29. 10. 2014 sur l'aide au recouvrement et les avances de contributions d'en-
 
 213.316.1
 
@@ -432,8 +415,7 @@ de Berne et dans ses corporations bourgeoises1):
 et adolescents (OSPE)6):
 16. Ordonnance du 5 avril 2006 sur l’octroi de subsides de formation (OSF) 7):
 17. Ordonnance du 23 octobre 2002 sur les droits et les devoirs des patients
-et patientes et des professionnels et professionnelles de la santé
-(Ordonnance sur les patients et les professionnels de la santé, OPat) 8):
+et patientes et des professionnels et professionnelles de la santé (Ordonnance sur les patients et les professionnels de la santé, OPat) 8):
 18. Ordonnance du 22 mai 1979 portant exécution de la législation fédérale
 sur les épidémies et la tuberculose9)
 Art. 16
@@ -457,7 +439,7 @@ Au nom du Conseil-exécutif,
 le président: Rickenbacher
 le chancelier: Nuspliger
 
-d'entretien (OARCE); RSB 213.221
+tretien (OARCE); RSB 213.221
 RSB 213.321
 RSB 214.431.1
 RSB 213.223
@@ -479,14 +461,25 @@ Décision
 29.05.2013
 18.12.2013
 18.12.2013
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2013
 01.08.2013
 01.08.2013
 01.03.2014
 01.03.2014
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
 
 Elément
 
@@ -499,18 +492,36 @@ Titre 5a
 Art. 8a
 Titre 5
 Art. 8
+Art. 7 al. 2
+Art. 9 al. 1
+Art. 10 al. 3
+Art. 10 al. 4
+Art. 12 al. 1
+Art. 12 al. 2
 
 première version
 introduit
 introduit
 modifié
 modifié
+abrogé
+modifié
+modifié
+introduit
+modifié
+introduit
 
 12-97
 13-52
 13-52
 14-17
 14-17
+17-011
+17-011
+17-011
+17-011
+17-011
+17-011
 
 213.316.1
 
@@ -522,37 +533,66 @@ Elément
 Décision
 
 Texte législatif
+Art. 7 al. 2
 Titre 5
 Art. 8
 Titre 5a
 Art. 8a
+Art. 9 al. 1
+Art. 10 al. 3
+Art. 10 al. 4
+Art. 12 al. 1
+Art. 12 al. 2
 
 24.10.2012
+15.02.2017
 18.12.2013
 18.12.2013
 29.05.2013
 29.05.2013
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2013
+01.04.2017
 01.03.2014
 01.03.2014
 01.08.2013
 01.08.2013
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
 
 Modification
 
 Référence ROB
 
 première version
+abrogé
 modifié
 modifié
 introduit
+introduit
+modifié
+modifié
+introduit
+modifié
 introduit
 
 12-97
+17-011
 14-17
 14-17
 13-52
 13-52
+17-011
+17-011
+17-011
+17-011
+17-011
