@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.3"
 title: "Geschäftsreglement der Regierung und der Staatskanzlei"
 lang: "de"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/80030/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/80035/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16155"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.3
 
 Geschäftsreglement der Regierung und der Staatskanzlei*
-vom 7. Dezember 1951 (Stand 1. Oktober 2016)
+vom 7. Dezember 1951 (Stand 1. April 2017)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 verordnen:1
@@ -158,7 +158,8 @@ h) Marktordnung;
 i) …
 k) Konsulate;
 l) Statistik;
-m) Konsumkredit.4
+m)* Konsumkredit;4
+n)* Lotterien.
 Art. 22*
 
 Departement des Innern
@@ -180,7 +181,6 @@ g) Bürgerrecht und Zivilstand;
 gbis) Pflegekinderwesen;
 gter) Einrichtungen für Menschen mit Behinderung (ohne Sonderschulen);
 gquater)Betagten- und Pflegeheime;
-gquinquies) gemischte Einrichtungen nach dem Sozialhilfegesetz;
 1
 
 2
@@ -188,12 +188,13 @@ gquinquies) gemischte Einrichtungen nach dem Sozialhilfegesetz;
 4
 
 SR 943.1.
-SR 942.2.11.
+SR 942.211.
 SR 221.214.1; sGS 556.11.
 
 3
 
 141.3
+gquinquies) gemischte Einrichtungen nach dem Sozialhilfegesetz;
 h) Sozialhilfe, soweit nicht andere Departemente zuständig sind;
 i) Sozialversicherungen, soweit nicht andere Departemente zuständig sind;
 ibis) Gleichstellung von Mann und Frau;
@@ -238,14 +239,14 @@ In den Geschäftskreis des Finanzdepartementes fallen:
 a) Leitung und Beaufsichtigung des Kassen- und Rechnungswesens der allgemeinen Staatsverwaltung und der Spezialverwaltungen;
 b) Erhebung der Staatseinkünfte, soweit sie nicht andern Departementen übertragen ist;
 c) Steuern;
-d) Verwaltung der Staatsgüter (soweit sie nicht andern Departementen unterstellt
-sind), der Kapitalanlagen der allgemeinen Staatsverwaltung, der Staatsfonde
-und der Spezialverwaltungen sowie der Staatsschulden;
 1
 
 4
 
 141.3
+d) Verwaltung der Staatsgüter (soweit sie nicht andern Departementen unterstellt
+sind), der Kapitalanlagen der allgemeinen Staatsverwaltung, der Staatsfonde
+und der Spezialverwaltungen sowie der Staatsschulden;
 e) Salzverwaltung, Stempelverwaltung;
 f)* Durchführung der Grundstückschätzung;
 g) Personalamt, Versicherungen für das Staatspersonal;
@@ -253,7 +254,7 @@ gbis) Aufsicht über berufliche Vorsorge und Stiftungen;
 h) …
 i) Kantonshilfskasse;
 k) Aufsicht über die Kantonalbank;
-l) Lotterien;
+l)* …
 m) …
 Art. 25*
 
@@ -289,14 +290,14 @@ Sicherheits- und Justizdepartement
 In den Geschäftskreis des Sicherheits- und Justizdepartementes fallen:
 a) Aufsicht über den gesetzmässigen Bestand der mit der Zivil- und Strafrechtspflege betrauten Behörden und Beamten;
 abis) …
-b) kantonale Gesetzgebung und administrative Anwendung: des Zivilrechts, soweit nicht andere Departemente zuständig sind; des Strafrechts; des Zivil- und
-Strafprozessrechts; des Enteignungsrechts (mit Ausnahme der Enteignungen
-zugunsten des Staates);
 1
 
 5
 
 141.3
+b) kantonale Gesetzgebung und administrative Anwendung: des Zivilrechts, soweit nicht andere Departemente zuständig sind; des Strafrechts; des Zivil- und
+Strafprozessrechts; des Enteignungsrechts (mit Ausnahme der Enteignungen
+zugunsten des Staates);
 bbis) kantonale Gesetzgebung der Verwaltungsrechtspflege;
 c) kantonale Gesetzgebung des Verantwortlichkeitsrechts;
 d)* Polizeikorps, Ordnungs- und Sicherheitspolizei (insbesondere Aufsicht über
@@ -336,15 +337,15 @@ h) Massnahmen gegen übertragbare Krankheiten;
 i) Vorkehren gegen Gesundheitsschädigungen;
 ibis) Veterinärwesen;
 iter) Tierschutz;
-iquater) Hundepolizei;
-k) Forschung im Dienst der Gesundheit;
-l) Heilmittel, Betäubungsmittel und Gifte;
-m) Verkehr mit Lebensmitteln und Gebrauchsgegenständen;
 1
 
 6
 
 141.3
+iquater) Hundepolizei;
+k) Forschung im Dienst der Gesundheit;
+l) Heilmittel, Betäubungsmittel und Gifte;
+m) Verkehr mit Lebensmitteln und Gebrauchsgegenständen;
 n) Gerichtsmedizin;
 o) Krankenversicherung.
 Art. 27*
@@ -398,23 +399,21 @@ Organen des Kantonsrates übertragenen Aufgaben.
 
 2
 
-Sie unterstützt den Regierungspräsidenten bei Erfüllung seiner Aufgaben.
-
-Art. 35*
-
-b) im Besonderen
-
-Der Staatskanzlei obliegt insbesondere:
-a) die Redaktion der Beschlüsse, Botschaften und Vorlagen der Regierung aufgrund der Departementalanträge;
-1
-
 5
+
+Sie unterstützt den Regierungspräsidenten bei Erfüllung seiner Aufgaben.
 
 Insbesondere Art. 7 Abs. 1 Bst. a sowie Art. 32 und 33 StVG, sGS 140.1.
 
 7
 
 141.3
+Art. 35*
+
+b) im Besonderen
+
+Der Staatskanzlei obliegt insbesondere:
+a) die Redaktion der Beschlüsse, Botschaften und Vorlagen der Regierung aufgrund der Departementalanträge;
 b) die Ausfertigung der Protokolle der Regierungssitzungen;
 c) die Verbreitung von amtlichen Informationen durch Medienmitteilungen und
 Medienorientierungen sowie über den Internet-Auftritt des Kantons;
@@ -429,6 +428,8 @@ equater) Beratung und Wissensvermittlung in Rechtsetzungsfragen;
 f) die Drucksachen- und Büromaterialverwaltung;
 g) die Beglaubigung von Unterschriften;
 h) der Einzug der Gebühren der Regierung und der Staatskanzlei.
+1
+
 Art. 36*
 
 Materialzentrale
@@ -505,6 +506,8 @@ Art. 18
 Art. 19
 Art. 20
 Art. 21
+Art. 21, Abs. 1, m)
+Art. 21, Abs. 1, n)
 Art. 22
 Art. 22
 Art. 22
@@ -514,11 +517,9 @@ Art. 23bis
 Art. 23bis
 Art. 24
 Art. 24, Abs. 1, f)
+Art. 24, Abs. 1, l)
 Art. 25
 Art. 25, Abs. 1, e)
-Art. 25, Abs. 1, o)
-Art. 25, Abs. 1, p)
-Art. 26
 
 10
 
@@ -549,6 +550,8 @@ aufgehoben
 geändert
 geändert
 geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -557,10 +560,8 @@ eingefügt
 aufgehoben
 geändert
 geändert
+aufgehoben
 geändert
-geändert
-geändert
-eingefügt
 geändert
 
 nGS-Fundstelle
@@ -589,6 +590,8 @@ GS 20, 74
 32–38
 42–101
 42–101
+2017-023
+2017-023
 46–8
 48–47
 48–38
@@ -598,11 +601,9 @@ GS 20, 74
 33–1
 42–101
 2016-055
+2017-023
 42–101
 2016-033
-2016-033
-2016-033
-46–46
 
 Erlassdatum
 07.12.1951
@@ -630,6 +631,8 @@ Erlassdatum
 05.05.1997
 30.10.2007
 30.10.2007
+14.03.2017
+14.03.2017
 14.12.2010
 11.12.2012
 11.12.2012
@@ -639,11 +642,9 @@ Erlassdatum
 16.12.1997
 30.10.2007
 17.05.2016
+14.03.2017
 30.10.2007
 15.12.2015
-15.12.2015
-15.12.2015
-23.11.2010
 
 Vollzugsbeginn
 01.01.1952
@@ -671,6 +672,8 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.04.2017
+01.04.2017
 keine Angabe
 01.01.2013
 01.01.2013
@@ -680,14 +683,15 @@ keine Angabe
 keine Angabe
 keine Angabe
 01.06.2016
+01.04.2017
 keine Angabe
 01.02.2016
-01.02.2016
-01.02.2016
-keine Angabe
 
 141.3
 Bestimmung
+Art. 25, Abs. 1, o)
+Art. 25, Abs. 1, p)
+Art. 26
 Art. 26, Abs. 1, d)
 Art. 26, Abs. 1, l)
 Art. 26bis
@@ -708,6 +712,9 @@ Art. 37
 geändert
 eingefügt
 geändert
+geändert
+eingefügt
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -722,6 +729,9 @@ eingefügt
 aufgehoben
 
 nGS-Fundstelle
+2016-033
+2016-033
+46–46
 2016-084
 2016-055
 46–95
@@ -739,6 +749,9 @@ nGS-Fundstelle
 32-38
 
 Erlassdatum
+15.12.2015
+15.12.2015
+23.11.2010
 06.09.2016
 17.05.2016
 21.06.2011
@@ -756,6 +769,9 @@ Erlassdatum
 05.05.1997
 
 Vollzugsbeginn
+01.02.2016
+01.02.2016
+keine Angabe
 01.10.2016
 01.06.2016
 keine Angabe
@@ -793,17 +809,11 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 
 nGS-Fundstelle
 GS 20, 74
 7, 57
 9, 881
-32–38
-32–38
-32–38
 32–38
 32–38
 32–38
@@ -844,15 +854,9 @@ Erlassdatum
 05.05.1997
 05.05.1997
 05.05.1997
-05.05.1997
-05.05.1997
-05.05.1997
 
 Vollzugsbeginn
 01.01.1952
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -894,14 +898,14 @@ Art. 14
 Art. 15
 Art. 16
 Art. 17
-Art. 18
-Art. 19
-Art. 29
 
 11
 
 141.3
 Erlassdatum
+05.05.1997
+05.05.1997
+05.05.1997
 05.05.1997
 05.05.1997
 05.05.1997
@@ -933,10 +937,16 @@ Erlassdatum
 17.05.2016
 17.05.2016
 06.09.2016
+14.03.2017
+14.03.2017
+14.03.2017
 
 12
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -968,8 +978,14 @@ keine Angabe
 01.06.2016
 01.06.2016
 01.10.2016
+01.04.2017
+01.04.2017
+01.04.2017
 
 Bestimmung
+Art. 18
+Art. 19
+Art. 29
 Art. 30
 Art. 31
 Art. 32
@@ -1001,6 +1017,9 @@ Art. 25, Abs. 1, p)
 Art. 24, Abs. 1, f)
 Art. 26, Abs. 1, l)
 Art. 26, Abs. 1, d)
+Art. 21, Abs. 1, m)
+Art. 21, Abs. 1, n)
+Art. 24, Abs. 1, l)
 
 Änderungstyp
 aufgehoben
@@ -1008,6 +1027,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -1034,8 +1056,14 @@ eingefügt
 geändert
 eingefügt
 geändert
+geändert
+eingefügt
+aufgehoben
 
 nGS-Fundstelle
+32–38
+32–38
+32–38
 32–38
 32–38
 32–38
@@ -1067,3 +1095,6 @@ nGS-Fundstelle
 2016-055
 2016-055
 2016-084
+2017-023
+2017-023
+2017-023
