@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20170101-fr-pdf-a.pdf"
+version: "2017-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20170401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20170401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la reconnaissance d’autres pharmacopées1
 
 812.214.11
 
-du 9 novembre 2001 (Etat le 1er janvier 2017)
+du 9 novembre 2001 (Etat le 1er avril 2017)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’Institut),
 vu l’art. 52, al. 1, de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -34,7 +34,8 @@ Pharmacopée
 Sont reconnus au titre de pharmacopée:
 a.
 
-la Pharmacopoea Europaea, 9e édition7 (Ph. Eur. 9), de novembre 2015;
+la Pharmacopoea Europaea, 9e édition7 (Ph. Eur. 9), de novembre 2015 et le
+supplément 9.1 à la Pharmacopoea Europaea de mars 2016;
 
 b.
 
@@ -57,8 +58,8 @@ Nouvelle teneur selon le ch. I de l’annexe 7 à l’O du 22 juin 2006 sur les 
 complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
 (RO 2006 3641).
 6
-Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 16 sept. 2016, en vigueur
-depuis le 1er janv. 2017 (RO 2016 3229).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 25 nov. 2016, en vigueur
+depuis le 1er avr. 2017 (RO 2017 23).
 7
 Les versions originales de la Pharmacopoea Europaea sont publiées par le Conseil de
 l’Europe. L’édition originale française peut être obtenue auprès de l’Office fédéral des
