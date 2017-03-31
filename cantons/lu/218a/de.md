@@ -3,83 +3,48 @@ jurisdiction: "LU"
 number: "218a"
 title: "Vollzugsverordnung zum Gesetz zur Einführung des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/62690/de"
+version: "2017-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/218a/versions/3032/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11871"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 218a
-Vollzugsverordnung
-zum Gesetz zur Einführung des Bundesgesetzes
-über den Erwerb von Grundstücken durch Personen
-im Ausland
-vom 18. März 2014 (Stand 1. Juli 2014)
+218a
+
+Vollzugsverordnung<br>zum Gesetz zur Einführung des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland
+
+vom 18.03.2014 (Stand 01.04.2017)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 1 Absatz 1c des Gesetzes zur Einführung des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland vom 14. September 19871,
+
+gestützt auf § 1 Absatz 1c des Gesetzes zur Einführung des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland vom 14. September 1987[^1],
+
 auf Antrag des Justiz- und Sicherheitsdepartementes,
+
 beschliesst:
 
-§ 1
+###### § 1 Zuständigkeit
 
-Zuständigkeit
-Die Dienststelle Gemeinden, Handelsregister und Staatsarchiv ist Bewilligungsbehörde
-und vollzieht die Gesetzgebung über den Erwerb von Grundstücken durch Personen im
-Ausland, soweit nicht eine andere Behörde zuständig ist.
-1
+<sup>1</sup> Das Departementssekretariat des Justiz- und Sicherheitsdepartementes ist Bewilligungsbehörde und vollzieht die Gesetzgebung über den Erwerb von Grundstücken durch Personen im Ausland, soweit nicht eine andere Behörde zuständig ist. \*
 
-§ 2
-1
+###### § 2 Inkrafttreten
 
-1
-
-*
-
-Inkrafttreten
-Die Verordnung tritt am 1. Juli 2014 in Kraft. Sie ist zu veröffentlichen.
-
-SRL Nr. 218
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+<sup>1</sup> Die Verordnung tritt am 1. Juli 2014 in Kraft. Sie ist zu veröffentlichen.
 
 G 2014 178
 
-2
+# Änderungstabelle - nach Paragraf
 
-Nr. 218a
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 18.03.2014 | 01.07.2014 | Erstfassung | G 2014 178 |
+| § 1 Abs. 1 | 14.03.2017 | 01.04.2017 | geändert | G 2017-049 |
 
-Änderungstabelle - nach Paragraf
-Element
-Erlass
+# Änderungstabelle - nach Beschlussdatum
 
-Beschlussdatum
-18.03.2014
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 18.03.2014 | 01.07.2014 | Erlass | Erstfassung | G 2014 178 |
+| 14.03.2017 | 01.04.2017 | § 1 Abs. 1 | geändert | G 2017-049 |
 
-Inkrafttreten
-01.07.2014
-
-Änderung
-Erstfassung
-
-Fundstelle G
-G 2014 178
-
-Nr. 218a
-
-3
-
-Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-18.03.2014
-
-Inkrafttreten
-01.07.2014
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Fundstelle G
-G 2014 178
+[^1]: SRL Nr. 218
