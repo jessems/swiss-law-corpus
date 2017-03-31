@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "751.11"
 title: "Gesetz über Gewässerunterhalt und Wasserbau"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/107095/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/107099/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20297"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über Gewässerunterhalt und Wasserbau (Wasserbaugesetz, WBG)
-vom 14.02.1989 (Stand 01.01.2015)
+vom 14.02.1989 (Stand 01.04.2017)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -973,9 +973,10 @@ Besonders wirksame Hochwasserschutzprojekte gemäss Absatz 2 Buchstabe
 a können zusätzlich mit Beiträgen von höchstens 20 Prozent der anrechenbaren Kosten gefördert werden.
 4
 
-Der Regierungsrat sichert den Beitrag zu. Bei Notarbeiten bewilligt der Regierungsrat die Ausgaben unter Ausschluss der Ausgabenbefugnisse des Grossen
-Rates und der fakultativen Volksabstimmung. Ein Voranschlagskredit ist dafür
-nicht zwingend erforderlich.
+Der Regierungsrat sichert den Beitrag zu. Er bewilligt alle Beiträge, die nicht
+der fakultativen Volksabstimmung unterliegen, soweit diese Ausgabenbefugnis
+nicht einer ihm untergeordneten Organisationseinheit übertragen ist. Bei Notarbeiten bewilligt der Regierungsrat die Ausgaben unter Ausschluss der Ausgabenbefugnisse des Grossen Rates und der fakultativen Volksabstimmung. Ein
+Voranschlagskredit ist dafür nicht zwingend erforderlich. *
 5
 
 Der Beitrag wird nicht fällig, bevor die erforderlichen Voranschlagskredite beschlossen sind und mit der Ausführung der Massnahme begonnen worden ist.
@@ -2262,6 +2263,7 @@ Beschluss
 17.03.2014
 17.03.2014
 17.03.2014
+09.06.2016
 
 36
 Inkrafttreten
@@ -2282,6 +2284,7 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.04.2017
 
 Element
 Art. 37b
@@ -2301,6 +2304,7 @@ Art. 51 Abs. 2
 Art. 63 Abs. 1
 Art. 64
 Art. 64a
+Art. 37a Abs. 4
 
 Änderung
 eingefügt
@@ -2320,6 +2324,7 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
 
 BAG-Fundstelle
 14-89
@@ -2339,6 +2344,7 @@ BAG-Fundstelle
 14-89
 14-89
 14-89
+17-008
 
 37
 
@@ -2806,6 +2812,7 @@ BAG-Fundstelle
 Element
 Art. 37
 Art. 37a
+Art. 37a Abs. 4
 Art. 37b
 Art. 37c
 Art. 38
@@ -2848,12 +2855,12 @@ Art. 48 Abs. 3
 Art. 49 Abs. 1
 Art. 49 Abs. 2
 Art. 49 Abs. 3
-Art. 50 Abs. 2
 
 751.11
 Beschluss
 17.03.2014
 17.03.2014
+09.06.2016
 17.03.2014
 17.03.2014
 02.05.1995
@@ -2896,11 +2903,11 @@ Beschluss
 17.03.2014
 17.03.2014
 17.03.2014
-28.03.2006
 
 Inkrafttreten
 01.01.2015
 01.01.2015
+01.04.2017
 01.01.2015
 01.01.2015
 01.01.1996
@@ -2943,11 +2950,11 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2010
 
 Änderung
 geändert
 eingefügt
+geändert
 eingefügt
 eingefügt
 geändert
@@ -2982,7 +2989,6 @@ geändert
 geändert
 aufgehoben
 aufgehoben
-geändert
 geändert
 geändert
 geändert
@@ -2995,6 +3001,7 @@ geändert
 BAG-Fundstelle
 14-89
 14-89
+17-008
 14-89
 14-89
 95-75
@@ -3037,10 +3044,10 @@ BAG-Fundstelle
 14-89
 14-89
 14-89
-08-134, 09-90
 
 751.11
 Element
+Art. 50 Abs. 2
 Art. 51
 Art. 51 Abs. 2
 Art. 52 Abs. 2
@@ -3061,6 +3068,7 @@ Art. 64a
 
 40
 Beschluss
+28.03.2006
 10.04.2008
 17.03.2014
 10.04.2008
@@ -3080,6 +3088,7 @@ Beschluss
 17.03.2014
 
 Inkrafttreten
+01.01.2010
 01.01.2009
 01.01.2015
 01.01.2009
@@ -3107,6 +3116,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -3118,6 +3128,7 @@ geändert
 aufgehoben
 
 BAG-Fundstelle
+08-134, 09-90
 08-109
 14-89
 08-109
