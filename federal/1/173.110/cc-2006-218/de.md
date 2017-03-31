@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/218"
 title: "Bundesgesetz vom 17. Juni 2005 über das Bundesgericht (Bundesgerichtsgesetz, BGG)"
 short: "BGG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-218-20170101-de-pdf-a.pdf"
+version: "2017-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20170401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-218-20170401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 173.110
 
 (Bundesgerichtsgesetz, BGG)
-vom 17. Juni 2005 (Stand am 1. Januar 2017)
+vom 17. Juni 2005 (Stand am 1. April 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 188–191c der Bundesverfassung1,
@@ -1895,7 +1895,7 @@ Berufsausübung;
 u.70 Entscheide auf dem Gebiet der öffentlichen Kaufangebote (Art. 125‒141 des
 Finanzmarktinfrastrukturgesetzes vom 19. Juni 201571);
 v.72 Entscheide des Bundesverwaltungsgerichts über Meinungsverschiedenheiten
-zwischen Behörden in der innerstaatlichen Amts- und Rechtshilfe.
+zwischen Behörden in der innerstaatlichen Amts- und Rechtshilfe;
 62
 63
 64
@@ -1935,9 +1935,14 @@ in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
 
 Bundesgerichtsgesetz
 
-Art. 84
-
 173.110
+
+w.73 …
+x.74 Entscheide betreffend die Gewährung von Solidaritätsbeiträgen nach dem
+Bundesgesetz vom 30. September 201675 über die Aufarbeitung der fürsorgerischen Zwangsmassnahmen und Fremdplatzierungen vor 1981, ausser
+wenn sich eine Rechtsfrage von grundsätzlicher Bedeutung stellt oder aus
+anderen Gründen ein besonders bedeutender Fall vorliegt.
+Art. 84
 
 Internationale Rechtshilfe in Strafsachen
 
@@ -1950,7 +1955,7 @@ einen besonders bedeutenden Fall handelt.
 
 nahme bestehen, dass elementare Verfahrensgrundsätze verletzt worden sind oder
 das Verfahren im Ausland schwere Mängel aufweist.
-Art. 84a73
+Art. 84a76
 
 Internationale Amtshilfe in Steuersachen
 
@@ -1976,7 +1981,27 @@ Streitwert weniger als 15 000 Franken beträgt.
 
 Beschwerde dennoch zulässig, wenn sich eine Rechtsfrage von grundsätzlicher
 Bedeutung stellt.
+
+73
+74
+
+75
+76
+
+Tritt zu einem späteren Zeitpunkt in Kraft.
+Eingefügt durch Art. 21 Abs. 2 des BG vom 30. Sept. 2016 über die Aufarbeitung der
+fürsorgerischen Zwangsmassnahmen und Fremdplatzierungen vor 1981, in Kraft seit
+1. April 2017 (AS 2017 753; BBl 2016 101).
+SR 211.223.13
+Eingefügt durch Anhang Ziff. 1 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft
+seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+
+29
+
+173.110
 Art. 86
+
+Eidgenössische richterliche Behörden
 
 Vorinstanzen im Allgemeinen
 
@@ -2001,18 +2026,6 @@ letzter kantonaler Instanzen, sofern nicht die Beschwerde an das Bundesverwaltun
 2 Die Kantone setzen als unmittelbare Vorinstanzen des Bundesgerichts obere Ge-
 
 richte ein, soweit nicht nach einem anderen Bundesgesetz Entscheide anderer richterlicher Behörden der Beschwerde an das Bundesgericht unterliegen.
-
-73
-
-Eingefügt durch Anhang Ziff. 1 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft
-seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
-
-29
-
-173.110
-
-Eidgenössische richterliche Behörden
-
 3 Für Entscheide mit vorwiegend politischem Charakter können die Kantone anstelle
 
 eines Gerichts eine andere Behörde als unmittelbare Vorinstanz des Bundesgerichts
@@ -2068,6 +2081,12 @@ ein schutzwürdiges Interesse an dessen Aufhebung oder Änderung hat.
 
 2 Zur Beschwerde sind ferner berechtigt:
 
+30
+
+Bundesgerichtsgesetz
+
+173.110
+
 a.
 
 die Bundeskanzlei, die Departemente des Bundes oder, soweit das Bundesrecht es vorsieht, die ihnen unterstellten Dienststellen, wenn der angefochtene Akt die Bundesgesetzgebung in ihrem Aufgabenbereich verletzen kann;
@@ -2089,11 +2108,6 @@ dieses Recht einräumt.
 3 In Stimmrechtssachen (Art. 82 Bst. c) steht das Beschwerderecht ausserdem jeder
 
 Person zu, die in der betreffenden Angelegenheit stimmberechtigt ist.
-30
-
-Bundesgerichtsgesetz
-
-173.110
 
 4. Kapitel: Beschwerdeverfahren
 1. Abschnitt: Anfechtbare Entscheide
@@ -2138,31 +2152,25 @@ a.
 wenn sie einen nicht wieder gutzumachenden Nachteil bewirken können;
 oder
 
+31
+
+173.110
 b.
+
+Eidgenössische richterliche Behörden
 
 wenn die Gutheissung der Beschwerde sofort einen Endentscheid herbeiführen und damit einen bedeutenden Aufwand an Zeit oder Kosten für ein weitläufiges Beweisverfahren ersparen würde.
 
 2 Auf dem Gebiet der internationalen Rechtshilfe in Strafsachen und dem Gebiet des
 
-Asyls sind Vor- und Zwischenentscheide nicht anfechtbar.74 Vorbehalten bleiben
+Asyls sind Vor- und Zwischenentscheide nicht anfechtbar.77 Vorbehalten bleiben
 Beschwerden gegen Entscheide über die Auslieferungshaft sowie über die Beschlagnahme von Vermögenswerten und Wertgegenständen, sofern die Voraussetzungen von Absatz 1 erfüllt sind.
 3 Ist die Beschwerde nach den Absätzen 1 und 2 nicht zulässig oder wurde von ihr
 
 kein Gebrauch gemacht, so sind die betreffenden Vor- und Zwischenentscheide
 durch Beschwerde gegen den Endentscheid anfechtbar, soweit sie sich auf dessen
 Inhalt auswirken.
-
-74
-
-Fassung gemäss Ziff. I 2 des BG vom 1. Okt 2010 über die Koordination des Asyl- und
-des Auslieferungsverfahrens, in Kraft seit 1. April 2011 (AS 2011 925; BBl 2010 1467).
-
-31
-
-173.110
 Art. 94
-
-Eidgenössische richterliche Behörden
 
 Rechtsverweigerung und Rechtsverzögerung
 
@@ -2199,6 +2207,11 @@ Art. 96
 Ausländisches Recht
 
 Mit der Beschwerde kann gerügt werden:
+
+77
+
+32
+
 a.
 
 ausländisches Recht sei nicht angewendet worden, wie es das schweizerische internationale Privatrecht vorschreibt;
@@ -2208,7 +2221,14 @@ b.
 das nach dem schweizerischen internationalen Privatrecht massgebende ausländische Recht sei nicht richtig angewendet worden, sofern der Entscheid
 keine vermögensrechtliche Sache betrifft.
 
+Fassung gemäss Ziff. I 2 des BG vom 1. Okt 2010 über die Koordination des Asyl- und
+des Auslieferungsverfahrens, in Kraft seit 1. April 2011 (AS 2011 925; BBl 2010 1467).
+
+Bundesgerichtsgesetz
+
 Art. 97
+
+173.110
 
 Unrichtige Feststellung des Sachverhalts
 
@@ -2220,23 +2240,13 @@ und wenn die Behebung des Mangels für den Ausgang des Verfahrens entscheidend s
 
 Verweigerung von Geldleistungen der Militär- oder Unfallversicherung, so kann
 jede unrichtige oder unvollständige Feststellung des rechtserheblichen Sachverhalts
-gerügt werden.75
+gerügt werden.78
 Art. 98
 
 Beschränkte Beschwerdegründe
 
 Mit der Beschwerde gegen Entscheide über vorsorgliche Massnahmen kann nur
 die Verletzung verfassungsmässiger Rechte gerügt werden.
-75
-
-32
-
-Fassung gemäss Ziff. IV 1 des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2007
-(AS 2006 2003; BBl 2005 3079).
-
-Bundesgerichtsgesetz
-
-173.110
 
 3. Abschnitt: Neue Vorbringen
 Art. 99
@@ -2259,12 +2269,31 @@ a.
 
 bei Entscheiden der kantonalen Aufsichtsbehörden in Schuldbetreibungsund Konkurssachen;
 
-b.76 bei Entscheiden auf den Gebieten der internationalen Rechtshilfe in Strafsachen und der internationalen Amtshilfe in Steuersachen;
-c.77 bei Entscheiden über die Rückgabe eines Kindes nach dem Europäischen
-Übereinkommen vom 20. Mai 198078 über die Anerkennung und Vollstreckung von Entscheidungen über das Sorgerecht für Kinder und die Wiederherstellung des Sorgerechts oder nach dem Übereinkommen vom
-25. Oktober 198079 über die zivilrechtlichen Aspekte internationaler Kindesentführung;
-d.80 bei Entscheiden des Bundespatentgerichts über die Erteilung einer Lizenz
-nach Artikel 40d des Patentgesetzes vom 25. Juni 195481.
+b.79 bei Entscheiden auf den Gebieten der internationalen Rechtshilfe in Strafsachen und der internationalen Amtshilfe in Steuersachen;
+c.80 bei Entscheiden über die Rückgabe eines Kindes nach dem Europäischen
+Übereinkommen vom 20. Mai 198081 über die Anerkennung und Voll78
+79
+80
+81
+
+Fassung gemäss Ziff. IV 1 des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2007
+(AS 2006 2003; BBl 2005 3079).
+Fassung gemäss Anhang Ziff. 1 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft
+seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+Fassung gemäss Anhang Ziff. 1 des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft
+seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+SR 0.211.230.01
+
+33
+
+173.110
+
+Eidgenössische richterliche Behörden
+
+streckung von Entscheidungen über das Sorgerecht für Kinder und die Wiederherstellung des Sorgerechts oder nach dem Übereinkommen vom
+25. Oktober 198082 über die zivilrechtlichen Aspekte internationaler Kindesentführung;
+d.83 bei Entscheiden des Bundespatentgerichts über die Erteilung einer Lizenz
+nach Artikel 40d des Patentgesetzes vom 25. Juni 195484.
 3 Die Beschwerdefrist beträgt fünf Tage:
 
 a.
@@ -2278,34 +2307,12 @@ bei Entscheiden der Kantonsregierungen über Beschwerden gegen eidgenössische A
 4 Bei Entscheiden der Kantonsregierungen über Beschwerden gegen die National-
 
 ratswahlen beträgt die Beschwerdefrist drei Tage.
-76
-77
-78
-79
-80
-81
-
-Fassung gemäss Anhang Ziff. 1 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft
-seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
-Fassung gemäss Anhang Ziff. 1 des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft
-seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
-SR 0.211.230.01
-SR 0.211.230.02
-Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2009 über das Bundespatentgericht, in Kraft seit 1. Jan. 2012 (AS 2010 513, 2011 2241; BBl 2008 455).
-SR 232.14
-
-33
-
-173.110
-
-Eidgenössische richterliche Behörden
-
 5 Bei
 
 Beschwerden wegen interkantonaler Kompetenzkonflikte beginnt die Beschwerdefrist spätestens dann zu laufen, wenn in beiden Kantonen Entscheide getroffen worden sind, gegen welche beim Bundesgericht Beschwerde geführt werden
 kann.
 
-6 …82
+6 …85
 7 Gegen
 
 das unrechtmässige Verweigern oder Verzögern eines Entscheids kann
@@ -2328,7 +2335,24 @@ Behörden zu und setzt ihnen Frist zur Einreichung einer Vernehmlassung an.
 2 Die Vorinstanz hat innert dieser Frist die Vorakten einzusenden.
 3 Ein weiterer Schriftenwechsel findet in der Regel nicht statt.
 
+82
+83
+84
+85
+
+34
+
+SR 0.211.230.02
+Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2009 über das Bundespatentgericht, in Kraft seit 1. Jan. 2012 (AS 2010 513, 2011 2241; BBl 2008 455).
+SR 232.14
+Aufgehoben durch Anhang 1 Ziff. II 2 der Zivilprozessordnung vom 19. Dez. 2008, mit
+Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+
+Bundesgerichtsgesetz
+
 Art. 103
+
+173.110
 
 Aufschiebende Wirkung
 
@@ -2349,21 +2373,7 @@ c.
 in Verfahren auf dem Gebiet der internationalen Rechtshilfe in Strafsachen,
 wenn sie sich gegen eine Schlussverfügung oder gegen jede andere Verfügung richtet, welche die Übermittlung von Auskünften aus dem Geheimbereich oder die Herausgabe von Gegenständen oder Vermögenswerten bewilligt;
 
-d.83 in Verfahren auf dem Gebiet der internationalen Amtshilfe in Steuersachen.
-82
-83
-
-34
-
-Aufgehoben durch Anhang 1 Ziff. II 2 der Zivilprozessordnung vom 19. Dez. 2008, mit
-Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-Eingefügt durch Ziff. II des BG vom 21. März 2014, in Kraft seit 1. Aug. 2014
-(AS 2014 2309; BBl 2013 8369).
-
-Bundesgerichtsgesetz
-
-173.110
-
+d.86 in Verfahren auf dem Gebiet der internationalen Amtshilfe in Steuersachen.
 3 Der Instruktionsrichter oder die Instruktionsrichterin kann über die aufschiebende
 
 Wirkung von Amtes wegen oder auf Antrag einer Partei eine andere Anordnung
@@ -2389,8 +2399,22 @@ im Sinne von Artikel 95 beruht.
 3 Richtet sich die Beschwerde gegen einen Entscheid über die Zusprechung oder
 
 Verweigerung von Geldleistungen der Militär- oder Unfallversicherung, so ist das
-Bundesgericht nicht an die Sachverhaltsfeststellung der Vorinstanz gebunden.84
+Bundesgericht nicht an die Sachverhaltsfeststellung der Vorinstanz gebunden.87
+
+86
+87
+
+Eingefügt durch Ziff. II des BG vom 21. März 2014, in Kraft seit 1. Aug. 2014
+(AS 2014 2309; BBl 2013 8369).
+Fassung gemäss Ziff. IV 1 des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2007
+(AS 2006 2003; BBl 2005 3079).
+
+35
+
+173.110
 Art. 106
+
+Eidgenössische richterliche Behörden
 
 Rechtsanwendung
 
@@ -2415,26 +2439,11 @@ unzulässig, so fällt es den Nichteintretensentscheid innert 15 Tagen seit Absc
 eines allfälligen Schriftenwechsels. Auf dem Gebiet der internationalen Rechtshilfe
 in Strafsachen ist es nicht an diese Frist gebunden, wenn das Auslieferungsverfahren
 eine Person betrifft, gegen deren Asylgesuch noch kein rechtskräftiger Endentscheid
-vorliegt.85
-
-84
-85
-
-Fassung gemäss Ziff. IV 1 des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2007
-(AS 2006 2003; BBl 2005 3079).
-Fassung gemäss Anhang Ziff. 1 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft
-seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
-
-35
-
-173.110
-
-Eidgenössische richterliche Behörden
-
+vorliegt.88
 4 Über Beschwerden gegen Entscheide des Bundespatentgerichts über die Erteilung
 
-einer Lizenz nach Artikel 40d des Patentgesetzes vom 25. Juni 195486 entscheidet
-das Bundesgericht innerhalb eines Monats nach Anhebung der Beschwerde.87
+einer Lizenz nach Artikel 40d des Patentgesetzes vom 25. Juni 195489 entscheidet
+das Bundesgericht innerhalb eines Monats nach Anhebung der Beschwerde.90
 
 6. Abschnitt: Vereinfachtes Verfahren
 Art. 108
@@ -2460,7 +2469,23 @@ Nichteintreten auf querulatorische oder rechtmissbräuchliche Beschwerden.
 3 Die Begründung des Entscheids beschränkt sich auf eine kurze Angabe des Unzu-
 
 lässigkeitsgrundes.
+
+88
+89
+90
+
+36
+
+Fassung gemäss Anhang Ziff. 1 des Steueramtshilfegesetzes vom 28. Sept. 2012, in Kraft
+seit 1. Febr. 2013 (AS 2013 231; BBl 2011 6193).
+SR 232.14
+Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2009 über das Bundespatentgericht, in Kraft seit 1. Jan. 2012 (AS 2010 513, 2011 2241; BBl 2008 455).
+
+Bundesgerichtsgesetz
+
 Art. 109
+
+173.110
 
 Dreierbesetzung
 
@@ -2486,18 +2511,6 @@ und kein Anlass besteht, diese zu überprüfen.
 
 angefochtenen Entscheid verwiesen werden.
 
-86
-87
-
-36
-
-SR 232.14
-Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2009 über das Bundespatentgericht, in Kraft seit 1. Jan. 2012 (AS 2010 513, 2011 2241; BBl 2008 455).
-
-Bundesgerichtsgesetz
-
-173.110
-
 7. Abschnitt: Kantonales Verfahren
 Art. 110
 
@@ -2519,7 +2532,7 @@ nen die Rechtsmittel des kantonalen Rechts ergreifen und sich vor jeder kantonal
 Instanz am Verfahren beteiligen, wenn sie dies beantragen.
 3 Die unmittelbare Vorinstanz des Bundesgerichts muss mindestens die Rügen nach
 
-den Artikeln 95–98 prüfen können. …88
+den Artikeln 95–98 prüfen können. …91
 Art. 112
 
 Eröffnung der Entscheide
@@ -2529,9 +2542,19 @@ Eröffnung der Entscheide
 teien schriftlich zu eröffnen. Sie müssen enthalten:
 a.
 
+91
+
 die Begehren, die Begründung, die Beweisvorbringen und Prozesserklärungen der Parteien, soweit sie nicht aus den Akten hervorgehen;
 
+Zweiter Satz aufgehoben durch Anhang 1 Ziff. II 2 der Zivilprozessordnung vom
+19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+
+37
+
+173.110
 b.
+
+Eidgenössische richterliche Behörden
 
 die massgebenden Gründe tatsächlicher und rechtlicher Art, insbesondere
 die Angabe der angewendeten Gesetzesbestimmungen;
@@ -2557,16 +2580,6 @@ nicht genügt, an die kantonale Behörde zur Verbesserung zurückweisen oder auf
 4 Für die Gebiete, in denen Bundesbehörden zur Beschwerde berechtigt sind, be-
 
 stimmt der Bundesrat, welche Entscheide ihnen die kantonalen Behörden zu eröffnen haben.
-88
-
-Zweiter Satz aufgehoben durch Anhang 1 Ziff. II 2 der Zivilprozessordnung vom
-19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-
-37
-
-173.110
-
-Eidgenössische richterliche Behörden
 
 5. Kapitel: Subsidiäre Verfassungsbeschwerde
 Art. 113
@@ -2602,7 +2615,14 @@ Beschwerdegründe
 
 Mit der Verfassungsbeschwerde kann die Verletzung von verfassungsmässigen
 Rechten gerügt werden.
+
+38
+
+Bundesgerichtsgesetz
+
 Art. 117
+
+173.110
 
 Beschwerdeverfahren
 
@@ -2627,30 +2647,26 @@ Gleichzeitige ordentliche Beschwerde
 Verfassungsbeschwerde, so hat sie beide Rechtsmittel in der gleichen Rechtsschrift
 einzureichen.
 2 Das Bundesgericht behandelt beide Beschwerden im gleichen Verfahren.
-
-38
-
-Bundesgerichtsgesetz
-
-173.110
-
 3 Es prüft die vorgebrachten Rügen nach den Vorschriften über die entsprechende
 
 Beschwerdeart.
 
-5a. Kapitel:89
+5a. Kapitel:92
 Revision gegen Entscheide der Strafkammern des Bundesstrafgerichts
 Art. 119a
 1 Das Bundesgericht beurteilt Revisionen gegen Entscheide der Strafkammern des
 
 Bundesstrafgerichts.
-2 Das Revisionsverfahren richtet sich nach der StPO90; Artikel 413 Absatz 2 Buch-
+2 Das Revisionsverfahren richtet sich nach der StPO93; Artikel 413 Absatz 2 Buch-
 
 stabe b StPO ist nicht anwendbar.
 
 6. Kapitel: Klage
 Art. 120
 1 Das Bundesgericht beurteilt auf Klage als einzige Instanz:
+
+92
+93
 
 a.
 
@@ -2661,13 +2677,23 @@ b.
 zivilrechtliche und öffentlich-rechtliche Streitigkeiten zwischen Bund und
 Kantonen oder zwischen Kantonen;
 
-c.91 Ansprüche auf Schadenersatz und Genugtuung aus der Amtstätigkeit von
-Personen im Sinne von Artikel 1 Absatz 1 Buchstaben a–cbis des Verantwortlichkeitsgesetzes vom 14. März 195892.
+Eingefügt durch Anhang Ziff. II 5 des Strafbehördenorganisationsgesetzes vom
+19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+SR 312.0
+
+39
+
+173.110
+
+Eidgenössische richterliche Behörden
+
+c.94 Ansprüche auf Schadenersatz und Genugtuung aus der Amtstätigkeit von
+Personen im Sinne von Artikel 1 Absatz 1 Buchstaben a–cbis des Verantwortlichkeitsgesetzes vom 14. März 195895.
 2 Die Klage ist unzulässig, wenn ein anderes Bundesgesetz eine Behörde zum Erlass
 
 einer Verfügung über solche Streitigkeiten ermächtigt. Gegen die Verfügung ist
 letztinstanzlich die Beschwerde an das Bundesgericht zulässig.
-3 Das Klageverfahren richtet sich nach dem BZP93.
+3 Das Klageverfahren richtet sich nach dem BZP96.
 
 7. Kapitel: Revision, Erläuterung und Berichtigung
 1. Abschnitt: Revision
@@ -2676,26 +2702,6 @@ Art. 121
 Verletzung von Verfahrensvorschriften
 
 Die Revision eines Entscheids des Bundesgerichts kann verlangt werden, wenn:
-89
-90
-91
-92
-93
-
-Eingefügt durch Anhang Ziff. II 5 des Strafbehördenorganisationsgesetzes vom
-19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-SR 312.0
-Fassung gemäss Anhang Ziff. II 5 des Strafbehördenorganisationsgesetzes vom
-19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-SR 170.32
-SR 273
-
-39
-
-173.110
-
-Eidgenössische richterliche Behörden
-
 a.
 
 die Vorschriften über die Besetzung des Gerichts oder über den Ausstand
@@ -2720,8 +2726,16 @@ Art. 122
 Verletzung der Europäischen Menschenrechtskonvention
 
 Die Revision wegen Verletzung der Konvention zum Schutz der Menschenrechte
-und Grundfreiheiten vom 4. November 195094 (EMRK) kann verlangt werden,
+und Grundfreiheiten vom 4. November 195097 (EMRK) kann verlangt werden,
 wenn:
+
+94
+95
+96
+97
+
+40
+
 a.
 
 der Europäische Gerichtshof für Menschenrechte in einem endgültigen Urteil festgestellt hat, dass die EMRK oder die Protokolle dazu verletzt worden
@@ -2735,7 +2749,17 @@ c.
 
 die Revision notwendig ist, um die Verletzung zu beseitigen.
 
+Fassung gemäss Anhang Ziff. II 5 des Strafbehördenorganisationsgesetzes vom
+19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+SR 170.32
+SR 273
+SR 0.101
+
+Bundesgerichtsgesetz
+
 Art. 123
+
+173.110
 
 Andere Gründe
 
@@ -2751,24 +2775,8 @@ a.
 in Zivilsachen und öffentlich-rechtlichen Angelegenheiten, wenn die ersuchende Partei nachträglich erhebliche Tatsachen erfährt oder entscheidende
 Beweismittel auffindet, die sie im früheren Verfahren nicht beibringen konnte, unter Ausschluss der Tatsachen und Beweismittel, die erst nach dem Entscheid entstanden sind;
 
-b.95 in Strafsachen, wenn die Voraussetzungen von Artikel 410 Absätze 1 Buchstaben a und b sowie 2 StPO96 erfüllt sind.
-
-94
-95
-96
-
-40
-
-SR 0.101
-Fassung gemäss Anhang 1 Ziff. II 3 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
-seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-SR 312.0
-
-Bundesgerichtsgesetz
-
+b.98 in Strafsachen, wenn die Voraussetzungen von Artikel 410 Absätze 1 Buchstaben a und b sowie 2 StPO99 erfüllt sind.
 Art. 124
-
-173.110
 
 Frist
 
@@ -2785,7 +2793,7 @@ Eröffnung der vollständigen Ausfertigung des Entscheids;
 
 c.
 
-wegen Verletzung der EMRK97: innert 90 Tagen, nachdem das Urteil des
+wegen Verletzung der EMRK100: innert 90 Tagen, nachdem das Urteil des
 Europäischen Gerichtshofs für Menschenrechte nach Artikel 44 EMRK endgültig geworden ist;
 
 d.
@@ -2810,7 +2818,23 @@ Art. 125
 Verwirkung
 
 Die Revision eines Entscheids, der den Entscheid der Vorinstanz bestätigt, kann
-nicht aus einem Grund verlangt werden, der schon vor der Ausfällung des bundesgerichtlichen Entscheids entdeckt worden ist und mit einem Revisionsgesuch bei der
+nicht aus einem Grund verlangt werden, der schon vor der Ausfällung des bundes-
+
+98
+
+Fassung gemäss Anhang 1 Ziff. II 3 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
+seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+99
+SR 312.0
+100 SR 0.101
+
+41
+
+173.110
+
+Eidgenössische richterliche Behörden
+
+gerichtlichen Entscheids entdeckt worden ist und mit einem Revisionsgesuch bei der
 Vorinstanz hätte geltend gemacht werden können.
 Art. 126
 
@@ -2831,24 +2855,13 @@ Entscheid
 1 Findet das Bundesgericht, dass der Revisionsgrund zutrifft, so hebt es den früheren
 
 Entscheid auf und entscheidet neu.
-
-97
-
-SR 0.101
-
-41
-
-173.110
-
-Eidgenössische richterliche Behörden
-
 2 Wenn das Gericht einen Rückweisungsentscheid aufhebt, bestimmt es gleichzeitig
 
 die Wirkung dieser Aufhebung auf einen neuen Entscheid der Vorinstanz, falls in
 der Zwischenzeit ein solcher ergangen ist.
-3 Entscheidet das Bundesgericht in einer Strafsache neu, so ist Artikel 415 StPO98
+3 Entscheidet das Bundesgericht in einer Strafsache neu, so ist Artikel 415 StPO101
 
-sinngemäss anwendbar.99
+sinngemäss anwendbar.102
 
 2. Abschnitt: Erläuterung und Berichtigung
 Art. 129
@@ -2861,8 +2874,21 @@ Widerspruch oder enthält es Redaktions- oder Rechnungsfehler, so nimmt das Bund
 instanz nicht den neuen Entscheid getroffen hat.
 3 Die Artikel 126 und 127 sind sinngemäss anwendbar.
 
+101
+102
+
+42
+
+SR 312.0
+Fassung gemäss Anhang 1 Ziff. II 3 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
+seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+
+Bundesgerichtsgesetz
+
+173.110
+
 8. Kapitel: Schlussbestimmungen
-Art. 130100
+Art. 130103
 
 Kantonale Ausführungsbestimmungen
 
@@ -2877,23 +2903,6 @@ Strafprozessordnung in Kraft, so legt der Bundesrat die Frist zum Erlass der Aus
 Zivilprozessordnung Ausführungsbestimmungen über die Zuständigkeit, die Organisation und das Verfahren der Vorinstanzen in Zivilsachen im Sinne der Artikel 75
 Absatz 2 und 111 Absatz 3, einschliesslich der Bestimmungen, die zur Gewährleistung der Rechtsweggarantie nach Artikel 29a der Bundesverfassung erforderlich
 sind. Ist sechs Jahre nach Inkrafttreten dieses Gesetzes noch keine schweizerische
-
-98
-99
-
-SR 312.0
-Fassung gemäss Anhang 1 Ziff. II 3 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
-seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-100 Fassung gemäss Ziff. I 1 des BG vom 23. Juni 2006 über die Bereinigung und
-Aktualisierung der Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
-(AS 2006 4213; BBl 2006 3067).
-
-42
-
-Bundesgerichtsgesetz
-
-173.110
-
 Zivilprozessordnung in Kraft, so legt der Bundesrat die Frist zum Erlass der Ausführungsbestimmungen nach Anhörung der Kantone fest.
 3 Innert zwei Jahren nach Inkrafttreten dieses Gesetzes erlassen die Kantone Aus-
 
@@ -2908,30 +2917,15 @@ Art. 131
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Das Bundesgesetz vom 16. Dezember 1943101 über die Organisation der Bundes-
+1 Das Bundesgesetz vom 16. Dezember 1943104 über die Organisation der Bundes-
 
 rechtspflege wird aufgehoben.
-2 Die Änderung bisherigen Rechts wird im Anhang geregelt.
-3 Die Bundesversammlung kann diesem Gesetz widersprechende, aber formell nicht
+103
 
-geänderte Bestimmungen in Bundesgesetzen durch eine Verordnung anpassen.
-Art. 132
-
-Übergangsbestimmungen
-
-1 Dieses Gesetz ist auf die nach seinem Inkrafttreten eingeleiteten Verfahren des Bun-
-
-desgerichts anwendbar, auf ein Beschwerdeverfahren jedoch nur dann, wenn auch der
-angefochtene Entscheid nach dem Inkrafttreten dieses Gesetzes ergangen ist.
-2 …102
-3 Die Amtsdauer der ordentlichen und nebenamtlichen Bundesrichter und Bundes-
-
-richterinnen, die gestützt auf das Bundesrechtspflegegesetz vom 16. Dezember
-1943103 oder den Bundesbeschluss vom 23. März 1984104 über die Erhöhung der
-
-101
-
-[BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
+Fassung gemäss Ziff. I 1 des BG vom 23. Juni 2006 über die Bereinigung und
+Aktualisierung der Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4213; BBl 2006 3067).
+104 [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
 1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
 Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665
@@ -2944,10 +2938,6 @@ Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Zi
 Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1,
 2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1,
 2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7]
-102 Aufgehoben durch Anhang Ziff. 1 des BG vom 26. Sept. 2014, mit Wirkung seit
-1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
-103 [BS 3 531]
-104 [AS 1984 748, 1992 339, 1993 879 Anhang 3 Ziff. 3]
 
 43
 
@@ -2955,12 +2945,29 @@ Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang 
 
 Eidgenössische richterliche Behörden
 
+2 Die Änderung bisherigen Rechts wird im Anhang geregelt.
+3 Die Bundesversammlung kann diesem Gesetz widersprechende, aber formell nicht
+
+geänderte Bestimmungen in Bundesgesetzen durch eine Verordnung anpassen.
+Art. 132
+
+Übergangsbestimmungen
+
+1 Dieses Gesetz ist auf die nach seinem Inkrafttreten eingeleiteten Verfahren des Bun-
+
+desgerichts anwendbar, auf ein Beschwerdeverfahren jedoch nur dann, wenn auch der
+angefochtene Entscheid nach dem Inkrafttreten dieses Gesetzes ergangen ist.
+2 …105
+3 Die Amtsdauer der ordentlichen und nebenamtlichen Bundesrichter und Bundes-
+
+richterinnen, die gestützt auf das Bundesrechtspflegegesetz vom 16. Dezember
+1943106 oder den Bundesbeschluss vom 23. März 1984107 über die Erhöhung der
 Zahl der nebenamtlichen Richter des Bundesgerichts gewählt worden sind oder die
-in den Jahren 2007 und 2008 gewählt werden, endet am 31. Dezember 2008.105
+in den Jahren 2007 und 2008 gewählt werden, endet am 31. Dezember 2008.108
 4 Die zahlenmässige Begrenzung der nebenamtlichen Bundesrichter und Bundes-
 
-richterinnen gemäss Artikel 1 Absatz 4 gilt erst ab 2009.106
-Art. 132a107
+richterinnen gemäss Artikel 1 Absatz 4 gilt erst ab 2009.109
+Art. 132a110
 
 Übergangsbestimmung zur Änderung vom 20. Juni 2014
 
@@ -2972,21 +2979,33 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2007108
+Datum des Inkrafttretens: 1. Januar 2007111
 
 105
+106
+107
+108
 
+109
+
+110
+111
+
+44
+
+Aufgehoben durch Anhang Ziff. 1 des BG vom 26. Sept. 2014, mit Wirkung seit
+1. Jan. 2016 (AS 2015 3205; BBl 2013 7185).
+[BS 3 531]
+[AS 1984 748, 1992 339, 1993 879 Anhang 3 Ziff. 3]
 Eingefügt durch Ziff. I 1 des BG vom 23. Juni 2006 über die Bereinigung und
 Aktualisierung der Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
 (AS 2006 4213; BBl 2006 3067).
-106 Eingefügt durch Ziff. I 1 des BG vom 23. Juni 2006 über die Bereinigung und
+Eingefügt durch Ziff. I 1 des BG vom 23. Juni 2006 über die Bereinigung und
 Aktualisierung der Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
 (AS 2006 4213; BBl 2006 3067).
-107 Eingefügt durch Ziff. I 1 des BG vom 20. Juni 2014, in Kraft seit 1. Jan. 2016
+Eingefügt durch Ziff. I 1 des BG vom 20. Juni 2014, in Kraft seit 1. Jan. 2016
 (AS 2015 9; BBl 2013 8435).
-108 Art. 1 Bst. a der V vom 1. März 2006 (AS 2006 1069)
-
-44
+Art. 1 Bst. a der V vom 1. März 2006 (AS 2006 1069)
 
 Bundesgerichtsgesetz
 
@@ -2996,9 +3015,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…109
+…112
 
-109
+112
 
 Die Änderungen können unter AS 2006 1205 konsultiert werden.
 
