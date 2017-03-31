@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "782.311"
 title: "Gebührenordnung für Motorfahrzeuge und Motorfahrzeugführer nach Strassenverkehrsgesetz"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/81499/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/81501/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16535"
 format: "pdf"
 ---
@@ -28,7 +28,6 @@ gestützt auf § 16 Abs. 2 des Gesetzes über die Motorfahrzeugabgaben vom 20.
 April 2011, 2
 
 beschliesst:
-
 A. Prüfungsgebühren
 
 1. Prüfung der Fahrzeuge
@@ -55,17 +54,19 @@ Fr. 25.-Fr. 25.--
 Die Berechnung der Gebühr für die Führerprüfung erfolgt nach Zeitaufwand. Der
 Ansatz beträgt pro Verkehrsexperten-Stunde Fr. 120.--. Für Theorieprüfungen in
 Gruppen werden pro Prüfung Fr. 40.-- verrechnet.
-SRSZ 1.2.2016
+SRSZ 1.2.2018
 
 1
 
 782.311
 §68
-Der Vorgeladene hat die volle Gebühr für die Führerprüfung zu entrichten, wenn
-er:
-a) sich nicht spätestens fünf Werktage vor dem angesetzten Prüfungstermin
-abmeldet bzw. diesen verschiebt;
+Der Vorgeladene hat die volle Gebühr für die Führerprüfung zu entrichten,
+wenn er:
+a) sich nicht spätestens 15 Werktage vor dem angesetzten Prüfungstermin abmeldet bzw. diesen verschiebt;
 b) unentschuldigt fernbleibt.
+2
+Im Falle von Abs. 1 Bst. a entfällt die Gebühr, wenn der freigewordene Prüfungstermin sofort mit einer anderen Führerprüfung belegt werden kann.
+1
 
 B. Gebühren für die Ausstellung von Ausweisen
 
@@ -82,6 +83,7 @@ In diesen Gebühren sind die Kosten für die nötigen Drucksachen und für Verl�
 
 2. Übrige Ausweise
 § 8 11
+1
 Es werden erhoben:
 a) Für das erstmalige Ausstellen eines Führerausweis im
 Kreditkartenformat (FAK)
@@ -96,9 +98,6 @@ e) für die Ausstellung eines Fahrzeugausweises infolge
 Verlust, Namensänderung, Versicherungswechsel, Eintrag
 oder Aufhebung von Auflagen oder technischen Daten,
 Ablauf der Gültigkeitsdauer
-f) für die Ausstellung eines internationalen Fahrzeug- und
-Zulassungsscheines
-1
 
 2
 
@@ -108,14 +107,18 @@ Fr. 20.-Fr. 40.--
 
 Fr. 50.--
 
-Fr. 30.-Fr. 30.--
+Fr. 30.—
 
 782.311
+f) für die Ausstellung eines internationalen Fahrzeug- und
+Zulassungsscheines
+Fr. 30.—
 g) für die Ausstellung eines Mofa-Ausweises
 Fr. 20.-2
 Für die Neuanfertigung eines Ausweises in Papierformat infolge Adressänderung wird keine Gebühr erhoben.
 
 C. Bewilligungen
+
 § 9 12
 Es werden erhoben:
 a) Für die Bewilligung für zivile motor- und radsportliche
@@ -149,16 +152,17 @@ Fr. 50.-- für die gewerbliche Verwendung von landwirtschaftlichen Fahrzeugen (S
 usw.)
 Fr. 100.-- für Pisten- und Raupenfahrzeuge
 Fr. 50.-- für Schaustellerfahrzeuge
-Fr. 100.-e) für das Befahren von Strassen mit Beschränkungen
-- für ein bis zehn Tage
-Fr. 50.-- für einen Monat
-Fr. 100.-- Jahresbewilligung
-Fr. 200.-SRSZ 1.2.2016
+Fr. 100.—
+SRSZ 1.2.2018
 
 3
 
 782.311
-f) Kosten für besondere Aufwendungen
+e) für das Befahren von Strassen mit Beschränkungen
+- für ein bis zehn Tage
+Fr. 50.-- für einen Monat
+Fr. 100.-- Jahresbewilligung
+Fr. 200.-f) Kosten für besondere Aufwendungen
 - für Berechnungsarbeiten durch Dritte zum Befahren
 von Brückenobjekten, Unterführungen usw.
 Fr. 100.-- für Abklärungen bei grenzüberschreitendem Verkehr
@@ -167,9 +171,7 @@ Fr. 20.-- für die Neuausstellung einer Bewilligung infolge Verlust
 Fr. 20.-g) für andere, nicht ausdrücklich genannte
 Sonderbewilligungen
 Fr. 50.-- bis Fr. 1000.-h) für die erstmalige Erteilung einer Parkkarte für Behinderte oder für die Befreiung von der Gurten- oder Helmtragpflicht
-Fr. 30.--
-
-D. Übrige Gebühren und Materialkosten 13
+Fr. 30.-D. Übrige Gebühren und Materialkosten 13
 § 10 14
 Es werden erhoben:
 a) Für ein Kontrollschilderpaar
@@ -192,14 +194,13 @@ gesondert verrechnet.
 
 E. Besondere Bestimmungen
 § 11 15
-Zuviel geleistete Verkehrsabgaben werden dem Fahrzeughalter nicht zurückerstattet, wenn:
-a) sie mit neuen Forderungen verrechnet werden können;
-
 1
+Zuviel geleistete Verkehrsabgaben werden dem Fahrzeughalter nicht zurückerstattet, wenn:
 
 4
 
 782.311
+a) sie mit neuen Forderungen verrechnet werden können;
 b) das Guthaben weniger als Fr. 5.-- beträgt und innert zwei Jahren nicht mit
 einer Forderung verrechnet werden kann.
 2
@@ -220,7 +221,6 @@ Für die zweite Mahnung wird eine Gebühr von Fr. 20.-- erhoben.
 § 12a 17
 Kontrollschilder mit tiefen Nummern oder mit besonderen Zifferkombinationen
 werden in der Regel versteigert und an den Meistbietenden abgegeben.
-
 F. Schlussbestimmungen
 § 13 18
 Mit dem Inkrafttreten dieser Verordnung wird der Regierungsratsbeschluss vom
@@ -236,7 +236,7 @@ GS 16-207 mit Berichtigung (Abl 1972 1306) und Änderungen vom 2. November 1988 
 (GS 19-315), vom 4. Dezember 2001 (GS 20-191), vom 10. September 2002 (GS 20-262), vom
 13. November 2002 (GS 20-338), vom 16. Dezember 2003 (GS 20-476), vom 6. Dezember
 2005 (GS 21-46), vom 27. November 2007 (GS 21-152), vom 29. Oktober 2013 (RRB Entlastungsprogramm 2014-2017, GS 23-90d) vom 17. Dezember 2013 (RRB Anpassung an neue
-Kantonsverfassung, GS 23-97) und vom 23. Juni 2015 (GS 24-36).
+Kantonsverfassung, GS 23-97), vom 23. Juni 2015 (GS 24-36) und vom 21. März 2017 (GS 251).
 2
 SRSZ 782.300.
 3
@@ -245,8 +245,7 @@ Fassung vom 13. November 2002.
 Aufgehoben am 23. Juni 2015.
 5
 Fassung vom 23. Juni 2015.
-
-SRSZ 1.2.2016
+SRSZ 1.2.2018
 
 5
 
@@ -257,7 +256,8 @@ Bst. a in der Fassung vom 6. Dezember 2005 und Bst. b in der Fassung vom 16. Dez
 7
 Fassung vom 6. Dezember 2005.
 8
-Fassung vom 23. Juni 2015.
+Abs. 1 Einleitungssatz und Bst. b in der Fassung vom 23. Juni 2015; Abs. 1 Bst. a und Abs. 2
+in der Fassung vom 21. März 2017.
 9
 Fassung vom 6. Juni 1989.
 10
@@ -279,11 +279,9 @@ h neu eingefügt am 23. Juni 2015, bisheriger Bst. h wird zu Bst. i.
 15
 Abs. 1 und Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 23. Juni 2015.
 16
-17
-
 Abs. 1 in der Fassung vom 27. November 2007; Abs. 2 in der Fassung vom 23. Juni 2015.
+17
 Neu eingefügt am 29. Oktober 2013.
-
 18
 
 Fassung vom 17. Dezember 2013.
@@ -291,11 +289,10 @@ Fassung vom 17. Dezember 2013.
 19
 
 GS 15-444.
-Fassung vom 17. Dezember 2013.
 
 20
-21
 
+Fassung vom 17. Dezember 2013.
 Änderungen vom 2. November 1988 am 1. Januar 1989, vom 6. Juni 1989 am 1. Januar
 1990, vom 8. Juni 1993 am 1. Januar 1994, vom 31. Mai 1994 am 1. Januar 1995, vom 7. Juni
 1995 am 1. Januar 1996 (Abl 1995 906), vom 18. August 1998 am 1. Januar 1999 (Abl 1998
@@ -304,6 +301,8 @@ am 1. Oktober 2002 (Abl 2002 1524), vom 13. November 2002 am 1. Januar 2003 (Abl
 1930), vom 16. Dezember 2003 am 1. Januar 2004, vom 6. Dezember 2005 am 1. Januar 2006
 (Abl 2005 2024), vom 27. November 2007 am 1. Januar 2008 (Abl 2007 2252), vom 29.
 Oktober am 1. Januar 2014 (Abl 2013 2563), vom 17. Dezember 2013 am 1. Januar 2014 (Abl
-2013 2974) und vom 23. Juni 2015 am 1. Juli 2015 (Abl 2015 1431) in Kraft getreten.
+2013 2974), vom 23. Juni 2015 am 1. Juli 2015 (Abl 2015 1431) und vom 21. März 2017 am
+1. April 2017 (Abl 2017 658) in Kraft getreten.
+21
 
 6
