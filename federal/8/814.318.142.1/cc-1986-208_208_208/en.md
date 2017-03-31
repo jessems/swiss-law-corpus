@@ -4,8 +4,8 @@ sr: "814.318.142.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Luftreinhalte-Verordnung vom 16. Dezember 1985 (LRV)"
 lang: "en"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20160801/en/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20160801-en-pdf-a.pdf"
+version: "2017-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20170401/en/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20170401-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,7 @@ provided for information purposes only and has no legal force.
 
 Ordinance
 on Air Pollution Control (OAPC)
-of 16 December 1985 (Status as of 15 July 2010)
-
-Please note: this translation does not yet include the amendments of 16.11.2015
-Please note: this translation does not yet include the amendments of 01.01.2016
-Please note: this translation does not yet include the amendments of 01.08.2016
+of 16 December 1985 (Status as of 1 April 2017)
 
 The Swiss Federal Council,
 on the basis of Articles 12, 13, 16 and 39 of the Federal Act of 7 October 19831 on
@@ -41,17 +37,17 @@ biological communities and habitats, and the soil against harmful effects or nui
 
 a.
 
-preventive limitation of emissions from installations, as defined in Article 7
-of the Act, which pollute the air;
+the preventive limiting of emissions from installations, as defined in Article
+7 of the Act, which pollute the air;
 
-a.bis 2 open-air waste incineration;
+abis.2 open-air waste incineration;
 b.
 
 requirements for thermal and motor fuels;
 
 c.
 
-maximum permitted ambient air pollution levels (ambient limit values3);
+maximum permitted ambient air pollution levels (ambient limit values);
 
 d.
 
@@ -67,22 +63,6 @@ a.
 
 buildings and other fixed structures;
 
-AS 1986 208
-1
-SR 814.01
-2
-Inserted by No I of the Ordinance of 20 Nov. 1991, in force since 1 Feb. 1992
-(AS 1992 124).
-3
-Often called ambient air quality standards (see e.g. WHO:
-http://whqlibdoc.who.int/hq/2006/WHO_SDE_PHE_OEH_06.02_eng.pdf)
-
-1
-
-814.318.142.1
-
-Protection of the Ecological Balance
-
 b.
 
 terrain modifications;
@@ -91,7 +71,19 @@ c.
 
 equipment and machines;
 
+AS 1986 208
+1
+SR 814.01
+2
+Inserted by No I of the Ordinance of 20 Nov. 1991, in force since 1 Feb. 1992
+(AS 1992 124).
+
+1
+
+814.318.142.1
 d.
+
+Protection of the Ecological Balance
 
 ventilation systems which collect vehicle exhaust gases and discharge them
 as waste air into the environment.
@@ -106,7 +98,7 @@ without being collected.
 if:
 a.
 
-higher or different emissions are to be expected as a result or
+higher or different emissions are to be expected as a result; or
 
 b.
 
@@ -127,7 +119,7 @@ a survey establishes that they significantly affect the well-being of a substant
 
 c.
 
-they damage buildings or
+they damage buildings; or
 
 d.
 
@@ -137,7 +129,7 @@ they harm soil fertility, vegetation or waters.
 
 not for consideration, of equipment or machines for distribution or use in Switzerland. Equivalent to placing on the market is the commissioning, for the first time, of
 equipment or machines at one's own enterprise in cases where placing on the market
-has not previously occurred.4
+has not previously occurred.3
 
 Chapter 2
 Section 1
@@ -147,42 +139,44 @@ Limitation of Emissions from New Stationary Installations
 
 Art. 3
 
-Preventive limitation of emissions in accordance with Annexes 1–4
+Preventive limiting of emissions in accordance with Annexes 1–4
 
 1 New stationary installations shall be equipped and operated in such a way that they
 
-comply with the limitation of emissions specified in Annex 1.
+comply with the emission limits specified in Annex 1.
 2 Additional or different requirements apply in the case of the following installa-
 
 tions:
-a.
-4
+
+3
 
 2
 
-installations listed in Annex 2: the requirements specified therein;
-Amended in accordance with No I of the Ordinance of 18 June 2010, in force since
-15 July 2010 (AS 2010 2965).
+a.
 
-Air Pollution Control Ordinance
+installations listed in Annex 2: the requirements specified therein;
 
 b.
 
-814.318.142.1
-
 combustion installations: the requirements specified in Annex 3;
 
-c.5 construction machines and particle filter systems as specified in Article 19a,
+Amended by No I of the Ordinance of 18 June 2010, in force since 15 July 2010
+(AS 2010 2965).
+
+Air Pollution Control Ordinance
+
+814.318.142.1
+
+c.4 construction machines and particle filter systems as specified in Article 19a,
 combustion installations as specified in Article 20 and machinery as specified in Article 20b: the requirements specified in Annex 4.
 Art. 4
 
-Preventive limitation of emissions specified by the authorities
+Preventive emission limits specified by the authorities
 
-1 Emissions for which no limitation is specified in this Ordinance or for which a
+1 Emissions for which no limit is specified in this Ordinance or for which a particu-
 
-particular limitation is declared not to be applicable, shall be limited preventively by
-the authorities as far as is technically and operationally feasible and economically
-acceptable.
+lar limit is declared not to apply, shall be limited preventively by the authorities as
+far as is technically and operationally feasible and economically acceptable.
 2 Emission limitation measures are technically and operationally feasible if they:
 
 a.
@@ -201,7 +195,7 @@ particular sector contains widely differing classes of enterprises, the assessme
 be based on an average enterprise of the relevant class.
 Art. 5
 
-Stricter limitation of emissions ordered by the authorities
+Stricter emission limits ordered by the authorities
 
 1 If an individual planned installation is expected to cause excessive ambient air
 
@@ -213,27 +207,27 @@ for the installation concerned.
 an extent that no excessive ambient air pollution levels are caused.
 Art. 6
 
-Capture and removal of emissions6
+Capture and removal of emissions5
 
 1 Emissions shall be captured as fully and as close to the source as possible and shall
 
-be removed in such a way as to prevent excessive ambient air pollution levels.7
+be removed in such a way as to prevent excessive ambient air pollution levels.6
 2 They shall generally be discharged above roof level via stacks or waste air ducts.
 3 Annex 6 applies to stacks. If the required stack height H cannot be realised, or if
 
 the parameter H0 is more than 100 m, the authorities shall as an alternative tighten
 the emission limitation requirements specified in Annexes 1–3.
 
+4
 5
 6
-7
 
-Amended in accordance with No I of the Ordinance of 20 Nov. 1991, in force since
-1 Feb. 1992 (AS 1992 124).
-Amended in accordance with No I of the Ordinance of 20 Nov. 1991, in force since
-1 Feb. 1992 (AS 1992 124).
-Amended in accordance with No I of the Ordinance of 20 Nov. 1991, in force since
-1 Feb. 1992 (AS 1992 124).
+Amended by No I of the Ordinance of 18 June 2010, in force since 15 July 2016
+(AS 2010 2965).
+Amended by No I of the Ordinance of 20 Nov. 1991, in force since 1 Feb. 1992
+(AS 1992 124).
+Amended by No I of the Ordinance of 20 Nov. 1991, in force since 1 Feb. 1992
+(AS 1992 124).
 
 3
 
@@ -245,9 +239,9 @@ Section 2
 Limitation of Emissions from Existing Stationary Installations
 Art. 7
 
-Preventive limitation of emissions
+Preventive limiting of emissions
 
-The provisions concerning preventive limitation of emissions from new stationary
+The provisions concerning the preventive limiting of emissions from new stationary
 installations (Articles 3, 4 and 6) also apply to existing stationary installations.
 Art. 8
 
@@ -259,19 +253,18 @@ the requirements of this Ordinance undergo retrofitting.
 2 They shall issue the necessary rulings, specifying the time limit for retrofitting in
 
 accordance with Article 10. If necessary, they shall order operating restrictions or
-the shutdown of the installation for the duration of the retrofitting work.8
-3 Retrofitting need not be carried out if the owner undertakes to shut down the installation within the time limit set for retrofitting.
+the shutdown of the installation for the duration of the retrofitting work.7
+3 Retrofitting need not be carried out if the owner undertakes to shut down the
+installation within the time limit set for retrofitting.
 
 Art. 9
 
-Stricter limitation of emissions
+Stricter emission limits
 
-1 If
+1 If it is established that an individual existing installation is causing excessive
 
-it is established that an individual existing installation is causing excessive
 ambient air pollution levels even if the preventive emission limitation requirements
 are complied with, the authorities shall order additional or stricter emission limitation requirements for the installation concerned.
-
 2 The emission limitation requirements are to be supplemented or tightened to such
 
 an extent that excessive ambient air pollution levels are no longer caused.
@@ -283,15 +276,15 @@ shutdown of the installation for the duration of the retrofitting work.
 4 If excessive ambient air pollution levels are caused by more than one installation,
 
 the procedure specified in Articles 31–34 shall be followed.
-Art. 109
+Art. 108
 
 Time limits for retrofitting
 
 1 The standard time limit for retrofitting is five years.
 2 Shorter time limits, but not less than 30 days, shall be set if:
 
+7
 8
-9
 
 4
 
@@ -301,12 +294,13 @@ retrofitting can be carried out without significant investments;
 
 b.
 
-emissions are more than three times the value specified for preventive limitation of emissions, or
+emissions are more than three times the value specified for the preventive
+limiting of emissions; or
 
-Second sentence inserted by No I of the Ordinance of 20 Nov. 1991, in force since 1 Feb.
-1992 (AS 1992 124).
-However, see the Final Provisions of the Amendments of 20 Nov. 1991 and 15 Dec. 1997
-at the end of this text.
+Second sentence inserted by No I of the Ordinance of 20 Nov. 1991, in force since
+1 Feb. 1992 (AS 1992 124).
+However, see the Final Provisions of the Amendments of 20 Nov. 1991, 15 Dec. 1997
+and 23 June 2004 at the end of this text.
 
 Air Pollution Control Ordinance
 
@@ -320,8 +314,7 @@ ambient air pollution levels caused by the installation alone are excessive.
 
 a.
 
-emissions are less than one-and-a-half times the value applicable for preventive limitation of emissions, or the provisions concerning exhaust gas losses
-are not complied with and
+emissions are less than one-and-a-half times the value applicable for the preventive limiting of emissions, or the provisions concerning exhaust gas losses are not complied with and
 
 b.
 
@@ -341,7 +334,7 @@ not technically or operationally feasible, or economically unacceptable.
 2 By way of relief, the authorities may in the first instance grant longer time limits. If
 
 the granting of longer time limits is not sufficient, the authorities shall specify less
-strict limitation of emissions.
+strict emission limits.
 
 Section 3
 
@@ -351,9 +344,9 @@ Art. 12
 
 Emission declaration
 
-1 Anyone who operates or wishes to construct an installation which causes air pollu-
+1 Any person who operates or wishes to construct an installation which causes air
 
-tion shall provide the authorities with information on:
+pollution shall provide the authorities with information on:
 a.
 
 the type and level of emissions;
@@ -391,8 +384,8 @@ case of combustion installations and every three years in the case of other inst
 
 Protection of the Ecological Balance
 
-tions.10 This is without prejudice to provisions to the contrary specified in Annexes
-2 and 3.11
+tions.9 This is without prejudice to provisions to the contrary specified in Annexes
+2, 3 and 4.10
 4 In the case of installations which may produce significant levels of emissions, the
 
 authorities shall order continuous measurement and recording of emissions, or of
@@ -401,24 +394,23 @@ Art. 14
 
 Measurement procedures
 
-1 The
+1 The measurements must cover the operating conditions which are relevant for
 
-measurements must cover the operating conditions which are relevant for
 assessment purposes. If necessary, the authorities shall specify the type and extent of
 measurements required and the operating conditions to be covered.
-
 2 Emission measurements shall be carried out according to the recognised rules of
 
-metrology. The Federal Office for the Environment (FOEN)12 shall recommend
-suitable measurement methods.13 The technical requirements for measurement
+metrology. The Federal Office for the Environment (FOEN)11 shall recommend
+suitable measurement methods.12 The technical requirements for measurement
 systems and measurement stability are those specified in the Ordinance of
-15 February 2006 on Measuring Instruments14.15
+15 February 200613 on Measuring Instruments.14
 3 The owner of the installation to be inspected shall set up and make accessible
 
 suitable measuring stations in accordance with instructions issued by the authorities.
-4 The measured and calculated values, the measurement methods used and the oper-
+4 The
 
-ating conditions at the installation at the time the measurements were performed
+measured and calculated values, the measurement methods used and the
+operating conditions at the installation at the time the measurements were performed
 shall be recorded in a measurement report.
 Art. 15
 
@@ -429,36 +421,36 @@ Assessment of emissions
 nex 1 Number 23.
 2 Unless otherwise specified in Annexes 1–4, the values calculated in accordance
 
-with Paragraph 1 are to be expressed as hourly mean values for the assessment. In
+with paragraph 1 are to be expressed as hourly mean values for the assessment. In
 justified cases, the authorities may specify other suitable averaging periods.
 3 In the case of approval and control measurements, emission control requirements
 
-shall be regarded as having been complied with if none of the mean values determined in accordance with Paragraph 2 exceeds the limit value.
+shall be regarded as having been complied with if none of the mean values determined in accordance with paragraph 2 exceeds the limit value.
 4 In the case of continuous measurements, emission limit values shall be regarded as
-
 having been complied with if, within a calendar year:
+
+9
 10
 11
-12
 
+12
 13
 14
-15
 
 6
 
-Amended in accordance with No I of the Ordinance of 15 Dec. 1997, in force since
-1 March 1998 (AS 1998).
-Second sentence amended in accordance with No I of the Ordinance of 20 Nov. 1991, in
-force since 1 Feb. 1992 (AS 1992 124).
-Amended in accordance with No I of the Ordinance of 18 June 2010, in force since
+Amended by No I of the Ordinance of 15 Dec. 1997, in force since 1 March 1998
+(AS 1998 223).
+Second sentence Amended by No I of the Ordinance of 14 Oct. 2015, in force since
+16 Nov. 2015 (AS 2015 4171).
+Term in accordance with No I of the Ordinance of 18 June 2010, in force since
 15 July 2010 (AS 2010 2965). This amendment was taken into account throughout in the
 entire text.
-Second sentence amended in accordance with No I of the Ordinance of 20 Nov. 1991, in
-force since 1 Feb. 1992 (AS 1992 124).
+Second sentence Amended by No I of the Ordinance of 20 Nov. 1991, in force since
+1 Feb. 1992 (AS 1992 124).
 SR 941.210
-Third sentence inserted by No I of the Ordinance of 18 June 2010, in force since 15 July
-2010 (AS 2010 2965).
+Third sentence inserted by No I of the Ordinance of 18 June 2010, in force since
+15 July 2010 (AS 2010 2965).
 
 Air Pollution Control Ordinance
 
@@ -470,8 +462,7 @@ none of the daily mean values exceeds the emission limit value;
 
 b.
 
-97 per cent of all the hourly mean values are no more than 1.2 times the limit
-value;
+97 % of all the hourly mean values are no more than 1.2 times the limit value;
 
 c.
 
@@ -497,14 +488,14 @@ Emissions from Vehicles and Transport Infrastructure
 
 Art. 17
 
-Preventive limitation of emissions from vehicles
+Preventive limiting of emissions from vehicles
 
 In accordance with legislation on road transport, aviation, shipping and railways,
 preventive measures shall be taken to control emissions from vehicles as far as is
 technically and operationally feasible and economically acceptable.
 Art. 18
 
-Preventive limitation of emissions from transport infrastructure
+Preventive limiting of emissions from transport infrastructure
 
 In the case of transport infrastructure, the authorities shall order such measures as
 are technically and operationally feasible and economically acceptable in order to
@@ -524,7 +515,7 @@ shall be followed.
 
 Protection of the Ecological Balance
 
-Section 4a16
+Section 4a15
 Requirements for Construction Machines and Particle Filter Systems
 Art. 19a
 
@@ -540,16 +531,25 @@ with the requirements specified in Annex 4 Number 3 has been demonstrated.
 
 conformity with the requirements specified in Annex 4 Numbers 32 and 33 has been
 demonstrated.
+4 The authority may on request grant exemptions from the requirements set out in
+
+Annex 4 Number 3 for construction equipment used for test or demonstration purposes. The exemptions are granted for a maximum of 10 days.16
 Art. 19b
 
 Proof of conformity
 
 1 Proof of conformity comprises:
 
+15
+16
+17
+
+8
+
 a.
 
-a certificate issued by a conformity assessment body as specified in Article 18 of the Federal Act of 6 October 1995 on Technical Barriers to Trade
-(THG)17 to the effect that the type of construction machine or particle filter
+a certificate issued by a conformity assessment body as specified in Article 18 of the Federal Act of 6 October 199517 on Technical Barriers to Trade
+(TBA) to the effect that the type of construction machine or particle filter
 system meets the requirements of Annex 4 Number 3 (certificate of conformity);
 
 b.
@@ -570,33 +570,27 @@ for the manufacturer or importer,
 c.
 
 markings as specified in Annex 4 Number 33.
-
-2 The conformity assessment bodies shall send certificates of conformity, together
-
-with the relevant test reports, to the FOEN. The FOEN shall publish a list of compliant particle filter system types.
-
-16
-17
-
-8
-
 Inserted by No I of the Ordinance of 19 Sept. 2008, in force since 1 Jan. 2009
 (AS 2008 4639).
+Inserted by No I of the Ordinance of 14 Oct. 2015, in force since 16 Nov. 2015
+(AS 2015 4171).
 SR 946.51
 
 Air Pollution Control Ordinance
 
 814.318.142.1
 
-3 The manufacturer or importer shall retain the declaration of conformity for ten
-years after the placing on the market of the construction machine or particle filter
-system.
+2 The conformity assessment bodies shall send certificates of conformity, together
 
-Section 518
+with the relevant test reports, to the FOEN. The FOEN shall publish lists of compliant particle filter system and engine types.18
+3 The manufacturer or importer shall retain the declaration of conformity for ten
+years after placing the construction machine or particle filter system on the market.
+
+Section 519
 
 Placing on the Market of Combustion Installations
 
-Art. 2019
+Art. 2020
 
 Conditions for placing on the market
 
@@ -613,7 +607,7 @@ b.
 
 boilers for forced draught burners as specified in letter a, provided that the
 heat carrier is water and the shut-off temperature of the safety temperature
-limiter does not exceed 110°C;
+limiter does not exceed 110 °C;
 
 c.
 
@@ -641,36 +635,37 @@ g.
 gas-fired instantaneous water heaters with a rated thermal input of 35 kW to
 350 kW;
 
-h.20 combustion installations for fuels as specified in Annex 5 Numbers 2 and 3
+h.21 combustion installations for fuels as specified in Annex 5 Numbers 2 and 3
 with a rated thermal input of up to 350 kW, i.e. boilers, space heaters, cookers, storage heaters, inset appliances and open fires; exempted from the requirement for proof of conformity are combustion installations produced by
 craftsmen:
-1. which were constructed using a recognised calculation method, in particular the tiled oven calculation programme of the Swiss Association
-of Stove Fitters and Tilers (VHP)21, or
+
 18
 19
 20
 21
 
-Amended in accordance with No I of the Ordinance of 23 June 2004, in force since 1 Jan.
-2005 (AS 2004 3561).
+Amended by No I of the Ordinance of 14 Oct. 2015, in force since 16 Nov. 2015
+(AS 2015 4171).
+Amended by No I of the Ordinance of 23 June 2004, in force since 1 Jan. 2005
+(AS 2004 3561).
 See also the Final Provisions of the Amendments of 23 June 2004 below.
 Inserted by No I of the Ordinance of 4 July 2007, in force since 1 Sept. 2007
 (AS 2007 3875). See also the Final Provisions of the Amendments of 4 July 2007 below.
-Obtainable from: Verband Schweizerischer Hafner- und Plattengeschäfte VHP,
-Solothurnerstrasse 236, 4603 Olten.
 
 9
 
 814.318.142.1
+1.
 2.
 
 Protection of the Ecological Balance
 
+which were constructed using a recognised calculation method, in particular the tiled oven calculation programme of the Swiss Association
+of Stove Fitters and Tilers (VHP)22, or
 in which the concentration of solids in flue gas under normal operating
-conditions is reduced by at least 60 per cent by means of a dust removal
-system.
+conditions is reduced by at least 60 % by means of a dust removal system.
 
-2 …22
+2 …23
 3 The cantons may allow practical testing of a limited number of installations without a declaration of conformity for a period of no more than two years. Installations
 which at the end of this period still lack a declaration of conformity in their existing
 form must be taken out of service.
@@ -681,12 +676,8 @@ Proof of conformity
 
 1 Proof of conformity for a combustion installation comprises:
 
-a.
-
-a certificate issued by a conformity assessment body as specified in Article 18 of the Federal Act of 6 October 1995 on Technical Barriers to Trade
-(THG)23 to the effect that the type in question meets the requirements of
-Annex 4 (certificate of conformity);
-
+a.24 a test report from a body under Article 18 TBA25 confirming that the type in
+question meets the requirements of Annex 4;
 b.
 
 a declaration by the manufacturer or importer that the combustion installation to be placed on the market conforms to the tested type (declaration of
@@ -699,36 +690,45 @@ certificate of conformity,
 5. name and function of the person signing the declaration of conformity
 for the manufacturer or importer;
 
-c.24 markings as specified in Annex 4 Number 23.
+c.26 markings as specified in Annex 4 Number 23.
+1bis For equipment in terms of Annex 2.1 or 2.25 of the Energy Ordinance of 7
+December 199827, proof of conformity may also be provided in accordance numbers
+4 of these Annexes.28
 2 The manufacturer or importer shall retain the declaration of conformity for ten
-years after the placing on the market of the installation.
-
-Section 5a25 Placing on the Market of Machinery
-Art. 20b
-
-Conditions for placing on the market
-
-Machines and equipment with a spark ignition engine having a power output of up
-to 19 kW (machinery) are only to be placed on the market if the conformity of the
+years after placing the installation on the market.
 22
 23
 24
 25
+26
+27
+28
 
 10
 
-Repealed by No I of the Ordinance of 18 Juni 2010, with effect from 15 July 2010
+Available from: Verband Schweizerischer Hafner- and Plattengeschäfte VHP, Solothurnerstrasse 236, 4603 Olten.
+Repealed by No I of the Ordinance of 18 June 2010, with effect from 15 July 2010
 (AS 2010 2965).
+Amended by No III 1 of the Ordinance of 22 June 2016, in force since 1 Aug. 2016
+(AS 2016 2479).
 SR 946.51
 Inserted by No I of the Ordinance of 22 Oct. 2008, in force since 1 Jan. 2009
 (AS 2008 5163).
-Inserted by No I of the Ordinance of 18 June 2010, in force since 15 July 2010
-(AS 2010 2965).
+SR 730.01
+Inserted by No III 1 of the Ordinance of 22 June 2016, in force since 1 Aug. 2016
+(AS 2016 2479).
 
 Air Pollution Control Ordinance
 
 814.318.142.1
 
+Section 5a29 Placing Machinery on the Market
+Art. 20b
+
+Conditions for placing on the market
+
+Machines and equipment with a spark ignition engine having a power output of up
+to 19 kW (machinery) may only be placed on the market if the conformity of the
 engines with the requirements specified in Annex 4 Number 4 has been demonstrated.
 Art. 20c
 
@@ -736,24 +736,20 @@ Proof of conformity
 
 1 Proof of conformity comprises:
 
-a.
-
-type-approval granted by an EU Member State for an engine type or engine
+a.30 type-approval granted by an EU Member State for an engine type or engine
 family or the document specified in Annex VII to Directive 97/68/EC of the
-European Parliament and of the Council of 16 December 199726 on the approximation of the laws of the Member States relating to measures against
+European Parliament and of the Council of 16 December 199731 on the approximation of the laws of the Member States relating to measures against
 the emission of gaseous and particulate pollutants from internal combustion
 engines to be installed in non-road mobile machinery; and
-
 b.
 
 engine markings as specified in Annex I Number 3 of Directive 97/68/EC.
 
 2 Conformity may also be proven by means of a certificate issued by a conformity
 
-assessment body as specified in Article 18 THG27 to the effect that the type of
-machinery meets the requirements of Annex 4 Number 4 (certificate of conformity).
-In this case, the engine must bear the trade mark or trade name of the manufacturer
-of the engine and the name of the conformity assessment body.
+assessment body as specified in Article 18 TBA32 to the effect that the type of machinery meets the requirements of Annex 4 Number 4 (certificate of conformity). In
+this case, the engine must bear the trade mark or trade name of the manufacturer of
+the engine and the name of the conformity assessment body.
 
 Section 6
 
@@ -768,10 +764,30 @@ Art. 22
 
 Declaration
 
-Anyone who imports thermal fuels or offers them for sale on a commercial basis
-must declare the quality of the thermal fuel to the customer or consumer. Upon
-importation, he must also declare the quality to the customs authorities.
-Art. 2328
+Any person who imports thermal fuels or offers them for sale on a commercial basis
+must declare the quality of the thermal fuel to the customer or consumer. On import,
+he must also declare the quality to the customs authorities.
+
+29
+30
+31
+32
+
+Inserted by No I of the Ordinance of 18 June 2010, in force since 15 July 2010
+(AS 2010 2965).
+Amended by No I of the Ordinance of 14 Oct. 2015, in force since 16 Nov. 2015
+(AS 2015 4171).
+OJ L59 of 27.02.1998, p. 1, last amended by Directive 2010/46/EU, OJ L 353 of
+06.12.2012, p. 80.
+SR 946.51
+
+11
+
+814.318.142.1
+
+Protection of the Ecological Balance
+
+Art. 2333
 
 Section 7
 
@@ -782,28 +798,12 @@ Art. 24
 Requirements
 
 Motor fuels are subject to the requirements specified in Annex 5.
-
-26
-27
-28
-
-OJ L59 of 27.02.1998, p. 1, last amended by Directive 2010/26/EU, OJ L86 of
-01.04.2010, p. 29.
-SR 946.51
-Repealed by No I of the Ordinance of 4 July 2007, with effect from 1 Sept. 2007
-(AS 2007 3875).
-
-11
-
-814.318.142.1
 Art. 25
-
-Protection of the Ecological Balance
 
 Declaration
 
-Anyone who imports motor fuels or offers them for sale on a commercial basis must
-declare the quality of the motor fuel to the customer or consumer. Upon importation,
+Any person who imports motor fuels or offers them for sale on a commercial basis
+must declare the quality of the motor fuel to the customer or consumer. On import,
 he must also declare the quality to the customs authorities.
 Art. 26
 
@@ -817,28 +817,48 @@ petrol pumps must be clearly marked «unleaded».
 ed petrol, the owner of the installation must clean it thoroughly beforehand or take
 other measures to ensure that it does not contain excessive lead residues.
 
-Section 829
+Section 834
 
 Waste Incineration
 
-Art. 26a30
+Art. 26a35
 
 Incineration in installations
 
-Waste shall only be incinerated or thermally decomposed in installations as specified
-in Annex 2 Number 7; an exception to this is the incineration of waste as specified
-in Annex 2 Number 11.
-Art. 26b31
+Waste may only be incinerated or thermally decomposed in installations specified in
+Annex 2 Number 7; an exception to this is the incineration of waste specified in
+Annex 2 Number 11.
+Art. 26b36
 
 Incineration outside of installations
 
-1 Natural forest, field and garden waste may be incinerated outside of installations if
+1 Natural forest, field and garden waste may be incinerated outside installations if it
 
-it is sufficiently dry to ensure minimal smoke formation.
+is sufficiently dry to ensure minimal smoke formation.
 2 The authorities may in individual cases approve the incineration of forest, field and
 
 garden waste which is not sufficiently dry if there is an overriding interest and it
 does not lead to excessive ambient air pollution levels.
+33
+34
+35
+36
+
+12
+
+Repealed by No I of the Ordinance of 4 July 2007, with effect from 1 Sept. 2007
+(AS 2007 3875).
+Inserted by No I of the Ordinance of 20 Nov. 1991, in force since 1 Feb. 1992
+(AS 1992 124).
+Amended by No I of the Ordinance of 4 July 2007, in force since 1 Sept. 2007
+(AS 2007 3875).
+Inserted by No I of the Ordinance of 4 July 2007, in force since 1 Sept. 2007
+(AS 2007 3875).
+
+Air Pollution Control Ordinance
+
+814.318.142.1
+
 3 They may restrict or prohibit the incineration of forest, field and garden waste
 
 outside of installations for particular areas or periods if excessive ambient air pollution levels are to be expected.
@@ -856,22 +876,6 @@ Determination of ambient air pollution levels
 1 The cantons shall monitor the air pollution situation and trends in their territory; in
 
 particular, they shall determine ambient air pollution levels.
-29
-30
-31
-
-12
-
-Inserted by No I of the Ordinance of 20. Nov. 1991 (AS 1992 124).
-Amended in accordance with No I of the Ordinance of 4 July 2007, in force since 1 Sept.
-2007 (AS 2007 3875).
-Inserted by No I of the Ordinance of 4 July 2007, in force since 1 Sept. 2007
-(AS 2007 3875).
-
-Air Pollution Control Ordinance
-
-814.318.142.1
-
 2 To this end, they shall carry out surveys, measurements and dispersion modelling.
 
 The FOEN shall recommend suitable methods.
@@ -884,7 +888,6 @@ Ambient air pollution forecast
 cant source of emissions is constructed or retrofitted, the authorities may request the
 owner to provide an ambient air pollution forecast.
 2 The forecast must indicate what type, extent and frequency of ambient air pollution
-
 levels are to be expected in what areas.
 3 The forecast shall include details of the type and level of emissions, as well as the
 
@@ -903,15 +906,21 @@ Assessment of ambient air pollution levels
 The authorities shall assess whether the ambient air pollution levels measured are
 excessive (Article 2 paragraph 5).
 
+13
+
+814.318.142.1
+
+Protection of the Ecological Balance
+
 Section 2
 Measures to Control Excessive Ambient Air Pollution Levels
-Art. 3132
+Art. 3137
 
 Preparation of an action plan
 
-1 The authorities shall draw up an action plan in accordance with Article 44a of the
-
-Act if it has been established or is to be expected that, in spite of preventive limitation of emissions, excessive ambient air pollution levels are caused by:
+The authorities shall draw up an action plan in accordance with Article 44a of the
+Act if it has been established or is to be expected that, in spite of the preventive
+limiting of emissions, excessive ambient air pollution levels are caused by:
 a.
 
 an item of transport infrastructure;
@@ -920,7 +929,7 @@ b.
 
 a number of stationary installations.
 
-Art. 3233
+Art. 3238
 
 Content of the action plan
 
@@ -928,21 +937,7 @@ Content of the action plan
 
 a.
 
-32
-33
-
 the sources of emissions which are responsible for causing excessive ambient air pollution levels;
-
-Amended in accordance with No I of the Ordinance of 15 Dec. 1997, in force since
-1 March 1998 (AS 1998 223).
-Amended in accordance with No I of the Ordinance of 15 Dec. 1997, in force since
-1 March 1998 (AS 1998 223).
-
-13
-
-814.318.142.1
-
-Protection of the Ecological Balance
 
 b.
 
@@ -970,19 +965,19 @@ g.
 
 the authorities responsible for enforcement of the measures.
 
-2 Measures under paragraph 1c are:
+2 Measures under paragraph 1 letter c are:
 
 a.
 
 for stationary installations: shorter time limits for retrofitting or additional or
-stricter limitation of emissions;
+stricter emission limits;
 
 b.
 
 for transport infrastructure: structural, operational, traffic management or
 traffic restriction measures.
 
-Art. 3334
+Art. 3339
 
 Putting the action plan into effect
 
@@ -991,10 +986,27 @@ Putting the action plan into effect
 five years.
 2 As a matter of priority, the authorities shall order measures for installations which
 
-account for more than 10 per cent of the total pollution load.
-3 The cantons shall regularly review the effectiveness of the measures and shall
+account for more than 10 % of the total pollution load.
+37
+38
+39
 
+14
+
+Amended by No I of the Ordinance of 15 Dec. 1997, in force since 1 March 1998
+(AS 1998 223).
+Amended by No I of the Ordinance of 15 Dec. 1997, in force since 1 March 1998
+(AS 1998 223).
+Amended by No I of the Ordinance of 15 Dec. 1997, in force since 1 March 1998
+(AS 1998 223).
+
+Air Pollution Control Ordinance
+
+814.318.142.1
+
+3 The cantons shall regularly review the effectiveness of the measures and shall
 amend the action plans if necessary. They shall inform the public accordingly.
+
 Art. 34
 
 Applications from the cantons
@@ -1008,15 +1020,6 @@ make the relevant applications.
 submit the plan to the canton in question and make the relevant applications. If
 necessary, the Federal Council shall coordinate the action plans of the cantons.
 
-34
-
-14
-
-Amended in accordance with No I of the Ordinance of 15 Dec. 1997, in force since
-1 March 1998 (AS 1998 223).
-
-Air Pollution Control Ordinance
-
 Chapter 4
 Section 1
 
@@ -1026,8 +1029,6 @@ Enforcement
 Art. 35
 
 Enforcement by the cantons
-
-814.318.142.1
 
 Subject to the provisions of Article 36, the cantons shall be responsible for enforcement of this Ordinance.
 Art. 36
@@ -1041,22 +1042,38 @@ a.
 market surveillance for construction machines and particle filter systems,
 combustion installations and machinery (Article 37);
 
-b.
-
-control of thermal and motor fuels upon importation (Article 38).35
-
+b.40 control of thermal and motor fuels on import and on placing on the market
+(Article 38).41
 2 When applying other federal acts or international agreements or resolutions relat-
 
 ing to matters regulated by this Ordinance, federal authorities shall also enforce this
 Ordinance. Cooperation of the FOEN and the cantons is governed by Article 41
 paragraphs 2 and 4 of the Act; these provisions are subject to legal requirements
-concerning secrecy.36
+concerning secrecy.42
 3 The Federal Department of the Environment, Transport, Energy and Communica-
 
-tions37 may order implementing and supplementary provisions, particularly concerning:
+tions43 may order implementing and supplementary provisions, particularly concerning:
 a.
+40
+41
+42
+
+43
 
 methods of testing, measurement and calculation;
+Amended by No I of the Ordinance of 14 Oct. 2015, in force since 16 Nov. 2015
+(AS 2015 4171).
+Amended by No I of the Ordinance of 18. June 2010, in force since 15 July 2010
+(AS 2010 2965).
+Amended by No II 13 of the Ordinance of 2 Feb. 2000 to the Federal Act on the Coordination and Simplification of Decision-Making Procedures, in force since 1 March 2000
+(AS 2000 703).
+The designation of the administration unit was amended by Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937).
+
+15
+
+814.318.142.1
+
+Protection of the Ecological Balance
 
 b.
 
@@ -1068,44 +1085,19 @@ stacks.
 
 4 The Confederation shall carry out surveys of the air pollution situation and trends
 
-in Switzerland as a whole (Article 39).38
-Art. 3739
+in Switzerland as a whole (Article 39).44
+Art. 3745
 
 Market surveillance for construction machines and their particle
 filter systems, combustion installations and machinery
 
-1 The FOEN shall monitor compliance with the regulations concerning the placing
+1 The
 
-on the market of construction machines and particle filter systems, combustion
-installations and machinery. It shall monitor in particular:
-35
-36
-
-37
-38
-39
-
-Amended in accordance with No I of the Ordinance of 18 June 2010, in force since
-15 July 2010 (AS 2010 2965).
-Amended in accordance with No II 13 of the Ordinance of 2 February 2000 to the Federal
-Act on the Coordination and Simplification of Decision-Making Procedures
-(AS 2000 703).
-The designation of the administration unit was amended in accordance with Art. 16 para.
-3 of the Publications Ordinance of 17 Nov. 2004 (SR 170.512.1).
-Inserted by No I of the Ordinance of 18 June 2010, in force since 15 July 2010
-(AS 2010 2965).
-Amended in accordance with No I of the Ordinance of 18 June 2010, in force since
-15 July 2010 (AS 2010 2965).
-
-15
-
-814.318.142.1
-
-Protection of the Ecological Balance
-
+FOEN shall monitor compliance with the regulations concerning placing
+construction machines, particle filter systems, combustion installations and machinery on the market. It shall monitor in particular:
 a.
 
-whether the information given in the declaration of conformity is correct or
+whether the information given in the declaration of conformity is correct; or
 
 b.
 
@@ -1123,14 +1115,46 @@ Thermal and motor fuels
 1 The customs authorities shall take samples of thermal and motor fuels which are
 
 imported or supplied by domestic refineries. They shall either submit the samples to
-a laboratory designated by the FOEN or analyse them themselves.40
+a laboratory designated by the FOEN or analyse them themselves.46
 2 The customs authorities or the laboratory shall report the results of the tests to the
 
-FOEN.41
-3 If the FOEN establishes that an importer is repeatedly importing thermal or motor
+FOEN.47
+3 The FOEN shall verify compliance with the regulations on placing thermal and
 
-fuels which fail to meet the quality requirements, it shall inform the customs authorities and the cantonal prosecution authorities accordingly.42
+motor fuels on the market by testing samples.48
+4 If the FOEN establishes that an importer or dealer is repeatedly importing or plac-
+
+ing on the market thermal or motor fuels which fail to meet the quality requirements
+in Annex 5, it shall inform the competent cantonal prosecution authorities and, if
+applicable, the customs authorities.49
+
+44
+45
+46
+47
+48
+49
+
+16
+
+Inserted by No I of the Ordinance of 18 June 2010, in force since 15 July 2010
+(AS 2010 2965).
+Amended by No I of the Ordinance of 18 June 2010, in force since 15 July 2010
+(AS 2010 2965).
+Amended by No I of the Ordinance of 23 June 2004, in force since 1 Jan. 2005
+(AS 2004 3561).
+Amended by No I of the Ordinance of 23 June 2004, in force since 1 Jan. 2005
+(AS 2004 3561).
+Amended by No I of the Ordinance of 14 Oct. 2015, in force since 16 Nov. 2015
+(AS 2015 4171).
+Inserted by No I of the Ordinance of 14 Oct. 2015 Nov, in force since 16 Nov. 2015
+(AS 2015 4171).
+
+Air Pollution Control Ordinance
+
 Art. 39
+
+814.318.142.1
 
 Air pollution surveys
 
@@ -1141,46 +1165,25 @@ be carried out by the FOEN.
 
 dorf shall operate the National Air Pollution Monitoring Network (NABEL) on
 behalf of the FOEN.
-Art. 39a43
+Art. 39a50
 
 Geoinformation
 
 The FOEN shall specify the minimal geodata models and presentation models for
 official geodata in accordance with this Ordinance for which it is designated as the
-competent federal authority in Annex 1 of the Ordinance of 21 May 2008 on Geoinformation44.
-
-40
-41
-42
-43
-44
-
-16
-
-Amended in accordance with No I of the Ordinance of 23 June 2004, in force since
-1 January 2005 (AS 2004 3561).
-Amended in accordance with No I of the Ordinance of 23 June 2004, in force since
-1 January 2005 (AS 2004 3561).
-Amended in accordance with No I of the Ordinance of 20 Nov. 1991, in force since
-1 Feb. 1992 (AS 1992 124).
-Inserted by Annex 2 No 8 of the Ordinance of 21 Mai 2008 on Geoinformation, in force
-since 1 July 2008 (AS 2008 2809).
-SR 510.620
-
-Air Pollution Control Ordinance
+competent federal authority in Annex 1 of the Ordinance of 21 May 200851 on
+Geoinformation.
 
 Section 2
 
-814.318.142.1
-
 Amendment and Repeal of Existing Legislation
 
-Art. 4045
+Art. 4052
 Art. 41
 
 Repeal of existing legislation
 
-The Ordinance of 10 December 198446 on Air Pollution Control Measures for Combustion Installations is repealed.
+The Ordinance of 10 December 198453 on Air Pollution Control Measures for Combustion Installations is repealed.
 
 Section 3
 
@@ -1200,90 +1203,89 @@ cases, but at least for the most urgent cases where retrofitting is required.
 
 prepared in accordance with Article 31 within three years after the commencement
 of this Ordinance.
+50
+51
+52
+53
+
+Inserted by Annex 2 No 8 of the Ordinance of 21 May 2008 on Geoinformation, in force
+since 1 July 2008 (AS 2008 2809).
+SR 510.620
+Repealed by No IV 30 of the Ordinance of 22 Aug. 2007 on the Formal Revision of
+Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
+[AS 1984 1516]
+
+17
+
+814.318.142.1
 
 Section 4
+
+Protection of the Ecological Balance
 
 Commencement
 
 Art. 43
 This Ordinance comes into force on 1 March 1986.
 
-Final provisions of the Amendment of 20 November 199147
-Final provisions of the Amendment of 15 December 199748
+Final provisions of the Amendment of 20 November 199154
+Final provisions of the Amendment of 15 December 199755
+Final provisions of the Amendment of 25 August 199956
+Final provisions of the Amendment of 30 April 200357
+1 Installations
 
-45
-46
-47
-48
-
-Repealed by No IV 30 of the Ordinance of 22. Aug. 2007 on the Formal Revision of
-Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
-[AS 1984 1516]
-AS 1992 124. Repealed by No IV 30 of the Ordinance of 22. Aug. 2007 on the Formal
-Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
-AS 1998 223. Repealed by No IV 30 of the Ordinance of 22. Aug. 2007 on the Formal
-Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
-
-17
-
-814.318.142.1
-
-Protection of the Ecological Balance
-
-Final provisions of the Amendment of 25 August 199949
-Final provisions of the Amendment of 30 April 200350
-1 Installations which require a construction permit or planning permission with
+which require a construction permit or planning permission with
 regard to which no binding decision has been taken at the time this Amendment
 enters into force must comply with the requirements of the new legislation.
 2 Notwithstanding Article 10, the authorities shall grant time limits of five to ten
 
-years for the retrofitting of installations which become subject to mandatory retrofitting after 1 July 2003, but which already comply with the preventive limitation of
-emissions based on the existing provisions. This is without prejudice to the provisions of Article 10 paragraph 2 letters a and c.
+years for the retrofitting of installations which become subject to mandatory retrofitting after 1 July 2003, but which already comply with the preventive emission limits
+based on the existing provisions. This is without prejudice to the provisions of
+Article 10 paragraph 2 letters a and c.
 
-Final provisions of the Amendment of 23 June 200451
+Final provisions of the Amendment of 23 June 200458
 1 Notwithstanding Article 10, the authorities shall grant time limits of six to ten
 years for the retrofitting of installations which become subject to mandatory retrofitting under the Amendment of 23 June 2004, but which already comply with the
-preventive limitation of emissions based on the existing provisions. This is without
-prejudice to the provisions of Article 10 paragraph 2 letters a and c.
-2 Installations as specified in Article 20 which have been granted type-approval
+preventive emission limits based on the existing provisions. This is without prejudice to the provisions of Article 10 paragraph 2 letters a and c.
+2 …59
 
-under the existing provisions of this Ordinance52 may continue to be placed on the
-market.
-3 Petrol and diesel oil which meet the existing requirements under Annex 5 of this
-
-Ordinance53 may be placed on the market from licensed storage stocks, compulsory
-stocks and army stocks until 31 December 2008.
-
-Final provisions of the Amendment of 4 July 200754
-1 Notwithstanding Article 10, the authorities shall grant time limits of five to ten
-
-years for the retrofitting of installations which become subject to mandatory retrofitting under the Amendment of 4 July 2007, but which already comply with the preventive limitation of emissions based on the existing provisions. For wood-fired
-installations they shall grant a time limit of ten years for retrofitting; this is without
-prejudice to the provisions of Article 10 paragraph 2 letters a and c.
-2 Combustion installations as specified in Article 20 paragraph 1 letter h may be
-
-placed on the market without a proof of conformity until 31 December 2007.
-49
-50
-51
-52
-53
 54
+55
+56
+57
+58
+59
 
 18
 
-AS 1999 2498. Repealed by No IV 30 of the Ordinance of 22. Aug. 2007 on the Formal
+AS 1992 124. Repealed by No IV 30 of the Ordinance of 22 Aug. 2007 on the Formal
+Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
+AS 1998 223. Repealed by No IV 30 of the Ordinance of 22 Aug. 2007 on the Formal
+Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
+AS 1999 2498. Repealed by No IV 30 of the Ordinance of 22 Aug. 2007 on the Formal
 Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
 AS 2003 1345
 AS 2004 3561
-AS 1998 223
-AS 1999 2498
-AS 2007 3875
+Repealed by No IV of the Ordinance of 14 Oct. 2015, with effect from 16 Nov. 2015
+(AS 2015 4171).
 
 Air Pollution Control Ordinance
 
 814.318.142.1
 
+3 Petrol and diesel oil which meet the existing requirements under Annex 5 of this
+
+Ordinance60 may be placed on the market from licensed storage stocks, compulsory
+stocks and army stocks until 31 December 2008.
+
+Final provisions of the Amendment of 4 July 200761
+1 Notwithstanding Article 10, the authorities shall grant time limits of five to ten
+
+years for the retrofitting of installations which become subject to mandatory retrofitting under the Amendment of 4 July 2007, but which already comply with the preventive emission limits based on the existing provisions. For wood-fired installations they shall grant a time limit of ten years for retrofitting; this is without
+prejudice to the provisions of Article 10 paragraph 2 letters a and c.
+2 Combustion installations as specified in Article 20 paragraph 1 letter h may be
+
+placed on the market without a proof of conformity until 31 December 2007.
 3 Wood-fired installations may be placed on the market without a proof of conformi-
 
 ty until 31 December 2009 if they meet the requirements of Annex 4. In particular,
@@ -1292,13 +1294,14 @@ installations were awarded the Swiss Wood Energy Association (VHE) quality mark
 after 31 December 2003.
 
 Transitional provisions relating to the Amendment of
-19 September 200855
+19 September 200862
 1 The requirements specified in Annex 4 Number 3 apply to construction machines
 
 with a net power of 37 kW or more:
 a.
 
-manufactured between 2000 and 2008: from 1 May 2010, if they are operated on Measure-level A construction sites56 as defined in the FOEN Guidelines of 1 September 2002 on Air Pollution Control at Construction Sites;
+manufactured between 2000 and 2008: from 1 May 2010, if they are operated on Measure-level A construction sites as defined in the FOEN Guidelines
+of 1 September 2002 on Air Pollution Control at Construction Sites;
 
 b.
 
@@ -1315,26 +1318,13 @@ time this Amendment enters into force, the requirements specified in Annex 4 Num
 may be placed on the market from licensed storage stocks, compulsory stocks and
 army stocks until 31 December 2011.
 
-Transitional provisions relating to the Amendment of 18 June 201057
-The requirements specified in Annex 4 Number 4 apply to machinery from
-1 January 2011.
+60
+61
+62
 
-Transitional provisions relating to the Amendment of
-14 October 201558
-
-55
-56
-
-57
-58
-
+AS 1999 2498
+AS 2007 3875
 AS 2008 4639
-The actions needed to preventively reduce air pollution on construction sites are classified
-in two levels, A and B. Level A corresponds to the basic requirements, so-called “good
-practice during construction”. Level B adds a number of further preventive measures to
-the basic requirements.
-AS 2010 2965
-Not yet translated.
 
 19
 
@@ -1342,15 +1332,39 @@ Not yet translated.
 
 Protection of the Ecological Balance
 
-Annex 159
+Transitional provisions relating to the Amendment of 18 June 201063
+The requirements specified in Annex 4 Number 4 apply to machinery from
+1 January 2011.
+
+Transitional provisions relating to the Amendment of
+14 October 201564
+Notwithstanding Article 10, the authorities shall grant time limits of six to ten years
+for the retrofitting of stationary internal combustion engines and gas turbines which
+become subject to mandatory retrofitting in accordance with the Amendment of 14
+October 2015, but which already comply with the preventive emission limits based
+on the existing provisions. This is without prejudice to the provisions of Article 10
+paragraph 2 letters a and c.
+
+63
+64
+
+20
+
+AS 2010 2965
+AS 2015 4171
+
+Air Pollution Control Ordinance
+
+814.318.142.1
+Annex 165
 (Art. 3 para. 1)
 
-General preventive limitation of emissions
+General preventive emission limits
 1
 
 Scope
 
-1 The provisions of this Annex apply to the preventive limitation of emissions from
+1 The provisions of this Annex apply to the preventive limiting of emissions from
 
 stationary installations.
 2 They are without prejudice to the additional or different provisions applicable for:
@@ -1382,9 +1396,7 @@ Emissions
 
 Emissions are expressed in the following terms:
 
-59
-
-20
+65
 
 a.
 
@@ -1407,36 +1419,37 @@ d.
 
 Emission ratio:
 Ratio of the mass of an air polluting substance emitted to the mass of that
-substance supplied to the installation in fuels and feedstock (in % (m/m));
+substance supplied to the installation in fuels and feedstock (in % (m/m);
 
 e.
 
 Smoke number:
 The degree of filter blackening caused by exhaust gases. The grey scale used
 to determine the Bacharach smoke number ranges from 0 to 9 in unit steps.
-Revised in accordance with No II of the Ordinances of 20 Nov. 1991 (AS 1992 124), of
-15 Dec. 1997 (AS 1998 223) and of 23 June 2004 (AS 2004 3561), to No II 10 of the Ordinance of 18 May 2005 on the Repeal and Amendment of Ordinances in connection with
-the Commencement of the Chemicals Act (AS 2005 2695) and to No II of Ordinance of
-4 July 2007, in force since 1 Sept. 2007 (AS 2007 3875).
+Revised by No II of the Ordinances of 20 Nov. 1991 (AS 1992 124), of 15 Dec. 1997
+(AS 1998 223) and of 23 June 2004 (AS 2004 3561), No II 10 of the Ordinance of
+18 May 2005 on the Repeal and Amendment of Ordinances in connection with the Commencement of the Chemicals Act (AS 2005 2695), No II of the Ordinance of 4 July 2007
+(AS 2007 3875) and of 14 Oct. 2015, in force since 16 Nov. 2015 (AS 2015 4171).
 
-Air Pollution Control Ordinance
+21
+
+814.318.142.1
 
 23
 
-814.318.142.1
+Protection of the Ecological Balance
 
 Reference value for emission concentrations
 
 1 The limit values expressed as concentrations and the oxygen contents given as
 
 reference values are based on the volume of exhaust gas under standard conditions
-(0°C, 1013 mbar) after deduction of the moisture content (dry).
+(0 °C, 1013 mbar) after deduction of the moisture content (dry).
 2 The limit values expressed as emission concentrations are based on the amount of
 
 exhaust gas which is no more heavily diluted than is technically and operationally
 unavoidable.
 3 If oxygen content by volume is given as the reference value for an installation
-
 listed in Annexes 2–4, the measured emission concentrations are to be corrected to
 this reference value.
 
@@ -1444,9 +1457,9 @@ this reference value.
 
 Rated thermal input
 
-The rated thermal input is the thermal energy supplied to an installation per unit
-time. It is obtained by multiplying the fuel consumption of the installation by the
-lower calorific value of the fuel.
+The rated thermal input is the maximum thermal energy that can be supplied to an
+installation per unit time. It is obtained by multiplying the fuel consumption of the
+installation by the lower calorific value of the fuel.
 
 3
 31
@@ -1493,14 +1506,15 @@ a single installation.
 
 situated in close proximity to each other and if their emissions:
 a.
+22
 
-essentially contain the same or similar pollutants, or
-21
+essentially contain the same or similar pollutants; or
 
-814.318.142.1
+Air Pollution Control Ordinance
+
 b.
 
-Protection of the Ecological Balance
+814.318.142.1
 
 can be reduced using the same technology.
 
@@ -1511,7 +1525,7 @@ are not taken into account when determining the size of the installation.
 
 a.
 
-this mass flow is reached or exceeded for more than five hours per week, or
+this mass flow is reached or exceeded for more than five hours per week; or
 
 b.
 
@@ -1538,11 +1552,12 @@ Measures relating to treatment, storage, transshipment and
 transport
 
 1 If significant dust emissions may occur in commercial or industrial facilities as a
+
 result of processes such as the conveyance, crushing, sorting or filling of dustforming materials, the dust-containing exhaust gases must be captured and fed into a
 dust removal system.
-2 When dust-forming materials are stored or transshipped in the open, measures must
+2 When dust-forming materials are stored or transshipped in the open, measures
 
-be taken to prevent significant dust emissions.
+must be taken to prevent significant dust emissions.
 3 When dust-forming materials are transported, transport equipment must be used
 
 which prevents significant dust emissions.
@@ -1559,32 +1574,33 @@ Limit values
 1 The emission concentration of the substances listed in Number 52 must not exceed
 
 the following values:
-
-22
-
 a.
+b.
 
-Class 1 substances at a mass flow of 1 g/h or more
+Class 1 substances
+at a mass flow of 1 g/h or more
 
 0.2 mg/m3
 
-b.
-
-Class 2 substances at a mass flow of 5 g/h or more
+Class 2 substances
+at a mass flow of 5 g/h or more
 
 1 mg/m3
-
-c.
-
-Class 3 substances at a mass flow of 25 g/h or more
-
-5 mg/m3
+23
 
 814.318.142.1
 
-Air Pollution Control Ordinance
+c.
+
+Protection of the Ecological Balance
+
+Class 3 substances
+at a mass flow of 25 g/h or more
+
+5 mg/m3
 
 2 The limit values apply to the total mass of an emitted substance, including gaseous
+
 and vaporous components in the exhaust gas.
 3 If the exhaust gas contains several substances belonging to the same class, the limit
 
@@ -1698,35 +1714,37 @@ The emission concentration of any of the substances listed in Number 62 must not
 exceed the following values:
 a.
 
-For a Class 1 substance at a mass flow of 10 g/h or more
+24
+
+For a Class 1 substance
+at a mass flow of 10 g/h or more
 
 1 mg/m3
 
+Air Pollution Control Ordinance
+
 b.
-
-For a Class 2 substance at a mass flow of 50 g/h or more
-
-5 mg/m3
-
 c.
-
-For a Class 3 substance at a mass flow of 300 g/h or more
-
-30 mg/m3
-
 d.
-
-For a Class 4 substance at a mass flow of 2500 g/h or more
-
-250 mg/m3
-
-23
-
-814.318.142.1
 
 62
 
-Protection of the Ecological Balance
+814.318.142.1
+
+For a Class 2 substance
+at a mass flow of 50 g/h or more
+
+5 mg/m3
+
+For a Class 3 substance
+at a mass flow of 300 g/h or more
+
+30 mg/m3
+
+For a Class 4 substance
+at a mass flow of 2500 g/h or more
+
+250 mg/m3
 
 Table of inorganic substances in gaseous or vaporous form
 
@@ -1801,19 +1819,27 @@ Limit values
 the following values:
 a.
 
-Class 1 substances at a mass flow of 0.1 kg/h or more:
+Class 1 substances
+at a mass flow of 0.1 kg/h or more
 
 20 mg/m3
 
-b.
+25
 
-Class 2 substances at a mass flow of 2.0 kg/h or more:
+814.318.142.1
+
+b.
+c.
+
+Protection of the Ecological Balance
+
+Class 2 substances
+at a mass flow of 2.0 kg/h or more
 
 100 mg/m3
 
-c.
-
-Class 3 substances at a mass flow of 3.0 kg/h or more:
+Class 3 substances
+at a mass flow of 3.0 kg/h or more
 
 150 mg/m3
 
@@ -1827,21 +1853,13 @@ value applies to the sum of these substances.
 
 es at a total mass flow of 3.0 kg/h or more must not exceed the limit value of 150
 mg/m3, in addition to the requirements specified in paragraphs 1 and 2.
-
-24
-
-814.318.142.1
-
-Air Pollution Control Ordinance
-
 5 Emissions of substances for which there is good cause to believe that they are
 
-carcinogenic60 and which are not listed as Class 1 substances in the Table under
+carcinogenic66 and which are not listed as Class 1 substances in the Table under
 Number 72 must be controlled in accordance with paragraph 1 letter a.
-6 Emissions
+6 Emissions of substances which are classified as ozone depleting substances in
 
-of substances which are classified as ozone depleting substances in
-Annex 1.4 of the Ordinance of 18 May 2005 on Chemical Risk Reduction61, but
+Annex 1.4 of the Ordinance of 18 May 200567 on Chemical Risk Reduction, but
 which are not listed as Class 1 substances in the Table under Number 72, must be
 controlled in accordance with paragraph 1 letter a. This is without prejudice to the
 provisions of Number 8.
@@ -1863,17 +1881,13 @@ C2H4O
 
 Acetic acid
 
-C2H4O2
+C2H4O24
 
 2
 
 C3H6O
 
 3
-
-C3H4O2
-
-1
 
 Acetic acid butyl ester (see Butyl acetate)
 Acetic acid ethyl ester (see Ethyl acetate)
@@ -1882,7 +1896,31 @@ Acetic acid vinyl ester (see Vinyl acetate)
 Acetic ester (see Ethyl acetate)
 Acetone
 Acrolein (see 2-Propenal)
+66
+
+67
+
+26
+
+Substances for which there is good cause to believe that they are carcinogenic means in
+particular those substances contained in Section III of the «List of MAK and BAT Values» (Maximum Concentrations and Biological Tolerance Values at the Workplace) issued by the German Research Foundation (DFG). Available from: VCH Verlags-AG,
+Postfach, CH-4020 Basel.
+SR 814.81
+
+814.318.142.1
+
+Air Pollution Control Ordinance
+
+Substance
+
+Molecular formula Class
+
 Acrylic acid
+
+C3H4O2
+
+1
+
 Acrylic acid ethyl ester (see Ethyl acrylate)
 Acrylic acid methyl ester (see Methyl acrylate)
 Alkanes, except methane
@@ -1900,9 +1938,6 @@ Alkyl alcohols
 Alkyl lead compounds
 
 1
-
-Aniline
-
 C6H7N
 
 1
@@ -1911,28 +1946,6 @@ C12H10
 
 1
 
-Benzoic acid methyl ester (see Methyl benzoate)
-Biphenyl
-60
-
-61
-
-Substances for which there is good cause to believe that they are carcinogenic means in
-particular those substances contained in Section III of the “List of MAK and BAT Values” (Maximum Concentrations and Biological Tolerance Values at the Workplace) issued by the German Research Foundation (DFG). Available from: VCH Verlags-AG,
-Postfach, CH-4020 Basel.
-SR 814.81
-
-25
-
-814.318.142.1
-
-Protection of the Ecological Balance
-
-Substance
-
-Molecular formula Class
-
-Bis(2-ethylhexyl)phthalate (see Di(2-ethylhexyl)phthalate)
 Bromomethane
 
 CH3Br
@@ -1968,6 +1981,11 @@ Carbon disulphide
 CS2
 
 2
+
+Aniline
+Benzoic acid methyl ester (see Methyl benzoate)
+Biphenyl
+Bis(2-ethylhexyl)phthalate (see Di(2-ethylhexyl)phthalate)
 
 Butyl glycol (see 2-Butoxyethanol)
 
@@ -2029,6 +2047,16 @@ Chloroform (see Trichloromethane)
 Cumene (see Isopropylbenzene)
 Cyclohexanone
 Diacetone alcohol (see 4-Hydroxy-4-methyl-2-pentanone)
+27
+
+814.318.142.1
+
+Protection of the Ecological Balance
+
+Substance
+
+Molecular formula Class
+
 Dibutyl ether
 
 C8H18O
@@ -2071,29 +2099,17 @@ C6H4Cl2O
 
 1
 
-Diethylamine
-
 C4H11N
 
 1
 
+Diethanolamine (see 2,2'-Iminodiethanol)
+Diethylamine
 Diethyl ether
 
 C4H10O
 
 3
-
-Diethanolamine (see 2,2'-Iminodiethanol)
-
-26
-
-814.318.142.1
-
-Air Pollution Control Ordinance
-
-Substance
-
-Molecular formula Class
 
 Di(2-ethylhexyl)phthalate
 
@@ -2186,6 +2202,16 @@ Ethylene glycol
 Ethylene glycol monobutyl ether (see 2-Butoxyethanol)
 Ethylene glycol monoethyl ether (see 2-Ethoxyethanol)
 Ethylene glycol monomethyl ether (see 2-Methoxyethanol)
+28
+
+814.318.142.1
+
+Air Pollution Control Ordinance
+
+Substance
+
+Molecular formula Class
+
 Ethyl glycol (see 2-Ethoxyethanol)
 Ethyl methyl ketone (see 2-Butanone)
 Formaldehyde
@@ -2214,16 +2240,6 @@ Formic acid methyl ester (see Methyl formate)
 Furfural (see 2-Furaldehyde)
 Furfuryl alcohol
 Glycol (see Ethylene glycol)
-27
-
-814.318.142.1
-
-Protection of the Ecological Balance
-
-Substance
-
-Molecular formula Class
-
 Halons, bromofluorocarbons, fully halogenated, with up to 3 C
 atoms
 
@@ -2299,6 +2315,28 @@ C7H12O
 
 2
 
+Mercaptans (see Thiols)
+Methacrylic acid methyl ester (see Methyl methacrylate)
+Methanol (see Alkyl alcohols)
+2-Methoxyethanol
+
+Methyl chloride (see Chloromethane)
+Methyl chloroform (see 1,1,1,-Trichloroethane)
+Methylcyclohexanone
+Methylene chloride (see Dichloromethane)
+Methyl ethyl ketone (see 2-Butanone)
+29
+
+814.318.142.1
+
+Protection of the Ecological Balance
+
+Substance
+
+Molecular formula Class
+
+Methyl formate
+
 C2H4O2
 
 2
@@ -2315,17 +2353,6 @@ C6H12O
 
 3
 
-Mercaptans (see Thiols)
-Methacrylic acid methyl ester (see Methyl methacrylate)
-Methanol (see Alkyl alcohols)
-2-Methoxyethanol
-
-Methyl chloride (see Chloromethane)
-Methyl chloroform (see 1,1,1,-Trichloroethane)
-Methylcyclohexanone
-Methylene chloride (see Dichloromethane)
-Methyl ethyl ketone (see 2-Butanone)
-Methyl formate
 Methyl glycol (see 2-Methoxyethanol)
 Methyl isobutyl ketone (see 4-Methyl-2-pentanone)
 
@@ -2358,16 +2385,6 @@ Nitrocresols
 C7H7NO3
 
 1
-
-28
-
-814.318.142.1
-
-Air Pollution Control Ordinance
-
-Substance
-
-Molecular formula Class
 
 Nitrophenols
 
@@ -2464,9 +2481,23 @@ Thiols
 Thioether
 
 1
+
+Toluene
+Toluene diisocyanate (see 4-Methyl-m-phenylene diisocyanate)
+Tolylene-2,4-diisocyanate (see 4-Methyl-m-phenylene diisocyanate)
+30
+
 C7H8
 
 2
+
+814.318.142.1
+
+Air Pollution Control Ordinance
+
+Substance
+
+Molecular formula Class
 
 1,1,1-Trichloroethane
 
@@ -2477,16 +2508,6 @@ C2H3Cl3
 1,1,2-Trichloroethane
 
 C2H3Cl3
-
-1
-
-Toluene
-Toluene diisocyanate (see 4-Methyl-m-phenylene diisocyanate)
-Tolylene-2,4-diisocyanate (see 4-Methyl-m-phenylene diisocyanate)
-
-Trichloroethylene
-
-C2HCl3
 
 1
 
@@ -2520,24 +2541,11 @@ C4H6O2
 
 1
 
+Xylenols, except 2,4-xylenol
+
 C8H10O
 
 1
-
-Wood dust, respirable (except beech and oak wood dust)
-Xylenols, except 2,4-xylenol
-
-1
-
-29
-
-814.318.142.1
-
-Protection of the Ecological Balance
-
-Substance
-
-Molecular formula Class
 
 2,4-Xylenol
 
@@ -2551,14 +2559,18 @@ C8H10
 
 2
 
+Wood dust, respirable (except beech and oak wood dust)
+
 8
 81
+
+1
 
 Carcinogens
 Definition
 
 Carcinogens means those substances which are designated as carcinogenic (C) in the
-list of limit values for exposure at the workplace62 published by the Swiss Accident
+list of limit values for exposure at the workplace68 published by the Swiss Accident
 Insurance Fund (SUVA).
 
 82
@@ -2569,31 +2581,41 @@ Limitation of emissions
 
 limited as far as is technically and operationally feasible and economically acceptable.
 2 Emissions of the carcinogens listed in Number 83 shall be limited at least to such
+
 an extent that emission concentrations do not exceed the following values:
-
 a.
+b.
+c.
 
-Class 1 substances at a mass flow of 0.5 g/h or more
+Class 1 substances
+at a mass flow of 0.5 g/h or more
 
 0.1 mg/m3
 
-b.
-
-Class 2 substances at a mass flow of 5 g/h or more
+Class 2 substances
+at a mass flow of 5 g/h or more
 
 1 mg/m3
 
-c.
-
-Class 3 substances at a mass flow of 25 g/h or more
+Class 3 substances
+at a mass flow of 25 g/h or more
 
 5 mg/m3
 
 3 If the exhaust gas contains several substances belonging to the same class, the
 
 limitation requirements specified in paragraph 2 apply to the sum of these substances.
+68
+
+List of limit values for exposure at the workplace, available from: Schweizerische Unfallversicherungsanstalt SUVA, Postfach, 6002 Luzern.
+
+31
+
+814.318.142.1
 
 83
+
+Protection of the Ecological Balance
 
 Table of carcinogens
 
@@ -2626,20 +2648,6 @@ Asbestos (chrysotile, crocidolite, amosite, anthophyllite, actinolite, tremolite
 Beech wood dust, respirable
 
 3
-
-62
-
-30
-
-Liste der arbeitshygienischen Grenzwerte, obtainable from: Schweizerische Unfallversicherungsanstalt SUVA, Postfach, 6002 Luzern.
-
-814.318.142.1
-
-Air Pollution Control Ordinance
-
-Substance
-
-Molecular formula Class
 
 Benzene
 
@@ -2674,13 +2682,10 @@ Cadmium and its compounds cadmium chloride, cadmium
 oxide, cadmium sulphate, cadmium sulphide, and other bioavailable compounds (in respirable form), expressed as Cd
 
 Cd
-1
 
 2-Chloro-1,3-butadiene
 
 C4H5Cl
-
-3
 
 1-Chloro-2,3-epoxypropane
 
@@ -2694,8 +2699,12 @@ C7H7Cl
 
 3
 
+1
+
 -Chlorotoluenes; mixtures of -chlorotoluene, ,
 -dichlorotoluene, , , -trichlorotoluene and benzyl chloride
+
+3
 
 3
 
@@ -2709,9 +2718,6 @@ Cobalt (in the form of respirable dusts or aerosols of cobalt
 metal and poorly soluble cobalt salts), expressed as Co
 
 Co
-
-2
-2
 
 Dibenzo(a,h)anthracene
 
@@ -2731,6 +2737,9 @@ C6H4Cl2
 
 3
 
+2
+2
+
 3,3’-Dichlorobenzidine
 
 C12H10N2Cl2 2
@@ -2739,16 +2748,25 @@ C12H10N2Cl2 2
 
 C2H4Cl2
 
-Diesel soot
-
 3
-3
-
-Diethyl sulphate
 
 C4H10O4S
 
 2
+
+Diesel soot
+Diethyl sulphate
+32
+
+3
+
+814.318.142.1
+
+Air Pollution Control Ordinance
+
+Substance
+
+Molecular formula Class
 
 Dimethyl sulphate
 
@@ -2772,6 +2790,9 @@ C2H4O
 
 3
 
+Epichlorohydrin (see 1-Chloro-2,3-epoxypropane)
+1,2-Epoxypropane
+
 Hydrazine
 
 H4N2
@@ -2784,19 +2805,6 @@ C10H9N
 
 1
 
-Epichlorohydrin (see 1-Chloro-2,3-epoxypropane)
-1,2-Epoxypropane
-
-31
-
-814.318.142.1
-
-Protection of the Ecological Balance
-
-Substance
-
-Molecular formula Class
-
 Nickel (in the form of respirable dusts or aerosols of nickel
 metal, nickel sulphide and sulphide ores, nickel oxide and
 nickel carbonate, nickel tetracarbonyl), expressed as Ni
@@ -2807,16 +2815,17 @@ Ni
 
 C7H7NO2
 
-2
-
-Oak wood dust, respirable
-
-3
 3
 
 o-Toluidine
 
 C7H9N
+
+3
+
+Trichlorethylene
+
+C2HCl3
 
 3
 
@@ -2832,12 +2841,19 @@ C6H9NO
 
 3
 
-32
+2
 
-Air Pollution Control Ordinance
+Oak wood dust, respirable
+
+3
+
+33
 
 814.318.142.1
-Annex 263
+
+Protection of the Ecological Balance
+
+Annex 269
 (Art. 3 para. 2 let. a)
 
 Additional or different emission limitation requirements for
@@ -2928,6 +2944,21 @@ Cupolas
 
 Aluminium smelters
 
+69
+
+34
+
+Revised by No II of the Ordinance of 20 Nov. 1991 (AS 1992 124), 15 Dec. 1997 (AS
+1998 223) Annex 2 No 5 of the Ordinance of 23 June 1999 on Plant Protection Products,
+(AS 1999 2045), No II of the Ordinance of 30 Apr. 2003 (AS 2003 1345), Annex 3 No II
+5 of the Ordinance of 22 June 2005 on Movements of Waste (AS 2005 4199), No II of the
+Ordinance of 4 July 2007 (AS 2007 3875), of the Ordinance of 18 June 2010 (AS 2010
+2965), of 14 Oct. 2015 (AS 2015 4171), Annex 6 No 7 of the Waste Ordinance of
+4 Dec. 2015 (AS 2015 5699) and No I of the Ordinance of 3 March 2017, in force since
+1 Apr. 2017 (AS 2017 715).
+
+Air Pollution Control Ordinance
+
 44
 
 Installations for refining non-ferrous metals
@@ -2940,21 +2971,13 @@ Galvanising installations
 
 Installations for the production of lead-acid batteries
 
-63
-
-Corrected in accordance with No II of the Ordinance of 20 Nov. 1991 (AS 1992 124),
-15 Dec. 1997 (AS 1998 223) and in accordance with Annex 2 No 5 of the Ordinance on
-phytosanitary products of 23 June 1999, in force since 1 August 1999 (SR 916.161).
-
-33
-
-814.318.142.1
-
-Protection of the Ecological Balance
-
 47
 
 Heating furnaces and heat treatment furnaces
+
+48
+
+Electric steel plants
 
 5
 
@@ -2991,6 +3014,8 @@ Coating and printing
 61
 
 Installations for coating and printing with organic substances
+
+814.318.142.1
 
 7
 
@@ -3049,35 +3074,35 @@ Surface treatment installations
 
 Construction sites
 
+35
+
+814.318.142.1
+
 1
 11
 111
+
+Protection of the Ecological Balance
 
 Non-metallic mineral products
 Cement and lime kilns
 Fuels and waste
 
 1 Number 81 does not apply to cement kilns.
-2 Waste may only be used or treated in cement kilns if the waste type, amount and
+2 Waste may only be used in cement kilns if it is suitable for this purpose in accord-
 
-composition make it suitable for this purpose. The FOEN shall issue guidelines.
+ance with Article 24 of the Waste Ordinance of 4 December 201570.
 
-34
+111bis Reference value
+Emission limit values are based on an exhaust gas oxygen content of 10 % (% vol).
 
-Air Pollution Control Ordinance
-
-111bis 64
 112
-
-814.318.142.1
-
-…
 
 Nitrogen oxides
 
 Emissions of nitrogen oxides (nitrogen monoxide and nitrogen dioxide), expressed
 as nitrogen dioxide, shall be limited as far as is technically and operationally feasible
-and economically acceptable, but at least to 800 mg/m3.
+and economically acceptable, but at least to 500 mg/m3.
 
 113
 
@@ -3086,12 +3111,85 @@ Sulphur oxides
 Emissions of sulphur oxides, expressed as sulphur dioxide, must not exceed
 500 mg/m3.
 
-11465 …
-11566 …
-11667 …
-11768 …
-11869 …
-11970 …
+114
+
+Gaseous organic substances
+
+1 The emission limits in Annex 1 Number 7 do not apply.
+2 Emissions of gaseous organic substances are expressed as total carbon and must
+
+not exceed 80 mg/m3.
+
+115
+
+Dust
+
+Dust emissions must not exceed 20 mg/m3.
+
+116
+
+Mercury and cadmium
+
+Emissions of mercury and cadmium and compounds, expressed as metals, must not
+exceed 0.05 mg/m3 in either case.
+
+70
+
+36
+
+SR 814.600
+
+Air Pollution Control Ordinance
+
+117
+
+814.318.142.1
+
+Lead and zinc
+
+Emissions of lead and zinc and compounds, expressed as metals, must not exceed 1
+mg/m3 in total.
+
+118
+
+Dioxins and furans
+
+Emissions of polychlorinated dibenzo-p-dioxins (dioxins) and dibenzofurans (furans) expressed as the sum of the toxicity equivalents in accordance with EN 1948171 must not exceed 0.1 ng/m3.
+
+119
+
+Monitoring
+
+1 The exhaust gas content of the following must be continuously measured and
+
+recorded:
+a.
+
+nitrogen oxides;
+
+b.
+
+sulphur oxides;
+
+c.
+
+gaseous organic substances;
+
+d.
+
+dust.
+
+2 Any person who uses wastes containing organic compounds as a raw material in
+
+the production of cement must in addition to paragraph 1:
+a.
+
+continuously measure and record the benzene content in the exhaust gas;
+
+b.
+
+check each year in particular whether the emission limit values for benzo(a)pyrene and dibenzo(a,h)anthracene are being met.
+
 12
 121
 
@@ -3100,40 +3198,30 @@ Reference value
 
 Emission limit values are based on an exhaust gas oxygen content of 18 % (v/v).
 
-64
-65
-66
-67
-68
-69
-70
-
-Not yet translated.
-Not yet translated.
-Not yet translated.
-Not yet translated.
-Not yet translated.
-Not yet translated.
-Not yet translated.
-
-35
-
-814.318.142.1
-
 122
-
-Protection of the Ecological Balance
 
 Fluorine compounds
 
 1 The emission limitation requirements specified for fluorine compounds in Annex 1
 
 Numbers 5 and 6 do not apply.
-2 Emissions of fluorine compounds, expressed as hydrogen fluoride, must not exceed
+2 Emissions of fluorine compounds, expressed as hydrogen fluoride, must not ex-
 
-250 g/h.
+ceed 250 g/h.
+
+71
+
+This standard May be viewed free of charge at the Federal Office for the Environment,
+Worblentalstr. 68, 3063 Ittigen, or obtained for a fee from the Swiss Association for
+Standardization, Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+
+37
+
+814.318.142.1
 
 123
+
+Protection of the Ecological Balance
 
 Nitrogen oxides
 
@@ -3187,22 +3275,17 @@ for flame-heated pot furnaces:
 
 Nitrogen oxides
 
-1 The
+1 The emission limitation requirement specified for nitrogen oxides in Annex 1
 
-emission limitation requirement specified for nitrogen oxides in Annex 1
 Number 6 does not apply.
-
 2 Emissions of nitrogen oxides (nitrogen monoxide and nitrogen dioxide), expressed
 
 as nitrogen dioxide, shall be limited as far as is technically and operationally feasible
-36
-
-Air Pollution Control Ordinance
-
-814.318.142.1
-
 and economically acceptable, but at least so that they do not exceed the following
 limit values:
+
+38
+
 a.
 
 container glass:
@@ -3215,14 +3298,13 @@ other glass:
 
 6.5 kg per tonne of glass produced
 
+814.318.142.1
+
+Air Pollution Control Ordinance
+
 134
 
-Dust
-
-1 The emission limitation requirement specified for total dust in Annex 1 Number 41
-
-does not apply.
-2 Dust emissions must not exceed a total of 0.4 kg per tonne of glass produced.
+…
 
 135
 
@@ -3252,14 +3334,12 @@ dioxide, sulphur trioxide, sulphuric acid and oleum.
 
 Sulphur dioxide
 
-1 The
+1 The emission limitation requirement specified for sulphur dioxide in Annex 1
 
-emission limitation requirement specified for sulphur dioxide in Annex 1
 Number 6 does not apply.
+2 Emissions of sulphur dioxide must not exceed 2.6 kg per tonne of 100 % sulphuric
 
-2 Emissions of sulphur dioxide must not exceed 2.6 kg per tonne of 100 per cent
-
-sulphuric acid.
+acid.
 
 213
 
@@ -3267,14 +3347,8 @@ Sulphur trioxide
 
 Emissions of sulphur trioxide must not exceed 60 mg/m3 under constant gas conditions, and 120 mg/m3 in all other cases.
 
-37
-
-814.318.142.1
-
 22
 221
-
-Protection of the Ecological Balance
 
 Installations using the Claus process
 Sulphur
@@ -3297,7 +3371,13 @@ more than 50 t/day
 
 0.5
 
+39
+
+814.318.142.1
+
 222
+
+Protection of the Ecological Balance
 
 Hydrogen sulphide
 
@@ -3311,9 +3391,7 @@ Installations for the production of chlorine
 Chlorine
 
 1 Emissions of chlorine must not exceed 3 mg/m3.
-2 In the case of installations for the production of chlorine with complete liquefac-
-
-tion, emissions of chlorine must not exceed 6 mg/m3.
+2 In the case of installations for the production of chlorine with complete liquefaction, emissions of chlorine must not exceed 6 mg/m3.
 
 232
 
@@ -3334,23 +3412,15 @@ chloride in Annex 1 apply irrespective of the mass flows specified therein.
 
 25
 
-38
-
 …
-
-Air Pollution Control Ordinance
 
 26
 
-814.318.142.1
-
 Production and packaging of plant protection products
 
-1 Anyone
+1 Any person who produces or packages plant protection products must inform the
 
-who produces or packages plant protection products must inform the
 cantonal environmental protection agency.
-
 2 The authorities shall specify preventive emission limitation requirements for total
 
 dust in accordance with Article 4; Annex 1 Number 41 does not apply.
@@ -3361,8 +3431,14 @@ Installations for the production of carbon black
 
 Particulate emissions must not exceed a total of 20 mg/m3.
 
+40
+
+Air Pollution Control Ordinance
+
 28
 281
+
+814.318.142.1
 
 Installations for the production of carbon or electrographite by
 means of heating
@@ -3404,18 +3480,11 @@ which use tar-based impregnation agents must not exceed 50 mg/m3.
 
 Relation to Number 81
 
-The provisions of Number 81 are additionally applicable for installations in which
-products are treated by direct contact with furnace flue gases.
-
-39
-
-814.318.142.1
+The provisions of Number 81 also apply to installations in which products are treated by direct contact with furnace flue gases.
 
 3
 31
 311
-
-Protection of the Ecological Balance
 
 Mineral oil industry
 Refineries
@@ -3424,6 +3493,12 @@ Definition and scope
 The provisions of this Number apply to installations for the distillation or refining of
 mineral oil and mineral oil products and to other installations for the production of
 hydrocarbons.
+
+41
+
+814.318.142.1
+
+Protection of the Ecological Balance
 
 312 Refinery furnaces
 312.1 Reference values
@@ -3459,26 +3534,19 @@ Storage
 
 connected to the refinery gas line or equivalent measures shall be provided for the
 storage of crude oils and refining products which have a vapour pressure of more
-than 13 mbar at a temperature of 20°C. Floating-roof tanks shall be equipped with
+than 13 mbar at a temperature of 20 °C. Floating-roof tanks shall be equipped with
 effective seals.
 2 Fixed-roof tanks shall be equipped with forced ventilation, and the gases arising
 
 shall be fed to a gas collection or afterburning system if:
-
-40
-
 a.
 
 liquids are stored which, under storage conditions, may emit Class 1 substances as specified in Annex 1 Number 7 or substances specified in Annex
-1 Number 8, and
+1 Number 8; and
 
 b.
 
 the expected emissions exceed the mass flows specified in Annex 1.
-
-814.318.142.1
-
-Air Pollution Control Ordinance
 
 314
 
@@ -3488,6 +3556,9 @@ Other emission sources
 
 system. They shall be reused, fed to a gas purification or afterburning system, or
 burnt off. This provision applies in particular to:
+
+42
+
 a.
 
 pressure relief and blowdown systems;
@@ -3500,6 +3571,10 @@ c.
 
 regeneration of catalysts;
 
+Air Pollution Control Ordinance
+
+814.318.142.1
+
 d.
 
 inspection and cleaning activities;
@@ -3511,7 +3586,7 @@ start-up and shut-down processes;
 f.
 
 transfer of raw materials, intermediate products and finished products which
-have a vapour pressure of more than 13 mbar at a temperature of 20°C.
+have a vapour pressure of more than 13 mbar at a temperature of 20 °C.
 
 2 Emergency and fire relief systems are not required to be connected to a gas collec-
 
@@ -3526,13 +3601,11 @@ Hydrogen sulphide
 cessed if they simultaneously meet the following conditions:
 a.
 
-volume content of hydrogen sulphide: more than 0.4 per cent
+volume content of hydrogen sulphide more than 0.4 %
 
 b.
 
-mass flow of hydrogen sulphide:
-
-more than 2 t/day
+mass flow of hydrogen sulphide more than 2 t/day
 
 2 Emissions of hydrogen sulphide in gases which are not further processed must not
 
@@ -3554,15 +3627,9 @@ Large storage tank installations
 Definition and scope
 
 The provisions of this Number apply to large storage tank installations with a capacity of more than 500 m3 per tank which are intended for the storage of products
-with a vapour pressure of more than 1 mbar at a temperature of 20°C.
-
-41
-
-814.318.142.1
+with a vapour pressure of more than 1 mbar at a temperature of 20 °C.
 
 322
-
-Protection of the Ecological Balance
 
 Storage
 
@@ -3577,6 +3644,13 @@ Installations for transshipment of petrol
 1 The filling of road tankers, tank wagons or similar transport containers with auto-
 
 motive or aviation petrol must be carried out using bottom loading or other equivalent measures to reduce emissions.
+
+43
+
+814.318.142.1
+
+Protection of the Ecological Balance
+
 2 The emission limitation requirements specified in Annex 1 Numbers 7 and 8 do not
 
 apply to petrol stations.
@@ -3590,9 +3664,10 @@ vapour recovery system and connected equipment shall not have any openings to th
 
 b.
 
-when vehicles with standardised fuel tank filler pipes71 are filled, no more
-than 10 per cent of the organic substances contained in the displaced air shall
-be emitted; this requirement shall be deemed to be met if results to this effect are available from an official measurement agency and if the vapour recovery system is properly installed and operated.
+when vehicles with standardised fuel tank filler pipes72 are filled, no more
+than 10 % of the organic substances contained in the displaced air shall be
+emitted; this requirement shall be deemed to be met if results to this effect
+are available from an official measurement agency and if the vapour recovery system is properly installed and operated.
 
 4 The provisions of paragraph 3 letter b do not apply when low-volume dispensing
 
@@ -3612,19 +3687,7 @@ Emissions of amines arising during core making must not exceed 5 mg/m3.
 
 Relation to Number 81
 
-The provisions of Number 81 are additionally applicable for installations in which
-products are treated by direct contact with furnace flue gases.
-
-71
-
-42
-
-US Norm SAE J1140. Source: SAE European Office, 27-29 Knowl Piece, Wilbury Way,
-Hitchin, Herts SG4 OSX, England.
-
-814.318.142.1
-
-Air Pollution Control Ordinance
+The provisions of Number 81 also apply to installations in which products are treated by direct contact with furnace flue gases.
 
 42
 421
@@ -3632,27 +3695,7 @@ Air Pollution Control Ordinance
 Cupolas
 Dust
 
-1 The emission limitation requirement specified for total dust in Annex 1 Number 41
-
-does not apply.
-2 Total dust emissions must not exceed the following limit values per tonne of mol-
-
-ten iron:
-For installations with a melting rate of
-
-Limit values
-
-less than 4 t/h
-
-150 g/t
-
-4–8 t/h
-
-120 g/t
-
-more than 4–8 t/h
-
-90 g/t
+Total dust emissions must not exceed 20 mg/m3.
 
 422
 
@@ -3661,11 +3704,24 @@ Carbon monoxide
 Emissions of carbon monoxide in exhaust gas must not exceed 1000 mg/m3 for
 hot-blast furnaces with a recuperative heat exchanger.
 
+72
+
+44
+
+ISO 13331
+This standard May be viewed free of charge at the Federal Office for the Environment,
+Worblentalstr. 68, 3063 Ittigen, or obtained for a fee from the Swiss Association for
+Standardization, Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+
+Air Pollution Control Ordinance
+
 423
+
+814.318.142.1
 
 Relation to Number 81
 
-The provisions of Number 81 are applicable.
+The provisions of Number 81 apply.
 
 43
 431
@@ -3676,9 +3732,9 @@ Fluorine compounds
 1 The emission limitation requirements specified for fluorine compounds in Annex 1
 
 Numbers 5 and 6 do not apply.
-2 Emissions of fluorine compounds, expressed as hydrogen fluoride, must not exceed
+2 Emissions of fluorine compounds, expressed as hydrogen fluoride, must not ex-
 
-a total of 700 g per tonne of aluminium produced.
+ceed a total of 700 g per tonne of aluminium produced.
 3 Emissions of gaseous fluorine compounds, expressed as hydrogen fluoride, must
 
 not exceed 250 g per tonne of aluminium produced.
@@ -3690,14 +3746,8 @@ Assessment of emissions
 For comparison with the emission limit values, the measured emissions shall be
 averaged over an operating period of one month.
 
-43
-
-814.318.142.1
-
 44
 441
-
-Protection of the Ecological Balance
 
 Installations for refining non-ferrous metals
 Organic substances
@@ -3713,8 +3763,7 @@ of organic substances, expressed as total carbon, must not exceed
 
 Relation to Number 81
 
-The provisions of Number 81 are additionally applicable for installations in which
-products are treated by direct contact with furnace flue gases.
+The provisions of Number 81 also apply to installations in which products are treated by direct contact with furnace flue gases.
 
 45
 451
@@ -3731,9 +3780,15 @@ Additional provisions for hot-dip galvanising installations
 1 The emission limit values are based on an exhaust air volume of 3000 m3 per
 
 square metre of zinc bath surface area per hour.
-2 At least 80 per cent of emissions from the zinc bath shall be captured by enclo-
+2 At least 80 % of emissions from the zinc bath shall be captured by enclosures,
 
-sures, hoods, lip extraction systems or similar measures.
+hoods, lip extraction systems or similar measures.
+45
+
+814.318.142.1
+
+Protection of the Ecological Balance
+
 3 Emissions are only to be measured during dipping. Each dipping period begins
 
 with the first and ends with the last contact of the material to be galvanised with the
@@ -3757,22 +3812,13 @@ Sulphuric acid vapours
 1 Sulphuric acid vapours generated during plate formation shall be captured and fed
 
 into an exhaust gas purification system.
-2 Emissions of sulphuric acid, expressed as H SO , must not exceed 1 mg/m3.
-2
-4
-
-44
-
-Air Pollution Control Ordinance
+2 Emissions of sulphuric acid, expressed as H2SO4, must not exceed 1 mg/m3.
 
 463
 
-814.318.142.1
-
 Relation to Number 81
 
-The provisions of Number 81 are additionally applicable for installations in which
-products are treated by direct contact with furnace flue gases.
+The provisions of Number 81 also apply to installations in which products are treated by direct contact with furnace flue gases.
 
 47
 471
@@ -3796,23 +3842,19 @@ Nitrogen oxides
 
 Emissions of nitrogen oxides, expressed as nitrogen dioxide, must not exceed the
 limit values specified in the following diagram.
+
 Diagram:
+46
 
-45
-
-814.318.142.1
-
-Protection of the Ecological Balance
-
-Mass concentration of NOx (expressed as NO2)
-Air preheating [°C]
+Air Pollution Control Ordinance
 
 474
 
+814.318.142.1
+
 Measurements
 
-Emissions shall be measured at not less than 80 per cent of the rated load and at the
-highest operating temperature in each case.
+Emissions shall be measured at not less than 80 % of the rated load and at the highest operating temperature in each case.
 
 475
 
@@ -3820,10 +3862,35 @@ Relation to Number 81
 
 The provisions of Number 81 apply.
 
-4872 …
-48173 …
-48274 …
-48375 …
+48
+481
+
+Electric steel plants
+Scope
+
+The provisions of this number apply to installations for electric steel production,
+including continuous casting with a melting capacity of more than 2.5 tonnes of steel
+per hour.
+
+47
+
+814.318.142.1
+
+482
+
+Protection of the Ecological Balance
+
+Dust
+
+Dust emissions must not exceed a total of 5 mg/m3.
+
+483
+
+Dioxins and furans
+
+The emissions of polychlorinated dibenzo-p-dioxins (dioxins) and dibenzofurans
+(furans) produced in electric arc furnaces expressed as the sum of the toxicity equivalents in accordance with EN 1948-173, must not exceed 0.1 ng/m3.
+
 5
 51
 511
@@ -3842,32 +3909,14 @@ Minimum distance
 When installations are constructed, the minimum distances from residential areas
 required in accordance with the recognised rules of stock rearing shall be observed.
 These include, in particular, the recommendations of the Swiss Federal Research
-Station for Farm Management and Agricultural Engineering.76
-
-72
-73
-74
-75
-76
-
-46
-
-Not yet translated.
-Not yet translated.
-Not yet translated.
-Not yet translated.
-Obtainable from: Forschungsanstalt Agroscope Reckenholz-Tänikon (ART), 8356 Ettenhausen.
-
-814.318.142.1
-
-Air Pollution Control Ordinance
+Station for Farm Management and Agricultural Engineering.74
 
 513
 
 Ventilation systems
 
 Ventilation systems must comply with the recognised rules of ventilation engineering. These include, in particular, the recommendations given in the Swiss Standard
-on Climatisation of Animal Houses.77
+on Climatisation of Animal Houses.75
 
 52
 521
@@ -3877,6 +3926,24 @@ Scope
 
 The provisions of this Number apply to installations for smoking meat, sausages and
 fish.
+
+73
+
+74
+75
+
+48
+
+This standard May be viewed free of charge at the Federal Office for the Environment,
+Worblentalstr. 68, 3063 Ittigen, or obtained for a fee from the Swiss Association for
+Standardization, Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+Available from: Forschungsanstalt Agroscope Reckenholz-Tänikon (ART), 8356 Ettenhausen.
+Available from: Institute of Plant, Animal and Agroecosystem Sciences, Universitätstr.2,
+CH-8092 Zürich, Switzerland.
+
+814.318.142.1
+
+Air Pollution Control Ordinance
 
 522
 
@@ -3893,33 +3960,31 @@ Organic substances
 
 exceed the following limit values:
 a.
-
-For hot smoking at a mass flow of 50 g/h or more:
-
-50 mg/m3
-
 b.
-
-For cold smoking at a mass flow of 50 g/h to 300 g/h:
-
-120 mg/m3
-
 c.
-
-For cold smoking at a mass flow of over 300 g/h:
-
-50 mg/m3
 
 53
 531
+
+For hot smoking
+at a mass flow of 50 g/h or more
+
+50 mg/m3
+
+For cold smoking
+at a mass flow of 50 g/h to 300 g/h
+
+120 mg/m3
+
+For cold smoking
+at a mass flow of over 300 g/h
+
+50 mg/m3
 
 Installations for rendering and for dung drying
 Definition and scope
 
 The provisions of this Number apply to:
-
-77
-
 a.
 
 rendering installations.
@@ -3941,16 +4006,7 @@ e.
 
 installations for dung drying.
 
-Obtainable from: Institute of Plant, Animal and Agroecosystem Sciences
-Universitätstr.2, , CH-8092 Zürich, Switzerland.
-
-47
-
-814.318.142.1
-
 532
-
-Protection of the Ecological Balance
 
 Structural and operational requirements
 
@@ -3966,11 +4022,16 @@ cation system.
 
 Relation to Number 81
 
-The provisions of Number 81 are additionally applicable for installations in which
-products are treated by direct contact with furnace flue gases.
+The provisions of Number 81 also apply to installations in which products are treated by direct contact with furnace flue gases.
+
+49
+
+814.318.142.1
 
 54
 541
+
+Protection of the Ecological Balance
 
 Installations for drying green fodder
 Scope
@@ -3989,8 +4050,7 @@ economically acceptable, but at least to 150 mg/m3.
 
 Relation to Number 81
 
-The provisions of Number 81 are additionally applicable for installations in which
-products are treated by direct contact with furnace flue gases.
+The provisions of Number 81 also apply to installations in which products are treated by direct contact with furnace flue gases.
 
 55
 
@@ -4007,29 +4067,22 @@ Organic substances
 
 carbon. In the case of installations with a roasting capacity of more than 100 kg of
 raw product per hour, they must not exceed the following limit values:
-
-48
-
 a.
 
 For installations with a roasting capacity of up to 750 kg/h:
-
-150 mg/m3
 
 b.
 
 For installations with a roasting capacity of more than 750 kg/h: 50 mg/m3
 
-814.318.142.1
-
-Air Pollution Control Ordinance
-
 562
+
+150 mg/m3
 
 Relation to Number 81
 
-The provisions of Number 81 are additionally applicable for installations in which
-materials are treated by direct contact with furnace flue gases.
+The provisions of Number 81 also apply to installations in which materials are
+treated by direct contact with furnace flue gases.
 
 6
 61
@@ -4043,8 +4096,14 @@ Scope
 
 a.
 
+50
+
 installations for coating and printing surfaces with organic substances such
 as paints, varnishes or plastics;
+
+814.318.142.1
+
+Air Pollution Control Ordinance
 
 b.
 
@@ -4092,17 +4151,11 @@ Exhaust gases from drying and stoving installations
 
 1 The emission limitation requirements specified in Annex 1 Number 7 do not apply
 
-to drying and stoving installations in which drying or stoving is carried out at temperatures of more than 120°C.
+to drying and stoving installations in which drying or stoving is carried out at temperatures of more than 120 °C.
 2 Emissions of gaseous and vaporous organic substances shall be expressed as total
 
 carbon and at a mass flow of more than 250 g/h they must not exceed the following
 limit values:
-49
-
-814.318.142.1
-
-Protection of the Ecological Balance
-
 a.
 
 For web offset printing installations:
@@ -4119,12 +4172,17 @@ For all other installations:
 
 Relation to Number 81
 
-The provisions of Number 81 are additionally applicable for installations in which
-products are treated by direct contact with furnace flue gases.
+The provisions of Number 81 also apply to installations in which products are treated by direct contact with furnace flue gases.
+
+51
+
+814.318.142.1
 
 7
 71
 711
+
+Protection of the Ecological Balance
 
 Waste
 Installations for incineration of municipal and special waste
@@ -4155,7 +4213,7 @@ office waste, packaging and food waste from the catering industry;
 
 e.
 
-pretreated municipal waste;
+pre-treated municipal waste;
 
 f.
 
@@ -4171,11 +4229,11 @@ waste gases as defined in Annex 5 Number 41 paragraph 2;
 
 i.
 
-waste as defined in Annex 5 Number 3 paragraph 2 letter b.
+waste as defined in Annex 5 Number 31 paragraph 2 letter b.
 
 3 Special waste means waste classified as special waste in the list issued in accord-
 
-ance with Article 2 of the Ordinance of 22 June 200578 on Movements of Waste
+ance with Article 2 of the Ordinance of 22 June 200576 on Movements of Waste
 (OMW).
 
 712
@@ -4183,21 +4241,11 @@ ance with Article 2 of the Ordinance of 22 June 200578 on Movements of Waste
 Relation to Annex 1
 
 1 The emission limitation requirements specified in Annex 1 Number 7 do not apply.
-2 Where emission limitation requirements specified in Annex 1 are applicable, they
+2 Where emission limitation requirements specified in Annex 1 apply, they apply
 
-apply irrespective of the mass flows specified therein.
-
-78
-
-50
-
-SR 814.610
-
-Air Pollution Control Ordinance
+irrespective of the mass flows specified therein.
 
 713
-
-814.318.142.1
 
 Reference value and assessment of emissions
 
@@ -4216,12 +4264,22 @@ liquid waste:
 
 3% (v/v)
 
-c.
-
 Plants for incinerating solid waste alone or together with
 liquid waste or waste gases:
 
 11% (v/v)
+
+c.
+
+76
+
+52
+
+SR 814.610
+
+Air Pollution Control Ordinance
+
+814.318.142.1
 
 2 For the assessment of emissions, the values obtained shall be averaged over an
 
@@ -4295,26 +4353,14 @@ Carbon monoxide:
 
 l.
 
-Dioxins and furans, expressed as the sum of the toxic
-equivalents in accordance with EN 1948-179
-
+Polychloriated dibenzo-p-dioxins (dioxins) and dibenzofurans (furans), expressed as the sum of the toxic equivalents
+in accordance with EN 1948-177
 0.1 ng/m3
 
 c.
 
 g.
 h.
-
-79
-
-This norm can be obtained from: Schweiz. Normen-Vereinigung (SNV), Bürglistrasse 29,
-8400 Winterthur; phone +41 (0)52 224 54 54; www.snv.ch
-
-51
-
-814.318.142.1
-
-Protection of the Ecological Balance
 
 2 For installations with a nitrogen oxide content (nitrogen monoxide and nitrogen
 
@@ -4330,6 +4376,18 @@ authorities may specify a less strict emission limit value for ammonia and ammon
 Monitoring
 
 1 The following shall be continuously measured and recorded:
+
+77
+
+This standard May be viewed free of charge at the Federal Office for the Environment,
+Worblentalstr. 68, 3063 Ittigen, or obtained for a fee from the Swiss Association for
+Standardization, Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+
+53
+
+814.318.142.1
+
+Protection of the Ecological Balance
 
 a.
 
@@ -4379,14 +4437,8 @@ before the waste is incinerated.
 
 both highly toxic and persistent, such as polyhalogenated aromatic hydrocarbons.
 
-52
-
-Air Pollution Control Ordinance
-
 72
 721
-
-814.318.142.1
 
 Installations for incineration of waste wood, paper and similar
 waste
@@ -4396,6 +4448,9 @@ Scope
 
 following types of substances is incinerated or thermally decomposed alone or
 together with wood fuels as specified in Annex 5:
+
+54
+
 a.
 
 waste wood as specified in Annex 5 Number 31 paragraph 2 letter a;
@@ -4408,6 +4463,10 @@ c.
 
 other waste which, when incinerated, gives off emissions similar to those
 produced by the waste listed under letters a and b.
+
+Air Pollution Control Ordinance
+
+814.318.142.1
 
 2 If such waste is incinerated together with waste as specified in Number 711, the
 
@@ -4446,9 +4505,8 @@ Combined emissions of lead and zinc must not exceed 5 mg/m3.
 Organic substances
 
 1 The emission limitation requirements specified in Annex 1 Number 7 do not apply.
-2 Emissions
+2 Emissions of gaseous organic substances, expressed as total carbon, must not
 
-of gaseous organic substances, expressed as total carbon, must not
 exceed 50 mg/m3.
 
 726
@@ -4460,13 +4518,7 @@ Carbon monoxide and nitrogen oxides
 
 sions of nitrogen oxides, expressed as nitrogen dioxide, must not exceed 150 mg/m3.
 
-53
-
-814.318.142.1
-
 727
-
-Protection of the Ecological Balance
 
 Combustion control
 
@@ -4479,8 +4531,14 @@ Prohibition on waste incineration in small installations
 Waste as specified in Number 721 must not be incinerated in installations with a
 rated thermal input of less than 350 kW.
 
+55
+
+814.318.142.1
+
 73
 731
+
+Protection of the Ecological Balance
 
 Installations for incineration of sulphite waste liquor from pulp
 manufacture
@@ -4526,13 +4584,6 @@ Annex 5, the composite limit value specified in Annex 3 Number 82 applies.
 Emission limit values
 
 Emissions must not exceed the following limit values:
-
-54
-
-814.318.142.1
-
-Air Pollution Control Ordinance
-
 Rated thermal input
 over 1 MW
 up to 1 MW up to 10 MW
@@ -4546,11 +4597,13 @@ mg/m3
 – Carbon monoxide (CO)
 mg/m3
 – Nitrogen oxides (NOx), expressed as nitrogen
-mg/m3
 dioxide (NO2)1
-1 At a mass flow of 2500 g/h or more
+mg/m3
+1
 
-743
+56
+
+At a mass flow of 2500 g/h or more
 
 over
 10 MW
@@ -4572,6 +4625,12 @@ over
 250
 
 150
+
+Air Pollution Control Ordinance
+
+743
+
+814.318.142.1
 
 Prohibition on incineration in small installations
 
@@ -4607,50 +4666,103 @@ The emission limit values are based on an exhaust gas oxygen content of 5% (v/v)
 
 Thermal and motor fuels
 
-Stationary internal combustion engines shall only operate on thermal and motor
-fuels as specified in Annex 5.
+Stationary internal combustion engines may only be operated with gaseous thermal
+and motor fuels as specified in Annex 5 Number 4 or with liquid thermal and motor
+fuels that meet the requirements specified in Annex 5 Number 132.
 
 823
 
 Solids
 
-Particulate emissions must not exceed 50 mg/m3.
-55
+1 Particulate emissions must not exceed 10 mg/m3.
+2 For the internal combustion engines of emergency generators, Number 827 para-
 
-814.318.142.1
+graph 2 applies.
 
 824
 
-Protection of the Ecological Balance
-
 Nitrogen oxides and carbon monoxide
 
-1 Emissions from stationary internal combustion engines with a rated thermal input
+1 Emissions from stationary internal combustion engines must not exceed the fol-
 
-of more than 100 kW must not exceed the following limit values:
-a.
+lowing limit values:
 
-Carbon monoxide:
+57
 
-b.
+814.318.142.1
 
-Nitrogen oxides (nitrogen monoxide and nitrogen dioxide),
-expressed as nitrogen dioxide:
-1. when operating on gaseous fuels as specified in Annex 5
-Number 41 letters d and e, if these fuels are used for at
-least 80 per cent of the yearly operation time:
-2. when operating on other fuels:
+Protection of the Ecological Balance
 
-650 mg/m3
+Rated thermal input
+Up to 100 kW Over 100 kW
 
-400 mg/m3
-250 mg/m3
+Over 1 MW
 
-2 For internal combustion engines of emergency generators which are operated for
+650
 
-no more than 50 hours per year, the authorities shall specify preventive emission
-limitation requirements in accordance with Article 4; paragraph 1 and Annex 1 do
-not apply.
+300
+
+300
+
+1300
+
+650
+
+300
+
+650
+
+300
+
+300
+
+250
+
+150
+
+100
+
+400
+
+250
+
+100
+
+400
+
+250
+
+250
+
+mg/m3
+
+– Carbon monoxide (CO)
+– when operating on gaseous thermal or
+motor fuels as specified in Annex 5
+Number 41 paragraph 1
+– when operating on gaseous thermal or
+motor fuels as specified in Annex 5
+Number 41 paragraph 1 letters d and e,
+if these fuels make up at least 80 % of
+the fuels used for annual operation
+– when operating on liquid thermal or motor fuels
+– Nitrogen oxides (NOx), expressed as
+mg/m3
+nitrogen dioxide (NO2)
+– when operating on gaseous thermal or
+motor fuels as specified in Annex 5
+Number 41 paragraph 1
+– when operating on gaseous thermal or
+motor fuels as specified in Annex 5
+Number 41 letters d and e, if these fuels
+make up at least 80 % of the fuels used
+for annual operation
+– when operating on liquid thermal or motor fuels
+2 When
+
+operating a stationary internal combustion engine with a denitrification
+system, the emissions of ammonia and ammonia compounds, expressed as ammonia,
+must not exceed 30 mg/m3.
 
 825
 
@@ -4659,99 +4771,127 @@ Test beds
 For test beds for internal combustion engines, the authorities shall specify preventive
 emission limitation requirements in accordance with Article 4; Annex 1 and Annex 2 Numbers 821–824 do not apply.
 
-82680 …
-82781 …
+826
+
+Measurement and control
+
+1 Periodical measurement and control in accordance with Article 13 paragraph 3
+
+must be repeated every two years.
+2 For internal combustion engines of emergency generators, Number 827 paragraph
+
+3 applies.
+
+827
+
+Emergency generators
+
+1 For internal combustion engines of emergency generators that are operated for a
+
+maximum of 50 hours each year, the authority shall specify the preventive emission
+
+58
+
+814.318.142.1
+
+Air Pollution Control Ordinance
+
+limits in accordance with Article 4; Annex 1 Number 6, Annex 2 Number 824 and
+Annex 6 do not apply.
+2 Particulate emissions must not exceed 50 mg/m3.
+3 Periodical measurement and control in accordance with Article 13 paragraph 3
+
+must be repeated every six years.
+
 83
 831
 
 Gas turbines
 Reference value
 
-The emission limit values are based on operation at rated capacity and an exhaust
-gas oxygen content of 15% (v/v).
+The emission limit values are based on an exhaust gas oxygen content of 15% (v/v).
 
 832
 
 Fuels
 
-Gas turbines shall only operate on fuels as specified in Annex 5.
-
-80
-81
-
-56
-
-Not yet translated.
-Not yet translated.
-
-814.318.142.1
-
-Air Pollution Control Ordinance
+Gas turbines may only be operated with gaseous thermal and motor fuels as specified in Annex 5 Number 4 or with liquid thermal and motor fuels that meet the
+requirements specified in Annex 5 Number 132.
 
 833
 
 Smoke number
 
-Soot emissions must not exceed the following smoke numbers (Annex 1 Number 22):
-a.
-
-With a rated thermal input of up to 20 MW:
-
-b.
-
-With a rated thermal input of more than 20 MW: smoke number 2
+When operating on liquid thermal or motor fuels, soot emissions must not exceed
+the smoke number 2 (Annex 1 Number 22).
 
 834
-
-smoke number 4
 
 Carbon monoxide
 
 Emissions of carbon monoxide must not exceed the following limit values:
-a.
+Rated thermal input
+Up to 40 MW Over 40
+MW
 
-With a rated thermal input of up to 40 MW:
-
-b.
-
-With a rated thermal input of more than 40 MW: 120 mg/m3
+– Carbon monoxide (CO)
+mg/m3
+– when operating on gaseous thermal or motor fuels as
+specified in Annex 5 Number 41 paragraph 1 or liquid thermal or motor fuels
+– when operating on gaseous thermal or motor fuels as
+specified in Annex 5 Number 41 paragraph 1 letters d
+and e, if these fuels make up at least 80 % of the fuels
+used for annual operation
 
 835
 
-240 mg/m3
+100
+
+35
+
+240
+
+35
 
 Sulphur oxides
 
 Emissions of sulphur oxides, expressed as sulphur dioxide, must not exceed
 120 mg/m3 at a mass flow of 2.5 kg/h or more.
 
+59
+
+814.318.142.1
+
 836
 
-Nitrogen oxides
+Protection of the Ecological Balance
 
-Emissions of nitrogen oxides (nitrogen monoxide and nitrogen dioxide), expressed
+Nitrogen oxides and ammonia
+
+1 Emissions of nitrogen oxides (nitrogen monoxide and nitrogen dioxide), expressed
+
 as nitrogen dioxide, must not exceed the following limit values:
-a.
+Rated thermal input
+Up to 40 MW Over 40
+MW
 
-b.
+– Nitrogen oxides (NOx)
+mg/m3
+– when operating on gaseous thermal or motor fuels as
+specified in Annex 5 Number 41 paragraph 1
+– when operating on liquid thermal or motor fuels
+
+40
+50
+
+20
+40
+
+2 When operating a gas turbine with a denitrification system, the emissions of am-
+
+monia and ammonia compounds, expressed as ammonia, must not exceed 10 mg/m3.
 
 837
-
-With a rated thermal input of up to 40 MW:
-1. when operating on gaseous fuels as specified in Annex 5
-Number 41 letters d and e, if these fuels are used for at
-least 80 per cent of the yearly operation time:
-2. when operating on other fuels:
-With a rated thermal input of more than 40 MW:
-1. when operating on gaseous fuels as specified in Annex 5
-Number 41:
-2. when operating on other fuels:
-
-150 mg/m3
-120 mg/m3
-
-50 mg/m3
-120 mg/m3
 
 Test beds and emergency generators
 
@@ -4763,14 +4903,8 @@ limitation requirements in accordance with Article 4; Annex 1 and Annex 2 Number
 50 hours per year, the authorities shall specify preventive emission limitation requirements in accordance with Article 4; Annex 1 and Annex 2 Numbers 833, 834
 and 836 do not apply.
 
-57
-
-814.318.142.1
-
 84
 841
-
-Protection of the Ecological Balance
 
 Installations for the production of particle board
 Scope
@@ -4802,7 +4936,14 @@ Organic substances
 1 The emission limitation requirements specified in Annex 1 Number 7 do not apply.
 2 Emissions of gaseous and vaporous organic substances, measured at a temperature
 
-of 150°C, shall be expressed as total carbon.
+of 150 °C, shall be expressed as total carbon.
+
+60
+
+Air Pollution Control Ordinance
+
+814.318.142.1
+
 3 These emissions shall be limited as far as is technically and operationally feasible
 
 and economically acceptable, but at least to 350 g per tonne of wood used (absolutely dry).
@@ -4811,23 +4952,22 @@ and economically acceptable, but at least to 350 g per tonne of wood used (absol
 
 Relation to Number 81
 
-The provisions of Number 81 are additionally applicable for installations in which
-products are treated by direct contact with furnace flue gases.
+The provisions of Number 81 also apply to installations in which products are treated by direct contact with furnace flue gases.
 
 85
 
 Dry cleaning (clothes)
 
-1 The provisions of this Number apply to dry cleaning installations which are operat-
+1 The provisions of this Number apply to dry cleaning installations which are oper-
 
-ed using halogenated hydrocarbons.
+ated using halogenated hydrocarbons.
 2 The loading door of a dry cleaning machine shall be fitted with an interlock system
 
 so that it can only be opened when the concentration of gaseous and vaporous organic substances in the machine air falls below 2 g/m3.
-3 The concentration specified for the interlock system in paragraph 2 shall be contin-
+3 The concentration specified for the interlock system in paragraph 2 shall be con-
 
-uously monitored inside the machine around the loading door.
-4 The dry-cleaned items must have a maximum temperature of 35°C before being
+tinuously monitored inside the machine around the loading door.
+4 The dry-cleaned items must have a maximum temperature of 35 °C before being
 
 removed from the machine.
 5 If exhaust air is extracted from the machine, it must be purified by means of an
@@ -4836,14 +4976,9 @@ activated carbon filter or by equivalent measures.
 6 Indoor air must be exhausted so that the operating areas are always kept under
 
 negative pressure.
-58
-
-Air Pollution Control Ordinance
 
 86
 861
-
-814.318.142.1
 
 Crematoria
 Organic substances
@@ -4863,11 +4998,15 @@ Emissions of carbon monoxide must not exceed 50 mg/m3.
 
 Surface treatment installations
 
-1 The
+1 The provisions of this Number apply to installations in which the surfaces of
 
-provisions of this Number apply to installations in which the surfaces of
 articles and products made of metal, glass, ceramics, plastics, rubber or other materials are treated with halogenated organic substances which at a pressure of 1013
-mbar have a boiling point below 150°C.
+mbar have a boiling point below 150 °C.
+61
+
+814.318.142.1
+
+Protection of the Ecological Balance
 
 2 Surface treatment installations shall be equipped and operated as follows:
 
@@ -4905,28 +5044,19 @@ airlocks or extraction.
 
 Construction sites
 
-1 Emissions
+1 Emissions from construction sites shall be limited as far as is technically and
 
-from construction sites shall be limited as far as is technically and
-operationally feasible and economically acceptable, particularly by means of limitation of emissions from the machines and equipment used and appropriate operating
-59
+operationally feasible and economically acceptable, particularly by limiting emissions from the machines and equipment used and appropriate operating procedures.
+Account shall be taken of the type, size and location of the construction site and the
+duration of construction work. The FOEN shall issue guidelines.
+2 The emission limit values specified in Annex 1 do not apply to construction machines and construction sites.
 
-814.318.142.1
-
-Protection of the Ecological Balance
-
-procedures. Account shall be taken of the type, size and location of the construction
-site and the duration of construction work. The FOEN shall issue guidelines.
-2 The emission limit values specified in Annex 1 do not apply to construction ma-
-
-chines and construction sites.
-
-60
+62
 
 Air Pollution Control Ordinance
 
 814.318.142.1
-Annex 382
+Annex 378
 (Art. 3 para. 2 let. b)
 
 Additional or different emission limitation requirements for
@@ -4974,7 +5104,7 @@ Control of combustion installations
 Periodic measurements in accordance with Article 13 paragraph 3 are not required
 for the following combustion installations:
 
-82
+78
 
 a.
 
@@ -4997,13 +5127,13 @@ e.
 
 coal-fired installations with a rated thermal input of less than 70 kW;
 
-Amended in accordance with No II of the Ordinance of 20 Nov. 1991 (AS 1992 124).
-Revised in accordance with No II of the Ordinances of 15 Dec. 1997 (AS 1998 223), of
-23 June 2004 (AS 2004 3561), of 4 July 2007 (AS 2007 3875), of 22 Oct. 2008
-(AS 2008 5163) and of the Ordinance of 18 June 2010, in force since 15 July 2010
-(AS 2010 2965).
+Amended by No II of the Ordinance of 20 Nov. 1991 (AS 1992 124). Revised by No II of
+the Ordinances of 15 Dec. 1997 (AS 1998 223), 23 June 2004 (AS 2004 3561),
+4 July 2007 (AS 2007 3875), 22 Oct. 2008 (AS 2008 5163), the Ordinance of
+18 June 2010 (AS 2010 2965), 14 Oct. 2015 (AS 2015 4171) and No. I of the Ordinance
+of 3 March 2017, in force since 1 Apr. 2017 (AS 2017 715).
 
-61
+63
 
 814.318.142.1
 f.
@@ -5012,8 +5142,8 @@ f.
 
 Protection of the Ecological Balance
 
-wood-fired installations with a rated thermal input of less than 70 kW, provided they operate solely on pure, untreated wood as specified in Annex 5
-Number 3 paragraph 1 letter a or b.
+wood-fired installations with a rated thermal input of less than 70 kW, provided they operate solely on wood fuels as specified in Annex 5 Number 31
+paragraph 1 letter a, b or d number 1.
 
 Measurement and assessment of emissions
 
@@ -5071,7 +5201,7 @@ content of
 a. installations with forced draught burners
 b. installations with vaporising-type burners
 
-62
+64
 
 3% (v/v)
 1
@@ -5085,8 +5215,8 @@ b. installations with vaporising-type burners fitted with a fan
 – Nitrogen oxides (NOx), expressed as nitrogen dioxide
 a. for installations listed in Article 20
 b. for installations with a rated thermal input of more than 350 kW:
-– with a heating medium temperature of up to 110°C
-– with a heating medium temperature of more than 110°C
+– with a heating medium temperature of up to 110 °C
+– with a heating medium temperature of more than 110 °C
 – Ammonia and ammonium compounds, expressed as ammonia1
 1
 
@@ -5113,7 +5243,7 @@ Additional provisions concerning nitrogen oxide emissions
 
 1 The authorities may specify less stringent limit values for combustion installations
 
-with a heating medium temperature of more than 150°C in cases where compliance
+with a heating medium temperature of more than 150 °C in cases where compliance
 with the limit value of 150 mg/m3 specified for nitrogen oxides in Number 411 is
 not technically or operationally feasible, or is economically unacceptable. However,
 emissions of nitrogen oxides, expressed as nitrogen dioxide, must not exceed
@@ -5143,7 +5273,7 @@ ponents if a periodic control demonstrates compliance with the limit values spec
 for carbon monoxide in Number 411. In the event of odour emissions, the authorities
 may carry out an additional oil test with solvents.
 
-63
+65
 
 814.318.142.1
 
@@ -5153,26 +5283,30 @@ Protection of the Ecological Balance
 
 Energy requirements
 
-1 The flue gas losses from boilers must not exceed the following limit values:
+1 The flue gas losses from furnaces and boilers must not exceed the following limit
 
+values:
 a.
-b.
 
 For forced draught burners with single-stage operation and
 for vaporising-type burners
 
-7 per cent
+7%
+
+b.
 
 For forced draught burners with two-stage operation:
 1. during first-stage operation
 2. during second-stage operation
 
-6 per cent
-8 per cent
+6%
+8%
 
-2 The authorities may specify less stringent limit values for boilers where the shut-
+2 The authorities may specify less stringent limit values for furnaces and boilers
 
-off temperature of the safety temperature limiter exceeds 110°C and where compliance with the requirements specified in paragraph 1 is not technically or operationally feasible, or is economically unacceptable.
+where the shut-off temperature of the safety temperature limiter exceeds 110 °C and
+where compliance with the requirements specified in paragraph 1 is not technically
+or operationally feasible, or is economically unacceptable.
 
 42
 421
@@ -5251,10 +5385,8 @@ mg/m3
 
 30
 
-The emission limit value of 1700 mg/m3 for sulphur oxides shall be deemed to be
-met if fuel oil with a sulphur content not exceeding 1 per cent by mass is used.
-
-2
+2 The emission limit value of 1700 mg/m3 for sulphur oxides shall be deemed to be
+met if fuel oil with a sulphur content not exceeding 1 % by mass is used.
 
 422
 
@@ -5263,7 +5395,7 @@ Use of «medium» and «heavy» fuel oil
 «Medium» and «heavy» fuel oil must not be used in installations or operating units
 which have a rated thermal input of less than 5 MW for these fuels.
 
-64
+66
 
 814.318.142.1
 
@@ -5287,8 +5419,8 @@ up to
 Coal, coal briquettes, coke
 – Reference value:
 The limit values are based on
-7
 a flue gas oxygen content of % (v/v)
+7
 – Total solids:
 mg/m3
 3
@@ -5307,9 +5439,9 @@ mg/m 4000
 – fluidised bed installations mg/m3
 –
 – other coal-fired installa3
-–
 tions
 mg/m
+–
 – other installations
 mg/m3
 –
@@ -5320,9 +5452,9 @@ mg/m3
 –
 – Ammonia and ammonium
 compounds, expressed as
+ammonia1
 mg/m3
 30
-ammonia1
 
 over
 70 kW
@@ -5442,7 +5574,7 @@ Measurement and control
 For combustion installations with a rated thermal input of up to 70 kW, the emission
 limit value for carbon monoxide shall generally be deemed to be met if it is established that the installation is operated in accordance with the manufacturer's instruc-
 
-65
+67
 
 814.318.142.1
 
@@ -5465,13 +5597,18 @@ used.
 Wood-fired installations
 Type of installation and fuel
 
-1 In wood-fired installations, only wood fuels as specified in Annex 5 Number 3
+1 In wood-fired installations, only wood fuels as specified in Annex 5 Number 31
 
-paragraph 1 shall be used which are suitable for combustion in these installations on
+paragraph 1 may be used which are suitable for combustion in these installations on
 account of the fuel type, quality and moisture.
-2 In addition, only untreated wood in pieces, brushwood and cones as specified in
-Annex 5 Number 3 paragraph 1 letter a shall be used in hand-stoked combustion
-installations with a rated thermal input of up to 40 kW and in open fires.
+2 In addition, only wood as specified in Annex 5 Number 31 paragraph 1 letters a, b
+
+or d number 1 may be used in hand-stoked combustion installations with a rated
+thermal input of up to 40 kW and in open fires.
+3 In automatic combustion installations with a rated thermal input of up to 40 kW,
+
+only wood fuels as specified in Annex 5 Number 31 paragraph 1 letters a, b or d
+number 1 may be used.
 
 522
 
@@ -5479,7 +5616,7 @@ Emission limit values
 
 1 Emissions from combustion installations operating on wood fuels as specified in
 
-Annex 5 Number 3 paragraph 1 must not exceed the following limit values:
+Annex 5 Number 31 paragraph 1 must not exceed the following limit values:
 Rated thermal input
 up to
 70 kW
@@ -5491,31 +5628,19 @@ gas oxygen content of
 % (v/v)
 13
 – Total solids:
-– from 1 September 2007
 mg/m3
-–
-– from 1 January 2008
-mg/m3
-–
-– from 1 January 2012
-mg/m3
-–
 – Carbon monoxide (CO):
 – for wood fuels as specified in
-Annex 5 Number 3 paragraph 1
-letters a and b
-– from 1 September 2007
-mg/m3 40002
-– from 1 January 2012
-mg/m3 40002
-– for wood fuels as specified in Annex 5 Number 3 paragraph 1 letter
-c
-– from 1 September 2007
+Annex 5 Number 31 paragraph 1
+letters a, b or d number 1
+mg/m3 4000b
+– for wood fuels as specified in Annex 5 Number 31 paragraph 1 letters a, b or d number 1
 mg/m3 1000
-– from 1 January 2012
-mg/m3 1000
+– Nitrogen oxides (NOx), expressed as
+nitrogen dioxide (NO2)
+mg/m3 c
 
-66
+68
 
 over
 70 kW
@@ -5536,51 +5661,39 @@ over
 10 MW
 
 13
+50a
 
 13
+20
 
 11
+20
 
 11
-
-150
-150
-501
-
-150
-20
-20
-
-20
-20
-20
-
-10
-10
 10
 
-1000
 500
 
 500
-500
 
-250
 250
 
 150
-150
-
-1000
-500
 
 500
+
 500
 
 250
-250
 
 150
+
+c
+
+c
+
+c
+
 150
 
 814.318.142.1
@@ -5591,13 +5704,8 @@ Rated thermal input
 up to
 70 kW
 
-– Nitrogen oxides (NOx), expressed as
-nitrogen dioxide (NO2)
-mg/m3 3
 – Gaseous organic substances, expressed as total carbon (C)
-mg/m3
-– Ammonia and ammonium commg/m3
-pounds, expressed as ammonia4
+– Ammonia and ammonium compounds, expressed as ammoniad
 
 over
 70 kW
@@ -5617,13 +5725,7 @@ up to
 over
 10 MW
 
-3
-
-3
-
-3
-
-150
+mg/m3
 
 –
 
@@ -5634,6 +5736,8 @@ over
 –
 
 50
+
+mg/m3
 
 –
 
@@ -5647,11 +5751,11 @@ over
 
 Notes:
 – A dash in the table means that no limitations are specified either in Annex 3 or in Annex 1.
-1 Solids limit value for hand-stoked boilers for wood fuels as specified in Annex 5 Number 3
-paragraph 1 letter a with a rated thermal input of up to 120 kW: 100 mg/m3.
-2 Does not apply to central heating cookers.
-3 See the limit value specified for nitrogen oxides in Annex 1 Number 6.
-4 This emission limitation requirement is only relevant for combustion installations fitted
+a Solids limit value for hand-stoked boilers for wood fuels as specified in Annex 5 Number 31 paragraph 1 letters a, b or d number 1 with a rated thermal input of up to 120 kW:
+100 mg/m3.
+b Does not apply to central heating cookers.
+c See the limit value specified for nitrogen oxides in Annex 1 Number 6.
+d This emission limitation requirement is only relevant for combustion installations fitted
 with a denitrification system.
 2 The above is without prejudice to the special requirements for new hand-stoked
 
@@ -5667,9 +5771,8 @@ chlorine compounds in Annex 1 Number 6 and those specified for organic substance
 Special requirements for hand-stoked installations
 
 Hand-stoked boilers which cannot comply with the emission limit values specified
-in Number 522 at 30 per cent of nominal heat output must be fitted with a heat
-accumulator which can store at least half of the thermal energy produced per fuel
-load at nominal heat output.
+in Number 522 at 30 % of nominal heat output must be fitted with a heat accumulator which can store at least half of the thermal energy produced per fuel load at
+nominal heat output.
 
 524
 
@@ -5678,14 +5781,14 @@ Measurement and control
 1 For combustion installations with a rated thermal input of up to 70 kW, the emis-
 
 sion limit value for carbon monoxide shall generally be deemed to be met if it is
-established that the installation is properly operated and only untreated wood as
-specified in Annex 5 Number 3 paragraph 1 letters a and b is used. If the occurrence
-of smoke emissions or odour pollution is established or to be expected, the authorities may order emission measurements or other investigations.
+established that the installation is properly operated and only wood fuels as specified
+in Annex 5 Number 31 paragraph 1 letters a, b or d letter 1 are used. If the occurrence of smoke emissions or odour pollution is established or to be expected, the
+authorities may order emission measurements or other investigations.
 2 The assessment shall be based on average emissions over a half-hour period. The
 
 FOEN shall recommend suitable measurement and assessment methods.
 
-67
+69
 
 814.318.142.1
 
@@ -5710,8 +5813,8 @@ a. for installations listed in Article 20 paragraph 1 letters a–d
 – atmospheric gas burners with a rated thermal input of up to 12 kW
 – other installations
 b. for combustion installations with a rated thermal input of over 350 kW:
-– heating medium temperature of up to 110°C
-– heating medium temperature of over 110°C
+– heating medium temperature of up to 110 °C
+– heating medium temperature of over 110 °C
 – Ammonia and ammonium compounds, expressed as ammonia1
 
 3% (v/v)
@@ -5734,7 +5837,7 @@ Additional provisions concerning nitrogen oxide emissions
 
 1 The authorities may specify less stringent limit values for combustion installations
 
-with a heating medium temperature of more than 150°C in cases where compliance
+with a heating medium temperature of more than 150 °C in cases where compliance
 with the limit value of 110 mg/m3 specified for nitrogen oxides in Number 61 is not
 technically or operationally feasible, or is economically unacceptable. However,
 emissions of nitrogen oxides, expressed as nitrogen dioxide, must not exceed
@@ -5752,37 +5855,36 @@ letters f and g; preventive emission control measures shall not be ordered in ac
 
 Energy requirements
 
-1 The flue gas losses from boilers must not exceed the following limit values:
+1 The flue gas losses from furnaces and boilers must not exceed the following limit
 
-68
-
+values:
 a.
+
+70
 
 For forced draught burners with single-stage operation and for
 gas burners
 
-b.
-
-For forced draught burners with two-stage operation:
-
-7 per cent
+7%
 
 Air Pollution Control Ordinance
 
-1.
-2.
+b.
 
 814.318.142.1
 
-during first-stage operation
-during second-stage operation
+For forced draught burners with two-stage operation:
+1. during first-stage operation
+2. during second-stage operation
 
-6 per cent
-8 per cent
+6%
+8%
 
-2 The authorities may specify less stringent limit values for boilers where the shut-
+2 The authorities may specify less stringent limit values for furnaces and boilers
 
-off temperature of the safety temperature limiter exceeds 110°C and where compliance with the requirements specified in paragraph 1 is not technically or operationally feasible, or is economically unacceptable.
+where the shut-off temperature of the safety temperature limiter exceeds 110 °C and
+where compliance with the requirements specified in paragraph 1 is not technically
+or operationally feasible, or is economically unacceptable.
 
 7
 
@@ -5819,30 +5921,30 @@ Gm
 
 =
 
+composite limit value based on the oxygen content B1
+
 G1, G2 ... Gn =
 
-composite limit value based on the oxygen content B1
-emission limit value for the various fuels83
+emission limit value for the various fuels79
 
 E1, E2 ... En =
 
 energy supplied per hour by the individual fuels
 
 Etot
-
-E1 + E2 + .... En
-
-83
+79
 
 =
 
+E1 + E2 + .... En
+
 Note: The following shall be taken as the emission limit values for sulphur dioxides:
-a. for “extra light” heating oil:
+a. for «extra light» heating oil:
 G = 330 mg/m3, based on a flue gas oxygen content of 3% (v/v);
 b. for gas:
 G = 38 mg/m3, based on a flue gas oxygen content of 3% (v/v).
 
-69
+71
 
 814.318.142.1
 
@@ -5857,13 +5959,13 @@ for the first, second and subsequent fuels is based)
 
 graph 2 shall be adopted mutatis mutandis.
 
-70
+72
 
 814.318.142.1
 
 Air Pollution Control Ordinance
 
-Annex 484
+Annex 480
 (Art. 3 para. 2 let. c)
 
 Requirements for combustion installations, construction
@@ -5888,11 +5990,11 @@ following Table.
 Type of installation
 
 Relevant
-European standard85
+European standard81
 
-Forced draught burners for
+Forced draught burners for «extra
 EN 267
-«extra light» fuel oil
+light» fuel oil
 (Article 20 paragraph 1 letter a)
 Gas-fired automatic forced draught burners EN 676
 (Article 20 paragraph 1 letter a)
@@ -5909,15 +6011,10 @@ with atmospheric gas burners
 EN 625, EN 656,
 (Article 20 paragraph 1 letter d)
 EN 677
-Boilers and circulation heaters with
-EN 1, EN 303
-vaporising-type «extra light» fuel oil
-and 304
-burners (Article 20 paragraph 1 letter e)
 
-84
+80
 
-85
+81
 
 Relevant emission class or emission
 limit value for nitrogen oxides (NOx)
@@ -5933,21 +6030,19 @@ NOx class 3
 CO: 100 mg/kWh
 NOx class 5
 CO: 100 mg/kWh
-For installations with up to
-30 kW rated thermal input:
-NOx class 1 according to EN 1
-CO: 150 mg/kWh
 
-Amended in accordance with No II of the Ordinance of 23 June 2004 (AS 2004 3561).
-Revised in accordance with No II of the Ordinances of 4 July 2007 (AS 2007 3875), of
-19 Sept. 2008 (AS 2008 4639), of 22 Oct. 2008 (AS 2008 5163) and the Ordinance of
-18 June 2010, in force since 15 July 2010 (AS 2010 2965). See also the Final Provisions
+Amended by No II of the Ordinance of 23 June 2004 (AS 2004 3561). Revised by No II
+of the Ordinances of 4 July 2007 (AS 2007 3875), 19 Sept. 2008 (AS 2008 4639),
+22 Oct. 2008 (AS 2008 5163) the Ordinance of 18 June 2010 (AS 2010 2965) No I and II
+of the Ordinance of 14 Oct. 2015 (AS 2015 4171) and No III 1 of the Ordinance of
+22 June 2016, in force since 1 Aug. 2016 (AS 2016 2479). See also the Final Provisions
 and Transitional Provisions of the Amendments of 4 July 2007, 19 Sept. 2008 and
 18 June 2010 above.
-These norms can be obtained from: Schweiz. Normen-Vereinigung (SNV), Bürglistrasse
-29, 8400 Winterthur.
+These standards May be viewed free of charge at the Federal Office for the Environment,
+Worblentalstr. 68, 3063 Ittigen, or obtained for a fee from the Swiss Association for
+Standardization, Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
 
-71
+73
 
 814.318.142.1
 
@@ -5956,7 +6051,18 @@ Protection of the Ecological Balance
 Type of installation
 
 Relevant
-European standard85
+European standard81
+
+Relevant emission class or emission
+limit value for nitrogen oxides (NOx)
+and for carbon monoxide (CO)
+
+Boilers and circulation heaters with
+vaporising-type «extra light» fuel oil
+burners (Article 20 paragraph 1 letter e)
+
+EN 1, EN 303
+and 304
 
 Direct gas-fired storage water
 heaters (boilers)
@@ -5964,19 +6070,19 @@ heaters (boilers)
 Gas-fired instantaneous water heaters
 (Article 20 paragraph 1 letter g)
 
-212
-
 EN 89
 
-Relevant emission class or emission
-limit value for nitrogen oxides (NOx)
-and for carbon monoxide (CO)
-
+For installations with up to
+30 kW rated thermal input:
+NOx class 1 according to EN 1
+CO: 150 mg/kWh
 For installations with over
 30 kW rated thermal input:
 NOx class 1 according to EN 1
 CO: 60 mg/kWh
 NOx class 5
+
+212
 
 EN 26
 
@@ -5986,17 +6092,17 @@ Coal- and wood-fired installations must comply with the air pollution control re
 in the following Table.
 Type of installation
 
-Special requirements (emission limit values)a for
 Relevant
-European standard 86 carbon monoxide (CO) and solids (dust)
+Special requirements (emission limit values)a for
+European standard 82 carbon monoxide (CO) and solids (dust)
 
 Boilers fired by firewood and coal, EN 303-5 or
-EN 12809
 hand stoked
-Boilers fired by wood chips and
-EN 303-5 or
-coal, automatically stoked
 EN 12809
+EN 303-5 or
+Boilers fired by wood chips and
+EN 12809
+coal, automatically stoked
 Boilers fired by wood pellets,
 EN 303-5 or
 automatically stoked
@@ -6012,9 +6118,9 @@ Inset appliances and open fires
 fired by solid fuels
 a
 
-86
+82
 
-72
+74
 
 EN 12815
 EN 12815
@@ -6063,35 +6169,21 @@ Reference oxygen content:
 – for wood-fired installations 13% (v/v);
 – for coal-fired installations 7% (v/v)
 
-These norms can be obtained from: Schweiz. Normen-Vereinigung (SNV), Bürglistrasse
-29, 8400 Winterthur.
-
-814.318.142.1
+This standard May be viewed free of charge at the Federal Office for the Environment,
+Worblentalstr. 68, 3063 Ittigen, or obtained for a fee from the Swiss Association for
+Standardization, Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
 
 Air Pollution Control Ordinance
 
 22
 
-Energy requirements
-
-Boilers for oil or gas must exhibit at least the following combustion system efficiency:
-a.
-
-for forced draught burners with two-stage operation:
-1. during first-stage operation
-94%
-2. during second-stage operation
-92%
-
-b.
-
-for other boilers
+…
 
 23
 
-93%
-
 Markings
+
+814.318.142.1
 
 1 The manufacturer shall affix to each combustion installation a readily visible,
 
@@ -6133,26 +6225,33 @@ Requirements for construction machines
 
 1 Emissions from construction machines must comply with the relevant requirements
 
-corresponding to the year of manufacture for non-road mobile machinery in accordance with Directive 97/68/EC87.
+corresponding to the year of manufacture for non-road mobile machinery in accordance with Directive 97/68/EC83.
 2 In addition, exhaust emissions from construction machines must not exceed the
 
 particle count of 1×1012 1/kWh for solid particles with a diameter greater than
 23 nm, determined in accordance with the best available technology, specifically the
-87
+UNECE Particle Measurement Programme84 and the test cycles specified in Directive 97/68/EC.
 
-Directive 2004/26/EC of the European Parliament and of the Council of 21 April 2004
-amending Directive 97/68/EC of the European Parliament and of the Council of 16 December 1997 on the approximation of the laws of the Member States relating to measures
-against the emission of gaseous and particulate pollutants from internal combustion engines to be installed in non-road mobile machinery,
-OJ L146 of 30. 04 2004.
+83
+84
 
-73
+OJ. L 59 of 27.02.1998, p. 1; last amended by Directive 2012/46/EU, OJ. L 353 of
+06.12.2012, p. 80.
+UNECE Regulation No 49 of 15 Apr. 1982 on uniform provisions concerning the
+measures to be taken against the emission of gaseous and particulate pollutants from
+compression ignition engines for use in vehicles and the emission of gaseous pollutants
+from positive ignition engines fuelled with natural gas or liquefied petroleum gas for use
+in vehicles; last amended by the 04 series of amendments, addendum 8, in force since
+22 Jan. 2015, Annex 4C, Particle Number Measurement Test Procedure. Available from:
+www.unece.org. This regulation May be viewed free of charge at the Federal Office for
+the Environment, Worblentalstr. 68, 3063 Ittigen.
+
+75
 
 814.318.142.1
 
 Protection of the Ecological Balance
 
-UN/ECE Particle Measurement Programme88 and the NRSC and NRTC test cycles
-specified in Directive 97/68/EC.
 3 The requirements specified in paragraph 2 are deemed to be complied with if the
 
 construction machine is operated with a particle filter system which meets the requirements specified in Number 32.
@@ -6165,12 +6264,12 @@ Requirements for particle filter systems
 
 a.
 
-filter 97 per cent of solid particles with a diameter of 20–300 nm when new
-and after 1000 hours of operation in a typical application (endurance test);
+filter 97 % of solid particles with a diameter of 20–300 nm when new and
+after 1000 hours of operation in a typical application (endurance test);
 
 b.
 
-filter 90 per cent of solid particles during regeneration;
+filter 90 % of solid particles during regeneration;
 
 c.
 
@@ -6202,7 +6301,8 @@ and operationally feasible and economically acceptable.
 
 2 The measurement methods and test procedures shall be based on the best available
 
-technology, specifically in accordance with SNR 27720589.
+technology, specifically in accordance with SN 27720685 or UNECE Regulation No
+13286.
 
 33
 
@@ -6212,11 +6312,11 @@ Markings
 
 cle filter system a readily visible, durable and clearly legible data plate/label including the following details:
 
-88
+85
 
-89
+86
 
-74
+76
 
 a.
 
@@ -6226,21 +6326,25 @@ b.
 
 serial number;
 
+This standard May be viewed free of charge at the Federal Office for the Environment,
+Worblentalstr. 68, 3063 Ittigen, or obtained for a fee from the Swiss Association for
+Standardization, Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+UNECE Regulation No 132 of 17 June 2014 on uniform provisions concerning the
+approval of Retrofit Emission Control devices (REC) for heavy duty vehicles, agricultural
+and forestry tractors and non-road mobile machinery equipped with compression ignition
+engines; revised by the 01 series of amendments, in force since 22 Jan. 2015 (Add.131
+Rev.1). Available from: www. unece.org. This regulation May be viewed free of charge
+at the Federal Office for the Environment, Worblentalstr. 68, 3063 Ittigen.
+
+Air Pollution Control Ordinance
+
+814.318.142.1
+
 c.
 
 type designation;
 
-United Nations Economic Commission for Europe (UN/ECE), Transport Division,
-Working Party on Pollution and Energy (GRPE), Particle Measurement Programme
-(PMP), Heavy Duty Interlab Test Protocol;
-Obtainable from: http://www.unece.org/trans/doc/2008/wp29grpe/PMP-22-04e.pdf.
-Source: Schweizerische Normenvereinigung, 8400 Winterthur; www.snv.ch.
-
-Air Pollution Control Ordinance
-
 d.
-
-814.318.142.1
 
 name of the conformity assessment body, if assessment is a requirement.
 
@@ -6263,10 +6367,26 @@ type designation of the particle reduction system.
 
 system, the person installing this system shall affix to the construction machine a
 data plate/label including the details specified in paragraphs 1 and 2.
+4 Construction machines with engines on the list of engine families in conformity
 
-3490
+with Article 19b paragraph 2 do not require a data plate/label on the particle filter
+system.
 
-…
+34
+
+Exhaust emission maintenance and inspections
+
+1 The holder or operator of a construction machine must carry out exhaust emission
+
+maintenance or have such maintenance carried out at least every 24 months. It must
+retain the results of the exhaust emission maintenance for at least two years and
+present it to the authorities on request.
+2 Construction
+
+machines need not be inspected periodically in accordance with
+Article 13 paragraph 3. The authority shall carry out random checks of the results of
+exhaust emission maintenance. If there is any suspicion of excessive solid particle
+emissions, it may order further exhaust emission maintenance.
 
 4
 
@@ -6275,25 +6395,23 @@ Air pollution control requirements for machinery
 1 The engines of machinery must comply with the relevant requirements specified
 
 for spark ignition engines for non-road mobile machinery in Directive 97/68/EC of
-the European Parliament and of the Council of 16 December 199791 on the approximation of the laws of the Member States relating to measures against the emission of
+the European Parliament and of the Council of 16 December 199787 on the approximation of the laws of the Member States relating to measures against the emission of
 gaseous and particulate pollutants from internal combustion engines to be installed
 in non-road mobile machinery.
 2 The emission limitation requirements specified in Annex 1 do not apply.
 
-90
-91
+87
 
-Not yet translated.
 OJ L59 of 27.02.1998, p. 1, last amended by Directive 2010/26/EU, OJ L86 of
-01.04.2010, S. 29.
+01.04.2010, p. 29.
 
-75
+77
 
 814.318.142.1
 
 Protection of the Ecological Balance
 
-Annex 592
+Annex 588
 (Art. 21 and 24)
 
 Requirements for thermal and motor fuels
@@ -6342,20 +6460,20 @@ Ash
 Chlorine
 Barium
 Lead
-92
+88
 
-76
+78
 
 50 mg/kg
 50 mg/kg
 5 mg/kg
 5 mg/kg
 
-Revised in accordance with No II of the Ordinance of 20 Nov. 1991 (AS 1992 124), No I
-of the Ordinance of 25 Aug. 1999 (AS 1999 2498), No II of the Ordinance of 23 June
-2004 (AS 2004 3561), of 4 July 2007 (AS 2007 3875), of 19 Sept. 2008 (AS 2008 4639)
-and of the Ordinance of 18 June 2010, in force since 15 July 2010 (AS 2010 2965). See
-also the Transitional Provisions of the Amendment of 19 Sept. 2008 above.
+Revised by No II of the Ordinance of 20 Nov. 1991 (AS 1992 124), No I of the Ordinance
+of 25 Aug. 1999 (AS 1999 2498), No II of the Ordinance of 23 June 2004 (AS 2004
+3561), of 4 July 2007 (AS 2007 3875), of 19 Sept. 2008 (AS 2008 4639), of 18 June 2010
+(AS 2010 2965), 14 Oct. 2015 (AS 2015 4171) and No I of the Ordinance of
+3 March 2017, in force since 1 Apr. 2017 (AS 2017 715). See also the Transitional Provisions of the Amendment of 19 Sept. 2008 above.
 
 814.318.142.1
 
@@ -6366,15 +6484,24 @@ Vanadium
 Zinc
 Phosphorus
 Polychlorinated aromatic
-hydrocarbons (e.g. PCB)
-
-133
+hydrocarbons (e.g. PCBs)
 
 5 mg/kg
 10 mg/kg
 5 mg/kg
 5 mg/kg
 1 mg/kg
+
+3 In derogation from paragraph 2, for liquid biogenic fuels the following values
+
+apply for ash and phosphorus:
+Ash
+Phosphorus
+
+133
+
+100 mg/kg
+20 mg/kg
 
 Relation to Annex 2 Number 71
 
@@ -6397,7 +6524,8 @@ Definition
 
 a.
 
-untreated wood, in pieces, including attached bark, especially chopped firewood, wood briquettes, brushwood and cones;
+untreated wood, in pieces, including attached bark, especially chopped firewood, wood briquettes, brushwood and cones, and unused sections of solid
+wood produced solely by mechanical processing;
 
 b.
 
@@ -6406,18 +6534,32 @@ untreated wood, not in pieces, especially wood pellets, chips, shavings, sawdust
 c.
 
 wood residues from the wood-processing industry an the woodworking
-trade, provided the wood is not pressure-impregnated and has no halogenated organic compounds in the coating.
+trade, provided the wood is painted, coated, glued or treated in a similar
+way; the foregoing does not apply to wood that is pressure-impregnated or
+has halogenated organic compounds in the coating.
+
+d.
+
+untreated waste wood in the form of:
+1. fence posts, beanpoles and other items made of solid wood used in horticulture or agriculture,
+2. disposable pallets made of solid wood.
 
 2 Wood fuels do not include:
 
 a.
 
 waste wood from demolition, conversion or renovation work, waste residues
-from construction sites, waste wood from packaging including pallets, or
-used wooden furniture, or mixtures thereof with wood fuels as specified in
-paragraph 1;
+from construction sites, used wooden furniture and waste wood from pack79
 
+814.318.142.1
+
+Protection of the Ecological Balance
+
+aging including pallets, with the exception of disposable pallets in accordance with paragraph 1 letter d number 2, or mixtures thereof with wood fuels
+as specified in paragraph 1;
 b.
+
+32
 
 any other wooden materials, such as:
 1. waste wood or wood waste which has been pressure-impregnated with
@@ -6427,19 +6569,22 @@ such as pentachlorophenol;
 3. such waste mixed with wood fuels as specified in paragraph 1 or with
 waste wood as specified in letter a.
 
-77
+Requirements for wood pellets and briquettes
 
-814.318.142.1
+Wood pellets and briquettes that are untreated wood in accordance with Number 31
+paragraph 1 letters a and b may only be commercially imported or placed on the
+market if:
+a.
 
-32
+the wood pellets meet the requirements of Standard SN EN ISO 17225-2
+(Solid Biofuels - Fuel Specifications and Classes - Part 2: classification of
+wood pellets)89 for Class A1 or A2 or are of an equivalent quality;
 
-Protection of the Ecological Balance
+b.
 
-Requirements for wood briquettes and pellets
-
-For the production of wood briquettes and pellets made of untreated wood, it is only
-permissible to use natural lubricants which do not produce higher or other pollutant
-emissions than untreated wood.
+the wood briquettes meet the requirements of Standard SN EN ISO 17225-3
+(Solid Biofuels - Fuel Specifications and Classes - Part 3: classification of
+wood briquettes)90 for Class A1 or A2 or are of an equivalent quality.
 
 4
 41
@@ -6448,6 +6593,12 @@ Gaseous fuels
 Definition
 
 1 Gaseous fuels means:
+
+89
+
+90
+
+80
 
 a.
 
@@ -6465,6 +6616,17 @@ d.
 
 gases similar to natural gas, petroleum gas or coal gas, such as biogas from
 agriculture or sewage treatment gases;
+
+This standard May be viewed free of charge at the Federal Office for the Environment,
+Worblentalstr. 68, 3063 Ittigen, or obtained for a fee from the Swiss Association for
+Standardization, Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+This standard May be viewed free of charge at the Federal Office for the Environment,
+Worblentalstr. 68, 3063 Ittigen, or obtained for a fee from the Swiss Association for
+Standardization, Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+
+814.318.142.1
+
+Air Pollution Control Ordinance
 
 e.
 
@@ -6502,45 +6664,9 @@ MON
 – Vapour pressure (DVPE):
 – Six summer months
 kPa
-
-78
-
-Minimum
-valuea
-
-Maximum
-valuea
-
-Test methodb
-
-95.0c
-
-–
-
-EN ISO 5164
-
-85.0c
-
-–
-
-–
-
-60.0d
-
-EN ISO 5163
-EN 13016-1
-
-814.318.142.1
-
-Air Pollution Control Ordinance
-
-Property
-
-Unit
-
 – Distillation characteristics:
-– evaporated at 100°C % (V/V)
-– evaporated at 150°C % (V/V)
+– evaporated at 100 °C % (V/V)
+– evaporated at 150 °C % (V/V)
 – Determination of hydrocarbon types:
 – Olefins
 % (V/V)
@@ -6575,14 +6701,31 @@ more carbon atoms)
 % (V/V)
 – Sulphur content
 mg/kg
-– Lead content
-mg/l
 
 Minimum
 valuea
 
 Maximum
 valuea
+
+Test methodb
+
+95.0c
+
+–
+
+EN ISO 5164
+
+85.0c
+
+–
+
+–
+
+60.0d
+
+EN ISO 5163
+EN 13016-1
 
 46.0
 75.0
@@ -6619,14 +6762,10 @@ valuea
 –
 –
 –
-–
 
 22.0
 15.0
 10.0
-5.0
-
-Test methodb
 
 EN ISO 3405
 
@@ -6640,6 +6779,33 @@ EN 1601, EN 13132,
 EN ISO 22854
 
 EN ISO 20846, EN ISO 20884
+
+81
+
+814.318.142.1
+
+Protection of the Ecological Balance
+
+Property
+
+Unit
+
+Minimum
+valuea
+
+Maximum
+valuea
+
+Test methodb
+
+– Lead content
+
+mg/l
+
+–
+
+5.0
+
 EN 237
 
 Notes:
@@ -6647,16 +6813,16 @@ a The test results are to be assessed in accordance with EN ISO 4259 «Petroleum
 Determination and application of precision data in relation to methods of test».
 b The following (joint) standards are applicable for testing:
 – EN: standard issued by the European Committee for Standardization (CEN)
-– ISO: standard issued by the International Organization for Standardization (ISO)
-Standards available from: Swiss Association for Standardization (SNV), Bürglistrasse
-29, CH-8400 Winterthur; Tel. +41 52 224 54 54; www.snv.ch
+– ISO: standard issued by the International Organization for Standardization (ISO).
+These standards may be viewed free of charge at the Federal Office for the Environment, Worblentalstr. 68, 3063 Ittigen, or obtained for a fee from the Swiss Association
+for Standardization, Bürglistrasse 29, 8400 Winterthur, www.snv.ch
 c For regular petrol, notwithstanding the values given in this Table, the RON must be at least
 91 and the MON at least 81.
 d Applies to petrols used between 1 May and 30 September.
-e Other monoalcohols and ethers having a boiling point not greater than 210°C
+e Other monoalcohols and ethers having a boiling point not greater than 210 °C
 1bis If bioethanol is added to petrol, the following deviations from the maximum
 vapour pressure of 60.0 kPa specified in paragraph 1 are permissible during the six
-summer months, until 30 September 2015:
+summer months, until 30 September 2020:
 
 Bioethanol content
 
@@ -6665,11 +6831,7 @@ Bioethanol content
 Maximum permissible kPa
 deviationa
 
-9.0
-
-10.0
-
-3.65 5.95 7.20 7.80 8.00 8.00 7.94 7.88 7.82
+3.7
 
 2.0
 
@@ -6685,22 +6847,34 @@ deviationa
 
 8.0
 
-7.76
+9.0
+
+10.0
+
+6.0
+
+7.2
+
+7.8
+
+8.0
+
+8.0
+
+7.9
+
+7.9
+
+7.8
+
+7.8
 
 Notes:
 a Intermediate values are obtained by linear interpolation between the value immediately
 above and the value immediately below the bioethanol content.
-
-79
-
-814.318.142.1
-
-Protection of the Ecological Balance
-
 2 Aviation petrol shall only be imported or placed on the market if the lead content
 
-does not exceed 0.56 g/L and the benzene content does not exceed 1 per cent (V/V).
-Aviation petrol placed on the market shall be dyed blue.
+does not exceed 0.56 g/L and the benzene content does not exceed 1 % (V/V). Aviation petrol placed on the market shall be dyed blue.
 
 6
 
@@ -6712,56 +6886,80 @@ Property
 
 Unit
 
+Diesel oil
+– Cetane number
+kg/m3
+
+– Density at 15°C
+– Distillation characteristics:
+95 % (V/V) recovered at °C
+– Polycyclic aromatic
+hydrocarbons
+% (m/m)
+– Sulphur content
+mg/kg
+
+82
+
+Test methodb
+
 Minimum
 valuea
 
 Maximum
 valuea
 
-Test methodb
-
-Diesel oil
-– Cetane number
 51.0c
 –
-EN ISO 5165, EN 15195
-– Density at 15°C
-kg/m3
+
 –
 845.0
-EN ISO 3675, EN ISO 12185
-– Distillation characteristics:
-–
-360
-EN ISO 3405
-95 % (V/V) recovered at °C
-– Polycyclic aromatic
-hydrocarbons
-% (m/m) –
-8.0
-EN 12916
-– Sulphur content
-mg/kg
-–
-10.0
-EN ISO 20846, EN ISO 20884
-Notes:
-a The test results are to be assessed in accordance with EN ISO 4259 «Petroleum products –
-Determination and application of precision data in relation to methods of test».
-b The following (joint) standards are applicable for testing:
-– EN: standard issued by the European Committee for Standardization (CEN)
-– ISO: standard issued by the International Organization for Standardization (ISO)
-Standards available from: Swiss Association for Standardization (SNV), Bürglistrasse
-29, CH-8400 Winterthur; Tel. +41 52 224 54 54; www.snv.ch
-c For winter qualities, the cetane number, notwithstanding the value given in this Table, must
-at least satisfy the requirements of SN EN 590.
 
-80
+EN ISO 5165, EN 15195,
+EN 16144
+EN ISO 3675, EN ISO 12185
+
+–
+
+360
+
+EN ISO 3405, EN ISO 3924
+
+–
+
+8.0
+
+–
+
+10.0
+
+EN 12916
+EN ISO 20846, EN ISO
+20884, EN ISO 13032
 
 Air Pollution Control Ordinance
 
 814.318.142.1
-Annex 693
+
+Notes:
+a The test results are to be assessed in accordance with EN ISO 4259 «Petroleum products –
+Determination and application of precision data in relation to methods of test».
+b The following (joint) standards apply to testing:
+– EN: standard issued by the European Committee for Standardization (CEN)
+– ISO: standard issued by the International Organization for Standardization (ISO) These
+standards may be viewed free of charge at the Federal Office for the Environment,
+Worblentalstr. 68, 3063 Ittigen, or obtained for a fee from the Swiss Association for
+Standardization, Bürglistrasse 29, 8400 Winterthur, www.snv.ch
+c For winter qualities, the cetane number, notwithstanding the value given in this Table, must
+at least satisfy the requirements of SN EN 590.
+
+83
+
+814.318.142.1
+
+Protection of the Ecological Balance
+
+Annex 691
 (Art. 6 para. 3)
 
 Minimum stack height
@@ -6813,34 +7011,34 @@ Determination of H0 in individual cases
 
 rules for calculating the stack height and the dispersion of flue gases if:
 
-93
+91
+
+84
 
 a.
 
-the Q/S or F values lie outside Diagram 1 or
+the Q/S or F values lie outside Diagram 1; or
 
 b.
 
-the flue gas temperature is less than 55°C.
+the flue gas temperature is less than 55 °C.
 
-Corrected in accordance with No II of the Ordinance of 15 Dec. 1997, in force since
-1 March 1998 (AS 1998 223).
+Revised by No II of the Ordinance of 15 Dec. 1997, in force since 1 March 1998
+(AS 1998 223).
 
-81
+Air Pollution Control Ordinance
 
 814.318.142.1
 
-Protection of the Ecological Balance
-
-2 However, where flue gas temperatures are below 55°C, the parameter H0 must not
+2 However, where flue gas temperatures are below 55 °C, the parameter H0 must not
 be lower than the value which is obtained according to Diagram 1 for a temperature
-of 55°C.
+of 55 °C.
 
 4
 
 Minimum height for flat, obstacle-free terrain
 
-1 The stack height for flat, obstacle-free terrain is
+1 The stack height for flat, obstacle-free terrain is:
 
 H1 = f x H0
 The correction factor f takes account of long-term effects due to wind channelling.
@@ -6858,9 +7056,7 @@ f =
 
 1.50 for valleys with pronounced wind channelling.
 
-3
-
-Intermediate values are also possible for f, depending on the site conditions.
+3 Intermediate values are also possible for f, depending on the site conditions.
 
 5
 
@@ -6893,9 +7089,6 @@ More stringent requirements
 
 In justified cases, the authorities will require taller stacks, for example, in the case
 of:
-
-82
-
 a.
 
 structures with particular shapes;
@@ -6908,11 +7101,13 @@ c.
 
 particular topographical conditions, such as narrow valleys, hillsides or depressions.
 
+85
+
 814.318.142.1
 
-Air Pollution Control Ordinance
-
 8
+
+Protection of the Ecological Balance
 
 Symbols
 
@@ -6956,14 +7151,14 @@ Rn (m3/h)
 
 =
 
-Volume flow of the flue gas under standard conditions (0°C,
+Volume flow of the flue gas under standard conditions (0 °C,
 1013 mbar)
 
 t (°C)
 t (°C)
 
 = Flue gas temperature at the stack outlet
-= t–10°C
+= t–10 °C
 
 F (m4/s3)
 
@@ -7034,13 +7229,13 @@ Substances listed in Annex 1 Number 5:
 Substances listed in Annex 1 Number 7:
 – Class 1
 
-50
+86
 
-83
+50
 
 814.318.142.1
 
-Protection of the Ecological Balance
+Air Pollution Control Ordinance
 
 Pollutant
 
@@ -7069,22 +7264,22 @@ Substances listed in Annex 1 Number 8:
 
 1
 
-84
-
 Fine particulate matter with an aerodynamic diameter of less than 10 µm.
 
-Air Pollution Control Ordinance
-
-814.318.142.1
-
-Determination of the parameter H0 for stacks
-Diagram 1
-
-85
+87
 
 814.318.142.1
 
 Protection of the Ecological Balance
+
+Determination of the parameter H0 for stacks
+Diagram 1
+
+88
+
+814.318.142.1
+
+Air Pollution Control Ordinance
 
 Determination of the correction factor for buildings and vegetation
 Diagram 2
@@ -7099,13 +7294,13 @@ H1 =
 
 Minimum stack height for flat, obstacle-free terrain (Number 4)
 
-86
+89
 
 814.318.142.1
 
-Air Pollution Control Ordinance
+Protection of the Ecological Balance
 
-Annex 794
+Annex 792
 (Art. 2 para. 5)
 
 Ambient limit values for air pollutants
@@ -7177,7 +7372,9 @@ Suspended particulates (PM10)1 20 µg/m3
 Lead (Pb) in PM10
 Cadmium (Cd) in PM10
 
-94
+92
+
+90
 
 Annual average
 (arithmetic mean)
@@ -7198,14 +7395,12 @@ Annual average
 Annual average
 (arithmetic mean)
 
-Revised in accordance with No II of the Ordinance of 15 Dec. 1997, in force since
-1 March 1998 (AS 1998 223).
-
-87
+Amended by No II of the Ordinance of 14 Oct. 2015, in force since 16 Nov. 2015
+(AS 2015 4171).
 
 814.318.142.1
 
-Protection of the Ecological Balance
+Air Pollution Control Ordinance
 
 Pollutant
 
@@ -7250,134 +7445,135 @@ Notes:
 mg = milligram: 1 mg = 0.001 g
 µg = microgram: 1 µg = 0.001 mg
 ng = nanogram: 1 ng = 0.001 µg
-The sign «» means «less than or equal to».
+d = day
+The sign  means «less than or equal to».
 1 Fine particulate matter with an aerodynamic diameter of less than 10 µm.
 
-88
-
-Air Pollution Control Ordinance
-
-814.318.142.1
-
-Contents
-
-Chapter 1 General Provisions
-Aim and scope ................................................................................Art. 1
-Definitions ......................................................................................Art. 2
-
-Chapter 2 Emissions
-Section 1
-Limitation of Emissions from New Stationary
-Installations
-Preventive limitation of emissions in accordance with
-Annexes 1–4 ...................................................................................Art. 3
-Preventive limitation of emissions specified by the
-authorities .......................................................................................Art. 4
-Stricter limitation of emissions ordered by the authorities .............Art. 5
-Capture and removal of emissions .................................................Art. 6
-
-Section 2
-Limitation of Emissions from Existing
-Stationary Installations
-Preventive limitation of emissions .................................................Art. 7
-Mandatory retrofitting ....................................................................Art. 8
-Stricter limitation of emissions .......................................................Art. 9
-Time limits for retrofitting............................................................Art. 10
-Relief ............................................................................................Art. 11
-
-Section 3 Control of Stationary Installations
-Emission declaration ....................................................................Art. 12
-Emission measurements and inspections......................................Art. 13
-Measurement procedures ..............................................................Art. 14
-Assessment of emissions ..............................................................Art. 15
-Bypass lines and malfunctions .....................................................Art. 16
-
-Section 4
-Emissions from Vehicles and Transport
-Infrastructure
-Preventive limitation of emissions from vehicles ........................Art. 17
-Preventive limitation of emissions from transport
-infrastructure.................................................................................Art. 18
-89
+91
 
 814.318.142.1
 
 Protection of the Ecological Balance
 
-Measures to control excessive ambient air pollution levels
-from traffic ................................................................................... Art. 19
+Contents
 
-Section 4a
-Requirements for Construction Machines and Particle
-Filter Systems
-Requirements ............................................................................. Art. 19a
-Proof of conformity ................................................................... Art. 19b
+Chapter 1 General Provisions
+Aim and scope ............................................................................... Art. 1
+Definitions ..................................................................................... Art. 2
 
-Section 5
-Placing on the Market of Combustion Installations
-Conditions for placing on the market .......................................... Art. 20
-Proof of conformity ....................................................................Art. 20a
+Chapter 2 Emissions
+Section 1
+Limitation of Emissions from New Stationary
+Installations
+Preventive limiting of emissions in accordance with
+Annexes 1–4 .................................................................................. Art. 3
+Preventive emission limits specified by the authorities ................. Art. 4
+Stricter emission limits ordered by the authorities ........................ Art. 5
+Capture and removal of emissions ................................................. Art. 6
 
-Section 5a Placing on the Market of Machinery
-Conditions for placing on the market ........................................ Art. 20b
-Proof of conformity ....................................................................Art. 20c
+Section 2
+Limitation of Emissions from Existing
+Stationary Installations
+Preventive limiting of emissions ................................................... Art. 7
+Mandatory retrofitting ................................................................... Art. 8
+Stricter emission limits .................................................................. Art. 9
+Time limits for retrofitting ........................................................... Art. 10
+Relief............................................................................................ Art. 11
 
-Section 6 Thermal Fuels
-Requirements ............................................................................... Art. 21
-Declaration ................................................................................... Art. 22
-..................................................................................................... Art. 23
+Section 3 Control of Stationary Installations
+Emission declaration .................................................................... Art. 12
+Emission measurements and inspections ..................................... Art. 13
+Measurement procedures ............................................................. Art. 14
+Assessment of emissions ............................................................. Art. 15
+Bypass lines and malfunctions..................................................... Art. 16
 
-Section 7 Motor Fuels
-Requirements ............................................................................... Art. 24
-Declaration ................................................................................... Art. 25
-Installations for unleaded petrol .................................................. Art. 26
+Section 4
+Emissions from Vehicles and Transport
+Infrastructure
+Preventive limiting of emissions from vehicles........................... Art. 17
+Preventive limiting of emissions from transport
+infrastructure ................................................................................ Art. 18
 
-Section 8 Waste Incineration
-Incineration in installations.........................................................Art. 26a
-Incineration outside of installations ........................................... Art. 26b
-
-Chapter 3 Ambient Air Pollution Levels
-Section 1 Determination and Assessment
-Determination of ambient air pollution levels ............................. Art. 27
-Ambient air pollution forecast ..................................................... Art. 28
-Monitoring in relation to individual installations ........................ Art. 29
-Assessment of ambient air pollution levels ................................. Art. 30
-
-90
+92
 
 Air Pollution Control Ordinance
 
 814.318.142.1
 
+Measures to control excessive ambient air pollution levels
+from traffic....................................................................................Art. 19
+
+Section 4a
+Requirements for Construction Machines and Particle
+Filter Systems
+Requirements ..............................................................................Art. 19a
+Proof of conformity ....................................................................Art. 19b
+
+Section 5
+Placing on the Market of Combustion Installations
+Conditions for placing on the market ...........................................Art. 20
+Proof of conformity .................................................................... Art. 20a
+
+Section 5a Placing on the Market of Machinery
+Conditions for placing on the market .........................................Art. 20b
+Proof of conformity .................................................................... Art. 20c
+
+Section 6 Thermal Fuels
+Requirements ................................................................................Art. 21
+Declaration ...................................................................................Art. 22
+Repealed .......................................................................................Art. 23
+
+Section 7 Motor Fuels
+Requirements ................................................................................Art. 24
+Declaration ...................................................................................Art. 25
+Installations for unleaded petrol ...................................................Art. 26
+
+Section 8 Waste Incineration
+Incineration in installations ........................................................ Art. 26a
+Incineration outside of installations............................................Art. 26b
+
+Chapter 3 Ambient Air Pollution Levels
+Section 1 Determination and Assessment
+Determination of ambient air pollution levels ..............................Art. 27
+Ambient air pollution forecast ......................................................Art. 28
+Monitoring in relation to individual installations .........................Art. 29
+Assessment of ambient air pollution levels ..................................Art. 30
+
+93
+
+814.318.142.1
+
+Protection of the Ecological Balance
+
 Section 2
 Measures to Control Excessive Ambient Air
 Pollution Levels
-Preparation of an action plan ........................................................Art. 31
-Content of the action plan.............................................................Art. 32
-Putting the action plan into effect .................................................Art. 33
-Applications from the cantons ......................................................Art. 34
+Preparation of an action plan ....................................................... Art. 31
+Content of the action plan ............................................................ Art. 32
+Putting the action plan into effect ................................................ Art. 33
+Applications from the cantons ..................................................... Art. 34
 
 Chapter 4 Final Provisions
 Section 1 Enforcement
-Enforcement by the cantons .........................................................Art. 35
-Enforcement by the Confederation ...............................................Art. 36
+Enforcement by the cantons......................................................... Art. 35
+Enforcement by the Confederation .............................................. Art. 36
 Market surveillance for construction machines and their
 particle filter systems, combustion installations and
-machinery .....................................................................................Art. 37
-Thermal and motor fuels ..............................................................Art. 38
-Air pollution surveys ....................................................................Art. 39
-Geoinformation........................................................................... Art. 39a
+machinery .................................................................................... Art. 37
+Thermal and motor fuels .............................................................. Art. 38
+Air pollution surveys ................................................................... Art. 39
+Geoinformation ...........................................................................Art. 39a
 
 Section 2 Amendment and Repeal of Existing
 Legislation
-......................................................................................................Art. 40
-Repeal of existing legislation .......................................................Art. 41
+Repealed ...................................................................................... Art. 40
+Repeal of existing legislation....................................................... Art. 41
 
 Section 3 Transitional Provisions
-......................................................................................................Art. 42
+..................................................................................................... Art. 42
 
 Section 4 Commencement
-......................................................................................................Art. 43
+..................................................................................................... Art. 43
 
 Final provisions of the Amendment of
 20 November 1991
@@ -7386,11 +7582,11 @@ Final provisions of the Amendment of
 Final provisions of the Amendment of 25 August 1999
 Final provisions of the Amendment of 30 April 2003
 Final provisions of the Amendment of 23 June 2004
-91
+94
+
+Air Pollution Control Ordinance
 
 814.318.142.1
-
-Protection of the Ecological Balance
 
 Final provisions of the Amendment of 4 July 2007
 Transitional provisions relating to the Amendment of
@@ -7399,12 +7595,22 @@ Transitional provisions relating to the Amendment of
 18 June 2010
 Transitional provisions relating to the Amendment of
 14 October 2015
-Annex 1
-Annex 2
-Annex 3
-Annex 4
-Annex 5
-Annex 6
-Annex 7
+Annexes
+General preventive emission limits ........................................... Annex 1
+Additional or different emission limitation requirements
+for particular installations .......................................................... Annex 2
+Additional or different emission limitation requirements
+for combustion installations ...................................................... Annex 3
+Requirements for combustion installations, construction
+machines and particle filter systems, and machinery ................ Annex 4
+Requirements for thermal and motor fuels ................................ Annex 5
+Minimum stack height ............................................................... Annex 6
+Ambient limit values for air pollutants ...................................... Annex 7
 
-92
+95
+
+814.318.142.1
+
+96
+
+Protection of the Ecological Balance

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/208_208_208"
 title: "Ordonnance du 16 décembre 1985 sur la protection de l'air (OPair)"
 short: "OPair"
 lang: "fr"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20160801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20160801-fr-pdf-a.pdf"
+version: "2017-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/208_208_208/20170401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-208_208_208-20170401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sur la protection de l’air
 814.318.142.1
 
 (OPair)
-du 16 décembre 1985 (Etat le 1er août 2016)
+du 16 décembre 1985 (Etat le 1er avril 2017)
 
 Le Conseil fédéral suisse,
-vu les art. 12, 13, 16 et 39 de la loi du 7 octobre 1983 sur la protection
-de l’environnement (loi)1,
+vu les art. 12, 13, 16 et 39 de la loi du 7 octobre 1983 sur la protection de
+l’environnement (loi)1,
 arrête:
 
 Chapitre 1
@@ -2837,10 +2837,6 @@ Cubilots
 
 Usines d’aluminium
 
-44
-
-Installations de fusion pour les métaux non ferreux
-
 72
 
 34
@@ -2849,10 +2845,15 @@ Mise à jour selon le ch. II des O du 20 nov. 1991 (RO 1992 124), du 15 déc. 19
 (RO 1998 223), le ch. 5 de l’annexe 2 à l’O du 23 juin 1999 sur les produits phytosanitaires (RO 1999 2045), le ch. II de l’O du 30 avr. 2003 (RO 2003 1345), le ch. II 5 de
 l’annexe 3 à l’O du 22 juin 2005 sur les mouvements de déchets (RO 2005 4199), le ch. II
 des O du 4 juil. 2007 (RO 2007 3875), du 18 juin 2010 (RO 2010 2965), du 14 oct. 2015
-(RO 2015 4171) et le ch. 7 de l’annexe 6 de l’O du 4 déc. 2015 sur les déchets, en vigueur
-depuis le 1er janv. 2016 (RO 2015 5699).
+(RO 2015 4171), le ch. 7 de l’annexe 6 de l’O du 4 déc. 2015 sur les déchets
+(RO 2015 5699) et le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017
+(RO 2017 715).
 
 Protection de l’air. O
+
+44
+
+Installations de fusion pour les métaux non ferreux
 
 45
 
@@ -2861,8 +2862,6 @@ Installations de zingage
 46
 
 Installations pour la fabrication d’accumulateurs au plomb
-
-814.318.142.1
 
 47
 
@@ -2875,6 +2874,8 @@ Aciéries électriques
 5
 
 Agriculture et denrées alimentaires
+
+814.318.142.1
 
 51
 
@@ -2967,7 +2968,6 @@ Installations de traitement de surfaces
 88
 
 Chantiers
-
 35
 
 814.318.142.1
@@ -3106,7 +3106,6 @@ Composés du fluor
 1 La limitation des émissions pour les composés du fluor selon l’annexe 1, ch. 5 et 6,
 
 n’est pas applicable.
-
 74
 
 La norme mentionnée peut être consultée gratuitement auprès de l’Office fédéral de
@@ -4173,7 +4172,7 @@ les déchets gazeux selon l’annexe 5, ch. 41, al. 2;
 
 i.
 
-les déchets selon l’annexe 5, ch. 3, al. 2, let. b.
+les déchets selon l’annexe 5, ch. 31, al. 2, let. b.
 
 3 Sont réputés déchets spéciaux les déchets désignés comme tels dans la liste des
 
@@ -4213,17 +4212,17 @@ installations pour l’incinération de déchets liquides:
 
 b.
 
-installations pour l’incinération de déchets gazeux seuls
-ou avec des déchets liquides:
+installations pour l’incinération de déchets gazeux seuls ou
+avec des déchets liquides:
 
 3 % (% vol)
 
-installations pour l’incinération de déchets solides seuls
-ou avec des déchets liquides ou gazeux:
+c.
+
+installations pour l’incinération de déchets solides seuls ou
+avec des déchets liquides ou gazeux:
 
 11 % (% vol)
-
-c.
 
 2 Pour évaluer les émissions, on calculera la moyenne des valeurs enregistrées pen-
 
@@ -4235,6 +4234,10 @@ Valeurs limites d’émission
 
 1 Les émissions ne dépasseront pas les valeurs suivantes:
 
+80
+
+54
+
 a.
 
 poussières:
@@ -4243,13 +4246,14 @@ poussières:
 
 b.
 
-plomb et zinc, ainsi que leurs composés
-exprimés en métaux, au total:
+plomb et zinc, ainsi que leurs composés exprimés en métaux,
+au total:
 
 1 mg/m3
 
-mercure et cadmium, ainsi que leurs composés,
-exprimés en métaux, par substance:
+c.
+
+mercure et cadmium, ainsi que leurs composés, exprimés en métaux, par substance:
 
 0,05 mg/m3
 
@@ -4261,29 +4265,35 @@ oxydes de soufre, exprimés en anhydride sulfureux:
 
 e.
 
-oxydes d’azote (monoxyde et dioxyde),
-exprimés en dioxyde d’azote, pour un débit massique
-égal ou supérieur à 2,5 kg/h:
+oxydes d’azote (monoxyde et dioxyde), exprimés en dioxyde
+d’azote, pour un débit massique égal ou supérieur à 2,5 kg/h:
 
 80 mg/m3
 
-composés chlorés inorganiques sous forme de gaz,
-exprimés en acide chlorhydrique:
+f.
+
+composés chlorés inorganiques sous forme de gaz, exprimés
+en acide chlorhydrique:
 
 20 mg/m3
 
-composés fluorés inorganiques sous forme de gaz,
-exprimés en acide fluorhydrique:
+g.
+
+composés fluorés inorganiques sous forme de gaz, exprimés
+en acide fluorhydrique:
 
 2 mg/m3
 
-ammoniac et composés de l’ammonium,
-exprimés en ammoniac:
+h.
+
+ammoniac et composés de l’ammonium, exprimés en ammoniac:
 
 5 mg/m3
 
-matières organiques sous forme de gaz,
-exprimées en carbone total:
+i.
+
+matières organiques sous forme de gaz, exprimées en carbone
+total:
 
 20 mg/m3
 
@@ -4295,22 +4305,9 @@ monoxyde de carbone:
 
 l.
 
-dibenzo-p-dioxines polychlorées (dioxines) et
-dibenzofuranes (furanes), exprimés en somme
-des équivalents de toxicité selon la norme EN 1948-180
+dibenzo-p-dioxines polychlorées (dioxines) et dibenzofuranes (furanes), exprimés en somme des équivalents de toxicité selon la norme EN 1948-180
 
 0,1 ng/m3
-
-c.
-
-f.
-g.
-h.
-i.
-
-80
-
-54
 
 La norme peut être consultée gratuitement auprès de l’Office fédéral de l’environnement,
 Worblentalstrasse 68, 3063 Ittigen ou obtenue contre paiement auprès de l’Association
@@ -4408,7 +4405,7 @@ présent chiffre s’applique aux installations pour l’incinération ou pour l
 décomposition thermique de bois usagé et de déchets des matières suivantes, mélangés ou non à du bois de chauffage au sens de l’annexe 5:
 a.
 
-bois usagé selon l’annexe 5, ch. 3, al. 2, let. a;
+bois usagé selon l’annexe 5, ch. 31, al. 2, let. a;
 
 b.
 
@@ -5104,12 +5101,13 @@ les chauffages au charbon ayant une puissance calorifique ne dépassant pas
 f.
 
 les chauffages au bois ayant une puissance calorifique ne dépassant pas
-70 kW, pour autant qu’ils soient alimentés exclusivement avec du bois pur, à
-l’état naturel au sens de l’annexe 5, ch. 3, al. 1, let. a ou b.
+70 kW, pour autant qu’ils soient alimentés exclusivement avec du bois de
+chauffage au sens de l’annexe 5, ch. 31, al. 1, let. a, b ou d, ch. 1.
 Nouvelle teneur selon le ch. II de l’O du 20 nov. 1991 (RO 1992 124). Mise à jour selon le
 ch. II des O du 15 déc. 1997 (RO 1998 223), du 23 juin 2004 (RO 2004 3561), du
 4 juil. 2007 (RO 2007 3875), du 22 oct. 2008 (RO 2008 5163), du 18 juin 2010
-(RO 2010 2965) et du 14 oct. 2015, en vigueur depuis le 16 nov. 2015 (RO 2015 4171).
+(RO 2010 2965), du 14 oct. 2015 (RO 2015 4171) et le ch. I de l’O du 3 mars 2017, en
+vigueur depuis le 1er avr. 2017 (RO 2017 715).
 
 65
 
@@ -5613,16 +5611,17 @@ Type d’installation et de combustible
 
 1 Dans les installations de combustion alimentées au bois, on n’utilisera que du bois
 
-de chauffage conforme à l’annexe 5, ch. 3, al. 1, qui a le type, la qualité et l’humidité
-adaptés à ces installations.
+de chauffage conforme à l’annexe 5, ch. 31, al. 1, qui a le type, la qualité et
+l’humidité adaptés à ces installations.
 2 En outre, dans les installations de combustion de puissance calorifique inférieure
 
 ou égale à 40 kW et alimentées manuellement, ainsi que dans les cheminées, on
-n’utilisera que du bois à l’état naturel au sens de l’annexe 5, ch. 31, al. 1, let. a.
+n’utilisera que du bois en morceaux au sens de l’annexe 5, ch. 31, al. 1, let. a ou d,
+ch. 1.
 3 De plus, dans les installations de combustion automatiques de puissance calorifique
 
-inférieure ou égale à 40 kW, on n’utilisera que du bois à l’état naturel au sens de
-l’annexe 5, ch. 31, al. 1, let. a et b.
+inférieure ou égale à 40 kW, on n’utilisera que du bois de chauffage au sens de
+l’annexe 5, ch. 31, al. 1, let. a, b ou d, ch. 1.
 
 70
 
@@ -5636,54 +5635,31 @@ Valeurs limites d’émission
 
 1 Les émissions des installations de combustion alimentées au bois selon l’annexe 5,
 
-ch. 3, al. 1, ne dépasseront pas les valeurs limites suivantes:
+ch. 31, al. 1, ne dépasseront pas les valeurs limites suivantes:
 Puissance calorifique
-jusqu’à
-70 kW
 
 Bois de chauffage
 – Grandeur de référence:
-les valeurs limites se rapportent à une
-teneur en oxygène des effluents gazeux
-de
-%vol
-13
-– Particules solides au total:
-er
-3
-– à partir du 1 septembre 2007
-mg/m
-–
-– à partir du 1er janvier 2008
-mg/m3
-–
-er
-3
-– à partir du 1 janvier 2012
-mg/m
-–
+les valeurs limites se rapportent à
+une teneur en oxygène des effluents
+gazeux de
+– Particules solides au total
 – Monoxyde de carbone (CO):
-– pour le bois de chauffage selon
-l’annexe 5, ch. 3, al. 1, let. a et b
-– à partir du 1er septembre 2007 mg/m3 40002
-– à partir du 1er janvier 2012
-mg/m3 40002
-– pour le bois de chauffage selon
-l’annexe 5, ch. 3, al. 1, let. c
-– à partir du 1er septembre 2007 mg/m3 1000
-– à partir du 1er janvier 2012
-mg/m3 1000
-– Oxydes d’azote (NOx), exprimés en
-dioxyde d’azote (NO2)
-mg/m3 3
+– pour le bois de chauffage
+selon l’annexe 5, ch. 31, al. 1,
+let. a, b ou d, ch. 1
+– pour le bois de chauffage
+selon l’annexe 5, ch. 31, al. 1,
+let. c ou d, ch. 2
+– Oxydes d’azote (NOx), exprimés
+en dioxyde d’azote (NO2)
 – Substances organiques sous forme
-gazeuse, exprimées en carbone total (C) mg/m3
-–
-– Ammoniac et composés de
-4
-3
-–
-l’ammonium, exprimés en ammoniac mg/m
+gazeuse, exprimées en carbone total
+(C)
+– Ammoniac et composés de l’ammonium, exprimés en ammoniacd
+
+jusqu’à
+70 kW
 
 de
 70 kW
@@ -5704,60 +5680,58 @@ plus de
 10 MW
 
 13
+–
 
 13
+50a
+
+13
+20
 
 11
+20
 
 11
-
-150
-150
-501
-
-150
-20
-20
-
-20
-20
-20
-
-10
-10
 10
 
-1000
-500
+mg/m3 4000b
 
 500
-500
 
-250
-250
-
-150
-150
-
-1000
-500
-
-500
 500
 
 250
+
+150
+
+mg/m3 1000
+
+%vol
+mg/m3
+
+500
+
+500
+
 250
 
 150
+
+mg/m3
+
+c
+
+c
+
+c
+
+c
+
 150
 
-3
+mg/m3
 
-3
-
-3
-
-150
+–
 
 –
 
@@ -5766,6 +5740,10 @@ plus de
 –
 
 50
+
+mg/m3
+
+–
 
 –
 
@@ -5778,12 +5756,13 @@ plus de
 Remarques:
 – Un tiret dans le tableau signifie qu’aucune limitation n’est prescrite ni dans l’annexe 3 ni
 dans l’annexe 1.
-1 Valeur limite pour les particules solides émises par les chaudières manuelles à bûches pour
-le bois de chauffage selon l’annexe 5, ch. 3, al. 1, let. a, d’une puissance calorifique maximale de 120 kW: 100 mg/m3.
-2 Non applicable aux fourneaux de chauffage central.
-3 Voir la valeur limite pour l’oxyde d’azote, annexe 1, ch. 6.
-4 Cette limite d’émission n’a de sens que pour les installations de combustion équipées d’un
-dispositif de dénitrification.
+a Valeur limite pour les particules solides émises par les chaudières manuelles à bûches
+pour le bois de chauffage selon l’annexe 5, ch. 31, al. 1, let. a ou d, ch. 1, d’une puissance
+calorifique maximale de 120 kW: 100 mg/m3.
+b Non applicable aux fourneaux de chauffage central.
+c Voir la valeur limite pour l’oxyde d’azote, annexe 1, ch. 6.
+d Cette limite d’émission n’a de sens que pour les installations de combustion équipées
+d’un dispositif de dénitrification.
 2 Sont réservées les exigences particulières relatives aux nouvelles installations de
 
 combustion chargées manuellement au sens du ch. 523.
@@ -5818,9 +5797,10 @@ Mesure et contrôle
 
 à 70 kW, la valeur limite d’émission pour le monoxyde de carbone est généralement
 réputée respectée lorsqu’il est établi que l’installation est exploitée dans les règles et
-alimentée exclusivement en bois à l’état naturel au sens de l’annexe 5, ch. 3, al. 1,
-let. a et b. Si des émissions de fumées ou d’odeurs sont constatées ou à craindre,
-l’autorité peut faire procéder à des mesures d’émissions ou à d’autres investigations.
+alimentée exclusivement en bois de chauffage au sens de l’annexe 5, ch. 31, al. 1,
+let. a, b ou d, ch. 1. Si des émissions de fumées ou d’odeurs sont constatées ou à
+craindre, l’autorité peut faire procéder à des mesures d’émissions ou à d’autres
+investigations.
 2 Sont déterminantes pour l’évaluation les émissions moyennes mesurées pendant
 
 une période d’une demi-heure. L'OFEV recommande des méthodes de mesure et
@@ -5860,19 +5840,20 @@ b. installations de combustion d’une puissance calorifique supérieure à
 110 mg/m3
 – Ammoniac et composés de l’ammonium, exprimés en ammoniaca
 30 mg/m3
-a
 
 72
+
+Protection de l’air. O
+
+a
+
+814.318.142.1
 
 Remarque:
 Cette limite d’émission n’a de sens que pour les installations de combustion équipées d’un
 dispositif de dénitrification.
 
-Protection de l’air. O
-
 62
-
-814.318.142.1
 
 Dispositions complémentaires relatives aux émissions d’oxydes
 d’azote
@@ -5903,13 +5884,13 @@ Normes énergétiques
 
 a.
 
-b.
-
 chaudières et générateurs de vapeur équipés
 d’un brûleur à air pulsé à une seule allure ou
 équipés de brûleurs atmosphériques
 
 7%
+
+b.
 
 chaudières et générateurs de vapeur équipés d’un brûleur
 à air pulsé à deux allures:
@@ -6518,8 +6499,9 @@ de l’huile de chauffage «extra-légère».
 Mise à jour selon le ch. II de l’O du 20 nov. 1991 (RO 1992 124), le ch. I de l’O du
 25 août 1999 (RO 1999 2498), le ch. II des O du 23 juin 2004 (RO 2004 3561), du
 4 juil. 2007 (RO 2007 3875), du 19 sept. 2008 (RO 2008 4639), du 18 juin 2010
-(RO 2010 2965) et les ch. I et II de l’O du 14 oct. 2015, en vigueur depuis le 16 nov. 2015
-(RO 2015 4171). Voir aussi les disp. trans. de la mod. du 19 sept. 2008, ci-devant.
+(RO 2010 2965), les ch. I et II de l’O du 14 oct. 2015 (RO 2015 4171) et le ch. I de l’O du
+3 mars 2017, en vigueur depuis le 1er avr. 2017 (RO 2017 715). Voir aussi les disp. trans.
+de la mod. du 19 sept. 2008, ci-devant.
 
 814.318.142.1
 
@@ -6536,8 +6518,8 @@ Nickel
 Vanadium
 Zinc
 Phosphore
-Hydrocarbures aromatiques
-polychlorés (p. ex. le PCB)
+Hydrocarbures aromatiques polychlorés
+(p. ex. le PCB)
 
 50 mg/kg
 50 mg/kg
@@ -6583,7 +6565,8 @@ Définitions
 a.
 
 le bois à l’état naturel et en morceaux, y compris son écorce, en particulier
-les bûches, les briquettes, les brindilles et les pives;
+les bûches, les briquettes, les brindilles et les pives ainsi que les chutes de
+bois massif inutilisées obtenues exclusivement par transformation mécanique;
 
 b.
 
@@ -6594,10 +6577,7 @@ ponceuse et les écorces;
 c.
 
 les résidus de l’industrie du bois et de son artisanat, dans la mesure où le bois
-n’est pas imprégné d’un enduit ni recouvert d’un revêtement renfermant des
-composés organo-halogénés.
-
-2 Ne sont pas réputés bois de chauffage:
+est peint, pourvu d’un revêtement, collé ou traité de manière similaire; à
 
 81
 
@@ -6605,19 +6585,28 @@ composés organo-halogénés.
 
 Protection de l’équilibre écologique
 
+l’exclusion du bois imprégné d’un enduit ou recouvert d’un revêtement renfermant des composés organo-halogénés;
+d.
+
+le bois usagé non traité sous forme de:
+1. piquets de clôture, rames à haricots et autres objets en bois massif employés pour le jardinage ou l’agriculture,
+2. palettes à usage unique en bois massif.
+
+2 Ne sont pas réputés bois de chauffage:
+
 a.
 
 le bois usagé issu de la démolition, de la transformation ou de la rénovation
-de bâtiments, les résidus de chantier, le bois usagé provenant d’emballages, y
-compris les palettes, les vieux meubles et les mélanges de bois usagé et de
-bois de chauffage au sens de l’al. 1;
+de bâtiments, les résidus de chantier, les vieux meubles, le bois usagé provenant d’emballages, y compris les palettes et les mélanges de bois usagé et de
+bois de chauffage au sens de l’al. 1, à l’exception des palettes qui satisfont
+aux exigences de l’al. 1, let. d, ch. 2;
 
 b.
 
 les autres substances en bois, telles que:
-1. le bois usagé ou les déchets de bois imprégnés, enduits de produits de
-conservation ou qui présentent un revêtement renfermant des composés
-organo-halogénés ou des composés contenant du plomb,
+1. le bois usagé ou les déchets de bois qui ont été traités avec des produits
+de conservation du bois selon un procédé d’imprégnation sous pression
+ou qui présentent un revêtement renfermant des composés organohalogénés ou des composés contenant du plomb,
 2. les déchets de bois usagé ayant été traités intensivement avec des produits de conservation du bois comme le pentachlorophénol,
 3. les mélanges de tels déchets avec du bois de chauffage au sens de l’al. 1
 ou du bois usagé selon la let. a.
@@ -6629,6 +6618,13 @@ Exigences concernant les granulés et les briquettes de bois
 Les granulés et les briquettes de bois, réputés bois à l’état naturel au sens du ch. 31,
 al. 1, let. a et b, ne peuvent être importés à titre commercial ou mis dans le commerce
 que si:
+
+91
+
+92
+
+82
+
 a.
 
 les granulés répondent aux exigences de la norme SN EN ISO 17225-2 (Biocombustibles solides – Classes et spécifications des combustibles – Partie 2:
@@ -6641,6 +6637,17 @@ les briquettes répondent aux exigences de la norme SN EN 17225-3 (Biocombustibl
 Classes de briquettes de bois92), posées aux classes de propriétés A1 ou A2,
 ou sont de qualité équivalente.
 
+La norme peut être consultée gratuitement auprès de l’Office fédéral de l’environnement,
+Worblentalstrasse 68, 3063 Ittigen ou obtenue contre paiement auprès de l’Association
+suisse de normalisation, Bürglistrasse 29, 8400 Winterthour, www.snv.ch
+La norme peut être consultée gratuitement auprès de l’Office fédéral de l’environnement,
+Worblentalstrasse 68, 3063 Ittigen ou obtenue contre paiement auprès de l’Association
+suisse de normalisation, Bürglistrasse 29, 8400 Winterthour, www.snv.ch
+
+814.318.142.1
+
+Protection de l’air. O
+
 4
 41
 
@@ -6648,12 +6655,6 @@ Combustibles et carburants gazeux
 Définition
 
 1 Sont réputés combustibles ou carburants gazeux:
-
-91
-
-92
-
-82
 
 a.
 
@@ -6667,17 +6668,6 @@ le gaz liquide composé de propane ou de butane, ou d’un mélange des deux;
 c.
 
 l’hydrogène;
-
-La norme peut être consultée gratuitement auprès de l’Office fédéral de l’environnement,
-Worblentalstrasse 68, 3063 Ittigen ou obtenue contre paiement auprès de l’Association
-suisse de normalisation, Bürglistrasse 29, 8400 Winterthour, www.snv.ch
-La norme peut être consultée gratuitement auprès de l’Office fédéral de l’environnement,
-Worblentalstrasse 68, 3063 Ittigen ou obtenue contre paiement auprès de l’Association
-suisse de normalisation, Bürglistrasse 29, 8400 Winterthour, www.snv.ch
-
-814.318.142.1
-
-Protection de l’air. O
 
 d.
 
@@ -6730,6 +6720,10 @@ kPa
 % (V/V)
 – benzène
 % (V/V)
+– Teneur en oxygène
+– Composés oxygénés:
+
+% (m/m)
 
 Minimuma Maximuma Essaib
 
@@ -6757,56 +6751,9 @@ Minimuma Maximuma Essaib
 35,0
 1,00
 
-% (m/m)
-
 –
 
 3,7
-
-méthanol
-% (V/V)
-éthanol
-% (V/V)
-alcool isopropylique % (V/V)
-alcool butylique ter- % (V/V)
-tiaire
-– alcool iso-butylique
-% (V/V)
-– éther (5 atomes ou plus
-de carbone)
-% (V/V)
-– autres composés oxye
-génés
-% (V/V)
-
-–
-–
-–
-–
-
-3,0
-10,0
-12,0
-15,0
-
-–
-
-15,0
-
-–
-
-22,0
-
-–
-
-15,0
-
-– Teneur en oxygène
-– Composés oxygénés:
-–
-–
-–
-–
 
 EN ISO 5164
 EN ISO 5163
@@ -6834,15 +6781,54 @@ Unité
 
 Minimuma Maximuma Essaib
 
-– Teneur en soufre
-– Teneur en plomb
+–
+–
+–
+–
 
+méthanol
+% (V/V)
+éthanol
+% (V/V)
+alcool isopropylique % (V/V)
+alcool butylique ter- % (V/V)
+tiaire
+– alcool iso-butylique
+% (V/V)
+– éther (5 atomes ou plus
+de carbone)
+% (V/V)
+– autres composés oxye
+génés
+% (V/V)
+– Teneur en soufre
 mg/kg
+– Teneur en plomb
 mg/l
 
 –
 –
+–
+–
 
+3,0
+10,0
+12,0
+15,0
+
+–
+
+15,0
+
+–
+
+22,0
+
+–
+–
+–
+
+15,0
 10,0
 5,0
 
@@ -6921,6 +6907,12 @@ commerce doit être colorée en bleu.
 Huile diesel
 
 L’huile diesel ne peut être importée à des fins commerciales ou mise dans le commerce qu’à condition de répondre aux exigences suivantes:
+84
+
+814.318.142.1
+
+Protection de l’air. O
+
 Paramètre
 
 Unité
@@ -6930,8 +6922,8 @@ Huile diesel
 – Densité à 15 °C
 – Distillation: 95 % (V/V)
 recueillie à
-
-84
+– Hydrocarbures aromatiques polycycliques
+– Teneur en soufre
 
 Minimuma Maximuma Essaib
 
@@ -6956,19 +6948,6 @@ EN ISO 3675, EN ISO 12185
 360
 
 EN ISO 3405, EN ISO 3924
-
-814.318.142.1
-
-Protection de l’air. O
-
-Paramètre
-
-Unité
-
-Minimuma Maximuma Essaib
-
-– Hydrocarbures aromatiques polycycliques
-– Teneur en soufre
 
 % (m/m)
 mg/kg
@@ -7151,70 +7130,87 @@ flancs de coteaux ou dépressions du terrain.
 
 Symboles
 
-H (m)
-H0 (m)
-H1 (m)
-I (m)
-I1 (m)
-f (–)
+H (m) =
+
+hauteur de construction de la cheminée
+
+H0 (m) =
+
+paramètre pour le détermination de la hauteur H1
+
+H1 (m) =
+
+hauteur minimale de la cheminée en terrain plat sans obstacles
+
+I
+
+hauteur des obstacles déterminants les plus élevés
+
+(m) =
+
+I1 (m) =
+
+surhaussement pour les zones de construction et de végétation
+
+f
+
+(–)
 
 =
-=
-=
-=
-=
-=
 
-g (–)
+facteur de correction pour les effets de longue durée dus aux vents
+canalisés
 
-=
+g
 
-Q (g/h)
+(–)
 
 =
+
+facteur de correction pour les zones de construction et de végétation
+
+Q (g/h) =
+
+débit massique du polluant atmosphérique émis; les émissions
+d’oxydes d’azote (monoxyde et dioxyde) sont exprimées en dioxyde
+d’azote
 
 Rn (m3/h)
 
-=
+= débit volumique des effluents gazeux dans les conditions standard
+(0°C, 1013 mbar)
 
-t (°C)
-t (°C)
-F (m4/s3)
-S (µg/m3)
+t
 
-=
-=
-=
-=
+température des effluents gazeux à la sortie de la cheminée
+
+(°C) =
+
+t (°C) =
+
+t – 10°C
+
+F
+
+(m4/s3)
+
+= flux ascensionnel; F = 3,18  10-6 x Rn  t
+
+S
+
+(µg/m3)
+
+= valeur S (voir ch. 3 et 9)
 
 9
-
-hauteur de construction de la cheminée
-paramètre pour le détermination de la hauteur H1
-hauteur minimale de la cheminée en terrain plat sans obstacles
-hauteur des obstacles déterminants les plus élevés
-surhaussement pour les zones de construction et de végétation
-facteur de correction pour les effets de longue durée dus aux
-vents canalisés
-facteur de correction pour les zones de construction et de
-végétation
-débit massique du polluant atmosphérique émis; les émissions
-d’oxydes d’azote (monoxyde et dioxyde) sont exprimées en
-dioxyde d’azote
-débit volumique des effluents gazeux dans les conditions
-standard (0°C, 1013 mbar)
-température des effluents gazeux à la sortie de la cheminée
-t – 10°C
-flux ascensionnel; F = 3,18  10-6 x Rn  t
-valeur S (voir ch. 3 et 9)
 
 Valeur S
 
 Polluant
 
-S (µg/m3)
-
 Poussières en suspension (PM10)1
+
+S (µg/m3)
 
 50
 
@@ -7241,16 +7237,10 @@ Oxydes de soufre, exprimés en dioxyde de soufre
 
 Hydrogène sulfuré
 Oxydes d’azote, exprimés en dioxyde d’azote
+88
 
 5
 100
-
-Substances selon l’annexe 1, ch. 5:
-– classe 1
-
-88
-
-0,5
 
 814.318.142.1
 
@@ -7259,6 +7249,11 @@ Protection de l’air. O
 Polluant
 
 S (µg/m3)
+
+Substances selon l’annexe 1, ch. 5:
+– classe 1
+
+0,5
 
 – classe 2
 
