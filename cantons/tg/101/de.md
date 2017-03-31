@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "101"
 title: "Verfassung des Kantons Thurgau"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/85667/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/85676/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17412"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 101
 
 Verfassung des Kantons Thurgau
-vom 16. März 1987 (Stand 1. Januar 2012)
+vom 16. März 1987 (Stand 1. April 2017)
 
 1. Stellung des Kantons
 § 1
@@ -71,7 +71,8 @@ die Niederlassungsfreiheit.
 § 7
 Eigentumsgarantie
 1 Das Eigentum ist gewährleistet.
-2 Jedermann hat Anspruch auf volle Entschädigung bei Enteignung und bei Eigentumsbeschränkungen, die einer Enteignung gleichkommen.
+2 Jedermann hat Anspruch auf volle Entschädigung bei Enteignung und bei
+Eigentumsbeschränkungen, die einer Enteignung gleichkommen.
 § 8
 Schranken
 1 Einschränkungen von Grundrechten bedürfen einer gesetzlichen Grundlage und erfordern ein überwiegendes öffentliches Interesse.
@@ -108,15 +109,14 @@ Rechtsschutz
 Verfahrensgarantien
 1 Im Verfahren vor Behörden hat jedermann Anspruch auf rechtliches Gehör und auf
 Schutz von Treu und Glauben.
-2 Jedermann hat Anspruch auf Einsicht in Akten, die ihn betreffen, soweit nicht
-überwiegende öffentliche oder private Interessen entgegenstehen.
+2 Jedermann hat Anspruch auf Einsicht in Akten, die ihn betreffen, soweit nicht überwiegende öffentliche oder private Interessen entgegenstehen.
 § 15
 Amtsgeheimnis
 1 Im Verhältnis zu Privaten sowie bei der Verwendung personenbezogener Daten
 sind die Behörden im Rahmen des Gesetzes an das Amtsgeheimnis gebunden.
 § 16
 Verantwortlichkeit
-1 Der Staat haftet nach dem Gesetz für den Schaden, der durch seine Organe verursacht wird.
+1 Der Staat haftet nach dem Gesetz für den Schaden, der durch seine Organe verur sacht wird.
 
 3. Volk und Staatsgewalt
 § 17
@@ -168,7 +168,7 @@ Mehrheitsprinzip
 Volksabstimmung über Gesetze
 1 Gesetze sowie Beschlüsse des Grossen Rates über Staatsverträge und Konkordate
 unterliegen der Volksabstimmung, wenn sich 30 Mitglieder des Grossen Rates dafür
-aussprechen oder 2000 Stimmberechtigte dies innert drei Monaten seit der Veröffentlichung verlangen.
+aussprechen oder 2000 Stimmberechtigte dies innert drei Monaten seit der Veröf fentlichung verlangen.
 § 23
 Volksabstimmung über Finanzbeschlüsse
 1 Beschlüsse des Grossen Rates, die neue einmalige Ausgaben von mehr als
@@ -215,7 +215,8 @@ Verfahren bei Volksinitiativen
 3 Der Grosse Rat entscheidet, ob er der Volksinitiative Folge geben will. Lehnt er sie
 ab, ist sie der Volksabstimmung zu unterbreiten.
 4 Stellt der Grosse Rat der Volksinitiative einen Gegenvorschlag gegenüber, können
-die Stimmberechtigten beiden Vorlagen zustimmen. In der Stichfrage können sie angeben, welcher Vorlage sie den Vorzug geben, falls beide angenommen werden. *
+die Stimmberechtigten beiden Vorlagen zustimmen. In der Stichfrage können sie
+angeben, welcher Vorlage sie den Vorzug geben, falls beide angenommen werden. *
 5 … *
 § 28
 Vorschlagsrecht an den Bund
@@ -232,7 +233,8 @@ Kantonsverfassung (KV)
 § 29
 Unvereinbarkeit
 1 Niemand darf seiner unmittelbaren Aufsichtsbehörde angehören.
-2 Die Mitglieder des Regierungsrates, der Staatsschreiber, die Mitglieder und Ersatzmitglieder des Obergerichtes, des Verwaltungsgerichtes, des Zwangsmassnahmengerichtes und der Rekurskommissionen sowie die nicht vom Volk gewählten Mitarbeiter der Bezirksgerichte und der Gerichte und Verwaltungen des Kantons und seiner öffentlich-rechtlichen Anstalten dürfen nicht dem Grossen Rat angehören. *
+2 Die Mitglieder des Regierungsrates, der Staatsschreiber, die Mitglieder und Ersatzmitglieder des Obergerichtes, des Verwaltungsgerichtes, des Zwangsmassnahmengerichtes und der Rekurskommissionen sowie die nicht vom Volk gewählten Mitarbeiter der Bezirksgerichte und der Gerichte und Verwaltungen des Kantons und seiner
+öffentlich-rechtlichen Anstalten dürfen nicht dem Grossen Rat angehören. *
 3 Mitglieder und Ersatzmitglieder eines Gerichtes oder einer Gemeindebehörde dürfen nicht dem Regierungsrat angehören.
 4 Weitere Unvereinbarkeiten regelt das Gesetz.
 § 30 *
@@ -249,7 +251,7 @@ Geschwister und ihre Ehegatten.
 4 Weitere Ausnahmen vom Verwandtenausschluss regelt das Gesetz.
 § 31
 Ausstand
-1 Mitglieder einer Behörde haben den Ausstand zu wahren, wenn sie in einer Ange legenheit ein unmittelbares oder ein erhebliches mittelbares Interesse haben.
+1 Mitglieder einer Behörde haben den Ausstand zu wahren, wenn sie in einer Angelegenheit ein unmittelbares oder ein erhebliches mittelbares Interesse haben.
 § 32
 Amtsdauer *
 1 Die Amtsdauer der Personen und Behördenmitglieder, die vom Volk oder vom
@@ -283,7 +285,7 @@ in dessen Kommissionen nicht belangt werden.
 § 36
 Rechtssetzung
 1 Der Grosse Rat erlässt in Form des Gesetzes alle grundlegenden und wichtigen
-Rechtssätze, namentlich über Rechte und Pflichten des Einzelnen, über die Organi sation des Kantons, dessen Anstalten und Körperschaften sowie über das Verfahren
+Rechtssätze, namentlich über Rechte und Pflichten des Einzelnen, über die Organisation des Kantons, dessen Anstalten und Körperschaften sowie über das Verfahren
 vor den Behörden. Gesetze sind zweimal zu beraten.
 2 Er beschliesst über Staatsverträge und Konkordate, soweit nicht der Regierungsrat
 zuständig ist. Staatsverträge und Konkordate sind in ihrer Wirkung Gesetzen gleichgestellt.
@@ -295,8 +297,8 @@ Aufsicht
 kantonalen Gerichte sowie die Geschäftsberichte der selbständigen kantonalen Anstalten.
 § 38
 Wahlen
-1 Der Grosse Rat wählt für die Dauer eines Jahres den Präsidenten und den Vizeprä sidenten des Regierungsrates. Der Präsident ist für das folgende Jahr nicht wieder wählbar.
-2 Er wählt den Staatsschreiber, die Präsidenten, die Mitglieder und die Ersatzmitglieder der kantonalen Gerichte sowie den Generalstaatsanwalt. *
+1 Der Grosse Rat wählt für die Dauer eines Jahres den Präsidenten und den Vizepräsidenten des Regierungsrates. Der Präsident ist für das folgende Jahr nicht wieder wählbar.
+2 Er wählt den Staatsschreiber, die Präsidenten, die Mitglieder und die Ersatzmitglie der der kantonalen Gerichte sowie den Generalstaatsanwalt. *
 
 7
 
@@ -369,10 +371,10 @@ oder Veräusserung von dinglichen Rechten an Grundstücken bis zu 500 000 Franke
 neue jährlich wiederkehrende Ausgaben bis zu 20 000 Franken.
 § 46
 Vertretung, Leitung, Aufsicht
-1 Der Regierungsrat vertritt den Kanton und leitet die Verwaltung. Er sorgt im Rahmen des Gesetzes für eine wirksame und wirtschaftliche Organisation sowie für ein
+1 Der Regierungsrat vertritt den Kanton und leitet die Verwaltung. Er sorgt im Rah men des Gesetzes für eine wirksame und wirtschaftliche Organisation sowie für ein
 einfaches Verfahren.
 2 Er beaufsichtigt die Gemeinden und die übrigen Träger staatlicher Aufgaben, soweit das Gesetz nicht andere Aufsichtsorgane vorsieht.
-3 Beim Entscheid über Verwaltungsbeschwerden überprüft er auch, ob die angewen deten Erlasse mit Verfassung und Gesetz übereinstimmen.
+3 Beim Entscheid über Verwaltungsbeschwerden überprüft er auch, ob die angewendeten Erlasse mit Verfassung und Gesetz übereinstimmen.
 § 47
 Gliederung der Verwaltung
 1 Die Verwaltung ist in fünf Departemente und die Staatskanzlei gegliedert.
@@ -402,7 +404,8 @@ Kommissionen
 1 Durch Gesetz, Verordnung oder durch Beschluss des Regierungsrates können
 Kommissionen eingesetzt werden, die den Regierungsrat oder einzelne Departemente in besonderen Fragen beraten.
 2 Diese Kommissionen haben keine Entscheidungsbefugnisse.
-3 Kommissionsmitglieder können auf Amtsdauer, befristet oder unbefristet eingesetzt werden. *
+3 Kommissionsmitglieder können auf Amtsdauer, befristet oder unbefristet eingesetzt
+werden. *
 
 4.4. Richterliche Behörden
 § 51
@@ -483,7 +486,8 @@ Bestand, Gebiet
 der Genehmigung durch den Grossen Rat.
 3 Änderungen im Gebiet politischer Gemeinden bedürfen deren Zustimmung und der
 Genehmigung durch den Regierungsrat.
-4 Aus triftigen Gründen kann der Grosse Rat Änderungen in Bestand oder Gebiet politischer Gemeinden beschliessen, sofern mindestens die Hälfte der betroffenen Gemeinden zustimmt.
+4 Aus triftigen Gründen kann der Grosse Rat Änderungen in Bestand oder Gebiet politischer Gemeinden beschliessen, sofern mindestens die Hälfte der betroffenen
+Gemeinden zustimmt.
 § 59
 Gemeindeautonomie
 1 Die politischen Gemeinden bestimmen ihre Organisation im Rahmen von Verfassung und Gesetz frei.
@@ -497,7 +501,8 @@ Zusammenarbeit
 Zweckverbände
 1 Gemeinden und andere Körperschaften des öffentlichen Rechtes können zur Erfüllung bestimmter Aufgaben Zweckverbände bilden.
 2 Aus triftigen Gründen kann der Grosse Rat Gemeinden verpflichten, Zweckverbände zu bilden oder solchen beizutreten.
-3 Das Gesetz bestimmt den notwendigen Inhalt der Verbandssatzungen. Es gewährleistet den Stimmberechtigten ausreichende Mitwirkungsrechte. Die Verbandssatzungen bedürfen der Genehmigung durch den Regierungsrat.
+3 Das Gesetz bestimmt den notwendigen Inhalt der Verbandssatzungen. Es
+gewährleistet den Stimmberechtigten ausreichende Mitwirkungsrechte. Die Verbandssatzungen bedürfen der Genehmigung durch den Regierungsrat.
 
 12
 
@@ -514,7 +519,8 @@ und des Einzelnen.
 § 63
 Zuständigkeit
 1 Der Kanton darf nur Aufgaben erfüllen, die ihm das Bundesrecht oder diese Verfassung zuweisen.
-2 Weist die Verfassung eine Aufgabe Kanton und Gemeinden zu, sind vorab die Gemeinden verantwortlich, soweit das Gesetz nichts anderes bestimmt.
+2 Weist die Verfassung eine Aufgabe Kanton und Gemeinden zu, sind vorab die
+Gemeinden verantwortlich, soweit das Gesetz nichts anderes bestimmt.
 
 6.2. Aufgaben
 6.2.1. Öffentliche Ordnung
@@ -558,7 +564,8 @@ Spitäler, Pflegeheime, Eingliederung
 6.2.3. Bildung und Kultur
 § 70
 Schulwesen
-1 Kanton und Schulgemeinden unterstützen die Eltern bei der Bildung und Erziehung der Kinder.
+1 Kanton und Schulgemeinden unterstützen die Eltern bei der Bildung und Erziehung
+der Kinder.
 2 Die Volksschule ist obligatorisch.
 3 Der Kanton beaufsichtigt das gesamte Schulwesen.
 § 71
@@ -609,8 +616,12 @@ ein.
 Gleichgewichte der See- und Flusslandschaft am Bodensee, Untersee und Rhein beeinträchtigen.
 § 77
 Raumplanung, Bauwesen
-1 Kanton und Gemeinden ordnen Nutzung und Überbauung des Bodens.
-2 Sie können Massnahmen zur Förderung des Wohnungsbaus treffen.
+1 Kanton und Gemeinden ordnen die zweckmässige und haushälterische Nutzung
+und Überbauung des Bodens. *
+2 Sie sorgen für die Erhaltung des Nichtsiedlungsgebietes. *
+3 Sie treffen Massnahmen für eine qualitativ hochwertige Siedlungsentwicklung
+nach innen und zur Stärkung der Siedlungserneuerung. *
+4 Sie können Massnahmen zur Förderung des Wohnungsbaus treffen. *
 § 78
 Öffentliche Sachen, Wasserbau, Strassen
 1 Kanton und Gemeinden regeln Gebrauch und Nutzung der öffentlichen Sachen,
@@ -618,18 +629,21 @@ Unterhalt und Korrektion der Gewässer sowie das Strassenwesen.
 § 79
 Verkehr
 1 Kanton und Gemeinden sorgen für die verkehrsmässige Erschliessung ihres Gebietes.
-2 Sie fördern den öffentlichen Verkehr und können Verkehrsunternehmen führen.
 
 15
 
 101
+2
 
 Kantonsverfassung (KV)
+
+Sie fördern den öffentlichen Verkehr und können Verkehrsunternehmen führen.
 
 6.2.5. Wirtschaft
 § 80
 Wirtschaftsförderung, Wirtschaftspolizei
-1 Kanton und Gemeinden fördern eine gesunde Entwicklung der thurgauischen Wirtschaft.
+1 Kanton und Gemeinden fördern eine gesunde Entwicklung der thurgauischen
+Wirtschaft.
 2 Sie können die Ausübung wirtschaftlicher Tätigkeiten polizeilich regeln, soweit es
 die öffentliche Ordnung und Sicherheit erfordert.
 § 81
@@ -637,7 +651,7 @@ Land- und Forstwirtschaft
 1 Der Kanton trifft Massnahmen zur Förderung von Land- und Forstwirtschaft.
 2 Er kann eigene Betriebe führen.
 § 82
-Wasser, Energie, Förderung Energieeffizienz
+Wasser, Energie, Förderung Energieeffizienz *
 1 Kanton und Gemeinden sorgen für die Bereitstellung von Wasser und Energie. Sie
 fördern Massnahmen zur sparsamen Verwendung.
 2 Sie können Versorgungs- oder Kraftwerke führen.
@@ -714,7 +728,7 @@ Organisation
 1 Die Landeskirchen ordnen ihre inneren Angelegenheiten selbständig.
 2 Sie regeln Angelegenheiten, die sowohl den staatlichen als auch den kirchlichen
 Bereich betreffen, in einem Erlass, der die demokratischen und rechtsstaatlichen
-Grundsätze zu wahren hat. Dieser unterliegt der Volksabstimmung in der Landeskirche und bedarf der Genehmigung durch den Grossen Rat.
+Grundsätze zu wahren hat. Dieser unterliegt der Volksabstimmung in der Landeskir che und bedarf der Genehmigung durch den Grossen Rat.
 3 Oberste Behörde jeder Landeskirche ist ein Parlament. Dieses erlässt das Organisationsgesetz und wählt die vollziehenden Organe.
 § 93
 Kirchgemeinden
@@ -747,7 +761,8 @@ Kantonsverfassung (KV)
 
 101
 
-Aufgaben, die der Kanton bei Inkrafttreten dieser Verfassung aufgrund eines Gesetzes erfüllt, bedürfen keiner Grundlage in der Verfassung, solange sie nicht erweitert werden.
+Aufgaben, die der Kanton bei Inkrafttreten dieser Verfassung aufgrund eines Gesetzes erfüllt, bedürfen keiner Grundlage in der Verfassung, solange sie nicht erweitert
+werden.
 3
 
 § 97
@@ -760,7 +775,8 @@ Bezirke, Gemeinden
 Verfassung in Kraft tritt. Bis zur gesetzlichen Neuordnung regelt der Regierungsrat
 die notwendigen Zuständigkeiten.
 2 Die Bildung der politischen Gemeinden hat innert zehn Jahren nach Inkrafttreten
-dieser Verfassung zu erfolgen. Danach bezeichnet das Gesetz die politischen Gemeinden, deren Bestand diese Verfassung gewährleistet.
+dieser Verfassung zu erfolgen. Danach bezeichnet das Gesetz die politischen
+Gemeinden, deren Bestand diese Verfassung gewährleistet.
 3 Die Neuordnungen gemäss den Absätzen 1 und 2 haben innert 15 Jahren nach Inkrafttreten dieser Verfassung zu erfolgen.
 § 99 *
 Ende der laufenden Amtsdauern
@@ -770,9 +786,9 @@ der Untersuchungsrichter, des Jugendanwaltes, der Staatsanwälte sowie der Mitgl
 Schweizerischen Strafprozessordnung2) und der Schweizerischen Jugendstrafprozessordnung3).
 § 100
 Inkrafttreten
-1 Diese Verfassung ersetzt die Verfassung des eidgenössischen Standes Thurgau
-vom 28. Februar 1869.
-2 Sie tritt nach Annahme durch das Volk und nach Gewährleistung durch die Eidgenössischen Räte auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft 4).
+1 Diese Verfassung ersetzt die Verfassung des eidgenössischen Standes Thurgau vom
+28. Februar 1869.
+2 Sie tritt nach Annahme durch das Volk und nach Gewährleistung durch die Eidge nössischen Räte auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft 4).
 
 1)
 2)
@@ -793,6 +809,7 @@ Kantonsverfassung (KV)
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 § 18 Abs. 1
 § 20 Abs. 1, 5.
 § 20 Abs. 1, 6.
@@ -817,6 +834,11 @@ Titel 5.1.
 § 56
 § 59 Abs. 3
 § 72
+§ 77 Abs. 1
+§ 77 Abs. 2
+§ 77 Abs. 3
+§ 77 Abs. 4
+§ 82
 § 82 Abs. 3
 § 99
 § 99
@@ -824,6 +846,7 @@ Titel 5.1.
 20
 
 Beschluss
+16.03.1987
 07.03.1991
 17.06.2009
 27.04.2011
@@ -848,11 +871,17 @@ Beschluss
 17.06.2009
 20.12.2000
 10.02.1999
+17.08.2016
+17.08.2016
+17.08.2016
+17.08.2016
+08.12.2010
 08.12.2010
 20.12.2000
 17.06.2009
 
 Inkrafttreten
+01.01.1990
 01.08.1991
 01.01.2011
 01.01.2012
@@ -877,11 +906,17 @@ Inkrafttreten
 01.01.2011
 01.06.2004
 01.10.2001
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.01.2012
 01.01.2012
 01.06.2004
 01.01.2011
 
 Änderung
+Erstfassung
 geändert
 aufgehoben
 geändert
@@ -905,12 +940,18 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
 Titel geändert
 geändert
 aufgehoben
 geändert
 
 Amtsblatt
+ABl. 50/1989
 ABl. 12/1991
 ABl. 26/2009
 ABl. 18/2011
@@ -935,6 +976,11 @@ ABl. 26/2009
 ABl. 26/2009
 ABl. 1/2001
 ABl. 7/1999
+ABl. 34/2016
+ABl. 34/2016
+ABl. 34/2016
+ABl. 34/2016
+ABl. 10/2011
 ABl. 10/2011
 ABl. 1/2001
 ABl. 26/2009
