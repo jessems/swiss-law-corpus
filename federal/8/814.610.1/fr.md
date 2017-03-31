@@ -4,22 +4,22 @@ sr: "814.610.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/714"
 title: "Ordonnance du DETEC du 18 octobre 2005 concernant les listes pour les mouvements de déchets"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/714/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-714-20160701-fr-pdf-a.pdf"
+version: "2017-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/714/20170401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-714-20170401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 814.610.1
 Ordonnance du DETEC
 concernant les listes pour les mouvements de déchets
-du 18 octobre 2005 (Etat le 1er juillet 2016)
+du 18 octobre 2005 (Etat le 1er avril 2017)
 
-Le Département fédéral de l’environnement, des transports, de l’énergie et
-de la communication (DETEC),
-vu les art. 2, 12, al. 2, et 15, al. 3, de l’ordonnance du 22 juin 2005
-sur les mouvements de déchets (OMoD)1,
-vu l’annexe 1.1, ch. 22, de l’ordonnance du 27 février 1991 sur les accidents
-majeurs (OPAM)2,
+Le Département fédéral de l’environnement, des transports, de l’énergie et de la
+communication (DETEC),
+vu les art. 2, 12, al. 2, et 15, al. 3, de l’ordonnance du 22 juin 2005 sur les
+mouvements de déchets (OMoD)1,
+vu l’annexe 1.1, ch. 22, de l’ordonnance du 27 février 1991 sur les accidents majeurs
+(OPAM)2,
 arrête:
 
 Article unique
@@ -89,6 +89,7 @@ Mode d’encodage
 2 On détermine le code d’un déchet de la manière suivante:
 
 3
+
 4
 
 2
@@ -114,8 +115,9 @@ Si le chapitre 16 ne contient pas de code approprié, on choisira parmi les
 chapitres 01 à 12 et 17 à 20 celui qui correspond le mieux à la provenance
 du déchet, et on y prendra le code se terminant par 99 pour «déchet non spécifié ailleurs».
 
-Mise à jour selon le ch. I des O du DETEC du 11 nov. 2009 (RO 2009 6279) et du
-23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1125).
+Mise à jour selon le ch. I des O du DETEC du 11 nov. 2009 (RO 2009 6279), du
+23 mars 2016 (RO 2016 1125) et du 3 mars 2017, en vigueur depuis le 1er avr. 2017
+(RO 2017 721).
 RS 0.814.05
 
 Listes pour les mouvements de déchets. O du DETEC
@@ -478,7 +480,7 @@ Déchets provenant de la transformation du bois et de la fabrication de panneaux
 03 01 05
 03 01 98
 
-sc
+ds
 sc
 
 03 01 99
@@ -2695,9 +2697,9 @@ ds
 
 sc
 
+15 01 98
 15 02
 15 02 02
-15 02 03
 
 ds
 
@@ -2705,7 +2707,7 @@ Déchets d’emballages (y compris les déchets d’emballages
 collectés séparément dans les communes)
 Emballages en papier et en carton
 Emballages en matières plastiques
-Emballages en bois (bois usagé)
+Emballages en bois autres que ceux visés à la rubrique 15 01 98
 Emballages métalliques
 Emballages composites
 Emballages non triés
@@ -2717,12 +2719,11 @@ ou qui sont contaminés par de telles substances ou déchets spéciaux
 Emballages métalliques contenant une matrice poreuse solide
 dangereuse (par exemple amiante), y compris conteneurs à
 pression vides
+Palettes à usage unique en bois massif
 Absorbants, matériaux filtrants, chiffons d’essuyage et vêtements de protection
 Absorbants, matériaux filtrants (y compris les filtres à huile non
 spécifiés ailleurs), chiffons d’essuyage et vêtements de protection
 contaminés par des substances dangereuses
-Absorbants, matériaux filtrants, chiffons d’essuyage et vêtements
-de protection autres que ceux visés à la rubrique 15 02 02
 
 23
 
@@ -2734,7 +2735,12 @@ Protection de l’équilibre écologique
 
 Classification
 
+15 02 03
+
 Description des déchets
+
+Absorbants, matériaux filtrants, chiffons d’essuyage et vêtements
+de protection autres que ceux visés à la rubrique 15 02 02
 
 Chapitre 16
 Déchets non décrits ailleurs dans la liste
@@ -2812,10 +2818,6 @@ sc
 
 ds
 
-16 03 05
-
-ds
-
 24
 
 Véhicules hors d’usage de différents moyens de transport
@@ -2863,15 +2865,30 @@ Rebuts de fabrication et produits non utilisés
 Déchets d’origine minérale contenant des substances dangereuses
 Déchets d’origine minérale autres que ceux visés à la rubrique
 16 03 03
-Déchets d’origine organique contenant des substances dangereuses
 
 Listes pour les mouvements de déchets. O du DETEC
+
+814.610.1
 
 Code
 
 Classification
 
+Description des déchets
+
+16 03 05
+
+ds
+
+Déchets d’origine organique contenant des substances dangereuses
+Déchets d’origine organique autres que ceux visés à la rubrique
+16 03 05
+
 16 03 06
+16 04
+16 04 01
+16 04 02
+16 04 03
 
 ds
 ds
@@ -2920,6 +2937,10 @@ ds
 ds
 
 16 07
+16 07 08
+16 07 09
+16 07 99
+
 ds
 ds
 
@@ -2932,27 +2953,7 @@ ds
 16 08 03
 16 08 04
 16 08 05
-16 08 06
-16 08 07
 
-Description des déchets
-
-Déchets d’origine organique autres que ceux visés à la rubrique
-16 03 05
-
-16 04
-16 04 01
-16 04 02
-16 04 03
-
-16 07 08
-16 07 09
-16 07 99
-
-814.610.1
-
-ds
-ds
 ds
 
 Déchets d’explosifs
@@ -2999,8 +3000,6 @@ transition, non spécifiés ailleurs
 Catalyseurs usagés de processus de craquage (autres que ceux
 visés à la rubrique 16 08 07)
 Catalyseurs usés contenant de l’acide phosphorique
-Liquides usés employés comme catalyseurs
-Catalyseurs usés contaminés par des substances dangereuses
 
 25
 
@@ -3011,6 +3010,17 @@ Protection de l’équilibre écologique
 Code
 
 Classification
+
+Description des déchets
+
+16 08 06
+16 08 07
+
+ds
+ds
+
+Liquides usés employés comme catalyseurs
+Catalyseurs usés contaminés par des substances dangereuses
 
 16 09
 16 09 01
@@ -3052,8 +3062,6 @@ ds
 ds
 
 16 11 06
-
-Description des déchets
 
 Substances oxydantes
 Permanganates, par exemple permanganate de potassium
@@ -3111,10 +3119,6 @@ ds
 
 sc
 
-17 02 98
-
-ds
-
 26
 
 Bois, verre et matières plastiques
@@ -3125,13 +3129,20 @@ Verre et matières plastiques contenant des substances dangereuses
 ou contaminés par de telles substances
 Bois usagé issu de chantiers, de démolitions, de rénovations et de
 transformations
-Déchets de bois problématiques
 
 Listes pour les mouvements de déchets. O du DETEC
 
 Code
 
 Classification
+
+Description des déchets
+
+17 02 98
+
+ds
+
+Déchets de bois problématiques
 
 17 03
 17 03 01
@@ -3164,11 +3175,54 @@ sc
 17 05
 17 05 03
 
+ds
+
+17 05 04
+17 05 05
+
+S
+
 17 05 06
 17 05 07
 17 05 08
 17 05 90
 
+ds
+
+17 05 91
+
+scd
+
+17 05 92
+
+scd
+
+scd
+
+17 05 93
+17 05 94
+17 05 95
+17 05 96
+
+sc
+
+17 05 97
+17 05 98
+
+sc
+sc
+
+814.610.1
+
+Déchets de chantier minéraux (matériaux bitumineux de
+démolition) et autres déchets goudronnés
+Matériaux bitumineux de démolition dont la teneur en HAP
+se situe entre 250 et 1000 mg/kg
+Matériaux bitumineux de démolition dont la teneur en HAP
+ne dépasse pas 250 mg/kg
+Matériaux bitumineux de démolition dont la teneur en HAP
+dépasse 1000 mg/kg, autres déchets goudronnés et goudron
+de houille
 Métaux (y compris leurs alliages)
 Cuivre, bronze, laiton
 Aluminium
@@ -3182,53 +3236,6 @@ Déchets de câbles métalliques contenant des hydrocarbures,
 du goudron ou d’autres substances dangereuses
 Déchets de câbles métalliques autres que ceux visés à la rubrique
 17 04 10
-
-ds
-
-Matériaux d’isolation et déchets de chantier contenant de
-l’amiante
-Matériaux d’isolation contenant de l’amiante
-
-S
-ds
-scd
-scd
-
-17 05 92
-
-scd
-
-17 05 93
-
-17 06
-17 06 01
-
-Déchets de chantier minéraux (matériaux bitumineux de
-démolition) et autres déchets goudronnés
-Matériaux bitumineux de démolition dont la teneur en HAP
-se situe entre 250 et 1000 mg/kg
-Matériaux bitumineux de démolition dont la teneur en HAP
-ne dépasse pas 250 mg/kg
-Matériaux bitumineux de démolition dont la teneur en HAP
-dépasse 1000 mg/kg, autres déchets goudronnés et goudron
-de houille
-
-sc
-sc
-sc
-
-ds
-
-17 05 91
-
-17 05 94
-17 05 95
-17 05 96
-17 05 97
-17 05 98
-
-Description des déchets
-
 Matériaux terreux issus du décapage de la couche supérieure
 et de la couche sous-jacente du sol; matériaux d’excavation et
 de percement; déblais de voie
@@ -3253,39 +3260,27 @@ Matériaux terreux issus du décapage de la couche supérieure et
 de la couche sous-jacente du sol faiblement pollués
 Matériaux d’excavation et de percement faiblement pollués
 Déblais de voie faiblement pollués
-…
+Matériaux terreux issus du décapage de la couche supérieure et
+de la couche sous-jacente du sol peu pollués
 Matériaux d’excavation et de percement peu pollués
 Déblais de voie peu pollués
-
-17 05 04
-17 05 05
-
-814.610.1
 
 27
 
 814.610.1
 
-Protection de l’équilibre écologique
-
 Code
+
+Protection de l’équilibre écologique
 
 Classification
 
-Description des déchets
-
+17 06
+17 06 01
 17 06 03
 
 ds
-
-Autres matériaux d’isolation composés de substances dangereuses
-ou contenant de telles substances
-Matériaux d’isolation autres que ceux visés aux rubriques
-17 06 01 ou 17 06 03
-Déchets de chantier contenant des fibres d’amiante libres ou
-libérables
-Déchets de chantier contenant de l’amiante, autres que ceux visés
-à la rubrique 17 06 05
+ds
 
 17 06 04
 17 06 05
@@ -3314,6 +3309,19 @@ ds
 
 sc
 
+Description des déchets
+
+Matériaux d’isolation et déchets de chantier contenant de
+l’amiante
+Matériaux d’isolation contenant de l’amiante
+Autres matériaux d’isolation composés de substances dangereuses
+ou contenant de telles substances
+Matériaux d’isolation autres que ceux visés aux rubriques
+17 06 01 ou 17 06 03
+Déchets de chantier contenant des fibres d’amiante libres ou
+libérables
+Déchets de chantier contenant de l’amiante, autres que ceux visés
+à la rubrique 17 06 05
 Déchets de chantier à base de gypse
 Déchets de chantier à base de gypse, contaminés par des substances dangereuses
 Déchets de chantier à base de gypse, autres que ceux visés à la
@@ -3357,12 +3365,7 @@ ds
 ds
 ds
 
-18 02
-18 02 01
-
 28
-
-ds
 
 Déchets provenant de la recherche, des maternités, du diagnostic, du traitement ou de la prévention des maladies
 humaines
@@ -3382,20 +3385,17 @@ Produits chimiques autres que ceux visés à la rubrique 18 01 06
 Déchets cytostatiques
 Médicaments périmés autres que ceux visés à la rubrique 18 01 08
 Déchets d’amalgame dentaire
-Déchets provenant de la recherche, du diagnostic, du traitement ou de la prévention des maladies des animaux
-Déchets présentant un danger de blessure (objets piquants ou
-coupants – « sharps »), autres que ceux visés à la rubrique
-18 02 02
 
 Listes pour les mouvements de déchets. O du DETEC
-
-814.610.1
 
 Code
 
 Classification
 
-Description des déchets
+18 02
+18 02 01
+
+ds
 
 18 02 02
 18 02 03
@@ -3415,6 +3415,14 @@ ds
 ds
 ds
 
+814.610.1
+
+Description des déchets
+
+Déchets provenant de la recherche, du diagnostic, du traitement ou de la prévention des maladies des animaux
+Déchets présentant un danger de blessure (objets piquants ou
+coupants – « sharps »), autres que ceux visés à la rubrique
+18 02 02
 Déchets infectieux
 Déchets dont la collecte et l’élimination ne font pas l’objet de
 prescriptions particulières pour prévenir les infections
@@ -3477,13 +3485,6 @@ ds
 
 ds
 
-19 02 06
-19 02 07
-19 02 08
-
-ds
-ds
-
 Déchets de l’incinération ou de la pyrolyse de déchets
 Déchets de déferraillage des mâchefers
 Gâteaux de filtration provenant de l’épuration des fumées
@@ -3513,32 +3514,27 @@ Déchets prémélangés contenant au moins un type de déchets
 spéciaux
 Boues provenant des traitements physico-chimiques et contenant
 des substances dangereuses
-Boues provenant des traitements physico-chimiques, autres que
-celles visées à la rubrique 19 02 05
-Hydrocarbures et concentrés provenant d’une séparation
-Déchets combustibles liquides contenant des substances dangereuses
 
 29
 
 814.610.1
 
-Protection de l’équilibre écologique
-
 Code
+
+Protection de l’équilibre écologique
 
 Classification
 
-Description des déchets
+19 02 06
+19 02 07
+19 02 08
+
+ds
+ds
 
 19 02 09
 
 ds
-
-Déchets combustibles solides contenant des substances dangereuses
-Déchets combustibles autres que ceux visés aux rubriques
-19 02 08 ou 19 02 09
-Autres déchets contenant des substances dangereuses
-Déchets non spécifiés ailleurs
 
 19 02 10
 19 02 11
@@ -3557,6 +3553,17 @@ ds
 19 05
 19 05 01
 
+Description des déchets
+
+Boues provenant des traitements physico-chimiques, autres que
+celles visées à la rubrique 19 02 05
+Hydrocarbures et concentrés provenant d’une séparation
+Déchets combustibles liquides contenant des substances dangereuses
+Déchets combustibles solides contenant des substances dangereuses
+Déchets combustibles autres que ceux visés aux rubriques
+19 02 08 ou 19 02 09
+Autres déchets contenant des substances dangereuses
+Déchets non spécifiés ailleurs
 Déchets vitrifiés et déchets provenant de la vitrification
 Déchets vitrifiés
 Cendres volantes et autres déchets provenant de l’épuration des
@@ -3610,14 +3617,6 @@ ds
 
 ds
 
-19 08 09
-
-sc
-
-19 08 10
-
-ds
-
 30
 
 Lixiviats de décharges
@@ -3635,11 +3634,6 @@ Solutions et boues provenant de la régénération des échangeurs
 d’ions
 Boues provenant des systèmes à membrane et contenant des
 métaux lourds
-Mélanges de graisse et d’huile provenant de séparateurs
-huile/eaux usées et contenant uniquement des huiles et des
-graisses alimentaires
-Mélanges de graisse et d’huile provenant de séparateurs
-huile/eaux usées, autres que ceux visés à la rubrique 19 08 09
 
 Listes pour les mouvements de déchets. O du DETEC
 
@@ -3651,10 +3645,23 @@ Classification
 
 Description des déchets
 
+19 08 09
+
+sc
+
+19 08 10
+
+ds
+
 19 08 11
 
 ds
 
+Mélanges de graisse et d’huile provenant de séparateurs
+huile/eaux usées et contenant uniquement des huiles et des
+graisses alimentaires
+Mélanges de graisse et d’huile provenant de séparateurs
+huile/eaux usées, autres que ceux visés à la rubrique 19 08 09
 Boues provenant du traitement biologique des eaux usées industrielles et contenant des substances dangereuses
 Boues provenant du traitement biologique des eaux usées industrielles, autres que celles visées à la rubrique 19 08 11
 Boues contenant des substances dangereuses et provenant d’autres
@@ -3726,10 +3733,6 @@ ds
 19 12 04
 19 12 05
 19 12 06
-19 12 07
-19 12 08
-19 12 09
-19 12 10
 
 ds
 
@@ -3761,36 +3764,24 @@ Métaux non ferreux
 Matières plastiques et caoutchouc
 Verre
 Déchets de bois problématiques
-Déchets de bois à l’état naturel
-Textiles
-Minéraux (par exemple sable, cailloux)
-Déchets combustibles (combustible issu de déchets)
 
 31
 
 814.610.1
 
-Protection de l’équilibre écologique
-
 Code
+
+19 12 07
+19 12 08
+19 12 09
+19 12 10
+19 12 11
+
+Protection de l’équilibre écologique
 
 Classification
 
-Description des déchets
-
-19 12 11
-
 ds
-
-Autres déchets (y compris mélanges) provenant du traitement
-mécanique des déchets et contenant des substances dangereuses
-Autres déchets (y compris mélanges) provenant du traitement
-mécanique des déchets, non visés à la rubrique 19 12 11
-Débris de ferraille et résidus de chargement
-Matériaux fins résultant du tri des déchets de chantier
-…
-Déchets de bois autres que ceux visés aux rubriques 19 12 06 ou
-19 12 07 (bois usagé)
 
 19 12 12
 19 12 95
@@ -3825,6 +3816,21 @@ ds
 
 19 13 08
 
+Description des déchets
+
+Déchets de bois à l’état naturel
+Textiles
+Minéraux (par exemple sable, cailloux)
+Déchets combustibles (combustible issu de déchets)
+Autres déchets (y compris mélanges) provenant du traitement
+mécanique des déchets et contenant des substances dangereuses
+Autres déchets (y compris mélanges) provenant du traitement
+mécanique des déchets, non visés à la rubrique 19 12 11
+Débris de ferraille et résidus de chargement
+Matériaux fins résultant du tri des déchets de chantier
+…
+Déchets de bois autres que ceux visés aux rubriques 19 12 06 ou
+19 12 07 (bois usagé)
 Déchets provenant de l’assainissement des sols, des matériaux
 d’excavation et des eaux souterraines
 Déchets solides provenant de l’assainissement des sols ou des
@@ -3863,21 +3869,15 @@ et des administrations), y compris les fractions collectées séparément
 20 01 17
 20 01 19
 20 01 21
-20 01 25
-
-ds
-ds
-ds
-ds
-ds
-ds
-sc
-
-20 01 26
-
-ds
 
 32
+
+ds
+ds
+ds
+ds
+ds
+ds
 
 Fractions collectées séparément (autres que celles visées à la
 rubrique 15 01)
@@ -3892,10 +3892,6 @@ Bases
 Produits chimiques de photographie
 Pesticides
 Sources lumineuses contenant du mercure
-Huiles et matières grasses alimentaires, à l’exception de celles qui
-proviennent des postes de collecte publics
-Huiles et matières grasses autres que celles visées à la rubrique
-20 01 25
 
 Listes pour les mouvements de déchets. O du DETEC
 
@@ -3907,10 +3903,22 @@ Classification
 
 Description des déchets
 
+20 01 25
+
+sc
+
+20 01 26
+
+ds
+
 20 01 27
 
 ds
 
+Huiles et matières grasses alimentaires, à l’exception de celles qui
+proviennent des postes de collecte publics
+Huiles et matières grasses autres que celles visées à la rubrique
+20 01 25
 Peintures, encres, colles et résines contenant des substances
 dangereuses
 Peintures, encres, colles et résines autres que celles visées à
