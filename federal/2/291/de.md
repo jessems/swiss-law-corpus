@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
 title: "Bundesgesetz vom 18. Dezember 1987 über das Internationale Privatrecht (IPRG)"
 short: "IPRG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20170101-de-pdf-a.pdf"
+version: "2017-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20170401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20170401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 291
 
 (IPRG)
-vom 18. Dezember 1987 (Stand am 1. Januar 2017)
+vom 18. Dezember 1987 (Stand am 1. April 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Zuständigkeit des Bundes in auswärtigen Angelegenheiten1
@@ -1970,9 +1970,6 @@ sie liegen, ergangen sind oder wenn sie dort anerkannt werden.
 2 Ausländische
 
 Entscheidungen über dingliche Rechte an beweglichen Sachen werden in der Schweiz anerkannt:
-
-46
-
 a.
 
 wenn sie im Staat ergangen sind, in dem der Beklagte seinen
@@ -1986,9 +1983,23 @@ c.
 
 …46
 
+7a. Kapitel:47 Intermediärverwahrte Wertpapiere
+Art. 108a
+I. Begriff
+
+46
+
+47
+
+Unter intermediärverwahrten Wertpapieren sind Wertpapiere zu
+verstehen, die bei einem Intermediär im Sinne des Haager Überein-
+
 Aufgehoben durch Art. 2 des BB vom 3. Okt. 2008 über die Genehmigung und die Umsetzung des Übereinkommens über die auf bestimmte Rechte an intermediärverwahrten
 Wertpapieren anzuwendende Rechtsordnung, mit Wirkung seit 1. Jan. 2010
 (AS 2009 6579; BBl 2006 9315).
+Eingefügt durch Art. 2 des BB vom 3. Okt. 2008 über die Genehmigung und die Umsetzung des Übereinkommens über die auf bestimmte Rechte an intermediärverwahrten
+Wertpapieren anzuwendende Rechtsordnung, in Kraft seit 1. Jan. 2010 (AS 2009 6579;
+BBl 2006 9315).
 
 31
 
@@ -1996,16 +2007,10 @@ Wertpapieren anzuwendende Rechtsordnung, mit Wirkung seit 1. Jan. 2010
 
 Internationales Privatrecht
 
-7a. Kapitel:47 Intermediärverwahrte Wertpapiere
-Art. 108a
-I. Begriff
-
-Unter intermediärverwahrten Wertpapieren sind Wertpapiere zu
-verstehen, die bei einem Intermediär im Sinne des Haager Übereinkommens vom 5. Juli 200648 über die auf bestimmte Rechte an
+kommens vom 5. Juli 200648 über die auf bestimmte Rechte an
 intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung
 verwahrt werden.
 Art. 108b
-
 II. Zuständigkeit
 
 1 Für Klagen betreffend intermediärverwahrte Wertpapiere sind die
@@ -2026,13 +2031,6 @@ Art. 108d
 IV. Ausländische
 Entscheidungen
 
-47
-
-48
-49
-
-32
-
 Ausländische Entscheidungen über intermediärverwahrte Wertpapiere werden in der Schweiz anerkannt, wenn sie:
 a.
 
@@ -2044,23 +2042,15 @@ b.
 im Staat ergangen sind, in dem der Beklagte seine Niederlassung hatte, und sie Ansprüche aus dem Betrieb dieser
 Niederlassung betreffen.
 
-Eingefügt durch Art. 2 des BB vom 3. Okt. 2008 über die Genehmigung und die Umsetzung des Übereinkommens über die auf bestimmte Rechte an intermediärverwahrten
-Wertpapieren anzuwendende Rechtsordnung, in Kraft seit 1. Jan. 2010 (AS 2009 6579;
-BBl 2006 9315). Seit Inkrafttreten der 108a‒108d gilt das «Haager Übereinkommen
-vom 5. Juli 2006 über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren
-anzuwendende Rechtsordnung» bis zum völkerrechtlichen Inkrafttreten als autonomes
-schweizerisches Recht (AS 2011 1771). Siehe den Text des Übereink. in Anhang 2
-hiernach.
-Siehe Anhang 2 hiernach.
-Siehe Anhang 2 hiernach.
-
-Internationales Privatrecht. BG
-
-291
-
 8. Kapitel: Immaterialgüterrecht
 Art. 10950
 I. Zuständigkeit
+
+48
+49
+50
+
+32
 
 1 Für
 
@@ -2070,6 +2060,15 @@ Gerichte am Wohnsitz des Beklagten zuständig. Hat der Beklagte
 keinen Wohnsitz in der Schweiz, so sind die schweizerischen Gerichte am Geschäftssitz des im Register eingetragenen Vertreters
 oder, wenn ein solcher fehlt, diejenigen am Sitz der schweizerischen
 Registerbehörde zuständig.
+
+SR 0.221.556.1
+SR 0.221.556.1
+Fassung gemäss Anhang Ziff. 5 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2551; BBl 2006 1).
+
+Internationales Privatrecht. BG
+
+291
 
 2 Für Klagen betreffend Verletzung von Immaterialgüterrechten sind
 
@@ -2099,12 +2098,6 @@ Entscheidungen
 
 Entscheidungen betreffend Immaterialgüterrechte
 werden in der Schweiz anerkannt, wenn sie:
-
-50
-51
-
-52
-
 a.
 
 im Staat ergangen sind, in dem der Beklagte seinen Wohnsitz
@@ -2114,8 +2107,16 @@ b.
 
 am Handlungs- oder Erfolgsort ergangen sind und der Beklagte keinen Wohnsitz in der Schweiz hatte.52
 
-Fassung gemäss Anhang Ziff. 5 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551; BBl 2006 1).
+2 Ausländische
+
+Entscheidungen betreffend Gültigkeit oder Eintragung von Immaterialgüterrechten werden nur anerkannt, wenn sie im
+Staat ergangen sind, für den der Schutz beansprucht wird, oder wenn
+sie dort anerkannt werden.
+
+51
+
+52
+
 Aufgehoben durch Art. 3 Ziff. 3 des BB vom 11. Dez. 2009 (Genehmigung und
 Umsetzung des Lugano-Übereink.), mit Wirkung seit 1. Jan. 2011 (AS 2010 5601;
 BBl 2009 1777).
@@ -2127,12 +2128,6 @@ Fassung gemäss Anhang Ziff. 5 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2
 291
 
 Internationales Privatrecht
-
-2 Ausländische
-
-Entscheidungen betreffend Gültigkeit oder Eintragung von Immaterialgüterrechten werden nur anerkannt, wenn sie im
-Staat ergangen sind, für den der Schutz beansprucht wird, oder wenn
-sie dort anerkannt werden.
 
 9. Kapitel: Obligationenrecht
 1. Abschnitt: Verträge
@@ -2181,14 +2176,19 @@ seinem Wohnsitz oder an seinem gewöhnlichen Aufenthalt verzichten.
 Art. 115
 4. Arbeitsverträge
 
+1 Für Klagen aus Arbeitsvertrag sind die schweizerischen Gerichte
+
+am Wohnsitz des Beklagten oder am Ort zuständig, wo der Arbeitnehmer gewöhnlich seine Arbeit verrichtet.
+2 Für Klagen des Arbeitnehmers sind überdies die schweizerischen
+
+Gerichte an seinem Wohnsitz oder an seinem gewöhnlichen Aufenthalt zuständig.
+3 Für Klagen bezüglich der auf die Arbeitsleistung anzuwendenden
+
+Arbeits- und Lohnbedingungen sind zudem die Schweizer Gerichte
 53
 54
 
 34
-
-1 Für Klagen aus Arbeitsvertrag sind die schweizerischen Gerichte
-
-am Wohnsitz des Beklagten oder am Ort zuständig, wo der Arbeitnehmer gewöhnlich seine Arbeit verrichtet.
 
 Fassung gemäss Art. 3 Ziff. 3 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
 Fassung gemäss Art. 3 Ziff. 3 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
@@ -2197,12 +2197,6 @@ Internationales Privatrecht. BG
 
 291
 
-2 Für Klagen des Arbeitnehmers sind überdies die schweizerischen
-
-Gerichte an seinem Wohnsitz oder an seinem gewöhnlichen Aufenthalt zuständig.
-3 Für Klagen bezüglich der auf die Arbeitsleistung anzuwendenden
-
-Arbeits- und Lohnbedingungen sind zudem die Schweizer Gerichte
 am Ort zuständig, an den der Arbeitnehmer für einen begrenzten
 Zeitraum und zur Verrichtung auch nur eines Teils seiner Arbeit aus
 dem Ausland entsandt worden ist.55
@@ -2240,8 +2234,6 @@ geschlossen hat, in dem sich ihre Niederlassung befindet.
 
 3 Als charakteristische Leistung gilt namentlich:
 
-55
-
 a.
 
 bei Veräusserungsverträgen die Leistung des Veräusserers;
@@ -2264,9 +2256,23 @@ e.
 bei Garantie- oder Bürgschaftsverträgen die Leistung des
 Garanten oder des Bürgen.
 
+Art. 118
+2. Im Besonderen
+a. Kauf beweglicher körperlicher Sachen
+
+55
+
+56
+
+1 Für
+
+den Kauf beweglicher körperlicher Sachen gilt das Haager
+Übereinkommen vom 15. Juni 195556 betreffend das auf internationale Kaufverträge über bewegliche körperliche Sachen anzuwendende Recht.
+
 Eingefügt durch Anhang Ziff. 1 des BG vom 8. Okt. 1999 über die in die Schweiz
 entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004
 (AS 2003 1370; BBl 1999 6128).
+SR 0.221.211.4
 
 35
 
@@ -2274,14 +2280,6 @@ entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004
 
 Internationales Privatrecht
 
-Art. 118
-2. Im Besonderen
-a. Kauf beweglicher körperlicher Sachen
-
-1 Für
-
-den Kauf beweglicher körperlicher Sachen gilt das Haager
-Übereinkommen vom 15. Juni 195556 betreffend das auf internationale Kaufverträge über bewegliche körperliche Sachen anzuwendende Recht.
 2 Artikel 120 ist vorbehalten.
 
 Art. 119
@@ -2333,23 +2331,19 @@ Arbeitnehmer gewöhnlich seine Arbeit verrichtet.
 
 Staaten, so untersteht der Arbeitsvertrag dem Recht des Staates, in
 dem sich die Niederlassung oder, wenn eine solche fehlt, der Wohnsitz oder der gewöhnliche Aufenthalt des Arbeitgebers befindet.
-56
-
-36
-
-SR 0.221.211.4
-
-Internationales Privatrecht. BG
-
-291
-
 3 Die
 
 Parteien können den Arbeitsvertrag dem Recht des Staates
 unterstellen, in dem der Arbeitnehmer seinen gewöhnlichen Aufenthalt hat oder in dem der Arbeitgeber seine Niederlassung, seinen
 Wohnsitz oder seinen gewöhnlichen Aufenthalt hat.
-Art. 122
 
+36
+
+Internationales Privatrecht. BG
+
+291
+
+Art. 122
 e. Verträge
 über Immaterialgüterrechte
 
@@ -2399,6 +2393,11 @@ d. Stellvertretung 1 Bei rechtsgeschäftlicher Vertretung untersteht das Verhäl
 
 schen dem Vertretenen und dem Vertreter dem auf ihren Vertrag
 anwendbaren Recht.
+2 Die Voraussetzungen, unter denen eine Handlung des Vertreters
+
+den Vertretenen gegenüber dem Dritten verpflichtet, unterstehen
+dem Recht des Staates, in dem der Vertreter seine Niederlassung hat
+oder, wenn eine solche fehlt oder für den Dritten nicht erkennbar ist,
 
 37
 
@@ -2406,11 +2405,6 @@ anwendbaren Recht.
 
 Internationales Privatrecht
 
-2 Die Voraussetzungen, unter denen eine Handlung des Vertreters
-
-den Vertretenen gegenüber dem Dritten verpflichtet, unterstehen
-dem Recht des Staates, in dem der Vertreter seine Niederlassung hat
-oder, wenn eine solche fehlt oder für den Dritten nicht erkennbar ist,
 dem Recht des Staates, in dem der Vertreter im Einzelfall hauptsächlich handelt.
 3 Steht der Vertreter in einem Arbeitsverhältnis zum Vertretenen und
 
@@ -2450,16 +2444,19 @@ Art. 12958
 I. Zuständigkeit
 1. Grundsatz
 
-57
-58
-
-38
-
 1 Für
 
 Klagen aus unerlaubter Handlung sind die schweizerischen
 Gerichte am Wohnsitz des Beklagten oder, wenn ein solcher fehlt,
-diejenigen an seinem gewöhnlichen Aufenthaltsort zuständig. Überdies sind die schweizerischen Gerichte am Handlungs- oder Erfolg-
+diejenigen an seinem gewöhnlichen Aufenthaltsort zuständig. Überdies sind die schweizerischen Gerichte am Handlungs- oder Erfolgsort sowie für Klagen aufgrund der Tätigkeit einer Niederlassung in
+der Schweiz die Gerichte am Ort der Niederlassung zuständig.
+
+2 …59
+
+57
+58
+
+38
 
 Fassung gemäss Anhang Ziff. 5 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
 (AS 2008 2551; BBl 2006 1).
@@ -2469,10 +2466,6 @@ Fassung gemäss Anhang Ziff. 5 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2
 Internationales Privatrecht. BG
 
 291
-
-sort sowie für Klagen aufgrund der Tätigkeit einer Niederlassung in
-der Schweiz die Gerichte am Ort der Niederlassung zuständig.
-2 …59
 
 Art. 130
 2. Im
@@ -2516,12 +2509,22 @@ Recht
 Allgemeinen
 a. Rechtswahl
 
+Die Parteien können nach Eintritt des schädigenden Ereignisses stets
+vereinbaren, dass das Recht am Gerichtsort anzuwenden ist.
+
+b. Fehlen einer
+Rechtswahl
+
+1 Haben Schädiger und Geschädigter ihren gewöhnlichen Aufenthalt
+
+Art. 133
+im gleichen Staat, so unterstehen Ansprüche aus unerlaubter Handlung dem Recht dieses Staates.
+2 Haben Schädiger und Geschädigter ihren gewöhnlichen Aufenthalt
+
+nicht im gleichen Staat, so ist das Recht des Staates anzuwenden, in
 59
 
 60
-
-Die Parteien können nach Eintritt des schädigenden Ereignisses stets
-vereinbaren, dass das Recht am Gerichtsort anzuwenden ist.
 
 Aufgehoben durch Art. 3 Ziff. 3 des BB vom 11. Dez. 2009 (Genehmigung und
 Umsetzung des Lugano-Übereink.), mit Wirkung seit 1. Jan. 2011 (AS 2010 5601;
@@ -2535,16 +2538,6 @@ in Kraft seit 1. Juli 1993 (AS 1993 1945; BBl 1988 II 413).
 
 Internationales Privatrecht
 
-Art. 133
-b. Fehlen einer
-Rechtswahl
-
-1 Haben Schädiger und Geschädigter ihren gewöhnlichen Aufenthalt
-
-im gleichen Staat, so unterstehen Ansprüche aus unerlaubter Handlung dem Recht dieses Staates.
-2 Haben Schädiger und Geschädigter ihren gewöhnlichen Aufenthalt
-
-nicht im gleichen Staat, so ist das Recht des Staates anzuwenden, in
 dem die unerlaubte Handlung begangen worden ist. Tritt der Erfolg
 nicht in dem Staat ein, in dem die unerlaubte Handlung begangen
 worden ist, so ist das Recht des Staates anzuwenden, in dem der
@@ -2589,25 +2582,24 @@ Art. 136
 c. Unlauterer
 Wettbewerb
 
-61
-
-40
-
 1 Ansprüche aus unlauterem Wettbewerb unterstehen dem Recht des
 
 Staates, auf dessen Markt die unlautere Handlung ihre Wirkung entfaltet.
+2 Richtet
+
+sich die Rechtsverletzung ausschliesslich gegen betriebliche Interessen des Geschädigten, so ist das Recht des Staates anzuwenden, in dem sich die betroffene Niederlassung befindet.
+
+3 Artikel 133 Absatz 3 ist vorbehalten.
+
+61
+
+40
 
 SR 0.741.31
 
 Internationales Privatrecht. BG
 
 291
-
-2 Richtet
-
-sich die Rechtsverletzung ausschliesslich gegen betriebliche Interessen des Geschädigten, so ist das Recht des Staates anzuwenden, in dem sich die betroffene Niederlassung befindet.
-
-3 Artikel 133 Absatz 3 ist vorbehalten.
 
 Art. 137
 d. Wettbewerbsbehinderung
@@ -2658,16 +2650,22 @@ Gegendarstellungsrecht gegenüber periodisch erscheinenden
 Medien richtet sich ausschliesslich nach dem Recht des Staates, in
 dem das Druckerzeugnis erschienen ist oder von dem aus die Radiooder Fernsehsendung verbreitet wurde
 
+3 Absatz 1 ist auch anwendbar auf Ansprüche aus Verletzung der
+
+Persönlichkeit durch das Bearbeiten von Personendaten sowie aus
+Beeinträchtigung des Rechts auf Auskunft über Personendaten.62
+
+62
+
+Eingefügt durch Anhang Ziff. 3 des BG vom 19. Juni 1992 über den Datenschutz,
+in Kraft seit 1. Juli 1993 (AS 1993 1945; BBl 1988 II 413).
+
 41
 
 291
 
 Internationales Privatrecht
 
-3 Absatz 1 ist auch anwendbar auf Ansprüche aus Verletzung der
-
-Persönlichkeit durch das Bearbeiten von Personendaten sowie aus
-Beeinträchtigung des Rechts auf Auskunft über Personendaten.62
 Art. 140
 3. Besondere
 Bestimmungen
@@ -2720,22 +2718,18 @@ Schulden unterstehen.
 2 Die Durchführung des Rückgriffs untersteht dem gleichen Recht
 
 wie die Schuld des Rückgriffsverpflichteten. Fragen, die nur das
-Verhältnis zwischen Gläubiger und Rückgriffsberechtigtem betref62
+Verhältnis zwischen Gläubiger und Rückgriffsberechtigtem betreffen, unterstehen dem Recht, das auf die Schuld des Rückgriffsberechtigten anwendbar ist.
+3 Ob einer Einrichtung, die öffentliche Aufgaben wahrnimmt, ein
+
+Rückgriffsrecht zusteht, bestimmt sich nach dem auf diese Einrichtung anwendbaren Recht. Für die Zulässigkeit und die Durchführung
+des Rückgriffes gelten die Absätze 1 und 2.
 
 42
-
-Eingefügt durch Anhang Ziff. 3 des BG vom 19. Juni 1992 über den Datenschutz,
-in Kraft seit 1. Juli 1993 (AS 1993 1945; BBl 1988 II 413).
 
 Internationales Privatrecht. BG
 
 291
 
-fen, unterstehen dem Recht, das auf die Schuld des Rückgriffsberechtigten anwendbar ist.
-3 Ob einer Einrichtung, die öffentliche Aufgaben wahrnimmt, ein
-
-Rückgriffsrecht zusteht, bestimmt sich nach dem auf diese Einrichtung anwendbaren Recht. Für die Zulässigkeit und die Durchführung
-des Rückgriffes gelten die Absätze 1 und 2.
 Art. 145
 II. Übergang
 einer Forderung
@@ -2791,13 +2785,6 @@ einer Forderung
 1 Verjährung und Erlöschen einer Forderung unterstehen dem auf die
 
 Forderung anwendbaren Recht.
-
-43
-
-291
-
-Internationales Privatrecht
-
 2 Bei der Verrechnung untersteht das Erlöschen dem Recht der For-
 
 derung, deren Tilgung mit der Verrechnung bezweckt ist.
@@ -2805,6 +2792,12 @@ derung, deren Tilgung mit der Verrechnung bezweckt ist.
 
 sich nach den Bestimmungen dieses Gesetzes über das auf Verträge
 anwendbare Recht (Art. 116 ff.).
+
+43
+
+291
+
+Internationales Privatrecht
 
 5. Abschnitt: Ausländische Entscheidungen
 Art. 149
@@ -2825,11 +2818,6 @@ und die Ansprüche mit einer Tätigkeit an diesem Ort zusammenhängen.
 
 a.63 wenn sie eine vertragliche Leistung betrifft, im Staat der Erfüllung der charakteristischen Leistung ergangen ist und der
 Beklagte seinen Wohnsitz nicht in der Schweiz hatte;
-
-63
-
-44
-
 b.
 
 wenn sie Ansprüche aus Verträgen mit Konsumenten betrifft
@@ -2858,22 +2846,30 @@ f.
 wenn sie Ansprüche aus unerlaubter Handlung betrifft, am
 Handlungs- oder am Erfolgsort ergangen ist und der Beklagte seinen Wohnsitz nicht in der Schweiz hatte.
 
+9a. Kapitel:64 Trusts
+Art. 149a
+I. Begriff
+
+63
+64
+
+44
+
+Als Trusts gelten rechtsgeschäftlich errichtete Trusts im Sinne des
+Haager Übereinkommens vom 1. Juli 198565 über das auf Trusts
+
 Fassung gemäss Art. 3 Ziff. 3 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+Eingefügt durch Art. 2 des BB vom 20. Dez. 2006 über die Genehmigung und
+Umsetzung des Haager Übereink. über das auf Trusts anzuwendende Recht und über
+ihre Anerkennung, in Kraft seit 1. Juli 2007 (AS 2007 2849; BBl 2006 551).
 
 Internationales Privatrecht. BG
 
 291
 
-9a. Kapitel:64 Trusts
-Art. 149a
-I. Begriff
-
-Als Trusts gelten rechtsgeschäftlich errichtete Trusts im Sinne des
-Haager Übereinkommens vom 1. Juli 198565 über das auf Trusts
 anzuwendende Recht und über ihre Anerkennung, unabhängig
 davon, ob sie im Sinne von Artikel 3 des Übereinkommens schriftlich nachgewiesen sind.
 Art. 149b
-
 II. Zuständigkeit
 
 1 In
@@ -2922,22 +2918,6 @@ Ausgabe von Beteiligungspapieren und Anleihen kann ausserdem
 bei den schweizerischen Gerichten am Ausgabeort geklagt werden.
 Diese Zuständigkeit kann durch eine Gerichtsstandswahl nicht
 ausgeschlossen werden.
-
-64
-
-65
-
-Eingefügt durch Art. 2 des BB vom 20. Dez. 2006 über die Genehmigung und
-Umsetzung des Haager Übereink. über das auf Trusts anzuwendende Recht und über
-ihre Anerkennung, in Kraft seit 1. Juli 2007 (AS 2007 2849; BBl 2006 551).
-SR 0.221.371
-
-45
-
-291
-
-Internationales Privatrecht
-
 Art. 149c
 III. Anwendbares Recht
 
@@ -2948,6 +2928,18 @@ Recht und über ihre Anerkennung.
 2 Das vom Übereinkommen bezeichnete anwendbare Recht ist auch
 
 dort massgebend, wo nach Artikel 5 des Übereinkommens dieses
+65
+66
+
+SR 0.221.371
+SR 0.221.371
+
+45
+
+291
+
+Internationales Privatrecht
+
 nicht anzuwenden ist oder wo nach Artikel 13 des Übereinkommens
 keine Verpflichtung zur Anerkennung eines Trusts besteht.
 Art. 149d
@@ -3003,16 +2995,6 @@ Schweiz hatte.
 Ausgabe von Beteiligungspapieren und Anleihen aufgrund von
 Prospekten, Zirkularen und ähnlichen Bekanntmachungen gilt sinngemäss Artikel 165 Absatz 2.
 
-66
-
-46
-
-SR 0.221.371
-
-Internationales Privatrecht. BG
-
-291
-
 10. Kapitel: Gesellschaftsrecht
 Art. 150
 I. Begriffe
@@ -3020,6 +3002,13 @@ I. Begriffe
 1 Als Gesellschaften im Sinne dieses Gesetzes gelten organisierte
 
 Personenzusammenschlüsse und organisierte Vermögenseinheiten.
+
+46
+
+Internationales Privatrecht. BG
+
+291
+
 2 Für einfache Gesellschaften, die sich keine Organisation gegeben
 
 haben, gilt das auf Verträge anwendbare Recht (Art. 116 ff.).
@@ -3064,9 +3053,18 @@ die schweizerischen Gerichte am Ort, an dem die Gesellschaft tatsächlich verwal
 Art. 153
 3. Schutzmassnahmen
 
+Für Massnahmen zum Schutze des in der Schweiz gelegenen Vermögens von Gesellschaften mit Sitz im Ausland sind die schweizerischen Gerichte oder Behörden am Ort des zu schützenden Vermögenswertes zuständig.
+Art. 154
+
+III. Anwendbares Recht
+1. Grundsatz
+
 67
 
-Für Massnahmen zum Schutze des in der Schweiz gelegenen Vermögens von Gesellschaften mit Sitz im Ausland sind die schweizeri-
+1 Gesellschaften
+
+unterstehen dem Recht des Staates, nach dessen
+Vorschriften sie organisiert sind, wenn sie die darin vorgeschriebenen Publizitäts- oder Registrierungsvorschriften dieses Rechts erfül-
 
 Eingefügt durch Anhang 1 Ziff. II 18 der Zivilprozessordnung vom 19. Dez. 2008
 (AS 2010 1739; BBl 2006 7221). Aufgehoben durch Ziff. II 2 des BG vom
@@ -3078,17 +3076,8 @@ Eingefügt durch Anhang 1 Ziff. II 18 der Zivilprozessordnung vom 19. Dez. 2008
 
 Internationales Privatrecht
 
-schen Gerichte oder Behörden am Ort des zu schützenden Vermögenswertes zuständig.
-Art. 154
-III. Anwendbares Recht
-1. Grundsatz
-
-1 Gesellschaften
-
-unterstehen dem Recht des Staates, nach dessen
-Vorschriften sie organisiert sind, wenn sie die darin vorgeschriebenen Publizitäts- oder Registrierungsvorschriften dieses Rechts erfüllen oder, falls solche Vorschriften nicht bestehen, wenn sie sich nach
+len oder, falls solche Vorschriften nicht bestehen, wenn sie sich nach
 dem Recht dieses Staates organisiert haben.
-
 2 Erfüllt eine Gesellschaft diese Voraussetzungen nicht, so untersteht
 
 sie dem Recht des Staates, in dem sie tatsächlich verwaltet wird.
@@ -3150,22 +3139,21 @@ Firmenschutz
 1 Wird in der Schweiz der Name oder die Firma einer im schweizeri-
 
 Art. 157
-
-48
-
 schen Handelsregister eingetragenen Gesellschaft verletzt, so richtet
 sich deren Schutz nach schweizerischem Recht.
-
-Internationales Privatrecht. BG
-
-291
-
 2 Ist eine Gesellschaft nicht im schweizerischen Handelsregister ein-
 
 getragen, so richtet sich der Schutz ihres Namens oder ihrer Firma
 nach dem auf den unlauteren Wettbewerb (Art. 136) oder nach dem
 auf die Persönlichkeitsverletzung anwendbaren Recht (Art. 132, 133
 und 139).
+
+48
+
+Internationales Privatrecht. BG
+
+291
+
 Art. 158
 3. Beschränkung
 der Vertretungsbefugnis
@@ -3182,13 +3170,13 @@ Gesellschaften
 Werden die Geschäfte einer Gesellschaft, die nach ausländischem
 Recht gegründet worden ist, in der Schweiz oder von der Schweiz
 aus geführt, so untersteht die Haftung der für sie handelnden Personen schweizerischem Recht.
+Art. 160
 
 V. Zweigniederlassung ausländischer Gesellschaften in der
 Schweiz
 
 1 Eine Gesellschaft mit Sitz im Ausland kann in der Schweiz eine
 
-Art. 160
 Zweigniederlassung haben. Diese untersteht schweizerischem Recht.
 2 Die
 
@@ -3215,9 +3203,19 @@ a. Grundsatz68
 
 Recht auch ohne Berücksichtigung des ausländischen Rechts zulassen, insbesondere wenn erhebliche schweizerische Interessen es
 erfordern.
+Art. 162
+b. Massgeblicher
+Zeitpunkt69
 
 68
+69
 
+1 Eine Gesellschaft, die nach schweizerischem Recht eintragungs-
+
+pflichtig ist, untersteht schweizerischem Recht, sobald sie nachweist,
+
+Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
+1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
 Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
 
@@ -3227,13 +3225,6 @@ Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft se
 
 Internationales Privatrecht
 
-Art. 162
-b. Massgeblicher
-Zeitpunkt69
-
-1 Eine Gesellschaft, die nach schweizerischem Recht eintragungs-
-
-pflichtig ist, untersteht schweizerischem Recht, sobald sie nachweist,
 dass sie den Mittelpunkt der Geschäftstätigkeit in die Schweiz verlegt und sich dem schweizerischen Recht angepasst hat.
 2 Eine Gesellschaft, die nach schweizerischem Recht nicht eintra-
 
@@ -3269,7 +3260,14 @@ a. Fusion vom
 Ausland in die
 Schweiz
 
-69
+1 Eine schweizerische Gesellschaft kann eine ausländische Gesell-
+
+schaft übernehmen (Immigrationsabsorption) oder sich mit ihr zu
+einer neuen schweizerischen Gesellschaft zusammenschliessen
+(Immigrationskombination), wenn das auf die ausländische Gesellschaft anwendbare Recht dies gestattet und dessen Voraussetzungen
+erfüllt sind.
+2 Im Übrigen untersteht die Fusion dem schweizerischen Recht.
+
 70
 71
 
@@ -3280,14 +3278,6 @@ Schweiz
 
 50
 
-1 Eine schweizerische Gesellschaft kann eine ausländische Gesell-
-
-schaft übernehmen (Immigrationsabsorption) oder sich mit ihr zu
-einer neuen schweizerischen Gesellschaft zusammenschliessen
-(Immigrationskombination), wenn das auf die ausländische Gesell-
-
-Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
-1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
 SR 221.302
 Fassung gemäss Anhang Ziff. 4 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit
 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
@@ -3301,10 +3291,6 @@ Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft s
 Internationales Privatrecht. BG
 
 291
-
-schaft anwendbare Recht dies gestattet und dessen Voraussetzungen
-erfüllt sind.
-2 Im Übrigen untersteht die Fusion dem schweizerischen Recht.
 
 Art. 163b76
 b. Fusion von
@@ -3347,14 +3333,25 @@ Rechte mit Einschluss der Formvorschriften zu entsprechen.
 gewählten Recht. Bei Fehlen einer Rechtswahl untersteht der Fusionsvertrag dem Recht des Staates, mit dem er am engsten zusammenhängt. Es wird vermutet, der engste Zusammenhang bestehe mit
 dem Staat, dessen Rechtsordnung die übernehmende Gesellschaft
 untersteht.
+Art. 163d79
+4. Spaltung und
+Vermögensübertragung
 
 76
 77
 78
+79
+
+1 Auf die Spaltung und die Vermögensübertragung, an welchen eine
+
+schweizerische und eine ausländische Gesellschaft beteiligt sind,
+finden die Vorschriften dieses Gesetzes über die Fusion sinngemäss
 
 Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
 SR 221.301
+Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
+1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
 Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
 
@@ -3364,14 +3361,6 @@ Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft s
 
 Internationales Privatrecht
 
-Art. 163d79
-4. Spaltung und
-Vermögensübertragung
-
-1 Auf die Spaltung und die Vermögensübertragung, an welchen eine
-
-schweizerische und eine ausländische Gesellschaft beteiligt sind,
-finden die Vorschriften dieses Gesetzes über die Fusion sinngemäss
 Anwendung. Artikel 163b Absatz 3 findet keine Anwendung auf die
 Vermögensübertragung.
 2 Im Übrigen unterstehen die Spaltung und die Vermögensübertra-
@@ -3408,17 +3397,20 @@ Recht rechtsgültig geworden ist; und
 
 b.83 ein zugelassener Revisionsexperte bestätigen, dass die ausländische Gesellschaft den anspruchsberechtigten Gesellschaftern der schweizerischen Gesellschaft die Anteils- oder
 Mitgliedschaftsrechte eingeräumt oder eine allfällige Ausgleichszahlung oder Abfindung ausgerichtet oder sichergestellt hat.
-79
+Art. 164a84
+b. Betreibungsort 1 Übernimmt eine ausländische Gesellschaft eine schweizerische,
+und Gerichtsschliesst sie sich mit ihr zu einer neuen ausländischen Gesellschaft
+stand
 80
 81
 82
 
 83
 
+84
+
 52
 
-Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
-1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
 Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
 SR 221.301
@@ -3428,22 +3420,18 @@ seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 Fassung gemäss Anhang Ziff. 4 des BG vom 16. Dez. 2005 (GmbH-Recht sowie
 Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft
 seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
+1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
 
 Internationales Privatrecht. BG
 
 291
-
-Art. 164a84
-b. Betreibungsort 1 Übernimmt eine ausländische Gesellschaft eine schweizerische,
-und Gerichtsschliesst sie sich mit ihr zu einer neuen ausländischen Gesellschaft
-stand
 
 zusammen oder spaltet sich eine schweizerische Gesellschaft in
 ausländische Gesellschaften auf, so kann die Klage auf Überprüfung
 der Anteils- oder Mitgliedschaftsrechte gemäss Artikel 105 des
 Fusionsgesetzes vom 3. Oktober 200385 auch am schweizerischen
 Sitz des übertragenden Rechtsträgers erhoben werden.
-
 2 Der
 
 bisherige Betreibungsort und Gerichtsstand in der Schweiz
@@ -3484,13 +3472,14 @@ Schweiz anerkannt, wenn sie im Staat ergangen sind, in dem der
 Ausgabeort der Beteiligungspapiere oder Anleihen liegt und der
 Beklagte seinen Wohnsitz nicht in der Schweiz hatte.
 
-84
+11. Kapitel: Konkurs und Nachlassvertrag
+Art. 166
+I. Anerkennung
+
 85
 86
 87
 
-Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
-1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
 SR 221.301
 Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
@@ -3502,10 +3491,6 @@ Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft se
 291
 
 Internationales Privatrecht
-
-11. Kapitel: Konkurs und Nachlassvertrag
-Art. 166
-I. Anerkennung
 
 1 Ein ausländisches Konkursdekret, das am Wohnsitz des Schuldners
 
@@ -3562,20 +3547,22 @@ kursdekrets wird veröffentlicht.
 2 Diese Entscheidung wird dem Betreibungsamt, dem Konkursamt,
 
 dem Grundbuchamt und dem Handelsregister am Ort des Vermögens
+sowie gegebenenfalls dem eidgenössischen Institut für geistiges
+Eigentum90 mitgeteilt. Das Gleiche gilt für den Abschluss und die
 88
 89
+90
 
 54
 
 SR 281.1
 SR 281.1
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 
 Internationales Privatrecht. BG
 
 291
 
-sowie gegebenenfalls dem eidgenössischen Institut für geistiges
-Eigentum90 mitgeteilt. Das Gleiche gilt für den Abschluss und die
 Einstellung des Konkursverfahrens sowie für den Widerruf des Konkurses.
 Art. 170
 III. Rechtsfolgen
@@ -3620,12 +3607,10 @@ von Gläubigern mit Wohnsitz in der Schweiz.
 Konkurs in Zusammenhang steht, teilweise befriedigt worden, so ist
 dieser Teil nach Abzug der ihm entstandenen Kosten im schweizerischen Verfahren auf die Konkursdividende anzurechnen.
 
-90
 91
 92
 93
 
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 SR 281.1
 SR 281.1
 Fassung gemäss Anhang Ziff. 22 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
@@ -4086,7 +4071,7 @@ BRB vom 27. Okt. 1988
 
 Internationales Privatrecht
 
-Anhang 1
+Anhang
 
 Aufhebung und Änderung des geltenden Bundesrechts
 I. Aufhebung des geltenden Bundesrechts
@@ -4141,841 +4126,3 @@ AS 1993 274 Art. 74]
 112 Die Änderungen können unter AS 1988 1776 konsultiert werden.
 
 64
-
-291
-
-Bundesgesetz
-
-Anhang 2113
-(Art. 108a–108d)
-Übersetzung114
-
-Übereinkommen
-über die auf bestimmte Rechte an intermediärverwahrten
-Wertpapieren anzuwendende Rechtsordnung
-Abgeschlossen in Den Haag am 5. Juli 2006
-Von der Bundesversammlung genehmigt am 3. Oktober 2008115
-Schweizerische Ratifikationsurkunde hinterlegt am 14. September 2009
-Einseitige Anwendung durch die Schweiz ab 1. Januar 2010
-
-Die Unterzeichnerstaaten dieses Übereinkommens,
-in dem Bewusstsein, dass es in einem grossen und weiter wachsenden globalen
-Finanzmarkt in der Praxis dringend notwendig ist, Rechtssicherheit und Voraussehbarkeit im Hinblick auf die Rechtsordnung zu schaffen, die auf Wertpapiere anzuwenden ist, die jetzt gewöhnlich unter Einschaltung von Clearing- und Abrechnungsund Liefersystemen oder anderen Intermediären verwahrt werden,
-in dem Bewusstsein, dass es wichtig ist, rechtliche Risiken, systemische Risiken und
-damit einhergehende Kosten im Zusammenhang mit grenzüberschreitenden Transaktionen in Bezug auf intermediärverwahrte Wertpapiere zu verringern, um den internationalen Kapitalfluss und den Zugang zu den Kapitalmärkten zu erleichtern,
-in dem Wunsch, gemeinsame Bestimmungen über die auf intermediärverwahrte
-Wertpapiere anzuwendende Rechtsordnung zu schaffen, die für Staaten auf allen
-Stufen der wirtschaftlichen Entwicklung von Nutzen sind,
-in der Erkenntnis, dass der Grundsatz der Festlegung des Ortes des massgeblichen
-Intermediärs als Anknüpfungspunkt (PRIMA – «Place of the Relevant Intermediary
-Approach»), wie er in Kontovereinbarungen mit Intermediären bestimmt wird, die
-erforderliche Rechtssicherheit und Voraussehbarkeit schafft,
-haben beschlossen, zu diesem Zweck ein Übereinkommen zu schliessen,
-und die folgenden Bestimmungen vereinbart:
-
-Kapitel I: Anwendungsbereich
-Art. 1
-
-Begriffsbestimmungen und Auslegung
-
-1 In diesem Übereinkommen gelten folgende Begriffsbestimmungen:
-
-113
-114
-115
-
-AS 2011 1771; BBl 2006 9315
-Übersetzung des französischen Originaltexts.
-AS 2009 6579
-
-65
-
-291
-
-Internationales Privatrecht
-
-a)
-
-«Wertpapiere» bezeichnet Aktien, Schuldverschreibungen, andere Finanzinstrumente, Finanzanlagen (ausgenommen Barguthaben) oder Rechte daran;
-
-b)
-
-«Depotkonto» bezeichnet ein Konto, das von einem Intermediär geführt wird
-und dem Wertpapiere gutgeschrieben oder von dem Wertpapiere abgebucht
-werden können;
-
-c)
-
-«Intermediär» bezeichnet eine Person, die im Rahmen einer geschäftlichen
-oder anderen regelmässigen Tätigkeit für fremde oder sowohl für eigene als
-auch für fremde Rechnung Depotkonten führt und in dieser Eigenschaft tätig
-ist;
-
-d)
-
-«Depotinhaber» bezeichnet eine Person, auf deren Namen ein Intermediär
-ein Depotkonto führt;
-
-e)
-
-«Kontovereinbarung» bezeichnet im Zusammenhang mit einem Depotkonto
-die Vereinbarung mit dem massgeblichen Intermediär über dieses Depotkonto;
-
-f)
-
-«intermediärverwahrte Wertpapiere» bezeichnet die Rechte eines Depotinhabers, die sich aus einer Gutschrift von Wertpapieren auf einem Depotkonto ergeben;
-
-g)
-
-«massgeblicher Intermediär» bezeichnet den Intermediär, der das Depotkonto für den Depotinhaber führt;
-
-h)
-
-«Verfügung» bezeichnet jede Vollrechtsübertragung, gleichviel, ob uneingeschränkt oder zu Sicherungszwecken, und jede Einräumung eines Sicherungsrechts, gleichviel, ob mit oder ohne Besitzübertragung;
-
-i)
-
-«Herbeiführung der Drittwirkung» bezeichnet die Vollendung der notwendigen Schritte, um eine Verfügung gegenüber Personen, die nicht Parteien dieser Verfügung sind, wirksam werden zu lassen;
-
-j)
-
-«Geschäftsstelle» bezeichnet in Bezug auf einen Intermediär einen Geschäftssitz, an dem Tätigkeiten des Intermediärs ausgeübt werden, unter
-Ausschluss jedes Geschäftssitzes, der lediglich vorübergehend als solcher
-vorgesehen ist, und jedes Geschäftssitzes einer Person, die nicht der Intermediär ist;
-
-k)
-
-«Insolvenzverfahren» bezeichnet kollektive Gerichts- oder Verwaltungsverfahren einschliesslich vorläufiger Verfahren, in denen das Vermögen und die
-Geschäfte des Schuldners zur Sanierung oder Liquidation der Kontrolle oder
-Aufsicht eines Gerichts oder einer anderen zuständigen Behörde unterstellt
-werden;
-
-l)
-
-«Insolvenzverwalter» bezeichnet eine Person, welche die Befugnis hat, sei es
-auch nur vorläufig, eine Sanierung oder Liquidation durchzuführen, und
-schliesst einen Schuldner in Eigenverwaltung ein, sofern das anzuwendende
-Insolvenzrecht dies zulässt;
-
-m) «Mehrrechtsstaat» bezeichnet einen Staat, in dem zwei oder mehr Gebietseinheiten dieses Staates oder sowohl der Staat als auch eine oder mehrere
-seiner Gebietseinheiten für Fragen, die in Artikel 2 Absatz 1 genannt sind,
-ihre eigenen Rechtsnormen haben;
-66
-
-291
-
-Bundesgesetz
-
-n)
-
-«schriftlich» bedeutet durch Aufzeichnung von Angaben (einschliesslich der
-Übermittlung durch Fernübertragung) in verkörperter Form oder in anderer
-Form, die später in verkörperter Form wiedergegeben werden kann.
-
-2 Bezugnahmen in diesem Übereinkommen auf eine Verfügung über intermediär-
-
-verwahrte Wertpapiere schliessen Folgendes ein:
-a)
-
-eine Verfügung über ein Depotkonto;
-
-b)
-
-eine Verfügung zugunsten des Intermediärs des Depotinhabers;
-
-c)
-
-ein gesetzliches Pfand- oder Zurückbehaltungsrecht zugunsten des Intermediärs des Depotinhabers in Bezug auf eine Forderung, die in Zusammenhang
-mit der Führung und Verwaltung eines Depotkontos entstanden ist.
-
-3 Eine Person wird nicht schon allein deshalb als Intermediär im Sinne dieses Über-
-
-einkommens angesehen, weil sie:
-a)
-
-als Register- oder Übertragungsstelle für einen Emittenten tätig ist; oder
-
-b)
-
-in ihren eigenen Büchern Aufzeichnungen über Wertpapiere auf Depotkonten macht, die ein Intermediär für andere Personen führt, für die sie als Verwalterin oder Bevollmächtigte oder sonst in rein administrativer Eigenschaft
-tätig ist.
-
-4 Vorbehaltlich des Absatzes 5 wird eine Person als Intermediär im Sinne dieses
-
-Übereinkommens in Bezug auf Wertpapiere angesehen, die von ihr in der Eigenschaft als Zentralverwahrer von Wertpapieren geführten Depotkonten gutgeschrieben
-sind oder sonst zwischen von ihr geführten Depotkonten durch Buchung übertragen
-werden können.
-5 Werden Wertpapiere Depotkonten gutgeschrieben, die eine Person als Betreiberin
-
-eines Verwahr- oder Übertragungssystems für Wertpapiere auf der Grundlage des
-Registers des Emittenten oder anderer Aufzeichnungen führt, welche die massgebliche Eintragung der Rechte an diesen Wertpapieren gegenüber dem Emittenten
-darstellen, so kann der Vertragsstaat, nach dessen Rechtsordnung diese Wertpapiere
-begründet sind, jederzeit erklären, dass die Systembetreiberin kein Intermediär im
-Sinne dieses Übereinkommens ist.
-Art. 2
-
-Geltungsbereich des Übereinkommens und der anzuwendenden
-Rechtsordnung
-
-1 Dieses Übereinkommen bestimmt die anzuwendende Rechtsordnung für die fol-
-
-genden Fragen in Bezug auf intermediärverwahrte Wertpapiere:
-a)
-
-die Rechtsnatur der sich aus einer Gutschrift von Wertpapieren auf einem
-Depotkonto ergebenden Rechte und die Wirkung dieser Rechte gegenüber
-dem Intermediär und gegenüber Dritten;
-
-b)
-
-die Rechtsnatur einer Verfügung über intermediärverwahrte Wertpapiere und
-die Wirkung einer solchen Verfügung gegenüber dem Intermediär und gegenüber Dritten;
-
-c)
-
-gegebenenfalls die Voraussetzungen für die Herbeiführung der Drittwirkung
-einer Verfügung über intermediärverwahrte Wertpapiere;
-67
-
-291
-
-Internationales Privatrecht
-
-d)
-
-ob das Recht einer Person an intermediärverwahrten Wertpapieren ein konkurrierendes Recht zum Erlöschen bringt oder ihm gegenüber Vorrang hat;
-
-e)
-
-gegebenenfalls die Pflichten eines Intermediärs gegenüber einer anderen Person als dem Depotinhaber, die in Konkurrenz mit dem Depotinhaber oder einer anderen Person ein Recht an Wertpapieren geltend macht, die bei diesem
-Intermediär verwahrt werden;
-
-f)
-
-gegebenenfalls die Voraussetzungen für die Verwertung eines Rechts an intermediärverwahrten Wertpapieren;
-
-g)
-
-ob sich eine Verfügung über intermediärverwahrte Wertpapiere auf Ansprüche auf Dividenden, Einnahmen oder sonstige Ausschüttungen oder auf Einlösungs-, Veräusserungs- oder sonstige Erträge erstreckt.
-
-2 Dieses
-
-Übereinkommen bestimmt die anzuwendende Rechtsordnung für die in
-Absatz 1 genannten Fragen in Bezug auf eine Verfügung über intermediärverwahrte
-Wertpapiere oder ein Recht daran selbst dann, wenn nach Absatz 1 Buchstabe a die
-sich aus der Gutschrift dieser Wertpapiere auf einem Depotkonto ergebenden Rechte
-vertraglicher Natur sind.
-
-3 Vorbehaltlich des Absatzes 2 bestimmt dieses Übereinkommen die anzuwendende
-
-Rechtsordnung nicht in Bezug auf:
-a)
-
-die Rechte und Pflichten aus der Gutschrift von Wertpapieren auf einem Depotkonto, soweit es sich um rein vertragliche oder sonst rein persönliche
-Rechte oder Pflichten handelt;
-
-b)
-
-die vertraglichen oder sonstigen persönlichen Rechte und Pflichten der Parteien einer Verfügung über intermediärverwahrte Wertpapiere;
-
-c)
-
-die Rechte und Pflichten eines Emittenten oder einer Register- oder Übertragungsstelle eines Emittenten im Verhältnis zum Wertpapierinhaber oder zu
-einer anderen Person.
-
-Art. 3
-
-Internationalität
-
-Dieses Übereinkommen ist auf alle Sachverhalte anzuwenden, die eine Verbindung
-zu den Rechtsordnungen verschiedener Staaten aufweisen.
-
-Kapitel II: Anzuwendende Rechtsordnung
-Art. 4
-
-Hauptanknüpfung
-
-1 Auf alle in Artikel 2 Absatz 1 genannten Fragen ist die geltende Rechtsordnung des
-
-Staates anzuwenden, dessen Rechtsordnung in der Kontovereinbarung ausdrücklich
-als für diese massgebend vereinbart wurde, oder, wenn in der Kontovereinbarung
-ausdrücklich vorgesehen ist, dass auf alle diese Fragen eine andere Rechtsordnung
-anzuwenden ist, diese andere Rechtsordnung. Die so bestimmte Rechtsordnung ist
-nur anzuwenden, wenn der massgebliche Intermediär im Zeitpunkt der Vereinbarung
-eine Geschäftsstelle in diesem Staat hat, die:
-
-68
-
-291
-
-Bundesgesetz
-
-a)
-
-allein oder zusammen mit anderen Geschäftsstellen des massgeblichen Intermediärs oder mit anderen Personen, die für den massgeblichen Intermediär in diesem oder einem anderen Staat tätig sind,
-i) Buchungen auf Depotkonten vornimmt oder überwacht,
-ii) Zahlungen oder gesellschaftsbezogene Massnahmen hinsichtlich beim
-Intermediär verwahrter Wertpapiere abwickelt, oder
-iii) sonst im Rahmen einer geschäftlichen oder anderen regelmässigen Tätigkeit Depotkonten führt; oder
-
-b)
-
-durch eine Kontonummer, Bankleitzahl oder sonstige spezielle Kennung als
-eine Geschäftsstelle identifiziert ist, die Depotkonten in diesem Staat führt.
-
-2 Im Sinne des Absatzes 1 Buchstabe a führt eine Geschäftsstelle Depotkonten im
-
-Rahmen einer geschäftlichen oder anderen regelmässigen Tätigkeit nicht:
-a)
-
-allein deshalb, weil sich bei ihr die technische Ausstattung zur Unterstützung
-der Buchführung oder Datenverarbeitung für Depotkonten befindet;
-
-b)
-
-allein deshalb, weil sich bei ihr Call-Center für die Kommunikation mit Depotinhabern befinden oder solche bei ihr betrieben werden;
-
-c)
-
-allein deshalb, weil bei ihr der Postversand in Bezug auf Depotkonten erfolgt
-oder weil sich bei ihr Akten oder Archive befinden; oder
-
-d)
-
-wenn sie ausschliesslich Aufgaben einer Repräsentanz oder Verwaltungsaufgaben wahrnimmt, die mit der Eröffnung oder Führung von Depotkonten
-nicht in Zusammenhang stehen, und nicht befugt ist, über den Abschluss einer Kontovereinbarung rechtsverbindlich zu entscheiden.
-
-3 Im Fall einer Verfügung des Depotinhabers über bei einem bestimmten Intermediär
-
-verwahrte Wertpapiere zugunsten dieses Intermediärs, unabhängig davon, ob dieser
-Intermediär in seinen eigenen Aufzeichnungen ein Eigendepotkonto führt, gilt im
-Sinne dieses Übereinkommens Folgendes:
-a)
-
-Dieser Intermediär ist der massgebliche Intermediär;
-
-b)
-
-die Kontovereinbarung zwischen dem Depotinhaber und diesem Intermediär
-ist die massgebliche Kontovereinbarung;
-
-c)
-
-das Depotkonto im Sinne des Artikels 5 Absätze 2 und 3 ist das Depotkonto,
-dem die Wertpapiere unmittelbar vor der Verfügung gutgeschrieben sind.
-
-Art. 5
-
-Subsidiäre Anknüpfungen
-
-1 Ist die anzuwendende Rechtsordnung nach Artikel 4 nicht bestimmt, wird jedoch in
-
-einer schriftlichen Kontovereinbarung ausdrücklich und unmissverständlich erklärt,
-dass der massgebliche Intermediär die Kontovereinbarung über eine bestimmte
-Geschäftsstelle geschlossen hat, so ist auf alle in Artikel 2 Absatz 1 genannten Fragen die geltende Rechtsordnung des Staates oder der Gebietseinheit eines Mehrrechtsstaats anzuwenden, in dem oder der diese Geschäftsstelle damals belegen war,
-wenn diese Geschäftsstelle damals die in Artikel 4 Absatz 1 Satz 2 genannten Voraussetzungen erfüllte. Bei der Feststellung, ob in einer Kontovereinbarung ausdrücklich und unmissverständlich erklärt ist, dass der massgebliche Intermediär die
-69
-
-291
-
-Internationales Privatrecht
-
-Kontovereinbarung über eine bestimmte Geschäftsstelle geschlossen hat, werden
-Vertragsbestimmungen nicht berücksichtigt, wonach:
-a)
-
-Mitteilungen oder andere Schriftstücke dem massgeblichen Intermediär in
-dieser Geschäftsstelle zugestellt werden müssen oder können;
-
-b)
-
-Gerichtsverfahren gegen den massgeblichen Intermediär in einem bestimmten Staat oder in einer bestimmten Gebietseinheit eines Mehrrechtsstaats eingeleitet werden müssen oder können;
-
-c)
-
-der massgebliche Intermediär Kontoauszüge oder sonstige Schriftstücke von
-dieser Geschäftsstelle aus übersenden muss oder kann;
-
-d)
-
-der massgebliche Intermediär Dienstleistungen von dieser Geschäftsstelle
-aus erbringen muss oder kann;
-
-e)
-
-der massgebliche Intermediär eine Tätigkeit oder Aufgabe in dieser Geschäftsstelle durchführen oder wahrnehmen muss oder kann.
-
-2 Ist die anzuwendende Rechtsordnung nach Absatz 1 nicht bestimmt, so ist die
-
-Rechtsordnung anzuwenden, die im Zeitpunkt des Abschlusses der schriftlichen
-Kontovereinbarung oder in Ermangelung einer solchen Vereinbarung im Zeitpunkt
-der Eröffnung des Depotkontos in dem Staat oder der Gebietseinheit eines Mehrrechtsstaats gilt, nach dessen oder deren Rechtsordnung der massgebliche Intermediär als juristische Person gegründet oder in anderer Weise organisiert ist; wenn der
-massgebliche Intermediär jedoch nach der Rechtsordnung eines Mehrrechtsstaats
-und nicht nach der einer seiner Gebietseinheiten als juristische Person gegründet
-oder in anderer Weise organisiert ist, so ist die Rechtsordnung anzuwenden, die im
-Zeitpunkt des Abschlusses der schriftlichen Kontovereinbarung oder in Ermangelung
-einer solchen Vereinbarung im Zeitpunkt der Eröffnung des Depotkontos in der
-Gebietseinheit dieses Mehrrechtsstaats gilt, in welcher der massgebliche Intermediär
-seinen Geschäftssitz oder, bei mehreren Geschäftssitzen, seinen Hauptgeschäftssitz
-hat.
-3 Ist die anzuwendende Rechtsordnung weder nach Absatz 1 noch nach Absatz 2
-
-bestimmt, so ist die Rechtsordnung anzuwenden, die im Zeitpunkt des Abschlusses
-der schriftlichen Kontovereinbarung oder in Ermangelung einer solchen Vereinbarung im Zeitpunkt der Eröffnung des Depotkontos in dem Staat oder in der Gebietseinheit eines Mehrrechtsstaats gilt, in welchem oder in welcher der massgebliche
-Intermediär seinen Geschäftssitz oder, bei mehreren Geschäftssitzen, seinen Hauptgeschäftssitz hat.
-Art. 6
-
-Nicht zu berücksichtigende Kriterien
-
-Der Bei der Bestimmung der anzuwendenden Rechtsordnung nach diesem Übereinkommen bleibt Folgendes unberücksichtigt:
-
-70
-
-a)
-
-der Ort, an dem der Emittent als juristische Person gegründet oder in anderer
-Weise organisiert ist oder seinen satzungsmässigen oder eingetragenen Sitz,
-seine Hauptverwaltung, seinen Geschäftssitz oder Hauptgeschäftssitz hat;
-
-b)
-
-die Orte, an denen sich Urkunden befinden, die Wertpapiere darstellen oder
-der Nachweis dafür sind;
-
-291
-
-Bundesgesetz
-
-c)
-
-der Ort, an dem sich ein Register über Wertpapierinhaber befindet, das von
-dem oder für den Emittenten geführt wird;
-
-d)
-
-der Ort, an dem sich ein Intermediär befindet, der nicht der massgebliche Intermediär ist.
-
-Art. 7
-
-Bestandsschutz bei Wechsel der anzuwendenden Rechtsordnung
-
-1 Dieser Artikel findet Anwendung, wenn eine Kontovereinbarung so geändert wird,
-
-dass nach diesem Übereinkommen eine andere Rechtsordnung anzuwenden ist.
-2 In diesem Artikel bezeichnet:
-
-a)
-
-«neue Rechtsordnung» die aufgrund dieses Übereinkommens nach dem
-Wechsel anzuwendende Rechtsordnung;
-
-b)
-
-«alte Rechtsordnung» die aufgrund dieses Übereinkommens vor dem Wechsel anzuwendende Rechtsordnung.
-
-3 Vorbehaltlich des Absatzes 4 ist die neue Rechtsordnung massgebend für alle in
-
-Artikel 2 Absatz 1 genannten Fragen.
-4 Ausser in Bezug auf eine Person, die einem Wechsel der Rechtsordnung zuge-
-
-stimmt hat, bleibt die alte Rechtsordnung massgebend:
-a)
-
-für das Bestehen eines Rechts an intermediärverwahrten Wertpapieren, das
-vor dem Wechsel der anzuwendenden Rechtsordnung entstanden ist, und eine Verfügung über diese Wertpapiere, deren Drittwirkung vor dem Wechsel
-der Rechtsordnung herbeigeführt worden ist;
-
-b)
-
-in Bezug auf ein Recht an intermediärverwahrten Wertpapieren, das vor dem
-Wechsel der anzuwendenden Rechtsordnung entstanden ist,
-i) für die Rechtsnatur eines solchen Rechts und seine Wirkung gegenüber
-dem massgeblichen Intermediär und gegenüber Parteien einer vor dem
-Wechsel der Rechtsordnung getroffenen Verfügung über diese Wertpapiere,
-ii) für die Rechtsnatur eines solchen Rechts und seine Wirkung gegenüber
-einer Person, welche die Wertpapiere nach dem Wechsel der Rechtsordnung pfänden oder arrestieren lässt,
-iii) für die Entscheidung über alle in Artikel 2 Absatz 1 genannten Fragen
-in Bezug auf einen Insolvenzverwalter in einem Insolvenzverfahren, das
-nach dem Wechsel der Rechtsordnung eröffnet wird;
-
-c)
-
-für das Rangverhältnis zwischen Parteien, deren Rechte vor dem Wechsel
-der Rechtsordnung entstanden sind.
-
-5 Absatz 4 Buchstabe c schliesst die Anwendung der neuen Rechtsordnung in Bezug
-
-auf den Rang eines Rechts nicht aus, das zwar nach der alten Rechtsordnung entstanden, dessen Drittwirkung aber nach der neuen Rechtsordnung herbeigeführt
-worden ist.
-
-71
-
-291
-Art. 8
-
-Internationales Privatrecht
-
-Insolvenz
-
-1 Ungeachtet der Eröffnung eines Insolvenzverfahrens ist die nach diesem Überein-
-
-kommen anzuwendende Rechtsordnung für alle in Artikel 2 Absatz 1 genannten
-Fragen in Bezug auf jedes Ereignis massgebend, das vor Eröffnung des betreffenden
-Insolvenzverfahrens eingetreten ist.
-2 Dieses Übereinkommen berührt nicht die Anwendung materiell- oder verfahrens-
-
-rechtlicher Vorschriften des Insolvenzrechts einschliesslich der Vorschriften über:
-a)
-
-die Rangordnung von Anspruchskategorien oder die Anfechtung einer Verfügung als Gläubigerbegünstigung oder Gläubigerbenachteiligung; oder
-
-b)
-
-die Durchsetzung von Ansprüchen nach Eröffnung eines Insolvenzverfahrens.
-
-Kapitel III: Allgemeine Bestimmungen
-Art. 9
-
-Allgemeine Anwendbarkeit des Übereinkommens
-
-Dieses Übereinkommen findet auch dann Anwendung, wenn die anzuwendende
-Rechtsordnung die eines Nichtvertragsstaats ist.
-Art. 10
-
-Ausschluss der Rück- und Weiterverweisung (renvoi)
-
-In diesem Übereinkommen bezeichnet der Ausdruck «Rechtsordnung» das in einem
-Staat geltende Recht mit Ausnahme seiner Kollisionsnormen.
-Art. 11
-
-Öffentliche Ordnung (ordre public) und international
-zwingende Vorschriften
-
-1 Die Anwendung der nach diesem Übereinkommen bestimmten Rechtsordnung darf
-
-nur versagt werden, wenn die Wirkungen ihrer Anwendung mit der öffentlichen
-Ordnung (ordre public) des Staates des angerufenen Gerichts offensichtlich unvereinbar wären.
-2 Dieses Übereinkommen hindert nicht die Anwendung derjenigen Rechtsnormen
-
-des Staates des angerufenen Gerichts, die unabhängig davon, welche Rechtsordnung
-durch die Kollisionsnormen bestimmt wird, auch auf internationale Sachverhalte
-angewendet werden müssen.
-3 Die Anwendung von Rechtsnormen des Staates des angerufenen Gerichts über
-Voraussetzungen zur Herbeiführung der Drittwirkung oder die Rangordnung konkurrierender Rechte ist nach diesem Artikel nur zulässig, wenn die Rechtsordnung des
-Staates des angerufenen Gerichts die nach diesem Übereinkommen anzuwendende
-Rechtsordnung ist.
-
-72
-
-291
-
-Bundesgesetz
-
-Art. 12
-
-Bestimmung der anzuwendenden Rechtsordnung
-bei Mehrrechtsstaaten
-
-1 Haben der Depotinhaber und der massgebliche Intermediär vereinbart, dass die
-
-Rechtsordnung einer bestimmten Gebietseinheit eines Mehrrechtsstaats anzuwenden
-ist, so ist:
-a)
-
-mit der Bezugnahme auf «Staat» in Artikel 4 Absatz 1 Satz 1 diese Gebietseinheit gemeint;
-
-b)
-
-mit den Bezugnahmen auf «diesen Staat» in Artikel 4 Absatz 1 Satz 2 der
-Mehrrechtsstaat selbst gemeint.
-
-2 Bei der Anwendung dieses Übereinkommens gilt Folgendes:
-
-a)
-
-Die in einer Gebietseinheit eines Mehrrechtsstaats geltende Rechtsordnung
-umfasst sowohl die Rechtsordnung dieser Gebietseinheit als auch die
-Rechtsordnung des Mehrrechtsstaats selbst, soweit sie in dieser Gebietseinheit anwendbar ist;
-
-b)
-
-bestimmt die in einer Gebietseinheit eines Mehrrechtsstaats geltende Rechtsordnung, dass die Rechtsordnung einer anderen Gebietseinheit dieses Staates
-für die Herbeiführung der Drittwirkung durch öffentliche Anmeldung, Registrierung oder Eintragung massgebend ist, so ist die Rechtsordnung dieser
-anderen Gebietseinheit für diese Frage massgebend.
-
-3 Ein Mehrrechtsstaat kann bei der Unterzeichnung, der Ratifikation, der Annahme,
-
-der Genehmigung oder dem Beitritt erklären, dass, sofern nach Artikel 5 die Rechtsordnung des Mehrrechtsstaats oder einer seiner Gebietseinheiten anzuwenden ist,
-nach den in diesem Mehrrechtsstaat geltenden internen Kollisionsnormen zu entscheiden ist, ob die materiellrechtlichen Normen dieses Mehrrechtsstaats oder einer
-bestimmten Gebietseinheit dieses Mehrrechtsstaats anzuwenden sind. Ein Mehrrechtsstaat, der eine solche Erklärung abgibt, übermittelt dem Ständigen Büro der
-Haager Konferenz für Internationales Privatrecht Angaben über den Inhalt dieser
-Kollisionsnormen.
-4 Ein Mehrrechtsstaat kann jederzeit erklären, dass, sofern nach Artikel 4 die Rechts-
-
-ordnung einer seiner Gebietseinheiten anzuwenden ist, die Rechtsordnung dieser
-Gebietseinheit nur Anwendung findet, wenn der massgebliche Intermediär innerhalb
-dieser Gebietseinheit eine Geschäftsstelle hat, welche die in Artikel 4 Absatz 1
-Satz 2 genannte Bedingung erfüllt. Diese Erklärung hat keine Wirkung in Bezug auf
-Verfügungen, die vor dem Wirksamwerden dieser Erklärung getroffen wurden.
-Art. 13
-
-Einheitliche Auslegung
-
-Bei der Auslegung dieses Übereinkommens sind sein internationaler Charakter und
-die Notwendigkeit zu berücksichtigen, seine einheitliche Anwendung zu fördern.
-Art. 14
-
-Überprüfung der praktischen Durchführung des Übereinkommens
-
-Der Generalsekretär der Haager Konferenz für Internationales Privatrecht beruft in
-regelmässigen Abständen eine Spezialkommission zur Prüfung der praktischen
-
-73
-
-291
-
-Internationales Privatrecht
-
-Wirkungsweise des Übereinkommens und zur Beratung darüber ein, ob Änderungen
-dieses Übereinkommens zweckmässig sind.
-
-Kapitel IV: Übergangsbestimmungen
-Art. 15
-
-Rangverhältnis zwischen vor und nach Inkrafttreten
-des Übereinkommens entstandenen Rechten
-
-In einem Vertragsstaat bestimmt die nach diesem Übereinkommen anzuwendende
-Rechtsordnung, ob ein Recht einer Person an intermediärverwahrten Wertpapieren,
-das nach Inkrafttreten dieses Übereinkommens für diesen Staat entstanden ist, ein
-konkurrierendes Recht, das vor Inkrafttreten des Übereinkommens für diesen Staat
-entstanden ist, zum Erlöschen bringt oder ihm gegenüber Vorrang hat.
-Art. 16
-
-Vor Inkrafttreten des Übereinkommens geschlossene
-Kontovereinbarungen und eröffnete Depotkonten
-
-1 Bezugnahmen in diesem Übereinkommen auf eine Kontovereinbarung schliessen
-
-auch eine Kontovereinbarung ein, die vor Inkrafttreten des Übereinkommens nach
-Artikel 19 Absatz 1 geschlossen wurde. Bezugnahmen in diesem Übereinkommen
-auf ein Depotkonto schliessen auch ein Depotkonto ein, das vor Inkrafttreten des
-Übereinkommens nach Artikel 19 Absatz 1 eröffnet wurde.
-2 Sofern nicht in einer Kontovereinbarung ausdrücklich auf dieses Übereinkommen
-
-Bezug genommen wird, wenden die Gerichte eines Vertragsstaats für die Zwecke der
-Anwendung des Artikels 4 Absatz 1 auf Kontovereinbarungen, die vor Inkrafttreten
-des Übereinkommens für diesen Staat nach Artikel 19 geschlossen wurden, die
-Absätze 3 und 4 an. Ein Vertragsstaat kann bei der Unterzeichnung, der Ratifikation,
-der Annahme, der Genehmigung oder dem Beitritt erklären, dass seine Gerichte
-diese Absätze nicht anwenden im Hinblick auf Kontovereinbarungen, die zwar nach
-Inkrafttreten des Übereinkommens nach Artikel 19 Absatz 1, jedoch vor seinem
-Inkrafttreten für diesen Staat nach Artikel 19 Absatz 2 geschlossen wurden. Ist der
-Vertragsstaat ein Mehrrechtsstaat, so kann er eine solche Erklärung in Bezug auf
-jede seiner Gebietseinheiten abgeben.
-3 Ausdrückliche Bestimmungen in einer Kontovereinbarung, die nach der für diese
-
-massgebenden Rechtsordnung die Anwendung der in einem bestimmten Staat oder
-einer Gebietseinheit eines bestimmten Mehrrechtsstaats geltenden Rechtsordnung
-auf eine der in Artikel 2 Absatz 1 genannten Fragen zur Folge hätten, haben die
-Wirkung, dass diese Rechtsordnung für alle in Artikel 2 Absatz 1 genannten Fragen
-massgebend ist, sofern der massgebliche Intermediär bei Abschluss der Vereinbarung eine Geschäftsstelle in diesem Staat hatte, welche die in Artikel 4 Absatz 1
-Satz 2 genannte Bedingung erfüllte. Ein Vertragsstaat kann bei der Unterzeichnung,
-der Ratifikation, der Annahme, der Genehmigung oder dem Beitritt erklären, dass
-seine Gerichte diesen Absatz nicht anwenden im Hinblick auf eine in diesem Absatz
-beschriebene Kontovereinbarung, in der die Parteien ausdrücklich vereinbart haben,
-dass das Depotkonto in einem anderen Staat geführt wird. Ist der Vertragsstaat ein
-
-74
-
-291
-
-Bundesgesetz
-
-Mehrrechtsstaat, so kann er eine solche Erklärung in Bezug auf jede seiner Gebietseinheiten abgeben.
-4 Haben die Parteien einer Kontovereinbarung, auf die Absatz 3 nicht anwendbar ist,
-
-vereinbart, dass das Depotkonto in einem bestimmten Staat oder einer Gebietseinheit
-eines bestimmten Mehrrechtsstaats geführt wird, so ist auf alle in Artikel 2 Absatz 1
-genannten Fragen die in diesem Staat oder dieser Gebietseinheit geltende Rechtsordnung anzuwenden, sofern der massgebliche Intermediär bei Abschluss der Vereinbarung eine Geschäftsstelle in diesem Staat hatte, welche die in Artikel 4 Absatz 1 Satz
-2 genannte Bedingung erfüllte. Eine solche Vereinbarung kann ausdrücklich erfolgen
-oder sich aus der Gesamtheit der Vertragsbestimmungen oder aus den Begleitumständen ergeben.
-
-Kapitel V: Schlussbestimmungen
-Art. 17
-
-Unterzeichnung, Ratifikation, Annahme, Genehmigung oder Beitritt
-
-1 Dieses Übereinkommen liegt für alle Staaten zur Unterzeichnung auf.
-2 Dieses
-
-Übereinkommen bedarf der Ratifikation, Annahme oder Genehmigung
-durch die Unterzeichnerstaaten.
-
-3 Jeder Staat, der dieses Übereinkommen nicht unterzeichnet, kann ihm jederzeit
-
-beitreten.
-4 Die Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden werden beim
-
-Ministerium für Auswärtige Angelegenheiten des Königreichs der Niederlande, dem
-Depositar dieses Übereinkommens, hinterlegt.
-Art. 18
-
-Organisationen der regionalen Wirtschaftsintegration
-
-1 Eine Organisation der regionalen Wirtschaftsintegration, die von souveränen Staa-
-
-ten gebildet wird und für bestimmte durch dieses Übereinkommen erfasste Fragen
-zuständig ist, kann dieses Übereinkommen ebenso unterzeichnen, annehmen, genehmigen oder ihm beitreten. Die Organisation der regionalen Wirtschaftsintegration
-hat in diesem Fall die Rechte und Pflichten eines Vertragsstaats in dem Umfang, in
-dem sie für Fragen zuständig ist, die durch dieses Übereinkommen erfasst sind.
-Sofern in diesem Übereinkommen die Zahl der Vertragsstaaten massgeblich ist, zählt
-die Organisation der regionalen Wirtschaftsintegration nicht als weiterer Vertragsstaat zusätzlich zu ihren Mitgliedstaaten, die Vertragsstaaten sind.
-2 Die Organisation der regionalen Wirtschaftsintegration notifiziert dem Depositar
-
-bei der Unterzeichnung, der Annahme, der Genehmigung oder dem Beitritt schriftlich die durch dieses Übereinkommen erfassten Fragen, für die ihr von ihren Mitgliedstaaten die Zuständigkeit übertragen wurde. Die Organisation der regionalen
-Wirtschaftsintegration notifiziert dem Depositar schriftlich umgehend jede Veränderung in der Verteilung der in der Notifikation nach diesem Absatz bezeichneten
-Zuständigkeit sowie jede neu übertragene Zuständigkeit.
-
-75
-
-291
-
-Internationales Privatrecht
-
-3 Eine
-
-Bezugnahme in diesem Übereinkommen auf einen «Vertragsstaat» oder
-«Vertragsstaaten» gilt gleichermassen für eine Organisation der regionalen Wirtschaftsintegration, wenn der Zusammenhang dies erfordert.
-Art. 19
-
-Inkrafttreten
-
-1 Dieses Übereinkommen tritt am ersten Tag des Monats in Kraft, der auf einen
-
-Zeitabschnitt von drei Monaten nach Hinterlegung der dritten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde gemäss Artikel 17 folgt.
-2 Danach tritt dieses Übereinkommen wie folgt in Kraft:
-
-a)
-
-für jeden Staat oder jede Organisation der regionalen Wirtschaftsintegration
-nach Artikel 18, der oder die das Übereinkommen später ratifiziert, annimmt,
-genehmigt oder ihm beitritt, am ersten Tag des Monats, der auf einen Zeitabschnitt von drei Monaten nach Hinterlegung seiner oder ihrer Ratifikations-,
-Annahme-, Genehmigungs- oder Beitrittsurkunde folgt;
-
-b)
-
-für jede Gebietseinheit, auf die dieses Übereinkommen nach Artikel 20 Absatz 1 erstreckt worden ist, am ersten Tag des Monats, der auf einen Zeitabschnitt von drei Monaten nach der Notifikation der in jenem Artikel genannten Erklärung folgt.
-
-Art. 20
-
-Mehrrechtsstaaten
-
-1 Ein Mehrrechtsstaat kann bei der Unterzeichnung, der Ratifikation, der Annahme,
-
-der Genehmigung oder dem Beitritt erklären, dass dieses Übereinkommen sich auf
-alle seine Gebietseinheiten oder nur auf eine oder mehrere derselben erstreckt.
-2 In dieser Erklärung sind ausdrücklich die Gebietseinheiten zu benennen, in denen
-dieses Übereinkommen Anwendung findet.
-3 Gibt ein Staat keine Erklärung nach Absatz 1 ab, so erstreckt sich dieses Überein-
-
-kommen auf alle Gebietseinheiten dieses Staates.
-Art. 21
-
-Vorbehalte
-
-Vorbehalte zu diesem Übereinkommen sind nicht zulässig.
-Art. 22
-
-Erklärungen
-
-Für die Zwecke des Artikels 1 Absatz 5, des Artikels 12 Absätze 3 und 4, des Artikels 16 Absätze 2 und 3 sowie des Artikels 20 gilt Folgendes:
-
-76
-
-a)
-
-Jede Erklärung wird dem Depositar schriftlich notifiziert;
-
-b)
-
-jeder Vertragsstaat kann eine Erklärung jederzeit durch Abgabe einer neuen
-Erklärung ändern;
-
-c)
-
-jeder Vertragsstaat kann eine Erklärung jederzeit zurücknehmen;
-
-d)
-
-jede bei der Unterzeichnung, der Ratifikation, der Annahme, der Genehmigung oder dem Beitritt abgegebene Erklärung wird gleichzeitig mit dem Inkrafttreten dieses Übereinkommens für den betreffenden Staat wirksam; jede
-
-291
-
-Bundesgesetz
-
-später abgegebene Erklärung und jede neue Erklärung wird am ersten Tag
-des Monats wirksam, der auf einen Zeitabschnitt von drei Monaten nach dem
-Tag folgt, an dem der Depositar sie nach Artikel 24 notifiziert hat;
-e)
-
-Art. 23
-
-eine Rücknahme einer Erklärung wird am ersten Tag des Monats wirksam,
-der auf einen Zeitabschnitt von sechs Monaten nach dem Tag folgt, an dem
-der Depositar sie nach Artikel 24 notifiziert hat.
-Kündigung
-
-1 Jeder
-
-Vertragsstaat kann dieses Übereinkommen durch eine an den Depositar
-gerichtete schriftliche Notifikation kündigen. Die Kündigung kann sich auf bestimmte Gebietseinheiten eines Mehrrechtsstaats beschränken, auf die das Übereinkommen
-angewendet wird.
-
-2 Die Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeit-
-
-abschnitt von zwölf Monaten nach Eingang der Notifikation beim Depositar folgt. Ist
-in der Notifikation für das Wirksamwerden der Kündigung ein längerer Zeitabschnitt
-angegeben, so wird die Kündigung nach Ablauf des entsprechenden Zeitabschnitts
-nach Eingang der Notifikation beim Depositar wirksam.
-Art. 24
-
-Notifikationen durch den Depositar
-
-Der Depositar notifiziert den Mitgliedern der Haager Konferenz für Internationales
-Privatrecht sowie den anderen Staaten und Organisationen der regionalen Wirtschaftsintegration, die nach den Artikeln 17 und 18 das Übereinkommen unterzeichnet, ratifiziert, angenommen oder genehmigt haben oder ihm beigetreten sind:
-a)
-
-jede Unterzeichnung, Ratifikation, Annahme und Genehmigung und jeden
-Beitritt nach den Artikeln 17 und 18;
-
-b)
-
-den Tag, an dem dieses Übereinkommen nach Artikel 19 in Kraft tritt;
-
-c)
-
-jede Erklärung und jede Rücknahme einer Erklärung nach Artikel 22;
-
-d)
-
-jede Notifikation nach Artikel 18 Absatz 2;
-
-e)
-
-jede Kündigung nach Artikel 23.
-
-Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
-Geschehen in Den Haag am 5. Juli 2006 in englischer und französischer Sprache,
-wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im Archiv der Regierung des Königreichs der Niederlande hinterlegt wird und von der
-jedem Staat, der zur Zeit der Neunzehnten Tagung der Haager Konferenz für Internationales Privatrecht Mitglied der Konferenz war, sowie jedem Staat, der an dieser
-Tagung teilgenommen hat, auf diplomatischem Weg eine beglaubigte Abschrift
-übermittelt wird.
-
-77
-
-291
-
-78
-
-Internationales Privatrecht
