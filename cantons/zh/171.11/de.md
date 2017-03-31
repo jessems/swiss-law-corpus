@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.11"
 title: "Geschäftsreglement des Kantonsrates"
 lang: "de"
-version: "2013-05-06"
-source: "https://www.lexfind.ch/tolv/125366/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/125368/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22463"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ zugänglich gemacht.
 § 5. 1 Medienschaffende, die sich verpflichten, über die Verhand- Medien
 lungen des Rates wahrheitsgemäss zu berichten, werden durch die Geschäftsleitung akkreditiert. Sie erhalten im Saal oder auf der Tribüne
 geeignete Plätze.8
-1. 7. 13 - 81
+1. 4. 17 - 96
 
 1
 
@@ -136,7 +136,7 @@ Regierungsrates oder Vertreterinnen und Vertreter eines anderen
 antragsberechtigten Organs erhalten das Wort ausserhalb der Reihe,
 sobald sie es verlangen.20
 
-1. 7. 13 - 81
+1. 4. 17 - 96
 
 3
 
@@ -231,7 +231,7 @@ Wort melden. Anträge werden mündlich begründet.
 2 Die Redezeit der Berichterstatterinnen und Berichterstatter beträgt in der Eintretensdebatte 20 Minuten. Das Präsidium entscheidet
 über Ausnahmen.
 
-1. 7. 13 - 81
+1. 4. 17 - 96
 
 5
 
@@ -318,7 +318,7 @@ träge und das Abstimmungsverfahren bekannt.20
 stimmt werden. Untergeordnete Änderungsanträge werden vor Ände- a. Grundsatz
 rungsanträgen und diese vor den Hauptanträgen bereinigt.
 
-1. 7. 13 - 81
+1. 4. 17 - 96
 
 7
 
@@ -417,7 +417,7 @@ Auszählung schriftlich fest. Das Präsidium eröffnet dem Rat das Ergebnis des 
 § 38.20 1 Bei offenen Wahlen fordert das Präsidium den Rat auf, Offene Wahlen
 Kandidierende vorzuschlagen.
 
-1. 7. 13 - 81
+1. 4. 17 - 96
 
 9
 
@@ -493,9 +493,11 @@ terpellationen werden in knapper Form schriftlich begründet.
 2 Die schriftliche Begründung ist gleichzeitig mit dem Vorstoss einzureichen und wird den Mitgliedern zugestellt.
 3 Anfragen können schriftlich kurz begründet werden.
 § 47.21
-§ 48. Der Wortlaut der Motion oder des Postulats darf im Laufe Behandlung
-der Beratungen nicht geändert werden. Hingegen ist das erstunterzeich- a. Motion,
-nete Ratsmitglied berechtigt, die Motion in ein Postulat umzuwandeln. Postulat20
+§ 48.24 Der Wortlaut der Motion, der Finanzmotion oder des Pos- Behandlung
+tulats darf im Laufe der Beratungen nicht geändert werden. Hingegen a. Motion,
+ist das erstunterzeichnende Ratsmitglied berechtigt, die Motion in ein Finanzmotion
+und Postulat
+Postulat umzuwandeln.
 § 49. 1 Eine Interpellation muss von mindestens 20 Ratsmitglie- b. Interpellation
 dern unterzeichnet sein.
 2 Interpellationen, die sich ausdrücklich auf die Einsetzung einer
@@ -507,7 +509,7 @@ das erstunterzeichnete Ratsmitglied aus dem Rat ausscheidet, bevor unbehandelter
 Vorstösse
 dieser den Vorstoss behandelt hat.
 
-1. 7. 13 - 81
+1. 4. 17 - 96
 
 11
 
@@ -589,11 +591,11 @@ des Kantonsrates nicht zuverlässig feststellen, kann die Redaktionskommission d
 die Staatskanzlei anweisen, formale Fehler zu berichtigen.
 
 2. Kommissionen
-§ 58.20 1 Die Aufsichtskommissionen nach § 49 Abs. 1 KRG zäh- Aufsichtskommissionen
-len elf Mitglieder, einschliesslich Präsidium.
+§ 58. 1 Die Aufsichtskommissionen zählen elf Mitglieder, ein- Aufsichtskommissionen
+schliesslich Präsidium.24
 a. Bestand
 
-1. 7. 13 - 81
+1. 4. 17 - 96
 
 13
 
@@ -687,13 +689,25 @@ d. Beratung der Abrechnung von Verpflichtungskrediten, die vom
 Kantonsrat genehmigt werden müssen,
 e. Koordination mit andern Kommissionen, die gleiche oder ähnliche Fragen bearbeiten, insbesondere mit den Aufsichtskommissionen.
 
-1. 7. 13 - 81
+1. 4. 17 - 96
 
 15
 
 171.11
 
 Geschäftsreglement des Kantonsrates (GR-KR)
+
+Vorberatung
+des Budgets
+
+§ 61 a.23 1 Die Finanzkommission beschliesst spätestens drei Wochen nach Überweisung des Budgets durch den Regierungsrat über die
+Entwicklung der einzelnen Leistungsgruppen im Rahmen der gesetzlichen Grundlagen.
+2 Die Sachkommissionen setzen die Vorgaben um und stellen der
+Finanzkommission Antrag bis spätestens am Montag der zehnten Woche nach Überweisung des Budgets.
+3 Stimmen die Anträge der Sachkommissionen mit denjenigen der
+Finanzkommission nicht überein, lädt die Finanzkommission ein Mitglied der Sachkommission und das zuständige Regierungsratsmitglied
+zur mündlichen Stellungnahme und Bereinigung ein.
+4 Folgt die Finanzkommission nicht dem Antrag der Sachkommission, wird der Antrag der Finanzkommission mit dem Antrag der Sachkommission ergänzt.
 
 Zuweisung der
 Geschäfte17
@@ -730,27 +744,22 @@ einschliesslich Präsidium.
 Geschäftsleitung, gibt das Ratspräsidium die Namen der Gewählten an
 der nächsten Ratssitzung bekannt.
 
-Berichterstattung
-und Anträge17
-
-§ 66. 1 Die Geschäftsleitung beziehungsweise die Kommissionen
-berichten dem Rat schriftlich oder mündlich über ihre Beratungen und
-Anträge. Sie wählen eines oder mehrere ihrer Mitglieder für die Berichterstattung. Ausnahmsweise können sie für eine Minderheit zu
-grundsätzlichen Fragen eine eigene Berichterstattung bestimmen.
-2 Die Geschäftsleitung beziehungsweise die Kommissionen berichten schriftlich über Geschäfte, zu denen die Ratsmitglieder keine erläuternde amtliche Unterlage haben, sowie über einfache und unbestrittene Geschäfte. Sie können den Bericht mündlich ergänzen.20
-3 Wird ein Geschäft mündlich erläutert, beschränkt sich die Berichterstattung in der Eintretensdebatte auf politische Schwerpunkte und
-grundsätzliche Fragen. Sind mehrere Berichterstatterinnen und Berichterstatter bestimmt, teilen sie ihre Erläuterungen abschnittsweise oder
-nach bestimmten Gesichtspunkten untereinander auf.
-
 16
 
 Geschäftsreglement des Kantonsrates (GR-KR)
 
 171.11
 
+§ 66. 1 Die Geschäftsleitung beziehungsweise die Kommissionen Berichtberichten dem Rat schriftlich oder mündlich über ihre Beratungen und erstattung 17
+Anträge. Sie wählen eines oder mehrere ihrer Mitglieder für die Be- und Anträge
+richterstattung. Ausnahmsweise können sie für eine Minderheit zu
+grundsätzlichen Fragen eine eigene Berichterstattung bestimmen.
+2 Die Geschäftsleitung beziehungsweise die Kommissionen berichten schriftlich über Geschäfte, zu denen die Ratsmitglieder keine erläuternde amtliche Unterlage haben, sowie über einfache und unbestrittene Geschäfte. Sie können den Bericht mündlich ergänzen.20
+3 Wird ein Geschäft mündlich erläutert, beschränkt sich die Berichterstattung in der Eintretensdebatte auf politische Schwerpunkte und
+grundsätzliche Fragen. Sind mehrere Berichterstatterinnen und Berichterstatter bestimmt, teilen sie ihre Erläuterungen abschnittsweise oder
+nach bestimmten Gesichtspunkten untereinander auf.
 4 Die Kommission stellt der Geschäftsleitung Antrag, in welcher
 Beratungsart das Geschäft im Rat behandelt werden soll.
-
 § 67. 1 Die Kommissionssekretariate gemäss § 48 a Abs. 5 KRG Kommissionssind für die Erfüllung ihrer Aufträge ausschliesslich der Kommission sekretariate17
 verantwortlich.20
 2 Für Kommissionssekretariate können auch Dritte zugezogen werden.
@@ -769,25 +778,32 @@ seine Stimme doppelt.
 Kommissionen
 2 In der Geschäftsleitung und in den Kommissionen besteht für
 Schlussabstimmungen Stimmzwang.
-§ 70. 1 Das Protokoll enthält den wesentlichen Inhalt der Voten, Protokolle
-die Anträge im Wortlaut und die Art ihrer Erledigung sowie das a. Inhalt
+1. 4. 17 - 96
+
+17
+
+171.11
+
+Geschäftsreglement des Kantonsrates (GR-KR)
+
+Protokolle
+a. Inhalt
+
+§ 70. 1 Das Protokoll enthält den wesentlichen Inhalt der Voten,
+die Anträge im Wortlaut und die Art ihrer Erledigung sowie das
 Ergebnis von Wahlen und Abstimmungen.
 2 Die Kommission kann für nicht rechtsetzende Geschäfte Kurzprotokolle oder Beschlussprotokolle vorsehen.
-§ 71. 1 Die Kommission genehmigt das Protokoll in der Regel an b. Genehmigung
+
+b. Genehmigung
+
+§ 71. 1 Die Kommission genehmigt das Protokoll in der Regel an
 der nächstfolgenden Sitzung.
 2 Die Verhandlungen können für die Protokollierung auf Tonträger
 aufgezeichnet werden. Die Aufzeichnungen sind zu keinem andern
 Zweck zu verwenden und werden gelöscht, sobald die Kommission das
 Protokoll ausdrücklich oder stillschweigend genehmigt hat.
 
-1. 7. 13 - 81
-
-17
-
-171.11
 c. Vertraulichkeit
-
-Geschäftsreglement des Kantonsrates (GR-KR)
 
 § 72. 1 Die Protokolle sind vertraulich. Sie werden den Kommissionsmitgliedern, den zuständigen Direktionen und Organen der
 Rechtspflege, der Finanzkontrolle, dem Staatsschreiber und den Parlamentsdiensten zuhanden der Gesetzesmaterialien und Ratsakten
@@ -806,29 +822,23 @@ im Rahmen der Rechtsanwendung oder der Wissenschaft glaubhaft
 gemacht wird.
 5 Die Vertraulichkeit der Protokolle endet zehn Jahre nach Abschluss der Beratungen des Rates. Das Amtsgeheimnis bleibt vorbehalten.
 
-4. Fraktionen
-Aufgaben
-
-§ 73. Die Fraktionen befassen sich neben den Kommissionen mit
-der Vorberatung der Geschäfte und unterbreiten Vorschläge für die
-durch den Rat zu treffenden Wahlen.
-
-Bestellung von
-Kommissionen
-
-§ 74.20 1 Bei der Bestellung der Kommissionen und ihrer Präsidien
-werden die Fraktionen insgesamt nach ihrer Stärke im Rat berücksichtigt.
-2 Eine Gruppierung muss sich in der Regel zu Beginn einer Legislatur als Fraktion konstituieren, um berücksichtigt zu werden.
-3 Verzichtet eine Fraktion auf die Besetzung eines Kommissionspräsidiums oder eines Kommissionssitzes oder kann sie ihren Anspruch
-nicht wahrnehmen, verfällt ihr Anspruch zugunsten jener Fraktion mit
-dem nächsttieferen Anspruch.
-4 Haben mehrere Fraktionen den gleich hohen Anspruch, entscheidet das Los.
 18
 
 Geschäftsreglement des Kantonsrates (GR-KR)
 
 171.11
 
+4. Fraktionen
+§ 73. Die Fraktionen befassen sich neben den Kommissionen mit Aufgaben
+der Vorberatung der Geschäfte und unterbreiten Vorschläge für die
+durch den Rat zu treffenden Wahlen.
+§ 74.20 1 Bei der Bestellung der Kommissionen und ihrer Präsidien Bestellung von
+werden die Fraktionen insgesamt nach ihrer Stärke im Rat berücksichtigt. Kommissionen
+2 Eine Gruppierung muss sich in der Regel zu Beginn einer Legislatur als Fraktion konstituieren, um berücksichtigt zu werden.
+3 Verzichtet eine Fraktion auf die Besetzung eines Kommissionspräsidiums oder eines Kommissionssitzes oder kann sie ihren Anspruch
+nicht wahrnehmen, verfällt ihr Anspruch zugunsten jener Fraktion mit
+dem nächsttieferen Anspruch.
+4 Haben mehrere Fraktionen den gleich hohen Anspruch, entscheidet das Los.
 § 75.20 1 Vor der Besetzung von Richterstellen ermittelt sie jene Interfraktionelle
 Fraktion, die aufgrund ihrer Stärke im Kantonsrat rechnerischen An- Konferenz
 spruch auf den Sitz erheben kann. Sie teilt dies der Justizkommission
@@ -844,10 +854,19 @@ die Einhaltung der Vertraulichkeit nicht gewährleistet ist.
 4 Die Bestimmungen über das Amtsgeheimnis für die Mitarbeitenden der Parlamentsdienste gelten sinngemäss für die Mitarbeitenden
 der Fraktionssekretariate.
 
+1. 4. 17 - 96
+
+19
+
+171.11
+
+Geschäftsreglement des Kantonsrates (GR-KR)
+
 IV. Schlussbestimmungen
 § 76.21
-§ 77. 1 Dieses Geschäftsreglement ersetzt jenes vom 22. Dezem- Inkrafttreten
-ber 1980.
+Inkrafttreten
+
+§ 77. 1 Dieses Geschäftsreglement ersetzt jenes vom 22. Dezember 1980.
 2 Der Kantonsrat bestimmt den Zeitpunkt des Inkrafttretens6.
 
 1
@@ -858,19 +877,7 @@ LS 161.
 4 LS 682.
 5 Siehe LS 171.13.
 6 In Kraft seit 31. Mai 1999 (OS 55, 179).
-2
-
-1. 7. 13 - 81
-
-19
-
-171.11
-
-7
-
-Geschäftsreglement des Kantonsrates (GR-KR)
-
-Eingefügt durch KRB vom 17. Dezember 2001 (OS 57, 229). In Kraft seit
+7 Eingefügt durch KRB vom 17. Dezember 2001 (OS 57, 229). In Kraft seit
 4. Juni 2002 (OS 57, 232).
 8 Fassung gemäss KRB vom 17. Dezember 2001 (OS 57, 229). In Kraft seit
 4. Juni 2002 (OS 57, 232).
@@ -894,11 +901,26 @@ Kraft seit 1. Mai 2011.
 Kraft seit 1. Mai 2011.
 19 Eingefügt durch KRB vom 17. Dezember 2012 (OS 68, 160; ABl 2012, 201).
 In Kraft seit 6. Mai 2013.
-20 Fassung gemäss KRB vom 17. Dezember 2012 (OS 68, 160; ABl 2012, 201). In
+2
+
+20
+
+Geschäftsreglement des Kantonsrates (GR-KR)
+
+171.11
+
+20
+
+Fassung gemäss KRB vom 17. Dezember 2012 (OS 68, 160; ABl 2012, 201). In
 Kraft seit 6. Mai 2013.
 21 Aufgehoben durch KRB vom 17. Dezember 2012 (OS 68, 160; ABl 2012, 201).
 In Kraft seit 6. Mai 2013.
 22 Nummerierung gemäss KRB vom 17. Dezember 2012 (OS 68, 160; ABl 2012,
 201). In Kraft seit 6. Mai 2013.
+23 Eingefügt durch KRB vom 12. September 2016 (OS 72, 98; ABl 2016-01-22,
+ABl 2016-09-23). In Kraft seit 1. April 2017.
+24 Fassung gemäss KRB vom 12. September 2016 (OS 72, 98; ABl 2016-01-22,
+ABl 2016-09-23). In Kraft seit 1. April 2017.
+1. 4. 17 - 96
 
-20
+21
