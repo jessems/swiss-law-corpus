@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/231"
 title: "Legge federale dell' 8 ottobre 1999 concernente le misure collaterali per i lavoratori distaccati e il controllo dei salari minimi previsti nei contratti normali di lavoro (Legge sui lavoratori distaccati, LDist)"
 short: "LDist"
 lang: "it"
-version: "2013-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/231/20130715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-231-20130715-it-pdf-a.pdf"
+version: "2017-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/231/20170401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-231-20170401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente le misure collaterali per i lavoratori distaccati
 e il controllo dei salari minimi previsti nei contratti normali
 di lavoro
 (Legge sui lavoratori distaccati, LDist)1
-dell’8 ottobre 1999 (Stato 15 luglio 2013)
+dell’8 ottobre 1999 (Stato 1° aprile 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 110 capoverso 1 lettere a e b della Costituzione federale2;
@@ -75,8 +75,8 @@ Mercato del lavoro e occasioni di lavoro
 
 Art. 1a9
 
-Prova dell’attività lucrativa indipendente da parte di prestatori
-di servizi esteri
+Prova dell’attività lucrativa indipendente da parte di prestatori di
+servizi esteri
 
 1 I prestatori di servizi esteri che dichiarano di esercitare un’attività lucrativa indi-
 
@@ -117,8 +117,8 @@ lucrativa indipendente della persona controllata e che forniscono informazioni s
 rapporto contrattuale esistente.
 Art. 1b11
 
-Misure in caso di infrazione all’obbligo di presentare i documenti
-o di incapacità di fornire la prova dell’attività lucrativa indipendente
+Misure in caso di infrazione all’obbligo di presentare i documenti o
+di incapacità di fornire la prova dell’attività lucrativa indipendente
 
 1 L’organo di controllo può notificare all’autorità cantonale competente ai sensi
 
@@ -142,7 +142,7 @@ delle persone (RS 0.142.112.681).
 Introdotto dal n. I 2 della LF del 15 giu. 2012 (misure collaterali alla libera circolazione
 delle persone), in vigore dal 1° gen. 2013 (RU 2012 6703; FF 2012 3017).
 
-Legge sui lavoratori distaccati
+L sui lavoratori distaccati
 
 823.20
 
@@ -157,15 +157,13 @@ le persone che non sono riuscite a fornire la prova della loro attività lucrati
 indipendente e il cui datore di lavoro non è identificabile.
 
 2 L’autorità cantonale può ordinare l’interruzione dei lavori e disporre che la persona
-
 interessata lasci il posto di lavoro. I ricorsi contro l’ordine di interrompere i lavori
 non hanno effetto sospensivo. Per il resto la procedura è retta dal diritto cantonale.
 3 L’interruzione dei lavori dura:
 
 a.
 
-per le persone di cui al capoverso 1 lettera a: finché non sono presentati i
-documenti di cui all’articolo 1a capoverso 2 o documenti equivalenti;
+per le persone di cui al capoverso 1 lettera a: finché non sono presentati i documenti di cui all’articolo 1a capoverso 2 o documenti equivalenti;
 
 b.
 
@@ -203,8 +201,7 @@ non discriminazione, segnatamente parità di trattamento fra donna e uomo.
 
 2 Se i contratti collettivi di lavoro di obbligatorietà generale prevedono contributi
 
-a casse di compensazione o ad istituzioni paragonabili relativi alla garanzia di
-pretese salariali quali vacanze, giorni festivi o assegni per i figli, tali disposizioni si
+a casse di compensazione o ad istituzioni paragonabili relativi alla garanzia di pretese salariali quali vacanze, giorni festivi o assegni per i figli, tali disposizioni si
 applicano anche ai datori di lavoro che distaccano lavoratori in Svizzera. La presente
 disposizione non si applica se il datore di lavoro fornisce la prova del pagamento
 di contributi a simili istituzioni nel suo Stato di sede durante lo stesso periodo di
@@ -233,20 +230,19 @@ Mercato del lavoro e occasioni di lavoro
 zioni si applicano anche ai datori di lavoro che distaccano lavoratori in Svizzera,
 purché il distaccamento duri più di 90 giorni.15
 2ter Se i contratti collettivi di lavoro di obbligatorietà generale prevedono il deposito
-
 di una cauzione da parte del datore di lavoro, le pertinenti disposizioni si applicano
 anche ai datori di lavoro che distaccano lavoratori in Svizzera.16
 2quater Se i contratti collettivi di lavoro di obbligatorietà generale prevedono che gli
-organi paritetici incaricati dell’attuazione del contratto hanno la possibilità di infliggere una pena convenzionale, in caso di infrazione all’articolo 2 le pertinenti
-disposizioni si applicano anche ai datori di lavoro che distaccano lavoratori in Svizzera.17
-3 Le indennità concesse in relazione al lavoro distaccato sono considerate componente del salario, sempre che non rappresentino il rimborso di spese effettivamente
+organi paritetici incaricati dell’attuazione del contratto hanno la possibilità di infliggere una pena convenzionale, in caso di infrazione all’articolo 2 le pertinenti disposizioni si applicano anche ai datori di lavoro che distaccano lavoratori in Svizzera.17
+3 Le indennità concesse in relazione al lavoro distaccato sono considerate compo-
+
+nente del salario, sempre che non rappresentino il rimborso di spese effettivamente
 sostenute come quelle per il viaggio, il vitto e l’alloggio.
 4 Le condizioni lavorative e salariali minime devono essere rispettate per tutta la
-
 durata dell’impiego.
 5 Il Consiglio federale può disporre che il datore di lavoro estero fornisca la prova
-
 del versamento effettivo dei contributi sociali.
+
 Art. 3
 
 Alloggio
@@ -296,18 +292,16 @@ nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979; FF 2004 5
 Nuovo testo giusta il n. I 2 della LF del 15 giu. 2012 (misure collaterali alla libera
 circolazione delle persone), in vigore dal 1° gen. 2013 (RU 2012 6703; FF 2012 3017).
 
-Legge sui lavoratori distaccati
+L sui lavoratori distaccati
 
 823.20
 
 2 Il Consiglio federale stabilisce i criteri per la definizione dei lavori secondo il
-
 capoverso 1. L’entità è data dal tipo, dalla durata e dalla frequenza degli impieghi
 nonché dal numero dei lavoratori interessati.
 3 Il capoverso 1 non è applicabile ai settori dell’edilizia, del genio civile e dei rami
+accessori dell’edilizia nonché dell’industria alberghiera e della ristorazione. Il Consiglio federale può escludere altri rami dall’applicazione del capoverso 1.
 
-accessori dell’edilizia nonché dell’industria alberghiera e della ristorazione. Il
-Consiglio federale può escludere altri rami dall’applicazione del capoverso 1.
 Art. 519
 
 Subappaltatori
@@ -317,9 +311,7 @@ Subappaltatori
 l’edilizia siano eseguiti da subappaltatori, l’appaltatore primario (appaltatore totale,
 generale o principale) risponde civilmente del mancato rispetto da parte dei subappaltatori dei salari minimi netti e delle condizioni lavorative di cui all’articolo 2
 capoverso 1.
-2 L’appaltatore primario risponde solidalmente per tutti i subappaltatori che gli suc-
-
-cedono nella catena contrattuale. Risponde soltanto se si è dapprima proceduto
+2 L’appaltatore primario risponde solidalmente per tutti i subappaltatori che gli succedono nella catena contrattuale. Risponde soltanto se si è dapprima proceduto
 invano o non si può procedere contro il subappaltatore.
 3 L’appaltatore primario può liberarsi dalla responsabilità di cui al capoverso 1 se
 
@@ -328,10 +320,11 @@ richiesta dalle circostanze riguardo al rispetto delle condizioni salariali e la
 L’obbligo di diligenza è segnatamente adempiuto se l’appaltatore primario esige che
 i subappaltatori rendano verosimile, sulla base di documenti e pezze giustificative,
 che rispettano le condizioni salariali e lavorative.
-4 Se l’appaltatore primario non ha adempiuto l’obbligo di diligenza secondo il capoverso 3, possono inoltre essergli inflitte le sanzioni di cui all’articolo 9. L’articolo 9
-capoverso 3 non è applicabile.
+4 Se l’appaltatore primario non ha adempiuto l’obbligo di diligenza secondo il capo-
 
-Art. 620
+verso 3, possono inoltre essergli inflitte le sanzioni di cui all’articolo 9 capoverso 2
+lettere d e g. L’articolo 9 capoverso 3 non è applicabile.20
+Art. 621
 
 Notifica
 
@@ -340,23 +333,20 @@ Notifica
 gnata dal Cantone in virtù dell’articolo 7 capoverso 1 lettera d, per scritto e nella
 lingua ufficiale del luogo d’impiego, le indicazioni necessarie per l’esecuzione dei
 controlli, in particolare:
-a.21 l’identità e il salario delle persone distaccate in Svizzera;
-
+a.22 l’identità e il salario delle persone distaccate in Svizzera;
+b.
 19
 20
-
 21
 
-b.
+22
 
 l’attività svolta in Svizzera;
 
-c.
-
-il luogo in cui saranno eseguiti i lavori.
-
 Nuovo testo giusta il n. I della LF del 14 dic. 2012, in vigore dal 15 lug. 2013
 (RU 2013 2121; FF 2012 3017).
+Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° apr. 2017
+(RU 2017 2077; FF 2015 4809).
 Nuovo testo giusta l’art. 2 n. 5 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
 Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
@@ -368,29 +358,29 @@ circolazione delle persone), in vigore dal 1° mag. 2013 (RU 2012 6703; FF 2012 
 5
 
 823.20
+c.
 
 Mercato del lavoro e occasioni di lavoro
+
+il luogo in cui saranno eseguiti i lavori.
 
 2 Il datore di lavoro deve allegare alla notifica di cui al capoverso 1 una dichiara-
 
 zione secondo la quale egli ha preso atto delle condizioni previste negli articoli 2 e 3
 e si impegna a rispettarle.
 3 Il lavoro può iniziare il più presto otto giorni dopo la notifica dell’impiego.
-4 L’autorità designata dal Cantone in virtù dell’articolo 7 capoverso 1 lettera d tra-
-
-smette immediatamente una copia della notifica alla Commissione tripartita cantonale e, se del caso, alla Commissione paritetica istituita dal contratto collettivo di
+4 L’autorità designata dal Cantone in virtù dell’articolo 7 capoverso 1 lettera d trasmette immediatamente una copia della notifica alla Commissione tripartita cantonale e, se del caso, alla Commissione paritetica istituita dal contratto collettivo di
 lavoro di obbligatorietà generale del ramo interessato.
 5 Il Consiglio federale precisa le indicazioni che devono figurare nella notifica.
-
 Definisce i casi:
+
 a.
 
 in cui è possibile prescindere dalla notifica;
 
 b.
 
-in cui si può derogare al termine di otto giorni concernente l’inizio del
-lavoro.
+in cui si può derogare al termine di otto giorni concernente l’inizio del lavoro.
 
 6 Esso disciplina la procedura.
 
@@ -407,8 +397,7 @@ generale: dagli organi paritetici incaricati dell’esecuzione del contratto col
 
 b.
 
-per quanto riguarda le disposizioni di un contratto normale di lavoro sui
-salari minimi ai sensi dell’articolo 360a CO22: dalle Commissioni tripartite
+per quanto riguarda le disposizioni di un contratto normale di lavoro sui salari minimi ai sensi dell’articolo 360a CO23: dalle Commissioni tripartite
 istituite dai Cantoni o dalla Confederazione (art. 360b CO);
 
 c.
@@ -423,7 +412,7 @@ per quanto riguarda le altre disposizioni: dalle autorità designate dai Cantoni
 
 capoverso 1, su richiesta, tutti i documenti che provano l’osservanza delle condizioni
 lavorative e salariali dei lavoratori. I documenti devono essere presentati in una
-lingua ufficiale.23
+lingua ufficiale.24
 3 Se i documenti necessari non ci sono o non sono più disponibili, il datore di lavoro
 
 deve dimostrare l’osservanza delle disposizioni legali, in quanto non possa fornire la
@@ -431,11 +420,9 @@ prova di non aver alcuna colpa nella perdita dei documenti giustificativi.
 4 Il datore di lavoro deve accordare in ogni momento agli organi di controllo il libero
 
 accesso al posto di lavoro e ai locali amministrativi.
-4bis Se i contratti collettivi di lavoro di obbligatorietà generale prevedono una disci-
 
-plina per quanto concerne l’addossamento delle spese dei controlli, le pertinenti
-22
 23
+24
 
 6
 
@@ -443,15 +430,16 @@ RS 220
 Nuovo testo giusta il n. I 2 della LF del 15 giu. 2012 (misure collaterali alla libera
 circolazione delle persone), in vigore dal 1° gen. 2013 (RU 2012 6703; FF 2012 3017).
 
-Legge sui lavoratori distaccati
+L sui lavoratori distaccati
 
 823.20
 
-disposizioni si applicano anche ai datori di lavoro che distaccano lavoratori in Svizzera. In tal caso, l’articolo 9 capoverso 2 lettera c non è applicabile.24
+4bis Se i contratti collettivi di lavoro di obbligatorietà generale prevedono una disciplina per quanto concerne l’addossamento delle spese di controllo, le pertinenti
+disposizioni si applicano anche ai datori di lavoro che distaccano lavoratori in Svizzera. In tal caso, l’articolo 9 capoverso 2 lettera g non è applicabile.25
 5 Il Consiglio federale e i Cantoni disciplinano le indennità da versare agli organi
 
 incaricati del controllo dell’applicazione della legge.
-Art. 7a25
+Art. 7a26
 
 Ispettori
 
@@ -459,14 +447,14 @@ Ispettori
 
 dei compiti di controllo di cui all’articolo 7 capoverso 1 lettera b e dei compiti di
 osservazione delle Commissioni tripartite di cui all’articolo 360b capoversi 3–5
-CO26. Per i controlli di cui all’articolo 7 capoverso 1 lettera a possono prevedere una
+CO27. Per i controlli di cui all’articolo 7 capoverso 1 lettera a possono prevedere una
 collaborazione con gli organi paritetici.
 2 Il numero degli ispettori di cui al capoverso 1 è determinato segnatamente in base
 
 alle dimensioni e alla struttura del mercato del lavoro interessato. Per quanto possibile, tali ispettori collaborano con altri ispettori del mercato del lavoro.
 3 La Confederazione assume il 50 per cento delle spese salariali occasionate dagli
 
-ispettori. Il Dipartimento federale dell’economia, della formazione e della ricerca27 o
+ispettori. Il Dipartimento federale dell’economia, della formazione e della ricerca28 o
 l’ufficio federale da esso designato può concludere con i Cantoni convenzioni sulle
 prestazioni.
 4 Il Consiglio federale disciplina i dettagli.
@@ -481,25 +469,20 @@ in quanto necessario allo svolgimento del loro compito.
 2 Essi si scambiano le informazioni e i documenti necessari.
 3 Le autorità competenti possono cooperare con le autorità degli altri Stati scam-
 
-biando informazioni sull’occupazione transfrontaliera di lavoratori destinate a
-evitare infrazioni alla presente legge
-4 Le casse di disoccupazione pubbliche e private informano le Commissioni triparti-
-
-te cantonali di cui all’articolo 360b CO28 e gli organi paritetici incaricati
-dell’esecuzione di un contratto collettivo di lavoro di obbligatorietà generale se,
-24
+biando informazioni sull’occupazione transfrontaliera di lavoratori destinate a evitare infrazioni alla presente legge
 
 25
 
 26
+
 27
 28
 
 Introdotto dall’art. 2 n. 5 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
 Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
-nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979; FF 2004 5203
-5863).
+nuovi Stati membri della CE (RU 2006 979; FF 2004 5203 5863). Nuovo testo giusta il n.
+I della LF del 30 set. 2016, in vigore dal 1° apr. 2017 (RU 2017 2077; FF 2015 4809).
 Introdotto dall’art. 2 n. 5 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
 Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
@@ -508,7 +491,6 @@ nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979; FF 2004 5
 RS 220
 Nuova espr. giusta il n. I 20 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti),
 in vigore dal 1° gen. 2013 (RU 2012 3655).
-RS 220
 
 7
 
@@ -516,51 +498,20 @@ RS 220
 
 Mercato del lavoro e occasioni di lavoro
 
+4 Le casse di disoccupazione pubbliche e private informano le Commissioni triparti-
+
+te cantonali di cui all’articolo 360b CO29 e gli organi paritetici incaricati
+dell’esecuzione di un contratto collettivo di lavoro di obbligatorietà generale se,
 nell’ambito della loro attività, rilevano indizi di una violazione delle condizioni
-salariali e lavorative usuali nel luogo e nella professione.29
+salariali e lavorative usuali nel luogo e nella professione.30
 Art. 9
 
-Sanzioni
+Sanzioni amministrative31
 
 1 Gli organi di controllo notificano ogni infrazione alla presente legge alla compe-
 
 tente autorità cantonale.
 2 L’autorità cantonale competente ai sensi dell’articolo 7 capoverso 1 lettera d può:
-
-a.
-
-per infrazioni all’articolo 1a capoverso 2, per infrazioni di lieve entità
-all’articolo 2 e per infrazioni agli articoli 3 e 6, pronunciare una sanzione
-amministrativa che preveda il pagamento di un importo sino a 5000 franchi;
-è applicabile l’articolo 7 della legge federale del 22 marzo 197430 sul diritto
-penale amministrativo;
-
-b.
-
-per infrazioni all’articolo 2 che non sono di lieve entità, per infrazioni ai
-sensi dell’articolo 12 capoverso 1 o per il mancato pagamento dell’importo
-della sanzione amministrativa passata in giudicato di cui alla lettera a, vietare alle imprese o alle persone interessate di offrire i loro servizi in Svizzera
-per un periodo da uno a cinque anni;
-
-c.
-
-per infrazioni alle disposizioni sui salari minimi prescritte in un contratto
-normale di lavoro ai sensi dell’articolo 360a CO31 commesse da datori di
-lavoro che impiegano lavoratori in Svizzera, pronunciare una sanzione
-amministrativa che preveda il pagamento di un importo sino a 5000 franchi;
-è applicabile l’articolo 7 della legge federale del 22 marzo 1974 sul diritto
-penale amministrativo;
-
-d.
-
-addossare totalmente o parzialmente alle imprese o alle persone inadempienti i costi dei controlli.32
-
-3 L’autorità che pronuncia una sanzione notifica una copia della sua decisione alla
-
-Segreteria di Stato dell’economia e all’organo di controllo competente ai sensi
-dell’articolo 7 capoverso 1 lettera a. La Segreteria di Stato dell’economia tiene un
-elenco delle imprese e delle persone che sono state oggetto di una sanzione passata
-in giudicato. L’elenco è pubblico.33
 
 29
 30
@@ -570,19 +521,63 @@ in giudicato. L’elenco è pubblico.33
 
 8
 
-Introdotto dal n. II 2 della LF del 19 mar. 2010 sull’assicurazione contro la disoccupazione, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
-RS 313.0
-RS 220
-Nuovo testo giusta il n. I 2 della LF del 15 giu. 2012 (misure collaterali alla libera
-circolazione delle persone), in vigore dal 1° gen. 2013 (RU 2012 6703; FF 2012 3017).
-Nuovo testo giusta il n. I 2 della LF del 15 giu. 2012 (misure collaterali alla libera
-circolazione delle persone), in vigore dal 1° gen. 2013 (RU 2012 6703; FF 2012 3017).
+a.
 
-Legge sui lavoratori distaccati
+per infrazioni all’articolo 1a capoverso 2, all’articolo 3 o all’articolo 6, pronunciare una sanzione amministrativa che preveda il pagamento di un importo sino a 5000 franchi;
+
+b.
+
+per infrazioni all’articolo 2, pronunciare una sanzione amministrativa che:
+1. preveda il pagamento di un importo sino a 30 000 franchi, o
+2. vieti alle imprese interessate di offrire i loro servizi in Svizzera per un
+periodo da uno a cinque anni;
+
+c.
+
+per infrazioni particolarmente gravi all’articolo 2, pronunciare il cumulo delle sanzioni amministrative di cui alla lettera b;
+
+d.
+
+per infrazioni all’obbligo di diligenza secondo l’articolo 5 capoverso 3, pronunciare una sanzione amministrativa che:
+1. preveda il pagamento di un importo sino a 5000 franchi, o
+2. vieti alle imprese interessate di offrire i loro servizi in Svizzera per un
+periodo da uno a cinque anni;
+
+e.
+
+per infrazioni ai sensi dell’articolo 12 capoverso 1 lettera a o b oppure per il
+mancato pagamento dell’importo della sanzione amministrativa passata in
+giudicato di cui alle lettere a, b o d, vietare alle imprese interessate di offrire
+i loro servizi in Svizzera per un periodo da uno a cinque anni;
+
+f.
+
+per infrazioni alle disposizioni sui salari minimi prescritte in un contratto
+normale di lavoro ai sensi dell’articolo 360a CO32 commesse da datori di lavoro che impiegano lavoratori in Svizzera, pronunciare una sanzione amministrativa che preveda il pagamento di un importo sino a 30 000 franchi;
+
+g.
+
+addossare totalmente o parzialmente alle imprese inadempienti le spese di
+controllo.33
+
+RS 220
+Introdotto dal n. II 2 della LF del 19 mar. 2010 sull’assicurazione contro la disoccupazione, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° apr. 2017
+(RU 2017 2077; FF 2015 4809).
+RS 220
+Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° apr. 2017
+(RU 2017 2077; FF 2015 4809).
+
+L sui lavoratori distaccati
 
 823.20
 
-Art. 1034
+3 L’autorità che pronuncia una sanzione notifica una copia della sua decisione alla
+Segreteria di Stato dell’economia (SECO) e all’organo di controllo paritetico competente ai sensi dell’articolo 7 capoverso 1 lettera a. La SECO tiene un elenco delle
+imprese a cui è stata inflitta una sanzione mediante decisione passata in giudicato.
+L’elenco è pubblico.34
+
+Art. 1035
 Art. 11
 
 Diritto di denuncia
@@ -604,65 +599,71 @@ b.
 
 si oppone al controllo dell’autorità competente o lo impedisce in altro modo;
 
-c.35
+c.36
 
 non si attiene a un divieto di offrire servizi passato in giudicato secondo
-l’articolo 9 capoverso 2 lettera b;
+l’articolo 9 capoverso 2 lettera b, d o e;
 
-d.36 impiega lavoratori in Svizzera e viola sistematicamente e per fine di lucro le
+d.37 impiega lavoratori in Svizzera e viola sistematicamente e per fine di lucro le
 disposizioni sui salari minimi prescritte in un contratto normale di lavoro ai
-sensi dell’articolo 360a CO37;
+sensi dell’articolo 360a CO38;
 è punito con una multa sino a 40 000 franchi, sempre che non sia stato commesso un
-delitto per il quale il Codice penale38 commina una pena più grave.
-2 In casi di lieve entità, l’autorità può prescindere dal perseguimento penale.
+crimine o delitto per il quale il Codice penale39 commina una pena più grave.40
+2 ...41
 3 Chiunque, nella sua veste di datore di lavoro, non garantisce ai suoi lavoratori
 
 sistematicamente e per fine di lucro le condizioni minime menzionate nell’articolo 2,
-è punito con una multa sino a 1 000 000 di franchi, sempre che non sia stato commesso un crimine o delitto per il quale il Codice penale commina una pena più
+è punito con una multa sino a 1 000 000 di franchi, sempre che non sia stato com34
+35
+36
+
+37
+38
+39
+40
+41
+
+Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° apr. 2017
+(RU 2017 2077; FF 2015 4809).
+Abrogato dal n. 102 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+Introdotta dal n. I 2 della LF del 15 giu. 2012 (misure collaterali alla libera circolazione
+delle persone (RU 2012 6703; FF 2012 3017). Nuovo testo giusta il n. I della LF del 30
+set. 2016, in vigore dal 1° apr. 2017 (RU 2017 2077; FF 2015 4809).
+Introdotta dal n. I 2 della LF del 15 giu. 2012 (misure collaterali alla libera circolazione
+delle persone), in vigore dal 1° gen. 2013 (RU 2012 6703; FF 2012 3017).
+RS 220
+RS 311.0
+Nuova comminatoria giusta il n. I della LF del 30 set. 2016, in vigore dal 1° apr. 2017
+(RU 2017 2077; FF 2015 4809).
+Abrogato dal n. I della LF del 30 set. 2016, con effetto dal 1° apr. 2017 (RU 2017 2077;
+FF 2015 4809).
+
+9
+
+823.20
+
+Mercato del lavoro e occasioni di lavoro
+
+messo un crimine o delitto per il quale il Codice penale commina una pena più
 grave.
-4 Sono applicabili gli articoli 70–72 del Codice penale39.40
+4 ... 42
 
 Art. 13
 
 Perseguimento penale
 
 Il perseguimento e il giudizio dei reati contro la presente legge spettano ai Cantoni.
-
-34
-35
-36
-37
-38
-39
-40
-
-Abrogato dal n. 102 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3746).
-Introdotta dal n. I 2 della LF del 15 giu. 2012 (misure collaterali alla libera circolazione
-delle persone), in vigore dal 1° gen. 2013 (RU 2012 6703; FF 2012 3017).
-Introdotta dal n. I 2 della LF del 15 giu. 2012 (misure collaterali alla libera circolazione
-delle persone), in vigore dal 1° gen. 2013 (RU 2012 6703; FF 2012 3017).
-RS 220
-RS 311.0
-RS 311.0
-Nuovo testo giusta l’art. 334 del Codice penale (RS 311.0), nella versione della LF
-del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
-
-9
-
-823.20
 Art. 14
-
-Mercato del lavoro e occasioni di lavoro
 
 Vigilanza sull’esecuzione
 
-La Segreteria di Stato dell’economia vigila sull’esecuzione della presente legge.41
+La Segreteria di Stato dell’economia vigila sull’esecuzione della presente legge.43
 Essa può impartire istruzioni agli organi di controllo secondo l’articolo 7.
-Art. 14a42
+Art. 14a44
 
-Disposizioni transitorie della modifica del 14 dicembre 2012
-(art. 5 Subappaltatori)
+Disposizioni transitorie della modifica del 14 dicembre 2012 (art. 5
+Subappaltatori)
 
 1 L’appaltatore primario non risponde per i subappaltatori secondo l’articolo 5, nel
 tenore del 14 dicembre 2012, se il contratto con cui i lavori interessati sono stati
@@ -677,18 +678,21 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore; essa si applica finché rimane
 
-in vigore l’Accordo del 21 giugno 199943 tra la Confederazione Svizzera, da una
+in vigore l’Accordo del 21 giugno 199945 tra la Confederazione Svizzera, da una
 parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone.
-Data dell’entrata in vigore:44 1° luglio 2004
+Data dell’entrata in vigore:46 1° luglio 2004
 art. 360b e 360c CO dell’allegato n. 2: 1° giugno 2003
 
-41
 42
 43
 44
+45
+46
 
 10
 
+Abrogato dal n. I della LF del 30 set. 2016, con effetto dal 1° apr. 2017 (RU 2017 2077;
+FF 2015 4809).
 Nuovo testo giusta il n. I 2 della LF del 15 giu. 2012 (misure collaterali alla libera
 circolazione delle persone), in vigore dal 1° gen. 2013 (RU 2012 6703; FF 2012 3017).
 Introdotto dal n. I della LF del 14 dic. 2012, in vigore dal 15 lug. 2013 (RU 2013 2121;
@@ -696,15 +700,15 @@ FF 2012 3017).
 RS 0.142.112.681
 DCF del 14 mag. 2003.
 
-Legge sui lavoratori distaccati
+L sui lavoratori distaccati
 
 823.20
 Allegato
 
 Modifica del diritto vigente
-...45
+...47
 
-45
+47
 
 Le mod. possono essere consultate alla RU 2003 1370.
 
