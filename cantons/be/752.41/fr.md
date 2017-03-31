@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "752.41"
 title: "Wassernutzungsgesetz"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/106831/fr"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/106834/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20276"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur l'utilisation des eaux (LUE)
-du 23.11.1997 (état au 01.01.2015)
+du 23.11.1997 (état au 01.04.2017)
 
 Le Grand Conseil du canton de Berne,
 vu les articles 2, 38 et 75 de la loi fédérale du 22 décembre 1916 sur l'utilisation des forces hydrauliques1),
@@ -568,8 +568,25 @@ puissance de pompage installée.
 
 En vertu de la législation fédérale sur l'utilisation des forces hydrauliques, les
 impôts spéciaux portés en compte sont déduits de la taxe d'eau et de la redevance de pompage.
+Art. 35a * b Réduction
+1
+Si les ayants droit au sens de l'article 14, alinéa 1, lettre d envisagent d'agrandir leur installation, le Grand Conseil peut réduire la taxe d'eau annuelle pour
+dix ans au maximum, lorsque le projet d'agrandissement
+a
+b
+
+relève de l'intérêt supérieur du canton;
+remplit les conditions d'obtention d'une contribution d'investissement par
+la Confédération et
+c
+ne pourrait être réalisé sans la réduction de la taxe d'eau.
+2
+Si les ayants droit au sens de l'article 14, alinéa 1, lettre d se trouvent dans
+une situation économique difficile, le Grand Conseil peut réduire la taxe d'eau
+annuelle pour dix ans au maximum, lorsque les ayants droit remplissent les
+conditions d'obtention d'aides financières par la Confédération.
 Art. 36
-b Eau d'usage
+c Eau d'usage *
 1
 Une taxe d'eau annuelle est due pour un droit d'eau d'usage. Elle s'élève au
 maximum à 15 francs par litre par minute concédé à huit centimes par mètre
@@ -588,6 +605,15 @@ La taxe d'eau annuelle s'élève dans tous les cas à 50 francs au moins. *
 
 L'exercice d'un droit d'eau d'usage préexistant n'est pas soumis à une taxe
 d'eau. Le décret peut prévoir d'autres exemptions de la redevance. 1)
+
+1)
+
+Ancien alinéa 3
+
+752.41
+
+12
+
 Art. 36a
 Fonds pour la régénération des eaux *
 1
@@ -608,41 +634,51 @@ perçue sur les redevances au sens du 3e alinéa et due par les redevables. *
 
 Le financement spécial est alimenté par les redevances de concession
 uniques et annuelles perçues pour l'utilisation de la force hydraulique, à raison
-de 10 pour cent de leur produit annuel.2)
-1)
-2)
-
-Ancien alinéa 3
-Ancien alinéa 2
-
-752.41
+de 10 pour cent de leur produit annuel.1)
 4
-
-12
 
 Les avoirs du fonds portent des intérêts qui lui sont acquis. *
 
 5
 
-Le financement spécial est administré par le service compétent de la Direction de l'économie publique.1)
+Le financement spécial est administré par le service compétent de la Direction de l'économie publique.2)
 6
 
 Tous les frais occasionnés par le financement spécial sont portés à la charge
-de celui-ci.2)
+de celui-ci.3)
 7
 
-Les modalités de détail sont fixées par voie de décret. 3)
+Les modalités de détail sont fixées par voie de décret. 4)
 
 Art. 37
 Affectation des redevances
 1
 Les redevances uniques et les redevances périodiques qui sont perçues sur
 l'utilisation des eaux publiques à des fins d'alimentation en eau potable sont
-versées à un financement spécial au sens de l'article 10 de la loi du 10 novembre 1987 sur les finances4).
+versées à un financement spécial au sens de l'article 10 de la loi du 10 novembre 1987 sur les finances5).
 2
 
 Les subventions cantonales à des installations d'alimentation en eau au sens
-de l'article 5 de la loi du 11 novembre 1996 sur l'alimentation en eau 5) sont exclusivement portées au débit de ce financement spécial.
+de l'article 5 de la loi du 11 novembre 1996 sur l'alimentation en eau 6) sont exclusivement portées au débit de ce financement spécial.
+
+1)
+2)
+3)
+4)
+5)
+6)
+
+Ancien alinéa 2
+Anciens alinéas 3 à 5
+Anciens alinéas 3 à 5
+Anciens alinéas 3 à 5
+Abrogée par L du 26.3.2002 sur le pilotage des finances et des prestations (LFP); RSB 620.0
+RSB 752.32
+
+13
+
+752.41
+
 Art. 38
 Dispositions d'exécution
 1
@@ -667,22 +703,6 @@ e
 des stations pluviométriques.
 2
 Le service compétent de la TTE travaille en collaboration avec la Confédération et les cantons voisins.
-1)
-2)
-3)
-4)
-5)
-
-Anciens alinéas 3 à 5
-Anciens alinéas 3 à 5
-Anciens alinéas 3 à 5
-Abrogée par L du 26.3.2002 sur le pilotage des finances et des prestations (LFP); RSB 620.0
-RSB 752.32
-
-13
-
-752.41
-
 Art. 40
 Schémas d'utilisation et de protection
 1
@@ -713,6 +733,10 @@ l'eau,
 les recherches hydrogéologiques et autres documents utiles,
 la carte de protection des eaux.
 
+752.41
+
+14
+
 9 Dispositions pénales et voies de droit
 9.1 Dispositions pénales
 Art. 42
@@ -733,11 +757,6 @@ la présente loi.
 2
 Si l'acte punissable a été commis par négligence, l'auteur sera puni d'une
 amende jusqu'à concurrence de 20 000 francs.
-
-752.41
-
-14
-
 Art. 43
 
 Infractions commises en qualité d'organe, de représentant ou de
@@ -763,6 +782,11 @@ Compétences
 1
 Les litiges survenant entre le canton et les ayants droit, ou entre ayants droit,
 au sujet de droits et d'obligations découlant du rapport de droit établi pour l'utilisation des eaux sont tranchés par les autorités de justice administrative.
+
+15
+
+752.41
+
 2
 
 En cas de litige concernant le caractère public ou privé de l'eau au sens de la
@@ -784,10 +808,6 @@ les constructions et de la loi sur la procédure et la juridiction administrativ
 2
 
 Les décisions du Grand Conseil sont susceptibles de recours de droit administratif.
-
-15
-
-752.41
 
 10 Dispositions transitoires et finales
 Art. 47
@@ -816,8 +836,17 @@ Les textes législatifs suivants sont abrogés:
 1.
 2.
 
+1)
+2)
+
 la loi du 3 décembre 1950 sur l'utilisation des eaux (LUE),
 l'ordonnance du 30 novembre 1951 portant exécution de la loi du 3 décembre 1950 sur l'utilisation des eaux.
+RSB 724.1
+Abrogée par L cantonale du 15.5.2011 sur l'énergie (LCEn); RSB 741.1
+
+752.41
+
+16
 
 Art. 50
 Entrée en vigueur
@@ -837,16 +866,6 @@ L'article 12, alinéas 2 et 3, l'article 14, alinéa 2 et l'article 15, alinéa 
 Les dispositions sur les compétences relatives aux modifications peu importantes apportées aux concessions au sens de l'article 14, alinéa 2 et de l'article
 15, alinéa 3 s'appliquent aux demandes de concessions en suspens à l'entrée
 en vigueur de la présente modification.
-1)
-2)
-
-RSB 724.1
-Abrogée par L cantonale du 15.5.2011 sur l'énergie (LCEn); RSB 741.1
-
-752.41
-
-16
-
 3
 
 S'agissant des concessions d'utilisation de l'eau pour le rejet de chaleur octroyées avant l'entrée en vigueur de la présente modification, la taxe d'eau annuelle s'élève au maximum par kilowatt concédé à dix francs et à 0,2 centime
@@ -900,6 +919,8 @@ Décision
 07.09.2016
 07.09.2016
 07.09.2016
+07.09.2016
+07.09.2016
 
 Entrée en vigueur
 01.01.1998
@@ -935,6 +956,8 @@ Entrée en vigueur
 01.01.2015
 01.01.2015
 01.01.2015
+01.04.2017
+01.04.2017
 
 Elément
 
@@ -975,6 +998,8 @@ Art. T2-1
 Art. 35 al. 2, a
 Art. 35 al. 2, b
 Art. 35 al. 2, c
+Art. 35a
+Art. 36
 
 première version
 modifié
@@ -1009,6 +1034,8 @@ introduit
 modifié
 modifié
 introduit
+introduit
+titre modifié
 
 97-139
 03-37
@@ -1043,6 +1070,8 @@ introduit
 17-015
 17-015
 17-015
+17-015
+17-015
 
 752.41
 
@@ -1071,6 +1100,8 @@ Art. 35 al. 2
 Art. 35 al. 2, a
 Art. 35 al. 2, b
 Art. 35 al. 2, c
+Art. 35a
+Art. 36
 Art. 36 al. 1
 Art. 36 al. 1
 Art. 36 al. 2
@@ -1102,6 +1133,8 @@ Art. T2-1
 22.09.2002
 25.01.2011
 25.01.2011
+07.09.2016
+07.09.2016
 07.09.2016
 07.09.2016
 07.09.2016
@@ -1140,6 +1173,8 @@ Entrée en vigueur
 01.01.2015
 01.01.2015
 01.01.2015
+01.04.2017
+01.04.2017
 01.01.2003
 01.08.2011
 01.01.2003
@@ -1178,6 +1213,8 @@ modifié
 modifié
 modifié
 introduit
+introduit
+titre modifié
 modifié
 modifié
 modifié
@@ -1209,6 +1246,8 @@ introduit
 03-37
 11-47
 11-47
+17-015
+17-015
 17-015
 17-015
 17-015

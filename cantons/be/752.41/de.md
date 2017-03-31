@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "752.41"
 title: "Wassernutzungsgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/106831/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/106834/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20276"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 752.41
 
 Wassernutzungsgesetz (WNG)
-vom 23.11.1997 (Stand 01.01.2015)
+vom 23.11.1997 (Stand 01.04.2017)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 2, Artikel 38 und Artikel 75 des Bundesgesetzes vom 22.
@@ -535,8 +535,22 @@ Für die Nutzung des Wassers zur Pumpspeicherung, die die mehrmalige Nutzung ein
 
 Nach der Bundesgesetzgebung über die Nutzbarmachung der Wasserkräfte
 anrechenbare Sondersteuern sind vom Wasserzins und von der Pumpwerkabgabe abzuziehen.
+Art. 35a * b Herabsetzung
+1
+Beabsichtigen die Nutzungsberechtigten im Sinne von Artikel 14 Absatz 1
+Buchstabe d den Ausbau ihrer Anlage, kann der Grosse Rat den jährlichen
+Wasserzins für höchstens zehn Jahre herabsetzen, wenn das Ausbauprojekt
+a
+b
+c
+
+im übergeordneten Interesse des Kantons liegt,
+die Voraussetzungen für einen Investitionsbeitrag des Bundes erfüllt und
+ohne eine Herabsetzung des Wasserzinses nicht realisiert werden könnte.
+2
+Geraten die Nutzungsberechtigten im Sinne von Artikel 14 Absatz 1 Buchstabe d in eine wirtschaftliche Notlage, kann der Grosse Rat den jährlichen Wasserzins für höchstens zehn Jahre herabsetzen, wenn die Nutzungsberechtigten die Voraussetzungen für Finanzhilfen durch den Bund erfüllen.
 Art. 36
-b Gebrauchswasser
+c Gebrauchswasser *
 1
 Für ein Gebrauchswasserrecht ist ein jährlicher Wasserzins zu bezahlen. Dieser beträgt höchstens 15 Franken je konzedierten Liter pro Minute und höchstens acht Rappen je bezogenen Kubikmeter Wasser. *
 2
@@ -558,9 +572,17 @@ Renaturierungsfonds *
 Der Kanton führt für die Renaturierung von Gewässern und Entschädigungszahlungen eine Spezialfinanzierung. Soweit keine andern finanziellen Mittel zur
 Verfügung stehen, kann der Kanton Beiträge gewähren oder Massnahmen finanzieren für:
 a
-b
+1)
 
 Renaturierungen im Bereich von öffentlichen Gewässern,
+Entspricht dem bisherigen Absatz 3
+
+752.41
+
+12
+
+b
+
 den Schutz, die Erhaltung und die Aufwertung von Landschaften, die von
 der Wasserkraftnutzung beeinträchtigt werden,
 c
@@ -573,48 +595,56 @@ den Abgaben nach Absatz 3 erhoben und von den Abgabepflichtigen geschuldet wird.
 
 Die Spezialfinanzierung wird mit zehn Prozent der einmaligen und jährlichen
 Abgaben gespeist, die für die Nutzung des Wassers aus Wasserkraft erhoben
-werden.2)
-
-1)
-2)
-
-Entspricht dem bisherigen Absatz 3
-Entspricht dem bisherigen Absatz 2
-
-752.41
-
-12
-
+werden.1)
 4
 
 Die Fondsmittel sind zu verzinsen, und die Zinsen sind dem Fonds gutzuschreiben. *
 5
 
-Die Spezialfinanzierung wird durch die zuständige Stelle der Volkswirtschaftsdirektion verwaltet.1)
+Die Spezialfinanzierung wird durch die zuständige Stelle der Volkswirtschaftsdirektion verwaltet.2)
 6
 
 Sämtliche durch die Spezialfinanzierung verursachten Kosten gehen zu deren
-Lasten.2)
+Lasten.3)
 7
 
-Das Nähere regelt ein Dekret.3)
+Das Nähere regelt ein Dekret.4)
 
 Art. 37
 Zweckbindung der Abgaben
 1
 Die einmaligen und jährlichen Abgaben, die für die Nutzung von öffentlichem
 Wasser als Trinkwasser erhoben werden, fliessen in eine Spezialfinanzierung
-gemäss Artikel 10 des Gesetzes vom 10. November 1987 über den Finanzhaushalt des Staates Bern4).
+gemäss Artikel 10 des Gesetzes vom 10. November 1987 über den Finanzhaushalt des Staates Bern5).
 2
 
 Beiträge des Kantons an Wasserversorgungsanlagen gemäss Artikel 5 des
-Wasserversorgungsgesetzes vom 11. November 19965) werden ausschliesslich
+Wasserversorgungsgesetzes vom 11. November 19966) werden ausschliesslich
 dieser Spezialfinanzierung belastet.
 Art. 38
 Ausführungsbestimmungen
 1
 Der Grosse Rat regelt die Einzelheiten des Abgabenbezuges und die Ansätze
 durch Dekret.
+1)
+2)
+3)
+4)
+5)
+
+6)
+
+Entspricht dem bisherigen Absatz 2
+Die Absätze 5 bis 7 entsprechen den bisherigen Absätzen 3 bis 5.
+Die Absätze 5 bis 7 entsprechen den bisherigen Absätzen 3 bis 5.
+Die Absätze 5 bis 7 entsprechen den bisherigen Absätzen 3 bis 5.
+Aufgehoben durch G vom 26.3.2002 über die Steuerung von Finanzen und Leistungen, BSG
+620.0
+BSG 752.32
+
+13
+
+752.41
 
 8 Wasserwirtschaftliche Aufgaben
 Art. 39
@@ -632,28 +662,7 @@ Schüttungsmessstellen von Quellen,
 Abflussmessstellen von Oberflächengewässern,
 Wasserstandspegel zur Bestimmung von Rest- und Dotierwassermengen,
 Niederschlagsmessstellen.
-
-1)
-
-Die Absätze 5 bis 7 entsprechen den bisherigen Absätzen 3 bis 5.
-Die Absätze 5 bis 7 entsprechen den bisherigen Absätzen 3 bis 5.
-Die Absätze 5 bis 7 entsprechen den bisherigen Absätzen 3 bis 5.
-Aufgehoben durch G vom 26.3.2002 über die Steuerung von Finanzen und Leistungen, BSG
-620.0
-BSG 752.32
-
-2)
-3)
-4)
-
-5)
-
-13
-
-752.41
-
 2
-
 Die zuständige Stelle der BVE arbeitet mit dem Bund und den benachbarten
 Kantonen zusammen.
 Art. 40
@@ -672,19 +681,22 @@ Wasserwirtschaftliches Informationssystem
 Der Kanton erstellt und betreibt ein wasserwirtschaftliches Informationssystem.
 2
 
-Im Bereich dieses Gesetzes enthält dieses insbesondere die Daten
-
 a
 b
 c
 d
 e
 
+Im Bereich dieses Gesetzes enthält dieses insbesondere die Daten
 der wasserrechtlichen Konzessionen und Nutzungsbewilligungen,
 der hydrometrischen Messstellen,
 der Probeentnahmestellen für die Wasserqualität,
 der hydrogeologischen Untersuchungen und anderer zweckdienlicher Dokumente,
 der Gewässerschutzkarte.
+
+752.41
+
+14
 
 9 Strafbestimmungen und Rechtspflege
 9.1 Strafbestimmungen
@@ -703,11 +715,6 @@ in anderer Weise gestützt auf dieses Gesetz erlassenen Verfügungen zuwiderhand
 2
 Handelt die Täterschaft fahrlässig, beträgt die Strafe Busse bis zu 20 000
 Franken.
-
-752.41
-
-14
-
 Art. 43
 
 Widerhandlungen in Organ-, Vertretungs- und Vertragsverhältnissen
@@ -732,6 +739,11 @@ Nutzungsverhältnis entscheiden die Verwaltungsjustizbehörden.
 
 Bei Streitigkeiten, ob Wasser im Sinne dieses Gesetzes öffentlich oder privat
 ist, erlässt die zuständige Stelle der BVE eine Feststellungsverfügung.
+
+15
+
+752.41
+
 Art. 45
 Enteignung
 1
@@ -747,10 +759,6 @@ Gestützt auf dieses Gesetz erlassene Verfügungen können nach den Bestimmungen
 2
 
 Gegen Verfügungen des Grossen Rates ist die Verwaltungsgerichtsbeschwerde zulässig.
-
-15
-
-752.41
 
 10 Übergangs- und Schlussbestimmungen
 Art. 47
@@ -786,6 +794,15 @@ Art. 50
 Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+1)
+2)
+
+BSG 724.1
+Aufgehoben durch Kantonales Energiegesetz vom 15.5.2011, BSG 741.1
+
+752.41
+
+16
 
 T1 Inkrafttreten der Änderung vom 22.09.2002 *
 Art. T1-1 * Artikel 36a Absatz 2 tritt rückwirkend auf den 1. 1. 2001 in Kraft
@@ -799,16 +816,6 @@ für die bestehenden Konzessionen auch dann, wenn diese abweichende Bestimmungen
 
 Die Bestimmungen über die Zuständigkeit für unwesentliche Konzessionsänderungen nach Artikel 14 Absatz 2 und Artikel 15 Absatz 3 sind auf zum Zeit punkt des Inkrafttretens dieser Änderung hängige Konzessionsgesuche bereits
 anwendbar.
-1)
-2)
-
-BSG 724.1
-Aufgehoben durch Kantonales Energiegesetz vom 15.5.2011, BSG 741.1
-
-752.41
-
-16
-
 3
 
 Für die vor dem Inkrafttreten dieser Änderung konzedierte Nutzung des
@@ -862,6 +869,8 @@ Beschluss
 07.09.2016
 07.09.2016
 07.09.2016
+07.09.2016
+07.09.2016
 
 Inkrafttreten
 01.01.1998
@@ -897,6 +906,8 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.04.2017
+01.04.2017
 
 Element
 Erlass
@@ -932,6 +943,8 @@ Art. T2-1
 Art. 35 Abs. 2, a
 Art. 35 Abs. 2, b
 Art. 35 Abs. 2, c
+Art. 35a
+Art. 36
 
 Änderung
 Erstfassung
@@ -967,6 +980,8 @@ eingefügt
 geändert
 geändert
 eingefügt
+eingefügt
+Titel geändert
 
 BAG-Fundstelle
 97-139
@@ -1002,6 +1017,8 @@ BAG-Fundstelle
 17-015
 17-015
 17-015
+17-015
+17-015
 
 752.41
 
@@ -1027,6 +1044,8 @@ Art. 35 Abs. 2
 Art. 35 Abs. 2, a
 Art. 35 Abs. 2, b
 Art. 35 Abs. 2, c
+Art. 35a
+Art. 36
 Art. 36 Abs. 1
 Art. 36 Abs. 1
 Art. 36 Abs. 2
@@ -1059,6 +1078,8 @@ Beschluss
 22.09.2002
 25.01.2011
 25.01.2011
+07.09.2016
+07.09.2016
 07.09.2016
 07.09.2016
 07.09.2016
@@ -1097,6 +1118,8 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.04.2017
+01.04.2017
 01.01.2003
 01.08.2011
 01.01.2003
@@ -1132,6 +1155,8 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+Titel geändert
 geändert
 geändert
 geändert
@@ -1164,6 +1189,8 @@ BAG-Fundstelle
 03-37
 11-47
 11-47
+17-015
+17-015
 17-015
 17-015
 17-015
