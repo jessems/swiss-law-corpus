@@ -4,283 +4,172 @@ sr: "831.143.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/883"
 title: "Ordinanza del DFF del 3 dicembre 2008 sull'Ufficio centrale di compensazione (Ordinanza UCC)"
 lang: "it"
-version: "2010-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/883/20101015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-883-20101015-it-pdf-a.pdf"
-format: "pdf"
+version: "2017-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/883/20170401/it/xml/fedlex-data-admin-ch-eli-cc-2008-883-20170401-it-xml-6.xml"
+format: "akn"
 ---
 
-Ordinanza del DFF
-sull’Ufficio centrale di compensazione
-
 831.143.32
+
+Ordinanza del DFF <br>sull’Ufficio centrale di compensazione
 
 (Ordinanza UCC)
-del 3 dicembre 2008 (Stato 15 ottobre 2010)
+
+del 3 dicembre 2008 (Stato 1° aprile 2017)
 
 Il Dipartimento federale delle finanze,
-visti gli articoli 110 capoverso 2, 113 capoverso 2 e 175 capoverso 1 dell’ordinanza
-del 31 ottobre 19471 sull’assicurazione per la vecchiaia e per i superstiti (OAVS);
-visto l’articolo 43 capoverso 2 dell’ordinanza del 17 gennaio 19612
-sull’assicurazione per l’invalidità (OAI);
-visti gli articoli 15 capoverso 4 e 23 capoverso 2 dell’ordinanza del
-31 ottobre 20073 sugli assegni familiari (OAFami);
-d’intesa con il Dipartimento federale degli affari esteri e con il Dipartimento
-federale dell’interno,
+
+visti gli articoli 110 capoverso 2, 113 capoverso 2 e 175 capoverso 1 dell’ordinanza del 31 ottobre 1947[^1] sull’assicurazione per la vecchiaia e per i superstiti (OAVS);<br>visto l’articolo 43 capoverso 2 dell’ordinanza del 17 gennaio 1961[^2] sull’assicurazione per l’invalidità (OAI);<br>visti gli articoli 15 capoverso 4 e 23 capoverso 2 dell’ordinanza del 31 ottobre 2007[^3] sugli assegni familiari (OAFami);<br>d’intesa con il Dipartimento federale degli affari esteri e con il Dipartimento federale dell’interno,
+
 ordina:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Composizione
+###### Art. 1[^4] Composizione
 
-1 L’Ufficio
+<sup>1</sup> L’Ufficio centrale di compensazione (UCC) è una divisione principale dell’Amministrazione federale delle finanze (AFF).
 
-centrale di compensazione UCC (UCC) è una divisione principale
-dell’Amministrazione federale delle finanze.
-2 Esso si compone delle unità seguenti: Ufficio centrale di compensazione, Cassa
-federale di compensazione (CFC) con la Cassa di compensazione per assegni familiari (CAF-CFC), Cassa svizzera di compensazione (CSC) e Ufficio AI per gli assicurati residenti all’estero (UAIE).
+<sup>2</sup> Esso si compone delle unità seguenti: Finanze e Registri centrali (FRC), Cassa federale di compensazione (CFC) con la Cassa di compensazione per assegni familiari (CAF-CFC), Cassa svizzera di compensazione (CSC) e Ufficio AI per gli assicurati residenti all’estero (UAIE). Queste unità sono appoggiate dagli stati maggiori e dai servizi di sostegno dell’UCC.
 
-Art. 2
+<sup>3</sup>
 
-Organizzazione
+Sempreché le leggi federali o le ordinanze facciano riferimento all’UCC, quest’ultimo designa l’unità FRC, a eccezione delle disposizioni seguenti:
 
-1 L’UCC si articola in Direzione, Unità e Ispettorato interno.
-2 La struttura e le competenze delle Unità nonché la collaborazione tra esse sono
+- a. articoli 113 capoverso 1 e 211 OAVS;
+- b. articolo 43 OAI;
+- c. articolo 9 dell’ordinanza del 2 dicembre 1996[^5] concernente l’amministrazione dei fondi di compensazione dell’AVS, dell’AI e delle IPG;
+- d. articolo 9 capoverso 3 dell’ordinanza del 17 febbraio 2010[^6] sull’organizzazione del Dipartimento federale delle finanze (Org-DFF).
 
-disciplinate nel regolamento interno dell’UCC. È fatto salvo l’articolo 13.
-Art. 3
+###### Art. 2 Organizzazione
 
-Supplenza
+<sup>1</sup> L’UCC si articola in Direzione, Unità e Ispettorato interno.
 
-1 L’Amministrazione federale delle finanze, d’intesa con il direttore dell’UCC, desi-
+<sup>2</sup> La struttura e le competenze delle Unità nonché la collaborazione tra esse sono disciplinate nel regolamento interno dell’UCC. È fatto salvo l’articolo 13.
 
-gna il sostituto di quest’ultimo.
+###### Art. 3 Supplenza
 
-2 Il direttore dell’UCC designa i sostituti nelle Unità.
+<sup>1</sup> L’Amministrazione federale delle finanze, d’intesa con il direttore dell’UCC, designa il sostituto di quest’ultimo.
 
-RU 2008 6485
-1
-RS 831.101
-2
-RS 831.201
-3
-RS 836.21
+<sup>2</sup> Il direttore dell’UCC designa i sostituti nelle Unità.
 
-1
+###### Art. 4 Servizio del personale
 
-831.143.32
-Art. 4
+<sup>1</sup> L’UCC gestisce un proprio servizio del personale.
 
-Assicurazione per la vecchaia, i superstiti e l'invalidità
+<sup>2</sup> L’Amministrazione federale delle finanze disciplina le competenze del direttore dell’UCC nelle questioni relative al personale.
 
-Servizio del personale
+###### Art. 5[^7] Revisione e vigilanza materiale
 
-1 L’UCC gestisce un proprio servizio del personale.
-2 L’Amministrazione federale delle finanze disciplina le competenze del direttore
+<sup>1</sup> La vigilanza finanziaria dell’UCC è esercitata dal Controllo federale delle finanze (CDF) secondo la legge del 28 giugno 1967[^8] sul Controllo delle finanze. Il CDF è appoggiato dall’Ispettorato interno dell’UCC.
 
-dell’UCC nelle questioni relative al personale.
-Art. 5
+<sup>2</sup> La revisione della CFC, inclusa la CAF-CFC, e della CSC compete agli organi di revisione designati dall’AFF. Le revisioni sono eseguite conformemente agli articoli 68 della legge federale del 20 dicembre 1946[^9] su l’assicurazione per la vecchiaia e per i superstiti (LAVS), nonché 159 e 160 OAVS. La portata della revisione include gli stati maggiori e i servizi di sostegno, sempreché essi siano pertinenti per la revisione. L’Ispettorato interno dell’UCC fornisce agli organi di revisione i rapporti necessari a tal fine.
 
-Revisione e vigilanza materiale
+<sup>3</sup> Il CDF e gli organi di revisione di cui al capoverso 2 definiscono annualmente il piano di revisione e coordinano le revisioni. Il CDF informa gli organi di revisione sui rapporti redatti in virtù degli articoli 68 LAVS e 169 capoverso 2 OAVS e li mette a loro disposizione.
 
-Il Controllo federale delle finanze effettua la revisione dell’UCC con il sostegno
-dell’Ispettorato interno dell’UCC. È fatta salva la vigilanza materiale sull’Ufficio
-centrale di compensazione, sulla CFC, sulla CSC e sull’UAIE da parte dell’Ufficio
-federale delle assicurazioni sociali (UFAS) come pure la vigilanza materiale sulla
-CAF-CFC da parte dei Cantoni.
-Art. 6
+<sup>4</sup> È fatta salva la vigilanza materiale esercitata dall’Ufficio federale delle assicurazioni sociali (UFAS) sulle unità FRC, CFC, CSC e UAIE, nonché dai Cantoni sulla CAF-CFC.
 
-Compiti delle unità dell’UCC
+###### Art. 6[^10]
 
-I compiti delle unità dell’UCC sono regolati nel modo seguente:
-a.4 Ufficio centrale di compensazione: articolo 71 della legge federale del
-20 dicembre 19465 su l’assicurazione per la vecchiaia e per i superstiti
-(LAVS), articolo 174 OAVS, articolo 21a della legge del 24 marzo 20066
-sugli assegni familiari e articoli 18a–18i OAFami;
-b.
+# Sezione 2: Rappresentanze svizzere
 
-CFC e CSC: articolo 62 LAVS;
+###### Art. 7[^11]
 
-c.
+Le rappresentanze svizzere all’estero sostengono le unità FRC, CSC e UAIE nell’applicazione dell’assicurazione facoltativa secondo l’articolo 3 dell’ordinanza del 26 maggio 1961[^12] concernente l’assicurazione facoltativa per la vecchiaia, i superstiti e l’invalidità (OAF).
 
-CAF-CFC: articolo 15 OAFami;
+# Sezione 3: Disposizioni sulla CFC
 
-d.
+###### Art. 8 Affiliazione alla Cassa
 
-UAIE: articolo 57 della legge federale del 19 giugno 19597 su l’assicurazione per l’invalidità e articolo 41 OAI.
+<sup>1</sup>
 
-Sezione 2: Rappresentanze svizzere
-Art. 7
-Le rappresentanze svizzere all’estero sostengono l’Ufficio centrale di compensazione, la CSC e l’UAIE in occasione dell’applicazione dell’assicurazione facoltativa
-secondo l’articolo 3 dell’ordinanza del 26 maggio 19618 concernente l’assicurazione
-facoltativa per la vecchiaia, i superstiti e l’invalidità.
+Sono affiliati alla Cassa federale di compensazione:
 
-4
-5
-6
-7
-8
+- a. il Consiglio federale;
+- b. l’Amministrazione federale;
+- c. i Tribunali della Confederazione;
+- d. gli istituti e le aziende autonomi della Confederazione.
 
-2
+<sup>2</sup> Alla CFC possono essere affiliati anche altri istituti, corporazioni e organizzazioni di diritto pubblico e privato sottoposte all’alta vigilanza della Confederazione o aventi stretti rapporti con essa.
 
-Nuovo testo giusta il n. II dell'O dell’8 set. 2010, in vigore dal 15 ott. 2010
-(RU 2010 4495).
-RS 831.10
-RS 836.2
-RS 831.20
-RS 831.111
+<sup>3</sup> L’articolo 118 capoverso 2 OAVS è applicabile per analogia.
 
-831.143.32
+###### Art. 9 Controllo dei datori di lavoro
 
-Ordinanza UCC
+<sup>1</sup> La CFC controlla periodicamente i datori di lavoro che le sono affiliati.
 
-Sezione 3: Disposizioni sulla CFC
-Art. 8
+<sup>2</sup> D’intesa con l’UFAS, la CFC può affidare a organi di revisione esterni il controllo dei datori di lavoro.[^13]
 
-Affiliazione alla Cassa
+###### Art. 10 Spese amministrative della CFC
 
-1 Sono affiliati alla Cassa federale di compensazione:
+<sup>1</sup> Le spese amministrative della CFC sono fissate dal direttore dell’UCC e iscritte nel preventivo della CFC.[^14]
 
-a.
+<sup>2</sup> Le organizzazioni, le istituzioni e le persone affiliate alla CFC secondo l’articolo 8 capoversi 1 lettera d, 2 e 3 rimborsano alla CFC le spese amministrative da esse causate.
 
-il Consiglio federale;
+<sup>3</sup> Gli eventuali sussidi del Fondo di compensazione dell’AVS alle spese amministrative, versati conformemente all’articolo 158 OAVS, devono essere restituiti dalla CFC, via UCC, alla Confederazione.
 
-b.
+# Sezione 4: Disposizioni sulla CAF-CFC
 
-l’Amministrazione federale;
+###### Art. 11 Riserva del diritto cantonale
 
-c.
+Le disposizioni della presente sezione sono applicabili fatti salvi gli ordinamenti cantonali sugli assegni familiari.
 
-i Tribunali della Confederazione;
-
-d.
-
-gli istituti e le aziende autonomi della Confederazione.
-
-2 Alla CFC possono essere affiliati anche altri istituti, corporazioni e organizzazioni
-di diritto pubblico e privato sottoposte all’alta vigilanza della Confederazione o
-aventi stretti rapporti con essa.
-3 L’articolo 118 capoverso 2 OAVS è applicabile per analogia.
-
-Art. 9
-
-Controllo dei datori di lavoro
-
-1 La CFC controlla periodicamente i datori di lavoro che le sono affiliati.
-2 D’intesa con il Controllo federale delle finanze e l’UFAS, la CFC può affidare ad
-
-organi di revisione esterni il controllo dei datori di lavoro.
-Art. 10
-
-Spese amministrative della CFC
-
-1 Le spese amministrative della CFC sono fissate dall’UCC e iscritte nel preventivo
-
-della CFC.
-
-2 Le organizzazioni, le istituzioni e le persone affiliate alla CFC secondo l’articolo 8
-
-capoversi 1 lettera d, 2 e 3 rimborsano alla CFC le spese amministrative da esse
-causate.
-3 Gli eventuali sussidi del Fondo di compensazione dell’AVS alle spese amministrative, versati conformemente all’articolo 158 OAVS, devono essere restituiti dalla
-CFC, via UCC, alla Confederazione.
-
-Sezione 4: Disposizioni sulla CAF-CFC
-Art. 11
-
-Riserva del diritto cantonale
-
-Le disposizioni della presente sezione sono applicabili fatti salvi gli ordinamenti
-cantonali sugli assegni familiari.
-Art. 12
-
-Affiliazione alla Cassa
+###### Art. 12 Affiliazione alla Cassa
 
 L’affiliazione alla Cassa è disciplinata dall’articolo 8 capoversi 1 e 2.
 
-3
+###### Art. 13 Organizzazione
 
-831.143.32
-Art. 13
+<sup>1</sup> La CAF-CFC è gestita dalla CFC.
 
-Assicurazione per la vecchaia, i superstiti e l'invalidità
+<sup>2</sup> La struttura e i compiti della CAF-CFC sono disciplinati in un regolamento interno emanato dalla CFC.
 
-Organizzazione
+###### Art. 14 Controllo dei datori di lavoro
 
-1 La CAF-CFC è gestita dalla CFC.
-2 La struttura e i compiti della CAF-CFC sono disciplinati in un regolamento interno
-emanato dalla CFC.
+<sup>1</sup> La CAF-CFC controlla periodicamente i datori di lavoro che le sono affiliati.
 
-Art. 14
+<sup>2</sup> D’intesa con i Cantoni, la CFC può affidare ad organi di revisione esterni il controllo dei datori di lavoro.
 
-Controllo dei datori di lavoro
+###### Art. 15 Contributi
 
-1 La CAF-CFC controlla periodicamente i datori di lavoro che le sono affiliati.
-2 D’intesa con i Cantoni, la CFC può affidare ad organi di revisione esterni il con-
+<sup>1</sup> La CAF-CFC fissa i contributi dei datori di lavoro secondo le disposizioni cantonali, d’intesa con la CFC e il direttore dell’UCC.[^15]
 
-trollo dei datori di lavoro.
-Art. 15
+<sup>2</sup> I contributi sono fissati in modo tale da poter con essi pagare le prestazioni e le spese amministrative, costituire la riserva di fluttuazione e rimborsare le spese secondo l’articolo 23 capoverso 2 OAFami.
 
-Contributi
-
-1 La CAF-CFC fissa i contributi dei datori di lavoro secondo le disposizioni canto-
-
-nali e d’intesa con la CFC e l’UCC.
-
-2 I contributi sono fissati in modo tale da poter con essi pagare le prestazioni e le
-
-spese amministrative, costituire la riserva di fluttuazione e rimborsare le spese
-secondo l’articolo 23 capoverso 2 OAFami.
-Art. 16
-
-Riserva di fluttuazione
+###### Art. 16 Riserva di fluttuazione
 
 L’importo della riserva di fluttuazione è fissato nel regolamento interno.
-Art. 17
 
-Amministrazione del patrimonio
+###### Art. 17 Amministrazione del patrimonio
 
-1 Il patrimonio della CAF-CFC è gestito separatamente (art. 52 della LF del 7 ott.
+<sup>1</sup> Il patrimonio della CAF-CFC è gestito separatamente (art. 52 della LF del 7 ott. 2005[^16] sulle finanze della Confederazione).
 
-20059 sulle finanze della Confederazione).
+<sup>2</sup> Il tasso d’interesse è disciplinato dall’articolo 70 capoverso 2 dell’ordinanza del 5 aprile 2006[^17] sulle finanze della Confederazione.
 
-2 Il tasso d’interesse è disciplinato dall’articolo 70 capoverso 2 dell’ordinanza del
+# Sezione 5: Disposizioni finali
 
-5 aprile 200610 sulle finanze della Confederazione.
+###### Art. 18 Abrogazione del diritto in vigore
 
-Sezione 5: Disposizioni finali
-Art. 18
+L’ordinanza del 1° ottobre 1999[^18] sull’Ufficio centrale di compensazione, la Cassa federale di compensazione, la Cassa svizzera di compensazione e l’Ufficio AI per gli assicurati all’estero (Ordinanza UCC) è abrogata.
 
-Abrogazione del diritto in vigore
-
-L’ordinanza del 1° ottobre 199911 sull’Ufficio centrale di compensazione, la Cassa
-federale di compensazione, la Cassa svizzera di compensazione e l’Ufficio AI per gli
-assicurati all’estero (Ordinanza UCC) è abrogata.
-
-9
-10
-11
-
-4
-
-RS 611.0
-RS 611.01
-[RU 1999 2822, 2001 1579, 2002 3720, 2005 2527]
-
-831.143.32
-
-Ordinanza UCC
-
-Art. 19
-
-Entrata in vigore
+###### Art. 19 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2009.
 
-5
-
-831.143.32
-
-6
-
-Assicurazione per la vecchaia, i superstiti e l'invalidità
+[^1]: RS 831.101
+[^2]: RS 831.201
+[^3]: RS 836.21
+[^4]: Nuovo testo giusta il n. I dell’O del DFF del 13 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1653).
+[^5]: RS 831.192.1
+[^6]: RS 172.215.1
+[^7]: Nuovo testo giusta il n. I dell’O del DFF del 13 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1653).
+[^8]: RS 614.0
+[^9]: RS 831.10
+[^10]: Abrogato dal n. I dell’O del DFF del 13 mar. 2017, con effetto dal 1° apr. 2017 (RU 2017 1653).
+[^11]: Nuovo testo giusta il n. I dell’O del DFF del 13 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1653).
+[^12]: RS 831.111
+[^13]: Nuovo testo giusta il n. I dell’O del DFF del 13 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1653).
+[^14]: Nuovo testo giusta il n. I dell’O del DFF del 13 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1653).
+[^15]: Nuovo testo giusta il n. I dell’O del DFF del 13 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1653).
+[^16]: RS 611.0
+[^17]: RS 611.01
+[^18]: [RU 1999 2822, 2001 1579, 2002 3720, 2005 2527]
