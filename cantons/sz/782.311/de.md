@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "782.311"
 title: "Gebührenordnung für Motorfahrzeuge und Motorfahrzeugführer nach Strassenverkehrsgesetz"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/81499/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/81501/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16535"
 format: "pdf-layout"
 ---
@@ -52,10 +52,12 @@ Die Berechnung der Gebühr für die Führerprüfung erfolgt nach Zeitaufwand. De
 
 ###### § 6[^8]
 
-Der Vorgeladene hat die volle Gebühr für die Führerprüfung zu entrichten, wenn er:
+<sup>1</sup> Der Vorgeladene hat die volle Gebühr für die Führerprüfung zu entrichten, wenn er:
 
-- a) sich nicht spätestens fünf Werktage vor dem angesetzten Prüfungstermin abmeldet bzw. diesen verschiebt;
+- a) sich nicht spätestens 15 Werktage vor dem angesetzten Prüfungstermin abmeldet bzw. diesen verschiebt;
 - b) unentschuldigt fernbleibt.
+
+<sup>2</sup> Im Falle von Abs. 1 Bst. a entfällt die Gebühr, wenn der freigewordene Prüfungstermin sofort mit einer anderen Führerprüfung belegt werden kann.
 
 # B. Gebühren für die Ausstellung von Ausweisen
 
@@ -67,9 +69,7 @@ Der Vorgeladene hat die volle Gebühr für die Führerprüfung zu entrichten, we
 
 | a) Für die Ausstellung eines Lernfahrausweises oder einer Zulassungsbewilligung | Fr. 80.-- |
 |---|---|
-
 | b) für die Prüfung eines Gesuches um Umschreibung des ausländischen Führerausweises | Fr. 80.-- |
-|---|---|
 
 <sup>2</sup> In diesen Gebühren sind die Kosten für die nötigen Drucksachen und für Verlängerungen inbegriffen.
 
@@ -81,11 +81,7 @@ Der Vorgeladene hat die volle Gebühr für die Führerprüfung zu entrichten, we
 
 | a) Für das erstmalige Ausstellen eines Führerausweis im Kreditkartenformat (FAK) | Fr. 60.-- |
 |---|---|
-
-- b) für die Ausstellung eines neuen FAK infolge Verlust, Nachträgen, freiwilligem Verzicht auf Kategorien, Eintrag oder Aufhebung von Befristungen, Auflagen oder Ergän-
-
-| zungen | Fr. 20.-- |
-|---|---|
+| b) für die Ausstellung eines neuen FAK infolge Verlust, Nachträgen, freiwilligem Verzicht auf Kategorien, Eintrag oder Aufhebung von Befristungen, Auflagen oder Ergänzungen | Fr. 20.-- |
 | c) für die Ausstellung eines internationalen Führerausweises | Fr. 40.-- |
 
 - d) für die Ausstellung eines ordentlichen oder befristeten Fahrzeugausweises, eines Ausweises für ein Ersatzfahrzeug oder eines Tagesausweises (24 Stunden ohne Versicherungsprämie) sowie für den Eintrag „Halterwechsel
@@ -95,10 +91,10 @@ Der Vorgeladene hat die volle Gebühr für die Führerprüfung zu entrichten, we
 
 - e) für die Ausstellung eines Fahrzeugausweises infolge Verlust, Namensänderung, Versicherungswechsel, Eintrag oder Aufhebung von Auflagen oder technischen Daten,
 
-| Ablauf der Gültigkeitsdauer | Fr. 30.-- |
+| Ablauf der Gültigkeitsdauer | Fr. 30.— |
 |---|---|
 
-| f) für die Ausstellung eines internationalen Fahrzeug- und Zulassungsscheines | Fr. 30.-- |
+| f) für die Ausstellung eines internationalen Fahrzeug- und Zulassungsscheines | Fr. 30.— |
 |---|---|
 | g) für die Ausstellung eines Mofa-Ausweises | Fr. 20.-- |
 
@@ -119,12 +115,8 @@ Es werden erhoben:
 
 | - Grundgebühr wegen Überschreitung der gesetzlichen Masse und Gewichte | Fr. 50.-- |
 |---|---|
-
 | - Zusatzgebühr bei Überschreitung des gesetzlichen Höchstgewichtes je weitere angebrochene 10 t | Fr. 20.-- |
-|---|---|
-
 | - Zusatzgebühr bei Überschreitung der gesetzlichen Höchstbreite je weiteren angebrochenen halben Meter | Fr. 10.-- |
-|---|---|
 
 Für die Retourfahrt innert vier Wochen wird die Grundgebühr nur einmal berechnet, die Zusatzgebühr jedoch auch für den Rücktransport.
 
@@ -143,7 +135,7 @@ Bei Konvoifahrten ist für jedes Fahrzeug eine Bewilligung mit den ganzen Ansät
 | - für werkinternen Verkehr auf öffentlichen Strassen (Fahrzeuge ohne Fahrzeugausweis und Kontrollschilder) | Fr. 50.-- |
 | - für die gewerbliche Verwendung von landwirtschaftlichen Fahrzeugen (Schneeräumung, Kehrichtabfuhr usw.) | Fr. 100.-- |
 | - für Pisten- und Raupenfahrzeuge | Fr. 50.-- |
-| - für Schaustellerfahrzeuge | Fr. 100.-- |
+| - für Schaustellerfahrzeuge | Fr. 100.— |
 | e) für das Befahren von Strassen mit Beschränkungen |  |
 | - für ein bis zehn Tage | Fr. 50.-- |
 | - für einen Monat | Fr. 100.-- |
@@ -224,14 +216,14 @@ Mit dem Inkrafttreten dieser Verordnung wird der Regierungsratsbeschluss vom 13.
 
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen. Sie tritt am 1. Januar 1973 in Kraft.[^21]
 
-[^1]: GS 16-207 mit Berichtigung (Abl 1972 1306) und Änderungen vom 2. November 1988 (GS 17-807), vom 6. Juni 1989 (GS 17-836), vom 16. Juni 1992 (GS 18-246), vom 8. Juni 1993 (GS 18-367), vom 31. Mai 1994 (GS 18-414), vom 7. Juni 1995 (GS 19-45), vom 18. August 1998 (GS 19-315), vom 4. Dezember 2001 (GS 20-191), vom 10. September 2002 (GS 20-262), vom 13. November 2002 (GS 20-338), vom 16. Dezember 2003 (GS 20-476), vom 6. Dezember 2005 (GS 21-46), vom 27. November 2007 (GS 21-152), vom 29. Oktober 2013 (RRB Entlastungsprogramm 2014-2017, GS 23-90d) vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 23. Juni 2015 (GS 24-36).
+[^1]: GS 16-207 mit Berichtigung (Abl 1972 1306) und Änderungen vom 2. November 1988 (GS 17-807), vom 6. Juni 1989 (GS 17-836), vom 16. Juni 1992 (GS 18-246), vom 8. Juni 1993 (GS 18-367), vom 31. Mai 1994 (GS 18-414), vom 7. Juni 1995 (GS 19-45), vom 18. August 1998 (GS 19-315), vom 4. Dezember 2001 (GS 20-191), vom 10. September 2002 (GS 20-262), vom 13. November 2002 (GS 20-338), vom 16. Dezember 2003 (GS 20-476), vom 6. Dezember 2005 (GS 21-46), vom 27. November 2007 (GS 21-152), vom 29. Oktober 2013 (RRB Entlastungsprogramm 2014-2017, GS 23-90d) vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 23. Juni 2015 (GS 24-36) und vom 21. März 2017 (GS 25-1).
 [^2]: SRSZ 782.300.
 [^3]: Fassung vom 13. November 2002.
 [^4]: Aufgehoben am 23. Juni 2015.
 [^5]: Fassung vom 23. Juni 2015.
 [^6]: Bst. a in der Fassung vom 6. Dezember 2005 und Bst. b in der Fassung vom 16. Dezember 2003.
 [^7]: Fassung vom 6. Dezember 2005.
-[^8]: Fassung vom 23. Juni 2015.
+[^8]: Abs. 1 Einleitungssatz und Bst. b in der Fassung vom 23. Juni 2015; Abs. 1 Bst. a und Abs. 2 in der Fassung vom 21. März 2017.
 [^9]: Fassung vom 6. Juni 1989.
 [^10]: Abs. 1 in der Fassung vom 27. November 2007 und Abs. 2 in der Fassung vom 6. Juni 1989.
 [^11]: Abs. 1 Bst. b in der Fassung vom 27. November 2007 und Bst. c aufgehoben; bisherige Bst. d bis h werden zu Bst. c bis g. Abs. 2 in der Fassung vom 6. Dezember 2005.
@@ -244,4 +236,4 @@ Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung auf
 [^18]: Fassung vom 17. Dezember 2013.
 [^19]: GS 15-444.
 [^20]: Fassung vom 17. Dezember 2013.
-[^21]: Änderungen vom 2. November 1988 am 1. Januar 1989, vom 6. Juni 1989 am 1. Januar 1990, vom 8. Juni 1993 am 1. Januar 1994, vom 31. Mai 1994 am 1. Januar 1995, vom 7. Juni 1995 am 1. Januar 1996 (Abl 1995 906), vom 18. August 1998 am 1. Januar 1999 (Abl 1998 1189), vom 4. Dezember 2001 am 1. Januar 2002 (Abl 2001 1981), vom 10. September 2002 am 1. Oktober 2002 (Abl 2002 1524), vom 13. November 2002 am 1. Januar 2003 (Abl 2002 1930), vom 16. Dezember 2003 am 1. Januar 2004, vom 6. Dezember 2005 am 1. Januar 2006 (Abl 2005 2024), vom 27. November 2007 am 1. Januar 2008 (Abl 2007 2252), vom 29. Oktober am 1. Januar 2014 (Abl 2013 2563), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 23. Juni 2015 am 1. Juli 2015 (Abl 2015 1431) in Kraft getreten.
+[^21]: Änderungen vom 2. November 1988 am 1. Januar 1989, vom 6. Juni 1989 am 1. Januar 1990, vom 8. Juni 1993 am 1. Januar 1994, vom 31. Mai 1994 am 1. Januar 1995, vom 7. Juni 1995 am 1. Januar 1996 (Abl 1995 906), vom 18. August 1998 am 1. Januar 1999 (Abl 1998 1189), vom 4. Dezember 2001 am 1. Januar 2002 (Abl 2001 1981), vom 10. September 2002 am 1. Oktober 2002 (Abl 2002 1524), vom 13. November 2002 am 1. Januar 2003 (Abl 2002 1930), vom 16. Dezember 2003 am 1. Januar 2004, vom 6. Dezember 2005 am 1. Januar 2006 (Abl 2005 2024), vom 27. November 2007 am 1. Januar 2008 (Abl 2007 2252), vom 29. Oktober am 1. Januar 2014 (Abl 2013 2563), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 23. Juni 2015 am 1. Juli 2015 (Abl 2015 1431) und vom 21. März 2017 am 1. April 2017 (Abl 2017 658) in Kraft getreten.
