@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "260"
 title: "Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 lang: "de"
-version: "2017-03-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/260/versions/2975/show_as_json"
+version: "2017-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/260/versions/3002/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10480"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation der Gerichte und Behörden in Zivil-, Straf- un
 
 (Justizgesetz, JusG)
 
-vom 10.05.2010 (Stand 01.03.2017)
+vom 10.05.2010 (Stand 01.04.2017)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -437,11 +437,13 @@ Veruntreuung (Art. 138 StGB), Diebstahl (Art. 139 StGB), unrechtmässige Entzieh
 <sup>2</sup> Der Einzelrichter oder die Einzelrichterin ist in Strafverfahren gegen Erwachsene zuständig
 
 - a. für das Gerichtsverfahren bei Übertretungen (Art. 19 Abs. 2a StPO),
-- b. für das an ein Strafbefehlsverfahren anschliessende Gerichtsverfahren, soweit die Kosten und Entschädigungen oder weitere Nebenfolgen strittig sind (Art. 356 Abs. 6 StPO),
+- b. \* für das Gerichtsverfahren bei Verbrechen und Vergehen, mit Ausnahme derer, für welche die Staatsanwaltschaft eine Freiheitsstrafe von mehr als einem Jahr, eine Verwahrung nach Artikel 64 StGB, eine stationäre Behandlung gemäss Artikel 59 und 60 StGB, eine stationäre Massnahme für junge Erwachsene nach Artikel 61 StGB oder, bei gleichzeitig zu widerrufenden bedingten Sanktionen, einen Freiheitsentzug von mehr als einem Jahr beantragt,
 - c. für das Gerichtsverfahren bei den abgekürzten Verfahren (Art. 358 ff. StPO), soweit Artikel 19 Absatz 2b StPO dies zulässt,
 - d. für die selbständigen nachträglichen Entscheide (Art. 363 ff. StPO), ausser bei der Verwahrung und der stationären Behandlung,
 - e. in den selbständigen Einziehungsverfahren (Art. 377 Abs. 4 und 378 StPO),
 - f. in den vom Gesetz erwähnten Fällen.
+
+<sup>2<sup>bis</sup></sup> In besonderen Fällen kann der Einzelrichter oder die Einzelrichterin die Streitsache gemäss Absatz 2b der Abteilung zur Beurteilung unterbreiten. Eine Rücküberweisung ist ausgeschlossen. \*
 
 <sup>3</sup> Der Präsident oder die Präsidentin des Jugendgerichtes beurteilt in Strafverfahren gegen Jugendliche als Einzelrichter oder Einzelrichterin Einsprachen gegen Strafbefehle, die Übertretungen betreffen (Art. 34 Abs. 3 JStPO).
 
@@ -969,6 +971,10 @@ Gerichtskasse der Staatsanwaltschaft sämtliche Verfahrenskosten des Vorverfahre
 
 <sup>3</sup> Für gewählte Richterinnen und Richter gelten die Unvereinbarkeiten gemäss § 10 ab Beginn der Amtsdauer 2011–2015 des Kantonsrates.
 
+###### § 100<sup>bis</sup> \* Verfahren vor dem Einzelrichter oder der Einzelrichterin in Strafsachen gemäss Änderung vom 12. Dezember 2016
+
+<sup>1</sup> Für Verfahren, die bei Inkrafttreten der geänderten Bestimmung von § 35 Absatz 2b beim Gericht hängig sind, gilt das bisherige Recht. Für alle anderen Verfahren gilt ab Inkrafttreten der neuen Bestimmung die neue Kompetenzordnung.
+
 ###### § 101 Verfahren vor der Kriminal- und Anklagekommission
 
 <sup>1</sup> Die bei der Kriminal- und Anklagekommission hängigen Verfahren werden je nach Sachgebiet entweder vom zuständigen Bezirksgericht, vom Kriminalgericht, vom Zwangsmassnahmengericht oder vom Kantonsgericht weitergeführt.
@@ -1103,6 +1109,8 @@ K 2010 1415 | G 2010 129
 | § 22d | 14.05.2012 | 01.06.2013 | eingefügt | G 2012 189 |
 | § 35 Abs. 1, h. | 13.12.2011 | 01.01.2013 | geändert | G 2012 45 |
 | § 35 Abs. 1, k. | 14.05.2012 | 01.06.2013 | geändert | G 2012 207 |
+| § 35 Abs. 2, b. | 12.12.2016 | 01.04.2017 | geändert | G 2017-036 |
+| § 35 Abs. 2<sup>bis</sup> | 12.12.2016 | 01.04.2017 | eingefügt | G 2017-036 |
 | Titel 2.4 | 14.05.2012 | 01.06.2013 | eingefügt | G 2012 189 |
 | § 37a | 14.05.2012 | 01.06.2013 | eingefügt | G 2012 189 |
 | § 39 Abs. 2 | 14.05.2012 | 01.06.2013 | geändert | G 2012 189 |
@@ -1122,6 +1130,7 @@ K 2010 1415 | G 2010 129
 | § 97 | 14.05.2012 | 01.06.2013 | geändert | G 2012 189 |
 | § 98 Abs. 1<sup>bis</sup> | 01.12.2014 | 01.07.2015 | eingefügt | G 2015 54 |
 | § 99 Abs. 1 | 14.05.2012 | 01.06.2013 | geändert | G 2012 207 |
+| § 100<sup>bis</sup> | 12.12.2016 | 01.04.2017 | eingefügt | G 2017-036 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -1179,6 +1188,9 @@ K 2010 1415 | G 2010 129
 | 01.12.2014 | 01.07.2015 | § 98 Abs. 1<sup>bis</sup> | eingefügt | G 2015 54 |
 | 12.12.2016 | 01.03.2017 | § 18a Abs. 1, a. | geändert | G 2017-023 |
 | 12.12.2016 | 01.03.2017 | § 18a Abs. 2, a. | geändert | G 2017-023 |
+| 12.12.2016 | 01.04.2017 | § 35 Abs. 2, b. | geändert | G 2017-036 |
+| 12.12.2016 | 01.04.2017 | § 35 Abs. 2<sup>bis</sup> | eingefügt | G 2017-036 |
+| 12.12.2016 | 01.04.2017 | § 100<sup>bis</sup> | eingefügt | G 2017-036 |
 
 [^1]: KR 2010 534
 [^2]: SR 272 (AS 2010 1739). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
