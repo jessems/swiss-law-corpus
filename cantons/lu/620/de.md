@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "620"
 title: "Steuergesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/51876/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/51878/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9796"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 620
 Steuergesetz
 (StG)
-vom 22. November 1999 (Stand 1. Januar 2016)
+vom 22. November 1999 (Stand 1. April 2017)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 5. Februar 1999 1, *
@@ -74,8 +74,7 @@ Gemeinden aufgeteilt. Die gleiche Regelung gilt für die Bussen mit Ausnahme der
 § 3
 
 Treuhandverhältnisse
-Bei Treuhandverhältnissen ist die treugebende Person steuerpflichtig. Wird das Treuhandverhältnis nicht nachgewiesen oder wird die treugebende Person nicht bekannt gegeben, werden ihre steuerbaren Leistungen und Werte der Treuhänderin oder dem
-Treuhänder zugerechnet.
+Bei Treuhandverhältnissen ist die treugebende Person steuerpflichtig. Wird das Treuhandverhältnis nicht nachgewiesen oder wird die treugebende Person nicht bekannt gegeben, werden ihre steuerbaren Leistungen und Werte der Treuhänderin oder dem Treuhänder zugerechnet.
 1
 
 § 4
@@ -202,8 +201,8 @@ Einen steuerrechtlichen Wohnsitz im Kanton hat eine Person, wenn sie sich hier m
 Absicht dauernden Verbleibens aufhält oder wenn ihr das Bundesrecht hier einen besonderen gesetzlichen Wohnsitz zuweist. Der einmal begründete Wohnsitz bleibt bis zur Begründung eines neuen Wohnsitzes bestehen.
 3
 
-Einen steuerrechtlichen Aufenthalt im Kanton hat eine Person, wenn sie sich hier, ungeachtet vorübergehender Unterbrechungen, bei Ausübung einer Erwerbstätigkeit
-während mindestens 30 Tagen, ohne Ausübung einer Erwerbstätigkeit während mindestens 90 Tagen aufhält.
+Einen steuerrechtlichen Aufenthalt im Kanton hat eine Person, wenn sie sich hier, ungeachtet vorübergehender Unterbrechungen, bei Ausübung einer Erwerbstätigkeit während mindestens 30 Tagen, ohne Ausübung einer Erwerbstätigkeit während mindestens
+90 Tagen aufhält.
 
 1.2.1.2 Wirtschaftliche Zugehörigkeit
 
@@ -241,9 +240,8 @@ f.
 
 5
 
-Pensionen, Ruhegehälter oder andere Leistungen erhalten, die aufgrund eines
-früheren öffentlich-rechtlichen Arbeitsverhältnisses von einer Arbeitgeberin, einem Arbeitgeber oder einer Vorsorgeeinrichtung mit Sitz im Kanton ausgerichtet
-werden,
+Pensionen, Ruhegehälter oder andere Leistungen erhalten, die aufgrund eines früheren öffentlich-rechtlichen Arbeitsverhältnisses von einer Arbeitgeberin, einem
+Arbeitgeber oder einer Vorsorgeeinrichtung mit Sitz im Kanton ausgerichtet werden,
 Leistungen aus schweizerischen privatrechtlichen Einrichtungen der beruflichen
 Vorsorge oder aus anerkannten Formen der gebundenen Selbstvorsorge mit Sitz
 oder Betriebsstätte im Kanton erhalten,
@@ -501,8 +499,7 @@ wird nach dem ordentlichen Vermögenssteuertarif berechnet. *
 
 Die Steuer nach dem Aufwand muss insgesamt mindestens gleich hoch angesetzt werden wie die nach den ordentlichen Tarifen berechneten Steuern vom gesamten Bruttobetrag *
 a.
-des in der Schweiz gelegenen unbeweglichen Vermögens und von dessen
-Einkünften,
+des in der Schweiz gelegenen unbeweglichen Vermögens und von dessen Einkünften,
 b.
 der in der Schweiz gelegenen Fahrnis und von deren Einkünften,
 c.
@@ -593,8 +590,7 @@ oder die Eigentümerin sie im Zeitpunkt des Erwerbs zum Geschäftsvermögen erkl
 § 25b bleibt vorbehalten. *
 3
 
-Für Steuerpflichtige, die eine ordnungsgemässe Buchhaltung führen, gilt § 72
-sinngemäss.
+Für Steuerpflichtige, die eine ordnungsgemässe Buchhaltung führen, gilt § 72 sinngemäss.
 4
 
 Kapitalgewinne im Sinn von Absatz 2 auf land- und forstwirtschaftlichen Grundstücken sind im Umfang der Differenz zwischen dem massgeblichen Einkommenssteuerwert und den Anlagekosten steuerbar.
@@ -1039,11 +1035,11 @@ des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvo
 die Prämien und Beiträge für die Erwerbsersatzordnung, die Arbeitslosenversicherung und die obligatorische Unfallversicherung,
 die Einlagen, Prämien und Beiträge für die Lebens-, die Kranken- und die nicht
 unter Absatz 1f fallende Unfallversicherung sowie die Zinsen von Sparkapitalien
-der steuerpflichtigen Person und der von ihr unterhaltenen Personen bis zum Gesamtbetrag von 4900 Franken für verheiratete Personen, die in rechtlich und
-tatsächlich ungetrennter Ehe leben; 2500 Franken für die übrigen Steuerpflichtigen; die Abzüge von 4900 Franken beziehungsweise 2500 Franken erhöhen sich
-um 1400 Franken beziehungsweise 700 Franken für steuerpflichtige Personen
-ohne Beiträge gemäss Absatz 1d und 1e sowie um 700 Franken für jedes im Sinn
-von § 42 Absatz 1a abzugsberechtigte Kind,
+der steuerpflichtigen Person und der von ihr unterhaltenen Personen bis zum Gesamtbetrag von 4900 Franken für verheiratete Personen, die in rechtlich und tatsächlich ungetrennter Ehe leben; 2500 Franken für die übrigen Steuerpflichtigen;
+die Abzüge von 4900 Franken beziehungsweise 2500 Franken erhöhen sich um
+1400 Franken beziehungsweise 700 Franken für steuerpflichtige Personen ohne
+Beiträge gemäss Absatz 1d und 1e sowie um 700 Franken für jedes im Sinn von §
+42 Absatz 1a abzugsberechtigte Kind,
 die Krankheits- und Unfallkosten der steuerpflichtigen Person und der von ihr unterhaltenen Personen, soweit die steuerpflichtige Person die Kosten selber trägt
 und diese fünf Prozent der um die Aufwendungen nach den §§ 33–40 Absatz 1g
 verminderten steuerbaren Einkünfte übersteigen, sowie die behinderungsbedingten Kosten der steuerpflichtigen Person oder der von ihr unterhaltenen Personen
@@ -1223,7 +1219,8 @@ Wertes zu berücksichtigen. Steht eine landwirtschaftliche Ertragswertschatzung 
 § 50
 1
 
-Schulden, für die eine steuerpflichtige Person allein haftet, werden voll abgezogen, andere Schulden nur insoweit, als sie von der steuerpflichtigen Person getragen werden
+Schulden, für die eine steuerpflichtige Person allein haftet, werden voll abgezogen,
+andere Schulden nur insoweit, als sie von der steuerpflichtigen Person getragen werden
 müssen.
 
 Nr. 620
@@ -1466,12 +1463,9 @@ Nr. 620
 § 59a *
 
 Vereinfachtes Abrechnungsverfahren
-Für kleine Arbeitsentgelte aus unselbständiger Erwerbstätigkeit ist die Steuer ohne
-Berücksichtigung der übrigen Einkünfte, allfälliger Berufskosten und Sozialabzüge zu
-einem Satz von 4,5 Prozent zu erheben. Voraussetzung ist, dass die Arbeitgeberinnen
-und Arbeitgeber die Steuer im Rahmen des vereinfachten Abrechnungsverfahrens nach
-den Artikeln 2 und 3 des Bundesgesetzes gegen die Schwarzarbeit vom 17. Juni 2005 15
-entrichten. Damit sind die Einkommenssteuern von Kanton und Gemeinde abgegolten.
+Für kleine Arbeitsentgelte aus unselbständiger Erwerbstätigkeit ist die Steuer ohne Berücksichtigung der übrigen Einkünfte, allfälliger Berufskosten und Sozialabzüge zu einem Satz von 4,5 Prozent zu erheben. Voraussetzung ist, dass die Arbeitgeberinnen und
+Arbeitgeber die Steuer im Rahmen des vereinfachten Abrechnungsverfahrens nach den
+Artikeln 2 und 3 des Bundesgesetzes gegen die Schwarzarbeit vom 17. Juni 2005 15 entrichten. Damit sind die Einkommenssteuern von Kanton und Gemeinde abgegolten.
 1
 
 2
@@ -1605,7 +1599,8 @@ Teilhaberinnen an Geschäftsbetrieben im Kanton sind,
 b.
 im Kanton Luzern Betriebsstätten unterhalten,
 c.
-an Grundstücken im Kanton Luzern Eigentum, dingliche Rechte oder diesen wirtschaftlich gleichkommende persönliche Nutzungsrechte haben,
+an Grundstücken im Kanton Luzern Eigentum, dingliche Rechte oder diesen
+wirtschaftlich gleichkommende persönliche Nutzungsrechte haben,
 d. * im Kanton Luzern gelegene Grundstücke vermitteln.
 2
 Juristische Personen mit Sitz oder mit tatsächlicher Verwaltung im Ausland sind steuerpflichtig, wenn sie Gläubigerinnen oder Nutzniesserinnen von Forderungen sind, die
@@ -1644,9 +1639,9 @@ Doppelbesteuerung.
 
 Verluste aus ausländischen Liegenschaften können nur dann berücksichtigt werden,
 wenn im betreffenden Land auch eine Betriebsstätte unterhalten wird. Ein schweizerisches Unternehmen kann Verluste aus einer ausländischen Betriebsstätte mit inländischen Gewinnen verrechnen, soweit diese Verluste im Betriebsstättenstaat nicht bereits
-berücksichtigt wurden. Verzeichnet diese Betriebsstätte innert der folgenden sieben Geschäftsjahre Gewinne, wird in diesen Geschäftsjahren im Ausmass der im Betriebsstättenstaat verrechneten Verlustvorträge eine Besteuerung vorgenommen. Im Übrigen sind
-Auslandverluste nur in den von Doppelbesteuerungsabkommen vorgeschriebenen Fällen
-zu berücksichtigen.
+berücksichtigt wurden. Verzeichnet diese Betriebsstätte innert der folgenden sieben Geschäftsjahre Gewinne, wird in diesen Geschäftsjahren im Ausmass der im
+Betriebsstättenstaat verrechneten Verlustvorträge eine Besteuerung vorgenommen. Im
+Übrigen sind Auslandverluste nur in den von Doppelbesteuerungsabkommen vorgeschriebenen Fällen zu berücksichtigen.
 3
 
 Betriebsstätten im Ausland werden nur anerkannt, wenn für sie dort die ordentlichen
@@ -2117,8 +2112,7 @@ oder die Erträge aus den Beteiligungen längerfristig mindestens zwei Drittel d
 
 Erträge aus im Kanton Luzern liegendem Grundeigentum solcher Gesellschaften und
 Genossenschaften, einschliesslich Kapital- und Aufwertungsgewinne, werden ordentlich
-besteuert. Es werden die einer üblichen hypothekarischen Belastung entsprechenden
-Abzüge gewährt.
+besteuert. Es werden die einer üblichen hypothekarischen Belastung entsprechenden Abzüge gewährt.
 3
 
 Von der Ermässigung ausgeschlossen sind Einkünfte, für die eine Entlastung von ausländischen Quellensteuern beansprucht wird und der Staatsvertrag die ordentliche Besteuerung in der Schweiz voraussetzt.
@@ -2135,10 +2129,7 @@ die übrigen Einkünfte aus der Schweiz werden zum ordentlichen Tarif besteuert,
 c.
 die übrigen Einkünfte aus dem Ausland werden nach der Bedeutung der Verwaltungstätigkeit in der Schweiz zum ordentlichen Tarif besteuert,
 d.
-der geschäftsmässig begründete Aufwand, der mit bestimmten Erträgen und
-Einkünften in wirtschaftlichem Zusammenhang steht, wird vorher abgezogen;
-Verluste auf Beteiligungen im Sinn von Absatz 1a können nur mit Erträgen
-gemäss Absatz 1a verrechnet werden.
+der geschäftsmässig begründete Aufwand, der mit bestimmten Erträgen und Einkünften in wirtschaftlichem Zusammenhang steht, wird vorher abgezogen; Verluste auf Beteiligungen im Sinn von Absatz 1a können nur mit Erträgen gemäss Absatz 1a verrechnet werden.
 1
 
 Nr. 620
@@ -2154,9 +2145,8 @@ Ausland gemäss Absatz 1c werden nach Massgabe des Umfangs der Geschäftstätigk
 in der Schweiz besteuert.
 3
 
-Von der Ermässigung der Gewinnsteuer nach Absatz 1 und 2 ausgeschlossen sind
-Einkünfte, für die eine Entlastung von ausländischen Quellensteuern beansprucht wird
-und für die der Staatsvertrag die ordentliche Besteuerung in der Schweiz voraussetzt.
+Von der Ermässigung der Gewinnsteuer nach Absatz 1 und 2 ausgeschlossen sind Einkünfte, für die eine Entlastung von ausländischen Quellensteuern beansprucht wird und
+für die der Staatsvertrag die ordentliche Besteuerung in der Schweiz voraussetzt.
 
 § 87
 
@@ -2665,7 +2655,8 @@ werden.
 
 2
 
-Die Schuldnerin oder der Schuldner der steuerbaren Leistung bleibt bis zu einem anderslautenden rechtskräftigen Entscheid zum Steuerabzug verpflichtet.
+Die Schuldnerin oder der Schuldner der steuerbaren Leistung bleibt bis zu einem
+anderslautenden rechtskräftigen Entscheid zum Steuerabzug verpflichtet.
 
 48
 
@@ -2676,8 +2667,7 @@ Nr. 620
 Rechtsmittelverfahren
 Gegen eine Verfügung über die Quellensteuer kann die steuerpflichtige Person, die
 Schuldnerin oder der Schuldner der steuerbaren Leistung bei der Dienststelle Steuern
-des Kantons Einsprache nach § 154 erheben. Im Übrigen gelten die §§ 154–157
-sinngemäss.
+des Kantons Einsprache nach § 154 erheben. Im Übrigen gelten die §§ 154–157 sinngemäss.
 1
 
 2
@@ -2697,8 +2687,7 @@ steuerpflichtige Person bleibt vorbehalten.
 2
 
 Haben die Schuldnerin oder der Schuldner der steuerbaren Leistung einen zu hohen
-Steuerabzug vorgenommen, müssen sie der steuerpflichtigen Person die Differenz
-zurückzahlen. Die Bezugsbehörde kann der steuerpflichtigen Person zu viel abgezogene
+Steuerabzug vorgenommen, müssen sie der steuerpflichtigen Person die Differenz zurückzahlen. Die Bezugsbehörde kann der steuerpflichtigen Person zu viel abgezogene
 und abgerechnete Quellensteuern auch direkt zurückerstatten.
 3
 
@@ -3071,18 +3060,20 @@ Veranlagungsverjährung
 Das Recht, eine Steuer zu veranlagen, verjährt fünf Jahre nach Ablauf der Steuerperiode. Vorbehalten bleiben die Bestimmungen über die Nachsteuern und die Steuerhinterziehung.
 1
 
-Nr. 620
-
-55
-
 2
 
 Die Verjährung beginnt nicht oder steht still
 a.
 während eines Einsprache- oder Beschwerdeverfahrens,
+
+Nr. 620
+
+55
+
 b.
-solange die Steuerforderung ganz oder teilweise sichergestellt ist,
 c.
+
+solange die Steuerforderung ganz oder teilweise sichergestellt ist,
 solange weder die steuerpflichtige Person noch die Mithaftenden in der Schweiz
 steuerrechtlichen Wohnsitz oder Aufenthalt haben.
 3
@@ -3126,8 +3117,7 @@ Steuern rechtskräftig festgesetzt worden sind. Die Wirkungen des Verlustscheine
 § 144
 
 Abklärung des Sachverhalts
-Die Veranlagungsbehörde stellt zusammen mit den Steuerpflichtigen die für eine
-vollständige und richtige Besteuerung massgebenden tatsächlichen und rechtlichen Verhältnisse fest.
+Die Veranlagungsbehörde stellt zusammen mit den Steuerpflichtigen die für eine vollständige und richtige Besteuerung massgebenden tatsächlichen und rechtlichen Verhältnisse fest.
 1
 
 56
@@ -3179,13 +3169,8 @@ der beruflichen Vorsorge und für anerkannte Vorsorgeformen, sofern sie nicht im
 Lohnausweis aufgeführt sind.
 2
 Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit und juristische
-Personen müssen der Steuererklärung die unterzeichneten Jahresrechnungen der Steuerperiode oder, wenn sie nach dem Obligationenrecht nicht zur Führung von Geschäftsbüchern verpflichtet sind, Aufstellungen über Aktiven und Passiven, Einnahmen und
-Ausgaben sowie Privatentnahmen und Privateinlagen beilegen.
+Personen müssen der Steuererklärung die unterzeichneten Jahresrechnungen der Steuerperiode oder, wenn sie nach dem Obligationenrecht nicht zur Führung von Geschäftsbüchern verpflichtet sind, Aufstellungen über Aktiven und Passiven, Einnahmen und Ausgaben sowie Privatentnahmen und Privateinlagen beilegen.
 1
-
-Nr. 620
-
-57
 
 3
 
@@ -3195,6 +3180,10 @@ auszuweisen. Dieses besteht aus dem einbezahlten Grund- oder Stammkapital, den i
 der Handelsbilanz ausgewiesenen Einlagen, Aufgeldern und Zuschüssen im Sinn von
 § 27 Absatz 4, den offenen und den aus versteuertem Gewinn gebildeten stillen Reserven sowie aus jenem Teil des Fremdkapitals, dem wirtschaftlich die Bedeutung von
 Eigenkapital zukommt. *
+
+Nr. 620
+
+57
 
 § 147
 
@@ -3228,7 +3217,8 @@ a.
 Arbeitgeberinnen und Arbeitgeber über ihre Leistungen an Arbeitnehmerinnen
 und Arbeitnehmer sowie über die vom Lohn abgezogenen Beiträge an Einrichtungen der beruflichen Vorsorge,
 b.
-juristische Personen über ihre Leistungen an Mitglieder der Verwaltung oder anderer Organe,
+juristische Personen über ihre Leistungen an Mitglieder der Verwaltung oder
+anderer Organe,
 c.
 Gläubigerinnen und Gläubiger, Schuldnerinnen und Schuldner über Bestand,
 Höhe, Verzinsung und Sicherstellung von Forderungen,
@@ -3240,14 +3230,7 @@ Stiftungen über ihre Leistungen an Begünstigte,
 f.
 Treuhänderinnen und Treuhänder, Vermögensverwalterinnen und -verwalter,
 Pfandgläubigerinnen und -gläubiger, Beauftragte und andere Personen, die Vermögen der steuerpflichtigen Person im Besitz oder in Verwaltung haben oder hatten, über dieses Vermögen und seine Erträge,
-1
-
-58
-
-Nr. 620
-
 g.
-
 Personen, die mit der steuerpflichtigen Person Geschäfte tätigen oder getätigt haben, über die beidseitigen Ansprüche und Leistungen,
 h.
 Einrichtungen der beruflichen Vorsorge, Versicherungseinrichtungen und Bankstiftungen über Einlagen, Prämien und Beiträge sowie über Leistungen aufgrund
@@ -3255,6 +3238,11 @@ von Vorsorgeverhältnissen oder anerkannten Vorsorgeformen.
 2
 Reicht die steuerpflichtige Person die Bescheinigung trotz Mahnung nicht ein, kann sie
 die Veranlagungsbehörde von Dritten einfordern. Das gesetzlich geschützte Berufsgeheimnis bleibt vorbehalten.
+1
+
+58
+
+Nr. 620
 
 § 149
 
@@ -3288,18 +3276,13 @@ Den Steuerpflichtigen ist ein Doppel der Bescheinigung zuzustellen.
 
 4
 
-Die kollektiven Kapitalanlagen mit direktem Grundbesitz müssen den Veranlagungsbehörden für jede Steuerperiode eine Bescheinigung über alle Verhältnisse einreichen,
-die für die Besteuerung des direkten Grundbesitzes und dessen Erträge massgeblich
-sind. *
+Die kollektiven Kapitalanlagen mit direktem Grundbesitz müssen den Veranlagungsbehörden für jede Steuerperiode eine Bescheinigung über alle Verhältnisse einreichen, die
+für die Besteuerung des direkten Grundbesitzes und dessen Erträge massgeblich sind. *
 5
 
 Arbeitgeberinnen und Arbeitgeber können der Dienststelle Steuern des Kantons eine
 Bescheinigung über ihre Leistungen an Arbeitnehmerinnen und Arbeitnehmer in Form
 eines Exemplars des Lohnausweises oder in einer andern von der Dienststelle genehmigten Form einreichen. *
-
-Nr. 620
-
-59
 
 1.5.3.2 Veranlagung
 
@@ -3311,6 +3294,10 @@ ist. Sie haben sich die für die Ermittlung der Einkommens- und Vermögensverhä
 einer steuerpflichtigen Person nötigen Aufschlüsse zu beschaffen und alle Unterlagen,
 die für die Veranlagung von Bedeutung sein können, zu sammeln.
 1
+
+Nr. 620
+
+59
 
 2
 
@@ -3352,11 +3339,6 @@ nach Zustellung schriftlich Einsprache erheben.
 
 Einsprachen ohne einen bestimmten Antrag sind unter Ansetzung einer angemessenen
 Frist zur Verbesserung zurückzuweisen, unter Androhung des Nichteintretens bei Unterlassung.
-
-60
-
-Nr. 620
-
 3
 
 Richtet sich die Einsprache gegen eine einlässlich begründete Veranlagungsverfügung,
@@ -3373,6 +3355,10 @@ Verfahren
 Im Einspracheverfahren hat die Steuerkommission die gleichen Befugnisse wie die
 Veranlagungsbehörde im Veranlagungsverfahren.
 1
+
+60
+
+Nr. 620
 
 2
 
@@ -3413,10 +3399,6 @@ Die Dienststelle Steuern des Kantons sorgt für eine gleichmässige und beförde
 Veranlagung im ganzen Kantonsgebiet.
 1
 
-Nr. 620
-
-61
-
 2
 
 Sie kann an den Verhandlungen der Veranlagungsbehörden mit beratender Stimme teilnehmen, Anträge stellen, in alle Steuerakten Einsicht nehmen, im Einzelfall Untersuchungsmassnahmen anordnen oder selbst durchführen sowie verlangen, dass eine Veranlagung oder ein Einspracheentscheid auch ihr eröffnet wird.
@@ -3431,6 +3413,10 @@ Einsprache oder Beschwerde erheben.
 Befugnisse des Finanzdepartementes
 Das Finanzdepartement trifft auf Antrag der Dienststelle Steuern des Kantons die nötigen Anordnungen, wenn die Vorbereitungs- oder Veranlagungsarbeiten in einer Gemeinde oder in einem Veranlagungskreis ungenügend sind.
 1
+
+Nr. 620
+
+61
 
 2
 
@@ -3474,10 +3460,6 @@ Einsprache der steuerpflichtigen Person zu und setzt ihr eine angemessene Frist 
 
 Im Übrigen sind die §§ 155–157 sinngemäss anwendbar.
 
-62
-
-Nr. 620
-
 1.5.4 Verfahren bei steuerrechtlichen Haftungsverhältnissen
 § 163
 1
@@ -3486,6 +3468,10 @@ Für Verfügungen über die Verpflichtungen aus steuerrechtlichen Haftungsverhä
 nach den §§ 11 Absatz 2, 19, 20, 69, 174 Absatz 4, 213 Absatz 1, 215 Absatz 1 und 242
 Absatz 3 ist die Bezugsbehörde zuständig. Im Übrigen gelten die Bestimmungen über
 das ordentliche Veranlagungsverfahren sinngemäss.
+
+62
+
+Nr. 620
 
 1.5.5 Beschwerdeverfahren
 1.5.5.1 Verwaltungsgerichtsbeschwerde an das Kantonsgericht
@@ -3523,23 +3509,21 @@ nach pflichtgemässem Ermessen erfolgte. *
 Entscheid
 Erweist sich die angefochtene Veranlagung als unrichtig, ändert sie das Kantonsgericht
 von Amtes wegen zugunsten oder zuungunsten der beschwerdeführenden Partei ab. Es
-kann den Fall aus wichtigen Gründen auch an die Vorinstanz zur Neuveranlagung
-zurückweisen.
+kann den Fall aus wichtigen Gründen auch an die Vorinstanz zur Neuveranlagung zurückweisen.
 1
 
 2
 
 Die Überprüfung der Veranlagung aufgrund eines Rückweisungsentscheides bleibt auf
 den Tatbestand beschränkt, der Gegenstand der Rückweisung bildet.
-
-Nr. 620
-
-63
-
 3
 
 Der Beschwerdeentscheid ist der beschwerdeführenden Partei, der Behörde, die den
 angefochtenen Entscheid erlassen hat, und der Dienststelle Steuern des Kantons zuzustellen.
+
+Nr. 620
+
+63
 
 1.5.5.2 Beschwerde in öffentlich-rechtlichen Angelegenheiten an das
 Bundesgericht *
@@ -3587,16 +3571,16 @@ Das Revisionsgesuch muss innert 90 Tagen nach Entdeckung des Revisionsgrundes,
 spätestens aber innert zehn Jahren nach Eröffnung des Entscheids eingereicht werden.
 1
 
-64
-
-Nr. 620
-
 § 170
 
 Revisionsgesuch
 Zur Einreichung eines Revisionsgesuches sind die steuerpflichtige Person und die
 Dienststelle Steuern des Kantons berechtigt.
 1
+
+64
+
+Nr. 620
 
 2
 
@@ -3609,8 +3593,7 @@ nicht möglich ist, genau zu bezeichnen.
 § 171
 
 Verfahren
-Für die Behandlung des Revisionsgesuches ist die Behörde zuständig, welche den
-früheren Entscheid gefällt hat.
+Für die Behandlung des Revisionsgesuches ist die Behörde zuständig, welche den früheren Entscheid gefällt hat.
 1
 
 2
@@ -3654,14 +3637,13 @@ fünf Jahren nach der Eröffnung auf Antrag oder von Amtes wegen von der Behörd
 Wird der Antrag auf Berichtigung abgewiesen, können der Antrag stellenden Person
 die Kosten des Verfahrens auferlegt werden, wenn sie mutwillig ein unzulässiges oder
 offensichtlich unbegründetes Berichtigungbegehren gestellt hat.
+3
+
+Gegen die Berichtigung oder ihre Abweisung können die gleichen Rechtsmittel wie gegen den Entscheid ergriffen werden.
 
 Nr. 620
 
 65
-
-3
-
-Gegen die Berichtigung oder ihre Abweisung können die gleichen Rechtsmittel wie gegen den Entscheid ergriffen werden.
 
 1.5.6.3 Nachsteuern
 
@@ -3669,8 +3651,7 @@ Gegen die Berichtigung oder ihre Abweisung können die gleichen Rechtsmittel wie
 
 Ordentliche Nachsteuer *
 Ergibt sich aufgrund von Tatsachen oder Beweismitteln, die der zuständigen Steuerbehörde nicht bekannt waren, dass eine Veranlagung zu Unrecht unterblieben oder eine
-rechtskräftige Veranlagung unvollständig ist, oder ist eine unterbliebene oder unvollständige Veranlagung auf ein Verbrechen oder ein Vergehen gegen die Steuerbehörde
-zurückzuführen, wird die nicht erhobene Steuer samt Zins nachgefordert. Der Regierungsrat legt den Zinssatz fest.
+rechtskräftige Veranlagung unvollständig ist, oder ist eine unterbliebene oder unvollständige Veranlagung auf ein Verbrechen oder ein Vergehen gegen die Steuerbehörde zurückzuführen, wird die nicht erhobene Steuer samt Zins nachgefordert. Der Regierungsrat legt den Zinssatz fest.
 1
 
 2
@@ -3786,8 +3767,7 @@ anderer Kantone oder des Auslands festzusetzen.
 § 180
 
 Zuständigkeit
-Die Steuerausscheidung ist von der für die ordentliche Veranlagung zuständigen
-Behörde vorzunehmen.
+Die Steuerausscheidung ist von der für die ordentliche Veranlagung zuständigen Behörde vorzunehmen.
 1
 
 § 181
@@ -3939,8 +3919,8 @@ Die Veranlagungsbehörde überprüft die Erfüllung der Steuerpflicht durch die 
 § 189
 
 Bezugsbehörde
-Die Staatssteuern werden von der Einwohnergemeinde des Veranlagungsortes zuhanden des Staates bezogen. Die Bestimmungen über die örtliche Zuständigkeit gelten
-sinngemäss auch für den Bezug der Staatssteuern der nach Aufwand besteuerten Personen, der Selbständigerwerbenden und der juristischen Personen. *
+Die Staatssteuern werden von der Einwohnergemeinde des Veranlagungsortes zuhanden des Staates bezogen. Die Bestimmungen über die örtliche Zuständigkeit gelten sinngemäss auch für den Bezug der Staatssteuern der nach Aufwand besteuerten Personen,
+der Selbständigerwerbenden und der juristischen Personen. *
 1
 
 2
@@ -4067,8 +4047,7 @@ Steuererklärung, die letzte Veranlagung oder der mutmasslich geschuldete Betrag
 
 2
 
-Gegen die Rechnung für die Akontozahlung kann Einsprache und gegen den Einspracheentscheid Verwaltungsgerichtsbeschwerde erhoben werden. Die Rechtsmittelfrist
-beträgt 30 Tage.
+Gegen die Rechnung für die Akontozahlung kann Einsprache und gegen den Einspracheentscheid Verwaltungsgerichtsbeschwerde erhoben werden. Die Rechtsmittelfrist beträgt 30 Tage.
 3
 
 Es kann nur die Steuerhoheit bestritten oder glaubhaft gemacht werden, dass der mutmassliche Steuerbetrag für die Steuerperiode tiefer ist als die in Rechnung gestellte
@@ -4104,8 +4083,8 @@ Er kann dabei unterschiedliche Sätze für aktive und passive Zinsbetreffnisse f
 Vollstreckung
 Wird die Steuer trotz Mahnung nicht bezahlt, ist die Betreibung einzuleiten.
 
-Hat die zahlungspflichtige Person keinen Wohnsitz in der Schweiz oder sind ihr
-gehörende Vermögenswerte mit Arrest belegt, kann die Betreibung ohne vorherige Mahnung eingeleitet werden.
+Hat die zahlungspflichtige Person keinen Wohnsitz in der Schweiz oder sind ihr gehörende Vermögenswerte mit Arrest belegt, kann die Betreibung ohne vorherige Mahnung
+eingeleitet werden.
 
 Nr. 620
 
@@ -4243,9 +4222,7 @@ Schuldbetreibung und Konkurs ist nicht zulässig.
 
 Löschung im Handelsregister
 Eine juristische Person darf im Handelsregister erst dann gelöscht werden, wenn die
-Dienststelle Steuern des Kantons der Dienststelle Gemeinden, Handelsregister und
-Staatsarchiv22 angezeigt hat, dass die geschuldeten Steuern bezahlt oder sichergestellt
-sind.
+Dienststelle Steuern des Kantons der Dienststelle Handelsregister und Staatsarchiv 22 angezeigt hat, dass die geschuldeten Steuern bezahlt oder sichergestellt sind. *
 1
 
 § 206
@@ -4280,9 +4257,9 @@ geschuldeten Steuerbetrags zu hinterlegen.
 22
 
 SR 281.1
-Gemäss Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286), wurde die
-Bezeichnung «Handelsregisteramt» durch «Dienststelle Gemeinden, Handelsregister und Staatsarchiv»
-ersetzt.
+Gestützt auf § 23 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde die Bezeichnung
+«Dienststelle Gemeinden, Handelsregister und Staatsarchiv» durch «Dienststelle Handelsregister und
+Staatsarchiv» ersetzt. Die Änderung trat am 1. April 2017 in Kraft.
 
 76
 
@@ -5111,8 +5088,7 @@ Nachbesteuerung in Erbfällen und die Einführung der straflosen Selbstanzeige v
 1
 
 Kapitalgewinne auf Beteiligungen sowie der Erlös aus dem Verkauf von zugehörigen
-Bezugsrechten werden bei der Berechnung des Nettoertrags nach § 82 Absatz 2 nicht
-berücksichtigt, wenn die betreffenden Beteiligungen schon vor dem 1. Januar 1997 im
+Bezugsrechten werden bei der Berechnung des Nettoertrags nach § 82 Absatz 2 nicht berücksichtigt, wenn die betreffenden Beteiligungen schon vor dem 1. Januar 1997 im
 Besitz der Kapitalgesellschaft oder der Genossenschaft waren und die erwähnten Gewinne vor dem 1. Januar 2007 erzielt werden.
 2
 
@@ -5532,6 +5508,7 @@ Titel 1.5.5.2
 § 191 Abs. 1
 § 196 Abs. 3
 § 201 Abs. 5
+§ 205 Abs. 1
 § 209 Abs. 4
 § 211 Abs. 3
 § 211 Abs. 4
@@ -5548,7 +5525,6 @@ Titel 1.5.5.2
 § 225 Abs. 1
 § 225 Abs. 3
 § 226 Abs. 1
-§ 226 Abs. 3
 
 Nr. 620
 Beschlussdatum
@@ -5600,6 +5576,7 @@ Beschlussdatum
 11.09.2006
 11.09.2006
 11.09.2006
+14.03.2017
 11.09.2006
 09.03.2009
 09.03.2009
@@ -5616,7 +5593,6 @@ Beschlussdatum
 11.09.2006
 09.03.2009
 11.09.2006
-09.03.2009
 
 Inkrafttreten
 01.08.2008
@@ -5667,6 +5643,7 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2009
+01.04.2017
 01.01.2007
 01.01.2010
 01.01.2010
@@ -5683,7 +5660,6 @@ Inkrafttreten
 01.01.2007
 01.01.2010
 01.01.2007
-01.01.2010
 
 Änderung
 geändert
@@ -5737,6 +5713,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -5750,7 +5727,6 @@ geändert
 geändert
 eingefügt
 geändert
-eingefügt
 
 Fundstelle G
 G 2008 294
@@ -5801,6 +5777,7 @@ G 2010 57
 G 2007 9
 G 2007 9
 G 2007 9
+G 2017-049
 G 2007 9
 G 2009 321
 G 2009 321
@@ -5817,10 +5794,10 @@ G 2007 9
 G 2006 277
 G 2009 321
 G 2006 277
-G 2009 321
 
 Nr. 620
 Element
+§ 226 Abs. 3
 § 228 Abs. 1
 § 228 Abs. 2
 § 232 Abs. 2
@@ -5856,6 +5833,7 @@ Titel 4.6
 
 95
 Beschlussdatum
+09.03.2009
 10.05.2010
 11.09.2006
 10.09.2007
@@ -5890,6 +5868,7 @@ Beschlussdatum
 11.09.2006
 
 Inkrafttreten
+01.01.2010
 01.01.2011
 01.01.2007
 01.01.2008
@@ -5924,6 +5903,7 @@ Inkrafttreten
 01.01.2007
 
 Änderung
+eingefügt
 geändert
 geändert
 geändert
@@ -5958,6 +5938,7 @@ aufgehoben
 aufgehoben
 
 Fundstelle G
+G 2009 321
 G 2010 129
 G 2007 9
 G 2007 342
@@ -6677,6 +6658,7 @@ Beschlussdatum
 01.12.2014
 01.12.2014
 01.12.2014
+14.03.2017
 
 Nr. 620
 Inkrafttreten
@@ -6712,6 +6694,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.04.2017
 
 Element
 § 101 Abs. 1
@@ -6746,6 +6729,7 @@ Titel 3.3.6
 § 60 Abs. 3
 § 61
 § 150 Abs. 5
+§ 205 Abs. 1
 
 Änderung
 geändert
@@ -6778,6 +6762,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 
@@ -6814,3 +6799,4 @@ G 2014 38
 G 2015 60
 G 2015 61
 G 2015 63
+G 2017-049
