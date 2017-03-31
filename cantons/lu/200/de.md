@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "200"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/56214/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/56216/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10577"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 200
 Einführungsgesetz
 zum Schweizerischen Zivilgesetzbuch
 (EGZGB)
-vom 20. November 2000 (Stand 1. Januar 2016)
+vom 20. November 2000 (Stand 1. April 2017)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 5. Mai 2000 1, *
@@ -696,8 +696,9 @@ Nr. 200
 
 Güterrechtsregister
 
-Die Dienststelle Gemeinden, Handelsregister und Staatsarchiv 14 ist zuständig für die
-Aufbewahrung des Güterrechtsregisters und für die Gewährung der Registereinsicht gemäss Artikel 10e Absatz 2 des Schlusstitels zum ZGB.
+Die Dienststelle Handelsregister und Staatsarchiv 14 ist zuständig für die Aufbewahrung
+des Güterrechtsregisters und für die Gewährung der Registereinsicht gemäss Artikel 10e
+Absatz 2 des Schlusstitels zum ZGB. *
 1
 
 5.2 Kindes- und Erwachsenenschutz *
@@ -739,8 +740,9 @@ sich der Wohnsitz der betroffenen Person befindet, sofern das ZGB nichts anderes
 
 15
 
-Gemäss Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286), wurde in den
-§§ 29, 96 und 97 die Bezeichnung «Handelsregisteramt» durch «Dienststelle Gemeinden, Handelsregister und Staatsarchiv» ersetzt.
+Gestützt auf § 23 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde die Bezeichnung
+«Dienststelle Gemeinden, Handelsregister und Staatsarchiv» durch «Dienststelle Handelsregister und
+Staatsarchiv» ersetzt. Die Änderung trat am 1. April 2017 in Kraft.
 SRL Nr. 150
 
 Nr. 200
@@ -1774,15 +1776,37 @@ Das Justiz- und Sicherheitsdepartement 22 ist kantonale Aufsichtsbehörde im Han
 § 96 *
 
 Rechtsschutz
-Entscheide der Dienststelle Gemeinden, Handelsregister und Staatsarchiv und der Aufsichtsbehörde können innert 30 Tagen mit Verwaltungsgerichtsbeschwerde (§ 156 ff.
-VRG) beim Kantonsgericht angefochten werden. Dem Kantonsgericht steht auch die Ermessenskontrolle zu.
+
+Entscheide der Dienststelle Handelsregister und Staatsarchiv 23 und der Aufsichtsbehörde können innert 30 Tagen mit Verwaltungsgerichtsbeschwerde (§ 156 ff. VRG) beim
+Kantonsgericht angefochten werden. Dem Kantonsgericht steht auch die Ermessenskontrolle zu. *
 1
 
 § 97
 
 Ordnungsbussen
-Die Dienststelle Gemeinden, Handelsregister und Staatsarchiv ist befugt, Ordnungsbussen gemäss Artikel 943 OR zu verfügen.
+
+Die Dienststelle Handelsregister und Staatsarchiv 24 ist befugt, Ordnungsbussen gemäss
+Artikel 943 OR zu verfügen. *
 1
+
+22
+
+23
+
+24
+
+Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
+(G 2003 89), wurde die Bezeichnung «Wirtschaftsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
+Gestützt auf § 23 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde die Bezeichnung
+«Dienststelle Gemeinden, Handelsregister und Staatsarchiv» durch «Dienststelle Handelsregister und
+Staatsarchiv» ersetzt. Die Änderung trat am 1. April 2017 in Kraft.
+Gestützt auf § 23 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde die Bezeichnung
+«Dienststelle Gemeinden, Handelsregister und Staatsarchiv» durch «Dienststelle Handelsregister und
+Staatsarchiv» ersetzt. Die Änderung trat am 1. April 2017 in Kraft.
+
+Nr. 200
+
+31
 
 9 Verordnungen des Regierungsrates
 § 98
@@ -1797,30 +1821,18 @@ a.
 das Zivilstandswesen und die Eheschliessung,
 b.
 die Aufsicht über die Stiftungen und die Personalvorsorgeeinrichtungen,
-22
-
-Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
-(G 2003 89), wurde die Bezeichnung «Wirtschaftsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
-
-Nr. 200
 c.
-d.
-e. *
-f. *
-g. *
-h.
-i.
-
-31
-
 die Zuständigkeit und das Verfahren bei Adoptionen,
+d.
 die Bewilligung zur Aufnahme von Pflegekindern und die Beaufsichtigung der
 Pflegeverhältnisse,
-…
-das Kindes- und Erwachsenenschutzrecht, namentlich die Aufsicht, die Aufnahme
+e. * …
+f. * das Kindes- und Erwachsenenschutzrecht, namentlich die Aufsicht, die Aufnahme
 des Inventars, die Rechnungsführung, die Rechnungsablage und die Berichterstattung,
-…
+g. * …
+h.
 das Verfahren in Erbschaftsfällen,
+i.
 das Verfahren bei freiwilligen öffentlichen Versteigerungen.
 
 10 Schlussbestimmungen
@@ -1830,99 +1842,73 @@ Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a.
 Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom
-10. Dezember 1907 im Kanton Luzern vom 21. März 1911 23,
+10. Dezember 1907 im Kanton Luzern vom 21. März 1911 25,
 b.
-Gesetz betreffend die Belastungsgrenze für Schuldbriefe vom 7. März 1939 24,
+Gesetz betreffend die Belastungsgrenze für Schuldbriefe vom 7. März 1939 26,
 c.
 Dekret betreffend die Einführung des schweizerischen Obligationenrechts vom
-30. März 1911/18. Dezember 1936, vom 29. November 193725,
+30. März 1911/18. Dezember 1936, vom 29. November 193727,
 d.
-Gesetz über die Gewährung von Ferien (Feriengesetz) vom 9. Mai 1972 26.
+Gesetz über die Gewährung von Ferien (Feriengesetz) vom 9. Mai 1972 28.
 1
 
-§ 100
-
-Änderung von Erlassen
-
-Folgende Erlasse werden gemäss Anhang27 geändert:
-a.
-Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 199528,
-b.
-Gesetz über die Verwaltungsrechtspflege vom 3. Juli 197229,
-c.
-Gesetz über die Betreuung Erwachsener und die fürsorgerische Freiheitsentziehung vom 10. März 198130,
-1
-
-23
-24
 25
 26
 27
-
 28
-29
-30
 
 G IX 186 (SRL Nr. 200)
 G XII 216 (SRL Nr. 220)
 G XII 142 (SRL Nr. 250)
 G XVIII 174 (SRL Nr. 859)
-Die Erlassänderungen, die der Grosse Rat am 20. November 2000 zusammen mit dem Einführungsgesetz zum Schweizerischen Zivilgesetzbuch beschlossen hat, bilden gemäss § 100 einen Bestandteil
-dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 10. Februar 2001 in der Gesetzessammlung veröffentlicht wurde (G 2001 30). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
-SRL Nr. 20
-SRL Nr. 40
-SRL Nr. 209
 
 32
 
 Nr. 200
 
+§ 100
+
+Änderung von Erlassen
+
+Folgende Erlasse werden gemäss Anhang29 geändert:
+a.
+Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 199530,
+b.
+Gesetz über die Verwaltungsrechtspflege vom 3. Juli 197231,
+c.
+Gesetz über die Betreuung Erwachsener und die fürsorgerische Freiheitsentziehung vom 10. März 198132,
 d.
+Dekret über die Grundbuchvermessung vom 18. Februar 193033,
 e.
+Gesetz über die Gerichtsorganisation vom 28. Januar 191334,
 f.
+Gesetz über die Zivilprozessordnung vom 27. Juni 199435,
 g.
+Gesetz über den Schutz der Kulturdenkmäler vom 8. März 1960 36,
 h.
+Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908 37,
 i.
+Gesetz betreffend das Berg-Regal vom 6. März 1918 38,
 k.
-
-Dekret über die Grundbuchvermessung vom 18. Februar 193031,
-Gesetz über die Gerichtsorganisation vom 28. Januar 191332,
-Gesetz über die Zivilprozessordnung vom 27. Juni 199433,
-Gesetz über den Schutz der Kulturdenkmäler vom 8. März 1960 34,
-Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908 35,
-Gesetz betreffend das Berg-Regal vom 6. März 1918 36,
 Einführungsgesetz zum Bundesgesetz über den Umweltschutz vom 30. März
-199837,
-Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 199738,
-Planungs- und Baugesetz vom 7. März 198939,
-Gesetz über den Feuerschutz vom 5. November 195740,
-Gebäudeversicherungsgesetz vom 29. Juni 197641,
-Strassengesetz vom 21. März 199542,
-Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) vom 30. Januar 197943,
-Gesetz über die Nutzung des Grundwassers vom 14. September 1965 44,
-Wasserversorgungsgesetz vom 20. September 197145,
-Kantonales Landwirtschaftsgesetz vom 12. September 199546,
-Kantonales Waldgesetz vom 1. Februar 199947.
-
+199839,
 l.
+Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 199740,
 m.
+Planungs- und Baugesetz vom 7. März 198941,
 n.
+Gesetz über den Feuerschutz vom 5. November 195742,
 o.
+Gebäudeversicherungsgesetz vom 29. Juni 197643,
 p.
+Strassengesetz vom 21. März 199544,
 q.
-r.
-s.
-t.
-u.
-
-§ 101
-
-Genossenschaften
-Die beim Inkrafttreten dieses Gesetzes bereits bestehenden öffentlich-rechtlichen oder
-privatrechtlichen Genossenschaften werden als Genossenschaften des kantonalen Rechts
-anerkannt, sofern der Regierungsrat ihre Statuten genehmigt hat.
+Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) vom 30. Januar 197945,
 1
 
+29
+
+30
 31
 32
 33
@@ -1938,9 +1924,12 @@ anerkannt, sofern der Regierungsrat ihre Statuten genehmigt hat.
 43
 44
 45
-46
-47
 
+Die Erlassänderungen, die der Grosse Rat am 20. November 2000 zusammen mit dem Einführungsgesetz zum Schweizerischen Zivilgesetzbuch beschlossen hat, bilden gemäss § 100 einen Bestandteil
+dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 10. Februar 2001 in der Gesetzessammlung veröffentlicht wurde (G 2001 30). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+SRL Nr. 20
+SRL Nr. 40
+SRL Nr. 209
 SRL Nr. 240
 SRL Nr. 260
 SRL Nr. 260a
@@ -1954,26 +1943,41 @@ SRL Nr. 740
 SRL Nr. 750
 SRL Nr. 755
 SRL Nr. 760
-SRL Nr. 769
-SRL Nr. 770
-SRL Nr. 902
-SRL Nr. 945
 
 Nr. 200
 
+33
+
+Gesetz über die Nutzung des Grundwassers vom 14. September 1965 46,
+Wasserversorgungsgesetz vom 20. September 197147,
+Kantonales Landwirtschaftsgesetz vom 12. September 199548,
+Kantonales Waldgesetz vom 1. Februar 199949.
+
+r.
+s.
+t.
+u.
+
+§ 101
+
+Genossenschaften
+Die beim Inkrafttreten dieses Gesetzes bereits bestehenden öffentlich-rechtlichen oder
+privatrechtlichen Genossenschaften werden als Genossenschaften des kantonalen Rechts
+anerkannt, sofern der Regierungsrat ihre Statuten genehmigt hat.
+1
+
 § 102
 
-33
 Naturschutzverordnungen
 
-Die in Anwendung von § 99 des EGZGB48 vom 21. März 1911 ergangenen Erlasse behalten weiterhin ihre Gültigkeit.
+Die in Anwendung von § 99 des EGZGB50 vom 21. März 1911 ergangenen Erlasse behalten weiterhin ihre Gültigkeit.
 1
 
 § 103
 
 Handänderungs- und Hypothekarwesen
 
-Das Gesetz über das Handänderungs- und Hypothekarwesen vom 6. Juni 1861 49 bleibt
+Das Gesetz über das Handänderungs- und Hypothekarwesen vom 6. Juni 1861 51 bleibt
 insoweit in Kraft, als das ZGB für altrechtliche Pfandrechte das bisherige kantonale
 Recht vorbehält.
 1
@@ -2004,8 +2008,25 @@ Bei der Löschung von Gülten und gültähnlichen Titeln des luzernischen Rechts
 …*
 
 § 107 *
+46
+47
+48
+49
+50
+51
 
 …
+
+SRL Nr. 769
+SRL Nr. 770
+SRL Nr. 902
+SRL Nr. 945
+G IX 186 (SRL Nr. 200)
+SRL Nr. 215
+
+34
+
+Nr. 200
 
 § 108
 1
@@ -2019,16 +2040,6 @@ Hängige Verfahren
 Die Zuständigkeit der Instanz, bei welcher ein Verfahren im Zeitpunkt des Inkrafttretens dieses Gesetzes hängig ist, besteht nach bisherigem Recht fort. Der Weiterzug allfälliger Entscheide richtet sich nach der neuen Ordnung.
 1
 
-48
-49
-
-G IX 186 (SRL Nr. 200)
-SRL Nr. 215
-
-34
-
-Nr. 200
-
 § 110
 
 Vollzug
@@ -2039,12 +2050,12 @@ Insoweit und solange die neuen Anwendungs- und Ausführungsbestimmungen nicht er
 
 Inkrafttreten
 
-Das Gesetz tritt unter Vorbehalt der Genehmigung durch den Bund 50 am 1. Januar 2002
-in Kraft. Es unterliegt dem fakultativen Referendum 51.
+Das Gesetz tritt unter Vorbehalt der Genehmigung durch den Bund 52 am 1. Januar 2002
+in Kraft. Es unterliegt dem fakultativen Referendum 53.
 1
 
-50
-51
+52
+53
 
 Vom Bund genehmigt am 22. Januar 2001.
 Die Referendumsfrist lief am 24. Januar 2001 unbenützt ab (K 2001 166).
@@ -2091,6 +2102,7 @@ Titel 4.1
 § 26 Abs. 1
 Titel 5.1
 § 27
+§ 29 Abs. 1
 Titel 5.2
 Titel 5.2.1
 § 30
@@ -2114,7 +2126,6 @@ Titel 5.2.5
 § 44
 § 45
 Titel 5.2.6
-§ 46
 
 Beschlussdatum
 20.11.2000
@@ -2153,7 +2164,7 @@ Beschlussdatum
 19.03.2007
 11.09.2006
 10.05.2010
-13.12.2011
+14.03.2017
 13.12.2011
 13.12.2011
 13.12.2011
@@ -2215,7 +2226,7 @@ Inkrafttreten
 01.01.2008
 01.01.2007
 01.01.2011
-01.01.2013
+01.04.2017
 01.01.2013
 01.01.2013
 01.01.2013
@@ -2278,12 +2289,8 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
 geändert
 eingefügt
-geändert
-geändert
 geändert
 geändert
 eingefügt
@@ -2293,6 +2300,11 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -2300,7 +2312,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
 
 Fundstelle G
 K 2000 2916 | G 2001 1
@@ -2339,7 +2350,7 @@ G 2014 41
 G 2007 108
 G 2006 316
 G 2010 129
-G 2012 45
+G 2017-049
 G 2012 45
 G 2012 45
 G 2012 45
@@ -2366,6 +2377,7 @@ G 2012 45
 
 36
 Element
+§ 46
 § 47
 § 48
 § 49
@@ -2425,15 +2437,15 @@ Titel 7.5.3
 Titel 7.5.4
 § 93k
 § 96
+§ 96 Abs. 1
+§ 97 Abs. 1
 § 98 Abs. 2, e.
 § 98 Abs. 2, f.
 § 98 Abs. 2, g.
-§ 103 Abs. 2
-§ 104
-§ 106 Abs. 2
 
 Nr. 200
 Beschlussdatum
+13.12.2011
 13.12.2011
 13.12.2011
 13.12.2011
@@ -2493,14 +2505,14 @@ Beschlussdatum
 03.11.2014
 03.11.2014
 16.06.2008
+14.03.2017
+14.03.2017
 13.12.2011
 13.12.2011
 13.12.2011
-19.05.2015
-19.05.2015
-19.05.2015
 
 Inkrafttreten
+01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -2560,12 +2572,11 @@ Inkrafttreten
 01.06.2015
 01.06.2015
 01.01.2009
+01.04.2017
+01.04.2017
 01.01.2013
 01.01.2013
 01.01.2013
-01.06.2015
-01.06.2015
-01.06.2015
 
 Änderung
 geändert
@@ -2574,6 +2585,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -2627,14 +2639,14 @@ eingefügt
 eingefügt
 eingefügt
 geändert
-aufgehoben
+geändert
 geändert
 aufgehoben
-aufgehoben
-aufgehoben
+geändert
 aufgehoben
 
 Fundstelle G
+G 2012 45
 G 2012 45
 G 2012 45
 G 2012 45
@@ -2694,28 +2706,42 @@ G 2015 1
 G 2015 1
 G 2015 1
 G 2008 333
+G 2017-049
+G 2017-049
 G 2012 45
 G 2012 45
 G 2012 45
-G 2015 192
-G 2015 192
-G 2015 192
 
 Nr. 200
 Element
+§ 103 Abs. 2
+§ 104
+§ 106 Abs. 2
 § 107
 
 37
 Beschlussdatum
 19.05.2015
+19.05.2015
+19.05.2015
+19.05.2015
 
 Inkrafttreten
+01.06.2015
+01.06.2015
+01.06.2015
 01.06.2015
 
 Änderung
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 Fundstelle G
+G 2015 192
+G 2015 192
+G 2015 192
 G 2015 192
 
 38
@@ -3373,16 +3399,31 @@ G 2015 192
 40
 Beschlussdatum
 19.05.2015
+14.03.2017
+14.03.2017
+14.03.2017
 
 Nr. 200
 Inkrafttreten
 01.06.2015
+01.04.2017
+01.04.2017
+01.04.2017
 
 Element
 § 107
+§ 29 Abs. 1
+§ 96 Abs. 1
+§ 97 Abs. 1
 
 Änderung
 aufgehoben
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2015 192
+G 2017-049
+G 2017-049
+G 2017-049
