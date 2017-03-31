@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "271.215"
 title: "Verordnung über die elektronische Übermittlung in Verfahren vor Verwaltungs- und Verwaltungsjustizbehörden"
 lang: "de"
-version: "2012-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/271.215/versions/1444/show_as_json"
+version: "2017-04-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/271.215/versions/2373/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1573"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die elektronische Übermittlung in Verfahren vor Verwaltungs
 
 (ÜbermittlungsV)
 
-Vom 09.05.2012 (Stand 01.07.2012)
+Vom 09.05.2012 (Stand 01.04.2017)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -29,15 +29,17 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung regelt die Modalitäten des elektronischen Verkehrs zwischen den Verfahrensbeteiligten und den Verwaltungs- und Verwaltungsjustizbehörden.
 
-<sup>2</sup> Für Verfahren vor Gemeindebehörden gilt diese Verordnung, wenn die Gemeinde über einen qualifizierten elektronischen Zugang verfügt.
+<sup>2</sup> Für Verfahren vor Gemeindebehörden gilt diese Verordnung, wenn die Gemeinde über einen qualifizierten elektronischen Zugang oder über eine Schnittstelle zum Kanton für Eingaben gemäss § 4a verfügt. \*
 
-###### § 2 Qualifizierter elektronischer Zugang
+###### § 2 Qualifizierte elektronische Zugänge \*
 
 <sup>1</sup> Als qualifizierte elektronische Zugänge gelten die vom Bund gestützt auf die Verordnung über die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren vom 18. Juni 2010[^2] anerkannten Plattformen.
 
+<sup>2</sup> Für erstinstanzliche, nicht fristgebundene Eingaben gilt auch der den Qualitäts- und Sicherheitsstandards der Bundes-E-Government-Plattform (eCH) entsprechende kantonale Online-Schalter als qualifizierter elektronischer Zugang. \*
+
 ###### § 3 Elektronische Signatur
 
-<sup>1</sup> Als anerkannte elektronische Signatur gilt eine qualifizierte Signatur, die auf einem qualifizierten Zertifikat einer anerkannten Anbieterin von Zertifizierungsdiensten gemäss dem Bundesgesetz über Zertifizierungsdienste im Bereich der elektronischer Signatur (Bundesgesetz über die elektronische Signatur, ZertES) vom 19. Dezember 2003[^3] beruht.
+<sup>1</sup> Als anerkannte elektronische Signatur gilt eine qualifizierte Signatur, die auf einem qualifizierten Zertifikat einer anerkannten Anbieterin von Zertifizierungsdiensten gemäss dem Bundesgesetz über Zertifizierungsdienste im Bereich der elektronischen Signatur und anderer Anwendungen digitaler Zertifikate (Bundesgesetz über die elektronische Signatur, ZertES) vom 18. März 2016[^3] beruht. \*
 
 # 2. Eingaben an Behörden
 
@@ -46,6 +48,15 @@ beschliesst:
 <sup>1</sup> Eingaben an eine Behörde sind an die Adresse auf der von ihr verwendeten anerkannten Zustellplattform zu übermitteln.
 
 <sup>2</sup> Unterschriftsbedürftige Dokumente müssen mit einer anerkannten elektronischen Signatur versehen sein.
+
+###### § 4a \* Eingaben ohne elektronische Signatur
+
+<sup>1</sup> Eingaben, ausgenommen Einwendungen, Einsprachen und Aufsichtsanzeigen, sind ohne anerkannte elektronische Signatur in erstinstanzlichen Verwaltungsverfahren zulässig, wenn sie
+
+- a) auf dem für das entsprechende Verfahren zur Verfügung gestellten elektronischen Zugang erfolgen und
+- b) eine handschriftlich unterzeichnete, eingescannte Liste der eingereichten Unterlagen enthalten.
+
+<sup>2</sup> Im Baugesuchsverfahren sind die Pläne vermasst einzureichen.
 
 ###### § 5 Verzeichnis
 
@@ -108,12 +119,22 @@ Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 09.05.2012 | 01.07.2012 | Erlass | Erstfassung | 2012/3-13 |
+| 11.01.2017 | 01.04.2017 | § 1 Abs. 2 | geändert | 2017/3-02 |
+| 11.01.2017 | 01.04.2017 | § 2 | Titel geändert | 2017/3-02 |
+| 11.01.2017 | 01.04.2017 | § 2 Abs. 2 | eingefügt | 2017/3-02 |
+| 11.01.2017 | 01.04.2017 | § 3 Abs. 1 | geändert | 2017/3-02 |
+| 11.01.2017 | 01.04.2017 | § 4a | eingefügt | 2017/3-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.05.2012 | 01.07.2012 | Erstfassung | 2012/3-13 |
+| § 1 Abs. 2 | 11.01.2017 | 01.04.2017 | geändert | 2017/3-02 |
+| § 2 | 11.01.2017 | 01.04.2017 | Titel geändert | 2017/3-02 |
+| § 2 Abs. 2 | 11.01.2017 | 01.04.2017 | eingefügt | 2017/3-02 |
+| § 3 Abs. 1 | 11.01.2017 | 01.04.2017 | geändert | 2017/3-02 |
+| § 4a | 11.01.2017 | 01.04.2017 | eingefügt | 2017/3-02 |
 
 [^1]: SAR 271.200
 [^2]: SR 272.1
