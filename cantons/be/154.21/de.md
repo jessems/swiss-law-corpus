@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/125112/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/125118/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 01.01.2017)
+vom 22.02.1995 (Stand 01.04.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -1243,8 +1243,8 @@ Inkrafttreten
 01.02.2001
 01.01.2002
 01.01.2002
-01.08.2001
 01.01.2002
+01.08.2001
 01.01.2001
 01.01.2002
 01.01.2002
@@ -2438,6 +2438,10 @@ Beschluss
 31.08.2016
 26.10.2016
 26.10.2016
+08.02.2017
+08.02.2017
+08.02.2017
+15.02.2017
 
 154.21
 Inkrafttreten
@@ -2456,8 +2460,8 @@ Inkrafttreten
 01.02.2015
 01.02.2015
 01.01.2016
-01.01.2016
 01.03.2016
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2472,6 +2476,10 @@ Inkrafttreten
 01.11.2016
 01.01.2017
 01.01.2017
+01.04.2017
+01.04.2017
+01.04.2017
+01.04.2017
 
 Element
 Anhang 02C
@@ -2505,8 +2513,16 @@ Anhang 02E
 Anhang 02E
 Anhang 02E
 Anhang 07
+Anhang 04A
+Anhang 07
+Anhang 09
+Anhang 10
 
 Änderung
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2571,6 +2587,10 @@ BAG-Fundstelle
 16-057
 16-069
 16-069
+17-006
+17-006
+17-006
+17-011
 
 154.21
 
@@ -3194,8 +3214,8 @@ Inkrafttreten
 01.08.2000
 01.01.2001
 01.08.2001
-01.01.2002
 01.01.2001
+01.01.2002
 01.09.2002
 01.01.2003
 01.01.2004
@@ -3571,6 +3591,7 @@ Anhang 04A
 Anhang 04A
 Anhang 04A
 Anhang 04A
+Anhang 04A
 Anhang 04B
 Anhang 04B
 Anhang 04B
@@ -3593,7 +3614,6 @@ Anhang 05A
 Anhang 05A
 Anhang 05A
 Anhang 05A
-Anhang 05B
 Anhang 05B
 Anhang 05B
 Anhang 05B
@@ -3619,6 +3639,7 @@ Beschluss
 25.08.2010
 26.10.2011
 09.11.2011
+08.02.2017
 29.08.2007
 14.10.2009
 09.11.2011
@@ -3651,7 +3672,6 @@ Beschluss
 20.10.2004
 17.05.2006
 25.10.2006
-20.08.2008
 
 Inkrafttreten
 01.01.2016
@@ -3666,6 +3686,7 @@ Inkrafttreten
 01.11.2010
 01.01.2012
 01.01.2012
+01.04.2017
 01.11.2007
 01.01.2010
 01.01.2012
@@ -3698,7 +3719,6 @@ Inkrafttreten
 01.01.2005
 01.01.2007
 01.11.2006
-01.11.2008
 
 Änderung
 Inhalt geändert
@@ -3760,6 +3780,7 @@ BAG-Fundstelle
 10-68
 11-129
 11-134
+17-006
 07-93
 09-119
 11-134
@@ -3792,7 +3813,6 @@ BAG-Fundstelle
 04-84
 06-66
 06-114
-08-94
 
 154.21
 Element
@@ -3801,6 +3821,7 @@ Anhang 05B
 Anhang 05B
 Anhang 05B
 Anhang 05B
+Anhang 05B
 Anhang 05C
 Anhang 05C
 Anhang 05C
@@ -3833,8 +3854,7 @@ Anhang 07
 Anhang 07
 Anhang 07
 Anhang 07
-Anhang 08
-Anhang 08
+Anhang 07
 Anhang 08
 Anhang 08
 Anhang 08
@@ -3844,6 +3864,7 @@ Anhang 08
 
 32
 Beschluss
+20.08.2008
 12.08.2009
 11.01.2012
 19.02.2014
@@ -3881,16 +3902,16 @@ Beschluss
 09.11.2011
 21.05.2014
 26.10.2016
+08.02.2017
 17.09.1997
 21.01.1998
 24.06.1998
 14.10.1998
 17.03.2004
 20.10.2004
-26.01.2005
-24.08.2005
 
 Inkrafttreten
+01.11.2008
 01.11.2009
 01.04.2012
 01.05.2014
@@ -3928,16 +3949,16 @@ Inkrafttreten
 01.01.2012
 01.08.2014
 01.01.2017
+01.04.2017
 01.01.1998
 01.04.1998
 01.10.1998
 28.12.1998
 01.07.2004
 01.01.2005
-01.04.2005
-01.11.2005
 
 Änderung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3982,9 +4003,9 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+08-94
 09-91
 12-15
 14-29
@@ -4022,14 +4043,13 @@ BAG-Fundstelle
 11-134
 14-52
 16-069
+17-006
 97-75
 98-7
 98-45
 98-74
 04-24
 04-86
-05-11
-05-104
 
 33
 Element
@@ -4053,6 +4073,9 @@ Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
+Anhang 08
+Anhang 08
+Anhang 09
 Anhang 09
 Anhang 09
 Anhang 09
@@ -4064,9 +4087,12 @@ Anhang 09
 Anhang 09
 Anhang 09
 Anhang 10
+Anhang 10
 
 154.21
 Beschluss
+26.01.2005
+24.08.2005
 26.10.2005
 16.08.2006
 20.06.2007
@@ -4097,9 +4123,13 @@ Beschluss
 24.10.2012
 05.12.2012
 05.12.2012
+08.02.2017
 24.10.2012
+15.02.2017
 
 Inkrafttreten
+01.04.2005
+01.11.2005
 01.01.2006
 01.11.2006
 01.09.2007
@@ -4130,9 +4160,13 @@ Inkrafttreten
 01.01.2013
 01.04.2013
 01.04.2013
+01.04.2017
 01.01.2013
+01.04.2017
 
 Änderung
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4163,9 +4197,13 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 eingefügt
+Inhalt geändert
 
 BAG-Fundstelle
+05-11
+05-104
 05-129
 06-91
 07-75
@@ -4196,7 +4234,9 @@ BAG-Fundstelle
 12-97
 13-7
 13-7
+17-006
 12-97
+17-011
 
 1
 
@@ -6014,8 +6054,7 @@ nach Zeitaufwand
 
 Anhang 4A: Gebührentarif der Justiz-, Gemeinde- und Kirchendirektion
 (mit Ausnahme der Grundbuchämter)
-(Stand 01.01.2012)
-
+(Stand 01.04.2017)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -6040,25 +6079,22 @@ Taxpunkte
 2
 3
 4
-5
 
 Allgemeine Bestimmungen
-Die Vorprüfung von genehmigungspflichtigen, kommunalen und regionalen Reglementen sowie Plänen ist gebührenfrei.
+Die Vorprüfung von genehmigungspflichtigen, kommunalen und regionalen
+Reglementen sowie Plänen ist gebührenfrei.
 Gebühren des Amts für Gemeinden und Raumordnung
 Bewilligung zur Abweichung von den Bestimmungen über den Finanzhaushalt
-Genehmigung der Zweckänderung einer Zuwendung Dritter (unselbstständige
+Bewilligung der Zweckänderung einer Zuwendung Dritter (unselbstständige
 Stiftung)
 Ausnahmebewilligungen vom Mindestabschreibungssatz
 Vorbereitung des Regierungsratsbeschlusses zur Festlegung eines kommunalen
-1
-Voranschlags (Art. 76 GG )
+Voranschlags (Art. 76 GG1)
 Vorprüfung eines Gemeindeerlasses auf Ersuchen der Gemeinde (Art. 55 Abs. 2
 GG)
 Dienstleistungen auf Ersuchen der Gemeinde, wie Mitwirkung bei Amtsübergabe
 und Arbeitsplatzbewertung
-2
-3
-Behandlung mutwilliger Einsprachen (Art. 61 Abs. 4 BauG ) in Nutzungsplanverfahren
+Behandlung mutwilliger Einsprachen (Art. 61 Abs.5 BauG2) in Nutzungsplanverfahren
 Für besonders hohen Arbeitsaufwand beim Entscheid über eine kommunale oder
 eine regionale Planungszone, namentlich bei der Behandlung und Gutheissung
 zahlreicher und schwieriger Einsprachen
@@ -6066,12 +6102,11 @@ Genehmigung der Verlängerung einer kommunalen oder einer regionalen Planungszon
 Verfügung betreffend die Zustimmung zum Bauen in einer kantonalen Planungszone
 Ersatzvornahmen im Planungsrecht
 Verfügung betreffend Zustimmung zur vorzeitigen Baubewilligung (Art. 37 Bst. c
-BauG 4)
+BauG3)
 Verfügung betreffend Zustimmung zum vorzeitigen Baubeginn (Art. 39 Abs. 3
-BewD 5)
+BewD4)
 
 BSG 170.11
-Richtig: Art. 61 Abs. 5
 BSG 721.0
 BSG 721.0
 BSG 725.1
@@ -6105,19 +6140,23 @@ Taxpunkte
 2.21
 2.22
 
-Stellungnahme oder Entscheid über die Zonenkonformität in der Landwirtschaftszone und über eine Ausnahmebewilligung nach Art. 24 ff. sowie 37a des Raumplanungsgesetzes 1
+Stellungnahme oder Entscheid über die Zonenkonformität in der Landwirtschaftszone und über eine Ausnahmebewilligung nach Art. 24 ff. sowie 37a des Raum1
+planungsgesetzes
 Baupolizeiliche Fachberichte und Stellungnahmen in Baubewilligungsverfahren
-Ausnahmebewilligung von einzelnen Vorschriften nach Art. 6 Abs. 3 SFG 2
+2
+Ausnahmebewilligung von einzelnen Vorschriften nach Art. 6 Abs. 3 SFG
 Verfügung betreffend Zustimmung zum Bauen in einer Uferschutzzone nach Art.
-5 Abs. 3 SFG und im Bauverbotsstreifen nach Art. 8 Abs. 2 SFG 3
-Verfügung nach Art. 31 Abs. 2 eidg. Lärmschutz-Verordnung (LSV 4)
+3
+5 Abs. 3 SFG und im Bauverbotsstreifen nach Art. 8 Abs. 2 SFG
+4
+Verfügung nach Art. 31 Abs. 2 eidg. Lärmschutz-Verordnung (LSV )
 Zuordnung der Empfindlichkeitsstufen im Einzelfall bei ortsfesten Anlagen
-Sanierungsverfügung im Sinne des Umweltschutzgesetzes 5
-Begutachtung von Geschäften durch die kantonale Kommission zur Pflege der
-Orts- und Landschaftsbilder
+5
+Sanierungsverfügung im Sinne des Umweltschutzgesetzes
+Behandlung von Voranfragen sowie Geschäften durch die kantonale Kommission
+zur Pflege der Orts- und Landschaftsbilder
 Behandlung von Baugesuchen (in koordinierten Verfahren nach Art. 88 Abs. 6
-6
-BauG
+BauG6
 – ordentliche Baugesuche
 – generelle Baugesuche
 
@@ -8030,7 +8069,7 @@ nach Zeitaufwand
 154.21-A7
 
 Anhang 7: Gebührentarif der Erziehungsdirektion
-(Stand 01.01.2017)
+(Stand 01.04.2017)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -8092,7 +8131,7 @@ Erwachsener ausgerichtet sind
 Mittelschulen, schriftlicher Verweis
 Berufsmaturitätsschulen für gelernte Berufsleute
 Einschreibung
-…
+Abschlussprüfung
 Duplikate von Diplomen und Ausweisen
 Berufsfachschulen, schriftlicher Verweis
 Aufnahmeverfahren Schule für Gestaltung Bern und Biel
@@ -8119,6 +8158,7 @@ Diplomprüfung
 150
 50 bis 100
 150
+250
 50 bis 100
 50 bis 100
 150
@@ -8188,6 +8228,9 @@ Inanspruchnahme der Dokumentationsstelle für nicht wissenschaftliche Zwecke pro
 Std.
 5.3
 Mahnungen und Rückrufe ab 2. Mal
+Beantwortung von Voranfragen, Fachberichte, Amtsberichte, Bewilligungen in den
+5.4
+Bereichen Archäologie oder Denkmalpflege
 
 150
 250
@@ -8220,6 +8263,18 @@ Nach Mietvertrag
 150
 80
 40
+100 bis 500
+
+3
+
+154.21-A7
+Taxpunkte
+
+5.5
+
+Aufwändige Beantwortung von Voranfragen, Fachberichte, Amtsberichte, Bewilligungen in den Bereichen Archäologie oder Denkmalpflege (mehr als ½ Arbeitstag)
+
+500 bis 2000
 
 1
 
@@ -8711,8 +8766,7 @@ nach Zeitaufwand
 154.21-A9
 
 Anhang 9: Gebührentarif für die Regierungsstatthalterämter
-(Stand 01.04.2013)
-
+(Stand 01.04.2017)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -8764,7 +8818,7 @@ Feststellungsverfügungen über die Bewilligungspflicht
 ...
 Erbschaftssachen
 Verrichtungen im Zusammenhang mit der Ausschlagung einer Erbschaft (Art. 570,
-574, 575 und 588 ZGB 2), pro Person
+574, 575 und 588 ZGB2), pro Person
 Ausschlagungserklärungen von Minderjährigen
 Verlängerung einer Ausschlagungsfrist (Art. 576 ZGB)
 Bewilligung und Anordnung einer amtlichen Liquidation
@@ -8773,9 +8827,10 @@ pro Person
 Behördliche Mitwirkung bei der Erbteilung (Art. 609 ZGB)
 Bewilligung eines Rechnungsrufes ausserhalb eines öffentlichen Inventars
 Anordnung eines Steuerinventars (Verordnung vom 18. Oktober 2000 über die
-Errichtung des Inventars 3) bei einem Rohvermögen:
+Errichtung des Inventars3) bei einem Rohvermögen:
 von über CHF 25’000.– bis CHF 200’000.–
 von über CHF 200’000.– bis CHF 500’000.–
+von über CHF 500’000.– bis CHF 1'000’000.–
 
 BSG 215.126.1
 SR 210
@@ -8786,19 +8841,28 @@ gebührenfrei
 50
 100 bis 1000
 70
-100 bis 1000
+400 bis 2000
 50
 
 100
 150
+200
 
 2
 
 154.21-A9
 
-5.3
+4.9
 
-von über CHF 500’000.– bis CHF 1'000’000.–
+4.10
+
+4.11
+
+5.
+5.1
+
+5.2
+
 von über CHF 1’000’000.– bis CHF 2’000’000.–
 über CHF 2'000’000.–
 Vorbereitungsarbeiten bei der Anordnung eines Erbschaftsinventars (Prüfung der
@@ -8827,6 +8891,9 @@ Bausachen
 – ordentliche, der generellen Baubewilligung nachfolgende Baugesuche (Ausführungsprojekt): 0,5 Promille der Baukosten
 Für die Behandlung unerledigter Einsprachen ist zusätzlich zu der Gebühr gemäss
 Ziffer 5.1 eine solche nach Zeitaufwand in Rechnung zu stellen.
+
+5.3
+
 Für die Behandlung von Ausnahmegesuchen pro Gesuch
 
 5.4
@@ -8840,20 +8907,9 @@ Bewilligung des vorzeitigen Baubeginns
 6.
 
 Gastgewerbe
-Kostendeckende Gebühren für sämtliche Verrichtungen (Art. 36 Abs. 1 Gastgewerbegesetz 1)
+Kostendeckende Gebühren für sämtliche Verrichtungen (Art. 36 Abs. 1 Gastgewerbegesetz1)
 ...
 Handel und Gewerbe
-
-4.9
-
-4.10
-
-4.11
-
-5.
-5.1
-
-5.2
 
 7.
 8.
@@ -8863,7 +8919,6 @@ Handel und Gewerbe
 BSG 935.11
 
 Taxpunkte
-200
 300
 500
 
@@ -8886,7 +8941,8 @@ gebührenfrei
 700 bis 14 000
 500 bis 10 000
 
-50
+nach Zeitaufwand,
+mindestens 100
 nach Zeitaufwand,
 mindestens 300
 nach Zeitaufwand,
@@ -8991,8 +9047,7 @@ gebührenfrei
 154.21-A10
 
 Anhang 10: Gebührentarif der Kindes- und Erwachsenenschutzbehörden
-(Stand 01.01.2013)
-
+(Stand 01.04.2017)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation der Taxpunkte mit dem in Artikel 4 Absatz 2 des allgemeinen Teils angegebenen Wert. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
 1.
@@ -9000,26 +9055,25 @@ Taxpunkte
 1.1.1
 1.1.2
 1.1.3
-1.1.4
 1.2
 1.2.1
 1.2.2
 1.2.3
 1.2.4
+1.2.5
+1.2.6
 2.
 2.1
 2.2
 2.3
-2.3.1
+2.4
+2.4.1
 
 Kindesschutz
 Vorkehren im Zusammenhang mit Eheschutz- und Ehescheidungsverfahren
 Kinderzuteilungsberichte
 Regelung des persönlichen Verkehrs
 Änderung eherechtlicher Urteile (Art. 134 ZGB)
-bis
-Prozessvertretungen des Kindes nach den Artikeln 314a ZGB und 299 der Schweize1
-rischen Zivilprozessordnung vom 19. Dezember 2008 (ZPO)
 Adoptions- und Kindesrecht
 Anordnungen und Massnahmen im Adoptions- und Kindesrecht (Art. 264 bis 327 ZGB),
 soweit sie nicht gebührenfrei sind (Art. 63 Abs. 3 Bst. d KESG)
@@ -9027,18 +9081,19 @@ Zuteilung der gemeinsamen elterlichen Sorge (Art. 298a ZGB) inklusive Erarbeitun
 Genehmigung der Vereinbarung
 Vaterschaftsabklärungen und Unterhaltsregelungen
 Inventarisierung des Kindesvermögens und Bewilligung zur Anzehrung des Kindesvermögens
+Entgegennahme von Sorgeerklärungen
+Entgegennahme von Sorgeerklärungen mit gleichzeitiger Entgegennahme eines Unterhaltsvertrags
 Erwachsenenschutz
 Anordnungen im Zusammenhang mit der eigenen Vorsorge (Vorsorgeauftrag und Patientenverfügung)
 Massnahmen von Gesetzes wegen für urteilsunfähige Personen
+Entscheide in Zusammenhang mit Artikel 392 ZGB
 Beistandschaft
 Anordnungen im Zusammenhang mit der Errichtung, Änderung oder Aufhebung einer
 Beistandschaft, soweit sie nicht gebührenfrei sind (Art. 63 Abs. 3 Bst. c KESG) oder in
 einem der nachfolgenden Tatbestände geregelt werden
 
-2.3.2 Aufnahme eines Inventars nach Artikel 405 Absatz 2 ZGB
-2.3.3
-
-1
+2.4.2 Aufnahme eines Inventars nach Artikel 405 Absatz 2 ZGB
+2.4.3
 
 Prüfung und Genehmigung der Rechnung nach Artikel 415 Absatz 1 ZGB bei einem
 Vermögen
@@ -9048,20 +9103,20 @@ von über CHF 50’000 bis 100’000
 von über CHF 100’000 bis 250’000
 von über CHF 250’000 bis 500’000
 von über CHF 500’000 bis 750’000
-
-SR 272
+von über CHF 750’000 bis 1’000’000
 
 250 bis 1000
 100 bis 1500
 50 bis 750
-75 bis 150 pro
-Stunde
 
-50 bis 500
+50 bis 1500
 50 bis 750
 50 bis 750
 50 bis 500
+100
+200
 
+50 bis 1000
 50 bis 1000
 50 bis 1000
 
@@ -9075,42 +9130,46 @@ pro Halbtag
 300
 500
 750
+1000
 
 2
 
-2.3.4
-2.3.5
-2.3.6
-2.3.7
+154.21-A10
+Taxpunkte
+
+2.4.4
+2.4.5
+2.4.6
+2.4.7
+2.4.8
+2.5
 3.
 3.1
 3.2
 
-154.21-A10
-von über CHF 750’000 bis 1’000’000
-Für den Vermögenswert jeder weiteren Million CHF 300 Taxpunkte mehr, jedoch
-höchstens 3000 Taxpunkte. Bruchteile von mehr als CHF 500’000 werden als ganze
-Million gerechnet.
+Für den Vermögenswert jeder weiteren Million CHF 300 Taxpunkte mehr, jedoch höchstens 3000 Taxpunkte. Bruchteile von mehr als CHF 500’000 werden als ganze Million
+gerechnet.
 Für die Gebührenfestsetzung ist das Einzelvermögen der betreuten Person massgebend,
-auch wenn die Vermögen mehrerer betreuter Personen gemeinsam verwaltet werden
-und über die Vermögen gemeinsam Rechnung abgelegt wird.
-Prüfung und Genehmigung des Berichts nach Artikel 415 Absatz 2 ZGB
+auch wenn die Vermögen mehrerer betreuter Personen gemeinsam verwaltet werden und
+über die Vermögen gemeinsam Rechnung abgelegt wird.
+Prüfung und Genehmigung des Berichts gemäss Artikel 415 Absatz 2 ZGB
 Zustimmung zu den Rechtshandlungen gemäss Artikel 416 und 417 ZGB
 Anrufung der Kindes- und Erwachsenenschutzbehörde in den Fällen nach Artikel 419
 ZGB, soweit nicht nach Artikel 63 Absatz 3 Buchstabe e KESG gebührenbefreit
 Entbindungen von der Inventarpflicht, der Pflicht zur periodischen Berichterstattung und
 Rechungsablage und der Pflicht, für bestimmte Geschäfte die Zustimmung einzuholen
 (Art. 420 ZGB)
+Grundbuchsperre gemäss Artikel 395 Absatz 4 ZGB oder Artikel 962a Ziffer 1 ZGB
+Ausstellen von Handlungsfähigkeitszeugnissen
 Gebührenreduktion und Gebührenerlass
 Die Gebühren dieses Anhangs werden angemessen reduziert, wenn die gebührenpflichtigen Verrichtungen in die Zuständigkeit der Präsidentin oder des Präsidenten oder des
 instruierenden Mitglieds fallen (Art. 55 bis 57 KESG und Art. 59 KESG).
 Sie können bei besonderen Umständen, namentlich im Falle einer unbilligen Härte für die
 betroffene Person, ganz oder teilweise erlassen werden.
 
-Taxpunkte
-1000
-
 50 bis 500
 50 bis 500
 50 bis 500
 50 bis 500
+50 bis 500
+20 bis 30
