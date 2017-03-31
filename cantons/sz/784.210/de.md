@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "784.210"
 title: "Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/83380/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/83382/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16879"
 format: "pdf"
 ---
@@ -15,29 +15,25 @@ Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt (EGzBSG) 1
 
 Der Kantonsrat des Kantons Schwyz,
 gestützt auf Art. 58 Abs. 1 des Bundesgesetzes über die Binnenschifffahrt vom
-3. Oktober 19752 und die Binnenschifffahrtsverordnung vom 8. November
-1978,3
+3. Oktober 1975 2 und die Binnenschifffahrtsverordnung vom 8. November
+1978, 3
 
 beschliesst:
-
 I. Geltungsbereich
 §1
 
 Grundsatz
 
-1
-
 Dieses Gesetz regelt die Schifffahrt auf den schiffbaren Gewässern des Kantons Schwyz, soweit nicht Bundesrecht Anwendung findet.
 2
 Vorbehalten bleiben die ergänzenden und abweichenden Bestimmungen der
 interkantonalen Vereinbarungen.
+1
 
 II. Zuständige Behörden
 §24
 
 1. Regierungsrat
-
-1
 
 Der Regierungsrat übt die Oberaufsicht über die Schifffahrt im Kanton Schwyz
 aus.
@@ -59,7 +55,9 @@ g) zur Aufhebung der Höchstgeschwindigkeit in der äussern Uferzone (Art. 53
 Abs. 4 der Binnenschifffahrtsverordnung);
 h) zur Bewilligung von Startgassen und Wasserflächen für das Wasserskifahren
 (Art. 54 Abs. 2 der Binnenschifffahrtsverordnung).
-SRSZ 1.1.2015
+1
+
+SRSZ 1.2.2018
 
 1
 
@@ -74,10 +72,9 @@ Schifffahrt und die Tätigkeit der damit beauftragten Behörden und Amtsstellen.
 
 3. Zuständiges Amt
 
-Das zuständige Amt besorgt alle Aufgaben, die durch das Bundesgesetz über
-die Binnenschifffahrt und die dazugehörenden Erlasse den Kantonen übertragen
+Das zuständige Amt besorgt alle Aufgaben, die durch das Bundesgesetz über die
+Binnenschifffahrt und die dazugehörenden Erlasse den Kantonen übertragen
 oder vorbehalten sind, soweit nicht durch dieses Gesetz oder eine andere kantonale Vorschrift eine andere Behörde oder Amtsstelle als zuständig erklärt wird.
-
 III. Amtliche Verwahrung
 §57
 
@@ -89,13 +86,10 @@ a) Schiffe, die ohne Verkehrsberechtigung im Wasser liegen;
 b) Schiffe, die ohne Bewilligung auf öffentlichem Grund liegen und trotz Mahnung vom Halter nicht entfernt werden, oder deren Halter unbekannt oder
 nicht erreichbar ist;
 c) die Schifffahrt hindernde Schiffe, die trotz Mahnung vom Halter nicht entfernt werden.
-
 IV. Verschiedene Vorschriften
 §6
 
 Sturmwarn- und Seerettungsdienst
-
-1
 
 Für den Zürichsee, den Zugersee, den Vierwaldstättersee und den Sihlsee
 unterhält der Kanton einen Sturmwarndienst (Art. 26 des Bundesgesetzes).
@@ -105,13 +99,14 @@ getrennt oder gemeinsam lösen.
 3
 Die gewerbsmässigen Schiffsvermieter sind verpflichtet, am Seerettungsdienst
 mitzuwirken (Art. 26 des Bundesgesetzes).
+1
+
 §7
 
 Segelschulen
 
 Gewerbsmässiger Segelunterricht darf nur von Personen erteilt werden, die das
-20. Altersjahr zurückgelegt haben und den Führerausweis zum Führen von
-Segelschiffen seit mindestens zwei Jahren besitzen.
+20. Altersjahr zurückgelegt haben und den Führerausweis zum Führen von Segelschiffen seit mindestens zwei Jahren besitzen.
 §8
 
 Schleppangelfischerei
@@ -121,15 +116,14 @@ Abs. 1 Buchstabe a der Binnenschifffahrtsverordnung keine Anwendung.
 2
 
 784.210
-§9
+§98
 
 Motorboote
 
-1
-
-Boote mit Motoren über 6 PS (= 4,5 kW) dürfen auf dem Sihl-, dem Wägitalerund dem Lauerzersee nicht in Verkehr gebracht werden.
+Boote mit Motoren über 6 Kilowatt Leistung dürfen auf dem Sihl-, dem Wägitaler- und dem Lauerzersee nicht in Verkehr gebracht werden.
 2
 Der Regierungsrat kann Ausnahmen gestatten.
+1
 
 V. Rechtsmittel
 § 10
@@ -145,27 +139,24 @@ VI. Schlussbestimmungen
 
 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieses Erlasses werden die Verordnung über die Schifffahrt auf dem Lauerzer-, dem Sihl- und dem Wägitalersee vom 23. März 19728
+Mit dem Inkrafttreten dieses Erlasses werden die Verordnung über die Schifffahrt auf dem Lauerzer-, dem Sihl- und dem Wägitalersee vom 23. März 1972 9
 sowie die Verordnung über einschränkende Massnahmen für die Schifffahrt auf
-dem Vierwaldstättersee und dem Zugersee vom 29. Juni 19739 aufgehoben.
-§ 12 10
+dem Vierwaldstättersee und dem Zugersee vom 29. Juni 1973 10 aufgehoben.
+§ 12 11
 
 Referendum, Publikation, Inkrafttreten
-
-1
 
 Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
-des Inkrafttretens.11
-
+des Inkrafttretens. 12
 1
 
+1
 Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
-17-181 mit Änderungen vom 29. Juni 2006 (GS 21-82) und vom 17. Dezember 2013 (RRB
-Anpassung an neue Kantonsverfassung, GS 23-97).
+17-181 mit Änderungen vom 29. Juni 2006 (GS 21-82), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 14. Dezember 2016 (GS 24-91).
 2
 SR 747.201.
 3
@@ -183,32 +174,34 @@ Abs. 2 aufgehoben am 29. Juni 2006.
 6
 
 Fassung vom 29. Juni 2006; bisheriger Abs. 2 aufgehoben.
-
-7
-
 Fassung vom 29. Juni 2006.
 
+7
 8
 
-GS 16-128.
+Abs. 1 in der Fassung vom 14. Dezember 2016.
 
 9
 
-GS 16-293.
+GS 16-128.
 
 10
 
+GS 16-293.
+
+11
+
 Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
 
-SRSZ 1.1.2015
+SRSZ 1.2.2018
 
 3
 
 784.210
-11
+12
 
 Am 1. Januar 1980 in Kraft getreten (Abl 1979 1075); Änderung vom 29. Juni 2006 am 1.
-Oktober 2006 (Abl 2006 1570) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013
-2974) in Kraft getreten.
+Oktober 2006 (Abl 2006 1570), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974)
+und vom 14. Dezember 2016 am 1. April 2017 (Abl 2017 530) in Kraft getreten.
 
 4
