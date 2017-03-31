@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.865"
 title: "Studienordnung für den Masterstudiengang Accounting and Controlling an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2016-05-01"
-source: "https://zh.odat.ch/cc/414.253.865-093.html"
+version: "2017-04-01"
+source: "https://zh.odat.ch/cc/414.253.865-096.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24015"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -46,7 +46,7 @@ An der ZHAW oder andernorts erworbene Credits werden während sechs Jahren ab de
 
 <sup>1</sup> Bewerberinnen und Bewerber mit folgenden Abschlüssen werden zum Studium zugelassen:
 
-- a. Bachelor of Science in Business Administration im Umfang von 180 Credits, wovon mindestens 12 Credits aus den Themenbereichen Accounting and Controlling stammen müssen,
+- a. [^4] Bachelorabschluss in Business Administration im Umfang von 180 Credits, wovon mindestens 12 Credits aus den Themenbereichen Accounting and Controlling stammen müssen,
 - b. gleichwertiger Hochschulabschluss aus einem verwandten Studiengang im Umfang von 180 Credits, wovon mindestens 12 Credits aus den Themenbereichen Accounting and Controlling stammen müssen.
 
 <sup>2</sup> Die Studiengangleitung entscheidet über die Gleichwertigkeit der Abschlüsse gemäss Abs. 1 lit. b.
@@ -71,6 +71,10 @@ An der ZHAW oder andernorts erworbene Credits werden während sechs Jahren ab de
 <sup>3</sup> Bewerberinnen und Bewerber haben die Eignungsabklärung bestanden, wenn die Kriterien gemäss Abs. 2 lit. a–c als erfüllt beurteilt werden.
 
 <sup>4</sup> Einzelheiten zur Eignungsabklärung sind im Anhang geregelt.
+
+###### § 6a[^5] Endgültige Abweisung an einer anderen Hochschule
+
+Personen, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden, wird die Zulassung zum Studium verweigert. Die Entscheidung liegt bei der Studienleitung.
 
 # C. Module
 
@@ -145,3 +149,5 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^1]: OS 71, 125; Begründung siehe ABl 2016-02-26. Vom Fachhochschulrat genehmigt am 9. Februar 2016.
 [^2]: Inkrafttreten: 1. Mai 2016.
 [^3]: LS 414.252.3.
+[^4]: Fassung gemäss B vom 3. November 2016 (OS 72, 122; ABl 2017-01-13). In Kraft seit 1. April 2017.
+[^5]: Eingefügt durch B vom 3. November 2016 (OS 72, 122; ABl 2017-01-13). In Kraft seit 1. April 2017.
