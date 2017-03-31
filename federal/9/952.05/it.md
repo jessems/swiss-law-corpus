@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/648"
 title: "Ordinanza dell'Autorità federale di vigilanza sui mercati finanziari del 30 agosto 2012 sull'insolvenza di banche e società di intermediazione mobiliare (Ordinanza FINMA sull'insolvenza bancaria, OIB-FINMA)"
 short: "OIB-FINMA"
 lang: "it"
-version: "2016-09-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20160906/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20160906-it-pdf-a.pdf"
+version: "2017-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20170401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20170401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ di valori mobiliari
 952.05
 
 (Ordinanza FINMA sull’insolvenza bancaria, OIB-FINMA)
-del 30 agosto 2012 (Stato 6 settembre 2016)
+del 30 agosto 2012 (Stato 1° aprile 2017)
 
 L’Autorità federale di vigilanza sui mercati finanziari (FINMA),
 visti gli articoli 28 capoverso 2 e 34 capoverso 3 della legge dell’8 novembre 19341
@@ -1290,8 +1290,124 @@ b.
 le disposizioni sulla compensazione e sul netting nonché gli accordi
 sull’insolvenza di controparti centrali, depositari centrali e sistemi di pagamento ai sensi dell’articolo 89 capoverso 1 LInFi27.
 
-Capitolo 5: …
-Art. 56 e 5728
+Capitolo 5: Differimento della disdetta di contratti28
+Art. 5629
+
+Contratti
+
+1 L’obbligo di cui all’articolo 12 capoverso 2bis dell’ordinanza del 30 aprile 201430
+
+sulle banche (OBCR) si applica:
+a.
+
+25
+26
+27
+28
+29
+30
+
+ai contratti sull’acquisto, sulla vendita, sul prestito o su operazioni pensionistiche in relazione a titoli, diritti valori o titoli contabili e alle relative operazioni concernenti indici che li contengono come pure opzioni correlate a tali
+valori sottostanti;
+Nuovo testo giusta il n. II 1 dell’all. 2 all’O FINMA del 3 dic. 2015 sull’infrastruttura
+finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5509).
+RS 958.1
+RS 958.1
+Nuovo testo giusta il n. I dell’O della FINMA del 9 mar. 2017, in vigore dal
+1° apr. 2017 (RU 2017 1675).
+Nuovo testo giusta il n. I dell’O della FINMA del 9 mar. 2017, in vigore dal
+1° apr. 2017 (RU 2017 1675).
+RS 952.02
+
+19
+
+952.05
+
+Banche e casse di risparmio
+
+b.
+
+ai contratti sull’acquisto e sulla vendita con fornitura a una data futura, sul
+prestito o su operazioni pensionistiche in relazione a beni e alle relative operazioni concernenti indici che li contengono come pure opzioni correlate a
+tali valori sottostanti;
+
+c.
+
+ai contratti sull’acquisto, sulla vendita o sul trasferimento di beni, servizi,
+diritti o interessi a un prezzo preventivamente determinato e a una data futura (contratti a termine);
+
+d.
+
+ai contratti su operazioni «swap» concernenti tassi d’interesse, divise, valute,
+beni come pure titoli, diritti valori, valori contabili, agenti atmosferici, emissioni o inflazione, e alle relative operazioni concernenti indici che li contengono, compresi i derivati di credito e le opzioni su tassi d’interesse;
+
+e.
+
+agli accordi di credito in relazione interbancaria;
+
+f.
+
+a tutti gli altri contratti con il medesimo effetto di quelli menzionati alle lettere a–e;
+
+g.
+
+ai contratti di cui alle lettere a–f stipulati sotto forma di accordi quadro (master agreements);
+
+h.
+
+ai contratti delle società del gruppo estere di cui alle lettere a–g, purché una
+banca o un commerciante di valori mobiliari con sede in Svizzera garantisca
+l’adempimento.
+
+2 L’obbligo di cui all’articolo 12 capoverso 2bis OBCR non si applica:
+
+a.
+
+ai contratti che non motivano la disdetta o l’esercizio di diritti ai sensi
+dell’articolo 30a capoverso 1 LBCR né direttamente né indirettamente mediante una misura della FINMA secondo il capo undicesimo della LBCR;
+
+b.
+
+ai contratti che vengono conclusi o compensati direttamente o indirettamente
+mediante un’infrastruttura del mercato finanziario o un sistema organizzato
+di negoziazione;
+
+c.
+
+ai contratti in cui è controparte una banca centrale;
+
+d.
+
+ai contratti di società del gruppo che non operano nel settore finanziario;
+
+e.
+
+ai contratti con controparti che non sono imprese ai sensi dell’articolo 77
+dell’ordinanza del 25 novembre 201531 sull’infrastruttura finanziaria;
+
+f.
+
+ai contratti relativi al collocamento di strumenti finanziari sul mercato;
+
+g.
+
+alle modifiche di contratti in essere che, in virtù delle condizioni contrattuali
+vigenti, si producono senza ulteriore intervento delle parti.
+
+Art. 5732
+
+31
+32
+
+20
+
+RS 958.11
+Abrogato dal n. II 1 dell’all. 2 all’O FINMA del 3 dic. 2015 sull’infrastruttura finanziaria,
+con effetto dal 1° gen. 2016 (RU 2015 5509).
+
+O FINMA sull’insolvenza bancaria
+
+952.05
 
 Capitolo 6: Chiusura della procedura
 Art. 58
@@ -1301,24 +1417,6 @@ Rapporto finale
 1 Il liquidatore del fallimento o l’incaricato del risanamento presenta alla FINMA un
 
 rapporto finale sommario sull’andamento della procedura di fallimento o di risanamento.
-25
-26
-27
-28
-
-Nuovo testo giusta il n. II 1 dell’all. 2 all’O FINMA del 3 dic. 2015 sull’infrastruttura
-finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5509).
-RS 958.1
-RS 958.1
-Abrogati dal n. II 1 dell’all. 2 all’O FINMA del 3 dic. 2015 sull’infrastruttura finanziaria,
-con effetto dal 1° gen. 2016 (RU 2015 5509).
-
-19
-
-952.05
-
-Banche e casse di risparmio
-
 2 Il rapporto finale del liquidatore del fallimento contiene inoltre:
 
 a.
@@ -1328,7 +1426,7 @@ considerazioni sulla liquidazione di tutti i processi inerenti alla determinazio
 b.
 
 indicazioni sullo stato dei diritti ceduti ai creditori secondo l’articolo 260
-LEF29; nonché
+LEF33; nonché
 
 c.
 
@@ -1359,8 +1457,8 @@ Art. 60
 
 Abrogazione e modifica del diritto vigente
 
-1 L’ordinanza FINMA del 30 giugno 200530 sul fallimento bancario è abrogata.
-2 …31
+1 L’ordinanza FINMA del 30 giugno 200534 sul fallimento bancario è abrogata.
+2 …35
 
 Art. 61
 
@@ -1368,16 +1466,52 @@ Disposizioni transitorie
 
 Alle procedure pendenti all’entrata in vigore della presente ordinanza si applicano le
 prescrizioni della presente ordinanza.
+
+33
+34
+35
+
+RS 281.1
+[RU 2005 3539, 2008 5613 n. I 3, 2009 1769]
+La mod. può essere consultata alla RU 2012 5573.
+
+21
+
+952.05
+
+Banche e casse di risparmio
+
+Art. 61a36
+
+Disposizione transitoria della modifica del 9 marzo 2017
+
+1 Gli obblighi di cui all’articolo 12 capoverso 2bis OBCR37 in combinato disposto
+
+con l’articolo 56 devono essere rispettati:
+a.
+
+al termine dei dodici mesi successivi all’entrata in vigore della presente modifica, se si tratta della conclusione o della modifica di contratti stipulati con
+banche e commercianti di valori mobiliari o con controparti che sarebbero
+considerate tali se avessero la loro sede in Svizzera;
+
+b.
+
+al termine dei 18 mesi successivi all’entrata in vigore della presente modifica, se si tratta della conclusione o della modifica di contratti stipulati con altre controparti.
+
+2 In casi motivati, la FINMA può concedere a singoli istituti un prolungamento dei
+
+termini di applicazione.
 Art. 62
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° novembre 2012.
 
-29
-30
+36
+37
 
-20
+22
 
-RS 281.1
-[RU 2005 3539, 2008 5613 n. I 3, 2009 1769]
+Introdotto dal n. I dell’O della FINMA del 9 mar. 2017, in vigore dal 1° apr. 2017
+(RU 2017 1675).
+RS 952.02
