@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2017-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170325/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170325-it-pdf-a.pdf"
+version: "2017-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 25 marzo 2017)
+del 18 novembre 2015 (Stato 1° aprile 2017)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -105,13 +105,13 @@ Trasporto nel traffico turistico di prodotti animali
 
 Le condizioni di polizia sanitaria per lʼimportazione e il transito nel traffico turistico
 di prodotti animali destinati al consumo privato sono elencate nell’allegato 4.
-Art. 6
+Art. 62
 
-Obbligo di controllo veterinario di confine
+Obbligo del controllo veterinario di confine
 (art. 15 e 39 lett. b OITE-PT)
 
-Le voci della tariffa doganale per le quali è prescritto un controllo veterinario di
-confine delle partite sono definite nell’allegato I della decisione 2007/275/CE2.
+Le voci della tariffa doganale e i prodotti composti per i quali è prescritto un controllo veterinario di confine delle partite in caso di importazione e di transito sono
+definiti negli articoli 4 e 6 e negli allegati I e II della decisione 2007/275/CE3.
 Art. 7
 
 Identificazione dell’imballaggio più esterno dei prodotti animali
@@ -121,14 +121,16 @@ Gli atti normativi determinanti dell’UE sull’identificazione dell’imballag
 esterno dei prodotti animali sono elencati nell’allegato 5.
 
 2
+3
 
 2
 
+Nuovo testo giusta il n. I dell’O del DFI del 3 mar. 2017, in vigore dal 1° apr. 2017
+(RU 2017 1669).
 Decisione 2007/275/CE della Commissione, del 17 aprile 2007, relativa agli elenchi di
 animali e prodotti da sottoporre a controlli presso i posti d’ispezione frontalieri a norma
-delle direttive del Consiglio 91/496/CEE e 97/78/CE; GU L 116 del 4.5.2007, pag. 9;
-modificata da ultimo dalla decisione di esecuzione 2012/31/UE, GU L 21 del 24.1.2012,
-pag. 1.
+delle direttive del Consiglio 91/496/CEE e 97/78/CE, GU L 116 del 4.5.2007, pag. 9; modificata da ultimo dalla decisione di esecuzione (UE) 2016/1196, GU L 197 del
+22.7.2016, pag. 10.
 
 Importazione, transito ed esportazione di animali
 e prodotti animali nel traffico con Paesi terzi. O del DFI
@@ -163,7 +165,7 @@ Art. 12
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del DFI del 16 maggio 20073 sul controllo dell’importazione e del
+L’ordinanza del DFI del 16 maggio 20074 sul controllo dell’importazione e del
 transito di animali e prodotti animali è abrogata.
 Art. 13
 
@@ -171,7 +173,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2016.
 
-3
+4
 
 [RU 2007 2717, 2008 4443 5273, 2009 1619, 2010 5097, 2012 461 807 1607 3469 6439
 6883, 2013 801 1061 1263 2129 2343 2697 3265 4089 4139 n. I 2, 2014 391 705 1265
@@ -184,7 +186,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2016.
 
 Produzione agricola
 
-Allegato 14
+Allegato 15
 (art. 1)
 
 Atti normativi determinanti dell’UE sulle condizioni
@@ -248,7 +250,7 @@ di cui all’allegato A, sezione I, della direttiva 90/425/CEE, GU L 268
 del 14.9.1992, pag. 54; modificata da ultimo dal regolamento di
 esecuzione (UE) n. 846/2014, GU L 232 del 5.8.2014, pag. 5.
 
-4
+5
 
 Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
 14 gen. 2016 (RU 2016 55), del 30 mar. 2016 (RU 2016 1045), del 27 mag. 2016 (RU
@@ -981,7 +983,7 @@ Parlamento europeo e del Consiglio, GU L 29 del 3.2.2017, pag. 21.
 
 Produzione agricola
 
-Allegato 25
+Allegato 26
 (art. 2 cpv. 2)
 
 Condizioni per il riconoscimento delle garanzie sanitarie
@@ -991,7 +993,7 @@ Garanzie sanitarie per gli animali della specie bovina
 
 Le garanzie sanitarie di cui all’articolo 2 capoverso 1 lettera a sono riconosciute
 soltanto se rispondono ai requisiti definiti negli articoli 2 e 3 della decisione
-2004/558/CE6.
+2004/558/CE7.
 
 2
 
@@ -999,12 +1001,12 @@ Garanzie sanitarie per gli animali della specie suina
 
 Le garanzie sanitarie di cui all’articolo 2 capoverso 1 lettera b sono riconosciute
 soltanto se rispondono ai requisiti definiti nell’articolo 1 della decisione
-2008/185/CE7.
+2008/185/CE8.
 
-5
 6
-
 7
+
+8
 
 14
 
@@ -1035,13 +1037,13 @@ I prodotti animali che comportano rischi più elevati di epizoozie e per l’igi
 derrate alimentari secondo l’articolo 8 capoverso 1 lettera a OITE-PT sono prodotti
 per i quali è indispensabile uno dei seguenti documenti di accompagnamento:
 
-8
+9
 
 1.
 
 Certificato per la spedizione / il transito di alimenti greggi per animali da
 compagnia destinati alla vendita diretta o di sottoprodotti di origine animale
-per lʼalimentazione di animali da pelliccia secondo lʼallegato XV capoverso 3 (D) del regolamento (UE) n. 142/20118.
+per lʼalimentazione di animali da pelliccia secondo lʼallegato XV capoverso 3 (D) del regolamento (UE) n. 142/20119.
 
 2.
 
@@ -1603,13 +1605,14 @@ j.
 attrezzature adeguate che consentano scambi rapidi di informazioni
 mediante TRACES;
 k. i servizi di unʼazienda che sia in grado di effettuare i trattamenti previsti
-nell’ordinanza del 25 maggio 20119 concernente l’eliminazione dei sottoprodotti di origine animale;
+nell’ordinanza del 25 maggio 201110 concernente l’eliminazione dei
+sottoprodotti di origine animale;
 l. prodotti, attrezzature e impianti di pulizia e disinfezione correttamente
 situati e adeguati alle necessità del posto, oppure un sistema documentato ed efficace di pulizia e disinfezione ad opera di unʼimpresa esterna;
 m. strutture per il magazzinaggio temporaneo dei campioni sottoposti a
 controllo della temperatura in attesa del loro invio al laboratorio, nonché contenitori adeguati al trasporto di tali campioni.
 
-9
+10
 
 RS 916.441.22
 
