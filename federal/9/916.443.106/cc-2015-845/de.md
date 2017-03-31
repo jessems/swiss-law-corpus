@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2017-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170325/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170325-de-pdf-a.pdf"
+version: "2017-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 25. März 2017)
+vom 18. November 2015 (Stand am 1. April 2017)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -100,34 +100,40 @@ Mitführen von Tierprodukten im Reiseverkehr
 
 Die tierseuchenpolizeilichen Ein- und Durchfuhrbedingungen für Tierprodukte, die
 zum Eigengebrauch im Reiseverkehr mitgeführt werden, sind in Anhang 4 aufgeführt.
-Art. 6
+Art. 62
 
 Pflicht zur grenztierärztlichen Kontrolle
 (Art. 15 und 39 Bst. b EDAV-DS)
 
-Die Positionen des Zolltarifs, zu denen eine grenztierärztliche Kontrolle der Sendungen vorgeschrieben ist, richten sich nach Anhang I der Entscheidung
-2007/275/EG2.
+Die Positionen des Zolltarifs und die zusammengesetzten Produkte, bei denen bei
+der Ein- und Durchfuhr eine grenztierärztliche Kontrolle der Sendungen vorgeschrieben ist, richten sich nach den Artikeln 4 und 6 sowie den Anhängen I und II
+der Entscheidung 2007/275/EG3.
+
+2
+3
+
+2
+
+Fassung gemäss Ziff. I der V des EDI vom 3. März 2017, in Kraft seit 1. April 2017
+(AS 2017 1669).
+Entscheidung 2007/275/EG der Kommission vom 17. April 2007 mit Verzeichnissen
+von Tieren und Erzeugnissen, die gemäss den Richtlinien 91/496/EWG und 97/78/EG
+des Rates an Grenzkontrollstellen zu kontrollieren sind, ABl. L 116 vom 4.5.2007, S. 9;
+zuletzt geändert durch Durchführungsbeschluss (EU) 2016/1196, ABl. L 197 vom
+22.7.2016, S. 10.
+
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
+mit Drittstaaten. V des EDI
+
 Art. 7
+
+916.443.106
 
 Kennzeichnung der äussersten Verpackung von Tierprodukten
 (Art. 20 und 39 Bst. d EDAV-DS)
 
 Die massgebenden Erlasse der EU über die Kennzeichnung der äussersten Verpackung von Tierprodukten sind in Anhang 5 aufgeführt.
-
-2
-
-2
-
-Entscheidung 2007/275/EG der Kommission vom 17. April 2007 mit Verzeichnissen von
-Tieren und Erzeugnissen, die gemäss den Richtlinien 91/496/EWG und 97/78/EG des Rates an Grenzkontrollstellen zu kontrollieren sind, ABl. L 116 vom 4.5.2007, S. 9; zuletzt
-geändert durch Durchführungsbeschluss 2012/31/EU, ABl. L 21 vom 24.1.2012, S. 1.
-
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
-mit Drittstaaten. V des EDI
-
 Art. 8
-
-916.443.106
 
 Gesundheitsbescheinigungen
 (Art. 21 und 39 Bst. d EDAV-DS)
@@ -157,14 +163,14 @@ Art. 12
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung des EDI vom 16. Mai 20073 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten wird aufgehoben.
+Die Verordnung des EDI vom 16. Mai 20074 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten wird aufgehoben.
 Art. 13
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 
-3
+4
 
 [AS 2007 2717, 2008 4443 5273, 2009 1619, 2010 5097, 2012 461 807 1607 3469 6439
 6883, 2013 801 1061 1263 2129 2343 2697 3265 4089 4139 Ziff. I 2, 2014 391 705 1265
@@ -177,7 +183,7 @@ Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 
 Landwirtschaftliche Produktion
 
-Anhang 14
+Anhang 15
 (Art. 1)
 
 Massgebende Erlasse der EU über die harmonisierten Ein- und
@@ -244,14 +250,14 @@ Gemeinschaftsregelungen nach Anhang A Abschnitt I der Richtlinie
 geändert durch Durchführungsverordnung (EU) Nr. 846/2014,
 ABl. L 232 vom 5.8.2014, S. 5.
 
-4
+5
 
 Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
 14. Jan. 2016 (AS 2016 55), vom 30. März 2016 (AS 2016 1045), vom 27. Mai 2016
 (AS 2016 1661), vom 11. Juli 2016 (AS 2016 2557), vom 11. Aug. 2016 (AS 2016 2911),
 vom 11. Okt. 2016 (AS 2016 3437), vom 13. Okt. 2016 (AS 2016 3441), vom
 3. Nov. 2016 (AS 2016 3701), vom 31. Okt. 2016 (AS 2016 3697), vom 4. Jan. 2017
-(AS 2017 107), vom 30. Jan. 2017 (AS 2017 471), vom 8. Febr. 2017 (AS 2017 515),
+(AS 2017 107), vom 30. Jan. 2017 (AS 2017 471), vom 8. Febr. 2017 (AS 2017 515) und
 vom 9. März 2017 (AS 2017 703) und vom 24. März 2017, in Kraft seit 25. März 2017
 (AS 2017 1679).
 
@@ -1017,7 +1023,7 @@ vom 3.2.2017, S. 21.
 
 Landwirtschaftliche Produktion
 
-Anhang 25
+Anhang 26
 (Art. 2 Abs. 2)
 
 Voraussetzungen für die Anerkennung von
@@ -1027,19 +1033,19 @@ Gesundheitsgarantien
 Gesundheitsgarantien für Tiere der Rindergattung
 
 Die Gesundheitsgarantien nach Artikel 2 Absatz 1 Buchstabe a werden nur anerkannt, wenn die Anforderungen nach den Artikeln 2 und 3 der Entscheidung
-2004/558/EG6 erfüllt sind.
+2004/558/EG7 erfüllt sind.
 
 2
 
 Gesundheitsgarantien für Tiere der Schweinegattung
 
-Die Gesundheitsgarantien nach Artikel 2 Absatz 1 Buchstabe b werden nur anerkannt, wenn die Anforderungen nach Artikel 1 der Entscheidung 2008/185/EG7
+Die Gesundheitsgarantien nach Artikel 2 Absatz 1 Buchstabe b werden nur anerkannt, wenn die Anforderungen nach Artikel 1 der Entscheidung 2008/185/EG8
 erfüllt sind.
 
-5
 6
-
 7
+
+8
 
 14
 
@@ -1069,12 +1075,12 @@ Tierprodukte mit erhöhtem tierseuchenpolizeilichem oder lebensmittelhygienische
 Risiko nach Artikel 8 Absatz 1 Buchstabe a EDAV-DS sind Tierprodukte, für die
 eines der folgenden Begleitdokumente erforderlich ist:
 
-8
+9
 
 1.
 
 Bescheinigung für die Einfuhr oder Durchfuhr von rohem Heimtierfutter zur
-Abgabe an den Endverbraucher oder die Endverbraucherin oder von tierischen Nebenprodukten zur Verfütterung an Pelztiere nach Anhang XV Kapitel 3 Buchstabe D der Verordnung (EU) Nr. 142/20118.
+Abgabe an den Endverbraucher oder die Endverbraucherin oder von tierischen Nebenprodukten zur Verfütterung an Pelztiere nach Anhang XV Kapitel 3 Buchstabe D der Verordnung (EU) Nr. 142/20119.
 
 2.
 
@@ -1598,14 +1604,14 @@ andere Tierprodukte und für die verschiedenen Temperaturkategorien;
 j. eine angemessene Ausrüstung für einen raschen Informationsaustausch
 über TRACES;
 k. die Dienste eines Betriebs, der in der Lage ist, die in der Verordnung
-vom 25. Mai 20119 über die Entsorgung von tierischen Nebenprodukten vorgesehenen Behandlungen durchzuführen;
+vom 25. Mai 201110 über die Entsorgung von tierischen Nebenprodukten vorgesehenen Behandlungen durchzuführen;
 l. an geeigneten Orten aufbewahrte Reinigungs- und Desinfektionsmittel,
 -geräte und -vorrichtungen oder Vergabe der Reinigungs- und Desinfektionsarbeiten an eine unabhängige Reinigungsfirma, wobei die
 Wirksamkeit der Arbeiten nachweislich dokumentiert sein muss; und
 m. Vorrichtungen, in denen Proben unter kontrollierten Temperaturbedingungen vor ihrer Weitersendung zum Labor vorübergehend gelagert
 werden können, sowie geeignete Transportbehälter für diese Proben.
 
-9
+10
 
 SR 916.441.22
 
