@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.825"
 title: "Studienordnung für den Masterstudiengang Banking and Finance an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2016-08-01"
-source: "https://zh.odat.ch/cc/414.253.825-094.html"
+version: "2017-04-01"
+source: "https://zh.odat.ch/cc/414.253.825-096.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23599"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -46,7 +46,7 @@ An der ZHAW oder andernorts erworbene ECTS-Credits sind ab dem Zeitpunkt ihrer V
 
 # B. Zulassung zum Studium
 
-###### § 7 Voraussetzungen
+###### § 7[^5] Voraussetzungen
 
 <sup>1</sup> Bewerberinnen und Bewerber mit folgendem Abschluss werden zum Studium zugelassen:
 
@@ -55,23 +55,26 @@ An der ZHAW oder andernorts erworbene ECTS-Credits sind ab dem Zeitpunkt ihrer V
 
 <sup>2</sup> Die Studiengangleitung entscheidet über die Gleichwertigkeit der Abschlüsse gemäss Abs. 1 lit. b.
 
-<sup>3</sup> Die Bewerberinnen und Bewerber müssen ausserdem
+<sup>3</sup> Falls die Studierenden bei Studienbeginn noch keine vertieften Kenntnisse im Themenbereich «Banking and Finance» besitzen, können Nachqualifikationen von bis zu 30 ECTS-Credits verlangt werden.
 
-- a. den Nachweis einer Vertiefung im Themenfeld «Banking and Finance» im Umfang von 30 ECTS-Credits erbringen,
-- b. in der Lage sein, dem Unterricht in deutscher und englischer Sprache zu folgen,
-- c. die Eignungsabklärung erfolgreich absolvieren.
+<sup>4</sup> Die Bewerberinnen und Bewerber müssen ausserdem
 
-<sup>4</sup> Die Eignungsabklärung gemäss Abs. 3 lit. c erfolgt durch die Studiengangleitung auf der Grundlage des Bewerbungsdossiers und eines standardisierten Interviews.
+- a. in der Lage sein, dem Unterricht in deutscher und englischer Sprache zu folgen,
+- b. die Eignungsabklärung erfolgreich absolvieren.
 
-###### § 8[^4]
+<sup>5</sup> Die Eignungsabklärung gemäss Abs. 4 lit. b erfolgt durch die Studiengangleitung auf der Grundlage des Bewerbungsdossiers und eines standardisierten Interviews.
+
+###### § 8[^6] Endgültige Abweisung an einer anderen Hochschule
+
+Personen, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden, wird die Zulassung zum Studium verweigert. Die Entscheidung liegt bei der Studienleitung.
 
 # C. Module
 
-###### § 9[^5] Durchführung
+###### § 9[^7] Durchführung
 
 <sup>1</sup> Module werden in der Regel einmal jährlich angeboten.
 
-<sup>2</sup> Es besteht kein Anspruch auf einen Platz in einem bestimmten Modul.
+<sup>2</sup> Es besteht kein Anspruch auf einen Platz in einem bestimmten Wahlpflichtmodul.[^5]
 
 ###### § 10 Modulsprachen
 
@@ -118,7 +121,7 @@ Ein Modul ist bestanden, wenn
 
 Das Masterstudium wird mit dem Titel «Master of Science ZFH in Banking and Finance» abgeschlossen.
 
-###### § 17[^5] Abschluss des Studiums
+###### § 17[^7] Abschluss des Studiums
 
 Der Mastertitel wird vergeben, wenn
 
@@ -143,16 +146,35 @@ Diese Studienordnung ersetzt die Studienordnung für den Masterstudiengang Banki
 
 <sup>2</sup> Die Bewertung und Gewichtung von bereits abgeschlossenen Modulen ändert sich dadurch nicht. Die Studiengangleitung regelt die Berücksichtigung von bereits erbrachten Leistungsnachweisen aus noch nicht abgeschlossenen Modulen bei Bedarf durch individuelle Transferregelungen.
 
-# H. Übergangsbestimmung vom 7. April 2016[^6]
+# H. Übergangsbestimmung vom 7. April 2016[^8]
 
-###### § 21[^6] Übergangsbestimmung
+###### § 21[^8] Übergangsbestimmung
 
 Studierende, die ihr Studium vor dem Herbstsemester 2016/ 2017 aufgenommen haben, schliessen dieses nach der vor der Änderung vom 7. April 2016 geltenden Regelung ab.
 
-[^1]: OS 67,
-[^2]: ; Begründung siehe ABl 2011, 3463. Vom Fachhochschulrat genehmigt am 8. November 2011.
+# Anhang[^6] zur Studienordnung für den Masterstudiengang Banking and Finance an der Zürcher Hochschule für Angewandte Wissenschaften
+
+Der Anhang zur Studienordnung für den Masterstudiengang Banking and Finance an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+
+Zürcher Hochschule für Angewandte Wissenschaften
+
+Ressort Lehre
+
+Gertrudstrasse 15
+
+Postfach
+
+8400 Winterthur
+
+bezogen oder unter (
+
+www.zhaw.ch ) eingesehen werden.
+
+[^1]: OS 67, 2; Begründung siehe ABl 2011, 3463. Vom Fachhochschulrat genehmigt am 8. November 2011.
+[^2]: Inkrafttreten: 1. Februar 2012.
 [^3]: LS 414.252.3.
 [^4]: Aufgehoben durch B vom 7. April 2016 (OS 71, 237; ABl 2016-04-29). In Kraft seit 1. August 2016.
-[^5]: Fassung gemäss B vom 7. April 2016 (OS 71, 237; ABl 2016-04-29). In Kraft seit 1. August 2016.
-[^6]: Eingefügt durch B vom 7. April 2016 (OS 71, 237; ABl 2016-04-29). In Kraft seit 1. August 2016.
-[^7]: Inkrafttreten: 1. Februar 2012.
+[^5]: Fassung gemäss B vom 3. November 2016 (OS 72, 117;) ABl 2017-01-13. In Kraft seit 1. April 2017.
+[^6]: Eingefügt durch B vom 3. November 2016 (OS 72, 117; ABl 2017-01-13). In Kraft seit 1. April 2017.
+[^7]: Fassung gemäss B vom 7. April 2016 (OS 71, 237; ABl 2016-04-29). In Kraft seit 1. August 2016.
+[^8]: Eingefügt durch B vom 7. April 2016 (OS 71, 237; ABl 2016-04-29). In Kraft seit 1. August 2016.
