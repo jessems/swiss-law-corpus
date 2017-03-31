@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.3"
 title: "Verordnung über die Begriffe und Messweisen im Bauwesen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/132990/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/132996/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23693"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Begriffe und Messweisen im Bauwesen (BMBV)
-vom 25.05.2011 (Stand 01.01.2012)
+vom 25.05.2011 (Stand 01.04.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 1 und 2 der interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe vom 22. September 2005 (IVHB 1)) und Artikel 144
@@ -378,26 +378,31 @@ Beschluss
 25.05.2011
 26.10.2011
 26.10.2011
+08.02.2017
 
 Inkrafttreten
 01.08.2011
 01.01.2012
 01.01.2012
+01.04.2017
 
 Element
 Erlass
 Art. 34 Abs. 2
 Art. 34 Abs. 4
+Anhang 1
 
 Änderung
 Erstfassung
 geändert
 eingefügt
+Inhalt geändert
 
 BAG-Fundstelle
 11-55
 11-126
 11-126
+17-006
 
 721.3
 
@@ -408,30 +413,35 @@ Element
 Erlass
 Art. 34 Abs. 2
 Art. 34 Abs. 4
+Anhang 1
 
 Beschluss
 25.05.2011
 26.10.2011
 26.10.2011
+08.02.2017
 
 Inkrafttreten
 01.08.2011
 01.01.2012
 01.01.2012
+01.04.2017
 
 Änderung
 Erstfassung
 geändert
 eingefügt
+Inhalt geändert
 
 BAG-Fundstelle
 11-55
 11-126
 11-126
+17-006
 
 1
 Anhang 1: Skizzen zu den Begriffen und Messweisen
-(Stand 01.08.2011)
+(Stand 01.04.2017)
 
 Zu Artikel 2 bis 6: Gebäude
 
@@ -483,7 +493,13 @@ Figur 4.1.a Gesamthöhe
 
 6
 
+13
+
 Figur 4.1.b Gesamthöhe
+
+Figur 4.1.b Gesamthöhe
+
+Figur 4.2.a Fassadenhöhe
 
 Figur 4.2.a Fassadenhöhe
 
@@ -547,7 +563,10 @@ Figur 7.1 Anrechenbare Grundstücksfläche
 
 14
 
-Figur 7.2 Geschossflächenziffer
+Figur
+Figur 7.2
+7.2 Geschossflächenziffer
+Geschossflächenziffer
 
 721.3-A1
 
