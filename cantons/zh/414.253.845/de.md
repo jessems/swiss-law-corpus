@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.845"
 title: "Studienordnung für den Masterstudiengang Management and Law an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/134074/de"
+version: "2017-04-01"
+source: "https://www.lexfind.ch/tolv/134076/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23965"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ dium angeboten werden.
 während sechs Jahren ab dem Semester ihres Erwerbs angerechnet. von Credits
 Die Studiengangleitung entscheidet über Ausnahmen.
 
-1. 4. 14 - 84
+1. 4. 17 - 96
 
 1
 
@@ -79,6 +79,14 @@ d. Motivation zum Studium.
 eines strukturierten Interviews geführt.
 4 Einzelheiten zur Eignungsabklärung sind im Anhang geregelt.
 
+Endgültige
+Abweisung an
+einer anderen
+Hochschule
+
+§ 6 a.4 Personen, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden,
+wird die Zulassung zum Studium verweigert. Die Entscheidung liegt
+bei der Studienleitung.
 2
 
 Masterstudiengang Management and Law – ZHAW
@@ -118,7 +126,7 @@ weise oder Module, die mit Noten zwischen 3,5 und 3,99 bewertet wurden, eine Nac
 Zeitpunkt der Nachbesserung.
 4 Eine erfolgreiche Nachbesserung wird mit der Note 4,0 bewertet.
 
-1. 4. 14 - 84
+1. 4. 17 - 96
 
 3
 
@@ -161,6 +169,8 @@ sämtlicher Modulnoten. Die Modulnoten werden nach Credits gewichtet.
 OS 69, 46; Begründung siehe ABl 2013-12-20. Vom Fachhochschulrat genehmigt am 10. Dezember 2013.
 2 Inkrafttreten: 1. März 2014.
 3 LS 414.252.3.
+4 Eingefügt durch B vom 3. November 2016 (OS 72, 120; ABl 2017-01-13). In
+Kraft seit 1. April 2017.
 
 4
 
@@ -181,6 +191,6 @@ Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 4. 14 - 84
+1. 4. 17 - 96
 
 5
