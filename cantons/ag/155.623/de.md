@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.623"
 title: "Reglement der Justizleitung über die Archivierung der Akten der Gerichte und der Schlichtungsbehörden des Kantons Aargau"
 lang: "de"
-version: "2016-05-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.623/versions/2232/show_as_json"
+version: "2017-04-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.623/versions/2396/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1619"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>der Justizleitung über die Archivierung der Akten der Gerichte und der Schlichtungsbehörden des Kantons Aargau
 
-Vom 21.12.2012 (Stand 01.05.2016)
+Vom 21.12.2012 (Stand 01.04.2017)
 
 Die Justizleitung des Kantons Aargau,
 
@@ -176,6 +176,8 @@ beschliesst:
 
 <sup>3</sup> Im Kindes- und Erwachsenenschutzrecht werden Gesuche um Akteneinsicht ausschliesslich durch die zuständige Familiengerichtspräsidentin beziehungsweise den zuständigen Familiengerichtspräsidenten bewilligt, auch für die Einsicht in Akten, die bei den früheren Vormundschaftsbehörden (den Gemeinden) lagern. \*
 
+<sup>4</sup> Die zuständigen Organe der Gemeinden werden zur vereinfachten Akteneinsicht in die bei den Gemeinden lagernden Akten der früheren Vormundschaftsbehörden im Rahmen der Anwendung des Bundesgesetzes über die Aufarbeitung der fürsorgerischen Zwangsmassnahmen und Fremdplatzierungen vor 1981 (AFZFG, insbesondere Art. 11) ermächtigt. Sie können in Zweifelsfällen die Bewilligung der zuständigen Familiengerichtspräsidentin oder des zuständigen Familiengerichtspräsidenten vorbehalten. \*
+
 # 6. Archivbereinigung, Ablieferung an das Staatsarchiv und Vernichtung
 
 ###### § 22 Aufbewahrungsdauer
@@ -286,6 +288,7 @@ Urs Hodel
 | 25.11.2013 | 25.11.2013 | § 22 Abs. 3, lit. a) | geändert | 2013/7-34 |
 | 25.11.2013 | 25.11.2013 | § 22 Abs. 3, lit. e) | eingefügt | 2013/7-34 |
 | 19.02.2016 | 01.05.2016 | § 21 Abs. 2 | geändert | 2016/2-14 |
+| 16.01.2017 | 01.04.2017 | § 21 Abs. 4 | eingefügt | 2017/1-11 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -308,6 +311,7 @@ Urs Hodel
 | § 21 Abs. 2 | 25.11.2013 | 25.11.2013 | geändert | 2013/7-34 |
 | § 21 Abs. 2 | 19.02.2016 | 01.05.2016 | geändert | 2016/2-14 |
 | § 21 Abs. 3 | 25.11.2013 | 25.11.2013 | eingefügt | 2013/7-34 |
+| § 21 Abs. 4 | 16.01.2017 | 01.04.2017 | eingefügt | 2017/1-11 |
 | § 22 Abs. 1 | 25.11.2013 | 25.11.2013 | geändert | 2013/7-34 |
 | § 22 Abs. 2, lit. b) | 25.11.2013 | 25.11.2013 | geändert | 2013/7-34 |
 | § 22 Abs. 2, lit. t) | 25.11.2013 | 25.11.2013 | geändert | 2013/7-34 |
