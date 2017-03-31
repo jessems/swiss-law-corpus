@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/648"
 title: "Verordnung der Eidgenössischen Finanzmarktaufsicht vom 30. August 2012 über die Insolvenz von Banken und Wertpapierhäusern (Bankeninsolvenzverordnung-FINMA, BIV-FINMA)"
 short: "BIV-FINMA"
 lang: "de"
-version: "2016-09-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20160906/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20160906-de-pdf-a.pdf"
+version: "2017-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20170401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20170401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 der Eidgenössischen Finanzmarktaufsicht
 über die Insolvenz von Banken und Effektenhändlern
 (Bankeninsolvenzverordnung-FINMA, BIV-FINMA)
-vom 30. August 2012 (Stand am 6. September 2016)
+vom 30. August 2012 (Stand am 1. April 2017)
 
 Die Eidgenössische Finanzmarktaufsicht (FINMA),
 gestützt auf die Artikel 28 Absatz 2 und 34 Absatz 3 des Bankengesetzes
@@ -1293,7 +1293,7 @@ Aufgehoben
 Art. 54
 
 Verbindlichkeit von Weisungen an eine zentrale Gegenpartei,
-einen Zentralverwahrer oder ein Zahlungssystemsystem
+einen Zentralverwahrer oder ein Zahlungssystem
 
 1 Massnahmen, welche die rechtliche Verbindlichkeit einer Weisung im Sinne von
 
@@ -1325,8 +1325,125 @@ Verrechnungs- und Netting-Bestimmungen sowie Ausfallvereinbarungen
 von zentralen Gegenparteien, Zentralverwahrern und Zahlungssystemen
 nach Artikel 89 Absatz 1 FinfraG27.
 
-5. Kapitel: …
-Art. 56 und 5728
+5. Kapitel: Aufschub der Beendigung von Verträgen28
+Art. 5629
+
+Verträge
+
+1 Die Pflicht nach Artikel 12 Absatz 2bis der Bankenverordnung vom 30. April
+
+201430 (BankV) gilt für:
+a.
+
+25
+26
+27
+28
+29
+30
+
+20
+
+Verträge über den Kauf, den Verkauf, die Leihe oder Pensionsgeschäfte in
+Bezug auf Wertpapiere, Wertrechte oder Bucheffekten und entsprechende
+Geschäfte bezüglich diese beinhaltenden Indizes sowie Optionen in Bezug
+auf solche Basiswerte;
+Fassung gemäss Anhang 2 Ziff. II 1 der Finanzmarktinfrastrukturverordnung-FINMA
+vom 3. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5509).
+SR 958.1
+SR 958.1
+Fassung gemäss Ziff. I der V der FINMA vom 9. März 2017, in Kraft seit 1. April 2017
+(AS 2017 1675).
+Fassung gemäss Ziff. I der V der FINMA vom 9. März 2017, in Kraft seit 1. April 2017
+(AS 2017 1675).
+SR 952.02
+
+Bankeninsolvenzverordnung-FINMA
+
+952.05
+
+b.
+
+Verträge über den Kauf und Verkauf mit künftiger Lieferung, die Leihe oder
+Pensionsgeschäfte in Bezug auf Waren und entsprechende Geschäfte bezüglich diese beinhaltenden Indizes, sowie Optionen in Bezug auf solche Basiswerte;
+
+c.
+
+Verträge in Bezug auf den Kauf, Verkauf oder Transfer von Waren, Dienstleistungen, Rechten oder Zinsen zu einem im Voraus bestimmten Preis und
+einem künftigen Datum (Terminkontrakte);
+
+d.
+
+Verträge über Swap-Geschäfte bezüglich Zinsen, Devisen, Währungen, Waren sowie Wertpapieren, Wertrechten, Bucheffekten, Wetter, Emissionen
+oder Inflation und entsprechende Geschäfte bezüglich diese beinhaltender
+Indizes, einschliesslich Kreditderivate und Zinsoptionen;
+
+e.
+
+Kreditvereinbarungen im Interbankenverhältnis;
+
+f.
+
+alle anderen Verträge mit gleicher Wirkung wie diejenigen nach Buchstaben
+a–e;
+
+g.
+
+Verträge nach Buchstaben a–f in Form von Rahmenvereinbarungen (Master
+Agreements);
+
+h.
+
+Verträge ausländischer Gruppengesellschaften nach Buchstaben a–g, sofern
+eine Bank oder ein Effektenhändler mit Sitz in der Schweiz die Erfüllung sicherstellt.
+
+2 Die Pflicht nach Artikel 12 Absatz 2bis BankV gilt nicht für:
+
+a.
+
+Verträge, welche die Beendigung oder die Ausübung von Rechten nach Artikel 30a Absatz 1 BankG weder direkt noch indirekt durch eine Massnahme
+der FINMA nach dem elften Abschnitt BankG begründen;
+
+b.
+
+Verträge, welche direkt oder indirekt über eine Finanzmarktinfrastruktur oder ein organisiertes Handelssystem abgeschlossen oder abgerechnet werden;
+
+c.
+
+Verträge, bei denen eine Zentralbank Gegenpartei ist;
+
+d.
+
+Verträge von Gruppengesellschaften, die nicht im Finanzbereich tätig sind;
+
+e.
+
+Verträge mit Gegenparteien, die keine Unternehmen im Sinne von Artikel 77 der Finanzmarktinfrastrukturverordnung vom 25. November 201531
+sind;
+
+f.
+
+Verträge betreffend die Platzierung von Finanzinstrumenten im Markt;
+
+g.
+
+Änderungen bestehender Verträge, die aufgrund der Vertragsbedingungen
+ohne weiteres Zutun der Parteien erfolgen.
+
+Art. 5732
+
+31
+32
+
+SR 958.11
+Aufgehoben durch Anhang 2 Ziff. II 1 der Finanzmarktinfrastrukturverordnung-FINMA
+vom 3. Dez. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5509).
+
+21
+
+952.05
+
+Banken und Sparkassen
 
 6. Kapitel: Abschluss des Verfahrens
 Art. 58
@@ -1337,24 +1454,6 @@ Schlussbericht
 
 beauftragte berichtet der FINMA summarisch über den Verlauf des Konkurs- oder
 des Sanierungsverfahrens.
-25
-26
-27
-28
-
-20
-
-Fassung gemäss Anhang 2 Ziff. II 1 der Finanzmarktinfrastrukturverordnung-FINMA
-vom 3. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5509).
-SR 958.1
-SR 958.1
-Aufgehoben durch Anhang 2 Ziff. II 1 der Finanzmarktinfrastrukturverordnung-FINMA
-vom 3. Dez. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5509).
-
-Bankeninsolvenzverordnung-FINMA
-
-952.05
-
 2 Der Schlussbericht des Konkursliquidators oder der Konkursliquidatorin enthält
 
 zudem:
@@ -1365,7 +1464,7 @@ Ausführungen über die Erledigung sämtlicher die Feststellung der Aktivund Pas
 b.
 
 Angaben über den Stand der an Gläubiger und Gläubigerinnen abgetretenen
-Rechtsansprüche nach Artikel 260 SchKG29; sowie
+Rechtsansprüche nach Artikel 260 SchKG33; sowie
 
 c.
 
@@ -1394,8 +1493,8 @@ Art. 60
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Bankenkonkursverordnung-FINMA vom 30. Juni 200530 wird aufgehoben.
-2 …31
+1 Die Bankenkonkursverordnung-FINMA vom 30. Juni 200534 wird aufgehoben.
+2 …35
 
 Art. 61
 
@@ -1403,24 +1502,58 @@ Art. 61
 
 Für Verfahren, die bei Inkrafttreten dieser Verordnung rechtshängig sind, gelten die
 Vorschriften dieser Verordnung.
+33
+34
+35
+
+22
+
+SR 281.1
+[AS 2005 3539, 2008 5613 Ziff. I 3, 2009 1769]
+Die Änderung kann unter AS 2012 5573 konsultiert werden.
+
+Bankeninsolvenzverordnung-FINMA
+
+Art. 61a36
+
+952.05
+
+Übergangsbestimmungen zur Änderung vom 9. März 2017
+
+1 Die Pflichten nach Artikel 12 Absatz 2bis BankV37 i.V.m. Artikel 56 sind einzuhal-
+
+ten:
+a.
+
+nach Ablauf von zwölf Monaten nach Inkrafttreten dieser Änderung, wenn
+es um den Abschluss oder die Änderung von Verträgen mit Banken und Effektenhändlern geht oder mit Gegenparteien, die als solche gelten würden,
+wenn sie ihren Sitz in der Schweiz hätten;
+
+b.
+
+nach Ablauf von 18 Monaten nach Inkrafttreten dieser Änderung, wenn es
+um den Abschluss oder die Änderung von Verträgen mit anderen Gegenparteien geht.
+
+2 Die FINMA kann einzelnen Instituten in begründeten Fällen längere Umsetzungs-
+
+fristen gewähren.
 Art. 62
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. November 2012 in Kraft.
 
-29
-30
-31
+36
+37
 
-SR 281.1
-[AS 2005 3539, 2008 5613 Ziff. I 3, 2009 1769]
-Die Änderung kann unter AS 2012 5573 konsultiert werden.
+Eingefügt durch Ziff. I der V der FINMA vom 9. März 2017, in Kraft seit 1. April 2017
+(AS 2017 1675).
+SR 952.02
 
-21
+23
 
 952.05
 
-22
+24
 
 Banken und Sparkassen
