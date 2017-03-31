@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "152"
 title: "Verordnung über die Gemeindeaufsicht"
 lang: "de"
-version: "2014-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/152/versions/2273/show_as_json"
+version: "2017-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/152/versions/3027/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11870"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Gemeindeaufsicht
 
-vom 07.04.2014 (Stand 01.07.2014)
+vom 07.04.2014 (Stand 01.04.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### § 1 Allgemeine Aufsicht
 
-<sup>1</sup> Die Dienststelle Gemeinden, Handelsregister und Staatsarchiv übt die allgemeine Aufsicht gemäss § 102 Absatz 1 des Gemeindegesetzes vom 4. Mai 2004[^3] aus.
+<sup>1</sup> Das Departementssekretariat des Justiz- und Sicherheitsdepartementes übt als Dienststelle die allgemeine Aufsicht gemäss § 102 Absatz 1 des Gemeindegesetzes vom 4. Mai 2004[^3] aus. \*
 
 ###### § 2 Finanzaufsicht
 
@@ -35,17 +35,21 @@ beschliesst:
 
 ###### § 3 Vereidigungen
 
-<sup>1</sup> Die Dienststelle Gemeinden, Handelsregister und Staatsarchiv nimmt die Vereidigungen der neugewählten Mitglieder des Gemeinderates gemäss § 35 Absatz 2 des Gemeindegesetzes vor.
+<sup>1</sup> Die vom Departementssekretariat des Justiz- und Sicherheitsdepartementes bezeichnete Person nimmt die Vereidigungen der neugewählten Mitglieder des Gemeinderates gemäss § 35 Absatz 2 des Gemeindegesetzes vor. \*
 
 <sup>2</sup> Die Behördenmitglieder können zu gemeinsamen Vereidigungen aufgeboten werden.
 
 ###### § 4 Beschlussunfähigkeit von Gemeindeorganen
 
-<sup>1</sup> Die Dienststelle Gemeinden, Handelsregister und Staatsarchiv legt das weitere Vorgehen fest, wenn ein Gemeindeorgan wegen Ausstands oder aus anderen Gründen beschlussunfähig ist.
+<sup>1</sup> Das Departementssekretariat des Justiz- und Sicherheitsdepartementes legt das weitere Vorgehen fest, wenn ein Gemeindeorgan wegen Ausstands oder aus anderen Gründen beschlussunfähig ist. \*
 
-<sup>2</sup> Ist der Gemeinderat beschlussunfähig, kann diese Dienststelle den Gemeinderat einer anderen Gemeinde, sofern dieser zustimmt, einsetzen, namentlich bei der Erteilung von Bewilligungen.
+<sup>2</sup> Ist der Gemeinderat beschlussunfähig, kann das Departementssekretariat des Justiz- und Sicherheitsdepartementes den Gemeinderat einer anderen Gemeinde, sofern dieser zustimmt, einsetzen, namentlich bei der Erteilung von Bewilligungen. \*
 
 <sup>3</sup> In Fällen, in denen der Ausstand streitig ist, gilt § 16 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^4].
+
+###### § 4a \* Erstreckung von Fristen bei Gemeindeinitiativen
+
+<sup>1</sup> Das Departementssekretariat des Justiz- und Sicherheitsdepartementes erstreckt auf Gesuch des Gemeinderates die Fristen zur Behandlung von Gemeindeinitiativen.
 
 # 2 Umfang der Aufsicht
 
@@ -105,16 +109,26 @@ G 2014 181
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 07.04.2014 | 01.07.2014 | Erstfassung | G 2014 181 |
+| § 1 Abs. 1 | 14.03.2017 | 01.04.2017 | geändert | G 2017-049 |
+| § 3 Abs. 1 | 14.03.2017 | 01.04.2017 | geändert | G 2017-049 |
+| § 4 Abs. 1 | 14.03.2017 | 01.04.2017 | geändert | G 2017-049 |
+| § 4 Abs. 2 | 14.03.2017 | 01.04.2017 | geändert | G 2017-049 |
+| § 4a | 14.03.2017 | 01.04.2017 | eingefügt | G 2017-049 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 07.04.2014 | 01.07.2014 | Erlass | Erstfassung | G 2014 181 |
+| 14.03.2017 | 01.04.2017 | § 1 Abs. 1 | geändert | G 2017-049 |
+| 14.03.2017 | 01.04.2017 | § 3 Abs. 1 | geändert | G 2017-049 |
+| 14.03.2017 | 01.04.2017 | § 4 Abs. 1 | geändert | G 2017-049 |
+| 14.03.2017 | 01.04.2017 | § 4 Abs. 2 | geändert | G 2017-049 |
+| 14.03.2017 | 01.04.2017 | § 4a | eingefügt | G 2017-049 |
 
 [^1]: SRL Nr. 150
 [^2]: SRL Nr. 170 (G 2014 53)
-[^3]: SRL Nr. 150. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^3]: SRL Nr. 150
 [^4]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^5]: V VIII 463 (SRL Nr. 632)
 [^6]: Die Erlassänderungen, die der Regierungsrat am 7. April 2014 zusammen mit der Verordnung über die Gemeindeaufsicht beschlossen hat, bilden gemäss § 10 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 26. April 2014 in der Gesetzessammlung veröffentlicht wurde (G 2014 185). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
