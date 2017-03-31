@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "202"
 title: "Verordnung über die Stiftungsaufsicht"
 lang: "de"
-version: "2014-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/202/versions/2291/show_as_json"
+version: "2017-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/202/versions/3029/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10570"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Stiftungsaufsicht
 
-vom 25.09.2001 (Stand 01.01.2014)
+vom 25.09.2001 (Stand 01.04.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -35,17 +35,17 @@ beschliesst:
 
 ###### § 2 Aufsichtsübernahme
 
-<sup>1</sup> Der Stiftungsrat meldet die Stiftung bei der Dienststelle Gemeinden, Handelsregister und Staatsarchiv[^3] zur Eintragung an. Er legt die Stiftungsurkunde sowie Statuten und Reglemente in doppelter Ausführung bei.
+<sup>1</sup> Der Stiftungsrat meldet die Stiftung bei der Dienststelle Handelsregister und Staatsarchiv zur Eintragung an. Er legt die Stiftungsurkunde sowie Statuten und Reglemente in doppelter Ausführung bei. \*
 
-<sup>2</sup> Die Dienststelle Gemeinden, Handelsregister und Staatsarchiv leitet einen Satz der Stiftungsunterlagen an die von ihr als zuständig erachtete Aufsichtsbehörde weiter. Die Behörde bestätigt die Aufsichtsübernahme schriftlich.
+<sup>2</sup> Die Dienststelle Handelsregister und Staatsarchiv leitet einen Satz der Stiftungsunterlagen an die von ihr als zuständig erachtete Aufsichtsbehörde weiter. Die Behörde bestätigt die Aufsichtsübernahme schriftlich. \*
 
-<sup>3</sup> Bestehen Zweifel über die zuständige Aufsichtsbehörde, nimmt die Dienststelle Gemeinden, Handelsregister und Staatsarchiv Rücksprache mit der ZBSA. Können die Zweifel nicht ausgeräumt werden oder lehnt die als zuständig erachtete Aufsichtsbehörde die Aufsichtsübernahme ab, unterbreitet die Dienststelle Gemeinden, Handelsregister und Staatsarchiv die Angelegenheit dem Kantonsgericht[^4] zum Entscheid. \*
+<sup>3</sup> Bestehen Zweifel über die zuständige Aufsichtsbehörde, nimmt die Dienststelle Rücksprache mit der ZBSA. Können die Zweifel nicht ausgeräumt werden oder lehnt die als zuständig erachtete Aufsichtsbehörde die Aufsichtsübernahme ab, unterbreitet die Dienststelle die Angelegenheit dem Kantonsgericht[^3] zum Entscheid. \*
 
 ###### § 3 Aufgaben der Aufsichtsbehörde
 
 <sup>1</sup> Die Aufsichtsbehörde prüft
 
-- a. die Organisation (Art. 83 ZGB[^5]),
+- a. die Organisation (Art. 83 ZGB[^4]),
 - b. die Vermögensverwendung (Art. 84 Abs. 2 und 84a ZGB),
 - c. die Anlage des Stiftungsvermögens nach den Grundsätzen einer soliden Kapitalanlage, namentlich der Sicherheit, der Rendite, des Risikoausgleichs und der Liquidität,
 - d. die Übereinstimmung der vom Stiftungsrat erlassenen Statuten und Reglemente mit der Stiftungsurkunde,
@@ -64,7 +64,7 @@ beschliesst:
 - e. Stiftungsorgane ermahnen, verwarnen oder abberufen,
 - f. eine kommissarische Verwaltung einsetzen,
 - g. die Anordnung einer Verwaltungsbeistandschaft (Art. 393 Ziff. 4 ZGB) beantragen,
-- h. Vollstreckungsmassnahmen nach § 211 ff. des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^6] verfügen.
+- h. Vollstreckungsmassnahmen nach § 211 ff. des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^5] verfügen.
 
 <sup>2</sup> Die Aufsichtsbehörde kann von sich aus oder auf Anzeige Dritter jederzeit vom Stiftungsrat Auskunft und die Herausgabe sachdienlicher Unterlagen verlangen.
 
@@ -112,7 +112,7 @@ beschliesst:
 
 <sup>2</sup> Der Gemeinderat nimmt als Aufsichtsbehörde das Gesuch entgegen und unterbreitet es der ZBSA mit einem Antrag zum Entscheid.
 
-<sup>3</sup> Der Entscheid wird dem Stiftungsrat, der Dienststelle Gemeinden, Handelsregister und Staatsarchiv und dem Gemeinderat zugestellt.
+<sup>3</sup> Der Entscheid wird dem Stiftungsrat, der Dienststelle Handelsregister und Staatsarchiv und dem Gemeinderat zugestellt. \*
 
 # 5 Gebühren
 
@@ -128,7 +128,7 @@ beschliesst:
 
 ###### § 12 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über die Aufsicht über die Stiftungen vom 19. November 1973[^7] wird aufgehoben.
+<sup>1</sup> Die Verordnung über die Aufsicht über die Stiftungen vom 19. November 1973[^6] wird aufgehoben.
 
 ###### § 13 Rechnungsablage für das Jahr 2001
 
@@ -151,13 +151,17 @@ G 2001 441
 |---|---|---|---|---|
 | Erlass | 25.09.2001 | 01.01.2002 | Erstfassung | G 2001 441 |
 | § 1 | 29.11.2005 | 01.01.2006 | geändert | G 2005 404 |
+| § 2 Abs. 1 | 14.03.2017 | 01.04.2017 | geändert | G 2017-049 |
+| § 2 Abs. 2 | 14.03.2017 | 01.04.2017 | geändert | G 2017-049 |
 | § 2 Abs. 3 | 29.11.2005 | 01.01.2006 | geändert | G 2005 404 |
+| § 2 Abs. 3 | 14.03.2017 | 01.04.2017 | geändert | G 2017-049 |
 | § 3 Abs. 1, e. | 29.11.2005 | 01.01.2006 | geändert | G 2005 404 |
 | § 5 | 29.11.2005 | 01.01.2006 | aufgehoben | G 2005 404 |
 | § 6 Abs. 1 | 29.11.2005 | 01.01.2006 | geändert | G 2005 404 |
 | § 6 Abs. 2 | 29.11.2005 | 01.01.2006 | geändert | G 2005 404 |
 | § 9 | 29.11.2005 | 01.01.2006 | geändert | G 2005 404 |
 | § 10 | 29.11.2005 | 01.01.2006 | geändert | G 2005 404 |
+| § 10 Abs. 3 | 14.03.2017 | 01.04.2017 | geändert | G 2017-049 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -172,11 +176,14 @@ G 2001 441
 | 29.11.2005 | 01.01.2006 | § 6 Abs. 2 | geändert | G 2005 404 |
 | 29.11.2005 | 01.01.2006 | § 9 | geändert | G 2005 404 |
 | 29.11.2005 | 01.01.2006 | § 10 | geändert | G 2005 404 |
+| 14.03.2017 | 01.04.2017 | § 2 Abs. 1 | geändert | G 2017-049 |
+| 14.03.2017 | 01.04.2017 | § 2 Abs. 2 | geändert | G 2017-049 |
+| 14.03.2017 | 01.04.2017 | § 2 Abs. 3 | geändert | G 2017-049 |
+| 14.03.2017 | 01.04.2017 | § 10 Abs. 3 | geändert | G 2017-049 |
 
 [^1]: SRL Nr. 200
 [^2]: SRL Nr. 200a
-[^3]: Gemäss Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286), wurde in den §§ 2 und 10 die Bezeichnung «Handelsregisteramt» durch «Dienststelle Gemeinden, Handelsregister und Staatsarchiv» ersetzt.
-[^4]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
-[^5]: SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^6]: SRL Nr. 40
-[^7]: V XVIII 738 (SRL Nr. 202)
+[^3]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
+[^4]: SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^5]: SRL Nr. 40
+[^6]: V XVIII 738 (SRL Nr. 202)
