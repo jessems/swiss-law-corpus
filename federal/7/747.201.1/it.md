@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/337_337_337"
 title: "Ordinanza dell'8 novembre 1978 sulla navigazione nelle acque svizzere (Ordinanza sulla navigazione interna, ONI)"
 short: "ONI"
 lang: "it"
-version: "2017-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/337_337_337/20170401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-337_337_337-20170401-it-pdf-a.pdf"
+version: "2017-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/337_337_337/20170404/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-337_337_337-20170404-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla navigazione nelle acque svizzere
 747.201.1
 
 (Ordinanza sulla navigazione interna, ONI)1
-dell’8 novembre 1978 (Stato 1° aprile 2017)
+dell’8 novembre 1978 (Stato 4 aprile 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 24b capoversi 5 e 6 e l’articolo 56 della legge federale
@@ -4712,24 +4712,23 @@ d’approdo e di partenza alle banchine.
 prodotto dal natante stesso, ad eccezione delle imbarcazioni sportive e da diporto,
 non deve superare 72 dB (A) all’altezza della testa del timoniere.
 
-417 Impianto a gas liquefatto288
+417 Impianti per gas liquefatto 288
 Art. 129289
 
-Impianti per gas liquido
+Impianti per gas liquefatto
 
-1 Gli impianti e le installazioni per il deposito e l’utilizzazione di gas liquido (im-
+1 Gli impianti e le installazioni per il deposito e l’utilizzazione di gas liquefatto
 
-pianti per gas liquido) a bordo di natanti devono essere costruiti, esercitati e sottoposti a manutenzione in modo da evitare qualsiasi incendio, esplosione, ritorno di
-fiamma e intossicazione e da limitare i danni in caso di guasto.
-2 Gli impianti per gas liquido devono essere protetti dai danneggiamenti meccanici e
+(impianti per gas liquefatto) a bordo di natanti devono essere costruiti, esercitati e
+sottoposti a manutenzione in modo da evitare qualsiasi incendio, esplosione, ritorno
+di fiamma e intossicazione e da limitare i danni in caso di guasto.
+2 Gli impianti per gas liquefatto devono essere protetti dai danneggiamenti meccanici
+e dagli effetti di incendi.
+3 Le aree in cui sono ubicati impianti per gas liquefatto devono essere sufficiente-
 
-dagli effetti di incendi.
-3 Le aree in cui sono ubicati impianti per gas liquido devono essere sufficientemente
-
-ventilate. Lo scarico dei gas e dell’aria deve avvenire senza pericolo. I recipienti del
-gas devono trovarsi al di sopra della linea di galleggiamento ed essere fabbricati in
-modo che, in condizioni normali di assetto e di sbandamento, lo scarico del gas
-fuoriuscente avvenga senza pericolo.
+mente ventilate. Lo scarico dei gas e dell’aria deve avvenire senza pericolo. I recipienti del gas devono trovarsi al di sopra della linea di galleggiamento ed essere
+fabbricati in modo che, in condizioni normali di assetto e di sbandamento, lo scarico
+del gas fuoriuscente avvenga senza pericolo.
 284
 285
 286
@@ -4750,22 +4749,20 @@ Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 Nuovo testo giusta il n. I dell’O del 14 ott. 2015, in vigore dal 15 feb. 2016
 (RU 2015 4351).
 Nuovo testo giusta il n. II 2 dell’O del 22 feb. 2017, in vigore dal 1° apr. 2017
-(RU 2017 1657).
+(RU 2017 1657). Correzione del 4 apr. 2017 (RU 2017 2291).
 
 O sulla navigazione interna
 
 747.201.1
 
-4 Gli impianti per gas liquido devono essere controllati prima della messa in servizio,
+4 Gli impianti per gas liquefatto devono essere controllati prima della messa in servi-
 
-dopo lavori di manutenzione e modifiche, nonché periodicamente, in particolare per
-quanto concerne la tenuta.
-5 Gli
+zio, dopo lavori di manutenzione e modifiche, nonché periodicamente, in particolare
+per quanto concerne la tenuta.
+5 Gli impianti per gas liquefatto possono essere costruiti, modificati, sottoposti a
 
-impianti per gas liquido possono essere costruiti, modificati, sottoposti a
 manutenzione e controllati solo da persone che possono dimostrare di possedere
 sufficienti conoscenze in materia.
-
 6 L’emanazione di direttive in merito alla presente disposizione è retta dall’arti-
 
 colo 32c capoverso 6 dell’ordinanza del 19 dicembre 1983290 sulla prevenzione degli
@@ -10308,10 +10305,9 @@ Manovra con virate con vento di prua e di poppa
 Accosto a una boa o a un pontile e partenza
 
 B. Programma d’esame per la licenza di condurre della categoria B
-Il programma d’esame per la licenza di condurre della categoria B è retto
-dall’articolo 43 dell’ordinanza del 14 marzo 1994464 sulla costruzione dei battelli e
-dalle pertinenti disposizioni d’esecuzione del DATEC.
-
+Il programma d’esame per la licenza di condurre della categoria B è
+retto dall’articolo 43 dell’ordinanza del 14 marzo 1994464 sulla costruzione dei battelli e dalle pertinenti disposizioni d’esecuzione del
+DATEC.
 C. Programma d’esame per la licenza di condurre della categoria C
 1
 Esame teorico
@@ -10373,26 +10369,29 @@ Meteorologia
 Trasporti e contabilità
 
 151
-152
 
 Orario
-Trasporti speciali
 
 464
 
-168
-
 RS 747.201.7
 
+168
+
 O sulla navigazione interna
+
+152
+
+Trasporti speciali
 
 2
 21
 
-747.201.1
-
 Esame pratico
 Lavoro nella timoniera
+
+747.201.1
+
 – rotta in linea retta
 – partenza da tribordo e babordo
 – approdo a tribordo e a babordo con accosto da prua (per i battelli a due eliche, anche con un solo motore)
@@ -10405,7 +10404,6 @@ Inoltre, sulle acque correnti:
 – fermarsi prua a monte
 – fermarsi prua a valle
 – accosto e partenza prua a valle
-
 22
 
 Navigazione in caso di scarsa visibilità
@@ -10445,6 +10443,12 @@ Soccorso a natanti in difficoltà
 248
 249
 
+169
+
+747.201.1
+
+Navigazione
+
 D. Programma d’esame per la licenza di condurre della categoria D
 1
 
@@ -10458,15 +10462,9 @@ Diritto della navigazione
 
 Leggi e ordinanze
 – legge federale sulla navigazione interna
-
-169
-
-747.201.1
-
-Navigazione
-
 – ordinanza sulla navigazione nelle acque svizzere (ordinanza sulla navigazione interna)
 – regolamenti e ordinanze per le acque di confine
+
 112
 
 Basi elementari della condotta dei natanti465
