@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968"
 title: "Ordinanza del 19 dicembre 1983 sulla prevenzione degli infortuni e delle malattie professionali (Ordinanza sulla prevenzione degli infortuni, OPI)"
 short: "OPI"
 lang: "it"
-version: "2017-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20170401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20170401-it-pdf-a.pdf"
+version: "2017-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20170404/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20170404-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e delle malattie professionali
 832.30
 
 (Ordinanza sulla prevenzione degli infortuni, OPI)
-del 19 dicembre 1983 (Stato 1° aprile 2017)
+del 19 dicembre 1983 (Stato 4 aprile 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale
@@ -992,35 +992,34 @@ freddo, i gas e le sostanze corrosive, devono essere controllate periodicamente
 secondo un piano prestabilito. Vanno controllate anche a seguito di eventi straordinari che potrebbero pregiudicarne la sicurezza. Il controllo deve essere documentato.
 Art. 32c61
 
-Impianti per gas liquido
+Impianti per gas liquefatto
 
-1 Gli impianti e le installazioni per il deposito e l’utilizzazione di gas liquido (im-
+1 Gli impianti e le installazioni per il deposito e l’utilizzazione di gas liquefatto
 
-pianti per gas liquido) devono essere costruiti, esercitati e sottoposti a manutenzione
-in modo da evitare qualsiasi incendio, esplosione, ritorno di fiamma e intossicazione
-e da limitare i danni in caso di guasto.
-2 Gli impianti per gas liquido devono essere protetti dai danneggiamenti meccanici e
+(impianti per gas liquefatto) devono essere costruiti, esercitati e sottoposti a manutenzione in modo da evitare qualsiasi incendio, esplosione, ritorno di fiamma e
+intossicazione e da limitare i danni in caso di guasto.
+2 Gli impianti per gas liquefatto devono essere protetti dai danneggiamenti meccani-
 
-dagli effetti di incendi.
-3 Le aree in cui sono ubicati impianti per gas liquido devono essere sufficientemente
+ci e dagli effetti di incendi.
+3 Le aree in cui sono ubicati impianti per gas liquefatto devono essere sufficiente-
 
-ventilate. Lo scarico dei gas e dell’aria deve avvenire senza pericolo.
-4 Gli impianti per gas liquido devono essere controllati prima della messa in servi-
+mente ventilate. Lo scarico dei gas e dell’aria deve avvenire senza pericolo.
+4 Gli impianti per gas liquefatto devono essere controllati prima della messa in
 
-zio, dopo lavori di manutenzione e modifiche, nonché periodicamente, in particolare
-per quanto concerne la tenuta.
-5 Gli impianti per gas liquido possono essere costruiti, modificati, sottoposti a manu-
+servizio, dopo lavori di manutenzione e modifiche, nonché periodicamente, in particolare per quanto concerne la tenuta.
+5 Gli impianti per gas liquefatto possono essere costruiti, modificati, sottoposti a
 
-tenzione e controllati solo da persone che possono dimostrare di possedere sufficienti conoscenze in materia.
+manutenzione e controllati solo da persone che possono dimostrare di possedere
+sufficienti conoscenze in materia.
 6 La commissione di coordinamento emana direttive a protezione dei lavoratori per
 
 quanto concerne la costruzione, la manipolazione e il controllo di impianti per gas
-liquido e la qualifica professionale necessaria. Inoltre, tiene conto dell’articolo 49a
-dell’ordinanza del 19 giugno 199562 concernente le esigenze tecniche per i veicoli
-stradali e dell’articolo 129 dell’ordinanza dell’8 novembre 197863 sulla navigazione
-interna. Affida l’elaborazione di queste direttive a una commissione specializzata, in
-cui sono rappresentati gli Uffici federali interessati e l’associazione «Circolo di
-lavoro GPL64».
+liquefatto e la qualifica professionale necessaria. Inoltre, tiene conto dell’articolo
+49a dell’ordinanza del 19 giugno 199562 concernente le esigenze tecniche per i
+veicoli stradali e dell’articolo 129 dell’ordinanza dell’8 novembre 197863 sulla
+navigazione interna. Affida l’elaborazione di queste direttive a una commissione
+specializzata, in cui sono rappresentati gli Uffici federali interessati e l’associazione
+«Circolo di lavoro GPL64».
 
 60
 61
@@ -1032,6 +1031,7 @@ lavoro GPL64».
 
 Introdotto dal n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1393).
 Introdotto dal n. I dell’O del 22 feb. 2017, in vigore dal 1° apr. 2017 (RU 2017 1657).
+Correzione del 4 apr. 2017 (RU 2017 2291).
 RS 741.41
 RS 747.201.1
 Gas di petrolio liquefatto
@@ -1491,10 +1491,6 @@ Dipartimento federale dell’interno (Dipartimento) può, previa consultazione
 dell’INSAI e delle organizzazioni interessate, istituire l’obbligo d’annunciare i
 lavori particolarmente pericolosi per la salute.
 
-3 LʼINSAI può, dopo aver sentito le cerchie interessate, emanare direttive sulle
-concentrazioni massime ammissibili e sui valori limite degli agenti fisici nei posti di
-lavoro.97
-
 93
 94
 95
@@ -1514,6 +1510,10 @@ Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 200
 832.30
 
 Assicurazione contro le malattie e gli infortuni
+
+3 LʼINSAI può, dopo aver sentito le cerchie interessate, emanare direttive sulle
+concentrazioni massime ammissibili e sui valori limite degli agenti fisici nei posti di
+lavoro.97
 
 Art. 5198
 
@@ -1565,12 +1565,7 @@ Art. 53100
 Competenze della commissione di coordinamento
 
 La commissione di coordinamento può in particolare:
-a.
-
 97
-
-determinare la procedura che devono seguire gli organi esecutivi qualora
-svolgano controlli, diano istruzioni o adottino provvedimenti esecutivi;
 
 Nuovo testo giusta il n. 2 dell’all. all’O del 9 nov. 2016, in vigore dal 1° gen. 2017
 (RU 2016 4393).
@@ -1587,6 +1582,11 @@ Introdotto dal n. I dell’O del 5 mag. 1999, in vigore dal 1° giu. 1999 (RU 19
 O sulla prevenzione degli infortuni
 
 832.30
+
+a.
+
+determinare la procedura che devono seguire gli organi esecutivi qualora
+svolgano controlli, diano istruzioni o adottino provvedimenti esecutivi;
 
 b.
 
@@ -1935,11 +1935,7 @@ alla sua competenza relativa alla sicurezza sul lavoro.
 
 in virtù dell’articolo 85 capoverso 1 lettera d dell’ordinanza 1 del 10 maggio 2000123
 concernente la legge sul lavoro.
-Art. 69b
 
-Scopo
-
-La banca dati inerente all’esecuzione serve:
 119
 120
 121
@@ -1960,8 +1956,13 @@ RS 822.111
 
 O sulla prevenzione degli infortuni
 
+Art. 69b
+
 832.30
 
+Scopo
+
+La banca dati inerente all’esecuzione serve:
 a.
 
 agli organi di esecuzione per rilevare, pianificare, applicare, coordinare e valutare le loro misure di sorveglianza ed esecuzione;
@@ -2022,8 +2023,6 @@ LL.
 3 La commissione di coordinamento disciplina i dettagli concernenti le autorizza-
 
 zioni di accesso. Queste ultime devono essere limitate nella misura necessaria, in
-particolare a protezione dei dati personali o specifici all’azienda, nonché in considerazione di possibili conflitti d’interesse.
-
 124
 125
 
@@ -2033,9 +2032,11 @@ RS 431.03
 31
 
 832.30
-Art. 69f
 
 Assicurazione contro le malattie e gli infortuni
+
+particolare a protezione dei dati personali o specifici all’azienda, nonché in considerazione di possibili conflitti d’interesse.
+Art. 69f
 
 Comunicazione di dati a terzi
 
@@ -2087,19 +2088,20 @@ d’informazione.
 
 l’eliminazione dalla banca dati inerente all’esecuzione di dati non corretti che li
 concernono.
+
+32
+
+O sulla prevenzione degli infortuni
+
 Art. 69j
+
+832.30
 
 Qualità dei dati e rettifica
 
 1 Per l’esattezza, l’aggiornamento e la completezza dei dati è competente l’organo
 
 che fornisce i dati o che li introduce nella banca dati inerente all’esecuzione.
-32
-
-O sulla prevenzione degli infortuni
-
-832.30
-
 2 Se gli aventi diritto all’informazione o all’accesso constatano registrazioni errate o
 
 non aggiornate, la segreteria della commissione di coordinamento ordina la rettifica
@@ -2139,7 +2141,6 @@ possa provvedervi. L’INSAI può anche eseguirle direttamente o farle eseguire.
 
 comunica il suo parere riguardo all’idoneità del lavoratore (art. 78). Il medico informa senza indugio l’INSAI se sussistono motivi per ritenere che il lavoratore
 debba cessare immediatamente l’esercizio dell’attività pericolosa.
-
 33
 
 832.30
@@ -2679,11 +2680,10 @@ Destinazione del premio supplementare
 a.161 pagare la propria aliquota all’upi;
 b.
 
+159
+
 finanziare provvedimenti propri o di terzi per la prevenzione degli infortuni
 non professionali;
-
-c.162 riunire i dati statistici speciali destinati all’upi alfine di prevenire gli infortuni non professionali.
-159
 
 Nuovo testo giusta il n. I dell’O del 25 apr. 2001, in vigore dal 1° giu. 2001
 (RU 2001 1393).
@@ -2698,6 +2698,7 @@ O sulla prevenzione degli infortuni
 
 832.30
 
+c.162 riunire i dati statistici speciali destinati all’upi alfine di prevenire gli infortuni non professionali.
 2 Gli assicuratori tengono un conteggio separato concernente la destinazione del
 
 premio supplementare.
