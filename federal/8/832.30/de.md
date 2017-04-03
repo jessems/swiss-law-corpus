@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968"
 title: "Verordnung vom 19. Dezember 1983 über die Verhütung von Unfällen und Berufskrankheiten (Verordnung über die Unfallverhütung, VUV)"
 short: "VUV"
 lang: "de"
-version: "2017-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20170401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20170401-de-pdf-a.pdf"
+version: "2017-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20170404/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20170404-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Berufskrankheiten
 832.30
 
 (Verordnung über die Unfallverhütung, VUV)
-vom 19. Dezember 1983 (Stand am 1. April 2017)
+vom 19. Dezember 1983 (Stand am 4. April 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001 über den
@@ -1010,6 +1010,7 @@ Lärm und Vibrationen
 Gesundheit der Arbeitnehmer nicht durch Lärm oder Vibrationen gefährdet werden.
 
 52
+
 53
 54
 55
@@ -1019,7 +1020,8 @@ Gesundheit der Arbeitnehmer nicht durch Lärm oder Vibrationen gefährdet werden
 16
 
 Eingefügt durch Ziff. I der V vom 22. Febr. 2017, in Kraft seit 1. April 2017
-(AS 2017 1657).
+(AS 2017 1657). Die Berichtigung vom 4. April 2017 betrifft nur den italienischen Text
+(AS 2017 2291).
 SR 741.41
 SR 747.201.1
 Liquefied Petroleum Gas
