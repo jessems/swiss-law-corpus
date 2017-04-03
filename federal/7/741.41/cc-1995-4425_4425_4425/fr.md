@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425"
 title: "Ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers (OETV)"
 short: "OETV"
 lang: "fr"
-version: "2017-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20170401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20170401-fr-pdf-a.pdf"
+version: "2017-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4425_4425_4425/20170404/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4425_4425_4425-20170404-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ pour les véhicules routiers
 741.41
 
 (OETV)
-du 19 juin 1995 (Etat le 1er avril 2017)
+du 19 juin 1995 (Etat le 4 avril 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 8, al. 1, 9, al. 1bis, 2 et 3, 13, al. 2 et 4, 18, al. 2, 25, 103, al. 1 et 3, et
@@ -3049,11 +3049,9 @@ d.252 le nombre de tours/minute en 1/min selon la puissance du moteur détermina
 la mise en marche du véhicule par des tiers doit pouvoir être empêchée. En cas de
 surcharge du système de propulsion, un fusible principal doit interrompre le circuit
 électrique.
-3 Lorsque l’on freine à fond, le courant de propulsion doit s’interrompre ou partici-
 
-per au freinage. Une récupération du courant est admise. Un des freins doit agir par
-friction.
 247
+
 248
 249
 250
@@ -3064,7 +3062,8 @@ friction.
 42
 
 Introduit par le ch. II 1 de l’O du 22 fév. 2017, en vigueur depuis le 1er avr. 2017
-(RO 2017 1657).
+(RO 2017 1657). L’erratum du 4 avr. 2017 ne concerne que le texte italien
+(RO 2017 2291).
 RS 832.30
 Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mai 2012
 (RO 2012 1825).
@@ -3080,6 +3079,10 @@ Exigences techniques requises pour les véhicules routiers. O
 
 741.41
 
+3 Lorsque l’on freine à fond, le courant de propulsion doit s’interrompre ou partici-
+
+per au freinage. Une récupération du courant est admise. Un des freins doit agir par
+friction.
 4 Sont réservées les dispositions de l’OMBT.
 
 Art. 52
@@ -3126,14 +3129,8 @@ propulsion du véhicule.257
 6 Les catalyseurs et filtres à particules défectueux doivent être remplacés par des
 
 dispositifs agréés pour le type de véhicule réceptionné.258
-Art. 53
 
-Niveau sonore, silencieux
-
-1 Les émissions sonores causées par le véhicule ne doivent pas dépasser le niveau
-
-qu’il est techniquement impossible de réduire. Les dispositifs d’aspiration et
-d’échappement sont munis de silencieux efficaces et durables. Si d’autres compo254
+254
 255
 256
 257
@@ -3156,7 +3153,14 @@ ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015 (RO 2015 465
 
 Circulation routière
 
-sants causent un bruit évitable, il y a lieu de prendre des mesures propres à
+Art. 53
+
+Niveau sonore, silencieux
+
+1 Les émissions sonores causées par le véhicule ne doivent pas dépasser le niveau
+
+qu’il est techniquement impossible de réduire. Les dispositifs d’aspiration et
+d’échappement sont munis de silencieux efficaces et durables. Si d’autres composants causent un bruit évitable, il y a lieu de prendre des mesures propres à
 l’atténuer. La mesure des émissions sonores est régie par l’annexe 6.259
 1bis Les moteurs de travail doivent par ailleurs répondre aux exigences de
 l’ordonnance du DETEC du 22 mai 2007 sur le bruit des machines260.261
@@ -3211,11 +3215,6 @@ Embrayage, puissance de démarrage
 2 Exception faite des véhicules à propulsion électrique, le moteur de propulsion doit
 
 pouvoir continuer à tourner, même lorsque le véhicule se trouve à l’arrêt.
-3 Les véhicules automobiles et les ensembles de véhicules doivent, en pleine charge,
-
-pouvoir démarrer sans difficulté sur une rampe de 15 % ou, en lieu et place, pouvoir
-démarrer sans difficulté cinq fois en cinq minutes sur une rampe de 12 %.
-
 259
 260
 261
@@ -3239,9 +3238,13 @@ Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15
 
 Exigences techniques requises pour les véhicules routiers. O
 
-Art. 55
-
 741.41
+
+3 Les véhicules automobiles et les ensembles de véhicules doivent, en pleine charge,
+
+pouvoir démarrer sans difficulté sur une rampe de 15 % ou, en lieu et place, pouvoir
+démarrer sans difficulté cinq fois en cinq minutes sur une rampe de 12 %.
+Art. 55
 
 Compteur de vitesse
 
@@ -3292,11 +3295,7 @@ que le véhicule s’y prête.
 2 Toute modification de l’empattement qui n’est pas effectuée par le constructeur
 
 requiert l’autorisation préalable de l’autorité d’immatriculation, celle-ci n’étant
-délivrée que s’il existe la garantie d’un travail exécuté dans les règles de l’art, adaptation de la direction, de la transmission et des freins comprise. Le véhicule fait
-l’objet d’un contrôle subséquent avant et après le montage de la carrosserie.
-3 Un élargissement de la voie obtenu exclusivement en montant des roues, qui pré-
-
-sentent un déport différent et n’ont pas été expertisées avec le véhicule, est admis265
+délivrée que s’il existe la garantie d’un travail exécuté dans les règles de l’art, adap265
 
 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15 janv. 2017
 (RO 2016 5133).
@@ -3313,7 +3312,11 @@ Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15
 
 Circulation routière
 
-sible sans déclaration du constructeur du véhicule attestant que le véhicule s’y prête,
+tation de la direction, de la transmission et des freins comprise. Le véhicule fait
+l’objet d’un contrôle subséquent avant et après le montage de la carrosserie.
+3 Un élargissement de la voie obtenu exclusivement en montant des roues, qui pré-
+
+sentent un déport différent et n’ont pas été expertisées avec le véhicule, est admissible sans déclaration du constructeur du véhicule attestant que le véhicule s’y prête,
 pour autant que le déport de chaque roue n’excède pas 1 % de la voie. On se fonde
 sur la voie d’origine, à savoir la voie la plus large et le plus petit déport figurant sur
 la réception par type ou sur la fiche de données.269
@@ -3358,12 +3361,21 @@ constructeur ne l’ait expressément autorisé.
 la circonférence de roulement doivent être conformes à l’état de la technique, tel
 qu’il est notamment décrit dans les normes de l’ETRTO ou dans les réglementations
 suivantes:
-
+a.
 269
 
-a.
-
 règlement CEE-ONU no 30;
+
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
+(RO 2009 5705).
+270 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15 janv. 2017
+(RO 2016 5133).
+271 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15 janv. 2017
+(RO 2016 5133).
+
+46
+
+Exigences techniques requises pour les véhicules routiers. O
 
 b.
 
@@ -3376,17 +3388,6 @@ règlement CEE-ONU no 75, ou
 d.
 
 règlement (UE) no 168/2013 et règlement délégué (UE) no 3/2014.272
-
-Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
-(RO 2009 5705).
-270 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15 janv. 2017
-(RO 2016 5133).
-271 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15 janv. 2017
-(RO 2016 5133).
-
-46
-
-Exigences techniques requises pour les véhicules routiers. O
 
 741.41
 
@@ -3420,24 +3421,17 @@ du règlement no 64 de l’ECE et doivent être munies des indications nécessai
 3 Les pneus d’hiver qui ne sont pas adaptés à la vitesse maximale du véhicule doi-
 
 vent:
+a.
 
 272
 273
 274
 275
 276
-277
-
-a.
 
 sur les voitures automobiles, être munis du symbole alpin visé à l’annexe 7,
 appendice 1, du règlement CEE-ONU no 117, et être adaptés au minimum à
 une vitesse de 160 km/h;
-
-b.
-
-sur les motocycles, les quadricycles à moteur ou les tricycles à moteur, porter l’indication supplémentaire M+S et être adaptés au minimum à une
-vitesse de 130 km/h.277
 
 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15 janv. 2017
 (RO 2016 5133).
@@ -3449,14 +3443,16 @@ Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er
 (RO 2012 1825).
 Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mai 2012
 (RO 2012 1825).
-Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15 janv. 2017
-(RO 2016 5133).
 
 47
 
 741.41
+b.
 
 Circulation routière
+
+sur les motocycles, les quadricycles à moteur ou les tricycles à moteur, porter l’indication supplémentaire M+S et être adaptés au minimum à une
+vitesse de 130 km/h.277
 
 4 Pour les pneus d’hiver visés à l’al. 3, le vendeur des pneus doit fournir une inscrip-
 
@@ -3497,10 +3493,7 @@ Art. 61
 Pneus à clous
 
 1 Les «pneus à clous» sont des pneumatiques à pointes incorporées.
-2 Seuls sont admis les pneus à clous à carcasse radiale métallique. Toutes les roues
-
-d’un véhicule doivent en être équipées.
-
+277
 278
 279
 280
@@ -3509,6 +3502,8 @@ d’un véhicule doivent en être équipées.
 
 48
 
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15 janv. 2017
+(RO 2016 5133).
 Introduit par le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15 janv. 2017
 (RO 2016 5133).
 Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
@@ -3524,6 +3519,9 @@ Exigences techniques requises pour les véhicules routiers. O
 
 741.41
 
+2 Seuls sont admis les pneus à clous à carcasse radiale métallique. Toutes les roues
+
+d’un véhicule doivent en être équipées.
 3 Le poids des clous ne doit pas dépasser 3 g. Le diamètre de leur collerette ne doit
 
 pas excéder 6 mm. Les pointes doivent être bien enfoncées et ne pas dépasser de la
@@ -3571,7 +3569,6 @@ Art. 64
 2 Si la force de commande nécessaire pour manier le volant excède 300 N en pre-
 
 mière vitesse dans un virage serré, un dispositif d’assistance de la direction est
-
 283
 
 Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
@@ -11268,15 +11265,15 @@ Règlement (UE) no 167/2013 du Parlement européen et du Conseil du 5 février
 2013 relatif à la réception et à la surveillance du marché des véhicules agricoles
 et forestiers, version du JO L 60 du 2.3.2013, p. 1; modifié en dernier lieu par le
 règlement (UE) 2016/1628, JO L 252 du 16.9.2016, p. 53.
+Règlement d`exécution (UE) 2015/504 de la Commission du 11 mars 2015
+portant exécution du règlement (UE) n° 167/2013 du Parlement européen et du
+Conseil en ce qui concerne les prescriptions administratives relatives à la
+réception et à la surveillance du marché des véhicules agricoles et forestiers,
+version du JO L 85 du 28.3.2015, p. 1.
 Règlement (UE) no 168/2013 du Parlement européen et du Conseil du
 15 janvier 2013 relatif à la réception et à la surveillance du marché des véhicules à deux ou trois roues et des quadricycles, JO L 60 du 2.3.2013, p. 52;
 modifié en dernier lieu par le règlement (UE) no 134/2014, JO L 53 du
 21.2.2014, p. 1.
-Règlement d`exécution (UE) no 901/2014 de la Commission du 18 juillet 2014
-portant exécution du règlement (UE) no 168/2013 du Parlement européen et du
-Conseil en ce qui concerne les prescriptions administratives relatives à la
-réception et à la surveillance du marché des véhicules à deux ou trois roues et
-des quadricycles, JO L 249 du 22.8.2014, p. 1.
 
 Directive
 2003/37/CE
@@ -11288,15 +11285,15 @@ Règlement
 (UE)
 no 167/2013
 Règlement
-(UE)
-no 168/2013
+(UE) no
+2015/504
 Règlement
 (UE)
-no 901/2014
+no 168/2013
 
 798
 
-Nouvelle teneur selon le ch. II al. 1 de l’O du 21 janv. 2015 (RO 2015 465). Mise à jour
+Nouvelle teneur selon le ch. II al. 1 de l’O du 21 janv. 2015(RO 2015 465). Mise à jour
 selon le ch. II al. 1 des O du 15 avr. 2015 (RO 2015 1321) et du 16 nov. 2016, en vigueur
 depuis le 15 janv. 2017 (RO 2016 5133).
 
@@ -11311,12 +11308,20 @@ de base UE
 
 Titre et informations relatives à la publication du texte législatif de base et des actes modificateurs
 
+Règlement d`exécution (UE) no 901/2014 de la Commission du 18 juillet 2014
+portant exécution du règlement (UE) no 168/2013 du Parlement européen et du
+Conseil en ce qui concerne les prescriptions administratives relatives à la
+réception et à la surveillance du marché des véhicules à deux ou trois roues et
+des quadricycles, JO L 249 du 22.8.2014, p. 1.
 Règlement
 Règlement d`exécution (UE) 2015/504 de la Commission du 11 mars 2015
 (UE) 2015/504 portant exécution du règlement (UE) no 167/2013 du Parlement européen et
 du Conseil en ce qui concerne les prescriptions administratives relatives à la
 réception et à la surveillance du marché des véhicules agricoles et forestiers, JO
 L 85 du 28.3.2015, p. 1.
+Règlement
+(UE)
+no 901/2014
 
 112
 
@@ -11343,8 +11348,6 @@ Directive
 
 Directive
 86/297/CEE
-Directive
-86/298/CEE
 
 162
 
@@ -11371,10 +11374,6 @@ Directive 86/297/CEE du Conseil du 26 mai 1986 concernant le rapprochement
 des législations des États membres relatives aux prises de force des tracteurs et
 à leur protection, JO L 186 du 8.7.1986, p. 19; modifiée en dernier lieu par la
 directive 2012/24/UE, JO L 274 du 9.10.2012, p. 24.
-Directive 86/298/CEE du Conseil, du 26 mai 1986, relative aux dispositifs de
-protection, montés à l’arrière, en cas de renversement des tracteurs agricoles ou
-forestiers à roues, à voie étroite, JO L 186 du 8.7.1986, p. 26; modifiée en
-dernier lieu par la directive 2013/15/UE, JO L 158 du 10.6.2013, p. 172.
 
 Exigences techniques requises pour les véhicules routiers. O
 
@@ -11383,6 +11382,8 @@ Exigences techniques requises pour les véhicules routiers. O
 Texte législatif de Titre et informations relatives à la publication du texte législatif de base et des actes modificateurs
 base UE
 
+Directive
+86/298/CEE
 Directive
 86/415/CEE
 Directive
@@ -11403,6 +11404,10 @@ Directive
 Directive
 97/24/CE
 
+Directive 86/298/CEE du Conseil, du 26 mai 1986, relative aux dispositifs de
+protection, montés à l’arrière, en cas de renversement des tracteurs agricoles ou
+forestiers à roues, à voie étroite, JO L 186 du 8.7.1986, p. 26; modifiée en
+dernier lieu par la directive 2013/15/UE, JO L 158 du 10.6.2013, p. 172.
 Directive 86/415/CEE du Conseil, du 24 juillet 1986, relative à l’installation,
 l’emplacement, le fonctionnement et l’identification des commandes des
 tracteurs agricoles ou forestiers à roues, JO L 240 du 26.8.1986, p. 1; modifiée
@@ -11448,11 +11453,6 @@ Chapitre 3
 Saillies extérieures des véhicules à moteur à deux ou trois roues;
 Chapitre 4
 Rétroviseurs des véhicules à moteur à deux ou trois roues;
-Chapitre 5
-Mesures contre la pollution atmosphérique provoquée par les véhicules à
-moteur à deux ou trois roues;
-Chapitre 6
-Réservoirs à carburant pour véhicules à moteur à deux ou trois roues;
 
 163
 
@@ -11477,12 +11477,14 @@ Directive
 2006/40/CE
 Directive
 2007/38/CE
-Règlement
-(CE)
-no 706/2007
 
 164
 
+Chapitre 5
+Mesures contre la pollution atmosphérique provoquée par les véhicules à
+moteur à deux ou trois roues;
+Chapitre 6
+Réservoirs à carburant pour véhicules à moteur à deux ou trois roues;
 Chapitre 7
 Mesures contre la manipulation des cyclomoteurs à deux ou trois roues;
 Chapitre 8
@@ -11521,11 +11523,6 @@ concernant les émissions provenant des systèmes de climatisation des véhicule
 du 14.6.2006, p. 12.
 Directive 2007/38/CE du Parlement européen et du Conseil du 11 juillet 2007
 concernant le montage a posteriori de rétroviseurs sur les poids lourds immatriculés dans la Communauté, version du JO L 184 du 14.7.2007, p. 25.
-Règlement (CE) no 706/2007 de la Commission du 21 juin 2007 établissant
-conformément à la directive 2006/40/CE du Parlement européen et du Conseil
-les dispositions administratives relatives à la réception CE des véhicules ainsi
-qu’un essai harmonisé pour mesurer les fuites de certains systèmes de climatisation, JO L 161 du 22.6.2007, p. 33; modifié par le règlement (UE)
-no 519/2013, JO L 158 du 10.6.2013, p. 74.
 
 Exigences techniques requises pour les véhicules routiers. O
 
@@ -11533,6 +11530,10 @@ Exigences techniques requises pour les véhicules routiers. O
 
 Texte législatif de Titre et informations relatives à la publication du texte législatif de base et des actes modificateurs
 base UE
+
+Règlement
+(CE)
+no 706/2007
 
 Règlement
 (CE)
@@ -11559,12 +11560,12 @@ Directive
 2009/62/CE
 Directive
 2009/63/CE
-Directive
-2009/64/CE
 
-Directive
-2009/66/CE
-
+Règlement (CE) no 706/2007 de la Commission du 21 juin 2007 établissant
+conformément à la directive 2006/40/CE du Parlement européen et du Conseil
+les dispositions administratives relatives à la réception CE des véhicules ainsi
+qu’un essai harmonisé pour mesurer les fuites de certains systèmes de climatisation, JO L 161 du 22.6.2007, p. 33; modifié par le règlement (UE)
+no 519/2013, JO L 158 du 10.6.2013, p. 74.
 Règlement (CE) no 715/2007 du Parlement européen et du Conseil du 20 juin
 2007 relatif à la réception des véhicules à moteur au regard des émissions des
 véhicules particuliers et utilitaires légers (Euro 5 et Euro 6) et aux informations
@@ -11605,13 +11606,6 @@ arrière des véhicules à moteur à deux ou trois roues (version codifiée), ve
 du JO L 198 du 30.7.2009, p. 20.
 Directive 2009/63/CE du Parlement européen et du Conseil du 13 juillet 2009
 relative à certains éléments et caractéristiques des tracteurs agricoles ou forestiers à roues (version codifiée), version du JO L 214 du 19.8.2009, p. 23.
-Directive 2009/64/CE du Parlement européen et du Conseil du 13 juillet 2009
-relative à la suppression des parasites radioélectriques (compatibilité électromagnétique) produits par les tracteurs agricoles ou forestiers (version codifiée),
-JO L 216 du 20.8.2009, p. 1; modifiée par la directive 2013/15/UE, JO L 158
-du 10.6.2013, p. 172.
-Directive 2009/66/CE du Parlement européen et du Conseil du 13 juillet 2009
-relative au dispositif de direction des tracteurs agricoles ou forestiers à roues
-(version codifiée), version du JO L 201 du 1.8.2009, p. 11.
 
 165
 
@@ -11623,10 +11617,19 @@ Texte législatif de Titre et informations relatives à la publication du texte 
 base UE
 
 Directive
-2009/67/CE
+2009/64/CE
 
+Directive 2009/64/CE du Parlement européen et du Conseil du 13 juillet 2009
+relative à la suppression des parasites radioélectriques (compatibilité électromagnétique) produits par les tracteurs agricoles ou forestiers (version codifiée),
+JO L 216 du 20.8.2009, p. 1; modifiée par la directive 2013/15/UE, JO L 158
+du 10.6.2013, p. 172.
+Directive
+Directive 2009/66/CE du Parlement européen et du Conseil du 13 juillet 2009
+2009/66/CE relative au dispositif de direction des tracteurs agricoles ou forestiers à roues
+(version codifiée), version du JO L 201 du 1.8.2009, p. 11.
+Directive
 Directive 2009/67/CE du Parlement européen et du Conseil du 13 juillet 2009
-relative à l’installation des dispositifs d’éclairage et de signalisation lumineuse
+2009/67/CE relative à l’installation des dispositifs d’éclairage et de signalisation lumineuse
 sur les véhicules à moteur à deux ou trois roues (version codifiée), JO L 222 du
 25.8.2009, p. 1; modifiée par la directive 2013/60/UE, JO L 329 du 10.12.2013,
 p. 15.
@@ -11669,8 +11672,8 @@ forestiers à roues (version codifiée), JO L 27 du 30.1.2010, p. 33; modifiée 
 dernier lieu par la directive 2013/15/UE, JO L 158 du 10.6.2013, p. 172.
 Règlement (CE) no 78/2009 du Parlement européen et du Conseil du 14 janvier
 Règlement
-2009 relatif à la réception par type des véhicules à moteur au regard de la
 (CE)
+2009 relatif à la réception par type des véhicules à moteur au regard de la
 protection des piétons et autres usagers vulnérables de la route, modifiant la
 no 78/2009
 directive 2007/46/CE et abrogeant les directives 2003/102/CE et 2005/66/CE,
@@ -11678,19 +11681,11 @@ JO L 35 du 4.2.2009, p. 1; modifié par le règlement (UE) no 517/2013, JO
 L 158 du 10.6.2013, p. 1.
 Règlement (CE) no 79/2009 du Parlement européen et du Conseil du 14 janvier
 Règlement
+(CE)
 2009 concernant la réception par type des véhicules à moteur fonctionnant à
-(CE)
-l’hydrogène et modifiant la directive 2007/46/CE, version du JO L 35 du
 no 79/2009
+l’hydrogène et modifiant la directive 2007/46/CE, version du JO L 35 du
 4.2.2009, p. 32.
-Règlement (CE) no 595/2009 du Parlement européen et du Conseil du 18 juin
-Règlement
-(CE)
-2009 relatif à la réception des véhicules à moteur et des moteurs au regard des
-no 595/2009 émissions des véhicules utilitaires lourds (Euro VI) et à l’accès aux informations sur la réparation et l’entretien des véhicules, et modifiant le règlement
-(CE) no 715/2007 et la directive 2007/46/CE, et abrogeant les directives
-80/1269/CEE, 2005/55/CE et 2005/78/CE, JO L 188 du 18.7.2009, p. 1; modifié en dernier lieu par le règlement (UE) no 133/2014, JO L 47 du 18.2.2014,
-p. 1.
 
 166
 
@@ -11701,15 +11696,23 @@ Exigences techniques requises pour les véhicules routiers. O
 Texte législatif de Titre et informations relatives à la publication du texte législatif de base et des actes modificateurs
 base UE
 
+Règlement (CE) no 595/2009 du Parlement européen et du Conseil du 18 juin
+2009 relatif à la réception des véhicules à moteur et des moteurs au regard des
+émissions des véhicules utilitaires lourds (Euro VI) et à l’accès aux informations sur la réparation et l’entretien des véhicules, et modifiant le règlement
+(CE) no 715/2007 et la directive 2007/46/CE, et abrogeant les directives
+80/1269/CEE, 2005/55/CE et 2005/78/CE, JO L 188 du 18.7.2009, p. 1; modifié en dernier lieu par le règlement (UE) no 133/2014, JO L 47 du 18.2.2014,
+p. 1.
 Règlement (CE) no 631/2009 de la Commission du 22 juillet 2009 arrêtant les
+Règlement
+(CE)
 prescriptions détaillées pour la mise en œuvre de l’annexe I du règlement (CE)
-no 78/2009 du Parlement européen et du Conseil relative à la protection des
+no 631/2009 no 78/2009 du Parlement européen et du Conseil relative à la protection des
 piétons et autres usagers vulnérables de la route, modifiant la directive
 2007/46/CE et abrogeant les directives 2003/102/CE et 2005/66/CE, JO L 195
 du 25.7.2009, p. 1; modifié en dernier lieu par le règlement (UE) no 459/2011,
 JO L 124 du 13.5.2011, p. 21.
-Règlement
 Règlement (CE) no 661/2009 du Parlement européen et du Conseil du 13 juillet
+Règlement
 (CE)
 2009 concernant les prescriptions pour l’homologation relatives à la sécurité
 no 661/2009 générale des véhicules à moteur, de leurs remorques et des systèmes, composants et entités techniques distinctes qui leur sont destinés, JO L 200 du
@@ -11717,8 +11720,8 @@ no 661/2009 générale des véhicules à moteur, de leurs remorques et des syst�
 JO L 165 du 23.6.2016, p. 1.
 Règlement (UE) no 406/2010 de la Commission du 26 avril 2010 portant
 Règlement
-application du règlement (CE) no 79/2009 du Parlement européen et du Conseil
 (UE)
+application du règlement (CE) no 79/2009 du Parlement européen et du Conseil
 no 406/2010 concernant la réception par type des véhicules à moteur fonctionnant à
 l’hydrogène, JO L 122 du 18.5.2010, p. 1; modifié par le règlement (UE)
 no 519/2013, JO L 158 du 10.6.2013, p. 74.
@@ -11731,33 +11734,24 @@ no 672/2010 du pare-brise de certains véhicules à moteur et mettant en œuvre 
 moteur, de leurs remorques et des systèmes, composants et entités techniques
 distinctes qui leur sont destinés, version du JO L 196 du 28.7.2010, p. 5.
 Règlement (UE) no 1003/2010 de la Commission du 8 novembre 2010 conRèglement
-cernant les exigences pour la réception relatives à l’emplacement et au montage
 (UE)
+cernant les exigences pour la réception relatives à l’emplacement et au montage
 no 1003/2010 des plaques d’immatriculation arrière des véhicules à moteur et de leurs remorques et mettant en œuvre le règlement (CE) no 661/2009 du Parlement européen et du Conseil concernant les prescriptions pour l’homologation relatives à la
 sécurité générale des véhicules à moteur, de leurs remorques et des systèmes,
 composants et entités techniques distinctes qui leur sont destinés, JO L 291 du
 9.11.2010, p. 22; modifié par le règlement (UE) 2015/166, JO L 28 du
 4.2.2015, p. 3.
 Règlement (UE) no 1005/2010 de la Commission du 8 novembre 2010 conRèglement
-cernant les exigences pour la réception des dispositifs de remorquage des
 (UE)
+cernant les exigences pour la réception des dispositifs de remorquage des
 no 1005/2010 véhicules à moteur et mettant en œuvre le règlement (CE) no 661/2009 du
 Parlement européen et du Conseil concernant les prescriptions pour
 l’homologation relatives à la sécurité générale des véhicules à moteur, de leurs
 remorques et des systèmes, composants et entités techniques distinctes qui leur
 sont destinés, version du JO L 291 du 9.11.2010, p. 36.
-Règlement (UE) no 1008/2010 de la Commission du 9 novembre 2010 conRèglement
-(UE)
-cernant les prescriptions pour la réception des dispositifs d’essuie-glace et de
-no 1008/2010 lave-glace du pare-brise de certains véhicules à moteur et mettant en œuvre le
-règlement (CE) no 661/2009 du Parlement européen et du Conseil concernant
-les prescriptions pour l’homologation relatives à la sécurité générale des
-véhicules à moteur, de leurs remorques et des systèmes, composants et entités
-techniques distinctes qui leur sont destinés, JO L 292 du 10.11.2010, p. 2;
-modifié par le règlement (UE) no 519/2013, JO L 158 du 10.6.2013, p. 74.
 Règlement
 (CE)
-no 631/2009
+no 595/2009
 
 167
 
@@ -11768,6 +11762,15 @@ Circulation routière
 Texte législatif de Titre et informations relatives à la publication du texte législatif de base et des actes modificateurs
 base UE
 
+Règlement (UE) no 1008/2010 de la Commission du 9 novembre 2010 conRèglement
+(UE)
+cernant les prescriptions pour la réception des dispositifs d’essuie-glace et de
+no 1008/2010 lave-glace du pare-brise de certains véhicules à moteur et mettant en œuvre le
+règlement (CE) no 661/2009 du Parlement européen et du Conseil concernant
+les prescriptions pour l’homologation relatives à la sécurité générale des
+véhicules à moteur, de leurs remorques et des systèmes, composants et entités
+techniques distinctes qui leur sont destinés, JO L 292 du 10.11.2010, p. 2;
+modifié par le règlement (UE) no 519/2013, JO L 158 du 10.6.2013, p. 74.
 Règlement (UE) no 1009/2010 de la Commission du 9 novembre 2010 conRèglement
 (UE)
 cernant les exigences pour la réception du recouvrement des roues de certains
@@ -11776,8 +11779,8 @@ Parlement européen et du Conseil concernant les prescriptions pour
 l’homologation relatives à la sécurité générale des véhicules à moteur, de leurs
 remorques et des systèmes, composants et entités techniques distinctes qui leur
 sont destinés, version du JO L 292 du 10.11.2010, p. 21.
-Règlement
 Règlement (UE) no 19/2011 de la Commission du 11 janvier 2011 concernant
+Règlement
 (UE)
 les exigences pour la réception de la plaque réglementaire du constructeur et du
 no 19/2011
@@ -11805,33 +11808,25 @@ entités techniques distinctes qui leur sont destinés, JO L 124 du 13.5.2011,
 p. 11; modifié par le règlement (UE) 2015/166, JO L 28 du 4.2.2015, p. 3.
 Règlement (UE) no 459/2011 de la Commission du 12 mai 2011 modifiant
 Règlement
-(UE)
 l’annexe du règlement (CE) no 631/2009 arrêtant les prescriptions détaillées
+(UE)
 no 459/2011 pour la mise en œuvre de l’annexe I du règlement (CE) no 78/2009 du Parlement européen et du Conseil relatif à la réception par type des véhicules à
 moteur au regard de la protection des piétons et autres usagers vulnérables de la
 route, version du JO L 124 du 13.5.2011, p. 21.
 Règlement (UE) no 582/2011 de la Commission du 25 mai 2011 portant modaRèglement
-(UE)
 lités d’application et modification du règlement (CE) no 595/2009 du Parlement
+(UE)
 no 582/2011 européen et du Conseil au regard des émissions des véhicules utilitaires lourds
 (Euro VI) et modifiant les annexes I et III de la directive 2007/46/CE du
 Parlement européen et du Conseil, JO L 167 du 25.6.2011, p. 1; modifié en
 dernier lieu par le règlement (UE) no 627/2014, JO L 174 du 13.6.2014, p. 28.
 Règlement (UE) no 65/2012 de la Commission du 24 janvier 2012 mettant en
 Règlement
-(UE)
 œuvre le règlement (CE) no 661/2009 du Parlement européen et du Conseil en
-no 65/2012
-ce qui concerne les indicateurs de changement de vitesse et modifiant la directive 2007/46/CE du Parlement européen et du Conseil, version du JO L 28 du
-31.1.2012, p. 24.
-Règlement (UE) no 130/2012 de la Commission du 15 février 2012 concernant
-Règlement
-les prescriptions pour la réception par type des véhicules à moteur relatives à
 (UE)
-no 130/2012 l’accès au véhicule et à sa manœuvrabilité et mettant en œuvre le règlement
-(CE) no 661/2009 du Parlement européen et du Conseil concernant les prescriptions pour l’homologation relatives à la sécurité générale des véhicules à
-moteur, de leurs remorques et des systèmes, composants et entités techniques
-distinctes qui leur sont destinés, version du JO L 43 du 16.2.2012, p. 6.
+ce qui concerne les indicateurs de changement de vitesse et modifiant la direcno 65/2012
+tive 2007/46/CE du Parlement européen et du Conseil, version du JO L 28 du
+31.1.2012, p. 24.
 
 168
 
@@ -11842,16 +11837,24 @@ Exigences techniques requises pour les véhicules routiers. O
 Texte législatif de Titre et informations relatives à la publication du texte législatif de base et des actes modificateurs
 base UE
 
+Règlement (UE) no 130/2012 de la Commission du 15 février 2012 concernant
+les prescriptions pour la réception par type des véhicules à moteur relatives à
+l’accès au véhicule et à sa manœuvrabilité et mettant en œuvre le règlement
+(CE) no 661/2009 du Parlement européen et du Conseil concernant les prescriptions pour l’homologation relatives à la sécurité générale des véhicules à
+moteur, de leurs remorques et des systèmes, composants et entités techniques
+distinctes qui leur sont destinés, version du JO L 43 du 16.2.2012, p. 6.
+Règlement
 Règlement (UE) no 347/2012 de la Commission du 16 avril 2012 portant
+(UE)
 application du règlement (CE) no 661/2009 du Parlement européen et du
-Conseil en ce qui concerne les prescriptions pour la réception par type de
+no 347/2012 Conseil en ce qui concerne les prescriptions pour la réception par type de
 certaines catégories de véhicules à moteur en matière de systèmes avancés de
 freinage d’urgence, JO L 109 du 21.4.2012, p. 1; modifié par le règlement
 (UE) 2015/562, JO L 93 du 9.4.2015, p. 35.
 Règlement (UE) no 351/2012 de la Commission du 23 avril 2012 mettant en
 Règlement
-(UE)
 œuvre le règlement (CE) no 661/2009 du Parlement européen et du Conseil en
+(UE)
 no 351/2012 ce qui concerne les prescriptions pour la réception par type relatives au montage de systèmes d’avertissement de franchissement de ligne sur les véhicules à
 moteur, version du JO L 110 du 24.4.2012, p. 18 :
 Règlement (UE) no 630/2012 de la Commission du 12 juillet 2012 modifiant le
@@ -11865,8 +11868,8 @@ d’autre part, l’inclusion d’informations spécifiques concernant les véhi
 pour la réception CE par type, version du JO L 182 du 13.7.2012, p. 14.
 Règlement (UE) no 1230/2012 de la Commission du 12 décembre 2012 portant
 Règlement
-(UE)
 application du règlement (CE) no 661/2009 du Parlement européen et du
+(UE)
 no 1230/2012 Conseil en ce qui concerne les prescriptions pour la réception par type relatives
 aux masses et dimensions des véhicules à moteur et de leurs remorques et
 modifiant la directive 2007/46/CE du Parlement européen et du Conseil,
@@ -11887,31 +11890,19 @@ générales relatives à la réception des véhicules à deux ou trois roues et 
 quadricycles, version du JO L 25 du 28.1.2014, p. 1.
 Règlement délégué (UE) no 134/2014 de la Commission du 16 décembre 2013
 Règlement
-complétant le règlement (UE) n o 168/2013 du Parlement européen et du
 (UE)
+complétant le règlement (UE) n o 168/2013 du Parlement européen et du
 no 134/2014 Conseil en ce qui concerne les exigences en matière de performances environnementales et de l’unité de propulsion et modifiant son annexe V, version du
 JO L 53 du 21.2.2014, p. 1.
 Règlement (UE) no 540/2014 du Parlement européen et du Conseil du 16 avril
 Règlement
-(UE)
 2014 concernant le niveau sonore des véhicules à moteur et des systèmes de
+(UE)
 no 540/2014 silencieux de remplacement, et modifiant la directive 2007/46/CE et abrogeant
 la directive 70/157/CEE, version du JO L 158 du 27.5.2014, p. 131.
-Règlement délégué (UE) no 1322/2014 de la Commission du 19 septembre
-Règlement
-2014 complétant et modifiant le règlement (UE) no 167/2013 du Parlement
-(UE)
-no 1322/2014 européen et du Conseil en ce qui concerne la construction des véhicules et les
-prescriptions générales relatives à la réception des véhicules agricoles et
-forestiers, version du JO L 364 du 18.12.2014, p. 1.
-Règlement
-Règlement délégué (UE) 2015/68 de la Commission du 15 octobre 2014
-(UE) 2015/68 complétant le règlement (UE) no 167/2013 du Parlement européen et du Conseil en ce qui concerne les prescriptions en matière de freinage des véhicules
-pour la réception des véhicules agricoles et forestiers, version du JO L 17 du
-23.1.2015, p. 1.
 Règlement
 (UE)
-no 347/2012
+no 130/2012
 
 169
 
@@ -11922,6 +11913,18 @@ Circulation routière
 Texte législatif de Titre et informations relatives à la publication du texte législatif de base et des actes modificateurs
 base UE
 
+Règlement délégué (UE) no 1322/2014 de la Commission du 19 septembre
+Règlement
+(UE)
+2014 complétant et modifiant le règlement (UE) no 167/2013 du Parlement
+no 1322/2014 européen et du Conseil en ce qui concerne la construction des véhicules et les
+prescriptions générales relatives à la réception des véhicules agricoles et
+forestiers, version du JO L 364 du 18.12.2014, p. 1.
+Règlement
+Règlement délégué (UE) 2015/68 de la Commission du 15 octobre 2014
+(UE) 2015/68 complétant le règlement (UE) no 167/2013 du Parlement européen et du Conseil en ce qui concerne les prescriptions en matière de freinage des véhicules
+pour la réception des véhicules agricoles et forestiers, version du JO L 17 du
+23.1.2015, p. 1.
 Règlement
 Règlement délégué (UE) 2015/96 de la Commission du 1 octobre 2014 complé(UE) 2015/96 tant le règlement (UE) no 167/2013 du Parlement européen et du Conseil en ce
 qui concerne les prescriptions relatives aux performances environnementales et
@@ -11953,11 +11956,6 @@ Directive
 Directive
 97/68/CE
 
-Directive
-2004/108/CE
-Directive
-2009/105/CE
-
 170
 
 Directive 89/459/CEE du Conseil, du 18 juillet 1989, concernant le rapprochement des législations des Etats membres relatives à la profondeur des
@@ -11974,13 +11972,6 @@ contre les émissions de gaz et de particules polluants provenant des moteurs
 à combustion interne destinés aux engins mobiles non routiers, JO L 59 du
 27.2.1998, p. 1; modifié en dernier lieu par le règlement (UE) 2016/1628,
 JO L 252 du 16.9.2016, p. 53.
-Directive 2004/108/CE du Parlement européen et du Conseil du 15 décembre
-2004 relative au rapprochement des législations des États membres concernant
-la compatibilité électromagnétique et abrogeant la directive 89/336/CEE,
-version du JO L 390 du 31.12.2004, p. 24.
-Directive 2009/105/CE du Parlement européen et du Conseil du 16 septembre
-2009 relative aux récipients à pression simples, version du JO L 264 du
-8.10.2009, p. 12.
 
 Exigences techniques requises pour les véhicules routiers. O
 
@@ -11989,10 +11980,21 @@ Exigences techniques requises pour les véhicules routiers. O
 Texte législatif de Titre et informations relatives à la publication du texte législatif de base et des actes modificateurs
 base UE
 
+Directive
+2004/108/CE
+
+Directive 2004/108/CE du Parlement européen et du Conseil du 15 décembre
+2004 relative au rapprochement des législations des États membres concernant
+la compatibilité électromagnétique et abrogeant la directive 89/336/CEE,
+version du JO L 390 du 31.12.2004, p. 24.
+Directive
+Directive 2009/105/CE du Parlement européen et du Conseil du 16 septembre
+2009/105/CE 2009 relative aux récipients à pression simples, version du JO L 264 du
+8.10.2009, p. 12.
 Règlement (CE) no 1222/2009 du Parlement européen et du Conseil du
 Règlement
-(CE)
 25 novembre 2009 sur l’étiquetage des pneumatiques en relation avec
+(CE)
 no 1222/2009 l’efficacité en carburant et d’autres paramètres essentiels, JO L 342 du
 22.12.2009, p. 46; modifié en dernier lieu par le règlement (UE) no 1235/2011,
 JO L 317 du 30.11.2011, p. 17.
@@ -12031,10 +12033,6 @@ Décision
 Directive
 2006/22/CE
 
-Règlement
-(CE)
-no 561/2006
-
 Règlement (CEE) no 3821/85 du Conseil, du 20 décembre 1985, concernant
 l’appareil de contrôle dans le domaine des transports par route, JO L 370 du
 31.12.1985, p. 8; modifié en dernier lieu par le règlement (UE) no 2016/130,
@@ -12053,11 +12051,6 @@ règlements du Conseil (CEE) no 3820/85 et (CEE) no 3821/85 concernant la
 législation sociale relative aux activités de transport routier et abrogeant la
 directive 88/599/CEE du Conseil, JO L 102 du 11.4.2006, p. 35; modifiée par
 la directive 2009/4/CE, JO L 21 du 24.1.2009, p. 39.
-Règlement (CE) no 561/2006 du Parlement européen et du Conseil du
-15 mars 2006 relatif à l’harmonisation de certaines dispositions de la législation sociale dans le domaine des transports par route, modifiant les règlements
-(CEE) no 3821/85 et (CE) no 2135/98 du Conseil et abrogeant le règlement
-(CEE) no 3820/85 du Conseil, JO L 102 du 11.4.2006, p. 1; modifié en dernier
-lieu par le règlement (UE) no 165/2014, JO L 60 du 28.2.2014, p. 1.
 
 171
 
@@ -12068,9 +12061,16 @@ Circulation routière
 Texte législatif de Titre et informations relatives à la publication du texte législatif de base et des actes modificateurs
 base UE
 
+Règlement (CE) no 561/2006 du Parlement européen et du Conseil du
+15 mars 2006 relatif à l’harmonisation de certaines dispositions de la législation sociale dans le domaine des transports par route, modifiant les règlements
+(CEE) no 3821/85 et (CE) no 2135/98 du Conseil et abrogeant le règlement
+(CEE) no 3820/85 du Conseil, JO L 102 du 11.4.2006, p. 1; modifié en dernier
+lieu par le règlement (UE) no 165/2014, JO L 60 du 28.2.2014, p. 1.
 Règlement (UE) no 165/2014 du Parlement européen et du Conseil du
+Règlement
+(UE)
 4 février 2014 relatif aux tachygraphes dans les transports routiers, abrogeant le
-règlement (CEE) no 3821/85 du Conseil concernant l’appareil de contrôle dans
+no 165/2014 règlement (CEE) no 3821/85 du Conseil concernant l’appareil de contrôle dans
 le domaine des transports par route et modifiant le règlement (CE) no 561/2006
 du Parlement européen et du Conseil relatif à l’harmonisation de certaines
 dispositions de la législation sociale dans le domaine des transports par route,
@@ -12082,8 +12082,8 @@ du Conseil en ce qui concerne les exigences applicables à la construction, aux
 essais, à l'installation, à l'utilisation et à la réparation des tachygraphes et de
 leurs composants, version du JO L 139 du 26.5.2016, p. 1.
 Règlement
-(UE)
-no 165/2014
+(CE)
+no 561/2006
 
 12
 
@@ -12105,16 +12105,12 @@ no 4802
 Règlement
 CEE-ONU
 no 5803
-Règlement
-CEE-ONU
-no 6804
 
 799
 800
 801
 802
 803
-804
 
 172
 
@@ -12136,14 +12132,9 @@ Règlement CEE-ONU no 5, du 30 septembre 1967, sur les prescriptions uniformes r
 véhicules à moteur émettant un faisceau-croisement asymétrique européen ou
 un faisceau-route ou les deux faisceaux; modifié en dernier lieu par la série
 d’amendements 03, en vigueur dès le 10 juin 2014 (Add.4 Rév.5).
-Règlement CEE-ONU no 6, du 15 octobre 1967, sur les prescriptions uniformes
-relatives à l’homologation des indicateurs de direction des véhicules à moteur et
-de leurs remorques; modifié en dernier lieu par la série d’amendements 01,
-complément 26, en vigueur dès le 15 juin 2015 (Add.5 Rév.6 Amend.1).
 
 Nouvelle expression selon ch. I de l’O du 16 nov. 2016, en vigueur depuis le
 15 janv. 2017 (RO 2016 5133). Il a été tenu compte de cette mod. dans tout le texte.
-RO 2005 3765
 RO 2005 3765
 RO 2005 3765
 RO 2005 3765
@@ -12156,6 +12147,9 @@ Exigences techniques requises pour les véhicules routiers. O
 No du règlement Titre du règlement avec compléments
 CEE-ONU
 
+Règlement
+CEE-ONU
+no 6804
 Règlement
 CEE-ONU
 no 7805
@@ -12182,6 +12176,7 @@ Règlement
 CEE-ONU
 no 14811
 
+804
 805
 806
 807
@@ -12190,6 +12185,10 @@ no 14811
 810
 811
 
+Règlement CEE-ONU no 6, du 15 octobre 1967, sur les prescriptions uniformes
+relatives à l’homologation des indicateurs de direction des véhicules à moteur et
+de leurs remorques; modifié en dernier lieu par la série d’amendements 01,
+complément 26, en vigueur dès le 15 juin 2015 (Add.5 Rév.6 Amend.1).
 Règlement CEE-ONU no 7, du 15 octobre 1967, sur les prescriptions uniformes
 relatives à l’homologation des feux-position (latéraux) avant et arrière, des
 feux-stop et des feux-encombrement pour véhicules à moteur et de leurs remorques; modifié en dernier lieu par la série d’amendements 02, complément 24, en vigueur dès le 8 octobre 2015 (Add.6 Rév.6 Amend.4).
@@ -12223,6 +12222,7 @@ ceintures de sécurité, les ancrages ISOFIX, les ancrages pour fixation supéri
 d’amendements 07, complément 6, en vigueur dès le 20 janvier 2016
 (Add.13 Rév.5 Amend.3).
 
+RO 2005 3765
 RO 2005 3765
 RO 2005 3765
 RO 2011 891
@@ -12474,8 +12474,8 @@ lieu par la révision 1, rectificatif 1, en vigueur dès le 24 juin 2009 (Add.32
 Rév.1 Corr.1).
 Règlement CEE-ONU no 34, du 1er juillet 1975, sur les prescriptions uniformes
 relatives à l’homologation des véhicules en ce qui concerne la prévention des
-risques d’incendie; modifié en dernier lieu par la série d’amendements 03, en
-vigueur dès le 15 juin 2015 (Add.33 Rév.2 Amend.2).
+risques d’incendie; modifié en dernier lieu par la série d’amendements 03,
+complément 1, en vigueur dès le 8 octobre 2016 (Add.33 Rév.2 Amend.3).
 Règlement CEE-ONU no 35, du 10 novembre 1975, sur les prescriptions
 uniformes relatives à l’homologation des véhicules à moteur en ce qui concerne
 la disposition des pédales de commande; modifié en dernier lieu par le complément 1, en vigueur dès le 10 octobre 2006 (Add.34 Rév.1 Amend.1).
@@ -12498,8 +12498,8 @@ lieu par la série d’amendements 01, en vigueur dès le 18 juin 2016
 (Add.38 Rév.2).
 Règlement CEE-ONU no 41, du 1er juin 1980, sur les prescriptions uniformes
 relatives à l’homologation des motocycles en ce qui concerne le bruit; modifié
-en dernier lieu par la série d’amendements 04, complément 3, en vigueur dès le
-20 janvier 2016 (Add.40 Rév.2 Amend.3).
+en dernier lieu par la série d’amendements 04, complément 4, en vigueur dès le
+8 octobre 2016 (Add.40 Rév.2 Amend.4).
 Règlement CEE-ONU no 42, du 1er juin 1980, sur les prescriptions uniformes
 relatives à l’homologation des véhicules en ce qui concerne leurs dispositifs de
 protection (pare-chocs, etc.) à l’avant et à l’arrière de ces véhicules; modifié en
@@ -12568,12 +12568,12 @@ Rév.2 Amend.3).
 Règlement CEE-ONU no 46, du 1er septembre 1981, sur les prescriptions
 uniformes relatives à l’homologation des systèmes de vision indirecte, et des
 véhicules à moteur en ce qui concerne le montage de ces systèmes; modifié en
-dernier lieu par la série d’amendements 04, complément 2, en vigueur dès le
-18 juin 2016 (Add.45 Rév.6).
+dernier lieu par la série d’amendements 04, complément 3, en vigueur dès le 8
+octobre 2016 (Add.45 Rév.6 Amend.1).
 Règlement CEE-ONU no 48, du 1er janvier 1982, sur les prescriptions uniformes relatives à l’homologation des véhicules en ce qui concerne
 l’installation des dispositifs d’éclairage et de signalisation lumineuse; modifié
 en dernier lieu par la série d’amendements 06, complément 6, en vigueur dès
-le 8 octobre 2015 (Add.47 Rév.12 Amend.2).
+le 8 octobre 2016 (Add.47 Rév.12 Amend.3).
 Règlement CEE-ONU no 49, du 15 avril 1982, sur les prescriptions uniformes
 concernant les mesures à prendre pour réduire les émissions de gaz polluants et
 de particules émises par les moteurs à allumage par compression utilisés pour la
@@ -12586,12 +12586,13 @@ Règlement CEE-ONU no 50, du 1er juin 1982, concernant les prescriptions
 uniformes relatives à l’homologation des feux-position, des feux-arrière, des
 feux-stop, des indicateurs de direction et des dispositifs d’éclairage de la plaque
 d’immatriculation arrière pour véhicules de la catégorie L; modifié en dernier
-lieu par le complément 17, en vigueur dès le 8 octobre 2015 (Add.49 Rév.3
-Amend.1).
+lieu par le complément 18, en vigueur dès le 8 octobre 2016 (Add.49 Rév.3
+Amend.2).
 Règlement CEE-ONU no 51, du 15 juillet 1982, sur les prescriptions uniformes
 relatives à l’homologation des véhicules à moteur ayant au moins quatre roues,
 en ce qui concerne les émissions sonores; modifié en dernier lieu par la série
-d’amendements 03, en vigueur dès le 20 janvier 2016 (Add.50 Rév.3).
+d’amendements 03, complément 1, en vigueur dès le 8 octobre 2016 (Add.50
+Rév.3 Amend.1).
 
 RO 2005 3765
 RO 2005 3765
@@ -12612,13 +12613,13 @@ CEE-ONU
 no 52
 Règlement
 CEE-ONU
-no 53
+n° 53
 Règlement
 CEE-ONU
 no 54834
 Règlement
 CEE-ONU
-no 55835
+n° 55835
 Règlement
 CEE-ONU
 no 56836
@@ -12650,15 +12651,15 @@ autocars (M2, M3) destinés au trafic de ligne de faible capacité (23 places
 conducteur compris); modifié en dernier lieu par la série d’amendements 01,
 complément 9, en vigueur dès le 10 novembre 2007 (Add.51 Rév.3).
 Règlement CEE-ONU no 53, du 1er février 1983, concernant les prescriptions
-uniformes relatives à l’homologation des véhicules de la catégorie L3 (motocycles) en ce qui concerne l’installation des dispositifs d’éclairage et de signalisation lumineuse; modifié en dernier lieu par la série d’amendements 01,
-complément 17, en vigueur dès le 8 octobre 2015 (Add.52 Rév.3 Amend.3).
+uniformes relatives à l’homologation des véhicules de la catégorie L3 (motocycles) en ce qui concerne l’installation des dispositifs d’éclairage et de signalisation lumineuse; modifié en dernier lieu par la série d’amendements 02, en
+vigueur dès le 8 octobre 2016 (Add.52 Rév.3 Amend.5).
 Règlement CEE-ONU no 54, du 1er mars 1983, sur les prescriptions uniformes
 relatives à l’homologation des pneumatiques pour véhicules utilitaires et leurs
 remorques; modifié en dernier lieu par le complément 20, en vigueur dès le
 20 janvier 2016 (Add.53 Rév.3 Amend.2).
 Règlement CEE-ONU no 55, du 1er mars 1983, sur les prescriptions uniformes
 relatives à l’homologation des pièces mécaniques d’attelage des ensembles de
-véhicules; modifié en dernier lieu par la série d’amendements 01, complément 4, en vigueur dès le 8 octobre 2015 (Add.54 Rév.2).
+véhicules; modifié en dernier lieu par la série d’amendements 01, complément 5, en vigueur dès le 8 octobre 2016 (Add.54 Rév.2 Amend.1).
 Règlement CEE-ONU no 56, du 15 juin 1983, concernant les prescriptions
 uniformes relatives à l’homologation des projecteurs pour cyclomoteurs et
 véhicules y assimilés; modifié en dernier lieu par la série d’amendements 01, en
@@ -12887,7 +12888,7 @@ CEE-ONU
 no 82849
 Règlement
 CEE-ONU
-no 83850
+n° 83850
 Règlement
 CEE-ONU
 no 84851
@@ -12924,8 +12925,8 @@ uniformes relatives à l’homologation des projecteurs pour cyclomoteurs équip
 d’amendements 01, en vigueur dès le 12 septembre 2001 (Add.81 Amend.1).
 Règlement CEE-ONU no 83, du 5 novembre 1989, sur les prescriptions uniformes relatives à l’homologation des véhicules en ce qui concerne l’émission
 de polluants selon les exigences du moteur en matière de carburant; modifié en
-dernier lieu par la série d’amendements 07, complément 1, en vigueur dès le
-29 janvier 2016 (Add.82 Rév.5 Amend.1).
+dernier lieu par la série d’amendements 07, complément 2, en vigueur dès le 8
+octobre 2016 (Add.82 Rév.5 Amend.2).
 Règlement CEE-ONU no 84, du 15 juillet 1990, sur les prescriptions uniformes
 relatives à l’homologation des véhicules à moteur équipés d’un moteur à
 combustion interne en ce qui concerne la mesure de la consommation de
@@ -13161,7 +13162,7 @@ CEE-ONU
 no 109867
 Règlement
 CEE-ONU
-no 110868
+n° 110868
 
 Règlement
 CEE-ONU
@@ -13187,8 +13188,8 @@ no 113871
 Règlement CEE-ONU no 107, du 18 juin 1998, sur les prescriptions uniformes
 relatives à l’homologation des véhicules des catégories M2 et M3 en ce qui
 concerne leurs caractéristiques générales de construction; modifié en dernier
-lieu par la série d’amendements 06, complément 4, en vigueur dès le 18 juin
-2016 (Add.106 Rév.6 Amend.3).
+lieu par la série d’amendements 06, complément 4, en vigueur dès le 8 octobre
+2016 (Add.106 Rév.6 Amend.5).
 Règlement CEE-ONU no 107, du 18 juin 1998, sur les prescriptions uniformes
 relatives à l’homologation des véhicules des catégories M2 et M3 en ce qui
 concerne leurs caractéristiques générales de construction; modifié en dernier
@@ -13200,10 +13201,9 @@ Règlement CEE-ONU no 110, du 28 décembre 2000, sur les prescriptions
 uniformes relatives à l’homologation:
 I des organes spéciaux pour l’alimentation du moteur au gaz naturel comprimé (GNC) sur les véhicules;
 II des véhicules munis d’organes spéciaux d’un type homologué pour
-l’alimentation du moteur au gaz naturel comprimé (GNC) en ce qui
-concerne l’installation de ces organes;
-modifié en dernier lieu par la série d’amendements 01, complément 4,
-en vigueur dès le 18 juin 2016 (Add.109 Rév.3 Amend.3).
+l’alimentation du moteur au gaz naturel comprimé (GNC) en ce qui concerne l’installation de ces organes;
+modifié en dernier lieu par la série d’amendements 02, en vigueur dès le 8
+octobre 2016 (Add.109 Rév.3 Amend.4).
 Règlement CEE-ONU no 111, du 28 décembre 2000, sur les prescriptions
 uniformes relatives à l’homologation des véhicules-citernes des catégories N et
 O en ce qui concerne la stabilité au retournement; modifié en dernier lieu par le
@@ -13392,7 +13392,7 @@ concerne la sécurité des piétons; modifié en dernier lieu par la série
 d’amendements 02, en vigueur dès le 18 juin 2016 (Add.126 Rév.2).
 Règlement CEE-ONU no 128, du 17 novembre 2012, sur les prescriptions
 uniformes concernant l’homologation des sources lumineuses à diodes électroluminescentes (DEL) destinées à être utilisées dans les feux homologués des
-véhicules à moteur et leur remorques; modifié en dernier lieu par le complément 4, en vigueur dès le 8 octobre 2015 (Add.127 Amend.4).
+véhicules à moteur et leur remorques; modifié en dernier lieu par le complément 5, en vigueur dès le 8 octobre 2016 (Add.127 Amend.5).
 Règlement CEE-ONU no 129, du 9 juillet 2013, sur les prescriptions uniformes
 relatives à l’homologation des dispositifs renforcés de retenue pour enfants
 (ECRS); modifié en dernier lieu par le complément 4, en vigueur dès le
@@ -13532,7 +13532,7 @@ Essais officiels des structures de protection contre la chute d’objets des tra
 
 14
 
-Normes EN
+Normes européennes
 
 EN no
 
