@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/337_337_337"
 title: "Verordnung vom 8. November 1978 über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung, BSV)"
 short: "BSV"
 lang: "de"
-version: "2017-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/337_337_337/20170401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-337_337_337-20170401-de-pdf-a.pdf"
+version: "2017-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/337_337_337/20170404/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-337_337_337-20170404-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Gewässern
 747.201.1
 
 (Binnenschifffahrtsverordnung, BSV)1
-vom 8. November 1978 (Stand am 1. April 2017)
+vom 8. November 1978 (Stand am 4. April 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24b Absätze 5 und 6 sowie 56 des Bundesgesetzes
@@ -4647,13 +4647,13 @@ Grundsatz
 1 Schiffe müssen ihrer Grösse und ihrem Verwendungszweck entsprechend ausge-
 
 rüstet sein.
-
 258
 
 Fassung gemäss Ziff. I der V vom 14. Okt. 2015, in Kraft seit 15. Febr. 2016
 (AS 2015 4351).
 259 Fassung gemäss Ziff. II 2 der V vom 22. Febr. 2017, in Kraft seit 1. April 2017
-(AS 2017 1657).
+(AS 2017 1657). Die Berichtigung vom 4. April 2017 betrifft nur den italienischen Text
+(AS 2017 2291).
 260 SR 832.30
 261 Aufgehoben durch Ziff. I der V vom 11. Sept. 1991, mit Wirkung seit 1. Jan. 1992
 (AS 1992 219).
