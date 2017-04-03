@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968"
 title: "Ordonnance du 19 décembre 1983 sur la prévention des accidents et des maladies professionnelles (Ordonnance sur la prévention des accidents, OPA)"
 short: "OPA"
 lang: "fr"
-version: "2017-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20170401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20170401-fr-pdf-a.pdf"
+version: "2017-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20170404/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20170404-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des maladies professionnelles
 832.30
 
 (Ordonnance sur la prévention des accidents, OPA)
-du 19 décembre 1983 (Etat le 1er avril 2017)
+du 19 décembre 1983 (Etat le 4 avril 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des
@@ -1024,6 +1024,7 @@ requises pour les véhicules routiers57 et de l’art. 129 de l’ordonnance du
 8 novembre 1978 sur la navigation intérieure58. Elle délègue l’élaboration de ces
 55
 56
+
 57
 58
 
@@ -1032,7 +1033,8 @@ requises pour les véhicules routiers57 et de l’art. 129 de l’ordonnance du
 Introduit par le ch. I de l’O du 25 avr. 2001, en vigueur depuis le 1er juin 2001
 (RO 2001 1393).
 Introduit par le ch. I de l’O du 22 fév. 2017, en vigueur depuis le 1er avr. 2017
-(RO 2017 1657).
+(RO 2017 1657). L’erratum du 4 avr. 2017 ne concerne que le texte italien
+(RO 2017 2291).
 RS 741.41
 RS 747.201.1
 
