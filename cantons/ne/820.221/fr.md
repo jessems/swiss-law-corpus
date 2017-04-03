@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "820.221"
 title: "Règlement d'exécution de la loi sur les mesures en faveur des invalides"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/56140/fr"
+version: "2017-04-04"
+source: "https://www.lexfind.ch/tolv/56142/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10571"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement d'exécution
 de la loi sur les mesures en faveur des invalides
 
 Etat au
-er
-1 août 2013
+4 avril 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les mesures en faveur des invalides, du 11 décembre 19721);
@@ -376,30 +375,28 @@ base des directives du département,
 et
 – l'excédent de dépenses calculé conformément aux articles 23 à 27 du
 présent règlement, après déduction des subventions de l'assuranceinvalidité à l'exploitation.
-Art. 20 Le subside d'exploitation est versé pour chaque pensionnaire jusqu'à
-l'âge légal AVS au plus tard.
+Art. 2021) 1En principe, l’Etat verse le subside d’exploitation pour chaque
+pensionnaire jusqu’à l’âge légal AVS.
+2
+
+Le subside peut être versé au-delà de l’âge légal AVS:
+
+a) lorsque le pensionnaire est entré dans l’établissement avant l’âge légal
+AVS;
+b) lorsque, après examen et validation par le SIAM, la situation particulière du
+pensionnaire en âge AVS justifie son placement dans un établissement au
+sens de l’article 1, lettres b et c ci-dessus.
 
 D. Pour les ateliers d'occupation
-Art. 2121) Les frais d'exploitation pris en charge par l'Etat représentent
+Art. 2122) Les frais d'exploitation pris en charge par l'Etat représentent
 l'excédent de dépenses calculé conformément aux articles 23 à 27 du présent
 règlement, après déduction des subventions de l'assurance-invalidité à
 l'exploitation.
 
 E. Dispositions communes
-Art. 2222) Si une personne morale ou une corporation de droit public exploite
+Art. 2223) Si une personne morale ou une corporation de droit public exploite
 plusieurs établissements, la participation de l'Etat fait l'objet d'un calcul spécial
 pour chacun d'eux.
-Charges prises en
-considération
-
-Art. 2323) 1Sont prises en considération les charges réelles occasionnées par
-une gestion judicieuse et économique et dûment comptabilisées, qu'elles
-soient couvertes par l'établissement lui-même ou par un fonds qui en dépend.
-2
-
-Sont notamment pris en considération:
-
-a) les salaires versés au personnel:
 
 19)
 
@@ -408,18 +405,27 @@ Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 
 er
 et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
 21)
-Teneur selon A du 15 août 2007 (FO 2007 N° 61)
+Teneur selon A du 4 avril 2017 (FO 2017 N° 14) avec effet immédiat
 22)
 Teneur selon A du 15 août 2007 (FO 2007 N° 61)
 23)
-Teneur selon A du 3 septembre 1997 (FO 1997 N° 68), A du 15 août 2007 (FO 2007 N° 61)
-er
-et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+Teneur selon A du 15 août 2007 (FO 2007 N° 61)
 20)
 
 6
 
 820.221
+Charges prises en
+considération
+
+Art. 2324) 1Sont prises en considération les charges réelles occasionnées par
+une gestion judicieuse et économique et dûment comptabilisées, qu'elles
+soient couvertes par l'établissement lui-même ou par un fonds qui en dépend.
+2
+
+Sont notamment pris en considération:
+
+a) les salaires versés au personnel:
 – en totalité, s'ils sont fixés par l'Etat ou en fonction d'une convention
 collective de travail dûment approuvée par lui;
 – jusqu'à concurrence de la rétribution accordée par l'Etat, à qualification
@@ -457,6 +463,16 @@ ans par exemple), ou être activés au bilan dans la mesure où ils entraînent
 une plus value des bâtiments;
 j) les frais d'aménagements extérieurs des bâtiments, dans la mesure où ils
 n'ont pas un caractère luxueux;
+
+24)
+
+Teneur selon A du 3 septembre 1997 (FO 1997 N° 68), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+
+7
+
+820.221
 k) l'amortissement des véhicules à moteur jusqu'à concurrence de 20% de leur
 prix d'acquisition, déduction faite des subventions fédérales ou cantonales
 éventuelles, des dons et du montant de reprise des anciens véhicules.
@@ -466,9 +482,6 @@ jusqu'à concurrence de 10% de la valeur résiduelle au bilan, sous réserve
 des dispositions prévues à la lettre h, deuxième tiret.
 Pour les ateliers d'occupation à vocation industrielle, cet amortissement
 peut être pris en considération jusqu'à concurrence de 20% de la valeur
-7
-
-820.221
 résiduelle au bilan, le SIAM étant toutefois autorisé à déroger à cette norme
 en cas de nécessité;
 m) les frais d'acquisition de biens immobiliers autres que les véhicules à
@@ -511,6 +524,10 @@ Sont notamment pris en considération:
 a) les contributions aux frais de pension versées par les pensionnaires ou
 leurs parents, subsidiairement par l'assistance publique ou par d'autres
 répondants;
+
+8
+
+820.221
 b) les sommes versées par le canton et les communes à titre de participation
 aux frais d'instruction publique;
 c) le rendement de la fortune;
@@ -522,9 +539,6 @@ en cas d'accident, de maladie ou de service militaire.
 
 Demeure réservé l'article 26.
 
-8
-
-820.221
 Recettes non
 prises en
 considération
@@ -546,7 +560,7 @@ Procédure
 Demande
 a) ordinaire
 
-Art. 2824) 1Un établissement ou atelier d'occupation ne peut prétendre à une
+Art. 2825) 1Un établissement ou atelier d'occupation ne peut prétendre à une
 participation aux frais d'exploitation enregistrés pendant un exercice déterminé
 que s'il adresse à cet effet une requête au SIAM dans les 6 mois qui suivent la
 clôture de cet exercice.
@@ -557,44 +571,41 @@ délivrée par le secrétariat aux maisons d'enfants et être accompagnée de
 toutes les pièces justificatives exigées.
 b) extraordinaire
 
-Art. 2925) Si un établissement ou atelier d'occupation éprouve des difficultés
+Art. 2926) Si un établissement ou atelier d'occupation éprouve des difficultés
 de trésorerie et qu'il est à même de l'établir, il peut obtenir du SIAM un ou des
 acomptes provisoires.
 
 Recours
 
-Art. 3026) Les décisions prises par le SIAM peuvent faire l'objet d'un recours
+Art. 3027) Les décisions prises par le SIAM peuvent faire l'objet d'un recours
 au département, puis au Tribunal cantonal, conformément à la loi sur
 l'organisation du Conseil d'Etat et de l'administration cantonale, du 22 mars
-198327), et à la loi sur la procédure et la juridiction administratives, du 27 juin
-197928).
 
-24)
-
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
-er
-et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
 25)
+
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
 er
 et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
 26)
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
 er
-et A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
 27)
-RSN 152.100
-28)
-RSN 152.130
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 
 9
 
 820.221
+198328), et à la loi sur la procédure et la juridiction administratives, du 27 juin
+197929).
+
 TITRE VII
 Octroi de subsides en cas de placement dans des établissements
 ou ateliers, homes, sis hors du canton, d'enfants, d'adolescents,
 d'invalides adultes domiciliés dans le canton
-Art. 3129) 1Les placements hors du canton dans un établissement ou un home
+Art. 3130) 1Les placements hors du canton dans un établissement ou un home
 d’enfants, d’adolescents ou d’adultes invalides domiciliés dans le canton, ou la
 fréquentation d’ateliers d’occupation hors du canton par ces mêmes personnes
 sont régis par la convention intercantonale relative aux institutions sociales
@@ -636,9 +647,23 @@ Sont en outre applicables, par analogie et lorsque les projets sont également
 subventionnés par l'assurance-invalidité, les directives de l'office des
 constructions fédérales concernant le calcul de la part du coût de construction
 à considérer dans l'octroi des subventions fédérales.
+
+28)
+
+RSN 152.100
+RSN 152.130
+30)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+29)
+
+10
+
+820.221
 Procédure
 
-Art. 3330) 1Les demandes de subventions à la construction doivent parvenir
+Art. 3331) 1Les demandes de subventions à la construction doivent parvenir
 au SIAM avant d'engager les dépenses.
 
 Document
@@ -650,19 +675,6 @@ demande
 L'institution doit, dans ce but, constituer un dossier complet comprenant:
 
 a) un rapport à l'appui des motifs justifiant la nécessité du projet;
-29)
-
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
-er
-et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
-30)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
-er
-et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
-
-10
-
-820.221
 b) un descriptif détaillé du projet architectural et pédagogique;
 c) un plan de situation (1:500 ou 1:1000) avec indication des constructions et
 des limites du terrain;
@@ -676,6 +688,7 @@ incendie et valeur de rendement, prix du m2 usuel dans la région, extrait du
 registre foncier;
 h) en cas de droit de superficie, la copie du contrat;
 i) en cas de location, la copie du contrat.
+
 Octroi
 
 Art. 34 Les décisions de subventions sont rendues conformément à la loi et
@@ -696,8 +709,8 @@ applicable aux demandes de subventions relatives à l'exercice 1988.
 2
 
 Il abroge le règlement d'exécution de la loi sur les mesures en faveur des
-invalides, du 30 avril 197431).
-Art. 3732) 1Le département est chargé de veiller à l'exécution du présent
+invalides, du 30 avril 197432).
+Art. 3733) 1Le département est chargé de veiller à l'exécution du présent
 règlement.
 2
 
@@ -705,9 +718,13 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 
 31)
-32)
 
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+32)
 RLN V 645
+33)
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
 
 11
