@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Convenzione del 26 ottobre 1979 sulla protezione fisica delle materie nucleari e degli impianti nucleari (con All.)"
 lang: "it"
-version: "2016-05-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20160508/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20160508-it-pdf-a.pdf"
+version: "2017-04-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20170405/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20170405-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 30 settembre 19864
 Istrumento di ratificazione depositato dalla Svizzera il 9 gennaio 1987
 Entrata in vigore per la Svizzera l’8 febbraio 1987
 
-(Stato 8 maggio 2016)
+(Stato 5 aprile 2017)
 
 Gli Stati partecipanti alla presente Convenzione,
 riconoscendo il diritto di ogni Stato a sviluppare e a utilizzare le applicazioni pacifiche dell’energia nucleare, nonché il loro legittimo interesse per i relativi vantaggi;
@@ -948,7 +948,7 @@ ed in vigore per la Svizzera dall’8 mag. 2016 (RU 2016 1487; FF 2008 985).
 
 Energia nucleare
 
-Campo d’applicazione il 26 gennaio 201621
+Campo d’applicazione il 5 aprile 201721
 Stati partecipanti
 
 Ratifica
@@ -990,7 +990,7 @@ Colombia
 Comore
 Comunità Europea
 dell’Energia Atomica
-(CEEA/EURATOM)***
+(CEEA/EURATOM)* **
 Congo (Kinshasa)
 Corea (Sud)*
 Costa d’Avorio
@@ -1153,10 +1153,10 @@ Costa d’Avorio
 
 Entrata in vigore
 
-RU 2005 1225, 2007 3933 5429, 2008 4493, 2009 3709, 2011 4903, 2014 123, 2015 5985
-e 2016 503.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 2005 1225, 2007 3933 5429, 2008 4493, 2009 3709, 2011 4903, 2014 123, 2015
+5985, 2016 503 e 2017 2539.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 Protezione fisica delle materie nucleari e degli impianti nucleari. Conv.
 
@@ -1427,6 +1427,7 @@ Monaco
 Mongolia
 Montenegro
 Mozambico*
+Myanmar
 Namibia
 Nauru
 Nicaragua
@@ -1451,7 +1452,6 @@ Isola di Man
 Jersey
 Repubblica Centrafricana
 Romania*
-Ruanda
 
 6 novembre
 16 dicembre
@@ -1472,6 +1472,7 @@ Ruanda
 28 maggio
 21 marzo
 3 marzo
+6 dicembre
 2 ottobre
 12 agosto
 10 dicembre
@@ -1496,7 +1497,6 @@ Ruanda
 11 dicembre
 20 febbraio
 23 novembre
-28 giugno
 
 20
 
@@ -1521,6 +1521,7 @@ Entrata in vigore
 1986
 2007 S
 2003 A
+2016 A
 2002 A
 2005 A
 2004 A
@@ -1545,7 +1546,6 @@ Entrata in vigore
 1991
 2008 A
 1993
-2002 A
 
 6 dicembre
 15 gennaio
@@ -1566,6 +1566,7 @@ Entrata in vigore
 8 febbraio
 3 giugno
 2 marzo
+5 gennaio
 1° novembre
 11 settembre
 9 gennaio
@@ -1590,7 +1591,6 @@ Entrata in vigore
 6 ottobre
 21 marzo
 23 dicembre
-28 luglio
 
 2002
 1998
@@ -1611,6 +1611,7 @@ Entrata in vigore
 1987
 2006
 2003
+2017
 2002
 2005
 2005
@@ -1635,7 +1636,6 @@ Entrata in vigore
 1991
 2008
 1993
-2002
 
 Protezione fisica delle materie nucleari e degli impianti nucleari. Conv.
 
@@ -1646,6 +1646,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ruanda
 Russia
 Saint Kitts e Nevis
 San Marino
@@ -1678,7 +1679,9 @@ Uruguay
 Uzbekistan
 Vietnam*
 Yemen
+Zambia
 
+28 giugno
 25 maggio
 29 agosto
 19 gennaio
@@ -1711,11 +1714,13 @@ Yemen
 9 febbraio
 4 ottobre
 31 maggio
+7 novembre
 
 0.732.031
 
 Entrata in vigore
 
+2002 A
 1983
 2008 A
 2015 A
@@ -1748,7 +1753,9 @@ Entrata in vigore
 1998 A
 2012 A
 2007 A
+2016 A
 
+28 luglio
 8 febbraio
 28 settembre
 18 febbraio
@@ -1781,7 +1788,9 @@ Entrata in vigore
 11 marzo
 3 novembre
 30 giugno
+7 dicembre
 
+2002
 1987
 2008
 2015
@@ -1814,6 +1823,7 @@ Entrata in vigore
 1998
 2012
 2007
+2016
 
 * Riserve e dichiarazioni.
 ** Obiezioni.
@@ -1829,7 +1839,6 @@ Trattati internazionali, 3003 Berna.
 Energia nucleare
 
 Obiezione
-Svizzera
 Il Governo della Confederazione Svizzera ha esaminato accuratamente la dichiarazione fatta dal Governo della Repubblica islamica del Pakistan al momento della
 sua adesione alla Convenzione sulla protezione fisica delle materie nucleari relativamente all’articolo 2 comma 2 di tale Convenzione.
 La denominazione assegnata a una dichiarazione, secondo la quale l’effetto legale di

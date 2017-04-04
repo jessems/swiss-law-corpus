@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Übereinkommen vom 26. Oktober 1979 über den physischen Schutz von Kernmaterial und Kernanlagen (mit Anhängen)"
 lang: "de"
-version: "2016-05-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20160508/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20160508-de-pdf-a.pdf"
+version: "2017-04-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20170405/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20170405-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 30. September 19864
 Schweizerische Ratifikationsurkunde hinterlegt am 9. Januar 1987
 In Kraft getreten für die Schweiz am 8. Februar 1987
 
-(Stand am 8. Mai 2016)
+(Stand am 5. April 2017)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anerkennung des Rechts aller Staaten auf Entwicklung und Anwendung der
@@ -129,8 +129,7 @@ einer Anlage des Absenders in dem betreffenden Staat bis zur Ankunft in einer An
 d)9 «Kernanlage» eine Anlage (einschliesslich dazugehöriger Gebäude und Ausrüstung), in der die Herstellung, Verarbeitung, Verwendung, Handhabung,
 Lagerung oder die endgültige Entsorgung von Kernmaterial stattfindet, wenn
 eine Beschädigung der Anlage oder Einwirkungen auf die Anlage zu einer
-erheblichen Strahlenbelastung oder zur Freisetzung erheblicher Mengen
-radioaktiver Stoffe führen könnten;
+erheblichen Strahlenbelastung oder zur Freisetzung erheblicher Mengen radioaktiver Stoffe führen könnten;
 e)10 «Sabotageakt» jede gegen eine Kernanlage oder gegen Kernmaterial, das
 genutzt, gelagert oder befördert wird, gerichtete vorsätzliche Handlung, welche die Gesundheit und Sicherheit des Personals oder der Öffentlichkeit oder
 welche die Umwelt durch Strahlenbelastung oder Freisetzung radioaktiver
@@ -432,10 +431,8 @@ der glaubhaften Androhung einer solchen Tat arbeiten die Vertragsstaaten in Übe
 folgt zusammen:
 a)
 
-Hat ein Vertragsstaat Kenntnis von einer glaubhaften Androhung eines
-Sabotageakts gegen Kernmaterial oder gegen eine Kernanlage in einem anderen Staat, so beschliesst er geeignete Massnahmen, die zu treffen sind, um
-den betreffenden Staat so bald wie möglich und gegebenenfalls auch die
-Internationale Atomenergie-Organisation und andere einschlägige internationale Organisationen von dieser Androhung zu unterrichten, mit dem Ziel,
+Hat ein Vertragsstaat Kenntnis von einer glaubhaften Androhung eines Sabotageakts gegen Kernmaterial oder gegen eine Kernanlage in einem anderen Staat, so beschliesst er geeignete Massnahmen, die zu treffen sind, um
+den betreffenden Staat so bald wie möglich und gegebenenfalls auch die Internationale Atomenergie-Organisation und andere einschlägige internationale Organisationen von dieser Androhung zu unterrichten, mit dem Ziel,
 den Sabotageakt zu verhindern;
 
 b)
@@ -1027,7 +1024,7 @@ BBl 2008 1153).
 
 Physischer Schutz von Kernmaterial und Kernanlagen. Übereink.
 
-Geltungsbereich am 26. Januar 201627
+Geltungsbereich am 5. April 201727
 Vertragsstaaten
 
 Ratifikation
@@ -1213,8 +1210,8 @@ Frankreich* **
 1991
 
 AS 2005 1225, 2007 3933 5429, 2008 4493, 2009 3709, 2011 4903, 2014 123,
-2015 5985, 2016 503. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
-der Internetseite des EDA: www.eda.admin.ch/vertraege).
+2015 5985, 2016 503 und 2017 2539. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 21
 
@@ -1452,6 +1449,7 @@ Monaco
 Mongolei
 Montenegro
 Mosambik*
+Myanmar
 Namibia
 Nauru
 Neuseeland
@@ -1474,14 +1472,13 @@ Portugal**
 Ruanda
 Rumänien*
 Russland
+Sambia
 San Marino
 Saudi-Arabien*
 Schweden**
 Schweiz**
 Senegal
 Serbien
-Seychellen
-Singapur*
 
 28. Oktober
 2003 B
@@ -1509,6 +1506,7 @@ Singapur*
 2007 N
 3. März
 2003 B
+6. Dezember 2016 B
 2. Oktober
 2002 B
 12. August
@@ -1545,6 +1543,7 @@ Singapur*
 23. November 1993
 25. Mai
 1983
+7. November 2016 B
 19. Januar
 2015 B
 7. Januar
@@ -1556,9 +1555,6 @@ Singapur*
 3. November 2003 B
 5. Februar
 2002 N
-13. August
-2003 B
-22. September 2014 B
 
 27. November 2003
 16. Januar
@@ -1583,6 +1579,8 @@ Singapur*
 2006
 2. März
 2003
+5. Januar
+2017
 1. November 2002
 11. September 2005
 18. Januar
@@ -1623,6 +1621,7 @@ Singapur*
 23. Dezember 1993
 8. Februar
 1987
+7. Dezember 2016
 18. Februar
 2015
 6. Februar
@@ -1634,9 +1633,6 @@ Singapur*
 3. Dezember 2003
 27. April
 1992
-12. September 2003
-22. Oktober
-2014
 23
 
 0.732.031
@@ -1651,6 +1647,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Seychellen
+Singapur*
 Slowakei
 Slowenien
 Spanien* **
@@ -1683,6 +1681,9 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern*
 
+13. August
+2003 B
+22. September 2014 B
 10. Februar
 1993 N
 7. Juli
@@ -1737,6 +1738,9 @@ Zypern*
 23. Juli
 1998 B
 
+12. September 2003
+22. Oktober
+2014
 1. Januar
 1993
 25. Juni
