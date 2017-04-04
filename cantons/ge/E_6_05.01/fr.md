@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 05.01"
 title: "Règlement d’exécution de la loi sur le notariat"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/170313/fr"
+version: "2017-04-05"
+source: "https://www.lexfind.ch/tolv/170314/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30929"
 format: "pdf"
 ---
@@ -83,28 +83,27 @@ judiciaire.(4)
 2 Le stagiaire doit consacrer tout son temps à l’étude où il travaille et aux administrations dans lesquelles il effectue les périodes de stage prévues par la loi; il ne peut avoir une autre
 occupation permanente.
 
-Chapitre III Examens
-Art. 7 Admission
-1 Ne peut être admis à subir l’examen prévu à l’article 41 de la loi que le candidat au bénéfice d’un certificat de stage, délivré par le département.
-2 Exception faite de l'épreuve sur le droit notarial, une session ne peut être organisée que si 2 candidats au moins le demandent. (7)
-3 Un émolument de 800 F doit être versé au département, préalablement à l’examen. (4)
-Art. 8 (11) Commission d’examens
-La commission d'examens se réunit à huis clos.
+Chapitre III(21) Examen
+Art. 7 (21) Admission
+1 Ne peut être admis à subir l'examen prévu à l'article 41 de la loi que le candidat au bénéfice du certificat officiel de stage, délivré par le département et justifiant que le candidat
+satisfait aux conditions de l'article 6.
+2 Une session d’examen est organisée entre le 1 er mars et le 31 mai de chaque année, à condition que 2 candidats au moins le demandent.
+3 Un émolument de 800 F doit être versé au département, préalablement à chaque session d’examen.
+Art. 8 (21) Nature de l'examen
 
-Art. 9 (7) Nature de l’examen
-1 L'examen comprend une épreuve de droit notarial, ainsi que des épreuves orales et écrites portant sur les connaissances théoriques et pratiques des candidats. L'examen se déroule
-à huis clos.(11)
-2 L'épreuve de droit notarial est éliminatoire.
-Art. 10 Epreuve de droit notarial (7)
-1 L'épreuve porte sur le droit notarial, la déontologie notariale et la gestion d'une étude. (7)
-2 Elle est passée devant une sous-commission formée de 2 notaires au moins.
-3 Le maximum est 6. L’épreuve est réussie si la note obtenue est au moins de 4.
-4 En cas de note égale ou supérieure à 5, l’épreuve est définitivement acquise.
-5 Le candidat peut demander à passer l'épreuve dès qu'il a accompli 3 ans de stage et après remise de l'attestation relative à l'aptitude à se présenter à l'examen de droit notarial,
-délivrée par son maître de stage.(15)
-6 Si le candidat échoue à 3 reprises, il ne peut se présenter à nouveau.
-7 En cas d’échec, le candidat peut recourir contre le résultat de l’épreuve auprès de la chambre administrative de la Cour de justice (14). Cette dernière ne peut contrôler que la légalité
-du résultat contesté, l’établissement arbitraire d’un fait étant assimilé à une violation du droit.(5)
+1 L'examen est de nature professionnelle. Il comprend l’épreuve de droit notarial et des épreuves orales et écrites portant sur les connaissances juridiques et pratiques des candidats.
+2 L'examen se déroule à huis clos.
+3 L’épreuve de droit notarial de même que les épreuves orales font l’objet d’un enregistrement sonore, à des fins de preuve quant au déroulement des épreuves, dans la mesure où le
+candidat ne s’y oppose pas.
+Art. 9 (21) Modalités et notation
+1 Les modalités de l'examen sont fixées par la commission d'examens (ci‑après : la commission) sous la forme d'une directive et les candidats en sont informés.
+2 Pour chaque épreuve, la note maximale est 6.
+3 Toute note égale ou supérieure à 5 est définitivement acquise, quels que soient les résultats obtenus aux autres épreuves.
+4 L'examen est réussi seulement si la note de 4 est obtenue pour l'épreuve de droit notarial et que la moyenne est de 4 pour les épreuves orales et de 4 pour les épreuves écrites.
+5 Est éliminatoire toute note inférieure ou égale à 1, écrits et oraux confondus. Entraîne également l'échec le fait d'avoir 2 notes inférieures à 3.
+6 Si le candidat échoue par trois fois, son échec est définitif.
+Art. 10(21) Epreuve de droit notarial (7)
+L'épreuve est orale et porte sur le droit notarial, la déontologie notariale et la gestion d'une étude.
 Art. 11(4) Epreuves orales
 1 Les épreuves orales sont au nombre de 4.
 2 Elles portent sur les branches suivantes :
@@ -113,23 +112,21 @@ b) droit immobilier et droit des obligations;
 c) droit de l'entreprise et droit fiscal;
 d) droit genevois dans les matières concernant le notariat. (7)
 Art. 12(4) Epreuves écrites
-1 Les épreuves écrites sont au nombre de 4, dont 3 consistent dans la rédaction d’un acte notarié, à laquelle peuvent s’ajouter des questions ponctuelles.
+1 Les épreuves écrites sont au nombre de 4, dont 3 au moins consistent dans la rédaction d’un acte notarié, à laquelle peuvent s’ajouter des questions ponctuelles. (21)
 2 Elles portent sur les branches suivantes :
-a) droit civil (sauf droits réels);
+a) droit civil;(21)
 b) droit immobilier;(7)
 c) droit des sociétés;
 d) droit fiscal fédéral et genevois.
-Art. 13(4) Modalités et notation
-1 La commission fixe les modalités de l’examen et en informe les candidats.
-2 Pour chaque épreuve le maximum est 6.
-3 Toute note égale ou supérieure à 5 est définitivement acquise, quels que soient les résultats obtenus aux autres épreuves.
-4 L'examen est réussi seulement si la moyenne est de 4 pour les épreuves écrites et de 4 pour les épreuves orales. (8)
-5 Est éliminatoire toute note inférieure ou égale à 1, écrits et oraux confondus. Entraîne également l'échec le fait d'avoir au moins 2 notes inférieures à 3 (écrits seulement). (8)
-6 En cas d’échec, le candidat ne peut se représenter au plus tôt qu’une année après. (8)
-7 Si le candidat échoue à 3 reprises, il ne peut se présenter à nouveau. (8)
-Art. 13A(5) Recours
-En cas d’échec, le candidat peut recourir contre le résultat de l’examen auprès de la chambre administrative de la Cour de justice (14). Cette dernière ne peut contrôler que la légalité du
-résultat contesté, l’établissement arbitraire d’un fait étant assimilé à une violation du droit.
+Art. 13(21) Commission d'examens
+1 La commission délègue le déroulement de chaque épreuve à une sous-commission de 3 membres. Celle-ci comporte au moins 1 notaire, exception étant faite de l'épreuve de droit
+notarial pour laquelle la sous-commission doit comprendre 2 notaires au moins.
+2 Les questions relatives à chaque épreuve sont préalablement soumises à la commission qui statue.
+3 De même, les notes obtenues par les candidats font l'objet, en séance plénière, d'une récapitulation constitutive d'une décision.
+4 La commission se réunit à huis clos.
+Art. 13A(21) Recours
+En cas d’échec, le candidat peut recourir contre le résultat de l’examen auprès de la chambre administrative de la Cour de justice. Cette dernière ne peut revoir que la légalité du
+résultat contesté, l'établissement arbitraire d'un fait étant assimilé à une violation du droit.
 
 Chapitre IV Nomination des notaires
 Art. 14(9) Choix des notaires et délivrance du brevet
@@ -172,9 +169,9 @@ de compensation, ni de nantissement.(2)
 5 Le notaire doit être en tout temps en mesure de remettre aux ayants droit tous les papiers-valeurs, titres et fonds qui lui ont été confiés. (2)
 
 Chapitre VII Dispositions finales et transitoires
-
 Art. 17 Clause abrogatoire
 Le règlement d’exécution de la loi sur le notariat, du 5 février 1943, est abrogé.
+
 Art. 18 Dispositions transitoires
 1 Les candidats titulaires d'une licence en droit ayant commencé leur stage avant l'entrée en vigueur des nouvelles dispositions demeurent soumis au régime des examens en vigueur
 au jour de leur inscription au registre du stage.
@@ -182,6 +179,10 @@ au jour de leur inscription au registre du stage.
 Modification du 27 août 2008
 
 3 Les dispositions du chapitre III s'appliquent, dès leur entrée en vigueur, à tous les candidats. (8)
+Modification du 29 mars 2017
+
+4 Les dispositions du chapitre III, dans leur teneur du 29 mars 2017, s'appliquent, dès leur entrée en vigueur, à tous les candidats. Toutefois, les candidats ayant réussi l’épreuve de
+droit notarial avant l’entrée en vigueur des nouvelles dispositions seront dispensés de cette épreuve pour leur prochaine session.(21)
 
 RSG
 
@@ -244,12 +245,14 @@ Entrée en vigueur
 04.09.2013
 11.11.2013
 15.05.2014
+29.03.2017
 
 03.09.2012
 05.06.2013
 11.09.2013
 11.11.2013
 15.05.2014
+05.04.2017
 
 Modifications :
 1. n.t. : dénomination du département (5)
@@ -280,3 +283,5 @@ n.t. : chap. IA, 3, 10/5
 18. n.t. : 4
 19. n.t. : rectification selon 7C/1, B 2 05 (5)
 20. n.t. : rectification selon 7C/1, B 2 05 (1/1, 5)
+21. n. : 18/4;
+n.t. : chap. III, 7, 8, 9, 10, 12/1, 12/2a, 13, 13A
