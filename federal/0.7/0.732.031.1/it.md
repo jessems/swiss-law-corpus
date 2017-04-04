@@ -4,8 +4,8 @@ sr: "0.732.031.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/286"
 title: "Modifica dell' 8 luglio 2005 della Convenzione del 26 ottobre 1979 sulla protezione fisica delle materie nucleari"
 lang: "it"
-version: "2016-05-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/286/20160508/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-286-20160508-it-pdf-a.pdf"
+version: "2017-04-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/286/20170405/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-286-20170405-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,15 +20,13 @@ Approvata dall’Assemblea federale il 13 giugno 20082
 Strumento di ratifica depositato dalla Svizzera il 15 ottobre 2008
 Entrata in vigore per la Svizzera l’8 maggio 2016
 
-(Stato 8 maggio 2016)
+(Stato 5 aprile 2017)
 
 1. Il titolo della Convenzione sulla protezione fisica delle materie nucleari, adottata
 il 26 ottobre 19793(qui di seguito denominata «la Convenzione») è sostituito dal
 titolo seguente:
-
 Convenzione
-sulla protezione fisica delle materie nucleari e degli
-impianti nucleari
+sulla protezione fisica delle materie nucleari e degli impianti nucleari
 2. Il preambolo della Convenzione è sostituito dal testo seguente:
 Gli Stati partecipanti alla presente Convenzione,
 riconoscendo il diritto di ogni Stato a sviluppare e a utilizzare le applicazioni pacifiche dell’energia nucleare, nonché il loro legittimo interesse per i relativi vantaggi;
@@ -46,6 +44,7 @@ qualsiasi Stato, sia in qualunque altra maniera incompatibile con i fini delle N
 Unite»;
 memori della Dichiarazione sulle misure intese a eliminare il terrorismo internazionale, allegata alla Risoluzione 49/60 adottata dall’Assemblea generale delle Nazioni
 Unite il 9 dicembre 1994;
+
 RU 2016 1487; FF 2008 985
 1
 Dal testo originale francese.
@@ -87,7 +86,6 @@ riconoscendo che una efficace protezione fisica delle materie nucleari e degli i
 materie e impianti, e nella certezza che tali materie e impianti sono, e continueranno
 a essere, oggetto di una protezione fisica rigorosa,
 hanno convenuto quanto segue:
-
 3. Nell’articolo 1 della Convenzione, dopo la lettera c), sono aggiunte due nuove
 lettere come segue:
 
@@ -104,15 +102,14 @@ e)
 
 con «sabotaggio» si intende qualsiasi atto deliberato contro un impianto
 nucleare oppure contro materie nucleari in fase di utilizzazione, immagazzinamento o trasporto che, direttamente o indirettamente, possa mettere a
+repentaglio la salute e la sicurezza del personale o della collettività, ovvero
 
 Protezione fisica delle materie nucleari. Mod. della Conv.
 
 0.732.031.1
 
-repentaglio la salute e la sicurezza del personale o della collettività, ovvero
 dell’ambiente a causa di un’esposizione a radiazioni o di emissione di materiali radioattivi.
-4. Dopo l’articolo 1 della Convenzione è aggiunto un nuovo articolo 1A dal
-seguente tenore:
+4. Dopo l’articolo 1 della Convenzione è aggiunto un nuovo articolo 1A dal seguente tenore:
 Art. 1 A
 Gli obiettivi della presente Convenzione consistono nell’instaurare e mantenere nel
 mondo intero una protezione fisica efficace delle materie nucleari e degli impianti
@@ -152,6 +149,7 @@ illeciti né preclude perseguimenti in virtù di altre legislazioni.
 
 5. La presente Convenzione non si applica a materie nucleari utilizzate o conservate
 a fini militari o a impianti nucleari contenenti dette materie.
+
 3
 
 0.732.031.1
@@ -211,13 +209,13 @@ nucleari si estende al trasporto internazionale di queste materie finché non è
 Principio C: Quadro giuridico e normativo
 Ogni Stato elabora e mantiene in vigore un quadro giuridico e normativo per regolamentare la protezione fisica. Esso include la definizione di prescrizioni di protezione fisica e la realizzazione di un sistema di valutazione e rilascio di licenze ovvero prevedrà altre procedure per la concessione di autorizzazioni. Esso contempla
 inoltre un sistema di ispezione degli impianti nucleari e del trasporto di materie
-nucleari per garantire l’osservanza delle disposizioni pertinenti e delle condizioni
 4
 
 Protezione fisica delle materie nucleari. Mod. della Conv.
 
 0.732.031.1
 
+nucleari per garantire l’osservanza delle disposizioni pertinenti e delle condizioni
 d’autorizzazione o degli altri documenti d’autorizzazione e per stabilire i mezzi
 necessari per farle applicare, incluse sanzioni efficaci.
 Principio D: Autorità competente
@@ -250,17 +248,18 @@ tecnici, di personale od organizzativi) che un eventuale aggressore sarebbe cost
 a eludere o superare per raggiungere i suoi obiettivi.
 Principio J: Garanzia della qualità
 Per garantire l’osservanza delle disposizioni sulle attività rilevanti ai fini della protezione fisica, sono definiti e attuati una politica e programmi di garanzia della qualità.
-Principio K: Piani di emergenza
-I titolari di licenze e le autorità competenti preparano e testano in modo appropriato
-piani di emergenza per reagire a sottrazioni non autorizzate di materie nucleari o ad
-atti di sabotaggio contro impianti o materie nucleari ovvero a tentativi di compiere
-tali atti.
+
 5
 
 0.732.031.1
 
 Energia nucleare
 
+Principio K: Piani di emergenza
+I titolari di licenze e le autorità competenti preparano e testano in modo appropriato
+piani di emergenza per reagire a sottrazioni non autorizzate di materie nucleari o ad
+atti di sabotaggio contro impianti o materie nucleari ovvero a tentativi di compiere
+tali atti.
 Principio L: Riservatezza
 Ogni Stato definisce le disposizioni sulla tutela della riservatezza dei dati la cui
 divulgazione non autorizzata potrebbe compromettere la protezione fisica di materie
@@ -299,15 +298,14 @@ sono state ricuperate in seguito a uno degli eventi summenzionati.
 
 Le modalità di attuazione di questa cooperazione sono definite dai Partecipanti
 interessati.
-3. In caso di sabotaggio di materie nucleari o di un impianto nucleare, o di minaccia
-credibile di un tale atto, i Partecipanti cooperano in ogni modo possibile, in conformità con la legislazione nazionale e con gli obblighi imposti dal diritto internazionale, secondo le seguenti modalità:
-
 6
 
 Protezione fisica delle materie nucleari. Mod. della Conv.
 
 0.732.031.1
 
+3. In caso di sabotaggio di materie nucleari o di un impianto nucleare, o di minaccia
+credibile di un tale atto, i Partecipanti cooperano in ogni modo possibile, in conformità con la legislazione nazionale e con gli obblighi imposti dal diritto internazionale, secondo le seguenti modalità:
 a)
 
 se un Partecipante è a conoscenza di una credibile minaccia di sabotaggio di
@@ -351,17 +349,16 @@ fisica degli impianti nucleari e delle materie nucleari in fase di utilizzazione
 nazionale, per proteggere il carattere riservato d’ogni informazione ricevuta a titolo
 confidenziale, nel quadro della presente Convenzione, da un altro Partecipante,
 oppure ottenuta durante un’operazione fatta nel quadro della presente Convenzione.
-Allorché i Partecipanti comunicano confidenzialmente informazioni a organizzazioni internazionali o a Stati che non partecipano alla presente Convenzione, vanno
-presi adeguati provvedimenti per proteggere la riservatezza. Ogni Partecipante
-comunica a terzi informazioni riservate fornite da un altro Partecipante soltanto
-previo consenso di quest’ultimo.
-
-7
+Allorché i Partecipanti comunicano confidenzialmente informazioni a organizzazio7
 
 0.732.031.1
 
 Energia nucleare
 
+ni internazionali o a Stati che non partecipano alla presente Convenzione, vanno
+presi adeguati provvedimenti per proteggere la riservatezza. Ogni Partecipante
+comunica a terzi informazioni riservate fornite da un altro Partecipante soltanto
+previo consenso di quest’ultimo.
 2. I Partecipanti non sono vincolati dalla presente Convenzione a fornire informazioni che la rispettiva legislazione nazionale non consente di comunicare o che
 pregiudicano la sicurezza nazionale o la protezione fisica di materie o impianti
 nucleari.
@@ -426,14 +423,18 @@ k)
 un atto che concorre alla commissione di uno dei reati di cui alle lettere a)–
 h) da parte di un gruppo di persone con obiettivi comuni. L’atto è compiuto
 intenzionalmente:
-i) al fine di facilitare l’attività criminale o assecondare gli scopi criminali
-del gruppo, laddove tale attività e scopi implicano la commissione di un
-reato di cui alle lettere a)–g),
-ii) sapendo che il suddetto gruppo intende compiere un reato di cui alle lettere a)–g);
 
 Protezione fisica delle materie nucleari. Mod. della Conv.
 
+i)
+ii)
+
 0.732.031.1
+
+al fine di facilitare l’attività criminale o assecondare gli scopi criminali
+del gruppo, laddove tale attività e scopi implicano la commissione di un
+reato di cui alle lettere a)–g),
+sapendo che il suddetto gruppo intende compiere un reato di cui alle lettere a)–g);
 
 è considerata da ogni Partecipante come un reato punibile in virtù del diritto nazionale.
 10. Dopo l’articolo 11 della Convenzione sono aggiunti due nuovi articoli,
@@ -464,15 +465,16 @@ materie nucleari rimangono sul territorio del Partecipante dove il reato è stat
 del reato rimane sul territorio del Partecipante in cui il reato è stato commesso, nulla,
 nella presente Convenzione, può essere interpretato come facente obbligo a detto
 Partecipante di fornire informazioni sulle procedure penali relative a tale reato.
-13. L’articolo 16 della Convenzione è sostituito dal seguente testo:
-1. Cinque anni dopo l’entrata in vigore della modifica adottata l’8 luglio 2005, il
-depositario convocherà una conferenza dei Partecipanti per esaminare l’applicazione
+
 9
 
 0.732.031.1
 
 Energia nucleare
 
+13. L’articolo 16 della Convenzione è sostituito dal seguente testo:
+1. Cinque anni dopo l’entrata in vigore della modifica adottata l’8 luglio 2005, il
+depositario convocherà una conferenza dei Partecipanti per esaminare l’applicazione
 della presente Convenzione e valutare l’efficacia del preambolo, del corpo normativo e degli allegati tenendo conto della situazione a quel momento.
 2. Successivamente, ogni quinquennio almeno, la maggioranza dei Partecipanti
 potrà ottenere la convocazione di analoghe conferenze, facendone istanza al depositario.
@@ -493,7 +495,7 @@ categoria I o II prima dell’irradiazione possono passare nella categoria immed
 
 Protezione fisica delle materie nucleari. Mod. della Conv.
 
-Campo d’applicazione l’11 maggio 20165
+Campo d’applicazione il 5 aprile 20175
 Stati partecipanti
 
 Ratifica
@@ -524,11 +526,12 @@ Colombia
 Comunità europea dell’energia
 atomica (CEEA/EURATOM)
 Corea (Sud)
+Costa d’Avorio
 Croazia
 Cuba
-Costa d’Avorio
 Danimarca* a
 Dominicana, Repubblica
+El Salvador
 Emirati Arabi Uniti
 Estonia
 Figi
@@ -537,8 +540,6 @@ Francia
 Gabon
 Georgia
 Germania
-Ghana
-Giamaica
 
 26 aprile
 25 aprile
@@ -634,11 +635,12 @@ Giamaica
 
 16 dicembre
 29 maggio
+10 febbraio
 11 settembre
 16 settembre
-10 febbraio
 19 maggio
 22 settembre
+20 dicembre
 31 luglio
 24 febbraio
 22 giugno
@@ -647,16 +649,15 @@ Giamaica
 20 marzo
 5 aprile
 21 ottobre
-12 dicembre
-10 gennaio
 
 2015 A
 2014
+2016
 2006
 2013
-2016
 2010
 2014
+2016
 2009
 2009
 2008
@@ -665,8 +666,6 @@ Giamaica
 2008
 2012
 2010
-2012
-2014
 
 8 maggio
 8 maggio
@@ -675,8 +674,7 @@ Giamaica
 8 maggio
 8 maggio
 8 maggio
-8 maggio
-8 maggio
+20 dicembre
 8 maggio
 8 maggio
 8 maggio
@@ -686,7 +684,6 @@ Giamaica
 8 maggio
 8 maggio
 
-2016
 2016
 2016
 2016
@@ -708,8 +705,9 @@ Giamaica
 
 Entrata in vigore
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 2016 1487 e 2017 2541.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 11
 
@@ -722,6 +720,8 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Ghana
+Giamaica
 Giappone
 Gibuti
 Giordania
@@ -734,6 +734,7 @@ Israele*
 Italia
 Kazakistan
 Kenya
+Kirghizistan
 Kuwait
 Lesotho
 Lettonia
@@ -742,6 +743,7 @@ Liechtenstein
 Lituania
 Lussemburgo
 Macedonia
+Madagascar
 Mali
 Malta
 Marocco
@@ -750,6 +752,7 @@ Mauritania
 Messico
 Moldova
 Montenegro
+Myanmar
 Nauru
 Nicaragua
 Niger
@@ -762,12 +765,9 @@ Paraguay
 Perù
 Polonia
 Portogallo
-Qatar
-Regno Unito
-Isola di Man
-Romania
-Russia
 
+12 dicembre
+10 gennaio
 27 giugno
 22 aprile
 7 ottobre
@@ -780,6 +780,7 @@ Russia
 8 luglio
 26 aprile
 1° agosto
+26 settembre
 1° aprile
 19 settembre
 23 novembre
@@ -788,6 +789,7 @@ Russia
 19 maggio
 24 febbraio
 25 novembre
+3 marzo
 27 gennaio
 16 settembre
 10 dicembre
@@ -796,6 +798,7 @@ Russia
 1° agosto
 22 dicembre
 1° aprile
+6 dicembre
 14 giugno
 8 aprile
 28 maggio
@@ -808,16 +811,13 @@ Russia
 27 marzo
 1° giugno
 26 novembre
-11 novembre
-8 aprile
-8 aprile
-6 febbraio
-19 settembre
 
 12
 
 Entrata in vigore
 
+2012
+2014
 2014
 2014
 2009
@@ -830,6 +830,7 @@ Entrata in vigore
 2015
 2011
 2007
+2016
 2016
 2012
 2010
@@ -838,6 +839,7 @@ Entrata in vigore
 2009
 2012
 2011
+2017
 2010
 2013
 2015
@@ -845,6 +847,7 @@ Entrata in vigore
 2008
 2012
 2008
+2016
 2016
 2010
 2016
@@ -858,11 +861,6 @@ Entrata in vigore
 2014
 2007
 2010
-2014
-2010
-2010
-2007
-2008
 
 8 maggio
 8 maggio
@@ -878,6 +876,7 @@ Entrata in vigore
 8 maggio
 8 maggio
 8 maggio
+26 settembre
 8 maggio
 8 maggio
 8 maggio
@@ -886,6 +885,7 @@ Entrata in vigore
 8 maggio
 8 maggio
 8 maggio
+3 marzo
 8 maggio
 8 maggio
 8 maggio
@@ -894,9 +894,7 @@ Entrata in vigore
 8 maggio
 8 maggio
 8 maggio
-8 maggio
-8 maggio
-8 maggio
+5 gennaio
 8 maggio
 8 maggio
 8 maggio
@@ -933,6 +931,7 @@ Entrata in vigore
 2016
 2016
 2016
+2017
 2016
 2016
 2016
@@ -941,8 +940,7 @@ Entrata in vigore
 2016
 2016
 2016
-2016
-2016
+2017
 2016
 2016
 2016
@@ -965,6 +963,11 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Qatar
+Regno Unito
+Isola di Man
+Romania
+Russia
 San Marino
 Santa Lucia
 Seicelle
@@ -976,6 +979,7 @@ Spagna
 Stati Uniti
 Svezia
 Svizzera
+Swaziland
 Tagikistan
 Tunisia
 Turchia*
@@ -986,6 +990,11 @@ Uruguay
 Uzbekistan
 Vietnam
 
+11 novembre
+8 aprile
+8 aprile
+6 febbraio
+19 settembre
 18 febbraio
 8 novembre
 9 gennaio
@@ -997,6 +1006,7 @@ Vietnam
 31 luglio
 23 marzo
 15 ottobre
+28 settembre
 10 luglio
 7 giugno
 8 luglio
@@ -1009,6 +1019,11 @@ Vietnam
 
 Entrata in vigore
 
+2014
+2010
+2010
+2007
+2008
 2015
 2012
 2006
@@ -1020,6 +1035,7 @@ Entrata in vigore
 2015
 2012
 2008
+2016
 2014
 2010
 2015
@@ -1046,11 +1062,23 @@ Entrata in vigore
 8 maggio
 8 maggio
 8 maggio
+28 ottobre
+8 maggio
+8 maggio
+8 maggio
+8 maggio
+8 maggio
 8 maggio
 8 maggio
 8 maggio
 8 maggio
 
+2016
+2016
+2016
+2016
+2016
+2016
 2016
 2016
 2016

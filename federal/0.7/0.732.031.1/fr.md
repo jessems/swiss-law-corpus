@@ -4,8 +4,8 @@ sr: "0.732.031.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/286"
 title: "Amendement du 8 juillet 2005 de la Convention du 26 octobre 1979 sur la protection physique des matières nucléaires"
 lang: "fr"
-version: "2016-05-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/286/20160508/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-286-20160508-fr-pdf-a.pdf"
+version: "2017-04-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/286/20170405/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-286-20170405-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 13 juin 20081
 Instrument de ratification déposé par la Suisse le 15 octobre 2008
 Entré en vigueur pour la Suisse le 8 mai 2016
 
-(Etat le 8 mai 2016)
+(Etat le 5 avril 2017)
 
 1. Le Titre de la Convention sur la protection physique des matières nucléaires2,
 adoptée le 26 octobre 1979 (ci-après dénommée «la Convention») est remplacé par
@@ -542,7 +542,7 @@ gray/heure (100 rads/heure) à 1 mètre de distance sans écran.
 
 Energie nucléaire
 
-Champ d’application le 11 mai 20164
+Champ d’application le 5 avril 20174
 Etats parties
 
 Ratification
@@ -579,6 +579,7 @@ Cuba
 Côte d’Ivoire
 Danemark* a
 Djibouti
+El Salvador
 Emirats arabes unis
 Espagne
 Estonie
@@ -586,8 +587,6 @@ Etats-Unis
 Fidji
 Finlande
 France
-Gabon
-Ghana
 
 26 avril
 25 avril
@@ -688,6 +687,7 @@ Ghana
 10 février
 19 mai
 22 avril
+20 décembre
 31 juillet
 9 novembre
 24 février
@@ -695,8 +695,6 @@ Ghana
 22 juin
 17 juin
 1er février
-20 mars
-12 décembre
 
 2015 A
 2014
@@ -705,6 +703,7 @@ Ghana
 2016
 2010
 2014
+2016
 2009
 2007
 2009
@@ -712,8 +711,6 @@ Ghana
 2008
 2011
 2013
-2008
-2012
 
 8 mai
 8 mai
@@ -722,8 +719,7 @@ Ghana
 8 mai
 8 mai
 8 mai
-8 mai
-8 mai
+20 décembre
 8 mai
 8 mai
 8 mai
@@ -732,7 +728,6 @@ Ghana
 8 mai
 8 mai
 
-2016
 2016
 2016
 2016
@@ -755,10 +750,9 @@ Ghana
 
 Entrée en vigueur
 
+RO 2016 1487, 2017 2541.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
-
-0.732.031.1
 
 Protection physique des matières nucléaires. Am. de la Conv.
 
@@ -767,6 +761,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Gabon
+Ghana
 Grèce
 Géorgie
 Hongrie
@@ -782,6 +778,7 @@ Japon
 Jordanie
 Kazakhstan
 Kenya
+Kirghizistan
 Koweït
 Lesotho
 Lettonie
@@ -790,6 +787,7 @@ Liechtenstein
 Lituanie
 Luxembourg
 Macédoine
+Madagascar
 Mali
 Malte
 Maroc
@@ -797,6 +795,7 @@ Mauritanie
 Mexique
 Moldova
 Monténégro
+Myanmar
 Nauru
 Nicaragua
 Niger
@@ -807,12 +806,9 @@ Ouzbékistan
 Pakistan
 Paraguay
 Pays-Bas b
-Pologne
-Portugal
-Pérou
-Qatar
-Roumanie
 
+20 mars
+12 décembre
 13 décembre
 5 avril
 4 décembre
@@ -828,6 +824,7 @@ Roumanie
 7 octobre
 26 avril
 1er août
+26 septembre
 1er avril
 19 septembre
 23 novembre
@@ -836,6 +833,7 @@ Roumanie
 19 mai
 24 février
 25 novembre
+3 mars
 27 janvier
 16 septembre
 10 décembre
@@ -843,6 +841,7 @@ Roumanie
 1er août
 22 décembre
 1er avril
+6 décembre
 14 juin
 8 avril
 28 mai
@@ -853,14 +852,13 @@ Roumanie
 24 mars
 11 mars
 17 avril
-1er juin
-26 novembre
-27 mars
-11 novembre
-6 février
+
+0.732.031.1
 
 Entrée en vigueur
 
+2008
+2012
 2011
 2012
 2008
@@ -876,6 +874,7 @@ Entrée en vigueur
 2009
 2011
 2007
+2016
 2016
 2012
 2010
@@ -884,12 +883,14 @@ Entrée en vigueur
 2009
 2012
 2011
+2017
 2010
 2013
 2015
 2008
 2012
 2008
+2016
 2016
 2010
 2016
@@ -901,11 +902,6 @@ Entrée en vigueur
 2016
 2016
 2011
-2007
-2010
-2014
-2014
-2007
 
 8 mai
 8 mai
@@ -924,6 +920,7 @@ Entrée en vigueur
 8 mai
 8 mai
 8 mai
+26 septembre
 8 mai
 8 mai
 8 mai
@@ -932,6 +929,7 @@ Entrée en vigueur
 8 mai
 8 mai
 8 mai
+3 mars
 8 mai
 8 mai
 8 mai
@@ -939,9 +937,7 @@ Entrée en vigueur
 8 mai
 8 mai
 8 mai
-8 mai
-8 mai
-8 mai
+5 janvier
 8 mai
 8 mai
 8 mai
@@ -979,6 +975,7 @@ Entrée en vigueur
 2016
 2016
 2016
+2017
 2016
 2016
 2016
@@ -986,8 +983,7 @@ Entrée en vigueur
 2016
 2016
 2016
-2016
-2016
+2017
 2016
 2016
 2016
@@ -1009,6 +1005,11 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Pologne
+Portugal
+Pérou
+Qatar
+Roumanie
 Royaume-Uni
 Ile de Man
 Russie
@@ -1023,6 +1024,7 @@ Slovaquie
 Slovénie
 Suisse
 Suède
+Swaziland
 Tadjikistan
 Tunisie
 Turkménistan
@@ -1031,6 +1033,11 @@ Ukraine
 Uruguay
 Vietnam
 
+1er juin
+26 novembre
+27 mars
+11 novembre
+6 février
 8 avril
 8 avril
 19 septembre
@@ -1045,6 +1052,7 @@ Vietnam
 1er septembre
 15 octobre
 23 mars
+28 septembre
 10 juillet
 7 juin
 22 septembre
@@ -1055,6 +1063,11 @@ Vietnam
 
 Entrée en vigueur
 
+2007
+2010
+2014
+2014
+2007
 2010
 2010
 2008
@@ -1069,6 +1082,7 @@ Entrée en vigueur
 2009
 2008
 2012
+2016
 2014
 2010
 2005
@@ -1096,9 +1110,21 @@ Entrée en vigueur
 8 mai
 8 mai
 8 mai
+28 octobre
+8 mai
+8 mai
+8 mai
+8 mai
+8 mai
 8 mai
 8 mai
 
+2016
+2016
+2016
+2016
+2016
+2016
 2016
 2016
 2016
