@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Convention du 26 octobre 1979 sur la protection physique des matières nucléaires et des installations nucléaires (avec annexes)"
 lang: "fr"
-version: "2016-05-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20160508/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20160508-fr-pdf-a.pdf"
+version: "2017-04-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20170405/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20170405-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 30 septembre 19863
 Instrument de ratification déposé par la Suisse le 9 janvier 1987
 Entrée en vigueur pour la Suisse le 8 février 1987
 
-(Etat le 8 mai 2016)
+(Etat le 5 avril 2017)
 
 Les Etats parties à la présente Convention,
 reconnaissant le droit de tous les Etats à développer et à utiliser les applications de
@@ -977,31 +977,41 @@ e)
 
 Non irradiéb)
 
+IIIc)
+
 I
 
 II
-
-IIIc)
 
 2 kg ou
 plus
 
 Moins de 2 kg
-mais plus de
-500 g
-
 500 g ou
-moins mais
+mais plus de 500 g moins mais
 plus de 15 g
 
 5 kg ou
 plus
-–
 
 Moins de 5 kg
-mais plus de
-1 kg
+mais plus de 1 kg
+
+–
+
 10 kg ou plus
+
+–
+
+–
+
+2 kg ou
+plus
+
+Moins de 2 kg
+500 g ou
+mais plus de 500 g moins mais
+plus de 15 g
 
 1 kg ou
 moins mais
@@ -1009,23 +1019,7 @@ plus de 15 g
 Moins de
 10 kg mais
 plus de 1 kg
-
-–
-
-–
-
 10 kg ou plus
-
-2 kg ou
-plus
-
-Moins de 2 kg
-mais plus de
-500 g
-
-500 g ou
-moins mais
-plus de 15 g
 
 Uranium appauvri
 ou naturel, thorium
@@ -1058,7 +1052,7 @@ FF 2008 1041).
 
 Energie nucléaire
 
-Champ d’application le 26 janvier 201620
+Champ d’application le 5 avril 201720
 Etats parties
 
 Ratification
@@ -1256,7 +1250,7 @@ Entrée en vigueur
 2004
 
 RO 2005 1225, 2007 3933 5429, 2008 4493, 2009 3709, 2011 4903, 2014 123,
-2015 5985, 2016 503.
+2015 5985, 2016 503, 2017 2539.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1528,6 +1522,7 @@ Monaco
 Mongolie
 Monténégro
 Mozambique*
+Myanmar
 Namibie
 Nauru
 Nicaragua
@@ -1549,7 +1544,6 @@ Philippines
 Pologne
 Portugal**
 Qatar*
-République centrafricaine
 
 23 avril
 29 septembre
@@ -1573,6 +1567,7 @@ République centrafricaine
 28 mai
 21 mars
 3 mars
+6 décembre
 2 octobre
 12 août
 10 décembre
@@ -1594,7 +1589,6 @@ République centrafricaine
 5 octobre
 6 septembre
 9 mars
-20 février
 
 22
 
@@ -1622,6 +1616,7 @@ Entrée en vigueur
 1986
 2007 S
 2003 A
+2016 A
 2002 A
 2005 A
 2004 A
@@ -1643,7 +1638,6 @@ Entrée en vigueur
 1983
 1991
 2004 A
-2008 A
 
 23 mai
 29 septembre
@@ -1667,6 +1661,7 @@ Entrée en vigueur
 8 février
 3 juin
 2 mars
+5 janvier
 1er novembre
 11 septembre
 9 janvier
@@ -1688,7 +1683,6 @@ Entrée en vigueur
 8 février
 6 octobre
 8 avril
-21 mars
 
 2004
 2010
@@ -1712,6 +1706,7 @@ Entrée en vigueur
 1987
 2006
 2003
+2017
 2002
 2005
 2005
@@ -1733,7 +1728,6 @@ Entrée en vigueur
 1987
 1991
 2004
-2008
 
 Protection physique des matières nucléaires et des installations nucléaires.
 Conv.
@@ -1745,6 +1739,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+République centrafricaine
 République dominicaine
 République tchèque
 Roumanie*
@@ -1779,7 +1774,9 @@ Ukraine
 Uruguay
 Vietnam*
 Yémen
+Zambie
 
+20 février
 30 avril
 24 mars
 23 novembre
@@ -1814,11 +1811,13 @@ Yémen
 24 octobre
 4 octobre
 31 mai
+7 novembre
 
 0.732.031
 
 Entrée en vigueur
 
+2008 A
 2009
 1993 S
 1993
@@ -1853,7 +1852,9 @@ Entrée en vigueur
 2003 A
 2012 A
 2007 A
+2016 A
 
+21 mars
 30 mai
 1er janvier
 23 décembre
@@ -1888,7 +1889,9 @@ Entrée en vigueur
 23 novembre
 3 novembre
 30 juin
+7 décembre
 
+2008
 2009
 1993
 1993
@@ -1923,8 +1926,10 @@ Entrée en vigueur
 2003
 2012
 2007
+2016
 
 * Réserves et déclarations.
+** Objections
 Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception de celles
 de la Suisse. Les textes en anglais peuvent être consultés à l’adresse du site Internet de
 l’Agence internationale de l’énergie atomique (AIEA)
