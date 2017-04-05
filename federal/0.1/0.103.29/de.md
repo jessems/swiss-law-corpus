@@ -4,8 +4,8 @@ sr: "0.103.29"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/234"
 title: "Übereinkommen vom 27. Februar 1995 zur Gründung des Internationalen Instituts für Demokratie und Wahlhilfe (International IDEA)"
 lang: "de"
-version: "2013-12-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/234/20131203/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-234-20131203-de-pdf-a.pdf"
+version: "2017-04-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/234/20170406/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-234-20170406-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 18. März 20052
 Schweizerische Beitrittsurkunde hinterlegt am 27. März 2006
 Für die Schweiz in Kraft getreten am 26. April 2006
 
-(Stand am 3. Dezember 2013)
+(Stand am 6. April 2017)
 
 Die Unterzeichnerparteien,
 in Anbetracht der Tatsache, dass sich der Gedanke der Demokratie, des Pluralismus
@@ -457,12 +457,13 @@ Generalsekretär hinterlegt, der Abschriften an alle Mitglieder des Instituts ü
 Geschehen zu Stockholm am 27. Februar 1995 in englischer Sprache.
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 3. Dezember 20134
+Geltungsbereich am 6. April 20174
 Vertragsstaaten
 
 Australien
 Barbados
 Belgien
+Benin
 Botsuana
 Chile
 Costa Rica
@@ -472,13 +473,14 @@ Dominikanische Republik
 Finnland
 Ghana
 Indien
+Indonesien
 Kanada
-Kap Verde
 
 4
 
 8
 
+Kap Verde
 Mauritius
 Mexiko
 Mongolei
@@ -494,5 +496,5 @@ Spanien
 Südafrika
 Uruguay
 
-AS 2006 1363 und 2014 91. Eine aktualisierte Fassung des Geltungsbereiches findet sich
-auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2006 1363, 2014 91 und 2017 2477. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
