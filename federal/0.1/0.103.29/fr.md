@@ -4,14 +4,14 @@ sr: "0.103.29"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/234"
 title: "Accord du 27 février 1995 instituant l'Institut international pour la démocratie et l'assistance électorale (International IDEA)"
 lang: "fr"
-version: "2013-12-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/234/20131203/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-234-20131203-fr-pdf-a.pdf"
+version: "2017-04-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/234/20170406/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-234-20170406-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.103.29
-
 Traduction1
+
+0.103.29
 
 Accord
 instituant l’Institut international pour la démocratie et
@@ -21,9 +21,7 @@ Approuvé par l’Assemblée fédérale le 18 mars 20052
 Instrument d’adhésion suisse déposé le 27 mars 2006
 Entré en vigueur pour la Suisse le 26 avril 2006
 
-(Etat le 3
-
-décembre 2013)
+(Etat le 6 avril 2017)
 
 Les Parties signataires,
 constatant que les notions de démocratie, de pluralisme et d’élections libres et équitables s’enracinent dans le monde;
@@ -48,7 +46,7 @@ sont convenues de ce qui suit:
 
 RO 2006 1363; FF 2004 3477
 1
-Traduction du texte original anglais.
+Texte original anglais.
 2
 RO 2006 1361
 
@@ -97,9 +95,6 @@ Art. II
 Objectifs et Activités
 
 1. L’Institut a pour objectifs:
-
-2
-
 a)
 
 de promouvoir et faire progresser la démocratie viable dans le monde;
@@ -130,15 +125,17 @@ en matière de processus électoraux démocratiques;
 
 g)
 
-de promouvoir la transparence et l’obligation de rendre des comptes, le professionnalisme et l’efficacité au niveau des processus électoraux dans le
-contexte du développement démocratique.
+de promouvoir la transparence et l’obligation de rendre des comptes, le professionnalisme et l’efficacité au niveau des processus électoraux dans le contexte du développement démocratique.
+
+2. Aux fins de la réalisation des objectifs précités, l’Institut peut entreprendre les
+types d’activités suivants:
+
+2
 
 International IDEA. Ac.
 
 0.103.29
 
-2. Aux fins de la réalisation des objectifs précités, l’Institut peut entreprendre les
-types d’activités suivants:
 a)
 
 mettre en place à l’échelle mondiale des réseaux dans le domaine des processus électoraux;
@@ -197,18 +194,19 @@ et professionnel se rapportant à la sphère d’activité de l’Institut.
 3. Une organisation non gouvernementale internationale peut à tout moment notifier
 au Secrétaire général sa demande d’adhésion à l’Institut en qualité de membre associé.
 4. Le nombre de membres associés ne doit à aucun moment excéder celui des membres de l’Institut.
-
-3
-
-0.103.29
 Art. V
-
-Droits de l’homme et libertés fondamentales
 
 Financement
 
 1. Le financement de l’Institut est assuré par des moyens tels que les contributions
 volontaires et les dons d’Etats ou d’autres instances, le produit de ses publications et
+
+3
+
+0.103.29
+
+Droits de l’homme et libertés fondamentales
+
 autres services, et le produit financier de fonds de placement, fondations et comptes
 bancaires.
 2. Les Parties au présent Accord ne sont pas tenues de fournir à l’Institut des aides
@@ -241,7 +239,8 @@ droit de vote. Les membres associés seront invités aux séances du Conseil. Il
 droit de participer ’aux séances du Conseil et d’y prendre la parole, mais n’ont ni le
 droit de vote ni celui de participer de quelque autre manière aux prises de décisions
 du Conseil.
-4. Le Conseil adopte son règlement intérieur et élit un président pour chaque séance.
+4. Le Conseil adopte son règlement intérieur et élit un président pour chaque
+séance.
 5. Le Conseil:
 
 4
@@ -272,8 +271,6 @@ f)
 
 nomme le Comité des candidatures;
 
-International IDEA. Ac.
-
 g)
 
 nomme les Commissaires aux comptes;
@@ -281,6 +278,8 @@ nomme les Commissaires aux comptes;
 h)
 
 ratifie le rapport annuel vérifié.
+
+International IDEA. Ac.
 
 0.103.29
 
@@ -332,11 +331,6 @@ b)
 
 élabore la politique générale de l’Institut sur la base des grandes orientations
 définies par le Conseil;
-5
-
-0.103.29
-
-Droits de l’homme et libertés fondamentales
 
 c)
 
@@ -345,6 +339,11 @@ nomme le Secrétaire général de l’Institut;
 d)
 
 approuve les programmes de travail et le budget annuels de l’Institut;
+5
+
+0.103.29
+
+Droits de l’homme et libertés fondamentales
 
 e)
 
@@ -401,14 +400,15 @@ Dissolution
 1. L’Institut peut être dissous lorsqu’une majorité des quatre cinquièmes de tous les
 membres et membres associés juge que l’Institut n’est plus nécessaire ou n’est plus
 en mesure de fonctionner efficacement.
+2. En cas de dissolution, tous les actifs de l’Institut restant après règlement de ses
+obligations légales seront distribués à des institutions ayant des finalités similaires à
+
 6
 
 International IDEA. Ac.
 
 0.103.29
 
-2. En cas de dissolution, tous les actifs de l’Institut restant après règlement de ses
-obligations légales seront distribués à des institutions ayant des finalités similaires à
 celles de l’Institut, sur décision du Conseil en concertation avec le Conseil
 d’administration.
 Art. XV
@@ -464,7 +464,7 @@ Fait à Stockholm, le 27 février 1995.
 
 International IDEA. Ac.
 
-Champ d’application le 3 décembre 20133
+Champ d’application le 6 avril 20173
 Etats parties
 
 Afrique du Sud
@@ -472,6 +472,7 @@ Allemagne
 Australie
 Barbade
 Belgique
+Bénin
 Botswana
 Canada
 Cap-Vert
@@ -484,6 +485,7 @@ Inde
 
 3
 
+Indonésie
 Ghana
 Maurice
 Mexique
@@ -499,7 +501,7 @@ Suède
 Suisse
 Uruguay
 
-RO 2006 1363, 2014 91
+RO 2006 1363, 2014 91, 2017 2477.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
