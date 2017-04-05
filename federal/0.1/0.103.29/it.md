@@ -4,8 +4,8 @@ sr: "0.103.29"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/234"
 title: "Accordo del 27 febbraio 1995 istitutivo dell'Istituto internazionale per la democrazia e l'assistenza elettorale (International IDEA)"
 lang: "it"
-version: "2013-12-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/234/20131203/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-234-20131203-it-pdf-a.pdf"
+version: "2017-04-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/234/20170406/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-234-20170406-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 18 marzo 20052
 Strumenti d’adesione svizzeri depositati il 27 marzo 2006
 Entrato in vigore per la Svizzera il 26 aprile 2006
 
-(Stato 3 dicembre 2013)
+(Stato 6 aprile 2017)
 
 Le Parti firmatarie,
 considerando che le nozioni di democrazia, di pluralismo e di elezioni libere ed eque
@@ -50,7 +50,7 @@ hanno convenuto quanto segue:
 
 RU 2006 1363; FF 2004 3281
 1
-Traduzione dal testo originale inglese.
+Dal testo originale inglese.
 2
 RU 2006 1361
 
@@ -461,7 +461,6 @@ Segretario generale la sua domanda di adesione al presente Accordo. Se la domand
 approvata dal Consiglio, l’Accordo entra in vigore per lo Stato o l’organizzazione
 intergovernativa in questione trenta giorni dopo la data del deposito del suo strumento
 di adesione.
-
 In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato il presente
 Accordo, redatto in un unico esemplare in lingua inglese depositato presso il Segretario generale che ne trasmetterà copie a tutti i membri dell’Istituto.
 Fatto a Stoccolma, il 27 febbraio 1995.
@@ -473,12 +472,13 @@ Fatto a Stoccolma, il 27 febbraio 1995.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d’applicazione il 3 dicembre 20133
+Campo d’applicazione il 6 aprile 20173
 Stati partecipanti
 
 Australia
 Barbados
 Belgio
+Benin
 Botswana
 Canada
 Capo Verde
@@ -496,6 +496,7 @@ Ghana
 8
 
 India
+Indonesia
 Maurizio
 Messico
 Mongolia
@@ -510,6 +511,6 @@ Svezia
 Svizzera
 Uruguay
 
-RU 2006 1363 e 2014 91.
+RU 2006 1363, 2014 91 e 2017 2477.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
