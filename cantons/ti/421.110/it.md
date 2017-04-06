@@ -1,19 +1,20 @@
 ---
 jurisdiction: "TI"
 number: "421.110"
-title: "Regolamento della legge sull’Università della Svizzera italiana, sulla Scuola universitaria professionale della Svizzera italiana e sugli Istituti di ricerca"
+title: "Regolamento della legge sull’Università della Svizzera italiana, sulla Scuola universitaria professionale della Svizzera italiana e sugli istituti di ricerca"
 lang: "it"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/124832/it"
+version: "2017-04-07"
+source: "https://www.lexfind.ch/tolv/124836/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22395"
 format: "pdf"
 ---
 
-5.3.1.1.1
+421.110
+
 Regolamento
 della legge sull’Università della Svizzera italiana,
 sulla Scuola universitaria professionale della Svizzera italiana
-e sugli Istituti di ricerca
+e sugli istituti di ricerca
 (del 18 febbraio 2014)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -60,21 +61,14 @@ segretariato.
 
 1
 
-Rettore USI
-2
-Art. 3a
-Il rettore dell’USI viene designato dal Consiglio di Stato nel Consiglio dell’USI tra i
+421.110
+Rettore USI1
+Art. 3a2 Il rettore dell’USI viene designato dal Consiglio di Stato nel Consiglio dell’USI tra i
 membri di nomina governativa.
-3
-
-Capitolo terzo
+Capitolo terzo3
 Affiliazione e associazione di enti terzi
-4
-
-Procedura di affiliazione
-5
-1L’affiliazione di una facoltà, di un dipartimento o di un istituto a USI o SUPSI è valutata
-Art. 3b
+Procedura di affiliazione4
+Art. 3b5 1L’affiliazione di una facoltà, di un dipartimento o di un istituto a USI o SUPSI è valutata
 in prima istanza dal Consiglio dell’USI o dal Consiglio della SUPSI. In tale procedura il consiglio
 tiene conto dei requisiti di cui agli art. 13 e 16 della legge.
 2L’accordo di affiliazione per essere valido deve essere approvato preliminarmente dal Consiglio
@@ -85,9 +79,7 @@ regola attraverso i contratti di prestazioni della scuola affiliante, che devono
 modificati. I contributi cantonali sono versati in modo integrale dall’ente affiliante all’ente affiliato
 secondo quanto specificato nell’accordo di affiliazione.
 Procedura di associazione
-6
-1L’associazione di un istituto pubblico o privato all’USI o alla SUPSI è valutata in prima
-Art. 3c
+Art. 3c6 1L’associazione di un istituto pubblico o privato all’USI o alla SUPSI è valutata in prima
 istanza dal Consiglio dell’USI o dal Consiglio della SUPSI tenendo conto dei requisiti di cui all’art.
 16 della legge o di requisiti equivalenti.
 2La proposta di associazione viene comunicata dal Consiglio dell’USI o dal Consiglio della SUPSI
@@ -96,8 +88,7 @@ al Consiglio di Stato, al quale spetta la ratifica definitiva.
 4Eventuali contributi cantonali vengono versati direttamente all’ente associato attraverso un
 contratto di prestazioni specifico.
 Capitolo quarto
-7
-Protezione della denominazione
+Protezione della denominazione7
 Denominazioni tutelate
 Art. 4
 Le denominazioni tutelate che necessitano di autorizzazione, inclusi i casi di
@@ -109,36 +100,31 @@ c) ateneo;
 d) politecnico (sostantivo e aggettivo);
 e) alta scuola (o altre accezioni corrispondenti ai termini «Hochschule» oppure «haute école»);
 f) facoltà;
-8
-g) …
+g) …8
 Effetti dell’autorizzazione
 1È vietato usare le denominazioni tutelate senza autorizzazione da parte delle scuole e
 Art. 5
 degli istituti che sul territorio cantonale offrono in proprio, attraverso terzi o per conto di terzi ed in
 forma completa o parziale, corsi di livello terziario volti all’ottenimento di titoli universitari (bachelor,
 master, dottorato).
-1
-
 Nota marginale modificata dal R 4.10.2016; in vigore dal 1.10.2016 - BU 2016, 415; precedente
 modifica: BU 2016, 340.
-2
-Art. modificato dal R 4.10.2016; in vigore dal 1.10.2016 - BU 2016, 415; precedente modifica: BU
+2 Art. modificato dal R 4.10.2016; in vigore dal 1.10.2016 - BU 2016, 415; precedente modifica: BU
 2016, 340.
-3
-Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
+3 Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
 4
 Nota marginale modificata dal R 4.10.2016; in vigore dal 1.10.2016 - BU 2016, 415; precedente
 modifica: BU 2016, 340.
-5
-Art. modificato dal R 4.10.2016; in vigore dal 1.10.2016 - BU 2016, 415; precedente modifica: BU
+5 Art. modificato dal R 4.10.2016; in vigore dal 1.10.2016 - BU 2016, 415; precedente modifica: BU
 2016, 340.
-6
-Art. introdotto dal R 4.10.2016; in vigore dal 1.10.2016 - BU 2016, 415.
-7
-Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
-8
-Lett. abrogata dal R 24.2.2016; in vigore dal 26.2.2016 - BU 2016, 95.
+6 Art. introdotto dal R 4.10.2016; in vigore dal 1.10.2016 - BU 2016, 415.
+7 Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
+8 Lett. abrogata dal R 24.2.2016; in vigore dal 26.2.2016 - BU 2016, 95.
+1
 
+2
+
+421.110
 2L’utilizzo senza autorizzazione delle denominazioni tutelate è precluso ai soggetti di cui al cpv. 1
 
 nelle forme seguenti:
@@ -198,6 +184,9 @@ a) la denominazione e la sede;
 b) lo status dell’autorizzazione;
 c) lo status di accreditamento istituzionale.
 
+3
+
+421.110
 Vigilanza
 Art. 12
 Il Dipartimento vigila affinché siano rispettate le prescrizioni in materia di protezione
@@ -210,8 +199,7 @@ c) chiede alle scuole o agli istituti l’immediata rettifica delle informazioni
 ingannevoli fornite a terzi;
 d) segnala all’autorità penale i casi di cui all’art. 14 cpv. 10 della legge.
 Capitolo quinto
-9
-Istituti di ricerca
+Istituti di ricerca9
 Modalità per i contributi
 1I contributi di cui all’art. 16 cpv. 3 della legge possono essere erogati:
 Art. 13
@@ -235,8 +223,7 @@ Art. 15
 La valorizzazione dei risultati della ricerca deve essere prevista espressamente dallo
 statuto dell’Istituto che richiede i contributi cantonali.
 Capitolo sesto
-10
-Contenzioso
+Contenzioso10
 Autorità di ricorso
 Art. 16
 Oltre a quanto previsto dagli art. 11a e 14 della legge, contro tutte le decisioni emanate
@@ -244,7 +231,28 @@ in ultima istanza dagli organi o dalle autorità dell’USI o della SUPSI nonch�
 in applicazione della legge e del regolamento, è dato ricorso al Tribunale cantonale
 amministrativo.
 Capitolo settimo
-11
+Contributi cantonali ai cantoni universitari11
+Pagamento dei contributi
+Art. 16a12 I pagamenti ai Cantoni universitari dei contributi del Cantone Ticino previsti
+dall’Accordo intercantonale sulle università del 20 febbraio 1997 e dall’Accordo intercantonale
+sulle scuole universitarie professionali del 4 giugno 1998, nonché quelli agli organi intercantonali
+previsti dall’Accordo intercantonale nel settore delle scuole universitarie svizzere del 20 giugno
+2013 e dalla Convenzione tra la Confederazione e i cantoni sulla cooperazione nel settore
+universitario del 12 novembre 2014 avvengono su autorizzazione dell’Area degli studi universitari
+della DCSU.
+Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
+Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
+11 Titolo modificato dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 80; precedente modifica: BU 2016,
+340.
+12 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 80.
+9
+
+10
+
+4
+
+421.110
+Capitolo ottavo13
 Norme finali
 Abrogazione
 Art. 17
@@ -254,16 +262,13 @@ abrogato.
 Entrata in vigore
 Art. 18
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-12
-esecutivi ed entra immediatamente in vigore.
-9
-
-Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
-Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
-11
-Titolo modificato dal R 12.7.2016; in vigore dal 1.8.2016 - BU 2016, 340.
-12
-Entrata in vigore: 21 febbraio 2014 - BU 2014, 109.
-10
+esecutivi ed entra immediatamente in vigore.14
 
 Pubblicato nel BU 2014, 109.
+
+13
+14
+
+Capitolo introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 80.
+Entrata in vigore: 21 febbraio 2014 - BU 2014, 109.
+5
