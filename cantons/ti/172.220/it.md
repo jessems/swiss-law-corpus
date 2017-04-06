@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2016-12-23"
-source: "https://www.lexfind.ch/tolv/123405/it"
+version: "2017-04-07"
+source: "https://www.lexfind.ch/tolv/123407/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -2053,34 +2053,6 @@ Sezione Amministrativa DECS
 
 NO
 
-L
-
-2.5.4.1
-
-34
-
-calcolo sussidi ai comuni sugli stipendi dei docenti
-
-CdS
-
-DS
-
-SI
-
-L
-
-2.5.4.1
-
-80 cpv. 2
-
-deroghe durata ore-lezione
-
-CdS
-
-DECS
-
-NO
-
 VOLUME 5
 Atto
 
@@ -2089,67 +2061,6 @@ No.
 Art.
 
 Oggetto
-
-Competenza
-originaria
-CdS
-
-Delega a
-
-Reclamo
-
-L
-
-5.2.2.1
-
-4
-
-istituzione di commissioni di vigilanza scolastiche
-
-DFP
-
-NO
-
-DL
-
-5.3.3.2.1
-
-approvazione pagamenti relativi all’accordo
-intercantonale sulla partecipazione al finanziamento
-delle università
-
-CdS / DECS
-
-Area studi universitari
-
-NO
-
-DL
-
-5.3.3.3.2
-
-approvazione pagamenti relativi all’accordo
-intercantonale sulle scuole universitarie professionali
-
-CdS / DECS
-
-Area studi universitari
-
-NO
-
-DL
-
-BU 2001,
-133
-
-approvazione pagamenti relativi al concordato
-intercantonale sul coordinamento universitario
-
-CdS / DECS
-
-Area studi universitari
-
-NO
 
 L
 
@@ -2160,12 +2071,6 @@ L
 determinazione del contributo globale, fino a
 concorrenza di CHF 100'000.–
 
-CdS
-
-DECS
-
-NO
-
 L
 
 5.5.1.2
@@ -2173,6 +2078,18 @@ L
 6 cpv. 1
 
 stipulazione dei contratti di prestazione
+
+Competenza
+originaria
+CdS
+
+Delega a
+
+Reclamo
+
+DECS
+
+NO
 
 CdS
 
@@ -2224,6 +2141,8 @@ cantonale
 
 NO
 
+Atto No.
+
 Art.
 
 Oggetto
@@ -2231,12 +2150,6 @@ Oggetto
 Delega a
 
 Reclamo
-
-VOLUME 6
-Atto No.
-
-Competenza
-originaria
 
 L
 
@@ -2247,13 +2160,9 @@ L
 competenze finanziarie per il sussidiamento, la
 partecipazione alla gestione e la gestione autonoma
 
+Competenza
+originaria
 CdS
-
-DSS fino a fr. 100'000.–
-NO
-Divisione fino a fr. 30'000.–
-Ufficio del medico cantonale fino a fr.
-10'000.–
 
 L
 
@@ -2292,6 +2201,21 @@ perseguimento penale dell’alienazione di patrimonio
 Legge
 germinale umano o prodotti di embrioni o feti
 sanitaria in
+
+CdS
+
+Ufficio di sanità coadiuvato dal Medico NO
+cantonale, salvo i casi di particolare
+gravità, di competenza del Ministero
+
+VOLUME 6
+
+DSS fino a fr. 100'000.–
+NO
+Divisione fino a fr. 30'000.–
+Ufficio del medico cantonale fino a fr.
+10'000.–
+
 combinazio
 ne con art
 32 cpv. 2
@@ -2301,11 +2225,6 @@ sulla
 procreazion
 e
 
-CdS
-
-Ufficio di sanità coadiuvato dal Medico NO
-cantonale, salvo i casi di particolare
-gravità, di competenza del Ministero
 pubblico
 
 L
@@ -2335,8 +2254,18 @@ L
 
 6.1.1.1
 
+Ufficio di sanità coadiuvato dal Medico NO
+cantonale, salvo i casi di particolare
+gravità, di competenza del Ministero
+pubblico
+
+L
+
+6.1.1.1
+
 13 cpv. 1
 contravvenzioni alla Legge sulla medicina sulla
+CdS
 Legge
 procreazione
 sanitaria in
@@ -2346,21 +2275,8 @@ ne con art.
 medicina
 sulla
 procreazion
-
-Ufficio di sanità coadiuvato dal Medico NO
-cantonale, salvo i casi di particolare
-gravità, di competenza del Ministero
-pubblico
-
-CdS
-
 e
 23 cpv. 1
-
-L
-
-6.1.1.1
-
 nulla osta per il rilascio del numero RCC per la
 DSS
 fatturazione LAMal in ambito di moratoria (art. 55a LAMal)
@@ -2382,11 +2298,11 @@ combinazio
 ne con 34
 LPMed
 
-DSS
-
 Ufficio di sanità
 
 NO
+
+DSS
 
 L
 
@@ -2470,13 +2386,7 @@ L
 6.1.1.1
 
 23 cpv. 1
-
-DSS, sentito il preavviso della
-
-NO
-
 misure disciplinari per violazione degli obblighi professionali DSS
-
 Legge
 da parte di un operatore esercitante una professione
 sanitaria in medica universitaria
@@ -2484,7 +2394,10 @@ combinazio
 ne con 43
 LPMed
 
+DSS, sentito il preavviso della
 Commissione di vigilanza sanitaria
+
+NO
 
 L
 
@@ -2498,14 +2411,14 @@ combinazio
 ne con 58
 LPMed
 
-DSS
-
 Ufficio di sanità coadiuvato dal
 NO
 Medico, dal Farmacista e dal
 Veterinario cantonali, salvo i casi di
 particolare gravità, di competenza del
 Ministero pubblico
+
+DSS
 
 L
 
@@ -2580,12 +2493,10 @@ combinazio
 ne con 13
 cpv. 3
 Legge sui
+trapianti
 
 Autorità di vigilanza sulle tutele
 
-NO
-
-trapianti
 L
 
 6.1.1.1
@@ -2599,8 +2510,6 @@ ne con 70
 Legge sui
 trapianti
 
-DSS
-
 Ufficio di sanità coadiuvato dal Medico NO
 cantonale, salvo i casi di particolare
 gravità, di competenza del Ministero
@@ -2611,18 +2520,23 @@ L
 6.1.1.1
 
 23 cpv. 1
-ordine di provvedere alla misurazione della concentrazione DSS
 Legge
+
+DSS
+
+ordine di provvedere alla misurazione della concentrazione DSS
 di radon
-sanitaria in
-combinazio
-ne con 111
-ORap
 
 Ufficio di sanità
 
 NO
 
+NO
+
+sanitaria in
+combinazio
+ne con 111
+ORap
 L
 
 6.1.1.1
@@ -2708,16 +2622,16 @@ Legge
 attuate le misure di risanamento
 sanitaria in
 combinazio
-ne con 116
-cpv. 2
-ORap
-
-DSS
 
 Ufficio di sanità
 
 NO
 
+DSS
+
+ne con 116
+cpv. 2
+ORap
 L
 
 6.1.1.1
@@ -2868,6 +2782,7 @@ L
 63 cpv. 2
 
 concessione autorizzazioni d’esercizio terapisti
+complementari
 
 DSS
 
@@ -2875,7 +2790,6 @@ Ufficio di sanità
 
 NO
 
-complementari
 L
 
 6.1.1.1
@@ -2924,11 +2838,11 @@ L
 
 autorizzazione per supplenze
 
-DSS
-
 Ufficio di sanità
 
 NO
+
+DSS
 
 L
 
@@ -3094,6 +3008,7 @@ sanitaria in formula magistralis, la formula officinalis o una propria
 combinazio formula
 ne con 9
 LATer e 6
+OAM
 
 CdS
 
@@ -3101,7 +3016,6 @@ Ufficio di sanità
 
 NO
 
-OAM
 L
 
 6.1.1.1
@@ -3128,11 +3042,6 @@ L
 90 Legge
 autorizzazione alla vendita per corrispondenza di
 sanitaria in medicamenti
-combinazio
-ne con 27
-cpv. 4
-LATer, art.
-29 OM
 
 CdS
 
@@ -3140,6 +3049,11 @@ Ufficio di sanità
 
 NO
 
+combinazio
+ne con 27
+cpv. 4
+LATer, art.
+29 OM
 L
 
 6.1.1.1
@@ -3200,20 +3114,15 @@ L
 90 Legge
 adozione di provvedimenti amministrativi in caso di pericolo CdS
 sanitaria in grave e immediato per la salute
+combinazio
+ne con 58
+cpv. 5
+LATer
 
 Farmacista cantonale
 
 NO
 
-sorveglianza sulla legalità della fabbricazione, dello
-smercio, della dispensazione e della pubblicità di agenti
-terapeutici; diritto di ottenere prelievi gratuiti; notificazione
-all’Istituto
-
-combinazio
-ne con 58
-cpv. 5
-LATer
 L
 
 6.1.1.1
@@ -3227,18 +3136,21 @@ cpv. 2 lett. a
 e cpv. 3
 LATer
 
-L
-
-6.1.1.1
-
-L
-
-CdS
-
 Farmacista cantonale /
 Ufficio di sanità
 
 NO
+
+sorveglianza sulla legalità della fabbricazione, dello
+smercio, della dispensazione e della pubblicità di agenti
+terapeutici; diritto di ottenere prelievi gratuiti; notificazione
+all’Istituto
+
+CdS
+
+L
+
+6.1.1.1
 
 90 Legge
 sequestro e conservazione d’ufficio di agenti terapeutici
@@ -3254,6 +3166,8 @@ I funzionari di cui all’art. 99 Legge
 sanitaria
 
 NO
+
+L
 
 6.1.1.1
 
@@ -3299,6 +3213,10 @@ perseguimento penale
 sanitaria in
 combinazio
 ne con 90
+cpv. 2, 3
+LATer
+
+CdS
 
 Ufficio di sanità coadiuvato dal
 NO
@@ -3306,10 +3224,6 @@ Farmacista cantonale, salvo i casi di
 particolare gravità, di competenza del
 Ministero pubblico
 
-CdS
-
-cpv. 2, 3
-LATer
 L
 
 6.1.1.1
@@ -3333,6 +3247,8 @@ L
 
 95 cpv. 4
 
+multe
+
 CdS
 
 Ufficio di sanità
@@ -3340,20 +3256,24 @@ Ufficio di sanità
 NO
 
 L
-L
 
-6.1.1.1
 6.1.1.1
 
 96 cpv. 1
+
 confisca e altre misure
-97 cpv. 1, 2
 
 DSS
 
 Ufficio di sanità
 
 NO
+
+L
+
+6.1.1.1
+
+97 cpv. 1, 2
 
 L
 
@@ -3505,8 +3425,6 @@ Ufficio dell’abitazione
 
 NO
 
-multe
-
 DL
 
 6.4.10.3
@@ -3532,6 +3450,33 @@ Reclamo
 Ufficio del veterinario cantonale
 
 NO
+
+VOLUME 8
+Atto
+
+No.
+
+Art.
+
+Oggetto
+
+L
+
+8.3.1.1
+
+11 cpv. 2
+
+multe
+
+DIPARTIMENTO DELLE ISTITUZIONI (DI)
+
+Atto
+
+No.
+
+Art.
+
+Oggetto
 
 Competenza
 originaria
@@ -3573,31 +3518,6 @@ Dipartimento fino a fr. 30’000.–
 
 NO
 
-VOLUME 8
-Atto
-
-No.
-
-Art.
-
-Oggetto
-
-L
-
-8.3.1.1
-
-11 cpv. 2
-
-multe
-
-DIPARTIMENTO DELLE ISTITUZIONI (DI)
-Atto
-
-No.
-
-Art.
-
-Oggetto
 acquisto, manutenzione, sostituzione attrezzature
 tecniche dell’Ufficio tecnico della Sezione della
 circolazione
@@ -3679,10 +3599,6 @@ Ufficiale Capoarea fino a fr. 10’000.– NO
 Comandante fino a fr. 30’000.–
 Dipartimento fino a fr. 100’000.–
 
-R
-
-1.4.2.1.1
-
 spese detenuti, rimpatrio stranieri e servizio di
 CdS
 sorveglianza strade nazionali, indennità a interpreti,
@@ -3695,10 +3611,6 @@ Ufficiale Capoarea fino a fr. 10’000.– NO
 Comandante fino a fr. 30’000.–
 Dipartimento fino a fr. 100’000.–
 
-R
-
-1.4.2.1.4
-
 2
 
 acquisto e manutenzione apparecchi tecnici
@@ -3708,8 +3620,6 @@ CdS
 Ufficiale Capoarea fino a fr. 10’000.– NO
 Comandante fino a fr. 30’000.–
 Dipartimento fino a fr. 100’000.–
-
-L
 
 1.5.4.1
 
@@ -3840,13 +3750,13 @@ L
 
 30
 
+definizione delle zone di valutazione
+
 DI
 
 SMPP
 
 NO
-
-definizione delle zone di valutazione
 
 L
 
@@ -3903,6 +3813,16 @@ DI
 SMPP
 
 NO
+
+R
+
+1.4.2.1.1
+
+R
+
+1.4.2.1.4
+
+L
 
 L
 
@@ -6487,5 +6407,5 @@ BU 2006, 259; BU 2006, 308; BU 2006, 429; BU 2006, 498; BU 2007, 3; BU 2007, 43;
 285; BU 2011, 461; BU 2011, 493; BU 2011, 554; BU 2011, 649; BU 2012, 48; BU 2012, 79; BU 2012, 238-239; BU 2012, 444; BU 2012, 451; BU
 2013, 117; BU 2013, 138; BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126-127; BU 2014, 285-286; BU 2014, 301;
 BU 2014, 366; BU 2014, 440; BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589; BU
-2016, 19; BU 2016, 54-55; BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524.
-L’allegato è aggiornato al 23 dicembre 2016.
+2016, 19; BU 2016, 54-55; BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524, BU 2017, 79.
+L’allegato è aggiornato al 7 aprile 2017.
