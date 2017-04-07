@@ -3,710 +3,295 @@ jurisdiction: "OW"
 number: "870.1"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/65150/de"
+version: "2017-04-08"
+source: "https://gdb.ow.ch/api/de/texts_of_law/870.1/versions/1688/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12602"
-format: "pdf"
+format: "lexwork"
 ---
 
 870.1
+
 Sozialhilfegesetz
-vom 23. Oktober 1983 (Stand 1. Januar 2013)
+
+(SHG)
+
+vom 23.10.1983 (Stand 08.04.2017)
+
 Das Volk des Kantons Obwalden erlässt,
-gestützt auf Artikel 25, 32, 33 und 34 der Kantonsverfassung vom 19. Mai
-19681),
+
+gestützt auf Artikel 25, 32, 33 und 34 der Kantonsverfassung vom 19. Mai 1968[^1],
+
 als Gesetz:
-1. Allgemeine Bestimmungen
-Art. 1
 
-Zweck und Geltungsbereich
+# 1. Allgemeine Bestimmungen
 
-1
+###### Art. 1 Zweck und Geltungsbereich
 
-Das Gesetz regelt die öffentliche Sozialhilfe für Personen aller
-Altersstufen und für Familien, soweit nicht andere Erlasse besondere
-Massnahmen oder Leistungen vorsehen.
-2
+<sup>1</sup> Das Gesetz regelt die öffentliche Sozialhilfe für Personen aller Altersstufen und für Familien, soweit nicht andere Erlasse besondere Massnahmen oder Leistungen vorsehen.
 
-Es fördert die private soziale Tätigkeit und die Zusammenarbeit
-zwischen öffentlichen und privaten sozialen Einrichtungen.
-3
+<sup>2</sup> Es fördert die private soziale Tätigkeit und die Zusammenarbeit zwischen öffentlichen und privaten sozialen Einrichtungen.
 
-Es bezweckt, soziale Notlagen zu verhüten, zu mildern und nach
-Möglichkeit zu beheben.
-4
+<sup>3</sup> Es bezweckt, soziale Notlagen zu verhüten, zu mildern und nach Möglichkeit zu beheben.
 
-Das Gesetz gilt ergänzend auch für die öffentliche Sozialhilfe, die in
-andern Erlassen geregelt ist.
-Art. 2
+<sup>4</sup> Das Gesetz gilt ergänzend auch für die öffentliche Sozialhilfe, die in andern Erlassen geregelt ist.
 
-Berücksichtigung des Einzelfalls und Mitspracherecht
+###### Art. 2 Berücksichtigung des Einzelfalls und Mitspracherecht
 
-1
+<sup>1</sup> Die öffentliche Sozialhilfe richtet sich nach den Besonderheiten und Bedürfnissen des Einzelfalls.
 
-Die öffentliche Sozialhilfe richtet sich nach den Besonderheiten und
-Bedürfnissen des Einzelfalls.
-2
+<sup>2</sup> Die Hilfeleistung erfolgt in Zusammenarbeit mit dem Hilfesuchenden. Es ist ihm ein Mitspracherecht zu gewähren.
 
-Die Hilfeleistung erfolgt in Zusammenarbeit mit dem Hilfesuchenden. Es
-ist ihm ein Mitspracherecht zu gewähren.
-Art. 3
-1
+###### Art. 3 Subsidiarität
 
-Subsidiarität
+<sup>1</sup> Die öffentliche Sozialhilfe ist zu gewähren, sofern nicht rechtzeitig auf andere Weise geholfen wird.
 
-Die öffentliche Sozialhilfe ist zu gewähren, sofern nicht rechtzeitig auf
-andere Weise geholfen wird.
-1
+###### Art. 4 Vorsorge
 
-GDB 101.0
+<sup>1</sup> Die Hilfe soll nötigenfalls vorbeugend und so lange gewährt werden, bis die Verhältnisse gefestigt sind.
 
-OGS 1983, 110
+# 2. Trägerschaft
 
-870.1
-Art. 4
+###### Art. 5 Grundsatz
 
-Vorsorge
+<sup>1</sup> Die öffentliche Sozialhilfe ist grundsätzlich Aufgabe der Einwohnergemeinden.
 
-1
+<sup>2</sup> Der Kanton erfüllt die ihm durch die Gesetzgebung ausdrücklich übertragenen Aufgaben der öffentlichen Sozialhilfe.
 
-Die Hilfe soll nötigenfalls vorbeugend und so lange gewährt werden, bis
-die Verhältnisse gefestigt sind.
-2. Trägerschaft
-Art. 5
+###### Art. 6 Sozialbehörde
 
-Grundsatz
+<sup>1</sup> Die Sozialbehörde der Gemeinde ist der Einwohnergemeinderat.
 
-1
+<sup>2</sup> Der Einwohnergemeinderat kann Aufgaben und Befugnisse der Sozialbehörde durch Reglement einer Sozialkommission übertragen, der ein Mitglied des Einwohnergemeinderates von Amtes wegen vorsteht.
 
-Die
-öffentliche
-Sozialhilfe
-Einwohnergemeinden.
+###### Art. 7 Zuständigkeit der Einwohnergemeinde a. des Unterstützungswohnsitzes
 
-ist
+<sup>1</sup> Die Einwohnergemeinde, in welcher der Hilfesuchende seinen Unterstützungswohnsitz im Sinne des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger[^2] hat, ist für die öffentliche Sozialhilfe zuständig.
 
-grundsätzlich
+###### Art. 8 b. des Bürgerortes
 
-Aufgabe
+<sup>1</sup> Die Einwohnergemeinde des Bürgerortes ist für die wirtschaftliche Hilfe zuständig an:
 
-der
+- a. \* …
+- b. Bürger im Ausland;
+- c. Bürger, die keinen Unterstützungswohnsitz zu begründen vermögen und für die kein anderer Kostenträger zuständig ist.
 
-2
+<sup>2</sup> Bei mehreren Gemeindebürgerrechten gilt sinngemäss Art. 17 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger[^3].
 
-Der Kanton erfüllt die ihm durch die Gesetzgebung ausdrücklich
-übertragenen Aufgaben der öffentlichen Sozialhilfe.
-Art. 6
-1
+###### Art. 9 c. in Notfällen
 
-Sozialbehörde
+<sup>1</sup> Bei unaufschiebbarer Hilfe obliegt die Pflicht zur Hilfe jener Einwohnergemeinde, auf deren Gebiet die Hilfebedürftigkeit eingetreten ist.
 
-Die Sozialbehörde der Gemeinde ist der Einwohnergemeinderat.
+<sup>2</sup> Der Rückgriff auf das zahlungspflichtige Gemeinwesen bleibt vorbehalten.
 
-2
+###### Art. 10 Sozialdienste und Sozialamt
 
-Der Einwohnergemeinderat kann Aufgaben und Befugnisse der
-Sozialbehörde durch Reglement einer Sozialkommission übertragen, der
-ein Mitglied des Einwohnergemeinderates von Amtes wegen vorsteht.
-Art. 7
+<sup>1</sup> Die Einwohnergemeinden unterhalten einen Sozialdienst.
 
-Zuständigkeit der Einwohnergemeinde
-a. des Unterstützungswohnsitzes
+<sup>2</sup> Der Kanton führt ein Sozialamt mit besonderen Beratungs- und Vermittlungsdiensten.
 
-1
+<sup>3</sup> Mit den öffentlichen und privaten Einrichtungen der Sozialhilfe ist nach Möglichkeit zusammenzuarbeiten. Sofern sie Gewähr für eine fachgerechte Sozialhilfe bieten, können ihnen sozialdienstliche Aufgaben übertragen werden.
 
-Die Einwohnergemeinde, in welcher der Hilfesuchende seinen
-Unterstützungswohnsitz im Sinne des Bundesgesetzes über die
-Zuständigkeit für die Unterstützung Bedürftiger 2) hat, ist für die öffentliche
-Sozialhilfe zuständig.
-Art. 8
-1
+# 3. Leistungen
 
-b. des Bürgerortes
+###### Art. 11 Selbsthilfe und Ursachenbeseitigung
 
-Die Einwohnergemeinde des Bürgerortes ist für die wirtschaftliche Hilfe
-zuständig an:
-a.
-Bürger mit Wohnsitz in einem andern Kanton;
-b.
-Bürger im Ausland;
-c.
-Bürger, die keinen Unterstützungswohnsitz zu begründen vermögen
-und für die kein anderer Kostenträger zuständig ist.
+<sup>1</sup> Die zuständigen Stellen fördern die Selbsthilfe und die Eigenständigkeit des Hilfesuchenden.
 
-2
+<sup>2</sup> Die Ursachen einer sozialen Notlage sind zu ermitteln und nach Möglichkeit zu beseitigen.
 
-2
+###### Art. 12 Persönliche Hilfe
 
-SR 851.1
+<sup>1</sup> Wer in Lebensschwierigkeiten auf Beratung und Betreuung angewiesen ist, kann die Hilfe des zuständigen Sozialdienstes beanspruchen.
 
-870.1
-2
+<sup>2</sup> Der Sozialdienst wählt die geeignete Form der Hilfe.
 
-Bei mehreren Gemeindebürgerrechten gilt sinngemäss Art. 17 des
-Bundesgesetzes über die Zuständigkeit für die Unterstützung
-Bedürftiger3).
-Art. 9
+###### Art. 13 Wirtschaftliche Hilfe
 
-c. in Notfällen
+<sup>1</sup> Wer für seinen Lebensunterhalt und den seiner Familienangehörigen mit gleichem Wohnsitz nicht hinreichend oder nicht rechtzeitig aus eigenen Mitteln aufkommen kann, hat Anspruch auf wirtschaftliche Hilfe.
 
-1
+<sup>2</sup> Die wirtschaftliche Hilfe hat einen den persönlichen Bedürfnissen angemessenen Lebensunterhalt zu ermöglichen.
 
-Bei unaufschiebbarer Hilfe obliegt die Pflicht zur Hilfe jener
-Einwohnergemeinde, auf deren Gebiet die Hilfebedürftigkeit eingetreten
-ist.
-2
+###### Art. 14 Mitwirkungspflicht des Hilfesuchenden
 
-Der Rückgriff
-vorbehalten.
-Art. 10
-1
+<sup>1</sup> Sofern der Hilfeempfänger die ihm zumutbare Mitwirkung ablehnt, kann die öffentliche Sozialhilfe eingeschränkt oder eingestellt werden.
 
-auf
+###### Art. 15 Weitere Hilfe
 
-das
+<sup>1</sup> Die weitere Hilfe besteht in Anordnungen gegenüber Personen mit beschränkter Selbstbestimmungsfähigkeit.
 
-zahlungspflichtige
+###### Art. 16 Massnahmen
 
-Gemeinwesen
+<sup>1</sup> Die Massnahmen der weiteren Hilfe werden durch den Einwohnergemeinderat angeordnet. Sie bestehen in:
 
-bleibt
+- a. einer ambulanten ärztlichen Begutachtung oder einer Abklärung;
+- b. Weisungen, sich alkoholischer Getränke oder anderer Suchtmittel zu enthalten;
+- c. einer Beratung durch den Sozialdienst, den sozialmedizinischen Dienst oder einen besonderen Beratungs- oder Vermittlungsdienst.
 
-Sozialdienste und Sozialamt
+# 4. Rückerstattungspflicht
 
-Die Einwohnergemeinden unterhalten einen Sozialdienst.
+###### Art. 17 Rückerstattungspflicht
 
-2
+<sup>1</sup> Wer wirtschaftliche Hilfe in Anspruch nimmt oder genommen hat, ist zur Rückerstattung verpflichtet, wenn er infolge unwahrer oder unvollständiger Angaben in den Genuss von Leistungen gekommen oder durch Erbschaft oder Vermögenserwerb in finanziell günstige Verhältnisse gelangt ist.
 
-Der Kanton führt ein Sozialamt mit besonderen Beratungs- und
-Vermittlungsdiensten.
-3
+<sup>2</sup> Der Rückerstattungsanspruch erstreckt sich auf die Leistungen, die der Hilfeempfänger für seinen Lebensunterhalt und den seiner Familienangehörigen mit gleichem Wohnsitz erhalten hat.
 
-Mit den öffentlichen und privaten Einrichtungen der Sozialhilfe ist nach
-Möglichkeit zusammenzuarbeiten. Sofern sie Gewähr für eine
-fachgerechte Sozialhilfe bieten, können ihnen sozialdienstliche Aufgaben
-übertragen werden.
-3. Leistungen
-Art. 11
+<sup>3</sup> Gegenüber Erben von Personen, die wirtschaftliche Hilfe bezogen haben, erstreckt sich die Rückerstattungspflicht höchstens auf die empfangene Erbschaft.
 
-Selbsthilfe und Ursachenbeseitigung
+<sup>4</sup> Wirtschaftliche Hilfe, die jemand während seiner Minderjährigkeit oder bis zum Abschluss einer ordentlichen Ausbildung empfangen hat, ist nicht zurückzuerstatten. \*
 
-1
+<sup>5</sup> Sofern durch unwahre oder unvollständige Angaben wirtschaftliche Hilfe erwirkt wurde, ist diese mit Zins zurückzuerstatten. Der Zinssatz richtet sich nach Art. 104 Abs. 1 OR[^4].
 
-Die zuständigen Stellen fördern die Selbsthilfe und die Eigenständigkeit
-des Hilfesuchenden.
-2
+<sup>6</sup> Die Rückerstattungspflicht erlischt nach Ablauf von zehn Jahren seit der letzten wirtschaftlichen Hilfeleistung.
 
-Die Ursachen einer sozialen Notlage sind zu ermitteln und nach
-Möglichkeit zu beseitigen.
-Art. 12
+<sup>7</sup> Der Hilfesuchende ist über die Rückerstattungspflicht zu informieren.
 
-Persönliche Hilfe
+# 5. Finanzierung
 
-1
+###### Art. 18 Kostentragung a. im allgemeinen
 
-Wer in Lebensschwierigkeiten auf Beratung und Betreuung angewiesen
-ist, kann die Hilfe des zuständigen Sozialdienstes beanspruchen.
-2
+<sup>1</sup> Die Kosten des Sozialamtes trägt der Kanton.
 
-3
+<sup>2</sup> Die Kosten des sozialmedizinischen Dienstes trägt der Kanton. \*
 
-Der Sozialdienst wählt die geeignete Form der Hilfe.
+<sup>3</sup> Die übrigen Kosten der öffentlichen Sozialhilfe tragen die Einwohnergemeinden.
 
-SR 851.1
-3
+###### Art. 19 \* …
 
-870.1
-Art. 13
+###### Art. 20 Förderung privater Einrichtungen
 
-Wirtschaftliche Hilfe
+<sup>1</sup> Kanton und Einwohnergemeinden können private Einrichtungen der Sozialhilfe mit Beiträgen fördern, sofern dies im öffentlichen Interesse liegt und die Notwendigkeit der Hilfe im Sinne dieses Gesetzes gegeben ist.
 
-1
+<sup>2</sup> Vorbehalten bleiben besondere Beitragsbestimmungen.
 
-Wer für seinen Lebensunterhalt und den seiner Familienangehörigen mit
-gleichem Wohnsitz nicht hinreichend oder nicht rechtzeitig aus eigenen
-Mitteln aufkommen kann, hat Anspruch auf wirtschaftliche Hilfe.
-2
+###### Art. 21 Bau- und Betriebsbeiträge an Heime und Einrichtungen
 
-Die wirtschaftliche Hilfe hat einen den persönlichen Bedürfnissen
-angemessenen Lebensunterhalt zu ermöglichen.
-Art. 14
+<sup>1</sup> Kanton und Gemeinden können Beiträge an Bau- und Betriebskosten sowie Betriebsdefizite von Heimen und Einrichtungen der Sozialhilfe bewilligen, für deren finanzielle Unterstützung keine besondere Rechtsgrundlage besteht, wenn dies im öffentlichen Interesse liegt und die Notwendigkeit der Hilfe im Sinne dieses Gesetzes gegeben ist.
 
-Mitwirkungspflicht des Hilfesuchenden
+<sup>2</sup> Soweit der Kanton Beiträge leistet, schliesst der Regierungsrat zu diesem Zweck mit dem Träger eine Vereinbarung ab, welche der Genehmigung des Kantonsrates bedarf.
 
-1
+<sup>3</sup> Wenn lediglich die Gemeinden Beiträge leisten, schliessen die zuständigen Gemeinderäte mit dem Träger eine Vereinbarung ab, welche der Genehmigung der Gemeindeversammlung bedarf.
 
-Sofern der Hilfeempfänger die ihm zumutbare Mitwirkung ablehnt, kann
-die öffentliche Sozialhilfe eingeschränkt oder eingestellt werden.
-Art. 15
+###### Art. 22 \* Aus- und Weiterbildung
 
-Weitere Hilfe
+<sup>1</sup> Der Kanton fördert Aus- und Weiterbildungskurse für das in der öffentlichen Sozialhilfe tätige Personal. Zum Zwecke der Beteiligung und zur Übernahme von Beiträgen an Schulen, welche durch Kantonseinwohner besucht werden, ist der Kantonsrat zum Abschluss entsprechender Vereinbarungen abschliessend zuständig. Die in den Vereinbarungen festgelegten Kosten trägt der Kanton.
 
-1
+# 6. Aufsicht und Rechtsschutz
 
-Die weitere Hilfe besteht in Anordnungen gegenüber Personen mit
-beschränkter Selbstbestimmungsfähigkeit.
-Art. 16
+###### Art. 23 Aufsichtsbehörde
 
-Massnahmen
+<sup>1</sup> Die Aufsicht über die öffentliche Sozialhilfe obliegt dem Regierungsrat.
 
-1
+###### Art. 24 Rechtsschutz
 
-Die Massnahmen der weiteren Hilfe werden durch den
-Einwohnergemeinderat angeordnet. Sie bestehen in:
-a.
-einer ambulanten ärztlichen Begutachtung oder einer Abklärung;
-b.
-Weisungen, sich alkoholischer Getränke oder anderer Suchtmittel zu
-enthalten;
-c.
-einer Beratung durch den Sozialdienst, den sozialmedizinischen
-Dienst oder einen besonderen Beratungs- oder Vermittlungsdienst.
-4. Rückerstattungspflicht
-Art. 17
+<sup>1</sup> Gegen die Verfügungen und Entscheide des Sozialdienstes und der Sozialkommission der Einwohnergemeinde steht dem Betroffenen das Beschwerderecht an den Einwohnergemeinderat zu.
 
-Rückerstattungspflicht
+<sup>2</sup> Gegen Verfügungen und Entscheide des Einwohnergemeinderates sowie des Sozialamtes und der besonderen Beratungs- und Vermittlungsdienste steht dem Betroffenen das Beschwerderecht an den Regierungsrat zu.
 
-1
+<sup>3</sup> Die Beschwerde ist innert 20 Tagen seit der Zustellung der Verfügung oder des Entscheides schriftlich begründet einzureichen.
 
-Wer wirtschaftliche Hilfe in Anspruch nimmt oder genommen hat, ist zur
-Rückerstattung verpflichtet, wenn er infolge unwahrer oder
-unvollständiger Angaben in den Genuss von Leistungen gekommen oder
-durch Erbschaft oder Vermögenserwerb in finanziell günstige Verhältnisse
-gelangt ist.
-2
+<sup>4</sup> Der Beschwerde kommt aufschiebende Wirkung zu, soweit die Beschwerdeinstanz nichts anderes anordnet.
 
-Der Rückerstattungsanspruch erstreckt sich auf die Leistungen, die der
-Hilfeempfänger für seinen Lebensunterhalt und den seiner
-Familienangehörigen mit gleichem Wohnsitz erhalten hat.
-4
+<sup>5</sup> Verfügungen und Entscheide haben eine Rechtsmittelbelehrung zu enthalten.
 
-870.1
-3
+###### Art. 25 \* …
 
-Gegenüber Erben von Personen, die wirtschaftliche Hilfe bezogen
-haben, erstreckt sich die Rückerstattungspflicht höchstens auf die
-empfangene Erbschaft.
-4
+# 7. Übergangs- und Schlussbestimmungen
 
-Wirtschaftliche Hilfe, die jemand während seiner Minderjährigkeit oder
-bis zum Abschluss einer ordentlichen Ausbildung empfangen hat, ist nicht
-zurückzuerstatten. *
-5
+###### Art. 26 Übertragung der Vermögenswerte
 
-Sofern durch unwahre oder unvollständige Angaben wirtschaftliche Hilfe
-erwirkt wurde, ist diese mit Zins zurückzuerstatten. Der Zinssatz richtet
-sich nach Art. 104 Abs. 1 OR4).
-6
+<sup>1</sup> Die Bürgergemeinden sind verpflichtet, die Vermögenswerte, die sich im Eigentum oder in der Verwaltung der Bürgergemeinden (Armenverwaltungen) befinden und die ihrer Entstehung oder Zweckbestimmung nach für die Sozialhilfe bestimmt sind, innert zwei Jahren seit Inkrafttreten dieses Gesetzes in das Eigentum bzw. die Verwaltung der Einwohnergemeinden zu übertragen.
 
-Die Rückerstattungspflicht erlischt nach Ablauf von zehn Jahren seit der
-letzten wirtschaftlichen Hilfeleistung.
-7
+<sup>2</sup> Vor der Übertragung ist das Korporationsgut auszuscheiden.
 
-Der Hilfesuchende ist über die Rückerstattungspflicht zu informieren.
+<sup>3</sup> Fürsorgerechtliche Rückerstattungsansprüche gehen ebenfalls an die Einwohnergemeinden über.
 
-5. Finanzierung
-Art. 18
+<sup>4</sup> Der Regierungsrat kann Weisungen erlassen.
 
-Kostentragung
-a. im allgemeinen
+###### Art. 27 Übergabe der Akten
 
-1
+<sup>1</sup> Mit Inkrafttreten des Gesetzes sind der neu zuständigen Einwohnergemeinde sämtliche Fürsorgeakten der noch lebenden Personen zu übergeben. In die übrigen Akten ist Einsicht zu gewähren.
 
-Die Kosten des Sozialamtes trägt der Kanton.
+###### Art. 28 Übergang der Vormundschaften
 
-2
+<sup>1</sup> Vormundschaften von Kantonsbürgern, die seit mehr als einem Jahr bestehen, gehen mit Inkrafttreten dieses Gesetzes an jene Einwohnergemeinde über, in welcher sich ohne diese Vormundschaft der Unterstützungswohnsitz gemäss Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger[^5] befände.
 
-Die Kosten des sozialmedizinischen Dienstes trägt der Kanton. *
+###### Art. 29 Ergänzende Verordnungen
 
-3
+<sup>1</sup> Der Kantonsrat regelt durch Verordnung insbesondere:
 
-Die übrigen Kosten
-Einwohnergemeinden.
-Art. 19
+- a. die Rechte und Pflichten der Sozialbehörden, der Sozialdienste und des Sozialamtes;
+- b. die Rechte und Pflichten der Hilfesuchenden;
+- c. die Leistungen der öffentlichen Sozialhilfe.
 
-der
+<sup>2</sup> Der Kantonsrat regelt den Anspruch auf Bevorschussung von Unterhaltsbeiträgen für Kinder sowie die Inkassohilfe für Kinder- und Ehegattenunterhaltsbeiträge durch Verordnung. \*
 
-öffentlichen
+###### Art. 30 Änderung bisherigen Rechts
 
-Sozialhilfe
+<sup>1</sup> ...[^6]
 
-tragen
+###### Art. 31 Aufhebung bisherigen Rechts
 
-die
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden die ihm widersprechenden Bestimmungen aufgehoben, insbesondere:
 
-b. bei Wohnsitzwechsel
+- a. das Armengesetz vom 26. Weinmonat 1851[^7];
+- b. die Gesetzesinterpretation betreffend Verpflegung erkrankter und Beerdigung verstorbener armer Angehöriger anderer Kantone und Staaten vom 25. Januar 1877[^8];
+- c. ...[^9]
 
-1
+###### Art. 32 Inkrafttreten und Vollzug
 
-Begründet der Hilfeempfänger innerhalb des Kantons einen neuen
-Unterstützungswohnsitz, so geht die Zahlungspflicht nach einer
-einjährigen Wohnsitzdauer auf die Einwohnergemeinde des neuen
-Unterstützungswohnsitzes über.
-Art. 20
+<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^10]
 
-Förderung privater Einrichtungen
+<sup>2</sup> Er wird mit dem Vollzug beauftragt.
 
-1
+<sup>3</sup> Dieses Gesetz unterliegt der Genehmigung durch den Bundesrat.[^11]
 
-Kanton und Einwohnergemeinden können private Einrichtungen der
-Sozialhilfe mit Beiträgen fördern, sofern dies im öffentlichen Interesse
-liegt und die Notwendigkeit der Hilfe im Sinne dieses Gesetzes gegeben
-ist.
-2
+**Informationen zum Erlass**
 
-4
-
-Vorbehalten bleiben besondere Beitragsbestimmungen.
-SR 220
-5
-
-870.1
-Art. 21
-
-Bau- und Betriebsbeiträge an Heime und Einrichtungen
-
-1
-
-Kanton und Gemeinden können Beiträge an Bau- und Betriebskosten
-sowie Betriebsdefizite von Heimen und Einrichtungen der Sozialhilfe
-bewilligen, für deren finanzielle Unterstützung keine besondere
-Rechtsgrundlage besteht, wenn dies im öffentlichen Interesse liegt und
-die Notwendigkeit der Hilfe im Sinne dieses Gesetzes gegeben ist.
-2
-
-Soweit der Kanton Beiträge leistet, schliesst der Regierungsrat zu
-diesem Zweck mit dem Träger eine Vereinbarung ab, welche der
-Genehmigung des Kantonsrates bedarf.
-3
-
-Wenn lediglich die Gemeinden Beiträge leisten, schliessen die
-zuständigen Gemeinderäte mit dem Träger eine Vereinbarung ab, welche
-der Genehmigung der Gemeindeversammlung bedarf.
-Art. 22 *
-
-Aus- und Weiterbildung
-
-1
-
-Der Kanton fördert Aus- und Weiterbildungskurse für das in der
-öffentlichen Sozialhilfe tätige Personal. Zum Zwecke der Beteiligung und
-zur Übernahme von Beiträgen an Schulen, welche durch
-Kantonseinwohner besucht werden, ist der Kantonsrat zum Abschluss
-entsprechender Vereinbarungen abschliessend zuständig. Die in den
-Vereinbarungen festgelegten Kosten trägt der Kanton.
-6. Aufsicht und Rechtsschutz
-Art. 23
-1
-
-Aufsichtsbehörde
-
-Die Aufsicht über die öffentliche Sozialhilfe obliegt dem Regierungsrat.
-
-Art. 24
-
-Rechtsschutz
-
-1
-
-Gegen die Verfügungen und Entscheide des Sozialdienstes und der
-Sozialkommission der Einwohnergemeinde steht dem Betroffenen das
-Beschwerderecht an den Einwohnergemeinderat zu.
-2
-
-Gegen Verfügungen und Entscheide des Einwohnergemeinderates
-sowie des Sozialamtes und der besonderen Beratungs- und
-Vermittlungsdienste steht dem Betroffenen das Beschwerderecht an den
-Regierungsrat zu.
-3
-
-Die Beschwerde ist innert 20 Tagen seit der Zustellung der Verfügung
-oder des Entscheides schriftlich begründet einzureichen.
-6
-
-870.1
-4
-
-Der Beschwerde kommt aufschiebende Wirkung zu, soweit die
-Beschwerdeinstanz nichts anderes anordnet.
-5
-
-Verfügungen und Entscheide haben eine Rechtsmittelbelehrung zu
-enthalten.
-Art. 25
-
-Einsprache der ersatzpflichtigen Einwohnergemeinden
-
-1
-
-Wenn eine Einwohnergemeinde den Anspruch auf Kostenersatz oder
-Richtigstellung oder die Abrechnungen nicht anerkennt, muss sie innert
-30 Tagen bei der fordernden Einwohnergemeinde unter Angabe der
-Gründe Einsprache erheben.
-2
-
-Die
-Einsprachefrist
-beginnt
-mit
-der
-Zustellung
-der
-Unterstützungsanzeige, der Abrechnung oder des Begehrens auf
-Richtigstellung.
-3
-
-Anerkennt die fordernde Einwohnergemeinde die Einsprache nicht und
-wird diese nicht zurückgezogen, so kann sie gestützt auf Art. 62 des
-Gesetzes über die Gerichtsorganisation 5) beim Verwaltungsgericht Klage
-einreichen.
-7. Übergangs- und Schlussbestimmungen
-Art. 26
-
-Übertragung der Vermögenswerte
-
-1
-
-Die Bürgergemeinden sind verpflichtet, die Vermögenswerte, die sich im
-Eigentum
-oder
-in
-der
-Verwaltung
-der
-Bürgergemeinden
-(Armenverwaltungen) befinden und die ihrer Entstehung oder
-Zweckbestimmung nach für die Sozialhilfe bestimmt sind, innert zwei
-Jahren seit Inkrafttreten dieses Gesetzes in das Eigentum bzw. die
-Verwaltung der Einwohnergemeinden zu übertragen.
-2
-
-Vor der Übertragung ist das Korporationsgut auszuscheiden.
-
-3
-
-Fürsorgerechtliche Rückerstattungsansprüche gehen ebenfalls an die
-Einwohnergemeinden über.
-4
-
-5
-
-Der Regierungsrat kann Weisungen erlassen.
-
-GDB 134.1
-7
-
-870.1
-Art. 27
-
-Übergabe der Akten
-
-1
-
-Mit Inkrafttreten des Gesetzes sind der neu zuständigen
-Einwohnergemeinde sämtliche Fürsorgeakten der noch lebenden
-Personen zu übergeben. In die übrigen Akten ist Einsicht zu gewähren.
-Art. 28
-
-Übergang der Vormundschaften
-
-1
-
-Vormundschaften von Kantonsbürgern, die seit mehr als einem Jahr
-bestehen, gehen mit Inkrafttreten dieses Gesetzes an jene
-Einwohnergemeinde über, in welcher sich ohne diese Vormundschaft der
-Unterstützungswohnsitz gemäss Bundesgesetz über die Zuständigkeit für
-die Unterstützung Bedürftiger6) befände.
-Art. 29
-
-Ergänzende Verordnungen
-
-1
-
-Der Kantonsrat regelt durch Verordnung insbesondere:
-a.
-die Rechte und Pflichten der Sozialbehörden, der Sozialdienste und
-des Sozialamtes;
-b.
-die Rechte und Pflichten der Hilfesuchenden;
-c.
-die Leistungen der öffentlichen Sozialhilfe.
-2
-
-Der Kantonsrat regelt den Anspruch auf Bevorschussung von
-Unterhaltsbeiträgen für Kinder sowie die Inkassohilfe für Kinder- und
-Ehegattenunterhaltsbeiträge durch Verordnung. *
-Art. 30
-1
-
-Änderung bisherigen Rechts
-
-...7)
-
-Art. 31
-
-Aufhebung bisherigen Rechts
-
-1
-
-ihm
-
-6
-
-SR 851.1
-Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und
-kann unter OGS 1983, 110 konsultiert werden
-OGS 1900, 21
-
-Mit dem Inkrafttreten dieses Gesetzes werden die
-widersprechenden Bestimmungen aufgehoben, insbesondere:
-a.
-das Armengesetz vom 26. Weinmonat 18518);
-
-7
-
-8
-
-8
-
-870.1
-b.
-
-c.
-
-die Gesetzesinterpretation betreffend Verpflegung erkrankter und
-Beerdigung verstorbener armer Angehöriger anderer Kantone und
-Staaten vom 25. Januar 18779);
-...10)
-
-Art. 32
-
-Inkrafttreten und Vollzug
-
-1
-
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt. 11)
-
-2
-
-Er wird mit dem Vollzug beauftragt.
-
-3
-
-Dieses Gesetz unterliegt der Genehmigung durch den Bundesrat. 12)
-
-Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 1983, 110
+
 geändert durch:
-- Nachtrag vom 15. Oktober 1999, vom Eidgenössischen Justiz- und
-Polizeidepartement genehmigt am 10. November 1999, in Kraft seit 1.
-Januar 2000 (OGS 1999, 105)
-- das Gesetz über die Aufgabenteilung zwischen Kanton und Gemeinden
-(Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002
-(OGS 2001, 83)
-- den Anhang zum Nachtrag zum Gesetz betreffend die Einführung des
-Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1.
-Januar 2013 (OGS 2012, 29 und 43)
 
-9
-10
-
-11
-12
-
-OGS 1900, 24
-Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und
-kann unter OGS 1983, 110 kosultiert werden
-Vom Regierungsrat auf 1. Januar 1985 in Kraft gesetzt
-Vom Bundesrat genehmigt am 2. Dezember 1983
-9
-
-870.1
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-23.10.1983
-15.10.1999
-20.09.2001
-20.09.2001
-03.05.2012
-
-01.01.1985
-01.01.2000
-01.01.2002
-01.01.2002
-01.01.2013
-
-Erlass
-Art. 29 Abs. 2
-Art. 18 Abs. 2
-Art. 22
-Art. 17 Abs. 4
-
-Erstfassung
-geändert
-geändert
-totalrevidiert
-geändert
+- Nachtrag vom 15. Oktober 1999, vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 10. November 1999, in Kraft seit 1. Januar 2000 (OGS 1999, 105)
+- das Gesetz über die Aufgabenteilung zwischen Kanton und Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002 (OGS 2001, 83)
+- den Anhang zum Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 29 und 43),
+- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44)
 
 OGS 1983, 110
-OGS 1999, 105
-OGS 2001, 83
-OGS 2001, 83
-OGS 2012, 29
 
-10
+# Änderungstabelle - Nach Beschluss
 
-870.1
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 23.10.1983 | 01.01.1985 | Erlass | Erstfassung | OGS 1983, 110 |
+| 15.10.1999 | 01.01.2000 | Art. 29 Abs. 2 | geändert | OGS 1999, 105 |
+| 20.09.2001 | 01.01.2002 | Art. 18 Abs. 2 | geändert | OGS 2001, 83 |
+| 20.09.2001 | 01.01.2002 | Art. 22 | totalrevidiert | OGS 2001, 83 |
+| 03.05.2012 | 01.01.2013 | Art. 17 Abs. 4 | geändert | OGS 2012, 29 |
+| 19.05.2016 | 08.04.2017 | Art. 8 Abs. 1, a. | aufgehoben | OGS 2016, 35 |
+| 19.05.2016 | 08.04.2017 | Art. 19 | aufgehoben | OGS 2016, 35 |
+| 19.05.2016 | 08.04.2017 | Art. 25 | aufgehoben | OGS 2016, 35 |
 
-Änderungstabelle - Nach Artikel
-Element
+# Änderungstabelle - Nach Artikel
 
-Beschluss
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.10.1983 | 01.01.1985 | Erstfassung | OGS 1983, 110 |
+| Art. 8 Abs. 1, a. | 19.05.2016 | 08.04.2017 | aufgehoben | OGS 2016, 35 |
+| Art. 17 Abs. 4 | 03.05.2012 | 01.01.2013 | geändert | OGS 2012, 29 |
+| Art. 18 Abs. 2 | 20.09.2001 | 01.01.2002 | geändert | OGS 2001, 83 |
+| Art. 19 | 19.05.2016 | 08.04.2017 | aufgehoben | OGS 2016, 35 |
+| Art. 22 | 20.09.2001 | 01.01.2002 | totalrevidiert | OGS 2001, 83 |
+| Art. 25 | 19.05.2016 | 08.04.2017 | aufgehoben | OGS 2016, 35 |
+| Art. 29 Abs. 2 | 15.10.1999 | 01.01.2000 | geändert | OGS 1999, 105 |
 
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-Art. 17 Abs. 4
-Art. 18 Abs. 2
-Art. 22
-Art. 29 Abs. 2
-
-23.10.1983
-03.05.2012
-20.09.2001
-20.09.2001
-15.10.1999
-
-01.01.1985
-01.01.2013
-01.01.2002
-01.01.2002
-01.01.2000
-
-Erstfassung
-geändert
-geändert
-totalrevidiert
-geändert
-
-OGS 1983, 110
-OGS 2012, 29
-OGS 2001, 83
-OGS 2001, 83
-OGS 1999, 105
-
-11
+[^1]: GDB 101.0
+[^2]: SR 851.1
+[^3]: SR 851.1
+[^4]: SR 220
+[^5]: SR 851.1
+[^6]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 1983, 110 konsultiert werden
+[^7]: OGS 1900, 21
+[^8]: OGS 1900, 24
+[^9]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 1983, 110 kosultiert werden
+[^10]: Vom Regierungsrat auf 1. Januar 1985 in Kraft gesetzt
+[^11]: Vom Bundesrat genehmigt am 2. Dezember 1983
