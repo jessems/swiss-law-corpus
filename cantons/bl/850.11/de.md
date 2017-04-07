@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.11"
 title: "Sozialhilfeverordnung"
 lang: "de"
-version: "2016-10-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/850.11/versions/1603/show_as_json"
+version: "2017-04-08"
+source: "https://bl.clex.ch/api/de/texts_of_law/850.11/versions/2148/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3436"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialhilfeverordnung
 
 (SHV)
 
-Vom 25.09.2001 (Stand 01.10.2016)
+Vom 25.09.2001 (Stand 08.04.2017)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -69,12 +69,12 @@ beschliesst:
 
 <sup>1</sup> Das Mass der Unterstützungen an die Aufwendungen für den Grundbedarf beträgt monatlich bei einem Haushalt mit \*
 
-- a. \* 1 Person: CHF 986;
-- b. \* 2 Personen: CHF 1'509;
-- c. \* 3 Personen: CHF 1'834;
-- d. \* 4 Personen: CHF 2'110;
-- e. \* 5 Personen: CHF 2'386;
-- f. \* pro weitere Person: plus CHF 200.
+- a. \* 1 Person CHF 986;
+- b. \* 2 Personen CHF 1'509;
+- c. \* 3 Personen CHF 1'834;
+- d. \* 4 Personen CHF 2'110;
+- e. \* 5 Personen CHF 2'386;
+- f. \* pro weitere Person plus CHF 200.
 - g. \* …
 - h. \* …
 
@@ -118,7 +118,7 @@ beschliesst:
 
 <sup>1</sup> Als Aufwendungen für medizinische Behandlung und Pflege gelten:
 
-- a. \* die neben den Krankenversicherungsleistungen verbleibenden Franchisen, Selbsthalte und Patientenbeteiligungen für Pflegeleistungen der Spitex und der Alters- und Pflegeheime;
+- a. \* die neben den Krankenversicherungsleistungen verbleibenden Franchisen, Selbstbehalte und Patientenbeteiligungen für Pflegeleistungen der Spitex und der Alters- und Pflegeheime;
 - b. \* unerlässliche Aufwendungen, die durch die obligatorische Krankenpflegeversicherung nicht gedeckt sind, in absoluten Ausnahmefällen;
 - c. schmerzstillende Zahnbehandlungen;
 - d. einfache, wirtschaftliche und zweckmässige Zahnsanierungen im Rahmen des Sozialversicherungstarifes[^6];
@@ -373,11 +373,11 @@ beschliesst:
 
 <sup>1</sup> Die Sozialhilfebehörden teilen folgende Verfügungen innert 2 Wochen dem Amt mit: \*
 
-- a. \* Neuunterstützungen;
-- b. \* Beendigungen;
-- c. \* Verfügungen über Pflichtverletzungen (Herabsetzungen der Unterstützung) sowie Verfügungen über die Ausrichtung von Nothilfe;
+- a. \* …
+- b. \* …
+- c. \* …
 - d. \* Verfügungen über Förderungsprogramme und Beschäftigungen sowie über die Ausrichtung von Anreizbeiträgen;
-- e. \* alle Verfügungen im Rahmen des Asyl- und Flüchtlingsbereiches, betreffend Drogentherapien gemäss § 21 SHG sowie des Zuständigkeitsgesetzes (ZUG, SR 851.1).
+- e. \* alle Verfügungen betreffend Drogentherapien gemäss § 21 SHG sowie alle Verfügungen, wenn der Kanton Kostenträger ist.
 
 <sup>2</sup> … \*
 
@@ -385,11 +385,7 @@ beschliesst:
 
 <sup>3</sup> … \*
 
-###### § 28 Meldung der Überbrückungshilfen (§ 15 und § 42 Abs. 1 SHG))
-
-<sup>1</sup> Die Sozialhilfebehörden teilen jede ergangene Verfügung über Überbrückungshilfen innert 2 Wochen dem Amt mit und ergänzen sie mit Angaben über die Personalien, den Familienstand, Massnahmen des Kindes- und Erwachsenenschutzrechts, die Nationalität und den Aufenthaltsstatus sowie über allfällige familienrechtliche Unterhalts- und Unterstützungsbeiträge. \*
-
-<sup>2</sup> Sie teilen dem Amt spätestens nach 1 Jahr die Rückzahlung der Überbrückungshilfe mit.
+###### § 28 \* …
 
 ###### § 29 Prüfungen des Amtes (§ 42 Abs. 1 SHG))
 
@@ -399,13 +395,15 @@ beschliesst:
 
 ###### § 30 Überprüfungen in den Gemeinden (§ 42 Abs. 1 SHG))
 
-<sup>1</sup> Das Amt kann in den Gemeinden Prüfungen hinsichtlich des ordnungsgemässen und angemessenen Vollzugs der Sozialhilfegesetzgebung vornehmen.
+<sup>1</sup> Das Amt nimmt in den Gemeinden Prüfungen hinsichtlich des ordnungsgemässen und angemessenen Vollzugs der Sozialhilfegesetzgebung vor. \*
+
+<sup>1<sup>bis</sup></sup> Die Überprüfung erfolgt in der Regel in Form von Audits. \*
 
 <sup>2</sup> Es kann in sämtliche Akten Einsicht nehmen. Die Behördemitglieder sind ihm zur Auskunft verpflichtet.
 
 ###### § 31 Fortbildung (§ 42 Abs. 2 SHG))
 
-<sup>1</sup> Das Amt sorgt für die Fortbildung der Personen, die in den Gemeinden mit dem Vollzug der Unterstützung bedürftiger Personen und mit der Eingliederung unterstützungsberechtigter Personen betraut sind.
+<sup>1</sup> Das Amt sorgt für die Fortbildung der Personen, die in den Gemeinden mit dem Vollzug der Unterstützung bedürftiger Personen und mit der Eingliederung unterstützungsberechtigter Personen betraut sind. Die Fortbildung erfolgt insbesondere durch Schulung und Beratung. \*
 
 ###### § 31a \* Modalitäten der Leistungsabklärung (§ 42a SHG))
 
@@ -618,6 +616,14 @@ GS 34.0262
 | 24.11.2015 | 01.01.2016 | § 31a | eingefügt | GS 2015.072 |
 | 15.12.2015 | 01.01.2016 | § 9 Abs. 2<sup>bis</sup> | geändert | GS 2015.087 |
 | 30.08.2016 | 01.10.2016 | § 15 Abs. 1 | geändert | GS 2016.038 |
+| 10.01.2017 | 08.04.2017 | § 27 Abs. 1, Bst. a. | aufgehoben | GS 2017.002 |
+| 10.01.2017 | 08.04.2017 | § 27 Abs. 1, Bst. b. | aufgehoben | GS 2017.002 |
+| 10.01.2017 | 08.04.2017 | § 27 Abs. 1, Bst. c. | aufgehoben | GS 2017.002 |
+| 10.01.2017 | 08.04.2017 | § 27 Abs. 1, Bst. e. | geändert | GS 2017.002 |
+| 10.01.2017 | 08.04.2017 | § 28 | aufgehoben | GS 2017.002 |
+| 10.01.2017 | 08.04.2017 | § 30 Abs. 1 | geändert | GS 2017.002 |
+| 10.01.2017 | 08.04.2017 | § 30 Abs. 1<sup>bis</sup> | eingefügt | GS 2017.002 |
+| 10.01.2017 | 08.04.2017 | § 31 Abs. 1 | geändert | GS 2017.002 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -741,10 +747,14 @@ GS 34.0262
 | § 27 Abs. 1 | 04.12.2012 | 01.01.2013 | geändert | wg. GS 37.1145 |
 | § 27 Abs. 1 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
 | § 27 Abs. 1, Bst. a. | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
+| § 27 Abs. 1, Bst. a. | 10.01.2017 | 08.04.2017 | aufgehoben | GS 2017.002 |
 | § 27 Abs. 1, Bst. b. | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
+| § 27 Abs. 1, Bst. b. | 10.01.2017 | 08.04.2017 | aufgehoben | GS 2017.002 |
 | § 27 Abs. 1, Bst. c. | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
+| § 27 Abs. 1, Bst. c. | 10.01.2017 | 08.04.2017 | aufgehoben | GS 2017.002 |
 | § 27 Abs. 1, Bst. d. | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
 | § 27 Abs. 1, Bst. e. | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
+| § 27 Abs. 1, Bst. e. | 10.01.2017 | 08.04.2017 | geändert | GS 2017.002 |
 | § 27 Abs. 2 | 24.11.2015 | 01.01.2016 | aufgehoben | GS 2015.072 |
 | § 27 Abs. 2, Bst. a.<sup>bis</sup> | 03.06.2003 | 01.07.2003 | eingefügt | GS 34.1067 |
 | § 27 Abs. 2, Bst. a.<sup>ter</sup> | 03.06.2003 | 01.07.2003 | eingefügt | GS 34.1067 |
@@ -752,8 +762,12 @@ GS 34.0262
 | § 27 Abs. 2<sup>bis</sup> | 03.06.2003 | 01.07.2003 | eingefügt | GS 34.1067 |
 | § 27 Abs. 2<sup>bis</sup> | 24.11.2015 | 01.01.2016 | aufgehoben | GS 2015.072 |
 | § 27 Abs. 3 | 24.11.2015 | 01.01.2016 | aufgehoben | GS 2015.072 |
+| § 28 | 10.01.2017 | 08.04.2017 | aufgehoben | GS 2017.002 |
 | § 28 Abs. 1 | 04.12.2012 | 01.01.2013 | geändert | wg. GS 37.1145 |
 | § 29 Abs. 1 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 30 Abs. 1 | 10.01.2017 | 08.04.2017 | geändert | GS 2017.002 |
+| § 30 Abs. 1<sup>bis</sup> | 10.01.2017 | 08.04.2017 | eingefügt | GS 2017.002 |
+| § 31 Abs. 1 | 10.01.2017 | 08.04.2017 | geändert | GS 2017.002 |
 | § 31a | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
 
 [^1]: GS 29.276, SGS 100
