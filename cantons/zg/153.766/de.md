@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.766"
 title: "Delegationsverordnung der Gesundheitsdirektion"
 lang: "de"
-version: "2015-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.766/versions/1403/show_as_json"
+version: "2017-04-08"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.766/versions/1620/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21573"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Delegationsverordnung der Gesundheitsdirektion
 
 (DelV GD)
 
-Vom 19. Dezember 2014 (Stand 1. Januar 2015)
+Vom 19. Dezember 2014 (Stand 8. April 2017)
 
 Die Gesundheitsdirektion des Kantons Zug,
 
@@ -41,7 +41,8 @@ verordnet:
 <sup>1</sup> Folgende Befugnisse sind an die Generalsekretärin oder den Generalsekretär sowie die juristischen Mitarbeiterinnen und Mitarbeiter des Direktionssekretariats delegiert:
 
 - a) der Erlass von verfahrensleitenden Verfügungen in Verwaltungs- und Beschwerdeverfahren, welche von der Direktion geführt werden (§ 3 Abs. 2 Satz 1 und Abs. 3 Delegationsverordnung);
-- b) die Erteilung und die Verweigerung von Bewilligungen betreffend die Entbindung vom Berufsgeheimnis gemäss Art. 321 Ziff. 2 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^4] (§ 37 Abs. 2 Bst. b GesG).
+- b) \* die Erteilung und die Verweigerung von Bewilligungen betreffend die Entbindung vom Berufsgeheimnis gemäss Art. 321 Ziff. 2 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^4] (§ 37 Abs. 2 Bst. b GesG);
+- c) \* die Abgabe von Stellungnahmen gegenüber Rechtsmittelinstanzen in Beschwerdeverfahren gegen Entscheide der Direktion.
 
 <sup>2</sup> An die Generalsekretärin oder den Generalsekretär ist in Verwaltungs- und Beschwerdeverfahren, welche von der Direktion geführt werden, der Zwischenentscheid über die Gewährung der unentgeltlichen Rechtspflege sowie des unentgeltlichen Rechtsbeistandes delegiert (§ 3 Abs. 2 Satz 2 Delegationsverordnung).
 
@@ -57,9 +58,10 @@ verordnet:
 - f) die Erteilung und der Entzug von Lehrpraktikerbewilligungen (§ 12 Abs. 1 GesV);
 - g) die Erteilung und der Entzug von Praktikantenbewilligungen (§ 13 Abs. 3 GesV);
 - h) der Erlass von Weisungen über Impfungen und ausserordentliche Untersuchungen durch Schulärztinnen und Schulärzte (§ 13 Abs. 1 Bst. e Verordnung zum Schulgesetz vom 7. Juli 1992[^8]);
-- i) der Erlass von Anordnungen betreffend die Lagerung von Verbandmaterial für den Kriegsfall sowie die Erteilung der Bewilligung zur Herausgabe des Materials in Katastrophenfällen (§ 2 Abs. 1 und § 4 Abs. 1 Vollziehungsverordnung zum Kantonsratsbeschluss betreffend Versorgung der Zivilbevölkerung mit Verbandmaterial für den Kriegsfall vom 27. Januar 1965[^9]).
+- i) \* der Erlass von Anordnungen betreffend die Lagerung von Verbandmaterial für den Kriegsfall sowie die Erteilung der Bewilligung zur Herausgabe des Materials in Katastrophenfällen (§ 2 Abs. 1 und § 4 Abs. 1 Vollziehungsverordnung zum Kantonsratsbeschluss betreffend Versorgung der Zivilbevölkerung mit Verbandmaterial für den Kriegsfall vom 27. Januar 1965[^9]);
+- j) \* die Erteilung und die Verweigerung von Zulassungen zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung [VEZL] vom 3. Juli 2013[^10]; Verordnung über die Zulassung von Ärztinnen und Ärzten zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung [Zulassungsverordnung] vom 7. März 2017[^11]). Ausgenommen ist die Erteilung von Ausnahmezulassungen (§ 3 Zulassungsverordnung).
 
-<sup>2</sup> Ausgenommen sind die Bewilligungen im Bereich des Veterinärwesens und die Betriebsbewilligungen an Institutionen, die nach dem Bundesgesetz über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) vom 15. Dezember 2000[^10] eine kantonale Bewilligung benötigen (§ 26 Abs. 2 Bst. g GesG).
+<sup>2</sup> Ausgenommen sind die Bewilligungen im Bereich des Veterinärwesens und die Betriebsbewilligungen an Institutionen, die nach dem Bundesgesetz über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) vom 15. Dezember 2000[^12] eine kantonale Bewilligung benötigen (§ 26 Abs. 2 Bst. g GesG).
 
 ###### Ziff. 4 Kantonstierärztin oder Kantonstierarzt
 
@@ -70,7 +72,7 @@ verordnet:
 - c) die Erteilung und der Entzug von Stellvertreterbewilligungen (§ 7 Abs. 1 und § 21 Abs. 2 GesV);
 - d) die Erteilung und der Entzug von Assistenzbewilligungen (§ 11 Abs. 1 GesV);
 - e) die Erteilung und der Entzug von Praktikantenbewilligungen (§ 13 Abs. 3 GesV);
-- f) der Erlass von Vorschriften betreffend Sömmerung und Winterung (§ 15 Vollziehungsverordnung zum eidgenössischen Tierseuchengesetz vom 21. November 1989[^11]).
+- f) der Erlass von Vorschriften betreffend Sömmerung und Winterung (§ 15 Vollziehungsverordnung zum eidgenössischen Tierseuchengesetz vom 21. November 1989[^13]).
 
 <sup>2</sup> Ausgenommen sind die Betriebsbewilligungen an Institutionen, die nach dem Heilmittelgesetz eine kantonale Bewilligung benötigen (§ 26 Abs. 2 Bst. g GesG).
 
@@ -80,7 +82,7 @@ verordnet:
 
 - a) die Erteilung von Detailhandelsbewilligungen betreffend die Abgabe von Arzneimitteln (§ 22 Abs. 1 GesG und § 10 Abs. 1 HMV);
 - b) die Erteilung von Betriebsbewilligungen an Institutionen, die nach dem Heilmittelgesetz eine kantonale Bewilligung benötigen (§ 26 Abs. 2 Bst. g GesG);
-- c) die Erteilung von Bewilligungen betreffend die Herstellung von Arzneimitteln (§ 3 Abs. 1 Verordnung über den Verkehr mit Heilmitteln [Heilmittelverordnung, HMV] vom 30. Juni 2009[^12]);
+- c) die Erteilung von Bewilligungen betreffend die Herstellung von Arzneimitteln (§ 3 Abs. 1 Verordnung über den Verkehr mit Heilmitteln [Heilmittelverordnung, HMV] vom 30. Juni 2009[^14]);
 - d) die Erteilung von Bewilligungen betreffend den Versandhandel mit Arzneimitteln (§ 4 HMV);
 - e) die Erteilung von Bewilligungen betreffend die Lagerung von Blut und labilen Blutprodukten (§ 5 HMV).
 
@@ -95,12 +97,20 @@ GS 2014/075
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 19.12.2014 | 01.01.2015 | Erlass | Erstfassung | GS 2014/075 |
+| 31.03.2017 | 08.04.2017 | Ziff. 2 Abs. 1, b) | geändert | GS 2017/021 |
+| 31.03.2017 | 08.04.2017 | Ziff. 2 Abs. 1, c) | eingefügt | GS 2017/021 |
+| 31.03.2017 | 08.04.2017 | Ziff. 3 Abs. 1, i) | geändert | GS 2017/021 |
+| 31.03.2017 | 08.04.2017 | Ziff. 3 Abs. 1, j) | eingefügt | GS 2017/021 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.12.2014 | 01.01.2015 | Erstfassung | GS 2014/075 |
+| Ziff. 2 Abs. 1, b) | 31.03.2017 | 08.04.2017 | geändert | GS 2017/021 |
+| Ziff. 2 Abs. 1, c) | 31.03.2017 | 08.04.2017 | eingefügt | GS 2017/021 |
+| Ziff. 3 Abs. 1, i) | 31.03.2017 | 08.04.2017 | geändert | GS 2017/021 |
+| Ziff. 3 Abs. 1, j) | 31.03.2017 | 08.04.2017 | eingefügt | GS 2017/021 |
 
 [^1]: BGS 153.1
 [^2]: BGS 153.3
@@ -111,6 +121,8 @@ GS 2014/075
 [^7]: BGS 821.11
 [^8]: BGS 412.111
 [^9]: BGS 531.912
-[^10]: SR 812.21
-[^11]: BGS 925.11
-[^12]: BGS 823.2
+[^10]: SR 832.103
+[^11]: BGS 842.13
+[^12]: SR 812.21
+[^13]: BGS 925.11
+[^14]: BGS 823.2
