@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "870.1"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/870.1/versions/96/show_as_json"
+version: "2017-04-08"
+source: "https://gdb.ow.ch/api/de/texts_of_law/870.1/versions/1688/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12602"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Sozialhilfegesetz
 
-vom 23.10.1983 (Stand 01.01.2013)
+(SHG)
+
+vom 23.10.1983 (Stand 08.04.2017)
 
 Das Volk des Kantons Obwalden erlässt,
 
@@ -69,7 +71,7 @@ als Gesetz:
 
 <sup>1</sup> Die Einwohnergemeinde des Bürgerortes ist für die wirtschaftliche Hilfe zuständig an:
 
-- a. Bürger mit Wohnsitz in einem andern Kanton;
+- a. \* …
 - b. Bürger im Ausland;
 - c. Bürger, die keinen Unterstützungswohnsitz zu begründen vermögen und für die kein anderer Kostenträger zuständig ist.
 
@@ -153,9 +155,7 @@ als Gesetz:
 
 <sup>3</sup> Die übrigen Kosten der öffentlichen Sozialhilfe tragen die Einwohnergemeinden.
 
-###### Art. 19 b. bei Wohnsitzwechsel
-
-<sup>1</sup> Begründet der Hilfeempfänger innerhalb des Kantons einen neuen Unterstützungswohnsitz, so geht die Zahlungspflicht nach einer einjährigen Wohnsitzdauer auf die Einwohnergemeinde des neuen Unterstützungswohnsitzes über.
+###### Art. 19 \* …
 
 ###### Art. 20 Förderung privater Einrichtungen
 
@@ -193,13 +193,7 @@ als Gesetz:
 
 <sup>5</sup> Verfügungen und Entscheide haben eine Rechtsmittelbelehrung zu enthalten.
 
-###### Art. 25 Einsprache der ersatzpflichtigen Einwohnergemeinden
-
-<sup>1</sup> Wenn eine Einwohnergemeinde den Anspruch auf Kostenersatz oder Richtigstellung oder die Abrechnungen nicht anerkennt, muss sie innert 30 Tagen bei der fordernden Einwohnergemeinde unter Angabe der Gründe Einsprache erheben.
-
-<sup>2</sup> Die Einsprachefrist beginnt mit der Zustellung der Unterstützungsanzeige, der Abrechnung oder des Begehrens auf Richtigstellung.
-
-<sup>3</sup> Anerkennt die fordernde Einwohnergemeinde die Einsprache nicht und wird diese nicht zurückgezogen, so kann sie gestützt auf Art. 62 des Gesetzes über die Gerichtsorganisation[^5] beim Verwaltungsgericht Klage einreichen.
+###### Art. 25 \* …
 
 # 7. Übergangs- und Schlussbestimmungen
 
@@ -219,7 +213,7 @@ als Gesetz:
 
 ###### Art. 28 Übergang der Vormundschaften
 
-<sup>1</sup> Vormundschaften von Kantonsbürgern, die seit mehr als einem Jahr bestehen, gehen mit Inkrafttreten dieses Gesetzes an jene Einwohnergemeinde über, in welcher sich ohne diese Vormundschaft der Unterstützungswohnsitz gemäss Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger[^6] befände.
+<sup>1</sup> Vormundschaften von Kantonsbürgern, die seit mehr als einem Jahr bestehen, gehen mit Inkrafttreten dieses Gesetzes an jene Einwohnergemeinde über, in welcher sich ohne diese Vormundschaft der Unterstützungswohnsitz gemäss Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger[^5] befände.
 
 ###### Art. 29 Ergänzende Verordnungen
 
@@ -233,23 +227,23 @@ als Gesetz:
 
 ###### Art. 30 Änderung bisherigen Rechts
 
-<sup>1</sup> ...[^7]
+<sup>1</sup> ...[^6]
 
 ###### Art. 31 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden die ihm widersprechenden Bestimmungen aufgehoben, insbesondere:
 
-- a. das Armengesetz vom 26. Weinmonat 1851[^8];
-- b. die Gesetzesinterpretation betreffend Verpflegung erkrankter und Beerdigung verstorbener armer Angehöriger anderer Kantone und Staaten vom 25. Januar 1877[^9];
-- c. ...[^10]
+- a. das Armengesetz vom 26. Weinmonat 1851[^7];
+- b. die Gesetzesinterpretation betreffend Verpflegung erkrankter und Beerdigung verstorbener armer Angehöriger anderer Kantone und Staaten vom 25. Januar 1877[^8];
+- c. ...[^9]
 
 ###### Art. 32 Inkrafttreten und Vollzug
 
-<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^11]
+<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^10]
 
 <sup>2</sup> Er wird mit dem Vollzug beauftragt.
 
-<sup>3</sup> Dieses Gesetz unterliegt der Genehmigung durch den Bundesrat.[^12]
+<sup>3</sup> Dieses Gesetz unterliegt der Genehmigung durch den Bundesrat.[^11]
 
 **Informationen zum Erlass**
 
@@ -259,7 +253,8 @@ geändert durch:
 
 - Nachtrag vom 15. Oktober 1999, vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 10. November 1999, in Kraft seit 1. Januar 2000 (OGS 1999, 105)
 - das Gesetz über die Aufgabenteilung zwischen Kanton und Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002 (OGS 2001, 83)
-- den Anhang zum Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 29 und 43)
+- den Anhang zum Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 29 und 43),
+- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44)
 
 OGS 1983, 110
 
@@ -272,26 +267,31 @@ OGS 1983, 110
 | 20.09.2001 | 01.01.2002 | Art. 18 Abs. 2 | geändert | OGS 2001, 83 |
 | 20.09.2001 | 01.01.2002 | Art. 22 | totalrevidiert | OGS 2001, 83 |
 | 03.05.2012 | 01.01.2013 | Art. 17 Abs. 4 | geändert | OGS 2012, 29 |
+| 19.05.2016 | 08.04.2017 | Art. 8 Abs. 1, a. | aufgehoben | OGS 2016, 35 |
+| 19.05.2016 | 08.04.2017 | Art. 19 | aufgehoben | OGS 2016, 35 |
+| 19.05.2016 | 08.04.2017 | Art. 25 | aufgehoben | OGS 2016, 35 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.10.1983 | 01.01.1985 | Erstfassung | OGS 1983, 110 |
+| Art. 8 Abs. 1, a. | 19.05.2016 | 08.04.2017 | aufgehoben | OGS 2016, 35 |
 | Art. 17 Abs. 4 | 03.05.2012 | 01.01.2013 | geändert | OGS 2012, 29 |
 | Art. 18 Abs. 2 | 20.09.2001 | 01.01.2002 | geändert | OGS 2001, 83 |
+| Art. 19 | 19.05.2016 | 08.04.2017 | aufgehoben | OGS 2016, 35 |
 | Art. 22 | 20.09.2001 | 01.01.2002 | totalrevidiert | OGS 2001, 83 |
+| Art. 25 | 19.05.2016 | 08.04.2017 | aufgehoben | OGS 2016, 35 |
 | Art. 29 Abs. 2 | 15.10.1999 | 01.01.2000 | geändert | OGS 1999, 105 |
 
 [^1]: GDB 101.0
 [^2]: SR 851.1
 [^3]: SR 851.1
 [^4]: SR 220
-[^5]: GDB 134.1
-[^6]: SR 851.1
-[^7]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 1983, 110 konsultiert werden
-[^8]: OGS 1900, 21
-[^9]: OGS 1900, 24
-[^10]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 1983, 110 kosultiert werden
-[^11]: Vom Regierungsrat auf 1. Januar 1985 in Kraft gesetzt
-[^12]: Vom Bundesrat genehmigt am 2. Dezember 1983
+[^5]: SR 851.1
+[^6]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 1983, 110 konsultiert werden
+[^7]: OGS 1900, 21
+[^8]: OGS 1900, 24
+[^9]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 1983, 110 kosultiert werden
+[^10]: Vom Regierungsrat auf 1. Januar 1985 in Kraft gesetzt
+[^11]: Vom Bundesrat genehmigt am 2. Dezember 1983
