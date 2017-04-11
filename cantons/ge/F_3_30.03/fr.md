@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 3 30.03"
 title: "Règlement sur les bains publics"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/170456/fr"
+version: "2017-04-12"
+source: "https://www.lexfind.ch/tolv/170458/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30947"
 format: "pdf"
 ---
@@ -21,12 +21,10 @@ du 12 avril 1929
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 37, chiffre 1, de la loi pénale genevoise, du 20 septembre 1941, (3)
 arrête :
-Art. 1 Baignades au lac (9)
-Sauf dans les bains publics autorisés, il est interdit dans la commune de Genève ainsi que sur le quai de Cologny, en amont de Genève-Plage jusqu’à la fin du plan d’eau affecté au ski
-nautique, et partout où des écriteaux le prescrivent, de se baigner dans les lieux exposés à la vue du public.(5)
-Art. 2 Tenue appropriée (9)
-Il est interdit de se baigner dans le lac, le Rhône, les rivières, dans les bains publics, ou autre lieu non fermé de tous côtés, sans être vêtu d’un costume ou caleçon de bain approprié à
-chaque sexe.
+Art. 1 (13) Baignade dans le lac
+Sauf indication expressément signalée, la baignade dans le lac est autorisée.
+Art. 2 (13) Tenue appropriée (9)
+Il est interdit de se baigner dans le lac (à partir des berges), le Rhône et les rivières sans être vêtu d'un costume de bain (maillot ou caleçon).
 Art. 2A Interdictions pour raisons de sécurité (9)
 Il est interdit aux baigneurs :
 a) d’approcher à la nage des bateaux et des canots;
@@ -100,16 +98,18 @@ Entrée en vigueur
 18.05.2010
 03.09.2012
 15.05.2014
+05.04.2017
 
 18.05.2010
 03.09.2012
 15.05.2014
+12.04.2017
 
 Modifications :
 1. n. : 2bis, 4bis; n.t. : 1
 2. n.t. : 1
 3. n. : 9; n.t. : 1°cons.
-Création du RSG
+Création du rs/GE
 4. n. : 1/3
 5. n.t. : 1/1; a. : 1/2 (d. : 1/3 >> 1/2)
 6. n.t. : dénomination du département (7)
@@ -120,3 +120,4 @@ a. : 1/2
 10. n.t. : rectification selon 7C/1, B 2 05 (7)
 11. n.t. : rectification selon 7C/1, B 2 05 (7)
 12. n.t. : rectification selon 7C/1, B 2 05 (7)
+13. n.t. : 1, 2
