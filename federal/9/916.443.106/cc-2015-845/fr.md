@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2017-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170401-fr-pdf-a.pdf"
+version: "2017-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170414/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170414-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 1er avril 2017)
+du 18 novembre 2015 (Etat le 14 avril 2017)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -265,9 +265,9 @@ du 14 janv. 2016 (RO 2016 55), du 30 mars 2016 (RO 2016 1045), (RO 2016 1047),
 du 27 mai 2016 (RO 2016 1661), du 11 juil. 2016 (RO 2016 2557), du 11 août 2016
 (RO 2016 2911), du 11 oct. 2016 (RO 2016 3437), du 13 oct. 2016 (RO 2016 3441),
 du 3 nov. 2016 (RO 2016 3701), du 31 oct. 2016 (RO 2016 3697), du 4 janv. 2017
-(RO 2017 107), du 30 janv. 2017 (RO 2017 471), du 8 fév. 2017 (RO 2017 515 du
-9 mars 2017 (RO 2017 703) et du 24 mars 2017, en vigueur depuis le 25 mars 2017
-(RO 2017 1679).
+(RO 2017 107), du 30 janv. 2017 (RO 2017 471), du 8 fév. 2017 (RO 2017 515), du
+9 mars 2017 (RO 2017 703), du 24 mars 2017 (RO 2017 1679) et du 12 avr. 2017, en
+vigueur depuis le 14 avr. 2017 (RO 2017 2437).
 
 4
 
@@ -1036,6 +1036,26 @@ règlements du Parlement européen et du Conseil (CE) no 853/2004 et
 
 Production agricole
 
+Acte législatif de l’UE
+
+Titre et date de publication du texte législatif et de l’acte modificateur
+
+84. Décision
+d’exécution (UE)
+2017/675
+
+Décision d’exécution (UE) 2017/675 de la Commission du
+7 avril 2017 relative à des mesures visant à prévenir l’introduction du
+virus de la fièvre aphteuse dans l’Union à partir de l’Algérie, JO L 97
+du 8.4.2017, p. 31.
+
+14
+
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O du DFI
+
+916.443.106
+
 Annexe 26
 (art. 2, al. 2)
 
@@ -1060,8 +1080,6 @@ Les garanties sanitaires additionnelles définies à l’art. 2, al. 1, let. b, 
 
 8
 
-14
-
 Mise à jour selon le ch. I de l’O de l’OSAV du 11 juil. 2016 (RO 2016 2557) et du
 13 oct. 2016, en vigueur depuis le 15 oct. 2016 (RO 2016 3441).
 Décision 2004/558/CE de la Commission du 15 juillet 2004 mettant en œuvre la directive
@@ -1076,10 +1094,11 @@ intracommunautaires et fixant les critères relatifs aux renseignements à fourn
 maladie, JO L 59 du 4.3.2008, p. 19; modifiée en dernier lieu par la décision d’exécution
 (UE) no 2016/1782, JO L 272 du 7.10.2016, p. 90.
 
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O du DFI
+15
 
 916.443.106
+
+Production agricole
 
 Annexe 3
 (art. 3)
@@ -1092,6 +1111,8 @@ des épizooties ou de l’hygiène des denrées alimentaires visés à l’art. 
 OITE-PT sont des produits qui doivent être munis d’un des documents d’accompagnement suivants:
 
 9
+
+16
 
 1.
 
@@ -1136,13 +1157,10 @@ qui concerne certains échantillons et articles exemptés des contrôles vétér
 aux frontières en vertu de cette directive, JO L 54 du 26.2.2011, p. 1 ; modifié en dernier
 lieu par le règlement (UE) no 2015/9, JO L 3 du 7.1.2015, p. 10.
 
-15
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O du DFI
 
 916.443.106
-
-16
-
-Production agricole
 
 7.
 
@@ -1160,10 +1178,11 @@ de la farine de corne) ainsi que les onglons et produits à base d’onglons (à
 l’exclusion de la farine d’onglon) devant servir à la production d’engrais organiques ou d’amendements et destinés à être expédiés vers l’UE ou à transiter par celle-ci, conformément à l’annexe XV, chap. 18, du règlement (UE)
 no 142/2011.
 
+17
+
 916.443.106
 
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O du DFI
+Production agricole
 
 Annexe 4
 (art. 5)
@@ -1253,11 +1272,15 @@ Tous
 
 12. ex 1902
 
-Champ d’application
+13. ex 1905 90
+
+18
 
 Extraits de malt et préparations alimentaires
 de farines, gruaux, semoules, amidons, fécules
 ou extraits de malt
+
+Champ d’application
 
 Uniquement les préparations contenant de la
 viande, des produits à
@@ -1270,23 +1293,24 @@ viande, des produits à
 base de viande, du lait
 ou des produits de la
 laiterie
+Produits de la boulangerie, de la pâtisserie,
+Uniquement les prépade la biscuiterie et autres produits similaires
+rations contenant de la
+viande, des produits à
+base de viande, du lait
+ou des produits de la
+laiterie
 
-17
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O du DFI
 
 916.443.106
-
-Production agricole
 
 Position tarifaire
 
 Nom
 
 Champ d’application
-
-13. ex 1905 90
-
-Produits de la boulangerie, de la pâtisserie,
-de la biscuiterie et autres produits similaires
 
 14. ex 2004,
 ex 2005
@@ -1337,16 +1361,8 @@ viande, des produits à
 base de viande, du lait
 ou des produits de la
 laiterie
-Uniquement les préparations contenant de la
-viande, des produits à
-base de viande, du lait
-ou des produits de la
-laiterie
 
 II. Peuvent être importés en Suisse ou peuvent transiter par celle-ci sans restrictions:
-
-18
-
 a.
 
 les extraits et concentrés de viande;
@@ -1365,17 +1381,16 @@ produits similaires,
 3. chocolat,
 4. confiseries, y compris les sucreries,
 5. olives farcies de poisson,
+6. capsules de gélatine vides,
+
+19
 
 916.443.106
-
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O du DFI
-
-6.
 7.
 8.
 
-capsules de gélatine vides,
+Production agricole
+
 compléments alimentaires conditionnés pour la vente au consommateur final, contenant de petites quantités de produits animaux
 ou de la glucosamine, de la chondroïtine ou du chitosane,
 denrées alimentaires composées comme les pâtes alimentaires et les
@@ -1424,6 +1439,8 @@ land
 animaux destinés à l’alimentation des
 animaux de compagnie.
 
+20
+
 Conditions
 
 au maximum 10 kg
@@ -1444,11 +1461,10 @@ par personne;
 au maximum 10 kg
 par personne;
 
-19
-
 916.443.106
 
-Production agricole
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O du DFI
 
 Annexe 5
 (art. 7)
@@ -1467,12 +1483,11 @@ JO L 307 du 28.10.2014, p. 28.
 
 Annexe II
 
-20
-
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O du DFI
+21
 
 916.443.106
+
+Production agricole
 
 Annexe 6
 (art. 8)
@@ -1527,11 +1542,12 @@ dûment signées et cachetées par la personne chargée de la certification.
 Le certificat doit être délivré avant que le lot auquel il se réfère ne quitte le
 service de contrôle de l’autorité compétente du pays expéditeur.
 
-21
+22
+
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O du DFI
 
 916.443.106
-
-Production agricole
 
 Annexe 7
 (art. 9)
@@ -1560,12 +1576,11 @@ abreuver, soigner et, le cas échéant, abattre ou tuer les animaux;
 e. d’équipements appropriés permettant des échanges d’informations rapides, par le biais de TRACES; et
 f. d’appareils et d’équipements de nettoyage et de désinfection.
 
-22
-
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O du DFI
+23
 
 916.443.106
+
+Production agricole
 
 Annexe 8
 (art. 10)
@@ -1600,12 +1615,6 @@ leur évitant toute souffrance inutile;
 h. d’équipements appropriés permettant des échanges d’informations rapides, par le biais de TRACES; et
 i. d’appareils et d’équipements de nettoyage et de désinfection.
 
-23
-
-916.443.106
-
-Production agricole
-
 2
 
 Postes d’inspection frontaliers agréés pour le contrôle
@@ -1620,12 +1629,25 @@ fournir un niveau d’hygiène adéquat et à éviter toute contamination crois�
 
 Les locaux où les produits sont déchargés, examinés ou entreposés doivent
 être suffisamment vastes et comporter les éléments suivants:
-a. des surfaces murales à finition lisse et lavable qui, tout comme les sols,
+
+24
+
+Echanges d’importation, de transit et d’exportation d’animaux
+et de produits animaux avec les pays tiers. O du DFI
+
+a.
+b.
+c.
+d.
+
+916.443.106
+
+des surfaces murales à finition lisse et lavable qui, tout comme les sols,
 sont faciles à nettoyer et à désinfecter, et un système d’écoulement des
 eaux adapté;
-b. un plafond facile à nettoyer;
-c. un éclairage naturel ou artificiel suffisant; et
-d. un système approprié d’approvisionnement en eau froide et en eau
+un plafond facile à nettoyer;
+un éclairage naturel ou artificiel suffisant; et
+un système approprié d’approvisionnement en eau froide et en eau
 chaude dans tous les locaux d’inspection.
 
 2.3
@@ -1663,20 +1685,16 @@ e. des locaux ou des zones d’entreposage adaptés pour permettre de conserver 
 à la température ambiante, sous le contrôle du vétérinaire officiel, les
 lots séquestrés dans l’attente des résultats des analyses de laboratoire ou
 d’autres examens;
-
-24
-
-Echanges d’importation, de transit et d’exportation d’animaux
-et de produits animaux avec les pays tiers. O du DFI
+f. de locaux et d’équipements appropriés pour le prélèvement et le traitement des échantillons et pour les contrôles de routine;
+g. des services d’un laboratoire qui soit en mesure d’analyser les échantillons prélevés au poste d’inspection;
+h. de locaux et d’installations frigorifiques permettant le stockage des
+échantillons prélevés sur les lots pour analyse et des produits dont la li25
 
 916.443.106
 
-f.
+Production agricole
 
-de locaux et d’équipements appropriés pour le prélèvement et le traitement des échantillons et pour les contrôles de routine;
-g. des services d’un laboratoire qui soit en mesure d’analyser les échantillons prélevés au poste d’inspection;
-h. de locaux et d’installations frigorifiques permettant le stockage des
-échantillons prélevés sur les lots pour analyse et des produits dont la libération n’a pas été autorisée par le vétérinaire de frontière responsable
+bération n’a pas été autorisée par le vétérinaire de frontière responsable
 du poste d’inspection frontalier;
 i. de locaux de réfrigération et d’installations où sont conservés séparément les denrées alimentaires et les autres produits animaux et qui permettent de les maintenir séparément à la température requise pour
 chaque catégorie de produits;
@@ -1693,12 +1711,6 @@ que de conteneurs adaptés au transport de ces échantillons.
 
 10
 
-RS 916.441.22
-
-25
-
-916.443.106
-
 26
 
-Production agricole
+RS 916.441.22
