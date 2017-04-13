@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "930.110"
 title: "Regolamento della legge sulle imprese artigianali"
 lang: "it"
-version: "2016-08-19"
-source: "https://www.lexfind.ch/tolv/131603/it"
+version: "2017-04-14"
+source: "https://www.lexfind.ch/tolv/131605/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23421"
 format: "pdf"
 ---
@@ -219,6 +219,8 @@ il 1° febbraio 2016.
 
 Pubblicato nel BU 2016, 11.
 
+2
+
 Allegato: Settori professionali assoggettati e requisiti (art. 1 e 5)
 *riservate possibili deroghe ai sensi dell’art. 5 cpv. 3 per casi particolari
 
@@ -234,8 +236,6 @@ Allegato: Settori professionali assoggettati e requisiti (art. 1 e 5)
 
 7.
 8.
-
-Categoria
 
 Titoli di studio
 minimi
@@ -288,12 +288,6 @@ metalcostruttore
 
 3 anni*
 3 anni*
-3 anni*
-
-3 anni*
-3 anni*
-
-opere da giardiniere
 
 10.
 
@@ -337,11 +331,6 @@ ventilazione
 posa di ponteggi
 AFC
 3 anni*
-policostruttore con
-indirizzo
-costruzione di
-
-12.
 
 13.
 
@@ -352,13 +341,12 @@ ASFMS
 APF o responsabile della
 produzione in falegnameria
 APF
-– capo progetto pittura APF
 
 3 anni*
 
-9.
+opere da giardiniere
 
-11.
+12.
 
 Titoli di studio minimi per la
 partecipazione a procedure
@@ -368,6 +356,18 @@ pubbliche (art. 34
 RLCPubb/CIAP)
 – capo carpentiere APF
 – tecnico del legno SSS
+
+3 anni*
+3 anni*
+3 anni*
+
+9.
+
+11.
+
+2
+
+Categoria
 
 AFC giardiniere
 3 anni*
@@ -405,6 +405,11 @@ indipendentemente dal tipo di
 procedura:
 – ingegnere
 
+Allegato modificato dal R 12.4.2017; in vigore dal 14.4.2017 - BU 2017, 93.
+
+policostruttore con
+indirizzo
+costruzione di
 ponteggi oppure
 Certificato SISP
 per i moduli
