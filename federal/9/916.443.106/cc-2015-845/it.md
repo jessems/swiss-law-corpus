@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2017-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170401-it-pdf-a.pdf"
+version: "2017-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170414/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170414-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 1° aprile 2017)
+del 18 novembre 2015 (Stato 14 aprile 2017)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -189,8 +189,8 @@ Produzione agricola
 Allegato 15
 (art. 1)
 
-Atti normativi determinanti dell’UE sulle condizioni
-di importazione e transito armonizzate
+Atti normativi determinanti dell’UE sulle condizioni di
+importazione e transito armonizzate
 Atto normativo di base UE
 
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
@@ -257,8 +257,9 @@ Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
 2016 1661), dell’11 lug. 2016 (RU 2016 2557), dell’11 ago. 2016 (RU 2016 2911),
 dell’11 ott. 2016 (RU 2016 3437), del 13 ott. 2016 (RU 2016 3441), del 3 nov. 2016 (RU
 2016 3701), del 31 ott. 2016 (RU 2016 3697), del 4 gen. 2017 (RU 2017 107), del 30 gen.
-2017 (RU 2017 471), dell’8 feb. 2017 (RU 2017 515), del 9 mar. 2017 (RU 2017 703) e
-del 24 mar. 2017, in vigore dal 25 mar. 2017 (RU 2017 1679).
+2017 (RU 2017 471), dell’8 feb. 2017 (RU 2017 515), del 9 mar. 2017 (RU 2017 703),
+del 24 mar. 2017 (RU 2017 1679) e del 12 apr. 2017, in vigore dal 14 apr. 2017 (RU 2017
+2437).
 
 4
 
@@ -976,6 +977,14 @@ pag. 13; modificato da ultimo dal regolamento di esecuzione (UE)
 che stabilisce disposizioni transitorie per l'applicazione di determinate
 disposizioni dei regolamenti (CE) n. 853/2004 e (CE) n. 854/2004 del
 Parlamento europeo e del Consiglio, GU L 29 del 3.2.2017, pag. 21.
+84. Decisione di
+esecuzione (UE)
+2017/675
+
+Decisione di esecuzione (UE) 2017/675 della Commissione,
+del 7 aprile 2017, relativa a misure volte a prevenire l’introduzione
+nell’Unione del virus dell’afta epizootica dall’Algeria, GU L 97
+dell’8.4.2017, pag. 31.
 
 13
 
