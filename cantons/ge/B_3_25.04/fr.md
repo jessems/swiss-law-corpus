@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 3 25.04"
 title: "Règlement sur les cartes de légitimation attestant un pouvoir d’autorité"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/176915/fr"
+version: "2017-04-15"
+source: "https://www.lexfind.ch/tolv/176916/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31552"
 format: "pdf"
 ---
@@ -73,7 +73,7 @@ dresser des constats et de conduire des procédures auprès de tiers.
 Cartes de police
 
 3 Des cartes de police ne peuvent être délivrées qu’aux magistrats susceptibles d’ordonner des actes de la police judiciaire et aux membres des services de police visés à l’article 6 de
-la loi sur la police, du 26 octobre 1957, ainsi qu'aux agents des polices municipales.
+la loi sur la police, du 9 septembre 2014(2), ainsi qu'aux agents des polices municipales.
 Art. 7 Protection
 1 Les éventuels documents susceptibles d’être établis à une occasion déterminée, pour permettre à des magistrats, membres de la fonction publique et délégataires de tâches
 publiques de se présenter comme tels, doivent être nettement distincts des cartes de légitimation décrites à l’article 2.
@@ -130,8 +130,11 @@ Entrée en vigueur
 01.08.2012
 
 15.05.2014
+15.04.2017
 
 15.05.2014
+15.04.2017
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (10/6, 10/7)
+2. n.t. : rectification selon 7C/1, B 2 05 (6/3)
