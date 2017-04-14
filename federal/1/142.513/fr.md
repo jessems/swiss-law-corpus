@@ -4,8 +4,8 @@ sr: "142.513"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/303"
 title: "Ordonnance du 12 avril 2006 sur le système d'information central sur la migration (Ordonnance SYMIC)"
 lang: "fr"
-version: "2015-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20151015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20151015-fr-pdf-a.pdf"
+version: "2017-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20170415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20170415-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur le système d’information central sur la migration
 (Ordonnance SYMIC)
-du 12 avril 2006 (Etat le 15 octobre 2015)
+du 12 avril 2006 (Etat le 15 avril 2017)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 20 juin 2003 sur le système d’information commun
@@ -165,6 +165,9 @@ LF sur les systèmes d’information de police de la Confédération, en vigueur
 
 O SYMIC
 
+3 A des fins de facturation, le SYMIC dispose d’une interface avec le système
+
+d’informations financières utilisé par le Secrétariat d’Etat aux migrations (SEM).14
 Art. 4
 
 Contenu du SYMIC
@@ -194,13 +197,16 @@ b.
 
 le numéro personnel;
 
-c.14 le numéro d’assuré au sens de l’art. 50c de la loi fédérale du 20 décembre
-1946 sur l’assurance-vieillesse et survivants15 (numéro d’assuré AVS).
+c.15
+
+le numéro d’assuré au sens de l’art. 50c de la loi fédérale du 20 décembre
+1946 sur l’assurance-vieillesse et survivants16 (numéro d’assuré AVS).
+
 3 L’annexe 1 définit de manière exhaustive les données traitées dans le SYMIC ainsi
 
 que les droits et les niveaux d’accès.
 4 Les données sont saisies selon les caractères standard d’Europe occidentale fixés
-par l’Organisation internationale de normalisation (ISO 8859-1).16
+par l’Organisation internationale de normalisation (ISO 8859-1).17
 
 Section 3
 
@@ -218,6 +224,7 @@ gers annoncent sans tarder:
 14
 15
 16
+17
 
 a.
 
@@ -232,18 +239,8 @@ c.
 les prises d’emploi de même que les changements d’emploi et de profession
 dans le canton;
 
-d.
-
-les résiliations de contrats de travail annoncées par l’employeur;
-
-e.
-
-l’arrivée et le départ des étrangers, ainsi que leur changement de domicile;
-
-f.
-
-les autorisations d’établissement nouvellement octroyées;
-
+Introduit par le ch. I de l’O du 22 mars 2017, en vigueur depuis le 15 avr. 2017
+(RO 2017 2177).
 Introduite par le ch. 1 de l’annexe à l’O du 21 nov. 2007 sur l’harmonisation des registres,
 en vigueur depuis le 1er janv. 2008 (RO 2007 6719).
 RS 831.10
@@ -255,6 +252,18 @@ Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 
 142.513
 
 Migration
+
+d.
+
+les résiliations de contrats de travail annoncées par l’employeur;
+
+e.
+
+l’arrivée et le départ des étrangers, ainsi que leur changement de domicile;
+
+f.
+
+les autorisations d’établissement nouvellement octroyées;
 
 g.
 
@@ -277,9 +286,12 @@ k.
 
 les changements et les rectifications d’identité;
 
-l.17 …
+l.18
+
+…
+
 m. les travailleurs détachés au sens de l’art. 1 de la loi fédérale du 8 octobre
-1999 sur les travailleurs détachés18, ainsi que les autres travailleurs et les
+1999 sur les travailleurs détachés19, ainsi que les autres travailleurs et les
 indépendants qui ne doivent pas justifier d’une autorisation de séjour ou de
 courte durée;
 n.
@@ -308,49 +320,35 @@ courte durée.
 3 Les autorités cantonales et communales d’aide sociale annoncent régulièrement la
 
 disparition et la réapparition des personnes relevant du domaine de l’asile.
-Art. 6
 
-Annonce de données personnelles par d’autres services
-(art. 7, al. 1 et 2, LDEA)19
-
-1 Les autorités ci-après annoncent les données suivantes:20
-
-a.21 le Secrétariat d’Etat du Département fédéral des affaires étrangères (DFAE),
-les représentations suisses à l’étranger ainsi que les missions: conformément
-aux directives du Secrétariat d’Etat aux migrations (SEM)22, les données
-17
 18
 19
-20
-21
-22
 
 4
 
 Abrogée par le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin), avec effet au
 12 déc. 2008 (RO 2008 5421).
 RS 823.20
-Nouvelle teneur du renvoi selon le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin),
-en vigueur depuis le 12 déc. 2008 (RO 2008 5421).
-Nouvelle teneur selon le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
-depuis le 12 déc. 2008 (RO 2008 5421).
-Nouvelle teneur selon le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
-depuis le 12 déc. 2008 (RO 2008 5421).
-La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
-été tenu compte de cette mod. dans tout le texte.
 
 142.513
 
 O SYMIC
 
-personnelles relatives aux visas délivrés pour autant que ces données soient
-nécessaires à l’exécution des tâches prescrites par la LEtr23 et les accords
-d’association à Schengen24;
+Art. 6
+
+Annonce de données personnelles par d’autres services
+(art. 7, al. 1 et 2, LDEA)20
+
+1 Les autorités ci-après annoncent les données suivantes:21
+
+a.22 le Secrétariat d’Etat du Département fédéral des affaires étrangères (DFAE),
+les représentations suisses à l’étranger ainsi que les missions: conformément
+aux directives du SEM, les données personnelles relatives aux visas délivrés
+pour autant que ces données soient nécessaires à l’exécution des tâches prescrites par la LEtr et les accords d’association à Schengen;
 b.
 
 les postes frontière: les données personnelles relatives aux refoulements et à
-l’octroi de visas exceptionnels; le SEM édicte les directives à ce sujet;
+l’octroi de visas exceptionnels; le SEM23 édicte les directives à ce sujet;
 
 c.
 
@@ -361,7 +359,7 @@ séjour est nécessaire.
 2 Le SEM peut recueillir des informations sur les étrangers qui ont quitté la Suisse
 ou n’y ont aucun lieu de résidence connu et qui ne s’acquittent pas de leurs obligations de droit public ou de leurs dettes alimentaires.
 
-Art. 6a25
+Art. 6a24
 Art. 7
 
 Procédure d’annonce et enregistrement des données
@@ -386,38 +384,43 @@ sous la forme papier au moyen d’un formulaire d’annonce.
 
 être communiquées par voie informatique et de quelle manière elles doivent être
 vérifiées avant leur transmission en ligne (tests de plausibilité).
-3 Il enregistre immédiatement les données communiquées dans le SYMIC.26
+3 Il enregistre immédiatement les données communiquées dans le SYMIC.25
 
-Art. 827
-
-Données sur les recours
-(art. 8 LDEA)
-
-Le Tribunal administratif fédéral transmet régulièrement au SEM, sous forme électronique, les données sur les recours déposés et sur la décision rendue.
-
+20
+21
+22
 23
+
 24
+
 25
 
-26
-27
-
-RS 142.20
-Ces Ac. sont mentionnés à l’annexe 4, ch. 1.
+Nouvelle teneur du renvoi selon le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin), en
+vigueur depuis le 12 déc. 2008 (RO 2008 5421).
+Nouvelle teneur selon le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
+depuis le 12 déc. 2008 (RO 2008 5421).
+Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 15 avr. 2017
+(RO 2017 2177).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
+été tenu compte de cette mod. dans tout le texte.
 Introduit par le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin) (RO 2008 5421).
 Abrogé par le ch. 1 de l’annexe à l’O du 2 sept. 2015, avec effet au 1er oct. 2015
 (RO 2015 3035).
 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011
 (RO 2011 5197).
-Nouvelle teneur selon le ch. II 7 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la
-révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007
-(RO 2006 4705).
 
 5
 
 142.513
+Art. 826
 
 Migration
+
+Données sur les recours
+(art. 8 LDEA)
+
+Le Tribunal administratif fédéral transmet régulièrement au SEM, sous forme électronique, les données sur les recours déposés et sur la décision rendue.
 
 Section 4
 
@@ -431,13 +434,14 @@ Données relevant du domaine des étrangers
 Le SEM peut accorder aux autorités ci-après un accès direct par procédure d’appel
 aux données relevant du domaine des étrangers:
 
+26
+
+27
 28
 29
-30
 
+30
 31
-32
-33
 
 6
 
@@ -452,21 +456,20 @@ dans le domaine des étrangers, ainsi que les autorités cantonales et communale
 b.
 
 les services suivants de l’Office fédéral de la police (fedpol):
-1.28 le Service juridique, exclusivement pour décider de mesures d’éloignement pour sauvegarder la sûreté intérieure et extérieure de la Suisse
+1.27 le Service juridique, exclusivement pour décider de mesures d’éloignement pour sauvegarder la sûreté intérieure et extérieure de la Suisse
 conformément à la loi fédérale du 21 mars 1997 instituant des mesures
-visant au maintien de la sûreté intérieure (LMSI)29;
-2.30 le service chargé de la gestion du RIPOL, exclusivement pour l’identification des personnes dans le cadre du contrôle des saisies RIPOL au
-sens de l’ordonnance RIPOL du 15 oct. 200831,
-3.32 les services chargés de la correspondance Interpol et la division Centrale d’engagement, exclusivement pour l’identification de personnes
+visant au maintien de la sûreté intérieure (LMSI)28;
+2.29 le service chargé de la gestion du RIPOL, exclusivement pour l’identification des personnes dans le cadre du contrôle des saisies RIPOL au
+sens de l’ordonnance RIPOL du 15 oct. 200830,
+3.31 les services chargés de la correspondance Interpol et la division Centrale d’engagement, exclusivement pour l’identification de personnes
 dans le domaine de l’échange d’informations policières aux niveaux
 intercantonal et international, notamment dans le cadre de la coopération avec l’office européen de police (Europol), et pour l’examen des
 mesures d’éloignement destinées à sauvegarder la sûreté intérieure et
 extérieure de la Suisse;
-4.33 les services compétents de la Police judiciaire fédérale, exclusivement:
-– pour l’identification des personnes dans le cadre de l’entraide
-administrative, lors d’enquêtes de la police de sûreté et de la police
-judiciaire, et dans le domaine de l’échange intercantonal et international d’informations policières,
 
+Nouvelle teneur selon le ch. II 7 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la
+révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007
+(RO 2006 4705).
 Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6305).
 RS 120
@@ -476,56 +479,50 @@ LF sur les systèmes d’information de police de la Confédération, en vigueur
 RS 361.0
 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011
 (RO 2011 5197).
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 7 nov. 2012 sur la protection extraprocédurale des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6731).
-
-142.513
 
 O SYMIC
 
-–
+142.513
 
-pour la vérification de l’aptitude d’une personne à faire l’objet
+4.32 les services compétents de la Police judiciaire fédérale, exclusivement:
+– pour l’identification des personnes dans le cadre de l’entraide
+administrative, lors d’enquêtes de la police de sûreté et de la police
+judiciaire, et dans le domaine de l’échange intercantonal et international d’informations policières,
+– pour la vérification de l’aptitude d’une personne à faire l’objet
 d’un programme de protection des témoins et pour l’établissement
 d’une analyse des risques,
 5. le service compétent en matière de documents d’identité et de recherches de personnes disparues, exclusivement pour les recherches
 concernant la résidence des personnes,
-6.34 le service chargé de la gestion d’AFIS, exclusivement pour l’identification de personnes au sens de l’art. 102, al. 1 LEtr35,
+6.33 le service chargé de la gestion d’AFIS, exclusivement pour l’identification de personnes au sens de l’art. 102, al. 1 LEtr34,
 7. le service en charge du Bureau de communication en matière de blanchiment d’argent, exclusivement en vue de l’identification des personnes et de leur statut légal en relation avec ses obligations légales de
 lutte contre le blanchiment d’argent, la criminalité organisée et le financement du terrorisme selon l’art. 23 de la loi fédérale du 10 octobre
-1997 sur le blanchiment d’argent36;
-c.37 les services suivants de l’Office fédéral de la justice (OFJ):
+1997 sur le blanchiment d’argent35;
+c.36 les services suivants de l’Office fédéral de la justice (OFJ):
 1. la Division de l’entraide judiciaire internationale, en relation avec la
 procédure d’entraide judiciaire internationale conformément à la loi
 fédérale du 20 mars 1981 sur l’entraide internationale en matière
-pénale38,
+pénale37,
 2. le Domaine de direction Droit privé, en relation avec la procédure régie
 par la loi fédérale du 21 décembre 2007 sur l’enlèvement international
 d’enfants et les Conventions de La Haye sur la protection des enfants et
-des adultes (LF-EEA)39;
-d.40 le Tribunal administratif fédéral pour l’instruction des recours conformément à la LEtr;
+des adultes (LF-EEA)38;
+d.39 le Tribunal administratif fédéral pour l’instruction des recours conformément à la LEtr;
 e.
 
-les postes frontière des polices cantonales et le Corps des gardes-frontière
-pour qu’ils puissent procéder aux contrôles d’identité et à l’établissement de
-visas exceptionnels;
-
-f.
-
-les représentations suisses à l’étranger et les missions, pour qu’elles puissent
-procéder à l’examen des demandes de visa et accomplir les tâches qui leur
-incombent en vertu du droit de la nationalité;
-
-g.41 le Secrétariat d’Etat, la Direction politique et la Direction consulaire du
-DFAE, pour qu’ils puissent procéder à l’examen des demandes de visa relevant de la compétence du département;
-
+32
+33
 34
 35
 36
 37
 38
 39
-40
 
+les postes frontière des polices cantonales et le Corps des gardes-frontière
+pour qu’ils puissent procéder aux contrôles d’identité et à l’établissement de
+visas exceptionnels;
+
+Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 7 nov. 2012 sur la protection extraprocédurale des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6731).
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5615).
 RS 142.20
@@ -540,9 +537,16 @@ Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1e
 7
 
 142.513
+f.
 
 Migration
 
+les représentations suisses à l’étranger et les missions, pour qu’elles puissent
+procéder à l’examen des demandes de visa et accomplir les tâches qui leur
+incombent en vertu du droit de la nationalité;
+
+g.40 le Secrétariat d’Etat, la Direction politique et la Direction consulaire du
+DFAE, pour qu’ils puissent procéder à l’examen des demandes de visa relevant de la compétence du département;
 h.
 
 la Centrale de compensation, pour qu’elle puisse procéder à l’examen des
@@ -557,28 +561,25 @@ j.
 
 les commissions tripartites prévues comme organes de contrôle et visées à
 l’art. 7, al. 1, let. b, de la loi fédérale du 8 octobre 1999 sur les travailleurs
-détachés42, pour les tâches définies à l’art. 11 de l’ordonnance du 21 mai
-2003 sur les travailleurs détachés en Suisse43;
+détachés41, pour les tâches définies à l’art. 11 de l’ordonnance du 21 mai
+2003 sur les travailleurs détachés en Suisse42;
 
-k.44 les offices de l’état civil, les autorités cantonales de surveillance de l’état
+k.43 les offices de l’état civil, les autorités cantonales de surveillance de l’état
 civil et l’Office fédéral de l’état civil, à des fins d’identification des personnes en relation avec des événements de l’état civil, en vue de la célébration d’un mariage ou de l’enregistrement d’un partenariat et pour empêcher
-le contournement du droit des étrangers visé aux art. 97a, al. 1, du code civil45 et 6, al. 2, de la loi du 18 juin 2004 sur le partenariat46;
+le contournement du droit des étrangers visé aux art. 97a, al. 1, du code civil44 et 6, al. 2, de la loi du 18 juin 2004 sur le partenariat45;
 l.
 
 les services cantonaux de coordination asile et réfugiés, exclusivement pour
-l’octroi de l’aide sociale en vertu de la LAsi47;
+l’octroi de l’aide sociale en vertu de la LAsi46;
 
-m.48 les services chargés des registres au sens de l’art. 2 de la loi du 23 juin 2006
-sur l’harmonisation de registres49 dans le cadre de l’harmonisation des registres et de la mise à jour du numéro d’assuré AVS;
-n.50 le Service de renseignement de la Confédération (SRC): exclusivement pour
+m.47 les services chargés des registres au sens de l’art. 2 de la loi du 23 juin 2006
+sur l’harmonisation de registres48 dans le cadre de l’harmonisation des registres et de la mise à jour du numéro d’assuré AVS;
+n.49 le Service de renseignement de la Confédération (SRC): exclusivement pour
 examiner des mesures d’éloignement en vue de sauvegarder la sûreté intérieure et extérieure de la Suisse, conformément à la LMSI.
-o.51 l’Administration fédérale des contributions pour qu’elle puisse accomplir les
-tâches liées:
-1. au prélèvement de la taxe sur la valeur ajoutée portant sur les prestations que les assujettis fournissent à titre onéreux sur le territoire suisse
-(impôt grevant les opérations réalisées sur le territoire suisse) et sur
-l’acquisition, par un destinataire se trouvant sur le territoire suisse, de
-41
 
+40
+
+41
 42
 43
 44
@@ -587,15 +588,11 @@ l’acquisition, par un destinataire se trouvant sur le territoire suisse, de
 47
 48
 49
-50
-
-51
 
 8
 
 Nouvelle teneur selon l’annexe 4 à l’O du 18 déc. 2013 sur le système central
-d’information sur les visas et sur le système national d’information sur les visas, en
-vigueur depuis le 20 janv. 2014 (RO 2014 3).
+d’information sur les visas et sur le système national d’information sur les visas, en vigueur depuis le 20 janv. 2014 (RO 2014 3).
 RS 823.20
 RS 823.201
 Nouvelle teneur selon le ch. I de l’annexe à l’O du 4 juin 2010, en vigueur depuis le
@@ -609,29 +606,29 @@ RS 431.02
 Introduite par le ch. 9 de l’annexe à l’O du 12 déc. 2008 (RO 2008 6305). Nouvelle
 teneur selon le ch. II 7 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement
 de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
-Introduite par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011
-(RO 2011 5197).
 
 142.513
 
 O SYMIC
 
-2.
-
+o.50 l’Administration fédérale des contributions pour qu’elle puisse accomplir les
+tâches liées:
+1. au prélèvement de la taxe sur la valeur ajoutée portant sur les prestations que les assujettis fournissent à titre onéreux sur le territoire suisse
+(impôt grevant les opérations réalisées sur le territoire suisse) et sur
+l’acquisition, par un destinataire se trouvant sur le territoire suisse, de
 prestations fournies par une entreprise ayant son siège à l’étranger
 (impôt sur les acquisitions), ainsi qu’à l’application de l’impôt anticipé,
-à l’exécution de procédures pénales, ainsi que de procédures d’entraide
+2. à l’exécution de procédures pénales, ainsi que de procédures d’entraide
 administrative et judiciaire;
-
-p.52 l’Administration fédérale des douanes pour qu’elle puisse accomplir les
+p.51 l’Administration fédérale des douanes pour qu’elle puisse accomplir les
 tâches liées au prélèvement de la taxe sur la valeur ajoutée portant sur
 l’importation de biens (impôt sur les importations);
-q.53 la Section antifraude douanière, dans le cadre de l’accomplissement de ses
+q.52 la Section antifraude douanière, dans le cadre de l’accomplissement de ses
 tâches exclusivement liées à l’identification des personnes;
-r.54 l’Office fédéral des assurances sociales, pour qu’il puisse accomplir les
+r.53 l’Office fédéral des assurances sociales, pour qu’il puisse accomplir les
 tâches qui lui incombent:
 1. en tant qu’autorité compétente en matière d’entraide administrative
-conformément à l’art. 76, par. 2, du règlement (CE) no 883/200455,
+conformément à l’art. 76, par. 2, du règlement (CE) no 883/200454,
 2. en tant qu’organisme de liaison dans la mise en œuvre de l’entraide
 administrative en matière de prestations familiales conformément aux
 art. 67 à 69 du règlement (CE) no 883/2004.
@@ -642,15 +639,13 @@ Données relevant du domaine de l’asile
 
 Le SEM peut accorder aux autorités ci-après un accès direct par procédure d’appel
 aux données relevant du domaine de l’asile:
+a.
 
+50
+51
 52
 53
 54
-55
-
-56
-
-a.
 
 les autorités cantonales et communales chargées des questions relatives aux
 étrangers, les autorités cantonales et communales de police et les services de
@@ -658,13 +653,8 @@ coordination asile et réfugiés ainsi que les autorités compétentes en matiè
 d’emploi, pour qu’ils puissent accomplir les tâches qui leur incombent dans
 le domaine de l’asile, ainsi que les autorités cantonales et communales de
 police, pour qu’elles puissent procéder à l’identification de personnes;
-
-b.
-
-les services suivants de fedpol:
-1.56 le Service juridique, exclusivement pour décider de mesures d’éloignement pour sauvegarder la sûreté intérieure et extérieure de la Suisse
-conformément à la LMSI;
-
+Introduite par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011
+(RO 2011 5197).
 Introduite par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011
 (RO 2011 5197).
 Introduite par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011
@@ -675,23 +665,25 @@ Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29 avril 200
 portant sur la coordination des systèmes de sécurité sociale, JO L 166 du 30.4.2004, p. 1;
 modifié en dernier lieu par le règlement (UE) no 1372/2013, JO L 346 du 20.12.2013,
 p. 27.
-Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6305).
 
 9
 
 142.513
+b.
 
 Migration
 
-2.57 le service chargé de la gestion du RIPOL, exclusivement pour l’identification des personnes dans le cadre du contrôle des saisies RIPOL au
-sens de l’ordonnance RIPOL du 15 octobre 200858,
+les services suivants de fedpol:
+1.55 le Service juridique, exclusivement pour décider de mesures d’éloignement pour sauvegarder la sûreté intérieure et extérieure de la Suisse
+conformément à la LMSI;
+2.56 le service chargé de la gestion du RIPOL, exclusivement pour l’identification des personnes dans le cadre du contrôle des saisies RIPOL au
+sens de l’ordonnance RIPOL du 15 octobre 200857,
 3. les services chargés de la correspondance Interpol et la centrale
 d’engagement, exclusivement pour l’identification des personnes dans
 le cadre de tâches relatives à l’échange intercantonal et international
 d’informations policières, notamment dans le cadre de la collaboration
 avec Europol,
-4.59 les services compétents de la Police judiciaire fédérale, exclusivement:
+4.58 les services compétents de la Police judiciaire fédérale, exclusivement:
 – pour l’identification des personnes dans le cadre de l’entraide
 administrative, lors d’enquêtes de la police de sûreté et de la police
 judiciaire, et dans le domaine de l’échange intercantonal et international d’informations policières,
@@ -700,30 +692,27 @@ d’un programme de protection des témoins et pour l’établissement
 d’une analyse des risques,
 5. le service compétent en matière de documents d’identité et de recherches de personnes disparues, exclusivement pour les recherches
 concernant la résidence des personnes,
-6. le service chargé de la gestion d’AFIS, exclusivement pour l’identification de personnes au sens de l’art. 99 LAsi60,
+6. le service chargé de la gestion d’AFIS, exclusivement pour l’identification de personnes au sens de l’art. 99 LAsi59,
 7. le service en charge du Bureau de communication en matière de blanchiment d’argent, exclusivement en vue de l’identification des personnes et de leur statut légal, en relation avec ses obligations légales de
 lutte contre le blanchiment d’argent, la criminalité organisée et le financement du terrorisme selon l’art. 23 de la loi fédérale du 10 octobre
-1997 sur le blanchiment d’argent61;
-c.62 les services suivants de l’Office fédéral de la justice (OFJ):
+1997 sur le blanchiment d’argent60;
+
+c.61 les services suivants de l’Office fédéral de la justice (OFJ):
 1. la Division de l’entraide judiciaire internationale, en relation avec la
 procédure d’entraide judiciaire internationale conformément à la loi
-fédérale du 20 mars 1981 sur l’entraide internationale en matière
-pénale63;
-2. le Domaine de direction Droit privé, en relation avec la procédure régie
-par la LF-EEA64;
+55
+56
 
 57
-
 58
 59
 60
 61
-62
-63
-64
 
 10
 
+Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
 Nouvelle teneur selon le ch. I 6 de l’O du 15 oct. 2008 sur les adaptations découlant de la
 LF sur les systèmes d’information de police de la Confédération, en vigueur depuis le
 5 déc. 2008 (RO 2008 4943).
@@ -733,14 +722,18 @@ RS 142.31
 RS 955.0
 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011
 (RO 2011 5197).
-RS 351.1
-RS 211.222.32
 
 O SYMIC
 
-142.513
+2.
 
-d.65 le Tribunal administratif fédéral, pour l’instruction des recours conformément à la LAsi;
+142.513
+fédérale du 20 mars 1981 sur l’entraide internationale en matière
+pénale62;
+le Domaine de direction Droit privé, en relation avec la procédure régie
+par la LF-EEA63;
+
+d.64 le Tribunal administratif fédéral, pour l’instruction des recours conformément à la LAsi;
 e.
 
 les postes frontière des polices cantonales et le Corps des gardes-frontière,
@@ -762,31 +755,29 @@ h.
 les autorités fiscales cantonales, pour qu’elles puissent accomplir les tâches
 liées au prélèvement de l’impôt à la source;
 
-i.66 les offices de l’état civil, les autorités cantonales de surveillance de l’état
+i.65 les offices de l’état civil, les autorités cantonales de surveillance de l’état
 civil et l’Office fédéral de l’état civil, à des fins d’identification des personnes en relation avec des événements de l’état civil, en vue de la célébration d’un mariage ou de l’enregistrement d’un partenariat et pour empêcher
-le contournement du droit des étrangers visé aux art. 97a, al. 1, du code civil67 et 6, al. 2, de la loi du 18 juin 2004 sur le partenariat68;
-j.69 les services chargés des registres au sens de l’art. 2 de la loi du 23 juin 2006
-sur l’harmonisation de registres70 dans le cadre de l’harmonisation des registres et de la mise à jour du numéro d’assuré AVS;
-k.71 le SRC: exclusivement pour examiner des mesures d’éloignement en vue de
+le contournement du droit des étrangers visé aux art. 97a, al. 1, du code civil66 et 6, al. 2, de la loi du 18 juin 2004 sur le partenariat67;
+j.68 les services chargés des registres au sens de l’art. 2 de la loi du 23 juin 2006
+sur l’harmonisation de registres69 dans le cadre de l’harmonisation des registres et de la mise à jour du numéro d’assuré AVS;
+k.70 le SRC: exclusivement pour examiner des mesures d’éloignement en vue de
 sauvegarder la sûreté intérieure et extérieure de la Suisse, conformément à la
 LMSI.
-l.72 l’Administration fédérale des contributions pour qu’elle puisse accomplir les
+l.71 l’Administration fédérale des contributions pour qu’elle puisse accomplir les
 tâches liées:
-1. au prélèvement de la taxe sur la valeur ajoutée portant sur les prestations que les assujettis fournissent à titre onéreux sur le territoire suisse
-(impôt grevant les opérations réalisées sur le territoire suisse) et sur
-l’acquisition, par un destinataire se trouvant sur le territoire suisse, de
+62
+63
+64
 
 65
-
 66
 67
 68
 69
 70
-71
 
-72
-
+RS 351.1
+RS 211.222.32
 Nouvelle teneur selon le ch. II 7 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la
 révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007
 (RO 2006 4705).
@@ -800,30 +791,32 @@ RS 431.02
 Introduite par le ch. 9 de l’annexe à l’O du 12 déc. 2008 (RO 2008 6305). Nouvelle
 teneur selon le ch. II 7 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement
 de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
-Introduite par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011
-(RO 2011 5197).
 
 11
 
 142.513
+1.
 
 2.
 
 Migration
 
+au prélèvement de la taxe sur la valeur ajoutée portant sur les prestations que les assujettis fournissent à titre onéreux sur le territoire suisse
+(impôt grevant les opérations réalisées sur le territoire suisse) et sur
+l’acquisition, par un destinataire se trouvant sur le territoire suisse, de
 prestations fournies par une entreprise ayant son siège à l’étranger
 (impôt sur les acquisitions), ainsi qu’à l’application de l’impôt anticipé,
 à l’exécution de procédures pénales, ainsi que de procédures d’entraide
 administrative et judiciaire;
 
-m.73 l’Administration fédérale des douanes pour qu’elle puisse accomplir les
+m.72 l’Administration fédérale des douanes pour qu’elle puisse accomplir les
 tâches liées au prélèvement de la taxe sur la valeur ajoutée portant sur
 l’importation de biens (impôt sur les importations);
-n.74 la Section antifraude douanière, dans le cadre de l’accomplissement de ses
+n.73 la Section antifraude douanière, dans le cadre de l’accomplissement de ses
 tâches exclusivement liées à l’identification des personnes;
-o.75 les représentations suisses à l’étranger et les missions, pour qu’elles puissent
+o.74 les représentations suisses à l’étranger et les missions, pour qu’elles puissent
 vérifier s’il existe une procédure d’asile concernant un requérant;
-p.76 le Secrétariat d’Etat, la Direction politique et la Direction consulaire du
+p.75 le Secrétariat d’Etat, la Direction politique et la Direction consulaire du
 DFAE, pour qu’ils puissent vérifier s’il existe une procédure d’asile concernant un requérant.
 Art. 11
 
@@ -840,6 +833,14 @@ que les tiers mandatés lui donnent des informations sur les mesures de sécurit
 adoptées.
 3 Le SEM détermine notamment:
 
+71
+72
+73
+74
+75
+
+12
+
 a.
 
 quelles données sont nécessaires au tiers mandaté pour l’accomplissement de
@@ -852,22 +853,8 @@ la manière d’utiliser les données;
 c.
 
 le choix des personnes habilitées à les traiter;
-
-d.
-
-la manière de protéger les données.
-
-4 Il peut restreindre ou révoquer l’autorisation d’accès lorsque le tiers mandaté ne
-
-respecte pas les prescriptions applicables en matière de protection des données et de
-sécurité informatique.
-73
-74
-75
-76
-
-12
-
+Introduite par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011
+(RO 2011 5197).
 Introduite par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011
 (RO 2011 5197).
 Introduite par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011
@@ -881,6 +868,14 @@ Introduite par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 
 
 O SYMIC
 
+d.
+
+la manière de protéger les données.
+
+4 Il peut restreindre ou révoquer l’autorisation d’accès lorsque le tiers mandaté ne
+
+respecte pas les prescriptions applicables en matière de protection des données et de
+sécurité informatique.
 Art. 12
 
 Octroi de l’accès
@@ -914,7 +909,7 @@ les tiers mandatés visés à l’art. 11 LDEA;
 c.
 
 l’Organisation suisse d’aide aux réfugiés, pour qu’elle puisse coordonner les
-tâches confiées en vertu de la LAsi77 aux œuvres d’entraide autorisées;
+tâches confiées en vertu de la LAsi76 aux œuvres d’entraide autorisées;
 
 d.
 
@@ -926,28 +921,19 @@ d’éventuel remboursement des cotisations AVS minimales pour les requérants d
 données personnelles mentionnées à l’annexe 2.
 3 Les livraisons de données effectuées en application de l’ordonnance du 30 juin
 
-1993 concernant l’exécution des relevés statistiques fédéraux78 et de l’ordonnance
-du 21 novembre 2007 sur l’harmonisation de registres79 se font via sedex ou au
-moyen de supports électroniques de données.80
+1993 concernant l’exécution des relevés statistiques fédéraux77 et de l’ordonnance
+du 21 novembre 2007 sur l’harmonisation de registres78 se font via sedex ou au
+moyen de supports électroniques de données.79
 4 Les données visées à l’art. 5, al. 2, let. a, sont communiquées de manière continue
 
-sous forme de fichiers électroniques au registre IDE de l’OFS.81
-Art. 14
+sous forme de fichiers électroniques au registre IDE de l’OFS.80
 
-A des fins de planification, d’étude scientifique et de statistiques
-
-1 Le SEM peut communiquer des données rendues anonymes:
-
-a.
-
+76
 77
 78
 79
 80
-81
 
-aux autorités suisses ainsi qu’aux personnes chargées par elles de procéder à
-des études de planification, à des fins de planification et de statistiques;
 RS 142.31
 RS 431.012.1
 RS 431.021
@@ -959,8 +945,18 @@ entreprises, en vigueur depuis le 1er avr. 2011 (RO 2011 533).
 13
 
 142.513
+Art. 14
 
 Migration
+
+A des fins de planification, d’étude scientifique et de statistiques
+
+1 Le SEM peut communiquer des données rendues anonymes:
+
+a.
+
+aux autorités suisses ainsi qu’aux personnes chargées par elles de procéder à
+des études de planification, à des fins de planification et de statistiques;
 
 b.
 
@@ -1008,7 +1004,7 @@ requérant rend vraisemblable que l’étranger concerné a refusé le renseigne
 le but de se soustraire à des prétentions fondées en droit ou d’empêcher la sauvegarde d’autres intérêts dignes de protection. Le SEM invite la personne concernée à
 se prononcer au préalable, dans la mesure où cela est possible et raisonnablement
 admissible.
-Art. 15a82
+Art. 15a81
 
 Communication des données biométriques
 
@@ -1021,11 +1017,8 @@ référence SEM ou du numéro du titre de séjour.
 2 Les données biométriques sont communiquées aux autorités qui sont chargées de
 
 l’identification des personnes.
-3 Les données sont détruites par les autorités mentionnées à l’al. 2 sitôt que la com-
 
-paraison a été effectuée.
-
-82
+81
 
 14
 
@@ -1035,6 +1028,10 @@ Introduit par le ch. 2 de l’annexe à l’O du 17 déc. 2010, en vigueur depui
 142.513
 
 O SYMIC
+
+3 Les données sont détruites par les autorités mentionnées à l’al. 2 sitôt que la com-
+
+paraison a été effectuée.
 
 Section 6
 
@@ -1061,12 +1058,12 @@ Sécurité informatique
 
 1 La sécurité des données est régie par les dispositions de l’ordonnance du 14 juin
 
-1993 relative à la loi fédérale sur la protection des données83, la section 3 de
-l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale84 ainsi que par les recommandations de l’organe stratégique de la Confédération.
+1993 relative à la loi fédérale sur la protection des données82, la section 3 de
+l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale83 ainsi que par les recommandations de l’organe stratégique de la Confédération.
 2 Le SEM, les autorités visées aux art. 9 et 10, l’Office fédéral de la statistique,
 
 l’Organisation suisse d’aide aux réfugiés, les tiers mandatés pour la gestion des
-comptes de sûreté en vertu de la LAsi85, la Caisse suisse de compensation et les
+comptes de sûreté en vertu de la LAsi84, la Caisse suisse de compensation et les
 caisses cantonales de compensation prennent, chacun dans leur secteur, les mesures
 organisationnelles et techniques propres à assurer la sécurité des données.
 Art. 18
@@ -1083,17 +1080,11 @@ données que les Archives fédérales jugent sans valeur archivistique sont radi
 accessibles qu’aux collaborateurs du SEM compétents dans le domaine de la nationalité. Toutes les données relevant du domaine de la nationalité sont proposées aux
 Archives fédérales lorsque 50 ans se sont écoulés depuis la naturalisation de
 l’étranger ou la dernière demande de naturalisation.
-4 Le SEM radie les données personnelles du SYMIC qui sont sans valeur archivis-
 
-tique, selon la règlementation suivante:
-a.
-
+82
 83
 84
-85
 
-en cas d’adoption, les noms des parents nourriciers sont remplacés par les
-noms de l’enfant dès que ceux-ci sont connus: au plus tard un mois après
 RS 235.11
 RS 172.010.58
 RS 142.31
@@ -1104,8 +1095,16 @@ RS 142.31
 
 Migration
 
+4 Le SEM radie les données personnelles du SYMIC qui sont sans valeur archivis-
+
+tique, selon la règlementation suivante:
+a.
+
+en cas d’adoption, les noms des parents nourriciers sont remplacés par les
+noms de l’enfant dès que ceux-ci sont connus: au plus tard un mois après
 l’obtention de l’annonce de l’adoption, toutes les données relatives à l’enfant
 et à ses parents nourriciers doivent être radiées;
+
 b.
 
 dans la mesure où le séjour de l’enfant placé ou placé en vue d’adoption
@@ -1120,11 +1119,11 @@ d.
 
 quinze ans après la fin du séjour en Suisse;
 
-e.86 les données sur l’engagement visées aux art. 19, al. 4, let. b, et 34 de
+e.85 les données sur l’engagement visées aux art. 19, al. 4, let. b, et 34 de
 l’ordonnance du 24 octobre 2007 relative à l’admission, au séjour et à
-l’exercice d’une activité lucrative (OASA)87 sont radiées après dix ans;
-f.88 les déclarations d’engagement sont radiées après cinq ans;
-g.89 les données biométriques propres au titre de séjour sont effacées lors de
+l’exercice d’une activité lucrative (OASA)86 sont radiées après dix ans;
+f.87 les déclarations d’engagement sont radiées après cinq ans;
+g.88 les données biométriques propres au titre de séjour sont effacées lors de
 chaque nouvelle saisie des données biométriques ou, au plus tard, cinq ans
 après la saisie de ces données.
 5 Si une mesure d’éloignement figure dans un cas visé à l’al. 4, let. d, les données
@@ -1138,13 +1137,14 @@ Droits des personnes concernées
 1 Les droits des personnes concernées, notamment le droit d’accès, le droit d’être
 
 informé sur la collecte de données personnelles et le droit de rectifier et de supprimer les données, sont régis par les dispositions de la loi fédérale du 19 juin 1992 sur
-la protection des données (LPD)90, et de la loi fédérale du 20 décembre 1968 sur la
-procédure administrative91 et par les art. 111e à 111g LEtr92.93
+la protection des données (LPD)89, et de la loi fédérale du 20 décembre 1968 sur la
+procédure administrative90 et par les art. 111e à 111g LEtr91.92
 2 Si une personne concernée veut faire valoir des droits, elle doit justifier de son
 
 identité et présenter une demande écrite au SEM.
 3 Les données inexactes doivent être corrigées d’office.
 
+85
 86
 87
 88
@@ -1152,7 +1152,6 @@ identité et présenter une demande écrite au SEM.
 90
 91
 92
-93
 
 16
 
@@ -1188,10 +1187,10 @@ des données enregistrées dans le SYMIC. Les statistiques ne peuvent en aucun c
 servir à reconstituer des données personnelles par recoupement.
 2 Il communique aux autorités de la Confédération, des cantons et des communes les
 
-statistiques dont elles ont besoin pour accomplir les tâches prescrites par la LEtr94, la
-LAsi95, la LN96, l’accord sur la libre circulation des personnes avec la CE97 et la
-Convention instituant l’AELE98 ainsi que les accords d’association à Schengen99 et
-les accords d’association à Dublin100.101
+statistiques dont elles ont besoin pour accomplir les tâches prescrites par la LEtr93, la
+LAsi94, la LN95, l’accord sur la libre circulation des personnes avec la CE96 et la
+Convention instituant l’AELE97 ainsi que les accords d’association à Schengen98 et
+les accords d’association à Dublin99.100
 3 Il publie les statistiques les plus importantes.
 4 Il peut, sur demande et pour répondre à leurs besoins, fournir des statistiques
 
@@ -1200,7 +1199,7 @@ leur établir des statistiques spéciales.
 5 Il collabore à l’établissement de la statistique fédérale annuelle de l’effectif de la
 
 population, de la migration et de l’activité lucrative. Pour permettre à l’Office fédéral de la statistique d’accomplir ses tâches conformément à l’ordonnance du 30 juin
-1993 sur les relevés statistiques102, il lui fournit:
+1993 sur les relevés statistiques101, il lui fournit:
 a.
 
 à intervalles réguliers, les données relatives à l’effectif des étrangers enregistrés dans le SYMIC et à son évolution;
@@ -1208,7 +1207,7 @@ a.
 b.
 
 les données relatives aux requérants d’asile, aux personnes admises à titre
-provisoire et aux réfugiés, qui sont nécessaires à l’établissement de la statistique de l’aide sociale.103
+provisoire et aux réfugiés, qui sont nécessaires à l’établissement de la statistique de l’aide sociale.102
 
 6 Il peut autoriser les services ayant un accès en ligne au SYMIC d’établir des statis-
 
@@ -1221,6 +1220,7 @@ Contrôles
 
 vrées ainsi que l’effectif de la population étrangère.
 
+93
 94
 95
 96
@@ -1228,7 +1228,6 @@ vrées ainsi que l’effectif de la population étrangère.
 98
 99
 100
-101
 
 RS 142.20
 RS 142.31
@@ -1239,8 +1238,8 @@ Ces Ac. sont mentionnés à l’annexe 4, ch. 1.
 Ces Ac. sont mentionnés à l’annexe 4, ch. 2.
 Nouvelle teneur selon le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
 depuis le 12 déc. 2008 (RO 2008 5421).
-102 RS 431.012.1
-103 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011
+101 RS 431.012.1
+102 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011
 (RO 2011 5197).
 
 17
@@ -1262,7 +1261,7 @@ Taxes
 Art. 22
 1 Le SEM perçoit une taxe de 40 francs pour une demande d’adresse présentée par
 
-un particulier ou par une organisation privée au sens de l’art. 15, al. 2.104
+un particulier ou par une organisation privée au sens de l’art. 15, al. 2.103
 2 Il perçoit une taxe couvrant ses frais:
 
 a.
@@ -1281,7 +1280,7 @@ résulte des frais ou une charge de travail importants.
 peuvent lui être facturés.
 4 Pour le reste, les dispositions générales du Tarif des émoluments LEtr du 24 oc-
 
-tobre 2007105 sont applicables.106
+tobre 2007104 sont applicables.105
 
 Section 9
 
@@ -1291,7 +1290,7 @@ Art. 23
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 23 novembre 1994 sur le Registre central des étrangers107 est
+L’ordonnance du 23 novembre 1994 sur le Registre central des étrangers106 est
 abrogée.
 Art. 24
 
@@ -1299,14 +1298,14 @@ Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée à l’annexe 3.
 
-104
+103
 
 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011
 (RO 2011 5197).
-105 RS 142.209
-106 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+104 RS 142.209
+105 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5615).
-107 [RO 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 ch. 3, 2003 1380
+106 [RO 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 ch. 3, 2003 1380
 art. 18 ch. 1, 2004 1569 ch. II 3 4813 annexe ch. 4, 2005 1321]
 
 18
@@ -1327,23 +1326,23 @@ fonction du Registre central des étrangers (RCE) et du système d’enregistrem
 automatisé des personnes (AUPER), les ordonnances suivantes demeurent applicables dans la version actuelle:
 a.
 
-l’ordonnance du 23 novembre 1994 sur le Registre central des étrangers108;
+l’ordonnance du 23 novembre 1994 sur le Registre central des étrangers107;
 
 b.
 
 l’ordonnance 3 du 11 août 1999 sur l’asile relative au traitement de données
-personnelles109;
+personnelles108;
 
 c.
 
-l’ordonnance du 18 novembre 1992 sur le système d’enregistrement automatisé des personnes AUPER110.
+l’ordonnance du 18 novembre 1992 sur le système d’enregistrement automatisé des personnes AUPER109.
 
 2 Les systèmes d’information RCE et AUPER doivent être mis hors fonction au plus
 tard six mois après la mise en service de SYMIC. Toutes les données enregistrées
 dans ces systèmes doivent être radiées ou déposées aux Archives fédérales (art. 21
-LPD111).112
+LPD110).111
 
-Art. 25a113
+Art. 25a112
 
 Dispositions transitoires relatives à la modification du
 21 novembre 2007
@@ -1351,7 +1350,7 @@ Dispositions transitoires relatives à la modification du
 1 La modification du 21 novembre 2007 entre en vigueur en même temps que les
 
 art. 6, let. a, et 13, al. 1, et que les ch. 1 à 3 de l’annexe de la loi du 23 juin 2006 sur
-l’harmonisation de registres114.
+l’harmonisation de registres113.
 2 Le numéro d’assuré AVS des personnes déjà enregistrées dans SYMIC au moment
 
 de la première attribution globale et de la communication du numéro d’assuré AVS
@@ -1369,7 +1368,8 @@ pas encore fini d’être traité.
 3 La procédure de première mise à jour complète et de communication du numéro
 
 d’assuré AVS à SYMIC est réglée par les art. 133bis et 134quater du règlement du
-31 octobre 1947 sur l’assurance-vieillesse et survivants115.
+31 octobre 1947 sur l’assurance-vieillesse et survivants114.
+107
 108
 109
 110
@@ -1377,7 +1377,6 @@ d’assuré AVS à SYMIC est réglée par les art. 133bis et 134quater du règle
 112
 113
 114
-115
 
 [RO 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 ch. 3, 2003 1380
 art. 18 ch. 1, 2004 1569 ch. II 3 4813 annexe ch. 4, 2005 1321]
@@ -1432,11 +1431,10 @@ Entrée en vigueur
 
 O SYMIC
 
-Annexe 1116
+Annexe 1115
 (art. 4, al. 3)
 
 Niveaux d’accès et autorisations de traitement des données
-Légende
 Légende
 Niveaux d’accès
 A
@@ -1483,7 +1481,7 @@ autorités cantonales et communales de contrôle des habitants
 COM
 
 commissions tripartites selon l’art. 7, al. 1, let. b, de la loi du 8 octobre
-1999 sur les travailleurs détachés117
+1999 sur les travailleurs détachés116
 
 CP
 
@@ -1516,22 +1514,22 @@ Bureau central national INTERPOL, Division Centrale d’engagement (en
 particulier le bureau SIRENE), Section Documents d’identités et recherches de personnes disparues, Division AFIS/DNA Services, Bureau
 de communication en matière de blanchiment d’argent (MROS)
 
-116
+– IV
 
-Nouvelle teneur selon le ch. I de l’O du 18 sept. 2015, en vigueur depuis le 15 oct. 2015
-(RO 2015 3731).
-117 RS 823.20
+Section RIPOL, Recherche de personnes, Section RIPOL, Recherche
+d’objets/Infractions non élucidées et Section Systèmes de police
+
+115
+
+Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 15 avr. 2017
+(RO 2017 2177).
+116 RS 823.20
 
 21
 
 142.513
 
 Migration
-
-– IV
-
-Section RIPOL, Recherche de personnes, Section RIPOL, Recherche
-d’objets/Infractions non élucidées et Section Systèmes de police
 
 IC
 
@@ -1574,7 +1572,7 @@ Secrétariat d’Etat aux migrations
 
 – I
 
-Planification et ressources
+Planification et ressources / Fournisseur de prestations informatiques
 
 – II
 
@@ -1612,7 +1610,502 @@ quatrième et cinquième cours du Tribunal administratif fédéral
 
 22
 
+142.513
+
+O SYMIC
+
+Catalogue des données SYMIC
+
 23
+
+RSE
+
+DFAE
+
+TAF II
+
+OFJ
+
+COM
+
+NAT
+
+CDF
+
+AS
+
+IC
+
+CdH
+
+AFC
+
+AFD
+
+OFAS
+
+III
+
+IV
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+W
+W
+W
+W
+W
+W
+W
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A W A A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A W A A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A A
+A A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+
+A
+A
+
+A W A A
+A W A A A
+
+A
+A
+
+B
+B
+
+I
+
+II
+
+III
+
+IV
+
+V
+
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+
+B
+
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+B
+B
+
+A
+A
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+B
+B
+
+B
+B
+
+B
+B
+
+B
+B
+
+B
+B
+
+B
+B
+
+EC
+
+II
+
+CP
+
+I
+
+OCF
+
+CdC
+
+II. eDossier
+1. Gestion des dossiers
+Détenteur du dossier
+En traitement chez le collaborateur
+
+TAF I
 
 I. Données de base
 1. Identité
@@ -1624,775 +2117,93 @@ Nationalité
 Sexe
 Etat civil
 2. Numéro personnel
-No personnel SYMIC (e-Dossier)
+No personnel SYMIC
+(e-Dossier)
 No personnel domaine des
 étrangers
 No personnel domaine de l’asile
 No d’assuré AVS
 
-Champs de données SYMIC
-
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-
-A
-A
-
-B
-B
-
-B
-B
-
-II
-
-B
-B
-B
-B
-B
-B
-B
-
-I
-
-SEM
-
-B
-B
-
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-
-III
-
-A
-A
-
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-
-IV
-
-A
-A
-
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-
-V
-
-Partenaires
-du SEM
-
-A
-A
-
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-
-MIGRA
-
-Catalogue des données SYMIC
-
-A
-A
-
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-
-OCT
-OCF
-
-A
-A
-
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-
-CP
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-EC
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-I
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-II
-
-Fedpol
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-III
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-IV
-
 SRC
 
-A
-A
-A
-A
-A
-A
-A
-
-TAF I
-
-A A
-A A
-
-A A
-A A
-
-A
-A
-A
-A
-A
-A
-A
-
-CdC
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-RSE
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-DFAE
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-TAF II
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-OFJ
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-COM
-
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-NAT
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-CDF
-
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-AS
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-IC
-
-CdH
-
-W
-W
-W
-W
-W
-W
-W
-
-A
-A
-A
-A
-A
-A
-A
-
-AFC
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A W A A
-A W A A A
-
-A W A A
-A W A A
-
-A
-A
-A
-A
-A
-A
-A
-
-142.513
-
-AFD
-
-O SYMIC
-
-OFAS
-
-24
-
-118
-119
-120
-
-RS 142.20
-RS 142.31
-RS 141.0
-
-II. eDossier
-1. Gestion des dossiers
-Détenteur du dossier
-En traitement chez le collaborateur
-En traitement depuis/au
-Etat du dossier
-Date d’ouverture
-Date d’annulation
-Classe d’archivage
-2. Informations sur le document
-Catégorie (LEtr118, LAsi119,
-LN120)
-Désignation
-Date du document
-Collaborateur compétent
-Provenance (date/genre)
-Date d’annulation
-
-B
-B
-B
-B
-B
-B
-B
-
-B
-
-B
-B
-B
-B
-B
-
-B
-
-B
-B
-B
-B
-B
-
-II
-
-B
-B
-B
-B
-B
-B
-B
-
-I
-
+Partenaires du
 SEM
 
-B
-B
-B
-B
-B
+OCT
 
-B
-
-B
-B
-B
-B
-B
-B
-B
-
-III
-
-B
-B
-B
-B
-B
-
-B
-
-B
-B
-B
-B
-B
-B
-B
-
-IV
-
-B
-B
-B
-B
-B
-
-B
-
-B
-B
-B
-B
-B
-B
-B
-
-V
-
-Partenaires
-du SEM
-
-B
-B
-B
-B
-B
-
-B
-
-B
-B
-B
-B
-B
-B
-B
+SEM
 
 MIGRA
 
 Champs de données SYMIC
 
-B
-B
-B
-B
-B
-
-B
-
-B
-B
-B
-B
-B
-B
-B
-
-OCT
-
-I
-
-II
-
 Fedpol
-III
 
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-
-IV
-
-TAF I
-
-B
-B
-B
-B
-B
-
-B
-
-B
-B
-B
-B
-B
-B
-B
-
-TAF II
-
-B
-B
-B
-B
-B
-
-B
-
-B
-B
-B
-B
-B
 B
 B
 
 142.513
-
-AFC
 
 Migration
 
-AFD
-CdH
-IC
+B
 
-AS
+B
 
-CDF
+B
 
-NAT
+B
 
-COM
+A
 
-OFJ
+B
 
-DFAE
+B
 
-RSE
+B
+B
+B
+B
+B
 
-CdC
+B
+B
+B
+B
+B
 
-SRC
+B
+B
+B
+B
+B
 
-EC
+B
+B
+B
+B
+B
 
-CP
+B
+B
+B
+B
+B
 
-OCF
+B
+B
+B
+B
+B
 
-II
-
-III
-
-IV
-
-V
-
-Partenaires
-du SEM
-
-CP
-
-OCF
-
-25
-
-IV. Dossiers papiers
-1. Emplacement
-Lieu
-2. Informations sur le dossier
-Catégorie de dossier
-Numéro du dossier
-Motif de la commande
-3. Contenu du dossier
-Désignation du document
-Provenance (collaborateur, date)
-Date d’enregistrement
-Date de sortie (par ex. actes
-d’origine)
-
+B
+B
+B
+B
 B
 
 A
 A
-B
-
-B
-A
-B
-B
-
-B
-
-B
-B
-B
-
-B
-A
-A
-A
-
-B
 A
 A
 A
@@ -2400,42 +2211,30 @@ A
 B
 B
 B
-
+B
 B
 
 B
-A
-A
-A
-
+B
 B
 B
 B
 
 B
-
 B
-A
-A
-A
-
+B
+B
 B
 B
 B
 
 B
-
-A
-A
-A
-A
-
-A
-A
-
 B
-
-A
+B
+B
+B
+B
+B
 
 III. Autorisation électronique relevant du droit des étrangers (eARB)
 No de l’affaire
@@ -2452,61 +2251,101 @@ Utilisateur eARB
 B B B B B B B
 Date de la demande
 B B B B B B B
-Date de la décision préalable
-B B B B B B B
+117
+118
+119
 
-I
+24
 
-SEM
-MIGRA
+RS 142.20
+RS 142.31
+RS 141.0
 
-Champs de données SYMIC
-
-OCT
-
-I
-
-A
-A
-A
-
-A
-A
+OFAS
 
 B
 
-II
+AFD
 
-Fedpol
-III
+B
 
-A
-A
-A
-A
-
-A
-A
+AFC
 
 B
 
 IV
 
-TAF I
-
-A
-A
-A
-A
-
-A
-A
-
-A
+CdH
 
 B
 B
 B
+B
+B
+
+III
+
+IC
+
+B
+B
+B
+B
+B
+
+II
+
+AS
+
+A
+A
+A
+A
+
+I
+
+CDF
+
+B
+B
+B
+B
+B
+
+NAT
+
+B
+B
+B
+B
+B
+
+COM
+
+B
+B
+B
+B
+B
+
+TAF II
+
+B
+B
+B
+B
+B
+
+DFAE
+
+B
+B
+B
+B
+B
+
+RSE
+
 B
 B
 B
@@ -2515,64 +2354,114 @@ B
 
 CdC
 
-A
-
-TAF II
-
-A
-A
-A
-A
-
-A
-A
-
-A
-
-B
-B
-B
 B
 B
 B
 B
 B
 
-OFJ
+Fedpol
 
-A
+TAF I
 
-142.513
-
-A
-
-AFC
-
-O SYMIC
-
-AFD
-CdH
-IC
-
-AS
-
-CDF
-
-NAT
-
-COM
-
-DFAE
-
-RSE
+V
 
 SRC
 
+IV
+
 EC
+
+III
+
+CP
+
+II
+
+OCF
+
+I
+
+OFJ
+
+Partenaires du
+SEM
+
+OCT
+
+En traitement depuis/au
+Etat du dossier
+Date d’ouverture
+Date d’annulation
+Classe d’archivage
+2. Informations sur le document
+Catégorie (LEtr117, LAsi118,
+LN119)
+Désignation
+Date du document
+Collaborateur compétent
+Provenance (date/genre)
+Date d’annulation
+
+SEM
+
+MIGRA
+
+Champs de données SYMIC
+
+142.513
+
+O SYMIC
+
+IV. Dossiers papiers
+1. Emplacement
+Lieu
+2. Informations sur le dossier
+Catégorie de dossier
+Numéro du dossier
+Motif de la commande
+3. Contenu du dossier
+Désignation du document
+Provenance (collaborateur, date)
+Date d’enregistrement
+Date de sortie (par ex. actes
+d’origine)
+
+A
 
 B
 B
 B
+
+A
+A
+B
+
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+B
+
+B B B
+A A A
+A B A
+A B A
+
+B
+A
+A
+A
+
+B
+B
+A
 B
 B
 
@@ -2586,120 +2475,521 @@ No de référence LN
 B B
 Commune
 B B
-Dossier (lieu/date/heure du … au) B B
+B B
+Dossier (lieu/date/heure du …
+au)
 
-26
+25
 
-III
+B
+B
+B
+B
+B
 
-II
+B
 
-I
+B
 
-SEM
+B
+
+B
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
 
 B
 B
 A
+A
+A
+
+A
+A
+A
+A
+A
+
+A A
+A A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A A
+A A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
 B
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+
+OFAS
+
 B
 
 IV
 
-B
-B
-B
-B
-B
-
-V
-
-Partenaires
-du SEM
+AFD
 
 B
+
+AFC
+
 B
-A
-A
-A
 
-MIGRA
+CdH
 
-Champs de données SYMIC
-
-A
-A
-A
-A
-
-A
-A
-
-OCF
-
-A
-A
-
-OCT
-
-CP
-
-A
-A
-
-A
-A
-
-EC
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-I
-
-A
-A
-
-A
-A
-
-II
-
-Fedpol
-
-A
-A
-
-A
-A
+B
 
 III
 
-A
-A
-A
-A
-A
+IC
+
+B
+
+II
+
+AS
+
+B
+
+I
+
+CDF
+
+B
+
+NAT
+
+B
+
+COM
+
+B
+
+OFJ
+
+B
+
+TAF II
+
+B
+
+DFAE
+
+B
+
+RSE
+
+B
+
+Fedpol
+
+CdC
+
+V
+
+TAF I
 
 IV
 
 SRC
 
+III
+
+EC
+
+II
+
+CP
+
+I
+
+OCF
+
+Partenaires du
+SEM
+
+OCT
+
+Date de la décision préalable
+
+SEM
+
+MIGRA
+
+Champs de données SYMIC
+
+142.513
+
+Migration
+
+26
+
+A
+A
+B
+B
+B
+B
+
+A A
+A A
+A
+B B
+B B
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+B
+B
+B
+B
+
+A
+A
+B
+B
+B
+B
+
+A
+A
+
+B
+B
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+
+B
+B
+
+B
+B
+
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+A
+B
+B
+
+B
+A
+A
+A
+A
+
+B
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+
+B
+B
+A
+B
+B
+
+B
+A
+A
+A
+A
+
+B
+
+B
+
+B
+
+A
+
+A
+
+B
+
+B
+
+B
+B
+B
+
+B
+B
+A
+
+B
+B
+
+A
+B
+A
+
+A
+A
+A
+
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+
+B
+B
+
+A
+A
+
+II
+
+III
+
+IV
+
+A
+A
+
+A
+A
+A
+A
 A
 A
 
 A
 A
 
-TAF I
+A
+A
+
+A A
+A A
+
+A
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
 
 A
 A
@@ -2707,7 +2997,31 @@ A
 A
 A
 
-CdC
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A A
+A A
+
+A
+A
+A
 
 A
 A
@@ -2715,42 +3029,140 @@ A
 A
 A
 
-TAF II
-
+A
+A
 A
 A
 
 A
 A
-
-OFJ
-
 A
 A
 
 A
 A
-
-COM
-
+A
 A
 A
 
 A
 A
+A
+A
+A
 
-NAT
+A
+A
+A
+A
+A
 
 A
 A
 B
 A
-A
-
-CDF
 
 A
 A
+
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+
+A
+
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+OFAS
+
+A
+W A
+A
+W A
+W A
+A
+
+CdH
+
+IC
 
 A
 A
@@ -2760,208 +3172,97 @@ AS
 A
 A
 
+CDF
+
+A
+
+NAT
+
+A
+
+COM
+
+CdC
+
+I
+
 A
 A
 
-IC
+A
+A
+A
+A
+
+TAF I
+
+SRC
+
+EC
+
+CP
 
 A
 A
 
-A
-A
-
-142.513
-
-CdH
-
-A
-A
-
-A A
-A A
-
-AFC
-
-Migration
+Fedpol
 
 AFD
 
+V
+
+AFC
+
+IV
+
+OFJ
+
+III
+
+TAF II
+
+II
+
 DFAE
 
-RSE
+I
 
-27
+RSE
 
 2. Domaine des étrangers
 a. Identité
 Date du premier enregistrement
-A
 Statut de la personne (code)
-A
 No assurance sociale étrangère
-B
 Pays de provenance
-B
 Lieu de provenance
-B
-Statut dans le pays de provenance B
+Statut dans le pays de provenance
 Nationalité du conjoint
-B
 Nationalité du partenaire
-B
 enregistré
 Lieu de naissance
-B
 Né(e) en Suisse
-B
 Décédé(e) le
-B
 Le conjoint est suisse
-B
-Le partenaire enregistré est suisse B
-Permis pour étrangers des parents B
+Le partenaire enregistré est
+suisse
+Permis pour étrangers des
+parents
 L’un des parents est suisse
-B
 Noms et prénoms des parents
-B
 Noms, prénoms et date de
-B
 naissance des enfants
 Famille ou groupe (code)
-B
 Numéro de famille ou de groupe
-B
-Numéro de contrôle du processus B
-(PCN)
 
-I
+OCF
 
+Partenaires du
 SEM
 
-B
-B
-A
-B
-B
-B
-B
-B
-B
-B
-A
+OCT
 
-B
-B
-A
-
-B
-B
-
-B
-B
-
-A
-A
-
-III
-
-B
-B
-B
-B
-B
-B
-B
-B
-A
-
-A
-A
-A
-B
-B
-A
-B
-B
-
-II
-
-A
-A
-A
-
-B
-A
-A
-A
-A
-A
-A
-B
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-IV
-
-A
-A
-A
-
-B
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-V
-
-Partenaires
-du SEM
-
-B
-B
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-B
-B
-B
-B
-B
-B
+SEM
 
 MIGRA
 
@@ -2969,912 +3270,299 @@ Champs de données SYMIC
 
 A
 A
-
-B
-B
-A
-B
-B
-B
-B
-B
-B
-
-A
-A
-B
-B
-B
-B
-B
-B
-
-OCT
-OCF
-
-A
-
-A
-A
-
-A
-B
-A
-
-A
-
-A
-A
-A
-A
-
-A
-A
-
-CP
-
-B
-A
-A
-A
-A
-
-B
-B
-
-A
-A
-
-A
-A
-
-EC
-
-A
-A
-
-A
-A
-
-A
-
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-
-I
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-II
-
-Fedpol
-
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-
-III
-
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-
-IV
-
-SRC
-
-A
-
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-
-TAF I
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
 A
-
-A
-A
-
-A
-A
-
-A
-A
-
-CdC
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-
-RSE
-
-A
-A
-
-A
-
-DFAE
-
-A
-A
-
-A
-
-TAF II
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-OFJ
-
-A
-
-A
-
-A
-A
-A
-A
-
-A
-A
-
-COM
-
-A
-
-A
-A
-A
-
-NAT
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-
-CDF
-
-A
-
-AS
-
-A
-A
-A
-
-A
-A
-A
-
 A
-
-A
-A
-
-IC
-
-A
-A
-A
-A
-A
-
-A
-A
-
-142.513
-
-AFC
-CdH
-
-A
-A
 A
-A
-A
-A
-
-W
-
-W
-W
-
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-
 A
 
+W A A
+W A A
 A A
+W A A
+W A A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
+A
+
+W
+W
+W
 
 A A A
 A
 A
 
-W A A
-W A A
-A A
-W A A
-W A A
-
-A
-W A
-A
-W A
-W A
-A
-
-AFD
+142.513
 
 O SYMIC
 
+27
+
+A
+B
+
+A
+A
+
+B
+
+B
+
+A
+
+A
+
+B
+B
+
+B
+B
+
+A
+A
+
+B
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+
+B
+
+B
+
+A
+
+B
+B
+
 OFAS
 
-28
+A
+B A
 
+B
+B
+B
+B
+B
+B
+
+AFD
+
+B
+
+A
+A
+A
+A
+A
+A
+
+AFC
+
+A
+
+B
+B
+B
+B
+B
+A
+
+CdH
+
+A
+
+B
+B
+B
+B
+B
+
+IC
+
+B
+B
+
+B
+B
+B
+B
+B
+A
+
+AS
+
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+CDF
+
+A
+A
+
+A
+
+NAT
+
+B
+
+A
+
+COM
+
+B
+
+A
+
+OFJ
+
+B
+
+A A
+
+TAF II
+
+A
+A
+A
+
+B
+
+Fedpol
+
+DFAE
+
+B
+B
+B
+A
+A
+A
+
+V
+
+RSE
+
+B
+B
+B
+B
+B
+B
+
+IV
+
+CdC
+
+A
+
+III
+
+TAF I
+
+CP
+
+A
+
+II
+
+SRC
+
+OCF
+
+Numéro de contrôle du processus (PCN)
 b. Adresses
 Adresse à l’étranger
 Adresse en Suisse
 Commune de résidence
 Adresse postale
 Adresse valable à partir de
-Adresse en Suisse ou à l’étranger
-du travailleur détaché
-
-B
-B
-B
-B
-B
-B
-
-I
-
-SEM
-
-B
-B
-B
-B
-B
-A
-
-II
-
-B
-B
-B
-B
-B
-
-III
-
-B
-B
-B
-B
-B
-A
-
-IV
-
-A
-A
-A
-A
-A
-A
-
-V
-
-Partenaires
-du SEM
-
-B
-B
-B
-B
-B
-B
-
-MIGRA
-
-Champs de données SYMIC
-
-B
-B
-B
-B
-B
-B
-
-OCT
-OCF
-
-B
-B
-B
-A
-A
-A
-
-CP
-
-A
-A
-A
-
-EC
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-I
-
-A
-A
-A
-A
-A
-A
-
-II
-
-Fedpol
-
-A
-A
-A
-
-III
-
-A
-A
-A
-A
-A
-A
-
-IV
-
-SRC
-
-A
-A
-A
-
-TAF I
-
-A
-A
-A
-A
-A
-
-CdC
-
-A
-A
-A
-A
-A
-
-RSE
-
-A
-
-DFAE
-
-A
-
-TAF II
-
-A
-A
-A
-A
-A
-
-OFJ
-
-A
-A
-A
-A
-A
-
-COM
-
-A
-
-NAT
-
-A
-A
-A
-A
-A
-
-AS
-
-A
-
-A
-A
-
-142.513
-
-AFC
-CdH
-IC
-
-A
-A A A
-A W A A A
-A W A A A
-A
-A A A
-A
-A A A
-A A A
-
-AFD
-
-Migration
-
-OFAS
-
-CDF
-
-29
-
+Adresse en Suisse ou à
+l’étranger du travailleur détaché
 c. Documents de voyage
 Genre de la pièce de légitimation
 Autorité émettrice
-Date de délivrance/durée de validité
+Date de délivrance/durée de
+validité
 Numéro
 d. Entrée
 Pays limitrophe
-Représentation suisse à l’étranger
-compétente
-Décision d’entrée valable à partir
-du/jusqu’au
+Représentation suisse à
+l’étranger compétente
+Décision d’entrée valable à
+partir du/jusqu’au
 Durée du séjour prévu
-Nombre des membres de la famille
-faisant partie du voyage
-Profession
-Conditions d’entrée en Suisse
-Durée du séjour demandée
-e. Mesures de contrainte
-Type de détention
-Début de la détention
-Fin de la détention
-Jours de détention
-Retour (oui/non)
-B
-B
-B
-B
-
-A
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-
-B
-
-B
-B
-
-B
-B
-B
-
-B
-B
-B
-B
-B
-
-II
-
-B
-B
-B
-B
+Nombre des membres de la
+famille faisant partie du voyage
 
 I
 
+EC
+
+Partenaires du
 SEM
 
-A
-A
-A
+OCT
 
-A
-A
-
-A
-
-A
-
-A
-A
-A
-A
-
-III
-
-A
-A
-A
-
-B
-A
-
-A
-
-A
-B
-
-A
-A
-A
-A
-
-IV
-
-A
-A
-A
-
-A
-A
-
-A
-
-A
-A
-
-A
-A
-A
-A
-
-V
-
-Partenaires
-du SEM
-
-B
-B
-B
-B
-B
-
-B
-B
-B
-
-B
-B
-
-B
-
-B
-B
-
-B
-B
-B
-B
+SEM
 
 MIGRA
 
 Champs de données SYMIC
 
-A
-A
-
-A
-A
-
-A
-
-B
-A
-
-B
-B
-B
-B
-
-OCT
-OCF
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-
-A
-
-A
-A
-
-B
-B
-B
-B
-
-CP
-
-B
-B
-B
-B
-B
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-
-EC
-
-A
-A
-
-A
-
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-
 I
-
-A
-A
-A
-
-A
-A
-
-A
-
-A
-A
-
-A
-A
-A
-A
 
 II
 
-Fedpol
-
-A
-A
-A
-
-A
-A
-
-A
-
-A
-A
-
-A
-A
-A
-A
-
 III
-
-A
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-A
-A
 
 IV
 
-SRC
-
-A
 A
 
 A
@@ -3883,28 +3571,13 @@ A
 
 A
 
-A
-A
-A
-A
-
-TAF I
-
-A
-
-A
-A
-
-A
-
-A
+A A
 
 A
 A
 A
 A
-
-CdC
+A
 
 A
 A
@@ -3912,36 +3585,31 @@ A
 
 A
 A
-
-A
-
-A
-
 A
 A
 A
 A
 
-RSE
-
+A
+A
 A
 
 A
+A
+A
+A
+A
+A
 
-DFAE
-
+A A
+A A
+A A
+A
 A
 
 A
-
-TAF II
-
 A
-
 A
-
-OFJ
-
 A
 A
 
@@ -3952,57 +3620,247 @@ A
 A
 
 A
+
+A
+
+A
+
+A A
+
+A
+
+A
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A A
+A A
+
+A
+A
+
+A
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
+
+A
+
+A
+
+B
+B
+
+B
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A A
+A A
+
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A A
+
+A
+A
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+A A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
 A
 A
 A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+
+A A
+
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+
+A
+A A A
+A W A A A
+A W A A A
+A
+A A A
+A
+A A A
+A A A
+
+A A
 
 142.513
 
-AFC
-
-A A
-A
-A A
-A
-
-A A
-A A
-A A A
-
-A A A
-A A A
-
-A A A
-
-A A
-A A
-
-A
-A
-A
-A
-
-AFD
-
-O SYMIC
-
-OFAS
-IC
-
-AS
-
-CDF
-
-NAT
-
-COM
-
-II
+Migration
 
 III
 
-30
+IV
 
+V
+
+Profession
+B B A
+Conditions d’entrée en Suisse
+B B A
+Durée du séjour demandée
+B B A
+e. Mesures de contrainte
+Type de détention
+B B
+Début de la détention
+B B
+Fin de la détention
+B B
+Jours de détention
+B B
+Retour (oui/non)
+B B
+Représentation légale pour les
+B B
+mineurs (oui/non)
+B B
+Mesures de protection de
+l’enfant (oui/non)
 f. Séjour en Suisse et départ pour l’étranger
 Numéro de permis
 A A A
@@ -4025,46 +3883,116 @@ Date de l’annonce
 B B A
 Autorisation valable du/au
 B B A
-Autorité émettrice
-A A A
-Genre d’admission (code)
-B B A
-Photographie pour le titre de
+
+A
+A
+A
+
+A
+A
+A
+
+28
+
+II
+
 B
-séjour
-Empreintes digitales pour le titre B
-de séjour
-Signature pour le titre de séjour
+B
 B
 
-I
+A
+A
 
-SEM
+A
+A
 
-A
-A
-A
-A
-A
-A
-A
-A
-A
 A
 A
 A
 
 A
-B
+A
+
+A
+A
+
+A A
+A A
+A
+
 A
 A
 A
+
+A
+A
+A
+A A
+
 A
 A
 A
 A
 
-V
+OFAS
+
+A
+A
+
+AFD
+
+A
+A
+
+AFC
+
+A
+A
+A
+
+A
+A
+
+CdH
+
+A A
+A A
+A A
+
+IC
+
+A
+A
+A
+
+AS
+
+A
+A
+A
+
+A
+A
+A
+
+CDF
+
+A
+A
+A
+
+A
+A A
+
+NAT
+
+A
+A
+A
+
+A
+
+COM
 
 A
 A
@@ -4072,68 +4000,68 @@ A
 
 IV
 
-Partenaires
-du SEM
+A
+A
+A
+
+OFJ
+
+A
+A
+A
+
+III
+
+TAF II
+
+A
+A
+A
+
+II
+
+A
+A
+A
+
+DFAE
 
 B
-
-B
-
-B
-B
-B
 B
 B
 B
 B
 
+I
+
 A
+A
+
+RSE
+
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
 B
 B
 
 A
 A
-B
 
-MIGRA
+Fedpol
 
-Champs de données SYMIC
-
-A
-A
-B
-B
-A
-B
-
-A
-B
-A
+CdC
 
 A
 
-A
-
-OCT
-OCF
-
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-
-CP
-
-A
-
-A
-A
+SRC
 
 A
 A
@@ -4144,78 +4072,29 @@ EC
 A
 A
 
-A
-A
-A
+CP
 
-A
-
-A
-A
-
-A
-A
-A
+OCF
 
 I
 
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-II
-
-Fedpol
-
-A
-A
-
-A
-A
-
-A
-A
-A
-
-III
-
-A
-
-A
-A
-
-A
-A
-A
-
-IV
-
-SRC
-
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-
 TAF I
 
+Partenaires du
+SEM
+
+OCT
+
+SEM
+
+MIGRA
+
+Champs de données SYMIC
+
+A A
+A A
+A A A
+
 A
 A
 A
@@ -4223,389 +4102,604 @@ A
 A
 
 A
-
 A
 A
 A
 
-A
-A
-A
-
-CdC
-
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-RSE
-
-A
-
-A
-
-A
-A
-
-A
-
-DFAE
-
-A
-
-A
-
-A
-A
-
-A
-
-TAF II
-
-A
-
-A
-
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-OFJ
-
-A
-
-A
-A
-
-A
-
-A
-
-COM
-
-A
-A
-
-A
-
-A
-
-NAT
-
-A
-
-A
-A
-
-A
-
-A
-
-AS
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-142.513
-
-AFC
-CdH
-IC
-
-A
-A
-A
-A
-A
-A
-A W A
-
-A
-A
-A
 A A
 A
 A
+A A
 
+B
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+B
+
+A
+A
+
+A
+B
+A
+
+A
+A
+A
+
+A
+B
+B
+
+A
+B
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+B
+B
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A W A A
+A A A
+A W A A
 A W A A
 W A A A
 A A
 
-A W A A
-A A A
-A W A A
+A
+A
 
-AFD
+A
 
-Migration
+A
+
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A A
+
+142.513
+
+O SYMIC
+
+29
+
+A
+
+A
+A
+
+A
+
+A
+
+A
+A
+A
+A
+
+A A
+A W A A
 
 OFAS
 
+AFD
+
+AFC
+
+A
+
+IV
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+CdH
+
+A
+
 CDF
 
-II
-
-III
-
-IV
-
-V
-
-Partenaires
-du SEM
-
-31
-
-g. Décision préalable en fonction du marché du travail (AVOR)
-Référence du bureau de travail
-B B A
-B
-Durée de validité de la décision
-B B A
-A
-Genre de contingent
-A A A
-A
-Numéro de contingent
-A A A
-A
-Période de contingent
-B B A
-A
-Nombre d’unités du contingent
-A A
-A
-Date d’enregistrement
-B B B
-A
-Date de la demande
-B B B
-A
-Article (demandé/autorisé)
-B B B
-A
-Nombre de mois (max./min.)
-B B B
-A
-Etat du traitement
-B B B
-A
-Motif
-B B B
-A
-Référence de l’entreprise
-B B B
-A
-h. Activité lucrative
-Activité exercée
-B B A B A B
-Position dans la profession
-B B A B A B
-Prise et cessation d’emploi
-B B A B A B
-Pays de travail
-B B A A A B
-Activité lucrative secondaire
-B B A B A B
-Nombre d’heures de travail
-B B A A A B
-hebdomadaires
-Lieu et adresse de détachement
-B A
-B
-Etat de la procédure d’annonce
-B A
-B
-Accord sur la libre circulation UE et
-AELE
-
-I
-
-SEM
-MIGRA
-
-Champs de données SYMIC
-
-A
 A
 
-B
-B
-
-A
-A
-A
-
-B
-
-OCF
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-A
-A
-B
-A
-A
-A
-A
-A
-A
-A
-A
-
-OCT
-
-CP
-
-A
-
-A
-
-A
-
-A
-
-I
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-II
-
-Fedpol
-
-A
-
-A
-
-III
-
-A
-
-A
-
-IV
-
-SRC
-
-A
-
-A
-
-TAF I
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-CdC
-
-A
-A
-A
-A
-A
-A
-
-TAF II
-
-A
-A
-A
-A
-A
-A
-
-OFJ
+NAT
 
 A
 
 COM
 
 A
-A
+
+OFJ
 
 A
-A
-A
-A
-A
-A
+A A
 
-NAT
+IC
 
-A
-A
+III
 
 AS
 
+II
+
+A
+A
+
+A
+A
+A
+
+B
+
+TAF II
+
+Fedpol
+I
+
+DFAE
+
+V
+
+RSE
+
+IV
+
+CdC
+
+III
+
+TAF I
+
+OCF
+
+A
+A
+
+II
+
+SRC
+
+OCT
+
+Autorité émettrice
+A A A A A B A
+Genre d’admission (code)
+B B A A A B B
+Photographie pour le titre de
+B
+B
+séjour
+B
+Empreintes digitales pour le titre B
+de séjour
+Signature pour le titre de séjour B
+B
+g. Décision préalable en fonction du marché du travail (AVOR)
+Référence du bureau de travail
+B B A
+B B
+Durée de validité de la décision B B A
+A B
+Genre de contingent
+A A A
+A A
+Numéro de contingent
+A A A
+A A
+Période de contingent
+B B A
+A B
+Nombre d’unités du contingent
+A A
+A A
+Date d’enregistrement
+B B B
+A A
+Date de la demande
+B B B
+A A
+Article (demandé/autorisé)
+B B B
+A A
+Nombre de mois (max./min.)
+B B B
+A A
+Etat du traitement
+B B B
+A A
+Motif
+B B B
+A A
+Référence de l’entreprise
+B B B
+A A
+h. Activité lucrative
+Activité exercée
+B B A B A B B
+Position dans la profession
+B B A B A B B
+Prise et cessation d’emploi
+B B A B A B B
+Pays de travail
+B B A A A B B
+
+I
+
+EC
+
+Partenaires du
+SEM
+
+CP
+
+SEM
+
+MIGRA
+
+Champs de données SYMIC
+
+A
+
+A A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
 A
 
 A
 
+A
+A
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A A
+A
+A A
+A A
+
+142.513
+
+Migration
+
+120
+
+30
+
+B
+
+B
+
+A A A
+B B A
+B B A
+B B A
+B B A
+B B A
+A A A
+
+A
+B
+B
+B
+B
+B
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+B
+B
+B
+B
+B
+A
+
+A
+B
+B
+B
+B
+B
+A
+
+B
+B
+
+B
+B
+
+A
+A
+
+B
+B
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+
+A
+A
+
+A
+A
+A
+A
+
+A
+
+A
+
+A
+A
+
+A A A
+A A A
+
+A
+
+A A A
+A A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+
+A A
+A A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+
+OFAS
+
+B
+
+AFD
+
+B
+
+AFC
+
+B
+
+A
+
+CdH
+
+B
+
+A
 A
 
 IC
@@ -4613,256 +4707,129 @@ IC
 A
 
 A
-A
-A
-A
-
-A
-
-142.513
-
-AFC
 
 A
 A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-
-A A A
-A A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-AFD
-
-O SYMIC
-
-OFAS
-CDF
-
-DFAE
-
-RSE
-
-EC
-
-32
-
-121
-
-A
-
-A
-B
-
-A
-B
-B
-B
-B
-B
-A
-B
-B
-B
-
-A
-
-B
-
-B
-
-B
-
-A
-B
-B
-B
-B
-B
-A
-B
-B
-B
-
-B
-
-II
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-B
-
-III
-
-A
-B
-B
-B
-B
-B
-A
-B
-B
 
 IV
 
 A
 A
 A
-A
-A
-A
-A
-A
-A
-
-V
-
-Partenaires
-du SEM
-
-B
-
-A
-B
-B
-B
-B
-B
-A
-B
-B
-A
-
-B
-
-B
-
-B
-
-B
-
-A
-B
-B
-B
-B
-B
-A
-B
-B
-A
-
-B
-
-B
-
-B
-
-OCF
 
 A
 A
 
+AS
+
+B
+
+III
+
+CDF
+
 A
 
-CP
+II
 
-A
-A
+NAT
 
-EC
-
-A
-A
+B
 
 I
 
-A
+COM
+
+B
 
 A
 A
-A
-A
-A
-A
-A
-A
-A
+
+OFJ
 
 A
 
+B
 A
 
-II
+TAF II
+
+B
+
+A
+A
+
+DFAE
+
+A
+A
+
+B
+B
+
+RSE
+
+B
+B
+
+B
+B
 
 Fedpol
 
-A
+CdC
+
+B
+B
+
+V
+
+TAF I
+
+B A
+B A
+
+IV
+
+SRC
+
 A
 
 III
 
-A
-A
+EC
 
-IV
+B
+B
 
-Ordonnance du 22 mai 2002 sur l’introduction de la libre circulation des personnes, RS 142.203
+II
 
-Jours de prestation de service déjà
-accomplis
-Décision négative concernant l’activité lucrative indépendante conformément à l’OLCP121
+OCF
+
+B
+B
+
+I
+
+CP
+
+Partenaires du
+SEM
+
+OCT
+
+Activité lucrative secondaire
+Nombre d’heures de travail
+hebdomadaires
+Lieu et adresse de détachement
+Etat de la procédure d’annonce
+Accord sur la libre circulation
+UE et AELE
+Jours de prestation de service
+déjà accomplis
+Décision négative concernant
+l’activité lucrative indépendante
+conformément à l’OLCP120
 Salaire
 i. Données sur l’entreprise
 Numéro SYMIC
@@ -4871,40 +4838,27 @@ Adresse
 Agglomération
 Groupe économique
 Commune de travail
-Dernière mutation (utilisateur, date)
+Dernière mutation (utilisateur,
+date)
 Pays (code)
 Numéro collectif d’entreprise
-Nombre maximum de danseuses par
-établissement
-Entreprise
-
-I
 
 SEM
+
 MIGRA
 
 Champs de données SYMIC
 
-OCT
-
-SRC
-
 A
 A
 
-TAF I
-
+A
+A A
+A A
 A
 A
 A
 A
-A
-A
-A
-A
-A
-
-CdC
 
 A
 A
@@ -4913,24 +4867,24 @@ A
 A
 A
 A
-A
-A
-
-TAF II
-
-A
-
-A
-A
-A
-
-OFJ
 
 A
 A
 
-COM
+A
+A
 
+A
+A
+
+Ordonnance du 22 mai 2002 sur l’introduction de la libre circulation des personnes, RS 142.203
+
+A
+A
+A
+A
+
+A
 A
 
 A
@@ -4943,24 +4897,14 @@ A
 A
 A
 
-A
-
-A
-
-A
-
-AS
-
-A
+A A A
 
 A
 A
 A
 
-IC
+A
 
-A
-A
 A
 A
 A
@@ -4970,12 +4914,68 @@ A
 A
 
 A
-
+A
+A
 A
 
 142.513
 
-AFC
+O SYMIC
+
+31
+
+IV
+
+B
+
+I
+
+B
+
+A
+
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
 
 A
 A
@@ -4983,17 +4983,13 @@ A
 A
 A
 A
-A
-A
-A
 
-A
-A
-
-A
-A
-
-A A A
+B
+B
+B
+B
+B
+B
 
 A
 A
@@ -5001,31 +4997,130 @@ A
 A
 A
 A
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
 A
 A
 A
 
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
 A
 
-A A
+B
+B
 
-A A A
+A
+A
+
+B
+B
+
+A
+A
+
+II
+
+III
+
+OFAS
 
 AFD
 
-Migration
+AFC
 
-OFAS
+CdH
+
+IC
+
+AS
+
 CDF
 
 NAT
+
+COM
+
+OFJ
+
+TAF II
 
 DFAE
 
 RSE
 
-33
+A
 
+B
+
+CdC
+
+B
+
+B
+
+Fedpol
+
+TAF I
+
+B
+
+V
+
+EC
+
+A
+
+III
+
+CP
+
+A
+
+II
+
+OCF
+
+A
+
+I
+
+SRC
+
+Partenaires du
+SEM
+
+OCT
+
+Nombre maximum de danseuses
+par établissement
+Entreprise
 j. Naturalisation: généralités
 Numéro et catégorie de dossier
 Type et numéro de l’affaire
@@ -5038,222 +5133,32 @@ Décédé(e) le
 Noms et prénoms des parents
 Nationalité suisse
 Le conjoint est suisse
-Le partenaire enregistré est suisse
+Le partenaire enregistré est
+suisse
 L’un des parents est suisse
 Genre et durée de l’autorisation
 Lieu d’origine
 Date d’entrée et de sortie
 Adresse en Suisse et à l’étranger
-Représentation à l’étranger en cas
-de demande à l’étranger
+Représentation à l’étranger en
+cas de demande à l’étranger
 Genre de naturalisation
 Commune de naturalisation
-Date de la décision
-CB compétent
-Date de la naturalisation
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-
-II
-
-B
-B
-B
-B
-B
-
-I
 
 SEM
-
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-
-III
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-IV
-
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-
-V
-
-Partenaires
-du SEM
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
 
 MIGRA
 
 Champs de données SYMIC
 
-OCT
-
-I
-
-II
-
-Fedpol
-III
-
-A
-
 IV
 
-SRC
-
-A
-
-TAF I
-
-A
-A
-A
 A
 A
 
-A
-A
-A
-A
-A
-A
-A
-A
+A A A
+
+A A
 A
 A
 A
@@ -5265,8 +5170,10 @@ A
 A
 A
 
-NAT
+A
+A
 
+A
 A
 A
 A
@@ -5279,6 +5186,7 @@ A
 A
 A
 A
+
 A
 A
 A
@@ -5289,223 +5197,134 @@ A
 A
 A
 A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
 A
 A
 
 142.513
-
-AFD
-AFC
-
-O SYMIC
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-OFAS
-IC
-
-AS
-
-CDF
-
-COM
-
-OFJ
-
-TAF II
-
-DFAE
-
-RSE
-
-CdC
-
-EC
-
-CP
-
-OCF
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-A
-
-34
-
-B
-
-B
-B
-
-A
-
-B
-B
-
-B
-
-A
-A
-
-A
-
-B
-
-V
-
-A
-
-IV
-
-Date de l’entrée en force de la déciB
-sion
-Dispositions et mesures prises
-B
-Noms et adresses des personnes
-B
-concernées
-Contrôle du règlement du cas
-B
-k. Naturalisation: procédure d’annulation
-Date de la dernière décision rendue
-B
-Date de naissance de la personne dont B
-la nationalité doit être annulée
-Date de naissance du conjoint ou du
-B
-partenaire enregistré
-Date du mariage
-B
-Nom et prénom du conjoint suisse
-B
-Date de l’audition directe du conjoint B
-Date de l’audition cantonale du
-B
-conjoint
-Date de la séparation
-B
-Nombre de mois jusqu’à la séparation B
-Déclaration de communauté de vie
-B
-Date de la signature de la déclaration B
-de communauté de vie
-Auteur de la demande de divorce
-B
-Date de la demande de divorce
-B
-Date du divorce
-B
-
-III
-
-II
-
-I
-
-SEM
-
-Partenaires
-du SEM
-
-A
-
-A
-A
-
-A
-
-MIGRA
-
-Champs de données SYMIC
-
-OCT
-
-I
-
-II
-
-Fedpol
-III
-
-IV
-
-SRC
-
-A
-
-TAF I
-
-A
-
-A
-A
-
-A
-
-NAT
-
-A
-
-A
-A
-
-A
-
-142.513
-
-AFD
-AFC
 
 Migration
 
+I
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A A
+
+A
+A
+A
+A
+
+A
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+A
+
+A
+
+A
+
+B
+B
+B
+B
+B
+B
+
+IV
+
 OFAS
+
+AFD
+
+AFC
+
+CdH
+
 IC
 
 AS
 
 CDF
+
+NAT
 
 COM
 
@@ -5515,18 +5334,421 @@ TAF II
 
 DFAE
 
+Date de la décision
+B A B
+CB compétent
+B A B
+Date de la naturalisation
+B A B
+Date de l’entrée en force de la
+B A B
+décision
+Dispositions et mesures prises
+B A B
+Noms et adresses des personnes B A B
+concernées
+Contrôle du règlement du cas
+B A B
+Facturation
+B A B
+k. Naturalisation: procédure d’annulation
+Date de la dernière décision
+B
+B
+rendue
+Date de naissance de la personne B
+B
+dont la nationalité doit être
+annulée
+Date de naissance du conjoint ou B
+B
+du partenaire enregistré
+Date du mariage
+B
+B
+Nom et prénom du conjoint
+B
+B
+suisse
+Date de l’audition directe
+B
+B
+du conjoint
+B
+B
+Date de l’audition cantonale
+du conjoint
+Date de la séparation
+B
+B
+
+B
+
+III
+
 RSE
 
+V
+
+B
+
+II
+
 CdC
+
+IV
+
+A
+
+I
+
+TAF I
+
+SRC
 
 EC
 
 CP
 
+Fedpol
+
+III
+
+32
+
+II
+
 OCF
 
-35
+Partenaires du
+SEM
 
+OCT
+
+SEM
+
+MIGRA
+
+Champs de données SYMIC
+
+142.513
+
+O SYMIC
+
+33
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+
+B
+B
+
+B
+B
+
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
+A
+A
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+
+A
+
+A
+
+A
+A
+A
+A
+
+I
+
+II
+
+III
+
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+A
+
+A
+A
+
+A
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+A
+
+A A
+A A
+A
+
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+
+A
+
+A
+
+A A
+A A
+A A
+
+OFAS
+
+CdH
+
+IC
+
+AS
+
+CDF
+
+NAT
+
+COM
+
+OFJ
+
+A
+A
+A
+
+TAF II
+
+A
+A
+A
+
+IV
+
+A
+A A
+A
+A A
+A
+A
+A A
+A A
+
+A
+
+CdC
+
+Fedpol
+
+TAF I
+
+SRC
+
+EC
+
+CP
+
+V
+
+AFD
+
+IV
+
+AFC
+
+III
+
+DFAE
+
+Nombre de mois jusqu’à la
+séparation
+Déclaration de communauté
+de vie
+Date de la signature de la
+déclaration de communauté
+de vie
+Auteur de la demande
+de divorce
+Date de la demande de divorce
+Date du divorce
 l. Mesures d’éloignement
 Date de la notification
 Valable du/au
@@ -5540,779 +5762,719 @@ jusqu’au
 Date du départ
 Suspension du/au
 Remarque selon la décision
-m. Rapport de contrôle à la frontière
-Numéro du poste-frontière
-Désignation du postefrontière/fonctionnaire
-Lieu du franchissement de la frontière
-Entrée/sortie/sur le terrain
-Moyen de transport
-Motif de la rétention
-Franchissement de la frontière
-observé par/non observé
-Faits
-Remarques internes
-Description de la falsification
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-B
-B
-B
-
-B
-B
-
-B
-B
-B
-B
-B
-
-B
-B
-B
 
 II
 
-B
-B
-B
-B
-B
-B
-B
-B
+RSE
 
 I
 
+OCF
+
+Partenaires du
 SEM
 
-A
-A
-A
+OCT
 
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-III
-
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-IV
-
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-V
-
-Partenaires
-du SEM
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
+SEM
 
 MIGRA
 
 Champs de données SYMIC
 
-A
-A
-
-OCT
-OCF
-
-B
-B
-B
-
-B
-B
-B
-B
-B
-
-B
-B
-
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
-
-CP
-
-A
-A
-A
-
-A
-A
-
-A
-
-A
-
-EC
-
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-I
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-
-II
-
-Fedpol
-
-A
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-III
-
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-
-IV
-
-SRC
-
-A
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-TAF I
-
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-CdC
-
-A
-A
-
-RSE
-
-A
-
-A
-
-A
-A
-
-A
-A
-A
-
-DFAE
-
-A
-
-A
-
-A
-A
-
-A
-A
-A
-
-OFJ
-
-A
-A
-A
-
-A
-A
-
-A
-
-A
-A
-
-A
-
-NAT
-
-A
-A
-A
-
-IC
-
-A
-
 142.513
-
-AFC
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A A
-A A
-A A
-
-A
-A
-A
-A
-A
-
-A A
-A A
-
-A A
-A A
-A A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-AFD
-
-O SYMIC
-
-OFAS
-AS
-
-CDF
-
-COM
-
-TAF II
-
-36
-
-Date et heure du refoulement
-Un rapport de police a été établi
-(oui/non)
-Motifs du refoulement (code)
-Date et heure de la remise de
-l’intéressé à la police
-n. Remarques structurées
-Codes d’observation
-Codes d’observation valables du/au
-Collaborateur
-Utilisateur
-Date de la mutation
-o. Recherche d’adresses
-Requérant (nom et adresse: seulement
-pour le décompte des taxes)
-p. Emoluments
-Emoluments des autorités chargées
-des questions relatives aux étrangers
-Emoluments des offices cantonaux du
-travail
-Emoluments des services de naturalisation
-Balance de la caisse
-B
-B
-B
-
-B
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-
-B
-
-B
-B
-B
-B
-B
-
-A
-A
-
-B
-
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-
-A
-A
-
-A
-A
-
-IV
-
-A
-
-A
-A
-
-B
-B
-
-A
-A
-
-III
-
-B
-
-A
-A
-
-II
-
-B
-B
-
-I
-
-SEM
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-
-V
-
-Partenaires
-du SEM
-
-B
-
-B
-
-B
-
-B
-B
-B
-B
-B
-
-A
-A
-
-A
-A
-
-MIGRA
-
-Champs de données SYMIC
-
-B
-
-B
-
-B
-B
-B
-B
-B
-
-OCT
-OCF
-
-B
-B
-
-B
-B
-
-CP
-
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-
-I
-
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-
-II
-
-Fedpol
-
-A
-A
-
-A
-A
-
-III
-
-IV
-
-SRC
-
-A
-A
-
-A
-A
-
-TAF I
-
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-
-CdC
-
-A
-A
-
-A
-A
-
-RSE
-
-A
-
-A
-
-A
-
-DFAE
-
-A
-
-A
-
-A
-
-OFJ
-
-A
-A
-
-A
-A
-
-NAT
-
-B
-
-142.513
-
-AFC
-
-A A
-A A
-
-A A
-A A
-
-AFD
 
 Migration
 
+34
+
+A
+
+A
+
+A A
+
+A
+
+A
+
+A
+
+A A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+
+A A
+A A
+
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+A
+A
+
+B
+B
+
+A
+A
+
+A
+A
+
+B
+B
+
+B
+B
+
+A
+A
+
+A
+A
+
+B
+
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+
+A A
+A A
+B
+B
+B
+
+AFD
+
+A
+
+A
+
+AFC
+
+A
+
+A
+
+CdH
+
+B
+
+A A
+
+IC
+
+A A
+A A
+
+AS
+
+A
+A
+
+CDF
+
+A
+
+B
+B
+
+NAT
+
+A
+
+A
+A
+
+COM
+
+A A
+A A
+
+A
+A
+
+OFJ
+
+A
+A
+
+A
+A
+
+CdC
+
+A
+A
+
+A A
+A A
+
+Fedpol
+
+TAF I
+
+A
+A
+
+V
+
+SRC
+
+A
+A
+
+IV
+
+EC
+
+III
+
+III
+
+CP
+
+II
+
+OCF
+
+I
+
+OCT
+
+DFAE
+
+m. Rapport de contrôle à la frontière
+Numéro du poste-frontière
+B
+Désignation du posteB
+frontière/fonctionnaire
+Lieu du franchissement de la
+B
+frontière
+Entrée/sortie/sur le terrain
+B
+Moyen de transport
+B
+Motif de la rétention
+B
+Franchissement de la frontière
+B
+observé par/non observé
+Faits
+B
+Remarques internes
+B
+Description de la falsification
+B
+Date et heure du refoulement
+B
+Un rapport de police a été établi B
+(oui/non)
+Motifs du refoulement (code)
+B
+Date et heure de la remise de
+B
+l’intéressé à la police
+n. Remarques structurées
+Codes d’observation
+B
+Codes d’observation valables
+B
+du/au
+Collaborateur
+B
+
+II
+
+RSE
+
+I
+
+IV
+
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+
+A A
+A A
+
+A
+
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A A
+A A
+
+A
+
+A
+
+A
+A
+
+A A
+A A
+
+A
+
+A
+
+A
+A
+
 OFAS
+
+Partenaires du
+SEM
+TAF II
+
+SEM
+
+MIGRA
+
+Champs de données SYMIC
+
+142.513
+
+O SYMIC
+
+35
+
+B
+B
+
+A
+A
+
+A
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+B
+
+A
+
+B
+
+B
+
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
+B
+
+B
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+I
+
+II
+
+III
+
+IV
+
+A
+A
+
+B
+B
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A A A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+OFAS
+
+AFD
+
+AFC
+
+CdH
+
 IC
 
 AS
 
 CDF
 
+NAT
+
 COM
+
+OFJ
+
+A
+A
 
 TAF II
 
+A
+A
+
+DFAE
+
+B
+
+B
+B
+
+RSE
+
+B
+
+B
+B
+
+Fedpol
+
+CdC
+
+B
+
+V
+
+TAF I
+
+B
+
+IV
+
+SRC
+
+A
+
+III
+
 EC
 
-37
+B
+B
 
+II
+
+CP
+
+B
+B
+
+I
+
+OCF
+
+Partenaires du
+SEM
+
+OCT
+
+Utilisateur
+Date de la mutation
+o. Recherche d’adresses
+Requérant (nom et adresse:
+seulement pour le décompte des
+taxes)
+p. Emoluments
+Emoluments des autorités
+chargées des questions relatives
+aux étrangers
+Emoluments des offices cantonaux du travail
+Emoluments des services de
+naturalisation
+Balance de la caisse
 q. Journal des mutations
 Genre de mutation
 Utilisateur
@@ -6323,79 +6485,52 @@ Autorité de décision et autorité
 requérante
 Genre de la décision
 
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-
-II
-
-A
-A
-A
-A
-A
-A
-
-I
-
 SEM
-
-A
-
-A
-A
-A
-A
-A
-A
-
-III
-
-A
-
-A
-A
-A
-A
-A
-A
-
-IV
-
-A
-
-A
-A
-A
-A
-A
-A
-
-V
-
-Partenaires
-du SEM
-
-A
-
-A
-A
-A
-A
-A
-A
 
 MIGRA
 
 Champs de données SYMIC
 
+142.513
+
+Migration
+
+36
+
+V
+
+A
+A
+A
+A
+A
+B
+A
+A
+A
+A
+A
+
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+B
+B
+A
 A
 
 A
@@ -6404,58 +6539,95 @@ A
 A
 A
 A
-
-OCT
-OCF
-
-A
-
-A
 A
 A
 A
 A
 A
 
-CP
+A
+A
+A
+A
+A
+A
+A
+A
+A
+B
+A
 
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+A
+A
+
+B
+B
+B
+
+A
+B
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
 A
 
 A
 
 I
 
-A
-
 II
-
-Fedpol
-
-A
 
 III
 
-A
-
 IV
 
-SRC
-
-A
-
-TAF I
-
-A
-
-A
-A
-A
 A
 A
 A
 
-CdC
-
+A
+A
+A
+A
 A
 
 A
@@ -6464,220 +6636,357 @@ A
 A
 A
 A
+A
 
-RSE
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
 
 A
 
 A
 
-DFAE
+A
+
+A
+
+A A
+A A
+A A
+A
+A
+A
+A A
+A
+A
+A A
 
 A
 
 A
 
-OFJ
+A
 
+A
+
+A
+
+A A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A A
+A A
+A A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
+
+A
+A
+A
+A
+
+A
+A
+
+A
+
+A
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+W
+W
+W
+W
+W
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+OFAS
+
+CdH
+
+IC
+
+AS
+
+CDF
+
+A
+A
 A
 
 NAT
 
 A
-
 A
 A
-A
-A
-A
-A
-
-AS
-
-A
-
-A
-A
-A
-A
-A
-A
-
-142.513
-
-A
-
-AFD
-AFC
-
-O SYMIC
-
-OFAS
-IC
-
-CDF
 
 COM
 
-TAF II
+DFAE
+
+RSE
+
+CdC
+
+TAF I
+
+SRC
 
 EC
 
-38
+CP
+
+A
+A
+A
+A
+A
+A
+A
+
+Fedpol
+
+AFD
+
+IV
+
+AFC
+
+III
+
+OFJ
 
 3. Domaine de l’asile
 a. Identité
 Religion
+B
 Langue maternelle
+B
 Appartenance ethnique
+B
 Nationalité à la naissance
+B
 Lieu de naissance
+B
 Provenance (code)
+B
 Noms et prénoms des parents
+B
 Moyens financiers propres
+B
 Déclaration de prise en charge
+B
 Adresse
+B
 Catégories d’identité
+B
 (code NINA)
-
+b. Pièces d’identité du pays d’origine
+Classification (original, copie,
 B
+…)
+c. Procédure
+En général:
+Type de l’affaire
 B
+Manière de régler l’affaire
 B
+Date et heure du dépôt de la
 B
+demande
+Etat de la procédure
 B
-B
-B
-B
-B
-B
-B
-
-I
-
-SEM
-
-A
-A
-A
-A
-A
-B
-A
-A
-A
-A
-A
 
 II
 
-B
-B
-B
-B
-B
+TAF II
 
-B
-B
-B
+I
 
-III
+OCF
 
-B
-B
-B
-B
-B
-B
-B
-B
-B
-A
-A
+Partenaires du
+SEM
 
-IV
+OCT
 
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-V
-
-Partenaires
-du SEM
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-B
-A
+SEM
 
 MIGRA
 
 Champs de données SYMIC
 
-A
+142.513
 
-OCT
+O SYMIC
 
-A
+37
 
-A
+V
 
-A
-
-OCF
-
-A
-A
-A
+B
 
 A
 
-CP
-
-A
-A
-A
-A
-A
-A
-A
-
-EC
+B
 
 A
 
 A
 
 A
-A
 
-A
-
-A
-A
-
-A
-A
-A
-
-I
-
-A
+B
+B
+B
+B
+B
+B
+B
 
 A
 A
@@ -6687,25 +6996,375 @@ A
 A
 A
 
-II
-
-Fedpol
-
-A
-
-A
-A
-
-A
-A
-A
-
-III
-
-A
+B
+B
+B
+B
+B
+B
+B
 
 A
 A
+B
+B
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A A
+
+B
+
+B
+
+A
+
+A
+
+B
+
+A
+
+B
+
+A
+
+A
+
+B
+
+A
+
+B
+
+A
+
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+A A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+OFAS
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+
+AFD
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+
+AFC
+
+A
+A
+A
+A
+
+A A
+
+CdH
+
+A
+A
+A
+A
+
+A
+
+IC
+
 A
 A
 A
@@ -6713,61 +7372,6 @@ A
 A
 
 IV
-
-SRC
-
-A
-
-A
-A
-
-A
-A
-A
-
-TAF I
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-CdC
-
-A
-
-A
-A
-
-TAF II
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-OFJ
-
-A
-
-A
-
-A
-A
-A
-
-NAT
 
 A
 
@@ -6780,55 +7384,24 @@ A
 A
 A
 A
-A
-A
-A
 
-CdH
-
-W
-
-W
-W
-W
-W
-
-142.513
-
-AFC
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-AFD
-
-Migration
-
-OFAS
-IC
+III
 
 CDF
+
+A
+
+II
+
+A
+
+NAT
+
+A
+
+I
+
+A
 
 COM
 
@@ -6836,17 +7409,50 @@ DFAE
 
 RSE
 
-39
+A
 
-b. Pièces d’identité du pays
-d’origine
-Classification (original, copie,…)
-c. Procédure
-En général:
-Type de l’affaire
-Manière de régler l’affaire
-Date et heure du dépôt de la demande
-Etat de la procédure
+CdC
+
+A
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+TAF I
+
+A
+
+SRC
+
+A
+
+Fedpol
+
+OFJ
+
+IV
+
+TAF II
+
+III
+
+CP
+
+II
+
+OCF
+
 Noms et adresses des personnes
 concernées
 Canton d’attribution
@@ -6855,519 +7461,11 @@ Date du règlement de l’affaire
 Entrée en force
 Délais
 Code d’observation
-Date du dépôt et du règlement du
-recours
+Date du dépôt et du règlement
+du recours
 Collaborateur compétent
 Empreintes digitales:
-Numéro du contrôle de processus
-(PCN)
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-
-A A
-
-B
-
-A
-
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-
-B
-B
-
-B
-B
-
-B
-B
-B
-
-A
-A
-A
-
-B
-B
-B
-
-B
-
-III
-
-A
-
-II
-
-B
-
-I
-
-A
-
-B
-
-A
-A
-B
-B
-A
-A
-A
-
-A
-A
-
-A
-B
-A
-
-B
-
-IV
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-
-V
-
-Partenaires du
-SEM
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-
-MIGRA
-
-SEM
-
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-
-OCT
-
-Champs de données SYMIC
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-
-OCF
-CP
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-
-EC
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-
-I
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-
-II
-
-Fedpol
-
-B
-
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-
-III
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-
-IV
-
-SCR
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-
-TAF I
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-
-CdC
-
-A
-A
-
-A
-A
-
-RSE
-
-A
-
-A
-A
-A
-
-A
-A
-
-DFAE
-
-A
-
-A
-A
-A
-
-A
-A
-
-TAF II
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-
-OFJ
-
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-
-NAT
-
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-
-CDF
-
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-
-AS
-
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-
-IC
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-
-142.513
-
-AFD
-AFC
-
-O SYMIC
-
-OFAS
-
-COM
-
-40
-
+Numéro du contrôle de processus (PCN)
 Lieu, date et heure du relevé des
 empreintes digitales
 Attribution/répartition:
@@ -7378,471 +7476,225 @@ Date de la répartition
 Mise en compte oui/non
 Lignes de commentaires
 collaborateur
-Pièces de légitimation:
-Catégorie
-Valable jusqu’au
-Date d’établissement
-Activité lucrative
-Nom et adresse de l’employeur
-Collaborateur
-Taxe spéciale:
-Assujettissement
-Assujettissement maximal
-Solde du montant
-Historique
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-
-II
-
-B
 
 I
 
-A
-A
-A
-A
-
-B
-B
-B
-A
-A
-B
-
-B
-B
-B
-B
-B
-B
-B
-
-B
-
-III
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-IV
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-V
+EC
 
 Partenaires du
 SEM
 
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-MIGRA
+OCT
 
 SEM
 
-A
-A
-A
-A
-
-A
-A
-
-OCT
+MIGRA
 
 Champs de données SYMIC
 
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-CP
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-OCF
-
-EC
-
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-I
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-II
-
-Fedpol
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-B
-
-III
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-IV
-
-SCR
-
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-TAF I
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-CdC
-
-A
-
-TAF II
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-OFJ
-
-A
-
-A
-A
-A
-
-A
-
-CDF
-
-A
-A
-
-AS
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
 142.513
-
-AFC
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-AFD
 
 Migration
 
+III
+
+IV
+
+V
+
+I
+
+II
+
+III
+
+A A
+A A
+A A
+A
+A
+A A
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+
 OFAS
+
+CdH
+
 IC
+
+AS
+
+CDF
 
 NAT
 
 COM
 
+OFJ
+
+TAF II
+
 DFAE
 
 RSE
 
-41
+CdC
 
-d. Données concernant les analyses
-de provenance sur la base de la
-langue (données LINGUA)
+A
+A
+A
+A
+A
+A
+
+IV
+
+Pièces de légitimation:
+Catégorie
+B A B A A B
+A A A A A A A
+Valable jusqu’au
+B A B A A B
+A A A A A A A
+Date d’établissement
+B A B A A B
+A A A A A A A
+Activité lucrative
+B A A A A B A
+A A A
+Nom et adresse de l’employeur
+B A A A A B A A A
+A A A
+Collaborateur
+B A B A A B
+A A
+A A A A
+Taxe spéciale:
+Assujettissement
+B A A A A A A A A
+Assujettissement maximal
+B A A A A A A A A
+Solde du montant
+B A A A A A A A A
+Historique
+B A A A A A A A A
+d. Données concernant les analyses de provenance sur la base de la langue (données LINGUA)
 Mandat:
 Date de réception (mandat)
-Pays de provenance indiqué par le
-requérant
-Région de provenance indiquée par
+B B
+B
+Pays de provenance indiqué par
+B B
+B
 le requérant
+B B
+B
+Région de provenance indiquée
+par le requérant
 Connaissances linguistiques
+B B
+B
 Résultats du test linguistique
+B B
+B
 Contrôle de la langue
+B B
+B
 Langue maternelle
+B B
+B
 Statut du mandat
+B B
+B
 Autres indications du requérant
+B B
+B
+
+38
+
+TAF I
+
+SRC
+
+EC
+
+CP
+
+Fedpol
+
+AFD
+
+II
+
+AFC
+
+I
+
+OCF
+
+Partenaires du
+SEM
+
+OCT
+
+SEM
+
+MIGRA
+
+Champs de données SYMIC
+
+142.513
+
+O SYMIC
+
 Date de l’entretien
 Date de clôture
 Saisi le
@@ -7854,145 +7706,6 @@ Expert
 Entretien par
 Linguiste responsable
 Type du rapport
-
-B
-B
-
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-
-II
-
-B
-B
-
-I
-
-III
-
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-
-B
-B
-
-IV
-
-V
-
-Partenaires du
-SEM
-MIGRA
-
-SEM
-
-OCT
-
-Champs de données SYMIC
-
-OCF
-
-I
-
-II
-
-Fedpol
-III
-
-IV
-
-142.513
-
-AFD
-AFC
-
-O SYMIC
-
-OFAS
-IC
-
-AS
-
-CDF
-
-NAT
-
-COM
-
-OFJ
-
-TAF II
-
-DFAE
-
-RSE
-
-CdC
-
-TAF I
-
-SCR
-
-EC
-
-CP
-
-42
-
 Langue du rapport
 Résultat:
 Domaines analysés
@@ -8002,72 +7715,94 @@ Région
 Milieu/communauté linguistique
 Indication de provenance confirmée
 
-B
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-II
-
-B
+39
 
 I
 
+II
+
 III
 
-B
-B
-B
-B
-B
-B
-
-B
-
 IV
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
 
 V
 
-Partenaires du
-SEM
-MIGRA
-
-SEM
-
-OCT
-
-Champs de données SYMIC
-
-OCF
-
 I
 
 II
 
-Fedpol
 III
 
 IV
 
-142.513
+OFAS
 
 AFD
+
 AFC
 
-Migration
+CdH
 
-OFAS
 IC
 
 AS
@@ -8088,19 +7823,34 @@ RSE
 
 CdC
 
+Fedpol
+
 TAF I
 
-SCR
+SRC
 
 EC
 
 CP
 
+OCF
+
+Partenaires du
+SEM
+
+OCT
+
+SEM
+
+MIGRA
+
+Champs de données SYMIC
+
 142.513
 
-O SYMIC
+Migration
 
-Annexe 2122
+Annexe 2121
 (art. 13, al. 2)
 
 Catalogue des données qui peuvent être communiquées aux
@@ -8168,7 +7918,9 @@ Etat de la procédure
 Canton d’attribution
 Date de l’entrée de l’affaire
 
-122
+121
+
+40
 
 AU
 AU
@@ -8181,62 +7933,61 @@ AU
 Nouvelle teneur selon le ch. II de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011
 (RO 2011 5197).
 
-43
+O SYMIC
+
+142.513
+Annexe 3
+(art. 24)
+
+Modification du droit en vigueur
+…122
+
+122
+
+Les mod. peuvent être consultées au RO 2006 1945.
+
+41
 
 142.513
 
 Migration
 
-Annexe 3
-(art. 24)
-
-Modification du droit en vigueur
-…123
-
-123
-
-44
-
-Les mod. peuvent être consultées au RO 2006 1945.
-
-142.513
-
-O SYMIC
-
-Annexe 4124
+Annexe 4123
 (art. 2, let. a, ch. 5)
 
 Accords d’association à Schengen et à Dublin
 1. Accords d’association à Schengen
 Les accords d’association à Schengen comprennent les accords suivants:
 
-124
+123
 
+124
 125
 126
 127
 128
 129
-130
+
+42
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération
 suisse à la mise en œuvre, à l’application et au développement de l’acquis de
-Schengen125;
+Schengen124;
 
 b.
 
 Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil
 de l’Union européenne et la Confédération suisse concernant les Comités qui
-assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs126;
+assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs125;
 
 c.
 
 Arrangement du 22 septembre 2011 entre l’Union européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et
 la Confédération suisse sur la participation de ces Etats aux travaux des
 comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du
-développement de l’acquis de Schengen127;
+développement de l’acquis de Schengen126;
 
 d.
 
@@ -8244,19 +7995,19 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège128;
+d’asile introduite en Suisse, en Islande ou en Norvège127;
 
 e.
 
 Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de
 Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité
-instituant la Communauté européenne129;
+instituant la Communauté européenne128;
 
 f.
 
 Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur
 l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au
-développement de l’acquis de Schengen130.
+développement de l’acquis de Schengen129.
 Introduite par le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin) (RO 2008 5421).
 Nouvelle teneur selon le ch. I de l’O du 18 sept. 2015, en vigueur depuis le 15 oct. 2015
 (RO 2015 3731).
@@ -8267,28 +8018,24 @@ RS 0.362.32
 RS 0.362.33
 RS 0.362.311
 
-45
+O SYMIC
 
 142.513
-
-Migration
 
 2. Accords d'association à Dublin
 Les accords d’association à Dublin comprennent les accords suivants:
 
+130
 131
 132
 133
-134
-
-46
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté
 européenne relatif aux critères et aux mécanismes permettant de déterminer
 l’Etat responsable de l’examen d’une demande d’asile introduite dans un
-Etat membre ou en Suisse131;
+Etat membre ou en Suisse130;
 
 b.
 
@@ -8296,23 +8043,31 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège132;
+d’asile introduite en Suisse, en Islande ou en Norvège131;
 
 c.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes
 de détermination de l’Etat responsable de l’examen d’une demande d’asile
-présentée dans un Etat membre ou en Suisse133;
+présentée dans un Etat membre ou en Suisse132;
 
 d.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein relatif à l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de
 l’Etat responsable de l’examen d’une demande d’asile présentée dans un
-Etat membre ou en Suisse134.
+Etat membre ou en Suisse133.
 
 RS 0.142.392.68
 RS 0.362.32
 RS 0.142.393.141
 RS 0.142.395.141
+
+43
+
+142.513
+
+44
+
+Migration
