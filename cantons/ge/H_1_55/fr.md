@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 55"
 title: "Loi sur les Transports publics genevois"
 lang: "fr"
-version: "2016-11-19"
-source: "https://www.lexfind.ch/tolv/171906/fr"
+version: "2017-04-15"
+source: "https://www.lexfind.ch/tolv/171907/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31083"
 format: "pdf"
 ---
@@ -71,7 +71,7 @@ Art. 7A (1) Contrôle des titres de transport
 1 Les TPG désignent des contrôleurs de titres de transport, qui sont assermentés par un conseiller d’Etat.
 2 Les contrôleurs de titres de transport sont compétents pour constater les infractions à la loi fédérale sur le transport public, du 4 octobre 1985.
 3 Ils peuvent procéder au contrôle de l’identité de tout voyageur qui ne présente pas de titre de transport valable et n’acquitte pas sur-le-champ l’entier du prix de la course et du
-supplément tarifaire (surtaxe). Ils peuvent également remettre ledit voyageur à un fonctionnaire de police.
+supplément tarifaire (surtaxe). Ils peuvent également remettre ledit voyageur à un policier(18).
 
 Titre II Organisation administrative
 Chapitre I Organes administratifs
@@ -486,6 +486,7 @@ Entrée en vigueur
 10.10.2014
 23.01.2015
 23.09.2016
+15.04.2017
 
 01.01.2006
 05.07.2007
@@ -498,6 +499,7 @@ Entrée en vigueur
 14.12.2014
 21.03.2015
 19.11.2016
+15.04.2017
 
 Modifications :
 1. n. : 7A
@@ -522,3 +524,4 @@ a. : 30, 37/f-g
 15. n. : 36/5, n.t. : 36/3, 42
 16. n.t. : 1/1
 17. n.t. : 1/7, 1/8
+18. n.t. : rectification selon 7C/1, B 2 05 (7A/3)
