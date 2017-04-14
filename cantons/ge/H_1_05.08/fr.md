@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05.08"
 title: "Règlement sur les émoluments de l’office cantonal des véhicules"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/176692/fr"
+version: "2017-04-15"
+source: "https://www.lexfind.ch/tolv/176694/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31534"
 format: "pdf"
 ---
@@ -35,25 +35,23 @@ Titre II(1) Automobiles
 Chapitre I Conducteurs
 Art. 2 (17) Permis d’élève conducteur et permis de conduire
 Emoluments pour permis d'élève conducteur et permis de conduire :
-a) forfait pour examen théorique de base, comprenant les frais de dossier pour l'enregistrement de la demande, l'examen théorique, ainsi qu'un
-maximum de 2 répétitions en cas d'échec, valable 12 mois dès son paiement
-b) forfait pour examen théorique complémentaire pour les catégories professionnelles, comprenant les frais de dossier, l'ordonnance sur la durée du
-travail et de repos des conducteurs professionnels (OTR), l'examen complémentaire, ainsi qu'un maximum de 2 répétitions en cas d'échec, valable
-12 mois dès son paiement
+a) forfait pour examen théorique de base, comprenant les frais de dossier pour l'enregistrement de la demande, l'examen théorique, ainsi qu'un maximum de 2 répétitions
+en cas d'échec, valable 12 mois dès son paiement
+b) forfait pour examen théorique complémentaire pour les catégories professionnelles, comprenant les frais de dossier, l'ordonnance fédérale sur la durée du travail et du
+repos des conducteurs professionnels (OTR), l'examen complémentaire, ainsi qu'un maximum de 2 répétitions en cas d'échec, valable 12 mois dès son paiement
 ou
-forfait pour examen théorique portant sur l'ordonnance fédérale réglant l'admission des conducteurs au transport de personnes et de marchandises
-par route (OACP), comprenant l'enregistrement de la demande, l'examen théorique, un maximum de 2 répétitions en cas d'échec ainsi que la
-délivrance de l'attestation, valable 12 mois dès son paiement
-c) forfait de délivrance de permis, comprenant la délivrance du permis d'élève conducteur et des attestations de cours, l'éventuelle prolongation du
-permis d'élève conducteur, la délivrance du permis de conduire, les changements d'état civil ou d'origine
+forfait pour examen théorique portant sur l'ordonnance fédérale réglant l'admission des conducteurs au transport de personnes et de marchandises par route (OACP),
+comprenant l'enregistrement de la demande, l'examen théorique, un maximum de 2 répétitions en cas d'échec ainsi que la délivrance de l'attestation, valable 12 mois
+dès son paiement
+c) forfait de délivrance de permis, comprenant la délivrance du permis d'élève conducteur et des attestations de cours, l'éventuelle prolongation du permis d'élève
+conducteur, la délivrance du permis de conduire, les changements d'état civil ou d'origine
 
 70 F(20)
 
 70 F(23)
 100 F
 
-Ces prestations ne sont accordées que si le permis de conduire est obtenu dans les limites de la validité du permis d'élève conducteur et de ses
-prolongations.
+Ces prestations ne sont accordées que si le permis de conduire est obtenu dans les limites de la validité du permis d'élève conducteur et de ses prolongations.
 d)
 il est perçu, en sus, pour chaque examen pratique, l'émolument suivant :
 1° pour la catégorie A
@@ -116,8 +114,8 @@ e) forfait pour la délivrance du permis de la catégorie G ou M, par catégorie
 
 100 F
 
-Ce forfait inclut les frais de dossier pour l'enregistrement de la demande, l'examen théorique, ainsi qu'un maximum de 2 répétitions en cas d'échec, la
-délivrance du permis de conduire et les changements d'état civil ou d'origine et est valable 12 mois dès son paiement.(20)
+Ce forfait inclut les frais de dossier pour l'enregistrement de la demande, l'examen théorique, ainsi qu'un maximum de 2 répétitions en cas d'échec, la délivrance du
+permis de conduire et les changements d'état civil ou d'origine et est valable 12 mois dès son paiement.(20)
 f) examen théorique, suite à un troisième échec, dans le cadre de validité des forfaits cités sous article 2, lettre a, b ou e, par examen
 
 20 F(18)
@@ -264,7 +262,6 @@ a) autorisation liée à un permis de circulation d’un véhicule spécial
 40 F
 
 b) autorisation spéciale pour circuler en dehors des heures légales ou avec un chargement hors norme selon le temps consacré
-
 80 à 500 F
 
 c) supplément pour requête réceptionnée moins de 48 heures à l’avance
@@ -332,7 +329,7 @@ f) tracteurs et autres véhicules agricoles, chariots à moteur et de travail
 
 30 F(31)
 
-3 Contrôle technique ou contrôle périodique de véhicules immatriculés au nom des TPG et effectués dans leurs locaux :
+3 Contrôle technique ou contrôle périodique de véhicules immatriculés au nom des Transports publics genevois (TPG) et effectués dans leurs locaux :
 a) véhicules lourds
 
 140 F
@@ -345,9 +342,7 @@ c) contrôle partiel véhicules lourds
 
 70 F
 
-d) contrôle partiel véhicules légers
-
-35 F(20)
+d) contrôle partiel véhicules légers 35 F(20)
 
 Art. 10(25) Expertise spéciale et contrôle technique sur demande
 1 Contrôle précédant l’immatriculation d’un véhicule muni d’un certificat de conformité de l’UE ou dont le détenteur bénéficie de privilèges et d’immunités diplomatiques :
@@ -435,16 +430,14 @@ i) contrôle du bruit des véhicules homologués
 100 F (31)
 
 3 Ces émoluments sont perçus en sus des émoluments d’immatriculation.
-4 Les expertises techniques sur mandat spécial, judiciaire ou non, sont facturées au tarif par heure de
-
-200 F (31)
+4 Les expertises techniques sur mandat spécial, judiciaire ou non, sont facturées au tarif par heure de 200 F (31)
 
 Art. 11(9) Immatriculation
-1 Délivrance des plaques de contrôle, avec changement de numéro de plaques, transfert de celles-ci d’un véhicule sur un autre, changement de détenteur ou
+1 Délivrance des plaques de contrôle, avec changement de numéro de plaques, transfert de celles-ci d’un véhicule sur un autre, changement de détenteur ou immatriculation
 
 35 F
 
-immatriculation d’un véhicule
+d’un véhicule
 2 Emolument d’instruction d’une demande principale ou supplémentaire de délivrance d’un permis de circulation collectif et de plaques professionnelles
 
 80 F
@@ -527,11 +520,9 @@ Examen de plan de construction ou de transformation de véhicule, par heure 200 
 Art. 17(25) Supplément pour déplacement et intervention sur place
 
 a) contrôle technique officiel ou expertise effectués en dehors des locaux de la direction générale des véhicules (30), par déplacement
-
-125 F
-
 b) contrôle périodique de véhicules agricoles et de véhicules de chantier, par déplacement et par véhicule
 
+125 F
 15 F
 
 c) contrôle des installations techniques et des locaux d'une entreprise en relation avec l'attribution, la titularité ou le maintien de plaques professionnelles 240 F
@@ -647,11 +638,10 @@ f) démontage, vérifications, abandon d’un cyclomoteur non conforme, en fonct
 4 Les émoluments de la lettre d sont applicables dès le lendemain de la décision de levée du séquestre ou de la saisie par l’autorité judiciaire compétente. (9)
 
 Titre III(1) Navigation
-
 Chapitre I Conducteurs
 Art. 25(2) Permis de conduire
-a) forfait pour l'obtention d'un permis de conduire, comprenant les frais de dossier pour l'enregistrement de la demande, l'examen théorique, un maximum
-de 2 répétitions en cas d'échec, la délivrance du permis de conduire ainsi que les changements d'état civil et d'adresse
+a) forfait pour l'obtention d'un permis de conduire, comprenant les frais de dossier pour l'enregistrement de la demande, l'examen théorique, un maximum de 2 répétitions
+en cas d'échec, la délivrance du permis de conduire ainsi que les changements d'état civil et d'adresse
 
 145 F (25)
 
@@ -680,9 +670,8 @@ b) il est perçu, en sus, pour chaque examen pratique, l'émolument suivant :
 
 170 F (20)
 
-c) les prestations citées sous lettres a et b ne sont accordées que si l’examen théorique est passé dans le délai de 12 mois à compter du paiement de
-l’émolument et si l’examen pratique est passé dans le délai prescrit par l’ordonnance fédérale sur la navigation dans les eaux suisses, du 8 novembre
-1978;(7)
+c) les prestations citées sous lettres a et b ne sont accordées que si l’examen théorique est passé dans le délai de 12 mois à compter du paiement de l’émolument et si
+l’examen pratique est passé dans le délai prescrit par l’ordonnance fédérale sur la navigation dans les eaux suisses, du 8 novembre 1978;(7)
 d) examen théorique, dès la 4 e inscription, par examen
 
 20 F(20)
@@ -817,8 +806,8 @@ e) expertise-type, selon tarif de l’Association des chefs de services cantonau
 
 Chapitre IV Interventions de la police de la navigation
 Art. 33 Frais et émoluments de la police de la navigation
-Les frais et émoluments entraînés par les interventions de la police de la navigation sont perçus conformément au règlement sur les émoluments et frais des services de police, du 15
-décembre 1982.
+Les frais et émoluments entraînés par les interventions de la police de la navigation sont perçus conformément au règlement sur les émoluments et frais des services de police, du 24
+août 2016(32).
 
 Chapitre V Mesures administratives
 Art. 34(8) Conducteurs de bateaux
@@ -1094,6 +1083,7 @@ n.t. : 5, 9/1, 9/2, 10, 15/b, 16, 17, 24/1a, 24/1b, 24/1c, 24/1d, 24/1e, 24/3, 2
 30. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 1, 17/a, 42/2, 44/1, 54/2)
 31. n. : 10/2a 3°;
 n.t. : 9/1c, 9/1d, 9/1g, 9/2f, 10/2a 2°, 10/2i, 10/4, 12/3, 16, 19, 24/1a, 24/1b, 24/1c, 24/1d, 24/1f, 24/3, 28/a, 29, 42/2, 52/e, 53A/1
+32. n.t. : rectification selon 7C/1, B 2 05 (33)
 
 18.09.1989
 11.10.1989
@@ -1176,5 +1166,9 @@ n.t. : 9/1c, 9/1d, 9/1g, 9/2f, 10/2a 2°, 10/2i, 10/4, 12/3, 16, 19, 24/1a, 24/1
 01.01.2014
 15.02.2014
 01.07.2015
+
+15.04.2017
+
+15.04.2017
 
 Modifications et commentaire :
