@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 3 03.03"
 title: "Règlement sur l'organisation de l'intervention dans des situations exceptionnelles (dispositif Osiris)"
 lang: "fr"
-version: "2016-11-09"
-source: "https://www.lexfind.ch/tolv/173471/fr"
+version: "2017-04-15"
+source: "https://www.lexfind.ch/tolv/173472/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31240"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ du 21 août 2013
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur la protection de la population et sur la protection civile, du 4 octobre 2002, notamment le titre 2;
 vu les articles 112, 113, 183 et 184 de la constitution de la République et canton de Genève, du 14 octobre 2012;
-vu la loi sur la police, du 26 octobre 1957;
+vu la loi sur la police, du 9 septembre 2014 (4);
 vu la loi sur la prévention des sinistres, l'organisation et l'intervention des sapeurs-pompiers, du 25 janvier 1990;
 vu la loi d’application des dispositions fédérales en matière de protection de la population, du 23 mai 2008;
 vu la loi sur le service sanitaire coordonné, du 14 février 1980;
@@ -43,7 +43,7 @@ a) d'une délégation du Conseil d'Etat à la protection de la population (ci‑
 3° du chef du département de l'emploi, des affaires sociales et de la santé; (3)
 b) d'une commission de la protection de la population (ci-après : la commission) composée :
 1° du directeur général de l'office cantonal de la protection de la population et des affaires militaires (président),
-2° du chef de la police (vice-président),
+2° du commandant(4) de la police (vice-président),
 3° du responsable de la gestion administrative de la protection de la population,
 4° du chef des opérations de la police,
 5° du commandant et chef du service d'incendie et de secours de la Ville de Genève (ci-après : service d'incendie et de secours),
@@ -68,7 +68,7 @@ Chapitre II Dispositif d'intervention dans des situations exceptionnelles
 Section 1 Mise sur pied
 Art. 4 Déclenchement
 1 Le dispositif peut être mis sur pied de manière planifiée en amont d'un événement ou soudaine en cas d'événement inattendu nécessitant une mise sur pied rapide.
-2 Le dispositif est mis sur pied par un ordre de mobilisation de l'officier de police de service aux services de piquet constitués à cette fin :
+2 Le dispositif est mis sur pied par un ordre de mobilisation du commissaire (4) de police de service aux services de piquet constitués à cette fin :
 a) sur demande d'un corps d'intervention (cellule);
 b) sur demande du Conseil d'Etat ou d'un conseiller d'Etat.
 3 Le Conseil d'Etat fixe par arrêté la mission de l'état-major des opérations avant l'événement en cas de mise sur pied planifiée et le plus rapidement possible en cas de mise sur pied
@@ -77,28 +77,29 @@ soudaine du dispositif. Dans ce dernier cas, les instances désignées à l'alin
 4 Le dispositif comporte 2 degrés de préparation de l'intervention :
 a) mise sur pied réduite, en cas d'alerte, lorsqu'une intervention prochaine paraît vraisemblable;
 b) mise sur pied totale, en cas d'intervention imminente ou déjà déclenchée.
-5 Le chef de la police ou son remplaçant décide du degré de préparation de l'intervention tel que stipulé à l'alinéa 4.
+5 Le commandant (4) de la police ou son remplaçant décide du degré de préparation de l'intervention tel que stipulé à l'alinéa 4.
 Art. 5 Mise sur pied réduite
-En cas de mise sur pied réduite du dispositif, le chef de la police ou son remplaçant et le directeur général de l'office cantonal de la protection de la population et des affaires militaires
-ou son remplaçant constituent une cellule de veille, à laquelle ils peuvent adjoindre d'autres spécialistes en fonction du type d'événement, pour évaluer l'évolution de la situation.
+En cas de mise sur pied réduite du dispositif, le commandant (4) de la police ou son remplaçant et le directeur général de l'office cantonal de la protection de la population et des affaires
+militaires ou son remplaçant constituent une cellule de veille, à laquelle ils peuvent adjoindre d'autres spécialistes en fonction du type d'événement, pour évaluer l'évolution de la
+situation.
 Art. 6 Mise sur pied totale
 En cas de mise sur pied totale du dispositif, les organes suivants sont constitués sans délai et jusqu'à la fin de l'intervention :
 a) l'autorité politique répondante, qui siège dans un lieu adéquat distinct de l'état-major des opérations ou du poste de commandement de l'intervention (section 2 ci-après);
 b) un état-major des opérations, situé au nouvel hôtel de police ou, en cas de nécessité, au poste de La Pallanterie (section 3 ci-après);
 c) un poste de commandement de l'intervention, à proximité immédiate de celle-ci (section 4 ci-après).
 Art. 7 Levée du dispositif
-1 La levée d'un dispositif mis sur pied qui n'a pas été suivi du déclenchement d'une intervention est ordonnée par l'officier de police de service dès que la situation qui a motivé la mise
-sur pied ne la justifie plus.
+1 La levée d'un dispositif mis sur pied qui n'a pas été suivi du déclenchement d'une intervention est ordonnée par le commissaire (4) de police de service dès que la situation qui a
+motivé la mise sur pied ne la justifie plus.
 2 La levée d'un dispositif mis sur pied et suivi du déclenchement d'une intervention est ordonnée par le chef d'état-major des opérations.
 
 Section 2 Autorité politique
 Art. 8 Rôle de l'autorité politique
 L'autorité politique est le Conseil d'Etat. Celui-ci agit comme organe suprême du dispositif auquel sont subordonnées les autres entités.
 Art. 9 (3) Rôle du service communication et information du département présidentiel (service de piquet)
+
 Mise sur pied réduite
 
 1 En cas de mise sur pied réduite du dispositif, le responsable communication et information du département présidentiel veille, grâce aux informations fournies par la structure de veille
-
 prévue à l'article 5, à l'information adéquate du Conseil d'Etat. Il veille, en accord avec l'autorité politique et en coordination avec la structure de veille, à l'information des autorités
 communales concernées ainsi que, le cas échéant, de l'autorité fédérale, des autorités vaudoises, des autorités françaises, et de la Mission permanente de la Suisse auprès de l'Office
 des Nations Unies et des autres organisations internationales à Genève, chargée de relayer les informations auprès des différents acteurs de la Genève internationale.
@@ -135,9 +136,9 @@ h) ordonne le déclenchement de la procédure d'alarme de la population;
 i) constate la fin de l'intervention.
 Art. 12 Composition
 1 L'état-major des opérations est composé des responsables de cellules constituées et tenues à disposition (service de piquet) dont la mobilisation est fonction de la nature du
-dommage potentiel ou réel, placés sous l'autorité du chef de la police ou de son remplaçant, assisté du directeur général de l'office cantonal de la protection de la population et des
-affaires militaires ou de son remplaçant et d'un officier de police ou de son remplaçant. Pour des événements planifiables ou si l'évolution de l'intervention le nécessite, l'autorité
-politique peut décider de confier la mission de chef de l'état-major des opérations à un autre intervenant que le chef de la police.
+dommage potentiel ou réel, placés sous l'autorité du commandant(4) de la police ou de son remplaçant, assisté du directeur général de l'office cantonal de la protection de la population
+et des affaires militaires ou de son remplaçant et d'un commissaire(4) de police ou de son remplaçant. Pour des événements planifiables ou si l'évolution de l'intervention le nécessite,
+l'autorité politique peut décider de confier la mission de chef de l'état-major des opérations à un autre intervenant que le commandant(4) de la police.
 2 Les cellules organisées en vue de fournir des moyens supplémentaires en cas d'intervention dans des situations exceptionnelles sont les suivantes :
 a) cellule transmissions (art. 13);
 b) cellule police (art. 14);
@@ -187,9 +188,9 @@ lutter et se protéger contre une contamination radiologique-biologique-chimique
 2 Le responsable de cette cellule est le responsable des tâches mentionnées à l'article 32, lettre f, ou son remplaçant.
 3 Il peut faire appel à des spécialistes, en particulier au sein de l'administration cantonale.
 Art. 19 Cellule transports
+
 1 La cellule transports est chargée d'analyser la situation du point de vue des transports et de mettre les moyens à disposition.
 2 Le responsable de cette cellule est le directeur général de l'entreprise des Transports publics genevois ou son remplaçant.
-
 Art. 20 Cellule accueil
 1 La cellule accueil est chargée de recueillir, d'aider et d'informer les proches des victimes tuées ou blessées, des rescapés et des personnes évacuées.
 2 Le responsable de cette cellule est le chef de la police internationale ou son remplaçant. (2)
@@ -270,10 +271,10 @@ Art. 34(3) Concept de communication
 Le responsable communication et information du département présidentiel élabore un concept de communication en cas de mise sur pied du dispositif, soumis à la validation périodique
 de la délégation et qui précise les prérogatives institutionnelles et communicationnelles.
 Art. 35 Dispositions financières
+
 1 En cas de mise sur pied du dispositif, l'équipement ordinaire et les dépenses de fonctionnement de chacun des corps d'intervention restent à leur charge.
 2 L'organisation et le fonctionnement des cellules, y compris le service de piquet et remplacement des personnes qui y sont rattachées, sont à la charge du service ou de
 l'établissement public autonome dont sont issus les responsables de cellules.
-
 3 Toutes les autres dépenses de fonctionnement et d'investissement spécifiquement nécessaires à la mise sur pied du dispositif, tels que mandats, formation et participation à des
 exercices de personnes non rattachées à des corps d'intervention, équipements particuliers, font l'objet de natures budgétaires spécifiques, gérées par la police, qui sont inscrites sous
 le département de la sécurité et de l’économie(1). Le cas échéant, des virements internes en provenance de ces natures équilibrent les dépenses de fonctionnement ou
@@ -309,12 +310,15 @@ Entrée en vigueur
 
 15.06.2016
 02.11.2016
+15.04.2017
 
 01.07.2016
 09.11.2016
+15.04.2017
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05
 (2/1a 1°, 2/1a 2°, 2/1a 3°, 35/3)
 2. n.t. : 20/2, 25/2
 3. n.t. : 2/1a, 9, 21, 34
+4. n.t. : rectification selon 7C/1, B 2 05 (3°cons., 2/1b 2°, 4/2 phr. 1, 4/5, 5, 7/1, 12/1)
