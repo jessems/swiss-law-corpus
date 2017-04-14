@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/173922/fr"
+version: "2017-04-15"
+source: "https://www.lexfind.ch/tolv/173923/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31285"
 format: "pdf"
 ---
@@ -137,9 +137,9 @@ Art. 10(18) Contrôle de la capacité de conduire
 1 Les mesures permettant de contrôler la capacité de conduire des conducteurs de véhicules ou des personnes impliquées dans un accident, notamment les tests préliminaires, l’usage
 de l’éthylomètre, l’analyse du sang et des urines, l’examen médical et le recours à l’avis d’experts, sont ordonnées par :
 a) le Ministère public;
-b) tout fonctionnaire de police.
-2 Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut par règlement réserver la compétence pour ordonner les mesures précitées à des fonctionnaires
-de police titulaires d’un grade ou d’une fonction déterminés.
+b) tout policier (36).
+2 Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut par règlement réserver la compétence pour ordonner les mesures précitées à des policiers (36)
+titulaires d’un grade ou d’une fonction déterminés.
 Art. 11 Enlèvement, saisie et mise en fourrière
 1 Tout véhicule parqué en lieu interdit ou gênant la circulation peut être enlevé.
 2 Les véhicules enlevés, saisis ou mis en fourrière sont restitués à leur détenteur après paiement des émoluments et frais de transport, de fourrière et de garage.
@@ -147,7 +147,7 @@ Art. 11 Enlèvement, saisie et mise en fourrière
 
 Chapitre IV Amendes d’ordre
 Art. 12 Gendarmerie
-1 La gendarmerie est compétente pour infliger les amendes d’ordre prévues par la législation fédérale sur les amendes d’ordre infligées aux usagers de la route. (9)
+1 Les services de gendarmerie (36) sont compétents pour infliger les amendes d’ordre prévues par la législation fédérale sur les amendes d’ordre infligées aux usagers de la route. (9)
 Contrôleurs du stationnement et autres agents en uniforme
 
 2 Les contrôleurs du stationnement rattachés à la police sont compétents pour infliger des amendes d’ordre. Il en est de même pour les autres agents du corps de police dotés de
@@ -296,6 +296,7 @@ Entrée en vigueur
 05.06.2016
 23.09.2016
 13.10.2016
+15.04.2017
 
 03.09.2012
 04.03.2013
@@ -311,6 +312,7 @@ Entrée en vigueur
 02.07.2016
 19.11.2016
 13.10.2016
+15.04.2017
 
 Modifications et commentaire :
 a. ad 10 : (autre date d’entrée en vigueur)
@@ -350,3 +352,4 @@ a. ad 10 : (autre date d’entrée en vigueur)
 33. n.t. : 7B/2, 7C/1
 34. n.t. : 7/2, 7/4, 7A (note), 7A/1; a. : 7/3
 35. n.t. : rectification selon 216A/3a, B 1 01 (7B/2, 7B/3)
+36. n.t. : rectification selon 7C/1, B 2 05 (10/1b, 10/2, 12/1)
