@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/170814/fr"
+version: "2017-04-15"
+source: "https://www.lexfind.ch/tolv/170815/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30984"
 format: "pdf"
 ---
@@ -41,12 +41,12 @@ Les dossiers de police sont rigoureusement secrets. Aucun renseignement contenu 
 autorités désignées par les articles 2, 4 et 6 (art. 320 du code pénal).
 Art. 1B (14)
 Art. 2 Consultation des dossiers
-1 Les dossiers de police ne peuvent être remis en communication qu’aux fonctionnaires de police, qui doivent les consulter sur place, c’est-à-dire dans les locaux de la police judiciaire,
-au conseiller d’Etat chargé du département de la sécurité et de l’économie(26), au secrétaire général et aux secrétaires adjoints de ce département. (14)
+1 Les dossiers de police ne peuvent être remis en communication qu’aux policiers (30), qui doivent les consulter sur place, c’est-à-dire dans les locaux de la police judiciaire, au
+conseiller d’Etat chargé du département de la sécurité et de l’économie(26), au secrétaire général et aux secrétaires adjoints de ce département. (14)
 2 Ils peuvent aussi être communiqués au Ministère public, au juge du Tribunal des mineurs ainsi qu’au président de la chambre pénale de recours de la Cour de justice dans le cas
 prévu à l’article 3C.(18)
-3 Le département de la sécurité et de l’économie (26), sur préavis du chef de la police, statue sur toute demande de consultation du dossier provenant du Département fédéral de
-justice et police ainsi que d’autorités de police ou judiciaires pénales d’autres cantons ou d’un Etat étranger.
+3 Le département de la sécurité et de l’économie (26), sur préavis du commandant (30) de la police, statue sur toute demande de consultation du dossier provenant du Département
+fédéral de justice et police ainsi que d’autorités de police ou judiciaires pénales d’autres cantons ou d’un Etat étranger.
 Art. 3 Formalités
 1 Toute demande de consultation ou de communication d’un dossier doit être faite par écrit. Quiconque reçoit un dossier en communication est tenu de signer un récépissé, qui tient lieu
 de fiche de contrôle.
@@ -57,18 +57,18 @@ loi sur l’information du public, l’accès aux documents et la protection des
 2 Les droits et prétentions visés à l’alinéa 1 peuvent être limités, suspendus ou refusés si un intérêt prépondérant public ou privé l’exige, en particulier l’exécution d’une peine, la
 prévention efficace des crimes et délits ou la sauvegarde d’intérêts légitimes de tiers.
 3 Lorsque le requérant entend exercer des droits ou prétentions visés à l’alinéa 1 à l’égard de données personnelles communiquées à la police par des autorités de poursuite ou des
-organes de police d’autres cantons ou par la Confédération, le chef de la police peut transmettre sa requête pour décision à ces autorités ou organes.
+organes de police d’autres cantons ou par la Confédération, le commandant (30) de la police peut transmettre sa requête pour décision à ces autorités ou organes.
 Art. 3B (14) Procédure
 1 La requête d’accès ou d’exercice des autres prétentions de la personne concernée doit être formulée par le requérant en personne ou par son avocat, et être adressée par écrit au
-chef de la police.
-2 Le chef de la police peut consulter le préposé cantonal à la protection des données et à la transparence.
+commandant (30) de la police.
+2 Le commandant (30) de la police peut consulter le préposé cantonal à la protection des données et à la transparence.
 3 Il statue sur la requête par voie de décision, qu’il notifie au requérant ou le cas échéant à son avocat.
-4 S’il fait droit à une requête autre qu’une demande d’accès, le chef de la police communique sa décision, une fois devenue définitive, aux autorités et organes auxquels les données
-considérées avaient le cas échéant été communiquées par ses services en application de l’article 2, alinéa 2, ainsi que des articles 4 et 6, à moins que le requérant n’y ait manifestement
-aucun intérêt légitime.
+4 S’il fait droit à une requête autre qu’une demande d’accès, le commandant (30) de la police communique sa décision, une fois devenue définitive, aux autorités et organes auxquels les
+données considérées avaient le cas échéant été communiquées par ses services en application de l’article 2, alinéa 2, ainsi que des articles 4 et 6, à moins que le requérant n’y ait
+manifestement aucun intérêt légitime.
 Art. 3C (18) Recours
-1 Les décisions prises par le chef de la police en application des articles 3A et 3B peuvent être déférées dans les 30 jours dès leur notification à la chambre administrative de la Cour de
-justice.
+1 Les décisions prises par le commandant (30) de la police en application des articles 3A et 3B peuvent être déférées dans les 30 jours dès leur notification à la chambre administrative
+de la Cour de justice.
 2 La chambre administrative de la Cour de justice saisie d’un recours peut ordonner d’office ou sur requête l’appel en cause de tiers dont les intérêts légitimes sont susceptibles d’être
 affectés par la communication des renseignements contenus dans les dossiers et fichiers de la police.
 3 Elle doit inviter le préposé cantonal à la protection des données et à la transparence à participer à la procédure en cours.
@@ -93,18 +93,18 @@ i) les communes genevoises pour les naturalisations;
 j) le Tribunal de protection de l’adulte et de l’enfant, l’office de l’enfance et de la jeunesse (25) et le service de protection de l’adulte (25), en vue de l’application du code civil, de la
 loi sur l’office de l’enfance et de la jeunesse(25), du 28 juin 1958, de la loi sur l’accueil et le placement d’enfants hors du foyer familial, du 27 janvier 1989, et de la loi sur les
 violences domestiques, du 16 septembre 2005;(23)
-k) les institutions visées aux articles 8 à 11 de la loi sur les violences domestiques, du 16 septembre 2005; (17)
 
+k) les institutions visées aux articles 8 à 11 de la loi sur les violences domestiques, du 16 septembre 2005; (17)
 l) le service de la consommation et des affaires vétérinaires. (20)
 2 Ne peuvent être communiquées aux autorités citées à l’alinéa 1 que les données nécessaires à l’exécution des tâches qui leur sont confiées par la loi. (2)
 3 La fiche de renseignements doit rester au dossier ouvert par l’administration qui a sollicité la communication de renseignements. (2)
 Art. 5 Demande de renseignements
 1 Seul un fonctionnaire désigné nommément ou son remplaçant peut obtenir des renseignements comme il est dit à l’article 4. Ce fonctionnaire et son remplaçant doivent avoir été
-agréés préalablement par le chef de la police.
+agréés préalablement par le commandant (30) de la police.
 2 Toute demande de renseignements doit être écrite, datée et signée. Elle doit indiquer exactement dans quel dessein elle est faite et reste au dossier existant.
 Art. 6 Communication à d’autres autorités
-1 Est réservé au chef de la police et au chef de la sûreté le droit de renseigner directement le Département fédéral de justice et police ainsi que les autorités de police ou judiciaires
-pénales d’un autre canton ou d’un Etat étranger.
+1 Est réservé au commandant (30) de la police et au chef de la police judiciaire (30) le droit de renseigner directement le Département fédéral de justice et police ainsi que les autorités
+de police ou judiciaires pénales d’un autre canton ou d’un Etat étranger.
 2 Le conseiller d’Etat chargé du département de la sécurité et de l’économie (26) examine toutes demandes de renseignements provenant d’autres autorités et y donne suite si
 nécessaire.
 3 La transmission à l’étranger de données personnelles en vue de prévenir des infractions n’est autorisée que si, au vu des circonstances réelles, la commission d’un crime ou d’un délit
@@ -151,7 +151,7 @@ Art. 14 Attestation
 formule adaptée aux faits qui résultent du dossier. (11)
 2 Lorsque cette attestation mentionne des condamnations, les prescriptions concernant le casier judiciaire doivent être respectées.
 Art. 15 Autorité compétente
-Le certificat de bonne vie et mœurs et l’attestation prévue à l’article 14 sont délivrés par un officier de police.
+Le certificat de bonne vie et mœurs et l’attestation prévue à l’article 14 sont délivrés par un commissaire (30) de police.
 Art. 16(7)
 
 Chapitre V Dispositions finales et transitoires
@@ -227,6 +227,7 @@ Entrée en vigueur
 09.09.2014
 15.11.2014
 01.01.2017
+15.04.2017
 
 11.11.2008
 18.05.2010
@@ -243,6 +244,7 @@ Entrée en vigueur
 01.05.2016
 15.11.2014
 01.01.2017
+15.04.2017
 
 Modifications :
 1. n.t. : 1, 2/2
@@ -277,3 +279,4 @@ a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 27. n.t. : 1/1
 28. n.t. : rectification selon 7C/1, B 2 05 (1/4, 4/1 phr. 1)
 29. n.t. : rectification selon 7C/1, B 2 05 (7/2)
+30. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 3A/3, 3B/1, 3B/2, 3B/4, 3C/1, 5/1, 6/1, 15)
