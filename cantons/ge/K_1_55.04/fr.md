@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 55.04"
 title: "Règlement du Centre universitaire romand de médecine légale, site de Genève"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/172214/fr"
+version: "2017-04-15"
+source: "https://www.lexfind.ch/tolv/172215/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31121"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ sous la responsabilité de sa propre direction.
 Art. 6 Vérification des décès
 1 Les médecins du centre procèdent à la vérification des décès.
 2 Les corps des personnes décédées de mort violente ou dans des conditions suspectes sont transférés au centre sur ordre de la police ou du Ministère public. Un cadavre n'est admis
-que sur réquisition signée par un officier de police et doit être accompagné de tous les objets et documents utiles à la mission du médecin légiste.
+que sur réquisition signée par un commissaire (2) de police et doit être accompagné de tous les objets et documents utiles à la mission du médecin légiste.
 Art. 7 Régime de la morgue
 Aucune dépouille mortelle ne peut être enlevée du centre si ce n'est pour être inhumée, incinérée ou transportée hors du canton ou à l'étranger à la demande des proches ou d'une
 autorité qualifiée. Sont réservés les cas des personnes ayant fait don de leur corps à la médecine.
@@ -618,7 +618,6 @@ PT 98.32 pts), tarif horaire
 1 300 F
 
 3° Expertise de famille :
-
 – Expertise catégorie E (TARMED 00.2420)
 
 selon accord avec le
@@ -652,8 +651,11 @@ Entrée en vigueur
 01.10.2013
 
 15.05.2014
+15.04.2017
 
 15.05.2014
+15.04.2017
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4)
+2. n.t. : rectification selon 7C/1, B 2 05 (6/2)
