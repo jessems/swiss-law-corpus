@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 18.02"
 title: "Règlement d’application de la loi fédérale sur les armes, les accessoires d’armes et les munitions"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/170947/fr"
+version: "2017-04-15"
+source: "https://www.lexfind.ch/tolv/170948/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30992"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ h) assurer la conservation, puis la destruction, des formulaires ainsi que des d
 pour le permis de port d’arme;
 i) encaisser les émoluments prévus par l'ordonnance fédérale sur les armes, les accessoires d'armes et les munitions, du 21 septembre 1998. (3)
 Art. 4 Délégation de compétences
-Le chef de la police cantonale peut déléguer tout ou partie de ses compétences à l’un de ses subordonnés.
+Le commandant de la police (9) peut déléguer tout ou partie de ses compétences à l’un de ses subordonnés.
 Art. 5 (6) Voies de recours
 Les décisions des résultats des examens pour la patente de commerce d’armes ou pour le permis de port d’arme, ainsi que les décisions prises par la police cantonale peuvent faire
 l’objet d’un recours auprès du département, puis contre les décisions de ce dernier à la chambre administrative de la Cour de justice, conformément à l’article 132 de la loi sur
@@ -86,6 +86,7 @@ Entrée en vigueur
 06.04.2011
 03.09.2012
 15.05.2014
+15.04.2017
 
 30.05.2006
 12.10.2006
@@ -95,6 +96,7 @@ Entrée en vigueur
 14.04.2011
 03.09.2012
 15.05.2014
+15.04.2017
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2/1)
@@ -105,3 +107,4 @@ Modifications :
 6. n.t. : 5
 7. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 8. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+9. n.t. : rectification selon 7C/1, B 2 05 (4)
