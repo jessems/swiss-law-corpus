@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 10"
 title: "Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/170227/fr"
+version: "2017-04-15"
+source: "https://www.lexfind.ch/tolv/170228/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30922"
 format: "pdf"
 ---
@@ -229,7 +229,7 @@ demande d'autorisation de poursuivre.
 Chapitre II Dispositions générales de procédure
 Art. 10A(4) Activités de la police, des agents de la police municipale et des membres du Corps des gardes-frontière
 En matière de procédure pénale, sont régies par le code de procédure pénale les activités (art. 15 CPP) :
-a) de la police, au sens de la loi sur la police, du 26 octobre 1957;
+a) de la police, au sens de la loi sur la police, du 9 septembre 2014 (12);
 b) des agents de la police municipale, au sens et dans les limites de la loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes
 auxiliaires des communes, du 20 février 2009;
 c) des membres du Corps des gardes-frontière, dans les limites posées par un accord liant à cet effet le Conseil d'Etat, le Ministère public et l'administration fédérale des
@@ -290,7 +290,7 @@ Art. 22 Auditions par les autorités pénales compétentes en matière de contra
 A condition d'y avoir été habilités par leur département, les fonctionnaires du service des contraventions et des autres autorités administratives désignées par la loi pour poursuivre et
 juger les contraventions peuvent procéder à des auditions (art. 142, al. 1, phr. 2, CPP).
 Art. 23 Auditions par la police
-Tout fonctionnaire de police est habilité à entendre des témoins sur mandat du Ministère public (art. 142, al. 2., phr. 2, CPP).
+Tout policier (12) est habilité à entendre des témoins sur mandat du Ministère public (art. 142, al. 2., phr. 2, CPP).
 Art. 24 Protection de personnes en dehors de la procédure
 1 Lorsque des personnes doivent être protégées en dehors de la procédure pénale, le Ministère public prend les mesures rendues nécessaires par les circonstances (art. 156 CPP).
 2 A cet effet, il peut requérir l’intervention ou l’assistance d’autres services de l’Etat.
@@ -309,13 +309,13 @@ i) les autres spécialistes dans un domaine déterminé auxquels la loi ou une d
 
 Chapitre V Mesures de contrainte
 Art. 26 Compétences de la police
-1 Tout fonctionnaire de police est compétent pour ordonner ou exécuter les mesures de contrainte qui peuvent l’être par la police aux termes du droit fédéral (art. 198, al. 2, CPP).
+1 Tout policier (12) est compétent pour ordonner ou exécuter les mesures de contrainte qui peuvent l’être par la police aux termes du droit fédéral (art. 198, al. 2, CPP).
 2 Toutefois, seul le commandant de la police cantonale et les commissaires de police sont compétents pour : (9)
 a) ordonner l’arrestation provisoire et la conduite au poste de police d’une personne soupçonnée, sur la base d’une enquête ou d’autres informations fiables, d’avoir commis un
 crime ou un délit (art. 217, al. 2, CPP);
 b) prolonger au-delà de 3 heures l’arrestation provisoire d’une personne appréhendée en flagrante contravention (art. 219, al. 5, CPP).
 3 Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut réserver par règlement la compétence pour ordonner ou exécuter d’autres mesures de contrainte
-à des fonctionnaires de police titulaires d’un grade ou d’une fonction déterminés (art. 198, al. 2, CPP).(11)
+à des policiers(12) titulaires d’un grade ou d’une fonction déterminés (art. 198, al. 2, CPP). (11)
 Art. 27 Récompense
 1 Le Ministère public peut offrir publiquement une récompense aux particuliers qui apportent une contribution déterminante aux recherches (art. 211, al. 2, CPP).
 2 Le montant maximal de la récompense et les modalités de son versement font l'objet d'un règlement du Conseil d'Etat.
@@ -448,8 +448,8 @@ a) restituer au lésé et remettre au tiers les objets et les valeurs patrimonia
 l’ordonnance de confiscation (art. 70, al. 4, phr. 2, CP, en relation avec l’art. 1, al. 2, lettre d, DPMin);
 b) allouer au lésé le montant de l’amende, les objets et les valeurs patrimoniales confisqués ou le produit de leur réalisation ainsi que les créances compensatrices lorsque ces
 mesures n’ont pas été ordonnées dans le jugement, l’ordonnance pénale ou l’ordonnance de confiscation (art. 73, al. 3, CP, en relation avec l’art. 1, al. 2, lettre d, DPMin);
-c) ordonner l’interruption puis la reprise de l’exécution d’une peine privative de liberté ou d’une mesure entraînant une privation de liberté (art. 92 CP en relation avec l’art. 1, al. 2,
 
+c) ordonner l’interruption puis la reprise de l’exécution d’une peine privative de liberté ou d’une mesure entraînant une privation de liberté (art. 92 CP en relation avec l’art. 1, al. 2,
 lettre i, DPMin).
 Art. 45(11) Tribunal des mineurs
 Le Tribunal des mineurs exerce les attributions de l’autorité de jugement (art. 10 à 15, 16a, al. 1 et 2, 18, al. 1, phr. 2, 21, 22, 23, al. 1 à 3 et 6, 24, al. 1 et 4, 25, 26, 31, al. 1 à 3 et 5, 32,
@@ -485,7 +485,7 @@ a) lorsque le département fédéral compétent envisage le prononcé d’une pe
 b) lorsque la personne touchée par un prononcé pénal de l’administration demande à être jugée par un tribunal (art. 21, al. 2, DPA).
 Art. 53 Perquisition
 1 Le Ministère public assiste à la perquisition (art. 49, al. 2, phr. 2, DPA).
-2 Par une délégation écrite, il peut se faire remplacer par un fonctionnaire de police.
+2 Par une délégation écrite, il peut se faire remplacer par un policier (12).
 Art. 54 Mandat d’arrêt et mise en liberté provisoire
 Le Tribunal des mesures de contrainte est compétent pour :
 a) entendre la personne arrêtée provisoirement et décerner le mandat d’arrêt ou ordonner sa mise en liberté (art. 51, al. 3 à 5, DPA);
@@ -510,7 +510,7 @@ c) s’il requiert le dessaisissement de l’administration;
 d) si le mineur touché par un prononcé pénal de l’administration demande à être jugé par un tribunal.
 Art. 58 Perquisition
 1 Le Tribunal des mineurs assiste à la perquisition (art. 49, al. 2, phr. 2, DPA).
-2 Par une délégation écrite, il peut se faire remplacer par un fonctionnaire de police.
+2 Par une délégation écrite, il peut se faire remplacer par un policier (12).
 Art. 59 Mandat d’arrêt et mise en liberté provisoire
 Le juge du Tribunal des mineurs est compétent pour :
 a) entendre la personne arrêtée provisoirement et décerner le mandat d’arrêt ou ordonner sa mise en liberté (art. 51, al. 3 à 5, DPA);
@@ -530,8 +530,8 @@ Art. 61 Suspension et reprise de l’action pénale
 La suspension et la reprise de l’action pénale à l’égard d’une personne poursuivie à l’étranger (art. 20 EIMP) sont ordonnées par :
 a) le Ministère public;
 b) le juge du Tribunal des mineurs lorsque la procédure pénale des mineurs s’applique (art. 3, al. 1, DPMin; art. 1 PPMin).
-Art. 62 Suspension et reprise de l’exécution d’une sanction
 
+Art. 62 Suspension et reprise de l’exécution d’une sanction
 1 La suspension et la reprise de l’exécution d’une sanction à l’égard d’une personne poursuivie à l’étranger (art. 20 EIMP) sont ordonnées par :
 a) le Tribunal d’application des peines et des mesures;
 b) le juge du Tribunal des mineurs lorsque la procédure pénale des mineurs a été appliquée (art. 3, al. 1, DPMin; art. 1 PPMin).
@@ -554,7 +554,7 @@ b) le juge du Tribunal des mineurs lorsque la procédure pénale des mineurs s�
 
 Section 2 Extradition vers l’étranger
 Art. 66 Mesures provisoires
-Le chef de la police, le chef de la police judiciaire, leurs remplaçants et les officiers de police sont compétents pour :
+Le commandant (12) de la police, le chef de la police judiciaire, leurs remplaçants et les commissaires (12) de police sont compétents pour :
 a) ordonner l’arrestation, la fouille, la perquisition et la saisie (art. 44 et 45 EIMP);
 b) aviser l’office fédéral de l’arrestation et de la saisie (art. 46, al. 1, EIMP);
 c) lever l’arrestation et la saisie (art. 46, al. 2, EIMP).
@@ -574,7 +574,8 @@ Le département exécute la décision d’extradition (art. 57, al. 1, EIMP).
 Chapitre III Autres actes d’entraide
 Section 1 Entraide en faveur de la Suisse
 Art. 70 Demandes de police
-Le chef de la police, le chef de la police judiciaire, leurs remplaçants et les officiers de police sont compétents pour présenter les demandes de police (art. 75a EIMP).
+Le commandant (12) de la police, le chef de la police judiciaire, leurs remplaçants et les commissaires (12) de police sont compétents pour présenter les demandes de police (art. 75a
+EIMP).
 Art. 71 Demandes d’entraide judiciaire
 Les demandes d’entraide judiciaire sont présentées par :
 a) le tribunal pendant les débats;
@@ -587,7 +588,8 @@ La transmission spontanée de moyens de preuve et d’informations (art. 67a EIM
 a) le Ministère public;
 b) le juge du Tribunal des mineurs lorsque la procédure pénale des mineurs s’applique (art. 3, al. 1, DPMin; art. 1 PPMin).
 Art. 73 Demandes de police
-Le chef de la police, le chef de la police judiciaire, leurs remplaçants et les officiers de police sont compétents pour donner suite aux demandes de police (art. 75a EIMP).
+Le commandant (12) de la police, le chef de la police judiciaire, leurs remplaçants et les commissaires (12) de police sont compétents pour donner suite aux demandes de police (art.
+75a EIMP).
 Art. 74 Demandes d’entraide judiciaire
 Le Ministère public est notamment compétent pour :
 a) recevoir la demande d’entraide acheminée par l’entremise de l’office fédéral (art. 77, al. 1, EIMP);
@@ -614,6 +616,7 @@ Art. 76 Procédure pénale des majeurs
 Le Ministère public est compétent pour :
 a) conférer avec l’office fédéral sur l’acceptation d’une demande étrangère de poursuivre une infraction (art. 91, al. 1, EIMP);
 b) recevoir de l’office fédéral le dossier de la procédure pénale étrangère (art. 91, al. 2, EIMP).
+
 Art. 77 Procédure pénale des mineurs
 Lorsque la procédure pénale des mineurs s’applique (art. 3, al. 1, DPMin; art. 1 PPMin), le juge du Tribunal des mineurs est compétent pour :
 a) conférer avec l’office fédéral sur l’acceptation d’une demande étrangère de poursuivre une infraction (art. 91, al. 1, EIMP);
@@ -685,22 +688,22 @@ L’effacement du profil d’ADN d’une personne est approuvé (art. 17, al. 1,
 a) le Tribunal des mesures de contrainte;
 b) le juge du Tribunal des mineurs lorsque la procédure pénale des mineurs s’applique (art. 3, al. 1, DPMin; art. 1 PPMin).
 Art. 85(1) Identification de personnes en dehors d’une procédure pénale
-1 Aux fins de l’identification de personnes en dehors d’une procédure pénale, la police est compétente (art. 7, al. 1 en relation avec al. 5, LPADN) pour ordonner :
+1 Aux fins de l’identification de personnes en dehors d’une procédure pénale, la police est compétente (art. 7, al. 1, en relation avec al. 5, LPADN) pour ordonner :
 a) l’établissement d’un profil d’ADN à partir d’échantillons provenant de personnes décédées (art. 6, al. 1, lettre a, LPADN);
 b) le prélèvement non invasif d’échantillons et leur analyse en vue de l’établissement d’un profil d’ADN sur des personnes qui ne peuvent donner d’information sur leur identité
 (art. 6, al. 1, lettre b, LPADN);
 c) l’analyse du matériel biologique des personnes mentionnées aux lettres a et b (art. 6, al. 2, LPADN);
 d) l’analyse du matériel biologique de personnes disparues (art. 6, al. 3, LPADN);
 e) l’établissement du profil d’ADN de parents présumés de la personne à identifier (art. 6, al. 4, LPADN).
-2 Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut par règlement réserver la compétence pour ordonner ces mesures à des fonctionnaires de police
-titulaires d’un grade ou d’une fonction déterminés.
-3 Si la personne visée à l’alinéa 1, lettre b, s’oppose à la mesure, le fonctionnaire de police en réfère par écrit au Ministère public pour décision (art. 7, al. 2 en relation avec al. 5,
-LPADN).
+2 Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut par règlement réserver la compétence pour ordonner ces mesures à des policiers (12) titulaires
+d’un grade ou d’une fonction déterminés.
+3 Si la personne visée à l’alinéa 1, lettre b, s’oppose à la mesure, le policier (12) en réfère par écrit au Ministère public pour décision (art. 7, al. 2 en relation avec al. 5, LPADN).
 4 Le prélèvement invasif d’échantillons et leur analyse en vue de l’établissement d’un profil d’ADN sur des personnes qui ne peuvent donner d’information sur leur identité (art. 6, al. 1,
 lettre b, LPADN) sont ordonnés par le Ministère public (art. 7, al. 3, lettre b, en relation avec al. 5, LPADN).
 5 Les ordonnances rendues par le Ministère public en application du présent article peuvent faire l’objet d’un recours auprès de la chambre pénale de recours de la Cour de justice. Les
 articles 379 à 397 CPP s’appliquent à titre de droit cantonal supplétif.(11)
 Art. 85A(11) Service central
+
 Le Ministère public assume les tâches du service central visé à l’article 12, alinéa 1, phrase 2, de l’ordonnance fédérale sur l’utilisation de profils d’ADN dans les procédures pénales et
 sur l’identification de personnes inconnues ou disparues, du 3 décembre 2004.
 
@@ -750,6 +753,7 @@ a. : 3/ze, 11/5
 n.t. : 2/2, 3/w, 4/1c, 5 (note), 5/1 phr. 1, 5/1d, 5/2 phr. 1, 5/2e, 5/2f, 5/2g, 5/3, 5/5, 19/2, 21/1, 26/3, 30/2, 34/1, 34A, 36 (note), 36/1, 39/2a, 40 (note), 40/1, 40/2, 40/3, 41,
 42/1a, 42/2, 44/1a, 44/1c, 44/1d, 45, 46, 69, 79/4, 80/4, 83/3, 85/5, 88;
 a. : 3/a, 21/2 (d. : 21/3 >> 21/2), 34/2 ( d. : 34/3 >> 34/2), 39/2d, 79/2 phr. 2, 79/3 phr. 2, 80/2 phr. 2, 80/3 phr. 2
+12. n.t. : rectification selon 7C/1, B 2 05 (10A/a, 23, 26/1, 26/3, 53/2, 58/2, 66/phr. 1, 70, 73, 85/2, 85/3)
 
 27.05.2011 27.09.2011
 
@@ -763,3 +767,5 @@ a. : 3/a, 21/2 (d. : 21/3 >> 21/2), 34/2 ( d. : 34/3 >> 34/2), 39/2d, 79/2 phr. 
 09.09.2014 01.05.2016
 04.02.2016 09.04.2016
 23.09.2016 01.01.2017
+
+15.04.2017 15.04.2017
