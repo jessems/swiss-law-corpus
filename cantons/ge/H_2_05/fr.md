@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 2 05"
 title: "Loi sur la navigation dans les eaux genevoises"
 lang: "fr"
-version: "2015-02-04"
-source: "https://www.lexfind.ch/tolv/177457/fr"
+version: "2017-04-15"
+source: "https://www.lexfind.ch/tolv/177458/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31606"
 format: "pdf"
 ---
@@ -154,9 +154,9 @@ Art. 21(2) Mesures de contrôle
 1 Les mesures permettant de contrôler la capacité de conduire des conducteurs de bateaux ou des personnes impliquées dans un accident, notamment les tests préliminaires, l’usage
 de l’éthylomètre, l’analyse du sang et des urines, l’examen médical et le recours à l’avis d’experts, sont ordonnées par :
 a) le Ministère public;
-b) tout fonctionnaire de police.
-2 Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut par règlement réserver la compétence pour ordonner les mesures précitées à des fonctionnaires
-de police titulaires d’un grade ou d’une fonction déterminés.
+b) tout policier (5).
+2 Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut par règlement réserver la compétence pour ordonner les mesures précitées à des policiers (5)
+titulaires d’un grade ou d’une fonction déterminés.
 Art. 22(2) Dispositions applicables
 Les articles 10 à 19 de l’ordonnance sur le contrôle de la circulation routière, du 28 mars 2007, s’appliquent par analogie.
 
@@ -308,14 +308,17 @@ Entrée en vigueur
 27.08.2009
 28.06.2013
 24.01.2014
+15.04.2017
 
 27.01.2007
 01.01.2011
 01.01.2014
 04.02.2015
+15.04.2017
 
 Modifications :
 1. n.t. : 41/1
 2. n.t. : section 2 du chap. IV, 21, 22
 3. n.t. : 11/4 phr. 1, 11/4a, 11/4c
 4. n.t. : 3/1
+5. n.t. : rectification selon 7C/1, B 2 05 (21/1b, 21/2)
