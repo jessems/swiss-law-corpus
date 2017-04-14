@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 07.01"
 title: "Règlement sur les agents de la police municipale"
 lang: "fr"
-version: "2016-10-26"
-source: "https://www.lexfind.ch/tolv/179610/fr"
+version: "2017-04-15"
+source: "https://www.lexfind.ch/tolv/179611/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31839"
 format: "pdf"
 ---
@@ -121,7 +121,10 @@ signes, dénoncent les infractions en application du droit fédéral.
 
 Chapitre V(5) Usage de la force et mesures de contrainte
 Art. 12(7) Usage de la force
-Lorsqu'ils ont dû recourir à la contrainte, les agents de la police municipale en font état dans un rapport adressé à leur supérieur hiérarchique et au chef de la police.
+Lorsqu'ils ont dû recourir à la contrainte, les agents de la police municipale en font état dans un rapport adressé à leur supérieur hiérarchique et au commandant
+
+(12) de la police.
+
 Art. 13(5) Mesures de contrainte
 Les agents de la police municipale ne peuvent ordonner ou exécuter une mesure de contrainte au sens de l'article 10 de la loi sur les agents de la police municipale, les contrôleurs
 municipaux du stationnement et les gardes auxiliaires des communes, du 20 février 2009, que s'ils sont au bénéfice d'une formation adéquate reconnue par le département.
@@ -183,6 +186,7 @@ Entrée en vigueur
 09.12.2015
 15.06.2016
 19.10.2016
+15.04.2017
 
 01.06.2010
 30.08.2011
@@ -195,6 +199,7 @@ Entrée en vigueur
 16.12.2015
 01.07.2016
 26.10.2016
+15.04.2017
 
 Modifications :
 1. n.t. : 14/1; a. : 14/3
@@ -208,3 +213,4 @@ Modifications :
 9. n. : 8/s
 10. n.t. : 5/2
 11. n.t. : 4
+12. n.t. : rectification selon 7C/1, B 2 05 (12)
