@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 49.01"
 title: "Règlement d'exécution de la loi sur la prostitution"
 lang: "fr"
-version: "2016-12-07"
-source: "https://www.lexfind.ch/tolv/179715/fr"
+version: "2017-04-15"
+source: "https://www.lexfind.ch/tolv/179716/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31853"
 format: "pdf"
 ---
@@ -67,8 +67,8 @@ Art. 6 Procédure en cas de cessation d'activité
 1 La personne qui cesse toute activité liée à la prostitution est tenue d'en informer par écrit la brigade de lutte contre la traite des êtres humains et la prostitution illicite. (8)
 2 En fonction de sa demande, la brigade de lutte contre la traite des êtres humains et la prostitution illicite : (8)
 a) procède à l'inscription de sa fin d'activité dans le fichier relatif à la prostitution;
-b) l'invite à adresser une requête au chef de la police, si elle désire en outre que la mention de l'activité visée soit radiée des dossiers de police, conformément à l'article 3B de la
-loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs, du 29 septembre 1977.
+b) l'invite à adresser une requête au commandant (10) de la police, si elle désire en outre que la mention de l'activité visée soit radiée des dossiers de police, conformément à
+l'article 3B de la loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs, du 29 septembre 1977.
 3 La procédure est gratuite.
 
 Chapitre III Prostitution sur le domaine public
@@ -94,8 +94,8 @@ f) la liste des personnes qui exercent la prostitution, avec leur identité comp
 3 La brigade de lutte contre la traite des êtres humains et la prostitution illicite contrôle les pièces produites et procède à une enquête afin de s'assurer que la personne responsable
 d'un salon répond aux conditions prévues à l'article 10, lettres c et e, de la loi. Elle sollicite le préavis du département de l'aménagement du logement et de l'énergie, confirmant que les
 locaux utilisés peuvent être affectés à une activité commerciale ou qu'une dérogation a été accordée. (9)
-4 Si la personne qui a effectué l'annonce remplit toutes les conditions personnelles et si le département de l'aménagement, du logement et de l'énergie délivre le préavis prévu à l'alinéa
 
+4 Si la personne qui a effectué l'annonce remplit toutes les conditions personnelles et si le département de l'aménagement, du logement et de l'énergie délivre le préavis prévu à l'alinéa
 3, la brigade de lutte contre la traite des êtres humains et la prostitution illicite procède à son inscription au registre des personnes responsables d'un salon. (9)
 Art. 10 Communications et informations à l'autorité, aux personnes exerçant la prostitution et à leurs clients (9)
 1 La personne responsable d'un salon est tenue de communiquer immédiatement et par écrit à la brigade de lutte contre la traite des êtres humains et la prostitution illicite tout
@@ -204,6 +204,10 @@ Entrée en vigueur
 02.03.2016
 07.12.2016
 
+15.04.2017
+
+15.04.2017
+
 Modifications :
 1. a. : 9/2e, 12/2e
 2. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1)
@@ -216,3 +220,4 @@ n.t. : 2/2a, 5/1, 5/2
 8. n.t. : 2/2 phr. 1, 4/2, 4/3, 5/1, 5/2 phr. 1, 6/1, 6/2 phr. 1, 9/1, 9/3, 9/4, 10/1, 10/2, 12/1, 12/3, 12/4, 13/1, 13/2, 15/2
 9. n. : 10/4, 13/4, 18;
 n.t. : 9/3, 9/4, 10 (note), 12/3, 12/4, 13 (note)
+10. n.t. : rectification selon 7C/1, B 2 05 (6/2b)
