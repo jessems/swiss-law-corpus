@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 30"
 title: "Loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles)"
 lang: "fr"
-version: "2016-11-19"
-source: "https://www.lexfind.ch/tolv/174639/fr"
+version: "2017-04-15"
+source: "https://www.lexfind.ch/tolv/174640/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31348"
 format: "pdf"
 ---
@@ -554,7 +554,7 @@ Art. 45 Amende administrative
 ayant enfreint les prescriptions de la loi ou de ses dispositions d’exécution.
 
 2 L’amende peut être portée à 100 000 F en cas d’organisation dans un dessein de lucre, sans autorisation, d’un service de transport de personnes au sens de la présente loi.
-3 L’amende peut être infligée par un officier de police lorsqu’elle n’excède pas 200 F.
+3 L’amende peut être infligée par un commissaire (11) de police lorsqu’elle n’excède pas 200 F.
 4 Lorsqu’une infraction a été commise dans la gestion d’une personne morale ou d’une entreprise en raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou
 auraient dû agir en son nom. La personne morale ou le propriétaire de l’entreprise individuelle répond solidairement des amendes. Les sanctions sont applicables directement aux
 sociétés et entreprises précitées lorsqu’il n’apparaît pas de prime abord quelles sont les personnes responsables de l’infraction.
@@ -711,6 +711,7 @@ Entrée en vigueur
 04.10.2013
 15.02.2014
 23.09.2016
+15.04.2017
 
 30.05.2006
 27.01.2007
@@ -721,6 +722,7 @@ Entrée en vigueur
 30.11.2013
 15.02.2014
 19.11.2016
+15.04.2017
 
 Modifications :
 1. n.t. : 23/6, 46/2 phr. 2, 47/5;
@@ -734,3 +736,4 @@ a. : 22/8 (Arrêt TF 2P.83/2006)
 8. n. : 4/1e
 9. n.t. : rectification selon 7C/1, B 2 05 (2/2, 48/1)
 10. n.t. : 1/3
+11. n.t. : rectification selon 7C/1, B 2 05 (45/3)
