@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 lang: "fr"
-version: "2017-01-28"
-source: "https://www.lexfind.ch/tolv/175914/fr"
+version: "2017-04-15"
+source: "https://www.lexfind.ch/tolv/175915/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31463"
 format: "pdf"
 ---
@@ -302,8 +302,8 @@ Art. 34 Signalement d’un mineur en danger dans son développement
 auxiliaire, a connaissance d’une situation d’un mineur dont le développement est menacé, doit la signaler au service de protection des mineurs. Les obligations relatives à la levée du
 secret professionnel par l’instance compétente demeurent réservées.
 3 Sont notamment astreints à l’obligation de faire un signalement auprès du service de protection des mineurs, les membres des autorités scolaires et ecclésiastiques, les
-professionnels de la santé, les enseignants, les intervenants dans le domaine du sport et des activités de loisirs, les employés des communes, les fonctionnaires de police, les
-travailleurs sociaux, les éducateurs, les psychologues actifs en milieu scolaire et éducatif, les psychomotriciens et les logopédistes.
+professionnels de la santé, les enseignants, les intervenants dans le domaine du sport et des activités de loisirs, les employés des communes, les policiers(9), les travailleurs sociaux,
+les éducateurs, les psychologues actifs en milieu scolaire et éducatif, les psychomotriciens et les logopédistes.
 4 Les personnes astreintes à l’obligation de signaler une situation de mineur sont réputées avoir satisfait à cette obligation par le signalement au service de protection des mineurs.
 5 Le signalement au service de protection des mineurs comprend le nom, le prénom et l’adresse du signalant. Les personnes astreintes à l’obligation de faire un signalement au sens
 des alinéas 2 et 3 l'adressent par voie écrite ou électronique.
@@ -621,8 +621,8 @@ Chapitre II Scellés
 Section 1 Apposition
 Art. 94 Autorités compétentes
 1 L'apposition des scellés est ordonnée par le juge de paix.
-2 En cas d'urgence, elle peut être ordonnée par un officier de police. Dans ce cas, l'officier de police doit transmettre immédiatement au juge de paix le procès-verbal de l'opération avec
-les pièces annexées.
+2 En cas d'urgence, elle peut être ordonnée par un commissaire (9) de police. Dans ce cas, le commissaire (9) de police doit transmettre immédiatement au juge de paix le procès-verbal
+de l'opération avec les pièces annexées.
 3 L'exécution peut être confiée à la police.
 Art. 95 Qualité pour agir
 1 L'apposition des scellés peut être requise :
@@ -1457,3 +1457,5 @@ n.t. : 3/3, 5/1b, 5/1g, 5/1h, 5/3e, 5/3f, 5/3h, 5/3m, 37/2, 40/1, 52/1, 59, chap
 a. : 5/1e, 5/2i, 5/3i, 55
 8. n. : 22/5
 24.11.2016 28.01.2017
+9. n.t. : rectification selon 7C/1, B 2 05 (34/3, 94/2)
+15.04.2017 15.04.2017
