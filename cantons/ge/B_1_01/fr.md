@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2017-01-28"
-source: "https://www.lexfind.ch/tolv/174701/fr"
+version: "2017-04-15"
+source: "https://www.lexfind.ch/tolv/174702/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -1644,12 +1644,13 @@ Rétention à l’aéroport
 procédure d’asile.
 Postes et autres locaux de police
 
-7 La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le chef de la police ou, à défaut, l’officier
-de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de liberté.(80)
-8 Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du chef de la police, du directeur ou du responsable d’un établissement ou encore de la
-direction du service de l’application des peines et mesures.
-9 Le procès-verbal est tenu par un membre de la délégation.
+7 La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le commandant (123) de la police ou, à
+défaut, le commissaire(123) de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de
+liberté.(80)
+8 Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du commandant (123) de la police, du directeur ou du responsable d’un établissement ou
+encore de la direction du service de l’application des peines et mesures.
 
+9 Le procès-verbal est tenu par un membre de la délégation.
 Art. 228B(34) Experts
 1 Lors de ses visites, la commission ou sa délégation peut se faire assister par des experts pris en dehors du Grand Conseil.
 2 Les experts sont tenus au secret de fonction.
@@ -1730,8 +1731,8 @@ Art. 230F (37) Fonctionnement
 Conseil.
 2 Les autorités cantonales et communales ainsi que les établissements et corporations de droit public cantonal sont tenus de lui prêter l’assistance juridique et administrative dont elle a
 besoin.
-3 Le personnel et les assistants d’une commission d’enquête parlementaire sont soumis au secret de fonction sur tous les faits portés à la connaissance de la commission, de même
 
+3 Le personnel et les assistants d’une commission d’enquête parlementaire sont soumis au secret de fonction sur tous les faits portés à la connaissance de la commission, de même
 que les membres des autorités concernées et leurs agents ainsi que les personnes dont l’aide ou l’audition sont sollicitées par la commission. Ils le restent après la dissolution de la
 commission.
 4 Tant que la commission d’enquête parlementaire n’a pas rendu son rapport final au Grand Conseil, seul son président est en droit de donner des informations sur l’accomplissement
@@ -2030,10 +2031,12 @@ n.t. : 145 (note)
 117. n.t. : 26/2 phr. 1; a. : 26/2b
 118. n.t. : 3 phr. 1
 119. n.t. : 97/6
-120. n. : (d. : 45/2-3 >> 45/3-4) 45/2; n.t. : 45/1
+120. n. : (d. : 45/2-3 >> 45/3-4) 45/2;
+n.t. : 45/1
 121. n.t. : rectification selon 7C/1, B 2 05 (58/2)
 122. n. : (d. : 107A/2-4 >> 107A/3-5) 107A/2;
 n.t. : 107A/3
+123. n.t. : rectification selon 7C/1, B 2 05 (228A/7, 228A/8)
 
 14.06.2007 28.08.2007
 
@@ -2095,3 +2098,4 @@ n.t. : 107A/3
 03.11.2016 14.01.2017
 20.11.2016 20.11.2016
 25.11.2016 28.01.2017
+15.04.2017 15.04.2017
