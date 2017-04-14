@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.10"
 title: "Règlement sur la protection contre le bruit et les vibrations"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/174200/fr"
+version: "2017-04-15"
+source: "https://www.lexfind.ch/tolv/174202/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31308"
 format: "pdf"
 ---
@@ -86,7 +86,7 @@ b) la direction générale du génie civil (17);
 c) l'office de l’urbanisme; (10)
 d) l'office des autorisations de construire; (18)
 e) l’office du patrimoine et des sites (18);
-f) la direction générale des transports (17);(18)
+f) la direction générale des transports; (18)
 g) les Transports publics genevois; (18)
 h) la police routière; (21)
 i) la Ville de Genève. (18)
@@ -123,7 +123,7 @@ Art. 9 Attribution des degrés de sensibilité au bruit
 1 Lors de l'élaboration des plans d'affectation du sol attribuant des degrés de sensibilité au bruit, selon les modalités prévues par l'article 15 de la loi cantonale, il est tenu compte du
 préavis du service spécialisé(12).
 2 La détermination des degrés de sensibilité au bruit cas par cas, au sens de l’article 44, alinéa 3, OPB, s’effectue par la décision de l’autorité compétente en matière d’autorisations de
-construire, sur préavis du service spécialisé(12).(1)
+construire, sur préavis du service spécialisé(12).
 3 L'article 2, alinéa 1, du règlement instituant une commission cantonale de protection contre le bruit, du 20 août 2002, est réservé. (1)
 
 Chapitre IV Bâtiments et installations fixes
@@ -185,15 +185,15 @@ Art. 16 Protection contre le bruit des machines mobiles
 chantiers.(18)
 2 Le service spécialisé (12) est l'autorité compétente pour l'exécution de l'OPB (12) lorsqu'il s'agit de nuisances sonores et de vibrations produites par d'autres machines mobiles. Il
 octroie notamment les dérogations exceptionnelles en matière d'utilisation des souffleuses à feuilles selon le règlement concernant la tranquillité publique(11), du 8 août 1956.
-3 Le service cantonal des véhicules ainsi que la gendarmerie prennent les mesures découlant de la limitation du bruit excessif des véhicules à moteur qui a une origine technique ou qui
-relève du comportement inapproprié du conducteur.(16)
+3 Le service cantonal des véhicules ainsi que les services de gendarmerie (22) prennent les mesures découlant de la limitation du bruit excessif des véhicules à moteur qui a une origine
+technique ou qui relève du comportement inapproprié du conducteur.(16)
 
 Chapitre VI Nuisances sonores liées à des manifestations
 Art. 17 Protection du public contre le bruit lors de manifestations sportives ou de loisirs en plein air (12)
 1 Le département de la sécurité et de l’économie (17) est l'autorité compétente pour l'exécution de l'ordonnance son et laser, lors de manifestations sportives et de loisirs en plein air.
 2 En cas de nécessité, il requiert le préavis du service spécialisé (12).
-3 Les contrôles d'exposition du public aux nuisances sonores, lors de manifestations en plein air, sont effectués par la gendarmerie. Celle-ci peut faire appel au service spécialisé (12)
-afin que celui-ci procède à des contrôles ou des expertises.
+3 Les contrôles d'exposition du public aux nuisances sonores, lors de manifestations en plein air, sont effectués par les services de gendarmerie (22). Ceux-ci peuvent faire appel au
+service spécialisé(12) afin que celui-ci procède à des contrôles ou des expertises.
 
 Chapitre VII Mesures, sanctions, émoluments et voies de recours
 Art. 18 Mesures administratives
@@ -289,10 +289,12 @@ vigueur
 17.12.2014
 28.10.2015
 15.06.2016
+15.04.2017
 
 01.01.2015
 01.01.2016
 01.07.2016
+15.04.2017
 
 Modifications :
 1. n. : 7/3g, (d. : 9/2 >> 9/3) 9/2; n.t. : 4/1g
@@ -328,3 +330,4 @@ n.t. : 7/3b, 10/1, 12/1, 13, 16/1
 19. n.t. : 7/3
 20. n.t. : 5°cons., 3/2, 15A/1
 21. n.t. : 6/3h, 7/3e, 15A/3
+22. n.t. : rectification selon 7C/1, B 2 05 (16/3, 17/3)
