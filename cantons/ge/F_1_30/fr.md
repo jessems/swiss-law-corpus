@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 30"
 title: "Loi sur les violences domestiques"
 lang: "fr"
-version: "2016-03-12"
-source: "https://www.lexfind.ch/tolv/178603/fr"
+version: "2017-04-15"
+source: "https://www.lexfind.ch/tolv/178604/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31721"
 format: "pdf"
 ---
@@ -70,8 +70,8 @@ b) contacter ou approcher une ou plusieurs personnes.
 Art. 9 (3) Procédure
 1 La police entend l’auteur présumé et les personnes directement concernées par les violences et les informe qu’une mesure d’éloignement est envisagée. Elle leur donne l’occasion de
 s’exprimer à ce sujet.
-2 La mesure d’éloignement est prononcée par un officier de police et notifiée séance tenante. Un formulaire d’opposition est remis à la personne éloignée au moment de la notification.
-L’opposition peut être formulée directement auprès de l’officier de police, qui la transmet sans délai à l’autorité compétente.
+2 La mesure d’éloignement est prononcée par un commissaire (10) de police et notifiée séance tenante. Un formulaire d’opposition est remis à la personne éloignée au moment de la
+notification. L’opposition peut être formulée directement auprès du commissaire(10) de police, qui la transmet sans délai à l’autorité compétente.
 3 Une liste de lieux d'hébergement est remise à la personne éloignée.
 4 Accompagnée d'un policier, la personne éloignée peut emporter les objets dont elle a besoin. Si elle est éloignée d’un lieu dont elle dispose des moyens d’accès, elle est tenue de les
 remettre à la police.
@@ -129,6 +129,7 @@ Entrée en vigueur
 11.10.2012
 15.05.2014
 18.12.2015
+15.04.2017
 
 31.08.2010
 01.01.2011
@@ -136,6 +137,7 @@ Entrée en vigueur
 01.01.2013
 15.05.2014
 12.03.2016
+15.04.2017
 
 Modifications :
 1. n.t. : 8/9, 8/11
@@ -148,3 +150,4 @@ n.t. : 8, 9, 10
 7. n.t. : 9/5
 8. n.t. : rectification selon 7C/1, B 2 05 (6/2)
 9. n.t. : 6
+10. n.t. : rectification selon 7C/1, B 2 05 (9/2)
