@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 25.01"
 title: "Règlement d’application de la loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 lang: "fr"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/175083/fr"
+version: "2017-04-15"
+source: "https://www.lexfind.ch/tolv/175084/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31383"
 format: "pdf"
 ---
@@ -53,12 +53,13 @@ g) les membres du personnel de la police et des établissements pénitentiaires;
 h) les membres du personnel de l’Etat et des institutions publiques qui doivent être assermentés;
 i) les membres du personnel du pouvoir judiciaire.
 Art. 5 Fonctionnaires autorisés
-Chaque département indique par écrit au chef de la police le nom et les prénoms des fonctionnaires autorisés à demander des renseignements conformément à l’article 5 de la loi.
+Chaque département indique par écrit au commandant (12) de la police le nom et les prénoms des fonctionnaires autorisés à demander des renseignements conformément à l’article 5
+de la loi.
 
 Chapitre II Emolument
 Art. 6 (2) Emolument
 Pour toute demande de délivrance d’un certificat de bonne vie et mœurs ou de l’attestation prévue à l’article 14 de la loi, un émolument, frais et recherches compris, est perçu
-conformément au règlement sur les émoluments et frais des services de police, du 15 décembre 1982.
+conformément au règlement sur les émoluments et frais des services de police, du 24 août 2016(12).
 
 Chapitre III Dispositions finales et transitoires
 Art. 7 Clause abrogatoire
@@ -108,8 +109,10 @@ de bonne vie et mœurs
 12.11.2014
 
 28.01.2015
+15.04.2017
 
 01.03.2015
+15.04.2017
 
 Modifications :
 1. n.t. : 6/1
@@ -125,3 +128,4 @@ Modifications :
 10. n.t. : Remplacement de « service des dossiers » par « service de police compétent en matière de renseignements » : 1, 2, 3;
 n.t. : 4
 11. n.t. : 1
+12. n.t. : rectification selon 7C/1, B 2 05 (5, 6)
