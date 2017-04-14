@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20170301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20170301-fr-pdf-a.pdf"
+version: "2017-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20170415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20170415-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er mars 2017)
+du 26 octobre 2011 (Etat le 15 avril 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -8841,8 +8841,9 @@ Contingent tarifaire
 
 Mise à jour selon le ch. I des O du 23 mai 2012 (RO 2012 3437), du 20 mai 2015
 (RO 2015 1759), le ch. II de l’O du 26 oct. 2016 (RO 2016 4083), le ch. I al. 1 de l’O du
-9 déc. 2016 (RO 2016 4947), le ch. I des O de l’OFAG du 12 déc. 2016 (RO 2016 4951)
-et du 13 fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 639).
+9 déc. 2016 (RO 2016 4947), les ch. I des O de l’OFAG du 12 déc. 2016 (RO 2016 4951),
+du 13 fév. 2017 (RO 2017 639) et du 27 mars 2017, en vigueur depuis le 15 avril 2017
+(RO 2017 2245).
 Applicable à partir du 1er juil. 2012.
 
 63
@@ -9188,8 +9189,11 @@ Désignation de la marchandise
 Pommes de terre de table
 Augmentation temporaire du contingent tarifaire partiel
 pour 2017: du 1er janvier au 30 juin
+Augmentation temporaire du contingent tarifaire partiel
+pour 2017: dès le 15 avril et jusqu’au 30 juin
 Produits à base de pommes de terre
 
+14.3.2
 14.4
 
 Contingent
@@ -9201,6 +9205,7 @@ tarifaire
 
 6500
 15 000
+8000
 4000
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
@@ -9259,10 +9264,6 @@ Pommes, poires et coings, frais
 Abricots, cerises, prunes et prunelles (y compris quetsches),
 frais
 
-19
-
-Autres fruits, frais
-
 Contingent tarifaire
 (en tonnes)
 [1]
@@ -9271,23 +9272,28 @@ Contingent tarifaire
 [2]
 16 340
 [2]
-13 360
-[2] [3]
 
 67
 
 916.01
 
+Production agricole
+
 Numéro du
 contingent tarifaire
 
-Production agricole
-
 Désignation de la marchandise
+
+19
+
+Autres fruits, frais
 
 Contingent tarifaire
 (en tonnes)
 [1]
+
+13 360
+[2] [3]
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
 L’importation à partir de zones franches conformément au règlement du
