@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers"
 lang: "fr"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/175957/fr"
+version: "2017-04-15"
+source: "https://www.lexfind.ch/tolv/175958/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31466"
 format: "pdf"
 ---
@@ -31,7 +31,7 @@ a) le personnel du pouvoir judiciaire;
 b) le personnel des établissements publics médicaux;
 c) les fonctions qui relèvent de la loi sur l’instruction publique, du 17 septembre 2015, de la loi sur l’université, du 13 juin 2008, et de la loi sur la Haute école spécialisée de
 Suisse occidentale – Genève, du 29 août 2013; (46)
-d) les fonctionnaires de police, sous réserve des dispositions particulières de la loi sur la police, du 9 septembre 2014; (43)
+d) le personnel de la police (49), sous réserve des dispositions particulières de la loi sur la police, du 9 septembre 2014; (43)
 e) le personnel pénitentiaire des établissements pénitentiaires, sous réserve des dispositions particulières de la loi sur l’organisation des établissements et le statut du personnel
 pénitentiaires, du 3 novembre 2016.(48)
 2 Sont également soumis à une réglementation spéciale édictée par le Conseil d'Etat les salaires des auxiliaires, des stagiaires et des apprentis.
@@ -1150,17 +1150,20 @@ a. : 17/4, 19
 47. n.t. : 2/4, 12
 a. abrogation de la loi 11721 (ad 2/4, 12)
 48. n.t. : 1/1e
+49. n.t. : rectification selon 7C/1, B 2 05 (1/1d)
 
 29.01.2015
 17.09.2015
 17.12.2015
 26.02.2016
 03.11.2016
+15.04.2017
 
 28.03.2015
 01.01.2016
 01.01.2016
 23.04.2016
 01.03.2017
+15.04.2017
 
 Modifications et commentaire :
