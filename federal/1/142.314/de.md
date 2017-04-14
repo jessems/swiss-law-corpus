@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Asylverordnung 3 vom 11. August 1999 über die Bearbeitung von Personendaten (Asylverordnung 3, AsylV 3)"
 short: "AsylV 3"
 lang: "de"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20170301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20170301-de-pdf-a.pdf"
+version: "2017-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20170415/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20170415-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 3
 142.314
 
 (Asylverordnung 3, AsylV 3)
-vom 11. August 1999 (Stand am 1. März 2017)
+vom 11. August 1999 (Stand am 15. April 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 119 des Asylgesetzes vom 26. Juni 19981 (AsylG),
@@ -41,29 +41,15 @@ a.
 
 Zentrales Migrationsinformationssystem (ZEMIS) nach der ZEMIS-Verordnung vom 12. April 20066;
 
-b.
-
-Datenbank Artis;
-
+b.7 Datenbank Kompass;
 c.
 
 Geschäftsverwaltung Darlehen;
 
-d.
-
-Gerichtsdokumentation Türkei;
-
+d.8 …
 e.
 
 Datenbank Finanzierung Asyl (Finasi);
-
-f.
-
-Datenbank Medizinalfälle;
-
-g.
-
-Datenbank individuelle Rückkehrhilfe;
 
 AS 1999 2351
 1
@@ -82,6 +68,12 @@ Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 6
 SR 142.513
+7
+Fassung gemäss Ziff. I der V vom 22. März 2017, in Kraft seit 15. April 2017
+(AS 2017 2175).
+8
+Aufgehoben durch Ziff. I der V vom 22. März 2017, mit Wirkung seit 15. April 2017
+(AS 2017 2175).
 
 1
 
@@ -89,23 +81,28 @@ SR 142.513
 
 Migration
 
-h.7 …
+f.
+
+Datenbank Medizinalfälle;
+
+g.
+
+Datenbank individuelle Rückkehrhilfe;
+
+h.9 …
 i.
 
 Informationssystem der Empfangs- und Verfahrenszentren und der Unterkünfte an den Flughäfen (MIDES);
 
-j.8
+j.10 Informationssystem AURORA nach Artikel 12 der Verordnung vom 11. August 199911 über den Vollzug der Weg- und Ausweisung sowie der Landesverweisung von ausländischen Personen;
+k.12 Datenbank Dolmetscher Pool (DOPO).
+Art. 1b13
 
-Informationssystem AURORA nach Artikel 12 der Verordnung vom 11. August 19999 über den Vollzug der Weg- und Ausweisung sowie der Landesverweisung von ausländischen Personen;
+Datenbank Kompass14
 
-k.10 Datenbank Dolmetscher Pool (DOPO).
-Art. 1b11
+1 In der Datenbank Kompass werden Dokumente mit Informationen über die Her-
 
-Datenbank Artis
-
-1 In der Datenbank Artis werden Dokumente mit Informationen über die Herkunfts-
-
-länder der Asylsuchenden erfasst.
+kunftsländer der Asylsuchenden erfasst.15
 2 Es werden keine besonders schützenswerten Personendaten und Persönlichkeits-
 
 profile gespeichert. Enthält ein nicht aus öffentlicher Quelle stammendes Dokument
@@ -113,10 +110,21 @@ Personennamen, so werden diese vor dem Einlesen in das System anonymisiert.
 3 Zugriff auf die Daten haben alle Mitarbeiterinnen und Mitarbeiter des SEM und
 
 des Bundesverwaltungsgerichts.
-4 Das
+4 Das SEM kann die in Kompass gespeicherten Informationen folgenden Behörden
 
-SEM kann die in Artis gespeicherten Informationen folgenden Behörden
-mittels Abrufverfahren zugänglich machen:
+mittels Abrufverfahren zugänglich machen:16
+
+9
+10
+11
+12
+13
+14
+15
+16
+
+2
+
 a.
 
 den kantonalen Ausländerbehörden;
@@ -130,7 +138,26 @@ c.
 
 Partnerbehörden ausländischer Staaten sowie internationalen Organisationen, mit denen die Schweiz einen institutionalisierten Austausch von Länderinformationen pflegt.
 
-Art. 1c12
+Aufgehoben durch Ziff. I der V vom 18. Sept. 2015, mit Wirkung seit 15. Okt. 2015
+(AS 2015 3729).
+Fassung gemäss Ziff. I 6 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+SR 142.281
+Eingefügt durch Ziff. I der V vom 9. Mai 2012, in Kraft seit 13. Juni 2012
+(AS 2012 2903).
+Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
+12. Dez. 2008 (AS 2008 5421).
+Fassung gemäss Ziff. I der V vom 22. März 2017, in Kraft seit 15. April 2017
+(AS 2017 2175).
+Fassung gemäss Ziff. I der V vom 22. März 2017, in Kraft seit 15. April 2017
+(AS 2017 2175).
+Fassung gemäss Ziff. I der V vom 22. März 2017, in Kraft seit 15. April 2017
+(AS 2017 2175).
+
+Asylverordnung 3
+
+Art. 1c17
+
+142.314
 
 Geschäftsverwaltung Darlehen
 
@@ -142,61 +169,27 @@ gewährten Darlehen verwaltet.
 2 Zugriff auf die Daten haben die Mitarbeiterinnen und Mitarbeiter des SEM, die mit
 
 der Darlehensverwaltung befasst sind.
-
-7
-8
-9
-10
-11
-12
-
-2
-
-Aufgehoben durch Ziff. I der V vom 18. Sept. 2015, mit Wirkung seit 15. Okt. 2015
-(AS 2015 3729).
-Fassung gemäss Ziff. I 6 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-SR 142.281
-Eingefügt durch Ziff. I der V vom 9. Mai 2012, in Kraft seit 13. Juni 2012
-(AS 2012 2903).
-Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
-12. Dez. 2008 (AS 2008 5421).
-Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
-12. Dez. 2008 (AS 2008 5421).
-
-Asylverordnung 3
-
-Art. 1d13
-
-142.314
-
-Gerichtsdokumentation Türkei
-
-1 Die Gerichtsdokumentation Türkei ist eine Referenzdatenbank zu den von Asyl-
-
-suchenden eingereichten und als echt befundenen türkischen Gerichtsdokumenten.
-2 Zugriff auf die Daten haben die Mitarbeiterinnen und Mitarbeiter des SEM, die auf
-
-die Analyse von Gerichtsdokumenten spezialisiert sind.
-Art. 1e14
+Art. 1d18
+Art. 1e19
 
 Datenbank Finanzierung Asyl (Finasi)
 
 1 In der Datenbank Finasi werden die Daten erfasst, die zur Auszahlung der Pau-
 
 schalen nach den Artikeln 20, 22, 24, 26, 28 und 31 der Asylverordnung 2 vom
-11. August 199915 (AsylV 2) und Artikel 18 der Verordnung vom 24. Oktober
-200716 über die Integration von Ausländerinnen und Ausländern (VIntA) benötigt
+11. August 199920 (AsylV 2) und Artikel 18 der Verordnung vom 24. Oktober
+200721 über die Integration von Ausländerinnen und Ausländern (VIntA) benötigt
 werden.
 2 Sie enthält folgende Personendaten von Asylsuchenden, vorläufig Aufgenomme-
 
-nen, Flüchtlingen und Staatenlosen: Name, Vorname, Geburtsdatum, Staatsangehörigkeit, Erwerbstätigkeit, Personennummer, AHV-Versichertennummer und BFSNummer ihrer Wohnsitzgemeinde.17
+nen, Flüchtlingen und Staatenlosen: Name, Vorname, Geburtsdatum, Staatsangehörigkeit, Erwerbstätigkeit, Personennummer, AHV-Versichertennummer und BFSNummer ihrer Wohnsitzgemeinde.22
 3 Die Daten werden zu Kontrollzwecken drei Jahre in Finasi gespeichert. Danach
 
 werden die vom Bundesarchiv als nicht archivwürdig bezeichneten Daten gelöscht.
 4 Zugriff auf die Daten haben die Mitarbeiterinnen und Mitarbeiter des SEM, die mit
 
 der Auszahlung der Pauschalen befasst sind.
-Art. 1f18
+Art. 1f23
 
 Datenbank Medizinalfälle
 
@@ -206,24 +199,21 @@ fällen gesammelt. Dadurch soll ein einheitlicher Umgang mit Medizinalfällen er
 2 Zugriff auf die Daten haben die Mitarbeiterinnen und Mitarbeiter des SEM, die mit
 
 Medizinalfällen befasst sind.
-Art. 1g19
 
-Datenbank individuelle Rückkehrhilfe
-
-1 In der Datenbank individuelle Rückkehrhilfe werden die Abrechnungen der an
-
-Asylsuchende ausbezahlten individuellen Rückkehrhilfe erfasst.
-
-13
-14
-15
-16
 17
 18
+
 19
+20
+21
+22
+23
 
 Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
 12. Dez. 2008 (AS 2008 5421).
+Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin)
+(AS 2008 5421). Aufgehoben durch Ziff. I der V vom 22. März 2017, mit Wirkung seit
+15. April 2017 (AS 2017 2175).
 Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
 12. Dez. 2008 (AS 2008 5421).
 SR 142.312
@@ -232,20 +222,24 @@ Fassung gemäss Ziff. III der V vom 7. Dez. 2012, in Kraft seit 1. April 2013
 (AS 2012 6951).
 Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
 12. Dez. 2008 (AS 2008 5421).
-Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
-12. Dez. 2008 (AS 2008 5421).
 
 3
 
 142.314
+Art. 1g24
 
 Migration
 
+Datenbank individuelle Rückkehrhilfe
+
+1 In der Datenbank individuelle Rückkehrhilfe werden die Abrechnungen der an
+
+Asylsuchende ausbezahlten individuellen Rückkehrhilfe erfasst.
 2 Zugriff auf die Daten haben die Mitarbeiterinnen und Mitarbeiter des SEM, die mit
 
 der Kontrolle und der Auswertung der individuellen Rückkehrhilfe befasst sind.
-Art. 1h20
-Art. 1i21
+Art. 1h25
+Art. 1i26
 
 Informationssystem MIDES
 (Art. 99a Abs. 3, 99b, 99c und 99d Abs. 1 AsylG)
@@ -260,13 +254,23 @@ und der Umfang des Zugriffs sowie die Berechtigung zur Datenbearbeitung festgele
 
 und technischen Massnahmen gegen unbefugtes Bearbeiten der Daten fest und regelt
 die automatische Protokollierung der Datenbearbeitung und die Datensicherheit.
-Art. 1j22
+Art. 1j27
 
 Datenbank DOPO
 
 1 In der Datenbank DOPO werden von Personen, die für die Planung und Durchfüh-
 
 rung der Anhörung erforderlich sind, die folgenden Daten gespeichert:
+
+24
+25
+
+26
+27
+28
+
+4
+
 a.
 
 Personalien;
@@ -283,23 +287,9 @@ für die Entlöhnung der folgenden Personen relevante Daten:
 3. Herkunftsspezialistin oder Herkunftsspezialist,
 4. Expertin oder Experte LINGUA,
 5. Interviewerin oder Interviewer LINGUA,
-6.23 Bewerterin oder Bewerter von Dolmetschleistungen.
-
-2 Zugriff auf diese Daten haben diejenigen Mitarbeiterinnen und Mitarbeiter des
-
-SEM, die mit der Planung und Durchführung der Anhörungen sowie der Entlöhnung
-nach Absatz 1 Buchstabe c befasst sind.
-3 Die folgenden Personen haben ausschliesslich Zugriff auf ihre eigenen Einsatz-
-
-pläne:
-20
-
-21
-22
-23
-
-4
-
+6.28 Bewerterin oder Bewerter von Dolmetschleistungen,
+Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
+12. Dez. 2008 (AS 2008 5421).
 Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin)
 (AS 2008 5421). Aufgehoben durch Ziff. I der V vom 18. Sept. 2015, mit Wirkung seit
 15. Okt. 2015 (AS 2015 3729).
@@ -312,6 +302,16 @@ Eingefügt durch Ziff. I der V vom 18. Sept. 2015, in Kraft seit 15. Okt. 2015
 
 Asylverordnung 3
 
+142.314
+
+7.29 Befragerin oder Befrager im Anhörungspool.
+2 Zugriff auf diese Daten haben diejenigen Mitarbeiterinnen und Mitarbeiter des
+
+SEM, die mit der Planung und Durchführung der Anhörungen sowie der Entlöhnung
+nach Absatz 1 Buchstabe c befasst sind.
+3 Die folgenden Personen haben ausschliesslich Zugriff auf ihre eigenen Einsatz-
+
+pläne:
 a.
 
 Dolmetscherin oder Dolmetscher;
@@ -332,9 +332,9 @@ e.
 
 Interviewerin oder Interviewer LINGUA;
 
-142.314
-
-f.24 Bewerterin oder Bewerter von Dolmetschleistungen.
+f.30 Bewerterin oder Bewerter von Dolmetschleistungen;
+g.31 Befragerin oder Befrager im Anhörungspool;
+h.32 Rechtsvertreterin oder Rechtsvertreter.
 4 Die Datenbank DOPO weist die folgenden Schnittstellen auf:
 
 a.
@@ -348,7 +348,7 @@ b.
 zum Personalinformationssystem BV PLUS, um die für die Entlöhnung nach
 Absatz 1 Buchstabe c relevanten Daten zu übernehmen.
 
-Art. 225
+Art. 233
 
 Verbot der Datenbekanntgabe
 (Art. 97 Abs. 1 und 2 AsylG)
@@ -358,7 +358,30 @@ Heimat- oder Herkunftsstaat bekannt zu geben beabsichtigen, haben sich vorgängi
 beim SEM zu vergewissern, dass in erster Instanz das Asylgesuch abgelehnt oder ein
 Nichteintretensentscheid verfügt wurde oder dass durch die Bekanntgabe weder die
 betroffene Person noch deren Angehörige gefährdet werden.
+
+29
+30
+31
+32
+33
+
+Eingefügt durch Ziff. I der V vom 22. März 2017, in Kraft seit 15. April 2017
+(AS 2017 2175).
+Eingefügt durch Ziff. I der V vom 18. Sept. 2015, in Kraft seit 15. Okt. 2015
+(AS 2015 3729).
+Eingefügt durch Ziff. I der V vom 22. März 2017, in Kraft seit 15. April 2017
+(AS 2017 2175).
+Eingefügt durch Ziff. I der V vom 22. März 2017, in Kraft seit 15. April 2017
+(AS 2017 2175).
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5611).
+
+5
+
+142.314
 Art. 3
+
+Migration
 
 Datenbekanntgabe zwecks Beschaffung von Reisepapieren
 (Art. 97 Abs. 3 Bst. b)
@@ -366,34 +389,16 @@ Datenbekanntgabe zwecks Beschaffung von Reisepapieren
 Ist es für den Vollzug einer Wegweisung notwendig, dem Heimat- oder Herkunftsstaat die Fingerabdrücke der betroffenen Person weiterzugeben, so darf aus dieser
 Weitergabe nicht erkenntlich sein, dass die betroffene Person in der Schweiz ein
 Asylgesuch eingereicht hat.
-Art. 426
+Art. 434
 
 Zusammenarbeit mit Strafverfolgungsbehörden
 (Art. 98a AsylG)
 
 Das SEM übermittelt den zuständigen Strafverfolgungsbehörden Informationen und
 Beweismittel, wenn ernsthafte Gründe für den Verdacht auf ein Verbrechen nach
-Artikel 1 Abschnitt F Buchstaben a und c des Abkommens vom 28. Juli 195127 über
+Artikel 1 Abschnitt F Buchstaben a und c des Abkommens vom 28. Juli 195135 über
 die Rechtsstellung der Flüchtlinge bestehen.
-24
-25
-26
-27
-
-Eingefügt durch Ziff. I der V vom 18. Sept. 2015, in Kraft seit 15. Okt. 2015
-(AS 2015 3729).
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5611).
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5611).
-SR 0.142.30
-
-5
-
-142.314
-Art. 528
-
-Migration
+Art. 536
 
 Biometrische Daten
 (Art. 98b AsylG)
@@ -411,12 +416,12 @@ Fotos.
 
 2 Der Zugriff auf die Daten nach Absatz 1 ist in Anhang 1 der Verordnung vom
 
-12. April 200629 über das Zentrale Migrationsinformationssystem (ZEMIS-Verordnung) geregelt. Die biometrischen Daten sind im AFIS-System gespeichert. Dieses
+12. April 200637 über das Zentrale Migrationsinformationssystem (ZEMIS-Verordnung) geregelt. Die biometrischen Daten sind im AFIS-System gespeichert. Dieses
 enthält keine Angaben zur Person der Betroffenen.
-Art. 630
+Art. 638
 
 Abnahme und Auswertung von biometrischen Daten
-(Art. 99 AsylG und Art. 13 Abs. 2 BGIAA31)
+(Art. 99 AsylG und Art. 13 Abs. 2 BGIAA39)
 
 1 Von Kindern unter 14 Jahren in Begleitung eines Elternteils werden keine bio-
 
@@ -427,6 +432,30 @@ ben, wenn deren Auswertung Rückschlüsse auf ihre Identität zulässt.
 3 Bei Gesuchen aus dem Ausland, an der Grenze, an den Flughäfen und in den
 
 Kantonen sind die biometrische Daten von den dort zuständigen Behörden zu erstellen.
+
+34
+35
+36
+37
+38
+39
+
+6
+
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5611).
+SR 0.142.30
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5611).
+SR 142.513
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5611).
+SR 142.51
+
+Asylverordnung 3
+
+142.314
+
 4 Bei Gesuchen von Personen, die sich in Haft befinden, fordert das SEM den von
 
 der Polizei erstellten Fingerabdruckbogen beim Bundesamt für Polizei (Fedpol) an.
@@ -435,7 +464,7 @@ Bogen anschliessend zur separaten Speicherung als Asylbogen dem Fedpol.
 5 Das
 
 SEM kann private Unternehmen mit der Erhebung und Auswertung von
-biometrischen Daten in den Empfangs- und Verfahrenszentren32 und an Flughäfen
+biometrischen Daten in den Empfangs- und Verfahrenszentren40 und an Flughäfen
 beauftragen, sofern diese die Einhaltung der Datenschutzbestimmungen garantieren
 können.
 
@@ -443,33 +472,11 @@ können.
 
 wenn dies zur Aufklärung von strafbaren Handlungen notwendig ist. Diese Daten
 dürfen von den Polizeistellen nur mit Zustimmung des SEM an ausländische Behörden weitergeleitet werden.
-
-28
-29
-30
-31
-32
-
-6
-
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5611).
-SR 142.513
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5611).
-SR 142.51
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der
-Publikationsverordnung vom 7. Okt. 2015 (AS 2015 3989) auf den 1. Febr. 2014 angepasst.
-
-Asylverordnung 3
-
-142.314
-
 7 Stimmen die biometrischen Daten ausländischer Polizeistellen (INTERPOL) mit
 
 denjenigen des SEM überein, so entscheidet dieses nach Artikel 97 Absatz 1 des
 AsylG, ob die Weiterleitung der Ergebnisse an ausländische Behörden zulässig ist.
-Art. 6a33
+Art. 6a41
 
 Bekanntgabe von Personendaten an einen Staat, der durch
 keines der Dublin-Assoziierungsabkommen gebunden ist
@@ -477,6 +484,11 @@ keines der Dublin-Assoziierungsabkommen gebunden ist
 
 Ein angemessener Schutz der betroffenen Person im Sinne von Artikel 102c Absatz 3 AsylG liegt vor, wenn hinreichende Garantien sich insbesondere aus entsprechenden Vertragsklauseln ergeben und bezüglich der übermittelten Daten und ihrer
 Bearbeitung Folgendes gewährleisten:
+
+40
+
+41
+
 a.
 
 Die Grundsätze der Rechtmässigkeit, von Treu und Glauben der Datenbearbeitung sowie der Richtigkeit der Daten werden beachtet.
@@ -514,6 +526,16 @@ i.
 
 Die betroffene Person hat ein Recht auf Auskunft über die sie betreffenden
 Daten.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der
+Publikationsverordnung vom 7. Okt. 2015 (AS 2015 3989) auf den 1. Febr. 2014 angepasst.
+Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
+12. Dez. 2008 (AS 2008 5421).
+
+7
+
+142.314
+
+Migration
 
 j.
 
@@ -524,37 +546,18 @@ k.
 Die betroffene Person hat das Recht, eine unabhängige Behörde anzurufen,
 wenn sie der Auffassung ist, die Bearbeitung ihrer Daten sei unzulässig.
 
-Art. 6b34
+Art. 6b42
 
 Bekanntgabe von Daten an einen Dublin-Staat
 
-1 Das SEM hat im Rahmen der Anwendung der Dublin-Assoziierungsabkommen35
+1 Das SEM hat im Rahmen der Anwendung der Dublin-Assoziierungsabkommen43
 
 vor der Überstellung einer asylsuchenden Person in den zuständigen Staat, der durch
 eines der Dublin-Assoziierungsabkommen gebunden ist (Dublin-Staat), die folgenden Daten zu übermitteln:
-
-33
-34
-
-35
-
-Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
-12. Dez. 2008 (AS 2008 5421).
-Eingefügt durch Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
-aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
-1. Juli 2015 (AS 2015 1849).
-Die Dublin-Assoziierungsabkommen sind in Anhang 4 aufgeführt.
-
-7
-
-142.314
-
-Migration
-
 a.
 
 die Personendaten gemäss Anhang VI der Verordnung (EG) Nr. 1560/
-200336; und
+200344; und
 
 b.
 
@@ -570,31 +573,25 @@ Person aus physischen oder rechtlichen Gründen ausserstande, ihre Einwilligung 
 geben, so können Informationen ausnahmsweise auch ohne ausdrückliche Einwilligung übermittelt werden, wenn es der Schutz lebenswichtiger Interessen der betroffenen Person oder einer Drittperson erfordert.
 3 Das Verfahren der Datenübermittlung richtet sich nach den Artikeln 31 und 32 der
 
-Verordnung (EU) Nr. 604/201337 und nach den Artikeln 8 Absatz 3 und 15a der
+Verordnung (EU) Nr. 604/201345 und nach den Artikeln 8 Absatz 3 und 15a der
 Verordnung (EG) Nr. 1560/2003.
-Art. 7 und 838
-Art. 9
+Art. 7 und 846
 
-Bekanntgabe im Einzelfall
+42
 
-1 Das SEM kann im Einzelfall den Behörden des Bundes, der Kantone und Gemein-
+43
+44
 
-den sowie privaten Organisationen diejenigen Personendaten bekannt geben, die sie
-zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
-2 Privatpersonen werden in der Regel keine Personendaten bekannt gegeben. Aus-
+45
 
-nahmsweise kann die Adresse bekannt gegeben werden, wenn die um Auskunft
-ersuchende Person nachweist, dass sie diese zur Durchsetzung von bestehenden
-Rechtsansprüchen oder zur Wahrnehmung anderer schutzwürdiger Interessen benötigt.
-
-36
-
-37
-
-38
+46
 
 8
 
+Eingefügt durch Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
+aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
+1. Juli 2015 (AS 2015 1849).
+Die Dublin-Assoziierungsabkommen sind in Anhang 4 aufgeführt.
 Verordnung (EG) Nr. 1560/2003 der Kommission vom 2. Sept. 2003 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 343/2003 des Rates zur Festlegung der Kriterien
 und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem
 Drittstaatsangehörigen in einem Mitgliedstaat gestellten Asylantrags zuständig ist,
@@ -607,9 +604,22 @@ Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale Mi
 
 Asylverordnung 3
 
-Art. 10
+Art. 9
 
 142.314
+
+Bekanntgabe im Einzelfall
+
+1 Das SEM kann im Einzelfall den Behörden des Bundes, der Kantone und Gemein-
+
+den sowie privaten Organisationen diejenigen Personendaten bekannt geben, die sie
+zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
+2 Privatpersonen werden in der Regel keine Personendaten bekannt gegeben. Aus-
+
+nahmsweise kann die Adresse bekannt gegeben werden, wenn die um Auskunft
+ersuchende Person nachweist, dass sie diese zur Durchsetzung von bestehenden
+Rechtsansprüchen oder zur Wahrnehmung anderer schutzwürdiger Interessen benötigt.
+Art. 10
 
 Bekanntgabe von Listen
 
@@ -620,7 +630,7 @@ Erfüllung ihrer gesetzlichen Aufgaben benötigen und die Bearbeitung durch die
 ersuchende Behörde mit dem Bearbeitungszweck nach dem Gesetz vereinbar ist.
 2 Die Abgabe von Listen mit Personendaten an Privatpersonen ist nicht zulässig.
 
-Art. 1139
+Art. 1147
 
 Fingerabdruckspezialistinnen und -spezialisten
 (Art. 102ater AsylG)
@@ -641,6 +651,8 @@ das SEM unverzüglich das Resultat der Abfrage.
 bald wie möglich, spätestens jedoch innerhalb von drei Arbeitstagen, über die NichtÜbereinstimmung der Fingerabdrücke.
 5 Die AFIS/DNA-Services müssen die Fingerabdrücke ebenfalls überprüfen, wenn:
 
+47
+
 a.
 
 nach der Gewährung internationalen Schutzes durch einen Dublin-Staat und
@@ -653,7 +665,16 @@ bei der vorzeitigen Löschung der Daten einer Person im Eurodac das SEM
 informiert wird, dass es die Daten dieser Person bereits erfasst hat und die
 Fingerabdrücke der Zentraleinheit zur Löschung erhält.
 
-Art. 11a40
+Fassung gemäss Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
+aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
+20. Juli 2015 (AS 2015 1849).
+
+9
+
+142.314
+Art. 11a48
+
+Migration
 
 Recht auf Auskunft und Recht auf Berichtigung oder Löschung
 von Daten im Eurodac
@@ -663,23 +684,6 @@ von Daten im Eurodac
 Löschung von Daten im Eurodac geltend, so muss sie die zu ihrer Identifizierung
 erforderlichen Angaben einschliesslich der Fingerabdrücke und ein schriftliches
 Gesuch beim SEM einreichen.
-39
-
-40
-
-Fassung gemäss Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
-aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
-20. Juli 2015 (AS 2015 1849).
-Eingefügt durch Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
-aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
-20. Juli 2015 (AS 2015 1849). Die Berichtigung vom 7. Juli 2015 betrifft nur den italienischen Text (AS 2015 2237).
-
-9
-
-142.314
-
-Migration
-
 2 Das SEM bearbeitet Auskunftsgesuche im Einvernehmen mit der Behörde, die die
 
 Daten erfasst hat, oder mit dem Staat, der die Daten an die Zentraleinheit übermittelt
@@ -703,60 +707,61 @@ löschen, so gibt es die Gründe dafür an.
 7 Die zur Identifizierung erforderlichen Angaben einschliesslich der Fingerabdrücke
 
 gemäss Absatz 1 werden nach der Bearbeitung des Gesuchs unverzüglich gelöscht.
-Art. 11b41
+Art. 11b49
 
 Haftung in Zusammenhang mit dem Betrieb des Eurodac
 
 Die Haftung für Schäden im Zusammenhang mit dem Betrieb des Eurodac richtet
-sich nach dem Verantwortlichkeitsgesetz vom 14. März 195842, insbesondere nach
+sich nach dem Verantwortlichkeitsgesetz vom 14. März 195850, insbesondere nach
 dessen Artikeln 19a–19c, die sinngemäss anwendbar sind.
-Art. 11c43
 
-Aufsicht über die Bearbeitung von Daten im Eurodac
+48
 
-1 Der EDÖB arbeitet bei der Wahrnehmung seiner Aufgaben mit dem Europäischen
+49
 
-Datenschutzbeauftragten zusammen; für diesen ist er nationale Ansprechstelle.
-
-41
-
-42
-43
+50
 
 10
 
 Eingefügt durch Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
 aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
 20. Juli 2015 (AS 2015 1849). Die Berichtigung vom 7. Juli 2015 betrifft nur den italienischen Text (AS 2015 2237).
-SR 170.32
 Eingefügt durch Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
 aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
 20. Juli 2015 (AS 2015 1849). Die Berichtigung vom 7. Juli 2015 betrifft nur den italienischen Text (AS 2015 2237).
+SR 170.32
 
 Asylverordnung 3
 
+Art. 11c51
+
 142.314
 
+Aufsicht über die Bearbeitung von Daten im Eurodac
+
+1 Der EDÖB arbeitet bei der Wahrnehmung seiner Aufgaben mit dem Europäischen
+
+Datenschutzbeauftragten zusammen; für diesen ist er nationale Ansprechstelle.
 2 Der EDÖB ist die nationale Behörde nach den Artikeln 29 Absätze 11–13 und 30
 
-der Verordnung (EU) Nr. 603/201344. Er ist für die Wahrnehmung der in diesen
+der Verordnung (EU) Nr. 603/201352. Er ist für die Wahrnehmung der in diesen
 Artikeln festgelegten Aufgaben verantwortlich.
-Art. 1245
+Art. 1253
 
 Datensicherheit
 
 Die Datensicherheit richtet sich nach:
 a.
 
-der Verordnung vom 14. Juni 199346 zum Bundesgesetz über den Datenschutz;
+der Verordnung vom 14. Juni 199354 zum Bundesgesetz über den Datenschutz;
 
 b.
 
-dem Kapitel über die Informatiksicherheit in der Bundesinformatikverordnung vom 9. Dezember 201147;
+dem Kapitel über die Informatiksicherheit in der Bundesinformatikverordnung vom 9. Dezember 201155;
 
 c.
 
-den Weisungen des Bundesrates vom 14. August 201348 über die IKTSicherheit in der Bundesverwaltung.
+den Weisungen des Bundesrates vom 14. August 201356 über die IKTSicherheit in der Bundesverwaltung.
 
 Art. 13
 
@@ -765,27 +770,20 @@ Archivierung
 Daten, die nicht mehr benötigt werden, müssen archiviert oder vernichtet werden.
 Die Archivierung oder Löschung der Daten erfolgt in Zusammenarbeit mit dem
 Schweizerischen Bundesarchiv.
-Art. 14
 
-Statistik, Planung und Forschung
+51
 
-1 …49
-2 Das SEM kann Personendaten zu Forschungs- oder Planungszwecken Behörden,
+52
 
-Universitäten und deren Instituten sowie privaten Organisationen bekannt geben.
-Die Daten müssen anonymisiert werden, soweit der Zweck des Bearbeitens es
-erlaubt. Die Ergebnisse sind so zu veröffentlichen, dass die betroffenen Personen
+53
 
-44
+54
+55
+56
 
-45
-
-46
-47
-48
-
-49
-
+Eingefügt durch Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
+aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
+20. Juli 2015 (AS 2015 1849). Die Berichtigung vom 7. Juli 2015 betrifft nur den italienischen Text (AS 2015 2237).
 Verordnung (EU) Nr. 603/2013 des Europäischen Parlaments und des Rates über die Einrichtung von Eurodac für den Abgleich von Fingerabdruckdaten zum Zwecke der effektiven Anwendung der Verordnung (EU) Nr. 604/2013 zur Festlegung der Kriterien und
 Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem Drittstaatsangehörigen oder Staatenlosen in einem Mitgliedstaat gestellten Antrags auf internationalen Schutz zuständig ist und über die Gefahrenabwehr und Strafverfolgung dienende
 Anträge der Gefahrenabwehr- und Strafverfolgungsbehörden der Mitgliedstaaten und Europols auf den Abgleich mit Eurodac-Daten sowie zur Änderung der Verordnung (EU)
@@ -799,15 +797,22 @@ SR 172.010.58
 Diese Weisungen sind im Internet auf den Seiten des Informatiksteuerorgans des Bundes
 (ISB) abrufbar: www.isb.admin.ch > Themen > Sicherheit > Sicherheitsgrundlagen >
 Weisungen Informatiksicherheit.
-Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
-Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).
 
 11
 
 142.314
+Art. 14
 
 Migration
 
+Statistik, Planung und Forschung
+
+1 …57
+2 Das SEM kann Personendaten zu Forschungs- oder Planungszwecken Behörden,
+
+Universitäten und deren Instituten sowie privaten Organisationen bekannt geben.
+Die Daten müssen anonymisiert werden, soweit der Zweck des Bearbeitens es
+erlaubt. Die Ergebnisse sind so zu veröffentlichen, dass die betroffenen Personen
 nicht bestimmbar sind. Die Weiterleitung dieser Daten ist nur mit Zustimmung des
 SEM zulässig.
 Art. 15
@@ -816,15 +821,20 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1999 in Kraft.
 
+57
+
 12
+
+Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).
 
 142.314
 
 Asylverordnung 3
 
-Anhänge 1 und 250
+Anhänge 1 und 258
 
-50
+58
 
 Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
 Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).
@@ -838,9 +848,9 @@ Migration
 Anhang 3
 
 Änderung bisherigen Rechts
-…51
+…59
 
-51
+59
 
 14
 
@@ -849,40 +859,40 @@ Die Änderung kann unter AS 1999 2351 konsultiert werden.
 Asylverordnung 3
 
 142.314
-Anhang 452
+Anhang 460
 (Art. 1 Abs. 2)
 
 Dublin-Assoziierungsabkommen
 Die Dublin-Assoziierungsabkommen umfassen:
 
-52
-53
-54
-55
-56
+60
+61
+62
+63
+64
 
 a.
 
-Abkommen vom 26. Oktober 200453 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
+Abkommen vom 26. Oktober 200461 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
 Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
 einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
 
 b.
 
-Übereinkommen vom 17. Dezember 200454 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 200462 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
 c.
 
-Protokoll vom 28. Februar 200855 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft
+Protokoll vom 28. Februar 200863 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft
 und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur
 Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
 
 d.
 
-Protokoll vom 28. Februar 200856 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen
+Protokoll vom 28. Februar 200864 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen
 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
 Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der
 Schweiz gestellten Asylantrags.
@@ -900,7 +910,7 @@ SR 0.142.395.141
 
 Migration
 
-Anhang 557
+Anhang 565
 (Art. 1i Abs. 2)
 
 Umfang des Zugriffs und Berechtigung zur Datenbearbeitung
@@ -922,7 +932,7 @@ kein Zugriff
 Organisationseinheiten:
 AFIS:
 
-57
+65
 
 16
 
