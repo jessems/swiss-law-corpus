@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 4 05"
 title: "Loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/173269/fr"
+version: "2017-04-15"
+source: "https://www.lexfind.ch/tolv/173270/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31224"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ a) du chef du département qui la préside;
 b) d’un représentant du secrétariat général (suppléant du chef du département);
 c) de 3 magistrats délégués par l’Association des communes genevoises ou leur suppléant;
 d) d’un représentant de la Ville de Genève ou son suppléant;
-e) du chef de la police ou de son représentant;
+e) du commandant (7) de la police ou de son représentant;
 f) de l’inspecteur cantonal du service du feu;
 g) du commandant des sapeurs-pompiers professionnels de la Ville de Genève;
 h) du président de la Fédération des corps de sapeurs-pompiers (ci-après : fédération);
@@ -277,6 +277,7 @@ Entrée en vigueur
 30.11.2007
 25.04.2008
 15.10.2015
+15.04.2017
 
 01.01.1995
 29.11.1997
@@ -284,6 +285,7 @@ Entrée en vigueur
 29.01.2008
 24.06.2008
 19.12.2015
+15.04.2017
 
 Modifications :
 1. n.t. : 35/2b-c
@@ -292,3 +294,4 @@ Modifications :
 4. n.t. : 18/1
 5. n. : 14A, 14B
 6. n. : 5A; n.t. : 5 (note); a. : 19
+7. n.t. : rectification selon 7C/1, B 2 05 (4/2e)
