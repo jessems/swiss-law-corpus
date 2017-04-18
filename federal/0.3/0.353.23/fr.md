@@ -4,8 +4,8 @@ sr: "0.353.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/90"
 title: "Convention internationale du 13 avril 2005 pour la répression des actes de terrorisme nucléaire"
 lang: "fr"
-version: "2016-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20160825/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20160825-fr-pdf-a.pdf"
+version: "2017-04-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20170419/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20170419-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 13 juin 20082
 Instrument de ratification déposé par la Suisse le 15 octobre 2008
 Entrée en vigueur pour la Suisse le 14 novembre 2008
 
-(Etat le 25 août 2016)
+(Etat le 19 avril 2017)
 
 Les Etats parties à la présente Convention,
 ayant présents à l’esprit les buts et principes de la Charte des Nations Unies3 concernant le maintien de la paix et de la sécurité internationales et le développement des
@@ -700,7 +700,7 @@ Répression des actes de terrorisme nucléaire. Conv. internationale
 
 0.353.23
 
-Champ d’application le 25 août 20164
+Champ d’application le 19 avril 20174
 Etats parties
 
 Ratification
@@ -906,7 +906,7 @@ Entrée en vigueur
 2009
 
 RO 2009 493, 2009 5667, 2010 3525, 2011 4613, 2013 1483, 2014 989, 2015 1123,
-2016 3095.
+2016 3095, 2017 2653.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -930,6 +930,7 @@ Iles Salomon
 Inde*
 Indonésie*
 Iraq
+Italie
 Japon
 Jamaïque*
 Jordanie
@@ -946,6 +947,7 @@ Liechtenstein
 Lituanie
 Luxembourg
 Macédoine
+Madagascar
 Malawi
 Mali
 Malte*
@@ -954,6 +956,7 @@ Mauritanie
 Mexique
 Moldova*
 Mongolie
+Namibie
 Nauru
 Nicaragua
 Niger
@@ -963,9 +966,6 @@ Nouvelle-Zélande b
 Ouzbékistan*
 Panama
 Paraguay
-Pays-Bas** c
-Pérou
-Pologne
 
 11 septembre
 1er octobre
@@ -976,6 +976,7 @@ Pologne
 1er décembre
 30 septembre
 13 mai
+21 octobre
 3 août
 27 décembre
 29 janvier
@@ -992,6 +993,7 @@ Pologne
 19 juillet
 2 octobre
 19 mars
+15 février
 7 octobre
 5 novembre
 26 septembre
@@ -1000,6 +1002,7 @@ Pologne
 27 juin
 18 avril
 6 octobre
+2 septembre
 24 août
 25 février
 2 juillet
@@ -1009,9 +1012,6 @@ Pologne
 29 avril
 21 juin
 29 janvier
-30 juin
-29 mai
-8 avril
 
 16
 
@@ -1026,6 +1026,7 @@ Entrée en vigueur
 2006
 2014 A
 2013 A
+2016
 2007
 2013
 2016
@@ -1042,6 +1043,7 @@ Entrée en vigueur
 2007
 2008
 2007
+2017
 2009 A
 2009 A
 2012
@@ -1050,6 +1052,7 @@ Entrée en vigueur
 2006
 2008
 2006
+2016 A
 2010 A
 2009
 2008 A
@@ -1059,9 +1062,6 @@ Entrée en vigueur
 2008 A
 2007
 2009
-2010
-2009
-2010
 
 11 octobre
 31 octobre
@@ -1072,6 +1072,7 @@ Entrée en vigueur
 7 juillet
 30 octobre
 12 juin
+20 novembre
 2 septembre
 26 janvier
 28 février
@@ -1088,6 +1089,7 @@ Entrée en vigueur
 18 août
 1er novembre
 7 juillet
+17 mars
 6 novembre
 5 décembre
 26 octobre
@@ -1096,6 +1098,7 @@ Entrée en vigueur
 7 juillet
 18 mai
 7 juillet
+2 octobre
 23 septembre
 27 mars
 1er août
@@ -1105,9 +1108,6 @@ Entrée en vigueur
 29 mai
 21 juillet
 28 février
-30 juillet
-28 juin
-8 mai
 
 2013
 2007
@@ -1118,6 +1118,7 @@ Entrée en vigueur
 2007
 2014
 2013
+2016
 2007
 2014
 2016
@@ -1134,6 +1135,7 @@ Entrée en vigueur
 2007
 2008
 2007
+2017
 2009
 2009
 2012
@@ -1142,6 +1144,7 @@ Entrée en vigueur
 2007
 2008
 2007
+2016
 2010
 2009
 2008
@@ -1151,9 +1154,6 @@ Entrée en vigueur
 2008
 2007
 2009
-2010
-2009
-2010
 
 Répression des actes de terrorisme nucléaire. Conv. internationale
 
@@ -1162,6 +1162,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Pays-Bas** c
+Pérou
+Pologne
 Portugal
 Qatar*
 République centrafricaine
@@ -1184,8 +1187,13 @@ Turkménistan
 Turquie*
 Ukraine*
 Uruguay
+Vietnam*
 Yémen*
+Zambie
 
+30 juin
+29 mai
+8 avril
 25 septembre
 15 janvier
 19 février
@@ -1208,12 +1216,17 @@ Yémen*
 24 septembre
 25 septembre
 4 mars
+23 septembre
 13 octobre
+7 avril
 
 0.353.23
 
 Entrée en vigueur
 
+2010
+2009
+2010
 2014
 2014
 2008 A
@@ -1236,8 +1249,13 @@ Entrée en vigueur
 2012
 2007
 2016
+2016 A
 2014 A
+2017 A
 
+30 juillet
+28 juin
+8 mai
 25 octobre
 14 février
 20 mars
@@ -1260,8 +1278,13 @@ Entrée en vigueur
 24 octobre
 25 octobre
 3 avril
+23 octobre
 12 novembre
+7 mai
 
+2010
+2009
+2010
 2014
 2014
 2008
@@ -1284,7 +1307,9 @@ Entrée en vigueur
 2012
 2007
 2016
+2016
 2014
+2017
 
 * Réserves et déclarations.
 ** Objections.
@@ -1294,13 +1319,19 @@ compétents chargés de communiquer et de recevoir les informations visées dans
 Les * du champ d’application ci-dessus ne comprennent pas non plus les déclarations de
 tous les Etats parties (voir art. 9, par. 3) concernant la compétence que chaque Etat partie a
 établie en vertu de sa législation nationale conformément à l’art. 9, par. 2.
-Les réserves et déclarations ne sont pas publiées au RO à l’exception de celles de la Suisse.
-Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des
-Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international public
-(DDIP), Section des traités internationaux, 3003 Berne
+Les réserves, déclarations et objections ne sont pas publiées au RO à l’exception des
+réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou obtenus à la
+Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne
 a La Convention ne s’applique pas aux îles Féroé.
 b La Convention ne s’applique pas aux Tokélaou.
 c Pour le Royaume en Europe.
+
+17
+
+0.353.23
+
+Extradition
 
 Déclarations de la Suisse
 Conformément à l’art. 7, par. 4, de la Convention internationale pour la répression
@@ -1308,12 +1339,6 @@ des actes de terrorisme nucléaire, la Suisse déclare que l’autorité compét
 chargée de communiquer et de recevoir les informations visées dans l’art. 7, est la
 Centrale d’engagement de l’Office fédéral de la police, Nussbaumstrasse 29,
 CH-3003 Berne, téléphone +41 31 322 44 50, télécopie +41 31 322 53 04.
-17
-
-0.353.23
-
-Extradition
-
 Conformément à l’art. 9, par. 3, de la Convention internationale pour la répression
 des actes de terrorisme nucléaire, la Suisse déclare qu’elle établit sa compétence
 pénale sur les infractions visées à l’art. 2 de la Convention dans les cas prévus aux

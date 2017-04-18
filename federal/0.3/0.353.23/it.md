@@ -4,8 +4,8 @@ sr: "0.353.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/90"
 title: "Convenzione internazionale del 13 aprile 2005 per la repressione degli atti di terrorismo nucleare"
 lang: "it"
-version: "2016-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20160825/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20160825-it-pdf-a.pdf"
+version: "2017-04-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20170419/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20170419-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 13 giugno 20083
 Strumenti di ratificazione depositati dalla Svizzera il 15 ottobre 2008
 Entrata in vigore per la Svizzera il 14 novembre 2008
 
-(Stato 25 agosto 2016)
+(Stato 19 aprile 2017)
 
 Gli Stati Parte alla presente Convenzione,
 avendo presenti gli obiettivi e i principi dello Statuto delle Nazioni Unite4 relativi al
@@ -669,7 +669,7 @@ la sede dell’Organizzazione delle Nazioni Unite a New York, il 14 settembre 20
 
 Repressione degli atti di terrorismo nucleare. Conv. internazionale
 
-Campo d’applicazione il 25 agosto 20165
+Campo d’applicazione il 19 aprile 20175
 Stati partecipanti
 
 Ratifica
@@ -863,10 +863,10 @@ Entrata in vigore
 31 ottobre
 2007
 
-RU 2009 493 5667, 2010 3525, 2011 4613, 2013 1483, 2014 989, 2015 1123 e 2016
-3095.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 2009 493 5667, 2010 3525, 2011 4613, 2013 1483, 2014 989, 2015 1123, 2016 3095
+e 2017 2653.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 15
 
@@ -889,6 +889,7 @@ Guinea-Bissau
 India*
 Indonesia*
 Iraq
+Italia
 Kazakstan
 Kenya
 Kirghizistan
@@ -902,6 +903,7 @@ Liechtenstein
 Lituania
 Lussemburgo
 Macedonia
+Madagascar
 Malawi
 Mali
 Malta*
@@ -910,6 +912,7 @@ Mauritania
 Messico
 Moldova*
 Mongolia
+Namibia
 Nauru
 Nicaragua
 Niger
@@ -921,9 +924,6 @@ Panama
 Paraguay
 Perù
 Polonia
-Portogallo
-Qatar*
-Regno Unito
 
 23 aprile
 8 febbraio
@@ -935,6 +935,7 @@ Regno Unito
 1° dicembre
 30 settembre
 13 maggio
+21 ottobre
 31 luglio
 13 aprile
 2 ottobre
@@ -948,6 +949,7 @@ Regno Unito
 19 luglio
 2 ottobre
 19 marzo
+15 febbraio
 7 ottobre
 5 novembre
 26 settembre
@@ -956,6 +958,7 @@ Regno Unito
 27 giugno
 18 aprile
 6 ottobre
+2 settembre
 24 agosto
 25 febbraio
 2 luglio
@@ -967,9 +970,6 @@ Regno Unito
 29 gennaio
 29 maggio
 8 aprile
-25 settembre
-15 gennaio
-24 settembre
 
 16
 
@@ -985,6 +985,7 @@ Entrata in vigore
 2006
 2014 A
 2013 A
+2016
 2008
 2006
 2007
@@ -998,6 +999,7 @@ Entrata in vigore
 2007
 2008
 2007
+2017
 2009 A
 2009 A
 2012
@@ -1006,6 +1008,7 @@ Entrata in vigore
 2006
 2008
 2006
+2016 A
 2010 A
 2009
 2008 A
@@ -1017,9 +1020,6 @@ Entrata in vigore
 2009
 2009
 2010
-2014
-2014
-2009
 
 23 maggio
 2010
@@ -1039,6 +1039,7 @@ Entrata in vigore
 2014
 12 giugno
 2013
+20 novembre 2016
 30 agosto
 2008
 7 luglio
@@ -1063,6 +1064,8 @@ Entrata in vigore
 1° novembre 2008
 7 luglio
 2007
+17 marzo
+2017
 6 novembre 2009
 5 dicembre 2009
 26 ottobre
@@ -1077,6 +1080,8 @@ Entrata in vigore
 2008
 7 luglio
 2007
+2 ottobre
+2016
 23 settembre 2010
 27 marzo
 2009
@@ -1098,12 +1103,6 @@ Entrata in vigore
 2009
 8 maggio
 2010
-25 ottobre
-2014
-14 febbraio
-2014
-24 ottobre
-2009
 
 0.353.23
 
@@ -1114,6 +1113,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Portogallo
+Qatar*
+Regno Unito
 Repubblica centrafricana
 Romania
 Russia*
@@ -1137,8 +1139,13 @@ Ucraina*
 Ungheria
 Uruguay
 Uzbekistan*
+Vietnam*
 Yemen*
+Zambia
 
+25 settembre
+15 gennaio
+24 settembre
 19 febbraio
 24 gennaio
 29 gennaio
@@ -1162,10 +1169,15 @@ Yemen*
 12 aprile
 4 marzo
 29 aprile
+23 settembre
 13 ottobre
+7 aprile
 
 Entrata in vigore
 
+2014
+2014
+2009
 2008 A
 2007
 2007
@@ -1189,8 +1201,13 @@ Entrata in vigore
 2007
 2016
 2008 A
+2016 A
 2014 A
+2017 A
 
+25 ottobre
+14 febbraio
+24 ottobre
 20 marzo
 7 luglio
 7 luglio
@@ -1214,8 +1231,13 @@ Entrata in vigore
 7 luglio
 3 aprile
 29 maggio
+23 ottobre
 12 novembre
+7 maggio
 
+2014
+2014
+2009
 2008
 2007
 2007
@@ -1239,13 +1261,16 @@ Entrata in vigore
 2007
 2016
 2008
+2016
 2014
+2017
 
 * Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
-Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
-delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+* * Obiezioni,
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto le riserve e
+dichiarazioni della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito
+Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto
+presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a La Conv. non si applica alle Isole Färöer.
 b La Conv. non si applica a Tokelau.
 c Per il Regno in Europa.
@@ -1254,18 +1279,17 @@ Dichiarazioni della Svizzera
 Conformemente all’articolo 7 paragrafo 4 della Convenzione internazionale per la
 repressione degli atti di terrorismo nucleare, la Svizzera dichiara che l’autorità
 competente incaricata di comunicare e di ricevere le informazioni di cui
-all’articolo 7 è la Centrale operativa dell’Ufficio federale di polizia, Nussbaumstrasse 29, CH-3003 Berna, telefono +41 31 322 44 50, fax +41 31 322 53 04.
-Conformemente all’articolo 9 paragrafo 3 della Convenzione internazionale per la
-repressione degli atti di terrorismo nucleare, la Svizzera dichiara che stabilisce la
-propria competenza in ambito penale in merito ai reati di cui all’articolo 2 della
-Convenzione, nei casi previsti alle lettere a, b, d ed e dell’articolo 9 paragrafo 2. Nel
-
 17
 
 0.353.23
 
 Estradizione
 
+all’articolo 7 è la Centrale operativa dell’Ufficio federale di polizia, Nussbaumstrasse 29, CH-3003 Berna, telefono +41 31 322 44 50, fax +41 31 322 53 04.
+Conformemente all’articolo 9 paragrafo 3 della Convenzione internazionale per la
+repressione degli atti di terrorismo nucleare, la Svizzera dichiara che stabilisce la
+propria competenza in ambito penale in merito ai reati di cui all’articolo 2 della
+Convenzione, nei casi previsti alle lettere a, b, d ed e dell’articolo 9 paragrafo 2. Nel
 caso della lettera c dell’articolo 9 paragrafo 2, la competenza è stabilita se l’autore si
 trova in Svizzera o vi è estradato.
 Le presenti dichiarazioni sono state effettuate il 15 ottobre 2008.
