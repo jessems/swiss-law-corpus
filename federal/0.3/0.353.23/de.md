@@ -4,8 +4,8 @@ sr: "0.353.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/90"
 title: "Internationales Übereinkommen vom 13. April 2005 zur Bekämpfung nuklearterroristischer Handlungen"
 lang: "de"
-version: "2016-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20160825/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20160825-de-pdf-a.pdf"
+version: "2017-04-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20170419/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20170419-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Juni 20083
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Oktober 2008
 In Kraft getreten für die Schweiz am 14. November 2008
 
-(Stand am 25. August 2016)
+(Stand am 19. April 2017)
 
 Die Vertragsstaaten dieses Übereinkommens,
 eingedenk der Ziele und Grundsätze der Charta4 der Vereinten Nationen5 betreffend
@@ -733,7 +733,7 @@ Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterz
 
 Auslieferung
 
-Geltungsbereich am 25. August 201621
+Geltungsbereich am 19. April 201721
 Vertragsstaaten
 
 Ratifikation
@@ -774,12 +774,12 @@ Guinea-Bissau
 Indien*
 Indonesien*
 Irak
+Italien
 Jamaika*
 Japan
 Jemen*
 Jordanien
 Kanada*
-Kasachstan
 
 25. März
 2013
@@ -834,6 +834,8 @@ Kasachstan
 30. September 2014 B
 13. Mai
 2013 B
+21. Oktober
+2016
 27. Dezember 2013
 3. August
 2007
@@ -842,8 +844,6 @@ Kasachstan
 29. Januar
 2016
 21. November 2013
-31. Juli
-2008
 
 24. April
 2013
@@ -901,6 +901,7 @@ Kasachstan
 2014
 12. Juni
 2013
+20. November 2016
 26. Januar
 2014
 2. September 2007
@@ -908,15 +909,14 @@ Kasachstan
 28. Februar
 2016
 21. Dezember 2013
-30. August
-2008
 
 21
 
 16
 
-AS 2009 493 5667, 2010 3525, 2011 4613, 2013 1483, 2014 989, 2015 1123 und
-2016 3095. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2009 493 5667, 2010 3525, 2011 4613, 2013 1483, 2014 989, 2015 1123, 2016 3095
+und 2017 2653. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der
+Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 Bekämpfung nuklearterroristischer Handlungen. Internationales Übereink.
 
@@ -929,6 +929,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Kasachstan
 Katar*
 Kenia
 Kirgisistan
@@ -946,6 +947,7 @@ Libyen
 Liechtenstein
 Litauen
 Luxemburg
+Madagaskar
 Malawi
 Mali
 Malta*
@@ -955,6 +957,7 @@ Mazedonien
 Mexiko
 Moldau*
 Mongolei
+Namibia
 Nauru
 Neuseeland b
 Nicaragua
@@ -971,10 +974,9 @@ Portugal
 Rumänien
 Russland*
 Salomoninseln
-San Marino
-Saudi-Arabien*
-Schweden
 
+31. Juli
+2008
 15. Januar
 2014
 13. April
@@ -1000,6 +1002,8 @@ Schweden
 19. Juli
 2007
 2. Oktober 2008
+15. Februar
+2017
 7. Oktober 2009 B
 5. November 2009 B
 26. September 2012
@@ -1014,6 +1018,7 @@ Schweden
 18. April
 2008
 6. Oktober 2006
+2. September 2016 B
 24. August
 2010 B
 18. März
@@ -1042,11 +1047,9 @@ Schweden
 29. Januar
 2007
 24. September 2009 B
-16. Dezember 2014 B
-7. Dezember 2007
-18. August
-2014
 
+30. August
+2008
 14. Februar
 2014
 7. Juli
@@ -1075,6 +1078,8 @@ Schweden
 18. August
 2007
 1. November 2008
+17. März
+2017
 6. November 2009
 5. Dezember 2009
 26. Oktober
@@ -1091,6 +1096,8 @@ Schweden
 2008
 7. Juli
 2007
+2. Oktober
+2016
 23. September 2010
 17. April
 2016
@@ -1121,11 +1128,6 @@ Schweden
 7. Juli
 2007
 24. Oktober 2009
-15. Januar
-2015
-6. Januar
-2008
-17. September 2014
 17
 
 0.353.23
@@ -1139,6 +1141,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+Sambia
+San Marino
+Saudi-Arabien*
+Schweden
 Schweiz
 Serbien
 Slowakei
@@ -1159,9 +1165,16 @@ Usbekistan*
 Vereinigte Arabische Emirate*
 Vereinigtes Königreich
 Vereinigte Staaten*
+Vietnam*
 Zentralafrikanische Republik
 Zypern
 
+7. April
+2017 B
+16. Dezember 2014 B
+7. Dezember 2007
+18. August
+2014
 15. Oktober 2008
 26. September 2006
 23. März
@@ -1192,11 +1205,19 @@ Zypern
 2008 B
 24. September 2009
 30. September 2015
+23. September 2016 B
 19. Februar
 2008 B
 28. Januar
 2008
 
+7. Mai
+2017
+15. Januar
+2015
+6. Januar
+2008
+17. September 2014
 14. November 2008
 7. Juli
 2007
@@ -1230,6 +1251,8 @@ Zypern
 2008
 24. Oktober 2009
 30. Oktober 2015
+23. Oktober
+2016
 20. März
 2008
 27. Februar
@@ -1239,11 +1262,19 @@ Zypern
 ** Einwendungen.
 Die * im oben erwähnten Geltungsbereich umfassen nicht die Erklärungen aller Vertragsparteien (siehe Art. 7 Abs. 4) zur Bezeichnung der zuständigen Behörden und Verbindungsstellen, die für die Übermittlung und den Empfang der in Artikel 7 genannten Informationen verantwortlich sind.
 Die * im oben erwähnten Geltungsbereich umfassen auch nicht die Erklärungen aller Vertragsparteien (siehe Art. 9 Abs. 3), die in Übereinstimmung mit Artikel 9 Absatz 2 zur Begründung der Gerichtsbarkeit eines Staates nach innerstaatlichem Recht abgegeben wurden.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme derjenigen der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
+Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen
+Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
+werden.
 a Das Übereinkommen ist nicht für die Färöer Inseln.
 b Das Übereinkommen gilt nicht für Tokelau.
 c Für das Königreich in Europa.
+
+18
+
+Bekämpfung nuklearterroristischer Handlungen. Internationales Übereink.
+
+0.353.23
 
 Erklärungen der Schweiz
 Gemäss Artikel 7 Absatz 4 des Internationalen Übereinkommens zur Bekämpfung
@@ -1251,12 +1282,6 @@ nuklearterroristischer Handlungen erklärt die Schweiz, dass für die Übermittl
 und den Empfang der in Artikel 7 genannten Informationen die Einsatzzentrale des
 Bundesamts für Polizei, Nussbaumstrasse 29, CH-3003 Bern, Tel. +41 31 322 44 50,
 Fax +41 31 322 53 04, zuständig ist.
-18
-
-Bekämpfung nuklearterroristischer Handlungen. Internationales Übereink.
-
-0.353.23
-
 Gemäss Artikel 9 Absatz 3 des Internationalen Übereinkommens zur Bekämpfung
 nuklearterroristischer Handlungen erklärt die Schweiz, dass sie ihre Gerichtsbarkeit
 über die in Artikel 2 genannten Straftaten für Fälle gemäss Artikel 9 Absatz 2 Buchstabe a, b, d und e begründet. Bei Fällen gemäss Artikel 9 Absatz 2 Buchstabe c des
