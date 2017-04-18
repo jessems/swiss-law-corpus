@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.2"
 title: "Règlement concernant les indemnités versées aux titulaires de fonctions publiques"
 lang: "fr"
-version: "2016-11-01"
-source: "https://www.lexfind.ch/tolv/61965/fr"
+version: "2017-04-19"
+source: "https://www.lexfind.ch/tolv/61969/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11709"
 format: "pdf"
 ---
@@ -19,13 +19,12 @@ concernant les indemnités versées aux titulaires de
 fonctions publiques
 
 Etat au
-er
-1 novembre 2016
+19 avril 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
 vu le règlement général d'application de la loi sur le statut de la fonction
-publique, du 15 janvier 19962);
+publique (RSt), du 15 janvier 19962);
 sur la proposition de la conseillère d'Etat, cheffe du Département des finances
 et des affaires sociales,
 arrête:
@@ -174,22 +173,21 @@ Art. 94)
 Cours de
 formation continue
 a) obligatoires
+
+Art. 105)
+
 b) facultatifs
 aa)dont les frais
 ne sont pas
 remboursés
 
-Art. 105)
+Art. 116)
 
 bb)dont les frais
 sont
 remboursés
 
-Art. 12
-
-Art. 116)
-
-7)
+Art. 127)
 
 TITRE II
 Autres indemnités
@@ -250,8 +248,30 @@ Introduit par A du 9 mars 2005 (FO 2005 N° 20) avec effet rétroactif au 1 janv
 3
 
 152.511.2
+Logement de
+fonction
+
+Art. 15b9) 1L'indemnité relative à l'obligation d'habiter un logement déterminé
+pour les besoins du service, conformément à l'article 35 du règlement général
+d'application de la loi sur le statut de la fonction publique (RSt), du 9 mars
+2005, est de CHF 200.— pour le collaborateur ainsi que, s'ils font ménage
+commun avec lui, CHF 100.— pour son conjoint ou partenaire enregistré et
+pour chacun de ses enfants pour lequel il perçoit une allocation
+complémentaire, à concurrence au maximum de la moitié du loyer, déterminé
+selon le prix du marché.
+2
+
+Lorsque deux titulaires de fonctions publiques peuvent prétendre à l'indemnité
+pour le même logement, l'indemnité est répartie par moitié entre chacun des
+deux collaborateurs. La somme des indemnités ne peut excéder la moitié du
+loyer du logement de fonction commun.
+3
+
+L'indemnité est soumise aux cotisations sociales, à l'exclusion de la
+prévoyance professionnelle.
+
 CHAPITRE 2
-Service de la faune, des forêts et de la nature9)
+Service de la faune, des forêts et de la nature10)
 Utilisation de
 véhicules privés
 a) régulière
@@ -285,13 +305,32 @@ Cette indemnité est fixée selon les normes de la SUVA.
 
 CHAPITRE 3
 Service des ponts et chaussées et Centre neuchâtelois d'entretien
-des routes nationales10)
+des routes nationales11)
 Indemnités
 spéciales
 
-Art. 1911) Sous réserve de l'approbation de la cheffe ou du chef de service,
+Art. 1912) Sous réserve de l'approbation de la cheffe ou du chef de service,
 respectivement d'exploitation, le chef ou la cheffe du garage de l'Etat et les
 voyers-chefs ou voyères-cheffes peuvent accorder une indemnité
+9)
+
+Introduit par A du 19 avril 2017 (FO 2017 N° 16) avec effet immédiat
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+11)
+er
+Teneur selon A du 31 octobre 2016 (FO 2016 N° 44) avec effet au 1 novembre 2016
+12)
+er
+Teneur selon A du 9 mars 2005 (FO 2005 N° 20) avec effet rétroactif au 1 janvier 2005, A
+er
+du 6 septembre 2011 (FO 2011 N° 36) avec effet au 1 octobre 2011 et A du 31 octobre
+er
+2016 (FO 2016 N° 44) avec effet au 1 novembre 2016
+10)
+
+4
+
+152.511.2
 supplémentaire de 20 francs par jour, mais au maximum de 200 francs par
 mois, à la ou au responsable d'une équipe, et de 20 francs par jour aux
 personnes affectées à des travaux acrobatiques.
@@ -304,33 +343,12 @@ Personnel enseignant des institutions pour enfants et adolescente-s
 Allocation
 mensuelle
 
-Art. 2012)
+Art. 2013)
 
 Limitation
 
-Art. 2113)
+Art. 2114)
 
-9)
-
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-er
-Teneur selon A du 31 octobre 2016 (FO 2016 N° 44) avec effet au 1 novembre 2016
-11)
-er
-Teneur selon A du 9 mars 2005 (FO 2005 N° 20) avec effet rétroactif au 1 janvier 2005, A
-er
-du 6 septembre 2011 (FO 2011 N° 36) avec effet au 1 octobre 2011 et A du 31 octobre
-er
-2016 (FO 2016 N° 44) avec effet au 1 novembre 2016
-12)
-Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
-13)
-Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
-10)
-
-4
-
-152.511.2
 CHAPITRE 5
 Service pénitentiaire
 Uniforme
@@ -352,29 +370,43 @@ Renvoi
 
 Art. 24 Les indemnités spéciales versées aux membres de la police
 cantonale sont fixées par le règlement d'exécution de la loi sur la police
-cantonale, du 19 avril 198914).
+cantonale, du 19 avril 198915).
 
-CHAPITRE 7BIS15)
+CHAPITRE 7BIS16)
 Office et musée d’archéologie
 Indemnité de
 départ
 
-Art. 24a16) En cas de licenciement inhérent à une suppression de poste, les
+Art. 24a17) En cas de licenciement inhérent à une suppression de poste, les
 membres du personnel de l’office et musée d’archéologie engagés sous
 contrat de droit privé sont mis au bénéfice d’une indemnité de départ égale à
 un mois de traitement par tranche de cinq années de service ininterrompu.
 
+13)
+
+Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
+Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
+15)
+RSN 561.10
+16)
+Introduit par A du 24 septembre 2008 (FO 2008 N° 45)
+17)
+Introduit par A du 24 septembre 2008 (FO 2008 N° 45)
+14)
+
+5
+
+152.511.2
 CHAPITRE 8
 Dispositions finales
-Abrogation du droit Art. 25
+Abrogation du droit Art. 25 Le règlement transitoire concernant les indemnités versées
 antérieur
-
-Le règlement transitoire concernant les indemnités versées aux
-titulaires de fonctions publiques, du 18 décembre 199617), est abrogé.
-
+titulaires de fonctions publiques, du 18 décembre 199618), est abrogé.
 Entrée en vigueur
 
 Art. 26
+
+aux
 
 1
 
@@ -385,14 +417,8 @@ Le présent règlement entre en vigueur le 1er janvier 2003.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-14)
+18)
 
-RSN 561.10
-Introduit par A du 24 septembre 2008 (FO 2008 N° 45)
-16)
-Introduit par A du 24 septembre 2008 (FO 2008 N° 45)
-17)
+6
+
 FO 1996 N° 97
-15)
-
-5
