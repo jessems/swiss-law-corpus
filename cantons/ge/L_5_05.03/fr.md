@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.03"
 title: "Règlement sur les chantiers"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/177161/fr"
+version: "2017-04-22"
+source: "https://www.lexfind.ch/tolv/177163/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31576"
 format: "pdf"
 ---
@@ -45,25 +45,25 @@ Art. 3 Mesures de sécurité
 1 Le travail doit s’exécuter en prenant, en plus des mesures ordonnées par le présent règlement, toutes les précautions
 
 commandées par les circonstances et par les usages de la profession.
-2 Dans les cas exceptionnels non prévus par le règlement, le service d’inspection des chantiers(25) ordonne les mesures de
-sécurité qu’il juge nécessaires et notamment l’obligation de se conformer aux règles de la CNA.
+2 Dans les cas exceptionnels non prévus par le règlement, la direction de l’inspectorat de la construction(31) ordonne les
+mesures de sécurité qu’elle juge nécessaires et notamment l’obligation de se conformer aux règles de la CNA.
 Dérogations
 
-3 Dans certains cas particuliers, le service d’inspection des chantiers(25) peut, sur demande, déroger au présent règlement
+3 Dans certains cas particuliers, la direction de l’inspectorat de la construction(31) peut, sur demande, déroger au présent
+règlement pour autant que la sécurité ne soit pas affectée.
+4 Pour déroger à des ordonnances fédérales, la direction de l’inspectorat de la construction(31) doit obtenir l’accord
 
-pour autant que la sécurité ne soit pas affectée.
-4 Pour déroger à des ordonnances fédérales, le service d’inspection des chantiers(25) doit obtenir l’accord préalable de la
-CNA.
+préalable de la CNA.
 
 Art. 4 Avis et contrôle préalables
 1 Afin d’en permettre le contrôle, aucun chantier ne peut être ouvert et aucun échafaudage ne peut être dressé avant
 
-d’avoir été annoncé au service d’inspection des chantiers(25) sur une formule ad hoc fournie par l’administration.
+d’avoir été annoncé à la direction de l’inspectorat de la construction(31) sur une formule ad hoc fournie par l’administration.
 2 Selon la nature et l’importance des travaux, le département de l’aménagement, du logement et de l’énergie(28) (ciaprès : département) peut exiger de toute personne astreinte à annoncer l’ouverture d’un chantier le dépôt d’une caution ou
 la remise de garanties d’ordre réel, dont il détermine la nature et le montant.
 3 Il est interdit d’utiliser un échafaudage ou tout autre système de protection qui n’a pas, au préalable, été déclaré conforme
-aux exigences du présent règlement par une personne qualifiée de l’entreprise qui l’a monté et par le service d’inspection des
-chantiers(25).(15)
+aux exigences du présent règlement par une personne qualifiée de l’entreprise qui l’a monté et par la direction de
+l’inspectorat de la construction(31).
 
 Art. 5(5) Commission de prévention des accidents
 1 Il est institué une commission consultative de prévention des accidents (ci-après : la commission) composée de
@@ -79,9 +79,8 @@ d’employeurs ou de travailleurs en fait la demande.(15)
 5 Suivant l’importance des problèmes à traiter, la commission peut faire appel à des spécialistes.
 
 Art. 6 Ponts spéciaux
-1 Afin d’assurer le maintien de la circulation des piétons et des véhicules, le service d’inspection des chantiers(25) peut,
-
-suivant la situation du chantier, notamment en cas d’intensité du trafic, ou d’étroitesse de la chaussée, exiger
+1 Afin d’assurer le maintien de la circulation des piétons et des véhicules, la direction de l’inspectorat de la construction(31)
+peut, suivant la situation du chantier, notamment en cas d’intensité du trafic, ou d’étroitesse de la chaussée, exiger
 l’aménagement de ponts spéciaux recouvrant entièrement le trottoir ou la chaussée.
 2 Ces ponts doivent pouvoir supporter le poids des machines et des matériaux tels que grue, fers, mortier.
 
@@ -89,16 +88,17 @@ Art. 7(19) Etude
 1 Les devis, soumissions, adjudications, plans d’exécution, installations et autres aménagements doivent être étudiés de
 manière à permettre l’application de toutes les mesures de sécurité et de protection de la santé.
 
-2 Pour les chantiers importants ou dans tous les autres cas où il lui apparaît nécessaire de le faire, le service d’inspection des
-chantiers(25) demande la production d’un plan d’hygiène et de sécurité.
+2 Pour les chantiers importants ou dans tous les autres cas où il lui apparaît nécessaire de le faire, la direction de
+
+l’inspectorat de la construction(31) demande la production d’un plan d’hygiène et de sécurité.
 3 S’agissant de la planification des travaux de construction ainsi que de la désignation d’une personne chargée de la sécurité
+
 au travail et de la protection de la santé, demeurent réservées les dispositions figurant aux articles 3 et 4 de l’ordonnance
 sur la sécurité et la protection de la santé des travailleurs dans les travaux de construction, du 29 mars 2000 (ci-après :
 ordonnance sur les travaux de construction).
-4 Pour les chantiers importants ou chaque fois qu'il l'estime nécessaire, le service d’inspection des chantiers(25) s'assure
-
-que le maître d'ouvrage exerce, à ses frais, en mandatant son représentant ou un spécialiste, son rôle de coordonnateur de
-sécurité et de santé conformément aux dispositions en vigueur.(21)
+4 Pour les chantiers importants ou chaque fois qu'elle l'estime nécessaire, la direction de l’inspectorat de la construction(31)
+s'assure que le maître d'ouvrage exerce, à ses frais, en mandatant son représentant ou un spécialiste, son rôle de
+coordonnateur de sécurité et de santé conformément aux dispositions en vigueur.(21)
 Art. 8 Règlement d’application
 Un exemplaire du présent règlement doit être tenu à disposition sur chaque chantier.
 Art. 9(15) Classeur de chantier
@@ -106,8 +106,8 @@ Il est mis à la disposition des travailleurs sur les chantiers un classeur cont
 aux risques pour la sécurité et la santé ainsi qu’aux mesures et activités de protection et de prévention concernant tant le
 chantier en général que chaque type de poste de travail. Ce classeur comprend en outre toutes les informations concernant
 les mesures en matière de premier secours, de lutte contre l’incendie et d’évacuation des travailleurs ainsi que les noms des
-travailleurs chargés de mettre en pratique ces mesures, de même que toute autre documentation et observation du service
-d’inspection des chantiers(25) concernant la prévention des accidents.
+travailleurs chargés de mettre en pratique ces mesures, de même que toute autre documentation et observation de la
+direction de l’inspectorat de la construction(31) concernant la prévention des accidents.
 Art. 10 Exigences générales(19)
 1 Le matériel de construction des échafaudages, les échelles, passerelles, appareils de levage ou de manutention, machines
 de chantier doivent être vérifiés avant leur emploi par une personne qualifiée de l’entreprise.
@@ -172,7 +172,7 @@ Art. 18 Occupation du domaine public ou privé(11)
 décembre 1988.(22)
 3 Toute occupation du domaine public doit faire l’objet d’un examen préalable sur place.(11)
 
-4 Il en est de même pour le domaine privé lorsque le service d’inspection des chantiers(25) le juge utile.(11)
+4 Il en est de même pour le domaine privé lorsque la direction de l’inspectorat de la construction(31) le juge utile.(11)
 
 Section 2 Hygiène et protection de la santé(19)
 Art. 19(15) Premiers soins
@@ -217,10 +217,11 @@ Art. 21(15) W.C.
 hydraulique et raccordé à l’égout doit être installé dès le début des travaux et conservé jusqu’à leur achèvement. Une unité
 supplémentaire doit être installée par groupe de 20 travailleurs en plus.
 2 Lors de travaux routiers ou de bâtiment de moindre envergure, l’installation d’un W.C. chimique est acceptée. Une
-
-dispense peut être accordée par le service d’inspection des chantiers(25) lorsque le chantier est à proximité de W.C. publics.
+dispense peut être accordée par la direction de l’inspectorat de la construction(31) lorsque le chantier est à proximité de
+W.C. publics.
 3 Les W.C. doivent être éclairés, munis d’un plancher et leur accès protégé de la boue. En hiver, les W.C. doivent être
 chauffables.
+
 Art. 21A(15) Entretien
 1 L’entrepreneur mandaté par le maître d’ouvrage doit désigner une personne pour l’entretien journalier des locaux et
 installations sanitaires mis à disposition et de leur accès.
@@ -261,8 +262,8 @@ Art. 27 Interdiction d’enlever des protections
 vue d’exécuter un travail déterminé doit être immédiatement rétablie.
 
 Art. 28 Jet de matériaux
-Il est interdit de jeter des matériaux ou des déblais sans installation spéciale de protection acceptée par le service
-d’inspection des chantiers(25).
+Il est interdit de jeter des matériaux ou des déblais sans installation spéciale de protection acceptée par la direction de
+l’inspectorat de la construction(31).
 Art. 29 Vêtements
 Les ouvriers travaillant près des machines doivent porter des vêtements non flottants.
 Art. 30 Stationnement dans les endroits dangereux
@@ -290,22 +291,23 @@ Art. 30C(19) Suivi des chantiers et travaux dans les bâtiments
 cahier des charges du maître d’ouvrage et sont considérées comme étant un engagement contractuel.
 2 Pour les chantiers importants, l’autorité peut exiger la production d’un pronostic de bruit et la tenue d’un dossier du suivi
 
-des mesures prises pouvant être consulté par le service d’inspection des chantiers(25) ou le service spécialisé en matière de
-protection de l’environnement.
+des mesures prises pouvant être consulté par la direction de l’inspectorat de la construction(31) ou le service spécialisé en
+matière de protection de l’environnement.
 3 Les travaux bruyants ne sont, en principe, autorisés dans des bâtiments occupés qu’avec une dérogation délivrée par
 l’autorité compétente. Le maître d’ouvrage est tenu d’employer des machines ou des engins insonorisés et de limiter la
 durée des travaux de manière à ne pas interférer sensiblement avec la vie normale, aussi bien pour ce qui est de la
 communication orale ou par téléphone, que du repos et du sommeil des habitants.
-
 Art. 30D(6) Surveillance et contrôle
-1 Conformément aux articles 330 à 334, le service d’inspection des chantiers(25) exerce une surveillance, procède aux
-contrôles nécessaires et ordonne toutes mesures utiles en tenant compte de l’état de la technique en matière de lutte
-contre le bruit. Il signale à l’autorité compétente les cas d’exposition des travailleurs à un niveau élevé de bruit.(15)
+1 Conformément aux articles 330 à 334, la direction de l’inspectorat de la construction(31) exerce une surveillance,
 
-2 Très exceptionnellement, notamment lorsque l’urgence des travaux et la sécurité publique l’exigent, le service d’inspection
-des chantiers(25) peut déroger aux prescriptions de la présente section.
+procède aux contrôles nécessaires et ordonne toutes mesures utiles en tenant compte de l’état de la technique en matière
+de lutte contre le bruit. Elle signale à l’autorité compétente les cas d’exposition des travailleurs à un niveau élevé de
+bruit.(15)
+2 Très exceptionnellement, notamment lorsque l’urgence des travaux et la sécurité publique l’exigent, la direction de
+
+l’inspectorat de la construction(31) peut déroger aux prescriptions de la présente section.
 3 Afin de respecter la tranquillité publique, aucun chantier ne peut être en activité la nuit (20 h à 7 h) sans avoir obtenu
-l’accord du service d’inspection des chantiers(25).(8)
+l’accord de la direction de l’inspectorat de la construction(31).
 
 Chapitre II Protections et travaux divers
 Section 1 Généralités
@@ -457,8 +459,8 @@ du vide.(11)
 Art. 51 Hauteur maximum
 1 Sous réserve de l’article 52, il est interdit d’exécuter à l’échelle des travaux à une hauteur supérieure à 5 m.(19)
 
-2 Le service d’inspection des chantiers(25) peut, dans certains cas, déroger à cette interdiction pour les services publics et
-pour la pose ou la réparation d’enseignes.
+2 La direction de l’inspectorat de la construction(31) peut, dans certains cas, déroger à cette interdiction pour les services
+publics et pour la pose ou la réparation d’enseignes.
 
 Art. 52 Echelle mécanique
 1 Les travaux légers et de courte durée exécutés à une hauteur supérieure à 5 m peuvent se faire à l’aide d’une échelle
@@ -486,8 +488,8 @@ tous obstacles et détritus.
 des personnes travaillant sur les échasses.
 5 Seuls les modèles d’échasses reconnus par la CNA sont autorisés.
 
-6 Afin d’en permettre le contrôle, les utilisateurs d’échasses doivent annoncer leurs travaux au service d’inspection des
-chantiers(25).
+6 Afin d’en permettre le contrôle, les utilisateurs d’échasses doivent annoncer leurs travaux à la direction de l’inspectorat de
+la construction(31).
 
 Section 3 Travaux sur toiture et produits posés à chaud
 Art. 55 Echafaudage
@@ -496,11 +498,11 @@ Art. 55 Echafaudage
 a) tous les travaux neufs de charpente ou de ferblanterie;
 b) la vitrerie de panneaux ou de châssis fixes, en plan ou en élévation;
 c) toute réparation à des lucarnes, corniches, chéneaux ou berceaux situés à plus de 7 m au-dessus du sol;
-cependant, l’échafaudage peut être supprimé, avec l’assentiment du service d’inspection des chantiers(25), et l’article
-56 appliqué pour certains travaux n’offrant pas de danger, compte tenu de la forme, des risques et des obstacles, tels
-que lucarnes ou souches, que présente la toiture;(1)
-
+cependant, l’échafaudage peut être supprimé, avec l’assentiment de la direction de l’inspectorat de la
+construction(31), et l’article 56 appliqué pour certains travaux n’offrant pas de danger, compte tenu de la forme, des
+risques et des obstacles, tels que lucarnes ou souches, que présente la toiture;(1)
 d) la construction et la réparation de souches de cheminées.
+
 2 Le plancher de cet échafaudage doit être juxtaposé à la façade, 1 m au-dessous de l’arête des corniches, chéneaux ou
 
 dalles. S’il surplombe un passage accessible au public ou si l’immeuble est habité, une paroi pleine est exigée comme gardecorps.
@@ -558,9 +560,9 @@ Direction générale(17)
 2 La démolition doit se faire sous la direction générale(1) d’une personne qualifiée.
 
 Avis(17)
-3 La déclaration d’ouverture de chantier doit parvenir au service d’inspection des chantiers(25) au moins 10 jours avant le
+3 La déclaration d’ouverture de chantier doit parvenir à la direction de l’inspectorat de la construction(31) au moins 10 jours
 
-début des travaux.(15)
+avant le début des travaux.(15)
 
 Art. 61 Chefs d’équipe(17)
 1 Des chefs d’équipe en nombre suffisant doivent être affectés à la surveillance.
@@ -585,7 +587,7 @@ Dans les immeubles, ces auvents doivent se trouver à l’étage inférieur à c
 
 Art. 63(19) Abattage de parois entières
 L’abattage de parois entières ou de cheminées d’usine ainsi que l’usage d’engins de démolition sont subordonnés à
-l’autorisation du service d’inspection des chantiers(25), qui n’est délivrée qu’aux conditions suivantes :
+l’autorisation de la direction de l’inspectorat de la construction(31), qui n’est délivrée qu’aux conditions suivantes :
 a) les murs et les parois doivent être dégarnis de toute poutre ou solive;
 b) la manœuvre de renversement doit s’opérer à distance, à l’aide de moyens appropriés;
 c) l’aire de réception doit être assez vaste pour exclure tout danger;
@@ -618,7 +620,7 @@ Des mesures efficaces (notamment bâches, filets, arrosage) doivent être prises
 poussière.
 Art. 69(19) Clôtures
 Si des travaux de démolition s’effectuent à proximité de la voie publique, des clôtures pleines doivent être posées, d’entente
-avec le service d’inspection des chantiers(25) et la police.
+avec la direction de l’inspectorat de la construction(31) et la police.
 
 Section 5 Travaux sur l’eau
 Art. 70 Bateaux
@@ -713,15 +715,15 @@ Art. 101 Pont d’accès
 autres passages auront 60 cm de largeur au moins.(19)
 2 Dès que sa hauteur atteint 2 m, il doit être muni sur le ou les côtés donnant sur le vide de garde-corps réglementaires.
 Art. 102 Ponts montants
-1 La pente des ponts montants ne peut excéder 40%, sauf autorisation du service d’inspection des chantiers(25).
+1 La pente des ponts montants ne peut excéder 40%, sauf autorisation de la direction de l’inspectorat de la
 
+construction(31).
 2 Les ponts montants doivent être pourvus de garde-corps réglementaires dès qu’ils atteignent 2 m de hauteur. Ils doivent
 être munis de liteaux transversaux fortement cloués, de manière à former des gradins distants de 45 cm.
 3 S’ils sont destinés au transport de matériaux, les ponts montants doivent avoir, si possible,(1) une largeur minimum de
 1,20 m.
 
 Art. 103 Passage entre échafaudages
-
 Le passage d’un échafaudage à l’autre ne doit se faire que par un pont d’accès solidement fixé. L’emploi de plateaux volants
 est interdit.
 Art. 104 Platelage
@@ -768,10 +770,11 @@ département(23), pour la peinture des façades, berceaux, corniches ou plafonds
 extérieure des stores et volets.
 2 Il est strictement interdit de fixer ces appareils aux barres d’appui ou aux barrière.
 Art. 114 Protection des trottoirs
-1 Lorsque le service d’inspection des chantiers(25) ou l’autorité de police compétente exige des ponts de protection sur les
-trottoirs, ces ponts doivent être suffisamment solides pour y permettre la circulation des ouvriers et le dépôt éventuel de
-matériaux. Ils doivent être munis de plateaux de garde (auvents) inclinés à 45° et mesurant 1 m au moins de hauteur sur
-tout le pourtour extérieur.
+1 Lorsque la direction de l’inspectorat de la construction(31) ou l’autorité de police compétente exige des ponts de
+
+protection sur les trottoirs, ces ponts doivent être suffisamment solides pour y permettre la circulation des ouvriers et le
+dépôt éventuel de matériaux. Ils doivent être munis de plateaux de garde (auvents) inclinés à 45° et mesurant 1 m au
+moins de hauteur sur tout le pourtour extérieur.
 2 Ces auvents ne doivent pas surplomber la chaussée d’une hauteur inférieure à 4,50 m. (Voir croquis.)(11)
 
 3 Le plancher de ces ponts doit être formé de plateaux parfaitement jointifs et muni de couvre-joints étanches, notamment
@@ -795,8 +798,8 @@ Dévaloirs, treuils et monte-charge
 2 Les dévaloirs, les treuils et les monte-charge ne peuvent être installés qu’à l’extérieur des échafaudages et des bâtiments;
 ils sont entourés d’une sapine munie d’un filet de protection. Les dévaloirs ne peuvent excéder la hauteur de 25 m; ils ne
 peuvent être utilisés que pour des gravats fins.(19)
-3 Lorsque les circonstances le justifient, le service d’inspection des chantiers(25) peut autoriser de telles installations à
-l’intérieur d’un bâtiment ou d’un échafaudage.(11)
+3 Lorsque les circonstances le justifient, la direction de l’inspectorat de la construction(31) peut autoriser de telles
+installations à l’intérieur d’un bâtiment ou d’un échafaudage.(11)
 
 Art. 117 Conduites électriques
 Il est interdit de monter un échafaudage ou toute autre installation à proximité de conduites électriques, même à basse
@@ -990,7 +993,7 @@ Prescriptions pour ponts très lourds
 3 Un échafaudage en bois ne peut être monté comme échafaudage de façade pour travaux de maçonnerie ou taille de
 
 pierres que jusqu’à une hauteur atteinte par une seule perche.(19)
-4 Rapport entre l’intervalle des boulinsd’unmême pont et l’épaisseurminimumdes plateaux, en cm :
+4 Rapport entre l’intervalle des boulins d’un même pont et l’épaisseur minimum des plateaux, en cm :
 Intervalle : 130 150 200
 Epaisseur : 4
 
@@ -1043,15 +1046,15 @@ Art. 145 Déplacement échafaudage mobile
 § 4 Echafaudages à consoles en façade
 Art. 146 Autorisation
 1 L’utilisation d’échafaudages à consoles, supportés par des crampons ou des pitons fixés dans le mur, est subordonnée à
-l’autorisation du service d’inspection des chantiers(25).
+l’autorisation de la direction de l’inspectorat de la construction(31).
 2 Les consoles doivent être d’un modèle agréé par la CNA ou homologué.(19)
 
-3 Des essais préalables peuvent être exigés par le service d’inspection des chantiers(25).(17)
+3 Des essais préalables peuvent être exigés par la direction de l’inspectorat de la construction(31).
 
 Section 5 Echafaudages métalliques
 Art. 147 Calculs et dispositions générales(19)
-1 Le service d’inspection des chantiers(25) peut exiger tous calculs et indications techniques sur les éléments employés
-(tubes, fers profilés, colliers, joints).
+1 La direction de l’inspectorat de la construction(31) peut exiger tous calculs et indications techniques sur les éléments
+employés (tubes, fers profilés, colliers, joints).
 2 Tous les éléments de ces échafaudages doivent être montés selon les règles de l’art par des personnes ayant une
 
 formation appropriée. Les moyens de fixation et les ancrages doivent faire l’objet d’une vérification consciencieuse.
@@ -1155,8 +1158,9 @@ Art. 156 Disposition des fourrons
 4 Cet amarrage doit se faire selon les règles de l’art au moyen de pointelles, de câbles ou de boulons. Les pointelles doivent
 être appuyées par l’intermédiaire de semelles contre les poutres ou nervures du plafond. Les clous et les clameaux ne
 peuvent être utilisés que pour assurer les amarrages. L’emploi de cordes, fils de fer ou fer feuillard est interdit.
+
 Art. 157 Contrepoids
-1 Lorsque des ancrages efficaces sont impossibles, le service d’inspection des chantiers(25) peut autoriser l’emploi
+1 Lorsque des ancrages efficaces sont impossibles, la direction de l’inspectorat de la construction(31) peut autoriser l’emploi
 
 exceptionnel de contrepoids.
 2 Les contrepoids ne doivent pas reposer directement sur les fourrons mais sur une plateforme qui garantit leur stabilité.
@@ -1175,7 +1179,7 @@ Art. 158 Plancher – Garde-corps
 2 La plateforme doit être munie sur les trois côtés exposés au vide de garde-corps spéciaux.
 Art. 159 Vérification
 
-Les ponts de recette ne peuvent être utilisés qu’après vérification par le service d’inspection des chantiers(25).
+Les ponts de recette ne peuvent être utilisés qu’après vérification par la direction de l’inspectorat de la construction(31).
 
 § 2 Echafaudages fixes en porte-à-faux
 Art. 160 Autorisation
@@ -1191,8 +1195,9 @@ Art. 162(19)
 Art. 163 Autorisation et vérification
 1 L’utilisation des plateformes mobiles telles que ponts volants ou nacelles est en principe interdite pour les travaux de
 
-chantier. Exceptionnellement, une autorisation peut être délivrée après vérification préalable du service d’inspection des
-chantiers(25).(19)
+chantier. Exceptionnellement, une autorisation peut être délivrée après vérification préalable de la direction de l’inspectorat de
+
+la construction(31).
 2 Cette vérification doit avoir lieu à chaque nouvelle position des points de suspension.
 3 Le démontage de l’installation peut être exigé pour les besoins de la vérification.
 
@@ -1370,12 +1375,13 @@ circonspection.
 
 Art. 208 Dragline
 
-Il est interdit d’utiliser sans autorisation du service d’inspection des chantiers(25) des excavateurs à benne traînante ou
-dragline pour le creusage de tranchées à parois verticales de plus de 1,50 m de profondeur.
+Il est interdit d’utiliser sans autorisation de la direction de l’inspectorat de la construction(31) des excavateurs à benne
+traînante ou dragline pour le creusage de tranchées à parois verticales de plus de 1,50 m de profondeur.
 Art. 209 Exécution du boisage
 1 Dans les fouilles dépassant 1,50 m de profondeur respectivement 1,20 m dans les terrains ébouleux, dès que la pente des
 talus appelle un boisage obligatoire selon l’article 187, celui-ci doit être mis en place sans que personne ne se trouve aux
 endroits ébouleux.(19)
+
 2 Une distance au moins égale à la profondeur de l’excavation doit toujours être maintenue entre les emplacements de
 travail et les extrémités du boisage, à moins que ces dernières soient fermées.
 
@@ -1415,9 +1421,9 @@ et sous la direction d’un chef désigné pour coordonner les opérations.
 Art. 215 Vérification
 1 Chaque nouvelle installation de machine élévatrice doit être vérifiée et éprouvée par un essai de charges, en présence de
 
-l’utilisateur, après avoir été signalée au service d’inspection des chantiers(25).(11)
-2 L’avis au service d’inspection des chantiers(25), la vérification et l’essai de charge doivent être renouvelés chaque fois que
-les appareils sont démontés ou modifiés ou lorsqu’une de leurs parties est remplacée.
+l’utilisateur, après avoir été signalée à la direction de l’inspectorat de la construction(31).
+2 L’avis à la direction de l’inspectorat de la construction(31), la vérification et l’essai de charge doivent être renouvelés
+chaque fois que les appareils sont démontés ou modifiés ou lorsqu’une de leurs parties est remplacée.
 3 Demeurent réservées les prescriptions contenues dans l’ordonnance sur les conditions régissant l’utilisation des grues, du
 27 septembre 1999, (ci-après : ordonnance sur les grues).(19)
 
@@ -1428,8 +1434,8 @@ Art. 217 Indication de la charge admissible
 Les machines élévatoires doivent porter de façon visible et durable l’indication de la charge admissible maximum prévue par
 le constructeur.
 Art. 218 Manutention des charges
-1 Il est interdit de déplacer des charges au-dessus d’un endroit accessible au public. Sauf autorisation du service d’inspection
-des chantiers(25), l’emploi de grues pour des travaux sur un immeuble habité est interdit.(19)
+1 Il est interdit de déplacer des charges au-dessus d’un endroit accessible au public. Sauf autorisation de la direction de
+l’inspectorat de la construction(31), l’emploi de grues pour des travaux sur un immeuble habité est interdit.(19)
 2 Aucune charge ne doit rester inutilement suspendue à un appareil de levage quelconque.
 
 3 Des consignes précises doivent être données lors du levage, de la descente ou de la manutention de fardeaux et des
@@ -1443,8 +1449,8 @@ Art. 219 Transport de personnes
 1 Le transport de personnes au moyen de machines élévatoires de tout genre et d’engins de terrassement est interdit. Un
 
 écriteau placé sur la machine doit signaler cette interdiction.(17)
-2 Dans les cas exceptionnels, une dérogation doit être demandée par écrit au service d’inspection des chantiers(25),
-respectivement à la CNA.(19)
+2 Dans les cas exceptionnels, une dérogation doit être demandée par écrit à la direction de l’inspectorat de la
+construction(31), respectivement à la CNA.(19)
 Art. 220 Crochets (voir croquis)
 1 Tout crochet doit être muni d’un dispositif de sécurité empêchant le décrochement inopiné des charges.
 2 Il est interdit d’utiliser des crochets formés de barres métalliques repliées.
@@ -1484,7 +1490,9 @@ Art. 227 Entourage
 de protections qui mettent à l’abri les alentours de toute chute de matériaux selon l’article 116, alinéas 2 et 3. Dans la partie
 inférieure des installations, une protection par un blindage étanche sera mise en place sur une hauteur minimum de
 2 m.(19)
-2 Ces installations ne peuvent être mises en chantier qu’avec l’assentiment du service d’inspection des chantiers(25).
+2 Ces installations ne peuvent être mises en chantier qu’avec l’assentiment de la direction de l’inspectorat de la
+construction(31).
+
 Art. 228 Corde de service
 1 L’extrémité de la corde de service doit être munie d’un mousqueton ou d’un crochet de sûreté.
 2 Il est interdit d’ajouter une corde à une autre.
@@ -1535,11 +1543,10 @@ au moins),
 camions-grues.(20)
 
 2 La conduite de camions de chantier ne peut être confiée qu’aux porteurs du permis de conduire correspondant selon la loi
-
 fédérale sur la circulation routière, du 19 décembre 1958.(19)
 Art. 234 Machines nouvelles
 
-Le service d’inspection des chantiers(25) peut subordonner la conduite d’un engin à moteur d’un type nouveau à la
+La direction de l’inspectorat de la construction(31) peut subordonner la conduite d’un engin à moteur d’un type nouveau à la
 possession d’un titre de capacité et d’un permis.
 Art. 235(22) Conditions d'octroi et émoluments
 1 Les conditions d’octroi d’un permis sont les suivantes :
@@ -1561,11 +1568,13 @@ conduite d’un engin pendant 10 jours au minimum sous la surveillance d’un co
 réussite de l’examen pratique,
 participation régulière aux cours spéciaux,
 réussite des examens théoriques.
-2 Le service d’inspection des chantiers(25) perçoit, au moment du dépôt du dossier de candidature, un émolument de :
-a) 80 F pour l'octroi d'un permis de machiniste, si le candidat est au bénéfice d'un diplôme reconnu par le service
-d’inspection des chantiers(25);
-b) 115 F pour l'octroi d'un permis de machiniste, si le candidat n'est pas au bénéfice d'un diplôme reconnu par le
-service d’inspection des chantiers(25);
+2 La direction de l’inspectorat de la construction(31) perçoit, au moment du dépôt du dossier de candidature, un
+émolument de :
+a) 80 F pour l'octroi d'un permis de machiniste, si le candidat est au bénéfice d'un diplôme reconnu par la direction de
+l’inspectorat de la construction(31);
+b) 115 F pour l'octroi d'un permis de machiniste, si le candidat n'est pas au bénéfice d'un diplôme reconnu par la
+
+direction de l’inspectorat de la construction(31);
 c) 260 F pour l'octroi d'un permis de conducteur d'engins de terrassement;
 d) 240 F pour l'octroi d'un permis de conducteur d’engins de levage.(22)
 
@@ -1590,10 +1599,12 @@ Art. 237 Sous-commission
 – d’un délégué ouvrier pris dans la commission.(17)
 
 2 Cette sous-commission est présidée par le représentant du département(23). Elle établit le programme des cours, en fixe
+
 les modalités d’application et tranche les cas d’espèce.(17)
 3 Elle peut proposer d’accorder l’équivalence partielle ou totale à d’autres titres de capacité.
 Art. 238
 1 (15)
+
 2 Le permis n’est valable que pour la conduite des engins de la catégorie pour laquelle il est délivré.
 Art. 239 Délivrance
 1 Un permis ne peut être délivré aux personnes qui :
@@ -1615,8 +1626,8 @@ compromis la sécurité du chantier par une infraction grave ou par des contrave
 
 an au moins si, dans cet état, il a causé un accident.
 4 Le permis doit être retiré si le conducteur a cessé de pratiquer la profession pendant plus de 2 ans. Il ne peut être restitué
-qu’après la réussite d’un nouvel examen pratique.(4)
 
+qu’après la réussite d’un nouvel examen pratique.(4)
 Art. 241(4)
 
 Section 3(15) Grues et hélicoptères
@@ -1667,8 +1678,8 @@ d’un spécialiste au courant des conditions statiques de l’engin.
 Art. 248 Contact avec des fils aériens
 1 Afin de prévenir tout contact avec un fil aérien au cours des évolutions d’une grue, toutes les mesures nécessaires doivent
 être prises lors de son installation.
-2 Le service d’inspection des chantiers(25) peut exiger, en plus des moyens usuels, un système de blocage qui exclue
-l’évolution des charges au-dessus du public.
+2 La direction de l’inspectorat de la construction(31) peut exiger, en plus des moyens usuels, un système de blocage qui
+exclue l’évolution des charges au-dessus du public.
 
 Art. 249 Contrepoids
 1 La nature, la grandeur et la disposition du ballast et des contrepoids doivent être conformes aux prescriptions du
@@ -1691,8 +1702,8 @@ sabots d’arrêts doivent être installés et solidement fixés aux rails. La f
 constructeur. Durant son fonctionnement, elle sera équipée de limiteurs électriques de zones de travail empêchant ainsi toute
 collision.(17)
 Art. 252 Fixation des charges
-1 Les charges à lever doivent être fixées par des câbles, des sangles, des cordes ou des chaînes en nombre suffisant. Il est
 
+1 Les charges à lever doivent être fixées par des câbles, des sangles, des cordes ou des chaînes en nombre suffisant. Il est
 interdit d’employer des pinces à genouillère et de lever des récipients qui pourraient déborder.(15)
 2 Les bennes ouvrantes doivent être munies de dispositifs de sécurité empêchant leur ouverture intempestive.
 3 En cas de gel, il y a lieu de redoubler d’attention dans l’emploi des chaînes.
@@ -1751,7 +1762,7 @@ jusqu’à l’extrémité de la flèche.
 Art. 259 Poste de commande
 Il est interdit au conducteur d’une grue de se tenir ailleurs qu’à un endroit spécialement aménagé pour la conduite.
 Art. 260 Chemin de roulement
-1 Le service d’inspection des chantiers(25) doit être avisé de chaque établissement d’un chemin de roulement.
+1 La direction de l’inspectorat de la construction(31) doit être avisée de chaque établissement d’un chemin de roulement.
 2 Un croquis avec calculs peut être exigé.
 
 Art. 261 Voies de roulement
@@ -1769,8 +1780,8 @@ roue.
 Art. 262 Talus de support
 Les talus de support d’un chemin de roulement doivent avoir une inclinaison inférieures à 45°.
 Art. 263 Appui de fer
-Pour éviter tout renversement ou déraillement en cas de rupture des roues, un appui de fer doit être fixé devant chacune
 
+Pour éviter tout renversement ou déraillement en cas de rupture des roues, un appui de fer doit être fixé devant chacune
 des roues, du côté extérieur du châssis, à 2 cm au maximum au-dessus du champignon du rail.
 Art. 264 Obstacles
 Aucun obstacle ne doit se trouver sur le chemin de roulement et à moins de 60 cm du point le plus saillant du châssis de la
@@ -1781,16 +1792,17 @@ Art. 265(19)
 
 § 4 Hélicoptères(15)
 Art. 266(15) Avis à l’autorité
-1 La police doit être avisée et le service d’inspection des chantiers(25) et la direction générale des transports(28) doivent
-être préalablement consultés en cas d’utilisation d’un hélicoptère pour le transport de charges dans le cadre de l’activité du
-bâtiment ou du génie civil.
+1 La police doit être avisée et la direction de l’inspectorat de la construction(31) et la direction générale des transports(28)
+
+doivent être préalablement consultées en cas d’utilisation d’un hélicoptère pour le transport de charges dans le cadre de
+l’activité du bâtiment ou du génie civil.
 Engagement
 
-2 L’engagement d’un hélicoptère ne peut faire l’objet d’un préavis favorable du service d’inspection des chantiers(25) et
+2 L’engagement d’un hélicoptère ne peut faire l’objet d’un préavis favorable de la direction de l’inspectorat de la
 
-d’une autorisation du département de la sécurité et de l’économie(28) que s’il n’existe pas d’autres moyens techniques
-adéquats pour effectuer ledit transport ou si le prix de revient de ceux-ci est manifestement disproportionné compte tenu
-des travaux à effectuer.(17)
+construction(31) et d’une autorisation du département de la sécurité et de l’économie(28) que s’il n’existe pas d’autres
+moyens techniques adéquats pour effectuer ledit transport ou si le prix de revient de ceux-ci est manifestement
+disproportionné compte tenu des travaux à effectuer.(17)
 Chute d’installations
 
 3 L’intervenant doit s’assurer que tout risque de chute d’installations ou de matériaux est éliminé, notamment les
@@ -1814,7 +1826,7 @@ fabricant. Au moment du débrayage, les freins doivent entrer immédiatement en 
 Art. 270 Parois protectrices
 1 Les monte-charges doivent avoir au rez-de-chaussée une paroi protectrice d’au moins 1 m de hauteur sur tous les côtés,
 sauf ceux d’accès.(11)
-2 Cette paroi peut être exigée à tous les étages par le service d’inspection des chantiers(25).
+2 Cette paroi peut être exigée à tous les étages par la direction de l’inspectorat de la construction(31).
 
 Art. 271 Accès
 Tous les accès au monte-charge situés plus haut que le rez-de-chaussée doivent être fermés par des barrières mobiles, de
@@ -1839,8 +1851,8 @@ Section 7 Engins de terrassement, de chargement, de manutention et de transport
 Art. 291 Protections
 Les engins doivent être munis de toutes les protections propres à prévenir tout contact involontaire avec leurs parties en
 mouvement et à garantir un accès aisé et sûr aux postes de commande.
-Art. 292 Visibilité
 
+Art. 292 Visibilité
 1 Toutes les positions de l’engin et ses abords immédiats doivent être visibles sans que le conducteur ait à se déplacer d’une
 façon dangereuse ou à s’éloigner des organes de commande.
 2 Les angles de visibilité nulle doivent être réduits le plus possible.
@@ -1909,10 +1921,10 @@ L’entreprise est tenue de faire contrôler tous ses câbles métalliques, sang
 moins, par un vérificateur compétent.
 Art. 308 Essais de résistance
 1 Les cordages, sangles et câbles métalliques doivent être remplacés toutes les fois que leur usure peut compromettre leur
-solidité.(15)
 
-2 Le service d’inspection des chantiers(25) peut exiger en tout temps des essais de résistance des câbles et des cordages
-par un laboratoire agréé.
+solidité.(15)
+2 La direction de l’inspectorat de la construction(31) peut exiger en tout temps des essais de résistance des câbles et des
+cordages par un laboratoire agréé.
 
 Art. 309 Câbles inutilisables
 Il est interdit d’utiliser un câble qui présente soit :
@@ -1980,8 +1992,8 @@ Rails des grues
 
 supplémentaire spécial en cuivre d’une section d’au moins 50 mm2. Ce conducteur spécial doit être raccordé aux
 conducteurs de protection de l’installation fixe, à l’amont de l’interrupteur général, c’est-à-dire avant la canalisation mobile de
-la grue.(18)
 
+la grue.(18)
 Art. 325(18) Tension
 1 Dans les chantiers à ciel ouvert, dans les immeubles en construction et, de façon générale, partout où le sol est humide ou
 mouillé, les installations d’éclairage doivent être alimentées soit :
@@ -2049,18 +2061,18 @@ Saisie
 Art. 331 Responsabilité
 Les contrôles de l’administration ne libèrent pas les intéressés de leurs obligations et de leur responsabilité.
 Art. 332 Suspension des travaux
-1 La suspension immédiate des travaux pour une durée maximum de 48 heures peut être ordonnée par le service
+1 La suspension immédiate des travaux pour une durée maximum de 48 heures peut être ordonnée par la direction de
 
-d’inspection des chantiers(25) si la sécurité des ouvriers ou du public est compromise par un manque de précautions.
+l’inspectorat de la construction(31) si la sécurité des ouvriers ou du public est compromise par un manque de précautions.
 2 Si la durée de cette interdiction doit se prolonger au-delà de 48 heures, elle est ordonnée par arrêté du département(23).
 Art. 333 Accident de chantier
 1 Tout accident de chantier qui provoque un décès ou appelle l’intervention d’un médecin ou l’évacuation d’un blessé doit être
-immédiatement annoncé par téléphone à la police et au service d’inspection des chantiers(25).
-2 Aucune modification ne doit être apportée à l’état des lieux avant que l’enquête et les constatations techniques aient pu
+immédiatement annoncé par téléphone à la police et à la direction de l’inspectorat de la construction(31).
 
+2 Aucune modification ne doit être apportée à l’état des lieux avant que l’enquête et les constatations techniques aient pu
 être faites, sous réserve des mesures destinées à porter secours aux victimes.
-3 Tout dégât matériel important avec ou sans victime doit être également annoncé au service d’inspection des
-chantiers(25).(11)
+3 Tout dégât matériel important avec ou sans victime doit être également annoncé à la direction de l’inspectorat de la
+construction(31).
 
 Art. 334 Contraventions
 Tout contrevenant aux dispositions du présent règlement est passible des peines prévues par la loi sur les constructions et
@@ -2324,3 +2336,13 @@ a. : 43/4, section 6 du chap. II, 76-91, paragraphes 1-2 de la section 2 du chap
 15.06.2016
 
 01.07.2016
+
+31. n.t. : Remplacement de « service d’inspection des chantiers » par « direction de l’inspectorat
+de la construction » : 3/2, 3/3, 3/4, 4/1, 4/3, 6/1, 7/2, 7/4, 9, 18/4, 21/2, 28, 30C/2, 30D/1,
+30D/2, 30D/3, 51/2, 54/6, 55/1c, 60/3, 63, 69, 102/1, 114/1, 116/3, 146/1, 146/3, 147/1,
+157/1, 159, 163/1, 208, 215/1, 215/2, 218/1, 219/2, 227/2, 234, 235/2, 248/2, 260/1,
+266/1, 266/2, 270/2, 308/2, 332/1, 333/1, 333/3
+
+12.04.2017
+
+22.04.2017
