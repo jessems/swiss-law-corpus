@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 4 05.01"
 title: "Règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/174593/fr"
+version: "2017-04-22"
+source: "https://www.lexfind.ch/tolv/174595/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31343"
 format: "pdf"
 ---
@@ -32,7 +32,7 @@ l’économie(27) sont chargés de l’application de la loi et du présent règ
 surveillance.
 Département de l’aménagement, du logement et de l’énergie(27)
 2 Le département de l’aménagement, du logement et de l’énergie(27) est chargé de la prévention des sinistres (chapitre II).
-3 Il délègue tout ou partie de cette compétence au service de la police du feu (ci-après : la police du feu).
+3 Il délègue tout ou partie de cette compétence à la direction de l’inspectorat de la construction(30).
 
 Département de la sécurité et de l’économie(27)
 4 Le département de la sécurité et de l’économie(27) est chargé de la défense contre les sinistres (chapitres III à V).
@@ -47,7 +47,7 @@ Art. 2 Commission consultative
 2 La commission rend ses avis à la majorité des membres présents; le président départage en cas d’égalité des voix.
 3 Elle peut solliciter le concours d’experts.
 
-4 Le secrétariat est assuré par l’office cantonal(24).(15)
+4 Le secrétariat est assuré par l’office cantonal(24).
 Art. 3 Commission en composition restreinte(29)
 1 La commission en composition restreinte prévue par l'article 5A de la loi est convoquée par son président pour l’examen
 annuel du budget de fonctionnement et d’investissement du service d’incendie et de secours.(29)
@@ -85,8 +85,8 @@ En vue de faciliter l’évacuation d’une salle de cinéma, l’exploitant doi
 équivalent, à observer l’emplacement des sorties de secours et à les utiliser en fin de spectacle.
 
 Art. 6 Contrôle
-1 Le contrôle et la surveillance des mesures de prévention et de sécurité incendie dans les entreprises incombent à la police
-du feu.(15)
+1 Le contrôle et la surveillance des mesures de prévention et de sécurité incendie dans les entreprises incombent à la
+direction de l’inspectorat de la construction(30).
 2 Celle-ci peut contrôler en tout temps le respect des mesures prescrites.
 
 3 Les agents chargés de l’application du présent règlement ont accès aux locaux et installations qu’ils ont mission d’inspecter,
@@ -96,7 +96,8 @@ tâche.
 
 Art. 7(15) Frais et émoluments
 
-Le tarif des interventions de l’office cantonal(24) et de la police du feu est fixé par le Conseil d'Etat.
+Le tarif des interventions de l’office cantonal(24) et de la direction de l’inspectorat de la construction(30) est fixé par le
+Conseil d'Etat.
 Art. 8 Délégation aux communes
 1 Le département de l’aménagement, du logement et de l’énergie(27) peut déléguer aux communes le contrôle de l’état de
 
@@ -145,15 +146,17 @@ Art. 14 Composition et effectifs
 l’évacuation ou du transfert.
 2 Les effectifs sont proportionnels à l’importance de l’entreprise et fixés en fonction des dangers auxquels elle est exposée
 ou qu’elle provoque pour le voisinage ou l’environnement.
-3 L'effectif minimum de chaque détachement doit être approuvé par l’office cantonal(24).(15)
+3 L'effectif minimum de chaque détachement doit être approuvé par l’office cantonal(24).
 Art. 15 Instruction et exercices(1)
 1 La formation dépend du type d’entreprise; des exercices sont organisés annuellement.
 
 2 Les entreprises peuvent être appelées à inscrire tout ou partie du personnel de leur service de défense à des cours
 
-d'instruction donnés par l’office cantonal(24).(15)
+d'instruction donnés par l’office cantonal(24).
 3 L'instruction doit être conforme à la loi ainsi qu'aux directives de l’office cantonal(24) et de la Fédération suisse des
+
 sapeurs-pompiers.(15)
+
 Art. 16 Equipement et matériel
 1 L’entreprise acquiert à ses frais le matériel et les équipements nécessaires à son service de défense.
 
@@ -180,7 +183,7 @@ commune.
 a) un chef de corps, son remplaçant et un ou plusieurs officiers;
 b) un sergent-major et un fourrier;
 c) des sergents, caporaux, appointés et sapeurs.
-3 L'organigramme de chaque corps est soumis à l’office cantonal(24).(15)
+3 L'organigramme de chaque corps est soumis à l’office cantonal(24).
 Art. 19 Nomination des officiers(28)
 1 Les nominations et promotions d’officiers sont proposées au département de la sécurité et de l’économie(27) par le
 maire ou le Conseil administratif, conformément à l’article 8 de la loi.
@@ -198,7 +201,7 @@ b) pour les officiers sapeurs-pompiers, la proposition du grade et de la fonctio
 
 c) pour les instructeurs, les préavis de la fédération et du chef du corps concerné;(28)
 d) les attestations de formation requises;(28)
-e) le préavis de l’office cantonal(24).(28)
+e) le préavis de l’office cantonal.(28)
 
 Art. 22 Délai
 Les propositions sont présentées au minimum un mois avant la date de la nomination souhaitée.
@@ -252,8 +255,8 @@ Art. 24A(28) Conditions de promotion et de nomination des instructeurs
 1 Pour être nommé instructeur, le candidat doit avoir accompli la formation de base pour instructeur dispensée par l’office
 
 cantonal ou être issu de l’Ecole suisse d’instructeur sapeur-pompier; le département de la sécurité et de l’économie fixe les
-conditions auxquelles doivent satisfaire les candidats pour entrer dans le cursus de formation.
 
+conditions auxquelles doivent satisfaire les candidats pour entrer dans le cursus de formation.
 2 Les instructeurs portent les grades de lieutenant, premier-lieutenant ou capitaine.
 
 3 Le département de la sécurité et de l’économie définit les grades portés en fonction des formations accomplies.
@@ -331,13 +334,13 @@ l’économie(27).
 
 Chapitre IV Matériel et équipement
 Art. 34 Commission de l’équipement et du matériel
-Le département de la sécurité et de l’économie(27) nomme une commission de l’équipement et du matériel chargée
 
+Le département de la sécurité et de l’économie(27) nomme une commission de l’équipement et du matériel chargée
 d’établir des normes uniformes pour les équipements, le matériel et les véhicules ainsi que pour les achats centralisés.
 Art. 35 Composition
 1 La commission de l’équipement et du matériel est composée :
 
-a) de 2 représentants de l’office cantonal(24);(15)
+a) de 2 représentants de l’office cantonal(24);
 b) de 3 représentants de la fédération;
 c) du chef du service d’incendie et de secours ou de son remplaçant.
 2 Elle est présidée par l'un des représentants de l’office cantonal(24); ce dernier assure le secrétariat.(15)
@@ -355,7 +358,7 @@ Art. 37 Locaux
 en tout temps.
 2 Le nombre et la surface des locaux tiennent compte de l’importance de la population, de la superficie de la commune, des
 voies de communication, de la situation géographique et des risques.
-3 Les plans des nouveaux locaux sont soumis à l’office cantonal(24).(15)
+3 Les plans des nouveaux locaux sont soumis à l’office cantonal(24).
 
 Chapitre V Réseau hydraulique
 Art. 38 Dispositions générales
@@ -407,6 +410,7 @@ bâtiments, sans avoir droit à une indemnité.
 
 Chapitre VI(22) Intervention
 Art. 45(22) Répartition des interventions
+
 1 L’office cantonal(24) détermine la répartition des interventions entre les services de défense, selon qu'ils interviennent
 
 seuls ou de manière mixte.
@@ -454,7 +458,7 @@ Consignes
 – loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 25 janvier 1990, article
 10, lettre d;
 – règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers,
-du 25 juillet 1990, articles 4, 5 et 47(25);(21)
+du 25 juillet 1990, articles 4, 5 et 47(25);
 – norme de protection incendie et directives de l’Association des établissements cantonaux d’assurance incendie
 (AEAI).
 
@@ -463,23 +467,25 @@ Des consignes indiquant le comportement à suivre en cas de sinistre doivent êt
 l’usage du personnel et de la clientèle. Elles doivent attirer l’attention (voir point 1.4.).
 Les consignes sont rédigées en français, sauf cas particuliers. Le texte est clair et concis.
 Le personnel est instruit sur leur application dès son entrée en fonction et régulièrement par la suite.
-Le service de la police du feu peut demander qu’une information complémentaire ou particulière en matière de prévention et
-de sécurité incendie soit remise au personnel.(17)
+La direction de l’inspectorat de la construction(30) peut demander qu’une information complémentaire ou particulière en
+matière de prévention et de sécurité incendie soit remise au personnel.(17)
+
 1.3. Affichage, emplacements
 La consigne doit être protégée par une vitre ou du plexiglas et placée notamment :
 – près de chaque appareil téléphonique à l’usage des responsables et du personnel;
 – sur les tableaux d’affichage destinés au personnel;
 – dans les vestiaires du personnel;
-– à chaque emplacement fixé par le service de la police du feu.(17)
+– à chaque emplacement fixé par la direction de l’inspectorat de la construction(30).
 1.4. Exemple de consigne « en cas de sinistre »
 Le graphisme officiel est représenté aux points 1.10 à 1.14. Le fond est blanc, les flammes sont rouge orangé, le texte est
 noir et les logos en couleurs.
-Des consignes particulières peuvent être réalisées mais doivent toujours obtenir l'approbation du service de la police du feu
-avant leur impression.(17)
+Des consignes particulières peuvent être réalisées mais doivent toujours obtenir l'approbation de la direction de l’inspectorat
+de la construction(30) avant leur impression.(17)
 1.5. Consigne pour hôtels, pensions, hôpitaux et assimilés
 1.6. Consigne « réception »
 Cette consigne est destinée aux collaborateurs qui occupent ce poste, en permanence ou non. Elle indique comment :
 – l’alarme est annoncée depuis les chambres, couloirs ou autres locaux (téléphone, etc.);
+
 – l’alarme est transmise aux sapeurs-pompiers :
 
 par bouton-poussoir d’alarme directe et par appel téléphonique No 118;
@@ -579,7 +585,7 @@ Intervention et évacuation
 – loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 25 janvier 1990, article
 10, lettre d;
 – règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers,
-du 25 juillet 1990, articles 4, 5, 12, alinéa 1, 13 et 47(25);(21)
+du 25 juillet 1990, articles 4, 5, 12, alinéa 1, 13 et 47(25);
 – directive no 3;
 – directive no 5;
 
@@ -619,7 +625,8 @@ utilisé pour s’adresser au public, à la clientèle et aux visiteurs. Selon l
 Dans les crèches, garderies, écoles enfantines et primaires, l’évacuation est ordonnée par gong (dès 9 classes ou locaux
 occupés); dans les autres bâtiments scolaires et assimilés (collèges, universités, etc.) par un message enregistré.
 Pour les aulas et les salles polyvalentes occupés par du public en dehors des horaires scolaires, un système combiné (gong
-et message) doit être installé. Ce type d’installation doit obtenir l’approbation préalable du service de la police du feu.(17)
+et message) doit être installé. Ce type d’installation doit obtenir l’approbation préalable de la direction de l’inspectorat de la
+construction(30).
 2.4. Message
 Le message est diffusé au moyen d’un circuit numérisé, par exemple sur supports « EPROM », « REPROM », « CD », etc. ou
 tout autre système passif ne pouvant pas être effacé par l’utilisateur.
@@ -642,7 +649,7 @@ leçon. Les notes sont diffusées par intermittence, avec une fréquence d’une
 fonctionnement est de 3 minutes.
 2.7. Recherche de personne
 Ce type d’installation n’est admis que dans certains cas, tels que bâtiments hospitaliers et assimilés. Il doit obtenir
-l’approbation préalable du service de la police du feu.(17)
+l’approbation préalable de la direction de l’inspectorat de la construction(30).
 Seuls les bips ayant la possibilité d’afficher un code écrit sont acceptés.
 
 2.8. Postes mobiles (technologie DECT)
@@ -650,7 +657,10 @@ En fonction de l’établissement, le système doit permettre la transmission de
 10 postes mobiles.
 Les alarmes acoustiques sur les postes mobiles doivent être identifiables distinctement des appels téléphoniques. Seuls les
 appareils ayant la possibilité d’afficher un code écrit sont acceptés.
-Dans tous les cas, ce système doit obtenir l’approbation du service de la police du feu avant son installation.(17)
+Dans tous les cas, ce système doit obtenir l’approbation de la direction de l’inspectorat de la construction(30) avant son
+
+installation.(17)
+
 2.9 Appareils téléphoniques
 Ce type d’installation est principalement destiné aux chambres d’hôtels.
 La sonnerie et le message doivent fonctionner au minimum 45 secondes à chaque cycle d’appel. Après repose du combiné,
@@ -669,7 +679,7 @@ secours, pour autant que la capacité totale soit suffisante et que les conditio
 2.11. Cas particuliers, mesures compensatoires
 Dans les établissements où le personnel ne peut remplir les conditions de l’effectif nécessaire à assurer la sécurité des
 personnes, l’évacuation est alors ordonnée automatiquement par l’installation de détection incendie.
-Les modalités d’application sont à définir avec le service de la police du feu.(17)
+Les modalités d’application sont à définir avec la direction de l’inspectorat de la construction(30).
 2.12. Généralités d’exécution concernant les installations d’alarme « évacuation »
 L’alimentation électrique par le secteur doit constituer un circuit distinct protégé par son propre coupe-circuit, signalé
 « installation d’évacuation » et connecté de manière fixe, sans prise.
@@ -690,9 +700,9 @@ Pour les établissements scolaires le ou les dispositifs de commande doivent se 
 − dans la cabine de l’aula (accessible en tout temps) ou de la salle polyvalente;
 − dans la cuisine lorsque cette dernière est utilisée par les cuisines scolaires.
 Un voyant lumineux doit confirmer la mise en fonction de l’installation.
-L’alarme est sans limite de temps, sauf cas particuliers réglés avec le service de la police du feu.(17) L’arrêt doit être manuel
-et indépendant de la mise en fonction. Cet arrêt doit pouvoir être effectué sur la centrale et depuis un autre emplacement à
-définir.
+L’alarme est sans limite de temps, sauf cas particuliers réglés avec la direction de l’inspectorat de la construction(30). L’arrêt
+doit être manuel et indépendant de la mise en fonction. Cet arrêt doit pouvoir être effectué sur la centrale et depuis un autre
+emplacement à définir.
 Les feux type « flash » ou clignotants verts destinés à signaler les sorties de secours, ainsi que ceux installés dans des
 locaux occupés par des personnes ne pouvant entendre l’alarme, doivent être asservis à la commande de l’évacuation. Il en
 est de même pour les systèmes de libération de porte de secours par électro-aimant, là où ces systèmes sont autorisés.
@@ -706,13 +716,15 @@ Service de défense interne
 Intervention, évacuation
 3.1. Bases légales
 – loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 25 janvier 1990, article
+
 10, lettre d;
 – règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers,
+du 25 juillet 1990, articles 4, 5, 12, alinéa 1, 13 à 16 et 47(25);
 
-du 25 juillet 1990, articles 4, 5, 12, alinéa 1, 13 à 16 et 47(25);(21)
 – directive N° 2;
 – norme de protection incendie et directives de l’Association des établissements cantonaux d’assurance incendie
 (AEAI).(7)
+
 3.2. Champ d’application, généralités
 Tous les établissements publics, les entreprises et exploitations publiques ou privées, ainsi que les ouvrages particuliers (ciaprès : entreprises) présentant des risques spéciaux en matière de défense contre l’incendie déterminés à l’article 5 du
 règlement susmentionné sont tenus d’être à même de combattre tout début de sinistre dès son apparition jusqu’à l’arrivée
@@ -785,7 +797,6 @@ subordonnée. Elle doit notamment :
 
 En fonction du genre de l’entreprise, l’office cantonal de la protection de la population et des affaires militaires(24) peut
 demander un équipement minimum tel que salopette ou veste, bottes et casque, conformes aux normes imposées chez les
-
 sapeurs-pompiers.
 Les membres de l’équipe de lutte contre le feu peuvent être distingués par le port d’un brassard rouge.
 3.11. Matériel
@@ -868,7 +879,7 @@ Garde de préservation dans les salles de réunions et de spectacles
 – loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 25 janvier 1990, articles
 6, alinéa 1, 9, alinéa 3, et 10, lettre d;
 – règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers,
-du 25 juillet 1990, articles 5, alinéa 2, lettres e à g, 8 et 47(25);(21)
+du 25 juillet 1990, articles 5, alinéa 2, lettres e à g, 8 et 47(25);
 – norme de protection incendie et directives de l’Association des établissements cantonaux d’assurance incendie
 (AEAI).
 
@@ -936,9 +947,10 @@ d'enfants et tous lieux où des cours sont donnés)
 5.1. Bases légales
 – loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 25 janvier 1990, article
 10, lettres a et d;
-– règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers,
-du 25 juillet 1990, articles 4, 5, alinéa 2, lettre e, et 47(25);(21)
 
+– règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers,
+
+du 25 juillet 1990, articles 4, 5, alinéa 2, lettre e, et 47(25);
 – demeurent réservées, les dispositions de la loi sur les constructions et les installations diverses, du 14 avril 1988, et
 de son règlement d’application, du 27 février 1978;
 – norme de protection incendie et directives de l’Association des établissements cantonaux d’assurance incendie
@@ -998,7 +1010,8 @@ Contrôles alternatifs et périodiques :
 une fois 50 minutes;
 – les extincteurs et les postes incendie à voie axiale doivent être contrôlés périodiquement.
 En cas de défectuosité, ces installations sont immédiatement remises en état.
-Ces contrôles sont inscrits dans le carnet destiné à cet usage et tenu à disposition du service de la police du feu.(17)
+Ces contrôles sont inscrits dans le carnet destiné à cet usage et tenu à disposition de la direction de l’inspectorat de la
+construction(30).
 
 En aucun cas ces contrôles ne remplacent les contrats d’entretien obligatoires conclus auprès des fournisseurs agréés.
 La consigne officielle « en cas de sinistre » est affichée en permanence à proximité des moyens d’alarme (bouton-poussoir,
@@ -1012,10 +1025,10 @@ d’évacuation du bâtiment qu’ils occupent.
 Les moyens d’alarme sont décrits dans la directive N° 2; ils sont étendus et adaptés lors de constructions annexes ou
 provisoires.
 5.11. Exercices
+
 Des exercices d’évacuation doivent être organisés annuellement dans tous les cas au début de la période scolaire
 (septembre-octobre).
 L’office cantonal de la protection de la population et des affaires militaires(24) est avisé de la date de ces exercices en
-
 temps opportun et peut y assister.
 
 Directive No 6(9) Prévention et sécurité incendie
@@ -1094,6 +1107,7 @@ Compétences :
 – en ville de Genève : service d’incendie et de secours;
 – dans les communes : autorité communale.
 Les organisateurs font appel aux autorités susmentionnées pour obtenir une garde de préservation.
+
 Dans tous les cas, les sapeurs-pompiers de garde ou en intervention ne sont pas responsables de l’évacuation du public.
 6.9. Evacuation
 
@@ -1175,11 +1189,11 @@ e) divers :
 – la voie d'accès peut être réalisée en deux bandes de roulement de 1,25 m chacune au minimum et d'une bande
 de verdure centrale de maximum 1 m,
 – si la voie d'accès est réalisée en pavés perforés ou similaire, ses bordures seront clairement délimitées.
+
 7.5. Place de travail
 
 a) résistance : la résistance du sol de la zone de travail doit être de 8 kg/cm2 (pose des vérins);
 b) forme :
-
 – la largeur de la zone de travail doit être de 5 m au minimum,
 – la longueur de la zone de travail doit être de 12 m au minimum,
 – pour les bâtiments de grande longueur, plusieurs places de travail doivent être aménagées, elles doivent être
@@ -1190,6 +1204,7 @@ distantes d'au maximum 20 m,
 – 5 à 8 m pour un bâtiment dont la dernière dalle est < 26 m.
 La dernière dalle correspond à la dernière dalle à atteindre pour le sauvetage.
 c) déclivité : la pente maximum doit être de 11%.
+
 7.6. Stationnement et signalisation
 Les chaussées réservées à l'accès des engins du service du feu doivent être fermées par des potelets ou des chaînes
 pourvus d'une serrure (ou d'un cadenas) type « FEU » des Services industriels de Genève ou d’une clé N° 8 « SCHINDLER »
@@ -1213,10 +1228,10 @@ Légende
 
 a = min. 5 m de largeur (zone de travail)
 b = distance entre la façade et l'axe de la zone de travail :
+
 – min. 5 m à max. 12 m si h < 9 m
 – min. 5 m à max. 10 m si h < 22 m
 – min. 5 m à max. 8 m si h < 26 m
-
 c = min. 3,50 m pour les accès en ligne droite
 d = hauteur libre sous obstacle 4,50 m
 r = rayon intérieur de la chaussée
@@ -1485,3 +1500,10 @@ n.t. : 19 (note), 20, 21/c, 24 (note), 28, 29, 30/2
 16.12.2015
 
 19.12.2015
+
+30. n.t. : Remplacement de « service de la police du feu » par « direction de l’inspectorat de la
+construction » : 1/3, 6/1, 7, directives 1.2, 1.3, 1.4, 2.3, 2.7, 2.8, 2.11, 2.12, 5.8
+
+12.04.2017
+
+22.04.2017
