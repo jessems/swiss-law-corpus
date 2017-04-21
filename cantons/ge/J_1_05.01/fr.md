@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05.01"
 title: "Règlement d’application de la loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/174506/fr"
+version: "2017-04-22"
+source: "https://www.lexfind.ch/tolv/174509/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31332"
 format: "pdf"
 ---
@@ -126,7 +126,7 @@ Prévention incendie
 7 Les compétences de l'office en matière de prévention incendie se limitent au contrôle du respect des dispositions de l'ordonnance 4 et des articles 20, 36 et 40 de l’ordonnance sur la
 prévention des accidents (voies d’évacuation, mesures de protection des travailleurs contre les dangers d'explosion et d'incendie, accessibilité des dispositifs d'alarme et du matériel de
 lutte contre le feu, information des travailleurs).
-8 L'office peut en outre requérir l'avis technique du service de la police du feu.
+8 L'office peut en outre requérir l'avis technique de la direction de l’inspectorat de la construction. (22)
 9 Les compétences du département de l’aménagement, du logement et de l’énergie sont réservées pour le surplus.
 Art. 13(19) Entreprises non industrielles
 Procédure de préavis
@@ -145,7 +145,7 @@ Prévention incendie
 7 Les compétences de l'office en matière de prévention incendie se limitent au contrôle du respect des articles 36 et 40 de l’ordonnance sur la prévention des accidents (protection des
 travailleurs contre les dangers d'explosion et d'incendie, accessibilité des dispositifs d'alarme et du matériel de lutte contre le feu, information des travailleurs). La compétence de l’office
 s’étend également aux entreprises soumises uniquement à la loi fédérale sur l’assurance-accidents, du 20 mars 1981.
-8 L'office peut requérir l'avis technique du service de la police du feu.
+8 L'office peut en outre requérir l'avis technique de la direction de l’inspectorat de la construction. (22)
 9 Les compétences du département de l’aménagement, du logement et de l’énergie sont réservées pour le surplus.
 Art. 14(19)
 Art. 15 Autorisation d'exploiter
@@ -685,69 +685,44 @@ Heures à effectuer
 
 F
 
-1
+1 à
 
-à
+20 30
 
-20
+21 à
 
-30
+50 60
 
-21
-
-à
-
-50
-
-60
-
-51
-
-à
+51 à
 
 100
 
+101 à
+
+500 120
+
+501 à
+
+1 000 160
+
 80
 
-101
+1 001 à
 
-à
+2 000 250
 
-500
+2 001 à
 
-120
-
-501
-
-à
-
-1 000
-
-160
-
-1 001
-
-à
-
-2 000
-
-250
-
-2 001
-
-à
-
-3 000
-
-400
+3 000 400
 
 plus 200 F par tranche de 1 000 heures jusqu'à concurrence d'un maximum de 1 400 F. (19)
-Art. 69(19) Emolument pour la délivrance de l’attestation relative à l’emploi
-L'office perçoit un émolument de 60 F pour la délivrance de l'attestation prévue à l'article 25 de la loi.
+Art. 69(23) Emolument pour la délivrance de l’attestation relative à l’emploi
+1 L'office perçoit un émolument de 60 F pour l'examen de la demande en délivrance de l'attestation visée à l'article 25, alinéa 1, de la loi.
+2 L'émolument relatif au traitement de la demande reste acquis ou dû, même en cas de rejet ou de retrait de cette dernière.
 Art. 69A(19) Emoluments perçus par le service de la main-d’œuvre étrangère
 En matière de main-d'œuvre étrangère, l'office perçoit les émoluments prévus par les dispositions cantonales d'exécution de la loi fédérale sur les étrangers, du 16 décembre 2005, et
 de ses ordonnances. L’article 66 du présent règlement est réservé.
-Art. 69B(8)Emoluments perçus par le service de police du commerce et de lutte contre le travail au noir (21)(19)
+Art. 69B(8)Emoluments perçus par le service de police du commerce et de lutte contre le travail au noir (21)
 1 Des frais de contrôle sont mis à la charge des personnes contrôlées dans la mesure où celles-ci n'ont pas respecté leurs obligations en matière d'annonce et d'autorisation visées à
 l'article 6 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005.
 2 Un tarif horaire de 150 F est appliqué.
@@ -848,6 +823,7 @@ du chap. VI, 73 (note), 73/3, 74, 75/6;
 a. : 9, 14, 38/3, 59/1j, 59/1q (d. : 59/1k-p >> 59/1j-o)
 20. n. : 1A; n.t. : 1 (note)
 21. n.t. : rectification selon 7C/1, B 2 05 (69B (note))
+22. n.t. : 12/8, 13/8
 
 15.02.2006 23.02.2006
 30.05.2006 30.05.2006
@@ -872,3 +848,4 @@ a. : 9, 14, 38/3, 59/1j, 59/1q (d. : 59/1k-p >> 59/1j-o)
 
 27.07.2016 03.08.2016
 01.01.2017 01.01.2017
+12.04.2017 22.04.2017
