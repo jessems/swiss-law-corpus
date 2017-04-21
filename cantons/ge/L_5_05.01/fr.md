@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.01"
 title: "Règlement d’application de la loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2016-11-09"
-source: "https://www.lexfind.ch/tolv/176303/fr"
+version: "2017-04-22"
+source: "https://www.lexfind.ch/tolv/176305/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31498"
 format: "pdf"
 ---
@@ -115,10 +115,9 @@ Art. 6(74) Renvoi
 
 matière de prévention des incendies sont régies par la norme de protection incendie et les directives de l’Association des
 établissements cantonaux d’assurance incendie (AEAI, ci-après : l’Association).
-2 Un exemplaire à jour des normes et directives AEAI reconnues applicables est disponible, pour consultation, auprès du
-
-service de la police du feu. Un extrait des prescriptions de protection incendie peut également être obtenu auprès du service
-de la police du feu.(101)
+2 Un exemplaire à jour des normes et directives AEAI reconnues applicables est disponible, pour consultation, auprès de la
+direction de l’inspectorat de la construction(124). Un extrait des prescriptions de protection incendie peut également être
+obtenu auprès de la direction de l’inspectorat de la construction(124).
 
 Chapitre II Autorisations
 Section 1 Demandes(21)
@@ -147,6 +146,7 @@ arbres à abattre (10 ex.). La signature du plan cadastral par un ingénieur-gé
 l'objet de la demande porte uniquement sur la transformation, la rénovation ou le changement d'affectation d'une
 construction. Il en va de même pour les demandes de renseignement;(119)
 c) (108)
+
 d) (88)
 
 e) plan précisant l’emprise au sol, le gabarit et le volume du projet (10 ex.);(119)
@@ -171,7 +171,6 @@ dérogation à ce calcul, selon les dispositions du règlement relatif aux place
 décembre 2015 (122) (2 ex.);(98)
 
 l) pour les constructions et les installations visées par l'article 15A, alinéa 3, de la loi d'application de la loi fédérale sur la
-
 protection de l'environnement, du 2 octobre 1997, une attestation substances dangereuses, en 2 exemplaires;(108)
 m) tableau pour les calculs au sens de l'article 42, alinéa 3, de l'ordonnance fédérale sur l'aménagement du territoire,
 du 28 juin 2000, et schémas explicatifs, pour les constructions et les installations nécessitant une dérogation au sens
@@ -305,10 +304,9 @@ constructions voisines, pour permettre d’apprécier l’intégration du projet
 4 Pour les établissements dont les constructions et les installations sont soumises à la loi fédérale sur le travail dans
 l’industrie, l’artisanat et le commerce, du 13 mars 1964, ou à la loi fédérale sur l’assurance-accidents, du 20 mars 1981, une
 série complète des documents et plans énumérés à l’alinéa 2, lettres f, k, l et o, doit porter le visa d’examen de l’office
-cantonal de l’inspection et des relations du travail (département de la sécurité et de l’économie(115)).(111)
+cantonal de l’inspection et des relations du travail (département de la sécurité et de l’économie(115)).
 5 Qu'il y ait ou non obligation de construire un abri de protection civile au sens de la législation fédérale, les plans des soussols ou, si la construction n'en comporte pas, ceux du rez-de-chaussée joints à la demande doivent porter le visa
 d'approbation accordé par l’office cantonal de la protection de la population et des affaires militaires.(109)
-
 6 (111)
 
 7 Pour les constructions profondes, à plusieurs étages en sous-sol ou pénétrant de plus de 4 mètres en dessous du niveau
@@ -984,7 +982,7 @@ Art. 62(86) Locaux pour conteneurs et emplacements pour la levée
 
 sélectif des déchets ménagers adaptés à la taille de l'immeuble et au mode de collecte des déchets choisi par la commune.
 Les communes établissent des directives en accord avec le département de l’environnement, des transports et de
-l’agriculture(115).(111)
+l’agriculture(115).
 
 2 Lors de la transformation d'un immeuble non doté d'un local à conteneurs, le département peut exiger la création d'un tel
 local lorsque les circonstances le permettent.
@@ -1137,8 +1135,8 @@ de secours, aux accumulateurs, aux chaufferies, aux locaux abritant les installa
 d'ascenseurs et de monte-charges ainsi qu'aux aires délimitées par des chaînes, doivent être garantis depuis le domaine
 public pour les interventions :
 a) des Services industriels de Genève, du service d'incendie et de secours de la Ville de Genève, de l’office cantonal de
-la protection de la population et des affaires militaires, du service de la police du feu et des compagnies communales
-de sapeurs-pompiers;(109)
+la protection de la population et des affaires militaires, de la direction de l’inspectorat de la construction(124) et des
+compagnies communales de sapeurs-pompiers;(109)
 b) de la police et des entreprises d'ambulances agréées par le Conseil d'Etat, en ce qui concerne les accès aux
 immeubles;
 c) du service de l'environnement et des risques majeurs et du service de l'air, du bruit et des rayonnements non
@@ -1154,7 +1152,7 @@ Art. 105B(24) Mode de fermeture
 1 Les accès aux immeubles et aux installations mentionnées à l’article 105A ne peuvent être verrouillés que par une serrure
 à double cylindre ou un système équivalent agréé par les Service industriels de Genève; lorsqu’il existe plusieurs accès, les
 « portes équipées » de la serrure à double cylindre sont déterminées par les Services industriels de Genève après
-consultation du service de la police du feu(99).(94)
+consultation de la direction de l’inspectorat de la construction(124).
 
 2 Les coffrets « feu », les coffrets de colonnes sèches et les commandes de rappel « ascenseur » doivent être munis d’un
 cylindre de service.
@@ -1181,9 +1179,10 @@ Art. 105E(84) « Clés de service »
 1 Les clés des cylindres de service, dénommées « clés de service », sont détenues par les Services industriels de Genève, le
 
 service d'incendie et de secours de la Ville de Genève, le service de l'environnement et des risques majeurs, le service de l'air,
-du bruit et des rayonnements non ionisants, l'office cantonal de la protection de la population et des affaires militaires, le
-service de la police du feu, les compagnies communales de sapeurs-pompiers, la police et les entreprises d'ambulances
-agréées par le Conseil d'Etat.(112)
+du bruit et des rayonnements non ionisants, l'office cantonal de la protection de la population et des affaires militaires, la
+direction de l’inspectorat de la construction(124), les compagnies communales de sapeurs-pompiers, la police et les
+
+entreprises d'ambulances agréées par le Conseil d'Etat.(112)
 2 Les « clés de service » sont également remises, par les Services industriels de Genève, aux entreprises définies sous
 l’article 105A, alinéa 1, lettre d.(94)
 3 Les propriétaires qui auront formellement demandé que l'accès à leurs immeubles soit strictement réservé aux seuls
@@ -1192,6 +1191,7 @@ hiérarchie limitant cet accès aux seuls services susmentionnés.
 4 Les frais relatifs à la distribution et la gestion des « clés de service » sont facturés aux requérants.
 Art. 105F(24) Sanctions administratives
 Tout usage abusif ou contrefaçon des clés de service expose le contrevenant aux sanctions prévues par la loi.
+
 Art. 105G(84) Réclamation
 Toute décision des Services industriels de Genève prise en application des articles 105B, 105D et 105E, alinéa 2, peut faire
 l'objet, dans les 30 jours dès sa notification, d'une réclamation à ces derniers qui statuent. A défaut, cette décision devient
@@ -1358,7 +1358,7 @@ qu’occasionnellement.
 Art. 157(56) Compétence
 La surveillance et le contrôle des mesures de sécurité incendie dans les établissements existants, au sens de l'article 5 du
 règlement d'application de la loi sur la prévention des sinistres, l'organisation et l'intervention des sapeurs-pompiers, du 25
-juillet 1990, incombent au service de la police du feu.(101)
+juillet 1990, incombent à la direction de l’inspectorat de la construction(124).
 Art. 158(74) Application
 Les établissements actuellement en possession d’une autorisation d’exploiter peuvent être soumis en tout ou partie aux
 dispositions de la présente section ainsi qu’à celles des prescriptions de l’Association s’ils changent de propriétaire, de
@@ -2006,9 +2006,9 @@ Modifications du 5 novembre 2014
 Modifications du 28 janvier 2015
 
 3 Les modifications du 28 janvier 2015 s'appliquent à toutes les demandes d'autorisation déposées après leur entrée en
-vigueur.(119)
 
-Annexes : Croquis I à IX(123).
+vigueur.(119)
+Annexes : Croquis I à IX(123)
 Croquis I
 
 Croquis II
@@ -3127,3 +3127,10 @@ a. : 52/2 phr. 2, 52/5, 62/3, 104, 130, section 1 du chap. VI, 133, 157/2, 175, 
 02.11.2016
 
 09.11.2016
+
+124. n.t. : Remplacement de « service de la police du feu » par « direction de l’inspectorat de la
+construction » : 6/2, 105A/1, 105B/1, 105E/1, 157
+
+12.04.2017
+
+22.04.2017
