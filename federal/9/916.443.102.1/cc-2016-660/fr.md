@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Ordonnance de l'OSAV du 21 novembre 2016 instituant des mesures destinées à prévenir l'introduction en Suisse de l'influenza aviaire présente dans certains Etats membres de l'Union européenne"
 lang: "fr"
-version: "2017-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20170329/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20170329-fr-pdf-a.pdf"
+version: "2017-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20170422/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20170422-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 en Suisse de l’influenza aviaire présente dans certains Etats
 membres de l’Union européenne
-du 21 novembre 2016 (Etat le 29 mars 2017)
+du 21 novembre 2016 (Etat le 22 avril 2017)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -33,22 +33,20 @@ Suisse.
 2 Elle réglemente l’importation de volailles vivantes, de volailles prêtes à pondre, de
 
 poussins d’un jour, d’œufs à couver, de viande de volaille et d’œufs de table en
-provenance de certains Etats membres de l’Union européenne.
-Art. 2
+provenance de certains États membres de l’Union européenne (UE).3
+Art. 24
 
 Importation de volailles vivantes, de volailles prêtes à pondre,
-de poussins d’un jour et d’œufs à couver
+de poussins d’un jour et d’œufs à couver: principe
 
-L’importation de volailles vivantes, de volailles prêtes à pondre, de poussins d’un
+1 L’importation de volailles vivantes, de volailles prêtes à pondre, de poussins d’un
+
 jour et d’œufs à couver en provenance des zones de protection et de surveillance
 figurant en annexe est interdite.
-Art. 3
+2 L’importation de poussins d’un jour est admise si les conditions prévues aux
 
-Importation de viande de volaille
-
-L’importation de viande de volaille en provenance des zones de protection figurant
-en annexe est interdite, sauf si la viande a été soumise au traitement thermique prévu
-dans la directive 2002/99/CE3.
+art. 2a ou 2b sont remplies et si le certificat sanitaire satisfait les conditions prévues
+à l’art. 2c.
 
 RO 2016 3883
 1
@@ -56,16 +54,123 @@ RS 916.40
 2
 RS 916.443.11
 3
-Directive 2002/99/CE du Conseil du 16 décembre 2002 fixant les règles de police sanitaire régissant la production, la transformation, la distribution et l’introduction des produits d’origine animale destinés à la consommation humaine, JO L 18 du 23.1.2003,
-p. 11; modifiée en dernier lieu par le règlement (UE) 2016/429, JO L 84 du 31.3.2016,
-p. 1.
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 20 avr. 2017, en vigueur depuis le
+22 avr. 2017 (RO 2017 2545).
+4
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 20 avr. 2017, en vigueur depuis le
+22 avr. 2017 (RO 2017 2545).
 
 1
 
 916.443.102.1
-Art. 4
+Art. 2a5
 
 Production agricole
+
+Importation de poussins d’un jour en provenance de couvoirs
+expéditeurs situés dans les zones de surveillance
+
+L’importation de poussins d’un jour en provenance de couvoirs expéditeurs situés
+dans les zones de surveillance est admise, si:
+a.
+
+le couvoir expéditeur est agréé conformément à l’art. 6, let. a, ch. i, de la
+directive 2009/158/CE6;
+
+b.
+
+les poussins d’un jour quittent le couvoir expéditeur et la zone de surveillance par transport direct;
+
+c.
+
+les poussins d’un jour sont issus d’œufs à couver de volailles détenues dans
+des établissements agréés conformément à l’art. 6, let. a, ch. i, de la directive
+2009/158/CE;
+
+d.
+
+les établissements des parents sont situés en dehors des zones de protection
+et zones de surveillance, et que
+
+e.
+
+le couvoir peut garantir, par sa logistique et ses conditions de travail,
+qu’aucun contact n’a eu lieu entre les poussins d’un jour et les œufs à couver
+visés aux let. a à d et d’autres œufs à couver et poussins d’un jour issus de
+volailles détenues dans des établissements agréés situés dans des zones de
+protection et de surveillance.
+
+Art. 2b7
+
+Importation de poussins d’un jour issus d’œufs à couver de volailles
+détenues dans les zones de surveillance
+
+L’importation de poussins d’un jour issus d’œufs à couver de volailles détenues dans
+des établissements situées dans les zones de surveillance est admise, si:
+
+5
+6
+
+7
+8
+
+2
+
+a.
+
+les établissements des parents sont agréés conformément à l’art. 6, let. a,
+ch. i, de la directive 2009/158/CE8;
+
+b.
+
+les œufs à couver et leur emballage, ont été désinfectés avant d’être transportés au couvoir expéditeur;
+
+c.
+
+les œufs à couver ont quitté l’établissement des parents et la zone de surveillance par transport direct;
+
+d.
+
+le couvoir expéditeur est agréé conformément à l’art. 6, let. a, ch. i, de la
+directive 2009/158/CE et est situé en dehors des zones de protection et des
+zones de surveillance, et que
+
+e.
+
+la traçabilité des œufs à couver est assurée.
+
+Introduit par le ch. I de l’O de l’OSAV du 20 avr. 2017, en vigueur depuis le 22 avr. 2017
+(RO 2017 2545).
+Directive 2009/158/CE du Conseil du 30 novembre 2009 relative aux conditions de police
+sanitaire régissant les échanges intracommunautaires et les importations en provenance
+des pays tiers de volailles et d’œufs à couver, JO L 343 du 22.12.2009, p. 74; modifiée en
+dernier lieu par la décision d’exécution 2011/879/UE, JO L 343 du 23.12.2011, p. 105.
+Introduit par le ch. I de l’O de l’OSAV du 20 avr. 2017, en vigueur depuis le 22 avr. 2017
+(RO 2017 2545).
+Cf. note de bas de page relative à l’art. 2a, let. a.
+
+Mesures destinées à prévenir l’introduction en Suisse de l’influenza aviaire
+présente dans certains Etats membres de l’UE. O de l’OSAV
+
+Art. 2c9
+
+916.443.102.1
+
+Certificat sanitaire
+
+Les lots de poussins d’un jour qui sont importés conformément aux art. 2a ou 2b
+doivent être accompagnés d’un certificat sanitaire prévu à l’art. 20 et à l’annexe IV
+de la directive 2009/158/CE10 et portant la mention suivante:
+«L’envoi satisfait aux conditions de police sanitaire fixées par la décision
+d’exécution (UE) 2017/247 de la Commission11».
+Art. 3
+
+Importation de viande de volaille
+
+L’importation de viande de volaille en provenance des zones de protection figurant
+en annexe est interdite, sauf si la viande a été soumise au traitement thermique prévu
+dans la directive 2002/99/CE12.
+Art. 4
 
 Importation d’œufs de table
 
@@ -77,7 +182,7 @@ lance figurant en annexe est interdite.
 a.
 
 proviennent des zones de protection, si l’importateur peut établir que les
-conditions posées à l’art. 26, par. 2, de la directive 2005/94/CE4 sont remplies;
+conditions posées à l’art. 26, par. 2, de la directive 2005/94/CE13 sont remplies;
 
 b.
 
@@ -91,8 +196,38 @@ Abrogation d’un autre acte
 
 L’ordonnance de l’OSAV du 14 novembre 2016 instituant des mesures destinées à
 prévenir l’introduction en Suisse de la peste aviaire en provenance de Hongrie est
-abrogée5.
+abrogée14.
+9
+10
+11
+
+12
+
+13
+
+14
+
+Introduit par le ch. I de l’O de l’OSAV du 20 avr. 2017, en vigueur depuis le 22 avr. 2017
+(RO 2017 2545).
+Cf. note de bas de page relative à l’art. 2a, let. a.
+Décision d’exécution (UE) 2017/247 de la Commission du 9 février 2017 concernant des
+mesures de protection motivées par l’apparition de foyers d’influenza aviaire hautement
+pathogène dans certains États membres, JO L 36 du 11.2.2017, p. 62; modifiée en dernier
+lieu par la décision d’exécution (UE) 2017/696, JO L 101 du 13.4.2017, p. 80.
+Directive 2002/99/CE du Conseil du 16 décembre 2002 fixant les règles de police sanitaire régissant la production, la transformation, la distribution et l’introduction des produits d’origine animale destinés à la consommation humaine, JO L 18 du 23.1.2003,
+p. 11; modifiée en dernier lieu par le règlement (UE) 2016/429, JO L 84 du 31.3.2016,
+p. 1.
+Directive 2005/94/CE du Conseil du 20 décembre 2005 concernant des mesures communautaires de lutte contre l’influenza aviaire et abrogeant la directive 92/40/CEE, JO L 10
+du 14.1.2006, p. 16; modifiée en dernier lieu par le règlement (UE) 2016/429, JO L 84 du
+31.3.2016, p. 1.
+[RO 2016 3877]
+
+3
+
+916.443.102.1
 Art. 6
+
+Production agricole
 
 Entrée en vigueur
 
@@ -100,49 +235,36 @@ La présente ordonnance entre en vigueur le 22 novembre 2016.
 
 4
 
-5
-
-2
-
-Directive 2005/94/CE du Conseil du 20 décembre 2005 concernant des mesures communautaires de lutte contre l’influenza aviaire et abrogeant la directive 92/40/CEE, JO L 10
-du 14.1.2006, p. 16; modifiée en dernier lieu par le règlement (UE) 2016/429, JO L 84 du
-31.3.2016, p. 1.
-[RO 2016 3877]
-
 Mesures destinées à prévenir l’introduction en Suisse de l’influenza aviaire
 présente dans certains Etats membres de l’UE. O de l’OSAV
 
 916.443.102.1
 
-Annexe6
+Annexe15
 (art. 2 à 4)
 
-Etats membres et zones concernés
+États membres et zones concernés
 1
 
-Etats membres de l’UE dans lesquels des zones de protection et
+États membres de l’UE dans lesquels des zones de protection et
 de surveillance sont délimitées
 
 Allemagne
-Autriche
 Bulgarie
-Croatie
-Espagne
 France
+Grèce
 Hongrie
 Italie
-Pologne
 République tchèque
 Roumanie
-Royaume-Uni
 
 2
 
-Zones de protection et zones de surveillance dans les Etats
+Zones de protection et zones de surveillance dans les États
 membres concernés
 
 Les zones de protection et les zones de surveillance au sens des art. 2 à 4 délimitées
-dans les Etats membres de l’UE figurant sous ch. 1 sont inscrites dans la décision
+dans les États membres de l’UE figurant sous ch. 1 sont inscrites dans la décision
 d’exécution suivante:
 Acte de l’UE
 
@@ -151,21 +273,22 @@ Titre et date de publication de l’acte et dates de publication des actes modif
 Décision d’exécution
 (UE) 2017/247
 
-Décision d’exécution (UE) 2017/247 de la Commission du 9 février
-2017 concernant des mesures de protection motivées par l’apparition
-de foyers d’influenza aviaire hautement pathogène dans certains États
-membres, JO L 36 du 11.2.2017, p. 62; modifiée en dernier lieu par la
-décision d’exécution (UE) 2017/554, JO L 79 du 24.3.2017, p. 15.
+Décision d’exécution (UE) 2017/247 de la Commission du
+9 février 2017 concernant des mesures de protection motivées par
+l’apparition de foyers d’influenza aviaire hautement pathogène
+dans certains États membres, JO L 36 du 11.2.2017, p. 62; modifiée
+en dernier lieu par la décision d’exécution (UE) 2017/696, JO L 101
+du 13.4.2017, p. 80.
 
-6
+15
 
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 27 mars 2017, en vigueur depuis le
-29 mars 2017 (RO 2017 2167).
+Nouvelle teneur selon le ch. II de l’O de l’OSAV du 20 avr. 2017, en vigueur depuis le
+22 avr. 2017 (RO 2017 2545).
 
-3
+5
 
 916.443.102.1
 
-4
+6
 
 Production agricole
