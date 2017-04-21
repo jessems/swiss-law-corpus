@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GE"
 number: "F 4 05.08"
-title: "Règlement fixant le tarif des émoluments applicables aux interventions effectuées par l’office cantonal de la protection de la population et des affaires militaires et le service de la police du feu"
+title: "Règlement fixant le tarif des émoluments applicables aux interventions effectuées par l’office cantonal de la protection de la population et des affaires militaires et la direction de l’inspectorat de la construction"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/170497/fr"
+version: "2017-04-22"
+source: "https://www.lexfind.ch/tolv/170498/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30950"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 Règlement fixant le tarif des émoluments
 applicables aux interventions effectuées par
 l’office cantonal de la protection de la population
-et des affaires militaires(8) et le service de la
-police du feu (6)
+et des affaires militaires et la direction de
+l’inspectorat de la construction(10)
 (REmFeu)
 
 F 4 05.08
@@ -28,8 +28,8 @@ vu l’article 7 du règlement d’application de la loi sur la prévention des 
 vu l’article 10 de la loi sur le ramonage et les contrôles spécifiques des émanations de fumée, du 17 décembre 1981, (2)
 arrête :
 Art. 1 (2) Tarif applicable
-Le tarif applicable par l’office cantonal de la protection de la population et des affaires militaires (8) (ci-après : l’office cantonal (8)) et le service de la police du feu (ci-après : la police du
-feu) pour leurs interventions est le suivant :(6)
+Le tarif applicable par l’office cantonal de la protection de la population et des affaires militaires (ci-après : l’office cantonal) et la direction de l’inspectorat de la construction (ci-après :
+l’inspectorat de la construction) pour leurs interventions est le suivant : (10)
 a) intervention d'un chef de service,
 par heure :
 
@@ -55,8 +55,9 @@ par heure :
 
 80 F
 
-Art. 2 (5) Gratuité
-Les inspections et les contrôles décidés par l’office cantonal (8) et la police du feu ainsi que ceux demandés par des services et organismes officiels sont effectués gratuitement.
+Art. 2 (10) Gratuité
+Les inspections et les contrôles décidés par l’office cantonal et l’inspectorat de la construction ainsi que ceux demandés par des services et organismes officiels sont effectués
+gratuitement.
 Art. 3 Interventions ultérieures
 1 L’émolument pour les contrôles supplémentaires, déplacements compris, ainsi que pour chaque intervention qui n’a pu être effectuée du fait de l’exploitant, est en principe calculé sur
 la base du tarif fixé à l’article 1.(3)
@@ -77,7 +78,7 @@ Intitulé
 F 4 05.08
 
 R fixant le tarif des émoluments applicables aux interventions effectuées par l’office cantonal de la protection
-de la population et des affaires militaires et le service de la police du feu
+de la population et des affaires militaires et la direction de l’inspectorat de la construction
 
 Date
 d'adoption
@@ -85,29 +86,7 @@ d'adoption
 Entrée en
 vigueur
 
-21.01.1991
-
-31.01.1991
-
-04.05.1992
-27.07.1994
-31.01.1996
-30.05.2006
-22.07.2009
-29.06.2011
-03.09.2012
-04.03.2013
-15.05.2014
-
-14.05.1992
-04.08.1994
-08.02.1996
-30.05.2006
-30.07.2009
-07.07.2011
-03.09.2012
-04.03.2013
-15.05.2014
+21.01.1991 31.01.1991
 
 Modifications :
 1. n.t. : 4
@@ -119,3 +98,26 @@ Modifications :
 7. n.t. : rectification selon 7C/1, B 2 05 (4)
 8. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 1 phr. 1, 2, 3A/1)
 9. n.t. : rectification selon 7C/1, B 2 05 (4)
+10. n.t. : intitulé du règlement, 1 phr. 1, 2
+
+04.05.1992
+27.07.1994
+31.01.1996
+30.05.2006
+22.07.2009
+29.06.2011
+03.09.2012
+04.03.2013
+15.05.2014
+12.04.2017
+
+14.05.1992
+04.08.1994
+08.02.1996
+30.05.2006
+30.07.2009
+07.07.2011
+03.09.2012
+04.03.2013
+15.05.2014
+22.04.2017
