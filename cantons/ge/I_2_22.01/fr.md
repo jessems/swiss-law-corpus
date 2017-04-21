@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 22.01"
 title: "Règlement d'exécution de la loi sur la restauration, le débit de boissons, l'hébergement et le divertissement"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/180362/fr"
+version: "2017-04-22"
+source: "https://www.lexfind.ch/tolv/180364/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31995"
 format: "pdf"
 ---
@@ -259,8 +259,8 @@ requise).
 Examen des conditions relatives à l'entreprise (art. 11 de la loi)
 
 4 Doivent être joints, selon les cas, lorsque l’examen des conditions relatives à l’entreprise est nécessaire, les documents ci-dessous :
-a) autorisation de mise en service délivrée par le service de la police du feu, pour les établissements ouverts à un large public au sens de l’article 38 du règlement d’application
-de la loi sur les constructions et les installations diverses, du 27 février 1978;
+a) autorisation de mise en service délivrée par la direction de l’inspectorat de la construction, pour les établissements ouverts à un large public au sens de l’article 38 du
+règlement d’application de la loi sur les constructions et les installations diverses, du 27 février 1978; (3)
 b) attestation de conformité établie par un mandataire professionnellement qualifié ou permis d'occuper au sens de l’article 7, alinéas 1 à 3, respectivement 4, de la loi sur les
 constructions et les installations diverses, du 14 avril 1988;
 c) plan de l’établissement précis et coté, en 2 exemplaires. Celui-ci doit comprendre tous les étages accessibles au public, indiquer l’affectation des différentes pièces,
@@ -320,7 +320,7 @@ b) thème 2 – Cuisine et hygiène :
 8° cuisine;
 c) thème 3 – Protection des travailleurs :
 9° santé et sécurité au travail,
-10° connaissances de droit (Titre X du code des obligations, CCNT),
+10° connaissances de droit (titre 10 du code des obligations, CCNT),
 11° salaires et assurances sociales;
 d) thème 4 – Gestion :
 12° comptabilité,
@@ -1129,11 +1129,14 @@ Entrée en vigueur
 26.10.2016
 
 01.01.2017
+12.04.2017
 
 01.01.2017
+22.04.2017
 
 Modifications :
 1. n. : (d. : 49/4-8 >> 49/5-9) 49/4;
 n.t. : 4/4, 5/2, 5/3, 21/4, 33/16, 35/21, 49/1, 50/5, 56/2, 56/10;
 a. : 50/3 (d. : 50/4 >> 50/3), 50/5-6 ( d. : 50/7-9 >> 50/4-6), 53/2 ( d. : 53/3-6 >> 53/2-5)
 2. n.t. : rectification selon 7C/1, B 2 05 (3/2, 5/2a)
+3. n.t. : 20/4a
