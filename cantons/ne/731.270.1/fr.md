@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "731.270.1"
 title: "Arrêté d'application de la loi sur l'approvisionnement en énergie électrique"
 lang: "fr"
-version: "2016-04-13"
-source: "https://www.lexfind.ch/tolv/54689/fr"
+version: "2017-04-25"
+source: "https://www.lexfind.ch/tolv/54690/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10281"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi sur l'approvisionnement en énergie électrique
 (ALAEE)
 
 Etat au
-13 avril 2016
+25 avril 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'approvisionnement en énergie électrique (LAEE), du
@@ -50,19 +50,19 @@ Communes:
 
 Eli10 SA
 
-Boudry, Cornaux, Milvignes (localités
-d'Auvernier et de Bôle)
+Boudry, Cornaux, Le Landeron,
+Milvignes (localités d'Auvernier et de
+Bôle), Saint-Blaise
 
 Groupe E SA
 
-Bevaix, Brot-Dessous, Brot-Plamboz,
-Corcelles-Cormondrèche, Cressier,
-Enges, Fresens, Gorgier, La Brévine,
-La Chaux-du-Milieu, La Côte-auxFées, La Sagne, La Tène, Le
-Cerneux-Péquignot, Les Ponts-deMartel, Les Verrières, Lignières,
-Milvignes (localité de Colombier),
-Montalchez, Rochefort, Saint-AubinSauges, Val-de-Ruz, Val-de-Travers,
-Valangin, Vaumarcus
+Bevaix, Brot-Plamboz, CorcellesCormondrèche, Cressier, Enges,
+Fresens, Gorgier, La Brévine, La
+Chaux-du-Milieu, La Côte-aux-Fées,
+La Sagne, La Tène, Le CerneuxPéquignot, Les Ponts-de-Martel, Les
+Verrières, Lignières, Milvignes (localité
+de Colombier), Montalchez, Rochefort,
+Saint-Aubin-Sauges, Valangin, Val-deRuz, Val-de-Travers, Vaumarcus
 
 La Goule St-Imier
 
@@ -80,8 +80,8 @@ départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31),
 er
 1 août 2013.
 3)
-Teneur selon A du 22 mai 2013 (FO 2013 N° 21) avec effet immédiat, A du 6 juillet 2015 (FO
-2015 N° 27) avec effet immédiat et A du 13 avril 2016 (FO 2016 N° 15) avec effet immédiat
+Teneur selon A du 6 juillet 2015 (FO 2015 N° 27) avec effet immédiat, A du 13 avril 2016 (FO
+2016 N° 15) avec effet immédiat et A du 25 avril 2017 (FO 2017 N° 17) avec effet immédiat
 
 1
 
@@ -94,17 +94,9 @@ SI La Neuveville
 
 Une petite partie isolée du Landeron
 
-SI Le Landeron
-
-Le Landeron
-
 SI Peseux
 
 Peseux
-
-SI Saint-Blaise
-
-Saint-Blaise
 
 Viteos SA
 
