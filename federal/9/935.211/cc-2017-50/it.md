@@ -4,549 +4,275 @@ sr: "935.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/50"
 title: "Ordinanza del 2 dicembre 2016 concernente Svizzera Turismo"
 lang: "it"
-version: "2017-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/50/20170201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-50-20170201-it-pdf-a.pdf"
-format: "pdf"
+version: "2017-04-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/50/20170425/it/xml/fedlex-data-admin-ch-eli-cc-2017-50-20170425-it-xml-5.xml"
+format: "akn"
 ---
 
-Ordinanza
-concernente Svizzera Turismo
-
 935.211
 
-del 2 dicembre 2016 (Stato 1° febbraio 2017)
+Ordinanza <br>concernente Svizzera Turismo
+
+del 2 dicembre 2016 (Stato 25 aprile 2017)
 
 Il Consiglio federale svizzero,
-visto l’articolo 4 capoverso 2 della legge federale del 21 dicembre 19551
-concernente Svizzera Turismo,
+
+visto l’articolo 4 capoverso 2 della legge federale del 21 dicembre 1955[^1] <br>concernente Svizzera Turismo,
+
 ordina:
 
-Sezione 1: Organizzazione
-Art. 1
+# Sezione 1: Organizzazione
 
-Sede e disposizioni per l’adempimento del mandato
+###### Art. 1 Sede e disposizioni per l’adempimento del mandato
 
-1 Svizzera Turismo orienta la sua attività ai bisogni del mercato. Collabora stretta-
+<sup>1</sup> Svizzera Turismo orienta la sua attività ai bisogni del mercato. Collabora strettamente con i promotori locali del turismo e con altre cerchie interessate all’immagine della Svizzera.
 
-mente con i promotori locali del turismo e con altre cerchie interessate all’immagine
-della Svizzera.
-2 Stabilisce le esigenze relative alle campagne comuni e provvede a riunire i mezzi
-finanziari necessari al promovimento della domanda.
-3 Ha sede a Zurigo.
-4 Può costituire imprese o partecipare a imprese se ciò è necessario per adempiere il
+<sup>2</sup> Stabilisce le esigenze relative alle campagne comuni e provvede a riunire i mezzi finanziari necessari al promovimento della domanda.
 
-mandato legale.
-Art. 2
+<sup>3</sup> Ha sede a Zurigo.
 
-Vigilanza
+<sup>4</sup> Può costituire imprese o partecipare a imprese se ciò è necessario per adempiere il mandato legale.
 
-Svizzera Turismo è sottoposta alla vigilanza della Segreteria di Stato dell’economia
-(SECO).
-Art. 3
+###### Art. 2 Vigilanza
 
-Organi
+Svizzera Turismo è sottoposta alla vigilanza della Segreteria di Stato dell’economia (SECO).
 
-1 Gli organi di Svizzera Turismo sono:
+###### Art. 3 Organi
 
-a.
+<sup>1</sup>
 
-l’assemblea generale;
+Gli organi di Svizzera Turismo sono:
 
-b.
+- a. l’assemblea generale;
+- b. il comitato;
+- c. la direzione;
+- d. l’ufficio di revisione.
 
-il comitato;
+<sup>2</sup> Sotto il profilo del personale gli organi di Svizzera Turismo sono indipendenti gli uni dagli altri.
 
-c.
+###### Art. 4 Membri
 
-la direzione;
+<sup>1</sup>
 
-d.
+Possono far parte di Svizzera Turismo:
 
-l’ufficio di revisione.
+- a. gli enti di diritto pubblico;
+- b. gli istituti della Confederazione e dei Cantoni;
+- c. le persone fisiche e giuridiche e le società di persone domiciliate in Svizzera.
 
-2 Sotto il profilo del personale gli organi di Svizzera Turismo sono indipendenti gli
-uni dagli altri.
+<sup>2</sup> Il comitato si pronuncia circa la loro ammissione. Una decisione di diniego può essere impugnata presso l’assemblea generale.
 
-RU 2017 185
-1
-RS 935.21
+<sup>3</sup> La Confederazione è membro di Svizzera Turismo e nell’assemblea generale ha una quota di voto del 20 per cento. In tale funzione è rappresentata dalla SECO.
 
-1
+###### Art. 5 Quota annua e altre prestazioni finanziarie dei membri
 
-935.211
-Art. 4
+<sup>1</sup> La quota annua ammonta a 1810 franchi. Il comitato adegua periodicamente questo importo al rincaro.
 
-Servizi
+<sup>2</sup> Svizzera Turismo può concludere con i diversi membri accordi inerenti a prestazioni finanziarie supplementari.
 
-Membri
+###### Art. 6 Prestazioni e agevolazioni per i membri
 
-1 Possono far parte di Svizzera Turismo:
+<sup>1</sup> Le prestazioni che Svizzera Turismo fornisce a favore dei membri e d’intesa con essi sono fatturate direttamente a questi ultimi.
 
-a.
+<sup>2</sup> I membri beneficiano di agevolazioni nel campo della consulenza in materia d’offerta e in quello delle campagne comuni oggetto di un appalto.
 
-gli enti di diritto pubblico;
+###### Art. 7 Convocazione dell’assemblea generale
 
-b.
+<sup>1</sup> L’assemblea generale ordinaria tiene una seduta all’anno su convocazione del comitato, che indice anche l’ordine del giorno. È diretta dal presidente del comitato.
 
-gli istituti della Confederazione e dei Cantoni;
+<sup>2</sup> Le assemblee generali straordinarie sono convocate su proposta del Consiglio federale, del comitato o di un quinto dei membri.
 
-c.
+<sup>3</sup> La convocazione deve avvenire per scritto almeno un mese prima della data dell’assemblea generale.
 
-le persone fisiche e giuridiche e le società di persone domiciliate in Svizzera.
+###### Art. 8 Diritti di voto dei membri e capacità di deliberare dell’assemblea generale
 
-2 Il comitato si pronuncia circa la loro ammissione. Una decisione di diniego può
+<sup>1</sup> Ogni membro dispone di un voto.
 
-essere impugnata presso l’assemblea generale.
-3 La Confederazione è membro di Svizzera Turismo e nell’assemblea generale ha
+<sup>2</sup> Se un membro fornisce prestazioni finanziarie supplementari, gli viene attribuito un voto supplementare per ogni frazione corrispondente alla quota annua.
 
-una quota di voto del 20 per cento. In tale funzione è rappresentata dalla SECO.
-Art. 5
+<sup>3</sup> Un membro non può accumulare più di un quinto dei voti che possono essere emessi all’assemblea generale.
 
-Quota annua e altre prestazioni finanziarie dei membri
+<sup>4</sup> L’assemblea generale è valida indipendentemente dal numero dei votanti presenti.
 
-1 La quota annua ammonta a 1810 franchi. Il comitato adegua periodicamente questo
+<sup>5</sup> L’assemblea generale decide e nomina secondo la maggioranza assoluta dei voti validi. Se la maggioranza assoluta non è raggiunta, nel turno successivo vale la maggioranza relativa.
 
-importo al rincaro.
-2 Svizzera Turismo può concludere con i diversi membri accordi inerenti a presta-
-
-zioni finanziarie supplementari.
-Art. 6
-
-Prestazioni e agevolazioni per i membri
-
-1 Le prestazioni che Svizzera Turismo fornisce a favore dei membri e d’intesa con
-
-essi sono fatturate direttamente a questi ultimi.
-2I
-
-membri beneficiano di agevolazioni nel campo della consulenza in materia
-d’offerta e in quello delle campagne comuni oggetto di un appalto.
-Art. 7
-
-Convocazione dell’assemblea generale
-
-1 L’assemblea generale ordinaria tiene una seduta all’anno su convocazione del
-
-comitato, che indice anche l’ordine del giorno. È diretta dal presidente del comitato.
-2 Le
-
-assemblee generali straordinarie sono convocate su proposta del Consiglio
-federale, del comitato o di un quinto dei membri.
-
-3 La
-
-convocazione deve avvenire per scritto almeno un mese prima della data
-dell’assemblea generale.
-Art. 8
-
-Diritti di voto dei membri e capacità di deliberare dell’assemblea
-generale
-
-1 Ogni membro dispone di un voto.
-2 Se un membro fornisce prestazioni finanziarie supplementari, gli viene attribuito
-un voto supplementare per ogni frazione corrispondente alla quota annua.
-3 Un membro non può accumulare più di un quinto dei voti che possono essere
-
-emessi all’assemblea generale.
-4 L’assemblea generale è valida indipendentemente dal numero dei votanti presenti.
-
-2
-
-Svizzera Turismo. O
-
-935.211
-
-5 L’assemblea generale decide e nomina secondo la maggioranza assoluta dei voti
-
-validi. Se la maggioranza assoluta non è raggiunta, nel turno successivo vale la
-maggioranza relativa.
-Art. 9
-
-Compiti dell’assemblea generale
+###### Art. 9 Compiti dell’assemblea generale
 
 L’assemblea generale ha i seguenti compiti:
-a.
 
-nomina sei membri del comitato;
+- a. nomina sei membri del comitato;
+- b.[^2] approva il rapporto annuale e il conto annuale;
+- c. si pronuncia su proposte dei membri presentate per scritto almeno 14 giorni prima;
+- d. tratta gli affari che le sono sottoposti dal comitato;
+- e. decide in merito al discarico del comitato;
+- f. nomina l’ufficio di revisione;
+- g. può revocare l’ufficio di revisione.
 
-b.
+###### Art. 10 Composizione del comitato, nomina e indennizzo dei membri del comitato
 
-approva il rapporto d’esercizio e il conto annuale;
+<sup>1</sup> Il comitato si compone del presidente e di altri dodici membri. Il rapporto contrattuale tra loro e Svizzera Turismo è disciplinato dal Codice delle obbligazioni[^3].
 
-c.
+<sup>2</sup>
 
-si pronuncia su proposte dei membri presentate per scritto almeno 14 giorni
-prima;
+Il Consiglio federale nomina:
 
-d.
+- a. sei membri del comitato;
+- b. il presidente.
 
-tratta gli affari che le sono sottoposti dal comitato;
+<sup>3</sup> Il Consiglio federale designa il vicepresidente, che viene scelto in seno al comitato.
 
-e.
+<sup>4</sup> L’assemblea generale nomina gli altri sei membri del comitato. A questa nomina non partecipano i rappresentanti della Confederazione.
 
-decide in merito al discarico del comitato;
+<sup>5</sup> La durata del mandato è di quattro anni. È possibile essere rinominati per due volte.
 
-f.
+<sup>6</sup> In singoli casi motivati il Consiglio federale può prorogare al massimo a 16 anni la durata del mandato di uno dei membri del comitato da esso nominato. L’assemblea generale può avvalersi dello stesso diritto con i membri da essa nominati.
 
-nomina l’ufficio di revisione;
+<sup>7</sup> I membri del comitato possono essere revocati per motivi gravi dall’organo che li ha nominati.
 
-g.
+<sup>8</sup> Al momento della nomina dei membri del comitato occorre badare affinché le regioni turistiche del Paese, gli enti responsabili in materia, le regioni linguistiche e i sessi siano adeguatamente rappresentati.
 
-può revocare l’ufficio di revisione.
+<sup>9</sup> I membri del comitato hanno diritto, a prescindere dal grado di occupazione, a un onorario forfettario e a indennità giornaliere per la partecipazione alle riunioni del comitato. L’importo degli onorari forfettari e delle indennità giornaliere dei membri del comitato è disciplinato nell’allegato. Il numero massimo di indennità giornaliere è di 12 l’anno. Per quanto concerne l’onorario e le altre condizioni contrattuali concordate con queste persone si applicano per analogia le disposizioni dell’ordinanza del 19 dicembre 2003[^4] sulla retribuzione dei quadri.[^5]
 
-Art. 10
+###### Art. 11 Obblighi dei membri del comitato
 
-Composizione del comitato, nomina e indennizzo dei membri del
-comitato
+<sup>1</sup> I membri del comitato adempiono i loro compiti e obblighi con la dovuta cura e tutelano in buona fede gli interessi di Svizzera Turismo.
 
-1 Il comitato si compone del presidente e di altri dodici membri. Il rapporto contrat-
+<sup>2</sup> I candidati alla nomina nel Comitato dichiarano le loro relazioni d’interesse all’organo preposto alla nomina.
 
-tuale tra loro e Svizzera Turismo è disciplinato dal Codice delle obbligazioni2.
-2 Il Consiglio federale nomina:
+<sup>3</sup> I membri del comitato comunicano costantemente al comitato eventuali cambiamenti intervenuti nelle loro relazioni d’interesse.
 
-a.
+<sup>4</sup> Se il comitato reputa che una relazione d’interesse sia incompatibile con l’appartenenza al comitato, ne informa l’organo che ha nominato il membro in questione.
 
-sei membri del comitato;
+<sup>5</sup> Il comitato rende note nel rapporto annuale le relazioni d’interesse dei suoi membri e adotta misure organizzative per prevenire conflitti di interesse.
 
-b.
+<sup>6</sup> I membri sono tenuti al segreto d’ufficio durante il loro mandato in seno al comitato e anche dopo la sua cessazione.
 
-il presidente.
-
-3 Il Consiglio federale designa il vicepresidente, che viene scelto in seno al comitato.
-4 L’assemblea generale nomina gli altri sei membri del comitato. A questa nomina
-
-non partecipano i rappresentanti della Confederazione.
-5 La durata del mandato è di quattro anni. È possibile essere rinominati per due
-
-volte.
-6 In singoli casi motivati il Consiglio federale può prorogare al massimo a 16 anni la
-
-durata del mandato di uno dei membri del comitato da esso nominato. L’assemblea
-generale può avvalersi dello stesso diritto con i membri da essa nominati.
-7 I membri del comitato possono essere revocati per motivi gravi dall’organo che li
-ha nominati.
-8 Al momento della nomina dei membri del comitato occorre badare affinché le
-
-regioni turistiche del Paese, gli enti responsabili in materia, le regioni linguistiche e i
-sessi siano adeguatamente rappresentati.
-9 I membri del comitato hanno diritto, a prescindere dal grado di occupazione, a un
-onorario forfettario e a indennità giornaliere per la partecipazione alle riunioni del
-2
-
-RS 220
-
-3
-
-935.211
-
-Servizi
-
-comitato. L’importo degli onorari forfettari e delle aliquote giornaliere dei membri
-del comitato è disciplinato nell’allegato. Il numero massimo di indennità giornaliere
-è di 12 l’anno. Per quanto concerne l’onorario e le altre condizioni contrattuali
-concordate con queste persone si applicano per analogia le disposizioni
-dell’ordinanza del 19 dicembre 20033 sulla retribuzione dei quadri.
-Art. 11
-
-Obblighi dei membri del comitato
-
-1 I membri del comitato adempiono i loro compiti e obblighi con la dovuta cura e
-
-tutelano in buona fede gli interessi di Svizzera Turismo.
-2I
-
-candidati alla nomina nel Comitato dichiarano le loro relazioni d’interesse
-all’organo preposto alla nomina.
-
-3 I membri del comitato comunicano costantemente al comitato eventuali cambia-
-
-menti intervenuti nelle loro relazioni d’interesse.
-4 Se
-
-il comitato reputa che una relazione d’interesse sia incompatibile con
-l’appartenenza al comitato, ne informa l’organo che ha nominato il membro in
-questione.
-
-5 Il comitato rende note nel rapporto annuale le relazioni d’interesse dei suoi membri
-
-e adotta misure organizzative per prevenire conflitti di interesse.
-6 I membri sono tenuti al segreto d’ufficio durante il loro mandato in seno al comi-
-
-tato e anche dopo la sua cessazione.
-Art. 12
-
-Compiti del comitato
+###### Art. 12 Compiti del comitato
 
 Il comitato ha i seguenti compiti:
 
-3
+- a. convoca l’assemblea generale annuale e indice l’ordine del giorno;
+- b. presenta proposte al Consiglio federale per la nomina del presidente e la designazione del vicepresidente;
+- c. decide in merito alla costituzione, alla modifica e alla risoluzione del rapporto di lavoro con il direttore e ne stabilisce la retribuzione; la costituzione e la risoluzione del rapporto di lavoro sottostanno all’approvazione del Consiglio federale;
+- d. su richiesta del direttore decide in merito alla costituzione, alla modifica e alla risoluzione dei rapporti di lavoro degli altri membri della direzione;
+- e. esercita la vigilanza sulla direzione;
+- f. su proposta del direttore decide in merito all’apertura, alla trasformazione e alla chiusura di rappresentanze;
+- g. provvede a un adeguato sistema di controllo interno e di gestione dei rischi;
+- h. emana il regolamento organizzativo;
+- i. emana il regolamento del personale;
+- j. approva la strategia di marketing e il preventivo;
+- k. elabora e adotta per ogni esercizio un rapporto annuale che sottopone per approvazione all’assemblea generale e chiede il discarico; il rapporto annuale comprende il conto annuale e la relazione annuale;
+- l. invita i membri di Svizzera Turismo a una conferenza consultiva annuale; durante questa conferenza la strategia di marketing viene valutata e coordinata con le altre attività in materia di comunicazione e di marketing;
+- m. promuove la collaborazione con i finanziatori volontari.
 
-4
+###### Art. 13 Direzione
 
-a.
+<sup>1</sup> La direzione è l’organo operativo. È posta sotto la guida di un direttore.
 
-convoca l’assemblea generale annuale e indice l’ordine del giorno;
+<sup>2</sup>
 
-b.
+La direzione ha in particolare i seguenti compiti:
 
-presenta proposte al Consiglio federale per la nomina del presidente e la
-designazione del vicepresidente;
+- a. gestisce gli affari;
+- b. elabora le basi decisionali per il comitato;
+- c. presenta regolarmente un rapporto al comitato e lo informa senza indugio in caso di eventi particolari;
+- d. rappresenta Svizzera Turismo all’esterno;
+- e. decide in merito alla costituzione, alla modifica e alla risoluzione dei rapporti di lavoro del personale di Svizzera Turismo; per il personale all’estero assunto in base al diritto locale questa competenza può essere delegata al responsabile della rappresentanza all’estero;
+- f. adempie tutti i compiti che la presente ordinanza non attribuisce a un altro organo.
 
-c.
+###### Art. 14 Statuto del personale
 
-decide in merito alla costituzione, alla modifica e alla risoluzione del rapporto di lavoro con il direttore e ne stabilisce la retribuzione; la costituzione
-e la risoluzione del rapporto di lavoro sottostanno all’approvazione del Consiglio federale;
+<sup>1</sup> Il personale di Svizzera Turismo attivo in Svizzera sottostà al Codice delle obbligazioni[^6].
 
-d.
+<sup>2</sup> Il personale di Svizzera Turismo attivo all’estero è assunto in base al Codice delle obbligazioni o al diritto interno determinante.
 
-su richiesta del direttore decide in merito alla costituzione, alla modifica e
-alla risoluzione dei rapporti di lavoro degli altri membri della direzione;
+###### Art. 15 Ufficio di revisione
 
-e.
+<sup>1</sup> L’ufficio di revisione verifica il conto annuale e il bilancio e presenta al comitato un rapporto scritto destinato all’assemblea generale ordinaria.
 
-esercita la vigilanza sulla direzione;
+<sup>2</sup> All’ufficio di revisione e all’attività di revisione si applicano per analogia le disposizioni del Codice delle obbligazioni[^7] sulla revisione ordinaria.
 
-f.
+# Sezione 2: Finanze e contabilità
 
-su proposta del direttore decide in merito all’apertura, alla trasformazione e
-alla chiusura di rappresentanze;
+###### Art. 16 Finanziamento
 
-g.
+<sup>1</sup>
 
-provvede a un adeguato sistema di controllo interno e di gestione dei rischi;
+Svizzera Turismo finanzia le sue attività con:
 
-h.
+- a. i contributi della Confederazione;
+- b. le quote annue;
+- c. il ricavo dell’attività commerciale;
+- d. i contributi volontari;
+- e. gli indennizzi di prestazioni di servizio direttamente computabili;
+- f. le donazioni;
+- g. altre entrate.
 
-emana il regolamento organizzativo;
+<sup>2</sup> La SECO e Svizzera Turismo disciplinano l’utilizzo dei fondi federali in una convenzione sui sussidi.
 
-i.
-
-emana il regolamento del personale;
-RS 172.220.12
-
-Svizzera Turismo. O
-
-935.211
-
-j.
-
-approva la strategia di marketing e il preventivo;
-
-k.
-
-elabora e adotta per ogni esercizio un rapporto annuale che sottopone per
-approvazione all’assemblea generale e chiede il discarico; il rapporto annuale comprende il conto annuale e la relazione annuale;
-
-l.
-
-invita i membri di Svizzera Turismo a una conferenza consultiva annuale;
-durante questa conferenza la strategia di marketing viene valutata e coordinata con le altre attività in materia di comunicazione e di marketing;
-
-m. promuove la collaborazione con i finanziatori volontari.
-Art. 13
-
-Direzione
-
-1 La direzione è l’organo operativo. È posta sotto la guida di un direttore.
-2 La direzione ha in particolare i seguenti compiti:
-
-a.
-
-gestisce gli affari;
-
-b.
-
-elabora le basi decisionali per il comitato;
-
-c.
-
-presenta regolarmente un rapporto al comitato e lo informa senza indugio in
-caso di eventi particolari;
-
-d.
-
-rappresenta Svizzera Turismo all’esterno;
-
-e.
-
-decide in merito alla costituzione, alla modifica e alla risoluzione dei
-rapporti di lavoro del personale di Svizzera Turismo; per il personale
-all’estero assunto in base al diritto locale questa competenza può essere
-delegata al responsabile della rappresentanza all’estero;
-
-f.
-
-adempie tutti i compiti che la presente ordinanza non attribuisce a un altro
-organo.
-
-Art. 14
-
-Statuto del personale
-
-1 Il personale di Svizzera Turismo attivo in Svizzera sottostà al Codice delle obbli-
-
-gazioni4.
-2 Il personale di Svizzera Turismo attivo all’estero è assunto in base al Codice delle
-
-obbligazioni o al diritto interno determinante.
-Art. 15
-
-Ufficio di revisione
-
-1 L’ufficio di revisione verifica il conto annuale e il bilancio e presenta al comitato
-
-un rapporto scritto destinato all’assemblea generale ordinaria.
-2 All’ufficio di revisione e all’attività di revisione si applicano per analogia le dispo-
-
-sizioni del Codice delle obbligazioni5 sulla revisione ordinaria.
-
-4
-5
-
-RS 220
-RS 220
-
-5
-
-935.211
-
-Servizi
-
-Sezione 2: Finanze e contabilità
-Art. 16
-
-Finanziamento
-
-1 Svizzera Turismo finanzia le sue attività con:
-
-a.
-
-i contributi della Confederazione;
-
-b.
-
-le quote annue;
-
-c.
-
-il ricavo dell’attività commerciale;
-
-d.
-
-i contributi volontari;
-
-e.
-
-gli indennizzi di prestazioni di servizio direttamente computabili;
-
-f.
-
-le donazioni;
-
-g.
-
-altre entrate.
-
-2 La SECO e Svizzera Turismo disciplinano l’utilizzo dei fondi federali in una
-
-convenzione sui sussidi.
-Art. 17
-
-Responsabilità
+###### Art. 17 Responsabilità
 
 Svizzera Turismo risponde degli impegni unicamente con il proprio patrimonio.
-Art. 18
 
-Esercizio e contabilità
+###### Art. 18 Esercizio e contabilità
 
-1 L’anno d’esercizio coincide con quello civile. Per la tenuta della contabilità e per
+<sup>1</sup> L’anno d’esercizio coincide con quello civile. Per la tenuta della contabilità e per la stesura del bilancio si applicano le disposizioni del Codice delle obbligazioni[^8].
 
-la stesura del bilancio si applicano le disposizioni del Codice delle obbligazioni6.
-2 La costituzione di riserve viene dichiarata al Controllo federale delle finanze e alla
+<sup>2</sup> La costituzione di riserve viene dichiarata al Controllo federale delle finanze e alla SECO.
 
-SECO.
-Art. 19
+###### Art. 19 Stipendio massimo del direttore
 
-Stipendio massimo del direttore
+<sup>1</sup> Lo stipendio base del direttore non può superare l’importo massimo delle classi di stipendio 34-37 secondo l’ordinanza del 3 luglio 2001[^9] sul personale federale.
 
-1 Lo stipendio base del direttore non può superare l’importo massimo delle classi di
+<sup>2</sup> La componente variabile dello stipendio si basa su criteri quantitativi e qualitativi e corrisponde al massimo a 2,5 mensilità.
 
-stipendio 34-37 secondo l’ordinanza del 3 luglio 20017 sul personale federale.
-2 La componente variabile dello stipendio si basa su criteri quantitativi e qualitativi e
+###### Art. 20 Prestazioni accessorie a favore dei membri della direzione
 
-corrisponde al massimo a 2,5 mensilità.
-Art. 20
+Le prestazioni accessorie accordate al direttore e agli altri membri della direzione secondo gli articoli 5 e 9 capoverso 2 dell’ordinanza del 19 dicembre 2003[^10] sulla retribuzione dei quadri non possono superare il 10 per cento dello stipendio di base. Sono esclusi i premi forfettari di prestazione e le provvigioni secondo l’articolo 5 dell’ordinanza sulla retribuzione dei quadri.
 
-Prestazioni accessorie a favore dei membri della direzione
+###### Art. 21 Indennità di partenza
 
-Le prestazioni accessorie accordate al direttore e agli altri membri della direzione
-secondo gli articoli 5 e 9 capoverso 2 dell’ordinanza del 19 dicembre 20038 sulla
-retribuzione dei quadri non possono superare il 10 per cento dello stipendio di base.
-Sono esclusi i premi forfettari di prestazione e le provvigioni secondo l’articolo 5
-dell’ordinanza sulla retribuzione dei quadri.
+<sup>1</sup> Di regola non sono previste indennità di partenza
 
-6
-7
-8
+<sup>2</sup> Se in casi eccezionali si giustifica un’indennità di partenza, per calcolarla si devono considerare le ragioni dell’uscita, l’età, la situazione professionale e personale nonché la durata dell’impiego. Se durante il termine di disdetta la persona interessata è stata dispensata da altre prestazioni lavorative, la durata della dispensa dal lavoro è tenuta in considerazione nel calcolo dell’indennità di partenza.
 
-6
+###### Art. 22 Partecipazione al rapporto del Consiglio federale sulla retribuzione dei quadri
 
-RS 220
-RS 172.220.111.3
-RS 172.220.12
+Nell’ambito del rapporto del Consiglio federale alla Delegazione delle finanze delle Camere federali, Svizzera Turismo informa sulle condizioni vigenti nelle imprese e negli istituti della Confederazione per quanto concerne gli onorari dei membri del comitato e la retribuzione dei membri della direzione.
 
-Svizzera Turismo. O
+###### Art. 23 Liquidazione di Svizzera Turismo
 
-Art. 21
+Qualora Svizzera Turismo dovesse essere soppressa o sciolta, il Consiglio federale prende i provvedimenti necessari per l’impiego del patrimonio e disciplina la procedura di liquidazione.
 
-935.211
+# Sezione 3: Disposizioni finali
 
-Indennità di partenza
+###### Art. 24 Abrogazione di un altro atto normativo
 
-1 Di regola non sono previste indennità di partenza
-2 Se in casi eccezionali si giustifica un’indennità di partenza, per calcolarla si devo-
+L’ordinanza del 22 novembre 1963[^11] concernente Svizzera turismo è abrogata.
 
-no considerare le ragioni dell’uscita, l’età, la situazione professionale e personale
-nonché la durata dell’impiego. Se durante il termine di disdetta la persona interessata
-è stata dispensata da altre prestazioni lavorative, la durata della dispensa dal lavoro è
-tenuta in considerazione nel calcolo dell’indennità di partenza.
-Art. 22
-
-Partecipazione al rapporto del Consiglio federale sulla retribuzione
-dei quadri
-
-Nell’ambito del rapporto del Consiglio federale alla Delegazione delle finanze delle
-Camere federali, Svizzera Turismo informa sulle condizioni vigenti nelle imprese e
-negli istituti della Confederazione per quanto concerne gli onorari dei membri del
-comitato e la retribuzione dei membri della direzione.
-Art. 23
-
-Liquidazione di Svizzera Turismo
-
-Qualora Svizzera Turismo dovesse essere soppressa o sciolta, il Consiglio federale
-prende i provvedimenti necessari per l’impiego del patrimonio e disciplina la procedura di liquidazione.
-
-Sezione 3: Disposizioni finali
-Art. 24
-
-Abrogazione di un altro atto normativo
-
-L’ordinanza del 22 novembre 19639 concernente Svizzera turismo è abrogata.
-Art. 25
-
-Entrata in vigore
+###### Art. 25 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° febbraio 2017.
 
-9
+Allegato
 
-[RU 1963 1202, 1973 1756, 1983 1549, 1984 1488, 1995 1385, 2007 4477 n. IV 78, 2009
-5437, 2010 3175 all. 3 n. 9]
+(art. 10 cpv. 9)
 
-7
+# Onorari forfettari e indennità giornaliere dei membri del comitato
 
-935.211
+| Categoria | Presidente in franchi | Vicepresidente in franchi | Membro in franchi |
+|---|---|---|---|
+| Onorario forfettario | 36 300 | 6 600 | 4 000 |
+| Indennità giornaliera | 200 | 200 | 200 |
 
-8
-
-Servizi
+[^1]: RS 935.21
+[^2]: Correzione del 25 apr. 2017 (RU 2017 2641).
+[^3]: RS 220
+[^4]: RS 172.220.12
+[^5]: Correzione del 25 apr. 2017 (RU 2017 2641).
+[^6]: RS 220
+[^7]: RS 220
+[^8]: RS 220
+[^9]: RS 172.220.111.3
+[^10]: RS 172.220.12
+[^11]: [RU 1963 1202, 1973 1756, 1983 1549, 1984 1488, 1995 1385, 2007 4477 n. IV 78, 2009 5437, 2010 3175 all. 3 n. 9]
