@@ -4,8 +4,8 @@ sr: "0.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925"
 title: "Trattato del 1<sup>o</sup> dicembre 1959 sull'Antartide"
 lang: "it"
-version: "2013-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925/20130306/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1925_1925_1925-20130306-it-pdf-a.pdf"
+version: "2017-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925/20170427/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1925_1925_1925-20170427-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvato dall’Assemblea federale il 22 giugno 19902
 Istrumento di adesione depositato dalla Svizzera il 15 novembre 1990
 Entrato in vigore per la Svizzera il 15 novembre 1990
 
-(Stato 6 marzo 2013)
+(Stato 27 aprile 2017)
 
 I Governi dell’Argentina, dell’Australia, dei Belgio, del Cile, della Repubblica
 Francese, del Giappone, della Nuova Zelanda, della Norvegia, dell’Unione SudAfricana, dell’Unione delle Repubbliche Socialiste Sovietiche, del Regno Unito di
@@ -34,8 +34,9 @@ istituire una solida struttura che consenta di proseguire e di sviluppare tale c
 stata praticata durante l’Anno Geofisico Internazionale;
 convinti che un Trattato inteso a riservare l’Antartide soltanto per attività pacifiche e
 a mantenere in questa regione l’armonia internazionale gioverà agli intenti ed ai
-princìpi della Carta delle Nazioni Unite3;
+princìpi della Carta delle Nazioni Unite3,
 hanno convenuto quanto segue:
+
 Art. I
 (1) Nell’Antartide sono autorizzate soltanto attività pacifiche. Sono vietati, fra
 l’altro, tutti i provvedimenti di carattere militare, come l’insediamento di basi, la
@@ -45,8 +46,7 @@ per la ricerca scientifica o per qualsiasi altro scopo pacifico.
 
 RU 1990 1925, 1991 87; FF 1989 III 253
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc.
-della presente Raccolta.
+Dal testo originale francese.
 2
 RU 1990 1924
 3
@@ -84,8 +84,7 @@ Art. IV
 (1) Nessuna disposizione dei presente Trattato può essere interpretata:
 a)
 
-come costituente, per una Parte contraente, una rinuncia ai suoi diritti di sovranità territoriale oppure alle rivendicazioni territoriali nell’Antartide da essa
-precedentemente fatte valere;
+come costituente, per una Parte contraente, una rinuncia ai suoi diritti di sovranità territoriale oppure alle rivendicazioni territoriali nell’Antartide da essa precedentemente fatte valere;
 
 b)
 
@@ -97,7 +96,8 @@ altra causa;
 c)
 
 come pregiudicante la posizione d’una Parte contraente per quanto concerne
-il riconoscimento o il non riconoscimento di questa Parte del diritto di sovranità, di una rivendicazione o di una base di rivendicazione di sovranità territoriale di qualsiasi altro Stato nell’Antartide.
+il riconoscimento o il non riconoscimento di questa Parte del diritto di sovranità, di una rivendicazione o di una base di rivendicazione di sovranità
+territoriale di qualsiasi altro Stato nell’Antartide.
 
 (2) Nessun atto o attività intrapresi durante la validità del presente Trattato costituisce una base che consente di far valere, sostenere o contestare una rivendicazione di
 sovranità territoriale nell’Antartide né di istituire diritti di sovranità in questa regione. Durante la validità del presente Trattato, non deve essere presentata alcuna nuova
@@ -169,8 +169,7 @@ senza pregiudicare le posizioni rispettive delle Parti contraenti per quanto con
 la giurisdizione su tutte le altre persone nell’Antartide, gli osservatori designati
 conformemente alle disposizioni del paragrafo 1 dell’articolo VII e il personale
 scientifico costituente l’oggetto di uno scambio secondo il numero 1b) dell’articolo
-III del Trattato, come anche le persone ad essi aggregate che li accompagnano
-rispondono unicamente dinanzi alla giurisdizione della Parte contraente di cui sono
+III del Trattato, come anche le persone ad essi aggregate che li accompagnano rispondono unicamente dinanzi alla giurisdizione della Parte contraente di cui sono
 cittadini, per quanto concerne qualsiasi atto od omissione commessi durante il soggiorno svolto nell’Antartide nell’adempimento delle loro funzioni.
 (2) Senza pregiudicare le disposizioni del paragrafo 1 del presente articolo e
 nell’attesa dei provvedimenti previsti nel numero 1 e) dell’articolo IX, le Parti
@@ -245,7 +244,9 @@ Art. XII
 con l’accordo unanime delle Parti contraenti, i cui rappresentanti sono autorizzati a partecipare alle riunioni previste nell’articolo IX. Una tale modificazione o un tale emendamento entra in vigore qualora il governo depositario abbia ricevuto da tutte queste Parti contraenti la rispettiva ratificazione.
 b)
 
-Successivamente, una tale modificazione o un tale emendamento entra in vigore riguardo a qualsiasi altra Parte contraente nel momento in cui il governo depositario ha ricevuto da quest’ultima un avviso di ratificazione. Ciascuna Parte contraente, il cui avviso di ratificazione non sia stato ricevuto
+Successivamente, una tale modificazione o un tale emendamento entra in vigore riguardo a qualsiasi altra Parte contraente nel momento in cui il
+governo depositario ha ricevuto da quest’ultima un avviso di ratificazione.
+Ciascuna Parte contraente, il cui avviso di ratificazione non sia stato ricevuto
 entro due anni dopo l’entrata in vigore della modificazione o dell’emendamento giusta le disposizioni del numero 1 a) del presente articolo, sarà
 considerata come se avesse cessato di essere partecipe del presente Trattato
 alla scadenza di questo termine.
@@ -280,8 +281,8 @@ essere parte del presente Trattato; il recesso ha effetto due anni dopo la ricez
 Art. XIII
 (1) Il presente Trattato è sottoposto alla ratificazione degli Stati firmatari. Resta
 aperto all’adesione di qualsiasi Stato membro delle Nazioni Unite o di qualsiasi altro
-Stato che potrebbe essere invitato ad aderirvi con il consenso di tutte le Parti contraenti, i cui rappresentanti sono autorizzati a partecipare alle riunioni di cui l’articolo
-IX del presente Trattato.
+Stato che potrebbe essere invitato ad aderirvi con il consenso di tutte le Parti contraenti, i cui rappresentanti sono autorizzati a partecipare alle riunioni di cui
+l’articolo IX del presente Trattato.
 (2) La ratificazione del presente Trattato o l’adesione a quest’ultimo è eseguita da
 ogni Stato conformemente alla propria procedura costituzionale.
 (3) Gli strumenti di ratificazione e gli strumenti d’adesione sono depositati presso il
@@ -317,7 +318,7 @@ Fatto a Washington il primo dicembre millenovecentocinquantanove.
 
 Cooperazione internazionale
 
-Campo d’applicazione il 6 marzo 20134
+Campo d’applicazione il 27 aprile 20174
 Stati partecipanti
 
 Ratifica
@@ -327,44 +328,39 @@ successione (S)
 
 Entrata in vigore
 
-Argentinaa
-Australiaa
+Argentina a
+Australia a
 Austria
 Belarus
-Belgioa
-Brasilea
-Bulgariaa
+Belgio a
+Brasile a
+Bulgaria a b
 Canada
-Ceca, Repubblica
-Cilea
-Cinaa
+Ceca, Repubblica a c
+Cile a
+Cina a
 Colombia
 Corea (Nord)
-Corea (Sud)a
+Corea (Sud) a
 Cuba
 Danimarca
-Ecuadora
+Ecuador a
 Estonia
-Finlandiaa
-Franciaa
-Germaniaa
-Giapponea
+Finlandia a
+Francia a
+Germania a
+Giappone a
 Grecia
 Guatemala
-Indiaa
-Italiaa
+India a
+Islanda
+Italia a
+Kazakistan
 Malaysia
 Monaco
-Norvegiaa
-Nuova Zelandaa
-Peasi Bassia
-Aruba
-Curaçao
-Parte caraibica (Bonaire,
-Sant’Eustachio e Saba)
-Sint Maarten
-Pakistan
-Papua Nuova Guinea
+Mongolia
+Norvegia a
+Nuova Zelanda a
 
 23 giugno
 1961
@@ -410,21 +406,21 @@ Papua Nuova Guinea
 1991 A
 19 agosto
 1983 A
+13 ottobre
+2015 A
 18 marzo
 1981 A
+27 gennaio
+2015 A
 31 ottobre
 2011 A
 31 maggio
 2008 A
+23 marzo
+2015 A
 24 agosto
 1960
 1° novembre 1960
-30 marzo
-1967 A
-30 marzo
-1967
-30 marzo
-1967
 
 23 giugno
 23 giugno
@@ -451,14 +447,22 @@ Papua Nuova Guinea
 8 gennaio
 31 luglio
 19 agosto
+13 ottobre
 18 marzo
+27 gennaio
 31 ottobre
 31 maggio
+23 marzo
 23 giugno
 23 giugno
-30 marzo
-30 marzo
-30 marzo
+
+4
+
+8
+
+RU 2003 2399, 2009 1295, 2013 821 e 2017 2833.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 1961
 1961
@@ -485,42 +489,14 @@ Papua Nuova Guinea
 1987
 1991
 1983
+2015
 1981
+2015
 2011
 2008
+2015
 1961
 1961
-1967
-1967
-1967
-
-30 marzo
-30 marzo
-1° marzo
-16 marzo
-
-30 marzo
-30 marzo
-1° marzo
-16 marzo
-
-1967
-1967
-2012
-1981
-
-4
-
-8
-
-1967
-1967
-2012 A
-1981 S
-
-RU 2003 2399, 2009 1295 e 2013 821.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
 
 0.121
 
@@ -533,24 +509,52 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Perùa
-Poloniaa
+Peasi Bassi a
+Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
+Pakistan
+Papua Nuova Guinea
+Perù a
+Polonia a
 Portogallo
-Regno Unitoa
+Regno Unito a
 Romania
-Russiaa
+Russia a
 Slovacchia
-Spagnaa
-Stati Unitia
-Sudafricaa
-Sveziaa
+Spagna a
+Stati Uniti a
+Sudafrica a
+Svezia a
 Svizzera
 Turchia
-Ucraina
+Ucraina a d
 Ungheria
-Uruguaya
+Uruguay a
 Venezuela
 
+30 marzo
+1° gennaio
+30 marzo
+
+1967 A
+1986
+1967
+
+30 marzo
+1° gennaio
+30 marzo
+
+1967
+1986
+1967
+
+30 marzo
+30 marzo
+1° marzo
+16 marzo
 10 aprile
 8 giugno
 29 gennaio
@@ -569,10 +573,10 @@ Venezuela
 11 gennaio
 24 marzo
 
-a
-
-Entrata in vigore
-
+1967
+1967
+2012 A
+1981 S
 1981 A
 1961 A
 2010 A
@@ -591,6 +595,10 @@ Entrata in vigore
 1980 A
 1999 A
 
+30 marzo
+30 marzo
+1° marzo
+16 marzo
 10 aprile
 23 giugno
 29 ottobre
@@ -609,6 +617,10 @@ Entrata in vigore
 11 gennaio
 24 marzo
 
+1967
+1967
+2012
+1981
 1981
 1961
 2010
@@ -627,7 +639,17 @@ Entrata in vigore
 1980
 1999
 
-Membro consultivo secondo l'art. IX par. 2.
+a
+b
+c
+d
+
+Entrata in vigore
+
+Membro consultivo secondo l’art. IX par 2.
+Membro consultivo dal 5 giu. 1998.
+Membro consultivo dal 1° apr. 2014.
+Membro consultivo dal 4 giu. 2004.
 
 9
 

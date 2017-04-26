@@ -4,8 +4,8 @@ sr: "0.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925"
 title: "Antarktis-Vertrag vom 1. Dezember 1959"
 lang: "de"
-version: "2013-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925/20130306/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1925_1925_1925-20130306-de-pdf-a.pdf"
+version: "2017-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925/20170427/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1925_1925_1925-20170427-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 22. Juni 19902
 Schweizerische Beitrittsurkunde hinterlegt am 15. November 1990
 In Kraft getreten für die Schweiz am 15. November 1990
 
-(Stand am 6. März 2013)
+(Stand am 27. April 2017)
 
 Die Regierungen
 Argentiniens, Australiens, Belgiens, Chiles, der Französischen Republik, Japans,
@@ -37,13 +37,13 @@ ausschliesslich friedliche Zwecke und die Erhaltung der internationalen Eintrach
 der Antarktis sichert, die in der Charta der Vereinten Nationen3 niedergelegten Ziele
 und Grundsätze fördern wird –
 sind wie folgt übereingekommen:
+
 Art. I
 (1) Die Antarktis wird nur für friedliche Zwecke genutzt. Es werden unter anderem
 alle Massnahmen militärischer Art wie die Einrichtung militärischer Stützpunkte
 und Befestigungen, die Durchführung militärischer Manöver sowie die Erprobung
 von Waffen jeder Art verboten.
-(2) Dieser Vertrag steht dem Einsatz militärischen Personals oder Materials für die
-wissenschaftliche Forschung oder für sonstige friedliche Zwecke nicht entgegen.
+
 AS 1990 1925, 1991 87; BBl 1989 III 297
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
@@ -59,6 +59,8 @@ SR 0.120
 
 Internationale Zusammenarbeit
 
+(2) Dieser Vertrag steht dem Einsatz militärischen Personals oder Materials für die
+wissenschaftliche Forschung oder für sonstige friedliche Zwecke nicht entgegen.
 Art. II
 Die Freiheit der wissenschaftlichen Forschung in der Antarktis und die Zusammenarbeit zu diesem Zweck, wie sie während des Internationalen Geophysikalischen
 Jahres gehandhabt wurden, bestehen nach Massgabe dieses Vertrags fort.
@@ -101,8 +103,6 @@ vor.
 
 (2) Handlungen oder Tätigkeiten, die während der Geltungsdauer dieses Vertrags
 vorgenommen werden, bilden keine Grundlage für die Geltendmachung, Unterstützung oder Ablehnung eines Anspruchs auf Gebietshoheit in der Antarktis und begründen dort keine Hoheitsrechte. Solange dieser Vertrag in Kraft ist, werden keine
-neuen Ansprüche oder Erweiterungen neuer Ansprüche auf Gebietshoheit in der
-Antarktis geltend gemacht.
 
 2
 
@@ -110,6 +110,8 @@ Antarktis-Vertrag
 
 0.121
 
+neuen Ansprüche oder Erweiterungen neuer Ansprüche auf Gebietshoheit in der
+Antarktis geltend gemacht.
 Art. V
 (1) Kernexplosionen und die Beseitigung radioaktiven Abfalls sind in der Antarktis
 verboten.
@@ -143,6 +145,12 @@ a)
 
 über alle nach und innerhalb der Antarktis von ihren Schiffen oder Staatsangehörigen durchgeführten Expeditionen und alle in ihrem Hoheitsgebiet organisierten oder von dort aus durchgeführten Expeditionen nach der Antarktis;
 
+3
+
+0.121
+
+Internationale Zusammenarbeit
+
 b)
 
 über alle von ihren Staatsangehörigen besetzten Stationen in der Antarktis
@@ -152,11 +160,6 @@ c)
 
 über alles militärische Personal oder Material, das sie unter den in Artikel I
 Absatz 2 vorgesehenen Bedingungen in der Antarktis verbringen will.
-3
-
-0.121
-
-Internationale Zusammenarbeit
 
 Art. VIII
 (1) Um den nach Artikel 7 Absatz 1 benannten Beobachtern und dem nach Artikel
@@ -204,11 +207,6 @@ zur Erhaltung und zum Schutz der lebenden Schätze in der Antarktis.
 
 (2) Jede Vertragspartei, die durch Beitritt nach Artikel XIII Vertragspartei geworden ist, ist zur Benennung von Vertretern berechtigt, die an den in Absatz 1 genannten Tagungen teilnehmen, solange die betreffende Vertragspartei durch die Ausführung erheblicher wissenschaftlicher Forschungsarbeiten in der Antarktis wie die
 Einrichtung einer wissenschaftlichen Station oder die Entsendung einer wissenschaftlichen Expedition ihr Interesse an der Antarktis bekundet.
-(3) Berichte der in Artikel VII genannten Beobachter werden den Vertretern der
-Vertragsparteien übermittelt, die an den in Absatz 1 genannten Tagungen teilnehmen.
-(4) Die in Absatz 1 genannten Massnahmen werden wirksam, sobald sie von allen
-Vertragsparteien genehmigt worden sind, deren Vertreter zur Teilnahme an den zur
-Erörterung dieser Massnahmen abgehaltenen berechtigt waren.
 
 4
 
@@ -216,6 +214,11 @@ Antarktis-Vertrag
 
 0.121
 
+(3) Berichte der in Artikel VII genannten Beobachter werden den Vertretern der
+Vertragsparteien übermittelt, die an den in Absatz 1 genannten Tagungen teilnehmen.
+(4) Die in Absatz 1 genannten Massnahmen werden wirksam, sobald sie von allen
+Vertragsparteien genehmigt worden sind, deren Vertreter zur Teilnahme an den zur
+Erörterung dieser Massnahmen abgehaltenen berechtigt waren.
 (5) Einzelne oder alle der in diesem Vertrag vorgesehenen Rechte können vom Tag
 des Inkrafttretens des Vertrags an ausgeübt werden, gleichviel ob Massnahmen zur
 Erleichterung der Ausübung solcher Rechte nach diesem Artikel vorgeschlagen,
@@ -237,10 +240,6 @@ Art. XII
 haben.
 (b) Danach tritt eine solche Änderung oder Ergänzung für jede andere Vertragspartei in Kraft, wenn deren Ratifikationsanzeige bei der Depositarregierung
 eingegangen ist. Jede Vertragspartei, von der binnen zwei Jahren nach Inkrafttreten der Änderung oder Ergänzung nach Buchstabe a keine Ratifikationsanzeige eingegangen ist, gilt mit Ablauf dieser Frist dem Vertrag zurückgetreten.
-(2) a) Eine Konferenz aller Vertragsparteien wird so bald wie möglich abgehalten,
-um die Wirkungsweise dieses Vertrags zu überprüfen, wenn nach Ablauf
-von dreissig Jahren nach Inkrafttreten des Vertrags eine der Vertragsparteien, deren Vertreter zur Teilnahme an den in Artikel IX vorgesehenen Tagungen berechtigt sind, durch eine Mitteilung an die Depositarregierung
-darum ersucht.
 
 5
 
@@ -248,6 +247,9 @@ darum ersucht.
 
 Internationale Zusammenarbeit
 
+(2) a) Eine Konferenz aller Vertragsparteien wird so bald wie möglich abgehalten,
+um die Wirkungsweise dieses Vertrags zu überprüfen, wenn nach Ablauf
+von dreissig Jahren nach Inkrafttreten des Vertrags eine der Vertragsparteien, deren Vertreter zur Teilnahme an den in Artikel IX vorgesehenen Tagungen berechtigt sind, durch eine Mitteilung an die Depositarregierung darum ersucht.
 b)
 
 Jede Änderung oder Ergänzung dieses Vertrags, die auf einer solchen Konferenz von der Mehrheit der dort vertretenen Vertragsparteien einschliesslich
@@ -282,12 +284,6 @@ tritt dieser Vertrag für jene Staaten und für Staaten in Kraft, die Beitrittsu
 hinterlegt haben. Danach tritt der Vertrag für jeden beitretenden Staat mit Hinterlegung seiner Beitrittsurkunde in Kraft.
 (6) Die Depositarregierung lässt diesen Vertrag nach Artikel 102 der Charta der
 Vereinten Nationen registrieren.
-Art. XIV
-Dieser Vertrag, der in englischer, französischer, russischer und spanischer Sprache
-abgefasst ist, wobei jede Fassung gleichermassen verbindlich ist, wird im Archiv der
-Regierung der Vereinigten Staaten von Amerika hinterlegt; diese übermittelt den
-Regierungen der Unterzeichnerstaaten und beitretenden Staaten gehörig beglaubigte
-Abschriften.
 
 6
 
@@ -295,6 +291,12 @@ Antarktis-Vertrag
 
 0.121
 
+Art. XIV
+Dieser Vertrag, der in englischer, französischer, russischer und spanischer Sprache
+abgefasst ist, wobei jede Fassung gleichermassen verbindlich ist, wird im Archiv der
+Regierung der Vereinigten Staaten von Amerika hinterlegt; diese übermittelt den
+Regierungen der Unterzeichnerstaaten und beitretenden Staaten gehörig beglaubigte
+Abschriften.
 Zu Urkund dessen haben die unterzeichneten, gehörig befugten Bevollmächtigten
 diesen Vertrag unterschrieben.
 Geschehen zu Washington am 1. Dezember 1959.
@@ -306,7 +308,7 @@ Geschehen zu Washington am 1. Dezember 1959.
 
 Internationale Zusammenarbeit
 
-Geltungsbereich am 6. März 20134
+Geltungsbereich am 27. April 20174
 Vertragsstaaten
 
 Ratifikation
@@ -315,43 +317,44 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Argentiniena
-Australiena
+Argentinien a
+Australien a
 Belarus
-Belgiena
-Brasiliena
-Bulgariena
-Chilea
-Chinaa
+Belgien a
+Brasilien a
+Bulgarien a b
+Chile a
+China a
 Dänemark
-Deutschlanda
-Ecuadora
+Deutschland a
+Ecuador a
 Estland
-Finnlanda
-Frankreicha
+Finnland a
+Frankreich a
 Griechenland
 Guatemala
-Indiena
-Italiena
-Japana
+Indien a
+Island
+Italien a
+Japan a
 Kanada
+Kasachstan
 Kolumbien
 Korea (Nord-)
-Korea (Süd-)a
+Korea (Süd-) a
 Kuba
 Malaysia
 Monaco
-Neuseelanda
-Niederlandea
+Mongolei
+Neuseeland a
+Niederlande a
 Aruba
 Curaçao
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
 Sint Maarten
-Norwegena
+Norwegen a
 Österreich
-Pakistan
-Papua-Neuguinea
 
 23. Juni
 1961
@@ -383,12 +386,16 @@ Papua-Neuguinea
 1991 B
 19. August
 1983 B
+13. Oktober
+2015 B
 18. März
 1981 B
 4. August
 1960
 4. Mai
 1988 B
+27. Januar
+2015 B
 31. Januar
 1989 B
 21. Januar
@@ -400,11 +407,13 @@ Papua-Neuguinea
 2011 B
 31. Mai
 2008 B
+23. März
+2015 B
 1. November 1960
 30. März
 1967 B
-30. März
-1967
+1. Januar
+1986
 30. März
 1967
 
@@ -439,12 +448,16 @@ Papua-Neuguinea
 1991
 19. August
 1983
+13. Oktober
+2015
 18. März
 1981
 23. Juni
 1961
 4. Mai
 1988
+27. Januar
+2015
 31. Januar
 1989
 21. Januar
@@ -456,12 +469,14 @@ Papua-Neuguinea
 2011
 31. Mai
 2008
+23. März
+2015
 23. Juni
 1961
 30. März
 1967
-30. März
-1967
+1. Januar
+1986
 30. März
 1967
 
@@ -469,15 +484,11 @@ Papua-Neuguinea
 30. März
 24. August
 25. August
-1. März
-16. März
 
 30. März
 30. März
 23. Juni
 25. August
-1. März
-16. März
 
 4
 
@@ -487,17 +498,15 @@ Papua-Neuguinea
 1967
 1960
 1987 B
-2012 B
-1981 N
-
-AS 2003 2399, 2009 1295 und 2013 821. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 1967
 1967
 1961
 1987
-2012
-1981
+
+AS 2003 2399, 2009 1295, 2013 821 und 2017 2833.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 0.121
 
@@ -511,25 +520,31 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Perua
-Polena
+Pakistan
+Papua-Neuguinea
+Peru a
+Polen a
 Portugal
 Rumänien
-Russlanda
-Schwedena
+Russland a
+Schweden a
 Schweiz
 Slowakei
-Spaniena
-Südafrikaa
-Tschechische Republik
+Spanien a
+Südafrika a
+Tschechische Republik a c
 Türkei
-Ukraine
+Ukraine a d
 Ungarn
-Uruguaya
+Uruguay a
 Venezuela
-Vereinigte Staatena
-Vereinigtes Königreicha
+Vereinigte Staaten a
+Vereinigtes Königreich a
 
+1. März
+2012 B
+16. März
+1981 N
 10. April
 1981 B
 8. Juni
@@ -562,6 +577,10 @@ Vereinigtes Königreicha
 31. Mai
 1960
 
+1. März
+2012
+16. März
+1981
 10. April
 1981
 23. Juni
@@ -598,8 +617,14 @@ Vereinigtes Königreicha
 1961
 
 a
+b
+c
+d
 
-Konsultativmitglied gemäss Artikel IX Absatz 2
+Konsultativmitglied gemäss Artikel IX Absatz 2.
+Konsultativmitglied seit dem 5. Juni 1998.
+Konsultativmitglied seit dem 1. April 2014.
+Konsultativmitglied seit dem 4. Juni 2004.
 
 9
 
