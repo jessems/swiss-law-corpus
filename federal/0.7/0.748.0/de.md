@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Übereinkommen vom 7. Dezember 1944 über die internationale Zivilluftfahrt"
 lang: "de"
-version: "2016-11-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20161110/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20161110-de-pdf-a.pdf"
+version: "2017-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20170427/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20170427-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 1946
 Schweizerische Ratifikationsurkunde hinterlegt am 6. Februar 1947
 In Kraft getreten für die Schweiz am 4. April 1947
 
-(Stand am 10. November 2016)
+(Stand am 27. April 2017)
 
 Einleitung
 In der Erwägung, dass die künftige Entwicklung der internationalen Zivilluftfahrt in
@@ -47,7 +47,8 @@ Die Vertragsstaaten anerkennen, dass jeder Staat im Luftraum über seinem Hoheit
 
 AS 1971 1305; BBl 1946 III 608
 1
-Übersetzung des französischen Originaltexts.
+Der französische Text findet sich unter der gleichen Nummer in der entsprechenden
+Ausgabe dieser Sammlung.
 2
 Die vorliegende deutsche Übersetzung des Übereinkommens ersetzt diejenige in BS 13 615.
 
@@ -1791,12 +1792,11 @@ Letzte Änderung: –
 
 17
 
-Die Anhänge sind in der AS nicht veröffentlicht (siehe AS 1999 2691 2692, 2002 2604
-2726, 2006 87, 2008 2941, 2011 3617, 2016 1325 3807 4791). Die Texte dieser Anhänge
-und der Änd. werden auf der Webseite des BAZL, www.bazl.admin.ch, in französischer
-oder englischer Sprache publiziert oder können bei der ICAO (Organisation de l’aviation
-civile internationale, Groupe de la vente des documents, 999 Robert-Bourassa Boulevard,
-Montréal, Québec, Canada H3C 5H7, www.icao.int) kostenpflichtig bezogen werden.
+Die Anhänge sind in der AS nicht veröffentlicht (siehe AS 2017 3625). Die Texte dieser
+Anhänge und der Änd. werden auf der Webseite des BAZL, www.bazl.admin.ch, in französischer oder englischer Sprache publiziert oder können bei der ICAO (Organisation de
+l’aviation civile internationale, Groupe de la vente des documents, 999 Robert-Bourassa
+Boulevard, Montréal, Québec, Canada H3C 5H7, www.icao.int) kostenpflichtig bezogen
+werden.
 
 31
 

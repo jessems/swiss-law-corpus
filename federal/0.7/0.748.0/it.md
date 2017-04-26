@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Convenzione del 7 dicembre 1944 relativa all'aviazione civile internazionale"
 lang: "it"
-version: "2016-11-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20161110/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20161110-it-pdf-a.pdf"
+version: "2017-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20170427/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20170427-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,14 +13,14 @@ format: "pdf"
 
 Traduzione1
 
-Convenzione relativa all’aviazione civile
-internazionale2
+Convenzione
+relativa all’aviazione civile internazionale2
 Conchiusa a Chicago il 7 dicembre 1944
 Approvata dall’Assemblea federale il 13 dicembre 1946
 Ratificazione depositata dalla Svizzera il 6 febbraio 1947
 Entrata in vigore per la Svizzera il 4 aprile 1947
 
-(Stato 10 novembre 2016)
+(Stato 27 aprile 2017)
 
 Preambolo
 Considerato che lo sviluppo della navigazione aerea civile internazionale può validamente contribuire a suscitare e mantenere l’amicizia e la comprensione tra le
@@ -52,9 +52,10 @@ terrestri e le acque territoriali adiacenti poste sotto la sovranità, la signor
 
 RU 1971 1299; FF 1946 III 583 ediz. franc.
 1
-Dal testo originale francese.
+Il testo originale francese è pubblicato sotto lo stesso numero nell'edizione francese della
+presente Raccolta.
 2
-Il presente testo della Conv. è sostituito a quello in CS 13 569.
+Il presente testo sostituisce quello in CS 13 569.
 
 1
 
@@ -1739,8 +1740,6 @@ Svizzera dal 17 ago. 1999 (RU 2004 3999 3993; FF 1979 II 1).
 Aviazione
 
 Allegati18
-1. Gli allegati alla Convenzione relativa all’aviazione civile internazionale in vigore
-sono i seguenti:
 Allegato 1
 
 Licenze del personale
@@ -1777,17 +1776,18 @@ Esercizio degli aeromobili
 
 Parte 1: Trasporto aereo commerciale internazionale – Aeroplani
 Decima edizione, luglio 2016; applicabile dal 10 novembre 2016
-Ultimo emendamento: –
+Ultimo emendamento: 41, applicabile dal 27 aprile 2017
 Parte 2: Aviazione generale internazionale – Aeroplani
 Nona edizione, luglio 2016; applicabile dal 10 novembre 2016
-Ultimo emendamento: –
+Ultimo emendamento: 35, applicabile dal 27 aprile 2017
+Parte 3: Voli internazionali - Elicotteri
 18
 
 30
 
 Non pubblicati nella RU (RU 1999 2691 2692, 2002 2604 2726, 2006 87, 2008 2941,
-2011 3617, 2016 1325 3807 e 4791). Il testo degli all. e dei loro emendamenti è
-accessibile sul sito Internet dell’Ufficio federale dell’aviazione civile, UFAC
+2011 3617, 2016 1325 3807 4791 e 2017 3625). Il testo degli all. e dei loro emendamenti
+è accessibile sul sito Internet dell’Ufficio federale dell’aviazione civile, UFAC
 (www.ufac.admin.ch). Può essere anche acquistato presso l’OACI (Organisation de
 l’aviation civile internationale, Groupe de la vente des documents, 999 Robert-Bourassa
 Boulevard, Montréal, Québec, Canada H3C 5H7; www.icao.int).
@@ -1796,9 +1796,8 @@ Aviazione civile internazionale. Conv.
 
 0.748.0
 
-Parte 3: Voli internazionali - Elicotteri
 Ottava edizione, luglio 2016; applicabile dal 10 novembre 2016
-Ultimo emendamento: –
+Ultimo emendamento: 21, applicabile dal 27 aprile 2017
 Allegato 7
 
 Marche di nazionalità e di immatricolazione degli aeromobili
@@ -1824,10 +1823,11 @@ Telecomunicazioni aeronautiche
 Volume I: Aiuti di radionavigazione
 Sesta edizione, luglio 2006; applicabile dal 23 novembre 2006
 Ultimo emendamento: n. 90, 10 novembre 2016
-Volume II: Procedure di comunicazione
+Volume II: Procedure di comunicazione incluse quelle che hanno caratteristiche
+delle procedure per i servizi di navigazione aerea
 Settima edizione, luglio 2016; applicabile dal 10 novembre 2016
 Ultimo emendamento: –
-Volume III: Sistemi di comunicazione tramite dati digitali e a voce
+Volume III: Sistemi di comunicazione tramite dati digitali e a voce (Parte 1 – Sistemi di comunicazione dei dati numerici; Parte 2 – Sistemi di comunicazione vocale)
 Seconda edizione, luglio 2007; applicabile dal 22 novembre 2007
 Ultimo emendamento: n. 90, 10 novembre 2016
 Volume IV: Sistemi di sorveglianza e anticollisione
@@ -1840,24 +1840,19 @@ Ultimo emendamento: n. 88-A, 13 novembre 2014
 31
 
 0.748.0
-Allegato 11
 
 Aviazione
 
+Allegato 11
 Servizi del traffico aereo
-
 Quattordicesima edizione, luglio 2016; applicabile dal 10 novembre 2016
 Ultimo emendamento: –
 Allegato 12
-
 Ricerca e soccorso
-
 Ottava edizione, luglio 2004; applicabile dal 25 novembre 2004
 Ultimo emendamento: n. 18, 22 novembre 2007
 Allegato 13
-
 Inchieste sugli incidenti aeronautici
-
 Undicesima edizione, luglio 2016; applicabile dal 10 novembre 2016
 Ultimo emendamento: –
 Allegato 14
@@ -1888,7 +1883,7 @@ Terza edizione, luglio 2008; applicabile dal 20 novembre 2008
 Ultimo emendamento: n. 8, 1° gennaio 2015
 Allegato 17
 
-Misure di sicurezza contro gli atti di interferenza illecita
+Misure di sicurezza
 
 Nona edizione, marzo 2011; applicabile dal 1° luglio 2011
 Ultimo emendamento: n. 14, 14 novembre 2014
@@ -1911,12 +1906,6 @@ Gestione della sicurezza
 
 Prima edizione, luglio 2013; applicabile dal 14 novembre 2013
 Ultimo emendamento: –
-2. Gli allegati e i loro emendamenti non sono né pubblicati nella Raccolta ufficiale
-delle leggi federali né tradotti nelle lingue nazionali svizzere, ad eccezione del
-francese che è una lingua ufficiale dell’Organizzazione per l’Aviazione civile internazionale (OACI).
-3. Il testo degli allegati e dei loro emendamenti è accessibile sul sito Internet
-dell’Ufficio federale dell’aviazione civile (UFAC). Può essere anche acquistato
-presso l’OACI.
 
 33
 
