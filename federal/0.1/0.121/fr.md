@@ -4,8 +4,8 @@ sr: "0.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925"
 title: "Traité du 1<sup>er</sup> décembre 1959 sur l'Antarctique"
 lang: "fr"
-version: "2013-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925/20130306/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1925_1925_1925-20130306-fr-pdf-a.pdf"
+version: "2017-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1925_1925_1925/20170427/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1925_1925_1925-20170427-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,25 +19,26 @@ Approuvé par l’Assemblée fédérale le 22 juin 19901
 Instrument d’adhésion déposé par la Suisse le 15 novembre 1990
 Entré en vigueur pour la Suisse le 15 novembre 1990
 
-(Etat le 6
+(Etat le 27
 
-mars 2013)
+avril 2017)
 
 Les Gouvernements de l’Argentine, de l’Australie, de la Belgique, du Chili, de la
 République Française, du Japon, de la Nouvelle-Zélande, de la Norvège, de l’Union
 Sud-Africaine, de l’Union des Républiques Socialistes Soviétiques, du RoyaumeUni de Grande-Bretagne et d’Irlande du Nord, et des Etats-Unis d’Amérique,
-Reconnaissant qu’il est de l’intérêt de l’humanité tout entière que l’Antarctique soit
-à jamais réservée aux seules activités pacifiques et ne devienne ni le théâtre ni
-l’enjeu de différends internationaux;
-Appréciant l’ampleur des progrès réalisés par la science grâce à la coopération internationale en matière de recherche scientifique dans l’Antarctique;
-Persuadés qu’il est conforme aux intérêts de la science et au progrès de l’humanité
+reconnaissant qu’il est de l’intérêt de l’humanité tout entière que l’Antarctique soit à
+jamais réservée aux seules activités pacifiques et ne devienne ni le théâtre ni l’enjeu
+de différends internationaux;
+appréciant l’ampleur des progrès réalisés par la science grâce à la coopération internationale en matière de recherche scientifique dans l’Antarctique;
+persuadés qu’il est conforme aux intérêts de la science et au progrès de l’humanité
 d’établir une construction solide permettant de poursuivre et de développer cette
 coopération en la fondant sur la liberté de la recherche scientifique dans
 l’Antarctique telle qu’elle a été pratiquée pendant l’Année Géophysique Internationale;
-Persuadés qu’un Traité réservant l’Antarctique aux seules activités pacifiques et
+persuadés qu’un Traité réservant l’Antarctique aux seules activités pacifiques et
 maintenant dans cette région l’harmonie internationale, servira les intentions et les
-principes de la Charte des Nations Unies2;
-Sont convenus de ce qui suit:
+principes de la Charte des Nations Unies2,
+sont convenus de ce qui suit:
+
 Art. I
 1. Seules les activités pacifiques sont autorisées dans l’Antarctique. Sont interdites,
 entre autres, toutes mesures de caractère militaire telles que l’établissement de bases,
@@ -90,7 +91,7 @@ revendication de souveraineté territoriale précédemment affirmée, ne devra �
 
 2
 
-Tr. sur l’Antarctique
+Antarctique. Traité
 
 0.121
 
@@ -169,14 +170,13 @@ Traité;
 l’Antarctique;
 (f) relatives à la protection et à la conservation de la faune et de la flore dans
 l’Antarctique.
-
+2. Toute Partie Contractante ayant adhéré au présent Traité conformément aux dispositions de l’Art. XIII a le droit de nommer des représentants qui participeront aux
 4
 
-Tr. sur l’Antarctique
+Antarctique. Traité
 
 0.121
 
-2. Toute Partie Contractante ayant adhéré au présent Traité conformément aux dispositions de l’Art. XIII a le droit de nommer des représentants qui participeront aux
 réunions mentionnées au par. 1 du présent Article, aussi longtemps qu’elle démontre
 l’intérêt qu’elle porte à l’Antarctique en y menant des activités substantielles de
 recherche scientifique telles que l’établissement d’une station ou l’envoi d’une expédition.
@@ -210,15 +210,14 @@ unanime entre les Parties Contractantes dont les représentants sont habilités
 à participer aux réunions prévues à l’Art. IX. Une telle modification ou un
 tel amendement entrera en vigueur lorsque le Gouvernement dépositaire aura
 reçu de toutes ces Parties Contractantes avis de leur ratification.
-
+(b) Par la suite une telle modification ou un tel amendement entrera en vigueur à
+l’égard de toute autre Partie Contractante lorsqu’un avis de ratification émanant de celle-ci aura été reçu par le Gouvernement dépositaire. Chacune de
 5
 
 0.121
 
 Coopération internationale
 
-(b) Par la suite une telle modification ou un tel amendement entrera en vigueur à
-l’égard de toute autre Partie Contractante lorsqu’un avis de ratification émanant de celle-ci aura été reçu par le Gouvernement dépositaire. Chacune de
 ces Parties Contractantes dont l’avis de ratification n’aura pas été reçu dans
 les deux ans suivant l’entrée en vigueur de la modification ou de
 l’amendement conformément aux dispositions de l’al. 1 (a) du présent Article, sera considérée comme ayant cessé d’être partie au présent Traité à
@@ -254,17 +253,16 @@ le Gouvernement des Etats-Unis d’Amérique, qui sera le Gouvernement déposita
 date de dépôt de chaque instrument de ratification ou d’adhésion ainsi que de la date
 d’entrée en vigueur du Traité et de toute modification ou de tout amendement qui y
 serait apporté.
-
-6
-
-Tr. sur l’Antarctique
-
-0.121
-
 5. Lorsque tous les Etats signataires auront déposé leurs instruments de ratification,
 le présent Traité entrera en vigueur pour ces Etats et pour ceux des Etats qui auront
 déposé leurs instruments d’adhésion. Par la suite, le Traité entrera en vigueur, pour
 tout Etat adhérent, à la date du dépôt de son instrument d’adhésion.
+6
+
+Antarctique. Traité
+
+0.121
+
 6. Le présent Traité sera enregistré par le Gouvernement dépositaire conformément
 aux dispositions de l’art. 102 de la Charte des Nations Unies.
 Art. XIV
@@ -283,7 +281,7 @@ Fait à Washington, le premier décembre mille neuf cent cinquante-neuf.
 
 Coopération internationale
 
-Champ d'application le 6 mars 20133
+Champ d’application le 27 avril 20173
 Etats parties
 
 Ratification
@@ -291,117 +289,128 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
-Afrique du Suda
-Allemagnea
-Argentinea
-Australiea
+Afrique du Sud a
+Allemagne a
+Argentine a
+Australie a
 Autriche
 Bélarus
-Belgiquea
-Brésila
-Bulgariea
+Belgique a
+Brésil a
+Bulgarie a b
 Canada
-Chilia
-Chinea
+Chili a
+Chine a
 Colombie
 Corée (Nord)
-Corée (Sud)a
+Corée (Sud) a
 Cuba
 Danemark
-Equateura
-Espagnea
+Equateur a
+Espagne a
 Estonie
-Etats-Unisa
-Finlandea
-Francea
+Etats-Unis a
+Finlande a
+France a
 Grèce
 Guatemala
 Hongrie
-Indea
-Italiea
-Japona
+Inde a
+Islande
+Italie a
+Japon a
+Kazakhstan
 Malaisie
 Monaco
-Norvègea
-Nouvelle-Zélandea
+Mongolie
+Norvège a
+Nouvelle-Zélande a
 Pakistan
 Papouasie-Nouvelle-Guinée
-Pays-Basa
-Aruba
-Curaçao
 
 21 juin
-1960
 5 février
-1979 A
 23 juin
-1961
 23 juin
-1961
 25 août
-1987 A
-27 décembre 2006 A
+27 décembre
 26 juillet
-1960
 16 mai
-1975 A
-11 septembre 1978 A
+11 septembre
 4 mai
-1988 A
 23 juin
-1961
 8 juin
-1983 A
 31 janvier
-1989 A
 21 janvier
-1987 A
-28 novembre 1986 A
+28 novembre
 16 août
-1984 A
 20 mai
-1965 A
-15 septembre 1987 A
+15 septembre
 31 mars
-1982 A
 17 mai
-2001 A
 18 août
-1960
 5 mai
-1984 A
-16 septembre 1960
+16 septembre
 8 janvier
-1987 A
 31 juillet
-1991 A
 27 janvier
-1984 A
 19 août
-1983 A
+13 octobre
 18 mars
-1981 A
 4 août
-1960
+27 janvier
 31 octobre
-2011 A
 31 mai
-2008 A
+23 mars
 24 août
-1960
-1er novembre 1960
+1er novembre
 1er mars
-2012 A
 16 mars
+
+3
+
+8
+
+Entrée en vigueur
+
+1960
+1979 A
+1961
+1961
+1987 A
+2006 A
+1960
+1975 A
+1978 A
+1988 A
+1961
+1983 A
+1989 A
+1987 A
+1986 A
+1984 A
+1965 A
+1987 A
+1982 A
+2001 A
+1960
+1984 A
+1960
+1987 A
+1991 A
+1984 A
+1983 A
+2015 A
+1981 A
+1960
+2015 A
+2011 A
+2008 A
+2015 A
+1960
+1960
+2012 A
 1981 S
-30 mars
-1967 A
-1er janvier
-1986
-30 mars
-1967
 
 23 juin
 5 février
@@ -430,21 +439,17 @@ Curaçao
 31 juillet
 27 janvier
 19 août
+13 octobre
 18 mars
 23 juin
+27 janvier
 31 octobre
 31 mai
+23 mars
 23 juin
 23 juin
 1er mars
 16 mars
-30 mars
-1er janvier
-30 mars
-
-3
-
-8
 
 1961
 1979
@@ -473,50 +478,69 @@ Curaçao
 1991
 1984
 1983
+2015
 1981
 1961
+2015
 2011
 2008
+2015
 1961
 1961
 2012
 1981
-1967
-1986
-1967
 
-RO 2003 2399, 2009 1295, 2013 821. Une version du champ d’application mise à jour est
-publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
+RO 2003 2399, 2009 1295, 2013 821, 2017 2833.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 0.121
 
-Tr. sur l’Antarctique
+Antarctique. Traité
 
 Etats parties
-
-Partie caraïbe (Bonaire,
-Sint Eustatius et Saba)
-Sint Maarten
-Péroua
-Polognea
-Portugal
-République tchèque
-Roumanie
-Royaume-Unia
-Russiea
-Slovaquie
-Suèdea
-Suisse
-Turquie
-Ukraine
-Uruguaya
-Venezuela
-a
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
+
+Pays-Bas a
+Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
+Pérou a
+Pologne a
+Portugal
+République tchèque a c
+Roumanie
+Royaume-Uni a
+Russie a
+Slovaquie
+Suède a
+Suisse
+Turquie
+Ukraine a d
+Uruguay a
+Venezuela
+
+30 mars
+1er janvier
+30 mars
+
+1967 A
+1986
+1967
+
+30 mars
+1er janvier
+30 mars
+
+1967
+1986
+1967
 
 30 mars
 30 mars
@@ -534,8 +558,6 @@ succession (S)
 28 octobre
 11 janvier
 24 mars
-
-Entrée en vigueur
 
 1967
 1967
@@ -588,7 +610,17 @@ Entrée en vigueur
 1980
 1999
 
-Membre consultatif selon l’art. IX, par. 2
+a
+b
+c
+d
+
+Entrée en vigueur
+
+Membre consultatif selon art. IX, par. 2.
+Membre consultatif depuis le 5 juin 1998.
+Membre consultatif depuis le 1er avril 2014.
+Membre consultatif depuis le 4 juin 2004.
 
 9
 
