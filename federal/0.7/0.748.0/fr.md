@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Convention du 7 décembre 1944 relative à l'aviation civile internationale"
 lang: "fr"
-version: "2016-11-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20161110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20161110-fr-pdf-a.pdf"
+version: "2017-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20170427/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20170427-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ Approuvée par l’Assemblée fédérale le 13 décembre 19462
 Instruments de ratification déposés par la Suisse le 6 février 1947
 Entrée en vigueur pour la Suisse le 4 avril 1947
 
-(Etat le 10
+(Etat le 27
 
-novembre 2016)
+avril 2017)
 
 Préambule
 Considérant que le développement futur de l’aviation civile internationale peut
@@ -1728,27 +1728,27 @@ Exploitation technique des aéronefs
 
 Partie 1: Aviation de transport commercial international - Avions
 Dixième édition, juillet 2016; applicable depuis le 10 novembre 2016
-Dernier amendement: –
-Partie 2: Aviation générale international – Avions
+Dernier amendement: 41, applicable depuis le 27 avril 2017
+Partie 2: Aviation générale internationale – Avions
 Neuvième édition, juillet 2016; applicable depuis le 10 novembre 2016
-Dernier amendement: –
-
+Dernier amendement: 35, applicable depuis le 27 avril 2017
+Partie 3: Vols internationaux d’hélicoptères
 18
 
 30
 
 Ces annexes ne sont pas publiées au RO (RO 1999 2691 2692, 2002 2604 2726, 2006 87,
-2008 2941, 2011 3617, 2016 1325 3807 4791). Elles peuvent être consultées sur le site de
-l’OFAC, www.bazl.admin.ch, ou obtenues auprès de l’OACI, Groupe de la vente des documents, 999 Robert-Bourassa Boulevard, Montréal, Québec, Canada H3C 5H7,
-www.icao.int.
+2008 2941, 2011 3617, 2016 1325 3807 4791, 2017 3625). Elles peuvent être consultées
+sur le site de l’OFAC, www.bazl.admin.ch, ou obtenues auprès de l’OACI, Groupe de la
+vente des documents, 999 Robert-Bourassa Boulevard, Montréal, Québec, Canada H3C
+5H7, www.icao.int.
 
 Aviation civile internationale. Conv.
 
 0.748.0
 
-Partie 3: Vols internationaux d’hélicoptères
 Huitième édition, juillet 2016; applicable depuis le 10 novembre 2016
-Dernier amendement: –
+Dernier amendement: 21, applicable depuis le 27 avril 2017
 Annexe 7
 
 Marques de nationalité et d’immatriculation des aéronefs
@@ -1778,8 +1778,8 @@ Volume II: Procédures de télécommunication, y compris celles qui ont le carac
 de procédures pour les services de navigation aérienne
 Septième édition, juillet 2016; applicable depuis le 10 novembre 2016
 Dernier amendement: –
-Volume III: Systèmes de télécommunication (Partie 1 – Systèmes de communication
-de données numériques; Partie 2 – Systèmes de communications vocales)
+Volume III: Systèmes de télécommunication (Partie 1 - Systèmes de communication
+de données numériques; Partie 2 - Systèmes de communications vocales)
 Deuxième édition, juillet 2007; applicable depuis le 22 novembre 2007
 Dernier amendement: no 90, 10 novembre 2016
 Volume IV: Systèmes de surveillance et anticollision
@@ -1868,8 +1868,7 @@ droit fédéral ni traduits dans les langues nationales suisses, à l’exceptio
 qui est une langue officielle de l’Organisation de l’aviation civile internationale
 (OACI).
 3. Le texte des annexes et de leurs amendements est accessible sur le site web de
-l’office fédéral de l’aviation civile (OFAC). Il peut d’autre part être obtenu contre
-paiement auprès de l’OACI.
+l’OFAC. Il peut d’autre part être obtenu contre paiement auprès de l’OACI.
 
 33
 
