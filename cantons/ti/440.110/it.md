@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "440.110"
 title: "Regolamento della legge sul sostegno alla cultura"
 lang: "it"
-version: "2016-12-01"
-source: "https://www.lexfind.ch/tolv/131539/it"
+version: "2017-04-28"
+source: "https://www.lexfind.ch/tolv/131544/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23404"
 format: "pdf"
 ---
 
-5.5.1.1.1
+440.110
+
 Regolamento
 della legge sul sostegno alla cultura
 (del 16 dicembre 2014)
@@ -27,7 +28,6 @@ seguito legge) e del presente regolamento.
 Capitolo secondo
 Istituti e programmi culturali
 Elenchi e modalità di gestione
-1
 1Gli istituti e programmi culturali di proprietà o spettanza del Cantone sono:
 Art. 2
 a) l’Archivio di Stato;
@@ -63,8 +63,7 @@ considera tutti gli elementi di cui all’art. 9 cpv. 2 della legge.
 
 1
 
-Art. modificato dal R 9.11.2016; in vigore dal 1.12.2016 - BU 2016, 468.
-
+440.110
 Tutela del patrimonio
 1Il sostegno a progetti pubblici o privati atti a garantire la tutela del patrimonio materiale
 Art. 4
@@ -126,7 +125,9 @@ campo cinematografico sono applicabili la legge sul cinema del 9 novembre 2005 e
 regolamento.
 3L’accreditamento è necessario per accedere alle diverse fonti di sostegno diretto o indiretto
 cantonali ed è a tempo determinato.
+2
 
+440.110
 4Di regola non vengono accreditate attività e progetti a scopo prevalentemente commerciale.
 
 Beneficiari dei contributi
@@ -186,6 +187,9 @@ cantonale». Il Dipartimento ne cura la catalogazione e la gestione.
 a) da parte del Museo cantonale d’arte e da parte della Pinacoteca cantonale Giovanni Züst, nei
 limiti del preventivo annuale;
 
+3
+
+440.110
 b)
 
 da parte della Divisione della cultura e degli studi universitari (di seguito DCSU), su preavviso
@@ -247,7 +251,9 @@ Art. 18
 membri nominati dal Consiglio di Stato tra persone di cultura e operatori culturali dei diversi settori.
 2Per l’adempimento di compiti specifici alla Commissione possono essere associati esperti
 ausiliari.
+4
 
+440.110
 3L’attività della Commissione è retta da un regolamento interno approvato dal Dipartimento, valido
 
 anche per le sottocommissioni di cui all’art. 20 cpv. 1, e per gli esperti. La sua segreteria è
@@ -274,7 +280,8 @@ a) Sottocommissione arti visive;
 b) Sottocommissione cinema e audiovisivi;
 c) Sottocommissione musica;
 d) Sottocommissione letteratura e pubblicazioni;
-e) Sottocommissione arti sceniche e performative.
+e) Sottocommissione arti sceniche e performative;
+f) Sottocommissione festival, associazioni e riviste.1
 2Le sottocommissioni sono presiedute da un membro della Commissione e sono composte di
 ulteriori 2-5 membri nominati dal Dipartimento.
 3Le sottocommissioni presentano le loro proposte alla Commissione.
@@ -303,20 +310,24 @@ sull’accreditamento e trasmette la richiesta all’autorità competente a deci
 sue incombenze. Quest’ultima comunica la decisione complessiva al richiedente motivandola.
 Sezione 3
 Competenza decisionale e obblighi
+
+1
+
+Lett. introdotta dal R 26.4.2017; in vigore dal 28.4.2017 - BU 2017, 124.
+5
+
+440.110
 Autorità competenti in materia di contributi
 1Le competenze decisionali in materia di contributi sono attribuite come segue:
 Art. 23
 a) al capoufficio fino a fr. 10’000.–;
-
-al capodivisione/caposezione e al capoufficio per importi superiori a fr. 10’000.– e fino a fr.
+b) al capodivisione/caposezione e al capoufficio per importi superiori a fr. 10’000.– e fino a fr.
 30’000.–;
 c) al direttore del Dipartimento e al capoufficio per importi superiori a fr. 30’000.– e fino a fr.
 100’000.–;
 d) al Consiglio di Stato per importi superiori a fr. 100’000.–.
 2La decisione non è impugnabile. Su istanza motivata ed in presenza di elementi nuovi può venire
 fatta richiesta di riesame all’autorità che l’ha emanata.
-b)
-
 Obbligo di informare e di collaborare
 1I beneficiari di decisioni di accreditamento e di contributo sono tenuti ad esplicitare
 Art. 24
@@ -366,12 +377,14 @@ maniera forfetaria.
 5Le scuole forniscono annualmente alla DCSU tutti i dati richiesti per le statistiche e per il calcolo
 dei contributi.
 
+6
+
+440.110
 Contributo per gli allievi delle scuole riconosciute
 1Il contributo per gli allievi delle scuole riconosciute è erogato dal Fondo Swisslos.
 Art. 27
 2Esso è erogato a favore dei Comuni ed è pari a un terzo del contributo comunale agli allievi di età
-2
-inferiore a 20 anni.
+inferiore a 20 anni.2
 3I Comuni forniscono annualmente alla DCSU tutti i dati richiesti necessari al calcolo dei contributi.
 Sostegno all’insegnamento impartito dalle
 bande musicali
@@ -399,3 +412,4 @@ Pubblicato nel BU 2014, 537.
 2
 
 Cpv. modificato dal R 9.11.2016; in vigore dal 1.12.2016 - BU 2016, 468.
+7
