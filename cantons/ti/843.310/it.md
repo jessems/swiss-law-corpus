@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "843.310"
 title: "Regolamento della legge d’applicazione della legge federale concernente le misure collaterali per i lavoratori distaccati e il controllo dei salari minimi previsti nei contratti normali di lavoro e della legge federale concernente i provvedimenti in materia di lotta contro il lavoro nero"
 lang: "it"
-version: "2016-08-26"
-source: "https://www.lexfind.ch/tolv/128011/it"
+version: "2017-04-28"
+source: "https://www.lexfind.ch/tolv/128017/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22829"
 format: "pdf"
 ---
 
-10.1.1.5.1
+843.310
+
 Regolamento
 della legge d’applicazione della legge federale concernente
 le misure collaterali per i lavoratori distaccati e il controllo
@@ -21,8 +22,7 @@ IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge d’applicazione della legge federale concernente le misure collaterali per i lavoratori
 distaccati e il controllo dei salari minimi previsti nei contratti normali di lavoro e della legge federale
-2
-concernente i provvedimenti in materia di lotta contro il lavoro nero dell’11 marzo 2008;
+concernente i provvedimenti in materia di lotta contro il lavoro nero dell’11 marzo 2008;2
 decreta:
 Capitolo primo:
 Autorità competenti
@@ -44,8 +44,7 @@ esercitano un’attività lucrativa fino a 3 mesi o 90 giorni lavorativi per ann
 d) la comminazione di sanzioni per violazioni dell’obbligo di notifica di cui alla lettera c) e per
 violazioni dell’art. 12 cpv. 1 lett. c) LDist, limitatamente ai casi di mancato pagamento
 dell’importo della sanzione amministrativa passata in giudicato a seguito di infrazioni all’art. 6
-3
-LDist;
+LDist;3
 e) le decisioni d’esclusione dagli appalti pubblici e di riduzione degli aiuti finanziari (art. 13 LLN);
 f) lo svolgimento dei compiti attribuiti al segretariato permanente della Commissione tripartita
 (art. 5 LLDist-LLN );
@@ -63,18 +62,17 @@ L’UIL è competente per:
 a) i controlli previsti dalla legislazione federale;
 b) la comminazione delle sanzioni previste dagli art. 9 e 12 LDist, ad eccezione delle sanzioni di
 competenza dell’USML di cui all’art. 2 lett. d) del presente regolamento, e la comminazione
-4
-delle contravvenzioni giusta l’art. 18 LNN;
-1
-
+delle contravvenzioni giusta l’art. 18 LNN;4
 Titolo modificato dal R 26.11.2014; in vigore dal 28.11.2014 - BU 2014, 500.
 Ingresso modificato dal R 26.11.2014; in vigore dal 28.11.2014 - BU 2014, 500.
-3
-Lett. modificata dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 557.
-4
-Lett. modificata dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 557.
+3 Lett. modificata dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 557.
+4 Lett. modificata dal R 17.12.2013; in vigore dal 20.12.2013 - BU 2013, 557.
+1
 2
 
+1
+
+843.310
 c)
 d)
 
@@ -85,10 +83,8 @@ LDist);
 i controlli che la legislazione federale attribuisce alla Commissione tripartita per quanto
 riguarda le disposizioni di un contratto normale di lavoro sui salari minimi ai sensi dell’art.
 360a CO e le disposizioni dell’art. 360b CO inerenti all’osservazione della situazione sul
-5
-mercato del lavoro.
-6
-…
+mercato del lavoro.5
+…6
 Capitolo secondo:
 Commissione tripartita
 
@@ -98,9 +94,8 @@ Art. 4
 lavoro, 6 in rappresentanza dei lavoratori e 6 in rappresentanza del Cantone.
 2I membri sono nominati dal Consiglio di Stato su proposta delle parti rappresentate.
 Presidenza
-7
 1La presidenza è decisa dalla commissione.
-Art. 5
+Art. 57
 2La presidenza ruota, di principio, a turno per la durata di due anni tra le parti rappresentate. Sono
 possibili ulteriori periodi di mandato.
 Funzionamento
@@ -123,9 +118,9 @@ legislazione federale e secondo le istruzioni dell’USML.
 2Gli elenchi dei datori di lavoro sanzionati in virtù della LDist e/o della LLN sono resi accessibili al
 pubblico tramite procedura di richiamo sul sito dell’amministrazione cantonale.
 Emolumenti e tasse di decisione
-1Per i controlli che permettono di constatare un’infrazione alla LLN è prelevato un
+1Per i controlli che permettono di constatare un’infrazione alla LDist e alla LLN è
 Art. 9
-emolumento determinato in base ad una tariffa oraria di al massimo 150.– franchi.
+prelevato un emolumento determinato in base ad una tariffa oraria di fr. 150.–.8
 2Le decisioni relative alle sanzioni amministrative e alle contravvenzioni di cui agli art. 2 lett. d-e e
 3 lett. b sono assoggettate a una tassa di giustizia da 20.– a 2000.– franchi.
 Indennità degli interlocutori sociali
@@ -135,27 +130,30 @@ un’indennità per le spese causate dall’applicazione della legge sui distacc
 all’esecuzione abituale dei CCL dichiarati di forza obbligatoria a livello cantonale, una convenzione
 che stabilisce l’ammontare dell’indennità e il numero di controlli da effettuare nello specifico
 settore.
-Capitolo quarto:
-Disposizioni finali
-5
 
 Lett. modificata dal R 26.11.2014; in vigore dal 28.11.2014 - BU 2014, 500; precedente modifica: BU
 2011, 371.
-6
-Lett. abrogata dal R 26.11.2014; in vigore dal 28.11.2014 - BU 2014, 500; precedente modifica: BU
+6 Lett. abrogata dal R 26.11.2014; in vigore dal 28.11.2014 - BU 2014, 500; precedente modifica: BU
 2011, 371.
-7
-Art. modificato dal R 23.8.2016; in vigore dal 26.8.2016 - BU 2016, 385.
+7 Art. modificato dal R 23.8.2016; in vigore dal 26.8.2016 - BU 2016, 385.
+8 Cpv. modificato dal R 26.4.2017; in vigore dal 28.4.2017 - BU 2017, 124.
+5
 
+2
+
+843.310
+
+Capitolo quarto:
+Disposizioni finali
 Disposizione finale
 Art. 11
 Il presente Regolamento, unitamente al suo allegato di modifica di altri regolamenti, è
 pubblicato nel Bollettino Ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in
-8
-vigore.
+vigore.9
 
 Pubblicato nel BU 2008, 560.
 
-8
+9
 
 Entrata in vigore: 26 settembre 2008 - BU 2008, 560.
+3
