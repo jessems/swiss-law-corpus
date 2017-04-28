@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2017-04-15"
-source: "https://www.lexfind.ch/tolv/173923/fr"
+version: "2017-04-29"
+source: "https://www.lexfind.ch/tolv/173924/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31285"
 format: "pdf"
 ---
@@ -137,17 +137,31 @@ Art. 10(18) Contrôle de la capacité de conduire
 1 Les mesures permettant de contrôler la capacité de conduire des conducteurs de véhicules ou des personnes impliquées dans un accident, notamment les tests préliminaires, l’usage
 de l’éthylomètre, l’analyse du sang et des urines, l’examen médical et le recours à l’avis d’experts, sont ordonnées par :
 a) le Ministère public;
-b) tout policier (36).
-2 Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut par règlement réserver la compétence pour ordonner les mesures précitées à des policiers (36)
+b) tout policier (37).
+2 Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut par règlement réserver la compétence pour ordonner les mesures précitées à des policiers (37)
 titulaires d’un grade ou d’une fonction déterminés.
-Art. 11 Enlèvement, saisie et mise en fourrière
-1 Tout véhicule parqué en lieu interdit ou gênant la circulation peut être enlevé.
-2 Les véhicules enlevés, saisis ou mis en fourrière sont restitués à leur détenteur après paiement des émoluments et frais de transport, de fourrière et de garage.
-3 Les véhicules non récupérés par leur détenteur sont en principe détruits, sinon vendus.
+Art. 11(36) Enlèvement, saisie et mise en fourrière
+Sont enlevés, saisis ou mis en fourrière :
+a) les véhicules sans moteur devant être munis de plaques de contrôle et qui en sont dépourvus stationnés sur la voie publique;
+b) les véhicules automobiles dépourvus de plaques de contrôle ou sans immatriculation valable, identifiés sur la voie publique;
+c) les véhicules parqués sur la voie publique en un lieu interdit ou gênant la circulation;
+d) les véhicules parqués sur la voie publique empêchant la réalisation de travaux ou d’une manifestation;
+e) les véhicules saisis ou séquestrés par les autorités de poursuite pénale;
+f) les véhicules parqués sans droit sur terrain privé suite à une plainte pénale;
+g) les véhicules sur la voie publique dangereux pour la sécurité ou ayant subi des déprédations;
+h) les véhicules ayant fait l’objet de l’enregistrement d’une déclaration de plainte pour vol auprès de la police par leur détenteur ou dont le vol a été constaté par la police;
+i) les véhicules n’étant plus autorisés à circuler en vertu du droit fédéral;
+j) les cycles et engins assimilés à des véhicules dont l’état est défectueux.
+Art. 11A(36) Procédure et frais
+1 Les véhicules enlevés, saisis ou mis en fourrière sont restitués à leur détenteur après paiement de tous les émoluments et frais en lien avec ces enlèvements, saisies ou mises en
+fourrière.
+2 Les véhicules non récupérés par leur détenteur sont en principe vendus, sinon détruits.
+3 Les effets personnels se trouvant à l’intérieur du véhicule et non récupérés à l’échéance du délai fixé par la procédure sont vendus, sinon détruits.
+4 Le Conseil d’Etat fixe, par voie réglementaire, la procédure de mise en fourrière et le montant des frais et émoluments y relatifs.
 
 Chapitre IV Amendes d’ordre
 Art. 12 Gendarmerie
-1 Les services de gendarmerie (36) sont compétents pour infliger les amendes d’ordre prévues par la législation fédérale sur les amendes d’ordre infligées aux usagers de la route. (9)
+1 Les services de gendarmerie (37) sont compétents pour infliger les amendes d’ordre prévues par la législation fédérale sur les amendes d’ordre infligées aux usagers de la route. (9)
 Contrôleurs du stationnement et autres agents en uniforme
 
 2 Les contrôleurs du stationnement rattachés à la police sont compétents pour infliger des amendes d’ordre. Il en est de même pour les autres agents du corps de police dotés de
@@ -176,7 +190,6 @@ Art. 14 Rôle
 Le groupe de travail interdépartemental émet un préavis sur les projets de réglementation locale du trafic et des travaux d’aménagements routiers.
 
 Section 2(12) Conseil des déplacements
-
 Art. 15(12) Composition
 Le Conseil d’Etat nomme un Conseil des déplacements formé de 12 membres, représentant de manière équilibrée les organismes faîtiers intéressés aux questions de la mobilité. Il en
 désigne le président.
@@ -296,6 +309,7 @@ Entrée en vigueur
 05.06.2016
 23.09.2016
 13.10.2016
+24.02.2017
 15.04.2017
 
 03.09.2012
@@ -312,6 +326,7 @@ Entrée en vigueur
 02.07.2016
 19.11.2016
 13.10.2016
+29.04.2017
 15.04.2017
 
 Modifications et commentaire :
@@ -352,4 +367,5 @@ a. ad 10 : (autre date d’entrée en vigueur)
 33. n.t. : 7B/2, 7C/1
 34. n.t. : 7/2, 7/4, 7A (note), 7A/1; a. : 7/3
 35. n.t. : rectification selon 216A/3a, B 1 01 (7B/2, 7B/3)
-36. n.t. : rectification selon 7C/1, B 2 05 (10/1b, 10/2, 12/1)
+36. n. : 11A; n.t. : 11
+37. n.t. : rectification selon 7C/1, B 2 05 (10/1b, 10/2, 12/1)
