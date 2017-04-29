@@ -3,157 +3,140 @@ jurisdiction: "AI"
 number: "415.000"
 title: "Sportgesetz"
 lang: "de"
-version: "2006-04-30"
-source: "https://www.lexfind.ch/tolv/187632/de"
+version: "2017-04-30"
+source: "https://ai.clex.ch/api/de/texts_of_law/415.000/versions/1497/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1258"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-1
-
-491
+415.000
 
 Sportgesetz
+
 (SportG)
-vom 30. April 20001
+
+vom 30.04.2000 (Stand 30.04.2017)
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
-gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,2
+
+gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, \*
+
 beschliesst:
-Art. 13
-1
 
-Der Kanton fördert die sportliche Betätigung der Bevölkerung aller Altersstufen,
-soweit diese Aufgabe nicht von Dritten wahrgenommen wird und nicht der Bund
-zuständig ist.
+###### Art. 1 Grundsatz
 
-Grundsatz
+<sup>1</sup> Der Kanton fördert die sportliche Betätigung der Bevölkerung aller Altersstufen, soweit diese Aufgabe nicht von Dritten wahrgenommen wird und nicht der Bund zuständig ist.
 
-2
+<sup>2</sup> Er kann Einzelpersonen sowie private und öffentlich-rechtliche Institutionen unterstützen. \*
 
-Er kann Einzelpersonen sowie private und öffentlich-rechtliche Institutionen unterstützen.
-Art. 24
-Ausführungsbestimmungen über Turnen und Sport in der Schule im Sinne des Bundesrechts sind Gegenstand der Schulgesetzgebung.
+###### Art. 2 \* Turnen und Sport an den Schulen
 
-Turnen und
-Sport an den
-Schulen
+<sup>1</sup> Ausführungsbestimmungen über Turnen und Sport in der Schule im Sinne des Bundesrechts sind Gegenstand der Schulgesetzgebung.
 
-Art. 35
-1
+###### Art. 3 Veranstaltungen
 
-Der Kanton kann die von Einzelpersonen, privaten oder öffentlich-rechtlichen Organisationen angebotenen sportlichen Veranstaltungen wie Kurse, Lager und dgl.
-koordinieren.
+<sup>1</sup> Der Kanton kann die von Einzelpersonen, privaten oder öffentlich-rechtlichen Organisationen angebotenen sportlichen Veranstaltungen wie Kurse, Lager und dgl. koordinieren. \*
 
-Veranstaltungen
+<sup>2</sup> Er kann solche Veranstaltungen durch Beiträge unterstützen.
 
-2
+<sup>3</sup> Soweit es notwendig erscheint, kann er in Ausnahmefällen auch eigene Veranstaltungen anbieten. \*
 
-Er kann solche Veranstaltungen durch Beiträge unterstützen.
+###### Art. 4 Ausbildung
 
-3
+<sup>1</sup> Der Kanton kann das erforderliche Leitungs-, Betreuungs- und Aufsichtspersonal ausbilden, ausbilden lassen oder an dessen Ausbildung Beiträge leisten.
 
-Soweit es notwendig erscheint, kann er in Ausnahmefällen auch eigene
-Veranstaltungen anbieten.
-Art. 4
-1
+<sup>2</sup> Er kann diese Personen für ihre Tätigkeit entschädigen oder Beiträge an deren Entschädigung entrichten.
 
-Der Kanton kann das erforderliche Leitungs-, Betreuungs- und Aufsichtspersonal
-ausbilden, ausbilden lassen oder an dessen Ausbildung Beiträge leisten.
-2
+###### Art. 5 Sportmaterial
 
-Er kann diese Personen für ihre Tätigkeit entschädigen oder Beiträge an deren
-Entschädigung entrichten.
-1 Mit Revision vom 30. April 2006.
-2 Ingress abgeändert durch LdsgB vom 30. April 2006.
-3 Abgeändert (Abs. 2) durch LdsgB vom 30. April 2006.
-4 Abgeändert durch LdsgB vom 30. April 2006.
-5 Abgeändert (Abs. 1 und 3) durch LdsgB vom 30. April 2006.
+<sup>1</sup> Der Kanton kann an die Anschaffung von erforderlichem Material Beiträge entrichten.
 
-Ausbildung
+<sup>2</sup> Soweit es notwendig erscheint, kann er in Ausnahmefällen selbst Anschaffungen vornehmen. \*
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+###### Art. 6 Sportanlagen
 
-491
+<sup>1</sup> Der Kanton kann an die Erstellung von erforderlichen Anlagen Beiträge entrichten.
 
-2
+<sup>2</sup> Soweit es notwendig erscheint, kann er in Ausnahmefällen selbst Anlagen erstellen. \*
 
-Art. 51
-Sportmaterial
+<sup>3</sup> Als Erstellung im Sinne dieses Artikels gelten auch Erweiterungen und Gesamtsanierungen von Anlagen, nicht aber Unterhaltsarbeiten.
 
-1
+###### Art. 6a \* Hallenbad
 
-Der Kanton kann an die Anschaffung von erforderlichem Material Beiträge entrichten.
-2
+<sup>1</sup> Der Kanton baut und unterhält in Appenzell ein Hallenbad.
 
-Soweit es notwendig erscheint, kann er in Ausnahmefällen selbst Anschaffungen
-vornehmen.
-Art. 62
-Sportanlagen
+<sup>2</sup> Er kann eine Betriebsgesellschaft oder eine andere Betriebsorganisation einsetzen oder die Betriebsführung mittels Leistungsvereinbarung übertragen.
 
-1
+<sup>3</sup> Die Schulgemeinden des inneren Landesteils beteiligen sich mit 55 Prozent am Betriebsdefizit für das Hallenbad. Die Beitragsverteilung unter den Schulgemeinden wird finanzkraftabhängig vorgenommen, wobei Standortvorteile und weitere besondere Umstände berücksichtigt werden können.
 
-Der Kanton kann an die Erstellung von erforderlichen Anlagen Beiträge entrichten.
+###### Art. 7 Versicherung
 
-2
+<sup>1</sup> Der Kanton schliesst eine Haftpflichtversicherung ab, die Leiterinnen und Leiter sowie Teilnehmerinnen und Teilnehmer an Sporttätigkeiten im Kinder- und Jugendsportbereich umfassend versichert.
 
-Soweit es notwendig erscheint, kann er in Ausnahmefällen selbst Anlagen erstellen.
-3
+###### Art. 8 \* Finanzierung
 
-Als Erstellung im Sinne dieses Artikels gelten auch Erweiterungen und Gesamtsanierungen von Anlagen, nicht aber Unterhaltsarbeiten.
-Art. 7
-Versicherung
+<sup>1</sup> Der Kanton bestreitet die Aufwendungen für die Sportförderung nach den Art. 3–7 dieses Gesetzes aus allgemeinen Staatsmitteln, aus den zu diesem Zwecke bereitgestellten Fonds sowie mit den vom Bund hierfür bereitgestellten Mitteln.
 
-Der Kanton schliesst eine Haftpflichtversicherung ab, die Leiterinnen und Leiter sowie Teilnehmerinnen und Teilnehmer an Sporttätigkeiten im Kinder- und Jugendsportbereich umfassend versichert.
-Art. 83
+<sup>2</sup> Ein Rechtsanspruch auf kantonale Leistungen besteht nicht.
 
-Finanzierung
+###### Art. 9 Beitragsvoraussetzungen
 
-1
+<sup>1</sup> Kantonsbeiträge an Veranstaltungen und Ausbildung können abhängig gemacht werden von \*
 
-Der Kanton bestreitet die Aufwendungen für die Sportförderung nach den Art. 3 - 7
-dieses Gesetzes aus allgemeinen Staatsmitteln, aus den zu diesem Zwecke bereitgestellten Fonds sowie mit den vom Bund hierfür bereitgestellten Mitteln.
-2
+- a) angemessenen Eigenleistungen des Gesuchstellers[^1];
+- b) Leistungen interessierter Bezirke und Gemeinden;
+- c) Leistungen interessierter Dritter;
+- d) der Leitung, Betreuung und Beaufsichtigung durch kantonal anerkanntes Personal;
+- e) der sportlichen Förderung von Kindern und Jugendlichen.
 
-Ein Rechtsanspruch auf kantonale Leistungen besteht nicht.
-Art. 94
+<sup>2</sup> Kantonsbeiträge an Materialanschaffungen und Anlagenerstellungen können abhängig gemacht werden von den in Abs. 1 lit. a–c dieses Artikels genannten Voraussetzungen. \*
 
-Beitragsvoraussetzungen
+<sup>3</sup> Kantonsbeiträge werden nicht ausgerichtet an gewinnstrebige Personen oder Organisationen.
 
-1
+###### Art. 10 \* Ausführungsbestimmungen
 
-Kantonsbeiträge an Veranstaltungen und Ausbildung können abhängig gemacht
-werden von
-a) angemessenen Eigenleistungen des Gesuchstellers;
-b) Leistungen interessierter Bezirke und Gemeinden;
-c) Leistungen interessierter Dritter;
-d) der Leitung, Betreuung und Beaufsichtigung durch kantonal anerkanntes Personal;
-e) der sportlichen Förderung von Kindern und Jugendlichen.
-2
+<sup>1</sup> Der Grosse Rat erlässt die zu diesem Gesetz notwendigen Ausführungsbestimmungen.
 
-Kantonsbeiträge an Materialanschaffungen und Anlagenerstellungen können abhängig gemacht werden von den in Abs. 1 lit. a - c dieses Artikels genannten Voraussetzungen.
-1 Abgeändert (Abs. 2) durch LdsgB vom 30. April 2006.
-2 Abgeändert (Abs. 2) durch LdsgB vom 30. April 2006.
-3 Abgeändert durch LdsgB vom 30. April 2006.
-4 Abgeändert (Abs. 1 und 2) durch LdsgB vom 30. April 2006.
+###### Art. 11 Inkrafttreten
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-3
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch die Landsgemeinde in Kraft.
 
-491
+cGS -
 
-3
+# Änderungstabelle – Nach Beschluss
 
-Kantonsbeiträge werden nicht ausgerichtet an gewinnstrebige Personen oder Organisationen.
-Art. 101
-Der Grosse Rat erlässt die zu diesem Gesetz notwendigen Ausführungsbestimmungen.
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 30.04.2000 | 30.04.2000 | Erlass | Erstfassung | - |
+| 30.04.2006 | 30.04.2006 | Ingress | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 1 Abs. 2 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 2 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 3 Abs. 1 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 3 Abs. 3 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 5 Abs. 2 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 6 Abs. 2 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 8 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 9 Abs. 1 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 9 Abs. 2 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 10 | geändert | - |
+| 30.04.2017 | 30.04.2017 | Art. 6a | eingefügt | - |
 
-Ausführungsbestimmungen
+# Änderungstabelle – Nach Artikel
 
-Art. 11
-Dieses Gesetz tritt nach Annahme durch die Landsgemeinde in Kraft.
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 30.04.2000 | 30.04.2000 | Erstfassung | - |
+| Ingress | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 1 Abs. 2 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 2 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 3 Abs. 1 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 3 Abs. 3 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 5 Abs. 2 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 6 Abs. 2 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 6a | 30.04.2017 | 30.04.2017 | eingefügt | - |
+| Art. 8 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 9 Abs. 1 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 9 Abs. 2 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 10 | 30.04.2006 | 30.04.2006 | geändert | - |
 
-1 Abgeändert durch LdsgB vom 30. April 2006.
-
-Inkrafttreten
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
