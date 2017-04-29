@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "101.000"
 title: "Verfassung für den Eidgenössischen Stand Appenzell I. Rh."
 lang: "de"
-version: "2015-05-12"
-source: "https://www.lexfind.ch/tolv/4234/de"
+version: "2017-04-30"
+source: "https://www.lexfind.ch/tolv/4237/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1209"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2015
+Gesetzessammlung Appenzell I. Rh. – April 2017
 1
 
 101.000
@@ -57,7 +57,7 @@ ist, dem Kanton zu.
 3 Abgeändert durch LdsgB vom 24. April 1966 (Abs. 3) und LdsgB vom 28. April 2013 (Abs. 3).
 4 Eingefügt (Abs. 3) durch LdsgB vom 30. April 2000.
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2015
+Gesetzessammlung Appenzell I. Rh. – April 2017
 
 101.000
 
@@ -110,7 +110,7 @@ Abs. 6) und LdsgB vom 29. April 1979 (Art. 7ter Abs. 1). Revision durch LdsgB vo
 Abs. 1 bzw. neu Art. 7 keine Änderung; Abs. 2 aufgehoben, neue Fassung Art. 7bis Abs. 3–8; neue
 Art. Nr. Art. 7ter Abs. 1-6 keine Änderung.
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2015
+Gesetzessammlung Appenzell I. Rh. – April 2017
 3
 
 101.000
@@ -160,7 +160,7 @@ Grossen Rates geregelt werden.
 
 1 siehe Fussnote zu Art. 7.
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2015
+Gesetzessammlung Appenzell I. Rh. – April 2017
 
 101.000
 
@@ -214,7 +214,7 @@ Abgeändert (Abs. 1 und 2) durch LdsgB vom 27. April 2014.
 3 Aufgehoben (Abs. 1) und abgeändert (Abs. 2) durch LdsgB vom 30. April 1995 (Inkrafttreten:
 1. Januar 1997).
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2015
+Gesetzessammlung Appenzell I. Rh. – April 2017
 5
 
 101.000
@@ -259,7 +259,7 @@ Appenzell ist der Hauptort des Kantons und als solcher Sitz der Kantonsbehörden
 2 Abgeändert durch LdsgB vom 27. April 2003 und 25. April 2004 (Abs. 1).
 3 Abgeändert durch LdsgB vom 25. April 1993.
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2015
+Gesetzessammlung Appenzell I. Rh. – April 2017
 
 101.000
 
@@ -273,6 +273,9 @@ Art. 161
 
 An Landsgemeinden und an Gemeindeversammlungen sind alle im Kanton wohnhaften Schweizerbürgerinnen und Schweizerbürger stimmberechtigt, sofern sie das
 18. Altersjahr vollendet haben und im Stimmregister eingetragen sind.
+1bis
+
+Die Kirchgemeinden können das Stimm- und Wahlrecht für ausländische Gemeindemitglieder mit Niederlassungsbewilligung einführen.
 2
 
 Vom Stimmrecht ist ausgeschlossen, wer wegen dauernder Urteilsunfähigkeit unter
@@ -302,10 +305,11 @@ Der Grosse Rat ist Rekursbehörde.
 
 1 Abgeändert durch LdsgB vom 25. April 1971. Neue Fassung durch LdsgB vom 29. April 1979. Gemäss Entscheid des Bundesgerichtes vom 27. November 1990 stehen den Frauen die politischen
 Rechte im Kanton gestützt auf Art. 16 KV in Verbindung mit den Art. 8 Abs. 3 und Art. 51 BV zu. Abgeändert durch LdsgB vom 26. April 1992. Abgeändert (Abs. 2) durch LdsgB vom 26. April 2015.
+Eingefügt (Abs. 1bis) durch LdsgB vom 30. April 2017.
 2 Ergänzt durch LdsgB vom 28. April 1946. Abgeändert (Abs. 2) durch LdsgB vom 24. April 1994 und
 LdsgB vom 27. April 2003 (Abs. 1 und 3).
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2015
+Gesetzessammlung Appenzell I. Rh. – April 2017
 7
 
 101.000
@@ -354,7 +358,7 @@ LdsgB vom 30. April 1995 (Inkrafttreten gemäss Art. 2 Abs. 3 Üb.).
 3 Neue Fassung durch LdsgB vom 27. April 2003.
 4 Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2015
+Gesetzessammlung Appenzell I. Rh. – April 2017
 
 101.000
 
@@ -406,7 +410,7 @@ LdsgB vom 1. Mai 2011.
 (Inkrafttreten: 30. April 1995).
 3 Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995).
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2015
+Gesetzessammlung Appenzell I. Rh. – April 2017
 9
 
 101.000
@@ -462,7 +466,7 @@ vorgesehenen Fällen.
 LdsgB vom 29. April 2007. Abgeändert (Abs. 3) durch LdsgB vom 28. April 2013.
 4 Abgeändert durch LdsgB vom 24. April 1949. Ergänzt durch LdsgB vom 24. April 1892. Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995).
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2015
+Gesetzessammlung Appenzell I. Rh. – April 2017
 
 101.000
 
@@ -529,7 +533,7 @@ und 7 - 10) durch LdsgB vom 27. April 2003. Neue Fassung (Abs. 9) durch LdsgB vo
 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert durch LdsgB vom 29. April 2007. Abgeändert
 (Abs. 3) durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2015
+Gesetzessammlung Appenzell I. Rh. – April 2017
 11
 
 101.000
@@ -581,7 +585,7 @@ Zur gültigen Beschlussfassung ist die Anwesenheit von vier Mitgliedern erforder
 
 1 Abgeändert (Abs. 1) durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995).
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2015
+Gesetzessammlung Appenzell I. Rh. – April 2017
 
 101.000
 
@@ -641,7 +645,7 @@ mit Abs. 7 durch LdsgB vom 30. April 1995. Abgeändert (Abs. 1) durch LdsgB vom 
 Abgeändert (Abs. 3) durch LdsgB vom 24. April 2005. Eingefügt (Abs. 8) durch LdsgB vom 29. April
 2007. Abgeändert (Abs. 2, 3 und 7) durch LdsgB vom 29. April 2012.
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2015
+Gesetzessammlung Appenzell I. Rh. – April 2017
 13
 
 101.000
@@ -681,7 +685,7 @@ sind die Mitglieder der Standeskommission, der Gerichte, sowie berufsmässige Pa
 2001 (Ziff. 2). Abgeändert durch LdsgB vom 27. April 2003.
 3 Ergänzt durch LdsgB vom 24. April 1949.
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2015
+Gesetzessammlung Appenzell I. Rh. – April 2017
 
 101.000
 
@@ -738,7 +742,7 @@ können den Gerichten nicht angehören.
 5 Ergänzt durch LdsgB vom 29. April 1949. Neue Fassung (Abs. 2) durch LdsgB vom 24. April 1994
 (Inkrafttreten: 30. April 1995).
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2015
+Gesetzessammlung Appenzell I. Rh. – April 2017
 15
 
 101.000
@@ -789,7 +793,7 @@ als vollberechtigte und in allen Rechten und Pflichten stehende Kirchgenossen an
 Aufgehoben (Abs. 4, zweiter Teilsatz) durch LdsgB vom 27. April 2003. Abgeändert (Abs. 3) durch
 LdsgB vom 29. April 2007. Abgeändert (Abs. 6) durch LdsgB vom 27. April 2008.
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2015
+Gesetzessammlung Appenzell I. Rh. – April 2017
 
 101.000
 
@@ -839,7 +843,7 @@ gelten als aufgehoben, sofern sie am 1. Juli 1992 nicht darin enthalten waren.
 2 Abgeändert durch LdsgB vom 25. April 1982.
 3 Abgeändert (Abs. 3) durch LdsgB vom 25. April 1993. Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2015
+Gesetzessammlung Appenzell I. Rh. – April 2017
 17
 
 101.000
@@ -851,7 +855,7 @@ Art. 32
 2 Angefügt durch LdsgB vom 29. April 2012. Nach Vollzug aufgehoben durch StKB vom 18. August
 2014.
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2015
+Gesetzessammlung Appenzell I. Rh. – April 2017
 
 101.000
 
@@ -900,7 +904,7 @@ III 854, 1153);
 27. April 2003 (Art. 11 Abs. 2 und formelle Bereinigung), Gewährleistungsbeschlüsse vom 10. März
 2004 (Art. 11) (BBI 2004 1393) und 14. März 2005 (Bereinigung) (BBl 2005 2355);
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2015
+Gesetzessammlung Appenzell I. Rh. – April 2017
 19
 
 101.000
@@ -918,3 +922,4 @@ Gesetzessammlung Appenzell I. Rh. – Mai 2015
 28. April 2013 (Art. 1, 27 und 29), Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301);
 27. April 2014 (Art. 7ter), Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035);
 26. April 2015 (Art. 16 Abs. 2), Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301)
+30. April 2017 (Art. 16 Abs. 1bis), Gewährleistungsbeschluss vom
