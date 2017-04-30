@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "312.01"
 title: "LOI d'introduction du Code de procédure pénale suisse"
 lang: "fr"
-version: "2013-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f8e3daa7-2bde-44f0-907f-17cc9b210448/html"
+version: "2017-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/5eaefc94-2acb-4afe-b65e-f14cf265b60d/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21370"
 format: "portal-html"
 ---
@@ -302,11 +302,13 @@ décrète
 
 <sup>1</sup> Les compétences et l'organisation du Juge d'application des peines sont régies par la loi sur l'exécution des condamnations pénales[^13] .
 
-# Chapitre X Frais[^14]
+# Chapitre X Frais et indemnités spéciales[^14]
 
 ###### Art. 32 Tarif du Tribunal cantonal[^15]
 
 <sup>1</sup> Les frais de procédure font l'objet d'un tarif arrêté par le Tribunal cantonal.
+
+<sup>2</sup> Le Tribunal cantonal arrête le tarif relatif aux indemnités pour les dépenses occasionnées par la défense pénale au sens des articles 429 et suivants CPP.
 
 ###### Art. 33 Tarif du Conseil d'Etat
 
