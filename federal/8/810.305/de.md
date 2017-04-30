@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/643"
 title: "Verordnung vom 20. September 2013 über klinische Versuche mit Ausnahme klinischer Versuche mit Medizinprodukten (Verordnung über klinische Versuche; KlinV)"
 short: "KlinV"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-643-20140101-de-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-643-20170501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 810.305
 
 (Verordnung über klinische Versuche; KlinV)
-vom 20. September 2013 (Stand am 1. Januar 2014)
+vom 20. September 2013 (Stand am 1. Mai 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Humanforschungsgesetz vom 30. September 20111 (HFG),
@@ -110,8 +110,7 @@ d.
 
 Prüfperson: Person, die in der Schweiz für die praktische Durchführung des
 klinischen Versuchs sowie für den Schutz der teilnehmenden Personen vor
-Ort verantwortlich ist; wenn eine Prüfperson für die Veranlassung eines klinischen Versuchs in der Schweiz die Verantwortung übernimmt, ist sie
-zugleich Sponsor.
+Ort verantwortlich ist; wenn eine Prüfperson für die Veranlassung eines klinischen Versuchs in der Schweiz die Verantwortung übernimmt, ist sie zugleich Sponsor.
 
 2. Abschnitt: Grundsätze
 Art. 3
@@ -134,7 +133,7 @@ b.
 Interessenkonflikte bei der Planung, im Bewilligungsverfahren, bei der
 Durchführung oder bei der Publikation zu verschweigen;
 
-Verordnung über klinische Versuche
+V über klinische Versuche
 
 810.305
 
@@ -281,7 +280,7 @@ Materials oder der im klinischen Versuch erhobenen gesundheitsbezogenen Personen
 
 SR 810.301
 
-Verordnung über klinische Versuche
+V über klinische Versuche
 
 810.305
 
@@ -333,8 +332,7 @@ Anonymisierung des biologischen Materials und der Personendaten kann
 unterbleiben, wenn:
 a.
 
-die betroffene Person bei ihrem Widerruf ausdrücklich darauf verzichtet;
-oder
+die betroffene Person bei ihrem Widerruf ausdrücklich darauf verzichtet; oder
 
 b.
 
@@ -446,7 +444,7 @@ durch die Leistung gleichwertiger Sicherheiten.
 SR 814.50
 SR 814.91
 
-Verordnung über klinische Versuche
+V über klinische Versuche
 
 810.305
 
@@ -573,7 +571,7 @@ Massnahmen sicherstellen, namentlich:
 
 8
 
-Verordnung über klinische Versuche
+V über klinische Versuche
 
 810.305
 
@@ -629,8 +627,7 @@ von der Fachinformation in Bezug auf die Indikation oder die Dosierung
 abweicht, aber die folgenden Kriterien erfüllt:
 1. die Indikation liegt innerhalb derselben Krankheitsgruppe der Internationalen Klassifizierung von Krankheiten der Weltgesundheitsorganisation (International Classification of Diseases, ICD) gemäss Anhang 1
 Ziffer 3,
-2. es handelt sich um eine selbstlimitierende Krankheit und das Arzneimittel wird niedriger dosiert als in der Fachinformation spezifiziert;
-oder
+2. es handelt sich um eine selbstlimitierende Krankheit und das Arzneimittel wird niedriger dosiert als in der Fachinformation spezifiziert; oder
 
 c.
 
@@ -724,7 +721,7 @@ dieser Verordnung zu klinischen Versuchen mit Arzneimitteln sinngemäss Anwendun
 
 SR 814.911
 
-Verordnung über klinische Versuche
+V über klinische Versuche
 
 Art. 23
 
@@ -802,8 +799,7 @@ HFG);
 
 g.
 
-die hinreichenden Kenntnisse und Erfahrungen der Prüfperson und der übrigen Personen, die den klinischen Versuch durchführen, in Bezug auf das
-betreffende Fachgebiet sowie die Durchführung eines klinischen Versuchs;
+die hinreichenden Kenntnisse und Erfahrungen der Prüfperson und der übrigen Personen, die den klinischen Versuch durchführen, in Bezug auf das betreffende Fachgebiet sowie die Durchführung eines klinischen Versuchs;
 
 h.
 
@@ -860,7 +856,7 @@ verantwortlich ist.
 
 12
 
-Verordnung über klinische Versuche
+V über klinische Versuche
 
 810.305
 
@@ -1003,7 +999,7 @@ die Sicherheit des Arzneimittels, namentlich die präklinische und klinische
 Pharmakologie, die Toxikologie, die Galenik, die Pharmakokinetik sowie
 die vorgesehene Dosierung und Indikation;
 
-Verordnung über klinische Versuche
+V über klinische Versuche
 
 810.305
 
@@ -1143,7 +1139,7 @@ lung des Risikos für Mensch und Umwelt.
 
 16
 
-Verordnung über klinische Versuche
+V über klinische Versuche
 
 Art. 36
 
@@ -1278,7 +1274,7 @@ Versuch Ereignisse nach Absatz 2 innert gleicher Frist auch der zuständigen bet
 
 18
 
-Verordnung über klinische Versuche
+V über klinische Versuche
 
 810.305
 
@@ -1403,7 +1399,7 @@ Versuchs aufbewahren. Bei implantierbaren Medizinprodukten beträgt die Aufbewah
 
 SR 812.213
 
-Verordnung über klinische Versuche
+V über klinische Versuche
 
 810.305
 
@@ -1527,7 +1523,7 @@ nach Artikel 36 Absatz 1 des Transplantationsgesetzes ausgenommen.
 
 22
 
-Verordnung über klinische Versuche
+V über klinische Versuche
 
 Art. 53
 
@@ -1671,7 +1667,7 @@ rung des klinischen Versuchs von zusätzlichen Auflagen abhängig machen, nament
 SR 810.211
 Berichtigung vom 27. Dez. 2013 (AS 2013 5579).
 
-Verordnung über klinische Versuche
+V über klinische Versuche
 
 810.305
 
@@ -1824,7 +1820,7 @@ Berichtigung vom 27. Dez. 2013 (AS 2013 5579).
 Die Register sind einsehbar unter www.who.int > Programmes and projects > Clinical
 Trials International Registry Platform.
 
-Verordnung über klinische Versuche
+V über klinische Versuche
 
 b.
 
@@ -1960,7 +1956,7 @@ ten Verfahren nach Artikel 6 der Organisationsverordnung HFG vom 20. September
 [AS 1993 2294]
 SR 810.308
 
-Verordnung über klinische Versuche
+V über klinische Versuche
 
 Art. 72
 
@@ -1993,20 +1989,20 @@ Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 
 Medizin und Menschenwürde
 
-Anhang 1
+Anhang 122
 (Art. 3, 5, 19, 39–42)
 
 Regeln und Klassifizierungen
+
 1. Regeln über die wissenschaftliche Integrität
 Anwendbar sind die Grundsätze und Verfahrensregeln über die wissenschaftliche
 Integrität der Akademien der Wissenschaften Schweiz in der Fassung vom
-28. Februar 200822.
+28. Februar 200823.
 
 2. Regeln über die Gute Klinische Praxis
 Als Regeln der Guten Klinischen Praxis sind anwendbar:
 
 22
-
 23
 
 24
@@ -2017,31 +2013,29 @@ Als Regeln der Guten Klinischen Praxis sind anwendbar:
 
 27
 
+28
+
 30
 
 1.
 
 bei klinischen Versuchen mit Arzneimitteln und Transplantatprodukten: die
-Leitlinie der Guten Klinischen Praxis der Internationalen Harmonisierungskonferenz in der Fassung vom 10. Juni 199623 (ICH-Leitlinie);
+Leitlinie der Guten Klinischen Praxis der Internationalen Harmonisierungskonferenz in der Fassung vom 9. November 201624 (ICH-Leitlinie);
 
 2.
 
 bei klinischen Versuchen mit Medizinprodukten: die Anhänge VIII und X
-der Richtlinie 93/42/EWG24 sowie die Anhänge 6 und 7 der Richtlinie 90/385/EWG25 und die Konkretisierung durch die Norm EN ISO 14155:
-201126. Die Definition des Serious Adverse Event nach Artikel 42 richtet
-sich nach den Guidelines on Medical Devices (MEDDEV 2.7/3) vom Dezember 2010;27
+der Richtlinie 93/42/EWG25 sowie die Anhänge 6 und 7 der Richtlinie 90/385/EWG26 und die Konkretisierung durch die Norm EN ISO 14155:
+201127. Die Definition des Serious Adverse Event nach Artikel 42 richtet
+sich nach den Guidelines on Medical Devices (MEDDEV 2.7/3) vom Dezember 2010;28
 
-3.
-
-bei klinischen Versuchen nach dem 3. und 4. Kapitel dieser Verordnung
-sinngemäss die ICH-Leitlinie.
-
+Bereinigt gemäss Ziff. I der V des EDI vom 24. März 2017, in Kraft seit 1. Mai 2017
+(AS 2017 2439).
 Der Text der Richtlinie kann beim Bundesamt für Gesundheit, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder abgerufen werden unter: www.bag.admin.ch >
 Themen > Krankheiten und Medizin > Forschung am Menschen, sowie unter
 www.akademien-schweiz.ch > Publikationen > Richtlinien und Empfehlungen.
-Der Text der Leitlinie kann beim Bundesamt für Gesundheit, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder abgerufen werden unter: www.bag.admin.ch >
-Themen > Krankheiten und Medizin > Forschung am Menschen sowie unter www.ich.org
-> Work products > ICH Guidelines > Efficacy Guidelines.
+Der Text der Leitlinie kann beim Bundesamt für Gesundheit, 3003 Bern kostenlos eingesehen oder abgerufen werden unter: www.bag.admin.ch > Themen > Mensch & Gesundheit > Biomedizin & Forschung > Forschung am Menschen sowie unter www.ich.org >
+Work products > ICH Guidelines > Efficacy Guidelines.
 Richtlinie 93/42/EWG des Rates vom 14. Juni 1993 über Medizinprodukte, ABl. L 169
 vom 12.7.1993, S. 1; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom
 21.9.2007, S. 21.
@@ -2054,15 +2048,20 @@ bezogen werden.
 Der Text der Leitlinie kann beim Bundesamt für Gesundheit, 3003 Bern kostenlos eingesehen oder abgerufen werden unter: www.ec.europa.eu > DG Health & Consumers >
 Public health > Medical devices > Regulatory framework.
 
-Verordnung über klinische Versuche
+V über klinische Versuche
+
+3.
 
 810.305
 
+bei klinischen Versuchen nach dem 3. und 4. Kapitel dieser Verordnung
+sinngemäss die ICH-Leitlinie.
+
 3. Internationale Klassifizierung von Krankheiten
 Anwendbar ist die International Classification of Diseases der WHO in der Fassung
-von 2010 (ICD-10)28; massgebend ist die mit dreistelligem Code definierte Krankheitsgruppe.
+von 2010 (ICD-10)29; massgebend ist die mit dreistelligem Code definierte Krankheitsgruppe.
 
-28
+29
 
 Der Text der Klassifizierung kann beim Bundesamt für Gesundheit, 3003 Bern gegen
 Verrechnung bezogen, kostenlos eingesehen oder abgerufen werden unter:
@@ -2099,7 +2098,7 @@ c. für den gesamten klinischen Versuch: 10 Millionen Franken.
 
 810.305
 
-Verordnung über klinische Versuche
+V über klinische Versuche
 
 Anhang 3
 (Art. 24, 27–29)
@@ -2220,7 +2219,7 @@ weitere Unterlagen, die der teilnehmenden Person abgegeben werden;
 Angaben über Art und Ausmass der Entschädigung der teilnehmenden
 Personen;
 
-2.729
+2.730
 
 bei klinischen Versuchen mit Arzneimitteln der Kategorie B: die Fachinformation sowie die die Abweichungen der Verabreichung betreffende Prüferinformation (Investigator’s Brochure, IB);
 
@@ -2257,13 +2256,13 @@ Angaben über den sicheren Umgang mit Personendaten;
 Vereinbarungen zwischen Sponsor beziehungsweise von ihm beauftragten
 Dritten und der Prüfperson, namentlich bezüglich der Finanzierung des klinischen Versuchs, der Vergütung der Prüfperson sowie bezüglich der Publikation;
 
-29
+30
 
 34
 
 Berichtigung vom 27. Dez. 2013 (AS 2013 5579).
 
-Verordnung über klinische Versuche
+V über klinische Versuche
 
 810.305
 
@@ -2412,7 +2411,7 @@ Versicherungsnachweis oder anderer Nachweis der Sicherstellung für allfällige 
 
 36
 
-Verordnung über klinische Versuche
+V über klinische Versuche
 
 810.305
 
@@ -2429,7 +2428,7 @@ Organdosen und allfälliger Tumordosen;
 
 5.2
 
-die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 199130.
+die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 199131.
 
 6
 
@@ -2457,10 +2456,10 @@ die Namen der für die Anwendung des Radiopharmazeutikums am Menschen verantwort
 
 6.5
 
-Angaben gemäss Formular des BAG für klinische Versuche mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen31.
+Angaben gemäss Formular des BAG für klinische Versuche mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen32.
 
-30
 31
+32
 
 SR 814.50
 Dieses Formular kann beim Bundesamt für Gesundheit, Abteilung Strahlenschutz,
@@ -2550,7 +2549,7 @@ klinischen Versuchen, in denen das untersuchte Arzneimittel beziehungsweise Tran
 
 38
 
-Verordnung über klinische Versuche
+V über klinische Versuche
 
 810.305
 
@@ -2603,15 +2602,15 @@ b. Liste der anwendbaren Normen für Medizinprodukte und Beschreibung
 sämtlicher Abweichungen,
 c. Dokumentation und Begründung allfälliger Abweichungen von der
 Norm ISO 14155,
-d. Versicherung beziehungsweise Freigabe des Herstellers gemäss Anhang VIII der Richtlinie 93/42/EWG32 oder Anhang 6 der Richtlinie
-90/385/EWG33,
+d. Versicherung beziehungsweise Freigabe des Herstellers gemäss Anhang VIII der Richtlinie 93/42/EWG33 oder Anhang 6 der Richtlinie
+90/385/EWG34,
 e. Bestätigung der Bereithaltung der Unterlagen gemäss Anhang VIII der
 Richtlinie 93/42/EWG oder Anhang 6 der Richtlinie 90/385/EWG,
 f. sofern der Sponsor des klinischen Versuchs und der Hersteller des Produkts nicht identisch sind: Vertrag zwischen Sponsor und Hersteller bezüglich Risikomanagement;
 
-32
-
 33
+
+34
 
 Richtlinie 93/42/EWG des Rates vom 14. Juni 1993 über Medizinprodukte, ABl. L 169
 vom 12.7.1993, S. 1; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom
@@ -2688,15 +2687,15 @@ Organdosen und allfälliger Tumordosen;
 
 5.2
 
-die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 199134;
+die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 199135;
 
-34
+35
 
 40
 
 SR 814.50
 
-Verordnung über klinische Versuche
+V über klinische Versuche
 
 810.305
 
@@ -2712,7 +2711,7 @@ die Namen der hierfür verantwortlichen Personen sowie Angaben zu
 deren fachlicher Qualifikation,
 d. die Namen der für die Anwendung des Radiopharmazeutikums am
 Menschen verantwortlichen Personen sowie Angaben zu deren fachlicher Qualifikation,
-e. Angaben gemäss Formular des BAG für klinische Versuche mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen35.
+e. Angaben gemäss Formular des BAG für klinische Versuche mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen36.
 
 6
 
@@ -2761,7 +2760,7 @@ Information über allfällige Gesuche, die bei einer Ethikkommission in der
 Schweiz hängig sind, und über allfällige Entscheide von Ethikkommissionen
 in der Schweiz.
 
-35
+36
 
 Dieses Formular kann beim Bundesamt für Gesundheit, Abteilung Strahlenschutz,
 3003 Bern, bezogen oder unter der Internetadresse www.bag.admin.ch > Themen > Strahlung, Radioaktivität und Schall abgerufen werden.
@@ -2776,15 +2775,16 @@ Anhang 5
 (Art. 64)
 
 Inhalte der Registrierung
+
 1. In einem Register einzutragende Daten
 In einem Register nach Artikel 64 Absatz 1 sind die Daten nach dem von der WHO
-festgelegten Minimaldatensatz der Version 1.2.136 einzutragen.
+festgelegten Minimaldatensatz der Version 1.2.137 einzutragen.
 
 2. In der ergänzenden Datenbank einzutragende Daten
 In der ergänzenden Datenbank nach Artikel 64 Absatz 2 sind folgende Daten in
 einer Schweizer Landessprache einzutragen:
 
-36
+37
 
 42
 
@@ -2817,7 +2817,7 @@ eingesehen oder unter folgenden Internetadressen abgerufen werden: www.bag.admin
 > Themen > Krankheiten und Medizin > Forschung am Menschen, sowie unter
 www.who.int > Programmes and projects > Clinical Trials International Registry Platform > Registry network.
 
-Verordnung über klinische Versuche
+V über klinische Versuche
 
 810.305
 Anhang 6
@@ -2825,9 +2825,9 @@ Anhang 6
 
 Änderung anderer Erlasse
 Die nachstehenden Verordnungen werden wie folgt geändert:
-...37
+…38
 
-37
+38
 
 Die Änd. können unter AS 2013 3407 konsultiert werden
 

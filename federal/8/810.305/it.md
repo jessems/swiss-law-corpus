@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/643"
 title: "Ordinanza del 20 settembre 2013 sulle sperimentazioni cliniche ad eccezione delle sperimentazioni cliniche con dispositivi medici (Ordinanza sulle sperimentazioni cliniche, OSRUm)"
 short: "OSRUm"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-643-20140101-it-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-643-20170501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle sperimentazioni cliniche nella ricerca umana
 810.305
 
 (Ordinanza sulle sperimentazioni cliniche, OSRUm)
-del 20 settembre 2013 (Stato 1° gennaio 2014)
+del 20 settembre 2013 (Stato 1° maggio 2017)
 
 Il Consiglio federale svizzero,
 vista la legge del 30 settembre 20111 sulla ricerca umana (LRUm);
@@ -694,10 +694,11 @@ Art. 22
 Sperimentazioni cliniche della terapia genica e sperimentazioni
 cliniche con organismi geneticamente modificati o patogeni
 
-1 Sono considerate sperimentazioni cliniche della terapia genica ai sensi della pre-
+1 Sono
 
-sente ordinanza le sperimentazioni nel corso delle quali sono introdotte informazioni
-genetiche nelle cellule somatiche (terapia genica somatica).
+considerate sperimentazioni cliniche della terapia genica ai sensi della
+presente ordinanza le sperimentazioni nel corso delle quali sono introdotte informazioni genetiche nelle cellule somatiche (terapia genica somatica).
+
 2 Sono considerate sperimentazioni cliniche con organismi geneticamente modificati
 
 ai sensi della presente ordinanza le sperimentazioni con medicamenti contenenti
@@ -1290,8 +1291,8 @@ Art. 41
 810.305
 
 Sospetto di reazione avversa grave e inattesa a un medicamento
-(Suspected Unexpected Serious Adverse Reaction, SUSAR) in caso
-di sperimentazioni cliniche con medicamenti
+(Suspected Unexpected Serious Adverse Reaction, SUSAR) in caso di
+sperimentazioni cliniche con medicamenti
 
 1 Se durante una sperimentazione clinica si manifesta in persone partecipanti un
 
@@ -1482,8 +1483,8 @@ RS 812.212.1
 Medicina e dignità umana
 
 Capitolo 3:
-Procedura di autorizzazione e notifica per sperimentazioni cliniche
-di trapianti d’organi, tessuti e cellule di origine umana
+Procedura di autorizzazione e notifica per sperimentazioni cliniche di
+trapianti d’organi, tessuti e cellule di origine umana
 Sezione 1: Disposizioni generali
 Art. 49
 
@@ -1656,7 +1657,7 @@ continuazione di una sperimentazione clinica a ulteriori oneri e condizioni, seg
 24
 
 RS 810.211
-Correzione del 27 dic. 2013 (RU 2013 5579)
+Correzione del 27 dic. 2013 (RU 2013 5579).
 
 O sulle sperimentazioni cliniche
 
@@ -1812,10 +1813,10 @@ b.
 
 nel registro della Biblioteca medica nazionale degli Stati Uniti d’America16.
 
-Correzione del 27 dic. 2013 (RU 2013 5579)
+Correzione del 27 dic. 2013 (RU 2013 5579).
 I registri possono essere consultati all’indirizzo: www.who.int > programmes and projects
-> clinical trials international registry platform
-Il registro può essere consultato all’indirizzo: www.clinicaltrials.gov
+> clinical trials international registry platform.
+Il registro può essere consultato all’indirizzo: www.clinicaltrials.gov.
 
 O sulle sperimentazioni cliniche
 
@@ -1865,10 +1866,10 @@ b.
 
 cercare le sperimentazioni cliniche mediante parole chiavi.
 
-3 La gestione del portale e della banca dati complementare della Confederazione
+3 La gestione del portale e della banca dati complementare della Confederazione è
 
-è garantita dall’organo di coordinamento di cui all’articolo 10 dell’ordinanza del
-20 settembre 201317 sull’organizzazione relativa alla LRUm.
+garantita dall’organo di coordinamento di cui all’articolo 10 dell’ordinanza del 20
+settembre 201317 sull’organizzazione relativa alla LRUm.
 
 Capitolo 6: Disposizioni finali
 Art. 68
@@ -1934,7 +1935,8 @@ gli obblighi di responsabilità, garanzia, notifica, rapporto e documentazione s
 retti dal nuovo diritto.
 4 La commissione d’etica competente prende la decisione di cui al capoverso 3
 
-secondo la procedura semplificata prevista all’articolo 6 dell’ordinanza del 20 settembre 201321 sull’organizzazione relativa alla LRUm.
+secondo la procedura semplificata prevista all’articolo 6 dell’ordinanza del 20
+settembre 201321 sull’organizzazione relativa alla LRUm.
 5 La verifica delle modifiche essenziali è retta dal nuovo diritto.
 
 Art. 72
@@ -1981,19 +1983,18 @@ La presente ordinanza entra in vigore il 1° gennaio 2014.
 
 Medicina e dignità umana
 
-Allegato 1
+Allegato 122
 (art. 3, 5, 19, 39–42)
 
 Regole e classificazione
 1. Regole in materia di integrità scientifica
 Sono applicabili i principi e le regole procedurali in materia di integrità scientifica
-delle Accademie svizzere delle scienze nella versione del 28 febbraio 200822.
+delle Accademie svizzere delle scienze nella versione del 28 febbraio 200823.
 
 2. Regole della Buona prassi clinica
 Quali regole della Buona prassi clinica sono applicabili:
 
 22
-
 23
 
 24
@@ -2004,35 +2005,37 @@ Quali regole della Buona prassi clinica sono applicabili:
 
 27
 
+28
+
 30
 
 1.
 
 per le sperimentazioni cliniche con medicamenti ed espianti standardizzati,
-la direttiva sulla Buona prassi clinica della Conferenza internazionale di
-armonizzazione nella versione del 10 giugno 199623 (Linea guida ICH);
+la direttiva sulla Buona prassi clinica della Conferenza internazionale di armonizzazione nella versione del 9 novembre 201624 (Linea guida ICH);
 
 2.
 
 per le sperimentazioni cliniche con dispositivi medici, gli allegati VIII e X
-della direttiva 93/42/CEE24, nonché gli allegati 6 e 7 della direttiva
-90/385/CEE25 e la concretizzazione mediante la norma EN ISO
-14155:201126. La definizione di Serious Adverse Event di cui all’articolo 42
+della direttiva 93/42/CEE25, nonché gli allegati 6 e 7 della direttiva
+90/385/CEE26 e la concretizzazione mediante la norma EN ISO
+14155:201127. La definizione di Serious Adverse Event di cui all’articolo 42
 è retta dalla Guidelines on Medical Devices (MEDDEV 2.7/3) del dicembre
-201027;
+201028;
 
 3.
 
 per le sperimentazioni cliniche di cui ai capitoli 3 e 4 della presente ordinanza, per analogia la Linea guida ICH.
 
+Aggiornato dal n. I dell’O del DFI del 24 mar. 2017, in vigore dal 1° mag. 2017
+(RU 2017 2439).
 Il testo della direttiva può essere ottenuto dietro fattura, o consultato gratuitamente, presso
 l’Ufficio federale della sanità pubblica, 3003 Berna, o scaricato dai siti
 www.bag.admin.ch > Temi > Malattie e medicina > Ricerca sull’essere umano e
 www.akademien-schweiz.ch > Publications > Directives et Recommandations.
-Il testo della direttiva può essere ottenuto dietro fattura, o consultato gratuitamente, presso
-l’Ufficio federale della sanità pubblica, 3003 Berna, o scaricato dai siti
-www.bag.admin.ch > Temi > Malattie e medicina > Ricerca sull’essere umano e
-www.ich.org > work products > Efficacy Guidelines.
+Il testo della direttiva può essere consultato gratuitamente presso l’Ufficio federale della
+sanità pubblica, 3003 Berna, o scaricato dai siti www.bag.admin.ch > Temi > Persone &
+salute > Biomedicina & ricerca> Ricerca sull’essere umano e www.ich.org > Work Products > ICH Guidelines > Efficacy Guidelines.
 Direttiva 93/42/CEE del Consiglio del 14 giugno 1993 concernente i dispositivi medici,
 GU L 169 del 12.7.1993, pag. 1; modificata da ultimo dalla direttiva 2007/47/CE, GU L
 247 del 21.9.2007, pag. 21.
@@ -2041,8 +2044,8 @@ legislazioni degli Stati membri relative ai dispositivi medici impiantabili atti
 del 20.7.1990, pag. 17; modificata da ultimo dalla direttiva 2007/47/CE, GU L 247 del
 21.9.2007, pag. 21.
 Questa norma può essere consultata gratuitamente presso l’Ufficio federale della sanità
-pubblica, 3003 Berna, e l’Istituto svizzero per gli agenti terapeutici, 3003 Berna. Può
-inoltre essere ottenuta presso il Centro svizzero d’informazioni sulle regole tecniche (switec), Bürglistrasse 29, 8400 Winterthur o scaricata dal sito www.snv.ch.
+pubblica, 3003 Berna, e l’Istituto svizzero per gli agenti terapeutici, 3003 Berna. Può inoltre essere ottenuta presso il Centro svizzero d’informazioni sulle regole tecniche
+(switec), Bürglistrasse 29, 8400 Winterthur o scaricata dal sito www.snv.ch.
 Il testo della direttiva può essere consultato gratuitamente presso l’Ufficio federale della
 sanità pubblica, 3003 Berna, o scaricato dal sito www.ec.europa.eu > dg health & consumer > public health > medical devices > documents.
 
@@ -2052,10 +2055,10 @@ O sulle sperimentazioni cliniche
 
 3. Classificazione internazionale delle malattie
 È applicabile l’International Classification of Diseases dell’OMS nella versione del
-2010 (ICD-10)28; è determinante il gruppo di malattie definito da un codice a tre
-cifre.
+2010 (ICD-10)29; è determinante il gruppo di malattie definito da un codice a tre
+caratteri.
 
-28
+29
 
 Il testo della Classificazione può essere ottenuto dietro fattura, o consultato gratuitamente,
 presso l’Ufficio federale della sanità pubblica, 3003 Berna, o scaricato dai siti
@@ -2096,9 +2099,9 @@ O sulle sperimentazioni cliniche
 Allegato 3
 (art. 24, 27–29)
 
-Documentazione richiesta per la procedura
-presso la commissione d’etica competente in materia
-di sperimentazioni cliniche
+Documentazione richiesta per la procedura presso la
+commissione d’etica competente in materia di sperimentazioni
+cliniche
 1
 
 Documenti richiesti per le sperimentazioni cliniche della categoria A con
@@ -2431,7 +2434,7 @@ O sulle sperimentazioni cliniche
 5.2
 
 le licenze richieste conformemente all’articolo 28 della legge del 22 marzo
-199129 sulla radioprotezione.
+199130 sulla radioprotezione.
 
 6
 
@@ -2460,10 +2463,10 @@ nomi delle persone responsabili dell’utilizzazione del radiofarmaco sull’ess
 6.5
 
 indicazioni secondo il modulo dell’UFSP per sperimentazioni cliniche con
-radiofarmaci o con sostanze contrassegnate come radioattive30.
+radiofarmaci o con sostanze contrassegnate come radioattive31.
 
-29
 30
+31
 
 RS 814.50
 Il modulo può essere ottenuto presso l’Ufficio federale della sanità pubblica, Divisione
@@ -2478,9 +2481,9 @@ Medicina e dignità umana
 Allegato 4
 (art. 31, 34–36, 54, 55)
 
-Documentazione per la procedura presso l’Istituto svizzero
-per gli agenti terapeutici o l’UFSP relativa a sperimentazioni
-cliniche con agenti terapeutici ed espianti standardizzati, a
+Documentazione per la procedura presso l’Istituto svizzero per
+gli agenti terapeutici o l’UFSP relativa a sperimentazioni cliniche
+con agenti terapeutici ed espianti standardizzati, a
 sperimentazioni cliniche della terapia genica e con organismi
 geneticamente modificati o con agenti patogeni, nonché a
 sperimentazioni cliniche di trapianti
@@ -2608,16 +2611,16 @@ b. l’elenco delle norme applicabili ai dispositivi medici e la descrizione di
 tutte le divergenze,
 c. la documentazione e la motivazione di eventuali divergenze rispetto alla norma ISO 14155,
 d. l’assicurazione o la liberazione del fabbricante conformemente
-all’allegato VIII della direttiva 93/42/CEE31 o all’allegato 6 della direttiva 90/385/CEE32,
+all’allegato VIII della direttiva 93/42/CEE32 o all’allegato 6 della direttiva 90/385/CEE33,
 e. conferma della disponibilità dei documenti conformemente all’allegato
 VIII della direttiva 93/42/CEE o all’allegato 6 della direttiva
 90/385/CEE,
 f. se il promotore della sperimentazione clinica e il fabbricante del prodotto non coincidono: il contratto concluso tra il promotore e il fabbricante
 in materia di gestione dei rischi;
 
-31
-
 32
+
+33
 
 Direttiva 93/42/CEE del Consiglio del 14 giugno 1993 concernente i dispositivi medici,
 GU L 169 del 12.7.1993, pag. 1; modificata dalla direttiva 2007/47/CE, GU L 247 del
@@ -2696,9 +2699,9 @@ agli organi e delle dosi tumorali;
 5.2
 
 le licenze richieste conformemente all’articolo 28 della legge del 22 marzo
-199133 sulla radioprotezione;
+199134 sulla radioprotezione;
 
-33
+34
 
 40
 
@@ -2721,7 +2724,7 @@ persone responsabili e indicazioni sulle loro qualifiche specifiche,
 d. nomi delle persone responsabili dell’utilizzazione del radiofarmaco
 sull’essere umano e indicazioni sulle loro qualifiche specifiche,
 e. indicazioni secondo il modulo dell’UFSP per sperimentazioni cliniche
-con radiofarmaci o con sostanze contrassegnate come radioattive34.
+con radiofarmaci o con sostanze contrassegnate come radioattive35.
 
 6
 
@@ -2767,7 +2770,7 @@ eventuali decisioni delle autorità di vigilanza di altri Paesi sulle sperimenta
 informazioni su eventuali domande pendenti presso le commissioni d’etica
 in Svizzera o su eventuali decisioni delle stesse.
 
-34
+35
 
 Il modulo può essere ottenuto presso l’Ufficio federale della sanità pubblica, Divisione
 radioprotezione, 3003 Berna, oppure scaricato dal sito www.bag.admin.ch > Temi > Radiazioni, radioattività e suono.
@@ -2782,14 +2785,15 @@ Allegato 5
 (art. 64)
 
 Contenuti della registrazione
+
 1. Dati da iscrivere a registro
-Vanno iscritti a registro conformemente all’articolo 64 capoverso 1 i dati corrispondenti alla serie minima di dati fissata dall’OMS nella versione 1.2.135.
+Vanno iscritti a registro conformemente all’articolo 64 capoverso 1 i dati corrispondenti alla serie minima di dati fissata dall’OMS nella versione 1.2.136.
 
 2. Dati da iscrivere nella banca dati complementare
 Nella banca dati complementare di cui all’articolo 64 capoverso 2 vanno iscritti, in
 una lingua nazionale della Svizzera, i seguenti dati:
 
-35
+36
 
 42
 
@@ -2830,11 +2834,9 @@ Allegato 6
 (art. 70)
 
 Modifica di altri atti normativi
-Le seguenti ordinanze sono modificate come segue:
+…37
 
-…36
-
-36
+37
 
 Le mod. possono essere consultate alla RU 2013 3407.
 
