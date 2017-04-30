@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "811.30"
 title: "Règlement d'exécution de la loi fédérale sur le travail à domicile"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/60775/fr"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/60777/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11502"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi fédérale sur le travail à domicile
 
 Etat au
 er
-1 août 2013
+1 mai 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur le travail à domicile, du 20 mars 19811) et l'ordonnance
@@ -34,13 +34,14 @@ Article premier4) 1Le Département de l'économie et de l'action sociale (ciapr�
 le travail à domicile.
 2
 
-Pour l'accomplissement de sa tâche, le département dispose de l'office de
-l'inspection du travail (ci-après: l'office).
-Art. 2 Les autorités communales sont tenues de prêter leur concours à
-l'office.
-Art. 35) Le département adresse un rapport annuel sur l'exécution de la loi
+Pour l'accomplissement de sa tâche, le département dispose de l'office des
+relations et des conditions de travail, rattaché au service de l'emploi (ci-après:
+l'ORCT).
+Art. 25) Les autorités communales sont tenues de prêter leur concours à
+l'ORCT.
+Art. 36) Le département adresse un rapport annuel sur l'exécution de la loi
 fédérale au Secrétariat d’Etat à l’économie (seco) à Berne.
-Art. 4 L'office est chargé:
+Art. 47) L'ORCT est chargé:
 1. de décider, lorsqu'il y a doute dans un cas particulier, de l'application de la
 loi;
 2. d'accorder des dérogations quant aux jours et heures auxquels un
@@ -48,9 +49,7 @@ employeur peut donner ou peut se faire livrer de l'ouvrage à domicile,
 lorsque des conditions particulières l'exigent;
 3. de tenir le registre des employeurs donnant du travail à domicile, et de le
 mettre à jour une fois par année au moins;
-4. de procéder aux contrôles prévus par la législation fédérale;
-5. d'établir un rapport annuel sur l'exécution de la loi fédérale à l'intention du
-département;
+
 RLN IX 285
 1)
 RS 822.31
@@ -62,21 +61,32 @@ RSN 152.100; actuellement L du 22 mars 1983
 Dans tout le texte, la désignation du département et du service a été adaptée en application
 de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la
 er
-chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013 et modifié
+er
+par A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017.
 5)
+er
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
+6)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+7)
+er
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
 
 1
 
 811.30
+4. de procéder aux contrôles prévus par la législation fédérale;
+5. d'établir un rapport annuel sur l'exécution de la loi fédérale à l'intention du
+département;
 6. de prendre les décisions que requiert l'exécution de la loi fédérale.
-Art. 56) Toute décision de l'office peut faire l'objet d'un recours au
+Art. 58) Toute décision de l'ORCT peut faire l'objet d'un recours au
 département, puis au Tribunal cantonal, conformément à la loi sur
 l'organisation du Conseil d'Etat et de l'administration cantonale, du 22 mars
 1983 et à la loi sur la procédure et la juridiction administratives, du 27 juin
-19797).
+19799).
 Art. 6 Est abrogé l'arrêté d'exécution des prescriptions fédérales concernant
-le travail à domicile pris par le Conseil d'Etat le 21 avril 19428).
+le travail à domicile pris par le Conseil d'Etat le 21 avril 194210).
 Art. 7
 
 1
@@ -88,14 +98,16 @@ Le présent arrêté entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-6)
-7)
 8)
-
-2
 
 er
 
-Teneur selon A du 22 décembre 2010 (FO 2010 N°51) avec effet au 1 janvier 2011
+Teneur selon A du 22 décembre 2010 (FO 2010 N°51) avec effet au 1 janvier 2011 et A du
+er
+3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
+9)
 RSN 152.130
+10)
 RLN I 779
+
+2
