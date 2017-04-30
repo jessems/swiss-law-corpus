@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "311.121"
 title: "Verordnung über die Berufe, Organisationen und Betriebe im Gesundheitswesen"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/5480/de"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/5483/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1461"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Berufe, Organisationen und Betriebe im
 Gesundheitswesen (VBOB)
-Vom 11. November 2009 (Stand 1. September 2014)
+Vom 11. November 2009 (Stand 1. Mai 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 2 Abs. 1, 4 Abs. 3, 5 Abs. 2, 7 Abs. 5, 8 Abs. 2, 9 Abs. 5, 15
@@ -296,19 +296,16 @@ Die Akupunktur ist von der Bewilligungspflicht befreit.
 Medizinalberufe
 Die Bewilligung zur selbstständigen Ausübung der Medizinalberufe richtet sich
 ausschliesslich nach Bundesrecht.
-
 1
 
 § 13
 Dentalhygiene
+1
 Die Bewilligung zur selbstständigen Tätigkeit als Dentalhygienikerin oder Dentalhygieniker setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller ausweist über
 a)
 ein eidgenössisches Diplom einer höheren Fachschule oder einen als gleichwertig anerkannten Ausbildungsabschluss und
 b)
 nach Abschluss der Ausbildung eine zweijährige praktische Tätigkeit in unselbstständiger Stellung in der Schweiz.
-
-1
-
 § 14
 Drogistin und Drogist
 Die Bewilligung zur selbstständigen Tätigkeit als Drogistin oder Drogist setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über ein eidgenössisches
@@ -339,15 +336,14 @@ die Erfüllung der in Art. 50a der KVV genannten Anforderungen ausweist.
 § 17
 Hebamme und Entbindungspfleger
 1
-Die Bewilligung zur selbstständigen Tätigkeit als Hebamme oder Entbindungspfleger setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über
-die Erfüllung der in Art. 45 Abs. 1 lit. a und b KVV genannten Anforderungen ausweist.
+Die Bewilligung zur selbstständigen Tätigkeit als Hebamme oder Entbindungspfleger setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über die
+Erfüllung der in Art. 45 Abs. 1 lit. a und b KVV genannten Anforderungen ausweist.
 § 18
 Logopädie
+1
 Die Bewilligung zur selbstständigen Tätigkeit als Logopädin oder Logopäde setzt
 voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über die Erfüllung der
 in Art. 50 KVV genannten Anforderungen ausweist.
-1
-
 § 19
 Medizinische Massage
 1
@@ -369,6 +365,7 @@ einen als gleichwertig anerkannten Ausbildungsabschluss ausweist.
 Die Bewilligung zur selbstständigen Tätigkeit als Augenoptikerin oder Augenoptiker mit umfassenden Befugnissen (Refraktionsbestimmungen, Anpassung und Abgabe von Kontaktlinsen, Durchführung von Funktionstests und optometrischen Messungen) setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über ein
 eidgenössisches Diplom mit höherer Fachprüfung oder als Bachelor of Science in
 Optometrie oder einen gleichwertigen ausländischen Ausbildungsabschluss ausweist.
+
 7
 
 311.121
@@ -388,18 +385,16 @@ voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über ein eidgenös
 Ausbildungsabschluss ausweist.
 § 24
 Physiotherapie
+1
 Die Bewilligung zur selbstständigen Tätigkeit als Physiotherapeutin oder Physiotherapeut setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über die
 Erfüllung der in Art. 47 KVV genannten Anforderungen ausweist.
-
-1
-
 § 25
 Psychotherapie
+1
 Die Bewilligung zur selbstständigen Tätigkeit als Psychotherapeutin oder Psychotherapeut richtet sich nach Bundesrecht. *
 a) * …
 b) * …
 c) * …
-1
 
 3.3. Unselbstständige Tätigkeit
 § 26
@@ -543,13 +538,13 @@ Nachfrist zur Verbesserung anzusetzen, unter Androhung des Nichteintretens.
 Das Departement kann für die einzelnen Betriebe und Organisationen vollzugserläuternde Richtlinien erlassen.
 § 34
 Bewilligung
-1
 Die Betriebsbewilligung wird auf die gesamtverantwortliche Leitungsperson und
 auf den bezeichneten Betrieb oder die Organisation ausgestellt. Bei verschiedenen
 Betriebsstandorten sind separate Bewilligungen notwendig. *
 2
 Veränderte räumliche und betriebliche Verhältnisse wie örtliche Verlegung, Neuoder Umbau und Wechsel der gesamtverantwortlichen Leitungsperson erfordern
 eine neue Bewilligung.
+1
 
 4.2. Betriebsbewilligungen gemäss § 25 GesG
 § 35
@@ -683,16 +678,16 @@ SR 832.112.31
 § 41
 Transport- und Rettungsunternehmen
 Die Betriebsbewilligung mit Berechtigung zu Primärtransporten (Notfalltransporten) setzt voraus, dass das Transport- und Rettungsunternehmen vom Interverband
-für Rettungswesen (IVR) anerkannt und der Einsatzleitstelle (ELS 144) angeschlossen ist. *
+für Rettungswesen (IVR) anerkannt und der Sanitätsnotrufzentrale (SNZ 144) angeschlossen ist. *
 2
 Die Betriebsbewilligung mit Berechtigung zu Sekundärtransporten setzt voraus,
 dass anhand eines Expertenberichts des IVR der Nachweis erbracht ist, dass das
 Transport- und Rettungsunternehmen insbesondere *
 a)
 über qualifiziertes Personal in genügender Anzahl und die zum Betrieb notwendigen Transportmittel und Ausrüstungen verfügt und
-b) * seine Koordinaten bei der ELS 144 hinterlegt hat.
+b) * seine Koordinaten bei der SNZ 144 hinterlegt hat.
 3
-Gemäss Absatz 2 bewilligte Transport- und Rettungsunternehmen können bei Geeignetheit in Ausnahmefällen auf Anordnung der ELS 144 zu Primärtransporten
+Gemäss Absatz 2 bewilligte Transport- und Rettungsunternehmen können bei Geeignetheit in Ausnahmefällen auf Anordnung der SNZ 144 zu Primärtransporten
 aufgeboten werden. *
 4
 Auf das Erfordernis der Berufsausübungsbewilligung gemäss § 26 Abs. 1 lit. c
@@ -715,13 +710,14 @@ Zusätzlich wird vorausgesetzt, dass mindestens zwei Ärztinnen beziehungsweise
 Ärzte mit Berufsausübungsbewilligung, welche die nötigen fachlichen Voraussetzungen mitbringen, in der Einrichtung tätig sind. *
 § 43
 Institution, die medizinische Forschung an Menschen betreiben
-1
 Die Betriebsbewilligung setzt voraus, dass die Institution über eine fachkundige
 Leitung und genügend Personal verfügt, welche Gewähr für eine korrekte Tätigkeit
 bieten.
 2
 Auf das Erfordernis der Berufsausübungsbewilligung gemäss § 26 Abs. 1 lit. c
 GesG wird verzichtet.
+1
+
 § 43a * Organisationen der Physiotherapie
 Die Betriebsbewilligung setzt voraus, dass die Organisation die in Art. 52a lit. b–e
 KVV genannten Anforderungen erfüllt.
@@ -760,7 +756,6 @@ Für die maximal 40%ige Abwesenheit innerhalb dieser Normalöffnungszeit kann
 sie sich durch eine gemäss § 27 bewilligte Assistentin oder einen Assistenten vertreten lassen.
 § 46
 Stellvertreterbewilligungen in Apotheken
-1
 Die gesamtverantwortliche Leitungsperson kann sich bis zu 20 Tagen Abwesenheit
 pro Kalenderjahr durch eine gemäss § 27 bewilligte Assistentin oder einen Assistenten vertreten lassen.
 2
@@ -768,6 +763,8 @@ Bei Abwesenheiten, die länger als 20 Arbeitstage pro Kalenderjahr dauern oder d
 44 Stunden Normalöffnungszeit pro Woche überschreiten, muss eine separate Stellvertreterbewilligung eingeholt werden.
 3
 Die Stellvertretung gemäss Absatz 2 hat die Voraussetzungen von § 30 zu erfüllen.
+1
+
 § 47
 Stellvertretung in Drogerien; Abdeckung Normalöffnungszeit
 1
@@ -922,8 +919,10 @@ Meldepflichten
 Zuständige Behörden gemäss § 20 GesG sind die Strafverfolgungsbehörden.
 § 60
 Melderechte; Ermächtigungsbehörde
-1
 Zuständige Behörde gemäss § 21 Abs. 1 GesG ist das Departement.
+
+1
+
 18
 
 311.121
@@ -1055,6 +1054,9 @@ Beschluss
 25.06.2014
 25.06.2014
 25.06.2014
+15.03.2017
+15.03.2017
+15.03.2017
 
 Inkrafttreten
 01.01.2013
@@ -1104,6 +1106,9 @@ Inkrafttreten
 01.09.2014
 01.09.2014
 01.09.2014
+01.05.2017
+01.05.2017
+01.05.2017
 
 Element
 § 61 Abs. 1, lit. a)
@@ -1153,6 +1158,9 @@ Element
 § 62 Abs. 1
 § 62 Abs. 4
 § 62a
+§ 41 Abs. 1
+§ 41 Abs. 2, lit. b)
+§ 41 Abs. 3
 
 Änderung
 geändert
@@ -1202,6 +1210,9 @@ geändert
 aufgehoben
 aufgehoben
 eingefügt
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 AGS 2012/6-7
@@ -1251,6 +1262,9 @@ AGS 2014/4-7
 AGS 2014/4-7
 AGS 2014/4-7
 AGS 2014/4-7
+AGS 2017/4-7
+AGS 2017/4-7
+AGS 2017/4-7
 
 21
 
@@ -1291,8 +1305,11 @@ Element
 § 38 Abs. 2
 § 38 Abs. 3
 § 41 Abs. 1
+§ 41 Abs. 1
 § 41 Abs. 2
 § 41 Abs. 2, lit. b)
+§ 41 Abs. 2, lit. b)
+§ 41 Abs. 3
 § 41 Abs. 3
 § 41 Abs. 5
 § 42 Abs. 2
@@ -1342,9 +1359,12 @@ Beschluss
 25.06.2014
 25.06.2014
 25.06.2014
+15.03.2017
 25.06.2014
 25.06.2014
+15.03.2017
 25.06.2014
+15.03.2017
 25.06.2014
 25.06.2014
 25.06.2014
@@ -1391,9 +1411,12 @@ Inkrafttreten
 01.09.2014
 01.09.2014
 01.09.2014
+01.05.2017
 01.09.2014
 01.09.2014
+01.05.2017
 01.09.2014
+01.05.2017
 01.09.2014
 01.09.2014
 01.09.2014
@@ -1444,6 +1467,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1489,9 +1515,12 @@ AGS 2014/4-7
 AGS 2014/4-7
 AGS 2014/4-7
 AGS 2014/4-7
+AGS 2017/4-7
 AGS 2014/4-7
 AGS 2014/4-7
+AGS 2017/4-7
 AGS 2014/4-7
+AGS 2017/4-7
 AGS 2014/4-7
 AGS 2014/4-7
 AGS 2014/4-7
