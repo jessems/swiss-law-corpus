@@ -1,176 +1,193 @@
 ---
 jurisdiction: "BS"
 number: "563.250"
-title: "Reglement über die Durchführung der Taxichauffeurprüfung"
+title: "Prüfungsreglement zum Taxigesetz"
 lang: "de"
-version: "2011-01-23"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/563.250/versions/3733/show_as_json"
+version: "2017-05-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/563.250/versions/4134/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3373"
 format: "lexwork"
 ---
 
 563.250
 
-Reglement über die Durchführung der kantonalen Taxiprüfung \*
+Prüfungsreglement zum Taxigesetz
 
-(Taxi-Prüfungsreglement)
+(Taxiprüfungsreglement)
 
-Vom 10. Januar 1997 (Stand 23. Januar 2011)
+Vom 25. April 2017 (Stand 1. Mai 2017)
 
-Das Polizei- und Militärdepartement[^1],
+Das Justiz- und Sicherheitsdepartement des Kantons Basel-Stadt,
 
-gestützt auf § 12 des Taxigesetzes vom 17. Januar 1996[^2] sowie § 13 der Taxiverordnung vom 3. Dezember 1996[^3],
+gestützt auf § 8 des Gesetzes betreffend das Erbringen von Taxidienstleistungen (Taxigesetz) vom 3. Juni 2015[^1],
 
-erlässt folgendes Prüfungsreglement:
+beschliesst:
 
-###### § 1 Zweck der Prüfung
+###### § 1 Zweck und Geltungsbereich
 
-<sup>1</sup> Die Taxichauffeurprüfung dient dem Nachweis über die Voraussetzungen nach § 13 der Taxiverordnung für eine einwandfreie Berufsausübung sowie dem Erwerb des baselstädtischen Taxichauffeurausweises.
+<sup>1</sup> Die kantonale Taxiprüfung dient dem Nachweis der einwandfreien Berufsausübung und ist Voraussetzung zum Erwerb der kantonalen Taxifahrbewilligung.
 
-###### § 2 Prüfungsorgane
+<sup>2</sup> Im Taxiprüfungsreglement werden die Zuständigkeiten und die Aufgaben, die Prüfungsmodalitäten, der Prüfungsinhalt und -ablauf sowie die wesentlichen Kriterien der theoretischen und praktischen Taxiprüfung geregelt.
 
-<sup>1</sup> Die ASTAG Nordwestschweiz, Fachgruppe Taxi (nachfolgend ASTAG genannt), führt unter der Aufsicht der Verkehrsabteilung der Kantonspolizei (nachfolgend Verkehrsabteilung genannt) die Prüfung durch.
+###### § 2 Zuständigkeiten und Aufgaben
 
-<sup>2</sup> Die ASTAG bestellt im Einvernehmen mit der Taxifachkommission eine aus fünf Mitgliedern bestehende Prüfungskommission und ernennt die für die Prüfungsabnahme zuständigen Fachleute.
+<sup>1</sup> Die ASTAG Nordwestschweiz, Fachgruppe Taxi (nachfolgend ASTAG)
 
-<sup>3</sup> Beschlüsse der Prüfungskommission erfordern die Anwesenheit von wenigstens drei Mitgliedern; der oder dem Vorsitzenden steht der Stichentscheid zu.
+- a) ist zuständig für die Durchführung der Taxiprüfungen im Kanton Basel-Stadt;
+- b) stellt den Kandidatinnen und Kandidaten die notwendigen Unterlagen zur Prüfungsvorbereitung zu, namentlich den Leitfaden, die einschlägigen Rechtsgrundlagen und den offiziellen Stadtplan;
+- c) wählt die aus fünf Mitgliedern bestehende Prüfungskommission.
 
-<sup>4</sup> Mitglieder der Prüfungskommission und Prüfungsfachleute treten in Ausstand, wenn über eine im eigenen Betrieb beschäftigte Person entschieden wird oder wenn eine der Voraussetzungen von § 42 Abs. 1 Ziff. 1–6 des Gerichtsorganisationsgesetzes vom 27. Juni 1895 vorliegt.
+<sup>2</sup> Die Prüfungskommission
 
-###### § 3 Aufgaben der Prüfungskommission
+- a) wählt die zur Prüfungsabnahme zuständigen Prüfungspersonen aus;
+- b) übt die Aufsicht über die Prüfungspersonen aus, legt deren fachliche Anforderungen fest und stellt deren Ausbildung sicher;
+- c) erstellt für die Kandidatinnen und Kandidaten einen Leitfaden zur Prüfungsvorbereitung, namentlich über den Prüfungsstoff, die Prüfungsmodalitäten und die Prüfungsorte und -zeiten;
+- d) entscheidet in Ausstandsverfahren und ersetzt bei Vorliegen von Ausstandsgründen die Prüfungspersonen;
+- e) nimmt zu Handen der Abteilung Verkehr der Kantonspolizei Basel-Stadt (nachfolgend Abteilung Verkehr) Stellung zu Beschwerden und Einsprachen.
 
-<sup>1</sup> Der Prüfungskommission obliegen folgende Aufgaben:
+<sup>3</sup> Die Abteilung Verkehr
 
-- a) Festlegung der fachlichen Anforderungen an die Prüfungsfachleute und Aufstellung von Richtlinien für deren Ausbildung;
-- b) Aufstellung von Prüfungsrichtlinien;
-- c) Organisation und Durchführung der Prüfung;
-- d) Entscheid in Ausstandsfällen und Einsatz anderer Prüfungsfachleute;
-- e) Entscheid über das Prüfungsergebnis.
+- a) übt im Rahmen der Taxiprüfungen die Oberaufsicht über die ASTAG aus;
+- b) genehmigt die gewählten Mitglieder der Prüfungskommission und die Prüfungspersonen sowie den Leitfaden;
+- c) ist Beschwerdeinstanz bei Beschwerden betreffend Prüfungsabnahmen und Prüfungspersonen;
+- d) erlässt Verfügungen bei Einsprachen gegen nicht bestandene Prüfungen und gegen Entscheide der Prüfungskommission im Rahmen von Ausstandverfahren.
 
-<sup>2</sup> Die Prüfungskommission nimmt Stellung zu Beschwerden über Prüfungsabnahme und Prüfungsergebnis und überweist diese an die Verkehrsabteilung zum Entscheid.
+###### § 3 Beschlussfähigkeit und Ausstand
 
-###### § 4 Gesuchstellung und Zulassung zur Prüfung \*
+<sup>1</sup> Beschlüsse der Prüfungskommission, namentlich über den Leitfaden, den Prüfungsstoff und die Prüfungsabläufe, sind nur gültig, wenn die Mehrheit ihrer Mitglieder an der Beschlussfassung teilnimmt.
 
-<sup>1</sup> Für die Anmeldung zur Prüfung ist bei der Abteilung Verkehr ein Gesuch einzureichen und diesem eine Photokopie des eidgenössischen Führerausweises beizulegen.
+<sup>2</sup> Für die Mitglieder der Prüfungskommission und die Prüfungspersonen gelten die Vorschriften über den Ausstand gemäss Art. 47 ff. der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 2008 sinngemäss.
 
-<sup>2</sup> Taxiausweisbewerbende mit nichtdeutscher Muttersprache müssen bei der Anmeldung beibringen:
+###### § 4 Zulassung zur Prüfung
 
-– Zertifikat B1-Niveau «gemeinsamer europäischer Referenzrahmen für Sprachen» oder
+<sup>1</sup> Für die Zulassung zur Prüfung ist bei der Abteilung Verkehr ein Gesuch einzureichen. Die Voraussetzungen gemäss § 8 des Taxigesetzes i.V.m. § 2 der Verordnung zum Taxigesetz (Taxiverordnung) vom 25. April 2017 sind zu belegen.
 
-– Genügende Zeugnisnoten in Deutsch (Note 4 oder höher) von mindestens drei Schuljahren in einer deutschsprachigen Schule.
+<sup>2</sup> Gesuchstellerinnen und Gesuchsteller mit nichtdeutscher Muttersprache müssen belegen, dass sie über Deutschkenntnisse verfügen, die eine einfache Unterhaltung und die Entgegennahme von Fahraufträgen erlauben. Sie haben deswegen dem Gesuch beizulegen:
 
-<sup>3</sup> Die Abteilung Verkehr entscheidet, ob dem Gesuch entsprochen werden kann oder ob dieses zum vornherein aufgrund von § 12 Abs. 3 des Taxigesetzes vom 17. Januar 1996 zurückgewiesen werden muss.
+- a) Nachweis B1-Niveau in Deutsch gemäss dem «gemeinsamen europäischen Referenzrahmen für Sprachen» oder
+- b) genügende Zeugnisnoten in Deutsch von mindestens zwei Schuljahren in einer deutschsprachigen Schule.
 
-<sup>4</sup> Wird dem Gesuch entsprochen, so überweist die Abteilung Verkehr die Anmeldungsakten an die ASTAG zur beförderlichen Durchführung der Prüfung.
+<sup>3</sup> Wird dem Gesuch entsprochen, so werden die Unterlagen an die ASTAG zur Prüfungsabnahme zugestellt.
 
-###### § 5 Prüfungsstoff
+<sup>4.</sup> Die Gebühren sind in der Taxiverordnung geregelt.
 
-<sup>1</sup> Die Prüfung besteht aus den Fächern «Kantonale Taxivorschriften», «Ortskenntnisse über Basel und Umgebung» und «Praktische Berufsausübung».
+###### § 5 Prüfungsmodalitäten
 
-<sup>2</sup> Das Fach «Kantonale Taxivorschriften» umfasst die baselstädtischen Vorschriften über die Rechte und Pflichten der Chauffeusen und Chauffeure, die Arbeits- und Ruhezeit, die Kontrollmittel, die Taxitarife und die Anforderungen an die Taxifahrzeuge.
+<sup>1</sup> Die Taxiprüfung setzt sich aus einer schriftlichen Theorieprüfung und einer praktischen Prüfung zusammen und dauert in der Regel je maximal 1.5 Stunden.
 
-<sup>3</sup> Das Fach «Ortskenntnisse über Basel und Umgebung» bezieht sich auf das Gebiet innerhalb eines Umkreises von 30 Kilometern um die Stadt Basel und setzt folgende Kenntnisse voraus:
+<sup>2</sup> Die Prüfungen sind nicht öffentlich.
 
-- a) Orte und Strassen: Vororte, Verlauf der Stadtgrenze, Quartiere, Hauptverkehrsstrassen, Plätze und Parkanlagen;
-- b) Verkehrsanlagen: Bahnhöfe, Flughafen, Rheinhäfen, Parkhäuser;
-- c) Spitäler und Heime: Spitäler, Notfallstationen und Kliniken, Alters- und Pflegeheime;
-- d) öffentliche und halböffentliche Gebäude und Anlagen: wichtige (historische) Gebäude und Sehenswürdigkeiten, häufig besuchte Amtsstellen, Polizeiwachen, Konsulate, Theater, Museen, Kongresszentren, Sportanlagen, Zoo, Kirchen, Synagogen und andere Gebetshäuser, Friedhöfe;
-- e) Betriebe des Gastgewerbes: Hotels, Restaurants, Nachtlokale;
-- f) Industrie, Handel und Gewerbe: Messehallen, Fabriken, Grossbetriebe (Banken, Versicherungen usw.), Gewerbezentren, grössere Lagerhäuser.
+<sup>3</sup> Die Prüfungssprache ist Deutsch.
 
-<sup>4</sup> Das Fach «Praktische Berufsausübung» umfasst das Erscheinungsbild von Chauffeuse oder Chauffeur sowie des Fahrzeugs, den Umfang der Dienstleistung und das Verhalten gegenüber der Kundschaft, die korrekte Bedienung der Taxiuhr sowie das Erkennen der kürzesten und/oder schnellsten Fahrstrecke.
+<sup>4</sup> Die theoretische und die praktische Prüfung sind innerhalb eines Jahres zu absolvieren. Die Frist beginnt mit Zustellung der Gesuchsunterlagen an die ASTAG zu laufen. Eine bereits bestandene Theorieprüfung verfällt nach Ablauf der Jahresfrist.
 
-<sup>5</sup> Zur Kontrolle der für die Berufsausübung erforderlichen Deutschkenntnisse wird die Prüfung in deutscher oder schweizerdeutscher Sprache abgenommen.
+###### § 6 Prüfungsstoff
 
-###### § 6 Prüfungsverlauf
+<sup>1</sup> Die Taxiprüfung beinhaltet den unter Abs. 2 und Abs. 3 genannten Prüfungsstoff.
 
-<sup>1</sup> Die Prüfung wird wie folgt abgenommen:
+<sup>2</sup> Kantonale Vorschriften über
 
-- a) schriftliche Theorieprüfung (in Gruppen, Zeitvorgabe ca. 45 Minuten),
-- b) mündliche und praktische Prüfung (Zeitvorgabe ca. 60 Minuten).
+- a) die Rechte und Pflichten der Taxifahrerinnen und Taxifahrer;
+- b) die Arbeits- und Ruhezeit;
+- c) die Kontrollmittel;
+- d) die Taxitarife, allfällige Zuschläge und die damit verbundene Bedienung des Taxameters;
+- e) die Anforderungen an die Taxifahrzeuge;
+- f) Sonderrechte für Taxifahrerinnen und Taxifahrer, namentlich spezielle Fahrrechte auf Busspuren und in Einbahnstrassen, Abbiegerechte trotz allgemeinen Fahrverboten und das Befahren der motorfahrzeugfreien Kernzone gemäss Anhang der Verordnung betreffend die ausnahmsweise Zufahrt in die Innenstadt vom 13. August 2013.
 
-<sup>2</sup> Die Prüfungen sind nicht öffentlich. Bei mündlichen und praktischen Prüfungen ist jede Kandidatin und jeder Kandidat einzeln durch die Prüfungsfachleute zu prüfen. Ein Mitglied der Prüfungskommission übernimmt dabei die Prüfungsleitung und kann in begründeten Fällen von den Prüfungsfachleuten beigezogen werden.
+<sup>3</sup> Folgende Ortskenntnisse über den Kanton Basel-Stadt und dessen Umgebung im Umkreis von 30 km:
 
-<sup>3</sup> Die praktische Prüfung wird mit einem von der Kandidatin oder dem Kandidaten zu stellenden, gesetzeskonform ausgerüsteten Taxi abgenommen.
+- a) Orte und Strassen: Vororte, Verlauf der Kantonsgrenze und Grenzübergänge, Quartiere, Hauptverkehrsstrassen, Plätze und Parkanlagen;
+- b) Verkehrsanlagen: Bahnhöfe, Flughafen, Rheinhäfen, Schiffsanlegestellen am Rhein, Parkhäuser;
+- c) Taxistandplätze des Kantons;
+- d) Spitäler und Heime;
+- e) öffentliche und halböffentliche Gebäude und Anlagen: wichtige Gebäude und Sehenswürdigkeiten, häufig besuchte Amtsstellen, Polizeiposten und -wachen, Theater, Museen, Kongresszentren, Sportanlagen, Zoo, Sakralbauten (Kirchen, Synagogen und andere Gebetshäuser), Friedhöfe;
+- f) Betriebe des Gastgewerbes: Hotels, Restaurants, Nachtlokale;
+- g) Industrie, Handel und Gewerbe: Messehallen, Grossbetriebe, Gewerbezentren.
 
-<sup>4</sup> Die Prüfungsleitung kann die Prüfung abbrechen, wenn eine Kandidatin oder ein Kandidat
+<sup>4</sup> Detaillierte Vorgaben regelt die Prüfungskommission in ihrem Leitfaden.
 
-- a) sich an der Prüfung unkorrekt verhält;
-- b) die praktische Prüfung in fahrunfähigem Zustand oder ohne geeignetes Prüfungsfahrzeug antritt;
-- c) offensichtlich nicht genügend Deutschkenntnisse für eine ordnungsgemässe Prüfungsabnahme besitzt.
+###### § 7 Besonderheiten der praktischen Prüfung
 
-###### § 7 Prüfungsbewertung
+<sup>1</sup> Zur praktischen Prüfung wird zugelassen, wer die theoretische Prüfung bestanden hat.
 
-<sup>1</sup> Die Antworten zu den schriftlichen Theoriefragen sind als «richtig» oder «falsch» zu bewerten.
+<sup>2</sup> Es wird insbesondere geprüft:
 
-<sup>2</sup> Die Leistungen an der mündlichen und praktischen Prüfung werden mit einer Gesamtnote von 6 bis 1 bewertet; andere als halbe Zwischennoten sind nicht zulässig. Noten unter 4 gelten als ungenügend. Die Leistungen werden wie folgt beurteilt:
+- a) die sichere Führung des Fahrzeugs unter Einhaltung der Verkehrsregeln;
+- b) die korrekte Bedienung des Taxameters;
+- c) das Finden der kürzesten oder der schnellsten Fahrstrecke nach den Vorgaben der Prüfungsperson;
+- d) die theoretischen Kenntnisse des Prüfungsstoffes mündlich sowie in der praktischen Anwendung.
 
-| Leistung | Note |
-|---|---|
-| ausgezeichnet | 6 |
-| gut, zweckentsprechend | 5 |
-| genügend, den Mindestanforderungen entsprechend | 4 |
-| ungenügend, schwach | 3 |
-| sehr schwach | 2 |
-| unbrauchbar oder nicht ausgeführt | 1 |
+<sup>3</sup> An der praktischen Prüfung werden mindestens vier Zielfahrten durchgeführt. Zwei der Zielfahrten sind ohne Hilfsmittel durchzuführen, bei den restlichen Zielfahrten kann ein Stadtplan und ein Navigationsgerät verwendet werden, wobei § 7 Abs. 2 lit. c anwendbar bleibt.
 
-<sup>3</sup> Die Prüfung ist bestanden, wenn 85% der schriftlichen Fragen richtig beantwortet sind, wenn bei der praktischen Prüfung nicht mehr als eine Zielfahrt als ungenügend bewertet werden muss und wenn die Gesamtnote der mündlichen und praktischen Prüfung den Wert 4,0 nicht unterschreitet. \*
+<sup>4</sup> Die praktischen Prüfungen werden durch die Prüfungspersonen abgenommen; ein Mitglied der Prüfungskommission kann beigezogen werden.
 
-<sup>4</sup> Bei Abbruch der Prüfung oder bei Rücktritt ohne wichtige Gründe gilt die Prüfung als nicht bestanden.
+###### § 8 Prüfungsbewertung
 
-<sup>5</sup> Die Prüfungsfachleute haben die von ihnen unterzeichneten Prüfungsarbeiten und Notenblätter zuhanden der Verkehrsabteilung abzugeben.
+<sup>1</sup> Für die schriftliche Theorieprüfung wird keine Note vergeben; sie gilt als bestanden, wenn 85 % aller Aufgaben korrekt gelöst wurden.
 
-<sup>6</sup> Unmittelbar nach Abschluss der Prüfung wird den Kandidatinnen und Kandidaten das Ergebnis mündlich und später schriftlich mitgeteilt.
+<sup>2</sup> Für die praktische Prüfung gilt die Notenskala eins bis sechs (1 bis 6), wobei die höchste Note die sechs (6) ist und Noten unter vier (4) als ungenügend gelten.
 
-###### § 8 Wiederholung der Prüfung
+<sup>3</sup> In der praktischen Prüfung bilden die Zielfahrten den zentralen Bestandteil der Prüfung und machen mehr als 50 % der Gesamtnote aus. Jede Zielfahrt ist mit einer Einzelnote zu bewerten. Weitere Prüfungsaufgaben, namentlich mündliche Fragen, Fahrweise, Bedienung des Taxameters, Handhabung der zulässigen Hilfsmittel, welche mit Einzelnoten bewertet werden, legt die Prüfungskommission fest.
 
-<sup>1</sup> Wer die Prüfung oder einen Teil davon nicht bestanden hat, kann diese ganz oder teilweise wiederholen.
+<sup>4</sup> Die Bewertung mit halben Noten ist für einzelne Prüfungsaufgaben und einzelne Zielfahrten zulässig. Ergibt das Notenergebnis keine ganze oder halbe Note, ist auf die nächste halbe Note ab- bzw. aufzurunden.
 
-<sup>2</sup> Wer die zweite Prüfung oder Teilprüfung nicht bestanden hat, kann frühestens nach Ablauf von sechs Monaten zu einer dritten Prüfung oder Teilprüfung zugelassen werden.
+<sup>5</sup> Die Taxiprüfung gilt als bestanden, wenn
 
-<sup>3</sup> Wer auch die dritte Prüfung oder Teilprüfung nicht bestanden hat, kann auf begründetes Gesuch hin frühestens nach Ablauf von zwei Jahren zu weiteren Prüfungen zugelassen werden.
+- a) die theoretische Prüfung bestanden wird;
+- b) in der praktischen Prüfung die Gesamtnote von mindestens 4.0 erreicht wird und
+- c) in der praktischen Prüfung höchstens eine ungenügende Zielfahrt und höchstens eine weitere Prüfungsaufgabe als ungenügend bewertet werden.
 
-<sup>4</sup> Bestandene Teilprüfungen verfallen nach zwei Jahren.
+<sup>6</sup> Den Kandidatinnen und Kandidaten wird jeweils unmittelbar nach Ende der theoretischen und der praktischen Prüfung mündlich und im Nachgang schriftlich mitgeteilt, ob die Prüfung bestanden wurde oder nicht.
 
-###### § 9 Taxichauffeurbewilligung
+<sup>7</sup> Die Prüfungsunterlagen sind an die Abteilung Verkehr zu übermitteln.
 
-<sup>1</sup> Wer die Prüfung bestanden hat, erhält von der Verkehrsabteilung gegen Entrichtung einer Gebühr die Taxichauffeurbewilligung. Ein Anspruch auf Erteilung einer allenfalls erforderlichen Arbeitsbewilligung ist damit nicht verbunden.
+###### § 9 Abbruch oder Nichtdurchführung einer Prüfung
 
-###### § 10 Prüfungsgebühren
+<sup>1</sup> Eine Prüfung wird abgebrochen oder nicht durchgeführt, wenn eine Kandidatin oder ein Kandidat
 
-<sup>1</sup> Für Administration und Prüfungsabnahme werden vor dem Aufgebot zur Prüfung folgende Gebühren erhoben: \*
+- a) sich an einer Prüfung unlauterer oder unzulässiger Mittel bedient;
+- b) sich an einer Prüfung krass ungebührlich verhält;
+- c) die praktische Prüfung in offensichtlich fahrunfähigem Zustand antritt;
+- d) die praktische Prüfung ohne rechtskonform ausgerüstetes Taxifahrzeug antritt.
 
-- a) Ganze Prüfung
-- b) Nachprüfung schriftlich
-- c) Nachprüfung mündlich und praktisch
+<sup>2</sup> Bei Abbruch der theoretischen oder praktischen Prüfung bzw. der Nichtdurchführung oder bei unentschuldigtem Nichterscheinen gilt die Prüfung grundsätzlich als nicht bestanden.
 
-<sup>2</sup> Die im voraus entrichtete Gebühr wird zur Hälfte zurückbezahlt, wenn die Prüfungsanmeldung spätestens zwei Arbeitstage vor der Prüfung zurückgezogen wird. Bei nicht bestandener Prüfung erfolgt keine Gebührenrückerstattung.
+<sup>3</sup> Liegen die Gründe für einen Prüfungsabbruch in äusseren Umständen, wie insbesondere Verkehrsbehinderungen, Unfälle und Fahrzeugpannen, kann die Prüfung ausnahmsweise bewertet oder ohne Kostenfolge noch mal absolviert werden.
 
-Dieses Reglement ist zu publizieren; es wird sofort wirksam.[^4]
+###### § 10 Wiederholung der Prüfung
 
-KB 12.02.1997
+<sup>1</sup> Wer die theoretische oder die praktische Prüfung nicht besteht, kann die nicht bestandene Prüfung wiederholen.
+
+<sup>2</sup> Wer eine Prüfung zum zweiten Mal nicht besteht, wird für drei Monate, gerechnet ab dem Zeitpunkt der nicht bestandenen Prüfung, gesperrt. Für den dritten Versuch ist eine Neuanmeldung bei der ASTAG notwendig.
+
+<sup>3</sup> Wer eine Prüfung zum dritten Mal nicht besteht, wird gerechnet ab dem Zeitpunkt der nicht bestandenen Prüfung, für ein Jahr zur Prüfungszulassung gesperrt. Nach Ablauf eines Jahres kann bei der Abteilung Verkehr ein neues Gesuch um Zulassung zur Taxiprüfung gestellt werden.
+
+###### § 11 Taxifahrbewilligung
+
+<sup>1</sup> Nach bestandener Taxiprüfung erteilt die ASTAG eine von der Abteilung Verkehr ausgestellte provisorische Fahrbewilligung. Diese darf nur mit einer entsprechenden Kontrollkarte für Taxifahrten verwendet werden.
+
+<sup>2</sup> Nach Erhalt der Prüfungsunterlagen stellt die Abteilung Verkehr die definitive Taxifahrbewilligung aus.
+
+###### § 12 Rechtsmittel
+
+<sup>1</sup> Im Falle des Nichtbestehens einer Prüfung und gegen Entscheide der Prüfungskommission in Ausstandsverfahren kann bei der Abteilung Verkehr innert 30 Tagen seit Bekanntgabe des Prüfungs- bzw. des Ausstandsentscheides eine Verfügung verlangt werden.
+
+Schlussbestimmung
+
+Dieses Reglement ist zu publizieren; es tritt am 1. Mai 2017 in Kraft. Auf den gleichen Zeitpunkt wird das Reglement über die Durchführung der kantonalen Taxiprüfung (Taxi-Prüfungsreglement) vom 10. Januar 1997 aufgehoben.
+
+KB 29.04.2017
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 10.01.1997 | 13.02.1997 | Erlass | Erstfassung | KB 12.02.1997 |
-| 29.01.1999 | 21.02.1999 | § 7 Abs. 3 | geändert | - |
-| 01.04.2009 | 02.04.2009 | Erlasstitel | geändert | - |
-| 01.04.2009 | 02.04.2009 | § 4 | Titel geändert | - |
-| 19.01.2011 | 23.01.2011 | § 10 Abs. 1 | geändert | - |
+| 25.04.2017 | 01.05.2017 | Erlass | Erstfassung | KB 29.04.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 10.01.1997 | 13.02.1997 | Erstfassung | KB 12.02.1997 |
-| Erlasstitel | 01.04.2009 | 02.04.2009 | geändert | - |
-| § 4 | 01.04.2009 | 02.04.2009 | Titel geändert | - |
-| § 7 Abs. 3 | 29.01.1999 | 21.02.1999 | geändert | - |
-| § 10 Abs. 1 | 19.01.2011 | 23.01.2011 | geändert | - |
+| Erlass | 25.04.2017 | 01.05.2017 | Erstfassung | KB 29.04.2017 |
 
-[^1]: Seit 1. 1. 2009: Justiz- und Sicherheitsdepartement.
-[^2]: SG 563.200.
-[^3]: SG 563.210.
-[^4]: Wirksam seit 13. 2. 1997.
+[^1]: SG 563.200
