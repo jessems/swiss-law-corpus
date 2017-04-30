@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "151.10"
 title: "Loi d'organisation du Grand Conseil"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/61239/fr"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/61242/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11572"
 format: "pdf"
 ---
@@ -17,9 +17,8 @@ octobre
 Loi
 d'organisation du Grand Conseil (OGC)
 
-Etat au
-er
-1 janvier 2017
+Etat en
+mai 2017
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 52 à 65 et 79 à 82 de la Constitution de la République et Canton
@@ -4604,8 +4603,11 @@ notamment les documents des séances du Grand Conseil et des commissions,
 sous forme électronique uniquement.
 3
 
-L'indemnité est fixée à 1.000 francs par année.
-
+L'indemnité est fixée à 1'000 francs par année pour la première année de
+législature et à 500 francs par année pour les années suivantes. Les membres
+du Grand Conseil entrés en fonction en cours de législature reçoivent une
+indemnité de 1'000 francs pour leur première année de fonction, puis de 500
+francs par année pour les années suivantes.
 4
 
 Le bureau en fixe les modalités de paiement.
@@ -4623,6 +4625,20 @@ commission à laquelle il participe.
 
 Cette indemnité est fixée selon le barème applicable aux titulaires de
 fonctions publiques, sauf dispositions contraires de la présente loi.
+
+41)
+
+Teneur selon L du 21 mars 2016 (FO 2016 N° 14) avec effet au 11 mai 2016
+Teneur selon L du 21 mars 2016 (FO 2016 N° 14) avec effet au 11 mai 2016 et L du 27
+septembre 2016 (FO 2016 N° 42) avec effet en mai 2017
+43)
+er
+Teneur selon L du 7 décembre 2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
+42)
+
+55
+
+151.10
 2bis
 
 L’indemnité est plafonnée à la valeur de l’abonnement annuel de la
@@ -4632,18 +4648,6 @@ maximum du nombre de zones existantes.
 
 Le bureau peut accorder des indemnités supplémentaires de déplacement si
 elles sont justifiées.
-41)
-
-Teneur selon L du 21 mars 2016 (FO 2016 N° 14) avec effet au 11 mai 2016
-Teneur selon L du 21 mars 2016 (FO 2016 N° 14) avec effet au 11 mai 2016
-43)
-er
-Teneur selon L du 7 décembre 2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
-42)
-
-55
-
-151.10
 2. Indemnité
 forfaitaire pour
 séances de
@@ -4723,13 +4727,6 @@ indemnités
 Art. 339 Les membres et membres suppléants du Grand Conseil reçoivent
 leurs indemnités au moins semestriellement.
 
-Litiges relatifs aux
-indemnités
-
-Art. 340 Le bureau statue définitivement en matière d'indemnités, notamment
-en cas de litige sur le montant, le versement, la réduction ou la suppression
-d’une indemnité
-
 44)
 
 56
@@ -4739,6 +4736,13 @@ er
 Teneur selon L du 7 décembre 2016 (FO 2016 N° 51) avec effet au 1 janvier 2017
 
 151.10
+Litiges relatifs aux
+indemnités
+
+Art. 340 Le bureau statue définitivement en matière d'indemnités, notamment
+en cas de litige sur le montant, le versement, la réduction ou la suppression
+d’une indemnité
+
 Règlement
 
 Art. 341 1Le bureau peut édicter un règlement en matière d’indemnisation
@@ -4798,9 +4802,6 @@ Art. 348 Si des événements d'une grande portée survenus dans un domaine
 qui fait l'objet de la haute surveillance du Grand Conseil exigent que le Grand
 Conseil clarifie de manière particulière la situation, une commission d'enquête
 parlementaire (CEP) (ci-après: commission d'enquête) peut être instituée pour
-établir les faits, réunir d'autres moyens d'appréciation, porter une appréciation
-politique et formuler des propositions.
-
 45)
 
 er
@@ -4828,6 +4829,8 @@ Abrogé par L du 1 octobre 2013 (FO 2013 N° 42) avec effet au 1 janvier 2015
 57
 
 151.10
+établir les faits, réunir d'autres moyens d'appréciation, porter une appréciation
+politique et formuler des propositions.
 Initiative
 
 1
@@ -4905,15 +4908,14 @@ l'enquête;
 h) s'ils se portent candidats à une fonction incompatible avec celle de membre
 ou de membre suppléant du Grand Conseil (art. 33 LDP).
 
-2. Sur requête
-
 58
+
+151.10
+2. Sur requête
 
 Art. 354 1Les personnes touchées peuvent demander la récusation de l'un ou
 plusieurs membres de la commission d'enquête si les conditions de l'article
 353 sont réalisées.
-
-151.10
 2
 
 La demande de récusation doit être présentée sans délai à la commission
@@ -4997,15 +4999,15 @@ Art. 359 1La commission d’enquête peut refuser entièrement ou partiellement
 au représentant du Conseil d'Etat le droit d’être présent aux auditions et de
 consulter les pièces du dossier si l’enquête en cours ou la protection de tiers
 l’exigent.
+
+59
+
+151.10
 2
 
 Dans ce cas, elle lui communique oralement ou par écrit l’essentiel du
 contenu de ces auditions ou de ces pièces et lui donne la possibilité de
 s’exprimer à leur sujet.
-
-59
-
-151.10
 3
 
 Le contenu des auditions ou des pièces qui n’ont pas été portées à la
@@ -5087,17 +5089,17 @@ personnes mises en cause.
 Obligation de
 garder le secret
 
+60
+
 Art. 365 1Toutes les personnes qui, à n'importe quel titre, ont pris part aux
 séances ou aux auditions de la commission d'enquête sont soumises à
 l'obligation de garder le secret.
+
+151.10
 2
 
 Il en est de même pour toutes les personnes qui, à n'importe quel titre, ont eu
 connaissance des pièces du dossier.
-
-60
-
-151.10
 3
 
 Le secret porte sur l'ensemble des éléments et des faits du dossier constitué
@@ -5171,16 +5173,13 @@ Droit supplétif
 
 Art. 370 Sont applicables à titre de droit supplétif:
 1. les articles 64 à79;
-2. les articles 15 à 19 de la loi sur la procédure et la juridiction administrative
-(LPJA), du 27 juin 197950), relatifs au témoignage et à la production de
-documents;
-50)
-
-RSN 152.130
 
 61
 
 151.10
+2. les articles 15 à 19 de la loi sur la procédure et la juridiction administrative
+(LPJA), du 27 juin 197950), relatifs au témoignage et à la production de
+documents;
 3. les dispositions des articles 292 et 309 du code pénal suisse, du 21
 décembre 193751).
 
@@ -5247,17 +5246,19 @@ Art. 375 1Les motions et les postulats qui ont été acceptés depuis plus de
 deux ans par le Grand Conseil à l'entrée en vigueur de la présente loi et
 auxquels le Conseil d'Etat n'a pas encore donné suite restent soumis au droit
 en vigueur au moment de leur prise en considération.
-2
-
-Les autres motions et postulats en suspens sont soumis au nouveau droit.
-
+50)
 51)
 
 62
 
+RSN 152.130
 RS 311.0
 
 151.10
+2
+
+Les autres motions et postulats en suspens sont soumis au nouveau droit.
+
 TITRE 18
 Dispositions finales
 Abrogation du droit Art. 376 La loi d'organisation du Grand Conseil (OGC), du 22 mars 199352),
