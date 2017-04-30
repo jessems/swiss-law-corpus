@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Ordinanza del DFF del 9 gennaio 2012 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20170301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20170301-it-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20170501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 9 gennaio 2012 (Stato 1° marzo 2017)
+del 9 gennaio 2012 (Stato 1° maggio 2017)
 
 Il Dipartimento federale delle finanze (DFF),
 visti gli articoli 6 capoversi 2–4 e 7 capoverso 1 dell’ordinanza del
@@ -146,21 +146,21 @@ Fattore di
 riduzione
 in %
 
-159.05
-248.10
-548.80
+189.90
+268.90
+559.80
 
-15
-15
-15
+20
+20
+20
 
 Differenza
 di prezzo dopo
 la riduzione
 
-135.20
-210.90
-466.50
+151.95
+215.15
+447.85
 
 Differenza
 di prezzo massima
@@ -175,9 +175,9 @@ Svizzera e l’UE
 323.65
 642.80
 
-135.20
-210.90
-466.50
+151.95
+215.15
+447.85
 
  
 
@@ -213,21 +213,21 @@ la riduzione
 Differenza di prezzo determinante
 tra la Svizzera e gli altri Paesi
 
-155.10
-245.05
-561.55
+186.20
+281.90
+558.15
 
-15
-15
-15
+20
+20
+20
 
-131.85
-208.30
-477.30
+148.95
+225.55
+446.55
 
-131.85
-208.30
-477.30
+148.95
+225.55
+446.55
 
 
 
@@ -236,7 +236,7 @@ tra la Svizzera e gli altri Paesi
 
 
 Nuovo testo giusta il n. I dell’O del DFF del 2 giu. 2014 (RU 2014 1395). Aggiornato
-dal n. I dell’O del DFF dell’11 mar. 2017, in vigore dal 1° mar. 2017 (RU 2017 769).
+dal n. I dell’O del DFF 16 mag. 2017, in vigore dal 1° mag 2017 (RU 2017 3195).
 RS 632.10, all.
 Prot. n. 2 del 22 lug. 1972 riguardante taluni prodotti agricoli trasformati
 (RS 0.632.401.2).
@@ -274,13 +274,13 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-435.30
+404.30
 
 =
 
-390.90
+440.20
 
-3.2 Altre esportazioni, fatto salvo l’articolo 2 capoverso 2.
+3.2 Altre esportazioni, fatto salvo l’articolo 2 capoverso 2
 Aliquota
 (fr./100 kg)
 
@@ -307,11 +307,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-434.70
+453.20
 
 =
 
-381.10
+430.90
 
 4. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è pari o superiore a 1,04 si applicano le aliquote qui appresso:
 4.1 Esportazioni verso gli Stati membri dell’UE
@@ -339,11 +339,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-565.80
+542.50
 
 =
 
-225.20
+296.40
 
 3
 
@@ -351,7 +351,7 @@ b BUT  a VMP  b VMP  a BUT
 
 Tariffe doganali
 
-4.2 Altre esportazioni, fatto salvo l’articolo 2 capoverso 2.
+4.2 Altre esportazioni, fatto salvo l’articolo 2 capoverso 2
 Aliquota
 (fr./100 kg)
 
@@ -376,11 +376,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-579.30
+540.40
 
 =
 
-230.80
+340.20
 
 5. In deroga ai numeri 3–4 di cui sopra, per le seguenti materie prime del latte fanno
 stato le riduzioni delle aliquote qui appresso, sempreché il prodotto agricolo trasformato abbia un tenore, in peso, di acqua eccedente il 60 per cento:
@@ -393,7 +393,7 @@ ex 0401.5020
 
 4
 
-RS 632.10, all.
+RS 632.10, allegato
 
 Designazione dei prodotti
 di base
@@ -409,10 +409,10 @@ gli Stati membri dell’UE
 Per le esportazioni
 verso altri Paesi
 
-23 %
+34 %
 15 %
 
-37 %
+45 %
 15 %
 
 Aliquote dei contributi all’esportazione dei prodotti agricoli di base.
@@ -427,7 +427,7 @@ prime diverse da quelle del latte
 
 Le aliquote dei contributi all’esportazione dei seguenti prodotti agricoli di base
 ammontano a:
-Voce della tariffa doganale8
+Voce della tariffa doganale
 
 1101.0043
 0048
@@ -447,8 +447,6 @@ b
 
 c
 
-8
-
 Aliquota (fr./100 kg)
 Per le esportazioni verso
 gli Stati membri dell’UE
@@ -456,24 +454,24 @@ gli Stati membri dell’UE
 Per le esportazioni
 verso altri Paesi
 
-32.45a
-32.45a
-32.45a
-32.45a
-32.45a
-32.45a
-32.45a
-32.45a
+32.15a
+32.15a
+32.15a
+32.15a
+32.15a
+32.15a
+32.15a
+32.15a
 17.30c
 
-31.35b
-31.35b
-31.35b
-31.35b
-31.35b
-31.35b
-31.35b
-31.35b
+30.70b
+30.70b
+30.70b
+30.70b
+30.70b
+30.70b
+30.70b
+30.70b
 17.30c
 
 L’aliquota dei contributi all’esportazione è calcolata in base alla
@@ -486,8 +484,6 @@ tenero. Essa è ridotta del 40 %.
 L’aliquota dei contributi all’esportazione corrisponde al dazio per
 germi di frumento per la sgrossatura parziale per l’alimentazione
 umana. Essa è ridotta del 40 %.
-
-RS 632.10, all.
 
 5
 
