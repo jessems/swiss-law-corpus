@@ -4,8 +4,8 @@ sr: "817.023.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/811"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les objets destinés à entrer en contact avec les muqueuses, la peau ou le système pileux et capillaire, et sur les bougies, les allumettes, les briquets et les articles de farces et attrapes (Ordonnance sur les objets destinés à entrer en contact avec le corps humain, OCCH)"
 lang: "fr"
-version: "2016-08-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20160823/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20160823-fr-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20170501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,17 +13,17 @@ Ordonnance du DFI
 
 817.023.41
 
-sur les objets destinés à entrer en contact avec les muqueuses,
-la peau ou le système pileux et capillaire, et sur les bougies,
-les allumettes, les briquets et les articles de farces et attrapes
-(Ordonnance sur les objets destinés à entrer en contact
-avec le corps humain)1
-du 23 novembre 2005 (Etat le 23 août 2016)
+sur les objets destinés à entrer en contact avec les muqueuses, la peau
+ou le système pileux et capillaire, et sur les bougies, les allumettes, les
+briquets et les articles de farces et attrapes
+(Ordonnance sur les objets destinés à entrer en contact avec le corps
+humain, OCCH)1
+du 23 novembre 2005 (Etat le 1er mai 2017)
 
 Le Département fédéral de l’intérieur (DFI),
-vu les art. 31, al. 5, 38 à 40, 41, al. 2, 42, al. 2 et 3, 43, al. 3, et 80, al. 9,
-de l’ordonnance du 23 novembre 2005 sur les denrées alimentaires et les objets
-usuels (ODAlOUs)2,
+vu les art. 47, al. 5, 61, al. 3, 62, al. 2, 63, al. 2, 64, al. 2, 67 et 95, al. 3, de
+l’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels
+(ODAlOUs)2,3
 arrête:
 
 Chapitre 1
@@ -36,33 +36,30 @@ a.
 
 aux objets usuels suivants destinés à entrer en contact avec les muqueuses, la
 peau ou le système pileux et capillaire:
-1.3 objets contenant du métal et destinés à entrer en contact avec la peau,
+1.4 objets contenant du métal et destinés à entrer en contact avec la peau,
 2. couleurs de tatouage et couleurs de maquillage permanent, et leur étiquetage,
 3. appareils et instruments utilisés pour le piercing, le tatouage et le maquillage permanent,
 4. lentilles de contact cosmétiques afocales (sans foyer) et leur étiquetage,
 5. objets usuels destinés aux nourrissons et aux enfants en bas âge,
-6. inflammabilité et combustibilité des produits textiles visés à l’art. 42,
-al. 1, ODAlOUs et leur étiquetage,
-7. substances chimiques admises dans les produits textiles et les articles en
-cuir,
-8.4 cordons et cordons coulissants sur des vêtements d’enfants;
-
-b.
-
-aux bougies, allumettes, briquets, articles de farces et attrapes.
+6.5 produits textiles visés à l’art. 64, al. 1, ODAlOUs en ce qui concerne
+leur inflammabilité et leur combustibilité, les substances chimiques
+qu’ils contiennent et leur étiquetage,
 
 RO 2005 6487
 1
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5121).
+Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le
+1er mai 2017 (RO 2017 1619).
 2
 RS 817.02
 3
+Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le
+1er mai 2017 (RO 2017 1619).
+4
 Nouvelle teneur selon le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 5301).
-4
-Introduit par le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 5301).
+5
+Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le
+1er mai 2017 (RO 2017 1619).
 
 1
 
@@ -70,15 +67,21 @@ Introduit par le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er
 
 Denrées alimentaires et objets usuels
 
+7.6 articles en cuir en ce qui concerne les substances chimiques qu’ils contiennent,
+8.7 cordons et cordons coulissants sur des vêtements d’enfants;
+b.
+
+aux bougies, allumettes, briquets, articles de farces et attrapes.
+
 Chapitre 2
 Objets usuels destinés à entrer en contact avec les muqueuses, la peau
 ou le système pileux et capillaire
 Section 1
 Exigences s’appliquant aux objets contenant du métal et destinés à
-entrer en contact avec la peau5
-Art. 26
+entrer en contact avec la peau8
+Art. 29
 
-Objets contenant du nickel7
+Objets contenant du nickel10
 
 1 Les objets qui sont en contact direct et prolongé avec la peau, tels que boucles
 
@@ -88,77 +91,71 @@ ceinture, ne peuvent céder plus de 0,5 g de nickel par cm2 et par semaine.
 2 Si les objets visés à l’al. 1 sont munis d’un revêtement, ce dernier doit être de
 
 qualité telle que la valeur limite ne soit pas dépassée en cas d’utilisation normale
-pendant une période de deux ans.8
+pendant une période de deux ans.11
 3 Les assemblages de tiges introduites, à titre temporaire ou non, dans les oreilles
 
 percées ou dans d’autres parties percées du corps humain ne doivent pas céder plus
 de 0,2 g de nickel par cm2 et par semaine. Il en va de même pour les dispositifs de
-fermeture (poussettes).9
+fermeture (poussettes).12
 4 Les objets visés aux al. 1 à 3 sont présumés conformes aux exigences citées dans la
 
 présente section lorsqu’ils satisfont aux normes techniques énumérées dans
-l’annexe 1 et qu’ils entrent dans le champ d’application de ces normes.10
-Art. 2a11
+l’annexe 1 et qu’ils entrent dans le champ d’application de ces normes.13
 
-Objets contenant du cadmium
-
-1 Les objets ci-après ne doivent pas comporter de parties métalliques dont la teneur
-
-en cadmium est supérieure à 0,01 % du poids du métal:
-a.
-
-5
 6
 7
 8
 9
 10
 11
+12
+13
 
 2
 
-les perles en métal et les autres éléments en métal utilisés dans la fabrication
-des bijoux;
-
+Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le
+1er mai 2017 (RO 2017 1619).
+Introduit par le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 5301).
 Nouvelle teneur selon le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 5301).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5121).
-Introduit par le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 4763).
+Introduit par le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 2010
+(RO 2010 4763).
 Nouvelle teneur selon le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 5301).
 Nouvelle teneur selon le ch. I de l’O du DFI du 11 mai 2009, en vigueur depuis le
 25 mai 2009 (RO 2009 2391).
 Introduit par le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 5301).
-Introduit par le ch. I de l’O du DFI du 13 oct. 2010 (RO 2010 4763). Nouvelle teneur
-selon le ch. I de l’O du DFI du 21 déc. 2011, en vigueur depuis le 1er fév. 2012
-(RO 2012 401). Voir aussi les disp. trans. de cette mod. à la fin du texte.
 
 O sur les objets destinés à entrer en contact avec le corps humain
 
-b.
+Art. 2a14
 
 817.023.41
 
-les parties en métal des articles de bijouterie et de bijouterie fantaisie et des
-accessoires pour les cheveux incluant bracelets, colliers, bagues, bijoux de
-piercing, montres-bracelets, bracelets, broches et boutons de manchette.
+Objets contenant du cadmium
 
+1 Les articles de bijouterie et de bijouterie fantaisie tels les accessoires pour les
+
+cheveux, bracelets, colliers, bagues, bijoux de piercing, montres-bracelets, broches
+et boutons de manchette ne doivent pas contenir de parties métalliques externes dont
+la teneur en cadmium est de 0,01 % ou plus du poids du métal.15
 2 L’al. 1 ne s’applique pas aux produits d’occasion mentionnés à l’art. 1, al. 4, let. a,
-de la loi fédérale du 12 juin 2009 sur la sécurité des produits.12
+de la loi fédérale du 12 juin 2009 sur la sécurité des produits.16
 
-Art. 2b13
+Art. 2b17
 
 Objets contenant du plomb
 
 1 Les objets mentionnés à l’art. 2a, al. 1, ne doivent pas contenir de parties métal-
 
-liques externes dont la teneur en plomb est supérieure à 0,05 % du poids du métal.
+liques externes dont la teneur en plomb est de 0,05 % ou plus du poids du métal.18
 2 L’al. 1 ne s’applique pas aux objets d’occasion visés à l’art. 1, al. 4, let. a, de la loi
 
-fédérale du 12 juin 2009 sur la sécurité des produits14.
+fédérale du 12 juin 2009 sur la sécurité des produits19.
 
 Section 2
 Piercing, tatouage, maquillage permanent et pratiques apparentées
@@ -180,7 +177,33 @@ moins grande que celle du tatouage.
 4 On entend par stérile, en lien avec les produits réglementés dans la présente sec-
 
 tion, l’absence de tout organisme viable, y compris les virus.
+
+14
+
+15
+16
+17
+18
+19
+
+Introduit par le ch. I de l’O du DFI du 13 oct. 2010 (RO 2010 4763). Nouvelle teneur
+selon le ch. I de l’O du DFI du 21 déc. 2011, en vigueur depuis le 1er fév. 2012
+(RO 2012 401). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le
+1er mai 2017 (RO 2017 1619).
+RS 930.11
+Introduit par le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 5301).
+Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le
+1er mai 2017 (RO 2017 1619).
+RS 930.11
+
+3
+
+817.023.41
 Art. 4
+
+Denrées alimentaires et objets usuels
 
 Devoir de diligence
 
@@ -193,104 +216,87 @@ Exigences s’appliquant au piercing, aux couleurs de tatouage et aux
 couleurs de maquillage permanent
 
 1 Le piercing ne doit provoquer aucune coloration durable de la peau.
-
-12
-13
-14
-
-RS 930.11
-Introduit par le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 5301).
-RS 930.11
-
-3
-
-817.023.41
-
-Denrées alimentaires et objets usuels
-
 2 Les couleurs de tatouage et les couleurs de maquillage permanent ne doivent pas
 
 mettre en danger la santé du consommateur lorsqu’elles sont utilisées conformément
 à l’usage prévu.
 3 Sont interdits dans ces produits:
 
-a.15 les amines aromatiques énumérées à l’annexe 1a et les colorants azoïques ou
+a.20 les amines aromatiques énumérées à l’annexe 1a et les colorants azoïques ou
 les pigments qui, par réduction, forment des amines aromatiques énumérées
 à l’annexe 1a; l’art. 21 est applicable par analogie;
 b.
 
 les colorants énumérés à l’annexe 2;
 
-c.
+c.21
 
-les colorants énumérés à l’annexe 2, colonnes 2 à 4, de l’ordonnance du DFI
-du 23 novembre 2005 sur les cosmétiques (OCos)16;
+les substances visées à l’art. 54, al. 1, ODAlOUs;
 
-d.
-
-les substances figurant à l’annexe 4 OCos;
-
-e.17 les substances classées comme étant cancérogènes, mutagènes ou toxiques
-pour la reproduction (CMR), de catégorie 1A, 1B ou 2 conformément à la
-version du règlement (CE) no 1272/2008 mentionnée à l’annexe 2, ch. 1,
-OChim; les dispositions transitoires de l’annexe 2, ch. 4, OChim
-s’appliquent.
+d.22 les colorants visés à l’art. 54, al. 3, ODAlOUs qui:
+1. peuvent être utilisés exclusivement dans les produits à rincer,
+2. ne peuvent être utilisés dans les produits destinés à être appliqués sur
+les muqueuses,
+3. ne peuvent être utilisés dans les produits pour les yeux;
+e.23 les substances classées comme étant cancérogènes, mutagènes ou toxiques
+pour la reproduction (CMR), de catégorie 1A, 1B ou 2 dans la version du règlement (CE) n° 1272/2008 figurant à l’annexe 2, ch. 1, de l’ordonnance du
+5 juin 2015 sur les produits chimiques (OChim)24;
 f.
 
 les substances aromatisantes et les substances parfumantes.
 
 3bis Ces produits ne peuvent pas contenir des métaux lourds ou certaines autres
 
-substances en quantité supérieure aux concentrations figurant dans l’annexe 2a.18
-3ter La présence de traces de chrome6+ dans les couleurs de tatouage et les couleurs
+substances en quantité supérieure aux concentrations figurant dans l’annexe 2a.25
 
-de maquillage permanent doit être indiquée sur l’emballage avec l’avertissement:
-«Contient du chrome. Peut provoquer des réactions allergiques.»19
-4 Les couleurs de tatouage et les couleurs de maquillage permanent ne peuvent
-
-contenir que les agents conservateurs admis à l’annexe 3 OCos pour les produits
-destinés à rester sur la peau. Sont applicables les concentrations maximales définies
-dans ladite annexe. Tout mélange des agents conservateurs mentionnés dans l’OCos
-est exclu.20
-
-15
-16
-17
-18
-19
 20
+21
+22
+23
+24
+25
 
 4
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
-1er avril 2008 (RO 2008 1161). Erratum du 23 août 2016 (RO 2016 2967).
-RS 817.023.31
+1er avr. 2008 (RO 2008 1161). Erratum du 23 août 2016 (RO 2016 2967).
+Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le
+1er mai 2017 (RO 2017 1619).
+Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le
+1er mai 2017 (RO 2017 1619).
 Nouvelle teneur selon le ch. II 5 de l’O du DFI du 5 juin 2015, en vigueur depuis le
 1er juil. 2015 (RO 2015 1981).
-Introduit par le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 5301).
-Introduit par le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 5301).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5121).
+RS 813.11
+Introduit par le ch. I de l’O du DFI du 25 nov. 2013 (RO 2013 5301). Nouvelle teneur
+selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017
+(RO 2017 1619).
 
 O sur les objets destinés à entrer en contact avec le corps humain
 
-Art. 6
-
 817.023.41
 
+3ter La présence de traces de chrome (VI) dans les couleurs de tatouage ou de ma-
+
+quillage permanent doit être indiquée sur l’emballage avec l’avertissement: «Contient du chrome. Peut provoquer des réactions allergiques».26
+3quater La présence de traces de nickel dans les couleurs de tatouage ou de maquillage
+permanent doit être indiquée sur l’emballage avec l’avertissement: «Contient du
+nickel. Peut provoquer des réactions allergiques».27
+4 Les couleurs de tatouage et de maquillage permanent ne peuvent contenir que les
+agents conservateurs admis à l’art. 54, al. 4, ODAlOUs pour les produits destinés à
+rester sur la peau.28
+
+Art. 6
+
 Exigences s’appliquant à l’hygiène des couleurs de tatouage, des
-couleurs de maquillage permanent et des tiges de piercing21
+couleurs de maquillage permanent et des tiges de piercing29
 
 1 Les couleurs de tatouage et les couleurs de maquillage permanent doivent être
 
 fabriquées et conditionnées de manière à ce que leur stérilité soit garantie jusqu’à la
-première utilisation. Une fois l’emballage ouvert, il faut prendre toutes les précautions nécessaires pour éviter toute contamination microbienne.22
+première utilisation. Une fois l’emballage ouvert, il faut prendre toutes les précautions nécessaires pour éviter toute contamination microbienne.30
 2 Les tiges de piercing doivent être stériles au moment de leur premier emploi.
 
-Art. 723
+Art. 731
 
 Exigences concernant les appareils et les instruments utilisés pour le
 piercing, le tatouage et le maquillage permanent
@@ -306,16 +312,44 @@ Etiquetage des couleurs de tatouage, des couleurs de maquillage permanent et des
 vent porter au moins les indications suivantes:
 a.
 
+26
+
+27
+28
+29
+30
+31
+
 le nom et l’adresse de la personne ou de l’entreprise qui fabrique, importe,
 conditionne ou remet de telles couleurs;
 
-b.24 la composition dans l’ordre décroissant de leur importance pondérale, selon
-une nomenclature usuelle (IUPAC, CAS ou CI);
+Introduit par le ch. I de l’O du DFI du 25 nov. 2013 (RO 2013 5301). Nouvelle teneur
+selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017
+(RO 2017 1619).
+Introduit par le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017
+(RO 2017 1619).
+Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le
+1er mai 2017 (RO 2017 1619).
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5121).
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5121).
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
+1er avr. 2008 (RO 2008 1161).
+
+5
+
+817.023.41
+
+Denrées alimentaires et objets usuels
+
+b.32 la composition dans l’ordre décroissant de leur importance pondérale, selon
+une nomenclature usuelle (IUPAC, CAS, INCI ou CI);
 c.
 
 le lot;
 
-d.25 la date de durée de conservation minimale (avec mention du mois et de
+d.33 la date de durée de conservation minimale (avec mention du mois et de
 l’année) jusqu’à laquelle la couleur conserve ses caractéristiques spécifiques
 dans des conditions de conservation appropriées;
 e.
@@ -330,39 +364,17 @@ si nécessaire, les instructions et les précautions d’emploi.
 
 a.
 
-21
-22
-23
-24
-25
-
 le nom et l’adresse de la personne ou de l’entreprise qui fabrique, importe,
 conditionne ou remet de tels bijoux;
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5121).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5121).
-Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
-1er avril 2008 (RO 2008 1161).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5121).
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5121).
-
-5
-
-817.023.41
 b.
-
-Denrées alimentaires et objets usuels
 
 les tiges de piercing doivent être désignées en tant que telles.
 
 3 Les informations visées aux al. 1 et 2 ainsi que la composition du matériau des bi-
 
 joux piercing doivent être communiquées sur demande au consommateur.
-Art. 926
+Art. 934
 
 Directives professionnelles
 
@@ -386,6 +398,13 @@ Etiquetage
 1 L’emballage des lentilles de contact cosmétiques afocales doit, au moment de la
 
 remise au consommateur, porter les indications suivantes:
+
+32
+33
+34
+
+6
+
 a.
 
 le nom et l’adresse de la personne ou de l’entreprise qui fabrique, importe,
@@ -395,18 +414,23 @@ b.
 
 le lot;
 
+Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le
+1er mai 2017 (RO 2017 1619).
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5121).
+Nouvelle teneur selon le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 5301).
+
+O sur les objets destinés à entrer en contact avec le corps humain
+
 c.
+
+817.023.41
 
 la date (avec mention du mois et de l’année) jusqu’à laquelle les lentilles de
 contact cosmétiques afocales peuvent être remises aux consommateurs.
 
-2 L’emballage ou la notice d’emballage doivent de plus indiquer dans les trois lan-
-
-gues officielles:
-
-26
-
-6
+2 L'emballage ou la notice d'emballage doivent de plus indiquer:35
 
 a.
 
@@ -426,21 +450,10 @@ remise au consommateur,
 corriger un défaut de la vue,
 3. les lentilles de contact cosmétiques afocales peuvent diminuer
 l’aptitude à la conduite,
-Nouvelle teneur selon le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 5301).
-
-O sur les objets destinés à entrer en contact avec le corps humain
-
-4.
-5.
-6.
-
-817.023.41
-
-le port et la forme des lentilles de contact cosmétiques afocales doivent
+4. le port et la forme des lentilles de contact cosmétiques afocales doivent
 être régulièrement contrôlés par le spécialiste,
-les lentilles de contact cosmétiques afocales ne remplacent pas les lunettes de protection anti-solaire,
-seules doivent être utilisées les lentilles de contact cosmétiques afocales
+5. les lentilles de contact cosmétiques afocales ne remplacent pas les lunettes de protection anti-solaire,
+6. seules doivent être utilisées les lentilles de contact cosmétiques afocales
 provenant d’emballages scellés et non endommagés.
 
 3 Les indications requises à l’al. 2 peuvent être remplacées par des pictogrammes
@@ -475,45 +488,42 @@ le lieu d’archivage des rapports d’analyse.
 de contact cosmétiques afocales. En cas de production en série, le délai court à partir
 de la fabrication du dernier exemplaire.
 
+35
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le
+1er mai 2017 (RO 2017 1619).
+
+7
+
+817.023.41
+
+Denrées alimentaires et objets usuels
+
 Section 4
 Objets usuels destinés aux nourrissons et aux enfants en bas âge
 Art. 13
 
-Champ d’application et définition27
+Champ d’application et définition36
 
 1 Les dispositions de la présente section s’appliquent aux objets usuels destinés aux
 
 nourrissons et aux enfants en bas âge jusqu’à 36 mois.
 2 Les «articles de puériculture» au sens de la présente section sont des produits
 
-destinés à favoriser le sommeil, la détente, l’hygiène ou l’alimentation du nourrisson.28
-
-27
-28
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5121).
-Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5121).
-
-7
-
-817.023.41
-Art. 1429
-
-Denrées alimentaires et objets usuels
+destinés à favoriser le sommeil, la détente, l’hygiène ou l’alimentation du nourrisson.37
+Art. 1438
 
 Exigences s’appliquant aux articles de puériculture en général
 
 1 Les articles de puériculture ne peuvent contenir plus de 0,1 % masse (valeur limite
 
-totale) des esters phtaliques suivants: di-(2-éthylhexyl) phtalate (DEHP30), dibutyl
-phtalate (DBP31) et butyl benzyl phtalate (BBP32).33
+totale) des esters phtaliques suivants: di-(2-éthylhexyl) phtalate (DEHP39), dibutyl
+phtalate (DBP40) et butyl benzyl phtalate (BBP41).42
 2 Les articles de puériculture qui peuvent être mis en bouche par les nourrissons et
 
 les enfants en bas âge ne peuvent contenir plus de 0,1 % masse (valeur limite totale)
-des esters phtaliques (plastifiants) suivants: di-isononyl phtalate (DINP34), di-isodecyl phtalate (DIDP35) et di-n-octyl phtalate (DNOP36).
-Art. 14a37
+des esters phtaliques (plastifiants) suivants: di-isononyl phtalate (DINP43), di-isodecyl phtalate (DIDP44) et di-n-octyl phtalate (DNOP45).
+Art. 14a46
 
 Tétines pour biberons et sucettes de puériculture
 
@@ -529,37 +539,26 @@ b.
 0,1 mg de substances N-nitrosifiables par kg des parties en élastomères ou
 en caoutchouc.
 
-2 …38
-
-Art. 14b39
-
-Bouteilles-biberons
-
-Les bouteilles-biberons pour nourrissons et enfants en bas âge doivent porter une
-inscription mettant en garde contre les lésions dentaires causées par l’absorption
-permanente (succion permanente) de boissons sucrées ou acidulées. L’inscription
-doit figurer dans les trois langues officielles.
-Art. 15
-
-Normes techniques
-
-Les objets usuels destinés aux nourrissons et enfants en bas âge sont présumés
-conformes aux exigences de sécurité lorsqu’ils satisfont aux normes énumérées à
-l’annexe 4.
-29
-30
-31
-32
-33
-34
-35
+2 …47
 36
 37
 38
 39
+40
+41
+42
+43
+44
+45
+46
+47
 
 8
 
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5121).
+Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5121).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5121). Voir aussi la disp. trans. de cette mod. à la fin du texte.
 No Chemical Abstract Service (CAS) 117-81-7; no Inventaire européen des substances
@@ -575,71 +574,75 @@ Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er
 (RO 2006 5121). Voir aussi la disp. trans. de cette mod. à la fin du texte.
 Abrogé par le ch. I de l’O du DFI du 13 oct. 2010, avec effet au 1er nov. 2010
 (RO 2010 4763).
-Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5121). Voir aussi la disp. trans. de cette mod. à la fin du texte.
 
 O sur les objets destinés à entrer en contact avec le corps humain
 
+Art. 14b48
+
 817.023.41
+
+Bouteilles-biberons
+
+Les bouteilles-biberons pour nourrissons et enfants en bas âge doivent porter une
+inscription mettant en garde contre les lésions dentaires causées par l’absorption
+permanente (succion permanente) de boissons sucrées ou acidulées. …49
+Art. 14c50
+
+Articles destinés aux nourrissons et aux enfants en bas âge avec des
+composants en plastique ou en caoutchouc qui contiennent des HAP
+
+Les articles destinés aux nourrissons et aux enfants en bas âge ne peuvent être mis
+sur le marché si l’un de leurs composants en plastique ou en caoutchouc contient
+plus de 0,5 mg/kg d’un hydrocarbure aromatique polycyclique (HAP) figurant à
+l’annexe 2.9, ch. 2, al. 1, let. d, ch. 2, de l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques (ORRChim)51.
+Art. 15
+
+Normes techniques
+
+Les objets usuels destinés aux nourrissons et enfants en bas âge sont présumés
+conformes aux exigences de sécurité lorsqu’ils satisfont aux normes énumérées à
+l’annexe 4.
 
 Section 5
 
 Inflammabilité et combustibilité des produits textiles
 
-Art. 16
+Art. 1652
 
 Champ d’application
 
-1 Les dispositions de la présente section s’appliquent aux produits textiles visés à
-
-l’art. 42, al. 1, ODAlOUs.
-2 …40
-
-Art. 1741
-Art. 1842
+Les dispositions de la présente section s’appliquent aux produits textiles visés à
+l’art. 64, al. 1, ODAlOUs.
+Art. 1753
+Art. 1854
 
 Exigences
 
 1 Les produits textiles sont conçus de manière à ne pas présenter de risque accru du
 
 point de vue de l’inflammabilité et de la combustibilité.
-2 Les articles vestimentaires et les fils de confection sont conçus de manière à rendre
 
-impossible toute propagation rapide d’une flamme à la surface d’un matériau sans
-allumage concomitant de la structure de base («effet éclair en surface»).
-3 L’OSAV43 peut, à l’annexe 8a de la présente ordonnance, désigner les normes
+48
+49
+50
+51
+52
+53
+54
 
-techniques propres à satisfaire aux exigence fixées aux al. 1 et 2. Dans la mesure du
-possible, il désigne des normes harmonisées au niveau international.
-Art. 1944
-Art. 20
-
-Méthodes d’essai
-
-1 La résistance des produits textiles au feu au sens de l’art. 18 doit être déterminée
-
-selon les normes techniques énumérées à l’annexe 5.
-2 …45
-
-40
-41
-42
-43
-44
-45
-
-Abrogé par le ch. I de l’O du DFI du 26 nov. 2008, avec effet au 1er janv. 2009
-(RO 2008 6123).
+Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 5121). Voir aussi la disp. trans. de cette mod. à la fin du texte.
+Abrogé par le ch. I de l’O du DFI du 16 déc. 2016, avec effet au 1er mai 2017
+(RO 2017 1619).
+Introduit par le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017
+(RO 2017 1619).
+RS 814.81
+Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le
+1er mai 2017 (RO 2017 1619).
 Abrogé par le ch. I de l’O du DFI du 26 nov. 2008, avec effet au 1er janv. 2009
 (RO 2008 6123).
 Nouvelle teneur selon le ch. I de l’O du DFI du 26 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6123).
-Nouvelle expression selon le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 5301). Il a été tenu compte de cette mod. dans tout le texte.
-Abrogé par le ch. I de l’O du DFI du 26 nov. 2008, avec effet au 1er janv. 2009
-(RO 2008 6123).
-Abrogé par le ch. I de l’O du DFI du 26 nov. 2008, avec effet au 1er janv. 2009
-(RO 2008 6123).
 
 9
 
@@ -647,9 +650,20 @@ Abrogé par le ch. I de l’O du DFI du 26 nov. 2008, avec effet au 1er janv. 20
 
 Denrées alimentaires et objets usuels
 
+2 Les articles vestimentaires et les fils de confection sont conçus de manière à rendre
+
+impossible toute propagation rapide d’une flamme à la surface d’un matériau sans
+allumage concomitant de la structure de base («effet éclair en surface»).
+3 L’annexe 5 indique les normes techniques propres à satisfaire aux exigences fixées
+
+aux al. 1 et 2. L’OSAV actualise l’annexe. Il se réfère dans la mesure du possible
+aux normes internationales harmonisées.55
+Art. 1956
+Art. 2057
+
 Section 6
 Substances chimiques dans les produits textiles, les articles en cuir et les
-autres objets destinés à entrer en contact avec le corps humain46
+autres objets destinés à entrer en contact avec le corps humain58
 Art. 21
 
 Colorants azoïques
@@ -657,7 +671,7 @@ Colorants azoïques
 1 Les textiles, les articles en cuir et les parties teintes de ceux-ci visés à l’annexe 6 ne
 
 doivent pas contenir de colorants azoïques pouvant libérer, par réduction d’un ou de
-plusieurs groupements azoïques, une ou plusieurs des amines aromatiques énumérées à l’annexe 7 en concentrations supérieures à 30 mg/kg.47
+plusieurs groupements azoïques, une ou plusieurs des amines aromatiques énumérées à l’annexe 7 en concentrations supérieures à 30 mg/kg.59
 2 Les amines aromatiques énumérées à l’annexe 7 doivent être déterminées confor-
 
 mément aux normes techniques énumérées à l’annexe 8.
@@ -679,7 +693,34 @@ c.
 
 la paraphénylène-diamine.
 
-1bis …48
+1bis …60
+
+55
+56
+57
+58
+59
+60
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le
+1er mai 2017 (RO 2017 1619).
+Abrogé par le ch. I de l’O du DFI du 26 nov. 2008, avec effet au 1er janv. 2009
+(RO 2008 6123).
+Abrogé par le ch. I de l’O du DFI du 16 déc. 2016, avec effet au 1er mai 2017
+(RO 2017 1619).
+Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4763).
+Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
+1er nov. 2010 (RO 2010 4763).
+Introduit par le ch. I de l’O du DFI du 13 oct. 2010 (RO 2010 4763). Abrogé par le ch. I
+de l’O du DFI du 25 nov. 2013, avec effet au 1er janv. 2014 (RO 2013 5301).
+
+O sur les objets destinés à entrer en contact avec le corps humain
+
+817.023.41
+
 1ter La concentration en composés du dioctylétain ne doit pas dépasser 0,1 % en
 
 poids d’étain dans les objets ci-après:
@@ -701,35 +742,13 @@ articles de puériculture, langes y compris;
 
 e.
 
-produits d’hygiène féminine.49
+produits d’hygiène féminine.61
 
 2 L’utilisation d’autres substances, en particulier les agents ignifuges, est régie par
 
-l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques50.
+l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques62.
 
-46
-47
-48
-49
-50
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 4763).
-Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 4763).
-Introduit par le ch. I de l’O du DFI du 13 oct. 2010 (RO 2010 4763). Abrogé par le
-ch. I de l’O du DFI du 25 nov. 2013, avec effet au 1er janv. 2014 (RO 2013 5301).
-Introduit par le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 4763). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-RS 814.81
-
-O sur les objets destinés à entrer en contact avec le corps humain
-
-817.023.41
-
-Section 751
+Section 763
 Cordons et cordons coulissants sur des vêtements d’enfants
 Art. 22a
 1 Les cordons et les cordons coulissants sur des vêtements destinés à des enfants
@@ -761,11 +780,28 @@ Allumettes
 2 Les allumettes ne peuvent être vendues qu’en emballages, paquets ou boîtes por-
 
 tant la raison sociale du fabricant ou sa marque déposée.
+
+61
+62
+63
+
+Introduit par le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 2010
+(RO 2010 4763). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+RS 814.81
+Introduite par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le 1er avr. 2008
+(RO 2008 1161).
+
+11
+
+817.023.41
+
+Denrées alimentaires et objets usuels
+
 3 Les emballages entrant en contact direct avec les allumettes (boîtes, pochettes
 
 d’allumettes à détacher, etc.) doivent être fabriqués à partir d’un matériau résistant
 afin de protéger les allumettes contre tout endommagement.
-Art. 2552
+Art. 2564
 
 Briquets
 
@@ -779,26 +815,12 @@ butane peuvent être utilisés.
 3 Les briquets doivent être pourvus d’une sécurité enfants conformément à l’al. 4.
 
 Sont exceptés les briquets rechargeables qui remplissent les conditions suivantes:
-51
-52
-
-Introduite par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
-1er avril 2008 (RO 2008 1161).
-Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
-1er avril 2008 (RO 2008 1161).
-
-11
-
-817.023.41
-
-Denrées alimentaires et objets usuels
-
 a.
 
 chaque briquet doit être accompagné d’une garantie écrite du fabricant d’une
 durée d’au moins deux ans conformément à la directive 1999/44/CE du
 25 mai 1999 du Parlement européen et du Conseil sur certains aspects de la
-vente et des garanties des biens de consommation53;
+vente et des garanties des biens de consommation65;
 
 b.
 
@@ -823,12 +845,25 @@ nécessaires à son allumage.
 
 a.
 
+64
+65
+
+12
+
 les briquets qui resssemblent à des personnages de dessins animés, à des
 jouets, pistolets, montres, téléphones, instruments de musique, véhicules, à
 de la nourriture, à des animaux, au corps humain ou à des parties du corps
-humain; ou
+humain, ou
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
+1er avr. 2008 (RO 2008 1161).
+JO L 171 du 7.7.1999, p. 12
+
+O sur les objets destinés à entrer en contact avec le corps humain
 
 b.
+
+817.023.41
 
 qui jouent des notes de musique, clignotent ou comportent des parties mobiles, etc.
 
@@ -840,13 +875,7 @@ Articles de farces et attrapes
 
 Les articles de farces et attrapes et les objets analogues ne peuvent contenir de
 substances en quantités telles qu’elles puissent présenter un danger pour la santé. Est
-notamment interdit l’emploi de:54
-
-53
-54
-
-12
-
+notamment interdit l’emploi de:66
 a.
 
 parties métalliques;
@@ -863,14 +892,6 @@ poudre de racine de l’ellébore vert (Helleborus viridis) et de l’ellébore 
 d.
 
 poudre de racine du vératre blanc (Veratrum album) et du vératre noir (Veratrum nigrum);
-
-JO L 171 du 7.7.1999, p. 12
-Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5121).
-
-O sur les objets destinés à entrer en contact avec le corps humain
-
-817.023.41
 
 e.
 
@@ -895,21 +916,39 @@ Dispositions finales
 
 Art. 27
 
-Modification des annexes
+Actualisation des annexes67
 
-1 L’OSAV
+1 L’OSAV adapte les annexes selon l’évolution des connaissances scientifiques et
 
-adapte régulièrement les annexes de la présente ordonnance selon
-l’évolution des connaissances scientifiques et techniques ainsi que des législations
-des principaux partenaires commerciaux de la Suisse.
-
+techniques et des législations des principaux partenaires commerciaux de la Suisse.68
 2 Il se réfère dans la mesure du possible aux normes internationales harmonisées.
+3 Il peut édicter des dispositions transitoires.69
 
 Art. 28
 
 Dispositions transitoires
 
 En dérogation à l’art 80, al. 7, ODAlOUs:
+66
+67
+68
+69
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5121).
+Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le
+1er mai 2017 (RO 2017 1619).
+Nouvelle teneur selon le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le
+1er mai 2017 (RO 2017 1619).
+Introduit par le ch. I de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017
+(RO 2017 1619).
+
+13
+
+817.023.41
+
+Denrées alimentaires et objets usuels
+
 a.
 
 les objets contenant du nickel visés à l’art. 2, al. 3, peuvent encore être importés, fabriqués, étiquetés et remis aux consommateurs selon l’ancien droit
@@ -936,29 +975,19 @@ Art. 29
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 26 juin 1995 sur la combustibilité55 est abrogée.
+L’ordonnance du 26 juin 1995 sur la combustibilité70 est abrogée.
 Art. 30
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-55
-
-[RO 1995 3424, 2005 3389 ch. II 3]
-
-13
-
-817.023.41
-
-Denrées alimentaires et objets usuels
-
-Disposition transitoire de la modification du 15 novembre 200656
+Disposition transitoire de la modification du 15 novembre 200671
 Les objets visés aux art. 14, 14a et 14b peuvent encore être fabriqués et importés
 selon l’ancien droit jusqu’au 16 janvier 2007. Ils peuvent encore être remis aux
 consommateurs jusqu’au 31 mars 2008.
 
-Dispositions transitoires de la modification du 7 mars 200857
+Dispositions transitoires de la modification du 7 mars 200872
 1 Les vêtements d’enfants peuvent encore être fabriqués et importés selon l’ancien
 
 droit jusqu’au 31 septembre 2008. Ils peuvent encore être remis aux consommateurs
@@ -968,20 +997,36 @@ jusqu’au 31 mars 2009.
 briquets peuvent encore être remis aux consommateurs conformément à
 l’ancien droit jusqu’au 31 décembre 2008.
 
-Dispositions transitoires de la modification du 13 octobre 201058
+Dispositions transitoires de la modification du 13 octobre 201073
 1 Les objets non conformes à l’art. 2a dans la modification du 13 octobre 2010 de la
 présente ordonnance peuvent être fabriqués, importés et remis au consommateur
 selon l’ancien droit jusqu’au 31 octobre 2011 (un an après l’entrée en vigueur).
+70
+71
+72
+73
+
+14
+
+[RO 1995 3424, 2005 3389 ch. II 3]
+RO 2006 5121
+RO 2008 1161
+RO 2010 4763
+
+O sur les objets destinés à entrer en contact avec le corps humain
+
+817.023.41
+
 2 Les objets non conformes à l’art. 22, al. 1ter, dans la modification du 13 octobre
 
 2010 de la présente ordonnance peuvent être fabriqués, importés et remis au consommateur selon l’ancien droit jusqu’au 31 décembre 2011.
 
-Dispositions transitoires de la modification du 21 décembre 201159
+Dispositions transitoires de la modification du 21 décembre 201174
 Les objets non conformes à l’art. 2a dans la modification du 21 décembre 2011 de la
 présente ordonnance peuvent être fabriqués, étiquetés, importés et remis aux consommateurs selon l’ancien droit jusqu’au 31 juillet 2012.
 
 Dispositions transitoires relatives à la modification du
-25 novembre 201360
+25 novembre 201375
 1 Les objets non conformes à la modification du 25 novembre 2013 de la présente
 
 ordonnance peuvent être importés, fabriqués et étiquetés selon l’ancien droit
@@ -989,58 +1034,20 @@ jusqu’au 31 décembre 2015. Ils peuvent être remis au consommateur jusqu’à
 2 Les objets non conformes à l’art. 2b, dans la version du 25 novembre 2013 de la
 
 présente ordonnance, peuvent être importés, fabriqués, étiquetés et remis au consommateur selon l’ancien droit jusqu’au 31 décembre 2014.
-56
-57
-58
-59
-60
 
-14
+Disposition transitoire de la modification du 16 décembre 201676
+Les objets usuels au sens de la présente ordonnance qui ne sont pas conformes à la
+modification du 16 décembre 2016 de la présente ordonnance peuvent encore être
+importés, fabriqués et étiquetés selon l’ancien droit jusqu’au 30 avril 2018. Ils
+peuvent être remis au consommateur jusqu’à épuisement des stocks.
 
-RO 2006 5121
-RO 2008 1161
-RO 2010 4763
+74
+75
+76
+
 RO 2012 401
 RO 2013 5301
-
-O sur les objets destinés à entrer en contact avec le corps humain
-
-817.023.41
-Annexe 161
-(art. 2, al. 4)
-
-Normes techniques s’appliquant à des objets qui libèrent
-du nickel62
-Numéro
-
-Titre
-
-SN EN 1811:2011
-avec rectificatif AC:2012
-
-Méthode d’essai de référence relative à la libération du nickel par
-les assemblages de tiges qui sont introduites dans les parties
-percées du corps humain et les produits destinés à entrer en
-contact direct et prolongé avec la peau
-Méthode de simulation de l’usure et de la corrosion pour la
-détermination du nickel libéré par les objets revêtus
-Méthode d’essai de référence relative à la libération du nickel par
-les parties des montures de lunettes et lunettes de soleil destinées
-à entrer en contact direct et prolongé avec la peau
-
-SN EN 12472:2005 +
-A1:2009
-SN EN 16128:2011
-
-61
-
-62
-
-Introduite par le ch. II al. 2 de l’O du DFI du 7 mars 2008 (RO 2008 1161). Nouvelle
-teneur selon le ch. II al. 1 de l’O du DFI du 25 nov. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 5301).
-Les normes mentionnées peuvent être consultées ou commandées auprès de l’Association
-suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+RO 2017 1619
 
 15
 
@@ -1048,12 +1055,49 @@ suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 
 Denrées alimentaires et objets usuels
 
-Annexe 1a63
+Annexe 177
+(art. 2, al. 4)
+
+Normes techniques s’appliquant à des objets qui libèrent
+du nickel78
+Numéro
+
+Titre
+
+SN EN 1811+A1:2015
+
+Méthode d’essai de référence relative à la libération du nickel par
+les assemblages de tiges qui sont introduites dans les parties
+percées du corps humain et les produits destinés à entrer en
+contact direct et prolongé avec la peau
+Méthode de simulation de l’usure et de la corrosion pour la détermination du nickel libéré par les objets revêtus
+Méthode d’essai de référence relative à la libération du nickel par
+les parties des montures de lunettes et lunettes de soleil destinées à
+entrer en contact direct et prolongé avec la peau
+
+SN EN 12472+A1:2009
+SN EN 16128:2011
+
+77
+
+78
+
+16
+
+Introduite par le ch. II al. 2 de l’O du DFI du 7 mars 2008 (RO 2008 1161). Nouvelle
+teneur selon le ch. II de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017
+(RO 2017 1619).
+Ces normes peuvent être consultées et obtenues auprès de l’Association suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
+
+O sur les objets destinés à entrer en contact avec le corps humain
+
+817.023.41
+Annexe 1a79
 (art. 5, al. 3, let. a)
 
 Liste des amines aromatiques interdites dans les couleurs de
 tatouage et les couleurs de maquillage permanent
-No CAS64
+No CAS80
 
 Numéro d’index
 
@@ -1148,11 +1192,9 @@ o-anisidine
 6-amino-2-éthoxynaphthalène
 paraphénylènediamine
 
-63
+79
 
-64
-
-16
+80
 
 612-022-00-3
 611-006-00-3
@@ -1170,19 +1212,21 @@ paraphénylènediamine
 2003-404-7
 
 Anciennement annexe 1. Nouvelle teneur selon le ch. II de l’O du DFI du 15 nov. 2006
-(RO 2006 5121). Mise à jour selon le ch. II al. 2 de l’O du DFI du 13 oct. 2010,
-en vigueur depuis le 1er nov. 2010 (RO 2010 4763).
+(RO 2006 5121). Mise à jour selon le ch. II al. 2 de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 2010 (RO 2010 4763).
 CAS = Chemical Abstract Service of the American Chemical Society
 
-O sur les objets destinés à entrer en contact avec le corps humain
+17
 
 817.023.41
+
+Denrées alimentaires et objets usuels
+
 Annexe 2
 (art. 5, al. 3, let. b)
 
 Liste des colorants interdits dans les couleurs de tatouage et les
 couleurs de maquillage permanent
-Nom CI65
+Nom CI81
 
 N° CAS
 
@@ -1293,17 +1337,15 @@ Solvent Yellow 2
 11000
 11020
 
-65
+81
+
+18
 
 CI = Colour Index.
 
-17
+O sur les objets destinés à entrer en contact avec le corps humain
 
-817.023.41
-
-Denrées alimentaires et objets usuels
-
-Nom CI65
+Nom CI81
 
 N° CAS
 
@@ -1315,62 +1357,7 @@ Solvent Yellow 3
 
 11160
 
-18
-
 817.023.41
-
-O sur les objets destinés à entrer en contact avec le corps humain
-
-Annexe 2a66
-(art. 5, al. 3bis)
-
-Liste des métaux lourds et autres substances dont les
-concentrations dans les couleurs de tatouage et les couleurs de
-maquillage permanent ne peuvent pas être supérieures aux
-concentrations ci-dessous
-Elément ou composé
-
-Concentration maximale dans le
-produit prêt à l’emploi
-
-1 Métaux lourds
-Arsenic (As)
-Baryum (Ba)
-Plomb (Pb)
-Cadmium (Cd)
-Chrome (Cr)
-Cobalt (Co)
-Cuivre (Cu), soluble67
-Mercure (Hg)
-Sélénium
-Zinc (Zn)
-Etain (Sn)
-
-2 mg/kg
-50 mg/kg
-2 mg/kg
-0,2 mg/kg
-0,2 mg/kg
-25 mg/kg
-25 mg/kg
-0,2 mg/kg
-2 mg/kg
-50 mg/kg
-50 mg/kg
-
-2 Autres substances
-Hydrocarbures aromatiques polycycliques (HAP)
-Benzo(a)pyrène (BaP)
-
-0,5 mg/kg
-5 g/kg
-
-66
-67
-
-Introduite par le ch. II al. 2 de l’O du DFI du 25 nov. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 5301).
-Après extraction dans une solution aqueuse à un pH 5,5
 
 19
 
@@ -1378,108 +1365,88 @@ Après extraction dans une solution aqueuse à un pH 5,5
 
 Denrées alimentaires et objets usuels
 
-Annexe 368
-(art. 10, 11, al. 3, et 12, al. 1)
+Annexe 2a82
+(art. 5, al. 3bis)
 
-Normes techniques s’appliquant aux lentilles de contact
-cosmétiques afocales69
-N° de référence
+Liste des métaux lourds et autres substances dont les
+concentrations dans les couleurs de tatouage et de maquillage
+permanent ne peuvent pas être supérieures aux concentrations
+ci-dessous
+Élément ou liaison
+1 Métaux lourds
+Antimoine (Sb)
+Arsenic (As)
+Baryum (Ba)
+Plomb (Pb)
+Cadmium (Cd)
+Chrome (CrVI)
+Cobalt (Co)
+Cuivre (Cu), soluble83
+Nickel (Ni)
+Mercure (Hg)
+Sélénium (Se)
+Zinc (Zn)
+Étain (Sn)
+2 Autres substances
+Hydrocarbures aromatiques polycycliques (HAP)
+Benzo(a)pyrène (BaP)
 
-Titre
+82
 
-SN EN ISO 14534:2009
-
-Optique ophtalmique – Lentilles de contact et produits
-d’entretien des lentilles de contact – Prescriptions fondamentales
-Symboles graphiques utilisés pour l’étiquetage des dispositifs
-médicaux
-
-SN EN 980:2008
-
-68
-
-69
+83
 
 20
 
-Nouvelle teneur selon le ch. II al. 1 de l’O du DFI du 13 oct. 2010 (RO 2010 4763).
-Mise à jour selon le ch. II al. 2 de l’O du DFI du 21 déc. 2011 (RO 2012 401) et le ch. II
-al. 3 de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 5301).
-Les normes mentionnées peuvent être consultées ou commandées auprès de l’Association
-suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Concentration maximale dans le
+produit prêt à l’emploi
+
+2 mg/kg
+2 mg/kg
+50 mg/kg
+2 mg/kg
+0,2 mg/kg
+0,2 mg/kg
+25 mg/kg
+25 mg/kg
+Selon les bonnes pratiques de
+fabrication (BPF)
+0,2 mg/kg
+2 mg/kg
+50 mg/kg
+50 mg/kg
+0,5 mg/kg
+5 µg/kg
+
+Introduite par le ch. II al. 2 de l’O du DFI du 25 nov. 2013 (RO 2013 5301). Nouvelle
+teneur selon le ch. II de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017
+(RO 2017 1619).
+Après extraction dans une solution aqueuse à un pH 5,5
 
 O sur les objets destinés à entrer en contact avec le corps humain
 
 817.023.41
-Annexe 470
-(art. 15)
 
-Normes techniques s’appliquant aux objets usuels destinés aux
-nourrissons et aux enfants en bas âge71
+Annexe 384
+(art. 10, 11, al. 3, et 12, al. 1)
+
+Normes techniques s’appliquant aux lentilles de contact
+cosmétiques afocales85
 Numéro
 
 Titre
 
-SN EN 1273-1:2005
+SN EN ISO 14534:2015 Optique ophtalmique – Lentilles de contact et produits d’entretien
+des lentilles de contact – Prescriptions fondamentales
+SN EN 980:2008
+Symboles graphiques utilisés pour l’étiquetage des dispositifs
+médicaux
 
-Articles de puériculture – Trotteurs – Exigences JO C 38 du
-de sécurité et méthodes d’essai
-17.2.2009, p. 12
-JO C 38 du
-Articles de puériculture – Sucettes pour
-17.2.2009, p. 12
-nourrissons et jeunes enfants – Partie 1:
-Exigences générales de sécurité et informations
-relatives au produit
-JO C 38 du
-Articles de puériculture – Sucettes pour
-17.2.2009, p. 12
-nourrissons et jeunes enfants – Partie 2:
-Exigences mécaniques et essais
-JO C 38 du
-Articles de puériculture – Sucettes pour
-17.2.2009, p. 12
-nourrissons et jeunes enfants – Partie 3:
-Exigences chimiques et essais
-Articles de puériculture – Couffins et supports – JO C 38 du
-17.2.2009, p. 13
-Exigences de sécurité et méthodes d’essai
-Articles de puériculture – Attache-sucette –
-JO C 38 du
-Exigences de sécurité et méthodes d’essai
-17.2.2009, p. 13
-Articles de puériculture – Porte-enfants –
-JO C 38 du
-Exigences de sécurité et méthodes d’essai –
-17.2.2009, p. 13
-Partie 1: Porte-enfants dorsaux avec armature
-Articles de puériculture – Articles pour
-JO C 38 du
-l’alimentation liquide – Partie 1: Exigences
-17.2.2009, p. 14
-générales et mécaniques et essais
+84
+85
 
-SN EN 1400-1:2002
-
-SN EN 1400-2:2002
-SN EN 1400-3:2002
-SN EN 1466:2004
-SN EN 12586:1999
-avec rectificatif AC:2002
-SN EN 13209-1:2004
-SN EN 14350-1:2004
-
-70
-
-71
-
-Réf. JOUE
-
-Nouvelle teneur selon le ch. II al. 1 de l’O du DFI du 13 oct. 2010 (RO 2010 4763).
-Mise à jour selon le ch. II al. 2 de l’O du DFI du 21 déc. 2011 (RO 2012 401) et le ch. II
-al. 3 de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 5301).
-Les normes mentionnées peuvent être consultées ou commandées auprès de l’Association
-suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Nouvelle teneur selon le ch. II de l’O du DFI du 16 déc. 2016, en vigueur depuis le
+1er mai 2017 (RO 2017 1619).
+Ces normes peuvent être consultées et obtenues auprès de l’Association suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
 
 21
 
@@ -1487,56 +1454,91 @@ suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 
 Denrées alimentaires et objets usuels
 
-Annexe 572
-(art. 20, al. 1)
+Annexe 486
+(art. 15)
 
-Normes techniques pour la détermination de la résistance des
-produites textiles au feu73
+Normes techniques s’appliquant aux objets usuels destinés aux
+nourrissons et aux enfants en bas âge87
 Numéro
 
 Titre
 
-SN EN 1101:1995
-avec rectificatif
-A1:2005
-SN EN 1102:1995
+SN EN 1273-1:2005
+
+Articles de puériculture – Trotteurs – Exigences de sécurité et méthodes d’essai
+SN EN 1466:2015
+Articles de puériculture – Couffins et supports – Exigences de sécurité
+et méthodes d’essai
+SN EN 13209-1:2004 Articles de puériculture – Porte-enfants – Exigences de sécurité et
+méthodes d’essai
+Partie 1: Porte-enfants dorsaux avec armature
+SN EN 14350-1:2004 Articles de puériculture – Articles pour l’alimentation liquide
+Partie 1: Exigences générales et mécaniques et essais
+
+86
+87
+
+22
+
+Nouvelle teneur selon le ch. II de l’O du DFI du 16 déc. 2016, en vigueur depuis le
+1er mai 2017 (RO 2017 1619).
+Ces normes peuvent être consultées et obtenues auprès de l’Association suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
+
+O sur les objets destinés à entrer en contact avec le corps humain
+
+817.023.41
+Annexe 588
+(art. 18, al. 3)
+
+Normes techniques pour la détermination de la résistance des
+produits textiles au feu89
+Numéro
+
+Titre
+
+SN EN 1101/A1:2005
 
 Textiles et produits textiles – Comportement au feu – Rideaux et
 tentures – Procédure détaillée pour déterminer l’allumabilité
 d’éprouvettes disposées verticalement (petite flamme)
 Textiles et produits textiles – Comportement au feu – Rideaux et
-tentures – Procédure détaillée pour déterminer la propagation de flamme
-d’éprouvettes disposées verticalement
-Textiles – Comportement au feu – Etoffes pour vêtements – Procédure
-pour déterminer le comportement au feu des étoffes pour vêtements
+tentures – Procédure détaillée pour déterminer la propagation de
+flamme d’éprouvettes disposées verticalement
+Textiles – Comportement au feu – Étoffes pour vêtements – Procédure détaillée pour déterminer le comportement au feu des étoffes
+pour vêtements
+Textiles et produits textiles – Comportement au feu – Rideaux et
+tentures – Mesurage de la propagation de flamme d’éprouvettes
+orientées verticalement, avec une source d’allumage importante
 
+SN EN 1102:1995
 SN EN 1103:2005
+SN EN 13772:2011
 
-72
+88
+89
 
-73
+Nouvelle teneur selon le ch. II de l’O du DFI du 16 déc. 2016, en vigueur depuis le
+1er mai 2017 (RO 2017 1619).
+Ces normes peuvent être consultées et obtenues auprès de l’Association suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
 
-22
-
-Nouvelle teneur selon le ch. II de l’O du DFI du 15 nov. 2006 (RO 2006 5121). Mise à
-jour selon le ch. II al. 2 de l’O du DFI du 21 déc. 2011 (RO 2012 401) et le ch. II al. 3 de
-l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 5301).
-Les normes mentionnées peuvent être consultées ou commandées auprès de l’Association
-suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
-
-O sur les objets destinés à entrer en contact avec le corps humain
+23
 
 817.023.41
-Annexe 674
+
+Denrées alimentaires et objets usuels
+
+Annexe 690
 (art. 21, al. 1)
 
-Textiles et articles en cuir qui ne peuvent contenir aucun des
-colorants azoïques visés à l’art. 21, al. 1
-Ne peuvent contenir aucun des colorants azoïques visés à l’art. 21, al. 1, les textiles,
-les articles en cuir et les parties teintes de ceux-ci susceptibles d’entrer en contact
-direct et prolongé avec le corps humain, tels que:
+Produits textiles et articles en cuir qui ne peuvent contenir aucun
+des colorants azoïques visés à l’art. 21, al. 1
+Ne peuvent contenir aucun des colorants azoïques visés à l’art. 21, al. 1, les produits
+textiles, les articles en cuir et les parties teintes de ceux-ci susceptibles d’entrer en
+contact direct et prolongé avec le corps humain, tels que:
 
-74
+90
+
+24
 
 a.
 
@@ -1545,7 +1547,7 @@ perruques, chapeaux, couches et autres articles d’hygiène;
 
 b.
 
-chaussures, gants, bracelets de montre, sacs à main, porte-monnaie et portefeuille, porte-documents, dessus de chaises;
+chaussures, gants, bracelets de montre, sacs à main, porte-monnaies et portefeuilles, porte-documents, dessus de chaises;
 
 c.
 
@@ -1556,15 +1558,12 @@ d.
 
 fils et tissus destinés à être remis aux consommateurs.
 
-Mise à jour selon le ch. II al. 3 de l’O du DFI du 13 oct. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 4763).
+Nouvelle teneur selon le ch. II de l’O du DFI du 16 déc. 2016, en vigueur depuis le
+1er mai 2017 (RO 2017 1619).
 
-23
+O sur les objets destinés à entrer en contact avec le corps humain
 
 817.023.41
-
-Denrées alimentaires et objets usuels
-
 Annexe 7
 (art. 21, al. 1)
 
@@ -1572,13 +1571,9 @@ Liste des amines aromatiques
 Numéro
 d’ordre
 
-Numéro
-CAS
+Numéro CAS Numéro index
 
-Numéro index
-
-Numéro
-CE
+Numéro CE
 
 Substances
 
@@ -1741,43 +1736,9 @@ o-anisidine
 
 200-453-6
 
-24
-
 612-137-00-9
 
 612-099-00-3
-
-817.023.41
-
-O sur les objets destinés à entrer en contact avec le corps humain
-
-Annexe 875
-(art. 21, al. 2)
-
-Normes techniques s’appliquant à la détermination des
-amines aromatiques76
-Numéro
-
-Titre
-
-SN EN 14362-1:2012
-
-Textiles – Méthodes de détermination de certaines amines aromatiques dérivées de colorants azoïques – Partie 1: Détection de
-l’utilisation de certains colorants azoïques accessibles avec ou
-sans extraction
-Textiles – Méthodes de détermination de certaines amines aromatiques dérivées de colorants azoïques – Partie 3: Détection de
-l’utilisation de certains colorants azoïques susceptibles de libérer
-du 4-aminoazobenzène
-
-SN EN 14362-3:2012
-
-75
-76
-
-Nouvelle teneur selon le ch. II al. 1 de l’O du DFI du 25 nov. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 5301).
-Les normes mentionnées peuvent être consultées ou commandées auprès de l’Association
-suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 
 25
 
@@ -1785,77 +1746,94 @@ suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 
 Denrées alimentaires et objets usuels
 
-Annexe 8a77
-(art. 22a, al. 2)
+Annexe 891
+(art. 21, al. 2)
 
-Autres normes techniques pour les textiles78
+Normes techniques s’appliquant à la détermination des amines
+aromatiques92
 Numéro
 
 Titre
 
-Réf. JOUE
+SN EN 14362-1:2012
 
-SN EN 14682:2007
+Textiles – Méthodes de détermination de certaines amines aromatiques dérivées de colorants
+Partie 1: Détection de l’utilisation de certains colorants azoïques
+accessibles avec ou sans extraction
+SN EN 14362-3:2012
+Textiles – Méthodes de détermination de certaines amines aromatiques dérivées de colorants
+Partie 3: Détection de l’utilisation de certains colorants azoïques
+susceptibles de libérer du 4-aminoazobenzène
+SN EN ISO 17234-1:2015 Cuir – Essais chimiques pour le dosage de certains colorants
+azoïques dans les cuirs teints
+Partie 1: Dosage de certaines amines aromatiques dérivées des
+colorants azoïques
+SN EN ISO 17234-2:2011 Cuir – Essais chimiques pour le dosage de certains colorants
+azoïques dans les cuirs teints
+Partie 2: Dosage du 4-amino-azobenzène
 
-Sécurité des vêtements d’enfants – Cordons et
-cordons coulissants – Spécifications
-
-JO C 115 du
-13.4.2011, p. 5
-
-77
-
-78
+91
+92
 
 26
 
-Introduite par le ch. II al. 2 de l’O du DFI du 7 mars 2008 (RO 2008 1161). Nouvelle
-teneur selon le ch. II al. 1 de l’O du DFI du 21 déc. 2011 (RO 2012 401) et le ch. II al. 3
-de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 5301).
-Les normes mentionnées peuvent être consultées ou commandées auprès de l’Association
-suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Nouvelle teneur selon le ch. II de l’O du DFI du 16 déc. 2016, en vigueur depuis le
+1er mai 2017 (RO 2017 1619).
+Ces normes peuvent être consultées et obtenues auprès de l’Association suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
+
+817.023.41
 
 O sur les objets destinés à entrer en contact avec le corps humain
 
-817.023.41
-Annexe 979
-(art. 25, al. 6)
+Annexe 8a93
+(art. 22a, al. 2)
 
-Normes techniques s’appliquant aux briquets80
+Norme technique s’appliquant aux cordons et cordons
+coulissants sur des vêtements d’enfants94
 Numéro
 
 Titre
 
-Réf. JOUE
+SN EN 14682:2015
 
-SN EN ISO 9994:2006
+Sécurité des vêtements d’enfants – Cordons et cordons coulissants –
+Spécifications
 
-Briquets – Spécifications de sécurité
+93
 
-SN EN 13869:2002
+94
 
-Briquets – Briquets de sécurité enfants –
-Exigences de sécurité et méthodes d’essai
-
-JO C 38 du
-17.2.2009, p. 13
-JO L 198 du
-20.7.2006, p. 44
-
-79
-
-80
-
-Nouvelle teneur selon le ch. II al. 1 de l’O du DFI du 13 oct. 2010 (RO 2010 4763).
-Mise à jour selon le ch. II al. 2 de l’O du DFI du 21 déc. 2011 (RO 2012 401) et le ch. II
-al. 3 de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 5301).
-Les normes mentionnées peuvent être consultées ou commandées auprès de l’Association
-suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Introduite par le ch. II al. 2 de l’O du DFI du 7 mars 2008 (RO 2008 1161). Nouvelle
+teneur selon le ch. II de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017
+(RO 2017 1619).
+Ces normes peuvent être consultées et obtenues auprès de l’Association suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
 
 27
 
 817.023.41
 
+Denrées alimentaires et objets usuels
+
+Annexe 995
+(art. 25, al. 6)
+
+Normes techniques s’appliquant aux briquets96
+Numéro
+
+Titre
+
+SN EN ISO 9994/ A1:2008
+SN EN 13869+A1:2011
+
+Briquets – Spécifications de sécurité
+Briquets – Briquets de sécurité enfants – Exigences de sécurité
+et méthodes d’essai
+
+95
+96
+
 28
 
-Denrées alimentaires et objets usuels
+Nouvelle teneur selon le ch. II de l’O du DFI du 16 déc. 2016, en vigueur depuis le
+1er mai 2017 (RO 2017 1619).
+Ces normes peuvent être consultées et obtenues auprès de l’Association suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
