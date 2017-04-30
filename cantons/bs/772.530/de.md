@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.530"
 title: "Gebührentarif der IWB Industrielle Werke Basel betreffend Gas"
 lang: "de"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/15499/de"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/15502/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3635"
 format: "pdf"
 ---
@@ -15,13 +15,13 @@ Gas: Gebührentarif
 
 Gebührentarif der IWB Industrielle Werke Basel betreffend
 Gas 1)
-Vom 6. September 2010 (Stand 1. Oktober 2016)
+Vom 6. September 2010 (Stand 1. Mai 2017)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. b des Gesetzes über
 die Industriellen Werke Basel (IWB-Gesetz) vom 11. Februar 2009 2),
 beschliesst:
 
-§ 1.
+§ 1
 
 Kleinbezugstarif
 
@@ -30,7 +30,7 @@ zum Kochen, für Durchlauferhitzer, nicht aber für die Raumheizung
 einsetzen, gilt ein Kleinbezugstarif nach Massgabe der folgenden Absätze 2 und 3.
 2
 Der Energiepreis besteht aus einem Einheitspreis pro bezogene Kilowattstunde und einem festen Grundpreis pro Zähler. Es gilt:
-a) 3) Einheitspreis = 20,35 Rp./kWh, zuzüglich der jeweils geltenden CO2-Abgabe gemäss Bundesgesetz über die Reduktion
+a) 3) Einheitspreis = 21,15 Rp./kWh, zuzüglich der jeweils geltenden CO2-Abgabe gemäss Bundesgesetz über die Reduktion
 der CO2-Emissionen vom 23. Dezember 2011.
 b) 4) Grundpreis = CHF 44/Jahr.
 3
@@ -41,7 +41,7 @@ b)
 …
 1
 
-§ 2.
+§ 2
 
 Allgemeiner Gastarif
 
@@ -53,7 +53,7 @@ folgenden Absätze 2 und 3. Vorbehalten bleibt die Verrechnung nach
 
 Vom Regierungsrat genehmigt am 26. 10. 2010.
 SG 772.300.
-Fassung vom 24. Juni 2016, wirksam seit 1. Oktober 2016 (KB 10.09.2016)
+Fassung vom 20. März 2017, in Kraft seit 1. Mai 2017 (KB 24.05.2017)
 4)
 § 1 Abs. 2 lit. b in der Fassung des VR-Beschlusses der IWB vom 5. 12. 2014
 (wirksam seit 1. 1. 2015, publiziert am 24. 1. 2015). Ziff. II dieses Beschlusses
@@ -77,7 +77,7 @@ Energie- und Wasserversorgung
 
 Der Energiepreis besteht aus einem Einheitspreis pro bezogene Kilowattstunde und einem Grundpreis, der sich nach der Netzbelastung
 der angeschlossenen Apparate richtet. Es gilt:
-a) 7) Einheitspreis = 5,40 Rp./kWh, zuzüglich der jeweils geltenden
+a) 7) Einheitspreis = 6,40 Rp./kWh, zuzüglich der jeweils geltenden
 CO₂-Abgabe gemäss Bundesgesetz über die Reduktion der
 CO₂-Emissionen vom 23. Dezember 2011.
 b) 8) Grundpreis = CHF 11,50/kW/Jahr, im Minimum CHF
@@ -90,7 +90,7 @@ b)
 …
 2
 
-§ 2bis. 11)
+§ 2bis 11)
 
 Lieferung, Wahlrecht und Abrechnung
 
@@ -101,15 +101,22 @@ a 12)
 Die IWB liefert ab 1. Oktober 2016 standardmässig Erdgas
 mit einem Biogasanteil von 5%.
 b 13) Die Benützerinnen und Benützer haben das Recht, die Lieferung von Erdgas ohne Biogasanteil zu beantragen (Wahlrecht). Ein entsprechender Antrag kann jederzeit mit einer
-Frist von 4 Wochen für die folgende Abrechnungsperiode gestellt werden. Bis zum 31. Oktober 2016 kann die Lieferung
-von Erdgas ohne Biogasanteil mit einer Frist von 10 Arbeitstagen rückwirkend auf den 1. Oktober 2016 beantragt werden. Der Antrag hat schriftlich zu erfolgen.
+Frist von 4 Wochen für die folgende Abrechnungsperiode gestellt werden. Der Antrag hat schriftlich zu erfolgen.
 c
 Die Abrechnung erfolgt in der Regel jährlich.
 d
 Zusätzlich sind Akontozahlungen zu leisten.
 1
 
-Fassung vom 24. Juni 2016, wirksam seit 1. Oktober 2016 (KB 10.09.2016)
+§ 3
+
+Spezialverträge
+
+Bei einer speziellen Bezugsstruktur, bei Bandbezug, bei unterbrechbarer Lieferung oder bei einem speziellen Verwendungszweck kann
+der Gaspreis durch einen Spezialvertrag festgelegt werden.
+1
+
+Fassung vom 20. März 2017, in Kraft seit 1. Mai 2017 (KB 24.05.2017)
 § 2 Abs. 2 lit b in der Fassung des VR-Beschlusses der IWB vom 5. 12. 2014
 (wirksam seit 1. 1. 2015, publiziert am 24. 1. 2015). Ziff. II dieses Beschlusses
 enthält folgende Übergangsbestimmung: Dieser Tarif ist beginnend mit der
@@ -127,7 +134,7 @@ Fassung vom 24. Juni 2016, wirksam seit 1. Oktober 2016 (KB 10.09.2016)
 12)
 Fassung vom 24. Juni 2016, wirksam seit 1. Oktober 2016 (KB 10.09.2016)
 13)
-Fassung vom 24. Juni 2016, wirksam seit 1. Oktober 2016 (KB 10.09.2016)
+Fassung vom 20. März 2017, in Kraft seit 1. Mai 2017 (KB 24.05.2017)
 7)
 8)
 
@@ -135,17 +142,9 @@ Fassung vom 24. Juni 2016, wirksam seit 1. Oktober 2016 (KB 10.09.2016)
 
 Gas: Gebührentarif
 
-§ 3.
+§ 4
 
 772.530
-
-Spezialverträge
-
-Bei einer speziellen Bezugsstruktur, bei Bandbezug, bei unterbrechbarer Lieferung oder bei einem speziellen Verwendungszweck kann
-der Gaspreis durch einen Spezialvertrag festgelegt werden.
-1
-
-§ 4.
 
 Allgemeine Bestimmungen
 
