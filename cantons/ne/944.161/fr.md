@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "944.161"
 title: "Règlement concernant les substances explosibles"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/58155/fr"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/58157/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11002"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les substances explosibles
 
 Etat au
 er
-1 août 2013
+1 mai 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les substances explosibles (loi sur les explosifs), du 25
@@ -109,8 +109,9 @@ d'artifices, les indications prévues par le droit fédéral.
 Chaque autorisation est délivrée sur préavis de la police cantonale et une
 copie de chacune d'elles est communiquée immédiatement à cette dernière, à
 l'autorité communale, au bureau de la prévention en matière de police du feu
-(BPF) et au service de l'inspection et de la santé au travail (SIST). Cette
-procédure est également appliquée en cas de retrait de l'autorisation.
+(BPF) et au service de l'emploi, par son office des relations et des conditions
+de travail (ci-après: ORCT). Cette procédure est également appliquée en cas
+de retrait de l'autorisation.
 Permis
 d'acquisition
 
@@ -121,7 +122,7 @@ délégué ses compétences.
 2
 
 Une copie de chaque autorisation est communiquée à l'autorité communale,
-au BPF et SIST.
+au BPF et ORCT.
 3
 
 L'article 6 est réservé.
@@ -141,6 +142,25 @@ Dans les cas prévus par le droit fédéral, la police cantonale est compétente
 pour retirer le permis d'emploi délivré à une personne domiciliée dans le
 canton de Neuchâtel.
 
+9)
+
+Teneur selon A du 26 juin 2002 (FO 2002 N° 48) et A du 3 mai 2017 (FO 2017 N° 18) avec
+er
+effet au 1 mai 2017
+10)
+Teneur selon A du 26 juin 2002 (FO 2002 N° 48) et A du 3 mai 2017 (FO 2017 N° 18) avec
+er
+effet au 1 mai 2017
+11)
+Teneur selon A du 26 juin 2002 (FO 2002 N° 48). Dans tout le texte, la désignation du
+département a été adaptée en application de l'article 12 de l'A fixant les attributions et
+l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
+er
+31), avec effet au 1 août 2013.
+
+2
+
+944.161
 CHAPITRE 2
 Engins pyrotechniques de divertissement
 Section 1: Vente
@@ -148,23 +168,6 @@ Vente
 
 Art. 612) 1Conformément à l'article 7 et à l'annexe 1, chiffre 1, de l'ordonnance
 sur les explosifs, les engins pyrotechniques de divertissement, en particulier
-9)
-
-Teneur selon A du 26 juin 2002 (FO 2002 N° 48)
-Teneur selon A du 26 juin 2002 (FO 2002 N° 48)
-11)
-Teneur selon A du 26 juin 2002 (FO 2002 N° 48). Dans tout le texte, la désignation du
-département a été adaptée en application de l'article 12 de l'A fixant les attributions et
-l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
-er
-31), avec effet au 1 août 2013.
-12)
-Teneur selon A du 26 juin 2002 (FO 2002 N° 48)
-10)
-
-2
-
-944.161
 les pièces d'artifices (ci-après: les engins) de la catégorie I, peuvent être
 vendus librement et sans autorisation.
 2
@@ -216,6 +219,17 @@ la mainmise de tiers. Cet entrepôt doit être situé hors des surfaces de
 vente. Il ne doit pas être accessible au public et il sera placé à une distance
 minimale de 50 m au moins, d'un site présentant un danger d'incendie ou
 d'explosion, au centre d'une zone de sécurité dégagée de 10 m.
+12)
+
+Teneur selon A du 26 juin 2002 (FO 2002 N° 48)
+Teneur selon A du 26 juin 2002 (FO 2002 N° 48)
+14)
+Introduit par A du 26 juin 2002 (FO 2002 N° 48)
+13)
+
+3
+
+944.161
 2
 
 Les titulaires d'une autorisation de vente doivent tenir à disposition des
@@ -227,15 +241,6 @@ Les engins doivent, dans la mesure du possible, être conservés dans leurs
 emballages d'expédition ou d'assortiment. Les emballages et les récipients
 renfermant des engins pyrotechniques seront aménagés et marqués de
 manière que soit exclue toute mise en danger des personnes et des biens.
-13)
-14)
-
-Teneur selon A du 26 juin 2002 (FO 2002 N° 48)
-Introduit par A du 26 juin 2002 (FO 2002 N° 48)
-
-3
-
-944.161
 4
 
 Au terme de la période de vente, la marchandise restante doit être
@@ -291,6 +296,15 @@ Art. 1216) L'article 11 du présent règlement est applicable à l'utilisation
 d'engins lors de manifestions privées, organisées à d'autres occasions que la
 fête nationale du 1er août ou la nuit du 31 décembre au 1er janvier.
 
+15)
+16)
+
+4
+
+Teneur selon A du 26 juin 2002 (FO 2002 N° 48)
+Teneur selon A du 6 décembre 2000 (FO 2000 N° 95)
+
+944.161
 Fête nationale
 
 Art. 1317) Lors de la fête nationale du 1er août et durant la nuit du 31
@@ -301,17 +315,6 @@ Utilisation
 
 Art. 14 1Lors de l'utilisation d'engins autorisés, chacun est tenu de prendre
 les mesures élémentaires en vue de prévenir tout risque d'incendie ou
-15)
-
-Teneur selon A du 26 juin 2002 (FO 2002 N° 48)
-Teneur selon A du 6 décembre 2000 (FO 2000 N° 95)
-17)
-Teneur selon A du 6 décembre 2000 (FO 2000 N° 95)
-16)
-
-4
-
-944.161
 d'explosion, notamment en se conformant aux instructions accompagnant
 ceux-ci, ainsi que celles nécessaires à la sécurité des personnes et des biens.
 2
@@ -323,7 +326,7 @@ CHAPITRE 3
 Surveillance, séquestre, confiscation et destruction
 Surveillance
 
-Art. 15 1La police cantonale surveille la fabrication, l'emballage, le transport,
+Art. 1518 1La police cantonale surveille la fabrication, l'emballage, le transport,
 l'emploi, la destruction et, d'une manière générale, le commerce des matières
 explosives ou des engins pyrotechniques, y compris les pièces d'artifice.
 2
@@ -333,7 +336,7 @@ l'intermédiaire de sa commission de police du feu, surveille l'entreposage et l
 conservation de ces matières, engins et pièces; l'article 24 RALPF est réservé.
 3
 
-Le SIST veille à la protection des personnes travaillant dans des entreprises
+L’ORCT veille à la protection des personnes travaillant dans des entreprises
 qui se livrent à des opérations touchant des matières explosives ou des engins
 pyrotechniques, y compris les pièces d'artifice.
 4
@@ -369,28 +372,26 @@ prévu par le droit fédéral.
 
 Recours
 
-Art. 1918) Les décisions du SCAV sont susceptibles d'un recours au
-Département du développement territorial et de l'environnement, celles de la
-police cantonale et de l'autorité communale compétente au Département de la
-justice, de la sécurité et de la culture et celles des départements au Tribunal
-cantonal, conformément à la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 197919).
-
-Autres dispositions
-applicables
+17)
 18)
-19)
 
+Teneur selon A du 6 décembre 2000 (FO 2000 N° 95)
 er
-
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-RSN 152.130
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
 
 5
 
 944.161
-Art. 20 Le présent règlement s'applique sans préjudice des autres
+Art. 1919) Les décisions du SCAV sont susceptibles d'un recours au
+Département du développement territorial et de l'environnement, celles de la
+police cantonale et de l'autorité communale compétente au Département de la
+justice, de la sécurité et de la culture et celles des départements au Tribunal
+cantonal, conformément à la loi sur la procédure et la juridiction administratives
+(LPJA), du 27 juin 197920).
+Autres dispositions Art. 20 Le présent règlement s'applique sans préjudice des autres
+applicables
 dispositions de droit fédéral et cantonal, notamment en matière de commerce
+
 des toxiques, des armes et des munitions, de la police du feu et des
 constructions.
 Contraventions
@@ -414,15 +415,13 @@ chargés de l'application du présent règlement.
 Abrogation
 
 Art. 23 Le règlement concernant
-10 décembre 198420), est abrogé.
+10 décembre 198421), est abrogé.
 
 Entrée en vigueur
 et publication
 
 Art. 24
 1997.
-
-1
 
 les
 
@@ -432,6 +431,8 @@ explosibles,
 
 du
 
+1
+
 Le présent règlement entre en vigueur avec effet au 1er décembre
 
 2
@@ -439,8 +440,14 @@ Le présent règlement entre en vigueur avec effet au 1er décembre
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil de la législation neuchâteloise.
 
+19)
+
+er
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+RSN 152.130
+21)
+RLN X 496
 20)
 
 6
-
-RLN X 496
