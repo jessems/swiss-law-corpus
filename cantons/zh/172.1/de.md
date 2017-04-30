@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.1"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2016-01-01"
-source: "https://zh.odat.ch/cc/172.1-093.html"
+version: "2017-05-01"
+source: "https://zh.odat.ch/cc/172.1-097.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22116"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -182,9 +182,22 @@ Der Regierungsrat erteilt der zuständigen Direktion ein Verhandlungsmandat für
 
 Die Verhandlungen des Regierungsrates sind nicht öffentlich.
 
+### V. Weitere Rechte und Pflichten der Mitglieder des Regierungsrates[^9]
+
 ###### § 20 Entschädigung
 
 Die Entschädigung der Mitglieder des Regierungsrates wird durch den Kantonsrat festgesetzt.
+
+###### § 20a[^9] Offenlegung der Interessenbindungen
+
+<sup>1</sup> Die Mitglieder des Regierungsrates unterrichten die Staatskanzlei beim Amtsantritt und zu Beginn jedes Amtsjahres schriftlich über:
+
+- a. Beteiligungen an Unternehmen des privaten Rechts, die mindestens 5% des Gesellschaftskapitals oder des Stimmrechts umfassen,
+- b. Tätigkeiten in Führungs- und Aufsichtsgremien sowie in beratenden Gremien von schweizerischen und ausländischen Körperschaften, Anstalten und Stiftungen des privaten und des öffentlichen Rechts,
+- c. Vertretungen des Kantons in schweizerischen und ausländischen Körperschaften, Anstalten und Stiftungen des privaten und des öffentlichen Rechts,
+- d. Mitwirkung in Kommissionen und anderen Organen des Bundes.
+
+<sup>2</sup> Die Staatskanzlei veröffentlicht die Angaben in einem Register.
 
 ## B. Das Regierungspräsidium
 
@@ -334,7 +347,7 @@ Der Regierungsrat berichtet dem Kantonsrat jährlich über seine Geschäftsführ
 
 <sup>1</sup> Der Regierungsrat weist den Direktionen Zuständigkeitsbereiche und Aufgaben zu.
 
-<sup>2</sup> Er regelt die Grundzüge der Organisation in einer Verordnung[^9].
+<sup>2</sup> Er regelt die Grundzüge der Organisation in einer Verordnung[^10].
 
 <sup>3</sup> Er beachtet dabei insbesondere folgende Kriterien:
 
@@ -356,7 +369,7 @@ Der Regierungsrat berichtet dem Kantonsrat jährlich über seine Geschäftsführ
 
 <sup>1</sup> Die Direktionsvorsteherin oder der Direktionsvorsteher bestimmt den Aufbau der Verwaltungseinheiten und legt die Geschäftsabläufe fest. Vorbehalten bleiben besondere Bestimmungen für einzelne Verwaltungseinheiten und durch die Gesetzgebung besonders geregelte Zuständigkeiten.
 
-<sup>2</sup> Im Rahmen der Verordnung[^9] nach § 38 verfügt die Direktionsvorsteherin oder der Direktionsvorsteher im Einzelfall über uneingeschränkte Weisungs-, Überwachungs- und Selbsteintrittsrechte. Das entsprechende Recht hat die Chefin oder der Chef einer Verwaltungseinheit.
+<sup>2</sup> Im Rahmen der Verordnung[^10] nach § 38 verfügt die Direktionsvorsteherin oder der Direktionsvorsteher im Einzelfall über uneingeschränkte Weisungs-, Überwachungs- und Selbsteintrittsrechte. Das entsprechende Recht hat die Chefin oder der Chef einer Verwaltungseinheit.
 
 ###### § 41 Generalsekretariat
 
@@ -402,7 +415,7 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher kann im eigenen Zuständi
 
 <sup>1</sup> Die Bezirksverwaltung steht unter der Leitung des Regierungsrates.
 
-<sup>2</sup> Die Vorschriften dieses Gesetzes gelten sinngemäss für die Bezirksverwaltung, sofern das Gesetz über die Bezirksverwaltung[^10] keine abweichenden Bestimmungen enthält.
+<sup>2</sup> Die Vorschriften dieses Gesetzes gelten sinngemäss für die Bezirksverwaltung, sofern das Gesetz über die Bezirksverwaltung[^11] keine abweichenden Bestimmungen enthält.
 
 # Dritter Teil: Übergangs- und Schlussbestimmungen
 
@@ -424,10 +437,10 @@ Mit Inkrafttreten dieses Gesetzes wird das Gesetz betreffend die Organisation un
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Das Kantonsratsgesetz vom 5. April 1981[^5]: . . .[^11]
-- b. Das Planungs- und Baugesetz vom 7. September 1975[^12]: . . .[^11]
+- a. Das Kantonsratsgesetz vom 5. April 1981[^5]: . . .[^12]
+- b. Das Planungs- und Baugesetz vom 7. September 1975[^13]: . . .[^12]
 
-## Übergangsbestimmung zur Änderung vom 2. November 2015[^13]
+## Übergangsbestimmung zur Änderung vom 2. November 2015[^14]
 
 (OS 71, 153)
 
@@ -445,8 +458,10 @@ bis zum 1. Juli 2016 zur Genehmigung vor.
 [^6]: Eingefügt durch G über den verstärkten Einbezug des Kantonsrates im Bereich der interkantonalen und internationalen Zusammenarbeit vom 10. September 2012 (OS 68, 103; ABl 2011, 1270). In Kraft seit 1. April 2013.
 [^7]: Eingefügt durch G über die politischen Rechte vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
 [^8]: LS 175.2.
-[^9]: LS 172.11.
-[^10]: LS 173.1. Heute: Bezirksverwaltungsgesetz (BezVG).
-[^11]: Text siehe OS 60, 334.
-[^12]: LS 700.1.
-[^13]: Eingefügt durch G vom 2. November 2015 (OS 71, 153). In Kraft seit 1. Januar 2016.
+[^9]: Eingefügt durch G vom 24. Oktober 2016 (OS 72, 148; ABl 2015-08-28). In Kraft seit 1. Mai 2017.
+[^10]: LS 172.11.
+[^11]: LS 173.1. Heute: Bezirksverwaltungsgesetz (BezVG).
+[^12]: Text siehe OS 60, 334.
+[^13]: LS 700.1.
+[^14]: Eingefügt durch G vom 2. November 2015 (OS 71, 153; ABl 2015-03-27). In Kraft seit 1. Januar 2016.
+[^15]: LS 131.1.
