@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "901.1"
 title: "Loi sur le développement de l'économie cantonale"
 lang: "fr"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/50208/fr"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/50210/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9487"
 format: "pdf"
 ---
@@ -24,14 +24,15 @@ arrête :
 SECTION 1 : Dispositions générales1)
 Principes et buts
 
-1 L'Etat du Jura encourage le développement
-Article premier
-économique du Canton; il tient compte des besoins des régions et veille
-à la diversification des activités.
+Article premier 1 L'Etat encourage le développement économique du
+Canton, en particulier à travers le soutien et la promotion de l'innovation;
+il tient compte des besoins des régions et veille à la diversification.12)
 2 Il tient compte de la politique de la Confédération en la matière. 2)
-3 Il coordonne et soutient l'activité d'organismes cantonaux et régionaux
+3 Il soutient l'activité d'organismes cantonaux et régionaux ou à vocation
 
-et, au besoin, requiert leur concours.2)
+internationale. Il encourage en particulier les institutions de recherche et
+de développement ainsi que les organismes liés à l'innovation et au
+transfert de technologies.2)12)
 Programme de
 développement3)
 
@@ -213,7 +214,7 @@ cantonale.3)
 1bis
 
 La commission préavise les projets qui lui sont soumis par le
-Gouvernement ou le Département de l'Economie publique. 2)
+Gouvernement ou le Département de l'économie et de la santé14).2)
 
 4
 
@@ -221,7 +222,7 @@ Gouvernement ou le Département de l'Economie publique. 2)
 
 1ter La commission peut, de sa propre initiative, faire des propositions au
 
-Département de l'Economie publique.2)
+Département de l'économie et de la santé14).2)
 2
 
 Le Gouvernement édicte le règlement, nomme le président et les
@@ -229,11 +230,11 @@ membres de la commission.
 b) Services de
 l'administration3)
 
-Art. 11 S'agissant de développement économique, le Gouvernement
+Art. 113) S'agissant de développement économique, le Gouvernement
 arrête, par voie d'ordonnance, le cahier des tâches du Service de
-l'économie et de l'habitat, du délégué au développement économique, du
-Service des arts et métiers et du travail, du Service de la formation
-professionnelle, ou de toute autre unité administrative.3)
+l'économie et de l'emploi13), du délégué au développement économique,
+du Service de la formation des niveaux secondaire ll et tertiaire 15), ou de
+toute autre unité administrative.
 SECTION 4 : Coordination et collaboration1)
 
 Coordination et
@@ -244,10 +245,10 @@ relatives à la présente loi, les autorités veilleront à assurer la
 collaboration entre les services cantonaux intéressés, ainsi qu'avec les
 communes, syndicats de communes et régions, les autres cantons et la
 Confédération.
-2 Le Gouvernement et le Département de l'Economie publique consultent
+2 Le Gouvernement et le Département de l'économie et de la santé 14)
 
-tous les milieux intéressés au développement de l'économie et
-coordonnent les activités d'organismes régionaux.3)
+consultent tous les milieux intéressés au développement de l'économie
+et coordonnent les activités d'organismes régionaux.3)
 3 …6)
 
 SECTION 5 : Paix du travail1)
@@ -306,9 +307,9 @@ Le secrétaire général : Joseph Boinay
 4)
 5)
 
-Titre introduit par le ch. I de la loi du 14 décembre 1984, en vigueur depuis le 1 er
+Titre introduit par le ch. I de la loi du 14 décembre 1984, en vigueur depuis le 1er
 mars 1985
-Introduit par le ch. I de la loi du 14 décembre 1984, en vigueur depuis le 1er mars
+Introduit par le ch. I de la loi du 14 décembre 1984, en vigueur depuis le 1 er mars
 1985
 Nouvelle teneur selon le ch. I de la loi du 14 décembre 1984, en vigueur depuis le 1 er
 mars 1985
@@ -326,14 +327,23 @@ janvier 1984 (RSJU 837.0)
 Abrogé par le ch. I de la loi du 14 décembre 1984, en vigueur depuis le 1 er mars
 1985
 7) 1er janvier 1979
-8) Nouvelle teneur selon le ch. I de la loi du 17 décembre 2004, en vigueur depuis le 1 er
-mars 2005
-9) Nouvelle teneur selon le ch. l de la loi du 31 août 2005, en vigueur depuis le 1 er
-janvier 2006
+8) Nouvelle teneur selon le ch. I de la loi du 17 décembre 2004, en vigueur depuis le
+1er mars 2005
+9) Nouvelle teneur selon le ch. l de la loi du 31 août 2005, en vigueur depuis le
+1er janvier 2006
 10) Nouvelle teneur selon le ch. l de la loi du 18 décembre 2013, en vigueur depuis le
 1er avril 2014
 11) Introduit par le ch. l de la loi du 18 décembre 2013, en vigueur depuis le 1 er avril
 2014
+12) Nouvelle teneur selon le ch. I de la loi du 1 er février 2017, en vigueur depuis le
+1er mai 2017
+13) Nouvelle dénomination selon le ch. II du décret d'organisation du Gouvernement et
+de l'administration cantonale du 3 décembre 2014, en vigueur depuis le 1 er juin 2015
+14) Nouvelle dénomination selon l'article 15 du décret d'organisation du Gouvernement
+et de l'administration cantonale du 27 avril 2016, en vigueur depuis le 1 er août 2016
+15) Nouvelle dénomination selon l'article 71 du décret d'organisation du Gouvernement
+et de l'administration cantonale du 25 octobre 1990, en vigueur depuis le
+1er septembre 2006
 
 7
 
