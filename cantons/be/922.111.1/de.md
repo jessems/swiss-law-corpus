@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.111.1"
 title: "Direktionsverordnung über die Jagd"
 lang: "de"
-version: "2009-12-01"
-source: "https://www.lexfind.ch/tolv/100409/de"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/100414/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19590"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Direktionsverordnung
 über die Jagd (JaDV)
-vom 27.03.2003 (Stand 01.12.2009)
+vom 27.03.2003 (Stand 01.05.2017)
 
 Die Volkswirtschaftsdirektion des Kantons Bern,
 gestützt auf Artikel 36 der Jagdverordnung vom 26. Februar 2003 (JaV) 1),
@@ -220,21 +220,20 @@ werden.
 Für die Jagd auf Haarraubwild und Wildschweine dürfen in den Monaten Dezember und Januar in einer Jagdgruppe insgesamt nicht mehr als zwei Jagdhunde gleichzeitig eingesetzt werden. *
 3
 
-a
-b
-
 Der Einsatz von Jagdhunden ist verboten für die Jagd
+
+a
+b*
 
 mit Patent A (Gämse) und C (Hirsch),
 mit dem Basispatent und dem Patent D (Wildschwein) in der Zeit vom 2.
-August bis zum 30. September, soweit es sich nicht um einen gebrauchstüchtigen, jagdlich abgeführten Apporteur handelt, gleichgültig welcher
-Jagdhunderasse,
-c
-auf Schwimmvögel mit Patent E, soweit es sich nicht um einen gebrauchstüchtigen, jagdlich abgeführten Apporteur handelt, gleichgültig
-welcher Jagdhunderasse,
+August bis zum 30. September, soweit es sich nicht um einen geprüften
+Apporteur zum Bringen des erlegten Wildes nach dem Schuss handelt,
+gleichgültig welcher Jagdhunderasse,
+c * auf Schwimmvögel mit dem Patent E, soweit es sich nicht um einen geprüften Apporteur handelt, gleichgültig welcher Jagdhunderasse,
 d * am Dienstag, Donnerstag und Freitag in den Monaten Dezember und Januar, ausgenommen die Jagd mit dem Patent E,
-e * im Februar, mit Ausnahme des Einsatzes von Apporteuren mit dem Patent
-E oder ausserhalb des Waldes mit dem Basispatent.
+e * im Februar, mit Ausnahme des Einsatzes von geprüften Apporteuren zum
+Bringen des erlegten Wildes nach dem Schuss.
 4
 Das Mitführen von Jagdhunden und der Einsatz eines auf Schweiss geprüften
 Hundes ist während der ganzen Jagdzeit sowie bei allen Jagdarten gestattet.
@@ -266,7 +265,7 @@ a
 b
 c
 d
-e
+e*
 f
 g
 
@@ -274,7 +273,7 @@ ein- oder mehrläufige Kugelgewehre,
 Repetierkugelgewehre,
 kombinierte Waffen mit je einem oder zwei Kugel- und Schrotläufen,
 ein- oder mehrläufige Schrotflinten,
-zweischüssige, repetierbare und selbstladende Schrotflinten,
+höchstens zweischüssige, repetierbare und selbstladende Schrotflinten,
 Faustfeuerwaffen, Einsteckläufe und Fangschussgeber für den Fangschuss auf kurze Distanz,
 Einsteckläufe, welche die Anforderungen nach den Artikeln 11 und 12 erfüllen (Kugelpatrone, Schrotpatrone).
 
@@ -352,25 +351,32 @@ Art. 14
 Jagdgruppen, Gäste und Dritte
 1
 Die Jagd darf wie folgt in Gruppen ausgeübt werden:
-a
+a*
 
 Vom 1. September bis Ende November: höchstens fünf Jagdberechtigte;
-zusätzlich dürfen sich zwei Personen aktiv an der Jagd beteiligen, die entweder eine Gästekarte besitzen oder sich in der jagdlichen Ausbildung befinden (maximal sieben Personen).
-b
-Vom 1. Dezember bis Ende Februar: Unbeschränkte Anzahl Jagdberechtigte; zusätzlich dürfen sich auf je fünf Jagdberechtigte zwei Personen aktiv an der Jagd beteiligen, die entweder eine Gästekarte besitzen oder
-sich in der jagdlichen Ausbildung befinden, und eine weitere Person darf
-als Treiberin oder Treiber eingesetzt werden.
+zusätzlich dürfen sich höchstens zwei Personen aktiv an der Jagd beteiligen,
+1. * die eine Gästekarte besitzen,
+2. * welche die persönlichen Voraussetzungen zum Erhalt einer Jagdbewilligung erfüllen und über kein gültiges Basispatent verfügen, oder
+3. * die sich in der jagdlichen Ausbildung befinden.
+b * Vom 1. Dezember bis Ende Februar: Unbeschränkte Anzahl Jagdberechtigte; zusätzlich dürfen sich auf je fünf Jagdberechtigte höchstens zwei
+Personen aktiv an der Jagd beteiligen, die entweder eine Gästekarte
+besitzen oder sich in der jagdlichen Ausbildung befinden, und eine weitere
+Person darf als Treiberin oder Treiber eingesetzt werden.
 2
 Innerhalb einer Gruppe ist der Abschuss von Rehen zu Lasten eines anderen
 Gruppenmitgliedes gestattet.
-3
-
-Zur Erfüllung besonderer Aufgaben kann das Jagdinspektorat Ausnahmen bewilligen.
 
 7
 
 922.111.1
 
+3
+
+Zur Erfüllung besonderer Aufgaben, insbesondere für Massnahmen zur Begrenzung von Wildschäden, kann das Jagdinspektorat Ausnahmen bewilligen. *
+4
+
+Nimmt eine Person als Hundeführerin oder als Hundeführer im Rahmen der
+offiziellen Nachsucheorganisation an einer Nachsuche teil, so bleibt der Abschuss von Rehen zu ihren Lasten innerhalb der Gruppe gestattet. *
 Art. 15
 Gesellschaftsjagden
 1
@@ -398,16 +404,24 @@ Beim Nachtansitz auf Haarraubwild können diese Massnahmen auch erst mit
 dem Jagdabbruch getroffen werden.
 3
 
-Stellt die jagdberechtigte Person aufgrund der Pirschzeichen fest, dass beschossenes Schalenwild verletzt ist, muss die Nachsuche mit einem auf
-Schweiss geprüften Hund ausgeführt werden.
+Auf beschossenes Schalenwild muss die Nachsuche mit einem auf Schweiss
+geprüften Hund durchgeführt werden. Bei klaren Fehlschüssen kann die Wildhüterin oder der Wildhüter die Jägerin oder den Jäger von dieser Pflicht entbinden. *
+3a
+
+Auf beschossene Wasservögel muss die Nachsuche mit einem geprüften Apporteur durchgeführt werden. *
 4
 
-Die Wildhüterin oder der Wildhüter ist am Tag der Schussabgabe über erfolglos durchgeführte Nachsuchen auf Schalenwild sowie über alle Fehlschüsse
-auf Schalenwild zu benachrichtigen. *
+Erfolglose Nachsuchen auf Säugetiere und Wasservögel sind der Wildhüterin
+oder dem Wildhüter am Tag der Schussabgabe zu melden. *
 5
 
 Wird das ordnungsgemäss nachgesuchte und gemeldete Schalenwild später
 verendet aufgefunden, wird auf den Einzug der Wildmarke verzichtet.
+
+922.111.1
+
+8
+
 Art. 17
 Abschusskontrolle, Markierung
 1
@@ -419,14 +433,14 @@ die Richtigkeit der Eintragung mit Unterschrift zu bestätigen.
 Erlegte Rehe und Gämsen müssen noch am Abschussort vorschriftsgemäss
 mit einer gültigen Wildmarke versehen werden. Mit dem Anbringen der Wildmarke müssen Abschusstag und -monat durch Abtrennen der entsprechend
 beschrifteten Laschen angegeben werden.
-
-922.111.1
-
-8
-
 3
 
 Das persönliche, mit allen erforderlichen Eintragungen versehene und unterzeichnete Abschusskontrollheft ist spätestens bis zum 10. März an das Jagdinspektorat einzusenden. *
+
+9
+
+922.111.1
+
 Art. 18
 Vorweisungspflicht
 1
@@ -444,8 +458,9 @@ Infolge Absturzes zerschlagene, nicht mehr verwertbare, kranke, verletzte,
 von Jagdhunden zerrissene oder widerrechtlich erlegte Tiere müssen in die Abschusskontrolle der jagdberechtigten Person eingetragen und mit der Wildmarke versehen werden.
 2
 
-Beim Abschuss von kranken Tieren kann die Wildhüterin oder der Wildhüter
-die Wildmarke ersetzen und den Eintrag in der Abschusskontrolle korrigieren.
+Beim Abschuss von kranken oder besonders schwachen Tieren kann die
+Wildhüterin oder der Wildhüter die Wildmarke ersetzen und den Eintrag in der
+Abschusskontrolle korrigieren. *
 
 4 Abschussgebühren für Hegeabschüsse
 Art. 20
@@ -476,12 +491,14 @@ a
 b
 c
 d
+
 1)
 
 Grundgebühr Spezialbewilligung
 Abschussgebühr für Gämsbock
 Abschussgebühr für Gämsgeiss
 Abschussgebühr für Gämsjährling
+
 BSG 922.111
 
 CHF 50
@@ -489,9 +506,9 @@ CHF 200
 CHF 150
 CHF 100
 
-9
-
 922.111.1
+
+10
 
 5 Gebiete mit Jagdverboten
 Art. 21
@@ -544,9 +561,9 @@ a
 LK 1:25 000, Blatt: 1167 Worb
 BSG 922.111
 
-922.111.1
+11
 
-10
+922.111.1
 
 b
 
@@ -566,9 +583,9 @@ Bern, 27. März 2003
 Die Volkswirtschaftsdirektorin:
 Zölch-Balmer
 
-11
-
 922.111.1
+
+12
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -583,6 +600,12 @@ Beschluss
 17.09.2009
 17.09.2009
 17.09.2009
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
 
 Inkrafttreten
 01.06.2003
@@ -596,6 +619,36 @@ Inkrafttreten
 01.12.2009
 01.12.2009
 01.12.2009
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+
+29.06.2016
+
+01.05.2017
+
+29.06.2016
+
+01.05.2017
+
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
 
 Element
 Erlass
@@ -609,6 +662,24 @@ Art. 7 Abs. 3, d
 Art. 7 Abs. 3, e
 Titel T1
 Art. T1-1
+Art. 7 Abs. 3, b
+Art. 7 Abs. 3, c
+Art. 7 Abs. 3, e
+Art. 10 Abs. 1, e
+Art. 14 Abs. 1, a
+Art. 14 Abs. 1, a,
+1.
+Art. 14 Abs. 1, a,
+2.
+Art. 14 Abs. 1, a,
+3.
+Art. 14 Abs. 1, b
+Art. 14 Abs. 3
+Art. 14 Abs. 4
+Art. 16 Abs. 3
+Art. 16 Abs. 3a
+Art. 16 Abs. 4
+Art. 19 Abs. 2
 
 Änderung
 Erstfassung
@@ -621,6 +692,12 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 
 BAG-Fundstelle
@@ -635,22 +712,70 @@ BAG-Fundstelle
 09-109
 09-109
 09-109
+16-050
+16-050
+16-050
+16-050
+16-050
+16-050
+
+eingefügt
+
+16-050
+
+eingefügt
+
+16-050
+
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+
+16-050
+16-050
+16-050
+16-050
+16-050
+16-050
+16-050
+
+13
 
 922.111.1
-
-12
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
 Art. 7 Abs. 1
 Art. 7 Abs. 2
+Art. 7 Abs. 3, b
+Art. 7 Abs. 3, c
 Art. 7 Abs. 3, d
 Art. 7 Abs. 3, d
 Art. 7 Abs. 3, e
 Art. 7 Abs. 3, e
+Art. 7 Abs. 3, e
+Art. 10 Abs. 1, e
+Art. 14 Abs. 1, a
+Art. 14 Abs. 1, a,
+1.
+Art. 14 Abs. 1, a,
+2.
+Art. 14 Abs. 1, a,
+3.
+Art. 14 Abs. 1, b
+Art. 14 Abs. 3
+Art. 14 Abs. 4
+Art. 16 Abs. 3
+Art. 16 Abs. 3a
+Art. 16 Abs. 4
 Art. 16 Abs. 4
 Art. 17 Abs. 3
+Art. 19 Abs. 2
 Titel T1
 Art. T1-1
 
@@ -658,27 +783,31 @@ Beschluss
 27.03.2003
 17.09.2009
 17.09.2009
+29.06.2016
+29.06.2016
 09.04.2008
 17.09.2009
 09.04.2008
 17.09.2009
-09.04.2008
-09.04.2008
-17.09.2009
-17.09.2009
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
 
 Inkrafttreten
 01.06.2003
 01.12.2009
 01.12.2009
+01.05.2017
+01.05.2017
 01.06.2008
 01.12.2009
 01.06.2008
 01.12.2009
-01.06.2008
-01.06.2008
-01.12.2009
-01.12.2009
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
 
 Änderung
 Erstfassung
@@ -686,22 +815,90 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
 geändert
-eingefügt
+geändert
 eingefügt
 
 BAG-Fundstelle
 03-36
 09-109
 09-109
+16-050
+16-050
 08-44
 09-109
 08-44
 09-109
+16-050
+16-050
+16-050
+16-050
+
+29.06.2016
+
+01.05.2017
+
+eingefügt
+
+16-050
+
+29.06.2016
+
+01.05.2017
+
+eingefügt
+
+16-050
+
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+09.04.2008
+29.06.2016
+09.04.2008
+29.06.2016
+17.09.2009
+17.09.2009
+
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.06.2008
+01.05.2017
+01.06.2008
+01.05.2017
+01.12.2009
+01.12.2009
+
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+
+16-050
+16-050
+16-050
+16-050
+16-050
 08-44
+16-050
 08-44
+16-050
 09-109
 09-109
