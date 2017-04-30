@@ -4,8 +4,8 @@ sr: "142.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/2"
 title: "Verordnung vom 18. Dezember 2013 über das zentrale Visa-Informationssystem und das nationale Visumsystem (Visa-Informationssystem-Verordnung, VISV)"
 lang: "en"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20160101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2014-2-20160101-en-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20170501/en/pdf-a/fedlex-data-admin-ch-eli-cc-2014-2-20170501-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,8 +16,8 @@ provided for information purposes only and has no legal force.
 Ordinance
 on the Central Visa Information System and
 the National Visa System
-(Visa Information System-Ordinance, VISO)
-of 18 December 2013 (Status as of 1 January 2016)
+(Visa Information System Ordinance, VISO)
+of 18 December 2013 (Status as of 1 May 2017)
 
 The Swiss Federal Council,
 on the basis of Article 109e of the Foreign Nationals Act of 16 December 20051
@@ -63,16 +63,7 @@ g.
 
 data security, advice on data protection and the supervision of data processing.
 
-AS 2014 3
-1
-SR 142.20
-
-1
-
-142.512
 Art. 2
-
-Migration
 
 Definitions
 
@@ -82,6 +73,16 @@ a.
 VIS Mail means a communication system that enables data transmission via
 the C-VIS infrastructure between states in which Regulation (EC)
 No 767/20082 (EU VIS Regulation) applies;
+
+AS 2014 3
+1
+SR 142.20
+
+1
+
+142.512
+
+Migration
 
 b.
 
@@ -137,12 +138,19 @@ Content and structure
 1 ORBIS contains the data specified in Annex 2 relating to each admissible visa
 
 application.
+2 The data recorded in ORBIS in application of the EU VIS Regulation5 is transmit-
+
+ted automatically to the C-VIS.
+3 All modifications and deletions of data recorded in ORBIS in application of the EU
+
+VIS Regulation are transmitted automatically via ORBIS to the C-VIS.
 
 2
 
 3
 
 4
+5
 
 2
 
@@ -153,15 +161,11 @@ The name of this administrative unit was amended by Art. 16 para. 3 of the Publi
 Ordinance of 17 Nov. 2004 (AS 2004 4937), in force since 1 Jan. 2015. This amendment
 has been made throughout the text.
 See footnote to Art. 2 let. a.
+See footnote to Art. 2 let. a.
 
 Visa Information System-Ordinance
 
 142.512
-
-2 The data recorded in ORBIS in application of the EU VIS Regulation5 is transmitted automatically to the C-VIS.
-3 All modifications and deletions of data recorded in ORBIS in application of the EU
-
-VIS Regulation are transmitted automatically via ORBIS to the C-VIS.
 
 Section 2
 
@@ -190,19 +194,21 @@ external service provider that has been assigned tasks in connection with the vi
 procedure.
 2 The external service provider shall record the personal data in compliance with the
 
-provisions of Annex X of Regulation (EC) No. 810/20098 (EU Visa Code) on its
-own data carrier; it shall pass this on to the visa authority.
+provisions of Annex X of Regulation (EC) No. 810/20098 (Visa Code) and shall
+pass this on to the visa authority.9
 Art. 6
 
-Recording data in ORBIS by the visa authority9
+Recording data in ORBIS by the visa authority10
 
-1 If a visa application is admissible under Article 19 of the EU Visa Code10, the visa
-
+1 If a visa application is admissible under Article 19 of the Visa Code11 12, the visa
 authorities shall record the data specified in Annex 2 in in ORBIS accordance with
-Articles 8–14 of the EU VIS Regulation11; the data in Category I must be recorded
+Articles 8–14 of the EU VIS Regulation13; the data in Category I must be recorded
 first and thereafter, depending on the course of the procedure, the data in Categories
-II–VI.12
-5
+II–VI.14
+2 If the application relates to a Schengen visa in Category A or C under Article 11a
+
+letters a–d of the Ordinance of 22 October 200815 on Entry and Granting of Visas,
+
 6
 7
 8
@@ -211,8 +217,10 @@ II–VI.12
 10
 11
 12
+13
+14
+15
 
-See footnote to Art. 2 let. a.
 Inserted by No II of the Ordinance of 2 Sept. 2015, in force since 1 Oct. 2015
 (AS 2015 3047).
 Inserted by No II of the Ordinance of 2 Sept. 2015, in force since 1 Oct. 2015
@@ -221,12 +229,17 @@ Regulation (EC) No 810/2009 of the European Parliament and of the Council of
 13 July 2009 establishing a Community Code on Visas (Visa Code), OJ. L 243 of
 15.9.2009, p. 1; last amended by Regulation (EC) No 610/2013, OJ. L 182 of 29.6.2013,
 p. 1.
+Amended by No I of the Ordinance of 5 April 2017, in force since 1 May 2017
+(AS 2017 2551).
 Amended by No II of the Ordinance of 2 Sept. 2015, in force since 1 Oct. 2015
 (AS 2015 3047).
 See footnote to Art. 5b para. 2.
+Term in accordance with No I of the Ordinance of 5 April 2017, in force since
+1 May 2017 (AS 2017 2551). This amendment has been made throughout the text.
 See footnote to Art. 2 let. a.
 Amended by No II of the Ordinance of 2 Sept. 2015, in force since 1 Oct. 2015
 (AS 2015 3047).
+SR 142.204
 
 3
 
@@ -234,9 +247,6 @@ Amended by No II of the Ordinance of 2 Sept. 2015, in force since 1 Oct. 2015
 
 Migration
 
-2 If the application relates to a Schengen visa in Category A or C under Article 11a
-
-letters a–d of the Ordinance of 22 October 200813 on Entry and Granting of Visas,
 the data in Categories I–VI is transmitted to the C-VIS in accordance with Article 5
 paragraph 2.
 3 The visa authorities shall also record the data in Category VII listed in Annex 2.
@@ -271,7 +281,7 @@ Links between application data files
 1 The visa authorities may establish or delete links between application data files
 
 where the applicant belongs to a group of travellers or to a family travelling together
-under Article 8 paragraph 4 of the EU VIS Regulation14.
+under Article 8 paragraph 4 of the EU VIS Regulation16.
 2 The Swiss authority recording the data of an application data file may link it with
 
 other data records relating to the same applicant in accordance with Article 8 paragraph 3 the EU VIS Regulation or the delete the corresponding links.
@@ -287,31 +297,27 @@ Art. 10
 the tasks assigned to them:
 a.
 
-13
-14
+16
 
 4
 
 at the SEM:
+1. the Residence Authorisation Section and the Entry Section: to fulfil
+their tasks in relation to visas, travel documents and identification,
+2. the Asylum Division: to verify the applications for asylum,
 
-SR 142.204
 See footnote to Art. 2 let. a.
 
 Visa Information System-Ordinance
 
-1.
-2.
 3.
 4.
 5.
 
-15
+17
 
 142.512
 
-the Residence Authorisation Section and the Entry Section: to fulfil
-their tasks in relation to visas, travel documents and identification,
-the Asylum Division: to verify the applications for asylum,
 the Registrar's Office: for archiving,
 the Information Technology Section and the Statistics Service: to compile visa statistics,
 the Employment Market Admission Section: to verify applications under the legislation on foreign nationals;
@@ -344,7 +350,7 @@ to safeguard Switzerland's internal and external security in accordance
 with Articles 67 paragraph 4 and 68 paragraph 3 FNA,
 2. the authorities responsible for the computerised police search system
 (RIPOL): for identification of persons in connection with the supervision of the recording of RIPOL data under the RIPOL Ordinance of 15
-October 200815,
+October 200817,
 3. the authorities responsible for international correspondence, and the operations centre: in order to identify persons in connection with the exchange of police intelligence at inter-cantonal and international levels
 and to verify measures banning entry to safeguard Switzerland's internal and external security,
 4. the responsible authorities of the Federal Criminal Police:
@@ -354,25 +360,21 @@ police duties and in connection with the exchange of police intelligence at inte
 – to assess the suitability of a person for a witness protection programme and to carry out risk analyses,
 5. the service for identity documents and tracing missing persons: to trace
 the whereabouts of such persons,
-
+6. the authority responsible for operating the automated fingerprint identification system (AFIS): in order to identify persons under Article 102
+paragraph 1 FNA,
+7. the responsible service at the Money Laundering Reporting Office: in
+order to identify persons and to determine their residency status in connection with the statutory duties of the Reporting Office to combat
 SR 361.0
 
 5
 
 142.512
-6.
-7.
 
 Migration
 
-the authority responsible for operating the automated fingerprint identification system (AFIS): in order to identify persons under Article 102
-paragraph 1 FNA,
-the responsible service at the Money Laundering Reporting Office: in
-order to identify persons and to determine their residency status in connection with the statutory duties of the Reporting Office to combat
 money laundering and its predicate offences, organised crime and the
 financing of terrorism under Article 23 of the Anti-Money Laundering
-Act of 10 October 199716;
-
+Act of 10 October 199718;
 g.
 
 the cantonal and communal migration authorities and the cantonal police authorities: to fulfil their duties in the field of immigration;
@@ -389,16 +391,16 @@ i.
 
 at the Federal Office of Justice:
 1. the International Mutual Assistance Unit: to fulfil its duties in connection with international mutual assistance proceedings under the Mutual
-Assistance Act of 20 March 198117,
+Assistance Act of 20 March 198119,
 2. the Private Law Unit: to fulfil its duties in connection with proceedings
-under the Federal Act of 21 December 200718 on International Child
+under the Federal Act of 21 December 200720 on International Child
 Abduction and the Hague Conventions on the Protection of Children
 and Adults;
 
 j.
 
 the Federal Intelligence Service: to verify measures banning entry to safeguard Switzerland's internal and external security under the Federal Act of
-21 March 199719 on Measures to Safeguard Internal Security;
+21 March 199721 on Measures to Safeguard Internal Security;
 
 k.
 
@@ -417,10 +419,16 @@ assistance proceedings;
 
 m. the Federal Customs Administration: to fulfil their tasks in levying Value
 Added Tax on the import of goods (import tax);
-16
-17
+n.
+
+the Customs Investigation Office: in order to identify persons.
+
+2 The access rights are regulated in Annex 2.
+
 18
 19
+20
+21
 
 6
 
@@ -431,16 +439,10 @@ SR 120
 
 Visa Information System-Ordinance
 
-n.
-
-142.512
-
-the Customs Investigation Office: in order to identify persons.
-
-2 The access rights are regulated in Annex 2.
-
 Chapter 3
 Section 1
+
+142.512
 
 Central Visa Information System
 Online Consultation of the C-VIS
@@ -450,9 +452,6 @@ Art. 11
 1 The following authorities may consult C-VIS data online in order to fulfil the
 
 duties assigned to them:
-
-20
-
 a.
 
 at the SEM:
@@ -463,7 +462,7 @@ Dublin state responsible for verifying an asylum application,
 3. the Asylum Division: to verify asylum applications where Switzerland
 is responsible for deciding,
 4. the Statistics Service: to compile visa statistics under Article 17 of the
-EU VIS Regulation20;
+EU VIS Regulation22;
 
 b.
 
@@ -493,6 +492,14 @@ for the residence there;
 f.
 
 the cantonal migration authorities and the communes to which the corresponding competences have been delegated by the cantons: to fulfil their duties in relation to visas.
+
+2 The fedpol Operations Centre (fedpol OC) may consult C-VIS data online as
+
+central access point (Art. 20).
+3 The rights to consult data are regulated in Annex 3.
+
+22
+
 See footnote to Art. 2 let. a.
 
 7
@@ -501,12 +508,7 @@ See footnote to Art. 2 let. a.
 
 Migration
 
-2 The fedpol Operations Centre (fedpol OC) may consult C-VIS data online as
-
-central access point (Art. 20).
-3 The rights to consult data are regulated in Annex 3.
-
-Section 2:
+Section 2
 Data Categories for Consulting the C-VIS and extent the Rights to
 Consult Data
 Art. 12
@@ -515,7 +517,7 @@ Consultation to verify visa applications and for visa decisions
 
 1 The consultation of the C-VIS to verify visa applications and for visa decisions is
 
-carried out in accordance with Article 15 paragraph 2 the EU VIS Regulation21 on
+carried out in accordance with Article 15 paragraph 2 the EU VIS Regulation23 on
 the basis of one or more of the following data:
 a.
 
@@ -557,13 +559,19 @@ Swiss sovereign territory
 
 borders of the Schengen area in order to verify identity of the visa holder or the
 authenticity of the visa or to verify whether the requirements for entry into Schengen
-area are met is carried out in accordance with Article 18 paragraph 1 EU VIS Regulation22 on the basis of the visa vignette number and the visa holder's fingerprints.
+area are met is carried out in accordance with Article 18 paragraph 1 EU VIS Regulation24 on the basis of the visa vignette number and the visa holder's fingerprints.
 2 If the search produces a hit, the authority may under Article 18 paragraph 4 EU
 
 VIS Regulation consult the data in categories I, II and V–VII in accordance with
 Annex 3.
-21
-22
+3 The consultation of the C-VIS to verify the identity of the visa holder or the au-
+
+thenticity of the visa or to verify whether the requirements for entry into Swiss
+sovereign territory or for residence there are met is carried out in accordance with
+Article 19 paragraph 1 EU VIS Regulation on the basis of the visa vignette number
+and the visa holder's fingerprints or solely on the basis of the visa vignette number.
+23
+24
 
 8
 
@@ -574,12 +582,6 @@ Visa Information System-Ordinance
 
 142.512
 
-3 The consultation of the C-VIS to verify the identity of the visa holder or the au-
-
-thenticity of the visa or to verify whether the requirements for entry into Swiss
-sovereign territory or for residence there are met is carried out in accordance with
-Article 19 paragraph 1 EU VIS Regulation on the basis of the visa vignette number
-and the visa holder's fingerprints or solely on the basis of the visa vignette number.
 4 If the search produces a hit, the authority may under Article 19 paragraph 2 EU
 
 VIS Regulation consult the data in the categories mentioned in paragraph 2.
@@ -589,7 +591,7 @@ Consultation for identification
 
 1 Consultation of the C-VIS solely on the basis of fingerprints may be carried out
 
-under Article 20 paragraph 1 EU VIS Regulation23 if:
+under Article 20 paragraph 1 EU VIS Regulation25 if:
 a.
 
 the verification of a visa holder under Article 13 was not successfully;
@@ -628,7 +630,7 @@ Consultation to determine the responsible Dublin state
 
 1 The consultation of the C-VIS to determine the responsible Dublin state in accord-
 
-ance with Articles 12 and 34 of Regulation (EC) No. 604/201324 (EU DublinOrdinance) is carried out on the basis of the asylum seeker's fingerprints.
+ance with Articles 12 and 34 of Regulation (EC) No. 604/201326 (EU DublinOrdinance) is carried out on the basis of the asylum seeker's fingerprints.
 2 If the consultation on the basis of the fingerprints is unsuccessful or cannot be
 
 used, the consultation may be carried out in accordance with the procedure under
@@ -636,26 +638,28 @@ Article 14 paragraphs 2 and 3.
 3 If the search produces a hit and if a visa has been issued or extended that expired
 
 no later than six months before the date on which the asylum application was filed,
-23
-24
+the data in categories I, II, VI and VII in accordance with Annex 3 may be consulted
+in accordance with Article 21 paragraph 2 the EU VIS Regulation27.
+4 Only applications that are linked due to the applicants belonging to the same fami-
+
+ly may be consulted.
+25
+26
+
+27
 
 See footnote to Art. 2 let. a.
 Regulation (EU) No 604/2013 of the European Parliament and of the Council 26 June
 2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection lodged in one of the Member States by a third-country national or a stateless person (recast), version in accordance
 with OJ. L 180 of 29.6.2013, p. 31.
+See footnote to Art. 2 let. a.
 
 9
 
 142.512
+Art. 16
 
 Migration
-
-the data in categories I, II, VI and VII in accordance with Annex 3 may be consulted
-in accordance with Article 21 paragraph 2 the EU VIS Regulation25.
-4 Only applications that are linked due to the applicants belonging to the same fami-
-
-ly may be consulted.
-Art. 16
 
 Consultation to verify asylum applications
 
@@ -668,7 +672,7 @@ used, the consultation may be carried out in accordance with the procedure under
 Article 14 paragraphs 2 and 3.
 3 If the search produces a hit and if a visa has been issued, the data in categories I, II
 
-and V–VII in accordance with Annex 3 may be consulted in accordance with Article 22 paragraph 2 the EU VIS Regulation26.
+and V–VII in accordance with Annex 3 may be consulted in accordance with Article 22 paragraph 2 the EU VIS Regulation28.
 4 Only applications that are linked due to the applicants belonging to the same fami-
 
 ly may be consulted, together with the various related application data files for the
@@ -685,8 +689,8 @@ Federal authorities that may request data
 The following federal authorities may request C-VIS data in accordance with Article
 109a paragraph 3 letters a–c FNA:
 
-25
-26
+28
+29
 
 10
 
@@ -708,25 +712,24 @@ at the Federal Intelligence Service:
 6. Non-Proliferation Coordination,
 7. the Aliens Division;
 
-See footnote to Art. 2 let. a.
-See footnote to Art. 2 let. a.
-
-Visa Information System-Ordinance
-
 c.
-
-142.512
 
 at the Office of the Attorney General of Switzerland:
 1. the Legal Services Section: to implement the decisions of the Criminal
 Chamber of the Federal Criminal Court, in particular in application of
-Article 82 paragraph 1 of the Ordinance of 24 October 200727 on Admission, Period of Stay and Employment,
+Article 82 paragraph 1 of the Ordinance of 24 October 200729 on Admission, Period of Stay and Employment,
 2. the divisions on international mutual assistance, state security, terrorism
 and white-collar crime in Bern, and the divisions on white-collar crime,
+See footnote to Art. 2 let. a.
+SR 142.201
+
+Visa Information System-Ordinance
+
+142.512
+
 organised crime and money laundering in the offices in Lausanne, Lugano and Zurich: to combat international felonies and misdemeanours
 and prosecute offences subject to federal jurisdiction in accordance
-with Articles 336 and 337 of the Criminal Code28.
-
+with Articles 336 and 337 of the Criminal Code30.
 Art. 18
 
 Cantonal and communal authorities that may request data
@@ -763,30 +766,16 @@ Art. 20
 Requirements for receiving the data
 
 The fedpol OC shall verify whether:
-
-27
-28
-29
-
 a.
 
 the data is required to prevent, disclose or investigate offences under Article
-286 paragraph 2 letter a of the Criminal Procedure Code29 (CPC);
+286 paragraph 2 letter a of the Criminal Procedure Code31 (CPC);
 
 b.
 
 its transmission is justified in the specific case;
 
-SR 142.201
-SR 311.0
-SR 312.0
-
-11
-
-142.512
 c.
-
-Migration
 
 there are justified grounds to assume that its transmission will considerably
 assist in preventing, disclosing or investigating offences under Article 286
@@ -799,7 +788,20 @@ Consultation and transmission of the data
 1 If the requirements under Article 20 are met, the fedpol OC shall consult the C-VIS
 
 data. The consultation may be carried out only on the basis of the data specified in
-Article 5 paragraph 2 of Decision 2008/633/JHA30 (EU VIS Decision) and in accordance with the rights to consult data set out in Annex 3.
+
+30
+31
+
+SR 311.0
+SR 312.0
+
+11
+
+142.512
+
+Migration
+
+Article 5 paragraph 2 of Decision 2008/633/JHA32 (EU VIS Decision) and in accordance with the rights to consult data set out in Annex 3.
 2 If the consultation produces a hit, the fedpol OC shall transmit the data specified in
 
 Article 5 paragraph 3 of the EU VIS Decision to the authority by secure means.
@@ -808,7 +810,7 @@ Art. 22
 Exchange of information with EU member states not bound by
 the EU VIS Regulation
 
-1 The EU member states where the EU VIS Regulation31 is not in force may submit
+1 The EU member states where the EU VIS Regulation33 is not in force may submit
 applications to obtain C-VIS data either directly to the fedpol OC via the secure
 connections intended for criminal police correspondence or to the other authorities
 in accordance with Articles 17 and 18.
@@ -829,23 +831,31 @@ Consultation of other databases
 
 On receipt of a visa application, the visa authorities shall systematically consult the
 following databases via ORBIS, provided they are entitled to do so:
-
-30
-
-31
-32
-33
-
-12
-
 a.
 
 the Central Migration Information System (ZEMIS) in accordance with the
-ZEMIS Ordinance of 12 April 200632;
+ZEMIS Ordinance of 12 April 200634;
 
 b.
 
-RIPOL in accordance with the RIPOL Ordinance of 15 October 200833;
+RIPOL in accordance with the RIPOL Ordinance of 15 October 200835;
+
+c.
+
+the Schengen Information System (SIS) in accordance with the N-SIS Ordinance of 8 March 201336;
+
+d.37 the Interpol database for stolen and lost documents (ASF-SLTD) in accordance with the Interpol Ordinance of 21 June 201338.
+
+32
+
+33
+34
+35
+36
+37
+38
+
+12
 
 Council Decision 2008/633/JHA of 23 June 2008 concerning access for consultation of
 the Visa Information System (VIS) by designated authorities of Member States and by
@@ -854,17 +864,16 @@ Europol for the purposes of the prevention, detection and investigation of terro
 See footnote to Art. 2 let. a.
 SR 142.513
 SR 361.0
+SR 362.0
+Amended by No II of the Ordinance of 2 Sept. 2015, in force since 1 Oct. 2015
+(AS 2015 3047).
+SR 366.1
 
 Visa Information System-Ordinance
 
-c.
+Art. 24
 
 142.512
-
-the Schengen Information System (SIS) in accordance with the N-SIS Ordinance of 8 March 201334;
-
-d.35 the Interpol database for stolen and lost documents (ASF-SLTD) in accordance with the Interpol Ordinance of 21 June 201336.
-Art. 24
 
 VIS Mail
 
@@ -874,7 +883,7 @@ a.
 
 communications in the context of consular cooperation in connection with a
 visa application or communications relating to requests to transmit documents connected with the visa application or copies of these documents in
-electronic form under Article 16 paragraph 3 EU VIS Regulation37;
+electronic form under Article 16 paragraph 3 EU VIS Regulation39;
 
 b.
 
@@ -886,8 +895,10 @@ c.
 a notice under Article 25 paragraph 2 EU VIS Regulation that an applicant
 has acquired the citizenship of a Schengen state;
 
-d.38 requests for consultations and answers relating to previous consultations between the central visa authorities under Article 22 paragraph 1 of the EU Visa Code39 and Article 16 paragraph 2 of the EU VIS Regulation;
-e.40 information about visas that are issued by consulates under Article 31 paragraph 1 of the EU Visa Code and Article 16 paragraph 3 der EU VIS Regulation to citizens of certain countries of origin or certain groups of citizens.
+d.40 requests for consultations and answers relating to previous consultations between the central visa authorities under Article 22 paragraph 1 of the Visa
+Code41 and Article 16 paragraph 2 of the EU VIS Regulation;
+e.42 information about visas that are issued by consulates under Article 31 paragraph 1 of the Visa Code and Article 16 paragraph 3 der EU VIS Regulation
+to citizens of certain countries of origin or certain groups of citizens.
 
 Chapter 5
 Section 1
@@ -905,32 +916,12 @@ Art. 26
 Storing the data in ORBIS
 
 1 The ORBIS data shall be stored for a maximum of five years.
-34
-35
-36
-37
-38
+2 This period begins:
+
 39
 40
-
-SR 362.0
-Amended by No II of the Ordinance of 2 Sept. 2015, in force since 1 Oct. 2015
-(AS 2015 3047).
-SR 366.1
-See footnote to Art. 2 let. a.
-Inserted by No I of the Ordinance of 28 Oct. 2015, in force since 1 Jan. 2016
-(AS 2015 4235).
-See footnote to Art. 6 para. 1.
-Inserted by No I of the Ordinance of 28 Oct. 2015, in force since 1 Jan. 2016
-(AS 2015 4235).
-
-13
-
-142.512
-
-Migration
-
-2 This period begins:
+41
+42
 
 a.
 
@@ -944,7 +935,19 @@ c.
 
 in the event of the withdrawal of the application or the termination or noncontinuation of the verification of an application: on the creation of the application data file in ORBIS;
 
+See footnote to Art. 2 let. a.
+Inserted by No I of the Ordinance of 28 Oct. 2015, in force since 1 Jan. 2016
+(AS 2015 4235).
+See footnote to Art. 6 para. 1.
+Inserted by No I of the Ordinance of 28 Oct. 2015, in force since 1 Jan. 2016
+(AS 2015 4235).
+
+13
+
+142.512
 d.
+
+Migration
 
 in the event of the denial, cancellation or the revocation of a visa: with the
 corresponding decision of the visa authority.
@@ -986,7 +989,7 @@ Art. 29
 
 Storing the data from the C-VIS
 
-1 In accordance with Article 30 EU VIS Regulation41, C-VIS data may be stored in
+1 In accordance with Article 30 EU VIS Regulation43, C-VIS data may be stored in
 
 ZEMIS, in ORBIS, in the RUMACA information system of the Border Guard or in
 corresponding information systems of the cantonal police authorities if storage is
@@ -994,20 +997,7 @@ required in the specific case and for as long as the relevant case is being proc
 2 The authorities under Articles 17 and 18 must immediately destroy the data re-
 
 ceived from the fedpol OC unless it is required for the purposes of the EU VIS
-Decision42. They must destroy the data as soon as it is no longer required.
-
-41
-42
-
-14
-
-See footnote to Art. 2 let. a.
-See footnote to Art. 21 para. 1.
-
-Visa Information System-Ordinance
-
-142.512
-
+Decision44. They must destroy the data as soon as it is no longer required.
 3 Any use of data in contravention of paragraphs 1 and 2 constitutes an abuse as
 
 defined in Article 120d FNA.
@@ -1018,9 +1008,22 @@ Disclosure of data to third countries or international organisations
 1 The C-VIS data may neither be disclosed to third countries nor to international
 
 organisations.
+
+43
+44
+
+14
+
+See footnote to Art. 2 let. a.
+See footnote to Art. 21 para. 1.
+
+Visa Information System-Ordinance
+
+142.512
+
 2 The following C-VIS data about a person may be disclosed to third countries or
 
-international organisations in accordance with the Annex to the EU VIS Regulation43 in specific cases in order to prove the identity of a citizen of a third country,
+international organisations in accordance with the Annex to the EU VIS Regulation45 in specific cases in order to prove the identity of a citizen of a third country,
 including for the purpose of repatriation, if the conditions under Article 31 the EU
 VIS Regulation are fulfilled:
 a.
@@ -1071,17 +1074,6 @@ was not recorded by the Swiss authorities, the SEM must contact the state that
 recorded the data within 14 days and must transmit the application to it. The SEM
 shall notify the person concerned of the transmission of the application.
 5 It shall process requests for information, correction or deletion immediately.
-
-43
-
-See footnote to Art. 2 let. a.
-
-15
-
-142.512
-
-Migration
-
 6 It shall immediately confirm to the person concerned in writing that it has correct-
 
 ed or deleted the data. If it is not prepared to correct or delete the data, it shall provide reasons for this.
@@ -1093,8 +1085,16 @@ Duty to provide information
 
 shall be notified in writing of the following:
 a.
+45
 
 the identity of the proprietor of the data collection;
+See footnote to Art. 2 let. a.
+
+15
+
+142.512
+
+Migration
 
 b.
 
@@ -1125,47 +1125,30 @@ Art. 33
 Liability
 
 Liability for loss or damage in connection with the operation of ORBIS is governed
-by the Government Liability Act of 14 March 195844, and in particular by its Articles 19a–19c, which apply mutatis mutandis.
+by the Government Liability Act of 14 March 195846, and in particular by its Articles 19a–19c, which apply mutatis mutandis.
 
 Section 3
-Data Security, Advice on Data Protection and Supervision of Data
-Processing
+Data Security, Advice on Data Protection and Supervision
+of Data Processing
 Art. 34
 
 Data security
 
 Data security is governed by:
-
-44
-45
-46
-47
-
-16
-
 a.
 
-the Ordinance of 14 June 199345 to the Federal Act on Data Protection;
+the Ordinance of 14 June 199347 to the Federal Act on Data Protection;
 
 b.
 
 the chapter on information technology security in the Federal Information
-Technology Ordinance of 9 December 201146;
+Technology Ordinance of 9 December 201148;
 
 c.
 
-the directives of the Federal IT Council of 27 September 200447 on information technology security in the Federal Administration.
-SR 170.32
-SR 235.11
-SR 172.010.58
-Available at: www.isb.admin.ch > Themen > Sicherheit > Sicherheitsgrundlagen >
-Weisungen Informatiksicherheit.
-
-Visa Information System-Ordinance
+the directives of the Federal IT Council of 27 September 200449 on information technology security in the Federal Administration.
 
 Art. 35
-
-142.512
 
 Statistics
 
@@ -1176,6 +1159,23 @@ based on the data recorded in ORBIS.
 3 On request, it may provide authorities, private individuals or organisations with
 
 additional statistics that they require.
+46
+47
+48
+49
+
+16
+
+SR 170.32
+SR 235.11
+SR 172.010.58
+Available at: www.isb.admin.ch > Themen > Sicherheit > Sicherheitsgrundlagen >
+Weisungen Informatiksicherheit.
+
+Visa Information System-Ordinance
+
+142.512
+
 4 In consultation with the Swiss Federal Statistical Office, it may also compile
 
 statistics on the C-VIS. The access rights for this purpose are specified in Annex 3
@@ -1189,7 +1189,7 @@ Advice on data protection
 1 The data protection adviser to the FDJP shall provide support to ensure compliance
 
 with the data protection regulations. He or she shall coordinate with the federal
-offices involved so that they fulfil their duties under paragraph 2.48
+offices involved so that they fulfil their duties under paragraph 2.50
 2 The data protection advisers to the federal offices involved shall in their particular
 
 field ensure:
@@ -1223,25 +1223,10 @@ the limits of their respective responsibilities and coordinate supervision of th
 2 The FDPIC shall work with the European Data Protection Commissioner in ful-
 
 filling his duties; he is the national contact person for such matters.
-3 He is the national authority under Article 41 paragraph 1 EU VIS Regulation49 and
+3 He is the national authority under Article 41 paragraph 1 EU VIS Regulation51 and
 
-Articles 8 paragraph 5 and 11 EU VIS Decision50. He is responsible for fulfilling the
+Articles 8 paragraph 5 and 11 EU VIS Decision52. He is responsible for fulfilling the
 duties set out in these articles.
-
-48
-49
-50
-
-Amended by No II of the Ordinance of 2 Sept. 2015, in force since 1 Oct. 2015
-(AS 2015 3047).
-See footnote to Art. 2 let. a.
-See footnote to Art. 21 para. 1.
-
-17
-
-142.512
-
-Migration
 
 Chapter 6
 
@@ -1251,23 +1236,35 @@ Art. 38
 
 Repeal of another enactment
 
-The Visa Information System Ordinance of 6 July 201151 is repealed.
+The Visa Information System Ordinance of 6 July 201153 is repealed.
 Art. 39
 
 Amendment of another enactment
 
 The amendment of another enactment is regulated in Annex 4.
+50
+51
+52
+53
+
+Amended by No II of the Ordinance of 2 Sept. 2015, in force since 1 Oct. 2015
+(AS 2015 3047).
+See footnote to Art. 2 let. a.
+See footnote to Art. 21 para. 1.
+[AS 2011 3861 4379 4451]
+
+17
+
+142.512
 Art. 40
+
+Migration
 
 Commencement
 
 This Ordinance comes into force on 20 January 2014.
 
-51
-
 18
-
-[AS 2011 3861 4379 4451]
 
 Visa Information System-Ordinance
 
@@ -1278,49 +1275,49 @@ Annex 1
 1. Schengen Association Agreements
 The Schengen Association Agreements comprise:
 
-52
-53
 54
 55
 56
 57
+58
+59
 
 a.
 
-the Agreement of 26 October 200452 between the Swiss Confederation that
+the Agreement of 26 October 200454 between the Swiss Confederation that
 European Union and the European Community on the association of that
 State with the implementation, application and development of the Schengen
 Acquis (SAA);
 
 b.
 
-the Agreement of 26 October 200453 in the form of an exchange of letters
+the Agreement of 26 October 200455 in the form of an exchange of letters
 between the Council of the European Union and the Swiss Confederation on
 the Committees that assist the European Commission in the exercise of its
 executive powers;
 
 c.
 
-Arrangement of 22 September 201154 between the European Union and the
+Arrangement of 22 September 201156 between the European Union and the
 Republic of Iceland, the Principality of Liechtenstein, the Kingdom of Norway and the Swiss Confederation on the participation by those States in the
 work of the committees which assist the European Commission in the exercise of its executive powers as regards the implementation, application and
 development of the Schengen Acquis;
 
 d.
 
-the Agreement of 17 December 200455 between the Swiss Confederation
+the Agreement of 17 December 200457 between the Swiss Confederation
 that Republic of Iceland and the Kingdom of Norway on the Implementation, Application and Development of the Schengen Acquis and on the Criteria and Procedure for determining the State responsible for examining an
 application for asylum lodged in Switzerland, Iceland or Norway;
 
 e.
 
-the Agreement of 28 April 200556 between the Swiss Confederation and the
+the Agreement of 28 April 200558 between the Swiss Confederation and the
 Kingdom of Denmark on the implementation, application and development
 of those parts of the Schengen Acquis that are based on the provisions of Title IV of the Treaty establishing the European Community;
 
 f.
 
-the Protocol of 28 February 200857 between the Swiss Confederation that
+the Protocol of 28 February 200859 between the Swiss Confederation that
 European Union that European Community and the Principality of Liechtenstein on the accession of the Principality of Liechtenstein to the Agreement
 between the Swiss Confederation that European Union and the European
 Community on the association of the Swiss Confederation with the implementation, application and development of the Schengen Acquis
@@ -1341,33 +1338,33 @@ Migration
 2. Dublin Association Agreements
 The Dublin Association Agreements comprise:
 
-58
-59
 60
 61
+62
+63
 
 20
 
 a.
 
-the Agreement of 26 October 200458 between the Swiss Confederation and
+the Agreement of 26 October 200460 between the Swiss Confederation and
 the European Community on the criteria and procedure for determining the
 State responsible for examining an application for asylum lodged in a member state or in Switzerland (DAA);
 
 b.
 
-the Agreement of 17 December 200459 between the Swiss Confederation
+the Agreement of 17 December 200461 between the Swiss Confederation
 that Republic of Iceland and the Kingdom of Norway on the implementation, application and development of the Schengen Acquis and on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in Switzerland, Iceland or Norway;
 
 c.
 
-the Protocol of 28 February 200860 between the Swiss Confederation that
+the Protocol of 28 February 200862 between the Swiss Confederation that
 European Community and the Principality of Liechtenstein to the Agreement
 between the Swiss Confederation and the European Community on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in a member state or in Switzerland;
 
 d.
 
-the Protocol of 28 February 200861 between the Swiss Confederation that
+the Protocol of 28 February 200863 between the Swiss Confederation that
 European Community and the Principality of Liechtenstein on the accession
 of the Principality of Liechtenstein to the Agreement between the Swiss
 Confederation and the European Community on the criteria and procedure
@@ -1382,7 +1379,7 @@ SR 0.142.395.141
 
 Visa Information System-Ordinance
 
-Annex 262
+Annex 264
 (Art. 5 para. 1, 6 para. 1 and 10 para. 2)
 
 Access rights in ORBIS
@@ -1395,7 +1392,7 @@ Online consultations
 B:
 
 Processing of data and transmission to the C-VIS under the EU VIS
-Regulation63
+Regulation65
 
 Empty:
 
@@ -1454,8 +1451,8 @@ MIGRA:
 
 Cantonal, regional and communal migration authorities
 
-62
-63
+64
+65
 
 Revised by No II of the Ordinance of 2 Sept. 2015, in force since 1 Oct. 2015
 (AS 2015 3047).
@@ -1497,8 +1494,30 @@ Central Compensation Office
 
 Visa Information System-Ordinance
 
-Type
-of data field
+Type of data field
+
+I. Data relating to the application
+Application number
+Status information: Application
+submitted
+Responsible authority, location
+On behalf of another Schengen
+state
+Surnames
+Forenames
+Date of birth
+Place of birth
+Current nationality and nationality
+at birth
+Country of birth
+Sex
+Type of travel documents
+Issuing authority
+Number of document
+Date of issue and expiry
+Place and date of application
+
+23
 
 SEM
 I
@@ -1858,35 +1877,11 @@ A
 A
 A
 
-I. Data relating to the application
-Application number
-Status information: Application
-submitted
-Responsible authority, location
-On behalf of another
-Schengen state
-Surnames
-Forenames
-Date of birth
-Place of birth
-Current nationality and nationality
-at birth
-Country of birth
-Sex
-Type of travel documents
-Issuing authority
-Number of document
-Date of issue and expiry
-Place and date of application
-
-23
-
 142.512
 
 Migration
 
-Type
-of data field
+Type of data field
 
 Host or guarantor (surnames,
 forenames, address); if company or
@@ -1899,9 +1894,8 @@ area
 Planned duration of stay or transit
 journey
 Main purpose of journey
-Planned date of entry to
-and exit from
-the Schengen area
+Planned date of entry to and exit
+from the Schengen area
 Schengen state of first entry
 Applicant's home address
 Current occupation and employer;
@@ -2249,8 +2243,7 @@ A
 
 Visa Information System-Ordinance
 
-Type
-of data field
+Type of data field
 
 SEM
 I
@@ -2584,15 +2577,25 @@ B
 B
 A
 A
+Schengen state responsible for
+B
+A
+B
+B
+A
+A
 
 A
 A
 A
-
-A
-A
 A
 
+A
+A
+A
+A
+
+A
 A
 A
 A
@@ -2600,7 +2603,9 @@ A
 B
 B
 B
+B
 
+A
 A
 A
 A
@@ -2608,19 +2613,24 @@ A
 B
 B
 B
+B
 
 A
 A
 A
-
-A
-A
 A
 
 A
 A
 A
+A
 
+A
+A
+A
+A
+
+A
 A
 A
 A
@@ -2629,11 +2639,10 @@ II. Data for issue of visa
 Status information: issued
 Place and date of decision
 Responsible authority and location
-On behalf of another
-Schengen state (yes/no)
+On behalf of another Schengen
+state (yes/no)
 Area into which the visa holder
-may travel under the EU Visa
-Code64
+may travel under the Visa Code66
 Number of entries permitted during
 the term of validity
 Term of validity of the visa: commencement date and expiry date
@@ -2643,7 +2652,7 @@ Visa issued on separate form
 (yes/no)
 Visa vignette completed by hand
 
-64
+66
 
 25
 
@@ -2653,11 +2662,7 @@ See footnote to Art. 6 para. 1.
 
 Migration
 
-Type
-of data field
-
-Schengen state responsible for
-verifying the application
+Type of data field
 
 SEM
 I
@@ -2697,38 +2702,6 @@ FTA
 
 FCA
 
-B
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
 A
 A
 
@@ -2925,77 +2898,13 @@ A
 A
 A
 
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
+verifying the application
 IV. Data in the event of denial of the visa
 Status information: rejected
 B
-On behalf of another
+On behalf of another Schengen
 B
-Schengen state
+state
 Place and date of decision
 B
 Responsible authority and location
@@ -3004,10 +2913,10 @@ Reasons for denial
 B
 
 V. Data in the event of cancellation or revocation of a visa
+Status information: cancelled,
 B
 A
 B
-Status information: cancelled,
 revoked
 Place and date of decision
 B
@@ -3035,6 +2944,8 @@ B
 Commencement and expiry date of
 B
 the extension
+Visa vignette number of the exB
+tended visa
 
 26
 
@@ -3048,15 +2959,107 @@ B
 B
 B
 
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+
+B
+
+B
+
+A
+
+A
+
+A
+
+A
+
+A
+
+B
+
+A
+
+B
+
+A
+
+A
+
+A
+
+A
+
 142.512
 
 Visa Information System-Ordinance
 
-Type
-of data field
+Type of data field
 
-Visa vignette number
-of the extended visa
 Extended duration of the permitted
 stay
 Area into which the visa holder
@@ -3176,38 +3179,6 @@ A
 A
 
 B
-
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-B
-
-A
-
-A
-
-A
-
-A
-
-B
 B
 
 A
@@ -3443,55 +3414,70 @@ A
 
 A
 A
+A
 
 B
-B
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
 B
 B
 
 B
 B
-
-B
 B
 
 A
 A
-
-A
 A
 
 A
 A
+A
 
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
 A
 A
 
 VII. Useful data for the Swiss authorities
-B
 Date of issue of guarantee bond
-(letter of undertaking)
-Personal details and occupation of
 B
+(letter of undertaking)
+B
+Personal details and occupation of
 family members
 Relationship with citizens of
 B
@@ -3500,6 +3486,8 @@ Marital status
 B
 Form of cover for costs of stay
 B
+Guarantee bond (yes/no)
+B
 
 27
 
@@ -3507,22 +3495,20 @@ B
 
 Migration
 
-Type
-of data field
+Type of data field
 
-Guarantee bond (yes/no)
 Temporary exception notice
 ZEMIS personal ID
 Duration of stay permitted by visa
 (> 90 days)
 Visa notice
 VIS Mail dossier (notices)
-Annexes relating to the applicant65
+Annexes relating to the applicant67
 Data from the SIS, RIPOL and the
 ASF-SLTD
 Visa charges and expenses
 
-65
+67
 
 28
 
@@ -3567,9 +3553,7 @@ FCA
 B
 B
 B
-B
 
-A
 A
 A
 A
@@ -3577,9 +3561,7 @@ A
 B
 B
 B
-B
 
-B
 B
 B
 B
@@ -3587,14 +3569,7 @@ B
 A
 A
 A
-A
 
-A
-A
-A
-A
-
-A
 A
 A
 A
@@ -3602,29 +3577,7 @@ A
 A
 A
 A
-A
 
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-B
-B
-B
-B
-
-B
-B
-B
-B
-
-A
 A
 A
 A
@@ -3632,14 +3585,31 @@ A
 A
 A
 A
+
+B
+B
+B
+
+B
+B
+B
+
+B
+B
+B
+
+A
+A
 A
 
 A
 A
 A
-A
 
 A
+A
+A
+
 A
 A
 A
@@ -3809,7 +3779,7 @@ Type of travel documents
 Issuing authority
 Number of document
 Date of issue and expiry
-66
+68
 
 30
 
@@ -3853,7 +3823,7 @@ asylum
 
 Application
 of EU Dublin
-Ordinance66
+Ordinance68
 
 Asylum
 procedure
@@ -4239,10 +4209,9 @@ concluded due to withdrawal of application by
 applicant
 Place and date of decision
 Responsible authority and location
-On behalf of another Schengen state
-(which?)
+On behalf of another Schengen state (which?)
 Area into which the visa holder may travel under
-the EU Visa Code67
+the Visa Code69
 Number of entries permitted during the term of
 validity
 Term of validity of the visa: commencement date
@@ -4253,7 +4222,7 @@ Visa issued on separate form (yes/no)
 Visa vignette completed by hand
 Duration of stay permitted by visa
 
-67
+69
 
 32
 
@@ -4326,18 +4295,12 @@ A
 A
 A
 A
-
-A
 A
 
 A
 A
-A
 
 A
-A
-A
-
 A
 A
 A
@@ -4345,33 +4308,31 @@ A
 A
 A
 A
-
-A
-A
 A
 
 A
 A
 A
+A
+
+A
+A
+A
+A
 
 A
 A
 A
-
 A
 
 A
-
+A
+A
 A
 
 A
-
 A
-
 A
-
-A
-
 A
 
 A
@@ -4493,9 +4454,8 @@ III. Data in the event of non-continuation of verification of the application
 Status information: discontinued
 A
 A
-On behalf of another Schengen state
+On behalf of another Schengen state (which?)
 A
-(which?)
 Authority and location
 A
 A
@@ -4506,11 +4466,47 @@ Schengen state responsible for verifying the appliA
 cation
 IV. Data in the event of denial of the visa
 Status information: denied
-On behalf of another Schengen state
-(which?)
+On behalf of another Schengen state (which?)
 Authority and location
 Place and date of decision
 Reasons for denial
+
+A
+A
+A
+A
+
+V. Data in the event of cancellation or revocation of a visa
+Status information: cancelled, revoked
+A
+On behalf of another Schengen state (which?)
+Authority and location
+A
+Place and date of decision
+A
+
+33
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+MIGRA and
+BORPO
+as visa
+issuing
+authorities
 
 BORPO
 border
@@ -4527,19 +4523,6 @@ territory
 
 A
 A
-
-A1
-A1
-
-A
-A
-
-A
-A
-
-A1
-A1
-
 A
 A
 A
@@ -4547,11 +4530,17 @@ A
 A1
 A1
 A1
+A1
+A1
 
 A
 A
 A
+A
+A
 
+A
+A
 A
 A
 A
@@ -4559,130 +4548,77 @@ A
 A1
 A1
 A1
+A1
+A1
+
+A
+A
+A
+A
+A
+
+A1
+A1
+A1
+A1
+A1
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A1
+A1
+A1
+A1
+A1
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
 
 fedpol
 OC
-
-A
-
-A
-A
-
-A
-A
-
-A1
-A1
-
-A
-A
-
-A
-A
-
-A1
-A1
-
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A1
-A1
-A1
-
-A
-A
-A
-
-A
-A
-A
-
-A1
-A1
-A1
-
-A
-A
-A
-
-V. Data in the event of cancellation or revocation of a visa
-Status information: cancelled, revoked
-A
-On behalf of another Schengen state
-(which?)
-Authority and location
-A
-Place and date of decision
-A
-
-33
-
-MIGRA and
-BORPO
-as visa
-issuing
-authorities
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
 
 142.512
 
@@ -4697,8 +4633,7 @@ Reasons for the cancellation or the revocation
 (must be entered by hand)
 VI. Data in the event of extension of a visa
 Status information: extended
-On behalf of another Schengen state
-(which?)
+On behalf of another Schengen state (which?)
 Authority and location
 Place and date of decision
 Commencement and expiry date of extension
@@ -4728,79 +4663,6 @@ Application
 of EU Dublin
 Ordinance
 
-Asylum
-procedure
-
-MIGRA and
-BORPO
-as visa
-issuing
-authorities
-
-BORPO
-border
-check
-
-RA
-
-FDFA
-
-CAPO
-on Swiss
-sovereign
-territory
-
-fedpol
-OC
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
 A
 
 A
@@ -4810,52 +4672,11 @@ A
 A
 A
 A
-A
-A
+
 A
 
 A
 A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
 A
 A
 A
@@ -4869,22 +4690,6 @@ A
 A
 A
 
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
 A
 
 A
@@ -4900,12 +4705,130 @@ asylum
 A
 A
 
+Asylum
+procedure
+
+MIGRA and
+BORPO
+as visa
+issuing
+authorities
+
+BORPO
+border
+check
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+A
+A
+A
+A
+A
 A
 A
 
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
 A
 
 A2
+
+RA
+
+FDFA
+
+CAPO
+on Swiss
+sovereign
+territory
 
 A2
 
@@ -4935,6 +4858,9 @@ A
 
 A
 A1
+
+fedpol
+OC
 
 A
 
@@ -4945,9 +4871,9 @@ Annex 4
 (Art. 39)
 
 Amendment of another enactment
-…68
+…70
 
-68
+70
 
 The amendment may be consulted under AS 2014 3.
 
