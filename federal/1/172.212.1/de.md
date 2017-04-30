@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Organisationsverordnung vom 28. Juni 2000 für das Eidgenössische Departement des Innern (OV-EDI)"
 short: "OV-EDI"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20140101-de-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20170501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für das Eidgenössische Departement des Innern
 172.212.1
 
 (OV-EDI)
-vom 28. Juni 2000 (Stand am 1. Januar 2014)
+vom 28. Juni 2000 (Stand am 1. Mai 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -65,6 +65,11 @@ f.
 
 Diskriminierungen bekämpfen und die Chancengleichheit fördern;
 
+g.
+
+das Wohl der Kinder, der Jugendlichen und der Familien fördern;
+
+h.4 die Gesundheit und das Wohlergehen der Tiere gewährleisten.
 AS 2000 1837
 1
 SR 172.010
@@ -73,18 +78,16 @@ SR 172.010.1
 3
 Aufgehoben durch Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente),
 mit Wirkung seit 1. Jan. 2013 (AS 2012 3631).
+4
+Eingefügt durch Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+in Kraft seit 1. Jan. 2013 (AS 2012 3631).
 
 1
 
 172.212.1
-g.
-
-Bundeskanzlei und eidgenössische Departemente
-
-das Wohl der Kinder, der Jugendlichen und der Familien fördern;
-
-h.4 die Gesundheit und das Wohlergehen der Tiere gewährleisten.
 Art. 2
+
+Bundesrat und Bundesverwaltung
 
 Grundsätze der Departementstätigkeit
 
@@ -124,12 +127,6 @@ Funktionen5
 1 Das Generalsekretariat übt die Funktionen nach Artikel 42 RVOG aus und nimmt
 
 auf Departementsstufe folgende Kernfunktionen wahr:
-
-4
-5
-
-2
-
 a.
 
 Es unterstützt die Departementsvorsteherin oder den Departementsvorsteher
@@ -155,16 +152,11 @@ e.
 Es besorgt die Rechtsanwendung, Rechtsprechung und Rechtsberatung und
 begleitet die Rechtsetzungsarbeiten.
 
-Eingefügt durch Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente),
-in Kraft seit 1. Jan. 2013 (AS 2012 3631).
-Eingefügt durch Anhang 2 Ziff. 2 der Behindertengleichstellungsverordnung vom
-19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4501).
-
-Organisationsverordnung für das EDI
-
-172.212.1
-
 2 Darüber hinaus erfüllt das Generalsekretariat folgende besonderen Aufgaben:
+
+5
+
+2
 
 a.
 
@@ -175,11 +167,18 @@ b.
 
 Es instruiert Beschwerden gegen Verfügungen von Ämtern des Departements.
 
+Eingefügt durch Anhang 2 Ziff. 2 der Behindertengleichstellungsverordnung vom
+19. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4501).
+
+Organisationsverordnung für das EDI
+
+172.212.1
+
 c.6 Es führt die Fachstelle für Rassismusbekämpfung und das Sekretariat der
 Eidgenössischen Kommission gegen Rassismus.
 Art. 3a7
 
-Eidgenössisches Büro für die Gleichstellung der Menschen
+Eidgenössisches Büro für die Gleichstellung von Menschen
 mit Behinderungen
 
 Das Eidgenössische Büro für die Gleichstellung von Menschen mit Behinderungen
@@ -220,13 +219,13 @@ Eingefügt durch Anhang 2 Ziff. 2 der Behindertengleichstellungsverordnung vom
 SR 151.3
 SR 151.31
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
 3
 
 172.212.1
 
-Bundeskanzlei und eidgenössische Departemente
+Bundesrat und Bundesverwaltung
 
 3. Abschnitt: Die Ämter im Einzelnen
 Art. 5
@@ -289,25 +288,25 @@ satzfragen, für Kulturförderung und für die Erhaltung und Vermittlung kulture
 Werte.
 2 Das BAK verfolgt insbesondere folgende Ziele:
 
-a.
-
 11
 
 4
 
+a.
+
 Rahmenbedingungen schaffen und sicherstellen, die ein unabhängiges Kulturschaffen und ein vielfältiges Kulturangebot ermöglichen;
+
+b.
+
+das kulturelle Erbe erhalten und pflegen, den kulturellen Austausch in der
+Schweiz und mit dem Ausland unterstützen und die Verständigung zwischen
+den Sprach- und Kulturgemeinschaften fördern.
 
 SR 151.1
 
 Organisationsverordnung für das EDI
 
-b.
-
 172.212.1
-
-das kulturelle Erbe erhalten und pflegen, den kulturellen Austausch in der
-Schweiz und mit dem Ausland unterstützen und die Verständigung zwischen
-den Sprach- und Kulturgemeinschaften fördern.
 
 3 Zur Verfolgung dieser Ziele nimmt das BAK folgende Funktionen wahr:
 
@@ -370,13 +369,22 @@ das Archivwesen auf nationaler und internationaler Ebene fördern.
 
 3 Zur Verfolgung dieser Ziele nimmt das BAR folgende Funktionen wahr:
 
-a.
-
 12
 13
 
+a.
+
 Es archiviert alle rechtlich, politisch, wirtschaftlich, historisch, sozial oder
 kulturell wertvollen Unterlagen des Bundes.
+
+b.
+
+Es sichert die Unterlagen des Bundes, indem es sie übernimmt, konserviert
+und unter geeigneten Bedingungen aufbewahrt.
+
+c.
+
+Es entwickelt und fördert die Informationsverwaltung in seinem Kompetenzbereich.
 
 Fassung gemäss Art. 28 der Kulturgütertransferverordnung vom 13. April 2005, in Kraft
 seit 1. Juni 2005 (AS 2005 1883).
@@ -387,16 +395,7 @@ Aufgehoben durch Ziff. I der V vom 10. Dez. 2004, mit Wirkung seit 1. Jan. 2005
 
 172.212.1
 
-Bundeskanzlei und eidgenössische Departemente
-
-b.
-
-Es sichert die Unterlagen des Bundes, indem es sie übernimmt, konserviert
-und unter geeigneten Bedingungen aufbewahrt.
-
-c.
-
-Es entwickelt und fördert die Informationsverwaltung in seinem Kompetenzbereich.
+Bundesrat und Bundesverwaltung
 
 d.
 
@@ -463,19 +462,11 @@ Bundesamt für Gesundheit
 Gesundheit, für die nationale Gesundheitspolitik, für die Mitarbeit der Schweiz in
 der internationalen Gesundheitspolitik, für die soziale Sicherheit in den Bereichen
 Krankheit und Unfall sowie für die ihm übertragenen Bereiche des Konsumentenschutzes.14
+2 Das BAG verfolgt insbesondere folgende Ziele:
 
 14
 
 6
-
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5009).
-
-Organisationsverordnung für das EDI
-
-172.212.1
-
-2 Das BAG verfolgt insbesondere folgende Ziele:
 
 a.
 
@@ -486,6 +477,13 @@ b.
 
 neue Bedrohungen für die Gesundheit früh erkennen und zur wirksamen
 Bewältigung von Krisen jederzeit bereit sein;
+
+Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5009).
+
+Organisationsverordnung für das EDI
+
+172.212.1
 
 c.
 
@@ -511,6 +509,9 @@ a.
 18
 19
 20
+21
+22
+23
 
 Es ist vorbereitend und mitwirkend tätig bei der Erarbeitung der Erlasse über
 das öffentliche Gesundheitswesen wie auch über die soziale Sicherheit
@@ -525,7 +526,11 @@ Statistik;
 5.19 genetische Untersuchungen beim Menschen unter Vorbehalt der
 Zuständigkeiten des Bundesamtes für Polizei;
 6.20 Forschung am Menschen einschliesslich der Forschung an menschlichen embryonalen Stammzellen;
-
+7.21 Umgang mit Heilmitteln, mit Tabak, anderen Raucherwaren und
+Tabakerzeugnissen, mit Betäubungsmitteln, mit Organismen und mit
+Chemikalien;
+8.22 Aus-, Weiter- und Fortbildung in den akademischen Medizinalberufen;
+9.23 Kranken-, Unfall- und Militärversicherung.
 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5009).
 Eingefügt durch Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004
@@ -536,18 +541,16 @@ Fassung gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 20
 Fassung gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1447).
 Eingefügt durch Ziff. I der V vom 15. Dez. 2003 (AS 2003 5009). Fassung gemäss Ziff. I
 der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1447).
+Eingefügt durch Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1447).
+Eingefügt durch Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1447).
+Eingefügt durch Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1447).
 
 7
 
 172.212.1
 
-Bundeskanzlei und eidgenössische Departemente
+Bundesrat und Bundesverwaltung
 
-7.21 Umgang mit Heilmitteln, mit Tabak, anderen Raucherwaren und
-Tabakerzeugnissen, mit Betäubungsmitteln, mit Organismen und mit
-Chemikalien;
-8.22 Aus-, Weiter- und Fortbildung in den akademischen Medizinalberufen;
-9.23 Kranken-, Unfall- und Militärversicherung.
 b.24 Es steuert die Forschung auf dem Gebiet der Gesundheit, der Kranken-, Unfall- und Militärversicherung und der Aus-, Weiter- und Fortbildung in den
 akademischen Medizinalberufen.
 c.25 Es wirkt mit bei der Steuerung von wichtigen gesundheits- und sozialpolitischen Prozessen und bei der Erarbeitung der dafür notwendigen Grundlagen.
@@ -571,16 +574,6 @@ der Schweiz.
 2 Das BFS verfolgt in fachlich unabhängiger Weise und nach wissenschaftlichen
 
 Prinzipien insbesondere folgende Ziele:
-
-21
-22
-23
-24
-25
-26
-
-8
-
 a.
 
 repräsentative statistische Ergebnisse über den Zustand und die Entwicklung
@@ -598,21 +591,13 @@ c.
 die amtliche Statistik von Bund, Kantonen und Gemeinden koordinieren und
 harmonisieren.
 
-Eingefügt durch Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1447).
-Eingefügt durch Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1447).
-Eingefügt durch Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1447).
-Fassung gemäss Anhang Ziff. 3 der V vom 27. April 2005, in Kraft seit 1. Juli 2005
-(AS 2005 2885).
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5009).
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5009).
-
-Organisationsverordnung für das EDI
-
-172.212.1
-
 3 Zur Verfolgung dieser Ziele nimmt das BFS folgende Funktionen wahr:
+
+24
+25
+26
+
+8
 
 a.
 
@@ -635,7 +620,18 @@ d.
 Es pflegt eine enge Zusammenarbeit und den Austausch von Wissen mit
 Wissenschaft und Forschung.
 
+Fassung gemäss Anhang Ziff. 3 der V vom 27. April 2005, in Kraft seit 1. Juli 2005
+(AS 2005 2885).
+Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5009).
+Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5009).
+
+Organisationsverordnung für das EDI
+
 e.
+
+172.212.1
 
 Es sorgt für die Integration der schweizerischen Statistik in internationale
 Systeme, insbesondere in das statistische System der Europäischen Union.
@@ -672,27 +668,9 @@ auf den sozialen Ausgleich zwischen wirtschaftlich unterschiedlich leistungsfäh
 
 a.
 
-27
-
-28
-29
-
 Es bereitet die Entscheidungen für eine kohärente Politik der Sozialversicherungen in seinem Verantwortungsbereich vor und setzt sie um.
 
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen.
-Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5009).
-Aufgehoben durch Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 5009).
-
-9
-
-172.212.1
 b.
-
-Bundeskanzlei und eidgenössische Departemente
 
 Es stellt für die Politik Entscheidgrundlagen und Dokumentationen über die
 soziale Sicherheit bereit und fördert die Forschung in diesem Bereich.
@@ -713,9 +691,31 @@ Bundesamt für Lebensmittelsicherheit und Veterinärwesen
 1 Das
 
 Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) ist das
-Kompetenzzentrum des Bundes für die Bereiche Lebensmittelsicherheit, Gebrauchsgegenstände, Ernährung, Tiergesundheit und Tierschutz sowie für den Bereich des
-Artenschutzes im internationalen Handel.
+Kompetenzzentrum des Bundes für die Bereiche Lebensmittelsicherheit, Gebrauchs-
 
+27
+
+28
+29
+30
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
+Fassung gemäss Ziff. I der V vom 15. Dez. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5009).
+Aufgehoben durch Ziff. I der V vom 15. Dez. 2003, mit Wirkung seit 1. Jan. 2004
+(AS 2003 5009).
+Fassung gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1447).
+
+9
+
+172.212.1
+
+Bundesrat und Bundesverwaltung
+
+gegenstände, Ernährung, Tiergesundheit und Tierschutz sowie für den Bereich des
+Artenschutzes im internationalen Handel.
 2 Das BLV verfolgt, gestützt auf wissenschaftliche Grundlagen, insbesondere fol-
 
 gende Ziele:
@@ -757,51 +757,62 @@ koordiniert ihren Vollzug.
 4 Dem BLV ist als Forschungsanstalt das Institut für Virologie und Immunologie
 
 (IVI) unterstellt. Das IVI ist das Kompetenzzentrum des Bundes im Bereich der
-Tierseuchenbekämpfung. Es befasst sich insbesondere mit der Diagnostik, Überwachung und Kontrolle hoch ansteckender Tierseuchen zur Verhinderung gesundheit-
+Tierseuchenbekämpfung. Es befasst sich insbesondere mit der Diagnostik, Überwachung und Kontrolle hoch ansteckender Tierseuchen zur Verhinderung gesundheitlicher und wirtschaftlicher Schäden sowie mit der Registrierung von Impfstoffen für
+Tiere.
+5 Dem BLV ist die Bundeseinheit für die Lebensmittelkette (BLK) administrativ
 
-30
+zugewiesen.31 Die BLK wird von den Direktorinnen und Direktoren des Bundesamtes für Landwirtschaft und des BLV gemeinsam geführt. Sie unterstützt diese Ämter
+bei der Aufsicht über den Vollzug der Pflanzengesundheits-, Futtermittel-, Tierseuchen-, Tierschutz- und Lebensmittelgesetzgebung sowie bei der Erarbeitung des
+nationalen Kontrollplans. Als Koordinationsstelle trägt sie zur Gewährleistung der
+Lebensmittelsicherheit auf allen Produktionsstufen entlang der Lebensmittelkette
+bei.
+
+31
 
 10
 
-Fassung gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1447).
+Die Änd. gemäss Anhang 3 Ziff. 1 der V vom 16. Dez. 2016 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Mai
+2017, betrifft nur den französischen und italienischen Text (AS 2017 339).
 
 Organisationsverordnung für das EDI
 
 172.212.1
 
-licher und wirtschaftlicher Schäden sowie mit der Registrierung von Impfstoffen für
-Tiere.
-5 Dem BLV ist die Bundeseinheit für die Lebensmittelkette (BLK) administrativ
-
-zugewiesen. Die BLK wird von den Direktorinnen und Direktoren des Bundesamtes
-für Landwirtschaft und des BLV gemeinsam geführt. Sie unterstützt diese Ämter bei
-der Aufsicht über den Vollzug der Pflanzengesundheits-, Futtermittel-, Tierseuchen-,
-Tierschutz- und Lebensmittelgesetzgebung sowie bei der Erarbeitung des nationalen
-Kontrollplans. Als Koordinationsstelle trägt sie zur Gewährleistung der Lebensmittelsicherheit auf allen Produktionsstufen entlang der Lebensmittelkette bei.
-Art. 1331
-Art. 14–1532
+Art. 1332
+Art. 14–1533
 
 3. Kapitel:
 Verwaltungseinheiten der dezentralen Bundesverwaltung
-Art. 1633
-Art. 16a34
-Art. 16b und 16c35
-Art. 16d36
+Art. 1634
+Art. 16a35
+Art. 16b und 16c36
+Art. 16d37
 
 Schweizerisches Nationalmuseum
 
 Aufgaben und Organisation des Schweizerischen Nationalmuseums (SNM) sind im
-Museums- und Sammlungsgesetz vom 12. Juni 200937 geregelt.
+Museums- und Sammlungsgesetz vom 12. Juni 200938 geregelt.
+Art. 16e39
 
-31
+Stiftung «Pro Helvetia»
+
+1 Aufgaben und Organisation der Stiftung «Pro Helvetia» sind im Bundesgesetz
+
+vom 17. Dezember 196540 betreffend die Stiftung «Pro Helvetia»geregelt.
+2 Das Personal der Pro Helvetia wird nach Obligationenrecht41 angestellt.
+
 32
 33
 34
-
 35
 
 36
+
 37
+38
+39
+40
+41
 
 Aufgehoben durch Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente),
 mit Wirkung seit 1. Jan. 2013 (AS 2012 3631).
@@ -819,33 +830,28 @@ seit 15. Jan. 2013 (AS 2012 3631, 2013 199).
 Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3175).
 SR 432.30
+Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
+SR 447.1
+SR 220
 
 11
 
 172.212.1
-Art. 16e38
+Art. 16f42
 
-Bundeskanzlei und eidgenössische Departemente
-
-Stiftung «Pro Helvetia»
-
-1 Aufgaben und Organisation der Stiftung «Pro Helvetia» sind im Bundesgesetz
-
-vom 17. Dezember 196539 betreffend die Stiftung «Pro Helvetia»geregelt.
-2 Das Personal der Pro Helvetia wird nach Obligationenrecht40 angestellt.
-
-Art. 16f41
+Bundesrat und Bundesverwaltung
 
 Swissmedic, Schweizerisches Heilmittelinstitut
 
-Aufgaben und Organisation von Swissmedic, dem Schweizerischen Heilmittelinstitut, sind im Heilmittelgesetz vom 15. Dezember 200042 und in der Organisationsverordnung vom 28. September 200143 für das Schweizerische Heilmittelinstitut
+Aufgaben und Organisation von Swissmedic, dem Schweizerischen Heilmittelinstitut, sind im Heilmittelgesetz vom 15. Dezember 200043 und in der Organisationsverordnung vom 28. September 200144 für das Schweizerische Heilmittelinstitut
 geregelt.
-Art. 16g44
+Art. 16g45
 
 Oberaufsichtskommission Berufliche Vorsorge
 
 Aufgaben und Organisation der Oberaufsichtskommission Berufliche Vorsorge sind
-im Bundesgesetz vom 25. Juni 198245 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge und im gestützt darauf erlassenen Organisations- und
+im Bundesgesetz vom 25. Juni 198246 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge und im gestützt darauf erlassenen Organisations- und
 Geschäftsreglement geregelt.
 
 4. Kapitel: Schlussbestimmungen
@@ -858,31 +864,29 @@ Art. 18
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 24. Februar 198846 über das Büro für die Gleichstellung von
+Die Verordnung vom 24. Februar 198847 über das Büro für die Gleichstellung von
 Frau und Mann wird aufgehoben.
 Art. 19
 
 Änderung bisherigen Rechts
 
-…47
+…48
+Art. 20
 
-38
-39
-40
-41
+Inkrafttreten
+
+Diese Verordnung tritt am 1. August 2000 in Kraft.
+
 42
 43
 44
 45
 46
 47
+48
 
 12
 
-Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3175).
-SR 447.1
-SR 220
 Eingefügt durch Anhang 3 Ziff. 4 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3175).
 SR 812.21
@@ -892,21 +896,3 @@ Eingefügt durch Ziff. I der V vom 10. Juni 2011, in Kraft seit 1. Aug. 2011
 SR 831.40
 [AS 1988 408]
 Die Änderungen können unter AS 2000 1837 konsultiert werden.
-
-Organisationsverordnung für das EDI
-
-Art. 20
-
-172.212.1
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. August 2000 in Kraft.
-
-13
-
-172.212.1
-
-14
-
-Bundeskanzlei und eidgenössische Departemente
