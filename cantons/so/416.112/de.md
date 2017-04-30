@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "416.112"
 title: "Verordnung über die Berufsbildung"
 lang: "de"
-version: "2014-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/416.112/versions/4235/show_as_json"
+version: "2017-05-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/416.112/versions/4584/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15710"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Berufsbildung
 
 (VBB)
 
-Vom 11.11.2008 (Stand 01.01.2014)
+Vom 11.11.2008 (Stand 01.05.2017)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -30,6 +30,10 @@ beschliesst:
 <sup>1</sup> Diese Verordnung regelt den Vollzug des Gesetzes über die Berufsbildung (GBB) vom 3. September 2008[^2].
 
 <sup>2</sup> Der Vollzug obliegt dem Amt für Berufsbildung, Mittel- und Hochschulen (nachfolgend Amt), sofern nicht ausdrücklich eine andere Instanz als zuständig bezeichnet ist.
+
+###### § 1<sup>bis</sup>\* Veröffentlichung von Daten erfolgreicher Prüfungsabsolventen und Prüfungsabsolventinnen
+
+<sup>1</sup> Das Amt kann Personendaten erfolgreicher Prüfungsabsolventen und Prüfungsabsolventinnen während einer Prüfungsperiode den Lehrbetrieben und den betroffenen Prüfungsabsolventen und Prüfungsabsolventinnen durch einen elektronischen Zugriff im Abrufverfahren zugänglich machen sowie in weiteren Medien veröffentlichen oder veröffentlichen lassen. Bekannt gegeben werden dürfen Name, Vorname und Beruf sowie der Lehrbetrieb. Noten und weitere Leistungsmessungen werden nicht veröffentlicht.
 
 # 2. Berufliche Grundbildung
 
@@ -607,12 +611,14 @@ GS 103, 136
 | 05.03.2013 | 01.01.2014 | § 24<sup>bis</sup> | eingefügt | GS 2013, 8 |
 | 05.03.2013 | 01.01.2014 | § 24<sup>ter</sup> | eingefügt | GS 2013, 8 |
 | 05.03.2013 | 01.01.2014 | § 31<sup>bis</sup> | eingefügt | GS 2013, 8 |
+| 21.02.2017 | 01.05.2017 | § 1<sup>bis</sup> | eingefügt | GS 2017, 3 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.11.2008 | 01.01.2009 | Erstfassung | GS 103, 136 |
+| § 1<sup>bis</sup> | 21.02.2017 | 01.05.2017 | eingefügt | GS 2017, 3 |
 | § 16 Abs. 3, f) | 03.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 54 |
 | § 16 Abs. 4, d) | 29.01.2013 | 01.08.2013 | eingefügt | GS 2013, 3 |
 | § 16 Abs. 5 | 29.01.2013 | 01.08.2013 | aufgehoben | GS 2013, 3 |
