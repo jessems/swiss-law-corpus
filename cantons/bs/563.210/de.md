@@ -3,463 +3,235 @@ jurisdiction: "BS"
 number: "563.210"
 title: "Verordnung zum Taxigesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/17770/de"
+version: "2017-05-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/563.210/versions/4132/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4123"
-format: "pdf"
+format: "lexwork"
 ---
 
-Taxiverordnung
-
 563.210
 
-Verordnung zum Taxigesetz 1) (Taxiverordnung)
-Vom 3. Dezember 1996 (Stand 1. Januar 2009)
+Verordnung zum Taxigesetz
+
+(Taxiverordnung)
+
+Vom 25. April 2017 (Stand 1. Mai 2017)
+
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf die §§ 21 und 22 des Taxigesetzes vom 17. Januar 1996 2),
+
+gestützt auf die §§ 14 und 15 des Gesetzes betreffend das Erbringen von Taxidienstleistungen (Taxigesetz) vom 3. Juni 2015[^1], unter Verweis auf seine Erläuterungen Nr. P161566,
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-§ 1.
-
-Vollzugsbehörden
-
-Die Verkehrsabteilung der Kantonspolizei wird mit dem Vollzug des
-Taxigesetzes (TG) und dessen Ausführungsbestimmungen beauftragt,
-soweit nicht ausdrücklich eine andere Behörde bestimmt wird.
-2
-Das Justiz- und Sicherheitsdepartement stellt dem Regierungsrat
-Anträge bezüglich der Mitglieder Taxifachkommission gemäss
-§ 14 TG und erlässt die Tarifordnung gemäss § 16 TG sowie das Prüfungsreglement gemäss § 12 Abs. 1 TG.
-1
-
-§ 2.
-
-Rekursinstanz
-
-Gegen Entscheide der Verkehrsabteilung der Kantonspolizei kann
-an das Justiz- und Sicherheitsdepartement rekurriert werden. Im übrigen gelten die Bestimmungen von § 41ff. des Gesetzes betreffend die
-Organisation des Regierungsrates und der Verwaltung des Kantons
-Basel-Stadt vom 22. April 1976.
-1
-
-§ 3.
-
-Taxifachkommission
-
-Die Taxifachkommission ist beschlussfähig, wenn wenigstens vier
-Mitglieder oder Ersatzmitglieder anwesend sind. Für Beschlüsse, die
-den für das Taxiwesen massgeblichen Gesamtarbeitsvertrag betreffen,
-ist die Anwesenheit des Mitglieds oder Ersatzmitglieds erforderlich,
-welches das Einigungsamt vertritt.
-2
-Beschlüsse werden mit einfachem Mehr der anwesenden Kommissionsmitglieder gefasst. Die oder der Vorsitzende trifft bei Stimmengleichheit den Stichentscheid.
-3
-Beschlüsse können auch auf dem Zirkulationsweg, jedoch nur einstimmig, erfolgen.
-1
-
-Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der Zuständigkeitsverordnung vom 9. 12. 2008, § 3 Ziff. 59 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110) ist die vorliegende Verordnung an die damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 1 Abs. 2; 2;
-13 Abs. 4; 23 Abs. 4).
-2)
-SG 563.200.
-1)
-
-1
-
-563.210
-
-Dienstleistungsgewerbe
-
-Über die Kommissionssitzungen ist ein Protokoll zu führen.
-Zur Prüfung von Gesuchen um Taxihalterbewilligungen tagt die Taxifachkommission wenigstens alle sechs Monate einmal.
-4
-5
-
-II. Taxihalterbewilligungen
-§ 4.
-
-Verfahren
+# I. Allgemeine Bestimmungen
 
-Gesuche um Taxihalterbewilligungen sind bei der Verkehrsabteilung
-der Kantonspolizei einzureichen. Sind die formellen gesetzlichen Voraussetzungen für die Bewilligungserteilung erfüllt, werden die Gesuche der Taxifachkommission zur Beurteilung unterbreitet. Auf deren
-Antrag erteilt oder verweigert die Verkehrsabteilung die Bewilligung.
-2
-Die Bewilligung kann verweigert werden, wenn Betreibungen in der
-Gesamthöhe eines Viertels des durch den Taxibetrieb voraussichtlich
-erzielbaren Jahresumsatzes offen sind.
-3
-Die Zusicherung einer Bewilligungserteilung gemäss § 10 Abs. 2 des
-Gesetzes ist in der Regel auf sechs Monate zu befristen. Können die
-Bewilligungsvoraussetzungen nicht innerhalb dieser Frist erfüllt werden, so ist die Bewilligung zu verweigern.
-1
+###### § 1 Zuständigkeiten
 
-§ 5.
+<sup>1</sup> Die Abteilung Verkehr der Kantonspolizei ist zuständig für den Vollzug des Taxigesetzes und dessen Ausführungsbestimmungen, soweit nicht ausdrücklich eine andere Behörde bestimmt wird.
 
-Personelle Gültigkeit
+<sup>2</sup> Das Justiz- und Sicherheitsdepartement erlässt gemäss § 8 Abs. 4 des Taxigesetzes das Taxiprüfungsreglement.
 
-Die Taxihalterbewilligung ist persönlich und nicht übertragbar. Die
-Verkehrsabteilung kann einer Bewilligungsübertragung ausnahmsweise zustimmen, insbesondere wenn der Taxibetrieb von einem nahen
-Verwandten weitergeführt werden soll, oder wenn lediglich die
-Rechtsform des Betriebs geändert wird.
-1
+###### § 2 Bewilligungsgesuche
 
-III. Inanspruchnahme von Allmend
-§ 6.
+<sup>1</sup> Die zuständige Behörde entscheidet in der Regel innert zwei Monaten nach Erhalt der vollständigen Unterlagen über das Gesuch.
 
-Öffentliche Standplätze
+<sup>2</sup> Die Beschaffung der erforderlichen Unterlagen obliegt der Gesuchstellerin oder dem Gesuchsteller. Die Unterlagen gemäss lit. a bis d dürfen bei Gesuchseinreichung nicht älter als drei Monate sein. Zu den erforderlichen Unterlagen gehören namentlich:
 
-Die öffentlichen Standplätze sind den A-Taxis vorbehalten. B-Taxis
-dürfen dort jedoch Fahrgäste aussteigen lassen.
-2
-A- und B-Taxis dürfen überdies dort, wo das Parkieren allgemein
-und unbeschränkt gestattet ist, sowie in der Blauen Zone unter Beachtung der Parkzeitbeschränkung aufgestellt werden, sofern sich innerhalb einer Distanz von hundert Metern kein öffentlicher Taxistandplatz befindet.
-3
-Die Benutzung öffentlicher Standplätze kann durch entsprechende
-Signalisation zeitlich befristet werden.
-4
-Für besondere Anlässe kann die Polizei bestehende Standplätze erweitern oder verlegen oder weitere Standplätze errichten. Die Einsatzzentralen sind darüber nach Möglichkeit zu informieren.
-1
+- a) Strafregisterauszug;
+- b) Auszug aus dem Eidgenössischen Register für Administrativmassnahmen;
+- c) Betreibungsregisterauszug über allfällige Betreibungen, Verlustscheine und Konkurse der letzten fünf Jahre;
+- d) allfälliger Handelsregisterauszug;
+- e) allfällig vorgeschriebene Nachweise über Deutschkenntnisse.
 
-2
+<sup>3</sup> Gesuchstellerinnen und Gesuchsteller mit Wohnsitz im Ausland oder solche, die in den letzten fünf Jahren vor der Einreichung eines Gesuchs keinen ständigen Wohnsitz in der Schweiz hatten, müssen auf Verlangen entsprechende Unterlagen im Sinne von Abs. 2 des derzeitigen oder bisherigen Wohnsitzstaates beibringen.
 
-Taxiverordnung
+# II. Öffentliche Standplätze
 
-§ 7.
+###### § 3 Benutzung der Standplätze
 
-563.210
+<sup>1</sup> Die Taxis sind in der Reihenfolge ihrer Ankunft auf dem Standplatz aufzustellen. Lücken sind durch Nachrücken der nächsten Taxis zu schliessen, vorbehältlich abweichender Regelungen.
 
-Benützung der Standplätze
+<sup>2</sup> Taxis dürfen auf Standplätzen nur zum Abwarten von Fahrgastaufträgen aufgestellt werden. Die Taxifahrerin oder der Taxifahrer hat jederzeit anwesend zu sein. Die Ausführung von Unterhaltsarbeiten ist auf den Standplätzen verboten.
 
-Die A-Taxis sind in der Reihenfolge ihrer Ankunft auf dem Standplatz aufzustellen. Lücken sind durch Nachrücken der nächsten Taxis
-aufzufüllen.
-2
-Alle auf dem Standplatz befindlichen Taxis stehen dem Publikum
-nach freier Wahl zur Verfügung. Vorbehalten bleibt der behördliche
-Erlass einer abweichenden Benützungsordnung für einzelne Standplätze.
-3
-Taxis dürfen auf den Standplätzen nur zur Entgegennahme von Aufträgen aufgestellt werden. Die Taxichauffeuse oder der Taxichauffeur
-haben jederzeit anwesend zu sein. Das Aufstellen von Taxis mit dem
-Schild «Ausser Betrieb» sowie die Ausführung von Unterhaltsarbeiten sind auf den Standplätzen verboten.
-1
+<sup>3</sup> Die Benutzung öffentlicher Standplätze kann durch eine entsprechende Signalisation zeitlich befristet werden.
 
-IV. Einsatzzentralen
-§ 8.
+<sup>4</sup> Für besondere Anlässe kann die Kantonspolizei bestehende Standplätze aufheben, verlegen oder weitere Standplätze errichten. Die Einsatzzentralen sind darüber nach Möglichkeit zu informieren.
 
-Aufgabe
+# III. Taxibetriebe und Einsatzzentralen
 
-Einsatzzentralen haben mit eigenen und/oder ihnen gesellschaftsbzw. vereinsrechtlich oder vertraglich angeschlossenen Taxis einen bedürfnisgerechten, vierundzwanzigstündigen Bestell- und Fahrdienst
-während des ganzen Jahres zu gewährleisten.
-1
+###### § 4 Finanzieller Leumund von Taxibetrieben und Einsatzzentralen
 
-§ 9.
+<sup>1</sup> Bei offenen Betreibungen in der Gesamthöhe eines Viertels des durch den Taxibetrieb oder die Einsatzzentrale voraussichtlich erzielbaren Jahresumsatzes ist grundsätzlich von einem getrübten finanziellen Leumund auszugehen. Die Bewilligung kann entzogen oder verweigert werden.
 
-Anforderungen
+###### § 5 Persönliche Gültigkeit der Taxibetriebs- und Einsatzzentralenbewilligung
 
-Einsatzzentralen haben sich für ihre im Schichtdienst tätigen Angestellten dem für das baselstädtische Taxigewerbe massgeblichen Gesamtarbeitsvertrag anzuschliessen.
-2
-Zur Erfüllung ihrer Aufgabe muss eine Einsatzzentrale
-a)
-über insgesamt mindestens zwanzig eigene oder angeschlossene Fahrzeuge verfügen;
-b)
-sicherstellen, dass jederzeit genügend Taxis im Einsatz sind; 3)
-c)
-bei weniger als fünfzig Fahrzeugen Personaleinsatzpläne führen;
-d)
-über eine Sprech- oder Datenfunkanlage verfügen, die es ermöglicht, Fahraufträge unverzüglich an die im Einsatz stehenden Taxis weiter zu leiten. Die Behörde kann andere, gleichwertige technische Kommunikationsmittel bewilligen.
-1
+<sup>1</sup> Die Bewilligungen sind persönlich und grundsätzlich nicht übertragbar.
 
-3)
+<sup>2</sup> Die zuständige Behörde kann einer Bewilligungsübertragung ausnahmsweise zustimmen, namentlich wenn der Taxibetrieb oder die Einsatzzentrale von einer nahe verwandten Person weitergeführt werden soll oder wenn sich lediglich die Rechtsform der Bewilligungsinhaberin oder des Bewilligungsinhabers ändert.
 
-§ 9 Abs. 2 lit. b redaktionell berichtigt.
+###### § 6 Allgemeine Pflichten der Taxibetriebe und Einsatzzentralen
 
-3
+<sup>1</sup> Die Bewilligungsinhaberinnen und -inhaber haben der zuständigen Behörde innerhalb von 14 Tagen Folgendes zu melden:
 
-563.210
+- a) Einsatzzentralen: allfällige Adressänderungen der Einsatzzentrale sowie Ein- und Austritte von Taxibetrieben;
+- b) Taxibetriebe: allfällige Adressänderungen des Taxibetriebs sowie allfällige Adressänderungen und Ein- und Austritte von Taxifahrerinnen und Taxifahrern.
 
-Dienstleistungsgewerbe
+<sup>2</sup> Die Taxibetriebe haben die Pflicht zur verantwortlichen Betriebsführung. Dazu gehört namentlich:
 
-V. Gesamtarbeitsvertrag
-§ 10.
+- a) der Einzug der Kontrollmittel;
+- b) die Überprüfung der Arbeits-, Lenk- und Ruhezeiteneinhaltungen ihrer Taxifahrerinnen und Taxifahrer;
+- c) die Überprüfung der Kontrollkarten auf deren Richtigkeit;
+- d) das Aufbewahren der Kontrollmittel am Geschäftssitz.
 
-Anschlussmöglichkeiten
+###### § 7 Besondere Pflichten der Einsatzzentralen
 
-Wo das Gesetz den Anschluss an den vom Einigungsamt für das
-baselstädtische Taxigewerbe als massgeblich bezeichneten Gesamtarbeitsvertrag verlangt, genügt auch der Anschluss an einen anderen,
-mindestens gleichwertigen, in Basel geltenden Gesamtarbeitsvertrag
-als Verbandsfirma oder als Nebenvertragskontrahentin.
-1
+<sup>1</sup> Eine Einsatzzentrale hat namentlich folgende Voraussetzungen zu erfüllen:
 
-§ 11.
+- a) Anschluss von mindestens 20 Fahrzeugen mit einer Taxibetriebsbewilligung des Kantons Basel-Stadt;
+- b) Führen eines Notrufsystems mit automatischer Koordinatenübermittlung;
+- c) Aufzeichnen aller Taxifahrten und Aufbewahren der Aufzeichnungen während 60 Tagen.
 
-Paritätische Kommission
+<sup>2</sup> Die Aufzeichnungen sind sicher aufzubewahren und gegen unrechtmässige Bearbeitung zu schützen. Sie sind auf Verlangen der zuständigen Behörde, insbesondere im verwaltungs- oder strafrechtlichen Verfahren, herauszugeben.
 
-Die Vertragsparteien des Gesamtarbeitsvertrages bestellen zur Anwendung und Durchsetzung des Gesamtarbeitsvertrages eine Paritätische Kommission. Diese setzt sich aus gleich vielen Vertreterinnen
-oder Vertretern der am Gesamtarbeitsvertrag beteiligten Arbeitgeberund Arbeitnehmerorganisationen zusammen.
-2
-Die Paritätische Kommission konstituiert sich selbst und erlässt ein
-Reglement.
-1
+<sup>3</sup> Die Einsatzzentrale muss erreichbar sein, solange ihre Taxis in Betrieb sind, um die Fahraufträge sowie andere Meldungen unverzüglich zu übermitteln und zu koordinieren.
 
-VI. Taxichauffeusen und -chauffeure
-§ 12.
+<sup>4</sup> Informationen der zuständigen Behörde und verkehrspolizeiliche Anordnungen sind den Taxibetreiberinnen und Taxibetreibern weiterzuleiten.
 
-Taxichauffeurbewilligung
+# IV. Taxifahrerinnen und Taxifahrer
 
-Wer ein Taxi führen will, bedarf zusätzlich zum eidgenössischen Führerausweis für gewerbsmässigen Personentransport einer baselstädtischen Taxichauffeurbewilligung.
-2
-Diese wird erteilt, wenn die Taxichauffeurprüfung bestanden wurde.
-3
-Die Bewilligung ist bei der Berufsausübung stets mitzuführen und
-den Kontrollorganen auf Verlangen vorzuweisen.
-1
+###### § 8 Taxiprüfung
 
-§ 13.
+<sup>1</sup> Die Taxiprüfung wird von Fachleuten aus der Verwaltung oder aus dem Gewerbe abgenommen.
 
-Taxichauffeurprüfung
+<sup>2</sup> Der Prüfungsstoff betreffend die kantonalrechtlichen, örtlichen und sprachlichen Kenntnisse und die Zuständigkeiten und Aufgaben sowie die wesentlichen Kriterien der Taxiprüfung werden im Taxiprüfungsreglement festgelegt.
 
-In der Taxichauffeurprüfung sind die für eine einwandfreie Berufsausübung notwendigen Kenntnisse in folgenden Fachgebieten nachzuweisen:
-a)
-Kantonale Taxivorschriften, namentlich bezüglich Arbeitsund Ruhezeit, Kontrollmittel, Taxitarifbestimmungen, Rechte
-und Pflichten der Chauffeusen und Chauffeure und Anforderungen an die Taxifahrzeuge;
-b)
-Deutschkenntnisse, die eine einfache Unterhaltung und namentlich eine klare Entgegennahme von Fahraufträgen erlauben;
-c)
-Ortskenntnisse über Basel und Umgebung, die zu einer
-einwandfreien Ausführung der Fahraufträge und namentlich
-zu einer geeigneten Wahl der Fahrstrecke befähigen.
-2
-Wird die Prüfung dreimal nicht bestanden, so ist eine weitere Prüfungszulassung frühestens nach Ablauf einer Wartefrist von zwei
-Jahren zulässig.
-1
+###### § 9 Pflichten und Verhalten der Taxifahrerinnen und Taxifahrer
 
-4
+<sup>1</sup> Die Taxifahrerinnen und Taxifahrer haben:
 
-Taxiverordnung
+- a) sich gegenüber der Kundschaft freundlich und hilfsbereit zu zeigen;
+- b) die kürzeste Fahrstrecke zum angegebenen Fahrziel zu fahren, es sei denn, die Kundschaft wünscht ausdrücklich eine andere Route;
+- c) das Fahrzeug täglich auf liegen gelassene Gegenstände zu kontrollieren und diese bei der Einsatzzentrale abzugeben, falls sie der Kundschaft nicht unmittelbar zurückgegeben werden können;
+- d) Güter in das Taxi ein- und auszuladen, wobei der Transport von Gegenständen, für welche das Taxi nicht geeignet ist, abgelehnt werden darf;
+- e) Kundschaft nicht durch Zurufe oder auf andere Weise anzulocken. Ebenso ist das «Wischen» im Sinne des Herumfahrens zur Anwerbung von Kundschaft verboten.
 
-563.210
+<sup>2</sup> Wird ein Taxi für andere Fahrten, namentlich Privatfahrten, verwendet, so ist die Taxikennlampe entweder zu entfernen oder abzudecken. Die Beleuchtung der Taxikennlampe ist auszuschalten, wenn das Taxi besetzt ist.
 
-Die Oberaufsicht über die Prüfung obliegt der Bewilligungsbehörde.
-Die Prüfung kann von Fachleuten sowohl aus der Verwaltung als auch
-aus dem Gewerbe abgenommen werden.
-4
-Die weiteren Einzelheiten betreffend Prüfungsanforderungen sowie
-die Durchführung der Prüfung werden in einem vom Justiz- und Sicherheitsdepartement zu erlassenden Prüfungsreglement geregelt.
-3
+# V. Taxifahrzeuge
 
-§ 14.
+###### § 10 Ausrüstung und Erscheinungsbild von Taxifahrzeugen
 
-Erscheinungsbild der Chauffeusen und Chauffeure
+<sup>1</sup> Als Taxi wird ein leichter Motorwagen zugelassen, der mindestens drei seitliche Türen und nicht mehr als acht Fahrgastplätze aufweist.
 
-Chauffeusen und Chauffeure verrichten den Fahrdienst ordentlich
-gekleidet und bemühen sich ganz allgemein um ein sauberes Erscheinungsbild.
-1
+<sup>2</sup> Auf dem Taxidachbalken ist eine beleuchtbare maisgelbe Taxikennlampe anzubringen. Die beleuchtete Fläche misst in der Projektion nach vorne und nach hinten je 550 cm² ±100 cm². Die Taxikennlampe enthält ausschliesslich die von der Behörde abgegebene amtliche Bewilligungsnummer und das in schwarzen, mindestens acht Zentimeter grossen Grossbuchstaben geschriebene Wort «TAXI».
 
-§ 15.
+<sup>3</sup> Der Name und die Telefonnummer der Einsatzzentrale sind gut sichtbar in mindestens sechs Zentimeter grossen Buchstaben auf den Vorder- und Rückseiten des Dachbalkens oder auf beiden Seiten des Taxis anzubringen. Anstelle oder zusätzlich zum Namen der Einsatzzentrale darf der Produktename auf dem Dachbalken angebracht werden. Weitere Beschriftungen, namentlich Name und Telefonnummer des Taxibetriebs, sind auf der Vorder- und Rückseite des Dachbalkens nicht erlaubt. Das Erscheinungsbild betreffend die Beschriftungen am Taxi und das Erscheinungsbild der Dachbalken ist von der jeweiligen Einsatzzentrale pro Produkt einheitlich zu gestalten.
 
-Namensschild
+<sup>4</sup> Jedes Taxi muss mit einem Debit- oder Kreditkartenzahlungssystem sowie einem elektronischen Quittierungssystem ausgerüstet sein.
 
-Chauffeusen und Chauffeure im Fahrdienst haben ein behördlich genehmigtes, gut lesbares Namensschild zu tragen, das wenigstens folgende Angaben enthält:
-– den ersten Buchstaben des Vornamens;
-– den oder die Geschlechtsnamen;
-– den Namen der Einsatzzentrale.
-2
-Die Bewilligungsbehörde kann im Einzelfall oder generell Vorschriften bezüglich Grösse, Farbe und Schrift erlassen.
-1
+<sup>5</sup> In jedem Taxi ist eine Kindersitzerhöhung mitzuführen.
 
-§ 16.
+<sup>6</sup> Die Tarifverordnung zum Taxigesetz (Taxitarifverordnung) vom 25. April 2017, das Prüfprotokoll des Taxameters und ein Stadtplan des Kantons Basel-Stadt mit eingezeichneter Kantonsgrenze sind mitzuführen und auf Verlangen der Kundschaft und den Kontrollorganen vorzuweisen.
 
-Transportpflicht
+<sup>7</sup> Die Fahrzeuge sind stets in betriebssicherem und sauberem Zustand zu halten.
 
-Die Beförderung von Personen und von Tieren darf nur abgelehnt
-werden, wenn bei deren Transport mit Personen- oder Sachschaden zu
-rechnen ist. Der Transport von Verunfallten sowie von Blindenführhunden darf nicht verweigert werden.
-2
-Die Chauffeuse oder der Chauffeur ist verpflichtet, Gepäckstücke
-von je bis 20 kg in das Taxi ein- und auszuladen. Der Transport von
-andern Gegenständen, für welche das Taxi nicht eingerichtet ist, kann
-abgelehnt werden.
-1
+###### § 11 Taxameter
 
-§ 17.
+<sup>1</sup> In jedem Taxi ist gut sichtbar ein beleuchteter Taxameter anzubringen. Für Taxameter gilt die Verordnung des EJPD über Taxameter vom 5. November 2013.
 
-Ausführung von Taxifahrten
+<sup>2</sup> Installation, Reparatur und Auswechslung von Taxametern sowie die Einstellung der Tarife und Zuschläge dürfen nur von Betrieben durchgeführt werden, die durch die zuständige Behörde ausdrücklich ermächtigt wurden.
 
-Bei Fahrten nach Tarif ist die Taxiuhr nach Belegen des Taxis von der
-Chauffeuse oder vom Chauffeur auf die entsprechende Taxe einzustellen.
-2
-Wurde das Taxi auf eine bestimmte Zeit bestellt, so kann die Taxiuhr
-auf diesen Zeitpunkt eingeschaltet werden.
-3
-Nach Beendigung der Fahrt hat die Chauffeuse oder der Chauffeur
-dem Fahrgast den auf der Taxiuhr angezeigten Fahrpreis zur Bezahlung bekannt zu geben; erst nach der Bezahlung darf der Fahrpreis auf
-der Taxiuhr gelöscht werden.
-1
+<sup>3</sup> Der Streckentarif und die Wartezeittaxe sind in Stufen von Fr. 0.10 steigend anzuzeigen.
 
-5
+<sup>4</sup> In der Betriebseinstellung Kasse darf die Gesamtsumme, die sich aus Fahrpreis sowie allfälligen Zuschlägen ergibt, maximal 30 Sekunden angezeigt werden.
 
-563.210
-§ 18.
+###### § 12 Informationen für die Kundschaft
 
-Dienstleistungsgewerbe
+<sup>1</sup> Die Taxifahrbewilligung ist während der Berufsausübung so anzubringen, dass Foto sowie Vor- und Nachname der Taxifahrerin oder des Taxifahrers für die Kundschaft gut sichtbar sind.
 
-Unzulässige Kundenanwerbung
+<sup>2</sup> Im Innern des Taxis sind von allen Fahrgastplätzen aus gut lesbar der Name und die Telefonnummer der Einsatzzentrale, der Name des Taxibetriebs sowie die Grundtaxe, Fahrtarife, Wartezeittaxe und allfällige Zuschläge anzubringen.
 
-Das Publikum darf nicht durch Zurufe oder auf ähnliche Weise angelockt werden. Ebenso ist das «Wischen», das nur der Kundenanwerbung dienende Befahren der Strassen ohne bestimmtes Fahrziel, verboten.
-1
+<sup>3</sup> Von aussen gut sichtbar sind auf der Beifahrerseite des Taxis die Grundtaxe, Fahrtarife, Wartezeittaxe anzubringen. Die Beschriftung muss sich klar erkennbar von der Fahrzeugfarbe abheben und mindestens ein Zentimeter Schrifthöhe betragen.
 
-§ 19.
+<sup>4</sup> Die Bekanntgabe der Preise richtet sich grundsätzlich nach der Verordnung über die Bekanntgabe von Preisen (Preisbekanntgabeverordnung, PBV) vom 11. Dezember 1978. Es sind die tatsächlichen Preise und nicht die in der Taxitarifverordnung geregelten Höchstpreise anzuzeigen.
 
-Anderweitige Fahrzeugverwendung
+# VI. Gebühren
 
-Wird ein Taxi für andere als Taxifahrten, zum Beispiel Privatfahrten,
-verwendet, so ist das Dachtransparent entweder zu entfernen oder zuzudecken. Bei vorübergehender Nichtverwendung, wie bei Ruhe- und
-Essenspausen, ist das Taxi durch ein Schild «Ausser Betrieb» deutlich
-zu kennzeichnen.
-1
+###### § 13 Gesuchsbehandlung
 
-VII. Taxifahrzeuge
-§ 20.
+<sup>1</sup> Für die Prüfung der Gesuche werden folgende Gebühren erhoben:
 
-Allgemeine Anforderungen
+- a) für die Taxibetriebsbewilligung
+- b) für die Einsatzzentralenbewilligung
+- c) für die Taxifahrbewilligung
 
-Ein Taxi im Sinn dieser Verordnung ist ein mindestens viertüriger,
-leichter Motorwagen mit nicht mehr als acht Fahrgastplätzen.
-2
-Die Bewilligungsbehörde kann ausnahmsweise auch anders ausgerüstete Fahrzeuge als Taxis zulassen.
-1
+###### § 14 Bewilligungserteilungen
 
-§ 21.
+<sup>1</sup> Für die Erteilung der Bewilligungen werden folgende Gebühren erhoben:
 
-Beschriftung
+- a) für die Taxibetriebsbewilligung
+- b) für die Einsatzzentralenbewilligung
+- c) für die Taxifahrbewilligung oder Duplikat
+- d) für die Jahresgebühr des Betriebs eines Taxis
 
-An Taxis sind aussen wenigstens auf zwei Seiten gut sichtbar mit
-mindestens sechs Zentimeter grosser Schrift Name und Telephonnummer der Einsatzzentrale anzubringen.
-2
-Im Innern des Taxis sind von allen Fahrgastplätzen aus gut lesbar der
-Name und die Telephonnummer der Einsatzzentrale, der Name der
-Taxihalterin oder des Taxihalters sowie die Fahrtarife anzubringen.
-3
-Die Bewilligungsbehörde kann im Einzelfall oder generell Vorschriften bezüglich Grösse, Farbe und Schrift erlassen.
-1
+###### § 15 Taxiprüfung
 
-§ 22.
+<sup>1</sup> Für die Administration und Prüfungsabnahme werden folgende Gebühren erhoben:
 
-Dachtransparent und Bewilligungsnummer
+- a) für die ganze Prüfung (Theorie und Praxis)
+- b) für die theoretische Nachprüfung
+- c) für die praktische Nachprüfung
 
-Auf dem Dach des Taxis ist ein mit der amtlichen Bewilligungsnummer versehenes, beleuchtbares Dachtransparent anzubringen. Bei Beginn der Dämmerung ist dieses zum Angebot von Fahrten zu beleuchten. Die Beleuchtung ist auszuschalten, wenn das Taxi besetzt ist.
-2
-Das Dachtransparent ist von maisgelber Farbe, die beleuchtete Fläche misst in der Projektion nach vorne und nach hinten je 5,5 dm²
-±1 dm² und hat neben der von der Behörde abzugebenden amtlichen
-Bewilligungsnummer ausschliesslich das in schwarzen, 8 bis 10 cm
-grossen lateinischen Lettern geschriebene Wort «TAXI» zu enthalten.
-1
+###### § 16 Erlass einer Verfügung
 
-§ 23.
+<sup>1</sup> Für den Erlass einer Verfügung wird eine Gebühr bis Fr. 700 erhoben.
 
-Taxiuhr
+###### § 17 Gebührenerhebung
 
-Jedes Taxi ist mit einer elektrischen oder elektronischen Taxiuhr auszurüsten.
-1
+<sup>1</sup> Die Jahresgebühr für den Betrieb eines Taxis gemäss § 14 Abs. 1 lit. d der Taxiverordnung ist im Voraus zu entrichten. Wird der Betrieb vor dem 1. Juli aufgegeben oder nach dem 30. Juni aufgenommen, so ist nur die Hälfte der Gebühr zu entrichten.
 
-6
+<sup>2</sup> Die Gebühr für die Taxiprüfung ist im Voraus zu entrichten. Sie wird zur Hälfte zurückerstattet, wenn die Prüfungsanmeldung spätestens zwei Arbeitstage vor der Prüfung zurückgezogen wird. Bei nicht bestandener Prüfung ist eine Rückerstattung der Gebühr ausgeschlossen.
 
-Taxiverordnung
+<sup>3</sup> Bezüglich Verzugszins und Mahngebühren gelten die Bestimmungen der Verordnung zum Gesetz über die Verwaltungsgebühren vom 20. Juni 1972.
 
-563.210
+# VII. Rechtsmittel
 
-Installation, Reparaturen, Auswechslung oder Umstellung von Taxiuhren auf einen neuen Tarif dürfen nur durch Betriebe ausgeführt
-werden, die von der Bewilligungsbehörde hiezu ausdrücklich ermächtigt sind.
-3
-Sowohl Halterinnen und Halter als auch Chauffeusen und Chauffeure von Taxis haben für den richtigen Gang der Taxiuhr zu sorgen. Ausser den in Abs. 2 genannten Betrieben ist es verboten, die Taxiuhr zu
-öffnen oder auf den Mechanismus anderweitig einzuwirken.
-4
-Weitere Einzelheiten werden in der vom Justiz- und Sicherheitsdepartement erlassenen Tarifordnung geregelt.
-2
+###### § 18 Rechtsmittelverfahren
 
-VIII. Gebühren
-§ 24.
-1
+<sup>1</sup> Das Rechtsmittelverfahren gegen auf das Taxigesetz und seine Ausführungsbestimmungen gestützte Verfügungen oder Entscheide richtet sich nach den Vorschriften des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz, OG) vom 22. April 1976.
 
-Für Taxihalterbewilligungen
+# VIII. Übergangs- und Schlussbestimmungen
 
-Die Gebühr für die Bewilligung eines Taxis beträgt pro Jahr für ein
-a)
-A-Taxi CHF 700
-b)
-B-Taxi CHF 250
+###### § 19 Übergangsbestimmungen
 
-§ 25.
+<sup>1</sup> Hängige Gesuche um Erteilung von Taxifahrbewilligungen sowie die diesbezüglichen Taxiprüfungen werden nach dem bisherigen Recht behandelt bzw. durchgeführt. Die Prüfungskandidatinnen und –kandidaten können schriftlich bindend beantragen, die Taxiprüfung nach den neuen Bestimmungen zu absolvieren, unabhängig davon, ob bereits einzelne Prüfungen nach altem Recht absolviert wurden.
 
-Für Taxichauffeurbewilligungen und -prüfungen
+<sup>2</sup> Die bisherigen Taxichauffeurbewilligungen werden durch neue Taxifahrbewilligungen ersetzt. Bis dahin sind die bisherigen Namensschilder im Sinne von § 12 Abs. 1 der Taxiverordnung zu verwenden.
 
-Die Gebühr für eine Taxichauffeurbewilligung beträgt CHF 100 und
-für Änderungen, Ergänzungen und Duplikate CHF 30.
-2
-Die Gebühren für die Taxichauffeurprüfungen werden innerhalb eines Rahmens von CHF 50 bis CHF 800 im Prüfungsreglement festgelegt.
-1
+<sup>3</sup> Hängige Gesuche um Erteilung von Taxibetriebsbewilligungen werden nach neuem Recht behandelt.
 
-§ 26.
+<sup>4</sup> Für technische Anpassungen an den Taxametern sowie für vorgeschriebene Tarifinformationen im Fahrzeug wird eine Übergangsfrist von drei Monaten nach Inkrafttreten der Taxiverordnung gewährt. Im Taxameter nicht programmierte oder nach Taxitarifverordnung aufgehobene Tarife und Zuschläge dürfen mit Inkrafttreten der Taxiverordnung und der Taxitarifverordnung nicht bzw. nicht mehr verlangt werden.
 
-Für Gesellschaftswagenbewilligungen
+<sup>5</sup> Änderungen betreffend Ausrüstung der Taxifahrzeuge sowie deren Erscheinungsbild sind spätestens mit Erteilung der Einsatzzentralenbewilligung gemäss § 17 Abs. 2 des Taxigesetzes umzusetzen.
 
-Gebühr für die Bewilligung eines Gesellschaftswagens beträgt pro
-Jahr für einen
-a)
-Gesellschaftswagen mit bis zu 15 Sitzplätzen
-CHF 225
-b)
-Gesellschaftswagen mit mehr als 15 Sitzplätzen
-CHF 450
-1
+<sup>6</sup> Für Inhaber der bisherigen Taxihalterbewilligungen der Kategorie B (nachfolgen B-Taxis) gilt die Umsetzungsfrist von Abs. 5 lediglich in Bezug auf die Einführung von Debit- oder Kreditkartenzahlungssystemen sowie elektronische Quittierungssysteme und das Mitführen der obligatorischen Kindersitzerhöhung. Die neuen Vorschriften gelten für B-Taxis auch während der Übergangsfrist von § 17 Abs. 1 des Taxigesetzes. Hiervon ausgenommen sind die im Zusammenhang mit der Bewilligung stehenden Rechte und Pflichten.
 
-§ 27.
+Schlussbestimmung
 
-Gebührenerhebung
+Diese Verordnung ist zu publizieren; sie tritt am 1. Mai 2017 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung zum Taxigesetz (Taxiverordnung) vom 3. Dezember 1996 aufgehoben.
 
-Die Gebühren für die Taxihalter- und Gesellschaftswagenbewilligungen sind für ein Kalenderjahr im voraus zu entrichten; wird der
-Betrieb vor dem 1. Juli aufgegeben oder nach dem 30. Juni aufgenommen, so ist nur die Hälfte der Gebühr zu entrichten.
-2
-Die Gebühren und deren Erhebung für eidgenössisch oder kantonal
-konzessionierte Gesellschaftswagen werden im Rahmen des Konzessionsverfahrens geregelt.
-3
-Bezüglich Verzugszins und Mahngebühren gelten die Bestimmungen
-in § 14 b der Verordnung zum Verwaltungsgebührengesetz. 4)
-1
+KB 29.04.2017
 
-4)
+# Änderungstabelle - Nach Beschluss
 
-§ 27 Abs. 3 beigefügt durch RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 25.04.2017 | 01.05.2017 | Erlass | Erstfassung | KB 29.04.2017 |
 
-7
+# Änderungstabelle - Nach Artikel
 
-563.210
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.04.2017 | 01.05.2017 | Erstfassung | KB 29.04.2017 |
 
-Dienstleistungsgewerbe
-
-IX. Übergangs- und Schlussbestimmungen
-§ 28.
-
-Übergangsbestimmungen
-
-Bis zum 31. Dezember 1996 eingereichte Gesuche um Erteilung von
-Taxihalterbewilligungen werden nach den Bestimmungen des Gesetzes betreffend den Betrieb von Taxis und Gesellschaftswagen im
-Kanton Basel-Stadt vom 30. Juni 1972 behandelt.
-2
-Taxichauffeusen und -chauffeure, die schon vor der Wirksamkeit dieser Verordnung diesen Beruf ausgeübt haben, aber nicht von Gesetzes
-wegen vom Absolvieren der Taxichauffeurprüfung befreit sind, haben
-diese innert einem Jahr abzulegen.
-1
-
-§ 29.
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 9. April 1973 zum Gesetz betreffend den
-Betrieb von Taxis und Gesellschaftswagen im Kanton Basel-Stadt
-vom 30. Juni 1972 sowie das Geschäftsreglement für die Fachkommission für das Taxiwesen vom 13. Februar 1973 werden aufgehoben.
-1
-
-Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar 1997
-wirksam.
-
-8
+[^1]: SG 563.200
