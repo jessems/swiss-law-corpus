@@ -4,8 +4,8 @@ sr: "817.023.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/812"
 title: "Verordnung des EDI vom 23. November 2005 über Aerosolpackungen"
 lang: "de"
-version: "2010-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/812/20101201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-812-20101201-de-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/812/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-812-20170501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,11 @@ Verordnung des EDI
 
 817.023.61
 
-vom 23. November 2005 (Stand am 1. Dezember 2010)
+vom 23. November 2005 (Stand am 1. Mai 2017)
 
 Das Eidgenössische Departement des Innern (EDI),
-gestützt auf die Artikel 31 Absatz 5 und 45 Absatz 2 der Lebensmittel- und
-Gebrauchsgegenständeverordnung vom 23. November 20052 (LGV),
+gestützt auf Artikel 47 Absatz 5 und auf Artikel 70 der Lebensmittel- und
+Gebrauchsgegenständeverordnung vom 16. Dezember 20162 (LGV),3
 verordnet:
 
 1. Abschnitt: Geltungsbereich und Definitionen
@@ -26,9 +26,7 @@ Art. 1
 
 Geltungsbereich
 
-1 Diese Verordnung gilt für Aerosolpackungen3 im Sinne von Artikel 45 Absatz 1
-
-LGV.
+1 Diese Verordnung gilt für Aerosolpackungen im Sinne von Artikel 69 LGV.4
 2 Sie gilt nicht für Aerosolpackungen, deren Behälter folgende Gesamtfassungs-
 
 volumen aufweisen:
@@ -63,8 +61,11 @@ Fassung gemäss Ziff. I der V des EDI vom 3. Nov. 2010, in Kraft seit 1. Dez. 20
 2
 SR 817.02
 3
-Ausdruck gemäss Ziff. I der V des EDI vom 3. Nov. 2010, in Kraft seit 1. Dez. 2010
-(AS 2010 5079). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I der V des EDI vom 16. Dez. 2016, in Kraft seit 1. Mai 2017
+(AS 2017 1633).
+4
+Fassung gemäss Ziff. I der V des EDI vom 16. Dez. 2016, in Kraft seit 1. Mai 2017
+(AS 2017 1633).
 
 1
 
@@ -72,8 +73,8 @@ Ausdruck gemäss Ziff. I der V des EDI vom 3. Nov. 2010, in Kraft seit 1. Dez. 2
 
 Lebensmittel und Gebrauchsgegenstände
 
-2. Abschnitt: Allgemeine Anforderungen4
-Art. 2a5
+2. Abschnitt: Allgemeine Anforderungen5
+Art. 2a6
 
 Gefahrenanalyse
 
@@ -82,7 +83,7 @@ Gefahrenanalyse
 Gefahren von seinen oder ihren Aerosolpackungen ausgehen aufgrund:
 a.
 
-der Entzündlichkeit im Sinne von Anhang 1 Ziffern 8 und 9;
+der Entzündbarkeit7 im Sinne von Anhang 1 Ziffern 8 und 9;
 
 b.
 
@@ -101,7 +102,7 @@ Art. 3
 
 Bau und Ausrüstung
 
-1 Das Material, aus dem die Aerosolbehälter6 und die Ventile hergestellt sind, muss
+1 Das Material, aus dem die Aerosolbehälter8 und die Ventile hergestellt sind, muss
 
 korrosionsbeständig sein.
 2 Es darf keine nachteilig wirkenden Bestandteile an den Inhalt abgeben.
@@ -129,24 +130,27 @@ die Richtung des Sprühstrahls eindeutig erkennbar machen.
 
 5 Bei 50 °C darf das Volumen der flüssigen Phase nicht mehr als 90 Prozent des
 
-Nettofassungsvolumens einnehmen.7
+Nettofassungsvolumens einnehmen.9
 
-4
 5
 6
 7
+8
+9
 
 2
 
 Ursprünglich vor Art. 3.
 Eingefügt durch Ziff. I der V des EDI vom 3. Nov. 2010, in Kraft seit 1. Dez. 2010
 (AS 2010 5079).
+Ausdruck gemäss Ziff. I der V des EDI vom 16. Dez. 2016, in Kraft seit 1. Mai 2017
+(AS 2017 1633). Diese Änderung wurde im ganzen Erlass berücksichtigt.
 Ausdruck gemäss Ziff. I der V des EDI vom 3. Nov. 2010, in Kraft seit 1. Dez. 2010
 (AS 2010 5079). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 Eingefügt durch Ziff. I der V des EDI vom 3. Nov. 2010, in Kraft seit 1. Dez. 2010
 (AS 2010 5079).
 
-Aerosolpackungen
+Aerosolpackungen. V des EDI
 
 Art. 4
 
@@ -180,7 +184,7 @@ betragen.
 vorgesehen sind, müssen einem Prüfüberdruck von mindestens 12 bar standhalten.
 4 Glasbehälter, die zur Füllung mit verflüssigtem Gas vorgesehen sind, müssen
 einem Prüfüberdruck von mindestens 10 bar standhalten.
-5 …8
+5 …10
 6 Für die Abfüllung gelten folgende Anforderungen:
 
 a.
@@ -204,11 +208,12 @@ Ungeschützte Glasbehälter
 
 abgefüllt werden.
 2 Das Gesamtfassungsvolumen solcher Glasbehälter darf 150 ml nicht überschreiten.
+3 Der Prüfüberdruck muss mindestens 12 bar betragen.
 
-8
+10
 
-Aufgehoben durch Ziff. I der V des EDI vom 3. Nov. 2010, mit Wirkung seit 1. Dez.
-2010 (AS 2010 5079).
+Aufgehoben durch Ziff. I der V des EDI vom 3. Nov. 2010, mit Wirkung seit
+1. Dez. 2010 (AS 2010 5079).
 
 3
 
@@ -216,8 +221,7 @@ Aufgehoben durch Ziff. I der V des EDI vom 3. Nov. 2010, mit Wirkung seit 1. Dez
 
 Lebensmittel und Gebrauchsgegenstände
 
-3 Der Prüfüberdruck muss mindestens 12 bar betragen.
-4 …9
+4 …11
 5 Für die Abfüllung gelten folgende Anforderungen:
 
 a.
@@ -237,14 +241,14 @@ Fassungsvolumen
 
 Das Gesamtfassungsvolumen von Aerosolpackungen mit Metallbehältern darf
 1000 ml nicht übersteigen.
-Art. 810
+Art. 812
 
 Abfüllung
 
 1 Bei 50 °C darf der Druck der Aerosolpackungen mit Metallbehältern 12 bar nicht
 
 überschreiten.
-2 Enthält das Aerosol kein entzündliches Gas im Sinne von Anhang 1 Ziffer 8.1
+2 Enthält das Aerosol kein entzündbares13 Gas im Sinne von Anhang 1 Ziffer 8.1
 
 Buchstabe c, so darf der zulässige Druck bei 50 °C höchstens 13,2 bar betragen.
 Art. 9
@@ -258,22 +262,25 @@ werden sollen, muss der Prüfüberdruck mindestens 10 bar betragen.
 
 werden sollen, muss der Prüfüberdruck um 50 Prozent höher sein als der Innendruck
 bei 50 °C.
-Art. 1011
+Art. 1014
 
-9
-10
 11
+12
+13
+14
 
 4
 
-Aufgehoben durch Ziff. I der V des EDI vom 3. Nov. 2010, mit Wirkung seit 1. Dez.
-2010 (AS 2010 5079).
+Aufgehoben durch Ziff. I der V des EDI vom 3. Nov. 2010, mit Wirkung seit
+1. Dez. 2010 (AS 2010 5079).
 Fassung gemäss Ziff. I der V des EDI vom 3. Nov. 2010, in Kraft seit 1. Dez. 2010
 (AS 2010 5079).
-Aufgehoben durch Ziff. I der V des EDI vom 3. Nov. 2010, mit Wirkung seit 1. Dez.
-2010 (AS 2010 5079).
+Ausdruck gemäss Ziff. I der V des EDI vom 16. Dez. 2016, in Kraft seit 1. Mai 2017
+(AS 2017 1633). Diese Änderung wurde im ganzen Erlass berücksichtigt.
+Aufgehoben durch Ziff. I der V des EDI vom 3. Nov. 2010, mit Wirkung seit
+1. Dez. 2010 (AS 2010 5079).
 
-Aerosolpackungen
+Aerosolpackungen. V des EDI
 
 817.023.61
 
@@ -293,26 +300,21 @@ Art. 12
 
 Zulässige Treibmittel
 
-1 Treibmittel, welche in Aerosolpackungen verwendet werden, die Lebensmittel,
+1 Treibmittel, die in Aerosolpackungen verwendet werden, die Lebensmittel, Kos-
 
-Kosmetika, Luftverbesserungsmittel oder andere Haushaltprodukte enthalten, dürfen
-die menschliche Gesundheit nicht gefährden.
+metika oder andere Gebrauchsgegenstände enthalten, dürfen die Gesundheit nicht
+gefährden.15
 2 Je nach Anwendungsgebiet sind die Treibmittel nach Anhang 4 zulässig.
 
-Art. 13
-
-Bewilligung weiterer Treibmittel
-
-1 Das Bundesamt für Gesundheit (BAG) kann auf Gesuch hin weitere Treibmittel
-
-bewilligen, wenn sie keine grössere Toxizität aufweisen als der übrige Inhalt.
-2 Es
-
-befristet die Bewilligung und veröffentlicht sie im Schweizerischen Handelsamtsblatt.
+Art. 1316
 
 7. Abschnitt: Kennzeichnung
 Art. 14
 1 Auf den Aerosolpackungen müssen folgende Angaben angebracht werden:
+
+15
+16
+17
 
 a.
 
@@ -325,99 +327,97 @@ das Warenlos;
 
 c.
 
-der Hinweis: «Behälter steht unter Druck. Vor Sonnenbestrahlung und Temperaturen über 50 °C schützen. Auch nach Gebrauch nicht gewaltsam öffnen
-oder verbrennen»;
+unabhängig vom Inhalt:
+1. der Gefahrenhinweis H229 «Behälter steht unter Druck: Kann bei Erwärmung bersten»,
+2. die Sicherheitshinweise P210 und P251 gemäss Anhang IV Teil 1 Tabelle 6.2 der Verordnung (EG) Nr. 1272/200817 (Verordnung EU-CLP)
 
-d.12 wenn das Aerosol als «entzündlich» oder «hochentzündlich» entsprechend
-den Kriterien nach Anhang 1 Ziffer 9 eingestuft wird:
-
-12
-
-Fassung gemäss Ziff. I der V des EDI vom 3. Nov. 2010, in Kraft seit 1. Dez. 2010
-(AS 2010 5079).
+Fassung gemäss Ziff. I der V des EDI vom 16. Dez. 2016, in Kraft seit 1. Mai 2017
+(AS 2017 1633).
+Aufgehoben durch Ziff. I der V des EDI vom 16. Dez. 2016, mit Wirkung seit
+1. Mai 2017 (AS 2017 1633).
+Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom
+16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen
+und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und
+1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006
 
 5
 
 817.023.61
 
+3.
+4.
+5.
+
 Lebensmittel und Gebrauchsgegenstände
 
-1.
+in der Fassung gemäss Anhang 2 Ziffer 1 der Chemikalienverordnung
+vom 5. Juni 201518 (ChemV),
+die Sicherheitshinweise P410 und P412 gemäss Anhang IV Teil 1 Tabelle 6.4 der Verordnung EU-CLP in der Fassung gemäss Anhang 2
+Ziffer 1 ChemV,
+ist die Aerosolpackung ein Massenprodukt: der Sicherheitshinweis
+P102 gemäss Anhang IV Teil 1 Tabelle 6.1 der Verordnung EU-CLP in
+der Fassung gemäss Anhang 2 Ziffer 1 ChemV,
+zusätzliche Sicherheitshinweise, welche die Konsumentinnen und Konsumenten über die vom Produkt ausgehenden spezifischen Gefahren informieren; wird der Aerosolpackung eine separate Gebrauchsanweisung
+beigefügt, so müssen die zusätzlichen Sicherheitshinweise darin enthalten sein;
 
-das Flammensymbol gemäss Anhang 1 der Chemikalienverordnung
-vom 18. Mai 200513 (ChemV) mit dem Hinweis «entzündlich» oder
-«hochentzündlich»; die S-Sätze S2 und S16 gemäss Anhang 1 Ziffer 3
-ChemV und der Hinweis «Nicht gegen Flamme oder auf glühenden
-Gegenstand sprühen», oder
-das GHS-Piktogramm mit dem Signalwort und Gefahrenhinweis und
-den Sicherheitshinweisen gemäss Tabelle 2.3.2 der Verordnung (EG)
-Nr. 1272/200814 sowie dem Hinweis «Nicht gegen Flamme oder auf
-glühenden Gegenstand sprühen»;
+d.
 
-2.
+wird das Aerosol entsprechend den Kriterien in Anhang 1 Ziffer 9 als «nicht
+entzündbar» eingestuft: der Warnhinweis «Achtung»;
 
-e.15 zusätzliche Sicherheitshinweise, welche die Konsumentinnen und Konsumenten über die weiteren Gefahren des Produktes informieren; wird der
-Aerosolpackung eine separate Gebrauchsanleitung beigefügt, so müssen die
-zusätzlichen Sicherheitshinweise darin enthalten sein.
-2 Enthält die Aerosolpackung entzündliche Bestandteile entsprechend der Definition
+e.
 
-in Anhang 1 Ziffer 8, gilt sie jedoch nicht als «entzündlich» oder «hochentzündlich»
+wird das Aerosol entsprechend den Kriterien in Anhang 1 Ziffer 9 als « entzündbar» eingestuft: der Warnhinweis «Achtung» und die weiteren Kennzeichnungselemente für entzündbare Aerosole der Kategorie 2 gemäss Anhang I Tabelle 2.3.2 der Verordnung EU-CLP in der Fassung gemäss
+Anhang 2 Ziffer 1 ChemV;
+
+f.
+
+wird das Aerosol entsprechend den Kriterien in Anhang 1 Ziffer 9 als
+«hochentzündbar» eingestuft: der Warnhinweis «Gefahr» und die weiteren
+Kennzeichnungselemente für entzündbare Aerosole der Kategorie 1 gemäss
+Anhang I Tabelle 2.3.2 der Verordnung EU-CLP in der Fassung gemäss Anhang 2 Ziffer 1 ChemV;
+
+g.
+
+zusätzliche Sicherheitshinweise, welche die Konsumentinnen und Konsumenten über weitere vom Produkt ausgehende Gefahren informieren; wird
+der Aerosolpackung eine separate Gebrauchsanweisung beigefügt, so müssen die zusätzlichen Sicherheitshinweise darin enthalten sein.19
+
+2 Enthält die Aerosolpackung entzündbare Bestandteile entsprechend der Definition
+
+in Anhang 1 Ziffer 8, gilt sie jedoch nicht als «entzündbar» oder «hochentzündbar»
 gemäss den Kriterien nach Anhang 1 Ziffer 9, so muss auf der Aerosolpackung oder
 dem Etikett gut sichtbar, deutlich lesbar und unverwischbar die Menge der in der
-Aerosolpackung enthaltenen entzündlichen Bestandteile wie folgt angegeben werden: «Enthält x Massenprozent entzündliche Bestandteile».16
-3 Die Angaben nach Absatz 1 Buchstaben c–e müssen:
+Aerosolpackung enthaltenen entzündbaren Bestandteile wie folgt angegeben werden: «Enthält x Massenprozent entzündbare Bestandteile».20
+3 Die Angaben nach Absatz 1 Buchstaben c–e müssen sich deutlich vom übrigen
 
-a.
-
-in zwei Amtssprachen erfolgen;
-
-b.
-
-sich deutlich vom übrigen Text abheben.17
-
-4 Bei Aerosolpackungen mit einem Volumen von weniger als 150 ml können die
-
-Angaben nach den Absätzen 1–3 auf einer Zusatzetikette oder einem Beipackzettel
-angebracht werden.18
-5 …19
-
-13
-14
-
-15
-16
-17
+Text abheben.21
 18
 19
+20
+21
 
 6
 
 SR 813.11
-Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom
-16. Dez. 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und
-Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG
-und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008,
-S. 1, geändert durch Verordnung (EG) Nr. 790/2009, ABl. L 235 vom 5.9.2009, S. 1.
+Fassung gemäss Ziff. I der V des EDI vom 16. Dez. 2016, in Kraft seit 1. Mai 2017
+(AS 2017 1633).
 Fassung gemäss Ziff. I der V des EDI vom 3. Nov. 2010, in Kraft seit 1. Dez. 2010
 (AS 2010 5079).
-Fassung gemäss Ziff. I der V des EDI vom 3. Nov. 2010, in Kraft seit 1. Dez. 2010
-(AS 2010 5079).
-Fassung gemäss Ziff. I der V des EDI vom 3. Nov. 2010, in Kraft seit 1. Dez. 2010
-(AS 2010 5079).
-Fassung gemäss Ziff. I der V des EDI vom 3. Nov. 2010, in Kraft seit 1. Dez. 2010
-(AS 2010 5079).
-Aufgehoben durch Ziff. I der V des EDI vom 3. Nov. 2010, mit Wirkung seit 1. Dez.
-2010 (AS 2010 5079).
+Fassung gemäss Ziff. I der V des EDI vom 16. Dez. 2016, in Kraft seit 1. Mai 2017
+(AS 2017 1633 2289).
 
-Aerosolpackungen
+Aerosolpackungen. V des EDI
 
 817.023.61
 
-8. Abschnitt: Aerosolpackungen für spezielle Anwendungszwecke
-Art. 1520
-Aerosolpackungen, die für spezielle Anwendungszwecke bestimmt sind und den
-Anforderungen dieser Verordnung nicht entsprechen, bedürfen der Genehmigung
-durch die kantonale Vollzugsbehörde.
+4 Bei Aerosolpackungen mit einem Volumen von weniger als 150 ml können die
+
+Angaben nach den Absätzen 1–3 auf einer Zusatzetikette oder einem Beipackzettel
+angebracht werden.22
+5 …23
+
+8. Abschnitt: …
+Art. 1524
 
 9. Abschnitt: Kontrolle sowie Transport und Lagerung
 Art. 16
@@ -427,9 +427,9 @@ Kontrolle
 1 Für die Einhaltung der Anforderungen dieser Verordnung ist der Abfüllbetrieb
 
 oder die Importeurin der fertigen Aerosolpackung in der Schweiz verantwortlich.
-2 Aerosolpackungen sind gemäss Anhang Ziffer 6 der Richtlinie 75/324/EWG21 zu
+2 Aerosolpackungen sind gemäss Anhang Ziffer 6 der Richtlinie 75/324/EWG25 zu
 
-prüfen.22
+prüfen.26
 3 Ist die Person nach Absatz 1 nicht in der Lage, die vorgeschriebenen Prüfungen
 
 selber durchzuführen, so muss sie diese durch ein amtliches Laboratorium der Lebensmittelkontrolle, das Eidgenössische Gefahrengutinspektorat (EGI) oder durch
@@ -443,33 +443,31 @@ Transport und Lagerung
 Für den Transport und die Lagerung von Aerosolpackungen gelten folgende Vorschriften:
 a.
 
-das Übereinkommen vom 9. Mai 198023 über den internationalen Eisenbahnverkehr (COTIF);
+das Übereinkommen vom 9. Mai 198027 über den internationalen Eisenbahnverkehr (COTIF);
 
-b.24 das Personenbeförderungsgesetz vom 20. März 200925;
-c.
-
-20
-21
-
+b.28 das Personenbeförderungsgesetz vom 20. März 200929;
 22
 23
 24
 25
-26
 
-das Strassenverkehrsgesetz vom 19. Dezember 195826;
+26
+27
+28
 
 Fassung gemäss Ziff. I der V des EDI vom 3. Nov. 2010, in Kraft seit 1. Dez. 2010
 (AS 2010 5079).
-Richtlinie 75/324/EWG des Rates vom 20. Mai 1975 zur Angleichung der Rechtsvorschriften der Mitgliedsstaaten über Aerosolpackungen, ABl. L 147 vom 9.6.1975, S. 40,
-geändert durch Richtlinie 2008/47/EG, ABl. L 96 vom 9.4.2008, S. 15.
+Aufgehoben durch Ziff. I der V des EDI vom 3. Nov. 2010, mit Wirkung seit
+1. Dez. 2010 (AS 2010 5079).
+Aufgehoben durch Ziff. I der V des EDI vom 16. Dez. 2016, mit Wirkung seit
+1. Mai 2017 (AS 2017 1633).
+Richtlinie 75/324/EWG des Rates vom 20. Mai 1975 zur Angleichung der Rechtsvorschriften der Mitgliedsstaaten über Aerosolpackungen, ABl. L 147 vom 9.6.1975,
+S. 40, geändert durch Richtlinie 2008/47/EG, ABl. L 96 vom 9.4.2008, S. 15.
 Fassung gemäss Ziff. I der V des EDI vom 3. Nov. 2010, in Kraft seit 1. Dez. 2010
 (AS 2010 5079).
 SR 0.742.403.1
 Fassung gemäss Ziff. I der V des EDI vom 3. Nov. 2010, in Kraft seit 1. Dez. 2010
 (AS 2010 5079).
-SR 745.1
-SR 741.01
 
 7
 
@@ -477,9 +475,13 @@ SR 741.01
 
 Lebensmittel und Gebrauchsgegenstände
 
+c.
+
+das Strassenverkehrsgesetz vom 19. Dezember 195830;
+
 d.
 
-das Europäische Übereinkommen vom 30. September 195727 über die internationale Beförderung gefährlicher Güter auf der Strasse (ADR);
+das Europäische Übereinkommen vom 30. September 195731 über die internationale Beförderung gefährlicher Güter auf der Strasse (ADR);
 
 e.
 
@@ -487,51 +489,60 @@ die Vorschriften der zuständigen Kantons- und Gemeindebehörden.
 
 10. Abschnitt: Anpassung der Anhänge
 Art. 18
-Das BAG passt die Anhänge dieser Verordnung regelmässig dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspartner der
+1 Das BLV passt die Anhänge dieser Verordnung regelmässig dem Stand von Wis-
+
+senschaft und Technik sowie dem Recht der wichtigsten Handelspartner der
 Schweiz an.
+2 Es kann dabei Übergangsfristen festlegen.32
 
 11. Abschnitt: Schlussbestimmungen
 Art. 19
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EDI vom 26. Juni 199528 über Druckgaspackungen wird aufgehoben.
+Die Verordnung des EDI vom 26. Juni 199533 über Druckgaspackungen wird aufgehoben.
 Art. 20
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-Übergangsbestimmung zur Änderung vom 3. November 201029
-Aerosolpackungen dürfen noch bis zum 31. Mai 2011 (6 Monate nach Inkrafttreten)
-nach bisherigem Recht geprüft und bis zum 30. November 2011 (12 Monate nach
-Inkrafttreten) nach bisherigem Recht an Konsumentinnen und Konsumenten abgegeben werden.
+Übergangsbestimmung zur Änderung vom 3. November 201034
 
-27
-28
 29
+30
+31
+32
+33
+34
 
 8
 
+SR 745.1
+SR 741.01
 SR 0.741.621
+Eingefügt durch Ziff. I der V des EDI vom 16. Dez. 2016, in Kraft seit 1. Mai 2017
+(AS 2017 1633).
 [AS 1995 3434, 2002 836, 2005 3389 Ziff. II 5]
-AS 2010 5079
+Aufgehoben durch Ziff. II der V des EDI vom 16. Dez. 2016, mit Wirkung seit
+1. Mai 2017 (AS 2017 1633).
 
-Aerosolpackungen
+Aerosolpackungen. V des EDI
 
 817.023.61
-Anhang 130
+Anhang 135
 (Art. 2 und 14 Abs. 2)
 
 Definitionen
 1
 
 Druck
-Druck ist der in bar ausgedrückte Innendruck (Überdruck).
 
 2
 
 Prüfüberdruck
+
+Druck ist der in bar ausgedrückte Innendruck (Überdruck).
 Prüfüberdruck ist der Druck, dem der leere Aerosolbehälter während
 25 Sekunden ausgesetzt werden kann, ohne dass Undichtigkeiten auftreten
 und ohne dass, im Falle von Metall- und Kunststoffbehältern, die Behälter
@@ -567,140 +578,95 @@ Prüf- und Berstdrücke.
 
 8
 
-Entzündliche Bestandteile
+Entzündbare Bestandteile
 
 8.1
 
-Der Inhalt von Aerosolpackungen gilt als entzündlich, sobald er einen der
-folgenden als entzündlich eingestuften Bestandteilen enthält:
-a.
-
-30
-
-entzündliche Flüssigkeiten: eine Flüssigkeit mit einem Flammpunkt
-von nicht mehr als 93 °C;
-
-Bereinigt gemäss Ziff. II Abs. 1 der V des EDI vom 3. Nov. 2010, in Kraft seit 1. Dez.
-2010
-(AS 2010 5079).
-
-9
-
-817.023.61
-
-Lebensmittel und Gebrauchsgegenstände
-
-b.
-
-entzündliche Feststoffe: feste Stoffe oder Gemische, die leicht brennbar
+Der Inhalt von Aerosolpackungen gilt als entzündbar, sobald er einen der
+folgenden als entzündbar eingestuften Bestandteilen enthält:
+a. entzündbare Flüssigkeiten: eine Flüssigkeit mit einem Flammpunkt von
+nicht mehr als 93 °C;
+b. entzündbare Feststoffe: feste Stoffe oder Gemische, die leicht brennbar
 sind oder infolge von Reibung einen Brand verursachen oder verstärken
 können; leicht brennbare Feststoffe liegen als pulverförmige, körnige
 oder pastöse Stoffe oder Gemische vor, die gefährlich sind, wenn sie
 sich bei kurzem Kontakt mit einer Zündquelle wie einem brennenden
-Streichholz leicht entzünden können und die Flammen sich rasch ausbreiten;
+
+35
+
+Bereinigt gemäss Ziff. II Abs. 1 der V des EDI vom 3. Nov. 2010, in Kraft seit
+1. Dez. 2010 (AS 2010 5079).
+
+9
+
+817.023.61
 
 c.
 
-entzündliche Gase: Gase oder Gasgemische, die in Luft bei 20 °C und
+Lebensmittel und Gebrauchsgegenstände
+
+Streichholz leicht entzünden können und die Flammen sich rasch ausbreiten;
+entzündbare Gase: Gase oder Gasgemische, die in Luft bei 20 °C und
 einem Standarddruck von 1,013 bar einen Explosionsbereich haben.
 
 8.2
 
-9
-
-Selbstentzündliche (pyrophore), selbsterhitzungsfähige oder mit Wasser
-reagierende Stoffe und Gemische fallen nicht unter diese Definition. Sie
-dürfen keinesfalls Bestandteil des Inhalts von Aerosolpackungen sein.
-Entzündliche Aerosole (entzündliche Sprüh- und Schaum-Aerosole)
-Im Sinne dieser Verordnung gilt ein Aerosol je nach seiner chemischen
-Verbrennungswärme und seinem Anteil entzündlicher Bestandteile in Massenprozent nach folgenden Kriterien als «nicht entzündlich», «entzündlich»
-oder «hochentzündlich»:
+Selbstentzündbare36 (pyrophore), selbsterhitzungsfähige oder mit Wasser
+reagierende Stoffe und Gemische fallen nicht unter diese Definition. Sie dürfen keinesfalls Bestandteil des Inhalts von Aerosolpackungen sein.
 
 9
 
-a.
-
-Ein Aerosol wird als «hochentzündlich» eingestuft, wenn es 85 Prozent
-oder mehr entzündliche Bestandteile enthält und seine chemische
-Verbrennungswärme 30 kJ/g oder mehr beträgt.
-
-b.
-
-Ein Aerosol wird als «nicht entzündlich» eingestuft, wenn es 1 Prozent
-oder weniger entzündliche Bestandteile enthält und seine chemische
-Verbrennungswärme weniger als 20 kJ/g beträgt.
-
-Entzündliche Aerosole (entzündliche Sprüh- und Schaum-Aerosole)
+Entzündbare Aerosole (entzündbare Sprüh- und
+Schaum-Aerosole)
 Im Sinne dieser Verordnung gilt ein Aerosol je nach seiner chemischen
-Verbrennungswärme und seinem Anteil entzündlicher Bestandteile in Massenprozent nach folgenden Kriterien als «nicht entzündlich», «entzündlich»
-oder «hochentzündlich»:
-
-31
-
-10
-
-a.
-
-Ein Aerosol wird als «hochentzündlich» eingestuft, wenn es 85 Prozent
-oder mehr entzündliche Bestandteile enthält und seine chemische
-Verbrennungswärme 30 kJ/g oder mehr beträgt.
-
-b.
-
-Ein Aerosol wird als «nicht entzündlich» eingestuft, wenn es 1 Prozent
-oder weniger entzündliche Bestandteile enthält und seine chemische
+Verbrennungswärme und seinem Anteil entzündbarer Bestandteile in Massenprozent nach folgenden Kriterien als «nicht entzündbar», «entzündbar»
+oder «hochentzündbar»:
+a. Ein Aerosol wird als «hochentzündbar» eingestuft, wenn es 85 Prozent
+oder mehr entzündbare Bestandteile enthält und seine chemische Verbrennungswärme 30 kJ/g oder mehr beträgt.
+b. Ein Aerosol wird als «nicht entzündbar» eingestuft, wenn es 1 Prozent
+oder weniger entzündbare Bestandteile enthält und seine chemische
 Verbrennungswärme weniger als 20 kJ/g beträgt.
-
-c.
-
-Alle übrigen Aerosole durchlaufen die Verfahren nach Ziffer 9.1 beziehungsweise 9.2 zur Einstufung nach ihrer Entzündlichkeit oder werden
-als «hochentzündlich» eingestuft. Der Flammstrahltest, der Fasstest und
-der Schaumtest müssen den Bestimmungen von Ziffer 6.3 der Richtlinie 75/324/EWG31 entsprechen.
-
-Siehe Fussnote zu Art. 16 Abs. 2.
-
-Aerosolpackungen
+c. Alle übrigen Aerosole durchlaufen die Verfahren nach Ziffer 9.1 beziehungsweise 9.2 zur Einstufung nach ihrer Entzündbarkeit oder werden
+als «hochentzündbar» eingestuft. Der Flammstrahltest, der Fasstest und
+der Schaumtest müssen den Bestimmungen von Ziffer 6.3 der Richtlinie 75/324/EWG37 entsprechen.
 
 9.1
 
+Entzündbare Sprüh-Aerosole
+Bei Sprüh-Aerosolen erfolgt die Einstufung anhand der chemischen Verbrennungswärme und der Ergebnisse des Flammstrahltests nach folgenden
+Kriterien:
+a. Die chemische Verbrennungswärme ist geringer als 20 kJ/g:
+– Das Aerosol wird als «entzündbar» eingestuft, wenn die Entzündung bei einem Abstand zwischen 15 und 75 cm eintritt.
+– Das Aerosol wird als «hochentzündbar» eingestuft, wenn die Entzündung bei einem Abstand von 75 cm oder mehr eintritt.
+– Tritt beim Flammstrahltest keine Entzündung ein, so ist der Fasstest durchzuführen; dabei wird das Aerosol als «entzündbar» eingestuft, wenn das Zeitäquivalent 300 s/m3 oder weniger beträgt
+oder die Deflagrationsdichte 300 g/m3 oder weniger beträgt; andernfalls wird das Aerosol als «nicht entzündbar» eingestuft.
+b. Beträgt die chemische Verbrennungswärme 20 kJ/g oder mehr, so wird
+das Aerosol als «hochentzündbar» eingestuft, falls die Entzündung bei
+
+36
+37
+
+10
+
+Ausdruck gemäss Ziff. I der V des EDI vom 16. Dez. 2016, in Kraft seit 1. Mai 2017
+(AS 2017 1633). Diese Änderung wurde im ganzen Erlass berücksichtigt.
+Siehe Fussnote zu Art. 16 Abs. 2.
+
+Aerosolpackungen. V des EDI
+
 817.023.61
 
-Entzündliche Sprüh-Aerosole
-Bei Sprüh-Aerosolen erfolgt die Einstufung anhand der chemischen
-Verbrennungswärme und der Ergebnisse des Flammstrahltests nach folgenden Kriterien:
-
+einem Abstand von 75 cm oder mehr eintritt; andernfalls wird das Aerosol als «entzündbar» eingestuft.
 9.2
 
-a.
-
-Die chemische Verbrennungswärme ist geringer als 20 kJ/g:
-– Das Aerosol wird als «entzündlich» eingestuft, wenn die Entzündung bei einem Abstand zwischen 15 und 75 cm eintritt.
-– Das Aerosol wird als «hochentzündlich» eingestuft, wenn die
-Entzündung bei einem Abstand von 75 cm oder mehr eintritt.
-– Tritt beim Flammstrahltest keine Entzündung ein, so ist der Fasstest durchzuführen; dabei wird das Aerosol als «entzündlich»
-eingestuft, wenn das Zeitäquivalent 300 s/m3 oder weniger beträgt
-oder die Deflagrationsdichte 300 g/m3 oder weniger beträgt; andernfalls wird das Aerosol als «nicht entzündlich» eingestuft.
-
-b.
-
-Beträgt die chemische Verbrennungswärme 20 kJ/g oder mehr, so wird
-das Aerosol als «hochentzündlich» eingestuft, falls die Entzündung bei
-einem Abstand von 75 cm oder mehr eintritt; andernfalls wird das
-Aerosol als «entzündlich» eingestuft.
-
-Entzündliche Schaum-Aerosole
+Entzündbare Schaum-Aerosole
 Bei Schaum-Aerosolen erfolgt die Einstufung anhand der Ergebnisse des
 Schaumtests.
-a.
-
-Das Aerosolprodukt ist als «hochentzündlich» einzustufen, wenn:
+a. Das Aerosolprodukt ist als «hochentzündbar» einzustufen, wenn:
 – entweder die Flammenhöhe 20 cm oder mehr und die Flammendauer 2 s oder mehr beträgt; oder
 – die Flammenhöhe 4 cm oder mehr und die Flammendauer 7 s oder
 mehr beträgt.
-
-b.
-
-Ein Aerosolprodukt, das den Kriterien unter Buchstabe a nicht entspricht, wird als «entzündlich» eingestuft, wenn die Flammenhöhe 4 cm
+b. Ein Aerosolprodukt, das den Kriterien unter Buchstabe a nicht entspricht, wird als «entzündbar» eingestuft, wenn die Flammenhöhe 4 cm
 oder mehr und die Flammendauer 2 s oder mehr beträgt.
 
 10
@@ -710,27 +676,14 @@ Chemische Verbrennungswärme
 10.1
 
 Die chemische Verbrennungswärme Hc wird auf folgende Weise ermittelt:
-a.
-
-mit Hilfe anerkannter technischer Vorschriften, wie sie beispielsweise
+a. mit Hilfe anerkannter technischer Vorschriften, wie sie beispielsweise
 in Normen wie ASTM D 240, ISO 13943 86.1‒86.3 und NFPA 30B
-beschrieben sind oder der wissenschaftlich fundierten Literatur zu
-entnehmen sind; oder
-
-b.
-
-durch Anwendung folgender Berechnungsverfahren:
+beschrieben sind oder der wissenschaftlich fundierten Literatur zu entnehmen sind; oder
+b. durch Anwendung folgender Berechnungsverfahren:
 die chemische Verbrennungswärme (ΔHc), die in Kilojoule pro Gramm
 (kJ/g) ausgedrückt wird, lässt sich als Produkt aus der theoretischen
 Verbrennungswärme (ΔHcomb) und der Verbrennungseffizienz berechnen, die gewöhnlich unter 1,0 liegt (eine typische Verbrennungswärme
 ist 0,95 oder 95 %),
-
-11
-
-817.023.61
-
-Lebensmittel und Gebrauchsgegenstände
-
 bei einer zusammengesetzten Aerosolformulierung entspricht die chemische Verbrennungswärme der Summe der gewichteten Verbrennungswärmen ihrer Einzelbestandteile:
 n
 
@@ -740,22 +693,22 @@ i
 wobei gilt:
 ΔHc = chemische Verbrennungswärme (kJ/g) des Produkts,
 wi % = Massenanteil von Bestandteil i des Produkts,
-ΔHc(i) = spezifische Verbrennungswärme (kJ/g) von Bestandteil i des
-Produkts.
+ΔHc(i) = spezifische Verbrennungswärme (kJ/g) von Bestandteil i
+des Produkts.
 10.2
-
-12
 
 Die für das Inverkehrbringen der Aerosolpackung verantwortliche Person
 muss in einem Dokument, das an der gemäss Artikel 14 Absatz 1 Buchstabe
 a auf dem Etikett angegebenen Adresse ohne Weiteres erhältlich ist, in einer
 schweizerischen Amtssprache oder in Englisch beschreiben, mit welchem
 Verfahren die chemische Verbrennungswärme ermittelt worden ist, wenn die
-chemische Verbrennungswärme als Grösse in die Beurteilung der Entzündlichkeit von Aerosolen gemäss dieser Verordnung eingeflossen ist.
-
-Aerosolpackungen
+chemische Verbrennungswärme als Grösse in die Beurteilung der Entzündbarkeit von Aerosolen gemäss dieser Verordnung eingeflossen ist.
+11
 
 817.023.61
+
+Lebensmittel und Gebrauchsgegenstände
+
 Anhang 2
 (Art. 5 Abs. 6 Bst. c)
 
@@ -805,12 +758,11 @@ mehr als 160–220 ml
 
 1,8 bar
 
-13
+12
+
+Aerosolpackungen. V des EDI
 
 817.023.61
-
-Lebensmittel und Gebrauchsgegenstände
-
 Anhang 3
 (Art. 6 Abs. 5 Bst. b)
 
@@ -851,14 +803,15 @@ mehr als 70–150 ml
 
 1
 
-14
-
 bar
 
-Aerosolpackungen
+13
 
 817.023.61
-Anhang 4
+
+Lebensmittel und Gebrauchsgegenstände
+
+Anhang 438
 (Art. 12 Abs. 2)
 
 Zulässige Treibmittel nach Anwendungsbereichen
@@ -925,8 +878,8 @@ Propan C3H8
 
 3.
 
-Für Kosmetika, Luftverbesserungsmittel und Haushaltprodukte des täglichen
-Bedarfs, die nicht direkt mit Lebensmitteln in Berührung kommen:
+Für Kosmetika und andere Gebrauchsgegenstände, die nicht direkt mit
+Lebensmitteln in Berührung kommen:
 
 3.1
 
@@ -964,15 +917,20 @@ Propan C3H8
 
 Dimethylether CH3OCH3 (DME)
 
-3.10
+38
 
-Difluorethan CH3CHF2 und (CH2F)2 (Treibmittel HFA 152a)
+14
 
-15
+Bereinigt gemäss Ziff. III der V des EDI vom 16. Dez. 2016, in Kraft seit 1. Mai 2017
+(AS 2017 1633).
+
+Aerosolpackungen. V des EDI
 
 817.023.61
 
-Lebensmittel und Gebrauchsgegenstände
+3.10
+
+Difluorethan CH3CHF2 und (CH2F)2 (Treibmittel HFA 152a)
 
 3.11
 
@@ -988,22 +946,17 @@ In den übrigen Anwendungsbereichen sind die unter den Ziffern 1–3 aufgeführt
 Treibgas bei Mehrkammer- Aerosolpackungen nicht mit dem übrigen Inhalt
 in Kontakt kommt.
 
-16
-
-Aerosolpackungen
+15
 
 817.023.61
-Anhang 532
-
-32
-
-Aufgehoben durch Ziff. II Abs. 2 der V des EDI vom 3. Nov. 2010, mit Wirkung seit 1.
-Dez. 2010 (AS 2010 5079).
-
-17
-
-817.023.61
-
-18
 
 Lebensmittel und Gebrauchsgegenstände
+
+Anhang 539
+
+39
+
+16
+
+Aufgehoben durch Ziff. II Abs. 2 der V des EDI vom 3. Nov. 2010, mit Wirkung seit
+1. Dez. 2010 (AS 2010 5079).
