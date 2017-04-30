@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Ordonnance du 24 octobre 2007 relative à l'admission, au séjour et à l'exercice d'une activité lucrative (OASA)"
 short: "OASA"
 lang: "fr"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20170301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20170301-fr-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20170501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’une activité lucrative
 142.201
 
 (OASA)
-du 24 octobre 2007 (Etat le 1er mars 2017)
+du 24 octobre 2007 (Etat le 1er mai 2017)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -1473,7 +1473,8 @@ si:
 a.
 
 elles sont placées par une organisation autorisée à placer des employés au
-sens de la LSE57;
+sens de la loi du 6 octobre 1989 sur le service de l’emploi et la location de
+services 57;
 
 b.
 
@@ -1514,22 +1515,24 @@ Réadmission en Suisse d’étrangers
 
 étrangers qui ont déjà été en possession d’une autorisation de séjour ou
 d’établissement peuvent obtenir une autorisation de séjour ou de courte durée:
-a.
 
 56
 57
 
 20
 
-si leur précédent séjour en Suisse a duré cinq ans au moins et n’était pas seulement de nature temporaire (art. 34, al. 5, LEtr); et
 Abrogé par le ch. I de l’O du 3 déc. 2010, avec effet au 1er janv. 2011 (RO 2010 5959).
 RS 823.11
 
 Admission, séjour et exercice d’une activité lucrative. O
 
-b.
-
 142.201
+
+a.
+
+si leur précédent séjour en Suisse a duré cinq ans au moins et n’était pas seulement de nature temporaire (art. 34, al. 5, LEtr); et
+
+b.
 
 si leur libre départ de Suisse ne remonte pas à plus de deux ans.58
 
@@ -1606,12 +1609,18 @@ Requérants d’asile
 
 requérants d’asile peuvent être autorisés à exercer temporairement une activité
 lucrative si:
-
+a.
 58
 
-a.
-
 la situation économique et de l’emploi le permet;
+Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6273).
+
+21
+
+142.201
+
+Migration
 
 b.
 
@@ -1620,15 +1629,8 @@ il existe une demande d’un employeur (art. 18, let. b, LEtr);
 c.
 
 les conditions de rémunération et de travail sont remplies (art. 22 LEtr);
-Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6273).
 
-21
-
-142.201
 d.
-
-Migration
 
 l’ordre de priorité est respecté (art. 21 LEtr);
 
@@ -2884,10 +2886,10 @@ des décisions d’éloignement des ressortissants de pays tiers, version du JO 
 2.6.2001, p. 34.
 Ces accords sont mentionnés à l’annexe 3.
 Règlement (UE) 2016/399 du Parlement européen et du Conseil du 9 mars 2016 établissant un code communautaire relatif au régime de franchissement des frontières par les
-personnes (code frontières Schengen) (version codifié), version du JO L 77 du 23.3.2016,
-p. 1.
-Nouvelle teneur selon le ch. II de l’O du 4 mai 2016, en vigueur depuis le 16 mai 2016
-(RO 2016 1283).
+personnes (code frontières Schengen), version du JO L 77 du 23.3.2016, p. 1; modifié
+par le règlement (UE) 2017/458, JO L 74 du 18.3.2017, p. 1.
+Nouvelle teneur selon le ch. II de l’O du 5 avr. 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2549).
 Décision 2004/191/CE du Conseil du 23 février 2004 définissant les critères et modalités
 pratiques de la compensation des déséquilibres financiers résultant de l’application de la
 directive 2001/40/CE relative à la reconnaissance mutuelle des décisions d’éloignement

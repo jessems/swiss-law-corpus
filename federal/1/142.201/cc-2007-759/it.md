@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Ordinanza del 24 ottobre 2007 sull'ammissione, il soggiorno e l'attività lucrativa (OASA)"
 short: "OASA"
 lang: "it"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20170301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20170301-it-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20170501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’ammissione, il soggiorno e l’attività lucrativa
 142.201
 
 (OASA)
-del 24 ottobre 2007 (Stato 1° gennaio 2017)
+del 24 ottobre 2007 (Stato 1° maggio 2017)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20051 sugli stranieri (LStr);
@@ -1433,7 +1433,7 @@ durata se:
 a.
 
 il suo collocamento avviene grazie a un’organizzazione autorizzata in virtù
-della LC55;
+della legge del 6 ottobre 198955 sul collocamento;
 
 b.
 
@@ -2807,15 +2807,15 @@ testo giusta il n. I 1 dell’O del 12 giu. 2005 sull’adeguamento di ordinanze
 innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU
 2015 1849).
 Direttiva 2001/40/CE del Consiglio, del 28 maggio 2001, relativa al riconoscimento
-reciproco delle decisioni di allontanamento dei cittadini di paesi terzi, versione della GU
-L 149 del 2.6.2001, pag. 34.
+reciproco delle decisioni di allontanamento dei cittadini di paesi terzi, versione della
+GU L 149 del 2.6.2001, pag. 34.
 Gli Acc. di associazione alla normativa di Schengen sono menzionati nell’all. 3.
 Regolamento (UE) 2016/399 del Parlamento europeo e del Consiglio, del 9 marzo 2016,
 che istituisce un codice comunitario relativo al regime di attraversamento delle frontiere
-da parte delle persone (codice frontiere Schengen) (versione codificata), versione della
-GU L 77 del 23.3.2016, pag. 1.
-Nuovo testo giusta il n. II dell’O del 4 mag. 2016, in vigore dal 16 mag. 2016
-(RU 2016 1283).
+da parte delle persone (codice frontiere Schengen), versione della GU L 77 del 23.3.2016,
+pag. 1; modificato dal regolamento (UE) 2017/458, GU L 74 del 18.3.2017, pag. 1.
+Nuovo testo giusta il n. II dell’O del 5 apr. 2017, in vigore dal 1° mag. 2017
+(RU 2017 2549).
 Decisione 2004/191/CE del Consiglio, del 23 feb. 2004, che definisce i criteri e le
 modalità pratiche per la compensazione degli squilibri finanziari risultanti
 dall’applicazione della direttiva 2001/40/CE del Consiglio relativa al riconoscimento
