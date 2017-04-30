@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordonnance du 10 novembre 2004 relative à la Convention de Rotterdam sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques qui font l'objet d'un commerce international (Ordonnance PIC, OPICChim)"
 short: "OPICChim"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20160701-fr-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20170501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,11 @@ Ordonnance
 
 814.82
 
-relative à la Convention de Rotterdam
-sur la procédure de consentement préalable en connaissance de cause
-applicable à certains produits chimiques qui font l’objet
-d’un commerce international
+relative à la Convention de Rotterdam sur la procédure de
+consentement préalable en connaissance de cause applicable à certains
+produits chimiques qui font l’objet d’un commerce international
 (Ordonnance PIC, OPICChim)
-du 10 novembre 2004 (Etat le 1er juillet 2016)
+du 10 novembre 2004 (Etat le 1er avril 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 19, al. 2, let. a et d, et 38 de la loi du 15 décembre 2000 sur les produits
@@ -53,12 +52,17 @@ Art. 2
 
 Champ d’application
 
-1 La
+1 La présente ordonnance s’applique:
 
-présente ordonnance s’applique aux substances et aux préparations qui
-appartiennent à l’une des catégories définies à l’annexe III de la Convention PIC
-(pesticide, préparation pesticide extrêmement dangereuse ou produit à usage
-industriel) et:
+a.
+
+aux substances qui sont interdites ou strictement réglementées en Suisse en
+raison de leurs effets sur la santé ou l’environnement (annexe 1);
+
+b.
+
+aux substances soumises à la procédure PIC et aux préparations pesticides
+extrêmement dangereuses (annexe 2);
 
 RO 2004 4787
 1
@@ -71,17 +75,12 @@ RS 0.916.21
 1
 
 814.82
+c.
 
 Protection de l’équilibre écologique
 
-a.
-
-qui sont interdites ou strictement réglementées en Suisse, en raison de leurs
-effets sur la santé ou l’environnement (annexe 1), ou
-
-b.
-
-qui sont soumises à la procédure PIC (annexe 2).
+aux autres substances et préparations dangereuses au sens de l’art. 3 de
+l’ordonnance du 5 juin 2015 sur les produits chimiques (OChim)4.5
 
 2 Sont exclus du champ d’application de la présente ordonnance:
 
@@ -114,14 +113,51 @@ g.
 
 les substances et préparations employées comme additifs alimentaires;
 
-h.
+h.6 les substances et préparations qui sont exportées à des fins de recherche et
+d’analyse ou pour l’usage personnel d’un particulier, et dont la quantité ne
+dépasse pas 10 kg par envoi.
+Art. 2a7
 
-les substances et préparations importées, lorsque les quantités importées sont
-adaptées à l’usage prévu et qu’elles sont assez petites pour ne pas risquer de
-porter atteinte à la santé de l’être humain ou à l’environnement, à condition
-qu’elles soient destinées:
-1. à des fins de recherche et d’analyse, ou
-2. à l’usage personnel d’un particulier.
+Définitions
+
+Au sens de la présente ordonnance, on entend par:
+
+4
+5
+6
+7
+8
+
+2
+
+a.
+
+produit chimique selon l’annexe 1:
+1. une substance figurant à l’annexe 1,
+2. une préparation contenant une ou plusieurs substances figurant à l’annexe 1 dans une concentration qui fait qu’elle est réputée dangereuse au
+sens de l’art. 3 OChim8;
+
+b.
+
+produit chimique selon l’annexe 2:
+1. une substance figurant à l’annexe 2,
+2. une préparation pesticide extrêmement dangereuse figurant à l’annexe 2,
+3. une préparation contenant une ou plusieurs substances figurant à
+l’annexe 2 dans une concentration qui fait que la préparation est réputée
+dangereuse au sens de l’art. 3 OChim.
+
+RS 813.11
+Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2593).
+Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2593).
+Introduit par le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2593).
+RS 813.11
+
+814.82
+
+O PIC
 
 Section 2
 
@@ -131,16 +167,11 @@ Art. 3
 
 Annonce d’exportation
 
-1 Toute personne qui entend exporter une substance ou une préparation figurant à
+1 Toute personne qui entend exporter un produit chimique selon l’annexe 1 ou 2 à
 
-l’annexe 1 à destination d’une Partie importatrice liée par la Convention PIC doit
-communiquer à l’Office fédéral de l’environnement (OFEV)4, au plus tard 30 jours
-avant la première exportation, par année civile et par Partie importatrice, les renseignements suivants:
-
-4
-
-2
-
+destination d’une Partie à la Convention PIC doit communiquer à l’Office fédéral de
+l’environnement (OFEV), au plus tard 30 jours avant la première exportation de
+l’année civile en cours à destination de cette Partie, les renseignements suivants:9
 a.
 
 son nom et son adresse;
@@ -149,12 +180,10 @@ b.
 
 le nom et l’adresse de l’importateur;
 
-c.
-
-le nom et l’identité de la substance, ou le nom, l’identité et la teneur (en %)
-de tous les composants de la préparation (dénomination chimique, avec les
-numéros CAS correspondants) tombant sous le coup de la présente ordonnance, ainsi que les noms commerciaux correspondants;
-
+c.10 le nom et l’identité de la substance, ou les noms, l’identité et les teneurs
+(en %) de toutes les substances figurant à l’annexe 1 ou 2 (dénomination
+chimique, avec les numéros CAS correspondants) qui sont contenues dans la
+préparation, ainsi que les noms commerciaux correspondants;
 d.
 
 la quantité que l’exportateur entend exporter durant l’année en cours;
@@ -162,13 +191,6 @@ la quantité que l’exportateur entend exporter durant l’année en cours;
 e.
 
 le pays d’importation;
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte
-de cette mod. dans tout le texte.
-
-O PIC
-
-814.82
 
 f.
 
@@ -188,71 +210,40 @@ i.
 
 la date d’exportation prévue;
 
-j.5
+j.11
 
-la fiche de données de sécurité au sens de l’art. 20 de l’ordonnance du 5 juin
-2015 sur les produits chimiques6.
+la fiche de données de sécurité visée à l’art. 20 OChim12.
 
-2 Aucune annonce d’exportation n’est requise:
-
-a.
-
-si la substance ou la préparation considérée figure à l’annexe 2;
-
-b.
-
-si, pour ladite substance ou préparation, la Partie importatrice a adressé une
-réponse au Secrétariat PIC, au sens de l’art. 10, al. 2, de la Convention PIC;
-
-c.
-
-si le Secrétariat PIC a transmis la réponse aux Parties, conformément à
-l’art. 10, al. 10, de la Convention PIC.
+2 …13
 
 Art. 4
 
 Restrictions d’exportation
 
 1 Les exportateurs sont tenus d’observer les décisions d’importation des Parties.
-2 L’exportation de substances et de préparations figurant à l’annexe 2 est interdite à
+2 L’exportation d’un produit chimique selon l’annexe 2 est interdite à destination
 
-destination d’une Partie importatrice qui, en raison de circonstances exceptionnelles,
-n’a pas communiqué sa décision d’importation ou qui a communiqué une réponse
-provisoire indiquant qu’elle n’a pas encore pris de décision provisoire.
-3 L’interdiction visée à l’al. 2 ne s’applique pas:
+d’une Partie qui, en raison de circonstances exceptionnelles, n’a pas communiqué sa
+décision d’importation ou qui a communiqué une réponse provisoire ne contenant
+pas de décision provisoire.14
 
-a.
+9
+10
+11
+12
+13
+14
 
-s’il s’agit de substances ou de préparations qui, à la date de l’importation,
-sont enregistrées auprès de la Partie importatrice;
-
-b.
-
-s’il s’agit de substances ou de préparations dont on a la preuve qu’elles ont
-déjà été employées ou importées dans la Partie importatrice et pour lesquelles aucune mesure de réglementation n’a été prise en vue d’en interdire
-l’emploi, ou
-
-c.
-
-si l’exportateur a reçu de la Partie importatrice un consentement explicite en
-vue de l’importation.
-
-Art. 5
-
-Renseignements
-
-1 Toute personne qui exporte une substance ou une préparation figurant à l’annexe 1
-
-ou 2 doit l’étiqueter en tenant compte des normes internationales pertinentes, en
-mentionnant au moins les informations suivantes:
-a.
-5
-6
-
-le nom du fabricant;
-Nouvelle teneur selon le ch. 5 de l’annexe 6 de l’O du 5 juin 2015 sur les produits
-chimiques, en vigueur depuis le 1er juil. 2015 (RO 2015 1903).
+Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2593).
+Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2593).
+Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2593).
 RS 813.11
+Abrogé par le ch. I de l’O du 22 mars 2017, avec effet au 1er mai 2017 (RO 2017 2593).
+Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2593).
 
 3
 
@@ -260,75 +251,93 @@ RS 813.11
 
 Protection de l’équilibre écologique
 
+3 L’interdiction visée à l’al. 2 ne s’applique pas:
+
+a.
+
+si, à la date de l’importation, le produit chimique est enregistré ou homologué par la Partie;
+
 b.
 
-la dénomination chimique ou les noms commerciaux;
+si la preuve est établie que le produit chimique a déjà été employé ou importé par la Partie et que celle-ci ne l’a pas soumis à une interdiction d’emploi,
+ou
 
 c.
 
-les risques pour l’être humain et l’environnement ainsi que les mesures de
-protection correspondantes.
+si l’exportateur a reçu de la Partie un consentement explicite en vue de
+l’importation du produit chimique.15
 
-2 Toute personne qui exporte une substance ou une préparation figurant à l’annexe 1
+Art. 5
 
-ou 2 pour l’utilisation à titre professionnel ou commercial, doit envoyer à chaque
-destinataire une fiche de données de sécurité.
+Renseignements et déclaration en douane16
+
+1 Toute personne qui exporte une substance ou une préparation dangereuse au sens
+
+de l’art. 3 OChim17 doit:
+a.
+
+étiqueter la substance ou la préparation, en tenant compte des normes internationales pertinentes, et fournir au moins les informations suivantes:
+1. le nom du fabricant,
+2. la dénomination chimique ou les noms commerciaux,
+3. les risques pour l’être humain et l’environnement ainsi que les mesures
+de protection correspondantes;
+
+b.
+
+fournir à tout destinataire une fiche de données de sécurité sur laquelle figurent les informations les plus récentes qui soient à disposition.18
+
+2 …19
 3 L’étiquetage au sens de l’al. 1 et la fiche de données de sécurité doivent être libel-
 
 lés dans au moins une des langues officielles de la Partie importatrice, dans la
 mesure où cela est raisonnablement réalisable. Dans les autres cas, il y a lieu de
 choisir la langue étrangère la plus répandue dans le pays d’importation.
-4 Toute
+4 Toute personne qui exporte un produit chimique selon l’annexe 1 ou 2 ou importe
 
-personne qui déclare une substance ou une préparation comme étant
-«exempte de permis» au sens de l’art. 20 de l’ordonnance du 25 juin 1997 sur le
-contrôle des biens (OCB)7 confirme par là:
-a.
+un produit chimique selon l’annexe 2 doit indiquer dans la déclaration en douane
+que le produit chimique est régi par la présente ordonnance.20
+5 Toute personne qui exporte un produit chimique selon l’annexe 1 ou 2 doit indiquer dans la déclaration en douane le numéro d’identification attribué par l’OFEV
+visé à l’art. 8a.21
 
-s’agissant d’une substance ou d’une préparation figurant à l’annexe 1: que
-l’obligation d’annoncer au sens de l’art. 3 de la présente ordonnance est
-satisfaite;
+15
+16
+17
+18
+19
+20
+21
 
-b.
+4
 
-s’agissant d’une substance ou d’une préparation figurant à l’annexe 2: que
-les restrictions d’exportation au sens de l’art. 4 de la présente ordonnance
-sont respectées.
+Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2593).
+Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2593).
+RS 813.11
+Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2593).
+Abrogé par le ch. I de l’O du 22 mars 2017, avec effet 1er mai 2017 (RO 2017 2593).
+Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2593).
+Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2593).
 
-5 Toute personne qui exporte une substance ou une préparation figurant à l’annexe 2
+814.82
 
-doit inscrire sur les documents d’expédition le code HS à 6 chiffres de l’Organisation mondiale des douanes, dans la mesure où il est disponible, conformément à
-l’art. 13, al. 1, de la Convention PIC.
-Art. 6
+O PIC
 
-Annonce annuelle d’exportation
+6 Toute personne qui exporte ou importe un produit chimique selon l’annexe 2 doit
 
-1 Toute
-
-personne qui exporte des substances ou des préparations figurant à
-l’annexe 2 doit communiquer à l’OFEV, une fois par année, le type et la quantité de
-substances ou de préparations ainsi que les pays d’importation. Ces renseignements
-doivent être remis par écrit au plus tard le 30 avril de l’année suivant l’exportation.
-
-2 L’obligation d’annoncer ne s’applique pas si les substances ou préparations ont été
-
-exportées exclusivement à des fins de recherche et d’analyse.
+indiquer, dans les documents d’expédition, le numéro de tarif des douanes du produit chimique concerné, pour autant qu’il existe. Ce numéro comprend le code
+attribué au produit chimique selon l’annexe 2 dans le cadre du système harmonisé de
+l’Organisation mondiale des douanes (code SH).22
+Art. 623
 Art. 7
 
 Restrictions d’importation
 
 Les importateurs sont tenus de respecter les décisions d’importation prises par la
 Suisse conformément à l’art. 14.
-
-7
-
-4
-
-RS 946.202.1
-
-814.82
-
-O PIC
 
 Section 3
 
@@ -339,7 +348,25 @@ Art. 8
 Autorité nationale désignée pour la Suisse
 
 L’autorité nationale désignée pour la Suisse au sens de l’art. 4 de la Convention PIC
-est l’OFEV.
+est l’OFEV24.
+Art. 8a25
+
+Numéro d’identification
+
+1 L’OFEV attribue un numéro d’identification, valable durant une année civile, dans
+
+les 15 jours qui suivent la réception de l’annonce d’exportation visée à l’art. 3:
+a.
+
+à chaque produit chimique selon l’annexe 1, à condition que l’annonce comprenne les informations requises;
+
+b.
+
+à chaque produit chimique selon l’annexe 2, à condition que l’on puisse présumer le respect des restrictions d’exportation.
+
+2 L’OFEV informe l’Administration fédérale des douanes des annonces d’exporta-
+
+tion visées à l’art. 3 et des numéros d’identification attribués conformément à l’al. 1.
 Art. 9
 
 Collaboration des autorités
@@ -348,13 +375,35 @@ Collaboration des autorités
 
 nés à donner leur avis dans le cadre des procédures de notification et d’information
 instaurées par la présente ordonnance.
+
+22
+23
+24
+
+25
+
+Introduit par le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2593).
+Abrogé par le ch. I de l’O du 22 mars 2017, avec effet 1er mai 2017 (RO 2017 2593).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte
+de cette mod. dans tout le texte.
+Introduit par le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2593).
+
+5
+
+814.82
+
+Protection de l’équilibre écologique
+
 2 Les offices fédéraux s’informent de manière réciproque et suivie sur les faits et les
 
 connaissances en rapport avec la mise en œuvre de la Convention PIC.
 3 L’OFEV peut exiger de l’Administration fédérale des douanes les données néces-
 
 saires à l’exécution de la présente ordonnance contenues dans les déclarations en
-douane des substances et préparations importées ou exportées.8
+douane des substances et préparations importées ou exportées.26
 Art. 10
 
 Représentation de la Suisse au Comité d’étude des produits
@@ -369,8 +418,7 @@ Notification du droit applicable
 
 1 L’OFEV notifie par écrit au Secrétariat PIC les actes législatifs suisses ayant pour
 
-objet d’interdire ou de réglementer strictement certaines substances ou préparations
-(annexe 1).
+objet d’interdire ou de réglementer strictement certaines substances (annexe 1).27
 2 Cette notification doit être faite au plus tard dans les 90 jours après l’entrée en
 
 vigueur de l’acte législatif visé. Elle doit également comporter les renseignements
@@ -379,31 +427,15 @@ Art. 12
 
 Notification d’exportation
 
-1 Si une substance ou une préparation figurant à l’annexe 1 est exportée à destination
+1 Si un produit chimique selon l’annexe 1 est exporté à destination d’une Partie à la
 
-d’une Partie importatrice, l’OFEV notifie l’exportation à l’autorité désignée par la
-Partie importatrice. La notification d’exportation doit comporter les informations
-mentionnées à l’annexe V de la Convention PIC.
-2 La notification d’exportation doit être effectuée:
+Convention PIC, l’OFEV notifie l’exportation à l’autorité désignée par cette Partie.
+La notification d’exportation doit comporter les informations mentionnées à
+l’annexe V de la Convention PIC.28
+2 La
 
-a.
-
-8
-
-s’agissant de la première exportation suivant l’inscription de la substance ou
-de la préparation à l’annexe 1: au plus tard 15 jours avant l’exportation;
-Nouvelle teneur selon le ch. 46 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
-vigueur depuis le 1er mai 2007 (RO 2007 1469).
-
-5
-
-814.82
-b.
-
-Protection de l’équilibre écologique
-
-s’agissant d’exportations ultérieures: au plus tard 15 jours avant la première
-exportation de chaque année civile.
+notification d’exportation d’un produit chimique selon l’annexe 1 doit être
+effectuée chaque année civile au plus tard 15 jours avant la première exportation.29
 
 3 Si l’autorité nationale désignée de la Partie importatrice n’a pas accusé réception
 
@@ -415,15 +447,36 @@ Accusé de réception
 
 L’OFEV accuse réception d’une notification d’exportation émanant d’une Partie
 dans les 30 jours auprès de l’autorité désignée par cette Partie.
+
+26
+27
+28
+29
+
+6
+
+Nouvelle teneur selon le ch. 46 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
+vigueur depuis le 1er mai 2007 (RO 2007 1469).
+Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2593).
+Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2593).
+Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2593).
+
+814.82
+
+O PIC
+
 Art. 14
 
 Décision d’importation, réponse provisoire
 
-1 Si une substance ou une préparation est ajoutée à l’annexe III de la Convention
+1 Si une substance ou une préparation pesticide extrêmement dangereuse est ajoutée
 
-PIC, l’OFEV transmet au Secrétariat PIC, dans les neuf mois au plus tard après
-réception du document d’orientation des décisions au sens de l’art. 7 de la Convention PIC, la décision d’importation ou la réponse provisoire (dans les deux cas:
-«réponse») de la Suisse.
+à l’annexe III de la Convention PIC, l’OFEV transmet la décision d’importation ou
+la réponse provisoire (dans les deux cas: « réponse ») de la Suisse au Secrétariat PIC
+dans les neuf mois au plus tard après réception du document d’orientation des décisions visé à l’art. 7 de la Convention PIC.30
 2 La réponse est établie d’entente avec les offices fédéraux dont les domaines de
 
 compétence sont concernés.
@@ -431,20 +484,18 @@ Art. 15
 
 Publication et adaptation des listes
 
-1 L’OFEV publie dans la Feuille officielle suisse du commerce et dans la Feuille
+1 L’OFEV publie sur son site Internet31:
 
-fédérale:
 a.
 
 les réponses de la Suisse (art. 14);
 
 b.
 
-semestriellement, les réponses transmises par les Parties au Secrétariat PIC.
+semestriellement, les réponses transmises par les Parties au Secrétariat
+PIC.32
 
-2 Il tient à jour la liste des Parties liées par la Convention PIC9 et la met à disposition
-
-sur demande.
+2 Il tient à jour la liste des Parties liées par la Convention PIC33 et la met à disposition sur demande.
 3 Il adapte l’annexe 2 en fonction des modifications de l’annexe III de la Convention
 
 PIC et ajoute à l’annexe 1 les annotations correspondantes.
@@ -466,19 +517,28 @@ ordonnance.
 
 tout ou partie des tâches et des compétences qui lui sont conférées par la présente
 ordonnance.
-9
 
-6
+30
+31
+32
+33
 
+Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2593).
+www.bafu.admin.ch > Thèmes A-Z > Produits chimiques > Informations pour
+spécialistes > Dispositions et procédures > PIC
+Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2593).
 La liste des Parties liées par la Convention PIC peut être commandée contre facture ou
 consultée gratuitement auprès de l’OFEV, 3003 Berne; elle peut également être consultée
 à l’adresse suivante: www.pic.int/les pays.
 
+7
+
 814.82
+Art. 1734
 
-O PIC
-
-Art. 1710
+Protection de l’équilibre écologique
 
 Tâches d’exécution des bureaux de douane et
 collaboration de l’OFEV
@@ -487,107 +547,166 @@ collaboration de l’OFEV
 
 obligations au sens des art. 3, 4, 5 et 7 sont respectées dans le cadre des importations
 et des exportations de substances et de préparations.
-2 S’il y a présomption d’infraction, ils sont habilités à confisquer la marchandise.
+2 S’il y a présomption d’infraction, ils sont habilités à retenir la marchandise. Dans
+ce cas, ils font appel à l’OFEV. Ce dernier procède aux démarches requises et prend
+les mesures nécessaires.35
 
-Dans ce cas, ils font appel à l’OFEV. Ce dernier procède aux démarches nécessaires
-et prend les mesures nécessaires.
-Art. 1811
+Art. 1836
 
 Emoluments
 
 Le régime et le calcul des émoluments pour les actes administratifs accomplis par
 l’OFEV en vertu de la présente ordonnance sont régis par l’ordonnance du
-18 mai 2005 sur les émoluments relatifs aux produits chimiques12.
+18 mai 2005 sur les émoluments relatifs aux produits chimiques37.
 Art. 19
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2005.
 
-10
-11
-12
+34
+35
+36
+37
+
+8
 
 Nouvelle teneur selon le ch. 46 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
 vigueur depuis le 1er mai 2007 (RO 2007 1469).
+Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2593).
 Nouvelle teneur selon le ch. II 7 de l’O du 18 mai 2005, en vigueur depuis le
 1er août 2005 (RO 2005 2695).
 RS 813.153.1
 
-7
-
 814.82
 
-Protection de l’équilibre écologique
+O PIC
 
-Annexe 113
+Annexe 138
 (art. 2, al. 1, let. a)
 
-Substances et préparations interdites ou strictement
-réglementées en Suisse
-Les substances et les préparations suivies du symbole # sont également soumises à la
+Substances interdites ou strictement réglementées en Suisse
+Les substances suivies du symbole # sont simultanément des substances ou des
+composants de préparations pesticides extrêmement dangereuses soumises à la
 procédure PIC (annexe 2).
-Substance/préparation
+Substance
 
 N° CAS
 correspondant(s)
 
 Catégorie
 
-1,1,1-trichloroéthane
+1,1,1-Trichloroéthane
 
 71-55-6
 
 Produit à usage
 industriel
 
-Dibromo-1,2 éthane #
+1,2-Dibromoéthane (dibromure d’éthylène) #
 
 106-93-4
 
 Pesticide
 
-Dichloro-1,2 éthane #
+1,2-Dichloroéthane (dichlorure d’éthylène) #
 
 107-06-2
 
-2-naphtylamine et ses sels
+1,3-Dichloropropène,
+
+542-75-6
+
+Pesticide
+
+2-Naphtylamine et ses sels
 
 91-59-8
 
 Produit à usage
 industriel
 
-Acide trichloro-2,4,5 phénoxyacétique et
-ses sels #
+Acide 2,4,5-trichlorophénoxyacétique
+et ses sels #
 
 93-76-5
 
 Pesticide
 
-4-aminobiphényle et ses sels
+2,4-Dinitrotoluène (2,4-DNT)
+
+121-14-2
+
+Produit à usage
+industriel
+
+4,4’-Diaminodiphénylméthane (MDA)
+
+101-77-9
+
+Produit à usage
+industriel
+
+4-Aminobiphényle et ses sels
 
 92-67-1
 
 Produit à usage
 industriel
 
-4-nitrobiphényle
+4-Nitrobiphényle
 
 92-93-3
 
 Produit à usage
 industriel
 
-Composés de trichloro-2,4,5 phénoxyacétyle
-Acide (trichloro-2,4,5 phénoxy)-2
-propionique et ses sels
-Composés de (trichloro-2,4,5 phénoxy)-2
-propionyle
+5-tert-Butyl-2,4,6-trinitro-m-xylène
+(Musc-xylène)
+
+81-15-2
+
+Produit à usage
+industriel
 
 Acéphate
 
 30560-19-1
+
+Pesticide
+
+Acétochlore
+
+34256-82-1
+
+Pesticide
+
+Composés de 2,4,5-trichlorophénoxyacétyle
+Acide 2-(2,4,5-trichlorophénoxy)propionique et ses sels
+Composés de 2-(2,4,5-trichlorophénoxy)propionyle
+
+38
+
+Nouvelle teneur selon le ch. II al. 1 de l’O du 22 mars 2017, en vigueur depuis le
+1er mai 2017 (RO 2017 2593).
+
+9
+
+814.82
+
+Protection de l’équilibre écologique
+
+Substance
+
+N° CAS
+correspondant(s)
+
+Catégorie
+
+Alachlore #
+
+15972-60-8
 
 Pesticide
 
@@ -597,9 +716,34 @@ Aldrine #
 
 Pesticide
 
+Alcanes en C10-C13, chloro-
+
+85535-84-8
+
+Produit à usage
+industriel
+
+Alléthrine
+
+584-79-2
+
+Pesticide
+
 Amétryne
 
 834-12-8
+
+Pesticide
+
+Amitraze
+
+33089-61-1
+
+Pesticide
+
+Anthraquinone
+
+84-65-1
 
 Pesticide
 
@@ -610,35 +754,23 @@ et autres
 
 Pesticide
 
-13
+Amiante:
+–
+–
+–
+–
+–
+–
 
-8
-
-Nouvelle teneur selon le ch. I de l’O de l’OFEV du 1er déc. 2014, en vigueur depuis le
-1er janv. 2015 (RO 2014 4503).
-
-814.82
-
-O PIC
-
-Substance/préparation
-
-N° CAS
-correspondant(s)
-
-Catégorie
+actinolite #
+anthophyllite #
+amosite #
+crocidolite #
+trémolite #
+chrysotile
 
 Produit à usage
 industriel
-
-Amiante:
-– actinolite #
-– anthophyllite #
-– amosite #
-– crocidolite #
-– trémolite #
-– chrysotile
-
 77536-66-4
 77536-67-5
 12172-73-5
@@ -649,6 +781,26 @@ Amiante:
 Atrazine
 
 1912-24-9
+
+Pesticide
+
+Azinphos-méthyl#
+
+86-50-0
+
+Pesticide
+
+Bendiocarbe
+
+22781-23-3
+
+Pesticide
+
+Bensulide
+
+741-58-2
+
+Pesticide
 
 Bensultap
 
@@ -663,7 +815,7 @@ Benzidine et ses sels
 Produit à usage
 industriel
 
-Benzène
+Benzène39
 
 71-43-2
 
@@ -676,12 +828,102 @@ Binapacryl #
 
 Pesticide
 
+Bioalléthrine
+
+584-79-2
+
+Pesticide
+
+Bioresméthrine
+
+28434-01-7
+
+Pesticide
+
+Bis(trichlorométhyl)sulfone
+
+3064-70-8
+
+Pesticide
+
+Bitertanol
+
+55179-31-2
+
+Pesticide
+
+Chromate de plomb
+
+7758-97-6
+
+Produit à usage
+industriel
+
+39
+
+10
+
+Ne s’applique pas à l’essence contenant moins de 1 % vol. de benzène et destinée à être
+employée comme carburant pour des véhicules ou des aéronefs.
+
+814.82
+
+O PIC
+
+Substance
+
+N° CAS
+correspondant(s)
+
+Catégorie
+
+Rouge de chromate, de molybdate et
+de sulfate de plomb
+(C.I. Pigment Red 104)
+
+12656-85-8
+
+Produit à usage
+industriel
+
+Jaune de sulfochromate de plomb
+(C.I. Pigment Yellow 34)
+
+1344-37-2
+
+Produit à usage
+industriel
+
+Bromacil
+
+314-40-9
+
+Pesticide
+
 Bromométhane
 
 74-83-9
 
 Produit à usage
 industriel
+
+Butafénacil
+
+134605-64-4
+
+Pesticide
+
+Butraline
+
+33629-47-9
+
+Pesticide
+
+Butylate
+
+2008-41-5
+
+Pesticide
 
 Cadmium et composés du cadmium
 
@@ -690,6 +932,30 @@ et autres
 
 Produit à usage
 industriel
+
+Cadusafos
+
+95465-99-9
+
+Pesticide
+
+Carbaryl
+
+63-25-2
+
+Pesticide
+
+Carbofuran
+
+1563-66-2
+
+Pesticide
+
+Carbosulfan
+
+55285-14-8
+
+Pesticide
 
 Chlordane #
 
@@ -703,6 +969,12 @@ Chlordécone (képone)
 
 Pesticide
 
+Chlorfenvinphos
+
+470-90-6
+
+Pesticide
+
 Chloroforme
 
 67-66-3
@@ -710,14 +982,57 @@ Chloroforme
 Produit à usage
 industriel
 
-21725-46-2
+Chloropicrine
+
+76-06-2
+
+Pesticide
+
+Chlorthal-diméthyl
+
+1861-32-1
 
 Pesticide
 
 Chlorure de choline
-Cyanazine
+
+67-48-1
 
 Pesticide
+
+Cinidon-éthyl
+
+142891-20-1
+
+Pesticide
+
+Cyanamide
+
+420-04-2
+
+Pesticide
+
+Cyanazine
+
+21725-46-2
+
+Pesticide
+
+Cybutryne
+
+28159-98-0
+
+Pesticide
+
+Cyfluthrine
+
+68359-37-5
+
+Pesticide
+
+Cyhexatin
+
+13121-70-5
 
 Pesticide
 
@@ -736,20 +1051,55 @@ DDT #
 50-29-3
 
 Pesticide
+11
 
-Diméthénamide
+814.82
 
-87674-68-8
+Protection de l’équilibre écologique
 
-Pesticide
+Substance
 
-Di--oxo-di-n-butyl-stannylhydroxoborane
-(DBB)
+N° CAS
+correspondant(s)
 
-75113-37-0
+Catégorie
+
+Décabromodiphényléther
+
+1163-19-5
 
 Produit à usage
 industriel
+
+Diafenthiuron
+
+80060-09-9
+
+Pesticide
+
+Diazinon
+
+333-41-5
+
+Pesticide
+
+Dichlobénil
+
+1194-65-6
+
+Pesticide
+
+Dichlorvos
+
+62-73-7
+
+Pesticide
+
+Dicloran
+
+99-30-9
+
+Pesticide
 
 Dicofol
 
@@ -757,7 +1107,63 @@ Dicofol
 
 Pesticide
 
-Dinoseb, son acétate et ses sels #
+Dicrotophos
+
+141-66-2
+
+Pesticide
+
+Dieldrine #
+
+60-57-1
+
+Pesticide
+
+Phtalate de diisobutyle (DIBP)
+
+84-69-5
+
+Produit à usage
+industriel
+
+Diméthénamide
+
+87674-68-8
+
+Pesticide
+
+Diniconazole-M
+
+83657-18-5
+
+Pesticide
+
+Dinitro-ortho-crésol (DNOC) et ses sels
+(notamment sel d’ammonium,
+sel de potassium et sel de calcium) #
+
+534-52-1
+2980-64-5
+5787-96-2
+2312-76-7
+
+Pesticide
+
+Dinocap
+
+131-72-6
+
+Pesticide
+
+Di--oxo-di-n-butylstannio-hydroxyborane
+(DBB)
+
+75113-37-0
+
+Produit à usage
+industriel
+
+Dinosèbe, son acétate et ses sels #
 
 88-85-7
 
@@ -769,37 +1175,27 @@ Dinoterbe
 
 Pesticide
 
-DNOC #
-
-534-52-1
-
-Pesticide
-
-Dieldrine #
-
-60-57-1
-
-Pesticide
-
 Endosulfan #
 
 115-29-7
 
 Pesticide
-9
-
-814.82
-
-Protection de l’équilibre écologique
-
-Substance/préparation
-
-N° CAS
-correspondant(s)
 
 Endrine
 
 72-20-8
+
+Pesticide
+
+Éthion
+
+563-12-2
+
+Pesticide
+
+Éthoxyquine
+
+91-53-2
 
 Pesticide
 
@@ -812,19 +1208,66 @@ Pesticide
 Tous les chlorofluorocarbures totalement
 halogénés avec au plus 3 atomes de carbone
 (CFC)
-Fénitrothion
-
-Catégorie
+Fénarimol
 
 Produit à usage
 industriel
+60168-88-9
+
+Pesticide
+
+Oxyde de fenbutatine
+
+13356-08-6
+
+Pesticide
+
+Fénitrothion
+
 122-14-5
+
+Pesticide
+
+Fenpropathrine
+
+39515-41-8
+
+Pesticide
+
+12
+
+814.82
+
+O PIC
+
+Substance
+
+N° CAS
+correspondant(s)
+
+Catégorie
+
+Fenthion
+
+55-38-9
+
+Pesticide
+
+Hydroxyde de fentine
+
+76-87-9
 
 Pesticide
 
 Acétate de fentine
 
 900-95-8
+
+Pesticide
+
+Fenvalérate
+
+51630-58-1
 
 Pesticide
 
@@ -840,8 +1283,14 @@ Furathiocarbe
 
 Pesticide
 
-Naphtalines halogénées (C10HnX8-n, avec
-X=halogène et 0  n  7)
+Guazatine
+
+108173-90-6
+
+Pesticide
+
+Naphtalines halogénées
+(C10HnX8-n, avec X=halogène et 0 ≤ n ≤ 7)
 
 Produit à usage
 industriel
@@ -859,17 +1308,63 @@ HCH (mélanges d’isomères) #
 
 Pesticide
 
+Heptabromodiphényléther
+C12H3Br7O #
+
+68928-80-3
+
+Produit à usage
+industriel
+
 Heptachlore #
 
 76-44-8
 
 Pesticide
 
-Epoxy-heptachlore
+Heptachlore époxyde
 
 1024-57-3
 
-Pesticide
+Pesticide, produit à
+usage industriel
+
+Hexabromocyclododécanes (HBCDD)
+
+3194-55-6
+25637-99-4
+
+Produit à usage
+industriel
+
+alpha-hexabromocyclododécane
+
+134237-50-6
+
+Produit à usage
+industriel
+
+bêta-hexabromocyclododécane
+
+134237-51-7
+
+Produit à usage
+industriel
+
+gamma-hexabromocyclododécane
+
+134237-52-8
+
+Produit à usage
+industriel
+
+Hexabromodiphényléther
+C12H4Br6O #
+
+36483-60-0
+
+Produit à usage
+industriel
 
 Hexachlorobenzène #
 
@@ -877,19 +1372,49 @@ Hexachlorobenzène #
 
 Pesticide
 
-Tous les fluorocarbures bromés partiellement
-halogénés avec au plus 3 atomes de carbone
-(HBFC)
+Hexachlorobutadiène
+
+87-68-3
 
 Produit à usage
 industriel
 
-Tous les chlorofluorocarbures partiellement
-halogénés avec au plus 3 atomes de carbone
-(HCFC)
+Hexaconazole
+
+79983-71-4
+
+Pesticide
+
+Tous les fluorocarbures bromés partiellement halogénés avec au plus 3 atomes
+de carbone (HBFC)
 
 Produit à usage
 industriel
+
+13
+
+814.82
+
+Substance
+
+Protection de l’équilibre écologique
+
+N° CAS
+correspondant(s)
+
+Tous les chlorofluorocarbures partiellement halogénés avec au plus 3 atomes
+de carbone (HCFC)
+
+Catégorie
+
+Produit à usage
+industriel
+
+Hydraméthylnone
+
+67485-29-4
+
+Pesticide
 
 Isodrine
 
@@ -915,6 +1440,12 @@ Malathion
 
 Pesticide
 
+Méthabenzthiazuron
+
+18691-97-9
+
+Pesticide
+
 Méthidathion
 
 950-37-8
@@ -933,6 +1464,18 @@ Méthylparathion #
 
 Pesticide
 
+Métoxuron
+
+19937-59-8
+
+Pesticide
+
+Mévinphos
+
+7786-34-7
+
+Pesticide
+
 Mirex
 
 2385-85-5
@@ -946,19 +1489,6 @@ Monolinuron
 
 Pesticide
 
-10
-
-814.82
-
-O PIC
-
-Substance/préparation
-
-N° CAS
-correspondant(s)
-
-Catégorie
-
 Monométhyldibromodiphénylméthane
 
 99688-47-8
@@ -967,14 +1497,28 @@ Produit à usage
 industriel
 
 Monométhyldichlorodiphénylméthane
-Monométhyltétrachlorodiphénylméthane
 
 Produit à usage
 industriel
+
+Monométhyltétrachlorodiphénylméthane
+
 76253-60-6
 
 Produit à usage
 industriel
+
+Nabame
+
+142-59-6
+
+Pesticide
+
+Naled
+
+300-76-5
+
+Pesticide
 
 Nonylphénol
 
@@ -986,20 +1530,60 @@ Nonylphénol éthoxylate
 Pesticide, produit à
 usage industriel
 
-Octabromodiphényléther #
+Novaluron
+
+116714-46-6
+
+Pesticide
+
+Octabromodiphényléther
+C12H2Br8O
+
+32536-52-0
 
 Produit à usage
 industriel
 
 Octylphénol
 
+14
+
 Pesticide, produit à
 usage industriel
+
+814.82
+
+O PIC
+
+Substance
+
+N° CAS
+correspondant(s)
 
 Octylphénol éthoxylate
 
+Catégorie
+
 Pesticide, produit à
 usage industriel
+
+Ométhoate
+
+1113-02-6
+
+Pesticide
+
+Oxadiargyl
+
+39807-15-3
+
+Pesticide
+
+Oxydéméton-méthyl
+
+301-12-2
+
+Pesticide
 
 Paraquat
 
@@ -1013,23 +1597,44 @@ Parathion #
 
 Pesticide
 
-Pentabromodiphényléther #
+Pébulate
+
+1114-71-2
+
+Pesticide
+
+Pentabromodiphényléther
+C12H5Br5O #
+
+32534-81-9
 
 Produit à usage
 industriel
 
-Pentachlorophénol et ses sels et composés de 87-86-5
-pentachlorophénoxy #
+Pentachlorobenzène
+
+608-93-5
+
+Pesticide, produit à
+usage industriel
+
+Pentachlorophénol et ses sels et composés
+de pentachlorophénoxy #
+
+87-86-5
 
 Pesticide, produit à
 usage industriel
 
 Sulfonates de perfluorooctane (PFOS)
+C8F17SO2X
+(X = OH, sel métallique [O–M+],
+halogénure, amide ou autres dérivés,
+y compris les polymères) #
+
 1763-23-1
-C8F17SO2X (X = OH, sel métallique [O–M+], 2795-39-3
-halogénure, amide ou autres dérivés, y
-et autres
-compris les polymères) #
+2795-39-3 et
+autres
 
 Produit à usage
 industriel
@@ -1043,6 +1648,18 @@ Pesticide
 Perthane
 
 72-56-0
+
+Pesticide
+
+Phorate
+
+298-02-2
+
+Pesticide
+
+Phosalone
+
+2310-17-0
 
 Pesticide
 
@@ -1071,26 +1688,101 @@ Terphényles polychlorés (PCT) #
 
 Produit à usage
 industriel
-11
+
+Procymidone
+
+32809-16-8
+
+Pesticide
+
+Profenofos
+
+41198-08-7
+
+Pesticide
+
+Prométryne
+
+7287-19-6
+
+Pesticide
+
+Propachlore
+
+1918-16-7
+
+Pesticide
+15
 
 814.82
 
-Substance/préparation
+Substance
 
 Protection de l’équilibre écologique
 
 N° CAS
 correspondant(s)
 
-Composés du mercure, y compris composés
-inorganiques, composés du type alkylmercure, alkyloxyalkyle et arylmercure #
-Quintozène
-
 Catégorie
+
+Propanil
+
+709-98-8
 
 Pesticide
 
+Propargite
+
+2312-35-8
+
+Pesticide
+
+Propazine
+
+139-40-2
+
+Pesticide
+
+Prophame
+
+122-42-9
+
+Pesticide
+
+Propoxur
+
+114-26-1
+
+Pesticide
+
+Composés du mercure, y compris composés
+inorganiques, composés du type alkylmercure,
+alkyloxyalkyle et arylmercure #
+
+Pesticide, produit à
+usage industriel
+
+Quintozène
+
 82-68-8
+
+Pesticide
+
+Résmethrine
+
+10453-86-8
+
+Pesticide
+
+Roténone
+
+83-79-4
+
+Pesticide
+
+Siduron
+
+1982-49-6
 
 Pesticide
 
@@ -1110,7 +1802,7 @@ Créosotes
 
 8001-58-9,
 61789-28-4,
-84650-04-4,
+4650-04-4,
 90640-84-9,
 65996-91-0,
 90640-80-5,
@@ -1127,6 +1819,38 @@ Télodrine
 
 Pesticide
 
+Téméphos
+
+3383-96-8
+
+Pesticide
+
+Terbacil
+
+5902-51-2
+
+Pesticide
+
+Terbufos
+
+13071-79-9
+
+Pesticide
+
+Terbutryne
+
+886-50-0
+
+Pesticide
+
+Tétrabromodiphényléther
+C12H6Br4O #
+
+40088-47-9
+
+Produit à usage
+industriel
+
 Tétrachlorure de carbone
 
 56-23-5
@@ -1134,11 +1858,72 @@ Tétrachlorure de carbone
 Produit à usage
 industriel
 
-Tétrachlorophénol et ses sels et composés de
-tétrachlorophénoxy
+Tétrachlorophénol et ses sels et composés
+de tétrachlorophénoxy
+Tetrachlorvinphos
+
+22248-79-9
+
+Pesticide
+
+Tétradifon
+
+116-29-0
+
+Pesticide
+
+16
+
+814.82
+
+O PIC
+
+Substance
+
+N° CAS
+correspondant(s)
+
+Catégorie
+
+Tétraméthrine
+
+7696-12-0
+
+Pesticide
+
+Hydrogénoxalate de thiocyclame
+
+31895-22-4
+
+Pesticide
+
+Thiodicarbe
+
+59669-26-0
+
+Pesticide
+
+Thiometon
+
+640-15-3
+
+Pesticide
+
+Tolylfluanide
+
+731-27-1
+
+Pesticide
+
 Toxaphène (camphéchlore) #
 
 8001-35-2
+
+Pesticide
+
+Triadiméfone
+
+43121-43-3
 
 Pesticide
 
@@ -1148,9 +1933,28 @@ Trichlorfon
 
 Pesticide
 
+Tridémorphe
+
+24602-86-6
+
+Pesticide
+
+Trifluraline
+
+1582-09-8
+
+Pesticide
+
 Phosphate de tri-2,3 dibromopropyle #
 
 126-72-7
+
+Produit à usage
+industriel
+
+Phosphate de tris (2-chloroéthyle) (TCEP)
+
+115-96-8
 
 Produit à usage
 industriel
@@ -1168,6 +1972,12 @@ Vamidothion
 
 Pesticide
 
+Vinclozoline
+
+50471-44-8
+
+Pesticide
+
 Zinèbe
 
 12122-67-7
@@ -1182,18 +1992,19 @@ et autres
 
 Pesticide
 
-12
+17
 
 814.82
 
-O PIC
+Protection de l’équilibre écologique
 
-Annexe 214
+Annexe 240
 (art. 2, al. 1, let. b)
 
-Substances et préparations soumises à la procédure PIC
+Substances et préparations pesticides extrêmement dangereuses
+soumises à la procédure PIC
 (Annexe identique à l’annexe III de la Convention PIC)
-Substance/préparation
+Substance/Préparation pesticide extrêmement dangereuse
 
 N° CAS
 correspondant(s)
@@ -1331,6 +2142,25 @@ Heptachlore
 
 Pesticide
 
+40
+
+18
+
+Nouvelle teneur selon le ch. I de l’O de l’OFEV du 11 avr. 2016 (RO 2016 1405). Mise à
+jour selon le ch. II al. 2 de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2593).
+
+814.82
+
+O PIC
+
+Substance/Préparation pesticide extrêmement dangereuse
+
+N° CAS
+correspondant(s)
+
+Catégorie
+
 Hexachlorobenzène
 
 118-74-1
@@ -1343,26 +2173,8 @@ Lindane
 
 Pesticide
 
-14
-
-Nouvelle teneur selon le ch. I de l’O de l’OFEV du 11 avr. 2016, en vigueur depuis le
-1er juil. 2016 (RO 2016 1405).
-
-13
-
-814.82
-
-Substance/préparation
-
-Protection de l’équilibre écologique
-
-N° CAS
-correspondant(s)
-
 Composés de mercure, y compris composés
 inorganiques et composés du type alkylmercure, alkyloxyalkyle et arylmercure
-
-Catégorie
 
 Pesticide
 
@@ -1417,13 +2229,13 @@ Pesticide
 
 Formulations de poudres pour poudrage
 contenant un mélange:
-17804-35-2
 – de bénomyle à une concentration égale
+17804-35-2
 ou supérieure à 7 %
 – de carbofurane à une concentration égale 1563-66-2
 ou supérieure à 10 %
-137-26-8
 – de thiram à une concentration égale ou
+137-26-8
 supérieure à 15 %
 
 Préparation pesticide
@@ -1439,9 +2251,7 @@ Préparation pesticide
 13171-21-6
 extrêmement
 (mélange,
-dangereuse
-isomères [E]
-&
+isomères [E] & dangereuse
 [Z]) 23783-98-4
 (isomère [Z])
 297-99-4
@@ -1454,17 +2264,15 @@ contenant 1,5 % ou plus de principe actif)
 
 298-00-0
 
-14
-
 Préparation pesticide
 extrêmement
 dangereuse
 
+19
+
 814.82
 
-O PIC
-
-Substance/préparation
+Substance/Préparation pesticide extrêmement dangereuse
 
 Amiante:
 – actinolite
@@ -1476,30 +2284,8 @@ Octabromodiphényléther commercial, y
 compris les substances suivantes:
 – hexabromodiphényléther
 – heptabromodiphényléther
-Pentabromodiphényléther commercial, y
-compris les substances suivantes:
-– tétrabromodiphényléther
-– pentabromodiphényléther
-Acide perfluorooctane sulfonique,
-perfluorooctane sulfonates, perfluorooctane
-sulfonamides et perfluorooctane sulfonyles,
-y compris les substances suivantes:
-– acide perfluorooctane sulfonique
-– perfluorooctane sulfonate de potassium
-– perfluorooctane sulfonate de lithium
-– perfluorooctane sulfonate d’ammonium
-– perfluorooctane sulfonate de
-diéthanolammonium
-– perfluorooctane sulfonate de
-tétraéthylammonium
-– perfluorooctane sulfonate de
-didécyldiméthylammonium
-– N-éthylperfluorooctane sulfonamide
-– N-méthylperfluorooctane sulfonamide
-– N-éthyl-N-(2-hydroxyéthyl)
-perfluorooctane sulfonamide
-– N-(2-hydroxyéthyl)-Nméthylperfluorooctane sulfonamide
-– fluorure de perfluorooctane sulfonyle
+
+Protection de l’équilibre écologique
 
 N° CAS
 correspondant(s)
@@ -1519,26 +2305,58 @@ Produit à usage
 industriel
 36483-60-0
 68928-80-3
+
+Pentabromodiphényléther commercial, y
+compris les substances suivantes:
+
 Produit à usage
 industriel
+
+– tétrabromodiphényléther
+
 40088-47-9
+
+– pentabromodiphényléther
+
 32534-81-9
-Produit à usage
-industriel
+
+Acide perfluorooctane sulfonique,
+perfluorooctane sulfonates, perfluorooctane
+sulfonamides et perfluorooctane sulfonyles,
+y compris les substances suivantes:
+– acide perfluorooctane sulfonique
 1763-23-1
+– perfluorooctane sulfonate de potassium
 2795-39-3
+– perfluorooctane sulfonate de lithium
 29457-72-5
-29081-56-9
-70225-14-8
-56773-42-3
-251099-16-8
+– perfluorooctane sulfonate d’ammonium 29081-56-9
+– perfluorooctane sulfonate de diéthano70225-14-8
+lammonium
+– perfluorooctane sulfonate de tétraéthy56773-42-3
+lammonium
+– perfluorooctane sulfonate de didécyldimé- 251099-16-8
+thylammonium
+– N-éthylperfluorooctane sulfonamide
 4151-50-2
+– N-méthylperfluorooctane sulfonamide
 31506-32-8
-1691-99-2
-24448-09-7
+– N-éthyl-N-(2-hydroxyéthyl) perfluorooc- 1691-99-2
+tane sulfonamide
+– N-(2-hydroxyéthyl)-N24448-09-7
+méthylperfluorooctane sulfonamide
+– fluorure de perfluorooctane sulfonyle
 307-35-7
 
+Produit à usage
+industriel
+
 Biphényles polybromés (PBB)
+
+Produit à usage
+industriel
+
+20
 
 36355-01-8
 (hexa-)
@@ -1547,8 +2365,16 @@ Biphényles polybromés (PBB)
 13654-09-6
 (deca-)
 
-Produit à usage
-industriel
+814.82
+
+O PIC
+
+Substance/Préparation pesticide extrêmement dangereuse
+
+N° CAS
+correspondant(s)
+
+Catégorie
 
 Biphényles polychlorés (PCB)
 
@@ -1556,18 +2382,6 @@ Biphényles polychlorés (PCB)
 
 Produit à usage
 industriel
-15
-
-814.82
-
-Protection de l’équilibre écologique
-
-Substance/préparation
-
-N° CAS
-correspondant(s)
-
-Catégorie
 
 Terphényles polychlorés (PCT)
 
@@ -1600,12 +2414,18 @@ industriel
 * Seuls les numéros du service des résumés analytiques de chimie des composés parents
 sont indiqués. Pour avoir une liste des autres numéros appropriés du service des résumés
 analytiques de chimie, on pourra se référer au document d’orientation de décision
-pertinent15.
+pertinent41.
 
-15
-
-16
+41
 
 Ces documents peuvent être obtenus contre paiement auprès de l’Office fédéral de
 l’environnement, 3003 Berne, ou être consultés gratuitement à l’adresse Internet
 www.pic.int > La convention > Produits chimiques.
+
+21
+
+814.82
+
+22
+
+Protection de l’équilibre écologique
