@@ -3,17 +3,17 @@ jurisdiction: "BS"
 number: "BeE 132.100"
 title: "Ordnung über Wahlen und Abstimmungen der Einwohnergemeinde Bettingen"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20132.100/versions/3902/show_as_json"
+version: "2017-05-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20132.100/versions/4380/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5073"
 format: "lexwork"
 ---
 
 BeE 132.100
 
-Ordnung über Wahlen und Abstimmungen der Einwohnergemeinde Bettingen.
+Ordnung über Wahlen und Abstimmungen der Einwohnergemeinde Bettingen
 
-Vom 3. Dezember 1996 (Stand 1. Januar 1997)
+Vom 3. Dezember 1996 (Stand 1. Mai 2017)
 
 Die Gemeindeversammlung der Einwohnergemeinde Bettingen,
 
@@ -350,7 +350,7 @@ gestützt auf § 9 des Gemeindegesetzes vom 17. Oktober 1984[^1], auf Antrag des
 
 <sup>1</sup> Der Entscheid des Gemeinderates ist dem Beschwerdeführer oder der Beschwerdeführerin unverzüglich schriftlich zu eröffnen.
 
-<sup>2</sup> Gegen den Entscheid kann gemäss den Bestimmungen der Gemeindeordnung beim Regierungsrat Rekurs ergriffen werden. Auf das Rekursrecht ist im Entscheid hinzuweisen.
+<sup>2</sup> Gegen den Entscheid des Gemeinderates kann innert 5 Tagen Rekurs an den Regierungsrat ergriffen werden. Auf das Rekursrecht ist im Entscheid hinzuweisen. \*
 
 # VI. Schlussbestimmungen
 
@@ -383,12 +383,14 @@ KB 08.02.1997
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 03.12.1996 | 01.01.1997 | Erlass | Erstfassung | KB 08.02.1997 |
+| 13.12.2016 | 01.05.2017 | § 49 Abs. 2 | geändert | KB 07.01.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.12.1996 | 01.01.1997 | Erstfassung | KB 08.02.1997 |
+| § 49 Abs. 2 | 13.12.2016 | 01.05.2017 | geändert | KB 07.01.2017 |
 
 [^1]: SG 170.100.
 [^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchsstaben.
