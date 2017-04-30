@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/241_241_245"
 title: "Bundesgesetz vom 3. Oktober 1951 über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelgesetz, BetmG)"
 short: "BetmG"
 lang: "de"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20131001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20131001-de-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20170501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Bundesgesetz
 über die Betäubungsmittel und die psychotropen Stoffe
 (Betäubungsmittelgesetz, BetmG)1
-vom 3. Oktober 1951 (Stand am 1. Oktober 2013)
+vom 3. Oktober 1951 (Stand am 1. Mai 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 118 und 123 der Bundesverfassung2,3
@@ -152,7 +152,7 @@ SR 812.21
 Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011
 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 
-Betäubungsmittel. BG
+Betäubungsmittelgesetz
 
 Art. 2a11
 
@@ -287,7 +287,7 @@ SR 311.0
 Bereinigt von der Redaktionskommission am 20. Febr. 2013, veröffentlicht am
 4. April 2013 (AS 2013 973).
 
-Betäubungsmittel. BG
+Betäubungsmittelgesetz
 
 812.121
 
@@ -421,7 +421,7 @@ treffen oder private Organisationen mit deren Verwirklichung betrauen.
 
 6
 
-Betäubungsmittel. BG
+Betäubungsmittelgesetz
 
 Art. 3j
 
@@ -556,7 +556,7 @@ Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011
 Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011
 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 
-Betäubungsmittel. BG
+Betäubungsmittelgesetz
 
 812.121
 
@@ -693,7 +693,7 @@ Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011
 Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011
 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 
-Betäubungsmittel. BG
+Betäubungsmittelgesetz
 
 812.121
 
@@ -800,7 +800,7 @@ Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011
 Eingefügt durch Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975
 (AS 1975 1220; BBl 1973 I 1348).
 
-Betäubungsmittel. BG
+Betäubungsmittelgesetz
 
 812.121
 
@@ -909,7 +909,7 @@ Fassung gemäss Ziff. I des BG vom 18. Dez. 1968, in Kraft seit 1. Jan. 1970
 (AS 1970 9 13; BBl 1968 I 737).
 SR 311.0
 
-Betäubungsmittel. BG
+Betäubungsmittelgesetz
 
 812.121
 
@@ -984,8 +984,7 @@ Betäubungsmittel unbefugt anbaut, herstellt oder auf andere Weise erzeugt;
 
 b.
 
-Betäubungsmittel unbefugt lagert, versendet, befördert, einführt, ausführt
-oder durchführt;
+Betäubungsmittel unbefugt lagert, versendet, befördert, einführt, ausführt oder durchführt;
 
 c.
 
@@ -1049,7 +1048,7 @@ Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. Okt. 2013
 Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011
 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 
-Betäubungsmittel. BG
+Betäubungsmittelgesetz
 
 812.121
 
@@ -1172,7 +1171,7 @@ Begriff: Arzneimittel-Bewilligungsverordnung vom 17. Okt. 2001 (SR 812.212.1)
 Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011
 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 
-Betäubungsmittel. BG
+Betäubungsmittelgesetz
 
 812.121
 
@@ -1213,7 +1212,7 @@ zur Einziehung der Kanton zuständig, in dem die Vermögenswerte liegen.96
 2 Die zuständigen Behörden verwahren die ihnen bei der Ausführung des Gesetzes
 
 zugehenden Betäubungsmittel und sorgen für deren Verwertung oder Vernichtung.97
-
+Art. 2598
 91
 92
 93
@@ -1221,6 +1220,7 @@ zugehenden Betäubungsmittel und sorgen für deren Verwertung oder Vernichtung.9
 95
 96
 97
+98
 
 Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011
 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
@@ -1235,6 +1235,8 @@ Fassung zweiter Satz gemäss Anhang 1 Ziff. II 27 der Strafprozessordnung vom
 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
 Eingefügt durch Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011
 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+Aufgehoben durch Ziff. I des BG vom 20. März 1975, mit Wirkung seit 1. Aug. 1975
+(AS 1975 1220; BBl 1973 1348).
 
 19
 
@@ -1242,49 +1244,52 @@ Eingefügt durch Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011
 
 Heilmittel
 
-Art. 2598
 Art. 26
 Die allgemeinen Bestimmungen des Strafgesetzbuches99 finden insoweit Anwendung, als dieses Gesetz nicht selbst Bestimmungen aufstellt.
 Art. 27100
 1 Die besonderen Bestimmungen des Strafgesetzbuches101 und die Bestimmungen
-des Lebensmittelgesetzes vom 9. Oktober 1992102 bleiben vorbehalten.
+
+des Lebensmittelgesetzes vom 20. Juni 2014102 bleiben vorbehalten.103
 2 Bei
 
 unbefugter Einfuhr, Ausfuhr oder Durchfuhr von Betäubungsmitteln nach
-Artikel 19 finden die Strafbestimmungen des Zollgesetzes vom 18. März 2005103
-und der Verordnung vom 29. März 2000104 zum Bundesgesetz über die Mehrwertsteuer keine Anwendung.
+Artikel 19 finden die Strafbestimmungen des Zollgesetzes vom 18. März 2005104
+und der Verordnung vom 29. März 2000105 zum Bundesgesetz über die Mehrwertsteuer keine Anwendung.
 
-2. Abschnitt: Strafverfolgung und Ordnungsbussenverfahren105
-Art. 28106
+2. Abschnitt: Strafverfolgung und Ordnungsbussenverfahren106
+Art. 28107
 1 Die Strafverfolgung ist Sache der Kantone.
-2 Die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974107 über das Verwaltungsstrafrecht gelten auch bei der Strafverfolgung durch kantonale Behörden.
+2 Die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974108 über das Verwaltungsstrafrecht gelten auch bei der Strafverfolgung durch kantonale Behörden.
 3 Urteile, Strafbescheide und Einstellungsbeschlüsse in Fällen nach Artikel 19 Ab-
 
 satz 2 sind sofort nach ihrem Erlass in vollständiger Ausfertigung dem Bundesamt
 für Polizei mitzuteilen, sofern die Anklage eine unbedingte Freiheitsstrafe beantragt
 hat.
-
-98
+Art. 28a109
+Widerhandlungen nach den Artikeln 20–22, welche im Vollzugsbereich des Bundes
+von der zuständigen Bundesbehörde festgestellt werden, werden von dieser verfolgt
 99
 100
 101
 102
 103
 104
-
 105
+
 106
 107
+108
+109
 
 20
 
-Aufgehoben durch Ziff. I des BG vom 20. März 1975, mit Wirkung seit 1. Aug. 1975
-(AS 1975 1220; BBl 1973 1348).
 SR 311.0
 Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011
 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 SR 311.0
 SR 817.0
+Fassung gemäss Anhang Ziff. II 4 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft
+seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
 SR 631.0
 [AS 2000 1347, 2001 3294 Ziff. II 4, 2004 5387, 2006 2353 4705 Ziff. II 45, 2007 1469
 Anhang 4 Ziff. 24 6657 Anhang Ziff. 9. AS 2009 6743 Art. 163]. Siehe heute: die Mehrwertsteuerverordnung vom 27. Nov. 2009 (SR 641.201).
@@ -1293,17 +1298,16 @@ Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. Okt. 2013
 Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011
 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 SR 313.0
+Eingefügt durch Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011
+(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 
-Betäubungsmittel. BG
+Betäubungsmittelgesetz
 
 812.121
 
-Art. 28a108
-Widerhandlungen nach den Artikeln 20–22, welche im Vollzugsbereich des Bundes
-von der zuständigen Bundesbehörde festgestellt werden, werden von dieser verfolgt
-und beurteilt. Für das Verfahren gilt das Bundesgesetz vom 22. März 1974109 über
+und beurteilt. Für das Verfahren gilt das Bundesgesetz vom 22. März 1974110 über
 das Verwaltungsstrafrecht.
-Art. 28b110
+Art. 28b111
 
 Grundsatz
 
@@ -1316,12 +1320,12 @@ Verfahren mit Ordnungsbussen geahndet werden (Ordnungsbussenverfahren).
 4 Mit der Erhebung der Ordnungsbusse wird das cannabishaltige Produkt sicher-
 
 gestellt.
-Art. 28c111
+Art. 28c112
 
 Ausnahmen
 
 Das Ordnungsbussenverfahren ist ausgeschlossen:
-a.112 wenn der Täter neben dem Cannabiskonsum gleichzeitig andere Widerhandlungen gegen dieses oder andere Gesetze begeht;
+a.113 wenn der Täter neben dem Cannabiskonsum gleichzeitig andere Widerhandlungen gegen dieses oder andere Gesetze begeht;
 b.
 
 bei Widerhandlungen, die nicht von einem Polizisten eines zuständigen Polizeiorgans beobachtet wurden;
@@ -1330,29 +1334,30 @@ c.
 
 bei Widerhandlungen von Jugendlichen.
 
-Art. 28d113
+Art. 28d114
 
 Zuständige Polizeiorgane
 
 Die Kantone bestimmen die für die Erhebung der Ordnungsbussen zuständigen
 Polizeiorgane.
-Art. 28e114
+Art. 28e115
 
 Bezahlung
 
 1 Der Täter kann die Busse sofort oder innert 30 Tagen bezahlen.
 2 Bei sofortiger Bezahlung erhält der Täter eine Quittung.
+3 Bezahlt der Täter die Busse nicht sofort, so erhält er ein Bedenkfristformular. Der
 
-108
-109
+Polizist behält eine Kopie des Formulars zurück; bezahlt der Täter die Busse innert
+Frist, so wird die Kopie vernichtet.
+
 110
 111
 112
 113
 114
+115
 
-Eingefügt durch Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 SR 313.0
 Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. Okt. 2013
 (AS 2013 1451; BBl 2011 8195 8221).
@@ -1370,17 +1375,13 @@ Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. Okt. 2013
 
 Heilmittel
 
-3 Bezahlt der Täter die Busse nicht sofort, so erhält er ein Bedenkfristformular. Der
-
-Polizist behält eine Kopie des Formulars zurück; bezahlt der Täter die Busse innert
-Frist, so wird die Kopie vernichtet.
 4 Das sichergestellte cannabishaltige Produkt gilt mit der Bezahlung der Busse als
 
 eingezogen.
 5 Bezahlt der Täter die Busse nicht innerhalb der Frist, so leitet das zuständige Poli-
 
 zeiorgan das ordentliche Verfahren ein.
-Art. 28f115
+Art. 28f116
 
 Formulare
 
@@ -1463,34 +1464,37 @@ Name und Unterschrift des Polizisten.
 
 3 Zusammen mit dem Bedenkfristformular ist ein Einzahlungsschein abzugeben.
 
-115
-
-22
-
-Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. Okt. 2013
-(AS 2013 1451; BBl 2011 8195 8221).
-
-Betäubungsmittel. BG
-
-Art. 28g116
-
-812.121
+Art. 28g117
 
 Kosten
 
 Im Ordnungsbussenverfahren dürfen keine Kosten erhoben werden.
-Art. 28h117
+
+116
+
+Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. Okt. 2013
+(AS 2013 1451; BBl 2011 8195 8221).
+117 Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. Okt. 2013
+(AS 2013 1451; BBl 2011 8195 8221).
+
+22
+
+Betäubungsmittelgesetz
+
+Art. 28h118
+
+812.121
 
 Rechtskraft
 
 Mit der Bezahlung wird die Busse unter Vorbehalt von Artikel 28k rechtskräftig.
-Art. 28i118
+Art. 28i119
 
 Täter ohne Wohnsitz in der Schweiz
 
 Bezahlt ein Täter ohne Wohnsitz in der Schweiz die Busse nicht sofort, so muss er
-den Betrag hinterlegen oder eine andere angemessene Sicherheit leisten.119
-Art. 28j120
+den Betrag hinterlegen oder eine andere angemessene Sicherheit leisten.120
+Art. 28j121
 
 Ablehnung des Ordnungsbussenverfahrens
 
@@ -1499,30 +1503,36 @@ Ablehnung des Ordnungsbussenverfahrens
 bussenverfahren ablehnen kann.
 2 Lehnt der Täter das Verfahren ab, so werden das ordentliche Strafrecht und die
 
-Verfahrensvorschriften der Strafprozessordnung121 angewendet.
-Art. 28k122
+Verfahrensvorschriften der Strafprozessordnung122 angewendet.
+Art. 28k123
 
 Ordnungsbussen und ordentliches Verfahren
 
 Stellt das Gericht auf Hinweis des Täters fest, dass Artikel 28c missachtet wurde, so
 hebt es die Ordnungsbusse auf und führt das ordentliche Verfahren durch.
-Art. 28l123
+Art. 28l124
 
 Busse im ordentlichen Verfahren
 
 Eine Ordnungsbusse kann auch im ordentlichen Strafverfahren erhoben werden.
 
-116
-117
+5. Kapitel:125 Aufgaben der Kantone und des Bundes
+1. Abschnitt: Aufgaben des Bundes
+Art. 29
+1 Der Bund übt die Oberaufsicht über den Vollzug des Gesetzes aus.
+2 Er übt die Kontrolle an der Grenze (Ein-, Durch- und Ausfuhr) sowie in den Zollla-
+
+gern und Zollfreilagern aus.
+
 118
 119
 120
 121
 122
 123
+124
+125
 
-Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. Okt. 2013
-(AS 2013 1451; BBl 2011 8195 8221).
 Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. Okt. 2013
 (AS 2013 1451; BBl 2011 8195 8221).
 Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. Okt. 2013
@@ -1535,6 +1545,8 @@ Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. Okt. 2013
 (AS 2013 1451; BBl 2011 8195 8221).
 Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. Okt. 2013
 (AS 2013 1451; BBl 2011 8195 8221).
+Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011
+(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 
 23
 
@@ -1542,13 +1554,6 @@ Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. Okt. 2013
 
 Heilmittel
 
-5. Kapitel:124 Aufgaben der Kantone und des Bundes
-1. Abschnitt: Aufgaben des Bundes
-Art. 29
-1 Der Bund übt die Oberaufsicht über den Vollzug des Gesetzes aus.
-2 Er übt die Kontrolle an der Grenze (Ein-, Durch- und Ausfuhr) sowie in den Zollla-
-
-gern und Zollfreilagern aus.
 3 Bund und Kantone arbeiten zur Erfüllung ihrer Aufgaben nach diesem Gesetz
 
 zusammen und stimmen ihre Massnahmen aufeinander ab. Sie können weitere betroffene Organisationen einbeziehen.
@@ -1575,10 +1580,13 @@ Art. 29b
 1 Im Bereich der Bekämpfung des unerlaubten Betäubungsmittelverkehrs erfüllt das
 
 Bundesamt für Polizei die Aufgaben eines nationalen Analyse-, Koordinations- und
-Ermittlungszentrums nach dem Bundesgesetz vom 7. Oktober 1994125 über kriminalpolizeiliche Zentralstellen des Bundes.
+Ermittlungszentrums nach dem Bundesgesetz vom 7. Oktober 1994126 über kriminalpolizeiliche Zentralstellen des Bundes.
 2 Es hat folgende Aufgaben:
 
-124
+126
+127
+
+24
 
 a.
 
@@ -1589,26 +1597,23 @@ b.
 
 Es sammelt die Unterlagen, die geeignet sind, Widerhandlungen gegen dieses Gesetz zu verhindern und die Verfolgung Fehlbarer zu erleichtern.
 
-Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-125 SR 360
-
-24
-
-Betäubungsmittel. BG
-
 c.
-
-812.121
 
 Es sorgt für die Verbindung mit:
 1. den entsprechenden Dienstzweigen der Bundesverwaltung (Bundesamt
 für Gesundheit, Oberzolldirektion);
-2.126 der Schweizerischen Post,
+2.127 der Schweizerischen Post,
 3. dem Dienst für Besondere Aufgaben (EJPD);
 4. den Polizeibehörden der Kantone;
 5. den Zentralstellen der anderen Länder;
 6. der Internationalen kriminalpolizeilichen Organisation Interpol.
+SR 360
+Fassung gemäss Anhang Ziff. II 5 des Postgesetzes vom 17. Dez. 2010, in Kraft seit
+1. Okt. 2012 (AS 2012 4993; BBl 2009 5181).
+
+Betäubungsmittelgesetz
+
+812.121
 
 3 Zoll- und Grenzwachtorgane melden dem Bundesamt für Polizei Widerhandlungen
 
@@ -1616,7 +1621,7 @@ gegen dieses Gesetz zwecks Weiterleitung an die ausländischen und international
 Behörden; sie informieren auch die Kantone.
 4 Für die Beweiserhebung im Zusammenhang mit der internationalen Rechtshilfe in
 
-Betäubungsmittelstrafsachen sind die entsprechenden Bestimmungen der Strafprozessordnung vom 5. Oktober 2007127 anwendbar.
+Betäubungsmittelstrafsachen sind die entsprechenden Bestimmungen der Strafprozessordnung vom 5. Oktober 2007128 anwendbar.
 Art. 29c
 1 Der Bundesrat bezeichnet ein nationales Referenzlabor; dieses forscht, informiert
 
@@ -1637,6 +1642,9 @@ Art. 29d
 1 Die Kantone erlassen die erforderlichen Vorschriften zur Ausführung des Bundes-
 
 rechts und bezeichnen die zuständigen Behörden und Ämter für:
+
+128
+
 a.
 
 die Aufgaben und Befugnisse aus den Bereichen der Prävention, Therapie
@@ -1647,18 +1655,6 @@ mit vorliegenden oder drohenden suchtbedingten Störungen (Art. 3c);
 b.
 
 die Erteilung von Bewilligungen (Art. 3e, 14 und 14a Abs. 1bis);
-
-126
-
-Fassung gemäss Anhang Ziff. II 5 des Postgesetzes vom 17. Dez. 2010, in Kraft seit
-1. Okt. 2012 (AS 2012 4993; BBl 2009 5181).
-127 SR 312.0
-
-25
-
-812.121
-
-Heilmittel
 
 c.
 
@@ -1680,6 +1676,14 @@ f.
 die Aufsicht über die unter den Buchstaben a–e erwähnten Behörden und
 Organe sowie über die zugelassenen Behandlungs- und Sozialhilfestellen.
 
+SR 312.0
+
+25
+
+812.121
+
+Heilmittel
+
 2 Die Kantone sind befugt, für die von ihnen zu erteilenden Bewilligungen (Art. 3e,
 14 und 14a Abs. 1bis) und für besondere Verfügungen und Kontrollen Gebühren zu
 erheben.
@@ -1692,13 +1696,13 @@ Art. 29e
 rung des Gesetzes und die dabei gemachten Beobachtungen und stellen die benötigten Daten (Art. 29c Abs. 2) zur Verfügung.
 2 Die Kantone haben dem Bundesamt für Polizei gemäss den Bestimmungen des
 
-Bundesgesetzes vom 7. Oktober 1994128 über kriminalpolizeiliche Zentralstellen des
+Bundesgesetzes vom 7. Oktober 1994129 über kriminalpolizeiliche Zentralstellen des
 Bundes über jede wegen Widerhandlung gegen dieses Gesetz eingeleitete Strafverfolgung rechtzeitig Mitteilung zu machen. Die entsprechenden Informationen werden
 grundsätzlich auf dem elektronischen Weg übermittelt oder direkt in die Datenverarbeitungssysteme des Bundesamtes für Polizei eingegeben. Der Bundesrat regelt die
 Einzelheiten.
 
 6. Kapitel: Schlussbestimmungen
-Art. 30129
+Art. 30130
 1 Der Bundesrat erlässt die zum Vollzug erforderlichen Ausführungsbestimmungen.
 2 Er legt die Gebühren fest, welche das Institut für Bewilligungen, Kontrollen und
 
@@ -1706,45 +1710,41 @@ Dienstleistungen erhebt. Er kann ihm diese Befugnis übertragen.
 3 Er legt bei der Erteilung von Bewilligungen an Organisationen, Institutionen und
 
 Behörden im Sinne von Artikel 14a im Einzelfall die Befugnisse, die näheren Voraussetzungen ihrer Ausübung sowie die Art und Weise der durchzuführenden Kontrolle fest. Er kann bei der Regelung der Kontrolle nötigenfalls vom Gesetz abweichende Vorschriften erlassen.
+Art. 31–34131
+Art. 35132
 
-128
 129
-
-26
+130
 
 SR 360
 Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011
 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+131 Aufgehoben durch Ziff. I des BG vom 20. März 2008, mit Wirkung seit 1. Juli 2011
+(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+132 Aufgehoben durch Ziff. I des BG vom 20. März 1975, mit Wirkung seit 1. Aug. 1975
+(AS 1975 1220; BBl 1973 I 1348).
 
-Betäubungsmittel. BG
+26
+
+Betäubungsmittelgesetz
 
 812.121
 
-Art. 31–34130
-Art. 35131
-Art. 36132
+Art. 36133
 Art. 37
 1 Der Bundesrat bestimmt den Beginn der Wirksamkeit dieses Gesetzes.
-2 Auf diesen Zeitpunkt werden das Bundesgesetz vom 2. Oktober 1924133 betreffend
+2 Auf diesen Zeitpunkt werden das Bundesgesetz vom 2. Oktober 1924134 betreffend
 
 Betäubungsmittel sowie die mit dem vorliegenden Gesetz in Widerspruch stehenden
 Bestimmungen eidgenössischer und kantonaler Gesetze und Verordnungen aufgehoben.
-Datum des Inkrafttretens: 1. Juni 1952134
+Datum des Inkrafttretens: 1. Juni 1952135
 
-130
-131
-132
 133
-134
 
 Aufgehoben durch Ziff. I des BG vom 20. März 2008, mit Wirkung seit 1. Juli 2011
 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-Aufgehoben durch Ziff. I des BG vom 20. März 1975, mit Wirkung seit 1. Aug. 1975
-(AS 1975 1220; BBl 1973 I 1348).
-Aufgehoben durch Ziff. I des BG vom 20. März 2008, mit Wirkung seit 1. Juli 2011
-(AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[BS 4 434]
-BRB vom 4. März 1952
+134 [BS 4 434]
+135 BRB vom 4. März 1952
 
 27
 
