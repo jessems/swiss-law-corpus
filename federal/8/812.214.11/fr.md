@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées"
 lang: "fr"
-version: "2017-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20170401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20170401-fr-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20170501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la reconnaissance d’autres pharmacopées1
 
 812.214.11
 
-du 9 novembre 2001 (Etat le 1er avril 2017)
+du 9 novembre 2001 (Etat le 1er mai 2017)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’Institut),
 vu l’art. 52, al. 1, de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -34,14 +34,9 @@ Pharmacopée
 Sont reconnus au titre de pharmacopée:
 a.
 
-la Pharmacopoea Europaea, 9e édition7 (Ph. Eur. 9), de novembre 2015 et le
-supplément 9.1 à la Pharmacopoea Europaea de mars 2016;
-
-b.
-
-la Pharmacopoea Helvetica, 11e édition8 (Ph. Helv. 11), de mars 2012, le
-supplément 11.1 à la Pharmacopoea Helvetica de juin 2013 et le supplément
-11.2 à la Pharmacopoea Helvetica de mai 2015.
+la Pharmacopoea Europaea, 9e édition7 (Ph. Eur. 9), de novembre 2015, le
+supplément 9.1 à la Pharmacopoea Europaea de mars 2016 et la modification urgente de la monographie Érythromycine (éthylsuccinate d’) à la
+Pharmacopoea Europaea de mars 20178;
 
 RO 2001 3008
 1
@@ -58,8 +53,8 @@ Nouvelle teneur selon le ch. I de l’annexe 7 à l’O du 22 juin 2006 sur les 
 complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
 (RO 2006 3641).
 6
-Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 25 nov. 2016, en vigueur
-depuis le 1er avr. 2017 (RO 2017 23).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 23 mars 2017, en vigueur
+depuis le 1er mai 2017 (RO 2017 2583).
 7
 Les versions originales de la Pharmacopoea Europaea sont publiées par le Conseil de
 l’Europe. L’édition originale française peut être obtenue auprès de l’Office fédéral des
@@ -69,16 +64,20 @@ www.publicationsfederales.admin.ch, aux conditions fixées par l’ordonnance du
 Jusqu’à la publication de la version allemande, les épreuves des textes en langue allemande peuvent être obtenues auprès de la division Pharmacopée de l’Institut suisse des
 produits thérapeutiques.
 8
-La Pharmacopoea Helvetica est publiée par l’Institut suisse des produits thérapeutiques;
-elle peut être obtenue auprès de l’OFCL, Vente des publications fédérales, 3003 Berne,
-www.publicationsfederales.admin.ch, aux conditions fixées par l’OEmol-Publ.
+Le texte intégral de cette modification peut être obtenus auprès de la division Pharmacopée de Swissmedic ou téléchargés à l’adresse www.swissmedic.ch.
 
 1
 
 812.214.11
-Art. 1a9
+b.
 
 Substances thérapeutiques
+
+la Pharmacopoea Helvetica, 11e édition9 (Ph. Helv. 11), de mars 2012, le
+supplément 11.1 à la Pharmacopoea Helvetica de juin 2013 et le supplément
+11.2 à la Pharmacopoea Helvetica de mai 2015.
+
+Art. 1a10
 
 Pharmacopées reconnues
 
@@ -92,8 +91,13 @@ La présente ordonnance entre en vigueur le 1er janvier 2002.
 
 9
 
+10
+
 2
 
+La Pharmacopoea Helvetica est publiée par l’Institut suisse des produits thérapeutiques;
+elle peut être obtenue auprès de l’OFCL, Vente des publications fédérales, 3003 Berne,
+www.publicationsfederales.admin.ch, aux conditions fixées par l’OEmol-Publ.
 Introduit par le ch. I de l’annexe 7 à l’O du 22 juin 2006 sur les médicaments complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006 (RO 2006 3641).
 
 Ediction de la pharmacopée et reconnaissance d’autres pharmacopées.
@@ -101,34 +105,34 @@ O de l’Institut suisse des produits thérapeutiques
 
 812.214.11
 
-Annexe10
+Annexe11
 (art. 1a)
 
 Pharmacopées reconnues
 Les ouvrages suivants sont reconnus au titre de pharmacopées ou parties d’entre
 elles spécialement délimitées:
 
-10
 11
-
 12
+
 13
+14
 
 a.
 
 de l’Allemagne: Homöopathisches Arzneibuch 2005 (HAB 2005), Amtliche
 Ausgabe, publié par le deutsches Bundesministerium für Gesundheit und
-Soziale Sicherheit11;
+Soziale Sicherheit12;
 
 b.
 
 de la France: Pharmacopée Française, 10e édition (Ph.F) d’octobre 2005,
-Edition Collection Afssaps; partie «Monographies de souches pour préparations homéopathiques»12;
+Edition Collection Afssaps; partie «Monographies de souches pour préparations homéopathiques»13;
 
 c.
 
 de Grande-Bretagne: British Homoeopathic Pharmacopoeia 1999
-(B.Hom.P), publié par la British Association of Homoeopathic Manufacturers (BAHM) et produite par l’Association’s Scientific Committee; procédés de fabrication Br. 1, 2, 3, 4, 5a, 5b, 6, 8a, 11 et 1213.
+(B.Hom.P), publié par la British Association of Homoeopathic Manufacturers (BAHM) et produite par l’Association’s Scientific Committee; procédés de fabrication Br. 1, 2, 3, 4, 5a, 5b, 6, 8a, 11 et 1214.
 
 Introduit par le ch. II de l’annexe 7 à l’O du 22 juin 2006 sur les médicaments complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006 (RO 2006 3641).
 Cette pharmacopée peut être commandée auprès du Deutschen Apotheker Verlag Stuttgart à l’adresse www.dav-buchhandlung.de ou auprès de Govi-Verlag – Pharmazeutischer
