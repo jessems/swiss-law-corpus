@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/127569/fr"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/127572/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction de la santé publique et de
 la prévoyance sociale (Ordonnance d'organisation SAP, OO SAP)
-du 29.11.2000 (état au 01.01.2017)
+du 29.11.2000 (état au 01.05.2017)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, 25, 28 et 50, lettre b de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA) 1),
@@ -626,8 +626,8 @@ a*
 6)
 7)
 
-l’exécution de la législation fédérale sur les denrées alimentaires, y compris dans les domaines de la production primaire de denrées alimentaires
-végétales, de l’eau potable et des objets usuels,
+l’exécution de la législation fédérale sur les denrées alimentaires, à l'exception des domaines de la production primaire de denrées alimentaires
+d'origine animale et de l'abattage,
 
 RS 832.10
 RS 814.90
@@ -642,13 +642,13 @@ b*
 c*
 d*
 
-e
+e*
 f*
 
 g*
 
 h*
-i*
+
 1)
 
 l'exécution de la législation fédérale sur les produits chimiques conformément aux dispositions de l'ordonnance du 24 mai 2006 portant introduction à la loi fédérale sur les produits chimiques (OiLChim)1),
@@ -656,24 +656,24 @@ le contrôle de l'hygiène de l'eau conformément à l'ordonnance du 12 janvier 
 l'exécution de l'ordonnance fédérale du 27 février 1991 sur la protection
 contre les accidents majeurs (ordonnance sur les accidents majeurs,
 OPAM)3) conformément aux dispositions de l'ordonnance du 22 septembre 1993 d'introduction de l'ordonnance fédérale sur les accidents majeurs (OiOPAM)4),
-l'exécution de la législation sur la radioprotection, pour autant qu'elle ne
-relève pas de la Confédération,
-l’exécution de l’ordonnance du 5 juillet 2000 sur les emballages pour boissons (OEB)5), de l’ordonnance du 15 juin 2001 sur les conseillers à la sécurité pour le transport de marchandises dangereuses par route, par rail
-ou par voie navigable (ordonnance sur les conseillers à la sécurité,
-OCS)6), de l’ordonnance du 25 août 1999 sur l’utilisation des organismes
-en milieu confiné (ordonnance sur l’utilisation confinée, OUC) 7) ainsi que
-de l’ordonnance du 10 septembre 2008 sur l’utilisation d’organismes dans
-l’environnement (ordonnance sur la dissémination dans l’environnement,
-ODE)8),
+l'exécution de la législation fédérale sur la radioprotection, pour autant
+qu'elle ne relève pas de la Confédération,
+l’exécution de l’ordonnance fédérale du 5 juillet 2000 sur les emballages
+pour boissons (OEB)5), de l’ordonnance fédérale du 15 juin 2001 sur les
+conseillers à la sécurité pour le transport de marchandises dangereuses
+par route, par rail ou par voie navigable (ordonnance sur les conseillers à
+la sécurité, OCS)6), de l’ordonnance fédérale du 9 mai 2012 sur l’utilisation
+des organismes en milieu confiné (ordonnance sur l’utilisation confinée,
+OUC)7) ainsi que de l’ordonnance fédérale du 10 septembre 2008 sur l’utilisation d’organismes dans l’environnement (ordonnance sur la dissémination dans l’environnement, ODE)8),
 l'exécution de l'ordonnance fédérale du 26 novembre 2003 relative à la
 déclaration de produits agricoles issus de modes de production interdits
 en Suisse (ordonnance agricole sur la déclaration, OAgrD) 9) ainsi que
 pour le contrôle du commerce des vins des vignerons-encaveurs et des
 vigneronnes-encaveuses conformément aux dispositions de l'ordonnance
 du 29 mai 1996 sur la viticulture (OVit)10),
-l'exécution de la surveillance du marché en vertu de l'ordonnance du 10
-janvier 2001 sur la mise en circulation des engrais 11),
-…
+l'exécution de la surveillance du marché en vertu de l'ordonnance fédérale
+du 10 janvier 2001 sur la mise en circulation des engrais (ordonnance sur
+les engrais, OEng)11),
 
 RSB 813.151
 RSB 815.171
@@ -703,11 +703,16 @@ RS 916.171
 
 152.221.121
 
+i* …
+k
 les autorisations relevant de son domaine.1)
 4
 Le chimiste cantonal ou la chimiste cantonale doit être titulaire du diplôme fédéral de chimiste pour l'analyse des denrées alimentaires.2)
-k
+5
 
+Les collaborateurs et les collaboratrices du Laboratoire cantonal chargés du
+contrôle des denrées alimentaires exercent leur fonction en qualité d’organes
+de la police judiciaire. *
 Art. 17 *
 
 …*
@@ -750,7 +755,6 @@ e * un directeur ou une directrice pour chacune des institutions pédagogiques
 et socio-pédagogiques.
 2
 Le règlement désigne les autres postes de cadres.
-
 1)
 2)
 
@@ -1249,6 +1253,14 @@ Décision
 26.10.2016
 26.10.2016
 26.10.2016
+26.04.2017
+26.04.2017
+26.04.2017
+26.04.2017
+26.04.2017
+26.04.2017
+26.04.2017
+26.04.2017
 
 152.221.121
 Entrée en vigueur
@@ -1260,6 +1272,14 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
 
 Elément
 
@@ -1275,6 +1295,14 @@ Art. 3 al. 2
 Art. 11 al. 2, k
 Art. 17
 Art. 20 al. 1, d
+Art. 16 al. 3, a
+Art. 16 al. 3, b
+Art. 16 al. 3, d
+Art. 16 al. 3, e
+Art. 16 al. 3, f
+Art. 16 al. 3, g
+Art. 16 al. 3, h
+Art. 16 al. 5
 
 modifié
 introduit
@@ -1284,6 +1312,14 @@ modifié
 modifié
 abrogé
 abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 
 15-69
 15-69
@@ -1293,6 +1329,14 @@ abrogé
 16-070
 16-070
 16-070
+17-019
+17-019
+17-019
+17-019
+17-019
+17-019
+17-019
+17-019
 
 152.221.121
 
@@ -1555,21 +1599,21 @@ Art. 15 al. 4
 Art. 16 al. 2
 Art. 16 al. 3, a
 Art. 16 al. 3, a
+Art. 16 al. 3, a
+Art. 16 al. 3, b
 Art. 16 al. 3, b
 Art. 16 al. 3, c
 Art. 16 al. 3, d
+Art. 16 al. 3, d
+Art. 16 al. 3, e
+Art. 16 al. 3, f
 Art. 16 al. 3, f
 Art. 16 al. 3, g
+Art. 16 al. 3, g
+Art. 16 al. 3, h
 Art. 16 al. 3, h
 Art. 16 al. 3, i
-Art. 17
-Art. 17
-Art. 17
-Art. 17 al. 1
-Art. 17 al. 2
-Art. 17 al. 3
-Art. 17 al. 4
-Art. 18
+Art. 16 al. 5
 
 22.10.2014
 24.10.2012
@@ -1600,21 +1644,21 @@ Art. 18
 24.10.2001
 22.11.2006
 04.11.2015
+26.04.2017
 22.11.2006
+26.04.2017
 23.10.2002
 22.11.2006
+26.04.2017
+26.04.2017
 01.06.2011
+26.04.2017
 22.11.2006
+26.04.2017
 23.10.2002
+26.04.2017
 22.11.2006
-03.07.2002
-19.12.2007
-26.10.2016
-19.12.2007
-19.12.2007
-19.12.2007
-18.12.2013
-26.10.2005
+26.04.2017
 
 Entrée en vigueur
 01.01.2015
@@ -1646,21 +1690,21 @@ Entrée en vigueur
 01.01.2002
 01.02.2007
 01.01.2016
+01.05.2017
 01.02.2007
+01.05.2017
 01.01.2003
 01.02.2007
+01.05.2017
+01.05.2017
 01.07.2011
+01.05.2017
 01.02.2007
+01.05.2017
 01.01.2003
+01.05.2017
 01.02.2007
-01.08.2002
-01.01.2008
-01.01.2017
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2014
-01.01.2006
+01.05.2017
 
 Modification
 
@@ -1701,15 +1745,15 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
-modifié
-titre modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-abrogé
+introduit
 
 14-95
 12-97
@@ -1740,21 +1784,21 @@ abrogé
 01-76
 07-11
 15-91
+17-019
 07-11
+17-019
 02-75
 07-11
+17-019
+17-019
 11-56
+17-019
 07-11
+17-019
 02-75
+17-019
 07-11
-02-49
-08-6
-16-070
-08-6
-08-6
-08-6
-14-16
-05-123
+17-019
 
 152.221.121
 
@@ -1764,6 +1808,14 @@ Elément
 
 Décision
 
+Art. 17
+Art. 17
+Art. 17
+Art. 17 al. 1
+Art. 17 al. 2
+Art. 17 al. 3
+Art. 17 al. 4
+Art. 18
 Art. 19
 Art. 19 al. 1
 Art. 19 al. 1, c
@@ -1773,6 +1825,14 @@ Art. 20 al. 1, d
 Art. 20 al. 1, e
 Annexe 1
 
+03.07.2002
+19.12.2007
+26.10.2016
+19.12.2007
+19.12.2007
+19.12.2007
+18.12.2013
+26.10.2005
 01.06.2011
 01.06.2011
 22.11.2006
@@ -1783,6 +1843,14 @@ Annexe 1
 01.06.2011
 
 Entrée en vigueur
+01.08.2002
+01.01.2008
+01.01.2017
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2014
+01.01.2006
 01.07.2011
 01.07.2011
 01.02.2007
@@ -1796,6 +1864,14 @@ Modification
 
 Référence ROB
 
+modifié
+titre modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+abrogé
 titre modifié
 modifié
 modifié
@@ -1805,6 +1881,14 @@ abrogé
 modifié
 Contenu modifié
 
+02-49
+08-6
+16-070
+08-6
+08-6
+08-6
+14-16
+05-123
 11-56
 11-56
 07-11
