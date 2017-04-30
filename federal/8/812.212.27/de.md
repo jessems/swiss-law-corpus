@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/592"
 title: "Verordnung vom 18. August 2004 über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV)"
 short: "TAMV"
 lang: "de"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20160401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20160401-de-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20170501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 812.212.27
 
 (Tierarzneimittelverordnung, TAMV)
-vom 18. August 2004 (Stand am 1. April 2016)
+vom 18. August 2004 (Stand am 1. Mai 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absatz 2 Buchstabe b, 42 Absatz 3, 44 und 82 Absatz 2
@@ -30,8 +30,7 @@ Art. 1
 Zweck
 
 Diese Verordnung soll:
-a.3 den fachgerechten Einsatz von Tierarzneimitteln gewährleisten, insbesondere die bedarfsgerechte und zielgerichtete Verschreibung, Abgabe und
-Anwendung von Antibiotika;
+a.3 den fachgerechten Einsatz von Tierarzneimitteln gewährleisten, insbesondere die bedarfsgerechte und zielgerichtete Verschreibung, Abgabe und Anwendung von Antibiotika;
 b.
 
 Konsumentinnen und Konsumenten vor unerwünschten Tierarzneimittelrückständen in Lebensmitteln tierischer Herkunft schützen;
@@ -63,15 +62,13 @@ d.
 
 die Anwendung von nicht zugelassenen Arzneimitteln;
 
-e.
-
-die Anforderungen an die Aufzeichnungs- und Buchführungspflicht;
-
 AS 2004 4057
 1
 SR 812.21
 2
-SR 817.0
+[AS 1995 1469, 1996 1725 Anhang Ziff. 3, 1998 3033 Anhang Ziff. 5, 2001 2790 Anhang Ziff. 5, 2002 775, 2003 4803 Anhang Ziff. 6, 2005 971, 2006 2197 Anhang Ziff. 94
+2363 Ziff. II, 2008 785, 2011 5227 Ziff. I 2.8, 2013 3095 Anhang 1 Ziff. 3. AS 2017 249
+Anhang Ziff. I]. Siehe heute: das Lebensmittelgesetz vom 20. Juni 2014 (SR 817.0).
 3
 Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
 (AS 2016 961).
@@ -81,6 +78,10 @@ Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
 812.212.27
 
 Heilmittel
+
+e.
+
+die Anforderungen an die Aufzeichnungs- und Buchführungspflicht;
 
 f.
 
@@ -118,7 +119,6 @@ Krankheit zu verhindern.
 2 Im Weiteren richten sich die Begriffe nach Artikel 2 der Arzneimittel-Bewilli-
 
 gungsverordnung vom 17. Oktober 20019 (AMBV).
-
 4
 5
 6
@@ -444,8 +444,16 @@ Art. 10c25
 
 Verbotene Stoffe und Zubereitungen
 
-Die Verabreichung der Stoffe und Zubereitungen nach Anhang 4 an Nutztiere ist
-verboten.
+Die Verabreichung folgender Stoffe und Zubereitungen an Nutztiere ist untersagt:
+a.
+
+Stoffe und Zubereitungen nach Anhang 4;
+
+b.
+
+vom EDI gestützt auf Artikel 10 Absatz 4 Buchstabe e der Lebensmittelund Gebrauchsgegenständeverordnung vom 16. Dezember 201626 (LGV)
+verbotene pharmakologisch wirksame Stoffe.
+
 Art. 11
 
 Menge der verschriebenen oder abgegebenen Tierarzneimittel
@@ -458,11 +466,8 @@ aktuellen Indikation betroffenen Tiere notwendig ist.
 
 bezeichnete Indikation Tierarzneimittel im Verhältnis zur Bestandesgrösse auch auf
 Vorrat verschreiben oder abgeben:
-a.26 zur Prophylaxe: den Bedarf für maximal vier Monate; ausgenommen sind
+a.27 zur Prophylaxe: den Bedarf für maximal vier Monate; ausgenommen sind
 Arzneimittel mit antimikrobiellen Wirkstoffen;
-b.27 zur Behandlung von einzelnen Tieren: den Bedarf für maximal 3 Monate;
-ausgenommen sind Arzneimittel mit antimikrobiellen Wirkstoffen nach
-Anhang 5;
 
 24
 25
@@ -470,22 +475,13 @@ Anhang 5;
 26
 27
 
-c.
-
-zur Schmerzausschaltung bei der Enthornung in den ersten Wochen oder bei
-der Frühkastration: den Bedarf für maximal drei Monate;
-
-d.
-
-zur Bekämpfung von Parasiten: den Bedarf für maximal zwölf Monate.
-
 Eingefügt durch Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
 (AS 2016 961).
-Ursprünglich Art. 10a. Eingefügt durch Anhang 2 Ziff. II 1 der Lebensmittel- und
-Gebrauchsgegenständeverordnung vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5451).
-Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
-(AS 2016 961).
+Ursprünglich: Art. 10a. Eingefügt durch Anhang 2 Ziff. II 1 der Lebensmittel- und
+Gebrauchsgegenständeverordnung vom 23. Nov. 2005 (AS 2005 5451). Fassung
+gemäss Anhang Ziff. 2 der Lebensmittel- und Gebrauchsgegenständeverordnung
+vom 16. Dez. 2016, in Kraft seit 1. Mai 2017 (AS 2017 283).
+SR 817.02
 Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
 (AS 2016 961).
 
@@ -495,24 +491,30 @@ Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
 
 Heilmittel
 
+b.28 zur Behandlung von einzelnen Tieren: den Bedarf für maximal 3 Monate;
+ausgenommen sind Arzneimittel mit antimikrobiellen Wirkstoffen nach Anhang 5;
+c.
+
+zur Schmerzausschaltung bei der Enthornung in den ersten Wochen oder bei
+der Frühkastration: den Bedarf für maximal drei Monate;
+
+d.
+
+zur Bekämpfung von Parasiten: den Bedarf für maximal zwölf Monate.
+
 3 Wer die Person oder die Praxis vertritt, die eine TAM-Vereinbarung abgeschlossen
 
 hat, darf Tierarzneimittel nur für die aktuelle Indikation, die gewählte Behandlung
 und Nachbehandlung sowie die Anzahl der aktuell zu behandelnden Tiere verschreiben oder abgeben.
-Art. 1228
+Art. 1229
 
 Umwidmung zugelassener Arzneimittel
 
 1 Für Nutztiere dürfen nur Arzneimittel umgewidmet werden:
 
-a.
-
-die ausschliesslich Wirkstoffe enthalten, für die in der Lebensmittelgesetzgebung Höchstkonzentrationen vorgesehen sind;
-
-b.
-
-die in den Listen a und b von Anhang 2 aufgeführt sind; oder
-
+a.30 die ausschliesslich Wirkstoffe enthalten, für die das EDI gestützt auf Artikel 10 Absatz 4 Buchstabe e LGV31 eine zulässige Höchstkonzentration für
+Rückstände pharmakologisch wirksamer Stoffe festgelegt oder eine Festlegung von Höchstkonzentrationen nicht für erforderlich erachtet hat; oder
+b.32 …
 c.
 
 deren Wirkstoffe, im Falle von homöopathischen und anthroposophischen
@@ -523,13 +525,37 @@ Arzneimitteln, in einer Potenzierung von D6 oder höher vorliegen.
 schlossen.
 3 Für domestizierte Tiere der zoologischen Familie der Equidae, die zur Lebensmit-
 
-telgewinnung bestimmt sind, dürfen zusätzlich zu den Arzneimitteln mit Wirkstoffen nach Absatz 1 auch Arzneimittel mit Wirkstoffen, die im Anhang der Verordnung (EU) Nr. 122/201329 aufgeführt sind, verschrieben oder abgegeben werden.
+telgewinnung bestimmt sind, dürfen zusätzlich zu den Arzneimitteln mit Wirkstoffen nach Absatz 1 auch Arzneimittel mit Wirkstoffen, die im Anhang der Verordnung (EU) Nr. 122/201333 aufgeführt sind, verschrieben oder abgegeben werden.
 4 Wird die Verordnung (EU) Nr. 122/2013 geändert, so kann das EDI den Verweis
 
 darauf bei Bedarf anpassen.
 5 Für domestizierte Tiere der zoologischen Familie der Camelidae und für in Gehe-
 
 gen gehaltenes Wild, das zur Lebensmittelgewinnung zugelassen ist, dürfen auch
+28
+29
+30
+31
+32
+33
+
+8
+
+Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
+(AS 2016 961).
+Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
+(AS 2016 961).
+Fassung gemäss Anhang Ziff. 2 der Lebensmittel- und Gebrauchsgegenständeverordnung
+vom 16. Dez. 2016, in Kraft seit 1. Mai 2017 (AS 2017 283).
+SR 817.02
+Aufgehoben durch Anhang Ziff. 2 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dez. 2016, mit Wirkung seit 1. Mai 2017 (AS 2017 283).
+Verordnung (EU) Nr. 122/2013 der Kommission vom 12. Februar 2013 zur Änderung der
+Verordnung (EG) Nr. 1950/2006 zur Erstellung eines Verzeichnisses von für die Behandlung von Equiden wesentlichen Stoffen gemäss der Richtlinie 2001/82/EG des Europäischen Parlaments und des Rates zur Schaffung eines Gemeinschaftskodexes für Tierarzneimittel, ABl. L 42 vom 13.2.2013, S. 1.
+
+Tierarzneimittelverordnung
+
+812.212.27
+
 Arzneimittel mit Wirkstoffen, die den Anforderungen von Absatz 1 nicht entsprechen, verschrieben oder abgegeben werden.
 6 Für Bienen dürfen keine Arzneimittel umgewidmet werden.
 
@@ -545,28 +571,12 @@ Absetzfristen wie für die zugelassene Indikation.
 
 neimittel dürfen nur gemäss Zulassung appliziert werden. Für diese Arzneimittel
 gelten folgende Absetzfristen:
-a.
-
-28
-29
-
-8
-
-Wenn die im Arzneimittel enthaltenen Wirkstoffe in der Liste a des Anhangs 2 aufgeführt sind, ist keine Absetzfrist notwendig.
-Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
-(AS 2016 961).
-Verordnung (EU) Nr. 122/2013 der Kommission vom 12. Februar 2013 zur Änderung der
-Verordnung (EG) Nr. 1950/2006 zur Erstellung eines Verzeichnisses von für die Behandlung von Equiden wesentlichen Stoffen gemäss der Richtlinie 2001/82/EG des Europäischen Parlaments und des Rates zur Schaffung eines Gemeinschaftskodexes für Tierarzneimittel, ABl. L 42 vom 13.2.2013, S. 1.
-
-Tierarzneimittelverordnung
-
-812.212.27
-
-b.
-
-Wenn die im Arzneimittel enthaltenen Wirkstoffe in der Liste b des Anhangs 2 aufgeführt sind und das Arzneimittel einem Tier verabreicht wird
-das zur gleichen zoologischen Klasse gehört, wie das Tier, für das es zugelassen ist, gilt die längste für diese Klasse geltende Absetzfrist.
-
+a.34 Wenn die im Arzneimittel enthaltenen Wirkstoffe in Anhang 2 aufgeführt
+sind, ist keine Absetzfrist notwendig.
+b.35 Für ein Arzneimittel, in dem Wirkstoffe enthalten sind, für die das EDI keine Höchstkonzentration gestützt auf Artikel 10 Absatz 4 Buchstabe e LGV36
+festgelegt oder eine Festlegung von Höchstkonzentrationen nicht für erforderlich erachtet hat, und das einem Tier verabreicht wird, das zur gleichen
+zoologischen Klasse gehört wie das Tier, für das es zugelassen ist, gilt die
+längste für diese Klasse geltende Absetzfrist; vorbehalten bleibt Buchstabe a.
 c.
 
 Wenn für Wirkstoffe eines Arzneimittels in der Lebensmittelgesetzgebung
@@ -584,20 +594,40 @@ Absatz 2 nicht eingehalten werden können, so hat die verschreibende Tierärztin
 der verschreibende Tierarzt die Absetzfrist zu verlängern.
 4 Für die Arzneimittel, die nach Artikel 12 Absätze 3 und 5 umgewidmet werden,
 
-beträgt die Absetzfrist 6 Monate.30
-5 Bei zugelassenen homöopathischen, anthroposophischen und phytotherapeutische
+beträgt die Absetzfrist 6 Monate.37
 
-Arzneimitteln kann auf Absetzfristen verzichtet werden, wenn die im Arzneimittel
-enthaltenen Wirkstoffe:
+34
+35
+36
+37
+
+Fassung gemäss Anhang Ziff. 2 der Lebensmittel- und Gebrauchsgegenständeverordnung
+vom 16. Dez. 2016, in Kraft seit 1. Mai 2017 (AS 2017 283).
+Fassung gemäss Anhang Ziff. 2 der Lebensmittel- und Gebrauchsgegenständeverordnung
+vom 16. Dez. 2016, in Kraft seit 1. Mai 2017 (AS 2017 283).
+SR 817.02
+Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
+(AS 2016 961).
+
+9
+
+812.212.27
+
+Heilmittel
+
+5 Bei zugelassenen homöopathischen, anthroposophischen und phytotherapeutischen
+
+Arzneimitteln kann auf Absetzfristen verzichtet werden, wenn die Arzneimittel
+ausschliesslich Wirkstoffe enthalten:
 a.
 
-in der Liste a des Anhangs 2 aufgeführt sind; oder
+für die das EDI eine Festlegung von Höchstkonzentrationen nicht für erforderlich erachtet hat; oder
 
 b.
 
-in einer Potenzierung von D6 oder höher vorliegen.
+die in einer Potenzierung von D6 oder höher vorliegen.38
 
-Art. 1431
+Art. 1439
 
 Arzneimittel nach Artikel 9 Absatz 2 Buchstaben a–cbis HMG
 
@@ -607,30 +637,11 @@ nur verschrieben oder abgegeben beziehungsweise an ihnen angewendet werden,
 wenn kein Arzneimittel zugelassen ist und kein zugelassenes Arzneimittel umgewidmet werden kann.
 2 Zur Herstellung eines solchen Arzneimittels dürfen nur Wirkstoffe verschrieben
 
-und verwendet werden, die in der Liste a des Anhangs 2 aufgeführt sind oder die in
-einer Potenzierung von D6 oder höher vorliegen. Artikel 12 Absätze 3 und 5 bleiben
-vorbehalten.32
+und verwendet werden, die in Anhang 2 aufgeführt sind oder die in einer Potenzierung von D6 oder höher vorliegen. Artikel 12 Absatz 3 bleibt vorbehalten.40
 3 Zur Behandlung von Bienen dürfen keine Arzneimittel nach Artikel 9 Absatz 2
 
 Buchstabe a–cbis HMG verschrieben, abgegeben oder angewendet werden.
-
-30
-31
-32
-
-Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
-(AS 2016 961).
-Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 15. April 2010
-(AS 2010 1299).
-Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
-(AS 2016 961).
-
-9
-
-812.212.27
-Art. 1533
-
-Heilmittel
+Art. 1541
 
 Sonderbestimmungen für Tiere der Pferdegattung
 
@@ -640,23 +651,51 @@ Sonderbestimmungen für Tiere der Pferdegattung
 net werden. Dieser Verwendungszweck kann nicht mehr geändert werden.
 3 Der Verwendungszweck ist in der Tierverkehrsdatenbank und im Equidenpass
 
-nach Artikel 15c der Tierseuchenverordnung vom 27. Juni 199534 einzutragen.35
+nach Artikel 15c der Tierseuchenverordnung vom 27. Juni 199542 einzutragen.43
 4 Unterscheiden sich die Angaben im Equidenpass von denjenigen in der Tierver-
 
-kehrsdatenbank, so gehen die Angaben der Tierverkehrsdatenbank vor.36
+kehrsdatenbank, so gehen die Angaben der Tierverkehrsdatenbank vor.44
+
+38
+39
+40
+41
+42
+43
+44
+
+10
+
+Fassung gemäss Anhang Ziff. 2 der Lebensmittel- und Gebrauchsgegenständeverordnung
+vom 16. Dez. 2016, in Kraft seit 1. Mai 2017 (AS 2017 283).
+Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 15. April 2010
+(AS 2010 1299).
+Fassung gemäss Anhang Ziff. 2 der Lebensmittel- und Gebrauchsgegenständeverordnung
+vom 16. Dez. 2016, in Kraft seit 1. Mai 2017 (AS 2017 283).
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 2311).
+SR 916.401
+Fassung gemäss Anhang 2 Ziff. II 1 der TVD-Verordnung vom 26. Okt. 2011, in Kraft
+seit 1. Jan. 2012 (AS 2011 5453).
+Fassung gemäss Anhang 2 Ziff. II 1 der TVD-Verordnung vom 26. Okt. 2011, in Kraft
+seit 1. Jan. 2012 (AS 2011 5453).
+
+Tierarzneimittelverordnung
+
+812.212.27
 
 3. Abschnitt:
 Herstellung von Fütterungsarzneimitteln sowie
 Verschreibung und Verabreichung von Fütterungsarzneimitteln
 und Arzneimittel-Vormischungen
-Art. 15a37
+Art. 15a45
 
 Voraussetzung für die Verschreibung
 
 Fütterungsarzneimittel und Arzneimittel-Vormischungen für die orale Gruppentherapie dürfen ausschliesslich durch eine fachtechnisch verantwortliche Tierärztin
 oder einen fachtechnisch verantwortlichen Tierarzt nach Artikel 20 verschrieben
 werden.
-Art. 1638
+Art. 1646
 
 Verschreibung und Anwendungsanweisung
 
@@ -664,16 +703,6 @@ Verschreibung und Anwendungsanweisung
 
 verantwortlicher Tierarzt ein Fütterungsarzneimittel oder eine Arzneimittel-Vormischung für die orale Gruppentherapie, so muss sie oder er dazu das elektronische
 Rezeptformular des BLV verwenden und insbesondere folgende Angaben machen:
-
-33
-34
-35
-36
-37
-38
-
-10
-
 a.
 
 Name und Adresse der Tierhalterin oder des Tierhalters;
@@ -689,22 +718,6 @@ Indikation sowie, falls angezeigt, Datum der Nachkontrolle;
 d.
 
 Bezeichnung und Zulassungsnummer der Arzneimittel-Vormischung;
-
-Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 2311).
-SR 916.401
-Fassung gemäss Anhang 2 Ziff. II 1 der TVD-Verordnung vom 26. Okt. 2011, in Kraft
-seit 1. Jan. 2012 (AS 2011 5453).
-Fassung gemäss Anhang 2 Ziff. II 1 der TVD-Verordnung vom 26. Okt. 2011, in Kraft
-seit 1. Jan. 2012 (AS 2011 5453).
-Eingefügt durch Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
-(AS 2016 961).
-Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
-(AS 2016 961).
-
-Tierarzneimittelverordnung
-
-812.212.27
 
 e.
 
@@ -727,14 +740,28 @@ schen Rezeptformular festgehalten werden.
 liche Tierarzt stellt das Rezept dem Herstellungsbetrieb, der Tierhalterin oder dem
 Tierhalter und der Kantonstierärztin oder dem Kantonstierarzt zu und bewahrt ein
 Exemplar in der Krankengeschichte auf.
+
+45
+46
+
+Eingefügt durch Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
+(AS 2016 961).
+Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
+(AS 2016 961).
+
+11
+
+812.212.27
 Art. 17
+
+Heilmittel
 
 Rezept
 
 1 Herstellungsbetriebe dürfen Fütterungsarzneimittel erst abgeben, wenn das Rezept
 
 auf dem elektronischen Rezeptformular vorliegt. Die nachträgliche Ausstellung
-eines Rezepts ist verboten.39
+eines Rezepts ist verboten.47
 2 Rezepte dürfen nur einmal ausgeführt werden.
 
 Art. 18
@@ -744,7 +771,7 @@ Beimischung von Tierarzneimitteln auf betriebseigenen Anlagen
 1 Wer in Landwirtschaftsbetrieben auf betriebseigenen technischen Anlagen Futter-
 
 mitteln Arzneimittel beimischt, benötigt eine Herstellungsbewilligung des Instituts
-gemäss den Bestimmungen der AMBV40.41
+gemäss den Bestimmungen der AMBV48.49
 2 Keine Herstellungsbewilligung braucht, wer für den eigenen Tierbestand:
 
 a.
@@ -755,17 +782,19 @@ b.
 
 Tierarzneimittel manuell im Trog der Ration beimischt.
 
-Art. 1942
+Art. 1950
 
 Betriebliche Anforderungen für die Beimischung und Verabreichung
 
 Ein Landwirtschaftsbetrieb, der auf betriebseigenen technischen Anlagen Futtermitteln Arzneimittel beimischt oder Fütterungsarzneimittel verabreicht, muss folgende
 Anforderungen erfüllen:
 
-39
-40
-41
-42
+47
+48
+49
+50
+
+12
 
 a.
 
@@ -775,20 +804,6 @@ Tierärztin oder einem fachtechnisch verantwortlichen Tierarzt abschliessen.
 b.
 
 Er muss über geeignete Anlagen verfügen.
-
-Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
-(AS 2016 961).
-SR 812.212.1
-Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 15. April 2010
-(AS 2010 1299).
-Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
-(AS 2016 961).
-
-11
-
-812.212.27
-
-Heilmittel
 
 c.
 
@@ -803,7 +818,19 @@ e.
 Er muss die Funktionalität und die Hygiene der betriebseigenen technischen
 Anlagen vor und nach jeder Verabreichung von Arzneimittel-Vormischungen oder Fütterungsarzneimitteln zur oralen Gruppentherapie sicherstellen.
 
-Art. 2043
+Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
+(AS 2016 961).
+SR 812.212.1
+Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 15. April 2010
+(AS 2010 1299).
+Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
+(AS 2016 961).
+
+Tierarzneimittelverordnung
+
+Art. 2051
+
+812.212.27
 
 Anforderungen an die fachtechnisch verantwortliche Tierärztin und
 den fachtechnisch verantwortlichen Tierarzt
@@ -825,7 +852,7 @@ Recht gelten als gleichwertig anerkannt.
 5 Die Weiterbildung nach Absatz 1 ist innerhalb von 12 Monaten nach der Aufnah-
 
 me einer Tätigkeit, die eine solche Weiterbildung voraussetzt, zu absolvieren.
-Art. 20a44
+Art. 20a52
 
 Aufgaben der fachtechnisch verantwortlichen Tierärztin und
 des fachtechnisch verantwortlichen Tierarztes
@@ -833,12 +860,6 @@ des fachtechnisch verantwortlichen Tierarztes
 1 Die fachtechnisch verantwortliche Tierärztin oder der fachtechnisch verantwort-
 
 liche Tierarzt erfüllt folgende Aufgaben:
-
-43
-44
-
-12
-
 a.
 
 Sie oder er übt die unmittelbare fachliche Aufsicht in dem ihr oder ihm gemäss Vertrag nach Artikel 19 Buchstabe a zugeordneten Betriebsbereich aus
@@ -849,16 +870,7 @@ b.
 
 Sie oder er ist verantwortlich für die Qualität und die korrekte Verabreichung der im Betrieb für den jeweiligen Betriebsbereich hergestellten Fütterungsarzneimittel sowie für die korrekte Verabreichung von ArzneimittelVormischungen durch manuelle Beimischung direkt im Futtertrog (TopDressing).
 
-Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
-(AS 2016 961).
-Eingefügt durch Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
-(AS 2016 961).
-
-Tierarzneimittelverordnung
-
 c.
-
-812.212.27
 
 Sie oder er überprüft im Rahmen der Betriebsbesuche nach Artikel 10 Absatz 2, ob die Anforderungen nach Artikel 19 Buchstabe e erfüllt sind.
 
@@ -872,6 +884,20 @@ nicht oder nicht mehr geeignet ist.
 4 Besteht Anlass zur Annahme, dass die angeordneten Korrekturmassnahmen nicht
 
 erfüllt werden, so muss sich die fachtechnisch verantwortliche Tierärztin oder der
+51
+52
+
+Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
+(AS 2016 961).
+Eingefügt durch Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
+(AS 2016 961).
+
+13
+
+812.212.27
+
+Heilmittel
+
 fachtechnisch verantwortliche Tierarzt an die zuständige Kantonstierärztin oder den
 zuständigen Kantonstierarzt wenden.
 Art. 21
@@ -901,8 +927,8 @@ den Nutztierhalter über die korrekte Verwendung.
 3 Vorbehalten
 
 bleiben die Voraussetzungen für das Inverkehrbringen nach den
-Bestimmungen des Bundesgesetzes vom 12. Juni 200945 über die Produktesicherheit
-(PrSG).46
+Bestimmungen des Bundesgesetzes vom 12. Juni 200953 über die Produktesicherheit
+(PrSG).54
 
 3. Kapitel:
 Sorgfalts- und Mitteilungspflichten der Nutztierhalterinnen und
@@ -914,19 +940,6 @@ Sorgfaltspflicht
 Wer Nutztiere hält, ist verpflichtet, die auf dem Betrieb vorhandenen Tierarzneimittel nach den in der Tierarzneimittelinformation und der Anwendungsanweisung
 festgehaltenen Aufbewahrungs- und Lagerungsvorschriften hygienisch einwandfrei,
 sicher und geordnet aufzubewahren. Die schriftlichen Anwendungsanweisungen
-45
-46
-
-SR 930.11
-Fassung gemäss Anhang 4 Ziff. II 3 der V über die Produktesicherheit vom 19. Mai 2010,
-in Kraft seit 1. Juli 2010 (AS 2010 2583).
-
-13
-
-812.212.27
-
-Heilmittel
-
 sind so lange aufzubewahren, wie sich das Tierarzneimittel auf dem Betrieb befindet.
 Art. 23
 
@@ -938,10 +951,22 @@ schen Familien der Bovidae, Suidae, Camelidae, Cervidae und Equidae oder in Gehe
 in einen andern Betrieb abgeben, müssen schriftlich bestätigen, dass:
 a.
 
+53
+54
+
+14
+
 das Tier innerhalb der letzten zehn Tage weder krank war noch sich verletzt
 hat oder verunfallt ist;
+SR 930.11
+Fassung gemäss Anhang 4 Ziff. II 3 der V über die Produktesicherheit vom 19. Mai 2010,
+in Kraft seit 1. Juli 2010 (AS 2010 2583).
+
+Tierarzneimittelverordnung
 
 b.
+
+812.212.27
 
 alle Absetzfristen nach einer Behandlung mit Tierarzneimitteln abgelaufen
 sind.
@@ -952,10 +977,10 @@ lungsjournals abzugeben und darauf festzuhalten, um welche Krankheit oder Verlet
 3 Diese
 
 Angaben sind für Klauentiere im Begleitdokument nach Artikel 12 der
-Tierseuchenverordnung vom 27. Juni 199547 zu machen und für Equiden, die als
+Tierseuchenverordnung vom 27. Juni 199555 zu machen und für Equiden, die als
 Nutztiere gelten, im Equidenpass. Bei Equiden, die vor dem 31. Dezember ihres
 Geburtsjahres geschlachtet werden, sind diese Angaben in der Aufnahmebestätigung
-nach Artikel 22 Absatz 2 der Verordnung vom 26. Oktober 201148 über die Tierverkehrsdatenbank (TVD-Verordnung) zu machen.49
+nach Artikel 22 Absatz 2 der Verordnung vom 26. Oktober 201156 über die Tierverkehrsdatenbank (TVD-Verordnung) zu machen.57
 
 Art. 24
 
@@ -965,31 +990,12 @@ Besondere Sorgfaltspflichten beim Gewinnen von Lebensmitteln
 
 als Lebensmittel verwendet werden, solange bei den entsprechenden Tieren die Absetzfrist des eingesetzten Tierarzneimittels nicht abgelaufen ist. Vorbehalten bleiben
 die Bestimmungen von Artikel 10 Absatz 2 der Verordnung vom 23. November
-200550 über das Schlachten und die Fleischkontrolle.51
+200558 über das Schlachten und die Fleischkontrolle.59
 2 Milch, die vor Ablauf der Absetzfrist gewonnen wird, darf als Futtermittel für
 
 Nutztiere verwendet werden. Jede Verwendung ist bei den getränkten Tieren wie ein
 Arzneimitteleinsatz zu dokumentieren. Es sind die Absetzfristen einzuhalten, die für
 das entsprechende Arzneimittel gelten.
-
-47
-48
-49
-50
-51
-
-14
-
-SR 916.401
-SR 916.404.1
-Fassung gemäss Anhang 2 Ziff. II 1 der TVD-Verordnung vom 26. Okt. 2011, in Kraft
-seit 1. Jan. 2012 (AS 2011 5453).
-SR 817.190
-Fassung gemäss Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5451).
-
-Tierarzneimittelverordnung
-
-812.212.27
 
 4. Kapitel: Buchführungs- und Aufzeichnungspflicht
 Art. 25
@@ -1003,6 +1009,14 @@ Art. 26
 Gegenstand der Buchführung
 
 Buch geführt werden muss über:
+
+55
+56
+57
+58
+
+59
+
 a.
 
 verschreibungspflichtige Tierarzneimittel;
@@ -1011,7 +1025,23 @@ b.
 
 Tierarzneimittel, für die eine Absetzfrist eingehalten werden muss;
 
-c.52 Arzneimittel, die nach den Artikeln 6 und 12 angewendet werden, ausgenommen diejenigen nach Artikel 13 Absatz 5;
+SR 916.401
+SR 916.404.1
+Fassung gemäss Anhang 2 Ziff. II 1 der TVD-Verordnung vom 26. Okt. 2011, in Kraft
+seit 1. Jan. 2012 (AS 2011 5453).
+[AS 2005 5493, 2006 4807 4809, 2007 561 Anhang 2 Ziff. 2 2711 Ziff. II 1, 2008 5169,
+2011 2699 Anhang 8 Ziff. II 2 5453 Anhang 2 Ziff. II 2, 2013 3041 Ziff. I 8, 2014 1691
+Anhang 3 Ziff. II 6, 2015 3629 5201 Anhang Ziff. II 3. AS 2017 411 Art. 62 Abs. 1].
+Siehe heute: die V vom 16. Dez. 2016 (SR 817.190).
+Fassung gemäss Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5451).
+
+15
+
+812.212.27
+
+Heilmittel
+
+c.60 Arzneimittel, die nach den Artikeln 6 und 12 angewendet werden, ausgenommen diejenigen nach Artikel 13 Absatz 5;
 d.
 
 nicht zulassungspflichtige Tierarzneimittel (Art. 9 Abs. 2 HMG);
@@ -1061,24 +1091,21 @@ festhalten.
 4 Wer Arzneimittel nach Artikel 26 abgibt, muss die Lieferscheine für alle bezoge-
 
 nen Arzneimittel sowie die Belege über jede Rückgabe oder Vernichtung von Arzneimitteln chronologisch geordnet aufbewahren. Sie müssen auch die Anwendungsanweisungen entsprechend dokumentieren.
-
-52
-
-Fassung gemäss Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5451).
-
-15
-
-812.212.27
 Art. 28
 
-Heilmittel
-
-Nutztierhalterinnen und Nutztierhalter, Tierärztinnen und Tierärzte53
+Nutztierhalterinnen und Nutztierhalter, Tierärztinnen und Tierärzte61
 
 1 Nutztierhalterinnen und Nutztierhalter sorgen dafür, dass Personen, welche ein
 
 Tierarzneimittel nach Artikel 26 anwenden, folgende Aufzeichnungen in einem
-Behandlungsjournal festhalten:54
+Behandlungsjournal festhalten:62
+
+60
+61
+62
+
+16
+
 a.
 
 das Datum der ersten und letzten Anwendung;
@@ -1094,6 +1121,16 @@ die Indikation;
 d.
 
 den Handelsnamen des Tierarzneimittels;
+
+Fassung gemäss Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5451).
+Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
+(AS 2016 961).
+Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 15. April 2010
+(AS 2010 1299).
+
+Tierarzneimittelverordnung
+
+812.212.27
 
 e.
 
@@ -1134,35 +1171,15 @@ die Bezugsquelle, resp. die Person, welche die Arzneimittel zurücknimmt.
 3 Die Tierärztin oder der Tierarzt hat der Nutztierhalterin oder dem Nutztierhalter
 
 bei Bedarf die für die Aufzeichnungen notwendigen Angaben nach Absatz 1 zur
-Verfügung zu stellen.55
+Verfügung zu stellen.63
 Art. 29
 
 Aufbewahrungsdauer
 
 1 Die Unterlagen nach den Artikeln 10, 19 und 26–28 sowie das Original und die
 
-Kopien der Verschreibung von Fütterungsarzneimitteln und Arzneimittelvormischungen sind während drei Jahren aufzubewahren, mindestens aber bis zum Abschluss eines laufenden Verfahrens.56
+Kopien der Verschreibung von Fütterungsarzneimitteln und Arzneimittelvormischungen sind während drei Jahren aufzubewahren, mindestens aber bis zum Abschluss eines laufenden Verfahrens.64
 2 Längere Aufbewahrungsfristen nach anderen Erlassen bleiben vorbehalten.
-
-53
-54
-55
-56
-
-16
-
-Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
-(AS 2016 961).
-Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 15. April 2010
-(AS 2010 1299).
-Eingefügt durch Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
-(AS 2016 961).
-Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 15. April 2010
-(AS 2010 1299).
-
-Tierarzneimittelverordnung
-
-812.212.27
 
 5. Kapitel: Vollzug
 1. Abschnitt: Kontrolle
@@ -1172,7 +1189,12 @@ Zuständigkeit und Befugnisse
 
 1 Die Kantonstierärztinnen und Kantonstierärzte sind verantwortlich für die Kontrol-
 
-len und den Vollzug der Heilmittelgesetzgebung in:57
+len und den Vollzug der Heilmittelgesetzgebung in:65
+
+63
+64
+65
+
 a.
 
 tierärztlichen Privatapotheken;
@@ -1181,8 +1203,21 @@ b.
 
 anderen Detailhandelsbetrieben, deren Arzneimittelsortiment zu einem überwiegenden Teil aus Tierarzneimitteln besteht;
 
-c.58 Betrieben, die nach Artikel 3 Absatz 3 der Verordnung vom 23. November
-200559 über die Primärproduktion registriert sind.
+Eingefügt durch Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
+(AS 2016 961).
+Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 15. April 2010
+(AS 2010 1299).
+Fassung gemäss Anhang 2 Ziff. 2 der Kontrollkoordinationsverordnung vom
+26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
+
+17
+
+812.212.27
+
+Heilmittel
+
+c.66 Betrieben, die nach Artikel 3 Absatz 3 der Verordnung vom 23. November
+200567 über die Primärproduktion registriert sind.
 2 Sie dürfen insbesondere:
 
 a.
@@ -1195,7 +1230,7 @@ in sämtliche Unterlagen und Dokumente, die gestützt auf diese Verordnung
 geführt oder aufbewahrt werden müssen, sowie in Buchhaltungen Einsicht
 nehmen und diese sicherstellen;
 
-c.60 im Einzelfall zusätzliche Betriebsbesuche zu den in der TAM-Vereinbarung
+c.68 im Einzelfall zusätzliche Betriebsbesuche zu den in der TAM-Vereinbarung
 festgelegten vorschreiben, wenn bei Kontrollen Mängel festgestellt werden,
 welche die Lebensmittelsicherheit oder die Tiergesundheit gefährden;
 d.
@@ -1219,34 +1254,35 @@ liefern auf Verlangen den Kantontierärztinnen oder Kantonstierärzten die Angab
 zu den Mengen von Tierarzneimitteln, die die einzelnen Bezügerinnen und Bezüger
 in ihrem Kontrollgebiet bezogen haben.
 
-57
-58
-59
-60
-
-Fassung gemäss Anhang 2 Ziff. 2 der Kontrollkoordinationsverordnung vom
-26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
-Fassung gemäss Anhang Ziff. 4 der Inspektionskoordinationsverordnung vom
-14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6167).
-SR 916.020
-Fassung gemäss Anhang 2 Ziff. 2 der Kontrollkoordinationsverordnung vom
-26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
-
-17
-
-812.212.27
-
-Heilmittel
-
 4 Das BLV legt nach Anhörung des Bundesamtes für Landwirtschaft (BLW), des
 
 Bundesamtes für Gesundheit (BAG), der schweizerischen Akkreditierungsstelle
 (SAS) und der Kontrollorgane in technischen Weisungen Form und Inhalt der Kontrollen fest. Es ist zusammen mit diesen Stellen dafür besorgt, dass die Kontrollen
 nach dieser Verordnung mit den Kontrollen im Aufgabenbereich dieser Stellen
-koordiniert werden.61
-5 Es sorgt für einen einheitlichen Vollzug dieser Verordnung durch die Kantone.62
+koordiniert werden.69
+5 Es sorgt für einen einheitlichen Vollzug dieser Verordnung durch die Kantone.70
 
-Art. 3163
+66
+67
+68
+69
+70
+
+18
+
+Fassung gemäss Anhang Ziff. 4 der Inspektionskoordinationsverordnung vom
+14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6167).
+SR 916.020
+Fassung gemäss Anhang 2 Ziff. 2 der Kontrollkoordinationsverordnung vom
+26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
+Fassung gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1455).
+Eingefügt durch Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1455).
+
+Tierarzneimittelverordnung
+
+Art. 3171
+
+812.212.27
 
 Kontrollfrequenz und Delegation der Kontrollen
 
@@ -1256,17 +1292,17 @@ und tierärztliche Privatapotheken, die Arzneimittel zur
 Anwendung bei Nutztieren abgeben, sind mindestens alle fünf Jahre zu kontrollieren. Detailhandelsbetriebe und Heimtierpraxen, die keine Arzneimittel zur Anwendung bei Nutztieren abgeben, sind mindestens alle zehn Jahre zu kontrollieren.
 
 2 Je nach Risiko werden zusätzliche Kontrollen durchgeführt.
-3 Die Häufigkeit und die Koordination der Kontrollen der Primärproduktionsbetriebe
+3 Die Häufigkeit und die Koordination der Kontrollen richten sich nach der Verord-
 
-richten sich nach der Verordnung vom 23. Oktober 201364 über die Koordination der
-Kontrollen auf Landwirtschaftsbetrieben.
+nung vom 16. Dezember 201672 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände und nach der Verordnung vom
+23. Oktober 201373 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben.74
 4 Die zuständigen kantonalen Behörden sorgen dafür, dass die Kontrolldaten im
 
 zentralen Informationssystem nach Artikel 54a des Tierseuchengesetzes vom 1. Juli
-196665 erfasst oder dahin übermittelt werden.
+196675 erfasst oder dahin übermittelt werden.
 5 Die Kantone können zur Kontrolle privatrechtliche Stellen beiziehen, die nach der
 
-europäischen Norm ISO/IEC 17020 «Allgemeine Kriterien für den Betrieb verschiedener Typen von Stellen, die Inspektionen durchführen»66 und der Akkreditierungsund Bezeichnungsverordnung vom 17. Juni 199667 akkreditiert sind.
+europäischen Norm ISO/IEC 17020 «Allgemeine Kriterien für den Betrieb verschiedener Typen von Stellen, die Inspektionen durchführen»76 und der Akkreditierungsund Bezeichnungsverordnung vom 17. Juni 199677 akkreditiert sind.
 Art. 32
 
 Mitwirkungspflichten
@@ -1275,17 +1311,6 @@ Mitwirkungspflichten
 
 handelsbetriebe sowie die Nutztierhalterinnen und Nutztierhalter sind verpflichtet,
 bei der Kontrolle mitzuwirken. Insbesondere müssen sie den Kontrollorganen:
-
-61
-62
-63
-64
-65
-66
-67
-
-18
-
 a.
 
 Zutritt gewähren;
@@ -1298,34 +1323,45 @@ c.
 
 die nötigen Unterlagen zur Verfügung stellen;
 
-Fassung gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1455).
-Eingefügt durch Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1455).
-Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
-(AS 2016 961).
-SR 910.15
-SR 916.40
-Der Text dieser Norm kann eingesehen oder bezogen werden bei der Schweizerischen
-Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
-SR 946.512
-
-Tierarzneimittelverordnung
-
 d.
-
-812.212.27
 
 bei der Entnahme von Proben behilflich sein.
 
 2 Die Mitwirkung bei der Kontrolle wird nicht entschädigt.
 
-Art. 3368
+71
+72
+73
+74
+
+75
+76
+77
+
+Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
+(AS 2016 961).
+SR 817.032
+SR 910.15
+Fassung gemäss Anhang 3 Ziff. 3 der V vom 16. Dez. 2016 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Mai 2017
+(AS 2017 339).
+SR 916.40
+Der Text dieser Norm kann eingesehen oder bezogen werden bei der Schweizerischen
+Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
+SR 946.512
+
+19
+
+812.212.27
+Art. 3378
+
+Heilmittel
 
 Berichterstattung
 
 1 Ergänzend zur Erfassung der Kontrolldaten nach Artikel 31 Absatz 4 geben die
 
 zuständigen kantonalen Behörden regelmässig die folgenden Daten in das Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes (ASAN) nach der
-Verordnung vom 6. Juni 201469 über Informationssysteme für den öffentlichen
+Verordnung vom 6. Juni 201479 über Informationssysteme für den öffentlichen
 Veterinärdienst ein:
 a.
 
@@ -1337,7 +1373,7 @@ die erfolgten Strafanzeigen.
 
 2 Das BLV wertet die Daten aus und veröffentlicht sie in geeigneter Form.
 
-Art. 3470
+Art. 3480
 
 Anforderungen an die Kontrollorgane
 
@@ -1348,21 +1384,15 @@ müssen sie sich laufend fortbilden.
 2 Die Kontrolleurinnen und Kontrolleure müssen von den Betrieben, die sie kontrol-
 
 lieren, unabhängig sein. In den Fällen nach Artikel 10 des Bundesgesetzes vom
-20. Dezember 196871 über das Verwaltungsverfahren müssen sie in den Ausstand
+20. Dezember 196881 über das Verwaltungsverfahren müssen sie in den Ausstand
 treten.
 
 2. Abschnitt: Anforderungen an die Bearbeitung von Verbrauchsdaten
-Art. 3572
+Art. 3582
 
 Mitteilungspflicht
 
 1 Auf Verlangen des BLV haben zur Verfügung zu stellen:
-
-68
-69
-70
-71
-72
 
 a.
 
@@ -1377,6 +1407,19 @@ die sie im elektronischen Rezeptformular festgehalten haben;
 c.
 
 Behörden und Organisationen: die Daten, die für den Vollzug dieser Verordnung erforderlich sind.
+
+2 Das Institut übermittelt die Daten über den Vertrieb von Antibiotika periodisch an
+
+das BLV.
+
+78
+79
+80
+81
+82
+
+20
+
 Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
 (AS 2016 961).
 SR 916.408
@@ -1386,23 +1429,18 @@ SR 172.021
 Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
 (AS 2016 961).
 
-19
+Tierarzneimittelverordnung
+
+Art. 36
 
 812.212.27
-
-Heilmittel
-
-2 Das Institut übermittelt die Daten über den Vertrieb von Antibiotika periodisch an
-
-das BLV.
-Art. 36
 
 Datensammlung
 
 1 Das BLV bearbeitet die Personendaten nach den Artikeln 16, 33 und 35. Es erstellt
 
 damit namentlich eine Tierarzneimittel-Verbrauchsstatistik zur Überwachung der
-Antibiotikaresistenzsituation.73
+Antibiotikaresistenzsituation.83
 2 Die
 
 nach dieser Verordnung zuständigen Kontrollorgane können selbstständig
@@ -1410,9 +1448,10 @@ Personendaten bearbeiten.
 
 3 Das BLV und das Institut können einander sowie dem BAG und dem BLW die
 
-erhobenen Daten zur Verfügung stellen.74
+erhobenen Daten zur Verfügung stellen.84
 4 Daten dürfen anonymisiert veröffentlicht werden.
-5 Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 199275 über
+5 Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 199285 über
+
 den Datenschutz.
 
 6. Kapitel: Schlussbestimmungen
@@ -1421,7 +1460,7 @@ Art. 37
 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird in Anhang 3 geregelt.
-Art. 3876
+Art. 3886
 
 Änderung der Anhänge 2 und 5
 
@@ -1430,20 +1469,22 @@ Art. 39
 
 Übergangsbestimmungen
 
-1 …77
+1 …87
 2 Die Kontrollorgane haben die Anforderungen nach Artikel 34 bis spätestens fünf
 
 Jahre nach Inkrafttreten dieser Verordnung zu erfüllen.
-3 …78
+3 …88
+4 Arzneimittel-Vormischungen, deren Arzneimittelinformation keine Angaben über
 
-73
-74
-75
-76
-77
-78
+die Eignung der Mischung im vorgesehenen Verarbeitungsprozess enthalten (Art. 19
+Bst. c), dürfen bis 1. Januar 2007 verwendet werden.
 
-20
+83
+84
+85
+86
+87
+88
 
 Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
 (AS 2016 961).
@@ -1454,19 +1495,17 @@ Fassung gemäss Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
 Aufgehoben durch Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, mit Wirkung seit 1. Jan. 2006 (AS 2005 5451).
 Aufgehoben durch Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005, mit Wirkung seit 1. Jan. 2006 (AS 2005 5451).
 
-Tierarzneimittelverordnung
+21
 
 812.212.27
 
-4 Arzneimittel-Vormischungen, deren Arzneimittelinformation keine Angaben über
+Heilmittel
 
-die Eignung der Mischung im vorgesehenen Verarbeitungsprozess enthalten (Art. 19
-Bst. c), dürfen bis 1. Januar 2007 verwendet werden.
 5 Arzneimittel, die nach dem 1. Januar 2005 von einer nicht abgabeberechtigten
 
 Person aufbewahrt werden, müssen nach den Artikeln 4 und 5 etikettiert und mit
 einer Anwendungsanweisung versehen sein.
-Art. 39a79
+Art. 39a89
 
 Übergangsbestimmungen zur Änderung vom 11. März 2016
 
@@ -1492,6 +1531,14 @@ zum 1. April 2017 nach bisherigem Recht angeboten werden.
 5 Arzneimittel mit Phenylbutazon dürfen noch bis zum 1. April 2018 an Equiden
 
 nach Artikel 12 Absatz 3 verabreicht werden. Es gilt eine Absetzfrist von 6 Monaten.
+Art. 39b90
+
+Übergangsbestimmung zur Änderung vom 16. Dezember 2016
+
+Wirkstoffe, die nach bisherigem Recht in Liste a oder b von Anhang 2 aufgeführt
+waren und nach neuem Recht nicht mehr gemäss den Anforderungen des bisherigen
+Rechts verwendet werden dürfen, können noch bis zum 31. Dezember 2020 als
+Tierarzneimittel an Nutztiere verabreicht werden.
 Art. 40
 
 Inkrafttreten
@@ -1504,19 +1551,21 @@ Kraft.
 4 Die Artikel 8 Absatz 2 und 11 Absatz 2 Buchstabe c treten am 1. Januar 2006 in
 
 Kraft.
+89
+90
 
-79
+22
 
 Eingefügt durch Ziff. I der V vom 11. März 2016, in Kraft seit 1. April 2016
 (AS 2016 961).
-
-21
+Eingefügt durch Anhang Ziff. 2 der Lebensmittel- und Gebrauchsgegenständeverordnung
+vom 16. Dez. 2016, in Kraft seit 1. Mai 2017 (AS 2017 283).
 
 812.212.27
 
-Heilmittel
+Tierarzneimittelverordnung
 
-Anhang 180
+Anhang 191
 (Art. 10 Abs. 2)
 
 Voraussetzung für eine Abgabe von Tierarzneimitteln
@@ -1571,18 +1620,18 @@ schlossen werden.
 gewährleistet ist, und hat ihren oder seinen Sitz in der Regel in der Region der
 Nutztierhalterin oder des Nutztierhalters.
 
-80
-
-22
+91
 
 Bereinigt gemäss Ziff. II der V vom 11. März 2016, in Kraft seit 1. April 2016
 (AS 2016 961).
 
-Tierarzneimittelverordnung
+23
+
+812.212.27
 
 4
 
-812.212.27
+Heilmittel
 
 Aufbewahrungspflicht
 
@@ -1594,72 +1643,61 @@ tin oder der Tierarzt ausgestellt hat, während mindestens drei Jahren aufbewahr
 tation nach Artikel 27 Absatz 2 aufbewahren. Zusätzliche Betriebsbesuche sind
 ebenfalls dort festzuhalten.
 
-23
+24
 
 812.212.27
 
-Heilmittel
+Tierarzneimittelverordnung
 
-Anhang 281
+Anhang 292
 (Art. 12–14)
 
-Liste der veterinärmedizinischen Wirkstoffe,
-die unter Einhaltung der aufgeführten Anwendungszwecke und
-Verabreichungsarten keine Höchstkonzentration erfordern
-Erläuterungen zur Liste
-Die Listen a und b enthalten Wirkstoffe, die unter Einhaltung der aufgeführten
-Anwendungszwecke und Verabreichungsarten als Tierarzneimittel an Nutztiere
-verabreicht werden dürfen und keine Festlegung von Höchstkonzentrationen in der
-Lebensmittelgesetzgebung erfordern.
-Nur die in Liste a aufgeführten Wirkstoffe dürfen zur Herstellung eines Tierarzneimittels nach Artikel 9 Absatz 2 Buchstaben a–cbis HMG für Nutztiere verwendet
+Liste der veterinärmedizinischen Wirkstoffe, die
+unter Einhaltung der aufgeführten Anwendungszwecke und
+Verabreichungsarten keine Absetzfrist erfordern
+Erläuterungen zur Liste unter Ziffer 2
+Die Liste enthält Wirkstoffe, die unter Einhaltung der aufgeführten Anwendungszwecke und Verabreichungsarten als Tierarzneimittel an Nutztiere verabreicht
+werden dürfen und keine Festlegung von Absetzfristen erfordern.
+Die in dieser Liste aufgeführten Wirkstoffe dürfen zur Herstellung eines Tierarzneimittels nach Artikel 9 Absatz 2 Buchstaben a–cbis HMG93 für Nutztiere verwendet
 werden.
 
 1
 
 Anwendungszweck
 
-Aa
 Ag
+
+=
+
+Analgetika/Antipyretika/Antiinflammatorika/Hyperämika
+
 Ai
-Am
-An
-Ap
+
+=
+
+Antiinfektiva/Desinfektionsmittel/zur Wundheilung
+
 D
+
+=
+
+Diverse
+
 Ex
-Ho
-K
-Tr
+
+=
+
+Expektoranzien/Antiasthmatika/Antitussiva
+
 V
 
 =
-=
-=
-=
-=
-=
-=
-=
-=
-=
-=
-=
+
+Vitamine/Mineralstoffe
 
 2
 
-Liste a
-
-Antiallergika/Antihistaminika
-Analgetika/Antipyretika/Antiinflammatorika/Hyperämika
-Antiinfektiva/Desinfektionsmittel/zur Wundheilung
-Antimykotika
-Analeptika/Stimulantia
-Antiparasitika/Anthelmintika
-Diverse
-Expektoranzien/Antiasthmatika/Antitussiva
-Hormone/Zyklusregulatoren
-Kokzidiostatika
-Anaesthetika/Sedativa/Tranquillantia
-Vitamine/Mineralstoffe
+Liste
 
 Wirkstoff
 
@@ -1670,9 +1708,13 @@ Verabreichungsart
 Aktivkohle
 Alginat als Natriumalginat
 Allantoin
-Aloen, Barbados und Kap, ihr
-standardisierter Trockenextrakt und
-Zubereitungen daraus
+Aloen, Barbados und Kap,
+ihr standardisierter Trockenextrakt
+und Zubereitungen daraus
+Ammonium-Bituminosulfonat (Ichthammol)
+Ammoniumchlorid
+Angelicae radix aetheroleum
+Anisi aetheroleum
 
 D
 D
@@ -1684,36 +1726,41 @@ oral
 topisch
 oral
 
-81
+Ag/Ai
 
-24
+topisch
+
+Ex
+
+oral
+
+92
+93
 
 Bemerkungen
 
-Fassung gemäss Ziff. II der V vom 24. März 2010, in Kraft seit 15. April 2010
-(AS 2010 1299).
+Fassung gemäss Anhang Ziff. 2 der Lebensmittel- und Gebrauchsgegenständeverordnung
+vom 16. Dez. 2016, in Kraft seit 1. Mai 2017 (AS 2017 283).
+SR 812.21
+
+25
 
 812.212.27
 
-Tierarzneimittelverordnung
-
 Wirkstoff
 
-Anwendungszweck
-
-Verabreichungsart
-
-Ammonium-Bituminosulfonat
-(Ichthammol)
-Ammoniumchlorid
+Anisi stellati fructus, standardisierte
+Extrakte und Zubereitungen daraus
 Apfelsäure
 Arnikablüten
 Ascorbinsäure (Vitamin C)
+Balsamum peruvianum
 Benzalkoniumchlorid
 Benzethoniumchlorid
 Betainhydrochlorid
 Biotin (Vitamin H)
 Bockshornkleesamen
+Boldo folium
 Butafosfan
 Calcium als
 – Borogluconat
@@ -1723,36 +1770,36 @@ Calcium als
 – Hydrogenphosphat
 – Hydroxid
 – Phosphat
+Calendulae flos
+Caryophylli aetheroleum
+Centellae asiaticae extractum
 Cayennepfefferschoten
 Chinarinde, standardisierte Extrakte
 und Zubereitungen daraus
 Chlorhexidin
 Cholecalciferol (Vitamin D)
-Cyanocobalamin (Vitamin B12)
-Dexpanthenol
-Dimethylsulfoxid
-Eisenoxid
-Enzianwurzel, standardisierte Extrakte
-und Zubereitungen daraus
-Eukalyptusöl
-Fenchelsamen
-Fichtennadeln
-Fructose
-Glucose
-Glycerin
-Glycin
-Hamamelisblüten
-Hyaluronsäure
-Ingwerwurzel
-Iod
-Iod als
-– Iodpovidon
+Chrysanthemi cinerariifolii flos
+Cimicifugae racemosae rhyzoma
 
-Ag/Ai
+Cinnamomi cassiae aetheroleum
+Cinnamomi cassiae cortex, standardisierte Extrakte und Zubereitungen daraus
+Cinnamomi ceylaniciaetheroleum
+Cinnamomi ceylanici cortex, standardisierte Extrakte und Zubereitungen
+daraus
+Citri aetheroleum
+Citronellae aetheroleum
+Condurango cortex, standardisierte
+Extrakte und Zubereitungen daraus
+Coriandri aetheroleum
 
-topisch
+26
 
-Ex
+Heilmittel
+
+Anwendungszweck
+
+Verabreichungsart
+
 D
 Ag
 V
@@ -1761,79 +1808,92 @@ Ai
 D
 V
 D
+
+topisch
+topisch
+oral, parenteral
+topisch
+topisch
+topisch
+oral
+oral, parenteral
+oral
+
 D
 V
 
-oral
-topisch
-topisch
-oral, parenteral
-topisch
-topisch
-oral
-oral, parenteral
-oral
 parenteral
 oral, parenteral
 
+topisch
+
 Ag
 D
-
-topisch
-oral
-
 Ai
 V
-V
-V
-D
-V
-D
 
 topisch
-oral, parenteral
-oral, parenteral
-oral, parenteral
-topisch
-
-Ag
-D
-D
-D
-D
-D
-D
-Ag
-Ag
-D
-V
-Ai
-
-topisch
-oral
-oral
-oral, parenteral
-oral, parenteral
 topisch
 oral
 topisch
 oral, parenteral
-oral
+topisch
+Nicht zur Anwendung
+bei Tieren, deren Milch
+für den menschlichen
+Verzehr bestimmt ist
 
 Bemerkungen
 
-oral
-
-intrauterin, oral
-und topisch
-
-25
-
 812.212.27
+
+Tierarzneimittelverordnung
 
 Wirkstoff
 
+Anwendungszweck
+
+Cyanocobalamin (Vitamin B12)
+V
+Dexpanthenol
+V
+Dimethylsulfoxid
+D
+Eisenoxid
+V
+Enzianwurzel, standardisierte Extrakte D
+und Zubereitungen daraus
+Eukalyptusöl
+Ag
+Fenchelsamen
+D
+Fichtennadeln
+D
+Frangulae cortex, standardisierte Extrakte und Zubereitungen daraus
+Fructose
+D
+Ginseng, standardisierte Extrakte und
+Zubereitungen daraus
+Glucose
+D
+Glycerin
+D
+D
+Glycin
+Hamamelisblüten
+Ag
+Hyaluronsäure
+Ag
+Hyperici oleum
+Ingwerwurzel
+D
+Iod
+V
+Ai
+Iod als
+– Iodpovidon
 – Kaliumiodid
+Ai
 Iod als
 – Nonoxinoliod
 Isopropylalkohol
@@ -1845,12 +1905,77 @@ Kalium als
 – Gluconat
 Kamillenblüten
 Kampfer
+Kardamom-Extrakt
 Kaolin (Weisser Ton, Bolus Alba)
 Kümmelsamen
 Kupfersulfat
 Lactose
 Lavendelöl
 Leinöl
+
+Verabreichungsart
+
+Bemerkungen
+
+oral, parenteral
+oral, parenteral
+topisch
+oral
+topisch
+oral
+oral
+
+oral, parenteral
+
+oral, parenteral
+topisch
+oral
+topisch
+oral, parenteral
+topisch
+oral
+intrauterin, oral und
+topisch
+topisch
+
+Ai
+D
+V
+
+topisch
+oral
+oral, parenteral
+
+D
+Ag
+
+oral, topisch
+topisch
+
+D
+D
+V
+D
+Ai
+Ai
+
+oral, topisch
+oral
+
+Mastitisprophylaxe bei
+Kühen
+
+oral, parenteral
+topisch
+topisch
+
+27
+
+812.212.27
+
+Wirkstoff
+
+Lespedeza capitata
 Lindenrinde
 Lorbeeröl
 Magnesium als
@@ -1858,12 +1983,18 @@ Magnesium als
 – Hydroxid
 – Hypophosphat
 – Sulfat
+Majoranae herba
 Mangan als
 – Sulfat Monohydrat
+Medicago sativa extractum
+Menthae arvensis aetheroleum
+Menthae piperitae aetheroleum
 Menthol
 Methionin als
 – Acetylmethionin
 Methylsalicylat
+Millefolii herba
+Myristicae aetheroleum
 Natrium als
 – Acetat
 – Chlorid
@@ -1879,8 +2010,18 @@ Phenol verflüssigt (Karbolsäure)
 Phosphat als
 – Aminoethyldihydrogenphosphat
 – Aminoethylphosphat
+Phytomenadion (Vitamin K1) und
+Menadion (Vitamin K3)
+Pappelknospe
+Propionsäure
+Propylenglycol
+Pyridoxin (Vitamin B6)
+Quercus cortex
+Quillaja-Saponine
+Retinol als
+– Acetat
 
-26
+28
 
 Heilmittel
 
@@ -1888,74 +2029,66 @@ Anwendungszweck
 
 Verabreichungsart
 
+D
+Ai
+V
+
+oral
+topisch
+oral, parenteral
+
+V
+topisch
+
+D
+D
+
+oral, topisch
+parenteral
+
+Ag
+
+topisch
+
+V
+
+Nur zur Anwendung bei
+neugeborenen Tieren
+oral, parenteral
+
+V
+Ag
+D
+V
+D
+Ai
+V
+
+oral, parenteral
+topisch
+oral
+oral, parenteral
+oral
+topisch
+parenteral
+
+V
+
+parenteral
+
+Ag
+D
+D
+V
+
+topisch
+oral
+oral
+oral, parenteral
+
+V
+
 Bemerkungen
-
-Ai
-
-topisch
-
-Mastitisprophylaxe
-bei Kühen
-
-Ai
-D
-V
-
-topisch
-oral
-oral, parenteral
-
-D
-Ag
-D
-D
-V
-D
-Ai
-Ai
-D
-Ai
-V
-
-oral, topisch
-topisch
-oral, topisch
-oral
-oral, parenteral
-topisch
-topisch
-oral
-topisch
-oral, parenteral
-
-V
-D
-D
-
-oral, topisch
-parenteral
-
-Ag
-V
-
-topisch
-oral, parenteral
-
-V
-Ag
-D
-V
-D
-Ai
-V
-
-oral, parenteral
-topisch
-oral
-oral, parenteral
-oral
-topisch
-parenteral
 
 812.212.27
 
@@ -1963,98 +2096,113 @@ Tierarzneimittelverordnung
 
 Wirkstoff
 
+– Palmitat
+Rhei radix, standardisierte Extrakte
+und Zubereitungen daraus
+Riboflavin (Vitamin B2)
+Ricini oleum
+
 Anwendungszweck
 
 Verabreichungsart
 
-Phytomenadion (Vitamin K1) und
-Menadion (Vitamin K3)
-Populi Gemma (Pappelknospe)
-Propionsäure
-Propylenglycol
-Pyridoxin (Vitamin B6)
-Retinol als
-– Acetat
-– Palmitat
-Riboflavin (Vitamin B2)
+V
+
+oral, parenteral
+Zur Verwendung als
+Hilfsstoff
+topisch
+topisch
+
 Rosmarinblätter
+Ruscus aculeatus
+Salviae folium
+Sambuci flos
 Simethicon (Dimeticon)
 Sorbitol
+Symphyti radix
+
+Ag
+
 Tannin
 Tausendgüldenkraut
+Terebinthinae laricina
+Terebinthinae aetheroleum rectificatum
 Thiamin (Vitamin B1)
 Thymol
 
-V
+D
+D
 
-parenteral
-
-Ag
-D
-D
-V
-V
-
-topisch
-oral
-oral
-oral, parenteral
-
-V
-Ag
-D
-D
-D
-D
 V
 Ai
 
-oral, parenteral
-topisch
 oral
 oral, parenteral
+topisch auf intakter
+Haut
 oral, topisch
 oral
-oral, parenteral
 topisch
-
-V
-
+topisch
 oral, parenteral
-
-D
-D
-D
-D
-Ag
-
-parenteral
-oral
-oral
-oral
 topisch
 
 Tocopherol (Vitamin E) als
 – alpha-Tocopherol
 – Tocopherolacetat
 Toldimfos
+Urticae herba
 Wacholderbeeren
 Wermutkraut
 Zitronenmelissenblätter
 Zypressenöl
 
+V
+
+oral, parenteral
+
+D
+
+parenteral
+
+D
+D
+D
+Ag
+
+oral
+oral
+oral
+topisch
+
+3
+
+D
+D
+
 Bemerkungen
 
-Auch zur Behandlung der Varroatose
-in Bienenstöcken
+Auch zur
+Behandlung
+der Varroatose in Bienenstöcken
 
-Liste a / Homöopathika
+Homöopathika
+
 Alle homöopathischen Einzelmittel, die in einer Potenzierung von D6 oder höher
-vorliegen, sind Bestandteil der Liste a.
-Einzeln aufgeführt sind nachfolgend die Einzelmittel, die auch in einer Potenzierung
-unter D6 in den aufgeführten Vorgaben ohne Absetzfrist verwendet werden dürfen.
-Wird in der Liste keine tiefste Potenzierung vorgegeben, kann das homöopathische
-Einzelmittel in allen Potenzierungen inkl. Urtinktur verwendet werden.
+vorliegen, sind Bestandteil der Liste unter Ziffer 2.
+
+29
+
+812.212.27
+
+Heilmittel
+
+Einzeln aufgeführt sind in der nachfolgenden Liste die Einzelmittel, die auch in
+einer Potenzierung unter D6 in den aufgeführten Vorgaben ohne Absetzfrist verwendet werden dürfen.
+Wird in der nachfolgenden Liste keine tiefste Potenzierung vorgegeben, kann das
+homöopathische Einzelmittel in allen Potenzierungen inkl. Urtinktur verwendet
+werden.
 Die Herstellungsverfahren richten sich nach:
 –
 
@@ -2068,86 +2216,93 @@ der Pharmacopée Française (Ph.F.; unter préparations homéopathiques) oder
 
 der British Homeopathic Pharmacopoeia (B.Hom.P.)
 
-27
-
-812.212.27
-
-Heilmittel
-
-Homöopathische
-Einzelmittel
+Homöopathische Einzelmittel
 
 Verwendete
 Pflanzenteile
 
-Adonis vernalis
+Potenzierung
 
 Oberirdische D2 oder höher
 Teile oder
 ganze Pflanze
+Aesculus hippocastanum
 Samen
 D1 oder höher
+Agnus castus (Vitex agnus castus)
 Früchte
-Zweige und
+Ailanthus altissima = Ailanthus glandu- Zweige und
+losa
 Rinde
+Allium cepa
 Knollen
+Apocynum cannabinum
 Unterirdische D2 oder höher
 Teile,
 v.a. Wurzeln
-
-Aesculus hippocastanum
-Agnus castus (Vitex agnus castus)
-Ailanthus altissima = Ailanthus
-glandulosa
-Allium cepa
-Apocynum cannabinum
 Aqua levici
 Arnica montana
-Artemisia abrotanum
-Atropa belladonna
-Bellis perennis
-Calendula officinalis
-Camphora
-Cardiospermum halicacabum
-Carduus marianus
-(= Silybum marianum)
-Convallaria majalis
-Crataegus oxyacantha und
-C. monogyna
-Echinacea purpurea, E. angustifolia
-und E. pallida
-
-Potenzierung
-
 Blüten, ganze D1 oder höher
 Pflanze oder
 Wurzeln
+Artemisia abrotanum
 Zweige und
 Blätter
+Atropa belladonna
 Ganze Pflanze D2 oder höher
+Bellis perennis
 Ganze Pflanze
+Calendula officinalis
 Blütenblätter D1 oder höher
 und oberirdische Teile
+Camphora
 D2 oder höher
+Cardiospermum halicacabum
 Oberirdische
 Teile
 Samen
+Carduus marianus
+(= Silybum marianum)
+Convallaria majalis
 Oberirdische D3 oder höher
 Teile
 Blätter, Früchte
+Crataegus oxyacantha
 und Blüten
+und C. monogyna
+Echinacea purpurea, E. angustifolia
 Oberirdische D1 und höher
+und E. pallida
 Teile und/oder
 Wurzeln
-Blätter
-Ganze Pflanze
+
+Bemerkungen
+
+Adonis vernalis
+
+30
+
+oral
+
+812.212.27
+
+Tierarzneimittelverordnung
+
+Homöopathische Einzelmittel
+
+Verwendete
+Pflanzenteile
+
+Potenzierung
 
 Eucalyptus globulus
-Euphrasia officinalis = Euphrasia
-rostkoviana
+Blätter
+Euphrasia officinalis =
+Ganze Pflanze
+Euphrasia rostkoviana
+Ginkgo biloba
 Blätter
 D3 oder höher
-Ginkgo biloba
 Panax ginseng (= Panax pseudoginseng) Wurzeln
 Hamamelis virginiana
 Rinde und/
@@ -2163,75 +2318,40 @@ Seitenwurzeln
 Hypericum perforatum
 Oberirdische
 Teile
-
-28
-
-Bemerkungen
-
-oral
-
-812.212.27
-
-Tierarzneimittelverordnung
-
-Homöopathische
-Einzelmittel
-
-Verwendete
-Pflanzenteile
-
 Lachnanthes tinctoria
-Lobaria pulmonaria (= Sticta
-pulmonaria)
+Ganze Pflanze D3 oder höher
+Lobaria pulmonaria (= Sticta pulmona- Ganze Flechte
+ria)
 Okoubaka aubrevillei
+Rinde
 Phytolacca americana (= P. decandra)
-Prunus laurocerasus L. (= Laurocerasus
+Wurzeln
+D3 oder höher
+D3 oder höher
+Prunus laurocerasus L. (= Laurocerasus Blätter
 officinalis)
 Ruta graveolens
-
-Ganze Pflanze D3 oder höher
-Ganze Flechte
-
-Selenicereus grandiflorus (= Cereus
-grandiflorus)
-Serenoa repens (= Sabal serrulata)
-Solidago virgaurea
-Syzygium cumini (= Syzygium
-jambolanum)
-Thuja occidentalis
-
-Rinde
-Wurzeln
-Blätter
-Oberirdische
+Oberirdische D3 oder höher
 Teile
-
-Potenzierung
-
-D3 oder höher
-D3 oder höher
-D3 oder höher
-
-3
-
-Nicht bei Tieren anwenden, die der
-Milchgewinnung
-dienen
-
 Stämme und D2 oder höher
+Selenicereus grandiflorus
+(= Cereus grandiflorus)
 Blüten
 Früchte
+Serenoa repens (= Sabal serrulata)
+Solidago virgaurea
 Ganze Pflanze
-Samen
-
-Blätter und
+Syzygium cumini (= Syzygium jambola- Samen
+num)
 D2 oder höher
+Thuja occidentalis
+Blätter und
 Zweige
-Turnera diffusa (= Turnera aphrodisiaca, Blätter
-Damiana)
-Urginea maritima (= Scilla, Urginea
+Turnera diffusa (= Turnera aphrodisia- Blätter
+ca, Damiana)
 Knolle
 D2 oder höher
+Urginea maritima (= Scilla, Urginea
 maritima var. Rubra)
 Urtica dioica
 Oberirdische
@@ -2241,627 +2361,21 @@ Virola sebifera (= Myristica sebifera)
 Saft aus der
 D2 oder höher
 Rinde
-
 Viscum album
-
-Bemerkungen
-
-oral
-
 Zweige mit
 Blättern und
 Beeren
 
-Liste b
-
-Wirkstoff
-
-Anwendungszweck
-
-Verabreichungsart
-
-Acetylcystein
-Acetylsalicylsäure
-Acetylsalicylsäure
-
-Ex
-Ag
-Ag
-
-oral
-topisch
-oral
-
-Adrenalin
-
-Ho
-
-parenteral
-
-Aluminiumsalicylat
-
-Ag
-
-oral, topisch
-
 Bemerkungen
 
-Nicht für laktierende Rinder
-und Legehennen
-In Kombination mit Lokalanästhetika und als Notfalltherapeutikum in der Anästhesiologie
-Oral nicht für laktierende
-Rinder
-
-29
-
-812.212.27
-
-Heilmittel
-
-Wirkstoff
-
-Anwendungszweck
-
-Ameisensäure
-
-Ap
-
-Atropin
-
-D
-
-oral, parenteral
-
-Bacitracin-Zink
-
-Ai
-
-topisch
-
-Birkenteer
-Bromhexinhydrochlorid
-
-Ai
-Ex
-
-topisch
-oral, parenteral
-
-Bronopol
-
-Ai
-
-Brotizolam
-
-D
-
-parenteral
-
-Buserelin
-Butorphanol
-
-Ho
-Ag
-
-parenteral
-parenteral
-
-Carbetocin
-
-Ho
-
-parenteral
-
-Cefacetril
-
-Ai
-
-intramammär
-
-Cefoperazon
-
-Ai
-
-intramammär
-
-Chloramin
-Chlorphenamin
-Chondroitinsulfat
-
-Ai
-Aa
-D
-
-Cobalt als
-– Carbonat
-– Chlorid
-Dembrexinhydrochlorid
-
-V
-
-topisch
-oral
-intraartikulär,
-parenteral
-oral
-
-Ex
+Nicht bei Tieren
+anwenden, die der
+Milchgewinnung
+dienen
 
 oral
-
-Detomidin
-
-Tr
-
-parenteral
-
-30
-
-Verabreichungsart
-
-Bemerkungen
-
-Behandlung der Varroatose in
-Bienenstöcken
-Oral in Kombination mit
-Hustenmitteln und parenteral
-als Parasympatholythicum
-Bei intramammärem Gebrauch
-ist die Höchstkonzentration in
-der FIV (SR 817.021.23) zu
-beachten
-Swissmedic-Absetzfrist einhalten. Nicht bei Rindern
-einsetzen, deren Milch in den
-Verkehr gebracht wird
-Desinfektionsmittel für
-Fische; SwissmedicAbsetzfrist einhalten
-Appetitstimulans für therapeutische Zwecke beim Rind
-Swissmedic-Absetzfrist
-einhalten
-Uterustonikum post partum
-für Rinder und Schweine
-Euterinjektor für Kühe:
-– essbare Gewebe: Swissmedic-Absetzfrist einhalten
-– Milch: Grenzwert gemäss
-FIV (SR 817.021.23) beachten
-Euterinjektor für Kühe:
-– essbare Gewebe: Swissmedic-Absetzfrist einhalten
-– Milch: Grenzwert gemäss
-FIV (SR 817.021.23) beachten
-Zitzendesinfektionsmittel
-Gelenkserkrankungen
-beim Pferd
-
-Sekretolytikum für Pferde;
-Swissmedic-Absetzfrist
-einhalten
-Sedativum und Präanästhetikum für Pferde und Rinder
-
-812.212.27
-
-Tierarzneimittelverordnung
-
-Wirkstoff
-
-Doxapram
-
-Anwendungszweck
-
-An
-
-Verabreichungsart
-
-sublingual,
-parenteral
-oral, parenteral
-
-V
-Eisen als
-– Salze
-– Oxiddextran (Gleptoferron)
-– Verbindungen
-Eniloconazol
-Ai
-Ergometrinmaleat
-D
-D
-Fenpipramidhydrochlorid
-Flumethrin
-Ap
-Formaldehyd
-D
-Furosemid
-D
-
-topisch
-parenteral
-intravenös
-topisch
-topisch
-parenteral
-
-Gonadorelin und
-D-Phe6-Gonadorelin
-Gonadotropin
-Guajacol
-Hydrocortison
-Hydroxyethylamylopectin
-(HAES)
-Isofluran
-
-Ho
-
-parenteral
-
-Ho
-Ai
-Ag
-D
-
-parenteral
-topisch
-topisch
-parenteral
-
-Tr
-
-inhalativ
-
-Isoxsuprin
-Kaliumiodid
-Ketanserin
-Ketoprofen
-
-D
-D
-D
-Ag
-
-parenteral
-oral
-topisch
-oral
-
-Kolophonium
-Kupfer als
-– Sulfat
-Lärchenterpentin
-Lebertran
-Lecirelin
-Levomethadon
-
-D
-Ai
-
-topisch
-oral, topisch
-
-Ag
-D
-Ho
-Ag
-
-topisch
-oral, topisch
-parenteral
-intravenös
-
-Lidocainhydrochlorid
-
-Tr
-
-parenteral
-
-Mangan als
-– Sulfat
-
-V
-
-oral
-
-Medroxyprogesteronacetat
-
-Ho
-
-intravaginal
-
-Bemerkungen
-
-Swissmedic-Absetzfrist
-einhalten
-Swissmedic-Absetzfrist
-einhalten
-
-Uterustonikum post partum
-Für Pferde
-Für Honigbienen
-Swissmedic-Absetzfrist
-einhalten
-
-Plasmaexpander
-Anästhetikum;
-Swissmedic-Absetzfrist
-einhalten
-Uterusrelaxans
-Wundbehandlung bei Pferden
-Swissmedic-Absetzfrist einhalten
-
-Für Rinder, Pferde, Kaninchen
-Schmerzmittel und Anästhetikum für Pferde. SwissmedicAbsetzfrist einhalten
-Lokalanästhetikum;
-Swissmedic-Absetzfrist
-einhalten
-
-Nur für therapeutische und
-zootechnische Anwendung.
 
 31
-
-812.212.27
-
-Wirkstoff
-
-Heilmittel
-
-Anwendungszweck
-
-Verabreichungsart
-
-Bemerkungen
-
-Swissmedic-Absetzfrist
-einhalten
-Menbutenon
-Methadonhydrochlorid
-
-D
-Tr
-
-parenteral
-parenteral
-
-Nadelholzteer
-
-Ai
-
-topisch
-
-Natamycin
-
-Am
-
-topisch
-
-Neostigmin als
-– Bromid
-– Methylsulfat
-Oxytocin
-Paracetamol
-
-D
-
-parenteral
-
-Ho
-Ag
-
-parenteral
-oral
-
-Pentobarbital
-
-Tr
-
-parenteral
-
-Swissmedic-Absetzfrist
-einhalten
-Anästhetikum;
-Swissmedic-Absetzfrist
-einhalten
-
-Piperonylbutoxid
-Policresulen
-
-Ap
-Ai
-
-Polymyxin B Sulfat
-Praziquantel
-Prethcamid (Cropropamid und
-Crotetamid)
-Procainhydrochlorid
-
-Ai
-Ap
-An
-
-topisch
-intrauterin,
-topisch
-intraoculär
-oral
-oral
-
-Anwendung am Auge
-
-D
-
-parenteral
-
-Progesteron
-
-Ho
-
-parenteral,
-intravaginal
-
-Prostaglandin F2alpha und
-Analoga:
-Cloprostenol, Dinoprost,
-Dinoprostone, Etiproston,
-Luprostiol, Tiaprost
-Pyrantel als
-– Embonat
-– Hydrogentartrat
-Pyrethrumextrakt
-Retinol (Vitamin A)
-
-Ho
-
-parenteral
-
-Ap
-
-oral
-
-Ap
-V
-
-Romifidin
-
-Tr
-
-topisch
-oral, parenteral,
-topisch
-parenteral
-Sedativum und Präanästhetikum für Pferde;
-Swissmedic-Absetzfrist
-einhalten
-
-32
-
-Schmerzmittel und Anästhetikum für Pferde;
-Swissmedic-Absetzfrist
-einhalten
-Klauenerkrankungen bei
-Wiederkäuern und
-Schweinen
-Antimykotikum für Rinder
-und Pferde
-
-Atemstimulans für Neugeborene
-Nur in Kombination mit
-Penicillinantibiotika
-Nur für therapeutische und
-zootechnische Anwendung.
-Swissmedic-Absetzfrist
-einhalten
-Luteolytikum;
-Swissmedic-Absetzfrist
-einhalten
-Anthelmintikum für Pferde;
-Swissmedic-Absetzfrist
-einhalten
-
-812.212.27
-
-Tierarzneimittelverordnung
-
-Wirkstoff
-
-Anwendungszweck
-
-Verabreichungsart
-
-Salicylsäure und Natriumsalicylat
-Salicylsäure und Natriumsalicylat
-Selen als
-– Natriumselenid
-Terpentinöl, medizinisches
-Tetracainhydrochlorid
-
-Ag
-
-topisch
-
-Ag
-
-oral
-
-V
-
-oral, parenteral
-
-Ag
-D
-
-topisch
-topisch
-
-Thiamylal
-
-Tr
-
-parenteral
-
-Tiludronsäure
-
-D
-
-intravenös
-
-Trichlormethiazid
-
-D
-
-oral
-
-Tripelenamin
-
-Aa
-
-parenteral
-
-Undecylensäure
-Wismut als
-– Subcarbonat
-– Subnitrat
-– Aluminat
-Xylazin
-
-Am
-D
-
-topisch
-intramammär, Bei intramammärer
-oral und topisch Anwendung;
-Swissmedic-Absetzfrist
-einhalten
-parenteral
-Sedativum und Präanästhetikum für Pferde und Rinder
-Swissmedic-Absetzfrist
-einhalten
-oral, topisch
-
-Zink als
-– Oxid
-– Sulfat
-
-Tr
-
-D
-
-Bemerkungen
-
-Nicht für laktierende Rinder
-und Legehennen
-
-Lokalanästhetikum;
-Swissmedic-Absetzfrist
-einhalten
-Swissmedic-Absetzfrist
-einhalten
-Für Pferde (nicht bei Tieren
-einsetzen, deren Milch in den
-Verkehr gebracht wird)
-Swissmedic-Absetzfrist
-einhalten
-Swissmedic-Absetzfrist
-einhalten
-
-33
 
 812.212.27
 
@@ -2872,25 +2386,26 @@ Anhang 3
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…82
+…94
 
-82
+94
 
-34
+32
 
 Die Änderungen können unter AS 2004 4057 konsultiert werden.
 
+812.212.27
+
 Tierarzneimittelverordnung
 
-812.212.27
-Anhang 483
-(Art. 10c)
+Anhang 495
+(Art. 10c Bst. a)
 
 Stoffe und Zubereitungen, die nicht an Nutztiere
-verabreicht werden dürfen
+verabreicht werden
 Folgende Stoffe und Zubereitungen dürfen nicht an Nutztiere verabreicht werden:
 
-83
+95
 
 a.
 
@@ -2903,24 +2418,18 @@ Tierarzneimitteln Ausnahmen gewährt werden;
 
 c.
 
-Zartmacher (Tenderizer);
-
-d.
-
-Aristolochia spp. und deren Zubereitungen, Chloramphenicol, Chloroform,
-Chlorpromazin, Colchicin, Dapson, Dimetridazol, Metronidazol, Nitrofurane
-(einschliesslich Furazolidon), Ronidazol.
+Zartmacher (Tenderizer).
 
 Eingefügt durch Anhang 2 Ziff. II 1 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005 (AS 2005 5451). Bereinigt gemäss Ziff. II der V vom
-11. März 2016, in Kraft seit 1. April 2016 (AS 2016 961).
+11. März 2016 (AS 2016 961) und Anhang Ziff. 2 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dez. 2016, in Kraft seit 1. Mai 2017 (AS 2017 283).
 
-35
+33
 
 812.212.27
 
 Heilmittel
 
-Anhang 584
+Anhang 596
 (Art. 11 Abs. 2 Bst. b)
 
 Antimikrobielle Wirkstoffe, die nicht auf Vorrat abgegeben
@@ -2929,9 +2438,9 @@ Arzneimittel, die folgende antimikrobiellen Wirkstoffe enthalten, dürfen nicht 
 Vorrat abgegeben werden:
 a.
 
-84
+96
 
-36
+34
 
 Cephalosporine 3. und 4. Generation;
 

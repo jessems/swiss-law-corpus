@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/592"
 title: "Ordinanza del 18 agosto 2004 sui medicamenti per uso veterinario (Ordinanza sui medicamenti veterinari, OMVet)"
 short: "OMvet"
 lang: "it"
-version: "2016-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20160401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20160401-it-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-592-20170501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui medicamenti per uso veterinario
 812.212.27
 
 (Ordinanza sui medicamenti veterinari, OMVet)
-del 18 agosto 2004 (Stato 1° aprile 2016)
+del 18 agosto 2004 (Stato 1° maggio 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5 capoverso 2 lettera b, 42 capoverso 3, 44 e 82 capoverso 2
@@ -63,6 +63,24 @@ d.
 
 l’utilizzazione di medicamenti non omologati;
 
+RU 2004 4057
+1
+RS 812.21
+2
+[RU 1995 1469, 1996 1725 all. n. 3, 1998 3033 all. n. 5, 2001 2790 all. n. 5, 2002 775,
+2003 4803 all. n. 6, 2004 3553, 2005 971, 2006 2197 all. n. 94 2363 n. II, 2008 785, 2011
+5227 n. I 2.8, 2013 3095 all. 1 n. 3. RU 2017 249 all. n. I.]. Vedi ora la L del 20 giu. 2014
+(RS 817.0).
+3
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 961).
+
+1
+
+812.212.27
+
+Sostanze terapeutiche
+
 e.
 
 le esigenze relative all’obbligo di tenere una documentazione e un registro;
@@ -71,25 +89,12 @@ f.
 
 l’unificazione e il coordinamento dell’esecuzione;
 
-RU 2004 4057
-1
-RS 812.21
-2
-RS 817.0
-3
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
-(RU 2016 961).
-
-1
-
-812.212.27
 g.
+
+i requisiti in materia di trattamento di dati sul consumo di medicamenti veterinari.
 
 Art. 3
 
-Sostanze terapeutiche
-
-i requisiti in materia di trattamento di dati sul consumo di medicamenti veterinari.
 Definizioni
 
 1 Ai sensi della presente ordinanza si intende per:
@@ -445,12 +450,18 @@ una convenzione Mvet devono aver concluso la formazione continua di cui
 all’articolo 20 entro 12 mesi dall’assunzione.
 4 È fatto salvo l’articolo 11 capoverso 3.
 
-Art. 10c25
+Art. 10c25 Sostanze e preparati vietati
+È vietato somministrare ad animali da reddito le sostanze e i preparati seguenti:
+a.
 
-Sostanze e preparati vietati
+le sostanze e i preparati di cui all’allegato 4;
 
-È vietato somministrare ad animali da reddito le sostanze e i preparati di cui
-all’allegato 4.
+b.
+
+le sostanze farmacologicamente attive vietate dal DFI sulla base dell’articolo
+10 capoverso 4 lettera e dell’ordinanza del 16 dicembre 201626 sulle derrate
+alimentari e gli oggetti d’uso (ODerr).
+
 Art. 11
 
 Quantità di medicamenti veterinari prescritti o dispensati
@@ -463,8 +474,8 @@ trattamento degli animali interessati dall’indicazione data.
 
 determinata indicazione medicamenti veterinari in funzione delle dimensioni
 dell’effettivo, anche per la scorta:
-a.26 a scopo di profilassi: il fabbisogno per quattro mesi al massimo; fanno eccezione i medicamenti con sostanze attive antimicrobiche;
-b.27 per il trattamento di singoli animali: il fabbisogno per tre mesi al massimo;
+a.27 a scopo di profilassi: il fabbisogno per quattro mesi al massimo; fanno eccezione i medicamenti con sostanze attive antimicrobiche;
+b.28 per il trattamento di singoli animali: il fabbisogno per tre mesi al massimo;
 fanno eccezione i medicamenti con sostante attive antimicrobiche di cui
 all’allegato 5;
 c.
@@ -479,15 +490,17 @@ per trattamenti antiparassitari: il fabbisogno per 12 mesi al massimo.
 3 Chi sostituisce la persona o rappresenta lo studio che ha concluso la convenzione
 
 Mvet può prescrivere o dispensare medicamenti veterinari solo per l’indicazione
-data, il trattamento scelto e il seguito del trattamento nonché il numero degli animali
-da trattare.
-
 25
+
 26
 27
+28
 
 Originario art. 10a. Introdotto dal n. II 1 dell’all. 2 dell’O del 23 nov. 2005 sulle derrate
-alimentari e gli oggetti d’uso, in vigore dal 1° gen. 2006 (RU 2005 5451).
+alimentari e gli oggetti d’uso (RU 2005 5451). Nuovo testo giusta il n. 2 dell’all. all’O
+del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso, in vigore dal 1° mag. 2017
+(RU 2017 283).
+RS 817.02
 Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
 (RU 2016 961).
 Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
@@ -496,24 +509,20 @@ Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 
 7
 
 812.212.27
-Art. 1228
 
 Sostanze terapeutiche
+
+data, il trattamento scelto e il seguito del trattamento nonché il numero degli animali
+da trattare.
+Art. 1229
 
 Cambiamento di destinazione di medicamenti omologati
 
 1 Nel caso di animali da reddito, possono essere utilizzati per una diversa destinazio-
 
 ne solo medicamenti:
-a.
-
-che contengono esclusivamente sostanze attive per le quali la legislazione
-sulle derrate alimentari prevede concentrazioni massime;
-
-b.
-
-che figurano nelle liste a e b dell’allegato 2, oppure
-
+a.30 che contengono esclusivamente sostanze attive per le quali il DFI ha stabilito, conformemente all’articolo 10 capoverso 4 lettera e ODerr31, una concentrazione massima omologata per i residui di sostanze farmacologicamente attive o per le quali non ha ritenuto necessario fissare concentrazioni massime;
+b.32 ...
 c.
 
 le cui sostanze attive, nel caso di medicamenti omeopatici e antroposofici,
@@ -526,7 +535,7 @@ te dalla loro destinazione.
 
 produzione di derrate alimentari, oltre ai medicamenti con sostanze attive di cui al
 capoverso 1, possono anche essere prescritti o dispensati medicamenti con sostanze
-attive che figurano nell’allegato del regolamento (UE) n. 122/201329.
+attive che figurano nell’allegato del regolamento (UE) n. 122/201333.
 4 Se il regolamento (UE) n. 122/2013 è modificato, il DFI può adeguare il rimando
 
 ad esso in caso di necessità.
@@ -538,7 +547,33 @@ soddisfano i requisiti di cui al capoverso 1.
 6 Nel caso delle api nessun medicamento può essere utilizzato diversamente dalla
 
 sua destinazione.
+
+29
+30
+31
+32
+33
+
+8
+
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 961).
+Nuovo testo giusta il n. 2 dell’all. all’O del 16 dic. 2016 sulle derrate alimentari e gli
+oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 283).
+RS 817.02
+Abrogata dal n. 2 dell’all. all’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti
+d’uso, con effetto dal 1° mag. 2017 (RU 2017 283).
+Regolamento (UE) n. 122/2013 della Commissione, del 12 febbraio 2013, che modifica il
+regolamento (CE) n. 1950/2006 che istituisce, conformemente alla direttiva 2001/82/CE
+del Parlamento europeo e del Consiglio recante un codice comunitario relativo ai prodotti
+medicinali per uso veterinario, un elenco di sostanze essenziali per il trattamento degli
+equidi, GU L 42 del 13.2.2013, pag. 1.
+
+O sui medicamenti veterinari
+
 Art. 13
+
+812.212.27
 
 Termini d’attesa per medicamenti utilizzati per una diversa
 destinazione
@@ -549,36 +584,14 @@ indicazione, si applicano, in presenza dello stesso dosaggio e della stessa util
 2 I medicamenti veterinari omologati per un’altra specie animale nonché i medica-
 
 menti per uso umano possono essere utilizzati solo conformemente all’omologazione. Per questi medicamenti sono applicabili i seguenti termini d’attesa:
-
-28
-29
-
-8
-
-a.
-
-se le sostanze attive contenute nel medicamento figurano nella lista a
-dell’allegato 2, non è necessario alcun termine d’attesa;
-
-b.
-
-se le sostanze attive contenute nel medicamento figurano nella lista b
-dell’allegato 2 e il medicamento è somministrato a un animale della stessa
-
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
-(RU 2016 961).
-Regolamento (UE) n. 122/2013 della Commissione, del 12 febbraio 2013, che modifica il
-regolamento (CE) n. 1950/2006 che istituisce, conformemente alla direttiva 2001/82/CE
-del Parlamento europeo e del Consiglio recante un codice comunitario relativo ai prodotti
-medicinali per uso veterinario, un elenco di sostanze essenziali per il trattamento degli
-equidi, GU L 42 del 13.2.2013, pag. 1.
-
-O sui medicamenti veterinari
-
-812.212.27
-
-classe zoologica dell’animale per il quale è stato omologato, si applica il
-termine d’attesa più lungo valido per questa classe;
+a.34 se le sostanze attive contenute nel medicamento figurano nell’allegato 2, non
+è necessario alcun termine d’attesa;
+b.35 se per le sostanze attive contenute in un medicamento il DFI non ha stabilito
+concentrazioni massime conformemente all’articolo 10 capoverso 4 lettera e
+ODerr36 o non ha ritenuto necessario fissare concentrazioni massime e il
+medicamento è somministrato a un animale della stessa classe zoologica
+dell’animale per il quale è stato omologato, si applica il termine d’attesa più
+lungo valido per questa classe; è fatta salva la lettera a;
 c.
 
 se, per le sostanze attive di un medicamento, la legislazione sulle derrate
@@ -595,21 +608,41 @@ rispettate mediante i termini d’attesa minimi, il veterinario prescrittore dev
 4 Per
 
 i medicamenti utilizzati per una diversa destinazione conformemente
-all’articolo 12 capoversi 3 e 5, il termine d’attesa è di sei mesi.30
+all’articolo 12 capoversi 3 e 5, il termine d’attesa è di sei mesi.37
 
 5 Per
 
 medicamenti omeopatici, antroposofici e fitoterapeutici omologati si può
-rinunciare ai termini d’attesa, se le sostanze attive contenute nel medicamento:
+rinunciare ai termini d’attesa, se il medicamento contiene esclusivamente sostanze
+attive:
 a.
 
-figurano nella lista a dell’allegato 2; o
+34
+35
+36
+37
 
+per le quali il DFI non ha ritenuto necessario determinare concentrazioni
+massime; oppure
+
+Nuovo testo giusta il n. 2 dell’all. all’O del 16 dic. 2016 sulle derrate alimentari e gli
+oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 283).
+Nuovo testo giusta il n. 2 dell’all. all’O del 16 dic. 2016 sulle derrate alimentari e gli
+oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 283).
+RS 817.02
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 961).
+
+9
+
+812.212.27
 b.
 
-presentano un potenziamento D6 o più.
+Sostanze terapeutiche
 
-Art. 1431
+che presentano un potenziamento D6 o più.38
+
+Art. 1439
 
 Medicamenti di cui all’articolo 9 capoverso 2 lettere a–cbis LATer
 
@@ -618,44 +651,25 @@ Medicamenti di cui all’articolo 9 capoverso 2 lettere a–cbis LATer
 prescritti o dispensati o utilizzati per gli animali da redditto soltanto se nessun medicamento è omologato e nessun medicamento omologato può essere utilizzato diversamente dalla sua destinazione.
 2 Per fabbricare un simile medicamento possono essere prescritte e impiegate uni-
 
-camente le sostanze attive che figurano nella lista a dell’allegato 2 oppure che presentano un potenziamento D6 o più. È fatto salvo l’articolo 12 capoversi 3 e 5.32
+camente le sostanze attive che figurano nell’allegato 2 oppure che presentano un
+potenziamento D6 o più. È fatto salvo l’articolo 12 capoverso 3.40
 3 Per trattare le api non può essere prescritto, dispensato o utilizzato nessun medica-
 
 mento di cui all’articolo 9 capoverso 2 lettere a–cbis LATer.
-Art. 1533
+Art. 1541
 
 Disposizioni speciali per animali della specie equina
 
 1 Un animale della famiglia zoologica degli Equidi è considerato, dalla nascita, un
 
 animale da reddito.
-30
-31
-32
-33
-
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
-(RU 2016 961).
-Nuovo testo giusta il n. I dell’O del 24 mar. 2010, in vigore dal 15 apr. 2010
-(RU 2010 1299).
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
-(RU 2016 961).
-Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° gen. 2011
-(RU 2010 2311).
-
-9
-
-812.212.27
-
-Sostanze terapeutiche
-
 2 Se non è destinato alla produzione di derrate alimentari deve essere designato
 
 come animale domestico. Questo scopo d’utilizzo non può più essere modificato.
 3 Lo
 
 scopo d’utilizzo va iscritto nella banca dati sul traffico di animali e nel
-passaporto per equide di cui all’articolo 15c dell’ordinanza del 27 giugno 199534
+passaporto per equide di cui all’articolo 15c dell’ordinanza del 27 giugno 199542
 sulle epizoozie.
 
 4 Se le indicazioni nel passaporto per equide divergono da quelle nella banca dati sul
@@ -665,14 +679,38 @@ traffico di animali prevalgono le indicazioni della banca dati sul traffico di a
 Sezione 3:
 Fabbricazione di foraggi medicinali nonché dispensazione e
 somministrazione di foraggi medicinali e premiscele di medicamenti
-Art. 15a35
+Art. 15a43
 
 Condizione per la prescrizione
 
 I foraggi medicinali e le premiscele di medicamenti per la terapia di gruppo per via
 orale possono essere prescritti esclusivamente da un veterinario responsabile tecnico
 di cui all’articolo 20.
-Art. 1636
+38
+39
+40
+41
+42
+43
+
+10
+
+Nuovo testo giusta il n. 2 dell’all. all’O del 16 dic. 2016 sulle derrate alimentari e gli
+oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 283).
+Nuovo testo giusta il n. I dell’O del 24 mar. 2010, in vigore dal 15 apr. 2010
+(RU 2010 1299).
+Nuovo testo giusta il n. 2 dell’all. all’O del 16 dic. 2016 sulle derrate alimentari e gli
+oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 283).
+Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° gen. 2011
+(RU 2010 2311).
+RS 916.401
+Introdotto dal n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
+
+O sui medicamenti veterinari
+
+Art. 1644
+
+812.212.27
 
 Prescrizione e istruzione per l’uso
 
@@ -716,29 +754,14 @@ iscritta sul modulo elettronico della ricetta.
 
 detentore di animali e al veterinario cantonale e ne conserva un esemplare nella
 cartella medica.
-34
-35
-36
-
-10
-
-RS 916.401
-Introdotto dal n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
-(RU 2016 961).
-
-O sui medicamenti veterinari
-
 Art. 17
-
-812.212.27
 
 Ricetta
 
 1 Le aziende di fabbricazione possono dispensare foraggi medicinali solo dietro
 
 presentazione di una ricetta allestita su modulo elettronico. È vietato allestire una
-ricetta a posteriori.37
+ricetta a posteriori.45
 2 Le ricette possono essere eseguite solo una volta.
 
 Art. 18
@@ -748,30 +771,42 @@ Aggiunta di medicamenti veterinari in impianti propri all’azienda
 1 Chi, negli impianti tecnici della propria azienda agricola, aggiunge medicamenti ai
 
 foraggi, necessita di un’autorizzazione di fabbricazione dell’Istituto conformemente
-alle disposizioni dell’ordinanza del 17 ottobre 200138 sull’autorizzazione dei medicamenti.39
+alle disposizioni dell’ordinanza del 17 ottobre 200146 sull’autorizzazione dei medicamenti.47
 2 Non necessita di un’autorizzazione di fabbricazione chi, per il proprio effettivo:
 
 a.
 
+44
+45
+46
+47
+
 fabbrica al massimo una razione giornaliera per gli animali da trattare;
 
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 961).
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 961).
+RS 812.212.1
+Nuovo testo giusta il n. I dell’O del 24 mar. 2010, in vigore dal 15 apr. 2010
+(RU 2010 1299).
+
+11
+
+812.212.27
 b.
+
+Sostanze terapeutiche
 
 aggiunge manualmente nella mangiatoia medicamenti veterinari alla razione.
 
-Art. 1940
+Art. 1948
 
 Requisiti posti all’azienda per l’aggiunta e la somministrazione di
 medicamenti
 
 Un’azienda agricola, nei cui impianti tecnici sono aggiunti medicamenti ai foraggi o
 nella quale sono somministrati foraggi medicinali, deve soddisfare i seguenti requisiti:
-
-37
-38
-39
-40
-
 a.
 
 deve stipulare un contratto scritto con un veterinario responsabile tecnico;
@@ -795,20 +830,7 @@ e.
 deve garantire la funzionalità e l’igiene degli impianti tecnici propri
 all’azienda prima e dopo ogni somministrazione di premiscele di medicamenti o di foraggi medicinali per la terapia di gruppo per via orale.
 
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
-(RU 2016 961).
-RS 812.212.1
-Nuovo testo giusta il n. I dell’O del 24 mar. 2010, in vigore dal 15 apr. 2010
-(RU 2010 1299).
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
-(RU 2016 961).
-
-11
-
-812.212.27
-Art. 2041
-
-Sostanze terapeutiche
+Art. 2049
 
 Requisiti posti al veterinario responsabile tecnico
 
@@ -828,7 +850,7 @@ anteriore sono riconosciute come equivalenti.
 5 La formazione continua di cui al capoverso 1 deve essere assolta entro 12 mesi
 
 dall’inizio di un’attività per la quale tale formazione continua è richiesta.
-Art. 20a42
+Art. 20a50
 
 Compiti del veterinario responsabile tecnico
 
@@ -836,8 +858,23 @@ Compiti del veterinario responsabile tecnico
 
 a.
 
+48
+49
+50
+
+12
+
 esercita la sorveglianza tecnica diretta nel settore d’attività assegnatogli secondo il contratto di cui all’articolo 19 lettera a e assicura in particolare le
 condizioni per il corretto impiego dei medicamenti;
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 961).
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 961).
+Introdotto dal n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
+
+O sui medicamenti veterinari
+
+812.212.27
 
 b.
 
@@ -869,20 +906,6 @@ medicamenti
 utilizzato in un’azienda agricola per l’aggiunta di medicamenti ai
 foraggi o per la macinazione, la distribuzione o la somministrazione di foraggi
 medicinali deve essere concepito in modo tale che:
-
-41
-42
-
-12
-
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
-(RU 2016 961).
-Introdotto dal n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
-
-O sui medicamenti veterinari
-
-812.212.27
-
 a.
 
 il processo di miscelazione assicuri una miscela di medicamenti e foraggi
@@ -901,8 +924,21 @@ sia facile da pulire.
 l’impianto prima della messa in esercizio e istruisce il detentore di animali da reddito circa la corretta utilizzazione.
 3 Sono fatte salve le condizioni per l’immissione in commercio secondo le disposi-
 
-zioni della legge federale del 12 giugno 200943 sulla sicurezza dei prodotti
-(LSPro).44
+zioni della legge federale del 12 giugno 200951 sulla sicurezza dei prodotti
+(LSPro).52
+
+51
+52
+
+RS 930.11
+Nuovo testo giusta il n. II 3 dell’all. 4 all’O del 19 mag. 2010 sulla sicurezza dei prodotti,
+in vigore dal 1° lug. 2010 (RU 2010 2583).
+
+13
+
+812.212.27
+
+Sostanze terapeutiche
 
 Capitolo 3:
 Obbligo di diligenza e di comunicazione dei detentori di animali da
@@ -939,26 +975,12 @@ nale dei trattamenti e indicarvi per scritto il tipo di malattia o ferita.
 3 Queste indicazioni devono figurare, nel caso di animali ad unghia fessa, nel Queste
 
 indicazioni devono figurare, nel caso di animali ad unghia fessa, nel certificato
-
-43
-44
-
-RS 930.11
-Nuovo testo giusta il n. II 3 dell’all. 4 all’O del 19 mag. 2010 sulla sicurezza dei prodotti,
-in vigore dal 1° lug. 2010 (RU 2010 2583).
-
-13
-
-812.212.27
-
-Sostanze terapeutiche
-
-d’accompagnamento di cui all’articolo 12 dell’ordinanza del 27 giugno 199545 sulle
+d’accompagnamento di cui all’articolo 12 dell’ordinanza del 27 giugno 199553 sulle
 epizoozie e, nel caso di equidi considerati animali da reddito, nel passaporto per
 equide. Per gli equidi macellati prima del 31 dicembre del rispettivo anno di nascita,
 queste indicazioni vanno riportate nell’attestato di registrazione di cui all’articolo 22
-capoverso 2 dell’ordinanza del 26 ottobre 201146 concernente la banca dati sul
-traffico di animali (BDTA).47
+capoverso 2 dell’ordinanza del 26 ottobre 201154 concernente la banca dati sul
+traffico di animali (BDTA).55
 Art. 24
 
 Particolari obblighi di diligenza nella produzione di derrate
@@ -968,8 +990,24 @@ alimentari
 
 essere utilizzati quali derrate alimentari, fintanto che per gli animali interessati non è
 scaduto il termine d’attesa per il medicamento veterinario utilizzato. Sono fatte salve
-le disposizioni dell’articolo 10 capoverso 2 dell’ordinanza del 23 novembre 200548
-concernente la macellazione e il controllo delle carni.49
+
+53
+54
+55
+
+14
+
+RS 916.401
+RS 916.404.1
+Nuovo testo giusta il n. II 1 dell’all. 2 dell’O BDTA del 26 ott. 2011, in vigore dal 1° gen.
+2012 (RU 2011 5453).
+
+O sui medicamenti veterinari
+
+812.212.27
+
+le disposizioni dell’articolo 10 capoverso 2 dell’ordinanza del 23 novembre 200556
+concernente la macellazione e il controllo delle carni.57
 2 Il latte raccolto prima della scadenza del termine d’attesa può essere utilizzato
 
 quale foraggio per animali da reddito. Per gli animali abbeverati, ogni utilizzazione
@@ -997,35 +1035,13 @@ b.
 
 i medicamenti veterinari per i quali occorre rispettare un termine d’attesa;
 
-c.50 i medicamenti utilizzati secondo gli articoli 6 e 12, eccettuati quelli di cui
+c.58 i medicamenti utilizzati secondo gli articoli 6 e 12, eccettuati quelli di cui
 all’articolo 13 capoverso 5;
 d.
-45
-46
-47
-48
-49
-50
-
-14
 
 i medicamenti veterinari non soggetti a omologazione (art. 9 cpv. 2 LATer),
 
-RS 916.401
-RS 916.404.1
-Nuovo testo giusta il n. II 1 dell’all. 2 dell’O BDTA del 26 ott. 2011, in vigore dal 1° gen.
-2012 (RU 2011 5453).
-RS 817.190
-Nuovo testo giusta il n. II 1 dell’all. 2 dell’O del 23 nov. 2005 sulle derrate alimentari e
-gli oggetti d’uso, in vigore dal 1° gen. 2006 (RU 2005 5451).
-Nuovo testo giusta il n. II 1 dell’all. 2 dell’O del 23 nov. 2005 sulle derrate alimentari e
-gli oggetti d’uso, in vigore dal 1° gen. 2006 (RU 2005 5451).
-
-O sui medicamenti veterinari
-
 e.
-
-812.212.27
 
 i medicamenti importati secondo l’articolo 7.
 
@@ -1055,6 +1071,25 @@ il nome e l’indirizzo del detentore degli animali.
 2 Le persone autorizzate a dispensare e a prescrivere medicamenti veterinari devono
 
 iscrivere queste indicazioni nella cartella medica dell’animale o del gruppo di animali di un effettivo o memorizzarle su un supporto comparabile accessibile in ogni
+56
+
+57
+58
+
+[RU 2005 5493, 2006 4807 4809, 2007 561 all. 2 n. 2 2711 n. II 1, 2008 5169, 2011 2699
+all. 8 n. II 2 5453 all. 2 n. II 2, 2013 3041 n. I 8, 2014 1691 all. 3 n. II 6, 2015 3629 5201
+all. n. II 3. RU 2017 411 art. 62]. Vedi ora la l’O del 16 dic. 2016 (RS 817.190).
+Nuovo testo giusta il n. II 1 dell’all. 2 dell’O del 23 nov. 2005 sulle derrate alimentari e
+gli oggetti d’uso, in vigore dal 1° gen. 2006 (RU 2005 5451).
+Nuovo testo giusta il n. II 1 dell’all. 2 dell’O del 23 nov. 2005 sulle derrate alimentari e
+gli oggetti d’uso, in vigore dal 1° gen. 2006 (RU 2005 5451).
+
+15
+
+812.212.27
+
+Sostanze terapeutiche
+
 momento. Se dispensano medicamenti sia per animali da reddito sia per animali
 domestici, la documentazione deve indicare in modo sufficientemente chiaro le
 quantità rispettive di medicamenti somministrati.
@@ -1069,16 +1104,12 @@ relativi a ogni restituzione o distruzione di medicamenti. Deve anche allegare l
 corrispondenti istruzioni per l’uso.
 Art. 28
 
-Detentori di animali da reddito e veterinari51
+Detentori di animali da reddito e veterinari59
 
 1 I detentori di animali da reddito provvedono affinché le persone che utilizzano un
 
 medicamento veterinario secondo l’articolo 26 registrino le seguenti indicazioni in
-un giornale dei trattamenti:52
-
-51
-52
-
+un giornale dei trattamenti:60
 a.
 
 la data della prima e dell’ultima utilizzazione;
@@ -1108,17 +1139,7 @@ g.
 
 le date della liberazione delle diverse derrate alimentari ottenute dall’animale da reddito;
 
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
-(RU 2016 961).
-Nuovo testo giusta il n. I dell’O del 24 mar. 2010, in vigore dal 15 apr. 2010
-(RU 2010 1299).
-
-15
-
-812.212.27
 h.
-
-Sostanze terapeutiche
 
 il nome della persona autorizzata a dispensare medicamenti che ha prescritto, dispensato o somministrato il medicamento veterinario.
 
@@ -1144,14 +1165,30 @@ la ditta distributrice o la persona che riprende il medicamento.
 
 3 All’occorrenza, il veterinario deve mettere a disposizione dei detentori di animali
 
-da reddito le indicazioni di cui al capoverso 1 necessarie per le registrazioni.53
+da reddito le indicazioni di cui al capoverso 1 necessarie per le registrazioni.61
+59
+60
+61
+
+16
+
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 961).
+Nuovo testo giusta il n. I dell’O del 24 mar. 2010, in vigore dal 15 apr. 2010
+(RU 2010 1299).
+Introdotto dal n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
+
+O sui medicamenti veterinari
+
 Art. 29
+
+812.212.27
 
 Durata di conservazione
 
 1 I documenti di cui agli articoli 10, 19 e 26–28 come pure l’originale e le copie
 
-della prescrizione di foraggi medicinali e premiscele di medicamenti vanno conservati durante tre anni, ma almeno sino alla conclusione di una procedura in corso.54
+della prescrizione di foraggi medicinali e premiscele di medicamenti vanno conservati durante tre anni, ma almeno sino alla conclusione di una procedura in corso.62
 2 Sono fatti salvi termini di conservazione più lunghi secondo altri testi legislativi.
 
 Capitolo 5: Esecuzione
@@ -1162,7 +1199,7 @@ Competenza e facoltà
 
 1 I veterinari cantonali sono responsabili per i controlli e per l’esecuzione della
 
-legislazione sugli agenti terapeutici in:55
+legislazione sugli agenti terapeutici in:63
 a.
 
 farmacie veterinarie private;
@@ -1172,28 +1209,8 @@ b.
 altre aziende di commercio al dettaglio il cui assortimento di medicamenti è
 costituito prevalentemente da medicamenti veterinari;
 
-c.56 aziende registrate secondo l’articolo 3 capoverso 3 dell’ordinanza del 23 novembre 200557 sulla produzione primaria.
+c.64 aziende registrate secondo l’articolo 3 capoverso 3 dell’ordinanza del 23 novembre 200565 sulla produzione primaria.
 2 Essi possono in particolare:
-
-53
-54
-55
-56
-57
-
-16
-
-Introdotto dal n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
-Nuovo testo giusta il n. I dell’O del 24 mar. 2010, in vigore dal 15 apr. 2010
-(RU 2010 1299).
-Nuovo testo giusta il n. 2 dell’all. 2 dall’O del 26 ott. 2011 sul coordinamento dei controlli, in vigore dal 1° gen. 2012 (RU 2011 5297).
-Nuovo testo giusta il n. 4 dell’all. all’O del 14 nov. 2007 sul coordinamento dei controlli,
-in vigore dal 1° gen. 2008 (RU 2007 6167).
-RS 916.020
-
-O sui medicamenti veterinari
-
-812.212.27
 
 a.
 
@@ -1206,9 +1223,16 @@ consultare e mettere al sicuro tutti i registri e documenti, che devono essere
 allestiti o conservati conformemente alla presente ordinanza, come pure la
 contabilità;
 
-c.58 prescrivere, in casi singoli, visite all’azienda supplementari a quelle previste
+c.66 prescrivere, in casi singoli, visite all’azienda supplementari a quelle previste
 nella convenzione Mvet, se nel quadro di controlli vengono constatati difetti
 che mettono in pericolo la sicurezza alimentare o la salute degli animali;
+
+62
+63
+64
+65
+66
+
 d.
 
 prelevare campioni da animali vivi o macellati, nonché da medicamenti e
@@ -1217,8 +1241,23 @@ foraggi;
 e.
 
 mettere al sicuro, sequestrare, custodire ufficialmente all’indirizzo dell’autorità competente o distruggere medicamenti veterinari nocivi per la salute,
-vietati, non conformi alle prescrizioni della legislazione sugli agenti terapeutici o acquisiti illecitamente;
 
+Nuovo testo giusta il n. I dell’O del 24 mar. 2010, in vigore dal 15 apr. 2010
+(RU 2010 1299).
+Nuovo testo giusta il n. 2 dell’all. 2 dall’O del 26 ott. 2011 sul coordinamento dei controlli, in vigore dal 1° gen. 2012 (RU 2011 5297).
+Nuovo testo giusta il n. 4 dell’all. all’O del 14 nov. 2007 sul coordinamento dei controlli,
+in vigore dal 1° gen. 2008 (RU 2007 6167).
+RS 916.020
+Nuovo testo giusta il n. 2 dell’all. 2 dall’O del 26 ott. 2011 sul coordinamento dei
+controlli, in vigore dal 1° gen. 2012 (RU 2011 5297).
+
+17
+
+812.212.27
+
+Sostanze terapeutiche
+
+vietati, non conformi alle prescrizioni della legislazione sugli agenti terapeutici o acquisiti illecitamente;
 f.
 
 controllare aziende e persone che riforniscono i detentori di animali da reddito di prodotti per il trattamento e la cura di animali.
@@ -1233,11 +1272,11 @@ federale della sanità pubblica (UFSP), del Servizio d’accreditamento svizzero
 e degli organi di controllo, l’USAV fissa in una direttiva tecnica forma e contenuto
 dei controlli. Con questi organismi provvede a far sì che i controlli effettuati in virtù
 della presente ordinanza siano coordinati con i controlli nel settore di competenza di
-tali organismi.59
+tali organismi.67
 5 Esso si adopera per garantire un’esecuzione uniforme della presente ordinanza da
 
-parte dei Cantoni.60
-Art. 3161
+parte dei Cantoni.68
+Art. 3169
 
 Frequenza e delega dei controlli
 
@@ -1248,39 +1287,47 @@ cinque anni. Le aziende di commercio al dettaglio e gli studi per animali domest
 che non dispensano medicamenti per animali da reddito devono essere controllati
 almeno ogni dieci anni.
 2 Controlli supplementari sono svolti in funzione dei rischi.
+3 La frequenza e il coordinamento dei controlli sono disciplinati dall’ordinanza del
+16 dicembre 201670 sul piano di controllo nazionale della catena alimentare e degli
+oggetti d’uso e dall’ordinanza del 23 ottobre 201371 sul coordinamento dei controlli
+delle aziende agricole.72
+4 Le competenti autorità cantonali provvedono affinché i dati relativi ai controlli
 
-58
-59
-60
-61
+vengano registrati o trasferiti nel sistema d’informazione centrale ai sensi
+dell’articolo 54a della legge del 1° luglio 196673 sulle epizoozie.
+5 Per i controlli i Cantoni possono avvalersi di organi di controllo di diritto privato
 
-Nuovo testo giusta il n. 2 dell’all. 2 dall’O del 26 ott. 2011 sul coordinamento dei
-controlli, in vigore dal 1° gen. 2012 (RU 2011 5297).
+accreditati secondo la norma europea ISO/IEC 1702074 «Criteri generali per il
+67
+68
+69
+70
+71
+72
+73
+74
+
+18
+
 Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1455).
 Introdotto dal n. I dell’O dell’8 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1455).
 Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
 (RU 2016 961).
+RS 817.032
+RS 910.15
+Nuovo testo giusta il n. 3 dell’all. 3 all’O del 16 dic. 2016 sul piano di controllo nazionale
+della catena alimentare e degli oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 339).
+RS 916.40
+Il testo di tale norma può essere consultato o ottenuto presso l’Associazione svizzera di
+normalizzazione (SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
 
-17
+O sui medicamenti veterinari
 
 812.212.27
 
-Sostanze terapeutiche
-
-3 La frequenza e il coordinamento dei controlli delle aziende di produzione primaria
-
-sono retti dall’ordinanza del 23 ottobre 201362 sul coordinamento dei controlli delle
-aziende agricole.
-4 Le competenti autorità cantonali provvedono affinché i dati relativi ai controlli
-
-vengano registrati o trasferiti nel sistema d’informazione centrale ai sensi
-dell’articolo 54a della legge del 1° luglio 196663 sulle epizoozie.
-5 Per i controlli i Cantoni possono avvalersi di organi di controllo di diritto privato
-
-accreditati secondo la norma europea ISO/IEC 1702064 «Criteri generali per il
 funzionamento dei vari tipi di organismi che effettuano attività di ispezione» e
-secondo l’ordinanza del 17 giugno 199665 sull’accreditamento e sulla designazione.
+secondo l’ordinanza del 17 giugno 199675 sull’accreditamento e sulla designazione.
 Art. 32
 
 Obbligo di collaborazione
@@ -1307,7 +1354,7 @@ la collaborazione nel prelievo di campioni.
 
 2 La collaborazione durante i controlli non è indennizzata.
 
-Art. 3366
+Art. 3376
 
 Rapporto
 
@@ -1315,7 +1362,7 @@ Rapporto
 
 competenti autorità cantonali inseriscono regolarmente nel sistema d’informazione
 per i dati del servizio veterinario pubblico raccolti nell’ambito dell’esecuzione
-(ASAN) di cui all’ordinanza del 6 giugno 201467 concernente i sistemi
+(ASAN) di cui all’ordinanza del 6 giugno 201477 concernente i sistemi
 dʼinformazione per il servizio veterinario pubblico i seguenti dati:
 a.
 
@@ -1327,29 +1374,7 @@ le denunce penali depositate.
 
 2 LʼUSAV valuta i dati e li pubblica in forma adeguata.
 
-62
-63
-64
-65
-66
-67
-
-18
-
-RS 910.15
-RS 916.40
-Il testo di tale norma può essere consultato o ottenuto presso l’Associazione svizzera di
-normalizzazione (SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
-RS 946.512
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
-(RU 2016 961).
-RS 916.408
-
-O sui medicamenti veterinari
-
-Art. 3468
-
-812.212.27
+Art. 3478
 
 Requisiti posti agli organi di controllo
 
@@ -1358,13 +1383,33 @@ Requisiti posti agli organi di controllo
 sufficiente e di esperienza; devono inoltre perfezionarsi costantemente.
 2 I controllori devono essere indipendenti dalle aziende che controllano. Nei casi di
 
-cui all’articolo 10 della legge federale del 20 dicembre 196869 sulla procedura
+cui all’articolo 10 della legge federale del 20 dicembre 196879 sulla procedura
 amministrativa devono ricusarsi.
+
+75
+76
+77
+78
+79
+
+RS 946.512
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 961).
+RS 916.408
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 961).
+RS 172.021
+
+19
+
+812.212.27
+
+Sostanze terapeutiche
 
 Sezione 2:
 Requisiti in materia di trattamento di dati sul consumo di medicamenti
 veterinari
-Art. 3570
+Art. 3580
 
 Obbligo di comunicazione dei dati
 
@@ -1393,37 +1438,15 @@ Collezione di dati
 1 L’USAV tratta i dati personali di cui agli articoli 16, 33 e 35. Allestisce in partico-
 
 lare una statistica del consumo di medicamenti veterinari allo scopo di sorvegliare la
-situazione relativa alla resistenza agli antibiotici.71
+situazione relativa alla resistenza agli antibiotici.81
 2 Gli organi di controllo competenti secondo la presente ordinanza possono trattare
 
 autonomamente dati personali.
 3 L’USAV e l’Istituto possono scambiarsi e mettere a disposizione dell’UFSP e
 
-dell’UFAG i dati rilevati.72
+dell’UFAG i dati rilevati.82
 4 I dati possono essere pubblicati in forma anonima.
-68
-69
-70
-71
-72
-
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
-(RU 2016 961).
-RS 172.021
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
-(RU 2016 961).
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
-(RU 2016 961).
-Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1455).
-
-19
-
-812.212.27
-
-Sostanze terapeutiche
-
-5 Tutti i trattamenti sottostanno alla legge federale del 19 giugno 199273 sulla protezione dei dati.
+5 Tutti i trattamenti sottostanno alla legge federale del 19 giugno 199283 sulla protezione dei dati.
 
 Capitolo 6: Disposizioni finali
 Art. 37
@@ -1431,7 +1454,27 @@ Art. 37
 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato 3.
-Art. 3874
+
+80
+81
+82
+83
+
+20
+
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 961).
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 961).
+Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° lug. 2013
+(RU 2013 1455).
+RS 235.1
+
+O sui medicamenti veterinari
+
+Art. 3884
+
+812.212.27
 
 Modifica degli allegati 2 e 5
 
@@ -1442,10 +1485,10 @@ Art. 39
 
 Disposizione transitoria
 
-1 …75
+1 …85
 2 Gli organi di controllo devono soddisfare i requisiti di cui all’articolo 34 al più
 tardi entro cinque anni dall’entrata in vigore della presente ordinanza.
-3 …76
+3 …86
 4 Le premiscele di medicamenti, la cui informazione sul medicamento non contiene
 
 indicazioni sull’idoneità della miscela nel processo di lavorazione previsto (art. 19
@@ -1454,7 +1497,7 @@ lett. c), possono essere utilizzate sino al 1° gennaio 2007.
 dispensare medicamenti, devono essere muniti di etichetta e di istruzioni per l’uso
 conformemente agli articoli 4 e 5.
 
-Art. 39a77
+Art. 39a87
 
 Disposizioni transitorie della modifica dell’11 marzo 2016
 
@@ -1466,28 +1509,6 @@ dell’USAV utilizzata in forma cartacea.
 
 e che hanno stipulato convenzioni Mvet secondo il diritto anteriore o ne stipulano
 secondo il nuovo diritto devono assolvere la formazione continua di veterinario
-
-73
-74
-75
-76
-77
-
-20
-
-RS 235.1
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
-(RU 2016 961).
-Abrogato dal n. II 1 dell’all. 2 dell’O del 23 nov. 2005 sulle derrate alimentari e gli
-oggetti d’uso, con effetto al 1° gen. 2006 (RU 2005 5451).
-Abrogato dal n. II 1 dell’all. 2 dell’O del 23 nov. 2005 sulle derrate alimentari e gli
-oggetti d’uso, con effetto al 1° gen. 2006 (RU 2005 5451).
-Introdotto dal n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
-
-O sui medicamenti veterinari
-
-812.212.27
-
 responsabile tecnico di cui all’articolo 20 capoverso 1 entro due anni dall’entrata in
 vigore della presente modifica.
 3 I foraggi medicinali e le premiscele di medicamenti possono essere prescritti da
@@ -1503,6 +1524,33 @@ all’articolo 20 possono essere offerti secondo il diritto anteriore fino al 1�
 
 agli equidi di cui all’articolo 12 capoverso 3 fino al 1° aprile 2018. Vige un termine
 d’attesa di 6 mesi.
+84
+85
+86
+87
+
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016
+(RU 2016 961).
+Abrogato dal n. II 1 dell’all. 2 dell’O del 23 nov. 2005 sulle derrate alimentari e gli
+oggetti d’uso, con effetto al 1° gen. 2006 (RU 2005 5451).
+Abrogato dal n. II 1 dell’all. 2 dell’O del 23 nov. 2005 sulle derrate alimentari e gli
+oggetti d’uso, con effetto al 1° gen. 2006 (RU 2005 5451).
+Introdotto dal n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
+
+21
+
+812.212.27
+
+Sostanze terapeutiche
+
+Art. 39b88
+
+Disposizione transitoria relativa alla modifica del 16 dicembre 2016
+
+Le sostanze attive che figurano negli elenchi a e b dell’allegato 2 secondo il diritto
+anteriore e che secondo il nuovo diritto non possono più essere utilizzate nel rispetto
+dei requisiti del diritto anteriore possono ancora essere somministrate ad animali da
+reddito come medicamenti veterinari fino al 31 dicembre 2020.
 Art. 40
 
 Entrata in vigore
@@ -1516,13 +1564,17 @@ Entrata in vigore
 
 2006.
 
-21
+88
+
+22
+
+Introdotto dal n. 2 dell’all. all’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti
+d’uso, in vigore dal 1° mag. 2017 (RU 2017 283).
+
+O sui medicamenti veterinari
 
 812.212.27
-
-Sostanze terapeutiche
-
-Allegato 178
+Allegato 189
 (art. 10 cpv. 2)
 
 Condizioni per la dispensazione di medicamenti veterinari
@@ -1582,18 +1634,9 @@ Obbligo di conservazione
 
 rio per almeno tre anni.
 
-78
-
-22
+89
 
 Aggiornato dal n. II dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
-
-O sui medicamenti veterinari
-
-812.212.27
-
-2 Il veterinario deve conservare le copie di questi documenti nella documentazione
-di cui all’articolo 27 capoverso 2. Vanno pure iscritte ulteriori visite dell’azienda.
 
 23
 
@@ -1601,144 +1644,91 @@ di cui all’articolo 27 capoverso 2. Vanno pure iscritte ulteriori visite dell�
 
 Sostanze terapeutiche
 
-Allegato 279
-(art. 12–14)
-
-Liste delle sostanze attive della medicina veterinaria che non
-richiedono concentrazioni massime se sono rispettati gli scopi di
-utilizzazione e le modalità di somministrazione indicati
-Spiegazioni concernenti le liste
-Le liste a e b contengono le sostanze attive che, rispettando gli scopi di utilizzazione
-e le modalità di somministrazione indicati, possono essere somministrate agli animali da reddito come medicamenti veterinari e non richiedono la determinazione
-delle concentrazioni massime nella legislazione sulle derrate alimentari.
-Soltanto le sostanze attive che figurano nella lista a possono essere utilizzate per
-fabbricare un medicamento veterinario di cui all’articolo 9 capoverso 2 lettere a–cbis
-LATer destinato agli animali da reddito.
-
-1
-
-Scopo dell’utilizzazione
-
-Aa
-Ag
-Ai
-Am
-An
-Ap
-D
-Ex
-Ho
-K
-Tr
-V
-
-= Antiallergici/antistamminici
-= Analgesici/antipirretici/antiinfiammatori/iperemizzanti
-= Antiinfettivi/disinfettanti/cicatrizzanti
-= Antimicotici
-= Analettici/stimolanti
-= Antiparassitari/antelmintici
-= Medicamenti Diversi
-= Espettoranti/antiasmatici/antitussivi
-= Ormoni/regolatori del ciclo
-= Coccidiostatici
-= Anestetici/sedativi/tranquillanti
-= Vitamine/sostanze minerali
-
-2
-
-Lista a
-
-Principio attivo
-
-Scopo
-Modalità di sommi- Osservazioni
-dell’utilizzazione nistrazione
-
-Acido ascorbico (vitamina C)
-Acido ialuronico
-Acido di mela
-
-V
-Ag
-D
-
-79
+2 Il veterinario deve conservare le copie di questi documenti nella documentazione
+di cui all’articolo 27 capoverso 2. Vanno pure iscritte ulteriori visite dell’azienda.
 
 24
-
-orale, parenterale
-orale, parenterale
-topico
-
-Nuovo testo giusta il n. II dell’O del 24 mar. 2010, in vigore dal 15 apr. 2010
-(RU 2010 1299).
 
 812.212.27
 
 O sui medicamenti veterinari
 
-Principio attivo
+Allegato 290
+(art. 12–14)
+
+Elenco delle sostanze attive della medicina veterinaria
+che non richiedono termini d’attesa se sono rispettati gli scopi di
+utilizzazione e le modalità di somministrazione indicati
+Spiegazioni concernenti l’elenco al numero 2
+L’elenco contiene le sostanze attive che, rispettando gli scopi di utilizzazione e le
+modalità di somministrazione indicati, possono essere somministrate agli animali da
+reddito come medicamenti veterinari e non richiedono che siano fissati termini
+d’attesa.
+Le sostanze attive che figurano nell’elenco possono essere utilizzate per fabbricare
+un medicamento veterinario di cui all’articolo 9 capoverso 2 lettere a–cbis LATer91
+destinato agli animali da reddito.
+
+1
+
+Scopo dell’utilizzazione
+
+Ag
+
+=
+
+Analgesici/antipiretici/antiinfiammatori/iperemizzanti
+
+Ai
+
+=
+
+Antiinfettivi/disinfettanti/cicatrizzanti
+
+D
+
+=
+
+Medicamenti diversi
+
+Ex
+
+=
+
+Espettoranti/antiasmatici/antitussivi
+
+V
+
+=
+
+Vitamine/sali minerali
+
+2
+
+Elenco
+
+Sostanza attiva
 
 Scopo
-Modalità di sommi- Osservazioni
-dell’utilizzazione nistrazione
+Modalità di somministrazio- Osservazioni
+dell’utilizzazione ne
 
-Acido pantotenico
-Acido propionico
-Aghi di abete rosso
-Alcol isopropilico
+Carbone attivo
 Alginato come alginato di sodio
 Allantoina
 Aloe, di Barbados e del Capo, suo
-estratto secco e relativi preparati
-Ammonium-bituminosulfonate (ictammolo)
-Anaerobi del rumine
-Artemisia
-Bacche di ginepro
-Biotina (vitamina H)
-Butafosfano
-Calcio come
-– borogluconato
-– carbonato
-– cloruro
-– gluconato
-– fosfato idrogenato
-– idrossido
-– fosfato
-Canfora
-Caolina (argilla bianca, bolus alba)
-Carbone attivo
-Carruba
-Centaurea minore
-Cianocobalamina (vitamina B12)
-Clorexidina
-Cloridrato di betaina
+estratto secco standardizzato e relativi
+preparati
+Ammonio solfoittiolato
+(ictammolo)
 Cloruro di ammonio
-Cloruro di benzalconio
-Cloruro di benzetonio
-Colecalciferolo (vitamina D)
-Corteccia di China, relativi estratti e
-preparati standardizzati
-Corteccia di tiglio
-Dexpantenolo
-Fenolo liquido (acido carbolico)
-Fiori di arnica
-Fiori di camomilla
-Fiori di Hamamelis
+Angelicae radix aetheroleum
 
-V
 D
 D
 Ai
 D
-Ai
-D
 
-orale, parenterale
 orale
-orale
-topico
 orale
 topico
 orale
@@ -1747,295 +1737,223 @@ Ag/Ai
 
 topico
 
-D
-D
-D
-V
-D
-V
-
-orale
-orale
-orale
-orale, parenterale
-parenterale
-orale, parenterale
-
-Ag
-D
-D
-D
-D
-V
-Ai
-D
 Ex
-Ai
-Ai
-V
-D
-
-topico
-orale, topico
-orale
-orale
-orale
-orale, parenterale
-topico
-orale
-orale
-topico
-topico
-orale, parenterale
-orale
-
-D
-V
-Ai
-Ag
-D
-Ag
 
 orale
-orale, parenterale
-topico
-topico
-orale, topico
-topico
+
+90
+91
+
+Nuovo testo giusta il n. 2 dell’all. all’O del 16 dic. 2016 sulle derrate alimentari e gli
+oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 283).
+RS 812.21
 
 25
 
 812.212.27
 
+Sostanza attiva
+
 Sostanze terapeutiche
 
-Principio attivo
-
 Scopo
-Modalità di sommi- Osservazioni
-dell’utilizzazione nistrazione
+Modalità di somministrazio- Osservazioni
+dell’utilizzazione ne
 
-Fitomenadione (vitamina K1) e
-Menadione (vitamina K3)
-Foglie di melissa
-Foglie di rosmarino
-Fosfato come
-– aminoetil diidrogeno fosfato
-– aminoetil fosfato
-Fruttosio
-Gemma di pioppo
-Glicerina
-Glicina
-Glucosio
-Iodio
-Iodio come
-– iodpovidone
-– ioduro di potassio
-Iodio come
-– nonossinolo
-
-V
-
-parenterale
-
+Anisi aetheroleum
+Anisi stellati fructus, estratti standardizzati e relativi preparati
+Acido di mela
 D
+Fiori di arnica
 Ag
 V
-
-orale
-topico
-parenterale
-
+Acido ascorbico (vitamina C)
+Balsamum peruvianum
+Cloruro di benzalconio
+Ai
+Cloruro di benzetonio
+Ai
+Cloridrato di betaina
 D
-Ag
+Biotina (vitamina H)
+V
 D
-D
+Semi di trigonella
+Boldo folium
+Butafosfano
 D
 V
-Ai
-
-orale, parenterale
-topico
-topico
-orale
-orale, parenterale
-
-Ai
-
-topico
-
-D
-V
-
-orale, parenterale
-orale, parenterale
-
-Lattosio
-Magnesio come
-– cloride
-– idrossido
-– ipofosfato
-– solfato
-Manganese come
-– solfato monoidrato
-Mentolo
-Metilsalicilato
-Metionina come
-– acetilmetionina
-Nicotinamide (vitamina PP)
-Nonivamide
-Olio di alloro
-Olio di cipresso
-Olio di eucaliptus
-Olio di lavanda
-Olio di lino
-Ossido di ferro
-Pepe di Cayenna
-Pepsina
-Piridossina (vitamina B6)
-Potassio come
+Calcio come
+– borogluconato
 – carbonato
-– cloride
+– cloruro
+– gluconato
+– fosfato idrogenato
+– idrossido
+– fosfato
+Calendulae flos
+Caryophylli aetheroleum
+Centellae asiaticae extractum
+Pepe di Cayenna
+Ag
+Corteccia di China, estratti standardizzati D
+e relativi preparati
+Clorexidina
+Ai
+V
+Colecalciferolo (vitamina D)
+Chrysanthemi cinerariifolii flos
+Cimicifugae racemosae rhyzoma
+
+Cinnamomi cassiae aetheroleum
+Cinnamomi cassiae cortex, estratti
+standardizzati e relativi preparati
+Cinnamomi ceylaniciaetheroleum
+Cinnamomi ceylanici cortex, estratti
+standardizzati e relativi preparati
+Citri aetheroleum
+Citronellae aetheroleum
 
 26
 
-intrauterino,
-orale, topico
-
-V
-D
-Ag
-D
-
-orale, topico
 topico
-parenterale
-
-V
-Ag
-Ai
-Ag
-Ag
-Ai
-Ai
-V
-Ag
-D
-V
-V
-
+topico
 orale, parenterale
-topico
-topico
-topico
-topico
 topico
 topico
 topico
 orale
 orale, parenterale
+orale
+parenterale
 orale, parenterale
 
-Per la profilassi
-della mastite nelle
-vacche
+topico
+topico
+topico
+orale
+topico
+orale, parenterale
+topico
+da non impiegare per
+animali il cui latte è
+destinato al consumo
+umano
 
 812.212.27
 
 O sui medicamenti veterinari
 
-Principio attivo
-
-– diidrogeno fosfato
-– gluconato
-Propilenglicolo
-Radice di genziana, relativi estratti e
-preparati standardizzati
-Radice di zenzero
-Retinolo come
-– acetato
-– palmitato
-Riboflavina (vitamina B2)
-Semi di cumino
-Semi di finocchio
-Semi di trigonella
-Simeticone (Dimeticone)
-Sodio come
-– acetato
-– cloride
-– diidrogeno fosfato
-– carbonato d’idrogeno
-– solfato
-Solfato rameico
-Solfossido di dimetile
-Sorbitolo
-Tannino
-Tiamina (vitamina B1)
-Timolo
-Tocoferolo (vitamina E) come
-– alfa-tocoferolo
-– tocoferol acetato
-Toldimfos
+Sostanza attiva
 
 Scopo
-Modalità di sommi- Osservazioni
-dell’utilizzazione nistrazione
+Modalità di somministrazio- Osservazioni
+dell’utilizzazione ne
 
-D
-D
-
-orale
-orale
-
-D
+Condurango cortex, estratti standardizzati e relativi preparati
+Coriandri aetheroleum
+Cianocobalamina (vitamina B12)
 V
-
-orale
-
+Dexpantenolo
 V
+Dimetilsolfossido
 D
-D
-D
-D
+Ossido di ferro
 V
-
-orale, parenterale
-orale
-orale
-orale
-orale
-orale, parenterale
-
+Radice di genziana, relativi estratti e
+D
+preparati standardizzati
+Olio di eucalipto
+Ag
+Semi di finocchio
+D
+Aghi di abete rosso
+D
+Frangulae cortex, estratti standardizzati e
+relativi preparati
+Fruttosio
+D
+Ginseng, estratti standardizzati e relativi
+preparati
+Glucosio
+D
+Glicerina
+D
+Glicina
+D
+Fiori di Hamamelis
+Ag
+Acido ialuronico
+Ag
+Hyperici oleum
+Radice di zenzero
+D
+Iodio
 V
-D
-D
-D
-V
+Iodio come
 Ai
+– iodpovidone
+– ioduro di potassio
+Ai
+Iodio come
+– nonossinolo
+Alcol isopropilico
+Carruba
+Potassio
+– carbonato
+– cloruro
+– diidrogeno fosfato
+– gluconato
+Fiori di camomilla
+Canfora
+Estratto di cardamomo
+Caolina (argilla bianca, bolus alba)
+Semi di cumino
+
+orale, parenterale
+orale, parenterale
+topico
+orale
+topico
+orale
+orale
+
+orale, parenterale
+
+orale, parenterale
+topico
+orale
+topico
+orale, parenterale
+topico
+orale
+intrauterino, orale e
+topico
+topico
+
+Ai
+D
 V
 
 topico
-orale, parenterale
-orale, topico
-orale, parenterale
-topico
-Anche per il trattamento della varroasi nelle arnie
+orale
 orale, parenterale
 
 D
+Ag
 
-parenterale
+orale, topico
+topico
 
-Lista a / Medicamenti omeopatici
-Tutti i rimedi omeopatici unitari esistenti in un potenziamento D6 o più sono componenti della lista a.
-Nella lista figurano singolarmente i rimedi unitari che possono essere impiegati
-senza termini di attesa anche in un potenziamento inferiore a D6 nelle indicazioni
-riportate. Se non viene indicato alcun potenziamento minimo, il rimedio unitario
-omeopatico può essere impiegato in tutti i potenziamenti, incluse le tinture madri.
-Il procedimento di fabbricazione si basa:
-–
+D
+D
 
-sulla Homöopathische Arzneibuch (HAB) tedesca,
+orale, topico
+orale
+
+Per la profilassi della
+mastite nelle
+vacche
 
 27
 
@@ -2043,17 +1961,256 @@ sulla Homöopathische Arzneibuch (HAB) tedesca,
 
 Sostanze terapeutiche
 
+Sostanza attiva
+
+Scopo
+Modalità di somministrazio- Osservazioni
+dell’utilizzazione ne
+
+Solfato di rame
+Lattosio
+Olio di lavanda
+Olio di lino
+Lespedeza capitata
+Corteccia di tiglio
+Olio di alloro
+Magnesio come
+– cloruro
+– idrossido
+– ipofosfato
+– solfato
+Majoranae herba
+Manganese come
+– solfato monoidrato
+Medicago sativa extractum
+Menthae arvensis aetheroleum
+Menthae piperitae aetheroleum
+Mentolo
+Metionina come
+– acetilmetionina
+Metilsalicilato
+Millefolii herba
+Myristicae aetheroleum
+
+V
+D
+Ai
+Ai
+
+orale, parenterale
+topico
+topico
+
+D
+Ai
+V
+
+orale
+topico
+orale, parenterale
+
+Sodio come
+– acetato
+– cloruro
+– diidrogeno fosfato
+– carbonato d’idrogeno
+– solfato
+Nicotinamide (vitamina PP)
+Nonivamide
+Anaerobi del rumine
+Acido pantotenico
+Pepsina
+Fenolo liquido (acido carbolico)
+Fosfato come
+– aminoetil diidrogeno fosfato
+– aminoetil fosfato
+Fitomenadione (vitamina K1) e Menadione (vitamina K3)
+Gemma di pioppo
+Acido propionico
+Propilenglicolo
+
+28
+
+V
+topico
+
+D
+D
+
+orale, topico
+parenterale
+
+Ag
+
+topico
+
+V
+
+utilizzo solo per animali
+neonati
+orale, parenterale
+
+V
+Ag
+D
+V
+D
+Ai
+V
+
+orale, parenterale
+topico
+orale
+orale, parenterale
+orale
+topico
+parenterale
+
+V
+
+parenterale
+
+Ag
+D
+D
+
+topico
+orale
+orale
+
+812.212.27
+
+O sui medicamenti veterinari
+
+Sostanza attiva
+
+Scopo
+Modalità di somministrazio- Osservazioni
+dell’utilizzazione ne
+
+Piridossina (vitamina B6)
+Quercus cortex
+Quillaja saponaria
+Retinolo come
+– acetato
+– palmitato
+Rhei radix, estratti standardizzati e
+relativi preparati
+Riboflavina (vitamina B2)
+Ricini oleum
+
+V
+
+Foglie di rosmarino
+Ruscus aculeatus
+Salviae folium
+Sambuci flos
+Simeticone (dimeticone)
+Sorbitolo
+Symphyti radix
+Tannino
+Centaurea minore
+Terebinthinae laricina
+Terebinthinae aetheroleum rectificatum
+Tiamina (vitamina B1)
+Timolo
+
+Ag
+
+Tocoferolo (vitamina E) come
+– alfa-tocoferolo
+– tocoferolo acetato
+Toldimfos
+Urticae herba
+Bacche di ginepro
+Artemisia
+Foglie di melissa
+Olio di cipresso
+
+3
+
+orale, parenterale
+
+V
+
+V
+
+D
+D
+
+orale, parenterale
+utilizzo come sostanza
+ausiliaria
+topico
+topico
+
+V
+
+orale
+orale, parenterale
+topico sulla pelle intatta
+orale, topico
+orale
+topico
+topico
+orale, parenterale
+topico
+Anche per il
+trattamento
+della varroasi
+nelle arnie
+orale, parenterale
+
+D
+
+parenterale
+
+D
+D
+D
+Ag
+
+orale
+orale
+orale
+topico
+
+D
+D
+
+V
+Ai
+
+Medicamenti omeopatici
+
+Tutti i rimedi omeopatici unitari esistenti in un potenziamento D6 o più sono componenti dell’elenco al numero 2.
+
+29
+
+812.212.27
+
+Sostanze terapeutiche
+
+Nell’elenco qui di seguito figurano singolarmente i rimedi unitari che possono essere
+impiegati senza termini di attesa anche in un potenziamento inferiore a D6 nelle
+indicazioni riportate.
+Se qui di seguito non viene indicato alcun potenziamento minimo, il rimedio unitario
+omeopatico può essere impiegato in tutti i potenziamenti, incluse le tinture madri.
+Il procedimento di fabbricazione si basa:
 –
 
-sulla Pharmacopée Française (Ph.F.; sotto «préparations homéopathiques»)
+sulla Homöopathische Arzneibuch (HAB) tedesca;
+
+–
+
+sulla Pharmacopée Française (Ph.F.; sotto «préparations homéopathiques»);
 oppure
 
 –
 
 sulla British Homeopathic Pharmacopoeia (B.Hom.P.).
 
-Rimedi unitari
-omeopatici
+Rimedi unitari omeopatici
 
 Parti di piante
 impiegate
@@ -2062,9 +2219,9 @@ Potenziamento
 
 Parte aerea o D2 o più
 intera pianta
+Aesculus hippocastanum
 Semi
 D1 o più
-Aesculus hippocastanum
 Agnus castus (Vitex agnus castus)
 Frutti
 Ailanthus altissima = Ailanthus glandu- Rami e corteclosa
@@ -2072,8 +2229,9 @@ cia
 Allium cepa
 Bulbo
 Apocynum cannabinum
-Parte sottera- D2 o più
-nea, soprattutto
+Parte sotterra- D2 o più
+nea,
+soprattutto
 radici
 Aqua levici
 D1 o più
@@ -2082,8 +2240,8 @@ Fiori, intera
 pianta o radici
 Artemisia abrotanum
 Rami e foglie
-Intera pianta D2 o più
 Atropa belladonna
+Intera pianta D2 o più
 Bellis perennis
 Intera pianta
 Calendula officinalis
@@ -2094,44 +2252,31 @@ D2 o più
 Cardiospermum halicacabum
 Parte aerea
 Semi
-Carduus marianus (= Silybum marianum)
+Carduus marianus
+(= Silybum marianum)
 Convallaria majalis
 Parte aerea
 D3 o più
 Foglie, frutti e
-Crataegus oxyacantha e
+Crataegus oxyacantha und
 fiori
 C. monogyna
-Echinacea purpurea, E. angustifolia e E. Parte aerea e/o D1 o più
-pallida
+Echinacea purpurea, E. angustifolia ed Parte aerea e/o D1 o più
+E. pallida
 radici
-Eucalyptus globulus
 Foglie
+Eucalyptus globulus
+Euphrasia officinalis = Euphrasia rostko- Intera pianta
+viana
+Ginkgo biloba
+Foglie
+D3 o più
 
 Osservazioni
 
 Adonis vernalis
 
-Euphrasia officinalis = Euphrasia
-Intera pianta
-rostkoviana
-Ginkgo biloba
-Foglie
-D3 o più
-Panax ginseng (= Panax pseudoginseng) Radici
-Hamamelis virginiana
-Corteccia e/o D1 o più
-foglie
-Haronga madagascariensis (= Harunga o Foglie e cor- D3 o più
-teccia
-Harungana madagascariensis)
-Harpagophytum procumbens
-Bulbi della
-radice secondaria
-Hypericum perforatum
-Parte aerea
-
-28
+30
 
 orale
 
@@ -2139,33 +2284,40 @@ orale
 
 O sui medicamenti veterinari
 
-Rimedi unitari
-omeopatici
+Rimedi unitari omeopatici
 
 Parti di piante
 impiegate
 
 Potenziamento
 
+Panax ginseng (= Panax pseudoginseng) Radici
+D1 o più
+Hamamelis virginiana
+Corteccia e/
+o foglie
+Haronga madagascariensis (= Harunga Foglie e cor- D3 o più
+o Harungana madagascariensis)
+teccia
+Harpagophytum procumbens
+Bulbi della
+radice secondaria
+Parte aerea
+Hypericum perforatum
 Lachnanthes tinctoria
-Lobaria pulmonaria (= Sticta pulmonaria)
+Intera pianta D3 o più
+Lobaria pulmonaria (= Sticta pulmona- Intero lichene
+ria)
 Okoubaka aubrevillei
+Corteccia
 Phytolacca americana (= P. decandra)
-Prunus laurocerasus L. (= Laurocerasus
+Radici
+D3 o più
+Prunus laurocerasus L. (= Laurocerasus Foglie
+D3 o più
 officinalis)
 Ruta graveolens
-
-Intera pianta D3 o più
-Intero lichene
-Corteccia
-Radici
-Foglie
-
-D3 o più
-D3 o più
-
 Parte aerea
-
 D3 o più
 
 Fusto e fiori D2 o più
@@ -2186,17 +2338,14 @@ D2 o più
 Urginea maritima (= Scilla, Urginea
 maritima var. Rubra)
 Urtica dioica
-Parte aerea
-oppure intera
-pianta
+Parte aerea o
+intera pianta
 Virola sebifera (= Myristica sebifera)
 Succo ottenuto D2 o più
 dalla corteccia
 Viscum album
 Rami con
 foglie e bacche
-
-3
 
 Osservazioni
 
@@ -2205,674 +2354,39 @@ negli animali che
 servono per la
 produzione di latte
 
-oral
-
-Lista b
-
-Sostanza attiva
-
-Scopo
-dell’utilizzazione
-
-Modalità di
-somministrazione
-
-Acetilcisteina
-Acido acetilsalicico
-
-Ex
-Ag
-
 orale
-orale
-
-Acido formico
-
-Ap
-
-Acido salicilico e sodio
-salicilato
-Acido salicilico e sodio
-salicilato
-
-Ag
-
-topico
-
-Ag
-
-orale
-
-Osservazioni
-
-Non indicato per vacche in
-lattazione e galline ovaiole
-Per il trattamento della
-varroasi nelle arnie
-
-Non indicato per vacche in
-lattazione e galline ovaiole
-
-29
-
-812.212.27
-
-Sostanze terapeutiche
-
-Sostanza attiva
-
-Scopo
-dell’utilizzazione
-
-Modalità di
-somministrazione
-
-Osservazioni
-
-Acido tiludronico
-
-D
-
-intravenoso
-
-Per equini (da non impiegare
-negli animali il cui latte viene
-immesso in commercio).
-
-Acido undecilenico
-Adrenalina
-
-Am
-Ho
-
-topico
-parenterale
-
-Atropina
-
-D
-
-Bismuto come
-– subcarbonato
-– subnitrato
-– alluminato
-Bromexina cloridrato
-
-D
-
-Bronopolo
-
-Ai
-
-Brotizolam
-
-D
-
-Buserelina
-Butorfanolo
-
-Ho
-Ag
-
-Butossidi di piperonile
-Carbetocina
-
-Ap
-Ho
-
-Catrame di betulla
-Catrame di conifera
-
-Ai
-Ai
-
-Cefacetrile
-
-Ai
-
-30
-
-Ex
-
-Combinato con anestesia locale
-e come terapia in casi
-d’urgenza nell’anestesia
-orale, parenterale Somministrazione orale
-combinata con rimedi antitussivi e parenterale come parasimpatolitico
-intramammario, Per applicazione intramammaorale e topico
-ria; termine d’attesa conformemente all’omologazione di
-Swissmedic
-orale, parenterale Termine d’attesa conformemente all’omologazione di
-Swissmedic; da non impiegare
-nelle vacche il cui latte viene
-immesso in commercio.
-Disinfettante per pesci; termine d’attesa conformemente
-all’omologazione di
-Swissmedic
-parenterale
-Come stimolante dell’appetito
-a scopi terapeutici nei bovini
-parenterale
-parenterale
-Termine d’attesa conformemente all’omologazione di
-Swissmedic
-topico
-parenterale
-Come tonico uterino post
-partum per bovini e suini
-topico
-topico
-Malattie dello zoccolo nei
-ruminanti e suini
-intramammario Iniettore mammario per
-vacche:
-– tessuto commestibile:
-termine d’attesa conformemente all’omologazione
-di Swissmedic
-– latte: valore limite secondo
-l’OsOE (RS 817.021.23).
-
-812.212.27
-
-O sui medicamenti veterinari
-
-Sostanza attiva
-
-Scopo
-dell’utilizzazione
-
-Modalità di
-somministrazione
-
-Osservazioni
-
-Cefoperazone
-
-Ai
-
-Chetanserina
-
-D
-
-Cloramina
-Clorfenamina
-Cobalto come
-– carbonato
-– cloride
-Colofonio
-Condroitinsolfato
-
-Ai
-Aa
-V
-
-intramammario Iniettore mammario per
-vacche:
-– tessuto commestibile:
-termine d’attesa conformemente all’omologazione
-di Swissmedic
-– latte: valore limite secondo
-l’OsOE (RS 817.021.23).
-topico
-Per la cura delle ferite negli
-equini
-Disinfettante per mammelle
-topico
-orale
-orale
-
-D
-D
-
-Dembrexina cloridrato
-
-Ex
-
-topico
-intraarticolare,
-parenterale
-orale
-
-Detomidina
-
-Tr
-
-parenterale
-
-Doxapram
-
-An
-
-sublinguale,
-parenterale
-
-Enilconazolo
-Ergometrina (maleato)
-
-Ai
-D
-
-topico
-parenterale
-
-Estratto di piretro
-Fenpipramide cloridrato
-Flumetrina
-Formaldeide
-Ferro come
-– sali
-– oxiddextran (Gleptoferron)
-– composti
-Furosemide
-
-Ap
-D
-Ap
-D
-V
-
-topico
-intravenoso
-Per equini
-topico
-Per api mellifere
-topico
-orale, parenterale
-
-D
-
-parenterale
-
-Gonadorelina e D-Phe6 Gonado- Ho
-relina
-Ho
-Gonadotropina
-Guaiacolo
-Ai
-
-parenterale
-
-Malattie articolari degli equini
-Secretolitico per equini;
-termine d’attesa conformemente all’omologazione di
-Swissmedic
-Sedativo e preanestestico per
-equini e bovini; termine
-d’attesa conformemente
-all’omologazione di
-Swissmedic
-Termine d’attesa conformemente all’omologazione di
-Swissmedic
-Come tonico uterino post
-partum
-
-Tempo d’attesa conformemente all’omologazione di Swissmedic
-
-parenterale
-topico
 
 31
 
 812.212.27
 
-Sostanza attiva
-
 Sostanze terapeutiche
 
-Scopo
-dell’utilizzazione
-
-Modalità di
-somministrazione
-
-Osservazioni
-
-Idrocortisone
-Ag
-Idrossietilamilopectina (HAES) D
-Isoflurane
-Tr
-
-topico
-parenterale
-inalativo
-
-Isossuprina
-Ketoprofene
-
-D
-Ag
-
-parenterale
-orale
-
-Lecirelina
-Levometadone
-
-Ho
-Ag
-
-parenterale
-intravenoso
-
-Lidocaina cloridrato
-
-Tr
-
-parenterale
-
-Manganese come
-– solfato
-Medrossiprogesterone acetato
-
-V
-
-orale
-
-Ho
-
-intravaginale
-
-Menbutone
-Natamicina
-
-D
-Am
-
-parenterale
-topico
-
-Neostigmina come
-– bromido
-– metilsolfato
-Olio di fegato di merluzzo
-Olio di trementina, medico
-Ossitocina
-Paracetamolo
-
-D
-
-parenterale
-
-D
-Ag
-Ho
-Ag
-
-orale, topico
-topico
-parenterale
-orale
-
-Pentobarbital
-
-Tr
-
-parenterale
-
-Termine d’attesa conformemente all’omologazione di
-Swissmedic
-Anestetico; termine d’attesa
-conformemente
-all’omologazione di
-Swissmedic
-
-Policresulene
-
-Ai
-
-Polimixina B solfato
-Praziquantel
-
-Ai
-Ap
-
-intrauterino,
-topico
-intraoculare
-orale
-
-Per applicazione all’occhio
-
-32
-
-Come espansore del plasma
-Anestetico; termine di attesa
-conformemente all’omologazione di Swissmedic
-Rilassante uterino
-Termine di attesa conformemente all’omologazione di
-Swissmedic
-Per bovini, equini, conigli
-Analgesico e anestetico per
-equini; termine d’attesa
-conformemente
-all’omologazione di
-Swissmedic
-Anestetico locale; termine
-d’attesa conformemente
-all’omologazione di
-Swissmedic
-
-Solo per l’impiego terapeutico
-e zootecnico; termine d’attesa
-conformemente
-all’omologazione di
-Swissmedic
-Antimicotico per bovini ed
-equini
-
-812.212.27
-
-O sui medicamenti veterinari
-
-Sostanza attiva
-
-Scopo
-dell’utilizzazione
-
-Modalità di
-somministrazione
-
-Osservazioni
-
-Pretcamide (cropropamide e
-crotetamide)
-Procaina cloridrato
-
-An
-
-orale
-
-D
-
-parenterale
-
-Progesterone
-
-Ho
-
-parenterale,
-intravaginale
-
-Come stimolante respiratorio
-in ostetricia
-Solo combinato con
-antibiotici alla penicillina
-Solo per l’impiego terapeutico
-e zootecnico; termine d’attesa
-conformemente
-all’omologazione di
-Swissmedic
-Luteolisi; termine d’attesa
-conformemente
-all’omologazione di
-Swissmedic
-Antelmintico per equini;
-termine d’attesa conformemente all’omologazione di
-Swissmedic
-
-Prostaglandina F2 alfa e analo- Ho
-ghe: Cloprostenolo, Dinoprost,
-Dinoprostone, Etiproston,
-Luprostiol, Tiaprost
-Ap
-Pyrantel come
-– embonato
-– idrogenotartrato
-
-parenterale
-
-Rame come
-– solfato
-Retinolo (vitamina A)
-
-Ai
-
-orale, topico
-
-V
-
-Romifidina
-
-Tr
-
-Salicilato di alluminio
-
-Ag
-
-Selenio come
-– sodio seleniuro
-Tetracainidrocloride
-
-V
-
-orale, parenterale, topico
-parenterale
-Sedativo e preanestetico per
-equini; termine d’attesa
-conformemente
-all’omologazione di
-Swissmedic
-orale, topico
-Esclusa la somministrazione
-orale per vacche in lattazione
-orale, parenterale
-
-D
-
-topico
-
-Tiamilale
-
-Tr
-
-parenterale
-
-Trementina di larice
-Triclormetiazide
-
-Ag
-D
-
-topico
-orale
-
-Tripelenamina
-
-Aa
-
-parenterale
-
-Xilazina
-
-Tr
-
-parenterale
-
-orale
-
-Anestetico locale; termine
-d’attesa conformemente
-all’omologazione di Swissmedic
-Termine d’attesa conformemente all’omologazione di
-Swissmedic
-Termine d’attesa conformemente all’omologazione di
-Swissmedic
-Termine d’attesa conformemente all’omologazione di
-Swissmedic
-Sedativo e preanestetico per
-equini e bovini; termine
-d’attesa conformemente
-all’omologazione di
-Swissmedic
-
-33
-
-812.212.27
-
-Sostanze terapeutiche
-
-Sostanza attiva
-
-Scopo
-dell’utilizzazione
-
-Modalità di
-somministrazione
-
-Zinco come
-– ossido
-– solfato
-Zinco-bacitracina
-
-D
-
-orale, topico
-
-Ai
-
-topico
-
-34
-
-Osservazioni
-
-Per l’uso intramammario
-osservare le concentrazioni
-massime indicate nell’OSoE
-(RS 817.021.23).
-
-O sui medicamenti veterinari
-
-812.212.27
 Allegato 3
 (art. 37)
 
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
-...80
+...92
 
-80
+92
+
+32
 
 Le mod. possono essere consultate alla RU 2004 4057.
 
-35
+O sui medicamenti veterinari
 
 812.212.27
-
-Sostanze terapeutiche
-
-Allegato 481
-(art. 10c)
+Allegato 493
+(art. 10c lett. a)
 
 Sostanze e preparati che non possono essere somministrati ad
 animali da reddito
 Le sostanze e i preparati seguenti non possono essere somministrati ad animali da
 reddito:
 
-81
-
-36
+93
 
 a.
 
@@ -2886,21 +2400,20 @@ eccezioni nell’omologazione di medicamenti ad uso veterinario;
 
 c.
 
-sostanze che rendono la carne tenera («tenderizer»);
-
-d.
-
-aristolochia spp. e i suoi preparati, cloranfenicolo, cloroformio, cloropromazina, colchicina, dapsone, dimetridazolo, metronidazolo, nitrofurani (incluso
-il furazolidone), ronidazolo.
+sostanze che rendono la carne tenera («tenderizer»).
 
 Introdotto dal n. II 1 dell’all. 2 dell’O del 23 nov. 2005 sulle derrate alimentari e gli
-oggetti d’uso (RU 2005 5451). Aggiornato dal n. II dell’O dell’11 mar. 2016, in vigore
-dal 1° apr. 2016 (RU 2016 961).
+oggetti d’uso (RU 2005 5451). Aggiornato dal n. II dell’O dell’11 mar. 2016 (RU 2016
+961) e dal n. 2 dell’all. all’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso,
+in vigore dal 1° mag. 2017 (RU 2017 283).
 
-O sui medicamenti veterinari
+33
 
 812.212.27
-Allegato 582
+
+Sostanze terapeutiche
+
+Allegato 594
 (art. 11 cpv. 2 lett. b)
 
 Sostanze attive antimicrobiche che non possono essere dispensate
@@ -2908,7 +2421,9 @@ per la scorta
 I medicamenti contenenti le seguenti sostanze attive antimicrobiche non possono
 essere dispensati per la scorta:
 
-82
+94
+
+34
 
 a.
 
@@ -2923,11 +2438,3 @@ c.
 fluorochinoloni.
 
 Introdotto dal n. II dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
-
-37
-
-812.212.27
-
-38
-
-Sostanze terapeutiche
