@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "952.200"
 title: "Verordnung über den Strassenverkehr"
 lang: "de"
-version: "2017-02-26"
-source: "https://www.lexfind.ch/tolv/16535/de"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/16536/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3829"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Strassenverkehr: Verordnung
 
 Verordnung über den Strassenverkehr
 (Strassenverkehrsverordnung, StVO)
-Vom 17. Mai 2011 (Stand 26. Februar 2017)
+Vom 17. Mai 2011 (Stand 1. Mai 2017)
 Der Regierungsrat des Kantons Basel-Stadt,
 in Vollziehung des Strassenverkehrsgesetzes (SVG) vom 19. Dezember 1958 1) und gestützt auf § 2 des Kantonalen Übertretungsstrafgesetzes vom 15. Juni 1978 2) sowie das Gesetz über die Verwaltungsgebühren vom 9. März 1972 3),
 beschliesst:
@@ -56,7 +56,7 @@ SR 741.01.
 SG 253.100.
 SG 153.800.
 4)
-Fassung vom 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+Fassung vom 25. Oktober 2016, in Kraft seit 30. Oktober 2016 (KB
 29.10.2016)
 1)
 2)
@@ -181,9 +181,9 @@ vom 22. April 1976.
 
 6)
 
-Eingefügt am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+Eingefügt am 25. Oktober 2016, in Kraft seit 30. Oktober 2016 (KB
 29.10.2016)
-Eingefügt am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+Eingefügt am 25. Oktober 2016, in Kraft seit 30. Oktober 2016 (KB
 29.10.2016)
 
 3
@@ -279,24 +279,24 @@ Vernichtung von weggeschafften Fahrrädern, Motorfahrrädern und
 Motorrädern bis 125 ccm obliegt der Abteilung Verkehr der Kantonspolizei Basel-Stadt.
 1
 
-Fassung vom 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+Fassung vom 25. Oktober 2016, in Kraft seit 30. Oktober 2016 (KB
 29.10.2016)
-Fassung vom 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+Fassung vom 25. Oktober 2016, in Kraft seit 30. Oktober 2016 (KB
 29.10.2016)
 9)
-Fassung vom 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+Fassung vom 25. Oktober 2016, in Kraft seit 30. Oktober 2016 (KB
 29.10.2016)
 10)
-Eingefügt am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+Eingefügt am 25. Oktober 2016, in Kraft seit 30. Oktober 2016 (KB
 29.10.2016)
 11)
-Fassung vom 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+Fassung vom 25. Oktober 2016, in Kraft seit 30. Oktober 2016 (KB
 29.10.2016)
 12)
-Eingefügt am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+Eingefügt am 25. Oktober 2016, in Kraft seit 30. Oktober 2016 (KB
 29.10.2016)
 13)
-Eingefügt am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+Eingefügt am 25. Oktober 2016, in Kraft seit 30. Oktober 2016 (KB
 29.10.2016)
 7)
 
@@ -362,10 +362,10 @@ Die Bewilligung kann aus verkehrspolizeilichen Gründen oder aus
 Gründen der öffentlichen Ordnung und Sicherheit verweigert werden.
 1
 
-Fassung vom 14. Februar 2017, wirksam seit 26. Februar 2017 (KB 25.02.2017)
-Fassung vom 14. Februar 2017, wirksam seit 26. Februar 2017 (KB 25.02.2017)
+Fassung vom 14. Februar 2017, in Kraft seit 26. Februar 2017 (KB 25.02.2017)
+Fassung vom 14. Februar 2017, in Kraft seit 26. Februar 2017 (KB 25.02.2017)
 16)
-Fassung vom 14. Februar 2017, wirksam seit 26. Februar 2017 (KB 25.02.2017)
+Fassung vom 14. Februar 2017, in Kraft seit 26. Februar 2017 (KB 25.02.2017)
 14)
 15)
 
@@ -422,23 +422,23 @@ Kennzeichen
 
 Versicherung
 
-Fassung vom 14. Februar 2017, wirksam seit 26. Februar 2017 (KB 25.02.2017)
-Aufgehoben am 14. Februar 2017, wirksam seit 26. Februar 2017 (KB
+Fassung vom 14. Februar 2017, in Kraft seit 26. Februar 2017 (KB 25.02.2017)
+Aufgehoben am 14. Februar 2017, in Kraft seit 26. Februar 2017 (KB
 25.02.2017)
 19)
-Aufgehoben am 14. Februar 2017, wirksam seit 26. Februar 2017 (KB
+Aufgehoben am 14. Februar 2017, in Kraft seit 26. Februar 2017 (KB
 25.02.2017)
 20)
-Aufgehoben am 14. Februar 2017, wirksam seit 26. Februar 2017 (KB
+Aufgehoben am 14. Februar 2017, in Kraft seit 26. Februar 2017 (KB
 25.02.2017)
 21)
-Aufgehoben am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+Aufgehoben am 25. Oktober 2016, in Kraft seit 30. Oktober 2016 (KB
 29.10.2016)
 22)
-Aufgehoben am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+Aufgehoben am 25. Oktober 2016, in Kraft seit 30. Oktober 2016 (KB
 29.10.2016)
 23)
-Aufgehoben am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+Aufgehoben am 25. Oktober 2016, in Kraft seit 30. Oktober 2016 (KB
 29.10.2016)
 17)
 18)
@@ -537,23 +537,22 @@ CHF 30
 
 8
 
-Eingefügt am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+Eingefügt am 25. Oktober 2016, in Kraft seit 30. Oktober 2016 (KB
 29.10.2016)
 
 952.200
 
 Strassenverkehr: Verordnung
 
-4.
+4. 25)
 
-Erteilung der Bewilligung für Taxihalter und -halterinnen
-oder der Kollektivfahrzeugausweise (Händlerschilder)
+Erteilung der Kollektivfahrzeugausweise (Händlerschilder)
 CHF 50
 6
-F. Motorfahrräder 25)
+F. Motorfahrräder 26)
 1.
 Abgabe der Jahresvignette (ohne Versicherungsprämie):
-a) 26)
+a) 27)
 …
 b)
 Motorfahrräder
@@ -575,7 +574,7 @@ Dauerbewilligung gemäss Art. 78 Abs. 2
 VRV CHF
 
 1. a) Grundgebühr
-50 27)
+50 28)
 für Ausnahmefahrzeuge und Ausnahmetransporte (Art. 78
 und 79 VRV)
 
@@ -617,15 +616,16 @@ ac) vorderer Überhang über 3,00 m
 Übermasse:
 a) Länge:
 
-Fassung vom 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
-29.10.2016)
-Aufgehoben am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+Fassung vom 25. April 2017, in Kraft seit 1. Mai 2017 (KB 29.04.2017)
+Fassung vom 25. Oktober 2016, in Kraft seit 30. Oktober 2016 (KB
 29.10.2016)
 27)
-Fassung vom 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+Aufgehoben am 25. Oktober 2016, in Kraft seit 30. Oktober 2016 (KB
+29.10.2016)
+28)
+Fassung vom 25. Oktober 2016, in Kraft seit 30. Oktober 2016 (KB
 29.10.2016)
 25)
-
 26)
 
 9
@@ -660,7 +660,7 @@ bc) über 4,00 m
 
 100
 
-... 28)
+... 29)
 
 ca) bis 4,20 m
 
@@ -712,7 +712,7 @@ je 50% Zuschlag zur
 in lit. a genannten
 Gewichtsgebühr.
 
-28)
+29)
 
 Aufgehoben am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
 29.10.2016)
@@ -729,7 +729,7 @@ CHF
 Dauerbewilligung gemäss Art. 78 Abs. 2
 VRV CHF
 
-c) Dauerbewilligun- ... 29)
+c) Dauerbewilligun- ... 30)
 gen für Ausnahmefahrzeuge, Arbeitsmotorwagen, Arbeitsanhänger und
 Arbeitsmaschinentransporte auf
 Sachentransportanhängern
@@ -737,14 +737,14 @@ Sachentransportanhängern
 10facher Betrag der
 Einzelbewilligung
 
-4. Streckendauerbe... 30)
+4. Streckendauerbe... 31)
 willigungen für Transporte gemäss Art. 78
 Abs. 2 VRV (bis maximal 6 Monate)
 
 10facher Betrag der
 Einzelbewilligung
 
-5. ... 31)
+5. ... 32)
 
 ...
 
@@ -771,16 +771,16 @@ den bundesrechtlichen Vorschriften
 die höchste Gebühr
 zu entrichten.
 
-Fassung vom 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+Fassung vom 25. Oktober 2016, in Kraft seit 30. Oktober 2016 (KB
 29.10.2016)
-Fassung vom 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+Fassung vom 25. Oktober 2016, in Kraft seit 30. Oktober 2016 (KB
 29.10.2016)
-31)
+32)
 Aufgehoben am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
 29.10.2016)
-29)
-
 30)
+
+31)
 
 11
 
@@ -840,7 +840,7 @@ Transportfehlfahrten
 sowie
 b) bei anderen verrechenbaren Dienstleistungen richtet sich
 nach den Bestimmungen der Verordnung betreffend die
-Kantonspolizei Basel-Stadt. 32)
+Kantonspolizei Basel-Stadt. 33)
 8. Sonntags- und
 Nachtfahrten:
 a) Tagesbewilligung
@@ -861,26 +861,26 @@ c) Jahresbewilligung
 
 1'000
 
-9. Andere Ausnahmeund Sonderbewilligungen: 33)
+9. Andere Ausnahmeund Sonderbewilligungen: 34)
 a) für Gehbehinderte, gebührenfrei
-Behindertentransporte 34)
-b) ... 35)
+Behindertentransporte 35)
+b) ... 36)
 
-... 36)
+... 37)
 
-Totalrevidiert am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+Fassung vom 25. Oktober 2016, in Kraft seit 30. Oktober 2016 (KB
 29.10.2016)
 § 22 Abs. 1 Ziff. 9 lit. c sowie lit. e und f aufgehoben am 25. Oktober 2016,
 wirksam seit 30. Oktober 2016 (KB 29.10.2016)
-34)
-Totalrevidiert am 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
 35)
-Totalrevidiert am 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
+Fassung vom 21. Juni 2016, in Kraft seit 1. August 2016 (KB 30.07.2016)
 36)
-Fassung vom 21. Juni 2016, wirksam seit 1. August 2016 (KB 30.07.2016)
-32)
-
+Fassung vom 21. Juni 2016, in Kraft seit 1. August 2016 (KB 30.07.2016)
+37)
+Fassung vom 21. Juni 2016, in Kraft seit 1. August 2016 (KB 30.07.2016)
 33)
+
+34)
 
 13
 
@@ -1024,16 +1024,16 @@ c) für die Fahrzeugprüfung gelten die
 Tarife gemäss der
 Verordnung betreffend die Kantonspolizei Basel-Stadt.
 11. Ausnahmebewilligungen gemäss
-SDR: 37)
+SDR: 38)
 a) Prüfung des Gesuchs
 
 50
 
 b) Jahresbewilligung bis 600
 pro Beförderungseinheit oder Anhänger
-37)
+38)
 
-Totalrevidiert am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+Fassung vom 25. Oktober 2016, in Kraft seit 30. Oktober 2016 (KB
 29.10.2016)
 
 15
@@ -1044,7 +1044,7 @@ Strassenverkehr
 
 Einzelbewilligung
 CHF
-d) ... 38)
+d) ... 39)
 
 ...
 
@@ -1086,7 +1086,7 @@ ab) mit besonderem Aufwand gemäss den Tarifen in der PolV.
 b) Einleitung des Fahrzeugaus50
 weis- und Schilderentzugsverfahrens wegen Versicherungskündigung (Art. 68 Abs. 2 SVG)
 
-38)
+39)
 
 Aufgehoben am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
 29.10.2016)
@@ -1117,9 +1117,7 @@ b) Verlängerung der Hinterlegungsfrist
 30
 
 4. Behandlungsgebühr für Gesuche:
-a) um Erteilung der Bewilligung
-für Taxihalter und -halterinnen
-oder der Kollektivfahrzeugausweise (Händlerschilder)
+a) um Erteilung der Kollektivfahrzeugausweise (Händlerschilder) 40)
 
 200
 
@@ -1148,6 +1146,10 @@ h) um Auskunftssperrung
 
 gebührenfrei
 
+40)
+
+Fassung vom 25. April 2017, in Kraft seit 1. Mai 2017 (KB 29.04.2017)
+
 17
 
 952.200
@@ -1162,22 +1164,22 @@ in einem anderen Kanton/im
 Ausland
 5. Spruchgebühr für den Erlass
 einer Verfügung:
-a) des Administrativmassnahmenrechts 39)
+a) des Administrativmassnahmenrechts 41)
 
 bis 700
 
-b) des kantonalen Taxiwesens 40)
+b) ... 42)
 
-bis 700
+...
 
 c) von Verkehrszulassungs- und
 Entzugsverfahren gestützt auf
-das kantonale und eidgenössische Strassenverkehrsrecht 41)
+das kantonale und eidgenössische Strassenverkehrsrecht 43)
 
 bis 700
 
 d) bei Verfügungen auf Verlangen im Zusammenhang mit
-kantonalem und eidgenössischem Recht 42)
+kantonalem und eidgenössischem Recht 44)
 
 bis 400
 
@@ -1206,19 +1208,19 @@ ab) Motorfahrräder
 
 ac) Kleinmotorräder und Motor- 150
 räder
+
 Fassung vom 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
 29.10.2016)
-Fassung vom 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+Aufgehoben am 25. April 2017, in Kraft seit 1. Mai 2017 (KB 29.04.2017)
+43)
+Eingefügt am 25. Oktober 2016, in Kraft seit 30. Oktober 2016 (KB
+29.10.2016)
+44)
+Eingefügt am 25. Oktober 2016, in Kraft seit 30. Oktober 2016 (KB
 29.10.2016)
 41)
-Eingefügt am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
-29.10.2016)
-42)
-Eingefügt am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
-29.10.2016)
-39)
 
-40)
+42)
 
 18
 
@@ -1246,20 +1248,20 @@ e) Polizeilicher Verwaltungsaufwand beim Überführen von
 Kleinmotorrädern, Motorrädern
 und Motorwagen sowie beim
 Abschleppen und Sicherstellen
-nach lit. b. 43)
+nach lit. b. 45)
 
 190
 
 f) Polizeilicher Verwaltungsaufwand im Rahmen einer Fahrzeugsicherstellung nach lit. d sowie in Fällen, in denen das Fahrzeug weggefahren wurde, bevor
 das Abschleppfahrzeug angefordert oder das angeforderte
 Abschleppfahrzeug eingesetzt
-wird. 44)
+wird. 46)
 
 130
 
 9. Standgebühr für polizeilich
 weggeschaffte Fahrzeuge pro
-Tag: 45)
+Tag: 47)
 a) Fahrräder und Motorfahrräder 3
 b) Motorräder bis und mit 125
 ccm
@@ -1278,13 +1280,13 @@ und Anhänger
 
 Fassung vom 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
 29.10.2016)
-Eingefügt am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+Eingefügt am 25. Oktober 2016, in Kraft seit 30. Oktober 2016 (KB
 29.10.2016)
-45)
+47)
 § 23 Abs. 1 Ziff. 9 lit. c) und d) geändert durch RRB vom 25. 10. 2016 (wirksam seit 30. 10. 2016).
-43)
+45)
 
-44)
+46)
 
 19
 
@@ -1295,7 +1297,7 @@ Strassenverkehr
 CHF
 e) ...
 
-46)
+48)
 
 f) übrige Motorwagen
 
@@ -1305,7 +1307,7 @@ nach Aufwand
 10. Polizeiliche Prüfungs- und
 Verwertungsgebühren:
 a) Prüfung von Motorfahrrädern, 130
-pro Stunde 47)
+pro Stunde 49)
 b) Prüfung von Motorrädern,
 Motorwagen und Anhängern,
 pro Stunde
@@ -1352,9 +1354,9 @@ Aufwand gemäss den Tarifen in
 der PolV.
 13.
 
-46)
+48)
 
-47)
+49)
 
 Aufgehoben am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
 29.10.2016)
@@ -1451,7 +1453,7 @@ Auswertung
 nach Aufwand
 
 4. Fotos:
-a) 48) unbearbeitete Bilder
+a) 50) unbearbeitete Bilder
 
 20
 
@@ -1472,11 +1474,11 @@ a) einfache Fälle
 
 b) komplizierte Fälle
 7. Alkohol- und Drogentest
-48)
-49)
+50)
+51)
 
 300
-49)
+51)
 
 § 23 Bst. C Ziff. 4 lit. a: Redaktionell berichtigt.
 § 23 Abs. 3 Ziff. 7 Titel geändert durch RRB vom 25. 10. 2016 (wirksam seit
@@ -1489,11 +1491,11 @@ b) komplizierte Fälle
 Strassenverkehr: Verordnung
 
 CHF
-a) Atemluft- und Drogenvortest 50)
+a) Atemluft- und Drogenvortest 52)
 
 60
 
-b) Beweissichere Atemalkoholprobe 51)
+b) Beweissichere Atemalkoholprobe 53)
 
 340
 
@@ -1536,13 +1538,13 @@ Aufwand)
 
 bis 2'000
 
-50)
+52)
 
-51)
+53)
 
-Eingefügt am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+Eingefügt am 25. Oktober 2016, in Kraft seit 30. Oktober 2016 (KB
 29.10.2016)
-Eingefügt am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+Eingefügt am 25. Oktober 2016, in Kraft seit 30. Oktober 2016 (KB
 29.10.2016)
 
 23
@@ -1552,7 +1554,7 @@ Eingefügt am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
 
 Strassenverkehr
 
-E. Gebühren für den Vollzug der GGBV 52)
+E. Gebühren für den Vollzug der GGBV 54)
 1.
 Die Vollzugsbehörden der GGBV erheben nach Massgabe
 des Zeitaufwands für ihre Vollzugstätigkeiten Gebühren. Pro
@@ -1586,10 +1588,10 @@ Parkierungsgebühren
 
 1
 
-1. 53)
-2. 54)
-3. 55)
-4. 56)
+1. 55)
+2. 56)
+3. 57)
+4. 58)
 5.
 
 …
@@ -1604,17 +1606,17 @@ b)
 ohne Transport
 CHF 10
 
-Eingefügt am 25. Oktober 2016, wirksam seit 30. Oktober 2016 (KB
+Eingefügt am 25. Oktober 2016, in Kraft seit 30. Oktober 2016 (KB
 29.10.2016)
-53)
-§ 24 Ziff. 1 aufgehoben durch die Schlussbestimmung der Parkraumbewirtschaftungsverordnung vom 12. 6. 2012 (wirksam seit 1. 8. 2012).
-54)
-§ 24 Ziff. 2 aufgehoben durch die Schlussbestimmung der Parkraumbewirtschaftungsverordnung vom 12. 6. 2012 (wirksam seit 1. 8. 2012).
 55)
-§ 24 Ziff. 3 aufgehoben durch die Schlussbestimmung der Parkraumbewirtschaftungsverordnung vom 12. 6. 2012 (wirksam seit 1. 8. 2012).
+§ 24 Ziff. 1 aufgehoben durch die Schlussbestimmung der Parkraumbewirtschaftungsverordnung vom 12. 6. 2012 (wirksam seit 1. 8. 2012).
 56)
+§ 24 Ziff. 2 aufgehoben durch die Schlussbestimmung der Parkraumbewirtschaftungsverordnung vom 12. 6. 2012 (wirksam seit 1. 8. 2012).
+57)
+§ 24 Ziff. 3 aufgehoben durch die Schlussbestimmung der Parkraumbewirtschaftungsverordnung vom 12. 6. 2012 (wirksam seit 1. 8. 2012).
+58)
 § 24 Ziff. 4 aufgehoben durch die Schlussbestimmung der Parkraumbewirtschaftungsverordnung vom 12. 6. 2012 (wirksam seit 1. 8. 2012).
-52)
+54)
 
 24
 
@@ -1643,9 +1645,9 @@ b)
 die Polizeilichen Vorschriften betreffend Hausierwagen vom
 16. November 1967.
 
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 57)
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 59)
 
-57)
+59)
 
 Wirksam seit 26. 5. 2011.
 
