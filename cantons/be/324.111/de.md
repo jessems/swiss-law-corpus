@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "324.111"
 title: "Verordnung über die Ordnungsbussen"
 lang: "de"
-version: "2014-02-01"
-source: "https://www.lexfind.ch/tolv/119576/de"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/119577/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21670"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Ordnungsbussen (Kantonale Ordnungsbussenverordnung,
 KOBV)
-vom 18.09.2002 (Stand 01.02.2014)
+vom 18.09.2002 (Stand 01.05.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 4 des eidgenössischen Ordnungsbussengesetzes vom 24.
@@ -494,9 +494,9 @@ Beschränkung der Jagd stattfinden (Art. 16 JaV i.V.m. Art.
 
 16a *
 
-Nichterfüllung der Einschiesspflicht oder Nichteintragung im
-Abschusskontrollheft (Art. 17a
-JaV)
+Kein Treffsicherheitsnachweis
+oder kein Beleg oder kein Eintrag im Abschusskontrollheft
+(Art. 17a JaV) *
 
 100
 
@@ -555,7 +555,7 @@ die Jagd [JaDV]1) i.V.m. Art. 18
 Abs. 4 des Bundesgesetzes
 vom 20. Juni 1986 über die
 Jagd und den Schutz wildlebender Säugetiere und Vögel
-[JSG]2))
+[Jagdgesetz, JSG]2)) *
 
 21
 
@@ -927,8 +927,14 @@ Inkrafttreten
 01.01.2013
 
 20.11.2013
+29.06.2016
 
 01.02.2014
+01.05.2017
+
+29.06.2016
+
+01.05.2017
 
 Element
 Art. A1-1 Abs. 2,
@@ -957,6 +963,12 @@ Art. A1-1 Abs. 5,
 Tabelle, "14" /
 "CHF"
 Art. 1 Abs. 1
+Art. A1-1 Abs. 6,
+Tabelle, "16a" /
+"Jagd und Wildtierschutz"
+Art. A1-1 Abs. 6,
+Tabelle, "20" /
+"Jagd und Wildtierschutz"
 
 Änderung
 geändert
@@ -997,8 +1009,14 @@ geändert
 12-92
 
 geändert
+geändert
 
 13-105
+16-049
+
+geändert
+
+16-049
 
 324.111
 
@@ -1163,6 +1181,12 @@ Tabelle, "14" /
 Art. A1-1 Abs. 6,
 Tabelle, "16a"
 Art. A1-1 Abs. 6,
+Tabelle, "16a" /
+"Jagd und Wildtierschutz"
+Art. A1-1 Abs. 6,
+Tabelle, "20" /
+"Jagd und Wildtierschutz"
+Art. A1-1 Abs. 6,
 Tabelle, "25" /
 "CHF"
 Art. A1-1 Abs. 6,
@@ -1229,6 +1253,22 @@ geändert
 eingefügt
 
 11-46
+
+29.06.2016
+
+01.05.2017
+
+geändert
+
+16-049
+
+29.06.2016
+
+01.05.2017
+
+geändert
+
+16-049
 
 17.05.2006
 
