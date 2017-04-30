@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BS"
 number: "563.200"
-title: "Gesetz über den Betrieb von Taxis"
+title: "Gesetz betreffend das Erbringen von Taxidienstleistungen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/16357/de"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/187181/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3802"
 format: "pdf"
 ---
@@ -13,407 +13,335 @@ format: "pdf"
 
 Taxigesetz
 
-Gesetz über den Betrieb von Taxis (Taxigesetz)
-Vom 17. Januar 1996 (Stand 1. Januar 2014)
+Gesetz betreffend das Erbringen von Taxidienstleistungen
+(Taxigesetz)
+Vom 3. Juni 2015 (Stand 1. Mai 2017)
 Der Grosse Rat des Kantons Basel-Stadt,
-gestützt auf Art. 3 des Bundesgesetzes über den Strassenverkehr
-vom 19. Dezember 1958 1), auf Antrag des Regierungsrates,
+gestützt auf Art. 3 des Bundesgesetzes über den Strassenverkehr (SVG) vom 19. Dezember 1958 1),
+nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 12.0218.02 vom 25. März 2014 2) sowie
+in den Bericht der Wirtschafts- und Abgabekommission Nr.12.0218.03 vom 6. Mai 2015,
 beschliesst:
 
 I. Allgemeine Bestimmungen
-§ 1.
+§ 1
 
 Grundsatz
 
-Der Kanton anerkennt die nützliche und notwendige Funktion der
-Taxis als Transportmittel im Interesse der Allgemeinheit.
+Dieses Gesetz regelt das Erbringen von Taxidienstleistungen auf dem Gebiet des Kantons BaselStadt.
 2
-Soweit es die Verkehrsverhältnisse gestatten, stellen die zuständigen
-Behörden die Taxis dem öffentlichen Verkehrsmittel gleich. Sie berücksichtigen diesen Umstand in der Verkehrsplanung sowie bei verkehrspolizeilichen Anordnungen.
+Taxis bilden einen Teil des Dienstleistungsangebotes innerhalb des Kantons Basel-Stadt und ergän zen das Angebot des öffentlichen Verkehrs. Sie prägen das Erscheinungsbild des Kantons Basel-Stadt
+gegenüber Besucherinnen und Besuchern sowie einheimischen Kundinnen und Kunden kompetent,
+ortskundig und gastfreundlich mit.
+3
+Soweit es die Verkehrsverhältnisse gestatten, stellen die zuständigen Behörden die Taxis den öffentlichen Verkehrsmitteln gleich. Sie berücksichtigen diesen Umstand in der Verkehrsplanung sowie bei
+Verkehrsanordnungen.
 1
 
-§ 2.
-
-Aufsicht
-
-Der Kanton beaufsichtigt den Betrieb der Taxis.
-2
-Er regelt die Beanspruchung des öffentlichen Raumes durch Taxis
-und Gesellschaftswagen. 2)
-1
-
-§ 3.
+§ 2
 
 Taxibegriff
 
-Das Taxi dient dem gewerbsmässigen Transport von Personen und
-Waren gegen ein in der Tarifordnung festgesetztes Entgelt ohne festen
-Fahrplan oder feste Linienführung.
+Ein Taxi im Sinne dieses Gesetzes ist ein Personenwagen mit einer Taxikennlampe, der zum
+gewerbsmässigen Transport von Personen und Gütern ohne feste Linienführung und Fahrplan gegen
+ein in einer Tarifordnung festgesetztes Entgelt verwendet wird. Die Bewilligungsbehörde kann ausnahmsweise andere Fahrzeuge als Taxis zulassen.
 1
 
-II. Bewilligung und ihre Voraussetzungen
-§ 4.
+II. Öffentliche Standplätze
+§ 3
+
+Zuständigkeiten und Nutzung
+
+Das zuständige Departement bestimmt unter Berücksichtigung des öffentlichen Bedürfnisses und der
+Verkehrsverhältnisse den Ort und die Zahl der Standplätze, auf denen Taxis im öffentlichen Raum
+aufgestellt werden dürfen. Standplätze auf Gemeindestrassen bedürfen der Zustimmung der Gemeinde.
+2
+Auf den öffentlichen Standplätzen dürfen nur Taxis mit einer Taxibetriebsbewilligung des Kantons
+Basel-Stadt aufgestellt werden.
+1
+
+III. Bewilligungen
+§ 4
 
 Bewilligungspflicht
 
-Der Betrieb von Taxis auf dem Gebiet des Kantons Basel-Stadt bedarf einer Taxihalterbewilligung der zuständigen Behörde.
-2
-Die Bewilligung wird auf unbestimmte Zeit erteilt. Sie ist persönlich
-und in der Regel nicht übertragbar. Ausnahmen hiervon werden in der
-Verordnung geregelt.
+Das Erbringen von Taxidienstleistungen auf dem Gebiet des Kantons Basel-Stadt ist bewilligungspflichtig.
 1
 
 1)
 2)
 
 SR 741.01.
-§ 2 Abs. 2 geändert durch § 51 Ziff. 5 des Gesetzes über die Nutzung des öffentlichen Raumes (NöRG) vom 16. 10. 2013 (wirksam seit 1. 1. 2014; Ge schäftsnr. 12.0204).
+Datum redaktionell berichtigt.
 
 1
 
 563.200
-§ 5.
 
-Dienstleistungsgewerbe
+Taxigesetz
 
-Arten der Taxihalterbewilligungen
-
-Es werden auf schriftliches Gesuch hin folgende Bewilligungen erteilt:
-a)
-eine Taxihalterbewilligung A für jedes Taxi, das öffentliche
-Standplätze benutzt;
-b)
-eine Taxihalterbewilligung B für jedes Taxi, das keine öffentlichen Standplätze benutzt. Ausnahmen hiervon können in der
-Verordnung vorgesehen werden.
+Die Bewilligungen werden auf schriftliches Gesuch hin erteilt, wenn die gesetzlichen Voraussetzun gen erfüllt sind. Sie können mit Auflagen versehen werden.
+3
+Die Bewilligungsbehörde kann das Fortbestehen der gesetzlichen Voraussetzungen einer Bewilligung
+überprüfen. Die Betroffenen sind zur Mitwirkung verpflichtet.
 2
-Die Bewilligungen können mit Auflagen versehen werden.
+
+§ 5
+
+Entzug
+
+Die Bewilligungen sind entschädigungslos zu entziehen, wenn die gesetzlichen Voraussetzungen zu
+deren Erteilung nicht oder nicht mehr bestehen. In leichten Fällen ist der Bewilligungsentzug anzudrohen und die Belassung der Bewilligung mit Auflagen zu verbinden.
 1
 
-§ 6.
+§ 6
 
-Allgemeine Bewilligungsvoraussetzungen
+Taxibetriebsbewilligungen
 
-Taxihalterbewilligungen werden Personen erteilt, die
-a)
-das Schweizer Bürgerrecht oder die Niederlassung in der
-Schweiz besitzen;
-b)
-handlungsfähig sind und sich über einen guten Leumund ausweisen;
-c)
-eine schweizerische Führerprüfung für den gewerbsmässigen
-Personentransport abgelegt haben und in den letzten sechs
-Jahren wenigstens drei Jahre ununterbrochen im Kanton Basel-Stadt 3)
-ca)
-entweder regelmässig gewerbsmässige Personentransporte mit einem Motorfahrzeug durchgeführt
-haben,
-cb)
-oder regelmässig im Bestelldienst eines Taxiunternehmens tätig gewesen sind,
-cc)
-oder bereits eine Taxihalterbewilligung besitzen;
-d)
-hauptberuflich im Autogewerbe tätig sind;
-e)
-den Geschäftssitz oder eine Zweigniederlassung im Kanton
-Basel- Stadt haben;
-f)
-über eines oder mehrere technisch einwandfreie und vorschriftsgemäss ausgerüstete Fahrzeuge verfügen;
-g)
-ausreichende Abstellmöglichkeiten auf privatem Boden nachweisen.
+Wer auf dem Gebiet des Kantons Basel-Stadt einen Taxibetrieb führen will, benötigt eine Taxibe triebsbewilligung.
 2
-Bewirbt sich eine Handelsgesellschaft, eine Genossenschaft oder ein
-Verein um eine Taxihalterbewilligung, so muss eine verantwortliche
-Person als Vertreterin oder Vertreter bezeichnet werden, welche die
-Voraussetzungen gemäss Abs. 1 lit. a bis d erfüllt.
+Sie berechtigt die Inhaberin oder den Inhaber mit dem zugelassenen Fahrzeug Taxifahrten anzubieten
+und durchzuführen sowie hierfür eine Kennlampe mit der Aufschrift «Taxi» zu verwenden und sich
+auf den öffentlichen Standplätzen aufzustellen. mit dem zugelassenen Fahrzeug Taxifahrten anzubieten und durchzuführen sowie hierfür eine Kennlampe mit der Aufschrift «Taxi» zu verwenden und
+sich auf den öffentlichen Standplätzen aufzustellen.
 3
-Taxihalterbewilligungen werden nicht an Personen erteilt, gegen die
-Verlustscheine aus den letzten fünf Jahren bestehen. Betreibungen in
-bedeutendem Umfang können zur Verweigerung der Taxihalterbewilligung führen. Das Nähere wird in der Verordnung geregelt.
+Die Inhaberin oder der Inhaber kann Taxifahrerinnen und Taxifahrer beschäftigen.
+4
+Die Taxibetriebsbewilligung wird für eine Dauer von 5 Jahren erteilt und auf Gesuch hin verlängert.
+Sie ist persönlich und nicht übertragbar. Ausnahmen bezüglich der Unübertragbarkeit werden in der
+Verordnung geregelt.
+5
+Sie wird an ersuchende Personen erteilt, die:
+a)
+handlungsfähig sind sowie über einen guten finanziellen, strafrechtlichen und automobilistischen Leumund verfügen;
+b) Geschäftssitz in der Schweiz haben;
+c)
+über die eidgenössische Bewilligung zum berufsmässigen Personentransport verfügen;
+d) nachweislich in den letzten zwei Jahren regelmässig Personentransporte in der Schweiz
+durchgeführt haben, über vergleichbare Erfahrungen oder bereits über eine Taxibetriebsbewilligung des Kantons Basel-Stadt verfügen;
+e)
+einer durch den Kanton Basel-Stadt behördlich bewilligten Einsatzzentrale angeschlossen
+sind und
+f)
+Gewähr für die Einhaltung der geltenden Arbeitsschutzbestimmungen bieten.
+1
+
+6
+
+Über keinen guten Leumund im Sinne von Abs. 5 lit. a verfügen namentlich Personen,
+a)
+die wegen erheblichen oder wiederholten Verletzungen von Verkehrsvorschriften oder Handlungen, die mit dem Taxigewerbe nicht zu vereinbaren sind, strafrechtlich oder verwaltungsstrafrechtlich verurteilt wurden;
+b) die erheblich oder wiederholt gegen Vorschriften dieses Gesetzes oder seiner Vollzugsbestimmungen verstossen haben, zu solchen Verstössen angestiftet oder solche wiederholt geduldet haben;
+c)
+gegen die Verlustscheine aus den letzten fünf Jahren oder Betreibungen von erheblichem
+Umfang bestehen.
+
+Bewirbt sich eine juristische Person um eine Taxibetriebsbewilligung, müssen die Voraussetzungen
+gemäss Absatz 5 lit. a, c und d in der Person eines zeichnungsberechtigten Mitgliedes eines Organs er füllt sein.
+7
+
+§ 7
+
+Einsatzzentralenbewilligung
+
+Wer für Taxis mit baselstädtischen Taxibetriebsbewilligungen eine Einsatzzentrale betreiben will, benötigt eine Einsatzzentralenbewilligung. Sie wird für eine Dauer von 10 Jahren erteilt und auf Gesuch
+hin verlängert.
+1
+
+2
+
+563.200
+
+Taxigesetz
+2
+
+Sie wird an ersuchende Personen erteilt, wenn:
+a)
+ein Fahrdienst besteht;
+b) eine Daten- und/oder Sprechfunkanlage besteht;
+c)
+Notrufsystem zwischen den Taxis und der Einsatzzentrale besteht;
+d) Gewähr dafür besteht, dass der Einsatzzentrale jederzeit der Standort der ihr angeschlossenen, sich im Einsatz befindenden Taxis bekannt ist und
+e)
+die Betreiberin oder der Betreiber die Voraussetzungen gemäss § 6 Abs. 5 lit. a, b und f erfüllt sowie Gewähr für eine ordentliche Geschäftsführung bietet.
+
+Weitere Voraussetzungen können in der Verordnung geregelt werden, insbesondere die Mindestan zahl der angeschlossenen Taxifahrzeuge, Bestimmungen über technische Einrichtungen sowie Vorschriften zum einheitlichen Erscheinungsbild der angeschlossenen Taxifahrzeuge.
+4
+Bewirbt sich eine juristische Person um eine Bewilligung zum Betrieb einer Einsatzzentrale, müssen
+die Voraussetzungen gemäss Abs. 2 lit. e in der Person eines zeichnungsberechtigten Mitgliedes eines
+Organs erfüllt sein.
+3
+
+§ 8
+
+Taxifahrbewilligung
+
+Wer ein zugelassenes Taxifahrzeug fahren will, benötigt eine Taxifahrbewilligung. Sie wird für die
+Dauer der regelmässigen Berufsausübung erteilt.
+2
+Sie wird an ersuchende Personen erteilt, die:
+a)
+handlungsfähig sind sowie über einen guten strafrechtlichen und automobilistischen Leumund verfügen;
+b) über die eidgenössische Bewilligung zum berufsmässigen Personentransport verfügen und
+c)
+sich in einer Prüfung über die zur Berufsausübung notwendigen kantonalrechtlichen und
+sprachlichen Kenntnisse sowie örtlichen Kenntnisse über Basel und Umgebung ausgewiesen
+haben.
+1
+
+3
+
+Über keinen guten Leumund im Sinne von Abs. 2 lit. a verfügen namentlich Personen,
+a)
+die wegen erheblichen oder wiederholten Verletzungen von Verkehrsvorschriften oder Handlungen, die mit dem Taxigewerbe nicht zu vereinbaren sind, strafrechtlich oder verwaltungsstrafrechtlich verurteilt wurden;
+b) die erheblich oder wiederholt gegen Vorschriften dieses Gesetzes oder seiner Vollzugsbestimmungen verstossen haben.
+
+Das zuständige Departement erlässt für die Prüfung gemäss Abs. 2 lit. c ein Prüfungsreglement.
+Bestehen begründete Zweifel an den zur Berufsausübung notwendigen kantonalrechtlichen, sprachlichen oder örtlichen Kenntnissen einer Person, so kann diese einer erneuten Prüfung gemäss Abs. 2 lit.
+c unterzogen werden.
+4
+5
+
+§ 9
+
+Pflichten der Bewilligungsinhaberinnen und Bewilligungsinhaber
+
+Inhaberinnen und Inhaber von Taxibetriebsbewilligungen haben insbesondere dafür besorgt zu sein,
+dass ihre angestellten Taxifahrerinnen und Taxifahrer die Vorschriften dieses Gesetzes und seiner
+Vollzugsbestimmungen einhalten.
+2
+Taxifahrerinnen und Taxifahrer sind insbesondere verpflichtet für ein gepflegtes und sauberes Erscheinungsbild ihrer Person und des Fahrzeugs besorgt zu sein.
+3
+Weitere Pflichten, namentlich über Erscheinungsbild, Verhaltensvorschriften und Sicherheits- und
+Qualitätskontrollen, können in der Verordnung geregelt werden. Vor Inkraftsetzung der Verordnung
+und bei wesentlichen Verordnungsänderungen wird zuvor eine Anhörung der Sozialpartner durchgeführt.
+1
+
+3
+
+563.200
+
+Taxigesetz
+
+§ 10
+
+Ortsfremde schweizerische Taxidienste
+
+Ortsfremde Taxidienste, die an ihrem Herkunftsort rechtmässig Taxidienstleistungen erbringen, haben das Recht, nach Massgabe und unter Mitführung der am Herkunftsort ausgestellten Taxibetriebsbewilligung, im Kanton Basel-Stadt unter Beachtung der gesetzlichen Vorschriften Taxidienstleistungen durchzuführen:
+a)
+Kundschaft auf Bestellung im Kanton Basel-Stadt abholen und an einen beliebigen Zielort
+transportieren;
+b) nach Beförderung von Kundschaft in den Kanton Basel-Stadt auf dem direkten Rückweg an
+den Herkunftsort neue Kundschaft auf Begehren hin aufnehmen und an einen Zielort ausserhalb des Kantonsgebiets transportieren.
+1
+
+Es ist ihnen untersagt, sich ohne baselstädtische Taxibetriebsbewilligung auf den öffentlichen Standplätzen aufzustellen.
+2
+
+IV. Transportpflicht
+§ 11
+1
+2
+
+Grundsatz
+
+Es gilt die freie Taxiwahl.
+Taxifahrerinnen und Taxifahrer haben jeden Fahrgast zu befördern. Nicht verweigert werden dürfen
+a)
+Kurzstreckenfahrten;
+b) der Transport von medizinischen Notfällen, insbesondere Unfallopfern;
+c)
+der Transport behinderter Menschen;
+d) der Transport von Rollstühlen und anderen Behindertenhilfsmitteln sowie von Behindertenhilfshunden.
+
+Die Fahrt darf nur verweigert werden, wenn sie aus einem in der Person des Fahrgastes liegenden
+Grund nicht zugemutet werden kann oder bei Transportgut, für welches das Taxi nicht eingerichtet ist.
+3
+
+V. Tarife
+§ 12
+
+Tarifordnung
+
+Der Regierungsrat setzt die Höchstpreise für Taxifahrten, Wartezeiten und besondere Dienstleistungen in einer Tarifordnung 3) fest.
+1
+
+VI. Fahrzeuge
+§ 13
+
+Taxifahrzeuge
+
+Der Regierungsrat erlässt Vorschriften bezüglich der Ausrüstung, des Zustandes und, soweit
+wirtschaftlich zumutbar, der Umweltverträglichkeit der Fahrzeuge sowie deren Beschriftung, insbesondere des Anschreibens der Tarife.
+2
+Das Rauchen im Taxifahrzeug ist verboten.
+1
+
+VII. Gebühren
+§ 14
+
+Grundsatz
+
+Für die Gesuchsbehandlung, Bewilligungserteilung sowie das Absolvieren der Prüfung gemäss § 8
+Abs. 2 lit. c werden kostendeckende Gebühren erhoben.
+2
+Für Taxibetriebsbewilligungen wird eine jährliche Gebühr erhoben. Deren Nichtbezahlung kann zum
+Entzug der Bewilligung führen.
+3
+Der Regierungsrat legt die Gebührenhöhe in der Verordnung fest.
 1
 
 3)
 
-2
+§ 12: Tarifverordnung zum Taxigesetz vom 25. 4. 2017 (SG 563.280).
 
-Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder
--buchstaben.
+4
 
 563.200
 
 Taxigesetz
 
-§ 7.
-
-Besondere Bewilligungsvoraussetzungen
-
-Taxihalterbewilligungen A werden nur an Personen erteilt, die neben
-den Bewilligungsvoraussetzungen gemäss § 6
-a)
-selbst oder in gesellschafts- bzw. vereinsrechtlicher Form eine
-Einsatzzentrale betreiben oder sich vertraglich einer bestehenden Zentrale angeschlossen haben, welche Gewähr für
-einen bedürfnisgerechten, vierundzwanzigstündigen Bestellund Fahrdienst während des ganzen Jahres bietet;
-b)
-für ihre im Fahr- oder Schichtdienst tätigen Angestellten dem
-in Basel-Stadt für das Taxigewerbe vom Einigungsamt als
-massgeblich bezeichneten Gesamtarbeitsvertrag angeschlossen sind. Erleichterungen hiervon können in der Verordnung
-vorgesehen werden.
+VIII. Schlussbestimmungen
+§ 15
 1
-
-§ 8.
-
-Einsatzzentralen
-
-Einsatzzentralen im Sinn von § 7 lit. a, die nicht selbst eine Taxihalterbewilligung A besitzen, jedoch eigenes Personal beschäftigen, müssen dem Gesamtarbeitsvertrag gemäss § 7 lit. b angeschlossen sein.
-2
-Die weiteren Anforderungen, denen die Einsatzzentralen genügen
-müssen, werden in der Verordnung geregelt. Es können insbesondere
-die Mindestanzahl angeschlossener oder eigener Fahrzeuge festgelegt,
-Bestimmungen über technische Einrichtungen erlassen und die Erstellung von Personaleinsatzplänen sowie anderer Betriebsunterlagen
-vorgeschrieben werden.
-1
-
-§ 9.
-
-Entzug der Taxihalterbewilligung
-
-Taxihalterbewilligungen sind zu entziehen, wenn festgestellt wird,
-dass die gesetzlichen Voraussetzungen zur Erteilung nicht oder nicht
-mehr bestehen.
-2
-Taxihalterbewilligungen können entzogen werden, wenn die Taxihalterin oder der Taxihalter in schwerer Weise oder wiederholt gegen
-Verkehrsvorschriften oder gegen Bestimmungen über den Betrieb
-von Taxis verstossen hat, zu solchen Widerhandlungen angestiftet
-oder solche mehrmals geduldet hat. In leichten Fällen können der Be willigungsentzug angedroht und die Belassung der Bewilligung mit
-Auflagen verbunden werden.
-1
-
-§ 10.
-
-Vorabklärung
-
-Wer sich um eine Taxihalterbewilligung bewerben will, kann bei der
-Bewilligungsbehörde um eine verbindliche Vorabklärung nachsuchen.
-2
-Die Zusicherung einer Bewilligung ist zu befristen.
-1
-
-3
-
-563.200
-
-Dienstleistungsgewerbe
-
-III. Taxiführerinnen und Taxiführer
-§ 11.
-
-Taxichauffeurbewilligung
-
-Wer ein Taxi führen will, bedarf einer kantonalen Bewilligung als Taxichauffeuse oder als Taxichauffeur.
-2
-Die Bewilligung zum Führen baselstädtischer Taxis erhält, wer einen
-eidgenössischen Führerausweis für gewerbsmässigen Personentransport besitzt und sich in der Taxichauffeurprüfung über die zur Berufsausübung notwendigen kantonalrechtlichen und sprachlichen Kenntnisse sowie örtlichen Kenntnisse über Basel und Umgebung ausgewiesen hat.
-1
-
-§ 12.
-
-Taxichauffeurprüfung
-
-Für die Prüfung im Sinn von § 11 Abs. 2 wird ein Prüfungsreglement
-erlassen.
-2
-Bestehen Bedenken, dass die Voraussetzungen zur Berufsausübung
-nicht oder nicht mehr bestehen, so kann eine erneute Taxichauffeurprüfung angeordnet werden.
-3
-Wird die amtlich angeordnete Prüfung nicht abgelegt oder wird festgestellt, dass die Voraussetzungen zur Berufsausübung fehlen, kann
-die Bewilligungsbehörde den Chauffeusen und Chauffeuren die Bewilligung verweigern oder entziehen. Dasselbe gilt bei schwerer oder
-wiederholter Verletzung von Verkehrsvorschriften sowie von Bestimmungen dieses Gesetzes und seiner Verordnung. In leichten Fällen
-können der Bewilligungsentzug angedroht und die Belassung der Bewilligung mit Auflagen verbunden werden.
-1
-
-IV. Öffentliche Standplätze
-§ 13.
-
-Einrichtung
-
-Öffentliche Standplätze sind zu errichten, sofern ein öffentliches Bedürfnis besteht, der Raum für geeignete Plätze vorhanden ist und die
-Verkehrsverhältnisse es gestatten.
-2
-Die auf öffentlichem Grund den Taxis vorbehaltenen Standplätze
-werden nach Anhören der Taxifachkommission bestimmt. Standplätze
-auf Gemeindestrassen bedürfen der Zustimmung der Gemeinde. 4)
-3
-Sofern die Verhältnisse es erfordern, können Standplätze auch wieder aufgehoben werden.
-1
-
-4)
-
-4
-
-§ 13 Abs. 2 geändert durch § 51 Ziff. 5 des Gesetzes über die Nutzung des öf fentlichen Raumes (NöRG) vom 16. 10. 2013 (wirksam seit 1. 1. 2014; Ge schäftsnr. 12.0204).
-
-563.200
-
-Taxigesetz
-
-V. Taxifachkommission
-§ 14.
-
-Ernennung
-
-Der Regierungsrat ernennt eine Taxifachkommission. Diese setzt
-sich zusammen aus je zwei Vertreterinnen oder Vertretern der Bewilligungsbehörde, der Taxihalterinnen und Taxihalter, der Arbeitnehmerinnen und Arbeitnehmer sowie von Institutionen, die sich um die Belange der in- und ausländischen Kundschaft in unserer Stadt kümmern, und einer Vertreterin oder einem Vertreter des Einigungsamtes
-sowie der entsprechenden Anzahl Ersatzmitglieder.
-1
-
-§ 15.
-
-Aufgabe
-
-Die Taxifachkommission prüft Gesuche und stellt der Bewilligungsbehörde Antrag auf Erteilung, Verweigerung oder Entzug von Taxihalterbewilligungen. Sie macht ferner Vorschläge betreffend Ausgestaltung und Höhe der Taxitarife sowie zur Errichtung von Standplätzen.
-2
-Die Taxifachkommission kann auch in anderen das Taxiwesen betreffenden Fragen konsultiert werden.
-1
-
-VI. Tarife
-§ 16.
-
-Tarifordnung
-
-Der Kanton setzt nach Anhören der Taxifachkommission die
-Höchstpreise für Taxifahrten, Wartezeiten und besondere Dienstleistungen in einer Tarifordnung fest.
-1
-
-VII. Gesamtarbeitsvertrag
-§ 17.
-
-Überwachung und Verfahren
-
-Die Einhaltung des Gesamtarbeitsvertrages kann durch das ständige
-staatliche Einigungsamt des Kantons Basel-Stadt kontrolliert werden.
-Die für die Kontrolle nötigen Unterlagen sind gegenüber dem Einigungsamt offenzulegen. Bei Verstössen gegen den Gesamtarbeitsvertrag kann das Einigungsamt die entsprechenden Nachforderungen erheben. Die kontrollierte Firma hat bei berechtigten Beanstandungen
-die Kontrollkosten in angemessenem Umfang zu übernehmen.
-2
-Das Einigungsamt orientiert die zuständige Bewilligungsbehörde sowie die zuständige paritätische Kommission über festgestellte Vertragsverletzungen.
-3
-Können sich die Sozialpartner über den Abschluss bzw. den Inhalt eines neuen Gesamtarbeitsvertrages nicht einigen, so werden gemäss §
-8 des Einigungsamtsgesetzes durch das Einigungsamt ein Vermittlungs- und erforderlichenfalls ein Schiedsverfahren durchgeführt.
-1
-
-5
-
-563.200
-
-Dienstleistungsgewerbe
-
-Scheitert das Schiedsverfahren gemäss § 25 des Einigungsamtsgesetzes, so kann das Einigungsamt bis zum Abschluss eines neuen Gesamtarbeitsvertrages die Minimalbedingungen festlegen, welche im
-Arbeitsbereich einzuhalten sind.
-4
-
-VIII. Gesellschaftswagen
-§ 18.
-
-Standplatzbewilligung
-
-Für Gesellschaftswagen, die zum Angebot von Stadtrund- oder Fernfahrten auf öffentlichem Raum abgestellt werden sollen, ist eine Gesellschaftswagenbewilligung einzuholen. Sie berechtigt zum Abstellen
-der Gesellschaftswagen auf den in der Bewilligung bezeichneten
-Strassen und Plätzen. 5)
-2
-Die Bewilligung wird auf unbestimmte Zeit erteilt.
-1
-
-§ 19.
-
-Eidgenössische und kantonale Gesellschaftswagen
-
-Die Gesellschaftswagen des Bundes und des Kantons bedürfen keiner Gesellschaftswagenbewilligung.
-1
-
-IX. Rechtsmittel
-§ 20.
-
-Verfahren
-
-Gegen Verfügungen, die sich auf dieses Gesetz stützen, kann gemäss
-§ 41 des Gesetzes betreffend die Organisation des Regierungsrates
-und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz)
-vom 22. April 1976 Rekurs erhoben werden.
-1
-
-X. Erlass weiterer Vorschriften
-§ 21.
 
 Vollzugsbestimmungen
 
-Der Regierungsrat erlässt zum Vollzug dieses Gesetzes eine Verordnung. Diese regelt namentlich:
-a) 6) die Inanspruchnahme von öffentlichem Raum durch Taxis;
-b)
-die Anforderungen an die Einsatzzentralen;
-c)
-die kantonale Prüfung für Taxichauffeusen und Taxichauffeure;
-d)
-die Anstellung, die Berufsausübung, das Erscheinungsbild
-und das Verhalten der Taxichauffeusen und Taxichauffeure;
+Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
+
+§ 16
+
+Änderung und Aufhebung bisherigen Rechts
+
+1. Taxigesetz
+Das Gesetz über den Betrieb von Taxis (Taxigesetz) vom 17. Januar 1996 wird aufgehoben.
 1
 
-§ 18 Abs. 1 geändert durch § 51 Ziff. 5 des Gesetzes über die Nutzung des öf fentlichen Raumes (NöRG) vom 16. 10. 2013 (wirksam seit 1. 1. 2014; Ge schäftsnr. 12.0204).
-6)
-§ 21 lit. a geändert durch § 51 Ziff. 5 des Gesetzes über die Nutzung des öffentlichen Raumes (NöRG) vom 16. 10. 2013 (wirksam seit 1. 1. 2014; Ge schäftsnr. 12.0204).
-5)
-
-6
-
-563.200
-
-Taxigesetz
-
-e)
-f)
-§ 22.
-
-die Ausrüstung und die Beschriftung der Taxis;
-die Sicherstellung der Wahlfreiheit seitens des Fahrgastes.
-Gebühren
-
-In der Verordnung werden die jährlichen Gebühren für die Taxihalterbewilligungen A und B und für die Standplatzbewilligungen der
-Gesellschaftswagen sowie die Gebühren für die Taxichauffeurbewilligung und die Prüfung nach § 11 Abs. 2 festgesetzt.
-1
-
-XI. Straf-, Übergangs- und Schlussbestimmungen
-§ 23.
-
-Strafbestimmung
-
-Zuwiderhandlungen gegen Vorschriften dieses Gesetzes oder dessen
-Vollzugsbestimmungen werden mit Haft oder Busse bestraft.
-1
-
-§ 24.
+2. Übertretungsstrafgesetz
+Das Übertretungsstrafgesetz vom 15. Juni 1978 wird wie folgt geändert:
+Es wird folgender neuer § 23b eingefügt:
+§ 23b. Taxidienstleistungen
+¹ Wer den kantonalen Vorschriften betreffend das Erbringen von Taxidienstleistungen zuwiderhandelt.
+§ 17
 
 Übergangsbestimmungen
 
-Wer bei Inkrafttreten dieses Gesetzes über eine Taxihalterbewilligung A verfügt, muss spätestens ein Jahr nach Inkrafttreten die besonderen Bewilligungsvoraussetzungen gemäss § 7 lit. b erfüllen.
+Bisherige Taxihalterbewilligungen der Kategorien A und B berechtigen noch während drei Jahren
+nach Wirksamkeit dieses Gesetzes zur Weiternutzung. Sie werden auf schriftliches Gesuch hin in Ta xibetriebsbewilligungen umgewandelt, sofern die Bewilligungsvoraussetzungen erfüllt sind.
 2
-Wer bei Inkrafttreten dieses Gesetzes eine Einsatzzentrale betreibt,
-muss spätestens ein Jahr nach Inkrafttreten die Anforderungen im
-Sinn von § 8 erfüllen.
+Bisherige Einsatzzentralen müssen innerhalb eines Jahres nach Wirksamkeit dieses Gesetzes um eine
+Bewilligung zum Betrieb einer Einsatzzentrale ersuchen.
 3
-Wer seit mindestens drei Jahren vor Inkrafttreten dieses Gesetzes
-eine Taxihalterbewilligung und den Führerausweis für gewerbsmässigen Personentransport besitzt oder regelmässig ein baselstädtisches
-Taxi führt, muss keine Taxichauffeurprüfung nach § 11 Abs. 2 absolvieren.
+Bisherige Taxichauffeurbewilligungen behalten ihre Gültigkeit für die Dauer der regelmässigen Be rufsausübung.
 1
 
-§ 25.
+Publikation und Wirksamkeit
+Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. 4)
+Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 5)
 
-Schlussbestimmungen
+4)
+5)
 
-Das Gesetz betreffend den Betrieb von Taxis und Gesellschaftswagen im Kanton Basel-Stadt vom 30. Juni 1972 wird aufgehoben.
-1
+Angenommen in der Volksabstimmung vom 15. 11. 2015.
+In Kraft seit 1. 5. 2017 (publiziert am 29. 4. 2017).
 
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Nach
-Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt
-der Wirksamkeit. 7)
-
-7)
-
-Wirksam seit 1. 1. 1997.
-
-7
+5
