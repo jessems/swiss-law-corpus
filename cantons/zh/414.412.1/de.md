@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.412.1"
 title: "Weisung zum Aufnahme- und Immatrikulationsverfahren an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/122417/de"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/122420/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22085"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ Immatrikulationsverfahren finden sinngemäss Anwendung.
 3 Von Hörerinnen und Hörern erbrachte Studienleistungen werden
 für eine ordentliche Zulassung nicht als Vorleistung angerechnet.
 
-1. 4. 16 - 92
+1. 7. 17 - 97
 
 1
 
@@ -124,7 +124,7 @@ Als Prüfungsnote gilt das gerundete Mittel der beiden Teilnoten.
 § 10. 1 Die Prüfung ist bestanden, wenn das ungerundete Mittel Bestehen
 der Noten der Prüfungsfächer mindestens 4 und die Summe der Notenabweichungen von 4 nach unten nicht mehr als einen Punkt beträgt.
 2 Die Aufnahmekommission erwahrt die Prüfungsnoten und entscheidet über das Bestehen der Aufnahmeprüfung.
-1. 4. 16 - 92
+1. 7. 17 - 97
 
 3
 
@@ -221,7 +221,7 @@ erscheint oder das Auswahlverfahren abbricht.
 3 Die Aufnahmekommission entscheidet über die Anerkennung des
 Verhinderungsgrunds.
 
-1. 4. 16 - 92
+1. 7. 17 - 97
 
 5
 
@@ -257,30 +257,51 @@ Gültigkeitsdauer
 
 § 22. Die Zulassung zum Studium für Quereinsteigende ist während zwei Jahren nach dem Zulassungsentscheid der Aufnahmekommission möglich. Die Frist kann durch die Ressortleitung Aufnahmeverfahren aus wichtigen Gründen erstreckt werden.
 
-D. Immatrikulationsverfahren
-Anmeldung
+D. Zulassung zum konsekutiven Masterstudiengang Sekundarstufe I4
+Zulassung
+für Primarlehrpersonen
 
-§ 23. 1 Das Immatrikulationsverfahren wird mit der schriftlichen
-Anmeldung eröffnet. Das Prorektorat Ausbildung legt die Termine
-sowie weitere Einzelheiten fest und veröffentlicht diese auf der Homepage.
-2 Eine verspätete Anmeldung kann nur unter Nachweis wichtiger
-Gründe erfolgen. Im Falle von Krankheit und Unfall ist ein ärztliches
-Zeugnis einzureichen.
-3 Die gleichzeitige Anmeldung in zwei verschiedene Studiengänge
-ist nicht gestattet.
+§ 22 a.4 1 Zum konsekutiven Masterstudiengang Sekundarstufe I
+für Primarlehrpersonen zugelassen sind:
+a. Inhaberinnen und Inhaber eines im Rahmen eines dreijährigen Studiums erworbenen Bachelorabschlusses für die Primarstufe oder
+die Kindergarten-Unterstufe,
+b. Inhaberinnen und Inhaber eines von der EDK anerkannten Lehrdiploms für die Primarstufe oder die Kindergarten-Unterstufe.
+2 Inhaberinnen und Inhaber eines altrechtlichen Lehrdiploms müssen zudem über eine mindestens dreijährige Unterrichtspraxis auf der
+Sekundarstufe I und/oder der Primarstufe bei einem Beschäftigungsgrad von mindestens 50 Stellenprozenten verfügen.
 
-Unterlagen
+Zulassung mit
+Fachbachelor
 
-§ 24. 1 Für die Anmeldung haben die Bewerberinnen und Bewerber der Kanzlei neben dem Anmeldeformular folgende Unterlagen
-einzureichen:
-a. den vollständigen Nachweis des bisherigen Bildungsweges mit entsprechenden Ausweisen,
-
+§ 22 b.4 1 Zum konsekutiven Masterstudiengang Sekundarstufe I
+für Personen mit Fachbachelor zugelassen sind Inhaberinnen und Inhaber eines Bachelorabschlusses auf Hochschulstufe in mindestens einem
+Unterrichtsfach der Sekundarstufe I.
 6
 
 Aufnahme- und Immatrikulationsverfahren an der PHZH
 
 414.412.1
 
+2 Eines der beiden Fächer, die im Masterstudiengang studiert werden, muss im Hochschulabschluss als Hauptfach enthalten sein.
+3 Enthält der Hochschulabschluss zwei Unterrichtsfächer der Sekundarstufe I, müssen in diesen beiden Fächern insgesamt mindestens
+100 ECTS-Punkte ausgewiesen werden, wovon mindestens 30 ECTSPunkte pro Fach.
+4 Enthält der Hochschulabschluss nur ein Unterrichtsfach der Sekundarstufe I, müssen in diesem Fach mindestens 80 ECTS-Punkte ausgewiesen werden.
+5 Die Aufnahmekommission entscheidet, für welche Fächer die Zulassung gilt. Enthält der Hochschulabschluss nur ein Fach oder deckt
+er nur Teile eines Faches ab, legt sie den Umfang von Auflagen im fachlich-fachwissenschaftlichen Bereich fest, die während des Studiums an
+der PHZH zu erfüllen sind.
+
+E.5 Immatrikulationsverfahren
+§ 23. 1 Das Immatrikulationsverfahren wird mit der schriftlichen An- und
+Anmeldung eröffnet. Das Prorektorat Ausbildung legt die Termine Abmeldung5
+sowie weitere Einzelheiten fest und veröffentlicht diese auf der Homepage. Abmeldungen sind schriftlich an die Kanzlei zu richten.5
+2 Eine verspätete Anmeldung kann nur unter Nachweis wichtiger
+Gründe erfolgen. Im Falle von Krankheit und Unfall ist ein ärztliches
+Zeugnis einzureichen.
+3 Die gleichzeitige Anmeldung in zwei verschiedene Studiengänge
+ist nicht gestattet.
+§ 24. 1 Für die Anmeldung haben die Bewerberinnen und Bewer- Unterlagen
+ber der Kanzlei neben dem Anmeldeformular folgende Unterlagen
+einzureichen:
+a. den vollständigen Nachweis des bisherigen Bildungsweges mit entsprechenden Ausweisen,
 b. den Zulassungsausweis (im Original oder in einer amtlich beglaubigten Abschrift),
 c. ein Passfoto,
 d. den Nachweis über die Bezahlung der Anmeldegebühr,
@@ -289,6 +310,14 @@ f. ein Arztzeugnis,
 g. eine persönliche Standortbestimmung in Bezug auf berufsrelevante
 Kompetenzen und die Berufsmotivation,
 h. weitere im Einzelfall verlangte Unterlagen.
+1. 7. 17 - 97
+
+7
+
+414.412.1
+
+Aufnahme- und Immatrikulationsverfahren an der PHZH
+
 2 Bewerberinnen und Bewerber für einen Studiengang für Quereinsteigende haben zusätzlich folgende Unterlagen einzureichen:
 a. Nachweis der Berufstätigkeit gemäss § 15 Abs. 1 lit. c,
 b. im Fall einer Anmeldung mit Nachweis einer gleichwertigen Ausbildung gemäss § 15 Abs. 2 ausführliche Unterlagen zu den Ausund Weiterbildungen und den berufsrelevanten Bildungsleistungen.
@@ -299,8 +328,12 @@ nach den Bestimmungen für das jeweilige Angebot.
 5 Für Unterlagen, die nicht in deutscher, französischer, italienischer
 oder englischer Sprache abgefasst sind, ist eine amtlich beglaubigte
 Übersetzung in einer der genannten Sprachen beizulegen.
-§ 25. 1 Die Bewerberinnen und Bewerber werden mit der Immat- Immatrikulation
-rikulation zum Studium zugelassen und erlangen die Berechtigung,
+6 Originale und beglaubigte Dokumente werden nach Verarbeitung
+der Anmeldung zurückgegeben.4
+
+Immatrikulation
+
+§ 25. 1 Die Bewerberinnen und Bewerber werden mit der Immatrikulation zum Studium zugelassen und erlangen die Berechtigung,
 Leistungen in Anspruch zu nehmen. Die Immatrikulation erfolgt, wenn
 die Zulassungsvoraussetzungen erfüllt sind, der Nachweis ausreichender Deutschkenntnisse erbracht und die Semestergebühr bezahlt ist.
 2 Die Studierenden sind verpflichtet, die Immatrikulation semesterweise zu bestätigen und die Semestergebühr zu bezahlen, solange
@@ -308,14 +341,6 @@ sie Leistungen beziehen.
 3 Die gleichzeitige Immatrikulation an mehr als einer Hochschule
 ist in der Regel nicht gestattet. Die Prorektorin oder der Prorektor
 Ausbildung kann in begründeten Fällen Ausnahmen gewähren.
-
-1. 4. 16 - 92
-
-7
-
-414.412.1
-
-Aufnahme- und Immatrikulationsverfahren an der PHZH
 
 Nachweis der
 Immatrikulation
@@ -329,31 +354,6 @@ nehmen, müssen sich mittels Legitimationskarte (CampusCard) ausweisen.
 § 27. 1 Die Studierenden sind verpflichtet, Änderungen von Namen,
 Zivilstand, Bürgerrecht und Bürgerort der Kanzlei unter Vorlage der
 Legitimationskarte und der entsprechenden amtlichen Dokumente persönlich zu melden.
-2 Adressänderungen sind innert zehn Tagen bekanntzugeben. Postzustellungen an die bisherige Adresse gelten als rechtmässig erfolgt,
-wenn die Adressänderung nicht fristgerecht angezeigt wurde.
-
-Studienunterbruch und
-Mobilitätsstudium
-
-§ 28. 1 Studierenden, die aus wichtigen Gründen wie Krankheit,
-Schwangerschaft, Militär- oder Zivildienst das Studium unterbrechen
-müssen, kann während maximal zwei Semestern Urlaub gewährt werden. Während des Studienunterbruchs bleiben die betreffenden Studierenden immatrikuliert; sie haben keine Semestergebühren zu entrichten. Über Urlaubsgesuche entscheidet die Abteilungsleitung. Gesuche
-sind schriftlich und unter Nachweis des Urlaubsgrundes so früh als
-möglich einzureichen.
-2 Während eines Mobilitätsstudiums an einer anderen Hochschule
-im In- oder Ausland von maximal zwei Semestern bleiben die betreffenden Studierenden immatrikuliert; sie haben die Semestergebühren
-weiterhin zu entrichten.
-
-Streichung der
-Immatrikulation
-
-§ 29. 1 Durch Streichung der Immatrikulation erlischt die Berechtigung, Leistungen in Anspruch zu nehmen. Eine Streichung aufgrund
-Abs. 2 lit. a und c bewirkt den definitiven Ausschluss von sämtlichen
-Aus- und Weiterbildungsangeboten.
-2 Die Streichung der Immatrikulation erfolgt nach einer schriftlichen
-Austrittserklärung des oder der Studierenden oder einem rechtskräftigen Abweisungsentscheid:
-a. der Rektorin oder des Rektors bei schwerwiegenden oder wiederholten Verstössen gegen die Disziplinarordnung,
-b. der Prorektoratsleitung Ausbildung wegen definitiven Ausschlusses infolge ungenügender Leistungen und ungenügender Eignungsbeurteilung während des Studiums,
 
 8
 
@@ -361,6 +361,25 @@ Aufnahme- und Immatrikulationsverfahren an der PHZH
 
 414.412.1
 
+2 Adressänderungen sind innert zehn Tagen bekanntzugeben. Postzustellungen an die bisherige Adresse gelten als rechtmässig erfolgt,
+wenn die Adressänderung nicht fristgerecht angezeigt wurde.
+
+§ 28. 1 Studierenden, die aus wichtigen Gründen wie Krankheit, StudienSchwangerschaft, Militär- oder Zivildienst das Studium unterbrechen unterbruch und
+müssen, kann während maximal zwei Semestern Urlaub gewährt wer- Mobilitätsstudium
+den. Während des Studienunterbruchs bleiben die betreffenden Studierenden immatrikuliert; sie haben keine Semestergebühren zu entrichten. Über Urlaubsgesuche entscheidet die Abteilungsleitung. Gesuche
+sind schriftlich und unter Nachweis des Urlaubsgrundes so früh als
+möglich einzureichen.
+2 Während eines Mobilitätsstudiums an einer anderen Hochschule
+im In- oder Ausland von maximal zwei Semestern bleiben die betreffenden Studierenden immatrikuliert; sie haben die Semestergebühren
+weiterhin zu entrichten.
+§ 29. 1 Durch Streichung der Immatrikulation erlischt die Berech- Streichung der
+tigung, Leistungen in Anspruch zu nehmen. Eine Streichung aufgrund Immatrikulation
+Abs. 2 lit. a und c bewirkt den definitiven Ausschluss von sämtlichen
+Aus- und Weiterbildungsangeboten.
+2 Die Streichung der Immatrikulation erfolgt nach einer schriftlichen
+Austrittserklärung des oder der Studierenden oder einem rechtskräftigen Abweisungsentscheid:
+a. der Rektorin oder des Rektors bei schwerwiegenden oder wiederholten Verstössen gegen die Disziplinarordnung,
+b. der Prorektoratsleitung Ausbildung wegen definitiven Ausschlusses infolge ungenügender Leistungen und ungenügender Eignungsbeurteilung während des Studiums,
 c. der Prorektorin oder des Prorektors Ausbildung wegen Nichtbezahlens der Semestergebühr trotz Mahnung,
 d. der Prorektoratsleitung Ausbildung wegen Studienverzichts trotz
 Immatrikulation.
@@ -370,8 +389,12 @@ Immatrikulation.
 OS 71, 24; Begründung siehe ABl 2015-12-24.
 Inkrafttreten: 1. März 2016.
 3 LS 414.101.
+4 Eingefügt durch B vom 22. Februar 2017 (OS 72, 178; ABl 2017-03-03). In Kraft
+seit 1. Mai 2017.
+5 Fassung gemäss B vom 22. Februar 2017 (OS 72, 178; ABl 2017-03-03). In Kraft
+seit 1. Mai 2017.
 2
 
-1. 4. 16 - 92
+1. 7. 17 - 97
 
 9
