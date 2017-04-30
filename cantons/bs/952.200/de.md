@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "952.200"
 title: "Verordnung über den Strassenverkehr"
 lang: "de"
-version: "2017-02-26"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/952.200/versions/4087/show_as_json"
+version: "2017-05-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/952.200/versions/4133/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3829"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Strassenverkehr
 
 (Strassenverkehrsverordnung, StVO)
 
-Vom 17. Mai 2011 (Stand 26. Februar 2017)
+Vom 17. Mai 2011 (Stand 1. Mai 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -219,7 +219,7 @@ Bewilligungen, Bestätigungen und Bescheinigungen im Zusammenhang mit der Zulass
 - 1. Bewilligung als Moderatorin oder Moderator von Weiterbildungskursen für Motorfahrzeuglenkerinnen und -lenker
 - 2. Ausbildungsbewilligung für Lastwagenführer-Lehrlinge
 - 3. Fahrberechtigung für Weiterbildungskurse pro Kurstag
-- 4. Erteilung der Bewilligung für Taxihalter und -halterinnen oder der Kollektivfahrzeugausweise (Händlerschilder)
+- 4. \* Erteilung der Kollektivfahrzeugausweise (Händlerschilder)
 
 <sup>6</sup> *F. Motorfahrräder* \*
 
@@ -335,7 +335,7 @@ Bewilligungen, Bestätigungen und Bescheinigungen im Zusammenhang mit der Zulass
 | a) Wiedereinlösung, pro Schild | 20 |
 | b) Verlängerung der Hinterlegungsfrist | 30 |
 | 4. Behandlungsgebühr für Gesuche: |  |
-| a) um Erteilung der Bewilligung für Taxihalter und -halterinnen oder der Kollektivfahrzeugausweise (Händlerschilder) | 200 |
+| a) um Erteilung der Kollektivfahrzeugausweise (Händlerschilder) \* | 200 |
 | b) um Erteilung zusätzlicher entsprechender Bewilligungen | 100 |
 | c) um Umschreibung eines ausländischen Führerausweises | 65 |
 | d) um Erteilung eines Lernfahrausweises und um Zulassung zum Strassenverkehr, ausgenommen Zulassung für die Spezialkategorie M | 50 |
@@ -346,7 +346,7 @@ Bewilligungen, Bestätigungen und Bescheinigungen im Zusammenhang mit der Zulass
 | i) um zweite oder weitere Verschiebung eines Termins zur amtlichen Prüfung eines Fahrzeuges oder um Zulassung zur Prüfung in einem anderen Kanton/im Ausland | 30 |
 | 5. Spruchgebühr für den Erlass einer Verfügung: |  |
 | a) des Administrativmassnahmenrechts \* | bis 700 |
-| b) des kantonalen Taxiwesens \* | bis 700 |
+| b) ... \* | ... |
 | c) von Verkehrszulassungs- und Entzugsverfahren gestützt auf das kantonale und eidgenössische Strassenverkehrsrecht \* | bis 700 |
 | d) bei Verfügungen auf Verlangen im Zusammenhang mit kantonalem und eidgenössischem Recht \* | bis 400 |
 | 6. Abgabe von Adressen, Erteilung von Auskünften | 2 bis 20 |
@@ -524,7 +524,6 @@ KB 25.05.2011
 | 25.10.2016 | 30.10.2016 | § 22 Abs. 1, Tabelle, "11. Ausnahmebewilligungen gemäss SDR:" | umbenannt | KB 29.10.2016 |
 | 25.10.2016 | 30.10.2016 | § 22 Abs. 1, Tabelle, "d) ..." | umbenannt | KB 29.10.2016 |
 | 25.10.2016 | 30.10.2016 | § 23 Abs. 1, Tabelle, "a) des Administrativmassnahmenrechts" | umbenannt | KB 29.10.2016 |
-| 25.10.2016 | 30.10.2016 | § 23 Abs. 1, Tabelle, "b) des kantonalen Taxiwesens" | umbenannt | KB 29.10.2016 |
 | 25.10.2016 | 30.10.2016 | § 23 Abs. 1, Tabelle, "c) von Verkehrszulassungs- und Entzugsverfahren gestützt auf das kantonale und eidgenössische Strassenverkehrsrecht" | eingefügt | KB 29.10.2016 |
 | 25.10.2016 | 30.10.2016 | § 23 Abs. 1, Tabelle, "d) bei Verfügungen auf Verlangen im Zusammenhang mit kantonalem und eidgenössischem Recht" | eingefügt | KB 29.10.2016 |
 | 25.10.2016 | 30.10.2016 | § 23 Abs. 1, Tabelle, "e) Polizeilicher Verwaltungsaufwand beim Überführen von Kleinmotorrädern, Motorrädern und Motorwagen sowie beim Abschleppen und Sicherstellen nach lit. b." | umbenannt | KB 29.10.2016 |
@@ -543,6 +542,9 @@ KB 25.05.2011
 | 14.02.2017 | 26.02.2017 | § 15 Abs. 2 | aufgehoben | KB 25.02.2017 |
 | 14.02.2017 | 26.02.2017 | § 16 | aufgehoben | KB 25.02.2017 |
 | 14.02.2017 | 26.02.2017 | § 18 | aufgehoben | KB 25.02.2017 |
+| 25.04.2017 | 01.05.2017 | § 21 Abs. 5, lit. 4. | geändert | KB 29.04.2017 |
+| 25.04.2017 | 01.05.2017 | § 23 Abs. 1, Tabelle, "a) um Erteilung der Kollektivfahrzeugausweise (Händlerschilder)" | umbenannt | KB 29.04.2017 |
+| 25.04.2017 | 01.05.2017 | § 23 Abs. 1, Tabelle, "b) ..." | aufgehoben | KB 29.04.2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -570,6 +572,7 @@ KB 25.05.2011
 | § 19 | 25.10.2016 | 30.10.2016 | aufgehoben | KB 29.10.2016 |
 | § 20 | 25.10.2016 | 30.10.2016 | aufgehoben | KB 29.10.2016 |
 | § 21 Abs. 2, lit. 11. | 25.10.2016 | 30.10.2016 | eingefügt | KB 29.10.2016 |
+| § 21 Abs. 5, lit. 4. | 25.04.2017 | 01.05.2017 | geändert | KB 29.04.2017 |
 | § 21 Abs. 6 | 25.10.2016 | 30.10.2016 | geändert | KB 29.10.2016 |
 | § 21 Abs. 6, lit. 1., a) | 25.10.2016 | 30.10.2016 | aufgehoben | KB 29.10.2016 |
 | § 22 Abs. 1, Tabelle, "1. a) Grundgebühr für Ausnahmefahrzeuge und Ausnahmetransporte (Art. 78 und 79 VRV)" / "Einzelbewilligung CHF" | 25.10.2016 | 30.10.2016 | geändert | KB 29.10.2016 |
@@ -588,8 +591,9 @@ KB 25.05.2011
 | § 22 Abs. 1, Tabelle, "11. Ausnahmebewilligungen gemäss SDR:" | 25.10.2016 | 30.10.2016 | umbenannt | KB 29.10.2016 |
 | § 22 Abs. 1, Tabelle, "11. Ausnahmebewilligungen gemäss SDR:" | 25.10.2016 | 30.10.2016 | umbenannt | KB 29.10.2016 |
 | § 22 Abs. 1, Tabelle, "d) ..." | 25.10.2016 | 30.10.2016 | umbenannt | KB 29.10.2016 |
+| § 23 Abs. 1, Tabelle, "a) um Erteilung der Kollektivfahrzeugausweise (Händlerschilder)" | 25.04.2017 | 01.05.2017 | umbenannt | KB 29.04.2017 |
 | § 23 Abs. 1, Tabelle, "a) des Administrativmassnahmenrechts" | 25.10.2016 | 30.10.2016 | umbenannt | KB 29.10.2016 |
-| § 23 Abs. 1, Tabelle, "b) des kantonalen Taxiwesens" | 25.10.2016 | 30.10.2016 | umbenannt | KB 29.10.2016 |
+| § 23 Abs. 1, Tabelle, "b) ..." | 25.04.2017 | 01.05.2017 | aufgehoben | KB 29.04.2017 |
 | § 23 Abs. 1, Tabelle, "c) von Verkehrszulassungs- und Entzugsverfahren gestützt auf das kantonale und eidgenössische Strassenverkehrsrecht" | 25.10.2016 | 30.10.2016 | eingefügt | KB 29.10.2016 |
 | § 23 Abs. 1, Tabelle, "d) bei Verfügungen auf Verlangen im Zusammenhang mit kantonalem und eidgenössischem Recht" | 25.10.2016 | 30.10.2016 | eingefügt | KB 29.10.2016 |
 | § 23 Abs. 1, Tabelle, "e) Polizeilicher Verwaltungsaufwand beim Überführen von Kleinmotorrädern, Motorrädern und Motorwagen sowie beim Abschleppen und Sicherstellen nach lit. b." | 25.10.2016 | 30.10.2016 | umbenannt | KB 29.10.2016 |
