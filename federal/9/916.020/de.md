@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/752"
 title: "Verordnung vom 23. November 2005 über die Primärproduktion (VPrP)"
 short: "VPrP"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20140101-de-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20170501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.020
 
 (VPrP)
-vom 23. November 2005 (Stand am 1. Januar 2014)
+vom 23. November 2005 (Stand am 1. Mai 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15 Absatz 3 und 37 des Lebensmittelgesetzes
@@ -24,6 +24,7 @@ vom 9. Oktober 19921,
 gestützt auf die Artikel 159a, 177 und 181 Absatz 3 des Landwirtschaftsgesetzes
 vom 29. April 19982,
 verordnet:
+
 Art. 1
 
 Geltungsbereich
@@ -68,7 +69,9 @@ bestimmt sind.
 
 AS 2005 5545
 1
-SR 817.0
+[AS 1995 1469, 1996 1725 Anhang Ziff. 3, 1998 3033 Anhang Ziff. 5, 2001 2790 Anhang Ziff. 5, 2002 775, 2003 4803 Anhang Ziff. 6, 2005 971, 2006 2197 Anhang Ziff. 94
+2363 Ziff. II, 2008 785, 2011 5227 Ziff. I 2.8, 2013 3095 Anhang 1 Ziff. 3. AS 2017 249
+Anhang Ziff. I]. Siehe heute: das BG vom 20. Juni 2014 (SR 817.0).
 2
 SR 910.1
 3
@@ -228,8 +231,9 @@ engeren Bezug zu den betreffenden übertragenen Aufgaben akkreditiert sind und d
 10
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-Der Text dieser Norm kann bezogen werden bei der Schweizerischen NormenVereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Der Text dieser Norm kann eingesehen und bezogen werden bei der Schweizerischen
+Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 
 3
 
@@ -251,18 +255,19 @@ Anforderungen an die Kontrollen
 
 1 Die Häufigkeit und die Koordination der Kontrollen richten sich nach der Verord-
 
-nung vom 23. Oktober 201312 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben.13
+nung vom 16. Dezember 201612 über den nationalen Kontrollplan der Lebensmittelkette und Gebrauchsgegenstände und nach der Verordnung vom 23. Oktober 201313
+über die Koordination der Kontrollen auf Landwirtschaftsbetrieben.14
 1bis Die zuständigen kantonalen Behörden sorgen dafür, dass die Kontrolldaten im
 zentralen Informationssystem nach Artikel 165d des Landwirtschaftsgesetzes vom
-29. April 1998 erfasst oder dahin übermittelt werden.14
+29. April 1998 erfasst oder dahin übermittelt werden.15
 2 Die Kontrolleurinnen und Kontrolleure müssen von den Betrieben, die sie kontrol-
 
 lieren, unabhängig sein. In den Fällen nach Artikel 10 des Bundesgesetzes vom
-20. Dezember 196815 über was Verwaltungsstrafverfahren müssen sie in den Ausstand treten.
+20. Dezember 196816 über was Verwaltungsstrafverfahren müssen sie in den Ausstand treten.
 3 Die zuständigen kantonalen Stellen ordnen angemessene Massnahmen an, wenn
 
 die Bestimmungen dieser Verordnung nicht beachtet werden.
-Art. 916
+Art. 917
 
 Zuständigkeit der Bundesämter
 
@@ -272,28 +277,26 @@ Bundesamt für Landwirtschaft beaufsichtigt in Zusammenarbeit mit dem
 Bundesamt für Lebensmittelsicherheit und Veterinärwesen den Vollzug der Vorschriften über die Primärproduktion in den Kantonen. Es kann nach Anhörung der
 zuständigen kantonalen Behörden Weisungen betreffend die Kontrolle erlassen.
 Vorbehalten bleibt Artikel 16 der Milchprüfungsverordnung vom 20. Oktober
-201017.
-
-2 Das Bundesamt für Landwirtschaft erstellt gemeinsam mit dem Bundesamt für
-
-Lebensmittelsicherheit und Veterinärwesen und nach Anhörung der zuständigen
-kantonalen Behörden einen mehrjährigen nationalen Kontrollplan.
+201018.
 
 11
 12
 13
 14
+
 15
 16
 17
+18
 
 4
 
 Fassung gemäss Anhang 2 Ziff. 5 der Kontrollkoordinationsverordnung vom
 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
+SR 817.032
 SR 910.15
-Fassung gemäss Anhang 3 Ziff. 3 der V vom 23. Okt. 2013 über die Koordination der
-Kontrollen auf Landwirtschaftsbetrieben, in Kraft seit 1. Jan. 2014 (AS 2013 3867).
+Fassung gemäss Anhang 3 Ziff. 5 der V vom 16. Dez. 2016 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Mai 2017
+(AS 2017 339).
 Eingefügt durch Anhang 3 Ziff. 3 der V vom 23. Okt. 2013 über die Koordination der
 Kontrollen auf Landwirtschaftsbetrieben, in Kraft seit 1. Jan. 2014 (AS 2013 3867).
 SR 172.021
@@ -302,16 +305,20 @@ SR 916.351.0
 
 Primärproduktion. V
 
-Art. 10
-
 916.020
+
+2 Das Bundesamt für Landwirtschaft erstellt gemeinsam mit dem Bundesamt für
+
+Lebensmittelsicherheit und Veterinärwesen und nach Anhörung der zuständigen
+kantonalen Behörden einen mehrjährigen nationalen Kontrollplan.
+Art. 10
 
 Notfallpläne
 
 1 Das Bundesamt für Landwirtschaft erstellt gemeinsam mit dem Bundesamt für
 
 Lebensmittelsicherheit und Veterinärwesen und nach Anhörung der zuständigen
-kantonalen Behörden sowie der Oberzolldirektion Notfallpläne für das Krisenmanagement. Diese enthalten insbesondere Informationen über:18
+kantonalen Behörden sowie der Oberzolldirektion Notfallpläne für das Krisenmanagement. Diese enthalten insbesondere Informationen über:19
 a.
 
 die Amtsstellen und Organisationen, die zu beteiligen sind;
@@ -328,15 +335,15 @@ die Verfahren des Informationsaustauschs zwischen den beteiligten Amtsstellen un
 
 rischen Änderungen in der zuständigen Behörde und anhand von Erkenntnissen, die
 unter anderem aus Übungen für den Krisenfall gewonnen werden.
-Art. 1119
+Art. 1120
 Art. 12
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-18
 19
+20
 
 Fassung gemäss Ziff. I 11 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
 Aufgehoben durch Ziff. IV 63 der V vom 22. Aug. 2007 zur formellen Bereinigung des
