@@ -3,180 +3,110 @@ jurisdiction: "FR"
 number: "914.10.66"
 title: "Verordnung über die Prämien und Gebühren für die Entsorgung tierischer Abfälle"
 lang: "de"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/29605/de"
+version: "2017-05-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.10.66/versions/7448/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6207"
-format: "pdf"
+format: "lexwork"
 ---
 
 914.10.66
-Verordnung
-vom 25. April 2016
 
-über die Prämien und Gebühren für die Entsorgung
-tierischer Abfälle
+Verordnung über die Prämien und Gebühren für die Entsorgung tierischer Abfälle
+
+vom 28.03.2017 (Fassung in Kraft getreten am 01.05.2017)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf Artikel 13 des Ausführungsgesetzes vom 22. Mai 1997 zur
-Bundesgesetzgebung über die Entsorgung tierischer Abfälle;
-gestützt auf die Änderung vom 22. März 2016 der Ausführungsverordnung
-zum Gesetz über die Nutztierversicherung;
-gestützt auf die Stellungnahme der Verwaltungskommission der
-Nutztierversicherungsanstalt (Sanima) vom 24. Februar 2016;
-auf Antrag der Direktion der Institutionen und der Land- und
-Forstwirtschaft,
+
+gestützt auf Artikel 13 des Ausführungsgesetzes vom 22. Mai 1997 zur Bundesgesetzgebung über die Entsorgung tierischer Abfälle;
+
+gestützt auf die Ausführungsverordnung vom 3. November 2003 zum Gesetz über die Nutztierversicherung;
+
+gestützt auf die Stellungnahme der Verwaltungskommission der Nutztierversicherungsanstalt (Sanima) vom 24. Februar 2017;
+
+auf Antrag der Direktion der Institutionen und der Land- und Forstwirtschaft,
 
 beschliesst:
-Art. 1
-Bei der Sanima versicherte Tiere
-Die Entsorgungsprämien der Halter von Tieren, die obligatorisch bei der
-Sanima versichert sind, werden wie folgt festgesetzt:
-Fr./Tier
 
-a) Rindviehgattung
-– bis 160 Tage alte Tiere
-– 160 bis 730 Tage alte Tiere
-– über 730 Tage alte Tiere
-b) Pferdegattung
-– Equiden bis 30 Monate sowie Ponys, Kleinpferde
-und Esel
-– Pferde, Maultiere und Maulesel über 30 Monate
-c) Schweinegattung
-– Mutterschweine (einschliesslich Saugferkel)
-– abgesetzte Ferkel (9–25 kg)
+###### Art. 1 Bei der Sanima versicherte Tiere
 
-2.30
-3.45
-5.25
+<sup>1</sup> Die Entsorgungsprämien der Halter von Tieren, die obligatorisch bei der Sanima versichert sind, werden wie folgt festgesetzt (pro Tier):
 
-3.30
-6.60
-6.00
-1.20
-1
+- a) Rindviehgattung
+  -  bis 160 Tage alte Tiere:
+  -  160 bis 730 Tage alte Tiere:
+  -  über 730 Tage alte Tiere:
+- b) Pferdegattung
+  -  Equiden bis 30 Monate sowie Ponys, Kleinpferde und Esel:
+  -  Pferde, Maultiere und Maulesel über 30 Monate:
+- c) Schweinegattung
+  -  Mutterschweine (einschliesslich Saugferkel):
+  -  abgesetzte Ferkel (9–25 kg):
+  -  alle anderen Schweine:
+- d) Schafgattung
+  -  Jungschafe bis 1-jährig:
+  -  Schafe und Widder über 1-jährig:
+- e) Ziegengattung
+  -  Jungziegen bis 1-jährig sowie Zwergziegen:
+  -  Ziegen und Ziegenböcke über 1-jährig:
+- f) Damhirsche und Rothirsche in Gehegen
+  -  Damhirsche jeden Alters:
+  -  Rothirsche jeden Alters:
+- g) Lamas und Alpakas
+  -  Lamas bis 2-jährig:
+  -  Lamas über 2-jährig:
+  -  Alpakas bis 2-jährig:
+  -  Alpakas über 2-jährig:
+- h) Geflügel
+  -  Truthühner und Gänse jeden Alters:
+  -  Junghennen, Junghähne und Küken (ohne Mastpoulets): Fr.
+  -  Legehennen, Zuchthennen und -hähne (Lege- und Mastlinien):
+  -  Mastpoulets jeden Alters
+  -  Standardrasse:
+  -  langsam wachsende Rasse:
+  -  Wachteln:
+  -  andere Kategorien von Hausgeflügel (in Gefangenschaft gehaltenes Geflügel):
+- i) Fische aus Fischzuchten, pro 100 kg:
 
-Entsorgung tierischer Abfälle, Prämien und Gebühren – V
+###### Art. 2 Übrige Tiere
 
-914.10.66
+<sup>1</sup> Bei den übrigen Tieren (z.B. Bisons, Strausse usw.) wird die Entsorgungsgebühr nach dem tatsächlichen Gewicht der in die Sammelstellen gelieferten tierischen Abfälle berechnet.
 
-– alle anderen Schweine
-Schafgattung
-– Jungschafe bis 1-jährig
-– Schafe und Widder über 1-jährig
-Ziegengattung
-– Jungziegen bis 1-jährig sowie Zwergziegen
-– Ziegen und Ziegenböcke über 1-jährig
-Damhirsche und Rothirsche in Gehegen
-– Damhirsche jeden Alters
-– Rothirsche jeden Alters
-Lamas und Alpakas
-– Lamas bis 2-jährig
-– Lamas über 2-jährig
-– Alpakas bis 2-jährig
-– Alpakas über 2-jährig
-Geflügel
-– Truthühner jeden Alters
-– Junghennen, Junghähne und Küken
-(ohne Mastpoulets)
-– Legehennen, Zuchthennen und -hähne
-(Lege- und Mastlinien)
-– Mastpoulets jeden Alters
-• Standardrasse
-• langsam wachsende Rasse
+<sup>2</sup> Die Entsorgungsgebühr beträgt 0.60 Fr./kg.
 
-1.20
+###### Art. 3 Schlachtabfälle
 
-d)
+<sup>1</sup> Die Entsorgungsgebühr für Schlachtabfälle und Knochen (ebenfalls diejenigen von Notschlachtungen) wird nach dem tatsächlichen Gewicht der in die Sammelstellen gelieferten Abfälle berechnet.
 
-e)
+<sup>2</sup> Die Entsorgungsgebühr beträgt 0.60 Fr./kg.
 
-f)
+###### Art. 4 Gebührenbefreiung
 
-g)
+<sup>1</sup> Für die Entsorgung von Kadavern von Hunden oder anderen kleinen Haustieren und einheimischer wildlebender Tiere wird von den Haltern keine Entsorgungsgebühr erhoben.
 
-h)
+###### Art. 5 Tierische Abfälle aus einem anderen Kanton
 
-0.65
-1.65
-0.50
-1.40
-1.50
-2.00
-1.50
-2.50
-1.00
-1.50
-0.088
-0.022
-0.044
-0.044
-0.022
-Fr./100 kg
+<sup>1</sup> Bei allen Abfällen, die aus einem anderen Kanton stammen, wird die Entsorgungsgebühr nach dem tatsächlichen Gewicht der in die Sammelstellen gelieferten Abfälle berechnet.
 
-i) Fische aus Fischzuchten
-Art. 2
+<sup>2</sup> Die Entsorgungsgebühr beträgt 0.80 Fr./kg.
 
-2.75
+###### Art. 6 Aufhebung bisherigen Rechts
 
-Übrige Tiere
+<sup>1</sup> Die Verordnung vom 25. April 2016 über die Prämien und Gebühren für die Entsorgung tierischer Abfälle (SGF 914.10.66) wird aufgehoben.
 
-1
+###### Art. 7 Inkrafttreten
 
-Bei den übrigen Tieren (z. B. Bisons, Strausse usw.) wird die
-Entsorgungsgebühr nach dem tatsächlichen Gewicht der in die
-Sammelstellen gelieferten tierischen Abfälle berechnet.
-Fr./kg
-2 Die Entsorgungsgebühr beträgt
+<sup>1</sup> Diese Verordnung tritt am 1. Mai 2017 in Kraft.
 
-0.60
+2017_029
 
-2
+# Änderungstabelle – Nach Beschlussdatum
 
-Entsorgung tierischer Abfälle, Prämien und Gebühren – V
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 28.03.2017 | Erlass | Grunderlass | 01.05.2017 | 2017_029 |
 
-Art. 3
+# Änderungstabelle – Nach Artikel
 
-914.10.66
-
-Schlachtabfälle
-
-1
-
-Die Entsorgungsgebühr für Schlachtabfälle und Knochen (ebenfalls
-diejenigen von Notschlachtungen) wird nach dem tatsächlichen Gewicht
-der in die Sammelstellen gelieferten Abfälle berechnet.
-Fr./kg
-2 Die Entsorgungsgebühr beträgt
-
-Art. 4
-
-0.60
-
-Gebührenbefreiung
-
-Für die Entsorgung von Kadavern von Hunden oder anderen kleinen
-Haustieren und einheimischer wildlebender Tiere wird von den Haltern
-keine Entsorgungsgebühr erhoben.
-Art. 5
-Tierische Abfälle aus einem anderen Kanton
-1 Bei allen Abfällen, die aus einem anderen Kanton stammen, wird die
-Entsorgungsgebühr nach dem tatsächlichen Gewicht der in die
-Sammelstellen gelieferten Abfälle berechnet.
-Fr./kg
-2 Die Entsorgungsgebühr beträgt
-
-Art. 6
-
-0.80
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 16. April 2013 über die Prämien und Gebühren für
-die Entsorgung tierischer Abfälle (SGF 914.10.66) wird aufgehoben.
-Art. 7
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Mai 2016 in Kraft.
-
-3
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 28.03.2017 | 01.05.2017 | 2017_029 |
