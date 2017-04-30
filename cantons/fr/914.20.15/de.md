@@ -3,218 +3,202 @@ jurisdiction: "FR"
 number: "914.20.15"
 title: "Verordnung über die Prämien der Sanima und die Höchstbeträge des Schätzungswerts der versicherten Tiergattungen für die jährliche Versicherungsperiode"
 lang: "de"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/26958/de"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/26966/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5847"
 format: "pdf"
 ---
 
 914.20.15
-Verordnung
-vom 25. April 2016
-
-über die Prämien der Sanima und die Höchstbeträge des
-Schätzungswerts der versicherten Tiergattungen für die
-jährliche Versicherungsperiode
+Verordnung über die Prämien der Sanima und die
+Höchstbeträge des Schätzungswerts der versicherten
+Tiergattungen für die jährliche Versicherungsperiode
+vom 28.03.2017 (Fassung in Kraft getreten am 01.05.2017)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 26 Abs. 6, 27 und 31 Abs. 2 des Gesetzes vom
 13. Februar 2003 über die Nutztierversicherung (NTVG);
-gestützt auf die Änderung vom 22. März 2016 der Ausführungsverordnung
-zum Gesetz über die Nutztierversicherung;
-gestützt auf die Stellungnahme der Verwaltungskommission der
-Nutztierversicherungsanstalt (Sanima) vom 24. Februar 2016;
-auf Antrag der Direktion der Institutionen und der Land- und
-Forstwirtschaft,
+gestützt auf die Ausführungsverordnung vom 3. November 2003 zum Gesetz über die Nutztierversicherung;
+gestützt auf die Stellungnahme der Verwaltungskommission der Nutztier versicherungsanstalt (Sanima) vom 24. Februar 2017;
+auf Antrag der Direktion der Institutionen und der Land- und Forstwirtschaft,
 
 beschliesst:
 Art. 1
 
-Prämien für die verschiedenen Tiergattungen
-(Art. 26 Abs. 6 NTVG)
-1 Die jährlichen Versicherungsprämien werden wie folgt festgesetzt;
-Absatz 2 dieses Artikels bleibt vorbehalten:
-Fr./Tier
-
-a) Rindviehgattung
-– bis 160 Tage alte Tiere
-– 160 bis 730 Tage alte Tiere
-– über 730 Tage alte Tiere
-b) Pferdegattung
-– Equiden bis 30 Monate sowie Ponys, Kleinpferde
-und Esel
-– Pferde, Maultiere und Maulesel über 30 Monate
-c) Schweinegattung
-
-6.–
-7.50
-10.35
-
-1.65
-2.75
-
+Prämien für die verschiedenen Tiergattungen (Art. 26 Abs. 6
+NTVG)
 1
+Die jährlichen Versicherungsprämien werden wie folgt festgesetzt (pro
+Tier); Absatz 2 dieses Artikels bleibt vorbehalten:
+a) Rindviehgattung
+1.
+bis 160 Tage alte Tiere: Fr. 6.00
+2.
+160 bis 730 Tage alte Tiere: Fr. 7.50
+3.
+über 730 Tage alte Tiere: Fr. 10.35
+b) Pferdegattung
+1.
+Equiden bis 30 Monate sowie Ponys, Kleinpferde und Esel:
+Fr. 1.65
+2.
+Pferde, Maultiere und Maulesel über 30 Monate: Fr. 2.75
+c) Schweinegattung
+1.
+Mutterschweine (einschliesslich Saugferkel): Fr. 2.40
+2.
+abgesetzte Ferkel (9–25 kg): Fr. 0.70
+1
+
+914.20.15
 
 Prämien der Sanima – V
 
-d)
-
-e)
-
+3.
+alle anderen Schweine: Fr. 0.95
+d) Schafgattung
+1.
+Jungschafe bis 1-jährig: Fr. 1.20
+2.
+Schafe und Widder über 1-jährig: Fr. 3.25
+e) Ziegengattung
+1.
+Jungziegen bis 1-jährig sowie Zwergziegen: Fr. 1.20
+2.
+Ziegen und Ziegenböcke über 1-jährig: Fr. 3.25
 f)
-
-g)
-
-h)
-
-– Mutterschweine (einschliesslich Saugferkel)
-– abgesetzte Ferkel (9–25 kg)
-– alle anderen Schweine
-Schafgattung
-– Jungschafe bis 1-jährig
-– Schafe und Widder über 1-jährig
-Ziegengattung
-– Jungziegen bis 1-jährig sowie Zwergziegen
-– Ziegen und Ziegenböcke über 1-jährig
 Damhirsche und Rothirsche in Gehegen
-– Damhirsche jeden Alters
-– Rothirsche jeden Alters
-Lamas und Alpakas
-– Lamas bis 2-jährig
-– Lamas über 2-jährig
-– Alpakas bis 2-jährig
-– Alpakas über 2-jährig
-Geflügel
-– Truthühner jeden Alters
-– Junghennen, Junghähne und Küken
-(ohne Mastpoulets)
-– Legehennen, Zuchthennen und -hähne
-(Lege- und Mastlinien)
-– Mastpoulets jeden Alters
-
-914.20.15
-2.40
-0.70
-0.95
-1.20
-3.25
-1.20
-3.25
-2.00
-3.35
-5.65
-8.35
-6.00
-9.00
-0.17
-0.045
-0.12
-0.045
-Fr./100 kg
-
-i) Fische aus Fischzuchten
-
-6.–
-Fr./Volk
-
-j) Bienen
-2 Die Mindestprämie beträgt:
-
-2.60
-
-a) für Personen, die ausschliesslich Bienen halten
-b) für die übrigen Tierhalterinnen und -halter
-
-15.–
-25.–
-
-Fr.
+1.
+Damhirsche jeden Alters: Fr. 2.00
+2.
+Rothirsche jeden Alters: Fr. 3.35
+g) Lamas und Alpakas
+1.
+Lamas bis 2-jährig: Fr. 5.65
+2.
+Lamas über 2-jährig: Fr. 8.35
+3.
+Alpakas bis 2-jährig: Fr. 6.00
+4.
+Alpakas über 2-jährig: Fr. 9.00
+h) Geflügel
+1.
+Truthühner und Gänse jeden Alters: Fr. 0.17
+2.
+Junghennen, Junghähne und Küken (ohne Mastpoulets):
+Fr. 0.045
+3.
+Legehennen, Zuchthennen und -hähne (Lege- und Mastlinien):
+Fr. 0.12
+4.
+Mastpoulets jeden Alters: Fr. 0.045
+5.
+Wachteln: Fr. 0.045
+6.
+andere Kategorien von Hausgeflügel (in Gefangenschaft gehaltenes Geflügel): Fr. 0.12
+i)
+Fische aus Fischzuchten, pro 100 kg: Fr. 6.00
+j)
+Bienen, pro Volk: Fr. 3.00
+2
+Die Mindestprämie beträgt:
+a) für Personen, die ausschliesslich Geflügel halten: Fr. 10.00
+b) für Personen, die ausschliesslich Bienen halten: Fr. 15.00
+c) für die übrigen Tierhalterinnen und -halter: Fr. 25.00
 
 2
 
-Prämien der Sanima – V
-
 914.20.15
+
+Prämien der Sanima – V
 
 Art. 2
 
-Prämien und Gebühren der Viehhändler
-(Art. 27 NTVG und 28 TiersV)
-1 Die Prämien für den üblichen Viehbestand der Viehhändlerinnen und
-Viehhändler werden von der Sanima einkassiert. Sie werden gemäss
-Artikel 1 festgelegt.
-2 Die Gebühr für die Haupt- oder Nebenpatente für Viehhändlerinnen und
+Prämien und Gebühren der Viehhändler (Art. 27 NTVG und 28
+TiersV)
+1
+Die Prämien für den üblichen Viehbestand der Viehhändlerinnen und Vieh händler werden von der Sanima einkassiert. Sie werden gemäss Artikel 1
+festgelegt.
+2
+Die Gebühr für die Haupt- oder Nebenpatente für Viehhändlerinnen und
 Viehhändler wird gemäss Artikel 28 der Tierseuchenverordnung vom
 8. April 2014 (TiersV) festgelegt und von der Sanima einkassiert.
 Art. 3
 
-Prämie der lokalen Kassen für die Rückversicherung bei der
-Sanima (Art. 26 Abs. 4 NTVG)
+Prämie der lokalen Kassen für die Rückversicherung bei der Sanima (Art. 26 Abs. 4 NTVG)
+1
 Die Prämie der lokalen Kassen, die bei der Sanima gegen das Risiko von
-ungeniessbarem Fleisch rückversichert sind, beträgt Fr. 5.50 pro
-versichertes Tier.
+ungeniessbarem Fleisch rückversichert sind, beträgt Fr. 5.50 pro versichertes Tier.
 Art. 4
 
-Höchstbeträge des Schätzungswerts der versicherten
-Tiergattungen (Art. 31 Abs. 2 NTVG)
-Der Schätzungswert darf die folgenden Höchstbeträge nicht überschreiten:
-Fr./Tier
-
-a)
-b)
-c)
-d)
-e)
+Höchstbeträge des Schätzungswerts der versicherten Tiergattungen (Art. 31 Abs. 2 NTVG)
+1
+Der Schätzungswert darf die folgenden Höchstbeträge nicht überschreiten
+(pro Tier):
+a) Rindviehgattung: Fr. 6000
+b) Pferdegattung: Fr. 8000
+c) Schweinegattung: Fr. 1400
+d) Schafgattung: Fr. 1000
+e) Ziegengattung: Fr. 1000
 f)
-g)
-h)
+Damhirsche und Rothirsche: Fr. 1000
+g) Lamas und Alpakas: Fr. 6000
+h) Geflügel (ohne Truthühner und Gänse): Fr. 35
 i)
-
-Rindviehgattung
-Pferdegattung
-Schweinegattung
-Schafgattung
-Ziegengattung
-Damhirsche und Rothirsche
-Lamas und Alpakas
-Geflügel (ohne Truthühner)
-Truthühner
-
-6 000.–
-8 000.–
-1 400.–
-1 000.–
-1 000.–
-1 000.–
-6 000.–
-35.–
-50.–
-Fr./kg
-
-j) Fische aus Fischzuchten
-
-5.–
-Fr./Volk
-
-k) Bienen
+Truthühner und Gänse: Fr. 50
+j)
+Fische aus Fischzuchten, pro kg: Fr. 5
+k) Bienen, pro Volk: Fr. 170
 Art. 5
-
-170.–
 Aufhebung bisherigen Rechts
-
-Die Verordnung vom 8. April 2014 über die Prämien der Sanima und die
+1
+Die Verordnung vom 25. April 2016 über die Prämien der Sanima und die
 Höchstbeträge des Schätzungswerts der versicherten Tiergattungen für die
 jährliche Versicherungsperiode (SGF 914.20.15) wird aufgehoben.
+
 3
+
+914.20.15
 
 Prämien der Sanima – V
 
 Art. 6
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. Mai 2017 in Kraft.
+
+4
 
 914.20.15
 
-Inkrafttreten
+Prämien der Sanima – V
 
-Diese Verordnung tritt am 1. Mai 2016 in Kraft.
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+28.03.2017
 
-4
+Berührtes Element
+Erlass
+
+Änderungstyp
+Grunderlass
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.05.2017
+2017_031
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+
+Änderungstyp
+Grunderlass
+
+Beschluss
+28.03.2017
+
+5
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.05.2017
+2017_031

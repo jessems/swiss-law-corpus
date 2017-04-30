@@ -3,221 +3,212 @@ jurisdiction: "FR"
 number: "914.20.15"
 title: "Verordnung über die Prämien der Sanima und die Höchstbeträge des Schätzungswerts der versicherten Tiergattungen für die jährliche Versicherungsperiode"
 lang: "fr"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/26958/fr"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/26966/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5847"
 format: "pdf"
 ---
 
 914.20.15
-Ordonnance
-du 25 avril 2016
+Ordonnance fixant, pour la période annuelle d'assurance,
+les primes dues à Sanima et les montants maximaux de la
+valeur estimative des espèces assurées
+du 28.03.2017 (version entrée en vigueur le 01.05.2017)
 
-fixant, pour la période annuelle d’assurance, les primes dues
-à Sanima et les montants maximaux de la valeur estimative
-des espèces assurées
+Le Conseil d'Etat du canton de Fribourg
+Vu les articles 26 al. 6, 27 et 31 al. 2 de la loi du 13 février 2003 sur l'assu rance des animaux de rente (LAAR);
+Vu l'ordonnance du 3 novembre 2003 d'exécution de la loi sur l'assurance
+des animaux de rente;
+Vu le préavis du 24 février 2017 de la commission administrative de l'Etablissement d'assurance des animaux de rente (ci-après: Sanima);
+Sur la proposition de la Direction des institutions, de l'agriculture et des forêts,
 
-Le Conseil d’Etat du canton de Fribourg
-Vu les articles 26 al. 6, 27 et 31 al. 2 de la loi du 13 février 2003 sur
-l’assurance des animaux de rente (LAAR) ;
-Vu la modification du 22 mars 2016 de l’ordonnance d’exécution de la loi
-sur l’assurance des animaux de rente ;
-Vu le préavis du 24 février 2016 de la commission administrative de
-l’Etablissement d’assurance des animaux de rente (ci-après : Sanima) ;
-Sur la proposition de la Direction des institutions, de l’agriculture et des
-forêts,
-
-Arrête :
+Arrête:
 Art. 1
 
-Primes pour les différentes espèces d’animaux
+Primes pour les différentes espèces d'animaux
 (art. 26 al. 6 LAAR)
-1 Sous réserve de l’alinéa 2 du présent article, les primes annuelles
-d’assurance sont fixées comme il suit :
-Fr./animal
-
-a) Espèce bovine
-– animaux jusqu’à 160 jours
-– animaux de plus de 160 jours jusqu’à 730 jours
-– animaux de plus de 730 jours
-b) Espèce chevaline
-– équidés jusqu’à 30 mois ainsi que poneys,
-petits chevaux et ânes
-– chevaux, mulets et bardots de plus de 30 mois
-c) Espèce porcine
-
-6.–
-7.50
-10.35
-
-1.65
-2.75
-
 1
+Sous réserve de l'alinéa 2 du présent article, les primes annuelles d'assurance sont fixées comme il suit (par animal):
+a) Espèce bovine
+1.
+animaux jusqu'à 160 jours: Fr. 6.00
+2.
+animaux de plus de 160 jours jusqu'à 730 jours: Fr. 7.50
+3.
+animaux de plus de 730 jours: Fr. 10.35
+b) Espèce chevaline
+1.
+équidés jusqu'à 30 mois ainsi que poneys, petits chevaux et ânes:
+Fr. 1.65
+2.
+chevaux, mulets et bardots de plus de 30 mois: Fr. 2.75
+c) Espèce porcine
+1.
+truies (y compris les porcelets non sevrés): Fr. 2.40
+2.
+porcelets sevrés (9 à 25 kg): Fr. 0.70
+1
+
+914.20.15
 
 Primes dues à Sanima – O
 
-d)
-
-e)
-
+3.
+autres porcs: Fr. 0.95
+d) Espèce ovine
+1.
+agneaux de moins de 1 an: Fr. 1.20
+2.
+brebis et béliers de plus de 1 an: Fr. 3.25
+e) Espèce caprine
+1.
+chevreaux de moins de 1 an et chèvres naines: Fr. 1.20
+2.
+chèvres et boucs de plus de 1 an: Fr. 3.25
 f)
-
-g)
-
-h)
-
-– truies (y compris les porcelets non sevrés)
-– porcelets sevrés (9 à 25 kg)
-– autres porcs
-Espèce ovine
-– agneaux de moins de 1 an
-– brebis et béliers de plus de 1 an
-Espèce caprine
-– chevreaux de moins de 1 an et chèvres naines
-– chèvres et boucs de plus de 1 an
 Daims et cerfs rouges détenus en enclos
-– daims de tout âge
-– cerfs rouges de tout âge
-Lamas et alpagas
-– lamas de moins de 2 ans
-– lamas de plus de 2 ans
-– alpagas de moins de 2 ans
-– alpagas de plus de 2 ans
-Volaille
-– dindes de tout âge
-– poulettes, jeunes coqs et poussins
-(sans les poulets de chair)
-– poules pondeuses, poules et coqs d’élevage
-(souches de ponte et de chair)
-– poulets de chair de tout âge
-
-914.20.15
-2.40
-0.70
-0.95
-1.20
-3.25
-1.20
-3.25
-2.00
-3.35
-5.65
-8.35
-6.00
-9.00
-0.17
-0.045
-0.12
-0.045
-Fr./100 kg
-
-i) Poissons élevés en pisciculture
-
-6.–
-Fr./colonie
-
-j) Abeilles
-2.60
-2 La prime d’assurance minimale acquittée par chaque détenteur est la
-suivante :
-Fr.
-
-a) Détenteurs de colonies d’abeilles uniquement
-
-15.–
+1.
+daims de tout âge: Fr. 2.00
+2.
+cerfs rouges de tout âge: Fr. 3.35
+g) Lamas et alpagas
+1.
+lamas de moins de 2 ans: Fr. 5.65
+2.
+lamas de plus de 2 ans: Fr. 8.35
+3.
+alpagas de moins de 2 ans: Fr. 6.00
+4.
+alpagas de plus de 2 ans: Fr. 9.00
+h) Volaille
+1.
+dindes de tout âge: Fr. 0.17
+2.
+poulettes, jeunes coqs et poussins (sans les poulets de chair):
+Fr. 0.045
+3.
+poules pondeuses, poules et coqs d'élevage (souches de ponte et
+de chair): Fr. 0.12
+4.
+poulets de chair de tout âge: Fr. 0.045
+5.
+cailles: Fr. 0.045
+6.
+autre volaille domestique (volaille détenue en captivité): Fr. 0.12
+i)
+Poissons élevés en pisciculture, par 100 kg: Fr. 6.00
+j)
+Abeilles, par colonie: Fr. 3.00
+2
+La prime minimale, y compris la prime d'élimination, acquittée par chaque
+détenteur est la suivante:
+a) Détenteurs de volaille uniquement: Fr. 10.00
+b) Détenteurs de colonies d'abeilles uniquement: Fr. 15.00
+c) Tous les autres détenteurs: Fr. 25.00
 
 2
 
-Primes dues à Sanima – O
-
-b) Tous les autres détenteurs
-
 914.20.15
-25.–
+
+Primes dues à Sanima – O
 
 Art. 2
 
-Primes et taxes dues par les marchands de bétail
-(art. 27 LAAR et 28 OEpiz)
-1 Les primes fondées sur l’effectif du bétail que les marchands et
-marchandes de bétail possèdent habituellement sont encaissées par Sanima.
-Elles sont fixées selon les critères de l’article 1.
-2 La taxe pour les patentes principales ou accessoires de marchand ou
-marchande de bétail est encaissée par Sanima et fixée conformément à
-l’article 28 de l’ordonnance du 8 avril 2014 sur les épizooties (OEpiz).
+Primes et taxes dues par les marchands de bétail (art. 27 LAAR
+et 28 OEpiz)
+1
+Les primes fondées sur l'effectif du bétail que les marchands et mar chandes de bétail possèdent habituellement sont encaissées par Sanima.
+Elles sont fixées selon les critères de l'article 1.
+2
+La taxe pour les patentes principales ou accessoires de marchand ou mar chande de bétail est encaissée par Sanima et fixée conformément à l'article
+28 de l'ordonnance du 8 avril 2014 sur les épizooties (OEpiz).
 Art. 3
 
 Prime due par les caisses locales réassurées auprès de Sanima
 (art. 26 al. 4 LAAR)
+1
 La prime due par les caisses locales réassurées contre le risque de viande
-impropre à la consommation auprès de Sanima s’élève à 5 fr. 50 par animal
+impropre à la consommation auprès de Sanima s'élève à 5 fr. 50 par animal
 assuré.
 Art. 4
 
-Montants maximaux de la valeur estimative des espèces
-assurées (art. 31 al. 2 LAAR)
-La valeur estimative des espèces assurées ne doit pas dépasser les montants
-maximaux suivants :
-Fr./animal
-
-a)
-b)
-c)
-d)
-e)
+Montants maximaux de la valeur estimative des espèces assurées (art. 31 al. 2 LAAR)
+1
+La valeur estimative des espèces assurées ne doit pas dépasser les mon tants maximaux suivants (par animal):
+a) Espèce bovine: Fr. 6000
+b) Espèce chevaline: Fr. 8000
+c) Espèce porcine: Fr. 1400
+d) Espèce ovine: Fr. 1000
+e) Espèce caprine: Fr. 1000
 f)
-g)
-h)
+Daims et cerfs Rouges: Fr. 1000
+g) Lamas et alpagas: Fr. 6000
+h) Volaille (sans les dindes ni les oies): Fr. 35
 i)
-
-Espèce bovine
-Espèce chevaline
-Espèce porcine
-Espèce ovine
-Espèce caprine
-Daims et cerfs rouges
-Lamas et alpagas
-Volaille (sans les dindes)
-Dindes
-
-6 000.–
-8 000.–
-1 400.–
-1 000.–
-1 000.–
-1 000.–
-6 000.–
-35.–
-50.–
-Fr./kg
-
-j) Poissons élevés en pisciculture
-
-5.–
-Fr./colonie
-
-k) Abeilles
-
-170.–
+Dindes et oies: Fr. 50
+j)
+Poissons élevés en pisciculture, par kg: Fr. 5
+k) Abeilles, par colonie: Fr. 170
+Art. 5
+Abrogation
+1
+L'ordonnance du 25 avril 2016 fixant, pour la période annuelle d'assurance, les primes dues à Sanima et les montants maximaux de la valeur estimative des espèces assurées (RSF 914.20.15) est abrogée.
 
 3
 
+914.20.15
+
 Primes dues à Sanima – O
 
-Art. 5
+Art. 6
+Entrée en vigueur
+1
+La présente ordonnance entre en vigueur le 1 er mai 2017.
+
+4
 
 914.20.15
 
-Abrogation
+Primes dues à Sanima – O
 
-L’ordonnance du 8 avril 2014 fixant, pour la période annuelle d’assurance,
-les primes dues à Sanima et les montants maximaux de la valeur estimative
-des espèces assurées (RSF 914.20.15) est abrogée.
-Art. 6
+Tableau des modifications – Par date d'adoption
+Adoption
 
-Entrée en vigueur
+Elément touché
 
-La présente ordonnance entre en vigueur le 1er mai 2016.
+28.03.2017
 
-4
+Acte
+
+Type de
+modification
+acte de base
+
+Entrée en
+vigueur
+01.05.2017
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.05.2017
+
+Source (ROF depuis 2002)
+
+2017_031
+
+Tableau des modifications – Par article
+Elément touché
+Acte
+
+Type de
+modification
+acte de base
+
+Adoption
+28.03.2017
+
+5
+
+2017_031
