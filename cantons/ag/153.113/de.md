@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.113"
 title: "Verordnung über die Delegation von Kompetenzen des Regierungsrats"
 lang: "de"
-version: "2015-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.113/versions/2113/show_as_json"
+version: "2017-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.113/versions/2390/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1674"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Delegation von Kompetenzen des Regierungsrats
 
 (Delegationsverordnung, DelV)
 
-Vom 10.04.2013 (Stand 01.07.2015)
+Vom 10.04.2013 (Stand 01.05.2017)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -186,6 +186,10 @@ beschliesst:
 
 <sup>2</sup> § 15 Abs. 1 gilt sinngemäss.
 
+###### § 16a \* Verfahrensbeteiligung
+
+<sup>1</sup> Das Departement Bau, Verkehr und Umwelt vertritt den Regierungsrat in Verfahren betreffend die Mehrwertabgabe gemäss Baugesetzgebung.
+
 # 4. Übergangs- und Schlussbestimmungen
 
 ###### § 17 Übergangsbestimmung
@@ -221,6 +225,7 @@ Grünenfelder
 | 10.04.2013 | 01.01.2014 | § 11 Abs. 1, lit. b) | eingefügt | 2013/7-06 |
 | 10.04.2013 | 01.01.2014 | § 12 Abs. 1, lit. c) | geändert | 2013/7-06 |
 | 29.04.2015 | 01.07.2015 | § 1 Abs. 1, lit. o) | geändert | 2015/3-12 |
+| 15.03.2017 | 01.05.2017 | § 16a | eingefügt | 2017/4-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -233,6 +238,7 @@ Grünenfelder
 | § 11 Abs. 1, lit. a) | 10.04.2013 | 01.01.2014 | eingefügt | 2013/7-06 |
 | § 11 Abs. 1, lit. b) | 10.04.2013 | 01.01.2014 | eingefügt | 2013/7-06 |
 | § 12 Abs. 1, lit. c) | 10.04.2013 | 01.01.2014 | geändert | 2013/7-06 |
+| § 16a | 15.03.2017 | 01.05.2017 | eingefügt | 2017/4-09 |
 
 [^1]: SAR 153.100
 [^2]: SAR 271.200
