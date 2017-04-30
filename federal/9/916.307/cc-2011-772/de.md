@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/772"
 title: "Verordnung vom 26. Oktober 2011 über die Produktion und das Inverkehrbringen von Futtermitteln (Futtermittel-Verordnung, FMV)"
 short: "FMV"
 lang: "de"
-version: "2016-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/772/20160201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-772-20160201-de-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/772/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-772-20170501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von Futtermitteln
 916.307
 
 (Futtermittel-Verordnung, FMV)
-vom 26. Oktober 2011 (Stand am 1. Februar 2016)
+vom 26. Oktober 2011 (Stand am 1. Mai 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 27a Absatz 2, 148a Absatz 3, 158 Absatz 2, 159a,
@@ -175,7 +175,7 @@ g.
 
 Futtermittel für besondere Ernährungszwecke (Diätfuttermittel): Einzelfuttermittel oder Mischfuttermittel, das aufgrund seiner besonderen Zusammensetzung oder des Herstellungsverfahrens, das es eindeutig von gängigen
 Einzelfuttermitteln oder Mischfuttermitteln unterscheidet, einem besonderen
-Ernährungszweck dienen kann; Fütterungsarzneimittel im Sinne der Arzneimittel-Bewilligungsverordnung vom 17. Oktober 20017 zählen nicht zu
+Ernährungszweck dienen kann; Fütterungsarzneimittel im Sinne der Arzneimittel-Bewilligungsverordnung vom 14. November 20187 zählen nicht zu
 den Futtermitteln für besondere Ernährungszwecke;
 
 h.
@@ -204,7 +204,7 @@ k.
 besonderer Ernährungszweck: Zweck, spezifische Ernährungsbedürfnisse
 von Tieren zu erfüllen, deren Verdauungs-, Absorptions- oder Stoffwechselvorgänge vorübergehend oder bleibend gestört sind oder sein könnten und
 
-SR 812.212.1
+SR 812.212.1. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
 
 3
 
@@ -2281,6 +2281,7 @@ eine Partie eines eingeführten Ausgangsprodukts unbeabsichtigt Spuren
 nicht zugelassener GVO auf, die nicht in Absatz 1 aufgeführt sind, so kann das
 BLW das Inverkehrbringen von Futtermitteln, die solche Spuren enthalten, auf
 Gesuch hin in Ausnahmefällen zulassen, wenn:
+a.
 
 41
 
@@ -2288,11 +2289,23 @@ Gesuch hin in Ausnahmefällen zulassen, wenn:
 
 34
 
-a.
-
 der Anteil der Verunreinigung höchstens 0,5 Prozent beträgt;
 
+Verordnung (EG) Nr. 1829/2003 des Europäischen Parlaments und des Rates vom
+22. Sept. 2003 über genetisch veränderte Lebensmittel und Futtermittel, ABl. L 268 vom
+18.10.2003, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 298/2008 vom 11.3.2008,
+ABl. L 97 vom 9.4.2008, S. 64.
+[AS 2005 5451, 2006 4909, 2007 1469 Anhang 4 Ziff. 47, 2008 789 4377 Anhang 5
+Ziff. 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 Art. 37 5803 Anhang 2 Ziff. 3,
+2012 4713 6809, 2013 3041 Ziff. I 7 3669, 2014 1691 Anhang 3 Ziff. II 4 2073
+Anhang 11 Ziff. 3, 2015 5201 Anhang Ziff. II 2, 2016 277 Anhang Ziff. 5. AS 2017 283
+Art. 94 Abs. 1]. Siehe heute: die V vom 16. Dez. 2016 (SR 817.02).
+
+Futtermittel-Verordnung
+
 b.
+
+916.307
 
 diese Organismen in Kanada oder den USA legal als Futtermittel in Verkehr
 gebracht werden dürfen;
@@ -2300,15 +2313,6 @@ gebracht werden dürfen;
 c.
 
 geeignete Nachweismethoden und Referenzmaterialien verfügbar sind;
-Verordnung (EG) Nr. 1829/2003 des Europäischen Parlaments und des Rates vom
-22. Sept. 2003 über genetisch veränderte Lebensmittel und Futtermittel, ABl. L 268 vom
-18.10.2003, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 298/2008 vom 11.3.2008,
-ABl. L 97 vom 9.4.2008, S. 64.
-SR 817.02
-
-Futtermittel-Verordnung
-
-916.307
 
 d.
 
@@ -2358,10 +2362,6 @@ lassen.
 untersuchen lassen, wenn das Verhalten eines Unternehmens oder einer Person dazu
 Anlass gibt; die Untersuchungskosten gehen zulasten des Unternehmens oder der
 Person, welches bzw. welche die Futtermittel gewinnt, herstellt, einführt, neu verpackt, verarbeitet oder konfektioniert.
-5 Für Proben, die nicht unentgeltlich abgegeben werden, ist der handelsübliche Preis
-
-zu zahlen. Keine Entschädigung erhalten Unternehmen oder Personen, welche die
-kontrollierten Futtermittel gewinnen, herstellen, einführen, neu verpacken, verarbeiten oder konfektionieren.
 
 43
 
@@ -2374,6 +2374,10 @@ Eingefügt durch Ziff. I der V vom 15. Mai 2013, in Kraft seit 1. Juli 2013
 
 Landwirtschaftliche Produktion
 
+5 Für Proben, die nicht unentgeltlich abgegeben werden, ist der handelsübliche Preis
+
+zu zahlen. Keine Entschädigung erhalten Unternehmen oder Personen, welche die
+kontrollierten Futtermittel gewinnen, herstellen, einführen, neu verpacken, verarbeiten oder konfektionieren.
 6 Das BLW kann die Anhänge der Futtermittelbuch-Verordnung vom 26. Oktober
 
 201144 an Änderungen des europäischen Rechts anpassen, sofern diese von beschränkter Tragweite sind.
@@ -2394,6 +2398,12 @@ Anforderungen an die Futtermittelkontrolle
 
 schen Bestimmungen der Kapitel I–V der Verordnung (EG) Nr. 882/200446.
 2 Das BLW sorgt insbesondere dafür, dass:
+
+44
+45
+46
+
+36
 
 a.
 
@@ -2423,20 +2433,6 @@ f.
 
 die Kontrollen grundsätzlich ohne Voranmeldung durchgeführt werden;
 
-g.
-
-geeignete und korrekt instand gehaltene Anlagen und Ausrüstungen zur Verfügung stehen, dank denen die amtlichen Futtermittelkontrollen wirksam
-und effizient durchgeführt werden können.
-
-3 Es nimmt interne Audits vor oder veranlasst externe Audits und trifft unter Be-
-
-rücksichtigung der Ergebnisse die entsprechenden Massnahmen um sicherzustellen,
-44
-45
-46
-
-36
-
 SR 916.307.1
 Aufgehoben durch Ziff. I der V vom 31. Okt. 2012, mit Wirkung seit 1. Jan. 2013
 (AS 2012 6399).
@@ -2447,8 +2443,19 @@ Nr. 208/2011, ABl. L 58 vom 3.3.2011, S. 29.
 
 Futtermittel-Verordnung
 
+g.
+
 916.307
 
+geeignete und korrekt instand gehaltene Anlagen und Ausrüstungen zur Verfügung stehen, dank denen die amtlichen Futtermittelkontrollen wirksam
+und effizient durchgeführt werden können.
+
+2bis Die Mindesthäufigkeit der Prozesskontrollen in den Betrieben ist im 3. Abschnitt
+der Verordnung vom 16. Dezember 201647 über den nationalen Kontrollplan der
+Lebensmittelkette und Gebrauchsgegenstände festgelegt.48
+3 Es nimmt interne Audits vor oder veranlasst externe Audits und trifft unter Be-
+
+rücksichtigung der Ergebnisse die entsprechenden Massnahmen um sicherzustellen,
 dass die Ziele dieser Verordnung erreicht sind. Diese Audits werden unabhängig
 geprüft und transparent durchgeführt.
 Art. 72
@@ -2471,44 +2478,46 @@ Futtermittelkontrolle treffen.
 
 ten Organismen bestehen oder solche enthalten, leitet und koordiniert das BLW das
 Verfahren unter Beizug des Bundesamtes für Umwelt (BAFU) und des Bundesamtes
-für Lebensmittelsicherheit und Veterinärwesen (BLV)47. Das BLW entscheidet mit
+für Lebensmittelsicherheit und Veterinärwesen (BLV)49. Das BLW entscheidet mit
 Zustimmung des BAFU und des BLV.
 4 Beim Vollzug von Vorschriften über andere als in Absatz 3 aufgeführte Futter-
 
 mittel richtet sich die Mitwirkung des BAFU nach den Artikeln 62a und 62b des
-Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199748.
+Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199750.
 Art. 74
 
 Anhörung des Schweizerischen Heilmittelinstituts
 
 Das Schweizerische Heilmittelinstitut ist als beratendes Organ in Fragen der Abgrenzung Einzelfuttermittel und Futtermittelzusatzstoffe von Tierarzneimitteln
 anzuhören.
+47
+48
+
+49
+
+50
+
+SR 817.032
+Eingefügt durch Anhang 3 Ziff. 6 der V vom 16. Dez. 2016 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Mai 2017
+(AS 2017 339).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+SR 172.010
+
+37
+
+916.307
 Art. 75
+
+Landwirtschaftliche Produktion
 
 Zusammenarbeit mit Kontrollstellen
 
 1 Das BLW kann die in dieser Verordnung vorgesehenen Kontrollen an Kontrollstel-
 
 len delegieren, die gemäss der europäischen Norm ISO/IEC 17020 «Allgemeine
-Kriterien für den Betrieb verschiedener Typen von Stellen, die Inspektionen durchführen»49 oder gemäss einer anderen Norm mit einem engeren Bezug zu den betreffenden übertragenen Aufgaben akkreditiert sind.
+Kriterien für den Betrieb verschiedener Typen von Stellen, die Inspektionen durchführen»51 oder gemäss einer anderen Norm mit einem engeren Bezug zu den betreffenden übertragenen Aufgaben akkreditiert sind.
 2 Es sorgt dafür, dass diese Stellen:
-
-47
-
-48
-49
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-SR 172.010
-Der Text dieser Norm kann eingesehen oder bezogen werden bei der Schweizerischen
-Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
-
-37
-
-916.307
-
-Landwirtschaftliche Produktion
 
 a.
 
@@ -2539,7 +2548,7 @@ Art. 77
 
 Aufhebung bisherigen Rechts
 
-Die Futtermittelverordnung vom 26. Mai 199950 wird aufgehoben.
+Die Futtermittelverordnung vom 26. Mai 199952 wird aufgehoben.
 Art. 78
 
 Übergangsbestimmungen
@@ -2550,20 +2559,37 @@ telzusatzstoffe bleiben gültig.
 2 Die vor dem Inkrafttreten dieser Verordnung erfolgten Betriebsregistrierungen und
 
 -zulassungen bleiben gültig.
-3 Futtermittel dürfen bis zum 31. Dezember 2012 nach bisherigem Recht gekenn-
 
-zeichnet und verpackt werden. Sie dürfen bis zur Erschöpfung der Bestände in
+51
+
+52
+
+38
+
+Der Text dieser Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden
+bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur;
+www.snv.ch.
+[AS 1999 1780 2748 Anhang 5 Ziff. 6, 2001 3294 Ziff. II 14, 2002 4065, 2003 4927,
+2005 973 2695 Ziff. II 19 5555, 2007 4477 Ziff. IV 70, 2008 3655 4377 Anhang 5
+Ziff. 14, 2009 2599, 2011 2405]
+
+Futtermittel-Verordnung
+
+916.307
+
+3 Futtermittel dürfen bis zum 31. Dezember 2012 nach bisherigem Recht gekennzeichnet und verpackt werden. Sie dürfen bis zur Erschöpfung der Bestände in
 Verkehr gebracht werden.
+
 Art. 79
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
-50
+39
 
-38
+916.307
 
-[AS 1999 1780 2748 Anhang 5 Ziff. 6, 2001 3294 Ziff. II 14, 2002 4065, 2003 4927,
-2005 973 2695 Ziff. II 19 5555, 2007 4477 Ziff. IV 70, 2008 3655 4377 Anhang 5 Ziff.
-14, 2009 2599, 2011 2405]
+40
+
+Landwirtschaftliche Produktion
