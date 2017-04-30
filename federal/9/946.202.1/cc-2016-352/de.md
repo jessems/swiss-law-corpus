@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/352"
 title: "Verordnung vom 3. Juni 2016 über die Kontrolle zivil und militärisch verwendbarer Güter, besonderer militärischer Güter sowie strategischer Güter (Güterkontrollverordnung, GKV)"
 short: "GKV"
 lang: "de"
-version: "2016-08-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20160823/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-352-20160823-de-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-352-20170501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ militärischer Güter sowie strategischer Güter
 946.202.1
 
 (Güterkontrollverordnung, GKV)
-vom 3. Juni 2016 (Stand am 23. August 2016)
+vom 3. Juni 2016 (Stand am 1. Mai 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Güterkontrollgesetz vom 13. Dezember 19961 (GKG),
@@ -669,7 +669,7 @@ Anhänge 1–313
 
 13
 
-Der Text der Anhänge 1–3 wird nicht in der AS publiziert. Er kann unter
+Der Text der Anhänge 1–3 wird nicht in der AS publiziert (AS 2017 2629). Er kann unter
 www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten eingesehen werden.
 
 11

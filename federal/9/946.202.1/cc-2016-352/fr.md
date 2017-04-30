@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/352"
 title: "Ordonnance du 3 juin 2016 sur le contrôle des biens utilisables à des fins civiles et militaires, des biens militaires spécifiques et des biens stratégiques (Ordonnance sur le contrôle des biens, OCB)"
 short: "OCB"
 lang: "fr"
-version: "2016-08-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20160823/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-352-20160823-fr-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-352-20170501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.202.1
 Ordonnance
-sur le contrôle des biens utilisables à des fins civiles
-et militaires, des biens militaires spécifiques
-et des biens stratégiques
+sur le contrôle des biens utilisables à des fins
+civiles et militaires, des biens militaires spécifiques et
+des biens stratégiques
 (Ordonnance sur le contrôle des biens, OCB)
-du 3 juin 2016 (Etat le 23 août 2016)
+du 3 juin 2016 (Etat le 1er mai 2017)
 
 Le Conseil fédéral suisse,
 vu la loi du 13 décembre 1996 sur le contrôle des biens (LCB)1,
@@ -706,10 +706,10 @@ Annexes 1 à 313
 
 13
 
-Les annexes 1 à 3 ne sont pas publiées au RO. Elles peuvent être consultées à l’adresse
-suivante: www.seco.admin.ch > Economie extérieure et Coopération économique >
-Contrôles à l’exportation et sanctions > Produit industriels et biens militaires spécifiques
-> Bases légales et listes des biens.
+Les annexes 1 à 3 ne sont pas publiées au RO (RO 2017 2629).
+Téléchargement: www.seco.admin.ch > Economie extérieure et Coopération économique
+> Contrôles à l’exportation et sanctions > Produit industriels et biens militaires
+spécifiques > Bases légales et listes des biens.
 
 11
 
