@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/416"
 title: "Ordonnance du 23 avril 2008 sur la protection des animaux (OPAn)"
 short: "OPAn"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20170101-fr-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20170501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des animaux
 455.1
 
 (OPAn)
-du 23 avril 2008 (Etat le 1er janvier 2017)
+du 23 avril 2008 (Etat le 1er mai 2017)
 
 Le Conseil fédéral suisse,
 vu la loi du 16 décembre 2005 sur la protection des animaux (LPA)1,
@@ -77,7 +77,7 @@ Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1e
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 c.
 
@@ -218,7 +218,7 @@ Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1e
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 Chapitre 2
 Section 1
@@ -363,7 +363,7 @@ régulièrement et adaptés à la taille des animaux.
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 Art. 9
 
@@ -517,7 +517,7 @@ Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1e
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 2 Il est notamment interdit:
 
@@ -678,7 +678,7 @@ Introduite par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv.
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 b.
 
@@ -857,7 +857,7 @@ Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1e
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 e.
 
@@ -1000,7 +1000,7 @@ RS 916.401
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 Art. 29
 
@@ -1146,7 +1146,7 @@ vie pendant lesquels la période de lumière peut être prolongée à 24 heures.
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 période de lumière peut être réduite dans les élevages de poules pondeuses éclairés
 au moyen d’un programme d’éclairage.
@@ -1296,7 +1296,7 @@ Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 3 Les veaux âgés de deux semaines à quatre mois doivent être détenus en groupe si
 
@@ -1430,7 +1430,7 @@ composée de surfaces assez grandes formant un tout.
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 2 La logette pour les truies ne peut comporter un sol perforé que sur la moitié de la
 
@@ -1561,7 +1561,7 @@ litière.
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 4 Les chèvres détenues individuellement doivent avoir un contact visuel avec des
 
@@ -1692,7 +1692,7 @@ au moins deux jours par semaine pendant au moins deux heures par jour.
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 6 Les sorties peuvent être suspendues durant quatre semaines au maximum dans les
 
@@ -1840,7 +1840,7 @@ une fois par semaine.
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 Art. 67
 
@@ -1996,7 +1996,7 @@ Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 Art. 73
 
@@ -2168,7 +2168,7 @@ Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1e
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 3 Sur demande, l’autorité cantonale peut autoriser les personnes justifiant des capaci-
 
@@ -2308,7 +2308,7 @@ Abrogé par le ch. I de l’O du 23 oct. 2013, avec effet au 1er janv. 2014 (RO 
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 Section 12
 Autorisation des systèmes de stabulation et des équipements d’étables
@@ -2462,7 +2462,7 @@ extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 b.
 
@@ -2594,7 +2594,7 @@ Introduite par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv.
 455.1
 Art. 90
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 Etablissements détenant des animaux sauvages à titre professionnel
 
@@ -2743,7 +2743,7 @@ Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1e
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 Art. 93
 
@@ -2901,7 +2901,7 @@ Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1e
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 marcheurs doit être titulaire d’une attestation de compétences conforme à l’art. 5a de
 l’ordonnance du 24 novembre 1993 relative à la loi fédérale sur la pêche78 ou à
@@ -3038,7 +3038,7 @@ Erratum du 9 avr. 2015 (RO 2015 1023).
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 a.
 
@@ -3190,7 +3190,7 @@ Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1e
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 2 En ce qui concerne le commerce de bétail, la patente de marchand de bétail (art. 34
 
@@ -3343,7 +3343,7 @@ Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1e
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 d’une autorisation relevant de l’art. 13 LPA ou des art. 89 ou 90 de la présente
 ordonnance ne sont pas tenues d’être informées.
@@ -3492,7 +3492,7 @@ en vigueur depuis le 1er juin 2012 (RO 2012 2777).
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 2 La température, l’humidité de l’air, l’aération et la qualité de l’eau doivent être
 adaptés aux besoins des animaux.
@@ -3651,7 +3651,7 @@ Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1e
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 Section 3
 Détention, élevage et commerce d’animaux génétiquement modifiés et
@@ -3790,7 +3790,7 @@ pour l’exécution d’anesthésies et d’interventions chirurgicales;
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 c.
 
@@ -3951,7 +3951,7 @@ Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1e
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 2 Les animaux doivent être préalablement habitués aux conditions de l’expérience.
 
@@ -4108,7 +4108,7 @@ planifiées de manière à ce que:
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 a.
 
@@ -4273,7 +4273,7 @@ Introduit le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er mai 2014
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 i.
 
@@ -4454,7 +4454,7 @@ Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1e
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 b.
 
@@ -4601,7 +4601,7 @@ sauf la let. a ch. 3, en vigueur depuis le 1er mai 2014 (RO 2013 3709).
 455.1
 Art. 147
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 Statistique
 
@@ -4743,7 +4743,7 @@ ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 424
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 Art. 152a123
 
@@ -4887,7 +4887,7 @@ Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1e
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 animaux, sauf si les animaux sont conduits à la main dans le véhicule et sont habitués au transport, et si la hauteur du pont du camion ne dépasse pas 50 cm.126
 2 L’habitacle du véhicule doit être bien éclairé lors du chargement, sans que les
@@ -5023,7 +5023,7 @@ Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1e
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 d.
 
@@ -5170,7 +5170,7 @@ assurer la stabilité des piles, à éviter l’obturation des orifices d’aér
 455.1
 Art. 168
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 Dérogations
 
@@ -5290,7 +5290,7 @@ de Zurich et de Genève et auprès de l’OSAV.
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 Chapitre 8
 Section 1
@@ -5447,7 +5447,7 @@ Introduite par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv.
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 4 Si les températures sont élevées ou par temps lourd, il y a lieu d’aérer suffisam-
 
@@ -5612,7 +5612,7 @@ décapodes marcheurs:
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
 2 L’OSAV peut prévoir d’autres procédés d’étourdissement après avoir consulté les
 
@@ -5726,23 +5726,23 @@ c.
 aux personnes qui proposent des formations reconnues par l’OSAV pour les
 détenteurs d’animaux;
 
-d.142 aux vendeurs au détail avec spécialisation en commerce zoologique ayant
-suivi une formation qualifiante spécifique reconnue par l’OSAV.
 140
-141
 
-RS 817.190
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3709).
-142 Introduite par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+[RO 2005 5493, 2006 4807 4809, 2007 561 annexe 2 ch. 2 2711 ch. II 1, 2008 5169,
+2011 2699 annexe 8 ch. II 2 5453 annexe 2 ch. II 2, 2013 3041 ch. I 8, 2014 1691 annexe
+3 ch. II 6, 2015 3629 5201 annexe ch. II 3. RO 2017 411 art. 62]. Voir actuellement l’O
+du 16 déc. 2016 (RS 817.190).
+141 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3709).
 
 77
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
+d.142 aux vendeurs au détail avec spécialisation en commerce zoologique ayant
+suivi une formation qualifiante spécifique reconnue par l’OSAV.
 2 Une
 
 formation continue d’au moins un jour dans un intervalle de trois ans
@@ -5792,30 +5792,36 @@ Types de formations
 
 1 Par formations reconnues au sens de la présente ordonnance on entend:
 
+142
+143
+144
+145
+146
+
+78
+
+Introduite par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3709).
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3709).
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3709).
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3709).
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3709).
+
+Protection des animaux. O
+
 a.
+
+455.1
 
 une formation spécifique dans une école professionnelle ou dans une haute
 école ou une formation dans une telle école, complétée par une formation
 qualifiante spécifique;
 
 b.147 une formation spécifique reconnue par l’OSAV, indépendante d’une formation professionnelle;
-143
-
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3709).
-144 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3709).
-145 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3709).
-146 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3709).
-
-78
-
-Protection des animaux. O
-
-455.1
-
 c.148 une formation spécifique reconnue par l’OSAV assurant la transmission de
 connaissances ou d’aptitudes spécifiques.
 2 Une formation est réputée «spécifique» lorsqu’elle fournit les connaissances néces-
@@ -5866,15 +5872,6 @@ b.
 
 la formation de paysan sanctionnée par le brevet visé à l’art. 42 LFPr;
 
-c.
-
-la formation en agronomie sanctionnée par le diplôme d’une haute école
-spécialisée;
-
-d.
-
-toute formation équivalente dans une profession spécialisée de l’agriculture.
-
 147
 
 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
@@ -5889,11 +5886,20 @@ Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1e
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
+
+c.
+
+la formation en agronomie sanctionnée par le diplôme d’une haute école
+spécialisée;
+
+d.
+
+toute formation équivalente dans une profession spécialisée de l’agriculture.
 
 2 Est considérée comme équivalente à la formation agricole visée à l’al. 1 toute autre
-formation professionnelle conforme aux art. 37 ou 38 LFPr qui est complétée:
 
+formation professionnelle conforme aux art. 37 ou 38 LFPr qui est complétée:
 a.
 
 par une formation qualifiante dans l’agriculture, accomplie dans les deux ans
@@ -5937,29 +5943,17 @@ b.156 la formation pour devenir garde-pêche titulaire du brevet visé à l’ar
 LFPr;
 c.
 
-une formation équivalente confirmée par l’autorité cantonale compétente ou
-une expérience pratique de trois ans au moins.
-
-Art. 197
-
-Formation spécifique indépendante d’une formation
-professionnelle157
-
-1 La formation visée à l’art. 192, al. 1, let. b, dispense les connaissances techniques
-
-et permet d’acquérir les aptitudes pratiques nécessaires pour détenir les animaux
-conformément à leurs besoins, les utiliser et les élever de manière responsable et les
-traiter avec ménagement.
-
 151
 152
 153
 154
 155
 156
-157
 
 80
+
+une formation équivalente confirmée par l’autorité cantonale compétente ou
+une expérience pratique de trois ans au moins.
 
 RS 412.10
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
@@ -5970,13 +5964,21 @@ Art. 75 al. 2 de l’O du 27 mai 1981 sur la protection des animaux (RO 1981 572
 RS 412.10
 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3709).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3709).
 
 Protection des animaux. O
 
+Art. 197
+
 455.1
 
+Formation spécifique indépendante d’une formation
+professionnelle157
+
+1 La formation visée à l’art. 192, al. 1, let. b, dispense les connaissances techniques
+
+et permet d’acquérir les aptitudes pratiques nécessaires pour détenir les animaux
+conformément à leurs besoins, les utiliser et les élever de manière responsable et les
+traiter avec ménagement.
 2 La formation comprend une partie théorique et une partie pratique. La partie pra-
 
 tique doit comporter suffisamment d’exercices.
@@ -6020,7 +6022,19 @@ formation complémentaire.
 4 L’autorité cantonale reconnaît la formation et la formation qualifiante de même
 
 que la formation continue dans le domaine de l’expérimentation animale.
+157
+
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3709).
+158 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3709).
+
+81
+
+455.1
 Art. 200
+
+Protection de la nature, du paysage et des animaux
 
 Critères et procédures de reconnaissance
 
@@ -6029,19 +6043,6 @@ Critères et procédures de reconnaissance
 à l’art. 198, al. 2, ou d’une formation qualifiante spécifique pour les vendeurs au
 détail dans les commerces zoologiques doit être soumise sous forme électronique à
 l’OSAV avec la documentation et le plan d’études.159
-158
-
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3709).
-159 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3709).
-
-81
-
-455.1
-
-Protection de la nature et du paysage
-
 2 La documentation doit indiquer les objectifs, la forme, l’ampleur et le contenu de
 
 la formation et préciser la formation et l’expérience professionnelle que doivent
@@ -6075,7 +6076,23 @@ d’expérience et l’exécution d’expériences sur animaux.
 4 Le service cantonal spécialisé assure la formation et la formation qualifiante des
 
 organes d’exécution chargés de la sécurité routière.
+
+159
+
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3709).
+160 Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3709).
+161 Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3709).
+
+82
+
+Protection des animaux. O
+
 Art. 202
+
+455.1
 
 Examens
 
@@ -6083,21 +6100,6 @@ Examens
 
 formation qualifiante spécifique des vendeurs au détail dans les commerces zoologiques reconnue par l’OSAV sont sanctionnées par un examen.162
 2 Le DFI établit le règlement des examens.
-
-160
-
-Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3709).
-161 Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3709).
-162 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3709).
-
-82
-
-Protection des animaux. O
-
-455.1
 
 Section 4
 Exigences applicables aux formateurs en matière de
@@ -6153,6 +6155,18 @@ c.
 
 une autre organisation qui peut justifier qu’elle dispose d’un corps enseignant qualifié pour cette formation et qu’une organisation accréditée conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation163 effectue un contrôle externe de la qualité.
 
+162
+
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3709).
+163 RS 946.512
+
+83
+
+455.1
+
+Protection de la nature, du paysage et des animaux
+
 Art. 206
 
 Conditions posées aux établissements de stage
@@ -6165,19 +6179,6 @@ leur nombre et leur espèce, correspondent au moins à ceux que le stagiaire pr�
 prendre en charge. Le responsable de l’établissement doit avoir les qualifications
 nécessaires à la prise en charge des animaux.164
 
-163
-164
-
-RS 946.512
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3709).
-
-83
-
-455.1
-
-Protection de la nature et du paysage
-
 2 Le stagiaire doit recevoir ses instructions directement de la personne qui assume la
 
 garde des animaux.
@@ -6186,6 +6187,9 @@ Chapitre 9a165 Infractions
 Art. 206a
 Est punie conformément à l’art. 28, al. 3, LPA et pour autant que l’art. 26 LPA ne
 soit pas applicable, toute personne qui, intentionnellement ou par négligence:
+
+164
+
 a.
 
 importe des dauphins ou d’autres cétacés (Cetacea) (art. 7, al. 3, LPA);
@@ -6231,6 +6235,17 @@ i.
 
 ne remplit pas les exigences en tant que formateur (art. 203 et 204).
 
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3709).
+165 Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3709).
+
+84
+
+Protection des animaux. O
+
+455.1
+
 Chapitre 10 Mesures administratives et exécution
 Section 1
 Tâches de l’OSAV
@@ -6241,18 +6256,7 @@ Recherche
 L’OSAV procure les connaissances scientifiques nécessaires à l’émission de directives et de recommandations pour détenir les animaux conformément à leurs besoins
 et les traiter avec ménagement. Il peut confier cette tâche à des spécialistes et à des
 instituts externes.
-165
-
-84
-
-Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3709).
-
-Protection des animaux. O
-
 Art. 208
-
-455.1
 
 Surveillance, formation et information
 
@@ -6307,6 +6311,21 @@ g.
 en cas de publicité: la manière dont les animaux sont utilisés et la durée de
 leur utilisation.
 
+166
+167
+
+RS 916.408
+Nouvelle teneur selon le ch. II 2 de l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public, en vigueur depuis le 1er juil. 2014
+(RO 2014 1691).
+168 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3709).
+
+85
+
+455.1
+
+Protection de la nature, du paysage et des animaux
+
 5 Les formulaires de demande d’autorisation pour assurer une prestation de prise en
 
 charge d’animaux ou de soins donnés à des animaux doivent contenir les rubriques
@@ -6328,21 +6347,6 @@ les espèces animales, le type de prestations et leur fréquence;
 d.
 
 la formation des prestataires.169
-
-166
-167
-
-RS 916.408
-Nouvelle teneur selon le ch. II 2 de l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public, en vigueur depuis le 1er juil. 2014
-(RO 2014 1691).
-168 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3709).
-
-85
-
-455.1
-
-Protection de la nature et du paysage
 
 Section 2
 
@@ -6382,6 +6386,21 @@ d’obtempérer à une injonction de l’autorité, peut se voir refuser ou reti
 
 sement, ne remplit plus les exigences de base ou ne respecte pas les conditions et
 charges assortissant l’autorisation.
+
+169
+
+Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3709).
+170 RS 916.402
+171 Nouvelle teneur selon le ch. II 2 de l’annexe 2 à l’O du 16 nov. 2011 (Formation dans le
+secteur vétérinaire public), en vigueur depuis le 1er janv. 2012 (RO 2011 5803).
+
+86
+
+Protection des animaux. O
+
+455.1
+
 3 Les mesures prévues aux art. 23 et 24 LPA sont réservées.
 
 Art. 212a172
@@ -6395,24 +6414,7 @@ fait l’objet d’une interdiction ou celle du canton dans lequel les animaux s
 2 Les autorités cantonales compétentes veillent à ce que les interdictions de détenir
 
 des animaux au sens de l’art. 23 LPA soient saisies dans ASAN.173
-169
-
-Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3709).
-170 RS 916.402
-171 Nouvelle teneur selon le ch. II 2 de l’annexe 2 à l’O du 16 nov. 2011 (Formation dans le
-secteur vétérinaire public), en vigueur depuis le 1er janv. 2012 (RO 2011 5803).
-172 Introduit par l’art. 26 de l’O du 29 oct. 2008 concernant le système d’information du
-Service vétérinaire public (RO 2008 5589). Nouvelle teneur selon le ch. I de l’O du
-23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3709).
-
-86
-
-Protection des animaux. O
-
 Art. 212b174
-
-455.1
 
 Communication des jugements pénaux cantonaux
 
@@ -6430,23 +6432,17 @@ Contrôles des unités d’élevage dans l’agriculture
 1 Le service cantonal spécialisé ordonne le contrôle des unités d’élevage détenant
 
 des bovins, des lamas, des alpagas, des chevaux, des porcs, des chèvres, des moutons, des lapins et de la volaille domestique.
-2 La fréquence et la coordination des contrôles sont régies par l’ordonnance du
+2 La fréquence et la coordination des contrôles sont régies par l’ordonnance du 16
 
-23 octobre 2013 sur la coordination des contrôles dans les exploitations agricoles176.177
+décembre 2016 sur le plan de contrôle national de la chaîne alimentaire et des objets
+usuels176 et par l’ordonnance du 23 octobre 2013 sur la coordination des contrôles
+dans les exploitations agricoles177.178
 3 Chaque année, le service cantonal spécialisé établit un rapport selon le modèle de
 
 l’OSAV où il présente ses activités de contrôle et les décisions qu’il a prises.
 4 Les autorités cantonales compétentes veillent à ce que les résultats des contrôles
 
-officiels effectués dans les troupeaux d’animaux de rente soient saisis dans le système d’information pour les données de contrôle (Acontrol) visé aux art. 6 à 9 de
-l’ordonnance du 23 octobre 2013 sur les systèmes d’information dans le domaine de
-l’agriculture178.179
-5 Les contrôles ne peuvent être confiés à des organisations privées que dans la
-
-mesure où elles ont été accréditées conformément à la norme européenne ISO/IEC
-17020 «Critères généraux pour le fonctionnement de différents types d’organismes
-procédant à l’inspection»180 et à l’ordonnance du 17 juin 1996 sur l’accréditation et
-la désignation181.
+officiels effectués dans les troupeaux d’animaux de rente soient saisis dans le sys172
 
 173
 
@@ -6454,37 +6450,39 @@ la désignation181.
 175
 176
 177
-
 178
-179
 
-180
-181
-
+Introduit par l’art. 26 de l’O du 29 oct. 2008 concernant le système d’information du
+Service vétérinaire public (RO 2008 5589). Nouvelle teneur selon le ch. I de l’O du
+23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3709).
 Nouvelle teneur selon le ch. II 2 de l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public, en vigueur depuis le 1er juil. 2014
 (RO 2014 1691).
 Introduit par le ch. I de l’O du 20 oct. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5001).
 Nouvelle teneur selon le ch. 1 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
 contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
+RS 817.032
 RS 910.15
-Nouvelle teneur selon le ch. 1 de l’annexe 3 à l’O du 23 oct. 2013 sur la coordination des
-contrôles dans les exploitations agricoles, en vigueur depuis le 1er janv. 2014
-(RO 2013 3867).
-RS 919.117.71
-Nouvelle teneur selon le ch. II 2 de l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public, en vigueur depuis le 1er juil. 2014
-(RO 2014 1691).
-Le texte de cette norme peut être obtenu auprès de l’Association suisse de normalisation,
-Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
-RS 946.512
+Nouvelle teneur selon le ch. 2 de l’annexe 3 à l’O du 16 déc. 2016 sur le plan de contrôle
+national de la chaîne alimentaire et des objets usuels, en vigueur depuis le 1er mai 2017
+(RO 2017 339).
 
 87
 
 455.1
 
-Protection de la nature et du paysage
+Protection de la nature, du paysage et des animaux
 
-Art. 214182
+tème d’information pour les données de contrôle (Acontrol) visé aux art. 6 à 9 de
+l’ordonnance du 23 octobre 2013 sur les systèmes d’information dans le domaine de
+l’agriculture179.180
+5 Les contrôles ne peuvent être confiés à des organisations privées que dans la
+
+mesure où elles ont été accréditées conformément à la norme européenne ISO/IEC
+17020 «Critères généraux pour le fonctionnement de différents types d’organismes
+procédant à l’inspection»181 et à l’ordonnance du 17 juin 1996 sur l’accréditation et
+la désignation182.
+Art. 214183
 
 Etablissements tenus de disposer d’une autorisation de détention des
 animaux sauvages
@@ -6515,6 +6513,25 @@ bisannuel dans tous les établissements professionnels de détention et d’éle
 dans les pensions et refuges pour animaux. Si deux contrôles consécutifs n’ont
 donné lieu à aucune contestation, l’intervalle des contrôles peut être prolongé à cinq
 ans au maximum.
+
+179
+180
+
+RS 919.117.71
+Nouvelle teneur selon le ch. II 2 de l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public, en vigueur depuis le 1er juil. 2014
+(RO 2014 1691).
+181 Le texte de cette norme peut être obtenu auprès de l’Association suisse de normalisation,
+Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
+182 RS 946.512
+183 Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3709).
+
+88
+
+455.1
+
+Protection des animaux. O
+
 Art. 216
 
 Animaleries d’expérimentation et expériences sur les animaux
@@ -6547,17 +6564,6 @@ sur les animaux à raison d’au moins un cinquième des autorisations en cours.
 choix se fait selon le degré de contrainte subi par les animaux et selon le nombre
 d’animaux utilisés, le degré de technicité des expériences et les défauts constatés
 précédemment.
-182
-
-88
-
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3709).
-
-455.1
-
-Protection des animaux. O
-
 4 Les contrôles portent notamment sur:
 
 a.
@@ -6606,13 +6612,19 @@ a.
 
 autorisations et décisions, selon le temps investi
 
+100.– à 5000.–
+
+89
+
+455.1
+
+Protection de la nature, du paysage et des animaux
+
 b.
 
 contrôles ayant conduit à des contestations
 
 selon le temps investi
-
-100.– à 5000.–
 
 c.
 
@@ -6628,12 +6640,6 @@ Abrogation et modification du droit en vigueur
 Art. 220
 L’abrogation et la modification du droit en vigueur sont réglées à l’annexe 6.
 
-89
-
-455.1
-
-Protection de la nature et du paysage
-
 Section 2
 
 Dispositions transitoires et dérogatoires
@@ -6641,7 +6647,7 @@ Dispositions transitoires et dérogatoires
 Art. 221
 
 Dispositions transitoires relatives à la modification
-du 27 juin 2001183
+du 27 juin 2001184
 
 Les établissements détenant des animaux sauvages qui existaient le 1er septembre
 2001, exception faite des enclos pour aras, cacatoès et grands iguanes, disposent
@@ -6659,15 +6665,29 @@ agricole ou comme détenteur d’animaux au sens de l’art. 31, al. 4, ne sont 
 de rattraper la formation à la détention d’animaux prévue à l’art. 31, al. 1 et 4.
 2 Les personnes qui peuvent établir qu’elles dirigeaient le 1er septembre 2008 un
 établissement de détention professionnel de chevaux ne sont pas tenues de présenter
-d’attestation de formation visée à l’art. 31, al. 5. 184
+d’attestation de formation visée à l’art. 31, al. 5. 185
 3 Les exigences de formation auxquelles doivent satisfaire les directeurs d’expé-
 
 riences sur animaux visés à l’art. 132, et les personnes qui effectuent des expériences
 en vertu de l’art. 134 ne sont pas applicables aux personnes qui exerçaient déjà cette
 fonction avant le 1er juillet 1999.
-4 …185
+4 …186
+
+184
+185
+
+RO 2001 2063
+Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
+(RO 2009 565).
+186 Abrogé par le ch. I de l’O du 23 nov. 2016, avec effet au 1er janv. 2017 (RO 2016 4871)
+
+90
+
+Protection des animaux. O
 
 Art. 223
+
+455.1
 
 Dispositions transitoires concernant l’expérimentation animale
 
@@ -6688,27 +6708,12 @@ d’anesthésier les porcelets mâles lors de leur castration
 
 La castration sans anesthésie des porcelets mâles âgés de moins de quatorze jours
 reste autorisée pendant un délai transitoire qui court jusqu’au 31 décembre 2009.
-
-183
-184
-
-RO 2001 2063
-Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er mars 2009
-(RO 2009 565).
-185 Abrogé par le ch. I de l’O du 23 nov. 2016, avec effet au 1er janv. 2017 (RO 2016 4871)
-
-90
-
-Protection des animaux. O
-
 Art. 225
-
-455.1
 
 Autres dispositions transitoires
 
 Les autres dispositions transitoires sont fixées à l’annexe 5.
-Art. 225a186
+Art. 225a187
 
 Dispositions transitoires de la modification du 23 octobre 2013
 
@@ -6742,7 +6747,18 @@ détention des autruches africaines dès le 1er janvier 2024.
 maux en circulation le 1er septembre 2010 devront avoir la hauteur minimale prévue
 à l’annexe 4 à partir du 1er septembre 2020.
 
+187
+
+Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3709).
+
+91
+
+455.1
+
 Section 3
+
+Protection de la nature, du paysage et des animaux
 
 Entrée en vigueur
 
@@ -6754,18 +6770,13 @@ l’al. 2.
 art. 3, deuxième phrase, 5b et 5d de l’annexe 6, ch. II/4, entrent en vigueur le
 1er janvier 2009.
 
-186
-
-Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3709).
-
-91
+92
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
-Annexe 1187
+Annexe 1188
 (art. 10)
 
 Exigences minimales pour la détention d’animaux domestiques
@@ -6773,16 +6784,16 @@ Remarque préliminaire
 Sauf mention contraire, les dimensions indiquées à l’annexe 1 délimitent les espaces libres de tout obstacle. Elles ne peuvent être réduites que par
 arrondissement des angles ou par des équipements d’alimentation et d’abreuvement placés dans les angles.
 
-187
+188
 
-92
+93
 
 Mise à jour selon le ch. II de l’O du 14 janv. 2009 (RO 2009 565), le ch. II al. 1 de l’O du 23 oct. 2013 (RO 2013 3709) et l’erratum du 9 avr. 2015
 (RO 2015 1023).
 
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Tableau 1
 
@@ -7029,7 +7040,7 @@ animal
 
 789
 
-93
+94
 
 cm
 
@@ -7037,7 +7048,7 @@ cm
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Catégorie d’animaux
 
@@ -7127,7 +7138,7 @@ Notes du tableau 1 – Bovins
 8
 9
 
-94
+95
 
 Par état de gestation avancée on entend l’état des vaches et des génisses dans les deux derniers mois qui précèdent le vêlage.
 Dans les étables existant le 1er septembre 2008 utilisées dans les régions d’estivage, les couches doivent avoir une largeur de 99 cm, les couches courtes une
@@ -7149,7 +7160,7 @@ L’aire de repos peut être réduite de 10 % au maximum, si les animaux dispose
 accès en tout temps.
 Est applicable aux places à la mangeoire nouvellement aménagées.
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 10
 
@@ -7162,11 +7173,11 @@ d’évitement soient prévues.
 12 Est applicable aux couloirs nouvellement aménagés.
 13 Dans ces étables, une tolérance de 1 cm est autorisée dans le cas d’arceaux qui n’ont pas d’appui à l’arrière
 
-95
+96
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Tableau 2
 
@@ -7179,13 +7190,13 @@ jusqu’à 200 kg
 1
 11
 
-96
+97
 
 Détention en groupe dans l’étable à stabulation libre
 Surface au sol en cas de détention sur sol
+1,8
 entièrement perforé, par animal
 m2
-1,8
 
 200–250 kg
 
@@ -7205,7 +7216,7 @@ plus de 450 kg
 
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Tableau 3
 
@@ -7450,9 +7461,9 @@ m2
 
 –
 
-97
+98
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 455.1
 
@@ -7477,11 +7488,11 @@ zone où elle se déplace d’une aire de repos d’un seul tenant d’au moins 
 125 cm. La largeur minimale des box de mise bas doit être de 150 cm. Dans les box plus étroits que 170 cm, aucun équipement ne doit occuper l’espace des derniers 150 cm du box.
 2
 
-98
+99
 
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Tableau 4
 
@@ -7571,17 +7582,17 @@ Notes du tableau 4 – Moutons
 4
 5
 
-99
-
 Pour les brebis, le poids déterminant est celui de la brebis non gestante.
 Les dimensions sont applicables aux brebis avec des agneaux jusqu’à 20 kg.
 La largeur peut être réduite de 40 % si les râteliers sont circulaires.
 La surface du box doit être de 1 m2 au moins.
 Egalement applicable aux brebis séparées avec leurs agneaux.
 
+100
+
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Tableau 5
 
@@ -7714,9 +7725,9 @@ m2
 2,2
 2,0
 
-100
+101
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Annexes du tableau 5 – Chèvres
 1
@@ -7729,13 +7740,13 @@ La couche ne doit pas être perforée sur la longueur minimale exigée.
 Dont au moins 75 % d’aire de repos. Lorsque des niches surélevées sont installées, la surface peut-être comptée comme aire de repos à raison de 80 %.
 La surface du box doit être de 1 m2 au moins.
 
-101
+102
 
 455.1
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Tableau 6
 
@@ -7791,11 +7802,11 @@ Annotation du tableau 6 – Lamas et alpagas
 
 La détention des descendants dans le même enclos est admise jusqu’à l’âge de 6 mois.
 
-102
+103
 
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Tableau 7
 
@@ -7891,7 +7902,7 @@ m2
 21
 150
 
-103
+104
 
 162–175 cm
 
@@ -7901,8 +7912,8 @@ Hauteur du local en m dans le secteur où se tiennent les
 chevaux
 Hauteur minimale
 m
-Valeurs de tolérance5
 m
+Valeurs de tolérance5
 
 1,8
 
@@ -7933,7 +7944,7 @@ m
 36
 150
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 455.1
 
@@ -7961,11 +7972,11 @@ La surface des aires de sortie à aménagement réversible, utilisables par tous
 cinq chevaux y sont détenus. Dans les écuries de groupe avec aire de sortie accessible en permanence, il est recommandé d’ajouter à compter du sixième cheval
 75 m2 par cheval supplémentaire.
 
-104
+105
 
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Tableau 8
 
@@ -8100,11 +8111,11 @@ cm2
 4000
 2800
 
-105
+106
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Catégorie d’animaux
 
@@ -8182,11 +8193,11 @@ elle doit être compartimentée.
 Les surfaces minimales indiquées aux ch. 6 et 7 sont également applicables aux jeunes qui sont détenus avec la lapine et dont l’âge est compris entre le 36e jour
 ou le 57e jour (voir annotation 1) et leur maturité sexuelle.
 
-106
+107
 
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Tableau 9
 
@@ -8350,13 +8361,13 @@ cm
 115
 116
 
-107
+108
 
 21
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Tableau 9-1
 
@@ -8373,7 +8384,7 @@ Tableau 9-1
 34
 4
 
-108
+109
 
 Catégorie d’animaux
 
@@ -8459,12 +8470,12 @@ kg
 21–40 animaux:
 poids total/m2
 kg
-41–80 animaux:
 poids total/m2
 kg
-kg
+41–80 animaux:
 plus de 80 animaux:
 poids total/m2
+kg
 
 –
 –
@@ -8517,7 +8528,7 @@ plus de 2 kg
 
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Notes du tableau 9-1 – volaille domestique
 1
@@ -8563,7 +8574,7 @@ Tableau 9-3 Pigeons domestiques
 11
 12
 
-109
+110
 
 Surface minimale1, 2
 Enclos intérieur3, 4
@@ -8592,7 +8603,7 @@ une largeur minimale de 1 m et une hauteur minimale de 1,8 m
 
 75 % de l’enclos intérieur6
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 455.1
 
@@ -8614,11 +8625,11 @@ enclos extérieur non requis.
 L’enclos extérieur est accessible en permanence tout au long de la journée.
 Des perchoirs adaptés à l’âge et au comportement des animaux doivent être également à disposition, à différentes hauteurs, dans l’enclos extérieur.
 
-110
+111
 
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Tableau 10
 
@@ -8709,11 +8720,11 @@ Lorsqu’un chien ne peut être intégré à un groupe ou qu’il ne s’entend 
 Si une chienne est détenue dans un chenil avec sa portée, elle doit disposer jusqu’au sevrage, en plus de la surface du chenil, d’un box toujours accessible d’une
 surface de 2 m2 si son poids est inférieur à 20 kg, de 4 m2 si son poids est compris entre 20 et 45 kg , et de 5 m2 si son poids supérieur à 45 kg.
 
-111
+112
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Tableau 11
 
@@ -8753,12 +8764,12 @@ Détention individuelle temporaire de trois semaines au maximum: 1 m2 de surface
 dont au moins 0,5 m2 de surface de base. La hauteur doit être de 1 m sur au moins 35 % de la surface de base.
 Le rapport entre la longueur et la largeur ne doit pas dépasser 2:1.
 
-112
+113
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 455.1
-Annexe 2188
+Annexe 2189
 (art. 10)
 
 Exigences minimales concernant la détention d’animaux sauvages (avec ou sans autorisation)
@@ -8799,13 +8810,13 @@ L’enclos extérieur normalement requis pour une espèce donnée peut être omi
 p. ex. en ouvrant les fenêtres, les portes ou les toits coulissants afin de laisser pénétrer directement la lumière du soleil, pour autant que la
 température extérieure soit appropriée ou qu’il soit possible d’éclairer les enclos par une lumière artificielle d’un spectre similaire à la
 
-188
+189
 
-113
+114
 
 Nouvelle teneur selon le ch. II al. 2 de l’O du 23 oct. 2013 (RO 2013 3709). Mise à jour selon l’erratum du 9 avr. 2015 (RO 2015 1023).
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 455.1
 
@@ -8850,9 +8861,9 @@ M.
 Dans les grands enclos conçus de manière à être semblables au milieu naturel, le bien-être des animaux doit être vérifié en contrôlant à une
 fréquence suffisante et régulière le fonctionnement des installations et des équipements techniques, y compris les mesures de sécurité empêchant les animaux de s’échapper, en s’assurant que les besoins en termes d’alimentation et de conditions de vie appropriées sont satisfaits et en surveillant les variations de l’effectif.
 
-114
+115
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 455.1
 
@@ -8872,11 +8883,11 @@ Indépendamment des instructions données de cas en cas dans les tableaux, les e
 les besoins particuliers des différentes espèces animales en termes de climat et d’hygiène soient pris en considération dans la mesure qui
 convient.
 
-115
+116
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Tableau 1
 
@@ -9133,7 +9144,7 @@ Espèces animales
 15
 16
 
-116
+117
 
 Echidnés
 Couscous, opossums, phalangers
@@ -9153,7 +9164,7 @@ Exigences particulières
 
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Enclos pour mammifères
 
@@ -9174,8 +9185,8 @@ intérieur
 (n)
 
 Surfaceb) Volume
-m2
 m3
+m2
 
 Surfaceb)
 m2
@@ -9470,11 +9481,11 @@ c)e)
 2) 6) 11) 12) 14) 34)
 2) 6) 11) 14)
 
-117
+118
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Enclos pour mammifères
 
@@ -9495,8 +9506,8 @@ intérieur
 (n)
 
 Surfaceb) Volume
-m3
 m2
+m3
 
 Surfaceb)
 m2
@@ -9795,7 +9806,7 @@ c)
 
 2
 
-118
+119
 
 d)f)g)
 d)
@@ -9805,7 +9816,7 @@ d)
 
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Enclos pour mammifères
 
@@ -9826,8 +9837,8 @@ intérieur
 (n)
 
 Surfaceb) Volume
-m2
 m3
+m2
 
 Surfaceb)
 m2
@@ -10123,13 +10134,13 @@ Speothos
 
 1) 3) 6) 11) 18) 34)
 
-119
+120
 
 c)e)
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Enclos pour mammifères
 
@@ -10147,17 +10158,17 @@ extérieur
 
 intérieur
 
-m2
-
-m2
-
 (n)
 
 Surfaceb) Volume
-m3
 m2
+m3
 
 Surfaceb)
+m2
+
+m2
+
 m2
 
 Volume
@@ -10445,11 +10456,11 @@ c)
 espèces: 18)
 1) 3) 4) 17)
 
-120
+121
 
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Enclos pour mammifères
 
@@ -10470,8 +10481,8 @@ intérieur
 (n)
 
 Surfaceb) Volume
-m2
 m3
+m2
 
 Surfaceb)
 m2
@@ -10751,11 +10762,11 @@ c)e)
 1) 11) 21)
 1) 6) 11) 21) 53)
 
-121
+122
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Enclos pour mammifères
 
@@ -10778,8 +10789,8 @@ Exigences particulières
 (n)
 
 Surfaceb) Volume
-m3
 m2
+m3
 
 Surfaceb)
 m2
@@ -11040,15 +11051,41 @@ c)
 8) 27)
 6)
 
-122
+123
 
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Enclos pour mammifères
 
 Espèces animales
+
+Par animal en plusa)
+
+Nombre Enclos extérieura)
+
+Enclos intérieura)
+
+extérieur
+
+intérieur
+
+Surfaceb) Volume
+m3
+m2
+
+Surfaceb)
+m2
+
+Volume
+m3
+
+m2
+
+m2
+
+(n)
 
 121
 
@@ -11066,35 +11103,9 @@ c)
 123
 124
 
-c)e)
-
 Pour des groupes jusqu’à n animaux
 
-Par animal en plusa)
-
-Nombre Enclos extérieura)
-
-Enclos intérieura)
-
-extérieur
-
-intérieur
-
-(n)
-
-Surfaceb) Volume
-m2
-m3
-
-Surfaceb)
-m2
-
-Volume
-m3
-
-m2
-
-m2
+c)e)
 
 Exigences particulières
 
@@ -11312,11 +11323,11 @@ c)e)
 
 6) 8) 27) 52)
 
-123
+124
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Enclos pour mammifères
 
@@ -11332,24 +11343,19 @@ extérieur
 
 intérieur
 
-m2
-
-m2
-
-Volume
-m3
-
-Exigences particulières
-
 Espèces animales
 
 (n)
 
 Surfaceb) Volume
-m3
 m2
+m3
 
 Surfaceb)
+m2
+
+m2
+
 m2
 
 135
@@ -11432,6 +11438,11 @@ c)
 sauvages: 27)
 2) 8) 27) 52)
 
+Volume
+m3
+
+Exigences particulières
+
 Notes du tableau 1 (mammifères)
 a) Lorsque les dimensions minimales sont indiquées en termes de surface de base et de volume, la hauteur doit atteindre, sauf mention contraire, au moins 80 % du
 quotient volume/surface de base. Si le tableau fixe des exigences par animal supplémentaire, le volume doit être augmenté dans la même proportion que la surface de base.
@@ -11444,9 +11455,9 @@ f) Les surfaces surélevées sur lesquelles les animaux peuvent se déplacer peu
 requise.
 g) Pour les jeunes cochons d’Inde (<700 g), la surface supplémentaire à partir du 3e animal est de 0,1 m2 par animal.
 
-124
+125
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 455.1
 
@@ -11479,9 +11490,9 @@ requis.
 19) Mettre régulièrement à disposition des branches pour l’entretien des dents et l’occupation des animaux.
 20) Enclos extérieur avec un diffuseur de chaleur.
 
-125
+126
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 455.1
 
@@ -11515,9 +11526,9 @@ pieds ou un traitement vétérinaire.
 profondeur de 30 cm.
 41) Une ou plusieurs possibilités de retrait où tous les animaux trouvent de la place. Pour les chinchillas, il y a lieu de prévoir une possibilité de retrait en hauteur.
 
-126
+127
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 455.1
 
@@ -11536,17 +11547,17 @@ approriées supplémentaires permettant l’usure des griffes.
 53) Les aliments doivent être présentés de telle manière que l’animal soit incité à fournir un effort pour les obtenir.
 54) Fourrage de structure grossière, tels que du foin ou de la paille, et fourrage riche en vitamine C.
 55) Il est également possible de prévoir des étages, à condition que la surface de base minimale soit respectée. La hauteur de l’espace intérieur utilisable entre le sol
-et le premier étage doit alors correspondre au moins à la longueur du corps d’un animal adulte (sans la queue).189
+et le premier étage doit alors correspondre au moins à la longueur du corps d’un animal adulte (sans la queue).190
 
-189
+190
 
-127
+128
 
 Erratum du 27 déc. 2013 (RO 2013 5575).
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Tableau 2
 
@@ -11845,11 +11856,11 @@ e)
 4) 7) 8) 10) 11)
 7) 10) 11)
 
-128
+129
 
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Enclos pour oiseaux
 
@@ -12176,11 +12187,11 @@ e)f)
 5) 14) 16) 18) 19) 20)
 22)
 
-129
+130
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Enclos pour oiseaux
 
@@ -12359,7 +12370,7 @@ psittacidés: 18)
 40
 41
 
-130
+131
 
 Limicoles
 Labbes, goélands
@@ -12390,7 +12401,7 @@ Exigences particulières
 10) 14)
 4) 10) 14)
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 455.1
 
@@ -12421,9 +12432,9 @@ enclos extérieurs ou promenades («parades des manchots»).
 7) Pour les bassins, voir tableau 4. Un bassin approprié est également requis pour les espèces ne figurant pas dans le tableau 4.
 8) Aménager des possibilités de se baigner également dans l’enclos intérieur.
 
-131
+132
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 455.1
 
@@ -12454,11 +12465,11 @@ de la surface disponible doit être recouverte d’une litière appropriée (p. 
 un bain de poussière et, pour les cailles pondeuses, la possibilité de pondre dans un nid ou une cachette sans être dérangées. Pour les groupes de plus de
 10 animaux, il faut prévoir au moins 2 dispositifs pour l’alimentation et l’abreuvement par enclos.
 
-132
+133
 
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Tableau 3
 
@@ -12660,7 +12671,7 @@ Dauphins, marsouinsb)
 
 2) 3) 4)
 
-133
+134
 
 Par animal en plusa)
 
@@ -12671,7 +12682,7 @@ Exigences particulières
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Bassins pour mammifères
 
@@ -12753,11 +12764,11 @@ indépendant en eau.
 6) Le bassin doit être structuré avec du bois que le castor peut couper. Le bois doit être régulièrement renouvelé.
 7) L’enclos intérieur doit aussi être équipé d’un bassin.
 
-134
+135
 
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Tableau 4
 
@@ -12869,9 +12880,9 @@ Exigences particulières
 1) Bassin à bords abrupts avec des sorties.
 2) Profondeur variable avec haut-fond.
 
-135
+136
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 455.1
 
@@ -12908,11 +12919,11 @@ E.
 
 La profondeur indiquée est la profondeur maximale du bassin. Pour certaines espèces, celui-ci doit être moins profond par endroits.
 
-136
+137
 
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Tableau 5
 
@@ -12929,7 +12940,7 @@ Espèces animales
 
 5
 
-137
+138
 
 Tortues terrestres (Testudinidés,
 Testudinidae)
@@ -13074,7 +13085,7 @@ certaines espèces 1)
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Enclos pour reptiles
 
@@ -13087,7 +13098,7 @@ Espèces animales
 
 9
 
-138
+139
 
 Tortues à carapace molle (Trionychidés,
 Trionychidae)
@@ -13214,7 +13225,7 @@ certaines espèces 4)
 
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Enclos pour reptiles
 
@@ -13231,7 +13242,7 @@ Pour des groupes jusqu’à n animaux
 
 16
 
-139
+140
 
 Caméléons (Chaméléonidés,
 Chamaeleonidae)
@@ -13383,8 +13394,8 @@ a)
 2) 3) 5) 8) 9) 12) 26)
 
 Pleurodires (Pleurodira)
-Pelomedusidés, Pelomedusidae]
 a)
+Pelomedusidés, Pelomedusidae]
 (Pelomedusa subrufa, Pelusios spp.)
 a)
 Tortues à cou de serpent (Chelidés,
@@ -13409,7 +13420,7 @@ Nombre Terrain
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Enclos pour reptiles
 
@@ -13633,25 +13644,23 @@ a)
 
 25
 
+26
+27
+
+141
+
+a)
+
 Lézards vivipares et Algyroides
 (Zootoca vivipara, Algyroides spp.)
-
-26
-
 Tégus ou téjus (Teiidés, Teiidae)
 Dracènes et tégu-crocodile
 (Dracaena, Crocodilurus)
 Tégus (Tupinambis spp.)
 
-27
-
-140
-
-a)
-
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Enclos pour reptiles
 
@@ -13668,7 +13677,7 @@ Espèces animales
 34
 35
 
-141
+142
 
 Scinques (Scincidés, Scincidae)
 Scinque à queue tronquée (Tiliqua rugosa)
@@ -13849,7 +13858,7 @@ certaines espèces 13) 26)
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Enclos pour reptiles
 
@@ -13951,7 +13960,7 @@ LC
 
 Pythons (Pythonidés, Pythonidae) et boas
 (Boïdés, Boidae)
-Boïdés de grande taille192
+Boïdés de grande taille193
 a)
 
 2
@@ -13997,25 +14006,25 @@ certaines espèces 4)
 40
 41
 
-190
 191
+192
 
 Varans (Varanidés, Varanidae)
 Varans terricoles de grande taille provenant a)
-des régions arides190
+des régions arides191
 Varans terricoles de grande taille provenant a)
 des régions semi-arides à humides
 (V. bengalensis, V. komodoensis,
 V. nebulosus)
 Varans arboricoles de grande taille prove- a)
-nant des régions humides191
+nant des régions humides192
 a)
 Varans semi-aquatiques de grande taille
 (Varanus niloticus, V. ornatus, V. salvator)
-a)
 Varans aquatiques (V. mertens)
-Varans herbivores de grande taille
 a)
+a)
+Varans herbivores de grande taille
 (V. mabitang, V. olivaceus)
 
 a)
@@ -14057,13 +14066,13 @@ Nombre Terrain
 Varanus albigularis, V. exanthematicus, V. giganteus, V. gouldii, V. griseus, V. panoptes, V. rosenbergi, V. spenceri, V. varius, V. yemenensis.
 Varanus caerulivirens, V. cerambonensis, V. doreanus, V. dumerilii, V. finschi, V. indicus, V. jobiensis, V. juxtindicus, V. melinus, V. rudicollis, V. salvadorii,
 V. spinulosus, V. yuwonoi.
-192 Epicrates angulifer, Liasis olivaceus, L. oenpelliensis, L. papuanus, Morelia amethistina, M. boeleni, Python molurus, P. natalensis, P. reticulatus, P. sebae.
+193 Epicrates angulifer, Liasis olivaceus, L. oenpelliensis, L. papuanus, Morelia amethistina, M. boeleni, Python molurus, P. natalensis, P. reticulatus, P. sebae.
 
-142
+143
 
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Enclos pour reptiles
 
@@ -14084,7 +14093,7 @@ Espèces animales
 53
 54
 
-143
+144
 
 Couleuvres (Colubridés, Colubridae)
 Couleuvres aquatiques d’Asie orientale
@@ -14104,11 +14113,11 @@ Elapidés terricoles (p. ex. Acanthophis spp.)a)
 Elapidés arboricoles (Dendroaspis spp.
 a)
 sans D. polylepis, Pseudohaje goldii)
-a)
 Elapidés de très grande taille
-(Dendroaspis polylepis, Oxyuranus spp.)
-Cobra royal (Ophiophagus hannah)
 a)
+(Dendroaspis polylepis, Oxyuranus spp.)
+a)
+Cobra royal (Ophiophagus hannah)
 Cobra d’eau (Boulengerina annulata)
 a)
 Tricots rayés (serpents marins)
@@ -14310,7 +14319,7 @@ LC
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Enclos pour reptiles
 
@@ -14355,7 +14364,7 @@ Exigences particulières
 
 Vipères et crotalidés terricoles
 (Viperinae et Crotalinae)
-Vipères et crotalidés des sables193
+Vipères et crotalidés des sables194
 
 a)
 
@@ -14438,7 +14447,7 @@ certaines espèces 13)
 59
 
 Cocodiliens (Crocodilia)
-Alligators, gavials, caïmans, crocodiles194 a)
+Alligators, gavials, caïmans, crocodiles195 a)
 
 1
 
@@ -14485,15 +14494,15 @@ a)
 Notes du tableau 5 (reptiles)
 a) Une autorisation au sens de l’art. 89 est obligatoire pour détenir ces animaux à titre privé.
 
-193
 194
+195
 
-144
+145
 
 Bitis peringueyi, B. schneideri, Cerastes spp., Crotalus cerastes, Eristicophis macmahoni, Pseudocerastes persicus.
 Alligator, Caiman, Crocodylus, Gavialis, Mecistops, Melanosuchus, Paleosuchus, Osteolaemus, Tomistoma.
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 455.1
 
@@ -14526,9 +14535,9 @@ retirer.
 21) Aquarium d’eau douce, d’eau saumâtre ou d’eau salée, suivant l’espèce.
 22) Détention dans un aquarium d’eau de mer sans terre ferme.
 
-145
+146
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 455.1
 
@@ -14540,9 +14549,9 @@ sérums.
 où l’animal peut se réchauffer, sauf si les animaux sont détenus en plein air ou dans des enclos avec ensoleillement direct. L’utilisation exclusive de chauffage
 au sol ou de lampes infrarouge n’est pas admise.
 
-146
+147
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 455.1
 Tableau 6
@@ -14569,11 +14578,11 @@ Les aliments des amphibiens après métamorphose (jeunes et adultes) doivent êt
 araignées, vers, gastéropodes, petits reptiles et petits mammifères). Les animaux de proie doivent être de bonne qualité et éventuellement
 enrichis de vitamines et de sel minéraux. Ils doivent pouvoir être absorbés en entier.
 
-147
+148
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Amphibiens
 Enclos pour amphibiens
@@ -14743,11 +14752,11 @@ Grenouille verte, grenouille commune
 
 1) 2) 3) 4)
 
-148
+149
 
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Enclos pour amphibiens
 
@@ -14940,14 +14949,14 @@ Sirènes (Siren spp., Pseudobranchus spp.)
 
 2
 
-149
+150
 
 Par animal en plus
 Enclos
 
 –
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 455.1
 
@@ -14970,11 +14979,11 @@ peuvent être détenus dans un enclos de taille minimale.
 10) L’enclos doit être muni d’un bac d’eau répondant aux besoins des animaux qui vivent essentiellement dans l’eau et d’une cachette.
 11) Climat saisonnier avec de grandes variations. Provoquer une forte chute de température durant la nuit.
 
-150
+151
 
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Tableau 7
 
@@ -15029,7 +15038,7 @@ Température maximale
 20
 21
 
-151
+152
 
 Transport
 
@@ -15121,7 +15130,7 @@ mg/l
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Détention
 Salmonidés
@@ -15130,7 +15139,7 @@ Salmonidés
 23
 24
 
-152
+153
 
 °C
 
@@ -15158,7 +15167,7 @@ Cyprinidés
 5
 280
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 455.1
 Tableau 8
@@ -15188,11 +15197,11 @@ E.
 
 Par longueur du corps, on entend chez les poissons la longueur totale.
 
-153
+154
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Exigences minimales pour la détention de poissons à des fins d’ornementa)
 Pour des groupes comptant jusqu’à n animaux
@@ -15238,9 +15247,9 @@ a) Une autorisation au sens de l’art. 90 est obligatoire pour détenir ces ani
 b) La profondeur de l’eau ne doit pas être inférieure à 1 LC au-dessus d’au moins deux tiers de la surface de base.
 c) La longueur latérale doit être d’au moins 15 cm.
 
-154
+155
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 455.1
 Annexe 3
@@ -15250,11 +15259,11 @@ Exigences minimales pour la détention des animaux d’expérience
 Remarques préliminaires
 Les remarques préliminaires figurant à l’annexe 2 sont également valables pour l’annexe 3.
 
-155
+156
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Tableau 1
 
@@ -15378,11 +15387,11 @@ cm
 Notes du tableau 1 (rongeurs non utilisés pour l’élevage)
 1) Sols en dur avec une litière appropriée, p. ex. avec des granulés de bois dépoussiérés.
 
-156
+157
 
 Notes
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 2)
 3)
@@ -15391,7 +15400,7 @@ Protection des animaux. O
 6)
 7)
 
-157
+158
 
 Aliments grossièrement structurés, tels le foin ou la paille.
 Objets naturels qui se prêtent à être rongés, tels que cubes durs de nourriture pressée ou bouts de bois tendre.
@@ -15404,7 +15413,7 @@ Litière qui se prête à être creusée ou un tunnel non translucide d’une lo
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Tableau 2
 
@@ -15450,13 +15459,13 @@ Cochon d’Inde Cavia porcellus
 1) 3) 5) 7) 8)
 1) 2) 3) 4) 8) 12)
 
-158
+159
 
 Notes
 
 cm
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 455.1
 
@@ -15475,11 +15484,11 @@ Notes du tableau 2 (rongeurs, utilisés pour l’élevage)
 12) Pour chaque animal adulte supplémentaire de moins de 700 g: 1000 cm2; pour chaque autre animal adulte de plus de 700 g: 1500 cm2. Si plus de 20 animaux
 sont détenus, la surface au sol par mère peut être réduite à 900 cm2.
 
-159
+160
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Tableau 3
 
@@ -15562,11 +15571,11 @@ sociables, prévoir un box pour chaque animal.
 dans des enclos plus petits, mais de 15 m3 au moins, s’ils ont accès durant les périodes d’activités au grand enclos de sortie de 45 m3 au moins cinq heures par
 jour.
 
-160
+161
 
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Tableau 4
 
@@ -15575,7 +15584,7 @@ La température de l’eau doit se situer entre 18 °C et 22 °C.
 
 Xenopus
 
-161
+162
 
 Longueur du corps
 
@@ -15613,9 +15622,9 @@ cm
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
-Annexe 4195
+Annexe 4196
 (art. 165, al. 1, let. f)
 
 Espace minimal requis pour le transport d’animaux de rente
@@ -15624,15 +15633,15 @@ Les dimensions indiquées correspondent au besoin d’espace moyen minimal par a
 Une augmentation appropriée des dimensions minimales peut s’imposer selon la durée du transport, l’état de santé des animaux et les conditions
 météorologiques.
 
-195
+196
 
-162
+163
 
 Mise à jour selon le ch. I de l’O du 25 juin 2008 (RO 2008 2979) et le ch. II al. 1 de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3709).
 
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Tableau 1
 
@@ -15725,11 +15734,11 @@ plus de 200 kg
 110 cm
 110 cm
 
-163
+164
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Tableau 2
 
@@ -15811,7 +15820,7 @@ d’élevage
 Brebis
 Béliers
 
-164
+165
 
 Surface par animal
 m2
@@ -15850,7 +15859,7 @@ Hauteur au garrot +40 cm
 
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Tableau 3
 
@@ -15888,7 +15897,7 @@ plus de 15,0 kg
 35
 40
 
-165
+166
 
 Espace minimal requis pour le transport de poussins
 d’un jour
@@ -15914,9 +15923,9 @@ cm
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
-Annexe 5196
+Annexe 5197
 (art. 225)
 
 Dispositions transitoires
@@ -15974,9 +15983,9 @@ Formation agricole pour plus de
 
 5 ans
 
-196
+197
 
-166
+167
 
 5 ans
 
@@ -15984,7 +15993,7 @@ Mise à jour selon le ch. I de l’O du 25 juin 2008 (RO 2008 2979), le ch. II d
 
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Chiffre
 
@@ -16094,11 +16103,11 @@ leurs besoins en fibre grossière
 Unités d’élevage existant le
 1er septembre 2008
 
-167
+168
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Chiffre
 
@@ -16221,11 +16230,11 @@ Occupation des porcs
 Unités d’élevage existant le
 1er septembre 2008
 
-168
+169
 
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Chiffre
 
@@ -16318,7 +16327,7 @@ détenues à l’attache
 
 2 ans
 
-169
+170
 
 S’agissant des box avec caillebotis total ou partiel, et des box
 avec endroit de défécation séparé, la surface totale par animal
@@ -16343,7 +16352,7 @@ Unités d’élevage existant le
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Chiffre
 
@@ -16430,7 +16439,7 @@ Art. 61, al. 4
 Unités d’élevage existant le
 1er septembre 2008
 
-170
+171
 
 Sorties pour les juments d’élevage
 avec leur poulain, les jeunes
@@ -16439,7 +16448,7 @@ utilisés
 
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Chiffre
 
@@ -16548,11 +16557,11 @@ domestiques
 Unités d’élevage existant le
 1er septembre 2008
 
-171
+172
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Chiffre
 
@@ -16663,14 +16672,14 @@ Unités d’élevage existant le
 1er septembre 2008, sauf pour les
 primates, les chiens et les chats
 
-172
+173
 
 Unités d’élevage existant le
 1er septembre 2008
 
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Chiffre
 
@@ -16773,7 +16782,7 @@ de formation a été effectué
 
 Formation des détenteurs de chiens
 
-173
+174
 
 Véhicules et remorques existant le
 1er septembre 2008
@@ -16783,7 +16792,7 @@ moins 20 % du personnel concerné.
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Chiffre
 
@@ -16872,17 +16881,17 @@ et note 7
 Unités d’élevage existant le
 1er septembre 2008
 
-174
+175
 
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Chiffre
 
 51
 
-175
+176
 
 A
 
@@ -16944,7 +16953,7 @@ moutons
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Chiffre
 
@@ -17035,14 +17044,14 @@ Unités d’élevage existant le
 inférieure à 75 % des dimensions
 minimales indiquées dans le tableau
 
-176
+177
 
 Les chevaux doivent pouvoir se coucher,
 se reposer et se lever de manière conforme à l’espèce.
 
 455.1
 
-Protection des animaux. O
+Protection de la nature et du paysage
 
 Chiffre
 
@@ -17157,11 +17166,11 @@ Unités d’élevage existant le
 1er septembre 2008 pour rongeurs
 utilisés dans les laboratoires
 
-177
+178
 
 455.1
 
-Protection de la nature et du paysage
+Protection des animaux. O
 
 Chiffre
 
@@ -17211,31 +17220,32 @@ transport de la volaille
 
 5 ans
 
-178
-
-Protection des animaux. O
+179
 
 455.1
+
+Protection de la nature et du paysage
+
 Annexe 6
 (art. 220)
 
 Abrogation et modification du droit en vigueur
 I
-L’ordonnance du 27 mai 1981 sur la protection des animaux197 est abrogée.
+L’ordonnance du 27 mai 1981 sur la protection des animaux198 est abrogée.
 II
 Les ordonnances ci-après sont modifiées comme suit:
-…198
+…199
 
-197
+198
 
 [RO 1981 572, 1986 1408, 1991 2349, 1996 208 art. 2 let. c, 1997 1121, 1998 2303,
 2001 1337 annexe ch. 1 2063, 2006 1427 5217 annexe ch. 2, 2007 1847 annexe 3 ch. 1]
-198 Les mod. peuvent être consultées au RO 2008 2985.
-
-179
-
-455.1
+199 Les mod. peuvent être consultées au RO 2008 2985.
 
 180
 
-Protection de la nature et du paysage
+Protection des animaux. O
+
+455.1
+
+181
