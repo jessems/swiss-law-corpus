@@ -5,215 +5,112 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/735"
 title: "Ordinanza del 26 novembre 2003 concernente il mercato delle uova (Ordinanza sulle uova, OU)"
 short: "OU"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-735-20140101-it-pdf-a.pdf"
-format: "pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20170501/it/xml/fedlex-data-admin-ch-eli-cc-2003-735-20170501-it-xml-1.xml"
+format: "akn"
 ---
 
-Ordinanza
-concernente il mercato delle uova
-
 916.371
+
+Ordinanza<br>concernente il mercato delle uova
 
 (Ordinanza sulle uova, OU)
-del 26 novembre 2003 (Stato 1° gennaio 2014)
+
+del 26 novembre 2003 (Stato 1° maggio 2017) (Stato 1° maggio 2017)
 
 Il Consiglio federale svizzero,
-visto l’articolo 177 capoverso 1 della legge federale del 29 aprile 19981
-sull’agricoltura (LAgr);
-visto l’articolo 21 capoverso 2 della legge federale del 9 ottobre 19922 sulle derrate
-alimentari e gli oggetti d’uso (LDerr),
+
+visto l’articolo 177 capoverso 1 della legge del 29 aprile 1998[^1] sull’agricoltura (LAgr);<br>visto l’articolo 13 della legge del 20 giugno 2014[^2] sulle derrate alimentari (LDerr),[^3]
+
 ordina:
 
-Sezione 1: Campo d’applicazione
-Art. 13
-La presente ordinanza si applica alle uova di volatili in guscio, ai prodotti di uova
-essiccati e ad altri prodotti di uova delle voci di tariffa riportate nell’allegato 1
-numero 5 dell’ordinanza del 26 ottobre 20114 sulle importazioni agricole.
+# Sezione 1: Campo d’applicazione
 
-Sezione 2: Importazione
-Art. 2
+###### Art. 1[^4]
 
-Importazione di uova destinate al consumo e
-di uova di trasformazione
+La presente ordinanza si applica alle uova di volatili in guscio, ai prodotti di uova essiccati e ad altri prodotti di uova delle voci di tariffa riportate nell’allegato 1 numero 5 dell’ordinanza del 26 ottobre 2011[^5] sulle importazioni agricole.
 
-1 Per quanto riguarda le uova di galline Gallus domesticus, le quote del contingente
+# Sezione 2: Importazione
 
-doganale parziale per le uova destinate al consumo e per le uova di trasformazione
-sono assegnate secondo l’ordine di accettazione della dichiarazione doganale d’importazione.5
-2 Le uova destinate al consumo che non provengono da galline Gallus domesticus
+###### Art. 2 Importazione di uova destinate al consumo e di uova di trasformazione
 
-possono essere importate senza computo sul quantitativo del contingente doganale
-parziale da assegnare.
+<sup>1</sup> Per quanto riguarda le uova di galline *Gallus domesticus*, le quote del contingente doganale parziale per le uova destinate al consumo e per le uova di trasformazione sono assegnate secondo l’ordine di accettazione della dichiarazione doganale d’importazione.[^6]
 
-RU 2003 4947
-1
-RS 910.1
-2
-RS 817.0
-3
-Nuovo testo giusta il n. 9 dell’all. 7 all’O del 26 ott. 2011 sulle importazioni agricole, in
-vigore dal 1° gen. 2012 (RU 2011 5325).
-4
-RS 916.01
-5
-Nuovo testo giusta il n. 58 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1469).
+<sup>2</sup> Le uova destinate al consumo che non provengono da galline *Gallus domesticus* possono essere importate senza computo sul quantitativo del contingente doganale parziale da assegnare.
 
-1
+###### Art. 3 Importazione di prodotti di uova
 
-916.371
-Art. 3
+La ripartizione dei contingenti doganali n. 10 (prodotti di uova essiccati) e 11 (altri prodotti di uova) non è disciplinata.
 
-Produzione agricola
+###### Art. 4 Mercati[^7]
 
-Importazione di prodotti di uova
+<sup>1</sup> Per ogni persona e per giorno di mercato possono essere importate, all’aliquota di dazio del contingente (ADC), al massimo 50 chilogrammi lordi di uova destinate al consumo provenienti da zone estere di confine, per la vendita a mercati, senza permesso generale di importazione (PGI) e senza computo sul quantitativo del contingente doganale parziale da assegnare.[^8]
 
-La ripartizione dei contingenti doganali n. 10 (prodotti di uova essiccati) e 11 (altri
-prodotti di uova) non è disciplinata.
-Art. 4
+<sup>2</sup> Le uova destinate al consumo provenienti dalle zone franche dell’Alta Savoia e del Paese di Gex, che conformemente al lodo di Territet sono esenti da dazi, possono essere importate senza PGI e senza computo sul quantitativo del contingente doganale parziale da assegnare.
 
-Mercati6
+<sup>3</sup> L’Amministrazione federale delle dogane esegue le presenti disposizioni.
 
-1 Per ogni persona e per giorno di mercato possono essere importate, all’aliquota di
+###### Art. 5[^9] Disposizioni per uova di trasformazione secondo l’impiego
 
-dazio del contingente (ADC), al massimo 50 chilogrammi lordi di uova destinate al
-consumo provenienti da zone estere di confine, per la vendita a mercati, senza permesso generale di importazione (PGI) e senza computo sul quantitativo del contingente doganale parziale da assegnare.7
-2 Le uova destinate al consumo provenienti dalle zone franche dell’Alta Savoia e del
+Le uova di trasformazione importate ADC devono essere trasformate in prodotti di uova; la trasformazione deve essere documentata. Alle importazioni si applicano per analogia le disposizioni dell’articolo 14 della legge del 18 marzo 2005[^10] sulle dogane e degli articoli 50 e seguenti dell’ordinanza del 1° novembre 2006[^11] sulle dogane.
 
-Paese di Gex, che conformemente al lodo di Territet sono esenti da dazi, possono
-essere importate senza PGI e senza computo sul quantitativo del contingente doganale parziale da assegnare.
-3 L’Amministrazione federale delle dogane esegue le presenti disposizioni.
+# Sezione 3: Stampigliatura delle uova di galline Gallus domesticus
 
-Art. 58
+###### Art. 6
 
-Disposizioni per uova di trasformazione secondo l’impiego
+<sup>1</sup> Le uova indigene devono essere stampigliate singolarmente prima della messa in commercio, quelle estere prima della loro importazione. Fanno eccezione le uova da cova e le uova vendute dai produttori direttamente ai consumatori e le uova completamente colorate.[^12]
 
-Le uova di trasformazione importate ADC devono essere trasformate in prodotti di
-uova; la trasformazione deve essere documentata. Alle importazioni si applicano per
-analogia le disposizioni dell’articolo 14 della legge del 18 marzo 20059 sulle dogane
-e degli articoli 50 e seguenti dell’ordinanza del 1° novembre 200610 sulle dogane.
+<sup>2</sup> La stampigliatura deve indicare, in caratteri latini alti almeno 2 mm, il nome del Paese di produzione, in tutte lettere oppure in forma abbreviata e comprensibile. Come abbreviazione è ammesso esclusivamente il codice ISO 2 secondo l’elenco dei Paesi stilato per la statistica del commercio estero nella tariffa d’uso[^13] nella versione del 1° gennaio 2015.[^14]
 
-Sezione 3: Stampigliatura delle uova di galline Gallus domesticus
-Art. 6
-1 Le uova indigene devono essere stampigliate singolarmente prima della messa in
-commercio, quelle estere prima della loro importazione. Fanno eccezione le uova da
-cova e le uova vendute dai produttori direttamente ai consumatori e le uova completamente colorate.11
-2 La stampigliatura deve indicare, in caratteri latini alti almeno 2 mm, il nome del
+<sup>3</sup> L’esecuzione delle presenti disposizioni è disciplinata dalla legislazione in materia di derrate alimentari. L’Amministrazione federale delle dogane le applica nell’ambito dell’imposizione doganale, le autorità cantonali preposte al controllo delle derrate alimentari negli altri casi.[^15]
 
-Paese di provenienza, in tutte lettere oppure in forma abbreviata e comprensibile.
-Come abbreviazione è ammesso esclusivamente il codice ISO-2 ai sensi dell’elenco
+# Sezione 4: Contributi
 
-6
-7
-8
-9
-10
-11
+###### Art. 7 Contributi a provvedimenti di valorizzazione
 
-2
+<sup>1</sup> In caso di eccedenze stagionali possono essere versati contributi, entro i limiti dei crediti stanziati, per azioni di spezzatura e di riduzione dei prezzi di uova svizzere destinate al consumo.
 
-Nuovo testo giusta il n. 58 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1469).
-Nuovo testo giusta il n. 58 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1469).
-Nuovo testo giusta il n. 58 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1469).
-RS 631.0
-RS 631.01
-Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° lug. 2004
-(RU 2004 3061).
+<sup>2</sup> Tutte le persone fisiche e giuridiche nonché le comunità di persone con domicilio o sede in Svizzera possono partecipare alle azioni.
 
-916.371
+<sup>3</sup> Sentite le cerchie interessate, l’Ufficio federale dell’agricoltura (Ufficio federale) decide sull’importo del contributo, la durata dell’azione, il quantitativo minimo di uova destinate al consumo spezzate o ridotte di prezzo e sulla procedura di assegnazione. Pubblica l’azione sul Foglio ufficiale svizzero di commercio.
 
-O sulle uova
+<sup>4</sup> I contributi non devono superare un terzo del valore di mercato del prodotto agricolo all’inizio dell’azione.
 
-dei Paesi stilato per la statistica del commercio estero inserito nella tariffa d’uso12
-nella versione del 1° gennaio 2004.
-3 L’esecuzione delle presenti disposizioni è disciplinata dalla legislazione in materia
+###### Art. 8[^16]
 
-di derrate alimentari. L’Amministrazione federale delle dogane le applica nell’ambito dell’imposizione doganale, le autorità cantonali preposte al controllo delle
-derrate alimentari negli altri casi.13
+# Sezione 5: Disposizioni finali
 
-Sezione 4: Contributi
-Art. 7
-
-Contributi a provvedimenti di valorizzazione
-
-1 In caso di eccedenze stagionali possono essere versati contributi, entro i limiti dei
-
-crediti stanziati, per azioni di spezzatura e di riduzione dei prezzi di uova svizzere
-destinate al consumo.
-2 Tutte le persone fisiche e giuridiche nonché le comunità di persone con domicilio o
-sede in Svizzera possono partecipare alle azioni.
-3 Sentite le cerchie interessate, l’Ufficio federale dell’agricoltura (Ufficio federale)
-
-decide sull’importo del contributo, la durata dell’azione, il quantitativo minimo di
-uova destinate al consumo spezzate o ridotte di prezzo e sulla procedura di assegnazione. Pubblica l’azione sul Foglio ufficiale svizzero di commercio.
-4 I contributi non devono superare un terzo del valore di mercato del prodotto agri-
-
-colo all’inizio dell’azione.
-Art. 814
-
-Sezione 5: Disposizioni finali
-Art. 9
-
-Esecuzione
+###### Art. 9 Esecuzione
 
 L’Ufficio federale esegue la presente ordinanza, in quanto essa non preveda altrimenti.
 
-12
-13
-14
+###### Art. 10[^17]
 
-La tariffa d’uso può essere consultata e ordinata presso la Direzione generale delle
-dogane, Monbijoustrasse 40, 3003 Berna.
-Nuovo testo giusta il n. 58 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1469).
-Abrogato dal n. 13 dell’all. 9 dell’O del 23 ott. 2013 sui pagamenti diretti, con effetto dal
-1° gen. 2014 (RU 2013 4145).
+###### Art. 11 Diritto previgente: abrogazione
 
-3
+L’ordinanza del 7 dicembre 1998[^18] concernente il mercato delle uova è abrogata.
 
-916.371
-
-Produzione agricola
-
-Art. 1015
-Art. 11
-
-Diritto previgente: abrogazione
-
-L’ordinanza del 7 dicembre 199816 concernente il mercato delle uova è abrogata.
-Art. 12
-
-Entrata in vigore
+###### Art. 12 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-15
-16
+Allegato
 
-4
-
-Abrogato dal n. IV 73 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[RU 1999 126, 2001 2513, 2002 2841]
-
-O sulle uova
-
-916.371
-Allegato17
-
-17
-
-Abrogato dal n. 9 dell’all. 7 all’O del 26 ott. 2011 sulle importazioni agricole, con effetto
-dal 1° gen. 2012 (RU 2011 5325).
-
-5
-
-916.371
-
-6
-
-Produzione agricola
+[^1]: RS 910.1
+[^2]: RS 817.0
+[^3]: Nuovo testo giusta il n. 5 dell’all. all’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 283).
+[^4]: Nuovo testo giusta il n. 9 dell’all. 7 all’O del 26 ott. 2011 sulle importazioni agricole, in vigore dal 1° gen. 2012 (RU 2011 5325).
+[^5]: RS 916.01
+[^6]: Nuovo testo giusta il n. 58 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^7]: Nuovo testo giusta il n. 58 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^8]: Nuovo testo giusta il n. 58 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^9]: Nuovo testo giusta il n. 58 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^10]: RS 631.0
+[^11]: RS 631.01
+[^12]: Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3061).
+[^13]: La tariffa d’uso può essere consultata e ordinata presso la Direzione generale delle dogane, Monbijoustrasse 40, 3003 Berna.
+[^14]: Nuovo testo giusta il n. 5 dell’all. all’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 283).
+[^15]: Nuovo testo giusta il n. 58 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^16]: Abrogato dal n. 13 dell’all. 9 dell’O del 23 ott. 2013 sui pagamenti diretti, con effetto dal 1° gen. 2014 (RU 2013 4145).
+[^17]: Abrogato dal n. IV 73 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^18]: [RU 1999 126, 2001 2513, 2002 2841]
