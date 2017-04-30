@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/713"
 title: "Ordonnance du 20 octobre 2010 sur le contrôle du lait (OCL)"
 short: "OCL"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20150101-fr-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20170501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sur le contrôle du lait
 916.351.0
 
 (OCL)
-du 20 octobre 2010 (Etat le 1er janvier 2015)
+du 20 octobre 2010 (Etat le 1er mai 2017)
 
 Le Conseil fédéral suisse,
-vu les art. 15, al. 3, et 37, al. 1 de la loi du 9 octobre 1992 sur les denrées
-alimentaires1,
+vu les art. 15, al. 3, et 37, al. 1 de la loi du 9 octobre 1992 sur les
+denrées alimentaires1,
 vu les art. 10 et 177, al. 1 de la loi du 29 avril 1998 sur l’agriculture2,
 arrête:
 
@@ -47,36 +47,38 @@ Prescriptions techniques
 
 1 Le Département fédéral de l’intérieur (DFI)3 édicte des prescriptions de nature
 
-technique relatives à l’hygiène dans la production laitière, notamment des prescriptions sur l’alimentation, la détention et la santé des animaux, les exigences auxquelles doivent satisfaire le lait, la traite, le traitement et le stockage du lait, le nettoyage
-et la désinfection ainsi que des prescriptions relatives aux locaux, installations et
-ustensiles.
+technique relatives à l’hygiène dans la production laitière, notamment des prescriptions sur l’alimentation, la détention et la santé des animaux, les exigences auxquelles doivent satisfaire le lait, la traite, le traitement et le stockage du lait, le nettoyage et la désinfection ainsi que des prescriptions relatives aux locaux,
+installations et ustensiles.
 2 Lorsqu’il édicte ses prescriptions, le DFI tient compte des directives et des normes
 
 internationales ainsi que des conditions à remplir pour préserver la capacité
 d’exporter du lait et des produits laitiers.
+
+RO 2010 5019
+1
+[RO 1995 1469, 1996 1725 annexe ch. 3, 1998 3033 annexe ch. 5, 2001 2790 annexe
+ch. 5, 2002 775, 2003 4803 annexe ch. 6, 2005 971, 2006 2197 annexe ch. 94 2363 ch. II,
+2008 785, 2011 5227 ch. I 2.8, 2013 3095 annexe 1 ch. 3. RO 2017 249 annexe ch. I].
+Voir actuellement la L du 20 juin 2014 (RS 817.0).
+2
+RS 910.1
+3
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
+été tenu compte de cette mod. dans tout le texte.
+
+1
+
+916.351.0
 Art. 3
+
+Production agricole
 
 Responsabilité
 
 1 Les producteurs de lait (producteurs) sont responsables de l’hygiène de la produc-
 
 tion laitière. Ils veillent à ce que les prescriptions concernant l’hygiène visées à
-RO 2010 5019
-1
-RS 817.0
-2
-RS 910.1
-3
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
-été tenu compte de cette mod. dans tout le texte.
-
-1
-
-916.351.0
-
-Production agricole
-
 l’art, 2, al. 1 soient respectées et à ce que les équipements et les moyens auxiliaires
 soient employés conformément à l’usage auquel ils sont destinés.
 2 Les organisations nationales de producteurs et d’utilisateurs de lait (organisations
@@ -104,9 +106,10 @@ Dérogations
 1 On peut renoncer à contrôler un lait si le prélèvement et le transport des échantil-
 
 lons de lait entraînent des charges disproportionnées.
-2 Les laboratoires d’essais désignent, en accord avec l’Office vétérinaire fédéral
+2 Les laboratoires d’essais désignent, en accord avec l’Office fédéral de la sécurité
 
-(OVF), les producteurs dont le lait est exempté du contrôle.
+alimentaire et des affaires vétérinaires (OSAV), les producteurs dont le lait est
+exempté du contrôle.4
 Art. 6
 
 Communication des résultats du contrôle du lait
@@ -121,9 +124,11 @@ conditions d’une interdiction de livrer le lait visées à l’art. 15 sont r�
 3 Ils saisissent régulièrement les données ci-dessous dans le système d’information
 
 pour les données des laboratoires (ALIS) visé dans l’ordonnance du 6 juin 2014
-concernant les systèmes d’information du service vétérinaire public4:
+concernant les systèmes d’information du service vétérinaire public5:
 
 4
+
+5
 
 2
 
@@ -136,24 +141,28 @@ b.
 
 les résultats de ces analyses;
 
+Nouvelle teneur selon le ch. I 12 de l’O du 4 sept. 2013 (Réorganisation de la sécurité
+alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014
+(RO 2013 3041).
+RS 916.408
+
+Contrôle du lait. O
+
+916.351.0
+
 c.
 
 le numéro d’identification des unités d’élevage et des animaux dont proviennent les échantillons ou, en l’absence d’un tel numéro, le nom et
 l’adresse du détenteur d’animaux;
 
-RS 916.408
-
-Contrôle du lait. O
-
 d.
-
-Art. 7
-
-916.351.0
 
 les résultats de toutes les analyses effectuées en application de la présente
 ordonnance et des dispositions régissant l’hygiène de la production laitière
-édictées par le DFI en vertu de l’art. 2 de la présente ordonnance.5
+édictées par le DFI en vertu de l’art. 2 de la présente ordonnance.6
+
+Art. 7
+
 Accès aux données relatives au contrôle du lait
 
 1 L’OSAV, le laboratoire national de référence (art. 13) et les services cantonaux
@@ -161,7 +170,7 @@ Accès aux données relatives au contrôle du lait
 d’exécution ont accès aux données des analyses saisies dans ALIS via le système
 d’information pour les données d’exécution du service vétérinaire public (ASAN)
 visé dans l’ordonnance du 6 juin 2014 concernant les systèmes d’information du
-service vétérinaire public6.7
+service vétérinaire public7.8
 2 Les utilisateurs qui achètent le lait directement aux producteurs (premiers ache-
 
 teurs de lait) ont accès aux données relatives au contrôle du lait qui les concernent.
@@ -175,9 +184,9 @@ Art. 9
 
 Prise en charge des coûts du contrôle du lait
 
-1 La Confédération peut participer au financement du contrôle du lait dans les limi-
+1 La Confédération peut participer au financement du contrôle du lait dans les li-
 
-tes des crédits alloués.
+mites des crédits alloués.
 2 Les coûts du contrôle du lait qui dépassent les contributions allouées par la Confé-
 
 dération, les coûts administratifs et les coûts du développement du contrôle du lait
@@ -189,32 +198,29 @@ les utilisateurs.
 4 Le service administratif est responsable de l’encaissement et perçoit les contribu-
 
 tions annuelles auprès des premiers acheteurs de lait.
-Art. 10
-
-Plan de contrôle national pluriannuel
-
-Après avoir entendu les autorités d’exécution cantonales, l’OVF établit un plan de
-contrôle national pluriannuel en collaboration avec l’Office fédéral de la santé
-publique et l’Office fédéral de l’agriculture.
-
-5
 
 6
+
 7
+8
 
 Introduit par le ch. I de l’O du 30 nov. 2012 (RO 2012 6857). Nouvelle teneur selon le
-ch. II 7 de l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes d’information du
-service vétérinaire public, en vigueur depuis le 1er juil. 2014 (RO 2014 1691).
+ch. II 7 de l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public, en vigueur depuis le 1er juil. 2014 (RO 2014 1691).
 RS 916.408
-Nouvelle teneur selon le ch. II 7 de l’annexe 3 à l’O du 6 juin 2014 concernant les
-systèmes d’information du service vétérinaire public, en vigueur depuis le 1er juil. 2014
+Nouvelle teneur selon le ch. II 7 de l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes d’information du service vétérinaire public, en vigueur depuis le 1er juil. 2014
 (RO 2014 1691).
 
 3
 
 916.351.0
+Art. 109
 
 Production agricole
+
+Plan de contrôle national pluriannuel
+
+Après avoir entendu les autorités d’exécution cantonales, l’OSAV établit un plan de
+contrôle national pluriannuel en collaboration avec l’Office fédéral de l’agriculture.
 
 Section 3
 
@@ -224,17 +230,18 @@ Art. 11
 
 Laboratoires d’essais
 
-1 Les organisations de producteurs et d’utilisateurs désignent, en accord avec l’OVF,
+1 Les
 
-les laboratoires d’essais qui effectueront le contrôle du lait.
+organisations de producteurs et d’utilisateurs désignent, en accord avec
+l’OSAV10, les laboratoires d’essais qui effectueront le contrôle du lait.
 2 Les
 
 laboratoires d’essais doivent être exploités et évalués conformément à la
 norme européenne EN ISO/IEC 17025 sur «les prescriptions générales concernant la
-compétence des laboratoires d’étalonnage et d’essais»8 et:
+compétence des laboratoires d’étalonnage et d’essais»11 et:
 a.
 
-être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation9;
+être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation12;
 
 b.
 
@@ -246,15 +253,15 @@ c.
 
 3 Ils peuvent déléguer certaines tâches à des services spécialisés. Les organisations
 
-de producteurs et d’utilisateurs désignent ces tâches en accord avec l’OVF.
-4 L’OVF édicte des directives relatives aux normes techniques minimales applica-
+de producteurs et d’utilisateurs désignent ces tâches en accord avec l’OSAV.
+4 L’OSAV édicte des directives relatives aux normes techniques minimales appli-
 
-bles aux laboratoires d’essais.
+cables aux laboratoires d’essais.
 Art. 12
 
 Surveillance
 
-Les laboratoires d’essais doivent rendre compte de leur activité à l’OVF en lui
+Les laboratoires d’essais doivent rendre compte de leur activité à l’OSAV en lui
 remettant un rapport annuel qui renseigne notamment sur l’utilisation des fonds de la
 Confédération.
 Art. 13
@@ -267,8 +274,30 @@ recherche Agroscope.
 2 Le laboratoire national de référence accomplit les tâches suivantes:
 
 a.
+9
 
-il propose les méthodes d’analyse officielles à l’OVF;
+10
+
+11
+
+12
+
+4
+
+il propose les méthodes d’analyse officielles à l’OSAV;
+Nouvelle teneur selon le ch. I 12 de l’O du 4 sept. 2013 (Réorganisation de la sécurité
+alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014
+(RO 2013 3041).
+Nouvelle expression selon le ch. I 12 de l’O du 4 sept. 2013 (Réorganisation de la sécurité
+alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014
+(RO 2013 3041).
+Le texte de cette norme peut être obtenu auprès de l’Association suisse de normalisation,
+Bürglistrasse 29, 8400 Winterthour (www.snv.ch). La norme peut également être consultée gratuitement à l’Office vétérinaire fédéral, 3003 Berne.
+RS 946.512
+
+Contrôle du lait. O
+
+916.351.0
 
 b.
 
@@ -282,33 +311,18 @@ référence de l’Union européenne.
 
 3 Il est accrédité par le Service d’accréditation suisse, conformément à l’ordonnance
 
-du 17 juin 1996 sur l’accréditation et la désignation10, pour effectuer les tests de
+du 17 juin 1996 sur l’accréditation et la désignation13, pour effectuer les tests de
 compétence des laboratoires d’essais.
 
-8
-
-9
-10
-
-4
-
-Le texte de cette norme peut être obtenu auprès de l’Association suisse de normalisation,
-Bürglistrasse 29, 8400 Winterthour (www.snv.ch). La norme peut également être consultée gratuitement à l’Office vétérinaire fédéral, 3003 Berne.
-RS 946.512
-RS 946.512
-
-Contrôle du lait. O
-
 Section 4
-
-916.351.0
 
 Contrôle des unités d’élevage et des animaux
 
 Art. 14
 1 Les cantons contrôlent le respect des exigences d’hygiène par les unités d’élevage
 
-et l’état de santé des animaux. L’OVF édicte des directives techniques réglant l’exécution des contrôles.
+et l’état de santé des animaux. L’OSAV édicte des directives techniques réglant
+l’exécution des contrôles.
 2 Le bétail laitier doit être contrôlé; il faut vérifier si:
 
 a.
@@ -325,17 +339,48 @@ relatives aux médicaments, la bête sera examinée par un vétérinaire.
 4 Les cantons peuvent déléguer les contrôles à des services accrédités conformément
 
 à la norme ISO/IEC 17020 «Critères généraux pour le fonctionnement de différents
-types d’organismes procédant à l’inspection»11 et à l’ordonnance du 17 juin 1996
-sur l’accréditation et la désignation12.13
+types d’organismes procédant à l’inspection»14 et à l’ordonnance du 17 juin 1996
+sur l’accréditation et la désignation15.16
 5 La fréquence et la coordination des contrôles sont régies par l’ordonnance du
 
-23 octobre 2013 sur la coordination des contrôles dans les exploitations agricoles14.15
+16 décembre 2016 sur le plan de contrôle national de la chaîne alimentaire et des
+objets usuels17 et l’ordonnance du 23 octobre 2013 sur la coordination des contrôles
+dans les exploitations agricoles18.19
 6 Les autorités cantonales compétentes veillent à ce que les données de contrôle
 
 soient saisies ou transférées dans le système d’information central visé à l’art. 165d
-de la loi du 29 avril 1998 sur l’agriculture.16
+de la loi du 29 avril 1998 sur l’agriculture.20
+13
+14
+15
+16
+17
+18
+19
+
+20
+
+RS 946.512
+Le texte de cette norme peut être obtenu auprès de l’Association suisse de normalisation,
+Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
+RS 946.512
+Nouvelle teneur selon le ch. 8 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
+contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
+RS 817.032
+RS 910.15
+Nouvelle teneur selon le ch. 7 de l’annexe 3 à l’O du 16 déc. 2016 sur le plan de contrôle
+national de la chaîne alimentaire et des objets usuels, en vigueur depuis le 1er mai 2017
+(RO 2017 339).
+Introduit par le ch. 4 de l’annexe 3 à l’O du 23 oct. 2013 sur la coordination des contrôles
+dans les exploitations agricoles, en vigueur depuis le 1er janv. 2014 (RO 2013 3867).
+
+5
+
+916.351.0
 
 Section 5
+
+Production agricole
 
 Mesures administratives
 
@@ -343,15 +388,6 @@ Art. 15
 1 L’autorité d’exécution cantonale compétente décide l’interdiction de livrer le lait
 
 contre un producteur:
-
-11
-12
-13
-14
-15
-
-16
-
 a.
 
 à la troisième contestation du nombre de germes dans le lait de vache
@@ -362,24 +398,7 @@ b.
 à la quatrième contestation du nombre de cellules somatiques dans le lait de
 vache (moyenne des résultats mensuels) en l’espace de cinq mois d’analyse;
 
-Le texte de cette norme peut être obtenu auprès de l’Association suisse de normalisation,
-Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
-RS 946.512
-Nouvelle teneur selon le ch. 8 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
-contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
-RS 910.15
-Nouvelle teneur selon le ch. 4 de l’annexe 3 à l’O du 23 oct. 2013 sur la coordination des
-contrôles dans les exploitations agricoles, en vigueur depuis le 1er janv. 2014
-(RO 2013 3867).
-Introduit par le ch. 4 de l’annexe 3 à l’O du 23 oct. 2013 sur la coordination des contrôles
-dans les exploitations agricoles, en vigueur depuis le 1er janv. 2014 (RO 2013 3867).
-
-5
-
-916.351.0
 c.
-
-Production agricole
 
 à chaque détection de substances inhibitrices.
 
@@ -395,17 +414,18 @@ Art. 16
 
 Exécution
 
-L’OVF exécute la présente ordonnance, sauf disposition contraire.
+L’OSAV exécute la présente ordonnance, sauf disposition contraire.
 Art. 17
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 23 novembre 2005 sur la qualité du lait17 est abrogée.
+L’ordonnance du 23 novembre 2005 sur la qualité du lait21 est abrogée.
 Art. 18
 
 Modification du droit en vigueur
 
-…18
+Les ordonnances suivantes sont modifiées comme suit:
+…22
 Art. 19
 
 Disposition transitoire
@@ -419,8 +439,8 @@ Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er janvier 2011 sous réserve de l’al. 2.
 2 L’art. 11, al. 1 à 3, entre en vigueur le 1er janvier 2015.
 
-17
-18
+21
+22
 
 6
 
