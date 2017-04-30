@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.9"
 title: "Aufnahmereglement für die Kantonale Maturitätsschule für Erwachsene"
 lang: "de"
-version: "2010-03-01"
-source: "https://zh.odat.ch/cc/413.250.9-091.html"
+version: "2017-05-01"
+source: "https://zh.odat.ch/cc/413.250.9-096.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21999"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -26,7 +26,7 @@ Dieses Reglement gilt für die Aufnahme in
 
 - a. die Ganztagesschule,
 - b. die berufsbegleitende Halbtagesschule,
-- c. den zweisemestrigen Vorbereitungskurs für die Ergänzungsprüfung gemäss Art. 3 der Verordnung über die Anerkennung von Berufsmaturitätsausweisen für die Zulassung zu den universitären Hochschulen[^4].
+- c. [^4] den zweisemestrigen Vorbereitungskurs für die Ergänzungsprüfung für die Zulassung zu den universitären Hochschulen.
 
 ###### § 2 Eintrittsbedingungen
 
@@ -54,14 +54,14 @@ Kandidatinnen und Kandidaten mit fortgeschrittenen Kenntnissen können ins 3. Se
 
 <sup>2</sup> Der Eintritt in die KME auf diesem Weg muss unmittelbar im Anschluss an die Berufsmaturität erfolgen. In begründeten Fällen ist ein Zwischenjahr möglich.
 
-###### § 5a Spezielle Aufnahme: Vorbereitungskurs (Passerelle)
+###### § 5a[^4] Spezielle Aufnahme: Vorbereitungskurs (Passerelle)
 
-<sup>1</sup> Inhaberinnen und Inhaber eines eidgenössisch anerkannten Berufsmaturitätszeugnisses können in den Vorbereitungskurs für die Ergänzungsprüfung aufgenommen werden, wenn
+<sup>1</sup> Inhaberinnen und Inhaber eines eidgenössisch anerkannten Berufsmaturitäts- oder Fachmaturitätszeugnisses können in den Vorbereitungskurs für die Ergänzungsprüfung aufgenommen werden, wenn
 
-- a. die Zeugnisse der Berufsmittelschule ein sehr gutes Leistungsbild vermitteln,
+- a. die Zeugnisse der Berufs- oder Fachmittelschule ein sehr gutes Leistungsbild vermitteln,
 - b. die Schulleitung der KME aufgrund der eingereichten Anmeldeakten und eines Aufnahmegespräches die Motivation und Eignung einer Kandidatin oder eines Kandidaten positiv beurteilt.
 
-<sup>2</sup> Der Besuch des Vorbereitungskurses muss unmittelbar im Anschluss an die Berufsmaturität erfolgen. In begründeten Fällen ist ein Zwischenjahr möglich.
+<sup>2</sup> Der Besuch des Vorbereitungskurses muss unmittelbar im Anschluss an die Berufs- oder Fachmaturität erfolgen. In begründeten Fällen ist ein Zwischenjahr möglich.
 
 ###### § 6 Spezielle Aufnahme: HMS/IMS/FMS
 
@@ -96,5 +96,5 @@ Dieses Reglement tritt auf Beginn des Herbstsemesters 1998/99[^5] in Kraft. Es e
 [^1]: OS 65, 97; Begründung siehe ABl 2010, 118.
 [^2]: Inkrafttreten: 1. März 2010.
 [^3]: LS 413.21.
-[^4]: SR 413.14.
+[^4]: Fassung gemäss RRB vom 21. Dezember 2016 (OS 72, 103; ABl 2017-01-13). In Kraft seit 1. Mai 2017.
 [^5]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates vom 11. August 1998.
