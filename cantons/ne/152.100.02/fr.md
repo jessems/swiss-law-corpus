@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.02"
 title: "Règlement d'organisation du Département de l'économie et de l'action sociale"
 lang: "fr"
-version: "2013-11-13"
-source: "https://www.lexfind.ch/tolv/64051/fr"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/64053/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12243"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ novembre
 Règlement
 d'organisation du Département de l'économie et de
 l'action sociale (RO-DEAS)
+
+Etat au
+er
+1 mai 2017
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -64,11 +68,7 @@ a) Centre neuchâtelois d'intégration professionnelle (CNIP);
 b) Caisse cantonale neuchâteloise d'assurance-chômage (CCNAC);
 c) Caisse cantonale neuchâteloise de compensation (CCNC);
 d) Office de l'assurance-invalidité (OAI).
-Rencontre des
-services
 
-Art. 3 1Le chef du département rencontre régulièrement les chefs des
-services et des autres entités, sous forme de réunion générale ou individuelle.
 o
 
 FO 2013 N 46
@@ -80,6 +80,11 @@ RSN 152.100.0
 1
 
 152.100.02
+Rencontre des
+services
+
+Art. 3 1Le chef du département rencontre régulièrement les chefs des
+services et des autres entités, sous forme de réunion générale ou individuelle.
 2
 
 Le secrétaire général participe à ces réunions et assure la liaison entre le chef
@@ -98,7 +103,7 @@ autres entités administratives sont fixées par le présent règlement.
 Section 2: Secrétariat général
 Tâches
 
-Art. 5 1Le secrétariat général du département est chargé des tâches de
+Art. 53) 1Le secrétariat général du département est chargé des tâches de
 coordination, de planification, de conseil et d'information.
 2
 
@@ -112,7 +117,8 @@ e) de coordonner et contrôler les procédures financières;
 f) d'assumer les tâches incombant au département en matière de ressources
 humaines;
 g) de veiller à la communication et à l'information interne et externe en
-collaboration avec la chancellerie d'Etat.
+collaboration avec la chancellerie d'Etat;
+h) surveiller l'application de la législation en matière d'allocations familiales.
 3
 
 Il gère également la cellule transport et assure le secrétariat de l'office
@@ -133,51 +139,42 @@ e) assurer des collaborations et partenariats dans le domaine de la promotion
 économique au plan international, national, intercantonal ou cantonal, aussi
 bien avec les acteurs publics ou parapublics que privés;
 f) accorder des aides ciblées.
+
+3)
+
+2
+
+er
+
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
+
+152.100.02
 2
 
 Le registre du commerce relève administrativement du service de l'économie.
 Il est notamment chargé de:
 a) tenir le registre du commerce selon les exigences du droit fédéral;
 b) conserver les registres des régimes matrimoniaux.
+Service de l'emploi Art. 74)
 
+1
+
+Le service de l'emploi est chargé d’assurer, en collaboration avec les
+acteurs politiques, économiques et sociaux, le développement équilibré du
+marché de l'emploi.
 2
 
-152.100.02
-Service de l'emploi Art. 7
-
-Le service de l'emploi est chargé des missions suivantes:
-
-a) appliquer la législation en matière d'assurance-chômage et de protection de
-la santé des travailleurs;
-b) appliquer la législation de lutte contre le travail au noir et le jeu illicite et la
-législation en matière de prostitution et de pornographie;
-c) surveiller l'application des législations en matière d'allocations familiales et
-d'agences de placement et de location de services;
-d) exécuter les prescriptions de contrôle à l'égard des bénéficiaires de
-prestations de l'assurance-chômage;
-e) favoriser le développement du canton en participant à l'élaboration, la mise
-en œuvre et l'évaluation de sa politique de l'emploi;
-f) alimenter, avec le service de l'économie, une réflexion intégrée de
-l'économie et de l'emploi;
-g) observer le marché du travail;
-h) renseigner sur les questions juridiques liées à l'assurance-chômage, ainsi
-que, en lien avec cette dernière, sur les questions liées à l'emploi et au droit
-du travail;
-i) enregistrer les licenciements collectifs et importants;
-j) gérer le secrétariat de la commission tripartite chargée de l'observation du
-marché du travail;
-k) conseiller et gérer
-indépendants;
-
-l'octroi des prestations en faveur
-
-des futurs
-
-l) assurer une prestation de conseil, de placement public et de réinsertion
-professionnelle en matière de marché du travail, d'assurance-chômage et
-de programmes d'emplois temporaires;
-m) déterminer le droit aux emplois temporaires organisés dans le cadre des
-mesures cantonales d'intégration professionnelle.
+Dans ce but, et dans le respect des législations fédérales et cantonales, le
+service de l'emploi:
+a) participe à l'élaboration, à la mise en œuvre et à l'évaluation de la politique
+de l'emploi et de sa stratégie;
+b) développe des relations étroites avec les employeurs, pour répondre à leurs
+besoins de compétences à court, moyen et long terme, en leur fournissant
+des conseils et en traitant efficacement leurs demandes;
+c) contribue à la préservation de l'emploi et au maintien de l'employabilité;
+d) déploie les actions permettant une intégration professionnelle réussie;
+e) veille au respect de la santé et de la sécurité dans le cadre professionnel;
+f) lutte contre la fraude et les abus.
 Service des
 migrations
 
@@ -200,9 +197,6 @@ législations fédérale et cantonale concernant l'intégration des étrangers, 
 lutte contre le racisme, la xénophobie et les discriminations ainsi que de toute
 action favorisant la cohésion multiculturelle.
 
-3
-
-152.100.02
 Service de l'action
 sociale
 
@@ -215,6 +209,15 @@ d'entretien;
 d) appliquer la législation sur les aides à la formation (bourses et prêts
 d'études);
 e) appliquer la loi d'introduction de la loi fédérale sur l'assurance-maladie;
+4)
+
+er
+
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
+
+3
+
+152.100.02
 f) appliquer la législation sur l'aide au désendettement et à la prévention de
 l'endettement;
 g) assurer la coordination de l'action sociale dans le canton;
@@ -222,7 +225,6 @@ h) prévenir les causes d'indigence et d'exclusion sociale;
 i) favoriser l'autonomie et l'intégration sociale et professionnelle des
 personnes dans le besoin;
 j) conseiller et surveiller les autorités d'aide sociale.
-
 Service de
 statistique
 
@@ -249,7 +251,7 @@ pour but la mise en place d'un outil d'aide à la réinsertion professionnelle
 destiné à des adultes peu ou pas qualifiés.
 2
 
-Son organisation fait l'objet d'une loi spéciale3).
+Son organisation fait l'objet d'une loi spéciale5).
 
 Caisse cantonale
 neuchâteloise
@@ -267,14 +269,6 @@ l'emploi.
 
 Son organisation fait l'objet d'un règlement spécial soumis à l'approbation du
 Secrétariat d'Etat à l'économie.
-
-3)
-
-4
-
-RSN 414.231.0
-
-152.100.02
 Caisse cantonale
 de compensation
 
@@ -288,8 +282,17 @@ Elle gère et administre la Caisse cantonale neuchâteloise de compensation
 pour allocations familiales.
 3
 
-Son organisation fait l'objet d'une loi spéciale4).
+Son organisation fait l'objet d'une loi spéciale6).
 
+5)
+6)
+
+4
+
+RSN 414.231.0
+RSN 820.10
+
+152.100.02
 Office de
 l'assuranceinvalidité
 
@@ -298,7 +301,7 @@ autonome de droit public doté de la personnalité juridique et notamment
 chargé de l'application de la législation en matière d'assurance-invalidité.
 2
 
-Son organisation fait l'objet d'une loi spéciale5).
+Son organisation fait l'objet d'une loi spéciale7).
 
 Section 4: Dispositions finales
 Dispositions
@@ -320,10 +323,8 @@ dans la Feuille officielle et inséré au Recueil de la législation
 
 neuchâteloise.
 
-4)
-5)
+7)
 
-RSN 820.10
 RSN 820.10
 
 5
