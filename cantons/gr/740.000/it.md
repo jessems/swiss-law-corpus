@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.000"
 title: "Kantonales Jagdgesetz"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/42867/it"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/42871/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8043"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 740.000
 
 Legge cantonale sulla caccia * (LCC)
-del 4 giugno 1989 (stato 1 gennaio 2013)
+del 4 giugno 1989 (stato 1 maggio 2017)
 
 accettata dal Popolo il 4 giugno 1989
 
@@ -57,9 +57,18 @@ Art. 4
 Tipi di caccia
 1
 Si distinguono i seguenti tipi di caccia: caccia alta, caccia allo stambecco, caccia
-bassa, caccia d'agguato e caccia con le trappole. *
+bassa e caccia d'agguato. *
 2
 Nell'interesse di una caccia conforme alle specie, per adeguare gli effettivi alla resistenza del biotopo e per limitare i danni causati dalla selvaggina i singoli tipi di cac cia possono essere suddivisi.
+Art. 4a *
+Trappole per animali vivi
+1
+Le trappole per animali vivi, in particolare le trappole a trabocchetto, possono essere utilizzate solamente nell'area insediata nonché in prossimità di aziende agricole
+vicine ai villaggi e di singoli edifici, nel caso in cui l'uso di armi da fuoco non sia
+ammissibile per motivi di sicurezza.
+2
+Fatto salvo quanto previsto dall'articolo 30, le trappole per animali vivi possono essere impiegate solamente dagli organi di sorveglianza e dai cacciatori autorizzati
+dall'ufficio competente.
 
 3. Disciplinamento della caccia
 Art. 5
@@ -80,10 +89,28 @@ Per potersi iscrivere alla caccia allo stambecco il cacciatore interessato deve 
 esercitato la caccia alta grigionese per almeno cinque anni. Per il resto si applica per
 analogia l'articolo 11 capoverso 5 della presente legge. *
 4
-La licenza di caccia alta, allo stambecco o di caccia bassa autorizza il cacciatore interessato anche all'esercizio della caccia d'agguato e con le trappole. I cacciatori che
-non sono in possesso di una licenza di caccia alta, allo stambecco o di caccia bassa,
-possono esercitare la caccia d'agguato e con le trappole soltanto se hanno richiesto
-ed ottenuto una relativa autorizzazione. *
+La licenza di caccia alta, allo stambecco o di caccia bassa autorizza il titolare anche
+all'esercizio della caccia d'agguato. Cacciatori che non sono in possesso di una licenza di caccia alta, allo stambecco o di caccia bassa, possono esercitare la caccia
+d'agguato solo con la relativa autorizzazione. *
+Art. 5a *
+Permesso d'ospite
+1
+Con il permesso d'ospite il cacciatore può far partecipare un ospite alla sua caccia
+alta per un giorno. I permessi d'ospite vengono rilasciati solo a partire dal terzo gior no di caccia.
+2
+L'ospite deve aver superato un esame di caccia riconosciuto in Svizzera.
+3
+Egli può esercitare la caccia solo se accompagnato dal cacciatore ospitante. La selvaggina abbattuta viene attribuita al contingente di prede del cacciatore ospitante.
+2
+
+740.000
+4
+
+Un cacciatore può richiedere non più di due permessi d'ospite. Egli può invitare un
+solo ospite al giorno.
+5
+Il Governo può limitare il rilascio di permessi d'ospite a un massimo di 100 unità
+per ciascun periodo di caccia alta. Esso può limitare l'elenco della selvaggina caccia bile per gli ospiti.
 Art. 6
 Campo di validità
 1
@@ -105,9 +132,6 @@ dovute, la cui tassazione è cresciuta in giudicato, oppure la tassa d'esenzione
 dall'obbligo militare;
 c)
 si trovano in esecuzione di pena o di misura stazionaria;
-2
-
-740.000
 d) * si trovano sotto curatela generale, a meno che il curatore non abbia espresso il
 suo consenso;
 e)
@@ -118,8 +142,8 @@ federale o cantonale sulla caccia;
 f)
 non possono detenere, acquistare o portare un'arma in seguito ad una decisione giudiziaria o di un'autorità emessa in base alla legislazione sulle armi, o la
 cui arma è stata sequestrata;
-g)
-sono state escluse dall'esercizio della caccia dal dipartimento competente, poiché costituiscono una minaccia per la sicurezza pubblica.
+g) * sono state escluse dall'esercizio della caccia dal dipartimento competente poiché costituiscono una minaccia per la sicurezza pubblica oppure a seguito di
+abuso di alcol o stupefacenti.
 2
 I motivi di rifiuto di cui al capoverso 1 della presente disposizione sussistono fino
 alla loro eliminazione. *
@@ -132,19 +156,19 @@ Obbligo d'informazione
 1
 Chi fa richiesta di una licenza di caccia deve dare informazioni veritiere sui motivi
 di rifiuto e sui presupposti per il rilascio della stessa.
+
+3
+
+740.000
 Art. 9
 Specie cacciabili
 1
 Sono considerate specie cacciabili:
 a) * nella caccia alta: il cervo nobile, il capriolo, il camoscio, il cinghiale, la marmotta, la volpe e il tasso;
-b)
-nella caccia bassa: la lepre comune e la lepre variabile (bianca), la volpe, il
-tasso, la martora e la faina, il gatto domestico inselvatichito, il fagiano di monte, la pernice bianca, il colombaccio, la tortora dal collare orientale, il piccione
-domestico inselvatichito, il corvo imperiale, la cornacchia nera, la cornacchia
-grigia, la gazza, la ghiandaia, la folaga, il cormorano e il germano reale;
-c)
-nella caccia d'agguato e con le trappole: la volpe, il tasso, la martora e la faina,
-il gatto domestico inselvatichito.
+b) * nella caccia bassa: la lepre comune e la lepre variabile (bianca), la volpe, il
+tasso, la martora e la faina, il fagiano di monte, la pernice bianca, il colombac cio, la tortora dal collare orientale, il piccione domestico inselvatichito, il corvo imperiale, la cornacchia nera, la cornacchia grigia, la gazza, la ghiandaia,
+la folaga, il cormorano e il germano reale;
+c) * nella caccia d'agguato: la volpe, il tasso, la martora e la faina.
 2
 Il Governo può estendere o limitare l'elenco delle specie cacciabili. Esso stabilisce
 nelle prescrizioni per l'esercizio della caccia quali animali possono essere abbattuti.
@@ -160,9 +184,6 @@ A chi aspetta la preda
 La selvaggina spetta a chi l'ha legalmente abbattuta.
 2
 La selvaggina abbattuta dagli organi di sorveglianza spetta al Cantone.
-3
-
-740.000
 Art. 11
 Periodi di caccia, piani di abbattimento
 1
@@ -175,14 +196,11 @@ a)
 caccia alta: nel mese di settembre, complessivamente al massimo 21 giorni
 con la possibilità di un'interruzione della caccia per la durata di almeno tre
 giorni consecutivi;
-b)
-caccia allo stambecco: dal 1° al 31 ottobre;
+b) * caccia allo stambecco: dal 1° ottobre al 15 novembre;
 c)
 caccia bassa: dal 1° ottobre al 30 novembre; per il fagiano di monte e la pernice bianca soltanto a partire dal 16 ottobre;
-d)
-caccia d'agguato e con le trappole: dal 1° ottobre fino alla fine di febbraio; per
-i tassi soltanto fino al 15 gennaio, per le martore e le faine soltanto fino al
-15 febbraio.
+d) * caccia d'agguato: dal 1° novembre fino alla fine di febbraio; per i tassi fino al
+15 gennaio, per le martore e le faine fino al 15 febbraio.
 3
 Le zone di protezione devono essere fissate e la caccia deve essere regolata di
 modo che i piani di abbattimento vengano realizzati possibilmente entro le date di
@@ -190,15 +208,18 @@ cui al capoverso 2.
 4
 Se i piani di abbattimento non vengono realizzati entro i periodi di cui al capoverso 2, il Governo può disporre cacce speciali per regolare gli effettivi di selvaggina
 fino al massimo al 20 dicembre. *
+
+4
+
+740.000
 5
+
 Il Governo emana le disposizioni necessarie per eseguire le cacce speciali. A seconda del numero di capi da abbattere e della grandezza della zona di caccia esso può limitare la validità della licenza di caccia a determinate zone. Esso può anche limitare
 il numero delle licenze di caccia. *
 Art. 12 *
 Giorni di protezione
 1
-Nel giorno della Festa federale di preghiera e in quello cantonale di ringraziamento
-per il raccolto (terza domenica di ottobre), nonché dal 24 al 26 dicembre compreso è
-vietato qualsiasi esercizio della caccia.
+Nel giorno della Festa federale di preghiera nonché dal 24 al 26 dicembre compreso l'esercizio della caccia è vietato. *
 Art. 13
 Armi da caccia
 1
@@ -216,22 +237,39 @@ per la caccia alta e bassa.
 3
 Le armi usate per la caccia devono funzionare in modo ineccepibile, avere un sistema di sicurezza nonché essere controllate e iscritte nel libretto di licenza di caccia.
 4
-
-740.000
-4
-
 …*
-
 Art. 13a *
 Tiro d'aggiustamento di armi da caccia
 1
 Prima dell'inizio della caccia il cacciatore deve esercitare la sua precisione di tiro
-ed aggiustare il tiro della propria arma da caccia. Il Governo può disporre che il cacciatore fornisca la prova dell'adempimento dell'obbligo di tiro.
+ed aggiustare il tiro della propria arma da caccia con la quale esercita la relativa cac cia. *
 2
 Il tiro d'aggiustamento deve avvenire in un poligono di tiro da caccia indicato dai
 comuni o in un altro impianto di tiro autorizzato dalle autorità competenti.
 3
-Per poter esercitare il tiro d'aggiustamento il cacciatore interessato deve aver stipu lato un'assicurazione di responsabilità civile conformemente all'articolo 5 capoverso 2 lettera c della presente legge.
+…*
+Art. 13b *
+Tiro di caccia obbligatorio
+1
+Prima dell'inizio della caccia il cacciatore è tenuto a svolgere il tiro di caccia obbli gatorio. Il Governo definisce le norme di prestazione e disciplina lo svolgimento del
+tiro di caccia obbligatorio.
+2
+L'ufficio competente può incaricare dello svolgimento del tiro di caccia obbligatorio in particolare associazioni di caccia e negozi di caccia specializzati con propri
+poligoni di tiro nel Cantone. L'Ufficio può stipulare corrispondenti accordi a questo
+scopo.
+
+5
+
+740.000
+Art. 13c *
+Assicurazione di responsabilità civile
+1
+Il tiro d'aggiustamento di armi da caccia nonché l'adempimento dell'obbligo di tiro
+presuppongono che il cacciatore interessato abbia stipulato un'assicurazione di responsabilità civile in conformità all'articolo 5 capoverso 2 lettera c.
+Art. 13d *
+Utilizzo di munizioni senza piombo
+1
+Il Governo prescrive l'utilizzo di proiettili e pallini senza piombo, se ciò è ammissibile sotto l'aspetto della sicurezza e sotto il profilo della protezione degli animali.
 Art. 14
 Attrezzi, cani da caccia e mezzi ausiliari
 1
@@ -240,34 +278,35 @@ Il Governo può emanare disposizioni sugli attrezzi da caccia consentiti, quali 
 Esso regola inoltre l'impiego dei cani da caccia nonché dei mezzi di trasporto e di
 altri mezzi ausiliari. La caccia alla selvaggina acquatica può essere esercitata soltanto con un cane che ha superato l'apposito esame.
 3
-Contro il risultato di esami d'idoneità può essere presentato ricorso all'ufficio competente entro dieci giorni dalla comunicazione. In caso di impugnazione il Dipartimento decide in via definitiva. *
+…*
 Art. 14a *
 Cacciatori portatori di handicap
 1
 Per i cacciatori portatori di handicap il Governo può emanare delle regolamentazioni d'eccezione per accedere alla zona di caccia.
 Art. 15
-Esercizio corretto della caccia
+
+Esercizio della caccia conforme ai principi venatori
+1. Principi generali *
 1
 Il cacciatore nell'esercizio della caccia si deve attenere ai principi venatori.
 2
 In modo particolare prima di sparare egli deve accertarsi che la selvaggina sia cacciabile, la distanza di tiro e la posizione dell'animale siano conformi alle regole ve natorie e sia escluso qualsiasi pericolo per le persone e la proprietà di terzi. Se la selvaggina non stramazza sul posto, si deve cercarla accuratamente.
 3
-Se il cacciatore constata che l'animale abbattuto non è cacciabile giusta le prescrizioni, deve fare immediatamente autodenuncia. Se sussistono dubbi sulla cacciabilità, egli deve presentare immediatamente la preda al competente guardiano della selvaggina o guardacaccia per il controllo. Qualsiasi manomissione della preda a scopo
-di inganno è vietata.
+Se il cacciatore constata che l'animale abbattuto non è cacciabile giusta le prescrizioni, deve fare immediatamente autodenuncia. Se sussistono dubbi sulla cacciabilità, egli deve presentare immediatamente la preda al competente guardiano della selvaggina per il controllo. Qualsiasi manomissione della preda a scopo di inganno è
+vietata. *
 4
 La selvaggina abbattuta deve essere trattata in osservanza delle regole sull'igiene
 della carne e utilizzata regolarmente.
 5
-Sono vietate la caccia in gruppi di oltre quattro cacciatori nonché le battute rumorose.
-5
-
-740.000
+Sono vietate le battute rumorose. *
+6
+Se un cacciatore durante la caccia mette in pericolo la sicurezza pubblica, la Polizia
+cantonale e i guardiani della selvaggina possono ritirargli la licenza di caccia in sede
+di constatazione della fattispecie. In tal caso, entro 24 ore deve essere fatto rapporto
+al dipartimento, il quale decide seduta stante se rendere definitiva la revoca provvisoria. *
 6
 
-Se un cacciatore durante la caccia mette in pericolo la sicurezza pubblica, la Polizia
-cantonale, i guardiani della selvaggina e i guardacaccia cantonali possono ritirare la
-licenza di caccia all'atto di constatare la fattispecie. In tal caso entro 24 ore deve essere fatto rapporto al dipartimento, il quale decide seduta stante se rendere definitiva
-la revoca provvisoria.
+740.000
 Art. 16
 Accompagnatori
 1
@@ -311,78 +350,70 @@ Il Governo può fissare il contingente di abbattimento spettante a ogni cacciato
 Nel calcolare il contingente esso può tener conto delle diverse situazioni per regione
 e specie di selvaggina. Il Gran Consiglio stabilisce i principi della pianificazione venatoria.
 
-6
-
-740.000
 5. Tasse
 Art. 21 *
 Provento della regalìa della caccia
 1
 Il provento dalle tasse di licenza e di abbattimento, nonché da altre entrate di caccia, deve coprire almeno le spese generate dalla caccia.
+7
+
+740.000
 Art. 21a *
 
 Tasse per la licenza
-1. Caccia alta, bassa e speciale, caccia d'agguato e con le trappole
+1. Caccia alta, bassa, speciale e d'agguato *
 1
 La tassa per la licenza di caccia alta e bassa ammonta a:
-1. * Per i cittadini svizzeri e gli stranieri con permesso di domicilio che sono domiciliati nel Cantone dei Grigioni da almeno tre mesi consecutivi:
-a)
-caccia alta fr. 697.–
+1. * Per i cittadini svizzeri e per stranieri con permesso di domicilio con domicilio
+fiscale nel Cantone dei Grigioni da almeno tre mesi consecutivi:
+a) * caccia alta: fr. 750.–
 b)
 caccia bassa fr. 281.–
-2.
-Per i cittadini svizzeri e gli stranieri con permesso di domicilio che non sono
-domiciliati nel Cantone, che però sono stati domiciliati in passato per almeno
+2. * Per i cittadini svizzeri e per stranieri con permesso di domicilio senza domicilio fiscale nel Cantone, che però sono stati domiciliati in passato per almeno
 dieci anni nel Cantone dei Grigioni:
 a)
 caccia alta minimo fr. 1300.– e massimo fr. 2000.–
 b)
 caccia bassa minimo fr. 500.– e massimo fr. 800.–
-3.
-Per altri cittadini svizzeri e per stranieri con permesso di domicilio che non
-sono domiciliati nel Cantone:
+3. * Per altri cittadini svizzeri e per stranieri con permesso di domicilio senza do micilio fiscale nel Cantone:
 a)
 caccia alta minimo fr. 2000.– e massimo fr. 3500.–
 b)
 caccia bassa minimo fr. 800.– e massimo fr. 1500.–
 4.
 Per stranieri con dimora nel Cantone:
-a)
-caccia alta minimo fr. 4000.– e massimo fr. 6000.–
+a) * caccia alta minimo fr. 4000.– e massimo fr. 6500.–
 b)
 caccia bassa minimo fr. 1500.– e massimo fr. 2500.–
 5.
 Per altri stranieri:
-a)
-caccia alta minimo fr. 8000.– e massimo fr. 13 000.–
+a) * caccia alta minimo fr. 8000.– e massimo fr. 14 000.–
 b)
 caccia bassa minimo fr. 6000.– e massimo fr. 8000.–
 6. * Per l'impiego di un cane da caccia:
-a)
-cittadini svizzeri e stranieri con permesso di domicilio che sono domiciliati nel Cantone fr. 139.–
-b)
-cittadini svizzeri e stranieri domiciliati fuori Cantone fr. 418.–
+a) * cittadini svizzeri e stranieri con permesso di domicilio con domicilio fi scale nel Cantone: fr. 139.–
+b) * altri cittadini svizzeri e stranieri: fr. 418.–
+1bis
+La tassa per il permesso d'ospite ammonta a 200 franchi. *
 2
 Per l'esercizio della caccia speciale il cacciatore deve versare una tassa di licenza
-compresa fra 50 franchi e 200 franchi, nonché una tassa di abbattimento aggiuntiva
-per ogni ungulato abbattuto. La tassa di abbattimento deve essere proporzionata al
-valore dell'animale abbattuto.
+compresa fra 50 franchi e 200 franchi. Di norma, per ogni ungulato abbattuto è dovuta una tassa di abbattimento aggiuntiva pari al massimo a 6 franchi per chilogrammo. L'animale viene pesato in pelle, senza testa. La tassa di abbattimento per la sel vaggina abbattuta deve essere graduata in ragione degli obiettivi di pianificazione
+venatoria. *
 3
-Per l'esercizio della caccia d'agguato e con le trappole il cacciatore deve versare
-una tassa di licenza di al massimo 50 franchi, qualora egli non abbia acquistato
-nell'anno in questione una licenza di caccia alta, allo stambecco o di caccia bassa.
+Per l'esercizio della caccia d'agguato il cacciatore deve versare una tassa di licenza
+di al massimo 50 franchi, qualora egli non abbia acquistato nell'anno in questione
+una licenza di caccia alta, allo stambecco o di caccia bassa. *
 Art. 21b *
 2. Caccia allo stambecco
 1
 Per l'esercizio della caccia allo stambecco il cacciatore deve versare una tassa di licenza compresa fra 100 franchi e 200 franchi, nonché una tassa di abbattimento.
-7
-
-740.000
 2
-
 La tassa di abbattimento ammonta per una femmina e per maschi da uno fino a tre
 anni al massimo a 200 franchi, per maschi di quattro e cinque anni al massimo a 400
 franchi e per maschi di sei e più anni al massimo a 700 franchi.
+8
+
+740.000
 Art. 21c *
 3. Determinazione e adeguamento delle tasse
 1
@@ -398,9 +429,6 @@ Per prestazioni di servizio dell'ufficio competente a favore di terzi può esser
 2
 L'indennizzo è commisurato al dispendio di tempo e alle spese materiali.
 
-8
-
-740.000
 6. Protezione della selvaggina
 Art. 22
 Protezione degli spazi vitali
@@ -424,12 +452,22 @@ Art. 25
 Lancio di selvaggina
 1
 Il lancio di selvaggina richiede un'autorizzazione del dipartimento competente. Resta riservata la competenza della Confederazione.
+
+1)
+
+CSC 740.300
+
+9
+
+740.000
 Art. 26
-Selvaggina in cattività
+Detenzione di selvaggina *
 1
-La tenuta in cattività di selvaggina è subordinata al permesso delle autorità competenti per la caccia e la protezione degli animali.
+Il permesso per la detenzione di selvaggina viene rilasciato dall'ufficio competente.
+Va previamente sentito l'Ufficio per la sicurezza delle derrate alimentari e la salute
+degli animali. *
 2
-Il Governo stabilisce le condizioni per la tenuta di selvaggina in cattività.
+…*
 Art. 27
 Protezione contro i disturbi
 1
@@ -439,14 +477,6 @@ gatti inselvatichiti nonché alla ricerca di corna deposte.
 Se i disturbi arrecati alle zone di passaggio della selvaggina oltrepassano la misura
 usuale del luogo, pregiudicando la vita e la salute della selvaggina, i comuni possono
 limitare nel tempo e nel luogo il diritto d'accesso alle stesse, se lo scopo della pre sente legge lo giustifica. Nel decidere si deve tener conto degli interessi opposti. *
-
-1)
-
-CSC 740.300
-
-9
-
-740.000
 Art. 28
 Zone di protezione della selvaggina
 1
@@ -469,6 +499,34 @@ Prevenzione
 Il Cantone mediante la caccia, la cura e la gestione degli spazi vitali provvede a effettivi che non causino danni eccessivi al bosco e alle colture agricole.
 2
 Il danno causato al bosco dalla selvaggina non deve minacciare la naturale rigenerazione con essenze stanziali, la quale costituisce il fondamento per uno sfruttamento duraturo.
+
+10
+
+740.000
+Art. 29a *
+
+Divieto di foraggiamento della selvaggina
+1. Ungulati
+1
+Il foraggiamento di ungulati è vietato. Vi sono delle eccezioni per i fienili nel qua dro dei concetti regionali per la cura della selvaggina dell'ufficio competente.
+2
+Per quanto riguarda situazioni straordinarie relative alla selvaggina, il dipartimento
+competente decide in merito alla disposizione di misure d'emergenza.
+Art. 29b *
+2. Grandi predatori
+1
+È vietato foraggiare e attirare grandi predatori negli insediamenti.
+Art. 29c *
+3. Rimozione di mangiatoie illegali
+1
+L'Ufficio competente ordina l'eliminazione di mangiatoie illegali. In caso di inadempienza si procede a un'esecuzione sostitutiva a carico del responsabile.
+2
+Se lo smaltimento dei rifiuti nel comune o il tipo di gestione di un'azienda agricola
+genera un effetto di foraggiamento, l'Ufficio segnala tale fatto all'autorità competente.
+
+11
+
+740.000
 Art. 30
 Autodifesa
 1
@@ -486,17 +544,11 @@ Misure preventive
 1
 Il Cantone versa sussidi alle spese per le misure intese a prevenire i danni della selvaggina.
 2
-Per prevenire danni causati dalla selvaggina, l'ufficio competente può disporre in
-ogni momento l'abbattimento di animali cacciabili e viventi allo stato selvatico. *
-
-10
-
-740.000
+L'ufficio competente può ordinare o permettere in qualsiasi momento misure contro singoli animali cacciabili che arrecano danni considerevoli. Per tale competenza
+è determinante l'articolo 12 capoverso 2 della legge federale sulla caccia1). *
 3
-
-Nella misura in cui il diritto federale non disponga altrimenti, il dipartimento competente rilascia l'autorizzazione per l'abbattimento di animali protetti che arrecano
-danni considerevoli. Il dipartimento può delegare parzialmente o totalmente tali
-competenze all'ufficio competente.
+Fatto salvo quanto disposto dal diritto federale, il dipartimento competente rilascia
+l'autorizzazione per l'abbattimento di animali protetti che arrecano danni considerevoli. Esso può delegare parzialmente o totalmente tale competenza all'ufficio competente. *
 Art. 32
 Risarcimento
 1
@@ -505,16 +557,24 @@ alle colture agricole e agli animali da reddito. Non vengono risarciti i danni i
 2
 I danni causati dalla selvaggina e dagli stambecchi cacciabili alle rigenerazioni na turali e alle piantagioni nei boschi vengono equamente risarciti sotto forma di contributi del Cantone a misure necessarie a garantire le funzioni del bosco.
 3
-La Confederazione e il Cantone risarciscono nei limiti della legislazione federale 1) i
+La Confederazione e il Cantone risarciscono nei limiti della legislazione federale 2) i
 danni causati dalla selvaggina protetta.
 4
 Il risarcimento o il contributo non viene corrisposto o viene decurtato, se il danneggiato non ha adottato le misure preventive pretendibili.
 Art. 33
-Ordinanza d'esecuzione
+Competenza del Gran Consiglio *
 1
-Il Gran Consiglio regola nell'ordinanza d'esecuzione 2) l'obbligo di contributo e di
-risarcimento relativo alla prevenzione e all'indennizzo dei danni della selvaggina.
+Il Gran Consiglio regola l'obbligo di contributo e di risarcimento relativo alla prevenzione e all'indennizzo dei danni causati dalla selvaggina. *
 
+1)
+2)
+
+12
+
+RS 922.0
+RS 922.0
+
+740.000
 8. Informazione, formazione e ricerca
 Art. 34
 Informazione
@@ -536,17 +596,7 @@ la cura della selvaggina prescritta, non sono state condannate negli ultimi tre 
 con sentenza definitiva per maltrattamento intenzionale di animali e contro le quali
 non sussistono motivi di rifiuto di cui all'articolo 7 della presente legge, possono
 iscriversi all'esame di idoneità. *
-1)
-2)
-
-RS 922.0
-CSC 740.010
-
-11
-
-740.000
 2
-
 Il Governo emana le disposizioni necessarie per lo svolgimento dell'esame di ido neità e determina quali requisiti debbano essere soddisfatti dai candidati per il superamento dell'esame. *
 3
 Esso stabilisce una tassa d'esame di al massimo 300 franchi. *
@@ -567,6 +617,9 @@ Il Cantone versa dei sussidi a progetti di ricerca d'interesse cantonale sulla s
 2
 Il dipartimento a scopo di ricerca può concedere deroghe alle disposizioni di protezione della selvaggina cacciabile.
 
+13
+
+740.000
 9. Esecuzione e vigilanza
 Art. 38
 Esecuzione
@@ -579,7 +632,7 @@ Il dipartimento competente è l'organo esecutivo del Governo in materia di ammin
 Art. 40
 Commissione per la caccia
 1
-Il Governo nomina una commissione per la caccia composta da sette a nove membri.
+Il Governo nomina una commissione per la caccia composta da sette a nove membri. La presidenza spetta al direttore del dipartimento competente. *
 2
 La Commissione per la caccia consiglia il dipartimento e il Governo in tutte le questioni importanti concernenti la caccia.
 3
@@ -587,10 +640,6 @@ Gli ambienti interessati hanno il diritto di fare delle proposte di nomina. La d
 massima della carica dei membri è di 12 anni.
 4
 Il Governo stabilisce i compiti della Commissione.
-
-12
-
-740.000
 Art. 41 *
 Ufficio competente
 1
@@ -599,30 +648,33 @@ Art. 42 *
 Guardiani della selvaggina
 1
 I guardiani della selvaggina esercitano funzioni inerenti soprattutto alla cura della
-selvaggina nonché alla pianificazione e alla polizia della caccia. Essi sono subordinati all'ufficio competente coadiuvandolo nell'adempimento dei suoi compiti.
-Art. 43
-Guardacaccia
-1
-I guardacaccia operano secondo le direttive e il controllo dei guardiani della sel vaggina e coadiuvano gli stessi nell'adempimento dei loro compiti.
+selvaggina nonché alla pianificazione e alla polizia della caccia. Essi sono subordinati all'ufficio competente. *
+Art. 43 *
+
+…
+
 Art. 44
 Organi di vigilanza
 1
 La vigilanza sulla caccia viene esercitata: *
-a)
-dal capo dell'ufficio competente;
-b)
-dai guardiani della selvaggina e dai guardapesca principali;
-c)
-dai guardacaccia e guardapesca cantonali;
+a) * dal capo e dal biologo della selvaggina dell'ufficio competente;
+b) * dai guardiani della selvaggina;
+c) * dai guardapesca;
 d)
 dalla Polizia cantonale;
 e)
 dai guardiani del Parco nazionale;
 f)
 dalle guardie di confine federali, per quanto autorizzate.
+
+14
+
+740.000
 2
-Il capo dell'ufficio competente, i guardiani della selvaggina e i guardapesca principali, i guardacaccia e i guardapesca, i guardiani del Parco nazionale e le guardie di
-confine sono organi delle autorità d'azione penale. In caso di azioni penali in relazione alla caccia e alla pesca essi hanno gli stessi diritti e doveri della Polizia cantona le. *
+
+Il capo e il biologo della selvaggina dell'ufficio competente, i guardiani della selvaggina, i guardapesca, i guardiani del Parco nazionale e le guardie di confine sono
+organi delle autorità d'azione penale. In caso di azioni penali in relazione alla caccia
+o alla pesca essi hanno gli stessi diritti e doveri della Polizia cantonale. *
 3
 Il Governo disciplina i compiti e le competenze degli organi di vigilanza sulla caccia. *
 Art. 45 *
@@ -635,17 +687,8 @@ Selvaggina perita
 1
 La selvaggina perita appartiene al Cantone.
 2
-Chi trova un trofeo ne può disporre, purché abbia notificato regolarmente la selvaggina perita a un guardiano della selvaggina o a un guardacaccia.
-
-1)
-
-RS 312.0
-
-13
-
-740.000
+Chi trova un trofeo ne può disporre, purché abbia notificato regolarmente la selvaggina perita a un guardiano della selvaggina. *
 3
-
 In casi motivati l'ufficio competente consente di tenere la selvaggina perita a colui
 che l'ha trovata. *
 
@@ -658,8 +701,8 @@ normativi e decisioni fondati su quest'ultima, viene punito con una multa fino a
 000 franchi, per quanto la contravvenzione non venga già punita dal diritto federale.
 Sono passibili di pene anche il tentativo e la complicità.
 2
-Qualora il diritto federale o la presente legge non dispongano diversamente, la procedura si conforma al Codice di procedura penale 1) e alla legislazione cantonale
-d'applicazione2). *
+Qualora il diritto federale o la presente legge non dispongano diversamente, la procedura si conforma al Codice di procedura penale 2) e alla legislazione cantonale
+d'applicazione3). *
 Art. 47a *
 
 Procedura di multa disciplinare
@@ -667,9 +710,19 @@ Procedura di multa disciplinare
 1
 Contravvenzioni possono essere punite in una procedura di multa disciplinare secondo il diritto cantonale.
 Art. 47b *
+1)
+2)
+3)
 
 …
 
+RS 312.0
+RS 312.0
+CSC 350.100
+
+15
+
+740.000
 Art. 47c *
 
 …
@@ -694,16 +747,8 @@ ha ottenuto la licenza di caccia in modo fraudolento;
 c)
 ha contravvenuto intenzionalmente in modo grave al diritto sulla caccia.
 2
-La revoca del diritto di caccia giusta il capoverso 1 della presente disposizione è limitata al Cantone.
-1)
-2)
-
-14
-
-RS 312.0
-CSC 350.100
-
-740.000
+La revoca del diritto di caccia di cui al capoverso 1 vale solo per l'esercizio della
+caccia nel Cantone. *
 Art. 49 *
 
 …
@@ -715,58 +760,66 @@ La mancata consegna o la consegna tardiva dell'elenco degli abbattimenti vengono
 punite dall'ufficio competente con una multa fino a 200 franchi in una procedura di
 multa disciplinare secondo il diritto cantonale.
 Art. 51
-
-Selvaggina abbattuta illegalmente
-1. Principio
+Selvaggina abbattuta illegalmente, prezzo per la cacciagione *
 1
 La selvaggina abbattuta illegalmente spetta al Cantone e viene aggiunta ad un
 eventuale contingente degli abbattimenti. *
 2
-Il cacciatore colpevole può venire obbligato ad acquistare l'animale senza testa al
-prezzo per la cacciagione fissato dal Governo. *
+Il cacciatore colpevole è tenuto ad acquistare la selvaggina abbattuta illegalmente,
+senza testa, al prezzo di cacciagione fissato dal Governo. Questo ammonta a un mas simo di 12 franchi per chilogrammo. Il prezzo di mercato della corrispondente specie di selvaggina è determinante per la graduazione del prezzo di cacciagione. *
 Art. 52 *
-2. Rimborso del valore
+Rimborso del valore in caso di delitti *
 1
-Se la selvaggina abbattuta illegalmente non può essere utilizzata, il cacciatore colpevole deve rimborsarne il valore al Cantone. Il valore da rimborsare per le singole
-specie di selvaggina viene stabilito dal Governo.
+In caso di infrazione intenzionale all'articolo 17 capoverso 1 della legge federale
+sulla caccia1), l'autore è tenuto a versare un rimborso del valore fino a 20 000 franchi. In caso di negligenza il rimborso del valore ammonta a un massimo di
+5000 franchi. *
+
+1)
+
+16
+
+RS 922.0
+
+740.000
 2
-L'autorità penale che giudica l'abbattimento illegale, deve al contempo anche decidere in merito al valore da rimborsare.
+
+In sede di determinazione del rimborso del valore si deve tenere conto in particolare del fatto se l'autore abbia commesso un delitto di caccia riguardo a una specie di
+selvaggina cacciabile o protetta. *
 3
 …*
+4
+L'autorità penale che giudica il reato deve al contempo anche decidere in merito al
+valore da rimborsare. *
 
 11. Disposizioni finali e transitorie
 Art. 53
 Entrata in vigore, abrogazioni
 1
-Il Governo fissa la data dell'entrata in vigore della presente legge. 1)
+Il Governo fissa la data dell'entrata in vigore della presente legge. 2)
 2
-A tal data sono abrogate la legge sulla caccia e la protezione della selvaggina e de gli uccelli nel Cantone dei Grigioni del 4 novembre 1962, riveduta in parte il 14 ottobre 19732), nonché le disposizioni di tutti gli altri atti legislativi in contraddizione
+A tal data sono abrogate la legge sulla caccia e la protezione della selvaggina e de gli uccelli nel Cantone dei Grigioni del 4 novembre 1962, riveduta in parte il 14 ottobre 19733), nonché le disposizioni di tutti gli altri atti legislativi in contraddizione
 con la presente legge.
 Art. 54 *
-1)
+
+…
+
+Art. 55 *
+
+Modifica del diritto previgente4)
 
 2)
 
-…
+3)
+4)
 
 Il Governo ha regolato l'entrata in vigore come segue: 1. La legge del 4 giu. 1989 sulla caccia e la protezione della selvaggina viene dichiarata in vigore per il 1° apr. 1990, fatta eccezione per le seguenti disposizioni. 2. Gli art. 7, 8, 13, 28, 46, da 48 a 52 e 54 vengono dichiarati in vigore già per il 1° set. 1989. A tal data vengono abrogati gli art. 4, 17 lett. b), c),
 d), e) e l) nonché gli art. da 40 a 44 della legge sulla caccia e la protezione della selvaggina
 e degli uccelli nel Cantone dei Grigioni del 4 nov. 1962, parzialmente riveduta il 14 ott.
 1973.
 AGS 1963, 257; AGS 1974, 439; AGS 1986, 1626
-
-15
-
-740.000
-Art. 55 *
-
-1)
-
-16
-
-Modifica del diritto previgente1)
-
 Le modifiche del diritto previgente non vengono indicate.
+
+17
 
 740.000
 
@@ -834,6 +887,8 @@ Decisione
 16.06.2010
 16.06.2010
 
+18
+
 Entrata in vigore
 01.04.1990
 01.09.2004
@@ -1032,8 +1087,6 @@ Rimando AGS
 2010, 2410
 2010, 2410
 
-17
-
 740.000
 Decisione
 16.06.2010
@@ -1041,8 +1094,63 @@ Decisione
 03.05.2011
 03.05.2011
 07.12.2011
-
-18
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
 
 Entrata in vigore
 01.01.2011
@@ -1050,6 +1158,63 @@ Entrata in vigore
 01.06.2011
 01.06.2011
 01.01.2013
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
 
 Elemento
 Art. 47d
@@ -1057,6 +1222,63 @@ Art. 50
 Art. 21a cpv. 1, 1.
 Art. 21a cpv. 1, 6.
 Art. 7 cpv. 1, d)
+Art. 4 cpv. 1
+Art. 4a
+Art. 5 cpv. 4
+Art. 5a
+Art. 7 cpv. 1, g)
+Art. 9 cpv. 1, b)
+Art. 9 cpv. 1, c)
+Art. 11 cpv. 2, b)
+Art. 11 cpv. 2, d)
+Art. 12 cpv. 1
+Art. 13a cpv. 1
+Art. 13a cpv. 3
+Art. 13b
+Art. 13c
+Art. 13d
+Art. 14 cpv. 3
+Art. 15
+Art. 15 cpv. 3
+Art. 15 cpv. 5
+Art. 15 cpv. 6
+Art. 21a
+Art. 21a cpv. 1, 1.
+Art. 21a cpv. 1, 1., a)
+Art. 21a cpv. 1, 2.
+Art. 21a cpv. 1, 3.
+Art. 21a cpv. 1, 4., a)
+Art. 21a cpv. 1, 5., a)
+Art. 21a cpv. 1, 6., a)
+Art. 21a cpv. 1, 6., b)
+Art. 21a cpv. 1bis
+Art. 21a cpv. 2
+Art. 21a cpv. 3
+Art. 26
+Art. 26 cpv. 1
+Art. 26 cpv. 2
+Art. 29a
+Art. 29b
+Art. 29c
+Art. 31 cpv. 2
+Art. 31 cpv. 3
+Art. 33
+Art. 33 cpv. 1
+Art. 40 cpv. 1
+Art. 42 cpv. 1
+Art. 43
+Art. 44 cpv. 1, a)
+Art. 44 cpv. 1, b)
+Art. 44 cpv. 1, c)
+Art. 44 cpv. 2
+Art. 46 cpv. 2
+Art. 48 cpv. 2
+Art. 51
+Art. 51 cpv. 2
+Art. 52
+Art. 52 cpv. 1
+Art. 52 cpv. 2
+Art. 52 cpv. 4
 
 Cambiamento
 modifica titolo
@@ -1064,11 +1286,126 @@ revisione totale
 modifica
 modifica
 modifica
+modifica
+introduzione
+modifica
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+introduzione
+introduzione
+introduzione
+abrogazione
+modifica titolo
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+modifica
+modifica
+modifica titolo
+modifica
+abrogazione
+introduzione
+introduzione
+introduzione
+modifica
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+modifica titolo
+modifica
+modifica
+introduzione
 
 Rimando AGS
 2010, 2410
 2010, 2410
--
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+
+19
 
 740.000
 
@@ -1079,62 +1416,64 @@ titolo dell'atto normativo
 Titolo 1.
 Art. 2a
 Art. 4 cpv. 1
+Art. 4 cpv. 1
+Art. 4a
 Art. 5 cpv. 2, a)
 Art. 5 cpv. 3
 Art. 5 cpv. 4
+Art. 5 cpv. 4
+Art. 5a
 Art. 6 cpv. 2
 Art. 7 cpv. 1
 Art. 7 cpv. 1, d)
+Art. 7 cpv. 1, g)
 Art. 7 cpv. 2
 Art. 7 cpv. 3
 Art. 7 cpv. 4
 Art. 9 cpv. 1, a)
+Art. 9 cpv. 1, b)
+Art. 9 cpv. 1, c)
 Art. 9a
 Art. 11 cpv. 2
+Art. 11 cpv. 2, b)
+Art. 11 cpv. 2, d)
 Art. 11 cpv. 4
 Art. 11 cpv. 5
 Art. 12
+Art. 12 cpv. 1
 Art. 13 cpv. 1, a)
 Art. 13 cpv. 4
 Art. 13a
+Art. 13a cpv. 1
+Art. 13a cpv. 3
+Art. 13b
+Art. 13c
+Art. 13d
+Art. 14 cpv. 3
 Art. 14 cpv. 3
 Art. 14a
+Art. 15
+Art. 15 cpv. 3
+Art. 15 cpv. 5
+Art. 15 cpv. 6
 Art. 19
 Art. 21
 Art. 21a
+Art. 21a
 Art. 21a cpv. 1, 1.
+Art. 21a cpv. 1, 1.
+Art. 21a cpv. 1, 1., a)
+Art. 21a cpv. 1, 2.
+Art. 21a cpv. 1, 3.
+Art. 21a cpv. 1, 4., a)
+Art. 21a cpv. 1, 5., a)
 Art. 21a cpv. 1, 6.
-Art. 21b
-Art. 21c
-Art. 21d
-Art. 27 cpv. 2
-Art. 30 cpv. 1
-Art. 30 cpv. 2
-Art. 30 cpv. 3
-Art. 31 cpv. 2
-Art. 36 cpv. 1
-Art. 36 cpv. 2
-Art. 36 cpv. 3
-Art. 36 cpv. 4
-Art. 36a
-Art. 41
-Art. 42
-Art. 44 cpv. 1
-Art. 44 cpv. 2
-Art. 44 cpv. 3
-Art. 45
-Art. 46 cpv. 3
-Art. 47
-Art. 47 cpv. 2
-Art. 47a
-Art. 47b
-Art. 47c
-Art. 47d
-Art. 47d
-Art. 48
-Art. 49
-Art. 50
-Art. 51 cpv. 1
+Art. 21a cpv. 1, 6., a)
+Art. 21a cpv. 1, 6., b)
+Art. 21a cpv. 1bis
+Art. 21a cpv. 2
+
+20
 
 Decisione
 04.06.1989
@@ -1142,62 +1481,62 @@ Decisione
 24.09.2006
 24.09.2006
 24.09.2006
+18.10.2016
+18.10.2016
 24.09.2006
 24.09.2006
 24.09.2006
+18.10.2016
+18.10.2016
 24.09.2006
 24.09.2006
 07.12.2011
+18.10.2016
 24.09.2006
 24.09.2006
 24.09.2006
 24.09.2006
+18.10.2016
+18.10.2016
+24.09.2006
+24.09.2006
+18.10.2016
+18.10.2016
 24.09.2006
 24.09.2006
 24.09.2006
+18.10.2016
 24.09.2006
 24.09.2006
 24.09.2006
-24.09.2006
-24.09.2006
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
 31.08.2006
+18.10.2016
+24.09.2006
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
 24.09.2006
 24.09.2006
 24.09.2006
-24.09.2006
+18.10.2016
 03.05.2011
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
 03.05.2011
-24.09.2006
-24.09.2006
-24.09.2006
-24.09.2006
-24.09.2006
-24.09.2006
-24.09.2006
-24.09.2006
-24.09.2006
-24.09.2006
-24.09.2006
-31.08.2006
-24.09.2006
-24.09.2006
-24.09.2006
-24.09.2006
-24.09.2006
-24.09.2006
-16.06.2010
-24.09.2006
-20.04.2004
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-20.04.2004
-16.06.2010
-24.09.2006
-20.04.2004
-16.06.2010
-20.04.2004
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
 
 Entrata in vigore
 01.04.1990
@@ -1205,62 +1544,62 @@ Entrata in vigore
 01.01.2007
 01.01.2007
 01.01.2007
+01.05.2017
+01.05.2017
 01.01.2007
 01.01.2007
 01.01.2007
+01.05.2017
+01.05.2017
 01.01.2007
 01.01.2007
 01.01.2013
+01.05.2017
 01.01.2007
 01.01.2007
 01.01.2007
 01.01.2007
+01.05.2017
+01.05.2017
+01.01.2007
+01.01.2007
+01.05.2017
+01.05.2017
 01.01.2007
 01.01.2007
 01.01.2007
+01.05.2017
 01.01.2007
 01.01.2007
 01.01.2007
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.01.2007
+01.05.2017
+01.01.2007
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
 01.01.2007
 01.01.2007
 01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
+01.05.2017
 01.06.2011
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
 01.06.2011
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2011
-01.01.2007
-01.09.2004
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.09.2004
-01.01.2011
-01.01.2007
-01.09.2004
-01.01.2011
-01.09.2004
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
 
 Cambiamento
 prima versione
@@ -1270,7 +1609,12 @@ introduzione
 modifica
 modifica
 introduzione
+modifica
 introduzione
+introduzione
+modifica
+introduzione
+modifica
 modifica
 modifica
 modifica
@@ -1278,40 +1622,314 @@ modifica
 abrogazione
 abrogazione
 modifica
+modifica
+modifica
 introduzione
 modifica
 modifica
 modifica
+modifica
+modifica
 revisione totale
+modifica
+modifica
+abrogazione
+introduzione
 modifica
 abrogazione
 introduzione
 introduzione
 introduzione
+introduzione
+abrogazione
+introduzione
+modifica titolo
+modifica
+modifica
+modifica
 revisione totale
 revisione totale
 introduzione
+modifica titolo
 modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+modifica
+
+Rimando AGS
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2006, 3322
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+
+740.000
+Elemento
+Art. 21a cpv. 3
+Art. 21b
+Art. 21c
+Art. 21d
+Art. 26
+Art. 26 cpv. 1
+Art. 26 cpv. 2
+Art. 27 cpv. 2
+Art. 29a
+Art. 29b
+Art. 29c
+Art. 30 cpv. 1
+Art. 30 cpv. 2
+Art. 30 cpv. 3
+Art. 31 cpv. 2
+Art. 31 cpv. 2
+Art. 31 cpv. 3
+Art. 33
+Art. 33 cpv. 1
+Art. 36 cpv. 1
+Art. 36 cpv. 2
+Art. 36 cpv. 3
+Art. 36 cpv. 4
+Art. 36a
+Art. 40 cpv. 1
+Art. 41
+Art. 42
+Art. 42 cpv. 1
+Art. 43
+Art. 44 cpv. 1
+Art. 44 cpv. 1, a)
+Art. 44 cpv. 1, b)
+Art. 44 cpv. 1, c)
+Art. 44 cpv. 2
+Art. 44 cpv. 2
+Art. 44 cpv. 3
+Art. 45
+Art. 46 cpv. 2
+Art. 46 cpv. 3
+Art. 47
+Art. 47 cpv. 2
+Art. 47a
+Art. 47b
+Art. 47c
+Art. 47d
+Art. 47d
+Art. 48
+Art. 48 cpv. 2
+Art. 49
+Art. 50
+Art. 51
+Art. 51 cpv. 1
+Art. 51 cpv. 2
+Art. 51 cpv. 2
+Art. 52
+Art. 52
+Art. 52 cpv. 1
+Art. 52 cpv. 2
+Art. 52 cpv. 3
+Art. 52 cpv. 4
+Art. 54
+Art. 55
+
+Decisione
+18.10.2016
+24.09.2006
+24.09.2006
+24.09.2006
+18.10.2016
+18.10.2016
+18.10.2016
+24.09.2006
+18.10.2016
+18.10.2016
+18.10.2016
+24.09.2006
+24.09.2006
+24.09.2006
+24.09.2006
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+24.09.2006
+24.09.2006
+24.09.2006
+31.08.2006
+24.09.2006
+18.10.2016
+24.09.2006
+24.09.2006
+18.10.2016
+18.10.2016
+24.09.2006
+18.10.2016
+18.10.2016
+18.10.2016
+24.09.2006
+18.10.2016
+24.09.2006
+16.06.2010
+18.10.2016
+24.09.2006
+20.04.2004
+16.06.2010
+16.06.2010
+16.06.2010
+16.06.2010
+20.04.2004
+16.06.2010
+24.09.2006
+18.10.2016
+20.04.2004
+16.06.2010
+18.10.2016
+20.04.2004
+20.04.2004
+18.10.2016
+20.04.2004
+18.10.2016
+18.10.2016
+18.10.2016
+20.04.2004
+18.10.2016
+20.04.2004
+24.09.2006
+
+Entrata in vigore
+01.05.2017
+01.01.2007
+01.01.2007
+01.01.2007
+01.05.2017
+01.05.2017
+01.05.2017
+01.01.2007
+01.05.2017
+01.05.2017
+01.05.2017
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.05.2017
+01.01.2007
+01.01.2007
+01.05.2017
+01.05.2017
+01.01.2007
+01.05.2017
+01.05.2017
+01.05.2017
+01.01.2007
+01.05.2017
+01.01.2007
+01.01.2011
+01.05.2017
+01.01.2007
+01.09.2004
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.09.2004
+01.01.2011
+01.01.2007
+01.05.2017
+01.09.2004
+01.01.2011
+01.05.2017
+01.09.2004
+01.09.2004
+01.05.2017
+01.09.2004
+01.05.2017
+01.05.2017
+01.05.2017
+01.09.2004
+01.05.2017
+01.09.2004
+01.01.2007
+
+Cambiamento
+modifica
+introduzione
+introduzione
+introduzione
+modifica titolo
+modifica
+abrogazione
 modifica
 introduzione
 introduzione
 introduzione
 modifica
 modifica
-modifica
 introduzione
 modifica
 modifica
 modifica
+modifica titolo
+modifica
+modifica
+modifica
 introduzione
 introduzione
 introduzione
+modifica
 revisione totale
 revisione totale
 modifica
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
 modifica
 introduzione
 revisione totale
+modifica
 modifica
 revisione totale
 modifica
@@ -1321,54 +1939,57 @@ abrogazione
 introduzione
 modifica titolo
 revisione totale
-abrogazione
-revisione totale
 modifica
-
-Rimando AGS
-2006, 3322
-2006, 3322
-2010, 2410
-2010, 2410
-2010, 2410
-2010, 2410
-2010, 2410
-2010, 2410
-2010, 2410
--
-
-19
-
-740.000
-Elemento
-Art. 51 cpv. 2
-Art. 52
-Art. 52 cpv. 3
-Art. 54
-Art. 55
-
-20
-
-Decisione
-20.04.2004
-20.04.2004
-20.04.2004
-20.04.2004
-24.09.2006
-
-Entrata in vigore
-01.09.2004
-01.09.2004
-01.09.2004
-01.09.2004
-01.01.2007
-
-Cambiamento
-introduzione
+abrogazione
 revisione totale
+modifica titolo
+modifica
+introduzione
+modifica
+revisione totale
+modifica titolo
+modifica
+modifica
 abrogazione
+introduzione
 abrogazione
 introduzione
 
 Rimando AGS
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2006, 3322
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2010, 2410
+2017-002
+2010, 2410
+2010, 2410
+2010, 2410
+2010, 2410
+2010, 2410
+2017-002
+2010, 2410
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
 -
+
+21

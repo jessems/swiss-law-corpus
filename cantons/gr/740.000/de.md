@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.000"
 title: "Kantonales Jagdgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/42867/de"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/42871/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8043"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 740.000
 
 Kantonales Jagdgesetz * (KJG)
-Vom 4. Juni 1989 (Stand 1. Januar 2013)
+Vom 4. Juni 1989 (Stand 1. Mai 2017)
 
 Vom Volke angenommen am 4. Juni 1989
 
@@ -59,10 +59,20 @@ Die Jagdberechtigung wird nach dem Patentsystem verliehen.
 Art. 4
 Jagdarten
 1
-Es werden folgende Jagdarten unterschieden: Hochjagd, Steinwildjagd, Niederjagd, Pass- und Fallenjagd. *
+Es werden folgende Jagdarten unterschieden: Hochjagd, Steinwildjagd, Niederjagd
+und Passjagd. *
 2
 Die einzelnen Jagdarten können im Interesse einer artgerechten Bejagung, zur Anpassung der Bestände an die Tragfähigkeit des Lebensraumes und zur Begrenzung
 der Wildschäden unterteilt werden.
+Art. 4a *
+Fallen zum Lebendfang
+1
+Fallen zum Lebendfang, insbesondere Kastenfallen, dürfen nur im Siedlungsbereich sowie bei Landwirtschaftsbetrieben in Dorfnähe und bei einzelnen Gebäuden
+eingesetzt werden, sofern der Einsatz von Schusswaffen aus Sicherheitsgründen
+nicht verantwortet werden kann.
+2
+Fallen zum Lebendfang dürfen unter Vorbehalt von Artikel 30 nur von der Wildhut
+und von den durch das zuständige Amt ermächtigten Jägern verwendet werden.
 
 3. Regelung der Jagd
 Art. 5
@@ -82,10 +92,28 @@ keinen Anlass für den Jagdausschluss oder die Patentverweigerung gibt.
 Die Berechtigung für die Anmeldung zur Steinwildjagd setzt voraus, dass der
 betreffende Jäger mindestens fünf Jahre die Bündner Hochjagd ausgeübt hat. Im Übrigen gilt sinngemäss Artikel 11 Absatz 5 dieses Gesetzes. *
 4
-Das Hoch-, Steinwild- oder Niederjagdpatent berechtigt den betreffenden Jäger
-auch zur Ausübung der Pass- und Fallenjagd. Jäger, welche nicht Inhaber eines
-Hoch-, Steinwild- oder Niederjagdpatentes sind, dürfen die Pass- und Fallenjagd nur
-ausüben, wenn sie eine entsprechende Bewilligung gelöst haben. *
+Das Hoch-, Steinwild- oder Niederjagdpatent berechtigt den Inhaber auch zur Ausübung der Passjagd. Jäger, welche nicht Inhaber eines Hoch-, Steinwild- oder Niederjagdpatentes sind, dürfen die Passjagd nur mit entsprechender Bewilligung ausüben. *
+Art. 5a *
+Gästekarte
+1
+Mit der Gästekarte darf ein Jäger einen Gast für einen Tag an seiner Hochjagd be teiligen. Gästekarten werden erst ab dem dritten Jagdtag abgegeben.
+2
+Der Gast muss eine in der Schweiz anerkannte Jagdprüfung bestanden haben.
+3
+Er darf die Jagd nur in Begleitung des gastgebenden Jägers ausüben. Erlegtes Wild
+wird dem Beutekontingent des Gastgebers angerechnet.
+
+2
+
+740.000
+4
+
+Ein Jäger darf höchstens zwei Gästekarten beziehen. Er darf pro Tag nur einen Gast
+einladen.
+5
+Die Regierung kann die Abgabe von Gästekarten auf höchstens 100 Stück pro
+Hochjagd beschränken. Sie kann für Gäste die Liste der jagdbaren Wildtiere
+einschränken.
 Art. 6
 Geltungsbereich
 1
@@ -105,22 +133,16 @@ trotz Mahnung die fälligen, rechtskräftig veranlagten Einkommens- und Vermöge
 c)
 im Straf- oder stationären Massnahmenvollzug stehen;
 d) * unter umfassender Beistandschaft stehen, sofern keine Zustimmung des Beistandes vorliegt;
-
-2
-
-740.000
 e)
-
 fällige Bussen, Kosten, Gebühren oder Wertersatzbeiträge nicht bezahlt haben,
 welche wegen im Kanton begangener Jagdrechtsverletzungen ausgesprochen
 wurden oder dem Kanton nach Massgabe der eidgenössischen oder kantonalen Jagdgesetzgebung geschuldet werden;
 f)
-aufgrund eines nach Waffengesetzgebung ergangenen richterlichen oder
-behördlichen Entscheides keine Waffen besitzen, erwerben oder tragen dürfen
+aufgrund eines nach Waffengesetzgebung ergangenen richterlichen oder behördlichen Entscheides keine Waffen besitzen, erwerben oder tragen dürfen
 oder deren Waffen beschlagnahmt worden sind;
-g)
-wegen Gefährdung der öffentlichen Sicherheit von der Jagdausübung durch
-das zuständige Departement ausgeschlossen worden sind.
+g) * wegen Gefährdung der öffentlichen Sicherheit sowie wegen Alkohol- oder
+Betäubungsmittelmissbrauchs von der Jagdausübung durch das zuständige
+Departement ausgeschlossen worden sind.
 2
 Die Verweigerungsgründe gemäss Absatz 1 dieser Bestimmung bleiben bis zu deren Beseitigung bestehen. *
 3
@@ -131,17 +153,20 @@ Art. 8
 Auskunftspflicht
 1
 Bewerber für ein Jagdpatent haben über Patentverweigerungsgründe und Bezugsvoraussetzungen wahrheitsgemäss Auskunft zu erteilen.
+
+3
+
+740.000
 Art. 9
 Jagdbare Arten
 1
 Als jagdbare Arten gelten:
 a) * auf der Hochjagd: Rothirsch, Reh, Gämse, Wildschwein, Murmeltier, Fuchs
 und Dachs;
-b)
-auf der Niederjagd: Feldhase, Schneehase, Fuchs, Dachs, Edel- und Steinmarder, verwilderte Hauskatze, Birkhahn, Schneehuhn, Ringeltaube, Türkentaube,
-verwilderte Haustaube, Kolkrabe, Rabenkrähe, Nebelkrähe, Elster, Eichelhäher, Blässhuhn, Kormoran und Stockente;
-c)
-auf der Pass- und Fallenjagd: Fuchs, Dachs, Edel- und Steinmarder, verwilderte Hauskatze.
+b) * auf der Niederjagd: Feldhase, Schneehase, Fuchs, Dachs, Edel- und Steinmarder, Birkhahn, Schneehuhn, Ringeltaube, Türkentaube, verwilderte Haustaube,
+Kolkrabe, Rabenkrähe, Nebelkrähe, Elster, Eichelhäher, Blässhuhn, Kormoran
+und Stockente;
+c) * auf der Passjagd: Fuchs, Dachs, Edel- und Steinmarder.
 2
 Die Regierung kann die Liste der jagdbaren Arten erweitern oder einschränken. Sie
 legt in den Jagdbetriebsvorschriften fest, welche Tiere erlegt werden dürfen. Sie regelt den Schutz der Muttertiere und Jungtiere.
@@ -155,10 +180,6 @@ Eigentum an der Beute
 Rechtmässig erlegtes Wild gehört dem Erleger.
 2
 Das von der Wildhut erlegte Wild verfällt dem Kanton.
-
-3
-
-740.000
 Art. 11
 Jagdzeiten Abschusspläne
 1
@@ -170,13 +191,11 @@ Die Jagdzeiten sind in folgenden Zeiträumen anzusetzen: *
 a)
 Hochjagd: Im Monat September, insgesamt höchstens 21 Tage mit der Möglichkeit eines Jagdunterbruchs für die Dauer von mindestens drei aufeinander
 folgenden Tagen;
-b)
-Steinwildjagd: 1. bis 31. Oktober;
+b) * Steinwildjagd: 1. Oktober bis 15. November;
 c)
 Niederjagd: 1. Oktober bis 30. November, für Birkhahn und Schneehuhn erst
 ab 16. Oktober;
-d)
-Pass- und Fallenjagd: 1. Oktober bis Ende Februar, für Dachse nur bis 15. Januar, für Edelmarder und Steinmarder nur bis 15. Februar.
+d) * Passjagd: 1. November bis Ende Februar, für Dachse bis 15. Januar, für Edelund Steinmarder bis 15. Februar.
 3
 Mit der Festlegung der Wildschutzgebiete und der Regelung der Jagd ist anzustreben, dass die Abschusspläne möglichst in den Zeiträumen gemäss Absatz 2 erfüllt
 werden.
@@ -184,15 +203,19 @@ werden.
 Werden die Abschusspläne in den Zeiträumen gemäss Absatz 2 dieser Bestimmung
 nicht erfüllt, kann die Regierung zur Regulierung der Wildbestände Sonderjagden
 bis längstens 20. Dezember anordnen. *
+
+4
+
+740.000
 5
+
 Die Regierung erlässt die nötigen Bestimmungen für die Durchführung von
 Sonderjagden. Dabei kann sie aufgrund der Zahl des zu erlegenden Wildes und der
 Grösse des Jagdgebietes die Gültigkeit des Jagdpatentes auf bestimmte Gebiete beschränken. Ebenso kann sie die Anzahl der Jagdpatente begrenzen. *
 Art. 12 *
 Schontage
 1
-Am Eidgenössichen Bettag, am Bündner Erntedankfest (dritter Sonntag im Oktober) sowie in der Zeit vom 24. bis und mit 26. Dezember ist jeglicher Jagdbetrieb
-verboten.
+Am Eidgenössischen Bettag sowie vom 24. bis und mit 26. Dezember ist die Ausübung der Jagd verboten. *
 Art. 13
 Jagdwaffen
 1
@@ -208,22 +231,38 @@ Die Verwendung von Zielfernrohren ist gestattet.
 Zur Jagd verwendete Waffen müssen einwandfrei funktionieren und gesichert werden können sowie kontrolliert und im Jagdpatentbüchlein eingetragen sein.
 4
 …*
-
-4
-
-740.000
 Art. 13a *
 Einschiessen der Jagdwaffen
 1
-Vor Jagdbeginn hat der Jäger seine Treffsicherheit zu üben und seine Jagdwaffe
-einzuschiessen. Die Regierung kann anordnen, dass der Jäger den Nachweis über die
-erfüllte Schiesspflicht zu erbringen hat.
+Vor Jagdbeginn hat der Jäger seine Treffsicherheit zu üben und seine Jagdwaffe,
+mit der er die jeweilige Jagd ausübt, einzuschiessen. *
 2
 Das Einschiessen der Jagdwaffen hat in einem von den Gemeinden zugewiesenen
 Jagdschiessstand oder in einer anderen, von den zuständigen Behörden bewilligten
 Schiessanlage zu erfolgen.
 3
-Das Einschiessen setzt voraus, dass der betreffende Jäger eine Haftpflichtversicherung gemäss Artikel 5 Absatz 2 Litera c dieses Gesetzes abgeschlossen hat.
+…*
+Art. 13b *
+Jagdliche Schiesspflicht
+1
+Der Jäger hat vor Jagdbeginn die jagdliche Schiesspflicht zu erfüllen. Die Regierung bestimmt die Leistungsnormen und regelt den Ablauf der jagdlichen Schiesspflicht.
+2
+Mit der Durchführung der jagdlichen Schiesspflicht kann das zuständige Amt insbesondere Jagdverbände und Jagdfachgeschäfte mit eigenen Schiessanlagen im
+Kanton beauftragen. Das Amt kann hierfür entsprechende Vereinbarungen abschliessen.
+
+5
+
+740.000
+Art. 13c *
+Haftpflichtversicherung
+1
+Das Einschiessen der Jagdwaffen sowie die Erfüllung der jagdlichen Schiesspflicht
+setzen voraus, dass der betreffende Jäger eine Haftpflichtversicherung gemäss Artikel 5 Absatz 2 Litera c abgeschlossen hat.
+Art. 13d *
+Verwendung bleifreier Munition
+1
+Die Regierung schreibt die Verwendung bleifreier Kugel- und Schrotmunition vor,
+wenn dies unter dem Aspekt der Sicherheit und aus Sicht des Tierschutzes verant wortet werden kann.
 Art. 14
 Jagdgeräte, Jagdhunde und Hilfsmittel
 1
@@ -231,14 +270,16 @@ Die Regierung kann Bestimmungen über die zulässigen Jagdgeräte, wie insbesond
 2
 Sie regelt die Verwendung von Jagdhunden, von Transport- und anderen Hilfsmitteln. Die Jagd auf Wasserwild darf nur mit einem geprüften Hund ausgeübt werden.
 3
-Gegen das Ergebnis von Eignungsprüfungen kann innert zehn Tagen seit der Mit teilung Beschwerde beim zuständigen Amt erhoben werden. Im Falle eines Weiter zuges entscheidet das Departement endgültig. *
+…*
 Art. 14a *
 Jäger mit einer Behinderung
 1
 Für Jäger mit einer Behinderung kann die Regierung Ausnahmeregelungen für den
 Zugang zum Jagdgebiet erlassen.
 Art. 15
+
 Weidgerechte Jagdausübung
+1. Allgemeine Grundsätze *
 1
 Bei der Ausübung der Jagd hat sich der Jäger weidgerecht zu verhalten.
 2
@@ -248,23 +289,20 @@ Feuer, ist eine gründliche Nachsuche durchzuführen.
 3
 Stellt der Jäger fest, dass das erlegte Tier nach den Vorschriften nicht jagdbar war,
 hat er unverzüglich Selbstanzeige zu erstatten. Bestehen Zweifel an der Jagdbarkeit,
-hat er die Beute umgehend dem zuständigen Wildhüter oder Jagdaufseher zur
-Kontrolle vorzuzeigen. Jegliche Veränderung der Beute zum Zwecke der Täuschung
-ist untersagt.
+hat er die Beute umgehend dem zuständigen Wildhüter zur Kontrolle vorzuzeigen.
+Jegliche Veränderung der Beute zum Zwecke der Täuschung ist untersagt. *
 4
 Erlegtes Wild ist nach den Grundsätzen der Fleischhygiene zu behandeln und ordnungsgemäss zu verwerten.
 5
-Die Jagd in Gruppen von mehr als vier Jägern sowie laute Treibjagden sind untersagt.
+Laute Treibjagden sind verboten. *
+6
+Gefährdet ein Jäger bei der Jagdausübung die öffentliche Sicherheit, können
+ihm Kantonspolizei und Wildhüter anlässlich der Feststellung des Sachverhalts das
+Jagdpatent entziehen. In diesem Fall ist innert 24 Stunden Rapport an das Departement zu erstatten, welches über den Fortbestand des vorläufigen Entzugs unverzüglich entscheidet. *
 
-5
-
-740.000
 6
 
-Gefährdet ein Jäger bei der Jagdausübung die öffentliche Sicherheit, können ihm
-Kantonspolizei, Wildhüter und kantonale Jagdaufseher anlässlich der Feststellung
-des Sachverhalts das Jagdpatent entziehen. In diesem Falle ist innert 24 Stunden
-Rapport an das Departement zu erstatten, welches über den Fortbestand des vorläufi gen Entzugs unverzüglich entscheidet.
+740.000
 Art. 16
 Begleitpersonen
 1
@@ -294,8 +332,7 @@ Soweit dieses Gesetz nichts anderes bestimmt, regelt die Regierung den Jagdbetri
 Art. 20
 Zweck und Vorgehen
 1
-Die Jagd ist zu planen, um gesunde, den örtlichen Verhältnissen angepasste und
-natürlich strukturierte Wildbestände zu erhalten.
+Die Jagd ist zu planen, um gesunde, den örtlichen Verhältnissen angepasste und natürlich strukturierte Wildbestände zu erhalten.
 2
 Es sind die Bestände aufzunehmen, ihre Entwicklung zu überwachen sowie ihre
 Einwirkungen auf landwirtschaftliche Kulturen, Wald, Weiden und andere Tierarten
@@ -306,76 +343,73 @@ Gestützt auf diese Erhebungen werden Abschusspläne erstellt. Diese legen die A
 Die Regierung kann das dem einzelnen Jäger zustehende Abschusskontingent festlegen. Für die Anrechnung an das Kontingent kann sie die unterschiedlichen Verhältnisse nach Region und Wildart berücksichtigen. Der Grosse Rat legt die Grundsätze
 für die Jagdplanung fest.
 
-6
-
-740.000
 5. Gebühren
 Art. 21 *
 Ertrag des Jagdregals
 1
 Der Ertrag aus den Patent- und Abschussgebühren sowie aus den weiteren Einnahmen aus der Jagd hat mindestens die Aufwendungen des Jagdwesens zu decken.
+7
+
+740.000
 Art. 21a *
 
 Patentgebühren
-1. Hoch-, Nieder- und Sonderjagd, Pass- und Fallenjagd
+1. Hoch-, Nieder-, Sonder- und Passjagd *
 1
 Die Patentgebühr für die Hoch- und Niederjagd beträgt:
 1. * Für Schweizer Bürger und für niedergelassene Ausländer, welche mindestens
-seit drei aufeinanderfolgenden Monaten ihren Wohnsitz im Kanton Graubünden haben:
-a)
-Hochjagd: Fr. 697.–
+seit drei aufeinanderfolgenden Monaten ihren steuerrechtlichen Wohnsitz im
+Kanton Graubünden haben:
+a) * Hochjagd: Fr. 750.–
 b)
 Niederjagd: Fr. 281.–
-2.
-Für Schweizer Bürger und für niedergelassene Ausländer ohne Wohnsitz im
-Kanton, welche jedoch früher während mindestens zehn Jahren ihren Wohnsitz im Kanton Graubünden hatten:
+2. * Für Schweizer Bürger und für niedergelassene Ausländer ohne steuerrechtlichen Wohnsitz im Kanton, welche jedoch früher während mindestens zehn
+Jahren diesen Wohnsitz im Kanton Graubünden hatten:
 a)
 Hochjagd: mindestens Fr. 1300.– und höchstens Fr. 2000.–
 b)
 Niederjagd mindestens Fr. 500.– und höchstens Fr. 800.–
-3.
-Für andere Schweizer Bürger und für niedergelassene Ausländer ohne Wohnsitz im Kanton:
+3. * Für andere Schweizer Bürger und für niedergelassene Ausländer ohne steuerrechtlichen Wohnsitz im Kanton:
 a)
 Hochjagd: mindestens Fr. 2000.– und höchstens Fr. 3500.–
 b)
 Niederjagd: mindestens Fr. 800.– und höchstens Fr. 1500.–
 4.
 Für Ausländer mit Aufenthalt im Kanton:
-a)
-Hochjagd: mindestens Fr. 4000.– und höchstens Fr. 6000.–
+a) * Hochjagd: mindestens Fr. 4000.– und höchstens Fr. 6500.–
 b)
 Niederjagd: mindestens Fr. 1500.– und höchstens Fr. 2500.–
 5.
 Für andere Ausländer:
-a)
-Hochjagd: mindestens Fr. 8000.– und höchstens Fr. 13 000.–
+a) * Hochjagd: mindestens Fr. 8000.– und höchstens Fr. 14 000.–
 b)
 Niederjagd: mindestens Fr. 6000.– und höchstens Fr. 8000.–
 6. * Für die Verwendung eines Jagdhundes:
-a)
-Schweizer Bürger und niedergelassene Ausländer mit Wohnsitz im
-Kanton: Fr. 139.–
-b)
-Schweizer Bürger und Ausländer mit Wohnsitz ausserhalb des Kantons:
-Fr. 418.–
+a) * Schweizer Bürger und niedergelassene Ausländer mit steuerrechtlichem
+Wohnsitz im Kanton: Fr. 139.–
+b) * Andere Schweizer Bürger und Ausländer: Fr. 418.–
+1bis
+Die Gebühr für die Gästekarte beträgt 200 Franken. *
 2
 Für die Ausübung der Sonderjagd hat der Jäger eine Patentgebühr von mindestens
-50 Franken und höchstens 200 Franken sowie zusätzlich für erlegtes Schalenwild
-eine Abschussgebühr zu entrichten. Die Abschussgebühr hat in einem angemessenen
-Verhältnis zum Wert des erlegten Tieres zu stehen.
+50 Franken und höchstens 200 Franken zu entrichten. Für erlegtes Schalenwild ist in
+der Regel zusätzlich eine Abschussgebühr von bis zu 6 Franken pro Kilogramm zu
+bezahlen. Gewogen wird das Tier im Fell ohne Haupt. Die Abschussgebühr für das
+erlegte Wild ist nach Massgabe der jagdplanerischen Ziele abzustufen. *
 3
-Für die Ausübung der Pass- und Fallenjagd hat der Jäger eine Patentgebühr von
-höchstens 50 Franken zu entrichten, sofern er im betreffenden Jahr kein Hoch-,
-Steinwild- oder Niederjagdpatent gelöst hat.
-
-7
-
-740.000
+Für die Ausübung der Passjagd hat der Jäger eine Patentgebühr von höchstens
+50 Franken zu entrichten, sofern er im betreffenden Jahr kein Hoch-, Steinwild- oder
+Niederjagdpatent gelöst hat. *
 Art. 21b *
 2. Steinwildjagd
 1
 Für die Ausübung der Steinwildjagd hat der Jäger eine Patentgebühr von mindestens 100 Franken und höchstens 200 Franken sowie eine Abschussgebühr zu entrichten.
+
+8
+
+740.000
 2
+
 Die Abschussgebühr beträgt für eine Steingeiss sowie für ein- bis dreijährige Böcke höchstens 200 Franken, für vier- und fünfjährige Böcke höchstens 400 Franken
 und für sechsjährige und ältere Böcke höchstens 700 Franken.
 Art. 21c *
@@ -401,6 +435,10 @@ Schutz der Lebensräume
 Kanton und Gemeinden sorgen in Abwägung aller Interessen für die Erhaltung und
 den Schutz der Lebensräume des Wildes. Insbesondere obliegt ihnen der Schutz von
 Lebensräumen bedrohter Wildarten.
+
+9
+
+740.000
 Art. 23
 Hegemassnahmen
 1
@@ -410,14 +448,6 @@ Lebensräume zu schaffen, zu erhalten und zu verbessern und die Äsungsbedingung
 2
 Die Regierung erlässt nach Anhören der interessierten Kreise ein Hegereglement1) und regelt darin die Hegemassnahmen, die Hegetätigkeit sowie die Verwendung der Hegemittel. Der Kanton stellt jährlich die erforderlichen Hegemittel zur
 Verfügung.
-
-1)
-
-8
-
-BR 740.300
-
-740.000
 Art. 24
 Wildkrankheiten
 1
@@ -428,11 +458,12 @@ Aussetzen von Wild
 Das Aussetzen von Wild bedarf einer Bewilligung des zuständigen Departementes.
 Die Zuständigkeit des Bundes bleibt vorbehalten.
 Art. 26
-Halten von Wild
+Halten von Wildtieren *
 1
-Das Halten von Wild bedarf einer Bewilligung der Jagd- und der Tierschutzbehörden.
+Die Bewilligung zum Halten von Wildtieren wird vom zuständigen Amt erteilt.
+Das Amt für Lebensmittelsicherheit und Tiergesundheit ist vorgängig anzuhören. *
 2
-Die Regierung legt die Bedingungen für das Halten von Wild fest.
+…*
 Art. 27
 Schutz vor Störung
 1
@@ -445,7 +476,16 @@ Wildschutzgebiete
 1
 Wildschutzgebiete haben in erster Linie der Hebung lokal schwacher Wildbestände, der Verbesserung der natürlichen Bestandesstruktur und dem Schutz bedrohter
 Wildarten vor Störungen durch den Jagdbetrieb zu dienen.
+
+1)
+
+10
+
+BR 740.300
+
+740.000
 2
+
 Die kantonalen Wildschutzgebiete werden von der Regierung in der Regel für die
 Dauer von fünf Jahren festgelegt. Die Territorialgemeinde und die an das Wildschutzgebiet angrenzenden Territorialgemeinden sind anzuhören. Vorbehalten bleibt
 die Zuständigkeit des Bundesrates für die eidgenössischen Jagdbanngebiete.
@@ -455,18 +495,39 @@ der Zweck des Gesetzes dies rechtfertigt.
 4
 Wildschutzgebiete können vor Ablauf der festgesetzten Dauer geändert oder aufgehoben werden, sofern es die Regulierung der Wildbestände, forstliche oder landwirt schaftliche Interessen erfordern.
 
-9
-
-740.000
 7. Wildschaden
 Art. 29
 Verhütung
 1
 Der Kanton sorgt mit der Jagd, der Pflege und Nutzung der Lebensräume für Wildbestände, die keine übermässigen Schäden an Wald und landwirtschaftlichen Kulturen verursachen.
 2
-Der am Wald verursachte Wildschaden darf die natürliche Verjüngung mit
-standortgemässen Baumarten als Grundlage einer nachhaltigen Bewirtschaftung
-nicht gefährden.
+Der am Wald verursachte Wildschaden darf die natürliche Verjüngung mit standortgemässen Baumarten als Grundlage einer nachhaltigen Bewirtschaftung nicht gefährden.
+Art. 29a *
+
+Verbot der Wildfütterung
+1. Schalenwild
+1
+Schalenwildfütterungen sind verboten. Ausnahmen gelten für Tristen im Rahmen
+der Hegekonzepte des zuständigen Amts.
+2
+In ausserordentlichen Situationen für das Wild entscheidet das zuständige Departement über die Anordnung von Notmassnahmen.
+Art. 29b *
+2. Grossraubwild
+1
+Das Füttern und Anlocken von Grossraubwild im Siedlungsbereich ist verboten.
+Art. 29c *
+3. Beseitigung widerrechtlicher Futterstellen
+1
+Das zuständige Amt ordnet die Entfernung widerrechtlicher Futterstellen an. Im
+Unterlassungsfall erfolgt eine Ersatzvornahme auf Kosten des Pflichtigen.
+2
+Geht von der Abfallbeseitigung in der Gemeinde oder der Art der Bewirtschaftung
+eines landwirtschaftlichen Betriebs Fütterungswirkung aus, zeigt das Amt dies der
+zuständigen Behörde an.
+
+11
+
+740.000
 Art. 30
 Selbsthilfe
 1
@@ -484,12 +545,11 @@ Abwehrmassnahmen
 1
 Der Kanton entrichtet Beiträge an die Kosten von Abwehrmassnahmen zur Verhütung von Wildschaden.
 2
-Das zuständige Amt kann zur Verhütung von Wildschäden jederzeit den Abschuss
-jagdbarer und wildlebender Tiere anordnen. *
+Das zuständige Amt kann jederzeit Massnahmen gegen einzelne jagdbare Tiere, die
+erheblichen Schaden anrichten, anordnen oder erlauben. Massgebend für diese Befugnis ist Artikel 12 Absatz 2 des eidgenössischen Jagdgesetzes1). *
 3
-Die Bewilligung zum Abschuss geschützter Tiere, welche erheblichen Schaden anrichten, erteilt das zuständige Departement, sofern das Bundesrecht nichts anderes
-bestimmt. Das Departement kann diese Befugnisse teilweise oder vollständig dem
-zuständigen Amt übertragen.
+Die Bewilligung zum Abschuss geschützter Tiere, welche erheblichen Schaden anrichten, erteilt das zuständige Departement unter Vorbehalt des Bundesrechts. Es
+kann diese Befugnis teilweise oder vollständig dem zuständigen Amt übertragen. *
 Art. 32
 Vergütung
 1
@@ -502,23 +562,24 @@ erfolgt in Form von Beiträgen des Kantons an Massnahmen, die zur Gewährleistun
 der Waldfunktionen erforderlich sind.
 3
 Bund und Kanton entschädigen den durch geschütztes Wild verursachten Schaden
-im Rahmen der Bundesgesetzgebung1).
+im Rahmen der Bundesgesetzgebung2).
+4
+Die Vergütung oder der Beitrag entfällt oder wird herabgesetzt, wenn der Geschädigte die ihm zumutbaren Abwehrmassnahmen nicht getroffen hat.
+Art. 33
+Zuständigkeit des Grossen Rates *
+1
+Der Grosse Rat regelt die Beitrags- und Entschädigungspflicht bei der Verhütung
+und Vergütung von Wildschäden. *
+
 1)
+2)
 
-10
+12
 
+SR 922.0
 SR 922
 
 740.000
-4
-
-Die Vergütung oder der Beitrag entfällt oder wird herabgesetzt, wenn der Geschädigte die ihm zumutbaren Abwehrmassnahmen nicht getroffen hat.
-Art. 33
-Vollziehungsverordnung
-1
-Der Grosse Rat regelt die Beitrags- und Entschädigungspflicht bei der Verhütung
-und Vergütung von Wildschaden in der Vollziehungsverordnung 2).
-
 8. Information, Ausbildung und Forschung
 Art. 34
 Information
@@ -550,14 +611,6 @@ Art. 36a *
 Jäger, welche im In- oder Ausland eine den Anforderungen des Kantons Graubünden gleichwertige Jagdschiessprüfung bestanden haben, können von der Waffenund Schiessprüfung entbunden werden.
 2
 Der entsprechende Nachweis ist vom betreffenden Jäger zu erbringen.
-
-2)
-
-BR 740.010
-
-11
-
-740.000
 Art. 37
 Forschung
 1
@@ -566,6 +619,9 @@ das Wild und dessen Lebensräume.
 2
 Das Departement kann zu Forschungszwecken Ausnahmen von den Schutzbestimmungen für jagdbares Wild bewilligen.
 
+13
+
+740.000
 9. Vollzug und Aufsicht
 Art. 38
 Vollzug
@@ -579,7 +635,7 @@ Aufsicht und Pflege der Jagd.
 Art. 40
 Jagdkommission
 1
-Die Regierung ernennt eine aus sieben bis neun Mitgliedern bestehende Jagdkommission.
+Die Regierung wählt eine aus sieben bis neun Mitgliedern bestehende Jagdkommission. Den Vorsitz führt der Vorsteher des zuständigen Departements. *
 2
 Die Jagdkommission berät das Departement und die Regierung in allen wichtigen
 Fragen des Jagdwesens.
@@ -595,38 +651,33 @@ Art. 42 *
 Wildhüter
 1
 Die Wildhüter üben insbesondere hegerische, jagdplanerische und jagdpolizeiliche
-Funktionen aus. Sie sind dem zuständigen Amt unterstellt und unterstützen dieses
-bei der Erfüllung seiner Aufgaben.
-Art. 43
-Jagdaufseher
-1
-Die Jagdaufseher arbeiten unter Anleitung und Kontrolle der Wildhüter. Sie unterstützen diese bei der Ausübung ihrer Aufgaben.
+Funktionen aus. Sie sind dem zuständigen Amt unterstellt. *
+Art. 43 *
 
-12
+…
 
-740.000
 Art. 44
 Aufsichtsorgane
 1
 Die Jagdaufsicht wird ausgeübt durch: *
-a)
-den Vorsteher des zuständigen Amtes;
-b)
-die Wildhüter und Hauptfischereiaufseher;
-c)
-die kantonalen Jagd- und Fischereiaufseher;
+a) * den Vorsteher und den Wildbiologen des zuständigen Amts;
+b) * die Wildhüter;
+c) * die Fischereiaufseher;
 d)
 die Kantonspolizei;
 e)
 die Nationalparkwächter;
 f)
 die eidgenössischen Grenzwächter, soweit sie dazu dienstlich ermächtigt sind.
+
+14
+
+740.000
 2
-Der Vorsteher des zuständigen Amtes, die Wildhüter und Hauptfischereiaufseher,
-die Jagd- und Fischereiaufseher, die Nationalparkwächter und die Grenzwächter sind
-Organe der Strafverfolgungsbehörden. Bei Strafverfolgungen im Zusammenhang
-mit der Jagd und Fischerei haben sie die gleichen Rechte und Pflichten wie die
-Kantonspolizei. *
+
+Der Vorsteher und der Wildbiologe des zuständigen Amts, die Wildhüter, die Fischereiaufseher, die Nationalparkwächter und die Grenzwächter sind Organe der
+Strafverfolgungsbehörden. Bei Strafverfolgungen im Zusammenhang mit der Jagd
+oder der Fischerei haben sie die gleichen Rechte und Pflichten wie die Kantonspolizei. *
 3
 Die Regierung regelt die Aufgaben und Befugnisse der Jagdaufsichtsorgane. *
 Art. 45 *
@@ -640,17 +691,10 @@ Fallwild
 Fallwild gehört dem Kanton.
 2
 Über die Trophäe kann der Finder verfügen, wenn er das Fallwild ordnungsgemäss
-einem Wildhüter oder Jagdaufseher gemeldet hat.
+einem Wildhüter gemeldet hat. *
 3
 Das zuständige Amt überlässt das Fallwild in begründeten Fällen dem Finder. *
 
-1)
-
-SR 312.0
-
-13
-
-740.000
 10. Strafbestimmungen
 Art. 47 *
 Übertretungen kantonalen Rechts
@@ -660,7 +704,7 @@ und Verfügungen verstösst, wird mit Busse bis zu 20 000 Franken bestraft, sofe
 die Übertretung nicht bereits nach Bundesrecht geahndet wird. Versuch und Gehilfenschaft sind strafbar.
 2
 Soweit das Bundesrecht oder dieses Gesetz nichts anderes bestimmt, richtet sich
-das Verfahren nach der Strafprozessordnung 1) und der kantonalen Einführungsgesetzgebung2). *
+das Verfahren nach der Strafprozessordnung 2) und der kantonalen Einführungsgesetzgebung3). *
 Art. 47a *
 
 Ordnungsbussenverfahren
@@ -669,8 +713,19 @@ Ordnungsbussenverfahren
 Übertretungen können im Ordnungsbussenverfahren nach kantonalem Recht geahndet werden.
 Art. 47b *
 
+1)
+2)
+3)
+
 …
 
+SR 312.0
+SR 312.0
+BR 350.100
+
+15
+
+740.000
 Art. 47c *
 
 …
@@ -695,55 +750,53 @@ ein Jagdpatent erschlichen hat;
 c)
 eine schwere vorsätzliche Jagdrechtsübertretung begangen hat.
 2
-Der Entzug der Jagdberechtigung gemäss Absatz 1 dieser Bestimmung gilt nur für
-den Kanton.
+Der Entzug der Jagdberechtigung gemäss Absatz 1 gilt nur für die Jagdausübung
+im Kanton. *
 Art. 49 *
-
-1)
-2)
-
-14
-
-SR 312.0
-BR 350.100
 
 …
 
-740.000
 Art. 50 *
 Nichtabgabe der Abschussliste
 1
 Die Nichtabgabe oder die verspätete Abgabe der Abschussliste werden vom zuständigen Amt im Ordnungsbussenverfahren nach kantonalem Recht mit Busse bis zu
 200 Franken geahndet.
 Art. 51
-
-Widerrechtlich erlegtes Wild
-1. Grundsatz
+Widerrechtlich erlegtes Wild, Wildbretpreis *
 1
 Widerrechtlich erlegtes Wild verfällt dem Kanton und wird einem allfälligen Abschusskontingent angerechnet. *
 2
-Der fehlbare Jäger kann verpflichtet werden, das Tier ohne Haupt zu dem von der
-Regierung festgelegten Wildbretpreis zu übernehmen. *
+Der fehlbare Jäger hat widerrechtlich erlegtes Wild ohne Haupt zu dem von der Regierung festgelegten Wildbretpreis zu übernehmen. Dieser beträgt bis zu 12 Franken
+pro Kilogramm. Massgebend für die Abstufung des Wildbretpreises ist der Marktpreis der betreffenden Wildart. *
 Art. 52 *
-2. Wertersatz
+Wertersatz bei Vergehen *
 1
-Kann widerrechtlich erlegtes Wild nicht verwertet werden, hat der fehlbare Jäger
-dem Kanton Wertersatz zu leisten. Der Wertersatz für die einzelnen Wildarten wird
-von der Regierung festgelegt.
+Bei einer vorsätzlichen Widerhandlung gegen Artikel 17 Absatz 1 des eidgenössischen Jagdgesetzes1) hat der Täter einen Wertersatz bis zu 20 000 Franken zu bezahlen. Bei Fahrlässigkeit beträgt der Wertersatz bis zu 5000 Franken. *
 2
-Die Strafbehörde, welche die widerrechtliche Erlegung beurteilt, hat gleichzeitig
-auch über den Wertersatz zu befinden.
+Bei der Bemessung des Wertersatzes ist insbesondere zu berücksichtigen, ob der
+Täter eine jagdbare oder geschützte Wildart gefrevelt hat. *
+1)
+
+16
+
+SR 922.0
+
+740.000
 3
+
 …*
+Die Strafbehörde, welche über die Straftat urteilt, hat gleichzeitig auch über den
+Wertersatz zu befinden. *
+4
 
 11. Schluss- und Übergangsbestimmungen
 Art. 53
 Inkraftsetzung, Aufhebung bisherigen Rechts
 1
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes 1).
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes 2).
 2
 Auf diesen Zeitpunkt werden das Gesetz über die Jagd und den Wild- und Vogel schutz im Kanton Graubünden vom 4. November 1962, teilrevidiert am 14. Oktober
-19732), sowie die Bestimmungen aller anderen Erlasse, die mit dem vorliegenden
+19733), sowie die Bestimmungen aller anderen Erlasse, die mit dem vorliegenden
 Gesetz in Widerspruch stehen, aufgehoben.
 Art. 54 *
 
@@ -751,12 +804,12 @@ Art. 54 *
 
 Art. 55 *
 
-Änderung bisherigen Rechts3)
-
-1)
+Änderung bisherigen Rechts4)
 
 2)
+
 3)
+4)
 
 Die Regierung hat das Inkrafttreten wie folgt geregelt: 1. Das Gesetz über die Jagd und den
 Wildschutz im Kanton Graubünden vom 4. Juni 1989 wird mit Ausnahme der nachfolgenden Bestimmungen auf den 1. April 1990 in Kraft gesetzt. 2. Art. 7, 8, 13, 28, 46, 48 bis 52
@@ -766,7 +819,7 @@ und den Wild- und Vogelschutz im Kanton Graubünden vom 4. November 1962, teilre
 AGS 1963, 257; AGS 1974, 439; AGS 1986, 1626
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 
-15
+17
 
 740.000
 
@@ -834,7 +887,7 @@ Beschluss
 16.06.2010
 16.06.2010
 
-16
+18
 
 Inkrafttreten
 01.04.1990
@@ -1041,6 +1094,63 @@ Beschluss
 03.05.2011
 03.05.2011
 07.12.2011
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
 
 Inkrafttreten
 01.01.2011
@@ -1048,6 +1158,63 @@ Inkrafttreten
 01.06.2011
 01.06.2011
 01.01.2013
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
 
 Element
 Art. 47d
@@ -1055,6 +1222,63 @@ Art. 50
 Art. 21a Abs. 1, 1.
 Art. 21a Abs. 1, 6.
 Art. 7 Abs. 1, d)
+Art. 4 Abs. 1
+Art. 4a
+Art. 5 Abs. 4
+Art. 5a
+Art. 7 Abs. 1, g)
+Art. 9 Abs. 1, b)
+Art. 9 Abs. 1, c)
+Art. 11 Abs. 2, b)
+Art. 11 Abs. 2, d)
+Art. 12 Abs. 1
+Art. 13a Abs. 1
+Art. 13a Abs. 3
+Art. 13b
+Art. 13c
+Art. 13d
+Art. 14 Abs. 3
+Art. 15
+Art. 15 Abs. 3
+Art. 15 Abs. 5
+Art. 15 Abs. 6
+Art. 21a
+Art. 21a Abs. 1, 1.
+Art. 21a Abs. 1, 1., a)
+Art. 21a Abs. 1, 2.
+Art. 21a Abs. 1, 3.
+Art. 21a Abs. 1, 4., a)
+Art. 21a Abs. 1, 5., a)
+Art. 21a Abs. 1, 6., a)
+Art. 21a Abs. 1, 6., b)
+Art. 21a Abs. 1bis
+Art. 21a Abs. 2
+Art. 21a Abs. 3
+Art. 26
+Art. 26 Abs. 1
+Art. 26 Abs. 2
+Art. 29a
+Art. 29b
+Art. 29c
+Art. 31 Abs. 2
+Art. 31 Abs. 3
+Art. 33
+Art. 33 Abs. 1
+Art. 40 Abs. 1
+Art. 42 Abs. 1
+Art. 43
+Art. 44 Abs. 1, a)
+Art. 44 Abs. 1, b)
+Art. 44 Abs. 1, c)
+Art. 44 Abs. 2
+Art. 46 Abs. 2
+Art. 48 Abs. 2
+Art. 51
+Art. 51 Abs. 2
+Art. 52
+Art. 52 Abs. 1
+Art. 52 Abs. 2
+Art. 52 Abs. 4
 
 Änderung
 Titel geändert
@@ -1062,13 +1286,126 @@ totalrevidiert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 2010, 2410
 2010, 2410
--
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
 
-17
+19
 
 740.000
 
@@ -1079,64 +1416,64 @@ Erlasstitel
 Titel 1.
 Art. 2a
 Art. 4 Abs. 1
+Art. 4 Abs. 1
+Art. 4a
 Art. 5 Abs. 2, a)
 Art. 5 Abs. 3
 Art. 5 Abs. 4
+Art. 5 Abs. 4
+Art. 5a
 Art. 6 Abs. 2
 Art. 7 Abs. 1
 Art. 7 Abs. 1, d)
+Art. 7 Abs. 1, g)
 Art. 7 Abs. 2
 Art. 7 Abs. 3
 Art. 7 Abs. 4
 Art. 9 Abs. 1, a)
+Art. 9 Abs. 1, b)
+Art. 9 Abs. 1, c)
 Art. 9a
 Art. 11 Abs. 2
+Art. 11 Abs. 2, b)
+Art. 11 Abs. 2, d)
 Art. 11 Abs. 4
 Art. 11 Abs. 5
 Art. 12
+Art. 12 Abs. 1
 Art. 13 Abs. 1, a)
 Art. 13 Abs. 4
 Art. 13a
+Art. 13a Abs. 1
+Art. 13a Abs. 3
+Art. 13b
+Art. 13c
+Art. 13d
+Art. 14 Abs. 3
 Art. 14 Abs. 3
 Art. 14a
+Art. 15
+Art. 15 Abs. 3
+Art. 15 Abs. 5
+Art. 15 Abs. 6
 Art. 19
 Art. 21
 Art. 21a
+Art. 21a
 Art. 21a Abs. 1, 1.
+Art. 21a Abs. 1, 1.
+Art. 21a Abs. 1, 1., a)
+Art. 21a Abs. 1, 2.
+Art. 21a Abs. 1, 3.
+Art. 21a Abs. 1, 4., a)
+Art. 21a Abs. 1, 5., a)
 Art. 21a Abs. 1, 6.
-Art. 21b
-Art. 21c
-Art. 21d
-Art. 27 Abs. 2
-Art. 30 Abs. 1
-Art. 30 Abs. 2
-Art. 30 Abs. 3
-Art. 31 Abs. 2
-Art. 36 Abs. 1
-Art. 36 Abs. 2
-Art. 36 Abs. 3
-Art. 36 Abs. 4
-Art. 36a
-Art. 41
-Art. 42
-Art. 44 Abs. 1
-Art. 44 Abs. 2
-Art. 44 Abs. 3
-Art. 45
-Art. 46 Abs. 3
-Art. 47
-Art. 47 Abs. 2
-Art. 47a
-Art. 47b
-Art. 47c
-Art. 47d
-Art. 47d
-Art. 48
-Art. 49
-Art. 50
-Art. 51 Abs. 1
+Art. 21a Abs. 1, 6., a)
+Art. 21a Abs. 1, 6., b)
+Art. 21a Abs. 1bis
+Art. 21a Abs. 2
 
-18
+20
 
 Beschluss
 04.06.1989
@@ -1144,62 +1481,62 @@ Beschluss
 24.09.2006
 24.09.2006
 24.09.2006
+18.10.2016
+18.10.2016
 24.09.2006
 24.09.2006
 24.09.2006
+18.10.2016
+18.10.2016
 24.09.2006
 24.09.2006
 07.12.2011
+18.10.2016
 24.09.2006
 24.09.2006
 24.09.2006
 24.09.2006
+18.10.2016
+18.10.2016
+24.09.2006
+24.09.2006
+18.10.2016
+18.10.2016
 24.09.2006
 24.09.2006
 24.09.2006
+18.10.2016
 24.09.2006
 24.09.2006
 24.09.2006
-24.09.2006
-24.09.2006
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
 31.08.2006
+18.10.2016
+24.09.2006
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
 24.09.2006
 24.09.2006
 24.09.2006
-24.09.2006
+18.10.2016
 03.05.2011
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
 03.05.2011
-24.09.2006
-24.09.2006
-24.09.2006
-24.09.2006
-24.09.2006
-24.09.2006
-24.09.2006
-24.09.2006
-24.09.2006
-24.09.2006
-24.09.2006
-31.08.2006
-24.09.2006
-24.09.2006
-24.09.2006
-24.09.2006
-24.09.2006
-24.09.2006
-16.06.2010
-24.09.2006
-20.04.2004
-16.06.2010
-16.06.2010
-16.06.2010
-16.06.2010
-20.04.2004
-16.06.2010
-24.09.2006
-20.04.2004
-16.06.2010
-20.04.2004
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
 
 Inkrafttreten
 01.04.1990
@@ -1207,62 +1544,62 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
+01.05.2017
+01.05.2017
 01.01.2007
 01.01.2007
 01.01.2007
+01.05.2017
+01.05.2017
 01.01.2007
 01.01.2007
 01.01.2013
+01.05.2017
 01.01.2007
 01.01.2007
 01.01.2007
 01.01.2007
+01.05.2017
+01.05.2017
+01.01.2007
+01.01.2007
+01.05.2017
+01.05.2017
 01.01.2007
 01.01.2007
 01.01.2007
+01.05.2017
 01.01.2007
 01.01.2007
 01.01.2007
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.01.2007
+01.05.2017
+01.01.2007
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
 01.01.2007
 01.01.2007
 01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
+01.05.2017
 01.06.2011
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
 01.06.2011
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2011
-01.01.2007
-01.09.2004
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.09.2004
-01.01.2011
-01.01.2007
-01.09.2004
-01.01.2011
-01.09.2004
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
 
 Änderung
 Erstfassung
@@ -1272,7 +1609,12 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
 eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1280,40 +1622,314 @@ geändert
 aufgehoben
 aufgehoben
 geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
 totalrevidiert
+geändert
+geändert
+aufgehoben
+eingefügt
 geändert
 aufgehoben
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
 totalrevidiert
 totalrevidiert
 eingefügt
+Titel geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+
+AGS Fundstelle
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2006, 3322
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+
+740.000
+Element
+Art. 21a Abs. 3
+Art. 21b
+Art. 21c
+Art. 21d
+Art. 26
+Art. 26 Abs. 1
+Art. 26 Abs. 2
+Art. 27 Abs. 2
+Art. 29a
+Art. 29b
+Art. 29c
+Art. 30 Abs. 1
+Art. 30 Abs. 2
+Art. 30 Abs. 3
+Art. 31 Abs. 2
+Art. 31 Abs. 2
+Art. 31 Abs. 3
+Art. 33
+Art. 33 Abs. 1
+Art. 36 Abs. 1
+Art. 36 Abs. 2
+Art. 36 Abs. 3
+Art. 36 Abs. 4
+Art. 36a
+Art. 40 Abs. 1
+Art. 41
+Art. 42
+Art. 42 Abs. 1
+Art. 43
+Art. 44 Abs. 1
+Art. 44 Abs. 1, a)
+Art. 44 Abs. 1, b)
+Art. 44 Abs. 1, c)
+Art. 44 Abs. 2
+Art. 44 Abs. 2
+Art. 44 Abs. 3
+Art. 45
+Art. 46 Abs. 2
+Art. 46 Abs. 3
+Art. 47
+Art. 47 Abs. 2
+Art. 47a
+Art. 47b
+Art. 47c
+Art. 47d
+Art. 47d
+Art. 48
+Art. 48 Abs. 2
+Art. 49
+Art. 50
+Art. 51
+Art. 51 Abs. 1
+Art. 51 Abs. 2
+Art. 51 Abs. 2
+Art. 52
+Art. 52
+Art. 52 Abs. 1
+Art. 52 Abs. 2
+Art. 52 Abs. 3
+Art. 52 Abs. 4
+Art. 54
+Art. 55
+
+Beschluss
+18.10.2016
+24.09.2006
+24.09.2006
+24.09.2006
+18.10.2016
+18.10.2016
+18.10.2016
+24.09.2006
+18.10.2016
+18.10.2016
+18.10.2016
+24.09.2006
+24.09.2006
+24.09.2006
+24.09.2006
+18.10.2016
+18.10.2016
+18.10.2016
+18.10.2016
+24.09.2006
+24.09.2006
+24.09.2006
+31.08.2006
+24.09.2006
+18.10.2016
+24.09.2006
+24.09.2006
+18.10.2016
+18.10.2016
+24.09.2006
+18.10.2016
+18.10.2016
+18.10.2016
+24.09.2006
+18.10.2016
+24.09.2006
+16.06.2010
+18.10.2016
+24.09.2006
+20.04.2004
+16.06.2010
+16.06.2010
+16.06.2010
+16.06.2010
+20.04.2004
+16.06.2010
+24.09.2006
+18.10.2016
+20.04.2004
+16.06.2010
+18.10.2016
+20.04.2004
+20.04.2004
+18.10.2016
+20.04.2004
+18.10.2016
+18.10.2016
+18.10.2016
+20.04.2004
+18.10.2016
+20.04.2004
+24.09.2006
+
+Inkrafttreten
+01.05.2017
+01.01.2007
+01.01.2007
+01.01.2007
+01.05.2017
+01.05.2017
+01.05.2017
+01.01.2007
+01.05.2017
+01.05.2017
+01.05.2017
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.05.2017
+01.01.2007
+01.01.2007
+01.05.2017
+01.05.2017
+01.01.2007
+01.05.2017
+01.05.2017
+01.05.2017
+01.01.2007
+01.05.2017
+01.01.2007
+01.01.2011
+01.05.2017
+01.01.2007
+01.09.2004
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.09.2004
+01.01.2011
+01.01.2007
+01.05.2017
+01.09.2004
+01.01.2011
+01.05.2017
+01.09.2004
+01.09.2004
+01.05.2017
+01.09.2004
+01.05.2017
+01.05.2017
+01.05.2017
+01.09.2004
+01.05.2017
+01.09.2004
+01.01.2007
+
+Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
 geändert
 eingefügt
 eingefügt
 eingefügt
 geändert
 geändert
-geändert
 eingefügt
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 totalrevidiert
 totalrevidiert
 geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 totalrevidiert
+geändert
 geändert
 totalrevidiert
 geändert
@@ -1323,52 +1939,57 @@ aufgehoben
 eingefügt
 Titel geändert
 totalrevidiert
-aufgehoben
-totalrevidiert
 geändert
-
-AGS Fundstelle
-2006, 3322
-2006, 3322
-2010, 2410
-2010, 2410
-2010, 2410
-2010, 2410
-2010, 2410
-2010, 2410
-2010, 2410
--
-
-740.000
-Element
-Art. 51 Abs. 2
-Art. 52
-Art. 52 Abs. 3
-Art. 54
-Art. 55
-
-Beschluss
-20.04.2004
-20.04.2004
-20.04.2004
-20.04.2004
-24.09.2006
-
-Inkrafttreten
-01.09.2004
-01.09.2004
-01.09.2004
-01.09.2004
-01.01.2007
-
-Änderung
-eingefügt
+aufgehoben
 totalrevidiert
+Titel geändert
+geändert
+eingefügt
+geändert
+totalrevidiert
+Titel geändert
+geändert
+geändert
 aufgehoben
+eingefügt
 aufgehoben
 eingefügt
 
 AGS Fundstelle
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2006, 3322
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2010, 2410
+2017-002
+2010, 2410
+2010, 2410
+2010, 2410
+2010, 2410
+2010, 2410
+2017-002
+2010, 2410
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
+2017-002
 -
 
-19
+21
