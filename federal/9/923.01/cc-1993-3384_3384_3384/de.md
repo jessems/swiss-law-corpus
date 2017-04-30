@@ -5,17 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384"
 title: "Verordnung vom 24. November 1993 zum Bundesgesetz über die Fischerei (VBGF)"
 short: "VBGF"
 lang: "de"
-version: "2014-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20140301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20140301-de-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20170501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-923.01
-
 Verordnung
 zum Bundesgesetz über die Fischerei
+
+923.01
+
 (VBGF)
-vom 24. November 1993 (Stand am 1. März 2014)
+vom 24. November 1993 (Stand am 1. Mai 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4 Absätze 1 und 2, 5 Absatz 1, 6 Absatz 3 und 21 Absatz 1
@@ -38,14 +39,14 @@ Schonzeiten
 1 Die Schonzeiten für die unten aufgeführten Fische und Krebse betragen mindes-
 
 tens:
-Forellen (Salmo trutta, alle Unterarten)
+Wochen
+
+Forellen (Salmo trutta, Salmo cenerinus, Salmo marmoratus, Salmo rhodanensis, Salmo labrax)
 – in fliessenden Gewässern und in Stauhaltungen
 – in stehenden Gewässern
 Seesaibling (Salvelinus umbla)
 Felchen (Coregonus spp.)
 Äsche (Thymallus thymallus)
-
-Wochen
 
 16
 12
@@ -80,6 +81,8 @@ Fassung gemäss Ziff. I der V vom 8. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2
 
 Fischerei
 
+Wochen
+
 Alborella (Alburnus arborella)
 einheimische Krebse (Reptantia)
 
@@ -100,8 +103,9 @@ Art. 2
 Fangmindestmasse
 
 1 Die Fangmindestmasse betragen für:
+cm
 
-Forellen (Salmo trutta, alle Unterarten)
+Forellen (Salmo trutta, Salmo cenerinus, Salmo marmoratus, Salmo rhodanensis, Salmo labrax)
 – in grösseren stehenden Gewässern unter 800 m Meereshöhe
 – in den übrigen Gewässern
 Seesaibling (Salvelinus umbla)
@@ -110,8 +114,6 @@ Felchen (Coregonus spp.)
 Edelkrebs (Astacus astacus)
 Dohlenkrebs (Austropotamobius pallipes)
 Steinkrebs (Austropotamobius torrentium)
-
-cm
 
 35
 22
@@ -131,7 +133,22 @@ untermassige Fische einen möglichst kleinen Fanganteil ausmachen.
 4 Die Kantone können die Fangmindestmasse erhöhen und auf weitere Fisch- und
 
 Krebsarten ausdehnen. Sie sind dazu verpflichtet, wenn dies zur Wahrung der nachhaltigen Nutzung einheimischer Fisch- und Krebsbestände notwendig ist.
+
+10
+11
+
+2
+
+Fassung gemäss Ziff. I der V vom 22. März 2017, in Kraft seit 1. Mai 2017
+(AS 2017 2613).
+Fassung gemäss Ziff. I der V vom 22. März 2017, in Kraft seit 1. Mai 2017
+(AS 2017 2613).
+
+Bundesgesetz über die Fischerei. V
+
 Art. 2a12
+
+923.01
 
 Fangverbote
 
@@ -141,24 +158,7 @@ für die keine Schonzeiten oder Fangmindestmasse nach den Artikeln 1 oder 2 best
 2 Zurückversetzte oder beim Angeln festgestellte Lachse (Salmo salar) sind der
 kantonalen Fischereifachstelle unverzüglich zu melden.
 
-10
-11
-12
-
-2
-
-Fassung gemäss Anhang Ziff. 3 der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011
-(AS 2011 1955).
-Fassung gemäss Anhang Ziff. 3 der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011
-(AS 2011 1955).
-Eingefügt durch Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 3951).
-
-Bundesgesetz über die Fischerei. V
-
 Art. 313
-
-923.01
 
 Sonderfänge
 
@@ -191,33 +191,22 @@ Anforderungen an die Fangberechtigung
 Wer eine Berechtigung zum Fang von Fischen oder Krebsen erwerben will, muss
 nachweisen, dass er oder sie ausreichende Kenntnisse über Fische und Krebse und
 die tierschutzgerechte Ausübung der Fischerei hat.
-Art. 5b17
 
-Tierschutz bei der Fangausübung
-
-1 Abweichend von Artikel 100 Absatz 2 erster Satz TSchV18 müssen folgende zum
-
-Verzehr gefangene Fische nicht unverzüglich getötet werden:
-
+12
 13
 14
 15
 16
-17
 
-18
-
+Eingefügt durch Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 3951).
 Fassung gemäss Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 3951).
 SR 455.1
-Fassung des zweiten Satzes gemäss Anhang 6 Ziff. II 4 der Tierschutzverordnung vom 23.
-April 2008, in Kraft seit 1. Jan. 2009 (AS 2008 2985).
+Fassung des zweiten Satzes gemäss Anhang 6 Ziff. II 4 der Tierschutzverordnung vom
+23. April 2008, in Kraft seit 1. Jan. 2009 (AS 2008 2985).
 Eingefügt durch Ziff. I der V vom 8. Nov. 2000 (AS 2001 93). Fassung gemäss Ziff. I der
 V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2009 (AS 2006 3951).
-Eingefügt durch Ziff. I der V vom 8. Nov. 2000 (AS 2001 93). Fassung gemäss
-Anhang 6 Ziff. II 4 der Tierschutzverordnung vom 23. April 2008, in Kraft seit
-1. Jan. 2009 (AS 2008 2985).
-SR 455.1
 
 3
 
@@ -225,6 +214,13 @@ SR 455.1
 
 Fischerei
 
+Art. 5b17
+
+Tierschutz bei der Fangausübung
+
+1 Abweichend von Artikel 100 Absatz 2 erster Satz TSchV18 müssen folgende zum
+
+Verzehr gefangene Fische nicht unverzüglich getötet werden:
 a.
 
 Fische, die von Berufsfischerinnen und Berufsfischern sowie von Anglerinnen und Anglern, welche über einen Sachkundenachweis nach Artikel 5a
@@ -242,8 +238,7 @@ Ankunft im Betrieb zu töten.
 2 Beim Angeln zum Verzehr gefangene Fische, die den Schonbestimmungen nicht
 
 entsprechen und als nicht mehr lebensfähig beurteilt werden, müssen sofort getötet
-und zurückversetzt werden. Werden sie als lebensfähig beurteilt, so dürfen sie
-abweichend von Artikel 100 Absatz 2 erster Satz TSchV nicht getötet werden und
+und zurückversetzt werden. Werden sie als lebensfähig beurteilt, so dürfen sie abweichend von Artikel 100 Absatz 2 erster Satz TSchV nicht getötet werden und
 müssen ebenfalls sofort zurückversetzt werden.19
 3 Abweichend von Artikel 23 Absatz 1 Buchstabe b TSchV können die Kantone das
 
@@ -257,34 +252,38 @@ befestigt werden.20
 
 Seen und Stauhaltungen zulassen, dass Berufsfischerinnen und Berufsfischer sowie
 Anglerinnen und Angler, die über einen Sachkundenachweis nach Artikel 5a verfügen, Angeln mit Widerhaken verwenden. Bei interkantonalen Seen und Stauhaltungen streben die betroffenen Kantone eine übereinstimmende Regelung an.21
-Art. 5c22
 
-Bekämpfung von Tierseuchen
+17
 
-Die Kantone sorgen dafür, dass durch den Besatz von Fischen oder Krebsen keine
-Tierseuchen verbreitet werden.
-
+18
 19
 20
 21
-22
 
 4
 
+Eingefügt durch Ziff. I der V vom 8. Nov. 2000 (AS 2001 93). Fassung gemäss
+Anhang 6 Ziff. II 4 der Tierschutzverordnung vom 23. April 2008, in Kraft seit
+1. Jan. 2009 (AS 2008 2985).
+SR 455.1
 Fassung gemäss Ziff. III 2 der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009
 (AS 2009 2525).
 Fassung gemäss Ziff. III 2 der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009
 (AS 2009 2525).
 Fassung gemäss Ziff. I der V vom 29. Jan. 2014, in Kraft seit 1. März 2014
 (AS 2014 473).
-Eingefügt durch Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 3951).
 
 Bundesgesetz über die Fischerei. V
 
-Art. 5d23
+Art. 5c22
 
 923.01
+
+Bekämpfung von Tierseuchen
+
+Die Kantone sorgen dafür, dass durch den Besatz von Fischen oder Krebsen keine
+Tierseuchen verbreitet werden.
+Art. 5d23
 
 Strafbestimmung
 
@@ -331,17 +330,15 @@ weder als Köderfische noch als Speisefische oder -krebse genutzt werden.
 
 keine Fische oder Krebse gehalten werden, die als Köderfische oder als Speisefische
 oder -krebse genutzt werden.26
-5 Als Einsetzen gilt jedes Einbringen von Fischen und Krebsen in natürliche oder
 
-künstliche, öffentliche oder private Gewässer, einschliesslich Fischzuchtanlagen,
-Gartenteiche und Aquarien.27
-
+22
 23
 24
 25
 26
-27
 
+Eingefügt durch Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 3951).
 Eingefügt durch Anhang 6 Ziff. II 4 der Tierschutzverordnung vom 23. April 2008, in
 Kraft seit 1. Jan. 2009 (AS 2008 2985).
 SR 455
@@ -349,15 +346,18 @@ Fassung gemäss Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 3951).
 Fassung gemäss Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 3951).
-Eingefügt durch Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 3951).
 
 5
 
 923.01
-Art. 7
 
 Fischerei
+
+5 Als Einsetzen gilt jedes Einbringen von Fischen und Krebsen in natürliche oder
+
+künstliche, öffentliche oder private Gewässer, einschliesslich Fischzuchtanlagen,
+Gartenteiche und Aquarien.27
+Art. 7
 
 Bewilligungsvoraussetzungen
 
@@ -376,9 +376,8 @@ die notwendigen Massnahmen gegen das Entweichen getroffen werden;
 c.28 landesfremde Fische, die in Anhang 3 nicht aufgeführt sind, als Speisefische
 in geschlossenen Fischzuchtanlagen, deren allfälliger Auslauf in eine Kanalisation mit Anschluss an eine Abwasserreinigungsanlage mündet, eingesetzt
 werden;
-d.29 landesfremde Fische und Krebse nach Anhang 3 für öffentliche Ausstellungen und Zoos oder für die Forschung in Aquarien eingesetzt werden, aus
-denen sie nicht in ein anderes Gewässer entweichen können, und der allfällige Auslauf des Aquariums in eine Kanalisation mit Anschluss an eine
-Abwasserreinigungsanlage mündet.
+d.29 landesfremde Fische und Krebse nach Anhang 3 für öffentliche Ausstellungen und Zoos oder für die Forschung in Aquarien eingesetzt werden, aus denen sie nicht in ein anderes Gewässer entweichen können, und der allfällige
+Auslauf des Aquariums in eine Kanalisation mit Anschluss an eine Abwasserreinigungsanlage mündet.
 Art. 8
 
 Bewilligungsbefreiung
@@ -401,7 +400,9 @@ Fische zum Halten in Gartenteichen und Aquarienfische, die nicht in Anhang
 2 Ohne Bewilligung nach Artikel 6 Absatz 1 des Gesetzes dürfen eingesetzt wer-
 
 den:31
+a.
 
+27
 28
 29
 30
@@ -409,15 +410,10 @@ den:31
 
 6
 
-a.
-
 Fische und Krebse nach Anhang 1 in offene Gewässer, wenn ihr Einsatzort
 im gleichen Einzugsgebiet liegt wie ihr Herkunftsort;
-
-b.
-
-Fische und Krebse nach Anhang 1 in Fischzucht- und Fischhälterungsanlagen, wenn die notwendigen Massnahmen gegen das Entweichen getroffen werden;
-
+Eingefügt durch Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 3951).
 Fassung gemäss Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 3951).
 Fassung gemäss Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
@@ -429,12 +425,15 @@ Fassung gemäss Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
 
 Bundesgesetz über die Fischerei. V
 
-c.
-
 923.01
 
-Fische nach Anhang 2, wenn ihr Einsatzort innerhalb des erlaubten Einsatzbereichs liegt und die notwendigen Massnahmen gegen das Entweichen
-getroffen werden;
+b.
+
+Fische und Krebse nach Anhang 1 in Fischzucht- und Fischhälterungsanlagen, wenn die notwendigen Massnahmen gegen das Entweichen getroffen werden;
+
+c.
+
+Fische nach Anhang 2, wenn ihr Einsatzort innerhalb des erlaubten Einsatzbereichs liegt und die notwendigen Massnahmen gegen das Entweichen getroffen werden;
 
 d.32 Fische, die nicht in Anhang 3 aufgeführt sind, in Gartenteiche und Aquarien.
 3 Die Kantone können in Fällen nach Absatz 2 Buchstaben a–c Vorschriften über das
@@ -582,9 +581,9 @@ c.
 
 Berufs- und Angelfischerei.
 
-3
+3 Überdies
 
-Überdies teilen sie dem Bundesamt die Ergebnisse ihrer Erhebungen über die
+teilen sie dem Bundesamt die Ergebnisse ihrer Erhebungen über die
 Zusammensetzung der Fisch- und Krebsbestände sowie ihrer Massnahmen nach
 Artikel 9a mit.39
 Art. 11
@@ -627,30 +626,28 @@ Bewilligungspflicht nach Artikel 18 des Tierschutzgesetzes vom 16. Dezember
 
 die für die Erhebungen eingesetzt werden, dürfen nur mit
 Gleich- oder Impulsstrom betrieben werden.
-Art. 1242
-
-Finanzhilfen
-
-1 Bundesbeiträge werden gewährt an:
 
 39
 40
 41
-42
 
 Fassung gemäss Anhang 5 Ziff. 18 der Freisetzungsverordnung vom 10. Sept. 2008,
 in Kraft seit 1. Okt. 2008 (AS 2008 4377).
 SR 455
 Fassung gemäss Ziff. III der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3709).
-Fassung gemäss Ziff. I 24 der V vom 7. Nov. 2007 über Anpassungen des Verordnungsrechts an die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen
-Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
 
 9
 
 923.01
 
 Fischerei
+
+Art. 1242
+
+Finanzhilfen
+
+1 Bundesbeiträge werden gewährt an:
 
 a.
 
@@ -712,12 +709,15 @@ Fischerei in den schweizerischen Grenzgewässern nach Artikel 25 des Gesetzes
 a. Genfersee44:
 in der Beratenden Kommission durch eine vom Bund und je eine von den
 Kantonen Waadt, Wallis und Genf ernannte Person;
+42
 
 43
 44
 
 10
 
+Fassung gemäss Ziff. I 24 der V vom 7. Nov. 2007 über Anpassungen des Verordnungsrechts an die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen
+Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
 Eingefügt durch Ziff. I der V vom 10. Sept. 1997, in Kraft seit 15. Nov. 1997
 (AS 1997 2278).
 Abk. vom 20. Nov. 1980 zwischen dem Schweizerischen Bundesrat und der Regierung
@@ -775,9 +775,7 @@ Abk. vom 29. Juli 1991 zwischen dem Schweizerischen Bundesrat und der Regierung 
 Französischen Republik über die Ausübung der Fischerei und den Schutz des aquatischen
 Lebensraumes im Grenzabschnitt des Doubs (SR 0.923.22).
 Übereink. vom 5. Juli 1893 zwischen dem Schweizerischen Bundesrat und den
-Regierungen von Baden, Bayern, Liechtenstein, Österreich-Ungarn und Württemberg
-betreffend die Anwendung gleichartiger Bestimmungen für die Fischerei im Bodensee
-(Bregenzer Übereinkunft, SR 0.923.31).
+Regierungen von Baden, Bayern, Liechtenstein, Österreich-Ungarn und Württemberg betreffend die Anwendung gleichartiger Bestimmungen für die Fischerei im Bodensee (Bregenzer Übereinkunft, SR 0.923.31).
 Vertrag vom 2. Nov. 1977 zwischen der Schweizerischen Eidgenossenschaft und dem
 Land Baden-Württemberg über die Fischerei im Untersee und Seerhein (SR 0.923.411).
 Vertrag vom 2. Nov. 1977 zwischen der Schweizerischen Eidgenossenschaft und dem
@@ -846,7 +844,7 @@ Art. 1652
 12
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
 Aufgehoben durch Ziff. II 22 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. März 2000
 (AS 2000 703).
 
@@ -935,8 +933,7 @@ Aufhebung und Änderung bisherigen Rechts
 
 a.
 
-die Verordnung vom 8. Dezember 197560 zum Bundesgesetz über die
-Fischerei;
+die Verordnung vom 8. Dezember 197560 zum Bundesgesetz über die Fischerei;
 
 b.
 
@@ -988,8 +985,7 @@ Anhang 166
 (Art. 2a, 5, 5b, 6–8)
 
 Einheimische Arten von Fischen und Krebsen
-Name
-deutsch/lokal
+Name deutsch/lokal
 
 Acipenseridae:
 Atlantischer Stör
@@ -1007,6 +1003,7 @@ Steinbeisser,
 Dorngrundel
 Schlammpeitzger,
 Moorgrundel
+Cobite mascherato
 Coregonidae:
 Felchen (alle Taxa)
 Cottidae:
@@ -1031,7 +1028,7 @@ Sanguinerola italiana
 Elritze
 Bitterling
 Triotto
-
+Pigo
 66
 
 Name wissenschaftlich
@@ -1085,6 +1082,12 @@ Rhein (Raum Basel)
 
 0, E
 
+Sabanejewia larvata
+
+Ticino
+
+2
+
 Coregonus spp.
 
 seespezifisch
@@ -1123,7 +1126,7 @@ Rhein, Rhone, Doubs, Ticino
 Leucaspius delineatus
 Rhein
 Leuciscus leuciscus
-Rhein, Rhone, Doubs, Ticino
+Rhein, Rhone, Doubs
 Parachondrostoma toxostoma Doubs
 Phoxinus lumaireul
 Ticino
@@ -1132,6 +1135,8 @@ Rhein, Rhone, Doubs, Inn
 Rhodeus amarus
 Rhein
 Rutilus aula
+Ticino
+Rutilus pigus
 Ticino
 
 NG
@@ -1153,9 +1158,10 @@ DU
 NG
 2, E
 3
+3, E
 
-Fassung gemäss Anhang Ziff. 3 der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011
-(AS 2011 1955).
+Fassung gemäss Ziff. II der V vom 22. März 2017, in Kraft seit 1. Mai 2017
+(AS 2017 2613).
 
 15
 
@@ -1163,8 +1169,7 @@ Fassung gemäss Anhang Ziff. 3 der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011
 
 Fischerei
 
-Name
-deutsch/lokal
+Name deutsch/lokal
 
 Name wissenschaftlich
 
@@ -1172,7 +1177,6 @@ Natürliche Einzugsgebietea
 
 Gefährdungsstatusb
 
-Pigo
 Rotauge
 Rotfeder
 Scardola italiana
@@ -1182,7 +1186,6 @@ Strigione
 Strömer
 Schleie
 
-Rutilus pigus
 Rutilus rutilus
 Scardinius erythrophthalmus
 Scardinius hesperidicus
@@ -1192,7 +1195,6 @@ Telestes muticellus
 Telestes souffia
 Tinca tinca
 
-Ticino
 Rhein, Rhone, Doubs
 Rhein, Rhone, Doubs, Inn
 Ticino
@@ -1203,7 +1205,6 @@ Rhein, Rhone, Doubs
 Rhein, Rhone, Doubs, Ticino,
 Inn
 
-3, E
 NG
 NG
 DU
@@ -1225,18 +1226,18 @@ Gadidae:
 Lota lota
 Trüsche
 Gasterosteidae:
-Gasterosteus gymnurus
 Stichling
+Gasterosteus gymnurus
 Gobiidae:
-Ghiozzo
 Padogobius bonelli
+Ghiozzo
 Nemacheilidae:
 Schmerle, Bartgrundel Barbatula barbatula
 Percidae:
 Kaulbarsch
 Gymnocephalus cernua
-Flussbarsch, Egli
 Perca fluviatilis
+Flussbarsch, Egli
 
 Rhein, Rhone, Ticino
 
@@ -1262,7 +1263,11 @@ Piccola lampreda
 Salmonidae:
 Huchen
 Lachs
-Trota adriatica
+Adriatische Forelle
+Donauforelle
+Marmorataforelle
+Zebraforelle
+Atlantische Forelle
 Bachforelle
 
 Zingel asper
@@ -1284,45 +1289,53 @@ Ticino
 
 0, E
 2, E
-DU, E
+1, E
 
 Hucho hucho
 Salmo salar
-Salmo trutta cenerinus
-Salmo trutta fario
+Salmo cenerinus
+Salmo labrax
+Salmo marmoratus
+Salmo rhodanensis
+Salmo trutta
+Salmo trutta
+
+Inn
+Hochrhein
+Ticino
+Inn
+Ticino
+Doubs
 
 0, E
 0, E
-DU
+1
+1
+1
+3
 4
 
+Flussforelle
 Seeforelle
-Trota marmorata
-Truite zébrée
 Meerforelle
 Jaunet
 Tiefseesaibling
 Seesaibling
 Äsche
 
-Salmo trutta lacustris
-Salmo trutta marmoratus
-Salmo trutta rhodanensis
-Salmo trutta trutta
+Salmo trutta
+Salmo trutta
+Salmo trutta
 Salvelinus neocomensis
 Salvelinus profundus
 Salvelinus umbla
 Thymallus thymallus
 
-Inn
-Hochrhein
-Ticino
 Rhein, Rhone, Doubs, Ticino,
 Inn
+flussspezifisch
 seespezifisch
-Ticino
-Doubs
-Hochrhein
+Rhein
 Neuenburgersee
 Bodensee
 seespezifisch
@@ -1340,11 +1353,10 @@ Hochrhein, Aare,
 Jurarandseen, Bodensee
 
 2
+2
+0
+0
 1
-DU
-0
-0
-DU
 3
 3, E
 4, E
@@ -1353,20 +1365,14 @@ DU
 
 Bundesgesetz über die Fischerei. V
 
-Name
-deutsch/lokal
+Name deutsch/lokal
+
+Name wissenschaftlich
 
 Astacidae:
 Edelkrebs
 Dohlenkrebs
 Steinkrebs
-a
-
-b
-
-Name wissenschaftlich
-
-Natürliche Einzugsgebietea
 
 Astacus astacus
 Rhein, Rhone, Doubs, Inn
@@ -1374,18 +1380,25 @@ Austropotamobius pallipes
 Rhein, Rhone, Doubs, Ticino
 Austropotamobius torrentium Rhein
 
+a
+
+b
+
+Natürliche Einzugsgebietea
+
 Gefährdungsstatusb
 
 3, E
 2, E
 2, E
 
-Bei den Angaben «Rhein», «Rhone», «Doubs», «Ticino» und «Inn» handelt es sich
-jeweils um die schweizerischen hydrologischen Einzugsgebiete dieser Flüsse. Die Einzugsgebiete von Adda und Etsch werden nicht separat erwähnt, sie sind der Angabe
-«Ticino» gleichgestellt.
+Bei den Angaben «Rhein», «Rhone», «Doubs», «Ticino» und «Inn» handelt es sich jeweils
+um die schweizerischen hydrologischen Einzugsgebiete dieser Flüsse. Die Einzugsgebiete
+von Adda und Etsch werden nicht separat erwähnt, sie sind der Angabe «Ticino» gleichgestellt.
 Gefährdungsstatus: 0 = ausgestorben, 1 = vom Aussterben bedroht, 2 = stark gefährdet,
-3 = gefährdet, 4 = potenziell gefährdet, NG = nicht gefährdet, DU = Datenlage ungenügend, E = europäisch geschützt nach Berner Konvention, S = europäisch stark geschützt
-nach Berner Konvention.
+3 = gefährdet, 4 = potenziell gefährdet, NG = nicht gefährdet, DU = Datenlage ungenügend,
+E = europäisch geschützt nach Berner Konvention, S = europäisch stark geschützt nach
+Berner Konvention.
 
 17
 
@@ -1403,8 +1416,6 @@ deutsch/lokal
 
 Name wissenschatlich
 
-erlaubter Einsatzbereich
-
 Regenbogenforelle
 
 Oncorhynchus mykiss
@@ -1413,68 +1424,69 @@ Kanad. Seeforelle,
 Amerik. Seesaibling
 Bachsaibling
 
-Salvelinus namaycush
-
 Zander
 
-Sander lucioperca
+Koi, Spiegelkarpfen
+und ähnliche Zuchtformen
+Karausche
+Goldfisch
+Silberkarausche,
+Giebel
+Goldorfe
+
+67
+
+18
+
+erlaubter Einsatzbereich
 
 Fischzucht- und Fischhälterungsanlagen; Bergseen und alpine Stauseen
 ohne freie Fischwanderung in den
 Ober- und Unterlauf; künstliche
 stehende Gewässer, die speziell für
 fischereiliche Zwecke angelegt wurden
+Salvelinus namaycush
 Fischzucht- und Fischhälterungsanlagen; Bergseen und alpine Stauseen
+Salvelinus fontinalis
 Fischzucht- und Fischhälterungsanlagen; für Bachforellen ungeeignete
 Gewässer, in denen Bachsaiblinge
 bereits vorkommen und nicht zu
 unerwünschten Auswirkungen auf die
 Tier- und Pflanzenwelt führen
+Sander lucioperca
 Fischzucht- und Fischhälterungsanlagen; Gewässer, in denen Zander
 bereits vorkommen und nicht zu
 unerwünschten Auswirkungen auf die
 Tier- und Pflanzenwelt führen
-
-Koi, Spiegelkarpfen
-und ähnliche Zuchtformen
-Karausche
-Goldfisch
-Silberkarausche
-Giebel
-
-Cyprinus carpio
-(Zuchtformen)
-
-67
-
-18
-
-Salvelinus fontinalis
-
+Cyprinus carpio (Zuchtformen)Fischzucht- und Fischhälterungsanlagen; kleine künstliche stehende
+Gewässer
 Carassius carassius
+Fischzucht- und Fischhälterungsanlagen; kleine künstliche stehende
+Gewässer
 Carassius auratus
+Fischzucht- und Fischhälterungsanlagen; kleine künstliche stehende
+Gewässer
 Carassius gibelio
-Leuciscus idus
-(Zuchtform)
-
+Fischzucht- und Fischhälterungsanlagen; kleine künstliche stehende
+Gewässer
+Leuciscus idus (Zuchtform)
 Fischzucht- und Fischhälterungsanlagen; kleine künstliche stehende
 Gewässer
 
-Fassung gemäss Anhang Ziff. 3 der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011
-(AS 2011 1955).
+Fassung gemäss Ziff. II der V vom 22. März 2017, in Kraft seit 1. Mai 2017
+(AS 2017 2613).
 
 923.01
 
 Bundesgesetz über die Fischerei. V
 
 Anhang 368
-(Art. 7, 8 und 9)
+(Art. 7, 8 und 9a)
 
-Arten, Rassen und Varietäten von Fischen
-und Krebsen, deren Anwesenheit als unerwünschte
-Veränderung der Fauna gilt
-Name
-deutsch/lokal
+Arten, Rassen und Varietäten von Fischen und Krebsen,
+deren Anwesenheit als unerwünschte Veränderung der Fauna
+gilt
+Name deutsch/lokal
 
 Name wissenschaftlich
 
@@ -1487,8 +1499,13 @@ Katzenwels, Zwergwels
 Sonnenbarsch
 Forellenbarsch
 Schwarzbarsch
-Krebse ohne Edelkrebs, Dohlenkrebs und
-Steinkrebs
+Schwarzmund-Grundel
+Kesslergrundel
+Flussgrundel
+Nackthalsgrundel
+Marmorierte Süsswassergrundel
+Krebse ohne Edelkrebs, Dohlenkrebs
+und Steinkrebs
 
 Umbra spp.
 Pseudorasbora parva
@@ -1499,12 +1516,18 @@ Ameiurus spp.
 Lepomis gibbosus
 Micropterus salmoides
 Micropterus dolomieu
-Reptantia ohne Astacus astacus, Austropotamobius pallipes und Austropotamobius torrentium
+Neogobius melanostomus
+Neogobius kessleri
+Neogobius fluviatilis
+Neogobius gymnotrachelus
+Proterorhinus semilunaris
+Reptantia ohne Astacus astacus, Austropotamobius pallipes und Austropotamobius
+torrentium
 
 68
 
-Fassung gemäss Anhang Ziff. 3 der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011
-(AS 2011 1955).
+Fassung gemäss Ziff. II der V vom 22. März 2017, in Kraft seit 1. Mai 2017
+(AS 2017 2613).
 
 19
 
@@ -1545,10 +1568,8 @@ ein. Sie enthält:
 a.
 
 eine Liste der Wasserkraftwerke, deren Inhaber Massnahmen nach Artikel 10
-des Gesetzes treffen müssen, mit Angaben über die zu treffenden
-Sanierungsmassnahmen und die Fristen, innert welcher die Massnahmen
-geplant und umgesetzt werden müssen. Die Fristen richten sich nach der
-Dringlichkeit der Sanierung;
+des Gesetzes treffen müssen, mit Angaben über die zu treffenden Sanierungsmassnahmen und die Fristen, innert welcher die Massnahmen geplant
+und umgesetzt werden müssen. Die Fristen richten sich nach der Dringlichkeit der Sanierung;
 
 b.
 
@@ -1559,8 +1580,8 @@ c.
 
 für Wasserkraftwerke, bei denen die zu treffenden Sanierungsmassnahmen
 aufgrund von besonderen Verhältnissen noch nicht definitiv festgelegt werden können: eine Frist, innert welcher der Kanton festlegt, ob und gegebenenfalls welche Sanierungsmassnahmen bis wann geplant und umgesetzt
-werden müssen. Besondere Verhältnisse liegen insbesondere vor, wenn mehrere Wasserkraftwerke im gleichen Einzugsgebiet die wesentliche
-Beeinträchtigung verursachen und die Anteile der wesentlichen Beeinträchtigung den einzelnen Wasserkraftwerken noch nicht zugeordnet werden können.
+werden müssen. Besondere Verhältnisse liegen insbesondere vor, wenn mehrere Wasserkraftwerke im gleichen Einzugsgebiet die wesentliche Beeinträchtigung verursachen und die Anteile der wesentlichen Beeinträchtigung
+den einzelnen Wasserkraftwerken noch nicht zugeordnet werden können.
 
 Fassung gemäss Anhang Ziff. 3 der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011
 (AS 2011 1955).

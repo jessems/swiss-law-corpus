@@ -5,17 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384"
 title: "Ordinanza del 24 novembre 1993 concernente la legge federale sulla pesca (OLFP)"
 short: "OLFP"
 lang: "it"
-version: "2014-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20140301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20140301-it-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20170501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-923.01
-
 Ordinanza
 concernente la legge federale sulla pesca
+
+923.01
+
 (OLFP)
-del 24 novembre 1993 (Stato 1° marzo 2014)
+del 24 novembre 1993 (Stato 1° maggio 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4 capoversi 1 e 2, 5 capoverso 1, 6 capoverso 3 e 21 capoverso 1
@@ -39,21 +40,17 @@ Art. 1
 Divieti di pesca
 
 1 Per i pesci e i gamberi di cui appresso il divieto di pesca dura almeno:
+Settimane
 
-Trota (Salmo trutta, tutte le sottospecie)
+Trota (Salmo trutta, Salmo cenerinus, Salmo marmoratus,
+Salmo rhodanensis, Salmo labrax)
 – in acque correnti e in bacini d’accumulazione
 – in acque stagnanti
 Salmerino alpino (Salvelinus umbla)
-Coregone (Coregonus spp.)
-Temolo (Thymallus thymallus)
-
-Settimane
 
 16
 12
 8
-6
-10
 
 RU 1993 3384
 1
@@ -85,9 +82,13 @@ Pesca
 
 Settimane
 
+Coregone (Coregonus spp.)
+Temolo (Thymallus thymallus)
 Alborella (Alburnus arborella)
 Gamberi indigeni (Reptantia)
 
+6
+10
 4
 40.10
 
@@ -108,19 +109,19 @@ Lunghezze minime
 1 I pesci e i gamberi elencati qui sotto non possono essere pescati se non hanno
 
 raggiunto almeno la lunghezza seguente:
-Trota (Salmo trutta, tutte le sottospecie)
-– in specchi d’acqua stagnante di una certa dimensione, ad
-altitudine inferiore a 800 m
+cm
+
+Trota (Salmo trutta, Salmo cenerinus, Salmo marmoratus,
+Salmo rhodanensis, Salmo labrax)
+– in specchi d’acqua stagnante di una certa dimensione,
+ad altitudine inferiore a 800 m
 – in altre acque
 Salmerino alpino (Salvelinus umbla)
 Coregone (Coregonus spp.)
 Temolo (Thymallus thymallus)
 Gambero europeo o dai piedi rossi (Astacus astacus)
-Gambero di fiume o dai piedi bianchi (Austropotamobius
-pallipes)
+Gambero di fiume o dai piedi bianchi (Austropotamobius pallipes)
 Gambero di torrente (Austropotamobius torrentium)
-
-cm
 
 35
 22
@@ -141,6 +142,21 @@ che i pesci sotto misura rappresentino una parte possibilmente piccola delle cat
 
 beri. Sono obbligati a farlo, se la tutela dello sfruttamento a lungo termine dei pesci
 e gamberi indigeni lo esige.
+
+10
+11
+
+2
+
+Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017
+(RU 2017 2613).
+Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017
+(RU 2017 2613).
+
+923.01
+
+LF sulla pesca. O
+
 Art. 2a12
 
 Divieti di pesca
@@ -149,23 +165,6 @@ Divieti di pesca
 
 sono stati fissati né divieti di pesca né lunghezze minime ai sensi degli articoli 1 e 2
 non possono essere pescati.
-
-10
-11
-12
-
-2
-
-Nuovo testo giusta il n. 3 dell’all. all’O del 4 mag. 2011, in vigore dal 1° giu. 2011
-(RU 2011 1955).
-Nuovo testo giusta il n. 3 dell’all. all’O del 4 mag. 2011, in vigore dal 1° giu. 2011
-(RU 2011 1955).
-Introdotto dal n. I dell’O del 30 ago. 2006, in vigore dal 1° gen. 2007 (RU 2006 3951).
-
-Legge federale sulla pesca. O
-
-923.01
-
 2 I salmoni (Salmo salar) rimessi in acqua o rilevati durante l’attività di pesca vanno
 
 segnalati senza indugio all’Ufficio cantonale della pesca.
@@ -203,6 +202,28 @@ Requisiti per il rilascio della licenza di pesca
 Chi intende acquistare una licenza di pesca per pesci o gamberi deve dimostrare di
 possedere conoscenze sufficienti sui pesci e sui gamberi, nonché sul rispetto della
 protezione degli animali nell’ambito dell’esercizio della pesca.
+
+12
+13
+14
+15
+16
+
+Introdotto dal n. I dell’O del 30 ago. 2006, in vigore dal 1° gen. 2007 (RU 2006 3951).
+Nuovo testo giusta il n. I dell’O del 30 ago. 2006, in vigore dal 1° gen. 2007
+(RU 2006 3951).
+RS 455.1
+Nuovo testo della prima parte del per. giusta il n. II 4 dell’all. 6 all’O del 23 apr. 2008
+sulla protezione degli animali, in vigore dal 1° gen. 2009 (RU 2008 2985).
+Introdotto dal n. I dell’O dell’8 nov. 2000 (RU 2001 93). Nuovo testo giusta n. I dell’O
+del 30 ago. 2006, in vigore dal 1° gen. 2009 (RU 2006 3951).
+
+3
+
+923.01
+
+Pesca
+
 Art. 5b17
 
 Protezione degli animali nell’esercizio della pesca
@@ -211,36 +232,12 @@ Protezione degli animali nell’esercizio della pesca
 
 consumo non devono essere uccisi immediatamente:
 a.
-13
-14
-15
-16
-17
-
-18
 
 i pesci che, catturati da pescatori professionisti o da pescatori con la lenza
 titolari di un attestato di competenza secondo l’articolo 5a, sono detenuti per
-Nuovo testo giusta il n. I dell’O del 30 ago. 2006, in vigore dal 1° gen. 2007
-(RU 2006 3951).
-RS 455.1
-Nuovo testo della prima parte del per. giusta il n. II 4 dell’all. 6 all’O del 23 apr. 2008
-sulla protezione degli animali, in vigore dal 1° gen. 2009 (RU 2008 2985).
-Introdotto dal n. I dell’O dell’8 nov. 2000 (RU 2001 93). Nuovo testo giusta n. I dell’O
-del 30 ago. 2006, in vigore dal 1° gen. 2009 (RU 2006 3951).
-Introdotto dal n. I dell’O dell’8 nov. 2000 (RU 2001 93). Nuovo testo giusta il n. II 4
-dell’all. 6 all’O del 23 apr. 2008 sulla protezione degli animali, in vigore dal 1° gen. 2009
-(RU 2008 2985).
-RS 455.1
-
-3
-
-923.01
-
-Pesca
-
 un breve periodo; è necessario che essi non soffrano per le condizioni di
 detenzione;
+
 b.
 
 i pesci catturati da pescatori professionisti se l’uccisione immediata non è
@@ -270,22 +267,21 @@ Art. 5c22
 Lotta contro le epizoozie
 
 I Cantoni provvedono affinché il ripopolamento con pesci o gamberi non contribuisca alla diffusione di epizoozie.
-Art. 5d23
 
-Disposizione penale
+17
 
-Le infrazioni all’articolo 5b sono punite in applicazione dell’articolo 26 della legge
-del 16 dicembre 200524 sulla protezione degli animali.
-
+18
 19
 20
 21
 22
-23
-24
 
 4
 
+Introdotto dal n. I dell’O dell’8 nov. 2000 (RU 2001 93). Nuovo testo giusta il n. II 4
+dell’all. 6 all’O del 23 apr. 2008 sulla protezione degli animali, in vigore dal 1° gen. 2009
+(RU 2008 2985).
+RS 455.1
 Nuovo testo giusta il n. III 2 dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009
 (RU 2009 2525).
 Nuovo testo giusta il n. III 2 dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009
@@ -293,13 +289,17 @@ Nuovo testo giusta il n. III 2 dell’O del 13 mag. 2009, in vigore dal 1° lug.
 Nuovo testo giusta il n. I dell’O del 29 gen. 2014, in vigore dal 1° mar. 2014
 (RU 2014 473).
 Introdotto dal n. I dell’O del 30 ago. 2006, in vigore dal 1° gen. 2007 (RU 2006 3951).
-Introdotto dal n. II 4 dell’all. 6 all’O del 23 apr. 2008 sulla protezione degli animali,
-in vigore dal 1° gen. 2009 (RU 2008 2985).
-RS 455
-
-Legge federale sulla pesca. O
 
 923.01
+
+LF sulla pesca. O
+
+Art. 5d23
+
+Disposizione penale
+
+Le infrazioni all’articolo 5b sono punite in applicazione dell’articolo 26 della legge
+del 16 dicembre 200524 sulla protezione degli animali.
 
 Sezione 2:
 Autorizzazione all’importazione e all’immissione di pesci
@@ -351,21 +351,15 @@ Condizioni per il rilascio dell’autorizzazione
 Di regola le condizioni di cui all’articolo 6 capoverso 2 della legge sono adempite,
 se:
 
+23
+24
 25
 26
 27
 
-a.
-
-si reintroducono nel loro bacino imbrifero pesci e gamberi che secondo
-l’allegato 1 sono estinti e questo non comporta una minaccia per le specie
-indigene;
-
-b.
-
-si immettono, come pesci e gamberi commestibili, varietà di pesci e gamberi
-secondo gli allegati 1 e 2 in impianti di piscicoltura e si prendono le necessarie misure per impedirne la fuga;
-
+Introdotto dal n. II 4 dell’all. 6 all’O del 23 apr. 2008 sulla protezione degli animali,
+in vigore dal 1° gen. 2009 (RU 2008 2985).
+RS 455
 Nuovo testo giusta il n. I dell’O del 30 ago. 2006, in vigore dal 1° gen. 2007
 (RU 2006 3951).
 Nuovo testo giusta il n. I dell’O del 30 ago. 2006, in vigore dal 1° gen. 2007
@@ -377,6 +371,17 @@ Introdotto dal n. I dell’O del 30 ago. 2006, in vigore dal 1° gen. 2007 (RU 2
 923.01
 
 Pesca
+
+a.
+
+si reintroducono nel loro bacino imbrifero pesci e gamberi che secondo
+l’allegato 1 sono estinti e questo non comporta una minaccia per le specie
+indigene;
+
+b.
+
+si immettono, come pesci e gamberi commestibili, varietà di pesci e gamberi
+secondo gli allegati 1 e 2 in impianti di piscicoltura e si prendono le necessarie misure per impedirne la fuga;
 
 c.28 si immettono, come pesci commestibili, pesci di altri Paesi, non menzionati
 nell’allegato 3, in impianti di piscicoltura chiusi il cui eventuale scarico
@@ -421,10 +426,6 @@ della regione della loro immissione autorizzata e se si prendono le necessarie
 misure per impedirne la fuga;
 
 d.32 in stagni da giardino e in acquari, i pesci che non figurano nell’allegato 3.
-3 Nei casi secondo il capoverso 2 lettere a–c, i Cantoni possono emanare prescrizioni
-
-sull’immissione, se ciò è necessario per conservare razze locali o per tutelare lo
-sfruttamento della pesca a lungo termine.
 
 28
 29
@@ -445,11 +446,15 @@ Nuovo testo giusta il n. I dell’O del 30 ago. 2006, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del 30 ago. 2006, in vigore dal 1° gen. 2007
 (RU 2006 3951).
 
-Legge federale sulla pesca. O
-
-Art. 9
-
 923.01
+
+LF sulla pesca. O
+
+3 Nei casi secondo il capoverso 2 lettere a–c, i Cantoni possono emanare prescrizioni
+
+sull’immissione, se ciò è necessario per conservare razze locali o per tutelare lo
+sfruttamento della pesca a lungo termine.
+Art. 9
 
 Procedura
 
@@ -488,24 +493,12 @@ alle disposizioni dell’articolo 83b LPAc.
 2 Presentano all’Ufficio federale una pianificazione delle misure secondo la proce-
 
 dura descritta nell’allegato 4.
-3 I detentori di centrali idroelettriche devono consentire l’accesso all’autorità incari-
-
-cata della pianificazione e fornire le informazioni richieste, in particolare per quanto
-riguarda:
 
 33
 34
 35
 36
 37
-
-a.
-
-le parti dell’impianto che incidono sui biotopi della fauna acquatica;
-
-b.
-
-l’esercizio degli impianti, qualora incida sui biotopi della fauna acquatica;
 
 RS 453.0
 Nuovo testo giusta il n. II 6 dell’all. all’O del 4 set. 2013 sulla circolazione delle specie di
@@ -522,6 +515,18 @@ Introdotta dal n. 3 dell’all. all’O del 4 mag. 2011, in vigore dal 1° giu. 
 923.01
 
 Pesca
+
+3 I detentori di centrali idroelettriche devono consentire l’accesso all’autorità incari-
+
+cata della pianificazione e fornire le informazioni richieste, in particolare per quanto
+riguarda:
+a.
+
+le parti dell’impianto che incidono sui biotopi della fauna acquatica;
+
+b.
+
+l’esercizio degli impianti, qualora incida sui biotopi della fauna acquatica;
 
 c.
 
@@ -567,6 +572,11 @@ pesci e gamberi che godono del grado di protezione 1–3.
 2 Comunicano all’Ufficio federale, entro la fine di agosto, il numero di catture e di
 
 immissioni di pesci e di gamberi dell’anno precedente. I dati vanno suddivisi secondo:
+
+38
+
+8
+
 a.
 
 laghi e corsi d’acqua;
@@ -579,24 +589,16 @@ c.
 
 pesca professionale e pesca con la lenza.
 
+RS 730.01
+
+923.01
+
+LF sulla pesca. O
+
 3 Inoltre comunicano all’Ufficio federale i risultati dei loro rilevamenti sulla compo-
 
 sizione delle popolazioni di pesci e di gamberi, nonché delle misure adottate secondo l’articolo 9a.39
-
-38
-39
-
-8
-
-RS 730.01
-Nuovo testo giusta il n. 18 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
-
-Legge federale sulla pesca. O
-
 Art. 11
-
-923.01
 
 Rilevamenti sulle popolazioni di pesci e di gamberi
 
@@ -661,25 +663,17 @@ l’informazione dell’intera popolazione o di un’intera regione linguistica.
 
 2 Le aliquote di sussidio ammontano a un massimo del:
 
+a.
+
+39
 40
 41
 42
 
-a.
-
 40 per cento per l’adempimento di convenzioni internazionali sulla pesca;
 
-b.
-
-40 per cento per i progetti che interessano le specie di pesci e gamberi con
-un grado di protezione da 0 a 2, servono per migliorare gli habitat o hanno
-carattere di progetti pilota;
-
-c.
-
-25 per cento per i progetti che interessano le specie di pesci e gamberi con i
-gradi di protezione 3 e 4 o servono per informare la popolazione.
-
+Nuovo testo giusta il n. 18 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
+nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 RS 455
 Nuovo testo giusta il n. III dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3709).
@@ -692,6 +686,17 @@ in vigore dal 1° gen. 2008 (RU 2007 5823).
 923.01
 
 Pesca
+
+b.
+
+40 per cento per i progetti che interessano le specie di pesci e gamberi con
+un grado di protezione da 0 a 2, servono per migliorare gli habitat o hanno
+carattere di progetti pilota;
+
+c.
+
+25 per cento per i progetti che interessano le specie di pesci e gamberi con i
+gradi di protezione 3 e 4 o servono per informare la popolazione.
 
 3 La Confederazione non concede sussidi:
 
@@ -745,7 +750,6 @@ c.
 Lago Superiore di Costanza46:
 nella Conferenza internazionale dei plenipotenziari, da una persona nominata dalla Confederazione e, per ciascuno dei Cantoni San Gallo e Turgovia,
 da una persona da essi nominata;
-
 Introdotto dal n. I dell’O del 10 set. 1997, in vigore dal 15 nov. 1997 (RU 1997 2278).
 Acc. del 20 nov. 1980 tra il Consiglio federale svizzero e il Governo della Repubblica
 francese sulla pesca nel Lago Lemano (RS 0.923.21).
@@ -756,7 +760,7 @@ Conv. del 5 lug.1893 tra il Consiglio federale svizzero e i Governi del Baden, d
 Baviera, del Liechtenstein, dell’Austria-Ungheria e del Württemberg che stabilisce
 disposizioni uniformi per la pesca nel Lago di Costanza (Conv. di Bregenz, RS 0.923.31).
 
-Legge federale sulla pesca. O
+LF sulla pesca. O
 
 923.01
 
@@ -819,7 +823,7 @@ nel bacino del Reno (RS 0.923.414).
 Conv. del 19 mar. 1986 tra la Confederazione Svizzera e la Repubblica Italiana per la
 pesca nelle acque italo-svizzere (RS 0.923.51).
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937).
 
 11
 
@@ -877,9 +881,9 @@ Abrogato dal n. II 22 dell’O del 2 feb. 2000 relativa alla legge federale sul 
 e la semplificazione delle procedure d’approvazione dei piani, con effetto dal
 1° mar. 2000 (RU 2000 703).
 
-Legge federale sulla pesca. O
-
 923.01
+
+LF sulla pesca. O
 
 Sezione 4a:53 Esecuzione
 Art. 17a
@@ -999,7 +1003,7 @@ Originario art. 14.
 
 923.01
 
-Legge federale sulla pesca. O
+LF sulla pesca. O
 
 Allegato 166
 (art. 2a, 5, 5b, 6–8)
@@ -1010,8 +1014,8 @@ Nome italiano/locale
 Nome scientifico
 
 Acipenseridae:
-Storione comune
 Acipenser sturio
+Storione comune
 Anguillidae:
 Anguilla
 Anguilla anguilla
@@ -1019,10 +1023,10 @@ Blenniidae:
 Salaria fluviatilis
 Cagnetta
 Clupeidae:
-Agone
 Alosa agone
-Alosa alosa
+Agone
 Alosa
+Alosa alosa
 Cheppia
 Alosa fallax
 Cobitidae:
@@ -1032,6 +1036,8 @@ Cobite comune
 Cobitis taenia
 Misgurnus fossilis
 Cobite di stagno
+Cobite mascherato
+Sabanejewia larvata
 Coregonidae:
 Coregone (tutti i taxa) Coregonus spp.
 Cottidae:
@@ -1058,7 +1064,7 @@ Sanguinerola
 Rodeo amaro
 Triotto
 Pigo
-Leucisco rosso
+Gardon
 Scardola
 66
 
@@ -1087,17 +1093,21 @@ Ticino
 Ticino
 Reno
 Reno (Regione di Basilea)
+Ticino
 
 DI
 3, E
 0, E
+2
 
 Specifico dei laghi
 
 4, E
 
-Reno, Rodano, Doubs, Ticino, 4
-Inn
+Reno, Rodano, Doubs,
+Ticino, Inn
+
+4
 
 Abramis brama
 Reno, Rodano, Doubs
@@ -1137,7 +1147,8 @@ Leucaspius delineatus
 Reno
 4, E
 Leuciscus leuciscus
-Reno, Rodano, Doubs, Ticino NM
+Reno, Rodano, Doubs
+NM
 Parachondrostoma toxostoma Doubs
 1, E
 Phoxinus lumaireul
@@ -1158,11 +1169,11 @@ Ticino
 Rutilus rutilus
 Reno, Rodano, Doubs
 NM
-NM
 Scardinius erythrophthalmus Reno, Rodano, Doubs, Inn
+NM
 
-Nuovo testo giusta il n. 3 dell’all. all’O del 4 mag. 2011, in vigore dal 1° giu. 2011
-(RU 2011 1955).
+Nuovo testo giusta il n. II dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017
+(RU 2017 2613).
 
 15
 
@@ -1175,6 +1186,9 @@ Nome italiano/locale
 Nome scientifico
 
 Bacini imbriferi naturalia
+
+Grado di
+protezioneb
 
 Scardola italiana
 Cavedano
@@ -1191,25 +1205,29 @@ Telestes souffia
 Tinca tinca
 
 Ticino
-DI
 Reno, Rodano, Doubs
+Ticino
+Ticino
+Reno, Rodano, Doubs
+Reno, Rodano, Doubs,
+Ticino, Inn
+
+DI
 NM
-Ticino
 DI
-Ticino
 3, E
-Reno, Rodano, Doubs
 3, E
-Reno, Rodano, Doubs, Ticino, NM
-Inn
+NM
 
 Esocidae:
 Luccio
 
 Esox lucius
 
-Reno, Rodano, Doubs, Ticino, NM
-Inn
+Reno, Rodano, Doubs,
+Ticino, Inn
+
+NM
 
 Lota lota
 
@@ -1239,11 +1257,48 @@ Gymnocephalus cernua
 Perca fluviatilis
 
 Reno, Rodano
-NM
-Reno, Rodano, Doubs, Ticino, NM
-Inn
+Reno, Rodano, Doubs,
+Ticino, Inn
 Doubs
-1, S
+
+NM
+NM
+
+Alto Reno
+Reno, Doubs
+Ticino
+
+0, E
+2, E
+1, E
+
+Inn
+Alto Reno
+Ticino
+Inn
+Ticino
+Doubs
+
+0, E
+0, E
+1
+1
+1
+3
+
+Reno, Rodano, Doubs,
+Ticino, Inn
+Specifico dei grandi corsi
+d’acqua
+Specifico dei laghi
+Reno
+Lago di Neuchâtel
+Lago di Costanza
+Specifico dei laghi
+Reno, Rodano, Doubs,
+Ticino, Inn
+
+4
 
 Gadidae:
 Bottatrice
@@ -1271,59 +1326,29 @@ Salmone del Danubio Hucho hucho
 Salmone
 Salmo salar
 Trota adriatica
-Salmo trutta cenerinus
-Trota di ruscello
-Salmo trutta fario
+Salmo cenerinus
+Trota del Danubio
+Salmo labrax
+Trota marmorata
+Salmo marmoratus
+Trota del Doubs
+Salmo rhodanensis
+Trota atlantica
+Salmo trutta
+Trota di ruscello Salmo trutta
+Trota di fiume
 
-Alto Reno
-Reno, Doubs
-Ticino
-
-Grado di
-protezioneb
-
-0, E
-2, E
-DI, E
-
-Inn
-0, E
-Alto Reno
-0, E
-Ticino
-DI
-Reno, Rodano, Doubs, Ticino, 4
-Inn
-Specifico dei laghi
-2
-Ticino
-1
-Doubs
-DI
-Alto Reno
-0
-Lago di Neuchâtel
-0
-Lago di Costanza
-DI
-Specifico dei laghi
-3
-Reno, Rodano, Doubs, Ticino, 3, E
-Inn
+Salmo trutta
 
 Trota di lago
-Trota marmorata
-Truite zébrée
 Trota di mare
 Salmerino jaunet
 Tiefseesaibling
 Salmerino alpino
 Temolo
 
-Salmo trutta lacustris
-Salmo trutta marmoratus
-Salmo trutta rhodanensis
-Salmo trutta trutta
+Salmo trutta
+Salmo trutta
 Salvelinus neocomensis
 Salvelinus profundus
 Salvelinus umbla
@@ -1334,10 +1359,46 @@ Siluro
 
 Silurus glanis
 
+16
+
 Alto Reno, Aare, laghi del
 Giura, Lago di Costanza
 
+1, S
+
+2
+2
+0
+0
+1
+3
+3, E
 4, E
+
+923.01
+
+LF sulla pesca. O
+
+Nome italiano/locale
+
+Astacidae:
+Gambero europeo o
+gambero dai piedi
+rossi
+Gambero di fiume o
+gambero dai piedi
+bianchi
+Gambero di torrente
+a
+
+b
+
+Nome scientifico
+
+Bacini imbriferi naturalia
+
+Grado di
+protezioneb
 
 Astacus astacus
 
@@ -1345,50 +1406,22 @@ Reno, Rodano, Doubs, Inn
 
 3, E
 
-Astacidae:
-Gambero europeo o
-gambero dai piedi
-rossi
-
-16
-
-923.01
-
-Legge federale sulla pesca. O
-
-Nome italiano/locale
-
-Nome scientifico
-
-Bacini imbriferi naturalia
-
-Gambero di fiume o
-gambero dai piedi
-bianchi
-Gambero di torrente
-
 Austropotamobius pallipes
 
 Reno, Rodano, Doubs, Ticino 2, E
 
-a
-
-b
-
 Austropotamobius torrentium Reno
-
-Grado di
-protezioneb
 
 2, E
 
 Le menzioni «Reno», «Rodano», «Doubs», «Ticino» e «Inn» stanno a indicare il bacino
-imbrifero idrologico di detti fiumi situato in territorio svizzero. I bacini imbriferi
-dell’Adda e dell’Adige non sono menzionati a parte: per essi valgono le indicazioni che
-figurano sotto la menzione «Ticino».
+imbrifero idrologico di detti fiumi situato in territorio svizzero. I bacini imbriferi dell’Adda
+e dell’Adige non sono menzionati a parte: per essi valgono le indicazioni che figurano sotto
+la menzione «Ticino».
 Gradi di protezione: 0 = estinto, 1 = minacciato di estinzione, 2 = fortemente minacciato,
-3 = minacciato, 4 = potenzialmente minacciato, NM = non minacciato, DI = dati insufficienti, E = protetto a livello europeo secondo la Convenzione di Berna, S = fortemente
-protetto a livello europeo secondo la Convenzione di Berna.
+3 = minacciato, 4 = potenzialmente minacciato, NM = non minacciato, DI = dati
+insufficienti, E = protetto a livello europeo secondo la Convenzione di Berna, S =
+fortemente protetto a livello europeo secondo la Convenzione di Berna.
 
 17
 
@@ -1446,7 +1479,7 @@ Carassio gibelio
 Ido
 
 Cyprinus carpio
-(Zuchtformen)
+(varietà d’allevamento)
 
 67
 
@@ -1466,7 +1499,7 @@ Nuovo testo giusta il n. 3 dell’all. all’O del 4 mag. 2011, in vigore dal 1�
 
 923.01
 
-Legge federale sulla pesca. O
+LF sulla pesca. O
 
 Allegato 368
 (art. 7, 8 e 9a)
@@ -1486,6 +1519,11 @@ Pesce gatto
 Persico sole
 Persico trota a bocca grande
 Persico trota di Dolomieu
+Gobide sp.
+Gobide sp.
+Gobide sp.
+Gobide sp.
+Gobide sp.
 Gamberi, senza il gambero europeo, il
 gambero di fiume e il gambero di torrente
 
@@ -1498,12 +1536,17 @@ Ameiurus spp.
 Lepomis gibbosus
 Micropterus salmoides
 Micropterus dolomieu
+Neogobius melanostomus
+Neogobius kessleri
+Neogobius fluviatilis
+Neogobius gymnotrachelus
+Proterorhinus semilunaris
 Reptantia senza Astacus astacus, Austropotamobius pallipes e Austropotamobius torrentium
 
 68
 
-Nuovo testo giusta il n. 3 dell’all. all’O del 4 mag. 2011, in vigore dal 1° giu. 2011
-(RU 2011 1955).
+Nuovo testo giusta il n. II dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017
+(RU 2017 2613).
 
 19
 
@@ -1514,8 +1557,8 @@ Pesca
 Allegato 469
 (art. 9b)
 
-Pianificazione delle misure concernenti centrali
-idroelettriche esistenti
+Pianificazione delle misure concernenti centrali idroelettriche
+esistenti
 1 Entro il 31 dicembre 2012 i Cantoni presentano all’Ufficio federale un rapporto
 
 intermedio contenente:
@@ -1563,6 +1606,5 @@ nello stesso bacino imbrifero causano un pregiudizio sensibile e se non è
 ancora stato possibile stabilire in che misura ogni singola centrale vi abbia
 contribuito.
 
-Abrogato dal n. 18 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
-nell’ambiente (RU 2008 4377). Nuovo testo giusta il n. 3 dell’all. all’O del 4 mag. 2011,
-in vigore dal 1° giu. 2011 (RU 2011 1955).
+Nuovo testo giusta il n. 3 dell’all. all’O del 4 mag. 2011, in vigore dal 1° giu. 2011
+(RU 2011 1955).
