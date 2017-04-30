@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "700.010"
 title: "Verordnung zum Baugesetz"
 lang: "de"
-version: "2014-12-01"
-source: "https://www.lexfind.ch/tolv/4279/de"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/4281/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1220"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
 1
 
 700.010
@@ -52,24 +52,25 @@ Art. 3
 
 Für Quartierpläne ohne Landumlegung oder Grenzbereinigung gilt das in Art. 52
 BauG bezeichnete Verfahren.
-
-Verfahren
-
 2
 
 Für Quartierpläne mit Landumlegung oder Grenzbereinigung gelten die Art. 13 ff.
 dieser Verordnung.
-Art. 4
-Form
-1 Mit Revision vom 1. Dezember 2014.
+
+1 Mit Revisionen vom 1. Dezember 2014 und 6. Februar 2017.
 2 Ingress abgeändert durch GrRB vom 1. Dezember 2014.
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Verfahren
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
 
 700.010
 
 2
+
+Art. 4
+Form
 
 1
 
@@ -122,22 +123,40 @@ Nachforderung innert 30 Tagen nach Rechtskraft des letzten Entscheides fällig.
 3
 
 Fällige Beiträge unterliegen ohne Mahnung einem Verzugszins gemäss der kantonalen Steuergesetzgebung. Gleicherweise ist für zuviel bezahlte Beiträge ein Vergütungszins seitens des Bezirkes geschuldet.
-Art. 8
-Landwirtschaft
-mit besonderer
-Nutzung
 
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
+
+700.010
+
+3
+
+Art. 7a1
+1
+
+Will ein Bezirk vom gesetzlichen Kaufsrecht wegen einer unterbliebenen Überbauung Gebrauch machen, teilt er dies dem Grundeigentümer frühestens zwei Jahre
+vor Ablauf der Überbauungsfrist schriftlich mit und lässt den Kaufwert schätzen.
+
+Gesetzliches
+Kaufsrecht
+
+2
+
+Ist die Fläche innert zweier Jahre nach der Ankündigung noch immer nicht überbaut, kann der Bezirk der gelegenen Sache das gesetzliche Kaufsrecht zum Preis
+des rechtskräftig geschätzten Marktwertes geltend machen.
+3
+
+Der Marktwert wird durch eine amtliche Schätzungskommission bestimmt. Die
+Standeskommission regelt für die Kommission und das Verfahren das Erforderliche.
+Art. 8
 1
 
 Die Landwirtschaft mit besonderer Nutzung ist beschränkt auf folgende Tierarten
 und Produktionsrichtungen: Schweinezucht, Schweinemast, Legehennenhaltung
 und Legehennenaufzucht.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-
-700.010
-
-3
+Landwirtschaft
+mit besonderer
+Nutzung
 
 2
 
@@ -172,10 +191,21 @@ Art. 10
 Mit Quartierplan kann die etappenweise Erschliessung eines Quartierplangebietes
 vorgesehen werden, wobei jede Etappe für sich erschlossen und abgerechnet wird.
 
+1 Eingefügt durch GrRB vom 6. Februar 2017 (Inkrafttreten: 1. Mai 2017).
+
 Etappenweise
 Erschliessung
 
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
+
+700.010
+
+4
+
 Art. 11
+Erschliessungsbeiträge und
+Gebühren
+
 1
 
 Die Beiträge für die Erschliessung eines Quartierplangebietes dürfen gesamthaft
@@ -200,16 +230,6 @@ diesem Artikel sind zu beachten.
 
 Die Fälligkeit der Erschliessungsbeiträge tritt 30 Tage nach der Erstellung des
 Werkes auch dann ein, wenn gegen den Kostenverteiler Einsprache oder Rekurs
-
-Erschliessungsbeiträge und
-Gebühren
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-
-700.010
-
-4
-
 erhoben wurde. Im Übrigen gelten die Abs. 2 und 3 von Art. 7 dieser Verordnung
 sinngemäss.
 2. Landumlegung und Grenzbereinigung
@@ -244,6 +264,12 @@ sogleich, jedenfalls aber innert zehn Tagen seit Kenntnisnahme mitteilen.
 
 Der Bezirksrat beschliesst über die bereinigte Vorlage und teilt seine Beschlüsse
 den Beteiligten schriftlich mit.
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
+5
+
+700.010
+
 4
 
 Der Quartierplan, nicht aber Landumlegung, Grenzbereinigung und Kostenverteiler,
@@ -266,12 +292,6 @@ Mit der Genehmigung durch die Standeskommission wird nebst dem Quartierplan
 die Landumlegung (Neuzuteilung der Parzellen, Bereinigung der beschränkten dinglichen Rechte, Verlegung der Grundpfänder) oder die Grenzbereinigung (Flächenausgleich) rechtskräftig und ist im Grundbuch von Amtes wegen einzutragen. Für
 die Eintragung im Grundbuch dürfen keine Gebühren erhoben werden. Vorbehalten
 bleibt der Entscheid über Entschädigungen und Verfahrenskosten.
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-5
-
-700.010
-
 Art. 14
 1
 
@@ -302,7 +322,18 @@ Art. 15
 1
 
 Den Landumlegungen oder Grenzbereinigungen ist ein Plan im Massstab von
-1:500 oder 1:1000 zugrunde zu legen, der über den Stand der Eigentumsverhältnisse Kenntnis gibt. Hiefür ist, wo eine Grundbuchvermessung besteht, eine beglaubigte Kopie des Grundbuchplanes zu verwenden.
+1:500 oder 1:1000 zugrunde zu legen, der über den Stand der Eigentumsverhältnis-
+
+Darstellung und
+Inhalt
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
+
+700.010
+
+6
+
+se Kenntnis gibt. Hiefür ist, wo eine Grundbuchvermessung besteht, eine beglaubigte Kopie des Grundbuchplanes zu verwenden.
 2
 
 Ein von der Urkundsperson beglaubigtes Verzeichnis hat über die Grundeigentümer und die beschränkten dinglichen Rechte Auskunft zu geben.
@@ -317,16 +348,6 @@ b) allfällige Entschädigungen der Grundeigentümer;
 c) die Bereinigung der beschränkten dinglichen Rechte und die Verlegung der
 Grundpfänder;
 d) die Höhe der Verfahrenskosten und ihre Verteilung auf die Beteiligten und interessierten Grundeigentümer.
-
-Darstellung und
-Inhalt
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-
-700.010
-
-6
-
 Art. 16
 Entschädigungen
 
@@ -361,23 +382,25 @@ Landumlegungs- und Grenzbereinigungskosten.
 Hinsichtlich der Quartierplankosten sind die Art. 5 ff. dieser Verordnung anwendbar.
 3
 
-Die Kosten der Landumlegung und Grenzbereinigung tragen die beteiligten Grundeigentümer nach Massgabe der ihnen erwachsenden, allfällige Nachteile übersteigenden Vorteile. Eigentümer bereits überbauter Grundstücke, die nicht in die Landumlegung oder Grenzbereinigung einbezogen werden, können zur Kostentragung
+Die Kosten der Landumlegung und Grenzbereinigung tragen die beteiligten Grundeigentümer nach Massgabe der ihnen erwachsenden, allfällige Nachteile überstei-
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
+7
+
+700.010
+
+genden Vorteile. Eigentümer bereits überbauter Grundstücke, die nicht in die Landumlegung oder Grenzbereinigung einbezogen werden, können zur Kostentragung
 beigezogen werden, wenn ihre Grundstücke durch die Umlegung oder Bereinigung
 wesentliche Vorteile erhalten.
 4
 
 Für die Fälligkeit der Landumlegungs- und Grenzbereinigungskosten gilt Art. 7 dieser Verordnung sinngemäss.
 Art. 18
+Bei einer Landumlegung oder Grenzbereinigung, die mit keinem Quartierplan verbunden sind, gelten die Art. 13 ff. dieser Verordnung, soweit sie sich mit der Landumlegung oder Grenzbereinigung befassen, sinngemäss.
+
 Landumlegung
 und Grenzbereinigung ohne
 Quartierplan
-
-Bei einer Landumlegung oder Grenzbereinigung, die mit keinem Quartierplan verbunden sind, gelten die Art. 13 ff. dieser Verordnung, soweit sie sich mit der Landumlegung oder Grenzbereinigung befassen, sinngemäss.
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-7
-
-700.010
 
 III. Baurechtliche Bestimmungen
 1. Kantonale Bauvorschriften
@@ -415,6 +438,12 @@ Firmenanschriften kennzeichnen den Standort eines Produktions- oder Dienstleistu
 Anschriften und
 Reklamen
 
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
+
+700.010
+
+8
+
 2
 
 Eigenreklamen werben für Produkte, Dienstleistungen, Veranstaltungen und dergleichen, die mit dem Standort der Reklame in einem örtlichen Zusammenhang stehen.
@@ -428,21 +457,14 @@ Der örtliche Zusammenhang ist gegeben, wenn die Reklame am Gebäude selbst
 oder in dessen unmittelbarer Nähe, z.B. Vorplatz, Betriebsareal, Garten, angebracht
 ist.
 Art. 23
-1
-
-Die Standeskommission bestimmt die Voraussetzungen, unter denen Firmenanschriften und Eigenreklamen bewilligungspflichtig sind, und erlässt Vorschriften über
-die je Gebäude höchstzulässige Anzahl und Grösse derselben.
-
 Zulässigkeit von
 Anschriften und
 Reklamen
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+1
 
-700.010
-
-8
-
+Die Standeskommission bestimmt die Voraussetzungen, unter denen Firmenanschriften und Eigenreklamen bewilligungspflichtig sind, und erlässt Vorschriften über
+die je Gebäude höchstzulässige Anzahl und Grösse derselben.
 2
 
 Das Anbringen von Anschlagstellen ist bewilligungspflichtig.
@@ -483,6 +505,12 @@ Neubauten von Mehrfamilienhäusern mit vier und mehr Wohnungen haben einen
 behindertengerechten Zugang aufzuweisen und sind im Grundriss so zu gestalten,
 dass sie im Bedarfsfall den Bedürfnissen behinderter Bewohnerinnen und Bewohner
 angepasst werden können.
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
+9
+
+700.010
+
 2
 
 Abstellplätze für Personenwagen müssen im Bedarfsfall in angemessener Zahl den
@@ -496,16 +524,11 @@ des nachträglichen Einbaus eines Treppenliftes gewährleistet sein.
 
 Die Standeskommission kann anerkannte Regeln und Richtlinien für den anpassbaren Wohnungsbau verbindlich erklären.
 Art. 26
-Aussenanlagen
-
 Beim Neubau von gemeinsamen Aussenanlagen mehrerer Wohnbauten ist sicher
 zu stellen, dass Verbindungswege sowie der Zugang zu Einrichtungen wie Sandkästen und Grillstellen im Bedarfsfall behindertengerecht angepasst werden können,
 soweit dies auf Grund der topographischen Verhältnisse nicht zu einem unverhältnismässigen Aufwand führt.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-9
-
-700.010
+Aussenanlagen
 
 D. Plätze
 Art. 27
@@ -543,6 +566,15 @@ Art. 29
 
 Terrainveränderungen sind bewilligungspflichtig. Anpassungen des Terrains an
 Bauten sind nur im erforderlichen Ausmass zulässig.
+
+Terrainveränderungen
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
+
+700.010
+
+10
+
 2
 
 Der natürliche Abfluss des Oberflächenwassers darf durch bauliche Massnahmen
@@ -564,15 +596,6 @@ ohne andere Vereinbarung mit den Nachbarn bzw. vorbehältlich einer anderen Rege
 
 Gegenüber Strassen richten sich die Abstände von Böschungen und Stützmauern
 nach der Strassengesetzgebung.
-
-Terrainveränderungen
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-
-700.010
-
-10
-
 Art. 30
 Einfriedungen
 zwischen privaten Grundstücken
@@ -608,6 +631,12 @@ Garagenausfahrten
 Garagenausfahrten auf Strassen und Trottoirs sind eben anzulegen. Eine Steigung
 oder Neigung von mehr als fünf Prozent ist bei Strassen ohne Trottoirs 1.5 m hinter
 dem Fahrbahnrand und bei Strassen mit Trottoirs 1 m hinter dem Trottoirrand zulässig. Die Steigung darf höchstens zwölf Prozent betragen.
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
+11
+
+700.010
+
 2
 
 Garagenausfahrten dürfen die Verkehrssicherheit nicht beeinträchtigen. Die freie
@@ -627,12 +656,6 @@ insbesondere bezüglich der Beschränkung der Zahl der Abstellplätze für Perso
 2
 
 Sofern die Bezirke im Baureglement nichts anderes festlegen, gelten als Grossbauten unter anderem Verkaufsstellen mit gesamthaft mehr als 250 m2 Nettoverkaufsfläche.
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-11
-
-700.010
-
 3
 
 Vorbehältlich einer anderen Regelung durch den Bezirk können Verkaufsstellen mit
@@ -664,17 +687,26 @@ werden, ist vom natürlichen Geländeverlauf der Umgebung auszugehen.
 Massgebendes
 Terrain
 
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
+
+700.010
+
+12
+
 2
 
 Aus planerischen oder erschliessungstechnischen Gründen kann das massgebende Terrain in einem Planungs- oder im Baubewilligungsverfahren abweichend festgelegt werden.
 B. Gebäude
 Art. 34
-Gebäude sind ortsfeste Bauten, die zum Schutz von Menschen, Tieren oder Sachen
-eine feste Überdachung und in der Regel weitere Abschlüsse aufweisen.
-
 Gebäude
 
+Gebäude sind ortsfeste Bauten, die zum Schutz von Menschen, Tieren oder Sachen
+eine feste Überdachung und in der Regel weitere Abschlüsse aufweisen.
 Art. 35
+
+An-, Klein- und
+Kleinstbauten
+
 1
 
 Anbauten sind mit einem anderen Gebäude zusammengebaut, überschreiten in
@@ -686,16 +718,6 @@ Masse nicht überschreiten und die nur Nebennutzflächen enthalten.
 3
 
 Als zulässige Masse für An- und Kleinbauten gelten 50 m2 Grundfläche, 10 m Gebäudelänge sowie eine Gesamthöhe von 4.5 m und eine traufseitige Fassadenhöhe
-
-An-, Klein- und
-Kleinstbauten
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-
-700.010
-
-12
-
 von 3 m bei Schrägdächern bzw. höchstens 3 m Fassadenhöhe bei Flachdächern.
 An- und Kleinbauten dürfen nur ein Vollgeschoss aufweisen.
 4
@@ -731,25 +753,26 @@ Unterniveaubauten
 1
 
 Unterniveaubauten sind Gebäude, die höchstens bis zu 1 m über das massgebende, respektive über das tiefer gelegte Terrain hinausragen.
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
+13
+
+700.010
+
 2
 
 Unterniveaubauten dürfen ausser gegen Strassen, Bahnlinien und öffentliche Gewässer bis auf 1 m an die Grenze gerückt werden.
 Art. 38
+Bienenhäuser haben in der Abflugrichtung der Bienen einen Abstand von mindestens 20 m, auf den übrigen Seiten von mindestens 6 m zur Grenze einzuhalten.
+
 Bienenhäuser
 
-Bienenhäuser haben in der Abflugrichtung der Bienen einen Abstand von mindestens 20 m, auf den übrigen Seiten von mindestens 6 m zur Grenze einzuhalten.
 C. Gebäudeteile
 Art. 39
-
-Fassadenflucht
-
 Die Fassadenflucht ist die Mantelfläche, gebildet aus den lotrechten Geraden durch
 die äussersten Punkte des Baukörpers über dem massgebenden Terrain: Vorspringende und unbedeutend rückspringende Gebäudeteile werden nicht berücksichtigt.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-13
-
-700.010
+Fassadenflucht
 
 Art. 40
 Die Fassadenlinie ist die Schnittlinie von Fassadenflucht und massgebendem Terrain.
@@ -795,13 +818,21 @@ die projizierte Fassadenlinie umfasst.
 
 Gebäudebreite
 
-Art. 46
-Bei der Bemessung der Gebäudelänge und -breite sind eingeschossige Anbauten
-miteinzubeziehen.
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
 
+700.010
+
+14
+
+Art. 46
 Bemessung
 
+Bei der Bemessung der Gebäudelänge und -breite sind eingeschossige Anbauten
+miteinzubeziehen.
 Art. 47
+
+Höchstmass
+
 1
 
 In der offenen Bauweise wird die Gebäudelänge von Wohnbauten auf 32 m beschränkt.
@@ -809,27 +840,18 @@ In der offenen Bauweise wird die Gebäudelänge von Wohnbauten auf 32 m beschrä
 
 Mit Quartierplan kann die Gebäudelänge und -breite sowohl von Wohnbauten als
 auch von Gewerbe- oder Industriebauten im Einzelnen festgelegt werden.
-
-Höchstmass
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-
-700.010
-
-14
-
 E. Mehrlängenzuschlag
 Art. 48
 Begriff
 
 Der Mehrlängenzuschlag entspricht der Vergrösserung des Grenzabstandes im
 Verhältnis zur Überschreitung einer festgelegten Gebäudelänge und -breite.
-Art. 49
 
 Berechnungsvorschriften
 
 1
 
+Art. 49
 Ist die Gebäudelänge oder -breite einer Baute länger als 15 m, so ist der zu ihr gemessene Grenzabstand pro Meter Mehrlänge um 0.3 m, im Maximum um 5 m, zu
 vergrössern.
 2
@@ -856,11 +878,15 @@ Fassadenhöhe
 Die Fassadenhöhe ist der grösste Höhenunterschied zwischen der Schnittlinie der
 Fassadenflucht mit der Oberkante der Dachkonstruktion und der dazugehörigen
 Fassadenlinie. Bei Flachdachbauten wird die Fassadenhöhe bis zur Oberkante der
-Brüstung gemessen, es sei denn, die Brüstung ist um mindestens einen Meter gegenüber der Fassadenflucht zurückversetzt. Als Brüstung gelten auch durchbrochene Abschlüsse, wie Geländerkonstruktionen.
+Brüstung gemessen, es sei denn, die Brüstung ist um mindestens einen Meter ge-
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
+15
+
+700.010
+
+genüber der Fassadenflucht zurückversetzt. Als Brüstung gelten auch durchbrochene Abschlüsse, wie Geländerkonstruktionen.
 Art. 53
-
-Höhenvorschriften
-
 1
 
 Es gelten folgende maximale Gesamthöhen:
@@ -871,27 +897,20 @@ in der Gewerbe- und Industriezone:
 
 10.5 m
 13.5 m
+
+Höhenvorschriften
+
 16.5 m
 
 2
 
 Traufseitig gelten folgende maximale Fassadenhöhen:
 a) in der zweigeschossigen Bauweise:
-
-7m
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-15
-
-b)
-c)
-
-in der dreigeschossigen Bauweise:
-in der viergeschossigen Bauweise sowie
+b) in der dreigeschossigen Bauweise:
+c) in der viergeschossigen Bauweise sowie
 in der Gewerbe- und Industriezone:
 
-700.010
-
+7m
 10 m
 13 m
 
@@ -921,11 +940,19 @@ Die lichte Höhe ist der Höhenunterschied zwischen der Oberkante des fertigen B
 eines Geschosses durch die Balkenlage bestimmt wird.
 2
 
+Mit einem Quartierplan kann die lichte Höhe im Einzelnen festgelegt werden.
+
 Lichte Höhe
 
-Mit einem Quartierplan kann die lichte Höhe im Einzelnen festgelegt werden.
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
+
+700.010
+
+16
+
 G. Geschosse
 Art. 57
+Voll-, Dach-, Attika- und Untergeschosse
 
 1
 
@@ -943,17 +970,7 @@ Dachaufbauten durchbrochen werden.
 4
 
 Attikageschosse sind auf Flachdächern aufgesetzte, zusätzliche Geschosse. Das
-Attikageschoss muss bei mindestens einer ganzen Fassade gegenüber dem darunterliegenden Geschoss um 2.5 m zurückversetzt sein. Die Geschossfläche des Atti-
-
-Voll-, Dach-, Attika- und Untergeschosse
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-
-700.010
-
-16
-
-kageschosses darf nicht mehr als die Hälfte der Geschossfläche des darunterliegenden Geschosses betragen.
+Attikageschoss muss bei mindestens einer ganzen Fassade gegenüber dem darunterliegenden Geschoss um 2.5 m zurückversetzt sein. Die Geschossfläche des Attikageschosses darf nicht mehr als die Hälfte der Geschossfläche des darunterliegenden Geschosses betragen.
 5
 
 Untergeschosse sind Geschosse, bei denen die Oberkante des fertigen Bodens
@@ -986,11 +1003,14 @@ Grenzabstand
 
 Der Grenzabstand ist die Entfernung zwischen der projizierten Fassadenlinie und
 der Parzellengrenze.
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
+
+700.010
+
+17
+
 Art. 60
-
-Grosser und
-kleiner Grenzabstand
-
 1
 
 Der grosse Grenzabstand wird von jener Gebäudeseite gemessen, die am meisten
@@ -999,18 +1019,15 @@ Hauptwohnräume aufweist (in der Regel die besonnte Längsseite).
 
 Der kleine Grenzabstand wird von allen übrigen Gebäudeseiten gemessen
 (Schmalseiten und in der Regel die beschattete Längsseite).
+
+Grosser und
+kleiner Grenzabstand
+
 3
 
 Bei annähernd quadratischen oder unregelmässigen Gebäuden, bei verschiedenen
 Gesamt- und Fassadenhöhen, bei geschweiften und gebrochenen Gebäudeformen
 und bei Ost-West-Ausrichtung des Gebäudes entscheidet die Baubewilligungsbehörde sinngemäss über die Messung des Grenzabstandes.
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-
-700.010
-
-17
-
 Art. 61
 1
 
@@ -1044,10 +1061,6 @@ Grenzabstand
 a)
 
 b)
-c)
-d)
-
-2
 
 Grosser
 Grenzabstand
@@ -1067,31 +1080,35 @@ in der zwei- und dreigeschossigen Wohnzone
 
 8m
 
+Einzelne Vorschriften
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
+
+700.010
+
+c)
+d)
+
+18
+
 in der Wohn- und Gewerbezone,
 sofern lit. a nicht zutrifft
 
 4m
 
-6m
-
 in der Gewerbe- und Industriezone
+
+6m
 
 ein Drittel der traufseitigen
 Fassadenhöhe, mindestens
 aber 3 m.
 
+2
+
 Gegenüber angrenzenden Zonen ist der Grenzabstand der empfindlicheren Zone
 einzuhalten. Gebäude in der Gewerbe- und Industriezone haben gegenüber anderen Zonen einen Drittel der traufseitigen Fassadenhöhe, mindestens aber 5 m
 Grenzabstand einzuhalten.
-
-Einzelne Vorschriften
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-
-700.010
-
-18
-
 3
 
 Die Bezirke können in Reglementen die Grenzabstandsvorschriften erhöhen oder
@@ -1140,13 +1157,19 @@ Die Flächen der Hauszufahrten werden angerechnet.
 3
 
 Nicht angerechnet werden die Flächen der Grund-, Grob- und Feinerschliessung.
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
+19
+
+700.010
+
 Art. 67
-
-Geschossflächenziffer
-
 1
 
 Die Geschossflächenziffer (GFZ) ist das Verhältnis der Summe aller Geschossflächen (GF) zur anrechenbaren Grundstücksfläche.
+
+Geschossflächenziffer
+
 2
 
 Die Summe aller Geschossflächen besteht aus folgenden Komponenten:
@@ -1155,11 +1178,6 @@ Die Summe aller Geschossflächen besteht aus folgenden Komponenten:
 - Verkehrsflächen VF
 - Konstruktionsflächen KF
 - Funktionsflächen FF
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-19
-
-700.010
 
 3
 
@@ -1209,7 +1227,15 @@ mit 35 cm zu berücksichtigen.
 Energiegerechte
 Bauweise
 
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
+
+700.010
+
+20
+
 Art. 72
+Einzelne Vorschriften
+
 1
 
 Sofern die Bezirke in ihren Reglementen oder in Quartierplänen nichts anderes
@@ -1218,7 +1244,6 @@ festlegen, beträgt die Geschossflächenziffer:
 –
 –
 –
-2
 
 in der zweigeschossigen Wohnzone:
 in der dreigeschossigen Wohnzone:
@@ -1234,16 +1259,9 @@ Wohn- und Gewerbezone:
 1.4, wobei der Wohnanteil höchstens
 0.9 betragen darf
 
+2
+
 Die Bezirke können in ihren Reglementen und Quartierplänen minimale Geschossflächenziffern vorsehen, und sie sind befugt, für andere Zonen Geschossflächenziffern festzulegen. Das Mass der zulässigen Bebauung und Nutzung kann auch mit
-
-Einzelne Vorschriften
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-
-700.010
-
-20
-
 anderen Mitteln (z. B. mit Baumassen-, Überbauungs- oder Grünflächenziffer) festgelegt werden.
 3. Bauten ausserhalb der Bauzone
 Art. 73
@@ -1277,13 +1295,19 @@ Wohngebäude
 Bei frei stehenden Wohnbauten kann die bestehende Wohnfläche (Geschossfläche)
 um bis zu 30 Prozent erweitert werden, höchstens aber um 100 m2. Erweiterungen
 innerhalb des vorhandenen Gebäudevolumens werden nur zur Hälfte angerechnet.
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
+21
+
+700.010
+
 Art. 76
-
-d) Weitere Bestimmungen
-
 1
 
 Für Bewilligungen nach den Art. 74 und 75 dieser Verordnung gelten die Voraussetzungen von Art. 39 der Raumplanungsverordnung vom 28. Juni 2000 (RPV).
+
+d) Weitere Bestimmungen
+
 2
 
 Die äussere Erscheinung im Sinne von Art. 39 Abs. 3 lit. c RPV gilt dann als im
@@ -1295,22 +1319,12 @@ Die für alle alten und neuen Nutzungen objektiv erforderlichen Wohn- und Nebenr
 Zweck nicht mehr benötigten Gebäudevolumen untergebracht werden. An- und
 Kleinbauten können als Ausnahme bewilligt werden, wenn das bestehende Gebäudevolumen zur Aufnahme der Wohn- und Nebenräume objektiv nicht ausreicht und
 eine gute gestalterische Lösung sichergestellt ist.
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-21
-
-700.010
-
 Art. 77
 1
 
 Abbruch und Wiederaufbau von zonenwidrigen Bauten und Anlagen ausserhalb
 der Bauzonen richten sich nach Art. 24c des Bundesgesetzes über die Raumplanung vom 22. Juni 1979 (Raumplanungsgesetz, RPG) und den darauf gestützten
 Bestimmungen der Raumplanungsverordnung. Abs. 2 dieses Artikels bleibt vorbehalten.
-
-Abbruch und
-Wiederaufbau
-
 2
 
 Der Abbruch und Wiederaufbau von Wohnbauten in Streusiedlungsgebieten kann
@@ -1318,18 +1332,31 @@ bewilligt werden, wenn folgende Voraussetzungen kumulativ erfüllt sind:
 a)
 b)
 
+3
+
 Die Herrichtung der Baute für ein zeitgemässes Wohnen ist aus objektiven
 Gründen anders nicht möglich;
 es liegt ein Projekt für einen Neubau vor, welcher die Stellung, die Ausrichtung,
 die Proportionen und die prägenden gestalterischen Elemente der abzubrechenden Baute übernimmt; eine Ausnahme kann nur bewilligt werden, wenn
 der Neubau gegenüber dem abzubrechenden Bau eine gestalterische Verbesserung bringt.
 
-3
-
 In Sömmerungsgebietszonen ist der Abbruch und Wiederaufbau sowie die Erweiterung von Alpgebäuden, die nicht mehr landwirtschaftlichen Zwecken dienen, nicht
 zulässig. Die Standeskommission kann ausnahmsweise einen Abbruch und Wiederaufbau bewilligen, wenn die Instandsetzung der Baute offensichtlich unverhältnismässig wäre und gleichzeitig die neue Baute gesamthaft und in den Einzelteilen
 der alten Baute entspricht.
+
+Abbruch und
+Wiederaufbau
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
+
+700.010
+
+22
+
 Art. 78
+Einschränkungen
+für nichtlandwirtschaftliche Nebenbetriebe
+
 Bauten und Anlagen eines nichtlandwirtschaftlichen Nebenbetriebes im Sinne der
 Raumplanungsgesetzgebung müssen erhöhten Anforderungen an die Gestaltung
 und Einpassung in die Landschaft genügen. Nicht zulässig sind insbesondere Fahrnisbauten wie Zelte, Partyzelte, Container, Baubaracken.
@@ -1340,18 +1367,9 @@ a) die Anwendung der Vorschriften für die Bauherrschaft zu einer offensichtlich
 Härte führt oder ohne Ausnahmebewilligung die Erstellung von Bauten und Anlagen mit besonderer Zweckbestimmung verunmöglicht wird;
 b) eine den öffentlichen Interessen, namentlich den Anliegen der Raumplanung
 besser entsprechende Lösung ermöglicht werden kann.
-
-Einschränkungen
-für nichtlandwirtschaftliche Nebenbetriebe
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-
-700.010
-
-22
-
 IV. Baubewilligungsverfahren
 Art. 80
+
 Baugesuch
 
 1
@@ -1377,10 +1395,13 @@ Die Baubewilligungsbehörde prüft die Unterlagen auf Vollständigkeit. Sie weis
 
 Die Baubewilligungsbehörde leitet die vollständigen Unterlagen unverzüglich an
 das Departement weiter; dem Nachführungsgeometer ist eine Bauanzeige zuzustellen.
-Art. 81
-Stellungnahmen
-der Fachkommission
 
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
+23
+
+700.010
+
+Art. 81
 1
 
 Liegt dem Baugesuch keine Stellungnahme der Fachkommission im Sinne von
@@ -1388,6 +1409,10 @@ Art. 65 Abs. 7 BauG bei, wird eine solche von der Baubewilligungsbehörde in fol
 a) bei Kulturobjekten;
 b) in Ortsbildschutz- oder Kernzonen;
 c) im Gebiet ausserhalb der Bauzonen.
+
+Stellungnahmen
+der Fachkommission
+
 Das Departement und die Baubewilligungsbehörden können in weiteren Fällen eine
 Stellungnahme einholen, insbesondere bei Baugesuchen mit grossen Bauvolumen
 oder an gut einsehbaren Standorten.
@@ -1396,16 +1421,11 @@ oder an gut einsehbaren Standorten.
 Im Rahmen der Vorprüfung von Nutzungs- und Quartierplänen sowie von Schutzregistern für Kultur- und Naturobjekte ist der Fachkommission ebenfalls Gelegenheit
 zur Stellungnahme einzuräumen.
 Art. 82
-Visierung
-
 1
 
 Bauten und Anlagen sind grundsätzlich zu visieren.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-23
-
-700.010
+Visierung
 
 2
 
@@ -1428,9 +1448,6 @@ Art. 83
 Erfordert die Errichtung oder Änderung von Bauten und Anlagen Verfügungen auch
 von Stellen des Kantons oder des Bundes, leitet die Baubewilligungsbehörde das
 Baugesuch an das Departement (verfahrensleitende Behörde) weiter.
-
-Koordinationsverfahren
-
 2
 
 Das Departement leitet die Gesuchsunterlagen an die betroffenen Stellen weiter
@@ -1443,7 +1460,18 @@ mit den betroffenen Stellen, die Widersprüche zu beheben. Es kann dazu Koordina
 4
 
 Das Departement leitet die Entscheide an die Baubewilligungsbehörde weiter, welche sie gemeinsam mit dem eigenen Entscheid eröffnet. Allfällige ablehnende Entscheide werden auf demselben Weg vorab und separat eröffnet.
+
+Koordinationsverfahren
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
+
+700.010
+
+24
+
 Art. 84
+Fristen im Baubewilligungsverfahren
+
 1
 
 Das Departement setzt den beteiligten Stellen Fristen, so dass ein Entscheid über
@@ -1464,15 +1492,6 @@ Der Fristenlauf beginnt, sobald der Baubewilligungsbehörde die vollständigen G
 beginnt der Fristenlauf mit Eintreffen der vollständigen Gesuchsunterlagen beim
 Departement. Ist eine Umweltverträglichkeitsprüfung durchzuführen, beginnt der
 Fristenlauf, sobald der zuständigen Behörde der vollständige Bericht über die Umweltverträglichkeit vorliegt.
-
-Fristen im Baubewilligungsverfahren
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-
-700.010
-
-24
-
 5
 
 Die Fristen im Sinne dieses Artikels stehen still während:
@@ -1496,24 +1515,32 @@ Stellungnahmen eingeholt werden müssen, andernfalls acht Wochen.
 
 Der Fristenlauf beginnt, sobald der Vorprüfungs- bzw. Genehmigungsbehörde die
 erforderlichen Unterlagen vorliegen. Art. 83 Abs. 3 sowie Art. 84 Abs. 5 lit. a - d dieser Verordnung gelten sinngemäss.
-Art. 86
+Art. 85a1
 Wirkung der Fristen
 
 Kann eine am Verfahren beteiligte Stelle die vom Departement gesetzte Frist nicht
 einhalten, zeigt sie dies mit Angabe der Gründe dem Departement unverzüglich an,
 welches über das weitere Vorgehen entscheidet.
 
-Baukontrollen
+1 Abgeändert durch GrRB vom 6. Februar 2017 (Inkrafttreten: 1. Mai 2017).
 
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
+25
+
+700.010
+
+Art. 861
 1
 
-Art. 87
 Kontrollpflichtige Baustadien sind:
 a) Erstellung des Schnurgerüstes;
 b) Vollendung des Rohbaues;
 c) Vollendung der Feuerungsanlagen;
 d) Anschluss an die Kanalisation vor Eindeckung des Grabens;
 e) Vollendung des Baues vor dem Bezug.
+
+Baukontrollen
+
 In der Baubewilligung wird festgelegt, welche Baustadien von der Bauherrschaft
 bzw. von der verantwortlichen Bauleitung zu melden sind.
 2
@@ -1525,21 +1552,95 @@ Zugang der Anzeige auf ihre Übereinstimmung mit den genehmigten Plänen zu
 
 Mängel sind unverzüglich zu beheben. Behebt die Bauherrschaft die Mängel nicht
 freiwillig, verfügt die Baubewilligungsbehörde die Einstellung der Bauarbeiten, sofern durch deren Fortsetzung die Beseitigung der Mängel erschwert würde und ordnet die notwendigen Massnahmen an.
+V. Mehrwertabgabe2
+Art. 873
+1
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-25
+Die amtliche Schätzungskommission, die für das gesetzliche Kaufsrecht zuständig
+ist, stellt nach Eintritt der Rechtskraft der Einzonung oder der Abparzellierung den
+Mehrwert von Amtes wegen fest und erlässt die entsprechende Verfügung.
+
+Feststellung des
+Mehrwertes
+
+2
+
+Die Genehmigungsbehörde meldet der Schätzungskommission, dem zuständigen
+Grundbuchamt, dem Steueramt und dem Bezirk der gelegenen Sache rechtskräftige
+Einzonungen, die Bewilligungsbehörde rechtskräftige Abparzellierungen.
+Art. 87a4
+1
+
+Als Veräusserung eines Grundstückes gelten Eigentumswechsel, Übertragung der
+wirtschaftlichen Verfügungsgewalt oder Einräumung von Baurechten.
+2
+
+Nicht als Veräusserung gelten der Eintritt in die Eigentümerstellung durch eine Erbengemeinschaft und der Eigentumsübergang am Grundstück an einen gesetzlichen Erben im Rahmen einer Erbteilung sowie die Eigentumsübertragung durch
+güterrechtliche Auseinandersetzung.
+
+1 Abgeändert durch GrRB vom 6. Februar 2017 (Inkrafttreten: 1. Mai 2017).
+2 Eingefügt durch GrRB vom 6. Februar 2017 (Inkrafttreten: 1. Mai 2017).
+3 Eingefügt durch GrRB vom 6. Februar 2017 (Inkrafttreten: 1. Mai 2017).
+4 Eingefügt durch GrRB vom 6. Februar 2017 (Inkrafttreten: 1. Mai 2017).
+
+Grundstücksveräusserung
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
 
 700.010
 
+26
+
+Art. 87b1
+Grundstücksüberbauung
+
+1
+
+Bei der Überbauung eines Grundstücks wird die Abgabe mit Eintritt der Rechtskraft
+der Baubewilligung fällig.
+2
+
+Beim Bau von Mehrfamilienhäusern wird die Abgabe zwei Jahre nach Eintritt der
+Rechtskraft der Baubewilligung fällig.
+3
+
+Die Groberschliessung eines Grundstücks gilt nicht als Überbauung.
+Art. 87c2
+
+Meldung
+
+Das Grundbuchamt meldet dem Bezirk, der Baubewilligungsbehörde und dem
+Steueramt der gelegenen Sache Handänderungen von Grundstücken, die der
+Mehrwertabgabe unterliegen, das Steueramt dem Bezirk die Übertragung der wirtschaftlichen Verfügungsgewalt für solche Grundstücke und die Baubewilligungsbehörde die Überbauung solcher Grundstücke.
+Art. 87d3
+
+Erhebung der
+Abgabe
+
+1
+
+Der Bezirk erhebt die Mehrwertabgabe nach Eintritt der Fälligkeit.
+
+2
+
+Wird innert dreier Jahre eine landwirtschaftliche Ersatzbaute zur Selbstbewirtschaftung zu Eigentum erworben, ist der bei der Einzonung errechnete Mehrwert um den
+verwendeten Betrag zu kürzen.
+3
+
+Beträgt der Bodenmehrwert weniger als Fr. 20‘000.–, wird keine Abgabe erhoben.
+
+4
+
+In Härtefällen können Ratenzahlungen gewährt und Abgaben gestundet werden.
+Die Stundungsdauer darf in der Regel fünf Jahre nicht überschreiten.
 V. Schlussbestimmung
 Art. 88
+Übergangsbestimmungen
+
 1
 
 Die bestehenden Nutzungs- und Quartierplanungen bleiben bis zur Anpassung an
 diese Verordnung in Kraft. Die Anpassung hat spätestens innert 15 Jahren zu erfolgen. Die Standeskommission kann diese Frist angemessen verlängern.
-
-Übergangsbestimmungen
-
 2
 
 Werden Nutzungs- und Quartierpläne geändert, sind diese zwingend an diese Verordnung anzupassen.
@@ -1547,6 +1648,16 @@ Werden Nutzungs- und Quartierpläne geändert, sind diese zwingend an diese Vero
 
 Baugesuche, die im Zeitpunkt des Inkrafttretens dieser Verordnung hängig sind,
 werden nach bisherigem Recht erledigt.
+
+1 Eingefügt durch GrRB vom 6. Februar 2017 (Inkrafttreten: 1. Mai 2017).
+2 Eingefügt durch GrRB vom 6. Februar 2017 (Inkrafttreten: 1. Mai 2017).
+3 Eingefügt durch GrRB vom 6. Februar 2017 (Inkrafttreten: 1. Mai 2017).
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
+27
+
+700.010
+
 4
 
 Baugesuche für Bauvorhaben in Gebieten, für welche ein Quartierplan erlassen
@@ -1564,11 +1675,11 @@ Art. 901
 
 Inkrafttreten
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
 
 700.010
 
-26
+28
 
 ANHANG
 Zeichnerische Erläuterungen
@@ -1615,8 +1726,8 @@ max.
 massgebendes
 Terrain
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-27
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
+29
 
 700.010
 
@@ -1632,11 +1743,11 @@ Unterirdische Bauten, Unterniveaubauten
 
 Art. 36, 37
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
 
 700.010
 
-28
+30
 
 Gebäudeteile
 
@@ -1650,8 +1761,8 @@ Fassadenflucht und Fassadenlinie
 
 Art. 39, 40
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-29
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
+31
 
 700.010
 
@@ -1663,11 +1774,11 @@ Vorspringende Gebäudeteile (Schnitt)
 
 Art. 42
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
 
 700.010
 
-30
+32
 
 Vorspringende Gebäudeteile (Seitenansicht)
 
@@ -1677,11 +1788,11 @@ Rückspringende und unbedeutend rückspringende Gebäudeteile
 
 Art. 43
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
 
 700.010
 
-31
+33
 
 Gebäudelänge und Gebäudebreite
 
@@ -1715,20 +1826,20 @@ für die Berechnung des Mehrlängenzuschlages massgebende Gebäudelänge
 erlaubte Gebäudelänge
 Mehrlänge
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
 
 700.010
 
 Massgebliche Höhen
 Gesamthöhe
 
-32
+34
 
 Art. 51 ff.
 Art. 51
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-33
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
+35
 
 Fassadenhöhe
 
@@ -1741,11 +1852,11 @@ Fassadenhöhe Fh
 
 massgebendes Terrain
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
 
 700.010
 
-34
+36
 
 Kniestockhöhe
 
@@ -1755,8 +1866,8 @@ Lichte Höhe
 
 Art. 56
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-35
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
+37
 
 700.010
 
@@ -1768,11 +1879,11 @@ Voll-, Dach-, Attika- und Untergeschosse
 
 Art. 57
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
 
 700.010
 
-36
+38
 
 Untergeschosse
 
@@ -1781,23 +1892,23 @@ Durchschnittsmass =
 Fassadenfläche des Geschosses über der Fassadenlinie
 projizierte Fassadenlinie
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-37
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
+39
 
 Dachgeschosse
 
 700.010
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
 
 700.010
 
 Attikageschosse
 
-38
+40
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-39
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
+41
 
 Abstände und Abstandsbereiche
 Grenzabstand
@@ -1809,7 +1920,7 @@ Bebaubarer Bereich und Baubereich
 Art. 59 ff.
 Art. 59
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
 
 700.010
 
@@ -1818,18 +1929,18 @@ Anrechenbare Grundstücksfläche
 
 *
 
-40
+42
 
 Art. 66 ff.
 Art. 66
 
 Freihalteflächen und Grünflächen, soweit sie Bestandteil der Bauzonen und mit einer entsprechenden Nutzungsziffer belegt sind.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
 
 700.010
 
-41
+43
 
 Geschossflächenziffer
 
@@ -1859,11 +1970,11 @@ BMZ =
 BVm
 aGSF
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Gesetzessammlung Appenzell I. Rh. – Februar 2017
 
 700.010
 
-42
+44
 
 Überbauungsziffer, Anrechenbare Gebäudefläche
 
