@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "351"
 title: "Verordnung über die Luzerner Polizei"
 lang: "de"
-version: "2016-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/351/versions/2814/show_as_json"
+version: "2017-05-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/351/versions/3037/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10233"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Luzerner Polizei \*
 
 (PolV)
 
-vom 06.04.2004 (Stand 01.06.2016)
+vom 06.04.2004 (Stand 01.05.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -91,7 +91,8 @@ beschliesst:
 - b. Kriminalpolizei,
 - c. \* Sicherheits- und Verkehrspolizei,
 - d. \* Technik und Logistik,
-- e. \* Stab.
+- e. \* Stab,
+- f. \* Human Resources Management.
 
 <sup>2</sup> Jede Abteilung wird von einem Leiter oder einer Leiterin geführt. Der Leiter oder die Leiterin der Abteilung Operationen ist gleichzeitig stellvertretender Kommandant oder stellvertretende Kommandantin. \*
 
@@ -245,6 +246,7 @@ G 2004 293
 | § 8 Abs. 1, c. | 22.03.2016 | 01.06.2016 | geändert | G 2016 69 |
 | § 8 Abs. 1, d. | 22.03.2016 | 01.06.2016 | geändert | G 2016 69 |
 | § 8 Abs. 1, e. | 22.03.2016 | 01.06.2016 | geändert | G 2016 69 |
+| § 8 Abs. 1, f. | 14.03.2017 | 01.05.2017 | eingefügt | G 2017-050 |
 | § 8 Abs. 2 | 22.03.2016 | 01.06.2016 | geändert | G 2016 69 |
 | § 8a | 07.04.2014 | 01.09.2014 | eingefügt | G 2014 194 |
 | § 9 Abs. 1, a. | 10.11.2009 | 01.01.2010 | eingefügt | G 2009 369 |
@@ -306,6 +308,7 @@ G 2004 293
 | 22.03.2016 | 01.06.2016 | § 9 Abs. 1, d. | geändert | G 2016 69 |
 | 22.03.2016 | 01.06.2016 | § 9 Abs. 1, e., 1. | geändert | G 2016 69 |
 | 22.03.2016 | 01.06.2016 | § 9 Abs. 1, e., 2. | geändert | G 2016 69 |
+| 14.03.2017 | 01.05.2017 | § 8 Abs. 1, f. | eingefügt | G 2017-050 |
 
 [^1]: SRL Nr. 350
 [^2]: SRL Nr. 51
