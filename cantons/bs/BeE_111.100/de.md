@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 111.100"
 title: "Gemeindeordnung der Einwohnergemeinde Bettingen"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/22183/de"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/223203/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5062"
 format: "pdf"
 ---
@@ -14,816 +14,717 @@ Gemeindeordnung
 BeE 111.100
 
 Gemeindeordnung der Einwohnergemeinde Bettingen
-
-Inhalt
+Vom 26. April 2016 (Stand 1. Mai 2017)
+Die Gemeindeversammlung der Einwohnergemeinde Bettingen,
+im Bestreben, die Identität der Einwohnergemeinde Bettingen in der schweizerischen Eidgenossenschaft und im Kanton Basel-Stadt zu bewahren und zu stärken,
+getreu dem Grundsatz, dass der Wille des Volkes vorrangig in der Gemeindeversammlung zum
+Tragen kommt und dies die Grundlage der Dorfgemeinschaft bildet,
+in der Absicht, die Eigenverantwortung der Einwohnerinnen und Einwohner sowie deren Mitwirkung im Gemeinwesen zu erhalten und zu fördern,
+im Bewusstsein, dass für eine gute Zusammenarbeit zwischen Volk und Behörden Klarheit, Vertrauen und eine offene Kommunikation erforderlich sind, und
+mit dem Anliegen, den Dorfteil von Bettingen und die Siedlung auf St. Chrischona in der Umsetzung dieser Grundsätze gleichermassen zu berücksichtigen,
+gestützt auf § 9 des Gemeindegesetzes vom 17. Oktober 1984 1),
+beschliesst folgende Gemeindeordnung:
 
 I. Allgemeine Bestimmungen
-A. Wesen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Öffentlich-rechtliche Körperschaft . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+§ 1
 
-5
-5
+Rechtspersönlichkeit
 
-B. Aufgaben und Befugnisse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Eigene und zugewiesene Aufgaben . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-5
-5
-
-C. Organisation und Organe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Ordentliche Gemeindeorganisation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-5
-5
-
-II. Gemeindeversammlung und Urnenabstimmung
-A. Grundsätzliches . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Art der Willensäusserung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Inhalt und Voraussetzungen des Stimmrechts . . . . . . . . . . . . . . . . . . . . . . . .
-Aufgaben und Befugnisse der Gemeindeversammlung . . . . . . . . . . . . . . . .
-Urnenabstimmung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Urnenwahl . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Wahlverfahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-6
-6
-6
-6
-7
-7
-7
-
-B. Durchführung der Gemeindeversammlung . . . . . . . . . . . . . . . . . . . . . . . .
-Einberufung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Zutritt zur Gemeindeversammlung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Aufbieten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Unterlagen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Anträge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Vorschlagsrecht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Anfragerecht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Beschlussfassung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Rechtsgültigkeit der Beschlüsse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Protokoll . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-7
-7
-8
-8
-8
-8
-8
-8
-9
-9
-9
-
-III. Gemeindebehörden
-A. Allgemeines . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Begriff . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Anwendbarkeit der Bestimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Wählbarkeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Unvereinbarkeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Amtsdauer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Verantwortlichkeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Konstituierung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Sitzungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Beschlussfassung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Schweigepflicht, Ausstandspflicht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-10
-10
-10
-10
-10
-10
-11
-11
-11
-11
-11
-
+Die Einwohnergemeinde Bettingen ist eine gestützt auf die Verfassung des Kantons Basel-Stadt vom
+23. März 2005 bestehende öffentlich-rechtliche Körperschaft.
 1
-1. 5. 2003
 
-G23
+§ 2
 
-111.100 BeE
+Stellung und Aufgaben der Einwohnergemeinde
 
-Bettingen: Einwohnergemeinde
-
-B. Der Gemeinderat . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Stellung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Mitgliederzahl . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Aufgaben und Befugnisse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Ressorts . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Beschlüsse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Bussen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Verfahren bei Übertretungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Gemeindepräsident . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-11
-11
-11
-12
-12
-12
-12
-13
-13
-
-C. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-13
-
-IV. Die Kontrollorgane
-A. Die Rechnungsprüfungskommission . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Zusammensetzung und Wahl . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Aufgaben und Befugnisse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-14
-14
-14
-
-B. Die Wahlprüfungskommission . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Aufgaben und Befugnisse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-14
-14
-
-V. Hilfsorgane
-A. Begriff . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-15
-
-B. Beratende Kommissionen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Ständige, nichtständige Kommissionen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Beizug von Nichtmitgliedern . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-15
-15
-15
-
-C. Wahlbüro . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Bestellung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Organisation und Aufgaben . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-15
-15
-16
-
-VI. Verwaltungsorganisation
-Organisationskompetenz, organisatorische Grundsätze . . . . . . . . . . . . . . .
-Gemeindeverwalter . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-16
-16
-
-VII. Gemeindehaushalt und Rechnungswesen
-A. Mittelbeschaffung und Mittelverwendung . . . . . . . . . . . . . . . . . . . . . . . .
-Gemeindesteuern . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Gebühren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Vorzugslasten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Übrige Mittelverwendung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Mittelverwendung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
+Die Einwohnergemeinde nimmt ihre Autonomie im Rahmen des kantonalen Rechts wahr.
+Sie erfüllt die in eigener Kompetenz übernommenen und die ihr von Bund und Kanton übertragenen
+Aufgaben.
+1
 2
 
-17
-17
-17
-17
-17
-17
+§ 3
 
-Gemeindeordnung
+Gemeindeorganisation
 
-BeE 111.100
-
-B. Budget, behördliche Finanzkompetenzen, Zusatzkredite, Nachtragskredite . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Vorlage des Budgets . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Sondervorlage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Zusatzkredite, Nachtragskredite . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Finanzkompetenzen des Gemeinderates . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-18
-18
-18
-18
-18
-
-C. Rechnungsführung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-19
-Jahresrechnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
-..
-VIII. Rekurs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-19
-
-IX. Übergangs- und Schlussbestimmungen
-Wahl der Rechnungsprüfungskommission . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-19
-
+Die Gemeindeversammlung ist oberstes gesetzgebendes Organ der Einwohnergemeinde. Vorbehalten
+sind die in dieser Ordnung vorgesehenen Ausnahmen, in welchen die Gesamtheit aller in Gemeindeangelegenheiten Stimmberechtigten das oberste gesetzgebende Organ ist.
+2
+Der Gemeinderat ist oberstes vollziehendes und leitendes Organ der Einwohnergemeinde.
 3
-1. 5. 2003
+Die weiteren Organe sind die Gesamtheit der in Gemeindeangelegenheiten Stimmberechtigten, die
+ständigen und die befristeten Kommissionen sowie die Gemeindeverwaltung mit ihren Mitarbeiterinnen und Mitarbeitern.
+1
 
-G23
+§ 4
 
-leer
+Übertragung von Aufgaben an Dritte
 
-Gemeindeordnung
-
-BeE 111.100
-
-Gemeindeordnung der Einwohnergemeinde Bettingen
-Vom 12. November 19851)
-Die Gemeindeversammlung der Einwohnergemeinde Bettingen, gestützt auf § 9 des Gemeindegesetzes vom 17. Oktober 19842), beschliesst
-folgende Gemeindeordnung:
-
-I. Allgemeine Bestimmungen
-a. wesen
-Öffentlich-rechtliche Körperschaft
-§ 1. Die Einwohnergemeinde Bettingen ist eine aufgrund von § 1 des
-Gemeindegesetzes vom 17. Oktober 1984 bestehende öffentlich-rechtliche Körperschaft des Kantons Basel-Stadt.
-
-b. aufgaben und befugnisse
-Eigene und zugewiesene Aufgaben
-§ 2. Die Einwohnergemeinde besorgt alle in ihren Aufgabenkreis fallenden Angelegenheiten.
-
-c. organisation und organe
-Ordentliche Gemeindeorganisation
-§ 3. Für die Einwohnergemeinde gilt die ordentliche Gemeindeorganisation.
+Der Gemeinderat oder die Gemeindeversammlung können den Vollzug von Gemeindeaufgaben an
+Dritte übertragen.
 2
-Die Organe der Einwohnergemeinde sind die Gesamtheit der
-Stimmberechtigten, die Gemeindeversammlung, der Gemeinderat und
-die in dieser Gemeindeordnung aufgeführten weiteren Behörden,
-Kontroll- und Hilfsorgane sowie die Gemeindeverwaltung mit ihren
-Mitarbeiterinnen und Mitarbeitern.2a)
+Leistungsziele und Modalitäten einer solchen Übertragung werden in einer Leistungsvereinbarung
+festgelegt.
+1
 
 1)
-2)
-2a)
 
-Vom RR genehmigt am 23. 12. 1985.
 SG 170.100.
-§ 3 Abs. 2 in der Fassung des GVB vom 5. 12. 2000 (wirksam seit 1. 2. 2001).
+
+1
+
+Gemeindeordnung
+
+BeE 111.100
+
+Art und Umfang der Übertragung sind in einer Ordnung oder in einem Beschluss der Gemeindeversammlung zu regeln, wenn sie zu einer Einschränkung von Grundrechten führen können, eine bedeutende Gemeindeleistung betreffen oder zur Erhebung von Abgaben ermächtigen.
+3
+
+§ 5
+
+Recht auf Information
+
+Die Gemeindebehörden informieren die Öffentlichkeit über ihre Tätigkeit.
+Das Recht auf Einsicht in amtliche Unterlagen besteht, soweit nicht überwiegende öffentliche oder
+private Interessen entgegenstehen und richtet sich nach den Bestimmungen des kantonalen Rechts.
+1
+2
+
+II. Volksrechte
+A. Allgemein
+§ 6
+
+Stimmrecht
+
+Das Stimmrecht gemäss dieser Ordnung ist das Recht, an sämtlichen kommunalen Wahlen und Abstimmungen teilzunehmen.
+2
+Stimmberechtigt in Gemeindeangelegenheiten sind alle Personen, die das Stimmrecht in kantonalen
+Angelegenheiten besitzen und in der Gemeinde wohnhaft und angemeldet sind. Die Einzelheiten zur
+Ausübung des Stimmrechts sind in der Ordnung über Wahlen und Abstimmungen der Einwohnergemeinde Bettingen geregelt.
+3
+Die in Gemeindeangelegenheiten Stimmberechtigten äussern ihren Willen an der Gemeindeversammlung und durch Stimmabgabe an der Urne.
+1
+
+§ 7
+
+Abstimmungen
+
+In der Regel stimmen die an der Gemeindeversammlung anwesenden Stimmberechtigten offen durch
+Handerhebung ab.
+2
+Die Mehrheit der anwesenden Stimmberechtigten kann beschliessen, dass über einzeln zu bezeichnende Abstimmungsgegenstände ausnahmsweise an der Urne abzustimmen ist.
+3
+Die Einzelheiten sind in der Ordnung über Wahlen und Abstimmungen der Einwohnergemeinde Bettingen sowie in der Geschäftsordnung der Gemeindeversammlung der Einwohnergemeinde Bettingen
+geregelt.
+1
+
+§ 8
+
+Wahlen
+
+In der Regel üben die an der Gemeindeversammlung anwesenden Stimmberechtigten ihre Wahlrechte geheim und schriftlich aus.
+2
+Die Wahlen werden nach dem Majorzverfahren durchgeführt.
+3
+Die Einzelheiten sind in der Ordnung über Wahlen und Abstimmungen und in der Geschäftsordnung
+der Gemeindeversammlung geregelt.
+1
+
+B. Innerhalb der Gemeindeversammlung
+§ 9
+
+Antragsrecht
+
+Jede in Gemeindeangelegenheiten stimmberechtigte Person kann zu den traktandierten Geschäften
+Anträge stellen, die entweder die Sache selbst, die Reihenfolge ihrer Traktandierung oder das Nicht eintreten auf ein Traktandum betreffen.
+2
+Nach der Behandlung der traktandierten Geschäfte kann jede in Gemeindeangelegenheiten stimmberechtigte Person zu Gegenständen, die nicht auf der Traktandenliste stehen, Anträge stellen, sofern
+diese in den Kompetenzbereich der Gemeindeversammlung fallen.
+1
+
+2
+
+Gemeindeordnung
+
+BeE 111.100
+
+Die Einzelheiten zum Antragsrecht sind in der Geschäftsordnung der Gemeindeversammlung der
+Einwohnergemeinde Bettingen geregelt.
+3
+
+§ 10
+
+Anfragerecht
+
+Jede in Gemeindeangelegenheiten stimmberechtigte Person kann zur Tätigkeit der Gemeindebehörden und der Gemeindeverwaltung Anfragen stellen. Diese sind unmittelbar an der Gemeindeversammlung oder innert angemessener Frist schriftlich an die anfragende Person zu beantworten.
+2
+Nicht stimmberechtigte Einwohnerinnen und Einwohner der Gemeinde, die das 16. Altersjahr erreicht haben, können nach Behandlung der traktandierten Geschäfte an den Gemeinderat Fragen über
+Angelegenheiten der Einwohnergemeinde stellen. Diese sind unmittelbar an der Gemeindeversammlung oder innert angemessener Frist schriftlich an die anfragende Person zu beantworten.
+1
+
+III. Gemeindeversammlung
+§ 11
+
+Zusammensetzung
+
+Die Gemeindeversammlung setzt sich aus der Gesamtheit der in Gemeindeangelegenheiten Stimmberechtigten zusammen.
+1
+
+§ 12
+
+Aufgaben und Befugnisse
+
+Die Gemeindeversammlung hat unter Vorbehalt der Bestimmungen über die Finanzkompetenzen des
+Gemeinderates folgende Aufgaben und Befugnisse:
+1
+
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+
+Erlass und Änderung der Gemeindeordnung der Einwohnergemeinde Bettingen.
+Erlass und Änderung weiterer Ordnungen, insbesondere der eigenen Geschäftsordnung,
+der Steuerordnung sowie der Ordnung über die Arbeitsverhältnisse und die Entlöhnung
+der Mitarbeiterinnen und Mitarbeiter der Gemeinde Bettingen (Personalordnung).
+Oberaufsicht über die gesamte Gemeindeverwaltung sowie über mit dem Vollzug von
+Gemeindeaufgaben beauftragte Dritte.
+Prüfung und Genehmigung von Budget, Rechnung und Verwaltungsbericht.
+Genehmigung der vom Gemeinderat abgeschlossenen wichtigen Verträge.
+Wahlen der Gemeindebehördenmitglieder gemäss Gemeindeordnung der Einwohnergemeinde Bettingen.
+Bewilligung wiederkehrender und einmaliger Ausgaben.
+Beschlussfassung über die Aufnahme von Darlehen und Gemeindeanleihen.
+Beschlussfassung über Erwerb, Veräusserung und Verpfändung von Grundstücken.
+Beschlussfassung über die Einreichung eines Begehrens auf Erlass, Änderung oder Aufhebung von Verfassungs- und Gesetzesbestimmungen im Kanton gemäss § 66 Abs. 1 der
+Kantonsverfassung.
+Beschlussfassung über die Aufteilung und Neueinteilung der Gemeinde oder den Zusammenschluss mit einer anderen Einwohnergemeinde gemäss § 58 Abs. 2 der Kantonsverfassung.
+Beschlussfassung über die massgebliche Beteiligung der Gemeinde an öffentlichen, gemischtwirtschaftlichen oder privaten Unternehmen.
+Genehmigung der Gründungsvereinbarungen und -statuten von Zweckverbänden und Anstalten sowie deren wesentliche Änderung.
+
+Die Gemeindeversammlung kann für die Behandlung spezieller Aufgaben, die in ihre Kompetenz fallen, ständige oder befristete Kommissionen mit beratender Funktion einsetzen, wobei deren Zusammensetzung, Amtsdauer und Aufgaben in einem jeweiligen Reglement festzuhalten sind.
+2
+
+3
+
+Gemeindeordnung
+
+§ 13 2)
+
+BeE 111.100
+
+Einberufung
+
+Die Gemeindeversammlung wird durch den Gemeinderat einberufen.
+Zur Behandlung der wiederkehrenden Geschäfte, wie Budget, Rechnung und Verwaltungsbericht,
+findet zweimal jährlich eine Gemeindeversammlung statt.
+3
+Eine Gemeindeversammlung wird ausserdem einberufen
+1
+2
+
+1.
+2.
+3.
+
+auf einen vorhergehenden Beschluss der Gemeindeversammlung;
+auf Beschluss des Gemeinderates;
+wenn mindestens 50 in Gemeindeangelegenheiten Stimmberechtigte oder 10% der in
+Gemeindeangelegenheiten Stimmberechtigten es unter Angabe des Verhandlungsgegenstandes schriftlich verlangen, wobei der Verhandlungsgegenstand in die Zuständigkeit der
+Gemeindeversammlung fallen muss.
+
+Wird von Seiten der Stimmberechtigten eine Gemeindeversammlung verlangt, so ist diese innert
+nützlicher Frist abzuhalten, sodass der Zweck der Versammlung nicht vereitelt wird.
+4
+
+§ 14
+
+Einladung der Stimmberechtigten
+
+Spätestens zehn Tage vor der Gemeindeversammlung werden die Stimmberechtigten durch Zustellung der Stimmrechtsausweise und der Traktandenliste mit allfälligen Erläuterungen eingeladen.
+1
+
+§ 15
+1
+
+Öffentlichkeit
+
+Die Gemeindeversammlung ist öffentlich.
+
+§ 16
+
+Unterlagen
+
+Die Unterlagen werden den Stimmberechtigten rechtzeitig zugesandt.
+Insbesondere Budget, Jahresrechnung und Kreditvorlagen sind an alle Stimmberechtigten zu versenden.
+3
+Genehmigungspflichtige Verträge und Entwürfe zu Ordnungen sowie andere wichtige Unterlagen
+werden während zehn Tagen vor der Gemeindeversammlung im Internet zugänglich gemacht. Die Papierversion wird während derselben Zeit in der Gemeindeverwaltung zur Abholung beziehungsweise
+zur Einsichtnahme aufgelegt.
+1
+2
+
+§ 17
+
+Beschlussfassung
+
+Nur über ordnungsgemäss angekündigte Verhandlungsgegenstände kann in der Sache Beschluss gefasst werden.
+2
+Die Gemeindeversammlung entscheidet endgültig über die zur Behandlung stehenden Sachgeschäfte
+ohne Rücksicht auf die Zahl der anwesenden Stimmberechtigten.
+1
+
+§ 18
+
+Rechtsgültigkeit der Beschlüsse
+
+Beschlüsse werden am Tag der Annahme rechtskräftig. Vorbehalten bleibt eine allfällige Genehmigung durch kantonale Behörden.
+2
+Vorbehalten sind zudem Beschlüsse der Gemeindeversammlung gemäss § 12 Abs. 1 Ziff. 11 der
+Gemeindeordnung, welche der Gesamtheit der Stimmberechtigten der Einwohnergemeinde zur Entscheidung vorzulegen sind und überdies der Zustimmung der Stimmberechtigten des Kantons bedürfen.
+1
+
+2)
+
+§ 13: Rektifikation siehe KtBl 2016 II 1973.
+
+4
+
+Gemeindeordnung
+
+§ 19
+
+BeE 111.100
+
+Protokoll
+
+Das Beschlussprotokoll der Gemeindeversammlung wird innert zehn Tagen nach der Sitzung im Internet zugänglich gemacht. Die Papierversion des ausführlichen Protokolls wird während zehn Tagen
+vor der nächsten Versammlung auf der Gemeindeverwaltung zur Einsichtnahme aufgelegt.
+1
+
+IV. Gemeindebehörden
+C. Allgemeines
+§ 20
+
+Wählbarkeit
+
+In eine Gemeindebehörde ist jede in Gemeindeangelegenheiten stimmberechtigte Person wählbar.
+Vorbehalten bleiben die in dieser Ordnung geltenden Bestimmungen über die Unvereinbarkeiten.
+1
+
+§ 21
+
+Unvereinbarkeiten
+
+Die Mitglieder des Regierungsrates sowie die Mitarbeiterinnen und Mitarbeiter der Gemeindeverwaltung können nicht gleichzeitig Mitglied einer Gemeindebehörde sein.
+2
+Derselben Gemeindebehörde dürfen nicht angehören:
+1.
+Ehegatten, eingetragene Partnerinnen oder Partner und Personen, die in dauernder
+Lebensgemeinschaft leben;
+2.
+Verwandte in gerader Linie sowie bis und mit dem zweiten Grad in der Seitenlinie (Geschwister, Onkel, Tanten sowie deren Kinder);
+3.
+Ehegatten oder eingetragene Partnerinnen oder Partner von Geschwistern, Onkel und
+Tanten sowie Personen, die mit Geschwistern, Onkel und Tanten in dauernder Lebensgemeinschaft leben;
+4.
+Verschwägerte in gerader Linie.
+1
+
+Werden in einer Behörde zwei oder mehrere Personen gewählt, die ihr aufgrund von Abs. 2 nicht
+gleichzeitig angehören dürfen, so entscheidet die höhere Stimmenzahl, bei Stimmengleichheit das Los.
+3
+
+§ 22
+1
+2
+
+Die Amtsdauer der Gemeindebehörden beträgt vier Jahre. Wiederwahl ist möglich.
+Die Regelung von Ausnahmen zur Amtsdauer bedarf der Festlegung in dieser Ordnung.
+
+§ 23
+1
+
+Konstituierung
+
+Soweit nicht besondere Vorschriften bestehen, konstituieren sich die Gemeindebehörden selbst.
+
+§ 24
+1
+
+Amtsdauer
+
+Öffentlichkeit
+
+Die Sitzungen der Gemeindebehörden sind nicht öffentlich.
+
+§ 25
+
+Beschlussfassung
+
+Eine Behörde ist jeweils nur beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
+Der Gemeinderat kann ausnahmsweise im Rahmen einer Telefonkonferenz oder in ähnlicher Weise
+beschliessen, sofern die Beschlussfähigkeit nicht anderweitig gewährleistet werden kann und soweit
+ein traktandiertes Geschäft keinen Aufschub duldet.
+3
+Die ausserordentliche Beschlussfassung wird anlässlich der nachfolgenden ordentlichen Sitzung bestätigt und im Protokoll festgehalten.
+1
+2
 
 5
-1. 5. 2003
 
-G23
+Gemeindeordnung
 
-111.100 BeE
+§ 26
 
-Bettingen: Einwohnergemeinde
+BeE 111.100
 
-II. Gemeindeversammlung und Urnenabstimmung
-a. grundsätzliches
-Art der Willensäusserung
-§ 4. Die Stimmberechtigten äussern ihren Willen an der Gemeindeversammlung und in den besonders hiefür vorgesehenen Fällen durch
-Stimmabgabe an der Urne.
-Inhalt und Voraussetzungen des Stimmrechts3)
-§ 5.3) Das Stimmrecht gemäss dieser Ordnung ist das Recht, an sämtlichen kommunalen Wahlen und Abstimmungen teilzunehmen.
+Schweigepflicht
+
+Die Behördenmitglieder sind verpflichtet, Feststellungen, die sie bei ihrer amtlichen Tätigkeit gemacht haben, gegenüber Aussenstehenden geheimzuhalten, sofern das öffentliche oder ein privates Interesse dies erfordert.
+1
+
+§ 27
+
+Ausstandspflicht, Interessenkonflikte
+
+Behördenmitglieder treten bei Geschäften, an denen sie ein unmittelbares persönliches Interesse haben, bei deren Vorbereitung, Beratung und Beschlussfassung in den Ausstand.
 2
-Stimmberechtigt sind die über 18 Jahre alten Schweizer Bürgerinnen
-und Bürger, die in der Gemeinde wohnen und angemeldet und nicht
-nach Art. 369 des Schweizerischen Zivilgesetzbuches entmündigt sind.
+Die Behördenmitglieder treten auch dann in Ausstand, wenn das Geschäft die unmittelbaren persönlichen Interessen von natürlichen oder juristischen Personen betrifft, deren gesetzliche, statutarische
+oder vertragliche Vertreterinnen oder Vertreter sie sind.
 3
-Wer sich durch Hinterlegung eines Heimatausweises oder eines Interimsscheines anmeldet, ist nur stimmberechtigt, wenn er nachweist,
-dass er am Ort, wo der Heimatschein liegt, nicht im Stimmregister eingetragen ist.
-Aufgaben und Befugnisse der Gemeindeversammlung
-§ 6.4) Die Gemeindeversammlung hat unter Vorbehalt des § 7 sowie
-der Bestimmungen über die Finanzkompetenzen des Gemeinderates
-folgende Aufgaben und Befugnisse:
-1. Erlass und Änderung der Gemeindeordnung.
-2. Erlass und Änderung der eigenen Geschäftsordnung.
-3. Oberaufsicht über die gesamte Gemeindeverwaltung.
-4. Prüfung und Genehmigung von Budget, Rechnung und Verwaltungsbericht.
-5. Erlass und Änderung der Ordnung über die Erhebung von Steuern und Abgaben.
-6. Erlass und Änderung weiterer Ordnungen, insbesondere über die
-Regelung der Arbeitsverhältnisse und die Entlöhnung der Mitarbeiterinnen und Mitarbeiter der Gemeinde.
-7. Genehmigung der vom Gemeinderat abgeschlossenen wichtigen
-Verträge.
-8. Wahl der Mitglieder der Rechnungsprüfungskommission, der
-Wahlprüfungskommission, eines Mitgliedes der Fürsorgekommission, zweier Mitglieder der Kindergarteninspektion, der Mitglieder weiterer Kommissionen mit eigener Entscheidungsbefugnis
-sowie der Mitglieder von Spezialkommissionen zur Prüfung einer
-Vorlage.
+Die Behördenmitglieder legen, unter Vorbehalt des Berufsgeheimnisses, ihre Interessenbindungen in
+einem Verzeichnis offen. Das Verzeichnis kann bei der Gemeindeverwaltung eingesehen werden.
+1
+
+§ 28
+
+Verantwortlichkeit
+
+Die Mitglieder der Gemeindebehörden sind nach Massgabe des kantonalen Haftungsrechts für ihre
+Amtsführung verantwortlich.
+1
+
+D. Gemeinderat
+§ 29
+
+Stellung, Zusammensetzung und Wahl
+
+Der Gemeinderat ist die leitende und oberste vollziehende Behörde der Einwohnergemeinde.
+Der Gemeinderat besteht aus der Gemeindepräsidentin oder dem Gemeindepräsidenten und weiteren
+vier Mitgliedern.
+3
+Der Gemeindepräsident oder die Gemeindepräsidentin sowie die Mitglieder des Gemeinderates werden durch Stimmabgabe an der Urne gewählt.
+1
+2
+
+§ 30
+
+Aufgaben und Befugnisse
+
+Der Gemeinderat besorgt alle Geschäfte der Einwohnergemeinde, die nicht einem anderen Gemeindeorgan vorbehalten sind. Er nimmt insbesondere folgende Aufgaben und Befugnisse wahr:
+1
+
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+
+Vertretung der Einwohnergemeinde nach aussen;
+Einberufung der Gemeindeversammlung;
+Vorbereitung und Vollzug der Beschlüsse der Gemeindeversammlung bzw. des Ergebnisses eines Urnengangs;
+Erstellen von Budget, Rechnung und Verwaltungsbericht;
+Organisation und Leitung der Gemeindeverwaltung und Einstellung des erforderlichen
+Personals;
+Erlass der zur Erfüllung der Gemeindeaufgaben nötigen Reglemente;
+Information der Bevölkerung über seine Absichten, Entscheidungen und Massnahmen sowie über die Arbeit der Gemeindeverwaltung nach Massgabe des kantonalen Rechts.
+
+Der Gemeinderat setzt die gemäss kantonalem Auftrag zu bestellenden Kommissionen ein, insbesondere die Dorfbildkommission sowie die Naturschutzkommission.
+3
+Er kann für die Behandlung spezieller Aufgaben, die in seine Kompetenz fallen, ständige oder befristete Kommissionen mit beratender Funktion einsetzen, wobei deren Zusammensetzung, Amtsdauer
+und Aufgaben in einem jeweiligen Reglement festzuhalten sind.
+4
+Der Gemeinderat ist für die Bestellung der Wahlbüros zuständig; die Einzelheiten sind in der Ordnung über Wahlen und Abstimmungen der Einwohnergemeinde Bettingen geregelt.
+2
+
+6
+
+Gemeindeordnung
+
+BeE 111.100
+
+Gemäss den von ihm erlassenen Reglementen kann der Gemeinderat Bussen bis zu Fr. 500 aussprechen. Die Bussen verfallen der Gemeindekasse.
+5
+
+§ 31
+1
+2
+
+Bereiche
+
+Die Aufgaben des Gemeinderates werden in verschiedene Bereiche aufgeteilt.
+Jedem Bereich steht ein Mitglied des Gemeinderates als Bereichsleiterin oder Bereichsleiter vor.
+
+§ 32
+
+Beschlussfassung
+
+Der Gemeinderat beschliesst als Kollegialbehörde.
+Er kann bestimmte Vollzugsaufgaben an einzelne seiner Mitglieder oder an die Gemeindeverwaltung
+delegieren.
+1
+2
+
+§ 33
+
+Gemeindepräsidium
+
+Die Gemeindepräsidentin oder der Gemeindepräsident steht dem Gemeinderat vor. Sie oder er hat
+insbesondere folgende Aufgaben und Befugnisse:
+1.
+Vorsitz an der Gemeindeversammlung und an den Gemeinderatssitzungen.
+2.
+Vollzug der von den Gemeindebehörden gefassten Beschlüsse.
+3.
+Vollzug derjenigen Beschlüsse, die nicht in die Zuständigkeit einer Bereichsleiterin bzw.
+eines Bereichsleiters fallen.
+4.
+Oberste Weisungs- und Überwachungsbefugnis sämtlicher Mitarbeiterinnen und Mitarbeiter der Einwohnergemeinde.
+1
+
+Die Gemeindepräsidentin oder der Gemeindepräsident erlässt in dringlichen Fällen die erforderlichen
+Anordnungen und erstattet darüber dem Gemeinderat an der nächsten Sitzung Bericht. Der Gemeinderat kann die Präsidialverfügungen aufheben, sofern dies für die davon Betroffenen keine erheblichen
+Nachteile zur Folge hat.
+2
+
+E. Kontrollorgane
+§ 34
+
+Rechnungsprüfungskommission
+
+Die Gemeindeversammlung wählt die Mitglieder der Rechnungsprüfungskommission, bestehend aus
+drei Mitgliedern und zwei Ersatzmitgliedern. Jedes zweite Jahr scheidet das amtsälteste Mitglied aus,
+das erste Ersatzmitglied rückt nach und ein neues Ersatzmitglied wird gewählt.
+2
+Personen, die zu den Mitgliedern des Gemeinderates oder zur Gemeindeverwalterin oder zum
+Gemeindeverwalter in einem in § 21 Abs. 2 dieser Ordnung bezeichneten Verwandtschaftsverhältnis
+stehen, sind in die Rechnungsprüfungskommission nicht wählbar. Im Übrigen gelten die Bestimmungen über die Unvereinbarkeiten.
+3
+Die Rechnungsprüfungskommission prüft das Budget und das gesamte Rechnungswesen der
+Einwohnergemeinde. Über das Prüfungsergebnis erstattet sie einen schriftlichen Bericht und unterbreitet der Gemeindeversammlung zugleich ihre Anträge. Die Gemeindeversammlung kann überdies der
+Rechnungsprüfungskommission Einzelgeschäfte finanzieller Natur zur Vorberatung überweisen.
+4
+Die Rechnungsprüfungskommission kann sämtliche das Rechnungswesen der Einwohnergemeinde
+betreffende Daten einsehen. Sie kann auch jederzeit und unangemeldet deren Kassenstand überprüfen.
+5
+Die Gemeindebehörden sowie das Gemeindepersonal sind verpflichtet, der Rechnungsprüfungskommission jede sich auf das Rechnungswesen beziehende Auskunft zu erteilen.
+1
+
+§ 35
+
+Wahlprüfungskommission
+
+Die Wahlprüfungskommission besteht aus fünf Mitgliedern, welche von der Gemeindeversammlung
+jeweils nach den Gesamterneuerungswahlen des Gemeinderats gewählt werden. Wiederwahl ist möglich.
+1
+
+7
+
+Gemeindeordnung
+
+BeE 111.100
+
+Die Wahlprüfungskommission hat die Gültigkeit der Urnenwahlen zu prüfen und einen Bericht zu erstellen. Die Validierung der Wahlen erfolgt gestützt auf diesen Bericht durch den Gemeinderat, die
+Validierung der Gemeinderatswahlen durch den Regierungsrat.
+3
+Die Beschlüsse über die Gültigkeit der Wahlen sind im Kantonsblatt zu veröffentlichen.
+2
+
+V. Gemeindeverwaltung
+§ 36
+
+Organisation
+
+Der Gemeinderat legt die Grundzüge der Organisation der Verwaltung fest. Er sorgt für ihre rechtmässige und leistungsfähige Tätigkeit.
+1
+
+§ 37
+
+Gemeindepersonal
+
+Das Personal wird öffentlich-rechtlich angestellt. Die Personalordnung bestimmt die Einzelheiten.
+Der Gemeinderat ist Anstellungsbehörde für die Gemeindeverwalterin oder den Gemeindeverwalter.
+Angestellt werden können alle in eidgenössischen Angelegenheiten stimmberechtigten Personen.
+3
+Die Gemeindeverwalterin oder der Gemeindeverwalter steht der gesamten Gemeindeverwaltung vor,
+überwacht ihre Tätigkeiten und ergreift die notwendigen Massnahmen nach Anhörung der Gemeindepräsidentin oder des Gemeindepräsidenten. Sie oder er ist gleichzeitig Gemeindeschreiberin oder schreiber. Das Reglement regelt die Einzelheiten.
+1
+2
+
+VI. Gemeindehaushalt und Rechnungswesen
+F. Mittelbeschaffung und Mittelverwendung
+§ 38
+
+Gemeindesteuern
+
+Die Einwohnergemeinde erhebt von den natürlichen Personen eine Einkommens- und eine Vermögenssteuer aufgrund der einjährigen Gegenwartsbemessung sowie eine Grundstückgewinnsteuer.
+1
+
+§ 39
+
+Gebühren
+
+Die Einwohnergemeinde erhebt die Verwaltungs-, Benutzungs- und Konzessionsgebühren nach
+Massgabe der Ordnungen und Reglemente.
+1
+
+§ 40
+
+Vorzugslasten
+
+Aufwendungen für Einrichtungen und Vorkehrungen, die einem wesentlichen Teil der Gemeindeangehörigen nicht oder nur in geringem Masse zugutekommen, können nach Massgabe der Ordnungen
+ganz oder teilweise durch besondere Beiträge der Begünstigten gedeckt werden.
+1
+
+§ 41
+
+Übrige Mittel
+
+Der Einwohnergemeinde stehen alle weiteren Mittel zur Verfügung, die ihr aufgrund der Gesetzgebung zustehen oder durch wirtschaftliche Tätigkeit zufliessen.
+1
+
+§ 42
+
+Mittelverwendung
+
+Die Mittel der Einwohnergemeinde werden in Beachtung ihrer Zweckbestimmung für die Erfüllung
+der Gemeindeaufgaben verwendet.
+2
+Soweit die Mittel nicht zur Erfüllung der Gemeindeaufgaben eingesetzt werden müssen, sind sie risikominimiert und Ertrag bringend anzulegen.
+1
+
+8
+
+Gemeindeordnung
+
+BeE 111.100
+
+G. Finanzplanung und Haushaltsführung
+§ 43
+
+Vorlage des Budgets
+
+Der Gemeinderat erstellt jährlich ein ausgewogenes, den finanziellen Verhältnissen angepasstes Bud get für das kommende Rechnungsjahr. Das Budget ist von der Rechnungsprüfungskommission zu prüfen. Danach ist es vom Gemeinderat vor Jahresende der Gemeindeversammlung zur Genehmigung
+vorzulegen.
+1
+
+§ 44
+
+Sondervorlage
+
+Einmalige Ausgaben, die den Betrag von Fr. 150'000 übersteigen, sind ausserhalb der Budgetvorlage
+besonders zu beschliessen. Dasselbe gilt für neue, wiederkehrende Ausgaben über Fr. 30'000 pro Jahr,
+sofern sie den Gesamtbetrag von Fr. 150'000 übersteigen.
+1
+
+§ 45
+
+Zusatzkredite, Nachtragskredite
+
+Werden im Laufe des Rechnungsjahres im Budget nicht vorgesehene Ausgaben notwendig oder erweisen sich die Budgetkredite als unzureichend, so sind hierfür der Gemeindeversammlung Zusatzbzw. Nachtragskredite zu beantragen, sofern der fehlende Kredit nicht aus den Finanzkompetenzen
+des Gemeinderates gedeckt werden kann. Kreditüberschreitungen, die gesetzlich festgesetzte Leistungen betreffen, sind mit der Abnahme der Jahresrechnung von der Gemeindeversammlung genehmigen
+zu lassen.
+1
+
+§ 46
+
+Finanzkompetenzen des Gemeinderates
+
+Unabhängig von den Budget- und Nachtragskrediten kann der Gemeinderat über folgende Beträge
+von sich aus verfügen:
+1.
+Für einzelne Ausgaben im Rechnungsjahr gesamthaft höchstens
+Fr. 150'000
+2.
+Ankauf von Grundstücken bis zum Betrag von
+Fr. 300'000
+1
+
+im Rechnungsjahr jedoch gesamthaft höchstens
+3.
+4.
+
+Fr. 600'000
+
+Verkauf und Verpfändung von Grundstücken bis zu einem jährlichen Gesamtbetrag von
+Fr. 75'000
+Einräumung von Baurechten auf Grundstücken bis zu einem Wert der belasteten Bodenfläche von
+Fr. 300'000
+pro Baurecht und Parzelle.
+
+Die Bewilligung von Ausgaben für Neuanschaffungen und Arbeitsvergebungen bis zum Betrag
+von Fr. 15'000 liegt in der Kompetenz der Bereichsleiterin bzw. des Bereichsleiters, sofern der dafür
+notwendige Kredit bewilligt ist.
+3
+Die in Abs. 1 und Abs. 2 hiervor bezifferten Finanzkompetenzen sind alle vier Jahre einer Prüfung zu
+unterziehen und nötigenfalls der Teuerung anzupassen.
+2
+
+H. Rechnungsführung
+§ 47
+
+Jahresrechnung
+
+Der Gemeinderat erstellt die Jahresrechnung nach den Grundsätzen des Harmonisierten Rechnungsmodells (HRM) und in Anlehnung an die internationalen Standards der Rechnungslegung.
+2
+Das Rechnungsjahr entspricht dem Kalenderjahr.
+3
+Nach der Prüfung durch Gemeinderat und Rechnungsprüfungskommission ist die Jahresrechnung innerhalb von vier Monaten nach Ablauf des Rechnungsjahres der Gemeindeversammlung zur Genehmigung vorzulegen.
+1
+
+9
+
+Gemeindeordnung
+
+BeE 111.100
+
+Auf Antrag der Rechnungsprüfungskommission oder der zuständigen Bereichsleiterin bzw. des zuständigen Bereichsleiters kann der Gemeinderat eine externe Revisionsstelle einsetzen.
+4
+
+VII. Rechtsmittel
+§ 48
+Gegen Verfügungen des Gemeindepräsidiums oder der Gemeindeverwaltung kann Rekurs an den
+Gemeinderat ergriffen werden.
+2
+Rekurse sind innert 10 Tagen seit Eröffnung der Verfügung beim Gemeinderat anzumelden. Innert
+30 Tagen, vom gleichen Zeitpunkt an gerechnet, ist die Rekursbegründung einzureichen. Diese hat die
+Anträge der Rekurrentin oder des Rekurrenten und deren Begründung mit Angabe der Beweismittel zu
+enthalten.
+3
+Gegen letztinstanzliche Verfügungen der Gemeindebehörden kann gemäss den Bestimmungen des
+Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons BaselStadt (Organisationsgesetz) Rekurs an den Regierungsrat ergriffen werden.
+4
+Vorbehalten bleiben besondere Bestimmungen in den kommunalen Ordnungen und Reglementen.
+1
+
+VIII. Schlussbestimmungen
+Vorstehende Gemeindeordnung ist zu publizieren. Sie wird am 1. Mai 2017 wirksam. Vorbehalten
+bleibt die Genehmigung durch den Regierungsrat. 3) Mit Wirksamwerden der vorstehenden Gemeindeordnung ist die Gemeindeordnung der Einwohnergemeinde Bettingen vom 12. November 1985 aufgehoben.
 
 3)
 
-4)
-
-6
-
-§ 5 samt Titel in der Fassung von § 50 des GVB vom 3. 12. 1996 (wirksam seit
-1. 1. 1997, publiziert am 8. 2. 1997).
-§ 6: Ziff. 6 in der Fassung des GVB vom 5. 12. 2000 (wirksam seit 1. 2. 2001);
-Ziff. 8 in der Fassung des GVB vom 11. 12. 2001 (wirksam seit 1. 1. 2002, publiziert am 13. 2. 2002).
-
-Gemeindeordnung
-
-BeE 111.100
-
-9. Bewilligung wiederkehrender und einmaliger Ausgaben.
-10. Beschlussfassung über die Aufnahme von Gemeindeanleihen.
-11. Beschlussfassung über Erwerb, Veräusserung und Verpfändung
-von Grundstücken.
-Urnenabstimmung
-§ 7. Über die Einführung der ausserordentlichen Gemeindeorganisation sprechen sich die Stimmberechtigten an der Urne aus.
-2
-Ebenso sind Abstimmungen anstatt in der Gemeindeversammlung
-unter Anwendung der Stimmurne durchzuführen, wenn es die Gemeindeversammlung beschliesst.
-Urnenwahl
-§ 8. Der Gemeindepräsident sowie die Mitglieder des Gemeinderates werden durch Stimmabgabe an der Urne gewählt.
-2
-Die Mitglieder der Steuerkommission, der Rechnungsprüfungskommission und der Kindergarteninspektion, das Mitglied der Fürsorgekommission sowie die Mitglieder weiterer Kommissionen mit eigener
-Entscheidungsbefugnis werden an der Urne gewählt, wenn es die Gemeindeversammlung beschliesst.5)
-Wahlverfahren
-§ 9. Die Wahlen werden nach dem Majorzverfahren durchgeführt.
-
-b. durchführung der gemeindeversammlung
-Einberufung
-§ 10. Die Gemeindeversammlung wird durch den Gemeinderat einberufen.
-2
-Zur Behandlung der wiederkehrenden Geschäfte, wie Budget, Rechnung und Verwaltungsbericht, findet zweimal jährlich eine Gemeindeversammlung statt.
-3
-Eine Gemeindeversammlung wird ausserdem einberufen
-a) auf einen vorhergehenden Beschluss der Gemeindeversammlung;
-b) auf Beschluss des Gemeinderates;
-c) wenn es 50 in Gemeindeangelegenheiten Stimmberechtigte unter
-Angabe des Verhandlungsgegenstandes schriftlich verlangen,
-wobei der Verhandlungsgegenstand in die Zuständigkeit der Gemeindeversammlung fallen muss.
-4
-Wird von seiten der Stimmberechtigten eine Gemeindeversammlung
-verlangt, so ist diese, vom rechtskräftigen Zustandekommen des Begehrens an gerechnet, innerhalb von drei Monaten, jedenfalls aber so
-rechtzeitig abzuhalten, dass der Zweck der Versammlung nicht vereitelt wird.
-
-5)
-
-§ 8 Abs. 2 in der Fassung des GVB vom 21. 9. 1999 (wirksam seit 7. 11. 1999).
-
-7
-1. 5. 2003
-
-G23
-
-111.100 BeE
-
-Bettingen: Einwohnergemeinde
-
-Zutritt zur Gemeindeversammlung
-§ 11. Die Gemeindeversammlung ist öffentlich.
-Nicht stimmberechtigte Einwohner der Gemeinde, die das 18. Altersjahr erreicht haben, können nach Behandlung der traktandierten
-Geschäfte durch die Gemeindeversammlung an den Gemeinderat Fragen über Angelegenheiten der Einwohnergemeinde stellen.
-2
-
-Aufbieten
-§ 12. Spätestens zehn Tage vor der Gemeindeversammlung sind die
-Stimmberechtigten durch Zustellung der Stimmrechtsausweise und
-der Traktandenliste mit allfälligen Erläuterungen aufzubieten.
-Unterlagen
-§ 13.6) Budget, Jahresrechnung und Kreditvorlagen sind an alle
-Stimmberechtigten zu versenden.
-2
-Genehmigungspflichtige Verträge und Entwürfe zu Ordnungen
-sowie andere wichtige Unterlagen sind während zehn Tagen vor der
-Gemeindeversammlung in der Gemeindeverwaltung zur Abholung beziehungsweise Einsichtnahme aufzulegen. Der Gemeinderat kann die
-Vervielfältigung und den Versand an alle Stimmberechtigten anordnen.
-Anträge
-§ 14. Jeder Stimmberechtigte kann zu den in der Traktandenliste aufgeführten Sachgeschäften Anträge zur Geschäftsordnung und zur
-Sache stellen.
-2
-Nach der Behandlung der angekündigten Geschäfte kann der Stimmberechtigte zu Gegenständen, die nicht auf der Traktandenliste stehen,
-Anträge stellen, sofern diese in den Kompetenzbereich der Gemeindeversammlung fallen.
-Vorschlagsrecht
-§ 15. Jeder Stimmberechtigte kann der Gemeindeversammlung die
-Überweisung eines neuen Geschäftes an den Gemeinderat zum Bericht und Antrag vorschlagen.
-Anfragerecht
-§ 16. Jeder Stimmberechtigte kann zur Tätigkeit der Gemeindebehörden und der Gemeindeverwaltung Anfragen stellen. Diese sind sofort oder in der nächsten Versammlung zu beantworten.
-
-6)
-
-8
-
-§ 13 in der Fassung des GVB vom 21. 9. 1999 (wirksam seit 7. 11. 1999).
-
-Gemeindeordnung
-
-BeE 111.100
-
-Beschlussfassung
-§ 17. Nur über ordnungsgemäss angekündigte Verhandlungsgegenstände kann materiell Beschluss gefasst werden.
-2
-Die Gemeindeversammlung entscheidet endgültig über die zur Behandlung stehenden Sachgeschäfte ohne Rücksicht auf die Zahl der anwesenden Stimmberechtigten.
-Rechtsgültigkeit der Beschlüsse
-§ 18. Beschlüsse werden am Tag der Annahme rechtskräftig. Vorbehalten bleibt eine allfällige Genehmigung durch kantonale Behörden.
-Protokoll
-§ 19. Das Protokoll der Gemeindeversammlung kann während zehn
-Tagen vor der nächsten Versammlung auf der Gemeindeverwaltung
-eingesehen werden. An der Gemeindeversammlung wird nur ein Beschlussprotokoll verlesen.
-
-9
-1. 5. 2003
-
-G23
-
-111.100 BeE
-
-Bettingen: Einwohnergemeinde
-
-III. Gemeindebehörden
-a. allgemeines
-Begriff
-§ 20. Gemeindebehörden sind die mit selbständiger Entscheidungsbefugnis ausgestatteten, durch Wahl bestellten und aus mindestens drei
-Mitgliedern bestehenden Organe der Gemeinde.
-Anwendbarkeit der Bestimmungen
-§ 21. Die für die Gemeindebehörden und die Behördenmitglieder
-geltenden Bestimmungen sind auf sämtliche kollegial zusammengesetzten Organe der Einwohnergemeinde und die Mitglieder dieser Organe anwendbar, soweit durch die Gemeindeordnung nicht etwas anderes bestimmt wird.
-Wählbarkeit
-§ 22. In eine Gemeindebehörde ist unter Vorbehalt von § 23 jeder
-Stimmberechtigte der Gemeinde wählbar.
-2
-Als Mitglieder beratender Organe können auch in der Gemeinde
-nicht stimmberechtigte Personen gewählt werden; vorbehalten bleibt
-§ 5 Abs. 2.
-Unvereinbarkeit
-§ 23. Die Mitglieder des Regierungsrates sowie die Mitarbeiter der
-Gemeinde können nicht gleichzeitig Mitglied einer Gemeindebehörde
-oder eines Kontrollorganes sein.
-2
-Niemand kann gleichzeitig Mitglied einer Gemeindebehörde und
-eines Kontrollorganes sein.
-3
-Derselben Gemeindebehörde dürfen nicht angehören Eltern und
-Kinder, die Geschwister samt deren Ehegatten und Kinder, Onkel und
-Tante, der (andere) Ehegatte samt seinen Eltern und Geschwistern.
-4
-Werden in einer Behörde zwei oder mehrere Personen gewählt, die
-ihr aufgrund von Abs. 3 nicht gleichzeitig angehören dürfen, so entscheidet die höhere Stimmenzahl, bei Stimmengleichheit das Los.
-Amtsdauer
-§ 24. Die Amtsdauer der Gemeindebehörden beträgt vier Jahre, sofern nichts anderes bestimmt ist. Wiederwahl ist möglich.
+Vom Regierungsrat des Kantons Basel-Stadt genehmigt am 16. August 2016.
 
 10
-
-Gemeindeordnung
-
-BeE 111.100
-
-Verantwortlichkeit
-§ 25. Die Mitglieder der Gemeindebehörden sind gemäss den Bestimmungen des kantonalen Beamtengesetzes6a) für ihre Amtsführung
-verantwortlich.
-Konstituierung
-§ 26. Soweit nicht besondere Vorschriften bestehen, konstituieren
-sich die Gemeindebehörden selbst.
-Sitzungen
-§ 27. Die Sitzungen der Gemeindebehörden sind nicht öffentlich.
-Ein Drittel der Mitglieder kann für bestimmte Geschäfte eine Sitzung verlangen.
-
-2
-
-Beschlussfassung
-§ 28. Die Behörde ist nur beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
-Schweigepflicht, Ausstandspflicht
-§ 29. Die Behördemitglieder sind verpflichtet, Feststellungen, die sie
-bei ihrer amtlichen Tätigkeit gemacht haben, gegenüber Aussenstehenden geheimzuhalten, sofern das öffentliche oder ein privates Interesse dies erfordert.
-2
-Behördemitglieder, die an einem Geschäft persönlich beteiligt sind
-oder zu einem Beteiligten in einem in der Gemeindeordnung § 23 bezeichneten Verwandtschaftsverhältnis stehen, haben in den Ausstand
-zu treten.
-
-b. der gemeinderat
-Stellung
-§ 30. Der Gemeinderat ist die verwaltende und die vollziehende Behörde der Einwohnergemeinde.
-Mitgliederzahl
-§ 31. Der Gemeinderat besteht aus dem Gemeindepräsidenten und
-weiteren vier Mitgliedern.
-
-6a)
-
-§ 25: Dieses G ist aufgehoben. Massgebend ist jetzt das Personalgesetz vom
-17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
-
-11
-1. 5. 2003
-
-G23
-
-111.100 BeE
-
-Bettingen: Einwohnergemeinde
-
-Aufgaben und Befugnisse
-§ 32.7) Der Gemeinderat besorgt alle Geschäfte der Einwohnergemeinde, die nicht einem anderen Gemeindeorgan vorbehalten sind. Er
-nimmt namentlich folgende Aufgaben und Befugnisse wahr:
-Vertretung der Gemeinde nach aussen;
-Einberufung der Gemeindeversammlung;
-Vorbereitung und Vollzug der Beschlüsse der Gemeindeversammlung;
-Erstellen von Budget, Rechnung und Verwaltungsbericht;
-Organisation der Gemeindeverwaltung und Einstellung des erforderlichen Personals;
-Erlass der zur Erfüllung der Gemeindeaufgaben nötigen Reglemente;
-Information der Bevölkerung über seine Absichten, Entscheidungen
-und Massnahmen sowie über die Arbeit der Gemeindeverwaltung, soweit ein allgemeines Interesse dazu besteht und durch die Information
-keine wesentlichen öffentlichen oder privaten Interessen verletzt werden.
-2
-Der Gemeinderat kann Geschäfte, die in seine Zuständigkeit fallen,
-zur Beratung und Stellungnahme an ständige Kommissionen überweisen.
-3
-Der Gemeinderat kann zur Prüfung und Vorbereitung einzelner Geschäfte Spezialkommissionen einsetzen. Diese Kommissionen werden
-aufgelöst, wenn sie ihren Auftrag erfüllt haben oder wenn auf ihre weitere Tätigkeit verzichtet wird.
-Ressorts
-§ 33. Die Aufgaben des Gemeinderates werden in Ressorts aufgeteilt. Jedem Ressort steht ein Mitglied des Gemeinderates vor.
-2
-Über die Zuteilung der einzelnen Ressorts unter die Mitglieder entscheidet der Gemeinderat selbst.
-Beschlüsse
-§ 34. Der Gemeinderat beschliesst grundsätzlich als Kollegialbehörde.
-Bussen
-§ 35. In den von ihm erlassenen Reglementen kann der Gemeinderat
-Bussen bis Fr. 500.– androhen. Die Bussen verfallen der Gemeindekasse.
-
-7)
-
-§ 32 in der Fassung des GVB vom 21. 9. 1999 (wirksam seit 7. 11. 1999).
-
-12
-
-Gemeindeordnung
-
-BeE 111.100
-
-Verfahren bei Übertretungen
-§ 36. Wenn eine Busse wegen Übertretung einer Vorschrift ausgesprochen wird, ist der Fehlbare auf sein Verlangen vom Gemeinderat
-bzw. von der Steuerkommission anzuhören.
-2
-Die Bussenverfügung erfolgt schriftlich und enthält eine Rechtsmittelbelehrung.
-Gemeindepräsident
-§ 37. Der Gemeindepräsident ist der Vorsteher der Gemeinde. In
-dieser Funktion hat er folgende Aufgaben und Befugnisse:
-1. Er hat den Vorsitz in der Gemeindeversammlung und in den Gemeinderatssitzungen.
-2. Er sorgt für den Vollzug der von den Gemeindeorganen gefassten
-Beschlüsse.
-3. Er vollzieht diejenigen Beschlüsse selbst, die nicht in den Aufgabenbereich eines Ressortvorstehers fallen.
-4.7a) Er oder sie ist der oder die oberste Vorgesetzte der Mitarbeiterinnen und Mitarbeiter der Gemeinde. Er oder sie überwacht ihre
-Tätigkeiten und ergreift wenn nötig Massnahmen nach Anhörung
-des zuständigen Mitglieds des Gemeinderates.
-2
-Er erlässt in dringlichen Fällen die erforderlichen Anordnungen und
-erstattet darüber dem Gemeinderat an der nächsten Sitzung Bericht.
-Der Gemeinderat kann die Präsidialverfügungen aufheben, sofern dies
-für die davon Betroffenen keine erheblichen Nachteile zur Folge hat.
-
-c.7b)
-§§ 38 und 39.7b)
-
-7a)
-
-7b)
-
-§ 37 Abs. 1 Ziff. 4 in der Fassung des GVB vom 5. 12. 2000 (wirksam seit 1. 2.
-2001).
-Abschn. C mit §§ 38 und 39 aufgehoben durch GVB vom 11. 12. 2001 (wirksam
-seit 1. 1. 2002, publiziert am 13. 2. 2002).
-
-13
-1. 5. 2003
-
-G23
-
-111.100 BeE
-
-Bettingen: Einwohnergemeinde
-
-IV. Die Kontrollorgane
-a. die rechnungsprüfungskommission
-Zusammensetzung und Wahl
-§ 40. Die Rechnungsprüfungskommission besteht aus drei Mitgliedern und zwei Ersatzleuten. Jedes zweite Jahr scheidet das amtsälteste
-Mitglied aus, das erste Ersatzmitglied rückt nach, und ein neues wird
-gewählt.
-2
-Personen, die zu den Mitgliedern des Gemeinderates, zum Gemeindepräsidenten sowie zum Gemeindeverwalter in einem in § 23 dieser
-Ordnung bezeichneten Verwandtschaftsverhältnis stehen, sind in die
-Rechnungsprüfungskommission nicht wählbar. Im übrigen sind die Bestimmungen über die Unvereinbarkeit zu beachten.
-Aufgaben und Befugnisse
-§ 41.7c) Die Rechnungsprüfungskommission prüft das Budget und das
-gesamte Rechnungswesen der Einwohnergemeinde. Über das Prüfungsergebnis erstattet sie einen schriftlichen Bericht und unterbreitet
-der Gemeindeversammlung zugleich ihre Anträge.
-2
-Die Gemeindeversammlung kann der Rechnungsprüfungskommission Einzelgeschäfte finanzieller Natur zur Vorberatung überweisen.
-3
-Die Rechnungsprüfungskommission kann sämtliche das Rechnungswesen der Einwohnergemeinde betreffenden Daten einsehen. Sie
-kann auch jederzeit und unangemeldet deren Kassenstand überprüfen.
-4
-Die Behörden und Beamten der Einwohnergemeinde sind verpflichtet, der Rechnungsprüfungskommission jede sich auf das Rechnungswesen beziehende Auskunft zu erteilen.
-
-b. die wahlprüfungskommission
-§ 42. Die Wahlprüfungskommission besteht aus fünf Mitgliedern, die
-jeweils nach den Gesamterneuerungswahlen für den Gemeinderat gewählt werden. Wiederwahl ist möglich.
-Aufgaben und Befugnisse
-§ 43. Die Wahlprüfungskommission hat die Gültigkeit der Urnenwahlen zu prüfen. Die Validierung der Wahlen erfolgt auf den Bericht
-dieser Kommission durch den Gemeinderat, die Validierung der Gemeinderatswahlen durch den Regierungsrat.
-2
-Die Beschlüsse über die Gültigkeit der Wahlen sind im Kantonsblatt
-zu veröffentlichen.
-
-7c)
-
-14
-
-§ 41: Abs. 3 in der Fassung des GVB vom 11. 12. 2001 (wirksam seit 1. 1. 2002,
-publiziert am 13. 2. 2002); Abs. 4 letzter Satz aufgehoben durch denselben
-GVB.
-
-Gemeindeordnung
-
-BeE 111.100
-
-V. Hilfsorgane
-a. begriff
-§ 44. Hilfsorgane sind diejenigen kollegial zusammengesetzten Organe, die weder Behörden noch Kontrollorgane sind.
-
-b. beratende kommissionen
-Ständige, nichtständige Kommissionen
-§ 45. Der Gemeinderat und die Gemeindeversammlung können für
-die Behandlung spezieller Aufgabenkreise, die in ihre Kompetenz fallen, ständige oder nichtständige Kommissionen mit beratender Funktion einsetzen.
-2
-Die Mitgliederzahl der Kommissionen, ihre Amtsdauer und ihre
-Aufgaben regelt der Gemeinderat.
-Beizug von Nichtmitgliedern
-§ 46. Die Kommissionen können zu ihren Sitzungen Nichtmitglieder
-als Sachverständige beiziehen. Diese haben beratende Stimme.
-
-c. wahlbüro
-Bestellung8)
-§ 47.8) Die Leitung der im Wahllokal vorzunehmenden Wahl- und
-Stimmhandlungen wird einem oder mehreren aus wenigstens fünf Mitgliedern bestehenden Wahlbüro übertragen.
-2
-Die Mitglieder des/der Wahlbüros werden vom Gemeinderat aus den
-Stimmberechtigten bestellt. Personen, die auf einem schriftlichen
-Wahlvorschlag stehen, dürfen bei der betreffenden Wahl nicht als Mitglied des Wahlbüros amten.
-3
-Im übrigen gelten hinsichtlich des Ausstandes der Mitglieder des/der
-Wahlbüros die Bestimmungen von § 1 des kantonalen Gesetzes betreffend den Austritt in Behörden vom 4. März 1872 (SG BS 138.100) sinngemäss.
-
-8)
-
-§ 47 samt Titel in der Fassung von § 50 des GVB vom 3. 12. 1996 (wirksam seit
-1. 1. 1997, publiziert am 8. 2. 1997).
-
-15
-1. 5. 2003
-
-G23
-
-111.100 BeE
-
-Bettingen: Einwohnergemeinde
-
-Organisation und Aufgaben9)
-§ 47a.9) Der Gemeinderat bezeichnet ein Mitglied als Vorstand des
-Wahlbüros, ein anderes als Stellvertreter. Dem Vorstand und bei dessen Verhinderung dem Stellvertreter steht der Vorsitz und die Leitung
-des Wahlbüros zu.
-2
-Dem Wahlbüro wird ein Sekretär oder eine Sekretärin, in der Regel
-ein Mitarbeiter oder eine Mitarbeiterin der Gemeindeverwaltung, zugeteilt.
-3
-Das Wahlbüro trifft seine Entscheidungen nach Stimmenmehrheit
-der anwesenden Mitglieder. Bei Stimmengleichheit hat der Vorstand
-den Stichentscheid. Der Sekretär oder die Sekretärin hat beratende
-Stimme.
-4
-Hinsichtlich der Aufgaben der Wahlbüros gelten die Bestimmungen
-der Ordnung über Wahlen und Abstimmungen der Einwohnergemeinde Bettingen sowie gegebenenfalls die bezüglichen kantonalen
-Bestimmungen.
-
-VI. Verwaltungsorganisation
-Organisationskompetenz, organisatorische Grundsätze
-§ 48. Die Verwaltung wird vom Gemeinderat organisiert. Er sorgt für
-ihre rechtmässige und leistungsfähige Tätigkeit.
-Gemeindeverwalter
-§ 49.10) Der Gemeinderat ist Anstellungsbehörde für den Gemeindeverwalter oder die Gemeindeverwalterin. Angestellt werden können
-alle stimmberechtigten Schweizer Bürgerinnen und Bürger.
-2
-Der Gemeindeverwalter oder die Gemeindeverwalterin steht der gesamten Gemeindeverwaltung vor. Er oder sie ist gleichzeitig Gemeindeschreiber oder -schreiberin. Einzelheiten der Aufgaben und Befugnisse werden vom Gemeinderat festgesetzt.
-
-9)
-
-10)
-
-16
-
-§ 47a samt Titel beigefügt durch § 50 des GVB vom 3. 12. 1996 (wirksam seit
-1. 1. 1997, publiziert am 8. 2. 1997).
-§ 49 in der Fassung des GVB vom 5. 12. 2000 (wirksam seit 1. 2. 2001).
-
-Gemeindeordnung
-
-BeE 111.100
-
-VII. Gemeindehaushalt und Rechnungswesen
-a. mittelbeschaffung und mittelverwendung
-Gemeindesteuern
-§ 50. Die Einwohnergemeinde erhebt eine jährliche Steuer auf das
-Einkommen natürlicher Personen sowie eine Grundstückgewinnsteuer.11)
-Gebühren
-§ 51. Die Einwohnergemeinde erhebt für besondere Besorgungen
-und für Bewilligungen Gebühren nach Massgabe des vom Gemeinderat erlassenen Gebührenreglementes (Kanzleigebühren).
-2
-Weitere Gebühren können durch Ordnungen und Benützungsreglemente festgesetzt werden.
-Vorzugslasten
-§ 52. Aufwendungen für Einrichtungen und Vorkehrungen, die
-einem wesentlichen Teil der Gemeindeangehörigen nicht oder nur in
-geringem Masse zugute kommen, können nach Massgabe der Ordnungen ganz oder teilweise durch besondere Beiträge der Begünstigten gedeckt werden.
-Übrige Mittelverwendung
-§ 53. Der Einwohnergemeinde stehen alle weiteren Mittel zur Verfügung, die ihr aufgrund der Gesetzgebung zustehen oder durch wirtschaftliche Tätigkeit zufliessen.
-Mittelverwendung
-§ 54. Die Mittel der Einwohnergemeinde werden in Beachtung ihrer
-Zweckbestimmung für die Erfüllung der Gemeindeaufgaben verwendet.
-2
-Soweit die Mittel nicht zur Erfüllung der Gemeindeaufgaben eingesetzt werden müssen, sind sie sicher und ertragbringend anzulegen.
-
-11)
-
-§ 50: Der Ausdruck «Grundstückgewinnsteuer» gemäss GVB vom 20. 11. 1990
-(wirksam seit 20. 1. 1991).
-
-17
-1. 5. 2003
-
-G23
-
-111.100 BeE
-
-Bettingen: Einwohnergemeinde
-
-b. budget, behördliche finanzkompetenzen,
-zusatzkredite, nachtragskredite
-Vorlage des Budgets
-§ 55. Der Gemeinderat stellt jährlich das Budget für das kommende
-Rechnungsjahr auf. Das Budget ist von der Rechnungsprüfungskommission zu prüfen. Danach ist es vom Gemeinderat vor Jahresende der
-Gemeindeversammlung zur Genehmigung vorzulegen.
-Sondervorlage
-§ 56. Einmalige Ausgaben, die den Betrag von Fr. 100 000.– übersteigen, sind ausserhalb der Budgetvorlage besonders zu beschliessen.
-Dasselbe gilt für neue, wiederkehrende Ausgaben über Fr. 20 000.– pro
-Jahr, sofern sie den Gesamtbetrag von Fr. 100 000.– übersteigen.
-Zusatzkredite, Nachtragskredite
-§ 57. Werden im Laufe des Rechnungsjahres im Budget nicht vorgesehene Ausgaben notwendig oder erweisen sich die Budgetkredite als
-unzureichend, so sind hiefür der Gemeindeversammlung Zusatz- bzw.
-Nachtragskredite zu beantragen, sofern der fehlende Kredit nicht aus
-den Finanzkompetenzen des Gemeinderates gedeckt werden kann.
-Kreditüberschreitungen, die gesetzlich festgesetzte Leistungen betreffen, sind mit der Rechnungsablage von der Gemeindeversammlung genehmigen zu lassen.
-Finanzkompetenzen des Gemeinderates
-§ 58.12) Unabhängig von den Budget- und Nachtragskrediten kann
-der Gemeinderat über folgende Beträge von sich aus verfügen:
-a) Für einzelne Ausgaben im Rechnungsjahr gesamthaft höchstens
-Fr. 100 000.–.
-b) Ankauf von Grundstücken bis zum Betrag von Fr. 200 000.–, im
-Rechnungsjahr jedoch gesamthaft höchstens Fr. 400 000.–.
-c) Verkauf und Verpfändung von Grundstücken bis zu einem jährlichen Gesamtbetrag von Fr. 50 000.–.
-d) Einräumung von Baurechten auf Grundstücken bis zu einem Wert
-der belasteten Bodenfläche von Fr. 200 000.– pro Baurecht und
-Parzelle.
-2
-Die Bewilligung von Ausgaben für Neuanschaffungen und Arbeitsvergebungen bis zum Betrag von Fr. 10 000.– liegt in der Kompetenz
-des Ressortvorstehers, sofern der dafür notwendige Kredit bewilligt ist.
-
-12)
-
-18
-
-§ 58 Abs. 1 lit. a und Abs. 2 in der Fassung des GVB vom 21. 9. 1999 (wirksam
-seit 7. 11. 1999).
-
-Gemeindeordnung
-
-BeE 111.100
-
-c. rechnungsführung
-Jahresrechnung
-§ 59. Das Rechnungsjahr entspricht dem Kalenderjahr.
-Nach der Prüfung durch Gemeinderat und Rechnungsprüfungskommission ist die Jahresrechnung innerhalb von vier Monaten nach Ablauf des Rechnungsjahres der Gemeindeversammlung zur Genehmigung vorzulegen.
-2
-
-VIII. Rekurs
-§ 60. Gegen letztinstanzliche Verfügungen der Gemeindebehörden
-kann gemäss den Bestimmungen des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt
-(Organisationsgesetz) Rekurs an den Regierungsrat ergriffen werden.
-
-IX. Übergangs- und Schlussbestimmungen
-Wahl der Rechnungsprüfungskommission
-§ 61. An der Frühjahrsversammlung 1986 sind die drei Mitglieder
-und die zwei Ersatzmitglieder der Rechnungsprüfungskommission zu
-wählen. Die Wahl erfolgt nach den Bestimmungen der Geschäftsordnung der Einwohnergemeindeversammlung. Bei Wahl an der Urne
-gelten die Bestimmungen der Ordnung betreffend die Wahlen und Abstimmungen.
-2
-Das Mitglied mit der geringsten Stimmenzahl scheidet nach zwei Jahren aus, und das Ersatzmitglied mit der höchsten Stimmenzahl rückt
-nach. Bei Stimmengleichheit oder bei stiller Wahl entscheidet das Los.
-Die Gemeindeordnung ist zu publizieren; sie wird auf den 1. Januar
-1986 wirksam. Vorbehalten bleibt die Genehmigung durch den Regierungsrat.13)
-
-13)
-
-Publiziert am 22. 1. 1986. Vom RR genehmigt am 23. 12. 1985.
-
-19
-1. 5. 2003
-
-G23
