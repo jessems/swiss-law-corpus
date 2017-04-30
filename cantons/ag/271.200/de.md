@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "271.200"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2017-04-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/271.200/versions/2372/show_as_json"
+version: "2017-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/271.200/versions/3290/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1397"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Verwaltungsrechtspflege
 
 (Verwaltungsrechtspflegegesetz, VRPG)
 
-Vom 04.12.2007 (Stand 01.04.2017)
+Vom 04.12.2007 (Stand 01.05.2017)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -53,7 +53,9 @@ beschliesst:
 
 <sup>1</sup> Die Verjährung öffentlich-rechtlicher Geldforderungen durch Ablauf gesetzlich festgelegter Fristen ist von Amtes wegen zu beachten.
 
-<sup>2</sup> Öffentlich-rechtliche Geldforderungen, für deren Geltendmachung das Gesetz nicht bestimmte Fristen festlegt, verjähren innert 10, periodisch zu erbringende Leistungen innert 5 Jahren. Die Verjährungsfrist beginnt zu laufen, sobald die Forderungen berechnet werden können.
+<sup>2</sup> Öffentlich-rechtliche Geldforderungen, für deren Geltendmachung das Gesetz nicht bestimmte Fristen festlegt, verjähren innert 10, periodisch zu erbringende Leistungen innert 5 Jahren. Die Verjährungsfrist beginnt zu laufen, sobald die Forderungen berechnet und geltend gemacht werden können. \*
+
+<sup>2<sup>bis</sup></sup> Öffentlich-rechtliche Forderungen, für die im Grundbuch ein Grundpfand eingetragen ist, unterliegen keiner Verjährung. \*
 
 <sup>3</sup> Eine Unterbrechung der Verjährungsfristen tritt ein durch
 
@@ -376,6 +378,8 @@ beschliesst:
 ###### § 40 Einsprache
 
 <sup>1</sup> Gegen erstinstanzliche Entscheide kann bei der entscheidenden Behörde Einsprache geführt werden, wenn dies vorgesehen ist.
+
+<sup>1<sup>bis</sup></sup> Die Einsprachefrist beträgt 30 Tage. Sonderbestimmungen in anderen Erlassen bleiben vorbehalten. \*
 
 <sup>2</sup> Die Behörde entscheidet unter Berücksichtigung der Vorbringen in der Einsprache neu.
 
@@ -724,7 +728,7 @@ Präsident des Grossen Rats
 
 Schöni
 
-Protokollführer
+Protokollführerin
 
 i.V. Ommerli
 
@@ -770,6 +774,9 @@ i.V. Ommerli
 | 06.12.2011 | 01.01.2013 | § 60 Abs. 1, lit. a) | geändert | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 60 Abs. 1, lit. c) | geändert | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 63 | Titel geändert | 2012/5-02 |
+| 20.09.2016 | 01.05.2017 | § 5 Abs. 2 | geändert | 2017/4-04 |
+| 20.09.2016 | 01.05.2017 | § 5 Abs. 2<sup>bis</sup> | eingefügt | 2017/4-04 |
+| 20.09.2016 | 01.05.2017 | § 40 Abs. 1<sup>bis</sup> | eingefügt | 2017/4-04 |
 | 25.10.2016 | 01.04.2017 | § 7 Abs. 3 | geändert | 2017/3-01 |
 
 # Änderungstabelle - Nach Paragraph
@@ -777,6 +784,8 @@ i.V. Ommerli
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.12.2007 | 01.01.2009 | Erstfassung | 2008 S. 329 |
+| § 5 Abs. 2 | 20.09.2016 | 01.05.2017 | geändert | 2017/4-04 |
+| § 5 Abs. 2<sup>bis</sup> | 20.09.2016 | 01.05.2017 | eingefügt | 2017/4-04 |
 | § 7 Abs. 3 | 25.10.2016 | 01.04.2017 | geändert | 2017/3-01 |
 | § 8 | 23.03.2010 | 01.01.2011 | Titel geändert | 2010/5-07 |
 | § 13 Abs. 2, lit. b) | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
@@ -792,6 +801,7 @@ i.V. Ommerli
 | § 34 | 23.03.2010 | 01.01.2011 | Titel geändert | 2010/5-07 |
 | § 34 Abs. 2<sup>bis</sup> | 23.03.2010 | 01.01.2011 | eingefügt | 2010/5-07 |
 | § 34 Abs. 3 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
+| § 40 Abs. 1<sup>bis</sup> | 20.09.2016 | 01.05.2017 | eingefügt | 2017/4-04 |
 | § 47 Abs. 3 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
 | Titel 4.2.4. | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 53 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
