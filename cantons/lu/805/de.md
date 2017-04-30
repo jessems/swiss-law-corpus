@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "805"
 title: "Verordnung über die universitären Medizinalberufe"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/59066/de"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/59069/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11179"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 805
 Verordnung
 über die universitären Medizinalberufe
-vom 28. April 2009 (Stand 1. Juli 2016)
+vom 28. April 2009 (Stand 1. Mai 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 16 Absatz 1, 17 Absatz 2, 20 Absätze 1c und 2, 21, 22 Absatz 1, 23
@@ -204,9 +204,8 @@ Register der universitären Medizinalberufe ein.
 § 7a *
 
 Betriebliche Voraussetzungen
-Die Bewilligungsinhaberinnen und -inhaber müssen über die Einrichtungen verfügen,
-die nach den geltenden Grundsätzen ihres Berufs für die Erbringung ihrer Leistungen erforderlich sind. Vorbehalten bleiben die Bestimmungen der Heilmittelverordnung vom
-28. April 2009 über die Einrichtung von Apotheken.
+Die Bewilligungsinhaberinnen und -inhaber müssen über das Personal und die Einrichtungen verfügen, die nach den geltenden Grundsätzen ihres Berufs für die Erbringung
+ihrer Leistungen erforderlich sind. Vorbehalten bleiben die Bestimmungen der Heilmittelverordnung vom 28. April 2009 über die Einrichtung von Apotheken. *
 1
 
 § 8
@@ -272,6 +271,13 @@ der Verwandten.
 sonstige Störungen der psychischen und physischen Gesundheit von Menschen und beugen ihnen vor.
 1
 
+2
+
+Sie dürfen Tätigkeiten an unter ihrer fachlichen Aufsicht tätige medizinische Praxisassistentinnen und -assistenten delegieren, soweit diese durch die abgeschlossene Berufsausbildung mit eidgenössischem Fähigkeitsausweis und allfällige ergänzende Sachkundenachweise dazu befähigt sind. Die Delegation hat patientenspezifisch mündlich oder
+schriftlich zu erfolgen, soweit die delegierte Tätigkeit nicht aus der Patientendokumentation ersichtlich ist. Die Erhebung von Befunden nach strukturierten und standardisierten
+Praxisvorgehensweisen ist delegierbar. Die Diagnose- und die Indikationsstellung sind
+in keinem Fall delegierbar. *
+
 § 12
 
 Zahnärztinnen und -ärzte
@@ -282,6 +288,10 @@ der Zähne, des Kiefers sowie der Mundhöhle und beugen ihnen vor.
 2
 
 Sie sind verpflichtet, für Allgemeinanästhesien einen Arzt oder eine Ärztin beizuziehen.
+
+6
+
+Nr. 805
 
 § 13
 
@@ -296,14 +306,7 @@ Grundsätzen der Chiropraktik.
 Sie dürfen
 a.
 Röntgenbilder des Bewegungsapparates anfertigen,
-
-6
-
-Nr. 805
-
-b. *
-
-im Rahmen der Berufsausübung diejenigen Arzneimittel anwenden, die von der
+b. * im Rahmen der Berufsausübung diejenigen Arzneimittel anwenden, die von der
 Dienststelle Gesundheit und Sport bezeichnet werden, sowie Arzneimittel nach
 Artikel 4 Unterabsatz b der Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (KLV) vom 29. September 199512 verordnen.
 3
@@ -327,13 +330,27 @@ unter Einhaltung der Vorschriften der Chemikaliengesetzgebung mit Chemikalien
 umzugehen,
 e.
 Blutentnahmen kapillar sowie klinisch-chemische und mikroskopische Untersuchungen durchzuführen, sofern ihre Fachkenntnisse sie dazu befähigen.
-2
-Apothekerinnen oder Apothekern, die eine Spitalapotheke leiten, ist der freie Publikumsverkauf untersagt. Im Übrigen haben sie die Befugnisse gemäss Absatz 1.
+1bis
+Apothekerinnen und Apotheker, die über den Fähigkeitsausweis FPH «Impfen und
+Blutentnahme» verfügen und die damit verbundene Fortbildung nachweisen können,
+dürfen ohne ärztliche Verschreibung Personen über 16 Jahre, die kein besonderes Impfrisiko aufweisen, gemäss dem aktuellen schweizerischen Impfplan impfen. Folgeimpfungen dürfen mit Ausnahme der Impfungen gegen Grippe und gegen Frühsommer-Meningoenzephalitis (FSME) nur vorgenommen werden, wenn die erste Impfung durch einen
+Arzt oder eine Ärztin erfolgt ist. Die Impfungen sind in einer dafür geeigneten Räumlichkeit einer Apotheke durchzuführen, welche über eine Notfallausrüstung verfügt. *
 1
 
+2
+
+Apothekerinnen oder Apothekern, die eine Spitalapotheke leiten, ist der freie Publikumsverkauf untersagt. Im Übrigen haben sie die Befugnisse gemäss Absatz 1.
 3
 
 Die Apotheken gewährleisten eine zeit- und bedarfsgerechte Versorgung mit den gebräuchlichen und den bei Notfällen erforderlichen Arzneimitteln.
+12
+
+SR 832.112.31
+
+Nr. 805
+
+7
+
 4
 
 Die verantwortlichen Leiterinnen und Leiter öffentlicher Apotheken können mit ihrem
@@ -347,14 +364,6 @@ Tierärztinnen und -ärzte diagnostizieren und behandeln Krankheiten, Verletzung
 sonstige Störungen der psychischen und physischen Gesundheit von Tieren. Sie beugen
 der Übertragung von Krankheiten durch Tiere auf den Menschen vor und tragen zur Sicherheit der Lebensmittel bei.
 1
-
-12
-
-SR 832.112.31
-
-Nr. 805
-
-7
 
 3 Stellvertretung und Assistenz
 § 16
@@ -388,7 +397,13 @@ Die Bewilligung für die Beschäftigung einer Assistenz wird einer universitäre
 a.
 ein eidgenössisches oder ein als gleichwertig anerkanntes ausländisches Diplom
 gemäss Medizinalberufegesetz besitzt,
+
+8
+
+Nr. 805
+
 b.
+
 vertrauenswürdig ist sowie physisch und psychisch Gewähr für eine einwandfreie
 Berufsausübung bietet.
 Ärztinnen und Ärzte sowie Chiropraktorinnen und Chiropraktoren müssen sich zusätzlich in Weiterbildung zu einem eidgenössischen Weiterbildungstitel gemäss Medizinalberufegesetz befinden.
@@ -398,13 +413,7 @@ Die Bewilligung ist befristet: *
 a.
 bei Ärztinnen und Ärzten sowie Chiropraktorinnen und Chiropraktoren längstens
 bis zum Erwerb des Weiterbildungstitels,
-
-8
-
-Nr. 805
-
 b.
-
 bei Zahnärztinnen und Zahnärzten für die nach Artikel 42 der eidgenössischen
 Verordnung über die Krankenversicherung (KVV) vom 27. Juni 199513 erforderliche zweijährige praktische Weiterbildung nach Erwerb des Diploms oder für die
 praktische Weiterbildung im Hinblick auf den Erwerb eines eidgenössischen Weiterbildungstitels als Fachzahnarzt oder Fachzahnärztin.
@@ -439,15 +448,6 @@ zu melden.
 Der Bewilligungsinhaber oder die Bewilligungsinhaberin sorgt für eine den Fähigkeiten des Praktikanten oder der Praktikantin angemessene fachliche Kontrolle. Er oder sie
 hat anwesend zu sein.
 
-4 Obduktion und Organentnahme
-§ 18
-
-Obduktion
-Hat sich die verstorbene Person nicht zu einer Obduktion geäussert, sind folgende Personen als nächste Angehörige der Reihe nach berechtigt, einer solchen zuzustimmen
-oder sie abzulehnen:
-a. * die in einer Patientenverfügung oder in einem Vorsorgeauftrag bezeichnete Person,
-1
-
 13
 
 SR 832.102. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
@@ -456,9 +456,14 @@ Nr. 805
 
 9
 
-b. *
+4 Obduktion und Organentnahme
+§ 18
 
-der Beistand oder die Beiständin mit einem Vertretungsrecht bei medizinischen
+Obduktion
+Hat sich die verstorbene Person nicht zu einer Obduktion geäussert, sind folgende Personen als nächste Angehörige der Reihe nach berechtigt, einer solchen zuzustimmen
+oder sie abzulehnen:
+a. * die in einer Patientenverfügung oder in einem Vorsorgeauftrag bezeichnete Person,
+b. * der Beistand oder die Beiständin mit einem Vertretungsrecht bei medizinischen
 Massnahmen,
 c. * wer als Ehegatte oder Ehegattin, eingetragener Partner oder eingetragene Partnerin einen gemeinsamen Haushalt mit der urteilsunfähigen Person führt oder ihr regelmässig und persönlich Beistand leistet,
 d. * die Person, die mit der urteilsunfähigen Person einen gemeinsamen Haushalt führt
@@ -471,6 +476,7 @@ Beistand leisten.
 Die Personen gemäss Absatz 1 können Einsicht in den Obduktionsbefund verlangen,
 sofern sich die verstorbene Person nicht dagegen ausgesprochen hat oder anderweitige
 gesetzliche Gründe entgegenstehen.
+1
 
 § 19
 
@@ -485,6 +491,14 @@ Unabhängige Instanz im Sinn von Artikel 13 Absatz 2i des Transplantationsgesetz
 für die Zustimmung zur Entnahme von Gewebe oder Zellen bei urteilsunfähigen oder
 minderjährigen Personen ist die zuständige Kindes- und Erwachsenenschutzbehörde. *
 
+14
+
+SR 810.21. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+10
+
+Nr. 805
+
 5 Schlussbestimmungen
 § 20
 
@@ -498,14 +512,6 @@ Bisherige Bewilligungen
 Die vor dem Inkrafttreten dieser Verordnung erteilten Bewilligungen bleiben in Kraft,
 soweit die Gesetzgebung nichts anderes vorsieht.
 1
-
-14
-
-SR 810.21. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-10
-
-Nr. 805
 
 § 22
 
@@ -543,12 +549,15 @@ Erlass
 §7
 § 7 Abs. 1
 § 7a
+§ 7a Abs. 1
 § 8 Abs. 1
 § 8 Abs. 1bis
 § 8 Abs. 1ter
+§ 11 Abs. 2
 § 13 Abs. 2, b.
 § 13 Abs. 2, b.
 § 13 Abs. 3
+§ 14 Abs. 1bis
 § 16
 § 16 Abs. 1
 § 16 Abs. 2
@@ -589,12 +598,15 @@ Beschlussdatum
 29.10.2013
 23.02.2016
 23.02.2016
+11.04.2017
 23.02.2016
 23.02.2016
 23.02.2016
+11.04.2017
 18.01.2011
 23.02.2016
 23.02.2016
+11.04.2017
 23.02.2016
 23.02.2016
 23.02.2016
@@ -635,12 +647,15 @@ Inkrafttreten
 01.12.2013
 01.04.2016
 01.04.2016
+01.05.2017
 01.04.2016
 01.04.2016
 01.04.2016
+01.05.2017
 01.02.2011
 01.04.2016
 01.04.2016
+01.05.2017
 01.04.2016
 01.04.2016
 01.04.2016
@@ -682,11 +697,14 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
 eingefügt
+eingefügt
 geändert
 geändert
 geändert
+eingefügt
 Titel geändert
 geändert
 geändert
@@ -727,12 +745,15 @@ G 2016 12
 G 2013 570
 G 2016 12
 G 2016 12
+G 2017-054
 G 2016 12
 G 2016 12
 G 2016 12
+G 2017-054
 G 2011 34
 G 2016 12
 G 2016 12
+G 2017-054
 G 2016 12
 G 2016 12
 G 2016 12
@@ -809,6 +830,9 @@ Beschlussdatum
 23.02.2016
 23.02.2016
 17.06.2016
+11.04.2017
+11.04.2017
+11.04.2017
 
 Inkrafttreten
 01.06.2009
@@ -855,6 +879,9 @@ Inkrafttreten
 01.04.2016
 01.04.2016
 01.07.2016
+01.05.2017
+01.05.2017
+01.05.2017
 
 Element
 Erlass
@@ -901,6 +928,9 @@ Erlass
 § 18 Abs. 1, g.
 § 20 Abs. 1
 § 19 Abs. 2
+§ 7a Abs. 1
+§ 11 Abs. 2
+§ 14 Abs. 1bis
 
 Änderung
 Erstfassung
@@ -947,6 +977,9 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2009 89
@@ -993,3 +1026,6 @@ G 2016 12
 G 2016 12
 G 2016 12
 G 2016 112
+G 2017-054
+G 2017-054
+G 2017-054
