@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "351"
 title: "Verordnung über die Luzerner Polizei"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/54457/de"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/54459/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10233"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 351
 Verordnung
 über die Luzerner Polizei *
 (PolV)
-vom 6. April 2004 (Stand 1. Juni 2016)
+vom 6. April 2004 (Stand 1. Mai 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 24, 27 Absatz 2, 29 und 30 Absatz 2 des Gesetzes über
@@ -169,7 +169,8 @@ b.
 Kriminalpolizei,
 c. * Sicherheits- und Verkehrspolizei,
 d. * Technik und Logistik,
-e. * Stab.
+e. * Stab,
+f. * Human Resources Management.
 2
 Jede Abteilung wird von einem Leiter oder einer Leiterin geführt. Der Leiter oder die
 Leiterin der Abteilung Operationen ist gleichzeitig stellvertretender Kommandant oder
@@ -449,6 +450,7 @@ Ingress
 § 8 Abs. 1, c.
 § 8 Abs. 1, d.
 § 8 Abs. 1, e.
+§ 8 Abs. 1, f.
 § 8 Abs. 2
 § 8a
 § 9 Abs. 1, a.
@@ -488,6 +490,7 @@ Beschlussdatum
 22.03.2016
 22.03.2016
 22.03.2016
+14.03.2017
 22.03.2016
 07.04.2014
 10.11.2009
@@ -527,6 +530,7 @@ Inkrafttreten
 01.06.2016
 01.06.2016
 01.06.2016
+01.05.2017
 01.06.2016
 01.09.2014
 01.01.2010
@@ -566,6 +570,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -605,6 +610,7 @@ G 2016 69
 G 2016 69
 G 2016 69
 G 2016 69
+G 2017-050
 G 2016 69
 G 2014 194
 G 2009 369
@@ -668,6 +674,7 @@ Beschlussdatum
 22.03.2016
 22.03.2016
 22.03.2016
+14.03.2017
 
 Inkrafttreten
 01.05.2004
@@ -707,6 +714,7 @@ Inkrafttreten
 01.06.2016
 01.06.2016
 01.06.2016
+01.05.2017
 
 Element
 Erlass
@@ -746,6 +754,7 @@ Ingress
 § 9 Abs. 1, d.
 § 9 Abs. 1, e., 1.
 § 9 Abs. 1, e., 2.
+§ 8 Abs. 1, f.
 
 Änderung
 Erstfassung
@@ -785,6 +794,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 Fundstelle G
 G 2004 293
@@ -824,3 +834,4 @@ G 2016 69
 G 2016 69
 G 2016 69
 G 2016 69
+G 2017-050
