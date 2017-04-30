@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "311.121"
 title: "Verordnung über die Berufe, Organisationen und Betriebe im Gesundheitswesen"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/311.121/versions/2004/show_as_json"
+version: "2017-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/311.121/versions/2388/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1461"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Berufe, Organisationen und Betriebe im Gesundheitswesen
 
 (VBOB)
 
-Vom 11.11.2009 (Stand 01.09.2014)
+Vom 11.11.2009 (Stand 01.05.2017)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -408,14 +408,14 @@ dass sie
 
 ###### § 41 Transport- und Rettungsunternehmen
 
-<sup>1</sup> Die Betriebsbewilligung mit Berechtigung zu Primärtransporten (Notfalltransporten) setzt voraus, dass das Transport- und Rettungsunternehmen vom Interverband für Rettungswesen (IVR) anerkannt und der Einsatzleitstelle (ELS 144) angeschlossen ist. \*
+<sup>1</sup> Die Betriebsbewilligung mit Berechtigung zu Primärtransporten (Notfalltransporten) setzt voraus, dass das Transport- und Rettungsunternehmen vom Interverband für Rettungswesen (IVR) anerkannt und der Sanitätsnotrufzentrale (SNZ 144) angeschlossen ist. \*
 
 <sup>2</sup> Die Betriebsbewilligung mit Berechtigung zu Sekundärtransporten setzt voraus, dass anhand eines Expertenberichts des IVR der Nachweis erbracht ist, dass das Transport- und Rettungsunternehmen insbesondere \*
 
 - a) über qualifiziertes Personal in genügender Anzahl und die zum Betrieb notwendigen Transportmittel und Ausrüstungen verfügt und
-- b) \* seine Koordinaten bei der ELS 144 hinterlegt hat.
+- b) \* seine Koordinaten bei der SNZ 144 hinterlegt hat.
 
-<sup>3</sup> Gemäss Absatz 2 bewilligte Transport- und Rettungsunternehmen können bei Geeignetheit in Ausnahmefällen auf Anordnung der ELS 144 zu Primärtransporten aufgeboten werden. \*
+<sup>3</sup> Gemäss Absatz 2 bewilligte Transport- und Rettungsunternehmen können bei Geeignetheit in Ausnahmefällen auf Anordnung der SNZ 144 zu Primärtransporten aufgeboten werden. \*
 
 <sup>4</sup> Auf das Erfordernis der Berufsausübungsbewilligung gemäss § 26 Abs. 1 lit. c GesG wird verzichtet.
 
@@ -682,6 +682,9 @@ Dr. Grünenfelder
 | 25.06.2014 | 01.09.2014 | § 62 Abs. 1 | aufgehoben | 2014/4-07 |
 | 25.06.2014 | 01.09.2014 | § 62 Abs. 4 | aufgehoben | 2014/4-07 |
 | 25.06.2014 | 01.09.2014 | § 62a | eingefügt | 2014/4-07 |
+| 15.03.2017 | 01.05.2017 | § 41 Abs. 1 | geändert | 2017/4-07 |
+| 15.03.2017 | 01.05.2017 | § 41 Abs. 2, lit. b) | geändert | 2017/4-07 |
+| 15.03.2017 | 01.05.2017 | § 41 Abs. 3 | geändert | 2017/4-07 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -721,9 +724,12 @@ Dr. Grünenfelder
 | § 38 Abs. 2 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
 | § 38 Abs. 3 | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
 | § 41 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 41 Abs. 1 | 15.03.2017 | 01.05.2017 | geändert | 2017/4-07 |
 | § 41 Abs. 2 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
 | § 41 Abs. 2, lit. b) | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 41 Abs. 2, lit. b) | 15.03.2017 | 01.05.2017 | geändert | 2017/4-07 |
 | § 41 Abs. 3 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 41 Abs. 3 | 15.03.2017 | 01.05.2017 | geändert | 2017/4-07 |
 | § 41 Abs. 5 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
 | § 42 Abs. 2 | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
 | § 43a | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
