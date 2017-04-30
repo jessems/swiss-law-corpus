@@ -4,8 +4,8 @@ sr: "641.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/828"
 title: "Mehrwertsteuerverordnung vom 27. November 2009 (MWSTV)"
 lang: "en"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20160101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2009-828-20160101-en-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/828/20170501/en/pdf-a/fedlex-data-admin-ch-eli-cc-2009-828-20170501-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ provided for information purposes only and has no legal force.
 Ordinance
 on Value Added Tax
 (Value Added Tax Ordinance, VAT Ordinance)
-of 27 November 2009 (Status as of 1 January 2016)
+of 27 November 2009 (Status as of 1 May 2017)
 
 The Swiss Federal Council,
 based on the Value Added Tax Act of 12 June 20091 (VAT Act),
@@ -1384,9 +1384,10 @@ Art. 53
 Preparation on the premises and food service
 (Art. 25 para. 3 VAT Act)
 
-1 Preparation is the cooking, heating, mixing, preparation and blending of food. The
+1 Preparation is the cooking, heating, mixing, preparation and blending of food21.
 
-mere maintaining of the temperature of food ready for consumption is not considered preparation.
+The mere maintaining of the temperature of food ready for consumption is not
+considered preparation.
 2 Food service is in particular the arrangement of food on plates, the setting up of
 
 cold or warm buffets, the pouring of drinks, the laying and clearing of tables, the
@@ -1432,10 +1433,10 @@ Food for takeaway or delivery
 1 Delivery is the supply of food by the taxable person to customers at their homes or
 
 to another place designated by them without further preparation or service.
-2 Takeaway food is food which the customer takes after purchase to another place
 
-and does not consume on the premises of the supplier. The following in particular
-characterise takeaway food:
+21
+
+Relevant only to Swiss language versions (AS 2017 283).
 
 19
 
@@ -1443,6 +1444,10 @@ characterise takeaway food:
 
 Taxes
 
+2 Takeaway food is food which the customer takes after purchase to another place
+
+and does not consume on the premises of the supplier. The following in particular
+characterise takeaway food:
 a.
 
 the will expressed by the customer to take the food away;
@@ -1501,20 +1506,21 @@ the supply that the supplier has demanded payment of the VAT from him.
 
 demanded. If, however, he knows that the person that has transferred the tax is not
 registered as a taxable person, an input tax deduction is not permitted.
+
+20
+
+Value Added Tax Ordinance
+
 Art. 60
+
+641.201
 
 Input tax deduction for supplies abroad
 (Art. 29 para. 1 VAT Act)
 
 The input tax deduction for supplies made abroad is possible in the same amount, as
 if supplies had been made on Swiss territory and the option for the taxation of supplies had been exercised under Article 22 VAT Act.
-20
-
-Value Added Tax Ordinance
-
 Art. 61
-
-641.201
 
 Input tax deduction for gold coins and fine gold
 (Art. 107 para. 2 VAT Act)
@@ -1535,7 +1541,7 @@ Used good
 
 understood to be a used, individualisable, movable good, which in its present condition or after repair can be re-used and whose parts are not sold separately from one
 another.
-2 Precious metals with customs tariff numbers 7106–711221 and jewels with customs
+2 Precious metals with customs tariff numbers 7106–711222 and jewels with customs
 
 tariff numbers 7102–7105 do not constitute used goods.
 Art. 63
@@ -1553,6 +1559,8 @@ deemed input tax on the lump sum paid for the purchase of used goods.
 a customer on Swiss territory does not exclude the deemed input tax deduction.
 Article 31 paragraph 4 VAT Act is reserved.
 3 The deemed input tax deduction is not permitted:
+
+22
 
 a.
 
@@ -1572,7 +1580,14 @@ d.
 if the taxable person acquired the good on Swiss territory from a person who
 imported the good exempt from the tax;
 
+SR 632.10 Annex
+
+21
+
+641.201
 e.
+
+Taxes
 
 on the part of the payment made under the claim settlement that exceeds the
 actual value of the good at the time it is taken over.
@@ -1580,17 +1595,7 @@ actual value of the good at the time it is taken over.
 4 If the taxable person supplies the good to a customer abroad, he must cancel the
 
 deemed input tax deduction in the reporting period in which they were supplied.
-
-21
-
-SR 632.10 Annex
-
-21
-
-641.201
 Art. 64
-
-Taxes
 
 Records
 (Art. 28 para. 3 VAT Act)
@@ -1660,7 +1665,14 @@ Own calculations
 If the taxable person bases the correction of the input tax deduction on his own
 calculations, he must give evidence in detail concerning the facts underlying the
 calculations and carry out a plausibility test.
+
+22
+
+Value Added Tax Ordinance
+
 Art. 68
+
+641.201
 
 Choice of method
 (Art. 30 VAT Act)
@@ -1668,13 +1680,6 @@ Choice of method
 1 The taxable person may use one or more methods to calculate the correction of the
 
 input tax deduction, provided the method(s) lead to an adequate result.
-
-22
-
-Value Added Tax Ordinance
-
-641.201
-
 2 Adequate is any use of one or more methods that takes account of the principle of
 
 efficiency of imposition, is auditable economically and allocates the input taxes
@@ -1714,6 +1719,7 @@ Determination of the fair value
 (Art. 31 para. 3 VAT Act)
 
 1 The fair value must be calculated on the basis of the acquisition cost, for real estate
+
 excluding the value of the land and of value enhancing expenditures. Not to be
 considered are, however, the value maintenance expenditures. Value maintenance
 expenditures are those that serve only to maintain the value of the good and its
@@ -1723,19 +1729,19 @@ ability to function, in particular service, maintenance, operating and repair co
 of use the loss in value must be considered for the entire tax period. In the last
 uncompleted tax period, on the other hand, no depreciation may be made unless the
 change in use occurs on the last day of the tax period.
+
+23
+
+641.201
 Art. 71
+
+Taxes
 
 Major immovable property renovations
 (Art. 31 VAT Act)
 
 If the renovation costs in a construction phase exceed in total 5 per cent of the insurance value of the building prior to renovation, the input tax deduction must be corrected on the basis of the total costs, regardless of whether the costs are for value
 enhancing or maintenance expenditures.
-
-23
-
-641.201
-
-Taxes
 
 Section 5
 
@@ -1784,16 +1790,16 @@ Major renovations of immovable property
 (Art. 32 VAT Act)
 
 If the renovation costs in a construction phase exceed in total 5 per cent of the insurance value of the building prior to renovation, the entire input tax deduction may be
-corrected on the basis of the total costs, regardless of whether the costs are for value
-enhancing or maintenance expenditures.
-
 24
 
 Value Added Tax Ordinance
 
-Section 6
-
 641.201
+
+corrected on the basis of the total costs, regardless of whether the costs are for value
+enhancing or maintenance expenditures.
+
+Section 6
 
 Reduction of the Input Tax Deduction
 (Art. 33 para. 2 VAT Act)
@@ -1819,7 +1825,7 @@ Calculation and Constitution of the Tax Claim
 Annual Accounts
 (Art. 34 para. 3 VAT Act)
 
-Art. 7622
+Art. 7623
 1 Annual accounts must be drawn up in every calendar year, except for the year of
 
 incorporation.
@@ -1839,7 +1845,7 @@ Principles
 in assessing whether the conditions under Article 37 VAT Act are fulfilled.
 2 The net tax rate method may not be chosen by taxable persons who:
 
-22
+23
 
 a.
 
@@ -1853,20 +1859,20 @@ use the movement procedure under Article 63 VAT Act;
 c.
 
 use group taxation under Article 13 VAT Act;
+Not yet in effect
+
+25
+
+641.201
+
+Taxes
 
 d.
 
 have their place of business or a permanent establishment in the valley areas
 of Samnaun or Sampuoir;
 
-Not yet in effect
-
-25
-
-641.201
 e.
-
-Taxes
 
 generate more than 50 per cent of their turnovers from supplies to another
 taxable person who reports using the effective method and at the same time
@@ -1919,26 +1925,28 @@ and the fixed assets.
 
 ing under Article 39 VAT Act is also changed, the following corrections must be
 made:
-a.
 
 26
-
-if a change is made from agreed to collected considerations, the FTA shall
-credit the taxable person the tax at the appropriate statutory tax rate on the
-taxable supplies invoiced but not yet paid on the date of change (debtor
 
 Value Added Tax Ordinance
 
 641.201
 
-items) and at the same time charge the input tax on the taxable supplies invoiced to it, but not yet paid (creditor items);
-b.
+a.
 
-Art. 80
+if a change is made from agreed to collected considerations, the FTA shall
+credit the taxable person the tax at the appropriate statutory tax rate on the
+taxable supplies invoiced but not yet paid on the date of change (debtor
+items) and at the same time charge the input tax on the taxable supplies invoiced to it, but not yet paid (creditor items);
+
+b.
 
 if a change is made from collected to agreed considerations, the FTA shall
 charge the tax on the debtor items existing on the date of change at the appropriate statutory tax rate and at the same time credit the input tax on the
 creditor items.
+
+Art. 80
+
 Withdrawal of approval
 (Art. 37 para. 1–4 VAT Act)
 
@@ -1981,21 +1989,20 @@ a.
 
 if a change is made from agreed to collected considerations, the FTA shall
 credit the taxable person with the tax on the debtor items existing at the date
-of change at the approved net tax rates. No corrections are made to the creditor items;
-
 27
 
 641.201
-b.
 
 Taxes
+
+of change at the approved net tax rates. No corrections are made to the creditor items;
+b.
+
+Art. 82
 
 if a change is made from collected to agreed considerations, the FTA shall
 charge the tax on the debtor items existing at the date of the change at the
 approved net tax rates. No corrections are made to the creditor items.
-
-Art. 82
-
 End of tax liability
 (Art. 37 para. 1–4 VAT Act)
 
@@ -2045,7 +2052,14 @@ must be reported taking into consideration Article 38 paragraph 4 VAT Act.
 assets taken over using the notification procedure under Article 38 VAT Act to a
 greater extent than the seller for a business activity entitling him to deduct the input
 tax, a correction is not permitted.
+
+28
+
+Value Added Tax Ordinance
+
 Art. 84
+
+641.201
 
 Reporting using net tax rates
 (Art. 37 para. 1–4 VAT Act)
@@ -2053,12 +2067,6 @@ Reporting using net tax rates
 1 Taxable persons must report their business activities at the net tax rates approved
 
 by the FTA.
-28
-
-Value Added Tax Ordinance
-
-641.201
-
 2 If a business activity ceases or a new business activity is begun or if the turnover
 
 shares of the business activities change in such a way that a new allocation of the net
@@ -2123,17 +2131,18 @@ approved.
 2 If more than two business activities exceed the 10 per cent threshold, use of the
 
 following net tax rates is approved:
+29
+
+641.201
+
+Taxes
+
 a.
 
 the highest of the net tax rates that are laid down for the business activities
 whose share in the total turnover is more than 10 per cent;
 
-29
-
-641.201
 b.
-
-Taxes
 
 a second net tax rate which the taxable person selects from those tax rates
 that are laid down for the other business activities whose share in the total
@@ -2204,21 +2213,21 @@ Special procedures
 
 taxes incurred available to taxable persons reporting using the net tax rate method
 for:
-a.
-
 30
+
+Value Added Tax Ordinance
+
+641.201
+
+a.
 
 supplies of goods abroad, if the goods are self-manufactured or purchased
 with VAT being charged;
 
-Value Added Tax Ordinance
-
 b.
 
-641.201
-
 supplies to beneficiaries under Article 2 of the Host State Act of 22 June
-200723 (HSA), provided the place of supply lies on Swiss territory and for
+200724 (HSA), provided the place of supply lies on Swiss territory and for
 supplies of goods that the goods are self-manufactured or purchased with
 VAT being charged.
 
@@ -2271,7 +2280,7 @@ person reported using the net tax rate method under the notification procedure f
 
 value is reduced by one twentieth on a straight line basis.
 
-23
+24
 
 SR 192.12
 
@@ -2367,7 +2376,7 @@ nursing homes, seniors residences, charitable businesses, such as disabled works
 subsidised by public authorities, cantonal building insurers, water cooperatives,
 public transport businesses, private law forest corporations subsidised by public
 authorities, organisers of non-recurring cultural and sports events, associations under
-Articles 60–79 of the Civil Code24 (CC) and foundations under Articles 80–89bis CC.
+Articles 60–79 of the Civil Code25 (CC) and foundations under Articles 80–89bis CC.
 2 There are no monetary thresholds for the use of the flat tax rate method.
 3 Taxable persons who report using the flat tax rate method may not voluntarily tax
 
@@ -2404,7 +2413,7 @@ in the relevant branch of the industry. A business activity for which no flat ta
 has been established must be reported at the rate applicable for the net tax rate
 method.
 
-24
+25
 
 SR 210
 
@@ -2572,7 +2581,7 @@ on Swiss territory
 
 If a good that is made available for use or exploitation and which has been released
 for free circulation, is not directly assessed after the export procedure following the
-end of this use or exploitation (Art. 61 of the CustA25), but delivered to a third
+end of this use or exploitation (Art. 61 of the CustA26), but delivered to a third
 person on Swiss territory, this person must pay the acquisition tax.
 Art. 111
 
@@ -2605,7 +2614,7 @@ and the related rights not considering the legal transaction leading to the impo
 without market value, provided the goods are acquired by the customer as a result of
 an independent legal transaction:
 
-25
+26
 
 36
 
@@ -2666,12 +2675,12 @@ Exemption from import tax
 
 Exempt from the import tax are:
 
-26
+27
 
 a.
 
 goods for heads of state and for diplomatic, consular and international organisations and their members which are duty free under Article 6 of the
-Customs Ordinance dated 1 November 200626 (CustO);
+Customs Ordinance dated 1 November 200627 (CustO);
 
 b.
 
@@ -2736,12 +2745,12 @@ reliefs
 
 1 The amount of the security for conditional tax claims or in cases, in which payment
 
-reliefs under Article 76 paragraph 1 CustA27 are granted:
+reliefs under Article 76 paragraph 1 CustA28 are granted:
 a.
 
 100 per cent on storage of bulk goods;
 
-abis.28 a maximum of 10 per cent for the authorised economic operator (AEO)
+abis.29 a maximum of 10 per cent for the authorised economic operator (AEO)
 under Article 42a CustA;
 b.
 
@@ -2759,8 +2768,8 @@ Subsequent adjustment of the considerations
 
 following information:
 
-27
 28
+29
 
 38
 
@@ -2917,7 +2926,7 @@ Availability and reproduction
 
 The availability of data and information relevant for the imposition or the collection
 of the tax stored electronically or in similar manner is governed by the provisions of
-Section 3 of the Accounts Ordinance of 24 April 200229. The taxable person must
+Section 3 of the Accounts Ordinance of 24 April 200230. The taxable person must
 ensure that such data and information can be made available in a comprehensible
 readable form throughout the retention period prescribed by law. The person must
 provide the means required for this purpose.
@@ -2931,7 +2940,7 @@ Electronic communication with the authorities
 may be transmitted to the FTA electronically, provided the FTA has
 expressly declared that electronic transmission is permissible.
 
-29
+30
 
 40
 
@@ -2946,7 +2955,7 @@ Value Added Tax Ordinance
 in encoded form if generally accessible networks are used.
 3 Otherwise
 
-the Ordinance of 17 October 200730 on Electronic Transmission in
+the Ordinance of 17 October 200731 on Electronic Transmission in
 Administrative Proceedings applies.
 Art. 125
 
@@ -2970,8 +2979,8 @@ Effective reporting method
 
 to the FTA record the following figures in a suitable manner:
 
-30
 31
+32
 
 a.
 
@@ -2979,7 +2988,7 @@ the total of all considerations subject to domestic tax; this includes in partic
 1. taxed supplies, classified by tax rates,
 2. supplies that are taxed voluntarily under Article 22 VAT Act (Option),
 3. supplies that are exempt from the tax under Article 23 VAT Act,
-4. supplies to beneficiaries under Article 2 HSA31 that are exempt from
+4. supplies to beneficiaries under Article 2 HSA32 that are exempt from
 the VAT under Article 143 of this Ordinance,
 5. supplies for which the notification procedure under Article 38 VAT Act
 was used,
@@ -3046,7 +3055,7 @@ Reporting under the net tax rate or the flat tax rate method
 
 the following figures in a suitable manner for reporting to the FTA:
 
-32
+33
 
 42
 
@@ -3055,7 +3064,7 @@ a.
 the total of all considerations subject to domestic tax; this includes in particular the considerations for:
 1. taxed supplies, classified by net tax rates or flat tax rates,
 2. supplies that are exempt from the tax under Article 23 VAT Act,
-3. supplies to beneficiaries under Article 2 HSA32 that are exempt from
+3. supplies to beneficiaries under Article 2 HSA33 that are exempt from
 VAT under Article 143 of this Ordinance,
 4. supplies for which the notification procedure under Article 38 VAT Act
 was used,
@@ -3236,9 +3245,9 @@ Purpose of data processing and nature of the data
 (Art. 76 para. 2 VAT Act)
 
 The FTA may process the following data and information for the tasks set out below:
-a.33 establishment of the tax liability of individuals and legal entities and partnerships: names, legal form, Commercial Register entry, date of birth or date of
+a.34 establishment of the tax liability of individuals and legal entities and partnerships: names, legal form, Commercial Register entry, date of birth or date of
 establishment, address, domicile or place of business, telecommunications
-33
+34
 
 44
 
@@ -3339,10 +3348,10 @@ Data security
 1 The data and the data storage media used to process them must be safeguarded
 
 against unauthorised use, alteration or destruction and theft.
-2 Data security is governed by the Ordinance of 14 June 199334 to the Federal Data
+2 Data security is governed by the Ordinance of 14 June 199335 to the Federal Data
 
 Protection Act and the Section 3 of the Federal Information Technology Ordinance
-of 26 September 200335 and the recommendations of the Federal Strategy Unit for
+of 26 September 200336 and the recommendations of the Federal Strategy Unit for
 IT.
 3 Within
 
@@ -3378,11 +3387,11 @@ performance of its statutory tasks.
 
 with data for statistical purposes, provided they are anonymised and permit no
 inferences as to the persons in question. Article 10 paragraphs 4 and 5 of the Federal
-Statistics Act of 9 October 199236 are reserved.
-34
+Statistics Act of 9 October 199237 are reserved.
 35
-
 36
+
+37
 
 46
 
@@ -3422,7 +3431,7 @@ VAT Act. Excepted are data that are repeatedly required for the imposition of th
 VAT.
 2 Prior to deletion the data shall be offered to the Federal Archives in accordance
 
-with the Archiving Act of 26 June 199837 for archiving. Tax secrecy is reserved.
+with the Archiving Act of 26 June 199838 for archiving. Tax secrecy is reserved.
 Art. 139
 
 Online disclosure of data
@@ -3443,7 +3452,7 @@ A demand for comprehensive documentation is deemed to have been made if a
 demand for the books of account for a financial year is made with or without the
 related booking receipts.
 
-37
+38
 
 SR 152.1
 
@@ -3463,7 +3472,7 @@ Appeal procedures
 (Art. 81 VAT Act)
 
 The FTA is entitled within the meaning of Article 89 paragraph 2 letter a of the
-Federal Supreme Court Act of 17 June 200538 to appeal to the Federal Court.
+Federal Supreme Court Act of 17 June 200539 to appeal to the Federal Court.
 Art. 142
 
 Enforcement costs
@@ -3485,7 +3494,7 @@ Entitlement to claim tax relief
 
 a.
 
-beneficiaries under Article 2 paragraph 1 HSA39 who are exempt from the
+beneficiaries under Article 2 paragraph 1 HSA40 who are exempt from the
 indirect taxes in accordance with public international law, an agreement
 concluded with the Federal Council for exemption from the indirect taxes or
 a decision of the Federal Department of Foreign Affairs (FDFA) under Article 26 paragraph 3 HSA;
@@ -3497,8 +3506,8 @@ public international law agreements.
 
 3 Individual beneficiaries are:
 
-38
 39
+40
 
 48
 
@@ -3602,9 +3611,9 @@ Taxes
 
 4 The conditions under paragraphs 1–3 for claiming tax exemption do not apply to
 acquisitions of motor fuel for which the institutional or the individual beneficiary
-may claim exemption from the mineral oil tax based on Articles 26–28 of the Mineral Oil Tax Ordinance of 20 November 199640, on Articles 30 and 31 of the Ordinance of 23 August 198941 on the Customs Privileges of Diplomatic Missions in
+may claim exemption from the mineral oil tax based on Articles 26–28 of the Mineral Oil Tax Ordinance of 20 November 199641, on Articles 30 and 31 of the Ordinance of 23 August 198942 on the Customs Privileges of Diplomatic Missions in
 Bern and Consular Posts in Switzerland and of Articles 28 and 29 of the Ordinance
-of 13 November 198542 on the Customs Privileges of International Organisations, of
+of 13 November 198543 on the Customs Privileges of International Organisations, of
 States in their relations with such Organisations and of Special Missions of Foreign
 States. In this case the supplier must be able to prove that the FCA has not levied the
 mineral oil tax or has refunded it.
@@ -3646,9 +3655,9 @@ The tax on supplies of goods, on imports of goods and on supplies of services th
 are used to effect tax free supplies to institutional and individual beneficiaries may
 be deducted as input tax.
 
-40
 41
 42
+43
 
 50
 
@@ -3673,9 +3682,9 @@ person an amount equivalent to the tax due. If this amount is not paid, it is du
 the taxable person, to the extent this person is at fault. Institutional and individual
 beneficiaries are obliged to pay the tax subsequently on the acquisition of supplies of
 services from businesses with their place of business abroad.
-2 The provisions of the Vienna Conventions dated 18 April 196143 on Diplomatic
+2 The provisions of the Vienna Conventions dated 18 April 196144 on Diplomatic
 
-Relations and dated 24 April 196344 on Consular Relations and of the Headquarters
+Relations and dated 24 April 196345 on Consular Relations and of the Headquarters
 Agreement are reserved.
 Art. 150
 
@@ -3704,8 +3713,8 @@ Persons entitled to claim
 c VAT Act shall be granted to persons who import goods or have supplies made on
 Swiss territory against a consideration provided they also:
 
-43
 44
+45
 
 a.
 
@@ -3835,16 +3844,16 @@ day until payment, provided the relevant state grants reciprocal rights.
 
 Title 8
 
-Value Added Tax Consultative Commission45
+Value Added Tax Consultative Commission46
 
-Art. 15746
+Art. 15747
 
 Status
 (Art. 109 VAT Act)
 
 The Value Added Tax Consultative Commission (Consultative Commission) is an
-extra-parliamentary commission under Article 57a of the Government and Administrative Organisation Act of 21 March 199747.
-Art. 15848
+extra-parliamentary commission under Article 57a of the Government and Administrative Organisation Act of 21 March 199748.
+Art. 15849
 
 Composition of the Consultative Commission
 (Art. 109 VAT Act)
@@ -3858,10 +3867,10 @@ persons, the cantons, academia, business, tax advisers and consumers.
 she shall request the Federal Council to appoint a permanent member as his or her
 deputy.
 
-45
 46
 47
 48
+49
 
 Amended by No I of the Ordinance of 12 Oct. 2011, in force since 1 Jan. 2012
 (AS 2011 4739).
@@ -3890,7 +3899,7 @@ Method of work and secretariat
 chairperson.
 2 The Main Division Value Added Tax performs the secretarial work assigned to it
 
-by the chairperson and takes the minutes.49
+by the chairperson and takes the minutes.50
 Art. 160
 
 Comments and recommendations
@@ -3929,7 +3938,7 @@ al employees. The obligation to maintain official secrecy continues also after w
 
 may be made public.
 
-49
+50
 
 54
 
@@ -3947,7 +3956,7 @@ Final Provisions
 Repeal and Amendment of Current Law
 
 Art. 163
-The Ordinance of 29 March 200050 to the Federal Act on Value Added Tax is repealed.
+The Ordinance of 29 March 200051 to the Federal Act on Value Added Tax is repealed.
 
 Chapter 2
 
@@ -3966,13 +3975,13 @@ Subsequent input tax deduction
 (Art. 32 VAT Act)
 
 The provisions concerning subsequent input tax deduction do not apply to:
-a.51 flows of funds not qualifying as considerations (Art. 18 para. 2 VAT Act),
+a.52 flows of funds not qualifying as considerations (Art. 18 para. 2 VAT Act),
 which after the new law comes into force no longer result in a reduction of
 the input tax deduction under Article 33 paragraph 2 VAT Act;
 b.
 
 own supplies taxed as own use for construction purposes under Article 9
-paragraph 2 of the VAT Act dated 2 September 199952.
+paragraph 2 of the VAT Act dated 2 September 199953.
 
 Art. 166
 
@@ -3990,11 +3999,11 @@ vices versa begin to run again.
 3 Where Article 114 paragraph 2 VAT Act provides for a notice period of 90 days,
 
 this notice period takes precedence over the 60 days notice period under Articles 79,
-81 and 98 of this Ordinance.53
-50
+81 and 98 of this Ordinance.54
 51
 52
 53
+54
 
 [AS 2000 1347, 2001 3294 No II 4, 2004 5387, 2006 2353 4705 No II 45, 2007 1469
 Annex 4 No 24 6657 Annex No 9]
