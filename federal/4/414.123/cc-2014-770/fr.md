@@ -4,15 +4,15 @@ sr: "414.123"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/770"
 title: "Ordonnance du 5 décembre 2014 sur les finances et la comptabilité du domaine des EPF"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/770/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-770-20170101-fr-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/770/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-770-20170501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 414.123
 Ordonnance
 sur les finances et la comptabilité du domaine des EPF
-du 5 décembre 2014 (Etat le 1er janvier 2017)
+du 5 décembre 2014 (Etat le 1er mai 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 35a, al. 5, et 39, al. 2, de la loi fédérale du 4 octobre 1991 sur les écoles
@@ -78,6 +78,17 @@ Libéralités assorties de charges
 Lorsque l’affectation prévue d’une libéralité (succession, leg ou donation) assortie
 de charges ne peut plus être réalisée, l’organe compétent pour administrer les fonds
 statue sur l’utilisation qui en sera faite.
+Art. 2b3
+
+Cessions de l’usage
+(art. 34bbis loi sur les EPF)
+
+1 50 % des revenus issus de la cession à des tiers de l’usage de biens immobiliers
+
+propriété de la Confédération sont versés à la caisse fédérale.
+2 Le Conseil des EPF prévoit et motive les revenus escomptés de la cession de
+
+l’usage dans le cadre du budget.
 
 Chapitre 2
 Section 1
@@ -90,6 +101,12 @@ Art. 3
 Principes de présentation des comptes
 
 La présentation des comptes doit respecter les principes suivants:
+
+2
+3
+
+2
+
 a.
 
 importance: elle présente toutes les informations qui sont nécessaires à une
@@ -118,27 +135,25 @@ présentation brute: elle présente les charges séparément des revenus et les
 dépenses d’investissement séparément des recettes d’investissement, sans
 aucune compensation, chaque rubrique affichant son montant intégral.
 
+Introduit par le ch. I de l’O du 7 sept. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 3227).
+Introduit par le ch. II de l’O du 5 avr. 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2555).
+
+Finances et comptabilité du domaine des EPF. O
+
 Art. 4
+
+414.123
 
 Normes de présentation des comptes
 
 1 La présentation des comptes se fonde sur les normes IPSAS (International Public
 
-Sector Accounting Standards)3.
+Sector Accounting Standards)4.
 2 Les différences par rapport aux normes IPSAS sont réglées dans l’annexe 1. Les
 
 concrétisations des normes IPSAS figurent dans l’annexe 2.
-
-2
-3
-
-2
-
-Introduit par le ch. I de l’O du 7 sept. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3227).
-www.ifac.org/fr/public-sector
-
-Finances et comptabilité du domaine des EPF. O
 
 Section 2
 
@@ -147,8 +162,6 @@ Comptes annuels
 Art. 5
 
 Structure
-
-414.123
 
 Les comptes annuels du Conseil des EPF, des EPF et des établissements de
 recherche reprennent la structure des comptes annuels du domaine des EPF en
@@ -195,6 +208,17 @@ lorsque leur réalisation risque d’entraîner une sortie de fonds.
 
 événement passé si la date d’exécution ou le montant de la future sortie de fonds
 sont indéterminés.
+
+4
+
+www.ifac.org/fr/public-sector
+
+3
+
+414.123
+
+Haute école
+
 4 Les éléments de fortune et les engagements sont portés au bilan de la période
 
 comptable au cours de laquelle ils remplissent les conditions d’inscription à l’actif
@@ -210,13 +234,6 @@ Art. 9
 Principes d’évaluation et amortissements
 
 1 Les principes d’évaluation reposent sur les dispositions des normes IPSAS.
-
-3
-
-414.123
-
-Haute école
-
 2 Les biens culturels, tels que les collections artistiques, didactiques et historiques
 
 ainsi que les bibliothèques, ne doivent pas être inscrits à l’actif.
@@ -282,6 +299,13 @@ Réserves
 1 Des réserves peuvent être constituées aux niveaux du Conseil des EPF, des EPF et
 
 des établissements de recherche.
+
+4
+
+Finances et comptabilité du domaine des EPF. O
+
+414.123
+
 2 Elles font partie du capital propre de l’institution concernée.
 3 La constitution et la dissolution de réserves ne sont pas inscrites directement dans
 
@@ -295,14 +319,7 @@ Compte de résultat
 
 Le compte de résultat comprend les charges et les revenus ainsi que le solde annuel
 de la période comptable sous revue.
-
-4
-
-Finances et comptabilité du domaine des EPF. O
-
 Art. 13
-
-414.123
 
 Compte de financement
 
@@ -365,6 +382,12 @@ Conseil des EPF, des EPF et des établissements de recherche.
 2 Ils donnent une vue d’ensemble de l’état de la fortune, des finances et des revenus
 
 du domaine des EPF, abstraction faite des transferts internes.
+5
+
+414.123
+
+Haute école
+
 3 Ils constituent la base servant au transfert dans le compte consolidé de la Confédé-
 
 ration, conformément aux dispositions applicables pour les unités administratives
@@ -376,13 +399,7 @@ consolidation des comptes annuels du domaine des EPF.
 5 Le Conseil des EPF règle les modalités de la consolidation dans des directives; il
 
 tient compte des concrétisations des normes IPSAS figurant dans l’annexe 2.
-
-5
-
-414.123
 Art. 17
-
-Haute école
 
 Signature et confirmation des comptes annuels
 
@@ -425,7 +442,14 @@ rapport sur l’état de la situation dans celui du domaine des EPF.
 
 approbation par le Conseil fédéral et son envoi aux commissions compétentes des
 Chambres fédérales.
+
+6
+
+Finances et comptabilité du domaine des EPF. O
+
 Art. 20
+
+414.123
 
 Autres rapports
 
@@ -439,12 +463,6 @@ Révision
 
 Art. 21
 1 Les documents suivants sont soumis à la révision:
-
-6
-
-Finances et comptabilité du domaine des EPF. O
-
-414.123
 
 a.
 
@@ -509,6 +527,12 @@ Comptabilité analytique
 1 Les EPF et les établissements de recherche tiennent une comptabilité analytique
 
 qui répond à leurs besoins.
+7
+
+414.123
+
+Haute école
+
 2 La comptabilité analytique doit être structurée de façon à:
 
 a.
@@ -529,12 +553,7 @@ d.
 garantir la transparence des coûts dans l’intérêt d’une activité efficace de
 l’administration.
 
-7
-
-414.123
 Art. 24
-
-Haute école
 
 Conservation des pièces justificatives
 
@@ -554,6 +573,7 @@ Inventaires
 
 taire des immobilisations corporelles et des stocks qui doivent être inscrits à l’actif.
 2 Ils mettent à jour l’inventaire chaque année. Pour les immobilisations corporelles
+
 qui doivent être inscrites à l’actif et dont la valeur comptable résiduelle est inférieure
 à 100 000 francs au moment du contrôle annuel, la mise à jour a lieu tous les trois
 ans.
@@ -577,6 +597,8 @@ Système de contrôle interne et responsabilité
 de contrôle interne (SCI) pour leur institution.
 2 Le SCI a pour objectif de:
 
+8
+
 a.
 
 protéger la valeur patrimoniale;
@@ -594,6 +616,10 @@ d.
 
 garantir la régularité de la présentation des comptes et la fiabilité des rapports.
 
+Finances et comptabilité du domaine des EPF. O
+
+414.123
+
 3 Il tient compte des risques encourus et du rapport coût/utilité.
 4 Le président du Conseil des EPF, les présidents des EPF et les directeurs des
 
@@ -604,13 +630,6 @@ Art. 27
 Teneur du SCI
 
 1 Le SCI comprend des mesures d’ordre réglementaire, organisationnel et technique.
-
-8
-
-Finances et comptabilité du domaine des EPF. O
-
-414.123
-
 2 Il doit être documenté de manière exhaustive et claire. Les points concernés sont
 
 en particulier l’analyse des risques, les contrôles correspondants et les preuves que
@@ -667,24 +686,30 @@ figurant dans des lois spéciales sont réservés.
 2 Si un dommage survenant au Conseil des EPF, dans les EPF ou dans les établisse-
 
 ments de recherche met en péril l’accomplissement des tâches que la législation
-fédérale et le mandat de prestations leur confient, le Conseil des EPF, après avoir
+fédérale et les objectifs stratégiques5 leur confient, le Conseil des EPF, après avoir
 consulté l’Administration fédérale des finances (AFF), demande au Département
+5
+
+Nouvelle expression selon le ch. I de l’O du 5 avr. 2017, en vigueur depuis le
+1er mai 2017 (RO 2017 2555). Il a été tenu compte de cette mod. dans tout le texte.
+
+9
+
+414.123
+
+Haute école
+
 fédéral de l’économie, de la formation et de la recherche (DEFR) à l’intention du
 Conseil fédéral:
 a.
 
-une modification du mandat de prestations; ou
+une modification des objectifs stratégiques, ou
 
 b.
 
 une augmentation de la contribution financière de la Confédération et, si nécessaire, du plafond des dépenses.
 
-9
-
-414.123
 Art. 31
-
-Haute école
 
 Obligation d’informer
 
@@ -737,26 +762,22 @@ la mise en œuvre de la présente ordonnance.
 3 Les EPF et les établissements de recherche peuvent édicter pour leur institution des
 
 directives complémentaires sur la mise en œuvre de la présente ordonnance.
-Art. 35
-
-Prestations de services entre les EPF ou les établissements
-de recherche et les services fédéraux
-
-Les prestations des services fédéraux en faveur du domaine des EPF ainsi que les
-prestations des EPF ou des établissements de recherche en faveur d’autres unités de
-l’administration fédérale sont facturées réciproquement.
 
 10
 
 Finances et comptabilité du domaine des EPF. O
 
-Art. 36
+Art. 35
 
 414.123
 
-Trésorerie
+Prestations de services entre les EPF ou les établissements de
+recherche et les services fédéraux
 
-L’AFF conclut une convention de trésorerie avec le Conseil des EPF.
+Les prestations des services fédéraux en faveur du domaine des EPF ainsi que les
+prestations des EPF ou des établissements de recherche en faveur d’autres unités de
+l’administration fédérale sont facturées réciproquement.
+Art. 366
 Art. 37
 
 Sûretés
@@ -804,36 +825,52 @@ Art. 38
 Abrogation d’un autre acte
 
 L’ordonnance du Conseil des EPF du 5 février 2004 sur la comptabilité du domaine
-des EPF4 est abrogée.
+des EPF7 est abrogée.
 Art. 39
 
 Modification d’autres actes
 
-…5
+…8
 Art. 40
 
 Disposition transitoire
 
 Le Conseil des EPF peut fixer des différences par rapport aux normes IPSAS pour
 les deux premiers exercices comptables qui suivent l’entrée en vigueur de la présente ordonnance.
-Art. 41
+6
+7
+8
 
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2015.
-
-4
-5
-
+Abrogé par le ch.II de l’O du 5 avr. 2017, avec effet au 1er mai 2017 (RO 2017 2555).
 [RO 2004 3309]
 Les mod. peuvent être consultées au RO 2014 4579.
 
 11
 
 414.123
+Art. 40a9
 
 Haute école
 
+Disposition transitoire de la modification du 5 avril 2017
+
+Aucune part des revenus visés à l’art. 2b, al. 1, ne doit être versée pour l’année 2017.
+Art. 41
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2015.
+
+9
+
+12
+
+Introduit par le ch. II de l’O du 5 avr. 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2555).
+
+Finances et comptabilité du domaine des EPF. O
+
+414.123
 Annexe 1
 (art. 4, al. 2)
 
@@ -849,12 +886,13 @@ Les EPF et les établissements de recherche ne doivent pas
 établir de rapport sectoriel. Le Conseil des EPF peut en décider
 autrement dans ses directives.
 
-12
-
-Finances et comptabilité du domaine des EPF. O
+13
 
 414.123
-Annexe 26
+
+Haute école
+
+Annexe 210
 (art. 4, al. 2, et 16, al. 5)
 
 Concrétisations des normes IPSAS concernant la consolidation
@@ -897,15 +935,9 @@ domaine des EPF, du Conseil des EPF, des EPF et des
 établissements de recherche doivent continuer à l’être même
 si elles sont inférieures aux seuils susmentionnés.
 
-6
-
-Nouvelle teneur selon le ch. II de l’O du 7 sept. 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 3227).
-
-13
-
-414.123
+10
 
 14
 
-Haute école
+Nouvelle teneur selon le ch. II de l’O du 7 sept. 2016, en vigueur depuis le 1er janv. 2017
+(RO 2016 3227).

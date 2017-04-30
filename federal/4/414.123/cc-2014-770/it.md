@@ -4,8 +4,8 @@ sr: "414.123"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/770"
 title: "Ordinanza del 5 dicembre 2014 sulle finanze e sulla contabilità nel settore dei PF"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/770/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-770-20170101-it-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/770/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-770-20170501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulle finanze e sulla contabilità nel settore dei PF
 
 414.123
 
-del 5 dicembre 2014 (Stato 1° gennaio 2017)
+del 5 dicembre 2014 (Stato 1° maggio 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 35a capoverso 5 e 39 capoverso 2 della legge del 4 ottobre 19911
@@ -68,13 +68,23 @@ RU 2014 4579
 1
 RS 414.110
 2
-Introdotto dal n. I dell'O del 7 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3227).
+Introdotto dal n. I dell’O del 7 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3227).
 
 1
 
 414.123
+Art. 2b3
 
 Scuola universitaria
+
+Trasferimento dell’utilizzazione
+(art. 34bbis legge sui PF)
+
+1 Il 50 per cento dei ricavi derivanti dal trasferimento a terzi dell’utilizzazione di
+fondi di proprietà della Confederazione è versato alla Cassa federale.
+2 Il Consiglio dei PF iscrive e motiva nel preventivo i previsti ricavi derivanti dal
+
+trasferimento dell’utilizzazione.
 
 Capitolo 2: Presentazione dei conti
 Sezione 1: Principi e norme di riferimento
@@ -115,9 +125,21 @@ Norme di riferimento per la presentazione dei conti
 
 1 La presentazione dei conti è retta dagli International Public Sector Accounting
 
-Standards (IPSAS)3.
+Standards (IPSAS)4.
 2 Le deroghe agli IPSAS sono disciplinate nell’allegato 1. Le specifiche IPSAS
 figurano nell’allegato 2.
+
+3
+4
+
+2
+
+Introdotto dal n. II dell’O del 5 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2555).
+www.ifac.org/public-sector
+
+Finanze e contabilità nel settore dei PF. O
+
+414.123
 
 Sezione 2: Conti annuali
 Art. 5
@@ -133,18 +155,7 @@ Piano contabile generale
 
 Il Consiglio dei PF stabilisce in istruzioni il piano contabile generale dei conti annuali conformemente al piano contabile generale del consuntivo consolidato della
 Confederazione.
-
-3
-
-2
-
-www.ifac.org/public-sector
-
-Finanze e contabilità nel settore dei PF. O
-
 Art. 7
-
-414.123
 
 Bilancio
 
@@ -186,7 +197,13 @@ passivo non è raggiunto (art. 10).
 6 Il Consiglio dei PF disciplina in istruzioni le condizioni alle quali è ammessa in via
 
 eccezionale un’iscrizione collettiva all’attivo o al passivo.
+
+3
+
+414.123
 Art. 9
+
+Scuola universitaria
 
 Principi di valutazione e ammortamenti
 
@@ -207,12 +224,7 @@ b.
 
 le classi di investimento e i loro tassi di ammortamento.
 
-3
-
-414.123
 Art. 10
-
-Scuola universitaria
 
 Limiti dell’iscrizione all’attivo e al passivo
 
@@ -266,7 +278,14 @@ Conto economico
 
 Il conto economico contiene le spese e i ricavi, nonché il risultato annuale
 dell’esercizio in corso.
+
+4
+
+Finanze e contabilità nel settore dei PF. O
+
 Art. 13
+
+414.123
 
 Conto dei flussi di tesoreria
 
@@ -289,13 +308,7 @@ attività di finanziamento.
 
 3 Il conto degli investimenti fa parte del conto dei flussi di tesoreria.
 
-4
-
-Finanze e contabilità nel settore dei PF. O
-
 Art. 14
-
-414.123
 
 Indicazione del capitale proprio
 
@@ -347,7 +360,13 @@ PF.
 5 Il Consiglio dei PF stabilisce in istruzioni i dettagli relativi al consolidamento; a tal
 
 fine deve tener conto delle specifiche IPSAS di cui all’allegato 2.
+
+5
+
+414.123
 Art. 17
+
+Scuola universitaria
 
 Firma e conferma del conto annuale
 
@@ -362,12 +381,6 @@ responsabili delle finanze il conto annuale consolidato della propria istituzion
 
 conformemente alle prescrizioni legali e che espone la situazione reale inerente al
 patrimonio, alle finanze e ai ricavi.
-
-5
-
-414.123
-
-Scuola universitaria
 
 Sezione 3: Rapporti
 Art. 18
@@ -406,6 +419,8 @@ Sezione 4: Revisione
 Art. 21
 1 Sono soggetti a revisione:
 
+6
+
 a.
 
 a livello del settore dei PF, dei PF e degli istituti di ricerca: i conti annuali e
@@ -415,9 +430,11 @@ b.
 
 a livello di Consiglio dei PF: il conto annuale.
 
-2 Le relazioni annuali sono da verificare per quanto riguarda:
+Finanze e contabilità nel settore dei PF. O
 
-6
+414.123
+
+2 Le relazioni annuali sono da verificare per quanto riguarda:
 
 a.
 
@@ -430,10 +447,6 @@ l’attuazione di una gestione dei rischi adeguata;
 c.
 
 eventuali contraddizioni nell’ambito dei rapporti sul personale.
-
-Finanze e contabilità nel settore dei PF. O
-
-414.123
 
 Capitolo 3:
 Tenuta dei conti, controlli interni e gestione dei rischi
@@ -498,7 +511,13 @@ Conservazione dei giustificativi
 2 Per le prestazioni in relazione a immobili soggette all’imposta sul valore aggiunto i
 
 giustificativi devono essere conservati per 20 anni.
+
+7
+
+414.123
 Art. 25
+
+Scuola universitaria
 
 Inventari
 
@@ -509,13 +528,6 @@ all’attivo.
 2 Aggiornano annualmente gli inventari dei valori contabili. In relazione agli inve-
 
 stimenti materiali soggetti all’obbligo di iscrizione all’attivo il cui valore contabile
-
-7
-
-414.123
-
-Scuola universitaria
-
 residuo al momento del controllo annuale è inferiore a 100 000 franchi, aggiornano
 gli inventari ogni tre anni.
 3 Il Consiglio dei PF, i PF e gli istituti di ricerca tengono inventari dei valori reali
@@ -574,7 +586,6 @@ Disciplinamento della firma
 
 Il Consiglio dei PF, i PF e gli istituti di ricerca adottano ognuno un disciplinamento
 concernente il diritto di firma per la propria istituzione.
-
 8
 
 Finanze e contabilità nel settore dei PF. O
@@ -624,11 +635,11 @@ speciali.
 2 Qualora nel Consiglio dei PF, nei PF o negli istituti di ricerca sopravvenga un
 
 sinistro che compromette l’adempimento dei compiti stabiliti nella legislazione
-federale e nel mandato di prestazioni, il Consiglio dei PF, previa consultazione
+federale e negli obiettivi strategici5, il Consiglio dei PF, previa consultazione
 dell’Amministrazione federale delle finanze (AFF), propone al Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) all’attenzione del Consiglio federale:
 a.
 
-un adeguamento del mandato di prestazioni; o
+un adeguamento degli obiettivi strategici; o
 
 b.
 
@@ -642,6 +653,17 @@ Il Consiglio dei PF informa la Segreteria generale del DEFR e l’AFF in caso di
 sviluppi importanti della situazione dei rischi e delle coperture assicurative relative
 al Consiglio dei PF, ai PF e agli istituti di ricerca.
 
+5
+
+Nuova espr. giusta il n. II dell’O del 5 apr. 2017, in vigore dal 1° mag. 2017
+(RU 2017 2555). Di detta mod. é tenuto conto in tutto il presente testo.
+
+9
+
+414.123
+
+Scuola universitaria
+
 Capitolo 4: Piano finanziario e preventivo
 Art. 32
 
@@ -652,12 +674,7 @@ Piano finanziario
 i tre anni successivi al preventivo.
 2 I PF e gli istituti di ricerca forniscono al Consiglio dei PF le indicazioni necessarie.
 
-9
-
-414.123
 Art. 33
-
-Scuola universitaria
 
 Preventivo
 
@@ -689,11 +706,7 @@ Prestazioni tra PF o istituti di ricerca e servizi della Confederazione
 
 Le prestazioni fornite dai servizi della Confederazione al settore dei PF e le prestazioni fornite dai PF o dagli istituti di ricerca ad altri servizi dell’Amministrazione
 federale sono fatturate reciprocamente.
-Art. 36
-
-Tesoreria
-
-L’AFF e il Consiglio dei PF stipulano una convenzione di tesoreria.
+Art. 366
 Art. 37
 
 Garanzie
@@ -703,12 +716,20 @@ Garanzie
 garanzie in favore dei PF e degli istituti di ricerca devono corrispondere
 all’ammontare del rischio.
 
+6
+
+10
+
+Abrogato dal n. II dell’O del 5 apr. 2017, con effetto dal 1° mag. 2017 (RU 2017 2555).
+
+Finanze e contabilità nel settore dei PF. O
+
+414.123
+
 2 La garanzia è chiesta dall’unità amministrativa nel cui settore di compiti rientra
 
 l’operazione.
 3 Le garanzie sono fornite in forma di:
-
-10
 
 a.
 
@@ -730,11 +751,7 @@ e.
 
 polizze di assicurazione sulla vita con valore di riscatto;
 
-Finanze e contabilità nel settore dei PF. O
-
 f.
-
-414.123
 
 obbligazioni in franchi svizzeri, quotate in borsa, di debitori svizzeri, come
 anche obbligazioni di cassa emesse da banche svizzere.
@@ -744,30 +761,37 @@ Art. 38
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del Consiglio dei PF del 5 febbraio 20044 sulla contabilità nel settore
+L’ordinanza del Consiglio dei PF del 5 febbraio 20047 sulla contabilità nel settore
 dei PF è abrogata.
 Art. 39
 
 Modifica di altri atti normativi
 
-...5
+...8
 Art. 40
 
 Disposizione transitoria
 
 Il Consiglio dei PF può stabilire deroghe agli IPSAS per la presentazione dei conti
 nei primi due anni successivi all’entrata in vigore della presente ordinanza.
+Art. 40a9
+
+Disposizione transitoria relativa alla modifica del 5 aprile 2017
+
+Per il 2017 non sono versati ricavi secondo l’articolo 2b capoverso 1.
 Art. 41
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2015.
 
-4
-5
+7
+8
+9
 
 [RU 2004 3309]
 Le mod. possono essere consultate alla RU 2014 4579.
+Introdotto dal n. II dell’O del 5 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2555).
 
 11
 
@@ -778,8 +802,8 @@ Scuola universitaria
 Allegato 1
 (art. 4 cpv. 2)
 
-Deroghe agli IPSAS nei conti annuali dei PF e
-degli istituti di ricerca
+Deroghe agli IPSAS nei conti annuali dei PF e degli istituti di
+ricerca
 N. IPSAS
 
 Deroghe
@@ -796,7 +820,7 @@ istruzioni.
 
 Finanze e contabilità nel settore dei PF. O
 
-Allegato 26
+Allegato 210
 (art. 4 cpv. 2 e 16 cpv. 5)
 
 Specifiche IPSAS riguardanti il consolidamento dei conti annuali
@@ -828,9 +852,9 @@ una volta nei conti annuali consolidati del settore dei PF, del
 Consiglio dei PF, dei PF e degli istituti di ricerca devono continuare a essere integrate e pubblicate nei conti annuali anche nel
 caso in cui siano inferiori a tali valori soglia.
 
-6
+10
 
-Nuovo testo giusta il n. II dell'O del 7 set. 2016, in vigore dal 1° gen. 2017
+Nuovo testo giusta il n. II dell’O del 7 set. 2016, in vigore dal 1° gen. 2017
 (RU 2016 3227).
 
 13
