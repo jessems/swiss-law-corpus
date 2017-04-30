@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Ordonnance du 28 juin 2000 sur l'organisation du Département fédéral de l'intérieur (Org DFI)"
 short: "Org DFI"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20140101-fr-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20170501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du Département fédéral de l’intérieur
 (Org DFI)
-du 28 juin 2000 (Etat le 1er janvier 2014)
+du 28 juin 2000 (Etat le 1er mai 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -67,7 +67,10 @@ g.
 
 promouvoir le bien-être des enfants, des jeunes et des familles.
 
-h.4 garantir la santé et le bien-être des animaux.
+h.4
+
+garantir la santé et le bien-être des animaux.
+
 RO 2000 1837
 1
 RS 172.010
@@ -85,7 +88,7 @@ vigueur depuis le 1er janv. 2013 (RO 2012 3631).
 172.212.1
 Art. 2
 
-Chancellerie fédérale et départements
+Conseil fédéral et administration fédérale
 
 Principes régissant l’activité du DFI
 
@@ -165,13 +168,12 @@ Commission fédérale contre le racisme;
 
 2
 
-Introduit par le ch. 2 de l’annexe 2 à l’O du 19 nov. 2003 sur l’égalité pour les
-handicapés, en vigueur depuis le 1er janv. 2004 (RO 2003 4501).
+Introduit par le ch. 2 de l’annexe 2 à l’O du 19 nov. 2003 sur l’égalité pour les handicapés, en vigueur depuis le 1er janv. 2004 (RO 2003 4501).
 Nouvelle teneur selon l’art. 13 al. 2 de l’O du 14 oct. 2009 sur les projets en faveur des
 droits de l’homme et de la lutte contre le racisme, en vigueur depuis le 1er janv. 2010
 (RO 2009 5327).
 
-Organisation du Département fédéral de l’intérieur
+Organisation du Département fédéral de l’intérieur. O
 
 Art. 3a7
 
@@ -194,7 +196,8 @@ des tâches et à l’exercice des compétences fixées par la législation féd
 2 La préparation des actes normatifs fédéraux et des conventions internationales
 
 relevant de leur propre domaine incombe en principe aux offices; dans le domaine
-international, ils consultent au préalable le Département fédéral des affaires étrangères (DFAE) et le Département fédéral de l’économie, de la formation et de la recherche (DEFR)10 (affaires économiques extérieures).
+international, ils consultent au préalable le Département fédéral des affaires étrangères (DFAE) et le Département fédéral de l’économie, de la formation et de la
+recherche (DEFR)10 (affaires économiques extérieures).
 3 Dans leur domaine, les offices assument les tâches d’exécution qui leur sont dévo-
 
 lues par la législation fédérale et par les conventions de droit international public.
@@ -228,12 +231,11 @@ a.
 lutter contre toute forme de discrimination directe ou indirecte entre les
 sexes;
 
-Introduit par le ch. 2 de l’annexe 2 à l’O du 19 nov. 2003 sur l’égalité pour les
-handicapés, en vigueur depuis le 1er janv. 2004 (RO 2003 4501).
+Introduit par le ch. 2 de l’annexe 2 à l’O du 19 nov. 2003 sur l’égalité pour les handicapés, en vigueur depuis le 1er janv. 2004 (RO 2003 4501).
 RS 151.3
 RS 151.31
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 
 3
@@ -241,7 +243,7 @@ l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 
 172.212.1
 b.
 
-Chancellerie fédérale et départements
+Conseil fédéral et administration fédérale
 
 encourager et garantir l’égalité entre les sexes dans tous les domaines de la
 vie.
@@ -316,7 +318,7 @@ sites et l’archéologie;
 
 RS 151.1
 
-Organisation du Département fédéral de l’intérieur
+Organisation du Département fédéral de l’intérieur. O
 
 c.
 
@@ -393,11 +395,11 @@ e.
 
 mettre en valeur les archives, les exploiter et en permettre la consultation.
 
-Nouvelle teneur selon l’art. 28 de l’O du 13 avril 2005 sur le transfert des biens culturels,
+Nouvelle teneur selon l’art. 28 de l’O du 13 avr. 2005 sur le transfert des biens culturels,
 en vigueur depuis le 1er juin 2005 (RO 2005 1883).
 Abrogée par le ch. I de l’O du 10 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5255).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte
 de cette mod. dans tout le texte.
 
 5
@@ -405,7 +407,7 @@ de cette mod. dans tout le texte.
 172.212.1
 Art. 8
 
-Chancellerie fédérale et départements
+Conseil fédéral et administration fédérale
 
 Office fédéral de météorologie et de climatologie (MétéoSuisse)
 
@@ -487,7 +489,7 @@ protéger les consommateurs contre les fraudes dans son domaine d’activité;
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5009).
 
-Organisation du Département fédéral de l’intérieur
+Organisation du Département fédéral de l’intérieur. O
 
 172.212.1
 
@@ -555,7 +557,7 @@ Introduit par le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 20
 
 172.212.1
 
-Chancellerie fédérale et départements
+Conseil fédéral et administration fédérale
 
 les domaines de la formation, de la formation postgrade et de la formation
 continue dans les filières médicales universitaires;
@@ -627,14 +629,14 @@ d.
 entretenir une étroite collaboration et échanger des connaissances avec la
 science et la recherche;
 
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 27 avril 2005, en vigueur depuis le
+Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 27 avr. 2005, en vigueur depuis le
 1er juil. 2005 (RO 2005 2885).
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5009).
 Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5009).
 
-Organisation du Département fédéral de l’intérieur
+Organisation du Département fédéral de l’intérieur. O
 
 e.
 
@@ -718,7 +720,7 @@ Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er 
 
 172.212.1
 
-Chancellerie fédérale et départements
+Conseil fédéral et administration fédérale
 
 2 Se fondant sur les résultats de la recherche scientifique, l’OSAV poursuit notam-
 
@@ -767,75 +769,68 @@ matière de lutte contre les épizooties. Il se consacre notamment au diagnostic
 surveillance et au contrôle des épizooties hautement contagieuses dans le but
 d’empêcher les dommages sanitaires et économiques; il procède également à
 l’enregistrement des vaccins à usage vétérinaire.
-5 L’Unité fédérale pour la filière alimentaire (UFAL) est rattachée administrativement à l’OSAV. Elle est dirigée conjointement par les directeurs de l’Office fédéral
-de l’agriculture et de l’OSAV. Elle soutient ces offices dans la surveillance de
+5 L’Unité fédérale pour la chaîne alimentaire (UCAL) est rattachée administrativement à l’OSAV.31 Elle est dirigée conjointement par les directeurs de l’Office fédéral de l’agriculture et de l’OSAV. Elle soutient ces offices dans la surveillance de
 l’exécution de la législation phytosanitaire et de la législation relative aux aliments
 pour animaux, aux épizooties, à la protection des animaux et aux denrées alimentaires, ainsi que dans l’élaboration du plan de contrôle national. Par sa fonction de
 coordination, elle contribue à garantir la sécurité alimentaire à toutes les étapes de la
 chaîne de production alimentaire.
 
-Art. 1331
-Art. 14 et 1532
-
 31
-32
 
 10
 
-Abrogé par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des départements), avec
-effet au 1er janv. 2013 (RO 2012 3631).
-Abrogés par le ch. I de l’O du 18 août 2004, avec effet au 1er janv. 2005 (RO 2004 4123).
+Nouvelle teneur selon le ch. 1 de l’annexe 3 à l’O du 16 déc. 2016 sur le plan de contrôle
+national de la chaîne alimentaire et des objets usuels, en vigueur depuis le 1er mai 2017
+(RO 2017 339).
 
-Organisation du Département fédéral de l’intérieur
-
-Chapitre 3
+Organisation du Département fédéral de l’intérieur. O
 
 172.212.1
 
+Art. 1332
+Art. 14 et 1533
+
+Chapitre 3
+
 Unités de l’administration fédérale décentralisée
 
-Art. 1633
-Art. 16a34
-Art. 16b et 16c35
-Art. 16d36
+Art. 1634
+Art. 16a35
+Art. 16b et 16c36
+Art. 16d37
 
 Musée national suisse
 
 Les tâches et l’organisation du Musée national suisse (MNS) sont régies par la loi du
-12 juin 2009 sur les musées et les collections37.
-Art. 16e38
+12 juin 2009 sur les musées et les collections38.
+Art. 16e39
 
 Fondation Pro Helvetia
 
 1 Les tâches et l’organisation de la fondation Pro Helvetia sont régies par la loi
 
-fédérale du 17 décembre 1965 concernant la fondation Pro Helvetia39.
+fédérale du 17 décembre 1965 concernant la fondation Pro Helvetia40.
 2 Le personnel de la fondation Pro Helvetia est engagé sur la base d’un contrat
 
-soumis au code des obligations40.
-Art. 16f41
+soumis au code des obligations41.
 
-Swissmedic, Institut suisse des produits thérapeutiques
-
-Les tâches et l’organisation de Swissmedic, Institut suisse des produits thérapeutiques, sont régies par la loi du 15 décembre 2000 sur les produits thérapeutiques42 et
-par l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut suisse des
-produits thérapeutiques43.
-
+32
 33
-
 34
 
 35
 
 36
+
 37
 38
 39
 40
 41
-42
-43
 
+Abrogé par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des départements), avec
+effet au 1er janv. 2013 (RO 2012 3631).
+Abrogés par le ch. I de l’O du 18 août 2004, avec effet au 1er janv. 2005 (RO 2004 4123).
 Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 19 nov. 2003 sur le domaine des
 EPF (RO 2004 305). Abrogé par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des département), avec effet au 15 janv. 2012 (RO 2012 3631, 2013 199).
 Introduit par l’art. 13 ch. 2 de l’O du 28 sept. 2001 sur l’organisation de l’Institut suisse
@@ -851,22 +846,24 @@ Introduit par le ch. 4 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depu
 1er août 2010 (RO 2010 3175).
 RS 447.1
 RS 220
-Introduit par le ch. 4 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le
-1er août 2010 (RO 2010 3175).
-RS 812.21
-RS 812.216
 
 11
 
 172.212.1
+Art. 16f42
 
-Chancellerie fédérale et départements
+Conseil fédéral et administration fédérale
 
-Art. 16g44
+Swissmedic, Institut suisse des produits thérapeutiques
+
+Les tâches et l’organisation de Swissmedic, Institut suisse des produits thérapeutiques, sont régies par la loi du 15 décembre 2000 sur les produits thérapeutiques43 et
+par l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut suisse des
+produits thérapeutiques44.
+Art. 16g45
 
 Commission de haute surveillance de la prévoyance professionnelle
 
-Les tâches et l’organisation de la Commission de haute surveillance de la prévoyance professionnelle sont régies par loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité45 et par le règlement
+Les tâches et l’organisation de la Commission de haute surveillance de la prévoyance professionnelle sont régies par loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité46 et par le règlement
 d’organisation et de gestion édicté sur cette base.
 
 Chapitre 4
@@ -883,25 +880,32 @@ Art. 18
 Abrogation du droit en vigueur
 
 L’ordonnance du 24 février 1988 instituant le Bureau de l’égalité entre femmes et
-hommes46 est abrogée.
+hommes47 est abrogée.
 Art. 19
 
 Modification du droit en vigueur
 
-…47
+…48
 Art. 20
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2000.
 
+42
+43
 44
 45
 46
 47
+48
 
 12
 
+Introduit par le ch. 4 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le
+1er août 2010 (RO 2010 3175).
+RS 812.21
+RS 812.216
 Introduit par le ch. I de l’O du 10 juin 2011, en vigueur depuis le 1er août 2011
 (RO 2011 3321).
 RS 831.40
