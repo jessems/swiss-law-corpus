@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.530"
 title: "Règlement relatif au permis de conducteur de machines de travail (permis de machiniste)"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/63925/fr"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/63926/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12215"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ relatif au permis de conducteur de machines de travail
 
 Etat au
 er
-1 août 2013
+1 mai 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant le permis de conducteur de machines de travail (permis de
@@ -35,8 +35,8 @@ Article premier2) 1Le Département de l'économie et de l'action sociale (ciapr�
 permis de machinistes.
 2
 
-L'office de surveillance, d'inspection et santé au travail (ci-après: OSIS) est
-l'organe d'exécution du département.
+Le service de l'emploi, par son office des relations et des conditions de travail
+(ci-après: ORCT), est l'organe d'exécution du département.
 3
 
 La commission paritaire neuchâteloise de formation pour machinistes et
@@ -64,7 +64,6 @@ la législation fédérale sur la circulation routière.
 
 Les modalités relatives aux permis de la catégorie grues (K) sont réglées par
 la législation fédérale applicable en la matière.
-
 o
 
 FO 2009 N 21
@@ -74,7 +73,9 @@ RSN 821.53
 Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
 er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013 et modifié par A du 3 mai 2017
+er
+(FO 2017 N° 18) avec effet au 1 mai 2017.
 
 1
 
@@ -146,13 +147,13 @@ théorique
 Art. 6 1La formation théorique des candidats au permis de machiniste
 comprend:
 a) un cours de formation de base de 24 périodes, suivi d'un test;
-b) un cours de perfectionnement, d'au minimum 70 périodes pour les
-catégories M2, M3, M4 et M7, et 40 périodes pour catégories M5 et M6,
-suivi d'un examen théorique.
 
 2
 
 821.530
+b) un cours de perfectionnement, d'au minimum 70 périodes pour les
+catégories M2, M3, M4 et M7, et 40 périodes pour catégories M5 et M6,
+suivi d'un examen théorique.
 2
 
 Le titulaire d'un permis de machiniste souhaitant obtenir un autre permis
@@ -188,21 +189,21 @@ la législation fédérale sur la circulation routière.
 Organes de
 contrôle
 
-Art. 9 1Les inspecteurs de l'OSIS, les inspecteurs de la CNA opérant sur les
-chantiers, ainsi que les agents de la police cantonale et des polices
+Art. 93) 1Les inspecteurs de l'ORCT, les inspecteurs de la CNA opérant sur
+les chantiers, ainsi que les agents de la police cantonale et des polices
 communales peuvent en tout temps exiger la présentation du permis.
 2
 
 Les personnes contrôlées qui ne sont pas en règle font l'objet d'une
-dénonciation à l'OSIS.
+dénonciation à l'ORCT.
 3
 
 En cas d'infraction grave aux règles de sécurité, les organes de contrôle
-peuvent saisir le permis immédiatement et le remettre en dépôt à l'OSIS.
+peuvent saisir le permis immédiatement et le remettre en dépôt à l'ORCT.
 Sanctions
 administratives
 
-Art. 10 1L'OSIS est l'autorité compétente pour prononcer les sanctions
+Art. 104) 1L'ORCT est l'autorité compétente pour prononcer les sanctions
 administratives prévues par les articles 5 et 6 de la loi concernant le permis de
 conducteur de machines de travail, du 30 septembre 2008.
 2
@@ -218,21 +219,30 @@ conformément à l'article 6 de la loi concernant le permis de conducteur de
 machines de travail, du 30 septembre 2008, sera prononcé après audition du
 titulaire du permis, de l'employeur, représenté par son directeur ou un cadre, et
 de la commission paritaire de formation.
-Voies de droit
 
-Art. 11 1Les décisions de la commission paritaire de formation peuvent faire
-l'objet d'un recours auprès de la commission de surveillance instaurée par le
-Règlement d'examen pour machinistes (no 50142) de la Société suisse des
-entrepreneurs, du Syndicat UNIA et du Syndicat interprofessionnel SYNA.
+3)
+4)
+
+er
+
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
+er
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
 
 3
 
 821.530
+Voies de droit
+
+Art. 115) 1Les décisions de la commission paritaire de formation peuvent faire
+l'objet d'un recours auprès de la commission de surveillance instaurée par le
+Règlement d'examen pour machinistes (no 50142) de la Société suisse des
+entrepreneurs, du Syndicat UNIA et du Syndicat interprofessionnel SYNA.
 2
 
-Les décisions de l'OSIS peuvent faire l'objet d'un recours auprès du
+Les décisions de l'ORCT peuvent faire l'objet d'un recours auprès du
 département dans un délai de 30 jours. La loi sur la procédure et la juridiction
-administratives, du 27 juin 19793), est applicable.
+administratives, du 27 juin 19796), est applicable.
 Disposition
 transitoire
 
@@ -271,8 +281,12 @@ Le présent règlement entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré dans le Recueil de la législation
 neuchâteloise.
 
-3)
+5)
+6)
 
 4
 
+er
+
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
 RSN 152.130
