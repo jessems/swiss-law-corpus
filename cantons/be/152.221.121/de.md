@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/127569/de"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/127572/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Gesundheits- und
 Fürsorgedirektion (Organisationsverordnung GEF, OrV GEF)
-vom 29.11.2000 (Stand 01.01.2017)
+vom 29.11.2000 (Stand 01.05.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21, 25, 28 und 50 Buchstabe b des Gesetzes vom 20. Juni
@@ -602,7 +602,8 @@ a*
 5)
 6)
 
-den Vollzug der eidgenössischen Lebensmittelgesetzgebung in den Bereichen Lebensmittel einschliesslich Primärproduktion pflanzlicher Lebensmittel, Trinkwasser und Gebrauchsgegenstände,
+den Vollzug der eidgenössischen Lebensmittelgesetzgebung mit Ausnahme der Bereiche Primärproduktion von Lebensmitteln tierischer Herkunft
+und Schlachtung,
 
 SR 814.90
 SR 832.102
@@ -616,7 +617,7 @@ b*
 c*
 d*
 
-e
+e*
 f*
 
 g*
@@ -626,24 +627,22 @@ i*
 1)
 
 den Vollzug der eidgenössischen Chemikaliengesetzgebung nach den
-Bestimmungen der Einführungsverordnung vom 24. Mai 2006 zur eidgenössischen Chemikaliengesetzgebung (EV ChemG1)),
+Bestimmungen der Einführungsverordnung vom 24. Mai 2006 zur eidgenössischen Chemikaliengesetzgebung (EV ChemG)1),
 die Kontrolle der Badewasserhygiene nach der Verordnung vom 12. November 1985 über die Schwimmbäder2),
 den Vollzug der Verordnung des Bundesrates vom 27. Februar 1991 über
-den Schutz vor Störfällen (Störfallverordnung, StFV 3)) nach den Bestimmungen der Einführungsverordnung vom 22. September 1993 zur eidgenössischen Störfallverordnung (EV StFV4)),
-den Vollzug der Strahlenschutzgesetzgebung, soweit der Vollzug nicht
-dem Bund vorbehalten ist,
-den Vollzug der Verordnung des Bundesrates vom 5. Juli 2000 über Getränkeverpackungen (VGV5)), der Verordnung des Bundesrates vom 15.
-Juni 2001 über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern (Gefahrgutbeauftragtenverordnung, GGBV6)), der Verordnung des Bundesrates vom 25. August 1999
-über den Umgang mit Organismen in geschlossenen Systemen
-(Einschliessungsverordnung, ESV7)) sowie der Verordnung des Bundesrates vom 10. September 2008 über den Umgang mit Organismen in der
-Umwelt (Freisetzungsverordnung, FrSV8)).
+den Schutz vor Störfällen (Störfallverordnung, StFV) 3) nach den Bestimmungen der Einführungsverordnung vom 22. September 1993 zur eidgenössischen Störfallverordnung (EV StFV)4),
+den Vollzug der eidgenössischen Strahlenschutzgesetzgebung, soweit
+der Vollzug nicht dem Bund vorbehalten ist,
+den Vollzug der Verordnung des Bundesrates vom 5. Juli 2000 über Getränkeverpackungen (VGV)5), der Verordnung des Bundesrates vom 15.
+Juni 2001 über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern (Gefahrgutbeauftragtenverordnung, GGBV)6), der Verordnung des Bundesrates vom 9. Mai 2012 über
+den Umgang mit Organismen in geschlossenen Systemen (Einschliessungsverordnung, ESV)7) sowie der Verordnung des Bundesrates vom 10.
+September 2008 über den Umgang mit Organismen in der Umwelt (Freisetzungsverordnung, FrSV)8),
 den Vollzug der Verordnung des Bundesrates vom 26. November 2003
 über die Deklaration für landwirtschaftliche Erzeugnisse aus in der
-Schweiz verbotener Produktion (Landwirtschaftliche Deklarationsverordnung, LDV9)) sowie die Weinhandelskontrolle der Selbsteinkellererinnen
+Schweiz verbotener Produktion (Landwirtschaftliche Deklarationsverordnung, LDV)9) sowie die Weinhandelskontrolle der Selbsteinkellererinnen
 und Selbsteinkellerer nach den Bestimmungen der Rebbauverordnung
-vom 29. Mai 1996 (RebV10)),
-den Vollzug der Marktüberwachung nach der Verordnung vom 10. Januar
-2001 über das Inverkehrbringen von Düngern11),
+vom 29. Mai 1996 (RebV)10),
+den Vollzug der Marktüberwachung nach der Verordnung des Bundesrates vom 10. Januar 2001 über das Inverkehrbringen von Düngern (Dünger-Verordnung, DüV)11),
 …
 
 BSG 813.151
@@ -674,11 +673,16 @@ SR 916.171
 
 152.221.121
 
-das Bewilligungswesen in seinem Bereich.12)
+das Bewilligungswesen in seinem Bereich.1)
 4
 Die Kantonschemikerin oder der Kantonschemiker muss im Besitz des eidgenössischen Lebensmittelchemikerdiploms sein.2)
 k
 
+5
+
+Die für die Lebensmittelkontrolle zuständigen Mitarbeiterinnen und Mitarbeiter
+des Kantonalen Laboratoriums üben ihre Funktion als Organe der gerichtlichen
+Polizei aus. *
 Art. 17 *
 
 …*
@@ -722,8 +726,7 @@ drei Vorsteherinnen oder Vorsteher der kantonalen pädagogischen und
 sozialpädagogischen Institutionen.
 2
 Die Geschäftsordnung bezeichnet die übrigen Kaderstellen.
-
-12)
+1)
 2)
 
 Entspricht dem bisherigen Buchstaben i
@@ -1223,6 +1226,14 @@ Beschluss
 26.10.2016
 26.10.2016
 26.10.2016
+26.04.2017
+26.04.2017
+26.04.2017
+26.04.2017
+26.04.2017
+26.04.2017
+26.04.2017
+26.04.2017
 
 152.221.121
 Inkrafttreten
@@ -1232,6 +1243,14 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
 
 Element
 Art. 16 Abs. 3, a
@@ -1240,6 +1259,14 @@ Art. 3 Abs. 2
 Art. 11 Abs. 2, k
 Art. 17
 Art. 20 Abs. 1, d
+Art. 16 Abs. 3, a
+Art. 16 Abs. 3, b
+Art. 16 Abs. 3, d
+Art. 16 Abs. 3, e
+Art. 16 Abs. 3, f
+Art. 16 Abs. 3, g
+Art. 16 Abs. 3, h
+Art. 16 Abs. 5
 
 Änderung
 geändert
@@ -1248,6 +1275,14 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 15-91
@@ -1256,6 +1291,14 @@ BAG-Fundstelle
 16-070
 16-070
 16-070
+17-019
+17-019
+17-019
+17-019
+17-019
+17-019
+17-019
+17-019
 
 152.221.121
 
@@ -1512,23 +1555,23 @@ Art. 15 Abs. 4
 Art. 16 Abs. 2
 Art. 16 Abs. 3, a
 Art. 16 Abs. 3, a
+Art. 16 Abs. 3, a
+Art. 16 Abs. 3, b
 Art. 16 Abs. 3, b
 Art. 16 Abs. 3, c
 Art. 16 Abs. 3, d
+Art. 16 Abs. 3, d
+Art. 16 Abs. 3, e
+Art. 16 Abs. 3, f
 Art. 16 Abs. 3, f
 Art. 16 Abs. 3, g
+Art. 16 Abs. 3, g
+Art. 16 Abs. 3, h
 Art. 16 Abs. 3, h
 Art. 16 Abs. 3, i
+Art. 16 Abs. 5
 Art. 17
 Art. 17
-Art. 17
-Art. 17 Abs. 1
-Art. 17 Abs. 2
-Art. 17 Abs. 3
-Art. 17 Abs. 4
-Art. 18
-Art. 19
-Art. 19 Abs. 1
 
 152.221.121
 Beschluss
@@ -1560,23 +1603,23 @@ Beschluss
 24.10.2001
 22.11.2006
 04.11.2015
+26.04.2017
 22.11.2006
+26.04.2017
 23.10.2002
 22.11.2006
+26.04.2017
+26.04.2017
 01.06.2011
+26.04.2017
 22.11.2006
+26.04.2017
 23.10.2002
+26.04.2017
 22.11.2006
+26.04.2017
 03.07.2002
 19.12.2007
-26.10.2016
-19.12.2007
-19.12.2007
-19.12.2007
-18.12.2013
-26.10.2005
-01.06.2011
-01.06.2011
 
 Inkrafttreten
 01.01.2013
@@ -1607,23 +1650,23 @@ Inkrafttreten
 01.01.2002
 01.02.2007
 01.01.2016
+01.05.2017
 01.02.2007
+01.05.2017
 01.01.2003
 01.02.2007
+01.05.2017
+01.05.2017
 01.07.2011
+01.05.2017
 01.02.2007
+01.05.2017
 01.01.2003
+01.05.2017
 01.02.2007
+01.05.2017
 01.08.2002
 01.01.2008
-01.01.2017
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2014
-01.01.2006
-01.07.2011
-01.07.2011
 
 Änderung
 geändert
@@ -1660,17 +1703,17 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
+eingefügt
 geändert
 Titel geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
 
 BAG-Fundstelle
 12-97
@@ -1701,26 +1744,34 @@ BAG-Fundstelle
 01-76
 07-11
 15-91
+17-019
 07-11
+17-019
 02-75
 07-11
+17-019
+17-019
 11-56
+17-019
 07-11
+17-019
 02-75
+17-019
 07-11
+17-019
 02-49
 08-6
-16-070
-08-6
-08-6
-08-6
-14-16
-05-123
-11-56
-11-56
 
 152.221.121
 Element
+Art. 17
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 17 Abs. 4
+Art. 18
+Art. 19
+Art. 19 Abs. 1
 Art. 19 Abs. 1, c
 Art. 20 Abs. 1, b
 Art. 20 Abs. 1, d
@@ -1730,6 +1781,14 @@ Anhang 1
 
 20
 Beschluss
+26.10.2016
+19.12.2007
+19.12.2007
+19.12.2007
+18.12.2013
+26.10.2005
+01.06.2011
+01.06.2011
 22.11.2006
 26.10.2005
 22.11.2006
@@ -1738,6 +1797,14 @@ Beschluss
 01.06.2011
 
 Inkrafttreten
+01.01.2017
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2014
+01.01.2006
+01.07.2011
+01.07.2011
 01.02.2007
 01.01.2006
 01.02.2007
@@ -1746,6 +1813,14 @@ Inkrafttreten
 01.07.2011
 
 Änderung
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -1754,6 +1829,14 @@ geändert
 Inhalt geändert
 
 BAG-Fundstelle
+16-070
+08-6
+08-6
+08-6
+14-16
+05-123
+11-56
+11-56
 07-11
 05-123
 07-11
