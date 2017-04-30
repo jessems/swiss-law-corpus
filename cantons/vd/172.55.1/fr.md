@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/103760/fr"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/103767/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "pdf"
 ---
 
-Adopté le 08.01.2001, entrée en vigueur le 01.01.2001 - Etat au 01.01.2017 (en vigueur)
+Adopté le 08.01.2001, entrée en vigueur le 01.01.2001 - Etat au 01.05.2017 (en vigueur)
 
 RÈGLEMENT
 fixant les émoluments en matière administrative
@@ -279,16 +279,76 @@ le
 transport
 d'animaux vivants
 
-à Fr. 1780.à Fr. 530.à Fr. 1400.à Fr. 1400.à Fr. 1400.à Fr. 1400.à Fr. 1400.Fr. 40.-
-
-172.55.1
 Chapitre II
 
-R. émoluments en matière administrative
+à Fr. 1780.à Fr. 530.à Fr. 1400.à Fr. 1400.à Fr. 1400.à Fr. 1400.à Fr. 1400.Fr. 40.-
 
 Département de la formation, de la jeunesse et de la culture34
 
-Art. 2 6, 9, 19, 23, 27, 34
+Art. 2 6, 9, 19, 23, 27, 34, 36
+1
+
+Le Département de la formation, de la jeunesse et de la culture perçoit les émoluments suivants :
+1. Direction d'un établissement privé
+Fr. 500.2. Autorisation d'enseigner
+Fr. 100.3. Lorsqu'un directeur transfère son établissement dans
+Fr. 110.une autre localité
+4. Etablissement de duplicata de document datant
+a) de moins de cinq ans
+Fr. 25.b) de 5 ans à moins de 10 ans
+Fr. 50.c) de 10 ans et plus
+Fr. 75.5. Etablissement d'attestation qu'une école privée est
+Fr. 50.autorisée par le Département de la formation, de la
+jeunesse et de la culture
+6. a) autorisation nominative d'exploiter une écoleFr. 100.à Fr. 5000.privée avec internat
+(selon le nombre de places
+autorisées)
+b) renouvellement à l'échéance de l'autorisationle 50 % de la première taxe
+prévue sous lettre a)
+perçue, mais au maximum
+Fr. 2500.c) Renouvellement de l'autorisation prévue sousFr. 50.à Fr. 3500.lettre a) en cas de changement de la personne(selon le nombre de places
+chargée de la direction ou de l'exploitant
+autorisées)
+d) Modification de l'autorisation prévue sous lettre a)Fr. 50.à Fr. 1750.en cas de modification ou d'agrandissement des(selon le nombre de places
+locaux
+autorisées)
+e) ...
+f) Frais de chancellerie pour renseignements diversFr. 20.à Fr. 100.et fourniture de documents officiels (directives,
+listes, formules)
+7. Examen d'une demande d'équivalence de titre pour
+Fr. 200.l'enseignement dans les écoles publiques
+8. Mesures prises en application du mandat d'évaluationFr. 500.à Fr. 2000.dans le cadre d'une procédure en divorce (art. 20,
+al. 3 LProMin Aet art. 22 RLProMin B)
+9. Mesures prises en application du mandat de curatelleFr. 500.à Fr. 2000.de surveillance des relations personnelles (art. 22,
+al. 3 LProMin et art. 25 RLProMin)
+9bis Autorisation d'accueillir un enfant en vue de sonFr. 500.à Fr. 2000.adoption, suivi de l'enfant, enquête art. 268a CC C
+10. Fixation de l'âge d'admission à une repré-sentation
+Fr. 200.-
+
+172.55.1
+cinématographique (avec visionnage du film)
+11. Dérogation à l'âge d'admission à une représentation
+cinématographique dans le cadre scolaire,
+parascolaire ou éducatif, ou lors d'une manifestation,
+pour une avant-première ou pour la diffusion de
+films anciens (sur documentation) :
+a) un titre
+Fr. 30.b) de deux à vingt titres
+Fr. 50.c) de vingt-et-un à cent titres
+Fr. 150.d) dès 101 titres
+de Fr.200.- à Fr. 500.12. Détermination de l'âge de location et de vente d'un
+Fr. 50.vidéogramme ou d'un logiciel de loisirs
+13. Décision sur opposition en matière de fixation de
+Fr. 400.l'âge
+d'admission
+à
+une
+représentation
+cinématographique
+
+R. émoluments en matière administrative
+
+Administration : procédure et émoluments
 
 Chapitre III
 
@@ -352,17 +412,21 @@ a)
 Dossier individuel
 Fr. 350.b)
 Dossier de famille (couple avec ou sans enfant, un parent
-Fr. 450.-
-
-Administration : procédure et émoluments
-
-avec un enfant ou plus)
+Fr. 450.avec un enfant ou plus)
 26. Naturalisation facilitée cantonale (art. 22, 25 et 53 LDCV E)
 a)
 Dossier individuel
 Fr. 200.b)
 Dossier de famille (couple avec ou sans enfant, un parent
-Fr. 300.avec un enfant ou plus)
+Fr. 300.-
+
+172.55.1
+
+172.55.1
+
+R. émoluments en matière administrative
+
+avec un enfant ou plus)
 27. Naturalisation de Confédérés
 a)
 Dossier individuel
@@ -417,27 +481,28 @@ l)
 Condamnation au versement d'amendes en cas deFr. 330.- à Fr. 4000.non-présentation des états financiers annuels, rapports de
 l'organe de révision, rapport d'activité ou d'autres
 documents
-
-172.55.1
-
-172.55.1
 m)
-n)
-
-R. émoluments en matière administrative
-
 Travaux administratifs (selon le temps requis)
 Fr. 100.- à Fr. 350.-/H
+n)
 Autres mesures relevant du droit de la surveillance (selonFr. 100.- à Fr. 350.-/H
 le temps requis)
 o)
-Frais liés à des demandes de renseignements, de liste deFr. 50.- à Fr. 500.fondations ou de copies de pièces
-36. Formules officielles agréées en matière de droit du bail à loyer :
-Fr. 200.-
+Frais liés à des demandes de renseignements, de liste deFr. 50.- à Fr. 500.-
+
+172.55.1
 
 Administration : procédure et émoluments
 
+fondations ou de copies de pièces
+36. Formules officielles agréées en matière de droit du bail à loyer :
+
+Fr. 200.-
+
+172.55.1
 Chapitre IV
+
+R. émoluments en matière administrative
 
 Département de la santé et de l'action sociale
 
@@ -499,9 +564,8 @@ c) ...
 d) nouvelle pharmacie (pour 5 ans)
 Fr. 200.-
 
-172.55.1
+Administration : procédure et émoluments
 
-172.55.1
 e) pharmacie, renouvellement ou changement de
 Fr. 150.pharmacien responsable (pour 5 ans)
 f) ...
@@ -560,20 +624,18 @@ Fr. 60.journée
 11. Autorisation de pratiquer la procréation médicalement
 Fr. 565.-
 
-R. émoluments en matière administrative
+172.55.1
 
-Administration : procédure et émoluments
-
+172.55.1
 assistée
 12. Autre autorisation ou inspection prévue par la législationFr. 200.à Fr. 1000.cantonale ou fédérale
 13. Autorisation liée à la mise en place d'un dispositifFr. 0.- à Fr. 3000.sanitaire lors de manifestations
 
-172.55.1
-
-172.55.1
-Chapitre V
-
 R. émoluments en matière administrative
+
+Administration : procédure et émoluments
+
+Chapitre V
 
 Département de l'économie et du sport33
 
@@ -630,9 +692,11 @@ Fr. 50.32. Autorisation de commerce et de détention professionnelle d'animauxFr
 33. Autorisation pour détention d'animaux sauvages par des particuliers
 Fr. 50.-à Fr. 300.34. a) Autorisation pour exhibition ou exposition d'animaux dans des locauxFr. 50.-à Fr. 500.-
 
-Administration : procédure et émoluments
+172.55.1
 
 172.55.1
+
+R. émoluments en matière administrative
 
 publics (magasins, vitrines, etc.) ou sur la voie publique (épizooties et
 protection des animaux)
@@ -660,10 +724,9 @@ Pour toute demande relative à l'octroi d'autorisations visant à l'engagement d
 allant jusqu'au double des montants maximaux indiqués aux chiffres 11 à 23b ci-dessus peut être prélevé lorsque le service
 compétent se heurte à des difficultés particulières.
 
-172.55.1
-Chapitre VI
+Administration : procédure et émoluments
 
-R. émoluments en matière administrative
+Chapitre VI
 
 Département des infrastructures
 
@@ -735,7 +798,9 @@ Fr. 2500.-
 
 172.55.1
 
-Administration : procédure et émoluments
+172.55.1
+
+R. émoluments en matière administrative
 
 l'adaptation des réservoirs et conduites
 17. Déplacements pour visions locales, inspectionsFr. 120.- par heure et
@@ -799,10 +864,11 @@ Pour toute décision sur recours prise par le Conseil d'Etat il est mis à la ch
 2
 L'article 13 ci-dessous est réservé.
 
-172.55.1
+Administration : procédure et émoluments
+
 Chapitre IX
 
-R. émoluments en matière administrative
+172.55.1
 
 Dispositions communes à tous les départements
 
@@ -868,9 +934,9 @@ l'émolument ou il sera délivré une quittance dont le double restera attaché 
 2
 Les estampilles et les carnets de quittances seront fournis par la Centrale d'achats de l'Etat de Vaud.
 
-Administration : procédure et émoluments
-
 172.55.1
+
+R. émoluments en matière administrative
 
 3
 
@@ -892,7 +958,7 @@ Art. 18
 Les départements sont chargés de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2001.
 
 en vigueur
-Etat au 01.01.2017
+Etat au 01.05.2017
 
 Tableau des modifications ( RE-Adm )
 
@@ -1977,7 +2043,7 @@ Comm. A : Actuellement ordonnance fédérale du 28.04.2004 sur l’état civil (
 Comm. B : Actuellement Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.02)
 Comm. C : Loi du 09.05.1983 sur le contrôle des habitants (RSV 142.01)
 Comm. D : Loi du 14.12.1937 sur la presse (RSV 449.11)
-Comm. E : Loi du 28.09.2004 sur le droit de cité vaudois (RSV 141.11)
+Comm. E : Loi du 19.12.2017 sur le droit de cité vaudois (RSV 141.11)
 
 Art. 4
 
