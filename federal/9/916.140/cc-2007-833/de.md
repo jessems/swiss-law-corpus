@@ -4,8 +4,8 @@ sr: "916.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/833"
 title: "Verordnung vom 14. November 2007 über den Rebbau und die Einfuhr von Wein (Weinverordnung)"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20170101-de-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20170501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 916.140
 
 (Weinverordnung)
-vom 14. November 2007 (Stand am 1. Januar 2017)
+vom 14. November 2007 (Stand am 1. Mai 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 60 Absatz 4, 63 Absätze 2, 4 und 5, 64 Absätze 1, 2 und 4,
@@ -1285,15 +1285,11 @@ weissen oder roten, auf Stroh, Horden, Lattenkisten oder nach
 einer anderen geeigneten Methode getrockneten Trauben. Jede
 Anreicherung bzw. Konzentration ist verboten.
 
-Pressé doux/Süssdruck
-
-Rosé-Wein, hergestellt aus roten Trauben, die vor oderwährend
-des Gärungsbeginns gekeltert werden.
-
 35
 
 Fassung gemäss Ziff. II der V vom 4. Nov. 2009 (AS 2010 733). Bereinigt gemäss Ziff. II
-Abs. 2 der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3965).
+Abs. 2 der V vom 23. Okt. 2013 (AS 2013 3965) und Anhang Ziff. 4 der Lebensmittelund Gebrauchsgegenständeverordnung vom 16. Dez. 2016, in Kraft seit 1. Mai 2017
+(AS 2017 283).
 
 17
 
@@ -1304,6 +1300,11 @@ Landwirtschafte Produktion
 Begriffe
 
 Begriffsbestimmungen
+
+Pressé doux/Süssdruck
+
+Rosé-Wein, hergestellt aus roten Trauben, die vor oderwährend
+des Gärungsbeginns gekeltert werden.
 
 Primeur/Novello/ Vin
 nouveau
@@ -1317,6 +1318,12 @@ Wein mit kontrollierter Ursprungsbezeichnung nach kantonaler
 Gesetzgebung, der nach einem Reifungsprozess von mindestens
 18 Monaten ab dem 1. Oktober des Erntejahres für Rotweine bzw.
 von 12 Monaten ab dem 1. Oktober des Erntejahres für Weissweine auf den Markt gelangt.
+
+Schiller («Schillerwein»)
+
+Wein mit kontrollierter Ursprungsbezeichnung, hergestellt aus
+roten und weissen Trauben, die aus derselben Parzelle stammen
+und gemeinsam verarbeitet wurden.
 
 Spätlese/
 Vendange tardive/
@@ -1364,6 +1371,9 @@ Anhang 236
 Tabelle zur Umrechnung von Brixgraden und Oechslegraden
 Oechslegrad nach Massenprozent Saccharose
 Referenztemperatur: 20 °C
+
+36
+
 % Brix
 
 °Oe
@@ -1627,8 +1637,6 @@ Referenztemperatur: 20 °C
 127.2
 128.1
 129.1
-
-36
 
 Fassung gemäss Ziff. II der V vom 4. Nov. 2009, in Kraft seit 1. Aug. 2010
 (AS 2010 733).
