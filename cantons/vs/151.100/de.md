@@ -1,219 +1,108 @@
 ---
 jurisdiction: "VS"
 number: "151.100"
-title: "Reglement betreffend Befugnisse und Aufgaben des Büros für die Gleichstellung von Frau und Mann und des Rates für Gleichstellungsfragen"
+title: "Reglement über die Aufgaben und Kompetenzen des kantonalen Amts für Gleichstellung und Familie und des Rats für Gleichstellung und Familie"
 lang: "de"
-version: "1998-03-11"
-source: "https://www.lexfind.ch/tolv/96470/de"
+version: "2017-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/151.100/versions/2313/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19025"
-format: "pdf"
+format: "lexwork"
 ---
 
 151.100
 
-Reglement
-betreffend Befugnisse und Aufgaben des
-Büros für die Gleichstellung von Frau und
-Mann und des Rates für Gleichstellungsfragen
-vom 11.03.1998 (Stand 11.03.1998)
+Reglement<br>über die Aufgaben und Kompetenzen des kantonalen Amts für Gleichstellung und Familie und des Rats für Gleichstellung und Familie
+
+vom 26.04.2017 (Stand 01.05.2017)
 
 Der Staatsrat des Kantons Wallis
+
+eingesehen die Artikel 3, 13a und 57 Absatz 1 der Kantonsverfassung;
+
 eingesehen das Gesetz über die Anwendung des Grundsatzes der Gleichstellung von Frau und Mann vom 19. Juni 1996;
-eingesehen den Artikel 57 Absatz 2 der Kantonsverfassung;
-auf Antrag des Departements für Sicherheit und Institutionen,
-beschliesst:
-Art. 1
 
-Zweck und Anwendungsbereich
+eingesehen das Gesetz über häusliche Gewalt vom 18. Dezember 2015;
 
-Das vorliegende Reglement beschreibt die Befugnisse und Aufgaben des
-Büros für die Gleichstellung von Frau und Mann (nachstehend: Gleichstellungsbüro), bestimmt seine Tätigkeit und die Art und Weise der Zusammen arbeit mit den betroffenen öffentlichen und privaten Organen.
-1
+eingesehen die Verordnung über häusliche Gewalt vom 14. September 2016;
 
-Es regelt zudem Organisation und Tätigkeit des Rates für Gleichstellungsfragen (nachstehend: Gleichstellungsrat).
-2
+auf Antrag des Departements für Finanzen und Institutionen,
 
-Art. 2
+verordnet:[^1]
 
-Gleichstellungsbüro
+###### Art. 1 Gegenstand und Geltungsbereich
 
-Das Gleichstellungsbüro ist eine Fachstelle, eine Beratungs-, Informations-, Vollzugs- und Kontrollstelle für die Anwendung von Artikel 4 Absatz 2
-der Bundesverfassung.
-1
+<sup>1</sup> Der Staat sorgt für die Anwendung des Grundsatzes der Gleichstellung von Frauen und Männern sowie für die Beseitigung jeglicher Form von rechtlicher und faktischer Diskriminierung. Er führt eine Politik im Interesse der Familie und setzt Aktionen zur Bekämpfung häuslicher Gewalt um.
 
-Das Büro ist in seiner Tätigkeit der/dem Vorstehenden des Departements
-für Sicherheit und Institutionen, administrativ dem Verwaltungs- und
-Rechtsdienst dieses Departements unterstellt.
-2
+<sup>2</sup> Das vorliegende Reglement präzisiert die Befugnisse und Aufgaben des kantonalen Amts für Gleichstellung und Familie (nachstehend: Amt), legt seine Arbeitsweise fest und bestimmt die Einzelheiten seiner Zusammenarbeit mit den betroffenen öffentlichen und privaten Organen.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>3</sup> Es präzisiert zudem die Organisation und Arbeitsweise des kantonalen Rats für Gleichstellungs- und Familienfragen (nachstehend: Rat für Gleichstellung und Familie). Die Organisation und Arbeitsweise der kantonalen Konsultativkommission gegen häusliche Gewalt wird in der Verordnung über häusliche Gewalt festgelegt.
 
-1
+###### Art. 2 Kantonales Amt für Gleichstellung und Familie
 
-151.100
-Art. 3
+<sup>1</sup> Das Amt ist eine Fachstelle für Beratung, Vernehmlassung, Koordination, Information und Vollzug hinsichtlich der Ausführung von Artikel 8 Absatz 3 der Bundesverfassung und Artikel 13a der Kantonsverfassung.
 
-Personal
+<sup>2</sup> Betrieblich ist es einem Departementsvorsteher und administrativ einer Dienststelle angegliedert.
 
-Das Gleichstellungsbüro setzt sich aus mindestens zweieinhalb Stellen
-zusammen, welche teilzeitig besetzt werden können. Den Bedürfnissen des
-Ober- und Unterwallis ist Rechnung zu tragen.
-1
+###### Art. 3 Personal
 
-Art. 4
+<sup>1</sup> Der Personalbestand des Amts beträgt mindestens dreieinhalb Stellen, wobei der Bedarf des französisch- und des deutschsprachigen Kantonsteils zu berücksichtigen ist.
 
-Befugnisse und Aufgaben
+###### Art. 4 Befugnisse und Aufgaben
 
-Das Gleichstellungsbüro hat namentlich folgende Befugnisse und Aufgaben:
-1
+<sup>1</sup> Das Amt hat folgende Befugnisse und Aufgaben:
 
-a)
+- a) es berät den Staatsrat sowie die verschiedenen Departemente in Fragen zur Gleichstellungspolitik, zur Familienpolitik und zur Bekämpfung häuslicher Gewalt, damit diese Rechtsakte, Verwaltungsverfügungen und Ad-hoc-Massnahmen ausarbeiten und erlassen können;
+- b) es koordiniert die Anwendung der kantonalen Gleichstellungspolitik, Familienpolitik und Politik zur Bekämpfung häuslicher Gewalt in enger Zusammenarbeit mit den betroffenen Instanzen (Dienststellen und Departemente der Kantonsverwaltung, Parlament, Gemeinden, Bund, Vereinigungen);
+- c) es unterstützt die verantwortlichen Instanzen (Staatsrat, Rat für Gleichstellung und Familie, Konsultativkommission zur Bekämpfung häuslicher Gewalt, thematische Kommissionen) bei der Planung der kantonalen Gleichstellungspolitik, Familienpolitik und Politik zur Bekämpfung häuslicher Gewalt;
+- d) es ist in den Verwaltungskommission oder Arbeitsgruppen, die Themen in Bezug auf die Gleichstellungsgrundsätze, die Unterstützung der Familie und die Bekämpfung häuslicher Gewalt behandeln, vertreten;
+- e) im Einvernehmen mit dem Staatsrat erteilt es verwaltungsexterne Forschungs- und Studienaufträge sowie andere Mandate in Bezug auf seine Tätigkeit;
+- f) es wird für jeden Vorentwurf oder Entwurf eines eidgenössischen oder kantonalen Rechtserlasses in Bezug auf seine Tätigkeit angehört und analysiert dessen Konformität mit Artikel 8 der Bundesverfassung und Artikel 13a der Kantonsverfassung sowie mit allen Rechtserlassen zu den Themen Gleichstellung, Familie und häusliche Gewalt;
+- g) es achtet insbesondere auf eine ausgewogene Vertretung der Geschlechter in den Verwaltungskommissionen, indem es der Staatskanzlei im Rahmen des Erneuerungsverfahrens seine Vormeinung abgibt. Es schlägt diesbezügliche Massnahmen vor;
+- h) im Einvernehmen mit den betroffenen Vereinigungen und wirtschaftlichen und institutionellen Kreisen konzipiert und setzt es Programme und Massnahmen zur Förderung der Gleichstellung, zur Unterstützung der Familie und zur Bekämpfung häuslicher Gewalt um;
+- i) in Zusammenarbeit mit der Abteilung Information/Kommunikation der Staatskanzlei informiert es regelmässig die Öffentlichkeit und organisiert Veranstaltungen zur Sensibilisierung der Bevölkerung in Bezug auf Fragen im Zusammenhang mit Gleichstellung, Familie und häuslicher Gewalt;
+- j) es gewährt finanzielle Hilfen in Übereinstimmung mit dem Gesetz über die Anwendung des Grundsatzes der Gleichstellung von Frau und Mann und dem kantonalen Gesetz über häusliche Gewalt.
 
-b)
+###### Art. 5 Zusammenarbeit
 
-c)
+<sup>1</sup> Zur Erfüllung seiner Aufgaben greift das Amt auf eine enge Zusammenarbeit mit verschiedenen Partnern zurück, namentlich:
 
-d)
-e)
-f)
+- a) es arbeitet eng mit den betroffenen Departementen und Dienststellen der Kantonsverwaltung zusammen, die es bei der Erfüllung seiner Aufgaben unterstützen und ihm die nötige Hilfeleistung bieten (insbesondere in Sachen Statistiken, Auskünfte oder Studien);
+- b) es wird vom Departement, dem es angegliedert ist, über die Geschäfte zu Gleichstellung, Familie oder häuslicher Gewalt informiert, die an den Staatsratssitzungen behandelt werden;
+- c) es arbeitet mit den eidgenössischen, kantonalen, kommunalen und privaten Organisationen für die Gleichstellung von Frauen und Männern, für die Unterstützung der Familie oder für die Bekämpfung häuslicher Gewalt zusammen;
+- d) zur Erfüllung seiner Aufgaben kann das Amt bei allen Dienststellen der Kantonsverwaltung nötige Auskünfte einholen und die diesbezüglichen Dossierunterlagen einsehen;
+- e) es ist dafür zuständig, die Antworten auf parlamentarische Vorstösse in Bezug auf die Themen Gleichstellung, Unterstützung der Familie und häusliche Gewalt vorzubereiten.
 
-g)
+###### Art. 6 Rat für Gleichstellung und Familie
 
-h)
+<sup>1</sup> Das Sekretariat des Rats für Gleichstellung und Familie wird vom Amt besorgt. Es ist für die finanzielle Geschäftsführung, die Bearbeitung der Dossiers und die Verwaltung zuständig.
 
-i)
-j)
+<sup>2</sup> Der Rat für Gleichstellung und Familie besteht aus elf bis 15 Mitgliedern, die vor allem die verschiedenen betroffenen Vereinigungen und institutionellen und wirtschaftlichen Partner vertreten, die in den Bereichen Gleichstellung oder Familie tätig sind.
 
-2
+<sup>3</sup> Er tritt regelmässig in Plenarsitzungen zusammen.
 
-es bereitet die verbindlichen Erlasse und Massnahmen vor, welche
-der Kanton zur Förderung und Gewährleistung der Gleichstellung zwischen Frau und Mann erlässt;
-es erarbeitet in Einvernehmen mit den interessierten Kreisen Programme und Massnahmen zur Förderung der Gleichstellung und
-kontrolliert deren Umsetzung;
-es ist in den ausserparlamentarischen Kommissionen und den internen Arbeitsgruppen vertreten, welche Themen im Zusammenhang mit
-der Anwendung des Gleichstellungsgrundsatzes oder der Situation
-der Frauen behandeln;
-es erteilt, im Einvernehmen mit dem Staatsrat, für Umfragen oder
-Studien Mandate an Dritte;
-es zeigt jegliche Form von Diskriminierung in der geltenden Gesetzgebung an;
-es überprüft alle Vorentwürfe und Entwürfe zur eidgenössischen oder
-kantonalen Gesetzgebung auf ihre Übereinstimmung mit Artikel 4 Absatz 2 BV;
-es wird vom Departement für Sicherheit und Institutionen über die
-gleichstellungsrelevanten Sachgeschäfte auf der Traktandenliste der
-Staatsratssitzung informiert;
-es erhält über die Staatskanzlei alle von den Abgeordneten des
-Grossen Rates hinterlegten Interventionen sowie die Traktanden der
-Sessionen des Grossen Rates;
-es unterstützt die Durchsetzung des Gleichstellungsprinzips in der
-Verwaltungstätigkeit und in den Verwaltungsverfügungen;
-es wird durch die Dienststelle für Personal und Organisation informiert
-über alle Stellenausschreibungen der kantonalen Verwaltung, über die
-Anzahl der Kandidatinnen und Kandidaten sowie über die jeweiligen
-Ernennungen;
+###### Art. 7 Befugnisse und Aufgaben des Rats für Gleichstellung und Familie
 
-151.100
-k)
+<sup>1</sup> Zusätzlich zu den Aufgaben gemäss Artikel 3 des Gesetzes über die Anwendung des Grundsatzes der Gleichstellung von Frau und Mann hat der Rat für Gleichstellung und Familie folgende Aufgaben:
 
-l)
-m)
+- a) in Zusammenarbeit mit dem Amt kann er dem Staatsrat regierungspolitische Projekte für die Umsetzung der Gleichstellungsgrundsätze und der Unterstützung der Familie vorschlagen;
+- b) er unterstützt die Umsetzung der Gleichstellungs- und Familienpolitik durch die verschiedenen zuständigen Dienststellen;
+- c) er unterstützt das Amt bei seinen Tätigkeiten und kann eigene Projekte zur Förderung der Gleichstellung oder zur Unterstützung der Familie umsetzen;
+- d) er verbreitet die Aktionen und Informationen des Amts bei den Kreisen, die er vertritt, wobei er Kontakte zu seinen externen Partnern knüpft und unterhält;
+- e) er informiert die Walliser Bevölkerung über die Massnahmen zugunsten der Gleichstellung und der Familie;
+- f) er evaluiert die Auswirkungen und Ergebnisse der kantonalen Gleichstellungs- und Familienpolitik und schlägt Korrektur- und Verbesserungsmassnahmen vor.
 
-n)
+CSW BO/Abl. 18/2017
 
-es sorgt für eine gerechte Vertretung der Frauen in den kantonalen
-Kommissionen und wird in diesem Zusammenhang regelmässig
-angehört. Es führt eine Liste von Frauen, die für die Mitarbeit in ausserparlamentarischen Kommissionen qualifiziert sind;
-es berät Behörden und Privatpersonen in Gleichstellungsfragen;
-es informiert in Zusammenarbeit mit der Informationschefin/dem Informationschef des Staates Wallis regelmässig die Öffentlichkeit über
-seine Tätigkeiten und führt Veranstaltungen zur Sensibilisierung der
-Öffentlichkeit für Gleichstellungsfragen durch;
-es führt eine öffentliche Dokumentationsstelle mit Informationen zur
-Stellung der Frau und zu Gleichstellungsfragen.
+# Änderungstabelle - Nach Beschluss
 
-Art. 5
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 26.04.2017 | 01.05.2017 | Erlass | Erstfassung | BO/Abl. 18/2017 |
 
-Zusammenarbeit
+# Änderungstabelle - Nach Artikel
 
-Das Gleichstellungsbüro arbeitet zusammen mit den eidgenössischen,
-kantonalen, kommunalen und privaten Stellen, welche die Verwirklichung
-der Gleichstellung von Frau und Mann zum Ziel haben.
-1
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 26.04.2017 | 01.05.2017 | Erstfassung | BO/Abl. 18/2017 |
 
-Die Departemente und die Dienststellen der Kantonalen Verwaltung unterstützen es durch ihre Zusammenarbeit bei der Verwirklichung seiner Aufgaben und liefern ihm die notwendigen Statistiken, Studien und Informationen.
-2
-
-Art. 6
-
-Gleichstellungsrat
-
-1
-
-Das Sekretariat des Rates wird vom Gleichstellungsbüro gewährleistet.
-
-2
-
-Der Gleichstellungsrat trifft sich mindestens vier Mal jährlich im Plenum.
-
-Art. 7
-
-Befugnisse und Aufgaben
-
-Zusätzlich zum in Artikel 3 des Gesetzes über die Anwendung der Grundsatzes der Gleichstellung von Frau und Mann vom 19. Juni 1996 formulierten Auftrag hat der Gleichstellungsrat folgende Aufgaben:
-1
-
-a)
-
-b)
-c)
-
-im Rahmen der Erarbeitung der Regierungsrichtlinien unterbreitet er
-der/dem Departementsvorstehenden in Zusammenarbeit mit dem
-Gleichstellungsbüro Vorschläge für eine Regierungspolitik, welche
-den Grundsatz der Gleichstellung von Frau und Mann verwirklicht;
-er unterstützt das Gleichstellungsbüro in seinen Aufgaben und kann
-eigene Projekte zur Förderung der Gleichstellung durchführen;
-er gewährleistet die Verbindung zwischen den Kreisen, die er vertritt,
-und dem Gleichstellungsbüro.
-
-3
-
-151.100
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-11.03.1998
-
-4
-
-Inkrafttreten
-11.03.1998
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-RO/AGS 1999 f 205 | d
-213
-
-151.100
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-11.03.1998
-
-Inkrafttreten
-11.03.1998
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-RO/AGS 1999 f 205 | d
-213
-
-5
+[^1]: Im vorliegenden Reglement gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Frau und Mann.
