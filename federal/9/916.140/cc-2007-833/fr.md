@@ -4,8 +4,8 @@ sr: "916.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/833"
 title: "Ordonnance du 14 novembre 2007 sur la viticulture et l'importation de vin (Ordonnance sur le vin)"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20170101-fr-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20170501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la viticulture et l’importation de vin
 916.140
 
 (Ordonnance sur le vin)
-du 14 novembre 2007 (Etat le 1er janvier 2017)
+du 14 novembre 2007 (Etat le 1er mai 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 60, al. 4, 63, al 2, 4 et 5, 64, al. 1, 2 et 4, 170, al. 3, et 177 de la loi du
@@ -71,25 +71,28 @@ e.
 
 des conditions hydrologiques du sol;
 
-f.
-
-de l’importance de la surface au regard de la protection de la nature.
-
 RO 2007 6267
 1
 RS 910.1
 2
-RS 817.0
+[RO 1995 1469, 1996 1725 annexe ch. 3, 1998 3033 annexe ch. 5, 2001 2790 annexe
+ch. 5, 2002 775, 2003 4803 annexe ch. 6, 2005 971, 2006 2197 annexe ch. 94 2363 ch. II,
+2008 785, 2011 5227 ch. I 2.8, 2013 3095 annexe 1 ch. 3. RO 2017 249 annexe ch. I].
+Voir actuellement la L du 20 juin 2014 (RS 817.0).
 3
 RS 0.916.026.81
 
 1
 
 916.140
+f.
 
 Production agricole
 
+de l’importance de la surface au regard de la protection de la nature.
+
 3 Pour les nouvelles plantations non destinées à la production vinicole, le canton
+
 peut remplacer le régime de l’autorisation par la notification obligatoire.
 4 Aucune
 
@@ -1314,9 +1317,10 @@ la phase initiale de fermentation.
 
 34
 
-Nouvelle teneur selon le ch. II de l’O du 4 nov. 2009 (RO 2010 733). Nouvelle teneur
-selon le ch. II al. 2 de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3965).
+Nouvelle teneur selon le ch. II de l’O du 4 nov. 2009 (RO 2010 733). Mise à jour selon le
+ch. II al. 2 de l’O du 23 oct. 2013 (RO 2013 3965) et le ch. 4 de l’annexe à l’O du
+16 déc. 2016 sur les denrées alimentaires et les objets usuels, en vigueur depuis le
+1er mai 2017 (RO 2017 283).
 
 17
 
@@ -1341,6 +1345,9 @@ mis dans le commerce après une période de vieillissement d’au
 moins 18 mois pour les vins rouges et 12 mois pour les vins blancs
 à partir du 1er octobre de l’année de récolte.
 
+Schiller («Schillerwein») Vin d’appellation d’origine contrôlée élaboré à partir de
+raisins rouges et blancs provenant de la même parcelle et
+vinifiés ensemble
 Spätlese/Vendange tardive/ Vin d’appellation d’origine contrôlée issu de raisins récoltés selon
 Vendemmia tardiva
 des critères définis dans la législation cantonale. La richesse

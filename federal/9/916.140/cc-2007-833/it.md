@@ -4,8 +4,8 @@ sr: "916.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/833"
 title: "Ordinanza del 14 novembre 2007 concernente la viticoltura e l'importazione di vino (Ordinanza sul vino)"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20170101-it-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20170501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente la viticoltura e l’importazione di vino
 916.140
 
 (Ordinanza sul vino)
-del 14 novembre 2007 (Stato 1° gennaio 2017)
+del 14 novembre 2007 (Stato 1° maggio 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 60 capoverso 4, 63 capoversi 2, 4 e 5, 64 capoversi 1, 2 e 4, 170
@@ -59,19 +59,14 @@ c.
 
 il clima locale;
 
-d.
-
-la natura del suolo;
-
-e.
-
-le condizioni idrologiche del suolo;
-
 RU 2007 6267
 1
 RS 910.1
 2
-RS 817.0
+[RU 1995 1469, 1996 1725 all. n. 3, 1998 3033 all. n. 5, 2001 2790 all. n. 5, 2002 775,
+2003 4803 all. n. 6, 2004 3553, 2005 971, 2006 2197 all. n. 94 2363 n. II, 2008 785, 2011
+5227 n. I 2.8, 2013 3095 all. 1 n. 3. RU 2017 249 all. n. I.]. Vedi ora la L del 20 giu. 2014
+(RS 817.0).
 3
 RS 0.916.026.81
 4
@@ -81,9 +76,18 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 1
 
 916.140
-f.
 
 Produzione agricola
+
+d.
+
+la natura del suolo;
+
+e.
+
+le condizioni idrologiche del suolo;
+
+f.
 
 l’importanza della superficie per quanto attiene alla protezione della natura.
 
@@ -218,6 +222,9 @@ Ammissione nell’elenco dei vitigni
 1 Per ammettere una varietà nell’elenco dei vitigni sono determinanti in particolare
 
 le seguenti proprietà:
+
+5
+
 a.
 
 la resa per unità di superficie;
@@ -234,11 +241,6 @@ d.
 
 la resistenza alle malattie.
 
-2 Per le varietà destinate alla produzione vinicola, sono inoltre esaminate le proprietà
-
-organolettiche dei vini da essi prodotti.
-5
-
 Nuova espr. giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3965). Di detta mod. é tenuto conto in tutto il presente testo.
 
@@ -248,6 +250,9 @@ Nuova espr. giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 
 Produzione agricola
 
+2 Per le varietà destinate alla produzione vinicola, sono inoltre esaminate le proprietà
+
+organolettiche dei vini da essi prodotti.
 3 L’UFAG emana le disposizioni d’esecuzione.
 
 Sezione 2: ...
@@ -290,16 +295,12 @@ Vini a denominazione di origine controllata
 
 con il nome di un Cantone o di un’area geografica di un Cantone.
 2 I Cantoni fissano i requisiti applicabili alle DOC; queste ultime devono prevedere:
-
-a.
 6
 7
 8
 
 4
 
-una delimitazione dell’area geografica nella quale è prodotta al minimo
-l’uva;
 Abrogati dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3965).
 Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010
 (RU 2010 733).
@@ -309,6 +310,11 @@ Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010
 916.140
 
 O sul vino
+
+a.
+
+una delimitazione dell’area geografica nella quale è prodotta al minimo
+l’uva;
 
 b.
 
@@ -400,6 +406,20 @@ Regione Svizzera italiana
 6 Le rese delle unità di superficie fissate dai Cantoni non possono essere superiori
 
 alle rese seguenti:
+
+9
+10
+
+Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010 (RU 2010 733).
+Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010
+(RU 2010 733).
+
+5
+
+916.140
+
+Produzione agricola
+
 Vitigni bianchi
 kg/m2
 
@@ -418,26 +438,7 @@ Regione Svizzera tedesca
 
 1,2
 
-9
-10
-
-Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010 (RU 2010 733).
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010
-(RU 2010 733).
-
-5
-
-916.140
-
-Produzione agricola
-
 Regione Svizzera italiana
-
-Vitigni bianchi
-kg/m2
-
-Vitigni rossi
-kg/m2
 
 1,2
 
@@ -1266,7 +1267,8 @@ controllata definita dalla legislazione cantonale.
 38
 
 Nuovo testo giusta il n. II dell’O del 4 nov. 2009 (RU 2010 733). Aggiornato dal n. II
-cpv. 2 dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3965).
+cpv. 2 dell’O del 23 ott. 2013 (RU 2013 3965) e dal n. 4 dell’all. all’O del 16 dic. 2016
+sulle derrate alimentari e gli oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 283).
 
 17
 
@@ -1312,6 +1314,9 @@ periodo d’invecchiamento di almeno 18 mesi per i vini
 rossi e 12 mesi per i vini bianchi a partire dal 1° ottobre
 dell’anno di vendemmia.
 
+Schiller («Schillerwein») Vino a denominazione di origine controllata ottenuto da
+uve rosse e bianche provenienti dalla medesima parcella e
+vinificate assieme.
 Spätlese/
 Vendange tardive/
 Vendemmia tardiva
