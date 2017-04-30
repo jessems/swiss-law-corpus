@@ -1,159 +1,167 @@
 ---
 jurisdiction: "LU"
 number: "598"
-title: "Verordnung über die Kulturförderungskommission"
+title: "Verordnung zum Kulturförderungsgesetz"
 lang: "de"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/52143/de"
+version: "2017-05-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/598/versions/4276/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9827"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 598
-Verordnung
-über die Kulturförderungskommission
-vom 27. November 2007 (Stand 1. September 2011)
+598
+
+Verordnung<br>zum Kulturförderungsgesetz
+
+(Kulturförderungsverordnung)
+
+vom 13.04.2017 (Stand 01.05.2017)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 6 Absatz 1 des Kulturförderungsgesetzes vom 13. September 1994 1,
+
+gestützt auf § 6 des Kulturförderungsgesetzes vom 13. September 1994[^1],
+
 auf Antrag des Bildungs- und Kulturdepartementes,
+
 beschliesst:
 
-§ 1
+# 1 Gegenstand
 
-Kulturförderungskommission
-Der Regierungsrat wählt eine Kulturförderungskommission von maximal zwölf Mitgliedern auf eine ordentliche Amtsdauer von vier Jahren. Eine einmalige Wiederwahl der
-Mitglieder ist möglich.
-1
+###### § 1
 
-2
+<sup>1</sup> Diese Verordnung regelt die Vergabe der Beiträge der selektiven Produktionsförderung sowie des Kulturförderpreises und legt die Aufgaben der Kulturförderungskommission fest.
 
-Der Regierungsrat bezeichnet das vorsitzende Mitglied der Kulturförderungskommission.
-Die Dienststelle Hochschulbildung und Kultur2 des Bildungs- und Kulturdepartementes führt die Geschäftsstelle. Sie ist an den Sitzungen der Kulturförderungskommission
-mit beratender Stimme vertreten.
-3
+# 2 Beiträge der selektiven Produktionsförderung
 
-§ 2
+###### § 2 Förderung Kulturschaffender auf professionellem Niveau
 
-Aufgaben der Kulturförderungskommission
-Die Kulturförderungskommission
-a.
-berät grundsätzliche Fragen der kantonalen Kulturförderung,
-b.
-begutachtet wichtige Fragen im Zusammenhang mit der Förderung des kulturellen
-Lebens,
-c.
-berät die zuständigen Behörden namentlich über die für kulturelle Zwecke einzusetzenden Mittel,
-1
+<sup>1</sup> Beiträge der selektiven Produktionsförderung dienen einer schwerpunktmässigen Förderung Kulturschaffender auf professionellem Niveau. Sie werden in den einzelnen künstlerischen Sparten im Wettbewerbsverfahren von Jurys vergeben. Die verschiedenen künstlerischen Sparten werden angemessen berücksichtigt.
 
-1
-2
+<sup>2</sup> Ein Beitrag der selektiven Produktionsförderung soll eine substanzielle finanzielle Hilfe bieten, um ein Werk auszuarbeiten, die künstlerische Tätigkeit weiterzuentwickeln oder ein Werk zu vermitteln und bekannt zu machen. Er beträgt abhängig von den Projektkosten in der Regel mindestens 20 000 Franken und höchstens 60 000 Franken.
 
-*
+###### § 3 Wettbewerbsbedingungen
 
-SRL Nr. 402
-Gemäss Änderung vom 30. August 2011, in Kraft seit dem 1. September 2011 (G 2011 235), wurde
-die Bezeichnung «Dienststelle Hochschulbildung, Kultur und Sport» durch «Dienststelle Hochschulbildung und Kultur» ersetzt.
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+<sup>1</sup> Die Dienststelle Kultur[^2] legt die Wettbewerbsbedingungen fest. Diese werden veröffentlicht.
 
-G 2007 399
+###### § 4 Teilnahmeberechtigung
 
-2
+<sup>1</sup> Teilnahmeberechtigt an einem Wettbewerb ist, wer
 
-Nr. 598
+- a. den zivilrechtlichen Wohnsitz seit mindestens drei Jahren im Kanton Luzern hat oder
+- b. den Hauptwirkungsort des künstlerischen Schaffens seit mindestens drei Jahren im Kanton Luzern hat und
+- c. über 18 Jahre alt ist.
 
-d.
+<sup>2</sup> Von der Teilnahme ausgeschlossen sind Personen, die in einer Grundausbildung der entsprechenden Sparte stehen.
 
-beantragt dem Bildungs- und Kulturdepartement die Verleihung bedeutender Auszeichnungen,
-unterbreitet Vorschläge über neue Gebiete und Formen staatlicher Kulturförderung,
-regt bei Bedarf kulturelle Aktivitäten im Kanton an.
+<sup>3</sup> Die Teilnahme unter einem Decknamen ist unzulässig.
 
-e.
-f.
+<sup>4</sup> Die Jurymitglieder sind vom Wettbewerb, den sie beurteilen, ausgeschlossen.
 
-§ 3
+###### § 5 Vergabe der Beiträge
 
-Ausschüsse
-Die Kulturförderungskommission gliedert sich in folgende Ausschüsse:
-a.
-bildende und angewandte Kunst,
-b.
-Literatur, Theater und Tanz,
-c.
-Musik.
-1
+<sup>1</sup> Die Jurys beurteilen die eingereichten Dossiers und vergeben die Beiträge mit der Stimmenmehrheit der anwesenden Mitglieder. Bei Stimmengleichheit hat der oder die Vorsitzende den Stichentscheid.
 
-§ 4
+# 3 Kulturförderpreis
 
-Aufgaben der Ausschüsse
-Die Ausschüsse
-a.
-prüfen zuhanden des Bildungs- und Kulturdepartementes die vorgelegten Gesuche
-und Projekte und stellen ihm Antrag auf Unterstützung,
-b.
-unterbreiten eigene Förderungsvorschläge.
-2
-Der Ausschuss für bildende und angewandte Kunst
-a.
-beschliesst Ankäufe von Werken im Rahmen des dafür bewilligten Kredites,
-b.
-berät den Regierungsrat bei weiteren Ankäufen und bei der Erteilung von Aufträgen an bildende Künstlerinnen und Künstler für die künstlerische Ausstattung von
-grösseren staatlichen Neubauten.
-1
+###### § 6 Auszeichnung besonderer Leistungen
 
-§ 5
+<sup>1</sup> Mit dem Kulturförderpreis kann die Kulturförderungskommission Personen auszeichnen, die mit ihrem Werk, ihrer Tätigkeit oder auf andere Weise eine besondere Leistung für das kulturelle Leben des Kantons Luzern erbringen.
 
-Aufhebung eines Erlasses
+<sup>2</sup> Das Preisgeld des Kulturförderpreises beträgt höchstens 15 000 Franken.
 
-Die Verordnung über die Kulturförderungskommission vom 19. Mai 19923 wird aufgehoben.
-1
+<sup>3</sup> Pro Jahr darf nur ein Kulturförderpreis vergeben werden.
 
-§ 6
-1
+<sup>4</sup> Die Kulturförderungskommission vergibt den Kulturförderpreis mit mindestens der Hälfte der Stimmen der anwesenden Mitglieder. Bei Stimmengleichheit hat der oder die Vorsitzende den Stichentscheid.
 
-3
+# 4 Organe
 
-Inkrafttreten
-Die Verordnung tritt am 1. Januar 2008 in Kraft. Sie ist zu veröffentlichen.
+###### § 7 Dienststelle Kultur
 
-G 1992 158 (SRL Nr. 598)
+<sup>1</sup> Die Dienststelle Kultur ist zuständig für alle Aufgaben im Bereich dieser Verordnung, die nicht durch Gesetz oder Verordnung einem anderen Organ übertragen sind.
 
-Nr. 598
+<sup>2</sup> Sie führt die Geschäftsstelle der Kulturförderungskommission.
 
-3
+<sup>3</sup> Auf Antrag der Kulturförderungskommission bezeichnet sie die künstlerischen Sparten, in denen Wettbewerbe für die Vergabe der Beiträge der selektiven Produktionsförderung durchgeführt werden.
 
-Änderungstabelle - nach Paragraf
-Element
-Erlass
+###### § 8 Kulturförderungskommission
 
-Beschlussdatum
-27.11.2007
+<sup>1</sup> Der Regierungsrat wählt eine Kulturförderungskommission von acht bis zehn Mitgliedern auf eine ordentliche Amtsdauer von vier Jahren. Kulturschaffende sowie Persönlichkeiten aus Kulturvermittlung, Kulturwissenschaft, Kulturpädagogik, Wirtschaft und Gesellschaft sollen darin ausgewogen vertreten sein. Eine einmalige Wiederwahl ist möglich.
 
-Inkrafttreten
-01.01.2008
+<sup>2</sup> Der Regierungsrat wählt den Vorsitzenden oder die Vorsitzende.
 
-Änderung
-Erstfassung
+<sup>3</sup> Er kann die Mitglieder der Kulturförderungskommission aus wichtigen Gründen abberufen.
 
-Fundstelle G
-G 2007 399
+<sup>4</sup> Die Mitglieder der Kulturförderungskommission werden für ihre Kommissionstätigkeit nach Anhang 3 der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^3] entschädigt.
 
-4
+###### § 9 Aufgaben der Kulturförderungskommission
 
-Nr. 598
+<sup>1</sup> Die Kulturförderungskommission berät die Dienststelle Kultur, das Bildungs- und Kulturdepartement und den Regierungsrat in kulturellen Fragen, insbesondere bei
 
-Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-27.11.2007
+- a. grundsätzlichen Fragen der kantonalen Kulturförderung,
+- b. wichtigen Fragen im Zusammenhang mit der Förderung des kulturellen Lebens,
+- c. den für kulturelle Zwecke einzusetzenden Mitteln,
+- d. Leistungsvereinbarungen,
+- e. der Verleihung bedeutender Auszeichnungen,
+- f. neuen Gebieten und Formen kantonaler Kulturförderung,
+- g. kulturellen Aktivitäten im Kanton.
 
-Inkrafttreten
-01.01.2008
+<sup>2</sup> Sie beantragt bei der Vergabe der Beiträge der selektiven Produktionsförderung
 
-Element
-Erlass
+- a. dem Regierungsrat die Wahl der Jurymitglieder,
+- b. der Dienststelle Kultur die künstlerischen Sparten, in denen Wettbewerbe durchgeführt werden.
 
-Änderung
-Erstfassung
+###### § 10 Kommissionsausschüsse
 
-Fundstelle G
-G 2007 399
+<sup>1</sup> Die Kulturförderungskommission bildet aus ihrer Mitte einen Ausschuss für bildende und angewandte Kunst.
+
+<sup>2</sup> Nach Bedarf können weitere spartenspezifische Kommissionsausschüsse gebildet werden.
+
+<sup>3</sup> Jeweils ein Ausschussmitglied wird von der Kommission mit dem Vorsitz betraut.
+
+###### § 11 Aufgaben der Kommissionsausschüsse
+
+<sup>1</sup> Die Kommissionsausschüsse behandeln spartenspezifische Fragen.
+
+<sup>2</sup> Der Ausschuss für bildende und angewandte Kunst
+
+- a. beantragt der Dienststelle Kultur den Ankauf von Werken,
+- b. berät den Regierungsrat bei der Erteilung von Aufträgen für die künstlerische Ausstattung grösserer staatlicher Neubauten.
+
+###### § 12 Jurys der selektiven Produktionsförderung
+
+<sup>1</sup> Der Regierungsrat wählt auf Antrag der Kulturförderungskommission die Jurys der selektiven Produktionsförderung für die jeweiligen künstlerischen Sparten. Kunstschaffende sowie Persönlichkeiten aus Kulturvermittlung, Kulturwissenschaft und Kulturpädagogik sollen darin ausgewogen vertreten sein.
+
+<sup>2</sup> Die Jurys bestehen aus drei bis fünf Mitgliedern. Eine Jury setzt sich aus mindestens einer Person aus dem Kanton Luzern und einer Person aus einem anderen Kanton sowie einem Mitarbeiter oder einer Mitarbeiterin der Dienststelle Kultur zusammen. Den Vorsitz hat der Mitarbeiter oder die Mitarbeiterin der Dienststelle Kultur.
+
+<sup>3</sup> Für besondere Fragen können die Jurys zusätzliche Fachpersonen beiziehen.
+
+<sup>4</sup> Eine Person darf nicht zweimal hintereinander einer Jury derselben Sparte angehören. Ausgenommen sind die Mitarbeiterinnen und Mitarbeiter der Dienststelle Kultur.
+
+<sup>5</sup> Für die Mitglieder der Jurys gelten sinngemäss die Ausstandsgründe gemäss § 14 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^4].
+
+<sup>6</sup> Die Mitglieder der Jurys werden aus den für die selektive Produktionsförderung zur Verfügung stehenden Mitteln pauschal entschädigt.
+
+# 5 Übergangsbestimmung
+
+###### § 13
+
+<sup>1</sup> Die gewählten Mitglieder der Kulturförderungskommission und der Wettbewerbskommission bleiben bis zum Ende der Amtsdauer 2015–2019 im Amt und übernehmen die Aufgaben der Kulturförderungskommission gemäss dieser Verordnung. Der Vorsitz der zur neuen Kulturförderungskommission zusammengeführten Kommissionen liegt bei der Vorsitzenden der bisherigen Kulturförderungskommission.
+
+G 2017-055
+
+# Änderungstabelle - nach Paragraf
+
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 13.04.2017 | 01.05.2017 | Erstfassung | G 2017-055 |
+
+# Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 13.04.2017 | 01.05.2017 | Erlass | Erstfassung | G 2017-055 |
+
+[^1]: SRL Nr. 402
+[^2]: Gemäss Änderung vom 15. November 2022, in Kraft seit dem 1. November 2023 (G 2022 254), wurde die Bezeichnung «Dienststelle Hochschulbildung und Kultur» durch «Dienststelle Kultur» ersetzt.
+[^3]: SRL Nr. 73a
+[^4]: SRL Nr. 40
