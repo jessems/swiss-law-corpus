@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.111.1"
 title: "Direktionsverordnung über die Jagd"
 lang: "fr"
-version: "2009-12-01"
-source: "https://www.lexfind.ch/tolv/100409/fr"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/100414/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19590"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance de Direction
 sur la chasse (ODCh)
-du 27.03.2003 (état au 01.12.2009)
+du 27.03.2003 (état au 01.05.2017)
 
 La Direction de l'économie publique du canton de Berne,
 vu l'article 36 de l'ordonnance sur la chasse du 26 février 2003 (OCh) 1)
@@ -250,19 +250,19 @@ aux sangliers. *
 L'utilisation de chiens de chasse est interdite pour
 
 a
-b
+b*
 
 la chasse avec les patentes A (chamois) et C (cerfs),
 la chasse avec la patente de base et la patente D (sanglier) durant la
 période du 2 août au 30 septembre, s'il ne s'agit pas d'un chien rapporteur
-dressé et apte à être utilisé, quelle que soit sa race,
-c
-la chasse à la sauvagine avec la patente E, s'il ne s'agit pas d'un chien
-rapporteur dressé et apte à être utilisé, quelle que soit sa race,
+ayant réussi un examen pour rapporter le gibier tombé après le tir, quelle
+que soit sa race,
+c * la chasse à la sauvagine avec la patente E, s'il ne s'agit pas d'un chien
+rapporteur ayant réussi un examen, quelle que soit sa race,
 d * la chasse le mardi, le jeudi et le vendredi, en décembre et janvier, excepté
 pour la chasse avec la patente E,
-e * la chasse en février, excepté pour l’utilisation de chiens rapporteurs avec
-la patente E ou hors forêt avec la patente de base.
+e * la chasse en février, excepté pour l’utilisation de chiens rapporteurs ayant
+réussi un examen pour rapporter le gibier tombé après le tir.
 4
 Il est permis d'emmener des chiens de chasse et d'utiliser un chien de
 recherche au sang pendant toute la période de chasse ainsi que pour toutes
@@ -303,14 +303,14 @@ deux canons à grenaille,
 les fusils de chasse à un ou plusieurs canons à grenaille,
 
 922.111.1
-e
+e*
 f
 g
 
 6
 
 les fusils de chasse à grenaille à répétition ou semi-automatiques à deux
-coups,
+coups au plus,
 les armes de poing, canons réducteurs et engins pour donner le coup de
 grâce à courte distance,
 les canons réducteurs qui remplissent les exigences des articles 11 et 12
@@ -391,25 +391,34 @@ Groupes de chasse, invités et tiers
 1
 La chasse peut être exercée en groupe comme suit:
 du 1er septembre à fin novembre: au maximum cinq personnes autorisées
-à chasser; deux personnes supplémentaires titulaires d'une carte
+à chasser; au maximum deux personnes supplémentaires peuvent
+participer activement à la chasse
+1. * si elles sont titulaires d'une carte d'invitation,
+2. * si elles remplissent les conditions personnelles pour l'obtention d'une
+autorisation de chasse sans disposer d'une patente de base valable,
+ou
+3. * s'il s'agit de candidats chasseurs;
+b * du 1er décembre à fin février: nombre illimité de personnes autorisées à
+chasser; pour chaque groupe de cinq personnes autorisées à chasser, au
+maximum deux personnes supplémentaires titulaires d'une carte
 d'invitation ou candidats chasseurs peuvent participer activement à la
-chasse (au maximum sept personnes);
-b
-du 1er décembre à fin février: nombre illimité de personnes autorisées à
-chasser; pour chaque groupe de cinq personnes autorisées à chasser,
-deux personnes supplémentaires titulaires d'une carte d'invitation ou
-candidats chasseurs peuvent participer activement à la chasse, tandis
-qu'une troisième personne peut être engagée en tant que traqueur ou
-traqueuse.
+chasse, tandis qu'une troisième personne peut être engagée en tant que
+traqueur ou traqueuse.
 2
 Dans le cadre d'un groupe, il est permis de tirer des chevreuils sur le droit de
 chasse d'un autre membre du groupe.
-a
+a*
 
 3
 
 L'Inspection de la chasse peut autoriser des dérogations pour l'exécution de
-tâches particulières.
+tâches particulières, en particulier lorsqu'elles visent à limiter les dommages
+causés par la faune sauvage. *
+4
+
+Si une personne qui conduit un chien prend part à des activités de recherche
+dans le cadre de l'organisation de recherche officielle, le contingent de
+chevreuils qu'elle aurait dû tirer revient à son groupe. *
 Art. 15
 Chasses en société
 1
@@ -427,17 +436,16 @@ lieu de joindre à la demande l'accord écrit de l'autre société.
 Il est permis de tirer des chevreuils sur le droit de chasse d'un autre membre
 de la société de chasse autorisé à chasser.
 
+922.111.1
+
+8
+
 3.5 Obligations après le tir
 Art. 16
 Prescriptions particulières sur la recherche
 1
 Le gibier sur lequel il a été tiré sera recherché en temps voulu et d'après les
 us et coutumes de la chasse.
-
-922.111.1
-
-8
-
 2
 
 Si les mammifères tirés n'ont pas été atteints mortellement, la personne
@@ -448,13 +456,16 @@ carnassiers, ces mesures peuvent également n'être prises que lors de
 l'interruption de la chasse.
 3
 
-Si la personne autorisée à chasser constate d'après les indices de tir laissés
-par l'ongulé sur lequel il a été tiré que ce dernier est blessé, il faut exécuter la
-recherche avec un chien ayant réussi un examen au sang.
+Le gibier ongulé sur lequel il a été tiré doit être recherché avec un chien ayant
+réussi un examen au sang. En cas d'erreur de tir manifeste, le ou la gardefaune peut dispenser le chasseur ou la chasseuse de cette obligation. *
+3a
+
+La sauvagine sur laquelle il a été tiré doit être recherchée avec un chien
+rapporteur ayant réussi un examen. *
 4
 
-Le jour même du tir, le ou la garde-faune doit être avisé(e) des recherches
-infructueuses d’ongulés ainsi que de toutes les erreurs de tir sur ongulés. *
+Les recherches infructueuses de mammifères et de sauvagine doivent être
+annoncées au ou à la garde-faune le jour même du tir. *
 5
 
 Si l'ongulé recherché et annoncé réglementairement est retrouvé mort
@@ -476,6 +487,11 @@ languettes dûment annotées.
 Le carnet de contrôle personnel, signé et muni de toutes les inscriptions
 requises, doit être envoyé à l’Inspection de la chasse au plus tard jusqu’au 10
 mars. *
+
+9
+
+922.111.1
+
 Art. 18
 Obligation de présenter les animaux tirés
 1
@@ -488,14 +504,6 @@ surveillant volontaire de la chasse ou surveillante volontaire de la chasse).
 Les animaux doivent être présentés entièrement vidés, sans les poumons, le
 cœur ni le foie. Il est interdit de procéder à toute autre intervention sur la
 dépouille de l'animal.
-1)
-
-RSB 922.111
-
-9
-
-922.111.1
-
 Art. 19
 Animaux inutilisables, remplacement de marques à gibier
 1
@@ -505,8 +513,8 @@ sur le carnet de contrôle de la personne autorisée à chasser et pourvus d'une
 marque à gibier.
 2
 
-Lorsqu'il s'agit d'animaux malades, le ou la garde-faune peut remplacer la
-marque à gibier et modifier l'inscription dans le carnet de contrôle.
+Lorsqu'il s'agit d'animaux malades ou particulièrement affaiblis, le ou la gardefaune peut remplacer la marque à gibier et modifier l'inscription dans le carnet
+de contrôle. *
 
 4 Emoluments pour tirs d'assainissement
 Art. 20
@@ -539,16 +547,22 @@ a
 b
 c
 d
+1)
 
 Emolument autorisation spéciale:
 Emolument de tir pour bouc:
 Emolument de tir pour chèvre:
 Emolument de tir pour éterle:
+RSB 922.111
 
 CHF 50
 CHF 200
 CHF 150
 CHF 100
+
+922.111.1
+
+10
 
 5 Zones caractérisées par une interdiction de chasser
 Art. 21
@@ -560,10 +574,6 @@ dehors des zones de protection de la faune sauvage.
 Art. 22
 1
 La présente ordonnance de Direction entre en vigueur le 1 er juin 2003.
-
-922.111.1
-
-10
 
 T1 Disposition transitoire de la modification du 17.09.2009 *
 Art. T1-1 *
@@ -600,11 +610,21 @@ Utzenstorf)
 a
 b
 
+1)
+
 CN 1:25 000, feuillet 1127 Solothurn
 Limites: dans un rayon de 350 mètres à partir du point culminant situé au
 milieu du passage.
+
+RSB 922.111
+
+11
 4
+
+922.111.1
+
 Passage à faune de Grauholz (A1 entre Berne et Schönbühl)
+
 a
 b
 
@@ -621,15 +641,12 @@ Limites: dans un rayon de 350 mètres à partir du point culminant situé au
 milieu du passage.
 
 Berne, le 27 mars 2003
-1)
-
-RSB 922.111
 
 La directrice de l'économie publique: Zölch
 
-11
-
 922.111.1
+
+12
 
 Tableau des modifications par date de décision
 Décision
@@ -644,6 +661,21 @@ Décision
 17.09.2009
 17.09.2009
 17.09.2009
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
 
 Entrée en
 vigueur
@@ -658,6 +690,21 @@ vigueur
 01.12.2009
 01.12.2009
 01.12.2009
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
 
 Elément
 
@@ -676,6 +723,21 @@ Art. 7 al. 3, d
 Art. 7 al. 3, e
 Titre T1
 Art. T1-1
+Art. 7 al. 3, b
+Art. 7 al. 3, c
+Art. 7 al. 3, e
+Art. 10 al. 1, e
+Art. 14 al. 1, a
+Art. 14 al. 1, a, 1.
+Art. 14 al. 1, a, 2.
+Art. 14 al. 1, a, 3.
+Art. 14 al. 1, b
+Art. 14 al. 3
+Art. 14 al. 4
+Art. 16 al. 3
+Art. 16 al. 3a
+Art. 16 al. 4
+Art. 19 al. 2
 
 première version
 modifié
@@ -688,6 +750,21 @@ modifié
 modifié
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
 
 03-36
 08-44
@@ -700,10 +777,25 @@ introduit
 09-109
 09-109
 09-109
+16-050
+16-050
+16-050
+16-050
+16-050
+16-050
+16-050
+16-050
+16-050
+16-050
+16-050
+16-050
+16-050
+16-050
+16-050
+
+13
 
 922.111.1
-
-12
 
 Tableau des modifications par disposition
 Elément
@@ -713,24 +805,54 @@ Décision
 Texte législatif
 Art. 7 al. 1
 Art. 7 al. 2
+Art. 7 al. 3, b
+Art. 7 al. 3, c
 Art. 7 al. 3, d
 Art. 7 al. 3, d
 Art. 7 al. 3, e
 Art. 7 al. 3, e
+Art. 7 al. 3, e
+Art. 10 al. 1, e
+Art. 14 al. 1, a
+Art. 14 al. 1, a, 1.
+Art. 14 al. 1, a, 2.
+Art. 14 al. 1, a, 3.
+Art. 14 al. 1, b
+Art. 14 al. 3
+Art. 14 al. 4
+Art. 16 al. 3
+Art. 16 al. 3a
+Art. 16 al. 4
 Art. 16 al. 4
 Art. 17 al. 3
+Art. 19 al. 2
 Titre T1
 Art. T1-1
 
 27.03.2003
 17.09.2009
 17.09.2009
+29.06.2016
+29.06.2016
 09.04.2008
 17.09.2009
 09.04.2008
 17.09.2009
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
 09.04.2008
+29.06.2016
 09.04.2008
+29.06.2016
 17.09.2009
 17.09.2009
 
@@ -739,12 +861,27 @@ vigueur
 01.06.2003
 01.12.2009
 01.12.2009
+01.05.2017
+01.05.2017
 01.06.2008
 01.12.2009
 01.06.2008
 01.12.2009
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
 01.06.2008
+01.05.2017
 01.06.2008
+01.05.2017
 01.12.2009
 01.12.2009
 
@@ -757,7 +894,22 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
 modifié
 modifié
 modifié
@@ -767,11 +919,26 @@ introduit
 03-36
 09-109
 09-109
+16-050
+16-050
 08-44
 09-109
 08-44
 09-109
+16-050
+16-050
+16-050
+16-050
+16-050
+16-050
+16-050
+16-050
+16-050
+16-050
+16-050
 08-44
+16-050
 08-44
+16-050
 09-109
 09-109
