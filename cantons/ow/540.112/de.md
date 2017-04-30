@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "540.112"
 title: "Ausführungsbestimmungen über den kantonalen Führungsstab"
 lang: "de"
-version: "2006-03-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/540.112/versions/717/show_as_json"
+version: "2017-05-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/540.112/versions/1896/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12782"
 format: "lexwork"
 ---
@@ -13,11 +13,13 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über den kantonalen Führungsstab
 
-vom 07.12.2004 (Stand 01.03.2006)
+(AB KFS)
+
+vom 07.12.2004 (Stand 01.05.2017)
 
 Der Regierungsrat des Kantons Obwalden,
 
-gestützt auf Artikel 3 Absatz 1 Buchstabe a des Bevölkerungsschutzgesetzes (BSG) vom 22. Oktober 2004[^1],
+gestützt auf Artikel 3 Absatz 1 Buchstabe a des Bevölkerungsschutzgesetzes (kBSG) vom 22. Oktober 2004[^1],
 
 beschliesst:
 
@@ -25,7 +27,7 @@ beschliesst:
 
 ###### Art. 1 Zuweisung
 
-<sup>1</sup> Der kantonale Führungsstab als Stabsorgan des Regierungsrates zur Bewältigung von grossen Schadenereignissen, Katastrophen und Notlagen ist dem Sicherheits- und Justizdepartement[^2] zugewiesen.
+<sup>1</sup> Der kantonale Führungsstab als Stabsorgan des Regierungsrates zur Bewältigung von grossen Schadenereignissen, Katastrophen und Notlagen ist dem Sicherheits- und Sozialdepartement[^2] zugewiesen.
 
 <sup>2</sup> Der Regierungsrat kann die Zuweisung im Einsatzfall ändern.
 
@@ -49,9 +51,9 @@ beschliesst:
 
 ###### Art. 5 Aufgebot und Alarmierung
 
-<sup>1</sup> Der Regierungsrat oder das Sicherheits- und Justizdepartement verfügen den Einsatz des Führungsstabes.
+<sup>1</sup> Der Regierungsrat oder das Sicherheits- und Sozialdepartement verfügen den Einsatz des Führungsstabes.
 
-<sup>2</sup> Bei Dringlichkeit können der Stabschef oder die Stabschefin, ein Mitglied des Kernstabes oder das Polizeikommando den Führungsstab oder Teile davon, unter sofortiger Benachrichtigung des Sicherheits- und Justizdepartementes, aufbieten.
+<sup>2</sup> Bei Dringlichkeit können der Stabschef oder die Stabschefin, ein Mitglied des Kernstabes oder das Polizeikommando den Führungsstab oder Teile davon, unter sofortiger Benachrichtigung des Sicherheits- und Sozialdepartementes, aufbieten.
 
 <sup>3</sup> Das Polizeikommando stellt die Alarmierung des Führungsstabes sicher.
 
@@ -61,17 +63,17 @@ beschliesst:
 
 # 2. Aufgaben
 
-###### Art. 7 Sicherheits- und Justizdepartement
+###### Art. 7 Sicherheits- und Sozialdepartement
 
-<sup>1</sup> Das Sicherheits- und Justizdepartement bezeichnet die Angehörigen des Führungsstabes, überwacht dessen Vorbereitungen und sorgt für die Einsatzbereitschaft.
+<sup>1</sup> Das Sicherheits- und Sozialdepartement bezeichnet die Angehörigen des Führungsstabes, überwacht dessen Vorbereitungen und sorgt für die Einsatzbereitschaft.
 
 <sup>2</sup> Im Einsatzfall ist der Departementsvorsteher oder die Departementsvorsteherin zuständig, alle dringlichen Massnahmen im Namen des Regierungsrates anzuordnen, namentlich:
 
 - a. die Einsatzleitung sicherzustellen;
 - b. die gemeindliche und nachbarliche Hilfeleistung der Einsatzkräfte und -mittel anzuordnen;
 - c. die interkantonale und Bundeshilfe vorsorglich anzufordern;
-- d. zusätzliche Kräfte zur Hilfeleistung zu verpflichten (Art. 7 BSG);
-- e. das Requisitionsrecht auszuüben (Art. 8 BSG).
+- d. zusätzliche Kräfte zur Hilfeleistung zu verpflichten (Art. 7 kBSG);
+- e. das Requisitionsrecht auszuüben (Art. 8 kBSG).
 
 ###### Art. 8 Stab
 
@@ -87,14 +89,14 @@ beschliesst:
 - a. die entscheidungsrelevanten Informationen zu beschaffen und weiterzuleiten;
 - b. Lösungsvorschläge mit Anträgen zu erarbeiten;
 - c. in übertragenen Bereichen selbstständig zu entscheiden und Massnahmen anzuordnen;
-- d. die Entscheide des Regierungsrates bzw. des Sicherheits- und Justizdepartementes in Planungen, Anordnungen und Weisungen umzusetzen;
+- d. die Entscheide des Regierungsrates bzw. des Sicherheits- und Sozialdepartementes in Planungen, Anordnungen und Weisungen umzusetzen;
 - e. die Ausführung der Anordnungen zu kontrollieren.
 
 <sup>3</sup> Der Regierungsrat kann den Stab oder Teile davon unmittelbar als kantonale Einsatzleitung zur Koordination und Unterstützung der Massnahmen der Gemeinden einsetzen.
 
 ###### Art. 9 Dienstordnung (Stabsbehelf)
 
-<sup>1</sup> Der Stabschef oder die Stabschefin erlässt für die Stabsarbeit eine Dienstordnung (Stabsbehelf). Sie bedarf der Genehmigung des Sicherheits- und Justizdepartementes.
+<sup>1</sup> Der Stabschef oder die Stabschefin erlässt für die Stabsarbeit eine Dienstordnung (Stabsbehelf). Sie bedarf der Genehmigung des Sicherheits- und Sozialdepartementes.
 
 ###### Art. 10 Ernstfalldokumentation
 
@@ -102,11 +104,11 @@ beschliesst:
 
 ###### Art. 11 Logistik
 
-<sup>1</sup> Das Polizeikommando richtet für den kantonalen Führungsstab unter Einbezug der Einsatzzentrale der Kantonspolizei einen Kommandoposten mit den notwendigen Führungseinrichtungen ein und stellt dessen Einsatzbereitschaft sicher.
+<sup>1</sup> Die Kantonspolizei richtet für den kantonalen Führungsstab unter Einbezug der Einsatzzentrale einen Kommandoposten mit den notwendigen Führungseinrichtungen ein und stellt dessen Einsatzbereitschaft sicher. Sie unterstützt mit eigenen personellen Mitteln und/oder Mitteln der kantonalen Zivilschutzorganisation die Einsatzbereitschaft des kantonalen Führungsstabes und stellt die Funktionalität des Schutzbaus für die kantonalen Führungsorgane sicher. \*
 
-<sup>2</sup> Die Abteilung Militär und Bevölkerungsschutz unterstützt mit eigenen personellen Mitteln und/oder mit Mitteln der kantonalen Zivilschutzorganisation die Einsatzbereitschaft des kantonalen Führungsstabes und stellt die Funktionalität des Schutzbaus für die kantonalen Führungsorgane sicher.
+<sup>2</sup> … \*
 
-<sup>3</sup> Zusätzliche logistische Mittel sind vom Stabschef oder von der Stabschefin dem Sicherheits- und Justizdepartement zu beantragen.
+<sup>3</sup> Zusätzliche logistische Mittel sind vom Stabschef oder von der Stabschefin dem Sicherheits- und Sozialdepartement zu beantragen.
 
 ###### Art. 12 Entschädigung
 
@@ -132,7 +134,8 @@ Ursprüngliche Fundstelle: OGS 2004, 86
 
 geändert durch
 
-- Nachtrag vom 7. März 2006, in Kraft rückwirkend seit 1. März 2006 (OGS 2006, 16)
+- Nachtrag vom 7. März 2006, in Kraft rückwirkend seit 1. März 2006 (OGS 2006, 16),
+- Nachtrag zu den Ausführungsbestimmungen über den Bevölkerungsschutz vom 8. November 2016, in Kraft seit 1. Mai 2017 (OGS 2016, 63)
 
 OGS 2004, 86
 
@@ -143,6 +146,8 @@ OGS 2004, 86
 | 07.12.2004 | 01.01.2005 | Erlass | Erstfassung | OGS 2004, 86 |
 | 07.03.2006 | 01.03.2006 | Art. 2 Abs. 3 | eingefügt | OGS 2006, 16 |
 | 07.03.2006 | 01.03.2006 | Art. 4 Abs. 1 | geändert | OGS 2006, 16 |
+| 08.11.2016 | 01.05.2017 | Art. 11 Abs. 1 | geändert | OGS 2016, 63 |
+| 08.11.2016 | 01.05.2017 | Art. 11 Abs. 2 | aufgehoben | OGS 2016, 63 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -151,8 +156,10 @@ OGS 2004, 86
 | Erlass | 07.12.2004 | 01.01.2005 | Erstfassung | OGS 2004, 86 |
 | Art. 2 Abs. 3 | 07.03.2006 | 01.03.2006 | eingefügt | OGS 2006, 16 |
 | Art. 4 Abs. 1 | 07.03.2006 | 01.03.2006 | geändert | OGS 2006, 16 |
+| Art. 11 Abs. 1 | 08.11.2016 | 01.05.2017 | geändert | OGS 2016, 63 |
+| Art. 11 Abs. 2 | 08.11.2016 | 01.05.2017 | aufgehoben | OGS 2016, 63 |
 
 [^1]: GDB 540.1
-[^2]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen
+[^2]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf den 1. Juli 2008 (OGS 2008, 49) und auf den 1. Juli 2022 (OGS 2022, 20) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen.
 [^3]: GDB 130.4
 [^4]: 7
