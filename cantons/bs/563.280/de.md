@@ -1,137 +1,86 @@
 ---
 jurisdiction: "BS"
 number: "563.280"
-title: "Taxitarifordnung"
+title: "Tarifverordnung zum Taxigesetz"
 lang: "de"
-version: "2009-03-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/563.280/versions/3734/show_as_json"
+version: "2017-05-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/563.280/versions/4135/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3185"
 format: "lexwork"
 ---
 
 563.280
 
-Taxitarifordnung
+Tarifverordnung zum Taxigesetz
 
-Vom 17. Dezember 1975 (Stand 1. März 2009)
+(Taxitarifverordnung)
 
-Das Polizei- und Militärdepartement[^1],
+Vom 25. April 2017 (Stand 1. Mai 2017)
 
-gestützt auf § 9 des Gesetzes betreffend den Betrieb von Taxis und Gesellschaftswagen im Kanton Basel-Stadt vom 30. Juni 1972[^2] sowie der §§ 7 und 14 der zugehörigen Verordnung vom 9. April 1973[^3],
+Der Regierungsrat des Kantons Basel-Stadt,
 
-erlässt folgende Tarifordnung:
+gestützt auf § 12 des Gesetzes betreffend das Erbringen von Taxidienstleistungen (Taxigesetz) vom 3. Juni 2015[^1], unter Verweis auf seine Erläuterungen Nr. P170689,
 
-# I. Allgemeine Bestimmungen
+beschliesst:
 
-###### § 1
+###### § 1 Zweck und Geltungsbereich
 
-<sup>1</sup> Es gelten folgende Höchsttaxen: \*
+<sup>1</sup> Diese Tarifverordnung regelt die Preisgestaltung für Taxifahrten sowie die damit verbundene Bedienung des Taxameters.
 
-- A. Innerhalb der Stadtgrenze (Zone A):
-- A.1. Fahrten an Werktagen (06.00–20.00 Uhr)[^4]
-- A.1.1. Taxe 1
-  -  Grundtaxe
-  -  Zuschlag bei Bestellfahrten
-  -  Bestellzuschlag für Taxis mit mehr als vier Fahrgastplätzen und/oder einem Kofferraumvolumen von mehr als 1'500 dm³
-  -  Pro km
-  -  (Pro 62.50 m)
-  -  Wartezeit pro Stunde
-- A.2. Fahrten bei Nacht (20.00–06.00 Uhr), an Sonn- und Feiertagen sowie jeweils ab 12.00 Uhr am Gründonnerstag, am Mittwoch vor Auffahrt, am 24. und am 31. Dezember
-- A.2.1. Taxe 2
-  -  Grundtaxe
-  -  Zuschlag bei Bestellfahrten
-  -  Bestellzuschlag für Taxis mit mehr als vier Fahrgastplätzen und/oder einem Kofferraumvolumen von mehr als 1'500 dm³
-  -  Pro km
-  -  (Pro 50 m)
-  -  Wartezeit pro Stunde
-- B. Ausserhalb der Stadtgrenze (Zone B):
-- B.1. Taxe 2
-  -  Grundtaxe
-  -  Zuschlag bei Bestellfahrten
-  -  Bestellzuschlag für Taxis mit mehr als vier Fahrgastplätzen und/oder einem Kofferraumvolumen von mehr als 1'500 dm³
-  -  Pro km
-  -  (Pro 50 m)
-  -  Wartezeit pro Stunde
+<sup>2</sup> In sämtlichen Preisen sind die gesetzliche Mehrwertsteuer und das Trinkgeld inbegriffen.
 
-<sup>2</sup> Bei den vorliegenden Höchsttaxen handelt es sich um Ansätze, die in keinem Fall überschritten, jedoch beliebig unterschritten werden dürfen. In den zur Anwendung gelangenden Ansätzen (auch Spezialfahrten) ist in jedem Falle das Service und die Mehrwertsteuer inbegriffen. \*
+###### § 2 Höchstpreis
 
-# II. Besondere Tarifbestimmungen
+<sup>1</sup> Es gelten folgende Höchstpreise:
 
-###### § 2 Zonenrandschaltung
+- a) Grundtaxe
+- b) Tarif 1 (pro km): Für Fahrten an Werktagen (06.00 - 20.00 Uhr) innerhalb der Kantonsgrenze
+- c) Tarif 2 (pro km): Für Fahrten in der Nacht (20.00 - 06.00 Uhr), an kantonalen und eidgenössischen Sonn- und Feiertagen sowie für Fahrten ausserhalb der Kantonsgrenze
+- d) Wartezeittaxe pro Stunde
+- e) Zuschlag für Bestellfahrten
+- f) Zuschlag für Bestellfahrten mit Grossraumtaxi
+- g) Kinderrückhaltevorrichtungen:
+  -  Zuschlag für einen oder mehrere Kindersitze bzw. eine oder mehrere Babyschalen pro Bestellfahrt
+  -  Kindersitzerhöhungen
 
-<sup>1</sup> Führt die Fahrt an Werktagen (06.00–20.00 Uhr) über Zone A hinaus, darf die Taxe 2 erst nach Überqueren der Stadtgrenze eingeschaltet werden.
+<sup>2</sup> Die Vereinbarung von Pauschalpreisen ist ohne Einhaltung der Höchstpreise zulässig.
 
-<sup>2</sup> Bei Einfahrt in Zone A ist an Werktagen (von 06.00–20.00 Uhr) auf Taxe 1 zurückzuschalten.
+###### § 3 Bedienung des Taxameters
 
-###### § 3 Leerfahrten
+<sup>1</sup> Der Taxameter darf erst in Gang gesetzt werden, wenn die Kundschaft eingestiegen ist.
 
-<sup>1</sup> Liegt die Strecke der besetzten Fahrt ausserhalb der Stadtgrenze, so ist die leere Rückfahrt bis zur Stadtgrenze nach Taxe 2 zu berechnen.
+<sup>2</sup> Wenn der Zweck des Gütertransportes gegenüber demjenigen des Personentransports überwiegt, darf der Taxameter – abweichend von Abs. 1 – während des Be- und Entladens von Gütern eingeschaltet werden. Gleiches gilt, wenn beim Personentransport eine zusätzliche Dienstleistung erbracht wird, wie namentlich die Begleitung von Tür zu Tür.
 
-<sup>2</sup> Für bestellte und nicht benützte Taxis ist innerhalb der Zone A die Grundtaxe sowie der Bestellzuschlag zu berechnen; in der Zone B darf zudem nicht mehr als das Entgelt für die leere Rückfahrt bis zur Stadtgrenze mit Taxe 2 verlangt werden. \*
+<sup>3</sup> Wurde das Taxi auf eine bestimmte Zeit bestellt, so ist der Taxameter frühestens auf den vereinbarten Zeitpunkt einzustellen; trifft das Taxi nach dem vereinbarten Zeitpunkt ein, gilt die tatsächliche Ankunftszeit.
 
-###### § 4 Spezialfahrten
+<sup>4</sup> Der angezeigte Preis (Fahrpreis und allfällige Zuschläge) auf dem Taxameter ist der Kundschaft nach Beendigung der Fahrt bekannt zu geben; der Preis auf dem Taxameter darf erst nach Bezahlung gelöscht werden. Auf Verlangen ist der Kundschaft eine Quittung auszuhändigen.
 
-<sup>1</sup> Fernfahrten im Inland oder nach dem Ausland, die über 30 km ab Stadtmitte hinausführen, dürfen nach Vereinbarung berechnet werden.
+<sup>5</sup> Tritt während der Fahrt am Taxameter eine Störung auf, so muss die Kundschaft unverzüglich darauf aufmerksam gemacht werden. Wird die Fahrt fortgesetzt, ist der Preis unter Einhaltung der im Taxi angeschriebenen Tarife und Zuschläge zu berechnen oder mit der Kundschaft ein Pauschalpreis zu vereinbaren. Verzichtet die Kundschaft auf die Weiterfahrt, so hat sie nur den Preis für die gefahrene Strecke und allfällige Zuschläge zu entrichten.
 
-<sup>2</sup> Fahrten für besondere Anlässe wie Hochzeiten, Stadtrundfahrten oder dergleichen sowie Fahrten, bei denen der Zweck des Warentransports gegenüber demjenigen des Personentransports überwiegt, dürfen nach Vereinbarung berechnet werden. \*
+<sup>6</sup> Bei Pauschalpreisvereinbarungen muss der Taxameter nicht eingestellt werden.
 
-###### § 5 Warenverlad
+###### § 4 Leerfahrten
 
-<sup>1</sup> Der Taxichauffeur ist berechtigt, während des Be- und Entladens von Waren die Taxiuhr laufen zu lassen.
+<sup>1</sup> Beginnt und endet die Taxifahrt ausserhalb der Kantonsgrenze, darf der Kundschaft die leere Rückfahrt bis zur Kantonsgrenze in Rechnung gestellt werden, sofern die Fahrt nicht über das Kantonsgebiet führt. Die Kundschaft ist über diese Preisgestaltung im Voraus zu informieren.
 
-# III. Bestimmungen betreffend Ausrüstung und Kontrolle
+<sup>2</sup> Für ein bestelltes, aber nicht in Anspruch genommenes Taxi dürfen die Grundtaxe, allfällige Zuschläge sowie eine leere Rückfahrt von ausserhalb bis zur Kantonsgrenze in Rechnung gestellt werden.
 
-###### § 6
+Schlussbestimmung
 
-<sup>1</sup> Die Taxiuhr hat die Grundtaxe, den Fahrpreis sowie die Taxe für Wartezeit anzuzeigen.
+Diese Verordnung ist zu publizieren; sie tritt am 1. Mai 2017 in Kraft. Auf den gleichen Zeitpunkt wird die Taxitarifordnung vom 17. Dezember 1975 aufgehoben.
 
-<sup>2</sup> Die Taxiuhr ist gut sichtbar anzubringen und zu beleuchten.
-
-<sup>3</sup> Taxis mit defekter Taxiuhr dürfen nicht im Taxidienst verwendet werden.
-
-<sup>4</sup> Tritt während der Fahrt mit besetztem Taxi an der Taxiuhr eine Störung ein, so hat der Taxichauffeur die Fahrgäste unverzüglich darauf aufmerksam zu machen. Verzichten sie auf die Weiterfahrt, so haben sie nur den Fahrpreis für die gefahrene Strecke zu entrichten. Wird die Fahrt fortgesetzt, so ist die Taxe in Anlehnung an den Tarif zu vereinbaren.
-
-<sup>5</sup> Spezialfahrten, bei denen die Taxiuhr nicht eingeschaltet werden muss, bleiben vorbehalten.
-
-###### § 7
-
-<sup>1</sup> Die gemäss § 11 der TVO[^5] im Interesse der Kundschaft vorgeschriebene Bekanntgabe der Fahrpreisgestaltung erfolgt mittels eines amtlichen Schildes, das vom Sicherheitsdepartement[^6] gegen Gebühr abgegeben wird.
-
-###### § 8
-
-<sup>1</sup> Der Taxichauffeur ist verpflichtet, diese Tarifordnung und einen Stadtplan mit eingezeichneter Stadtgrenze mitzuführen und auf Verlangen dem Fahrgast vorzulegen.
-
-# IV. Schlussbestimmung
-
-###### § 9
-
-<sup>1</sup> Diese Taxitarifordnung ist zu publizieren; sie ersetzt die Tarifordnung vom 12. Februar 1974 und tritt auf den 1. Januar 1976 in Kraft und Wirksamkeit.
-
-KB 20.12.1975
+KB 29.04.2017
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 17.12.1975 | 01.01.1976 | Erlass | Erstfassung | KB 20.12.1975 |
-| 03.10.1981 | 01.11.1981 | § 4 Abs. 2 | geändert | - |
-| 31.01.1995 | 01.02.1995 | § 1 Abs. 2 | geändert | - |
-| 31.01.1995 | 01.02.1995 | § 3 Abs. 2 | geändert | - |
-| 01.02.2009 | 01.03.2009 | § 1 Abs. 1 | geändert | - |
+| 25.04.2017 | 01.05.2017 | Erlass | Erstfassung | KB 29.04.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 17.12.1975 | 01.01.1976 | Erstfassung | KB 20.12.1975 |
-| § 1 Abs. 1 | 01.02.2009 | 01.03.2009 | geändert | - |
-| § 1 Abs. 2 | 31.01.1995 | 01.02.1995 | geändert | - |
-| § 3 Abs. 2 | 31.01.1995 | 01.02.1995 | geändert | - |
-| § 4 Abs. 2 | 03.10.1981 | 01.11.1981 | geändert | - |
+| Erlass | 25.04.2017 | 01.05.2017 | Erstfassung | KB 29.04.2017 |
 
-[^1]: Departementsbezeichnung seit 1. 1. 2009 im Zuge der Regierungs- und Verwaltungsreform RV09: Justiz- und Sicherheitsdepartement.
-[^2]: Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Taxigesetz vom 17. 1. 1996, insbesondere § 16 (SG 563.200).
-[^3]: Diese Verordnung ist aufgehoben. Massgebend ist jetzt die Taxiverordnung vom 3. 12.1996, insbesondere § 23 (SG 563.210).
-[^4]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
-[^5]: § 7: Jetzt Taxiverordnung vom 3. 12. 1996 (SG 563.210).
-[^6]: § 7: Departementsbezeichnung seit 1. 1. 2009 im Zuge der Regierungs- und Verwaltungsreform RV09: Justiz- und Sicherheitsdepartement.
+[^1]: SG 563.200
