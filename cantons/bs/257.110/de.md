@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.110"
 title: "Verordnung über die Durchführung des polizeilichen Ermittlungsverfahrens bei Vergehen und Übertretungen"
 lang: "de"
-version: "2017-03-19"
-source: "https://www.lexfind.ch/tolv/12132/de"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/12138/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3060"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ermittlungsverfahren: Verordnung
 
 Verordnung über die Durchführung des polizeilichen
 Ermittlungsverfahrens bei Vergehen und Übertretungen
-Vom 21. Dezember 2010 (Stand 19. März 2017)
+Vom 21. Dezember 2010 (Stand 1. Mai 2017)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 14 Abs. 4 und Art. 17 Abs. 1 der Schweizerischen
 Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober
@@ -24,7 +24,7 @@ Schweizerischen Strafprozessordnung (EG StPO) vom 13. Oktober
 2010 2),
 beschliesst:
 
-§ 1.
+§ 1
 
 Zuständigkeit zur Durchführung des polizeilichen Ermittlungsverfahrens bei Vergehen
 
@@ -38,7 +38,7 @@ begangen werden. Aufsicht und Weisungsbefugnis verbleiben bei der
 Staatsanwaltschaft.
 1
 
-§ 2.
+§ 2
 
 Zuständigkeit zur Durchführung des polizeilichen Ermittlungsverfahrens bei Übertretungen
 
@@ -61,7 +61,7 @@ SG 257.100.
 1
 
 257.110
-§ 2a. 4)
+§ 2a 4)
 
 Strafprozess / Rechtshilfe / Opferhilfe
 
@@ -76,7 +76,7 @@ sind nur in den in Anhang 3 zugewiesenen oder auf Einzelverfügungen der Jugenda
 und 2 zur Durchführung des polizeilichen Ermittlungsverfahrens zuständig.
 1
 
-§ 3.
+§ 3
 
 Kompetenzen der Kantonspolizei und der Verwaltungsbehörden mit Ermittlungsbefugnis
 
@@ -87,7 +87,7 @@ Die Mitarbeitenden der Kantonspolizei und der Verwaltungsbehörden mit Ermittlun
 befugt, Zeuginnen und Zeugen einzuvernehmen, sofern sie im Einzelfall über eine Ermächtigung einer Staatsanwältin oder eines Staatsanwaltes beziehungsweise einer Jugendanwältin oder eines Jugendanwaltes verfügen.
 1
 
-§ 4.
+§ 4
 
 Zweck des polizeilichen Ermittlungsverfahrens
 
@@ -98,7 +98,7 @@ Ist eine Anklage oder der Erlass eines Strafbefehls zu erwarten, klären sie die
 notwendig ab.
 1
 
-§ 5.
+§ 5
 
 Überweisung mit Antrag
 
@@ -121,7 +121,7 @@ die Auflistung der sichergestellten und beschlagnahmten Gegenstände und Vermög
 
 2
 
-Eingefügt am 28. Juni 2016, in Kraft seit 1. Juli 2016 (KB 02.07.2016)
+Eingefügt am 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
 
 Ermittlungsverfahren: Verordnung
 
@@ -223,51 +223,11 @@ Befugnisse der Staatsanwaltschaft vom 28. 6. 2016 (wirksam seit 1. 7. 2016).
 
 Ermittlungsverfahren: Verordnung
 
-Anhang 3
-
-257.110
-
-Anhang 3
-Zuständigkeit bei von Jugendlichen begangenen Vergehen und
-Übertretungen
-Erlass
-
-Artikel / §
-
-Zuständige Behörde
-
-AuG (SR 142.20)
-
-115 Abs. 1
-und 2
-
-JSD
-
-118 Abs. 1
-und 2
-
-JSD
-
-119 Abs. 1
-
-JSD
-
-SVG (SR 741.01)
-
-VerkehrsunJSD
-fälle
-Art. 93 Abs. 2
-
-1
-
-Ermittlungsverfahren: Verordnung
-
 Anhang 2
 
 257.110
 
 Anhang 2
-
 Zuständigkeit für die Durchführung des polizeilichen
 Ermittlungsverfahrens bei Übertretungen
 Erlass
@@ -378,7 +338,7 @@ TSchG (SR 455)
 
 Geändert durch die Verordnung über die Zusammensetzung, Organisation und
 Befugnisse der Staatsanwaltschaft vom 28. 6. 2016 (wirksam seit 1. 7. 2016) und
-geändert durch RRB vom 14. 3. 2017 (wirksam seit 19. 3. 2017).
+geändert durch RRB vom 14. 3. 2017 (wirksam seit 19. 3. 2017 und 1. 5. 2017).
 1
 
 257.110 Anhang 2
@@ -534,7 +494,7 @@ WSU
 Lebensmittelgesetz
 (SR 817.0)
 
-48
+64
 
 GD
 
@@ -707,7 +667,7 @@ Gesetz betreffend das
 Aufenthaltswesen
 (SG 122.200)
 
-28
+283)
 
 JSD
 
@@ -744,23 +704,26 @@ bezeichneten Übertre- auf privatem Grund
 tungen Bussen bis
 23 (*) Strassenverkehr
 CHF 300 direkt zu
-verhängen und einzu23a Anwerbung auf
-kassieren. Dasselbe gilt öffentlichem Raum
-für Mitarbeitende des
-Amts für Umwelt und 24 Unterhalt der ErEnergie, die durch ihre schliessungsanlagen
-Kleidung als solche
-25 (*,x) Kehrichtabfuhr
-gekennzeichnet sind,
-X
-für die mit ( ) bezeich- 26 (*) Verrichten
-neten Übertretungen.
-der Notdurft
-27 (*) Öffentliches
-Baden
-
-2)
 
 JSD
+
+verhängen und einzukassieren. Dasselbe gilt
+für Mitarbeitende des
+Amts für Umwelt und
+Energie, die durch ihre
+Kleidung als solche
+gekennzeichnet sind,
+für die mit (X) bezeichneten Übertretungen.
+
+23a Anwerbung auf
+öffentlichem Raum
+
+JSD
+
+24 Unterhalt der Erschliessungsanlagen
+
+BVD
+
 JSD
 JSD
 JSD
@@ -770,11 +733,18 @@ JSD, WSU
 GD
 
 JSD
+
+25 (*,x) Kehrichtabfuhr JSD, WSU
+26 (*) Verrichten
+der Notdurft
+
 JSD
-BVD
-JSD, WSU
+
+27 (*) Öffentliches
+
 JSD
-JSD
+
+2)
 
 Abschn. „Kantonale Erlasse“ geändert durch RRB vom 31. 1. 2012 (wirksam seit
 1. 7. 2012) und durch § 11 Ziff. 3 der Verordnung über den Abbruch und die
@@ -783,12 +753,31 @@ Zweckentfremdung von Wohnraum (VAZW) vom 17. 6. 2014 (wirksam seit 1. 7.
 (Wohnraumförderverordnung, WRFV) vom 17. 6. 2014 (wirksam seit 1. 7. 2014,
 SG 861.520) und geändert durch die Verordnung über die Zusammensetzung, Organisation und Befugnisse der Staatsanwaltschaft vom 28. 6. 2016 (wirksam seit 1.
 7. 2016).
+3)
+Das Gesetz betreffend das Aufenthaltswesen vom 16. 9. 1998 ist aufgehoben.
+Massgebend ist jetzt § 14 des Gesetzes über Niederlassung und Aufenthalt (NAG)
+vom 11. 1. 2017.
 5
 
 257.110 Anhang 2
 Erlass
 
 Strafprozess Rechtshilfe Opferhilfe
+
+Artikel / §
+Baden
+
+6
+
+Zuständige Behörde
+
+Ermittlungsverfahren: Verordnung
+
+Erlass
+
+Anhang 2
+
+257.110
 
 Artikel / §
 
@@ -850,9 +839,6 @@ ED
 JSD
 
 38 Strassenprostitution JSD
-
-6
-
 38a Salonprostitution
 
 JSD
@@ -863,13 +849,12 @@ und Demonstrationen
 
 JSD
 
-Ermittlungsverfahren: Verordnung
+7
 
+257.110 Anhang 2
 Erlass
 
-Anhang 2
-
-257.110
+Strafprozess Rechtshilfe Opferhilfe
 
 Artikel / §
 
@@ -899,6 +884,9 @@ WSU
 WSU
 Gas-, Wasser und
 Elektrizitätseinrichtungen
+
+8
+
 46 Bestattungs- und
 Friedhofwesen
 
@@ -944,14 +932,15 @@ Umweltschutz
 
 GD
 
-7
+Ermittlungsverfahren: Verordnung
 
-257.110 Anhang 2
 Erlass
 
-Strafprozess Rechtshilfe Opferhilfe
-
 Artikel / §
+
+Anhang 2
+
+257.110
 
 Zuständige Behörde
 
@@ -1001,18 +990,15 @@ und Diplome
 65 Advokatur
 und Notariat
 
-8
-
 JSD, Appellationsgericht (Verfolgung
 durch Aufsichtskommission)
 
-Ermittlungsverfahren: Verordnung
+9
 
+257.110 Anhang 2
 Erlass
 
-Anhang 2
-
-257.110
+Strafprozess Rechtshilfe Opferhilfe
 
 Artikel / §
 
@@ -1039,6 +1025,9 @@ BVD, JSD, WSU
 70 Öffentliche Ruheta- WSU
 ge, Ladenschlusszeiten
 der Verkaufslokale
+
+10
+
 71 Preisangaben
 
 WSU
@@ -1085,12 +1074,13 @@ JSD
 
 ED
 
-9
+Ermittlungsverfahren: Verordnung
 
-257.110 Anhang 2
 Erlass
 
-Strafprozess Rechtshilfe Opferhilfe
+Anhang 2
+
+257.110
 
 Artikel / §
 
@@ -1146,9 +1136,6 @@ BVD
 WSU
 Landschaftsschutz;
 Schädlingsbekämpfung
-
-10
-
 93 Schiessen und
 Feuerwerk
 
@@ -1160,11 +1147,11 @@ Feuerpolizei
 Gebäudeversicherung /
 Abteilung Feuerpolizei
 
-Ermittlungsverfahren: Verordnung
+11
 
-Anhang 2
+257.110 Anhang 2
 
-257.110
+Strafprozess Rechtshilfe Opferhilfe
 
 Erlass
 
@@ -1216,7 +1203,7 @@ Hundegesetz (SG 365.100)
 BVD, JSD, GD, Gemeinden Bettingen
 und Riehen
 
-Tierschutzverordnung3)
+Tierschutzverordnung4)
 (SG 365.500)
 
 Verweis auf
@@ -1270,29 +1257,32 @@ Taxigesetz (SG 563.200)
 
 JSD
 
-3)
-
-Diese Verordnung ist aufgehoben. Massgebend ist jetzt die Tierschutzverordnung
-vom 7. 2. 2012.
-11
-
-257.110 Anhang 2
-
-Strafprozess Rechtshilfe Opferhilfe
-
-Erlass
-
-Artikel / §
-
-Zuständige Behörde
-
 Spielcasinogesetz
-(SG 569.300)
 
 18
 
 JSD
 
+4)
+
+12
+
+Diese Verordnung ist aufgehoben. Massgebend ist jetzt die Tierschutzverordnung
+vom 7. 2. 2012.
+
+Ermittlungsverfahren: Verordnung
+
+Erlass
+
+Anhang 2
+
+Artikel / §
+
+257.110
+
+Zuständige Behörde
+
+(SG 569.300)
 Gesetz betreffend den
 18
 Vollzug des Bundesgesetzes
@@ -1379,19 +1369,16 @@ Bettingen und Riehen
 Kleinschifffahrtsverordnung (SG 7
 955.100)
 
-12
-
 JSD, WSU
 
-Ermittlungsverfahren: Verordnung
+13
 
+257.110 Anhang 2
 Erlass
 
-Anhang 2
+Strafprozess Rechtshilfe Opferhilfe
 
 Artikel / §
-
-257.110
 
 Zuständige Behörde
 
@@ -1415,16 +1402,20 @@ Hafenordnung für die
 Rheinhäfen beider Basel
 (SG 955.460)
 
-5 Abs. 1 Über- WSU
-tretungen von
+5 Abs. 1 Übertretungen von
 schifffahrtsund hafenpolizeilichen Vorschriften
 
+WSU
+
 Interkantonalen Vereinbarung
-10 Abs. 2 lit. d WSU
+10 Abs. 2 lit. d
 zwischen den Kantonen BaselStadt, Basel-Landschaft und
 Aargau in Rheinschifffahrts- und
 Hafenangelegenheiten (SG
 955.700)
+
+WSU
+
 Kommunale Erlasse
 Ordnung betreffend Gartenarbei- Übertretungen
 ten mit motorisch
@@ -1461,14 +1452,17 @@ Reglement über die Strassenreinigung in der Gemeinde Riehen
 
 Gemeinde Riehen
 
-13
+14
 
-257.110 Anhang 2
+Ermittlungsverfahren: Verordnung
+
 Erlass
 
-Strafprozess Rechtshilfe Opferhilfe
+Anhang 2
 
 Artikel / §
+
+257.110
 
 Zuständige Behörde
 
@@ -1525,4 +1519,43 @@ Staatsanwaltschaft des Kantons Basel-Stadt
 WSU
 Departement für Wirtschaft, Soziales und Umwelt
 
-14
+15
+
+Ermittlungsverfahren: Verordnung
+
+Anhang 3
+
+257.110
+
+Anhang 3
+Zuständigkeit bei von Jugendlichen begangenen Vergehen und
+Übertretungen
+Erlass
+
+Artikel / §
+
+Zuständige Behörde
+
+AuG (SR 142.20)
+
+115 Abs. 1
+und 2
+
+JSD
+
+118 Abs. 1
+und 2
+
+JSD
+
+119 Abs. 1
+
+JSD
+
+SVG (SR 741.01)
+
+VerkehrsunJSD
+fälle
+Art. 93 Abs. 2
+
+1
