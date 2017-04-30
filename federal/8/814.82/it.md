@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordinanza del 10 novembre 2004 relativa alla Convenzione di Rotterdam sulla procedura di assenso preliminare in conoscenza di causa per taluni prodotti chimici nel commercio internazionale (Ordinanza PIC, OPICChim)"
 short: "OPICChim"
 lang: "it"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20160701-it-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20170501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa alla Convenzione di Rotterdam sulla procedura
 di assenso preliminare in conoscenza di causa per taluni
 prodotti chimici nel commercio internazionale
 (Ordinanza PIC, OPICChim)
-del 10 novembre 2004 (Stato 1° luglio 2016)
+del 10 novembre 2004 (Stato 1° maggio 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 19 capoverso 2 lettere a e d nonché 38 della legge del
@@ -49,13 +49,17 @@ Art. 2
 
 Campo d’applicazione
 
-1 La presente ordinanza si applica a sostanze e preparati che rientrano in una delle
+1 La presente ordinanza si applica a:
 
-categorie di cui all’allegato III della Convenzione PIC (pesticidi, formulati pesticidi
-altamente pericolosi o prodotti chimici industriali) e che:
 a.
 
-in Svizzera sono proibiti o soggetti a rigorose restrizioni per motivi di protezione della salute o dell’ambiente (appendice 1); oppure
+sostanze che in Svizzera sono vietate o soggette a rigorose restrizioni per
+motivi di protezione della salute o dell’ambiente (appendice 1);
+
+b.
+
+sostanze e formulati pesticidi altamente pericolosi soggetti alla procedura
+PIC (appendice 2);
 
 RU 2004 4787
 1
@@ -68,11 +72,12 @@ RS 0.916.21
 1
 
 814.82
-b.
+c.
 
 Protezione dell’equilibrio ecologico
 
-sottostanno alla procedura PIC (appendice 2).
+altre sostanze e preparati pericolosi ai sensi dell’articolo 3 dell’ordinanza del
+5 giugno 20154 sui prodotti chimici (OPChim).5
 
 2 La presente ordinanza non si applica:
 
@@ -104,28 +109,62 @@ g.
 
 alle sostanze e ai preparati utilizzati come additivi alimentari;
 
-h.
+h.6 alle sostanze e ai preparati esportati a scopi di ricerca o di analisi oppure per
+l’uso personale di un singolo individuo, le cui quantità non superano 10 kg
+per spedizione.
+Art. 2a7
 
-alle sostanze e ai preparati importati in quantità adeguate all’uso previsto e
-talmente esigue da escludere il rischio di nuocere alla salute dell’essere
-umano o all’ambiente e importati:
-1. a scopi di ricerca o di analisi, oppure
-2. da un singolo individuo per uso personale.
+Definizioni
+
+Ai sensi della presente ordinanza s’intende per:
+
+4
+5
+6
+7
+8
+
+2
+
+a.
+
+prodotto chimico di cui all’appendice 1:
+1. una sostanza figurante nell’appendice 1,
+2. un preparato contenente una o più sostanze di cui all’appendice 1 in una
+concentrazione che fa sì che il preparato risulti pericoloso ai sensi
+dell’articolo 3 OPChim8;
+
+b.
+
+prodotto chimico di cui all’appendice 2:
+1. una sostanza figurante nell’appendice 2,
+2. un formulato pesticida altamente pericoloso figurante nell’appendice 2,
+3. un preparato contenente una o più sostanze di cui all’appendice 2 in una
+concentrazione che fa sì che il preparato risulti pericoloso ai sensi
+dell’articolo 3 OPChim.
+
+RS 813.11
+Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017
+(RU 2017 2593).
+Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017
+(RU 2017 2593).
+Introdotto dal n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+RS 813.11
+
+814.82
+
+O PIC
 
 Sezione 2: Obblighi degli esportatori e degli importatori
 Art. 3
 
 Annuncio di esportazione
 
-1 Chi intende esportare una sostanza o un preparato figurante nell’appendice 1 verso
+1 Chi intende esportare un prodotto chimico di cui all’appendice 1 o 2 verso una
 
-una Parte PIC importatrice deve comunicare all’Ufficio federale dell’ambiente (UFAM)4, al più tardi 30 giorni prima della sua prima esportazione di ogni anno
-civile e verso ogni Paese destinatario, i dati seguenti:
-
-4
-
-2
-
+Parte PIC importatrice deve comunicare all’Ufficio federale dell’ambiente (UFAM),
+al più tardi 30 giorni prima della prima esportazione di ogni anno civile e verso ogni
+Paese destinatario, i dati seguenti:9
 a.
 
 il suo nome e indirizzo;
@@ -134,13 +173,9 @@ b.
 
 il nome e l’indirizzo dell’importatore;
 
-c.
-
-il nome e l’identità della sostanza o il nome, l’identità e il tenore (in termini
-percentuali) di tutte le sostanze contenute nel preparato (nome chimico e
-numero CAS) alle quali si applica la presente ordinanza e i corrispondenti
-nomi commerciali;
-
+c.10 il nome e l’identità della sostanza o i nomi, l’identità e i tenori (in termini
+percentuali) di tutte le sostanze di cui all’appendice 1 o 2 (nome chimico e
+numero CAS) contenute nel preparato, nonché i corrispondenti nomi commerciali;
 d.
 
 le quantità che prevede di esportare nell’anno in corso;
@@ -152,14 +187,6 @@ il Paese importatore;
 f.
 
 le proprietà pericolose e le previste caratterizzazioni di pericolo sull’etichetta;
-
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è tenuto
-conto in tutto il presente testo.
-
-O PIC
-
-814.82
 
 g.
 
@@ -175,26 +202,11 @@ i.
 
 la data prevista dell’esportazione;
 
-j.5
+j.11
 
-la scheda di dati di sicurezza secondo l’articolo 20 dell’ordinanza del 5 giugno 20156 sui prodotti chimici.
+la scheda di dati di sicurezza di cui all’articolo 20 OPChim12.
 
-2 Non è necessario un annuncio di esportazione se:
-
-a.
-
-la sostanza o il preparato figura nell’appendice 2;
-
-b.
-
-per la sostanza o il preparato, la Parte PIC importatrice ha comunicato al
-Segretariato PIC una risposta secondo l’articolo 10 paragrafo 2 della
-Convenzione PIC; e
-
-c.
-
-il Segretariato PIC ha informato le Parti alla Convenzione PIC in merito alla
-risposta ai sensi dell’articolo 10 paragrafo 10 della Convenzione PIC.
+2 ...13
 
 Art. 4
 
@@ -205,43 +217,28 @@ Restrizioni di esportazione
 esportatori devono attenersi alle decisioni di importazione delle Parti alla
 Convenzione.
 
-2 Gli esportatori non possono esportare sostanze e preparati secondo l’appendice 2
+2 Gli esportatori non possono esportare prodotti chimici di cui all’appendice 2 verso
 
-verso una Parte che, in circostanze eccezionali, non ha trasmesso la decisione di
+una Parte PIC che, in circostanze eccezionali, non ha trasmesso alcuna decisione di
 importazione o ha trasmesso una risposta provvisoria in cui non figura una decisione
-provvisoria.
-3 Il divieto di cui al capoverso 2 non si applica se:
+provvisoria.14
+9
+10
+11
+12
+13
+14
 
-a.
-
-si tratta di sostanze o preparati che al momento dell’importazione sono registrati come tali presso la Parte PIC importatrice;
-
-b.
-
-si tratta di sostanze o preparati di cui si possa comprovare che sono già stati
-utilizzati o importati dalla Parte PIC importatrice e per i quali la Parte alla
-Convenzione non ha emanato un divieto di utilizzazione; oppure
-
-c.
-
-l’esportatore ha ottenuto dalla Parte PIC importatrice l’esplicito consenso
-per l’importazione.
-
-Art. 5
-
-Informazioni di accompagnamento
-
-1 Chi esporta una sostanza o un preparato figurante nell’appendice 1 o 2 deve eti-
-
-chettarla tenendo conto delle norme internazionali in materia e indicare almeno i dati
-seguenti:
-
-5
-6
-
-Nuovo testo giusta il n. n. 5 dell’all. 6 all’O del 5 giu. 2015 sui prodotti chimici, in vigore
-dal 1° lug. 2015 (RU 2015 1903).
+Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017
+(RU 2017 2593).
+Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017
+(RU 2017 2593).
+Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017
+(RU 2017 2593).
 RS 813.11
+Abrogato dal n. I dell’O del 22 mar. 2017, con effetto dal 1° mag. 2017 (RU 2017 2593).
+Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017
+(RU 2017 2593).
 
 3
 
@@ -249,59 +246,89 @@ RS 813.11
 
 Protezione dell’equilibrio ecologico
 
+3 Il divieto di cui al capoverso 2 non si applica se:
+
 a.
 
-il nome del fabbricante;
+al momento dell’importazione il prodotto chimico è registrato od omologato
+dalla Parte PIC importatrice;
 
 b.
 
-il nome chimico o commerciale;
+può essere comprovato che il prodotto chimico è già stato utilizzato o importato dalla Parte PIC importatrice e che non è stato sottoposto da quest’ultima
+ad alcun divieto di utilizzazione; oppure
 
 c.
 
-le iscrizioni relative ai pericoli per l’essere umano e l’ambiente e le corrispondenti misure di protezione.
+l’esportatore ha ottenuto dalla Parte PIC importatrice l’esplicito consenso
+per l’importazione del prodotto chimico.15
 
-2 Chi esporta una sostanza o un preparato figurante nell’appendice 1 o 2 per uso
+Art. 5
 
-professionale o commerciale deve inviare a ogni destinatario una scheda di dati di
-sicurezza.
+Informazioni di accompagnamento e dichiarazione doganale16
+
+1 Chi esporta una sostanza pericolosa o un preparato pericoloso ai sensi dell’arti-
+
+colo 3 OPChim17 deve:
+a.
+
+etichettare la sostanza o il preparato tenendo conto delle norme internazionali in materia e indicare almeno i dati seguenti:
+1. il nome del fabbricante,
+2. il nome chimico o commerciale,
+3. le iscrizioni relative ai pericoli per l’essere umano e l’ambiente e le corrispondenti misure di protezione;
+
+b.
+
+fornire a ogni destinatario una scheda di dati di sicurezza contenente le più
+recenti informazioni disponibili.18
+
+2 ...19
 3 L’etichetta secondo il capoverso 1 e la scheda di dati di sicurezza devono essere
 
 redatte in almeno una lingua ufficiale del Paese importatore, sempre che ciò sia
 fattibile con un onere ragionevole. In caso contrario, occorre scegliere la lingua
 straniera più diffusa nel Paese importatore.
-4 Chi dichiara una sostanza o un preparato «esente da permesso» ai sensi dell’arti-
+4 Chi esporta un prodotto chimico di cui all’appendice 1 o 2 o importa un prodotto
 
-colo 20 dell’ordinanza del 25 giugno 19977 sul controllo dei beni a duplice impiego
-(OBDI) conferma nel contempo quanto segue:
-a.
+chimico di cui all’appendice 2 deve indicare nella dichiarazione doganale che il
+prodotto chimico rientra nel campo d’applicazione della presente ordinanza.20
+5 Chi esporta un prodotto chimico di cui all’appendice 1 o 2 deve inoltre indicare
+nella dichiarazione doganale il numero di riferimento identificativo rilasciato
+dall’UFAM secondo l’articolo 8a.21
 
-se si tratta di una sostanza o di un preparato secondo l’appendice 1: che
-adempie l’obbligo di annuncio di cui all’articolo 3 della presente ordinanza;
+15
+16
+17
+18
+19
+20
+21
 
-b.
+4
 
-se si tratta di una sostanza o di un preparato secondo l’appendice 2: che le
-restrizioni di esportazione secondo l’articolo 4 della presente ordinanza sono
-rispettate.
+Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017
+(RU 2017 2593).
+Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017
+(RU 2017 2593).
+RS 813.11
+Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017
+(RU 2017 2593).
+Abrogato dal n. I dell’O del 22 mar. 2017, con effetto dal 1° mag. 2017 (RU 2017 2593).
+Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017
+(RU 2017 2593).
+Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017
+(RU 2017 2593).
 
-5 Chi esporta una sostanza o un preparato figurante nell’appendice 2 deve menziona-
+814.82
 
-re nei documenti di spedizione, se disponibili, il codice HS a sei cifre dell’Organizzazione mondiale delle dogane secondo l’articolo 13 paragrafo 1 della Convenzione PIC.
-Art. 6
+O PIC
 
-Annunci annuali di esportazione
+6 Chi esporta o importa un prodotto chimico di cui all’appendice 2 deve indicare nei
 
-1 Chi
-
-esporta sostanze o preparati figuranti nell’appendice 2 deve comunicare
-all’UFAM, una volta all’anno, la natura e la quantità di tali sostanze e preparati
-nonché i Paesi importatori. Tale comunicazione deve avvenire per scritto entro il
-30 aprile dell’anno successivo all’esportazione.
-
-2 L’obbligo di comunicazione non si applica se le sostanze o i preparati sono espor-
-
-tati unicamente per scopi di analisi e ricerca.
+documenti di spedizione, se disponibile, il numero di tariffa doganale contenente il
+codice assegnato per il prodotto chimico di cui all’appendice 2 dall’Organizzazione
+mondiale delle dogane nell’ambito del sistema armonizzato (codice HS).22
+Art. 623
 Art. 7
 
 Restrizioni di importazione
@@ -309,23 +336,34 @@ Restrizioni di importazione
 Gli importatori devono attenersi alle decisioni d’importazione della Svizzera ai sensi
 dell’articolo 14.
 
-7
-
-4
-
-RS 946.202.1
-
-814.82
-
-O PIC
-
 Sezione 3: Compiti delle autorità
 Art. 8
 
 Autorità nazionale designata dalla Svizzera
 
-L’UFAM è l’autorità nazionale designata dalla Svizzera ai sensi dell’articolo 4 della
-Convenzione PIC.
+L’UFAM24 è l’autorità nazionale designata dalla Svizzera ai sensi dell’articolo 4
+della Convenzione PIC.
+Art. 8a25
+
+Numero di riferimento identificativo
+
+1 Entro 15 giorni dal ricevimento dell’annuncio di esportazione di cui all’articolo 3,
+
+l’UFAM rilascia un numero di riferimento identificativo valido per il corrispondente
+anno civile:
+a.
+
+per ogni prodotto chimico di cui all’appendice 1, sempre che l’annuncio
+contenga i dati richiesti;
+
+b.
+
+per ogni prodotto chimico di cui all’appendice 2, sempre che siano presumibilmente rispettate le limitazioni di esportazione.
+
+2 L’UFAM informa l’Amministrazione federale delle dogane in merito agli annunci
+
+di esportazione di cui all’articolo 3 nonché ai numeri di riferimento identificativi
+rilasciati conformemente al capoverso 1.
 Art. 9
 
 Collaborazione delle autorità
@@ -337,6 +375,23 @@ l’UFAM chiede il parere degli uffici federali le cui sfere di competenza sono 
 
 2 Gli uffici federali si informano costantemente e a vicenda su fatti e informazioni
 connessi con l’applicazione della Convenzione PIC.
+22
+23
+24
+
+Introdotto dal n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+Abrogato dal n. I dell’O del 22 mar. 2017, con effetto dal 1° mag. 2017 (RU 2017 2593).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è tenuto
+conto in tutto il presente testo.
+25 Introdotto dal n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+
+5
+
+814.82
+
+Protezione dell’equilibrio ecologico
+
 3 L’UFAM può esigere dall’Amministrazione federale delle dogane i dati necessari
 all’applicazione della presente ordinanza provenienti dalle dichiarazioni doganali di
 sostanze e preparati importati ed esportati.
@@ -355,7 +410,8 @@ Notifica di norme giuridiche
 
 1 L’UFAM notifica per scritto al Segretariato PIC le norme giuridiche della Svizzera
 
-che vietano determinate sostanze o preparati o che li sottopongono a rigorose restrizioni (appendice 1).
+che vietano determinate sostanze o che le sottopongono a rigorose restrizioni
+(appendice 1).26
 2 La notifica avviene al più tardi 90 giorni dopo l’entrata in vigore della pertinente
 
 norma giuridica. Nella notifica figurano altresì, per quanto disponibili, le informazioni necessarie secondo l’allegato I della Convenzione PIC.
@@ -363,28 +419,14 @@ Art. 12
 
 Notifica d’esportazione
 
-1 Se una sostanza o un preparato secondo l’appendice 1 della presente ordinanza è
+1 Se un prodotto chimico di cui all’appendice 1 è esportato verso una Parte PIC
 
-esportato verso una Parte PIC importatrice, l’UFAM notifica l’esportazione
-all’autorità designata dalla Parte importatrice. La notifica d’esportazione reca le
-informazioni contenute nell’allegato V della Convenzione PIC.
-2 La notifica d’esportazione ha luogo:
+importatrice, l’UFAM notifica l’esportazione all’autorità designata da questa Parte
+importatrice. La notifica d’esportazione deve recare le informazioni contenute
+nell’allegato V della Convenzione PIC.27
+2 La notifica d’esportazione di un prodotto chimico di cui all’appendice 1 avviene
 
-a.
-
-per la prima esportazione, dopo l’iscrizione della sostanza o del preparato
-nell’appendice 1: al più tardi 15 giorni prima dell’esportazione;
-
-b.
-
-per le esportazioni successive: al più tardi 15 giorni prima della prima esportazione di ogni anno civile.
-
-5
-
-814.82
-
-Protezione dell’equilibrio ecologico
-
+durante ogni anno civile al più tardi 15 giorni prima della prima esportazione.28
 3 Se
 
 entro 30 giorni dall’invio della notifica d’esportazione non perviene una
@@ -401,10 +443,25 @@ Decisione d’importazione, risposta provvisoria
 
 1 Al più tardi nove mesi dopo la ricezione del documento relativo all’iscrizione di
 
-una nuova sostanza o di un nuovo preparato nell’allegato III della Convenzione PIC,
-l’UFAM trasmette al Segretariato PIC, a sostegno del processo decisionale di cui
-all’articolo 7 della Convenzione PIC, la decisione d’importazione o la risposta
-provvisoria (per entrambe, di seguito: risposta) della Svizzera.
+una nuova sostanza o di un nuovo formulato pesticida altamente pericoloso
+26
+
+Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017
+(RU 2017 2593).
+27 Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017
+(RU 2017 2593).
+28 Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017
+(RU 2017 2593).
+
+6
+
+814.82
+
+O PIC
+
+nell’allegato III della Convenzione PIC, l’UFAM trasmette al Segretariato PIC, a
+sostegno del processo decisionale di cui all’articolo 7 della Convenzione PIC, la
+decisione d’importazione o la risposta provvisoria (per entrambe, di seguito: risposta) della Svizzera.29
 2 La risposta è data d’intesa con gli uffici federali le cui sfere di competenza sono
 
 interessate.
@@ -412,9 +469,8 @@ Art. 15
 
 Pubblicazioni e modifica degli elenchi
 
-1 L’UPAFP pubblica nel Foglio ufficiale svizzero di commercio e nel Foglio fede-
+1 L’UFAM pubblica sul suo sito Internet30:
 
-rale:
 a.
 
 le risposte della Svizzera (art. 14);
@@ -422,10 +478,11 @@ le risposte della Svizzera (art. 14);
 b.
 
 semestralmente, le risposte delle Parti alla Convenzione PIC trasmesse al
-Segretariato PIC.
+Segretariato PIC.31
 
-2 L’UFAM tiene l’elenco delle Parti alla Convenzione PIC8 e, su richiesta, lo mette a
-disposizione.
+2 L’UFAM tiene l’elenco delle Parti alla Convenzione PIC32 e, su richiesta, lo mette
+
+a disposizione.
 3 L’UFAM adegua l’appendice 2 alle modifiche dell’allegato III della Convenzione
 
 PIC e riporta nell’appendice 1 le pertinenti annotazioni.
@@ -441,18 +498,6 @@ nanza.
 2 L’UFAM può delegare, totalmente o parzialmente, i compiti e le competenze ad
 
 esso conferiti dalla presente ordinanza a enti di diritto pubblico o a privati competenti.
-
-8
-
-6
-
-L’elenco in questione è ottenibile a pagamento presso l’UFAM, 3003 Berna, oppure può
-essere visionato gratuitamente o letto sul sito Internet: www.pic.int/Countries.
-
-814.82
-
-O PIC
-
 Art. 17
 
 Esecuzione da parte degli uffici doganali e collaborazione
@@ -462,28 +507,16 @@ dell’UFAM
 
 doganali controllano, per sondaggio o su richiesta dell’UFAM, se sono rispettati gli
 obblighi di cui agli articoli 3, 4, 5 e 7.
-2 In caso di sospetto di infrazione, gli uffici doganali sono autorizzati a trattenere la
 
-merce. In tal caso, consultano l’UFAM. L’UFAM procede a ulteriori chiarimenti e
-prende i provvedimenti necessari.
-Art. 189
+29
 
-Emolumenti
-
-L’obbligo di pagare emolumenti e il calcolo degli stessi per gli atti legislativi
-dell’UFAM ai sensi della presente ordinanza sono retti dall’ordinanza del 18 maggio
-200510 sugli emolumenti in materia di prodotti chimici.
-Art. 19
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° gennaio 2005.
-
-9
-
-Nuovo testo giusta il n. II 7 dell’O del 18 mag. 2005, in vigore dal 1° ago. 2005
-(RU 2005 2695).
-10 RS 813.153.1
+Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017
+(RU 2017 2593).
+30 www.bafu.admin.ch >Temi > Prodotti chimici > Informazioni per gli specialisti > Disposizioni e procedure > PIC
+31 Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017
+(RU 2017 2593).
+32 L’elenco in questione è ottenibile a pagamento presso l’UFAM, 3003 Berna, oppure può
+essere visionato gratuitamente o letto sul sito Internet: www.pic.int/Countries.
 
 7
 
@@ -491,13 +524,43 @@ Nuovo testo giusta il n. II 7 dell’O del 18 mag. 2005, in vigore dal 1° ago. 
 
 Protezione dell’equilibrio ecologico
 
-Appendice 111
+2 In caso di sospetto di infrazione, gli uffici doganali sono autorizzati a trattenere la
+
+merce. In tal caso, consultano l’UFAM. L’UFAM procede a ulteriori chiarimenti e
+prende i provvedimenti necessari.
+Art. 1833
+
+Emolumenti
+
+L’obbligo di pagare emolumenti e il calcolo degli stessi per gli atti legislativi
+dell’UFAM ai sensi della presente ordinanza sono retti dall’ordinanza del 18 maggio
+200534 sugli emolumenti in materia di prodotti chimici.
+Art. 19
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° gennaio 2005.
+
+33
+
+Nuovo testo giusta il n. II 7 dell’O del 18 mag. 2005, in vigore dal 1° ago. 2005
+(RU 2005 2695).
+34 RS 813.153.1
+
+8
+
+814.82
+
+O PIC
+
+Appendice 135
 (art. 2 cpv. 1 lett. a)
 
-Sostanze e preparati vietati o soggetti a rigorose restrizioni in
-Svizzera
-Le sostanze e i preparati che in questa appendice sono contrassegnati con il simbolo #, sottostanno anche alla procedura PIC (appendice 2).
-Sostanza / preparato
+Sostanze vietate o soggette a rigorose restrizioni in Svizzera
+Le sostanze che in questa appendice sono contrassegnate con il simbolo # sono
+anche sostanze o componenti di formulati pesticidi altamente pericolosi soggetti alla
+procedura PIC (appendice 2).
+Sostanza
 
 Numero/i CAS
 rilevante/i
@@ -511,32 +574,53 @@ Categoria
 Prodotto chimico
 industriale
 
-1,2- dibrometano #
+1,2-dibrometano (dibromuro di etilene) #
 
 106-93-4
 
 Pesticida
 
-1,2- dicloretano #
+1,2-dicloretano (dicloruro di etilene) #
 
 107-06-2
 
-2- naftilammina e i suoi sali
+1,3-dicloropropene
+
+542-75-6
+
+Pesticida
+
+2-naftilammina e i suoi sali
 
 91-59-8
 
-2,4,5- acido tricloro-fenossiacetilico e i suoi 93-76-5
-sali #
+Prodotto chimico
+industriale
+
+Acido 2,4,5-triclorofenossiacetico
+e i suoi sali #
+
+93-76-5
+
+Pesticida
+
+2,4-dinitrotoluene
+(2,4 DNT)
+
+121-14-2
 
 Prodotto chimico
 industriale
-Pesticida
 
-Composti 2,4,5-acido tricloro-fenossiacetilici
-Acido 2-tricloro 2,4,5 fenossipropionico e i
-suoi sali
-Composti 2-tricloro 2,4,5 fenossipropionici
-4-aminobifenile e i suoi sali
+4,4’-diamminodifenilmetano
+(MDA)
+
+101-77-9
+
+Prodotto chimico
+industriale
+
+4-amminodifenile e i suoi sali
 
 92-67-1
 
@@ -550,15 +634,68 @@ industriale
 Prodotto chimico
 industriale
 
+5-ter-butil-2,4,6-trinitro-m-xilene (muschio xilene)
+
+81-15-2
+
+Prodotto chimico
+industriale
+
+Composti 2,4,5-triclorofenossiacetile
+Acido 2-(2,4,5-triclorofenossi)-propionico
+e i suoi sali
+Composti 2-(2,4,5-triclorofenossi)-propionile
+
 Acefato
 
 30560-19-1
 
 Pesticida
 
+Acetoclor
+
+34256-82-1
+
+Pesticida
+
+Alaclor #
+
+15972-60-8
+
+Pesticida
+
+35
+
+Nuovo testo giusta il n. II cpv. 1 dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017
+(RU 2017 2593).
+
+9
+
+814.82
+
+Protezione dell’equilibrio ecologico
+
+Sostanza
+
+Numero/i CAS
+rilevante/i
+
 Aldrina #
 
 309-00-2
+
+Pesticida
+
+Alcani C10-C13, cloro-
+
+85535-84-8
+
+Prodotto chimico
+industriale
+
+Alletrina
+
+584-79-2
 
 Pesticida
 
@@ -568,49 +705,71 @@ Ametrina
 
 Pesticida
 
+Amitraz
+
+33089-61-1
+
+Pesticida
+
+Antrachinone
+
+84-65-1
+
+Pesticida
+
 Arsenico e composti dell’arsenico
 
-7440-38-2 e altri Pesticida
+7440-38-2
+e altri
+
+Pesticida
 
 Amianto:
-– actinolite #
-– antofillite #
-– amosite #
-– crocidolite #
-– tremolite #
-– crisotile
+–
+–
+–
+–
+–
+–
 
+actinolite #
+antofillite #
+amosite #
+crocidolite #
+tremolite #
+crisotile
+
+Atrazina
+
+Categoria
+
+Prodotto chimico
+industriale
 77536-66-4
 77536-67-5
 12172-73-5
 12001-28-4
 77536-68-6
 12001-29-5
-
-11
-
-8
-
-Prodotto chimico
-industriale
-
-Nuovo testo giusta il n. I dell’O dell’UFAM del 1° dic. 2014, in vigore dal 1° gen. 2015
-(RU 2014 4503).
-
-814.82
-
-O PIC
-
-Sostanza / preparato
-
-Numero/i CAS
-rilevante/i
-
-Categoria
-
-Atrazina
-
 1912-24-9
+
+Pesticida
+
+Azinfos metile #
+
+86-50-0
+
+Pesticida
+
+Bendiocarb
+
+22781-23-3
+
+Pesticida
+
+Bensulide
+
+741-58-2
 
 Pesticida
 
@@ -627,7 +786,7 @@ Benzidina e i suoi sali
 Prodotto chimico
 industriale
 
-Benzolo
+Benzolo36
 
 71-43-2
 
@@ -640,6 +799,77 @@ Binapacril #
 
 Pesticida
 
+Bioalletrina
+
+584-79-2
+
+Pesticida
+
+Bioresmetrina
+
+28434-01-7
+
+Pesticida
+
+Bis(triclorometil)solfone
+
+3064-70-8
+
+Pesticida
+
+Bitertanolo
+
+55179-31-2
+
+Pesticida
+
+Cromato di piombo
+
+7758-97-6
+
+Prodotto chimico
+industriale
+
+36
+
+10
+
+Sono escluse le benzine con un contenuto di benzolo massimo pari all’1 per cento del
+volume utilizzate come carburanti in veicoli e aeromobili.
+
+814.82
+
+O PIC
+
+Sostanza
+
+Numero/i CAS
+rilevante/i
+
+Categoria
+
+Piombo cromato molibdato solfato rosso
+(colorante CI Pigment Red 104)
+
+12656-85-8
+
+Prodotto chimico
+industriale
+
+Giallo di piombo solfo-cromato
+(colorante CI Pigment Yellow 34)
+
+1344-37-2
+
+Prodotto chimico
+industriale
+
+Bromacil
+
+314-40-9
+
+Pesticida
+
 Bromuro di metano
 
 74-83-9
@@ -647,14 +877,53 @@ Bromuro di metano
 Prodotto chimico
 industriale
 
+Butafenacil
+
+134605-64-4
+
+Pesticida
+
+Butraline
+
+33629-47-9
+
+Pesticida
+
+Butilato
+
+2008-41-5
+
+Pesticida
+
 Cadmio e composti del cadmio
 
-7440-43-9 e altri Prodotto chimico
+7440-43-9
+e altri
+
+Prodotto chimico
 industriale
 
-Cianazina
+Cadusafos
 
-21725-46-2
+95465-99-9
+
+Pesticida
+
+Carbaril
+
+63-25-2
+
+Pesticida
+
+Carbofuran
+
+1563-66-2
+
+Pesticida
+
+Carbosulfan
+
+55285-14-8
 
 Pesticida
 
@@ -670,6 +939,12 @@ Clordecone (Kepon)
 
 Pesticida
 
+Clorfenvinfos
+
+470-90-6
+
+Pesticida
+
 Cloroformio
 
 67-66-3
@@ -677,7 +952,57 @@ Cloroformio
 Prodotto chimico
 industriale
 
+Cloropicrin
+
+76-06-2
+
+Pesticida
+
+Clortal-dimetile
+
+1861-32-1
+
+Pesticida
+
 Cloruro di colina
+
+67-48-1
+
+Pesticida
+
+Cinidon-etile
+
+142891-20-1
+
+Pesticida
+
+Cianammide
+
+420-04-2
+
+Pesticida
+
+Cianazina
+
+21725-46-2
+
+Pesticida
+
+Cibutrina
+
+28159-98-0
+
+Pesticida
+
+Ciflutrin
+
+68359-37-5
+
+Pesticida
+
+Ciexatin
+
+13121-70-5
 
 Pesticida
 
@@ -697,12 +1022,55 @@ DDT #
 
 Pesticida
 
-DBB (Di--ossi-di-nbutilstannioidrossiborano)
+11
 
-75113-37-0
+814.82
+
+Protezione dell’equilibrio ecologico
+
+Sostanza
+
+Numero/i CAS
+rilevante/i
+
+Categoria
+
+Decabromodifeniletere
+
+1163-19-5
 
 Prodotto chimico
 industriale
+
+Diafentiuron
+
+80060-09-9
+
+Pesticida
+
+Diazinone
+
+333-41-5
+
+Pesticida
+
+Diclobenil
+
+1194-65-6
+
+Pesticida
+
+Diclorvos
+
+62-73-7
+
+Pesticida
+
+Dicloran
+
+99-30-9
+
+Pesticida
 
 Dicofol
 
@@ -710,11 +1078,62 @@ Dicofol
 
 Pesticida
 
+Dicrotofos
+
+141-66-2
+
+Pesticida
+
+Dieldrina #
+
+60-57-1
+
+Pesticida
+
+Diisobutilftalato
+(DIBP)
+
+84-69-5
+
+Prodotto chimico
+industriale
+
 Dimetenammide
 
 87674-68-8
 
 Pesticida
+
+Diniconazolo-M
+
+83657-18-5
+
+Pesticida
+
+Dinitro-orto-cresolo (DNOC) e suoi sali
+(come sale di ammonio, sale di potassio
+e sale di sodio) #
+
+534-52-1
+2980-64-5
+5787-96-2
+2312-76-7
+
+Pesticida
+
+Dinocap
+
+131-72-6
+
+Pesticida
+
+Di-µ-ossi-di-n-butilstannio-idrossiborano
+(DBB)
+
+75113-37-0
+
+Prodotto chimico
+industriale
 
 Dinoseb e i suoi acetati e sali #
 
@@ -725,18 +1144,6 @@ Pesticida
 Dinoterb
 
 1420-07-1
-
-Pesticida
-
-DNOC #
-
-534-52-1
-
-Pesticida
-
-Dieldrina #
-
-60-57-1
 
 Pesticida
 
@@ -752,6 +1159,18 @@ Endrina
 
 Pesticida
 
+Etion
+
+563-12-2
+
+Pesticida
+
+Etossichina
+
+91-53-2
+
+Pesticida
+
 Ossido di etilene #
 
 75-21-8
@@ -759,29 +1178,68 @@ Ossido di etilene #
 Pesticida
 
 CFC: tutti i clorofluorocarburi completamente alogenati con fino a 3 atomi di C
-Fenitrotione
 
 Prodotto chimico
 industriale
+
+Fenarimol
+
+60168-88-9
+
+Pesticida
+
+Fenbutatin ossido
+
+13356-08-6
+
+Pesticida
+
+Fenitrotione
+
 122-14-5
 
 Pesticida
-9
+
+Fenpropatrin
+
+39515-41-8
+
+Pesticida
+
+12
 
 814.82
 
-Sostanza / preparato
+O PIC
 
-Protezione dell’equilibrio ecologico
+Sostanza
 
 Numero/i CAS
 rilevante/i
 
 Categoria
 
+Fention
+
+55-38-9
+
+Pesticida
+
+Fentin idrossido
+
+76-87-9
+
+Pesticida
+
 Fentin acetato
 
 900-95-8
+
+Pesticida
+
+Fenvalerate
+
+51630-58-1
 
 Pesticida
 
@@ -797,8 +1255,14 @@ Furatiocarb
 
 Pesticida
 
-Naftaline alogenate (con formula C10HnX8-n
-in cui X=alogeno e 0 ≤ n ≤ 7)
+Guazatina
+
+108173-90-6
+
+Pesticida
+
+Naftaline alogenate (con formula
+C10HnX8-n in cui X=alogeno e 0 ≤ n ≤ 7)
 
 Prodotto chimico
 industriale
@@ -816,6 +1280,14 @@ HCH (isomeri misti) #
 
 Pesticida
 
+Eptabromodifeniletere
+C12H3Br7O #
+
+68928-80-3
+
+Prodotto chimico
+industriale
+
 Eptacloro #
 
 76-44-8
@@ -826,11 +1298,62 @@ Eptacloroepossido
 
 1024-57-3
 
-Pesticida
+Pesticida, prodotto
+chimico industriale
+
+Esabromociclododecani (HBCDD)
+
+3194-55-6
+25637-99-4
+
+Prodotto chimico
+industriale
+
+Alfa-esabromociclododecano
+
+134237-50-6
+
+Prodotto chimico
+industriale
+
+Beta-esabromociclododecano
+
+134237-51-7
+
+Prodotto chimico
+industriale
+
+Gamma-esabromociclododecano
+
+134237-52-8
+
+Prodotto chimico
+industriale
+
+Esabromodifeniletere
+C12H4Br6O #
+
+36483-60-0
+
+Prodotto chimico
+industriale
 
 Esaclorobenzolo #
 
 118-74-1
+
+Pesticida
+
+Esaclorobutadiene
+
+87-68-3
+
+Prodotto chimico
+industriale
+
+Esaconazolo
+
+79983-71-4
 
 Pesticida
 
@@ -841,11 +1364,29 @@ di C
 Prodotto chimico
 industriale
 
-HCFC: tutti i clorofluorocarburi parzialmente
-alogenati con fino a 3 atomi di C
+13
+
+814.82
+
+Sostanza
+
+Protezione dell’equilibrio ecologico
+
+Numero/i CAS
+rilevante/i
+
+HCFC: tutti i clorofluorocarburi parzialmente alogenati con fino a 3 atomi di C
+
+Categoria
 
 Prodotto chimico
 industriale
+
+Idrametilnon
+
+67485-29-4
+
+Pesticida
 
 Isodrina
 
@@ -871,6 +1412,12 @@ Malation
 
 Pesticida
 
+Metabenztiazuron
+
+18691-97-9
+
+Pesticida
+
 Metidation
 
 950-37-8
@@ -883,9 +1430,21 @@ Metossicloro
 
 Pesticida
 
-Metilparation
+Metilparation #
 
 298-00-0
+
+Pesticida
+
+Metoxuron
+
+19937-59-8
+
+Pesticida
+
+Mevinfos
+
+7786-34-7
 
 Pesticida
 
@@ -893,9 +1452,8 @@ Mirex
 
 2385-85-5
 
-Pesticida,
-Prodotto chimico
-industriale
+Pesticida, prodotto
+chimico industriale
 
 Monolinuron
 
@@ -913,8 +1471,6 @@ industriale
 Monometildiclordifenilmetano
 Monometiltetraclorodifenilmetano
 
-10
-
 Prodotto chimico
 industriale
 76253-60-6
@@ -922,45 +1478,82 @@ industriale
 Prodotto chimico
 industriale
 
-814.82
+Nabam
 
-O PIC
+142-59-6
 
-Sostanza / preparato
+Pesticida
 
-Numero/i CAS
-rilevante/i
+Naled
 
-Categoria
+300-76-5
+
+Pesticida
 
 Nonilfenolo
 
-Pesticida,
-Prodotto chimico
-industriale
+Pesticida, prodotto
+chimico industriale
 
 Nonilfenolo etossilato
 
-Pesticida,
-Prodotto chimico
-industriale
+Pesticida, prodotto
+chimico industriale
 
-Ottabromodifeniletere #
+Novaluron
+
+116714-46-6
+
+Pesticida
+
+Ottabromodifeniletere
+C12H2Br8O
+
+32536-52-0
 
 Prodotto chimico
 industriale
 
 Ottilfenolo
 
-Pesticida,
-Prodotto chimico
-industriale
+Pesticida, prodotto
+chimico industriale
 
-Ottilfenolo e prodotti di etossilazione
+Ottilfenolo etossilato
 
-Pesticida,
-Prodotto chimico
-industriale
+Pesticida, prodotto
+chimico industriale
+
+14
+
+814.82
+
+O PIC
+
+Sostanza
+
+Numero/i CAS
+rilevante/i
+
+Categoria
+
+Ometoato
+
+1113-02-6
+
+Pesticida
+
+Oxadiargil
+
+39807-15-3
+
+Pesticida
+
+Ossidemeton-metile
+
+301-12-2
+
+Pesticida
 
 Paraquat
 
@@ -974,22 +1567,42 @@ Paratione #
 
 Pesticida
 
-Pentabromodifeniletere #
-Pentaclorofenolo e i suoi sali nonché i
-composti di pentaclorofenossici #
+Pebulato
 
-Prodotto chimico
-industriale
-87-86-5
+1114-71-2
 
 Pesticida
+
+Pentabromodifeniletere
+C12H5Br5O #
+
+32534-81-9
+
 Prodotto chimico
 industriale
 
-Perfluorottano sulfonati (PFOS) C8F17SO2X 1763-23-1
-dove X significa OH, sale metallico (O–M+), 2795-39-3
-alogenuro, ammide, e altri derivati compresi i e altri
-polimeri #
+Pentaclorobenzene
+
+608-93-5
+
+Pesticida, prodotto
+chimico industriale
+
+Pentaclorofenolo e i suoi sali nonché
+i composti di pentaclorofenossici #
+
+87-86-5
+
+Pesticida, prodotto
+chimico industriale
+
+Perfluorottano sulfonati (PFOS)
+C8F17SO2X
+(X = OH, sale metallico (O–M+), alogenuro, ammide, e altri derivati compresi i polimeri) #
+
+1763-23-1
+2795-39-3
+e altri
 
 Prodotto chimico
 industriale
@@ -1003,6 +1616,18 @@ Pesticida
 Pertano
 
 72-56-0
+
+Pesticida
+
+Forate
+
+298-02-2
+
+Pesticida
+
+Fosalone
+
+2310-17-0
 
 Pesticida
 
@@ -1032,28 +1657,99 @@ Trifenili policlorurati (PCT) #
 Prodotto chimico
 industriale
 
-11
+Procimidone
+
+32809-16-8
+
+Pesticida
+
+Profenofos
+
+41198-08-7
+
+Pesticida
+
+Prometrina
+
+7287-19-6
+
+Pesticida
+
+Propaclor
+
+1918-16-7
+
+Pesticida
+
+Propanil
+
+709-98-8
+
+Pesticida
+
+15
 
 814.82
 
-Sostanza / preparato
-
 Protezione dell’equilibrio ecologico
+
+Sostanza
 
 Numero/i CAS
 rilevante/i
 
-Composti del mercurio, compresi i composti
-inorganici di mercurio, i composti alchilmercurici e i composti alchilossialchilici e
-arilmercurici #
-
 Categoria
+
+Propargite
+
+2312-35-8
 
 Pesticida
 
+Propazina
+
+139-40-2
+
+Pesticida
+
+Profam
+
+122-42-9
+
+Pesticida
+
+Propoxur
+
+114-26-1
+
+Pesticida
+Pesticida, prodotto
+chimico industriale
+
+Composti del mercurio, compresi
+i composti inorganici di mercurio,
+i composti alchilmercurici e i composti alchilossialchilici e arilmercurici #
 Quintocene
 
 82-68-8
+
+Pesticida
+
+Resmetrin
+
+10453-86-8
+
+Pesticida
+
+Rotenone
+
+83-79-4
+
+Pesticida
+
+Siduron
+
+1982-49-6
 
 Pesticida
 
@@ -1073,7 +1769,7 @@ Oli di catrame
 
 8001-58-9,
 61789-28-4,
-84650-04-4,
+4650-04-4,
 90640-84-9,
 65996-91-0,
 90640-80-5,
@@ -1090,6 +1786,38 @@ Telodrina
 
 Pesticida
 
+Temefos
+
+3383-96-8
+
+Pesticida
+
+Terbacil
+
+5902-51-2
+
+Pesticida
+
+Terbufos
+
+13071-79-9
+
+Pesticida
+
+Terbutrina
+
+886-50-0
+
+Pesticida
+
+tetrabromodifeniletere
+C12H6Br4O #
+
+40088-47-9
+
+Prodotto chimico
+industriale
+
 Tetracloruro di carbonio
 
 56-23-5
@@ -1097,22 +1825,103 @@ Tetracloruro di carbonio
 Prodotto chimico
 industriale
 
+Tetraclorofenolo e i suoi sali nonché
+i composti di pentaclorofenossici
+Tetraclorvinfos
+
+22248-79-9
+
+Pesticida
+
+Tetradifon
+
+116-29-0
+
+Pesticida
+
+16
+
+814.82
+
+O PIC
+
+Sostanza
+
+Numero/i CAS
+rilevante/i
+
+Categoria
+
+Tetrametrina
+
+7696-12-0
+
+Pesticida
+
+Tiociclam idrogenossalato
+
+31895-22-4
+
+Pesticida
+
+Tiodicarb
+
+59669-26-0
+
+Pesticida
+
+Tiometon
+
+640-15-3
+
+Pesticida
+
+Tolilfluanide
+
+731-27-1
+
+Pesticida
+
+Tossafene (camfecloro) #
+
 8001-35-2
 
 Pesticida
 
-Tetraclorofenolo e i suoi sali nonché i
-composti di pentaclorofenossici
-Tossafene (camfecloro) #
+Triadimefon
+
+43121-43-3
+
+Pesticida
+
 Triclorfone
 
 52-68-6
 
 Pesticida
 
+Tridemorf
+
+24602-86-6
+
+Pesticida
+
+Trifluralin
+
+1582-09-8
+
+Pesticida
+
 Fosfato di tri (2,3-dibromopropile) #
 
 126-72-7
+
+Prodotto chimico
+industriale
+
+Fosfato di tris(2-cloroetile) (TCEP)
+
+115-96-8
 
 Prodotto chimico
 industriale
@@ -1130,32 +1939,39 @@ Vamidotion
 
 Pesticida
 
+Vinclozolin
+
+50471-44-8
+
+Pesticida
+
 Zineb
 
 12122-67-7
 
 Pesticida
 
-Composti triorganostannici, compresi tutti i
-composti di tributil-stagno #
+Composti triorganostannici, compresi
+tutti i composti di tributil-stagno #
 
 56-35-9
 e altri
 
 Pesticida
 
-12
+17
 
 814.82
 
-O PIC
+Protezione dell’equilibrio ecologico
 
-Appendice 212
+Appendice 237
 (art. 2 cpv. 1 lett. b)
 
-Sostanze e preparati soggetti alla procedura PIC
+Sostanze e formulati pesticidi altamente pericolosi soggetti
+alla procedura PIC
 (La presente appendice corrisponde all’allegato III della Convenzione PIC)
-Sostanza/preparato
+Sostanza/formulato pesticida altamente pericoloso
 
 Numero/i CAS
 rilevante/i
@@ -1234,20 +2050,20 @@ Dieldrina
 
 Pesticida
 
-534-52-1
 Dinitro-orto-cresolo (DNOC) e i suoi sali
+534-52-1
 (come il sale d’ammonio, il sale di potassio e 2980-64-5
-il sale di sodio)
 5787-96-2
+il sale di sodio)
 2312-76-7
 
 Pesticida
 
 Dinoseb e i suoi sali ed esteri
 
-Pesticida
-
 88-85-7*
+
+Pesticida
 
 1,2-dibromoetano (EDB)
 
@@ -1297,37 +2113,34 @@ Esaclorobenzene
 
 Pesticida
 
+37
+
+18
+
+Nuovo testo giusta il n. I dell’O dell’UFAM dell’11 apr. 2016 (RU 2016 1405). Aggiornato dal n. II cpv. 2 dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+
+814.82
+
+O PIC
+
+Sostanza/formulato pesticida altamente pericoloso
+
+Numero/i CAS
+rilevante/i
+
+Categoria
+
 Lindano
 
 58-89-9
 
 Pesticida
-
-12
-
-Nuovo testo giusta il n. I dell’O dell’UFAM dell’11 apr. 2016, in vigore dal 1° lug. 2016
-(RU 2016 1405).
-
-13
-
-814.82
-
-Sostanza/preparato
-
-Protezione dell’equilibrio ecologico
-
-Numero/i CAS
-rilevante/i
+Pesticida
 
 Composti del mercurio, compresi i composti
 inorganici di mercurio, i composti
 alchilmercurici e i composti alchilossialchilici
 e arilmercurici
-
-Categoria
-
-Pesticida
-
 Methamidophos
 
 10265-92-6
@@ -1405,8 +2218,8 @@ e
 Formulato pesticida
 altamente pericoloso
 
-298-00-0
 Methylparathion
+298-00-0
 (alcuni formulati di concentrati emulsionabili
 (EC) con il 19,5 % o più di ingrediente attivo
 e polveri contenenti l’1,5 % o più di ingrediente attivo)
@@ -1414,13 +2227,11 @@ e polveri contenenti l’1,5 % o più di ingrediente attivo)
 Formulato pesticida
 altamente pericoloso
 
-14
+19
 
 814.82
 
-O PIC
-
-Sostanza/preparato
+Sostanza/formulato pesticida altamente pericoloso
 
 Amianto:
 – actinolite
@@ -1428,6 +2239,8 @@ Amianto:
 – amosite
 – crocidolite
 – tremolite
+
+Protezione dell’equilibrio ecologico
 
 Numero/i CAS
 rilevante/i
@@ -1518,13 +2331,14 @@ Bifenili policlorurati (PCB)
 
 Prodotto chimico
 industriale
-15
+
+20
 
 814.82
 
-Protezione dell’equilibrio ecologico
+O PIC
 
-Sostanza/preparato
+Sostanza/formulato pesticida altamente pericoloso
 
 Numero/i CAS
 rilevante/i
@@ -1561,12 +2375,18 @@ industriale
 
 * Sono indicati solo i numeri CAS dei composti d’origine. Per ottenere un elenco degli altri
 numeri CAS adeguati, ci si potrà riferire al documento d’orientamento di decisione
-pertinente (Decision Guidance Document, DGD)13.
+pertinente (Decision Guidance Document, DGD)38.
 
-13
-
-16
+38
 
 I testi di questi documenti sono ottenibili a pagamento presso l’UFAM, 3003 Berna, o
 possono essere consultati gratuitamente sul sito Internet: www.pic.int > The Convention >
 Chemicals.
+
+21
+
+814.82
+
+22
+
+Protezione dell’equilibrio ecologico
