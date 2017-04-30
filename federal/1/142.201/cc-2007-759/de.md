@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Verordnung vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE)"
 short: "VZAE"
 lang: "de"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20170301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20170301-de-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20170501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Erwerbstätigkeit
 142.201
 
 (VZAE)
-vom 24. Oktober 2007 (Stand am 1. März 2017)
+vom 24. Oktober 2007 (Stand am 1. Mai 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 16. Dezember 20051 über die Ausländerinnen
@@ -1455,8 +1455,7 @@ Au-Pair-Angestellte
 
 a.
 
-ihre Vermittlung durch eine Organisation erfolgt, die nach dem AVG55 zur
-Vermittlung von Arbeitnehmerinnen und Arbeitnehmern berechtigt ist;
+ihre Vermittlung durch eine Organisation erfolgt, die nach dem Arbeitsvermittlungsgesetz vom 6. Oktober 198955 zur Vermittlung von Arbeitnehmerinnen und Arbeitnehmern berechtigt ist;
 
 b.
 
@@ -1508,7 +1507,6 @@ ihre freiwillige Ausreise aus der Schweiz nicht länger als zwei Jahre zurückli
 2 Die Ausübung einer unselbstständigen Erwerbstätigkeit kann bewilligt werden,
 
 wenn:
-
 54
 55
 56
@@ -2854,12 +2852,12 @@ Richtlinie 2001/40/EG des Rates vom 28. Mai 2001 über die gegenseitige Anerkenn
 von Entscheidungen über die Rückführung von Drittstaatsangehörigen, Fassung gemäss
 ABl. L 149 vom 2.6.2001, S. 34.
 Diese Abkommen sind in Anhang 3 aufgeführt.
-Verordnung (EU) 2016/399 des Europäischen Parlaments und des Rates vom
-9. März 2016 über einen Gemeinschaftskodex für das Überschreiten der Grenze durch
-Personen (Schengener Grenzkodex) (kodifizierte Fassung), Fassung gemäss ABl. L 77
-vom 23.3.2016, S. 1.
-Fassung gemäss Ziff. II der V vom 4. Mai 2016, in Kraft seit 16. Mai 2016
-(AS 2016 1283).
+Verordnung (EU) 2016/399 des Europäischen Parlaments und des Rates vom 9. März
+2016 über einen Gemeinschaftskodex für das Überschreiten der Grenze durch Personen
+(Schengener Grenzkodex), ABl. L 77 vom 23.3.2016, S. 1; geändert durch Verordnung
+(EU) 2017/458, ABl. L 74 vom 18.03.2017, S. 1.
+Fassung gemäss Ziff. II der V vom 5. April 2017, in Kraft seit 1. Mai 2017
+(AS 2017 2549).
 Entscheidung 2004/191/EG des Rates vom 23. Februar 2004 zur Festlegung der Kriterien
 und praktischen Einzelheiten zum Ausgleich finanzieller Ungleichgewichte aufgrund der
 Anwendung der Richtlinie 2001/40/EG über die gegenseitige Anerkennung von Entscheidungen über die Rückführung von Drittstaatsangehörigen, Fassung gemäss ABl. L 60
