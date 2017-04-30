@@ -1,0 +1,134 @@
+---
+jurisdiction: "AG"
+number: "713.116"
+title: "Verordnung über die Mehrwertabgabe"
+lang: "de"
+version: "2017-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.116/versions/2391/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/1789"
+format: "lexwork"
+---
+
+713.116
+
+Verordnung<br>über die Mehrwertabgabe
+
+(Mehrwertabgabeverordnung, MWAV)
+
+Vom 15.03.2017 (Stand 01.05.2017)
+
+Der Regierungsrat des Kantons Aargau,
+
+gestützt auf § 28h des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^1],
+
+beschliesst:
+
+# 1. Mehrwertabgabe
+
+###### § 1 Bagatellfälle
+
+<sup>1</sup> Der Gemeinderat sieht von der Verfügung einer Mehrwertabgabe ab, wenn sie weniger beträgt als Fr. 5'000.–.
+
+###### § 2 Landwirtschaftliche Ersatzbauten
+
+<sup>1</sup> Für die Bemessung der Abgabe wird der bei einer Einzonung errechnete Planungsvorteil um die Kosten für die Beschaffung einer landwirtschaftlichen Ersatzbaute zur Selbstbewirtschaftung gekürzt, wenn die Beschaffung innert drei Jahren nach der Genehmigung der Einzonung erfolgt.
+
+###### § 3 Mitteilungen der Gemeinde
+
+<sup>1</sup> Der Gemeinderat eröffnet seine Verfügungen über die Höhe der Mehrwertabgabe ebenfalls der Abteilung Raumentwicklung des Departements Bau, Verkehr und Umwelt (BVU) und macht ihr umgehend Mitteilung über
+
+- a) Eintragungen im Grundbuch betreffend die Mehrwertabgabe und die grundpfandrechtliche Sicherung,
+- b) die Veräusserung eines Grundstücks oder Erteilung einer Baubewilligung,
+- c) die Stundung der Mehrwertabgabe.
+
+###### § 4 Stundung
+
+<sup>1</sup> Der Gemeinderat kann den Aufschub des Bezugs der Abgabe bewilligen, wenn die Erteilung einer Baubewilligung die Abgabe fällig macht, die neu bewilligte Nutzfläche aber nicht grösser ist als 100 m².
+
+<sup>2</sup> Die Stundung des Kantonsanteils erfolgt zinsfrei.
+
+# 2. Verwendung der Erträge
+
+###### § 5 Höhe
+
+<sup>1</sup> Das BVU leistet aus den Erträgen der Mehrwertabgabe Beiträge an Massnahmen, die der Zweckbindung entsprechen und ein gutes Kosten-Nutzen-Verhältnis aufweisen.
+
+<sup>2</sup> Es werden Beiträge von Fr. 5'000.– bis Fr. 1'000'000.– zugesprochen; der Beitragssatz beträgt bis 50 % der anrechenbaren Kosten. Bei Vorhaben von kantonaler Bedeutung kann der Beitragssatz höher sein.
+
+<sup>3</sup> Ein Anspruch auf Beitragsleistung besteht nicht.
+
+###### § 6 Verwendungszweck
+
+<sup>1</sup> Kantonale Beiträge werden namentlich für folgende Verwendungszwecke zugesprochen:
+
+- a) raumplanungsrechtlich gebotene Auszonungen,
+- b) Massnahmen zur Erhöhung der Siedlungsqualität, wie namentlich Schaffung und Gestaltung öffentlicher Räume und Erholungsgebiete sowie Erhaltung und Entwicklung der Baukultur,
+- c) Durchführen von Verfahren zur Erhöhung der Siedlungsqualität (wie Wettbewerbe, Testplanungen und Studienaufträge),
+- d) Förderung des Bauzonenabtauschs,
+- e) bessere Nutzung brachliegender oder ungenügend genutzter Flächen,
+- f) Erhalt von Fruchtfolgeflächen und Bodenaufwertung,
+- g) Freihaltung und Besucherlenkung an See- und Flussufern sowie in Naturschutzgebieten,
+- h) Förderung von Wohnschwerpunkten.
+
+###### § 7 Anrechenbare Kosten
+
+<sup>1</sup> Anrechenbare Kosten für die Bemessung des Beitrags sind die Kosten für Planung, Ausführung und Landerwerb.
+
+<sup>2</sup> Nicht anrechenbar sind namentlich
+
+- a) Finanzierungskosten,
+- b) wiederkehrende Leistungen.
+
+# 3. Kantonales Verfahren
+
+###### § 8 Beitragsgesuch
+
+<sup>1</sup> Das Beitragsgesuch ist bei der Abteilung Raumentwicklung des BVU einzureichen und muss enthalten:
+
+- a) einen Beschrieb der Massnahme samt den Plänen, bei baubewilligungspflichtigen Massnahmen das Baugesuch,
+- b) eine Kostenberechnung und einen Finanzierungsplan,
+- c) allfällige Beitragsgesuche, die an weitere Stellen gerichtet werden.
+
+<sup>2</sup> Die Abteilung Raumentwicklung kann zusätzliche Unterlagen verlangen, wenn dies für die Behandlung des Gesuchs erforderlich ist. Auf unvollständige Gesuche tritt sie nicht ein.
+
+###### § 9 Auszahlung
+
+<sup>1</sup> Das BVU kann Akontozahlungen nach dem Fortschritt der Arbeiten und bei Vorliegen der Rechnungen leisten oder den Beitrag gesamthaft nach Erhalt der Schlussabrechnung überweisen. Voraussetzung ist, dass verfügte Bedingungen und Auflagen eingehalten sind.
+
+<sup>2</sup> Es ist befugt, die korrekte Ausführung zu überprüfen und entsprechende Bestätigungen zu verlangen.
+
+<sup>3</sup> Die Beiträge sind zurückzuerstatten, wenn rechtliche Bestimmungen verletzt, Bedingungen oder Auflagen missachtet oder die Beiträge mit falschen Angaben beantragt worden sind.
+
+# 4. Schlussbestimmung
+
+###### § 10 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Mai 2017 in Kraft.
+
+Aarau, 15. März 2017
+
+Regierungsrat Aargau
+
+Landammann
+
+Attiger
+
+Staatsschreiberin
+
+Trivigno
+
+2017/4-09
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 15.03.2017 | 01.05.2017 | Erlass | Erstfassung | 2017/4-09 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 15.03.2017 | 01.05.2017 | Erstfassung | 2017/4-09 |
+
+[^1]: SAR 713.100
