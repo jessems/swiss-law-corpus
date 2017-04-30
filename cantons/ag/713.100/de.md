@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.100"
 title: "Gesetz über Raumentwicklung und Bauwesen"
 lang: "de"
-version: "2017-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.100/versions/2303/show_as_json"
+version: "2017-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.100/versions/2385/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/471"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Raumentwicklung und Bauwesen[^1] \*
 
 (Baugesetz, BauG)
 
-Vom 19.01.1993 (Stand 01.01.2017)
+Vom 19.01.1993 (Stand 01.05.2017)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -126,11 +126,13 @@ beschliesst:
 
 ## 2.2. Regionale Zusammenarbeit bei der Raumentwicklung
 
-###### § 11 Aufgaben der regionalen Planungsverbände
+###### § 11 Regionale Planungsverbände \*
 
 <sup>1</sup> Die regionalen Planungsverbände erarbeiten die regionalen Grundlagen für die kantonalen Planungen und sorgen dafür, dass die Gemeinden ihre Planungen innerhalb der Region aufeinander abstimmen. Sie berücksichtigen dabei die Planungsgrundlagen und die kommunalen Planungen der Nachbarregionen.
 
 <sup>2</sup> Die regionalen Planungsverbände können die Gemeinden bei der Erfüllung ihrer Aufgaben beraten und unterstützen. Die Gemeinden können ihnen kommunale Aufgaben übertragen, insbesondere auf dem Gebiet der Verwirklichung der Raumentwicklung, des Umweltschutzes, des Natur- und Heimatschutzes, der Erschliessung sowie der Ver- und Entsorgung.
+
+<sup>3</sup> Die regionalen Planungsverbände sind Gemeindeverbände gemäss dem Gesetz über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^8]. Jede Gemeinde ist Mitglied in mindestens einem regionalen Planungsverband. \*
 
 ###### § 12 Beiträge des Kantons
 
@@ -277,6 +279,100 @@ beschliesst:
 
 <sup>1</sup> Die Genehmigungsentscheide können von den in schutzwürdigen eigenen Interessen Betroffenen und von den Gemeinden innert 30 Tagen seit der amtlichen Publikation mit Beschwerde beim Verwaltungsgericht angefochten werden, das sie auf ihre Rechtmässigkeit prüft. Die Beschwerde hat nur aufschiebende Wirkung, wenn und soweit das Gericht sie gewährt.
 
+### 2.3.5. Ausgleich von Planungsvorteilen \*
+
+###### § 28a \* Mehrwertabgabe
+
+<sup>1</sup> Die Grundeigentümerinnen und -eigentümer, deren Grundstücke in eine Bauzone eingezont werden, leisten eine Abgabe von 20 % des Mehrwerts. Der Einzonung gleichgestellt ist die Umzonung innerhalb Bauzonen, wenn das Grundstück vor der Umzonung in einer Zone liegt, in der das Bauen verboten oder nur für öffentliche Zwecke zugelassen ist.
+
+<sup>2</sup> Die Gemeinden können den Abgabesatz auf höchstens 30 % erhöhen und in verwaltungsrechtlichen Verträgen Leistungen vereinbaren, die den Ausgleich anderer Planungsvorteile bezwecken.
+
+<sup>3</sup> Mehrere Mit- und Gesamteigentümerinnen und ‑eigentümer haften solidarisch.
+
+<sup>4</sup> Keine Abgabe wird erhoben
+
+- a) gegenüber Kanton, Ortsbürger- und Einwohnergemeinden sowie Gemeindeverbänden, wenn die betroffene Fläche der Erfüllung einer öffentlichen Aufgabe dient,
+- b) für Flächen, die der Ausgleichsabgabe gemäss der Waldgesetzgebung unterstehen.
+
+###### § 28b \* Festsetzungsverfügung
+
+<sup>1</sup> Der Gemeinderat orientiert aufgrund von Schätzungen durch das kantonale Steueramt bei der öffentlichen Auflage des Nutzungsplanentwurfs über die voraussichtliche Höhe der Abgabe. Er erlässt eine Verfügung über die definitive Höhe, sobald der Nutzungsplan genehmigt und anwendbar ist. Massgeblich für die Festlegung der Höhe der Abgabe und die Bestimmung der abgabepflichtigen Personen ist der Zeitpunkt der Genehmigung.
+
+<sup>2</sup> Ist für die haushälterische Überbaubarkeit der Grundstücke eine Landumlegung oder Grenzbereinigung durchzuführen, lässt der Gemeinderat nach der Genehmigung die Mehrwertabgabepflicht im Grundbuch anmerken. Massgeblicher Zeitpunkt für Schätzung und Bestimmung der abgabepflichtigen Personen ist in diesem Fall die Rechtskraft des Landumlegungs- oder Grenzbereinigungsplans.
+
+<sup>3</sup> Gegen die Festsetzungsverfügung kann Einsprache erhoben werden. Einspracheentscheide können mit Beschwerde beim Spezialverwaltungsgericht angefochten werden.
+
+<sup>4</sup> Der Regierungsrat wird zum Verfahren beigeladen.
+
+###### § 28c \* Grundpfandrecht
+
+<sup>1</sup> Für die Mehrwertabgabe steht der Gemeinde im Zeitpunkt der Genehmigung des Nutzungsplans ohne Eintragung im Grundbuch ein gesetzliches Pfandrecht zu, das allen eingetragenen Belastungen vorgeht (Art. 836 Abs. 2 des Schweizerischen Zivilgesetzbuchs [ZGB] vom 10. Dezember 1907[^9]).
+
+<sup>2</sup> Der Gemeinderat meldet das Grundpfandrecht dem Grundbuchamt zur Eintragung an, sobald die Festsetzungsverfügung rechtskräftig geworden ist, und orientiert darüber den Kanton.
+
+<sup>3</sup> Er beantragt bei der Abteilungspräsidentin oder beim Abteilungspräsidenten des Spezialverwaltungsgerichts die vorläufige Eintragung des Grundpfandrechts (Art. 961 ZGB), wenn Gründe bestehen, dass die Fristen gemäss Art. 836 Abs. 2 ZGB nicht eingehalten werden können.
+
+<sup>4</sup> Die Kosten für Eintragung und Löschung gehen zu Lasten des Mehrwertanteils der Gemeinde.
+
+###### § 28d \* Bezug
+
+<sup>1</sup> Der Gemeinderat bezieht die Mehrwertabgabe bei Veräusserung des Grundstücks oder wenn eine Baubewilligung erteilt worden ist; bei bedingter Einzonung darf keine Abgabe erhoben werden, solange die Einzonung nicht definitiv ist.
+
+<sup>2</sup> Er kann den Bezug ganz oder teilweise aufschieben, wenn die zusätzlichen Nutzungsmöglichkeiten nur unwesentlich beansprucht werden.
+
+<sup>3</sup> Eine spätere Änderung des Nutzungsplans begründet keinen Anspruch auf Rückerstattung der geleisteten Zahlung.
+
+###### § 28e \* Anteil des Kantons
+
+<sup>1</sup> Dem Kanton steht für Einzonungen und ihnen gleichgestellte Umzonungen die Hälfte des kantonalen Mindestsatzes zu.
+
+<sup>2</sup> Der Gemeinderat überweist diesen Anteil unmittelbar nach dessen Bezug.
+
+###### § 28f \* Zweckbindung
+
+<sup>1</sup> Der Kanton weist die Erträge aus der Mehrwertabgabe einer Spezialfinanzierung zu.
+
+<sup>2</sup> Zu Lasten der kantonalen Spezialfinanzierung gehen Entschädigungszahlungen der Gemeinden für materielle Enteignung bei Auszonungen, die der Richtplan in der Fassung vom 24. März 2015 vorsieht.
+
+<sup>3</sup> Im Übrigen verwenden der Kanton und die Gemeinden die Erträge entsprechend der Zweckbindung gemäss Bundesrecht.
+
+<sup>4</sup> Der Regierungsrat entscheidet über die Verwendung der Erträge des Kantons und der Gemeinderat über die Verwendung der Erträge der Gemeinde abschliessend.
+
+###### § 28g \* Spezialfinanzierung des Kantons
+
+<sup>1</sup> Die Verwaltungskosten des Kantons in Zusammenhang mit der Mehrwertabgabe werden der Spezialfinanzierung belastet.
+
+<sup>2</sup> Im Rahmen von Absatz 1 und von § 28f Abs. 2 ist eine Verschuldung der Spezialfinanzierung zulässig.
+
+<sup>3</sup> Die Spezialfinanzierung wird gemäss den Bestimmungen des Finanzrechts verzinst.
+
+###### § 28h \* Kompetenzen des Regierungsrats
+
+<sup>1</sup> Der Regierungsrat regelt durch Verordnung:
+
+- a) welche Frist für die Beschaffung einer landwirtschaftlichen Ersatzbaute zur Selbstbewirtschaftung als angemessen gilt, deren Kosten gemäss Art. 5 Abs. 1<sup>quater</sup> des Bundesgesetzes über die Raumplanung (Raumplanungsgesetz, RPG) vom 22. Juni 1979[^10] vom Planungsvorteil abgezogen werden dürfen,
+- b) für welchen Mehrwert wegen des ungünstigen Verhältnisses zum Erhebungsaufwand keine Mehrwertabgabe geschuldet ist (Art. 5 Abs. 1<sup>quinquies</sup> RPG),
+- c) die Einzelheiten über die Verwendung der Erträge der Mehrwertabgabe,
+- d) die Voraussetzungen für einen Aufschub des Bezugs der Abgabe.
+
+### 2.3.6. Förderung der Verfügbarkeit von Bauland \*
+
+###### § 28i \* Baupflicht
+
+<sup>1</sup> Bei einer Einzonung legt der Gemeinderat für die Überbauung des Grundstücks eine Frist fest, die mit dem Erschliessungsprogramm abgestimmt ist.
+
+<sup>2</sup> Für ein bereits eingezontes Grundstück kann der Gemeinderat eine Frist für die Überbauung festlegen, wenn das öffentliche Interesse es rechtfertigt. Ausgenommen sind Grundstücke, die voraussichtlich innert 15 Jahren für den Eigenbedarf eines Betriebs benötigt werden.
+
+<sup>3</sup> Der Gemeinderat verlängert die Frist, wenn die Einhaltung durch Rechtsmittelverfahren oder andere Umstände erheblich erschwert wird, welche die pflichtige Person nicht zu verantworten hat.
+
+###### § 28j \* Durchsetzung
+
+<sup>1</sup> Der Gemeinderat mahnt die pflichtige Person vor Ablauf der Frist.
+
+<sup>2</sup> Er erhebt nach unbenutztem Ablauf der Frist, und bei andauernder Verletzung der Baupflicht jedes Folgejahr erneut, eine Lenkungsabgabe von 2 % des steuerrechtlich massgebenden Grundstückverkehrswerts.
+
+<sup>3</sup> Er verwendet die Einnahmen gemäss den Bestimmungen über die Zweckbindung der Erträge aus der Mehrwertabgabe.
+
 ## 2.4. Plansicherung
 
 ###### § 29 Planungszonen
@@ -290,6 +386,14 @@ beschliesst:
 ###### § 30 Bausperre
 
 <sup>1</sup> Während der Erlass oder die Änderung von Nutzungsordnungen vorbereitet wird, kann die zuständige Behörde die Gesuche für die Bewilligung von Bauten und Anlagen in den von den neuen Plänen betroffenen Gebieten für die Dauer von höchstens 2 Jahren zurückstellen. Bewilligungen für Bauten und Anlagen dürfen nur erteilt werden, wenn feststeht, dass diese die Verwirklichung der neuen Pläne nicht erschweren.
+
+###### § 30a \* Umsetzung des Richtplans
+
+<sup>1</sup> Die Gemeinden passen innert einer Frist von fünf Jahren den allgemeinen Nutzungsplan an, wenn er den Richtplan verletzt. Abweichungen sind zulässig, wenn sie sachlich gerechtfertigt und untergeordneter Natur sind.
+
+<sup>2</sup> Der Regierungsrat kann die Frist verlängern.
+
+<sup>3</sup> Der Gemeinderat erlässt eine Planungszone oder verfügt eine Bausperre, wenn ein Bauvorhaben den Richtplan verletzt und der Nutzungsplan anpassungsbedürftig ist.
 
 ###### § 31 Anrechnung von Fristen
 
@@ -370,7 +474,7 @@ beschliesst:
 
 ###### § 40 Natur-, Heimat- und Ortsbildschutz \*
 
-<sup>1</sup> Die Erhaltung, die Pflege und die Gestaltung von Landschaften, von Gebieten und Objekten des Natur- und Heimatschutzes sowie von Ortsbildern und Aussichtspunkten sind Sache des Kantons und der Gemeinden. Für diese Schutzobjekte treffen sie insbesondere Massnahmen, um[^8] \*
+<sup>1</sup> Die Erhaltung, die Pflege und die Gestaltung von Landschaften, von Gebieten und Objekten des Natur- und Heimatschutzes sowie von Ortsbildern und Aussichtspunkten sind Sache des Kantons und der Gemeinden. Für diese Schutzobjekte treffen sie insbesondere Massnahmen, um[^11] \*
 
 - a) die einheimischen Pflanzen- und Tierarten zu erhalten, ihre Lebensräume zu bewahren, zu fördern und wo nötig neu zu schaffen;
 - b) den natürlichen Landschaftshaushalt und den ökologischen Ausgleich zu ermöglichen, wobei regionale Gegebenheiten und die Interessen der landwirtschaftlichen Nutzung zu berücksichtigen sind;
@@ -379,24 +483,24 @@ beschliesst:
 - e) die landschaftlich und biologisch bedeutenden Auengebiete des Kantons zu erhalten oder wiederherzustellen;
 - f) Ortsbilder entsprechend ihrer Bedeutung zu bewahren und Siedlungen so zu gestalten, dass eine gute Gesamtwirkung entsteht.
 
-<sup>2</sup> Zu schützen sind namentlich folgende Lebensräume:[^9]
+<sup>2</sup> Zu schützen sind namentlich folgende Lebensräume:[^12]
 
 - a) naturnahe fliessende oder stehende Gewässer, eingeschlossen Kleingewässer, Quellen, Tuffsteingebiete, Ufer und ihre Vegetation, Schilfbestände und Röhrichte sowie feuchte Mager- und Streuwiesen, Moore und Moorwiesen;
 - b) Trockenstandorte und trockene Magerwiesen, Feld- und Ufergehölze, Hecken und Gebüschgruppen;
 - c) seltene Waldgesellschaften und andere besonders wertvolle Waldbestandteile.
 
-<sup>3</sup> Zur Erfüllung dieser Aufgaben treffen Kanton und Gemeinden die erforderlichen Massnahmen, indem sie insbesondere[^10]
+<sup>3</sup> Zur Erfüllung dieser Aufgaben treffen Kanton und Gemeinden die erforderlichen Massnahmen, indem sie insbesondere[^13]
 
 - a) Schutzzonen ausscheiden;
 - b) Vorschriften oder Verfügungen über den Schutz, die Gestaltung und den Unterhalt von Schutzobjekten erlassen;
 - c) Vereinbarungen über die Bewirtschaftung und die Erhaltung abschliessen;
 - d) die Kosten für den Schutz, die Gestaltung und den Unterhalt von Schutzobjekten ganz oder teilweise übernehmen.
 
-<sup>4</sup> Der Kanton sorgt für die langfristige Überwachung der Entwicklung der Pflanzen- und Tierwelt.[^11]
+<sup>4</sup> Der Kanton sorgt für die langfristige Überwachung der Entwicklung der Pflanzen- und Tierwelt.[^14]
 
 <sup>5</sup> Kanton und Gemeinden tragen die Kosten ihrer Schutz- und Bewirtschaftungsmassnahmen. Der Grosse Rat legt die sachgemässe Aufteilung zwischen Kanton und Gemeinden fest.
 
-<sup>6</sup> Der Grosse Rat regelt die Einzelheiten durch Dekret.[^12]
+<sup>6</sup> Der Grosse Rat regelt die Einzelheiten durch Dekret.[^15]
 
 ###### § 40a \* Ökologischer Ausgleich
 
@@ -408,7 +512,7 @@ beschliesst:
 
 ###### § 40b \* Schutz der Kulturgüter
 
-<sup>1</sup> Die Erhaltung und Pflege von Kulturgütern (Baudenkmälern, beweglichen Kulturgütern und archäologischen Hinterlassenschaften) richtet sich nach den Bestimmungen des Kulturgesetzes (KG) vom 31. März 2009[^13]. Vorbehalten sind die Bestimmungen über die Raumentwicklung und Enteignung.
+<sup>1</sup> Die Erhaltung und Pflege von Kulturgütern (Baudenkmälern, beweglichen Kulturgütern und archäologischen Hinterlassenschaften) richtet sich nach den Bestimmungen des Kulturgesetzes (KG) vom 31. März 2009[^16]. Vorbehalten sind die Bestimmungen über die Raumentwicklung und Enteignung.
 
 ###### § 41 Materialabbau
 
@@ -1177,7 +1281,7 @@ beschliesst:
 
 <sup>2</sup> Die Pflicht zum Ersatz des durch diese Eingriffe verursachten Schadens richtet sich nach den Vorschriften über die Enteignung.
 
-###### § 127 Gewässerraum[^14] \*
+###### § 127 Gewässerraum[^17] \*
 
 <sup>1</sup> Als Gewässerraum wird das Gewässer mit seinen Uferstreifen bezeichnet. Die Breite des Uferstreifens beträgt: \*
 
@@ -1410,7 +1514,9 @@ beschliesst:
 
 ###### § 153 \* Einigungsverhandlung, Einigungsvertrag
 
-<sup>1</sup> Das Spezialverwaltungsgericht oder die Abteilungspräsidentin beziehungsweise der Abteilungspräsident versucht zunächst, eine Einigung zwischen Enteigner und Enteigneten über die Einwendungen gegen die Enteignung, über Planänderungsbegehren, Entschädigungsforderungen und die weiteren Begehren herbeizuführen. Gelingt sie, so hat das unterzeichnete Einigungsprotokoll die Wirkung eines rechtskräftigen Entscheids. Die gleiche Wirkung kommt dem während des Verfahrens abgeschlossenen schriftlichen Enteignungsvertrag zu. \*
+<sup>1</sup> Das Spezialverwaltungsgericht oder die Abteilungspräsidentin beziehungsweise der Abteilungspräsident versucht zunächst, eine Einigung zwischen Enteigner und Enteigneten über die Einwendungen gegen die Enteignung, über Planänderungsbegehren, Entschädigungsforderungen und die weiteren Begehren herbeizuführen. Gelingt die Einigung, hat das unterzeichnete Einigungsprotokoll die Wirkung eines rechtskräftigen Entscheids. \*
+
+<sup>2</sup> Dem schriftlichen Enteignungsvertrag, der aussergerichtlich abgeschlossen und von der Abteilungspräsidentin oder vom Abteilungspräsidenten genehmigt wird, kommt ebenfalls die Wirkung eines rechtskräftigen Entscheids zu. Die Genehmigung setzt voraus, dass ein Enteignungstitel vorliegt und die rechtlichen Voraussetzungen für die Durchführung einer Enteignung gegeben sind. \*
 
 ###### § 154 Entscheid
 
@@ -1456,7 +1562,7 @@ beschliesst:
 
 <sup>1</sup> Wird durch die Errichtung von Bauten oder Anlagen ohne Bewilligung, unter Verletzung einer solchen oder auf andere Weise ein unrechtmässiger Zustand geschaffen, so können die Einstellung der Arbeiten, die Einreichung eines Baugesuches sowie die Herstellung des rechtmässigen Zustandes, insbesondere die Beseitigung oder Änderung der rechtswidrigen Bauten oder Anlagen angeordnet werden.
 
-<sup>2</sup> Die Vollstreckung von Verfügungen richtet sich nach der Gesetzgebung über die Verwaltungsrechtspflege[^15].
+<sup>2</sup> Die Vollstreckung von Verfügungen richtet sich nach der Gesetzgebung über die Verwaltungsrechtspflege[^18].
 
 ###### § 160 Verwaltungsstrafen
 
@@ -1474,7 +1580,7 @@ beschliesst:
 
 <sup>1</sup> Die Verwaltungsstrafe kann für sich oder neben Massnahmen des Verwaltungszwanges angeordnet werden.
 
-<sup>2</sup> Im Übrigen finden die Bestimmungen des allgemeinen Teils des Schweizerischen Strafgesetzbuches[^16] Anwendung.
+<sup>2</sup> Im Übrigen finden die Bestimmungen des allgemeinen Teils des Schweizerischen Strafgesetzbuches[^19] Anwendung.
 
 ###### § 162 Strafverfahren
 
@@ -1491,18 +1597,18 @@ beschliesst:
 <sup>1</sup> Im Grundbuch sind anmerken zu lassen: \*
 
 - a) \* durch den Gemeinderat, das zuständige Departement oder den Grundeigentümer:
-  -  Bedingungen und Auflagen, die gestützt auf das Raumplanungs-, Umweltschutz- und Baurecht verfügt werden (wie Verfügungsbeschränkungen, Nutzungsverschiebungen, Zweckentfremdungs-, Abparzellierungs- und Aufteilungsverbote, Reverse, Abbruchverpflichtungen, Begrenzung der Parkfelderzahl usw.),
+  -  Bedingungen und Auflagen, die gestützt auf das Raumplanungs-, Umweltschutz- und Baurecht verfügt werden, wie namentlich Abbruchverpflichtungen, Abparzellierungs- und Aufteilungsverbote, Baupflichten, Begrenzung der Parkfelderzahl, Mehrwertabgabepflichten (§ 28b Abs. 2), Nutzungsverschiebungen, Reverse, Verfügungsbeschränkungen, Vorgaben an die Erschliessung und Zweckentfremdungsverbote,
   -  Verleihungen,
   -  Nutzungsbeschränkungen, die in öffentlich-rechtlichen Verträgen vereinbart werden (wie öffentliche Wegrechte, Wegkreuze usw.);
 - b) durch das durchführende Organ: Landumlegungen und Grenzbereinigungen;
 - c) \* durch den Enteigner: der Enteignungsbann.
 - d) \* …
 
-<sup>2</sup> Der Regierungsrat kann auf dem Verordnungsweg gemäss Art. 962 ZGB[^17] weitere Anmerkungen im Grundbuch vorsehen. \*
+<sup>2</sup> Der Regierungsrat kann auf dem Verordnungsweg gemäss Art. 962 ZGB[^20] weitere Anmerkungen im Grundbuch vorsehen. \*
 
 ###### § 164 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat in Kraft gesetzt[^18].
+<sup>1</sup> Dieses Gesetz wird nach der Annahme durch das Volk vom Regierungsrat in Kraft gesetzt[^21].
 
 ###### § 164a \* Ausführungsbestimmungen
 
@@ -1510,34 +1616,34 @@ beschliesst:
 
 ###### § 165 Ausführung von Bundesrecht
 
-<sup>1</sup> Der Grosse Rat ist ermächtigt, dieses Gesetz ändernde oder ergänzende Bestimmungen über die Organisation und das Verfahren zu erlassen, soweit dies zur Ausführung von Vorschriften des Bundes auf dem Gebiet der Raumentwicklung, des Umwelt- oder des Natur- und Heimatschutzes erforderlich ist und dabei keine erhebliche Entscheidungsfreiheit besteht.[^19]
+<sup>1</sup> Der Grosse Rat ist ermächtigt, dieses Gesetz ändernde oder ergänzende Bestimmungen über die Organisation und das Verfahren zu erlassen, soweit dies zur Ausführung von Vorschriften des Bundes auf dem Gebiet der Raumentwicklung, des Umwelt- oder des Natur- und Heimatschutzes erforderlich ist und dabei keine erhebliche Entscheidungsfreiheit besteht.[^22]
 
 ###### § 166 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Durch dieses Gesetz werden aufgehoben:
 
-- a) das Baugesetz des Kantons Aargau vom 2. Februar 1971[^20];
-- b) § 4 des Gesetzes über den Bau, den Unterhalt und die Finanzierung der National- und Kantonsstrassen sowie über den Vollzug des Strassenverkehrsrechts (Strassenbaugesetz) vom 17. März 1969[^21];
-- c) das Gesetz über die Lagerung und Beseitigung von ausgedienten Fahrzeugen vom 17. August 1976[^22];
-- d) §§ 8 und 9 des Gesetzes über die Förderung des Baues von Alters-, Invaliden- und Familienwohnungen sowie die Regional- und Ortsplanung vom 14. Januar 1969[^23];
-- e) die Normalbauordnung vom 21. März 1972[^24];
-- f) das Dekret über das Verfahren bei Landumlegungen und Grenzbereinigungen in Baugebieten vom 9. Oktober 1974[^25];
-- g) das Dekret über das Verfahren vor der Schätzungskommission nach Baugesetz und nach Gewässerschutzgesetz vom 22. Februar 1972[^26];
-- h) \* §§ 15 und 47 des Einführungsgesetzes zum eidgenössischen Gewässerschutzgesetz (EG GSchG) vom 11. Januar 1977[^27].
+- a) das Baugesetz des Kantons Aargau vom 2. Februar 1971[^23];
+- b) § 4 des Gesetzes über den Bau, den Unterhalt und die Finanzierung der National- und Kantonsstrassen sowie über den Vollzug des Strassenverkehrsrechts (Strassenbaugesetz) vom 17. März 1969[^24];
+- c) das Gesetz über die Lagerung und Beseitigung von ausgedienten Fahrzeugen vom 17. August 1976[^25];
+- d) §§ 8 und 9 des Gesetzes über die Förderung des Baues von Alters-, Invaliden- und Familienwohnungen sowie die Regional- und Ortsplanung vom 14. Januar 1969[^26];
+- e) die Normalbauordnung vom 21. März 1972[^27];
+- f) das Dekret über das Verfahren bei Landumlegungen und Grenzbereinigungen in Baugebieten vom 9. Oktober 1974[^28];
+- g) das Dekret über das Verfahren vor der Schätzungskommission nach Baugesetz und nach Gewässerschutzgesetz vom 22. Februar 1972[^29];
+- h) \* §§ 15 und 47 des Einführungsgesetzes zum eidgenössischen Gewässerschutzgesetz (EG GSchG) vom 11. Januar 1977[^30].
 
 ###### § 167 Änderung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968[^28] wird wie folgt geändert:
+<sup>1</sup> Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968[^31] wird wie folgt geändert:
 
-*Text im betreffenden Erlass eingefügt.*[^29]
+*Text im betreffenden Erlass eingefügt.*[^32]
 
-<sup>2</sup> Das Gesetz über die Förderung des Baues von Alters-, Invaliden- und Familienwohnungen sowie die Regional- und Ortsplanung vom 14. Januar 1969[^30], mit Abänderung vom 22. August 1972, wird wie folgt geändert:
+<sup>2</sup> Das Gesetz über die Förderung des Baues von Alters-, Invaliden- und Familienwohnungen sowie die Regional- und Ortsplanung vom 14. Januar 1969[^33], mit Abänderung vom 22. August 1972, wird wie folgt geändert:
 
-*Text im betreffenden Erlass eingefügt.*[^31]
+*Text im betreffenden Erlass eingefügt.*[^34]
 
-<sup>3</sup> Das Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz (EG GSchG) vom 11. Januar 1977[^32] wird wie folgt geändert:
+<sup>3</sup> Das Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz (EG GSchG) vom 11. Januar 1977[^35] wird wie folgt geändert:
 
-*Text im betreffenden Erlass eingefügt.*[^33] \*
+*Text im betreffenden Erlass eingefügt.*[^36] \*
 
 ###### § 168 Wirkung auf bestehende Pläne
 
@@ -1563,11 +1669,16 @@ beschliesst:
 
 <sup>8</sup> Bis die Ausnützungsziffer nach bisherigem Recht durch einen interkantonal harmonisierten Baubegriff ersetzt und die vom Regierungsrat für die Anpassung der kommunalen Bau- und Nutzungsordnungen festgesetzte Frist abgelaufen ist, bleiben die Gemeinden befugt vorzusehen, dass Dach- und Untergeschosse bei der Berechnung der Ausnützungsziffer nicht berücksichtigt werden. \*
 
+<sup>9</sup> Kommunales Recht und vertragliche Vereinbarungen betreffend die Mehrwertabgabe, welche die Gemeinden vor Inkrafttreten der Rechtsänderung vom 20. September 2016 beschlossen haben, bleiben anwendbar für \*
+
+- a) Planungsmassnahmen, die der Kanton vor Inkrafttreten der Rechtsänderung genehmigt hat,
+- b) spätere Planungsmassnahmen, soweit sie kantonalem Recht nicht widersprechen.
+
 ###### § 170 Übergangsrecht zur Nutzungsplanung
 
 <sup>1</sup> Auf laufende kantonale Nutzungsplanungen ist das neue Recht anzuwenden.
 
-<sup>2</sup> Die Gemeinden können Grundstücke, die zur Anpassung an das Bundesgesetz über die Raumplanung[^34] von der Bauzone ausgeschlossen werden müssen, in eine Übergangszone einweisen, wenn sie nicht aus überwiegenden Interessen einer andern Zone zuzuordnen sind. Bauten und Anlagen sind nur nach Art. 24 des Bundesgesetzes über die Raumplanung[^35] zulässig. Die Eigentümer können frühestens 10 Jahre nach der Genehmigung des allgemeinen Nutzungsplans eine Überprüfung der Zoneneinteilung verlangen. \*
+<sup>2</sup> Die Gemeinden können Grundstücke, die zur Anpassung an das Bundesgesetz über die Raumplanung[^37] von der Bauzone ausgeschlossen werden müssen, in eine Übergangszone einweisen, wenn sie nicht aus überwiegenden Interessen einer andern Zone zuzuordnen sind. Bauten und Anlagen sind nur nach Art. 24 des Bundesgesetzes über die Raumplanung[^38] zulässig. Die Eigentümer können frühestens 10 Jahre nach der Genehmigung des allgemeinen Nutzungsplans eine Überprüfung der Zoneneinteilung verlangen. \*
 
 <sup>3</sup> Die bei Inkrafttreten dieses Gesetzes beim Grossen Rat hängigen Verfahren betreffend Genehmigung kommunaler Sondernutzungspläne werden nach bisherigem Recht zu Ende geführt.
 
@@ -1591,9 +1702,9 @@ i.V. Meier
 
 *Angenommen in der Volksabstimmung vom 6. Juni 1993, 23. November 1997, 28. November 1999.*
 
-*Inkrafttreten: 1. April 1994*[^36] *(mit Ausnahme der §§ 34 und 35)*[^37]
+*Inkrafttreten: 1. April 1994*[^39] *(mit Ausnahme der §§ 34 und 35)*[^40]
 
-*§§ 39, 40, 165 und 167 (mit Ausnahme von § 68 VRPG): 14. Juli 1993*[^38]
+*§§ 39, 40, 165 und 167 (mit Ausnahme von § 68 VRPG): 14. Juli 1993*[^41]
 
 *§ 34 Abs. 5 vom Bund genehmigt am 13. Dezember 1999.*
 
@@ -1833,6 +1944,25 @@ Bd. 14 S. 309
 | 20.10.2015 | 01.05.2016 | § 128 Abs. 1 | geändert | 2016/2-07 |
 | 20.10.2015 | 01.05.2016 | § 170 Abs. 2 | geändert | 2016/2-07 |
 | 13.09.2016 | 01.01.2017 | § 13 Abs. 3 | aufgehoben | 2016/7-11 |
+| 20.09.2016 | 01.05.2017 | § 11 | Titel geändert | 2017/4-04 |
+| 20.09.2016 | 01.05.2017 | § 11 Abs. 3 | eingefügt | 2017/4-04 |
+| 20.09.2016 | 01.05.2017 | Titel 2.3.5. | eingefügt | 2017/4-04 |
+| 20.09.2016 | 01.05.2017 | § 28a | eingefügt | 2017/4-04 |
+| 20.09.2016 | 01.05.2017 | § 28b | eingefügt | 2017/4-04 |
+| 20.09.2016 | 01.05.2017 | § 28c | eingefügt | 2017/4-04 |
+| 20.09.2016 | 01.05.2017 | § 28d | eingefügt | 2017/4-04 |
+| 20.09.2016 | 01.05.2017 | § 28e | eingefügt | 2017/4-04 |
+| 20.09.2016 | 01.05.2017 | § 28f | eingefügt | 2017/4-04 |
+| 20.09.2016 | 01.05.2017 | § 28g | eingefügt | 2017/4-04 |
+| 20.09.2016 | 01.05.2017 | § 28h | eingefügt | 2017/4-04 |
+| 20.09.2016 | 01.05.2017 | Titel 2.3.6. | eingefügt | 2017/4-04 |
+| 20.09.2016 | 01.05.2017 | § 28i | eingefügt | 2017/4-04 |
+| 20.09.2016 | 01.05.2017 | § 28j | eingefügt | 2017/4-04 |
+| 20.09.2016 | 01.05.2017 | § 30a | eingefügt | 2017/4-04 |
+| 20.09.2016 | 01.05.2017 | § 153 Abs. 1 | geändert | 2017/4-04 |
+| 20.09.2016 | 01.05.2017 | § 153 Abs. 2 | eingefügt | 2017/4-04 |
+| 20.09.2016 | 01.05.2017 | § 163 Abs. 1, lit. a), 1. | geändert | 2017/4-04 |
+| 20.09.2016 | 01.05.2017 | § 169 Abs. 9 | eingefügt | 2017/4-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1861,6 +1991,8 @@ Bd. 14 S. 309
 | § 10 Abs. 4 | 10.03.2009 | 01.01.2010 | aufgehoben | 2009 S. 237 |
 | § 10 Abs. 5 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 10 Abs. 6 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
+| § 11 | 20.09.2016 | 01.05.2017 | Titel geändert | 2017/4-04 |
+| § 11 Abs. 3 | 20.09.2016 | 01.05.2017 | eingefügt | 2017/4-04 |
 | § 12a | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 237 |
 | § 13 | 10.03.2009 | 01.01.2010 | totalrevidiert | 2009 S. 237 |
 | § 13 Abs. 3 | 13.09.2016 | 01.01.2017 | aufgehoben | 2016/7-11 |
@@ -1882,6 +2014,19 @@ Bd. 14 S. 309
 | § 26 | 10.03.2009 | 01.01.2010 | totalrevidiert | 2009 S. 237 |
 | § 27 | 10.03.2009 | 01.01.2010 | totalrevidiert | 2009 S. 237 |
 | § 28 | 10.03.2009 | 01.01.2010 | totalrevidiert | 2009 S. 237 |
+| Titel 2.3.5. | 20.09.2016 | 01.05.2017 | eingefügt | 2017/4-04 |
+| § 28a | 20.09.2016 | 01.05.2017 | eingefügt | 2017/4-04 |
+| § 28b | 20.09.2016 | 01.05.2017 | eingefügt | 2017/4-04 |
+| § 28c | 20.09.2016 | 01.05.2017 | eingefügt | 2017/4-04 |
+| § 28d | 20.09.2016 | 01.05.2017 | eingefügt | 2017/4-04 |
+| § 28e | 20.09.2016 | 01.05.2017 | eingefügt | 2017/4-04 |
+| § 28f | 20.09.2016 | 01.05.2017 | eingefügt | 2017/4-04 |
+| § 28g | 20.09.2016 | 01.05.2017 | eingefügt | 2017/4-04 |
+| § 28h | 20.09.2016 | 01.05.2017 | eingefügt | 2017/4-04 |
+| Titel 2.3.6. | 20.09.2016 | 01.05.2017 | eingefügt | 2017/4-04 |
+| § 28i | 20.09.2016 | 01.05.2017 | eingefügt | 2017/4-04 |
+| § 28j | 20.09.2016 | 01.05.2017 | eingefügt | 2017/4-04 |
+| § 30a | 20.09.2016 | 01.05.2017 | eingefügt | 2017/4-04 |
 | § 32 Abs. 1 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 32 Abs. 1, lit. b) | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 32 Abs. 2 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
@@ -2039,6 +2184,8 @@ Bd. 14 S. 309
 | § 152 Abs. 1, lit. a) | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 153 | 10.03.2009 | 01.01.2010 | totalrevidiert | 2009 S. 237 |
 | § 153 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 153 Abs. 1 | 20.09.2016 | 01.05.2017 | geändert | 2017/4-04 |
+| § 153 Abs. 2 | 20.09.2016 | 01.05.2017 | eingefügt | 2017/4-04 |
 | § 154 Abs. 1 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 154 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 155 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
@@ -2053,6 +2200,7 @@ Bd. 14 S. 309
 | § 163 Abs. 1 | 24.05.2011 | 01.01.2012 | geändert | 2011/6-07 |
 | § 163 Abs. 1, lit. a) | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 163 Abs. 1, lit. a) | 24.05.2011 | 01.01.2012 | geändert | 2011/6-07 |
+| § 163 Abs. 1, lit. a), 1. | 20.09.2016 | 01.05.2017 | geändert | 2017/4-04 |
 | § 163 Abs. 1, lit. c) | 24.05.2011 | 01.01.2012 | geändert | 2011/6-07 |
 | § 163 Abs. 1, lit. d) | 31.03.2009 | 01.01.2010 | aufgehoben | 2009 S. 304 |
 | § 163 Abs. 2 | 24.05.2011 | 01.01.2012 | geändert | 2011/6-07 |
@@ -2065,6 +2213,7 @@ Bd. 14 S. 309
 | § 169 Abs. 6 | 31.08.1999 | 01.01.2000 | geändert | 1999 S. 387 |
 | § 169 Abs. 7 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 169 Abs. 8 | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 237 |
+| § 169 Abs. 9 | 20.09.2016 | 01.05.2017 | eingefügt | 2017/4-04 |
 | § 170 Abs. 2 | 20.10.2015 | 01.05.2016 | geändert | 2016/2-07 |
 | § 170 Abs. 5 | 10.03.2009 | 01.01.2010 | aufgehoben | 2009 S. 237 |
 | § 171 | 26.06.2007 | 01.01.2008 | eingefügt | 2007 S. 335 |
@@ -2076,34 +2225,37 @@ Bd. 14 S. 309
 [^5]: SR 725.11
 [^6]: SR 814.01
 [^7]: SR 814.20
-[^8]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370)
-[^9]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370)
-[^10]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370)
+[^8]: SAR 171.100
+[^9]: SR 210
+[^10]: SR 700
 [^11]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370)
 [^12]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370)
-[^13]: SAR 495.200
-[^14]: Inkrafttreten für Gebiete ausserhalb der Bauzonen: 1. Januar 2017 (AGS 2016/2-7)
-[^15]: SAR 271.200
-[^16]: SR 311.0
-[^17]: SR 210
-[^18]: In Kraft seit 1. April 1994 (AGS Bd. 14 S. 454).
-[^19]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
-[^20]: AGS Bd. 8 S. 125; Bd. 10 S. 319; Bd. 11 S. 403
-[^21]: SAR 751.100
-[^22]: AGS Bd. 9 S. 402
-[^23]: SAR 873.700
-[^24]: AGS Bd. 8 S. 227
-[^25]: AGS Bd. 8 S. 743
-[^26]: AGS Bd. 8 S. 250
-[^27]: AGS Bd. 9 S. 529; aufgehoben (AGS 2008 S. 201)
-[^28]: AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
-[^29]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
-[^30]: SAR 873.700
-[^31]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
-[^32]: AGS Bd. 9 S. 529; aufgehoben (AGS 2008 S. 201)
-[^33]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
-[^34]: SR 700
-[^35]: SR 700
-[^36]: RRB vom 14. Juli 1993 (AGS Bd. 14 S. 454).
-[^37]: RRB vom 16. Februar 1994 (AGS Bd. 14 S. 566).
-[^38]: RRB vom 16. Juni 1993 (AGS Bd. 14 S. 370).
+[^13]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370)
+[^14]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370)
+[^15]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370)
+[^16]: SAR 495.200
+[^17]: Inkrafttreten für Gebiete ausserhalb der Bauzonen: 1. Januar 2017 (AGS 2016/2-7)
+[^18]: SAR 271.200
+[^19]: SR 311.0
+[^20]: SR 210
+[^21]: In Kraft seit 1. April 1994 (AGS Bd. 14 S. 454).
+[^22]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
+[^23]: AGS Bd. 8 S. 125; Bd. 10 S. 319; Bd. 11 S. 403
+[^24]: SAR 751.100
+[^25]: AGS Bd. 9 S. 402
+[^26]: SAR 873.700
+[^27]: AGS Bd. 8 S. 227
+[^28]: AGS Bd. 8 S. 743
+[^29]: AGS Bd. 8 S. 250
+[^30]: AGS Bd. 9 S. 529; aufgehoben (AGS 2008 S. 201)
+[^31]: AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
+[^32]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
+[^33]: SAR 873.700
+[^34]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
+[^35]: AGS Bd. 9 S. 529; aufgehoben (AGS 2008 S. 201)
+[^36]: In Kraft seit 14. Juli 1993 (AGS Bd. 14 S. 370).
+[^37]: SR 700
+[^38]: SR 700
+[^39]: RRB vom 14. Juli 1993 (AGS Bd. 14 S. 454).
+[^40]: RRB vom 16. Februar 1994 (AGS Bd. 14 S. 566).
+[^41]: RRB vom 16. Juni 1993 (AGS Bd. 14 S. 370).
