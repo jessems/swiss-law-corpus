@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.71"
 title: "Règlement d'exécution de la loi sur la prostitution et la pornographie"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/63006/fr"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/63007/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11981"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ d'exécution de la loi sur la prostitution et la pornographie
 
 État au
 er
-1 janvier 2017
+1 mai 2017
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur la prostitution et la pornographie (LProst), du 30 août 20161) ;
@@ -32,11 +32,11 @@ CHAPITRE PREMIER
 Organisation
 Organisation
 
-Article premier 1Le Département de l'économie et de l'action sociale (ciaprès : le département) est chargé de l'application de la loi.
+Article premier2) 1Le Département de l'économie et de l'action sociale (ciaprès : le département) est chargé de l'application de la loi.
 2
 
-L'office de contrôle, rattaché au service de l'emploi (ci-après : l'office), est
-l'organe d'exécution du département.
+L'office des relations et des conditions de travail, rattaché au service de
+l'emploi (ci-après : l'ORCT), est l'organe d'exécution du département.
 3
 
 Le service de la consommation et des affaires vétérinaires effectue les tâches
@@ -59,16 +59,12 @@ g) institutions privées intéressées.
 Ses membres sont indemnisés conformément à l'arrêté concernant les
 indemnités de présence et de déplacement des membres des commissions
 administratives, consultatives, d'examens ou d'experts, du 26 décembre
-19722).
+19723).
 3
 
 Elle peut faire appel à des représentants d'autres services ou entités
 administratives, voire à des personnes externes pour l'étude de questions
 particulières.
-2. fonctionnement
-
-Art. 3 1La cellule de coordination est présidée par le chef de l’office et son
-secrétariat est assuré par l’office.
 
 o
 
@@ -76,11 +72,18 @@ FO 2016 N 50
 1)
 RSN 941.70
 2)
+er
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
+3)
 RSN 152.72
 
 1
 
 941.71
+2. fonctionnement
+
+Art. 34) 1La cellule de coordination est présidée par le chef de l’office et son
+secrétariat est assuré par l’ORCT.
 2
 
 Elle se réunit aussi souvent que nécessaire, mais au moins une fois par
@@ -99,13 +102,14 @@ LProst est de deux et la durée minimale du contrat de bail est d'une année.
 
 Prévention
 
-Art. 5 La personne responsable d'un salon ou d'une agence d'escorte doit
+Art. 55) La personne responsable d'un salon ou d'une agence d'escorte doit
 mettre à disposition du matériel de prévention gratuitement et de manière
-visible. L’office établit la liste du matériel devant être mis à disposition.
+visible. L’ORCT établit la liste du matériel devant être mis à disposition.
 
 Établissements
 Art. 6 Le fait qu'une activité de prostitution est exercée dans les locaux d’un
-publics spécialisés établissement public spécialisé doit être clairement reconnaissable depuis
+publics spécialisés
+établissement public spécialisé doit être clairement reconnaissable depuis
 1. signalisation
 l'extérieur du bâtiment. L'indication que l'accès est interdit aux mineurs doit
 des
@@ -130,46 +134,57 @@ responsable
 Art. 9 Si une personne morale entend exploiter un établissement public
 spécialisé, la personne responsable est celle annoncée en application de
 l'article 12, alinéa 2 de la loi sur la police du commerce (LPCom), du 18 février
-20143).
+20146).
 
 Tenue du registre
 par la personne
 responsable
 
-Art. 10
+Art. 107)
 
 1
 
-Le registre doit être tenu dans la forme prescrite par l'office.
+Le registre doit être tenu dans la forme prescrite par l'ORCT.
 
 2
 
 Les inscriptions portées au registre sont communiquées mensuellement à
-l'office, au plus tard le 10 du mois suivant.
+l'ORCT, au plus tard le 10 du mois suivant.
 3
 
 Les données inscrites au registre doivent être conservées pendant six mois
 après la cessation de l'activité. Elles doivent ensuite être détruites.
 
+4)
+5)
+6)
+7)
+
+2
+
+er
+
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
+er
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
+RSN 941.01
+er
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
+
+941.70
 CHAPITRE 3
 Procédure et émoluments
-Préavis de l'office
+Préavis de l'ORCT Art. 118)
 
-Art. 11 1Le préavis que l'office est appelé à délivrer en application de l'article
-14, alinéa 2 LProst porte sur le respect de la législation sur la prostitution et la
-pornographie, notamment de l'article 10 LProst.
+1
+
+Le préavis que l'ORCT est appelé à délivrer en application de
+l'article 14, alinéa 2 LProst porte sur le respect de la législation sur la
+prostitution et la pornographie, notamment de l'article 10 LProst.
 2
 
 Le préavis lie le service de la consommation et des affaires vétérinaires s'il est
 négatif.
-
-3)
-
-2
-
-RSN 941.01
-
-941.70
 Procédure
 d'annonce
 
@@ -181,23 +196,22 @@ alinéa 3 LProst.
 Protection des
 données
 
-Art. 13 L’office doit détruire les données collectées en application de l'article
-13 LProst lorsqu’elles ne sont plus nécessaires, mais au plus tard deux ans
-après la cessation de l'activité.
+Art. 139) L’ORCT doit détruire les données collectées en application de
+l'article 13 LProst lorsqu’elles ne sont plus nécessaires, mais au plus tard deux
+ans après la cessation de l'activité.
 
 Information
 
-Art. 14 L'office remet à la personne qui s'annonce conformément à l'article 12
-LProst des informations portant notamment sur les questions liées aux risques
-sanitaires inhérents à son activité et comprenant l’indication de contacts à
-disposition en cas de besoin de soutien lié à un problème socio-sanitaire ou à
-une reconversion. La personne reçoit également des informations concernant
-les prescriptions liées aux assurances sociales.
+Art. 1410) L'ORCT remet à la personne qui s'annonce conformément à l'article
+12 LProst des informations portant notamment sur les questions liées aux
+risques sanitaires inhérents à son activité et comprenant l’indication de
+contacts à disposition en cas de besoin de soutien lié à un problème sociosanitaire ou à une reconversion. La personne reçoit également des
+informations concernant les prescriptions liées aux assurances sociales.
 
 Autorisation
 1. demande
 
-Art. 15 1Lorsque la demande est déposée par une personne physique, elle
+Art. 1511) 1Lorsque la demande est déposée par une personne physique, elle
 doit comprendre une copie d'une pièce d'identité, de son titre de séjour si elle
 n'est pas de nationalité suisse, d'un extrait du casier judiciaire, du certificat
 AVS et du contrat de bail.
@@ -210,12 +224,12 @@ nationalité suisse et d'un extrait du casier judiciaire.
 3
 
 La demande doit être adressée au service de la consommation et des affaires
-vétérinaires si elle porte sur un établissement public spécialisé et à l'office
+vétérinaires si elle porte sur un établissement public spécialisé et à l'ORCT
 dans les autres cas.
 2. examen
 
-Art. 16 L'office instruit la demande; il peut notamment procéder à une vision
-locale.
+Art. 1612) L'ORCT instruit la demande; il peut notamment procéder à une
+vision locale.
 
 Émoluments
 
@@ -231,28 +245,42 @@ Les émoluments perçus par le service de la consommation et des affaires
 vétérinaires dans le cadre de la procédure d'octroi des autorisations des
 établissements publics sont réservés.
 
+8)
+
+er
+
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
+er
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
+10)
+er
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
+11)
+er
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
+12)
+er
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
+9)
+
+3
+
+941.71
 CHAPITRE 4
 Dispositions finales
 Modification du
 droit en vigueur
 
 Art. 18 Le règlement d'exécution des lois sur la police du commerce et sur les
-établissements publics (RELPComEP), du 17 décembre 20144), est modifié
+établissements publics (RELPComEP), du 17 décembre 201413), est modifié
 comme suit :
 Art. 18, al. 1, let. l (nouvelle)
 l) prostitution.
 
-4)
-
-RSN 941.010
-
-3
-
-941.71
 Abrogation
 
 Art. 19 Le règlement d'exécution de la loi sur la prostitution et la pornographie
-(ReLProst), du 26 juin 20065), est abrogé.
+(ReLProst), du 26 juin 200614), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -268,8 +296,10 @@ Le présent règlement entre en vigueur le 1er janvier 2017.
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-5)
+13)
+14)
 
 4
 
+RSN 941.010
 FO 2006 N° 48
