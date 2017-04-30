@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.111"
 title: "Jagdverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/100522/de"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/100526/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19601"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 922.111
 
 Jagdverordnung (JaV)
-vom 26.02.2003 (Stand 01.01.2016)
+vom 26.02.2003 (Stand 01.05.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 7 Absatz 4 und Artikel 34 des Gesetzes vom 25. März 2002
@@ -155,13 +155,13 @@ Verbotene Selbsthilfemassnahmen
 1
 Verboten ist
 a
-b
+b*
 c
 d
 
 die Ausübung der Selbsthilfe in Gebieten mit Jagdverbot und im Walde,
-bei Türkentauben, Staren, Amseln und Wachholderdrosseln das Erlegen
-während der Zeit vom 1. März bis 15. Juni,
+bei Türkentauben, Staren und Amseln das Erlegen während der Zeit vom
+1. März bis 15. Juni,
 bei Fuchs, Dachs, Stein- und Baummarder sowie Waschbär das Erlegen
 ausserhalb des Umkreises von 100 Metern um bewohnte Gebäude und
 das Einfangen ausserhalb von Gebäuden und Vordächern,
@@ -182,6 +182,9 @@ Anhang 1 zu dieser Verordnung legt für jede Patentart die jagdbaren Tierarten, 
 
 Die Volkswirtschaftsdirektion kann jeweils für eine Jagdsaison und für einzelne, untragbar hohe Bestände aufweisende Wildräume die Wildschweinjagd bis
 Ende Februar verlängern, wenn die KJW dies gestützt auf die Ziele und Massnahmen der Jagdplanung beantragt.
+3
+
+Sie kann jeweils für eine Jagdsaison in Gebieten mit untragbarer Wildschadensituation die Ansitzjagd auf Rehwild an Donnerstagen erlauben. *
 Art. 11
 Schutz Milch tragender Muttertiere, Fehlabschüsse
 1
@@ -209,6 +212,10 @@ von ihren Jungtieren begleitete Gämsgeissen, Hirschkühe oder Wildschweinbachen
 die zeit- und fachgerechte Nachsuche unterlässt,
 Wildtieren unnötige Qualen zufügt.
 
+5
+
+922.111
+
 3.2 Beschränkungen der Jagd
 Art. 13
 
@@ -217,15 +224,11 @@ Zeitliche Beschränkungen
 1
 An folgenden Tagen darf nicht gejagt werden:
 a
-
-Sonntagen
-
-5
 b
 c
 d
 
-922.111
+Sonntagen
 Neujahrstag und 2. Januar,
 Weihnachten und 26. Dezember,
 Schontagen gemäss Anhang 1
@@ -238,6 +241,11 @@ Die Schussabgabe ist nur bei genügender Sicht eine Stunde vor Sonnenaufgang bis
 
 Ab dem 16. November ist die Schussabgabe bei genügender Sicht von 05.00
 Uhr bis 21.00 Uhr gestattet. *
+2a
+
+Vom 2. August bis 31. Oktober ist die Schussabgabe auf der Ansitzjagd auf
+Wildschweine bei genügender Sicht bis zwei Stunden nach Sonnenuntergang
+gestattet. *
 3
 
 Vorbehalten bleibt der Nachtansitz. 1)
@@ -260,16 +268,6 @@ Militärische und andere Betretungsverbote sind zu beachten.
 
 Auf der neuenburgischen Wasserfläche des Bielersees ist die Jagd allen im
 Kanton Bern Jagdberechtigten gestattet.
-4
-
-Die Ausübung der Jagd mit einer Jagdbewilligung für Fuchs, Dachs, Steinmarder, Marderhund oder Waschbär ist mit Einwilligung der Bewohnerinnen
-und Bewohner der betroffenen ständig bewohnten Gebäude auch innerhalb der
-Hundertmetergrenze nach Absatz 1 Buchstabe c gestattet. *
-Art. 16
-Ausnahmen
-1
-Für die Nachsuche, die Abgabe eines Fangschusses sowie für die Behändigung verendeten oder rechtmässig erlegten Wildes gelten weder zeitliche noch
-örtliche Beschränkungen.
 1)
 2)
 
@@ -280,6 +278,16 @@ BSG 922.63
 
 6
 
+4
+
+Die Ausübung der Jagd mit einer Jagdbewilligung für Fuchs, Dachs, Steinmarder, Marderhund oder Waschbär ist mit Einwilligung der Bewohnerinnen
+und Bewohner der betroffenen ständig bewohnten Gebäude auch innerhalb der
+Hundertmetergrenze nach Absatz 1 Buchstabe c gestattet. *
+Art. 16
+Ausnahmen
+1
+Für die Nachsuche, die Abgabe eines Fangschusses sowie für die Behändigung verendeten oder rechtmässig erlegten Wildes gelten weder zeitliche noch
+örtliche Beschränkungen.
 2
 
 Die Wildhüterin oder der Wildhüter ist über Handlungen nach Absatz 1, die innerhalb der geltenden Beschränkungen stattfinden, unverzüglich zu benachrichtigen.
@@ -318,33 +326,39 @@ Fachleuten beiziehen.
 Die Mitglieder der Expertengruppe erhalten die gleiche Entschädigung wie die
 Mitglieder der KJW.
 
-3.4 Einsatz von Waffen, Munition und Fallen
-Art. 17a * Einschiessen
-1
-Die Jägerin oder der Jäger hat sich vor jeder Jagdperiode einzuschiessen.
-2
-
-Als eingeschossen gilt, wer vor der ersten Jagdaufnahme, jedoch frühestens
-im April, auf einem schweizerischen Schiessstand oder an einer Veranstaltung
-eines schweizerischen Jagd- oder Schiessvereins mit einer Jagdwaffe mindestens folgende Schüsse abgegeben hat:
-a
-
-drei Kugelschüsse auf ein 100 m oder weiter entferntes Ziel und
-
 7
 
 922.111
 
-b
+3.4 Einsatz von Waffen, Munition und Fallen
+Art. 17a * Treffsicherheit *
+1
+Die Jägerin oder der Jäger hat vor jeder Jagdperiode die Treffsicherheit für
+die von ihr oder von ihm auf der Jagd verwendeten Waffenarten nachzuweisen. *
+2
 
-fünf Schrotschüsse auf ein 20 m oder weiter entferntes Ziel.
-Zeit und Ort des Einschiessens sind vor dem ersten Abschuss im Abschusskontrollheft einzutragen. Auf Verlangen ist das Einschiessen mit einem Standblatt oder einer Bestätigung des Jagd- oder Schiessvereins zu belegen.
+Es ist folgendes Schiessprogramm zu erfüllen: *
+
+a*
+
+mit der Kugelwaffe auf eine Distanz von mindestens 100 Metern entweder
+1. * auf eine Scheibe mit Zehnerwertung, wobei vier Schüsse nacheinander mindestens den 8er-Ring anreissen müssen, oder
+2. * auf eine St. Galler-Scheibe, wobei vier Schüsse nacheinander im
+Trefferfeld liegen müssen;
+b * mit der Schrotwaffe auf eine Distanz zwischen 25 und 35 Metern entweder
+1. * auf den dreiteiligen Kipphasen, wobei die vordere oder mittlere Klappe viermal nacheinander getroffen werden muss, oder
+2. * auf ein Rollziel, wobei dieses viermal nacheinander getroffen werden
+muss und das Doppelieren erlaubt ist.
 3
-
+Das Schiessprogramm kann bis zur Erfüllung wiederholt werden. *
 4
 
-Das Jagdinspektorat kann ein im Ausland erfolgtes Einschiessen anerkennen.
+Zeit und Ort des Treffsicherheitsnachweises sind vor der ersten Aufnahme der
+Jagd mit der entsprechenden Jagdwaffe im Abschusskontrollheft einzutragen. *
+5
 
+Auf Verlangen ist der Nachweis der Treffsicherheit mit einer Bestätigung des
+Jagd- oder Schiessvereins zu belegen. *
 Art. 18
 Schussdistanzen
 1
@@ -363,6 +377,11 @@ Tragen und Transport von Schusswaffen
 Ausserhalb der Jagdzeit, der Durchführung von Selbsthilfemassnahmen nach
 Artikel 5 Absatz 2 JWG oder der Jagd aufgrund einer Spezialbewilligung ist das
 Tragen einer Waffe, ungeachtet ob sie geladen oder ungeladen ist, nur im Rahmen der Waffengesetzgebung erlaubt. Absatz 2 bleibt vorbehalten.
+
+922.111
+
+8
+
 2
 
 Am Vortag eines Jagdtags oder am Tag danach darf die ungeladene Waffe
@@ -387,11 +406,6 @@ Art. 21
 Fahrzeiten und befahrbare Strassen
 1
 Bei Benützung eines privaten Motorfahrzeugs innerhalb der folgenden Zeitperioden darf die Jagd in derselben Zeitperiode nicht mehr aufgenommen werden:
-
-922.111
-
-8
-
 Datum
 
 Vormittag
@@ -400,7 +414,7 @@ Nachmittag
 
 Abend
 
-August
+August *
 
 07.00 – 12.30
 
@@ -408,15 +422,25 @@ August
 
 20.00 – 23.00
 
-September
+September *
 
 07.00 – 12.30
 
 14.00 – 17.00
 
-18.00 – 21.00
+18.00 – 23.00 *
 
-1. Okt. – 15. Nov.
+1. Oktober – Ende der
+Sommerzeit *
+
+09.00 – 12.30
+
+14.00 – 17.00 *
+
+18.00 – 21.00 *
+
+Ende der Sommerzeit
+– 15. November *
 
 09.00 – 12.30
 
@@ -437,6 +461,11 @@ der Jagd befahren werden.
 
 Motorfahrzeuge, die auf der Jagd verwendet werden, müssen an gut sichtbarer Stelle mit einer Fahrzeugvignette des Jagdinspektorats gekennzeichnet
 sein.
+
+9
+
+922.111
+
 5
 
 Von ihrem ständigen Wohnsitz aus darf die jagdberechtigte Person die Jagd
@@ -467,10 +496,6 @@ Anderen Amtsstellen oder Dritten dürfen keine Abrufverfahren für die Datenbank
 
 Innerhalb des Jagdinspektorates sind die Zugriffsmöglichkeiten personengenau festzulegen.
 
-9
-
-922.111
-
 4 Fallwild
 Art. 23
 1
@@ -491,6 +516,10 @@ Fallwild ist der Wildhüterin, dem Wildhüter oder der Kantonspolizei unverzügl
 Fallwild darf nur unter unverzüglicher Meldung an die Wildhüterin oder den
 Wildhüter behändigt werden. Unverwertbares Fallwild kann der Finderin oder
 dem Finder überlassen werden, soweit es nicht für kantonale Zwecke verwendet wird.
+
+922.111
+
+10
 
 5 Finanzielles
 5.1 Errichtung und Verwaltung der Hegekasse
@@ -513,11 +542,6 @@ Festlegung des Hegezuschlags und des Kassenvermögens
 Die Volkswirtschaftsdirektion legt die Höhe des Hegezuschlags nach Anhörung der beauftragten Stelle so fest, dass das Vermögen der Hegekasse am
 Ende des Geschäftsjahrs mindestens 100'000 und höchstens 500'000 Franken
 beträgt.
-
-922.111
-
-10
-
 Art. 26
 
 Beitragsberechtigte Massnahmen, Empfängerinnen und Empfänger
@@ -544,6 +568,11 @@ die Kosten für die Verwaltung der Hegekasse.
 2
 Beitragsempfängerinnen und -empfänger können alle privatrechtlichen Trägerschaften oder Einzelpersonen sein, die Hegemassnahmen im Sinne von
 Absatz 1 durchführen.
+
+11
+
+922.111
+
 Art. 27
 Bedingungen und Auflagen
 1
@@ -567,14 +596,6 @@ Art. 31
 Abschussgebühren
 1
 Die Abschussgebühren sind im Anhang 2 dieser Verordnung festgelegt.
-1)
-
-BSG 641.1
-
-11
-
-922.111
-
 Art. 32
 Wertersatz
 1
@@ -595,6 +616,13 @@ Die Patentabgaben werden unter Abzug der Verwaltungskosten zurückerstattet, sof
 2
 
 Bei ungenügendem Absatz von Zusatzpatenten kann die Volkswirtschaftsdirektion die Regalabgabe bis zu 40 Franken pro Zusatzpatent senken.
+1)
+
+BSG 641.1
+
+922.111
+
+12
 
 6 Kommission für Jagd und Wildtierschutz (KJW)
 Art. 34
@@ -617,7 +645,7 @@ Die Mitglieder der KJW sind so auszuwählen, dass auch die Interessen des
 Sports und des Tourismus vertreten werden.
 3
 
-Die KJW ist ein begutachtendes und vorberatendes Organ der Volkswirtschaftsdirektion für Fragen des Jagdwesens, der Jagdplanung, der jagdbaren
+Die KJW ist das begutachtende und vorberatende Organ der Volkswirtschaftsdirektion für Fragen des Jagdwesens, der Jagdplanung, der jagdbaren
 Wildtierarten, des Wildschadenwesens und des Wildtierschutzes. Sie unterstützt das LANAT und das Jagdinspektorat und steht ihnen beratend zur Seite. *
 4
 
@@ -626,10 +654,6 @@ Sie konstituiert sich selbst.
 5
 
 Das Jagdinspektorat führt das Sekretariat der KJW.
-
-922.111
-
-12
 
 7 Freiwillige Jagdaufsicht
 Art. 35
@@ -649,6 +673,13 @@ a
 b
 c
 d
+
+Kategorien von jagdbaren Wildtierarten,
+die Ausgabe von Jagdbewilligungen,
+den Nachtansitz,
+den Einsatz von Jagdhunden,
+
+13
 e
 f
 g
@@ -657,10 +688,7 @@ i
 k
 l
 
-Kategorien von jagdbaren Wildtierarten,
-die Ausgabe von Jagdbewilligungen,
-den Nachtansitz,
-den Einsatz von Jagdhunden,
+922.111
 zulässige Waffen, Munition, Fallen und Lockmittel,
 die gemeinsame Jagdausübung,
 die Nachsuche,
@@ -680,16 +708,9 @@ Art. 38
 1
 Folgende Erlasse werden geändert:
 1.
-
-1)
-
-Verordnung vom 22. November 1995 über die Verhütung und Entschädigung von Wildschäden (Wildschadenverordnung, WSV)1):
-BSG 922.51
-
-13
 2.
 
-922.111
+Verordnung vom 22. November 1995 über die Verhütung und Entschädigung von Wildschäden (Wildschadenverordnung, WSV)1):
 Naturschutzverordnung vom 10. November 1993 (NSchV)2) :
 
 Art. 39
@@ -714,21 +735,25 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Mai 2003 in Kraft.
 
+1)
+2)
+
+BSG 922.51
+BSG 426.111
+
+922.111
 Bern, 26. Februar 2003
 
+14
 Im Namen des Regierungsrates
 Die Präsidentin: Zölch-Balmer
 Der Staatsschreiber: Nuspliger
 
 Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt am 26. März 2003.
 
-2)
-
-BSG 426.111
+15
 
 922.111
-
-14
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -755,6 +780,14 @@ Beschluss
 20.02.2013
 20.02.2013
 04.12.2013
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
 
 Inkrafttreten
 01.05.2003
@@ -780,6 +813,36 @@ Inkrafttreten
 01.06.2013
 01.06.2013
 01.01.2016
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+
+29.06.2016
+
+01.05.2017
+
+29.06.2016
+29.06.2016
+
+01.05.2017
+01.05.2017
+
+29.06.2016
+
+01.05.2017
+
+29.06.2016
+29.06.2016
+29.06.2016
+
+01.05.2017
+01.05.2017
+01.05.2017
 
 Element
 Erlass
@@ -805,6 +868,25 @@ Art. 10
 Art. 22 Abs. 3
 Anhang 1
 Art. 23 Abs. 4
+Art. 9 Abs. 1, b
+Art. 10 Abs. 3
+Art. 14 Abs. 2a
+Art. 17a
+Art. 17a Abs. 1
+Art. 17a Abs. 2
+Art. 17a Abs. 2, a
+Art. 17a Abs. 2, a,
+1.
+Art. 17a Abs. 2, a,
+2.
+Art. 17a Abs. 2, b
+Art. 17a Abs. 2, b,
+1.
+Art. 17a Abs. 2, b,
+2.
+Art. 17a Abs. 3
+Art. 17a Abs. 4
+Art. 17a Abs. 5
 
 Änderung
 Erstfassung
@@ -830,6 +912,14 @@ geändert
 eingefügt
 Inhalt geändert
 aufgehoben
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 03-29
@@ -855,8 +945,125 @@ BAG-Fundstelle
 13-31
 13-31
 14-11
+16-049
+16-049
+16-049
+16-049
+16-049
+16-049
+16-049
+16-049
 
-15
+eingefügt
+
+16-049
+
+geändert
+eingefügt
+
+16-049
+16-049
+
+eingefügt
+
+16-049
+
+geändert
+geändert
+eingefügt
+
+16-049
+16-049
+16-049
+
+922.111
+
+16
+
+Beschluss
+29.06.2016
+
+Inkrafttreten
+01.05.2017
+
+29.06.2016
+
+01.05.2017
+
+29.06.2016
+
+01.05.2017
+
+29.06.2016
+
+01.05.2017
+
+29.06.2016
+
+01.05.2017
+
+29.06.2016
+
+01.05.2017
+
+29.06.2016
+
+01.05.2017
+
+29.06.2016
+
+01.05.2017
+
+Element
+Art. 21 Abs. 1, Tabelle, "August"
+Art. 21 Abs. 1, Tabelle, "September"
+Art. 21 Abs. 1, Tabelle, "September" / "Abend"
+Art. 21 Abs. 1, Tabelle, "1. Oktober
+– Ende der Sommerzeit"
+Art. 21 Abs. 1, Tabelle, "1. Oktober
+– Ende der Sommerzeit" / "Nachmittag"
+Art. 21 Abs. 1, Tabelle, "1. Oktober
+– Ende der Sommerzeit" / "Abend"
+Art. 21 Abs. 1, Tabelle, "Ende der
+Sommerzeit – 15.
+November"
+Art. 34 Abs. 3
+
+Änderung
+umbenannt
+
+BAG-Fundstelle
+16-049
+
+umbenannt
+
+16-049
+
+geändert
+
+16-049
+
+umbenannt
+
+16-049
+
+geändert
+
+16-049
+
+geändert
+
+16-049
+
+eingefügt
+
+16-049
+
+geändert
+
+16-049
+
+17
 
 922.111
 
@@ -864,15 +1071,205 @@ BAG-Fundstelle
 Element
 Erlass
 Art. 8 Abs. 1
+Art. 9 Abs. 1, b
 Art. 10
+Art. 10 Abs. 3
 Art. 11 Abs. 3
 Art. 14 Abs. 1
 Art. 14 Abs. 2
+Art. 14 Abs. 2a
 Art. 15 Abs. 1, c
 Art. 15 Abs. 4
 Art. 16a
 Art. 17a
+Art. 17a
+Art. 17a Abs. 1
+Art. 17a Abs. 2
+Art. 17a Abs. 2, a
+Art. 17a Abs. 2, a,
+1.
+Art. 17a Abs. 2, a,
+2.
+Art. 17a Abs. 2, b
+Art. 17a Abs. 2, b,
+1.
+Art. 17a Abs. 2, b,
+2.
+Art. 17a Abs. 3
+Art. 17a Abs. 4
+Art. 17a Abs. 5
 Art. 19
+Art. 21 Abs. 1, Tabelle, "August"
+Art. 21 Abs. 1, Tabelle, "September"
+Art. 21 Abs. 1, Tabelle, "September" / "Abend"
+Art. 21 Abs. 1, Tabelle, "1. Oktober
+– Ende der Sommerzeit"
+
+Beschluss
+26.02.2003
+20.02.2013
+29.06.2016
+20.02.2013
+29.06.2016
+13.04.2011
+09.04.2008
+16.09.2009
+29.06.2016
+16.09.2009
+16.09.2009
+09.04.2008
+13.04.2011
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+
+Inkrafttreten
+01.05.2003
+01.06.2013
+01.05.2017
+01.06.2013
+01.05.2017
+01.09.2011
+01.06.2008
+01.12.2009
+01.05.2017
+01.12.2009
+01.12.2009
+01.06.2008
+01.04.2012
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+
+BAG-Fundstelle
+03-29
+13-31
+16-049
+13-31
+16-049
+11-46
+08-43
+09-104
+16-049
+09-104
+09-104
+08-43
+11-46
+16-049
+16-049
+16-049
+16-049
+16-049
+
+29.06.2016
+
+01.05.2017
+
+eingefügt
+
+16-049
+
+29.06.2016
+29.06.2016
+
+01.05.2017
+01.05.2017
+
+geändert
+eingefügt
+
+16-049
+16-049
+
+29.06.2016
+
+01.05.2017
+
+eingefügt
+
+16-049
+
+29.06.2016
+29.06.2016
+29.06.2016
+09.04.2008
+29.06.2016
+
+01.05.2017
+01.05.2017
+01.05.2017
+01.06.2008
+01.05.2017
+
+geändert
+geändert
+eingefügt
+geändert
+umbenannt
+
+16-049
+16-049
+16-049
+08-43
+16-049
+
+29.06.2016
+
+01.05.2017
+
+umbenannt
+
+16-049
+
+29.06.2016
+
+01.05.2017
+
+geändert
+
+16-049
+
+29.06.2016
+
+01.05.2017
+
+umbenannt
+
+16-049
+
+922.111
+Element
+Art. 21 Abs. 1, Tabelle, "1. Oktober
+– Ende der Sommerzeit" / "Nachmittag"
+Art. 21 Abs. 1, Tabelle, "1. Oktober
+– Ende der Sommerzeit" / "Abend"
+Art. 21 Abs. 1, Tabelle, "Ende der
+Sommerzeit – 15.
+November"
 Art. 22 Abs. 3
 Titel 3.6
 Art. 22a
@@ -880,24 +1277,42 @@ Art. 23 Abs. 4
 Art. 23 Abs. 4
 Art. 24 Abs. 1
 Art. 34 Abs. 3
+Art. 34 Abs. 3
 Art. 35 Abs. 1
 Anhang 1
 Anhang 1
 Anhang 2
 Anhang 2
 
+18
 Beschluss
-26.02.2003
-20.02.2013
-20.02.2013
-13.04.2011
-09.04.2008
-16.09.2009
-16.09.2009
-16.09.2009
-09.04.2008
-13.04.2011
-09.04.2008
+29.06.2016
+
+Inkrafttreten
+01.05.2017
+
+Änderung
+geändert
+
+BAG-Fundstelle
+16-049
+
+29.06.2016
+
+01.05.2017
+
+geändert
+
+16-049
+
+29.06.2016
+
+01.05.2017
+
+eingefügt
+
+16-049
+
 20.02.2013
 13.04.2011
 13.04.2011
@@ -905,24 +1320,13 @@ Beschluss
 04.12.2013
 22.10.2003
 22.10.2003
+29.06.2016
 22.10.2003
 09.04.2008
 20.02.2013
 28.06.2006
 13.04.2011
 
-Inkrafttreten
-01.05.2003
-01.06.2013
-01.06.2013
-01.09.2011
-01.06.2008
-01.12.2009
-01.12.2009
-01.12.2009
-01.06.2008
-01.04.2012
-01.06.2008
 01.06.2013
 01.09.2011
 01.09.2011
@@ -930,24 +1334,13 @@ Inkrafttreten
 01.01.2016
 01.01.2004
 01.01.2004
+01.05.2017
 01.01.2004
 01.06.2008
 01.06.2013
 01.09.2006
 01.04.2012
 
-Änderung
-Erstfassung
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
 eingefügt
 eingefügt
 eingefügt
@@ -956,23 +1349,12 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
-BAG-Fundstelle
-03-29
-13-31
-13-31
-11-46
-08-43
-09-104
-09-104
-09-104
-08-43
-11-46
-08-43
 13-31
 11-46
 11-46
@@ -980,6 +1362,7 @@ BAG-Fundstelle
 14-11
 03-97
 03-97
+16-049
 03-97
 08-43
 13-31

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.111"
 title: "Jagdverordnung"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/100522/fr"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/100526/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19601"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la chasse (OCh)
-du 26.02.2003 (état au 01.01.2016)
+du 26.02.2003 (état au 01.05.2017)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 7, alinéa 4 et l'article 34 de la loi du 25 mars 2002 sur la chasse et la
@@ -190,15 +190,15 @@ Mesures de défense personnelle interdites
 1
 Il est interdit
 a
-b
+b*
 c
 
 d
 
 de pratiquer la défense personnelle dans des zones caractérisées par une
 interdiction de chasser et dans les forêts,
-de tirer des tourterelles turques, des étourneaux, des merles et des grives
-litornes pendant la période du 1er mars au 15 juin,
+de tirer des tourterelles turques, des étourneaux et des merles pendant la
+période du 1er mars au 15 juin,
 de tirer des renards, des blaireaux, des fouines et des martres ainsi que
 des ratons laveurs hors d'un rayon de 100 mètres autour des bâtiments
 habités, et de les capturer à l'extérieur des bâtiments et loin des avanttoits,
@@ -222,21 +222,26 @@ et certaines zones de gestion du gibier présentant une population que le
 nombre de ses individus rend intolérable, prolonger la chasse au sanglier
 jusqu'à fin février, si la CCPFS le propose en se fondant sur les objectifs et les
 mesures de la planification de la chasse.
+3
+
+Dans les régions confrontées à d'intolérables dommages causés par la faune
+sauvage, elle peut autoriser, pour une saison de chasse donnée, la chasse à
+l'affût des chevreuils le jeudi. *
 Art. 11
 Protection des femelles en lactation, tirs par méprise
 1
 Les chèvres de chamois et les biches en lactation ne peuvent pas être tirées.
+
+5
+
+922.111
+
 2
 
 Lorsque, malgré une identification soigneuse, une chèvre de chamois ou une
 biche en lactation n'est pas reconnue et est tirée, le chasseur ou la chasseuse
 doit inscrire l'animal dans le carnet de contrôle du gibier tiré et s'acquitter de
 l'émolument fixé à l'annexe 2.
-
-5
-
-922.111
-
 3
 
 Se fondant sur les objectifs et les mesures de la planification de la chasse et
@@ -284,17 +289,18 @@ lever du soleil à une heure après le coucher du soleil. *
 
 A partir du 16 novembre, il est permis de tirer par visibilité suffisante de 5
 heures à 21 heures. *
-3
+2a
 
-1)
-
-L'affût de nuit est réservé.1)
-
-Ancien alinéa 2
+Du 2 août au 31 octobre, il est permis, au cours de la chasse à l'affût des
+sangliers, de tirer par visibilité suffisante jusqu'à deux heures après le coucher
+du soleil. *
 
 922.111
+3
 
 6
+
+L'affût de nuit est réservé.1)
 
 Art. 15
 Restrictions de lieu
@@ -342,23 +348,25 @@ La chasse avec des chiens dans les terriers des animaux sauvages (chasse
 au terrier) n’est autorisée qu’avec les restrictions suivantes:
 a
 b
-c
-d
+1)
 2)
 
 la chasse au terrier ne peut être exercée que jusqu’à fin décembre;
 il peut être utilisé au plus un chien de terrier par terrier;
-chaque chien de terrier doit porter un système de localisation;
-avant l’exercice de la chasse au terrier, le chasseur ou la chasseuse doit
-en annoncer le lieu et la date au ou à la garde-faune compétent(e).
+Ancien alinéa 2
 RSB 922.63
 
 7
 
 922.111
 
-2
+c
+d
 
+chaque chien de terrier doit porter un système de localisation;
+avant l’exercice de la chasse au terrier, le chasseur ou la chasseuse doit
+en annoncer le lieu et la date au ou à la garde-faune compétent(e).
+2
 Les animaux sauvages blessés et les chiens de chasse restés dans les
 terriers ne peuvent être dégagés qu’avec le concours du ou de la garde-faune.
 
@@ -380,49 +388,54 @@ Les membres du groupe d'experts perçoivent la même indemnisation que les
 membres de la CCPFS.
 
 3.4 Utilisation d'armes, munitions et trappes
-Art. 17a * Tir de réglage
+Art. 17a * Sûreté du tir *
 1
-Le chasseur ou la chasseuse doit effectuer un tir de réglage avant chaque
-saison de chasse.
+Avant chaque saison de chasse, le chasseur ou la chasseuse doit établir la
+sûreté du tir des types d'armes qu'il ou elle utilise pour la chasse. *
 2
 
-Le tir de réglage est considéré comme effectué pour la personne qui s'est
-rendue avec une arme de chasse avant la première sortie de chasse, toutefois
-au plus tôt en avril, sur un stand de tir suisse ou à une manifestation organisée
-par une société de chasseurs ou de tir suisse pour effectuer au moins
-a
-b
+Le programme de tir suivant doit avoir été rempli : *
 
-trois tirs à balle sur une cible à 100 m de distance au moins et
-cinq tirs à grenaille sur une cible à 20 m de distance au moins.
+a*
+
+effectuer des tirs à balle à 100 mètres de distance au moins
+1. * sur une cible graduée jusqu'à dix, sachant que quatre coups
+consécutifs doivent avoir touché au moins la zone huit, ou
+2. * sur une cible saint-galloise, sachant que quatre coups consécutifs
+doivent avoir touché le champ prévu à cet effet (Trefferfeld);
+b * effectuer des tirs à grenaille à une distance de 25 à 35 mètres
+1. * sur une cible basculante à trois pièces (lièvre), sachant que la partie
+avant ou centrale doit avoir été touchée quatre fois de suite, ou
+2. * sur un rabbit, qui doit avoir été touché quatre fois de suite, sachant
+que les doublés sont permis.
 3
-Le lieu et la date du tir de réglage doivent être inscrits avant le premier tir
-dans le carnet de contrôle des animaux tirés. Sur demande, le tir de réglage
-doit être établi par présentation d'une feuille de stand ou d'une attestation
-émanant de la société de chasseurs ou de tir.
-4
-
-L'Inspection de la chasse peut reconnaître comme valable un tir de réglage
-réalisé à l'étranger.
-Art. 18
-Distances de tir
-1
-Les distances maximales de tir sont:
-a
-
-35 mètres pour le tir à grenaille et à balle pour canons lisses,
+Le programme de tir peut être répété à volonté jusqu'à ce qu'il soit réussi. *
 
 922.111
 
 8
 
+4
+
+Le lieu et la date du contrôle de la sûreté du tir doivent être inscrits avant la
+première sortie en chasse avec l'arme de chasse utilisée à cette fin dans le
+carnet de contrôle des animaux tirés. *
+5
+
+Sur demande, la sûreté du tir doit être établie en présentant une attestation
+émanant de la société de chasseurs ou de tir. *
+Art. 18
+Distances de tir
+1
+Les distances maximales de tir sont:
+a
 b
 
+35 mètres pour le tir à grenaille et à balle pour canons lisses,
 200 mètres pour le tir à balle.
+2
 Lors de l'estimation des distances de tir, une erreur d'au maximum dix pour
 cent peut être admise.
-2
-
 Art. 19 *
 Port et transport d’armes à feu
 1
@@ -454,6 +467,10 @@ chatières à l'intérieur de bâtiments ainsi que sous les avant-toits.
 
 Les chatières doivent être contrôlées au moins deux fois par jour.
 
+9
+
+922.111
+
 3.5 Utilisation de véhicules à moteur
 Art. 21
 Heures de circulation et routes ouvertes aux véhicules
@@ -469,7 +486,7 @@ après-midi
 
 soir
 
-août
+Août *
 
 07.00 - 12.30
 
@@ -477,25 +494,32 @@ août
 
 20.00 - 23.00
 
-septembre
+Septembre *
 
 07.00 - 12.30
 
 14.00 - 17.00
 
-18.00 - 21.00
+18.00 - 23.00 *
 
-1er oct. - 15 nov.
+Du 1er octobre jusqu'à
+la fin de l'heure d'été *
+
+09.00 - 12.30
+
+14.00 - 17.00 *
+
+18.00 - 21.00 *
+
+Fin de l'heure d'été
+jusqu'au 15
+novembre *
 
 09.00 - 12.30
 
 14.00 - 16.00
 
 17.00 - 21.00
-
-9
-
-922.111
 
 2
 
@@ -530,6 +554,10 @@ Les pêcheurs et pêcheuses professionnels autorisés à chasser peuvent tirer
 depuis un bateau à moteur pour éviter tout endommagement des engins de
 pêche déployés. *
 
+922.111
+
+10
+
 3.6 Saisie électronique des données *
 Art. 22a *
 1
@@ -546,10 +574,6 @@ par d'autres offices ou par des tiers.
 
 Les droits d'accès à la banque de données doivent être attribués nommément
 au sein de l'Inspection de la chasse.
-
-922.111
-
-10
 
 4 Gibier tombé
 Art. 23
@@ -585,6 +609,11 @@ la Caisse pour la protection de la faune sauvage fait ouvrir pour les
 transactions financières un compte sous le nom «Caisse pour la protection de
 la faune sauvage du canton de Berne» auprès d'une institution bancaire de son
 choix. *
+
+11
+
+922.111
+
 2
 
 Il place le patrimoine de manière à ce que soient garantis la sécurité, un
@@ -605,11 +634,6 @@ mandaté, le montant du supplément destiné à la protection de la faune
 sauvage de manière à ce que le patrimoine de la Caisse pour la protection de
 la faune sauvage soit, à la fin de l'exercice annuel, d'au moins 100'000 francs
 et au maximum de 500'000 francs.
-
-11
-
-922.111
-
 Art. 26
 Mesures donnant droit à des contributions, bénéficiaires
 1
@@ -640,6 +664,11 @@ les frais de gestion de la Caisse pour la protection de la faune sauvage.
 Peuvent être bénéficiaires de contributions tous les organes responsables de
 droit privé ou tous les particuliers qui exécutent des mesures de protection de
 la faune sauvage au sens de l'alinéa 1.
+
+922.111
+
+12
+
 Art. 27
 Conditions et charges
 1
@@ -657,14 +686,6 @@ Garantie de l'objectif des contributions
 Les dispositions de la loi du 16 septembre 1992 sur les subventions
 cantonales (LCSu)1) sont applicables par analogie pour la garantie de l'objectif
 des contributions.
-
-1)
-
-RSB 641.1
-
-922.111
-
-12
 
 5.2 Diverses prestations financières et remboursement
 Art. 30
@@ -698,6 +719,14 @@ Remboursement et réduction
 Les émoluments de patente sont remboursés, sous déduction des frais
 administratifs, pour autant que la patente concernée ait été restituée à
 l'Inspection de la chasse avant le début de sa validité.
+1)
+
+RSB 641.1
+
+13
+
+922.111
+
 2
 
 En cas de ventes insuffisantes de patentes supplémentaires, la Direction de
@@ -721,18 +750,12 @@ de la protection de la nature et des oiseaux (une personne par domaine),
 de l'économie forestière (deux personnes),
 de l'agriculture (une personne),
 de la protection des animaux (une personne).
-
-13
-
-922.111
-
 2
-
 Les membres de la CCPFS sont choisis de manière à ce que les intérêts du
 sport et du tourisme soient aussi représentés.
 3
 
-La CCPFS est un organe d'expertise et de consultation de la Direction de
+La CCPFS est l'organe d'expertise et de consultation de la Direction de
 l'économie publique dans les domaines de la chasse, de la planification de la
 chasse, du gibier, des dommages causés par la faune sauvage et de la
 protection des animaux. Elle apporte son soutien à l'Office de l'agriculture et de
@@ -756,6 +779,10 @@ qualifiés. *
 Il édicte un règlement de service sur les droits et les obligations des
 surveillants et des surveillantes volontaires de la chasse et règle leur formation
 et leur perfectionnement.
+
+922.111
+
+14
 
 8 Prescriptions d'exécution
 Art. 36
@@ -786,10 +813,6 @@ les animaux inutilisables,
 les examens,
 les émoluments de tir pour tirs d'assainissement.
 
-922.111
-
-14
-
 9 Dispositions transitoires et dispositions finales
 Art. 37
 Examens de chasse relevant de l'ancien droit
@@ -815,12 +838,22 @@ Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
 1.
 2.
-3.
+1)
+2)
 
 ordonnance du 25 mars 1992 sur la chasse et sur la protection du gibier
 et des oiseaux (OCh) (RSB 922.111),
 ordonnance du 4 juin 1975 concernant les examens d'aptitude des
 chasseurs (RSB 922.21),
+BSG 922.51
+BSG 426.111
+
+15
+
+922.111
+
+3.
+
 ordonnance du 14 octobre 1992 sur l'examen complémentaire pour les
 chasseurs (OECC) (RSB 922.25).
 
@@ -838,15 +871,9 @@ le chancelier: Nuspliger
 Approuvée par le Département fédéral de l'environnement, des transports, de
 l'énergie et de la communication le 26 mars 2003
 
-1)
-2)
-
-BSG 922.51
-BSG 426.111
-
-15
-
 922.111
+
+16
 
 Tableau des modifications par date de décision
 Décision
@@ -873,6 +900,14 @@ Décision
 20.02.2013
 20.02.2013
 04.12.2013
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
 
 Entrée en
 vigueur
@@ -899,6 +934,34 @@ vigueur
 01.06.2013
 01.06.2013
 01.01.2016
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+
+29.06.2016
+
+01.05.2017
+
+29.06.2016
+29.06.2016
+
+01.05.2017
+01.05.2017
+
+29.06.2016
+
+01.05.2017
+
+29.06.2016
+29.06.2016
+
+01.05.2017
+01.05.2017
 
 Elément
 
@@ -929,6 +992,24 @@ Art. 10
 Art. 22 al. 3
 Annexe 1
 Art. 23 al. 4
+Art. 9 al. 1, b
+Art. 10 al. 3
+Art. 14 al. 2a
+Art. 17a
+Art. 17a al. 1
+Art. 17a al. 2
+Art. 17a al. 2, a
+Art. 17a al. 2, a,
+1.
+Art. 17a al. 2, a,
+2.
+Art. 17a al. 2, b
+Art. 17a al. 2, b,
+1.
+Art. 17a al. 2, b,
+2.
+Art. 17a al. 3
+Art. 17a al. 4
 
 première version
 modifié
@@ -953,6 +1034,14 @@ modifié
 introduit
 Contenu modifié
 abrogé
+modifié
+introduit
+introduit
+titre modifié
+modifié
+modifié
+modifié
+introduit
 
 03-29
 03-97
@@ -977,27 +1066,385 @@ abrogé
 13-31
 13-31
 14-11
+16-049
+16-049
+16-049
+16-049
+16-049
+16-049
+16-049
+16-049
+
+introduit
+
+16-049
+
+modifié
+introduit
+
+16-049
+16-049
+
+introduit
+
+16-049
+
+modifié
+modifié
+
+16-049
+16-049
+
+17
+Décision
 
 922.111
 
-16
+29.06.2016
+29.06.2016
+
+Entrée en
+vigueur
+01.05.2017
+01.05.2017
+
+29.06.2016
+
+01.05.2017
+
+29.06.2016
+
+01.05.2017
+
+29.06.2016
+
+01.05.2017
+
+29.06.2016
+
+01.05.2017
+
+29.06.2016
+
+01.05.2017
+
+29.06.2016
+
+01.05.2017
+
+29.06.2016
+
+01.05.2017
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 17a al. 5
+Art. 21 al. 1,
+Tableau, "Août"
+Art. 21 al. 1,
+Tableau,
+"Septembre"
+Art. 21 al. 1,
+Tableau,
+"Septembre" /
+"soir"
+Art. 21 al. 1,
+Tableau, "Du 1
+octobre jusqu'à la
+fin de l'heure
+d'été"
+Art. 21 al. 1,
+Tableau, "Du 1
+octobre jusqu'à la
+fin de l'heure
+d'été" / "aprèsmidi"
+Art. 21 al. 1,
+Tableau, "Du 1
+octobre jusqu'à la
+fin de l'heure
+d'été" / "soir"
+Art. 21 al. 1,
+Tableau, "Fin de
+l'heure d'été
+jusqu'au 15
+novembre"
+Art. 34 al. 3
+
+introduit
+renommé
+
+16-049
+16-049
+
+renommé
+
+16-049
+
+modifié
+
+16-049
+
+renommé
+
+16-049
+
+modifié
+
+16-049
+
+modifié
+
+16-049
+
+introduit
+
+16-049
+
+modifié
+
+16-049
+
+922.111
+
+18
 
 Tableau des modifications par disposition
 Elément
 
 Décision
 
+Modification
+
+Référence ROB
+
+26.02.2003
+20.02.2013
+29.06.2016
+20.02.2013
+29.06.2016
+13.04.2011
+09.04.2008
+16.09.2009
+29.06.2016
+16.09.2009
+16.09.2009
+09.04.2008
+13.04.2011
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+29.06.2016
+
+Entrée en
+vigueur
+01.05.2003
+01.06.2013
+01.05.2017
+01.06.2013
+01.05.2017
+01.09.2011
+01.06.2008
+01.12.2009
+01.05.2017
+01.12.2009
+01.12.2009
+01.06.2008
+01.04.2012
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+01.05.2017
+
 Texte législatif
 Art. 8 al. 1
+Art. 9 al. 1, b
 Art. 10
+Art. 10 al. 3
 Art. 11 al. 3
 Art. 14 al. 1
 Art. 14 al. 2
+Art. 14 al. 2a
 Art. 15 al. 1, c
 Art. 15 al. 4
 Art. 16a
 Art. 17a
+Art. 17a
+Art. 17a al. 1
+Art. 17a al. 2
+Art. 17a al. 2, a
+Art. 17a al. 2, a,
+1.
+Art. 17a al. 2, a,
+2.
+Art. 17a al. 2, b
+Art. 17a al. 2, b,
+1.
+Art. 17a al. 2, b,
+2.
+Art. 17a al. 3
+Art. 17a al. 4
+Art. 17a al. 5
 Art. 19
+Art. 21 al. 1,
+Tableau, "Août"
+Art. 21 al. 1,
+Tableau,
+"Septembre"
+Art. 21 al. 1,
+Tableau,
+"Septembre" /
+"soir"
+
+première version
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+titre modifié
+modifié
+modifié
+modifié
+introduit
+
+03-29
+13-31
+16-049
+13-31
+16-049
+11-46
+08-43
+09-104
+16-049
+09-104
+09-104
+08-43
+11-46
+16-049
+16-049
+16-049
+16-049
+16-049
+
+29.06.2016
+
+01.05.2017
+
+introduit
+
+16-049
+
+29.06.2016
+29.06.2016
+
+01.05.2017
+01.05.2017
+
+modifié
+introduit
+
+16-049
+16-049
+
+29.06.2016
+
+01.05.2017
+
+introduit
+
+16-049
+
+29.06.2016
+29.06.2016
+29.06.2016
+09.04.2008
+29.06.2016
+
+01.05.2017
+01.05.2017
+01.05.2017
+01.06.2008
+01.05.2017
+
+modifié
+modifié
+introduit
+modifié
+renommé
+
+16-049
+16-049
+16-049
+08-43
+16-049
+
+29.06.2016
+
+01.05.2017
+
+renommé
+
+16-049
+
+29.06.2016
+
+01.05.2017
+
+modifié
+
+16-049
+
+19
+
+922.111
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+29.06.2016
+
+Entrée en
+vigueur
+01.05.2017
+
+Art. 21 al. 1,
+Tableau, "Du 1
+octobre jusqu'à la
+fin de l'heure
+d'été"
+Art. 21 al. 1,
+Tableau, "Du 1
+octobre jusqu'à la
+fin de l'heure
+d'été" / "aprèsmidi"
+Art. 21 al. 1,
+Tableau, "Du 1
+octobre jusqu'à la
+fin de l'heure
+d'été" / "soir"
+Art. 21 al. 1,
+Tableau, "Fin de
+l'heure d'été
+jusqu'au 15
+novembre"
 Art. 22 al. 3
 Titre 3.6
 Art. 22a
@@ -1005,23 +1452,41 @@ Art. 23 al. 4
 Art. 23 al. 4
 Art. 24 al. 1
 Art. 34 al. 3
+Art. 34 al. 3
 Art. 35 al. 1
 Annexe 1
 Annexe 1
 Annexe 2
 Annexe 2
 
-26.02.2003
-20.02.2013
-20.02.2013
-13.04.2011
-09.04.2008
-16.09.2009
-16.09.2009
-16.09.2009
-09.04.2008
-13.04.2011
-09.04.2008
+renommé
+
+16-049
+
+29.06.2016
+
+01.05.2017
+
+modifié
+
+16-049
+
+29.06.2016
+
+01.05.2017
+
+modifié
+
+16-049
+
+29.06.2016
+
+01.05.2017
+
+introduit
+
+16-049
+
 20.02.2013
 13.04.2011
 13.04.2011
@@ -1029,25 +1494,13 @@ Annexe 2
 04.12.2013
 22.10.2003
 22.10.2003
+29.06.2016
 22.10.2003
 09.04.2008
 20.02.2013
 28.06.2006
 13.04.2011
 
-Entrée en
-vigueur
-01.05.2003
-01.06.2013
-01.06.2013
-01.09.2011
-01.06.2008
-01.12.2009
-01.12.2009
-01.12.2009
-01.06.2008
-01.04.2012
-01.06.2008
 01.06.2013
 01.09.2011
 01.09.2011
@@ -1055,27 +1508,13 @@ vigueur
 01.01.2016
 01.01.2004
 01.01.2004
+01.05.2017
 01.01.2004
 01.06.2008
 01.06.2013
 01.09.2006
 01.04.2012
 
-Modification
-
-Référence ROB
-
-première version
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
 introduit
 introduit
 introduit
@@ -1084,22 +1523,12 @@ abrogé
 modifié
 modifié
 modifié
+modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
 
-03-29
-13-31
-13-31
-11-46
-08-43
-09-104
-09-104
-09-104
-08-43
-11-46
-08-43
 13-31
 11-46
 11-46
@@ -1107,6 +1536,7 @@ Contenu modifié
 14-11
 03-97
 03-97
+16-049
 03-97
 08-43
 13-31
