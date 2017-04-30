@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.512"
 title: "Règlement des fonctionnaires"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/58178/fr"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/58179/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11005"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ des fonctionnaires (RDF)
 
 Etat au
 er
-1 janvier 2017
+1 mai 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -585,7 +585,9 @@ Service des formations postobligatoires et de l'orientation:
 
 er
 
-Teneur selon A du 12 février 2014 (FO 2014 N° 7) avec effet rétroactif au 1 janvier 2014
+Teneur selon A du 12 février 2014 (FO 2014 N° 7) avec effet rétroactif au 1 janvier 2014 et
+er
+A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
 
 152.512
 Département du développement territorial et de l'environnement (DDTE)
@@ -617,7 +619,7 @@ Caisse cantonale neuchâteloise d'assurance-chômage:
 – Directeur.
 Service de l'emploi:
 – Adjoint du chef de service;
-– Chef de l'office régional de placement neuchâtelois;
-– Chef de l'office de logistique des mesures du marché du travail.
+– Chef de l'office du marché du travail;
+– Chef de l'office des relations et des conditions de travail.
 
 9
