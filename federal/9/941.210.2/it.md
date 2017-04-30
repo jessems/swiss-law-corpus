@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/664"
 title: "Ordinanza del DFGP del 5 ottobre 2010 sugli strumenti di misurazione utilizzati per determinare il tenore alcolico e la quantità di alcol (Ordinanza sulla determinazione del tenore alcolico, OTAl)"
 short: "OTAl"
 lang: "it"
-version: "2016-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/664/20160420/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-664-20160420-it-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/664/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-664-20170501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFGP
 sugli strumenti di misurazione utilizzati per determinare
 il tenore alcolico e la quantità di alcol
 (Ordinanza sulla determinazione del tenore alcolico, OTAl)
-del 5 ottobre 2010 (Stato 20 aprile 2016)
+del 5 ottobre 2010 (Stato 1° maggio 2017)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 visti gli articoli 5 capoverso 2, 8 capoverso 2, 11 capoverso 2, 16 capoverso 2,
@@ -94,8 +94,8 @@ idroalcolica alle condizioni di riferimento;
 
 f.
 
-strumento di misurazione non-elettronico: strumento di misurazione che
-indica il tenore alcolico alle condizioni ambientali;
+alcolometro3: strumento di misurazione che indica il tenore alcolico alle
+condizioni ambientali;
 
 g.
 
@@ -128,21 +128,24 @@ Metodo di conversione
 alle condizioni di riferimento.
 2 Per la conversione vanno applicate le tavole alcolometriche internazionali della
 
-Raccomandazione R 22 (edizione 1975) dell’OIML3.
-3 L’Istituto federale di metrologia4 (METAS) pubblica le tavole alcolometriche in
+Raccomandazione R 22 (edizione 1975) dell’OIML4.
+3 L’Istituto federale di metrologia5 (METAS) pubblica le tavole alcolometriche in
 forma elettronica.
 
 3
-
 4
+
+5
 
 2
 
+Nuova espr. giusta il n. I dell’O del DFGP del 28 mar. 2017, in vigore dal 1° mag. 2017
+(RU 2017 2621).
 Recommandation Internationale OIML R 22, Tables alcoométriques internationales,
 Edition 1975. Il testo francese o inglese della norma può essere ottenuto presso l’Ufficio
 federale di metrologia 3003 Berna, contro pagamento, consultato gratuitamente o scaricato sull’indirizzo Internet: www.oiml.org/publications.
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art.
-16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
 
 O sulla determinazione del tenore alcolico
 
@@ -163,7 +166,7 @@ quantità di alcol.
 menti di misurazione sottoposti all’ordinanza sugli strumenti di misurazione.
 4 Le distillerie agricole secondo l’articolo 3 capoverso 1 lettera c dell’ordinanza del
 
-12 maggio 19995 sull’alcool (OLalc) possono anche utilizzare strumenti di misurazione per determinare la massa totale o il volume totale che non sono sottoposti
+12 maggio 19996 sull’alcool (OLalc) possono anche utilizzare strumenti di misurazione per determinare la massa totale o il volume totale che non sono sottoposti
 all’ordinanza sugli strumenti di misurazione.
 
 Capitolo 3: Strumenti di misurazione non elettronici
@@ -194,7 +197,7 @@ Requisiti essenziali
 Gli strumenti di misurazione elettronici devono soddisfare i requisiti essenziali di cui
 all’allegato 1 dell’ordinanza sugli strumenti di misurazione e all’allegato 2 della presente ordinanza.
 
-5
+6
 
 RS 680.11
 
@@ -213,7 +216,7 @@ a.
 
 esame del tipo (modulo B); e
 
-b.6 dichiarazione di conformità basata sul controllo di produzione interno e su
+b.7 dichiarazione di conformità basata sul controllo di produzione interno e su
 controlli ufficiali del prodotto a intervalli irregolari (modulo C2).
 Art. 12
 
@@ -243,7 +246,7 @@ Art. 14
 
 Modifica del diritto vigente
 
-…7
+…8
 Art. 15
 
 Disposizioni transitorie
@@ -257,8 +260,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2011.
 
-6
 7
+8
 
 4
 
@@ -276,7 +279,7 @@ Requisiti specifici degli strumenti di misurazione non elettronici
 1
 
 Classe di accuratezza I–III
-Valgono i requisiti della norma OIML R 44, edizione 19858.
+Valgono i requisiti della norma OIML R 44, edizione 19859.
 
 2
 
@@ -308,7 +311,7 @@ Campo d’applicazione
 
 Classe di accuratezza
 
-OLalc9
+OLalc10
 
 Classe II
 
@@ -319,7 +322,7 @@ alcool puro all’anno (art. 13 OLalc)
 
 Classe IV
 
-Ordinanza del DFI del 23 novembre 200510 sulle
+Ordinanza del DFI del 23 novembre 200511 sulle
 bevande alcoliche
 
 Classe IV
@@ -328,16 +331,16 @@ Classe IV
 
 Il metodo di misurazione da applicare è indicato dal Manuale svizzero delle
 derrate alimentari (MSDA).
-8
-
 9
+
 10
+11
 
 Recommandation Internationale OIML R 44, Alcoomètres et aéromètres pour alcool
 et thermomètres utilisés en alcoométrie, Edition 1985. Il testo francese o inglese della
 norma può essere ordinato contro pagamento presso l’Istituto federale di metrologia,
 3003 Berna, consultato gratuitamente oppure scaricato sul seguente indirizzo
-www.oiml.org/publications/
+www.oiml.org/publications/.
 RS 680.11
 [RU 2005 6097, 2006 4967, 2007 1067, 2008 1017 6041, 2009 2021, 2010 6391.
 RU 2013 4977 art. 104]. Vedi ora l’O del DFI del 29 nov. 2013 (RS 817.022.110).
@@ -348,48 +351,122 @@ RU 2013 4977 art. 104]. Vedi ora l’O del DFI del 29 nov. 2013 (RS 817.022.110)
 
 Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
-Allegato 2
+Allegato 212
 (art. 10)
 
 Requisiti specifici degli strumenti di misurazione elettronici
 1
 
 Norme
-Per gli strumenti di misurazione elettronici valgono le seguenti norme internazionali11:
+Per gli strumenti di misurazione elettronici valgono le seguenti norme internazionali13:
 – EN ISO 15212-1: 1999, Densimetro oscillante Parte 1: strumenti di
-laboratorio;
-– EN ISO 15121-2: 2002, Densimetro oscillante, Parte 2: strumenti di
+laboratorio
+– EN ISO 15121-2: 2002, Densimetro oscillante Parte 2: strumenti di
 processo per liquidi omogenei.
 
 2
 
-Conversione della densità in tenore alcolico
-Lo strumento elettronico deve convertire e indicare la densità misurata in
-tenore alcolico alla temperatura di riferimento, tenendo conto delle tavole
-alcolometriche internazionali secondo l’articolo 5 capoverso 3.
+Campi di misura
+
+2.1
+
+Il campo minimo di misura per gli strumenti di misurazione elettronici è di:
+Misurando
+
+Campo di misura
+
+Tenore alcolico in percento della massa
+
+(0 … 100) % mass
+
+Tenore alcolico in percento del volume
+
+(0 … 100) % vol
+
+2.2
+
+Lo strumento di misurazione elettronico deve convertire e indicare la densità
+misurata in tenore alcolico alla temperatura di riferimento, tenendo conto
+delle tavole alcolometriche internazionali secondo l’articolo 6 capoverso 2.
 
 3
 
-Campo d’applicazione
-Gli strumenti di misurazione elettronici possono essere utilizzati nei campi
-d’applicazione nei quali strumenti di misurazione non elettronici della classe
-di accuratezza IV possono essere utilizzati (all. 1 n. 3).
+Condizioni di funzionamento nominali
+Il fabbricante deve specificare i valori delle condizioni di funzionamento
+nominali come segue:
 
-11
+3.1
+
+Per le grandezze d’influenza negli ambienti climatico e meccanico:
+– un campo minimo di temperatura di –10 °C fino a 40 °C per l’ambiente
+climatico
+– la classe ambientale meccanica M1
+– la classe degli ambienti elettromagnetici E1.
+
+3.2
+
+Per le grandezze d’influenza nell’alimentazione elettrica:
+– i campi di tensione e di frequenza per l’alimentazione in corrente alternata
+
+12
+13
 
 6
 
-Il testo di tali norme può essere consultato o ottenuto presso l’Associazione svizzera di
-normalizzazione (snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch o consultate gratuitamente presso l’Istituto federale di metrologia, 3003 Berna.
+Nuovo testo giusta il n. II cpv. 1 dell’O del DFGP del 28 mar. 2017, in vigore dal
+1° mag. 2017 (RU 2017 2621).
+Le norme menzionate nell’all. possono essere ottenute presso l’Associazione svizzera di
+normalizzazione (SNV), Bürglistr. 29, 8400 Winterthur, www.snv.ch o consultate gratuitamente presso l’Istituto federale di metrologia, 3003 Berna.
 
 O sulla determinazione del tenore alcolico
 
+–
+
 941.210.2
-Allegato 3
+
+i limiti dell’alimentazione in corrente continua.
+
+3.3
+
+Per la pressione ambiente:
+– i valori minimi e massimi della pressione ambiente: pmin ≤ 860 hPa,
+pmax ≥ 1060 hPa.
+
+4
+
+Errori massimi tollerati
+In condizioni di funzionamento nominali secondo il numero 3, lo scarto
+massimo ammesso nel campo di misura equivale all’accuratezza indicata dal
+fabbricante.
+
+5
+
+Campo d’applicazione
+
+5.1
+
+Gli strumenti di misurazione elettronici possono essere utilizzati nei campi
+d’applicazione nei quali possono essere utilizzati alcolometri della classe di
+accuratezza IV (all. 1 n. 3).
+
+5.2
+
+Gli strumenti di misurazione elettronici con un’accuratezza di ≤ 0,1 % vol
+oppure ≤ 0,1 % mass possono essere utilizzati nei campi d’applicazione nei
+quali possono essere utilizzati alcolometri della classe di accuratezza II
+(all. 1 n. 3).
+
+7
+
+941.210.2
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
+Allegato 314
 (art. 12)
 
-Procedure per il mantenimento della stabilità di misurazione
-degli strumenti di misurazione elettronici
+Procedure per il mantenimento della stabilità degli strumenti
+di misurazione elettronici
 1
 
 Manutenzione
@@ -420,24 +497,33 @@ Misure comparative
 
 Il tenore alcolico va determinato con almeno tre campioni scelti all’interno
 del campo di misurazione totale dello strumento di misurazione.
+
+2.2
+
 La misura comparativa va eseguita alla temperatura d’impiego abituale dello
 strumento di misurazione elettronico.
 
 2.3
 
-Lo scarto massimo ammesso è dello 0,1 % vol o dello 0,1 % mass.
+Lo scarto massimo ammesso equivale agli errori massimi tollerati secondo
+l’allegato 2 numero 4.
 
-7
+14
+
+8
+
+Aggiornato dal n. II cpv. 2 dell’O del DFGP del 28 mar. 2017, in vigore dal 1° mag. 2017
+(RU 2017 2621).
 
 941.210.2
 
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+O sulla determinazione del tenore alcolico
 
-Allegato 412
+Allegato 415
 (art. 13)
 
-Marchi di conformità e necessarie indicazioni supplementari per
-gli strumenti di misurazione elettronici
+Marchi di conformità e necessarie indicazioni supplementari
+per gli strumenti di misurazione elettronici
 1
 1.1
 
@@ -465,7 +551,8 @@ marcatura di conformità;
 delle seguenti iscrizioni:
 1. nome del fabbricante,
 2. il numero del certificato di esame del tipo,
-3. se del caso, valori limite particolari di temperatura nella forma
+3. accuratezza in % vol oppure % mass,
+4. se del caso, valori limite particolari di temperatura nella forma:
 «… °C / … °C».
 
 Dispositivo per l’apposizione del marchio di conformità
@@ -474,29 +561,22 @@ apposti sullo strumento in modo che sia impossibile rimuoverli senza danneggiare
 è installato nella sua regolare posizione di funzionamento. Il marchio di conformità e le iscrizioni devono essere apposti insieme sullo strumento ma in
 maniera distinta.
 
-1.3
-
-Utilizzazione di una targhetta di supporto
-Se si utilizza una targhetta di supporto, questa deve poter essere assicurata
-mediante sigillatura, a meno che la sua eventuale asportazione dallo stru-
-
-12
-
-8
+15
 
 Aggiornato dal n. I 3 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in materia di
-metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
-
-O sulla determinazione del tenore alcolico
-
-941.210.2
-
-mento comporti il danneggiamento della medesima. Se la targhetta di supporto va assicurata mediante sigillatura, deve essere possibile apporvi un sigillo di garanzia.
+metrologia (RU 2012 7183) e dal n. II cpv. 2 dell’O del DFGP del 28 mar. 2017, in vigore
+dal 1° mag. 2017 (RU 2017 2621).
 
 9
 
 941.210.2
 
-10
+1.3
 
 Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
+Utilizzazione di una targhetta di supporto
+Se si utilizza una targhetta di supporto, questa deve poter essere assicurata
+mediante sigillatura, a meno che la sua eventuale asportazione dallo strumento comporti il danneggiamento della medesima. Se la targhetta di supporto va assicurata mediante sigillatura, deve essere possibile apporvi un sigillo di garanzia.
+
+10

@@ -5,17 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/664"
 title: "Ordonnance du DFJP du 5 octobre 2010 sur les instruments de mesure utilisés pour déterminer la teneur en alcool et la quantité d'alcool (Ordonnance sur la détermination d'alcool, OdA)"
 short: "OdA"
 lang: "fr"
-version: "2016-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/664/20160420/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-664-20160420-fr-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/664/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-664-20170501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 941.210.2
 Ordonnance du DFJP
-sur les instruments de mesure utilisés pour déterminer
-la teneur en alcool et la quantité d’alcool
+sur les instruments de mesure utilisés pour déterminer la
+teneur en alcool et la quantité d’alcool
 (Ordonnance sur la détermination d’alcool, OdA)
-du 5 octobre 2010 (Etat le 20 avril 2016)
+du 5 octobre 2010 (Etat le 1er mai 2017)
 
 Le Département fédéral de justice et police (DFJP),
 vu les art. 5, al. 2, 8, al. 2, 11, al. 2, 16, al. 2, 24, al. 3, et 33 de l’ordonnance
@@ -98,8 +98,7 @@ quantité d’alcool: volume d’alcool pur exprimé en litres d’un mélange e
 
 f.
 
-instrument de mesure non électronique: instrument de mesure indiquant la
-teneur en alcool à la température ambiante;
+alcoomètre3: instrument de mesure indiquant la teneur en alcool à la température ambiante;
 
 g.
 
@@ -133,22 +132,24 @@ Méthode de conversion
 teneur en alcool à la température de référence.
 2 Sont applicables pour la conversion les tables alcoométriques internationales selon
 
-la Norme OIML R 22, édition 19753.
-3 L’Institut fédéral de métrologie (METAS)4 publie les tables alcoométriques sous
+la Norme OIML R 22, édition 19754.
+3 L’Institut fédéral de métrologie (METAS)5 publie les tables alcoométriques sous
 
 forme électronique.
-
 3
-
 4
+
+5
 
 2
 
+Nouvelle expression selon le ch. I de l’O du DFJP du 28 mars 2017, en vigueur depuis le
+1er mai 2017 (RO 2017 2621). Il a été tenu compte de cette mod. dans tout le texte.
 Recommandation Internationale OIML R 22, Tables alcoométriques internationales,
 Edition 1975. La version française ou anglaise des normes mentionnées peut être obtenue
 contre paiement auprès de l’Institut fédéral de métrologie 3003 Berne, consultée gratuitement ou téléchargée depuis l’adresse suivante: www.oiml.org/publications.
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 
 O sur la détermination d’alcool
 
@@ -167,7 +168,7 @@ la quantité d’alcool.
 3 Pour déterminer la masse totale et le volume total, il convient d’utiliser des instruments de mesure soumis à l’ordonnance sur les instruments de mesure.
 4 Les distilleries agricoles au sens de l’art. 3, al. 1, let. c, de l’ordonnance du 12 mai
 
-1999 sur l’alcool (OLalc)5 peuvent également utiliser des instruments de mesure non
+1999 sur l’alcool (OLalc)6 peuvent également utiliser des instruments de mesure non
 soumis à l’ordonnance sur les instruments de mesure pour déterminer la masse totale
 ou le volume total.
 
@@ -204,26 +205,26 @@ Exigences essentielles
 Les instruments de mesure électroniques doivent répondre aux exigences essentielles
 fixées à l’annexe 1 de l’ordonnance sur les instruments de mesure et à l’annexe 2 de
 la présente ordonnance.
+Art. 11
 
-5
+Procédures de mise sur le marché
+
+La conformité des instruments de mesure électroniques avec les exigences essentielles mentionnées à l’art. 10 peut être évaluée et certifiée selon la procédure suivante prévue à l’annexe 2 de l’ordonnance sur les instruments de mesure:
+
+6
 
 RS 680.11
 
 3
 
 941.210.2
-Art. 11
+a.
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-Procédures de mise sur le marché
-
-La conformité des instruments de mesure électroniques avec les exigences essentielles mentionnées à l’art. 10 peut être évaluée et certifiée selon la procédure suivante prévue à l’annexe 2 de l’ordonnance sur les instruments de mesure:
-a.
-
 examen de type (module B); et
 
-b.6 déclaration de conformité au type sur la base d’un contrôle interne de la
+b.7 déclaration de conformité au type sur la base d’un contrôle interne de la
 fabrication et de contrôles supervisés de l’instrument à des intervalles
 aléatoires (module C2).
 Art. 12
@@ -257,7 +258,7 @@ Art. 14
 
 Modification du droit en vigueur
 
-…7
+…8
 Art. 15
 
 Dispositions transitoires
@@ -269,8 +270,9 @@ Art. 16
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2011.
-6
+
 7
+8
 
 4
 
@@ -289,7 +291,7 @@ non électroniques
 1
 
 Classes d’exactitude I à III
-Sont applicables les exigences de la Norme OIML R 44, édition 19858.
+Sont applicables les exigences de la Norme OIML R 44, édition 19859.
 
 2
 
@@ -304,8 +306,7 @@ alcool à déterminer.
 2.2
 
 Le thermomètre doit afficher un écart d’échelle maximum de 1,0 °C.
-L’erreur maximale tolérée représente un demi-écart d’échelle. Le thermomètre peut être intégré dans un instrument de mesure non électronique de la
-classe d’exactitude IV.
+L’erreur maximale tolérée représente un demi-écart d’échelle. Le thermomètre peut être intégré dans un alcoomètre de la classe d’exactitude IV.
 
 3
 
@@ -317,16 +318,11 @@ aux classes d’exactitude suivantes:
 
 3.2
 
-8
-
-9
-10
-
 Champ d’application
 
 Classe d’exactitude
 
-OLalc9
+OLalc10
 
 Classe II
 
@@ -339,9 +335,15 @@ Classe IV
 Classe IV
 
 Ordonnance du DFI du 23 novembre 2005 sur les boissons
-alcooliques10
+alcooliques11
 
 Classe IV
+
+La méthode de mesure applicable est fixée dans le Manuel suisse des denrées alimentaires (MSDA).
+9
+
+10
+11
 
 Recommandation Internationale OIML R 44, Alcoomètres et aéromètres pour alcool et
 thermomètres utilisés en alcoométrie, Edition 1985. Le texte français ou anglais de la
@@ -357,42 +359,104 @@ RO 2013 4977 art. 104]. Voir actuellement l’O du DFI du 29 nov. 2013
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-La méthode de mesure applicable est fixée dans le Manuel suisse des denrées alimentaires (MSDA).
-
-6
-
-O sur la détermination d’alcool
-
-941.210.2
-Annexe 2
+Annexe 212
 (art. 10)
 
-Exigences spécifiques afférentes aux instruments de
-mesure électroniques
+Exigences spécifiques afférentes aux instruments de mesure
+électroniques
 1
 
 Normes
-Sont applicables aux instruments de mesure électroniques les normes internationales suivantes11:
-– EN ISO 15212-1: 1999, densimètres à oscillations, Partie 1: Instruments de laboratoire;
+Les instruments de mesure électroniques doivent être conformes à une des
+normes internationales suivantes13:
+– EN ISO 15212-1: 1999, densimètres à oscillations, Partie 1: Instruments de laboratoire,
 – EN ISO 15121-2: 2002, densimètres à oscillations, Partie 2: Instruments industriels pour liquides homogènes.
 
 2
 
-Conversion de la densité en teneur en alcool
-L’instrument de mesure électronique doit convertir la densité mesurée en
-teneur en alcool à la température de référence selon les tables alcoométriques internationales et conformément à l’art. 5, al. 3.
+Plages de mesure
+
+2.1
+
+La plage de mesure minimale des instruments de mesure électroniques est la
+suivante:
+Mesurande
+
+Plage de mesure
+
+Teneur en alcool en pourcentage massique
+
+(0 … 100) % mass
+
+Teneur en alcool en pourcentage volumique
+
+(0 … 100) % vol
+
+2.2
+
+L’instrument de mesure électronique doit convertir et indiquer la densité
+mesurée en teneur en alcool à la température de référence selon les tables
+alcoométriques internationales et conformément à l’art. 6, al. 2.
 
 3
 
+Conditions de fonctionnement nominales
+Les valeurs des conditions de fonctionnement nominales doivent être spécifiées par le fabricant comme suit:
+
+3.1
+
+12
+13
+
+6
+
+Pour les grandeurs d’influence climatiques et mécaniques:
+– une étendue de température d’au moins –10 °C à 40 °C pour l’environnement climatique,
+– la classe d’environnement mécanique M1,
+– la classe d’environnement électromagnétique E1.
+
+Nouvelle teneur selon le ch. II al. 1 de l’O du DFJP du 28 mars 2017, en vigueur depuis le
+1er mai 2017 (RO 2017 2621).
+Les normes mentionnées peuvent être obtenues auprès de l’Association suisse de normalisation (SNV), Bürglistr. 29, 8400 Winterthour, www.snv.ch ou consultées gratuitement
+auprès de l’Institut fédéral de métrologie, 3003 Berne.
+
+O sur la détermination d’alcool
+
+941.210.2
+
+3.2
+
+Pour les grandeurs d’influence de la puissance électrique:
+– l’étendue de tension et de fréquence pour l’alimentation en courant
+alternatif,
+– les limites de l’alimentation en courant continu.
+
+3.3
+
+Pour la pression ambiante:
+– valeurs minimale et maximale de la pression ambiante: pmin ≤ 860 hPa,
+pmax ≥ 1060 hPa.
+
+4
+
+Erreurs maximales tolérées
+L’écart maximal autorisé dans la plage de mesure, dans les conditions de
+fonctionnement nominales fixées au ch. 3, correspond à l’exactitude indiquée par le fabricant.
+
+5
+
 Champ d’application
+
+5.1
+
 Les instruments de mesure électroniques peuvent être utilisés dans les
-champs d’application pour lesquels sont autorisés les instruments de mesure
-non-électroniques de la classe d’exactitude IV (annexe 1, ch. 3).
+champs d’application pour lesquels les alcoomètres de la classe d’exactitude
+IV sont autorisés (annexe 1, ch. 3).
 
-11
+5.2
 
-Les normes mentionnées peuvent être obtenues auprès de l’Association suisse de normalisation (SNV), 8400 Winterthur, ou consultées gratuitement auprès de l’Institut fédéral de
-métrologie, 3003 Berne.
+Les instruments de mesure électroniques présentant une exactitude de
+≤ 0,1 % vol ou ≤ 0,1 % mass peuvent être utilisés dans les champs d’application pour lesquels les alcoomètres de la classe d’exactitude II sont autorisés (annexe 1, ch. 3).
 
 7
 
@@ -400,7 +464,7 @@ métrologie, 3003 Berne.
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-Annexe 3
+Annexe 314
 (art. 12)
 
 Procédures de maintien de la stabilité de mesure des instruments
@@ -443,14 +507,20 @@ l’instrument de mesure électronique.
 
 2.3
 
-L’écart maximum autorisé est de 0,1 % vol ou 0,1 % mass.
+L’écart maximal autorisé correspond aux erreurs maximales tolérées fixées à
+l’annexe 2, ch. 4.
+
+14
 
 8
+
+Mise à jour selon le ch. II al. 2 de l’O du DFJP du 28 mars 2017, en vigueur depuis le
+1er mai 2017 (RO 2017 2621).
 
 O sur la détermination d’alcool
 
 941.210.2
-Annexe 412
+Annexe 415
 (art. 13)
 
 Marque de conformité et indications supplémentaires nécessaires
@@ -484,7 +554,8 @@ marque de conformité;
 des inscriptions suivantes:
 1. nom du fabricant,
 2. le numéro du certificat d’examen de type,
-3. le cas échéant, les limites particulières de température sous la
+3. exactitude en % vol ou en % mass,
+4. le cas échéant, les limites particulières de température sous la
 forme: «… °C / … °C».
 
 Aménagement permettant l’apposition de la marque de
@@ -494,10 +565,11 @@ tels qu’il soit impossible de les enlever sans les endommager et doivent être
 visibles lorsque l’instrument de mesure se trouve en position de fonctionnement normal. La marque et les inscriptions indiquées doivent être apposées
 ensemble sur l’instrument de manière distincte.
 
-12
+15
 
 Mise à jour selon le ch. I 3 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales en
-métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
+métrologie)(RO 2012 7183) et le ch. II al. 2 de l’O du DFJP du 28 mars 2017, en vigueur
+depuis le 1er mai 2017 (RO 2017 2621).
 
 9
 
