@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.40"
 title: "Règlement d'exécution de la loi sur l'harmonisation et la coordination des prestations sociales"
 lang: "fr"
-version: "2016-09-21"
-source: "https://www.lexfind.ch/tolv/63574/fr"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/63576/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12123"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ d'exécution de la loi sur l'harmonisation et la coordination
 des prestations sociales (RELHaCoPS)
 
 Etat au
-21 septembre 2016
+er
+1 mai 2017
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'harmonisation et la coordination des prestations sociales
@@ -354,7 +355,10 @@ ACCORD, met à jour ou corrige les données qui y figurent déjà, date et
 signe le formulaire;
 d) joint au formulaire toutes les pièces justificatives demandées;
 e) peut solliciter l'aide du guichet ACCORD pour compléter le formulaire.
+2
 
+La personne qui sollicite des prestations s'engage à communiquer sans tarder
+à l'autorité compétente tout changement dans sa situation personnelle ou
 4)
 5)
 6)
@@ -370,10 +374,6 @@ RSN 831.10
 5
 
 831.40
-2
-
-La personne qui sollicite des prestations s'engage à communiquer sans tarder
-à l'autorité compétente tout changement dans sa situation personnelle ou
 matérielle au même titre que celle de tous les membres de son UER, tant en
 Suisse qu'à l'étranger. Les changements peuvent notamment concerner l'état
 civil, le nombre de personnes vivant sous le même toit, le domicile, le revenu
@@ -442,16 +442,14 @@ b) des personnes qui composent l'UER de ses parents.
 
 En cas de divorce ou de séparation de ses parents, l'article 20 s'applique par
 analogie.
-
-6
-
-831.40
 3
 
 Lorsque l'enfant mineur ou majeur en formation ne partage le domicile
 d'aucun de ses parents et qu'il n'entretient de relation avec aucun d'eux, son
 UER n'est composée que de lui-même.
+6
 
+831.40
 Section 2: Définitions
 Divorce et
 séparation
@@ -512,10 +510,6 @@ décision de taxation.
 
 Les montants des rubriques sont au besoin actualisés pour tenir compte des
 modifications intervenues.
-
-7
-
-831.40
 Situations
 particulières
 
@@ -527,11 +521,18 @@ fournies par le demandeur.
 Lorsque l'un des membres de l'UER exerce une activité lucrative
 indépendante au sens de la loi sur les contributions directes (LCDir), les
 revenus, charges et fortune le concernant sont établis notamment sur la base
+7
+
+831.40
 des éléments résultant de la dernière décision de taxation, selon les modalités
 définies par directive.
 Référence à la
-Art. 30 Les chiffres mentionnés dans le présent chapitre se réfèrent aux
-déclaration d'impôt rubriques de la déclaration d'impôt et de la décision de taxation.
+Art. 30
+déclaration d'impôt
+
+Les chiffres mentionnés dans le présent chapitre se réfèrent aux
+rubriques de la déclaration d'impôt et de la décision de taxation.
+
 Revenu de
 l'activité
 
@@ -572,11 +573,12 @@ Rentes et
 pensions
 
 Art. 32
-er
 
 1
 
 Sont retenues les rentes et pensions suivantes:
+
+er
 
 a) 1 pilier, AVS/AI, chiffre 2.1;
 b) 2e pilier, prévoyance professionnelle, chiffre 2.2;
@@ -584,9 +586,6 @@ c) 3e pilier A, prévoyance individuelle liée, chiffre 2.3;
 d) 3e pilier B, autres rentes et pensions, chiffre 2.4;
 e) pensions alimentaires;
 f) prestations de l'assurance militaire.
-8
-
-831.40
 2
 
 Les rentes et pensions ci-devant sont prises en considération à 100%, même
@@ -596,6 +595,9 @@ lorsqu'elles ne sont pas ou que partiellement imposables.
 Les prestations de prévoyance professionnelle, de prévoyance individuelle
 liée et individuelle libre, versées sous forme de capital, ainsi que les bénéfices
 de liquidation sont pris en compte.
+8
+
+831.40
 4
 
 Sont également prises en compte les rentes et pensions auxquelles les
@@ -660,9 +662,6 @@ Art. 38
 
 Est retenu en principe le montant de la fortune nette, chiffre 6.15.
 
-9
-
-831.40
 2
 
 La législation applicable à la prestation définit de quelle façon est prise en
@@ -672,7 +671,9 @@ Dessaisissement
 Art. 39 La législation applicable à la prestation détermine la mesure dans
 laquelle il est tenu compte des éléments de revenus et de fortune dont les
 personnes composant l'unité économique de référence se sont dessaisies.
+9
 
+831.40
 CHAPITRE VI
 Processus d'examen du droit aux prestations sociales
 Ordre d'examen
@@ -716,7 +717,7 @@ Art. 44 1Toute modification du RDU entraîne un réexamen du droit aux
 prestations.
 2
 
-Les prestations énoncées aux lettres b), c) et d) de l'article 16 ne sont
+Les prestations énoncées aux lettres b, c et d de l'article 16 ne sont
 réexaminées que lorsque le RDU est modifié d'au moins 20%.
 Prestation
 
@@ -731,18 +732,18 @@ lorsque le revenu déterminant de ces prestations s'en trouve modifié d'au
 moins 20%, à l'exception de l'aide sociale matérielle.
 Rétroactif
 
-10
-
 Art. 46 Les services et offices prestataires informent le guichet ACCORD
 lorsqu'ils apprennent que des revenus ou des prestations entrant dans le RDU
 sont octroyés avec effet rétroactif.
 
-831.40
 Restitution
 
 Art. 47 Les services et offices prestataires informent le guichet ACCORD
 lorsqu'ils demandent la restitution de prestations qu'ils ont octroyées.
 
+10
+
+831.40
 CHAPITRE VII
 BACEDOS et protection des données
 Données
@@ -797,10 +798,6 @@ l'accomplissement de leurs tâches.
 
 Ils traitent ces données de manière confidentielle par rapport à des tiers, sauf
 lorsqu'ils opèrent en application de la LHaCoPS.
-
-11
-
-831.40
 Consultation des
 données par les
 personnes dont
@@ -809,16 +806,19 @@ traitées
 
 Art. 51 1Les personnes dont des données sont traitées dans le cadre de la
 BACEDOS peuvent demander de consulter les données les concernant.
+2
 
+Une demande de consultation peut être formulée auprès du guichet ACCORD
+compétent.
+
+11
+
+831.40
 Organe de gestion
 et d'organisation
 
 Art. 52
 
-2
-
-Une demande de consultation peut être formulée auprès du guichet ACCORD
-compétent.
 1
 
 Le service est l'organe de gestion et d'organisation de la BACEDOS.
@@ -873,13 +873,7 @@ archivage
 
 Art. 55 La conservation, la destruction et l'archivage des documents contenus
 dans la BACEDOS font l'objet d'une directive.
-9)
 
-12
-
-RSN 150.30
-
-831.40
 Traitement des
 Art. 56 1L’organe d’exploitation de la BACEDOS est compétent pour
 données à des fins
@@ -890,6 +884,13 @@ communication à des autorités et institutions cantonales, fédérales et
 recherche
 
 communales et à des tiers.
+9)
+
+12
+
+RSN 150.30
+
+831.40
 2
 
 Pour le surplus, la loi sur la statistique cantonale, du 25 janvier 201110),
@@ -943,7 +944,7 @@ FO 2008 N° 20
 
 Annexe 1
 Accès aux données de la BACEDOS (art. 49 RELHaCoPS) pour les services compétents, les guichets ACCORD ainsi que les services et offices
-prestataires
+prestataires13)
 
 O = Oui
 N = Non
@@ -970,7 +971,7 @@ données
 des autres
 guichets
 
-OFET
+OMAT
 
 OCAM
 
@@ -1032,5 +1033,11 @@ N
 N
 
 N
+
+13)
+
+er
+
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
 
 14
