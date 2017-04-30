@@ -4,8 +4,8 @@ sr: "412.101.221.73"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/811"
 title: "Ordinanza della SEFRI del 26 settembre 2011 sulla formazione professionale di base Impiegata di commercio/Impiegato di commercio con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/811/20150101/it/xml/fedlex-data-admin-ch-eli-cc-2011-811-20150101-it-xml.xml"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/811/20170501/it/xml/fedlex-data-admin-ch-eli-cc-2011-811-20170501-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI**<sup>[^1]</sup>** <br>sulla formazione professionale di base <br>Impiegata di commercio/Impiegato di commercio <br>con attestato federale di capacità (AFC)
 
-del 26 settembre 2011 (Stato 1° gennaio 2015)
+del 26 settembre 2011 (Stato 1° maggio 2017)
 
 |  | Impiegata di commercio AFC/Impiegato di commercio AFC Kauffrau EFZ/Kaufmann EFZ Employée de commerce CFC/Employé de commerce CFC |
 |---|---|
@@ -180,9 +180,9 @@ I contenuti della cultura generale vengono impartiti in modo integrato nell’am
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
-###### Art. 14 Requisiti professionali minimi richiesti ai formatori
+###### Art. 14 Requisiti professionali richiesti ai formatori[^6]
 
-I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+I requisiti professionali sono soddisfatti se il formatore possiede una delle seguenti qualifiche:[^7]
 
 - a. attestato federale di capacità di impiegato di commercio AFC con almeno due anni di esperienza professionale nel campo d’insegnamento;
 - b. attestato federale di capacità di impiegato di commercio qualificato con formazione di base e attestato federale di capacità di impiegato di commercio qualificato con formazione estesa, con almeno due anni di esperienza professionale nel campo d’insegnamento;
@@ -224,7 +224,7 @@ Una persona in formazione può svolgere il tirocinio in un’azienda se:
 
 <sup>6</sup> La guida e gli strumenti relativi alle situazioni di apprendimento e di lavoro e alle unità procedurali vengono definite dai rami di formazione e d’esame commerciali riconosciuti.
 
-###### Art. 17 Documentazione dell’apprendimento e delle prestazioni scolastiche <br>e cambiamento del profilo
+###### Art. 17 Documentazione dell’apprendimento e delle prestazioni scolastiche e cambiamento del profilo
 
 <sup>1</sup> Gli operatori della formazione scolastica documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
 
@@ -263,7 +263,7 @@ Il feedback individuale sulla promozione provvisoria è finalizzato a informare 
 
 <sup>10</sup> I cambiamenti di profilo sono riportati nel contratto di tirocinio, sempre che in quest’ultimo non sia disposto diversamente. L’autorità cantonale competente prende le misure necessarie.
 
-###### Art. 18 Documentazione dell’apprendimento e delle prestazioni <br>nei corsi interaziendali
+###### Art. 18 Documentazione dell’apprendimento e delle prestazioni nei corsi interaziendali
 
 <sup>1</sup> I rami di formazione e d’esame responsabili dei corsi interaziendali possono documentare le prestazioni delle persone in formazione mediante controlli delle competenze secondo le disposizioni del piano di formazione.
 
@@ -295,13 +295,13 @@ Mediante esame anticipato possono essere valutati verso la fine del secondo anno
 - a. una lingua straniera nel profilo E;
 - b. il campo di qualificazione «informazione, comunicazione, amministrazione» (ICA).
 
-###### Art. 21 Durata e svolgimento della procedura di qualificazione <br>con esame finale
+###### Art. 21 Durata e svolgimento della procedura di qualificazione con esame finale
 
 <sup>1</sup>
 
 Nella parte aziendale della procedura di qualificazione con esame finale vengono esaminati i campi di qualificazione sotto elencati nel modo seguente:
 
-- a. pratica professionale – scritto: questo esame verte sugli obiettivi di valutazione dell’azienda e dei corsi interaziendali (l’esame dura 90–120 minuti)[^6];
+- a. pratica professionale – scritto: questo esame verte sugli obiettivi di valutazione dell’azienda e dei corsi interaziendali (l’esame dura 90–120 minuti)[^8];
 - b. pratica professionale – orale: questo esame si svolge sotto forma di colloquio professionale o di gioco di ruolo e verte sugli obiettivi di valutazione dell’azienda e dei corsi interaziendali (l’esame dura 30 minuti).
 
 <sup>2</sup>
@@ -324,7 +324,7 @@ Nella parte scolastica della procedura di qualificazione con esame finale vengon
 
 <sup>3</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
-<sup>4</sup> Nei campi di qualificazione delle lingue straniere, gli esami o parti di esami possono essere sostituiti da certificati linguistici internazionali riconosciuti dalla SEFRI su richiesta della competente organizzazione del mondo del lavoro.[^7]
+<sup>4</sup> Nei campi di qualificazione delle lingue straniere gli esami o parti di esami possono essere sostituiti da diplomi internazionali di lingue straniere a condizione che siano riconosciuti dalla SEFRI. L’articolo 23 dell’ordinanza del 24 giugno 2009[^9] sulla maturità professionale si applica per analogia.[^10]
 
 ###### Art. 22 Superamento dell’esame finale, calcolo e ponderazione delle note
 
@@ -371,9 +371,9 @@ La nota della parte scolastica è data dalla media arrotondata a un decimale del
   - 4. informazione, comunicazione, amministrazione II (ICA II): la nota di materia arrotondata al punto o al mezzo punto corrisponde alla media delle note semestrali (ponderazione <sup>1</sup>/<sub>7</sub>);
   - 5. economia e società I (E&S I): la nota di materia arrotondata al punto o al mezzo punto corrisponde alla nota d’esame (ponderazione <sup>1</sup>/<sub>7</sub>);
   - 6. economia e società II (E&S II): la nota di materia arrotondata al punto o al mezzo punto corrisponde alla media delle note semestrali (ponderazione <sup>1</sup>/<sub>7</sub>);
-  - 7.
-    lavori di progetto: la nota di materia arrotondata a un decimale è composta in parti uguali dalla note «Approfondire e collegare» e «Lavoro autonomo» (ponderazione <sup>1</sup>/<sub>7</sub>):
-    - – «Approfondire e collegare»: nel corso dell’intera formazione si devono svolgere tre moduli; la media delle note dei moduli svolti, arrotondata al punto o al mezzo punto, costituisce la nota di «Approfondire e collegare»;
+  - 7.[^11]
+    lavori di progetto: la nota di materia arrotondata a un decimale è composta in parti uguali dalle note «Approfondire e collegare» e «Lavoro autonomo» (ponderazione <sup>1</sup>/<sub>7</sub>):
+    - – «Approfondire e collegare»: nel corso dell’intera formazione si devono svolgere da due a tre moduli; la media delle note dei moduli svolti, arrotondata al punto o al mezzo punto, costituisce la nota di «Approfondire e collegare»,
     - – «Lavoro autonomo»: nel corso della seconda metà della formazione le persone in formazione svolgono autonomamente un lavoro che comprende varie competenze operative; sussiste una possibilità di scelta del tema; sono ammessi i lavori di gruppo; la scuola decide se deve essere fornita una prestazione orale supplementare; le valutazioni costituiscono la nota di «Lavoro autonomo»;
 - b.
   profilo E:
@@ -383,9 +383,9 @@ La nota della parte scolastica è data dalla media arrotondata a un decimale del
   - 4. informazione, comunicazione, amministrazione (ICA): la nota di materia arrotondata a un decimale è composta in parti uguali dalla nota d’esame e dalla nota scolastica (ponderazione <sup>1</sup>/<sub>8</sub>);
   - 5. economia e società I (E&S I): la nota di materia arrotondata al punto o al mezzo punto corrisponde alla nota d’esame (ponderazione <sup>2</sup>/<sub>8</sub>);
   - 6. economia e società II (E&S II): la nota di materia arrotondata al punto o al mezzo punto corrisponde alla media delle note semestrali (ponderazione <sup>1</sup>/<sub>8</sub>);
-  - 7.
-    lavori di progetto: la nota di materia arrotondata a un decimale è composta in parti uguali dalla note «Approfondire e collegare» e «Lavoro autonomo» (ponderazione <sup>1</sup>/<sub>8</sub>):
-    - – «Approfondire e collegare»: nel corso dell’intera formazione si devono svolgere tre moduli; la media delle note dei moduli svolti, arrotondata al punto o al mezzo punto, costituisce la nota di «Approfondire e collegare»;
+  - 7.[^12]
+    lavori di progetto: la nota di materia arrotondata a un decimale è composta in parti uguali dalle note «Approfondire e collegare» e «Lavoro autonomo» (ponderazione <sup>1</sup>/<sub>8</sub>):
+    - – «Approfondire e collegare»: nel corso dell’intera formazione si devono svolgere da due a tre moduli; la media delle note dei moduli svolti, arrotondata al punto o al mezzo punto, costituisce la nota di «Approfondire e collegare»,
     - – «Lavoro autonomo»: nel corso della seconda metà della formazione le persone in formazione svolgono autonomamente un lavoro che comprende varie competenze operative; sussiste una possibilità di scelta del tema; sono ammessi i lavori di gruppo; la scuola decide se deve essere fornita una prestazione orale supplementare; le valutazioni costituiscono la nota di «Lavoro autonomo».
 
 <sup>5</sup> Le note scolastiche della parte scolastica sono date dalla media arrotondata al punto o al mezzo punto di tutte le note semestrali conseguite nella relativa area disciplinare e nel relativo profilo. In caso di passaggio dalla maturità professionale svolta parallelamente alla formazione professionale al profilo E senza maturità professionale, per le note di materia di cui all’articolo 44 capoverso 2 fanno stato unicamente le nuove note scolastiche.
@@ -408,7 +408,7 @@ Qualora si ripeta l’esame finale senza frequentare nuovamente la formazione pr
 Se la nota di materia dei lavori di progetto è insufficiente e si ripetono almeno due semestri di insegnamento si applica la seguente regola:
 
 - a. se la nota «approfondire e collegare» è insufficiente, deve essere ripetuto e valutato un modulo «approfondire e collegare». Per il calcolo della nuova nota di materia fa stato solo la nuova nota;
-- b. se la nota «lavoro autonomo» è insufficiente, deve essere ripetuto il lavoro autonomo. Per il calcolo della nuova nota di materia fa stato solo la nuova nota.[^8]
+- b. se la nota «lavoro autonomo» è insufficiente, deve essere ripetuto il lavoro autonomo. Per il calcolo della nuova nota di materia fa stato solo la nuova nota.[^13]
 
 ###### Art. 24 Caso particolare
 
@@ -468,9 +468,9 @@ La formazione professionale pratica è costituita solitamente da:
 
 <sup>3</sup> L’insegnamento scolastico congiunge l’insegnamento teorico con l’insegnamento incentrato su situazioni-problema.
 
-<sup>4</sup> L’insegnamento scolastico può essere integrato da ulteriori materie di cultura generale. Le altre modalità sono disciplinate nel piano di formazione.[^9]
+<sup>4</sup> L’insegnamento scolastico può essere integrato da ulteriori materie di cultura generale. Le altre modalità sono disciplinate nel piano di formazione.[^14]
 
-<sup>5</sup> …[^10]
+<sup>5</sup> …[^15]
 
 ###### Art. 28 Modelli di formazione
 
@@ -488,7 +488,7 @@ La formazione professionale pratica nei due modelli si articola nel modo seguent
 - a. modello concentrato: uno stage aziendale di lunga durata è completato regolarmente da parti pratiche integrate sistematicamente nell’insegnamento scolastico, da corsi interaziendali e dall’insegnamento incentrato su situazioni-problema;
 - b. modello integrato: la formazione professionale pratica viene impartita soprattutto mediante parti pratiche integrate sistematicamente nell’insegnamento scolastico. A queste ultime si aggiungono brevi stage aziendali nonché l’insegnamento incentrato su situazioni-problema.
 
-###### Art. 29[^11] Parti svolte dai luoghi di formazione
+###### Art. 29[^16] Parti svolte dai luoghi di formazione
 
 <sup>1</sup>
 
@@ -520,9 +520,9 @@ La formazione scolastica si articola nel modo seguente:
 
 ###### Art. 31 Documentazione dell’apprendimento e delle prestazioni
 
-<sup>1</sup> La documentazione dell’apprendimento e delle prestazioni è retta per analogia dagli articoli 16–18 nonché dalle disposizioni d’esecuzione di cui all’articolo 45 capoverso 4 lettera h.[^12]
+<sup>1</sup> La documentazione dell’apprendimento e delle prestazioni è retta per analogia dagli articoli 16–18 nonché dalle disposizioni d’esecuzione di cui all’articolo 45 capoverso 4 lettera h.[^17]
 
-###### Art. 32[^13] Promozione e cambiamento di profilo
+###### Art. 32[^18] Promozione e cambiamento di profilo
 
 I Cantoni disciplinano le disposizioni in materia di promozione. Il regolamento di promozione può includere ulteriori materie di cultura generale ai sensi dell’articolo 27 capoverso 4.
 
@@ -530,7 +530,7 @@ I Cantoni disciplinano le disposizioni in materia di promozione. Il regolamento 
 
 <sup>1</sup> Gli operatori della formazione di base organizzata dalla scuola preparano le persone in formazione allo stage aziendale di lunga durata e le seguono durante il suo svolgimento.
 
-<sup>2</sup> Lo stage aziendale di lunga durata si svolge alla fine dell’insegnamento scolastico. Eventuali deroghe giustificate devono essere concordate con la competente organizzazione del mondo del lavoro.[^14]
+<sup>2</sup> Lo stage aziendale di lunga durata si svolge alla fine dell’insegnamento scolastico. Eventuali deroghe giustificate devono essere concordate con la competente organizzazione del mondo del lavoro.[^19]
 
 <sup>3</sup> I requisiti per le aziende di stage sono retti dalle disposizioni della sezione 6.
 
@@ -541,15 +541,15 @@ I Cantoni disciplinano le disposizioni in materia di promozione. Il regolamento 
 Nella procedura di qualificazione con esame finale della formazione professionale pratica vengono esaminati i campi di qualificazione sotto elencati nel modo seguente:
 
 - a. pratica professionale – scritto: l’esame verte sugli obiettivi di valutazione della formazione professionale pratica (l’esame dura 90-120 minuti);
-- b. pratica professionale – orale: l’esame si svolge sotto forma di colloquio professionale o di gioco di ruolo; esso verte sugli obiettivi di valutazione della formazione professionale pratica (l’esame dura 30 minuti).[^15]
+- b. pratica professionale – orale: l’esame si svolge sotto forma di colloquio professionale o di gioco di ruolo; esso verte sugli obiettivi di valutazione della formazione professionale pratica (l’esame dura 30 minuti).[^20]
 
-<sup>2</sup> Nel modello concentrato la procedura di qualificazione con esame finale per l’insegnamento scolastico, compreso il lavoro autonomo, si svolge verso la fine dell’insegnamento scolastico.[^16]
+<sup>2</sup> Nel modello concentrato la procedura di qualificazione con esame finale per l’insegnamento scolastico, compreso il lavoro autonomo, si svolge verso la fine dell’insegnamento scolastico.[^21]
 
-###### Art. 34a[^17] Riconoscimento degli apprendimenti acquisiti utili ai fini della qualificazione
+###### Art. 34a[^22] Riconoscimento degli apprendimenti acquisiti utili ai fini della qualificazione
 
 Su richiesta della competente organizzazione del mondo del lavoro, la SEFRI può riconoscere gli apprendimenti acquisiti utili ai fini della qualificazione previsti dallo stage di lunga durata come parzialmente o interamente equivalenti ai campi di qualificazione di cui all’articolo 34 capoverso 1.
 
-###### Art. 35[^18] Calcolo delle note
+###### Art. 35[^23] Calcolo delle note
 
 <sup>1</sup>
 
@@ -650,9 +650,9 @@ Se l’attestato federale di capacità è stato conseguito mediante procedura di
 - b. la nota della parte scolastica e le note di materia della parte scolastica e, fatto salvo l’articolo 24 capoverso 1, la nota dei lavori di progetto;
 - c. il profilo scolastico;
 - d. il ramo di formazione e d’esame;
-- e. …[^19]
+- e. …[^24]
 
-<sup>4</sup> Se la nota di materia di una lingua straniera viene calcolata parzialmente o interamente in base a un certificato linguistico, ciò è specificato nel certificato delle note.[^20]
+<sup>4</sup> Se la nota di materia di una lingua straniera viene calcolata parzialmente o interamente in base a un certificato linguistico, ciò è specificato nel certificato delle note.[^25]
 
 ###### Art. 44 Certificato delle note per chi consegue la maturità professionale
 
@@ -664,17 +664,17 @@ Per chi consegue la maturità professionale l’ottenimento dell’attestato di 
 
 - a. lingua standard: prima lingua nazionale (sostituisce l’art. 22 cpv. 4 lett. b n. 1);
 - b. prima lingua straniera: seconda lingua nazionale (sostituisce l’art. 22 cpv. 4 lett. b n. 2);
-- c. seconda lingua straniera: terza lingua/inglese (sostituisce l’art. 22 cpv. 4 lett. b n. 3);[^21]
-- d. economia e società I (E&S I): la media arrotondata a un decimale delle note d’esame di «contabilità analitica e finanziaria» e «economia e diritto» (sostituisce l’art. 22 cpv. 4 lett. b n. 5);[^22]
-- e. economia e società II (E&S II): la media arrotondata a un decimale delle note scolastiche di «contabilità analitica e finanziaria» e «economia e diritto» (sostituisce l’art. 22 cpv. 4 lett. b n. 6).[^23]
+- c. seconda lingua straniera: terza lingua/inglese (sostituisce l’art. 22 cpv. 4 lett. b n. 3);[^26]
+- d. economia e società I (E&S I): la media arrotondata a un decimale delle note d’esame di «contabilità analitica e finanziaria» e «economia e diritto» (sostituisce l’art. 22 cpv. 4 lett. b n. 5);[^27]
+- e. economia e società II (E&S II): la media arrotondata a un decimale delle note scolastiche di «contabilità analitica e finanziaria» e «economia e diritto» (sostituisce l’art. 22 cpv. 4 lett. b n. 6).[^28]
 
-<sup>3</sup> Per «Lavoro autonomo», il conseguimento dell’attestato di capacità si basa sulla nota del progetto didattico interdisciplinare secondo il programma quadro per la maturità professionale (sostituisce l’art. 22 cpv. 4 lett. b n. 7).[^24]
+<sup>3</sup> Per «Lavoro autonomo», il conseguimento dell’attestato di capacità si basa sulla nota del progetto didattico interdisciplinare secondo il programma quadro per la maturità professionale (sostituisce l’art. 22 cpv. 4 lett. b n. 7).[^29]
 
 <sup>4</sup> Nel certificato delle note relativo all’attestato di capacità le note che si rifanno all’insegnamento o agli esami finali della maturità professionale sono debitamente contrassegnate.
 
 <sup>5</sup> Chi non soddisfa né i requisiti per il conseguimento dell’attestato federale di capacità né quelli per l’esame di maturità professionale può ripetere la procedura di qualificazione con esame finale e l’esame di maturità professionale o solamente la procedura di qualificazione con esame finale.
 
-# Sezione 12: Commissione svizzera per lo sviluppo professionale e la qualità <br>per impiegati di commercio AFC
+# Sezione 12: Commissione svizzera per lo sviluppo professionale e la qualità per impiegati di commercio AFC
 
 ###### Art. 45 Composizione della Commissione
 
@@ -687,7 +687,7 @@ La Commissione svizzera per lo sviluppo professionale e la qualità per impiegat
 - c. un rappresentante della Conferenza delle Direttrici e dei Direttori delle Scuole di Commercio Svizzere (CDSCS);
 - d. un rappresentante dell’associazione *Verband Schweizerischer Handelssch**u**len (VSH)*;
 - e. un rappresentante della Società degli impiegati del commercio (SIC Svizzera);
-- f. almeno un rappresentante della Conferenza svizzera degli uffici cantonali della formazione professionale (CSFP);[^25]
+- f. almeno un rappresentante della Conferenza svizzera degli uffici cantonali della formazione professionale (CSFP);[^30]
 - g. da uno a due rappresentanti dei docenti di materie professionali;
 - h. almeno un rappresentante della Confederazione.
 
@@ -697,7 +697,7 @@ La Commissione svizzera per lo sviluppo professionale e la qualità per impiegat
 
 <sup>4</sup>
 
-In qualità di commissione consultiva della competente organizzazione del mondo del lavoro, la Commissione svolge in particolare i seguenti compiti:[^26]
+In qualità di commissione consultiva della competente organizzazione del mondo del lavoro, la Commissione svolge in particolare i seguenti compiti:[^31]
 
 - a. verifica costantemente, ma almeno ogni cinque anni, l’ordinanza sulla formazione professionale di base e il piano di formazione in relazione agli sviluppi economici, tecnologici, ecologici e didattici. Nella verifica tiene conto di eventuali nuovi aspetti organizzativi della formazione professionale di base;
 - b. chiede alla competente organizzazione del mondo del lavoro di presentare alla SEFRI una domanda di modifica dell’ordinanza sulla formazione professionale di base, qualora gli sviluppi osservati lo rendano necessario;
@@ -712,7 +712,7 @@ In qualità di commissione consultiva della competente organizzazione del mondo 
 
 ###### Art. 46 Rami di formazione e d’esame commerciali riconosciuti
 
-<sup>1</sup> La SEFRI riconosce i rami di formazione e d’esame commerciali su richiesta della competente organizzazione del mondo del lavoro previa consultazione dei Cantoni.[^27]
+<sup>1</sup> La SEFRI riconosce i rami di formazione e d’esame commerciali su richiesta della competente organizzazione del mondo del lavoro previa consultazione dei Cantoni.[^32]
 
 <sup>2</sup> I rami di formazione e d’esame commerciali riconosciuti sono responsabili dei corsi interaziendali. Sono altresì responsabili dell’insegnamento delle conoscenze specifiche del ramo e le integrano nell’esame pratico.
 
@@ -734,7 +734,7 @@ Sono abrogati:
 - f. le direttive del 4 giugno 2004 sulla procedura di qualificazione per adulti;
 - g. le direttive del 24 agosto 2006 per l’organizzazione della formazione e dell’esame finale di tirocinio da parte di operatori di una formazione di base organizzata dalla scuola;
 - h. le direttive del 26 novembre 2009 per l’organizzazione della formazione professionale di base e della procedura di qualificazione presso le scuole medie di commercio.
-- i. il regolamento del 9 dicembre 2003 concernente l’organizzazione dell’esame finale di tirocinio Impiegata/impiegato di commercio.[^28]
+- i. il regolamento del 9 dicembre 2003 concernente l’organizzazione dell’esame finale di tirocinio Impiegata/impiegato di commercio.[^33]
 
 ###### Art. 48 Disposizioni transitorie
 
@@ -748,9 +748,9 @@ Sono abrogati:
 
 <sup>5</sup> I rami di formazione e d’esame accreditati prima dell’entrata in vigore della presente ordinanza rimangono tali per l’attuazione del regolamento del diritto anteriore fino alla fine del 2016.
 
-<sup>6</sup> La procedura di qualificazione con la validazione degli apprendimenti acquisiti svolta entro il 31 dicembre 2015 si basa sul diritto anteriore.[^29]
+<sup>6</sup> La procedura di qualificazione con la validazione degli apprendimenti acquisiti svolta entro il 31 dicembre 2015 si basa sul diritto anteriore.[^34]
 
-<sup>7</sup> Chi presenta una seconda volta il dossier per la procedura di qualificazione con la validazione degli apprendimenti acquisiti conformemente al capoverso 6 entro il 31 dicembre 2020 viene valutato, su richiesta, in base al diritto anteriore.[^30]
+<sup>7</sup> Chi presenta una seconda volta il dossier per la procedura di qualificazione con la validazione degli apprendimenti acquisiti conformemente al capoverso 6 entro il 31 dicembre 2020 viene valutato, su richiesta, in base al diritto anteriore.[^35]
 
 ###### Art. 49 Riconoscimento dei titoli del diritto anteriore
 
@@ -764,39 +764,44 @@ Chi ha conseguito legalmente il titolo di «impiegata di commercio qualificata, 
 
 <sup>3</sup> Le disposizioni concernenti le attestazioni e il titolo (art. 43–44) entrano in vigore il 1° gennaio 2015.
 
-<sup>4</sup> La modifica del 4 dicembre 2014 entra in vigore il 1° gennaio 2015.[^31]
+<sup>4</sup> La modifica del 4 dicembre 2014 entra in vigore il 1° gennaio 2015.[^36]
 
-<sup>5</sup> Le modifiche del 4 dicembre 2014 agli articoli 29, 32 e 44 si applicano solo alle persone che hanno iniziato la formazione dopo il 1° gennaio 2015.[^32]
+<sup>5</sup> Le modifiche del 4 dicembre 2014 agli articoli 29, 32 e 44 si applicano solo alle persone che hanno iniziato la formazione dopo il 1° gennaio 2015.[^37]
 
-[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013.
+[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
 [^2]: RS 412.10
 [^3]: RS 412.101
-[^4]: Versione del 4 dicembre 2014, in vigore dal 1° gennaio 2015.
+[^4]: Versione del 4 dic. 2014, in vigore dal 1° gen. 2015.
 [^5]: RS 412.101.241
-[^6]: Versione del 4 dicembre 2014, in vigore dal 1° gennaio 2015.
-[^7]: Versione del 4 dicembre 2014, in vigore dal 1° gennaio 2015.
-[^8]: Versione del 4 dicembre 2014, in vigore dal 1° gennaio 2015.
-[^9]: Versione del 4 dicembre 2014, in vigore dal 1° gennaio 2015.
-[^10]: Abrogato il 4 dicembre 2014, con effetto dal 1° gennaio 2015.
-[^11]: Versione del 4 dicembre 2014, in vigore dal 1° gennaio 2015.
-[^12]: Versione del 4 dicembre 2014, in vigore dal 1° gennaio 2015.
-[^13]: Versione del 4 dicembre 2014, in vigore dal 1° gennaio 2015.
-[^14]: Versione del 4 dicembre 2014, in vigore dal 1° gennaio 2015.
-[^15]: Versione del 4 dicembre 2014, in vigore dal 1° gennaio 2015.
-[^16]: Versione del 4 dicembre 2014, in vigore dal 1° gennaio 2015.
-[^17]: Inserito il 4 dicembre 2014, in vigore dal 1° gennaio 2015.
-[^18]: Versione del 4 dicembre 2014, in vigore dal 1° gennaio 2015.
-[^19]: Abrogato il 4 dicembre 2014, con effetto dal 1° gennaio 2015.
-[^20]: Inserito il 4 dicembre 2014, in vigore dal 1° gennaio 2015.
-[^21]: Versione del 4 dicembre 2014, in vigore dal 1° gennaio 2015.
-[^22]: Versione del 4 dicembre 2014, in vigore dal 1° gennaio 2015.
-[^23]: Versione del 4 dicembre 2014, in vigore dal 1° gennaio 2015.
-[^24]: Versione del 4 dicembre 2014, in vigore dal 1° gennaio 2015.
-[^25]: Versione del 4 dicembre 2014, in vigore dal 1° gennaio 2015.
-[^26]: Versione del 4 dicembre 2014, in vigore dal 1° gennaio 2015.
-[^27]: Versione del 4 dicembre 2014, in vigore dal 1° gennaio 2015.
-[^28]: Inserito il 4 dicembre 2014, in vigore dal 1° gennaio 2015.
-[^29]: Versione del 4 dicembre 2014, in vigore dal 1° gennaio 2015.
-[^30]: Versione del 4 dicembre 2014, in vigore dal 1° gennaio 2015.
-[^31]: Inserito il 4 dicembre 2014, in vigore dal 1° gennaio 2015.
-[^32]: Inserito il 4 dicembre 2014, in vigore dal 1° gennaio 2015.
+[^6]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2553).
+[^7]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2553).
+[^8]: Versione del 4 dic. 2014, in vigore dal 1° gen. 2015.
+[^9]: RS 412.103.1
+[^10]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2553).
+[^11]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2553).
+[^12]: Nuovo testo giusta il n. I dell’O della SEFRI del 14 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2553).
+[^13]: Versione del 4 dic. 2014, in vigore dal 1° gen. 2015.
+[^14]: Versione del 4 dic. 2014, in vigore dal 1° gen. 2015.
+[^15]: Abrogato il 4 dic. 2014, con effetto dal 1° gen. 2015.
+[^16]: Versione del 4 dic. 2014, in vigore dal 1° gen. 2015.
+[^17]: Versione del 4 dic. 2014, in vigore dal 1° gen. 2015.
+[^18]: Versione del 4 dic. 2014, in vigore dal 1° gen. 2015.
+[^19]: Versione del 4 dic. 2014, in vigore dal 1° gen. 2015.
+[^20]: Versione del 4 dic. 2014, in vigore dal 1° gen. 2015.
+[^21]: Versione del 4 dic. 2014, in vigore dal 1° gen. 2015.
+[^22]: Inserito il 4 dic. 2014, in vigore dal 1° gen. 2015.
+[^23]: Versione del 4 dic. 2014, in vigore dal 1° gen. 201.
+[^24]: Abrogato il 4 dic. 2014, con effetto dal 1° gen. 2015.
+[^25]: Inserito il 4 dic. 2014, in vigore dal 1° gen. 2015.
+[^26]: Versione del 4 dic. 2014, in vigore dal 1° gen. 2015.
+[^27]: Versione del 4 dic. 2014, in vigore dal 1° gen. 2015.
+[^28]: Versione del 4 dic. 2014, in vigore dal 1° gen. 2015.
+[^29]: Versione del 4 dic. 2014, in vigore dal 1° gen. 2015.
+[^30]: Versione del 4 dic. 2014, in vigore dal 1° gen. 2015.
+[^31]: Versione del 4 dic. 2014, in vigore dal 1° gen. 2015.
+[^32]: Versione del 4 dic. 2014, in vigore dal 1° gen. 2015.
+[^33]: Inserito il 4 dic. 2014, in vigore dal 1° gen. 2015.
+[^34]: Versione del 4 dic. 2014, in vigore dal 1° gen. 2015.
+[^35]: Versione del 4 dic. 2014, in vigore dal 1° gen. 2015.
+[^36]: Inserito il 4 dic. 2014, in vigore dal 1° gen. 2015.
+[^37]: Inserito il 4 dic. 2014, in vigore dal 1° gen. 2015.
