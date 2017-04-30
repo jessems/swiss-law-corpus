@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.010"
 title: "Verordnung über die Befugnisse des Präsidiums und der Departemente"
 lang: "de"
-version: "2013-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.010/versions/898/show_as_json"
+version: "2017-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.010/versions/2316/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19318"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Befugnisse des Präsidiums und der Departemente
 
-vom 01.05.2013 (Stand 01.05.2013)
+vom 01.05.2017 (Stand 01.05.2017)
 
 Der Staatsrat des Kantons Wallis
 
@@ -29,115 +29,115 @@ verordnet:
 
 <sup>1</sup> Die Staatsverwaltung umfasst das Präsidium und die folgenden fünf Departemente:
 
-- a) das Departement für Finanzen und Institutionen (DFI);
-- b) das Departement für Gesundheit, Soziales und Kultur (DGSK);
-- c) das Departement für Bildung und Sicherheit (DBS);
-- d) das Departement für Volkswirtschaft, Energie und Raumentwicklung (DVER);
-- e) das Departement für Verkehr, Bau und Umwelt (DVBU).
+- a) Departement für Finanzen und Energie (DFE);
+- c) Departement für Gesundheit, Soziales und Kultur (DGSK);
+- b) Departement für Volkswirtschaft und Bildung (DVB);
+- d) Departement für Sicherheit, Institutionen und Sport (DSIS);
+- e) Departement für Mobilität, Raumentwicklung und Umwelt (DMRU).
 
 ###### Art. 2
 
 <sup>1</sup> Das Präsidium umfasst:
 
-- a) die Staatskanzlei, die namentlich folgende Aufgaben hat:
+- a) die Staatskanzlei, die insbesondere für folgende Bereiche zuständig ist:
   -  Planung, Koordination und Begleitung der Geschäfte des Staatsrates,
   -  Koordination der Beziehungen mit anderen Regierungen,
   -  Beschwerden, Kontrolle der Gesetzgebung und Übersetzung,
-  -  Protokoll und Bearbeitung der Staatsratssitzungen,
+  -  Protokoll sowie Vor- und Nachbearbeitung der Staatsratssitzungen,
   -  Sicherheit der Angestellten des öffentlichen Dienstes,
   -  Beziehungen mit dem Parlamentsdienst,
-  -  Veröffentlichung der Rechtserlasse,
+  -  Veröffentlichung der gesetzgeberischen Erlasse,
   -  Information,
+  -  eidgenössische und interkantonale Angelegenheiten,
+  -  Koordination der Regierungsgeschäfte,
+  -  vorausschauende Analyse zur Erkennung der mittel- und langfristigen Herausforderungen und Chancen,
   -  Regierungscontrolling;
-- b) Finanzinspektorat.
+- b) das Finanzinspektorat.
 
 ###### Art. 3
 
-<sup>1</sup> Jedes Departement stellt für die ihm angeschlossenen Dienststellen die Verwaltungsabteilung, die Planung, den Rechtsdienst, die Gesetzgebung, die Information, die Koordination, die Verwaltungsführung und das Departementscontrolling sicher.
+<sup>1</sup> Jedes Departement stellt für die ihm angeschlossenen Dienststellen die administrative Leitung, die Planung, den Rechtsdienst, die Gesetzgebung, die Information, die Koordination, die Verwaltungsführung und das Departementscontrolling sicher.
 
-<sup>2</sup> Ein(e) oder mehrere Delegierte(r) kann/können das Departement für spezielle Aufgaben unterstützen.
+<sup>2</sup> Für spezielle Aufgaben können die Departemente eine(n) oder mehrere Delegierte(n) beiziehen.
 
 ###### Art. 4
 
-<sup>1</sup> Die Befugnisse der Departemente sind die Folgenden:
+<sup>1</sup> Die Departemente haben insbesondere folgende Befugnisse:
 
-- a) Departement für Finanzen und Institutionen (DFI), das namentlich folgende Aufgaben hat:
+- a) Departement für Finanzen und Energie (DFE):
   -  Planung und Verwaltung der Staatsfinanzen,
-  -  Steuern,
+  -  öffentliche Abgaben,
   -  Personalverwaltung und Organisation,
-  -  innere Angelegenheiten,
-  -  Gemeindefinanzen,
-  -  Institutionen,
-  -  Förderung der Gleichstellung und der Familie,
-  -  Informatik;
-- b) Departement für Gesundheit, Soziales und Kultur (DGSK), das namentlich folgende Aufgaben hat:
+  -  Wasserkraft,
+  -  Energieversorgung und -nutzung,
+  -  Informatik,
+  -  Grundbuchämter, Geomatik und Verkauf an Ausländer,
+  -  auswärtige Angelegenheiten;
+- b) Departement für Gesundheit, Soziales und Kultur (DGSK):
   -  Gesundheitswesen,
   -  Kantonslaboratorium,
   -  Veterinärwesen,
   -  Förderung kultureller Aktivitäten,
-  -  Mediathek Wallis, Archive und Museen,
+  -  Mediathek Wallis, Archive, Museen,
   -  Sozialwesen,
   -  Arbeitnehmerschutz und Arbeitsverhältnisse,
   -  Schuldbetreibung und Konkurs,
-  -  Ausgleichskasse und kantonale IV-Stelle;
-- c) Departement für Bildung und Sicherheit (DBS), das namentlich folgende Aufgaben hat:
+  -  Förderung von Gleichstellung und Familie,
+  -  Ausgleichskasse und IV-Stelle Wallis;
+- c) Departement für Volkswirtschaft und Bildung (DVB):
+  -  Wirtschaftsentwicklung,
+  -  Tourismus, Industrie, Handel und Arbeit,
+  -  Landwirtschaft,
   -  obligatorische Schulbildung,
   -  Berufsbildung,
-  -  Mittelschulen,
-  -  Bildung im tertiären und universitären Bereich,
+  -  Mittelschulbildung,
+  -  tertiäre und universitäre Bildung,
   -  Forschung und Technologietransfer,
   -  Jugendhilfe,
+  -  Sportunterricht in der Schule,
   -  Studien- und Berufsberatung,
   -  Stipendien und Ausbildungsdarlehen,
-  -  Turnunterricht in der Schule und Sportförderung,
+  -  Leitung des Dossiers EPFL und Campus,
+  -  öffentliche Arbeitslosenkasse;
+- d) Departement für Sicherheit, Institutionen und Sport (DSIS):
   -  Kantonspolizei,
   -  Militärwesen,
   -  Feuerwesen, Zivil- und Bevölkerungsschutz,
   -  Beziehungen zu den Gerichtsbehörden und zur Staatsanwaltschaft,
-  -  Strassenverkehr und Schifffahrt,
   -  Strafvollzug und Strafanstalten,
-  -  Zivilstandswesen, Fremdenpolizei und Integration;
-- d) Departement für Volkswirtschaft, Energie und Raumentwicklung (DVER), das namentlich folgende Aufgaben hat:
-  -  Wirtschaftsentwicklung,
-  -  Tourismus, Industrie, Handel, Arbeit und Technologietransfer,
-  -  Landwirtschaft,
-  -  Wasserkraft,
-  -  Energieversorgung und -nutzung,
-  -  Raumentwicklung,
-  -  Grundbuchämter, Geomatik und Verkauf an Ausländer,
-  -  Leitung des EPFL-Dossiers und des Campus,
-  -  auswärtige Angelegenheiten,
-  -  öffentliche Arbeitslosenkasse;
-- e) Departement für Verkehr, Bau und Umwelt (DVBU), das namentlich folgende Aufgaben hat:
-  -  Bau und Unterhalt von Strassen,
+  -  Zivilstandswesen, Fremdenpolizei und Integration,
+  -  Strassenverkehr und Schifffahrt,
+  -  innere Angelegenheiten,
+  -  Gemeindefinanzen,
+  -  Institutionen,
+  -  Sportförderung;
+- e) Departement für Mobilität, Raumentwicklung und Umwelt (DMRU):
+  -  Bau und Unterhalt der Strassen,
   -  Unterhalt der Flussläufe,
-  -  Baupolizei,
+  -  Fertigstellung und Unterhalt der Autobahn,
+  -  öffentliches Baurecht,
   -  öffentlicher Verkehr,
   -  öffentliche Bauten und Infrastruktur,
-  -  Wald und Landschaft,
+  -  Natur, Wald und Landschaft,
   -  Umweltschutz,
   -  Jagd, Fischerei und Wildtiere,
   -  Ortsbildschutz und Denkmalpflege,
-  -  archäologische Ausgrabungen und Studien.
+  -  archäologische Ausgrabungen und Studien,
+  -  Rhonewasserbau,
+  -  Raumentwicklung,
+  -  Naturgefahren,
+  -  Berufs- und Freizeitmobilität.
 
-###### Art. 5
-
-<sup>1</sup> Die vorliegende Verordnung hebt die Verordnung vom 1. Mai 2009 auf.
-
-<sup>2</sup> Sie wird dem Grossen Rat zur Genehmigung unterbreitet.
-
-<sup>3</sup> Sie wird im Amtsblatt veröffentlich und tritt unter Vorbehalt der Genehmigung durch den Grossen Rat unverzüglich in Kraft.
-
-CSW BO/Abl. 42/2013
+CSW BO/Abl. 22/2017
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| 01.05.2013 | 01.05.2013 | Erlass | Erstfassung | BO/Abl. 42/2013 |
+| 01.05.2017 | 01.05.2017 | Erlass | Erstfassung | BO/Abl. 22/2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| Erlass | 01.05.2013 | 01.05.2013 | Erstfassung | BO/Abl. 42/2013 |
+| Erlass | 01.05.2017 | 01.05.2017 | Erstfassung | BO/Abl. 22/2017 |
