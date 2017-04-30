@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05"
 title: "Loi sur la formation professionnelle"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/176395/fr"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/176397/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31507"
 format: "pdf"
 ---
@@ -150,19 +150,17 @@ a) le contenu du contrat est conforme aux prescriptions légales;
 b) le prestataire de formation signataire, autre qu’une école de métiers, est au bénéfice de l’autorisation de former prévue à l’article 51 de la présente loi;
 c) la personne en formation a subi avec succès la visite médicale prescrite à l’article 18 de la présente loi.
 3 L’office prend en considération les aptitudes des personnes candidates dans le but de mettre en place, le cas échéant, des mesures de soutien et de prévenir les échecs en formation.
-4 Ne sont pas soumis à l’approbation de l’office, les contrats conclus pour une durée égale ou inférieure à six mois avec une entreprise prestataire de stages pratiques au sens de
-l’article 11, lettre a, de la présente loi.
-Art. 18 Examen médical
-1 En vue de la conclusion d’un contrat d’apprentissage au sens de l’article 15 de la présente loi, la personne candidate à une formation doit passer un examen médical, en principe,
-dans les trois mois qui précèdent le début de la formation.
-2 La visite médicale a lieu auprès d’un médecin au bénéfice d’une autorisation de pratique ou auprès d’une institution médicale officielle genevoise.
-3 La visite médicale auprès d’une institution médicale officielle genevoise est gratuite.
-4 Le médecin donne son avis au moyen de la formule apte ou inapte à entreprendre la formation envisagée. Dans le second cas, il remet un certificat médical motivé à la personne
-concernée et, le cas échéant, à ses représentants légaux.
-5 La visite médicale a pour but d'évaluer l'état de santé global de la personne concernée en relation avec sa future activité professionnelle. Elle porte notamment sur l'aptitude médicale
-à suivre la formation et à exercer la profession. Elle permet d'aborder avec le jeune ses besoins de santé, de donner si nécessaire des conseils et une orientation pour une prise en
-charge et, en cas de maladie chronique ou de handicap, compatibles avec la future activité professionnelle, de préparer les aménagements nécessaires pour l'accueil et l'intégration
-dans la formation.
+4 En concertation avec les partenaires de la formation professionnelle, l’office met en œuvre les principes figurant dans la loi fédérale sur l’élimination des inégalités frappant les
+personnes handicapées, du 13 décembre 2002.(17)
+5 En concertation avec les services concernés, l’office veille à ce que soient mises en place les mesures d’accompagnement validées par les autorités fédérales en matière de
+protection de la santé et de sécurité au travail, en particulier lorsque la formation comporte des travaux dangereux au sens de l’article 4 de l’ordonnance 5 relative à la loi sur le travail,
+du 28 septembre 2007. (17)
+6 Ne sont pas soumis à l’approbation de l’office les contrats conclus pour une durée égale ou inférieure à 6 mois avec une entreprise prestataire de stages pratiques au sens de l’article
+11, lettre a, de la présente loi.(17)
+Art. 18(17) Examen médical
+1 Le département désigne les formations pour lesquelles la production d’un certificat médical est exigée, en conformité avec les prescriptions fédérales et les ordonnances sur les
+métiers. Le certificat atteste que l’apprenti est apte à entreprendre la formation, avec ou sans réserve.
+2 Le département prend au préalable l’avis des commissions de formation professionnelle concernées et de son service chargé de la santé.
 Art. 19 Révocation de l’approbation du contrat d’apprentissage
 S’il s'avère que la formation ne puisse être menée à terme, l’office peut, après avoir entendu les parties concernées, procéder à la révocation de l’approbation du contrat
 d’apprentissage.
@@ -182,8 +180,8 @@ remplissent les exigences de formation conformément aux prescriptions fédéral
 
 Chapitre II Formation professionnelle initiale de deux ans
 Art. 23 Filières et personnes en formation
-
 1 Laformation professionnelle initiale de deux ans (ci-après : formation avec attestation) permet d’acquérir des qualifications destinées à l’exercice d’une activité restreinte au sein d’un
+
 champ professionnel.
 2 Elle s’adresse à des personnes qui ne possèdent pas les capacités de suivre une formation professionnelle initiale conduisant à l’obtention d’un certificat fédéral de capacité. Elle vise
 cependant à un passage vers une telle filière de formation.
@@ -264,8 +262,8 @@ Chapitre IV Maturité professionnelle fédérale
 Art. 35 Filières et personnes en formation
 1 Les personnes en maturité professionnelle suivent une formation générale approfondie parallèlement ou ultérieurement à une formation avec certificat.
 2 La maturité professionnelle fédérale permet d’acquérir les qualifications nécessaires pour accéder directement à une haute école spécialisée.
-
 3 Le département veille à ce que les filières de maturité professionnelle puissent être suivies selon la voie duale (entreprise et école professionnelle) ou à plein temps dans une école de
+
 métiers.
 4 Les filières de maturité professionnelle fédérale sont organisées conformément à l’ordonnance fédérale sur la maturité professionnelle et aux prescriptions cantonales en matière de
 maturité professionnelle.
@@ -432,8 +430,8 @@ f) mesures d’aide à la formation continue à des fins professionnelles ou à 
 fédérales;
 g) information paritaire donnée aux personnes en formation;
 h) actions de promotion pour la formation professionnelle et continue;
-
 i) mesures incitatives visant à une qualification professionnelle.
+
 5 Aucune participation financière ne peut être octroyée en faveur d'un bénéficiaire qui fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte
 contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée par le département de la sécurité et de l’économie(14).(2)
 Art. 61 Ressources de la fondation (5)
@@ -670,6 +668,7 @@ L sur la formation professionnelle
 15.02.2014
 27.08.2015
 15.10.2015
+24.02.2017
 
 01.01.2011
 01.01.2011
@@ -678,6 +677,7 @@ L sur la formation professionnelle
 15.02.2014
 01.09.2013
 19.12.2015
+01.05.2017
 
 Modifications :
 1. n.t. : annexe : 98/5a, 99/1b, 118/1
@@ -699,3 +699,4 @@ a. : 81/2, 81/3, 81/5 (d. : 81/4 >> 81/2)
 14. n.t. : rectification selon 7C/1, B 2 05 (60/5)
 15. n.t. : 71A
 16. n.t. : 74/3 phr. 1, 75/1, 75/2
+17. n. : (d. : 17/4 >> 17/6) 17/4, 17/5; n.t. : 18
