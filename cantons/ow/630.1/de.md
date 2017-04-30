@@ -3,220 +3,349 @@ jurisdiction: "OW"
 number: "630.1"
 title: "Finanzausgleichsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/69155/de"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/69156/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13517"
 format: "pdf"
 ---
 
 630.1
 Finanzausgleichsgesetz
-vom 26. September 1993 (Stand 1. Januar 2012)
-Das Volk des Kantons Obwalden erlässt,
-gestützt auf Artikel 43 der Kantonsverfassung vom 19. Mai 1968 1),
-als Gesetz:
-Art. 1 *
+vom 24. März 2017 (Stand 1. Mai 2017)
+Der Kantonsrat des Kantons Obwalden,
+gestützt auf Artikel 43 und Artikel 60 der Kantonsverfassung vom 19. Mai
+19681),
+beschliesst:
+1. Allgemeine Bestimmungen
+Art. 1
+
+Zweck
+
+1
+
+Der Finanzausgleich bezweckt:
+a.
+eine Verringerung der Unterschiede der Steuerbelastung zwischen
+den Einwohnergemeinden;
+b.
+eine Reduktion überdurchschnittlicher finanzieller Lasten der
+Einwohnergemeinden durch die Volksschule;
+c.
+eine Stärkung der finanziellen Autonomie und Selbstverantwortung
+der Einwohnergemeinden.
+Art. 2
+1
+
+Elemente
+
+Der Finanzausgleich wird gewährt als:
+a.
+Ressourcenausgleich;
+b.
+Lastenausgleich;
+c.
+Strukturausgleich.
+
+1)
+
+GDB 101.0
+
+OGS 2017, 12
+
+630.1
+2. Ressourcenausgleich
+Art. 3
 
 Grundsatz
 
 1
 
-Finanzausgleich wird gewährt als:
-a.
-Ressourcenausgleich zur Milderung stärkerer Unterschiede in der
-Steuerbelastung finanzschwacher Gemeinden;
-b.
-Lastenausgleich zur Entlastung überdurchschnittlicher Belastung
-aus der Führung der Volksschule.
-Art. 2 *
-
-Finanzierung
-
-1
-
-Der Ressourcenausgleich wird finanziert: *
-a.
-durch jährliche Beiträge des Kantons in der Höhe von 5,4 Prozent
-des Nettoertrags der Staatssteuern des Vorjahrs samt
-Nebensteuern;
-b.
-durch Beiträge der Einwohnergemeinden, deren Steuerkraft mehr
-als 120 Prozent des Mittels aller Gemeinden beträgt.
-Reichen die Beiträge gemäss Buchstaben a und b nicht aus, um alle
-Gemeinden auf eine Steuerkraft von 85 Prozent des Mittels aller
-Gemeinden anzuheben, so sind die Beiträge von Kanton und Gemeinden
-entsprechend prozentual anzuheben.
+Mit dem Ressourcenausgleich wird den Einwohnergemeinden eine Mindestausstattung an nicht zweckgebundenen Finanzmitteln garantiert. Damit sollen die Unterschiede in der Steuerkraft und in der Steuerbelastung
+vermindert werden.
 2
 
-Der Lastenausgleich wird finanziert durch die jährlichen Beiträge des
-Kantons in der Höhe von 1,8 Prozent des Nettoertrags der Staatssteuern
-des Vorjahrs samt Nebensteuern, mindestens aber mit 1,5 Millionen
-Franken.
-
-1
-
-GDB 101.0
-
-OGS 1993, 123
-
-630.1
-Art. 3
-
-Verteilung des Ressourcenausgleichs *
-
-1
-
-Beiträge aus dem Finanzausgleich erhalten Einwohnergemeinden,
-deren Steuerkraft weniger als 95 Prozent des Mittels aller Gemeinden
-beträgt.
-2
-
-Für die Verteilung wird auf die Finanzkraft der Einwohnergemeinden
-abgestellt, die sich nach der Steuerkraft und der Steuerbelastung bemisst.
-Die Gewichtung der Bemessungskriterien regelt der Kantonsrat durch
-Verordnung. Einwohnergemeinden, deren Steuerbelastung unter dem
-Durchschnitt
-aller
-Gemeinden
-liegt,
-erhalten
-aus
-dem
-Steuerbelastungsanteil keine Finanzausgleichsbeiträge. *
+Der Ressourcenausgleich wird aufgrund des Ressourcenpotenzials der
+Einwohnergemeinden bemessen.
 3
 
-Erreicht eine einzelne Einwohnergemeinde zusammen mit dem
-Finanzausgleichsbeitrag eine Steuerkraft von über 100 Prozent des
-Durchschnitts
-aller
-Einwohnergemeinden,
-so
-wird
-der
-Finanzausgleichsbeitrag auf 100 Prozent des Durchschnitts aller
-Einwohnergemeinden gekürzt.
-4
+Kein Anrecht auf Ressourcenausgleich haben Einwohnergemeinden, deren Gesamtsteuerfuss unter dem Gesamtsteuerfuss einer Einwohnergemeinde liegt, die Leistungen zugunsten des Ressourcenausgleichs zu erbringen hat. Unter dem Gesamtsteuerfuss ist der Steuerfuss der
+Einwohnergemeinde zuzüglich dem Steuerfuss der römisch-katholischen
+Kirchgemeinde sowie dem Steuerfuss des Kantons zu verstehen.
+Art. 4
 
-Durch Kürzung nach Absatz 3 frei werdende Beiträge werden auf die
-übrigen
-Einwohnergemeinden
-verteilt.
-Erreichen
-alle
-Einwohnergemeinden mit den Finanzausgleichszahlungen 100 Prozent
-der Steuerkraft (Durchschnitt aller Gemeinden) und verbleibt ein
-Überschuss, so vermindern sich vorab die Beiträge der zahlenden
-Einwohnergemeinden und anschliessend jene des Kantons.
-Art. 3a *
-
-Verteilung des Lastenausgleichs
+Ressourcenpotenzial
 
 1
 
-Anspruch auf Lastenausgleich haben jene Gemeinden, deren
-Normaufwand für die Volksschule den Normsteuerertrag übersteigt.
+Zur Feststellung der Unterschiede in der finanziellen Leistungsfähigkeit
+der Einwohnergemeinden wird das Ressourcenpotenzial pro Einwohner
+berechnet.
 2
 
-Entsprechen die verfügbaren Mittel gemäss Art. 2 Abs. 2 dieses
-Gesetzes nicht dem Lastenausgleich, so wird der Normausgleich der
-anspruchsberechtigten Gemeinden anteilsmässig angepasst.
-Art. 4 *
+Die Basis für die Berechnung des Ressourcenpotenzials einer
+Einwohnergemeinde bildet der Ertrag der einfachen Steuer aus der Einkommens-, der Vermögens- und der Nebensteuern wie Grundstückgewinn- und Handänderungssteuern sowie der Gewinn- und Kapitalsteuern
+des Kantons.
+3
 
-…*
+Der Ertrag der einfachen Steuer von natürlichen Personen wird durch
+die Zahl der Einwohner der Einwohnergemeinde dividiert und mit dem
+gewichteten, durchschnittlichen Steuerfuss aller Einwohnergemeinden
+multipliziert.
+4
 
+Der Ertrag von juristischen Personen wird durch die Zahl der Einwohner
+der Einwohnergemeinde dividiert und auf den Einwohnergemeindeanteil
+am Ertrag der juristischen Personen hochgerechnet.
+5
+
+2
+
+Massgebend ist der Steuerertrag des aktuellen Rechnungsjahrs.
+
+630.1
 Art. 5
 
-Kürzung, Verweigerung und Rückforderung von Beiträgen
+Mindestausstattung
 
 1
 
+Die Mindestausstattung bezeichnet den Prozentsatz des durchschnittlichen kantonalen Ressourcenindexes (100%), bis zu welchem ein Ressourcenausgleich zu erfolgen hat.
+2
+
+Die Mindestausstattung beträgt 85 Prozent; vorbehalten bleibt Art. 6
+Abs. 3 dieses Gesetzes.
+Art. 6
+
+Berechnung Ressourcenausgleich
+
+1
+
+Liegt der Ressourcenindex einer Einwohnergemeinde unter der Mindestausstattung, so ist sie ausgleichsberechtigt.
+2
+
+Der Ausgleichsbetrag berechnet sich wie folgt: Vom Wert der Mindestausstattung je Einwohner gemäss Art. 3 dieses Gesetzes wird das
+Ressourcenpotenzial der ausgleichsberechtigten Einwohnergemeinde je
+Einwohner gemäss Art. 4 Abs. 2 dieses Gesetzes abgezählt; das Ergebnis wird mit dem durchschnittlichen nach Einwohnerzahl gewichteten
+Einwohnergemeindesteuerfuss und der Einwohnerzahl der ausgleichsberechtigten Einwohnergemeinde multipliziert.
+3
+
+Übersteigt die Summe des Ausgleichsbetrags für die Mindestausstattung
+von 85 Prozent die Summe von 6 Millionen Franken, so wird die Mindestausstattung herabgesetzt. Die Herabsetzung berechnet sich nach der
+Formel 85 – ( ( ( A / 1 000 000 ) – 6 ) / 2 ), wobei A für die Summe des
+Ausgleichsbetrags bei einer Mindestausstattung von 85 Punkten steht.
+Art. 7
+
+Finanzierung des Ressourcenausgleichs
+
+1
+
+Liegt der Ressourcenindex einer Einwohnergemeinde über 95 Prozent
+des durchschnittlichen kantonalen Ressourcenindexes, so ist sie ausgleichspflichtig.
+2
+
+Der Gesamtbeitrag der ausgleichspflichtigen Einwohnergemeinden in
+den Ressourcenausgleich entspricht der Beitragssumme, die benötigt
+wird, damit alle Einwohnergemeinden die Mindestausstattung gemäss Art.
+5 dieses Gesetzes erreichen.
+3
+
+Der Beitrag der ausgleichspflichtigen Einwohnergemeinde richtet sich
+nach dem Verhältnis der Differenz des Ressourcenpotenzials der ausgleichspflichtigen Einwohnergemeinden und 95 Prozent des durchschnittlichen Ressourcenpotenzials aller Einwohnergemeinden multipliziert mit
+der Anzahl Einwohner.
+
+3
+
+630.1
+3. Lastenausgleich
+Art. 8
+
+Grundsatz
+
+1
+
+Der Kanton gewährt den Einwohnergemeinden, die durch die Volksschule überdurchschnittlich belastet sind, einen finanziellen Ausgleich.
+Art. 9
+
+Kriterien für den Lastenausgleich
+
+1
+
+Anspruch auf den Lastenausgleich haben jene Einwohnergemeinden,
+deren Normaufwand für die Volksschule je Einwohner höher ist als der
+Durchschnitt aller Einwohnergemeinden.
+2
+
+Der Normaufwand errechnet sich aufgrund der Anzahl Schüler und
+Schülerinnen, für welche die Einwohnergemeinde zahlt, multipliziert mit
+einer je nach Schulstufe festgelegten Durchschnittskostenpauschale dividiert mit der Anzahl der Einwohner einer Einwohnergemeinde; der Regierungsrat legt je eine Durchschnittskostenpauschale für den Kindergarten,
+die Primar- und die Orientierungsschule fest.
+Art. 10
+
+Dotation, Anpassung und Finanzierung des Lastenausgleichs
+
+1
+
+Der Lastenausgleich wird finanziert durch jährliche Beiträge des Kantons
+in der Höhe von 1,4 Prozent des Nettoertrags der Staatssteuern samt
+Nebensteuern, mindestens aber mit 1,2 Millionen Franken.
+2
+
+Auszugleichen ist die Unterdeckung, die sich aus der Differenz des
+Normaufwands einer Einwohnergemeinde zum Durchschnittsnormaufwand pro Einwohner aller Gemeinden, multipliziert mit der Einwohnerzahl
+der ausgleichsberechtigten Einwohnergemeinde, ergibt.
+3
+
+Entsprechen die verfügbaren Mittel gemäss Absatz 1 nicht dem Lastenausgleich gemäss Absatz 2, so wird der Lastenausgleich der anspruchsberechtigten Einwohnergemeinden anteilsmässig angepasst.
+4
+
+Übersteigen die verfügbaren Mittel gemäss Absatz 1 die auszugleichende Unterdeckung gemäss Absatz 2, so wird mit dem Überschuss der
+Strukturausgleich gemäss Art. 13 dieses Gesetzes aufgestockt.
+
+4
+
+630.1
+4. Strukturausgleich
+Art. 11
+
+Grundsatz
+
+1
+
+Der Kanton gewährt den Einwohnergemeinden, die aufgrund ihrer
+Wohnbevölkerung überdurchschnittlich belastet sind, einen finanziellen
+Ausgleich.
+Art. 12
+
+Kriterien für den Strukturausgleich
+
+1
+
+Anspruch auf einen Strukturausgleich haben jene Einwohnergemeinden,
+deren Einwohnerzahl tiefer ist als der Durchschnitt aller Einwohnergemeinden.
+2
+
+Massgebend für die Verteilung des Strukturausgleichs ist die Differenz
+zwischen der Einwohnerzahl der Einwohnergemeinde und der durchschnittlichen Einwohnerzahl aller Einwohnergemeinden. Der Strukturausgleich wird im Verhältnis dieser Differenz auf die berechtigten Einwohnergemeinden verteilt.
+Art. 13
+
+Dotation, Anpassung und Finanzierung des Strukturausgleichs
+
+1
+
+Der Strukturausgleich wird finanziert durch jährliche Beiträge des
+Kantons in der Höhe von 2,6 Prozent des Nettoertrags der Staatssteuern
+samt Nebensteuern, mindestens aber mit 2 Millionen Franken.
+5. Berechnungsgrundlagen und Auszahlung der
 Finanzausgleichsbeiträge
-können
-gekürzt
-werden,
-wenn
-Einwohnergemeinden:
+Art. 14
+
+Berechnungsgrundlage
+
+1
+
+Die Finanzausgleichsbeiträge werden jährlich aufgrund der neusten statistischen Grundlagen, die zum Zeitpunkt der Beitragsberechnung verfügbar sind, errechnet und vom Regierungsrat festgelegt.
+2
+
+Als massgebende Einwohnerzahl gilt der Stand der Einwohnerkontrolle
+am 31. Dezember des Vorjahrs.
+
+5
+
+630.1
+Art. 15
+
+Auszahlung der Finanzausgleichsbeiträge
+
+1
+
+Die Beiträge der ausgleichspflichtigen Einwohnergemeinden werden
+durch den Kanton bis Ende Januar des Folgejahrs in Rechnung gestellt.
+Die Rechnung ist bis spätestens Mitte Februar des Folgejahrs zu begleichen.
+2
+
+Nach Eingang der Beiträge der ausgleichspflichtigen Einwohnergemeinden werden die Finanzausgleichsbeiträge den berechtigten Einwohnergemeinden überwiesen.
+Art. 16
+
+Kürzung, Verweigerung und Rückforderung von Finanzausgleichsbeiträgen
+
+1
+
+Finanzausgleichsbeiträge können vom Regierungsrat gekürzt werden,
+wenn Einwohnergemeinden:
 a.
 in ihrem Finanzhaushalt den Geboten von Wirtschaftlichkeit und
 Sparsamkeit nicht Rechnung tragen;
-
-2
-
-630.1
 b.
-
-gegen die Vorschriften über
-Rechnungswesen verstossen.
-
-den
-
-Finanzhaushalt
-
-und
-
-das
-
+gegen die Vorschriften des Finanzhaushaltsgesetzes 2) verstossen;
+c.
+Ausgaben decken, die mit anderen Mitteln bestritten werden können;
+d.
+Aufgaben allein übernehmen, die bei Zusammenarbeit mehrerer
+Einwohnergemeinden offensichtlich wirtschaftlicher erfüllt werden
+können;
+e.
+Ausgaben, Beteiligungen und Beiträge beschliessen, die ausserhalb
+ihres Aufgabenbereichs liegen.
 2
-
-Finanzausgleichsbeiträge sind zu verweigern an Gemeinden, deren
-Gesamtsteuerfuss unter dem Gesamtsteuerfuss einer Gemeinde liegt, die
-Leistungen zugunsten des Finanzausgleichs zu erbringen hat.
-3
 
 Unter den gleichen Voraussetzungen kann der Regierungsrat bereits
 ausbezahlte Finanzausgleichsbeiträge zurückfordern.
-Art. 6
+3
 
-Vollzugsvorschriften
+Ein durch Kürzung oder Rückforderung frei werdender Anteil ist nach
+den Kriterien des Strukturausgleichs des betreffenden Verteiljahres auf
+die übrigen Einwohnergemeinden zu verteilen.
 
-1
+2)
 
-Der Kantonsrat erlässt die erforderlichen Vollzugsvorschriften durch
-Verordnung.
-Art. 7
+6
 
-Aufhebung bisherigen Rechts
+GDB 610.1
 
-1
+630.1
+6. Übergangs- und Schlussbestimmungen
+Art. 17
 
-Das
-Gesetz
-über
-die
-Finanzausgleichsbeiträge
-an
-Einwohnergemeinden vom 18. Oktober 19872) wird aufgehoben.
-Art. 8
-
-die
-
-Inkrafttreten und Vollzug
+Übergangsbestimmungen
 
 1
 
-Dieses Gesetz tritt ab 1. Januar 1994 in Kraft.
-
+Die Beiträge der Einwohnergemeinden gemäss Art. 7 dieses Gesetzes
+werden während fünf Jahren noch durch den Kanton mitfinanziert. Im ersten Jahr übernimmt der Kanton 50 Prozent des Ressourcenausgleichs, im
+zweiten Jahr 40 Prozent, im dritten Jahr 30 Prozent, im vierten Jahr 20
+Prozent und im fünften Jahr 10 Prozent. Durch die Mitfinanzierung des
+Kantons wird auch die Mindestausstattung nicht vollständig erreicht.
 2
 
-Der Regierungsrat wird mit dem Vollzug beauftragt.
+Die Beiträge des Kantons an den Strukturausgleich gemäss Art. 13 dieses Gesetzes gelten erst ab dem sechsten Jahr nach Inkrafttreten dieses
+Gesetzes. Im ersten Jahr leistet der Kanton einen Beitrag von 1,5 Millionen Franken, im zweiten Jahr von 1,6 Millionen Franken, im dritten Jahr
+von 1,7 Millionen Franken, im vierten Jahr von 1,8 Millionen Franken und
+im fünften Jahr von 1,9 Millionen Franken.
+3
+
+Die Finanzausgleichsbeiträge für das Jahr 2017 werden im Januar 2018
+nach den Bestimmungen dieses Gesetzes berechnet und ausgerichtet.
+Art. 18
+
+Evaluation
+
+1
+
+Der Regierungsrat beobachtet und analysiert die Entwicklung des innerkantonalen Finanzausgleichs und erstattet darüber dem Kantonsrat und
+den Gemeinden in der Regel alle vier Jahre Bericht und Antrag auf allfällige Massnahmen.
 
 Informationen zum Erlass
-Ursprüngliche Fundstelle: OGS 1993, 123
-geändert durch
-- das Gesetz über die Aufgabenteilung zwischen Kanton und Gemeinden
-(Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2003
-(OGS 2001, 83 und 75),
-- das Bildungsgesetz vom 16. März 2006, in Kraft seit 1. August 2006
-(OGS 2006, 95 und 47),
-- Nachtrag vom 10. September 2009, in Kraft rückwirkend seit 1. Januar
-2009 (OGS 2009, 42),
-- Art. 106 des Finanzhaushaltsgesetzes vom 11. März 2010, in Kraft seit
-1. Januar 2012 (OGS 2010, 13 und 20)
+Ursprüngliche Fundstelle: OGS 2017, 12
+Ursprüngliches Inkrafttreten: 1. Mai 2017 (OGS 2017, 22)
+Aufgehobene Erlasse:
+- Finanzausgleichsgesetz vom 126. September 1993 (OGS 1993, 123,
+OGS 2001, 83, OGS 2006, 95
+OGS 2009, 42, OGS 2010, 13)
+- Finanzausgleichsverordnung vom 15. Oktober 1993 (OGS 1993, 130,
+OGS 2001, 83, OGS 2006, 95
+OGS 2009, 42, OGS 2010, 13)
 
-2
-
-OGS 1989, 37
-3
+7
 
 630.1
 
@@ -231,62 +360,17 @@ Element
 
 Fundstelle
 
-26.09.1993
-20.09.2001
-16.03.2006
-16.03.2006
-16.03.2006
-16.03.2006
-16.03.2006
-16.03.2006
-10.09.2009
-11.03.2010
+24.03.2017
 
-01.01.1994
-01.01.2003
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.01.2009
-01.01.2012
+01.05.2017
 
 Erlass
-Art. 2
-Art. 1
-Art. 2
-Art. 3
-Art. 3 Abs. 2
-Art. 3a
-Art. 4
-Art. 2 Abs. 1
-Art. 4
 
 Erstfassung
-totalrevidiert
-totalrevidiert
-totalrevidiert
-Titel geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-aufgehoben
 
-OGS 1993, 123
-OGS 2001, 83
-OGS 2006, 95
-OGS 2006, 95
-OGS 2006, 95
-OGS 2006, 95
-OGS 2006, 95
-OGS 2006, 95
-OGS 2009, 42
-OGS 2010, 13
+OGS 2017, 12
 
-4
+8
 
 630.1
 
@@ -302,58 +386,13 @@ Inkrafttreten
 Fundstelle
 
 Erlass
-Art. 1
-Art. 2
-Art. 2
-Art. 2 Abs. 1
-Art. 3
-Art. 3 Abs. 2
-Art. 3a
-Art. 4
-Art. 4
 
-26.09.1993
-16.03.2006
-20.09.2001
-16.03.2006
-10.09.2009
-16.03.2006
-16.03.2006
-16.03.2006
-16.03.2006
-11.03.2010
+24.03.2017
 
-01.01.1994
-01.08.2006
-01.01.2003
-01.08.2006
-01.01.2009
-01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
-01.01.2012
+01.05.2017
 
 Erstfassung
-totalrevidiert
-totalrevidiert
-totalrevidiert
-geändert
-Titel geändert
-geändert
-eingefügt
-Titel geändert
-aufgehoben
 
-OGS 1993, 123
-OGS 2006, 95
-OGS 2001, 83
-OGS 2006, 95
-OGS 2009, 42
-OGS 2006, 95
-OGS 2006, 95
-OGS 2006, 95
-OGS 2006, 95
-OGS 2010, 13
+OGS 2017, 12
 
-5
+9
