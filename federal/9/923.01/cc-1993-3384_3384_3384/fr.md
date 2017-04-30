@@ -5,17 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384"
 title: "Ordonnance du 24 novembre 1993 relative à la loi fédérale sur la pêche (OLFP)"
 short: "OLFP"
 lang: "fr"
-version: "2014-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20140301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20140301-fr-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20170501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-923.01
-
 Ordonnance
 relative à la loi fédérale sur la pêche
+
+923.01
+
 (OLFP1)
-du 24 novembre 1993 (Etat le 1er mars 2014)
+du 24 novembre 1993 (Etat le 1er mai 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 4, al. 1 et 2, 5, al. 1, 6, al. 3, et 21, al. 1, de la loi fédérale du 21 juin 1991
@@ -25,8 +26,8 @@ vu l’art. 53, al. 1, de la loi du 1er juillet 1966 sur les épizooties4,
 vu l’art. 29f, al. 2, let. c et d, de la loi fédérale du 7 octobre 1983 sur la protection
 de l’environnement5,
 vu l’art. 47 de la loi fédérale du 24 janvier 1991 sur la protection des eaux (LEaux)6,
-en exécution de la Convention du 19 septembre 1979 relative à la conservation
-de la vie sauvage et du milieu naturel de l’Europe (Convention de Berne)7,
+en exécution de la Convention du 19 septembre 1979 relative à la conservation de la
+vie sauvage et du milieu naturel de l’Europe (Convention de Berne)7,
 en exécution de la Convention du 12 avril 1999 pour la protection du Rhin8,9
 arrête:
 
@@ -41,13 +42,14 @@ Périodes de protection
 1 Pour les poissons et écrevisses énumérés ci-après, la période de protection dure au
 
 moins:
-truites (Salmo trutta, toutes les sous-espèces)
+semaines
+
+truites (Salmo trutta, Salmo cenerinus, Salmo marmoratus,
+Salmo rhodanensis, Salmo labrax)
 – dans les eaux courantes et les retenues
 – dans les eaux dormantes
 omble-chevalier (Salvelinus umbla)
 corégones (Coregonus spp.)
-
-semaines
 
 16
 12
@@ -56,8 +58,8 @@ semaines
 
 RO 1993 3384
 1
-Nouvelle teneur de l’abréviation du titre selon le ch. I de l’O du 10 sept. 1997,
-en vigueur depuis le 15 nov. 1997 (RO 1997 2278).
+Nouvelle teneur de l’abréviation du titre selon le ch. I de l’O du 10 sept. 1997, en vigueur
+depuis le 15 nov. 1997 (RO 1997 2278).
 2
 RS 923.0
 3
@@ -85,15 +87,17 @@ Nouvelle teneur selon le ch. I de l’O du 8 nov. 2000, en vigueur depuis le 1er
 
 Pêche
 
+semaines
+
 ombre de rivière (Thymallus thymallus)
 alborella (Alburnus arborella)
 écrevisses indigènes (Reptantia)
 
-semaines
-
 10
 4
-40 .11
+40
+
+.11
 
 2 Les cantons déterminent le début et la fin de chacune de ces périodes de manière à
 
@@ -112,9 +116,12 @@ Longueurs minimales
 1 Les poissons et les écrevisses énumérés ci-après ne peuvent être pêchés que s’ils
 
 ont atteint au moins la longueur suivante:
-truites (Salmo trutta, toutes les sous-espèces)
-– dans les eaux dormantes d’une certaine taille au-dessous
-de 800 m d’altitude
+cm
+
+truites (Salmo trutta, Salmo cenerinus, Salmo marmoratus,
+Salmo rhodanensis, Salmo labrax)
+– dans les eaux dormantes d’une certaine taille au-dessous de 800 m
+d’altitude
 – dans les autres eaux
 omble-chevalier (Salvelinus umbla)
 corégones (Coregonus spp.)
@@ -123,8 +130,6 @@ ombre de rivière (Thymallus thymallus)
 écrevisse à pattes blanches (Austropotamobius pallipes)
 écrevisse des torrents (Austropotamobius torrentium)
 
-cm
-
 35
 22
 22
@@ -132,7 +137,8 @@ cm
 28
 12
 9
-9 .12
+9
+.12
 
 2 Les poissons sont mesurés du bout du museau à l’extrémité de la nageoire caudale
 
@@ -144,24 +150,23 @@ possible des captures.
 4 Les cantons peuvent augmenter les longueurs minimales prescrites et fixer une lon-
 
 gueur minimale pour d’autres espèces de poissons et d’écrevisses. Ils sont tenus de
-le faire lorsque le maintien de l’exploitation à long terme des cheptels de poissons et
-d’écrevisses indigènes l’exige.
-
 11
 12
 
 2
 
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 4 mai 2011, en vigueur depuis le
-1er juin 2011 (RO 2011 1955).
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 4 mai 2011, en vigueur depuis le
-1er juin 2011 (RO 2011 1955).
+Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2613).
+Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2613).
 
 LF sur la pêche. O
 
-Art. 2a13
-
 923.01
+
+le faire lorsque le maintien de l’exploitation à long terme des cheptels de poissons et
+d’écrevisses indigènes l’exige.
+Art. 2a13
 
 Interdiction de capture
 
@@ -201,28 +206,19 @@ Mesures pour la protection des espèces et races menacées
 
 la loi) sont à exécuter compte tenu des statuts de menace et de protection à l’échelle
 suisse ou européenne selon l’annexe 1, ainsi que du type de menace au niveau local.
-Art. 5a17
 
-Exigences en matière de droit de capture
-
-Quiconque veut acquérir un droit pour la capture de poissons ou d’écrevisses doit
-prouver qu’il dispose de connaissances suffisantes sur les poissons et les écrevisses
-ainsi que sur le respect de la protection des animaux lors de l’exercice de la pêche.
 13
 14
 15
 16
-17
 
 Introduit par le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 3951).
 Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 3951).
 RS 455.1
-Nouvelle teneur de la phrase selon le ch. II 4 de l’annexe 6 à l’O du 23 avril 2008 sur la
+Nouvelle teneur de la phrase selon le ch. II 4 de l’annexe 6 à l’O du 23 avr. 2008 sur la
 protection des animaux, en vigueur depuis le 1er janv. 2009 (RO 2008 2985).
-Introduit par le ch. I de l’O du 8 nov. 2000 (RO 2001 93). Nouvelle teneur selon l
-ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2009 (RO 2006 3951).
 
 3
 
@@ -230,6 +226,13 @@ ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2009 (RO 2006 39
 
 Pêche
 
+Art. 5a17
+
+Exigences en matière de droit de capture
+
+Quiconque veut acquérir un droit pour la capture de poissons ou d’écrevisses doit
+prouver qu’il dispose de connaissances suffisantes sur les poissons et les écrevisses
+ainsi que sur le respect de la protection des animaux lors de l’exercice de la pêche.
 Art. 5b18
 
 Protection des animaux lors de la capture
@@ -271,26 +274,20 @@ tion d’hameçons avec ardillon par des pêcheurs professionnels et des pêcheu
 ligne titulaires d’une attestation de compétences conforme à l’art. 5a dans les lacs et
 les lacs de barrage. Dans les lacs et lacs de barrage intercantonaux, les cantons
 concernés s’efforcent de trouver une réglementation concordante.22
-Art. 5c23
-
-Lutte contre les épizooties
-
-Les cantons veillent à ce que le repeuplement par des poissons ou des écrevisses ne
-contribue pas à la propagation d’épizooties.
-
+17
 18
 
 19
 20
 21
 22
-23
 
 4
 
+Introduit par le ch. I de l’O du 8 nov. 2000 (RO 2001 93). Nouvelle teneur selon le ch. I
+de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2009 (RO 2006 3951).
 Introduit par le ch. I de l’O du 8 nov. 2000 (RO 2001 93). Nouvelle teneur selon le
-ch. II 4 de l’annexe 6 à l’O du 23 avril 2008 sur la protection des animaux, en vigueur
-depuis le 1er janv. 2009 (RO 2008 2985 6253).
+ch. II 4 de l’annexe 6 à l’O du 23 avr. 2008 sur la protection des animaux, en vigueur depuis le 1er janv. 2009 (RO 2008 2985 6253).
 RS 455.1
 Nouvelle teneur selon le ch. III 2 de l’O du 13 mai 2009, en vigueur depuis le
 1er juil. 2009 (RO 2009 2525).
@@ -298,14 +295,18 @@ Nouvelle teneur selon le ch. III 2 de l’O du 13 mai 2009, en vigueur depuis le
 1er juil. 2009 (RO 2009 2525).
 Nouvelle teneur selon le ch. I de l’O du 29 janv. 2014, en vigueur depuis le 1er mars 2014
 (RO 2014 473).
-Introduit par le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 3951).
 
 LF sur la pêche. O
 
-Art. 5d24
+Art. 5c23
 
 923.01
+
+Lutte contre les épizooties
+
+Les cantons veillent à ce que le repeuplement par des poissons ou des écrevisses ne
+contribue pas à la propagation d’épizooties.
+Art. 5d24
 
 Disposition pénale
 
@@ -313,8 +314,8 @@ Les infractions aux dispositions de l’art. 5b sont sanctionnées conformément
 l’art. 26 de la loi du 16 décembre 2005 sur la protection des animaux25.
 
 Section 2
-Autorisation pour l’importation et l’introduction de poissons
-et d’écrevisses étrangers
+Autorisation pour l’importation et l’introduction de poissons et
+d’écrevisses étrangers
 Art. 6
 
 Définitions
@@ -348,31 +349,24 @@ qui ne sont utilisés ni comme appâts, ni à des fins de consommation.
 
 4 Par étang de jardin, on entend des petits plans d’eau artificiels sans exutoire ni
 
-affluent et dans lesquels les poissons et écrevisses ne sont destinés ni à être
-consommés ni à servir d’appâts.27
+affluent et dans lesquels les poissons et écrevisses ne sont destinés ni à être consommés ni à servir d’appâts.27
 5 Par introduire, on entend immerger des poissons et des écrevisses dans des eaux
 
 naturelles ou artificielles, publiques ou privées, y compris les installations de pisciculture, les étangs de jardins et les aquariums.28
-Art. 7
-
-Conditions pour l’octroi d’une autorisation
-
-Les conditions de l’art. 6, al. 2, de la loi sont en général remplies lorsque:
-
+23
 24
 25
 26
 27
-28
 
-Introduit par le ch. II 4 de l’annexe 6 à l’O du 23 avril 2008 sur la protection des animaux,
+Introduit par le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 3951).
+Introduit par le ch. II 4 de l’annexe 6 à l’O du 23 avr. 2008 sur la protection des animaux,
 en vigueur depuis le 1er janv. 2009 (RO 2008 2985).
 RS 455
 Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 3951).
 Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 3951).
-Introduit par le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 3951).
 
 5
@@ -381,6 +375,11 @@ Introduit par le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv.
 
 Pêche
 
+Art. 7
+
+Conditions pour l’octroi d’une autorisation
+
+Les conditions de l’art. 6, al. 2, de la loi sont en général remplies lorsque:
 a.
 
 des poissons et des écrevisses considérés comme éteints selon l’annexe 1
@@ -404,16 +403,17 @@ Art. 8
 
 Exemption d’autorisation
 
-1 Une autorisation pour l’importation selon l’art. 6, al. 1, de la loi n’est pas nécessai-
+1 Une autorisation pour l’importation selon l’art. 6, al. 1, de la loi n’est pas néces-
 
-re pour:
+saire pour:
 a.
 
 des poissons et des écrevisses morts;
 
 b.
 
-les poissons et les écrevisses marins qui ne peuvent pas survivre en eau douce;
+les poissons et les écrevisses marins qui ne peuvent pas survivre en eau
+douce;
 
 c.
 
@@ -423,7 +423,9 @@ les poissons d’étang de jardin et d’aquarium qui ne figurent pas à l’ann
 
 autorisation selon l’art. 6, al. 1, de la loi n’est pas nécessaire pour
 l’introduction:32
+a.
 
+28
 29
 30
 31
@@ -431,18 +433,12 @@ l’introduction:32
 
 6
 
-a.
-
 de poissons et d’écrevisses qui figurent à l’annexe 1, dans une eau libre,
 lorsque le lieu d’introduction appartient au même bassin versant que le lieu
 d’origine;
 
-b.
-
-de poissons et d’écrevisses qui figurent à l’annexe 1, dans des installations
-de pisciculture et des bassins de stockage, lorsque les mesures nécessaires
-contre l’évasion sont prises;
-
+Introduit par le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 3951).
 Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 3951).
 Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
@@ -454,9 +450,15 @@ Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1
 
 LF sur la pêche. O
 
-c.
-
 923.01
+
+b.
+
+de poissons et d’écrevisses qui figurent à l’annexe 1, dans des installations
+de pisciculture et des bassins de stockage, lorsque les mesures nécessaires
+contre l’évasion sont prises;
+
+c.
 
 de poissons qui figurent à l’annexe 2, lorsque le lieu d’introduction appartient au domaine d’introduction autorisé et lorsque les mesures nécessaires
 contre l’évasion sont prises;
@@ -582,13 +584,15 @@ RS 730.01
 
 LF sur la pêche. O
 
-923.01
-
 Section 3
+
 Collecte de données et encouragement de la pêche
+
 Art. 10
 
 Collecte de données
+
+923.01
 
 1 Les cantons désignent les tronçons de cours d’eau sur leur territoire qui abritent des
 
@@ -796,17 +800,17 @@ de l’usine de Rheinau, par une personne nommée par chacun des cantons de Zuri
 50
 51
 
-Ac. du 20 nov. 1980 entre le Conseil fédéral suisse et le Gouvernement
-de la République française concernant la pêche dans le lac Léman (RS 0.923.21).
-Ac. du 29 juil. 1991 entre le Conseil fédéral suisse et le Gouvernement
-de la République française concernant l’exercice de la pêche et la protection des milieux
-aquatiques dans la partie du Doubs formant frontière entre les deux Etats (RS 0.923.22).
-Conv. du 5 juil. 1893 arrêtant des dispositions uniformes sur la pêche dans le lac
-de Constance (RS 0.923.31).
+Ac. du 20 nov. 1980 entre le Conseil fédéral suisse et le Gouvernement de la République
+française concernant la pêche dans le lac Léman (RS 0.923.21).
+Ac. du 29 juil. 1991 entre le Conseil fédéral suisse et le Gouvernement de la République
+française concernant l’exercice de la pêche et la protection des milieux aquatiques dans la
+partie du Doubs formant frontière entre les deux Etats (RS 0.923.22).
+Conv. du 5 juil. 1893 arrêtant des dispositions uniformes sur la pêche dans le lac de
+Constance (RS 0.923.31).
 Ac. du 2 nov. 1977 entre la Confédération suisse et le Pays de Bade-Wurtemberg sur la
 pêche dans le lac Inférieur de Constance et le Rhin lacustre (RS 0.923.411).
-Ac. du 2 nov. 1977 entre la Confédération suisse et le Pays de Bade-Wurtemberg
-sur la pêche dans le lac Inférieur de Constance et le Rhin lacustre (RS 0.923.411).
+Ac. du 2 nov. 1977 entre la Confédération suisse et le Pays de Bade-Wurtemberg sur la
+pêche dans le lac Inférieur de Constance et le Rhin lacustre (RS 0.923.411).
 Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 3951).
 Précédemment «Rhin supérieur». Conv. du 18 mai 1887 entre la Suisse, le Grand-Duché
@@ -878,10 +882,10 @@ en contradiction avec les accords sur la pêche et leurs dispositions d’applic
 
 12
 
-Conv. du 19 mars 1986 entre la Confédération suisse et la République italienne
-sur la pêche dans les eaux italo-suisses (RS 0.923.51).
+Conv. du 19 mars 1986 entre la Confédération suisse et la République italienne sur la
+pêche dans les eaux italo-suisses (RS 0.923.51).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 
 LF sur la pêche. O
 
@@ -929,22 +933,21 @@ pêche.
 tation minimaux pour les géodonnées de base visées par la présente ordonnance,
 lorsqu’il est désigné comme service spécialisé de la Confédération dans l’annexe 1
 de l’ordonnance du 21 mai 2008 sur la géoinformation57.58
-54
 
+54
 55
 
 56
 57
 58
 
-Abrogé par le ch. II 22 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
-et la simplification des procédures de décision, avec effet au 1er mars 2000
+Abrogé par le ch. II 22 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la
+simplification des procédures de décision, avec effet au 1er mars 2000 (RO 2000 703).
+Introduite par le ch. II 22 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la
+simplification des procédures de décision, en vigueur depuis le 1er mars 2000
 (RO 2000 703).
-Introduite par le ch. II 22 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
-coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars
-2000 (RO 2000 703).
-Introduit par le ch. 3 de l’annexe à l’O du 4 mai 2011, en vigueur depuis le
-1er juin 2011 (RO 2011 1955).
+Introduit par le ch. 3 de l’annexe à l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
+(RO 2011 1955).
 RS 510.620
 Introduit par le ch. 15 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation, en
 vigueur depuis le 1er juil. 2008 (RO 2008 2809).
@@ -1016,8 +1019,8 @@ La présente ordonnance entre en vigueur le 1er janvier 1994.
 
 14
 
-Introduit par le ch. 3 de l’annexe à l’O du 4 mai 2011, en vigueur depuis le
-1er juin 2011 (RO 2011 1955).
+Introduit par le ch. 3 de l’annexe à l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
+(RO 2011 1955).
 Anciennement Section 4.
 Anciennement art. 13.
 [RO 1975 2360, 1980 691, 1985 670 ch. I 10]
@@ -1036,27 +1039,100 @@ Annexe 168
 (art. 2a, 5, 5b, 6 à 8)
 
 Espèces indigènes de poissons et d’écrevisses
-Nom vernaculaire /local
+Nom vernaculaire/local
+
+Dénomination scientifique
+
+Bassins versants naturelsa
+
+Statut de
+menaceb
 
 Acipenseridae:
 Esturgeon atlantique
+
+Acipenser sturio
+
+Haut-Rhin
+
+0, S
+
 Anguillidae:
 Anguille
+
+Anguilla anguilla
+
+Rhin, Rhône, Doubs, Tessin
+
+3
+
 Blenniidae:
 Cagnetta
+
+Salaria fluviatilis
+
+Tessin
+
+4, E
+
 Clupeidae:
 Agone
 Grande alose
 Cheppia
+
+Alosa agone
+Alosa alosa
+Alosa fallax
+
+Tessin
+Haut-Rhin
+Tessin
+
+3, E
+0, E
+0, E
+
 Cobitidae:
 Cobite italiano
 Loche de rivière
 Loche d’étang
+Cobite mascherato
+
+Cobitis bilineata
+Cobitis taenia
+Misgurnus fossilis
+Sabanejewia larvata
+
+Tessin
+Rhin
+Rhin (Région de Bâle)
+Tessin
+
+DI
+3, E
+0, E
+2
+
 Coregonidae:
 Corégones
 (tous les taxa)
+
+Coregonus spp.
+
+Spécifique à chaque lac
+
+4, E
+
 Cottidae:
 Chabot
+
+Cottus gobio
+
+Rhin, Rhône, Doubs,
+Tessin, Inn
+
+4
+
 Cyprinidae:
 Brème
 Spirlin
@@ -1074,113 +1150,40 @@ Able de Stymphale
 Vandoise
 Soiffe, Sofie
 Sanguinerola italiana
-Vairon
-Bouvière
-Triotto
-Pigo
-Gardon
-68
-
-Dénomination scientifique
-
-Bassins versants naturelsa
-
-Statut de
-menaceb
-
-Acipenser sturio
-
-Haut-Rhin
-
-0, S
-
-Anguilla anguilla
-
-Rhin, Rhône, Doubs, Tessin
-
-3
-
-Salaria fluviatilis
-
-Tessin
-
-4, E
-
-Alosa agone
-Alosa alosa
-Alosa fallax
-
-Tessin
-Haut-Rhin
-Tessin
-
-3, E
-0, E
-0, E
-
-Cobitis bilineata
-Cobitis taenia
-Misgurnus fossilis
-
-Tessin
-Rhin
-Rhin (Région de Bâle)
-
-DI
-3, E
-0, E
-
-Coregonus spp.
-
-Spécifique à chaque lac
-
-4, E
-
-Cottus gobio
-
-Rhin, Rhône, Doubs,
-Tessin, Inn
-
-4
 
 Abramis brama
+Rhin, Rhône, Doubs
 Alburnoides bipunctatus
-Alburnus alburnus
-Alburnus arborella
-Barbus barbus
-Barbus caninus
-Barbus plebejus
-Blicca bjoerkna
-Chondrostoma nasus
-Chondrostoma soetta
-Cyprinus carpio
-Gobio gobio
-Leucaspius delineatus
-Leuciscus leuciscus
-Parachondrostoma
-toxostoma
-Phoxinus lumaireul
-Phoxinus phoxinus
-Rhodeus amarus
-Rutilus aula
-Rutilus pigus
-Rutilus rutilus
-
-Rhin, Rhône, Doubs
 Rhin, Rhône, Doubs, Inn
+Alburnus alburnus
 Rhin, Rhône, Doubs
+Alburnus arborella
 Tessin
+Barbus barbus
 Rhin, Rhône, Doubs
+Barbus caninus
 Tessin
+Barbus plebejus
 Tessin
+Blicca bjoerkna
 Rhin
+Chondrostoma nasus
 Rhin
+Chondrostoma soetta
 Tessin
+Cyprinus carpio
 Rhin, Rhône, Doubs, Tessin
+Gobio gobio
 Rhin, Rhône, Doubs, Tessin
+Leucaspius delineatus
 Rhin
-Rhin, Rhône, Doubs, Tessin
-Doubs
+Leuciscus leuciscus
+Rhin, Rhône, Doubs
+Parachondrostoma toxostoma Doubs
+Phoxinus lumaireul
+Tessin
+
+68
 
 NM
 3, E
@@ -1197,23 +1200,10 @@ NM
 4, E
 NM
 1, E
-
-Tessin
-Rhin, Rhône, Doubs, Inn
-Rhin
-Tessin
-Tessin
-Rhin, Rhône, Doubs
-
 DI
-NM
-2, E
-3
-3, E
-NM
 
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 4 mai 2011, en vigueur depuis le
-1er juin 2011 (RO 2011 1955).
+Nouvelle teneur selon le ch. II de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2613).
 
 15
 
@@ -1221,7 +1211,7 @@ Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 4 mai 2011, en vigueur 
 
 Pêche
 
-Nom vernaculaire /local
+Nom vernaculaire/local
 
 Dénomination scientifique
 
@@ -1230,6 +1220,11 @@ Bassins versants naturelsa
 Statut de
 menaceb
 
+Vairon
+Bouvière
+Triotto
+Pigo
+Gardon
 Rotengle
 Scardola italiana
 Chevaine
@@ -1238,6 +1233,11 @@ Strigione
 Blageon
 Tanche
 
+Phoxinus phoxinus
+Rhodeus amarus
+Rutilus aula
+Rutilus pigus
+Rutilus rutilus
 Scardinius erythrophthalmus
 Scardinius hesperidicus
 Squalius cephalus
@@ -1247,6 +1247,11 @@ Telestes souffia
 Tinca tinca
 
 Rhin, Rhône, Doubs, Inn
+Rhin
+Tessin
+Tessin
+Rhin, Rhône, Doubs
+Rhin, Rhône, Doubs, Inn
 Tessin
 Rhin, Rhône, Doubs
 Tessin
@@ -1255,6 +1260,11 @@ Rhin, Rhône, Doubs
 Rhin, Rhône, Doubs, Tessin,
 Inn
 
+NM
+2, E
+3
+3, E
+NM
 NM
 DI
 NM
@@ -1273,17 +1283,26 @@ Inn
 
 NM
 
+Gadidae:
+Lotte
+
 Lota lota
 
 Rhin, Rhône, Tessin
 
 NM
 
+Gasterosteidae:
+Epinoche
+
 Gasterosteus gymnurus
 
 Rhin (Région de Bâle)
 
 4
+
+Gobiidae:
+Ghiozzo
 
 Padogobius bonelli
 
@@ -1303,35 +1322,17 @@ Perca fluviatilis
 NM
 NM
 
-Gadidae:
-Lotte
-Gasterosteidae:
-Epinoche
-Gobiidae:
-Ghiozzo
-Nemacheilidae:
-Loche franche
-Percidae:
-Grémille
-Perche
-Apron,
-Roi du Doubs
-Petromyzontidae:
-Lamproie de rivière
-Petite lamproie
-Piccola lampreda
-Salmonidae:
-Huchon
-Saumon
-Trota adriatica
-Truite de rivière
-
-Zingel asper
+Apron, Roi du Doubs Zingel asper
 
 Rhin, Rhône
 Rhin, Rhône, Doubs, Tessin,
 Inn
 Doubs
+
+Petromyzontidae:
+Lamproie de rivière
+Petite lamproie
+Piccola lampreda
 
 Lampetra fluviatilis
 Lampetra planeri
@@ -1343,50 +1344,106 @@ Tessin
 
 0, E
 2, E
-DI, E
+1, E
+
+Salmonidae:
+Huchon
+Saumon
+Truite adriatique
+Truite du Danube
+Truite marbrée
+Truite zébrée
+Truite atlantique
+Truite de rivière
 
 Hucho hucho
 Salmo salar
-Salmo trutta cenerinus
-Salmo trutta fario
+Salmo cenerinus
+Salmo labrax
+Salmo marmoratus
+Salmo rhodanensis
+Salmo trutta
+Salmo trutta
+
+Inn
+Haut-Rhin
+Tessin
+Inn
+Ticino
+Doubs
 
 0, E
 0, E
-DI
+1
+1
+1
+3
+
+Rhein, Rhone, Doubs, Ticino,
+Inn
+Spécifique aux grands cours
+d’eau
+Spécifique à chaque lac
+Rhin
+Lac de Neuchâtel
+Lac de Constance
+
 4
 
+Nemacheilidae:
+Loche franche
+Percidae:
+Grémille
+Perche
+
+Truite de grand
+cours d’eau
 Truite lacustre
-Truite marbrée
-Truite zébrée
 Truite de mer
 Jaunet
 Tiefseesaibling
+
+16
+
+Salmo trutta
+Salmo trutta
+Salmo trutta
+Salvelinus neocomensis
+Salvelinus profundus
+
+1, S
+
+2
+2
+0
+0
+1
+
+923.01
+
+LF sur la pêche. O
+
+Nom vernaculaire/local
+
+Dénomination scientifique
+
+Bassins versants naturelsa
+
+Statut de
+menaceb
+
 Omble-chevalier
 Ombre de rivière
 
-Salmo trutta lacustris
-Salmo trutta marmoratus
-Salmo trutta rhodanensis
-Salmo trutta trutta
-Salvelinus neocomensis
-Salvelinus profundus
 Salvelinus umbla
 Thymallus thymallus
 
-Inn
-Haut-Rhin
-Tessin
-Rhin, Rhône, Doubs, Tessin,
-Inn
-Spécifique à chaque lac
-Tessin
-Doubs
-Haut-Rhin
-Lac de Neuchâtel
-Lac de Constance
 Spécifique à chaque lac
 Rhin, Rhône, Doubs, Tessin,
 Inn
+
+3
+3, E
 
 Siluridae:
 Silure glâne
@@ -1415,50 +1472,23 @@ Ecrevisse à
 pattes rouges
 Ecrevisse à
 pattes blanches
-
-16
-
-1, S
-
-2
-1
-DI
-0
-0
-DI
-3
-3, E
-
-923.01
-
-LF sur la pêche. O
-
-Nom vernaculaire /local
-
-Dénomination scientifique
-
 Ecrevisse
 des torrents
-
-Austropotamobius torrentium Rhin
-
 a
 
 b
 
-Bassins versants naturelsa
-
-Statut de
-menaceb
+Austropotamobius torrentium Rhin
 
 2, E
 
 Les indications «Rhin», «Rhône», «Doubs», «Tessin» et «Inn» se réfèrent aux bassins
 versants suisses des cours d’eau mentionnés. Les bassins versants de l’Adda et de l’Adige
 ne sont pas mentionnés séparément, mais sont compris sous «Tessin».
-Statut de menace de l’espèce: 0 = éteinte, 1 = menacée d’extinction, 2 = fortement menacée, 3 = menacée, 4 = potentiellement menacée, NM = non menacée, DI = données
-insuffisantes, E = protégée à l’échelle européenne selon la Convention de Berne,
-S = strictement protégée à l’échelle européenne selon la Convention de Berne.
+Statut de menace de l’espèce: 0 = éteinte, 1 = menacée d’extinction, 2 = fortement menacée,
+3 = menacée, 4 = potentiellement menacée, NM = non menacée, DI = données insuffisantes,
+E = protégée à l’échelle européenne selon la Convention de Berne, S = strictement protégée
+à l’échelle européenne selon la Convention de Berne.
 
 17
 
@@ -1469,13 +1499,12 @@ Pêche
 Annexe 269
 (art. 7 et 8)
 
-Poissons pour lesquels l’obligation de requérir une autorisation
-pour l’introduction à l’intérieur du domaine autorisé
-n’est pas nécessaire
+Poissons pour lesquels l’obligation de requérir une
+autorisation pour l’introduction à l’intérieur du domaine
+autorisé n’est pas nécessaire
 Nom vernaculaire/local
 
-Dénomination
-scientifique
+Dénomination scientifique
 
 Domaine d’introduction autorisé
 
@@ -1483,50 +1512,25 @@ Truite arc-en-ciel
 
 Oncorhynchus mykiss
 
+Installations de pisciculture et bassins
+de stockage; lacs de montagne et
+retenues alpines sans libre migration du
+poisson vers l’amont et vers l’aval;
+plans d’eau artificiels aménagés spécialement à des fins de pêche
+
 Truite des lacs
-canadiens,
-truite de lac
-d’Amérique
-Saumon de fontaine
+canadiens, truite de
+lac d’Amérique
 
 Salvelinus namaycush
 
 Installations de pisciculture et bassins
 de stockage; lacs de montagne et
-retenues alpines sans libre migration
-du poisson vers l’amont et vers l’aval;
-plans d’eau artificiels aménagés
-spécialement à des fins de pêche
-Installations de pisciculture et bassins
-de stockage; lacs de montagne et
 retenues alpines
 
-Sandre
-
-Sander lucioperca
-
-Koi, carpe miroir et
-autres formes
-d’élevage
-Carassin
-Poisson rouge
-Carpe prussienne
-Ide dorée
-
-Cyprinus carpio
-(formes d’élevage)
-
-69
-
-18
+Saumon de fontaine
 
 Salvelinus fontinalis
-
-Carassius carassius
-Carassius auratus
-Carassius gibelio
-Leuciscus idus
-(forme d’élevage)
 
 Installations de pisciculture et bassins
 de stockage; biotopes inadéquats pour
@@ -1534,14 +1538,58 @@ la truite de rivière où le saumon de
 fontaine est déjà présent sans avoir
 toutefois d’impact négatif sur la faune
 et la flore
+
+Sandre
+
+Sander lucioperca
+
 Installations de pisciculture et bassins
 de stockage; biotopes où le sandre est
 déjà présent sans avoir toutefois
 d’impact négatif sur la faune et la flore
 
-Installations de pisciculture et
-bassins de stockage; petits plans
-d’eau artificiels
+Koi, carpe miroir
+et autres formes
+d’élevage
+
+Cyprinus carpio
+(formes d’élevage)
+
+Installations de pisciculture et bassins
+de stockage; petits plans d’eau artificiels
+
+Carassin
+
+Carassius carassius
+
+Installations de pisciculture et bassins
+de stockage; petits plans d’eau artificiels
+
+Poisson rouge
+
+Carassius auratus
+
+Installations de pisciculture et bassins
+de stockage; petits plans d’eau artificiels
+
+Carpe prussienne
+
+Carassius gibelio
+
+Installations de pisciculture et bassins
+de stockage; petits plans d’eau artificiels
+
+Ide dorée
+
+Leuciscus idus
+(forme d’élevage)
+
+Installations de pisciculture et bassins
+de stockage; petits plans d’eau artificiels
+
+69
+
+18
 
 Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 4 mai 2011, en vigueur depuis le
 1er juin 2011 (RO 2011 1955).
@@ -1553,9 +1601,9 @@ LF sur la pêche. O
 Annexe 370
 (art. 7, 8 et 9a)
 
-Espèces, races et variétés de poissons et d’écrevisses
-dont la présence est susceptible d’entraîner une modification
-indésirable de la faune
+Espèces, races et variétés de poissons et d’écrevisses dont la
+présence est susceptible d’entraîner une modification indésirable
+de la faune
 Nom vernaculaire/local
 
 Dénomination scientifique
@@ -1569,6 +1617,11 @@ Poisson chat
 Perche soleil
 Black bass à grande bouche
 Black bass à petite bouche
+Gobie rond
+Gobie à grosse tête
+Gobie fluviatile
+Gobie coureur
+Gobie à nez tubulaire
 Ecrevisses sauf écrevisse à pattes rouges,
 écrevisse à pattes blanches et écrevisse
 des torrents
@@ -1582,12 +1635,17 @@ Ameiurus spp.
 Lepomis gibbosus
 Micropterus salmoides
 Micropterus dolomieu
+Neogobius melanostomus
+Neogobius kessleri
+Neogobius fluviatilis
+Neogobius gymnotrachelus
+Proterorhinus semilunaris
 Reptantia sauf Astacus astacus, Austropotamobius pallipes et Austropotamobius torrentium
 
 70
 
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 4 mai 2011, en vigueur depuis le
-1er juin 2011 (RO 2011 1955).
+Nouvelle teneur selon le ch. II de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2613).
 
 19
 
