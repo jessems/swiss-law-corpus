@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2017-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20170301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20170301-it-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20170501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° marzo 2017)
+del 4 aprile 2007 (Stato 1° maggio 2017)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -780,8 +780,8 @@ Nuovo testo giusta il n. I dell’O del DFF del 16 mar. 2016 (RU 2016 1093). Agg
 dai n. I delle O del DFF del 12 ago. 2016 (RU 2016 2947), della DGD del 20 ott. 2016
 (RU 2016 3569), del 20 ott. 2016 (RU 2016 3571), del DFF del 28 ott. 2016 (RU 2016
 4031), del 28 ott. 2016 (RU 2016 4033), della DGD dell’11 nov. 2016 (RU 2016 4035),
-del 23 nov. 2016 (RU 2016 4155), del 23 dic. 2016 (RU 2016 5127) e del 21 feb. 2017, in
-vigore dal 1° mar. 2017 (RU 2017 663).
+del 23 nov. 2016 (RU 2016 4155) e del 21 apr. 2017, in vigore dal 1° mag. 2017 (RU
+2017 2645).
 
 11
 
@@ -1186,16 +1186,19 @@ di derrate alimentari, con
 residui per il foraggiamento
 per la fabbricazione
 di derrate alimentari,
-con residui per il foraggiamento
+con residui per il
+foraggiamento
 per la fabbricazione
 di derrate alimentari,
-con residui per il foraggiamento
+con residui per il
+foraggiamento
 per la fabbricazione
 di derrate alimentari, con
 residui per il foraggiamento
 per la fabbricazione
 di derrate alimentari,
-con residui per il foraggiamento
+con residui per il
+foraggiamento
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
@@ -1293,13 +1296,13 @@ esente
 
 1.50
 
-5.50
+6.00
 
-5.50
+6.00
 
 8.––
 
-5.50
+6.00
 
 20.—
 20.—
@@ -1479,7 +1482,7 @@ per l’alimentazione
 umana, senza residui
 per il foraggiamento
 per la fabbricazione
-Altri cereali lavorati, di orzo
+Altri cereali lavorati di orzo
 di derrate alimentari,
 con residui per il
 foraggiamento
@@ -1581,7 +1584,7 @@ peso lordo
 —.35
 
 10.00
-11.40
+12.00
 
 10.—
 28.80
@@ -2658,12 +2661,12 @@ di prodotti della voce
 in cubi di una lunghezza laterale di
 di tariffa 2103.9000
 circa 2 cm o macinata
-per la fabbricazione
 Zucchero cristallizzato, allo stato
-di mannite, sorbite,
+per la fabbricazione
 solido, non lavorato, senza aggiunta
-dei loro esteri e di acido
+di mannite, sorbite,
 di aromatizzanti o di coloranti
+dei loro esteri e di acido
 gluconico
 
 1.—
@@ -3078,6 +3081,9 @@ di carte e cartoni, pannolini e simili
 Paste chimiche di legno, trattate chimi- per la fabbricazione
 camente, termicamente e meccanica- di carte e cartoni, pannolini e simili
 mente (CTMP = Chemical Thermo-Mecanical Pulp)
+
+—.10
+
 Paste chimiche di legno, al solfato,
 diverse da quelle per dissoluzione
 
@@ -3094,7 +3100,6 @@ diverse da quelle per dissoluzione
 
 —.35
 
-—.10
 —.10
 
 29
