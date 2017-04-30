@@ -4,8 +4,8 @@ sr: "946.202.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/352"
 title: "Verordnung vom 3. Juni 2016 über die Kontrolle zivil und militärisch verwendbarer Güter, besonderer militärischer Güter sowie strategischer Güter (Güterkontrollverordnung, GKV)"
 lang: "en"
-version: "2016-08-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20160823/en/pdf-a/fedlex-data-admin-ch-eli-cc-2016-352-20160823-en-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20170501/en/pdf-a/fedlex-data-admin-ch-eli-cc-2016-352-20170501-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Ordinance
 on the Export, Import and Transit of Dual Use Goods,
 Specific Military Goods and Strategic Goods
 (Goods Control Ordinance, GCO)
-of 3 June 2016 (Status as of 23 August 2016)
+of 3 June 2016 (Status as of 1 May 2017)
 
 The Swiss Federal Council,
 based on the Goods Control Act of 13 December 19961 (GCA),
@@ -634,7 +634,7 @@ Final Provisions
 
 Art. 29
 
-publication
+Publication
 
 The content of Annexes 1–3 is not published in the Official Compilation of Federal
 Legislation or the Systematic Compilation of Federal Legislation.
@@ -679,7 +679,7 @@ Annexes 1–313
 
 13
 
-Annexes 1–3 are not published in the AS. They may be consulted under
+Annexes 1–3 are not published in the AS (AS 2017 2629). They may be consulted under
 www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter >
 Rechtliche Grundlagen und Güterlisten.
 

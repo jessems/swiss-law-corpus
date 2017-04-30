@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/352"
 title: "Ordinanza del 3 giugno 2016 sul controllo dei beni utilizzabili a fini civili e militari, dei beni militari speciali e dei beni strategici (Ordinanza sul controllo dei beni a duplice impiego, OBDI)"
 short: "OBDI"
 lang: "it"
-version: "2016-08-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20160823/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-352-20160823-it-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-352-20170501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sul controllo dei beni utilizzabili a fini civili e militari,
 dei beni militari speciali e dei beni strategici
 (Ordinanza sul controllo dei beni a duplice impiego, OBDI)
-del 3 giugno 2016 (Stato 23 agosto 2016)
+del 3 giugno 2016 (Stato 1° maggio 2017)
 
 Il Consiglio federale svizzero,
 vista la legge del 13 dicembre 19961 sul controllo dei beni a duplice impiego
@@ -62,11 +62,6 @@ a.
 armi ABC: ordigni esplosivi nucleari, armi biologiche e chimiche e relativi
 sistemi vettori;
 
-b.
-
-Stato partner: Stato che partecipa a misure di controllo internazionali non
-obbligatorie dal profilo del diritto internazionale sostenute dalla Svizzera.
-
 RU 2016 2195
 1
 RS 946.202
@@ -78,8 +73,12 @@ RS 510.10
 1
 
 946.202.1
+b.
 
 Commercio con l’estero
+
+Stato partner: Stato che partecipa a misure di controllo internazionali non
+obbligatorie dal profilo del diritto internazionale sostenute dalla Svizzera.
 
 2 Nell’allegato 1 sono elencate altre definizioni.
 
@@ -125,7 +124,6 @@ Deroghe
 Non è necessaria alcuna autorizzazione d’esportazione per:
 
 4
-5
 
 2
 
@@ -138,16 +136,15 @@ b.
 
 i composti chimici di cui all’allegato 2 parte 2 il cui numero di controllo delle esportazioni è 1C111 o 1C350, se essi costituiscono campioni di merce e
 il quantitativo totale per partita è inferiore a 1 kg; è fatto salvo l’articolo 14
-capoverso 1 lettera a dell’ordinanza del 21 agosto 20135 sul controllo dei
-composti chimici;
 
 RS 632.14
-RS 946.202.21
 
 O sul controllo dei beni a duplice impiego
 
 946.202.1
 
+capoverso 1 lettera a dell’ordinanza del 21 agosto 20135 sul controllo dei
+composti chimici;
 c.
 
 le armi da fuoco, relative parti e accessori, nonché munizioni ed elementi di
@@ -208,6 +205,17 @@ Rifiuto
 1 I motivi di rifiuto di cui all’articolo 6 capoverso 1 lettere a e b LBDI sussistono in
 
 particolare se vi sono ragioni di supporre che i beni che devono essere esportati:
+
+5
+
+RS 946.202.21
+
+3
+
+946.202.1
+
+Commercio con l’estero
+
 a.
 
 sono destinati allo sviluppo, alla fabbricazione, all’utilizzazione, al trasferimento o all’impiego di armi ABC;
@@ -216,12 +224,8 @@ b.
 
 contribuiscono all’armamento convenzionale di uno Stato in misura tale da
 accrescere le tensioni o l’instabilità regionali oppure da aggravare un conflitto armato;
-3
 
-946.202.1
 c.
-
-Commercio con l’estero
 
 non rimangono presso i destinatari finali dichiarati.
 
@@ -286,19 +290,21 @@ generale d’esportazione
 1 Le autorizzazioni generali d’esportazione sono rilasciate unicamente agli enti
 giuridici iscritti nel registro di commercio in Svizzera o nel Liechtenstein. Questa
 condizione non si applica alle scuole universitarie e alle istituzioni pubbliche.
+
+4
+
+O sul controllo dei beni a duplice impiego
+
+946.202.1
+
 2 La persona fisica che presenta la domanda o i membri degli organi della persona
 
 giuridica che presenta la domanda non devono essere stati condannati con sentenza
 passata in giudicato, nei due anni precedenti la presentazione della domanda, per
 infrazioni:
 a.
-4
 
 alla LBDI;
-
-O sul controllo dei beni a duplice impiego
-
-946.202.1
 
 b.
 
@@ -663,10 +669,11 @@ Allegati 1–313
 
 13
 
-I testi degli all. 1–3 non sono pubblicati nella RU. È possibile consultarli al sito Internet:
-www.seco.admin.ch > Politica esterna e cooperazione economica > Controlli
-all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi
-dei beni.
+Il testo degli all. non è pubblicato nella RU (RU 2017 2629). Possono essere ordinati
+presso la SECO, Controlli all’esportazione/Prodotti industriali, Holzikofenweg 36, 3003
+Berna, oppure consultati al sito www.seco.admin.ch > Politica esterna e cooperazione
+economica > Controlli all’esportazione e sanzioni > Prodotti industriali (dual-use) e beni
+militari speciali (Licensing).
 
 11
 
