@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/713"
 title: "Milchprüfungsverordnung vom 20. Oktober 2010 (MiPV)"
 short: "MiPV"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20150101-de-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20170501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Milchprüfungsverordnung
 916.351.0
 
 (MiPV)
-vom 20. Oktober 2010 (Stand am 1. Januar 2015)
+vom 20. Oktober 2010 (Stand am 1. Mai 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15 Absatz 3 und 37 Absatz 1 des Lebensmittelgesetzes
@@ -60,16 +60,17 @@ Verantwortlichkeit
 1 Die Milchproduzentinnen und Milchproduzenten (Produzentinnen und Produzen-
 
 ten) sind für die hygienische Milchproduktion verantwortlich. Sie sorgen dafür, dass
-die Vorschriften über die Hygiene nach Artikel 2 Absatz 1 eingehalten und die
-eingesetzten Mittel und Hilfsstoffe bestimmungsgemäss verwendet werden.
+
 AS 2010 5019
 1
-SR 817.0
+[AS 1995 1469, 1996 1725 Anhang Ziff. 3, 1998 3033 Anhang Ziff. 5, 2001 2790 Anhang Ziff. 5, 2002 775, 2003 4803 Anhang Ziff. 6, 2005 971, 2006 2197 Anhang Ziff. 94
+2363 Ziff. II, 2008 785, 2011 5227 Ziff. I 2.8, 2013 3095 Anhang 1 Ziff. 3. AS 2017 249
+Anhang Ziff. I]. Siehe heute: das BG vom 20. Juni 2014 (SR 817.0).
 2
 SR 910.1
 3
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
 
 1
 
@@ -77,6 +78,8 @@ Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 ang
 
 Landwirtschaftliche Produktion
 
+die Vorschriften über die Hygiene nach Artikel 2 Absatz 1 eingehalten und die
+eingesetzten Mittel und Hilfsstoffe bestimmungsgemäss verwendet werden.
 2 Die
 
 nationalen Organisationen der Produzentinnen und Produzenten und der
@@ -133,19 +136,19 @@ b.
 
 Ergebnisse dieser Untersuchungen;
 
-c.
-
-Identifikationsnummern der Tierhaltungen und Tiere, von denen die Proben
-stammen, oder, wenn keine solche Nummer vorhanden ist, Name und Adresse der Tierhalterin oder des Tierhalters;
-
 Fassung gemäss Ziff. I 12 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
 SR 916.408
 
 Milchprüfungsverordnung
 
-d.
-
 916.351.0
+
+c.
+
+Identifikationsnummern der Tierhaltungen und Tiere, von denen die Proben
+stammen, oder, wenn keine solche Nummer vorhanden ist, Name und Adresse der Tierhalterin oder des Tierhalters;
+
+d.
 
 Ergebnisse der Untersuchungen, die im Rahmen dieser Verordnung und der
 vom EDI gestützt auf Artikel 2 dieser Verordnung erlassenen Bestimmungen
@@ -185,29 +188,28 @@ die Milch oder daraus hergestellte Produkte direkt abliefern, sowie die Verwerte
 4 Die Administrationsstelle ist verantwortlich für das Inkasso und zieht die Beiträge
 
 jährlich bei den Erstmilchkäuferinnen und Erstmilchkäufern ein.
-Art. 109
 
-Mehrjähriger nationaler Kontrollplan
-
-Das BLV erstellt gemeinsam mit dem Bundesamt für Landwirtschaft und nach
-Anhörung der kantonalen Vollzugsbehörden einen mehrjährigen nationalen Kontrollplan.
 6
 
 7
 8
-9
 
 Eingefügt durch Ziff. I der V vom 30. Nov. 2012 (AS 2012 6857). Fassung gemäss
 Anhang 3 Ziff. II 7 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
 SR 916.408
 Fassung gemäss Anhang 3 Ziff. II 7 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
-Fassung gemäss Ziff. I 12 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
 
 3
 
 916.351.0
+Art. 109
 
 Landwirtschaftliche Produktion
+
+Mehrjähriger nationaler Kontrollplan
+
+Das BLV erstellt gemeinsam mit dem Bundesamt für Landwirtschaft und nach
+Anhörung der kantonalen Vollzugsbehörden einen mehrjährigen nationalen Kontrollplan.
 
 3. Abschnitt: Laboratorien
 Art. 11
@@ -216,14 +218,14 @@ Prüflaboratorien
 
 1 Die Produzenten- und Verwerterorganisationen bestimmen im Einvernehmen mit
 
-dem BLV die Prüflaboratorien, die die Milch prüfen.
+dem BLV10 die Prüflaboratorien, die die Milch prüfen.
 2 Die Prüflaboratorien müssen nach der europäischen Norm EN ISO/IEC 17025 über
 
-«Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien»10 betrieben und bewertet werden sowie:
+«Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien»11 betrieben und bewertet werden sowie:
 a.
 
 nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni
-199611 akkreditiert sein;
+199612 akkreditiert sein;
 
 b.
 
@@ -256,6 +258,28 @@ Nationales Referenzlaboratorium
 Agroscope.
 2 Das nationale Referenzlaboratorium hat folgende Aufgaben:
 
+9
+10
+
+11
+
+12
+
+4
+
+Fassung gemäss Ziff. I 12 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
+Ausdruck gemäss Ziff. I 12 der V vom 4. Sept. 2013 (Reorganisation im Bereich
+Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
+Diese Änd. ist im ganzen Erlass berücksichtigt.
+Der Text dieser Norm kann beim Bundesamt für Veterinärwesen, 3003 Bern kostenlos
+eingesehen oder bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400
+Winterthur bezogen werden; www.snv.ch.
+SR 946.512
+
+Milchprüfungsverordnung
+
+916.351.0
+
 a.
 
 Es schlägt dem BLV die offiziellen Prüfverfahren vor.
@@ -273,24 +297,7 @@ Es sorgt für die Koordination zwischen den Prüflaboratorien und dem Referenzla
 
 die Durchführung der Eignungsprüfungen wird das Referenzlaboratorium
 durch die Schweizerische Akkreditierungsstelle nach der Akkreditierungs- und
-Bezeichnungsverordnung vom 17. Juni 199612 akkreditiert.
-
-10
-
-11
-12
-
-4
-
-Der Text dieser Norm kann beim Bundesamt für Veterinärwesen, 3003 Bern kostenlos
-eingesehen oder bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400
-Winterthur bezogen werden; www.snv.ch.
-SR 946.512
-SR 946.512
-
-Milchprüfungsverordnung
-
-916.351.0
+Bezeichnungsverordnung vom 17. Juni 199613 akkreditiert.
 
 4. Abschnitt: Kontrolle der Tierhaltungen und der Tiere
 Art. 14
@@ -315,14 +322,40 @@ rungen nicht entspricht, so muss es tierärztlich untersucht werden.
 4 Die Kantone können zur Kontrolle Stellen beiziehen, die nach der europäischen
 
 Norm ISO/IEC 17020 «Allgemeine Kriterien für den Betrieb verschiedener Typen
-von Stellen, die Inspektionen durchführen»13 und der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199614 akkreditiert sind.15
+von Stellen, die Inspektionen durchführen»14 und der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199615 akkreditiert sind.16
 5 Die Häufigkeit und die Koordination der Kontrollen richten sich nach der Verord-
 
-nung vom 23. Oktober 201316 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben.17
+nung vom 16. Dezember 201617 über den nationalen Kontrollplan der Lebensmittelkette und Gebrauchsgegenstände und nach der Verordnung vom 23. Oktober 201318
+über die Koordination der Kontrollen auf Landwirtschaftsbetrieben.19
+
+13
+14
+15
+16
+17
+18
+19
+
+SR 946.512
+Der Text dieser Norm kann bezogen werden bei der Schweizerischen NormenVereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+SR 946.512
+Fassung gemäss Anhang 2 Ziff. 8 der Kontrollkoordinationsverordnung vom
+26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
+SR 817.032
+SR 910.15
+Fassung gemäss Anhang 3 Ziff. 7 der V vom 16. Dez. 2016 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Mai 2017
+(AS 2017 339).
+
+5
+
+916.351.0
+
+Landwirtschaftliche Produktion
+
 6 Die zuständigen kantonalen Behörden sorgen dafür, dass die Kontrolldaten im
 
 zentralen Informationssystem nach Artikel 165d des Landwirtschaftsgesetzes vom
-29. April 1998 erfasst oder dahin übermittelt werden.18
+29. April 1998 erfasst oder dahin übermittelt werden.20
 
 5. Abschnitt: Verwaltungsmassnahmen
 Art. 15
@@ -331,31 +364,8 @@ Art. 15
 Produzentin oder einen Produzenten:
 a.
 
-13
-14
-15
-16
-17
-18
-
 bei der dritten Beanstandung der Keimzahl in Kuhmilch beim gemittelten
 Monatsergebnis innert vier Untersuchungsmonaten;
-
-Der Text dieser Norm kann bezogen werden bei der Schweizerischen NormenVereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
-SR 946.512
-Fassung gemäss Anhang 2 Ziff. 8 der Kontrollkoordinationsverordnung vom
-26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
-SR 910.15
-Fassung gemäss Anhang 3 Ziff. 4 der V vom 23. Okt. 2013 über die Koordination der
-Kontrollen auf Landwirtschaftsbetrieben, in Kraft seit 1. Jan. 2014 (AS 2013 3867).
-Eingefügt durch Anhang 3 Ziff. 4 der V vom 23. Okt. 2013 über die Koordination der
-Kontrollen auf Landwirtschaftsbetrieben, in Kraft seit 1. Jan. 2014 (AS 2013 3867).
-
-5
-
-916.351.0
-
-Landwirtschaftliche Produktion
 
 b.
 
@@ -379,29 +389,46 @@ Art. 17
 
 Aufhebung bisherigen Rechts
 
-Die Milchqualitätsverordnung vom 23. November 200519 wird aufgehoben.
+Die Milchqualitätsverordnung vom 23. November 200521 wird aufgehoben.
 Art. 18
 
 Änderung bisherigen Rechts
 
-…20
+Die nachstehenden Verordnungen werden wie folgt geändert:
+…22
 Art. 19
 
 Übergangsbestimmung
 
 Für die Bestimmung der Prüflaboratorien, welche die Milch prüfen, gilt bis zum
 31. Dezember 2014 das bisherige Recht.
+
+20
+21
+22
+
+6
+
+Eingefügt durch Anhang 3 Ziff. 4 der V vom 23. Okt. 2013 über die Koordination der
+Kontrollen auf Landwirtschaftsbetrieben, in Kraft seit 1. Jan. 2014 (AS 2013 3867).
+[AS 2005 5567, 2006 4863 5217 Anhang Ziff. 5, 2007 6167 Ziff. 2, 2008 565, 2009 559]
+Die Änderungen können unter AS 2010 5019 konsultiert werden.
+
+Milchprüfungsverordnung
+
 Art. 20
+
+916.351.0
 
 Inkrafttreten
 
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2011 in Kraft.
 2 Artikel 11 Absätze 1–3 tritt am 1. Januar 2015 in Kraft.
 
-19
-20
+7
 
-6
+916.351.0
 
-[AS 2005 5567, 2006 4863 5217 Anhang Ziff. 5, 2007 6167 Ziff. 2, 2008 565, 2009 559]
-Die Änderungen können unter AS 2010 5019 konsultiert werden.
+8
+
+Landwirtschaftliche Produktion
