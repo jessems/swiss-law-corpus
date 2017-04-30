@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 890.510"
 title: "Sozialhilfeordnung"
 lang: "de"
-version: "2007-05-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20890.510/versions/2529/show_as_json"
+version: "2017-05-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20890.510/versions/4098/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5018"
 format: "lexwork"
 ---
@@ -13,11 +13,13 @@ BeE 890.510
 
 Sozialhilfeordnung
 
-Vom 24. April 2007 (Stand 1. Mai 2007)
+Vom 24. April 2007 (Stand 1. Mai 2017)
 
-Die Einwohnergemeinde Bettingen
+Die Einwohnergemeinde Bettingen,
 
-erlässt auf Antrag des Gemeinderats und gestützt auf §§ 24 sowie 27 Abs. 2 des Sozialhilfegesetzes vom 29. Juni 2000[^1] sowie § 6 Ziff. 6 der Gemeindeordnung der Einwohnergemeinde Bettingen vom 12. November 1985[^2] folgende Ordnung:
+gestützt auf §§ 24 sowie 27 Abs. 2 des Sozialhilfegesetzes vom 29. Juni 2000[^1] sowie § 12 Abs. 1 Ziff. 2 der Gemeindeordnung der Einwohnergemeinde Bettingen vom 26. April 2016[^2], \*
+
+beschliesst:
 
 # I. Allgemeine Bestimmungen
 
@@ -54,13 +56,15 @@ KB 31.05.2007
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 24.04.2007 | 01.05.2007 | Erlass | Erstfassung | KB 31.05.2007 |
+| 13.12.2016 | 01.05.2017 | Ingress | geändert | KB 07.01.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.04.2007 | 01.05.2007 | Erstfassung | KB 31.05.2007 |
+| Ingress | 13.12.2016 | 01.05.2017 | geändert | KB 07.01.2017 |
 
-[^1]: SG 890.100.
-[^2]: SG BeE 111.100.
+[^1]: SG 890.100
+[^2]: BeE 111.100
 [^3]: BeE 890.500 / RiE 890.500.
