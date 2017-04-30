@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "151.20"
 title: "Règlement du bureau du Grand Conseil sur l'indemnisation des membres et membres suppléants du Grand Conseil"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/56265/fr"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/56266/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10590"
 format: "pdf"
 ---
@@ -18,9 +18,8 @@ Règlement
 du bureau du Grand Conseil sur l'indemnisation des
 membres et membres suppléants du Grand Conseil
 
-Etat au
-er
-1 janvier 2017
+Etat en
+mai 2017
 
 Le bureau du Grand Conseil,
 vu l'article 341 de la loi d'organisation du Grand Conseil (OGC), du 30 octobre
@@ -48,8 +47,8 @@ Indemnité
 informatique (art.
 331, al. 4 OGC)
 
-Art. 1b3) L'indemnité est versée en deux paiements de 500 francs chacun, en
-septembre et février.
+Art. 1b3) L’indemnité est versée en deux paiements de la moitié de la somme
+annuelle chacun, en septembre et en février.
 
 Indemnité
 kilométrique (art.
@@ -84,7 +83,8 @@ RSN 151.10
 2)
 Introduit par A du 21 mars 2016 (FO 2016 N° 19) avec effet immédiat
 3)
-Introduit par A du 21 mars 2016 (FO 2016 N° 19) avec effet immédiat
+Introduit par A du 21 mars 2016 (FO 2016 N° 19) avec effet immédiat et modifié par A du 24
+août 2017 (FO 2018 N° 4) avec effet rétroactif au début de la législature 2017-2021
 4)
 er
 Teneur selon A du 15 juin 2017 (FO 2017 N° 28) avec effet rétroactif au 1 janvier 2017
