@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Ordonnance du 28 octobre 1998 sur la protection des eaux (OEaux)"
 short: "OEaux"
 lang: "fr"
-version: "2017-02-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20170207/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20170207-fr-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20170501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des eaux
 814.201
 
 (OEaux)
-du 28 octobre 1998 (Etat le 7 février 2017)
+du 28 octobre 1998 (Etat le 1er mai 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 9, 14, al. 7, 16, 19, al. 1, 27, al. 2, 36a, al. 2, 46, al. 2, 47, al. 1, et 57, al. 4,
@@ -1271,8 +1271,8 @@ i.
 si le cours d’eau dans lequel l’eau est prélevée traverse ou non un paysage
 ou un biotope répertorié dans un inventaire national ou cantonal.
 
-Nouvelle teneur selon le ch. I 1 de l’O du 29 juin 2011 sur des adaptations d'ordonnances
-dans le domaine de l'environnement, en vigueur depuis le 1er août 2011 (RO 2011 3379).
+Nouvelle teneur selon le ch. I 1 de l’O du 29 juin 2011 sur des adaptations d’O dans le
+domaine de l'environnement, en vigueur depuis le 1er août 2011 (RO 2011 3379).
 
 17
 
@@ -1389,7 +1389,7 @@ Prévention et réparation d’autres atteintes nuisibles aux eaux44
 Section 145 Espace réservé aux eaux et revitalisation des eaux
 Art. 41a
 
-Espace réservé au cours d’eau
+Espace réservé aux cours d’eau46
 
 1 Dans les biotopes d’importance nationale, les réserves naturelles cantonales, les
 
@@ -1397,10 +1397,11 @@ sites marécageux d’une beauté particulière et d’importance nationale, les
 d’oiseaux d’eau et d’oiseaux migrateurs d’importance internationale ou nationale,
 ainsi que dans les sites paysagers d’importance nationale et dans les sites paysagers
 cantonaux dont les buts de protection sont liés aux eaux, la largeur de l’espace
-réservé au cours d’eau mesure au moins:
+réservé aux cours d’eau mesure au moins:
 
 44
 45
+46
 
 a.
 
@@ -1411,22 +1412,24 @@ b.
 six fois la largeur du fond du lit +5 m pour les cours d’eau dont la largeur
 naturelle du fond du lit mesure entre 1 et 5 m;
 
-c.
-
-la largeur du fond du lit +30 m pour les cours d’eau dont la largeur naturelle
-du fond du lit est supérieure à 5 m.
 Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
 (RO 2011 1955).
 Introduite par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
 (RO 2011 1955). Voir aussi les disp. trans. de cette mod., à la fin du texte.
+Nouvelle expression selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le
+1er mai 2017 (RO 2017 2585). Il a été tenu compte de cette mod. dans tout le texte.
 
 19
 
 814.201
+c.
 
 Protection de l’équilibre écologique
 
-2 Dans les autres régions, la largeur de l’espace réservé au cours d’eau mesure au
+la largeur du fond du lit +30 m pour les cours d’eau dont la largeur naturelle
+du fond du lit est supérieure à 5 m.
+
+2 Dans les autres régions, la largeur de l’espace réservé aux cours d’eau mesure au
 
 moins:
 a.
@@ -1438,7 +1441,7 @@ b.
 deux fois et demie la largeur du fond du lit +7 m pour les cours d’eau dont la
 largeur naturelle du fond du lit mesure entre 2 et 15 m.
 
-3 La largeur de l’espace réservé au cours d’eau calculée selon les al. 1 et 2 doit être
+3 La largeur de l’espace réservé aux cours d’eau calculée selon les al. 1 et 2 doit être
 
 augmentée, si nécessaire, afin d’assurer:
 a.
@@ -1457,10 +1460,20 @@ d.
 
 l’utilisation des eaux.
 
-4 Dans les zones densément bâties, la largeur de l’espace réservé au cours d’eau peut
+4 Pour autant que la protection contre les crues soit garantie, la largeur de l’espace
 
-être adaptée à la configuration des constructions pour autant que la protection contre
-les crues soit garantie.
+réservé aux cours d’eau peut être adaptée:
+a.
+
+à la configuration des constructions dans les zones densément bâties;
+
+b.
+
+aux conditions topographiques sur les tronçons de cours d’eau:
+1. qui occupent la majeure partie du fond de la vallée, et
+2. qui sont bordés des deux côtés de versants dont la déclivité ne permet
+aucune exploitation agricole.47
+
 5 Pour autant que des intérêts prépondérants ne s’y opposent pas, il est possible de
 
 renoncer à fixer l’espace réservé si le cours d’eau:
@@ -1472,11 +1485,15 @@ montagne ni à la région de plaine;
 
 b.
 
-est enterré; ou
+est enterré;
 
 c.
 
-est artificiel.
+est artificiel, ou
+
+d.48
+
+est très petit.
 
 Art. 41b
 
@@ -1485,6 +1502,20 @@ Espace réservé aux étendues d’eau
 1 La largeur de l’espace réservé aux étendues d’eau mesure au moins 15 m à partir
 
 de la rive.
+47
+48
+
+20
+
+Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2585).
+Introduite par le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2585).
+
+Protection des eaux. O
+
+814.201
+
 2 La largeur de l’espace réservé aux étendues d’eau visée à l’al. 1 doit être augmen-
 
 tée, si nécessaire, afin d’assurer:
@@ -1509,13 +1540,6 @@ l’utilisation des eaux.
 
 peut être adaptée à la configuration des constructions pour autant que la protection
 contre les crues soit garantie.
-
-20
-
-Protection des eaux. O
-
-814.201
-
 4 Pour autant que des intérêts prépondérants ne s’y opposent pas, il est possible de
 
 renoncer à fixer l’espace réservé si l’étendue d’eau:
@@ -1547,6 +1571,8 @@ a.
 installations conformes à l’affectation de la zone dans les zones densément
 bâties;
 
+abis.49 installations conformes à l’affectation de la zone en dehors des zones densément bâties sur des parcelles isolées non construites situées entre plusieurs
+parcelles construites;
 b.
 
 chemins agricoles et forestiers gravelés ou dotés de bandes de roulement à
@@ -1556,29 +1582,17 @@ topographiques laissent peu de marge;
 c.
 
 parties d’installations servant au prélèvement d’eau ou au déversement d’eau
-dont l’implantation est imposée par leur destination.46
+dont l’implantation est imposée par leur destination;
 
-2 Les installations et les cultures pérennes selon l’art. 22, al. 1, let. a à c, e et g à i, de
+d.50 petites installations servant à l’utilisation des eaux.51
+49
+50
+51
 
-l’ordonnance du 7 décembre 1998 sur la terminologie agricole47 situées dans
-l’espace réservé aux eaux bénéficient en principe de la garantie de la situation acquise si elles ont été mises en place légalement et peuvent être utilisées conformément à leur destination.48
-3 Tout épandage d’engrais ou de produit phytosanitaire est interdit dans l’espace
-
-réservé aux eaux. Au-delà d’une bande riveraine large de 3 m, les traitements plante
-par plante sont autorisés pour les plantes posant des problèmes, s’il est impossible de
-les combattre raisonnablement par des moyens mécaniques.
-4 L’espace réservé aux eaux peut faire l’objet d’une exploitation agricole pour autant
-
-qu’il soit aménagé en surface à litière, en haie, en bosquet champêtre, en berge
-boisée, en prairie riveraine d’un cours d’eau, en prairie extensive, en pâturage extensif ou en pâturage boisé conformément à l’ordonnance du 23 octobre 2013 sur les
-
-46
-47
-48
-
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4791).
-RS 910.91
+Introduite par le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2585).
+Introduite par le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2585).
 Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016
 (RO 2015 4791).
 
@@ -1588,7 +1602,25 @@ Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er
 
 Protection de l’équilibre écologique
 
-paiements directs49. Ces exigences s’appliquent également à l’exploitation de surfaces situées en dehors de la surface agricole utile.50
+2 Les installations et les cultures pérennes selon l’art. 22, al. 1, let. a à c, e et g à i, de
+
+l’ordonnance du 7 décembre 1998 sur la terminologie agricole52 situées dans
+l’espace réservé aux eaux bénéficient en principe de la garantie de la situation acquise si elles ont été mises en place légalement et peuvent être utilisées conformément à leur destination.53
+3 Tout épandage d’engrais ou de produit phytosanitaire est interdit dans l’espace
+
+réservé aux eaux. Au-delà d’une bande riveraine large de 3 m, les traitements plante
+par plante sont autorisés pour les plantes posant des problèmes, s’il est impossible de
+les combattre raisonnablement par des moyens mécaniques.
+4 L’espace réservé aux eaux peut faire l’objet d’une exploitation agricole pour autant
+
+qu’il soit aménagé en surface à litière, en haie, en bosquet champêtre, en berge
+boisée, en prairie riveraine d’un cours d’eau, en prairie extensive, en pâturage extensif ou en pâturage boisé conformément à l’ordonnance du 23 octobre 2013 sur les
+paiements directs54. Ces exigences s’appliquent également à l’exploitation de surfaces situées en dehors de la surface agricole utile.55
+4bis Si l’espace réservé comprend une partie côté terre, sur une largeur de quelques
+mètres seulement, au-delà d’une route ou d’un chemin dotés d’une couche de base
+ou d’une voie ferrée qui longent un cours d’eau, l’autorité peut accorder des dérogations aux restrictions d’exploitation prévues aux al. 3 et 4 pour cette partie de
+l’espace réservé, à condition qu’aucun engrais ni aucun produit phytosanitaire ne
+puisse parvenir dans l’eau.56
 5 Des mesures visant à empêcher l’érosion naturelle de la berge du cours d’eau ne
 
 sont admissibles que si elles sont indispensables pour assurer la protection contre les
@@ -1605,21 +1637,47 @@ b.
 les al. 3 et 4 ne s’appliquent pas à l’espace réservé aux eaux dans le cas de
 cours d’eau enterrés.
 
-Art. 41cbis 51
+Art. 41cbis 57
 
-Terres cultivables dans l’espace réservé aux eaux
+Terres cultivables ayant la qualité de surfaces d’assolement
+dans l’espace réservé aux eaux
 
-1 Les terres cultivables dans l’espace réservé aux eaux doivent être indiquées sépa-
+1 Les terres cultivables ayant la qualité de surfaces d’assolement qui sont situées
 
-rément par les cantons lorsqu’ils dressent l’inventaire des surfaces d’assolement au
-sens de l’art. 28 de l’ordonnance du 28 juin 2000 sur l’aménagement du territoire52.
-Elles peuvent rester imputées à la surface totale minimale d’assolement. Sur décision
-du Conseil fédéral (art. 5 LEaux), elles peuvent être exploitées de manière intensive
-en cas d’urgence.
-2 Si les terres cultivables dans l’espace réservé aux eaux sont affectées à des mesures
+dans l’espace réservé aux eaux doivent être indiquées séparément par les cantons
+lorsqu’ils dressent l’inventaire des surfaces d’assolement au sens de l’art. 28 de
+52
+53
+54
+55
+56
+57
 
-constructives de protection contre les crues ou de revitalisation des eaux, leur perte
-doit être compensée.
+22
+
+RS 910.91
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4791).
+RS 910.13
+Nouvelle teneur selon le ch. 2 de l’annexe 9 à l’O du 23 oct. 2013 sur les paiements
+directs, en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
+Introduit par le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2585).
+Introduit par le ch. I de l’O du 4 nov. 2015 (RO 2015 4791). Nouvelle teneur selon le ch. I
+de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2585).
+
+Protection des eaux. O
+
+814.201
+
+l’ordonnance du 28 juin 2000 sur l’aménagement du territoire58. Elles peuvent rester
+imputées à la surface totale minimale d’assolement. Par arrêté du Conseil fédéral
+(art. 5 LEaux), elles peuvent être exploitées de manière intensive en cas d’urgence.
+2 Si des terres cultivables ayant la qualité de surface d’assolement situées dans
+
+l’espace réservé aux eaux sont affectées à des mesures constructives de protection
+contre les crues ou de revitalisation des eaux, leur perte doit être compensée conformément au plan sectoriel des surfaces d’assolement (art. 29 de l’ordonnance du
+28 juin 2000 sur l’aménagement du territoire).
 Art. 41d
 
 Planification de revitalisations
@@ -1644,14 +1702,6 @@ le potentiel écologique des eaux et leur importance pour le paysage.
 tronçons de cours d’eau et portions de rives d’étendues d’eau à revitaliser, le type de
 mesures à prendre et les délais pour les réaliser et coordonnent au besoin leur planification avec les cantons voisins. Ils accordent la priorité aux revitalisations dont
 l’utilité:
-
-49
-50
-51
-52
-
-22
-
 a.
 
 est grande pour la nature et le paysage;
@@ -1660,30 +1710,19 @@ b.
 
 présente un rapport avantageux au vu du coût prévisible;
 
-RS 910.13
-Nouvelle teneur selon le ch. 2 de l’annexe 9 à l’O du 23 oct. 2013 sur les paiements
-directs, en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
-Introduit par le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4791).
-RS 700.1
-
-Protection des eaux. O
-
 c.
-
-814.201
 
 est accrue grâce à l’action conjointe d’autres mesures de protection de biotopes naturels ou de protection contre les crues.
 
 3 Ils adoptent la planification visée à l’al. 2 pour les cours d’eau d’ici au 31 décem-
 
 bre 2014 et celle pour les étendues d’eau d’ici au 31 décembre 2022. Ils remettent
-ces planifications pour avis à l’OFEV un an avant leur adoption.53
+ces planifications pour avis à l’OFEV un an avant leur adoption.59
 4 Ils mettent à jour les planifications visées à l’al. 2 tous les douze ans pour une
 
 période de 20 ans et les soumettent à l’OFEV pour avis un an avant leur adoption.
 
-Section 254
+Section 260
 
 Eclusées
 
@@ -1693,6 +1732,24 @@ Atteintes graves dues aux éclusées
 
 Les éclusées portent gravement atteinte à la faune et à la flore indigènes et à leurs
 biotopes lorsque:
+58
+59
+
+60
+
+RS 700.1
+Nouvelle teneur selon le ch. I 4 de l’O du 28 janv. 2015 sur les adaptations d’O dans le
+domaine de l’environnement, liées en particulier aux conventions-programmes à conclure
+pour la période allant de 2016 à 2019, en vigueur depuis le 1er janv. 2016 (RO 2015 427).
+Introduite par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
+(RO 2011 1955).
+
+23
+
+814.201
+
+Protection de l’équilibre écologique
+
 a.
 
 le débit d’éclusée d’un cours d’eau est au moins 1,5 fois supérieur à son débit plancher; et que
@@ -1717,10 +1774,6 @@ les centrales hydroélectriques provoquant un régime d’éclusées, élaborée
 installations à l’autorité compétente et de lui fournir les renseignements requis, en
 particulier les indications suivantes:
 
-53
-
-54
-
 a.
 
 les coordonnées et la désignation des différentes parties de l’installation;
@@ -1740,18 +1793,7 @@ d.
 
 les résultats d’études disponibles sur les effets des éclusées;
 
-Nouvelle teneur selon le ch. I 4 de l’O du 28 janv. 2015 sur les adaptations d’O dans le
-domaine de l’environnement, liées en particulier aux conventions-programmes à conclure
-pour la période allant de 2016 à 2019, en vigueur depuis le 1er janv. 2016 (RO 2015 427).
-Introduite par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-
-23
-
-814.201
 e.
-
-Protection de l’équilibre écologique
 
 les travaux de construction et les mesures d’exploitation prévues pour modifier l’installation.
 
@@ -1769,19 +1811,29 @@ la planification.
 2 Avant de prendre une décision concernant le projet d’assainissement, l’autorité
 
 cantonale consulte l’OFEV. En prévision de la demande à déposer en vertu de
-l’art. 17d, al. 1, de l’ordonnance du 7 décembre 1998 sur l’énergie (OEne)55,
+l’art. 17d, al. 1, de l’ordonnance du 7 décembre 1998 sur l’énergie (OEne)61,
 l’OFEV vérifie si le projet respecte les exigences de l’appendice 1.7, ch. 2, OEne.
 3 Sur ordre de l’autorité, les détenteurs de centrales hydroélectriques examinent
 
 l’efficacité des mesures prises.
 
+61
+
+24
+
+RS 730.01
+
+Protection des eaux. O
+
 Section 3
 
-Curage et vidange des bassins de retenue56
+Curage et vidange des bassins de retenue62
 
 Art. 42
 
-… 57
+… 63
+
+814.201
 
 1 Avant d’octroyer l’autorisation de procéder au curage ou à la vidange d’un bassin
 
@@ -1809,26 +1861,11 @@ dans quelle mesure le lit du cours d’eau doit être rincé pour que les sédim
 
 d’eau à la suite d’événements extraordinaires (art. 40, al. 3, LEaux).
 
-55
-56
-57
-
-24
-
-RS 730.01
-Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-Abrogé par le ch. I de l’O du 4 mai 2011, avec effet au 1er juin 2011 (RO 2011 1955).
-
-Protection des eaux. O
-
-814.201
-
 Section 4
 
-Régime de charriage58
+Régime de charriage64
 
-Art. 42a59
+Art. 42a65
 
 Atteintes graves dues à une modification du régime de charriage
 
@@ -1836,7 +1873,7 @@ Une modification du régime de charriage porte gravement atteinte à la faune et
 flore indigènes et à leurs biotopes lorsque des installations telles que des centrales
 hydroélectriques, des sites d’extraction de gravier, des dépotoirs à alluvions ou des
 aménagements modifient durablement les structures morphologiques ou la dynamique morphologique des eaux.
-Art. 42b60
+Art. 42b66
 
 Planification des mesures d’assainissement du régime de charriage
 
@@ -1847,6 +1884,28 @@ le régime de charriage, élaborée selon les étapes décrites dans l’annexe 
 
 l’autorité compétente et de lui fournir les renseignements requis, en particulier les
 indications suivantes:
+62
+63
+64
+65
+66
+
+Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
+(RO 2011 1955).
+Abrogé par le ch. I de l’O du 4 mai 2011, avec effet au 1er juin 2011 (RO 2011 1955).
+Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
+(RO 2011 1955).
+Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
+(RO 2011 1955).
+Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
+(RO 2011 1955).
+
+25
+
+814.201
+
+Protection de l’équilibre écologique
+
 a.
 
 les coordonnées et la désignation des installations et des différentes parties
@@ -1868,7 +1927,7 @@ e.
 
 les travaux de construction et les mesures d’exploitation prévues pour modifier l’installation.
 
-Art. 42c61
+Art. 42c67
 
 Mesures d’assainissement du régime de charriage
 
@@ -1882,29 +1941,7 @@ l’al. 1. Dans le cas de centrales hydroélectriques, les matériaux charriés 
 passer dans la mesure du possible à travers l’installation.
 3 Avant de prendre une décision concernant des projets d’assainissement touchant
 
-des centrales hydroélectriques, l’autorité consulte l’OFEV. En prévision de la de-
-
-58
-59
-60
-61
-
-Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-
-25
-
-814.201
-
-Protection de l’équilibre écologique
-
-mande à déposer en vertu de l’art. 17d, al. 1, de l’OEne62, l’OFEV vérifie si le projet
+des centrales hydroélectriques, l’autorité consulte l’OFEV. En prévision de la demande à déposer en vertu de l’art. 17d, al. 1, de l’OEne68, l’OFEV vérifie si le projet
 respecte les exigences de l’appendice 1.7, ch. 2, OEne.
 4 Sur ordre de l’autorité, les détenteurs de centrales hydroélectriques examinent
 
@@ -1941,14 +1978,26 @@ considérablement modifiée.
 2 Les exploitations mentionnées à l’al. 1 ne doivent pas provoquer de turbidité
 
 susceptible de porter atteinte aux eaux piscicoles.
+67
+68
+
+26
+
+Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
+(RO 2011 1955).
+RS 730.01
+
+Protection des eaux. O
+
+814.201
 
 Section 5
 
-Eau de drainage provenant d’ouvrages souterrains63
+Eau de drainage provenant d’ouvrages souterrains69
 
 Art. 44
 
-…64
+…70
 
 1 L’eau de drainage provenant d’ouvrages souterrains doit être captée et évacuée de
 
@@ -1957,13 +2006,6 @@ réceptrices puissent être polluées.
 2 Le déversement d’eau de drainage provenant d’ouvrages souterrains dans les cours
 
 d’eau doit satisfaire aux exigences suivantes:
-
-62
-63
-64
-
-26
-
 a.
 
 le déversoir doit assurer un mélange homogène et rapide des eaux;
@@ -1974,16 +2016,7 @@ le réchauffement des eaux réceptrices ne doit pas dépasser de plus de 3° C l
 température la plus proche possible de l’état naturel; si le tronçon appartient
 à la zone à truites, ce réchauffement ne doit pas être supérieur à 1,5° C;
 
-RS 730.01
-Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-Abrogé par le ch. I de l’O du 4 mai 2011, avec effet au 1er juin 2011 (RO 2011 1955).
-
-Protection des eaux. O
-
 c.
-
-814.201
 
 le déversement ne doit pas faire monter la température du cours d’eau audessus de 25° C.
 
@@ -2002,7 +2035,7 @@ Chapitre 8
 
 Exécution
 
-Art. 4565
+Art. 4571
 
 Exécution par les cantons et la Confédération
 
@@ -2018,34 +2051,14 @@ légales sur l’obligation de garder le secret sont réservées.
 tions et mesures arrêtées par ceux-ci, pour autant qu’elles ne les empêchent pas
 d’accomplir les devoirs de la Confédération ou ne les compliquent pas de manière
 disproportionnée.
-4 Lorsqu’elles édictent des ordonnances administratives telles que des directives ou
-des instructions qui touchent la protection des eaux, elles consultent l’OFEV.
-5 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
+69
+70
+71
 
-communication (ci-après Département) peut, si nécessaire, modifier les listes des
-paramètres et des exigences chiffrées sur la qualité de l’eau selon l’annexe 2, ch. 11,
-al. 3, ch. 12, al. 5, et ch. 22, al. 2.66
-Art. 46
-
-Coordination67
-
-1 Au besoin, les cantons coordonnent entre elles les diverses mesures à prendre en
-
-vertu de la présente ordonnance de même qu’avec les mesures à prendre dans
-d’autres domaines. Ils veillent par ailleurs à coordonner ces mesures avec les cantons voisins.68
-
-65
-66
-67
-68
-
+Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
+(RO 2011 1955).
+Abrogé par le ch. I de l’O du 4 mai 2011, avec effet au 1er juin 2011 (RO 2011 1955).
 Nouvelle teneur selon le ch. II 12 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision (RO 2000 703).
-Introduit par le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4791).
-Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
 
 27
 
@@ -2053,9 +2066,24 @@ Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er 
 
 Protection de l’équilibre écologique
 
+4 Lorsqu’elles édictent des ordonnances administratives telles que des directives ou
+des instructions qui touchent la protection des eaux, elles consultent l’OFEV.
+5 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
+
+communication (ci-après Département) peut, si nécessaire, modifier les listes des
+paramètres et des exigences chiffrées sur la qualité de l’eau selon l’annexe 2, ch. 11,
+al. 3, ch. 12, al. 5, et ch. 22, al. 2.72
+Art. 46
+
+Coordination73
+
+1 Au besoin, les cantons coordonnent entre elles les diverses mesures à prendre en
+
+vertu de la présente ordonnance de même qu’avec les mesures à prendre dans
+d’autres domaines. Ils veillent par ailleurs à coordonner ces mesures avec les cantons voisins.74
 1bis Lors de l’élaboration des plans directeurs et des plans d’affectation, ils tiennent
 
-compte des planifications établies en vertu de la présente ordonnance.69
+compte des planifications établies en vertu de la présente ordonnance.75
 2 Lorsqu’ils élaborent les plans d’approvisionnement en eau potable, ils recensent les
 
 nappes d’eaux souterraines exploitées ou destinées à l’être et veillent à ce que les
@@ -2064,10 +2092,10 @@ soit effectué et que les nappes d’eaux souterraines soient exploitées de man
 3 Lorsqu’elle délivre les autorisations de déversement ou d’infiltration visées aux
 
 art. 6 à 8, l’autorité tient également compte des exigences relevant de la protection
-de la population contre les odeurs fixées dans la loi du 7 octobre 1983 sur la protection de l’environnement70, ainsi que des exigences de protection de la santé du
+de la population contre les odeurs fixées dans la loi du 7 octobre 1983 sur la protection de l’environnement76, ainsi que des exigences de protection de la santé du
 personnel que doivent respecter les installations d’évacuation et d’épuration des
-eaux en vertu de la loi du 13 mars 1964 sur le travail71 et de la loi fédérale du
-20 mars 1981 sur l’assurance-accidents72.
+eaux en vertu de la loi du 13 mars 1964 sur le travail77 et de la loi fédérale du
+20 mars 1981 sur l’assurance-accidents78.
 Art. 47
 
 Marche à suivre en cas de pollution des eaux
@@ -2075,6 +2103,17 @@ Marche à suivre en cas de pollution des eaux
 1 Si l’autorité constate que les eaux ne satisfont pas aux exigences fixées dans
 
 l’annexe 2 ou que l’utilisation spécifique des eaux n’est pas garantie, elle:
+
+72
+73
+74
+75
+76
+77
+78
+
+28
+
 a.
 
 détermine et évalue la nature et l’ampleur de la pollution;
@@ -2086,8 +2125,23 @@ détermine les causes de la pollution;
 c.
 
 évalue l’efficacité des mesures possibles, et
+Introduit par le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4791).
+Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
+(RO 2011 1955).
+Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
+(RO 2011 1955).
+Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
+(RO 2011 1955).
+RS 814.01
+RS 822.11
+RS 832.20
+
+Protection des eaux. O
 
 d.
+
+814.201
 
 veille à ce que les mesures requises soient prises en vertu des prescriptions
 correspondantes.
@@ -2102,33 +2156,12 @@ Analyses et mesures
 1 Les analyses et les mesures sont établies d’après les règles reconnues de la techni-
 
 que; sont notamment reconnues comme telles les normes du CEN (Comité européen
-de normalisation)73 ou d’autres normes qui permettent d’obtenir des résultats équivalents.
+de normalisation)79 ou d’autres normes qui permettent d’obtenir des résultats équivalents.
 2 Dans la mesure où la présente ordonnance ne contient aucune prescription sur le
 
 mode et la fréquence des prélèvements ainsi que sur la manière de procéder pour
 déterminer si les exigences sont respectées, l’autorité fixe elle-même des prescriptions au cas par cas.
-
-69
-70
-71
-72
-73
-
-28
-
-Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-RS 814.01
-RS 822.11
-RS 832.20
-Commande: Association suisse de normalisation, Bürglistr. 29, 8400 Winterthour
-(www.snv.ch)
-
-Protection des eaux. O
-
 Art. 49
-
-814.201
 
 Information
 
@@ -2139,63 +2172,26 @@ sur l’état de la protection des eaux en Suisse. Les cantons lui fournissent l
 2 Les cantons informent la population de l’état des eaux et de leur protection sur leur
 
 territoire; ce faisant, ils fournissent des informations sur les mesures prises et sur
-leur efficacité, ainsi que sur les lieux de baignade qui ne remplissent pas les conditions requises pour la baignade (annexe 2, ch. 11, al. 1, let. e).74
-Art. 49a75
+leur efficacité, ainsi que sur les lieux de baignade qui ne remplissent pas les conditions requises pour la baignade (annexe 2, ch. 11, al. 1, let. e).80
+Art. 49a81
 
 Géoinformation
 
 L’OFEV prescrit les modèles de géodonnées et les modèles de représentation minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est
 désigné comme service spécialisé de la Confédération dans l’annexe 1 de
-l’ordonnance du 21 mai 2008 sur la géoinformation76.
-Art. 5077
-Art. 51
+l’ordonnance du 21 mai 2008 sur la géoinformation82.
 
-Décisions, recommandations et commissions internationales78
-
-1 Le Département est habilité à approuver, avec l’accord du Département fédéral de
-
-l’économie, de la formation et de la recherche, les décisions et recommandations
-découlant des accords internationaux suivants:79
-a.
-
-Convention du 22 septembre 1992 sur la protection du milieu marin de
-l’Atlantique du Nord-Est (OSPAR)80;
-
-b.
-
-Accord du 29 avril 1963 concernant la Commission internationale pour la
-protection du Rhin contre la pollution81;
-
-c.
-
-Convention du 3 décembre 1976 relative à la protection du Rhin contre la
-pollution chimique82.
-
-2 Si des tiers le demandent, l’OFEV leur présente les décisions et les recommanda-
-
-tions qui ont été approuvées.
-74
-75
-76
-77
-78
 79
 80
 81
 82
 
+Commande: Association suisse de normalisation, Bürglistr. 29, 8400 Winterthour
+(www.snv.ch)
 Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
 (RO 2011 1955).
 Introduit par le ch. 7 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation, en vigueur depuis le 1er juil. 2008 (RO 2008 2809).
 RS 510.620
-Abrogé par le ch. II 2 de l’O du 12 août 2015, avec effet au 1er oct. 2015 (RO 2015 2903).
-Nouvelle teneur selon le ch. II 12 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision (RO 2000 703).
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4791).
-FF 1993 III 873
-[RO 1965 395, 1979 93 art. 2. RO 2003 1934 art. 19 ch. 1 let. a]. Voir actuellement la
-conv. du 12 avril 1999 pour la protection du Rhin (RS 0.814.284).
-[RO 1979 96, 1983 323, 1989 161. RO 2003 1934 art. 19 ch. 1 let. c]
 
 29
 
@@ -2203,11 +2199,38 @@ conv. du 12 avril 1999 pour la protection du Rhin (RS 0.814.284).
 
 Protection de l’équilibre écologique
 
+Art. 5083
+Art. 51
+
+Décisions, recommandations et commissions internationales84
+
+1 Le Département est habilité à approuver, avec l’accord du Département fédéral de
+
+l’économie, de la formation et de la recherche, les décisions et recommandations
+découlant des accords internationaux suivants:85
+a.
+
+Convention du 22 septembre 1992 sur la protection du milieu marin de
+l’Atlantique du Nord-Est (OSPAR)86;
+
+b.
+
+Accord du 29 avril 1963 concernant la Commission internationale pour la
+protection du Rhin contre la pollution87;
+
+c.
+
+Convention du 3 décembre 1976 relative à la protection du Rhin contre la
+pollution chimique88.
+
+2 Si des tiers le demandent, l’OFEV leur présente les décisions et les recommanda-
+
+tions qui ont été approuvées.
 3 Le département nomme les membres des délégations suisses auprès des commis-
 
-sions internationales chargées de la protection des eaux.83
+sions internationales chargées de la protection des eaux.89
 
-Chapitre 8a84
+Chapitre 8a90
 Art. 51a
 
 Taxe fédérale sur les eaux usées
@@ -2224,10 +2247,38 @@ Données fournies par les cantons
 Les cantons doivent:
 a.
 
+83
+84
+85
+86
+87
+88
+89
+90
+
+30
+
 déclarer chaque année à l’OFEV, au plus tard le 31 mars, pour chaque station centrale d’épuration des eaux usées sise sur leur territoire, le nombre
 d’habitants raccordés au 1er janvier de l’année courante;
 
+Abrogé par le ch. II 2 de l’O du 12 août 2015, avec effet au 1er oct. 2015 (RO 2015 2903).
+Nouvelle teneur selon le ch. II 12 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision (RO 2000 703).
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4791).
+FF 1993 III 873
+[RO 1965 395, 1979 93 art. 2. RO 2003 1934 art. 19 ch. 1 let. a]. Voir actuellement la
+conv. du 12 avril 1999 pour la protection du Rhin (RS 0.814.284).
+[RO 1979 96, 1983 323, 1989 161. RO 2003 1934 art. 19 ch. 1 let. c]
+Introduit par le ch. II 12 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la
+simplification des procédures de décision (RO 2000 703).
+Introduit par le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4791).
+
+Protection des eaux. O
+
 b.
+
+814.201
 
 remettre à l’OFEV, au plus tard le 31 octobre de l’année civile. la demande
 d’indemnités avec les décomptes finaux visés à l’art. 60b, al. 2, LEaux,
@@ -2245,11 +2296,11 @@ courante. En cas de contestation de la facture, il rend une décision fixant la 
 expliquent percevoir la taxe auprès des stations d’épuration des eaux usées sur leur
 territoire selon le même modèle que l’OFEV. Ils présentent leur demande au plus
 tard le 31 mars à l’OFEV.
-3 Le délai de paiement est de 30 jours à compter du moment de l’exigibilité. La taxe
+3 Le délai de paiement est de 60 jours à compter du moment de l’exigibilité. La taxe
 
 est exigible à partir de la réception de la facture ou, si celle-ci est contestée, à partir
 de l’entrée en vigueur de la décision fixant la taxe selon l’al. 1. Un intérêt moratoire
-de 5 % est dû en cas de retard de paiement.
+de 5 % est dû en cas de retard de paiement.91
 Art. 51d
 
 Prescription
@@ -2260,31 +2311,18 @@ née.
 2 La prescription est interrompue et recommence à courir:
 
 a.
-83
-84
-
-30
 
 lorsque l’assujetti à la taxe reconnaît la créance;
-Introduit par le ch. II 12 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la
-simplification des procédures de décision (RO 2000 703).
-Introduit par le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4791).
-
-Protection des eaux. O
 
 b.
-
-814.201
 
 par tout acte officiel avec lequel la créance est réclamée auprès de l’assujetti.
 
 3 La créance se prescrit en tous les cas après quinze ans à compter de la fin de
-
 l’année civile où elle est née.
 
 Chapitre 9
-Section 185
+Section 192
 
 Octroi de subventions fédérales
 Mesures
@@ -2292,12 +2330,32 @@ Mesures
 Art. 52
 
 Elimination de l’azote dans les installations d’évacuation et
-d’épuration des eaux usées86
+d’épuration des eaux usées93
 
 1 Le montant des indemnités globales pour les installations et les équipements ser-
 
 vant à l’élimination de l’azote (art. 61, al. 1, LEaux) est fonction du nombre de
 tonnes d’azote éliminées chaque année.
+
+91
+92
+
+93
+
+Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017
+(RO 2017 2585).
+Nouvelle teneur selon le ch. I 13 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4791).
+
+31
+
+814.201
+
+Protection de l’équilibre écologique
+
 2 Si l’application d’accords internationaux ou de décisions d’organisations interna-
 
 tionales l’exige, il peut en outre être tenu compte de l’ampleur et de la complexité
@@ -2305,7 +2363,7 @@ des mesures.
 3 Le montant des indemnités globales est négocié entre l’OFEV et le canton concer-
 
 né.
-Art. 52a87
+Art. 52a94
 
 Elimination des composés traces organiques dans les installations
 d’évacuation et d’épuration des eaux usées
@@ -2331,25 +2389,7 @@ Installations d’élimination des déchets
 S’agissant des installations d’élimination des déchets qui sont subventionnées
 (art. 62, al. 1 et 2, LEaux), des indemnités sont allouées au cas par cas à certains
 projets, pour leur planification, leur première construction et leur agrandissement.
-85
-
-86
-87
-
-Nouvelle teneur selon le ch. I 13 de l’O du 7 nov. 2007 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
-depuis le 1er janv. 2008 (RO 2007 5823).
-Nouvelle teneur selon le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4791).
-Introduit par le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4791).
-
-31
-
-814.201
 Art. 54
-
-Protection de l’équilibre écologique
 
 Mesures prises par l’agriculture
 
@@ -2366,7 +2406,7 @@ montant des indemnités est en outre fonction des coûts imputables.
 
 montant des indemnités globales est négocié entre l’Office fédéral de
 l’agriculture (OFAG) et le canton concerné.
-Art. 54a88
+Art. 54a95
 
 Planification des mesures de revitalisation
 
@@ -2374,10 +2414,25 @@ Planification des mesures de revitalisation
 
 revitaliser les eaux (art. 62b, al. 1, LEaux) dépend de la longueur des cours d’eau et
 des rives des étendues d’eau inclus dans la planification.
+
+94
+95
+
+32
+
+Introduit par le ch. I de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016
+(RO 2015 4791).
+Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
+(RO 2011 1955).
+
+Protection des eaux. O
+
+814.201
+
 2 Le montant des indemnités globales est négocié entre l’OFEV et le canton concer-
 
 né.
-Art. 54b89
+Art. 54b96
 
 Réalisation de mesures de revitalisation
 
@@ -2415,11 +2470,6 @@ qualité des mesures.
 né.
 3 Des indemnités peuvent être allouées au cas par cas lorsque les mesures:
 
-88
-89
-
-32
-
 a.
 
 coûtent plus de cinq millions de francs;
@@ -2431,14 +2481,6 @@ présentent une dimension intercantonale ou concernent des eaux transfrontalièr
 c.
 
 touchent des zones protégées ou des objets inscrits dans des inventaires nationaux;
-Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-
-Protection des eaux. O
-
-814.201
 
 d.
 
@@ -2457,8 +2499,21 @@ n’étaient pas prévisibles.
 6 Aucune indemnité ne sera allouée en vertu de l’art. 62b, al. 1, LEaux pour des
 
 mesures devant être réalisées en application de l’art. 4 de la loi fédérale du 21 juin
-1991 sur l’aménagement des cours d’eau90.
+1991 sur l’aménagement des cours d’eau97.
+
+96
+97
+
+Introduit par le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
+(RO 2011 1955). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+RS 721.100
+
+33
+
+814.201
 Art. 55
+
+Protection de l’équilibre écologique
 
 Etudes de base
 
@@ -2503,8 +2558,6 @@ Suisse.
 3 Les aides financières allouées pour l’information de la population se montent au
 maximum à:
 
-90
-
 a.
 
 40 % des coûts de production des documents;
@@ -2512,14 +2565,6 @@ a.
 b.
 
 20 % des coûts de réalisation des campagnes d’information.
-
-RS 721.100
-
-33
-
-814.201
-
-Protection de l’équilibre écologique
 
 4 L’OFEV octroie des aides financières au cas par cas pour la formation de person-
 
@@ -2540,9 +2585,16 @@ ne soient pas imputables au détenteur lui-même.
 3 La garantie contre les risques se monte à 20 % au moins, mais à 60 % au plus des
 
 coûts mentionnés à l’al. 2.
+
+34
+
+Protection des eaux. O
+
+814.201
+
 4 Les art. 61c et 61d s’appliquent par analogie à la procédure.
 
-Art. 5891
+Art. 5898
 
 Coûts imputables
 
@@ -2553,7 +2605,7 @@ d’installations pilotes et, dans le cas des revitalisations d’eaux, les coû
 par l’achat des terrains nécessaires.
 2 Ne sont en particulier pas imputables les taxes et les impôts.
 
-Section 292
+Section 299
 
 Procédure pour l’octroi d’indemnités globales
 
@@ -2565,11 +2617,6 @@ Demande
 
 (art. 60, al. 1).
 2 La demande contient les indications relatives:
-
-91
-92
-
-34
 
 a.
 
@@ -2585,23 +2632,14 @@ réalisation;
 c.
 
 à l’efficacité des mesures.
-Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-Nouvelle teneur selon le ch. I 13 de l’O du 7 nov. 2007 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
-depuis le 1er janv. 2008 (RO 2007 5823).
-
-Protection des eaux. O
 
 Art. 60
-
-814.201
 
 Convention-programme
 
 1 Est compétent pour conclure la convention-programme:
 
-a.93 l’OFEV pour les indemnités concernant les installations d’évacuation et
+a.100 l’OFEV pour les indemnités concernant les installations d’évacuation et
 d’épuration des eaux, de même que pour la planification et la réalisation de
 mesures destinées à revitaliser les eaux;
 b.
@@ -2622,7 +2660,23 @@ c.
 
 la contribution fournie par la Confédération;
 
+98
+
+Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
+(RO 2011 1955).
+99
+Nouvelle teneur selon le ch. I 13 de l’O du 7 nov. 2007 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5823).
+100 Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
+(RO 2011 1955).
+
+35
+
+814.201
 d.
+
+Protection de l’équilibre écologique
 
 le controlling.
 
@@ -2634,7 +2688,7 @@ de six ans en général pour les mesures prises par l’agriculture;
 
 b.
 
-de quatre ans pour les autres mesures.94
+de quatre ans pour les autres mesures.101
 
 4 L’office fédéral compétent édicte des directives sur la procédure à suivre dans le
 
@@ -2669,10 +2723,6 @@ Exécution imparfaite et désaffectation
 1 L’office fédéral compétent retient tout ou partie des paiements échelonnés, pendant
 
 la durée du programme, si le canton:
-
-93
-94
-
 a.
 
 ne s’acquitte pas de son devoir de compte rendu (art. 61a, al. 1);
@@ -2680,17 +2730,6 @@ ne s’acquitte pas de son devoir de compte rendu (art. 61a, al. 1);
 b.
 
 entrave considérablement et par sa propre faute l’exécution de sa prestation.
-
-Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1955).
-
-35
-
-814.201
-
-Protection de l’équilibre écologique
 
 2 Si, après la durée du programme, il s’avère que la prestation a été fournie de ma-
 
@@ -2703,9 +2742,21 @@ cette désaffectation ou l’annule, dans un délai raisonnable.
 4 Si le canton n’exécute pas correctement la prestation malgré l’injonction de l’office
 
 fédéral ou s’il ne renonce pas à la désaffectation ou ne l’annule pas, la restitution est
-régie par les art. 28 et 29 de la loi du 5 octobre 1990 sur les subventions (LSu)95.
+régie par les art. 28 et 29 de la loi du 5 octobre 1990 sur les subventions (LSu)102.
 
-Section 396
+101
+
+Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
+(RO 2011 1955).
+102 RS 616.1
+
+36
+
+Protection des eaux. O
+
+814.201
+
+Section 3103
 Procédure pour l’octroi d’indemnités ou d’aides financières
 au cas par cas
 Art. 61c
@@ -2737,7 +2788,7 @@ ou l’aide financière n’est pas versée ou est réduite.
 2 Si les indemnités ou aides financières ont été versées et que le bénéficiaire, en
 
 dépit d’une mise en demeure, n’exécute pas la mesure ou l’exécute de manière
-imparfaite, la restitution est régie par l’art. 28 LSu97.
+imparfaite, la restitution est régie par l’art. 28 LSu104.
 3 Si des installations ou des constructions qui ont bénéficié d’indemnités ou d’aides
 
 financières sont affectées à un autre but, l’OFEV peut exiger du canton qu’il renonce
@@ -2745,24 +2796,7 @@ financières sont affectées à un autre but, l’OFEV peut exiger du canton qu�
 4 Si le canton ne renonce pas à la désaffectation ou ne n’annule pas, la restitution est
 
 régie par l’art. 29 LSu.
-95
-96
-
-97
-
-36
-
-RS 616.1
-Introduite par le ch. I 2 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière
-et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le
-1er janv. 2008 (RO 2007 5823).
-RS 616.1
-
-Protection des eaux. O
-
 Art. 61f
-
-814.201
 
 Compte rendu et contrôle
 
@@ -2773,14 +2807,27 @@ Chapitre 10 Entrée en vigueur
 Art. 62
 La présente modification entre en vigueur le 1er janvier 1999.
 
-Disposition transitoire de la modification du 18 octobre 200698
+103
+
+Introduite par le ch. I 2 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière
+et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le
+1er janv. 2008 (RO 2007 5823).
+104 RS 616.1
+
+37
+
+814.201
+
+Protection de l’équilibre écologique
+
+Disposition transitoire de la modification du 18 octobre 2006105
 Les installations et les éléments d’installation qui ont été construits conformément
 aux prescriptions avant l’entrée en vigueur de la présente modification peuvent
 continuer à être exploités s’ils sont en état de fonctionner et s’ils ne présentent pas
 un danger concret de pollution des eaux; les réservoirs enterrés à simple paroi contenant des liquides de nature à polluer les eaux peuvent être exploités au plus tard
 jusqu’au 31 décembre 2014.
 
-Dispositions transitoires de la modification du 4 mai 201199
+Dispositions transitoires de la modification du 4 mai 2011106
 1 Les cantons déterminent l’espace réservé aux eaux visé aux art. 41a et 41b d’ici au
 
 31 décembre 2018.
@@ -2805,28 +2852,12 @@ c.
 3 En lieu et place des critères définis à l’art. 54b, al. 1, let. a et b, le montant des
 
 indemnités pour des revitalisations réalisées avant le 31 décembre 2019 peut être
-déterminé en fonction de l’ampleur des mesures.100
+déterminé en fonction de l’ampleur des mesures.107
 4 L’art. 54b al. 5 ne s’applique pas aux revitalisations réalisées avant le 31 décembre
 
 2015.
-98
-99
-100
 
-RO 2006 4291
-RO 2011 1955
-Nouvelle teneur selon le ch. I 4 de l’O du 28 janv. 2015 sur les adaptations d’ordonnances
-dans le domaine de l’environnement, liées en particulier aux conventions-programmes à
-conclure pour la période allant de 2016 à 2019, en vigueur depuis le 1er janv. 2016
-(RO 2015 427).
-
-37
-
-814.201
-
-Protection de l’équilibre écologique
-
-Disposition transitoire de la modification du 25 mai 2011101
+Disposition transitoire de la modification du 25 mai 2011108
 L’autorité cantonale peut accorder, jusqu’au 31 décembre 2015, une dérogation au
 sens de l’art. 25, al. 1, aux exploitations qui, en raison de l’interdiction d’utiliser des
 sous-produits d’abattage, de boucherie, des déchets de cuisine et restes de repas pour
@@ -2836,7 +2867,24 @@ des sous-produits d’abattage et de boucherie ou des déchets de cuisine et res
 repas, et qu’il leur a été impossible de les remplacer par d’autres sous-produits
 alimentaires.
 
-Dispositions transitoires de la modification du 4 novembre 2015102
+105
+106
+107
+
+RO 2006 4291
+RO 2011 1955
+Nouvelle teneur selon le ch. I 4 de l’O du 28 janv. 2015 sur les adaptations d’O dans le
+domaine de l’environnement, liées en particulier aux conventions-programmes à conclure
+pour la période allant de 2016 à 2019, en vigueur depuis le 1er janv. 2016(RO 2015 427).
+108 RO 2011 2407
+
+38
+
+Protection des eaux. O
+
+814.201
+
+Dispositions transitoires de la modification du 4 novembre 2015109
 1 Les cantons veillent à ce que la mise en œuvre de toutes les mesures nécessaires au
 
 respect des exigences figurant à l’annexe 3.1, ch. 2, no 8, commence au plus tard le
@@ -2867,17 +2915,16 @@ zones Sh et Sm visées à l’annexe 4, ch. 125, si les zones de protection des 
 souterraines et les aires d’alimentation ont été délimitées en vertu du droit en
 vigueur et si celles-ci ne font pas l’objet d’une révision importante.
 
-101
-102
+109
 
-38
-
-RO 2011 2407
 RO 2015 4791
 
-Protection des eaux. O
+39
 
 814.201
+
+Protection de l’équilibre écologique
+
 Annexe 1
 (art. 1)
 
@@ -2907,6 +2954,8 @@ naturels, les échanges naturels entre l’eau et le lit ainsi que les interacti
 l’environnement.
 3 La qualité de l’eau doit être telle que:
 
+40
+
 a.
 
 le régime de température présente des caractéristiques proches de l’état naturel;
@@ -2932,13 +2981,11 @@ de l’orientation;
 – n’aient que des concentrations pratiquement nulles lorsqu’elles ne sont
 pas présentes dans les eaux à l’état naturel.
 
-39
-
-814.201
+Protection des eaux. O
 
 2
 
-Protection de l’équilibre écologique
+814.201
 
 Eaux souterraines
 
@@ -2956,8 +3003,6 @@ b.
 couches de couverture ainsi que le régime des eaux du sous-sol (niveaux, régime
 hydraulique) doivent présenter des caractéristiques proches de l’état naturel. Ils doivent en particulier garantir sans restriction l’auto-épuration par des processus naturels et les interactions de l’eau et de l’environnement.
 3 La qualité des eaux du sous-sol doit être telle que:
-
-40
 
 a.
 
@@ -2978,11 +3023,13 @@ l’aquifère;
 présentes à l’état naturel;
 – n’aient pas d’effet néfaste sur l’exploitation des eaux du sous-sol.
 
+41
+
 814.201
 
-Protection des eaux. O
+Protection de l’équilibre écologique
 
-Annexe 2103
+Annexe 2110
 (art. 6, 8, 13 et 47)
 
 Exigences relatives à la qualité des eaux
@@ -3053,17 +3100,17 @@ d’eau ou de l’étendue d’eau forment un mélange homogène; sont réservé
 conditions naturelles particulières telles que l’apport d’eau en provenance de zones
 marécageuses, des pointes de crue inhabituelles ou des étiages inhabituels.
 
-103
+110
+
+42
 
 Mise à jour selon le ch. 4 de l’annexe 2 à l’O du 23 juin 1999 sur les produits phytosanitaires, en vigueur depuis le 1er août 1999 (RO 1999 2045), le ch. II 9 de l’O du 18 mai
 2005 sur l’abrogation et la modification du droit en vigueur du fait de la loi sur les produits chimiques (RO 2005 2695), le ch. II de l’O du 18 oct. 2006 (RO 2006 4291), le
 ch. III de l’O du 4 nov. 2015 (RO 2015 4791) et l’erratum du 2 fév. 2016 (RO 2016 473).
 
-41
-
 814.201
 
-Protection de l’équilibre écologique
+Protection des eaux. O
 
 No
 
@@ -3170,11 +3217,11 @@ spécifiques au cours d’eau.
 4 L’apport ou le prélèvement de chaleur ne doit pas modifier la température la plus
 
 proche possible de l’état naturel du cours d’eau de plus de 3° C et celle des tronçons
-42
+43
 
 814.201
 
-Protection des eaux. O
+Protection de l’équilibre écologique
 
 appartenant à la zone à truites de plus de 1,5° C; la température de l’eau ne doit en
 outre pas dépasser 25° C. Ces exigences sont applicables après un mélange homogène.
@@ -3227,6 +3274,8 @@ nécessaires au maintien de la qualité des eaux requise pour la conservation de
 pas la moyenne; les conditions naturelles particulières sont réservées.
 3 Pour les lacs, il faut également que:
 
+44
+
 a.
 
 la régulation des eaux du lac, le déversement et le prélèvement d’eau,
@@ -3240,14 +3289,12 @@ moins sensibles, tels que les vers, puissent peupler le fond du lac durant
 toute l’année et en nombre aussi proche que possible de la densité naturelle.
 Les conditions naturelles particulières sont réservées.
 
-43
-
 814.201
+
+Protection des eaux. O
 
 2
 21
-
-Protection de l’équilibre écologique
 
 Eaux souterraines
 Exigences générales
@@ -3334,13 +3381,13 @@ Dans des conditions anoxiques: 0,4 mg/l N
 
 8
 
-44
-
 0,1 µg/l pour chaque substance
+
+45
 
 814.201
 
-Protection des eaux. O
+Protection de l’équilibre écologique
 
 N°
 
@@ -3363,19 +3410,19 @@ phytosanitaires)
 10
 11
 
+46
+
 0,01 mg/l X
 0,1 µg/l pour chaque substance
 
-45
-
 814.201
 
-Protection de l’équilibre écologique
+Protection des eaux. O
 
 Annexe 3
 
 Exigences relatives au déversement d’eaux polluées
-Annexe 3.1104
+Annexe 3.1111
 (art. 6, al. 1)
 
 Déversement d’eaux polluées communales dans les eaux
@@ -3397,7 +3444,7 @@ et évacuées avec les eaux des ménages.
 
 2 Les exigences qui suivent sont applicables aux eaux polluées communales prove-
 
-nant des stations d’épuration de plus de 200 équivalent-habitants (EH105). Elles sont
+nant des stations d’épuration de plus de 200 équivalent-habitants (EH112). Elles sont
 applicables au point de déversement pour l’exploitation normale; les situations
 exceptionnelles, telles que de très fortes précipitations, sont réservées.
 3 L’autorité fixe cas par cas, en fonction des conditions locales, les exigences aux-
@@ -3414,21 +3461,20 @@ soit pas déversé plus de substances pouvant polluer les eaux que cela ne serai
 si les différentes eaux étaient traitées séparément et dans le respect des exigences
 formulées aux annexes correspondantes.
 
-104
+111
 
 Mise à jour selon le ch. I de l’O du 31 oct. 2001 (RO 2001 3168) et le ch. III de l’O du
 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4791). Voir aussi les
-disp. trans. ci-devant. L’erratum du 7 fév. 2017 ne concerne que le texte italien
-(RO 2017 509).
-105 Un EH correspond à une charge polluante organique biologiquement dégradable déterminée par une demande biochimique en oxygène de 60 g O2/jour pendant 5 jours.
+disp. trans. ci-devant.
+112 Un EH correspond à une charge polluante organique biologiquement dégradable déterminée par une demande biochimique en oxygène de 60 g O2/jour pendant 5 jours.
 
-46
+47
 
 814.201
 
-Protection des eaux. O
-
 2
+
+Protection de l’équilibre écologique
 
 Exigences générales
 
@@ -3475,6 +3521,8 @@ et
 6
 7
 
+48
+
 Si les valeurs ne sont pas respectées, l’autorité identifiera
 les substances impliquées, évaluera leur provenance et fixera le
 cas échéant les exigences à poser conformément aux annexes
@@ -3511,11 +3559,9 @@ Si la valeur n’est pas respectée, l’autorité identifiera les substances im
 échéant les exigences à poser conformément aux annexes 3.2 et
 3.3.
 
-47
-
 814.201
 
-Protection de l’équilibre écologique
+Protection des eaux. O
 
 No
 
@@ -3552,7 +3598,7 @@ traces organiques; le canton désigne, dans le cadre d’une
 planification dans le bassin versant, les installations qui doivent prendre des mesures;
 – autres installations auxquelles sont raccordés 8000 habitants
 ou plus si une épuration est indispensable en raison de conditions hydrogéologiques spéciales;
-106
+113
 – …
 Le Département précise dans une ordonnance les substances
 avec lesquelles le taux d’épuration sera mesuré et le mode de
@@ -3596,15 +3642,15 @@ des lacs, les valeurs suivantes sont applicables:
 – concentration dans les eaux déversées: 0,8 mg/l P et
 – taux d’épuration par rapport aux eaux polluées brutes:80 %
 
-106
+113
 
 En vigueur depuis le 1er janv. 2021 (RO 2015 4791).
 
-48
+49
 
 814.201
 
-Protection des eaux. O
+Protection de l’équilibre écologique
 
 No
 
@@ -3667,11 +3713,11 @@ Pour ce qui est des composés traces organiques,
 il convient d’analyser au moins huit échantillons et
 non douze.
 
-49
+50
 
 814.201
 
-Protection de l’équilibre écologique
+Protection des eaux. O
 
 c. installations de 10 000 EH Au moins douze échantillons par an.
 et plus
@@ -3728,15 +3774,15 @@ demande biochimique en oxygène (DBO5)
 
 –
 
-50
-
 phosphore pour les installations de 10 000 EH et plus
 
 0,8 mg/l P
 
+51
+
 814.201
 
-Protection des eaux. O
+Protection de l’équilibre écologique
 
 Tableau des dépassements admissibles
 Nombre de prélèvements
@@ -3797,13 +3843,12 @@ admissibles
 24
 25
 
-51
+52
+
+Protection des eaux. O
 
 814.201
-
-Protection de l’équilibre écologique
-
-Annexe 3.2107
+Annexe 3.2114
 (art. 6, al. 1, et 7, al. 1)
 
 Déversement des eaux industrielles dans les eaux ou dans les
@@ -3868,16 +3913,16 @@ après l’avoir consulté, fixer des valeurs plus sévères.
 6 Lorsque les ch. 2 et 3 ne fixent pas d’exigences pour certaines substances pouvant
 
 polluer les eaux, l’autorité définit dans l’autorisation les exigences requises en se
-107
-
-52
+114
 
 Mise à jour selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4043).
 
+53
+
 814.201
 
-Protection des eaux. O
+Protection de l’équilibre écologique
 
 fondant sur l’état de la technique. Ce faisant, elle tient compte des normes internationales ou nationales, des directives publiées par l’office ou des normes élaborées
 par la branche industrielle concernée en collaboration avec l’office.
@@ -3953,6 +3998,8 @@ halogénés volatils
 
 16
 
+54
+
 Colonne 2: exigences applicables au
 déversement dans les égouts publics
 
@@ -4006,19 +4053,17 @@ ou
 ou
 0,1 mg/l X
 
-53
-
 814.201
 
-3
+Protection des eaux. O
 
-Protection de l’équilibre écologique
+3
 
 Exigences particulières pour des substances déterminées
 provenant de branches industrielles données
 
 En plus des exigences suivantes, les décisions et les recommandations internationales qui ont été approuvées par le Conseil fédéral ou le département en vertu de
-l’art. 51 sont applicables sur l’ensemble du territoire suisse.108
+l’art. 51 sont applicables sur l’ensemble du territoire suisse.115
 
 31
 No
@@ -4104,15 +4149,15 @@ Substances non dissoutes totales:
 Hydrocarbures:
 – 5 g/t d’acier laminé (moyenne journalière)
 
-108
+115
 
 Commande: Office fédéral de l’environnement, 3003 Berne
 
-54
+55
 
 814.201
 
-Protection des eaux. O
+Protection de l’équilibre écologique
 
 No
 
@@ -4190,11 +4235,11 @@ roéthylène pour le dégrais- – 0,1 mg/l (moyenne mensuelle)
 sage des métaux
 – 0,2 mg/l (moyenne journalière)
 
-55
+56
 
 814.201
 
-Protection de l’équilibre écologique
+Protection des eaux. O
 
 No
 
@@ -4277,11 +4322,11 @@ Cadmium (Cd):
 – 0,2 mg/l Cd (moyenne mensuelle)
 – 0,4 mg/l Cd (moyenne journalière)
 
-56
+57
 
 814.201
 
-Protection des eaux. O
+Protection de l’équilibre écologique
 
 35
 
@@ -4327,20 +4372,22 @@ autoriser une valeur de 25 mg/l
 DBO5 (moyenne journalière)
 au lieu de l’exigence indiquée.
 
+58
+
 Paramètres/Exigences
 applicables au déversement
 dans les égouts publics
 
-57
-
 814.201
 
-Protection de l’équilibre écologique
+Protection des eaux. O
 
 No
 
 Branches industrielles/
 Procédés
+
+Paramètres/Exigences applicables au déversement dans les eaux
 
 2
 
@@ -4399,13 +4446,11 @@ journalière)
 
 Pas d’exigence particulière
 
-58
-
-Paramètres/Exigences applicables au déversement dans les eaux
+59
 
 814.201
 
-Protection des eaux. O
+Protection de l’équilibre écologique
 
 No
 
@@ -4499,17 +4544,17 @@ cas par cas.
 
 a
 
+60
+
 Colonne 2: exigences applicables
 au déversement dans les égouts
 publics
 
 Valeurs indicatives, utilisées par l’autorité pour fixer les exigences applicables au déversement en fonction des conditions régnant dans chaque cas.
 
-59
-
 814.201
 
-Protection de l’équilibre écologique
+Protection des eaux. O
 
 37
 
@@ -4584,8 +4629,6 @@ présentant un degré
 d’efficacité de 95 % au
 moins.
 
-60
-
 Colonne 2: exigences applicables
 au déversement dans les égouts
 publics
@@ -4594,9 +4637,12 @@ Micro-organismes
 pathogènes:
 Inactivation
 
-Protection des eaux. O
+61
 
 814.201
+
+Protection de l’équilibre écologique
+
 Annexe 3.3
 (art. 6, al. 1, et 7, al. 1)
 
@@ -4642,6 +4688,9 @@ pour ces substances.
 4 Pour les déversements dans les cours d’eau et les retenues, les exigences suivantes
 
 sont en outre applicables:
+
+62
+
 a.
 
 la température des eaux de refroidissement ne doit pas être supérieure à
@@ -4658,12 +4707,11 @@ c.
 
 le déversoir doit garantir un mélange rapide des eaux;
 
-61
+Protection des eaux. O
 
-814.201
 d.
 
-Protection de l’équilibre écologique
+814.201
 
 les eaux doivent être réchauffées assez lentement pour ne pas entraîner
 d’atteintes nuisibles aux biocénoses.
@@ -4734,13 +4782,13 @@ déversées dans les eaux que si elles ne contiennent pas de détergent et qu’
 valorisation des boues et que l’installation présente un taux d’efficacité suffisant
 pour éliminer les substances pouvant polluer les eaux.
 
-62
+63
 
-Protection des eaux. O
+814.201
 
 25
 
-814.201
+Protection de l’équilibre écologique
 
 Décharges
 
@@ -4811,13 +4859,13 @@ L’eau provenant des piscines ne peut être déversée dans les eaux que si ell
 au maximum 0,05 mg/l (valeur indicative) de substances désinfectantes (chlore actif
 p. ex.).
 
-63
+64
 
 814.201
 
-Protection de l’équilibre écologique
+Protection des eaux. O
 
-Annexe 4109
+Annexe 4116
 (art. 29 et 31)
 
 Mesures d’organisation du territoire relatives aux eaux
@@ -4870,9 +4918,7 @@ Aire d’alimentation Zo
 L’aire d’alimentation Zo couvre le bassin d’alimentation duquel provient la majeure
 partie de la pollution des eaux superficielles.
 
-109
-
-64
+116
 
 Mise à jour selon le ch. 4 de l’annexe 2 à l’O du 23 juin 1999 sur les produits phytosanitaires (RO 1999 2045), le ch. II 9 de l’O du 18 mai 2005 sur l’abrogation et la mod. du
 droit en vigueur du fait de la loi sur les produits chimiques (RO 2005 2695), le ch. II de
@@ -4880,12 +4926,14 @@ l’O du 18 oct. 2006 (RO 2006 4291), le ch. II al. 1 de l’O du 4 mai 2011 (RO
 et le ch. III de l’O du 4 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4791).
 Voir aussi les disp. trans. ci-devant.
 
-Protection des eaux. O
+65
+
+814.201
 
 12
 121
 
-814.201
+Protection de l’équilibre écologique
 
 Zones de protection des eaux souterraines
 Généralités
@@ -4946,13 +4994,15 @@ qu’ils constituent une menace pour l’utilisation de l’eau potable.
 dimensionnée de sorte:
 a.
 
+66
+
 que la distance entre la zone S1 et la limite extérieure de la zone S2, dans le
 sens du courant, soit de 100 m au moins; elle peut être inférieure si les
-études hydrogéologiques permettent de prouver que le captage ou l’installa65
+études hydrogéologiques permettent de prouver que le captage ou l’installa-
+
+Protection des eaux. O
 
 814.201
-
-Protection de l’équilibre écologique
 
 tion d’alimentation artificielle bénéficient d’une protection équivalente avec
 des couches de couverture peu perméables et intactes; et
@@ -5007,15 +5057,15 @@ Périmètres de protection des eaux souterraines
 Les périmètres de protection des eaux souterraines sont délimités de manière à permettre de déterminer des endroits opportuns pour les captages et les installations
 d’alimentation artificielle et de délimiter les zones de protection des eaux souterraines en conséquence.
 
-66
+67
 
-Protection des eaux. O
+814.201
 
 2
 21
 211
 
-814.201
+Protection de l’équilibre écologique
 
 Mesures de protection des eaux
 Secteurs de protection des eaux particulièrement menacés
@@ -5027,6 +5077,7 @@ installations qui présentent un danger particulier pour les eaux; en particulie
 construction de réservoirs dont le volume utile dépasse 250 000 l et qui sont destinés
 à l’entreposage de liquides qui, en petite quantité, peuvent polluer les eaux n’est pas
 autorisée. L’autorité peut accorder des dérogations pour des motifs importants.
+
 2 Dans le secteur Au de protection des eaux, on ne mettra pas en place des installations qui sont situées au-dessous du niveau moyen de la nappe souterraine.
 L’autorité peut accorder des dérogations lorsque la capacité d’écoulement des eaux
 du sous-sol est réduite de 10 % au plus par rapport à l’état non influencé par les installations en question.
@@ -5057,13 +5108,15 @@ Lorsque les eaux sont polluées par l’exploitation des sols dans les aires d�
 substances telles que des produits phytosanitaires ou des engrais, les cantons définissent les mesures nécessaires pour assurer la protection des eaux. Sont par exemple
 considérées comme telles les mesures consistant à:
 
-110
+117
+
+68
 
 a.
 
 restreindre l’utilisation des produits phytosanitaires et des engrais que les
 cantons déterminent en vertu des annexes 2.5, ch. 1.1, al. 4, et 2.6, ch. 3.3.1,
-al. 3, ORRChim110;
+al. 3, ORRChim117;
 
 b.
 
@@ -5083,11 +5136,9 @@ renoncer à transformer les herbages permanents en terres assolées;
 
 RS 814.81
 
-67
+Protection des eaux. O
 
 814.201
-
-Protection de l’équilibre écologique
 
 f.
 
@@ -5106,11 +5157,9 @@ Zone S3
 
 1 Ne sont pas autorisés dans la zone S3:
 
-111
-112
-113
-
-68
+118
+119
+120
 
 a.
 
@@ -5136,7 +5185,7 @@ la réduction préjudiciable des couches protectrices (sol et couches de couvert
 e.
 
 les canalisations soumises à la loi du 4 octobre 1963 sur les installations de
-transport par conduites111, à l’exception des conduites de gaz;
+transport par conduites118, à l’exception des conduites de gaz;
 
 f.
 
@@ -5158,16 +5207,18 @@ i.
 les installations d’exploitation contenant des liquides de nature à polluer les
 eaux, dont le volume utile dépasse 2000 l, à l’exception des installations qui
 sont admises dans la zone S3 en vertu de l’art. 7, al. 2, de l’ordonnance du
-30 mars 1994 sur le courant faible112 ou de l’art. 7, al. 2, de l’ordonnance du
-30 mars 1994 sur le courant fort113.
+30 mars 1994 sur le courant faible119 ou de l’art. 7, al. 2, de l’ordonnance du
+30 mars 1994 sur le courant fort120.
 
 RS 746.1
 RS 734.1
 RS 734.2
 
-Protection des eaux. O
+69
 
 814.201
+
+Protection de l’équilibre écologique
 
 2 L’utilisation de produits pour la conservation du bois, de produits phytosani-
 
@@ -5203,7 +5254,7 @@ la réduction préjudiciable des couches protectrices (sol et couches de couvert
 e.
 
 les canalisations soumises à la loi du 4 octobre 1963 sur les installations de
-transport par conduites114, à l’exception des conduites de gaz;
+transport par conduites121, à l’exception des conduites de gaz;
 
 f.
 
@@ -5225,28 +5276,28 @@ i.
 les installations d’exploitation contenant des liquides de nature à polluer les
 eaux, dont le volume utile dépasse 2000 l, à l’exception des installations qui
 sont admises dans la zone S3 en vertu de l’art. 7, al. 2, de l’ordonnance du
-30 mars 1994 sur le courant faible115 ou de l’art. 7, al. 2, de l’ordonnance du
-30 mars 1994 sur le courant fort116.
+30 mars 1994 sur le courant faible122 ou de l’art. 7, al. 2, de l’ordonnance du
+30 mars 1994 sur le courant fort123.
 
 2 L’utilisation de produits pour la conservation du bois, de produits phytosanitaires
 
 et d’engrais est régie par les annexes 2.4, ch. 1, 2.5 et 2.6, de l’ORRChim.
 
-114
-115
-116
+121
+122
+123
+
+70
 
 RS 746.1
 RS 734.1
 RS 734.2
 
-69
-
-814.201
+Protection des eaux. O
 
 221ter
 
-Protection de l’équilibre écologique
+814.201
 
 Zone Sh
 
@@ -5316,13 +5367,13 @@ al. 1.
 
 connus, les exigences correspondantes sont applicables aux surfaces en question.
 
-70
+71
 
 814.201
 
-Protection des eaux. O
+Protection de l’équilibre écologique
 
-Annexe 4a117
+Annexe 4a124
 (art. 41f et 42b)
 
 Planification des mesures d’assainissement des éclusées et
@@ -5387,18 +5438,18 @@ l’OFEV.
 Celle-ci comprend:
 a.
 
-117
+124
+
+72
 
 une liste des centrales hydroélectriques dont les détenteurs doivent prendre
 des mesures afin d’éliminer les atteintes graves portées à la faune et à la
 Introduite par le ch. II al. 2 de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
 (RO 2011 1955).
 
-71
+Protection des eaux. O
 
 814.201
-
-Protection de l’équilibre écologique
 
 flore indigènes et à leurs biotopes par des éclusées, de même que la spécification des mesures d’assainissement prévues et des délais fixés pour leur
 planification et leur réalisation; les délais sont fixés selon l’urgence de
@@ -5450,9 +5501,6 @@ bassin versant.
 2 Ils remettent leur planification à l’OFEV le 31 décembre 2014 au plus tard. Celle-
 
 ci comprend:
-
-72
-
 a.
 
 une liste des installations dont les détenteurs doivent prendre des mesures
@@ -5469,21 +5517,21 @@ et à assurer la protection contre les crues;
 
 c.
 
-pour les installations dans le cas desquelles la nécessité de mesures d’assainissement ne peut encore être déterminée en raison de circonstances parti-
-
-Protection des eaux. O
+pour les installations dans le cas desquelles la nécessité de mesures d’assainissement ne peut encore être déterminée en raison de circonstances parti73
 
 814.201
+
+Protection de l’équilibre écologique
 
 culières: un délai au terme duquel le canton déterminera si des mesures
 d’assainissement s’imposent et, le cas échéant, lesquelles et dans quel délai
 elles devront être planifiées et réalisées.
 
-73
+74
 
 814.201
 
-Protection de l’équilibre écologique
+Protection des eaux. O
 
 Annexe 5
 (art. 62)
@@ -5492,33 +5540,39 @@ Abrogation et modification du droit en vigueur
 1. Sont abrogés:
 a.
 
-l’ordonnance générale du 19 juin 1972118 sur la protection des eaux;
+l’ordonnance générale du 19 juin 1972125 sur la protection des eaux;
 
 b.
 
-l’ordonnance du 8 décembre 1975119 sur le déversement des eaux usées;
+l’ordonnance du 8 décembre 1975126 sur le déversement des eaux usées;
 
 c.
 
-l’ordonnance du 22 octobre 1981120 sur la représentation cartographique;
+l’ordonnance du 22 octobre 1981127 sur la représentation cartographique;
 
 d.
 
-le règlement du 9 août 1972121 de la Commission fédérale de la protection
+le règlement du 9 août 1972128 de la Commission fédérale de la protection
 des eaux.
 
-2. à 5. …122
+2. à 5. …129
 
-118
-119
-120
-121
-122
-
-74
+125
+126
+127
+128
+129
 
 [RO 1972 967, 1980 48, 1986 1254 ch. II 2, 1993 3022 ch. I, II, 1991 370 annexe ch. 6]
 [RO 1975 2403, 1989 2048, 1993 3022 ch. IV 5]
 [RO 1981 1738]
 [RO 1972 1737]
 Les mod. peuvent être consultées au RO 1998 2863.
+
+75
+
+814.201
+
+76
+
+Protection de l’équilibre écologique
