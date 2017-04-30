@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/241_241_245"
 title: "Legge federale del 3 ottobre 1951 sugli stupefacenti e sulle sostanze psicotrope (Legge sugli stupefacenti, LStup)"
 short: "LStup"
 lang: "it"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20131001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20131001-it-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20170501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli stupefacenti e sulle sostanze psicotrope
 812.121
 
 (Legge sugli stupefacenti, LStup)1
-del 3 ottobre 1951 (Stato 1° ottobre 2013)
+del 3 ottobre 1951 (Stato 1° maggio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 118 e 123 della Costituzione federale2;3
@@ -159,11 +159,11 @@ RS 812.21
 Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011
 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
 
-812.121
-
-Stupefacenti. LF
+L sugli stupefacenti
 
 Art. 2a11
+
+812.121
 
 Elenco
 
@@ -295,9 +295,9 @@ RS 311.0
 Nuovo testo giusta la correzione del 20 feb. 2013, pubblicata il 4 apr. 2013
 (RU 2013 973).
 
-812.121
+L sugli stupefacenti
 
-Stupefacenti. LF
+812.121
 
 Sezione 2: Terapia e reinserimento
 Art. 3d
@@ -433,11 +433,11 @@ dipendenza o affidarne la realizzazione a organizzazioni private.
 
 6
 
-812.121
-
-Stupefacenti. LF
+L sugli stupefacenti
 
 Art. 3j
+
+812.121
 
 Promozione della ricerca
 
@@ -570,11 +570,11 @@ Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 201
 Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011
 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
 
-812.121
-
-Stupefacenti. LF
+L sugli stupefacenti
 
 Art. 8
+
+812.121
 
 Stupefacenti vietati33
 
@@ -708,7 +708,7 @@ FF 2006 7879 7949).
 Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011
 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
 
-Stupefacenti. LF
+L sugli stupefacenti
 
 812.121
 
@@ -812,7 +812,7 @@ Introdotto dal n. I della LF del 18 dic. 1968 (RU 1970 9; FF 1968 I 489). Nuovo
 testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623,
 2011 2559; FF 2006 7879 7949).
 
-Stupefacenti. LF
+L sugli stupefacenti
 
 812.121
 
@@ -930,9 +930,9 @@ la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Princi
 Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la
 Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante
 
-812.121
+L sugli stupefacenti
 
-Stupefacenti. LF
+812.121
 
 Art. 18b74
 Art. 18c
@@ -1078,7 +1078,7 @@ FF 1973 I 1106).
 Nuova espr. giusta il n. 3 dell’all. alla LF del 13 dic. 2002, in vigore dal 1° gen. 2007
 (RU 2006 3459; FF 1999 1669). Di detta mod. è tenuto conto in tutto il presente testo.
 
-Stupefacenti. LF
+L sugli stupefacenti
 
 812.121
 
@@ -1221,7 +1221,7 @@ Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 197
 Nuovo testo giusta l’art. 24 n. 2. della LF del 20 giu. 2003 sull’inchiesta mascherata,
 in vigore dal 1° gen. 2005 (RU 2004 1409; FF 1998 3319).
 
-Stupefacenti. LF
+L sugli stupefacenti
 
 812.121
 
@@ -1241,10 +1241,10 @@ generali del Codice penale svizzero98.
 Art. 2799
 1 Sono fatte salve le disposizioni speciali del Codice penale100 e le disposizioni della
 
-legge del 9 ottobre 1992101 sulle derrate alimentari.
+legge del 20 giugno 2014101 sulle derrate alimentari.102
 2 In caso di importazione, esportazione o transito non autorizzati di stupefacenti
-secondo l’articolo 19, le disposizioni penali della legge del 18 marzo 2005102 sulle
-dogane e dell’ordinanza del 29 marzo 2000103 relativa alla legge federale concernente l’imposta sul valore aggiunto non sono applicabili.
+secondo l’articolo 19, le disposizioni penali della legge del 18 marzo 2005103 sulle
+dogane e dell’ordinanza del 29 marzo 2000104 relativa alla legge federale concernente l’imposta sul valore aggiunto non sono applicabili.
 
 93
 94
@@ -1257,6 +1257,7 @@ dogane e dell’ordinanza del 29 marzo 2000103 relativa alla legge federale conc
 101
 102
 103
+104
 
 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
 (RU 1975 1220; FF 1973 I 1106).
@@ -1272,6 +1273,8 @@ Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 201
 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
 RS 311.0
 RS 817.0
+Nuovo testo giusta il n. II 4 dell’all. alla L del 20 giu. 2014 sulle derrate alimentari, in
+vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
 RS 631.0
 [RU 2000 1347, 2001 3294 n. II 4, 2004 5387, 2006 2353 4705 n. II 45, 2007 1469 all. 4
 n. 24 6657 all. n. 9. RU 2009 6743 art. 163]. Vedi ora l’O del 27 nov. 2009 (RS 641.201).
@@ -1282,10 +1285,10 @@ n. 24 6657 all. n. 9. RU 2009 6743 art. 163]. Vedi ora l’O del 27 nov. 2009 (R
 
 Sostanze terapeutiche
 
-Sezione 2: Perseguimento penale e procedura della multa disciplinare104
-Art. 28105
+Sezione 2: Perseguimento penale e procedura della multa disciplinare105
+Art. 28106
 1 Il perseguimento penale spetta ai Cantoni.
-2 Gli articoli 6 e 7 della legge federale del 22 marzo 1974106 sul diritto penale ammi-
+2 Gli articoli 6 e 7 della legge federale del 22 marzo 1974107 sul diritto penale ammi-
 
 nistrativo si applicano anche in caso di perseguimento penale da parte delle autorità
 cantonali.
@@ -1294,12 +1297,12 @@ cantonali.
 all’articolo 19 capoverso 2 devono essere immediatamente comunicati, nel loro testo
 integrale, all’Ufficio federale di polizia se l’accusa ha chiesto una pena detentiva
 senza sospensione condizionale.
-Art. 28a107
+Art. 28a108
 Le infrazioni di cui agli articoli 20–22 accertate nell’ambito di esecuzione della
 Confederazione dalla competente autorità federale sono perseguite e giudicate da
-quest’ultima. La procedura è retta dalla legge federale del 22 marzo 1974108 sul
+quest’ultima. La procedura è retta dalla legge federale del 22 marzo 1974109 sul
 diritto penale amministrativo.
-Art. 28b109
+Art. 28b110
 
 Principio
 
@@ -1313,19 +1316,19 @@ disciplinare).
 4 Il prodotto contenente canapa è messo al sicuro al momento della riscossione della
 
 multa disciplinare.
-Art. 28c110
+Art. 28c111
 
 Eccezioni
 
 La procedura della multa disciplinare è esclusa:
 
-104
 105
 106
 107
 108
 109
 110
+111
 
 20
 
@@ -1342,9 +1345,9 @@ FF 2011 7269 7295).
 Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° ott. 2013 (RU 2013 1451;
 FF 2011 7269 7295).
 
-812.121
+L sugli stupefacenti
 
-Stupefacenti. LF
+812.121
 
 a.
 
@@ -1360,12 +1363,12 @@ c.
 
 in caso di infrazioni commesse da minori.
 
-Art. 28d111
+Art. 28d112
 
 Organi di polizia competenti
 
 I Cantoni designano gli organi di polizia competenti per riscuotere le multe disciplinari.
-Art. 28e112
+Art. 28e113
 
 Pagamento
 
@@ -1381,7 +1384,7 @@ mento della multa.
 5 Se l’autore non paga la multa entro il termine, l’organo di polizia competente avvia
 
 la procedura ordinaria.
-Art. 28f113
+Art. 28f114
 
 Moduli
 
@@ -1421,13 +1424,13 @@ il nome e la firma dell’agente di polizia.
 
 2 Il modulo concernente il termine di riflessione contiene le indicazioni seguenti:
 
-111
+112
 
 Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° ott. 2013 (RU 2013 1451;
 FF 2011 7269 7295).
-112 Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° ott. 2013 (RU 2013 1451;
-FF 2011 7269 7295).
 113 Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° ott. 2013 (RU 2013 1451;
+FF 2011 7269 7295).
+114 Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° ott. 2013 (RU 2013 1451;
 FF 2011 7269 7295).
 
 21
@@ -1481,23 +1484,23 @@ il nome e la firma dell’agente di polizia.
 3 Una polizza di versamento deve essere allegata al modulo concernente il termine di
 
 riflessione.
-Art. 28g114
+Art. 28g115
 
 Spese
 
 Nella procedura della multa disciplinare non possono essere riscosse spese.
-Art. 28h115
+Art. 28h116
 
 Passaggio in giudicato
 
 Fatto salvo l’articolo 28k, con il pagamento la multa passa in giudicato.
-Art. 28i116
+Art. 28i117
 
 Autori non domiciliati in Svizzera
 
 L’autore non domiciliato in Svizzera che non paga immediatamente la multa deve
 depositare l’importo della medesima o prestare un’altra garanzia adeguata.
-Art. 28j117
+Art. 28j118
 
 Rifiuto della procedura della multa disciplinare
 
@@ -1506,13 +1509,13 @@ Rifiuto della procedura della multa disciplinare
 alla procedura della multa disciplinare.
 2 Se l’autore si oppone alla procedura, si applicano il diritto penale ordinario e le
 
-disposizioni procedurali del Codice di procedura penale118.
+disposizioni procedurali del Codice di procedura penale119.
 
-114
 115
 116
 117
 118
+119
 
 22
 
@@ -1526,23 +1529,23 @@ Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° ott. 2013 (RU 2
 2011 7269 7295).
 RS 312.0
 
+L sugli stupefacenti
+
+Art. 28k120
+
 812.121
-
-Stupefacenti. LF
-
-Art. 28k119
 
 Multa disciplinare e procedura ordinaria
 
 Se, su indicazione dell’autore, accerta che è stato violato l’articolo 28c, il giudice
 annulla la multa disciplinare e applica la procedura ordinaria.
-Art. 28l120
+Art. 28l121
 
 Multa nella procedura ordinaria
 
 La multa disciplinare può essere riscossa anche nella procedura ordinaria.
 
-Capitolo 5:121 Compiti dei Cantoni e della Confederazione
+Capitolo 5:122 Compiti dei Cantoni e della Confederazione
 Sezione 1: Compiti della Confederazione
 Art. 29
 1 La Confederazione esercita l’alta vigilanza sull’esecuzione della legge.
@@ -1568,13 +1571,13 @@ no riferisce sui risultati al Consiglio federale e alle competenti commissioni d
 informazione e coordinamento.
 4 L’Istituto presenta rapporto conformemente alle convenzioni internazionali.
 
-119
+120
 
 Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° ott. 2013 (RU 2013 1451;
 FF 2011 7269 7295).
-120 Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° ott. 2013 (RU 2013 1451;
+121 Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° ott. 2013 (RU 2013 1451;
 FF 2011 7269 7295).
-121 Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011
+122 Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011
 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
 
 23
@@ -1587,7 +1590,7 @@ Art. 29b
 1 Nell’ambito della lotta contro il traffico illecito di stupefacenti, l’Ufficio federale
 
 di polizia adempie i compiti di un centro nazionale di analisi, di coordinamento e
-d’indagine conformemente alla legge federale del 7 ottobre 1994122 sugli Uffici
+d’indagine conformemente alla legge federale del 7 ottobre 1994123 sugli Uffici
 centrali di polizia giudiziaria della Confederazione.
 2 L’Ufficio federale di polizia adempie i compiti seguenti:
 
@@ -1607,7 +1610,7 @@ c.
 cura i contatti con:
 1. gli uffici interessati dell’Amministrazione federale (Ufficio federale
 della sanità pubblica, Direzione generale delle dogane),
-2.123 la Posta svizzera,
+2.124 la Posta svizzera,
 3. il Servizio per compiti speciali (DFGP),
 4. le autorità cantonali di polizia,
 5. gli uffici centrali degli altri Paesi,
@@ -1620,7 +1623,7 @@ autorità estere e internazionali; informano anche i Cantoni.
 4 All’assunzione di prove nell’ambito dell’assistenza giudiziaria internazionale in
 
 procedimenti penali riguardanti stupefacenti si applicano le pertinenti disposizioni
-del Codice di procedura penale del 5 ottobre 2007124.
+del Codice di procedura penale del 5 ottobre 2007125.
 Art. 29c
 1 Il Consiglio federale designa un laboratorio nazionale di riferimento, incaricato di
 
@@ -1634,17 +1637,17 @@ con i Cantoni e le organizzazioni internazionali.
 
 di coordinamento e di monitoraggio dei problemi legati alla dipendenza di cui ai
 capoversi 1 e 2.
-122
 123
+124
 
 RS 360
 Nuovo testo giusta il n. II 5 dell’all. della LF del 17 dic. 2010 sulle poste, in vigore dal
 1° ott. 2012 (RU 2012 4993; FF 2009 4493).
-124 RS 312.0
+125 RS 312.0
 
 24
 
-Stupefacenti. LF
+L sugli stupefacenti
 
 812.121
 
@@ -1696,13 +1699,13 @@ della presente legge e sulle osservazioni fatte in proposito e mettono a disposi
 dati necessari (art. 29c cpv. 2).
 2 I Cantoni sono tenuti a notificare tempestivamente all’Ufficio federale di polizia,
 
-conformemente alle disposizioni della legge federale del 7 ottobre 1994125 sugli
+conformemente alle disposizioni della legge federale del 7 ottobre 1994126 sugli
 Uffici centrali di polizia giudiziaria della Confederazione, qualsiasi procedimento
 penale promosso per infrazione alla presente legge. Le relative informazioni sono in
 linea di principio trasmesse per via elettronica o introdotte direttamente nei sistemi
 di elaborazione dei dati dell’Ufficio federale di polizia. Il Consiglio federale disciplina i dettagli.
 
-125
+126
 
 RS 360
 
@@ -1713,7 +1716,7 @@ RS 360
 Sostanze terapeutiche
 
 Capitolo 6: Disposizioni finali
-Art. 30126
+Art. 30127
 1 Il Consiglio federale emana le disposizioni necessarie per l’esecuzione della pre-
 
 sente legge.
@@ -1724,23 +1727,23 @@ trolli e le prestazioni di servizi. Può delegare tale competenza all’Istituto
 
 l’articolo 14a, il Consiglio federale definisce, caso per caso, le attribuzioni, le condizioni da adempiere per il loro esercizio e le modalità di controllo. Se necessario, nel
 disciplinare il controllo può emanare disposizioni deroganti alla legge.
-Art. 31 a 34127
-Art. 35128
-Art. 36129
+Art. 31 a 34128
+Art. 35129
+Art. 36130
 Art. 37
 1 Il Consiglio federale fissa la data dell’entrata in vigore della presente legge.
 2 A contare dalla sua entrata in vigore, sono abrogate la legge federale del 2 ottobre
 
-1924130 sui prodotti stupefacenti, come pure le disposizioni contrarie delle leggi e
+1924131 sui prodotti stupefacenti, come pure le disposizioni contrarie delle leggi e
 ordinanze federali e cantonali.
-Data dell’entrata in vigore: 1° giugno 1952131
+Data dell’entrata in vigore: 1° giugno 1952132
 
-126
 127
 128
 129
 130
 131
+132
 
 26
 
