@@ -4,8 +4,8 @@ sr: "641.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/615"
 title: "Bundesgesetz vom 12. Juni 2009 über die Mehrwertsteuer (Mehrwertsteuergesetz, MWSTG)"
 lang: "en"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20160701/en/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20160701-en-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20170501/en/pdf-a/fedlex-data-admin-ch-eli-cc-2009-615-20170501-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ provided for information purposes only and has no legal force.
 Federal Act
 on Value Added Tax
 (Value Added Tax Act, VAT Act)
-of 12 June 2009 (Status as of 1 July 2016)
+of 12 June 2009 (Status as of 1 May 2017)
 
 The Federal Assembly of the Swiss Confederation,
 based on Article 130 of the Federal Constitution1,
@@ -1027,7 +1027,7 @@ Art. 25
 
 Tax rates
 
-1 The tax rate is 8 per cent (normal rate)15, subject to paragraphs 2 and 3.
+1 The tax rate is 8 per cent (standard rate)15, subject to paragraphs 2 and 3.
 2 The reduced tax rate of 2.5 per cent applies to:16
 
 15
@@ -1035,6 +1035,7 @@ Tax rates
 16
 
 17
+18
 
 16
 
@@ -1042,14 +1043,14 @@ a.
 
 the supply of the following goods:
 1. tap water,
-2. food and additives under the Foodstuffs Act of 9 October 199217,
+2.17 food and additives under the Foodstuffs Act of 20 June 201418,
 3. cattle, poultry, fish,
 4. grains,
 5. seeds, planting roots and bulbs, living plants, cuttings, scions and cut
 flowers and branches, including those used in arrangements bouquets,
 wreaths, etc.; if invoiced separately, the supply of these goods is also
 subject to the reduced tax rate, even if it is made in combination with a
-supply taxable at the normal rate,
+supply taxable at the standard rate,
 6. animal feed, silage acids, scatterings for animals,
 7. fertilisers, pesticides, mulch and other vegetation used as covering material,
 8. medication,
@@ -1064,35 +1065,38 @@ c.
 
 the supplies under Article 21 paragraph 2 numbers 14–16;
 
-d.
-
-agricultural supplies that consist of land cultivation directly related to initial
-production or cultivation of initial production products connected with the
-land.
-
 First part of sentence amended by No. I of the Ordinance of 21 April 2010 on the Increase
 in VAT rates for the Temporary Additional Financing of Invalidity Insurance, in force
 from 1 Jan. 2011 to 31 Dec. 2017 (AS 2010 2055).
 Amended by No. I of the Ordinance of 21 April 2010 on the Increase in VAT rates for the
 Temporary Additional Financing of Invalidity Insurance, in force from 1 Jan. 2011 to
 31 Dec. 2017 (AS 2010 2055).
+Amended by Annex No II 3 of the Foodstuffs Act of 20 June 2014, in force since 1 May
+2017 (AS 2017 249; BBl 2011 5571).
 SR 817.0
 
 Value Added Tax Act
 
+d.
+
 641.20
 
-3 For foodstuffs that form part of restaurant supplies, the normal rate applies. A
+agricultural supplies that consist of land cultivation directly related to initial
+production or cultivation of initial production products connected with the
+land.
+
+3 For foodstuffs that form part of restaurant supplies, the standard rate applies. A
 
 restaurant supply is the serving of foodstuffs provided the taxable person prepares or
 serves the foodstuffs on the customer’s premises or the taxable person maintains
 special installations for their consumption on the spot. If on the other hand the
 foodstuffs are offered in vending machines or are destined to be taken away or
 delivered and suitable organisational measures have been taken for this purpose, the
-reduced tax rate is applicable.
+reduced tax rate applies; this exception does not apply to the supply of alcoholic
+beverages.19
 4 Up to 31 December 2017, the tax on accommodation services is 3.8 per cent (spe-
 
-cial rate).18 An accommodation service is the provision of accommodation, including the serving of breakfast, even if it is invoiced separately.
+cial rate).20 An accommodation service is the provision of accommodation, including the serving of breakfast, even if it is invoiced separately.
 5 The Federal Council shall specify in greater detail the goods and services designat-
 
 ed in paragraph 2; in doing so it shall observe the principle of competitive neutrality.
@@ -1111,9 +1115,14 @@ satisfies the requirements of paragraphs 2 and 3.
 2 The invoice must clearly identify the supplier, the recipient and the nature of the
 
 supply and as a rule contain the following elements:
-a.19 the name and the location of the supplier in the form in which he presents
+a.21 the name and the location of the supplier in the form in which he presents
 himself in business transactions, a note that he is registered as a taxable person and the number under which he is entered in the Register of Taxable
 Persons;
+
+19
+20
+21
+
 b.
 
 the name and location of the recipient of the supply in the form in which he
@@ -1132,7 +1141,18 @@ e.
 
 the consideration for the supply;
 
+Amended by Annex No II 3 of the Foodstuffs Act of 20 June 2014, in force since 1 May
+2017 (AS 2017 249; BBl 2011 5571).
+Amended by No I of the Federal Act of 21 June 2013, in force since 1 Jan. 2014
+(AS 2013 3505; BBl 2013 925 937).
+Amended by Annex No. 2 of the Federal Act of 18 June 2010 on the Business Identification Number, in force since 1 Jan. 2011 (AS 2010 4989; BBl 2009 7855).
+
+17
+
+641.20
 f.
+
+Taxes
 
 the applicable tax rate and the tax amount payable on the consideration; if
 the consideration includes the tax, details of the applicable tax rate suffice.
@@ -1141,20 +1161,6 @@ the consideration includes the tax, details of the applicable tax rate suffice.
 
 supply need not be included provided the consideration disclosed on the receipt does
 not exceed an amount laid down by the Federal Council.
-
-18
-19
-
-Amended by No I of the Federal Act of 21 June 2013, in force since 1 Jan. 2014
-(AS 2013 3505; BBl 2013 925 937).
-Amended by Annex No. 2 of the Federal Act of 18 June 2010 on the Business Identification Number, in force since 1 Jan. 2011 (AS 2010 4989; BBl 2009 7855).
-
-17
-
-641.20
-
-Taxes
-
 Art. 27
 
 Incorrect or unauthorised VAT details
@@ -1210,18 +1216,11 @@ the import tax paid or payable by him which has been assessed unconditionally or
 
 an input tax deduction, procured agricultural, forestry or market garden products,
 cattle or milk from non-taxable farmers, foresters, gardeners, cattle dealers or milk
-collectors, he may deduct as input tax 2.5 per cent of the amount invoiced.20
+collectors, he may deduct as input tax 2.5 per cent of the amount invoiced.22
 3 If the taxable person in the course of a business activity entitling him to make an
 
 input tax deduction has procured a used, individualisable, movable good for supply
-to a customer on Swiss territory without being charged VAT, he may make a
-deemed input tax deduction from the amount he has to pay. The amount paid is
-regarded as including the tax at the tax rate applicable at the time of acquisition.
-4 Deduction of the input tax under paragraph 1 is permissible if the taxable person
-
-proves that he has paid the input tax.
-
-20
+22
 
 18
 
@@ -1231,9 +1230,15 @@ Temporary Additional Financing of Invalidity Insurance, in force from 1 Jan. 201
 
 Value Added Tax Act
 
-Art. 29
-
 641.20
+
+to a customer on Swiss territory without being charged VAT, he may make a
+deemed input tax deduction from the amount he has to pay. The amount paid is
+regarded as including the tax at the tax rate applicable at the time of acquisition.
+4 Deduction of the input tax under paragraph 1 is permissible if the taxable person
+
+proves that he has paid the input tax.
+Art. 29
 
 Exclusion of the right to input tax deduction
 
@@ -1244,7 +1249,7 @@ and where the option for their taxation has not been exercised.
 2 Notwithstanding paragraph 1, there is a right to make an input tax deduction in the
 
 course of a business activity entitling the taxable person to make an input tax deduction for the purchase, holding and sale of interests and for reorganisations as defined
-by Article 19 or 61 DFTA21.
+by Article 19 or 61 DFTA23.
 3 Interests are participations in the capital of other businesses that are held with the
 
 intent of long-term investment and confer significant influence. Participations of at
@@ -1280,8 +1285,15 @@ are no longer fulfilled. The input tax previously deducted, including the parts 
 permanently or temporarily from his business, provided on procurement or contribution of the whole or of its components he has made an input tax deduction or he has
 procured the goods or services under the notification procedure according to Article
 38 which:
+23
 
-21
+SR 642.11
+
+19
+
+641.20
+
+Taxes
 
 a.
 
@@ -1296,16 +1308,9 @@ c.
 
 he hands over without consideration, without there being a business reason;
 in the case of gifts of up to 500 francs per person and year and of advertising
-SR 642.11
-
-19
-
-641.20
-
-Taxes
-
 gifts and samples with the aim of realising turnovers taxable or exempt from
 the tax, a business reason will be presumed automatically;
+
 d.
 
 on the cessation of tax liability are still subject to his right of disposal.
@@ -1350,7 +1355,6 @@ result in a reduction of the input tax deduction, subject to paragraph 2.
 2 The taxable person must reduce his input tax deduction proportionately if he re-
 
 ceives money under Article 18 paragraph 2 letters a–c.
-
 20
 
 Value Added Tax Act
@@ -1369,7 +1373,7 @@ Tax period
 2 The tax period is the calendar year.
 3 The FTA shall permit the taxable person on request to use the business year as the
 
-tax period.22
+tax period.24
 Art. 35
 
 Reporting period
@@ -1414,10 +1418,10 @@ Reporting using the net tax rate and the flat tax rate methods
 
 taxable supplies annually and in the same period does not have to pay more than
 109,000 francs in tax, calculated at the net tax rate that applies to him, he may report
-under the net tax rate method.23
+under the net tax rate method.25
 
-22
-23
+24
+25
 
 Not yet in effect
 Amended by No. I of the Ordinance of 21 April 2010 on the Increase in VAT rates for the
@@ -1459,13 +1463,13 @@ if the sale is made to a closely related person, the taxable person must fulfil 
 reporting and tax payment obligation by notification in the following cases:
 a.
 
-reorganisations in accordance with Articles 19 and 61 DFTA24 on Direct
+reorganisations in accordance with Articles 19 and 61 DFTA26 on Direct
 Federal Taxation;
 
 b.
 
 other transfers of all or part of assets to another taxable person in the context
-of an incorporation, a liquidation, a reorganisation or of another legal transaction specified in the Mergers Act of 3 October 200325.
+of an incorporation, a liquidation, a reorganisation or of another legal transaction specified in the Mergers Act of 3 October 200327.
 
 2 The Federal Council may determine other cases in which the notification procedure
 
@@ -1479,8 +1483,8 @@ transferred.
 but security is provided for the tax claim, the notification procedure may no longer
 be ordered.
 
-24
-25
+26
+27
 
 22
 
@@ -1723,7 +1727,7 @@ Art. 51
 
 Tax liability
 
-1 Any person who is a customs debtor under Article 70 paragraphs 2 and 3 CustA26
+1 Any person who is a customs debtor under Article 70 paragraphs 2 and 3 CustA28
 
 is liable to the tax.
 2 Joint and several liability under Article 70 paragraph 3 CustA does not apply to
@@ -1758,7 +1762,7 @@ the import of goods, including the services and rights contained therein;
 
 b.
 
-the release of goods under Article 17 paragraph 1bis CustA27 for free circulation by persons arriving by air from abroad.28
+the release of goods under Article 17 paragraph 1bis CustA29 for free circulation by persons arriving by air from abroad.30
 
 2 If, on the import of data storage media, no market value can be established, no
 
@@ -1766,9 +1770,9 @@ import tax is due thereon and the provisions concerning the acquisition tax (Art
 49) apply.
 3 The provisions of Article 19 apply to a plurality of supplies.
 
-26
-27
 28
+29
+30
 
 26
 
@@ -1787,7 +1791,7 @@ Tax exempt imports
 
 1 Exempt from the tax is the import of:
 
-29
+31
 
 a.
 
@@ -1807,7 +1811,7 @@ paragraph 1 letter c;
 
 d.
 
-goods that are exempt from customs duties under Article 8 paragraph 2 letters b–d, g and i–l CustA29;
+goods that are exempt from customs duties under Article 8 paragraph 2 letters b–d, g and i–l CustA31;
 
 e.
 
@@ -1883,7 +1887,7 @@ b.
 
 on the consideration for supplies of goods under work and labour contracts
 or for work within the meaning of Article 3 letter d number 2 using goods
-released for free circulation (Art. 48 CustA30) and carried out by a person
+released for free circulation (Art. 48 CustA32) and carried out by a person
 not registered on Swiss territory as a taxable person;
 
 c.
@@ -1911,7 +1915,7 @@ no. 2), provided they have been taken abroad for job processing under a
 work and labour contract under the export procedure (Art. 61 CustA) and are
 returned to the consignor on Swiss territory;
 
-g.31 on the market value in the remaining cases; the market value is what the importer, at the level at which the import is effected, would have to pay to obtain the same goods from an independent supplier in the source land of the
+g.33 on the market value in the remaining cases; the market value is what the importer, at the level at which the import is effected, would have to pay to obtain the same goods from an independent supplier in the source land of the
 goods at the time that the import tax debt is incurred under Article 56 under
 the conditions of free competition.
 2 If the tax calculation is based on the consideration, the consideration paid or payable by the importer or by a third party in his stead under Article 24 applies, subject
@@ -1919,8 +1923,8 @@ to Article 18 paragraph 2 letter h. If the consideration is altered subsequently
 41 applies by analogy.
 3 The assessment basis must include, if not already included:
 
-30
-31
+32
+33
 
 28
 
@@ -1937,7 +1941,7 @@ a.
 the taxes, customs duties and other charges incurred outside Swiss territory
 and as a result of the import, with the exception of the Value Added Tax being levied;
 
-b. 32 the costs of the transport or dispatch and all related supplies as far as the destination on Swiss territory to which the goods are to be transported at the
+b. 34 the costs of the transport or dispatch and all related supplies as far as the destination on Swiss territory to which the goods are to be transported at the
 time import tax debt under Article 56 is incurred; if this location is unknown, the destination is the place where the trans-shipment takes place on
 Swiss territory after import tax debt is incurred.
 4 If doubt exists as to the correctness of the customs declaration or values are lack-
@@ -1948,7 +1952,7 @@ ing, the FCA may estimate the tax assessment basis at its fair discretion.
 the assessment basis must be converted into Swiss francs at the exchange rate (offer)
 prevailing on the stock exchange day immediately prior to the incurrence of the
 import tax debt under Article 56.
-Art. 5533
+Art. 5535
 
 Tax rates
 
@@ -1961,7 +1965,7 @@ Incurrence, prescription and payment of the import tax debt
 
 1 The import tax debt is incurred at the same time as the customs debt (Art. 69
 
-CustA34).
+CustA36).
 2 Taxable persons under Article 51 who settle the import tax debt via the CSP are
 
 allowed a period of 60 days after issue of the invoice to make payment; exceptions
@@ -1977,10 +1981,10 @@ respect of tax offences under this Act are in process and the person liable for 
 been assessed too low must be notified to the FCA within 30 days of the adjustment.
 The notification and the adjustment of the tax assessment may be dispensed with if
 the additional tax payable could be deducted as input tax under Article 28.
-32
-33
-
 34
+35
+
+36
 
 The correction by the Federal Assembly Drafting Committee of 28 April 2016, published
 on 10 May 2016, concerns the French text only (AS 2016 1357).
@@ -2032,7 +2036,7 @@ the import tax debt has been secured by a cash deposit;
 
 b.
 
-goods released for free circulation (Art. 48 CustA35) are first provisionally
+goods released for free circulation (Art. 48 CustA37) are first provisionally
 assessed (Art. 39 CustA) and at the time of acceptance of the customs declaration, the importer was registered on Swiss territory as a taxable person;
 
 c.
@@ -2064,9 +2068,9 @@ refund.
 2 Not refunded are excess taxes imposed, taxes not due and taxes no longer due as a
 
 result of a subsequent assessment of the goods under Articles 34 and 51 paragraph 3
-CustA36 or because of their re-export under Articles 49 paragraph 4, 51 paragraph 3,
-35
-36
+CustA38 or because of their re-export under Articles 49 paragraph 4, 51 paragraph 3,
+37
+38
 
 30
 
@@ -2128,7 +2132,7 @@ import state.
 
 dure. Subsequent refund applications may be considered if they are submitted in
 writing to the FCA within 60 days of issue of the export document with which the
-goods were assessed under the export procedure (Art. 61 CustA37).
+goods were assessed under the export procedure (Art. 61 CustA39).
 Art. 61
 
 Refund interest
@@ -2138,7 +2142,7 @@ Refund interest
 is paid:
 a.
 
-37
+39
 
 in the case of refunds of excess tax or tax not due under Article 59: from the
 61st day after receipt of the written claim by the FCA;
@@ -2159,7 +2163,7 @@ the 61st day after receipt of the application by the FCA;
 c.
 
 in respect of procedures with conditional payment liability (Art. 49, 51, 58
-and 59 CustA38): from the 61st day after due conclusion of the procedure.
+and 59 CustA40): from the 61st day after due conclusion of the procedure.
 
 2 The interest-free period of 60 days does not begin to run until:
 
@@ -2171,7 +2175,7 @@ been received by the FCA;
 b.
 
 the objection to the assessment decision satisfies the requirements of Article
-52 of the Federal Act of 20 December 196839 on Administrative Procedure
+52 of the Federal Act of 20 December 196841 on Administrative Procedure
 (APA);
 
 c.
@@ -2215,14 +2219,14 @@ Tax remission
 
 a.
 
-38
-39
 40
+41
+42
 
 32
 
 goods held in the custody of the FCA or made subject to a transit procedure
-(Art. 49 CustA40), a customs warehousing procedure (Art. 50–57 CustA), a
+(Art. 49 CustA42), a customs warehousing procedure (Art. 50–57 CustA), a
 SR 631.0
 SR 172.021
 SR 631.0
@@ -2304,8 +2308,8 @@ Registration and de-registration as a taxable person
 
 accord in writing within 30 days of the commencement of their tax liability. The
 Administration shall issue them with a non-transferable number in accordance with
-the requirements of the Federal Act of 18 June 201041 on the Business Identification
-Number, which is registered.42
+the requirements of the Federal Act of 18 June 201043 on the Business Identification
+Number, which is registered.44
 2 If tax liability ends in accordance with Article 14 paragraph 2, the taxable person
 
 must de-register with the FTA in writing within 30 days of the end of the business
@@ -2344,8 +2348,8 @@ conceal the names and addresses of their clients or replace them with codes, but
 their domicile or place of business. In cases of doubt, at the request of the FTA or of
 the taxable person, the president of the competent chamber of the Federal Administrative Court shall appoint neutral experts as controlling bodies.
 
-41
-42
+43
+44
 
 34
 
@@ -2376,7 +2380,7 @@ extensive recording obligations if this is essential for proper imposition of th
 2 The taxable person must retain in a proper manner his books of account, receipts,
 
 business documents and other records until the right to establish the tax claim has
-prescribed (Art. 42 para. 6). Articles 958f of the Code of Obligations43 applies.44
+prescribed (Art. 42 para. 6). Articles 958f of the Code of Obligations45 applies.46
 3 Business documents that are required in connection with the calculation of a sub-
 
 sequent input tax deduction and own use of immovable goods must be retained for
@@ -2413,8 +2417,8 @@ by the FTA.
 
 the taxable person facilities under Article 80.
 
-43
-44
+45
+46
 
 SR 220
 Second sentence amended by Annex No 4 of the Federal Act of 23 Dec. 2011 (Accounting Law), in force since 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
@@ -2493,9 +2497,9 @@ c.
 in a particular case towards the debt enforcement and bankruptcy authorities
 or in the reporting of debt enforcement or bankruptcy offences to the disadvantage of the FTA;
 
-d.45 for the following information entered in the Register of Taxable Persons: the
+d.47 for the following information entered in the Register of Taxable Persons: the
 number under which he is registered, address and business activity, and beginning and end of tax liability.
-45
+47
 
 36
 
@@ -2520,9 +2524,9 @@ organisations and establishments and all other authorities of the cantons, distr
 administrative areas and communes not mentioned in paragraph 1 are obliged to
 provide information to the FTA if the information requested may be of significance
 for the enforcement of this Act and for the collection of the tax under this Act or for
-collecting the business fee under the Federal Act of 24 March 200646 on Radio and
+collecting the business fee under the Federal Act of 24 March 200648 on Radio and
 Television; the information must be provided free of charge. On request, documents
-must be forwarded to the FTA free of charge.47
+must be forwarded to the FTA free of charge.49
 3 Information may be refused only if its provision conflicts with essential public
 
 interests or the information would significantly hinder the authority contacted in the
@@ -2532,13 +2536,13 @@ observed.
 
 tion to provide information are decided by the Federal Council. Disputes relating to
 the obligation of authorities of the cantons, districts, administrative areas and communes to provide information are decided by the Federal Supreme Court (Art. 120
-of the Federal Supreme Court Act of 17 June 200548) if the cantonal government has
+of the Federal Supreme Court Act of 17 June 200550) if the cantonal government has
 refused the request for information.
 5 The organisations entrusted with public law tasks have, in the context of these
 
 tasks, the same obligation to provide information as the authorities; paragraph 4
 applies by analogy.
-Art. 75a49
+Art. 75a51
 
 International administrative assistance
 
@@ -2552,13 +2556,13 @@ agreement.
 
 2 It provides administrative assistance by analogous application of Article 115a to
 
-115i CustA50.
+115i CustA52.
 
-46
-47
 48
 49
 50
+51
+52
 
 SR 784.40
 Amended by Annex No 3 of the Federal Act of 26 Sept. 2014, in force since 1 July 2016
@@ -2623,10 +2627,10 @@ notice; it states the amount of the tax claim in the period audited.
 6 The findings relating to third parties made during an audit under paragraphs 1 to 4
 
 of a bank or savings institution as defined in the Banking Act of 8 November
-193451, of the Swiss National Bank, of a mortgage bond clearing house, of a securities dealer as defined in the Stock Exchange Act of 24 March 199552, or of a financial market infrastructure as defined in the Financial Market Infrastructure Act of 19
-June 201553 may be used exclusively for the enforcement of value added tax. Pro51
-52
-53
+193453, of the Swiss National Bank, of a mortgage bond clearing house, of a securities dealer as defined in the Stock Exchange Act of 24 March 199554, or of a financial market infrastructure as defined in the Financial Market Infrastructure Act of 19
+June 201555 may be used exclusively for the enforcement of value added tax. Pro53
+54
+55
 
 38
 
@@ -2639,7 +2643,7 @@ Value Added Tax Act
 641.20
 
 fessional secrecy under the Banking Act, the Stock Exchange Act and the Financial
-Market Infrastructure Act must be observed.54
+Market Infrastructure Act must be observed.56
 Art. 79
 
 Assessment according to best judgement
@@ -2669,7 +2673,7 @@ Art. 81
 
 Principles
 
-1 The provisions of the APA55 apply. Article 2 paragraph 1 APA does not apply to
+1 The provisions of the APA57 apply. Article 2 paragraph 1 APA does not apply to
 
 the VAT procedure.
 2 The authorities shall establish the legally relevant circumstances ex officio.
@@ -2684,8 +2688,8 @@ FTA rulings
 
 necessary for the imposition of the tax, in particular if:
 
-54
-55
+56
+57
 
 a.
 
@@ -2771,9 +2775,9 @@ Art. 85
 Review, explanation and correction
 
 The review, explanation and correction of assessment notices, rulings and objection
-decisions of the FTA are governed by Articles 66–69 APA56.
+decisions of the FTA are governed by Articles 66–69 APA58.
 
-56
+58
 
 40
 
@@ -2813,7 +2817,7 @@ proceedings is the result of an assessment made by the FTA according to its best
 judgement, an appeal may be filed in the Federal Administrative Court against the
 objection decision. The appeal has no suspensive effect, unless the court so orders
 on justified application. The Federal Administrative Court makes the final decision.
-6 Article 85a of the Federal Act of 11 April 188957 on Debt Collection and Bankruptcy (DCBA) does not apply.
+6 Article 85a of the Federal Act of 11 April 188959 on Debt Collection and Bankruptcy (DCBA) does not apply.
 7 The collection of a tax amount under paragraph 2 does not affect the assessment of
 
 the final tax claim. It is governed by Articles 72, 78 and 82.
@@ -2837,7 +2841,7 @@ Art. 88
 Refunds to the taxable person
 
 1 If the tax return discloses a surplus in favour of the taxable person, it is refunded.
-57
+59
 
 SR 281.1
 
@@ -2888,7 +2892,7 @@ aside the opposition.
 4 Legally enforceable rulings and objection decisions of the FTA relating to taxes,
 
 interest, costs and fines are equivalent to enforceable court judgments under Article
-80 DCBA58.
+80 DCBA60.
 5 The tax claim exists regardless of whether it is entered in public inventories or on
 
 public notices to creditors.
@@ -2910,7 +2914,7 @@ extension of the payment period or on instalment payments.
 3 Payment facilities lapse if the requirements lapse or if the conditions to which they
 
 are tied are not fulfilled.
-58
+60
 
 42
 
@@ -2942,7 +2946,7 @@ person.
 claim became legally binding.
 6 If a certificate of shortfall is issued in respect of a tax claim, the prescriptive period
 
-for collection is governed by the provisions of the DCBA59.
+for collection is governed by the provisions of the DCBA61.
 Art. 92
 
 Tax abatement
@@ -2979,7 +2983,7 @@ the FTA. An appeal may be made to the Federal Administrative Court.
 
 enforcement proceedings for legally assessed taxes.
 
-59
+61
 
 SR 281.1
 
@@ -3038,7 +3042,7 @@ person security pursuant to paragraph 7.
 3 The ruling requiring security must cite the legal reason for the security, the amount
 
 to be secured and the office that accepts the security; it qualifies as a freezing order
-in terms of Article 274 DCBA60. There is no right of objection against the ruling
+in terms of Article 274 DCBA62. There is no right of objection against the ruling
 requiring security.
 4 An appeal may be filed against the ruling before the Federal Administrative Court.
 5 Appeals against rulings requiring security do not have suspensive effect.
@@ -3056,7 +3060,7 @@ Other collateral measures
 
 1 A surplus on the tax return in favour of the taxable person may:
 
-60
+62
 
 44
 
@@ -3164,7 +3168,7 @@ Determination of the penalty and aggravated tax evasion
 
 1 The fine is determined by applying Article 106 paragraph 3 of the Swiss Criminal
 
-Code (SCC)61; Article 34 SCC may be applied by analogy. If the tax advantage
+Code (SCC)63; Article 34 SCC may be applied by analogy. If the tax advantage
 obtained by the act is greater than the threatened penalty and the offence was committed wilfully, the fine may be increased to a maximum of two times the tax advantage.
 2 In aggravating circumstances, the maximum fine that the offence carries may be
 
@@ -3184,7 +3188,7 @@ Infringement of procedural obligations
 
 Any person who wilfully or negligently:
 
-61
+63
 
 46
 
@@ -3248,7 +3252,7 @@ Art. 100
 Violations in business operations
 
 If a fine not exceeding 100,000 francs would be applicable and if the tracing of the
-offenders under Article 6 ACLA62 would require investigations the cost of which
+offenders under Article 6 ACLA64 would require investigations the cost of which
 would be disproportionate to the penalty otherwise forfeited, the authority may
 dispense with pursuing the offenders and instead order the business (Art. 7 ACLA)
 to pay the fine.
@@ -3256,7 +3260,7 @@ Art. 101
 
 Concurrent offences
 
-1 Articles 7, 9, 11 and 12 paragraphs 4 and 13 ACLA63 do not apply.
+1 Articles 7, 9, 11 and 12 paragraphs 4 and 13 ACLA65 do not apply.
 2 The imposition of a penalty under Article 98 letter a of this Act does not preclude
 
 the imposition of a penalty under Articles 96 and 97.
@@ -3272,8 +3276,8 @@ penalty for the most serious violation shall be imposed; it may be increased app
 tion of two or more penalties that fall within the area of competence of the FTA, the
 penalty for the most serious violation shall be imposed; it may be increased appropriately.
 
-62
-63
+64
+65
 
 SR 313.0
 SR 313.0
@@ -3305,7 +3309,7 @@ the person makes a serious effort to pay the tax due or refundable.
 ipated in such an offence reports the offence, he will not be prosecuted.
 3 A legal entity reports itself through its executive bodies or representatives. Joint
 
-and several liability under Article 12 paragraph 3 ACLA64 of the executive bodies or
+and several liability under Article 12 paragraph 3 ACLA66 of the executive bodies or
 of the representatives does not apply and no prosecution will be brought.
 4 A correction of the return under Article 72 paragraph 2 qualifies as self-reporting.
 
@@ -3315,7 +3319,7 @@ Prosecution
 
 1 With the exception of Articles 63 paragraphs 1 and 2, 69 paragraph 2, 73 para-
 
-graph 1 last sentence and 77 paragraph 4, the ACLA65 governs prosecution.
+graph 1 last sentence and 77 paragraph 4, the ACLA67 governs prosecution.
 2 Prosecution is the responsibility of the FTA for domestic tax and acquisition tax,
 
 and of the FCA for import tax.
@@ -3324,7 +3328,7 @@ and of the FCA for import tax.
 tion, the FTA may by agreement with the FCA decide to join the prosecutions under
 one of the two authorities.
 4 Prosecution may be dispensed with if the level of culpability and the consequences
-of the crime are negligible (Art. 52 SCC66). In these cases a non-intervention or noproceedings ruling is issued.
+of the crime are negligible (Art. 52 SCC68). In these cases a non-intervention or noproceedings ruling is issued.
 5 If the competent authority must also investigate or judge other offences to which
 
 the ACLA applies, paragraph 1 applies to all offences.
@@ -3344,9 +3348,9 @@ only if the accused consents thereto.
 
 without delay unless there is good cause for not doing so.
 
-64
-65
 66
+67
+68
 
 48
 
@@ -3384,7 +3388,7 @@ for all evasion offences relating to import tax: seven years;
 
 e.
 
-for offences under Article 99 and under Articles 14–17 ACLA67: seven years
+for offences under Article 99 and under Articles 14–17 ACLA69: seven years
 after the end of the relevant tax period.
 
 2 The prescriptive period for prosecution ceases to apply if before expiry of the
@@ -3412,7 +3416,7 @@ Collection of fines and costs and prescription
 
 1 The fines and costs imposed in the criminal proceedings in respect of tax offences
 
-are collected in accordance with Articles 86–90. Article 36 SCC68 applies.
+are collected in accordance with Articles 86–90. Article 36 SCC70 applies.
 2 Prescription of the right to collect fines and costs are governed by Article 91.
 
 Title 7
@@ -3429,12 +3433,12 @@ Federal Council
 
 a.
 
-67
-68
 69
+70
+71
 
 regulates the relief from VAT for beneficiaries under Article 2 of the Host
-State Act of 22 June 200769 who are exempt from liability for tax;
+State Act of 22 June 200771 who are exempt from liability for tax;
 SR 313.0
 SR 311.0
 SR 192.12
@@ -3496,14 +3500,14 @@ Art. 110
 
 Repeal of current law
 
-The VAT Act of 2 September 199970 is repealed.
+The VAT Act of 2 September 199972 is repealed.
 Art. 111
 
 Amendment of current law
 
 The following federal acts are amended as follows:
-…71
-70
+…73
+72
 
 50
 
@@ -3571,7 +3575,7 @@ Change of the tax rates
 Council shall update the maximum amounts laid down in Article 37 paragraph 1 as
 appropriate.
 
-71
+73
 
 The amendments may be consulted under AS 2009 5203.
 
@@ -3591,23 +3595,23 @@ Chapter 4
 Referendum and Commencement
 
 Art. 116
-1 This Act is subject to an optional referendum.72
+1 This Act is subject to an optional referendum.74
 2 Subject to paragraph 3, it shall come into force on 1 January 2010. The Federal
 
 Council shall stipulate the commencement date for Article 34 paragraph 3 and 78
-paragraph 4.73
+paragraph 4.75
 3 If a referendum is requested and if the Act is approved by popular vote, the Federal
 
 Council shall determine the commencement date.
 
-Transitional Provision to the Amendment of 19 March 201074
+Transitional Provision to the Amendment of 19 March 201076
 Until the relevant provision of the VAT Act comes into force, supplies that executive bodies of the Unemployment Insurance Fund make to each other and supplies
 that these executive bodies make on the basis of their statutory duties or which serve
 the provision of occupational or social benefits or vocational and professional education and training are exempt from Value Added Tax.
 
-72
-73
 74
+75
+76
 
 52
 
