@@ -4,8 +4,8 @@ sr: "412.101.221.73"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/811"
 title: "Verordnung des SBFI vom 26. September 2011 über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/811/20150101/de/xml/fedlex-data-admin-ch-eli-cc-2011-811-20150101-de-xml.xml"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/811/20170501/de/xml/fedlex-data-admin-ch-eli-cc-2011-811-20170501-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI**<sup>[^1]</sup>** <br>über die berufliche Grundbildung <br>Kauffrau/Kaufmann <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 26. September 2011 (Stand am 1. Januar 2015)
+vom 26. September 2011 (Stand am 1. Mai 2017)
 
 |  | Kauffrau EFZ/Kaufmann EFZ Employée de commerce CFC/Employé de commerce CFC Impiegata di commercio AFC/Impiegato di commercio AFC |
 |---|---|
@@ -180,9 +180,9 @@ Die Inhalte des allgemeinbildenden Unterrichts werden integriert in den folgende
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten Grundbildung
 
-###### Art. 14 Fachliche Mindestanforderungen an Berufsbildner <br>und Berufsbildnerinnen
+###### Art. 14 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^6]
 
-Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben a und b BBV an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
+Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^7]
 
 - a. eidgenössisches Fähigkeitszeugnis Kauffrau EFZ oder Kaufmann EFZ mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
 - b. gelernte Kauffrau oder gelernter Kaufmann mit Basisbildung oder gelernte Kauffrau oder gelernter Kaufmann mit erweiterter Grundbildung mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
@@ -302,7 +302,7 @@ Als vorgezogene Prüfung gegen Ende des zweiten Ausbildungsjahres können geprü
 
 Im betrieblichen Teil des Qualifikationsverfahrens mit Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie folgt geprüft:
 
-- a. Berufspraxis – schriftlich: Gegenstand dieser Prüfung sind die Leistungsziele des Betriebs und der überbetrieblichen Kurse (die Prüfung dauert 90‑120 Minuten);[^6]
+- a. Berufspraxis – schriftlich: Gegenstand dieser Prüfung sind die Leistungsziele des Betriebs und der überbetrieblichen Kurse (die Prüfung dauert 90‑120 Minuten);[^8]
 - b. Berufspraxis – mündlich: diese Prüfung findet in der Form eines Fachgesprächs oder eines Rollenspiels statt; Gegenstand sind die Leistungsziele des Betriebs und der überbetrieblichen Kurse (die Prüfung dauert 30 Minuten).
 
 <sup>2</sup>
@@ -325,7 +325,7 @@ Im schulischen Teil des Qualifikationsverfahrens mit Abschlussprüfung werden di
 
 <sup>3</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
-<sup>4</sup> In den Qualifikationsbereichen der Fremdsprachen können internationale, vom SBFI auf Antrag der zuständigen Organisation der Arbeitswelt anerkannte Sprachdiplome Prüfungen, oder Teile von Prüfungen ersetzen.[^7]
+<sup>4</sup> In den Qualifikationsbereichen der Fremdsprachen können internationale Fremdsprachendiplome Prüfungen oder Teile von Prüfungen ersetzen, sofern sie vom SBFI anerkannt sind. Artikel 23 der Berufsmaturitätsverordnung vom 24. Juni 2009[^9] findet sinngemäss Anwendung.[^10]
 
 ###### Art. 22 Bestehen, Notenberechnung, Notengewichtung
 
@@ -372,9 +372,9 @@ Die Note des schulischen Teils ist das auf eine Dezimalstelle gerundete Mittel d
   - 4. Information, Kommunikation, Administration II (IKA II): die auf eine ganze oder halbe gerundete Fachnote entspricht dem Mittelwert der Semesternoten (Gewichtung <sup>1</sup>/<sub>7</sub>);
   - 5. Wirtschaft und Gesellschaft I (W&G I): die auf eine ganze oder halbe gerundete Fachnote entspricht der Prüfungsnote (Gewichtung <sup>1</sup>/<sub>7</sub>);
   - 6. Wirtschaft und Gesellschaft II (W&G II): die auf eine ganze oder halbe gerundete Fachnote entspricht dem Mittelwert der Semesternoten (Gewichtung <sup>1</sup>/<sub>7</sub>);
-  - 7.
+  - 7.[^11]
     Projektarbeiten: die auf eine Dezimalstelle gerundete Fachnote setzt sich zu gleichen Teilen aus den Noten «Vertiefen und Vernetzen» und «Selbstständige Arbeit» zusammen (Gewichtung <sup>1</sup>/<sub>7</sub>):
-    - – Vertiefen und Vernetzen: während der gesamten Ausbildungsdauer sind drei Module durchzuführen; der auf eine ganze oder halbe Note gerundete Mittelwert der Noten der durchgeführten Module ergibt die Note «Vertiefen und Vernetzen»;
+    - – Vertiefen und Vernetzen: während der gesamten Ausbildungsdauer sind zwei bis drei Module durchzuführen; der auf eine ganze oder halbe Note gerundete Mittelwert der Noten der durchgeführten Module ergibt die Note «Vertiefen und Vernetzen»,
     - – Selbstständige Arbeit: in der zweiten Hälfte der Ausbildung bearbeitet die lernende Person selbstständig eine Arbeit, die mehrere Handlungskompetenzen umfasst; sie hat beim Thema eine Wahlmöglichkeit; Gruppenarbeiten sind möglich; die Schule entscheidet, ob eine zusätzliche mündliche Leistung stattfinden soll; die Bewertungen ergeben die Note «Selbstständige Arbeit».
 - b.
   E-Profil:
@@ -384,9 +384,9 @@ Die Note des schulischen Teils ist das auf eine Dezimalstelle gerundete Mittel d
   - 4. Information, Kommunikation, Administration (IKA): die auf eine Dezimalstelle gerundete Fachnote setzt sich zu gleichen Teilen aus der Prüfungsnote und der Erfahrungsnote zusammen (Gewichtung <sup>1</sup>/<sub>8</sub>);
   - 5. Wirtschaft und Gesellschaft I (W&G I): die auf eine ganze oder halbe gerundete Fachnote entspricht der Prüfungsnote (Gewichtung <sup>2</sup>/<sub>8</sub>);
   - 6. Wirtschaft und Gesellschaft II (W&G II): die auf eine ganze oder halbe gerundete Fachnote entspricht dem Mittelwert der Semesternoten (Gewichtung <sup>1</sup>/<sub>8</sub>);
-  - 7.
+  - 7.[^12]
     Projektarbeiten: die auf eine Dezimalstelle gerundete Fachnote setzt sich zu gleichen Teilen aus den Noten «Vertiefen und Vernetzen» und «Selbstständige Arbeit» zusammen (Gewichtung <sup>1</sup>/<sub>8</sub>):
-    - – Vertiefen und Vernetzen: während der gesamten Ausbildungsdauer sind drei Module durchzuführen; der auf eine ganze oder halbe Note gerundete Mittelwert der Noten der durchgeführten Module ergibt die Note «Vertiefen und Vernetzen»;
+    - – Vertiefen und Vernetzen: während der gesamten Ausbildungsdauer sind zwei bis drei Module durchzuführen; der auf eine ganze oder halbe Note gerundete Mittelwert der Noten der durchgeführten Module ergibt die Note «Vertiefen und Vernetzen»,
     - – Selbstständige Arbeit: in der zweiten Hälfte der Ausbildung bearbeitet die lernende Person selbstständig eine Arbeit, die mehrere Handlungskompetenzen umfasst; sie hat beim Thema eine Wahlmöglichkeit; Gruppenarbeiten sind möglich; die Schule entscheidet, ob eine zusätzliche mündliche Leistung stattfinden soll; die Bewertungen ergeben die Note «Selbstständige Arbeit».
 
 <sup>5</sup> Die Erfahrungsnoten im schulischen Teil entsprechen dem auf eine ganze oder halbe Note gerundeten Mittelwert aller Semesterzeugnisnoten im entsprechenden Unterrichtsbereich und im entsprechenden Profil. Bei einem Wechsel von der lehrbegleitenden Berufsmaturität in das E-Profil ohne Berufsmaturität zählen für die Fachnoten gemäss Artikel 44 Absatz 2 nur die neuen Erfahrungsnoten.
@@ -409,7 +409,7 @@ Wird die Abschlussprüfung ohne erneute Bildung in beruflicher Praxis wiederholt
 Ist die Fachnote Projektarbeiten ungenügend und wird der Unterricht während mindestens zwei Semestern wiederholt, so gilt folgende Regelung:
 
 - a. Ist die Note «Vertiefen und Vernetzen» ungenügend, muss ein Modul «Vertiefen und Vernetzen» absolviert und benotet werden. Für die Berechnung der neuen Fachnote Projektarbeit zählt nur die neue Note.
-- b. Ist die Note für die selbstständige Arbeit ungenügend, muss die selbstständige Arbeit wiederholt werden. Für die Berechnung der neuen Fachnote Projektarbeit zählt nur die neue Note.[^8]
+- b. Ist die Note für die selbstständige Arbeit ungenügend, muss die selbstständige Arbeit wiederholt werden. Für die Berechnung der neuen Fachnote Projektarbeit zählt nur die neue Note.[^13]
 
 ###### Art. 24 Spezialfall
 
@@ -467,8 +467,8 @@ Die Bildung in beruflicher Praxis besteht in der Regel aus:
 - c. problemorientiertem Unterricht;
 - d. überbetrieblichen Kursen.
 - [tab] <sup>3</sup> Der schulische Unterricht kombiniert den theoretisch-schulischen Unterricht mit dem problemorientierten Unterricht.
-- [tab] <sup>4</sup> Der schulische Unterricht kann durch zusätzliche allgemeinbildende Fächer ergänzt werden. Die weiteren Modalitäten sind im Bildungsplan geregelt.<sup>[^9]</sup>
-- [tab] <sup>5</sup> …[^10]
+- [tab] <sup>4</sup> Der schulische Unterricht kann durch zusätzliche allgemeinbildende Fächer ergänzt werden. Die weiteren Modalitäten sind im Bildungsplan geregelt.<sup>[^14]</sup>
+- [tab] <sup>5</sup> …[^15]
 
 ###### Art. 28 Ausbildungsmodelle
 
@@ -486,7 +486,7 @@ Die Bildung in beruflicher Praxis sieht in den beiden Modellen wie folgt aus:
 - a. konzentriertes Modell: ein Langzeitpraktikum wird ergänzt durch kontinuierlich in den schulischen Unterricht integrierte Praxisteile, durch überbetriebliche Kurse und durch den problemorientierten Unterricht.
 - b. integriertes Modell: die Bildung in beruflicher Praxis wird hauptsächlich in den kontinuierlich in den schulischen Unterricht integrierten Praxisteilen vermittelt. Diese werden durch Kurzzeitpraktika und den problemorientierten Unterricht ergänzt.
 
-###### Art. 29[^11] Anteile der Lernorte
+###### Art. 29[^16] Anteile der Lernorte
 
 <sup>1</sup>
 
@@ -519,9 +519,9 @@ Der schulische Unterricht hat folgenden Umfang:
 
 ###### Art. 31 Lern- und Leistungsdokumentation
 
-Die Lern- und Leistungsdokumentation stützt sich sinngemäss auf die Artikel 16–18 sowie auf die Ausführungsbestimmungen gemäss Artikel 45 Absatz 4 Buchstabe h[^12].
+Die Lern- und Leistungsdokumentation stützt sich sinngemäss auf die Artikel 16–18 sowie auf die Ausführungsbestimmungen gemäss Artikel 45 Absatz 4 Buchstabe h[^17].
 
-###### Art. 32[^13] Promotion und Profilwechsel
+###### Art. 32[^18] Promotion und Profilwechsel
 
 Die Kantone regeln die Bestimmungen zur Promotion. Das Promotionsreglement kann zusätzliche allgemeinbildende Fächer gemäss Artikel 27, Absatz 4 berücksichtigen.
 
@@ -529,7 +529,7 @@ Die Kantone regeln die Bestimmungen zur Promotion. Das Promotionsreglement kann 
 
 <sup>1</sup> Die Anbieter der schulisch organisierten Grundbildung bereiten die Lernenden auf den Einstieg ins Langzeitpraktikum vor und begleiten sie während des Praktikums.
 
-<sup>2</sup> Das Langzeitpraktikum findet nach Abschluss des schulischen Unterrichts statt. Begründete Abweichungen sind mit der zuständigen Organisation der Arbeitswelt abzusprechen[^14].
+<sup>2</sup> Das Langzeitpraktikum findet nach Abschluss des schulischen Unterrichts statt. Begründete Abweichungen sind mit der zuständigen Organisation der Arbeitswelt abzusprechen[^19].
 
 <sup>3</sup> Die Anforderungen an die Praktikumsbetriebe richten sich nach dem 6. Abschnitt.
 
@@ -540,15 +540,15 @@ Die Kantone regeln die Bestimmungen zur Promotion. Das Promotionsreglement kann 
 Im Qualifikationsverfahren mit Abschlussprüfung in der Bildung in beruflicher Praxis werden die nachstehenden Qualifikationsbereiche wie folgt geprüft:
 
 - a. Berufspraxis – schriftlich: Gegenstand dieser Prüfung sind die Leistungsziele der Bildung in beruflicher Praxis (die Prüfung dauert 90–120 Minuten);
-- b. Berufspraxis – mündlich: diese Prüfung findet in der Form eines Fachgesprächs oder eines Rollenspiels statt; Gegenstand dieser Prüfung sind die Leistungsziele der Bildung in beruflicher Praxis (die Prüfung dauert 30 Minuten).[^15]
+- b. Berufspraxis – mündlich: diese Prüfung findet in der Form eines Fachgesprächs oder eines Rollenspiels statt; Gegenstand dieser Prüfung sind die Leistungsziele der Bildung in beruflicher Praxis (die Prüfung dauert 30 Minuten).[^20]
 
-<sup>2</sup> Beim konzentrierten Modell findet das Qualifikationsverfahren mit Abschlussprüfung im schulischen Unterricht einschliesslich der selbstständigen Arbeit gegen Ende des schulischen Unterrichts statt[^16].
+<sup>2</sup> Beim konzentrierten Modell findet das Qualifikationsverfahren mit Abschlussprüfung im schulischen Unterricht einschliesslich der selbstständigen Arbeit gegen Ende des schulischen Unterrichts statt[^21].
 
-###### Art. 34a[^17] Anerkennung von qualifizierenden Bildungsleistungen
+###### Art. 34a[^22] Anerkennung von qualifizierenden Bildungsleistungen
 
 Das SBFI kann auf Antrag der zuständigen Organisation der Arbeitswelt qualifizierende Bildungsleistungen des Langzeitpraktikums als ganz oder teilweise gleichwertig zu den Qualifikationsbereichen nach Artikel 34 Absatz 1 anerkennen.
 
-###### Art. 35[^18] Notenberechnung
+###### Art. 35[^23] Notenberechnung
 
 <sup>1</sup>
 
@@ -649,9 +649,9 @@ Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
 - b. die Note des schulischen Teils und die Fachnoten des schulischen Teils sowie unter Vorbehalt von Artikel 24 Absatz 1 die Note der Projektarbeiten;
 - c. das schulische Profil;
 - d. die Ausbildungs- und Prüfungsbranche.
-- e. …[^19]
+- e. …[^24]
 
-<sup>4</sup> Wird die Fachnote einer Fremdsprache ganz oder teilweise auf der Grundlage eines Sprachdiploms ermittelt, wird dies im Notenausweis vermerkt[^20].
+<sup>4</sup> Wird die Fachnote einer Fremdsprache ganz oder teilweise auf der Grundlage eines Sprachdiploms ermittelt, wird dies im Notenausweis vermerkt[^25].
 
 ###### Art. 44 Notenausweis für Berufsmaturandinnen und Berufsmaturanden
 
@@ -659,11 +659,11 @@ Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
 - [tab] <sup>2</sup> Für Berufsmaturandinnen und Berufsmaturanden stützt sich der Erwerb des Fähigkeitszeugnisses für die folgenden Fachnoten auf die Noten in den Berufsmaturitätsfächern:
 - a. Standardsprache: erste Landessprache (ersetzt Art. 22 Abs. 4 Bst. b, Ziffer 1);
 - b. erste Fremdsprache: zweite Landessprache (ersetzt Art. 22 Abs. 4 Bst. b, Ziffer 2);
-- c. zweite Fremdsprache: dritte Sprache/Englisch (ersetzt Art. 22 Abs. 4 Bst. b, Ziffer 3)[^21];
-- d. Wirtschaft und Gesellschaft I (W&G I): das auf eine Dezimalstelle gerundete Mittel der Prüfungsnoten für «Finanz- und Rechnungswesen» und «Wirtschaft und Recht» (ersetzt Art. 22 Abs. 4 Bst. b, Ziffer 5)[^22];
-- e. Wirtschaft und Gesellschaft II (W&G II): das auf eine Dezimalstelle gerundete Mittel der Erfahrungsnoten für «Finanz- und Rechnungswesen» und «Wirtschaft und Recht» (ersetzt Art. 22 Abs. 4 Bst. b, Ziffer 6)[^23].
+- c. zweite Fremdsprache: dritte Sprache/Englisch (ersetzt Art. 22 Abs. 4 Bst. b, Ziffer 3)[^26];
+- d. Wirtschaft und Gesellschaft I (W&G I): das auf eine Dezimalstelle gerundete Mittel der Prüfungsnoten für «Finanz- und Rechnungswesen» und «Wirtschaft und Recht» (ersetzt Art. 22 Abs. 4 Bst. b, Ziffer 5)[^27];
+- e. Wirtschaft und Gesellschaft II (W&G II): das auf eine Dezimalstelle gerundete Mittel der Erfahrungsnoten für «Finanz- und Rechnungswesen» und «Wirtschaft und Recht» (ersetzt Art. 22 Abs. 4 Bst. b, Ziffer 6)[^28].
 
-<sup>3</sup> Für die selbstständige Arbeit stützt sich der Erwerb des Fähigkeitszeugnisses auf die Note der interdisziplinären Projektarbeit gemäss Rahmenlehrplan für die Berufsmaturität (ersetzt Art. 22 Abs. 4 Bst. b, Ziffer 7)[^24].
+<sup>3</sup> Für die selbstständige Arbeit stützt sich der Erwerb des Fähigkeitszeugnisses auf die Note der interdisziplinären Projektarbeit gemäss Rahmenlehrplan für die Berufsmaturität (ersetzt Art. 22 Abs. 4 Bst. b, Ziffer 7)[^29].
 
 <sup>4</sup> Im Notenausweis zum Fähigkeitszeugnis sind die Noten, welche auf Berufsmaturitätsunterricht oder -abschlussprüfungen basieren, entsprechend gekennzeichnet.
 
@@ -682,7 +682,7 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität für Kauffrau
 - c. 1 Vertreterin oder 1 Vertreter der Konferenz der Schweizer Handelsmittelschulrektorinnen und -rektoren (KSHR);
 - d. 1 Vertreterin oder 1 Vertreter des Verbands Schweizerischer Handelsschulen (VSH);
 - e. 1 Vertreterin oder 1 Vertreter des Kaufmännischen Verbands (KV Schweiz);
-- f. mindestens 1 Vertreterin oder 1 Vertreter der Schweizerischen Berufsbildungsämter-Konferenz (SBBK);[^25]
+- f. mindestens 1 Vertreterin oder 1 Vertreter der Schweizerischen Berufsbildungsämter-Konferenz (SBBK);[^30]
 - g. 1–2 Vertreterinnen oder Vertretern der Fachlehrerschaft;
 - h. mindestens 1 Vertreterin oder 1 Vertreter des Bundes.
 
@@ -692,7 +692,7 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität für Kauffrau
 
 <sup>4</sup>
 
-Als beratende Kommission der zuständigen Organisation der Arbeitswelt hat sie insbesondere folgende Aufgaben:<sup>[^26]</sup>
+Als beratende Kommission der zuständigen Organisation der Arbeitswelt hat sie insbesondere folgende Aufgaben:<sup>[^31]</sup>
 
 - a. Sie überprüft die Bildungsverordnung und den Bildungsplan laufend, mindestens aber alle fünf Jahre, auf wirtschaftliche, technologische, ökologische und didaktische Entwicklungen. Dabei berücksichtigt sie allfällige neue organisatorische Aspekte der beruflichen Grundbildung;
 - b. sie ersucht die zuständige Organisation der Arbeitswelt, dem SBFI Änderungen der Verordnung zu beantragen, sofern die beobachteten Entwicklungen eine Änderung der Verordnung erfordern;
@@ -707,7 +707,7 @@ Als beratende Kommission der zuständigen Organisation der Arbeitswelt hat sie i
 
 ###### Art. 46 Anerkannte kaufmännische Ausbildungs- und Prüfungsbranchen
 
-<sup>1</sup> Das SBFI anerkennt die kaufmännischen Ausbildungs- und Prüfungsbranchen auf Antrag der zuständigen Organisation der Arbeitswelt und nach Anhörung der Kantone.[^27]
+<sup>1</sup> Das SBFI anerkennt die kaufmännischen Ausbildungs- und Prüfungsbranchen auf Antrag der zuständigen Organisation der Arbeitswelt und nach Anhörung der Kantone.[^32]
 
 <sup>2</sup> Die anerkannten kaufmännischen Ausbildungs- und Prüfungsbranchen sind die Träger der überbetrieblichen Kurse. Sie sind verantwortlich für die Vermittlung der branchenspezifischen Kenntnisse und integrieren sie zudem in die praktische Prüfung.
 
@@ -729,7 +729,7 @@ Es werden aufgehoben:
 - f. die Richtlinien vom 4. Juni 2004 zum Qualifikationsverfahren für Erwachsene;
 - g. die Richtlinien vom 24. August 2006 für die Organisation der Ausbildung und Lehrabschlussprüfung bei Anbieter einer schulisch organisierten Grundbildung;
 - h. die Richtlinien vom 26. November 2009 für die Organisation der beruflichen Grundbildung und des Qualifikationsverfahrens an Handelsmittelschulen;
-- i. das Reglement über die Organisation der Lehrabschlussprüfung Kauffrau/Kaufmann vom 9. Dezember 2003.[^28]
+- i. das Reglement über die Organisation der Lehrabschlussprüfung Kauffrau/Kaufmann vom 9. Dezember 2003.[^33]
 
 ###### Art. 48 Übergangsbestimmungen
 
@@ -743,9 +743,9 @@ Es werden aufgehoben:
 
 <sup>5</sup> Die vor Inkrafttreten dieser Verordnung zugelassenen Ausbildungs- und Prüfungsbranchen bleiben für die Umsetzung des bisherigen Reglements bis Ende 2016 zugelassen.
 
-<sup>6</sup> Das Qualifikationsverfahren mit der Validierung von Bildungsleistungen wird bis zum 31. Dezember 2015 nach bisherigem Recht durchgeführt.[^29]
+<sup>6</sup> Das Qualifikationsverfahren mit der Validierung von Bildungsleistungen wird bis zum 31. Dezember 2015 nach bisherigem Recht durchgeführt.[^34]
 
-<sup>7</sup> Wer das Dossier für das Qualifikationsverfahren mit der Validierung von Bildungsleistungen gemäss Absatz 6 bis zum 31. Dezember 2020 erneut zur Beurteilung einreicht, kann verlangen nach bisherigem Recht beurteilt zu werden.[^30]
+<sup>7</sup> Wer das Dossier für das Qualifikationsverfahren mit der Validierung von Bildungsleistungen gemäss Absatz 6 bis zum 31. Dezember 2020 erneut zur Beurteilung einreicht, kann verlangen nach bisherigem Recht beurteilt zu werden.[^35]
 
 ###### Art. 49 Anerkennung bisheriger Abschlüsse
 
@@ -758,39 +758,44 @@ Wer den Titel «gelernte Kauffrau, Basisbildung», «gelernter Kaufmann, Basisbi
 <sup>2</sup> Der 10. Abschnitt und die Bestimmungen über Qualifikationsverfahren (Art. 19‑24) treten am 1. Januar 2014 in Kraft.
 
 - [tab] <sup>3</sup> Die Bestimmungen über Ausweise und Titel (Art. 43–44) treten am 1. Januar 2015 in Kraft.
-- [tab] <sup>4</sup> Die Änderung vom 4. Dezember 2014 tritt am 1. Januar 2015 in Kraft.[^31]
+- [tab] <sup>4</sup> Die Änderung vom 4. Dezember 2014 tritt am 1. Januar 2015 in Kraft.[^36]
 
-<sup>5</sup> Die Änderungen vom 4. Dezember 2014 zu den Artikeln 29, 32 und 44 gelten nur für Lernende, die ihre Bildung nach dem 1. Januar 2015 begonnen haben.[^32]
+<sup>5</sup> Die Änderungen vom 4. Dezember 2014 zu den Artikeln 29, 32 und 44 gelten nur für Lernende, die ihre Bildung nach dem 1. Januar 2015 begonnen haben.[^37]
 
-[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
 [^2]: SR 412.10
 [^3]: SR 412.101
 [^4]: Fassung vom 4. Dezember 2014, in Kraft seit 1. Januar 2015.
 [^5]: SR 412.101.241
-[^6]: Fassung vom 4. Dezember 2014, in Kraft seit 1. Januar 2015.
-[^7]: Fassung vom 4. Dezember 2014, in Kraft seit 1. Januar 2015.
+[^6]: Fassung gemäss Ziff. I der V des SBFI vom 14. April 2017, in Kraft seit 1. Mai 2017 (AS 2017 2553).
+[^7]: Fassung gemäss Ziff. I der V des SBFI vom 14. April 2017, in Kraft seit 1. Mai 2017 (AS 2017 2553).
 [^8]: Fassung vom 4. Dezember 2014, in Kraft seit 1. Januar 2015.
-[^9]: Fassung vom 4. Dezember 2014, in Kraft seit 1. Januar 2015.
-[^10]: Aufgehoben am 4. Dezember 2014, mit Wirkung seit 1. Januar 2015.
-[^11]: Fassung vom 4. Dezember 2014, in Kraft seit 1. Januar 2015.
-[^12]: Fassung vom 4. Dezember 2014, in Kraft seit 1. Januar 2015.
+[^9]: SR 412.103.1
+[^10]: Fassung gemäss Ziff. I der V des SBFI vom 14. April 2017, in Kraft seit 1. Mai 2017 (AS 2017 2553).
+[^11]: Fassung gemäss Ziff. I der V des SBFI vom 14. April 2017, in Kraft seit 1. Mai 2017 (AS 2017 2553).
+[^12]: Fassung gemäss Ziff. I der V des SBFI vom 14. April 2017, in Kraft seit 1. Mai 2017 (AS 2017 2553).
 [^13]: Fassung vom 4. Dezember 2014, in Kraft seit 1. Januar 2015.
 [^14]: Fassung vom 4. Dezember 2014, in Kraft seit 1. Januar 2015.
-[^15]: Fassung vom 4. Dezember 2014, in Kraft seit 1. Januar 2015.
+[^15]: Aufgehoben am 4. Dezember 2014, mit Wirkung seit 1. Januar 2015.
 [^16]: Fassung vom 4. Dezember 2014, in Kraft seit 1. Januar 2015.
-[^17]: Eingefügt am 4. Dezember 2014, in Kraft seit 1. Januar 2015.
+[^17]: Fassung vom 4. Dezember 2014, in Kraft seit 1. Januar 2015.
 [^18]: Fassung vom 4. Dezember 2014, in Kraft seit 1. Januar 2015.
-[^19]: Aufgehoben am 4. Dezember 2014, mit Wirkung seit 1. Januar 2015.
-[^20]: Eingefügt am 4. Dezember 2014, in Kraft seit 1. Januar 2015.
+[^19]: Fassung vom 4. Dezember 2014, in Kraft seit 1. Januar 2015.
+[^20]: Fassung vom 4. Dezember 2014, in Kraft seit 1. Januar 2015.
 [^21]: Fassung vom 4. Dezember 2014, in Kraft seit 1. Januar 2015.
-[^22]: Fassung vom 4. Dezember 2014, in Kraft seit 1. Januar 2015.
+[^22]: Eingefügt am 4. Dezember 2014, in Kraft seit 1. Januar 2015.
 [^23]: Fassung vom 4. Dezember 2014, in Kraft seit 1. Januar 2015.
-[^24]: Fassung vom 4. Dezember 2014, in Kraft seit 1. Januar 2015.
-[^25]: Fassung vom 4. Dezember 2014, in Kraft seit 1. Januar 2015.
+[^24]: Aufgehoben am 4. Dezember 2014, mit Wirkung seit 1. Januar 2015.
+[^25]: Eingefügt am 4. Dezember 2014, in Kraft seit 1. Januar 2015.
 [^26]: Fassung vom 4. Dezember 2014, in Kraft seit 1. Januar 2015.
 [^27]: Fassung vom 4. Dezember 2014, in Kraft seit 1. Januar 2015.
-[^28]: Eingefügt am 4. Dezember 2014, in Kraft seit 1. Januar 2015.
+[^28]: Fassung vom 4. Dezember 2014, in Kraft seit 1. Januar 2015.
 [^29]: Fassung vom 4. Dezember 2014, in Kraft seit 1. Januar 2015.
 [^30]: Fassung vom 4. Dezember 2014, in Kraft seit 1. Januar 2015.
-[^31]: Eingefügt am 4. Dezember 2014, in Kraft seit 1. Januar 2015.
-[^32]: Eingefügt am 4. Dezember 2014, in Kraft seit 1. Januar 2015.
+[^31]: Fassung vom 4. Dezember 2014, in Kraft seit 1. Januar 2015.
+[^32]: Fassung vom 4. Dezember 2014, in Kraft seit 1. Januar 2015.
+[^33]: Eingefügt am 4. Dezember 2014, in Kraft seit 1. Januar 2015.
+[^34]: Fassung vom 4. Dezember 2014, in Kraft seit 1. Januar 2015.
+[^35]: Fassung vom 4. Dezember 2014, in Kraft seit 1. Januar 2015.
+[^36]: Eingefügt am 4. Dezember 2014, in Kraft seit 1. Januar 2015.
+[^37]: Eingefügt am 4. Dezember 2014, in Kraft seit 1. Januar 2015.
