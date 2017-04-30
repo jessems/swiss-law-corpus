@@ -4,15 +4,15 @@ sr: "414.123"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/770"
 title: "Verordnung vom 5. Dezember 2014 über das Finanz- und Rechnungswesen des ETH-Bereichs"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/770/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-770-20170101-de-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/770/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-770-20170501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 414.123
 Verordnung
 über das Finanz- und Rechnungswesen des ETH-Bereichs
-vom 5. Dezember 2014 (Stand am 1. Januar 2017)
+vom 5. Dezember 2014 (Stand am 1. Mai 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 35a Absatz 5 und 39 Absatz 2 des Bundesgesetzes
@@ -76,6 +76,17 @@ Lässt sich bei Erbschaften, Vermächtnissen und Schenkungen (Zuwendungen), die
 mit Auflagen verbunden sind, die Zweckbestimmung nicht mehr verwirklichen, so
 entscheidet die für die Verwaltung zuständige Stelle über die Verwendung der
 Mittel.
+Art. 2b3
+
+Nutzungsüberlassungen
+(Art. 34bbis ETH-Gesetz)
+
+1 Aus der Nutzungsüberlassung von bundeseigenen Grundstücken an Dritte sind
+
+50 Prozent der Erträge der allgemeinen Bundeskasse abzuliefern.
+2 Der ETH-Rat budgetiert und begründet im Rahmen des Voranschlags die erwarte-
+
+ten Erträge aus der Nutzungsüberlassung.
 
 2. Kapitel: Rechnungslegung
 1. Abschnitt: Grundsätze und Rechnungslegungsstandards
@@ -115,23 +126,26 @@ Rechnungslegungsstandards
 
 1 Die Rechnungslegung richtet sich nach den International Public Sector Accounting
 
-Standards (IPSAS)3.
-2 Abweichungen von den IPSAS sind in Anhang 1 geregelt. Konkretisierungen der
-
-IPSAS sind in Anhang 2 festgehalten.
-
+Standards (IPSAS)4.
 2
 3
+4
 
 2
 
 Eingefügt durch Ziff. I der V vom 7. Sept. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 3227).
+Eingefügt durch Ziff. II der V vom 5. April 2017, in Kraft seit 1. Mai 2017
+(AS 2017 2555).
 www.ifac.org/public-sector
 
 Finanz- und Rechnungswesen des ETH-Bereichs. V
 
 414.123
+
+2 Abweichungen von den IPSAS sind in Anhang 1 geregelt. Konkretisierungen der
+
+IPSAS sind in Anhang 2 festgehalten.
 
 2. Abschnitt: Jahresrechnungen
 Art. 5
@@ -189,18 +203,17 @@ Passivierungsgrenze (Art. 10) nicht erreicht wird.
 6 Der ETH-Rat legt in Weisungen fest, unter welchen Voraussetzungen ausnahms-
 
 weise eine Sammelaktivierung oder -passivierung zulässig ist.
-Art. 9
-
-Bewertungsgrundsätze und Abschreibungen
-
-1 Die Bewertungsgrundsätze richten sich nach den Vorgaben der IPSAS.
 
 3
 
 414.123
+Art. 9
 
 Hochschule
 
+Bewertungsgrundsätze und Abschreibungen
+
+1 Die Bewertungsgrundsätze richten sich nach den Vorgaben der IPSAS.
 2 Kulturobjekte
 
 wie Kunst- und Lehrsammlungen, historische Sammlungen und
@@ -276,20 +289,22 @@ Erfolgsrechnung
 
 Die Erfolgsrechnung enthält den Aufwand und den Ertrag sowie das Jahresergebnis
 der laufenden Geschäftsperiode.
-Art. 13
-1 Die
-
-Geldflussrechnung
-
-Geldflussrechnung informiert über die Herkunft und die Verwendung der
-flüssigen Mittel und der kurzfristigen Geldanlagen und weist deren Veränderungen
-nach.
 
 4
 
 Finanz- und Rechnungswesen des ETH-Bereichs. V
 
+Art. 13
+
 414.123
+
+Geldflussrechnung
+
+1 Die
+
+Geldflussrechnung informiert über die Herkunft und die Verwendung der
+flüssigen Mittel und der kurzfristigen Geldanlagen und weist deren Veränderungen
+nach.
 
 2 Sie zeigt den Mittelfluss auf aus:
 
@@ -360,7 +375,6 @@ Jahresrechnung des ETH-Bereichs.
 5 Der ETH-Rat legt die Einzelheiten zur Konsolidierung in Weisungen fest; dabei
 
 sind die Konkretisierungen der IPSAS nach Anhang 2 zu berücksichtigen.
-
 5
 
 414.123
@@ -622,12 +636,12 @@ bereich ihre Risiken selber; vorbehalten bleiben Absatz 2 und spezialgesetzliche
 Bestimmungen.
 2 Tritt beim ETH-Rat, bei den ETH oder bei den Forschungsanstalten ein Schaden-
 
-ereignis ein, das die Erfüllung der in der Bundesgesetzgebung und im Leistungsauftrag verankerten Aufgaben gefährdet, so beantragt der ETH-Rat nach Konsultation
-der Eidgenössischen Finanzverwaltung (EFV) beim Eidgenössischen Departement
-für Wirtschaft, Bildung und Forschung (WBF) zuhanden des Bundesrates:
+ereignis ein, das die Erfüllung der in der Bundesgesetzgebung und in den strategischen Zielen5 verankerten Aufgaben gefährdet, so beantragt der ETH-Rat nach
+Konsultation der Eidgenössischen Finanzverwaltung (EFV) beim Eidgenössischen
+Departement für Wirtschaft, Bildung und Forschung (WBF) zuhanden des Bundesrates:
 a.
 
-eine Anpassung des Leistungsauftrags; oder
+eine Anpassung der strategischen Ziele; oder
 
 b.
 
@@ -640,6 +654,11 @@ Informationspflicht
 
 Der ETH-Rat informiert das Generalsekretariat des WBF und die EFV über wesentliche Entwicklungen der Risikosituation und der Versicherungsdeckungen beim
 ETH-Rat, bei den ETH und bei den Forschungsanstalten.
+
+5
+
+Ausdruck gemäss Ziff. II der V vom 5. April 2017, in Kraft seit 1. Mai 2017
+(AS 2017 2555). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 
 9
 
@@ -695,12 +714,20 @@ Dienstleistungen zwischen den ETH oder den Forschungsanstalten
 und Dienststellen des Bundes
 
 Leistungen von Dienststellen des Bundes zugunsten des ETH-Bereichs sowie Leistungen der ETH oder der Forschungsanstalten zugunsten der übrigen Bundesverwaltung werden gegenseitig in Rechnung gestellt.
-Art. 36
+Art. 366
 
-Tresorerie
+6
 
-Die EFV und der ETH-Rat schliessen eine Tresorerievereinbarung ab.
+10
+
+Aufgehoben durch Ziff. II der V vom 5. April 2017, mit Wirkung seit 1. Mai 2017
+(AS 2017 2555).
+
+Finanz- und Rechnungswesen des ETH-Bereichs. V
+
 Art. 37
+
+414.123
 
 Sicherstellungen
 
@@ -708,12 +735,6 @@ Sicherstellungen
 
 zugunsten der ETH und der Forschungsanstalten müssen der
 Höhe des Risikos entsprechen.
-
-10
-
-Finanz- und Rechnungswesen des ETH-Bereichs. V
-
-414.123
 
 2 Die Stelle, in deren Aufgabenbereich das Geschäft fällt, verlangt die Sicherstel-
 
@@ -749,30 +770,38 @@ Art. 38
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung des ETH-Rates vom 5. Februar 20044 über das Rechnungswesen
+Die Verordnung des ETH-Rates vom 5. Februar 20047 über das Rechnungswesen
 des ETH-Bereichs wird aufgehoben.
 Art. 39
 
 Änderung anderer Erlasse
 
-…5
+…8
 Art. 40
 
 Übergangsbestimmung
 
 Der ETH-Rat kann für die Rechnungslegung der ersten beiden Rechnungsjahre nach
 Inkrafttreten dieser Verordnung Abweichungen von den IPSAS festlegen.
+Art. 40a9
+
+Übergangsbestimmung zur Änderung vom 5. April 2017
+
+Für das Jahr 2017 sind keine Erträge gemäss Artikel 2b Absatz 1 abzuliefern.
 Art. 41
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2015 in Kraft.
 
-4
-5
+7
+8
+9
 
 [AS 2004 3309]
 Die Änderungen können unter AS 2014 4579 konsultiert werden.
+Eingefügt durch Ziff. II der V vom 5. April 2017, in Kraft seit 1. Mai 2017
+(AS 2017 2555).
 
 11
 
@@ -800,7 +829,7 @@ Weisungen etwas anderes festlegen.
 
 Finanz- und Rechnungswesen des ETH-Bereichs. V
 
-Anhang 26
+Anhang 210
 (Art. 4 Abs. 2 und 16 Abs. 5)
 
 Konkretisierungen der IPSAS betreffend die Konsolidierung
@@ -834,7 +863,7 @@ Forschungsanstalten einzubeziehen und offenzulegen.
 einbezogene und offengelegte Beteiligungen sind bei einer
 Unterschreitung der Schwellenwerte weiterhin in die Jahresrechnungen einzubeziehen und offenzulegen.
 
-6
+10
 
 Fassung gemäss Ziff. II der V vom 7. Sept. 2016, in Kraft seit 1. Jan. 2017
 (AS 2016 3227).
