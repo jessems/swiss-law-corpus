@@ -5,215 +5,112 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/735"
 title: "Verordnung vom 26. November 2003 über den Eiermarkt (Eierverordnung, EiV)"
 short: "EiV"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-735-20140101-de-pdf-a.pdf"
-format: "pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/735/20170501/de/xml/fedlex-data-admin-ch-eli-cc-2003-735-20170501-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung
-über den Eiermarkt
-
 916.371
+
+Verordnung<br>über den Eiermarkt
 
 (Eierverordnung, EiV)
-vom 26. November 2003 (Stand am 1. Januar 2014)
+
+vom 26. November 2003 (Stand am 1. Mai 2017)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 177 Absatz 1 des Landwirtschaftsgesetzes vom 29. April 19981
-(LwG)
-und auf Artikel 21 Absatz 2 des Lebensmittelgesetzes vom 9. Oktober 19922
-(LMG),
+
+gestützt auf Artikel 177 Absatz 1 des Landwirtschaftsgesetzes vom 29. April 1998[^1] (LwG)<br>und auf Artikel 13 des Lebensmittelgesetzes vom 20. Juni 2014[^2] (LMG),[^3]
+
 verordnet:
 
-1. Abschnitt: Geltungsbereich
-Art. 13
-Diese Verordnung gilt für Vogeleier in der Schale, Eiprodukte getrocknet und
-Eiprodukte andere als getrocknet der in Anhang 1 Ziffer 5 der Agrareinfuhrverordnung vom 26. Oktober 20114 aufgeführten Zolltarifnummern.
+# 1. Abschnitt: Geltungsbereich
 
-2. Abschnitt: Einfuhr
-Art. 2
+###### Art. 1[^4]
 
-Einfuhr von Konsum- und Verarbeitungseiern
+Diese Verordnung gilt für Vogeleier in der Schale, Eiprodukte getrocknet und Eiprodukte andere als getrocknet der in Anhang 1 Ziffer 5 der Agrareinfuhrverordnung vom 26. Oktober 2011[^5] aufgeführten Zolltarifnummern.
 
-1 Für Eier von Hühnern «Gallus domesticus» werden Zollkontingentsanteile an den
+# 2. Abschnitt: Einfuhr
 
-Teilzollkontingenten Konsumeier und Verarbeitungseier in der Reihenfolge der
-Annahme der Einfuhrzollanmeldung zugeteilt.5
-2 Konsumeier, die nicht von Hühnern «Gallus domesticus» stammen, dürfen ohne
+###### Art. 2 Einfuhr von Konsum- und Verarbeitungseiern
 
-Anrechnung an die zu verteilende Teilzollkontingentsmenge zum Kontingentszollansatz (KZA) eingeführt werden.
+<sup>1</sup> Für Eier von Hühnern «Gallus domesticus» werden Zollkontingentsanteile an den Teilzollkontingenten Konsumeier und Verarbeitungseier in der Reihenfolge der Annahme der Einfuhrzollanmeldung zugeteilt.[^6]
 
-AS 2003 4947
-1
-SR 910.1
-2
-SR 817.0
-3
-Fassung gemäss Anhang 7 Ziff. 9 der Agrareinfuhrverordnung vom 26. Okt. 2011, in
-Kraft seit 1. Jan. 2012 (AS 2011 5325).
-4
-SR 916.01
-5
-Fassung gemäss Anhang 4 Ziff. 58 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (AS 2007 1469).
+<sup>2</sup> Konsumeier, die nicht von Hühnern «Gallus domesticus» stammen, dürfen ohne Anrechnung an die zu verteilende Teilzollkontingentsmenge zum Kontingentszollansatz (KZA) eingeführt werden.
 
-1
-
-916.371
-Art. 3
-
-Landwirtschaftliche Produktion
-
-Einfuhr von Eiprodukten
+###### Art. 3 Einfuhr von Eiprodukten
 
 Bei den Zollkontingenten Nr. 10 (Eiprodukte getrocknet) und 11 (Eiprodukte andere) wird auf eine Regelung zur Verteilung verzichtet.
-Art. 4
 
-Marktverkehr6
+###### Art. 4 Marktverkehr[^7]
 
-1 Aus
+<sup>1</sup> Aus den ausländischen Grenzzonen dürfen je Person und Markttag maximal 50 Kilogramm brutto Konsumeier für den Marktverkehr ohne Generaleinfuhrbewilligung (GEB) und ohne Anrechnung an die zu verteilende Teilzollkontingentsmenge zum KZA eingeführt werden.[^8]
 
-den ausländischen Grenzzonen dürfen je Person und Markttag maximal
-50 Kilogramm brutto Konsumeier für den Marktverkehr ohne Generaleinfuhrbewilligung (GEB) und ohne Anrechnung an die zu verteilende Teilzollkontingentsmenge
-zum KZA eingeführt werden.7
+<sup>2</sup> Konsumeier aus den Freizonen von Hochsavoyen und der Landschaft Gex, die im Rahmen des Reglementes zum Schiedsspruch von Territet zollfrei sind, dürfen ohne GEB und ohne Anrechnung an die zu verteilende Teilzollkontingentsmenge eingeführt werden.
 
-2 Konsumeier aus den Freizonen von Hochsavoyen und der Landschaft Gex, die im
+<sup>3</sup> Die Eidgenössische Zollverwaltung vollzieht diese Bestimmungen.
 
-Rahmen des Reglementes zum Schiedsspruch von Territet zollfrei sind, dürfen ohne
-GEB und ohne Anrechnung an die zu verteilende Teilzollkontingentsmenge eingeführt werden.
-3 Die Eidgenössische Zollverwaltung vollzieht diese Bestimmungen.
+###### Art. 5[^9] Bestimmungen für Verarbeitungseier je nach Verwendungszweck
 
-Art. 58
+Die zum KZA eingeführten Verarbeitungseier müssen nachweisbar zu Eiprodukten verarbeitet werden. Für die Einfuhren gelten die Bestimmungen von Artikel 14 des Zollgesetzes vom 18. März 2005[^10] und der Artikel 50 ff. der Zollverordnung vom<br>1. November 2006[^11] analog.
 
-Bestimmungen für Verarbeitungseier je nach Verwendungszweck
+# 3. Abschnitt: Kennzeichnung bei Eiern von Hühnern «Gallus domesticus»
 
-Die zum KZA eingeführten Verarbeitungseier müssen nachweisbar zu Eiprodukten
-verarbeitet werden. Für die Einfuhren gelten die Bestimmungen von Artikel 14 des
-Zollgesetzes vom 18. März 20059 und der Artikel 50 ff. der Zollverordnung vom
-1. November 200610 analog.
+###### Art. 6
 
-3. Abschnitt:
-Kennzeichnung bei Eiern von Hühnern «Gallus domesticus»
-Art. 6
-1 Die inländischen Eier müssen vor dem Inverkehrbringen, die ausländischen vor der
+<sup>1</sup> Die inländischen Eier müssen vor dem Inverkehrbringen, die ausländischen vor der Einfuhr einzeln gestempelt sein. Davon ausgenommen sind Bruteier und Eier, die direkt von Produzentinnen oder von Produzenten an die Endkonsumentin oder an den Endkonsumenten verkauft werden, sowie Eier, die vollständig gefärbt sind.[^12]
 
-Einfuhr einzeln gestempelt sein. Davon ausgenommen sind Bruteier und Eier, die
-direkt von Produzentinnen oder von Produzenten an die Endkonsumentin oder an
-den Endkonsumenten verkauft werden, sowie Eier, die vollständig gefärbt sind.11
+<sup>2</sup> Die Stempelung muss den Namen des Produktionslandes aufweisen, ausgeschrieben oder in verständlicher Form abgekürzt in mindestens 2 mm hohen lateinischen Buchstaben. Als Abkürzung ist ausschliesslich der ISO-2-Code gemäss dem Länderverzeichnis für die Aussenhandelsstatistik im Gebrauchstarif[^13] in der Fassung vom 1. Januar 2015 zugelassen.[^14]
 
-6
-7
-8
-9
-10
-11
+<sup>3</sup> Der Vollzug dieser Bestimmungen richtet sich nach der Lebensmittelgesetzgebung. Die Eidgenössische Zollverwaltung vollzieht sie im Rahmen der Zollveranlagung, die kantonalen Lebensmittelkontrollbehörden in den übrigen Fällen.[^15]
 
-2
+# 4. Abschnitt: Beiträge
 
-Fassung gemäss Anhang 4 Ziff. 58 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (AS 2007 1469).
-Fassung gemäss Anhang 4 Ziff. 58 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (AS 2007 1469).
-Fassung gemäss Anhang 4 Ziff. 58 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (AS 2007 1469).
-SR 631.0
-SR 631.01
-Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Juli 2004
-(AS 2004 3061).
+###### Art. 7 Beiträge an Verwertungsmassnahmen
 
-916.371
+<sup>1</sup> Für Aufschlags- und Verbilligungsaktionen von Schweizer Konsumeiern können im Rahmen der bewilligten Kredite bei saisonalem Überangebot Beiträge ausgerichtet werden.
 
-Eierverordnung
+<sup>2</sup> An den Aktionen können alle natürlichen und juristischen Personen sowie Personengemeinschaften teilnehmen, die in der Schweiz Wohnsitz oder Sitz haben.
 
-2 Die Stempelung muss den Namen des Herkunftslandes aufweisen, ausgeschriebe-
+<sup>3</sup> Das Bundesamt für Landwirtschaft (Bundesamt) entscheidet nach Anhören der interessierten Kreise über die Beitragshöhe, die Dauer der Aktion, die Mindesteingabemenge für aufgeschlagene oder verbilligte Konsumeier und das Zuteilungsverfahren. Es schreibt die Aktion im Schweizerischen Handelsamtsblatt aus.
 
-nen oder in verständlicher Form abgekürzt in mindestens 2 mm hohen lateinischen
-Buchstaben. Als Abkürzung ist ausschliesslich der ISO 2-Code gemäss dem Länderverzeichnis für die Aussenhandelsstatistik im Gebrauchstarif12 in der Fassung vom
-1. Januar 2004 zugelassen.
-3 Der Vollzug dieser Bestimmungen richtet sich nach der Lebensmittelgesetzgebung.
+<sup>4</sup> Die Beiträge dürfen einen Drittel des Marktwertes, den das landwirtschaftliche Erzeugnis zu Beginn der Aktion darstellt, nicht übersteigen.
 
-Die Eidgenössische Zollverwaltung vollzieht sie im Rahmen der Zollveranlagung,
-die kantonalen Lebensmittelkontrollbehörden in den übrigen Fällen.13
+###### Art. 8[^16]
 
-4. Abschnitt: Beiträge
-Art. 7
+# 5. Abschnitt: Schlussbestimmungen
 
-Beiträge an Verwertungsmassnahmen
+###### Art. 9 Vollzug
 
-1 Für Aufschlags- und Verbilligungsaktionen von Schweizer Konsumeiern können
+Das Bundesamt vollzieht diese Verordnung, soweit damit nicht andere Behörden betraut sind.
 
-im Rahmen der bewilligten Kredite bei saisonalem Überangebot Beiträge ausgerichtet werden.
-2 An den Aktionen können alle natürlichen und juristischen Personen sowie Perso-
+###### Art. 10[^17]
 
-nengemeinschaften teilnehmen, die in der Schweiz Wohnsitz oder Sitz haben.
-3 Das Bundesamt für Landwirtschaft (Bundesamt) entscheidet nach Anhören der
+###### Art. 11 Aufhebung bisherigen Rechts
 
-interessierten Kreise über die Beitragshöhe, die Dauer der Aktion, die Mindesteingabemenge für aufgeschlagene oder verbilligte Konsumeier und das Zuteilungsverfahren. Es schreibt die Aktion im Schweizerischen Handelsamtsblatt aus.
-4 Die Beiträge dürfen einen Drittel des Marktwertes, den das landwirtschaftliche
+Die Verordnung vom 7. Dezember 1998[^18] über den Eiermarkt wird aufgehoben.
 
-Erzeugnis zu Beginn der Aktion darstellt, nicht übersteigen.
-Art. 814
-
-5. Abschnitt: Schlussbestimmungen
-Art. 9
-
-Vollzug
-
-Das Bundesamt vollzieht diese Verordnung, soweit damit nicht andere Behörden
-betraut sind.
-
-12
-13
-14
-
-Der Gebrauchstarif kann bei der Oberzolldirektion, Monbijoustrasse 40, 3003 Bern
-eingesehen oder bezogen werden.
-Fassung gemäss Anhang 4 Ziff. 58 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (AS 2007 1469).
-Aufgehoben durch Anhang 9 Ziff. 13 der Direktzahlungsverordnung vom 23. Okt. 2013,
-mit Wirkung seit 1. Jan. 2014 (AS 2013 4145).
-
-3
-
-916.371
-
-Landwirtschaftliche Produktion
-
-Art. 1015
-Art. 11
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 7. Dezember 199816 über den Eiermarkt wird aufgehoben.
-Art. 12
-
-Inkrafttreten
+###### Art. 12 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-15
-16
+Anhang
 
-4
-
-Aufgehoben durch Ziff. IV 73 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[AS 1999 126, 2001 2513, 2002 2841]
-
-Eierverordnung
-
-916.371
-Anhang17
-
-17
-
-Aufgehoben durch Anhang 7 Ziff. 9 der Agrareinfuhrverordnung vom 26. Okt. 2011, mit
-Wirkung seit 1. Jan. 2012 (AS 2011 5325).
-
-5
-
-916.371
-
-6
-
-Landwirtschaftliche Produktion
+[^1]: SR 910.1
+[^2]: SR 817.0
+[^3]: Fassung gemäss Anhang Ziff. 5 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dez. 2016, in Kraft seit 1. Mai 2017 (AS 2017 283).
+[^4]: Fassung gemäss Anhang 7 Ziff. 9 der Agrareinfuhrverordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5325).
+[^5]: SR 916.01
+[^6]: Fassung gemäss Anhang 4 Ziff. 58 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^7]: Fassung gemäss Anhang 4 Ziff. 58 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^8]: Fassung gemäss Anhang 4 Ziff. 58 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^9]: Fassung gemäss Anhang 4 Ziff. 58 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^10]: SR 631.0
+[^11]: SR 631.01
+[^12]: Fassung gemäss Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Juli 2004 (AS 2004 3061).
+[^13]: Der Gebrauchstarif kann bei der Oberzolldirektion, 3003 Bern eingesehen oder bezogen werden.
+[^14]: Fassung gemäss Anhang Ziff. 5 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dez. 2016, in Kraft seit 1. Mai 2017 (AS 2017 283).
+[^15]: Fassung gemäss Anhang 4 Ziff. 58 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^16]: Aufgehoben durch Anhang 9 Ziff. 13 der Direktzahlungsverordnung vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 4145).
+[^17]: Aufgehoben durch Ziff. IV 73 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^18]: [AS 1999 126, 2001 2513, 2002 2841]
