@@ -4,16 +4,16 @@ sr: "412.101.221.73"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/811"
 title: "Ordonnance du SEFRI du 26 septembre 2011 sur la formation professionnelle initiale d'employée de commerce/employé de commerce avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/811/20150101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-811-20150101-fr-xml.xml"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/811/20170501/fr/xml/fedlex-data-admin-ch-eli-cc-2011-811-20170501-fr-xml-1.xml"
 format: "akn"
 ---
 
 412.101.221.73
 
-Ordonnance du SEFRI**<sup>[^1]</sup>** <br>sur la formation professionnelle initiale <br>Employée de commerce/Employé de commerce <br>avec certificat fédéral de capacité (CFC)
+Ordonnance du SEFRI**<sup>[^1]</sup>** <br>sur la formation professionnelle initiale d’employée de commerce/employé de commerce avec certificat fédéral de capacité (CFC)**[^2]***
 
-du 26 septembre 2011 (Etat le 1<sup>er</sup> janvier 2015)
+du 26 septembre 2011 (Etat le 1<sup>er</sup> mai 2017)
 
 |  | Employée de commerce CFC/Employé de commerce CFC Kauffrau EFZ/Kaufmann EFZ Impiegata di commercio AFC/Impiegato di commercio AFC |
 |---|---|
@@ -22,7 +22,7 @@ du 26 septembre 2011 (Etat le 1<sup>er</sup> janvier 2015)
 
 Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation <br>professionnelle (LFPr)[^2], <br>vu l’art. 12 de l’ordonnance correspondante du 19 novembre 2003 (OFPr)[^3],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)[^3], <br>vu l’art. 12 de l’ordonnance correspondante du 19 novembre 2003 (OFPr)[^4],
 
 arrête:
 
@@ -104,7 +104,7 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 - e. aptitude à l’apprentissage;
 - f. conscience écologique.
 
-# Section 3 Sécurité au travail, protection de la santé et protection <br>de l’environnement
+# Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
 ###### Art. 9
 
@@ -138,7 +138,7 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 
 ###### Art. 12 Plan de formation
 
-<sup>1</sup> Un plan de formation, élaboré par l’organisation du monde du travail compétente, la Conférence suisse des branches de formation et d’examens commerciales (CSBFC), et approuvé par le SEFRI, est disponible au moment de l’entrée en vigueur de la présente ordonnance[^4].
+<sup>1</sup> Un plan de formation, élaboré par l’organisation du monde du travail compétente, la Conférence suisse des branches de formation et d’examens commerciales (CSBFC), et approuvé par le SEFRI, est disponible au moment de l’entrée en vigueur de la présente ordonnance[^5].
 
 <sup>2</sup>
 
@@ -165,7 +165,7 @@ En outre, le plan de formation fixe:
 
 ###### Art. 13 Culture générale
 
-<sup>1</sup> L’enseignement de la culture générale est régi par les contenus et les objectifs de la culture générale définis dans l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
+<sup>1</sup> L’enseignement de la culture générale est régi par les contenus et les objectifs de la culture générale définis dans l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
 
 <sup>2</sup> L’enseignement de la culture générale se base sur le profil spécifique à la profession d’employé de commerce CFC en tenant compte des besoins et expériences requis pour cette profession; les contenus sont précisés dans le plan de formation.
 
@@ -180,9 +180,9 @@ Les contenus de l’enseignement de la culture générale sont transmis de mani�
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
-###### Art. 14 Exigences minimales posées aux formateurs
+###### Art. 14 Exigences posées aux formateurs[^7]
 
-Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, let. a et b, OFPr, sont remplies par:
+Les exigences posées aux formateurs sont remplies par:[^8]
 
 - a. les employés de commerce CFC justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
 - b. les employés de commerce qualifiés, formation de base, ou les employés de commerce qualifiés, formation élargie, justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
@@ -208,7 +208,7 @@ Une personne peut être formée dans une entreprise si:
 
 <sup>5</sup> Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
 
-# Section 7 Dossier de formation et des prestations et changement de profil <br>de formation scolaire
+# Section 7 Dossier de formation et des prestations et changement de profil de formation scolaire
 
 ###### Art. 16 Dossier de formation et des prestations dans l’entreprise formatrice
 
@@ -226,7 +226,7 @@ Le formateur est chargé de l’organisation de ces unités de formation. Les un
 
 <sup>6</sup> Les directives et les instruments pour les situations de travail et d’apprentissage et les unités de formation sont édités par les branches de formation et d’examens commerciales reconnues.
 
-###### Art. 17 Dossier de formation et des prestations à l’école et changement <br>de profil
+###### Art. 17 Dossier de formation et des prestations à l’école et changement de profil
 
 <sup>1</sup> Les prestataires de formations scolaires documentent les prestations de la personne en formation dans les domaines enseignés et établissent un bulletin à son intention au terme de chaque semestre.
 
@@ -265,7 +265,7 @@ Le feed-back individuel concernant la promotion provisoire fait prendre conscien
 
 <sup>10</sup> Le changement de profil est consigné dans le contrat d’apprentissage pour autant que ce dernier ne prévoie pas d’autre disposition. L’autorité cantonale compétente entreprend les démarches nécessaires.
 
-###### Art. 18 Dossier de formation et des prestations <br>dans les cours interentreprises
+###### Art. 18 Dossier de formation et des prestations dans les cours interentreprises
 
 <sup>1</sup> Les branches de formation et d’examens responsables des cours interentreprises peuvent documenter les prestations de la personne en formation sous la forme de contrôles de compétence effectués conformément au plan de formation.
 
@@ -298,13 +298,13 @@ Peuvent faire l’objet d’un examen anticipé vers la fin de la deuxième ann�
 - a. une langue étrangère dans le profil E;
 - b. le domaine de qualification «information, communication, administration» (ICA).
 
-###### Art. 21 Etendue et organisation de la procédure de qualification <br>avec examen final
+###### Art. 21 Etendue et organisation de la procédure de qualification avec examen final
 
 <sup>1</sup>
 
 La partie entreprise de la procédure de qualification avec examen final porte sur les domaines de qualification ci-après selon les modalités suivantes:
 
-- a. pratique professionnelle – écrit: cet examen porte sur les objectifs évaluateurs de l’entreprise et des cours interentreprises (l’examen dure de 90 à 120 minutes)[^6];
+- a. pratique professionnelle – écrit: cet examen porte sur les objectifs évaluateurs de l’entreprise et des cours interentreprises (l’examen dure de 90 à 120 minutes)[^9];
 - b. pratique professionnelle – oral: cet examen a lieu sous la forme d’un entretien professionnel ou d’un jeu de rôles et porte sur les objectifs évaluateurs de l’entreprise et des cours interentreprises (l’examen dure 30 minutes).
 
 <sup>2</sup>
@@ -327,7 +327,7 @@ La partie scolaire de la procédure de qualification avec examen final porte sur
 
 <sup>3</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
-<sup>4</sup> Dans les domaines de qualification relatifs aux langues étrangères, des examens ou parties d’examens peuvent être remplacés par des diplômes de langue internationaux reconnus par le SEFRI à la demande de l’organisation du monde du travail compétente[^7].
+<sup>4</sup> Dans les domaines de qualification relatifs aux langues étrangères, des examens ou parties d’examens peuvent être remplacés par des diplômes de langue internationaux, pour autant qu’ils soient reconnus par le SEFRI. L’art. 23 de l’ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale[^10] s’applique par analogie.[^11]
 
 ###### Art. 22 Conditions de réussite, calcul et pondération des notes
 
@@ -374,10 +374,10 @@ La note de la partie scolaire correspond à la moyenne, arrondie à la première
   - 4. information, communication, administration II (ICA II): la note de branche, arrondie à une note entière ou à une demi-note, correspond à la moyenne des notes semestrielles (pondération <sup>1</sup>/<sub>7</sub><sub><sup>e</sup></sub>),
   - 5. économie et société I (E&S I): la note de branche, arrondie à une note entière ou à une demi-note, correspond à la note d’examen (pondération <sup>1</sup>/<sub>7</sub><sub><sup>e</sup></sub>),
   - 6. économie et société II (E&S II): la note de branche, arrondie à une note entière ou à une demi-note, correspond à la moyenne des notes semestrielles (pondération <sup>1</sup>/<sub>7</sub><sub><sup>e</sup></sub>),
-  - 7.
+  - 7.[^12]
     travaux de projet: la note de branche, arrondie à la première décimale, est composée à parts égales des notes «approfondir et relier» et «travail autonome» (pondération <sup>1</sup>/<sub>7</sub><sub><sup>e</sup></sub>):
-    - – approfondir et relier: trois modules doivent être effectués pendant la formation. La moyenne, arrondie à une note entière ou à une demi-note, de tous les modules effectués constitue la note «approfondir et relier»;
-    - – travail autonome: au cours de la deuxième partie de la formation, la personne en formation effectue un travail autonome qui comprend plusieurs compétences opérationnelles. Elle a la possibilité de choisir le thème et de travailler en groupe. L’école décide si une prestation orale complémentaire doit avoir lieu. Les évaluations constituent la note «travail autonome»;
+    - – approfondir et relier: deux à trois modules doivent être effectués pendant la formation; la moyenne, arrondie à une note entière ou à une demi-note, de tous les modules effectués constitue la note «approfondir et relier»,
+    - – travail autonome: au cours de la deuxième partie de la formation, la personne en formation effectue un travail autonome qui comprend plusieurs compétences opérationnelles; elle a la possibilité de choisir le thème et de travailler en groupe; l’école décide si une prestation orale complémentaire doit avoir lieu; les évaluations constituent la note «travail autonome»;
 - b.
   profil E:
   - 1. langue standard: la note de branche, arrondie à la première décimale, est composée à parts égales de la note d’examen et de la note d’expérience (pondération <sup>1</sup>/<sub>8</sub><sub><sup>e</sup></sub>),
@@ -386,10 +386,10 @@ La note de la partie scolaire correspond à la moyenne, arrondie à la première
   - 4. information, communication, administration (ICA): la note de branche, arrondie à la première décimale, est composée à parts égales de la note d’examen et de la note d’expérience (pondération <sup>1</sup>/<sub>8</sub><sub><sup>e</sup></sub>),
   - 5. économie et société I (E&S I): la note de branche, arrondie à une note entière ou à une demi-note, correspond à la note d’examen (pondération <sup>2</sup>/<sub>8</sub><sub><sup>e</sup></sub>),
   - 6. économie et société II (E&S II): la note de branche, arrondie à une note entière ou à une demi-note, correspond à la moyenne des notes semestrielles (pondération <sup>1</sup>/<sub>8</sub><sub><sup>e</sup></sub>),
-  - 7.
+  - 7.[^13]
     travaux de projet: la note de branche, arrondie à la première décimale, est composée à parts égales des notes «approfondir et relier» et «travail autonome» (pondération <sup>1</sup>/<sub>8</sub><sub><sup>e</sup></sub>):
-    - – approfondir et relier: trois modules doivent être effectués pendant la formation. La moyenne, arrondie à une note entière ou à une demi-note, de tous les modules effectués constitue la note «approfondir et relier»;
-    - – travail autonome: au cours de la deuxième partie de la formation, la personne en formation effectue un travail autonome qui comprend plusieurs compétences opérationnelles. Elle a la possibilité de choisir le thème et de travailler en groupe. L’école décide si une prestation orale complémentaire doit avoir lieu. Les évaluations constituent la note «travail autonome».
+    - – approfondir et relier: deux à trois modules doivent être effectués pendant la formation ; la moyenne, arrondie à une note entière ou à une demi-note, de tous les modules effectués constitue la note «approfondir et relier»,
+    - – travail autonome: au cours de la deuxième partie de la formation, la personne en formation effectue un travail autonome qui comprend plusieurs compétences opérationnelles; elle a la possibilité de choisir le thème et de travailler en groupe; l’école décide si une prestation orale complémentaire doit avoir lieu; les évaluations constituent la note «travail autonome».
 
 <sup>5</sup> Les notes d’expérience de la partie scolaire correspondent à la moyenne, arrondie à une note entière ou à une demi-note, de toutes les notes semestrielles dans le domaine d’enseignement et le profil correspondants. En cas de passage de la voie de formation avec maturité professionnelle intégrée au profil E sans maturité professionnelle, pour les notes de branche selon l’art. 44, al. 2, seules les nouvelles notes d’expérience sont prises en compte.
 
@@ -411,7 +411,7 @@ Pour les personnes qui répètent l’examen final et qui ne suivent plus la for
 Si la note de branche «travaux de projet» est insuffisante et que l’enseignement est suivi à nouveau pendant 2 semestres au minimum, la règlementation suivante s’applique:
 
 - a. si la note «approfondir et relier» est insuffisante, un module «approfondir et relier» doit être suivi et noté. Pour le calcul de la nouvelle note de branche «travaux de projet», seule la nouvelle note compte;
-- b. si la note «travail autonome» est insuffisante, le «travail autonome» doit être répété. Pour le calcul de la nouvelle note de branche «travaux de projet», seule la nouvelle note compte[^8].
+- b. si la note «travail autonome» est insuffisante, le «travail autonome» doit être répété. Pour le calcul de la nouvelle note de branche «travaux de projet», seule la nouvelle note compte[^14].
 
 ###### Art. 24 Cas particulier
 
@@ -468,9 +468,12 @@ La formation à la pratique professionnelle est en règle générale composée:
 - b. de parties pratiques intégrées;
 - c. de l’enseignement orienté vers les problèmes;
 - d. de cours interentreprises.
-- [tab] <sup>3</sup> L’enseignement scolaire combine l’enseignement scolaire théorique et l’enseignement orienté vers les problèmes.
-- [tab] <sup>4</sup> L’enseignement scolaire peut être complété par des branches de culture générale supplémentaires. Les autres modalités sont réglées dans le plan de formation[^9].
-- [tab] <sup>5</sup> …[^10]
+
+<sup>3</sup> L’enseignement scolaire combine l’enseignement scolaire théorique et l’enseignement orienté vers les problèmes.
+
+<sup>4</sup> L’enseignement scolaire peut être complété par des branches de culture générale supplémentaires. Les autres modalités sont réglées dans le plan de formation[^15].
+
+<sup>5</sup> …[^16]
 
 ###### Art. 28 Modèles de formation
 
@@ -488,7 +491,7 @@ La formation à la pratique professionnelle dans les deux modèles se déroule c
 - a. modèle concentré: un stage de longue durée est complété par des parties pratiques intégrées de manière continue dans l’enseignement scolaire, par des cours interentreprises et par l’enseignement orienté vers les problèmes;
 - b. modèle intégré: la formation à la pratique professionnelle est principalement transmise au cours des parties pratiques intégrées de manière continue dans l’enseignement scolaire. Ces dernières sont complétées par des stages de courte durée et par l’enseignement orienté vers les problèmes.
 
-###### Art. 29[^11] Parts assumées par les différents lieux de formation
+###### Art. 29[^17] Parts assumées par les différents lieux de formation
 
 <sup>1</sup>
 
@@ -521,9 +524,9 @@ L’enseignement scolaire est réparti comme suit:
 
 ###### Art. 31 Dossier de formation et des prestations
 
-Le dossier de formation et des prestations est régi au sens des art. 16 à 18, ainsi que par les dispositions d’exécution prévues à l’art. 45, al. 4, let. h[^12].
+Le dossier de formation et des prestations est régi au sens des art. 16 à 18, ainsi que par les dispositions d’exécution prévues à l’art. 45, al. 4, let. h[^18].
 
-###### Art. 32[^13] Promotion etchangement de profil
+###### Art. 32[^19] Promotion etchangement de profil
 
 Les cantons règlent les dispositions relatives à la promotion. Le règlement de promotion peut prendre en compte des branches de culture générale supplémentaires au sens de l’art. 27, al. 4.
 
@@ -531,7 +534,7 @@ Les cantons règlent les dispositions relatives à la promotion. Le règlement d
 
 <sup>1</sup> Les prestataires de la formation initiale en école préparent les personnes en formation au stage de longue durée et les accompagnent au cours de ce dernier.
 
-<sup>2</sup> Le stage de longue durée a lieu après la fin de l’enseignement scolaire. Les divergences justifiées doivent être réglées en concertation avec l’organisation du monde du travail compétente[^14].
+<sup>2</sup> Le stage de longue durée a lieu après la fin de l’enseignement scolaire. Les divergences justifiées doivent être réglées en concertation avec l’organisation du monde du travail compétente[^20].
 
 <sup>3</sup> Les exigences posées aux entreprises de stage sont régies par la section 6.
 
@@ -542,15 +545,15 @@ Les cantons règlent les dispositions relatives à la promotion. Le règlement d
 La procédure de qualification avec examen final de la formation à la pratique professionnelle porte sur les domaines de qualification ci-après selon les modalités suivantes:
 
 - a. pratique professionnelle – écrit: cet examen porte sur les objectifs évaluateurs de la formation à la pratique professionnelle (l’examen dure de 90 à 120 minutes);
-- b. pratique professionnelle – oral: cet examen a lieu sous la forme d’un entretien professionnel ou d’un jeu de rôles et porte sur les objectifs évaluateurs de la formation à la pratique professionnelle (l’examen dure 30 minutes)[^15].
+- b. pratique professionnelle – oral: cet examen a lieu sous la forme d’un entretien professionnel ou d’un jeu de rôles et porte sur les objectifs évaluateurs de la formation à la pratique professionnelle (l’examen dure 30 minutes)[^21].
 
-<sup>2</sup> Dans le modèle concentré, la procédure de qualification avec examen final de l’enseignement scolaire est organisée, travail autonome compris, à la fin de l’enseignement scolaire[^16].
+<sup>2</sup> Dans le modèle concentré, la procédure de qualification avec examen final de l’enseignement scolaire est organisée, travail autonome compris, à la fin de l’enseignement scolaire[^22].
 
-###### Art. 34a[^17] Reconnaissance de prestations de formation
+###### Art. 34a[^23] Reconnaissance de prestations de formation
 
 A la demande de l’organisation du monde du travail compétente, le SEFRI peut reconnaître des prestations de formation apportées dans le cadre du stage de longue durée comme étant équivalentes, tout ou partie, aux domaines de qualification selon l’art. 34, al. 1.
 
-###### Art. 35[^18] Calcul des notes
+###### Art. 35[^24] Calcul des notes
 
 <sup>1</sup>
 
@@ -651,24 +654,31 @@ Si le CFC a été obtenu par le biais de la procédure de qualification avec exa
 - b. la note de la partie scolaire et les notes de branche de la partie scolaire, ainsi que, sous réserve de l’art. 24, al. 1, la note des travaux de projet;
 - c. le profil de formation scolaire;
 - d. la branche de formation et d’examens;
-- e. …[^19].
+- e. …[^25].
 
-<sup>4</sup> Si la note de branche d’une langue étrangère est obtenue intégralement ou en partie sur la base d’un diplôme de langue, le bulletin de notes le mentionne[^20].
+<sup>4</sup> Si la note de branche d’une langue étrangère est obtenue intégralement ou en partie sur la base d’un diplôme de langue, le bulletin de notes le mentionne[^26].
 
 ###### Art. 44 Bulletin de notes pour les candidats à la maturité professionnelle
 
-- [tab] <sup>1</sup> Pour le certificat de maturité professionnelle, un relevé de notes séparé est établi en complément du CFC.
-- [tab] <sup>2</sup> Pour les candidats à la maturité professionnelle, l’obtention du CFC repose, pour les notes de branche ci-après, sur les notes des branches de la maturité professionnelle:
+<sup>1</sup> Pour le certificat de maturité professionnelle, un relevé de notes séparé est établi en complément du CFC.
+
+<sup>2</sup>
+
+Pour les candidats à la maturité professionnelle, l’obtention du CFC repose, pour les notes de branche ci-après, sur les notes des branches de la maturité professionnelle:
+
 - a. langue standard: première langue nationale (remplace l’art. 22, al. 4, let. b, ch. 1);
 - b. première langue étrangère: deuxième langue nationale (remplace l’art. 22, al. 4, let. b, ch. 2);
-- c. deuxième langue étrangère: troisième langue/anglais (remplace l’art. 22, al. 4, let. b, ch. 3)[^21];
-- d. économie et société I (E&S I): moyenne, arrondie à la première décimale, des notes d’examen «finances et comptabilité» et «économie et droit» (remplace l’art. 22, al. 4, let. b, ch. 5)[^22];
-- e. économie et société II (E&S II): moyenne, arrondie à la première décimale, des notes d’école «finances et comptabilité» et «économie et droit» (remplace l’art. 22, al. 4, let. b, ch. 6)[^23].
-- [tab] <sup>3</sup> Pour le travail autonome, l’obtention du CFC repose sur la note du travail interdisciplinaire centré sur un projet selon le programme d’études cadre pour la maturité professionnelle (remplace l’art. 22, al. 4, let. b, ch. 7)[^24].
-- [tab] <sup>4</sup> Les notes basées sur l’enseignement ou sur les examens finals de maturité professionnelle sont indiquées de manière ad hoc dans le relevé de notes du CFC.
-- [tab] <sup>5</sup> Les candidats qui ne remplissent ni les exigences requises pour l’obtention du CFC ni celles pour l’obtention de la maturité professionnelle peuvent répéter la procédure de qualification avec examen final et l’examen de maturité professionnelle ou seulement la procédure de qualification avec examen final.
+- c. deuxième langue étrangère: troisième langue/anglais (remplace l’art. 22, al. 4, let. b, ch. 3)[^27];
+- d. économie et société I (E&S I): moyenne, arrondie à la première décimale, des notes d’examen «finances et comptabilité» et «économie et droit» (remplace l’art. 22, al. 4, let. b, ch. 5)[^28];
+- e. économie et société II (E&S II): moyenne, arrondie à la première décimale, des notes d’école «finances et comptabilité» et «économie et droit» (remplace l’art. 22, al. 4, let. b, ch. 6)[^29].
 
-# Section 12 Commission suisse pour le développement professionnel et la qualité <br>de la formation des employés de commerce CFC
+<sup>3</sup> Pour le travail autonome, l’obtention du CFC repose sur la note du travail interdisciplinaire centré sur un projet selon le programme d’études cadre pour la maturité professionnelle (remplace l’art. 22, al. 4, let. b, ch. 7)[^30].
+
+<sup>4</sup> Les notes basées sur l’enseignement ou sur les examens finals de maturité professionnelle sont indiquées de manière ad hoc dans le relevé de notes du CFC.
+
+<sup>5</sup> Les candidats qui ne remplissent ni les exigences requises pour l’obtention du CFC ni celles pour l’obtention de la maturité professionnelle peuvent répéter la procédure de qualification avec examen final et l’examen de maturité professionnelle ou seulement la procédure de qualification avec examen final.
+
+# Section 12 Commission suisse pour le développement professionnel et la qualité de la formation des employés de commerce CFC
 
 ###### Art. 45 Composition de la commission
 
@@ -681,7 +691,7 @@ La Commission suisse pour le développement professionnel et la qualité de la f
 - c. un représentant de la Conférence des directeurs d’écoles de commerce suisses (CDECS);
 - d. un représentant de l’association «Verband Schweizerischer Handelsschulen» (VSH);
 - e. un représentant de la Société suisse des employés de commerce (SEC Suisse);
-- f. au moins un représentant de la Conférence suisse des offices de la formation professionnelle (CSFP)[^25];
+- f. au moins un représentant de la Conférence suisse des offices de la formation professionnelle (CSFP)[^31];
 - g. un à deux représentants du corps des enseignants spécialisés;
 - h. au moins un représentant de la Confédération.
 
@@ -691,7 +701,7 @@ La Commission suisse pour le développement professionnel et la qualité de la f
 
 <sup>4</sup>
 
-En sa qualité de commission consultative de l’organisation du monde du travail compétente, elle est chargée des tâches suivantes[^26]:
+En sa qualité de commission consultative de l’organisation du monde du travail compétente, elle est chargée des tâches suivantes[^32]:
 
 - a. examiner régulièrement, au moins tous les 5 ans, l’ordonnance et le plan de formation en fonction des développements économiques, technologiques, écologiques et didactiques. Intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale;
 - b. demander à l’organisation du monde du travail compétente de proposer au SEFRI des modifications de l’ordonnance, pour autant que les développements constatés requièrent une adaptation de cette dernière;
@@ -706,7 +716,7 @@ En sa qualité de commission consultative de l’organisation du monde du travai
 
 ###### Art. 46 Branches de formation et d’examens commerciales reconnues
 
-<sup>1</sup> Le SEFRI reconnaît les branches de formation et d’examens commerciales à la demande de l’organisation du monde du travail compétente et après audition des cantons[^27].
+<sup>1</sup> Le SEFRI reconnaît les branches de formation et d’examens commerciales à la demande de l’organisation du monde du travail compétente et après audition des cantons[^33].
 
 <sup>2</sup> Les branches de formation et d’examens commerciales reconnues sont les organes responsables des cours interentreprises. Elles sont également responsables de la transmission des connaissances spécifiques à la branche ainsi que de l’intégration de ces dernières dans l’examen pratique.
 
@@ -728,7 +738,7 @@ Sont abrogés:
 - f. les directives du 4 juin 2004 sur la procédure de qualification pour les adultes;
 - g. les directives du 24 août 2006 pour l’organisation de la formation et de l’examen de fin d’apprentissage auprès des prestataires d’une formation initiale en école;
 - h. les directives du 26 novembre 2009 concernant l’organisation de la formation professionnelle initiale et de la procédure de qualification au sein des écoles de commerce;
-- i. le règlement concernant l’organisation des examens de fin d’apprentissage d’employé-e de commerce du 9 décembre 2003[^28].
+- i. le règlement concernant l’organisation des examens de fin d’apprentissage d’employé-e de commerce du 9 décembre 2003[^34].
 
 ###### Art. 48 Dispositions transitoires
 
@@ -742,9 +752,9 @@ Sont abrogés:
 
 <sup>5</sup> Les branches de formation et d’examens accréditées avant l’entrée en vigueur de la présente ordonnance restent accréditées jusqu’au 31 décembre 2016 pour la mise en œuvre du règlement du 24 janvier 2003 concernant l’apprentissage et l’examen de fin d’apprentissage d’employé de commerce/employée de commerce.
 
-<sup>6</sup> La procédure de qualification avec validation des acquis se fonde sur l’ancien droit jusqu’au 31 décembre 2015[^29].
+<sup>6</sup> La procédure de qualification avec validation des acquis se fonde sur l’ancien droit jusqu’au 31 décembre 2015[^35].
 
-<sup>7</sup> Si elles en font la demande, les personnes qui remettent de nouveau leur dossier jusqu’au 31 décembre 2020 pour la procédure de qualification avec validation des acquis en vertu de l’al. 6 verront leurs prestations appréciées selon l’ancien droit[^30].
+<sup>7</sup> Si elles en font la demande, les personnes qui remettent de nouveau leur dossier jusqu’au 31 décembre 2020 pour la procédure de qualification avec validation des acquis en vertu de l’al. 6 verront leurs prestations appréciées selon l’ancien droit[^36].
 
 ###### Art. 49 Reconnaissance des titres acquis selon l’ancien droit
 
@@ -758,39 +768,45 @@ Les personnes qui ont valablement obtenu le titre d’«employée de commerce qu
 
 <sup>3</sup> Les dispositions relatives au certificat et au titre (art. 43 à 44) entrent en vigueur le 1<sup>er</sup> janvier 2015.
 
-- [tab] <sup>4</sup> Les modifications du 4 décembre 2014 entrent en vigueur le 1<sup>er</sup><sup></sup>janvier 2015[^31].
+<sup>4</sup> Les modifications du 4 décembre 2014 entrent en vigueur le 1<sup>er</sup><sup></sup>janvier 2015[^37].
 
-<sup>5</sup> Les modifications du 4 décembre 2014 relatives aux articles 29, 32 et 44 ne s’appliquent qu’aux personnes qui ont commencé leur formation après le 1<sup>er</sup> janvier 2015[^32].
+<sup>5</sup> Les modifications du 4 décembre 2014 relatives aux articles 29, 32 et 44 ne s’appliquent qu’aux personnes qui ont commencé leur formation après le 1<sup>er</sup> janvier 2015[^38].
 
-[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-[^2]: RS 412.10
-[^3]: RS 412.101
-[^4]: Version du 4 décembre 2014, en vigueur depuis le 1er janvier 2015.
-[^5]: RS 412.101.241
-[^6]: Version du 4 décembre 2014, en vigueur depuis le 1er janvier 2015.
-[^7]: Version du 4 décembre 2014, en vigueur depuis le 1er janvier 2015.
-[^8]: Version du 4 décembre 2014, en vigueur depuis le 1er janvier 2015.
-[^9]: Version du 4 décembre 2014, en vigueur depuis le 1er janvier 2015.
-[^10]: Abrogé le 4 décembre 2014, avec effet depuis le 1er janvier 2015.
-[^11]: Version du 4 décembre 2014, en vigueur depuis le 1er janvier 2015.
-[^12]: Version du 4 décembre 2014, en vigueur depuis le 1er janvier 2015.
-[^13]: Version du 4 décembre 2014, en vigueur depuis le 1er janvier 2015.
-[^14]: Version du 4 décembre 2014, en vigueur depuis le 1er janvier 2015.
-[^15]: Version du 4 décembre 2014, en vigueur depuis le 1er janvier 2015.
-[^16]: Version du 4 décembre 2014, en vigueur depuis le 1er janvier 2015.
-[^17]: Introduit le 4 décembre 2014, en vigueur depuis le 1er janvier 2015.
-[^18]: Version du 4 décembre 2014, en vigueur depuis le 1er janvier 2015.
-[^19]: Supprimé le 4 décembre 2014, en vigueur depuis le 1er janvier 2015.
-[^20]: Introduit le 4 décembre 2014, en vigueur depuis le 1er janvier 2015.
-[^21]: Version du 4 décembre 2014, en vigueur depuis le 1er janvier 2015.
-[^22]: Version du 4 décembre 2014, en vigueur depuis le 1er janvier 2015.
-[^23]: Version du 4 décembre 2014, en vigueur depuis le 1er janvier 2015.
-[^24]: Version du 4 décembre 2014, en vigueur depuis le 1er janvier 2015.
-[^25]: Version du 4 décembre 2014, en vigueur depuis le 1er janvier 2015.
-[^26]: Version du 4 décembre 2014, en vigueur depuis le 1er janvier 2015.
-[^27]: Version du 4 décembre 2014, en vigueur depuis le 1er janvier 2015.
-[^28]: Introduit le 4 décembre 2014, en vigueur depuis le 1er janvier 2015.
-[^29]: Version du 4 décembre 2014, en vigueur depuis le 1er janvier 2015.
-[^30]: Version du 4 décembre 2014, en vigueur depuis le 1er janvier 2015.
-[^31]: Introduit le 4 décembre 2014, en vigueur depuis le 1er janvier 2015.
-[^32]: Introduit le 4 décembre 2014, en vigueur depuis le 1er janvier 2015.
+[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^2]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^3]: RS 412.10
+[^4]: RS 412.101
+[^5]: Version du 4 déc. 2014, en vigueur depuis le 1er janv. 2015.
+[^6]: RS 412.101.241
+[^7]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2553).
+[^8]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2553).
+[^9]: Version du 4 déc. 2014, en vigueur depuis le 1er janv. 2015.
+[^10]: RS 412.103.1
+[^11]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2553).
+[^12]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2553).
+[^13]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2553).
+[^14]: Version du 4 déc. 2014, en vigueur depuis le 1er janv. 2015.
+[^15]: Version du 4 déc. 2014, en vigueur depuis le 1er janv. 2015.
+[^16]: Abrogé le 4 déc. 2014, avec effet depuis le 1er janv. 2015.
+[^17]: Version du 4 déc. 2014, en vigueur depuis le 1er janv. 2015.
+[^18]: Version du 4 déc. 2014, en vigueur depuis le 1er janv. 2015.
+[^19]: Version du 4 déc. 2014, en vigueur depuis le 1er janv. 2015.
+[^20]: Version du 4 déc. 2014, en vigueur depuis le 1er janv. 2015.
+[^21]: Version du 4 déc. 2014, en vigueur depuis le 1er janv. 2015.
+[^22]: Version du 4 déc. 2014, en vigueur depuis le 1er janv. 2015.
+[^23]: Introduit le 4 déc. 2014, en vigueur depuis le 1er janv. 2015.
+[^24]: Version du 4 déc. 2014, en vigueur depuis le 1er janv. 2015.
+[^25]: Supprimé le 4 déc. 2014, en vigueur depuis le 1er janv. 2015.
+[^26]: Introduit le 4 déc. 2014, en vigueur depuis le 1er janv. 2015.
+[^27]: Version du 4 déc. 2014, en vigueur depuis le 1er janv. 2015.
+[^28]: Version du 4 déc. 2014, en vigueur depuis le 1er janv. 2015.
+[^29]: Version du 4 déc. 2014, en vigueur depuis le 1er janv. 2015.
+[^30]: Version du 4 déc. 2014, en vigueur depuis le 1er janv. 2015.
+[^31]: Version du 4 déc. 2014, en vigueur depuis le 1er janv. 2015.
+[^32]: Version du 4 déc. 2014, en vigueur depuis le 1er janv. 2015.
+[^33]: Version du 4 déc. 2014, en vigueur depuis le 1er janv. 2015.
+[^34]: Introduit le 4 déc. 2014, en vigueur depuis le 1er janv. 2015.
+[^35]: Version du 4 déc. 2014, en vigueur depuis le 1er janv. 2015.
+[^36]: Version du 4 déc. 2014, en vigueur depuis le 1er janv. 2015.
+[^37]: Introduit le 4 déc. 2014, en vigueur depuis le 1er janv. 2015.
+[^38]: Introduit le 4 déc. 2014, en vigueur depuis le 1er janv. 2015.
