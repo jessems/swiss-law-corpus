@@ -3,1557 +3,515 @@ jurisdiction: "SO"
 number: "414.113"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/79325/de"
+version: "2017-05-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.113/versions/4585/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15979"
-format: "pdf"
+format: "lexwork"
 ---
 
 414.113
-Mittelschulverordnung*
-Vom 10. Dezember 2001 (Stand 1. August 2013)
+
+Mittelschulverordnung\*
+
+Vom 10.12.2001 (Stand 01.05.2017)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf die §§ 3 und 29 Absatz 2 des Gesetzes über die Kantonsschule
-Solothurn vom 29. August 1909 1), § 3 des Gesetzes über die Kantonsschule
-Olten vom 26. Mai 19632) und § 14 des Gesetzes über die Organisation des
-Regierungsrates und der Verwaltung (Regierungs- und Verwaltungsorganisationsgesetz RVOG) vom 7. Februar 19993)
+
+gestützt auf die §§ 3 und 29 Absatz 2 des Gesetzes über die Kantonsschule Solothurn vom 29. August 1909[^1], § 3 des Gesetzes über die Kantonsschule Olten vom 26. Mai 1963[^2] und § 14 des Gesetzes über die Organisation des Regierungsrates und der Verwaltung (Regierungs- und Verwaltungsorganisationsgesetz RVOG) vom 7. Februar 1999[^3]
+
 beschliesst:
 
-1. Führung und Organisation der Mittelschulen*
-§ 1
-Organe
-1
-Die Mittelschulen in Solothurn und Olten (Kantonsschule Solothurn beziehungsweise Kantonsschule Olten) bilden je eine selbständige Schule mit
-eigener Leitungsstruktur.
-2
-Mit der Leitung werden beauftragt:*
-a)*
-die Rektorate;
-b)* die Schulleitungen;
-c)*
-die Abteilungsleitungen;
-d)
-die Lehrer- und Lehrerinnenkonferenzen;
-e)*
-die Maturitätskommission.
-f)*
-…
-3
-Zur übergeordneten Führung und Koordination der Mittelschulen wird
-eine Mittelschulkonferenz eingesetzt.
-§ 2*
-Rektorat*
-1
-Der Rektor oder die Rektorin:*
-a)*
-trägt die Gesamtverantwortung für die Schule und hat die entsprechenden Entscheidungskompetenzen;
-b)* ist für die Erfüllung des Leistungsauftrages und die Einhaltung des
-Globalbudgets verantwortlich;
-c)*
-vertritt die Schule gegen aussen.
-2
-…*
+# 1. Führung und Organisation der Mittelschulen\*
 
-1)
-2)
-3)
+###### § 1 Organe
 
-BGS 414.111.
-BGS 414.115.
-BGS 122.111.
+<sup>1</sup> Die Mittelschulen in Solothurn und Olten (Kantonsschule Solothurn beziehungsweise Kantonsschule Olten) bilden je eine selbständige Schule mit eigener Leitungsstruktur.
+
+<sup>2</sup> Mit der Leitung werden beauftragt:\*
+
+- a)\* die Rektorate;
+- b)\* die Schulleitungen;
+- c)\* die Abteilungsleitungen;
+- d) die Lehrer- und Lehrerinnenkonferenzen;
+- e)\* die Maturitätskommission.
+- f)\* …
+
+<sup>3</sup> Zur übergeordneten Führung und Koordination der Mittelschulen wird eine Mittelschulkonferenz eingesetzt.
+
+###### § 2\* Rektorat\*
+
+<sup>1</sup> Der Rektor oder die Rektorin:\*
+
+- a)\* trägt die Gesamtverantwortung für die Schule und hat die entsprechenden Entscheidungskompetenzen;
+- b)\* ist für die Erfüllung des Leistungsauftrages und die Einhaltung des Globalbudgets verantwortlich;
+- c)\* vertritt die Schule gegen aussen.
+
+<sup>2</sup> …\*
+
+<sup>3</sup> Im Rahmen der Öffentlichkeitsarbeit kann das Rektorat Personendaten wie Name, Vorname und Wohnort von Schülerinnen und Schülern in geeigneter Form in den Jahresberichten (Kantimagazin) und weiteren Medien veröffentlichen.\*
+
+###### § 3 Schulleitung\*
+
+<sup>1</sup> Der Rektor oder die Rektorin, die Konrektoren und Konrektorinnen und der Leiter oder die Leiterin Dienste bilden zusammen die Schulleitung; diese wird vom Rektor oder von der Rektorin geführt. \*
+
+<sup>2</sup> Ihr obliegen insbesondere folgende Aufgaben und Befugnisse:
+
+- a) Führung der Schule in pädagogischer, personeller, organisatorischer, administrativer und finanzieller Hinsicht;
+- b) Führung der Ausbildungsgänge gemäss der Gesetzgebung von Bund und Kanton;
+- c)\* Weiterentwicklung der Schule.
+- d)\* …
+- e)\* …
+- f)\* …
+- g)\* …
+
+<sup>3</sup> …\*
+
+<sup>4</sup> Die Führungsstruktur sowie die Zuordnung der Führungsaufgaben bedarf der Genehmigung durch das Departement.\*
+
+<sup>5</sup> Das Departement kann der Schulleitung weitere Aufgaben übertragen.\*
+
+<sup>6</sup> Die Schulleitung entscheidet konsensual. Bei Dissens entscheidet der Rektor oder die Rektorin.\*
+
+###### § 4\* …
+
+###### § 5 Abteilungen\*
+
+<sup>1</sup> Abteilungen sind das Gymnasium (gymnasiale Maturitätsschule), die Sekundarschule P (Progymnasium), die Fachmittelschule und die Dienste.\*
+
+<sup>2</sup> Das Gymnasium kann weiter gegliedert werden.\*
+
+<sup>3</sup> Für die Führung der Abteilungen und zur Unterstützung des Rektorats werden Konrektoren und Konrektorinnen sowie der Leiter oder die Leiterin Dienste eingesetzt.\*
+
+<sup>4</sup> …\*
+
+###### § 6\* …
+
+###### § 7 Konferenzen\*
+
+<sup>1</sup> In den Schulen bestehen folgende Konferenzen:\*
+
+- a)\* Gesamtkonferenz;
+- b)\* Abteilungskonferenz;
+- c)\* Klassenkonferenz;
+- d)\* Prüfungskonferenz;
+- e)\* Fachschaftskonferenz.
+
+<sup>2</sup> …\*
+
+<sup>3</sup> …\*
+
+<sup>4</sup> …\*
+
+<sup>5</sup> …\*
+
+<sup>6</sup> …\*
+
+###### § 7<sup>bis</sup>\* Gesamtkonferenz
+
+<sup>1</sup> Alle an der Schule unterrichtenden Lehrpersonen sowie eine Vertretung der Schüler und Schülerinnen bilden die Gesamtkonferenz.
+
+<sup>2</sup> Die Gesamtkonferenz wird vom Rektor oder von der Rektorin geleitet.
+
+<sup>3</sup> Sie kann zu gesamtschulischen Fragen der Pädagogik sowie der Schulentwicklung und Schulführung Stellung nehmen.
+
+###### § 7<sup>ter</sup>\* Abteilungskonferenz
+
+<sup>1</sup> Die an einer Abteilung tätigen Lehrpersonen bilden die Abteilungskonferenz.
+
+<sup>2</sup> Die Abteilungskonferenz wird vom zuständigen Konrektor oder von der zuständigen Konrektorin geleitet.
+
+<sup>3</sup> Sie kann insbesondere zu abteilungsspezifischen Fragen Stellung nehmen.
+
+###### § 7<sup>quater</sup>\* Klassenkonferenz
+
+<sup>1</sup> Die an einer Klasse unterrichtenden Lehrpersonen bilden die Klassenkonferenz.
+
+<sup>2</sup> Die Klassenkonferenz wird vom zuständigen Konrektor oder von der zuständigen Konrektorin geleitet.
+
+<sup>3</sup> Sie beschliesst über Promotionen und stellt entsprechende Anträge.
+
+###### § 7<sup>quinquies</sup>\* Prüfungskonferenz
+
+<sup>1</sup> Die an einer Aufnahmeprüfung beteiligten Lehrpersonen bilden die Prüfungskonferenz.
+
+<sup>2</sup> Die Schulleitung bestimmt deren Leitung.
+
+<sup>3</sup> Die Prüfungskonferenz beschliesst über Aufnahmen und stellt entsprechende Anträge.
+
+###### § 7<sup>sexies</sup>\* Fachschaftskonferenz
+
+<sup>1</sup> Die Lehrpersonen eines Fachs bilden die Fachschaftskonferenz.
+
+<sup>2</sup> Die Schulleitung bestimmt deren Leitung.
+
+<sup>3</sup> Die Fachschaftskonferenz kann zu fachspezifischen Fragen Stellung nehmen.
+
+###### § 8\* …
+
+###### § 9 Maturitätskommission\*
+
+<sup>1</sup> Der Regierungsrat wählt die Mitglieder der Maturitätskommission, bestehend aus:\*
+
+- a)\* höchstens 16 Fachexperten oder Fachexpertinnen, die als Ressortleitende ein oder mehrere Unterrichtsfächer betreuen;
+- b)\* den Rektoraten (von Amtes wegen);
+- c)\* einer Vertretung des Amtes (von Amtes wegen).
+
+<sup>2</sup> Die Amtsdauer der Mitglieder beträgt vier Jahre.\*
+
+<sup>3</sup> Die Kommission konstituiert sich selbst.\*
+
+###### § 10 Aufgaben und Befugnisse der Maturitätskommission
+
+<sup>1</sup> Die Maturitätskommission hat insbesondere folgende Aufgaben und Befugnisse:
+
+- a)\* Sie übt zusammen mit weiteren Fachexperten und Fachexpertinnen die Aufsicht über die Maturitätsprüfungen aus;
+- b)\* sie setzt die Ergebnisse der Maturitätsprüfungen fest und entscheidet über die Erteilung der Maturität; sie kann dafür Ausschüsse bilden;
+- c)\* sie beurteilt die Lehrgänge mit Blick auf die in den Lehrplänen festgelegten Anforderungen und wertet die ihr von den Fachexperten und Fachexpertinnen zukommenden Rückmeldungen über die Prüfungsqualität aus;
+- d)\* sie stellt vergleichbare Qualitätsanforderungen an beiden Mittelschulen sicher;
+- e)\* sie teilt die Ressorts zu.
+
+<sup>2</sup> Das Departement kann der Maturitätskommission grundsätzliche Fragen aus dem Mittelschulbereich zur Stellungnahme unterbreiten.\*
+
+###### § 10<sup>bis</sup>\* Aufgaben der Ressortleitenden der Maturitätskommission
+
+<sup>1</sup> Die Ressortleitenden der Maturitätskommission sind insbesondere zuständig für
+
+- a) die Sicherstellung eines einheitlichen Prüfungsniveaus und Prüfungsverfahrens an den einzelnen Schulen nach den Vorgaben des Departementes;
+- b) die Genehmigung der Aufgaben für die schriftlichen Prüfungen;
+- c) die Berichterstattung über den Verlauf der Prüfungen zu Handen der Maturitätskommission.
+
+###### § 11 Weitere Fachexperten und Fachexpertinnen\*
+
+<sup>1</sup> Die Schulleitung setzt zur Unterstützung weitere Fachexperten und Fachexpertinnen ein.\*
+
+<sup>2</sup> Diese versammeln sich periodisch mit der Ressortleitung zur Koordination von Fragen im Zusammenhang mit den Prüfungsinhalten und dem Prüfungsverfahren.\*
+
+###### § 12\* Aufgaben und Befugnisse der weiteren Fachexperten und Fachexpertinnen\*
+
+<sup>1</sup> Die weiteren Fachexperten und Fachexpertinnen haben insbesondere folgende Aufgaben und Befugnisse:\*
+
+- a)\* Sie genehmigen auf Vorschlag der Fachlehrpersonen die Themen für die mündlichen und mündlich-praktischen Maturitätsprüfungen;
+- b)\* sie beurteilen mit den prüfenden Fachlehrpersonen zu Handen der Maturitätskommission die Leistungen an den mündlichen Maturitätsprüfungen;
+- c)\* sie besuchen den Unterricht und beraten und unterstützen die Lehrpersonen.
+- d)\* …
+
+###### § 13\* …
+
+###### § 14 Mittelschulkonferenz
+
+<sup>1</sup> Die Rektoren oder Rektorinnen der Mittelschulen bilden zusammen mit dem Amt die Mittelschulkonferenz; diese wird vom Amt geleitet.\*
+
+<sup>2</sup> Ihr obliegt die Behandlung von und die Beschlussfassung zu schulübergreifenden Fragen.
+
+<sup>3</sup> Sie koordiniert und pflegt die Verbindungen zu den abgebenden und zu den weiterführenden Schulen.\*
+
+<sup>4</sup> Dem Departement dient sie als Konsultativorgan.\*
+
+###### § 15 Dienste
+
+<sup>1</sup> Die Dienste bestehen aus dem gesamten administrativen und technischen Personal einer Schule.
+
+<sup>2</sup> Zu den Aufgaben gehören namentlich die Ressourcenbewirtschaftung sowie der administrative und technische Support für die ganze Schule.
+
+###### § 16 Ausführungsbestimmungen
+
+<sup>1</sup> Das zuständige Departement kann im Rahmen der gesetzlichen Kompetenzen ergänzende Ausführungsbestimmungen erlassen.
+
+###### § 17\* …
+
+# 2. …\*
+
+###### § 17<sup>bis</sup>\* …
+
+###### § 17<sup>ter</sup>\* …
+
+# 3. Übergangs- und Schlussbestimmungen\*
+
+###### § 18 Aufhebung geltenden Rechts
+
+<sup>1</sup> Mit Inkrafttreten dieser Verordnung werden alle mit ihr in Widerspruch stehenden Erlasse aufgehoben, insbesondere werden aufgehoben:
+
+- a) Die Verordnung über die Pflichtstundenzahl und Honorierung der Schulleitungen der Kantonsschulen Solothurn und Olten vom 19. Juni 1970[^4].
+- b) Das Reglement des Erziehungsdepartementes über die Anrechnung und Entschädigung von zusätzlichen Arbeiten der Lehrkräfte an den Kantonsschulen vom 13. Juli 1976[^5].
+- c) Der Regierungsratsbeschluss betreffend Neuordnung der Leitung der Kantonsschulen vom 19. Mai 1964[^6].
+- d) Der Regierungsratsbeschluss betreffend Organisation der Kantonsschule Olten vom 28. März 1969[^7].
+- e) Der Regierungsratsbeschluss betreffend Schaffung eines dritten Rektorates an der Kantonsschule Olten vom 22. Januar 1975[^8].
+- f) Der Regierungsratsbeschluss betreffend Neuordnung der Leitung der Mittelschulen im Kanton Solothurn vom 19. Juni 1970[^9].
+- g) Der Regierungsratsbeschluss betreffend Pflichtenheft für den Präsidenten der Rektorenkonferenz der Kantonsschule Solothurn vom 13. März 1964[^10].
+- h) Der Regierungsratsbeschluss betreffend Pflichtenheft für die Rektoren der Kantonsschule Solothurn vom 13. März 1964[^11].
+- i) Der Regierungsratsbeschluss betreffend Pflichtenheft für die Rektoren der Kantonsschule Olten vom 1. Mai 1964[^12].
+- j) Das Reglement des Erziehungs-Departementes betreffend Stellenbeschreibung für die Prorektoren der Mittelschulen vom 1. Juli 1970[^13].
+- k) Die Verordnung über Zuständigkeit zur Einsetzung von Stellvertretern an den Kantonsschulen vom 14. Januar 1977[^14].
+- l) Die Verordnung über die Erteilung der Maturität vom 22. Dezember 1987[^15].
+- m) Die Verordnung über Schulreisen an der Kantonsschule Solothurn vom 22. März 1977[^16].
+- n) Die Stundentafel für die Handelsschule Solothurn vom 1. Juli 1994[^17].
+- o) Die Stundentafel für die Handelsschule Olten vom 1. Juli 1994[^18].
+- p) Die Stundentafel für das Wirtschaftsgymnasium Solothurn vom 1. Juli 1994[^19].
+- q) Die Stundentafel für das Wirtschaftsgymnasium Olten vom 1. Juli 1994[^20].
+- r) Die Stundentafel für die Oberrealschule Solothurn vom 1. Juli 1994[^21].
+- s) Die Stundentafel für die Oberrealschule Olten vom 1. Juli 1994[^22].
+- t) Die Stundentafel für die Diplommittelschule Solothurn vom 1. Juli 1994[^23].
+- u) Die Stundentafel für die Diplommittelschule Olten vom 1. Juli 1994[^24].
+- v) Die Stundentafel für die Verkehrsschule Olten vom 26. Juni 1995[^25].
+- w) Die Stundentafel für das Arbeitslehrerinnenseminar Solothurn vom 1. Juli 1994[^26].
+- x) Die Stundentafel für das Gymnasium Solothurn vom 1. Juli 1994[^27].
+- y) Die Stundentafel für das Gymnasium Olten vom 1. Juli 1994[^28].
+
+###### § 19 Änderung bestehender Erlasse
+
+<sup>1</sup> Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
+
+###### § 20 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt auf den 1. August 2002 in Kraft. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
+
+Die Einspruchsfrist ist am 21. Februar 2002 unbenutzt abgelaufen.
+
+Publiziert im Amtsblatt vom 1. März 2002.
 
 GS 96, 243
 
-1
-
-414.113
-§ 3
-Schulleitung*
-1
-Der Rektor oder die Rektorin, die Konrektoren und Konrektorinnen und
-der Leiter oder die Leiterin Dienste bilden zusammen die Schulleitung; diese wird vom Rektor oder von der Rektorin geführt. *
-2
-Ihr obliegen insbesondere folgende Aufgaben und Befugnisse:
-a)
-Führung der Schule in pädagogischer, personeller, organisatorischer,
-administrativer und finanzieller Hinsicht;
-b)
-Führung der Ausbildungsgänge gemäss der Gesetzgebung von Bund
-und Kanton;
-c)*
-Weiterentwicklung der Schule.
-d)*
-…
-e)*
-…
-f)*
-…
-g)*
-…
-3
-…*
-4
-Die Führungsstruktur sowie die Zuordnung der Führungsaufgaben bedarf
-der Genehmigung durch das Departement.*
-5
-Das Departement kann der Schulleitung weitere Aufgaben übertragen.*
-6
-Die Schulleitung entscheidet konsensual. Bei Dissens entscheidet der Rektor oder die Rektorin.*
-§ 4*
-
-…
-
-§ 5
-Abteilungen*
-1
-Abteilungen sind das Gymnasium (gymnasiale Maturitätsschule), die Sekundarschule P (Progymnasium), die Fachmittelschule und die Dienste.*
-2
-Das Gymnasium kann weiter gegliedert werden.*
-3
-Für die Führung der Abteilungen und zur Unterstützung des Rektorats
-werden Konrektoren und Konrektorinnen sowie der Leiter oder die Leiterin Dienste eingesetzt.*
-4
-…*
-§ 6*
-
-…
-
-§ 7
-Konferenzen*
-1
-In den Schulen bestehen folgende Konferenzen:*
-a)*
-Gesamtkonferenz;
-b)*
-Abteilungskonferenz;
-c)*
-Klassenkonferenz;
-d)*
-Prüfungskonferenz;
-e)*
-Fachschaftskonferenz.
-2
-…*
-3
-…*
-4
-…*
-5
-…*
-6
-…*
-
-2
-
-414.113
-§ 7bis* Gesamtkonferenz
-1
-Alle an der Schule unterrichtenden Lehrpersonen sowie eine Vertretung
-der Schüler und Schülerinnen bilden die Gesamtkonferenz.
-2
-Die Gesamtkonferenz wird vom Rektor oder von der Rektorin geleitet.
-3
-Sie kann zu gesamtschulischen Fragen der Pädagogik sowie der Schulentwicklung und Schulführung Stellung nehmen.
-§ 7ter* Abteilungskonferenz
-1
-Die an einer Abteilung tätigen Lehrpersonen bilden die Abteilungskonferenz.
-2
-Die Abteilungskonferenz wird vom zuständigen Konrektor oder von der
-zuständigen Konrektorin geleitet.
-3
-Sie kann insbesondere zu abteilungsspezifischen Fragen Stellung nehmen.
-§ 7quater* Klassenkonferenz
-1
-Die an einer Klasse unterrichtenden Lehrpersonen bilden die Klassenkonferenz.
-2
-Die Klassenkonferenz wird vom zuständigen Konrektor oder von der zuständigen Konrektorin geleitet.
-3
-Sie beschliesst über Promotionen und stellt entsprechende Anträge.
-§ 7quinquies* Prüfungskonferenz
-1
-Die an einer Aufnahmeprüfung beteiligten Lehrpersonen bilden die Prüfungskonferenz.
-2
-Die Schulleitung bestimmt deren Leitung.
-3
-Die Prüfungskonferenz beschliesst über Aufnahmen und stellt entsprechende Anträge.
-§ 7sexies* Fachschaftskonferenz
-1
-Die Lehrpersonen eines Fachs bilden die Fachschaftskonferenz.
-2
-Die Schulleitung bestimmt deren Leitung.
-3
-Die Fachschaftskonferenz kann zu fachspezifischen Fragen Stellung nehmen.
-§ 8*
-
-…
-
-§ 9
-Maturitätskommission*
-1
-Der Regierungsrat wählt die Mitglieder der Maturitätskommission, bestehend aus:*
-a)*
-höchstens 16 Fachexperten oder Fachexpertinnen, die als Ressortleitende ein oder mehrere Unterrichtsfächer betreuen;
-b)* den Rektoraten (von Amtes wegen);
-c)*
-einer Vertretung des Amtes (von Amtes wegen).
-2
-Die Amtsdauer der Mitglieder beträgt vier Jahre.*
-3
-Die Kommission konstituiert sich selbst.*
-
-3
-
-414.113
-§ 10
-Aufgaben und Befugnisse der Maturitätskommission
-1
-Die Maturitätskommission hat insbesondere folgende Aufgaben und Befugnisse:
-a)*
-Sie übt zusammen mit weiteren Fachexperten und Fachexpertinnen
-die Aufsicht über die Maturitätsprüfungen aus;
-b)*
-sie setzt die Ergebnisse der Maturitätsprüfungen fest und entscheidet über die Erteilung der Maturität; sie kann dafür Ausschüsse bil den;
-c)*
-sie beurteilt die Lehrgänge mit Blick auf die in den Lehrplänen festgelegten Anforderungen und wertet die ihr von den Fachexperten
-und Fachexpertinnen zukommenden Rückmeldungen über die Prüfungsqualität aus;
-d)*
-sie stellt vergleichbare Qualitätsanforderungen an beiden Mittelschulen sicher;
-e)*
-sie teilt die Ressorts zu.
-2
-Das Departement kann der Maturitätskommission grundsätzliche Fragen
-aus dem Mittelschulbereich zur Stellungnahme unterbreiten.*
-§ 10bis* Aufgaben der Ressortleitenden der Maturitätskommission
-1
-Die Ressortleitenden der Maturitätskommission sind insbesondere zuständig für
-a)
-die Sicherstellung eines einheitlichen Prüfungsniveaus und Prüfungsverfahrens an den einzelnen Schulen nach den Vorgaben des Departementes;
-b)
-die Genehmigung der Aufgaben für die schriftlichen Prüfungen;
-c)
-die Berichterstattung über den Verlauf der Prüfungen zu Handen
-der Maturitätskommission.
-§ 11
-Weitere Fachexperten und Fachexpertinnen*
-1
-Die Schulleitung setzt zur Unterstützung weitere Fachexperten und Fachexpertinnen ein.*
-2
-Diese versammeln sich periodisch mit der Ressortleitung zur Koordination
-von Fragen im Zusammenhang mit den Prüfungsinhalten und dem Prüfungsverfahren.*
-§ 12*
-
-Aufgaben und Befugnisse der weiteren Fachexperten und
-Fachexpertinnen*
-1
-Die weiteren Fachexperten und Fachexpertinnen haben insbesondere folgende Aufgaben und Befugnisse:*
-a)*
-Sie genehmigen auf Vorschlag der Fachlehrpersonen die Themen für
-die mündlichen und mündlich-praktischen Maturitätsprüfungen;
-b)*
-sie beurteilen mit den prüfenden Fachlehrpersonen zu Handen der
-Maturitätskommission die Leistungen an den mündlichen Maturitätsprüfungen;
-c)*
-sie besuchen den Unterricht und beraten und unterstützen die Lehrpersonen.
-d)*
-…
-§ 13*
-4
-
-…
-
-414.113
-§ 14
-Mittelschulkonferenz
-1
-Die Rektoren oder Rektorinnen der Mittelschulen bilden zusammen mit
-dem Amt die Mittelschulkonferenz; diese wird vom Amt geleitet.*
-2
-Ihr obliegt die Behandlung von und die Beschlussfassung zu schulübergreifenden Fragen.
-3
-Sie koordiniert und pflegt die Verbindungen zu den abgebenden und zu
-den weiterführenden Schulen.*
-4
-Dem Departement dient sie als Konsultativorgan.*
-§ 15
-Dienste
-1
-Die Dienste bestehen aus dem gesamten administrativen und technischen
-Personal einer Schule.
-2
-Zu den Aufgaben gehören namentlich die Ressourcenbewirtschaftung sowie der administrative und technische Support für die ganze Schule.
-§ 16
-Ausführungsbestimmungen
-1
-Das zuständige Departement kann im Rahmen der gesetzlichen Kompetenzen ergänzende Ausführungsbestimmungen erlassen.
-§ 17*
-
-…
-
-2. …*
-§ 17bis* …
-§ 17ter* …
-
-3. Übergangs- und Schlussbestimmungen*
-§ 18
-Aufhebung geltenden Rechts
-1
-Mit Inkrafttreten dieser Verordnung werden alle mit ihr in Widerspruch
-stehenden Erlasse aufgehoben, insbesondere werden aufgehoben:
-a)
-Die Verordnung über die Pflichtstundenzahl und Honorierung der
-Schulleitungen der Kantonsschulen Solothurn und Olten vom
-19. Juni 19701).
-b)
-Das Reglement des Erziehungsdepartementes über die Anrechnung
-und Entschädigung von zusätzlichen Arbeiten der Lehrkräfte an den
-Kantonsschulen vom 13. Juli 19762).
-c)
-Der Regierungsratsbeschluss betreffend Neuordnung der Leitung
-der Kantonsschulen vom 19. Mai 19643).
-d)
-Der Regierungsratsbeschluss betreffend Organisation der Kantonsschule Olten vom 28. März 19694).
-1)
-2)
-3)
-4)
-
-BGS 126.515.823.
-BGS 126.515.824.21.
-BGS 414.211.
-BGS 414.211.11.
-
-5
-
-414.113
-e)
-f)
-g)
-h)
-i)
-j)
-k)
-l)
-m)
-n)
-o)
-p)
-q)
-r)
-s)
-t)
-u)
-v)
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
-10)
-11)
-12)
-13)
-14)
-15)
-16)
-17)
-18)
-
-6
-
-Der Regierungsratsbeschluss betreffend Schaffung eines dritten Rektorates an der Kantonsschule Olten vom 22. Januar 1975 1).
-Der Regierungsratsbeschluss betreffend Neuordnung der Leitung
-der Mittelschulen im Kanton Solothurn vom 19. Juni 1970 2).
-Der Regierungsratsbeschluss betreffend Pflichtenheft für den Präsidenten der Rektorenkonferenz der Kantonsschule Solothurn vom
-13. März 19643).
-Der Regierungsratsbeschluss betreffend Pflichtenheft für die Rektoren der Kantonsschule Solothurn vom 13. März 1964 4).
-Der Regierungsratsbeschluss betreffend Pflichtenheft für die Rektoren der Kantonsschule Olten vom 1. Mai 1964 5).
-Das Reglement des Erziehungs-Departementes betreffend Stellenbeschreibung für die Prorektoren der Mittelschulen vom 1. Juli 1970 6).
-Die Verordnung über Zuständigkeit zur Einsetzung von Stellvertretern an den Kantonsschulen vom 14. Januar 1977 7).
-Die Verordnung über die Erteilung der Maturität vom 22. Dezember
-19878).
-Die Verordnung über Schulreisen an der Kantonsschule Solothurn
-vom 22. März 19779).
-Die Stundentafel für die Handelsschule Solothurn vom 1. Juli 1994 10).
-Die Stundentafel für die Handelsschule Olten vom 1. Juli 1994 11).
-Die Stundentafel für das Wirtschaftsgymnasium Solothurn vom 1.
-Juli 199412).
-Die Stundentafel für das Wirtschaftsgymnasium Olten vom 1. Juli
-199413).
-Die Stundentafel für die Oberrealschule Solothurn vom 1. Juli
-199414).
-Die Stundentafel für die Oberrealschule Olten vom 1. Juli 1994 15).
-Die Stundentafel für die Diplommittelschule Solothurn vom 1. Juli
-199416).
-Die Stundentafel für die Diplommittelschule Olten vom 1. Juli
-199417).
-Die Stundentafel für die Verkehrsschule Olten vom 26. Juni 1995 18).
-BGS 414.211.12.
-BGS 414.212.
-BGS 414.215.1.
-BGS 414.216.1.
-BGS 414.216.4.
-BGS 414.217.1.
-BGS 414.32.
-BGS 414.471.
-BGS 414.694.1.
-BGS 414.611.
-BGS 414.611.1.
-BGS 414.611.2.
-BGS 414.611.3.
-BGS 414.612.
-BGS 414.612.1.
-BGS 414.613.
-BGS 414.613.1.
-BGS 414.614.2.
-
-414.113
-w)
-x)
-y)
-
-Die Stundentafel für das Arbeitslehrerinnenseminar Solothurn vom
-1. Juli 19941).
-Die Stundentafel für das Gymnasium Solothurn vom 1. Juli 1994 2).
-Die Stundentafel für das Gymnasium Olten vom 1. Juli 1994 3).
-
-§ 19
-Änderung bestehender Erlasse
-1
-Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
-§ 20
-Inkrafttreten
-1
-Diese Verordnung tritt auf den 1. August 2002 in Kraft. Vorbehalten
-bleibt das Einspruchsrecht des Kantonsrates.
-Die Einspruchsfrist ist am 21. Februar 2002 unbenutzt abgelaufen.
-Publiziert im Amtsblatt vom 1. März 2002.
-
-1)
-2)
-3)
-
-BGS 414.617.
-BGS 414.619.
-BGS 414.619.1.
-
-7
-
-414.113
-* Änderungstabelle - Nach Beschluss
-Beschluss
-18.05.2004
-18.05.2004
-18.05.2004
-18.05.2004
-25.04.2006
-25.04.2006
-25.04.2006
-25.04.2006
-25.04.2006
-25.04.2006
-25.04.2006
-25.04.2006
-25.04.2006
-25.04.2006
-25.04.2006
-25.04.2006
-06.09.2011
-06.09.2011
-06.09.2011
-
-Inkrafttreten
-01.08.2004
-01.08.2004
-01.08.2004
-01.08.2004
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.08.2012
-01.08.2012
-01.08.2012
-
-Element
-§ 1 Abs. 2, f)
-§ 5 Abs. 1
-§ 12
-§ 13
-Erlasstitel
-Titel 1.
-§ 1 Abs. 2, a)
-§2
-§4
-§ 7 Abs. 6
-§ 9 Abs. 1
-§ 14 Abs. 1
-Titel 2.
-§ 17bis
-§ 17ter
-Titel 3.
-§ 1 Abs. 2, a)
-§ 1 Abs. 2, c)
-§2
-
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-
-§ 2 Abs. 1
-§ 2 Abs. 1, a)
-§ 2 Abs. 1, b)
-§ 2 Abs. 1, c)
-§ 2 Abs. 2
-§3
-
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-
-§ 3 Abs. 1
-§ 3 Abs. 2, c)
-§ 3 Abs. 2, d)
-§ 3 Abs. 2, e)
-§ 3 Abs. 2, f)
-§ 3 Abs. 2, g)
-§ 3 Abs. 3
-§ 3 Abs. 4
-§ 3 Abs. 5
-§ 3 Abs. 6
-§4
-§5
-
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-
-§ 5 Abs. 1
-§ 5 Abs. 2
-§ 5 Abs. 3
-§ 5 Abs. 4
-§6
-§7
-
-06.09.2011
-06.09.2011
-
-01.08.2012
-01.08.2012
-
-§ 7 Abs. 1
-§ 7 Abs. 1, a)
-
-8
-
-Änderung
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-eingefügt
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-Sachüberschrift
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-Sachüberschrift
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-aufgehoben
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-Sachüberschrift
-geändert
-geändert
-eingefügt
-
-GS Fundstelle
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-
-414.113
-Beschluss
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-
-Inkrafttreten
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-
-Element
-§ 7 Abs. 1, b)
-§ 7 Abs. 1, c)
-§ 7 Abs. 1, d)
-§ 7 Abs. 1, e)
-§ 7 Abs. 2
-§ 7 Abs. 3
-§ 7 Abs. 4
-§ 7 Abs. 5
-§ 7 Abs. 6
-§ 7bis
-§ 7ter
-§ 7quater
-§ 7quinquies
-§ 7sexies
-§8
-§9
-
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-25.02.2013
-25.02.2013
-25.02.2013
-25.02.2013
-25.02.2013
-25.02.2013
-25.02.2013
-25.02.2013
-25.02.2013
-25.02.2013
-25.02.2013
-25.02.2013
-25.02.2013
-25.02.2013
-25.02.2013
-25.02.2013
-
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-
-§ 9 Abs. 1
-§ 9 Abs. 2
-§ 9 Abs. 3
-§ 10 Abs. 1, a)
-§ 10 Abs. 1, b)
-§ 10 Abs. 1, c)
-§ 10 Abs. 1, d)
-§ 10 Abs. 2
-§ 14 Abs. 1
-§ 14 Abs. 3
-§ 14 Abs. 4
-§ 17
-Titel 2.
-§ 17bis
-§ 17ter
-§ 1 Abs. 2
-§ 1 Abs. 2, a)
-§ 1 Abs. 2, b)
-§ 1 Abs. 2, e)
-§ 1 Abs. 2, f)
-§ 9 Abs. 1
-§ 9 Abs. 1, a)
-§ 9 Abs. 1, b)
-§ 9 Abs. 1, c)
-§ 10 Abs. 1, a)
-§ 10 Abs. 1, b)
-§ 10 Abs. 1, c)
-§ 10 Abs. 1, d)
-§ 10 Abs. 1, e)
-§ 10bis
-§ 11
-
-25.02.2013
-25.02.2013
-25.02.2013
-
-01.08.2013
-01.08.2013
-01.08.2013
-
-§ 11 Abs. 1
-§ 11 Abs. 2
-§ 12
-
-25.02.2013
-
-01.08.2013
-
-§ 12 Abs. 1
-
-Änderung
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-Sachüberschrift
-geändert
-geändert
-geändert
-Sachüberschrift
-geändert
-geändert
-
-GS Fundstelle
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-
-9
-
-414.113
-Beschluss
-25.02.2013
-25.02.2013
-25.02.2013
-25.02.2013
-25.02.2013
-
-10
-
-Inkrafttreten
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-
-Element
-§ 12 Abs. 1, a)
-§ 12 Abs. 1, b)
-§ 12 Abs. 1, c)
-§ 12 Abs. 1, d)
-§ 13
-
-Änderung
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-
-GS Fundstelle
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-
-414.113
-* Änderungstabelle - Nach Artikel
-Element
-Erlasstitel
-Titel 1.
-§ 1 Abs. 2
-§ 1 Abs. 2, a)
-§ 1 Abs. 2, a)
-§ 1 Abs. 2, a)
-§ 1 Abs. 2, b)
-§ 1 Abs. 2, c)
-§ 1 Abs. 2, e)
-§ 1 Abs. 2, f)
-§ 1 Abs. 2, f)
-§2
-§2
-
-Beschluss
-25.04.2006
-25.04.2006
-25.02.2013
-25.04.2006
-06.09.2011
-25.02.2013
-25.02.2013
-06.09.2011
-25.02.2013
-18.05.2004
-25.02.2013
-25.04.2006
-06.09.2011
-
-Inkrafttreten
-01.01.2007
-01.01.2007
-01.08.2013
-01.01.2007
-01.08.2012
-01.08.2013
-01.08.2013
-01.08.2012
-01.08.2013
-01.08.2004
-01.08.2013
-01.01.2007
-01.08.2012
-
-§ 2 Abs. 1
-§ 2 Abs. 1, a)
-§ 2 Abs. 1, b)
-§ 2 Abs. 1, c)
-§ 2 Abs. 2
-§3
-
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-
-§ 3 Abs. 1
-§ 3 Abs. 2, c)
-§ 3 Abs. 2, d)
-§ 3 Abs. 2, e)
-§ 3 Abs. 2, f)
-§ 3 Abs. 2, g)
-§ 3 Abs. 3
-§ 3 Abs. 4
-§ 3 Abs. 5
-§ 3 Abs. 6
-§4
-§4
-§5
-
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-25.04.2006
-06.09.2011
-06.09.2011
-
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.01.2007
-01.08.2012
-01.08.2012
-
-§ 5 Abs. 1
-§ 5 Abs. 1
-§ 5 Abs. 2
-§ 5 Abs. 3
-§ 5 Abs. 4
-§6
-§7
-
-18.05.2004
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-
-01.08.2004
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-
-§ 7 Abs. 1
-§ 7 Abs. 1, a)
-§ 7 Abs. 1, b)
-§ 7 Abs. 1, c)
-§ 7 Abs. 1, d)
-§ 7 Abs. 1, e)
-§ 7 Abs. 2
-
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-
-Änderung
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-Sachüberschrift
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-totalrevidiert
-aufgehoben
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-Sachüberschrift
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-
-GS Fundstelle
-GS 2013, 5
-GS 2011, 42
-GS 2013, 5
-GS 2013, 5
-GS 2011, 42
-GS 2013, 5
-GS 2013, 5
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-
-11
-
-414.113
-Element
-§ 7 Abs. 3
-§ 7 Abs. 4
-§ 7 Abs. 5
-§ 7 Abs. 6
-§ 7 Abs. 6
-§ 7bis
-§ 7ter
-§ 7quater
-§ 7quinquies
-§ 7sexies
-§8
-§9
-
-Beschluss
-06.09.2011
-06.09.2011
-06.09.2011
-25.04.2006
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-
-Inkrafttreten
-01.08.2012
-01.08.2012
-01.08.2012
-01.01.2007
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-
-§ 9 Abs. 1
-§ 9 Abs. 1
-§ 9 Abs. 1
-§ 9 Abs. 1, a)
-§ 9 Abs. 1, b)
-§ 9 Abs. 1, c)
-§ 9 Abs. 2
-§ 9 Abs. 3
-§ 10 Abs. 1, a)
-§ 10 Abs. 1, a)
-§ 10 Abs. 1, b)
-§ 10 Abs. 1, b)
-§ 10 Abs. 1, c)
-§ 10 Abs. 1, c)
-§ 10 Abs. 1, d)
-§ 10 Abs. 1, d)
-§ 10 Abs. 1, e)
-§ 10 Abs. 2
-§ 10bis
-§ 11
-
-25.04.2006
-06.09.2011
-25.02.2013
-25.02.2013
-25.02.2013
-25.02.2013
-06.09.2011
-06.09.2011
-06.09.2011
-25.02.2013
-06.09.2011
-25.02.2013
-06.09.2011
-25.02.2013
-06.09.2011
-25.02.2013
-25.02.2013
-06.09.2011
-25.02.2013
-25.02.2013
-
-01.01.2007
-01.08.2012
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2013
-01.08.2012
-01.08.2013
-01.08.2012
-01.08.2013
-01.08.2012
-01.08.2013
-01.08.2013
-01.08.2012
-01.08.2013
-01.08.2013
-
-§ 11 Abs. 1
-§ 11 Abs. 2
-§ 12
-§ 12
-
-25.02.2013
-25.02.2013
-18.05.2004
-25.02.2013
-
-01.08.2013
-01.08.2013
-01.08.2004
-01.08.2013
-
-§ 12 Abs. 1
-§ 12 Abs. 1, a)
-§ 12 Abs. 1, b)
-§ 12 Abs. 1, c)
-§ 12 Abs. 1, d)
-§ 13
-§ 13
-§ 14 Abs. 1
-§ 14 Abs. 1
-§ 14 Abs. 3
-§ 14 Abs. 4
-§ 17
-Titel 2.
-Titel 2.
-
-25.02.2013
-25.02.2013
-25.02.2013
-25.02.2013
-25.02.2013
-18.05.2004
-25.02.2013
-25.04.2006
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-25.04.2006
-06.09.2011
-
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2013
-01.08.2004
-01.08.2013
-01.01.2007
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.01.2007
-01.08.2012
-
-12
-
-Änderung
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-Sachüberschrift
-geändert
-geändert
-geändert
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-totalrevidiert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-
-GS Fundstelle
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2013, 5
-GS 2011, 42
-GS 2013, 5
-GS 2011, 42
-GS 2013, 5
-GS 2011, 42
-GS 2013, 5
-GS 2013, 5
-GS 2011, 42
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2013, 5
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-
-414.113
-Element
-§ 17bis
-§ 17bis
-§ 17ter
-§ 17ter
-Titel 3.
-
-Beschluss
-25.04.2006
-06.09.2011
-25.04.2006
-06.09.2011
-25.04.2006
-
-Inkrafttreten
-01.01.2007
-01.08.2012
-01.01.2007
-01.08.2012
-01.01.2007
-
-Änderung
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-
-GS Fundstelle
-GS 2011, 42
-GS 2011, 42
--
-
-13
+# \* Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 10.12.2001 | 01.08.2002 | Erlass | Erstfassung | GS 96, 243 |
+| 18.05.2004 | 01.08.2004 | § 1 Abs. 2, f) | geändert | - |
+| 18.05.2004 | 01.08.2004 | § 5 Abs. 1 | geändert | - |
+| 18.05.2004 | 01.08.2004 | § 12 | totalrevidiert | - |
+| 18.05.2004 | 01.08.2004 | § 13 | totalrevidiert | - |
+| 25.04.2006 | 01.01.2007 | Erlasstitel | geändert | - |
+| 25.04.2006 | 01.01.2007 | Titel 1. | eingefügt | - |
+| 25.04.2006 | 01.01.2007 | § 1 Abs. 2, a) | geändert | - |
+| 25.04.2006 | 01.01.2007 | § 2 | totalrevidiert | - |
+| 25.04.2006 | 01.01.2007 | § 4 | totalrevidiert | - |
+| 25.04.2006 | 01.01.2007 | § 7 Abs. 6 | geändert | - |
+| 25.04.2006 | 01.01.2007 | § 9 Abs. 1 | geändert | - |
+| 25.04.2006 | 01.01.2007 | § 14 Abs. 1 | geändert | - |
+| 25.04.2006 | 01.01.2007 | Titel 2. | eingefügt | - |
+| 25.04.2006 | 01.01.2007 | § 17<sup>bis</sup> | eingefügt | - |
+| 25.04.2006 | 01.01.2007 | § 17<sup>ter</sup> | eingefügt | - |
+| 25.04.2006 | 01.01.2007 | Titel 3. | eingefügt | - |
+| 06.09.2011 | 01.08.2012 | § 1 Abs. 2, a) | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 1 Abs. 2, c) | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 2 | Sachüberschrift geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 2 Abs. 1 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 2 Abs. 1, a) | eingefügt | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 2 Abs. 1, b) | eingefügt | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 2 Abs. 1, c) | eingefügt | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 2 Abs. 2 | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 3 | Sachüberschrift geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 3 Abs. 1 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 3 Abs. 2, c) | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 3 Abs. 2, d) | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 3 Abs. 2, e) | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 3 Abs. 2, f) | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 3 Abs. 2, g) | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 3 Abs. 3 | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 3 Abs. 4 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 3 Abs. 5 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 3 Abs. 6 | eingefügt | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 4 | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 5 | Sachüberschrift geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 5 Abs. 1 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 5 Abs. 2 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 5 Abs. 3 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 5 Abs. 4 | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 6 | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7 | Sachüberschrift geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7 Abs. 1 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7 Abs. 1, a) | eingefügt | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7 Abs. 1, b) | eingefügt | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7 Abs. 1, c) | eingefügt | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7 Abs. 1, d) | eingefügt | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7 Abs. 1, e) | eingefügt | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7 Abs. 2 | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7 Abs. 3 | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7 Abs. 4 | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7 Abs. 5 | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7 Abs. 6 | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7<sup>bis</sup> | eingefügt | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7<sup>ter</sup> | eingefügt | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7<sup>quater</sup> | eingefügt | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7<sup>quinquies</sup> | eingefügt | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 7<sup>sexies</sup> | eingefügt | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 8 | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 9 | Sachüberschrift geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 9 Abs. 1 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 9 Abs. 2 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 9 Abs. 3 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 10 Abs. 1, a) | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 10 Abs. 1, b) | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 10 Abs. 1, c) | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 10 Abs. 1, d) | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 10 Abs. 2 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 14 Abs. 1 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 14 Abs. 3 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 14 Abs. 4 | geändert | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 17 | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | Titel 2. | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 17<sup>bis</sup> | aufgehoben | GS 2011, 42 |
+| 06.09.2011 | 01.08.2012 | § 17<sup>ter</sup> | aufgehoben | GS 2011, 42 |
+| 25.02.2013 | 01.08.2013 | § 1 Abs. 2 | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 1 Abs. 2, a) | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 1 Abs. 2, b) | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 1 Abs. 2, e) | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 1 Abs. 2, f) | aufgehoben | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 9 Abs. 1 | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 9 Abs. 1, a) | eingefügt | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 9 Abs. 1, b) | eingefügt | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 9 Abs. 1, c) | eingefügt | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 10 Abs. 1, a) | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 10 Abs. 1, b) | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 10 Abs. 1, c) | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 10 Abs. 1, d) | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 10 Abs. 1, e) | eingefügt | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 10<sup>bis</sup> | eingefügt | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 11 | Sachüberschrift geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 11 Abs. 1 | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 11 Abs. 2 | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 12 | Sachüberschrift geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 12 Abs. 1 | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 12 Abs. 1, a) | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 12 Abs. 1, b) | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 12 Abs. 1, c) | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 12 Abs. 1, d) | aufgehoben | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 13 | aufgehoben | GS 2013, 5 |
+| 21.02.2017 | 01.05.2017 | § 2 Abs. 3 | eingefügt | GS 2017, 4 |
+
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 10.12.2001 | 01.08.2002 | Erstfassung | GS 96, 243 |
+| Erlasstitel | 25.04.2006 | 01.01.2007 | geändert | - |
+| Titel 1. | 25.04.2006 | 01.01.2007 | eingefügt | - |
+| § 1 Abs. 2 | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
+| § 1 Abs. 2, a) | 25.04.2006 | 01.01.2007 | geändert | - |
+| § 1 Abs. 2, a) | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 1 Abs. 2, a) | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
+| § 1 Abs. 2, b) | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
+| § 1 Abs. 2, c) | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 1 Abs. 2, e) | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
+| § 1 Abs. 2, f) | 18.05.2004 | 01.08.2004 | geändert | - |
+| § 1 Abs. 2, f) | 25.02.2013 | 01.08.2013 | aufgehoben | GS 2013, 5 |
+| § 2 | 25.04.2006 | 01.01.2007 | totalrevidiert | - |
+| § 2 | 06.09.2011 | 01.08.2012 | Sachüberschrift geändert | GS 2011, 42 |
+| § 2 Abs. 1 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 2 Abs. 1, a) | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
+| § 2 Abs. 1, b) | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
+| § 2 Abs. 1, c) | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
+| § 2 Abs. 2 | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 2 Abs. 3 | 21.02.2017 | 01.05.2017 | eingefügt | GS 2017, 4 |
+| § 3 | 06.09.2011 | 01.08.2012 | Sachüberschrift geändert | GS 2011, 42 |
+| § 3 Abs. 1 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 3 Abs. 2, c) | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 3 Abs. 2, d) | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 3 Abs. 2, e) | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 3 Abs. 2, f) | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 3 Abs. 2, g) | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 3 Abs. 3 | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 3 Abs. 4 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 3 Abs. 5 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 3 Abs. 6 | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
+| § 4 | 25.04.2006 | 01.01.2007 | totalrevidiert | - |
+| § 4 | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 5 | 06.09.2011 | 01.08.2012 | Sachüberschrift geändert | GS 2011, 42 |
+| § 5 Abs. 1 | 18.05.2004 | 01.08.2004 | geändert | - |
+| § 5 Abs. 1 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 5 Abs. 2 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 5 Abs. 3 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 5 Abs. 4 | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 6 | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 7 | 06.09.2011 | 01.08.2012 | Sachüberschrift geändert | GS 2011, 42 |
+| § 7 Abs. 1 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 7 Abs. 1, a) | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
+| § 7 Abs. 1, b) | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
+| § 7 Abs. 1, c) | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
+| § 7 Abs. 1, d) | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
+| § 7 Abs. 1, e) | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
+| § 7 Abs. 2 | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 7 Abs. 3 | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 7 Abs. 4 | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 7 Abs. 5 | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 7 Abs. 6 | 25.04.2006 | 01.01.2007 | geändert | - |
+| § 7 Abs. 6 | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 7<sup>bis</sup> | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
+| § 7<sup>ter</sup> | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
+| § 7<sup>quater</sup> | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
+| § 7<sup>quinquies</sup> | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
+| § 7<sup>sexies</sup> | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
+| § 8 | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 9 | 06.09.2011 | 01.08.2012 | Sachüberschrift geändert | GS 2011, 42 |
+| § 9 Abs. 1 | 25.04.2006 | 01.01.2007 | geändert | - |
+| § 9 Abs. 1 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 9 Abs. 1 | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
+| § 9 Abs. 1, a) | 25.02.2013 | 01.08.2013 | eingefügt | GS 2013, 5 |
+| § 9 Abs. 1, b) | 25.02.2013 | 01.08.2013 | eingefügt | GS 2013, 5 |
+| § 9 Abs. 1, c) | 25.02.2013 | 01.08.2013 | eingefügt | GS 2013, 5 |
+| § 9 Abs. 2 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 9 Abs. 3 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 10 Abs. 1, a) | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 10 Abs. 1, a) | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
+| § 10 Abs. 1, b) | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 10 Abs. 1, b) | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
+| § 10 Abs. 1, c) | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 10 Abs. 1, c) | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
+| § 10 Abs. 1, d) | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 10 Abs. 1, d) | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
+| § 10 Abs. 1, e) | 25.02.2013 | 01.08.2013 | eingefügt | GS 2013, 5 |
+| § 10 Abs. 2 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 10<sup>bis</sup> | 25.02.2013 | 01.08.2013 | eingefügt | GS 2013, 5 |
+| § 11 | 25.02.2013 | 01.08.2013 | Sachüberschrift geändert | GS 2013, 5 |
+| § 11 Abs. 1 | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
+| § 11 Abs. 2 | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
+| § 12 | 18.05.2004 | 01.08.2004 | totalrevidiert | - |
+| § 12 | 25.02.2013 | 01.08.2013 | Sachüberschrift geändert | GS 2013, 5 |
+| § 12 Abs. 1 | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
+| § 12 Abs. 1, a) | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
+| § 12 Abs. 1, b) | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
+| § 12 Abs. 1, c) | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
+| § 12 Abs. 1, d) | 25.02.2013 | 01.08.2013 | aufgehoben | GS 2013, 5 |
+| § 13 | 18.05.2004 | 01.08.2004 | totalrevidiert | - |
+| § 13 | 25.02.2013 | 01.08.2013 | aufgehoben | GS 2013, 5 |
+| § 14 Abs. 1 | 25.04.2006 | 01.01.2007 | geändert | - |
+| § 14 Abs. 1 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 14 Abs. 3 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 14 Abs. 4 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 17 | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| Titel 2. | 25.04.2006 | 01.01.2007 | eingefügt | - |
+| Titel 2. | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 17<sup>bis</sup> | 25.04.2006 | 01.01.2007 | eingefügt | - |
+| § 17<sup>bis</sup> | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 17<sup>ter</sup> | 25.04.2006 | 01.01.2007 | eingefügt | - |
+| § 17<sup>ter</sup> | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| Titel 3. | 25.04.2006 | 01.01.2007 | eingefügt | - |
+
+[^1]: BGS 414.111.
+[^2]: BGS 414.115.
+[^3]: BGS 122.111.
+[^4]: BGS 126.515.823.
+[^5]: BGS 126.515.824.21.
+[^6]: BGS 414.211.
+[^7]: BGS 414.211.11.
+[^8]: BGS 414.211.12.
+[^9]: BGS 414.212.
+[^10]: BGS 414.215.1.
+[^11]: BGS 414.216.1.
+[^12]: BGS 414.216.4.
+[^13]: BGS 414.217.1.
+[^14]: BGS 414.32.
+[^15]: BGS 414.471.
+[^16]: BGS 414.694.1.
+[^17]: BGS 414.611.
+[^18]: BGS 414.611.1.
+[^19]: BGS 414.611.2.
+[^20]: BGS 414.611.3.
+[^21]: BGS 414.612.
+[^22]: BGS 414.612.1.
+[^23]: BGS 414.613.
+[^24]: BGS 414.613.1.
+[^25]: BGS 414.614.2.
+[^26]: BGS 414.617.
+[^27]: BGS 414.619.
+[^28]: BGS 414.619.1.
