@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "991.111"
 title: "Verordnung über den Vollzug des Strassenverkehrsrechtes"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/3165/de"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/3166/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/978"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über den Vollzug des Strassenverkehrsrechtes
 (Strassenverkehrsverordnung, SVV)
-Vom 12. November 1984 (Stand 1. Juli 2016)
+Vom 12. November 1984 (Stand 1. Mai 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 2, 5 Abs. 2, 8 Abs. 1 sowie 10 Abs. 2 und 3 des Gesetzes
@@ -240,6 +240,8 @@ Für die Auflage der Gesuchsformulare auf den Gemeinden kann das Strassenverkehr
 § 7a * Begleitung von Ausnahmetransporten
 1
 Der Regierungsrat kann die Begleitung von Ausnahmetransporten Privaten übertragen.
+2
+Die Kantonspolizei ist zuständig für die Anerkennung von ausserkantonalen Bewilligungen von Privaten für die Begleitung von Ausnahmetransporten. *
 
 5
 
@@ -275,7 +277,6 @@ Bewilligungen für motorsportliche Veranstaltungen abseits öffentlicher Strasse
 sind jeweils auch dem Polizeikommando zuzustellen.
 § 11
 Veröffentlichung
-1
 Die Behörde, die eine Verkehrsanordnung erlassen hat, ist zuständig für die Veröffentlichung. Sie trägt die Kosten mit Ausnahme der Kosten bei Verkehrsanordnungen für private Ein- und Ausfahrten, die nach dem Verursacherprinzip zu verrechnen
 sind. *
 2
@@ -289,6 +290,7 @@ Fristenlauf massgebende Datum der Veröffentlichung im kantonalen Amtsblatt hinz
 5
 Den von einem Fahr- oder Parkierungsverbot direkt betroffenen Grundeigentümern
 ist die Publikation rechtzeitig anzuzeigen, sofern dies ohne übermässige Verzögerung oder Erschwerung des Verfahrens möglich ist.
+1
 
 6
 
@@ -411,7 +413,6 @@ Gründen die Anerkennung widerrufen. *
 
 § 19d * …
 § 19e * Mitwirkungs- und Meldepflichten
-1
 Die zu untersuchende Person ist verpflichtet, Auskunft darüber zu erteilen, ob und
 mit welchem Ergebnis sie zum gleichen Zweck schon von einer anderen Ärztin oder
 einem anderen Arzt untersucht worden ist. Sie hat die Namen und Adressen der
@@ -425,6 +426,8 @@ sowie den Psychologinnen und Psychologen soweit wie nötig Akteneinsicht zu gew�
 Fallen die Voraussetzungen für die Anerkennung nachträglich weg, benachrichtigt
 die Ärztin beziehungsweise der Arzt oder die Psychologin beziehungsweise der
 Psychologe umgehend das Strassenverkehrsamt. *
+1
+
 § 19f * Untersuchungskosten
 1
 Die Kosten für die verkehrsmedizinischen und verkehrspsychologischen Untersuchungen sowie für allfällig notwendige Zusatzaufwendungen sind von der untersuchten Person zu tragen. *
@@ -536,7 +539,6 @@ AGS Bd. 10 S. 413
 Inkrafttreten
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
 1. Januar 1985 in Kraft.
-
 1
 
 Aarau, den 12. November 1984
@@ -923,6 +925,7 @@ Beschluss
 30.03.2016
 30.03.2016
 30.03.2016
+15.03.2017
 
 14
 
@@ -974,6 +977,7 @@ Inkrafttreten
 01.07.2016
 01.07.2016
 01.07.2016
+01.05.2017
 
 Element
 § 14
@@ -1023,6 +1027,7 @@ Titel 6.
 § 19g
 § 21 Abs. 2
 Anhang 2
+§ 7a Abs. 2
 
 Änderung
 Titel geändert
@@ -1072,6 +1077,7 @@ aufgehoben
 eingefügt
 eingefügt
 aufgehoben
+eingefügt
 
 AGS Fundstelle
 AGS 2007 S. 483
@@ -1121,6 +1127,7 @@ AGS 2016/3-23
 AGS 2016/3-23
 AGS 2016/3-23
 AGS 2016/3-23
+AGS 2017/4-10
 
 991.111
 
@@ -1166,6 +1173,7 @@ Titel 2.2bis.
 § 7bis
 Titel 2.4.
 § 7a
+§ 7a Abs. 2
 § 8 Abs. 2
 § 8 Abs. 3
 §9
@@ -1187,7 +1195,6 @@ Titel 5.
 Titel 6.
 § 19
 § 19
-§ 19 Abs. 1
 
 Beschluss
 18.02.2003
@@ -1230,6 +1237,7 @@ Beschluss
 18.02.2003
 19.04.2000
 19.04.2000
+15.03.2017
 10.08.2005
 10.08.2005
 10.08.2005
@@ -1251,7 +1259,6 @@ Beschluss
 30.03.2016
 22.12.2010
 30.03.2016
-22.12.2010
 
 Inkrafttreten
 01.04.2003
@@ -1294,6 +1301,7 @@ Inkrafttreten
 01.04.2003
 01.07.2000
 01.07.2000
+01.05.2017
 01.09.2005
 01.09.2005
 01.09.2005
@@ -1315,7 +1323,6 @@ Inkrafttreten
 01.07.2016
 01.01.2012
 01.07.2016
-01.01.2012
 
 Änderung
 geändert
@@ -1358,6 +1365,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 geändert
 geändert
 totalrevidiert
@@ -1379,7 +1387,6 @@ aufgehoben
 geändert
 Titel geändert
 aufgehoben
-geändert
 
 AGS Fundstelle
 AGS 2003 S. 67
@@ -1422,6 +1429,7 @@ AGS 1996 S. 353
 AGS 2003 S. 67
 AGS 2000 S. 76
 AGS 2000 S. 76
+AGS 2017/4-10
 AGS 2005 S. 462
 AGS 2005 S. 462
 AGS 2005 S. 463
@@ -1443,12 +1451,12 @@ AGS Bd. 13 S. 215
 AGS 2016/3-23
 AGS 2011/5-1
 AGS 2016/3-23
-AGS 2011/5-1
 
 15
 
 991.111
 Element
+§ 19 Abs. 1
 § 19 Abs. 1, lit. a)
 § 19 Abs. 1, lit. b)
 § 19 Abs. 1, lit. c)
@@ -1506,6 +1514,7 @@ Beschluss
 22.12.2010
 22.12.2010
 22.12.2010
+22.12.2010
 30.03.2016
 30.03.2016
 30.03.2016
@@ -1555,6 +1564,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2012
 01.07.2016
 01.07.2016
 01.07.2016
@@ -1598,6 +1608,7 @@ Inkrafttreten
 01.07.2016
 
 Änderung
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1647,6 +1658,7 @@ eingefügt
 aufgehoben
 
 AGS Fundstelle
+AGS 2011/5-1
 AGS 2011/5-1
 AGS 2011/5-1
 AGS 2011/5-1
