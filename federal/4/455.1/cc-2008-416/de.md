@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/416"
 title: "Tierschutzverordnung vom 23. April 2008 (TSchV)"
 short: "TSchV"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20170101-de-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20170501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Tierschutzverordnung
 455.1
 
 (TSchV)
-vom 23. April 2008 (Stand am 1. Januar 2017)
+vom 23. April 2008 (Stand am 1. Mai 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Tierschutzgesetz vom 16. Dezember 20051 (TSchG)
@@ -5301,18 +5301,13 @@ d.122 Detailhandelsfachleute mit Fachrichtung Zoofachhandel mit einer vom BLV
 anerkannten fachspezifischen Weiterbildung.
 2 An mindestens einem Tag innerhalb von drei Jahren müssen sich fortbilden:
 
-a.
-
-in Viehhandels- und Transportunternehmen: die Fahrerinnen und Fahrer, die
-Betreuerinnen und Betreuer der Tiere sowie eine weitere Person in leitender
-Funktion bei der Tiertransportdienstleistung, wie eine Disponentin oder ein
-Disponent oder ein Mitglied der Geschäftsleitung;
-
 120
-121
 
-SR 817.190
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+[AS 2005 5493, 2006 4807 4809, 2007 561 Anhang 2 Ziff. 2 2711 Ziff. II 1, 2008 5169,
+2011 2699 Anhang 8 Ziff. II 2 5453 Anhang 2 Ziff. II 2, 2013 3041 Ziff. I 8, 2014 1691
+Anhang 3 Ziff. II 6, 2015 3629 5201 Anhang Ziff. II 3. AS 2017 411 Art. 62 Abs. 1].
+Siehe heute: die V vom 16. Dez. 2016 (SR 817.190).
+121 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3709).
 122 Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3709).
@@ -5322,6 +5317,13 @@ Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 455.1
 
 Natur- und Heimatschutz
+
+a.
+
+in Viehhandels- und Transportunternehmen: die Fahrerinnen und Fahrer, die
+Betreuerinnen und Betreuer der Tiere sowie eine weitere Person in leitender
+Funktion bei der Tiertransportdienstleistung, wie eine Disponentin oder ein
+Disponent oder ein Mitglied der Geschäftsleitung;
 
 b.
 
@@ -5372,11 +5374,6 @@ eine vom BLV anerkannte fachspezifische Vermittlung von Kenntnissen oder Fähigk
 
 dige Wissen über die Bedürfnisse und das Verhalten der gehaltenen Tiere und den
 Umgang mit ihnen vermittelt.
-Art. 193
-
-Ausbildungsnachweis
-
-1 Als Nachweis der Ausbildungen gelten:
 
 123
 
@@ -5391,7 +5388,13 @@ Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 
 Tierschutzverordnung
 
+Art. 193
+
 455.1
+
+Ausbildungsnachweis
+
+1 Als Nachweis der Ausbildungen gelten:
 
 a.
 
@@ -5456,22 +5459,21 @@ Tierpflegeberufe
 
 Als Tierpflegerinnen und Tierpfleger im Sinne dieser Verordnung gelten Personen
 mit:
-a.
-
-einem eidgenössischen Fähigkeitszeugnis nach Artikel 38 BBG128;
-
 126
 
 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3709).
 127 SR 412.10
-128 SR 412.10
 
 75
 
 455.1
 
 Natur- und Heimatschutz
+
+a.
+
+einem eidgenössischen Fähigkeitszeugnis nach Artikel 38 BBG128;
 
 b.
 
@@ -5526,22 +5528,14 @@ schonenden Umgang mit ihm erforderlich sind.
 2 Sie kann in Form eines Kurses oder Praktikums absolviert werden.
 3 Das EDI regelt Lernziele, Form, Inhalt und Umfang der Ausbildung.
 
-3. Abschnitt: Anerkennung und Organisation der Ausbildungen
-Art. 199
-
-Anerkennung durch das BLV und die kantonale Behörde
-
-1 Das
-
-BLV anerkennt Ausbildungen nach Artikel 197, Kurse nach Artikel 198
-Absatz 2 sowie die fachspezifische Weiterbildung für Detailhandelsfachleute im
-
+128
 129
 130
 131
 
 76
 
+SR 412.10
 [AS 1986 1511. AS 2008 4303 Art. 70]. Siehe heute: die V des EDI vom 5. Sept. 2008
 über Ausbildungen in der Tierhaltung und im Umgang mit Tieren (SR 455.109.1).
 Art. 75 Abs. 2 der Tierschutzverordnung vom 27. Mai 1981 (AS 1981 572).
@@ -5551,7 +5545,17 @@ Tierschutzverordnung
 
 455.1
 
+3. Abschnitt: Anerkennung und Organisation der Ausbildungen
+Art. 199
+
+Anerkennung durch das BLV und die kantonale Behörde
+
+1 Das
+
+BLV anerkennt Ausbildungen nach Artikel 197, Kurse nach Artikel 198
+Absatz 2 sowie die fachspezifische Weiterbildung für Detailhandelsfachleute im
 Zoofachhandel nach Artikel 103 Buchstabe b. Es veröffentlicht die Liste der anerkannten Aus- und Weiterbildungen. Es bestimmt über die Gleichwertigkeit ausländischer Ausbildungen nach den Artikeln 197 und 198.132
+
 2 Es kann Organisationen mit der Durchführung oder der Qualitätskontrolle von
 
 Aus- und Weiterbildungen beauftragen. Pflichtenheft und Qualitätskriterien sind im
@@ -5583,8 +5587,6 @@ Anerkennung eingereichten Dokumentation abweicht.134
 
 Kursen nach Artikel 198 Absatz 2 oder fachspezifischen Weiterbildungen für Detailhandelsfachleute im Zoofachhandel die Ausstellung von Ausbildungsnachweisen
 nach Artikel 193 Absatz 1 Buchstaben b und c untersagen, wenn die Durchführung
-nicht dieser Verordnung entspricht oder erheblich von der mit dem Gesuch um
-Anerkennung eingereichten Dokumentation abweicht.135
 
 132
 
@@ -5594,8 +5596,6 @@ Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3709).
 134 Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3709).
-135 Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
 
 77
 
@@ -5603,6 +5603,8 @@ Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 
 Natur- und Heimatschutz
 
+nicht dieser Verordnung entspricht oder erheblich von der mit dem Gesuch um
+Anerkennung eingereichten Dokumentation abweicht.135
 Art. 201
 
 Organisation der fachspezifischen Ausbildungen
@@ -5644,6 +5646,9 @@ einer Prüfung abzuschliessen. Das EDI erlässt die Prüfungsvorschriften.
 2 Das BLV anerkennt Kurse für die Ausbildung von Ausbilderinnen und Ausbildern,
 
 wenn sie zusätzlich zu den Anforderungen nach Artikel 197 folgende Inhalte vermitteln:
+
+135
+
 a.
 
 didaktisches und rechtliches Grundwissen;
@@ -5652,24 +5657,24 @@ b.
 
 Grundlagen der Erwachsenenbildung;
 
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+136 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3709).
+
+78
+
+Tierschutzverordnung
+
 c.
+
+455.1
 
 Kursorganisation.
 
 3 Die Ausbildung muss bei einer Organisation nach Artikel 205 absolviert werden.
 
-136
-
-78
-
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3709).
-
-Tierschutzverordnung
-
 Art. 204
-
-455.1
 
 Ausbilderinnen und Ausbilder für Eingriffe unter
 Schmerzausschaltung
@@ -5722,11 +5727,6 @@ b.
 gegen die Vorschriften über die Schutzdienstausbildung mit Hunden
 verstösst (Art. 74);
 
-c.
-
-gegen die Vorschriften über die Ausbildung von Jagd-, Herdenschutz- und
-Treibhunden verstösst (Art. 75);
-
 137
 138
 
@@ -5741,6 +5741,11 @@ Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 455.1
 
 Natur- und Heimatschutz
+
+c.
+
+gegen die Vorschriften über die Ausbildung von Jagd-, Herdenschutz- und
+Treibhunden verstösst (Art. 75);
 
 d.
 
@@ -5797,20 +5802,14 @@ Amtsverordnungen und zentrales Informationssystem
 
 Ergebnisse der amtlichen Kontrollen in das Informationssystem für Vollzugsdaten
 des öffentlichen Veterinärdienstes (ASAN) nach der Verordnung vom 6. Juni
-2014140 über die Informationssysteme für den öffentlichen Veterinärdienst einzugeben.141
-
-140
-141
 
 80
-
-SR 916.408
-Fassung gemäss Anhang 3 Ziff. II 2 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
 
 Tierschutzverordnung
 
 455.1
 
+2014140 über die Informationssysteme für den öffentlichen Veterinärdienst einzugeben.141
 3 Es erstellt die Vorlagen für die in dieser Verordnung vorgesehenen Formulare.
 4 Die Formularvorlage für Bewilligungsgesuche für Tierhaltungen sowie für den
 
@@ -5873,15 +5872,21 @@ Kantonale Vollzugsorgane
 
 ein. Die Anforderungen richten sich nach der Verordnung vom 16. November
 2011144 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen.145
-
+140
+141
 142
+143
+144
+145
 
+SR 916.408
+Fassung gemäss Anhang 3 Ziff. II 2 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3709).
-143 Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3709).
-144 SR 916.402
-145 Fassung gemäss Anhang 2 Ziff. II 2 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
+SR 916.402
+Fassung gemäss Anhang 2 Ziff. II 2 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
 Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
 (AS 2011 5803).
 
@@ -5959,22 +5964,22 @@ Alpakas, Pferde, Schweine, Ziegen, Schafe, Kaninchen und Hausgeflügel gehalten
 werden, kontrolliert werden.
 2 Die Häufigkeit und die Koordination der Kontrollen richten sich nach der Verord-
 
-nung vom 23. Oktober 2013150 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben.151
+nung vom 16. Dezember 2016150 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände und nach der Verordnung vom 23. Oktober 2013151 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben.152
 3 Die kantonale Fachstelle erstellt jährlich nach Vorgabe des BLV einen Bericht
 
 über ihre Kontrolltätigkeit und über die Massnahmen, die sie getroffen hat.
 4 Die zuständigen kantonalen Behörden sorgen dafür, dass die Ergebnisse der amt-
 
 lichen Kontrollen in Nutztierbeständen in das Informationssystem für Kontrolldaten
-(Acontrol) nach den Artikeln 6–9 der Verordnung vom 23. Oktober 2013152 über
-Informationssysteme im Bereich der Landwirtschaft eingegeben werden.153
+(Acontrol) nach den Artikeln 6–9 der Verordnung vom 23. Oktober 2013153 über
+Informationssysteme im Bereich der Landwirtschaft eingegeben werden.154
 5 Private Organisationen dürfen nur dann mit Kontrollen beauftragt werden, wenn
 
 sie nach der europäischen Norm ISO/IEC 17020 «Allgemeine Kriterien für den
-Betrieb verschiedener Typen von Stellen, die Inspektionen durchführen»154 und der
-Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996155 akkreditiert
+Betrieb verschiedener Typen von Stellen, die Inspektionen durchführen»155 und der
+Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996156 akkreditiert
 sind.
-Art. 214156
+Art. 214157
 
 Bewilligungspflichtige Wildtierhaltungen
 
@@ -5991,16 +5996,19 @@ dienen, richten sich die Kontrollen nach Artikel 213.
 150
 151
 152
+
 153
 154
 155
 156
+157
 
 Fassung gemäss Anhang 2 Ziff. 1 der Kontrollkoordinationsverordnung vom
 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
+SR 817.032
 SR 910.15
-Fassung gemäss Anhang 3 Ziff. 1 der V vom 23. Okt. 2013 über die Koordination der
-Kontrollen auf Landwirtschaftsbetrieben, in Kraft seit 1. Jan. 2014 (AS 2013 3867).
+Fassung gemäss Anhang 3 Ziff. 2 der V vom 16. Dez. 2016 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Mai 2017
+(AS 2017 339).
 SR 919.117.71
 Fassung gemäss Anhang 3 Ziff. II 2 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
 Der Text dieser Norm kann bezogen werden bei der Schweizerischen NormenVereinigung, Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
@@ -6135,7 +6143,7 @@ Die Aufhebung und die Änderung bisherigen Rechts werden in Anhang 6 geregelt.
 2. Abschnitt: Übergangs- und Ausnahmebestimmungen
 Art. 221
 
-Übergangsbestimmung der Änderung vom 27. Juni 2001157
+Übergangsbestimmung der Änderung vom 27. Juni 2001158
 
 Für die am 1. September 2001 bestehenden Wildtierhaltungen gilt mit Ausnahme
 von Gehegen für Aras, Kakadus und grossen Leguanen für die bestehenden Gehege
@@ -6150,7 +6158,7 @@ Ausnahmebestimmungen
 
 eines Landwirtschaftsbetriebs bzw. als Halterin oder Halter von Tieren nach Artikel
 31 Absatz 4 erfasst waren, müssen für die Tierhaltung die Ausbildung nach Artikel 31 Absätze 1 und 4 nicht nachholen.
-157
+158
 
 AS 2001 2063
 
@@ -6162,7 +6170,7 @@ Natur- und Heimatschutz
 
 2 Personen, die am 1. September 2008 nachweislich Leiterinnen oder Leiter eines
 
-Betriebs zur gewerbsmässigen Haltung von Pferden waren, müssen den Ausbildungsnachweis nach Artikel 31 Absatz 5 nicht erbringen.158
+Betriebs zur gewerbsmässigen Haltung von Pferden waren, müssen den Ausbildungsnachweis nach Artikel 31 Absatz 5 nicht erbringen.159
 3 Die
 
 Ausbildungsanforderungen nach Artikel 132 an Versuchsleiterinnen oder
@@ -6170,7 +6178,7 @@ Versuchsleiter und nach Artikel 134 an Personen, die Tierversuche durchführen,
 gelten nicht für Personen, die diese Funktion bereits vor dem 1. Juli 1999 ausgeübt
 haben.
 
-4 …159
+4 …160
 
 Art. 223
 
@@ -6198,7 +6206,7 @@ Art. 225
 Weitere Übergangsbestimmungen
 
 Die weiteren Übergangsbestimmungen finden sich in Anhang 5.
-Art. 225a160
+Art. 225a161
 
 Übergangsbestimmungen zur Änderung vom 23. Oktober 2013
 
@@ -6207,7 +6215,7 @@ Art. 225a160
 Bewilligungen nach dem neuen Artikel 101 ab dem 1. Januar 2017 erforderlich.
 2 Bis am 1. Januar 2017 müssen die Anforderungen an die Ausbildung erfüllt sein:
 
-158
+159
 
 a.
 
@@ -6221,9 +6229,9 @@ Absatz 2 Buchstabe d;
 
 Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009
 (AS 2009 565).
-159 Aufgehoben durch Ziff. I der V vom 23. Nov. 2016, mit Wirkung seit 1. Jan. 2017
+160 Aufgehoben durch Ziff. I der V vom 23. Nov. 2016, mit Wirkung seit 1. Jan. 2017
 (AS 2016 4871).
-160 Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+161 Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3709).
 
 86
@@ -6262,7 +6270,7 @@ Ziffer II/4 treten am 1. Januar 2009 in Kraft.
 
 Natur- und Heimatschutz
 
-Anhang 1161
+Anhang 1162
 (Art. 10)
 
 Mindestanforderungen für das Halten von Haustieren
@@ -6270,7 +6278,7 @@ Vorbemerkungen
 Die Distanzmasse in Anhang 1 sind lichte Weiten, wenn nichts anderes erwähnt wird. Die Abmessungen dürfen nur durch Abrunden der Ecken
 oder durch Fütterungs- und Tränkeeinrichtungen in den Ecken eingeschränkt werden.
 
-161
+162
 
 88
 
@@ -8103,7 +8111,7 @@ Das Verhältnis Länge zu Breite darf höchstens 2:1 betragen.
 Tierschutzverordnung
 
 455.1
-Anhang 2162
+Anhang 2163
 (Art. 10)
 
 Mindestanforderungen für das Halten von Wildtieren (mit oder ohne Bewilligung)
@@ -8136,7 +8144,7 @@ E.
 Bei Arten, die besondere Ansprüche z.B. an Luftfeuchtigkeit, Temperatur, Bodensubstrat oder Nahrung stellen, sind diese Ansprüche zu
 berücksichtigen, auch wenn dazu in der Tabelle keine Angaben gemacht werden.
 
-162
+163
 
 107
 
@@ -13053,20 +13061,20 @@ Tierarten
 42
 43
 
-163
 164
+165
 
 Warane (Varanidae)
 a)
 Bodenbewohnende Grosswarane aus
-trockenen Gebieten163
+trockenen Gebieten164
 a)
 Bodenbewohnende Grosswarane aus
 halbtrockenen bis feuchten Gebieten
 (V. bengalensis, V. komodoensis, V. nebulosus)
 a)
 Baumbewohnende Grosswarane
-aus feuchten Gebieten164
+aus feuchten Gebieten165
 a)
 Halbaquatisch lebende Grosswarane
 (Varanus niloticus, V. ornatus, V. salvator)
@@ -13076,7 +13084,7 @@ Herbivore Grosswarane (V. mabitang,
 a)
 V. olivaceus)
 Pythons (Pythonidae) und Echte Boas (Boidae)
-Grosse Riesenschlangen165
+Grosse Riesenschlangen166
 a)
 Anakondas (Eunectes spp.)
 a)
@@ -13232,7 +13240,7 @@ KL
 Varanus albigularis, V. exanthematicus, V. giganteus, V. gouldii, V. griseus, V. panoptes, V. rosenbergi, V. spenceri, V. varius, V. yemenensis.
 Varanus caerulivirens, V. cerambonensis, V. doreanus, V. dumerilii, V. finschi, V. indicus, V. jobiensis, V. juxtindicus, V. melinus, V. rudicollis, V. salvadorii,
 V. spinulosus, V. yuwonoi.
-165 Epicrates angulifer, Liasis olivaceus, L. oenpelliensis, L. papuanus, Morelia amethistina, M. boeleni, Python molurus, P. natalensis, P. reticulatus, P. sebae.
+166 Epicrates angulifer, Liasis olivaceus, L. oenpelliensis, L. papuanus, Morelia amethistina, M. boeleni, Python molurus, P. natalensis, P. reticulatus, P. sebae.
 
 136
 
@@ -13510,7 +13518,7 @@ KL
 60
 
 Bodenbewohnende Vipern und Grubenottern (Viperinae und Crotalinae)
-Seitenwindende Vipern und Grubenottern166
+Seitenwindende Vipern und Grubenottern167
 Baumbewohnende Vipern und Grubenottern (Viperinae und Crotalinae)
 Wassermokassinotter (Agkistrodon
 piscivorus)
@@ -13528,7 +13536,7 @@ a)
 a)
 
 Krokodile (Crocodilia)
-Alligatoren, Gaviale, Kaimane, Krokodile167
+Alligatoren, Gaviale, Kaimane, Krokodile168
 Brückenechsen (Rhynchocephalia)
 Tuatara (Sphenodon spp.)
 
@@ -13647,8 +13655,8 @@ a)
 
 Für die private Haltung ist eine Bewilligung nach Artikel 89 notwendig.
 
-166
 167
+168
 
 Bitis peringueyi, B. schneideri, Cerastes spp., Crotalus cerastes, Eristicophis macmahoni, Pseudocerastes persicus.
 Alligator, Caiman, Crocodylus, Gavialis, Mecistops, Melanosuchus, Paleosuchus, Osteolaemus, Tomistoma.
@@ -14866,7 +14874,7 @@ cm
 Tierschutzverordnung
 
 455.1
-Anhang 4168
+Anhang 4169
 (Art. 165 Abs. 1 Bst. f)
 
 Mindestraumbedarf für den Transport von Nutztieren
@@ -14874,7 +14882,7 @@ Vorbemerkungen
 Die Masse bezeichnen den minimalen durchschnittlichen Raumbedarf je Tier. Sie dürfen nicht unterschritten werden.
 Es kann notwendig sein, aufgrund der Transportdauer, des Zustandes der Tiere und der Witterung die Mindestwerte angemessen zu vergrössern.
 
-168
+169
 
 157
 
@@ -15161,7 +15169,7 @@ cm
 Tierschutzverordnung
 
 455.1
-Anhang 5169
+Anhang 5170
 (Art. 225)
 
 Übergangsbestimmungen
@@ -15222,7 +15230,7 @@ als 10 Grossvieheinheiten Nutztieren
 
 5 Jahre
 
-169
+170
 
 161
 
@@ -16317,15 +16325,15 @@ Anhang 6
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Tierschutzverordnung vom 27. Mai 1981170 wird aufgehoben.
+Die Tierschutzverordnung vom 27. Mai 1981171 wird aufgehoben.
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…171
+…172
 
-170
+171
 
 [AS 1981 572, 1986 1408, 1991 2349, 1997 1121, 1998 2303, 2001 1337 Anhang Ziff. 1
 2063, 2006 1427 5217 Anhang Ziff. 2, 2007 1847 Anhang 3 Ziff. 1]
-171 Die Änderungen können unter AS 2008 2985 konsultiert werden.
+172 Die Änderungen können unter AS 2008 2985 konsultiert werden.
 
 172

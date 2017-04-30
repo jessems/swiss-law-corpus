@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/416"
 title: "Ordinanza del 23 aprile 2008 sulla protezione degli animali (OPAn)"
 short: "OPAn"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20170101-it-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20170501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione degli animali
 455.1
 
 (OPAn)
-del 23 aprile 2008 (Stato 1° gennaio 2017)
+del 23 aprile 2008 (Stato 1° maggio 2017)
 
 Il Consiglio federale svizzero,
 visto la legge federale del 16 dicembre 20051 sulla protezione degli animali (LPAn);
@@ -80,7 +80,7 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 3 Ai sensi della presente ordinanza, si intendono per:
 
@@ -220,7 +220,7 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 Capitolo 2: Detenzione e trattamento degli animali
 Sezione 1: Disposizioni generali8
@@ -366,7 +366,7 @@ tener conto del comportamento delle singole specie e di quello del gruppo;
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 b.
 
@@ -510,7 +510,7 @@ abbandonare un animale con l’intenzione di liberarsene;
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 g.
 
@@ -680,7 +680,7 @@ Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 e.
 
@@ -851,7 +851,7 @@ Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 Sezione 4: Allevamento di animali
 Art. 25
@@ -985,7 +985,7 @@ formazione di cui al capoverso 1, il gestore dell’azienda d’estivazione è r
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 del fatto che il personale addetto all’accudimento degli animali sia sorvegliato da
 una persona in possesso di una formazione di cui al capoverso 1.
@@ -1133,7 +1133,7 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 5 Le aree d’uscita possono essere delimitate da recinti elettrici se sono sufficiente-
 
@@ -1262,7 +1262,7 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 455.1
 Art. 43
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 Detenzione di yak
 
@@ -1383,7 +1383,7 @@ te e adeguata.
 455.1
 Art. 53
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 Foraggiamento
 
@@ -1505,7 +1505,7 @@ La correzione del 9 apr. 2015 concerne soltanto il testo francese (RU 2015 1023)
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 Art. 60
 
@@ -1627,16 +1627,11 @@ pari ad almeno il 20 per cento della superficie calpestabile all’interno del p
 lettiera deve essere collocata sul pavimento.
 3 Occorre inoltre prevedere:
 
-45
-
 a.
 
+45
+
 per le ovaiole di tutte le specie di volatili domestici e per i piccioni domestici: nidi appropriati;
-
-b.
-
-per il pollame domestico: nidi individuali o collettivi appropriati e protetti,
-provvisti di lettiera o di un rivestimento molle, come prati sintetici o tappeti
 
 Correzione del 9 apr. 2015 (RU 2015 1023).
 
@@ -1644,9 +1639,14 @@ Correzione del 9 apr. 2015 (RU 2015 1023).
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
+b.
+
+per il pollame domestico: nidi individuali o collettivi appropriati e protetti,
+provvisti di lettiera o di un rivestimento molle, come prati sintetici o tappeti
 di gomma; per i nidi individuali sono ammessi anche i contenitori di materiale sintetico;
+
 c.
 
 per gli animali d’allevamento, le ovaiole e il pollame domestico riproduttore
@@ -1718,14 +1718,13 @@ cani guida per non vedenti;
 c.
 
 cani per disabili;
+Abrogato dal n. I dell’O del 23 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4871).
+
+Protezione degli animali. O
 
 d.
 
 cani da soccorso;
-
-Abrogato dal n. I dell’O del 23 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4871).
-
-Protezione degli animali. O
 
 e.
 
@@ -1802,7 +1801,7 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 3 I cani non possono essere tenuti su pavimenti perforati.
 4 In caso di detenzione in box o in canili, i parchi devono soddisfare i requisiti di cui
@@ -1968,7 +1967,7 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 6 Qualsiasi manifestazione nella quale i cani da caccia sono addestrati o esaminati
 
@@ -2113,7 +2112,7 @@ il servizio veterinario pubblico, in vigore dal 1° lug. 2014 (RU 2014 1691).
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 3 I gatti possono essere tenuti da soli in parchi soltanto in via temporanea. I gatti
 
@@ -2259,7 +2258,7 @@ extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 2 Nelle detenzioni di animali selvatici in cui esiste solo un gruppo di animali con
 
@@ -2402,7 +2401,7 @@ Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 2 Per detenzioni professionali di animali selvatici si intendono:
 
@@ -2570,7 +2569,7 @@ Correzione del 9 apr. 2015 (RU 2015 1023).
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 Sezione 3: Autorizzazioni
 Art. 94
@@ -2706,7 +2705,7 @@ RS 923.01
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 Art. 99
 
@@ -2866,7 +2865,7 @@ compagnia e di cani da lavoro gli animali devono essere accuditi sotto la respon
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 2 Nei seguenti casi è sufficiente che la persona responsabile dell’accudimento abbia
 
@@ -3021,7 +3020,7 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 2 Essa è rilasciata per la durata prevista dell’attività, tuttavia al massimo per dieci
 anni.
@@ -3156,7 +3155,7 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 Sezione 2:
 Detenzione, allevamento e commercio di animali da laboratorio
@@ -3307,7 +3306,7 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 Art. 119
 
@@ -3458,7 +3457,7 @@ vigore dal 1° giu. 2012 (RU 2012 2777).
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 Art. 125
 
@@ -3607,7 +3606,7 @@ degli animali, per la pianificazione e una corretta esecuzione dell’esperiment
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 b.
 
@@ -3741,7 +3740,7 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 b.
 
@@ -3905,7 +3904,7 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 c.
 
@@ -4099,7 +4098,7 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 2 La validità dell’autorizzazione è limitata a quella del centro di detenzione di ani-
 
@@ -4265,7 +4264,7 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° mag. 201
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 3.
 4.
@@ -4392,7 +4391,7 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 a.
 
@@ -4540,7 +4539,7 @@ separati secondo la specie, l’età e il sesso.
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 Art. 159
 
@@ -4672,7 +4671,7 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 a.
 
@@ -4828,7 +4827,7 @@ Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2
 455.1
 Art. 168
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 Deroghe
 
@@ -4953,7 +4952,7 @@ aeroporti di Ginevra e Zurigo oppure all’UFV.
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 2 Il
 
@@ -5103,7 +5102,7 @@ Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 2 Gli animali che non vengono macellati subito dopo il loro arrivo devono essere
 
@@ -5152,18 +5151,18 @@ Abbattimento dei pulcini
 ad effetto rapido, quali la triturazione o l’impiego di un’adeguata miscela di gas.
 2 I pulcini vivi non possono essere ammassati l’uno sull’altro.
 
-70
-
-455.1
-
-Protezione degli animali. O
-
 Sezione 3: Stordimento e dissanguamento degli animali
 Art. 184
 
 Metodi di stordimento ammessi
 
 1 Sono ammessi i seguenti metodi di stordimento:
+
+70
+
+455.1
+
+Protezione degli animali. O
 
 a.
 
@@ -5264,13 +5263,6 @@ Stordimento
 
 e senza dolori o sofferenze in uno stato di insensibilità e di incoscienza che si protrae
 fino alla morte.
-
-71
-
-455.1
-
-Protezione della natura e del paesaggio
-
 2 Se è impiegato un apparecchio di stordimento meccanico o elettrico, gli animali
 
 devono essere posizionati in modo tale che l’apparecchio possa essere applicato e
@@ -5279,6 +5271,12 @@ utilizzato senza difficoltà, con precisione e per la durata necessaria.
 
 lesioni evitabili e devono garantire che gli animali destinati alla macellazione siano
 storditi in piedi o in posizione eretta, eccettuato il pollame.
+71
+
+455.1
+
+Protezione della natura, del paesaggio e degli animali
+
 4 Tranne in caso di macellazione rituale, il pollame deve essere stordito prima del
 
 dissanguamento.
@@ -5325,17 +5323,22 @@ Art. 188
 
 di esecuzione della legislazione sulla protezione degli animali nelle aziende di
 macellazione.
+2 Le ispezioni e i controlli devono essere effettuati in coordinazione con il controllo
+
+degli animali da macello e il controllo delle carni secondo l’ordinanza del
+23 novembre 2005128 concernente la macellazione e il controllo delle carni.
+128
 
 72
+
+[RU 2005 5493, 2006 4807 4809, 2007 561 all. 2 n. 2 2711 n. II 1, 2008 5169, 2011 2699
+all. 8 n. II 2 5453 all. 2 n. II 2, 2013 3041 n. I 8, 2014 1691 all. 3 n. II 6, 2015 3629 5201
+all. n. II 3. RU 2017 411 art. 62]. Vedi ora la l’O del 16 dic. 2016 (RS 817.190).
 
 Protezione degli animali. O
 
 455.1
 
-2 Le ispezioni e i controlli devono essere effettuati in coordinazione con il controllo
-
-degli animali da macello e il controllo delle carni secondo l’ordinanza del
-23 novembre 2005128 concernente la macellazione e il controllo delle carni.
 3 Per la sorveglianza ufficiale dell’esecuzione della legislazione sulla protezione
 
 degli animali nell’ambito della macellazione non sono riscossi emolumenti.
@@ -5387,10 +5390,14 @@ b.
 
 il personale del macello che si occupa degli animali vivi.
 
-128
+3 Il DFI disciplina gli obiettivi di apprendimento, la forma, la durata e il contenuto
+
+dell’aggiornamento.
+4 Esso disciplina gli obiettivi di apprendimento, la forma, la durata e il contenuto del
+
+perfezionamento per i responsabili d’esperimento in materia di sperimentazione
 129
 
-RS 817.190
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3709).
 130 Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
@@ -5399,14 +5406,8 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
-3 Il DFI disciplina gli obiettivi di apprendimento, la forma, la durata e il contenuto
-
-dell’aggiornamento.
-4 Esso disciplina gli obiettivi di apprendimento, la forma, la durata e il contenuto del
-
-perfezionamento per i responsabili d’esperimento in materia di sperimentazione
 animale nonché il perfezionamento per gli impiegati del commercio al dettaglio nel
 commercio specializzato di animali.
 Art. 191
@@ -5455,7 +5456,18 @@ Art. 193
 Attestato di formazione
 
 1 Sono considerati attestati di formazione:
+
 131
+
+a.
+
+per una formazione di cui all’articolo 192 capoverso 1 lettera a: diploma
+professionale o universitario;
+
+b.
+
+per una formazione di cui all’articolo 192 capoverso 1 lettera b: conferma di
+conseguimento della formazione;
 
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3709).
@@ -5468,19 +5480,9 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 
 Protezione degli animali. O
 
-455.1
-
-a.
-
-per una formazione di cui all’articolo 192 capoverso 1 lettera a: diploma
-professionale o universitario;
-
-b.
-
-per una formazione di cui all’articolo 192 capoverso 1 lettera b: conferma di
-conseguimento della formazione;
-
 c.
+
+455.1
 
 per una formazione di cui all’articolo 192 capoverso 1 lettera c: attestato di
 competenza.
@@ -5536,6 +5538,13 @@ Guardiani di animali
 
 Ai sensi della presente ordinanza si intendono per guardiani di animali le persone
 titolari di:
+
+134
+135
+136
+137
+138
+
 a.
 
 un attestato federale di capacità di cui all’articolo 38 LFPr136;
@@ -5545,21 +5554,23 @@ b.
 un certificato di capacità secondo l’ordinanza del DFI del 22 agosto 1986137
 concernente l’ottenimento del certificato di capacità di guardiano d’animali;
 
-134
+c.
+
+un certificato di capacità rilasciato dall’USAV prima del 1998138.
 
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3709).
-135 RS 412.10
-136 RS 412.10
+RS 412.10
+RS 412.10
+[RU 1986 1511. RU 2008 4303 art. 70]. Vedi ora l’O del 5 set. 2008 concernente le
+formazioni per la detenzione e il trattamento degli animali (RS 455.109.1).
+Art. 75 cpv. 2 dell’O del 27 mag. 1981 sulla protezione degli animali (RU 1981 572).
 
 75
 
 455.1
-c.
 
-Protezione della natura e del paesaggio
-
-un certificato di capacità rilasciato dall’USAV prima del 1998138.
+Protezione della natura, del paesaggio e degli animali
 
 Art. 196
 
@@ -5616,22 +5627,22 @@ Riconoscimento da parte dell’USAV e dell’autorità cantonale
 
 colo 198 capoverso 2 e il perfezionamento specialistico per gli impiegati del commercio al dettaglio con indirizzo Commercio specializzato di animali di cui
 all’articolo 103 lettera b. Pubblica la lista delle formazioni e dei perfezionamenti
+riconosciuti. Decide in merito all’equipollenza delle formazioni estere secondo gli
+articoli 197 e 198.140
 
-137
-
-[RU 1986 1511. RU 2008 4303 art. 70]. Vedi ora l’O del 5 set. 2008 concernente le
-formazioni per la detenzione e il trattamento degli animali (RS 455.109.1).
-138 Art. 75 cpv. 2 dell’O del 27 mag. 1981 sulla protezione degli animali (RU 1981 572).
-139 RS 412.10
+139
+140
 
 76
+
+RS 412.10
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
 
 Protezione degli animali. O
 
 455.1
 
-riconosciuti. Decide in merito all’equipollenza delle formazioni estere secondo gli
-articoli 197 e 198.140
 2 Esso può affidare a organizzazioni esterne lo svolgimento o il controllo di qualità
 
 dei corsi di formazione e perfezionamento. Il capitolato d’oneri e i criteri di qualità
@@ -5673,11 +5684,12 @@ Organizzazione delle formazioni specialistiche
 
 mazione e di aggiornamento per il trasporto di animali in collaborazione con le
 associazioni di categoria.
-140
+2 Le aziende addette alla macellazione di animali organizzano, in collaborazione con
+
+le associazioni di categoria, corsi di formazione e aggiornamento sul modo di trattare gli animali da macello.
+141
 
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-141 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3709).
 142 Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
 143 Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
@@ -5686,11 +5698,8 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
-2 Le aziende addette alla macellazione di animali organizzano, in collaborazione con
-
-le associazioni di categoria, corsi di formazione e aggiornamento sul modo di trattare gli animali da macello.
 3 Gli istituti e i laboratori di sperimentazione animale organizzano, in collaborazione
 
 con le associazioni di categoria, corsi di formazione, perfezionamento e aggiornamento sul modo di trattare gli animali da laboratorio e sull’esecuzione degli esperimenti.
@@ -5833,7 +5842,7 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 g.
 
@@ -5991,7 +6000,7 @@ il perfezionamento e l’aggiornamento delle persone impiegate nel settore veter
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 2 L’autorità concedente revoca un’autorizzazione se i presupposti fondamentali non
 sono più adempiuti oppure se, nonostante avvertimento, le condizioni e gli oneri non
@@ -6025,25 +6034,26 @@ Aziende agricole detentrici di animali
 1 Il servizio specializzato cantonale provvede affinché le detenzioni di bovini, lama,
 
 alpaca, equini, suini, caprini, ovini, conigli e volatili domestici siano controllate.
-2 La frequenza e il coordinamento dei controlli sono retti dall’ordinanza del 23 otto-
+2 La frequenza e il coordinamento dei controlli sono disciplinati dall’ordinanza del
 
-bre 2013158 sul coordinamento dei controlli delle aziende agricole.159
+16 dicembre 2016158 sul piano di controllo nazionale della catena alimentare e degli
+oggetti d’uso e dall’ordinanza del 23 ottobre 2013159 sul coordinamento dei controlli
+delle aziende agricole.160
 3 Il servizio specializzato cantonale redige annualmente, secondo le disposizioni
 
 dell’USAV, un rapporto sulla propria attività di controllo e sulle misure disposte.
 4 Le autorità cantonali competenti provvedono affinché i risultati dei controlli uffi-
 
 ciali eseguiti negli effettivi degli animali da reddito siano inseriti nel sistema
-dʼinformazione per i dati sui controlli (Acontrol) di cui agli articoli 6–9 dellʼordi-
-
 154
 
 155
 
 156
 157
-33
+158
 159
+160
 
 82
 
@@ -6056,35 +6066,23 @@ dʼinformazione per il servizio veterinario pubblico, in vigore dal 1° lug. 201
 Introdotto dal n. I dell’O del 20 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5001).
 Nuovo testo giusta il n. 1 dell’all. 2 dall’O del 26 ott. 2011 sul coordinamento dei
 controlli, in vigore dal 1° gen. 2012 (RU 2011 5297).
+RS 817.032
 RS 910.15
-Nuovo testo giusta il n. 1 dell’all. 3 dell’O del 23 ott. 2013 sul coordinamento dei
-controlli delle aziende agricole, in vigore dal 1° gen. 2014 (RU 2013 3867).
-
-455.1
+Nuovo testo giusta il n. 2 dell’all. 3 all’O del 16 dic. 2016 sul piano di controllo nazionale
+della catena alimentare e degli oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 339).
 
 Protezione degli animali. O
 
-nanza del 23 ottobre
-dellʼagricoltura.161
+455.1
 
-2013160
-
-sui
-
-sistemi
-
-dʼinformazione
-
-nel
-
-campo
-
+dʼinformazione per i dati sui controlli (Acontrol) di cui agli articoli 6–9 dellʼordinanza del 23 ottobre 2013161 sui sistemi dʼinformazione nel campo
+dellʼagricoltura.162
 5 Un’organizzazione privata può essere incaricata di svolgere controlli unicamente
 
-se è accreditata secondo la norma europea ISO/IEC 17020162 «Criteri generali per il
+se è accreditata secondo la norma europea ISO/IEC 17020163 «Criteri generali per il
 funzionamento dei vari tipi di organismi che effettuano attività di ispezione» e
-secondo l’ordinanza del 17 giugno 1996163 sull’accreditamento e sulla designazione.
-Art. 214164
+secondo l’ordinanza del 17 giugno 1996164 sull’accreditamento e sulla designazione.
+Art. 214165
 
 Detenzioni di animali selvatici soggette ad autorizzazione
 
@@ -6123,24 +6121,24 @@ a.
 
 il rispetto delle condizioni e degli oneri legati all’autorizzazione;
 
-160
 161
+162
 
 RS 919.117.71
 Nuovo testo giusta l’all. 3 n. II 2 all’O del 6 giu. 2014 concernente i sistemi
 dʼinformazione per il servizio veterinario pubblico, in vigore dal 1° lug. 2014
 (RU 2014 1691).
-162 Il testo di questa norma è ottenibile presso l’Associazione svizzera di normalizzazione,
+163 Il testo di questa norma è ottenibile presso l’Associazione svizzera di normalizzazione,
 Bürglistrasse 29, 8400 Winterthur (www.snv.ch).
-163 RS 946.512
-164 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+164 RS 946.512
+165 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3709).
 
 83
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 b.
 
@@ -6236,7 +6234,7 @@ L’abrogazione e la modifica del diritto previgente sono disciplinate nell’al
 Sezione 2: Disposizioni transitorie e derogatorie
 Art. 221
 
-Disposizione transitoria della modifica del 27 giugno 2001165
+Disposizione transitoria della modifica del 27 giugno 2001166
 
 Per le detenzioni di animali selvatici esistenti il 1° settembre 2001, per i parchi e i
 bacini esistenti – a eccezione dei parchi per ara, cacatua e iguane di grossa taglia – è
@@ -6255,13 +6253,13 @@ animali.
 2 Le persone in grado di dimostrare che il 1° settembre 2008 erano registrate come
 
 gestori di un’azienda di detenzione professionale di cavalli non devono presentare
-l’attestato di formazione di cui all’articolo 31 capoverso 5.166
+l’attestato di formazione di cui all’articolo 31 capoverso 5.167
 3 I requisiti di formazione di cui all’articolo 132 per i responsabili d’esperimento e di
 
 cui all’articolo 134 per le persone che eseguono esperimenti sugli animali non
 devono essere soddisfatti dalle persone che esercitavano già questa funzione prima
 del 1° luglio 1999.
-4 ...167
+4 ...168
 
 Art. 223
 
@@ -6274,19 +6272,19 @@ diritto previgente.
 
 prima del 1° luglio 2008 si applica il diritto previgente.
 
-165
 166
+167
 
 RU 2001 2063
 Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009
 (RU 2009 565).
-167 Abrogato dal n. I dell’O del 23 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4871).
+168 Abrogato dal n. I dell’O del 23 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4871).
 
 85
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione della natura, del paesaggio e degli animali
 
 3 Agli esperimenti sugli animali che l’autorità cantonale ha dichiarato non soggetti
 
@@ -6303,7 +6301,7 @@ Art. 225
 Altre disposizioni derogatorie
 
 Altre disposizioni transitorie figurano nell’allegato 5.
-Art. 225a168
+Art. 225a169
 
 Disposizioni transitorie della modifica del 23 ottobre 2013
 
@@ -6341,7 +6339,7 @@ Art. 226
 
 2008.
 
-168
+169
 
 86
 
@@ -6361,7 +6359,7 @@ entrano in vigore il 1° gennaio 2009.
 Protezione della natura e del paesaggio
 
 455.1
-Allegato 1169
+Allegato 1170
 (art. 10)
 
 Requisiti minimi per la detenzione di animali domestici
@@ -6369,7 +6367,7 @@ Osservazioni preliminari
 Salvo diversa indicazione, le misure qui indicate delimitano spazi liberi. Esse possono essere ridotte solo per arrotondamento degli angoli o per
 sistemare poste di foraggiamento o abbeveraggio negli angoli.
 
-169
+170
 
 88
 
@@ -8261,7 +8259,7 @@ Protezione degli animali. O
 
 455.1
 
-Allegato 2170
+Allegato 2171
 (art. 10)
 
 Requisiti minimi per la detenzione di animali selvatici (con o senza autorizzazione)
@@ -8299,7 +8297,7 @@ delle esigenze della specie interessata, p. es. aprendo finestre o porte e soffi
 un’adeguata temperatura, la luce diretta del sole o illuminando il parco con una luce artificiale che presenti uno spettro luminoso simile a
 quello della luce naturale. In questo caso le dimensioni del parco interno devono corrispondere almeno a quelle di un parco esterno o, se
 
-170
+171
 
 109
 
@@ -12111,6 +12109,19 @@ Elefanti marini, trichechib)
 10
 15
 
+18
+19
+
+Delfini, marsovinib)
+Platanistidi asiaticib)
+
+129
+
+Per ogni animale in piùa) Requisiti particolari
+
+1)
+1)
+
 3
 
 250
@@ -12120,12 +12131,6 @@ Elefanti marini, trichechib)
 40
 
 1)
-
-18
-19
-
-Delfini, marsovinib)
-Platanistidi asiaticib)
 
 5
 
@@ -12146,13 +12151,6 @@ Platanistidi asiaticib)
 25
 
 2) 5)
-
-129
-
-Per ogni animale in piùa) Requisiti particolari
-
-1)
-1)
 
 Protezione della natura e del paesaggio
 
@@ -13441,8 +13439,8 @@ Elodermi (Heloderma)
 40
 41
 
-171
 172
+173
 
 138
 
@@ -13451,7 +13449,7 @@ a)
 Varani (Varanidae)
 Varani terricoli di grossa taglia
 a)
-provenienti dalle zone aride171
+provenienti dalle zone aride172
 a)
 Varani terricoli di grossa taglia
 provenienti da zone semiaride e umide
@@ -13459,7 +13457,7 @@ provenienti da zone semiaride e umide
 V. nebulosus)
 a)
 Varani arboricoli di grossa taglia
-provenienti da zone umide172
+provenienti da zone umide173
 a)
 Varani semiacquatici di grossa taglia
 (Varanus niloticus, V. ornatus, V. salvator)
@@ -13527,7 +13525,7 @@ Bacino
 42
 
 Pitonidi (Pythonidae) e boidi (Boidae)
-Boidi di grossa taglia173
+Boidi di grossa taglia174
 
 a)
 
@@ -13711,7 +13709,7 @@ Elapidi di grossa taglia
 Cobra reale (Ophiophagus hannah)
 Cobra d’acqua (Boulengerina annulata)
 
-173
+174
 
 Epicrates angulifer, Liasis olivaceus, L. oenpelliensis, L. papuanus, Morelia amethistina, M. boeleni, Python molurus, P. natalensis, P. reticulatus, P. sebae.
 
@@ -13803,7 +13801,7 @@ Vipere (Viperidae)
 Atractaspididae
 Vipere e crotali terricoli
 (Viperinae e Crotalinae)
-Viperidi e crotalini174
+Viperidi e crotalini175
 
 a)
 a)
@@ -13889,7 +13887,7 @@ determinate specie 13)
 59
 
 Coccodrilli (Crocodilia)
-Alligatori, gaviali, caimani, coccodrilli175 a)
+Alligatori, gaviali, caimani, coccodrilli176 a)
 
 1
 
@@ -13928,8 +13926,8 @@ Tuatara (Sphenodon spp.)
 
 3) 7) 9) 11) 16)
 
-174
 175
+176
 
 Bitis peringueyi, B. schneideri, Cerastes spp., Crotalus cerastes, Eristicophis macmahoni, Pseudocerastes persicus.
 Alligatori, caimani, coccodrilli, gaviali, Mecistops, Melanosuchus, Paleosuchus, Osteolaemus, Tomistoma.
@@ -15139,7 +15137,7 @@ cm
 
 Protezione degli animali. O
 
-Allegato 4176
+Allegato 4177
 (art. 165 cpv. 1 lett. f)
 
 Spazio minimo per il trasporto di animali da reddito
@@ -15147,7 +15145,7 @@ Osservazioni preliminari
 Le misure indicano lo spazio minimo medio per animale, non sono ammesse misure inferiori.
 A seconda della durata del trasporto, delle condizioni degli animali e delle condizioni climatiche può essere necessario aumentare i valori minimi.
 
-176
+177
 
 159
 
@@ -15426,7 +15424,7 @@ giorno
 
 Protezione degli animali. O
 
-Allegato 5177
+Allegato 5178
 (art. 225)
 
 Disposizioni transitorie
@@ -15490,7 +15488,7 @@ oltre 10 unità di bestiame grosso da reddito
 
 Cifra
 
-177
+178
 
 163
 
@@ -16684,16 +16682,16 @@ Allegato 6
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 27 maggio 1981178 sulla protezione degli animali è abrogata.
+L’ordinanza del 27 maggio 1981179 sulla protezione degli animali è abrogata.
 II
 Le seguenti ordinanze sono modificate come segue:
-…179
+…180
 
-178
+179
 
 [RU 1981 572, 1986 1408, 1991 2349, 1997 1121, 1998 2303, 2001 1337 all. n. 1 2063,
 2006 1427 5217 all. n. 2, 2007 1847 all. 3 n. 1]
-179 Le mod. possono essere consultate alla RU 2008 2985.
+180 Le mod. possono essere consultate alla RU 2008 2985.
 
 175
 
