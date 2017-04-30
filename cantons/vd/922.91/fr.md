@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "922.91"
 title: "CONCORDAT sur l'exercice et la surveillance de la chasse"
 lang: "fr"
-version: "2006-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/5da37463-896a-49a4-a332-880e0dbc4432/html"
+version: "2017-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/922.91?id=afa49724-729a-4f0d-a15b-cc5fe958df79"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18820"
 format: "portal-html"
 ---
@@ -67,22 +67,18 @@ Ont adhéré à ce concordat les cantons de Neuchâtel (22.8.1978), Fribourg (10
 
 ###### Art. 8[^5]
 
-<sup>1</sup> Les heures pendant lesquelles la chasse est autorisée sur le territoire des cantons concordataires sont les suivantes:
+<sup>1</sup> Les cantons concordataires peuvent autoriser la chasse sur leur territoire durant les heures suivantes, pour autant que la visibilité soit suffisante :
 
-- de 5 h30 à 18 h30 en septembre (heure d'hiver)
-- de 6 h30 à 19 h30 en septembre (heure d'été)
-- de 6 h00 à 18 h00 en octobre (heure d'hiver)
-- de 7 h00 à 19 h00 en octobre (heure d'été)
-- de 7 h00 à 18 h00 en novembre
-- de 7 h30 à 17 h30 en décembre
-- de 7 h30 à 17 h30 en janvier
-- de 7 h00 à 18 h00 en février
+- a. heure d'été : de 05h00 à 22h00
+- b. heure d'hiver : de 06h00 à 20h00
 
-<sup>2</sup> Pour des besoins de gestion de la faune, les cantons concordataires peuvent ajouter une demi-heure après les heures du soir sus-indiquées.
+<sup>2</sup> Ils veillent par ailleurs à harmoniser les heures de chasse entre eux afin de garantir une gestion cohérente et concertée.
 
-<sup>2bis</sup> Pour la chasse du sanglier et du cerf, les cantons peuvent fixer l'heure de fermeture à 20h30 (heure d'été) au mois de septembre et à 20h00 (heure d'été) (19h00 heure d'hiver) au mois d'octobre.
+<sup>2bis</sup> …
 
-<sup>3</sup> En dehors des heures mentionnées dans le présent article, les armes doivent être déchargées.
+<sup>3</sup> Au besoin, les horaires mentionnés ci-dessus peuvent être prolongés, en particulier pour la chasse du sanglier et du cerf, pour autant que la préservation des espèces animales menacées soit assurée.
+
+<sup>4</sup> En dehors des heures de chasse, les armes doivent être déchargées.
 
 # Chapitre IV Police de la chasse
 
