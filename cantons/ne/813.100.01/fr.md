@@ -3,235 +3,133 @@ jurisdiction: "NE"
 number: "813.100.01"
 title: "Règlement d'organisation de la commission tripartite de l’assurance-chômage"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/55067/fr"
+version: "2017-05-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/813.100.01.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10363"
-format: "pdf"
+format: "portal-html"
 ---
 
-813.100.01
-26
-août
-2009
+26 août 2009
 
-Règlement
-d'organisation de la commission tripartite de
-l’assurance-chômage
+Règlement<br>d'organisation de la commission tripartite de l’assurance-chômage
 
-Etat au
-er
-1 août 2011
+[^1]
+
+Etat au<br>1<sup>er</sup> mai 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas
-d'insolvabilité (LACI), du 25 juin 19821);
-vu la loi sur l'emploi et l'assurance-chômage (LEmpl), du 25 mai 20042);
+
+vu la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (LACI), du 25 juin 1982[^2];
+
+vu la loi sur l'emploi et l'assurance-chômage (LEmpl), du 25 mai 2004[^3];
+
 sur la proposition du conseiller d'Etat, chef du Département de l'économie,
+
 arrête:
 
-Rôle
+###### Article premier[^4] Rôle
 
-Article premier 1Une commission tripartite (ci-après: la commission) au sens
-de l'article 85d de la loi fédérale sur l'assurance-chômage obligatoire et
-l'indemnité en cas d'insolvabilité (LACI) et de l'article 12 de la loi cantonale sur
-l'emploi et l'assurance-chômage (LEmpl), est constituée pour conseiller le
-service de l'emploi dans la conduite des offices régionaux de placement (ORP)
-et la mise en œuvre des mesures du marché du travail.
-2
+<sup>1</sup> Une commission tripartite (ci-après: la commission) au sens de l'article 85d de la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (LACI) et de l'article 12 de la loi cantonale sur l'emploi et l'assurance-chômage (LEmpl), est constituée pour conseiller l'office du marché du travail (ci-après: OMAT) rattaché au service de l'emploi.
 
-La commission conseille le service de l'emploi et les ORP dans leur activité et
-les renseigne sur les attentes des employeurs et des demandeurs d'emploi.
-Composition
+<sup>2</sup> La commission conseille l'OMAT dans son activité et le renseigne sur les attentes des employeurs et des demandeurs d'emploi.
 
-Article 23) 1La commission est composée de neuf membres avec voix
-délibératives et de quatre membres avec voix consultatives.
-2
+###### Article 2[^5] Composition
 
-Sont membres avec voix délibératives:
+<sup>1</sup> La commission est composée de neuf membres avec voix délibératives et de quatre membres avec voix consultatives.
 
-a) trois représentants des employeurs;
-b) trois représentants des travailleurs;
-c) trois représentants de l'autorité du marché du travail dont le chef du service
-de l’emploi.
-3
+<sup>2</sup> Sont membres avec voix délibératives:
 
-Le directeur de la caisse cantonale neuchâteloise d'assurance-chômage, la
-direction juridique du service de l’emploi ainsi que le chef du service des
-formations postobligatoires et de l'orientation sont membres avec voix
-consultatives.
-4
+- a) trois représentants des employeurs;
+- b) trois représentants des travailleurs;
+- c) trois représentants de l'autorité du marché du travail dont le chef du service de l’emploi.
 
-La commission peut inviter d'autres personnes à participer aux séances en
-fonction de l'ordre du jour.
-Désignation
+<sup>3</sup> Le directeur de la caisse cantonale neuchâteloise d'assurance-chômage, le chef de l'office des relations et des conditions de travail (ci-après: ORCT) du service de l’emploi ainsi que le chef du service des formations postobligatoires et de l'orientation sont membres avec voix consultatives.
 
-Art. 3 Les membres de la commission sont nommés par le Conseil d'Etat au
-début de chaque législature et en cas de vacance.
+<sup>4</sup> La commission peut inviter d'autres personnes à participer aux séances en fonction de l'ordre du jour.
 
-o
+###### Art. 3 Désignation
 
-FO 2009 N 34
-1)
-RS 837.0
-2)
-RSN 813.10
-3)
-er
-Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier
-er
-2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
+Les membres de la commission sont nommés par le Conseil d'Etat au début de chaque législature et en cas de vacance.
 
-1
+###### Art. 4 Devoir de réserve
 
-813.100.01
-Devoir de réserve
+Les membres de la commission sont tenus par un devoir de réserve à propos des objets sur lesquels portent les délibérations de la commission. Pour certains objets soumis à la commission, ils peuvent être tenus de garder le secret.
 
-Art. 4 Les membres de la commission sont tenus par un devoir de réserve à
-propos des objets sur lesquels portent les délibérations de la commission.
-Pour certains objets soumis à la commission, ils peuvent être tenus de garder
-le secret.
+###### Art. 5 Droit de vote
 
-Droit de vote
+Chaque membre avec voix délibérative dispose d'une voix.
 
-Art. 5 Chaque membre avec voix délibérative dispose d'une voix.
+###### Art. 6 Présidence
 
-Présidence
+La commission siège sous la présidence du chef du service de l'emploi.
 
-Art. 6 La commission siège sous la présidence du chef du service de l'emploi.
+###### Art. 7 Secrétariat
 
-Secrétariat
+Le secrétariat de la commission est assuré par le service de l'emploi.
 
-Art. 7 Le secrétariat de la commission est assuré par le service de l'emploi.
+###### Art. 8 Réunions
 
-Réunions
+<sup>1</sup> La commission se réunit sur convocation du président aussi souvent que nécessaire mais au moins deux fois par année ou sur demande d'au moins trois membres.
 
-Art. 8 1La commission se réunit sur convocation du président aussi souvent
-que nécessaire mais au moins deux fois par année ou sur demande d'au
-moins trois membres.
-2
+<sup>2</sup> La convocation doit être adressée aux membres au moins dix jours avant la séance et contenir un ordre du jour précis.
 
-La convocation doit être adressée aux membres au moins dix jours avant la
-séance et contenir un ordre du jour précis.
-Décisions
+###### Art. 9 Décisions
 
-Art. 9
+<sup>1</sup> Les décisions se prennent à la majorité des membres présents.
 
-1
+<sup>2</sup> La commission ne peut valablement délibérer que si la moitié au moins de ses membres avec voix délibératives est présente.
 
-Les décisions se prennent à la majorité des membres présents.
+<sup>3</sup> Si le quorum n'est pas atteint, soit une nouvelle séance est convoquée conformément à l'article 8, sans exigence d'un quorum, soit les décisions sont prises par voie de circulation. Dans ce dernier cas, une majorité des trois quarts des membres est requise.
 
-2
+###### Art. 10 Procès-verbal
 
-La commission ne peut valablement délibérer que si la moitié au moins de ses
-membres avec voix délibératives est présente.
-3
+<sup>1</sup> Les décisions de la commission font l'objet d'un procès-verbal.
 
-Si le quorum n'est pas atteint, soit une nouvelle séance est convoquée
-conformément à l'article 8, sans exigence d'un quorum, soit les décisions sont
-prises par voie de circulation. Dans ce dernier cas, une majorité des trois
-quarts des membres est requise.
-Procès-verbal
+<sup>2</sup> Sur demande expresse, le résultat du vote de la commission ou les positions minoritaires sont également consignés au procès-verbal.
 
-Art. 10
+###### Art. 11 Rémunération
 
-1
+Les membres de la commission sont indemnisés conformément à l'arrêté concernant les indemnités de présence et de déplacement des membres des commissions administratives, consultatives, d'examens ou d'experts, du 26 décembre 1972[^6].
 
-Les décisions de la commission font l'objet d'un procès-verbal.
+###### Art. 12[^7] Tâches
 
-2
+<sup>1</sup> Conformément à la législation fédérale, la commission est compétente pour:
 
-Sur demande expresse, le résultat du vote de la commission ou les positions
-minoritaires sont également consignés au procès-verbal.
-Rémunération
+- a) émettre des préavis au sujet de l'activité de l'OMAT et de son organisation et concernant les modifications projetées dans ce domaine;
+- b) émettre des préavis et procéder à des évaluations concernant les mesures collectives du marché du travail existantes ou projetées et les conditions de leur déroulement;
+- c) se prononcer sur le caractère convenable d'un emploi dont la rémunération est inférieure à l'indemnité de chômage de l'assuré, en vertu de l'article 16, alinéa 2, lettre *i,* LACI;
+- d) renseigner l'OMAT sur les attentes des employeurs et des demandeurs d'emploi.
 
-Art. 11 Les membres de la commission sont indemnisés conformément à
-l'arrêté concernant les indemnités de présence et de déplacement des
-membres des commissions administratives, consultatives, d'examens ou
-d'experts, du 26 décembre 19724).
+<sup>2</sup> La commission assume en outre les éventuelles autres tâches qui lui sont attribuées en vertu de la législation fédérale et cantonale.
 
-Tâches
+###### Art. 13[^8] Fonctionnement
 
-Art. 12 1Conformément
-compétente pour:
+<sup>1</sup> La commission travaille sur la base des documents et rapports que lui adresse le service de l'emploi.
 
-à
+<sup>2</sup> Les membres de la commission peuvent suggérer le traitement de questions particulières en lien avec l'activité de l'OMAT. Ils en font la demande au cours d'une séance de commission ou par requête écrite adressée au service de l'emploi et joignent à leur requête les documents utiles dont ils disposent éventuellement.
 
-la
+###### Art. 14 Rapport annuel
 
-législation fédérale,
+La commission établit chaque année un rapport de ses activités, qu'elle transmet à l'organe de compensation de l'assurance-chômage (seco).
 
-la
+###### Art. 15 Financement
 
-commission
+La commission ne dispose pas de budget particulier. Les indemnités prévues par l'article 11 sont prélevées sur le budget du service de l'emploi.
 
-est
+###### Art. 16 Entrée en vigueur, exécution et publication
 
-a) émettre des préavis au sujet de l'activité des ORP et de leur organisation et
-concernant les modifications projetées dans ce domaine;
-b) émettre des préavis et procéder à des évaluations concernant les mesures
-collectives du marché du travail existantes ou projetées et les conditions de
-leur déroulement;
-c) se prononcer sur le caractère convenable d'un emploi dont la rémunération
-est inférieure à l'indemnité de chômage de l'assuré, en vertu de l'article 16,
-alinéa 2, lettre i, LACI;
+<sup>1</sup> Le présent règlement entre en vigueur immédiatement.
 
-4)
+<sup>2</sup> Il abroge le règlement d’organisation de la commission tripartite des ORP du 13 décembre 2000[^9].
 
-2
+<sup>3</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-RSN 152.72
-
-813.100.01
-d) renseigner le service de l'emploi et les ORP sur les attentes des
-employeurs et des demandeurs d'emploi.
-2
-
-La commission assume en outre les éventuelles autres tâches qui lui sont
-attribuées en vertu de la législation fédérale et cantonale.
-Fonctionnement
-
-Art. 13 1La commission travaille sur la base des documents et rapports que
-lui adresse le service de l'emploi.
-2
-
-Les membres de la commission peuvent suggérer le traitement de questions
-particulières en lien avec l'activité des ORP ou la mise en œuvre des mesures
-du marché du travail. Ils en font la demande au cours d'une séance de
-commission ou par requête écrite adressée au service de l'emploi et joignent à
-leur requête les documents utiles dont ils disposent éventuellement.
-Rapport annuel
-
-Art. 14 La commission établit chaque année un rapport de ses activités,
-qu'elle transmet à l'organe de compensation de l'assurance-chômage (seco).
-
-Financement
-
-Art. 15 La commission ne dispose pas de budget particulier. Les indemnités
-prévues par l'article 11 sont prélevées sur le budget du service de l'emploi.
-
-Entrée en vigueur,
-exécution et
-publication
-
-Art. 16
-
-1
-
-Le présent règlement entre en vigueur immédiatement.
-
-2
-
-Il abroge le règlement d’organisation de la commission tripartite des ORP du
-13 décembre 20005).
-3
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-5)
-
-o
-
-FO 2000 N 97
-
-3
+[^1]: FO 2009 No 34
+[^2]: RS 837.0
+[^3]: RSN 813.10
+[^4]: Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1<sup>er</sup> mai 2017
+[^5]: Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1<sup>er</sup> janvier 2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1<sup>er</sup> août 2011 et A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1<sup>er</sup> mai 2017
+[^6]: RSN 152.72
+[^7]: Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1<sup>er</sup> mai 2017
+[^8]: Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1<sup>er</sup> mai 2017
+[^9]: FO 2000 N<sup>o</sup>97
