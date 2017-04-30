@@ -3,369 +3,271 @@ jurisdiction: "GL"
 number: "V C/1/7"
 title: "Präventionsreglement"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/38990/de"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/243496/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7645"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-V C/1/7
 Präventionsreglement
-Vom 5. November 2013 (Stand 1. Januar 2014)
+
+Vom 5. November 2013 (Stand 1. Mai 2017)
 
 Der Verwaltungsrat der Glarnersach,
-gestützt auf Artikel 49 des Gesetzes über den Brandschutz und die Feuerwehr (Brandschutzgesetz)1) sowie Artikel 2 der Verordnung zum Gesetz über
-den Brandschutz und die Feuerwehr (Brandschutzverordnung) 2),
+
+gestützt auf Artikel 49 des Gesetzes über den Brandschutz und die Feuerwehr (Brandschutzgesetz)[^1] sowie Artikel 2 der Verordnung zum Gesetz über den Brandschutz und die Feuerwehr (Brandschutzverordnung)[^2],
+
 erlässt:
 
-1. Allgemeines
-Art. 1
+# 1. Allgemeines
 
-Funktionsbezeichnungen
+###### Art. 1 Funktionsbezeichnungen
 
-1
+<sup>1</sup> Die in diesem Reglement genannten Funktionen beziehen sich stets auf beide Geschlechter.
 
-Die in diesem Reglement genannten Funktionen beziehen sich stets auf
-beide Geschlechter.
-Art. 2
+###### Art. 2 Zuständigkeit
 
-Zuständigkeit
+<sup>1</sup> Die Abteilung Prävention ist für den Vollzug der Massnahmen gemäss diesem Reglement zuständig.
 
-1
+# 2. Vorbeugender Brandschutz
 
-Die Abteilung Prävention ist für den Vollzug der Massnahmen gemäss diesem Reglement zuständig.
+###### Art. 3 Technische Vorschriften
 
-2. Vorbeugender Brandschutz
-Art. 3
+<sup>1</sup> Folgende technische Vorschriften werden für verbindlich erklärt:
 
-Technische Vorschriften
+- a. die vom zuständigen Organ der Interkantonalen Vereinbarung zum Abbau von technischen Handelshemmnissen (IOTH) für verbindlich erklärten Schweizerischen Brandschutzvorschriften bestehend aus der Brandschutznorm und den Brandschutzrichtlinien;
+- b. das Schweizerische Brandschutzregister der Vereinigung Kantonaler Feuerversicherungen (VKF).
 
-1
+<sup>2</sup> Die von der Technischen Kommission Brandschutz (TKB) der VKF unter «Weitere Bestimmungen» aufgeführten Regelwerke des Bundes, Erlasse und Publikationen (Stand der Technik) von Fachverbänden und Normenorganisationen, welche die grundlegenden Anforderungen der Brandschutzvorschriften konkretisieren, sind verbindlich. Allfällige Ausnahmen sind durch den Verwaltungsrat zu genehmigen.
 
-Folgende technische Vorschriften werden für verbindlich erklärt:
-a.
-die vom zuständigen Organ der Interkantonalen Vereinbarung zum Abbau von technischen Handelshemmnissen (IOTH) für verbindlich erklärten Schweizerischen Brandschutzvorschriften bestehend aus der
-Brandschutznorm und den Brandschutzrichtlinien;
-b.
-das Schweizerische Brandschutzregister der Vereinigung Kantonaler
-Feuerversicherungen (VKF).
-2
-Die von der Technischen Kommission Brandschutz (TKB) der VKF unter
-«Weitere Bestimmungen» aufgeführten Regelwerke des Bundes, Erlasse und
-Publikationen (Stand der Technik) von Fachverbänden und Normenorganisationen, welche die grundlegenden Anforderungen der Brandschutzvorschriften konkretisieren, sind verbindlich. Allfällige Ausnahmen sind durch
-den Verwaltungsrat zu genehmigen.
-3
-Die entsprechenden Erlasse können bei der Glarnersach bezogen werden.
+<sup>3</sup> … \*
 
-1)
-2)
+###### Art. 4 Fachbegriffe
 
-GS V C/1/1
-GS V C/1/2
+<sup>1</sup> Die für den vorbeugenden Brandschutz verwendeten Fachbegriffe sind in der Brandschutzrichtlinie 10–15 «Begriffe und Definitionen» definiert. \*
 
-SBE 2013 44
+###### Art. 4a \* Brandschutzpläne, Flucht- und Rettungswegpläne, Feuerwehrpläne
 
-1
+<sup>1</sup> Im Brandschutzmerkblatt 2003-15 «Brandschutzpläne Flucht- und Rettungswegpläne Feuerwehrpläne» sind die Anforderungen an Brandschutz-, Flucht- und Rettungswegpläne sowie Feuerwehrpläne verbindlich festgelegt.
 
-V C/1/7
-Art. 4
+<sup>2</sup> Diese Pläne und Konzepte zählen gemäss Artikel 18 der Brandschutznorm zu den erforderlichen Dokumenten. Sie sind durch die Bauherrschaft erstellen zu lassen.
 
-Fachbegriffe
+<sup>3</sup> Sind gemäss dem Merkblatt solche Pläne notwendig, müssen:
 
-1
+- a. Brandschutzpläne und –konzepte spätestens mit den übrigen Baugesuchsunterlagen via Baubewilligungsbehörde der Glarnersach zur Beurteilung eingereicht werden;
+- b. Flucht- und Rettungswegpläne sowie Feuerwehrpläne beim Bezug der Baute in, durch die Glarnersach genehmigter Version, vorhanden sein.
 
-Die für den vorbeugenden Brandschutz verwendeten Fachbegriffe sind im
-von der TKB geführten Verzeichnis «Begriffe» definiert.
-Art. 5
+<sup>4</sup> Das Feuerwehrinspektorat ist bei Fragen zu Feuerwehrplänen für die Koordination zwischen dem Planersteller und der Ortsfeuerwehr zuständig.
 
-Brandschutztechnische Auflagen
+###### Art. 5 Brandschutztechnische Auflagen
 
-1
+<sup>1</sup> Für neu zu erstellende Bauten, Anlagen und Fahrnisbauten, sowie für Umbauten, Renovationen, Erweiterungen und Nutzungsänderungen werden brandschutztechnische Auflagen festgelegt.
 
-Für neu zu erstellende Bauten, Anlagen und Fahrnisbauten, sowie für Umbauten, Renovationen, Erweiterungen und Nutzungsänderungen werden
-brandschutztechnische Auflagen festgelegt.
-2
-Diese sind der Bauherrschaft durch die Gemeinde mit dem koordinierten
-Baubewilligungsentscheid zu eröffnen, wenn gleichzeitig ein Baubewilligungsverfahren läuft. In allen anderen Fällen sind sie direkt der Bauherrschaft zuzustellen.
-Art. 6
+<sup>2</sup> Diese sind der Bauherrschaft durch die Gemeinde mit dem koordinierten Baubewilligungsentscheid zu eröffnen, wenn gleichzeitig ein Baubewilligungsverfahren läuft. In allen anderen Fällen sind sie direkt der Bauherrschaft zuzustellen.
 
-Veranstaltungen
+###### Art. 6 Veranstaltungen
 
-1
+<sup>1</sup> Die Glarnersach legt für Veranstaltungen mit besonderem Gefahrenpotenzial, namentlich für:
 
-Die Glarnersach legt für Veranstaltungen mit besonderem Gefahrenpotenzial, namentlich für:
-a.
-Anlässe mit einer Personenbelegung, welche die für die Festlegung
-der erforderlichen Fluchtwege massgebende Personenbelegung übersteigt,
-b.
-Anlässe mit Aktivitäten, welche nicht auf die Fluchtwege der Räume
-abgestimmt sind,
-c.
-Anlässe im Freien ab 500 Personen und in Fahrnisbauten ab 300 Personen
+- a. Anlässe mit einer Personenbelegung, welche die für die Festlegung der erforderlichen Fluchtwege massgebende Personenbelegung übersteigt,
+- b. Anlässe mit Aktivitäten, welche nicht auf die Fluchtwege der Räume abgestimmt sind,
+- c. Anlässe im Freien ab 500 Personen und in Fahrnisbauten ab 300 Personen
+
 die zu treffenden Brandschutzmassnahmen fest.
-2
-Sie kann bei akuter Gefährdung von Personen die Durchführung einer Veranstaltung gemäss Artikel 9 Absatz 2 des Brandschutzgesetzes verbieten.
-Art. 7
-1
 
-Wärmetechnische Anlagen
+<sup>2</sup> Sie kann bei akuter Gefährdung von Personen die Durchführung einer Veranstaltung gemäss Artikel 9 Absatz 2 des Brandschutzgesetzes verbieten.
 
-Für die Erstellung oder Änderung von wärmetechnischen Anlagen, welche
-mit festen, flüssigen oder gasförmigen Brennstoffen betrieben werden, ist
-vor Beginn der Arbeiten ein schriftliches Gesuch einzureichen. Dieses wird
-auf die Einhaltung der Brandschutzvorschriften hin überprüft.
-2
-Der Bewilligungsentscheid (inkl. allfälligen brandschutztechnischen Auflagen) ist dem Gesuchsteller, dem Anlagebesitzer, dem beauftragten Kaminfeger, der Abteilung Umweltschutz und Energie und, bei gasförmigen Brennstoffen, dem gasliefernden Werk schriftlich mitzuteilen.
-3
-Mit der Ausführung darf erst nach erfolgter Bewilligung begonnen werden.
+###### Art. 7 Wärmetechnische Anlagen
 
-2
+<sup>1</sup> Für die Erstellung oder Änderung von wärmetechnischen Anlagen, welche mit festen, flüssigen oder gasförmigen Brennstoffen betrieben werden, ist vor Beginn der Arbeiten ein schriftliches Gesuch einzureichen. Dieses wird auf die Einhaltung der Brandschutzvorschriften hin überprüft.
 
-V C/1/7
-Art. 8
+<sup>2</sup> Der Bewilligungsentscheid (inkl. allfälligen brandschutztechnischen Auflagen) ist dem Gesuchsteller, dem Anlagebesitzer, dem beauftragten Kaminfeger, der Abteilung Umweltschutz und Energie und, bei gasförmigen Brennstoffen, dem gasliefernden Werk schriftlich mitzuteilen.
 
-Pyrotechnische Gegenstände zu Vergnügungszwecken
-(Feuerwerksartikel)
+<sup>3</sup> Mit der Ausführung darf erst nach erfolgter Bewilligung begonnen werden.
 
-1
+###### Art. 8 Pyrotechnische Gegenstände zu Vergnügungszwecken (Feuerwerksartikel)
 
-Für die Lagerung und den Verkauf von pyrotechnischen Gegenständen zu
-Vergnügungszwecken (Feuerwerksartikel) ist vorgängig bei der Glarnersach
-ein Gesuch einzureichen. Diese prüft die Gesuche, legt allfällige Auflagen
-fest und erteilt die Bewilligung zur Lagerung und den Verkauf.
-2
-Die Bewilligungsentscheide sind dem Gesuchsteller, der Kantonspolizei,
-der Standortgemeinde und dem zuständigen Feuerwehrkommando schriftlich mitzuteilen.
-Art. 9
+<sup>1</sup> Für die Lagerung und den Verkauf von pyrotechnischen Gegenständen zu Vergnügungszwecken (Feuerwerksartikel) ist vorgängig bei der Glarnersach ein Gesuch einzureichen. Diese prüft die Gesuche, legt allfällige Auflagen fest und erteilt die Bewilligung zur Lagerung und den Verkauf.
 
-Baukontrollen
+<sup>2</sup> Die Bewilligungsentscheide sind dem Gesuchsteller, der Kantonspolizei, der Standortgemeinde und dem zuständigen Feuerwehrkommando schriftlich mitzuteilen.
 
-1
+###### Art. 9 Baukontrollen
 
-Während der Bauausführung kann die Einhaltung der brandschutztechnischen Auflagen jederzeit kontrolliert werden.
-2
-Sind in den brandschutztechnischen Auflagen oder in der Bewilligung für
-wärmetechnische Anlagen für bestimmte Baustadien Zwischenkontrollen
-verfügt worden, haben die Bauherrschaft oder die durch diese beauftragten
-Vertreter die Glarnersach frühzeitig aufzubieten.
-3
-Bei Unterlassung oder wenn die Kontrolle wegen des Baufortschrittes unmöglich ist, kann der Rückbau angeordnet werden.
-Art. 10
+<sup>1</sup> Während der Bauausführung kann die Einhaltung der brandschutztechnischen Auflagen jederzeit kontrolliert werden.
 
-Abnahmekontrollen
+<sup>2</sup> Sind in den brandschutztechnischen Auflagen oder in der Bewilligung für wärmetechnische Anlagen für bestimmte Baustadien Zwischenkontrollen verfügt worden, haben die Bauherrschaft oder die durch diese beauftragten Vertreter die Glarnersach frühzeitig aufzubieten.
 
-1
+<sup>3</sup> Bei Unterlassung oder wenn die Kontrolle wegen des Baufortschrittes unmöglich ist, kann der Rückbau angeordnet werden.
 
-Die Bauherrschaft hat der Glarnersach die Fertigstellung des Bauvorhabens unverzüglich anzuzeigen.
-2
-Nach der Bauvollendung wird die Einhaltung der brandschutztechnischen
-Auflagen kontrolliert. Bauten mit Brandmelde-, Wasserlösch- oder Rauchverdrängungsanlagen dürfen erst nach erfolgreicher Abnahmekontrolle dieser Anlagen bezogen werden.
-3
-Abnahmekontrollen erfolgen nach vorheriger schriftlicher Ankündigung.
-Art. 11
+###### Art. 10 Abnahmekontrollen
 
-Periodische Kontrollen
+<sup>1</sup> Die Bauherrschaft hat der Glarnersach die Fertigstellung des Bauvorhabens unverzüglich anzuzeigen.
 
-1
+<sup>2</sup> Nach der Bauvollendung wird die Einhaltung der brandschutztechnischen Auflagen kontrolliert. Bauten mit Brandmelde-, Wasserlösch- oder Rauchschutzdruckanlagen dürfen erst nach erfolgreicher Abnahmekontrolle dieser Anlagen bezogen werden. \*
 
-Mit periodischen Kontrollen wird bei bestehenden Bauten, Anlagen und
-Fahrnisbauten die Einhaltung der Brandschutzvorschriften überprüft.
-2
-Periodische Kontrollen erfolgen nach schriftlicher Ankündigung.
-3
-Der Kontrollturnus beträgt für:
-a.
-Beherbergungsbetriebe (Spitäler, Heime)
-alle 4 Jahre
-b.
-Beherbergungsbetriebe (Hotels, Pensionen, Ferienheime)
-1.
-mehr als 50 Gästebetten (exkl. SAC-Hütten)
-alle 4 Jahre
-2.
-bis 50 Gästebetten (exkl. SAC-Hütten)
-alle 6 Jahre
-3.
-zivil genutzte Truppenlager und Zivilschutzanlagen alle 6 Jahre
-4.
-abgelegene Betriebe (SAC-Hütten, Skihäuser)
-alle 8 Jahre
-c.
-Verkaufsgeschäfte
-1.
-über 1200 m²
-alle 4 Jahre
-2.
-über 200 m² bis 1200 m²
-alle 8 Jahre
-3
+<sup>3</sup> Abnahmekontrollen erfolgen nach vorheriger schriftlicher Ankündigung.
 
-V C/1/7
-3.
-bis 200 m²
-alle 15 Jahre
-Gebäude mit Räumen mit grosser Personenbelegung
-1.
-über 300 Personen
-alle 4 Jahre
-2.
-bis 300 Personen
-alle 8 Jahre
-e.
-Parkhäuser und Einstellräume für Motorfahrzeuge
-1.
-über 600 m²
-alle 8 Jahre
-2.
-über 150 bis 600 m²
-alle 15 Jahre
-f.
-Wohn-, Büro- und Schulbauten
-1.
-Schulhäuser
-alle 8 Jahre
-2.
-Hochhäuser
-alle 8 Jahre
-3.
-Büro- und Verwaltungsbauten
-alle 15 Jahre
-4.
-MFH mit vier und mehr Geschossen
-alle 15 Jahre
-g.
-Gewerbebetriebe mit kleiner Brandgefahr oder -belastung
-1.
-Baugewerbe/Elektro/Metallverarbeitung
-alle 10 Jahre
-2.
-Restaurants, Spielsalons
-alle 10 Jahre
-3.
-Kraftwerke
-alle 15 Jahre
-h.
-Gewerbebetriebe mit mittlerer Brandgefahr oder -belastung
-1.
-Autoreparaturwerkstätten, Tankstellen
-alle 6 Jahre
-2.
-Malerei, Beizerei, Druckerei
-alle 6 Jahre
-3.
-Lebensmittel, Holz, Textil und Kunststoff verarbeitende Betriebe
-alle 6 Jahre
-4.
-Landwirtschaft
-alle 10 Jahre
-i.
-Gewerbebetriebe mit hoher Brandgefahr oder -belastung
-1.
-Chemiebetriebe
-alle 2 Jahre
-2.
-Flüssiggasdepots
-alle 4 Jahre
-3.
-Gewerbezentren mit diverser Nutzung
-alle 4 Jahre
-j.
-übrige
-1.
-Museum
-alle 8 Jahre
-2.
-Kirchen mit weniger als 100 Personen
-alle 10 Jahre
-3.
-Schiessanlagen mit Gaststube
-alle 10 Jahre
-k.
-Bauten und Anlagen mit Blitzschutzanlagen
-1.
-Industriebauten mit explosionsgefährdeten Bereichen unter dem
-Dach
-alle 3 Jahre
-2.
-Behälter für feuer- und explosionsgefährdete Stoffe alle 3 Jahre
-3.
-alle übrigen
-alle 10 Jahre
-l.
-Bauten und Anlagen mit Brandmeldeanlagen
-alle 5 Jahre
-m. Bauten und Anlagen mit Wasserlöschanlagen: gemäss technischen
-Vorschriften (s. Art. 3 Abs. 2)
-n.
-Bauten mit Rauchverdrängungsanlagen: gemäss technischen Vorschriften (s. Art. 3 Abs. 2)
-4
-Können Bauten oder Anlagen mehreren Kategorien zugeteilt werden, gilt
-der kürzeste Kontrollturnus.
-d.
+###### Art. 11 Periodische Kontrollen
 
-4
+<sup>1</sup> Mit periodischen Kontrollen wird bei bestehenden Bauten, Anlagen und Fahrnisbauten die Einhaltung der Brandschutzvorschriften überprüft.
 
-V C/1/7
-5
+<sup>2</sup> Periodische Kontrollen erfolgen nach schriftlicher Ankündigung.
 
-Wärmtechnische Anlagen mit festen, flüssigen oder gasförmigen Brennstoffen werden durch den beauftragten Kaminfeger bei der ordentlichen Reinigung kontrolliert.
-6
-Die in Absatz 3 nicht erwähnten Gebäulichkeiten unterliegen keiner periodischen Kontrolle.
-7
-Ausserordentliche Kontrollen bleiben vorbehalten.
-Art. 12
+<sup>3</sup> Der Kontrollturnus beträgt für:
 
-Beiträge an freiwillige Verbesserung des Brandschutzes
+- a. \* Beherbergungsbetriebe [a] (Spitäler, Heime) alle 4 Jahre
+- b. \* Beherbergungsbetriebe [b] (Hotels, Pensionen, Ferienheime)
+  - 1. \* mehr als 50 Gästebetten alle 4 Jahre
+  - 2. \* bis 50 Gästebetten alle 6 Jahre
+  - 3. zivil genutzte Truppenlager und Zivilschutzanlagen alle 6 Jahre
+  - 4. \* Beherbergungsbetriebe [c] (SAC-Hütten, Skihäuser) alle 10 Jahre
+- c. \* Verkaufsgeschäfte und Verkaufsräume
+  - 1. über 1200 m² alle 4 Jahre
+  - 2. \* über 600 m² bis 1200 m² alle 8 Jahre
+  - 3. \* bis 600 m² (inkl. Lebensmittelgeschäfte) alle 10 Jahre
+- d. Gebäude mit Räumen mit grosser Personenbelegung
+  - 1. über 300 Personen alle 4 Jahre
+  - 2. \* über 100 bis 300 Personen alle 8 Jahre
+- e. \* Parking über 600 m² alle 8 Jahre
+- f. \* Mehrfamilien-, Büro- und Schulhäuser
+  - 1. \* MFH über 30 m Gesamthöhe alle 8 Jahre
+  - 2. \* MFH über 11 m bis 30 m Gesamthöhe alle 10 Jahre
+  - 3. \* Büro- und Verwaltungsbauten alle 10 Jahre
+  - 4. \* Schulhäuser, Kindergärten, Tagesstätten alle 8 Jahre
+- g. \* Gewerbebetriebe mit kleinem Brandrisiko
+  - 1. Baugewerbe/Elektro/Metallverarbeitung alle 10 Jahre
+  - 2. Restaurants, Spielsalons alle 10 Jahre
+  - 3. \* Kraftwerke alle 10 Jahre
+- h. \* Gewerbebetriebe mit mittlerem Brandrisiko
+  - 1. Autoreparaturwerkstätten, Tankstellen alle 6 Jahre
+  - 2. Malerei, Beizerei, Druckerei alle 6 Jahre
+  - 3. Lebensmittel, Holz, Textil und Kunststoff verarbeitende Betriebe alle 6 Jahre
+  - 4. Landwirtschaft alle 10 Jahre
+- i. \* Gewerbebetriebe mit grossem Brandrisiko
+  - 1. Chemiebetriebe alle 2 Jahre
+  - 2. Flüssiggasdepots alle 4 Jahre
+  - 3. Gewerbezentren mit diverser Nutzung alle 4 Jahre
+- j. übrige
+  - 1. Museum alle 8 Jahre
+  - 2. Kirchen mit weniger als 100 Personen alle 10 Jahre
+  - 3. Schiessanlagen mit Gaststube alle 10 Jahre
+- k. \* Bauten und Anlagen mit Blitzschutzsystemen: gemäss technischen Vorschriften (s. Art. 3 Abs. 2)
+- l. Bauten und Anlagen mit Brandmeldeanlagen alle 5 Jahre
+- m. Bauten und Anlagen mit Wasserlöschanlagen: gemäss technischen Vorschriften (s. Art. 3 Abs. 2)
+- n. \* Bauten mit Rauchschutzdruckanlagen: gemäss technischen Vorschriften (s. Art. 3 Abs. 2)
 
-1
+<sup>4</sup> Können Bauten oder Anlagen mehreren Kategorien zugeteilt werden, gilt der kürzeste Kontrollturnus.
 
-Die Glarnersach richtet gemäss Artikel 45 Absatz 3 Buchstabe d
-des Brandschutzgesetzes Beiträge aus für:
-a.
-Wasserlöschposten;
-b.
-Handfeuerlöscher;
-c.
-äussere Blitzschutzsysteme.
-2
-Sie kann auch Beiträge an Personen und Institutionen ausrichten, die auf
-dem Gebiet der Schadenverhütung und -bekämpfung tätig sind.
-3
-Die Details sind im Beitragsreglement definiert.
+<sup>5</sup> Wärmtechnische Anlagen mit festen, flüssigen oder gasförmigen Brennstoffen werden durch den beauftragten Kaminfeger bei der ordentlichen Reinigung kontrolliert.
 
-3. Löschwasserversorgung
-Art. 13
+<sup>6</sup> Die in Absatz 3 nicht erwähnten Gebäulichkeiten unterliegen keiner periodischen Kontrolle.
 
-Technische Vorschriften
+<sup>7</sup> Ausserordentliche Kontrollen bleiben vorbehalten.
 
-1
+###### Art. 12 Beiträge an freiwillige Verbesserung des Brandschutzes
 
-Folgende technische Vorschriften werden für verbindlich erklärt:
-a.
-Leitfaden für die Versorgung mit Löschwasser (Schweizerischer Feuerwehrverband;
-b.
-die einschlägigen Richtlinien des Schweizerischen Vereins des Gasund Wasserfaches (SVGW).
-2
-Die entsprechenden Erlasse können bei der Glarnersach bezogen werden.
-Art. 14
+<sup>1</sup> Die Glarnersach richtet gemäss Artikel 45 Absatz 3 Buchstabe d des Brandschutzgesetzes Beiträge aus für:
 
-Beiträge an Löschwasserversorgung
+- a. Wasserlöschposten;
+- b. Handfeuerlöscher;
+- c. äussere Blitzschutzsysteme.
 
-1
+<sup>2</sup> Sie kann auch Beiträge an Personen und Institutionen ausrichten, die auf dem Gebiet der Schadenverhütung und -bekämpfung tätig sind.
 
-Die Glarnersach richtet gemäss Artikel 45 Absatz 3 Buchstabe c des
-Brandschutzgesetzes Beiträge aus. Zur Löschwasserversorgung gehören
-namentlich:
-a.
-bauliche Einrichtungen und Apparaturen für die Löschwasserreserve;
-b.
-Hydrantenleitungen;
-c.
-Hydranten.
-2
-Generelle Wasserversorgungsprojekte, welche zur wirtschaftlichen Optimierung der Löschwasserversorgung beitragen, können mit einem Beitrag
-unterstützt werden.
-3
-Die Details sind im Beitragsreglement definiert.
+<sup>3</sup> Die Details sind im Beitragsreglement definiert.
 
-5
+# 3. Löschwasserversorgung
+
+###### Art. 13 Technische Vorschriften
+
+<sup>1</sup> Folgende technische Vorschriften werden für verbindlich erklärt:
+
+- a. Leitfaden für die Versorgung mit Löschwasser (Schweizerischer Feuerwehrverband;
+- b. die einschlägigen Richtlinien des Schweizerischen Vereins des Gas- und Wasserfaches (SVGW).
+
+<sup>2</sup> Die entsprechenden Erlasse können bei der Glarnersach bezogen werden.
+
+###### Art. 14 Beiträge an Löschwasserversorgung
+
+<sup>1</sup> Die Glarnersach richtet gemäss Artikel 45 Absatz 3 Buchstabe c des Brandschutzgesetzes Beiträge aus. Zur Löschwasserversorgung gehören namentlich:
+
+- a. bauliche Einrichtungen und Apparaturen für die Löschwasserreserve;
+- b. Hydrantenleitungen;
+- c. Hydranten.
+
+<sup>2</sup> Generelle Wasserversorgungsprojekte, welche zur wirtschaftlichen Optimierung der Löschwasserversorgung beitragen, können mit einem Beitrag unterstützt werden.
+
+<sup>3</sup> Die Details sind im Beitragsreglement definiert.
+
+Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 16.02.2017 | 01.05.2017 | Art. 3 Abs. 3 | aufgehoben | SBE 2017 06 |
+| 16.02.2017 | 01.05.2017 | Art. 4 Abs. 1 | geändert | SBE 2017 06 |
+| 16.02.2017 | 01.05.2017 | Art. 4a | eingefügt | SBE 2017 06 |
+| 16.02.2017 | 01.05.2017 | Art. 10 Abs. 2 | geändert | SBE 2017 06 |
+| 16.02.2017 | 01.05.2017 | Art. 11 Abs. 3, a. | geändert | SBE 2017 06 |
+| 16.02.2017 | 01.05.2017 | Art. 11 Abs. 3, b. | geändert | SBE 2017 06 |
+| 16.02.2017 | 01.05.2017 | Art. 11 Abs. 3, b., 1. | geändert | SBE 2017 06 |
+| 16.02.2017 | 01.05.2017 | Art. 11 Abs. 3, b., 2. | geändert | SBE 2017 06 |
+| 16.02.2017 | 01.05.2017 | Art. 11 Abs. 3, b., 4. | geändert | SBE 2017 06 |
+| 16.02.2017 | 01.05.2017 | Art. 11 Abs. 3, c. | geändert | SBE 2017 06 |
+| 16.02.2017 | 01.05.2017 | Art. 11 Abs. 3, c., 2. | geändert | SBE 2017 06 |
+| 16.02.2017 | 01.05.2017 | Art. 11 Abs. 3, c., 3. | geändert | SBE 2017 06 |
+| 16.02.2017 | 01.05.2017 | Art. 11 Abs. 3, d., 2. | geändert | SBE 2017 06 |
+| 16.02.2017 | 01.05.2017 | Art. 11 Abs. 3, e. | geändert | SBE 2017 06 |
+| 16.02.2017 | 01.05.2017 | Art. 11 Abs. 3, e., 1. | aufgehoben | SBE 2017 06 |
+| 16.02.2017 | 01.05.2017 | Art. 11 Abs. 3, e., 2. | aufgehoben | SBE 2017 06 |
+| 16.02.2017 | 01.05.2017 | Art. 11 Abs. 3, f. | geändert | SBE 2017 06 |
+| 16.02.2017 | 01.05.2017 | Art. 11 Abs. 3, f., 1. | geändert | SBE 2017 06 |
+| 16.02.2017 | 01.05.2017 | Art. 11 Abs. 3, f., 2. | geändert | SBE 2017 06 |
+| 16.02.2017 | 01.05.2017 | Art. 11 Abs. 3, f., 3. | geändert | SBE 2017 06 |
+| 16.02.2017 | 01.05.2017 | Art. 11 Abs. 3, f., 4. | geändert | SBE 2017 06 |
+| 16.02.2017 | 01.05.2017 | Art. 11 Abs. 3, g. | geändert | SBE 2017 06 |
+| 16.02.2017 | 01.05.2017 | Art. 11 Abs. 3, g., 3. | geändert | SBE 2017 06 |
+| 16.02.2017 | 01.05.2017 | Art. 11 Abs. 3, h. | geändert | SBE 2017 06 |
+| 16.02.2017 | 01.05.2017 | Art. 11 Abs. 3, i. | geändert | SBE 2017 06 |
+| 16.02.2017 | 01.05.2017 | Art. 11 Abs. 3, k. | geändert | SBE 2017 06 |
+| 16.02.2017 | 01.05.2017 | Art. 11 Abs. 3, k., 1. | aufgehoben | SBE 2017 06 |
+| 16.02.2017 | 01.05.2017 | Art. 11 Abs. 3, k., 2. | aufgehoben | SBE 2017 06 |
+| 16.02.2017 | 01.05.2017 | Art. 11 Abs. 3, k., 3. | aufgehoben | SBE 2017 06 |
+| 16.02.2017 | 01.05.2017 | Art. 11 Abs. 3, n. | geändert | SBE 2017 06 |
+
+Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Art. 3 Abs. 3 | 16.02.2017 | 01.05.2017 | aufgehoben | SBE 2017 06 |
+| Art. 4 Abs. 1 | 16.02.2017 | 01.05.2017 | geändert | SBE 2017 06 |
+| Art. 4a | 16.02.2017 | 01.05.2017 | eingefügt | SBE 2017 06 |
+| Art. 10 Abs. 2 | 16.02.2017 | 01.05.2017 | geändert | SBE 2017 06 |
+| Art. 11 Abs. 3, a. | 16.02.2017 | 01.05.2017 | geändert | SBE 2017 06 |
+| Art. 11 Abs. 3, b. | 16.02.2017 | 01.05.2017 | geändert | SBE 2017 06 |
+| Art. 11 Abs. 3, b., 1. | 16.02.2017 | 01.05.2017 | geändert | SBE 2017 06 |
+| Art. 11 Abs. 3, b., 2. | 16.02.2017 | 01.05.2017 | geändert | SBE 2017 06 |
+| Art. 11 Abs. 3, b., 4. | 16.02.2017 | 01.05.2017 | geändert | SBE 2017 06 |
+| Art. 11 Abs. 3, c. | 16.02.2017 | 01.05.2017 | geändert | SBE 2017 06 |
+| Art. 11 Abs. 3, c., 2. | 16.02.2017 | 01.05.2017 | geändert | SBE 2017 06 |
+| Art. 11 Abs. 3, c., 3. | 16.02.2017 | 01.05.2017 | geändert | SBE 2017 06 |
+| Art. 11 Abs. 3, d., 2. | 16.02.2017 | 01.05.2017 | geändert | SBE 2017 06 |
+| Art. 11 Abs. 3, e. | 16.02.2017 | 01.05.2017 | geändert | SBE 2017 06 |
+| Art. 11 Abs. 3, e., 1. | 16.02.2017 | 01.05.2017 | aufgehoben | SBE 2017 06 |
+| Art. 11 Abs. 3, e., 2. | 16.02.2017 | 01.05.2017 | aufgehoben | SBE 2017 06 |
+| Art. 11 Abs. 3, f. | 16.02.2017 | 01.05.2017 | geändert | SBE 2017 06 |
+| Art. 11 Abs. 3, f., 1. | 16.02.2017 | 01.05.2017 | geändert | SBE 2017 06 |
+| Art. 11 Abs. 3, f., 2. | 16.02.2017 | 01.05.2017 | geändert | SBE 2017 06 |
+| Art. 11 Abs. 3, f., 3. | 16.02.2017 | 01.05.2017 | geändert | SBE 2017 06 |
+| Art. 11 Abs. 3, f., 4. | 16.02.2017 | 01.05.2017 | geändert | SBE 2017 06 |
+| Art. 11 Abs. 3, g. | 16.02.2017 | 01.05.2017 | geändert | SBE 2017 06 |
+| Art. 11 Abs. 3, g., 3. | 16.02.2017 | 01.05.2017 | geändert | SBE 2017 06 |
+| Art. 11 Abs. 3, h. | 16.02.2017 | 01.05.2017 | geändert | SBE 2017 06 |
+| Art. 11 Abs. 3, i. | 16.02.2017 | 01.05.2017 | geändert | SBE 2017 06 |
+| Art. 11 Abs. 3, k. | 16.02.2017 | 01.05.2017 | geändert | SBE 2017 06 |
+| Art. 11 Abs. 3, k., 1. | 16.02.2017 | 01.05.2017 | aufgehoben | SBE 2017 06 |
+| Art. 11 Abs. 3, k., 2. | 16.02.2017 | 01.05.2017 | aufgehoben | SBE 2017 06 |
+| Art. 11 Abs. 3, k., 3. | 16.02.2017 | 01.05.2017 | aufgehoben | SBE 2017 06 |
+| Art. 11 Abs. 3, n. | 16.02.2017 | 01.05.2017 | geändert | SBE 2017 06 |
+
+[^1]: GS V C/1/1
+[^2]: GS V C/1/2
