@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "324.111"
 title: "Verordnung über die Ordnungsbussen"
 lang: "fr"
-version: "2014-02-01"
-source: "https://www.lexfind.ch/tolv/119576/fr"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/119577/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21670"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 cantonale sur les amendes d'ordre (OCAO)
-du 18.09.2002 (état au 01.02.2014)
+du 18.09.2002 (état au 01.05.2017)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 4 de la loi fédérale du 24 juin 1970 sur les amendes d'ordre (LAO) 1)
@@ -563,12 +563,13 @@ faune sauvage
 
 16a *
 
-Manquement à l'obligation du
+Manquement à l'obligation
 100
-tir de réglage ou ommission de
-l'inscription dans le carnet de
-contrôle des animaux tirés (art.
-17a OCh)
+d'établir la sûreté du tir ou de
+fournir une attestation ou
+ommission de l'inscription dans
+le carnet de contrôle des
+animaux tirés (art. 17a OCh) *
 
 17
 
@@ -607,13 +608,14 @@ invités, en particulier de
 l'attestation qu'un examen de
 chasse reconnu a été passé
 (art. 4, al. 1 et 2 de
-l'ordonnance de Direction sur
-la chasse du 27 mars 2003
+l'ordonnance de Direction du
+27 mars 2003 sur la chasse
 [ODCh]1) en relation avec l'art.
 18, al. 4 de la loi fédérale du 20
 juin 1986 sur la chasse et la
 protection des mammifères et
-oiseaux sauvages [LChP]2))
+oiseaux sauvages [loi sur la
+chasse, LChP]2)) *
 
 1)
 2)
@@ -1018,8 +1020,14 @@ vigueur
 01.01.2013
 
 20.11.2013
+29.06.2016
 
 01.02.2014
+01.05.2017
+
+29.06.2016
+
+01.05.2017
 
 Elément
 
@@ -1055,6 +1063,16 @@ Art. A1-1 al. 5,
 Tableau, "14" /
 "CHF"
 Art. 1 al. 1
+Art. A1-1 al. 6,
+Tableau, "16a" /
+"Chasse et
+protection de la
+faune sauvage"
+Art. A1-1 al. 6,
+Tableau, "20" /
+"Chasse et
+protection de la
+faune sauvage"
 
 modifié
 
@@ -1093,8 +1111,14 @@ modifié
 12-92
 
 modifié
+modifié
 
 13-105
+16-049
+
+modifié
+
+16-049
 
 15
 
@@ -1293,6 +1317,16 @@ Tableau, "14" /
 Art. A1-1 al. 6,
 Tableau, "16a"
 Art. A1-1 al. 6,
+Tableau, "16a" /
+"Chasse et
+protection de la
+faune sauvage"
+Art. A1-1 al. 6,
+Tableau, "20" /
+"Chasse et
+protection de la
+faune sauvage"
+Art. A1-1 al. 6,
 Tableau, "25" /
 "CHF"
 Art. A1-1 al. 6,
@@ -1342,6 +1376,22 @@ modifié
 introduit
 
 11-46
+
+29.06.2016
+
+01.05.2017
+
+modifié
+
+16-049
+
+29.06.2016
+
+01.05.2017
+
+modifié
+
+16-049
 
 17.05.2006
 
