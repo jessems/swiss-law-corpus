@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "540.111"
 title: "Ausführungsbestimmungen über den Bevölkerungsschutz"
 lang: "de"
-version: "2012-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/540.111/versions/609/show_as_json"
+version: "2017-05-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/540.111/versions/1630/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12706"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über den Bevölkerungsschutz
 
-vom 07.12.2004 (Stand 01.01.2012)
+(AB kBSG)
+
+vom 07.12.2004 (Stand 01.05.2017)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -23,18 +25,18 @@ beschliesst:
 
 # 1. Aufgaben und Organisation
 
-###### Art. 1 Kanton a. Sicherheits- und Justizdepartement[^2]
+###### Art. 1 Kanton a. Sicherheits- und Sozialdepartement[^2]
 
-<sup>1</sup> Neben den in Art. 4 BSG genannten Pflichten erfüllt das Sicherheits- und Justizdepartement folgende Aufgaben. Es:
+<sup>1</sup> Neben den in Art. 4 BSG genannten Pflichten erfüllt das Sicherheits- und Sozialdepartement folgende Aufgaben. Es:
 
 - a. ordnet vorsorgliche Massnahmen nach Art. 4 Abs. 2 dieser Ausführungsbestimmungen an;
 - b. sorgt für ergänzende Informationen gemäss Art. 4 Abs. 5 dieser Ausführungsbestimmungen;
 - c. erlässt das Einsatzkonzept des kantonalen Führungsstabes;
 - d. kann ergänzende Weisungen erlassen.
 
-###### Art. 2 b. Abteilung Militär und Bevölkerungsschutz
+###### Art. 2 b. Kantonspolizei \*
 
-<sup>1</sup> Die Abteilung Militär und Bevölkerungsschutz als ausführendes Organ des Departementes hat im Bereich Bevölkerungsschutz insbesondere folgende Aufgaben. Sie:
+<sup>1</sup> Die Kantonspolizei als ausführendes Organ des Departementes hat im Bereich Bevölkerungsschutz insbesondere folgende Aufgaben. Sie: \*
 
 - a. bereitet die Umsetzung der sicherheitspolitischen Vorgaben des Bundes vor;
 - b. sorgt für die Verbreitung und Durchsetzung von Bundesanordnungen bei Gefahren und bereitet vorsorgliche kantonale Massnahmen vor;
@@ -69,13 +71,13 @@ beschliesst:
 
 <sup>1</sup> Warnung der Behörden, Alarmierung der Bevölkerung und Durchgabe von Verhaltensanweisungen sind erforderlich bei Gefahren, die durch erhöhte Radioaktivität, chemische Stoffe, Naturereignisse (Wetter, Lawinen usw.) und Stauanlagen (Überflutungsgefahr) verursacht werden.
 
-<sup>2</sup> Werden Massnahmen vom Bund (Radioaktivität, Überflutung) angeordnet, so ist das Sicherheits- und Justizdepartement primär für die Weitergabe der Anordnungen verantwortlich. In den übrigen Bereichen (chemische Stoffe, Wetter, Lawinen) sorgt es, basierend auf einer Lagebeurteilung, für vorsorgliche Massnahmen.
+<sup>2</sup> Werden Massnahmen vom Bund (Radioaktivität, Überflutung) angeordnet, so ist das Sicherheits- und Sozialdepartement primär für die Weitergabe der Anordnungen verantwortlich. In den übrigen Bereichen (chemische Stoffe, Wetter, Lawinen) sorgt es, basierend auf einer Lagebeurteilung, für vorsorgliche Massnahmen.
 
-<sup>3</sup> Das Polizeikommando (Einsatzzentrale) nimmt Warnungen an die Behörden, Alarmierungsanordnungen und Verhaltensanweisungen entgegen und verbreitet diese gemäss den Anordnungen der Abteilung Militär und Bevölkerungsschutz.
+<sup>3</sup> Die Kantonspolizei nimmt Warnungen an die Behörden, Alarmierungsanordnungen und Verhaltensanweisungen entgegen und verbreitet diese zeit- und lagegerecht. \*
 
 <sup>4</sup> Der Zivilschutz stellt den Sirenenalarm sicher. Auf jeden Sirenenalarm hat eine Information über das Verhalten zu erfolgen.
 
-<sup>5</sup> Soweit notwendig sorgt das Sicherheits- und Justizdepartement für ergänzende Informationen zu den im Telefonbuch ersichtlichen Verhaltensanordnungen bei Alarmierung.
+<sup>5</sup> Soweit notwendig sorgt das Sicherheits- und Sozialdepartement für ergänzende Informationen zu den im Telefonbuch ersichtlichen Verhaltensanordnungen bei Alarmierung.
 
 ###### Art. 5 Einsatzkonzept des kantonalen Führungsstabes
 
@@ -99,7 +101,7 @@ beschliesst:
 
 ###### Art. 8 \* Requisition
 
-<sup>1</sup> Das Requisitionsrecht haben das Sicherheits- und Justizdepartement und der Einwohnergemeinderat.
+<sup>1</sup> Das Requisitionsrecht haben das Sicherheits- und Sozialdepartement und der Einwohnergemeinderat.
 
 <sup>2</sup> Eigentümer und Eigentümerinnen sind verpflichtet, das Requisitionsgut zur Verfügung zu stellen. Sie haben Anspruch auf angemessene Entschädigung und Schadenersatz. \*
 
@@ -134,7 +136,8 @@ geändert durch
 
 - Nachtrag vom 26. August 2005, in Kraft seit 1. September 2005 (OGS 2005, 53),
 - die Ausführungsbestimmungen über den Kulturgüterschutz vom 10. Mai 2010, in Kraft seit 1. Juni 2010 (OGS 2010, 28),
-- Nachtrag vom 13. Dezember 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 80)
+- Nachtrag vom 13. Dezember 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 80),
+- Nachtrag vom 8. November 2016, in Kraft seit 1. Mai 2017 (OGS 2016, 63)
 
 OGS 2004, 84
 
@@ -153,12 +156,17 @@ OGS 2004, 84
 | 13.12.2011 | 01.01.2012 | Art. 2 Abs. 1, l. | geändert | OGS 2011, 80 |
 | 13.12.2011 | 01.01.2012 | Art. 2 Abs. 1, m. | eingefügt | OGS 2011, 80 |
 | 13.12.2011 | 01.01.2012 | Art. 8 | totalrevidiert | OGS 2011, 80 |
+| 08.11.2016 | 01.05.2017 | Art. 2 | Titel geändert | OGS 2016, 63 |
+| 08.11.2016 | 01.05.2017 | Art. 2 Abs. 1 | geändert | OGS 2016, 63 |
+| 08.11.2016 | 01.05.2017 | Art. 4 Abs. 3 | geändert | OGS 2016, 63 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.12.2004 | 01.01.2005 | Erstfassung | OGS 2004, 84 |
+| Art. 2 | 08.11.2016 | 01.05.2017 | Titel geändert | OGS 2016, 63 |
+| Art. 2 Abs. 1 | 08.11.2016 | 01.05.2017 | geändert | OGS 2016, 63 |
 | Art. 2 Abs. 1, g. | 10.05.2010 | 01.06.2010 | eingefügt | OGS 2010, 28 |
 | Art. 2 Abs. 1, h. | 10.05.2010 | 01.06.2010 | geändert | OGS 2010, 28 |
 | Art. 2 Abs. 1, i. | 10.05.2010 | 01.06.2010 | geändert | OGS 2010, 28 |
@@ -166,12 +174,13 @@ OGS 2004, 84
 | Art. 2 Abs. 1, l. | 10.05.2010 | 01.06.2010 | geändert | OGS 2010, 28 |
 | Art. 2 Abs. 1, l. | 13.12.2011 | 01.01.2012 | geändert | OGS 2011, 80 |
 | Art. 2 Abs. 1, m. | 13.12.2011 | 01.01.2012 | eingefügt | OGS 2011, 80 |
+| Art. 4 Abs. 3 | 08.11.2016 | 01.05.2017 | geändert | OGS 2016, 63 |
 | Art. 6 | 13.12.2010 | 01.01.2012 | totalrevidiert | OGS 2011, 80 |
 | Art. 8 | 13.12.2011 | 01.01.2012 | totalrevidiert | OGS 2011, 80 |
 | Art. 8 Abs. 2 | 26.08.2005 | 01.09.2005 | geändert | OGS 2005, 53 |
 
 [^1]: GDB 540.1
-[^2]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen
+[^2]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf den 1. Juli 2008 und den 1. Juli 2022 (OGS 2022, 20) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen.
 [^3]: SR 512.21
 [^4]: GDB 130.4
 [^5]: OGS 1986, 15
