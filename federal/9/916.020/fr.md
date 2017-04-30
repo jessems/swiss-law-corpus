@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/752"
 title: "Ordonnance du 23 novembre 2005 sur la production primaire (OPPr)"
 short: "OPPr"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20140101-fr-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20170501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ sur la production primaire
 916.020
 
 (OPPr)
-du 23 novembre 2005 (Etat le 1er janvier 2014)
+du 23 novembre 2005 (Etat le 1er mai 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 15, al. 3, et 37 de la loi du 9 octobre 1992 sur les denrées alimentaires1,
 vu les art. 159a, 177 et 181, al. 3, de la loi du 29 avril 1998 sur l’agriculture2,
 arrête:
+
 Art. 1
 
 Champ d’application
@@ -66,12 +67,14 @@ avant l’abattage.
 
 b.
 
-produits primaires: les plantes, les animaux et les produits issus de la production primaire d’origine végétale ou animale qui sont destinés à la
-consommation humaine ou à la consommation animale.
+produits primaires: les plantes, les animaux et les produits issus de la production primaire d’origine végétale ou animale qui sont destinés à la consommation humaine ou à la consommation animale.
 
 RO 2005 5545
 1
-RS 817.0
+[RO 1995 1469, 1996 1725 annexe ch. 3, 1998 3033 annexe ch. 5, 2001 2790 annexe
+ch. 5, 2002 775, 2003 4803 annexe ch. 6, 2005 971, 2006 2197 annexe ch. 94 2363 ch. II,
+2008 785, 2011 5227 ch. I 2.8, 2013 3095 annexe 1 ch. 3. RO 2017 249 annexe ch. I].
+Voir actuellement la L du 20 juin 2014 (RS 817.0).
 2
 RS 910.1
 3
@@ -225,11 +228,12 @@ tées.
 
 présente ordonnance soient intégrés aux contrôles effectués en vertu des législations
 sur l’agriculture, les épizooties et les produits thérapeutiques.
+3 Ils peuvent associer à l’exécution des contrôles tout organe accrédité conformé-
 
-9
+ment à la norme européenne ISO/IEC 17020 «Critères généraux pour le fonctionne9
 
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 
 3
@@ -238,9 +242,7 @@ l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 
 
 Production agricole
 
-3 Ils peuvent associer à l’exécution des contrôles tout organe accrédité conformé-
-
-ment à la norme européenne ISO/IEC 17020 «Critères généraux pour le fonctionnement de différents types d’organismes procédant à l’inspection»10 ou à toute autre
+ment de différents types d’organismes procédant à l’inspection»10 ou à toute autre
 norme plus pertinente aux fins des tâches déléguées en question et présentant les
 garanties de compétence et d’indépendance; les activités de contrôle de l’organe
 associé sont supervisées par sondage.
@@ -256,34 +258,35 @@ Exigences auxquelles les contrôles doivent satisfaire
 
 1 La fréquence et la coordination des contrôles sont régies par l’ordonnance du
 
-23 octobre 2013 sur la coordination des contrôles dans les exploitations agricoles12.13
+16 décembre 2016 sur le plan de contrôle national de la chaîne alimentaire et des
+objets usuels12 et par l’ordonnance du 23 octobre 2013 sur la coordination des contrôles dans les exploitations agricoles13.14
 1bis Les autorités cantonales compétentes veillent à ce que les données de contrôle
 soient saisies ou transférées dans le système d’information centralisé visé à
-l’art. 165d de la loi du du 29 avril 1998 sur l’agriculture.14
+l’art. 165d de la loi du du 29 avril 1998 sur l’agriculture.15
 2 Les contrôleurs doivent être indépendants des exploitations qu’ils contrôlent. Dans
 
-les cas mentionnés à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative15, ils doivent se récuser.
+les cas mentionnés à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative16, ils doivent se récuser.
 3 Les services cantonaux compétents ordonnent des mesures appropriées lorsque les
 
 dispositions de la présente ordonnance ne sont pas respectées.
-Art. 916
+Art. 917
 
 Compétence des offices fédéraux
 
 1 L’Office fédéral de l’agriculture, en collaboration avec l’Office fédéral de la sécu-
 
 rité alimentaire et des affaires vétérinaires, surveille l’exécution des prescriptions sur
-la production primaire dans les cantons. Il peut édicter des instructions sur les
-contrôles après avoir consulté les autorités cantonales compétentes. Les dispositions
+la production primaire dans les cantons. Il peut édicter des instructions sur les contrôles après avoir consulté les autorités cantonales compétentes. Les dispositions
 
 10
 11
 12
 13
-
 14
+
 15
 16
+17
 
 4
 
@@ -291,10 +294,11 @@ Le texte de cette norme peut être obtenu auprès de l’Association suisse de n
 Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
 Nouvelle teneur selon le ch. 6 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
 contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
+RS 817.032
 RS 910.15
-Nouvelle teneur selon le ch. 3 de l’annexe 3 à l’O du 23 oct. 2013 sur la coordination des
-contrôles dans les exploitations agricoles, en vigueur depuis le 1er janv. 2014
-(RO 2013 3867).
+Nouvelle teneur selon le ch. 5 de l’annexe 3 à l’O du 16 déc. 2016 sur le plan de contrôle
+national de la chaîne alimentaire et des objets usuels, en vigueur depuis le 1er mai 2017
+(RO 2017 339).
 Introduit par le ch. 3 de l’annexe 3 à l’O du 23 oct. 2013 sur la coordination des contrôles
 dans les exploitations agricoles, en vigueur depuis le 1er janv. 2014 (RO 2013 3867).
 RS 172.021
@@ -306,7 +310,7 @@ Production primaire. O
 
 916.020
 
-figurant à l’art. 16 de l’ordonnance du 20 octobre 2010 sur le contrôle du lait17 sont
+figurant à l’art. 16 de l’ordonnance du 20 octobre 2010 sur le contrôle du lait18 sont
 réservées.
 2 Après
 
@@ -321,7 +325,7 @@ Plans d’urgence
 
 des douanes, l’Office fédéral de l’agriculture établit avec l’Office fédéral de la
 sécurité alimentaire et des affaires vétérinaires des plans d’urgence pour la gestion
-des crises. Ces plans contiennent notamment des informations sur:18
+des crises. Ces plans contiennent notamment des informations sur:19
 a.
 
 les services officiels et les organisations à associer;
@@ -339,17 +343,17 @@ organisations intervenant dans la gestion des crises.
 
 des autorités compétentes ou sur la base des résultats d’exercices de préparation aux
 situations de crise.
-Art. 1119
+Art. 1120
 Art. 12
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-17
 18
-
 19
+
+20
 
 RS 916.351.0
 Nouvelle teneur selon le ch. I 11 de l’O du 4 sept. 2013 (Réorganisation de la sécurité
