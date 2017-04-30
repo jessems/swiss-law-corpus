@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.9"
 title: "Aufnahmereglement für die Kantonale Maturitätsschule für Erwachsene"
 lang: "de"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/121773/de"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/121776/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21999"
 format: "pdf"
 ---
@@ -23,8 +23,8 @@ beschliesst:
 Geltungsbereich
 a. die Ganztagesschule,
 b. die berufsbegleitende Halbtagesschule,
-c. den zweisemestrigen Vorbereitungskurs für die Ergänzungsprüfung
-gemäss Art. 3 der Verordnung über die Anerkennung von Berufsmaturitätsausweisen für die Zulassung zu den universitären Hochschulen5.
+c.5 den zweisemestrigen Vorbereitungskurs für die Ergänzungsprüfung
+für die Zulassung zu den universitären Hochschulen.
 § 2. Für den Eintritt in die Kantonale Maturitätsschule für Erwach- Eintrittssene (KME) müssen die Kandidatinnen und Kandidaten folgende Be- bedingungen
 dingungen erfüllen:
 a. Sie müssen im Jahr vor dem Eintritt in die KME das 18. Altersjahr
@@ -47,7 +47,7 @@ erfolgt aufgrund eines Eignungsgesprächs und einer Aufnahmeprü- Aufnahmeprüfu
 fung. Über die Aufnahme entscheidet der Prüfungskonvent.
 ins 3. Semester
 
-1. 1. 16 - 91
+1. 4. 17 - 96
 
 1
 
@@ -69,14 +69,15 @@ ein Zwischenjahr möglich.
 Spezielle Aufnahme: Vorbereitungskurs
 (Passerelle)
 
-§ 5 a. 1 Inhaberinnen und Inhaber eines eidgenössisch anerkannten Berufsmaturitätszeugnisses können in den Vorbereitungskurs für
-die Ergänzungsprüfung aufgenommen werden, wenn
-a. die Zeugnisse der Berufsmittelschule ein sehr gutes Leistungsbild
-vermitteln,
+§ 5 a.5 1 Inhaberinnen und Inhaber eines eidgenössisch anerkannten Berufsmaturitäts- oder Fachmaturitätszeugnisses können in den
+Vorbereitungskurs für die Ergänzungsprüfung aufgenommen werden,
+wenn
+a. die Zeugnisse der Berufs- oder Fachmittelschule ein sehr gutes
+Leistungsbild vermitteln,
 b. die Schulleitung der KME aufgrund der eingereichten Anmeldeakten und eines Aufnahmegespräches die Motivation und Eignung
 einer Kandidatin oder eines Kandidaten positiv beurteilt.
-2 Der Besuch des Vorbereitungskurses muss unmittelbar im Anschluss an die Berufsmaturität erfolgen. In begründeten Fällen ist ein
-Zwischenjahr möglich.
+2 Der Besuch des Vorbereitungskurses muss unmittelbar im Anschluss an die Berufs- oder Fachmaturität erfolgen. In begründeten
+Fällen ist ein Zwischenjahr möglich.
 
 Spezielle
 Aufnahme:
@@ -94,18 +95,18 @@ IMS- oder FMS-Schulleitung nach dem Anforderungsprofil der
 b. der gewählte Fächerkanon im bisherigen Bildungsgang weitgehend
 übereinstimmt mit dem Grundstudium der KME (im Lehrplan der
 KME mit Einstiegsphase 1./2. Semester umschrieben),
-c. die Schulleitung der KME aufgrund der eingereichten Anmeldeakten und eines Aufnahmegespräches die Motivation und Eignung
-einer Kandidatin oder eines Kandidaten positiv beurteilt.
+
 2
 
 Kant. Maturitätsschule für Erwachsene – Aufnahmereglement
 
 413.250.9
 
+c. die Schulleitung der KME aufgrund der eingereichten Anmeldeakten und eines Aufnahmegespräches die Motivation und Eignung
+einer Kandidatin oder eines Kandidaten positiv beurteilt.
 2 Der Eintritt in die KME auf diesem Weg muss unmittelbar im
 Anschluss an die HMS, IMS oder FMS erfolgen. In begründeten Fällen
 ist ein Zwischenjahr möglich.
-
 § 7. 1 Die Aufnahme erfolgt provisorisch für ein Semester oder Probesemester
 den Vorkurs.
 2 Am Ende des Aufnahmesemesters oder des Vorkurses entscheidet der Klassenkonvent über die definitive Aufnahme.
@@ -127,9 +128,10 @@ Inkrafttreten: 1. März 2010.
 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates vom
 11. August 1998.
 4 LS 413.21.
-5 SR 413.14.
+5 Fassung gemäss RRB vom 21. Dezember 2016 (OS 72, 103; ABl 2017-01-13).
+In Kraft seit 1. Mai 2017.
 2
 
-1. 1. 16 - 91
+1. 4. 17 - 96
 
 3
