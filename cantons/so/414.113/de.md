@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.113"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2013-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.113/versions/4174/show_as_json"
+version: "2017-05-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.113/versions/4585/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15979"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Mittelschulverordnung\*
 
-Vom 10.12.2001 (Stand 01.08.2013)
+Vom 10.12.2001 (Stand 01.05.2017)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -47,6 +47,8 @@ beschliesst:
 - c)\* vertritt die Schule gegen aussen.
 
 <sup>2</sup> …\*
+
+<sup>3</sup> Im Rahmen der Öffentlichkeitsarbeit kann das Rektorat Personendaten wie Name, Vorname und Wohnort von Schülerinnen und Schülern in geeigneter Form in den Jahresberichten (Kantimagazin) und weiteren Medien veröffentlichen.\*
 
 ###### § 3 Schulleitung\*
 
@@ -375,6 +377,7 @@ GS 96, 243
 | 25.02.2013 | 01.08.2013 | § 12 Abs. 1, c) | geändert | GS 2013, 5 |
 | 25.02.2013 | 01.08.2013 | § 12 Abs. 1, d) | aufgehoben | GS 2013, 5 |
 | 25.02.2013 | 01.08.2013 | § 13 | aufgehoben | GS 2013, 5 |
+| 21.02.2017 | 01.05.2017 | § 2 Abs. 3 | eingefügt | GS 2017, 4 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -399,6 +402,7 @@ GS 96, 243
 | § 2 Abs. 1, b) | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
 | § 2 Abs. 1, c) | 06.09.2011 | 01.08.2012 | eingefügt | GS 2011, 42 |
 | § 2 Abs. 2 | 06.09.2011 | 01.08.2012 | aufgehoben | GS 2011, 42 |
+| § 2 Abs. 3 | 21.02.2017 | 01.05.2017 | eingefügt | GS 2017, 4 |
 | § 3 | 06.09.2011 | 01.08.2012 | Sachüberschrift geändert | GS 2011, 42 |
 | § 3 Abs. 1 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
 | § 3 Abs. 2, c) | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
